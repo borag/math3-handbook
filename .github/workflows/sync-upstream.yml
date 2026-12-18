@@ -1,0 +1,52 @@
+# Each night, merge the newest release of tamnd/math3-handbook into main of this fork.
+# Runs on GitHub's runners with the token of the workflow; no secret is on the server.
+# The timer on the server sees the new main within 5 minutes and rebuilds the site.
+#
+# A release is a tag vX.Y.Z of upstream: upstream tags only a commit that passed
+# mhb check and built the books. On a merge conflict the run fails, GitHub sends an
+# email, and main stays as it was; resolve the merge by hand.
+#
+# The token of a workflow may not push a change to .github/workflows/. When an upstream
+# release changes a workflow file, the push fails the same way: press "Sync fork" on
+# GitHub that day, or give this workflow a token with the workflow scope as a secret.
+
+name: sync-upstream
+
+on:
+  schedule:
+    - cron: "0 2 * * *"          # 02:00 UTC: 03:00 on the server (CET), 05:00 in Türkiye
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Merge the newest upstream release
+        run: |
+          set -euo pipefail
+          git remote add upstream https://github.com/tamnd/math3-handbook.git
+          git fetch --quiet --no-tags upstream main
+          git fetch --quiet --no-tags upstream 'refs/tags/v*:refs/tags/upstream/v*'
+          tag=$(git tag --list 'upstream/v*' --sort=-v:refname | head -1)
+          [ -n "$tag" ] || { echo "no upstream release found"; exit 1; }
+          if git merge-base --is-ancestor "$tag" HEAD; then
+            echo "main already has ${tag#upstream/}" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-edit -m "Sync upstream ${tag#upstream/}" "$tag"
+          git push origin HEAD:main
+          echo "main now has upstream ${tag#upstream/}" >> "$GITHUB_STEP_SUMMARY"
