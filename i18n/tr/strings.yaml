@@ -1,0 +1,149 @@
+# The fixed words of the Turkish edition (mhb/i18n/en/strings.yaml translated).
+# A message that would need a suffix after a value ({number}, {section}) is worded so that it needs none:
+# a template cannot choose the vowel of a suffix.
+
+kind.definition: Tanım
+kind.theorem: Teorem
+kind.proposition: Önerme
+kind.lemma: Lemma
+kind.corollary: Sonuç
+kind.example: Örnek
+kind.remark: Not
+kind.algorithm: Algoritma
+kind.exercise: Alıştırma
+kind.figure: Şekil
+kind.equation: Denklem
+kind.section: Kısım
+kind.chapter: Bölüm
+kind.appendix: Ek
+kind.pitfall: Dikkat
+kind.check: Kendinizi sınayın
+kind.answer: Cevap
+kind.proof: İspat
+kind.informal: Sade bir dille
+kind.solution: Çözüm
+kind.hint: İpucu
+kind.lean: Lean'de
+
+note.parents: Aileler için
+note.teachers: Öğretmenler için
+note.history: Biliyor musunuz?
+
+ref.other_volume: "{volume}, {ref}"
+ref.equation: ({number})
+ref.number: "{word} {number}"
+ref.unnumbered: "{word} (Kısım {section})"
+ref.open: "{word} ({name})"
+
+cite.two: "{first} ve {second}"
+cite.many: "{first} vd."
+cite.ordinal: "{number}{suffix, select, other {.}}"
+cite.edition: "{ordinal} baskı."
+cite.thesis: "Doktora tezi, {school}."
+
+stmt.head: "{word} {number}"
+exercise.lean: Lean
+exercise.compute: Hesaplama
+exercise.stars: "{level, plural, =1 {★} =2 {★★} =3 {★★★} other {★★★★}}"
+answers.title: Cevaplar
+answers.of: Kısım {number}
+solution.of: "Alıştırma {number}: {what}"
+lean.name: "Lean adı: {name}"
+lean.complete: Lean'deki ispat tamamlandı.
+lean.open: Lean'deki ispat henüz tamamlanmadı.
+lean.missing: "{label} etiketinin Lean karşılığı math3-lean içinde var, ancak bu book.json kopyasında henüz yok."
+lean.more: "... (tam hâli: math3-lean, [{path}, satır {line}]({url}))"
+
+chapter.title: Bölüm {number}
+appendix.title: "Ek {letter}: {title}"
+works_cited: Kaynaklar
+concept.home: "{volume} §{section}"
+
+solutions.title: Çözümler
+solutions.intro: Bu ek, alıştırmaların çözümlerini ve ipuçlarını bölüm bölüm verir. Her birinin başlığı, kendi alıştırmasına geri dönen bir bağlantıdır.
+notation.title: Gösterimler
+notation.intro: Bu ek, ciltteki sembolleri anlamlarıyla ve her birinin ilk geçtiği kısımla birlikte listeler.
+notation.symbol: Sembol
+notation.meaning: Anlam
+notation.section: Kısım
+notation.chapter: Bölüm
+notation.latin: Latin harfleri
+notation.greek: Yunan harfleri
+notation.other: Diğer semboller
+index.title: Dizin
+index.intro: Her terim, geçtiği sayfaları gösterir. Kalın yazılmış sayfa, terimin tanımlandığı yerdir.
+index.intro_epub: Her terim, geçtiği kısımlara bağlantı verir. Kalın yazılmış kısım, terimin tanımlandığı yerdir.
+index.symbols: Semboller
+index.see: bkz.
+index.see_also: ayrıca bkz.
+
+book.contents: İçindekiler
+book.cover: Kapak
+book.series: Math 3.0
+book.volume: Cilt {code}
+book.edition: Sürüm {version}
+book.draft: Taslak
+book.copyright: "Telif hakkı © {year} {author}. Bu kitap {license} lisansı altındadır. Bu lisansın koşulları içinde kitabı kopyalayabilir, değiştirebilir, arkadaşlarınızla, çalışma grubunuzla ve sınıfınızla paylaşabilirsiniz."
+book.line: "{series}, {volume}: {title}. {edition}."
+book.built: "{version} sürümünün kaynağından {date} tarihinde oluşturuldu."
+book.prerequisites: "Bu ciltten önce: {list}."
+book.no_prerequisites: Bu cildin ön koşulu yoktur.
+figure.missing: şekil çizilmedi
+book.about: Bu kitap hakkında
+
+i18n.untranslated_mark: Çevrilmedi
+i18n.untranslated: Bu kısım henüz çevrilmedi, bu yüzden İngilizcedir.
+i18n.unreviewed: Bu çeviri bir taslaktır. Henüz bir hakem okumadı.
+i18n.incomplete: "Bu bir taslak derlemedir: {total} dosyanın {missing} tanesi henüz çevrilmedi ve İngilizcedir."
+i18n.behind: "{count, plural, other {# dosya}} İngilizce metnin daha eski bir sürümünü çeviriyor."
+
+site.home: Ana sayfa
+site.read: Oku
+site.read_title: Math 3.0'ı okuyun
+site.read_intro: Yazılmış bölümleri olan ciltler. Her bölüm web'de PDF'teki hâliyle yer alır. Çözümler ve Lean ifadeleri yerinde açılır.
+site.contents: İçindekiler
+site.in_chapter: Bu bölümde
+site.of_chapter: "Bölüm {num}, {part}"
+site.previous: Önceki
+site.next: Sonraki
+site.pager: Önceki ve sonraki sayfa
+site.source: Kaynak
+site.page_source: Bu sayfanın kaynağı
+site.pdf: PDF
+site.epub: EPUB
+site.built: "math3-handbook {commit} sürümünden {date} tarihinde oluşturuldu."
+site.built_from: "{repo} deposundan oluşturuldu."
+site.translated: "Bu cildin {total} dosyasından {done} tanesi çevrildi. Gerisi İngilizce."
+site.skip: İçeriğe geç
+site.dark: Koyu
+site.home_label: Math 3.0, ana sayfa
+site.breadcrumbs: Sayfa yolu
+site.languages: Diller
+site.byline: "Yazar: {author}."
+site.licence: "Metin ve şekiller: CC BY-NC-SA 4.0."
+site.start: Okumaya başlayın
+site.status_complete: "Tamamlandı, {total} bölüm"
+site.status_draft: "{total} bölümden {done} tanesi yazıldı"
+site.status_translated: "{total} bölümden {done} tanesi çevrildi"
+site.files: İndir
+site.files_draft: "Şimdiye kadar yazılan bölümlerle bir taslak indirin:"
+site.no_files: PDF ve EPUB bir sonraki sürümle gelecek.
+site.read_in_english: İngilizce okuyun
+site.shelf_level: "{shelf}, {level}"
+level.elementary: İlkokul
+level.middle: Ortaokul
+level.high: Lise
+level.undergraduate: Lisans
+level.graduate: Lisansüstü
+level.research: Araştırma
+shelf.S: Okul
+shelf.F: Temeller
+shelf.A: Cebir
+shelf.N: Analiz
+shelf.G: Geometri ve topoloji
+shelf.T: Sayılar teorisi
+shelf.D: Ayrık matematik
+shelf.P: Olasılık ve istatistik
+shelf.C: Hesaplama ve uygulamalar
+shelf.X: Öncü konular
+site.font: libertinus-serif-regular

@@ -3130,6 +3130,7 @@
   term:
     en: variable
     vi: biến
+    tr: değişken
   forms:
     en: [variables]
   home: S11/01-letters/01-think-of-a-number
@@ -3138,15 +3139,18 @@
   term:
     en: expression
     vi: biểu thức
+    tr: ifade
   forms:
     en: [expressions, algebraic expression]
     vi: [biểu thức đại số]
+    tr: [cebirsel ifade]
   home: S11/01-letters/02-writing-with-letters
   prerequisites: [variable]
 - id: substitution
   term:
     en: substitute
     vi: thay số
+    tr: yerine koymak
   forms:
     en: [substitution, substituting]
   home: S11/01-letters/03-value-of-an-expression
@@ -3155,6 +3159,7 @@
   term:
     en: value of an expression
     vi: giá trị của biểu thức
+    tr: ifadenin değeri
   forms:
     en: [value of the expression, value]
   home: S11/01-letters/03-value-of-an-expression
@@ -3163,6 +3168,7 @@
   term:
     en: table of values
     vi: bảng giá trị
+    tr: değer tablosu
   forms:
     en: [tables of values]
   home: S11/01-letters/04-tables-and-patterns

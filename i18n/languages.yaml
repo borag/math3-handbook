@@ -74,3 +74,19 @@ languages:
       sans: pending
       mono: pending
     reviewer: ""
+
+  - tag: tr
+    full_tag: tr-Latn
+    folder: i18n/tr
+    url: /tr/
+    name: Türkçe
+    script: Latin
+    order: 4
+    state: active
+    plural: other
+    terminology: MEB ders kitapları, TDK yazım kuralları ve TÜBA Türkçe Bilim Terimleri Sözlüğü
+    fonts:
+      text: Libertinus Serif
+      sans: pending
+      mono: pending
+    reviewer: ""

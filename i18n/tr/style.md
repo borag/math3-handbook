@@ -1,0 +1,76 @@
+# Turkish style guide
+
+The rules for the Turkish edition of Math 3.0. They follow the spirit of [writing.md](../../docs/writing.md) and the
+principles of [languages.md](../../docs/languages.md): a translation never adds, removes or reorders content, and the
+structure check (I001) must pass.
+
+## 1. Voice
+
+- The book speaks to the reader as **siz**, from the first volume to the last: "Bu bölümde kutuyu bir harfle yazmayı
+  öğreneceksiniz."
+- Instructions use the short polite imperative in **-In**: "İfadenin değerini bulun.", "Tabloyu tamamlayın." Not
+  "-InIz" ("bulunuz"), and never the bare "sen" form ("bul").
+- Where English says "we" in a proof or a computation, Turkish uses the first person plural: "Şimdi gösterelim",
+  "buluruz".
+- Short sentences, one idea in each. Split an English sentence when Turkish word order makes it long. Do not merge
+  sentences.
+- Plain words. No filler ("şunu belirtmek gerekir ki", "aslında", "oldukça").
+
+## 2. Terms
+
+- The terms are the `tr` terms of the concept registry (`concepts/*.yaml`). A translator uses them and does not choose
+  others. A new term goes into the registry first, in its own change.
+- Sources, in this order: the MEB textbooks of the level of the volume, the spelling of TDK (Türk Dil Kurumu), and
+  TÜBA Türkçe Bilim Terimleri Sözlüğü for university and later levels.
+- One term for each concept in the whole book. Do not vary a term for style.
+- The bold term at the home of a concept is exactly the registry term, in the form that the registry gives, with Turkish
+  suffixes outside the bold where the sentence needs them: `**değişken**ler`.
+
+## 3. Numbers and mathematics
+
+- Mathematics is shared with English and stays as it is: formulas, labels, numbers in `$...$`.
+- The decimal separator is the **point** in the whole book, in formulas and in prose, so that a number reads the same
+  in a sentence and in the formula beside it. The front matter of each volume says so once.
+- Numbers in prose are written as in English, with no thousands separator inside formulas.
+- Words inside `\text{...}` are translated; the formula around them is not changed.
+
+## 4. Typography
+
+- Quotation marks are “ and ” (and ‘ ’ inside them).
+- The dashes and the ellipsis character are not used, as in English (W001).
+- Text is in Unicode NFC (I005). Use the letters ç, ğ, ı, İ, ö, ş, ü, never their look-alikes.
+- Capitals follow Turkish: i → İ, ı → I.
+- Suffixes after a number or a symbol take an apostrophe: `$n$'nin değeri`, `3'ü`. Choose the suffix by how the symbol
+  is read aloud ("n" is read "ne": `$n$'nin`; "3" is read "üç": `3'ün`).
+- A reference (`@fig:…`, `@sec:…`, `@exr:…`, `@eq:…`) never takes a suffix, because the reader prints it as a word and a
+  number that the suffix cannot follow. Write around it: "@fig:let-border içindeki", "@fig:let-opening ile gösterilen",
+  "@exr:let-diophantus ile deneyebilirsiniz".
+
+## 4a. Figures
+
+- Each figure with English labels has a file `i18n/tr/figs/<volume>/<figure>.yaml` that maps each English label to its
+  Turkish label, one line each. `mhb figs --lang tr` draws the Turkish picture from it.
+- A Turkish label is never longer than the English one. The pictures are drawn for the English lengths, and longer
+  labels overlap (the pilot found this in s11-let-opening). Prefer short forms: "2 ile çarpın" for "double",
+  "2'ye bölün" for "halve", "$n$ tutun" for "think of $n$".
+- After drawing, look at each picture before the file is committed.
+
+## 5. Front matter
+
+```yaml
+---
+title: <the title in Turkish>
+source: content/<path of the English file>
+source_hash: "<from mhb i18n status --lang tr --files>"
+translator: agent:tr-claude-2026-12
+reviewed_by: ""
+---
+```
+
+`reviewed_by` stays empty until a person who reads mathematics in Turkish has read the file. The reviewer then writes their name there, as in `reviewed_by: "Bora Gonul"`.
+
+## 6. Updates
+
+When the English file changes, its Turkish file is "behind". The update changes only the paragraphs that changed in
+English, then records the new `source_hash`. A reviewed file that changes goes back to `reviewed_by: ""` until the
+reviewer reads the changed paragraphs.
