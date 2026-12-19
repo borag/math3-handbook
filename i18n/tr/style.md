@@ -34,6 +34,27 @@ structure check (I001) must pass.
 - Numbers in prose are written as in English, with no thousands separator inside formulas.
 - Words inside `\text{...}` are translated; the formula around them is not changed.
 
+## 3a. Everyday words
+
+The same English word gets the same Turkish word in every chapter. These come from the reviewed pilot.
+
+| English | Turkish | not |
+| --- | --- | --- |
+| story | hikâye | öykü |
+| marble | bilye | misket |
+| check (a result) | kontrol edin; the noun is “kontrol” | sınayın, sınama |
+| test with a number | bir sayıyla deneyin | |
+| call the number $n$ | sayıya $n$ deyin | diyelim (the book speaks to the reader) |
+| A has 3 times as many as B | A'nın …ı B'ninkinin üç katı | A, B'nin üç katı …a sahip |
+| have (things) | A'nın … var | sahip olmak, except where no other wording works |
+| equal parts | eşit parçalar | eş parçalar |
+| a quarter, a third | dörtte bir, üçte bir | çeyrek |
+| learner | öğrenci | |
+| euro, cent | avro, sent | |
+
+Sentences follow Turkish order, not English order: “Ben'in bilye sayısı Ana'nınkinin üç katı”, not
+“Ben, Ana'nın üç katı kadar bilyeye sahip”.
+
 ## 4. Typography
 
 - Quotation marks are “ and ” (and ‘ ’ inside them).

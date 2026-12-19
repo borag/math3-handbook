@@ -3177,18 +3177,22 @@
   term:
     en: bar model
     vi: mô hình thanh
+    tr: şerit modeli
   forms:
     en: [bar models, tape diagram]
     vi: [sơ đồ băng giấy]
+    tr: [şerit diyagramı]
   home: S11/02-writing-expressions/02-bar-models
   prerequisites: [expression]
 - id: consecutive-integers
   term:
     en: consecutive integers
     vi: các số nguyên liên tiếp
+    tr: ardışık tam sayılar
   forms:
     en: [consecutive]
     vi: [số nguyên liên tiếp]
+    tr: [ardışık]
   home: S11/02-writing-expressions/04-even-odd-consecutive
   prerequisites: [expression]
 - id: term
