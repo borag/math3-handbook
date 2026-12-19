@@ -1,5 +1,5 @@
 ---
-title: Kesirler ve parantezler içeren denklemler
+title: Kesirli ve parantezli denklemler
 source: content/S11-expressions-and-equations/08-fractions-brackets/index.md
 source_hash: "b73c8fae"
 translator: agent:tr-kimi-k3.1-pro-2026-12
