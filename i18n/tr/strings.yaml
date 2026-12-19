@@ -93,7 +93,7 @@ book.about: Bu kitap hakkında
 
 i18n.untranslated_mark: Çevrilmedi
 i18n.untranslated: Bu kısım henüz çevrilmedi, bu yüzden İngilizcedir.
-i18n.unreviewed: Bu çeviri bir taslaktır. Henüz bir hakem okumadı.
+i18n.unreviewed: Bu çeviri bir taslaktır; henüz gözden geçirilmedi.
 i18n.incomplete: "Bu bir taslak derlemedir: {total} dosyanın {missing} tanesi henüz çevrilmedi ve İngilizcedir."
 i18n.behind: "{count, plural, other {# dosya}} İngilizce metnin daha eski bir sürümünü çeviriyor."
 
