@@ -6,7 +6,7 @@ translator: agent:tr-claude-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Bir arkadaşınızla deneyebileceğiniz bir oyun var. Arkadaşınızdan bir sayı tutmasını ve bu sayıyı kimseye söylememesini isteyin. Sonra sayıyı iki katına çıkarmasını, 6 eklemesini, sonucu yarıya bölmesini ve ilk tuttuğu sayıyı çıkarmasını isteyin. Şimdi cevabı söyleyin: 3. Onun sayısını bilmiyorsunuz ama cevabı biliyorsunuz. @fig:let-opening, gizli sayının yerine bir kutu koyarak oyunun neden işe yaradığını gösteriyor.
+Bir arkadaşınızla deneyebileceğiniz bir oyun var. Arkadaşınızdan bir sayı tutmasını ve bu sayıyı kimseye söylememesini isteyin. Sonra sayıyı iki katına çıkarmasını, 6 eklemesini, sonucu yarıya bölmesini ve ilk tuttuğu sayıyı çıkarmasını isteyin. Şimdi cevabı söyleyin: 3. Onun sayısını bilmiyorsunuz ama cevabı biliyorsunuz. @fig:let-opening, gizli sayının yerine bir kutu koyarak oyunun neden işe yaradığını gösteriyor. (test)
 
 ::: figure fig:let-opening {fig=s11-let-opening width=0.9}
 “Bir sayı tutun” oyunu resimlerle. Kutu gizli sayı $n$'yi tutar ve her küçük kare 1'dir. Son adımdan sonra yalnızca üç kare kalır, bu yüzden kutudaki her sayı için cevap 3'tür.
