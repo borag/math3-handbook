@@ -1,0 +1,13 @@
+# The labels of figs/S11/s11-ine-moves-table.py in Turkish.
+'move': 'hamle'
+'left': 'sol'
+'sign': 'işaret'
+'right': 'sağ'
+'start': 'başlangıç'
+'add $3$': '$3$ ekle'
+'take away $7$': '$7$ çıkar'
+'multiply by $3$': '$3$ ile çarp'
+'divide by $2$': '$2$''ye böl'
+'multiply by $-1$': '$-1$ ile çarp'
+'multiply by $-3$': '$-3$ ile çarp'
+'divide by $-2$': '$-2$''ye böl'
