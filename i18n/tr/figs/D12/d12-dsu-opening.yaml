@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-dsu-opening.py in Turkish.
+'$\text{unions } (10^6)$': '$\text{birleştirme } (10^6)$'
+'compression only': 'yalnız sıkıştırma'
+'union by rank only': 'yalnız ranka göre'
+'both rules': 'iki kural'
+'mean nodes on a find path': 'bulma yolunda ort. düğüm'

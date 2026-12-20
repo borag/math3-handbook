@@ -1,0 +1,10 @@
+# The labels of figs/P3/p3-pexp-modes.py in Turkish.
+'almost surely': 'h.h.k.'
+'in $L^p$': '$L^p$''de'
+'in probability': 'olasılıkta'
+'in law': 'dağılımda'
+'back along a subsequence (typewriter)': 'alt dizi boyunca geri (daktilo)'
+'back if uniformly integrable (spikes)': 'düzgün integr. ise geri (sivri uçlar)'
+'back if the limit is a constant (flip)': 'limit sabitse geri (ters çevirme)'
+'fails: spikes': 'yok: sivri uçlar'
+'fails: typewriter': 'yok: daktilo'

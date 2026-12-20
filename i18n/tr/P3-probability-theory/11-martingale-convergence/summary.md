@@ -1,0 +1,35 @@
+---
+title: Özet
+source: content/P3-probability-theory/11-martingale-convergence/summary.md
+source_hash: "b43b95d5"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+- Pólya torbasında kırmızı topların oranı bir martingaldir. Bu oran her çalıştırmada beta dağılımlı rastgele bir limite yakınsar (@prop:mconv-polya).
+- Yakınsamayan bir yol, uç noktaları rasyonel olan bir aralığı sonsuz kez yukarı doğru geçer. Yukarı geçiş eşitsizliği, bir alt martingalin yukarı geçişlerinin ortalama sayısını sınırlar (@thm:mconv-upcrossing).
+- $L^1$ içinde sınırlı bir alt martingal, integrallenebilir bir limite hemen hemen kesin yakınsar (@thm:mconv-doob). Negatif olmayan her üst martingal de öyle yakınsar (@prop:mconv-supermartingale). Yakınsama $L^1$ içinde geçerli olmak zorunda değildir (@prop:mconv-not-l1). $m \le 1$ ve $p_1 < 1$ olan bir dallanma süreci tükenir ve $Z_n / m^n$ yakınsar (@prop:mconv-branching).
+- Bir martingal için düzgün integrallenebilirlik, $L^1$ içinde yakınsama ve integrallenebilir bir değişkenle kapalı olma birbirine denktir (@thm:mconv-ui). $p > 1$ için $L^p$ içinde sınırlı olmak, $L^p$ içinde yakınsama verir (@prop:mconv-lp). Durdurulmuş martingal düzgün integrallenebilir olduğunda isteğe bağlı durdurma geçerlidir (@prop:mconv-ui-stopping).
+- Hemen hemen kesin olarak ve $L^1$ içinde $\mathbb{E}[X \mid \mathcal{F}_n] \to \mathbb{E}[X \mid \mathcal{F}_\infty]$ olur (@thm:mconv-levy-upward). İntegrallenebilir bir fonksiyonun ikili ortalamaları ona yakınsar (@prop:mconv-dyadic) ve $\mathbb{P}(A \mid \mathcal{F}_n) \to 1_A$ olur (@prop:mconv-levy-01). Bu sonuç Kolmogorov 0-1 yasasını içerir.
+- Geriye doğru bir martingal hiçbir koşul olmadan yakınsar (@thm:mconv-backward). Bu, ortalaması sonlu bağımsız ve aynı dağılımlı değişkenler için güçlü yasayı da $L^1$ içinde verir (@prop:mconv-slln).
+- Ortalaması $1$ olan, bağımsız ve negatif olmayan çarpanların çarpımı, karekök ortalamalarının çarpımına göre ya düzgün integrallenebilirdir ya da $0$'a yakınsar (@thm:mconv-kakutani). Bu yüzden çarpanları denk olan iki çarpım dağılımı ya denktir ya da tekildir (@prop:mconv-kakutani-measures). Yoğunluklar da sonlu bölüntüler üzerindeki oranların limitleridir (@prop:mconv-radon-nikodym).
+
+## Semboller
+
+| sembol | anlam |
+| --- | --- |
+| $R_n$, $B_n$, $M_n$ | Pólya torbasındaki kırmızı ve mavi top sayıları ile kırmızı oranı |
+| $\beta_{r,b}$ | $r$ ve $b$ parametreli beta yoğunluğu |
+| $\Theta$ | dağılımı $\beta_{r,b}$ olan rastgele yanlılık |
+| $U_n[a, b]$ | $n$ anına kadar $[a, b]$ aralığının yukarı geçiş sayısı |
+| $\sigma_j$, $\tau_j$ | $j$-inci alım satımın başladığı ve bittiği anlar |
+| $H_k$, $(H \cdot X)_n$ | $k$ anındaki pozisyon ve alım satımların kazancı |
+| $X_\infty$ | bir martingalin hemen hemen kesin limiti |
+| $\mathcal{F}_\infty$ | $\sigma\big(\bigcup_n \mathcal{F}_n\big)$ σ-cebiri |
+| $\mathcal{G}_n$, $\mathcal{G}_\infty$ | azalan bir σ-cebir dizisi ve bunların kesişimi |
+| $\mathcal{D}_n$ | uzunluğu $2^{-n}$ olan dyadik aralıkların σ-cebiri |
+| $Z_n$, $m$ | bir dallanma sürecinin büyüklüğü ve ortalama çocuk sayısı |
+| $W_n$ | normlanmış dallanma süreci $Z_n / m^n$ |
+| $L_n$ | ilk $n$ koordinatın olabilirlik oranı |
+| $\xi_k$ | $g_k(X_k)$ biçiminde, ortalaması $1$ olan, $\ge 0$ bağımsız çarpanlar |
+| $\rho_k$ | $\mathbb{E}\sqrt{\xi_k}$ ortalaması ya da $\int \sqrt{g_k} \, d\mu_k$ |

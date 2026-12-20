@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-amz-ram.py in Turkish.
+'$w \text{ bits}$': '$w \text{ bit}$'
+'processor': 'işlemci'
+'compare, jump': 'karşılaştır, atla'
+'memory': 'bellek'
+'read a[3]': 'a[3]''ü oku'

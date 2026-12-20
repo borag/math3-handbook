@@ -1,0 +1,11 @@
+# The labels of figs/D12/d12-npc-landscape.py in Turkish.
+'NP-complete': 'NP-tam'
+'clique': 'klik'
+'Hamiltonian': 'Hamilton'
+'cycle': 'döngüsü'
+'subset sum': 'alt küme toplamı'
+'coNP-complete': 'coNP-tam'
+'no': 'yok:'
+'shortest paths': 'en kısa yollar'
+'primes': 'asallar'
+'factoring ?': 'çarpanlama ?'

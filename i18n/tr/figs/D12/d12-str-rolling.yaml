@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-str-rolling.py in Turkish.
+'window': 'pencere'
+'mod 11': 'mod 11'
+'pattern 828, fingerprint 3': 'örüntü 828, parmak izi 3'
+'true match: shifts 3, 7': 'gerçek eşleşme: 3, 7'
+'false match: shift 1': 'yanlış eşleşme: 1'

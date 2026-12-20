@@ -1,0 +1,5 @@
+# The labels of figs/D12/d12-str-suffix-array.py in Turkish.
+'suffix': 'sonek'
+'s = banana': 's = banana'
+'sum of lcp = 6': 'lcp toplamı 6'
+'distinct substrings: 21 - 6 = 15': 'farklı alt dizgiler: 21 - 6 = 15'

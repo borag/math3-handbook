@@ -1,0 +1,5 @@
+# The labels of figs/D12/d12-dst-opening.py in Turkish.
+'$\text{sorted keys, search tree}$': '$\text{sıralı anahtarlar, arama ağacı}$'
+'$\text{random keys, search tree: } 19$': '$\text{rastgele anahtarlar, arama ağacı: } 19$'
+'$\text{sorted keys, AVL tree: } 9$': '$\text{sıralı anahtarlar, AVL ağacı: } 9$'
+'$\text{height}$': '$\text{yükseklik}$'

@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-npc-verifier.py in Turkish.
+'instance: G and k = 4': 'örnek: G ve k = 4'
+'certificate: 1, 2, 4, 5': 'sertifika: 1, 2, 4, 5'
+'verifier V': 'doğrulayıcı V'
+'at most p(n) steps': 'en çok p(n) adım'
+'yes': 'evet'

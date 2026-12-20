@@ -1,0 +1,6 @@
+# The labels of figs/D12/d12-srt-opening.py in Turkish.
+'$\text{insertion sort}$': '$\text{eklemeli sıralama}$'
+'$\text{heapsort}$': '$\text{yığın sıralaması}$'
+'$\text{quicksort}$': '$\text{hızlı sıralama}$'
+'$\text{merge sort}$': '$\text{birleştirmeli sıralama}$'
+'$\text{comparisons}$': '$\text{karşılaştırma}$'
