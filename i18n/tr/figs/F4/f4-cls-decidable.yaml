@@ -1,0 +1,11 @@
+# The labels of figs/F4/f4-cls-decidable.py in Turkish.
+'\texttt{Nat.Prime\ 97}': '\texttt{Nat.Prime\ 97}'
+'\texttt{Nat.decidablePrime\ 97}': '\texttt{Nat.decidablePrime\ 97}'
+'\texttt{true}': '\texttt{true}'
+'search': 'arama'
+'\texttt{decide}': '\texttt{decide}'
+'\texttt{if}': '\texttt{if}'
+'then branch': 'then dalı'
+'\texttt{of\_decide\_eq\_true}': '\texttt{of\_decide\_eq\_true}'
+'a proof of \texttt{Nat.Prime\ 97}': '\texttt{Nat.Prime\ 97} ispatı'
+'no instance': 'örnek yok'

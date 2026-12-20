@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-m3l-libraries.py in Turkish.
+'Lean and Mathlib': 'Lean ve Mathlib'
+'\texttt{Math3Core}: the attribute \texttt{book}': '\texttt{Math3Core}: \texttt{book} özniteliği'
+'school volumes': 'okul ciltleri'
+'no library yet': 'henüz kütüphane yok'
+'\texttt{Exercises}': '\texttt{Exercises}'
+'\texttt{Solutions}': '\texttt{Solutions}'
+'imports the volumes': 'ciltleri içe aktarır'

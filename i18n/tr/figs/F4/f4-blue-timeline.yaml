@@ -1,0 +1,9 @@
+# The labels of figs/F4/f4-blue-timeline.py in Turkish.
+'\textbf{Grundlagen}, Automath': '\textbf{Grundlagen}, Automath'
+'\textbf{four colour theorem}, Coq': '\textbf{dört renk teoremi}, Coq'
+'\textbf{odd order theorem}, Coq': '\textbf{tek mertebe teoremi}, Coq'
+'\textbf{Kepler conjecture}, HOL Light, Isabelle': '\textbf{Kepler sanısı}, HOL Light, Isabelle'
+'\textbf{Liquid Tensor Experiment}, Lean 3': '\textbf{Liquid Tensor Experiment}, Lean 3'
+'\textbf{PFR conjecture}, Lean 4': '\textbf{PFR sanısı}, Lean 4'
+'\textbf{FLT project}, Lean 4': '\textbf{FLT projesi}, Lean 4'
+'\textbf{FLT by an AI model}, Lean 4': '\textbf{YZ modeliyle FLT}, Lean 4'

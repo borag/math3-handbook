@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-sfq-finset.py in Turkish.
+'a repeat: no Finset': 'tekrar: Finset yok'
+'one Finset: the same elements,': 'tek Finset: aynı elemanlar,'
+'no repeats, the order forgotten': 'tekrar yok, sıra unutulur'

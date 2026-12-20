@@ -1,0 +1,13 @@
+# The labels of figs/F4/f4-mlib-dot-notation.py in Turkish.
+'what you write': 'yazdığınız'
+'\texttt{h.trans\ h''}': '\texttt{h.trans\ h''}'
+'\texttt{f.ker}': '\texttt{f.ker}'
+'the head of the type of h or f': 'h ya da f tipinin başı'
+'\texttt{h\ :\ LT.lt\ a\ b}': '\texttt{h\ :\ LT.lt\ a\ b}'
+'\texttt{f\ :\ LinearMap\ (RingHom.id\ $\mathbb{R}$)\ V\ W}': '\texttt{f\ :\ LinearMap\ (RingHom.id\ $\mathbb{R}$)\ V\ W}'
+'the head and the field name': 'baş ve alan adı'
+'\texttt{LT.lt.trans}': '\texttt{LT.lt.trans}'
+'\texttt{LinearMap.ker}': '\texttt{LinearMap.ker}'
+'what Lean elaborates': 'ayrıntılandırılan'
+'\texttt{LT.lt.trans\ h\ h''}': '\texttt{LT.lt.trans\ h\ h''}'
+'\texttt{LinearMap.ker\ f}': '\texttt{LinearMap.ker\ f}'

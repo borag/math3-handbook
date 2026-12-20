@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-cenum-two-listers.py in Turkish.
+'$\text{HaltsIfEven}$': '$\text{HaltsIfEven}$'
+'$\text{HaltsIfOdd}$': '$\text{HaltsIfOdd}$'
+'$\text{stage}$': '$\text{aşama}$'
+'$\text{decide } x = 7$': '$x = 7 \text{ kararı}$'
+'$\text{answer: odd}$': '$\text{yanıt: tek}$'

@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-rgm-flowchart.py in Turkish.
+'start': 'başla'
+'yes': 'evet'
+'$\text{no, } R_1 - 1$': '$\text{hayır, } R_1 - 1$'
+'$\text{no, } R_2 - 1$': '$\text{hayır, } R_2 - 1$'
+'$\text{no, } R_3 - 1$': '$\text{hayır, } R_3 - 1$'
+'$\mathrm{halt}$': '$\mathrm{dur}$'

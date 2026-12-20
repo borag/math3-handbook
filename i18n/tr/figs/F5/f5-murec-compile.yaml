@@ -1,0 +1,13 @@
+# The labels of figs/F5/f5-murec-compile.py in Turkish.
+'line of the macro program': 'makro program satırı'
+'instructions': 'komutlar'
+'share of the 583 instructions': '583 komut içindeki payı'
+'$1 \text{ to } 23$': '$1, \ldots, 23$'
+'$25 \text{ to } 571$': '$25, \ldots, 571$'
+'$574 \text{ to } 582$': '$574, \ldots, 582$'
+'$5\quad \mathrm{goto}\ 2$': '$5\quad \mathrm{goto}\ 2$'
+'Line 3 calls the step, whose program itself calls the program for addition.': 'Satır 3 adımı çağırır; adımın programı da toplama programını çağırır.'
+'$2\quad \mathrm{dec}(2, 6)$': '$2\quad \mathrm{dec}(2, 6)$'
+'$4\quad \mathrm{inc}(3)$': '$4\quad \mathrm{inc}(3)$'
+'$6\quad \mathrm{copy}(4, 0)$': '$6\quad \mathrm{copy}(4, 0)$'
+'$7\quad \mathrm{halt}$': '$7\quad \mathrm{halt}$'

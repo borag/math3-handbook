@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-blue-colours.py in Turkish.
+'\textbf{waits}': '\textbf{bekler}'
+'a node that it uses': 'kullandığı bir düğüm'
+'is not proved': 'ispatlı değil'
+'\textbf{ready}': '\textbf{hazır}'
+'all nodes that it uses': 'kullandığı her düğüm'
+'are proved': 'ispatlı'
+'\textbf{stated}': '\textbf{yazılı}'
+'statement in Lean,': 'önermesi Lean''de,'
+'not ready': 'hazır değil'
+'\textbf{proved}': '\textbf{ispatlı}'
+'proof in Lean': 'ispatı Lean''de'

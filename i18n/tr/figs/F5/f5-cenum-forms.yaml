@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-cenum-forms.py in Turkish.
+'$3.\ A = \emptyset \text{ or } A = \operatorname{ran} f, \ f \text{ total}$': '$3.\ A = \emptyset \text{ veya } A = \operatorname{ran} f, \ f \text{ tam}$'
+'$\text{Kleene''s } T$': '$\text{Kleene } T$'
+'$\text{total is partial}$': '$\text{tam olan kısmidir}$'
+'$\text{search over } (u, t)$': '$(u, t) \text{ üzerinde ara}$'

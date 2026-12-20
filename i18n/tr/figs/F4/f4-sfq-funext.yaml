@@ -1,0 +1,7 @@
+# The labels of figs/F4/f4-sfq-funext.py in Turkish.
+'\texttt{fun\ x\ =>\ 0\ +\ x}': '\texttt{fun\ x\ =>\ 0\ +\ x}'
+'\texttt{fun\ x\ =>\ x}': '\texttt{fun\ x\ =>\ x}'
+'not equal by rfl': 'rfl: eşit değil'
+'value': 'değer'
+'\texttt{funext}': '\texttt{funext}'
+'one function': 'tek fonksiyon'

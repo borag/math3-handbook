@@ -1,0 +1,13 @@
+# The labels of figs/F5/f5-cenum-quine.py in Turkish.
+'the template $s$': '$s$ şablonu'
+'the output of \texttt{Quine()}': '\texttt{Quine()} çıktısı'
+'\texttt{package\ ce}': '\texttt{package\ ce}'
+'\texttt{import\ "fmt"}': '\texttt{import\ "fmt"}'
+'\texttt{func\ Quine()\ string\ \{}': '\texttt{func\ Quine()\ string\ \{}'
+'\texttt{\ \ \ \ s\ :=\ }\textcolor{accent}{\texttt{\%q}}': '\texttt{\ \ \ \ s\ :=\ }\textcolor{accent}{\texttt{\%q}}'
+'\texttt{\ \ \ \ return\ fmt.Sprintf(s,\ s)}': '\texttt{\ \ \ \ return\ fmt.Sprintf(s,\ s)}'
+'\texttt{"package\ ce\textbackslash{}n\textbackslash{}nimport\ \textbackslash{}"fmt\textbackslash{}"\textbackslash{}n\textbackslash{}nf}': '\texttt{"package\ ce\textbackslash{}n\textbackslash{}nimport\ \textbackslash{}"fmt\textbackslash{}"\textbackslash{}n\textbackslash{}nf}'
+'\texttt{unc\ Quine()\ string\ \{\textbackslash{}n\textbackslash{}ts\ :=\ \%q\textbackslash{}n\textbackslash{}tr}': '\texttt{unc\ Quine()\ string\ \{\textbackslash{}n\textbackslash{}ts\ :=\ \%q\textbackslash{}n\textbackslash{}tr}'
+'\texttt{eturn\ fmt.Sprintf(s,\ s)\textbackslash{}n\}\textbackslash{}n"}': '\texttt{eturn\ fmt.Sprintf(s,\ s)\textbackslash{}n\}\textbackslash{}n"}'
+'\texttt{Sprintf(s, s)}': '\texttt{Sprintf(s, s)}'
+'$=$ \texttt{quine.go}, byte for byte': '$=$ \texttt{quine.go}, bayt bayt'

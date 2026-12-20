@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-cenum-rice-shapiro.py in Turkish.
+'$\mathcal{C} = \{ \psi : \psi \text{ takes the value } 0 \}$': '$\mathcal{C} = \{ \psi : \psi \text{ } 0 \text{ değerini alır} \}$'
+'$\theta = \psi \text{ on } \{0, 1, 2\}$': '$\{0, 1, 2\} \text{ üzerinde } \theta = \psi$'
+'$\theta(2) = 0, \text{ so } \theta \in \mathcal{C}$': '$\theta(2) = 0, \text{ yani } \theta \in \mathcal{C}$'

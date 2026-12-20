@@ -1,0 +1,12 @@
+# The labels of figs/F4/f4-srch-loogle-pattern.py in Turkish.
+'710 use \texttt{Real.log}': '\texttt{Real.log} içeren 710'
+'34 use all the constants': 'tüm sabitleri içeren 34'
+'step 1: constants': '1. adım: sabitler'
+'1 contains the pattern': 'kalıbı içeren 1'
+'step 2: unification': '2. adım: birleştirme'
+'pattern': 'kalıp'
+'\texttt{Real.log\ }\textcolor{accent}{\texttt{?x}}\texttt{\ $\le$\ }\textcolor{accent}{\texttt{?x}}\texttt{\ -\ 1}': '\texttt{Real.log\ }\textcolor{accent}{\texttt{?x}}\texttt{\ $\le$\ }\textcolor{accent}{\texttt{?x}}\texttt{\ -\ 1}'
+'\texttt{Real.log\ x\ $\le$\ x\ -\ 1}': '\texttt{Real.log\ x\ $\le$\ x\ -\ 1}'
+'yes, \textcolor{accent}{\texttt{?x}} := \texttt{x}': 'evet, \textcolor{accent}{\texttt{?x}} := \texttt{x}'
+'\texttt{1\ -\ x$^{-1}$\ $\le$\ Real.log\ x}': '\texttt{1\ -\ x$^{-1}$\ $\le$\ Real.log\ x}'
+'no: another form': 'yok: başka biçim'

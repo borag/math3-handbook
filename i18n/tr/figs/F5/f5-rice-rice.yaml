@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-rice-rice.py in Turkish.
+'$\text{run } P_x \text{ on } x$': '$P_x \text{, } x \text{ ile}$'
+'$\text{run } P_a \text{ on } y$': '$P_a \text{, } y \text{ ile}$'
+'$\text{halts}$': '$\text{durur}$'
+'$\text{runs forever if } x \notin K$': '$x \notin K \text{ ise hiç durmaz}$'
+'$x \in K: \ \varphi_{h(x)} = \varphi_a, \text{ so } h(x) \in A$': '$x \in K: \ \varphi_{h(x)} = \varphi_a, \text{ yani } h(x) \in A$'
+'$x \notin K: \ \varphi_{h(x)} = \varphi_u, \text{ so } h(x) \notin A$': '$x \notin K: \ \varphi_{h(x)} = \varphi_u, \text{ yani } h(x) \notin A$'

@@ -1,0 +1,10 @@
+# The labels of figs/F4/f4-auto-aesop-search.py in Turkish.
+'goal': 'hedef'
+'goal after a safe rule': 'güvenli kural sonrası'
+'goal, $p = 0.5$': 'hedef, $p = 0.5$'
+'goal, $p = 0.25$': 'hedef, $p = 0.25$'
+'safe rule': 'güvenli kural'
+'unsafe, 50\%': 'güvensiz, \%50'
+'unsafe, 25\%': 'güvensiz, \%25'
+'no rule proves it: fails': 'kural yok: başarısız'
+'proved': 'ispatlandı'

@@ -1,0 +1,10 @@
+# The labels of figs/F5/f5-cenum-recursion.py in Turkish.
+'$P_{d(x)} \text{ on } y$': '$y \text{ ile } P_{d(x)}$'
+'$\text{run } P_x \text{ on } x$': '$P_x \text{, } x \text{ ile}$'
+'$\text{run } P_z \text{ on } y$': '$P_z \text{, } y \text{ ile}$'
+'$P_v \text{ on } x$': '$x \text{ ile } P_v$'
+'$\text{output } f(d(x))$': '$\text{çıktı } f(d(x))$'
+'$e = d(v) \text{ on } y$': '$y \text{ ile } e = d(v)$'
+'$\text{run } P_v \text{ on } v$': '$P_v \text{, } v \text{ ile}$'
+'$\text{run } P_{f(e)} \text{ on } y$': '$P_{f(e)} \text{, } y \text{ ile}$'
+'$\text{so } \varphi_e = \varphi_{f(e)}$': '$\text{yani } \varphi_e = \varphi_{f(e)}$'

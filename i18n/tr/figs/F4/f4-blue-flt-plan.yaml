@@ -1,0 +1,13 @@
+# The labels of figs/F4/f4-blue-flt-plan.py in Turkish.
+'FLT': 'FLT'
+'prime $p \ge 5$': 'asal $p \ge 5$'
+'Frey package': 'Frey paketi'
+'no Frey package': 'Frey paketi yok'
+'irreducible': 'indirgenemez'
+'reducible': 'indirgenebilir'
+'hardly ramified': 'çok az dallanmış'
+'h.\,r.\ $\Rightarrow$ reducible': 'ç.\,a.\,d.\ $\Rightarrow$ indirgenebilir'
+'Frey curve': 'Frey eğrisi'
+'lift': 'yükseltme'
+'family': 'aile'
+'3-adic case': '3-sel durum'

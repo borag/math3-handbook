@@ -1,0 +1,11 @@
+# The labels of figs/F5/f5-turm-multitape.py in Turkish.
+'$\text{tape }1$': '$\text{şerit }1$'
+'$\text{tape }2$': '$\text{şerit }2$'
+'$\text{tape }3$': '$\text{şerit }3$'
+'$\text{as one tape}$': '$\text{tek şeritte}$'
+'$\text{symbols of tape }1$': '$\text{şerit }1\text{ simgeleri}$'
+'$\text{head of tape }1$': '$\text{şerit }1\text{ kafası}$'
+'$\text{symbols of tape }2$': '$\text{şerit }2\text{ simgeleri}$'
+'$\text{head of tape }2$': '$\text{şerit }2\text{ kafası}$'
+'$\text{symbols of tape }3$': '$\text{şerit }3\text{ simgeleri}$'
+'$\text{head of tape }3$': '$\text{şerit }3\text{ kafası}$'

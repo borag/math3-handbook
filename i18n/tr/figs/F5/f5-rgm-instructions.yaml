@@ -1,0 +1,5 @@
+# The labels of figs/F5/f5-rgm-instructions.py in Turkish.
+'stop': 'dur'
+'$\mathrm{inc}(r)$': '$\mathrm{inc}(r)$'
+'$\mathrm{dec}(r, k)$': '$\mathrm{dec}(r, k)$'
+'$\mathrm{halt}$': '$\mathrm{halt}$'

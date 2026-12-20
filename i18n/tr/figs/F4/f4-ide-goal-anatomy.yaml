@@ -1,0 +1,10 @@
+# The labels of figs/F4/f4-ide-goal-anatomy.py in Turkish.
+'\texttt{case\ h}': '\texttt{case\ h}'
+'the case name': 'durum adı'
+'variables and their types': 'değişkenler ve tipleri'
+'\texttt{ha\ :\ m\ =\ a\ +\ a}': '\texttt{ha\ :\ m\ =\ a\ +\ a}'
+'hypotheses: a name and a statement': 'hipotezler: bir ad ve bir önerme'
+'\texttt{hb\ :\ n\ =\ b\ +\ b}': '\texttt{hb\ :\ n\ =\ b\ +\ b}'
+'the target: what is left to prove': 'amaç: ispatlanması kalan'
+'you may use': 'kullanabilirsiniz'
+'you must prove': 'ispatlamanız gereken'

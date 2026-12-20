@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-typ-opening.py in Turkish.
+'\textbf{set theory}': '\textbf{küme teorisi}'
+'\textbf{type theory}': '\textbf{tip teorisi}'
+'$3 \in \mathbb{N}$, a statement': '$3 \in \mathbb{N}$, bir önerme'
+'a number and its type': 'bir sayı ve tipi'
+'a proof and its statement': 'bir ispat ve önermesi'

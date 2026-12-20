@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-halt-diagonal.py in Turkish.
+'input $e$': 'girdi $e$'
+'decider: does $P_e$ halt on $e$?': '$P_e$, $e$ ile durur mu?'
+'yes': 'evet'
+'Loop: never halt': 'Döngü: hiç durma'
+'no': 'hayır'
+'halt with output $0$': '$0$ çıktısıyla dur'
+'on $d$, yes: $P_d$ halts on $d$, but $D$ loops': '$d$ ile evet: $P_d$, $d$ ile durur ama $D$ döner'
+'on $d$, no: $P_d$ does not halt on $d$, but $D$ halts': '$d$ ile hayır: $P_d$, $d$ ile durmaz ama $D$ durur'

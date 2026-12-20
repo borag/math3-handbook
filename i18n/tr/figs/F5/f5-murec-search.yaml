@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-murec-search.py in Turkish.
+'the first 0: the search stops, the value is 3': 'ilk 0: arama durur, değer 3'
+'the search waits at y = 1 for ever:': 'arama y = 1''de sonsuza dek bekler:'
+'the value is undefined, although f(x, 2) = 0': 'f(x, 2) = 0 olsa da değer tanımsız'

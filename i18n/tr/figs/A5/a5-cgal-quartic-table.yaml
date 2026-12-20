@@ -1,0 +1,9 @@
+# The labels of figs/A5/a5-cgal-quartic-table.py in Turkish.
+'$f\text{ irreducible};\ R,\ \Delta$': '$f\text{ indirgenemez};\ R,\ \Delta$'
+'$\text{no rational root of }R$': '$R\text{: rasyonel kök yok}$'
+'$\text{3 rational roots of }R$': '$R\text{: 3 rasyonel kök}$'
+'$\text{1 rational root of }R$': '$R\text{: 1 rasyonel kök}$'
+'$\Delta\text{ not a square}$': '$\Delta\text{ kare değil}$'
+'$\Delta\text{ a square}$': '$\Delta\text{ kare}$'
+'$f\text{ factors over }\mathbb{Q}(\sqrt{\Delta})$': '$f,\ \mathbb{Q}(\sqrt{\Delta})\text{''da indirgenebilir}$'
+'$\text{otherwise}$': '$\text{aksi hâlde}$'

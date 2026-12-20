@@ -1,0 +1,6 @@
+# The labels of figs/F5/f5-turm-machine.py in Turkish.
+'$\text{state } \mathit{right}$': '$\text{durum } \mathit{right}$'
+'tape: cells without end, all but finitely many blank': 'şerit: sonsuz hücre dizisi, sonlu tanesi dışında boş'
+'head: reads and writes one cell': 'kafa: bir hücreyi okur ve yazar'
+'finite control: one of finitely many states;': 'sonlu denetim: sonlu sayıda durumdan biri;'
+'a step reads, writes, moves L or R, changes state': 'adım: okur, yazar, L/R gider, durumu değiştirir'

@@ -1,0 +1,31 @@
+---
+title: Testin cevapları
+source: content/A5-galois-theory/99-back/01-a5-answers.md
+source_hash: "fdb20414"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+## Hazır mısınız?
+
+Bunlar, kitabın başındaki @sec:a5-are-you-ready kısmındaki testin cevaplarıdır. Her cevabın ardından parantez içinde, becerinin öğretildiği A3, A4 veya A2 kısmı belirtilir. Bir soruyu yanlış yaptıysanız o kısmı okuyun, sonra soruyu yeniden çözün.
+
+1. $(1\,2)$ ve $(3\,4\,5)$ devirleri ayrıktır, bu yüzden $\sigma$'nın mertebesi uzunluklarının en küçük ortak katıdır: $\operatorname{lcm}(2, 3) = 6$. Bir transpozisyon tek, bir 3-devir çift permütasyondur, bu yüzden $\sigma$ tek permütasyondur ve işareti $-1$'dir. (A3, Kısım 6.1 ve 6.3.)
+2. İşaret, $S_n$'den çarpma altında $\{1, -1\}$ grubuna giden örten bir homomorfizmadır ve çekirdeği $A_n$'dir. Bir çekirdek normal alt gruptur. Birinci izomorfizma teoremi $S_n/A_n \cong \{1, -1\}$ verir. Bu, mertebesi 2 olan devirli bir gruptur, bu yüzden $A_n$'nin indeksi 2'dir. (A3, Kısım 3.5, 6.3 ve 6.5.)
+3. $\mathbb{Z}/12$ grubunun, 12'yi bölen her $d$ mertebesi için bir alt grubu vardır: $\{0\}$, mertebesi 2 olan $\langle 6 \rangle$, mertebesi 3 olan $\langle 4 \rangle$, mertebesi 4 olan $\langle 3 \rangle$, mertebesi 6 olan $\langle 2 \rangle$ ve grubun kendisi. Bunlardan biri ancak ve ancak ikincisinin mertebesi birincisinin mertebesini bölüyorsa ötekini içerir. Bu yüzden kafesin biçimi 12'nin bölenlerinin biçimidir: en altta $\{0\}$, onun üstünde $\langle 6 \rangle$ ve $\langle 4 \rangle$, sonra $\langle 6 \rangle$'nın üstünde $\langle 3 \rangle$, ikisinin de üstünde $\langle 2 \rangle$ ve en üstte grubun kendisi. (A3, Kısım 2.2 ve 2.7.)
+4. Her sayı 4'e gönderilebilir, bu yüzden 4'ün yörüngesi $\{1, 2, 3, 4\}$'tür. Sabitleyen, 4'ü sabit bırakan permütasyonların kümesidir. Bu küme, 6 elemanlı bir $S_3$ kopyasıdır. Yörünge-sabitleyen teoremi $|S_4| = 4 \cdot 6 = 24$ der ve bu doğrudur. (A3, Kısım 4.2 ve 4.3.)
+5. $|S_4| = 24 = 2^3 \cdot 3$, bu yüzden bir Sylow 2-alt grubunun mertebesi 8'dir. Sylow'un üçüncü teoremine göre bunların sayısı 3'ü böler ve tektir, yani 1 ya da 3'tür. Sayı 1 olsaydı, bu alt grup mertebesi 2'nin kuvveti olan her elemanı içerirdi. Bunlar 6 transpozisyon, iki ayrık transpozisyonun 3 çarpımı ve uzunluğu 4 olan 6 devirdir. Birim elemanla birlikte bu 16 eleman eder ve 8'den fazladır. Demek ki 3 tane vardır. Bunlar $D_4$'ün üç kopyasıdır. Her biri, 1, 2, 3 ve 4'ü bir karenin köşelerine yerleştirmenin bir yoluna karşılık gelir. (A3, Kısım 5.3.)
+6. $S_4 \supset A_4 \supset V_4 \supset \{e\}$ zincirinde her grup bir öncekinde normaldir ve bölümlerin mertebeleri 2, 3 ve 4'tür. Mertebesi 2 ve 3 olan gruplar devirlidir ve $V_4$ değişmelidir, bu yüzden üç bölümün üçü de değişmelidir ve $S_4$ çözülebilirdir. A3, $S_n$'nin ancak ve ancak $n \le 4$ olduğunda çözülebilir olduğunu ispatlar, bu yüzden $S_5$ çözülebilir değildir. (A3, Kısım 6.5 ve 10.1.)
+7. $f$'yi $f(i)$'ye gönderen $\mathbb{Z}[x] \to \mathbb{Z}[i]$ dönüşümü bir halka homomorfizmasıdır ve örtendir, çünkü $a + bx$, $a + bi$'ye gider. $x^2 + 1$ polinomu moniktir, bu yüzden her $f$ ona bölünebilir: $a$ ve $b$ tam sayı olmak üzere $f = (x^2 + 1)q + a + bx$. O zaman $f(i) = a + bi$ olur ve bu yalnızca $a = b = 0$ iken $0$'dır. Demek ki çekirdek $(x^2 + 1)$'dir ve birinci izomorfizma teoremi $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$ verir. (A4, Kısım 2.2 ve 5.2.)
+8. $x^2 + x + 1$ polinomunun derecesi 2'dir ve $\mathbb{F}_2$'de kökü yoktur, çünkü $0$ ve $1$'deki değerlerinin ikisi de $1$'dir. Bu yüzden indirgenemezdir ve bölüm bir cisimdir. Elemanları $0$, $1$, $\alpha$ ve $\alpha + 1$'dir. $\alpha^2 = \alpha + 1$ eşitliğinden $\alpha \cdot \alpha = \alpha + 1$, $\alpha(\alpha + 1) = \alpha^2 + \alpha = 1$ ve $(\alpha + 1)^2 = \alpha^2 + 1 = \alpha$ elde ederiz. (A4, Kısım 2.6 ve 6.1.)
+9. $x^2 - 2$ polinomunun rasyonel kökü yoktur, çünkü $\sqrt2$ irrasyoneldir. Bu yüzden $\mathbb{Q}$ üzerinde indirgenemezdir ve $(x^2 - 2)$ maksimaldir. $x^2 - 1 = (x - 1)(x + 1)$ olduğundan, $x - 1$ ve $x + 1$'in sınıfları $\mathbb{Q}[x]/(x^2 - 1)$ içinde sıfırdan farklı sıfır bölenlerdir. Bu halka bir cisim değildir ve $(x^2 - 1)$ maksimal değildir. (A4, Kısım 2.4 ve 2.6.)
+10. $p = 5$ ile Eisenstein ölçütünü kullanın: 5 asalı baştaki katsayıdan sonra gelen $-10$ ve $5$ katsayılarını böler, baştaki 1 katsayısını bölmez ve $25$ sabit terim $5$'i bölmez. (A4, Kısım 6.3.)
+11. $x^6 - 1 = x^2(x^4 - 1) + (x^2 - 1)$ ve $x^4 - 1 = (x^2 + 1)(x^2 - 1)$ olup kalan $0$'dır. Demek ki en büyük ortak bölen $x^2 - 1$'dir. (A4, Kısım 4.3 ve 5.2.)
+12. Binom teoremine göre $(a + b)^p = \sum_{k=0}^{p} \binom{p}{k} a^k b^{p-k}$. $0 < k < p$ için $p$ asalı $\binom{p}{k} = \frac{p!}{k!(p-k)!}$ sayısını böler, çünkü payı böler, paydayı bölmez. Bu yüzden o terimler $R$'de $0$'dır. Yalnızca $a^p + b^p$ kalır. $\mathbb{F}_p$'de $a \mapsto a^p$ dönüşümü toplamayı korur, bu yüzden tümevarımla $(1 + \dots + 1)^p = 1 + \dots + 1$ olur ve $\mathbb{F}_p$'nin her elemanı birlerin toplamıdır. Böylece $a^p = a$ olur. (A4, Kısım 3.4.)
+13. İkinci dereceden bir polinom ancak ve ancak kökü yoksa indirgenemezdir. $0$, $1$ ve $2$'deki değerleri kontrol edince üç polinom kalır: $x^2 + 1$, $x^2 + x + 2$ ve $x^2 + 2x + 2$. Bu, $(3^2 - 3)/2 = 3$ sayımıyla uyuşur. (A4, Kısım 6.1 ve 6.4.)
+14. Kule yasasına göre $12 = [L : K][K : F] = 3[L : K]$, bu yüzden $[L : K] = 4$. $a + b\sqrt2$ sayıları $\mathbb{Q}(\sqrt2)$'nin tamamıdır, bu yüzden $1$ ve $\sqrt2$ onu gerer. $b \ne 0$ olmak üzere $a + b\sqrt2 = 0$ olsaydı $\sqrt2 = -a/b$ rasyonel olurdu ve bu yanlıştır. Bu yüzden $b = 0$, sonra $a = 0$ olur ve $1$ ile $\sqrt2$ doğrusal bağımsızdır. (A2, Kısım 1.1 ve 1.7.)
+15. $x^3 + a_2x^2 + a_1x + a_0$ polinomunun eşlik matrisinin köşegenin altında birler vardır ve son sütunu $-a_0, -a_1, -a_2$'dir. $x^3 - 2$ için matris şudur:
+$$C = \begin{bmatrix} 0 & 0 & 2 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{bmatrix}.$$
+O zaman şu elde edilir:
+$$xI - C = \begin{bmatrix} x & 0 & -2 \\ -1 & x & 0 \\ 0 & -1 & x \end{bmatrix},$$
+ve determinantı ilk satır boyunca açınca $x \cdot x^2 + (-2) \cdot \big((-1)(-1) - x \cdot 0\big) = x^3 - 2$ elde edilir. Bir eşlik matrisinin karakteristik polinomu her zaman polinomun kendisidir. (A2, Kısım 7.2.)

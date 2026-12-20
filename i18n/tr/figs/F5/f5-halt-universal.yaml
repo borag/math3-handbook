@@ -1,0 +1,7 @@
+# The labels of figs/F5/f5-halt-universal.py in Turkish.
+'yes': 'evet'
+'$\text{return } R_0$': '$R_0 \text{ döndür}$'
+'no': 'hayır'
+'$c\ \text{odd}?$': '$c\ \text{tek mi}?$'
+'$\mathrm{inc}(r)\colon\ G \leftarrow G \cdot p_{r+1},\ \ell \leftarrow \ell + 1$': '$\mathrm{inc}(r)\colon\ G \leftarrow G \cdot p_{r+1},\ \ell \leftarrow \ell + 1$'
+'$\mathrm{dec}(r, j)\colon\ G \leftarrow G / p_{r+1},\ \ell \leftarrow \ell + 1$': '$\mathrm{dec}(r, j)\colon\ G \leftarrow G / p_{r+1},\ \ell \leftarrow \ell + 1$'

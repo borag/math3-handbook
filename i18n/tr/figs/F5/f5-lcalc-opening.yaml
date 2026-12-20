@@ -1,0 +1,11 @@
+# The labels of figs/F5/f5-lcalc-opening.py in Turkish.
+'register programs': 'yazmaç programları'
+'Turing machines': 'Turing makineleri'
+'partial recursive functions': 'kısmi özyinelemeli fonk.'
+'λ-calculus': 'λ-hesabı'
+'Chapter 2: the registers on a tape': 'Bölüm 2: şeritte yazmaçlar'
+'Chapter 2: the tape in registers': 'Bölüm 2: yazmaçlarda şerit'
+'compiler': 'derleyici'
+'normal form': 'normal biçim'
+'a term for each function': 'her fonksiyona bir terim'
+'a search for the normal form': 'normal biçimi arama'
