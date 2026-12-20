@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-fnd-soundness-step.py in Turkish.
+'$\mathfrak{A} \models \varphi [s(x \mid a)] \text{ for each } a$': '$\text{her } a \text{ için } \mathfrak{A} \models \varphi [s(x \mid a)]$'
+'$\text{coincidence}$': '$\text{çakışma}$'
+'$\text{induction}$': '$\text{tümevarım}$'
+'$\text{clause for } \forall$': '$\forall \text{ maddesi}$'

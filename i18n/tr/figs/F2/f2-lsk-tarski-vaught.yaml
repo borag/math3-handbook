@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-lsk-tarski-vaught.py in Turkish.
+'witnesses of': 'tanıklar:'
+'$\text{one witness in } A\text{: the test passes}$': '$A \text{ içinde bir tanık: test geçer}$'
+'$\text{no witness in } \mathbb{N}\text{: the test fails}$': '$\mathbb{N} \text{ içinde tanık yok: test kalır}$'

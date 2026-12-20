@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-henk-enumeration.py in Turkish.
+'list': 'liste'
+'step': 'adım'
+'skipped': 'atlandı'
+'$\text{with } P(a), \neg P(b)\text{: } \bot$': '$P(a), \neg P(b) \text{ ile: } \bot$'
+'added': 'eklendi'
+'${\forall}\mathrm{E} \text{ with } b$': '$b \text{ ile } {\forall}\mathrm{E}$'
+'$\text{witness } d\text{: } d = a$': '$d \text{ tanığı: } d = a$'

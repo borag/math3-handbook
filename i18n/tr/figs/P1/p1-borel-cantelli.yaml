@@ -1,0 +1,4 @@
+# The labels of figs/P1/p1-borel-cantelli.py in Turkish.
+'toss $n$': 'atış $n$'
+'(a)~$\mathbb{P}(\text{head}) = 1/n^2$': '(a)~$\mathbb{P}(\text{tura}) = 1/n^2$'
+'(b)~$\mathbb{P}(\text{head}) = 1/n$': '(b)~$\mathbb{P}(\text{tura}) = 1/n$'

@@ -1,0 +1,12 @@
+# The labels of figs/F2/f2-henk-listing.py in Turkish.
+'strings in order': 'sırayla dizgiler'
+'checker of Chapter 6': 'Bölüm 6 denetleyicisi'
+'derivation, no open assumptions?': 'türetim mi, açık varsayım yok mu?'
+'print its conclusion': 'sonucunu yaz'
+'$\text{yes}$': '$\text{evet}$'
+'$\text{no}$': '$\text{hayır}$'
+'reject; next string': 'reddet; sonraki'
+'$\sigma \text{ valid}$': '$\sigma \text{ geçerli}$'
+'printed at some step': 'bir adımda yazılır'
+'$\sigma \text{ not valid}$': '$\sigma \text{ geçerli değil}$'
+'never printed': 'hiç yazılmaz'

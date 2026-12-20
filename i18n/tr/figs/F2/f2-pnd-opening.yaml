@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-pnd-opening.py in Turkish.
+'$1.\ \text{Assume } p \to q.$': '$1.\ p \to q \text{ olsun.}$'
+'$2.\ \text{Assume } \neg q.$': '$2.\ \neg q \text{ olsun.}$'
+'$3.\ \text{Suppose } p. \text{ Then } q \text{ by modus ponens.}$': '$3.\ p \text{ olsun. Modus ponens ile } q.$'
+'$4.\ \text{This contradicts } \neg q.$': '$4.\ \text{Bu, } \neg q \text{ ile çelişir.}$'
+'$5.\ \text{So } p \text{ is false: } \neg p.$': '$5.\ \text{Yani } p \text{ yanlış: } \neg p.$'
+'$6.\ \text{We showed } \neg q \to \neg p.$': '$6.\ \neg q \to \neg p \text{ gösterildi.}$'
+'$7.\ \text{Hence } (p \to q) \to (\neg q \to \neg p).$': '$7.\ \text{Yani } (p \to q) \to (\neg q \to \neg p).$'

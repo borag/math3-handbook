@@ -1,0 +1,7 @@
+# The labels of figs/P1/p1-continuous-laws.py in Turkish.
+'(a)~uniform: a rounding error': '(a)~düzgün: yuvarlama hatası'
+'(b)~exponential: a wait': '(b)~üstel: bekleme'
+'(c)~normal: an error of measurement': '(c)~normal: ölçüm hatası'
+'(d)~gamma: the wait for the third event': '(d)~gama: üçüncü olayı bekleme'
+'(e)~beta: a proportion': '(e)~beta: bir oran'
+'(f)~Cauchy: heavy tails': '(f)~Cauchy: ağır kuyruk'

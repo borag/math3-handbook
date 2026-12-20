@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-fol-prenex-steps.py in Turkish.
+'given': 'verilen'
+'push the negation inward (part 1)': 'değillemeyi içeri it (madde 1)'
+'pull the first quantifier out (part 3)': 'ilk niceleyiciyi çek (madde 3)'
+'rename the bound $x$ to $z$': 'bağlı $x$ yerine $z$ yaz'
+'pull the second quantifier out (part 4)': 'ikinci niceleyiciyi çek (madde 4)'

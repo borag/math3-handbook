@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-plf-object-meta.py in Turkish.
+'object language: the formulas that the book studies': 'nesne dili: kitabın incelediği formüller'
+'metalanguage: statements about formulas, proved with the logic of F1': 'üst dil: formüller hakkında, F1 mantığıyla ispatlanan önermeler'
+'$(p \to q) \text{ is a formula}$': '$(p \to q) \text{ bir formüldür}$'
+'$\Gamma \models \varphi \;\Rightarrow\; \Gamma \cup \{\neg \varphi\} \text{ is unsatisfiable}$': '$\Gamma \models \varphi \;\Rightarrow\; \Gamma \cup \{\neg \varphi\} \text{ sağlanamaz}$'

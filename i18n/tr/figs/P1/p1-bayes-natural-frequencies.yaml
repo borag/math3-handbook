@@ -1,0 +1,7 @@
+# The labels of figs/P1/p1-bayes-natural-frequencies.py in Turkish.
+'1 sick, test negative': '1 hasta, test negatif'
+'19 sick, test positive': '19 hasta, test pozitif'
+'49 healthy, test positive': '49 sağlıklı, test pozitif'
+'931 healthy, test negative': '931 sağlıklı, test negatif'
+'positive: 19 + 49 = 68': 'pozitif: 19 + 49 = 68'
+'sick among them: 19': 'bunlardan hasta: 19'

@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-fnd-exists-elim.py in Turkish.
+'$1.\ \text{We have } \exists x \, (P(x) \wedge Q(x)).$': '$1.\ \exists x \, (P(x) \wedge Q(x)) \text{ verilmiş.}$'
+'$2.\ \text{Let } x \text{ be such that } P(x) \wedge Q(x).$': '$2.\ P(x) \wedge Q(x) \text{ olan bir } x \text{ alalım.}$'
+'$3.\ \text{Then } P(x)\text{, so } \exists x \, P(x).$': '$3.\ \text{O zaman } P(x)\text{, yani } \exists x \, P(x).$'
+'$4.\ \text{Also } Q(x)\text{, so } \exists x \, Q(x).$': '$4.\ \text{Ayrıca } Q(x)\text{, yani } \exists x \, Q(x).$'
+'$5.\ \text{So } \exists x \, P(x) \wedge \exists x \, Q(x).$': '$5.\ \text{Yani } \exists x \, P(x) \wedge \exists x \, Q(x).$'
+'$6.\ x \text{ is not free in it, so it holds.}$': '$6.\ x \text{ bunda serbest değil, doğrudur.}$'

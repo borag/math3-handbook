@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-fnd-opening.py in Turkish.
+'$1.\ \text{Assume } \forall x \, (P(x) \wedge Q(x)).$': '$1.\ \forall x \, (P(x) \wedge Q(x)) \text{ olsun.}$'
+'$2.\ \text{Let } x \text{ be arbitrary.}$': '$2.\ x \text{ keyfî olsun.}$'
+'$3.\ \text{Then } P(x) \wedge Q(x) \text{ by the assumption.}$': '$3.\ \text{Varsayımdan } P(x) \wedge Q(x).$'
+'$4.\ \text{So } P(x).$': '$4.\ \text{Yani } P(x).$'
+'$5.\ \text{Since } x \text{ was arbitrary, } \forall x \, P(x).$': '$5.\ x \text{ keyfî olduğundan } \forall x \, P(x).$'
+'$6.\ \text{Hence the implication holds.}$': '$6.\ \text{Demek ki koşullu doğru.}$'

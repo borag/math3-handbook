@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-bool-opening.py in Turkish.
+'$\text{unit clauses } r \text{ and } \neg r\text{: closed}$': '$\text{birimler } r \text{ ve } \neg r\text{: kapalı}$'
+'$\text{unit propagation: } q = 1, s = 1, r = 1$': '$\text{birim yayılımı: } q = 1, s = 1, r = 1$'
+'$\text{all clauses satisfied}$': '$\text{tüm tümceler sağlandı}$'

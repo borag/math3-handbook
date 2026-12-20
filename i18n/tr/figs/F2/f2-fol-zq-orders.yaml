@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-fol-zq-orders.py in Turkish.
+'least element': 'en küçük'
+'no element': 'eleman yok'
+'$\text{true in } \mathbb{N} \text{, false in } \mathbb{Z}$': '$\mathbb{N}\text{''de doğru, } \mathbb{Z}\text{''de yanlış}$'
+'$\text{false in } \mathbb{Z} \text{, true in } \mathbb{Q}$': '$\mathbb{Z}\text{''de yanlış, } \mathbb{Q}\text{''da doğru}$'

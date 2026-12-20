@@ -1,0 +1,5 @@
+# The labels of figs/P1/p1-cauchy-normal.py in Turkish.
+'$\text{normal}$': '$\text{normal}$'
+'$\text{Cauchy}$': '$\text{Cauchy}$'
+'(a)~the densities': '(a)~yoğunluklar'
+'(b)~$\mathbb{P}(\lvert X \rvert > x)$, log scale': '(b)~$\mathbb{P}(\lvert X \rvert > x)$, log ölçek'

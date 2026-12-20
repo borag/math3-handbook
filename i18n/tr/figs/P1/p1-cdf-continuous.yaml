@@ -1,0 +1,3 @@
+# The labels of figs/P1/p1-cdf-continuous.py in Turkish.
+'(a)~uniform in $[0, 1]$': '(a)~düzgün, $[0, 1]$'
+'(b)~waiting time, $1 - e^{-t}$': '(b)~bekleme süresi, $1 - e^{-t}$'

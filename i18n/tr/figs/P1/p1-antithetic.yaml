@@ -1,0 +1,5 @@
+# The labels of figs/P1/p1-antithetic.py in Turkish.
+'(a)~pairs $(e^U, e^{1-U})$': '(a)~$(e^U, e^{1-U})$ çiftleri'
+'antithetic': 'antitetik'
+'plain': 'düz'
+'(b)~2000 estimates from 100 numbers each': '(b)~100 sayıdan 2000 kestirim'

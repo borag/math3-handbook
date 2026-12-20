@@ -1,0 +1,10 @@
+# The labels of figs/F2/f2-fnd-quantifier-rules.py in Turkish.
+'Introduction': 'Giriş'
+'Elimination': 'Eleme'
+'$x \text{ not free in an open}$': '$x\text{, öncülün hiçbir açık}$'
+'$\text{assumption of the premise}$': '$\text{varsayımında serbest değil}$'
+'$t \text{ substitutable for } x \text{ in } \varphi$': '$t\text{, } \varphi\text{''de } x \text{ için yerine konabilir}$'
+'$x \text{ not free in } \psi \text{ nor in another}$': '$x\text{, } \psi\text{''de ve ikinci öncülün}$'
+'$\text{open assumption of the second premise}$': '$\text{öbür açık varsayımlarında serbest değil}$'
+'$\text{no premises}$': '$\text{öncül yok}$'
+'$t, u \text{ substitutable for } x \text{ in } \varphi$': '$t, u\text{, } \varphi\text{''de } x \text{ için yerine konabilir}$'

@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-fol-capture.py in Turkish.
+'naive': 'saf'
+'rename first': 'önce adlandır'
+'$\text{replace } x \text{ by } y$': '$x \text{ yerine } y$'
+'captured: false in each strict order': 'yakalandı: her katı sıralamada yanlış'
+'$\text{rename } y \text{ to } z$': '$y \text{ yerine } z \text{ adı}$'
+'$\text{the new } y \text{ stays free}$': '$\text{yeni } y \text{ serbest kalır}$'

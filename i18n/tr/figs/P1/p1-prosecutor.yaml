@@ -1,0 +1,8 @@
+# The labels of figs/P1/p1-prosecutor.py in Turkish.
+'1 000 000 innocent': '1 000 000 masum'
+'10 match': '10 uyuşan'
+'(a)~$\mathbb{P}(\text{match} \mid \text{innocent}) = 1/100000$': '(a)~$\mathbb{P}(\text{uyuşma} \mid \text{masum}) = 1/100000$'
+'$\text{10 innocent}$': '$\text{10 masum}$'
+'$\text{guilty}$': '$\text{suçlu}$'
+'the 11 people who match': 'uyuşan 11 kişi'
+'(b)~$\mathbb{P}(\text{innocent} \mid \text{match}) = 10/11$': '(b)~$\mathbb{P}(\text{masum} \mid \text{uyuşma}) = 10/11$'

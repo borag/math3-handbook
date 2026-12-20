@@ -1,0 +1,9 @@
+# The labels of figs/F2/f2-psc-lindenbaum.py in Turkish.
+'list': 'dizi'
+'step': 'adım'
+'skipped': 'atlandı'
+'$\text{with } \neg p\text{: } \bot$': '$\neg p \text{ ile: } \bot$'
+'added': 'eklendi'
+'$\text{in } \Gamma_1 \text{ already}$': '$\text{zaten } \Gamma_1\text{''de}$'
+'$\text{with } q\text{: } \bot$': '$q \text{ ile: } \bot$'
+'$\text{with } q, \neg p\text{: } \bot$': '$q, \neg p \text{ ile: } \bot$'

@@ -1,0 +1,6 @@
+# The labels of figs/P1/p1-weather-chain.py in Turkish.
+'sunny': 'güneş'
+'cloudy': 'bulut'
+'rainy': 'yağmur'
+'(a)~the chain': '(a)~zincir'
+'(b)~60 days from a sunny day': '(b)~güneşli günden 60 gün'

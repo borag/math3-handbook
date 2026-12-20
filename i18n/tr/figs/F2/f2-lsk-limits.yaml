@@ -1,0 +1,11 @@
+# The labels of figs/F2/f2-lsk-limits.py in Turkish.
+'property': 'özellik'
+'new sentences': 'yeni cümleler'
+'model of a finite part': 'sonlu parçanın modeli'
+'$\text{finite}$': '$\text{sonlu}$'
+'$\text{a set with } m \text{ elements}$': '$m \text{ elemanlı bir küme}$'
+'$\text{well-order}$': '$\text{iyi sıralama}$'
+'$\text{connected graph}$': '$\text{bağlantılı çizge}$'
+'$\delta_n\text{: no walk of length } n \text{ from } c \text{ to } d$': '$\delta_n\text{: } c\text{''den } d\text{''ye } n \text{ uzunlukta yürüyüş yok}$'
+'$\text{a path of } m + 2 \text{ vertices}$': '$m + 2 \text{ köşeli bir yol}$'
+'$\text{standard } \mathbb{N}$': '$\text{standart } \mathbb{N}$'
