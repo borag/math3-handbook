@@ -1,7 +1,7 @@
 ---
 title: Schwarz teoremi
 source: content/N2-multivariable-calculus/06-higher-derivatives/02-hder-schwarz.md
-source_hash: "cee1421c"
+source_hash: "11fdc231"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ S(h, k) = hk \, f_{xy}(\xi, \eta) . $$
 İkinci gruplama aynı biçimde, dikdörtgenin $S(h, k) = hk \, f_{yx}(\xi', \eta')$ koşulunu sağlayan bir $(\xi', \eta')$ noktasını verir. Böylece
 $$ f_{xy}(\xi, \eta) = f_{yx}(\xi', \eta') . $$
 Şimdi $h = k \to 0$ alın. İki nokta da köşeleri $(a, b)$ ve $(a + h, b + k)$ olan dikdörtgenin içinde kaldığı için $(a, b)$'ye yakınsar. $f_{xy}$ ve $f_{yx}$ fonksiyonları $(a, b)$ noktasında sürekli olduğundan sol taraf $f_{xy}(a, b)$'ye, sağ taraf $f_{yx}(a, b)$'ye yakınsar. Demek ki iki limit eşittir.
+:::
+
+::: lean thm:schwarz
 :::
 
 $n$ değişkenli durumda iki koordinat $x$ ve $y$ rollerini oynar, diğerleri sabit kalır. Böylece teorem, her iki karışık kısmi türev $\mathbf{a}$ noktasında sürekli olduğunda $\partial_j \partial_i f(\mathbf{a}) = \partial_i \partial_j f(\mathbf{a})$ eşitliğini verir.

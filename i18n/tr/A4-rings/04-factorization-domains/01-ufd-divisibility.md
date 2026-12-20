@@ -1,7 +1,7 @@
 ---
 title: Bir tamlık bölgesinde bölünebilirlik
 source: content/A4-rings/04-factorization-domains/01-ufd-divisibility.md
-source_hash: "a2d6a141"
+source_hash: "bc09a948"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ $R$ içindeki $a$ ve $b$ için, ancak ve ancak $(a) \subseteq (b)$ ise $b \mid a
 $a = bc$ ise $a$'nın her $ra = (rc)b$ katı $b$'nin de katıdır, bu yüzden $(a) \subseteq (b)$ olur. Tersine, $(a) \subseteq (b)$ ise $a \in (b)$ olur, yani bir $c$ için $a = cb$ olur.
 :::
 
+::: lean prop:ufd-divides-ideal
+:::
+
 Demek ki bir bölen daha büyük bir ideal verir. $\mathbb{Z}$ içinde $2 \mid 6$ ve $(6) \subseteq (2)$ olur: 6'nın katları 2'nin katlarının arasındadır. İlk bakışta kapsama ters yöndedir, bu yüzden bunu “$(6)$ daha küçük bir kümedir” diye okuyun.
 
 ## İlişkili elemanlar
 
 ::: definition def:ufd-associates (İlişkili elemanlar)
 $R$ içindeki $a$ ve $b$ elemanları, $R$'nin bir tersinir $u$ elemanı için $a = ub$ oluyorsa **ilişkili elemanlar** (associates) denir ve $a \sim b$ yazılır.
+:::
+
+::: lean def:ufd-associates
 :::
 
 Tersinir elemanlar bir grup oluşturduğu için $\sim$ bağıntısı bir denklik bağıntısıdır. İlişkili elemanlar birbirini böler: $a = ub$ ve $b = u^{-1}a$.
@@ -38,6 +44,9 @@ Bir $R$ tamlık bölgesindeki $a$ ve $b$ için şunlar denktir: $a \sim b$; $a \
 
 ::: proof
 İlişkili elemanların birbirini böldüğünü gösterdik ve @prop:ufd-divides-ideal gereğince ikinci ve üçüncü koşullar aynıdır. $a = bc$ ve $b = ad$ olsun. O zaman $a = adc$ olur. $a = 0$ ise $b = ad = 0$ ve $a = 1 \cdot b$ olur. $a \neq 0$ ise sadeleştirme $dc = 1$ verir, yani $c$ tersinirdir ve $a \sim b$ olur.
+:::
+
+::: lean prop:ufd-associates-ideal
 :::
 
 İspat sadeleştirmeyi kullanır. Sıfır bölenleri olan bir halkada, bir idealin iki üreteci ilişkili olmak zorunda değildir, ama bu bölümde böyle halkalar yer almaz.
@@ -58,6 +67,9 @@ Bu halkaların her birinde, ilişkili elemanların her sınıfı için bir norma
 
 ::: definition def:ufd-gcd (En büyük ortak bölen)
 $a$ ve $b$, $R$'nin elemanları olsun. $R$'nin bir $d$ elemanı için $d \mid a$ ve $d \mid b$ ise ve $a$ ile $b$'nin her $c$ ortak böleni $d$'yi bölüyorsa, $d$'ye $a$ ile $b$'nin bir **en büyük ortak bölen** (greatest common divisor) denir.
+:::
+
+::: lean def:ufd-gcd
 :::
 
 Burada “en büyük”, “bölünebilirlik bakımından en büyük” demektir, büyüklük bakımından değil. $d$ ve $d'$ ikisi de en büyük ortak bölen ise $d \mid d'$ ve $d' \mid d$ olur, dolayısıyla @prop:ufd-associates-ideal gereğince $d \sim d'$ olur. Yani en büyük ortak bölen, ilişkili elemanlar farkıyla tektir ve bunlardan herhangi biri için $\gcd(a, b)$ yazarız. $\mathbb{Z}$ içinde $\gcd(12, 18)$, $6$ ya da $-6$'dır ve F1 pozitif olanı seçer.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P3-probability-theory/02-expectation-integral/exercises.md
-source_hash: "d49d264d"
+source_hash: "c33acea8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

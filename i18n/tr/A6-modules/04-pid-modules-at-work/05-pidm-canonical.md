@@ -1,7 +1,7 @@
 ---
 title: Rasyonel ve Jordan biçimleri elle bulmak
 source: content/A6-modules/04-pid-modules-at-work/05-pidm-canonical.md
-source_hash: "d186614f"
+source_hash: "5a9b6a09"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Bunlar aralarında asaldır, bu yüzden $\Delta_3 = 1$ olur ve Smith normal biç
 @thm:canf-similarity gereğince $C$ ve $D$ benzer değildir, oysa karakteristik polinomları aynıdır. Minimal polinomları bile aynı değildir: $m_C = (x - 1)^2(x + 1)$ ve $m_D = (x - 1)^3(x + 1)$.
 :::
 
-İki örnek, çalışmanın iki yolunu gösterir. Satır ve sütun işlemleri $P$ ve $Q$ matrislerini verir, bunları burada kaydetmedik ama tersinir elemanlar konusunda dikkat ister. Minörler, bir minör tersinir olduğunda ya da iki minör aralarında asal olduğunda köşegeni hızla verir, ama $k$ boyutlu $\binom{n}{k}^2$ minör vardır. `examples/A6/pidwork` testleri, `examples/A4/canonical` ile $B$, $C$ ve $D$ matrislerinin değişmez çarpanlarını hesaplar, bunları bu sonuçlarla karşılaştırır ve $C$ ile $D$'nin benzer olmadığını kontrol eder.
+İki örnek, çalışmanın iki yolunu gösterir. Satır ve sütun işlemleri $P$ ve $Q$ matrislerini verir, bunları burada kaydetmedik ama tersinir elemanlar konusunda dikkat ister. Minörler, bir minör tersinir olduğunda ya da iki minör aralarında asal olduğunda köşegeni hızla verir, ama $k$ boyutlu $\binom{n}{k}^2$ minör vardır.
 
 ::: check chk:pidm-canonical
 1. $xI - J_2(5)$ ve $xI - 5I_2$ matrislerinin Smith normal biçimini bulun ve bu iki matrisin benzer olmadığı sonucuna varın.

@@ -1,7 +1,7 @@
 ---
 title: Primer ayrışım
 source: content/A4-rings/11-noetherian-rings/07-noeth-primary.md
-source_hash: "d2ef6d02"
+source_hash: "eaf07880"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ (360) = (8) \cap (9) \cap (5) , $$
 Bir $R$ halkasının $Q \neq R$ ideali için $ab \in Q$ ve $a \notin Q$ olması bir $n \geq 1$ için $b^n \in Q$ olmasını gerektiriyorsa $Q$'ya **primer ideal** (primary ideal) denir.
 :::
 
+::: lean def:noeth-primary
+:::
+
 Her asal ideal primerdir ($n = 1$ ile). Başka bir deyişle, $Q$ ancak ve ancak $Q \neq R$ ise ve $R/Q$ halkasının her sıfır böleni nilpotent ise primerdir. Bir $a \notin Q$ için $ab \in Q$ ise $b$'nin sınıfı $R/Q$ içinde bir sıfır bölendir. $b^n \in Q$ ise bu sınıf nilpotenttir.
 
 Bir $I$ idealinin *radikali*, şu kümedir:
@@ -28,6 +31,9 @@ $Q$ primer bir ideal ise $\sqrt{Q}$ bir asal idealdir ve $Q$'yu içeren en küç
 
 ::: proof
 $P = \sqrt{Q}$ olsun. $a^m \in Q$ ve $b^n \in Q$ ise $(a + b)^{m+n}$ açılımının her $\binom{m+n}{k} a^k b^{m+n-k}$ terimi için $k \geq m$ ya da $m + n - k \geq n$ olur, bu yüzden terim $Q$ içindedir. Dolayısıyla $a + b \in P$ olur ve $(ra)^m = r^m a^m \in Q$ eşitliği $ra \in P$ verir. Ayrıca $-a \in P$ olduğundan $P$ bir idealdir. $1 \notin Q$ olduğundan $P \neq R$ elde edilir. $ab \in P$ ve $a \notin P$ olsun. O zaman bir $n$ için $a^n b^n \in Q$ olur ve $a^n \notin Q$ olur. $Q$ primer olduğundan bir $k$ için $(b^n)^k \in Q$ olur, yani $b \in P$ olur. Demek ki $P$ asaldır. $Q$'yu içeren bir $P'$ asal ideali $P$'yi de içerir: $a^n \in Q \subseteq P'$ ise $a \in P'$ olur.
+:::
+
+::: lean prop:noeth-primary-radical
 :::
 
 $\sqrt{Q} = P$ ise $Q$'ya *$P$-primer* deriz. $\mathbb{Z}$ içindeki primer idealler, açılıştaki örnekteki ideallerdir.
@@ -69,6 +75,9 @@ Her $K$ ve $L$ idealleri için $J = K \cap L$ olması $J = K$ ya da $J = L$ olma
 Birincisi, her $I \neq R$ ideali sonlu sayıda indirgenemez idealin kesişimidir. $\mathcal{S}$, böyle olmayan $I \neq R$ ideallerinin kümesi olsun ve boş olmadığını varsayalım. @thm:noeth-equivalent gereğince bu kümenin bir maksimal elemanı $I$ vardır. O zaman $I$ indirgenemez değildir, yani $K \neq I$ ve $L \neq I$ olmak üzere $I = K \cap L$ olur. İkisi de $I$'yı kesin olarak içerir ve hiçbiri $R$ değildir, çünkü $I = K \cap R$ olsaydı $I = K$ olurdu. Maksimallik gereği $K$ ve $L$, $\mathcal{S}$ içinde değildir. Yani her biri sonlu sayıda indirgenemez idealin kesişimidir ve $I$ de öyledir. Bu bir çelişkidir.
 
 İkincisi, her indirgenemez $Q$ ideali primerdir. $\bar R = R/Q$ halkasının idealleri, $Q$'yu içeren $R$ ideallerine karşılık gelir ve @thm:rquo-correspondence içindeki karşılık gelme kapsamaları korur, dolayısıyla kesişimleri de korur. Böylece $\bar R$'nin sıfır ideali indirgenemezdir ve @prop:noeth-quotient gereğince $\bar R$ Noether halkasıdır. $\bar R$'nin her $b$ sıfır böleninin nilpotent olduğunu gösteriyoruz. $a \neq 0$ için $ab = 0$ olsun. $\operatorname{Ann}(b^k) = \{ r : r b^k = 0 \}$ sıfırlayanları idealdir ve artan bir zincir oluşturur. Zincir durur, yani bir $n$ için $\operatorname{Ann}(b^n) = \operatorname{Ann}(b^{n+1})$ olur. $y \in (a) \cap (b^n)$ olsun ve $y = ra = s b^n$ yazalım. O zaman $yb = rab = 0$ olur, yani $s b^{n+1} = 0$ ve $s \in \operatorname{Ann}(b^{n+1}) = \operatorname{Ann}(b^n)$ olur. Böylece $y = s b^n = 0$ ve $(a) \cap (b^n) = 0$ olur. $0$ indirgenemez ve $(a) \neq 0$ olduğundan $(b^n) = 0$ elde ederiz. Demek ki $b$ nilpotenttir ve $Q$ primerdir.
+:::
+
+::: lean thm:noeth-lasker-noether
 :::
 
 Lasker teoremi 1905'te polinom halkaları için ispatladı [@lasker1905]. Noether bu ispatı 1921'de zincir koşulunu sağlayan her halka için buldu [@noether1921].

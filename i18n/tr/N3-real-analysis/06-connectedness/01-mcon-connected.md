@@ -1,7 +1,7 @@
 ---
 title: Ayrışımlar ve bağlantılı kümeler
 source: content/N3-real-analysis/06-connectedness/01-mcon-connected.md
-source_hash: "51715394"
+source_hash: "64f2aa3a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Bir küme, her parçasını kendi açık kümesine koyabildiğimizde ve hiçbir 
 Bir $X$ metrik uzayının ayrık ve boş olmayan, $U \cup V = X$ koşulunu sağlayan açık kümelerinden oluşan bir $(U, V)$ ikilisine $X$'in bir **ayrışım**ı (separation) denir.
 :::
 
+::: lean def:mcon-separation
+:::
+
 Bir ayrışımın iki kümesi birbirinin tümleyenidir, bu yüzden her biri hem açık hem kapalıdır. Dolayısıyla bir ayrışım, hem açık hem kapalı olan, $U \ne \emptyset$ ve $U \ne X$ koşulunu sağlayan bir $U$ kümesi ile onun tümleyeni $V = X \setminus U$ ile aynı şeydir.
 
 ::: definition def:mcon-connected (Bağlantılı küme)
 Bir $X$ metrik uzayının ayrışımı yoksa $X$'e **bağlantılı** denir. Bir metrik uzayın bir $A$ alt kümesi, alt uzay metriğiyle birlikte bağlantılı bir uzay ise $A$'ya **bağlantılı küme** (connected set) denir.
+:::
+
+::: lean def:mcon-connected
 :::
 
 Boş uzay bağlantılıdır, tek noktalı her uzay da öyledir. @prop:mtop-relatively-open gereğince, $A$ alt uzayının açık kümeleri, $X$'te açık olan $U$ için $A \cap U$ biçimindeki kümelerdir. Bu yüzden $A$, ancak ve ancak $X$'in şu koşulları sağlayan $U$ ve $V$ açık kümeleri varsa bağlantılı değildir:
@@ -47,6 +53,9 @@ Bir $X$ metrik uzayı için aşağıdakiler denktir.
 *(2)'den (3) çıkar.* $\{ 0 \}$ ve $\{ 1 \}$ kümeleri $\{ 0, 1 \}$'de açıktır, çünkü iki noktanın etrafındaki $\tfrac12$ yarıçaplı yuvarlar noktaların kendisidir. Bu yüzden @thm:mcont-open-preimage gereğince $f^{-1}(\{ 0 \})$ ve $f^{-1}(\{ 1 \})$ açıktır ve birbirinin tümleyenidir. Dolayısıyla $f^{-1}(\{ 0 \})$ hem açık hem kapalıdır. (2) gereğince bu küme $X$ ya da $\emptyset$'dir ve $f$ sabittir.
 
 *(3)'ten (1) çıkar.* $(U, V)$ bir ayrışım olsun. $U$ üzerinde $0$, $V$ üzerinde $1$ olan dönüşüm süreklidir, çünkü $\{ 0, 1 \}$'in her alt kümesinin ters görüntüsü $\emptyset$, $U$, $V$ ve $X$ açık kümelerinden biridir. Bu dönüşüm sabit değildir, bu da (3) ile çelişir.
+:::
+
+::: lean prop:mcon-two-values
 :::
 
 Madde 3, ayrık metrikli herhangi bir uzaya giden dönüşümler için de geçerlidir. Bağlantılı bir uzaydan böyle bir uzaya giden sürekli dönüşüm sabittir: $f$ iki değer alsaydı, bunlardan birinin ters görüntüsü hem açık hem kapalı olurdu.

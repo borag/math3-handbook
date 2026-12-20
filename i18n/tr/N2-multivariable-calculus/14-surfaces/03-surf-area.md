@@ -1,7 +1,7 @@
 ---
 title: Yüzey alanı
 source: content/N2-multivariable-calculus/14-surfaces/03-surf-area.md
-source_hash: "e6a976c7"
+source_hash: "3a5955c4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Yarıçapı $a$ olan kürenin alanı $4\pi a^2$'dir.
 ::: proof
 @ex:surf-sphere-normal gereğince @ex:surf-sphere örneğindeki yama için $\lVert \mathbf{N} \rVert = a^2 \sin\varphi$ olur ve bu değer $0 \le \varphi \le \pi$ için negatif değildir. Fubini teoremine göre
 $$ \operatorname{area} = \int_0^{2\pi} \int_0^\pi a^2 \sin\varphi \, d\varphi \, d\theta = 2\pi a^2 \big[ -\cos\varphi \big]_0^\pi = 4\pi a^2 . $$
+:::
+
+::: lean prop:sphere-area
 :::
 
 Aynı hesabı $0 \le \varphi \le \varphi_0$ üzerinde yaparsak bir kutup kapağının alanını buluruz: $2\pi a^2 (1 - \cos\varphi_0)$. Kapak $a \cos\varphi_0$ yüksekliğine kadar iner, bu yüzden alanı $2\pi a$ ile kapağın $a - a\cos\varphi_0$ yüksekliğinin çarpımıdır. Arşimet bunu biliyordu: iki paralel düzlem arasında kalan bir küre kuşağının alanı, $2\pi a$ ile düzlemlerin arasındaki uzaklığın çarpımıdır. Bunu @exr:surf-hat-box alıştırmasında ispatlayacaksınız.

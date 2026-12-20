@@ -1,12 +1,12 @@
 ---
 title: Yapı teoremi iş başında
 source: content/A6-modules/04-pid-modules-at-work/index.md
-source_hash: "c0b85513"
+source_hash: "ab1d3149"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A4, esas ideal bölgesi üzerindeki her sonlu üreteçli modülün devirli modüllerin direkt toplamı olduğunu ve Smith normal biçiminin bu toplam terimlerini bulduğunu ispatladı. Bu bölüm teoremi kullanır. Tam sayı ve polinom matrislerini elle Smith normal biçimine getirir, değişmeli grupları bağıntı listelerinden okur ve yalnızca satır hareketleri kullanan, $\mathbb{Z}^n$'nin bir alt grubunu tanımlayan Hermite normal biçimini tanıtır. Doğrusal denklem sistemlerini tam sayılarda çözer. Her çizgeye sonlu bir değişmeli grup, yani kritik grup, karşılık getirir. Bu grubun mertebesi indirgenmiş Laplace matrisinin determinantıdır ve köşelerdeki çiplerle oynanan bir oyun onu somut hâle getirir. Matrislerin rasyonel ve Jordan biçimlerini, doğrusal indirgeme bağıntılarının ve doğrusal diferansiyel denklemlerin çözümlerini $k[x]$ üzerindeki aynı teoremden bulur. Son kısım teoremin nerede durduğunu gösterir. Bölümün Go paketi Hermite biçimlerini, tam sayı çözümlerini ve kritik grupları hesaplar ve testleri bölümün ana hesaplarını kontrol eder. @fig:pidm-opening bölümün ilk hesabını gösteriyor: altı temel hareket $\operatorname{diag}(2, 4, 6)$ matrisini Smith normal biçimine götürür.
+A4, esas ideal bölgesi üzerindeki her sonlu üreteçli modülün devirli modüllerin direkt toplamı olduğunu ve Smith normal biçiminin bu toplam terimlerini bulduğunu ispatladı. Bu bölüm teoremi kullanır. Tam sayı ve polinom matrisleriyle elle çalışır. Bağıntılarla verilen değişmeli gruplarla, $\mathbb{Z}^n$'nin alt grupları ve tam sayı sistemleriyle, bir çizgenin kritik grubuyla, rasyonel ve Jordan biçimleriyle ve doğrusal indirgeme bağıntılarıyla da çalışır. Son kısım teoremin nerede durduğunu gösterir. @fig:pidm-opening ilk hesabı gösteriyor: altı temel hareket $\operatorname{diag}(2, 4, 6)$ matrisini Smith normal biçimine götürür.
 
 ::: figure fig:pidm-opening {fig=a6-pidm-opening width=0.95}
 $\operatorname{diag}(2, 4, 6)$ matrisini Smith normal biçimi $\operatorname{diag}(2, 2, 12)$'ye götüren altı hareket. Her ok kendi hareketiyle etiketlenmiştir: satırlar üzerindeki hareket soldan, sütunlar üzerindeki hareket sağdan çarpar. $2 \times 2$ minörlerin en büyük ortak böleni önce ve sonra $4$'tür ve determinant yalnızca işaret değiştirir.

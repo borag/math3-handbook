@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/13-lebesgue/exercises.md
-source_hash: "313fe945"
+source_hash: "14a30553"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Mathlib'de $\mathbb{R}$'nin alt kümelerinin uzunluğu `volume` ölçüsüdür. 
 2. $[0, 1]$ içindeki irrasyonel sayıların kümesinin ölçüsü $1$'dir.
 
 `Set.countable_range`, `Set.Countable.measure_zero`, `MeasureTheory.measure_sdiff_null` ve `Real.volume_Icc` kullanın.
+:::
+
+::: lean exr:leb-lean
 :::
 
 ::: exercise exr:leb-bad-length {level=3}

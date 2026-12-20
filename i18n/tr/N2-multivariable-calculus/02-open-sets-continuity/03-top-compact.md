@@ -1,7 +1,7 @@
 ---
 title: Kompakt kümeler
 source: content/N2-multivariable-calculus/02-open-sets-continuity/03-top-compact.md
-source_hash: "9051fc22"
+source_hash: "d970995a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Terimler, kenarı $L = 2R$ olan bir $Q_0 = [-R, R]^n$ küpünün içinde yer al�
 $\mathbf{x}_{k_1} \in Q_1$ olacak biçimde $k_1$'i, sonra $\mathbf{x}_{k_2} \in Q_2$ olacak biçimde $k_2 > k_1$'i seçin ve böyle devam edin. Bu mümkündür, çünkü her $Q_j$ keyfi büyüklükte indisli terimler içerir. Her $i$ koordinatı için, küplerin $i$ yönündeki kenarları, uzunlukları 0'a yakınsayan iç içe kapalı aralıklar oluşturur. @prop:reals-nested-intervals gereğince bu aralıkların tek bir ortak noktası vardır; bu noktaya $a_i$ deyin. $\mathbf{a} = (a_1, \dots, a_n)$ noktası her $Q_j$ küpünün içindedir. Kenarı $s$ olan bir küpün iki noktası arasındaki uzaklık en çok köşegenin uzunluğu olan $\sqrt{n} \, s$ kadardır. Böylece şu elde edilir:
 $$ \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert \le \sqrt{n} \, \frac{L}{2^j} \to 0 , $$
 olur ve $(\mathbf{x}_{k_j})$ alt dizisi $\mathbf{a}$'ya yakınsar.
+:::
+
+::: lean thm:bolzano-weierstrass-rn
 :::
 
 ::: figure fig:top-boxes-bw {fig=n2-boxes-bw width=0.65}

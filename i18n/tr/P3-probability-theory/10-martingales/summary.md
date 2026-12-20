@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/10-martingales/summary.md
-source_hash: "1df54325"
+source_hash: "f244abd4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,14 +16,16 @@ reviewed_by: ""
 
 ## Semboller
 
-| sembol | anlam |
-| --- | --- |
-| $(\mathcal{F}_n)$ | bir filtrasyon |
-| $\mathcal{F}_\tau$ | $\tau$ durma zamanındaki geçmişin σ-cebiri |
-| $(H \cdot X)_n$ | $X$'in $H$ ile martingal dönüşümü |
-| $\tau \wedge n$, $\tau \vee \sigma$ | minimum ve maksimum |
-| $X_\tau$, $X^\tau_n = X_{\tau \wedge n}$ | $\tau$ anındaki değer ve durdurulmuş süreç |
-| $\rho$ | kumarbazın iflasındaki $q/p$ oranı |
-| $r_i$, $k_i$ | $i$'den başlayan iflas olasılığı ve ortalama süre |
-| $A_n$, $\langle M \rangle_n$ | dengeleyici ve öngörülebilir ikinci değişim |
-| $\bar X_n$ | o ana kadarki maksimum $\max_{k \le n} X_k$ |
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $(\mathcal{F}_n)$ | bir filtrasyon | @sec:mart-martingales |
+| $\mathcal{F}_\tau$ | $\tau$ durma zamanındaki geçmişin σ-cebiri | @sec:mart-stopping |
+| $(H \cdot X)_n$ | $X$'in $H$ ile martingal dönüşümü | @sec:mart-transforms |
+| $\tau \wedge n$, $\tau \vee \sigma$ | minimum ve maksimum | @sec:mart-stopping |
+| $X_\tau$ | $X$'in $\tau$ durma zamanındaki değeri | @sec:mart-stopping |
+| $X^\tau$ | $\tau$ anında durdurulmuş $X$ süreci, $X^\tau_n = X_{\tau \wedge n}$ | @sec:mart-stopping |
+| $\rho$ | kumarbazın iflasındaki $q/p$ oranı | @sec:mart-optional-stopping |
+| $r_i$, $k_i$ | $i$'den başlayan iflas olasılığı ve ortalama süre | @sec:mart-optional-stopping |
+| $A_n$ | Doob ayrışımındaki dengeleyici | @sec:mart-doob |
+| $\langle M \rangle_n$ | öngörülebilir ikinci değişim | @sec:mart-doob |
+| $\bar X_n$ | o ana kadarki maksimum $\max_{k \le n} X_k$ | @sec:mart-doob |

@@ -1,7 +1,7 @@
 ---
 title: Yapı teoremi, değişmez çarpan biçimi
 source: content/A4-rings/09-pid-modules/05-snf-invariant.md
-source_hash: "4150d687"
+source_hash: "7f0f0ad5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $d_i$ tersinir ise $(d_i) = R$ ve $R/(d_i) = 0$ olur, bu yüzden bu toplam terim
 
 ::: definition def:snf-invariant-factors (Modülün değişmez çarpanları)
 @thm:snf-structure içinde, her biri bir tersinir çarpan farkıyla belirli olan $d_1, \dots, d_t$ elemanlarına $M$ için **modülün değişmez çarpanları** (invariant factors of a module), $s$ tam sayısına da $M$'nin *rankı* denir.
+:::
+
+::: lean def:snf-invariant-factors
 :::
 
 $\mathbb{Z}$ üzerinde $d_i$ elemanlarını pozitif alırız ve bunlar A3'teki değişmez çarpanlardır (@def:fab-invariant-factors). $F[x]$ üzerinde onları monik alırız. Bir matrisin $V_A$ modülü için bunlar, A2'deki (@def:rcf-invariant-factors) değişmez çarpanların $1$ olmayanlarıdır; Bölüm 10 bunu gösterir. $M$ serbest ise $M$'nin rankı serbest bir modülün rankı ile (@def:modh-rank) aynıdır, çünkü o zaman @thm:snf-uniqueness gereğince $t = 0$ olur.

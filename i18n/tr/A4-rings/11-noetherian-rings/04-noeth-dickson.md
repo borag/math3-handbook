@@ -1,7 +1,7 @@
 ---
 title: Tek terimli idealler ve Dickson lemması
 source: content/A4-rings/11-noetherian-rings/04-noeth-dickson.md
-source_hash: "69e9db78"
+source_hash: "d8c3d0fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $F$ bir cisim olsun. $F[x_1, \dots, x_n]$ içinde bir *tek terimli*, $\mathbb{N}
 
 ::: definition def:noeth-monomial-ideal (Tek terimli ideal)
 $F[x_1, \dots, x_n]$ halkasının bir **tek terimli ideal**i (monomial ideal), bir tek terimli kümesi tarafından üretilen bir idealdir. Küme sonsuz olabilir.
+:::
+
+::: lean def:noeth-monomial-ideal
 :::
 
 Böylece $(x^2, xy^3)$ ve $(x^k y^{10-k} : 0 \leq k \leq 10)$, $F[x, y]$ halkasının tek terimli idealleridir. $(x + y)$ ise aşağıdaki lemmanın göstereceği gibi tek terimli bir ideal değildir. Bir polinomun bir tek terimli idealde olup olmadığı sorusu, vektörler hakkında bir sorudur.
@@ -25,6 +28,9 @@ $I$, bir $M$ tek terimli kümesi tarafından üretilen ideal olsun.
 
 ::: proof
 $f \in I$ olsun. O zaman $h_j \in F[x_1, \dots, x_n]$ ve $x^{\alpha(j)} \in M$ olmak üzere $f = h_1 x^{\alpha(1)} + \dots + h_k x^{\alpha(k)}$ yazılır. Her $h_j$ polinomunu terimlerin toplamı olarak yazın ve çarpımı açın. Sağdaki her terim bir $x^{\alpha(j)}$ tek terimlisinin katıdır. $f$ içindeki $x^\beta$ katsayısı, bu terimlerden $x^\beta$ tek terimlisine sahip olanların katsayılarının toplamıdır. Bu katsayı $0$ değilse, bir terim $x^\beta$ tek terimlisine sahiptir ve dolayısıyla $x^\beta$ bir $x^{\alpha(j)}$ tek terimlisinin katıdır. Bu, iki maddenin de bir yönünü ispatlar. Öbür yönler $I$ bir ideal olduğu için geçerlidir.
+:::
+
+::: lean lem:noeth-monomial-membership
 :::
 
 Lemmaya göre $x + y \notin (x^2, xy^3)$ olur ve $(x + y)$ tek terimli bir ideal değildir: öyle olsaydı lemma $x$ terimini onun içine koyardı.
@@ -41,6 +47,9 @@ $F[x, y]$ halkasının bir tek terimli idealinin tek terimlileri, $\mathbb{N}^2$
 ::: proof
 1. @cor:noeth-polynomials gereğince $I$ ideali sonlu üreteçlidir, örneğin $I = (f_1, \dots, f_k)$. Her $f_j$ polinomunun her terimi @lem:noeth-monomial-membership gereğince $I$ içindedir, dolayısıyla $M$ içindeki bir tek terimli onu böler. $M_0$, her $f_j$ polinomunun her terimi için böyle bir bölen içeren, $M$ içindeki sonlu bir tek terimli kümesi olsun. O zaman her $f_j$, $(M_0)$ içindedir ve $I \subseteq (M_0) \subseteq I$ olur.
 2. $I_k = (x^{\alpha(1)}, \dots, x^{\alpha(k)})$ idealleri artan bir zincir oluşturur ve zincir @cor:noeth-polynomials gereğince durur. Yani bir $N$ için $I_N = I_{N+1}$ olur. O zaman $x^{\alpha(N+1)} \in I_N$ ve @lem:noeth-monomial-membership gereğince $i \leq N$ olan bir $x^{\alpha(i)}$ onu böler. $j = N + 1$ alın.
+:::
+
+::: lean thm:noeth-dickson
 :::
 
 Bu ispat taban teoremini kullanır. Dickson lemmasının, $n$ üzerinde tümevarıma dayanan ve hiç halka kullanmayan doğrudan bir ispatı da vardır (@exr:noeth-dickson-induction). Doğrudan ispatla, bu kısmın sonundaki argüman, bir cisim üzerinde taban teoreminin ikinci bir ispatını verir.

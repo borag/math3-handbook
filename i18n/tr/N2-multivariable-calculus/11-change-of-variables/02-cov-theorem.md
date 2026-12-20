@@ -1,7 +1,7 @@
 ---
 title: Değişken değiştirme teoremi
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "a52331b7"
+source_hash: "552d7275"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Bir difeomorfizmanın Jacobi determinantı hiçbir zaman 0 değildir. Gerçekten
 ::: theorem thm:change-of-variables (Değişken değiştirme)
 $U$ ve $V$, $\mathbb{R}^n$ içinde açık kümeler, $\boldsymbol{\Phi} \colon U \to V$ bir difeomorfizma ve $D \subseteq U$ kompakt ve Jordan ölçülebilir olsun. O zaman $\boldsymbol{\Phi}(D)$ kompakt ve Jordan ölçülebilirdir ve $\boldsymbol{\Phi}(D)$ üzerinde sürekli her $f$ fonksiyonu için şu eşitlik geçerlidir:
 $$ \int_{\boldsymbol{\Phi}(D)} f = \int_D (f \circ \boldsymbol{\Phi}) \, |\det J_{\boldsymbol{\Phi}}| . $$ {#eq:cov-formula}
+:::
+
+::: lean thm:change-of-variables
 :::
 
 İki değişkende, $\boldsymbol{\Phi}(u, v) = (x, y)$ ile formül şöyle okunur:

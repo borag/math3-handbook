@@ -1,7 +1,7 @@
 ---
 title: Gerçek sayılar ve p-adik sayılar
 source: content/N3-real-analysis/03-complete-spaces/07-cmpl-reals-padics.md
-source_hash: "ba513bf5"
+source_hash: "160c10ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bir $p$ asalı seçin. Bölüm 1'e göre $p$-adik uzaklık $|x - y|_p$, $\mathbb
 
 ::: definition def:cmpl-p-adic-numbers (p-adik sayılar)
 $\mathbb{Q}$'nun $p$-adik uzaklığa göre tamlaması, **p-adik sayı**ların (p-adic numbers) $\mathbb{Q}_p$ uzayıdır. $\mathbb{Z}_p = \{ \xi \in \mathbb{Q}_p : |\xi|_p \le 1 \}$ kapalı birim yuvarı, **p-adik tam sayı**ların kümesidir. Burada $|\xi|_p$, $\mathbb{Q}_p$ içinde $\xi$'nin $0$'a uzaklığıdır.
+:::
+
+::: lean def:cmpl-p-adic-numbers
 :::
 
 Rasyonel sayıların toplamı ve çarpımı, gerçek sayılarda olduğu gibi $\mathbb{Q}_p$'ye genişler. $(x_n)$ ve $(y_n)$ dizilerinin sınıflarının toplamı $(x_n + y_n)$ sınıfıdır, çarpımı ise $(x_n y_n)$ sınıfıdır. Bu işlemlerle $\mathbb{Q}_p$ bir cisimdir ve orada $|\xi \eta|_p = |\xi|_p |\eta|_p$ ile $|\xi + \eta|_p \le \max(|\xi|_p, |\eta|_p)$ kuralları geçerlidir (@exr:cmpl-qp-field). Özellikle $\mathbb{Q}_p$ bir ultrametrik uzaydır. $\mathbb{Q}_p$ cismi $\mathbb{R}$'den birçok bakımdan farklıdır. Bu kısmın son alt başlığı bunlardan birini gösterir: $\mathbb{Q}_5$ içinde $-1$'in bir karekökü vardır, bu yüzden $\mathbb{Q}_5$ sıralı bir cisim değildir.
@@ -46,6 +49,9 @@ $$ x_{k+1}^2 + 1 = 5^k (c + 2 x_k t) + t^2 5^{2k} . $$
 Son terim $5^{k+1}$ ile bölünür, bu yüzden $c + 2 x_k t \equiv 0 \pmod 5$ olmalıdır. $2 x_k \equiv 4 \equiv -1 \pmod 5$ olduğundan koşul $c - t \equiv 0$ olur ve $t$, $c$'nin $5$ modülündeki kalanıdır. Bu $x_{k+1}$ değerini verir ve $x_{k+1} \equiv x_k \equiv 2 \pmod 5$ olur. $x_1 = 2$ için $c = 1$ olduğundan $t = 1$ ve $x_2 = 7$ çıkar. Sonra $50 = 25 \cdot 2$ olduğundan $t = 2$ ve $x_3 = 57$ olur, $3250 = 125 \cdot 26$ olduğundan $t = 1$ ve $x_4 = 182$ olur.
 
 Kuruluşa göre $|x_{k+1} - x_k|_5 \le 5^{-k}$ olur, bu yüzden @prop:cmpl-geometric-steps gereğince $(x_k)$ bir Cauchy dizisidir ve $\mathbb{Q}_5$ içinde bir $\xi$ limiti vardır. Her $x_k$ bir tam sayıdır, dolayısıyla $|x_k|_5 \le 1$ ve $|\xi|_5 \le 1$ olur. $\mathbb{Q}_5$ içindeki çarpım çarpımların sınıfıdır, bu yüzden $\xi^2 + 1$, $x_k^2 + 1$ değerlerinin limitidir. $|x_k^2 + 1|_5 \le 5^{-k} \to 0$ olduğundan bu limit $0$'dır ve $\xi^2 = -1$ olur.
+:::
+
+::: lean prop:cmpl-hensel-five
 :::
 
 $\xi$'nin 5 tabanındaki basamakları ispattaki $t$ sayılarıdır, @fig:cmpl-five-adic-digits içindeki gibi:

@@ -1,7 +1,7 @@
 ---
 title: Eyer noktaları ve dejenere durumlar
 source: content/N2-multivariable-calculus/07-extrema/04-ext-saddle.md
-source_hash: "bd88bec1"
+source_hash: "6ef0ef53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir ekstremum olmayan kritik noktanın kendine ait bir adı vardır. Ad, binek e
 
 ::: definition def:saddle-point (Eyer noktası)
 $U \subseteq \mathbb{R}^n$ açık olsun ve $\mathbf{a}$, $f \colon U \to \mathbb{R}$ fonksiyonunun bir kritik noktası olsun. $f$ fonksiyonunun $\mathbf{a}$ noktasında yerel ekstremumu yoksa $\mathbf{a}$ noktasına $f$ fonksiyonunun bir **eyer noktası** (saddle point) denir. Yani $\mathbf{a}$ çevresindeki her yuvar, $f(\mathbf{x}) < f(\mathbf{a}) < f(\mathbf{y})$ olacak biçimde $\mathbf{x}$ ve $\mathbf{y}$ noktalarını içerir.
+:::
+
+::: lean def:saddle-point
 :::
 
 ::: example ex:ext-saddle (Standart eyer)

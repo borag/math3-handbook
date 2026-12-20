@@ -1,7 +1,7 @@
 ---
 title: Tam türevler için zincir kuralı
 source: content/N2-multivariable-calculus/05-chain-rule/01-chain-total.md
-source_hash: "a932768a"
+source_hash: "5d8ca7b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \lVert \mathbf{k}(\mathbf{h}) \rVert \le \lVert A \rVert \, \lVert \mathbf{h}
 $\varepsilon > 0$ olsun. $\lVert \mathbf{k} \rVert < \eta$ iken $\lVert \mathbf{s}(\mathbf{k}) \rVert \le \varepsilon \lVert \mathbf{k} \rVert$ olacak şekilde bir $\eta > 0$ vardır; $\mathbf{k} = \mathbf{0}$ için bu, $\mathbf{s}(\mathbf{0}) = \mathbf{0}$ olduğundan geçerlidir. $\delta = \min(\delta_0, \eta / (\lVert A \rVert + 1))$ olsun. $0 < \lVert \mathbf{h} \rVert < \delta$ için @eq:chain-k-bound eşitsizliğinden $\lVert \mathbf{k}(\mathbf{h}) \rVert < \eta$ elde edilir, dolayısıyla şu eşitsizlik geçerlidir:
 $$ \frac{\lVert \mathbf{s}(\mathbf{k}(\mathbf{h})) \rVert}{\lVert \mathbf{h} \rVert} \le \frac{\varepsilon \lVert \mathbf{k}(\mathbf{h}) \rVert}{\lVert \mathbf{h} \rVert} \le \varepsilon (\lVert A \rVert + 1) . $$
 $\varepsilon$ keyfi olduğundan bu oran 0'a yakınsar. Böylece $\mathbf{g} \circ \mathbf{f}$ bileşkesi $\mathbf{a}$ noktasında türevlenebilirdir ve türevi $BA$'dır.
+:::
+
+::: lean thm:chain-rule-rn
 :::
 
 $\mathbf{k}(\mathbf{h})$ vektörü bazı $\mathbf{h} \ne \mathbf{0}$ için $\mathbf{0}$ olabilir; örneğin $\mathbf{f}$ bir doğru boyunca sabitse böyle olur. $\lVert \mathbf{k}(\mathbf{h}) \rVert$'ye bölen bir ispat bu $\mathbf{h}$ değerlerinde bozulur. Yukarıdaki ispat hiçbir zaman $\lVert \mathbf{k} \rVert$'ye bölmez, onunla çarpar: $\lVert \mathbf{s}(\mathbf{k}) \rVert \le \varepsilon \lVert \mathbf{k} \rVert$ sınırında, ki bu sınır $\mathbf{k} = \mathbf{0}$ için de geçerlidir. N1'deki ispat da tek değişkende aynı güçlükle karşılaşır.

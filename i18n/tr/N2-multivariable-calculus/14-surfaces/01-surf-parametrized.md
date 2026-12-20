@@ -1,7 +1,7 @@
 ---
 title: Parametrize yüzeyler
 source: content/N2-multivariable-calculus/14-surfaces/01-surf-parametrized.md
-source_hash: "c7c0e814"
+source_hash: "09bf5565"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir eğrinin, bir aralıkta değişen tek bir $t$ parametresi vardır. Bir yüze
 $D \subseteq \mathbb{R}^2$ kapalı ve sınırlı, Jordan ölçülebilir bir küme olsun. Parametre tanım kümesi $D$ olan bir **parametrize yüzey** (parametrized surface), $D$'yi içeren bir $U$ açık kümesi üzerinde $C^1$ sınıfından olan bir $\mathbf{r} \colon U \to \mathbb{R}^3$ dönüşümüdür. Bu dönüşümün $D$ üzerindeki değerlerini kullanırız. Şöyle yazarız:
 $$ \mathbf{r}(u, v) = \big( x(u, v), \ y(u, v), \ z(u, v) \big) , $$
 ve $S = \mathbf{r}(D)$ görüntüsüne, $\mathbf{r}$'nin parametrize ettiği yüzey deriz.
+:::
+
+::: lean def:parametrized-surface
 :::
 
 Parametrize bir yüzeye [yama]{.idx} da deriz, çünkü görüntüsü çoğu zaman daha büyük bir yüzeyin bir parçasıdır.

@@ -1,7 +1,7 @@
 ---
 title: Noether tamlık bölgelerinde çarpanlara ayırma
 source: content/A4-rings/11-noetherian-rings/06-noeth-factorization.md
-source_hash: "17dedcf8"
+source_hash: "9baef84a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $R$ bir Noether tamlık bölgesi olsun. $R$'nin sıfırdan farklı ve tersinir o
 
 ::: proof
 $\mathcal{S}$, $a$ sıfırdan farklı, tersinir olmayan ve indirgenemez elemanların çarpımı olmayan bir eleman olmak üzere $(a)$ biçimindeki esas ideallerin kümesi olsun. $\mathcal{S}$'nin boş olmadığını varsayalım. @thm:noeth-equivalent gereğince $\mathcal{S}$'nin bir maksimal elemanı $(a)$ vardır. O zaman $a$ indirgenemez değildir, bu yüzden $a = bc$ yazılır ve $b$ ile $c$ tersinir değildir. İkisi de sıfırdan farklıdır ve $(a) \subseteq (b)$ olur. Bu kapsama kesindir: $(a) = (b)$ olsaydı @prop:ufd-associates-ideal gereğince $a$ ile $b$ ilişkili elemanlar olurdu ve $c$ tersinir olurdu. Aynı şekilde $(a) \subsetneq (c)$ olur. $(a)$'nın maksimalliğinden dolayı $(b)$ ve $(c)$ ideallerinin ikisi de $\mathcal{S}$ içinde değildir. Yani $b$ ve $c$ indirgenemez elemanların çarpımıdır, dolayısıyla $a = bc$ de öyledir. Bu, $(a) \in \mathcal{S}$ olmasıyla çelişir.
+:::
+
+::: lean prop:noeth-factorization-exists
 :::
 
 Bu ispat, Bölüm 4'teki ispatın maksimal eleman diliyle yazılmış hâlidir. Yalnızca esas idealleri kullanır, bu yüzden esas ideallerin artan zincirlerinin durduğu her tamlık bölgesinde işe yarar.
@@ -45,6 +48,9 @@ $R$ bir Noether halkası ve $I \neq R$ bir ideal olsun. O zaman $I$, $R$'nin bir
 
 ::: proof
 $I$'yı içeren has ideallerin kümesi boş değildir, çünkü $I$ bu kümededir. @thm:noeth-equivalent gereğince bu kümenin bir maksimal elemanı $M$ vardır. $M \subsetneq J \subsetneq R$ olan bir $J$ ideali, kümenin daha büyük bir üyesi olurdu. Yani $M$ bir maksimal idealdir.
+:::
+
+::: lean prop:noeth-maximal-ideal
 :::
 
 @thm:noeth-equivalent ispatı, bağımlı seçim ile bir seçimler dizisi yaptı. Bu, Zorn lemmasının gerektirdiği seçim aksiyomundan daha zayıftır.

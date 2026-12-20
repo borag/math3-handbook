@@ -1,7 +1,7 @@
 ---
 title: Rasyonel kanonik biçim
 source: content/A4-rings/10-canonical-forms/03-canf-rational.md
-source_hash: "b5ff80ff"
+source_hash: "e69bd5ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ R(A) = C(d_1) \oplus C(d_2) \oplus \dots \oplus C(d_s) $$
 matrisi, $A$'nın [[rational-canonical-form|rasyonel kanonik biçimi]]dir. Burada $C(d)$, A2'deki eşlik matrisidir (@def:rcf-companion). $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$ için köşegenin altında birler ve son sütunda $-a_0, \dots, -a_{k-1}$ bulunur.
 :::
 
+::: lean def:canf-rational-form
+:::
+
 İlk adım, devirli bir toplam teriminin tabanıdır.
 
 ::: lemma lem:canf-companion-basis (Devirli bir modül ve eşlik matrisi)
@@ -22,6 +25,9 @@ $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$, $k \geq 1$ dereceli monik bir polinom 
 
 ::: proof
 Her $f$'in $d$ ile bölümünden kalan $r$, $k$'dan küçük derecelidir ve $\bar f = \bar r$ olur, bu yüzden sınıflar $F[x]/(d)$'yi gerer. $c_0 \bar 1 + \dots + c_{k-1}\bar x^{k-1} = 0$ ise $d$, derecesi $k$'dan küçük bir polinomu böler, dolayısıyla bu polinom $0$'dır ve bütün $c_i = 0$ olur. $x$ ile çarpma, $i < k - 1$ için $\bar x^{i}$ sınıfını $\bar x^{i+1}$ sınıfına götürür: bunlar köşegenin altındaki birlerdir. $\bar x^{k-1}$ sınıfını $\bar x^k = -a_0 \bar 1 - \dots - a_{k-1}\bar x^{k-1}$ sınıfına götürür: bu da son sütundur.
+:::
+
+::: lean lem:canf-companion-basis
 :::
 
 ::: theorem thm:canf-rational (Rasyonel kanonik biçim)

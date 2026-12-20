@@ -1,7 +1,7 @@
 ---
 title: Sırada ne var
 source: content/N3-real-analysis/13-lebesgue/07-leb-next.md
-source_hash: "b6fe215e"
+source_hash: "b7bd7370"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $f_n$, $[a, b]$ üzerinde Lebesgue integrallenebilir fonksiyonlar olsun ve hemen
 $$ \int_a^b f = \lim_{n \to \infty} \int_a^b f_n . $$
 :::
 
+::: lean thm:leb-dominated-convergence
+:::
+
 Riemann integrali için Bölüm 7, limit ile integralin yerini düzgün yakınsaklık altında değiştirmişti (@prop:nsp-integral-limit). Lebesgue integrali ise yalnızca hemen her yerde yakınsaklığı ve bir sınırı ister. Örneğin $\mathbf 1_{S_k}$ azalarak $\mathbf 1_S$'ye yakınsar, hepsi $1$ ile sınırlıdır ve $\frac12 + 2^{-k-1}$ integralleri $\frac12 = \int_0^1 \mathbf 1_S$ değerine yakınsar. $g$ sınırı atlanamaz: $f_n = n \mathbf 1_{(0, 1/n)}$ fonksiyonları $[0, 1]$ içindeki her noktada $0$'a yakınsar, ama her $n$ için $\int_0^1 f_n = 1$ olur.
 
 ## Tamlık
@@ -28,6 +31,9 @@ Lebesgue integrallenebilir fonksiyonlar için $d_1(f, g) = \int_a^b |f - g|$ tan
 
 ::: theorem thm:leb-l1-complete ($L^1$ uzayı tamdır)
 $d_1$ metriğiyle $L^1[a, b]$ uzayı tamdır ve basamak fonksiyonlarının sınıfları onda yoğundur. Yani $L^1[a, b]$, basamak fonksiyonlarının $d_1$ uzaklığıyla tamlamasıdır.
+:::
+
+::: lean thm:leb-l1-complete
 :::
 
 Bu, @prop:leb-l1-not-complete sorusunu yanıtlar. $(\mathbf 1_{S_k})$ Cauchy dizisinin $L^1[0, 1]$ içinde limiti $\mathbf 1_S$'dir. @thm:cmpl-completion-exists gereğince bir metrik uzayın herhangi iki tamlaması izometriktir. Demek ki hemen her yerde eşit olanlar bir sayılırsa, Lebesgue integrallenebilir fonksiyonlar, basamak fonksiyonlarının soyut tamlamasıdır ve integral süreklilikle genişletilmiştir. Riemann integrallenebilir fonksiyonlar ikisinin arasında yer alır ve tam değildir. @exr:leb-l1-complete, @thm:leb-l1-complete için @thm:leb-monotone-convergence kullanan bir ispatın ana hatlarını verir.

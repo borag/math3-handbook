@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N7-functional-analysis/01-banach-spaces/solutions.md
-source_hash: "8c43d843"
+source_hash: "f19cbac9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:bsp-complete
 1. $\lVert u_k \rVert_\infty = 1/k!$ ve $\sum 1/k! = e$ olduğundan seri mutlak yakınsaktır. @thm:nsp-absolute-series teoreminin kuyruk sınırı, her terim bir öncekinin en çok yarısı olduğundan, $\lVert e^x - s_n \rVert_\infty \le \sum_{k > n} 1/k! \le 2/(n + 1)!$ verir.
-2. Hayır. $(1, \frac14, \dots, \frac1{N^2}, 0, \ldots)$ dizileri $\lVert \cdot \rVert_1$ için bir Cauchy dizisi oluşturur ve bunların $\ell^1$ içindeki limiti $(1/k^2)$, $c_{00}$ içinde değildir. $c_{00}$, Banach uzayı $\ell^1$ içinde yoğun olduğundan tamlama $\ell^1$'dir: $x \in \ell^1$ için kuyruklar $0$'a yakınsar.
+2. Hayır. $\sum_{k > n} 1/k^2 < 1/n$ olduğundan $(1, \frac12, \dots, \frac1N, 0, \ldots)$ dizileri $\lVert \cdot \rVert_2$ için bir Cauchy dizisi oluşturur. Bunların $\ell^2$ içindeki limiti $(1/k)$, $c_{00}$ içinde değildir, $\ell^1$ içinde de değildir. $c_{00}$, Banach uzayı $\ell^2$ içinde yoğun olduğundan tamlama $\ell^2$'dir: $x \in \ell^2$ için $\sum_{k > n} |x_k|^2$ kuyrukları $0$'a yakınsar.
 3. Sabit bir $K$ için $k \le K$ üzerindeki toplam sonludur, bu yüzden $L \to \infty$ limitine terim terim geçer ve limitler $y_k - s^N_k$ olur. Sınır her $K$ için sağlanır ve $K \to \infty$ artan bir limittir. Ters sırada, ispatlamak istediğimiz $\ell^p$ içindeki yakınsamaya ihtiyaç duyardık.
 :::
 
@@ -33,8 +33,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsp-convexity
-1. $\lVert (\frac12, \frac12) \rVert_4 = (2 \cdot \frac1{16})^{1/4} = 2^{-3/4} \approx 0.595$. $\ell^1$ içinde orta noktanın normu $1$'dir.
-2. $\ell^2$ içinde $\delta = 1 - \sqrt{3/4} \approx 0.134$. $\ell^4$ içinde $\delta = 1 - (15/16)^{1/4} \approx 0.016$.
+1. $\lVert (\frac34, \frac14) \rVert_4 = ((81 + 1)/256)^{1/4} = (41/128)^{1/4} \approx 0.752$. $\ell^1$ içinde bu noktanın normu, $x$'ten $y$'ye giden doğru parçasının her noktasınınki gibi, $1$'dir.
+2. $\ell^2$ içinde $\delta = 1 - \sqrt{1 - \frac1{16}} = 1 - \sqrt{15/16} \approx 0.0318$. $\ell^4$ içinde $\delta = 1 - (1 - (\frac14)^4)^{1/4} = 1 - (255/256)^{1/4} \approx 0.00098$.
 3. İspatın 1. adımı $\frac12 (c_m + c_n) \in C$ koşulunu, 3. adımı $\frac12 (c + c') \in C$ koşulunu gerektirir.
 :::
 
@@ -86,8 +86,9 @@ Teklik için $a \mathbf{1} + \sum b_n e_n = 0$ olsun ve seri normda alınsın. O
 :::
 
 ::: solution exr:bsp-c-c0-norms
-1. İspat $\lVert T \rVert \le 2$ ve $\lVert T^{-1} \rVert \le 2$ verir. $x = (1, -1, -1, \ldots)$ için $L = -1$ ve $T x = (-1, 2, 0, 0, \ldots)$ vektörünün normu $2 = 2 \lVert x \rVert_\infty$'dir. $y = (1, 1, 0, 0, \ldots) \in c_0$ için $T^{-1} y = (y_{n+1} + y_1)_n = (2, 1, 1, \ldots)$ vektörünün normu $2 = 2 \lVert y \rVert_\infty$'dir.
-2. Her $x$ için $\lVert x \rVert \le \lVert S^{-1} \rVert \, \lVert S x \rVert \le \lVert S^{-1} \rVert \, \lVert S \rVert \, \lVert x \rVert$. $\lVert S \rVert \, \lVert S^{-1} \rVert = 1$ ise ikisi de eşitliktir, dolayısıyla $\lVert S x \rVert = \lVert S \rVert \, \lVert x \rVert$. O zaman $S / \lVert S \rVert$, $c$ uzayından $c_0$ üzerine bir izometrik izomorfizmadır ve @prop:bsp-c-c0 bunu dışlar.
+1. $T_a$ doğrusaldır ve $x_n - L \to 0$ olduğundan $T_a x \in c_0$ olur. $|a L| \le a \lVert x \rVert_\infty$ ve $|x_n - L| \le 2 \lVert x \rVert_\infty$ eşitsizliklerinden $\lVert T_a \rVert \le \max(a, 2)$ çıkar. $x = (-1, 1, 1, \ldots)$ dizisinin normu $1$ ve $L = 1$'dir; $T_a x = (a, -2, 0, 0, \ldots)$ vektörünün normu $\max(a, 2)$'dir. Yani $\lVert T_a \rVert = \max(a, 2)$. $y \in c_0$ için $(R y)_n = y_{n+1} + y_1/a$ olsun. O zaman $R y$, $y_1/a$'ya yakınsar ve $T_a R y = (y_1, y_2, \ldots) = y$ olur. $x \in c$ için $T_a x$ dizisinde $y_1 = a L$ ve $y_{n+1} = x_n - L$ olduğundan $R T_a x = x$ olur. Yani $T_a$, $T_a^{-1} = R$ olan bir birebir örten dönüşümdür. Ayrıca $\lVert R y \rVert_\infty \le (1 + 1/a) \lVert y \rVert_\infty$ olur ve $y = (1, 1, 0, 0, \ldots)$ için $(R y)_1 = 1 + 1/a$ çıkar. Yani $\lVert T_a^{-1} \rVert = 1 + 1/a$.
+2. Çarpım $\max(a, 2) (1 + 1/a)$'dır. $a \le 2$ için bu $2 + 2/a \ge 3$'tür ve eşitlik $a = 2$'de sağlanır. $a \ge 2$ için $a + 1 \ge 3$'tür. $d$'nin bir infimum olarak tanımı gereğince $d(c, c_0) \le 3$.
+3. Her $x$ için $\lVert x \rVert \le \lVert S^{-1} \rVert \, \lVert S x \rVert \le \lVert S^{-1} \rVert \, \lVert S \rVert \, \lVert x \rVert$. $\lVert S \rVert \, \lVert S^{-1} \rVert = 1$ ise ikisi de eşitliktir, dolayısıyla $\lVert S x \rVert = \lVert S \rVert \, \lVert x \rVert$. O zaman $S / \lVert S \rVert$, $c$ uzayından $c_0$ üzerine bir izometrik izomorfizmadır ve @prop:bsp-c-c0 bunu dışlar.
 :::
 
 ::: solution exr:bsp-dist-c0
@@ -123,8 +124,8 @@ $(1, 0)$ noktasının $(t, t)$ noktasına uzaklığı $|1 - t| + |t| \ge |(1 - t
 
 ::: solution exr:bsp-banach-1922
 1. $F(0) = F(0 + 0) = 2 F(0)$, dolayısıyla $F(0) = 0$ ve $F(-x) = -F(x)$. Tümevarımla $n \ge 0$ tam sayıları için $F(n x) = n F(x)$. $q \ge 1$ için $F(x) = F(q \cdot x/q) = q F(x/q)$. Yani bütün $p$ tam sayıları ve $q \ge 1$ için $F(\frac{p}{q} x) = \frac{p}{q} F(x)$.
-2. Gerçek $\lambda$ için $r_n \to \lambda$ olacak biçimde rasyonel sayılar alın. O zaman $r_n x \to \lambda x$ ve $F(\lambda x) = \lim F(r_n x) = \lim r_n F(x) = \lambda F(x)$.
-3. $\lVert x \rVert \le 1/n$ ise $\lVert n x \rVert \le 1$ ve $\lVert F(x) \rVert = \lVert F(n x) \rVert / n \le B/n$. Yani $x_k \to 0$ iken $F(x_k) \to 0$. O zaman $y \to x$ iken $\lVert F(y) - F(x) \rVert = \lVert F(y - x) \rVert \to 0$, dolayısıyla $F$ süreklidir ve 2. madde gereğince doğrusaldır.
+2. $\lVert x \rVert \le 1/n$ ise $\lVert n x \rVert \le 1$ ve $\lVert F(x) \rVert = \lVert F(n x) \rVert / n \le B/n$. Yani $x_k \to 0$ iken $F(x_k) \to 0$. O zaman $y \to x$ iken $\lVert F(y) - F(x) \rVert = \lVert F(y - x) \rVert \to 0$, dolayısıyla $F$ süreklidir.
+3. Gerçek $\lambda$ için $r_n \to \lambda$ olacak biçimde rasyonel sayılar alın. O zaman $r_n x \to \lambda x$ olur ve 1. madde ile $F$'nin sürekliliği gereğince $F(\lambda x) = \lim F(r_n x) = \lim r_n F(x) = \lambda F(x)$. Yani $F$ doğrusaldır. Birim yuvarda sınırlı olan toplamsal bir dönüşüm 2. madde gereğince süreklidir, dolayısıyla doğrusaldır ve sürekli doğrusal bir dönüşüm sınırlıdır (@thm:nsp-bounded-continuous).
 :::
 
 ::: solution exr:bsp-clarkson-1936

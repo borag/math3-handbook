@@ -1,7 +1,7 @@
 ---
 title: Yakınsak diziler
 source: content/N3-real-analysis/02-open-closed/02-mtop-convergence.md
-source_hash: "4a4f33a1"
+source_hash: "bdd2d6dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $X$ içindeki bir dizi, $X$'in noktalarından oluşan $x_1, x_2, x_3, \dots$ lis
 $d(x_n, x) \to 0$ ise, yani her $\varepsilon > 0$ için bütün $n \ge N$ değerlerinde $d(x_n, x) < \varepsilon$ olacak biçimde bir $N$ varsa, $X$ içindeki $(x_n)$ dizisi $x \in X$ noktasına yakınsar denir. O zaman $x$ noktası dizinin **limit**idir ve $x_n \to x$ ya da $\lim_{n \to \infty} x_n = x$ yazarız.
 :::
 
+::: lean def:mtop-limit
+:::
+
 Sözle söylersek, her $B(x, \varepsilon)$ yuvarı, bir indeksten itibaren bütün $x_n$ terimlerini içerir. $x$'i içeren her açık küme $x$ çevresinde bir yuvar içerdiği için denk bir biçim şudur: $x$'i içeren her açık küme, yeterince büyük bütün $n$ için $x_n$'yi içerir. Bu biçim yalnızca açık kümeleri kullanır, sayı kullanmaz. Bölüm 5 ve G1 bunun üzerine kurulur.
 
 ::: proposition prop:mtop-limit-unique (Limitler tektir)
@@ -20,6 +23,9 @@ Bir metrik uzaydaki bir dizinin en çok bir limiti vardır. Yakınsak bir dizi s
 
 ::: proof
 $x_n \to x$ ve $x_n \to y$ olsun. Her $n$ için $d(x, y) \le d(x, x_n) + d(x_n, y)$ olur ve sağ taraf 0'a yakınsar. Böylece her $\varepsilon > 0$ için $d(x, y) \le \varepsilon$ olur. Bu da $d(x, y) = 0$, yani $x = y$ sonucunu verir. $x_n \to x$ ise $n \ge N$ için $d(x_n, x) < 1$ olacak biçimde bir $N$ vardır. $x_N$'den önceki sonlu sayıda terim $x$'e sonlu uzaklıktadır. Bu yüzden bütün terimler, $R = 1 + \max_{n < N} d(x_n, x)$ olmak üzere $B(x, R)$ yuvarında yer alır.
+:::
+
+::: lean prop:mtop-limit-unique
 :::
 
 Teklik ispatı pozitifliği kullanır: $d(x, y) = 0$ yalnızca $x = y$ için geçerlidir. Diğer iki kurala uyan ama bazı $x \ne y$ için $d(x, y) = 0$ olan bir fonksiyon, bir dizinin iki limiti olmasına izin verir.

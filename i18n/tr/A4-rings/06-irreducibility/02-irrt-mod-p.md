@@ -1,7 +1,7 @@
 ---
 title: Bir asal modülünde indirgeme
 source: content/A4-rings/06-irreducibility/02-irrt-mod-p.md
-source_hash: "d28dbafb"
+source_hash: "031ade41"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{Z}$ üzerindeki bir çarpanlara ayırma, her katsayıyı bir $p$ asalı
 $p$ bir asal olsun. $\mathbb{Z}[x]$ içindeki $f = a_n x^n + \dots + a_1 x + a_0$ için şu polinoma $f$'nin **mod p indirgeme**si (reduction modulo $p$) denir:
 $$ \overline{f} = \overline{a_n} x^n + \dots + \overline{a_1} x + \overline{a_0} \quad \text{şu halkada: } \mathbb{F}_p[x] , $$
 burada $\overline{a}$, $a$ tam sayısının $p$ modülündeki sınıfıdır.
+:::
+
+::: lean def:irrt-reduction
 :::
 
 İki polinomun toplamı ve çarpımı, katsayılarının toplamlarından ve çarpımlarından hesaplanır. $\mathbb{Z}$'den $\mathbb{F}_p$'ye giden $a \mapsto \overline{a}$ dönüşümü bir halka homomorfizması olduğundan
@@ -32,6 +35,9 @@ $f \in \mathbb{Z}[x]$, $n \geq 1$ dereceli bir ilkel polinom olsun ve $p$, $f$'n
 $\mathbb{Z}[x]$ içinde $f = gh$ olsun ve $g$ ile $h$'nin hiçbiri tersinir olmasın. $g$ bir $c$ sabiti olsaydı, $c$, $f$'nin her katsayısını bölerdi. $f$ ilkel olduğundan $c = \pm 1$ olurdu ve $g$ tersinir olurdu. Demek ki $\deg g \geq 1$ ve aynı biçimde $\deg h \geq 1$.
 
 $f$'nin baş katsayısı $a_n$, $g$ ile $h$'nin baş katsayılarının çarpımıdır. $p \nmid a_n$ olduğundan $p$ bunların hiçbirini bölmez. Böylece $\deg \overline{g} = \deg g \geq 1$ ve $\deg \overline{h} = \deg h \geq 1$ olur. İndirgeme bir homomorfizma olduğundan $\overline{f} = \overline{g} \, \overline{h}$, daha küçük dereceli iki polinomun çarpımıdır. Bu, $\overline{f}$'nin indirgenemez olmasıyla çelişir. Demek ki $f$, $\mathbb{Z}[x]$ içinde indirgenemezdir ve @prop:pring-irreducible-over-fraction-field gereğince $\mathbb{Q}[x]$ içinde de indirgenemezdir.
+:::
+
+::: lean thm:irrt-mod-p
 :::
 
 Baş katsayı için konan varsayım gereklidir.

@@ -1,7 +1,7 @@
 ---
 title: Sürekli dönüşümler ve kompakt uzaylar
 source: content/N3-real-analysis/05-continuous-maps/04-mcont-compact.md
-source_hash: "659e4348"
+source_hash: "6bb14622"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $f \colon X \to Y$ sürekli olsun ve $K \subseteq X$ kompakt olsun. O zaman $f(K
 
 ::: proof
 $\mathcal{V}$, $f(K)$ kümesinin bir açık örtüsü olsun. Her $V \in \mathcal{V}$ için $f^{-1}(V)$ ters görüntüsü @thm:mcont-open-preimage gereğince açıktır ve bu ters görüntüler $K$'yi örter. $K$ kompakt olduğundan bunların sonlu tanesi, $f^{-1}(V_1), \dots, f^{-1}(V_m)$, $K$'yi örter. O zaman $V_1, \dots, V_m$, $f(K)$ kümesini örter.
+:::
+
+::: lean thm:mcont-compact-image
 :::
 
 Dizilerle bir ispat da o kadar kısadır. $f(K)$ kümesinin bir dizisi, $x_n \in K$ olmak üzere $f(x_n)$ biçimindedir. Bir $x_{n_k}$ alt dizisi $K$'deki bir $x$ noktasına yakınsar ve o zaman @prop:mcont-sequential gereğince $f(x_{n_k}) \to f(x)$ olur.
@@ -29,6 +32,9 @@ $$ f(p) \le f(x) \le f(q) \quad \text{şu değerlerin her biri için: } x \in K 
 
 ::: proof
 @thm:mcont-compact-image gereğince $f(K)$ kümesi $\mathbb{R}$'nin kompakt bir alt kümesidir. @prop:cpt-closed-bounded gereğince sınırlı ve kapalıdır, ayrıca boş değildir. Supremumu olan $M$, $f(K)$ kümesinin noktalarının bir limitidir, bu yüzden @thm:mtop-closed-sequential gereğince $f(K)$ içindedir. Yani bir $q \in K$ için $M = f(q)$ olur. İnfimum da aynı biçimde ele alınır.
+:::
+
+::: lean thm:mcont-extreme-value
 :::
 
 $K = [a, b]$ için bu, N1'in uç değer teoremidir (@thm:extreme-value). @fig:mcont-extreme-value, bunu düzlemin kompakt bir kümesi üzerinde doğrusal bir fonksiyon için gösteriyor. En büyük değer, fonksiyonun son düzey doğrusunun kümeyle kesiştiği yerdedir.
@@ -51,6 +57,9 @@ Teorem kompaktlığı ister. $(0, 1]$ aralığında $1/x$ fonksiyonu sınırlı 
 3. $x \mapsto d(x, F)$ fonksiyonu $K$ üzerinde süreklidir ve orada pozitiftir: $d(x, F) = 0$ olsaydı $x$, $F$'nin kapanışında olurdu ve bu kapanış $F$'dir. Fonksiyonun $K$ üzerindeki en küçük değeri $r$ pozitiftir ve $d(x, y) \ge d(x, F) \ge r$ olur.
 :::
 
+::: lean cor:mcont-nearest-point
+:::
+
 Madde 3, iki kapalı küme için geçersizdir. $\mathbb{R}^2$'de $x$ ekseni ve $xy = 1$ hiperbolü kapalı ve ayrıktır, ama $(n, 0)$ ve $(n, 1/n)$ noktaları arasındaki uzaklık $1/n$'dir.
 
 ## Ters dönüşümler
@@ -63,6 +72,9 @@ $K$ kompakt bir metrik uzay ve $f \colon K \to Y$, bir $Y$ metrik uzayı üzerin
 
 ::: proof
 $g = f^{-1}$ dönüşümünün sürekli olduğunu @thm:mcont-open-preimage içindeki (3) ile gösteririz. $F$, $K$'de kapalı olsun. O zaman @prop:cpt-closed-subset gereğince $F$ kompakttır, @thm:mcont-compact-image gereğince $f(F)$ kompakttır ve @prop:cpt-closed-bounded gereğince $f(F)$, $Y$'de kapalıdır. Ama $f(F)$, $g^{-1}(F)$ ters görüntüsüdür. Yani $g$ altında her kapalı kümenin ters görüntüsü kapalıdır ve $g$ süreklidir.
+:::
+
+::: lean thm:mcont-compact-bijection
 :::
 
 İspat daha fazlasını gösterir: kompakt bir uzaydan tanımlı sürekli bir dönüşüm kapalı kümeleri kapalı kümelere gönderir (@exr:mcont-closed-map). $K = [a, b]$ için teorem, kapalı aralıklarda @thm:continuous-inverse için ikinci bir ispat verir. Ayrıca, $[0, 2\pi]$ aralığının uçları birbirine yapıştırıldığında çemberin $t \mapsto (\cos t, \sin t)$ parametrizasyonunun bir homeomorfizmaya dönüştüğünü gösterir. Sonraki “Kendinizi sınayın” kutusu bunu kesinleştirir.

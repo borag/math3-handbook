@@ -1,7 +1,7 @@
 ---
 title: Kapalı kümeleri ayıran fonksiyonlar
 source: content/N3-real-analysis/05-continuous-maps/06-mcont-urysohn.md
-source_hash: "72007b5e"
+source_hash: "023cea24"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ O zaman $g$, $X$'ten $[0, 1]$ aralığına sürekli bir dönüşümdür; ayrıca
 
 ::: proof
 Payda her noktada pozitiftir: $d(x, A) + d(x, B) = 0$ ise iki uzaklık da $0$ olur ve @eq:mcont-zero-set gereğince $x$ noktası $A \cap B$ içinde yer alır, oysa bu küme boştur. Pay ve payda @ex:mcont-distance gereğince süreklidir, bu yüzden $g$, @prop:mcont-composition gereğince süreklidir. Pay en çok paydaya eşit olduğundan değerler $[0, 1]$ içinde kalır. Son olarak $g(x) = 0$ eşitliği ancak ve ancak $d(x, A) = 0$ ise, $g(x) = 1$ eşitliği de ancak ve ancak $d(x, B) = 0$ ise sağlanır. @eq:mcont-zero-set gereğince bunlar sırasıyla $A$ ve $B$ kümelerinin noktalarıdır.
+:::
+
+::: lean prop:mcont-urysohn
 :::
 
 @fig:mcont-urysohn, düzlemde bir $A$ karesi ve bir $B$ diski için $g$'nin düzey eğrilerini gösteriyor. $a$ ve $b$ herhangi iki sayı olmak üzere $a + (b - a) g$ fonksiyonu süreklidir, $A$ üzerinde $a$'ya, $B$ üzerinde $b$'ye eşittir.
@@ -45,6 +48,9 @@ $X$ bir metrik uzay olsun.
 1. $A$ boş değilse $f(x) = d(x, A)$ alın, $A$ boşsa $f = 1$ alın.
 2. Her $U_n$, @thm:mcont-open-preimage gereğince açıktır ve $A$'yı içerir. Bütün $U_n$ kümelerinde bulunan bir $x$ noktası için $d(x, A) = 0$ olur, bu yüzden bu nokta @eq:mcont-zero-set gereğince $A$ içinde yer alır.
 3. $A$ ya da $B$ boş olduğunda $U = A$ ve $V = X$ alın, ya da tersini alın. Aksi hâlde @prop:mcont-urysohn önermesindeki $g$ ile $U = \{ g < \tfrac12 \}$ ve $V = \{ g > \tfrac12 \}$ alın. İkisi de @thm:mcont-open-preimage gereğince açıktır ve ayrıktırlar.
+:::
+
+::: lean cor:mcont-closed-sets
 :::
 
 Madde 2, her kapalı kümenin açık kümelerin sayılabilir bir kesişimi olduğunu söyler. Tümleyenler alınırsa her açık küme, kapalı kümelerin sayılabilir bir birleşimidir. Bölüm 9 ve Bölüm 13 bu türden kümelere geri döner.

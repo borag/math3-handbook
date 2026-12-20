@@ -1,7 +1,7 @@
 ---
 title: Geri çekme
 source: content/N2-multivariable-calculus/16-differential-forms/05-df-pullback.md
-source_hash: "fb4f5028"
+source_hash: "e16a76f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $V$ üzerindeki bir $f$ fonksiyonu için zincir kuralı şunu verir:
 $$ \boldsymbol{\varphi}^{*}(df) = \sum_{i=1}^{n} \Big( \frac{\partial f}{\partial y_i} \circ \boldsymbol{\varphi} \Big) \sum_{j=1}^{m} \frac{\partial \varphi_i}{\partial x_j} \, dx_j = \sum_{j=1}^{m} \frac{\partial (f \circ \boldsymbol{\varphi})}{\partial x_j} \, dx_j = d(f \circ \boldsymbol{\varphi}) . $$
 Şimdi $\omega = a \, dy_I$ olsun. O zaman $\boldsymbol{\varphi}^{*} \omega = (a \circ \boldsymbol{\varphi}) \, d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k}$ olur. Her $d\varphi_i$ tamdır, bu yüzden @thm:d-squared-zero gereğince $d(d\varphi_i) = 0$ ve @eq:df-d-product çarpım kuralı $d(d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k}) = 0$ verir. Çarpım kuralını bir kez daha uygulayıp fonksiyonlar için bulduğumuz sonucu kullanırsak,
 $$ d(\boldsymbol{\varphi}^{*} \omega) = d(a \circ \boldsymbol{\varphi}) \wedge d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k} = \boldsymbol{\varphi}^{*}(da) \wedge \boldsymbol{\varphi}^{*}(dy_I) = \boldsymbol{\varphi}^{*}(da \wedge dy_I) = \boldsymbol{\varphi}^{*}(d\omega) . $$
+:::
+
+::: lean thm:pullback-commutes-d
 :::
 
 ## Değişken değiştirme

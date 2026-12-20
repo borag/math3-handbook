@@ -1,7 +1,7 @@
 ---
 title: Sonlu kesişim özelliği ve çarpımlar
 source: content/N3-real-analysis/04-compactness/06-cpt-products.md
-source_hash: "a7995c38"
+source_hash: "b3328193"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir $K$ uzayının açık örtüsü, birleşimi $K$ olan açık kümelerin bir a
 
 ::: definition def:cpt-fip (Sonlu kesişim özelliği)
 Bir $(F_i)_{i \in I}$ kümeler ailesinin her sonlu alt ailesinin kesişimi boş değilse, bu aile **sonlu kesişim özelliği**ni (finite intersection property) taşır: tüm $i_1, \dots, i_n \in I$ için $F_{i_1} \cap \dots \cap F_{i_n} \ne \emptyset$.
+:::
+
+::: lean def:cpt-fip
 :::
 
 $n \ge 1$ olmak üzere $\mathbb{R}$ içindeki $[n, \infty)$ kapalı kümeleri sonlu kesişim özelliğini taşır, çünkü bunların sonlu bir kesişimi, $n$'si en büyük olan kümedir. Bunların kesişimi boştur. $(0, 1]$ içinde $(0, 1/n]$ kapalı kümeleri de aynı biçimde davranır. İki uzay da kompakt değildir ve sonraki önerme bunun nedeninin bu olduğunu söyler.
@@ -24,6 +27,9 @@ $K$ kompakt olsun ve $(F_i)$, sonlu kesişim özelliğini taşıyan $K$'nin kapa
 Tersine, $(U_i)$, $K$'nin sonlu alt örtüsü olmayan bir açık örtüsü olsun. $F_i = K \setminus U_i$ kümeleri kapalıdır. Sonlu bir kesişim $F_{i_1} \cap \dots \cap F_{i_n}$, $U_{i_1} \cup \dots \cup U_{i_n}$ kümesinin tümleyenidir. Bu birleşim $K$'nin tamamı olmadığından kesişim boş değildir. Ama $\bigcap_i F_i = K \setminus \bigcup_i U_i$ boştur. Demek ki koşul sağlanmaz.
 :::
 
+::: lean prop:cpt-fip
+:::
+
 Boş olmayan kümelerin iç içe bir dizisi sonlu kesişim özelliğini taşır, çünkü bunların sonlu bir kesişimi aralarındaki en küçük kümedir. Bu, iç içe aralıkların kompakt biçimini verir.
 
 ::: corollary cor:cpt-nested-compact (İç içe kompakt kümeler)
@@ -32,6 +38,9 @@ $K_1 \supseteq K_2 \supseteq K_3 \supseteq \cdots$, bir $X$ metrik uzayının bo
 
 ::: proof
 Her $K_n$, @prop:cpt-closed-bounded gereğince $X$ içinde kapalıdır, dolayısıyla kompakt $K_1$ uzayının bir kapalı kümesidir. Kümeler iç içe ve boş değildir, bu yüzden sonlu kesişim özelliğini taşırlar. @prop:cpt-fip önermesi $K_1$ uzayına uygulanınca kesişimlerinin boş olmadığı görülür. Kesişim kapalıdır ve $K_1$ içinde yer alır, bu yüzden @prop:cpt-closed-subset gereğince kompakttır.
+:::
+
+::: lean cor:cpt-nested-compact
 :::
 
 Bunu Cantor kesişim teoremiyle (@thm:cmpl-cantor-intersection) karşılaştırın. O teorem tam bir uzay ve $0$'a yakınsayan çaplar ister ve tek bir ortak nokta verir. Burada kümelerin kompaktlığı iki koşulun yerini alır ve kesişim, @fig:cpt-fip içinde olduğu gibi büyük olabilir. $K_n = [a_n, b_n]$ kapalı sınırlı aralıkları için sonuç, N1'in iç içe aralık özelliğini (@prop:reals-nested-intervals) uzunluklara bir koşul koymadan eksiksiz olarak verir.
@@ -50,6 +59,9 @@ $X$ ve $Y$ kompakt metrik uzaylar ise $X \times Y$, üç çarpım metriğinin he
 
 ::: proof
 $X \times Y$ uzayının dizisel kompakt olduğunu gösterir ve @thm:cpt-sequential-equivalence teoremini kullanırız. $(x_n, y_n)$, $X \times Y$ içinde bir dizi olsun. $X$ dizisel kompakt olduğundan bir $(x_{n_k})$ alt dizisi $X$ içinde yakınsar. $Y$ dizisel kompakt olduğundan $(y_{n_k})$ dizisinin $Y$ içinde yakınsayan bir $(y_{n_{k_j}})$ alt dizisi vardır. $(x_{n_{k_j}})$ dizisi yakınsak bir dizinin alt dizisidir, bu yüzden yine yakınsar. Böylece $(x_{n_{k_j}}, y_{n_{k_j}})$ dizisi $X \times Y$ içinde yakınsar.
+:::
+
+::: lean prop:cpt-product-two
 :::
 
 Tümevarımla, sonlu sayıda kompakt uzayın çarpımı kompakttır. Bu, $\mathbb{R}^m$ içindeki $[-R, R]^m$ küplerinin, $m$ kompakt aralığın çarpımı olarak kompakt olduğunun üçüncü bir ispatını verir.

@@ -1,7 +1,7 @@
 ---
 title: Kuadratik tam sayılar halkaları
 source: content/A4-rings/03-domains-fractions/02-idom-quadratic.md
-source_hash: "eb5026a1"
+source_hash: "7354d028"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 1'deki Gauss tam sayıları $\mathbb{Z}[i]$, tam sayılara $-1$'in bir k
 
 ::: definition def:idom-quadratic-ring (Kuadratik tam sayılar halkası)
 $d$, kare olmayan bir tam sayı olsun, yani $d \neq 0, 1$. $d < 0$ olduğunda $\sqrt d = i\sqrt{\lvert d \rvert}$ alın. $a$ ve $b$ tam sayıları için $a + b\sqrt d$ biçimindeki karmaşık sayıların $\mathbb{Z}[\sqrt d]$ kümesine **kuadratik tam sayılar halkası** (quadratic integer ring) denir.
+:::
+
+::: lean def:idom-quadratic-ring
 :::
 
 $\mathbb{Z}[\sqrt d]$ kümesi $1$'i içerir ve farklar altında kapalıdır. Çarpımlar altında da kapalıdır, çünkü $(\sqrt d)^2 = d$ olduğundan
@@ -25,6 +28,9 @@ $\mathbb{Z}[\sqrt d]$ içinde $x = a + b\sqrt d$ elemanının eşleniği $\bar x
 $$ N(x) = x \bar x = a^2 - db^2 . $$
 :::
 
+::: lean def:idom-norm
+:::
+
 $d < 0$ için eşlenik, karmaşık eşleniktir ve $N(x) = \lvert x \rvert^2 = a^2 + \lvert d \rvert b^2$, $x$'in $0$'a uzaklığının karesidir. Bu, @fig:idom-opening içindeki yarıçapın karesidir. $d > 0$ için eşlenik karmaşık eşlenik değildir ve norm negatif olabilir: $N(1 + \sqrt 2) = 1 - 2 = -1$. Her iki durumda da $N(x) = 0$ yalnızca $x = 0$ için olur, çünkü $b \neq 0$ iken $a^2 = db^2$ olsaydı $d = (a/b)^2$ bir kare olurdu.
 
 ::: proposition prop:idom-norm-multiplicative (Norm çarpımsaldır)
@@ -33,6 +39,9 @@ $\mathbb{Z}[\sqrt d]$ içindeki her $x$ ve $y$ için $\overline{xy} = \bar x \ba
 
 ::: proof
 $x = a + b\sqrt d$ ve $y = c + e\sqrt d$ olsun. @eq:idom-product içinde $b$ ve $e$ yerine $-b$ ve $-e$ alınırsa $\bar x \bar y = (ac + dbe) - (ae + bc)\sqrt d$ olur ve bu $\overline{xy}$'dir. Halka değişmeli olduğundan $N(xy) = xy \, \overline{xy} = x \bar x \, y \bar y = N(x)N(y)$ bulunur.
+:::
+
+::: lean prop:idom-norm-multiplicative
 :::
 
 Açık yazılırsa önerme şu özdeşliktir:
@@ -49,6 +58,9 @@ $\mathbb{Z}[\sqrt d]$ içindeki bir $x$ elemanı, ancak ve ancak $N(x) = \pm 1$ 
 
 ::: proof
 $xy = 1$ olsun. O zaman @prop:idom-norm-multiplicative gereğince $N(x)N(y) = N(1) = 1$ olur. İki çarpan da tam sayıdır, dolayısıyla $N(x) = \pm 1$. Tersine, $N(x) = \pm 1$ olsun. O zaman $x \cdot N(x)\bar x = N(x)^2 = 1$ olur ve $N(x)\bar x$ elemanı $\mathbb{Z}[\sqrt d]$ içindedir.
+:::
+
+::: lean prop:idom-units-norm
 :::
 
 ::: example ex:idom-units-imaginary (d < 0 için tersinir elemanlar)
@@ -83,6 +95,9 @@ $\mathbb{Z}[\sqrt 2]$ halkasının tersinir elemanları, $n \in \mathbb{Z}$ içi
 $\varepsilon = 1 + \sqrt 2$ alın. Önce $v = a + b\sqrt 2$, $v > 1$ olan tersinir bir eleman olsun. $v \geq \varepsilon$ olduğunu gösterelim. $v\bar v = \pm 1$ olduğundan $\lvert \bar v \rvert = 1/v < 1$ olur. O zaman $2a = v + \bar v > 1 - 1 = 0$ ve $2b\sqrt 2 = v - \bar v > 1 - 1 = 0$. Demek ki $a$ ve $b$ pozitif tam sayılardır ve $v = a + b\sqrt 2 \geq 1 + \sqrt 2 = \varepsilon$.
 
 Şimdi $u$ herhangi bir tersinir eleman olsun. Gerekirse $u$ yerine $-u$ alarak $u > 0$ yapın. $\varepsilon > 1$ olduğundan $\varepsilon^n \leq u < \varepsilon^{n+1}$ olacak şekilde bir $n$ tam sayısı vardır. $v = u\varepsilon^{-n}$ tersinir elemanı $1 \leq v < \varepsilon$ koşulunu sağlar. İspatın ilk paragrafına göre $v$, $1$'den büyük olamaz, dolayısıyla $v = 1$ ve $u = \varepsilon^n$ olur.
+:::
+
+::: lean prop:idom-sqrt2-units
 :::
 
 Aynı argüman, $\pm 1$'den başka bir tersinir eleman bilindiğinde her $d > 1$ için işler. O zaman $\varepsilon > 1$ olan en küçük tersinir elemanı verir ve bütün tersinir elemanlar $\pm \varepsilon^n$ olur. @exr:idom-sqrt3-units bunu $d = 3$ için, @exr:idom-pell ise her $d$ için yapar.

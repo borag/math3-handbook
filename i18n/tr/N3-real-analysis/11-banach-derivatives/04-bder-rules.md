@@ -1,7 +1,7 @@
 ---
 title: Zincir kuralı ve ortalama değer eşitsizliği
 source: content/N3-real-analysis/11-banach-derivatives/04-bder-rules.md
-source_hash: "6defa5f6"
+source_hash: "3cd0d47f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ g(f(a + h)) - g(f(a)) - B A h = B \, r_f(h) + r_g(k) . $$
 İlk terimin normu en çok $\lVert B \rVert \, \lVert r_f(h) \rVert$'dir ve bu $o(\lVert h \rVert)$'dir. İkinci terim için, $\lVert h \rVert < \eta$ iken $\lVert r_f(h) \rVert \le \lVert h \rVert$ olacak biçimde bir $\eta > 0$ seçin. O zaman $\lVert k \rVert \le (\lVert A \rVert + 1) \lVert h \rVert$ olur. $\varepsilon > 0$ olsun ve $\lVert k \rVert < \delta$ iken $\lVert r_g(k) \rVert \le \varepsilon \lVert k \rVert$ olacak biçimde bir $\delta > 0$ seçin. $\lVert h \rVert < \min(\eta, \delta / (\lVert A \rVert + 1))$ için $\lVert r_g(k) \rVert \le \varepsilon (\lVert A \rVert + 1) \lVert h \rVert$ buluruz. Yani ikinci terim de $o(\lVert h \rVert)$'dir ve @thm:nsp-bounded-continuous gereğince $BA$ sınırlı bir doğrusal dönüşümdür.
 :::
 
+::: lean thm:bder-chain-rule
+:::
+
 Sözle söylersek, bir bileşkenin türevi, türevlerin bileşkesidir. $X = Y = Z = \mathbb{R}$ için bu, N1'deki zincir kuralıdır (@thm:chain-rule). $\mathbb{R}$'den tanımlı bir $f$ için $Df(a) h = h f'(a)$'dır; burada $f'(a) \in Y$, $f$ eğrisinin hız vektörüdür.
 
 Türevlenebilir dönüşümlerin toplamları ve katları türevlenebilirdir ve kalanlar toplandığı için $D(f + g) = Df + Dg$ ve $D(c f) = c \, Df$ olur. Maksimum normlu $Y_1 \times Y_2$ içine giden $x \mapsto (f(x), g(x))$ dönüşümü, ancak ve ancak $f$ ve $g$ türevlenebilir ise $a$ noktasında türevlenebilirdir ve türevi $h \mapsto (Df(a) h, Dg(a) h)$'dir. @eq:bder-bilinear ve zincir kuralıyla bu, çarpım kuralını verir.
@@ -28,6 +31,9 @@ Türevlenebilir dönüşümlerin toplamları ve katları türevlenebilirdir ve k
 ::: corollary cor:bder-product-rule (Çarpım kuralı)
 $b \colon Y_1 \times Y_2 \to Z$ sınırlı bir çift doğrusal dönüşüm olsun; $f \colon U \to Y_1$ ve $g \colon U \to Y_2$, $a$ noktasında türevlenebilir olsun. O zaman $p(x) = b(f(x), g(x))$, $a$ noktasında türevlenebilirdir ve
 $$ Dp(a) h = b(Df(a) h, g(a)) + b(f(a), Dg(a) h) . $$
+:::
+
+::: lean cor:bder-product-rule
 :::
 
 Çarpım kuralı gerçek fonksiyonların çarpımlarını, $\mathbb{R}^n$ içindeki iki eğrinin standart iç çarpımını ve değerlerini $L(X)$ içinden alan iki dönüşümün çarpımını kapsar.
@@ -52,6 +58,9 @@ $$ \lVert \varphi(s) - \varphi(c) \rVert \le \lVert \varphi'(c) \rVert (s - c) +
 $c \in T$ ile birlikte bu, bu $s$ değerleri için $\lVert \varphi(s) - \varphi(0) \rVert \le (M + \varepsilon) s + \varepsilon$ verir. Yani $T$, $c$'den büyük noktalar içerir ve bu bir çelişkidir. Demek ki $c = 1$'dir ve $\lVert \varphi(1) - \varphi(0) \rVert \le M + 2 \varepsilon$ olur. Şimdi $\varepsilon$ sıfıra yakınsasın.
 :::
 
+::: lean lem:bder-mean-value-curve
+:::
+
 İspat bir $\xi$ noktası kullanmaz, bu yüzden her normlu uzayda çalışır. $X$ içinde $a$'dan $b$'ye giden [doğru parçası]{.idx}, $[a, b] = \{ a + t (b - a) : 0 \le t \le 1 \}$ kümesidir.
 
 ::: theorem thm:bder-mean-value (Ortalama değer eşitsizliği)
@@ -63,6 +72,9 @@ $$ \lVert f(b) - f(a) - T (b - a) \rVert \le \sup_{x \in [a, b]} \lVert Df(x) - 
 
 ::: proof
 Birinci biçim, ikincisinin $T = 0$ durumudur. $g(x) = f(x) - T x$ olsun; böylece $Dg(x) = Df(x) - T$ olur. $M$ de @eq:bder-mean-value içindeki supremum olsun. $t \in [0, 1]$ için $\varphi(t) = g(a + t(b - a))$ alın. $t \mapsto a + t(b - a)$ dönüşümünün türevi $s \mapsto s (b - a)$'dır, bu yüzden zincir kuralıyla $\varphi'(t) = Dg(a + t(b - a))(b - a)$ olur ve $\lVert \varphi'(t) \rVert \le M \lVert b - a \rVert$ elde edilir. $\varphi$ dönüşümü @prop:bder-unique gereğince süreklidir. @lem:bder-mean-value-curve, $\lVert g(b) - g(a) \rVert \le M \lVert b - a \rVert$ verir ve bu, @eq:bder-mean-value eşitsizliğidir.
+:::
+
+::: lean thm:bder-mean-value
 :::
 
 En çok kullandığımız biçim ikincisidir. Bu biçim, $Df$'nin $T$'ye yakın olduğu bir kümede $f$'nin, doğrusal kısmı $T$'ye yakın olduğunu söyler. Kendi noktalarından herhangi ikisi arasındaki doğru parçasını içeren bir $C$ kümesine [dışbükey]{.idx} denir. $\lVert Df \rVert \le M$ olan dışbükey bir açık kümede $f$ dönüşümü $M$ sabitiyle Lipschitz'tir. Yuvarlar dışbükeydir, bu yüzden türevi her noktanın yakınında sınırlı olan bir dönüşüm yerel olarak Lipschitz'tir.
@@ -77,6 +89,9 @@ $U \subseteq X$ açık ve bağlantılı olsun, $f \colon U \to Y$ türevlenebili
 
 ::: proof
 $x \in U$ olsun ve $B(x, r) \subseteq U$ olsun. Yuvar dışbükeydir, bu yüzden $0$ sınırıyla uygulanan @thm:bder-mean-value teoremi, $f$'nin $B(x, r)$ üzerinde sabit olduğunu gösterir. $x_0 \in U$ seçin ve $A = \{ x \in U : f(x) = f(x_0) \}$ olsun. $A$'nın her noktasının $A$ içinde bir yuvarı vardır ve $U \setminus A$'nın her noktasının $U \setminus A$ içinde bir yuvarı vardır. Yani $A$ ve $U \setminus A$ açıktır ve $A$, $x_0$'ı içerir. $U$ bağlantılı olduğu için (@def:mcon-connected) $U \setminus A$ boştur ve $U$ üzerinde $f = f(x_0)$'dır.
+:::
+
+::: lean prop:bder-zero-derivative
 :::
 
 İspat, yerel olarak sabit fonksiyonlar için @exr:mcon-discrete-values alıştırmasının 1. maddesidir. $U$ kümesi bağlantılı olmalıdır: ayrık iki yuvarın birleşimi üzerinde, iki değer alan bir fonksiyonun türevi sıfırdır.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.92pt" height="129.92pt" viewBox="0 0 377.92 129.92">
 <!-- figure f1-truth-rows from figs/F1/f1-truth-rows.py, function tree; fig:stmt-truth-rows -->
-<metadata id="m3-figure">{"name": "f1-truth-rows", "source": "figs/F1/f1-truth-rows.py", "function": "tree", "labels": ["fig:stmt-truth-rows"], "sha256": "2f4baef6507ddea280d0c4dfa405733edf4ffd479715abf178d1105af59c97cb", "alt": "A binary tree with three levels labelled p, q and r. At each node one branch is marked T and the other F. The eight leaves are labelled TTT, TTF, TFT, TFF, FTT, FTF, FFT and FFF. The path T, F, T is highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "f1-truth-rows", "source": "figs/F1/f1-truth-rows.py", "function": "tree", "labels": ["fig:stmt-truth-rows"], "sha256": "9ed94d2b4c299b7adf58be606171269e2343312b6d49e12f3a2a4751b29f705f", "alt": "A binary tree with three levels labelled p, q and r. At each node one branch is marked T and the other F. The eight leaves are labelled TTT, TTF, TFT, TFF, FTT, FTF, FFT and FFF. The path T, F, T is highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -56,10 +56,10 @@
 <path fill="#1f2328" d="M 324.31 117.3 C 324.31 116.42 323.59 115.7 322.71 115.7 C 321.84 115.7 321.12 116.42 321.12 117.3 C 321.12 118.18 321.84 118.89 322.71 118.89 C 323.59 118.89 324.31 118.18 324.31 117.3 Z M 324.31 117.3 "/>
 <path fill="#1f2328" d="M 368.93 117.3 C 368.93 116.42 368.21 115.7 367.33 115.7 C 366.45 115.7 365.74 116.42 365.74 117.3 C 365.74 118.18 366.45 118.89 367.33 118.89 C 368.21 118.89 368.93 118.18 368.93 117.3 Z M 368.93 117.3 "/>
 <g fill="#962c8d">
-<use xlink:href="#glyph-0-0" x="157.119" y="25.105"/>
+<use xlink:href="#glyph-0-0" x="157.742" y="19.261"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="259.731" y="25.105"/>
+<use xlink:href="#glyph-0-1" x="259.08" y="19.261"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="90.234" y="63.009"/>

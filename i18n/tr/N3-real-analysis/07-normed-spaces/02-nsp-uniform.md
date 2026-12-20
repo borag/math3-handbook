@@ -1,7 +1,7 @@
 ---
 title: Dönüşümlerin düzgün yakınsaklığı
 source: content/N3-real-analysis/07-normed-spaces/02-nsp-uniform.md
-source_hash: "9c7b7d36"
+source_hash: "f5204e53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ N1, $D \subseteq \mathbb{R}$ kümesi üzerindeki gerçek fonksiyonlar için düz
 $X$ bir küme, $(Y, d)$ bir metrik uzay ve $f_n, f \colon X \to Y$ olsun. Her $\varepsilon > 0$ için şu koşulu sağlayan bir $N$ varsa $(f_n)$ dizisi $X$ üzerinde $f$'ye **düzgün yakınsar** (converges uniformly):
 $$ d\big( f_n(x), f(x) \big) < \varepsilon \quad \text{şu değerlerin her biri için: } n \ge N \text{ ve } x \in X . $$
 Her $x \in X$ için $Y$ içinde $f_n(x) \to f(x)$ oluyorsa dizi $f$'ye [noktasal]{.idx} yakınsar.
+:::
+
+::: lean def:nsp-uniform-convergence
 :::
 
 N1'de olduğu gibi $N$, $\varepsilon$'a bağlıdır, $x$'e bağlı değildir. Düzgün yakınsaklık, aynı limite noktasal yakınsaklığı verir. Değerlerini bir normlu $Y$ uzayında alan dönüşümler için koşul $\sup_{x \in X} \lVert f_n(x) - f(x) \rVert \to 0$ biçiminde yazılır. Sınırlı gerçek fonksiyonlar için bu koşul, $f_n \to f$ olduğunu Bölüm 1'deki $B(X)$ uzayında söyler. Dolayısıyla @ex:nsp-normed-spaces içindeki normlu $B(X)$ uzayında da söyler.
@@ -48,6 +51,9 @@ $\varepsilon > 0$ olsun. Her $x \in X$ için $d(f_n(x), f(x)) < \varepsilon/3$ o
 $$ d\big( f(x), f(a) \big) \le d\big( f(x), f_n(x) \big) + d\big( f_n(x), f_n(a) \big) + d\big( f_n(a), f(a) \big) < \varepsilon . $$
 :::
 
+::: lean thm:nsp-uniform-limit
+:::
+
 $a$ noktasındaki süreklilik yalnızca $a$ yakınındaki değerleri gerektirir. Bu yüzden teorem, $X$'in her noktasının, üzerinde $f_n \to f$ düzgün olan bir yuvarı varsa da geçerlidir. $\sum x^k$ geometrik serisi her $r < 1$ için $[-r, r]$ üzerinde düzgün yakınsar, çünkü orada $x^n$ teriminden sonraki kuyruk en çok $r^{n+1}/(1 - r)$ olur. Seri $(-1, 1)$ üzerinde düzgün yakınsamaz, çünkü toplamı $1/(1 - x)$ orada sınırlı değildir. $(-1, 1)$ aralığının her noktası bir $[-r, r]$ aralığının içindedir, dolayısıyla toplam $(-1, 1)$ üzerinde süreklidir.
 
 Limitini bilmeden bir dizinin düzgün yakınsadığını göstermek için bir Cauchy koşuluna ihtiyacımız vardır.
@@ -55,6 +61,9 @@ Limitini bilmeden bir dizinin düzgün yakınsadığını göstermek için bir C
 ::: definition def:nsp-uniformly-cauchy (Düzgün Cauchy dizisi)
 $X$ bir küme ve $(Y, d)$ bir metrik uzay olsun. Her $\varepsilon > 0$ için şu koşulu sağlayan bir $N$ varsa $f_n \colon X \to Y$ dönüşümlerinin dizisine **düzgün Cauchy dizisi** (uniformly Cauchy sequence) denir:
 $$ d\big( f_n(x), f_m(x) \big) < \varepsilon \quad \text{şu değerlerin her biri için: } m, n \ge N \text{ ve } x \in X . $$
+:::
+
+::: lean def:nsp-uniformly-cauchy
 :::
 
 ::: proposition prop:nsp-uniformly-cauchy (Düzgün Cauchy dizileri yakınsar)
@@ -65,6 +74,9 @@ $X$ bir küme ve $Y$ tam bir metrik uzay olsun. $f_n \colon X \to Y$ dönüşüm
 $f_n \to f$ düzgünse $n \ge N$ için $d(f_n(x), f(x)) < \varepsilon/2$ olacak şekilde $N$ alın ve üçgen eşitsizliğini kullanın. Tersine, $(f_n)$ düzgün Cauchy olsun. Her $x$ için $(f_n(x))$ dizisi $Y$ içinde bir Cauchy dizisidir. $Y$ tam olduğundan bu dizinin bir $f(x)$ limiti vardır. $\varepsilon > 0$ olsun ve $N$'yi tanımdaki gibi alın. $n \ge N$ ve $x \in X$ sabit olsun. Her $m \ge N$ için
 $$ d\big( f_n(x), f(x) \big) \le d\big( f_n(x), f_m(x) \big) + d\big( f_m(x), f(x) \big) < \varepsilon + d\big( f_m(x), f(x) \big) . $$
 Son terim $m \to \infty$ iken $0$'a yakınsar, dolayısıyla $d(f_n(x), f(x)) \le \varepsilon$ olur. Bu, her $n \ge N$ ve her $x$ için geçerlidir. Demek ki $f_n \to f$ düzgündür.
+:::
+
+::: lean prop:nsp-uniformly-cauchy
 :::
 
 İspat, @thm:cmpl-bounded-functions ispatında $\mathbb{R}$ yerine $Y$ konularak elde edilir. Dönüşümlerin sınırlı olması gerekmez ve $\mathbb{R}$'nin tamlığının yerini $Y$'nin tamlığı alır. @exr:mcont-hilbert-curve içindeki Hilbert eğrisi, $[0, 1]$ aralığından tam $\mathbb{R}^2$ uzayına giden dönüşümlerin bu türden bir düzgün limitidir.

@@ -1,7 +1,7 @@
 ---
 title: Noktasal ve düzgün sınırlar
 source: content/N3-real-analysis/10-arzela-ascoli/02-asc-bounded.md
-source_hash: "33df6e43"
+source_hash: "ea00633e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bundan sonra $K$ kompakt bir metrik uzaydır ve $C(K)$, $K$ üzerindeki sürekli
 
 ::: definition def:asc-pointwise-bounded (Noktasal sınırlı aile)
 Bir $X$ kümesi üzerindeki gerçek fonksiyonlardan oluşan bir $\mathcal{F}$ ailesinde her $x \in X$ için $\sup_{f \in \mathcal{F}} |f(x)| < \infty$ ise bu aileye **noktasal sınırlı** (pointwise bounded) denir. $\sup_{f \in \mathcal{F}} \sup_{x \in X} |f(x)| < \infty$ ise aileye **düzgün sınırlı** (uniformly bounded) denir.
+:::
+
+::: lean def:asc-pointwise-bounded
 :::
 
 $C(K)$'nin bir alt kümesi, ancak ve ancak $C(K)$ normlu uzayının sınırlı bir kümesi ise düzgün sınırlıdır. Düzgün sınırlı bir aile noktasal sınırlıdır. Tersi $[0, 1]$ üzerinde bile geçersizdir.
@@ -27,6 +30,9 @@ $\mathcal{F} \subseteq C(K)$ eş sürekli ve noktasal sınırlı bir aile olsun.
 ::: proof
 @thm:asc-uniform-equicontinuity gereğince aile düzgün eş süreklidir. @eq:asc-uniformly-equicontinuous içinde $\varepsilon = 1$ için $\delta$ seçin. Kompakt $K$ uzayı tümüyle sınırlıdır, bu yüzden sonlu bir $\delta$-ağı $x_1, \dots, x_m$ vardır (@def:cpt-epsilon-net). $M_i = \sup_{f \in \mathcal{F}} |f(x_i)|$ olsun. Aile noktasal sınırlı olduğundan bu sayı sonludur. $x \in K$ için $d(x, x_i) < \delta$ olacak şekilde bir $i$ seçin. O zaman her $f \in \mathcal{F}$ için
 $$ |f(x)| \le |f(x_i)| + |f(x) - f(x_i)| < \max(M_1, \dots, M_m) + 1 . $$
+:::
+
+::: lean prop:asc-uniform-bound
 :::
 
 İspat, değerlerin bilindiği sonlu sayıda nokta kullanır ve eş süreklilik sınırı bu noktalardan $K$'nin tamamına taşır. @sec:asc-theorem kısmındaki Arzelà ve Ascoli teoremi, sınırlar yerine yakınsaklık için aynı fikri kullanır.

@@ -1,7 +1,7 @@
 ---
 title: Halkalar
 source: content/A4-rings/01-rings-ideals/01-rng-rings.md
-source_hash: "5ed27abe"
+source_hash: "7d0e00e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,12 +19,18 @@ Bir $R$ kümesi üzerinde bir toplama $(a, b) \mapsto a + b$ ve bir çarpma $(a,
 4. dağılma özellikleri sağlanır: her $a, b, c$ için $a(b + c) = ab + ac$ ve $(a + b)c = ac + bc$.
 :::
 
+::: lean def:rng-ring
+:::
+
 İlk aksiyom, A3'teki [[abelian-group|değişmeli grup]] tanımıdır (@def:grp-abelian) ve $R$'nin toplamsal grubu bu gruptur. Çarpma $R$'yi bir grup yapmaz, çünkü $0$'ın tersi yoktur (aşağıdaki küçük halka dışında). İki dağılma özelliği, iki işlemi birbirine bağlayan tek aksiyomlardır. Bunlar olmasa halka, aynı küme üzerinde birbiriyle ilgisiz iki yapıdan ibaret olurdu.
 
 $1$ elemanı tektir: $1'$ ikinci bir eleman ise $1 = 1 \cdot 1' = 1'$ olur. Ona $R$'nin birim elemanı diyoruz. Bazı kitaplar birim eleman istemez ve onlara göre çift tam sayılar $2\mathbb{Z}$ bir halkadır. Bu ciltte her halkanın bir $1$'i vardır, bu yüzden $2\mathbb{Z}$ halka değildir.
 
 ::: definition def:rng-commutative (Değişmeli halka)
 $R$ halkasında her $a, b$ için $ab = ba$ ise $R$'ye **değişmeli halka** (commutative ring) denir.
+:::
+
+::: lean def:rng-commutative
 :::
 
 ::: example ex:rng-number-rings (Sayı halkaları)
@@ -65,6 +71,9 @@ $R$ bir halka ve $a, b, c \in R$ olsun. O zaman:
 4. 2. maddeye göre $(-1)a = -(1a) = -a$.
 5. $1 = 0$ ise 1. maddeye göre her $a$ için $a = 1a = 0a = 0$.
 6. Dağılma özelliği ve 2. maddeye göre $a(b - c) = ab + a(-c) = ab - ac$. İkinci kural benzerdir.
+:::
+
+::: lean prop:rng-basic-rules
 :::
 
 İspatın 1. maddesi, $1 \neq 0$ olan bir halkada $0$'ın neden tersi olmadığını gösterir: $0b = 1$ ise $1 = 0$ olur. Bu yüzden sıfır halkası dışındaki her halkada “sıfıra bölme” imkânsızdır.

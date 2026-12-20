@@ -1,7 +1,7 @@
 ---
 title: Düzgün sınırlılık
 source: content/N3-real-analysis/09-baire/06-baire-uniform-boundedness.md
-source_hash: "2209f496"
+source_hash: "be4e74df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Böylece $\lVert T_i u \rVert \le 2n/s$ olur ve $s \to r$ alınırsa $\lVert T_i
 2. Normlar sınırsızsa hiçbir $A_n$ bir yuvar içermez. Yani her $A_n$ kapalı kümesinin içi boştur ve $A_n$ hiçbir yerde yoğun olmayan bir kümedir. $\sup_i \lVert T_i x \rVert < \infty$ olan noktalar, birinci kategoriden $\bigcup_n A_n$ kümesini oluşturur. Bu kümenin tümleyeni rezidüeldir ve @cor:baire-category gereğince yoğundur.
 :::
 
+::: lean thm:baire-uniform-boundedness
+:::
+
 Banach ve Steinhaus 2. maddeye tekilliklerin yoğunlaşması ilkesi adını verdi [@banachsteinhaus1927]. Normlar sınırsızsa kötü noktalar seyrek değil, tipiktir.
 
 ::: corollary cor:baire-pointwise-limit (Sınırlı doğrusal dönüşümlerin noktasal limitleri)
@@ -50,6 +53,9 @@ $V$ bir Banach uzayı, $W$ bir normlu uzay ve $T_k \colon V \to W$, her $x \in V
 
 ::: proof
 Limit toplamlara ve katlara uyduğundan $T$ doğrusaldır. Yakınsak bir dizi sınırlıdır, dolayısıyla her $x$ için $\sup_k \lVert T_k x \rVert < \infty$ olur ve @thm:baire-uniform-boundedness gereğince $C = \sup_k \lVert T_k \rVert$ sonludur. O zaman $\lVert T x \rVert = \lim_k \lVert T_k x \rVert \le C \lVert x \rVert$ olur.
+:::
+
+::: lean cor:baire-pointwise-limit
 :::
 
 $V$ uzayının tamlığı gereklidir.

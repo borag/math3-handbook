@@ -1,7 +1,7 @@
 ---
 title: Asal ve maksimal idealler
 source: content/A4-rings/02-quotient-rings/04-rquo-prime-maximal.md
-source_hash: "d680799d"
+source_hash: "f063a3a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ $R$ değişmeli halkasında $1 \neq 0$ ise ve $ab = 0$ olduğunda $a = 0$ ya da 
 Bir $R$ değişmeli halkasının $P$ idealine, $P \neq R$ ise ve $R$ içindeki her $a$, $b$ için $ab \in P$ olduğunda $a \in P$ ya da $b \in P$ oluyorsa **asal ideal** (prime ideal) denir.
 :::
 
+::: lean def:rquo-prime-ideal
+:::
+
 ::: definition def:rquo-maximal-ideal (Maksimal ideal)
 Bir $R$ değişmeli halkasının $M$ idealine, $M \neq R$ ise ve $M \subseteq J \subseteq R$ koşulunu sağlayan $J$ idealleri yalnızca $J = M$ ve $J = R$ ise **maksimal ideal** (maximal ideal) denir.
+:::
+
+::: lean def:rquo-maximal-ideal
 :::
 
 ::: theorem thm:rquo-prime-maximal (Bölüm halkalarıyla asal ve maksimal idealler)
@@ -32,6 +38,9 @@ $R$ değişmeli halkasının bir $I$ ideali olsun.
 2. @thm:rquo-correspondence gereğince $R/I$ halkasının idealleri, $R$ halkasının $I$'yı içeren idealleriyle eşleşir. $I$'nın kendisi sıfır idealle, $R$ ise $R/I$'nın tamamıyla eşleşir. Bu yüzden $I$, ancak ve ancak $R/I \neq \{\bar 0\}$ ise ve $R/I$ halkasının $\{\bar 0\}$ ile $R/I$ dışında ideali yoksa maksimaldir. @thm:rng-field-ideals gereğince bu, ancak ve ancak $R/I$ bir cisim ise gerçekleşir.
 :::
 
+::: lean thm:rquo-prime-maximal
+:::
+
 @exr:rquo-prime-maximal-proof, 2. madde için karşılık teoremi yerine elemanlarla ikinci bir ispat ister.
 
 ::: proposition prop:rquo-maximal-is-prime (Maksimal idealler asaldır)
@@ -42,12 +51,18 @@ Değişmeli bir halkada her maksimal ideal asaldır.
 $M$ maksimalse $R/M$ bir cisimdir, dolayısıyla bir tamlık bölgesidir ve @thm:rquo-prime-maximal gereğince $M$ asaldır.
 :::
 
+::: lean prop:rquo-maximal-is-prime
+:::
+
 ::: corollary cor:rquo-zn-field ($n$ modülünde tam sayılar ne zaman cisim olur)
 $n \geq 2$ olsun. $\mathbb{Z}/n$ halkası, ancak ve ancak bir tamlık bölgesi ise cisimdir; bu da ancak ve ancak $n$ asal ise gerçekleşir.
 :::
 
 ::: proof
 $n$ asal ise $n\mathbb{Z}$ maksimaldir, dolayısıyla $\mathbb{Z}/n$ bir cisimdir. $1 < a, b < n$ olmak üzere $n = ab$ ise $\bar a$ ve $\bar b$ sınıfları sıfırdan farklıdır ama $\bar a \bar b = \bar 0$ olur, yani $\mathbb{Z}/n$ bir tamlık bölgesi değildir.
+:::
+
+::: lean cor:rquo-zn-field
 :::
 
 ## Tam sayıların asal idealleri

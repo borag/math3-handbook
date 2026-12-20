@@ -1,7 +1,7 @@
 ---
 title: Tamlama
 source: content/N3-real-analysis/03-complete-spaces/05-cmpl-completion.md
-source_hash: "b533096a"
+source_hash: "f5d34159"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{Q}$ uzayı tam değildir, ama tam olan $\mathbb{R}$ uzayının içinde 
 
 ::: definition def:cmpl-completion (Tamlama)
 Tam bir $\widehat{X}$ metrik uzayı ile, görüntüsü $\iota(X)$ $\widehat{X}$ içinde yoğun olan bir $\iota \colon X \to \widehat{X}$ izometrik gömmesinin oluşturduğu çifte bir $X$ metrik uzayının bir **tamlama**sı (completion) denir.
+:::
+
+::: lean def:cmpl-completion
 :::
 
 Demek ki $\mathbb{Q}$'dan $\mathbb{R}$'ye içerme dönüşümüyle birlikte $\mathbb{R}$ uzayı, $\mathbb{Q}$'nun bir tamlamasıdır. Daha genel olarak, $X$ tam bir $Y$ uzayının alt kümesiyse $\overline{X}$ kapanışı @thm:cmpl-closed-subspace gereğince tamdır ve $X$ onun içinde yoğundur. Yani içerme dönüşümüyle birlikte $\overline{X}$, $X$'in bir tamlamasıdır. Bu, $(0, 1)$ için $[0, 1]$ tamlamasını verir. $\{ 1/n : n \ge 1 \}$ için ise aynı kümeye $0$ noktasının eklenmesiyle elde edilen kümeyi verir. Tam bir uzay kendi tamlamasıdır.
@@ -32,6 +35,9 @@ $(x_n)$ ve $(y_n)$, $X$ içinde Cauchy dizileriyse $d(x_n, y_n)$ gerçek sayıla
 İki kez kullanılan ters üçgen eşitsizliğiyle (@prop:ms-reverse-triangle),
 $$ |d(x_m, y_m) - d(x_n, y_n)| \le |d(x_m, y_m) - d(x_n, y_m)| + |d(x_n, y_m) - d(x_n, y_n)| \le d(x_m, x_n) + d(y_m, y_n) . $$
 Sağ taraf, $m$ ve $n$ yeterince büyükse $\varepsilon$'dan küçüktür. Demek ki $(d(x_n, y_n))$ gerçek sayıların bir Cauchy dizisidir ve Cauchy ölçütü gereğince yakınsar.
+:::
+
+::: lean lem:cmpl-distance-limit
 :::
 
 $\mathcal{C}$ üzerinde, $d(x_n, y_n) \to 0$ olduğunda $(x_n) \sim (y_n)$ bağıntısını tanımlayın. Bu bağıntı yansıyan ve simetriktir. Geçişkenliği de $d(x_n, z_n) \le d(x_n, y_n) + d(y_n, z_n)$ üçgen eşitsizliğinden gelir. Yani bir denklik bağıntısıdır (@def:equivalence-relation). $\widehat{X} = \mathcal{C}/{\sim}$ bölüm kümesi olsun (@def:quotient-set) ve $(x_n)$ dizisinin sınıfını $[x_n]$ ile gösterin. İki sınıf için şunu tanımlayın:
@@ -57,6 +63,9 @@ $$ d(x_k, x_l) = \widehat{d}(\iota(x_k), \iota(x_l)) < \tfrac1k + \widehat{d}(\x
 yani $(x_k)$, $X$ içinde bir Cauchy dizisidir. $\xi$ onun sınıfı olsun. @eq:cmpl-iota-limit gereğince $\iota(x_k) \to \xi$ olur, dolayısıyla $\widehat{d}(\xi_k, \xi) < 1/k + \widehat{d}(\iota(x_k), \xi) \to 0$. Yani $\xi_k \to \xi$.
 
 Madde 2, sonraki kısmın genişleme teoreminden çıkar ve onu orada ispatlarız.
+:::
+
+::: lean thm:cmpl-completion-exists
 :::
 
 İspat, yeni noktaların ne olduğunu gösterir. $\xi = [x_n]$ sınıfı, $\iota(x_n)$ noktalarının $\widehat{X}$ içindeki limitidir. Yani $X$'in her Cauchy dizisi $\widehat{X}$ içinde tanımladığı sınıfa yakınsar. $X$ uzayı ancak ve ancak $\iota$ örten olduğunda, yani her sınıf sabit bir dizi içerdiğinde tamdır.

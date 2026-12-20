@@ -1,7 +1,7 @@
 ---
 title: Temel bölgeler
 source: content/N2-multivariable-calculus/13-green/02-green-elementary.md
-source_hash: "b1f6e010"
+source_hash: "162b22d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Aşağıdaki üç özelliğe sahip bir $D \subseteq \mathbb{R}^2$ kümesine **te
 1. $[a, b]$ üzerinde sürekli $\varphi_1 \le \varphi_2$ fonksiyonları için $D = \{ (x, y) : a \le x \le b, \ \varphi_1(x) \le y \le \varphi_2(x) \}$.
 2. $[c, d]$ üzerinde sürekli $\psi_1 \le \psi_2$ fonksiyonları için $D = \{ (x, y) : c \le y \le d, \ \psi_1(y) \le x \le \psi_2(y) \}$.
 3. $D$'nin sınırı, parçalı $C^1$ olan bir kapalı eğridir.
+:::
+
+::: lean def:elementary-region
 :::
 
 Bir daire, bir üçgen, bir dikdörtgen ve $0 \le x \le 1$ için $y = x^2$ ile $y = x$ grafikleri arasında kalan bölge temel bölgedir. @fig:green-elementary içindeki resim sonuncuyu iki biçimde de tarif ediyor. Dairesel halka temel bölge değildir, çünkü deliğinden geçen bir düşey doğru onunla iki doğru parçasında kesişir.

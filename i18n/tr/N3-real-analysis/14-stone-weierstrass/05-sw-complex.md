@@ -1,7 +1,7 @@
 ---
 title: Karmaşık biçim ve trigonometrik polinomlar
 source: content/N3-real-analysis/14-stone-weierstrass/05-sw-complex.md
-source_hash: "a37dbd8d"
+source_hash: "f5c8e255"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,12 +30,18 @@ Bunlar $A_{\mathbb{R}}$ içindedir, çünkü $A$ eşlenik almaya göre kapalıd�
 $u$ ve $v$ gerçek olmak üzere $h = u + iv \in C(K, \mathbb{C})$ olsun ve $\varepsilon > 0$ olsun. $\lVert u - a \rVert_\infty < \varepsilon/2$ ve $\lVert v - b \rVert_\infty < \varepsilon/2$ olacak biçimde $a, b \in A_{\mathbb{R}}$ seçin. O zaman $a + ib \in A$ ve $\lVert h - (a + ib) \rVert_\infty \le \lVert u - a \rVert_\infty + \lVert v - b \rVert_\infty < \varepsilon$ olur.
 :::
 
+::: lean thm:sw-complex
+:::
+
 ## Trigonometrik polinomlar
 
 ::: definition def:sw-trigonometric-polynomial (Trigonometrik polinom)
 $c_k$ katsayıları karmaşık sayılar olmak üzere, derecesi en çok $n$ olan bir **trigonometrik polinom** (trigonometric polynomial) şu biçimdeki bir fonksiyondur:
 $$ P(\theta) = \sum_{k=-n}^{n} c_k e^{ik\theta} \qquad (\theta \in \mathbb{R}) $$
 $e^{ik\theta} = \cos k\theta + i \sin k\theta$ olduğundan bu fonksiyon $a_0 + \sum_{k=1}^{n} (a_k \cos k\theta + b_k \sin k\theta)$ biçiminde de yazılır ve $P$ ancak ve ancak $a_k$ ve $b_k$ katsayıları gerçek ise gerçektir.
+:::
+
+::: lean def:sw-trigonometric-polynomial
 :::
 
 Her trigonometrik polinomun periyodu $2\pi$'dir. Periyodu $2\pi$ olan bir $f \colon \mathbb{R} \to \mathbb{C}$ fonksiyonu, çember üzerinde $F(e^{i\theta}) = f(\theta)$ ile bir $F$ fonksiyonu tanımlar. $f$ sürekliyse $F$ de süreklidir. Bunu görmek için $C$, $\mathbb{C}$'nin kapalı bir kümesi olsun. $F^{-1}(C)$ kümesi, $\{ \theta \in [0, 2\pi] : f(\theta) \in C \}$ kompakt kümesinin $\theta \mapsto e^{i\theta}$ sürekli dönüşümü altındaki görüntüsüdür. Bu yüzden @thm:mcont-compact-image gereğince kompakttır, dolayısıyla kapalıdır ve $F$ süreklidir.

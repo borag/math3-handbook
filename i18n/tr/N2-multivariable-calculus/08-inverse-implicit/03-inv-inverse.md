@@ -1,7 +1,7 @@
 ---
 title: Ters fonksiyon teoremi
 source: content/N2-multivariable-calculus/08-inverse-implicit/03-inv-inverse.md
-source_hash: "dfe197a5"
+source_hash: "97c6f7fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $$ \frac{\lVert \mathbf{g}(\mathbf{y} + \mathbf{k}) - \mathbf{g}(\mathbf{y}) - M
 $\mathbf{k} \to \mathbf{0}$ iken Adım 3 gereğince $\mathbf{h} \to \mathbf{0}$ olur ve sağ taraf $0$'a yakınsar. Demek ki $\mathbf{g}$, $\mathbf{y}$ noktasında türevlenebilirdir ve $D\mathbf{g}(\mathbf{y}) = M^{-1} = D\mathbf{f}(\mathbf{g}(\mathbf{y}))^{-1}$ olur. Bu, @eq:inv-ift-derivative eşitliğidir.
 
 *Adım 5: ters $C^1$ sınıfındandır.* Tersin ek matrisle verilen formülüne (@prop:adjugate) göre $M^{-1}$ matrisinin her elemanı, $M$'nin elemanlarına göre bir polinomun $\det M$'ye bölünmesiyle elde edilir. $D\mathbf{f}(\mathbf{g}(\mathbf{y}))$ matrisinin elemanları $\mathbf{y}$ değişkeninin sürekli fonksiyonlarıdır, çünkü bunlar $\mathbf{f}$ dönüşümünün sürekli kısmi türevlerinin sürekli $\mathbf{g}$ dönüşümüyle bileşkesidir. Determinant $W$ üzerinde sıfır değildir. Böylece $D\mathbf{g}(\mathbf{y})$ matrisinin elemanları, yani $\mathbf{g}$ dönüşümünün kısmi türevleri $W$ üzerinde süreklidir ve $\mathbf{g}$, $C^1$ sınıfındandır (@def:class-c1-rn).
+:::
+
+::: lean thm:inverse-function
 :::
 
 İspat, teoremin söylediğinden fazlasını verir. @eq:inv-ift-ball eşitsizliğindeki $r$ sayısı cinsinden $W$ için bir büyüklük verir. Ayrıca $\mathbf{g}(\mathbf{y})$ değerini hesaplamak için bir yöntem verir: $\boldsymbol{\varphi}_{\mathbf{y}}$ dönüşümünü $\mathbf{a}$ noktasından başlayarak yineleyin; her adım hatayı en az yarıya indirir. Yöntem bütün adımlarda tek bir $A^{-1}$ matrisini kullanır. @sec:inv-newton kısmındaki Newton yöntemi matrisi her adımda günceller ve çok daha hızlı yakınsar.

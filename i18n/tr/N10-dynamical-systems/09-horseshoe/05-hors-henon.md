@@ -1,7 +1,7 @@
 ---
 title: Hénon dönüşümü
 source: content/N10-dynamical-systems/09-horseshoe/05-hors-henon.md
-source_hash: "5d8431cc"
+source_hash: "e519db4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,31 @@ $a = 5$, $b = 0.3$ için $F$ dönüşümünün koni testi. (a) $Q$ karesi, $\Lam
 4. Noktaları $(u_k, u_{k-1})$ olan yörüngeyi ve en büyük $\lvert G(u)_k \rvert$ değerini döndürün.
 
 ```go file=examples/N10/horseshoe/horseshoe.go region=periodic
+u := make([]float64, n)
+sign := func(k int) float64 {
+    if w[k] == 0 {
+        return -1
+    }
+    return 1
+}
+for k := range u {
+    u[k] = sign(k) * Radius(a, b)
+}
+// the contraction T(u)_k = s_k sqrt(a - u_{k+1} + b u_{k-1})
+for it := 0; it < 60; it++ {
+    v := make([]float64, n)
+    for k := range v {
+        v[k] = sign(k) * math.Sqrt(a-u[(k+1)%n]+b*u[(k+n-1)%n])
+    }
+    u = v
+}
+// Newton's method on G(u)_k = u_{k+1} - a + u_k^2 - b u_{k-1}
+for it := 0; it < 3; it++ {
+    du := newton(a, b, u)
+    for k := range u {
+        u[k] -= du[k]
+    }
+}
 ```
 :::
 
@@ -83,6 +108,43 @@ $a = 5$ ve $b = 0.3$ için $0$ ve $1$ kodları, $u^2 + (1 - b) u - a = 0$ denkle
 4. Kutu toleranstan büyükse ya da kodunda işaret varsa ve kutu toleransın altmış dörtte birinden büyükse, kutuyu uzun kenarı boyunca ikiye bölün ve her yarı için 2. adıma gidin. Aksi hâlde kutuyu çıktı olarak verin.
 
 ```go file=examples/N10/horseshoe/horseshoe.go region=boxes
+var visit func(B Box)
+visit = func(B Box) {
+    c := make([]int, 2*n)
+    for _, back := range []bool{false, true} {
+        C := B
+        for k := 0; k <= n; k++ {
+            if k > 0 {
+                C = image(a, b, C, back)
+            }
+            if !meets(C, r) {
+                return
+            }
+            i := n + k
+            if back {
+                i = n - k
+            }
+            if i >= 0 && i < 2*n {
+                c[i] = signOf(C.U)
+            }
+        }
+    }
+    side := math.Max(B.U.Hi-B.U.Lo, B.W.Hi-B.W.Lo)
+    if side <= tol && (decided(c) || side <= tol/64) {
+        out, codes = append(out, B), append(codes, c)
+        return
+    }
+    if B.U.Hi-B.U.Lo >= B.W.Hi-B.W.Lo {
+        mid := (B.U.Lo + B.U.Hi) / 2
+        visit(Box{Interval{B.U.Lo, mid}, B.W})
+        visit(Box{Interval{mid, B.U.Hi}, B.W})
+    } else {
+        mid := (B.W.Lo + B.W.Hi) / 2
+        visit(Box{B.U, Interval{B.W.Lo, mid}})
+        visit(Box{B.U, Interval{mid, B.W.Hi}})
+    }
+}
+visit(Box{Interval{-r, r}, Interval{-r, r}})
 ```
 :::
 

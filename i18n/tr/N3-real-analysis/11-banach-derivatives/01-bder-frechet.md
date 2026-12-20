@@ -1,7 +1,7 @@
 ---
 title: Doğrusal dönüşüm olarak türev
 source: content/N3-real-analysis/11-banach-derivatives/01-bder-frechet.md
-source_hash: "02002207"
+source_hash: "d4dbb404"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu biçim normlu uzaylar arasındaki dönüşümler için anlamlıdır. Bu böl�
 $U \subseteq X$ açık olsun, $f \colon U \to Y$ olsun ve $a \in U$ olsun. Aşağıdaki koşulu sağlayan bir $A \in L(X, Y)$ sınırlı doğrusal dönüşümü varsa $f$ dönüşümü $a$ noktasında türevlenebilirdir:
 $$ \lim_{h \to 0} \frac{\lVert f(a + h) - f(a) - A h \rVert}{\lVert h \rVert} = 0 . $$ {#eq:bder-frechet}
 Bu durumda $A$, $f$ dönüşümünün $a$ noktasındaki **Fréchet türevi** (Fréchet derivative) olur ve $Df(a) = A$ yazarız. $f$ dönüşümü $U$ kümesinin her noktasında türevlenebilirse $U$ üzerinde türevlenebilirdir.
+:::
+
+::: lean def:bder-frechet
 :::
 
 Limit, $X$ içinde $a + h \in U$ olan $h \ne 0$ vektörleri üzerinden alınır ve $U$ kümesi $a$ merkezli bir yuvar içerir. Sözle söylersek, $r(h) = f(a + h) - f(a) - A h$ kalanı, $\lVert h \rVert < \delta$ için $\lVert r(h) \rVert \le \varepsilon \lVert h \rVert$ koşulunu sağlar. Yani her $\varepsilon > 0$ için kalanın grafiği, $h = 0$ yakınında eğimi $\varepsilon$ olan koninin içinde kalır. @fig:bder-remainder içindeki resim bunu sinüs için gösterir.
@@ -34,6 +37,9 @@ $f \colon U \to Y$ dönüşümü $a \in U$ noktasında türevlenebilir olsun. O 
 $A$ ve $B$ dönüşümlerinin ikisi de @eq:bder-frechet koşulunu sağlasın. Üçgen eşitsizliğine göre şu geçerlidir:
 $$ \lVert (A - B) h \rVert \le \lVert f(a + h) - f(a) - A h \rVert + \lVert f(a + h) - f(a) - B h \rVert , $$
 dolayısıyla $h \to 0$ iken $\lVert (A - B) h \rVert / \lVert h \rVert \to 0$ olur. $v \ne 0$ seçin ve küçük $t > 0$ için $h = t v$ alın. Oran her $t$ için $\lVert (A - B) v \rVert / \lVert v \rVert$ değerine eşittir, bu yüzden $0$ olur ve $Av = Bv$ bulunur. Süreklilik için $\lVert f(a + h) - f(a) \rVert \le \lVert A \rVert \, \lVert h \rVert + \lVert r(h) \rVert$ sınırı $h$ ile birlikte $0$'a yakınsar.
+:::
+
+::: lean prop:bder-unique
 :::
 
 İspat, $U$ kümesinin açık olduğunu kullanır: küçük $t$ için $a + tv$ noktaları $U$ içindedir. Aynı akıl yürütme, $\lVert A h \rVert / \lVert h \rVert \to 0$ olan sınırlı bir doğrusal $A$ dönüşümünün sıfır olduğunu gösterir.
@@ -74,6 +80,9 @@ $$ B^{-1} - A^{-1} + A^{-1} H A^{-1} = (A^{-1} - B^{-1}) H A^{-1} = B^{-1} H A^{
 Sağ yanın normu en çok $2\beta \cdot \beta^2 \lVert H \rVert^2$ olur ve bu $o(\lVert H \rVert)$ demektir. $H \mapsto -A^{-1} H A^{-1}$ dönüşümü doğrusaldır ve normu en çok $\beta^2$ olur.
 
 3. Madde 2'deki $\lVert B^{-1} - A^{-1} \rVert \le 2\beta^2 \lVert H \rVert$ sınırı $A$ noktasında sürekliliği verir. Madde 3 ayrıca madde 2'den ve @prop:bder-unique önermesinden de çıkar.
+:::
+
+::: lean prop:bder-inverse-operators
 :::
 
 $X = Y = \mathbb{R}^n$ için önerme, tersinir matrislerin açık bir küme oluşturduğunu ve $B^{-1}$ matrisinin elemanlarının $B$ matrisinin elemanlarına pürüzsüz biçimde bağlı olduğunu söyler. Cramer kuralı aynı sonucu determinantla verir, ama determinant sonsuz boyutta yoktur.

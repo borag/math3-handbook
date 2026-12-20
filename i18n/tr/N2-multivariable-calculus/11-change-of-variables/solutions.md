@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N2-multivariable-calculus/11-change-of-variables/solutions.md
-source_hash: "2f5eecd2"
+source_hash: "51d0d036"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -125,6 +125,7 @@ $$ \int e^{\mathbf{t} \cdot \mathbf{x}} \varphi(\mathbf{x}) \, d\mathbf{x} = \fr
 
 ::: solution exr:cov-ball-monte-carlo
 `examples/N2/cubature/ball_test.go` dosyası tabloyu her boyutta $N = 10^6$ nokta ile ve ayrıca 20 boyut için hesaplar. Kesin değerler @eq:cov-ball-recursion ile bulunur:
+
 ```go file=examples/N2/cubature/ball_test.go region=ballvolume
 w := 1.0 // omega_0
 if n%2 == 1 {

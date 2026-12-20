@@ -1,7 +1,7 @@
 ---
 title: Açık ve kapalı kümeler
 source: content/N2-multivariable-calculus/02-open-sets-continuity/01-top-open-sets.md
-source_hash: "8e94b409"
+source_hash: "4c356318"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \lVert \mathbf{y} - \mathbf{a} \rVert \le \lVert \mathbf{y} - \mathbf{x} \rVe
 yani $B(\mathbf{x}, s) \subseteq B(\mathbf{a}, r)$. Kapalı yuvar için $\mathbf{x}$ tümleyenin bir noktası olsun, yani $\lVert \mathbf{x} - \mathbf{a} \rVert > r$ olsun, ve $s = \lVert \mathbf{x} - \mathbf{a} \rVert - r > 0$ alalım. $\mathbf{y} \in B(\mathbf{x}, s)$ için şu geçerlidir:
 $$ \lVert \mathbf{y} - \mathbf{a} \rVert \ge \lVert \mathbf{x} - \mathbf{a} \rVert - \lVert \mathbf{x} - \mathbf{y} \rVert > \lVert \mathbf{x} - \mathbf{a} \rVert - s = r . $$
 Böylece $B(\mathbf{x}, s)$ tümleyenin içinde kalır ve tümleyen açıktır.
+:::
+
+::: lean prop:top-balls-open
 :::
 
 ::: example ex:top-open-closed-sets (Açık, kapalı ya da hiçbiri)

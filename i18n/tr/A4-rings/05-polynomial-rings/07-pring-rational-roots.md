@@ -1,7 +1,7 @@
 ---
 title: Rasyonel kökler
 source: content/A4-rings/05-polynomial-rings/07-pring-rational-roots.md
-source_hash: "7d5efa1d"
+source_hash: "9027b0ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $n \geq 1$ ve $a_n \neq 0$ olmak üzere $R[x]$ içinde $f = a_0 + a_1 x + \dots 
 
 ::: proof
 $K$ cismi üzerindeki çarpan teoremi (@prop:pring-factor-theorem) gereğince $x - a/b$ polinomu $K[x]$ içinde $f$'yi böler, dolayısıyla $bx - a$ da böler. $bx - a$ polinomu ilkeldir, çünkü katsayılarının en büyük ortak böleni $1$'dir. @lem:pring-divides-primitive gereğince $f = (bx - a) g$ olur; burada $g = c_0 + \dots + c_{n-1} x^{n-1}$ polinomu $R[x]$ içindedir. Baş katsayıları ve sabit terimleri karşılaştırın: $a_n = b c_{n-1}$ ve $a_0 = -a c_0$. Yani $b \mid a_n$ ve $a \mid a_0$ olur. $f$ monik ise $b \mid 1$ olur, dolayısıyla $b$ tersinir elemandır ve $a/b \in R$ olur.
+:::
+
+::: lean cor:pring-rational-roots
 :::
 
 $R = \mathbb{Z}$ için bu, @thm:rrt-rational-root teoremidir ve monik durum @cor:rrt-monic sonucudur. Buradaki ispat hiçbir eşitsizlik ve Öklid lemması kullanmaz, yalnızca Gauss lemmasını kullanır, bu yüzden $F[t]$ üzerinde de işler.

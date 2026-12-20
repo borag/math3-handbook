@@ -1,7 +1,7 @@
 ---
 title: İlk kullanımlar
 source: content/N3-real-analysis/09-baire/03-baire-first-uses.md
-source_hash: "3ffceb60"
+source_hash: "523151e1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $X$, hiçbir noktası yalıtılmış olmayan boş olmayan bir tam metrik uzay ol
 $X$'in sayılabilir olduğunu varsayalım: $X = \{ a_1, a_2, a_3, \dots \}$ olsun ($X$ sonluysa liste sonludur). $a_n$ yalıtılmış olmadığı için her $\{a_n\}$ kümesi hiçbir yerde yoğun olmayan bir kümedir (@ex:baire-nowhere-dense, 6. madde). Böylece $X$, hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimidir, yani kendi içinde birinci kategoridendir. Bu, @cor:baire-category sonucunun 2. maddesiyle çelişir.
 :::
 
+::: lean prop:baire-perfect-uncountable
+:::
+
 Bu, @sec:cmpl-nested kısmındaki akıl yürütmenin kategori diliyle söylenişidir. $X = \mathbb{R}$ alınırsa $\mathbb{R}$'nin sayılamaz olduğu yeniden ispatlanır. Cantor kümesi $\mathbb{R}$ içinde kapalıdır, bu yüzden tamdır, ve yalıtılmış noktası yoktur. $C$'nin her $x$ noktasının üçlü basamakları $0$ ve $2$'dir (@prop:cpt-cantor-digits) ve $n$'inci basamağı değiştirmek, $C$ içinde $x$'ten $2 \cdot 3^{-n}$ uzaklıkta bir nokta verir. Böylece önerme, $C$'nin sayılamaz olduğunu yeniden ispatlar.
 
 İspat daha fazlasını verir. Yalıtılmış noktası olmayan tam bir uzayda sayılabilir bir küme birinci kategoridendir, bu yüzden tümleyeni rezidüeldir ve özellikle yoğundur. Aynısı uzayın boş olmayan her açık kümesinde de geçerlidir.
@@ -32,6 +35,9 @@ $\mathbb{Q}$ kümesi, $\mathbb{R}$'nin bir $G_\delta$ kümesi değildir. Dolayı
 Her $U_n$ kümesi $\mathbb{R}$ içinde açık olmak üzere $\mathbb{Q} = \bigcap_n U_n$ olduğunu varsayalım. Her $U_n$ kümesi $\mathbb{Q}$'yu içerir, bu yüzden yoğundur. Her $q$ rasyonel sayısı için $V_q = \mathbb{R} \setminus \{q\}$ kümesi açık ve yoğundur. Bütün $U_n$ ve bütün $V_q$ kümelerinden oluşan aile sayılabilirdir ve kesişimi şudur:
 $$ \bigcap_n U_n \cap \bigcap_{q \in \mathbb{Q}} V_q = \mathbb{Q} \setminus \mathbb{Q} = \varnothing . $$
 $\mathbb{R}$ tam olduğu için bu, @thm:baire-category ile çelişir. İkinci iddia tümleyenler alınarak elde edilir.
+:::
+
+::: lean prop:baire-rationals
 :::
 
 Aynı ispat, yalıtılmış noktası olmayan tam bir uzayın sayılabilir yoğun bir alt kümesinin hiçbir zaman bir $G_\delta$ kümesi olmadığını gösterir. Rasyonel sayılar birinci kategoriden bir $F_\sigma$ kümesi, irrasyonel sayılar ise rezidüel bir $G_\delta$ kümesidir. @sec:baire-meagre kısmındaki iki küme sınıfı iki tarafta farklı davranır.
@@ -52,6 +58,9 @@ $x \in G_n$ olsun, $r$ @eq:baire-small-variation eşitsizliğindeki gibi olsun v
 $f$, $x$ noktasında sürekli olsun ve $n \ge 1$ alalım. Her $y \in B(x, r)$ için $d(f(y), f(x)) < \tfrac{1}{2n}$ olacak biçimde bir $r > 0$ vardır. $y, z \in B(x, r)$ için üçgen eşitsizliği $d(f(y), f(z)) < \tfrac1n$ verir. Böylece her $n$ için $x \in G_n$ olur.
 
 Tersine, $x \in \bigcap_n G_n$ ve $\varepsilon > 0$ olsun. $\tfrac1n < \varepsilon$ olacak biçimde bir $n$ seçelim, $r$ de @eq:baire-small-variation eşitsizliğindeki gibi olsun. $z = x$ alınırsa her $y \in B(x, r)$ için $d(f(y), f(x)) < \varepsilon$ elde ederiz. Demek ki $f$, $x$ noktasında süreklidir.
+:::
+
+::: lean thm:baire-continuity-points
 :::
 
 İspat Baire teoremini kullanmaz ve sonuç her metrik uzayda geçerlidir. Tümleyenlerle söylenişi süreksizlik noktaları hakkında bir önermedir: bu noktalar bir $F_\sigma$ kümesi, yani $X \setminus G_n$ kapalı kümelerinin birleşimini oluşturur.
@@ -76,6 +85,9 @@ Herhangi bir $Y$ metrik uzayına giden ve her rasyonel noktada sürekli, her irr
 
 ::: proof
 Böyle bir dönüşüm için süreklilik noktalarının kümesi $\mathbb{Q}$ olurdu. @thm:baire-continuity-points gereğince bu küme bir $G_\delta$ kümesidir, @prop:baire-rationals gereğince ise $\mathbb{Q}$ bir $G_\delta$ kümesi değildir.
+:::
+
+::: lean cor:baire-no-rational-continuity
 :::
 
 N1 bu soruyu @exr:cont-thomae-volterra alıştırmasında sordu. Vito Volterra soruyu 1881'de, Baire teoremi henüz yokken, farklı bir ispatla yanıtladı [@oconnor2013v]. Teorem daha fazlasını verir. $f \colon \mathbb{R} \to Y$ yoğun bir $D$ kümesinin her noktasında sürekliyse, süreklilik noktalarının $\bigcap_n G_n$ kümesi yoğun bir $G_\delta$ kümesidir, dolayısıyla rezidüeldir ve sayılamazdır (@exr:baire-dense-g-delta). Yoğun bir kümede sürekli olan bir fonksiyon, büyük bir kümede süreklidir.

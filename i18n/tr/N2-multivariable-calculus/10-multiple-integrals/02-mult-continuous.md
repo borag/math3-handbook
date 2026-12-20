@@ -1,7 +1,7 @@
 ---
 title: Sürekli fonksiyonlar integrallenebilirdir
 source: content/N2-multivariable-calculus/10-multiple-integrals/02-mult-continuous.md
-source_hash: "5c66bfac"
+source_hash: "6766c6cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $Q$, $\mathbb{R}^n$ içinde bir kutu olsun ve $f \colon Q \to \mathbb{R}$ sürek
 $Q$ kompakttır, bu yüzden $f$, @thm:extreme-value-rn gereğince $Q$ üzerinde sınırlıdır ve @thm:uniform-continuity-rn gereğince düzgün süreklidir. $\varepsilon > 0$ olsun ve $\lVert \mathbf{x} - \mathbf{y} \rVert < \delta$ koşulunu sağlayan, $Q$ içindeki bütün $\mathbf{x}, \mathbf{y}$ için $|f(\mathbf{x}) - f(\mathbf{y})| < \varepsilon$ olacak biçimde bir $\delta > 0$ seçin. $P$, alt kutularının çapı $\delta$'dan küçük olan bir bölüntü olsun. Her $R$ alt kutusu kompakttır, bu yüzden @thm:extreme-value-rn gereğince $R$ içinde $f(\mathbf{x}) = M_R(f)$ ve $f(\mathbf{y}) = m_R(f)$ olan $\mathbf{x}$ ve $\mathbf{y}$ noktaları vardır. Aralarındaki uzaklık $\delta$'dan küçüktür, bu yüzden $M_R(f) - m_R(f) < \varepsilon$ olur. Dolayısıyla
 $$ U(f, P) - L(f, P) = \sum_R \big( M_R(f) - m_R(f) \big) v(R) \le \varepsilon \sum_R v(R) = \varepsilon \, v(Q) , $$
 eşitsizliği @lem:mult-volume-sum gereğince geçerlidir. Küçük alt kutulu bölüntüler vardır: her kenarı $k$ eşit parçaya bölün ve $k$'yi $\operatorname{diam} Q / k < \delta$ olacak kadar büyük seçin. $\varepsilon$ keyfi olduğundan, @prop:mult-riemann-criterion gereğince $f$ integrallenebilirdir.
+:::
+
+::: lean thm:continuous-integrable-box
 :::
 
 İspat, integrallenebilirlikten fazlasını verir. $P$ için her Riemann toplamı $S$ ve integral, $L(f, P)$ ile $U(f, P)$ arasında yer alır, bu yüzden bütün alt kutuların çapı $\delta$'dan küçük olur olmaz şu eşitsizlik geçerlidir:

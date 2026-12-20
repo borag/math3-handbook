@@ -1,7 +1,7 @@
 ---
 title: Zincir kuralının klasik biçimi
 source: content/N2-multivariable-calculus/05-chain-rule/03-chain-classical.md
-source_hash: "7fe4ab9f"
+source_hash: "184ca6f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $f \colon U \to \mathbb{R}$ türevlenebilir olsun ve $\boldsymbol{\gamma} \colon
 
 ::: proof
 $t \mapsto f(\boldsymbol{\gamma}(t))$ fonksiyonu sabittir, bu yüzden türevi 0'dır. @eq:chain-along-curve gereğince bu türev $\nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$ ifadesine eşittir.
+:::
+
+::: lean prop:chain-gradient-level-set
 :::
 
 @fig:chain-curve (a) içindeki resimde $f$ fonksiyonunun gradyanları elipslere enine yönelir ve bir elips boyunca giden bir eğrinin hız vektörü onlara ortogonal olurdu. Bölüm 8, $\nabla f \ne \mathbf{0}$ olan bir noktanın yakınında düzlemdeki bir düzey kümesinin bir eğri olduğunu gösterir; dolayısıyla böyle eğriler vardır.

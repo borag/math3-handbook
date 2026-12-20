@@ -1,7 +1,7 @@
 ---
 title: Dolaşım ve akı
 source: content/N2-multivariable-calculus/13-green/06-green-flux.md
-source_hash: "3a46149a"
+source_hash: "b1819959"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ \int_{\partial D} \mathbf{F} \cdot \mathbf{n} \, ds = \iint_D \operatorname{d
 
 ::: proof
 Green teoremini, $\mathbf{F}$ alanının saat yönünün tersine çeyrek tur döndürülmüş hâli olan $\mathbf{G} = (-Q, P)$ alanına uygulayın. Skaler rotasyoneli $\partial P / \partial x - \partial (-Q) / \partial y = \operatorname{div} \mathbf{F}$ olur ve eğrisel integrali $\int_{\partial D} -Q \, dx + P \, dy$ ifadesidir. Bu da $\mathbf{F}$ alanının $\partial D$ eğrisinden geçen akısıdır.
+:::
+
+::: lean prop:green-flux-form
 :::
 
 @fig:green-flux-boundary içindeki resimde $\mathbf{F}(x, y) = (x, y)/2$ vektör alanı bir dairenin sınırından geçiyor. Diverjansı $1/2 + 1/2 = 1$ olduğundan akı, dairenin alanına eşittir.

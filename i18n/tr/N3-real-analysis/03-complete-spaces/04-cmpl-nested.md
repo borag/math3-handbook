@@ -1,7 +1,7 @@
 ---
 title: İç içe kapalı kümeler
 source: content/N3-real-analysis/03-complete-spaces/04-cmpl-nested.md
-source_hash: "94f138cc"
+source_hash: "9d474471"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $X$ tam bir metrik uzay olsun ve $F_1 \supseteq F_2 \supseteq F_3 \supseteq \cdo
 Her $n$ için $x_n \in F_n$ olacak şekilde bir nokta seçin. $m \ge n$ için $F_m \subseteq F_n$ olduğundan $x_m$ ve $x_n$ ikisi de $F_n$ içindedir. Böylece $d(x_m, x_n) \le \operatorname{diam} F_n$ olur. $\varepsilon > 0$ verilsin ve $\operatorname{diam} F_N < \varepsilon$ olacak şekilde $N$ seçin. $m, n \ge N$ için $d(x_m, x_n) \le \operatorname{diam} F_{\min(m, n)} \le \operatorname{diam} F_N < \varepsilon$ buluruz. Demek ki $(x_n)$ bir Cauchy dizisidir ve $X$ tam olduğundan bir $x$ limiti vardır.
 
 $n$'yi sabitleyin. $m \ge n$ olan $x_m$ terimleri $F_n$ içindedir ve $x$'e yakınsar. $F_n$ kapalı olduğundan @thm:mtop-closed-sequential gereğince $x \in F_n$ olur. Bu her $n$ için geçerlidir, yani $x$ kesişimin içindedir. $y$ kesişimin ikinci bir noktası ise her $n$ için $d(x, y) \le \operatorname{diam} F_n$ olur. Böylece $d(x, y) = 0$ ve $y = x$ bulunur.
+:::
+
+::: lean thm:cmpl-cantor-intersection
 :::
 
 @fig:cmpl-nested-balls içindeki kapalı yuvarlar tipik bir örnektir. Her yuvar bir öncekinin içindedir ve yarıçapı öncekinin yarıçapının yarısıdır. Merkezler, ortak noktaya yakınsayan bir Cauchy dizisi oluşturur.

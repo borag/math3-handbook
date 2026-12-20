@@ -1,7 +1,7 @@
 ---
 title: İçerik ve ilkel polinomlar
 source: content/A4-rings/05-polynomial-rings/04-pring-content.md
-source_hash: "e37d9764"
+source_hash: "991a4d4b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ Bir UFD'de her sonlu eleman kümesinin, ilişkili elemanlar farkıyla tek olan b
 $f = a_0 + a_1 x + \dots + a_n x^n$, $R[x]$ içinde sıfırdan farklı bir polinom olsun. $a_0, \dots, a_n$ katsayılarının bir en büyük ortak bölenine **polinomun içeriği** (content) denir; $f$'nin içeriği $\operatorname{cont}(f)$ ile gösterilir.
 :::
 
+::: lean def:pring-content
+:::
+
 İçerik, ilişkili elemanlar farkıyla tanımlıdır. $\mathbb{Z}[x]$ içinde işareti, $f / \operatorname{cont}(f)$ polinomunun baş katsayısı pozitif olacak şekilde seçeriz ve `zpoly` paketi de bunu döndürür. Böylece $\operatorname{cont}(12x^2 + 18x + 6) = 6$ ve $\operatorname{cont}(-6x^2 + 4) = -2$ olur.
 
 ::: definition def:pring-primitive (İlkel polinom)
 $R[x]$ içindeki sıfırdan farklı bir $f$ polinomunun içeriği tersinir bir eleman ise $f$ polinomuna **ilkel polinom** (primitive polynomial) denir. Denk olarak, $R$'nin hiçbir asal elemanı $f$'nin bütün katsayılarını bölmez.
+:::
+
+::: lean def:pring-primitive
 :::
 
 İki biçim aynı şeyi söyler, çünkü tersinir olmayan bir içeriğin bir asal çarpanı vardır ve bu asal her katsayıyı böler. Her monik polinom ilkeldir. Bir cisim üzerinde sıfırdan farklı her eleman tersinirdir, bu yüzden sıfırdan farklı her polinom ilkeldir ve bu kavram bir şey vermez.
@@ -44,6 +50,9 @@ $c$ içeriği her $a_i$ katsayısını böler, yani $b_i \in R$ için $a_i = c b
 Şimdi $g_1$ ilkel olmak üzere $f = d g_1$ olsun. Aynı üs sayımı, $c$ yerine $d$ ile yapıldığında, $d$'nin $f$'nin katsayılarının bir en büyük ortak böleni olduğunu gösterir. Bu yüzden $d \sim c$ olur (@def:ufd-associates); $d = uc$ olsun. O zaman $c f_1 = uc g_1$ olur ve $R[x]$ bir tamlık bölgesi olduğundan $f_1 = u g_1$ bulunur.
 :::
 
+::: lean prop:pring-content-primitive
+:::
+
 $f_1$ polinomuna $f$'nin *ilkel kısmı* deriz. İlkel kısım, $R$'nin bir tersinir elemanı farkıyla tektir. @fig:pring-content içindeki resim, $12x^2 + 18x + 6$ için ayrımı gösteriyor.
 
 ::: figure fig:pring-content {fig=a4-pring-content width=0.85}
@@ -58,6 +67,9 @@ $K[x]$ içindeki sıfırdan farklı her $h$, $c \in K$, $c \neq 0$ ve $f_1$, $R[
 
 ::: proof
 $b \in R$, $h$'nin katsayılarının paydalarının çarpımı olsun. O zaman $bh$, $R[x]$ içindedir ve @prop:pring-content-primitive bize $bh = c' f_1$ verir. Yani $h = (c'/b) f_1$ olur. Teklik için $c f_1 = d g_1$ olsun ve $d/c = s/t$ yazalım; burada $s, t \in R$ sıfırdan farklıdır. O zaman $R[x]$ içinde $t f_1 = s g_1$ olur. İki taraf da $R$'nin bir elemanı çarpı ilkel bir polinomdur, bu yüzden @prop:pring-content-primitive gereğince $R$'nin bir $u$ tersinir elemanı için $s = ut$ olur. O zaman $d/c = u$ ve $f_1 = u g_1$ bulunur.
+:::
+
+::: lean prop:pring-content-fraction
 :::
 
 ::: example ex:pring-content-fraction (Paydaları temizlemek)

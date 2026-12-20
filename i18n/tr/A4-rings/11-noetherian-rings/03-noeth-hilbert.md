@@ -1,7 +1,7 @@
 ---
 title: Hilbert taban teoremi
 source: content/A4-rings/11-noetherian-rings/03-noeth-hilbert.md
-source_hash: "05625f69"
+source_hash: "674a8e98"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Her $L_d(I)$, $R$ halkasının bir idealidir ve $L_0(I) \subseteq L_1(I) \subset
 
 ::: proof
 $a, b \in L_d(I)$ ve $r \in R$ olsun. $a$ ve $b$ sıfır değilse, baş katsayıları $a$ ve $b$ olan, derecesi $d$ olan $f, g \in I$ seçin. $f - g$ polinomu $I$ içindedir ve $x^d$ katsayısı $a - b$'dir. $a - b \neq 0$ ise $f - g$ polinomunun derecesi $d$, baş katsayısı $a - b$'dir, yani $a - b \in L_d(I)$. $a - b = 0$ ise yine $a - b \in L_d(I)$. $a = 0$ ya da $b = 0$ olan durumlar da aynıdır, yalnızca $f$ ya da $g$ yerine $0$ alınır. Aynı biçimde $rf \in I$ polinomunun $x^d$ katsayısı $ra$'dır, yani $ra \in L_d(I)$. Böylece $L_d(I)$ bir idealdir. $f \in I$ polinomunun derecesi $d$, baş katsayısı $a$ ise $xf \in I$ polinomunun derecesi $d + 1$'dir ve baş katsayısı aynıdır. Dolayısıyla $L_d(I) \subseteq L_{d+1}(I)$.
+:::
+
+::: lean lem:noeth-leading
 :::
 
 ::: example ex:noeth-leading (Tam sayılarda baş katsayılar)
@@ -45,6 +48,9 @@ $$ g = f - x^{e - d} (r_1 f_{d,1} + \dots + r_k f_{d,k}) $$
 $I$ içindedir. Çıkarılan polinomun derecesi en çok $e$'dir ve $x^e$ katsayısı $r_1 c_1 + \dots + r_k c_k = a$'dır. Böylece $a x^e$ terimi sadeleşir ve $g$ ya $0$'dır ya da derecesi $e$'den küçüktür. Tümevarım varsayımına göre $g \in J$. Dolayısıyla $f = g + x^{e - d}(\dots)$ polinomu $J$ içindedir. Demek ki $I = J$ sonlu üreteçlidir.
 :::
 
+::: lean thm:noeth-hilbert-basis
+:::
+
 @ex:noeth-leading örneğinde $N = 2$ alabiliriz ve ispat $4$, $2x + 2$ ve $x^2 + 3$ üreteçlerini geri verir. İspat, ifadeden daha fazlasını gösterir. $R$'nin her idealinin en çok $s$ üreteci varsa bile bu, $R[x]$'in bir idealinin üreteç sayısını sınırlamaz: $k_0 + \dots + k_N$ tane üreteç elde ederiz ve $N$, $I$'ya bağlıdır.
 
 İspat bir inşa değildir. $I$'nın verilen sonsuz bir tanımından $N$'yi ya da $f_{d,j}$ polinomlarını nasıl bulacağımızı söylemez. Bir cisim üzerinde Gröbner tabanları ve Buchberger algoritması bunu inşa edilebilir kılar. Hesaplama rafı bunları ele alır ve @sec:noeth-dickson ilk adımı atar.
@@ -57,6 +63,9 @@ $R$ bir Noether halkası ise $R[x_1, \dots, x_n]$ de öyledir. Özel olarak, bir
 
 ::: proof
 $R[x_1, \dots, x_n]$ halkası $R[x_1, \dots, x_{n-1}][x_n]$'dir, yani $n - 1$ değişkenli bir polinom halkası üzerinde tek değişkenli bir polinom halkasıdır. @thm:noeth-hilbert-basis ve $n$ üzerinden tümevarımı kullanın. Cisimler ve $\mathbb{Z}$, @prop:noeth-pid gereğince Noether halkasıdır. Bölüm halkaları da @prop:noeth-quotient gereğince Noether halkasıdır.
+:::
+
+::: lean cor:noeth-polynomials
 :::
 
 Bir $R$ Noether halkasına sonlu sayıda eleman eklenerek elde edilen halkalar bu türdendir. $S$ bir halka olsun ve $R \to S$ bir homomorfizma olsun. $s_1, \dots, s_n \in S$ elemanları için $S$'nin her elemanı, $R$'nin görüntüsünde katsayıları olan $s_1, \dots, s_n$ cinsinden bir polinom olsun. $S$'ye $R$ üzerinde *sonlu üreteçli bir cebir* diyoruz. $x_i$'yi $s_i$'ye götüren $R[x_1, \dots, x_n] \to S$ homomorfizması örtendir. Bu yüzden $S$, $R[x_1, \dots, x_n]$'in bir bölüm halkasıdır ve $S$ bir Noether halkasıdır.

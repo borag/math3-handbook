@@ -1,7 +1,7 @@
 ---
 title: R^m'nin ve dizi uzaylarının kompakt kümeleri
 source: content/N3-real-analysis/04-compactness/05-cpt-heine-borel.md
-source_hash: "7e201c7b"
+source_hash: "72c445cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\mathbb{R}^m$ içindeki bir alt küme, $d_1$, $d_2$ ve $d_\infty$ metriklerinde
 
 ::: proof
 Kompakt bir küme, @prop:cpt-closed-bounded gereğince kapalı ve sınırlıdır. Tersine, $K$ kapalı ve sınırlı olsun. $\mathbb{R}^m$ uzayı tamdır (@prop:cmpl-rm-complete), bu yüzden $K$, @thm:cmpl-closed-subspace gereğince tamdır. @prop:cpt-rm-totally-bounded gereğince $K$ tümüyle sınırlıdır. @thm:cpt-sequential-equivalence gereğince $K$ kompakttır.
+:::
+
+::: lean thm:cpt-heine-borel
 :::
 
 Ana teorem dizilerden geçtiği için bu ispat da dizilerden geçer. Özgün ispatlar yalnızca örtülerle ve ikiye bölmeyle çalışıyordu. İşte böyle bir ispat. Cantor kesişim teoreminin içindeki kullanım dışında dizi kullanmaz.
@@ -56,6 +59,9 @@ $\ell^2$ içinde kompakt kümeler vardır ama uzaklarda ince olmaları gerekir. 
 $\ell^2$ uzayının $d_2$ metriğiyle donatılmış
 $$ H = \{ x \in \ell^2 : 0 \le x_n \le 1/n \text{ şu değerlerin her biri için: } n \ge 1 \} $$
 kümesine **Hilbert küpü** (Hilbert cube) denir.
+:::
+
+::: lean def:cpt-hilbert-cube
 :::
 
 $0 \le x_n \le 1/n$ koşulunu sağlayan her dizi $\ell^2$ içindedir, çünkü $\sum 1/n^2$ yakınsar. Yani $H$, $[0, 1/n]$ aralıklarının çarpımıdır ve $\ell^2$ içine yerleştirilmiştir (@fig:cpt-hilbert-cube).

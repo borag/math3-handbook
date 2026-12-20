@@ -1,7 +1,7 @@
 ---
 title: Grafikler arasındaki bölgeler
 source: content/N2-multivariable-calculus/10-multiple-integrals/05-mult-regions.md
-source_hash: "d225f3d3"
+source_hash: "d04387f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $D$ ikinci türdense $\iint_D f \, dA = \int_c^d \int_{p(y)}^{q(y)} f(x, y) \, d
 $[a, b]$ üzerinde $c \le g$ ve $h \le d$ olacak şekilde $c$ ve $d$ seçin. $g$ ve $h$ sınırlı olduğu için bunlar vardır. O zaman $D$, $Q = [a, b] \times [c, d]$ kutusunun içinde kalır. @def:integral-over-region içindeki $f_D$ fonksiyonu $Q$ üzerinde integrallenebilirdir. $[a, b]$ içinde bir $x$ sabitleyin. $y \mapsto f_D(x, y)$ fonksiyonu, $[g(x), h(x)]$ üzerinde $f(x, y)$'dir, $[c, d]$ içinde başka her yerde 0'dır. Fonksiyon sınırlıdır ve belki yalnızca $g(x)$ ve $h(x)$ noktaları dışında süreklidir. Bu yüzden @thm:mult-integrable-content-zero gereğince integrallenebilirdir ve şu eşitlik geçerlidir:
 $$ \int_c^d f_D(x, y) \, dy = \int_{g(x)}^{h(x)} f(x, y) \, dy . $$
 Böylece @thm:fubini-box teoreminin varsayımları $f_D$ için $A = [a, b]$ ve $B = [c, d]$ ile sağlanır ve teorem @eq:mult-fubini-type-1 sonucunu verir. İkinci tür, $x$ ile $y$ değiş tokuş edilerek aynı biçimde ispatlanır.
+:::
+
+::: lean thm:fubini-region
 :::
 
 $f = 1$ için teorem, $v(D) = \int_a^b \big( h(x) - g(x) \big) dx$ alanını verir. Bu, N1'deki iki grafik arasındaki alan formülüdür.

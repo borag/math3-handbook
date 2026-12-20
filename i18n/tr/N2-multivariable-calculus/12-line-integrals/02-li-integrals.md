@@ -1,7 +1,7 @@
 ---
 title: Eğrisel integraller
 source: content/N2-multivariable-calculus/12-line-integrals/02-li-integrals.md
-source_hash: "e6617f4d"
+source_hash: "18eb5d2b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -129,6 +129,9 @@ $\mathbf{F}$ ve $\mathbf{G}$, $U$ açık kümesi üzerinde sürekli vektör alan
 
 ::: proof
 Birinci madde, integralin her parçadaki doğrusallığıdır. 2. madde için $[a, b + d - c]$ üzerindeki birleştirilmiş eğri, $[a, b]$ üzerinde $\boldsymbol{\gamma}_1$, $[b, b + d - c]$ üzerinde $t \mapsto \boldsymbol{\gamma}_2(t - b + c)$ eğrisidir. İkinci aralık üzerindeki integral, $u = t - b + c$ kaydırmasından sonra $\boldsymbol{\gamma}_2$'nin $[c, d]$ üzerindeki integralidir ve bu kaydırmada $du = dt$ olur. 3. madde için Cauchy-Schwarz eşitsizliği $|\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)| \le M \lVert \boldsymbol{\gamma}'(t) \rVert$ verir. Her parça üzerinde integrali alın ve toplayın. $\lVert \boldsymbol{\gamma}' \rVert$ integrallerinin toplamı @thm:arc-length-integral gereğince $L$'dir.
+:::
+
+::: lean prop:li-rules
 :::
 
 ## Noktalarla verilen eğriler

@@ -1,7 +1,7 @@
 ---
 title: Bir kutu üzerinde Fubini teoremi
 source: content/N2-multivariable-calculus/10-multiple-integrals/04-mult-fubini.md
-source_hash: "acbb4fcb"
+source_hash: "8a36a139"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ L(f, P) \le L(F, P_A) \le U(F, P_A) \le U(f, P) . $$ {#eq:mult-fubini-chain}
 $f$ integrallenebilir olduğundan her $\varepsilon > 0$ için $U(f, P) - L(f, P) < \varepsilon$ olan bir $P$ bölüntüsü vardır ve o zaman $U(F, P_A) - L(F, P_A) < \varepsilon$ olur. Böylece $F$, @prop:mult-riemann-criterion gereğince integrallenebilirdir. $\int_A F$ ve $\int_{A \times B} f$ ikisi de $L(f, P)$ ile $U(f, P)$ arasında yer alır, bu yüzden aralarındaki fark $\varepsilon$'dan küçüktür ve eşittirler.
 
 Şimdi $f$ sürekli olsun. O zaman $f$, $A \times B$ üzerinde integrallenebilirdir ve her $\mathbf{y} \mapsto f(\mathbf{x}, \mathbf{y})$ fonksiyonu $B$ üzerinde süreklidir, bu yüzden @thm:continuous-integrable-box gereğince integrallenebilirdir. @thm:uniform-continuity-rn gereğince her $\varepsilon > 0$ için, $\lVert \mathbf{x} - \mathbf{x}' \rVert < \delta$ olduğunda $|f(\mathbf{x}, \mathbf{y}) - f(\mathbf{x}', \mathbf{y})| < \varepsilon$ olacak biçimde bir $\delta > 0$ vardır; çünkü iki nokta arasındaki uzaklık $\lVert \mathbf{x} - \mathbf{x}' \rVert$ kadardır. O zaman @thm:mult-integral-properties gereğince $|F(\mathbf{x}) - F(\mathbf{x}')| \le \varepsilon \, v(B)$ olur, yani $F$ süreklidir. Diğer sıra için ispat, $\mathbf{x}$ ile $\mathbf{y}$'nin rolleri değiştirilerek aynen yapılır.
+:::
+
+::: lean thm:fubini-box
 :::
 
 @eq:mult-fubini eşitliğinin sağındaki integrallere **ardışık integral** (iterated integral) denir. Parantezleri çoğu zaman atar ve $\int_a^b \int_c^d f(x, y) \, dy \, dx$ yazarız. İç integral, iç çift olan $\int_c^d \dots dy$'ye aittir. Tekrar tekrar uygulanan teorem, bir kutu üzerinde sürekli bir fonksiyonun her integralini tek değişkenli $n$ integrale indirger.

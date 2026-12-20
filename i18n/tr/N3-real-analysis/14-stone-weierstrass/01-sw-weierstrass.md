@@ -1,7 +1,7 @@
 ---
 title: Weierstrass teoremi yeniden
 source: content/N3-real-analysis/14-stone-weierstrass/01-sw-weierstrass.md
-source_hash: "c64881ed"
+source_hash: "664f0a0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ |P_n(x) - f(x)| = \Big| \int_{-1}^{1} \big( f(x + t) - f(x) \big) Q_n(t) \, d
 Birinci integral en çok $\varepsilon/2$'dir. @lem:sw-landau-kernel gereğince ikincisi en çok $4M\sqrt n\,(1 - \delta^2)^n$'dir. Bu, $x$'e bağlı olmayan bir sınırla, bütün büyük $n$ için $\varepsilon/2$'den küçüktür.
 
 Genel bir $g \in C[0, 1]$ için $f(x) = g(x) - g(0) - x\big(g(1) - g(0)\big)$ fonksiyonu $0$ ve $1$'de sıfır olur. $f$'ye yakın polinomlar ile $g(0) + x(g(1) - g(0))$ doğrusal fonksiyonunun toplamı $g$'ye yakındır. Bir $[a, b]$ aralığı, @thm:weierstrass-approximation ispatındaki değişken değiştirmeyle $[0, 1]$'e taşınır.
+:::
+
+::: lean thm:sw-weierstrass
 :::
 
 İspat çekirdek hakkında iki olguya ihtiyaç duyar: çekirdek bir polinomdur ve kütlesi $0$ çevresinde toplanır. Weierstrass 1885'te ısı denkleminin $e^{-t^2/s}$ çekirdeğini kullandı. Bu çekirdek bir polinom değildir; Weierstrass onu kuvvet serisinin bir parçasıyla değiştirdi.

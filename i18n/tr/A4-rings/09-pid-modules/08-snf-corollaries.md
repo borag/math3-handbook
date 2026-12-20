@@ -1,7 +1,7 @@
 ---
 title: Burulma, serbest ve devirli
 source: content/A4-rings/09-pid-modules/08-snf-corollaries.md
-source_hash: "b025940f"
+source_hash: "7f10ff56"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir esas ideal bölgesi üzerinde, $0$ dışında burulma elemanı olmayan sonlu
 
 ::: proof
 @thm:snf-structure içinde, $d_i$ tersinir olmayan her $R/(d_i)$ toplam teriminde $1 + (d_i) \neq 0$ burulma elemanı vardır, çünkü $d_i \cdot 1 \in (d_i)$ ve $d_i \neq 0$. Dolayısıyla burulması olmayan bir modülde $t = 0$ olur ve $M \cong R^s$ bulunur.
+:::
+
+::: lean cor:snf-torsion-free
 :::
 
 İki koşul da önemlidir. $\mathbb{Z}$ üzerindeki $\mathbb{Q}$ modülünde burulma yoktur ama bu modül sonlu üreteçli değildir ve serbest değildir (@prop:modh-q-not-free). $\mathbb{Z}[x]$ halkasının $(2, x)$ idealinde burulma yoktur ve ideal sonlu üreteçlidir, ancak $\mathbb{Z}[x]$ bir esas ideal bölgesi değildir ve bu ideal serbest değildir (@pit:snf-not-pid).

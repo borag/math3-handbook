@@ -1,7 +1,7 @@
 ---
 title: Bağıntılardan değişmeli gruplar
 source: content/A6-modules/04-pid-modules-at-work/02-pidm-abelian.md
-source_hash: "818084cb"
+source_hash: "718cdefb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir değişmeli grup çoğu zaman üreteçler ve bağıntılarla verilir. $e_1, 
 $$ 2e_1 + 2e_2 = 0, \qquad -2e_1 + 4e_2 = 0 . $$
 Her bağıntıyı bir katsayı sütunu olarak yazın. Grup $G = \mathbb{Z}^2 / A\mathbb{Z}^2$ olur; burada $A$ şu matristir:
 $$ A = \begin{pmatrix} 2 & -2 \\ 2 & 4 \end{pmatrix} , $$
-çünkü bağıntıların $0$ olmaya zorladığı $a_1e_1 + a_2e_2$ elemanları, sütunların tam sayı bileşimleridir. Burada $\Delta_1 = 2$ ve $\Delta_2 = \det A = 12$ olur. Bu yüzden Smith normal biçimi $\operatorname{diag}(2, 6)$ ve $G \cong \mathbb{Z}/2 \oplus \mathbb{Z}/6$ olur. @fig:pidm-relations içindeki resim, $\mathbb{Z}^2$ içindeki $A\mathbb{Z}^2$ kafesini çiziyor. Taban hücresinin alanı $|\det A| = 12$'dir ve hücre $\mathbb{Z}^2$'nin $12$ noktasını içerir. Bu noktalar $G$'nin her elemanına birer tane karşılık gelir.
+çünkü bağıntıların $0$ olmaya zorladığı $a_1e_1 + a_2e_2$ elemanları, sütunların tam sayı bileşimleridir. Burada $\Delta_1 = 2$ ve $\Delta_2 = \det A = 12$ olur. Bu yüzden Smith normal biçimi $\operatorname{diag}(2, 6)$ ve $G \cong \mathbb{Z}/2 \oplus \mathbb{Z}/6$ olur. @fig:pidm-relations içindeki resim, $\mathbb{Z}^2$ içindeki $A\mathbb{Z}^2$ kafesini çiziyor.
 
 ::: figure fig:pidm-relations {fig=a6-pidm-relations width=0.9}
 Solda: $\mathbb{Z}^2$ kafesi. $(2, 2)$ ve $(-2, 4)$ bağıntılarının gerdiği $A\mathbb{Z}^2$ noktaları işaretlenmiştir. İki bağıntının gerdiği hücre renklendirilmiştir ve bir köşesiyle sayılan $12$ noktası, $G = \mathbb{Z}^2 / A\mathbb{Z}^2$ grubunun elemanlarıdır. Sağda: aynı $12$ eleman, $2 \times 6$ hücrelik bir ızgara olarak. Bu, Smith normal biçiminin verdiği $\mathbb{Z}/2 \oplus \mathbb{Z}/6$ grubudur.
@@ -24,7 +24,7 @@ Sonlu üreteçli herhangi bir değişmeli grup için adımlar şunlardır.
 2. $A$'nın Smith normal biçimini $\operatorname{diag}(d_1, \dots, d_r, 0, \dots)$ bulun. Burada $d_i > 0$'dır.
 3. @eq:pidm-presented ile $G \cong \mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_r \oplus \mathbb{Z}^{n - r}$ sonucunu okuyun ve $d_i = 1$ olan toplam terimlerini atın.
 
-Geriye kalan $d_i$ sayıları, @cor:snf-abelian-groups içindeki değişmez çarpanlardır. $n - r$ ise ranktır. @sec:pidm-by-hand içindeki üç matris için bu, sırasıyla $\mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/12$, sonra $\mathbb{Z}/3$, sonra $\mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/36$ verir. $A$ kare matris ve $\det A \neq 0$ ise grup sonludur ve @prop:fab-index-det içindeki gibi mertebesi $|\det A|$'dır.
+Geriye kalan $d_i$ sayıları, @cor:snf-abelian-groups içindeki değişmez çarpanlardır. $n - r$ ise ranktır. $A$ kare matris ve $\det A \neq 0$ ise grup sonludur ve @prop:fab-index-det içindeki gibi mertebesi $|\det A|$'dır.
 
 ## Mertebesi 360 olan değişmeli gruplar
 
@@ -48,7 +48,7 @@ $\mathbb{Z}/d$ içinde, bir $p$ asalı için $px = 0$ denkleminin $\gcd(p, d)$ �
 Mertebesi $360$ olan altı değişmeli grup, @prop:pidm-count-360 içindeki sırayla. Her grup, $2$ asalı için $3$'ün bir bölüntüsünü ve $3$ asalı için $2$'nin bir bölüntüsünü seçer. Bunlar, en büyük parça önce gelecek biçimde kutu sütunları olarak çizilmiştir ve her asal için bir satır vardır. $5$ asalı birinci sütuna bir kutu ekler. Değişmez çarpanlar, sütunlar boyunca alınan çarpımlardır. Her grubun altındaki iki sayı, mertebesi $2$ ve mertebesi $3$ olan elemanlarını sayar.
 :::
 
-Devirli $\mathbb{Z}/360$ grubunun mertebesi $360$ olan $\varphi(360) = 360 \cdot \tfrac{1}{2} \cdot \tfrac{2}{3} \cdot \tfrac{4}{5} = 96$ elemanı vardır. Diğer beş grubun böyle elemanı yoktur, çünkü $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_t$ içinde her $x$ elemanı $d_t x = 0$ sağlar ve $t \geq 2$ iken $d_t < 360$'tır. Bu, $\mathbb{Z}/360$'ın tek devirli grup olduğunun bir başka ispatını verir.
+Devirli $\mathbb{Z}/360$ grubunun mertebesi $360$ olan $\varphi(360) = 360 \cdot \tfrac{1}{2} \cdot \tfrac{2}{3} \cdot \tfrac{4}{5} = 96$ elemanı vardır. Diğer beş grubun böyle elemanı yoktur, çünkü $\mathbb{Z}/d_1 \oplus \dots \oplus \mathbb{Z}/d_t$ içinde her $x$ elemanı $d_t x = 0$ sağlar ve $t \geq 2$ iken $d_t < 360$'tır.
 
 ::: check chk:pidm-abelian
 1. $e_1, e_2, e_3$ üreteçleri ve $2e_1 = 0$, $4e_2 = 0$, $6e_3 = 0$, $e_1 + e_2 + e_3 = 0$ bağıntılarıyla verilen grubu bulun.

@@ -1,7 +1,7 @@
 ---
 title: İkinci kısmi türevler ve Hesse matrisi
 source: content/N2-multivariable-calculus/06-higher-derivatives/01-hder-hessian.md
-source_hash: "9cad1e49"
+source_hash: "39c4871c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bir noktadaki $n^2$ tane ikinci kısmi türev bir kare matrisi doldurur.
 $U \subseteq \mathbb{R}^n$ açık olsun, $f \colon U \to \mathbb{R}$ olsun ve $\mathbf{a} \in U$ olsun. $\partial_i f$ kısmi türevlerinin $\mathbf{a}$ yakınında var olduğunu ve bütün $\partial_j \partial_i f(\mathbf{a})$ ikinci kısmi türevlerinin var olduğunu varsayın. $f$'nin $\mathbf{a}$ noktasındaki **Hesse matrisi** (Hessian matrix), $n \times n$ boyutlu
 $$ H_f(\mathbf{a}) = \begin{bmatrix} \partial_1 \partial_1 f(\mathbf{a}) & \cdots & \partial_n \partial_1 f(\mathbf{a}) \\ \vdots & & \vdots \\ \partial_1 \partial_n f(\mathbf{a}) & \cdots & \partial_n \partial_n f(\mathbf{a}) \end{bmatrix} , $$
 matrisidir. Bu matrisin $i$. satır ve $j$. sütunundaki elemanı $\partial_j \partial_i f(\mathbf{a})$'dır.
+:::
+
+::: lean def:hessian
 :::
 
 $H_f(\mathbf{a})$'nın $i$. satırı $\partial_i f$ fonksiyonunun kısmi türevlerini içerir. Yani bu satır, $\partial_i f$'nin $\mathbf{a}$ noktasındaki gradyanının satır olarak yazılmış hâlidir. Dolayısıyla Hesse matrisi, gradyanın Jacobi matrisidir (@def:jacobian-matrix):

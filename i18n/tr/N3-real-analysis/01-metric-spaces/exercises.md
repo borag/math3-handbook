@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/01-metric-spaces/exercises.md
-source_hash: "774e8a87"
+source_hash: "3421a882"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ Bu görevler için `examples/N3/editdist` Go paketini kullanın ya da kendi prog
 
 ::: exercise exr:ms-hamming-lean {level=2 lean=true}
 Mathlib'de `hammingDist x y`, sonlu bir `ι` tipi üzerindeki `x y : ι → β` iki fonksiyonunun Hamming uzaklığıdır. $\{0, 1\}$ alfabesi üzerinde $n$ uzunluğunda bir kelime, bir `Fin n → Bool` fonksiyonudur. Bu kelimeler için Hamming uzaklığının üçgen eşitsizliğini ve simetrisini, ayrıca $d_H(u, u) = 0$ olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:ms-hamming-lean
 :::
 
 ::: exercise exr:ms-lp-spaces {level=3}

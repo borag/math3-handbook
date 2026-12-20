@@ -1,7 +1,7 @@
 ---
 title: Sürekli kısmi türevler
 source: content/N2-multivariable-calculus/04-total-derivative/05-tot-c1.md
-source_hash: "538f5595"
+source_hash: "dcccd848"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tam türevin tanımı, bütün yönler üzerinden aynı anda bir limit ister ve 
 
 ::: definition def:class-c1-rn ($C^1$ sınıfı)
 $\mathbf{f} \colon U \to \mathbb{R}^m$ dönüşümünün bütün $\partial_j f_i$ kısmi türevleri $U$'nun her noktasında varsa ve $U$ üzerinde sürekliyse, $\mathbf{f}$ dönüşümüne $U$ üzerinde $C^1$ sınıfından ya da **sürekli türevlenebilir dönüşüm** (continuously differentiable map) denir. Bu dönüşümlerin kümesini $C^1(U)$ ile gösteririz.
+:::
+
+::: lean def:class-c1-rn
 :::
 
 ::: theorem thm:c1-implies-differentiable (Sürekli kısmi türevler bir türev verir)

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/06-characteristic-functions/summary.md
-source_hash: "6c51e9a6"
+source_hash: "fe99ce85"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,12 +17,12 @@ reviewed_by: ""
 
 ## Semboller
 
-| sembol | anlam |
-| --- | --- |
-| $\varphi_X$, $\varphi_\mu$ | $X$'in ya da $\mu$ dağılımının karakteristik fonksiyonu |
-| $\overline{z}$ | $z$'nin karmaşık eşleniği |
-| $\operatorname{sgn}(\theta)$ | $\theta$'nın işareti: $1$, $0$ ya da $-1$ |
-| $S(T)$ | sinüs integrali $\int_0^T \frac{\sin x}{x} \, dx$ |
-| $R_n(x)$ | $e^{ix} - \sum_{k \le n} (ix)^k / k!$ hatası |
-| $(x)_+$ | $\max(x, 0)$ |
-| $\langle t, X \rangle$ | $t_1 X_1 + \cdots + t_d X_d$ izdüşümü |
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $\varphi_X$, $\varphi_\mu$ | $X$'in ya da $\mu$ dağılımının karakteristik fonksiyonu | @sec:chf-definition |
+| $\overline{z}$ | $z$'nin karmaşık eşleniği | @sec:chf-why |
+| $\operatorname{sgn}(\theta)$ | $\theta$'nın işareti: $1$, $0$ ya da $-1$ | @sec:chf-inversion |
+| $S(T)$ | sinüs integrali $\int_0^T \frac{\sin x}{x} \, dx$ | @sec:chf-inversion |
+| $R_n(x)$ | $e^{ix} - \sum_{k \le n} (ix)^k / k!$ hatası | @sec:chf-moments |
+| $(x)_+$ | $\max(x, 0)$ | @sec:chf-vectors |
+| $\langle t, X \rangle$ | $t_1 X_1 + \cdots + t_d X_d$ izdüşümü | @sec:chf-vectors |

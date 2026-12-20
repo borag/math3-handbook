@@ -1,7 +1,7 @@
 ---
 title: Direkt toplamlar ve çarpımlar
 source: content/A4-rings/08-modules/04-modh-direct-sums.md
-source_hash: "09494ca7"
+source_hash: "1eb94033"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:modh-direct-sum (Modüllerin direkt toplamı)
 $M_1, \dots, M_k$ birer $R$-modül olsun. $m_i \in M_i$ olmak üzere $(m_1, \dots, m_k)$ dizilimlerinin kümesine, toplama ve skalerle çarpma bileşen bileşen yapılmak üzere, **modüllerin direkt toplamı** (direct sum of modules) denir ve bu küme $M_1 \oplus \dots \oplus M_k$ ile gösterilir.
+:::
+
+::: lean def:modh-direct-sum
 :::
 
 Aksiyomlar bileşen bileşen geçerlidir. $R^n$ modülü, $R$'nin $n$ kopyasının direkt toplamıdır. İki modül için
@@ -28,6 +31,9 @@ $N$ ve $K$, $M$'nin alt modülleri olsun ve $N + K = M$, $N \cap K = 0$ olsun. O
 
 ::: proof
 $\alpha$ bir homomorfizmadır ve $N + K = M$ olduğu için örtendir. $\alpha(n, k) = 0$ ise $n = -k$ elemanı $N \cap K = 0$ içinde yer alır, yani $n = k = 0$ olur. Böylece $\alpha$ birebirdir (@prop:modh-kernel-image). Son cümle, $\alpha$'nın birebir örten olduğunu yeniden söyler.
+:::
+
+::: lean prop:modh-internal
 :::
 
 $N + K = M$ ve $N \cap K = 0$ olduğunda $M = N \oplus K$ yazarız ve buna iç direkt toplam deriz. O zaman $K$, $N$'nin bir *tümleyeni*dir ve $N$, $M$'nin bir *direkt toplam terimi*dir.
@@ -57,6 +63,9 @@ $M$'nin bir $N$ alt modülü ancak ve ancak her $n \in N$ için $p(n) = n$ olan 
 
 ::: proof
 $M = N \oplus K$ ise $m = n + k$ yazın ve $p(m) = n$ alın. Bu, @prop:modh-internal gereğince iyi tanımlıdır, bir homomorfizmadır ve $n \in N$ için $p(n) = n$ olur. Tersine, $p$ verilsin ve $K = \ker p$ alın. Her $m$ elemanı $p(m) + (m - p(m))$ biçimindedir ve $p(m) \in N$, $p(m - p(m)) = p(m) - p(m) = 0$ olur. Böylece $N + K = M$ olur. $n \in N \cap K$ ise $n = p(n) = 0$ olur. Yani $M = N \oplus K$ olur.
+:::
+
+::: lean prop:modh-summand
 :::
 
 Bir direkt toplam, içine ve dışına giden dönüşümlerle de belirlenir. Bir $M \oplus N \to P$ homomorfizması, $M \to P$ ve $N \to P$ homomorfizmalarından oluşan bir ikilidir. Bir $P \to M \oplus N$ homomorfizması da $P \to M$ ve $P \to N$ ikilisidir. Sembollerle şöyle yazılır:

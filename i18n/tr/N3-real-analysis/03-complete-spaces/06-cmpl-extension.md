@@ -1,7 +1,7 @@
 ---
 title: Tamlamaya genişletme
 source: content/N3-real-analysis/03-complete-spaces/06-cmpl-extension.md
-source_hash: "d44bda81"
+source_hash: "26ee8ea5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $x \in X$ olsun. $A$ yoğun olduğundan @thm:mtop-closure-limits, $a_n \to x$ ol
 $g$ dönüşümü düzgün süreklidir. $\varepsilon > 0$ olsun ve $\delta$, $f$ için $\varepsilon$'a karşılık gelsin. $d(x, x') < \delta$ olsun ve $A$'da $a_n \to x$ ile $a'_n \to x'$ seçin. O zaman $d(a_n, a'_n) \to d(x, x') < \delta$ olur, yani büyük $n$ için $d(a_n, a'_n) < \delta$ olur ve bu durumda $d_Y(f(a_n), f(a'_n)) < \varepsilon$ olur. Limitte $d_Y(g(x), g(x')) \le \varepsilon$ elde edilir. Böylece $\delta$, $g$ için $2\varepsilon$'a karşılık gelir.
 
 Teklik için, $A$ üzerinde $h = f$ olan düzgün sürekli bir $h \colon X \to Y$ dönüşümü alalım. $a_n \in A$ için $a_n \to x$ ise, büyük $n$ için $d(a_n, x) < \delta$ olması $d_Y(h(a_n), h(x)) < \varepsilon$ verir, yani $h(a_n) \to h(x)$ olur. Ama $h(a_n) = f(a_n) \to g(x)$ olur. Böylece $h(x) = g(x)$ olur.
+:::
+
+::: lean thm:cmpl-extension
 :::
 
 Teklik ispatında yalnızca $h$'nin dizilerin limitlerini koruduğu kullanıldı. Bu yüzden genişleme, Bölüm 5'teki sürekli dönüşümler arasında bile tektir. Teorem, bir sonraki örneğin gösterdiği gibi, düzgün süreklilik olmadan bozulur.

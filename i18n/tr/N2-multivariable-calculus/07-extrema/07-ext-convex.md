@@ -1,7 +1,7 @@
 ---
 title: Dışbükey fonksiyonlar ve gradyan inişi
 source: content/N2-multivariable-calculus/07-extrema/07-ext-convex.md
-source_hash: "2e5e7759"
+source_hash: "3af43844"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ $C \subseteq \mathbb{R}^n$ açık ve dışbükey olsun, $f \colon C \to \mathbb{
 
 ::: proof
 @prop:ext-convex-tangent önermesini $\nabla f(\mathbf{a}) = \mathbf{0}$ ile uygularsak her $\mathbf{x} \in C$ için $f(\mathbf{x}) \ge f(\mathbf{a}) + \mathbf{0} \cdot (\mathbf{x} - \mathbf{a}) = f(\mathbf{a})$ olur. $f$ kesin dışbükey olsun ve $\mathbf{b} \ne \mathbf{a}$ için $f(\mathbf{b}) = f(\mathbf{a})$ olduğunu varsayalım. $\mathbf{m} = \tfrac12 (\mathbf{a} + \mathbf{b})$ orta noktası $C$ içindedir ve $f(\mathbf{m}) < \tfrac12 f(\mathbf{a}) + \tfrac12 f(\mathbf{b}) = f(\mathbf{a})$ olur. Bu, ilk kısımla çelişir.
+:::
+
+::: lean thm:convex-critical-global
 :::
 
 Yani dışbükey ve türevlenebilir bir fonksiyon için $\nabla f = \mathbf{0}$ denklemi her şeyi söyler: her çözüm global bir minimum noktasıdır ve ikinci türevlere gerek yoktur. @ex:ext-three-variables örneğindeki minimum ve @prop:least-squares-minimum önermesindeki en küçük kareler çözümleri örnektir. $A$ pozitif tanımlı olduğunda @ex:ext-convex-examples örneğindeki kuadratik fonksiyon için $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b}$ olur ve tek minimum noktası $A^{-1}\mathbf{b}$'dir.

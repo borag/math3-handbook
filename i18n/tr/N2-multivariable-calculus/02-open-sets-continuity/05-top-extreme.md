@@ -1,7 +1,7 @@
 ---
 title: Uç değerler ve düzgün süreklilik
 source: content/N2-multivariable-calculus/02-open-sets-continuity/05-top-extreme.md
-source_hash: "f3236ff0"
+source_hash: "5124a2b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $K \subseteq \mathbb{R}^n$ kompakt ve boş olmayan bir küme olsun ve $f \colon 
 Önce, $f$ fonksiyonu $K$ üzerinde üstten sınırlıdır. Değilse $f(\mathbf{x}_k) > k$ olacak biçimde $\mathbf{x}_k \in K$ noktaları vardır. $K$ kompakt olduğu için bir $\mathbf{x}_{k_j}$ alt dizisi bir $\mathbf{x} \in K$ noktasına yakınsar. Süreklilikten $f(\mathbf{x}_{k_j}) \to f(\mathbf{x})$ olur, oysa $f(\mathbf{x}_{k_j}) > k_j \to \infty$; bu bir çelişkidir.
 
 $M = \sup_{K} f$ olsun. Her $k$ için $f(\mathbf{x}_k) > M - 1/k$ olacak biçimde bir $\mathbf{x}_k \in K$ vardır. Bir alt dizi bir $\mathbf{q} \in K$ noktasına yakınsar ve o zaman $f(\mathbf{q}) = \lim f(\mathbf{x}_{k_j}) \ge M$ olur. Yani $f(\mathbf{q}) = M$ bulunur. $\mathbf{p}$ noktasını bulmak için bunu $-f$ fonksiyonuna uygulayın.
+:::
+
+::: lean thm:extreme-value-rn
 :::
 
 ::: example ex:top-extreme-sphere (Birim küre üzerinde uç değerler)

@@ -1,7 +1,7 @@
 ---
 title: Her asal modülünde çarpanlarına ayrılan bir polinom
 source: content/A4-rings/06-irreducibility/05-irrt-x4-plus-1.md
-source_hash: "bc1ba0e6"
+source_hash: "7f3c1868"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $p$ bir tek asal olsun. $\mathbb{F}_p$ içinde $a$ ve $b$ sıfır değilse ve ka
 
 ::: proof
 $s(c) = c^2$ dönüşümü, sıfırdan farklı elemanların oluşturduğu $\mathbb{F}_p^\times$ grubundan kendisine bir homomorfizmadır. Çekirdeği $x^2 - 1$ polinomunun kökleridir, bunlar $1$ ve $-1$'dir ve $p$ tek olduğu için birbirinden farklıdır. Bu yüzden görüntü $H$, yani sıfırdan farklı karelerin grubu, $(p - 1)/2$ elemanlıdır ve $\mathbb{F}_p^\times$ içinde indeksi 2'dir. Bu durumda $H$'nin yalnızca bir yan kümesi daha vardır: kare olmayanların kümesi. $a$ ve $b$ ikisi de bu kümede olduğundan, bir $h \in H$ için $b = ah$ olur. O zaman $ab = a^2 h$ iki karenin çarpımıdır, dolayısıyla bir karedir.
+:::
+
+::: lean lem:irrt-squares
 :::
 
 ::: proposition prop:irrt-x4-plus-1 ($x^4 + 1$ polinomu)
@@ -40,6 +43,9 @@ Bu, 2 asalında bir Eisenstein polinomudur: 2 asalı $4, 6, 4, 2$ sayılarını 
 3. $-2 = c^2$ ise $x^4 + 1 = (x^2 - 1)^2 + 2x^2 = (x^2 + cx - 1)(x^2 - cx - 1)$.
 
 Her durumda $x^4 + 1$, $\mathbb{F}_p[x]$ içinde iki ikinci dereceden polinomun çarpımıdır, dolayısıyla indirgenebilirdir.
+:::
+
+::: lean prop:irrt-x4-plus-1
 :::
 
 Örneğin $3$ modülünde $-1 \equiv 2$ olur ve ikisi de kare değildir, ama $-2 \equiv 1 = 1^2$ olur. Yani $c = 1$ ve

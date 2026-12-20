@@ -1,7 +1,7 @@
 ---
 title: Tek türlü çarpanlama bölgeleri
 source: content/A4-rings/04-factorization-domains/05-ufd-ufd.md
-source_hash: "0aa43cf0"
+source_hash: "c2794991"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Aşağıdaki iki özelliği olan bir $R$ tamlık bölgesine **tek türlü çarpa
 
 1. $R$'nin tersinir olmayan her sıfırdan farklı $a$ elemanı, indirgenemez elemanların bir çarpımıdır: $a = p_1 p_2 \cdots p_n$.
 2. Ayrıca $q_j$'ler indirgenemez olmak üzere $a = q_1 q_2 \cdots q_m$ ise $m = n$ olur ve $q_j$'lerin sırası değiştirildikten sonra her $i$ için $q_i \sim p_i$ olur.
+:::
+
+::: lean def:ufd-ufd
 :::
 
 $\mathbb{Z}$, F1 gereğince bir UFD'dir ve $F[x]$, @prop:minp-unique-factorization gereğince bir UFD'dir. $\mathbb{Z}[\sqrt{-5}]$ halkası 1. maddeyi sağlar, çünkü bir çarpanın normu çarpımın normundan küçüktür (@exr:ufd-factor-length). @prop:ufd-sqrt-minus-five gereğince 2. maddeyi sağlamaz.
@@ -37,6 +40,9 @@ $$ (a_1 \cdots a_r)(b_1 \cdots b_s) = p \, (c_1 \cdots c_t) , $$
 bu tersinir çarpanı indirgenemezlerden birinin içine katarız. İki taraf da $ab$'nin çarpanlamasıdır, bu yüzden $p$, bir $a_i$'nin ya da bir $b_j$'nin ilişkili elemanıdır. O zaman $p$, $a$'yı ya da $b$'yi böler.
 :::
 
+::: lean prop:ufd-ufd-irreducible-prime
+:::
+
 ::: proposition prop:ufd-prime-criterion (Tek türlü çarpanlama için bir test)
 $R$, tersinir olmayan her sıfırdan farklı elemanın indirgenemez elemanların çarpımı olduğu ve her indirgenemez elemanın asal olduğu bir tamlık bölgesi olsun. O zaman $R$ bir UFD'dir.
 :::
@@ -45,6 +51,9 @@ $R$, tersinir olmayan her sıfırdan farklı elemanın indirgenemez elemanların
 @def:ufd-ufd tanımının 2. maddesini $n$ üzerinde tümevarımla ispatlarız. Bütün çarpanlar indirgenemez olmak üzere $p_1 \cdots p_n = q_1 \cdots q_m$ olsun. O zaman $p_n$ asaldır ve $q_j$'lerin çarpımını böler. Yani onlardan birini böler ve sıra değiştirilince $p_n \mid q_m$ olur. $q_m$ indirgenemez ve $p_n$ tersinir olmadığı için, bir $u$ tersinir elemanıyla $q_m = u p_n$ olur. $p_n$ elemanını sadeleştirin:
 $$ p_1 \cdots p_{n-1} = (u q_1) q_2 \cdots q_{m-1} . $$
 $n = 1$ ise sol taraf $1$'dir, bu yüzden $m = 1$ olur, çünkü indirgenemezlerin çarpımı tersinir değildir. Aksi hâlde $uq_1$ indirgenemez olduğundan tümevarım varsayımı uygulanır.
+:::
+
+::: lean prop:ufd-prime-criterion
 :::
 
 Bir UFD'de en büyük ortak bölenler vardır (@exr:ufd-lcm). $a = u \prod p_j^{e_j}$ ve $b = v \prod p_j^{f_j}$ ise ($0$ üslerine izin verilir), F1'deki tam sayılarda olduğu gibi $\gcd(a, b) = \prod p_j^{\min(e_j, f_j)}$ olur.
@@ -63,6 +72,9 @@ $$ I = (d) \subseteq I_n \subseteq I_m \subseteq I , $$
 yani $I_m = I_n$.
 :::
 
+::: lean lem:ufd-ascending-principal
+:::
+
 $\mathbb{Z}$'de esas ideallerin bir zinciri durur, çünkü her kesin adım üreteci 1'den büyük bir sayıya böler. @fig:ufd-chain böyle bir zinciri gösteriyor.
 
 ::: figure fig:ufd-chain {fig=a4-ufd-chain width=0.9}
@@ -79,6 +91,9 @@ Her esas ideal bölgesi bir tek türlü çarpanlama bölgesidir.
 Önce, tersinir olmayan her sıfırdan farklı $a$ elemanı indirgenemezlerin çarpımıdır. $a_0$, böyle bir çarpım olmayan, tersinir olmayan sıfırdan farklı bir eleman olsun. O zaman $a_0$ indirgenemez değildir, yani $b$ ve $c$ tersinir olmamak üzere $a_0 = bc$ olur. $b$ ve $c$'nin ikisi de indirgenemezlerin çarpımı olsaydı, $a_0$ da öyle olurdu. Bu yüzden bunlardan biri, ona $a_1$ diyelim, öyle değildir. O zaman $(a_0) \subseteq (a_1)$ olur ve bu kapsama kesindir: $(a_0) = (a_1)$ olsaydı @prop:ufd-associates-ideal gereğince $a_0 \sim a_1$ olurdu ve öbür çarpan tersinir olurdu. $a_0$ yerine $a_1$ ile aynısını tekrarlayın ve böyle devam edin. Bu, hiç durmayan bir $(a_0) \subsetneq (a_1) \subsetneq (a_2) \subsetneq \cdots$ zinciri verir ve bu, @lem:ufd-ascending-principal ile çelişir.
 
 İkinci olarak, her indirgenemez eleman @prop:ufd-pid-irreducible-maximal gereğince asaldır. Böylece @prop:ufd-prime-criterion gereğince $R$ bir UFD'dir.
+:::
+
+::: lean thm:ufd-pid-ufd
 :::
 
 @thm:ufd-euclidean-pid ile birlikte bu, @fig:ufd-hierarchy içindeki tamlık bölgesi sınıfları zincirini verir:

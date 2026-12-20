@@ -1,7 +1,7 @@
 ---
 title: İç, kapanış ve sınır
 source: content/N3-real-analysis/02-open-closed/04-mtop-closure.md
-source_hash: "2d7444e5"
+source_hash: "8d5aa5ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,12 +12,21 @@ Her küme bir açık küme ile bir kapalı küme arasında yer alır. Kümenin i
 $A \subseteq X$ olsun. $A$ içinde kalan bir $B(x, r)$ yuvarı varsa $x$ noktasına $A$'nın bir iç noktası denir. $A$'nın iç noktalarının kümesine $A$'nın **iç**i (interior) denir ve $\operatorname{int} A$ ile yazılır.
 :::
 
+::: lean def:mtop-interior
+:::
+
 ::: definition def:mtop-closure (Kapanış)
 $A \subseteq X$ olsun. $A$'nın **kapanış**ı (closure), $d(x, A) = 0$ olan $x \in X$ noktalarının kümesi $\overline{A}$'dır. Başka bir deyişle, her $B(x, r)$ yuvarı $A$'nın bir noktasını içeriyorsa $x \in \overline{A}$ olur.
 :::
 
+::: lean def:mtop-closure
+:::
+
 ::: definition def:mtop-boundary (Sınır)
 $A \subseteq X$ kümesinin **sınır**ı (boundary), $\partial A = \overline{A} \setminus \operatorname{int} A$ kümesidir. $x$ merkezli her yuvar $A$'nın bir noktasını ve $X \setminus A$'nın bir noktasını içeriyorsa $x$ noktası $\partial A$ içindedir.
+:::
+
+::: lean def:mtop-boundary
 :::
 
 Kapanışın iki biçimi birbiriyle uyuşur, çünkü $d(x, A) = \inf_{a \in A} d(x, a)$ değeri ancak ve ancak $A$'nın $x$'e istediğimiz kadar yakın noktaları varsa 0 olur (@def:ms-distance-to-set). Sınırın iki biçimi de uyuşur, çünkü $x \notin \operatorname{int} A$ olması, $x$ merkezli her yuvarın $X \setminus A$ ile kesiştiği anlamına gelir. Düzlemdeki bir küme için bu üç küme @fig:mtop-interior-closure-boundary içindeki resimde çizilmiştir.
@@ -43,6 +52,9 @@ Madde 4 tanımlardan çıkar. $x$ noktası ancak ve ancak $x$ merkezli bir yuvar
 Madde 3 için $x \in \operatorname{int} A$ olsun ve $B(x, r) \subseteq A$ olsun. $B(x, r)$ yuvarının her $y$ noktası için @prop:mtop-ball-open gereğince $B(x, r)$ içinde kalan bir $B(y, s)$ yuvarı vardır, dolayısıyla $y$, $A$'nın bir iç noktasıdır. Böylece $B(x, r) \subseteq \operatorname{int} A$ olur ve $\operatorname{int} A$ açıktır. $U \subseteq A$ açıksa, $U$'nun her noktasının $U$ içinde, dolayısıyla $A$ içinde kalan bir yuvarı vardır ve $U \subseteq \operatorname{int} A$ olur.
 
 Madde 2, madde 3 ve 4'ten tümleyenler alınarak çıkar. $\overline{A}$ kümesi, açık $\operatorname{int}(X \setminus A)$ kümesinin tümleyenidir, dolayısıyla kapalıdır. $F \supseteq A$ kapalıysa $X \setminus F$, $X \setminus A$ içinde kalan açık bir kümedir, dolayısıyla $\operatorname{int}(X \setminus A) = X \setminus \overline{A}$ içinde kalır ve $\overline{A} \subseteq F$ olur.
+:::
+
+::: lean thm:mtop-closure-limits
 :::
 
 Madde 2'ye göre $A$'nın kapanışı, $A$'yı içeren bütün kapalı kümelerin kesişimidir; madde 3'e göre iç ise $A$ içinde kalan bütün açık kümelerin birleşimidir. $\partial A = \overline{A} \cap \overline{X \setminus A}$ sınırı, iki kapalı kümenin kesişimi olarak kapalıdır.

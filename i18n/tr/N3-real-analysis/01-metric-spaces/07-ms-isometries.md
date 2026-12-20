@@ -1,7 +1,7 @@
 ---
 title: Uzaklıkları koruyan dönüşümler
 source: content/N3-real-analysis/01-metric-spaces/07-ms-isometries.md
-source_hash: "69ddfa2f"
+source_hash: "26c1a31f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $(X, d_X)$ ve $(Y, d_Y)$ metrik uzaylar olsun. Bir $f \colon X \to Y$ fonksiyonu şu koşulu sağlıyorsa $f$'ye bir **izometrik gömme** (isometric embedding) denir:
 $$ d_Y(f(x), f(x')) = d_X(x, x') \quad \text{şu değerlerin her biri için: } x, x' \in X . $$
 $Y$ üzerine örten bir izometrik gömmeye **izometri** (isometry) denir. $X$'ten $Y$ üzerine bir izometri varsa iki uzaya **izometrik** (isometric) uzaylar denir.
+:::
+
+::: lean def:ms-isometry
 :::
 
 Bir izometrik gömme birebirdir: $f(x) = f(x')$ ise $d_X(x, x') = 0$ olur, yani $x = x'$. Bu yüzden bir izometri birebir örtendir ve tersi $Y$'den $X$ üzerine bir izometridir. İki izometrik gömmenin bileşkesi bir izometrik gömmedir. Bir metrik uzayın yalnızca metrik cinsinden ifade edilen her özelliği, örneğin sınırlı olmak ya da bir kümenin çapı, iki izometrik uzay için aynıdır.
@@ -47,6 +50,9 @@ $$ d_1(p, q) = a + b , \qquad d_2(p, q) = \sqrt{a^2 + b^2} , \qquad d_\infty(p, 
 Bu üç fonksiyonun her birine $X \times Y$ üzerinde bir **çarpım metriği** (product metric) denir.
 :::
 
+::: lean def:ms-product-metric
+:::
+
 ::: proposition prop:ms-product-metric (Çarpım metrikleri birer metriktir)
 $d_1$, $d_2$ ve $d_\infty$ fonksiyonları $X \times Y$ üzerinde metriktir ve
 $$ d_\infty \le d_2 \le d_1 \le 2\, d_\infty . $$ {#eq:ms-product-comparison}
@@ -60,6 +66,9 @@ $$ d_2(p, r) = \sqrt{a''^2 + b''^2} \le \sqrt{(a + a')^2 + (b + b')^2} \le \sqrt
 Son adım, $(a, b)$ ve $(a', b')$ vektörleri için düzlemdeki $d_2$'nin üçgen eşitsizliğidir (@prop:ms-euclidean-triangle).
 
 Karşılaştırma, @eq:ms-plane-comparison içindeki gibi, $a, b \ge 0$ olan her iki sayı için geçerlidir: $\max(a, b)^2 \le a^2 + b^2 \le (a + b)^2$ ve $a + b \le 2 \max(a, b)$.
+:::
+
+::: lean prop:ms-product-metric
 :::
 
 Üç metrikten herhangi biriyle çarpım, her sabit $y_0 \in Y$ için $x \mapsto (x, y_0)$ dönüşümlerini $X$'in $X \times Y$ içine izometrik gömmeleri yapar. $X = Y = \mathbb{R}$ için üç çarpım metriği, düzlemin $d_1$, $d_2$ ve $d_\infty$ metrikleridir. Bu yöntem aynı formüllerle, yani $\sum a_i$, $(\sum a_i^2)^{1/2}$ ve $\max a_i$ ile $n$ çarpana genişler ve karşılaştırma $d_\infty \le d_2 \le d_1 \le n\, d_\infty$ olur.

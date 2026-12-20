@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/04-compactness/exercises.md
-source_hash: "9757bb3e"
+source_hash: "15844c09"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $B$, $\ell^1$ uzayının kapalı birim yuvarı olsun.
 
 ::: exercise exr:cpt-compact-lean {level=2 lean=true}
 Mathlib'de `IsCompact s`, `s` kümesinin her açık örtüsünün sonlu bir alt örtüsü olduğunu söyler. `Bornology.IsBounded s` ise `s` kümesinin sınırlı olduğunu söyler. `Set.Icc (0 : ℝ) 1` kümesinin kompakt olduğunu `isCompact_Icc` ile Lean'de ispatlayın. Sonra bir metrik uzayın kompakt kümesinin kapalı ve sınırlı olduğunu `IsCompact.isClosed` ve `IsCompact.isBounded` ile, $\mathbb{R}$ içinde kapalı ve sınırlı bir kümenin kompakt olduğunu `Metric.isCompact_of_isClosed_isBounded` ile gösterin.
+:::
+
+::: lean exr:cpt-compact-lean
 :::
 
 ::: exercise exr:cpt-lebesgue-fails {level=2}

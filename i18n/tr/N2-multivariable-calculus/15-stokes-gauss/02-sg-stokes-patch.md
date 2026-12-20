@@ -1,7 +1,7 @@
 ---
 title: Bir yama için Stokes teoremi
 source: content/N2-multivariable-calculus/15-stokes-gauss/02-sg-stokes-patch.md
-source_hash: "480445fb"
+source_hash: "ef8446f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ (J - J^{\mathsf{T}}) \mathbf{w} = \mathbf{c} \times \mathbf{w} , \qquad \math
 $J$ matrisinin $i$'nci satır ve $j$'nci sütundaki elemanı $\partial F_i / \partial x_j$'dir. $(J - J^{\mathsf{T}}) \mathbf{w}$ vektörünün ilk koordinatı şudur:
 $$ (P_y - Q_x) w_2 + (P_z - R_x) w_3 = c_2 w_3 - c_3 w_2 , $$
 bu da $\mathbf{c} \times \mathbf{w}$ vektörünün ilk koordinatıdır. Diğer iki koordinat, harfler devirli olarak kaydırılarak yapılan aynı hesaptır. İkinci formül için $\mathbf{v} \cdot J\mathbf{u} - \mathbf{u} \cdot J\mathbf{v} = \mathbf{v} \cdot J\mathbf{u} - \mathbf{v} \cdot J^{\mathsf{T}}\mathbf{u} = \mathbf{v} \cdot (\mathbf{c} \times \mathbf{u})$ olur. A1'deki karma çarpım kuralı (@prop:triple-product) gereğince bu, $\mathbf{c} \cdot (\mathbf{u} \times \mathbf{v})$'ye eşittir.
+:::
+
+::: lean lem:sg-curl-antisymmetric
 :::
 
 ::: theorem thm:stokes-patch (Bir yama için Stokes teoremi)

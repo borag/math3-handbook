@@ -1,7 +1,7 @@
 ---
 title: $\mathbb{R}^n$ içinde büzülme ilkesi
 source: content/N2-multivariable-calculus/08-inverse-implicit/02-inv-contraction.md
-source_hash: "7a86f4c6"
+source_hash: "0dcc4398"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \lVert \mathbf{x}_m - \mathbf{x}_k \rVert \le \sum_{j=k}^{m-1} \lVert \mathbf
 Sağ taraf $k \to \infty$ iken $0$'a yakınsar, bu yüzden $(\mathbf{x}_k)$ bir Cauchy dizisidir. @prop:top-cauchy-complete gereğince dizi $\mathbb{R}^n$ içindeki bir $\mathbf{p}$ noktasına yakınsar ve $E$ kapalı olduğu için $\mathbf{p}$, $E$ içindedir (@prop:top-closed-sequences). $\mathbf{g}$ sürekli olduğundan
 $$ \mathbf{g}(\mathbf{p}) = \lim_{k \to \infty} \mathbf{g}(\mathbf{x}_k) = \lim_{k \to \infty} \mathbf{x}_{k+1} = \mathbf{p} . $$
 Yani $\mathbf{p}$ bir sabit noktadır. $E$ içindeki $\mathbf{q}$ başka bir sabit nokta ise $\lVert \mathbf{p} - \mathbf{q} \rVert = \lVert \mathbf{g}(\mathbf{p}) - \mathbf{g}(\mathbf{q}) \rVert \le L \lVert \mathbf{p} - \mathbf{q} \rVert$ olur. $L < 1$ olduğundan bu, $\lVert \mathbf{p} - \mathbf{q} \rVert = 0$ olmasını gerektirir. Bu, madde 1 ve 2'yi ispatlar. Madde 3 için $\lVert \mathbf{x}_m - \mathbf{x}_k \rVert$ sınırında $m \to \infty$ alın. Norm sürekli olduğundan $\lVert \mathbf{p} - \mathbf{x}_k \rVert \le L^k d/(1 - L)$ olur.
+:::
+
+::: lean thm:contraction-rn
 :::
 
 @eq:inv-contraction-error sınırı yalnızca ilk adımı ve $L$ sabitini kullanır. Bu yüzden hesaplamadan önce, verilen bir doğruluk için kaç adım gerektiğini bilirsiniz. Teoremin iki koşulu da önemlidir. $E$ kümesi kapalı olmalıdır: $\mathbf{x} \mapsto \mathbf{x}/2$ dönüşümü $\{\mathbf{x} : 0 < \lVert \mathbf{x} \rVert \le 1\}$ kümesini kendi içine götüren bir büzülme dönüşümüdür ve bu kümede sabit noktası yoktur, çünkü yinelemelerinin limiti olan $\mathbf{0}$ kümede değildir. Ayrıca $\mathbf{g}$, $E$'yi $E$'ye göndermelidir, yoksa yinelemeler sınırın geçerli olduğu kümeyi terk edebilir.

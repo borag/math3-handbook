@@ -1,7 +1,7 @@
 ---
 title: Toplam diferansiyel denklemler
 source: content/G4-manifolds/11-frobenius/05-frb-pde.md
-source_hash: "86f2e6ad"
+source_hash: "bfa4e582"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ func SolveYX(f, g Slope, u0, a, b float64, n int) float64 {
 $u_x = yu$, $u_y = xu$ için iki sıra da, her parçada $200$ adımla, $10^{-10}$ doğrulukla $u(1, 0.5) = e^{0.5} \approx 1.6487$ değerini verir. Kontak düzlemler için, yani $z_x = y$ ve $z_y = 0$ için koşul $1 = 0$ olur. Önce $x$ boyunca giderseniz program $z(a, b) = 0$ verir, önce $y$ boyunca giderseniz $z(a, b) = ab$ verir. @fig:frb-total-equation ilk örneğin çözüm yüzeyini gösteriyor.
 
 ::: figure fig:frb-total-equation {fig=g4-frb-total-equation width=1.0}
-$u_x = yu$, $u_y = xu$ denkleminin $(0, 0, 1)$ noktasından geçen $u = e^{xy}$ çözümü. (a) $\lvert x \rvert, \lvert y \rvert \le 1$ üzerindeki yüzey ve yüzeyin içinde kalan, birkaç noktadaki $du = yu \, dx + xu \, dy$ düzlemlerinin küçük kareleri. (b) Yöntemin $(0, 0, 1)$ noktasından $(1, 0.5)$ noktasının üstündeki noktaya giden iki yolu: önce $x$ sonra $y$ boyunca ve önce $y$ sonra $x$ boyunca. İkisi de $e^{0.5}$ yüksekliğinde biter.
+$u_x = yu$, $u_y = xu$ denkleminin $(0, 0, 1)$ noktasından geçen $u = e^{xy}$ çözümü. (a) $\lvert x \rvert, \lvert y \rvert \le 1$ üzerindeki yüzey ve birkaç noktada yüzeye teğet olan $du = yu \, dx + xu \, dy$ düzlemlerinin küçük kareleri. (b) Yöntemin $(0, 0, 1)$ noktasından $(1, 0.5)$ noktasının üstündeki noktaya giden iki yolu: önce $x$ sonra $y$ boyunca ve önce $y$ sonra $x$ boyunca. İkisi de $e^{0.5}$ yüksekliğinde biter.
 :::
 
 ## Tam formlar

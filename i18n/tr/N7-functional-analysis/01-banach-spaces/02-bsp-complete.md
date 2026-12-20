@@ -1,7 +1,7 @@
 ---
 title: Tamlık
 source: content/N7-functional-analysis/01-banach-spaces/02-bsp-complete.md
-source_hash: "e33d7e09"
+source_hash: "6d7a8158"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,8 +47,14 @@ $X$ normlu bir uzay olsun. Bir $\widehat{X}$ Banach uzayı ve her $x$ için $\lV
 
 $X$, bir $Y$ Banach uzayının yoğun bir alt uzayı ise, içerme dönüşümüyle birlikte $Y$, $X$'in bir tamlamasıdır. Örneğin, $[0, 1]$ üzerinde sup normu verilmiş $P$ polinomlar uzayı tam değildir (@exr:nsp-polynomials-incomplete). Weierstrass yaklaşım teoremi gereğince (@thm:weierstrass-approximation), $P$ kümesi $C[0, 1]$ Banach uzayı içinde yoğundur. Bu yüzden $P$'nin tamlaması $C[0, 1]$'dir. Aynı biçimde, $\lVert \cdot \rVert_1$ normuyla $C[0, 1]$ uzayının tamlaması $L^1[0, 1]$'dir (@prop:cmpl-l1-incomplete). Gerçekten, $f \in L^1[0, 1]$ fonksiyonunu $\mathbb{R}$ üzerine $0$ ile genişletin, $L^1(\mathbb{R})$ içinde ona yakın, kompakt desteği olan sürekli bir $g$ alın (@thm:lsp-dense) ve $g$'yi $[0, 1]$ aralığına kısıtlayın.
 
+::: example ex:bsp-c00-completion ($\ell^1$ içinde $c_{00}$ uzayının tamlaması)
+Sonlu diziler uzayı $c_{00}$'a $\lVert \cdot \rVert_1$ normunu verin. $x^{(n)} = (1, \frac14, \frac19, \ldots, \frac1{n^2}, 0, 0, \ldots)$ olsun. $m > n$ için şu olur:
+$$ \lVert x^{(m)} - x^{(n)} \rVert_1 = \sum_{k = n + 1}^{m} \frac1{k^2} < \sum_{k = n + 1}^{\infty} \frac1{k (k - 1)} = \frac1n , $$
+yani $(x^{(n)})$ bir Cauchy dizisidir. Bu dizi $\ell^1$ içinde $x = (1/k^2)_k$ dizisine yakınsar ve $\lVert x - x^{(n)} \rVert_1 < 1/n$ olur. $x$'in her terimi sıfırdan farklıdır, bu yüzden $x \notin c_{00}$ olur ve dizinin $c_{00}$ içinde limiti yoktur. Her $y \in \ell^1$, $\sum_{k > n} |y_k| \to 0$ olduğundan kesilmiş dizilerinin limitidir. Demek ki $c_{00}$, Banach uzayı $\ell^1$ içinde yoğundur ve tamlaması $\ell^1$'dir.
+:::
+
 ::: check chk:bsp-complete
 1. $[0, 1]$ üzerinde $u_k(x) = x^k / k!$ olsun. $\sum u_k$ serisinin $C[0, 1]$ içinde mutlak yakınsak olduğunu gösterin ve $\lVert e^x - s_n \rVert_\infty$ için bir sınır verin.
-2. $\lVert \cdot \rVert_1$ normuyla $c_{00}$ tam mıdır? Tamlaması nedir?
+2. $\lVert \cdot \rVert_2$ normuyla $c_{00}$ tam mıdır? Tamlaması nedir?
 3. @thm:bsp-ellp-complete teoreminin ispatında neden $K \to \infty$ olmadan önce $L \to \infty$ yapıyoruz?
 :::

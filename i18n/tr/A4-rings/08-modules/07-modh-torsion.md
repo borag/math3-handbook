@@ -1,7 +1,7 @@
 ---
 title: Burulma ve sıfırlayanlar
 source: content/A4-rings/08-modules/07-modh-torsion.md
-source_hash: "37ba4126"
+source_hash: "5637bf4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $m$, bir $R$-modülünün bir elemanı olsun. O zaman $Rm \cong R / \operatornam
 $\varphi: R \to Rm$, $\varphi(r) = rm$ dönüşümü örten bir homomorfizmadır ve çekirdeği $\operatorname{Ann}(m)$'dir. Birinci izomorfizma teoremini uygulayın. $R/I$ modülünün sıfırlayanı $I$'dir, çünkü $r(a + I) = I$ eşitliği her $a$ için ancak ve ancak $r \cdot 1 \in I$ ise geçerlidir.
 :::
 
+::: lean prop:modh-cyclic
+:::
+
 $R = \mathbb{Z}$ için bu, A3'teki devirli bir grubun $\mathbb{Z}/n$ ya da $\mathbb{Z}$ olduğu ifadesidir. Bir $T$ operatörü ve bir $v$ vektörü için ise $v, Tv, T^2 v, \dots$ vektörlerinin gerdiği devirli alt uzayın $F[x]/(p)$'ye izomorf olduğunu söyler. Burada $p$, $p(T)v = 0$ olan en küçük dereceli monik polinomdur.
 
 ## Burulma
@@ -30,6 +33,9 @@ Bu kısmın geri kalanında $R$ bir tamlık bölgesidir.
 
 ::: definition def:modh-torsion (Burulma)
 $R$ bir tamlık bölgesi ve $M$ bir $R$-modül olsun. $R$ içinde bir $r \neq 0$ için $rm = 0$ ise, yani $\operatorname{Ann}(m) \neq 0$ ise, $m \in M$ elemanına **modülün burulma elemanı** (torsion element of a module) denir. $M$'nin burulma elemanlarının kümesi $M_{\mathrm{tors}}$ ile gösterilir. $M_{\mathrm{tors}} = M$ ise $M$ modülüne **burulma modülü** (torsion module) denir. $M_{\mathrm{tors}} = 0$ ise $M$ *burulmasız*dır.
+:::
+
+::: lean def:modh-torsion
 :::
 
 $R = \mathbb{Z}$ için bunlar, bir değişmeli grubun burulma elemanları ve burulma alt grubudur (A3, @def:fab-torsion).
@@ -44,6 +50,9 @@ $$ ab(rm + n) = rb(am) + a(bn) = 0 . $$
 Demek ki $rm + n$ burulma elemanıdır ve $M_{\mathrm{tors}}$ alt modül testini geçer.
 
 $m + M_{\mathrm{tors}}$, bölüm modülünün bir burulma elemanı olsun; $r \neq 0$ için $r(m + M_{\mathrm{tors}}) = 0$ olsun. O zaman $rm$ burulma elemanıdır: bir $s \neq 0$ için $s(rm) = 0$. Yani $sr \neq 0$ olmak üzere $(sr)m = 0$ olur ve $m$ burulma elemanıdır. Dolayısıyla $m + M_{\mathrm{tors}}$, bölüm modülünde $0$'dır.
+:::
+
+::: lean prop:modh-torsion-submodule
 :::
 
 ::: pitfall pit:modh-torsion-domain (Sıfır bölenleri olan bir halkada burulma)

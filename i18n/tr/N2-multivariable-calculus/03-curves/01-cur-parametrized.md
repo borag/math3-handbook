@@ -1,13 +1,16 @@
 ---
 title: Parametrize eğriler
 source: content/N2-multivariable-calculus/03-curves/01-cur-parametrized.md
-source_hash: "58379561"
+source_hash: "55a140f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:parametrized-curve (Parametrize eğri)
 $\mathbb{R}^n$ içinde bir **parametrize eğri** (parametrized curve), $\mathbb{R}$'nin bir $I$ aralığı üzerinde tanımlı sürekli bir $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$ dönüşümüdür. Koordinatları, $\boldsymbol{\gamma}(t) = (\gamma_1(t), \dots, \gamma_n(t))$ olacak şekilde $\gamma_1, \dots, \gamma_n \colon I \to \mathbb{R}$ fonksiyonlarıdır. $\boldsymbol{\gamma}(I)$ kümesine eğrinin [iz]{.idx}i denir.
+:::
+
+::: lean def:parametrized-curve
 :::
 
 $I = [0, 1]$ olduğunda parametrize eğri, @def:path-connected anlamında bir yoldur. Kısaca eğri deriz. $t$ değişkeni parametredir; birçok örnekte zamandır.

@@ -1,7 +1,7 @@
 ---
 title: Gradyan ve teğet düzlem
 source: content/N2-multivariable-calculus/04-total-derivative/06-tot-gradient.md
-source_hash: "646ce442"
+source_hash: "9357da25"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ -\lVert \nabla f(\mathbf{a}) \rVert \le D_{\mathbf{u}} f(\mathbf{a}) \le \lVe
 @prop:directional-from-gradient gereğince $D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = \lVert \nabla f(\mathbf{a}) \rVert \, (\mathbf{w} \cdot \mathbf{u})$ olur. $\mathbf{u}$ ve $\mathbf{w}$ birim vektörler olduğunda şu eşitlikler vardır:
 $$ \lVert \mathbf{u} - \mathbf{w} \rVert^2 = 2 - 2\,\mathbf{u} \cdot \mathbf{w} , \qquad \lVert \mathbf{u} + \mathbf{w} \rVert^2 = 2 + 2\,\mathbf{u} \cdot \mathbf{w} . $$
 İki sol taraf da en az 0'dır, bu yüzden $-1 \le \mathbf{u} \cdot \mathbf{w} \le 1$ olur. Sağdaki eşitlik yalnızca $\mathbf{u} - \mathbf{w} = \mathbf{0}$ iken, soldaki eşitlik yalnızca $\mathbf{u} + \mathbf{w} = \mathbf{0}$ iken sağlanır. Son ifade, $\lVert \nabla f(\mathbf{a}) \rVert \ne 0$ olduğu için doğrudur.
+:::
+
+::: lean thm:gradient-steepest
 :::
 
 Demek ki gradyan, $f$'nin en hızlı arttığı yönü gösterir ve uzunluğu bu en hızlı değişim oranıdır. Fonksiyon ters yönde en hızlı azalır ve gradyana dik yönde birinci mertebeden değişmez. Bir tepede hızlı tırmanmak isteyen yürüyücü gradyanı izler. Yüksekliğini korumak isteyen yürüyücü ona dik yürür. @fig:tot-steepest-ascent içindeki resim, birçok yön için $D_{\mathbf{u}} f(\mathbf{a})$ oranlarını gösteriyor.

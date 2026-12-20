@@ -1,7 +1,7 @@
 ---
 title: Yerel tersinirlik
 source: content/N2-multivariable-calculus/08-inverse-implicit/01-inv-local.md
-source_hash: "f22e2112"
+source_hash: "552278a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ D\mathbf{g}(\mathbf{b}) = D\mathbf{f}(\mathbf{a})^{-1} . $$ {#eq:inv-inverse-
 
 ::: proof
 $V$ içindeki bütün $\mathbf{x}$ için $\mathbf{g}(\mathbf{f}(\mathbf{x})) = \mathbf{x}$ olur. $\mathbf{f}$, $\mathbf{a}$ noktasında ve $\mathbf{g}$, $\mathbf{f}(\mathbf{a})$ noktasında türevlenebilirdir, bu yüzden zincir kuralı (@thm:chain-rule-rn) $D\mathbf{g}(\mathbf{b}) \, D\mathbf{f}(\mathbf{a}) = I$ eşitliğini verir; burada $I$, birim dönüşümün Jacobi matrisidir. Aynı biçimde $W$ üzerinde $\mathbf{f}(\mathbf{g}(\mathbf{y})) = \mathbf{y}$ eşitliği $D\mathbf{f}(\mathbf{a}) \, D\mathbf{g}(\mathbf{b}) = I$ verir. Böylece iki kare matris birbirinin tersidir.
+:::
+
+::: lean prop:inverse-derivative-rn
 :::
 
 Demek ki bir dönüşümün $\mathbf{a}$ yakınında türevlenebilir bir yerel tersi yalnızca $\det D\mathbf{f}(\mathbf{a}) \ne 0$ ise olabilir. Bu determinant, Bölüm 5'teki Jacobi determinantıdır. $x^3$ için $0$ noktasında türev $0$'dır ve ters $0$'da türevlenebilir olamaz. Önerme, koşulun yeterli olduğunu söylemez. @sec:inv-inverse kısmındaki ters fonksiyon teoremi, koşulun $C^1$ sınıfındaki dönüşümler için yeterli olduğunu söyler.

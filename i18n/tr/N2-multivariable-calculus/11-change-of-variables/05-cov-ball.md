@@ -1,7 +1,7 @@
 ---
 title: n boyutlu uzayda yuvarın hacmi
 source: content/N2-multivariable-calculus/11-change-of-variables/05-cov-ball.md
-source_hash: "d5ee1775"
+source_hash: "eb07e673"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \omega_n = \iint_D \omega_{n-2} \big( 1 - \lVert \mathbf{z} \rVert^2 \big)^{(
 $\lVert \mathbf{z} \rVert = r$ alarak kutupsal koordinatlarda (@thm:polar-integral) şunu buluruz:
 $$ \omega_n = \omega_{n-2} \int_0^{2\pi} \int_0^1 (1 - r^2)^{(n-2)/2} \, r \, dr \, d\theta = \omega_{n-2} \cdot 2\pi \Big[ -\frac{(1 - r^2)^{n/2}}{n} \Big]_0^1 = \frac{2\pi}{n} \, \omega_{n-2} . $$
 Çift $n = 2k$ için özyinelemeyi $k - 1$ kez, $\omega_2 = \pi$'ye kadar uygulayın: $\omega_{2k} = \frac{2\pi}{2k} \cdot \frac{2\pi}{2k - 2} \cdots \frac{2\pi}{4} \cdot \pi = \frac{\pi^k}{k!}$. Tek $n = 2k + 1$ için $\omega_1 = 2$'ye kadar inin: $\omega_{2k+1} = \frac{2\pi}{2k+1} \cdots \frac{2\pi}{3} \cdot 2 = \frac{2^{k+1} \pi^k}{3 \cdot 5 \cdots (2k+1)}$.
+:::
+
+::: lean thm:volume-ball
 :::
 
 $n = 3$ için özyineleme $\omega_3 = \frac{2\pi}{3} \cdot 2 = \frac43 \pi$ verir. Bu, @ex:cov-ball-volume içindeki değerdir. İki formül, N1'deki gama fonksiyonuyla (@def:gamma-function) tek bir formülde birleşir: her $n$ için $\omega_n = \pi^{n/2} / \Gamma\big( \frac{n}{2} + 1 \big)$, çünkü $\Gamma(k + 1) = k!$ ve $\Gamma(\frac12) = \sqrt\pi$. @exr:cov-ball-recursion bunu kontrol etmenizi ister.

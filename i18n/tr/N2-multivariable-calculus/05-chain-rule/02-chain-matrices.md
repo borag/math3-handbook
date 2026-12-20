@@ -1,7 +1,7 @@
 ---
 title: Matrislerle zincir kuralı
 source: content/N2-multivariable-calculus/05-chain-rule/02-chain-matrices.md
-source_hash: "4c511023"
+source_hash: "cfb63cf5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \frac{\partial (g_i \circ \mathbf{f})}{\partial x_j}(\mathbf{a}) = \sum_{k=1}
 
 ::: proof
 @thm:jacobian-represents-derivative gereğince $J_{\mathbf{f}}(\mathbf{a})$, $D\mathbf{f}(\mathbf{a})$ dönüşümünün matrisidir. Aynısı $\mathbf{g}$ için $\mathbf{f}(\mathbf{a})$ noktasında ve $\mathbf{g} \circ \mathbf{f}$ için $\mathbf{a}$ noktasında da geçerlidir. @thm:chain-rule-rn gereğince $D(\mathbf{g} \circ \mathbf{f})(\mathbf{a})$, $D\mathbf{g}(\mathbf{f}(\mathbf{a})) \circ D\mathbf{f}(\mathbf{a})$ bileşkesidir ve @thm:composition-matrix gereğince bunun matrisi iki matrisin çarpımıdır. @eq:chain-entries formülü, bir çarpımın $i$. satır ve $j$. sütundaki elemanı için verilen kuraldır (@def:matrix-product).
+:::
+
+::: lean thm:jacobian-product
 :::
 
 Boyutlar uyar: $J_{\mathbf{g}}$ matrisi $p \times m$, $J_{\mathbf{f}}$ matrisi $m \times n$ boyutundadır, dolayısıyla çarpım $p \times n$ boyutundadır; bu da $\mathbb{R}^n$'den $\mathbb{R}^p$'ye giden bir dönüşümün Jacobi matrisinin boyutudur. Toplamdaki $k$ indisi aradaki değişkenler üzerinde, yani $\mathbb{R}^m$'nin $m$ koordinatı üzerinde değişir.

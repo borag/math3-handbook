@@ -1,7 +1,7 @@
 ---
 title: Üreteçler ve bağıntılar
 source: content/A4-rings/08-modules/08-modh-presentations.md
-source_hash: "50435050"
+source_hash: "427d2232"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $M$, $m_1, \dots, m_n$ tarafından gerilen sonlu üreteçli bir $R$-modül olsun
 
 ::: definition def:modh-presentation (Sunum matrisi)
 $A$, $R$ üzerinde $n \times k$ boyutlu bir matris olsun ve $AR^k$, sütunları tarafından gerilen $R^n$ alt modülü olsun. $A$ matrisine, $R^n / AR^k$ modülünün ve ona izomorf her modülün **sunum matrisi** (presentation matrix) denir.
+:::
+
+::: lean def:modh-presentation
 :::
 
 $R^n/AR^k$ modülünün $n$ üreteci vardır: $e_1, \dots, e_n$ elemanlarının sınıfları. $k$ bağıntısı vardır: $A$'nın sütunları. Bu modül, $R^k \to R^n$, $v \mapsto Av$ dönüşümünün eş çekirdeğidir. Tam dizi biçiminde şöyle yazılır:
@@ -36,6 +39,9 @@ $A$, $R$ üzerinde $n \times k$ boyutlu bir matris olsun. $P$ ve $Q$ da $R$ üze
 
 ::: proof
 $Q$ tersinir olduğundan $v \mapsto Qv$ dönüşümü $R^k$'yı $R^k$ üzerine götürür, dolayısıyla $(AQ)R^k = A(QR^k) = AR^k$ olur. $v \mapsto Pv$ dönüşümü $R^n$'nin bir otomorfizmasıdır ve $AR^k$'yı $PAR^k$ üzerine götürür. Bu yüzden, $R^n \to R^n/PAR^k$, $v \mapsto Pv + PAR^k$ dönüşümüne birinci izomorfizma teoremi uygulanarak bir $R^n/AR^k \to R^n/PAR^k$ izomorfizması elde edilir. Bunu $A$ yerine $AQ$ için uygulayın.
+:::
+
+::: lean prop:modh-change-presentation
 :::
 
 $\mathbb{Z}$ üzerinde tersinir matrisler, determinantı $\pm 1$ olanlardır (@prop:modh-free-matrices). Dolayısıyla A3, Bölüm 8'deki elemanter işlemlere izin verilir. Bu işlemler iki satırı ya da iki sütunu yer değiştirir, bir satırın ya da sütunun tam sayı katını bir başkasına ekler, bir satırın ya da sütunun işaretini değiştirir. A3'teki Smith biçimi (@thm:fab-smith) bu işlemlerle $A$'yı köşegen yapar, sonra modül 3. örnekteki gibi okunur. Bölüm 9, aynı şeyi her esas ideal bölgesi üzerinde yapar.

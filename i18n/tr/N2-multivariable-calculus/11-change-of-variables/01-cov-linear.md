@@ -1,7 +1,7 @@
 ---
 title: Doğrusal değişken değiştirmeler
 source: content/N2-multivariable-calculus/11-change-of-variables/01-cov-linear.md
-source_hash: "05d5879c"
+source_hash: "89d9cb9c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $A$ tersinir bir $n \times n$ matris olsun ve $D \subseteq \mathbb{R}^n$ Jordan 
 $$ v\big( A(D) \big) = |\det A| \, v(D) . $$ {#eq:cov-linear-volume}
 $f$, $A(D)$ üzerinde sınırlı ve sürekli ise şu eşitlik geçerlidir:
 $$ \int_{A(D)} f = |\det A| \int_D f \circ A . $$ {#eq:cov-linear-integral}
+:::
+
+::: lean thm:linear-change-volume
 :::
 
 @fig:cov-det-volume düzlemdeki resmi gösteriyor. Birim karelerden oluşan ızgara, eş paralelkenarlardan oluşan bir ızgaraya gider ve her birinin alanı $|\det A|$'dır. Çok sayıda küçük kareden oluşan bir küme, o kadar çok küçük paralelkenardan oluşan bir kümeye gider.

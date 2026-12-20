@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/01-measure-foundations/summary.md
-source_hash: "ff5d96fb"
+source_hash: "7ea9661d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,3 +17,14 @@ reviewed_by: ""
 - $\mathbb{R}$ üzerindeki her dağılım; bir kesikli, bir mutlak sürekli ve bir tekil sürekli kısmın toplamıdır ve bu kısımlar tektir (@thm:pspace-lebesgue-decomposition-law).
 - Kantil dönüşümü $F^{-1}(U)$, düzgün bir $U$ değişkeninden herhangi bir dağılımı örnekler (@alg:pspace-quantile). Tek bir düzgün sayının ikili basamakları sonsuz sayıda oyuncuya dağıtılırsa, istenen dağılımlara sahip bağımsız değişkenlerden oluşan bir dizi elde edilir (@prop:pspace-quantile-sample).
 - P3, P1'in ek koşullar altında ispatladığı limit teoremlerini genel olarak ispatlar. Hesaplar aynı kalır ve onların altındaki zemin, N6'nın ölçü teorisidir.
+
+## Semboller
+
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $(\Omega, \mathcal{F}, \mathbb{P})$ | bir olasılık uzayı | @sec:pspace-recall |
+| $(E, \mathcal{E})$ | bir rastgele elemanın değerlerini aldığı ölçülebilir uzay | @sec:pspace-laws |
+| $\mu_X$ | $X$'in dağılımı, $B \mapsto \mathbb{P}(X \in B)$ olasılığı | @sec:pspace-laws |
+| $\sigma(X)$ | bir $X$ rastgele elemanının ürettiği σ-cebir | @sec:pspace-generated |
+| $F^{-1}(u)$ | kantil fonksiyonu, $F(x) \ge u$ olan en küçük $x$ | @sec:pspace-quantile |
+| $\lambda$ | $[0, 1)$ üzerindeki Lebesgue ölçüsü | @sec:pspace-three-models |

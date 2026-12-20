@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/04-strong-law/summary.md
-source_hash: "0c184507"
+source_hash: "93d57be1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,3 +14,13 @@ reviewed_by: ""
 - Sonlu ortalama koşulu atılamaz: $\mathbb{E}[\lvert X_1 \rvert] = \infty$ ise $\limsup_n \lvert S_n \rvert / n = \infty$ olur (@thm:slaw-converse) ve Cauchy değişkenlerinin hareketli ortalamaları hiçbir zaman yerleşmez. Ortalaması sonsuz olan negatif olmayan değişkenlerde $S_n / n \to \infty$ olur (@prop:slaw-infinite-mean).
 - Uygulamalar: yenileme sayımlarında $N_t / t \to 1/\mu$ olur (@prop:slaw-renewal). Ampirik dağılım fonksiyonu düzgün yakınsar (@prop:slaw-glivenko-cantelli). Bir kaynağın sembol başına bilgisi entropisine yakınsar. Bu entropi, $p = 0.2$ olan yanlı bir bit için $0.7219$ bittir.
 - Yinelenmiş logaritma yasası salınımların kesin büyüklüğünü verir: $\limsup_n S_n / \sqrt{2 \sigma^2 n \log \log n} = 1$ (@prop:slaw-lil). Bu yasa burada yalnızca ifade edilir, ispatı P4'tedir.
+
+## Semboller
+
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $S_n$ | $X_1 + \cdots + X_n$ kısmi toplamı | @sec:slaw-random-series |
+| $Y_n$ | $X_n \mathbf{1}\{\lvert X_n \rvert \le c\}$ kesilmiş değişkeni | @sec:slaw-three-series |
+| $\varepsilon_n$ | her biri $\frac12$ olasılıkla $1$ ya da $-1$ olan bağımsız rastgele işaretler | @sec:slaw-random-series |
+| $N_t$ | $t$ anına kadarki yenileme sayısı | @sec:slaw-uses |
+| $F_n(x)$ | $X_1, \ldots, X_n$ değişkenlerinin ampirik dağılım fonksiyonu | @sec:slaw-uses |

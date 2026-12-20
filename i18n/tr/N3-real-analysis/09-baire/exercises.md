@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/09-baire/exercises.md
-source_hash: "e1948593"
+source_hash: "722f2075"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Bu olguları Mathlib ile Lean 4'te ifade edin. Mathlib `Dense s`, `IsOpen s` ve 
 2. İrrasyonel sayıların kümesi $\mathbb{R}$'nin bir $G_\delta$ kümesidir.
 3. $f \colon \mathbb{R} \to \mathbb{R}$ fonksiyonunun sürekli olduğu noktaların kümesi bir $G_\delta$ kümesidir.
 4. Düzgün sınırlılık ilkesi, yani @thm:baire-uniform-boundedness teoreminin 1. maddesi.
+:::
+
+::: lean exr:baire-lean
 :::
 
 ::: exercise exr:baire-hamel {level=3}

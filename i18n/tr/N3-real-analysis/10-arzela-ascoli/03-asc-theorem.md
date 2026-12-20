@@ -1,7 +1,7 @@
 ---
 title: Arzelà-Ascoli teoremi
 source: content/N3-real-analysis/10-arzela-ascoli/03-asc-theorem.md
-source_hash: "94075f18"
+source_hash: "ec6035a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bu kısım $C(K)$ uzayının kompakt kümelerini bulur. Kompakt bir küme kapal�
 
 ::: definition def:asc-relatively-compact (Göreli kompakt küme)
 Bir $X$ metrik uzayının $A$ alt kümesinin kapanışı $\overline{A}$ kompaktsa, $A$ kümesine $X$ içinde **göreli kompakt** (relatively compact) denir.
+:::
+
+::: lean def:asc-relatively-compact
 :::
 
 ::: proposition prop:asc-relatively-compact (Göreli kompaktlık için testler)
@@ -22,6 +25,9 @@ $A$, bir $X$ metrik uzayının alt kümesi olsun.
 ::: proof
 1. $\overline{A}$ kompaktsa dizisel kompakttır (@thm:cpt-sequential-equivalence) ve $A$ içindeki bir dizi $\overline{A}$ içindeki bir dizidir. Tersine, $(y_n)$ dizisi $\overline{A}$ içinde bir dizi olsun. $d(a_n, y_n) < \tfrac1n$ olacak şekilde $a_n \in A$ seçin. Bir $a_{n_k}$ alt dizisi bir $x \in X$ noktasına yakınsar ve o zaman $y_{n_k} \to x$ de olur. $\overline{A}$ kapalı olduğundan $x \in \overline{A}$ olur. Yani $\overline{A}$ dizisel kompakttır ve kompakttır.
 2. Tümüyle sınırlı bir kümenin her alt kümesi tümüyle sınırlıdır, bu yüzden göreli kompakt bir küme tümüyle sınırlıdır. Tersine, $A$ tümüyle sınırlı olsun. $A$ için sonlu bir $\varepsilon$-ağı, $\overline{A}$ için sonlu bir $2\varepsilon$-ağıdır, bu yüzden $\overline{A}$ tümüyle sınırlıdır. $\overline{A}$, tam $X$ uzayında kapalıdır, bu yüzden tamdır (@thm:cmpl-closed-subspace) ve @cor:cpt-closed-totally-bounded gereğince kompakttır.
+:::
+
+::: lean prop:asc-relatively-compact
 :::
 
 ## Köşegen yöntemi
@@ -86,6 +92,9 @@ $C(K)$ içindeki sınırlı bir küme noktasal sınırlıdır, bu yüzden 2. mad
 Şimdi 3. madde doğru olsun ve $(f_n)$, $\mathcal{F}$ içinde bir dizi olsun. Kompakt $K$ uzayının sayılabilir yoğun bir $D$ kümesi vardır (@prop:cpt-separable). @prop:asc-diagonal önermesi $D$ üzerine kısıtlamalara uygulanırsa, bir alt dizinin $D$ kümesinin her noktasında yakınsadığını verir. Bu alt dizi eş süreklidir, bu yüzden @lem:asc-dense-convergence gereğince $C(K)$ içinde yakınsar. @prop:asc-relatively-compact önermesinin 1. maddesi gereğince $\mathcal{F}$ göreli kompakttır.
 
 Son iddia için, kompakt bir küme kapalı ve göreli kompakttır. 2. maddeyi sağlayan kapalı bir küme göreli kompakttır ve kapanışına eşittir, bu yüzden kompakttır.
+:::
+
+::: lean thm:asc-arzela-ascoli
 :::
 
 İspatın 1. maddeden 2. maddeye geçen kısmı, $C(K)$ içindeki göreli kompakt bir kümenin düzgün eş sürekli bile olduğunu gösterir. @prop:asc-uniform-bound sayesinde 2. ve 3. maddeler doğrudan da denktir. Teorem ve ispatı, $\mathbb{R}^m$ üzerindeki bir $|\cdot|$ normu için $\lVert f \rVert_\infty = \max_{x \in K} |f(x)|$ normuyla $K \to \mathbb{R}^m$ dönüşümleri için de geçerlidir. Tek değişiklik, @prop:asc-diagonal ispatında @thm:bolzano-weierstrass yerine @prop:cpt-rm-sequential kullanılmasıdır.

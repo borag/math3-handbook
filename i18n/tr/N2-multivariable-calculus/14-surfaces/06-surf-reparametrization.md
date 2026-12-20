@@ -1,7 +1,7 @@
 ---
 title: Parametrizasyondan bağımsızlık
 source: content/N2-multivariable-calculus/14-surfaces/06-surf-reparametrization.md
-source_hash: "79d77176"
+source_hash: "7f4d20d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ \iint_{\tilde{D}} f\big( \tilde{\mathbf{r}}(s, t) \big) \, \lVert \tilde{\mat
 $g(u, v) = f(\mathbf{r}(u, v)) \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert$ olsun; bu, $D$ üzerinde sürekli bir fonksiyondur. @eq:surf-normal-reparametrization gereğince soldaki integrand şudur:
 $$ f\big( \mathbf{r}(\boldsymbol{\phi}(s, t)) \big) \, \big| \det D\boldsymbol{\phi}(s, t) \big| \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \big( \boldsymbol{\phi}(s, t) \big) = g\big( \boldsymbol{\phi}(s, t) \big) \, \big| \det D\boldsymbol{\phi}(s, t) \big| . $$
 Değişken değiştirme teoremine (@thm:change-of-variables) göre bunun $\tilde{D}$ üzerindeki integrali, $g$'nin $\boldsymbol{\phi}(\tilde{D}) = D$ üzerindeki integralidir.
+:::
+
+::: lean thm:surface-area-reparametrization
 :::
 
 Alan elemanı $d\tilde{S} = dS$ biçiminde dönüşür: lemmadaki $|\det D\boldsymbol{\phi}|$ çarpanı, $\boldsymbol{\phi}$'nin parametre tanım kümesinin alanını büyüttüğü çarpanın aynısıdır ve değişken değiştirme teoremi onu ortadan kaldırır.

@@ -1,7 +1,7 @@
 ---
 title: Metrik uzaylar
 source: content/N3-real-analysis/01-metric-spaces/02-ms-metric-spaces.md
-source_hash: "7160c825"
+source_hash: "7db93c1d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $X$ bir küme olsun. $X$ üzerinde bir **metrik** (metric), $X$ içindeki her $x
 3. (üçgen eşitsizliği) $d(x, z) \le d(x, y) + d(y, z)$.
 
 Bir **metrik uzay** (metric space), bir $X$ kümesi ile $X$ üzerindeki bir $d$ metriğinden oluşan $(X, d)$ ikilisidir. $d(x, y)$ sayısı, $x$ ile $y$ arasındaki uzaklıktır.
+:::
+
+::: lean def:ms-metric-space
 :::
 
 Bir metriğe **uzaklık fonksiyonu** (distance function) da denir. Metrik bağlamdan anlaşıldığında $(X, d)$ metrik uzayı için $X$ yazarız. Bir küme birçok metrik taşıyabilir ve o zaman metriğin adını söylemeliyiz: $d_1$ ile düzlem ve $d_2$ ile düzlem, aynı küme üzerinde iki farklı metrik uzaydır.
@@ -44,6 +47,9 @@ Bir metrik uzayın bir parçası, aynı uzaklıklarla kendi başına bir metrik 
 
 ::: definition def:ms-subspace-metric (Alt uzay)
 $(X, d)$ bir metrik uzay ve $Y \subseteq X$ olsun. $d$'nin $Y \times Y$ üzerindeki kısıtlaması $Y$ üzerinde bir metriktir; bu metriğe **alt uzay metriği** (subspace metric) denir. Bu metrikle birlikte $Y$ kümesine $X$'in bir **metrik alt uzay**ı (metric subspace) ya da bir **alt uzay**ı denir.
+:::
+
+::: lean def:ms-subspace-metric
 :::
 
 Üç kural $X$'in bütün noktaları için geçerli olduğundan $Y$'nin noktaları için de geçerlidir. Böylece $\mathbb{Q}$ rasyonel sayıları, $[0, 1]$ aralığı ve $\mathbb{Z}$ tam sayıları, $\mathbb{R}$'nin alt uzaylarıdır. Birim çember $\{x \in \mathbb{R}^2 : x_1^2 + x_2^2 = 1\}$, düzlemin bir alt uzayıdır. Onun alt uzay metriği, çemberin iki noktası arasındaki yayı değil kirişi ölçer. Yay ise başka bir metrik verir; bunu küre üzerinde göreceğiz.
@@ -89,6 +95,9 @@ $$ |d(x, z) - d(y, z)| \le d(x, y) . $$
 
 ::: proof
 Üçgen eşitsizliği $d(x, z) \le d(x, y) + d(y, z)$ verir, dolayısıyla $d(x, z) - d(y, z) \le d(x, y)$. $x$ ile $y$'yi değiştirip simetriyi kullanırsak $d(y, z) - d(x, z) \le d(x, y)$ olur. Bu iki eşitsizlik birlikte iddiayı verir.
+:::
+
+::: lean prop:ms-reverse-triangle
 :::
 
 Sözle: birbirine yakın iki nokta, üçüncü her noktaya neredeyse aynı uzaklıktadır. Bu, $x \mapsto d(x, z)$ fonksiyonunun sürekli olduğunun ilk işaretidir; @sec:ms-balls kısmında aynısı bir kümeye uzaklık için ispatlanır.

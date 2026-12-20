@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/08-large-deviations/summary.md
-source_hash: "ee755f74"
+source_hash: "1598567b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,17 +17,18 @@ reviewed_by: ""
 
 ## Semboller
 
-| sembol | anlam |
-| --- | --- |
-| $\Lambda(\theta)$ | kümülant üreten fonksiyon $\log \mathbb{E}[e^{\theta X}]$ |
-| $D_\Lambda$ | $\Lambda(\theta) < \infty$ olan $\theta$ değerlerinin kümesi |
-| $I(x)$ | oran fonksiyonu, $\Lambda$'nın Legendre dönüşümü |
-| $\mu_\theta$, $\mathbb{P}_\theta$ | eğilmiş dağılım ve eğilmiş olasılık |
-| $W$ | $e^{-\theta S_n + n\Lambda(\theta)}$ ağırlığı |
-| $r$, $s$ | $X_1$'in esas infimumu ve esas supremumu |
-| $H(\nu \mid \mu)$ | $\nu$'nün $\mu$'ye göre göreli entropisi |
-| $h(\nu)$ | $-\sum_a \nu_a \log \nu_a$ entropisi |
-| $L_n$, $T_n(\nu)$ | ampirik dağılım ve $\nu$'nün tip sınıfı |
-| $\Delta$ | sonlu bir alfabedeki dağılımların simpleksi |
-| $\psi(u)$, $R$ | iflas olasılığı ve Lundberg üssü |
-| $C$ | iki dağılımın Chernoff bilgisi |
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $\Lambda(\theta)$ | kümülant üreten fonksiyon $\log \mathbb{E}[e^{\theta X}]$ | @sec:ldev-legendre |
+| $D_\Lambda$ | $\Lambda(\theta) < \infty$ olan $\theta$ değerlerinin kümesi | @sec:ldev-legendre |
+| $I(x)$ | oran fonksiyonu, $\Lambda$'nın Legendre dönüşümü | @sec:ldev-rare |
+| $\mu_\theta$, $\mathbb{P}_\theta$ | eğilmiş dağılım ve eğilmiş olasılık | @sec:ldev-tilting |
+| $W$ | $e^{-\theta S_n + n\Lambda(\theta)}$ ağırlığı | @sec:ldev-tilting |
+| $r$ | $X_1$'in esas infimumu | @sec:ldev-cramer |
+| $s$ | $X_1$'in esas supremumu | @sec:ldev-cramer |
+| $H(\nu \mid \mu)$ | $\nu$'nün $\mu$'ye göre göreli entropisi | @sec:ldev-sanov |
+| $h(\nu)$ | $-\sum_a \nu_a \log \nu_a$ entropisi | @sec:ldev-sanov |
+| $L_n$, $T_n(\nu)$ | ampirik dağılım ve $\nu$'nün tip sınıfı | @sec:ldev-sanov |
+| $\Delta$ | sonlu bir alfabedeki dağılımların simpleksi | @sec:ldev-sanov |
+| $\psi(u)$, $R$ | iflas olasılığı ve Lundberg üssü | @sec:ldev-uses |
+| $C$ | iki dağılımın Chernoff bilgisi | @sec:ldev-uses |

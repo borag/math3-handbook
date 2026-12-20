@@ -1,7 +1,7 @@
 ---
 title: Doğrunun bağlantılı alt kümeleri
 source: content/N3-real-analysis/06-connectedness/02-mcon-intervals.md
-source_hash: "4862f420"
+source_hash: "42ba3349"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $S$ kümesi $a$'yı içerir ve $b$ ile üstten sınırlıdır, bu yüzden @def:r
 İki durum da imkânsızdır, bu yüzden $I$'nın bir ayrışımı yoktur.
 :::
 
+::: lean thm:mcon-intervals
+:::
+
 ::: figure fig:mcon-supremum-proof {fig=n3-mcon-supremum-proof width=0.85}
 İspatın iki durumu. $a$'dan $s$'ye giden kalın doğru parçası, $U$ içinde yer alan $S$ kümesidir. Üstte: $s \in U$ ise $s$ çevresindeki bir aralık $U$ içinde kalır ve $S$, $s$'nin ötesine geçer. Altta: $s \in V$ ise $s$ çevresindeki bir aralık $V$ içinde kalır ve $S$ ile kesişir.
 :::
@@ -44,6 +47,9 @@ $X$ bağlantılı bir metrik uzay ve $f \colon X \to \mathbb{R}$ sürekli olsun.
 $f$'nin $c$ değerini almadığını varsayın. Şu kümeleri ele alın:
 $$ U = f^{-1}\big( (-\infty, c) \big) , \qquad V = f^{-1}\big( (c, \infty) \big) $$
 @thm:mcont-open-preimage gereğince bunlar açıktır, ayrıktır ve $X$'i örter. Biri $x$'i, öbürü $y$'yi içerir. Yalnızca $c = f(x)$ ya da $c = f(y)$ ise böyle olmaz, ama o zaman $c$ zaten $f$'nin bir değeridir. Böylece $(U, V)$, $X$'in bir ayrışımıdır ve bu imkânsızdır.
+:::
+
+::: lean cor:mcon-ivt
 :::
 
 @thm:mcon-intervals gereğince bağlantılı olan $X = [a, b]$ alındığında bu sonuç, N1'deki @thm:intermediate-value teoremidir. N1 ispatının işi artık aralıklar teoremindedir ve sonucun kendisi ters görüntülerle yapılan kısa bir akıl yürütmedir.

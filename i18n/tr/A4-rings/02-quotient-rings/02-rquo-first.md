@@ -1,7 +1,7 @@
 ---
 title: Birinci izomorfizma teoremi
 source: content/A4-rings/02-quotient-rings/02-rquo-first.md
-source_hash: "7bf451f4"
+source_hash: "8d4ee528"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \bar\varphi(\bar a \bar b) = \bar\varphi(\overline{ab}) = \varphi(ab) = \varp
 Kural, $\bar\varphi$'nin her sınıftaki değerini belirler, dolayısıyla böyle olan tek dönüşüm $\bar\varphi$'dir.
 :::
 
+::: lean prop:rquo-universal
+:::
+
 Sözle söylersek: $I$'yı sıfırlayan bir homomorfizma $R/I$ üzerinden çarpanlara ayrılır. $\bar\varphi \circ \pi = \varphi$ eşitliği bir dönüşüm üçgenidir ve @fig:rquo-first-iso onu çizer.
 
 ## Teorem
@@ -32,6 +35,9 @@ dönüşümü bir halka izomorfizmasıdır.
 
 ::: proof
 Çekirdek, @thm:rng-kernel-ideal gereğince bir idealdir. Görüntü $\varphi(1) = 1$'i içerir ve farklar ile çarpımlar altında kapalıdır, çünkü $\varphi(a) - \varphi(b) = \varphi(a - b)$ ve $\varphi(a)\varphi(b) = \varphi(ab)$. Dolayısıyla @prop:rng-subring-test gereğince bir alt halkadır. $I = \ker\varphi$ ile @prop:rquo-universal gereğince $\bar\varphi$ bir halka homomorfizmasıdır ve $\varphi(R)$ üzerine örtendir. Birebirdir, çünkü $\bar\varphi(a + \ker\varphi) = 0$ demek $a \in \ker\varphi$ demektir, yani $a + \ker\varphi$ sıfır sınıfıdır. Birebir örten bir halka homomorfizması bir [[ring-isomorphism|halka izomorfizmasıdır]].
+:::
+
+::: lean thm:rquo-first-isomorphism
 :::
 
 Bu, toplamsal gruplar için @thm:hom-first-isomorphism teoremidir ve çarpımlar için bir satır daha ekler. Bir $R/I$ bölüm halkasını belirlemek için $R$'den bilinen bir halkaya bir $\varphi$ homomorfizması bulun, görüntüsünü bulun ve çekirdeğinin tam olarak $I$ olduğunu gösterin. $I \subseteq \ker\varphi$ kapsaması çoğunlukla $I$'nın üreteçleri üzerinde bir kontroldür. Öbür kapsama bir gerekçe ister ve kalanlı bölme bunu çoğu zaman sağlar.

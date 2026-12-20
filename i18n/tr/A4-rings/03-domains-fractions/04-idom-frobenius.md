@@ -1,7 +1,7 @@
 ---
 title: Frobenius dönüşümü
 source: content/A4-rings/03-domains-fractions/04-idom-frobenius.md
-source_hash: "a6767a69"
+source_hash: "287506cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $p$ bir asal ve $0 < k < p$ olsun. O zaman $p$, $\binom{p}{k}$ sayısını böle
 $p! = \binom{p}{k} \, k! \, (p - k)!$ olur. $p$ asalı sol tarafı böler. $p$, $p$'den küçük sayıların çarpımı olan $k!$ ve $(p - k)!$ sayılarını bölmez, bu Öklid lemmasından (@thm:euclid-lemma) gelir. Öyleyse Öklid lemması bir kez daha uygulanınca $p$, $\binom{p}{k}$ sayısını böler.
 :::
 
+::: lean lem:idom-binomial-mod-p
+:::
+
 $p = 5$ için katsayılar $1, 5, 10, 10, 5, 1$'dir ve ortadaki dördü $5$'in katıdır. Asal olmayan $n = 4$ için katsayılar $1, 4, 6, 4, 1$'dir ve $6$, $4$'ün katı değildir.
 
 ## Frobenius dönüşümü
@@ -32,6 +35,9 @@ Ayrıca $R$ değişmeli olduğundan $(ab)^p = a^p b^p$ ve $1^p = 1$ olur.
 
 ::: definition def:idom-frobenius (Frobenius dönüşümü)
 $R$, karakteristiği $p$ asalı olan değişmeli bir halka olsun. $\operatorname{Fr}(x) = x^p$ ile verilen $\operatorname{Fr} : R \to R$ dönüşümüne $R$'nin **Frobenius dönüşümü** (Frobenius map) denir.
+:::
+
+::: lean def:idom-frobenius
 :::
 
 ::: proposition prop:idom-frobenius-hom (Frobenius dönüşümü bir homomorfizmadır)
@@ -48,6 +54,9 @@ $R$, karakteristiği $p$ asalı olan değişmeli bir halka olsun.
 3. Bir cisim tamlık bölgesidir, bu yüzden 2. madde gereğince $\operatorname{Fr}$ birebirdir. Sonlu bir kümeden kendisine giden birebir dönüşüm örtendir.
 :::
 
+::: lean prop:idom-frobenius-hom
+:::
+
 Tümevarımla, her $k \geq 1$ için $(a + b)^{p^k} = a^{p^k} + b^{p^k}$ olur: $x \mapsto x^{p^k}$ dönüşümü, $\operatorname{Fr}$'nin $\operatorname{Fr}^k$ kuvvetidir. Ayrıca $\operatorname{Fr}$ farklara saygı gösterdiği için $(a - b)^p = a^p - b^p$ olur. Karakteristik $0$ iken böyle bir kural yoktur: $\mathbb{Z}$ içinde $(1 + 1)^2 = 4 \neq 2$.
 
 ## Fermat'nın küçük teoremi
@@ -60,6 +69,9 @@ $p$ bir asal olsun. O zaman $\mathbb{F}_p$ içindeki her $a$ için $a^p = a$ olu
 
 ::: proof
 $\mathbb{F}_p$'nin Frobenius dönüşümü bir homomorfizmadır, bu yüzden $1$'i sabit tutar ve toplamlara saygı gösterir. Böylece $m \geq 0$ için $\operatorname{Fr}(m \cdot 1) = \operatorname{Fr}(1 + \dots + 1) = \operatorname{Fr}(1) + \dots + \operatorname{Fr}(1) = m \cdot 1$ olur. $\mathbb{F}_p$'nin her elemanı böyle bir $m \cdot 1$ katıdır.
+:::
+
+::: lean cor:idom-fermat
 :::
 
 $a$ üzerinde tümevarım olarak yazılırsa ispat, $(a + 1)^p = a^p + 1 = a + 1$ der. Eşlik eden cilt aynı teoremi, sıfırdan farklı sınıfların bir permütasyonuyla, $p \nmid a$ için $a^{p-1} \equiv 1$ biçiminde ispatlamıştı (@thm:fermat-little). İki biçim aynıdır: $a$ ile çarpın ya da $\mathbb{F}_p$ tamlık bölgesinde $a$'yı sadeleştirin. Demek ki [[fermat-little-theorem|Fermat'nın küçük teoremi]] Frobenius dönüşümüyle ilgili bir olgudur ve @exr:idom-gauss-fermat yukarıdaki ispatın Gauss'a ait biçimini verir.

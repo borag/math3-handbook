@@ -1,7 +1,7 @@
 ---
 title: Doğrusal dönüşümler ve normları
 source: content/N2-multivariable-calculus/01-rn/04-rn-linear-maps.md
-source_hash: "9128bd83"
+source_hash: "9e3f178b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ olur ve her $i$ ve $j$ için $\lVert A\mathbf{x} \rVert \ge |a_{ij}|$ koşulunu 
 $\mathbf{r}_i$, $A$'nın $i$. satırı olsun. $A\mathbf{x}$ vektörünün $i$. koordinatı $\mathbf{r}_i \cdot \mathbf{x}$'tir ve Cauchy-Schwarz eşitsizliği gereğince $(\mathbf{r}_i \cdot \mathbf{x})^2 \le \lVert \mathbf{r}_i \rVert^2 \lVert \mathbf{x} \rVert^2$ olur. $i$ üzerinden toplamak şunu verir:
 $$ \lVert A\mathbf{x} \rVert^2 \le \big( \lVert \mathbf{r}_1 \rVert^2 + \dots + \lVert \mathbf{r}_m \rVert^2 \big) \lVert \mathbf{x} \rVert^2 , $$
 ve parantez içindeki toplam, bütün $a_{ij}^2$ sayılarının toplamıdır. İkinci iddia için $\mathbf{x} = \mathbf{e}_j$ alın. O zaman $A\mathbf{e}_j$, $A$'nın $j$. sütunudur ve @eq:rn-coordinate-bound gereğince normu en az, $i$. koordinatının büyüklüğü olan $|a_{ij}|$ kadardır.
+:::
+
+::: lean prop:operator-norm-bound
 :::
 
 @eq:rn-frobenius-bound içindeki parantezdeki sayı, A1'deki $\lVert A \rVert_F$ Frobenius normudur (@def:frobenius-norm). Yani $\lVert \mathbf{x} \rVert \le 1$ olan $\lVert A\mathbf{x} \rVert$ sayılarının kümesi $\lVert A \rVert_F$ ile üstten sınırlıdır ve $\mathbb{R}$'nin tamlığı gereğince bu kümenin bir supremumu vardır.

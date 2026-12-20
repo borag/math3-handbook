@@ -1,7 +1,7 @@
 ---
 title: Serbest modüller
 source: content/A4-rings/08-modules/05-modh-free.md
-source_hash: "7238cda1"
+source_hash: "1963dbcf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ A1'deki sözcükler burada da geçerlidir. Bir $R$-modül $M$'nin elemanlarında
 
 ::: definition def:modh-free (Serbest modül)
 Tabanı olan bir $R$-modülüne **serbest modül** (free module) denir.
+:::
+
+::: lean def:modh-free
 :::
 
 $(e_i)$, $M$'nin bir tabanı ise her $m \in M$, A1'deki gibi, $e_i$'lerin tek bir biçimde bileşimidir. Böylece $M$, her $i$ için bir tane olmak üzere $R$'nin kopyalarının direkt toplamına izomorftur. Tabanın $n$ elemanı varsa $M \cong R^n$ olur.
@@ -41,6 +44,9 @@ $M$, tabanı $(e_i)_{i \in I}$ olan serbest bir $R$-modül ve $N$ bir $R$-modül
 Her $m \in M$, yalnızca sonlu sayıda $r_i \neq 0$ içeren tek bir $(r_i)$ ailesi için $\sum_i r_i e_i$ biçimindedir. $\varphi(m) = \sum_i r_i n_i$ alın. Bu, $r_i$'lerin tekliği sayesinde iyi tanımlıdır. Bir homomorfizmadır, çünkü $m + m'$ ve $rm$'nin katsayıları $r_i + r'_i$ ve $r r_i$'dir. $e_i$'yi $n_i$'ye gönderir. $\psi(e_i) = n_i$ olan her $\psi$ homomorfizması için $\psi(m) = \sum_i r_i \psi(e_i) = \varphi(m)$ olur, yani $\varphi$ tek homomorfizmadır.
 :::
 
+::: lean thm:modh-free-universal
+:::
+
 Teorem, her modülün serbest bir modülün bölüm modülü olduğunu gösterir.
 
 ::: proposition prop:modh-quotient-of-free (Her modül serbest bir modülün bölüm modülüdür)
@@ -49,6 +55,9 @@ $(m_i)_{i \in I}$, $R$-modül $M$'yi geren bir aile ve $F$, tabanı $(e_i)_{i \i
 
 ::: proof
 $\pi$ dönüşümü @thm:modh-free-universal gereğince vardır. Görüntüsü her $m_i$'yi içerir, bu yüzden $M$'dir. Birinci izomorfizma teoremini uygulayın (@thm:modh-isomorphism-theorems).
+:::
+
+::: lean prop:modh-quotient-of-free
 :::
 
 ## Matrisler
@@ -61,6 +70,9 @@ $A \mapsto (v \mapsto Av)$ dönüşümü, $R$ üzerindeki $n \times m$ matrisler
 
 ::: proof
 @thm:modh-free-universal gereğince her homomorfizma tek bir matristen gelir: $\varphi(e_j)$ sütunlarından oluşan matristen. Toplamlar, skaler katlar ve bileşkeler, A1'deki gibi uyuşur. Son kısım için, determinant ve ek matris her değişmeli halka üzerinde, bir cisim üzerindeki formüllerin aynısıyla tanımlanır. $\det(AB) = \det A \det B$ ve $A \operatorname{adj}(A) = \operatorname{adj}(A) A = (\det A) I$ özdeşlikleri orada da geçerlidir. Her iki tarafın her elemanı, $A$ ve $B$'nin elemanlarının tam sayı katsayılı bir polinomudur. İki taraf bütün gerçek elemanlar için uyuşur, bu yüzden polinom olarak eşittirler ve sonra herhangi bir değişmeli halkadaki elemanlar için de uyuşurlar. $\det A = u$ tersinir bir eleman ise $u^{-1}\operatorname{adj}(A)$, $A$'nın bir tersidir. $AB = I$ ise $\det A \det B = 1$ olur, yani $\det A$ tersinirdir.
+:::
+
+::: lean prop:modh-free-matrices
 :::
 
 Demek ki $\mathbb{Z}^n$'nin otomorfizmaları, A3'teki gibi (@prop:fab-unimodular), determinantı $\pm 1$ olan tam sayı matrisleridir. $F[x]$ üzerinde ise determinantı sıfırdan farklı bir sabit olan polinom matrisleridir.
@@ -83,8 +95,14 @@ $\varphi: R^m \to R^n$ bir izomorfizma olsun. $\varphi(am) = a\varphi(m)$ olduğ
 $M$'nin $m$ ve $n$ elemanlı tabanları varsa $R^m \cong M \cong R^n$ olur, dolayısıyla $m = n$'dir.
 :::
 
+::: lean thm:modh-rank
+:::
+
 ::: definition def:modh-rank (Serbest modülün rankı)
 Sonlu tabanlı bir $M$ serbest modülünün bir tabanındaki eleman sayısına **serbest modülün rankı** (rank of a free module) denir.
+:::
+
+::: lean def:modh-rank
 :::
 
 $R = \mathbb{Z}$ için bu rank, bir serbest Abel grubunun rankıdır (A3, @thm:fab-rank-invariant). Oradaki ispat $2$ modülünde indirger ve bu, $\mathfrak{m} = 2\mathbb{Z}$ ile aynı ispattır.
@@ -101,6 +119,9 @@ $\mathbb{Z}$-modül $\mathbb{Q}$ serbest değildir.
 $\mathbb{Q}$'nün sıfırdan farklı herhangi iki elemanı $a/b$ ve $c/d$, $\mathbb{Z}$ üzerinde doğrusal bağımlıdır:
 $$ bc \cdot \frac{a}{b} - ad \cdot \frac{c}{d} = ac - ac = 0 , $$
 ve $bc \neq 0$'dır. Bu yüzden $\mathbb{Q}$'nün bir tabanı en çok bir elemanlıdır. Taban boş değildir, çünkü $\mathbb{Q} \neq 0$'dır. $\{q\}$ bir taban olsaydı $q \neq 0$ ve $\mathbb{Q} = \mathbb{Z}q$ olurdu. Ama $q/2 \notin \mathbb{Z}q$'dur, çünkü $q/2 = nq$ eşitliği $n = 1/2$ verir.
+:::
+
+::: lean prop:modh-q-not-free
 :::
 
 @fig:modh-q-not-free içindeki resim ispatın fikrini gösteriyor. Her devirli $\mathbb{Z}q$ alt modülü $q/2$'yi kaçırır ve $\mathbb{Z} \subset \tfrac12\mathbb{Z} \subset \tfrac14\mathbb{Z} \subset \cdots$ zinciri $\mathbb{Q}$ içinde hiç durmaz. Aynı ispat, $\mathbb{Q}$'nün $\mathbb{Z}$ üzerinde sonlu üreteçli olmadığını da gösterir (@exr:modh-q-not-free).

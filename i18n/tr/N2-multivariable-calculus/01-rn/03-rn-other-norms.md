@@ -1,7 +1,7 @@
 ---
 title: Diğer normlar
 source: content/N2-multivariable-calculus/01-rn/03-rn-other-norms.md
-source_hash: "da9aee25"
+source_hash: "5b93c6fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Alt sınır için çelişki yoluyla ilerleriz. Her $\mathbf{x}$ için $c \lVert 
 @exr:rn-reverse-triangle içindeki ters üçgen eşitsizliği gereğince $\big| \lVert \mathbf{x}_{k_j} \rVert - \lVert \mathbf{a} \rVert \big| \le \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert$ olur, bu yüzden $\lVert \mathbf{a} \rVert = 1$ bulunur. 3. kural ve üst sınır gereğince
 $$ \nu(\mathbf{a}) \le \nu(\mathbf{x}_{k_j}) + \nu(\mathbf{a} - \mathbf{x}_{k_j}) < \frac{1}{k_j} + C \lVert \mathbf{a} - \mathbf{x}_{k_j} \rVert . $$
 Sağ taraf 0'a yakınsar, bu yüzden $\nu(\mathbf{a}) = 0$ olur ve 1. kural gereğince $\mathbf{a} = \mathbf{0}$ çıkar. Bu, $\lVert \mathbf{a} \rVert = 1$ ile çelişir.
+:::
+
+::: lean thm:norms-equivalent
 :::
 
 Alt dizilerle yapılan adım, $\mathbb{R}^n$ içindeki Bolzano-Weierstrass teoremidir. Bölüm 2 bu teoremi eksiksiz ispatlar (@thm:bolzano-weierstrass-rn). @exr:rn-norms-compact alıştırması, Bölüm 2'deki uç değer teoremiyle alt sınırın ikinci bir ispatını verir.

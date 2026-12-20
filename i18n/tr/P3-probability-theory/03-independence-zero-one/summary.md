@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/03-independence-zero-one/summary.md
-source_hash: "497a8d29"
+source_hash: "cf11b15c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,3 +14,13 @@ reviewed_by: ""
 - Kuyruk σ-cebiri, değişkenlerin hiçbir sonlu sayıdakine bağlı olmayan olayları içerir (@def:indep-tail). Kolmogorov 0-1 yasası, bağımsız bir dizinin kuyruk olayının olasılığının $0$ ya da $1$ olduğunu söyler, çünkü kuyruk olayı kendisinden bağımsızdır (@thm:indep-kolmogorov-01). Kuyruk değişkenleri hemen hemen kesin olarak sabittir. Hemen hemen kesin olarak $0$ olmayan bağımsız ve aynı dağılımlı katsayılar için $\sum_n X_n z^n$ serisinin yakınsaklık yarıçapı, $\mathbb{E}[\log^+ \lvert X_1 \rvert]$ sonlu olup olmamasına göre $1$ ya da $0$'dır.
 - Değiştirilebilir bir olay, dizinin sonlu permütasyonları altında değişmeyen bir olaydır (@def:indep-exchangeable). Bağımsız ve aynı dağılımlı değişkenler için Hewitt-Savage 0-1 yasası gereğince olasılığı $0$ ya da $1$'dir (@thm:indep-hewitt-savage). Bu yüzden bir rastgele yürüyüşün sonsuz kez $0$'a dönme olasılığı $0$ ya da $1$'dir ve $\limsup_n S_n$ bir sabittir.
 - Bir 0-1 yasası, “olasılık nedir?” sorusunu “$0$ mı, $1$ mi?” sorusuna çevirir. Rastgele seriler, perkolasyon ve normal sayılar için hangisi olduğuna ikinci bir argüman karar verir.
+
+## Semboller
+
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $\sigma(X_i : i \in I)$ | $X_i$ değişkenlerinin ürettiği σ-cebir | @sec:indep-generators |
+| $Y_S$ | $S$ içindeki bitlerin paritesi $\sum_{i \in S} B_i \bmod 2$ | @sec:indep-pairwise |
+| $L_n$ | $n$ atıştaki en uzun tura serisinin uzunluğu | @sec:indep-borel-cantelli |
+| $\mathcal{T}$ | bir dizinin kuyruk σ-cebiri | @sec:indep-tail |
+| $\log^+ x$ | pozitif kısım $\max(\log x, 0)$ | @sec:indep-tail |

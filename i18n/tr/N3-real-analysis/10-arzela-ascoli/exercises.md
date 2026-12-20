@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/10-arzela-ascoli/exercises.md
-source_hash: "dca37245"
+source_hash: "909f211b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Lean'de Mathlib ile, $F \colon \iota \to (\beta \to \alpha)$ ailesi `UniformEqui
 1. Ortak bir $K$ Lipschitz sabiti olan $\mathbb{R} \to \mathbb{R}$ fonksiyonlarından oluşan bir ailenin düzgün eş sürekli olduğunu ifade edin ve ispatlayın. `LipschitzWith.uniformEquicontinuous` teoremini kullanın.
 2. Bunu, `Real.lipschitzWith_sin` ile, $n \mapsto \sin$ sabit ailesine uygulayın.
 3. `BoundedContinuousFunction.arzela_ascoli` ifadesini bulun ve hipotezlerini @thm:asc-arzela-ascoli hipotezleriyle karşılaştırın.
+:::
+
+::: lean exr:asc-lean
 :::
 
 ::: exercise exr:asc-total-boundedness {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Küpler için Stokes teoremi
 source: content/N2-multivariable-calculus/16-differential-forms/06-df-stokes-cubes.md
-source_hash: "0c234590"
+source_hash: "0feab0e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $k$-formun integralini almak için $k$ boyutlu ve yönü olan bir kümeye ih
 
 ::: definition def:singular-cube (Tekil küp)
 $k \ge 1$ olsun. Pürüzsüz bir $c \colon [0, 1]^k \to U$ dönüşümüne $U$ içinde $k$ boyutlu bir **tekil küp** (singular cube), yani tekil bir $k$-küp denir. Pürüzsüz olmak, $c$'nin $[0, 1]^k$'yi içeren bir açık kümede pürüzsüz bir dönüşüme genişlemesi demektir. Tekil bir $0$-küp, $U$'nun bir noktasıdır. Tam sayı katsayılı tekil $k$-küplerin $m_1 c_1 + \dots + m_r c_r$ biçimindeki biçimsel toplamına **küp zinciri** (chain of cubes) denir.
+:::
+
+::: lean def:singular-cube
 :::
 
 Tekil sözcüğü, $c$'nin birebir olmak zorunda olmadığını söyler: görüntü bir eğri ya da bir nokta olabilir. $[0, 1]$ üzerindeki bir eğri tekil bir 1-küptür, birim kare üzerindeki bir yüzey yaması da tekil bir 2-küptür. $[0, 1]^k$'nin birim dönüşümü $I^k$, $\mathbb{R}^k$ içinde tekil bir $k$-küptür.

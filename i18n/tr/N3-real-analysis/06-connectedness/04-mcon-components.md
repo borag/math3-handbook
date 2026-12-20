@@ -1,7 +1,7 @@
 ---
 title: Bileşenler
 source: content/N3-real-analysis/06-connectedness/04-mcon-components.md
-source_hash: "1e43466c"
+source_hash: "c27c34d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ayrışımı olan bir uzay parçalara ayrılır. Bu kısımda en büyük bağlan
 
 ::: definition def:mcon-component (Bileşen)
 $X$ bir metrik uzay olsun ve $x \in X$ olsun. $x$'i içeren, $X$'in bütün bağlantılı alt kümelerinin birleşimi olan $C(x)$ kümesine $x$'in **bileşen**i (component) denir.
+:::
+
+::: lean def:mcon-component
 :::
 
 ::: theorem thm:mcon-components (Bileşenler)
@@ -33,6 +36,9 @@ $X$ bir metrik uzay olsun.
 *Madde 4.* $C(x)$'in kapanışı @prop:mcon-closure gereğince bağlantılıdır ve $x$'i içerir. Bu yüzden $C(x)$ içinde yer alır ve $C(x)$ kapalıdır. Bileşenlerin sayısı sonluysa, bunlardan birinin tümleyeni diğerlerinin birleşimidir. Bu, kapalı kümelerin sonlu bir birleşimidir, dolayısıyla kapalıdır. Böylece bileşen açıktır.
 :::
 
+::: lean thm:mcon-components
+:::
+
 @fig:mcon-components içindeki resim üç bileşenli bir küme gösterir.
 
 ::: figure fig:mcon-components {fig=n3-mcon-components width=0.75}
@@ -51,6 +57,9 @@ $U \subseteq \mathbb{R}$ açık olsun. $x \in U$ noktasının $C(x)$ bileşeni b
 
 ::: definition def:mcon-totally-disconnected (Tümüyle bağlantısız uzay)
 Bir metrik uzayın her bileşeni tek bir noktaysa, bu uzaya **tümüyle bağlantısız** (totally disconnected) denir.
+:::
+
+::: lean def:mcon-totally-disconnected
 :::
 
 Denk olarak, iki ya da daha fazla noktası olan hiçbir bağlantılı alt küme yoktur. $Y \subseteq X$ alt uzayının bağlantılı bir $A$ alt kümesi, aynı metriği taşıdığı için $X$'in alt kümesi olarak da bağlantılıdır. Bunu örneklerde kullanırız.

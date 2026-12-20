@@ -1,7 +1,7 @@
 ---
 title: Verilere bağımlılık
 source: content/N3-real-analysis/08-contractions/05-cmap-parameters.md
-source_hash: "00581483"
+source_hash: "671416f3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Ayrıca $\mu \mapsto p(\mu)$ dönüşümü süreklidir. Her $x$ için $d(f(x, \m
 
 ::: proof
 $p(\mu)$ sabit noktası @thm:cmap-banach gereğince vardır. @eq:cmap-distance-bound eşitsizliğini $f(\cdot, \mu)$ büzülme dönüşümüne $x = p(\nu)$ noktasında uygulayın. $p(\nu) = f(p(\nu), \nu)$ olduğundan $d(x, f(x, \mu))$ uzaklığı, @eq:cmap-parameter ifadesinin payıdır. $\mu \to \nu$ iken bu pay, koşul 2 gereğince $0$'a yakınsar, dolayısıyla $p(\mu) \to p(\nu)$. Son iddia @eq:cmap-parameter ifadesinden çıkar.
+:::
+
+::: lean prop:cmap-parameter
 :::
 
 Önerme, bütün parametreler için ortak bir $L$ sabiti gerektirir. Bu sabit olmazsa sabit nokta sıçrayabilir. $[0, 1]$ üzerinde $x \mapsto \mu x$ dönüşümünün sabit noktası, $0 \le \mu < 1$ için $0$'dır. $\mu = 1$ için ise her nokta sabittir.

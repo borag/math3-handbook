@@ -1,7 +1,7 @@
 ---
 title: D3'te kapsayan ağaçlar
 source: content/A6-modules/04-pid-modules-at-work/08-pidm-link-d3.md
-source_hash: "3b239a06"
+source_hash: "cb65640e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,4 +14,4 @@ Demek ki kritik grup, mertebesi kapsayan ağaç sayısına eşit olan bir gruptu
 
 @sec:pidm-critical içindeki örnekler D3'teki sayımlarla uyuşur. $C_n$ döngü çizgesinin $n$ kapsayan ağacı vardır, her biri dışarıda bırakılan bir ayrıta karşılık gelir ve $K(C_n) \cong \mathbb{Z}/n$ olur (@prop:pidm-cycle). $K_n$ tam çizgesinin Cayley formülü gereğince $n^{n-2}$ kapsayan ağacı vardır (@cor:gmx-cayley-third) ve $K(K_n) \cong (\mathbb{Z}/n)^{n-2}$ olur (@prop:pidm-complete). Köşegenli kare, bir ayrıtı çıkarılmış $K_4$'tür. @fig:gmx-cauchy-binet içindeki resim onun $8$ kapsayan ağacını, köşeler için başka adlarla gösterir. Kritik grubu $\mathbb{Z}/8$'dir. @exr:pidm-compute içindeki tekerleklerin $16, 45, 121, 320, \dots$ kapsayan ağacı vardır.
 
-İki cilt aynı determinanta iki taraftan bakar. D3, $\det L_v$ determinantını Cauchy-Binet formülüyle (@thm:gmx-cauchy-binet) açar ve her kapsayan ağaç için bir $1$ terimi olan bir toplam elde eder. Bu bölüm ise $L_q$'yu Smith normal biçimine indirger ve değişmez çarpanlar $\tau(G)$ sayısını devirli grupların mertebelerine ayırır. $\tau(G)$ sayısı grubu belirlemez: $C_{16}$ döngü çizgesinin ve $K_4$ tam çizgesinin ikisinin de $16$ kapsayan ağacı vardır, ama kritik grupları $\mathbb{Z}/16$ ve $\mathbb{Z}/4 \oplus \mathbb{Z}/4$'tür.
+$\tau(G)$ sayısı grubu belirlemez: $C_{16}$ döngü çizgesinin ve $K_4$ tam çizgesinin ikisinin de $16$ kapsayan ağacı vardır, ama kritik grupları $\mathbb{Z}/16$ ve $\mathbb{Z}/4 \oplus \mathbb{Z}/4$'tür.

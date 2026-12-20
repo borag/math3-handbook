@@ -1,7 +1,7 @@
 ---
 title: Fonksiyon kafesleri
 source: content/N3-real-analysis/14-stone-weierstrass/03-sw-lattices.md
-source_hash: "f45bd43f"
+source_hash: "7e4ec4ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ 0 \le |f(x)| - g_n(x) = M \big( \sqrt t - p_n(t) \big) \le \frac{2M}{n + 1} .
 Böylece $g_n$, $|f|$'ye düzgün yakınsar ve $|f| \in \overline A$ olur. $f = 0$ için iddia, $0 \in A$ olduğundan doğrudur.
 
 Şimdi $f \in \overline A$ olsun. @prop:sw-closure-algebra gereğince $\overline A$ bir cebirdir ve ispatın ilk adımını $\overline A$ üzerinde uygularsak $|f| \in \overline{\overline A} = \overline A$ buluruz.
+:::
+
+::: lean prop:sw-square-root
 :::
 
 İspat bir algoritma verir. $[0, 1]$ içindeki $t_i$ nokta ızgarasında yinelemeyi her noktada çalıştırır ve en büyük hatayı kaydederiz.
@@ -70,6 +73,9 @@ $[0, 1]$ üzerinde $f$ ve $g$ fonksiyonları (ince çizgiler) ve maksimumları $
 Her $f, g \in L$ için $\max(f, g) \in L$ ve $\min(f, g) \in L$ oluyorsa, $L \subseteq C(K)$ kümesine **fonksiyon kafesi** (lattice of functions) denir.
 :::
 
+::: lean def:sw-lattice
+:::
+
 Tümevarımla, bir kafes kendi elemanlarından oluşan her sonlu ailenin maksimumunu ve minimumunu içerir. @prop:sw-square-root ve @eq:sw-max-min gereğince $C(K)$ uzayının bir alt cebirinin kapanışı bir kafestir. $[0, 1]$ üzerindeki polinomlar bir kafes oluşturmaz ama kapanışları oluşturur.
 
 ## Teoremin kafes biçimi
@@ -88,6 +94,9 @@ Bu küme açıktır, çünkü $h_y - f$ süreklidir; ayrıca $y$ noktasını iç
 Şimdi şu kümeyi ele alalım:
 $$ V_x = \{ t \in K : g_x(t) < f(t) + \varepsilon \} $$
 Bu küme açıktır ve $x$ noktasını içerir. Bu kümelerden sonlu tanesi, $V_{x_1}, \dots, V_{x_k}$, $K$'yi örter. $g = \min(g_{x_1}, \dots, g_{x_k})$ olsun. O zaman $g \in L$ olur. Her $g_{x_i}$ fonksiyonu $f - \varepsilon$'dan büyük olduğu için $g > f - \varepsilon$ olur. Her $t$ bir $V_{x_i}$ içinde olduğundan $g(t) \le g_{x_i}(t) < f(t) + \varepsilon$ olur. Böylece her $t$ için $|f(t) - g(t)| < \varepsilon$ olur. Sürekli $|f - g|$ fonksiyonu $K$ üzerinde maksimumunu alır (@thm:mcont-extreme-value), bu yüzden $\lVert f - g \rVert_\infty < \varepsilon$ olur.
+:::
+
+::: lean thm:sw-lattice
 :::
 
 ::: figure fig:sw-proof-cover {fig=n3-sw-proof-cover width=0.85}

@@ -1,7 +1,7 @@
 ---
 title: Sınırlı doğrusal dönüşümler
 source: content/N3-real-analysis/07-normed-spaces/05-nsp-operators.md
-source_hash: "a66f8147"
+source_hash: "948b32d2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,11 +13,17 @@ $V$ ve $W$ normlu uzaylar olsun. Şu koşulu sağlayan bir $M$ sabiti varsa bir 
 $$ \lVert Tx \rVert \le M \lVert x \rVert \quad \text{şu değerlerin her biri için: } x \in V . $$
 :::
 
+::: lean def:nsp-bounded-operator
+:::
+
 Bu ad birim yuvara gönderme yapar. Sınırlı bir doğrusal dönüşüm birim yuvarı yarıçapı $M$ olan yuvarın içine gönderir. Ama $\lVert T(cx) \rVert = |c| \, \lVert Tx \rVert$ olduğu için, $T = 0$ değilse $V$ üzerinde sınırlı bir fonksiyon değildir.
 
 ::: definition def:nsp-operator-norm (Operatör normu)
 $V$ ve $W$ normlu uzaylar olsun. $V \to W$ sınırlı doğrusal dönüşümleri, **sınırlı doğrusal dönüşümler uzayı** (space of bounded linear maps) olan $L(V, W)$ uzayını oluşturur ve $L(V) = L(V, V)$ yazılır. $T \in L(V, W)$ dönüşümünün **operatör normu** (operator norm) şudur:
 $$ \lVert T \rVert = \sup \{ \lVert Tx \rVert : x \in V, \ \lVert x \rVert \le 1 \} . $$
+:::
+
+::: lean def:nsp-operator-norm
 :::
 
 $x \ne 0$ için $x/\lVert x \rVert$ vektörünün normu $1$'dir, bu yüzden $\lVert Tx \rVert \le \lVert T \rVert \, \lVert x \rVert$ olur. @def:nsp-bounded-operator içindeki her $M$ sabiti en az $\lVert T \rVert$ kadardır. Yani $\lVert T \rVert$, böyle sabitlerin en küçüğüdür.
@@ -38,6 +44,9 @@ ve $T$, $M = 2/\delta$ ile sınırlıdır.
 Madde 2 için: doğrusal dönüşümlerin toplamları ve katları doğrusaldır; ayrıca $\lVert (S + T)x \rVert \le \lVert Sx \rVert + \lVert Tx \rVert$ ve $\lVert (cT)x \rVert = |c| \, \lVert Tx \rVert$ olur. $\lVert x \rVert \le 1$ üzerinden sup alın. Bu, $\lVert S + T \rVert \le \lVert S \rVert + \lVert T \rVert$ ve $\lVert cT \rVert = |c| \, \lVert T \rVert$ verir. $\lVert T \rVert = 0$ ise her $x$ için $Tx = 0$ olur. Son olarak $\lVert STx \rVert \le \lVert S \rVert \, \lVert Tx \rVert \le \lVert S \rVert \, \lVert T \rVert \, \lVert x \rVert$ olur.
 
 Madde 3 için: $(T_n)$, $L(V, W)$ içinde bir Cauchy dizisi olsun. Her $x$ için $\lVert T_n x - T_m x \rVert \le \lVert T_n - T_m \rVert \, \lVert x \rVert$ olur, bu yüzden $(T_n x)$, $W$ içinde bir Cauchy dizisidir ve bir $Tx$ limiti vardır. $T_n(x + y) = T_n x + T_n y$ ve $T_n(cx) = c T_n x$ olduğundan ve işlemler @prop:nsp-operations gereğince sürekli olduğundan $T$ doğrusaldır. $\varepsilon > 0$ olsun ve $m, n \ge N$ için $\lVert T_n - T_m \rVert < \varepsilon$ olacak şekilde $N$ alın. $\lVert x \rVert \le 1$ ve $m, n \ge N$ için bu, $\lVert T_n x - T_m x \rVert < \varepsilon$ verir. $m \to \infty$ için limit alın: o zaman $\lVert T_n x - Tx \rVert \le \varepsilon$ olur. Yani $T_n - T$ sınırlıdır, $T = T_n - (T_n - T)$ sınırlıdır ve $n \ge N$ için $\lVert T_n - T \rVert \le \varepsilon$ olur.
+:::
+
+::: lean thm:nsp-bounded-continuous
 :::
 
 Madde 3'ün ispatı, @prop:nsp-uniformly-cauchy ispatının aynısıdır: $L(V, W)$ içindeki yakınsama, $V$'nin birim yuvarı üzerindeki düzgün yakınsamadır.

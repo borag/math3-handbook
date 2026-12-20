@@ -1,7 +1,7 @@
 ---
 title: Doğrular, düzlemler ve hiperdüzlemler
 source: content/N2-multivariable-calculus/01-rn/05-rn-hyperplanes.md
-source_hash: "014b6932"
+source_hash: "5a7b31c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Eşitlik yalnızca $\mathbf{x} = \mathbf{f}$ için geçerlidir.
 $s = (\mathbf{a} \cdot \mathbf{q} - b) / \lVert \mathbf{a} \rVert^2$ olsun. O zaman $\mathbf{a} \cdot \mathbf{f} = \mathbf{a} \cdot \mathbf{q} - s \lVert \mathbf{a} \rVert^2 = b$ olur, yani $\mathbf{f}$, $H$ içindedir. Ayrıca $\lVert \mathbf{q} - \mathbf{f} \rVert = |s| \, \lVert \mathbf{a} \rVert$ olur ve bu, @eq:rn-distance-hyperplane eşitsizliğinin ortadaki terimidir. $\mathbf{x}$, $H$ içinde olsun. O zaman $\mathbf{a} \cdot \mathbf{q} - b = \mathbf{a} \cdot (\mathbf{q} - \mathbf{x})$ olur ve Cauchy-Schwarz eşitsizliği şunu verir:
 $$ |\mathbf{a} \cdot \mathbf{q} - b| = |\mathbf{a} \cdot (\mathbf{q} - \mathbf{x})| \le \lVert \mathbf{a} \rVert \, \lVert \mathbf{q} - \mathbf{x} \rVert . $$
 $\lVert \mathbf{a} \rVert$ ile bölmek eşitsizliği verir. Eşitlik varsa ve $\mathbf{q} \notin H$ ise, eşitlik durumu gereğince $\mathbf{q} - \mathbf{x}$, $\mathbf{a}$'nın bir $t\mathbf{a}$ katıdır ve $\mathbf{a} \cdot (\mathbf{q} - t\mathbf{a}) = b$ koşulu $t = s$ olmasını zorunlu kılar, yani $\mathbf{x} = \mathbf{f}$ olur. $\mathbf{q} \in H$ ise iki taraf yalnızca $\mathbf{x} = \mathbf{q} = \mathbf{f}$ için 0'dır.
+:::
+
+::: lean prop:rn-distance-hyperplane
 :::
 
 $\mathbf{f}$ noktası, $\mathbf{q}$ noktasından $H$'ye inen dikmenin [ayak]{.idx} noktasıdır. $|\mathbf{a} \cdot \mathbf{q} - b| / \lVert \mathbf{a} \rVert$ sayısı da $\mathbf{q}$ noktasının $H$'ye uzaklığıdır. @fig:rn-distance-point-plane içindeki resim düzlemdeki durumu gösterir. $\mathbf{a}$ birim vektörse uzaklık doğrudan $|\mathbf{a} \cdot \mathbf{q} - b|$ olur.

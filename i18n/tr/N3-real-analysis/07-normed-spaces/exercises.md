@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/07-normed-spaces/exercises.md
-source_hash: "a24e8954"
+source_hash: "eb7e18d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Bu olguları Mathlib ile Lean 4 içinde ifade edin ve her birini kütüphanenin 
 2. Her $x$ için $\lVert Tx \rVert \le M \lVert x \rVert$ ve $M \ge 0$ ise $\lVert T \rVert \le M$.
 3. @thm:nsp-bounded-continuous içindeki $\lVert ST \rVert \le \lVert S \rVert \, \lVert T \rVert$ sınırı.
 4. Bir Banach uzayında mutlak yakınsak bir seri yakınsar (@thm:nsp-absolute-series).
+:::
+
+::: lean exr:nsp-lean
 :::
 
 ::: exercise exr:nsp-certified-sup-compute {level=2 compute=true}

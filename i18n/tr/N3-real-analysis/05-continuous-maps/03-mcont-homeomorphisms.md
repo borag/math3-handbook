@@ -1,7 +1,7 @@
 ---
 title: Homeomorfizmalar
 source: content/N3-real-analysis/05-continuous-maps/03-mcont-homeomorphisms.md
-source_hash: "4c15629d"
+source_hash: "104043b6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir izometri bütün uzaklıkları korur, dolayısıyla metriğin tanımladığ�
 
 ::: definition def:mcont-homeomorphism (Homeomorfizma)
 $X$'ten $Y$'ye bir **homeomorfizma** (homeomorphism), hem kendisi hem de $f^{-1} \colon Y \to X$ ters dönüşümü sürekli olan birebir örten bir $f \colon X \to Y$ dönüşümüdür. Birinden ötekine bir homeomorfizma varsa iki metrik uzaya homeomorf denir.
+:::
+
+::: lean def:mcont-homeomorphism
 :::
 
 @thm:mcont-open-preimage gereğince, birebir örten bir $f$ dönüşümü ancak ve ancak şu koşul sağlanıyorsa bir homeomorfizmadır: her $U \subseteq X$ için $U$ kümesi ancak ve ancak $f(U)$ kümesi $Y$'de açık ise $X$'te açıktır. Gerçekten, $f(U)$ kümesi $U$'nun $f^{-1}$ altındaki ters görüntüsüdür. Yani bir homeomorfizma $X$'in açık kümelerini $Y$'nin açık kümeleriyle eşleştirir. @prop:mcont-composition gereğince, bir homeomorfizmanın tersi ve iki homeomorfizmanın bileşkesi de homeomorfizmadır.
@@ -46,6 +49,9 @@ Açık kümelerin belirlediği bir özellik, bir uzaydan ona homeomorf her uzaya
 Bir özelliğe sahip bir uzaya homeomorf her metrik uzay da o özelliğe sahipse, metrik uzayların bu özelliğine **topolojik özellik** (topological property) denir.
 :::
 
+::: lean def:mcont-topological-property
+:::
+
 Sınırlı olmak ve tam olmak, @ex:mcont-line-homeomorphism gereğince topolojik özellik değildir. Tümüyle sınırlı olmak da değildir, çünkü $(-1, 1)$ tümüyle sınırlıdır ve $\mathbb{R}$ değildir. Sonraki önerme topolojik olan özellikleri sıralar.
 
 ::: proposition prop:mcont-topological (Homeomorfizmaların koruduğu özellikler)
@@ -64,6 +70,9 @@ $f \colon X \to Y$ bir homeomorfizma olsun. O zaman:
 3. Bir $x$ noktası, $\{ x \}$ açık olduğunda yalıtılmıştır.
 4. $X$'in sayılabilir yoğun bir kümesi, 2. madde gereğince $Y$'nin sayılabilir yoğun bir kümesine gider, $f^{-1}$ de öbür yönde aynısını yapar.
 5. Bir uzay, ancak ve ancak dizisel kompakt ise kompakttır (@thm:cpt-sequential-equivalence). $X$ dizisel kompakt olsun ve $(y_n)$, $Y$'nin bir dizisi olsun. $(f^{-1}(y_n))$ dizisinin bir alt dizisi yakınsar ve 1. madde gereğince $(y_n)$ dizisinin aynı alt dizisi de yakınsar. Öbür yön, $f^{-1}$ ile aynı biçimde çıkar.
+:::
+
+::: lean prop:mcont-topological
 :::
 
 Böylece $[0, 1]$ ve $(0, 1)$ homeomorf değildir, çünkü biri kompakttır, öbürü değildir. $S$ çemberi ile $[0, 2\pi)$ aralığı da aynı nedenle homeomorf değildir, dolayısıyla hiçbir dönüşüm @ex:mcont-circle-bijection örneğini düzeltemez. Başka çiftler başka özellikler ister. $[0, 1)$ ve $(0, 1)$ aralıklarının ikisi de ayrılabilirdir, kompakt değildir ve yalıtılmış noktası yoktur. Homeomorf değildirler: $[0, 1)$ aralığından $0$ noktası çıkarılırsa bir aralık kalır, oysa $(0, 1)$ aralığından herhangi bir nokta çıkarılırsa iki parça kalır. Bölüm 6 “parça” sözcüğünü kesinleştirir ve @exr:mcont-circle-interval alıştırması bu fikri ara değer teoremiyle kullanır.

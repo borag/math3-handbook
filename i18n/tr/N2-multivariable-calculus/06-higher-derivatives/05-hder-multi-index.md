@@ -1,7 +1,7 @@
 ---
 title: Yüksek mertebeden Taylor formülü
 source: content/N2-multivariable-calculus/06-higher-derivatives/05-hder-multi-index.md
-source_hash: "dfa91df5"
+source_hash: "9e417538"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Uzunluğu $n$ olan bir **çoklu indis** (multi-index), $\alpha_i \ge 0$ tam sayılarından oluşan $\alpha = (\alpha_1, \dots, \alpha_n)$ listesidir. Mertebesi $|\alpha| = \alpha_1 + \dots + \alpha_n$, faktöriyeli $\alpha! = \alpha_1! \cdots \alpha_n!$ ile verilir. $\mathbf{h} \in \mathbb{R}^n$ için $\mathbf{h}^\alpha = h_1^{\alpha_1} \cdots h_n^{\alpha_n}$ yazarız. $C^{|\alpha|}$ sınıfından bir $f$ fonksiyonu için şunu yazarız:
 $$ \partial^\alpha f = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n} f , $$
 Bu, her $i$ için $x_i$'ye göre $\alpha_i$ kez türev alınarak, herhangi bir sırayla elde edilen kısmi türevdir.
+:::
+
+::: lean def:multi-index
 :::
 
 Örneğin iki değişkenli durumda $\alpha = (1, 2)$ çoklu indisinin mertebesi $3$, faktöriyeli $1! \, 2! = 2$'dir. $\mathbf{h} = (h, k)$ için $\mathbf{h}^\alpha = h k^2$ ve $\partial^\alpha f = f_{xyy}$ olur. $(0, 0)$ çoklu indisi $\partial^{(0,0)} f = f$ verir. @fig:hder-multi-index-grid içindeki resim, iki değişkenli durumda mertebesi en çok 3 olan çoklu indisleri gösterir.

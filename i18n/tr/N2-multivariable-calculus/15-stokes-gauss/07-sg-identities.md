@@ -1,7 +1,7 @@
 ---
 title: Gradyan, rotasyonel ve diverjans
 source: content/N2-multivariable-calculus/15-stokes-gauss/07-sg-identities.md
-source_hash: "a500f1f4"
+source_hash: "51bd23f3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $f$, $U \subseteq \mathbb{R}^3$ açık kümesi üzerinde $C^2$ sınıfından ols
 
 ::: proof
 $\nabla f = (f_x, f_y, f_z)$ olduğundan rotasyonelin ilk koordinatı $\partial_y f_z - \partial_z f_y = f_{zy} - f_{yz}$ olur. Bu, Schwarz teoremi (@thm:schwarz) gereğince 0'dır. Diğer iki koordinat, harflerin devirli olarak kaydırılmasıyla aynı biçimde bulunur.
+:::
+
+::: lean prop:curl-grad-zero
 :::
 
 ::: proposition prop:div-curl-zero (Bir rotasyonelin diverjansı sıfırdır)

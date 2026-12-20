@@ -1,7 +1,7 @@
 ---
 title: Fonksiyon cebirleri
 source: content/N3-real-analysis/14-stone-weierstrass/02-sw-algebras.md
-source_hash: "2620827c"
+source_hash: "81169487"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bundan sonra $K$ kompakt bir metrik uzaydır ve $C(K)$, $K$ üzerindeki sürekli
 
 ::: definition def:sw-subalgebra (Fonksiyon cebiri)
 $A \subseteq C(K)$ kümesi $C(K)$'nin bir doğrusal alt uzayı ise ve her $f, g \in A$ için $fg \in A$ ise, $A$'ya $K$ üzerinde bir **fonksiyon cebiri** (algebra of functions) ya da $C(K)$'nin bir alt cebiri denir.
+:::
+
+::: lean def:sw-subalgebra
 :::
 
 ::: example ex:sw-algebras (Fonksiyon cebirleri)
@@ -34,12 +37,18 @@ $$ \lVert f_n g_n - f g \rVert_\infty \le \lVert f_n \rVert_\infty \lVert g_n - 
 Sağ taraf $0$'a yakınsar, yani $fg$, $A$'nın $f_n g_n$ elemanlarının limitidir ve $fg \in \overline A$ olur.
 :::
 
+::: lean prop:sw-closure-algebra
+:::
+
 ## İki gerekli koşul
 
 Bir $A$ alt cebiri ne zaman $C(K)$ içinde yoğundur? $K$'nin iki $x \ne y$ noktası için her $f \in A$ fonksiyonunda $f(x) = f(y)$ olduğunu varsayın. $h(x) = h(y)$ koşulunu sağlayan $h$ fonksiyonlarının kümesi $C(K)$ içinde kapalıdır, çünkü düzgün limitler bu eşitliği korur. Bu yüzden bu küme $\overline A$'yı içerir. $h = d(\cdot, x)$ fonksiyonu süreklidir ve $h(x) = 0 \ne h(y)$ olur, yani $h$, $\overline A$ içinde değildir ve $A$ yoğun değildir. Aynı biçimde, bir $x$ noktasında her $f \in A$ için $f(x) = 0$ ise, $\overline A$ yalnızca $x$'te sıfır olan fonksiyonları içerir ve $1$ sabiti $\overline A$ içinde değildir.
 
 ::: definition def:sw-separates-points (Noktaları ayırma)
 $K$ içindeki her $x \ne y$ için $f(x) \ne f(y)$ olan bir $f \in A$ varsa, $K$ üzerindeki $A$ fonksiyon kümesi **noktaları ayırır** (separates points). Her $x \in K$ için $f(x) \ne 0$ olan bir $f \in A$ varsa, $A$ kümesi $K$'nin hiçbir noktasında sıfır olmaz.
+:::
+
+::: lean def:sw-separates-points
 :::
 
 Demek ki yoğun bir alt cebir noktaları ayırır ve hiçbir noktada sıfır olmaz. @sec:sw-theorem içindeki Stone-Weierstrass teoremi bunun tersidir. Sabitleri içeren bir cebir hiçbir noktada sıfır olmaz. Birebir olan bir fonksiyonu içeren bir cebir, $[a, b]$ üzerindeki polinomların $x$ ile yaptığı gibi, noktaları ayırır.
@@ -64,6 +73,9 @@ $$ u = g k - g(x_1) k , \qquad v = g h - g(x_2) h . $$
 Bunlar $A$ içindedir, çünkü $A$ çarpımlar ve doğrusal bileşimler altında kapalıdır. $u(x_1) = 0$, $u(x_2) = \big(g(x_2) - g(x_1)\big) k(x_2) \ne 0$, $v(x_2) = 0$ ve $v(x_1) = \big(g(x_1) - g(x_2)\big) h(x_1) \ne 0$ olur. Şu fonksiyon
 $$ f = \frac{c_1}{v(x_1)} v + \frac{c_2}{u(x_2)} u $$
 $A$ içindedir ve $x_1$'de $c_1$, $x_2$'de $c_2$ değerini alır.
+:::
+
+::: lean lem:sw-two-points
 :::
 
 İspat, $A$'nın sabitleri içermesini gerektirmez. $[1, 2]$ üzerinde sabit terimsiz polinomlar için, $g = h = k = x$ ile, $u = x^2 - x_1 x$ ve $v = x^2 - x_2 x$ elde edilir.

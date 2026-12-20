@@ -1,7 +1,7 @@
 ---
 title: Normal vektör ve teğet düzlem
 source: content/N2-multivariable-calculus/14-surfaces/02-surf-normal.md
-source_hash: "b07aa1d6"
+source_hash: "615e6f7e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir eğrinin bir noktasında $\boldsymbol{\gamma}'(t)$ hız vektörü teğet do�
 ::: definition def:normal-vector (Yamanın normal vektörü)
 $\mathbf{r}$, parametre tanım kümesi $D$ olan parametrize bir yüzey olsun. $(u, v) \in D$ noktasında **yamanın normal vektörü** (normal vector of a patch) şu vektördür:
 $$ \mathbf{N}(u, v) = \mathbf{r}_u(u, v) \times \mathbf{r}_v(u, v) . $$
+:::
+
+::: lean def:normal-vector
 :::
 
 @prop:cross-orthogonal gereğince $\mathbf{N}$ vektörü hem $\mathbf{r}_u$ hem de $\mathbf{r}_v$ vektörüne ortogonaldir ve uzunluğu, $\mathbf{r}_u$ ile $\mathbf{r}_v$ üzerine kurulan paralelkenarın alanına eşittir. Aynı önerme, ancak ve ancak $\mathbf{r}_u$ ile $\mathbf{r}_v$ paralel ise, yani biri ötekinin bir katı ise $\mathbf{N} = \mathbf{0}$ olduğunu söyler. Koordinatlarla,

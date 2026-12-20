@@ -1,7 +1,7 @@
 ---
 title: Laplace operatörü ve harmonik fonksiyonlar
 source: content/N2-multivariable-calculus/06-higher-derivatives/06-hder-laplacian.md
-source_hash: "d15cec80"
+source_hash: "9e86acfb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:laplacian (Laplace operatörü)
 $U \subseteq \mathbb{R}^n$ açık olsun ve $f \colon U \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun. $f$ fonksiyonunun **Laplace operatörü** (Laplacian) şu fonksiyondur:
 $$ \Delta f = \frac{\partial^2 f}{\partial x_1^2} + \dots + \frac{\partial^2 f}{\partial x_n^2} = \operatorname{tr} H_f . $$
+:::
+
+::: lean def:laplacian
 :::
 
 ::: definition def:harmonic (Harmonik fonksiyonlar)

@@ -1,7 +1,7 @@
 ---
 title: Bir eğri üzerinde ekstremumlar
 source: content/N2-multivariable-calculus/09-lagrange/01-lag-curve.md
-source_hash: "7713b04e"
+source_hash: "40b31682"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \nabla f(\mathbf{a}) \cdot \boldsymbol{\gamma}'(0) = 0 . $$ {#eq:lag-velocity
 
 ::: proof
 Yerel maksimum durumunu ele alalım; minimum için $-f$ alınır. $S \cap B(\mathbf{a}, r)$ içindeki $\mathbf{x}$ için $f(\mathbf{x}) \le f(\mathbf{a})$ olacak biçimde bir $r > 0$ seçin. Eğri 0'da süreklidir, bu yüzden $|t| < \eta$ için $\boldsymbol{\gamma}(t)$, $B(\mathbf{a}, r)$ içinde olacak biçimde $(0, \delta)$ aralığında bir $\eta$ vardır. O zaman $\varphi(t) = f(\boldsymbol{\gamma}(t))$ fonksiyonu $|t| < \eta$ için $\varphi(t) \le \varphi(0)$ koşulunu sağlar, yani $\varphi$'nin 0'da bir yerel maksimumu vardır. Zincir kuralına (@thm:chain-rule-rn) göre $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \boldsymbol{\gamma}'(0)$ olur. Tek değişkenli Fermat kuralına (@thm:fermat-extremum) göre $\varphi'(0) = 0$ olur.
+:::
+
+::: lean prop:lag-curve-velocity
 :::
 
 ## Gradyanlar aynı doğru üzerindedir

@@ -1,7 +1,7 @@
 ---
 title: Alt uzaylar
 source: content/N3-real-analysis/02-open-closed/07-mtop-subspaces.md
-source_hash: "898cc3a1"
+source_hash: "be50b856"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir $X$ metrik uzayının $Y$ alt kümesi, alt uzay metriğiyle (@def:ms-subspac
 
 ::: definition def:mtop-relatively-open (Göreli açık küme)
 $Y \subseteq X$ alt uzay metriğiyle donatılmış olsun. $U \subseteq Y$ kümesi $Y$ metrik uzayının bir açık kümesi ise $U$'ya $Y$ **içinde açık** ya da $Y$ içinde **göreli açık** (relatively open) denir. Bir kümenin $Y$ içindeki tümleyeni $Y$ içinde açıksa bu kümeye $Y$ içinde kapalı denir.
+:::
+
+::: lean def:mtop-relatively-open
 :::
 
 $Y$'nin bir yuvarı, $X$'in aynı merkezli bir yuvarının $Y$ üzerindeki izidir: $B_Y(y, r) = Y \cap B(y, r)$, çünkü iki küme de $Y$'nin $y$'ye uzaklığı $r$'den küçük olan noktalarını içerir. Bu, $Y$'nin açık kümelerini $X$'in açık kümelerinden verir.
@@ -22,6 +25,9 @@ $Y \subseteq X$ olsun. $U \subseteq Y$ kümesi ancak ve ancak $X$ içinde açık
 $V$, $X$ içinde açık olsun ve $y \in Y \cap V$ alalım. Bir $B(y, r)$ yuvarı $V$ içinde kalır, bu yüzden $B_Y(y, r) = Y \cap B(y, r)$ kümesi $Y \cap V$ içinde kalır. Böylece $Y \cap V$, $Y$ içinde açıktır. Tersine, $U$ kümesi $Y$ içinde açık olsun. Her $y \in U$ için $B_Y(y, r_y) \subseteq U$ olacak şekilde $r_y > 0$ seçelim ve $V$, $X$'in $B(y, r_y)$ yuvarlarının birleşimi olsun. O zaman $V$, $X$ içinde açıktır ve $Y \cap V$, $Y \cap B(y, r_y) = B_Y(y, r_y)$ kümelerinin birleşimidir; bu da $U$'dur.
 
 Kapalı kümeler için tümleyenleri alın: $Y \setminus (Y \cap V) = Y \cap (X \setminus V)$.
+:::
+
+::: lean prop:mtop-relatively-open
 :::
 
 ::: figure fig:mtop-relative-open {fig=n3-mtop-relative-open width=0.8}

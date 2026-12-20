@@ -1,7 +1,7 @@
 ---
 title: Riemann-Stieltjes integrali
 source: content/N3-real-analysis/12-bounded-variation/04-bv-stieltjes.md
-source_hash: "d23f2d97"
+source_hash: "66e1c8a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ S(f, \alpha, P, t) = \sum_{i = 1}^{m} f(t_i) \, \big( \alpha(x_i) - \alpha(x_
 $\alpha$ fonksiyonuna **integratör** (integrator) denir. $\Delta \alpha_i = \alpha(x_i) - \alpha(x_{i-1})$ yazarız.
 :::
 
+::: lean def:bv-rs-sum
+:::
+
 ::: definition def:bv-rs-integral (Riemann-Stieltjes integrali)
 Şu özelliği olan bir $I$ sayısı varsa $f$ fonksiyonu $[a, b]$ üzerinde $\alpha$'ya göre Riemann-Stieltjes integrallenebilirdir: her $\varepsilon > 0$ için öyle bir $\delta > 0$ vardır ki
 $$ |S(f, \alpha, P, t) - I| < \varepsilon $$
 eşitsizliği, $\operatorname{mesh}(P) < \delta$ olan her $P$ bölüntüsü (@def:mesh) ve etiketlerin her seçimi için sağlanır. $I$ sayısına **Riemann-Stieltjes integrali** (Riemann-Stieltjes integral) denir ve bu sayı $\int_a^b f \, d\alpha$ ile gösterilir.
+:::
+
+::: lean def:bv-rs-integral
 :::
 
 Limit, diziler için olduğu gibi tektir. $\alpha(x) = x$ için toplamlar Riemann toplamlarıdır ve @thm:riemann-sums-converge gereğince integral, N1'deki Riemann integralidir. Toplamlar hem $f$'de hem $\alpha$'da doğrusaldır. Bu yüzden $\int f \, d\alpha$ ve $\int g \, d\alpha$ varsa $\int (f + g) \, d\alpha$ da vardır ve ikisinin toplamına eşittir. Aynısı sabitle çarpmalar ve integratörlerin toplamları için de geçerlidir. Sabit bir integratör $0$ integralini verir.

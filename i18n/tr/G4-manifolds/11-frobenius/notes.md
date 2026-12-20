@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G4-manifolds/11-frobenius/notes.md
-source_hash: "dd510c4b"
+source_hash: "5f8012f8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Reeb, yapraklanmaların incelenmesini Ehresmann yanındaki tezinde kurdu. Tez 19
 
 ## Buradan nereye
 
-Bölüm 12, bir Lie grubunun Lie cebiri verilmiş olan bağlantılı alt grubunu bulmak için Frobenius teoremini kullanır. Bir alt cebirde değer alan sol değişmez alanlar involütif bir distribüsyon gererler ve birim elemandan geçen yaprak alt gruptur. G8, vektör demetleri üzerine konneksiyonlar koyar. Bir konneksiyon yatay düzlemlerden oluşan bir distribüsyon tanımlar ve eğriliği bu düzlemlerin involütif olmaktan ne kadar saptığını ölçer. Yerel modeli $\ker(dz - y \, dx)$ olan kontak yapılar, G16'daki kontak geometrisinin konusudur. @sec:frb-holonomy kısmındaki araba, N27'deki kontrol teorisinin ilk örneğidir. Orada Chow teoremi, kontrol edilebilirliğin temel testidir.
+Bölüm 12, bir Lie grubunun Lie cebiri verilmiş olan bağlantılı alt grubunu bulmak için Frobenius teoremini kullanır. Bir alt cebirde değer alan sol değişmez alanlar involütif bir distribüsyon gererler ve birim elemandan geçen yaprak alt gruptur. G8, vektör demetleri üzerine konneksiyonlar koyar. Bir konneksiyon yatay düzlemlerden oluşan bir distribüsyon tanımlar ve eğriliği bu düzlemlerin involütif olmaktan ne kadar saptığını ölçer. Yerel modeli $\ker(dz - y \, dx)$ olan kontak yapılar, G16'daki kontak geometrisinin konusudur. @sec:frb-holonomy kısmındaki araba, C24'teki kontrol teorisinin ilk örneğidir. Orada Chow teoremi, kontrol edilebilirliğin temel testidir.
 
 ## Başka kitaplar
 

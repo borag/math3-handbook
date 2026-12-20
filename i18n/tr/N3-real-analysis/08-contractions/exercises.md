@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/08-contractions/exercises.md
-source_hash: "d6af5587"
+source_hash: "09c49c61"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,6 +101,9 @@ Bu olguları Lean 4 ve Mathlib ile ifade edin. Mathlib, $K$ sabitli bir $f$ büz
 2. @eq:cmap-apriori içindeki önsel sınır.
 3. $[0, 1]$'i kendi içine götüren ve değerleri $\cos x$ olan bir $g$ dönüşümü için `ContractingWith K g` ispatının var olduğunu varsayın ve $\cos p = p$ olacak şekilde $[0, 1]$ içinde tek bir $p$ bulunduğunu çıkarın.
 4. Tam bir normlu halkada, $\lVert x \rVert < 1$ iken $(1 - x) \sum_k x^k = 1$ olur.
+:::
+
+::: lean exr:cmap-lean
 :::
 
 ::: exercise exr:cmap-power-contraction {level=3}

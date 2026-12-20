@@ -1,7 +1,7 @@
 ---
 title: Korunumlu alanlar
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "df076815"
+source_hash: "4ec7b26f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ f(\mathbf{x} + h \mathbf{e}_i) - f(\mathbf{x}) = \int_{\boldsymbol{\sigma}} \
 $\varepsilon > 0$ olsun. $F_i$, $\mathbf{x}$'te sürekli olduğundan, $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$ için $|F_i(\mathbf{y}) - F_i(\mathbf{x})| < \varepsilon$ olacak biçimde bir $\delta \in (0, r)$ vardır. $0 < |h| < \delta$ için şunu buluruz:
 $$ \Big| \frac{f(\mathbf{x} + h\mathbf{e}_i) - f(\mathbf{x})}{h} - F_i(\mathbf{x}) \Big| = \Big| \int_0^1 \big( F_i(\mathbf{x} + t h \mathbf{e}_i) - F_i(\mathbf{x}) \big) \, dt \Big| \le \varepsilon . $$
 Demek ki $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. $f$'nin kısmi türevleri süreklidir, dolayısıyla $f$, $C^1$ sınıfındandır (@def:class-c1-rn) ve $\nabla f = \mathbf{F}$.
+:::
+
+::: lean thm:conservative-iff-path-independent
 :::
 
 “2'den 1 çıkar” ispatı, birinci temel teoremin (@thm:ftc-first) çok değişkenli hâlinin ispatıdır. Potansiyel, bir ucu değişen bir integraldir. @fig:li-path-independence, eğrisel integralleri yoldan bağımsız olan bir alanla olmayan bir alanı karşılaştırır.

@@ -1,7 +1,7 @@
 ---
 title: Kuadratik formlar
 source: content/N2-multivariable-calculus/07-extrema/02-ext-quadratic.md
-source_hash: "244db435"
+source_hash: "49a8f351"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $D > 0$ olsun. O zaman $ac > b^2 \ge 0$ olur, bu yüzden $a \ne 0$ olur. $(h, k)
 $D < 0$ olsun. $a \ne 0$ ise $a Q(1, 0) = a^2 > 0$ ve $a Q(-b, a) = 0 + D a^2 < 0$ olur, bu yüzden $Q$ iki işareti de alır. $a = 0$ ise $D = -b^2 < 0$ olduğundan $b \ne 0$ olur ve $h$, $\mathbb{R}$ üzerinde dolaşırken $Q(h, 1) = 2bh + c$ iki işareti de alır.
 
 $D = 0$ olsun. $a \ne 0$ ise $aQ(h, k) = (ah + bk)^2 \ge 0$ olur, bu yüzden $Q$, $a$'nın işaretini taşır ya da 0'dır ve $Q(-b, a) = 0$ olur. $a = 0$ ise $b = 0$ olur, bu yüzden $Q = ck^2$ tek işaretlidir ve $(1, 0)$ noktasında 0'dır.
+:::
+
+::: lean prop:ext-two-by-two-forms
 :::
 
 Özdeğerler de aynı sonucu verir. @thm:trace-det-eigenvalues gereğince $A$'nın iki özdeğerinin çarpımı $D$, toplamı ise $a + c$ olan izdir. $D > 0$ ise ikisi de aynı işaretlidir; bu işaret izin işaretidir ve $a$'nın da işaretidir. $D < 0$ ise zıt işaretlidirler.

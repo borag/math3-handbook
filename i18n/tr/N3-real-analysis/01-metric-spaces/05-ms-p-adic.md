@@ -1,7 +1,7 @@
 ---
 title: p-adik uzaklık
 source: content/N3-real-analysis/01-metric-spaces/05-ms-p-adic.md
-source_hash: "1f39f74b"
+source_hash: "525c8818"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bu, $a$ ve $b$ seçimine bağlı değildir. $a/b = c/d$ ise $ad = bc$ olur, dola
 Bir $x$ rasyonel sayısının **p-adik mutlak değer**i (p-adic absolute value) şudur:
 $$ |x|_p = p^{-v_p(x)} \quad \text{eğer } x \ne 0 , \qquad |0|_p = 0 . $$
 İki $x$ ve $y$ rasyonel sayısı arasındaki **p-adik uzaklık** (p-adic distance) $|x - y|_p$ sayısıdır.
+:::
+
+::: lean def:ms-p-adic
 :::
 
 Yani bir rasyonel sayının payı $p$'nin yüksek bir kuvvetine bölünüyorsa, o sayı $p$-adik olarak küçüktür. $p, p^2, p^3, \dots$ kuvvetleri için $|p^n|_p = p^{-n}$ olur ve bu 0'a yakınsar; $1/p^n$ kesrinin mutlak değeri ise büyük bir sayı olan $p^n$'dir.
@@ -46,6 +49,9 @@ $$ x + y = p^k \, \frac{ad + p^{l-k} bc}{bd} . $$
 $ad + p^{l-k} bc$ payı bir tam sayıdır ve $p$, $bd$'yi bölmez, bu yüzden $v_p(x + y) \ge k = \min(v_p(x), v_p(y))$ olur. Eşitsizlik budur. $k < l$ ise $p$, $p^{l-k} bc$'yi böler ama $ad$'yi bölmez, dolayısıyla payı bölmez ve $v_p(x + y) = k$ olur. Eşitlik durumu budur.
 :::
 
+::: lean prop:ms-p-adic-rules
+:::
+
 Madde 3'te $x$ ve $y$ yerine $x - y$ ve $y - z$ alınırsa şu bulunur:
 $$ |x - z|_p \le \max\big(|x - y|_p, |y - z|_p\big) \le |x - y|_p + |y - z|_p . $$
 Demek ki $p$-adik uzaklık $\mathbb{Q}$ üzerinde bir metriktir ve üçgen eşitsizliği, maksimumlu daha güçlü biçimiyle geçerlidir.
@@ -62,6 +68,9 @@ Yani kısmi toplamlar 2-adik uzaklıkta $-1$'e istediğimiz kadar yaklaşır. Ge
 Bir $X$ kümesi üzerindeki bir $d$ metriği **ultrametrik eşitsizlik** (ultrametric inequality) denen aşağıdaki eşitsizliği sağlıyorsa, $d$'ye bir **ultrametrik** (ultrametric) denir:
 $$ d(x, z) \le \max\big( d(x, y), d(y, z) \big) \qquad \text{şu değerlerin her biri için: } x, y, z \in X . $$
 Metriği bir ultrametrik olan metrik uzaya **ultrametrik uzay** (ultrametric space) denir.
+:::
+
+::: lean def:ms-ultrametric
 :::
 
 İki negatif olmayan sayının maksimumu toplamlarından büyük olamayacağı için ultrametrik eşitsizlik üçgen eşitsizliğini gerektirir. $\mathbb{Q}$ üzerindeki $p$-adik uzaklık bir ultrametriktir, ayrık metrik de öyledir: $x \ne z$ ise $y$, $x$'ten ya da $z$'den farklıdır ve sağdaki maksimum 1 olur. $\mathbb{R}$ üzerindeki olağan uzaklık ultrametrik değildir, çünkü $d(0, 2) = 2 > \max(d(0, 1), d(1, 2)) = 1$.
@@ -81,6 +90,9 @@ $(X, d)$ ultrametrik bir uzay olsun.
 Madde 1 için $b \in B(a, r)$ ve $x \in B(a, r)$ olsun. O zaman $d(b, x) \le \max(d(b, a), d(a, x)) < r$ olur, yani $x \in B(b, r)$. Bu, $B(a, r) \subseteq B(b, r)$ olduğunu gösterir. Simetriden $a \in B(b, r)$ olduğu için, $a$ ile $b$'nin yerleri değiştirilerek aynı akıl yürütme öbür kapsamayı verir. Kapalı yuvarlar için $<$ yerine $\le$ yazın.
 
 Madde 2 için $B(a, r)$ ve $B(b, s)$ yuvarlarının bir ortak noktası $c$ olsun ve $r \le s$ olsun. Madde 1'den $B(a, r) = B(c, r)$ ve $B(b, s) = B(c, s)$ olur. $r \le s$ olduğundan $B(c, r) \subseteq B(c, s)$ olur. Böylece $B(a, r) \subseteq B(b, s)$ bulunur. Kapalı yuvarlar için ispat aynıdır.
+:::
+
+::: lean thm:ms-ultrametric-balls
 :::
 
 2-adik uzaklıklı tam sayılarda, $a$ merkezli $2^{-k}$ yarıçaplı kapalı yuvar, $x - a$ farkını $2^k$'nin böldüğü $x$ tam sayılarının kümesidir, yani $a + 2^k\mathbb{Z}$ sınıfıdır. Böyle her yuvar, $a$ merkezli ve $a + 2^k$ merkezli, yarıçapı yarı yarıya küçük iki yuvara ayrılır. Yuvarlar @fig:ms-p-adic-tree içindeki gibi bir ikili ağaç oluşturur; iki yuvar, ağaçta biri öbürünün altındaysa iç içedir, değilse ayrıktır.

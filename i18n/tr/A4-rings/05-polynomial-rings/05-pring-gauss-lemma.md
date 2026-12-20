@@ -1,7 +1,7 @@
 ---
 title: Gauss lemması
 source: content/A4-rings/05-polynomial-rings/05-pring-gauss-lemma.md
-source_hash: "2c28ec57"
+source_hash: "0e18c8d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \bar f \, \bar g = \overline{fg} = 0 . $$
 $(R/(p))[x]$ halkası @prop:pring-degree gereğince bir tamlık bölgesidir, bu yüzden $\bar f = 0$ ya da $\bar g = 0$ olur. Yani $p$, $f$'nin bütün katsayılarını ya da $g$'nin bütün katsayılarını böler. Bu, $f$ ve $g$'nin ilkel olduğu varsayımıyla çelişir.
 :::
 
+::: lean thm:pring-gauss-lemma
+:::
+
 Bu ifadeye, sayı teorisindeki karesel kalanlar üzerine Gauss lemmasından ayırt etmek için **polinomlar için Gauss lemması** (Gauss's lemma for polynomials) denir. İspat, $R$ içindeki bölünebilirlik sorusunu, bir tamlık bölgesi üzerindeki polinom halkasında sıfır bölen olmaması olgusuna çevirir. @fig:pring-mod-p içindeki resim, ilkel olmayan iki polinom için bu adımı gösteriyor.
 
 ::: figure fig:pring-mod-p {fig=a4-pring-mod-p width=0.9}
@@ -34,6 +37,9 @@ $R[x]$ içindeki sıfırdan farklı $f$ ve $g$ için $\operatorname{cont}(fg) \s
 
 ::: proof
 $f = c f_1$ ve $g = d g_1$ yazalım. Burada $c = \operatorname{cont}(f)$, $d = \operatorname{cont}(g)$ ve $f_1$, $g_1$ ilkeldir. O zaman $fg = cd \, (f_1 g_1)$ olur ve $f_1 g_1$, @thm:pring-gauss-lemma gereğince ilkeldir. @prop:pring-content-primitive içindeki teklik gereğince $cd$, $fg$'nin bir içeriğidir.
+:::
+
+::: lean prop:pring-content-product
 :::
 
 ::: example ex:pring-content-product (Tam sayılar üzerinde bir çarpımın içeriği)
@@ -54,6 +60,9 @@ $f$, $R[x]$ içinde ilkel olsun ve $g \in R[x]$ olsun. $f$, $K[x]$ içinde $g$'y
 $g = 0$ ise $g = f \cdot 0$ olur. $g \neq 0$ olsun ve $h \in K[x]$ için $g = fh$ olsun. $c \in K$ ve $R[x]$ içinde ilkel $h_1$ için $h = c h_1$ yazalım (@prop:pring-content-fraction). O zaman $g = c \, (f h_1)$ olur ve $f h_1$, @thm:pring-gauss-lemma gereğince ilkeldir. Ayrıca ilkel $g_1$ için $g = \operatorname{cont}(g) g_1$ yazılır. @prop:pring-content-fraction içindeki teklik, $R$'nin bir tersinir elemanı $u$ için $c = u \operatorname{cont}(g)$ verir, yani $c \in R$ olur. O zaman $h = c h_1$, $R[x]$ içindedir.
 :::
 
+::: lean lem:pring-divides-primitive
+:::
+
 ::: proposition prop:pring-irreducible-over-fraction-field (R üzerinde ve K üzerinde indirgenemez)
 $f$, $R[x]$ içinde derecesi en az $1$ olan ilkel bir polinom olsun.
 
@@ -65,6 +74,9 @@ $f$, $R[x]$ içinde derecesi en az $1$ olan ilkel bir polinom olsun.
 1. $a \in K$ ve $R[x]$ içinde ilkel $g$ için $G = a^{-1} g$ yazalım (@prop:pring-content-fraction). O zaman $g$, $K[x]$ içinde $f$'yi böler, bu yüzden @lem:pring-divides-primitive gereğince $h \in R[x]$ için $f = gh$ olur. $gh = (aG)h = f = GH$ olduğundan $h = a^{-1}H$ bulunur ve dereceler doğrudur.
 
 2. $K[x]$ halkasının tersinir elemanları sıfırdan farklı sabitlerdir ve $R[x]$ halkasının tersinir elemanları $R$'nin tersinir elemanlarıdır (@prop:pring-units). $f$, $K[x]$ içinde indirgenemez olsun ve $R[x]$ içinde $f = gh$ olsun. $K[x]$ içinde çarpanlardan biri tersinirdir, yani derecesi $0$'dır; bu çarpan $g = b \in R$ olsun. O zaman $b$, $f$'nin her katsayısını böler. $f$ ilkel olduğundan $b$, $R$'nin tersinir elemanıdır. Böylece $f$, $R[x]$ içinde indirgenemezdir. Tersine, $f$, $K[x]$ içinde indirgenebilir olsun. $f$, $K[x]$'in tersinir elemanı olmadığından $\deg G, \deg H \geq 1$ olacak biçimde $f = GH$ yazılır. 1. madde, $R[x]$ içinde $\deg g, \deg h \geq 1$ olacak biçimde $f = gh$ verir. Çarpanların hiçbiri tersinir değildir, bu yüzden $f$, $R[x]$ içinde indirgenebilirdir.
+:::
+
+::: lean prop:pring-irreducible-over-fraction-field
 :::
 
 2. maddede “ilkel” varsayımı gereklidir. $2x + 2$ polinomu derecesi $1$ olduğundan $\mathbb{Q}[x]$ içinde indirgenemezdir. $\mathbb{Z}[x]$ içinde ise $2 \cdot (x + 1)$ olur ve çarpanların hiçbiri tersinir değildir.

@@ -1,7 +1,7 @@
 ---
 title: Sürekli fonksiyonların noktasal limitleri
 source: content/N3-real-analysis/09-baire/05-baire-class-one.md
-source_hash: "51966749"
+source_hash: "863ebe97"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $[-1, 1]$ üzerinde $n = 1, 4, 16, 64$ için $f_n(x) = \tfrac{2}{\pi} \arctan(nx
 
 ::: definition def:baire-class-one (Birinci Baire sınıfı)
 $X$ bir metrik uzay olsun. Her $x \in X$ için $f_n(x) \to f(x)$ olacak biçimde $f_n \colon X \to \mathbb{R}$ sürekli fonksiyonları varsa, $f \colon X \to \mathbb{R}$ fonksiyonu **birinci Baire sınıfı**ndandır (Baire class one).
+:::
+
+::: lean def:baire-class-one
 :::
 
 Baire, sürekli fonksiyonlara sıfırıncı sınıftan fonksiyonlar dedi. Sürekli bir fonksiyon, her $n$ için $f_n = f$ alınarak birinci sınıftan da olur.

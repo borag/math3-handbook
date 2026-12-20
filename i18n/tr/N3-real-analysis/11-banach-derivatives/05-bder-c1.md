@@ -1,7 +1,7 @@
 ---
 title: Sürekli türevlenebilir dönüşümler
 source: content/N3-real-analysis/11-banach-derivatives/05-bder-c1.md
-source_hash: "9526e83f"
+source_hash: "5aa608bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $U \subseteq X$ açık olsun ve $f \colon U \to Y$ türevlenebilir olsun. O zama
 
 ::: definition def:bder-c1 ($C^1$ dönüşüm)
 $U$ üzerinde türevlenebilir olan ve $Df \colon U \to L(X, Y)$ dönüşümü operatör normuna göre sürekli olan bir $f \colon U \to Y$ dönüşümüne **$C^1$ dönüşüm** ($C^1$ map) denir. Bu durumda $f$ sürekli türevlenebilirdir deriz ve $f \in C^1(U, Y)$ yazarız.
+:::
+
+::: lean def:bder-c1
 :::
 
 Süreklilik operatör normuna göredir: $x \to a$ iken $\lVert Df(x) - Df(a) \rVert \to 0$ olur. $X = Y = \mathbb{R}$ için tanım, türevi sürekli olan fonksiyonları verir. $X = \mathbb{R}^n$ ve $Y = \mathbb{R}^m$ için operatör normu, Jacobi matrisinin elemanlarının maksimumuna denktir. Bu yüzden $f$, ancak ve ancak kısmi türevleri sürekliyse $C^1$'dir. Önceki kısımlardaki dönüşümler $C^1$'dir.
@@ -55,6 +58,9 @@ $$ \lim_{\substack{x, x' \to a \\ x \ne x'}} \frac{\lVert f(x) - f(x') - A (x - 
 Bu durumda $f$, $a$ noktasında kesin türevlenebilirdir deriz.
 :::
 
+::: lean def:bder-strict
+:::
+
 $x' = a$ alınırsa @eq:bder-strict, @eq:bder-frechet ifadesine dönüşür. Bu yüzden kesin türev bir Fréchet türevidir. Karşıtı geçersizdir. $f(0) = 0$ olan $f(x) = x^2 \sin(1/x)$ fonksiyonunda $|f(x)| \le x^2$ olduğundan $f'(0) = 0$'dır. $x_n = 1/(2\pi n)$ ve $x_n' = 1/(2\pi n + \pi/2)$ alalım. O zaman $f(x_n) = 0$ ve $f(x_n') = x_n'^2$ olur ve
 $$ \frac{f(x_n) - f(x_n')}{x_n - x_n'} = -\frac{x_n'^2}{x_n - x_n'} = -\frac{2\pi n}{(2\pi n + \pi/2)(\pi/2)} \to -\frac{2}{\pi} . $$
 $0$ yakınındaki kesen eğimleri $f'(0) = 0$'a yakınsamaz, dolayısıyla $f$, $0$ noktasında kesin türevlenebilir değildir. Kesin türev, birebirlik için önemlidir. $x + 2 x^2 \sin(1/x)$ fonksiyonunun $0$ noktasında türevi $1$'dir ama $0$ noktasını içeren hiçbir aralıkta birebir değildir (@exr:bder-strict-needed).
@@ -68,6 +74,9 @@ $$ \lVert f(x) - f(x') \rVert \le (\lVert Df(a) \rVert + \varepsilon) \lVert x -
 $\varepsilon > 0$ olsun. $Df$ sürekli olduğundan, $B(a, \delta) \subseteq U$ olacak ve $z \in B(a, \delta)$ için $\lVert Df(z) - Df(a) \rVert \le \varepsilon$ olacak biçimde bir $\delta > 0$ vardır. Yuvar dışbükey olduğundan, $x, x' \in B(a, \delta)$ için $[x', x]$ doğru parçası yuvarın içinde kalır. Ortalama değer eşitsizliğinin $T = Df(a)$ ile @eq:bder-mean-value biçimi şunu verir:
 $$ \lVert f(x) - f(x') - Df(a)(x - x') \rVert \le \varepsilon \lVert x - x' \rVert . $$
 Bu, @eq:bder-strict ifadesidir. Üçgen eşitsizliği Lipschitz sınırını verir.
+:::
+
+::: lean prop:bder-c1-strict
 :::
 
 İspattaki tahmin, ters fonksiyon teoreminin varsayımı kullandığı biçimdir. Mathlib, ters fonksiyon teoremini kesin türevi olan dönüşümler için ifade eder. Bu, $C^1$'den daha zayıf bir varsayımdır.

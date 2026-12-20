@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/11-banach-derivatives/exercises.md
-source_hash: "0dfc009b"
+source_hash: "6f3bd033"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ $x \ne 0$ için $f(x) = x + 2 x^2 \sin(1/x)$ ve $f(0) = 0$ olsun.
 
 ::: exercise exr:bder-lean {level=2 lean=true}
 Mathlib'de bir `b : E × F → G` dönüşümü için sınırlı çift doğrusal dönüşüm `IsBoundedBilinearMap 𝕜 b` ile gösterilir ve `p` noktasındaki türevi `h.deriv p` ile verilir. Sınırlı bir çift doğrusal dönüşümün her noktada @eq:bder-bilinear türevine sahip olduğunu Lean'de ifade edin ve ispatlayın, sonra bunu gerçek sayıların çarpımına uygulayın. `IsBoundedBilinearMap.hasFDerivAt` ve `isBoundedBilinearMap_mul` kullanın.
+:::
+
+::: lean exr:bder-lean
 :::
 
 ::: exercise exr:bder-global-inverse {level=3}

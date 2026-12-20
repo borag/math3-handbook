@@ -1,7 +1,7 @@
 ---
 title: Açık örtüler ve kompakt kümeler
 source: content/N3-real-analysis/04-compactness/01-cpt-covers.md
-source_hash: "0352c98c"
+source_hash: "47725f69"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Bir kümenin her noktası bir ailenin kümelerinden birinde bulunuyorsa, küme b
 $A$, bir $X$ metrik uzayının alt kümesi olsun. $A \subseteq \bigcup_{i \in I} U_i$ olduğunda, $X$'in açık kümelerinden oluşan bir $\mathcal{U} = (U_i)_{i \in I}$ ailesine $A$'nın bir **açık örtü**sü (open cover) denir. $J \subseteq I$ olmak üzere, hâlâ $A$'nın bir açık örtüsü olan bir $(U_i)_{i \in J}$ alt ailesine $\mathcal{U}$'nun bir **alt örtü**sü (subcover) denir. $J$ sonlu ise alt örtü sonludur.
 :::
 
+::: lean def:cpt-open-cover
+:::
+
 $I$ indis kümesi sonlu, sayılabilir ya da sayılamaz olabilir. Her $x \in \mathbb{R}$ için bir tane olmak üzere $(x - 1, x + 1)$ aralıkları, $\mathbb{R}$ ile indislenen ve $\mathbb{R}$'yi örten bir açık örtü oluşturur. $n \in \mathbb{Z}$ için $(n - 1, n + 1)$ aralıkları bir alt örtü oluşturur ve bu alt örtü sayılabilirdir. Hiçbir sonlu alt aile $\mathbb{R}$'yi örtmez, çünkü sınırlı aralıkların sonlu birleşimi sınırlıdır.
 
 ::: definition def:cpt-compact (Kompakt küme)
 Bir $X$ metrik uzayının bir $K$ alt kümesi için, $K$'nin her açık örtüsünün sonlu bir alt örtüsü varsa $K$'ye **kompakt küme** (compact set) ya da kısaca **kompakt** denir. $X$ metrik uzayı, kendi içinde kompakt bir küme olduğunda kompakttır.
+:::
+
+::: lean def:cpt-compact
 :::
 
 Tanım, her açık örtü için sonlu bir alt örtü ister. $K$'nin kompakt olmadığını göstermek için sonlu alt örtüsü olmayan tek bir açık örtü yeterlidir. $K$'nin kompakt olduğunu göstermek için bütün açık örtüleri aynı anda ele almamız gerekir.
@@ -45,6 +51,9 @@ $K$ boşsa ispatlanacak bir şey yoktur. Değilse bir $a \in K$ noktası sabitle
 Kapalılık için bir $x \notin K$ noktası alın ve $U_n = \{ y \in X : d(y, x) > 1/n \}$ olsun. Her $U_n$ açıktır: $d(y, x) > 1/n$ ise üçgen eşitsizliği $B(y, d(y, x) - 1/n)$ yuvarını $U_n$ içine yerleştirir. Her $y \in K$ noktası $x$'ten farklıdır, bu yüzden $d(y, x) > 0$ olur ve yeterince büyük $n$ için $y \in U_n$ olur. Yani $U_n$ kümeleri $K$'yi örter. Kümeler $n$ ile büyür, bu yüzden sonlu bir alt örtü, bir $N$ için $K \subseteq U_N$ verir. O zaman $B(x, 1/N)$ yuvarı $K$ ile kesişmez. Yani $K$'nin tümleyeni açıktır ve $K$ kapalıdır.
 :::
 
+::: lean prop:cpt-closed-bounded
+:::
+
 Karşıtı genel olarak geçersizdir. @ex:cpt-first-examples örneğinin 3. maddesinde ayrık metrikle donatılmış $\mathbb{N}$ uzayı kendi içinde kapalı ve sınırlıdır, çünkü bütün uzaklıklar en çok 1'dir, ama kompakt değildir. @sec:cpt-totally-bounded, $\ell^2$'nin kompakt olmayan kapalı ve sınırlı bir kümesini verir ve $\ell^1$, $\ell^\infty$ ile $C[0, 1]$ içinde de böyle kümeler vardır. $\mathbb{R}^m$ içinde karşıtı doğrudur ve bu, @sec:cpt-heine-borel kısmındaki Heine ve Borel teoremidir.
 
 ::: proposition prop:cpt-closed-subset (Kompakt kümelerin kapalı alt kümeleri)
@@ -53,6 +62,9 @@ $K$, bir $X$ metrik uzayının kompakt bir kümesi olsun ve $F \subseteq K$, $X$
 
 ::: proof
 $\mathcal{U}$, $F$'nin bir açık örtüsü olsun. $X \setminus F$ tümleyeni açıktır ve onu $\mathcal{U}$'ya eklemek $X$'in, dolayısıyla $K$'nin bir açık örtüsünü verir. $K$'nin sonlu bir alt örtüsü $F$'yi örter. Bu alt örtü, $F$'nin hiçbir noktasını içermeyen $X \setminus F$'yı içerebilir. Onu çıkardıktan sonra $\mathcal{U}$'nun kalan sonlu sayıdaki üyesi $F$'yi örter.
+:::
+
+::: lean prop:cpt-closed-subset
 :::
 
 ## Kompaktlık daha büyük uzaya bağlı değildir
@@ -65,6 +77,9 @@ $K$, bir $X$ metrik uzayının alt kümesi olsun. $K$, ancak ve ancak alt uzay m
 
 ::: proof
 @prop:mtop-relatively-open gereğince $K$ uzayının açık kümeleri, $U$ kümesi $X$'te açık olmak üzere $U \cap K$ kümeleridir. $K$'nin $X$'te kompakt olduğunu varsayın ve $(V_i)$, $K$'nin $K$'deki açık kümelerle bir örtüsü olsun. $U_i$, $X$'te açık olmak üzere $V_i = U_i \cap K$ yazın. $U_i$ kümeleri $K$'nin $X$'te bir açık örtüsünü oluşturur, bu yüzden bunlardan sonlu sayıda küme $K$'yi örter ve karşılık gelen $V_i$ kümeleri de $K$'yi örter. Diğer yön aynı akıl yürütmenin geriye doğru okunmasıdır: $X$'teki bir $(U_i)$ açık örtüsünden $K$ uzayının $(U_i \cap K)$ örtüsüne geçin.
+:::
+
+::: lean prop:cpt-intrinsic
 :::
 
 Yani $X$'in kompakt bir kümesi kendi başına kompakt bir metrik uzaydır ve kompakt bir metrik uzay, onu aynı uzaklıklarla içeren her uzayda kompakttır. @prop:cpt-closed-bounded gereğince bu durumda böyle her uzayda kapalıdır. Aynı şeyi tam uzaylar için söyleyen @thm:cmpl-closed-subspace teoreminin 1. maddesiyle karşılaştırın. Tamlık bir kümeyi kompakt yapmaya yetmez, çünkü $\mathbb{R}$ tamdır ve kompakt değildir. Öte yandan kompaktlık tamlığı verir. Sonraki kısımlar bunu gösterir.

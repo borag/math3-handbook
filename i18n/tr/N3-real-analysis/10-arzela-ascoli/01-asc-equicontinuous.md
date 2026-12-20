@@ -1,7 +1,7 @@
 ---
 title: Eş sürekli aileler
 source: content/N3-real-analysis/10-arzela-ascoli/01-asc-equicontinuous.md
-source_hash: "d377ec12"
+source_hash: "64a1f45a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,8 +23,14 @@ Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $\delta > 0$ varsa, $\mat
 $$ d_Y(f(x), f(x_0)) < \varepsilon \qquad \text{her } f \in \mathcal{F} \text{ ve şu koşulu sağlayan her } x \in X \text{ için: } d_X(x, x_0) < \delta . $$ {#eq:asc-equicontinuous-at}
 :::
 
+::: lean def:asc-equicontinuous-at
+:::
+
 ::: definition def:asc-equicontinuous (Eş sürekli aile)
 $\mathcal{F}$ ailesi $X$'in her noktasında eş sürekli ise ona bir **eş sürekli aile** denir.
+:::
+
+::: lean def:asc-equicontinuous
 :::
 
 @eq:asc-equicontinuous-at içindeki $\delta$ sayısı $\varepsilon$'a ve $x_0$'a bağlı olabilir, ama $f$'ye bağlı olamaz. Eş sürekli bir ailenin her dönüşümü süreklidir. $\{ f_n : n \ge 1 \}$ ailesi eş sürekli ise $(f_n)$ dizisine de eş sürekli denir. $\delta$ sayısı $x_0$'a da bağlı değilse düzgün biçimi elde ederiz.
@@ -32,6 +38,9 @@ $\mathcal{F}$ ailesi $X$'in her noktasında eş sürekli ise ona bir **eş süre
 ::: definition def:asc-uniformly-equicontinuous (Düzgün eş sürekli aile)
 Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $\delta > 0$ varsa, $\mathcal{F}$ ailesine **düzgün eş sürekli** (uniformly equicontinuous) denir:
 $$ d_Y(f(x), f(x')) < \varepsilon \qquad \text{her } f \in \mathcal{F} \text{ ve şu koşulu sağlayan her } x, x' \in X \text{ için: } d_X(x, x') < \delta . $$ {#eq:asc-uniformly-equicontinuous}
+:::
+
+::: lean def:asc-uniformly-equicontinuous
 :::
 
 @def:mcont-modulus diliyle, aile ancak ve ancak $\delta \to 0$ iken $\sup_{f \in \mathcal{F}} \omega_f(\delta) \to 0$ ise düzgün eş süreklidir. Yani dönüşümlerin ortak bir süreklilik modülü vardır. @fig:asc-equicontinuous-delta, eğimleri en çok $1$ olan üç fonksiyonu gösterir. $\delta = \varepsilon$ olmak üzere, genişliği $2\delta$ ve yüksekliği $2\varepsilon$ olan bir kutu her grafiğe her noktada uyar.
@@ -58,6 +67,9 @@ $L \ge 0$ olsun ve her $f \in \mathcal{F}$ dönüşümü, bütün $x, x' \in X$ 
 $\varepsilon > 0$ ve $\delta = \varepsilon/(L + 1)$ olsun. $d_X(x, x') < \delta$ ise her $f \in \mathcal{F}$ için $d_Y(f(x), f(x')) \le L\delta < \varepsilon$ olur. Bir aralık üzerindeki türevlenebilir fonksiyonlar için ortalama değer teoremi $|f(x) - f(x')| \le L |x - x'|$ verir.
 :::
 
+::: lean prop:asc-lipschitz-family
+:::
+
 Bu türden iki aile sık karşımıza çıkar. $\lVert g \rVert_\infty \le 1$ olan her $g \in C[a, b]$ için $F_g(x) = \int_a^x g$ fonksiyonu $|F_g(x) - F_g(x')| \le |x - x'|$ koşulunu sağlar. Yani $F_g$ fonksiyonlarının ailesi düzgün eş süreklidir. Ayrıca $|f| \le M$ iken $y' = f(t, y)$ denkleminin bir çözümünün eğimleri en çok $M$'dir, bu yüzden böyle bir denklemin çözümleri düzgün eş sürekli bir aile oluşturur. @sec:asc-peano bunu kullanır.
 
 ## Kompakt uzaylar
@@ -72,6 +84,9 @@ $K$ kompakt bir metrik uzay olsun ve $\mathcal{F}$, $K \to Y$ dönüşümlerinde
 Öyle olmadığını varsayalım. O zaman hiçbir $\delta$ sayısının @eq:asc-uniformly-equicontinuous koşulunu sağlamadığı bir $\varepsilon > 0$ vardır. $\delta = \tfrac1n$ ile şu koşulu sağlayan $x_n, x_n' \in K$ noktalarını ve $f_n \in \mathcal{F}$ dönüşümlerini buluruz:
 $$ d(x_n, x_n') < \tfrac1n \qquad \text{ve} \qquad d(f_n(x_n), f_n(x_n')) \ge \varepsilon . $$
 $K$ uzayı dizisel kompakttır (@thm:cpt-sequential-equivalence), bu yüzden bir $x_{n_k}$ alt dizisi bir $x \in K$ noktasına yakınsar. O zaman $x_{n_k}' \to x$ de olur. $x$ noktasındaki eş süreklilik, bütün $f \in \mathcal{F}$ ve $d(z, x) < \delta$ olan bütün $z$ için $d(f(z), f(x)) < \varepsilon/2$ olacak biçimde bir $\delta > 0$ verir. Büyük $k$ için hem $x_{n_k}$ hem $x_{n_k}'$ noktasının $x$'e uzaklığı $\delta$'dan küçüktür ve üçgen eşitsizliği $d(f_{n_k}(x_{n_k}), f_{n_k}(x_{n_k}')) < \varepsilon$ verir. Bu bir çelişkidir.
+:::
+
+::: lean thm:asc-uniform-equicontinuity
 :::
 
 $x^n$ ailesi, teoremin $K$'nin her noktasında, en zor olduğu noktalar da dâhil, eş süreklilik gerektirdiğini gösterir. $q < 1$ olmak üzere $[0, q]$ üzerinde bu fonksiyonlar eş süreklidir, dolayısıyla düzgün eş süreklidir.

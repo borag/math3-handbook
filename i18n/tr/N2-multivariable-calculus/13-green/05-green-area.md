@@ -1,7 +1,7 @@
 ---
 title: Eğrisel integralle alan
 source: content/N2-multivariable-calculus/13-green/05-green-area.md
-source_hash: "979d774c"
+source_hash: "d515ac5d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ \operatorname{area}(D) = \int_{\partial D} x \, dy = -\int_{\partial D} y \, 
 
 ::: proof
 $(0, x)$, $(-y, 0)$ ve $\tfrac{1}{2}(-y, x)$ vektör alanları $\mathbb{R}^2$ üzerinde $C^1$ sınıfındandır ve her birinin skaler rotasyoneli 1'dir. Green teoremine göre her eğrisel integral $\iint_D 1 \, dA = \operatorname{area}(D)$ olur.
+:::
+
+::: lean prop:area-line-integral
 :::
 
 ::: example ex:green-ellipse-area (Bir elipsin alanı)

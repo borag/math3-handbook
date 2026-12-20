@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/05-continuous-maps/exercises.md
-source_hash: "937a1b42"
+source_hash: "4d12d5b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ $f \colon X \to Y$ dönüşümünün grafiği, $X \times Y$ içinde $d_1$ çarp�
 
 ::: exercise exr:mcont-lean {level=2 lean=true}
 Mathlib'de `Continuous f`, `f`'nin sürekli olduğunu söyler ve `LipschitzWith K f`, `f`'nin `K` sabitli bir Lipschitz dönüşümü olduğunu söyler. Bir metrik uzayda $x \mapsto d(x, p)$ dönüşümünün sürekli olduğunu `Continuous.dist` ile, uzaklığın $X \times X$ üzerinde sürekli olduğunu `continuous_dist` ile Lean'de ispatlayın. Bir Lipschitz dönüşümünün sürekli olduğunu `LipschitzWith.continuous` ile gösterin. Sonra sürekliliğin $\varepsilon$ ve $\delta$ biçimini `Metric.continuous_iff` ile türetin.
+:::
+
+::: lean exr:mcont-lean
 :::
 
 ::: exercise exr:mcont-closed-map {level=3}

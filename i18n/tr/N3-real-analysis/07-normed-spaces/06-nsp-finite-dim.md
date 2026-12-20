@@ -1,7 +1,7 @@
 ---
 title: Sonlu boyutlu normlu uzaylar
 source: content/N3-real-analysis/07-normed-spaces/06-nsp-finite-dim.md
-source_hash: "fedca5ad"
+source_hash: "349ee304"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \lVert Tx \rVert \le \sum_k |c_k| \, \lVert Te_k \rVert \le \Big( \max_k \lVe
 Madde 4 için $A \subseteq V$ kapalı ve sınırlı olsun. $\Phi$ altındaki ters görüntüsü $\mathbb{R}^n$ içinde kapalı ve sınırlıdır, dolayısıyla @thm:cpt-heine-borel gereğince kompakttır. $\Phi$ altındaki görüntüsü olan $A$, @thm:mcont-compact-image gereğince kompakttır. Kompakt kümeler her metrik uzayda kapalı ve sınırlıdır; bu @prop:cpt-closed-bounded sonucudur.
 :::
 
+::: lean cor:nsp-finite-dim
+:::
+
 ## Riesz lemması
 
 Sonsuz boyutta madde 4 bozulur. $\ell^2$ içinde $e_k$ birim vektörleri için $j \ne k$ olduğunda $d_2(e_j, e_k) = \sqrt 2$ olur ve bu yüzden kapalı birim yuvar kompakt değildir (@prop:cpt-l2-ball). Bu ispat, $e_k$ vektörleri arasındaki dik açıları kullanır. Genel bir normlu uzayda açı yoktur ve bir sonraki lemma onların yerini alır.
@@ -46,6 +49,9 @@ $V$ bir normlu uzay, $Y$ de $Y \ne V$ olan kapalı bir alt uzay olsun ve $0 < \t
 ::: proof
 $Y$ dışında bir $v \in V$ alın ve $d = \inf_{y \in Y} \lVert v - y \rVert$ sayısı $v$'nin $Y$'ye uzaklığı olsun. O zaman $d > 0$ olur: aksi hâlde $Y$'nin noktaları $v$'ye istenildiği kadar yaklaşır ve $v$, $Y$'nin kapanışında, yani $Y$ içinde bulunur. $d/\theta > d$ olduğundan $\lVert v - y_0 \rVert \le d/\theta$ olan bir $y_0 \in Y$ vardır. $x = (v - y_0)/\lVert v - y_0 \rVert$ olsun; böylece $\lVert x \rVert = 1$ olur. $y \in Y$ için $y' = y_0 + \lVert v - y_0 \rVert \, y$ vektörü $Y$ içindedir ve
 $$ \lVert x - y \rVert = \frac{\lVert v - y' \rVert}{\lVert v - y_0 \rVert} \ge \frac{d}{d/\theta} = \theta . $$
+:::
+
+::: lean thm:nsp-riesz-lemma
 :::
 
 @fig:nsp-riesz-lemma, ispatı birim kürenin bir kare olduğu $\lVert \cdot \rVert_\infty$ normlu düzlemde gösteriyor.
@@ -60,6 +66,9 @@ Bir $V$ normlu uzayının $\{ x \in V : \lVert x \rVert \le 1 \}$ kapalı birim 
 
 ::: proof
 $V$ sonlu boyutluysa yuvar kapalı ve sınırlıdır ve @cor:nsp-finite-dim gereğince kompakttır. $V$ sonsuz boyutlu olsun. $\lVert x_1 \rVert = 1$ olan herhangi bir $x_1$ alın. $x_1, \dots, x_n$ seçilmiş olsun. Bunların gerçek katsayılı toplamları sonlu boyutlu bir $Y_n$ alt uzayı oluşturur; bu alt uzay @cor:nsp-finite-dim gereğince kapalıdır ve $Y_n \ne V$ olur. $\theta = \tfrac12$ ile Riesz lemması, $\lVert x_{n+1} \rVert = 1$ olan ve bütün $y \in Y_n$ için, özellikle $y = x_1, \dots, x_n$ için $\lVert x_{n+1} - y \rVert \ge \tfrac12$ olan bir $x_{n+1}$ verir. Birim yuvardaki $(x_n)$ dizisi için $m \ne n$ olduğunda $\lVert x_n - x_m \rVert \ge \tfrac12$ olur; bu yüzden hiçbir alt dizi Cauchy dizisi değildir ve hiçbiri yakınsamaz. @thm:cpt-sequential-equivalence gereğince yuvar kompakt değildir.
+:::
+
+::: lean cor:nsp-compact-ball
 :::
 
 Demek ki $C[0, 1]$, $\ell^1$ ve $c_0$ uzaylarının kapalı sınırlı kümeleri kompakt olmak zorunda değildir ve böyle bir küme üzerindeki sürekli bir fonksiyonun maksimumu olmayabilir. Bölüm 10, $C(K)$ uzayının kompakt kümelerini betimler: Arzelà-Ascoli teoremine göre bunlar kapalı, sınırlı ve eş sürekli kümelerdir.

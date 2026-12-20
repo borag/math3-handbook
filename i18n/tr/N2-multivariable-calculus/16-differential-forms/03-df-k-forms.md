@@ -1,7 +1,7 @@
 ---
 title: Yüksek dereceli formlar
 source: content/N2-multivariable-calculus/16-differential-forms/03-df-k-forms.md
-source_hash: "b06713a5"
+source_hash: "a592f3ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Matris, sütunları $\mathbf{v}_1, \dots, \mathbf{v}_k$ olan $n \times k$ matris
 $k \ge 1$ olsun. $U$ üzerinde $k$ dereceli bir **diferansiyel form** (differential form), yani bir $k$-form, şu biçimde bir ifadedir:
 $$ \omega = \sum_{I} a_I \, dx_I , $$
 burada toplam, uzunluğu $k$ olan artan $I$ listeleri üzerinden alınır ve $a_I$ katsayıları $U$ üzerinde fonksiyonlardır. Bir $\mathbf{x}$ noktasında $k$ vektörü $\omega(\mathbf{x})(\mathbf{v}_1, \dots, \mathbf{v}_k) = \sum_I a_I(\mathbf{x}) \, dx_I(\mathbf{v}_1, \dots, \mathbf{v}_k)$ sayısına götürür. Bir $0$-form, $U$ üzerinde bir fonksiyondur.
+:::
+
+::: lean def:k-form
 :::
 
 Uzunluğu $k$ olan $\binom{n}{k}$ tane artan liste vardır. Bu yüzden $\mathbb{R}^n$ üzerinde bir $k$-formun $\binom{n}{k}$ katsayısı vardır ve $k > n$ için 0'dan başka $k$-form yoktur. Determinant kurallarına (@def:determinant) göre $\omega(\mathbf{x})$ her vektörde doğrusaldır, iki vektör yer değiştirince işareti değişir ve iki vektör eşitse 0 olur. Derecesi $n$ olan $dx_1 \wedge \dots \wedge dx_n$ formu, $n$ vektörün determinantını, yani paralelyüzlerinin işaretli hacmini verir.

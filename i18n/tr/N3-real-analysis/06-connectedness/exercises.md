@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/06-connectedness/exercises.md
-source_hash: "e3ec3c39"
+source_hash: "a3098a3f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Bu olguları Mathlib ile Lean 4'te yazın ve her birini kütüphanenin bir lemma
 1. Sürekli bir $f \colon \mathbb{R} \to \mathbb{R}$ altında $[a, b]$'nin görüntüsü önbağlantılıdır (`IsPreconnected`).
 2. Önbağlantılı bir uzayda @cor:mcon-ivt sonucundaki ara değer teoremi.
 3. Yol bağlantılı bir küme bağlantılıdır (@thm:mcon-path-connected).
+:::
+
+::: lean exr:mcon-lean
 :::
 
 ::: exercise exr:mcon-comb {level=3}

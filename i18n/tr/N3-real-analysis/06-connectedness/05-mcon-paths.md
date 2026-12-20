@@ -1,7 +1,7 @@
 ---
 title: Yol bağlantılı kümeler
 source: content/N3-real-analysis/06-connectedness/05-mcon-paths.md
-source_hash: "d336f625"
+source_hash: "1bafec97"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Bir kümenin her noktasından diğer her noktasına kümeden çıkmadan yürüye
 Bir $X$ metrik uzayında sürekli bir $\gamma \colon [0, 1] \to X$ dönüşümüne **yol** (path) denir. Yol, başlangıcı $\gamma(0)$ ile bitişi $\gamma(1)$'i birleştirir.
 :::
 
+::: lean def:mcon-path
+:::
+
 ::: definition def:mcon-path-connected (Yol bağlantılı uzay)
 Bir $X$ metrik uzayının herhangi iki noktası $X$ içinde bir yolla birleştirilebiliyorsa $X$'e **yol bağlantılı** (path-connected) denir. Bir alt küme, alt uzay metriğiyle yol bağlantılıysa yol bağlantılı olarak adlandırılır.
+:::
+
+::: lean def:mcon-path-connected
 :::
 
 Yolları ters çevirebilir ve birbiri ardına ekleyebiliriz. $\gamma$, $x$'i $y$'ye birleştiriyorsa $t \mapsto \gamma(1 - t)$, $y$'yi $x$'e birleştirir. $\delta$, $y$'yi $z$'ye birleştiriyorsa
@@ -30,6 +36,9 @@ Her yol bağlantılı metrik uzay bağlantılıdır.
 
 ::: proof
 $X$ yol bağlantılı ve boş olmayan bir uzay olsun ve $p \in X$ seçelim. Her $x \in X$ için $p$'den $x$'e giden bir $\gamma_x$ yolu seçelim. Bu yolun $\gamma_x([0, 1])$ görüntüsü @thm:mcon-intervals ve @thm:mcon-image gereğince bağlantılıdır ve $p$ ile $x$'i içerir. Dolayısıyla $X$, ortak noktası $p$ olan bu görüntülerin birleşimidir ve @prop:mcon-unions gereğince bağlantılıdır.
+:::
+
+::: lean thm:mcon-path-connected
 :::
 
 ## Topoloğun sinüs eğrisi
@@ -74,6 +83,9 @@ $U$'nun boş olmadığını varsayalım ve $p \in U$ seçelim. $W$, $U$'nun $p$'
 *$U \setminus W$ açıktır.* $q \notin W$ olsun. Bir $z \in B(q, r)$ noktası $W$'de olsaydı, $p$'den $z$'ye giden bir çokgensel yol ve onun ardından $z$'den $q$'ya giden doğru parçası sayesinde $q$ da $W$'de olurdu. Yani $B(q, r) \subseteq U \setminus W$.
 
 Böylece $W$, $U$ içinde hem açık hem kapalıdır ve boş değildir. $U$ bağlantılı olduğundan @prop:mcon-two-values gereğince $W = U$ olur.
+:::
+
+::: lean thm:mcon-open-path-connected
 :::
 
 ::: figure fig:mcon-open-path {fig=n3-mcon-open-path width=0.5}

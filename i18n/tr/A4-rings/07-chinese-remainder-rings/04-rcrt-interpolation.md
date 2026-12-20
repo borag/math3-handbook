@@ -1,7 +1,7 @@
 ---
 title: İnterpolasyon
 source: content/A4-rings/07-chinese-remainder-rings/04-rcrt-interpolation.md
-source_hash: "05777559"
+source_hash: "e03e2f0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ f = \sum_{i=0}^{n} b_i \, l_i, \qquad l_i = \prod_{j \neq i} \frac{x - a_j}{a
 @eq:rcrt-values gereğince $m$ modülünde değerleri $b_0, \dots, b_n$ olan bir sınıf vardır ve yalnızca bir tanedir. Bu sınıfın $m$ ile bölümündeki kalan, sınıftaki derecesi en çok $n$ olan tek $f$'dir. Aynı değerleri alan, derecesi en çok $n$ olan iki polinom aynı sınıftadır. Çünkü farkları $n + 1$ tane $a_i$ köküne sahiptir ve bu yüzden $m$'nin katıdır (@thm:pring-roots). Farkın derecesi en çok $n$'dir, o hâlde fark $0$'dır.
 
 Formül için @thm:rcrt-crt ispatını izleyin. $e_i$ elemanı, $j \neq i$ için $(x - a_j)$ ideallerinin çarpımında olmalı ve $x - a_i$ modülünde $1$ olmalıdır. $l_i$ polinomu, $j \neq i$ olan her $x - a_j$'nin katıdır ve $l_i(a_i) = 1$'dir. Böylece $e_i = l_i$ işe yarar ve $f = \sum b_i l_i$ polinomunun değerleri $b_i$'dir. Her $l_i$'nin derecesi $n$'dir, bu yüzden $f$, $0$'dır ya da derecesi en çok $n$'dir.
+:::
+
+::: lean thm:rcrt-interpolation
 :::
 
 $l_i$ polinomları A2'deki Lagrange tabanıdır ve teorem, @prop:dual-lagrange önermesidir. @eq:rcrt-idempotents eşitlikleri şu özdeşliklere dönüşür:

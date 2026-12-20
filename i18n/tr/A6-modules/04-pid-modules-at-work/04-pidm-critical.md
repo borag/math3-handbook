@@ -1,7 +1,7 @@
 ---
 title: Bir çizgenin kritik grubu
 source: content/A6-modules/04-pid-modules-at-work/04-pidm-critical.md
-source_hash: "7ce60ce0"
+source_hash: "91c96a31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,8 +30,6 @@ Bir $q$ köşesi seçin ve $L_q$, $L$ matrisinden $q$'nun satırı ile sütunu s
 $K(G) = \mathbb{Z}^{n-1} / L_q\mathbb{Z}^{n-1}$ grubuna $G$'nin **kritik grup**u (critical group) denir.
 :::
 
-Tanım bir $q$ köşesi kullanır. Sıradaki teorem, grubun $q$'ya bağlı olmadığını ve sonlu olduğunu gösterir.
-
 ::: theorem thm:pidm-critical-order (Kritik grubun mertebesi)
 $G$, $n \geq 2$ köşeli bağlantılı bir çizge olsun.
 
@@ -48,7 +46,7 @@ $G$, $n \geq 2$ köşeli bağlantılı bir çizge olsun.
 3. $PL_qQ = \operatorname{diag}(d_1, \dots, d_{n-1})$ Smith normal biçimi olsun. O zaman $\det P \det Q = \pm 1$ olur, yani $d_1 \cdots d_{n-1} = \pm\det L_q \neq 0$ ve @eq:pidm-presented gereğince $K(G) \cong \bigoplus \mathbb{Z}/d_i$ olur; bu, mertebesi $|d_1 \cdots d_{n-1}| = \det L_q$ olan bir gruptur. $\mathbb{Z} \oplus K(G)$ içinde burulma alt modülü $0 \oplus K(G)$'dir. Bir modül izomorfizması burulma alt modülünü burulma alt modülü üzerine eşler, bu yüzden madde 1 gereğince her $q$ için her $K(G)$, $\mathbb{Z}^n / L\mathbb{Z}^n$'nin burulma alt modülüne izomorftur.
 :::
 
-$\det L_q$ mertebesi her $q$ için aynıdır; bu, matrislere bakınca açık değildir. @ex:lap-square içindeki köşegenli kare için, ayrıtlar $12$, $23$, $34$, $41$ ve $13$ olsun. $4$ köşesini silmek şunu verir:
+@ex:lap-square içindeki köşegenli kare için, ayrıtlar $12$, $23$, $34$, $41$ ve $13$ olsun. $4$ köşesini silmek şunu verir:
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
 $2$ köşesini silmek de determinantı yine $8$ olan farklı bir matris verir. $L_4$'ün $-1$ elemanları tersinirdir, dolayısıyla $\Delta_1 = 1$ ve $\Delta_2 = 1$ olur ($1, 2$ satırları ile $2, 3$ sütunlarının minörü $1 + 2 = 3$, $1, 2$ satırları ile $1, 2$ sütunlarının minörü $5$'tir). Böylece $K(G) \cong \mathbb{Z}/8$ olur. @exr:pidm-square-diagonal bunu hamlelerle bulur.
 
@@ -113,13 +111,13 @@ Bir dizinin bittiği kararlı konfigürasyon ateşlemelerin sırasına bağlı d
 $v \neq q$ köşelerindeki kararlı bir $c$ konfigürasyonuna, şu sınama başarılı olduğunda *kalıcı* denir: her $c_v$'ye $v$'den $q$'ya giden ayrıt sayısını ekleyin ve kararlı hâle getirin. Sınama, her $v \neq q$ köşesi tam bir kez ateşlendiğinde başarılıdır.
 :::
 
-Bu, Dhar'ın yanma sınamasıdır. Ad, $q$'dan başlayan bir yangından gelir: bir köşe, yangının henüz ulaşmadığı ayrıtlarının sayısı kadar ya da daha fazla çipe sahipse yanar ve yangın her köşeye ulaşırsa $c$ kalıcıdır. Dhar, bunların rastgele çip eklenip sonuç kararlı hâle getirildiğinde tekrar tekrar geri dönen konfigürasyonlar olduğunu gösterdi; adı da buradan gelir.
+Bu, Dhar'ın yanma sınamasıdır. Ad, $q$'dan başlayan bir yangından gelir: bir köşe, yangının henüz ulaşmadığı ayrıtlarının sayısı kadar ya da daha fazla çipe sahipse yanar ve yangın her köşeye ulaşırsa $c$ kalıcıdır.
 
 ::: theorem thm:pidm-recurrent-group (Kalıcı konfigürasyonlar)
 $G$ bağlantılı olsun ve çukuru $q$ olsun. $\mathbb{Z}^{n-1}$ içinde $L_q\mathbb{Z}^{n-1}$'nin her yan kümesi tek bir kalıcı konfigürasyon içerir. Dolayısıyla kalıcı konfigürasyonların sayısı $|K(G)| = \det L_q$'dur.
 :::
 
-Teoremi ispatlamıyoruz; bkz. [@biggs1999] ve @exr:pidm-sandpile. $4$ çukurlu $C_4$ döngüsünde kararlı bir konfigürasyon $1, 2, 3$ köşelerinin her birine $0$ ya da $1$ çip koyar ve kalıcı olanlar en çok bir köşesi boş olan dört konfigürasyondur (@exr:pidm-cycle-four); bu, $K(C_4) \cong \mathbb{Z}/4$ ile uyuşur. $0, \dots, 4$ köşeli ve $4$ çukurlu $C_5$ üzerinde, $0, 1, 2, 3$ köşelerindeki $(3, 0, 1, 0)$ konfigürasyonu kararlı değildir. $0$ köşesinin bir kez ateşlenmesi onu kararlı olan $(1, 1, 1, 0)$ yapar. Testler $C_4$, $C_5$, $K_4$, $W_4$ tekerleğinin ve köşegenli karenin kalıcı konfigürasyonlarını sayar ve kritik grupların mertebeleri olan $4$, $5$, $16$, $45$ ve $8$'i bulur.
+Teoremi ispatlamıyoruz; bkz. [@biggs1999] ve @exr:pidm-sandpile. $4$ çukurlu $C_4$ döngüsünde kararlı bir konfigürasyon $1, 2, 3$ köşelerinin her birine $0$ ya da $1$ çip koyar ve kalıcı olanlar en çok bir köşesi boş olan dört konfigürasyondur (@exr:pidm-cycle-four); bu, $K(C_4) \cong \mathbb{Z}/4$ ile uyuşur. $0, \dots, 4$ köşeli ve $4$ çukurlu $C_5$ üzerinde, $0, 1, 2, 3$ köşelerindeki $(3, 0, 1, 0)$ konfigürasyonu kararlı değildir. $0$ köşesinin bir kez ateşlenmesi onu kararlı olan $(1, 1, 1, 0)$ yapar.
 
 ::: check chk:pidm-critical
 1. $q$ bir uç köşe olmak üzere, üç köşeli yolun indirgenmiş Laplace matrisini ve kritik grubunu bulun.

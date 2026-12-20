@@ -1,7 +1,7 @@
 ---
 title: Sıfır ölçülü kümeler
 source: content/N3-real-analysis/13-lebesgue/01-leb-measure-zero.md
-source_hash: "780050ef"
+source_hash: "3067cd14"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Her $\varepsilon > 0$ için şu koşulları sağlayan $I_1, I_2, \dots$ açık a
 $$ A \subseteq \bigcup_{k \ge 1} I_k \qquad \text{ve} \qquad \sum_{k \ge 1} |I_k| < \varepsilon . $$
 :::
 
+::: lean def:leb-measure-zero
+:::
+
 Aralıkların listesi sonlu ya da sonsuz olabilir. Sıfır ölçülü bir kümenin her alt kümesi de sıfır ölçülüdür, çünkü aynı aralıklar onu da örter. Tek bir $c$ noktası sıfır ölçülüdür: $(c - \varepsilon/3, c + \varepsilon/3)$ aralığı onu örter. Kapalı aralıklar ya da yarı açık aralıklar da aynı kavramı verirdi (@exr:leb-interval-kinds).
 
 ::: proposition prop:leb-countable-union (Sayılabilir birleşimler)
@@ -25,6 +28,9 @@ $A_1, A_2, \dots$ kümelerinin her biri sıfır ölçülüyse, birleşimleri $A 
 
 ::: proof
 $\varepsilon > 0$ olsun. Her $n$ için $A_n$'yi örten ve toplam uzunluğu $\varepsilon / 2^{n}$'den küçük olan $I_{n, 1}, I_{n, 2}, \dots$ açık aralıklarını seçin. $\mathbb{N} \times \mathbb{N}$ sayılabilir olduğundan bu aralıklar birlikte sayılabilir bir aile oluşturur. Bu aralıklar $A$'yı örter ve bütün uzunluklarının toplamı $\sum_n \varepsilon / 2^n = \varepsilon$'dan küçüktür. Sayılabilir bir küme, noktaların sayılabilir bir birleşimidir ve her nokta sıfır ölçülüdür.
+:::
+
+::: lean prop:leb-countable-union
 :::
 
 Demek ki rasyonel sayılar $\mathbb{R}$ içinde yoğun olsalar da sıfır ölçülüdür. Bu, @fig:leb-opening içindeki örtüdür. Sayılamaz kümeler de sıfır ölçülü olabilir.
@@ -47,6 +53,9 @@ Heine-Borel teoremine (@thm:cpt-heine-borel) göre $[a, b]$ aralığı kompaktt�
 $m \ge 2$ olsun. Örtünün bir $(c, d)$ aralığı $a$'yı içerir, yani $c < a < d$ olur. $d > b$ ise bu aralığın uzunluğu $b - a$'dan büyüktür. Değilse $a < d \le b$ olur ve $[d, b]$ içindeki noktalar $(c, d)$ içinde yer almaz. Bu durumda diğer $m - 1$ aralık $[d, b]$'yi örter ve tümevarımdan uzunlukları toplamı en az $b - d$ olur. Toplam en az $(d - c) + (b - d) > b - a$ eder.
 
 $[a, b]$ sıfır ölçülü olsaydı, toplam uzunluğu $b - a$'dan küçük bir örtü bulunurdu. Eşitsizlik bunu dışlar.
+:::
+
+::: lean thm:leb-interval-not-null
 :::
 
 Sıfır ölçülü bir küme pozitif uzunluklu hiçbir aralık içermez, dolayısıyla iç noktası yoktur. Bunun karşıtı yanlıştır: $[0, 1]$ içindeki irrasyonel sayılar kümesinin iç noktası yoktur, ama sıfır ölçülü değildir. Sıfır ölçülü olsaydı, $[0, 1]$ içindeki rasyonel sayılarla birleşimi de sıfır ölçülü olurdu ve bu birleşim $[0, 1]$'dir.

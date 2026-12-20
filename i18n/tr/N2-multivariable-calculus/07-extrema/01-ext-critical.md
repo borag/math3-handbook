@@ -1,7 +1,7 @@
 ---
 title: Kritik noktalar
 source: content/N2-multivariable-calculus/07-extrema/01-ext-critical.md
-source_hash: "68ae04b1"
+source_hash: "8833178c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $U \subseteq \mathbb{R}^n$ açık bir küme olsun, $f \colon U \to \mathbb{R}$ o
 $f$ fonksiyonunun $\mathbf{a}$ noktasında, $\delta$ sayısıyla bir yerel maksimumu olsun. $U$ açık olduğundan $B(\mathbf{a}, r) \subseteq U$ olacak biçimde bir $r > 0$ vardır ve $r \le \delta$ alabiliriz. $|t| < r$ için $g(t) = f(\mathbf{a} + t\mathbf{e}_i)$ olsun. $\mathbf{a} + t\mathbf{e}_i$ noktasının $\mathbf{a}$ noktasına uzaklığı $|t|$ olduğundan, $|t| < r$ için $g(t) \le g(0)$ olur. Yani $g$ fonksiyonunun, aralığının iç noktası olan 0 noktasında bir yerel maksimumu vardır. $g'(0)$ türevi, $\big(f(\mathbf{a} + t\mathbf{e}_i) - f(\mathbf{a})\big)/t$ ifadesinin limitidir ve bu limit $\partial_i f(\mathbf{a})$ değerine eşittir (@def:partial-derivative). Fermat kuralı (@thm:fermat-extremum) gereğince $g'(0) = 0$ olur. Bu, 1. maddedir.
 
 $f$ fonksiyonu $\mathbf{a}$ noktasında türevlenebilir ise bütün kısmi türevler orada vardır ve bunlar $\nabla f(\mathbf{a})$ vektörünün bileşenleridir (@def:gradient). 1. madde gereğince hepsi sıfırdır. O zaman $D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = 0$ olur. Bir yerel minimumda aynı akıl yürütmeyi $-f$ fonksiyonuna uygulayın.
+:::
+
+::: lean thm:fermat-rn
 :::
 
 Teorem, yerel ekstremumlar için kısa bir aday listesi verir. N1'deki gibi bu noktalara bir ad verelim.

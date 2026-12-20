@@ -1,7 +1,7 @@
 ---
 title: Gauss yasası ve korunum yasaları
 source: content/N2-multivariable-calculus/15-stokes-gauss/06-sg-applications.md
-source_hash: "2a470b5a"
+source_hash: "0ec32043"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $g$, $U \subseteq \mathbb{R}^3$ açık kümesi üzerinde sürekli olsun ve $U$ i
 
 ::: proof
 $U$'nun bir $\mathbf{p}$ noktası için $g(\mathbf{p}) > 0$ olduğunu varsayalım. Süreklilik gereğince $\mathbf{p}$ çevresinde $U$ içinde, üzerinde $g > g(\mathbf{p})/2$ olan küçük bir $Q$ küpü vardır. O zaman $\iiint_Q g \, dV \ge \frac{1}{2} g(\mathbf{p}) \operatorname{vol}(Q) > 0$ olur ve bu bir çelişkidir. $g(\mathbf{p}) < 0$ ise aynı akıl yürütmeyi $-g$ için uygulayın.
+:::
+
+::: lean lem:sg-zero-integral
 :::
 
 ## Gauss yasası

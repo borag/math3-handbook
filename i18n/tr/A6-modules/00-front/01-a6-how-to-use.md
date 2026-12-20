@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/A6-modules/00-front/01-a6-how-to-use.md
-source_hash: "2025a522"
+source_hash: "e7de10df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Kesim I, Bölüm 1 ile 4 arası, dili verir: herhangi bir halka üzerinde modül
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
 - Her okuyucu için çekirdek: Bölüm 1 ile 3 arası, 5 ve 6.
-- Sonlu grupların temsillerine giden yol (A8): Bölüm 1 ile 3 arası, 5 ve 9 ile 12 arası.
+- Sonlu grupların temsillerine giden yol (A8): Bölüm 1 ile 3 arası, 5, 6 ve 9 ile 13 arası.
 - Değişmeli cebire giden yol (A7): Bölüm 1 ile 7 arası ve 9, bir de radikal ve Nakayama lemması üzerine Kısım 12.1 ile 12.3 arası.
 - Homolojik cebire giden yol (A10): Bölüm 1 ile 3 arası ve 5 ile 7 arası.
 - Lie cebirlerine ve değişmeli olmayan halkalara giden yol (A9 ve A18): Bölüm 1, 2, 5, 8, 9 ve 10.

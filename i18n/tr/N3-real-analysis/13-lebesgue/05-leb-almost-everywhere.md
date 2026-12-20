@@ -1,7 +1,7 @@
 ---
 title: Hemen her yerde ve $L^1$ uzaklığı
 source: content/N3-real-analysis/13-lebesgue/05-leb-almost-everywhere.md
-source_hash: "7dafdbfb"
+source_hash: "805e97d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Lebesgue ölçütü, integrallenebilir bir fonksiyonun sıfır ölçülü bir k�
 
 ::: definition def:leb-almost-everywhere (Hemen her yerde)
 $[a, b]$ aralığının $x$ noktalarına ait bir özellik, sağlanmadığı noktalar kümesi sıfır ölçülü ise **hemen her yerde** (almost everywhere) sağlanır; kısaca h.h.y. yazılır.
+:::
+
+::: lean def:leb-almost-everywhere
 :::
 
 Örneğin Dirichlet fonksiyonu ve Thomae fonksiyonu, rasyonel sayıların ölçüsü sıfır olduğu için hemen her yerde $0$'dır. $f$ ve $g$ fonksiyonları, $\{x : f(x) \ne g(x)\}$ kümesi sıfır ölçülü ise hemen her yerde eşittir. Bu dille @thm:leb-criterion şunu söyler: $[a, b]$ üzerinde sınırlı bir fonksiyon ancak ve ancak hemen her yerde sürekli ise Riemann integrallenebilirdir.
@@ -28,6 +31,9 @@ $f$, $[a, b]$ üzerinde Riemann integrallenebilir olsun ve hemen her yerde $f = 
 $P$ bir bölüntü olsun. $P$'nin her parçasının uzunluğu pozitiftir, bu yüzden sıfır ölçülü değildir (@thm:leb-interval-not-null). Dolayısıyla parça, $f = 0$ olan bir nokta içerir ve $f$'nin parça üzerindeki infimumu ile supremumu $m_i \le 0 \le M_i$ koşulunu sağlar. O zaman her $P$ için $L(f, P) \le 0 \le U(f, P)$ olur ve bütün alt ve üst toplamların arasında yer alan integral $0$'dır. İkinci önerme için birincisini $f - g$ fonksiyonuna uygulayın.
 :::
 
+::: lean prop:leb-ae-zero-integral
+:::
+
 $f$'nin integrallenebilir olduğu varsayımı atlanamaz: Dirichlet fonksiyonu hemen her yerde $0$'dır ve Riemann integrali yoktur. Riemann integrali sıfır ölçülü kümeleri değerde yok sayar, ama onları fonksiyonun integrallenebilirliği yoluyla görür.
 
 ## Basamak fonksiyonları ve $L^1$ uzaklığı
@@ -36,6 +42,9 @@ Lebesgue integralinin kurulduğu fonksiyonlar, N1'deki basamak fonksiyonlarıdı
 
 ::: definition def:leb-step-function (Aralık üzerinde basamak fonksiyonu)
 Bir $\varphi \colon [a, b] \to \mathbb{R}$ fonksiyonu için, her açık $(x_{i-1}, x_i)$ parçasındaki bütün $x$ noktalarında $\varphi(x) = c_i$ olacak biçimde bir $a = x_0 < \dots < x_m = b$ bölüntüsü ve $c_1, \dots, c_m$ sayıları varsa, $\varphi$'ye $[a, b]$ üzerinde bir **aralık üzerinde basamak fonksiyonu** (step function on an interval) denir. $\varphi(x_i)$ değerleri keyfidir.
+:::
+
+::: lean def:leb-step-function
 :::
 
 Bir basamak fonksiyonu integrallenebilirdir ve $\int_a^b \varphi = \sum_i c_i (x_i - x_{i-1})$ olur. İki basamak fonksiyonunun toplamı, çarpımı, maksimumu $\varphi \vee \psi$ ve minimumu $\varphi \wedge \psi$ de basamak fonksiyonudur: iki bölüntünün ortak bir inceltmesini kullanın. Hemen her yerde eşit olan iki basamak fonksiyonu yalnızca sonlu sayıda noktada farklıdır, çünkü sıfır ölçülü bir küme hiçbir açık parça içermez.

@@ -1,7 +1,7 @@
 ---
 title: Eşitsizlik kısıtları
 source: content/N2-multivariable-calculus/09-lagrange/05-lag-inequality.md
-source_hash: "1c51ac4d"
+source_hash: "8a03c1c0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $f$ ve $g$, $\mathbb{R}^n$ içindeki bir $U$ açık kümesinde $C^1$ sınıfınd
 $D$ üzerindeki bir yerel maksimum, daha küçük olan $\{g = c\}$ kümesi üzerinde de yerel maksimumdur, bu yüzden @thm:lagrange-one-constraint $\lambda$ sayısını verir. $\lambda < 0$ olduğunu varsayalım ve $\mathbf{a}$ noktasından $-\nabla g(\mathbf{a})$ boyunca bölgenin içine doğru gidelim: $\mathbf{x}(t) = \mathbf{a} - t \nabla g(\mathbf{a})$, $\psi(t) = g(\mathbf{x}(t))$ ve $\varphi(t) = f(\mathbf{x}(t))$ olsun. Zincir kuralına göre şunlar elde edilir:
 $$ \psi'(0) = -\lVert \nabla g(\mathbf{a}) \rVert^2 < 0 , \qquad \varphi'(0) = -\nabla f(\mathbf{a}) \cdot \nabla g(\mathbf{a}) = -\lambda \lVert \nabla g(\mathbf{a}) \rVert^2 > 0 . $$
 0'da türevi negatif olan bir fonksiyon, küçük $t > 0$ için 0'daki değerinden küçüktür; türevi pozitif olan ise büyüktür. Bu yüzden küçük $t > 0$ için $g(\mathbf{x}(t)) < c$ olur, yani $\mathbf{x}(t)$ noktası $D$ içindedir, ve $f(\mathbf{x}(t)) > f(\mathbf{a})$ olur. $D$ üzerindeki bir yerel maksimumda bu olamaz, bu yüzden $\lambda \ge 0$ olur. Minimum için $-f$ kullanın.
+:::
+
+::: lean prop:lag-boundary-sign
 :::
 
 İşaretin açık bir anlamı vardır. $\nabla g$ gradyanı bölgenin dışına doğru yönelir, çünkü $g$ onun yönünde artar. Kenardaki bir maksimumda $f$ bölgenin içine doğru artmamalıdır, bu yüzden $\nabla f$ de bölgenin dışına doğru yönelir ya da sıfırdır.

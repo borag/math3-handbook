@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N2-multivariable-calculus/12-line-integrals/solutions.md
-source_hash: "d854996e"
+source_hash: "e8b4f05d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -105,6 +105,7 @@ Kapalı her durumda düzlem yıldız biçimlidir, bu yüzden @thm:poincare-lemma
 
 ::: solution exr:li-compute
 `examples/N2/lineint/lineint_test.go` dosyası üç maddeyi de yapar:
+
 ```go file=examples/N2/lineint/lineint_test.go region=samples
 rot := func(p Vec) Vec { return Vec{-p.Y, p.X} }
 for _, m := range []int{10, 100, 1000} {

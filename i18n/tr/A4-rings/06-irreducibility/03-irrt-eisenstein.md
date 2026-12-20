@@ -1,7 +1,7 @@
 ---
 title: Eisenstein ölçütü
 source: content/A4-rings/06-irreducibility/03-irrt-eisenstein.md
-source_hash: "0ec03536"
+source_hash: "73e5bbda"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $f = a_n x^n + \dots + a_1 x + a_0$ polinomu $\mathbb{Z}[x]$ içinde olsun, dere
 1. $p$, $a_0, a_1, \dots, a_{n-1}$ sayılarını böler;
 2. $p$, $a_n$'yi bölmez;
 3. $p^2$, $a_0$'ı bölmez.
+:::
+
+::: lean def:irrt-eisenstein
 :::
 
 Örneğin $x^3 + 6x^2 - 9x + 3$, 3 asalında bir Eisenstein polinomudur ve $2x^5 - 10x + 15$, 5 asalında bir Eisenstein polinomudur. $x^2 + 2x + 4$ polinomu 2 asalında Eisenstein polinomu değildir, çünkü $4$ sayısı $2^2$ ile bölünür.
@@ -38,6 +41,9 @@ $m \geq 1$ ve $k \geq 1$ olduğundan $\overline{g}$ ve $\overline{h}$'nin sabit 
 $f$ ilkel ise, @thm:irrt-mod-p ispatındaki gibi, $\mathbb{Z}[x]$ içinde tersinir olmayan çarpanlara ayrılışın $\pm 1$ dışında sabit çarpanı olmaz. O zaman derecesi en az 1 olan iki çarpanı olurdu, ama bunu dışarıda bıraktık.
 :::
 
+::: lean thm:irrt-eisenstein
+:::
+
 İspat üçüncü koşulu yalnızca sonda kullanır ve bu koşul gereklidir. $x^2 - 4 = (x - 2)(x + 2)$ polinomu 2 asalında ilk iki koşulu sağlar. Çarpanları $x$ ve $x$ olarak indirgenir ve $2^2$, $-4$'ü böler.
 
 ## İki sonuç
@@ -48,6 +54,9 @@ Her $n \geq 1$ ve her $p$ asalı için $x^n - p$ polinomu $\mathbb{Q}$ üzerinde
 
 ::: proof
 Bu polinom $p$ asalında bir Eisenstein polinomudur: $p$ asalı en üstteki katsayıdan aşağıdaki bütün katsayıları böler, baş katsayı 1'dir ve $p^2 \nmid -p$.
+:::
+
+::: lean cor:irrt-x-n-minus-p
 :::
 
 Böylece $\mathbb{Q}[x]$ içinde her derecede indirgenemez polinomlar vardır. $\mathbb{C}$ üzerinde cebirin temel teoremi gereğince yalnızca 1. derece, $\mathbb{R}$ üzerinde ise yalnızca 1. ve 2. dereceler görülür. Sonuç ayrıca $n \geq 2$ için $\sqrt[n]{p}$ sayısının irrasyonel olduğunu gösterir. $x^n - p$ polinomunun rasyonel bir kökü olsaydı 1. dereceden bir çarpanı olurdu. Bir $p$ asalı $m$'yi böler ve $p^2$ bölmezse aynı ispat $x^n - m$ için de çalışır.
@@ -70,6 +79,9 @@ $R$ bir tamlık bölgesi, $f \in R[x]$ ve $a \in R$ olsun. $f(x)$ polinomu, anca
 $\sigma(g)(x) = g(x + a)$ ile tanımlanan $\sigma : R[x] \to R[x]$ dönüşümü bir halka homomorfizmasıdır, çünkü yerine koyma toplamlara ve çarpımlara uyar. $\tau(g)(x) = g(x - a)$ ile tanımlanan $\tau$ dönüşümü de bir homomorfizmadır ve $\sigma$ ile $\tau$ birbirinin tersidir. Yani $\sigma$ bir halka izomorfizmasıdır. Bir izomorfizma tersinir elemanları tersinir elemanlara, çarpımları çarpımlara götürür. Bu yüzden indirgenemez elemanları indirgenemez elemanlara götürür ve tersi de öyle yapar.
 :::
 
+::: lean prop:irrt-shift
+:::
+
 Ana örnek, bir $p$ asalı için $\Phi_p(x) = x^{p - 1} + x^{p - 2} + \dots + x + 1 = (x^p - 1)/(x - 1)$ polinomudur. Kökleri, $1$ dışındaki $p$. dereceden birim köklerdir.
 
 ::: proposition prop:irrt-cyclotomic-prime ($\Phi_p$ polinomu)
@@ -80,6 +92,9 @@ Her $p$ asalı için $\Phi_p(x) = x^{p-1} + \dots + x + 1$ polinomu $\mathbb{Q}$
 @prop:irrt-shift gereğince $\Phi_p(x + 1)$ polinomunun indirgenemez olduğunu göstermek yeter. $(x - 1)\Phi_p(x) = x^p - 1$ eşitliğinden $x \, \Phi_p(x + 1) = (x + 1)^p - 1$ elde ederiz. Binom teoremi şunu verir:
 $$ \Phi_p(x + 1) = \frac{(x + 1)^p - 1}{x} = \sum_{k=1}^{p} \binom{p}{k} x^{k - 1} = x^{p-1} + \binom{p}{p-1} x^{p-2} + \dots + \binom{p}{2} x + p . $$
 Baş katsayı 1'dir. $1 \leq k \leq p - 1$ için diğer her $\binom{p}{k}$ katsayısı $p$ ile bölünür (@lem:idom-binomial-mod-p) ve $p$ sabit terimi $p^2$ ile bölünmez. Yani $\Phi_p(x + 1)$, $p$ asalında bir Eisenstein polinomudur ve indirgenemezdir. @fig:irrt-shift içindeki resim, $p = 5$ durumunu gösteriyor.
+:::
+
+::: lean prop:irrt-cyclotomic-prime
 :::
 
 ::: figure fig:irrt-shift {fig=a4-irrt-shift width=0.9}

@@ -1,7 +1,7 @@
 ---
 title: Uygulamalar
 source: content/N3-real-analysis/14-stone-weierstrass/06-sw-applications.md
-source_hash: "8273f474"
+source_hash: "b3460dc7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Her kompakt metrik uzay $K$ için $C(K)$ uzayı ayrılabilirdir.
 @prop:cpt-separable gereğince $K$ uzayının sayılabilir yoğun bir kümesi $\{a_1, a_2, \dots\}$ vardır. $\varphi_k(x) = d(x, a_k)$ olsun. $A$, $\varphi_k$ fonksiyonlarının sonlu tanesi cinsinden yazılan ve sabit terimi de olabilen polinomların cebiri olsun. $A$, $1$'i içerir. $x \ne y$ için $r = d(x, y)$ olsun ve $d(x, a_k) < r/2$ olacak şekilde $a_k$ seçin. O zaman $d(y, a_k) \ge r - d(x, a_k) > r/2$ olur, yani $\varphi_k(x) < \varphi_k(y)$ elde edilir. @thm:sw-stone-weierstrass gereğince $A$, $C(K)$ içinde yoğundur.
 
 $A_{\mathbb{Q}}$, $\varphi_k$ cinsinden rasyonel katsayılı polinomların kümesi olsun. Bu küme, sayılabilir kümelerin sayılabilir bir birleşimi olduğundan sayılabilirdir. $A$'nın her elemanı $A_{\mathbb{Q}}$ elemanlarının düzgün limitidir, çünkü katsayıları teker teker küçük miktarlarda değiştirebiliriz ve her $\varphi_k$, $K$ üzerinde sınırlıdır. Böylece $A_{\mathbb{Q}}$, $C(K)$ içinde yoğundur.
+:::
+
+::: lean cor:sw-separable
 :::
 
 Sınırlı dizilerin $\ell^\infty$ uzayı, $\mathbb{N}$ üzerindeki sınırlı sürekli fonksiyonların $C_b(\mathbb{N})$ uzayıdır ve ayrılabilir değildir (@thm:mtop-linf-not-separable). $\mathbb{N}$ kümesi kompakt değildir, bu yüzden bu durum @cor:sw-separable ile çelişmez. $C[a, b]$ için daha kısa bir ispat vardır: rasyonel katsayılı polinomlar yoğundur (@ex:mtop-separable-spaces).

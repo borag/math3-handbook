@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F5-computability/07-reductions/summary.md
-source_hash: "a85809c7"
+source_hash: "23b11a60"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

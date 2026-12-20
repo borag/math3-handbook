@@ -1,7 +1,7 @@
 ---
 title: Metrik uzayda Cauchy dizileri
 source: content/N3-real-analysis/03-complete-spaces/01-cmpl-cauchy.md
-source_hash: "113b6683"
+source_hash: "880f85d2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir dizi, terimleri bir noktaya yaklaştığında yakınsar. Cauchy dizisinin ta
 ::: definition def:cmpl-cauchy (Cauchy dizisi)
 Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $N$ varsa, $X$ içindeki bir $(x_n)$ dizisine **Cauchy dizisi** (Cauchy sequence) denir:
 $$ d(x_m, x_n) < \varepsilon \quad \text{şu değerlerin her biri için: } m, n \ge N . $$
+:::
+
+::: lean def:cmpl-cauchy
 :::
 
 $\mathbb{R}$ üzerindeki olağan uzaklık için bu, N1'in tanımıdır (@def:cauchy-sequence). Sözle söylersek, dizinin $N$'den itibaren kuyruğunun çapı en çok $\varepsilon$'dur. Özellikle $n \ge N$ olan bütün $x_n$ terimleri, @fig:cmpl-cauchy-tail içindeki gibi, $x_N$ merkezli $\varepsilon$ yarıçaplı yuvarın içinde yer alır.
@@ -37,6 +40,9 @@ Madde 2 için $\varepsilon = 1$ alın ve bunun için işe yarayan bir $N$ seçin
 Madde 3 için $x_{n_k} \to x$ ve $\varepsilon > 0$ olsun. $m, n \ge N$ için $d(x_m, x_n) < \varepsilon/2$ olacak şekilde $N$'yi, sonra $n_k \ge N$ ve $d(x_{n_k}, x) < \varepsilon/2$ olacak şekilde $k$'yi seçin. $n \ge N$ için $d(x_n, x) \le d(x_n, x_{n_k}) + d(x_{n_k}, x) < \varepsilon$ buluruz.
 :::
 
+::: lean prop:cmpl-cauchy-bounded
+:::
+
 Madde 1'in karşıtı birçok uzayda bozulur ve bu bozulma bölümün konusudur.
 
 ::: example ex:cmpl-cauchy-examples (Limiti olan ve olmayan Cauchy dizileri)
@@ -58,6 +64,9 @@ $C \ge 0$ ve $0 \le r < 1$ olsun ve her $n$ için $d(x_n, x_{n+1}) \le C r^n$ ol
 $m > n$ için $m - n - 1$ kez uygulanan üçgen eşitsizliği ve geometrik serinin toplamı şunu verir:
 $$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k < \frac{C r^n}{1 - r} . $$
 Sağ taraf $n \to \infty$ iken $0$'a yakınsar. Bu yüzden her $\varepsilon > 0$ için bir $N$, $C r^N / (1 - r) < \varepsilon$ koşulunu sağlar ve o zaman $m > n \ge N$ için $d(x_n, x_m) < \varepsilon$ olur.
+:::
+
+::: lean prop:cmpl-geometric-steps
 :::
 
 Test, adımlar için toplamı sonlu olan bir sınır ister. Küçük adımlar yetmez: harmonik serinin $1 + \tfrac12 + \dots + \tfrac1n$ kısmi toplamlarının adımları $\tfrac{1}{n+1} \to 0$ olur, ama bu toplamlar $\mathbb{R}$'nin bir Cauchy dizisi değildir.

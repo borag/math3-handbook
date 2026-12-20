@@ -1,7 +1,7 @@
 ---
 title: Sonlu cisimler üzerinde indirgenemez polinomlar
 source: content/A4-rings/06-irreducibility/04-irrt-finite-fields.md
-source_hash: "00a81262"
+source_hash: "46cf4758"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $F$ bir cisim ve $f, g \in F[x]$ olsun. $g^2$, $f$'yi bölüyorsa $g$, $Df$'yi b
 
 ::: proof
 $f = g^2 h$ yazın. Çarpım kuralı gereğince $Df = 2g(Dg)h + g^2 Dh = g \cdot (2(Dg)h + g Dh)$.
+:::
+
+::: lean lem:irrt-squarefree
 :::
 
 ::: proposition prop:irrt-frobenius-product ($x^{p^n} - x$ polinomunun çarpanları)

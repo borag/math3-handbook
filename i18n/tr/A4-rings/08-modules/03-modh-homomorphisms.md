@@ -1,7 +1,7 @@
 ---
 title: Homomorfizmalar
 source: content/A4-rings/08-modules/03-modh-homomorphisms.md
-source_hash: "8950d901"
+source_hash: "cdcc330f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ (r\varphi)(sm) = r\varphi(sm) = r(s\varphi(m)) = (rs)\varphi(m) = (sr)\varphi
 Bir modülün aksiyomları $\operatorname{Hom}_R(M, N)$ içinde de geçerlidir, çünkü her $m$ noktasında $N$ içinde geçerlidirler.
 :::
 
+::: lean prop:modh-hom-module
+:::
+
 ::: pitfall pit:modh-noncommutative (Skalerler değişmeli olmalıdır)
 Değişmeli olmayan bir halka üzerinde $m \mapsto r\varphi(m)$ bir homomorfizma olmayabilir. $M = \mathbb{R}^2$ üzerinde etki eden $R = M_2(\mathbb{R})$ matris halkasında birim dönüşüm bir homomorfizmadır, ama $r$ her matrisle değişmedikçe $m \mapsto rm$ bir homomorfizma değildir. Bu yüzden böyle bir halka üzerinde $\operatorname{Hom}_R(M, N)$ yalnızca bir değişmeli gruptur. Bu kitap $R$'yi değişmeli tutar.
 :::
@@ -28,6 +31,9 @@ $R$'den çıkan bir homomorfizma tek bir değerle belirlenir. $\varphi: R \to M$
 
 ::: proposition prop:modh-hom-from-r (Halkadan çıkan dönüşümler)
 $\operatorname{Hom}_R(R, M) \to M$, $\varphi \mapsto \varphi(1)$ dönüşümü, $R$-modüllerinin bir izomorfizmasıdır.
+:::
+
+::: lean prop:modh-hom-from-r
 :::
 
 ## Çekirdekler, görüntüler ve koçekirdekler

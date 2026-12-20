@@ -1,7 +1,7 @@
 ---
 title: İntegralin kullanımları
 source: content/N3-real-analysis/12-bounded-variation/06-bv-uses.md
-source_hash: "ebb6e11c"
+source_hash: "f073ae84"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $$ \sum_{n = 1}^{N} a_n f(n) = A(N) f(N) - \int_1^N A(x) f'(x) \, dx . $$ {#eq:b
 $A$ fonksiyonu $[1, N]$ üzerinde, her $n \ge 2$ tam sayısında $a_n$ kadar sıçrayan bir basamak fonksiyonudur. @prop:bv-step-integrator gereğince $\int_1^N f \, dA = \sum_{n = 2}^{N} a_n f(n)$ olur, çünkü $A(1^-) = A(1)$ kuralı $1$ noktasındaki sıçramayı dışarıda bırakır. @thm:bv-parts ve $A(1) = a_1$ eşitliği şunu verir:
 $$ \sum_{n = 2}^{N} a_n f(n) = A(N) f(N) - a_1 f(1) - \int_1^N A \, df . $$
 $A$ basamak fonksiyonu Riemann integrallenebilirdir, bu yüzden @prop:bv-smooth-integrator gereğince $\int_1^N A \, df = \int_1^N A f' \, dx$ olur. Her iki yana $a_1 f(1)$ ekleyin.
+:::
+
+::: lean prop:bv-abel-summation
 :::
 
 ::: example ex:bv-harmonic (Harmonik sayılar)

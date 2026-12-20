@@ -1,7 +1,7 @@
 ---
 title: Alt modüller ve bölüm modülleri
 source: content/A4-rings/08-modules/02-modh-submodules.md
-source_hash: "c96fd4df"
+source_hash: "c6d225d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $M$ bir $R$-modül olsun. $(M, +)$ grubunun, her $r \in R$ ve $n \in N$ için $rn \in N$ koşulunu sağlayan bir $N$ alt grubuna $M$ içinde bir **alt modül** (submodule) denir.
 :::
 
+::: lean def:modh-submodule
+:::
+
 Bir alt modül, $M$'nin işlemleriyle bir modüldür. Alt uzaylarda ve ideallerde olduğu gibi, tek bir test bütün işi görür.
 
 ::: proposition prop:modh-submodule-test (Alt modül testi)
@@ -20,6 +23,9 @@ Bir $R$-modül $M$'nin bir $N$ alt kümesi, ancak ve ancak $N$ boş değilse ve 
 
 ::: proof
 Bir alt modül testi geçer, çünkü $rn$ elemanını içerir ve toplamlar altında kapalıdır. Tersine, $N$ testi geçsin ve $n \in N$ alalım. O zaman @prop:modh-signs gereğince $0 = (-1)n + n \in N$ olur. Böylece her $n, n' \in N$ ve $r \in R$ için $-n' = (-1)n' + 0 \in N$, $n + n' = 1n + n' \in N$ ve $rn = rn + 0 \in N$ elde ederiz.
+:::
+
+::: lean prop:modh-submodule-test
 :::
 
 ::: example ex:modh-submodules (Ailelerde alt modüller)
@@ -37,6 +43,9 @@ $\varphi: M \to N$ bir modül homomorfizması olsun. Çekirdeği $\ker \varphi =
 $\varphi(m) = \varphi(m') = 0$ ise $\varphi(rm + m') = r\varphi(m) + \varphi(m') = 0$ olur. Böylece çekirdek alt modül testini geçer ve $0$'ı içerir. Görüntü de testi geçer, çünkü $r\varphi(m) + \varphi(m') = \varphi(rm + m')$. Son önerme, değişmeli grupların her homomorfizması için geçerlidir (A3, @prop:hom-injective-kernel).
 :::
 
+::: lean prop:modh-kernel-image
+:::
+
 ## Üretilen alt modüller
 
 $m_1, \dots, m_k$, $M$'nin elemanları olsun. Şu bileşimlerin kümesi
@@ -45,6 +54,9 @@ alt modül testini geçer. Her $m_i$ elemanını içerir ve hepsini içeren her 
 
 ::: definition def:modh-cyclic (Devirli modül)
 Bir $R$-modül $M$, tek bir $m$ elemanı için $M = Rm$ ise **devirli modül** (cyclic module) olarak adlandırılır. $m$'ye üreteç denir.
+:::
+
+::: lean def:modh-cyclic
 :::
 
 Devirli $\mathbb{Z}$-modüller, devirli gruplardır. $R$'nin devirli alt modülleri onun esas idealleridir. Bir $T$ operatörü için $V_T$'nin $v$ tarafından üretilen devirli alt modülü, A2, Bölüm 7'deki $v, Tv, T^2 v, \dots$ vektörlerinin gerdiği devirli alt uzaydır.
@@ -61,6 +73,9 @@ $N$, $M$'nin bir alt modülü olsun. $(M, +)$ değişmeli olduğundan $N$ bir no
 
 ::: definition def:modh-quotient (Bölüm modülü)
 $N$, bir $R$-modül $M$'nin bir alt modülü olsun. $m + N$ yan kümelerinin bölüm grubuna, $r(m + N) = rm + N$ çarpımıyla birlikte **bölüm modülü** (quotient module) denir ve bu modül $M/N$ ile gösterilir. $\pi(m) = m + N$ ile tanımlanan $\pi: M \to M/N$ dönüşümüne bölüm dönüşümü denir.
+:::
+
+::: lean def:modh-quotient
 :::
 
 Çarpım iyi tanımlıdır: $m + N = m' + N$ ise $rm - rm' = r(m - m') \in N$ olur, yani $rm + N = rm' + N$. Burada $N$'nin yalnızca toplamlar altında değil, skalerler altında da kapalı olduğunu kullanıyoruz. Modül aksiyomları $M$'de sağlandığı için $M/N$'de de sağlanır. $\pi$ bölüm dönüşümü, çekirdeği $N$ olan örten bir homomorfizmadır.
@@ -95,6 +110,9 @@ $M$ bir $R$-modül olsun.
 2. $\psi: A \to (A + B)/B$, $\psi(a) = a + B$ dönüşümü bir homomorfizmadır. $(a + b) + B = a + B$ olduğundan örtendir. Çekirdeği $A \cap B$'dir. 1. maddeyi $\psi$'ye uygulayın.
 3. $\psi: M/N \to M/L$, $\psi(m + N) = m + L$ dönüşümü, $N \subseteq L$ olduğundan iyi tanımlıdır. Bu, örten bir homomorfizmadır ve çekirdeği, $m \in L$ olan $m + N$ yan kümelerinin kümesidir, yani $L/N$'dir. 1. maddeyi $\psi$'ye uygulayın.
 4. Gruplar için karşılık teoremi (A3, @thm:hom-correspondence) alt gruplar arasında birebir örten dönüşümü verir ve bu dönüşüm kapsamaları korur. $L$ bir alt modülse $\pi(L)$ bir görüntü olduğu için alt modüldür. $L'$, $M/N$'nin bir alt modülüyse $\pi^{-1}(L')$ de bir alt modüldür: $m, m' \in \pi^{-1}(L')$ için $\pi(rm + m') = r\pi(m) + \pi(m') \in L'$. Böylece bu dönüşüm alt modülleri alt modüllerle eşleştirir.
+:::
+
+::: lean thm:modh-isomorphism-theorems
 :::
 
 $R = \mathbb{Z}$ için teorem, A3'ün değişmeli durumudur. Bir cisim için A2'nin teoremidir. $R$'nin bir $I$ ideali ve $R/I$ halkası için 1. madde, halkalar için birinci izomorfizma teoreminin toplamsal ve $R$-doğrusal kısmını verir ve çarpım, @thm:rquo-first-isomorphism teoremindeki gibi taşınır.

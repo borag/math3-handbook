@@ -1,7 +1,7 @@
 ---
 title: Jordan ayrışımı
 source: content/N3-real-analysis/12-bounded-variation/02-bv-jordan.md
-source_hash: "1778196c"
+source_hash: "e97aee3e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:bv-variation-function (Değişim fonksiyonu)
 $f \in BV[a, b]$ olsun. Onun **değişim fonksiyonu** (variation function), $a < x \le b$ için $v(x) = V_a^x(f)$ ve $v(a) = 0$ olarak tanımlanan fonksiyondur.
+:::
+
+::: lean def:bv-variation-function
 :::
 
 @prop:bv-additive gereğince $a \le x < y \le b$ için $v(y) - v(x) = V_x^y(f)$ olur. Yani $v$ artandır ve en az $f$'nin hareket ettiği kadar hızlı artar:
@@ -30,6 +33,9 @@ fonksiyonları artandır, $a$'da sıfırdır ve $f = f(a) + p - n$ ile $p + n = 
 $g$ ve $h$ artan olmak üzere $f = g - h$ ise $V_a^b(f) \le V_a^b(g) + V_a^b(h) = g(b) - g(a) + h(b) - h(a)$ olur ve bu sonludur. Tersine, $f \in BV[a, b]$ ve $x < y$ olsun. @eq:bv-variation-dominates gereğince şu eşitsizlik geçerlidir:
 $$ 2 \big( p(y) - p(x) \big) = v(y) - v(x) + f(y) - f(x) \ge 0 , $$
 ve aynı biçimde $2 (n(y) - n(x)) = v(y) - v(x) - (f(y) - f(x)) \ge 0$ bulunur. Yani $p$ ve $n$ artandır. Eşitlikler @eq:bv-jordan eşitliğinden çıkar ve $v(a) = 0$ olduğundan $p(a) = n(a) = 0$ olur.
+:::
+
+::: lean thm:bv-jordan
 :::
 
 $(p, n)$ ikilisi, $f$'nin **Jordan ayrışımı**dır (Jordan decomposition). $p$ fonksiyonu pozitif değişimdir: $f$'nin $x$'e kadarki toplam artışı. $n$ ise negatif değişimdir: toplam düşüş. @fig:bv-jordan bunları açılıştaki fonksiyon için gösteriyor. Ayrışım tek değildir: $p$ ve $n$'ye aynı artan fonksiyonu eklemek başka bir ikili verir. Bu ikili, @exr:bv-jordan-minimal alıştırmasında kesinleştirilen bir anlamda en küçük olandır.

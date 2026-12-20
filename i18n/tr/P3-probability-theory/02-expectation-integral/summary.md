@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/02-expectation-integral/summary.md
-source_hash: "ba619a08"
+source_hash: "bb01eb1e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,3 +16,16 @@ reviewed_by: ""
 - Vitali teoremi: $X_n$ olasılıkta $X$'e yakınsıyorsa, $X_n$ ancak ve ancak $(X_n)$ düzgün integrallenebilirse $L^1$'de $X$'e yakınsar (@thm:pexp-vitali). Scheffé lemması: negatif olmayan değişkenler için ya da yoğunluklar için, hemen hemen her yerde yakınsama ve ortalamaların yakınsaması $L^1$'de yakınsamayı verir. Yoğunluklar için bu, toplam varyasyon uzaklığında yakınsamayı da verir (@prop:pexp-scheffe).
 - Dört yakınsama türü bir diyagram oluşturur (@thm:pexp-modes): hemen hemen kesin yakınsama ve $L^p$'de yakınsama her biri olasılıkta yakınsamayı, o da dağılımda yakınsamayı verir. Sivri uçlar, daktilo ve ters çevirme örnekleri başka hiçbir okun geçerli olmadığını gösterir. Olasılıkta yakınsama, bir alt dizi boyunca hemen hemen kesin yakınsamayı verir (@prop:pexp-subsequence) ve $\mathbb{E}[\min(|X - Y|, 1)]$ uzaklığından gelir (@prop:pexp-metric-probability).
 - $\mathbb{E}[Z] = 1$ olan bir $Z \ge 0$ yoğunluğu, $\mathbb{Q}(A) = \mathbb{E}[Z \mathbf{1}_A]$ ile yeni bir olasılık tanımlar ve $\mathbb{E}_\mathbb{Q}[Y] = \mathbb{E}[YZ]$ olur (@prop:pexp-change-law). Üstel eğme $Z = e^{\theta X}/M(\theta)$, $X$'in ortalamasını $M'(\theta)/M(\theta)$ değerine taşır. Bölüm 8 bunu nadir olaylar için kullanır.
+
+## Semboller
+
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $\mathbb{E}[X]$ | beklenen değer, $\int_\Omega X \, d\mathbb{P}$ integrali | @sec:pexp-two-ways |
+| $\mathbf{1}_A$ | $A$ olayının gösterge fonksiyonu | @sec:pexp-two-ways |
+| $L^p$ | $\mathbb{E}\lvert X \rvert^p < \infty$ olan $X$ rastgele değişkenleri | @sec:pexp-modes |
+| $x^+$ | pozitif kısım $\max(x, 0)$ | @sec:pexp-two-ways |
+| $\mathbb{Q}$ | $\mathbb{P}$'ye göre bir $Z$ yoğunluğu olan olasılık | @sec:pexp-change-measure |
+| $d\mathbb{Q}/d\mathbb{P}$ | $\mathbb{Q}$'nun $\mathbb{P}$'ye göre yoğunluğu | @sec:pexp-change-measure |
+| $\mathbb{E}_\mathbb{Q}$ | $\mathbb{Q}$ altında beklenen değer | @sec:pexp-change-measure |
+| $M(\theta)$ | moment üreten fonksiyon $\mathbb{E}[e^{\theta X}]$ | @sec:pexp-change-measure |

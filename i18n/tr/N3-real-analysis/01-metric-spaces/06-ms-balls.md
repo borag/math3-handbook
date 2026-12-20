@@ -1,7 +1,7 @@
 ---
 title: Yuvarlar, sınırlı kümeler ve çap
 source: content/N3-real-analysis/01-metric-spaces/06-ms-balls.md
-source_hash: "e6eaae58"
+source_hash: "b797ad10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $(X, d)$ bir metrik uzay, $x \in X$ ve $r > 0$ olsun. $x$ merkezli, $r$ yarıça
 $$ B(x, r) = \{ y \in X : d(x, y) < r \} , $$
 $x$ merkezli, $r$ yarıçaplı **kapalı yuvar** (closed ball) ise şu kümedir:
 $$ \overline{B}(x, r) = \{ y \in X : d(x, y) \le r \} . $$
+:::
+
+::: lean def:ms-ball
 :::
 
 Her yuvar merkezi $x$'i içerir, çünkü $d(x, x) = 0 < r$. $\mathbb{R}$'de açık yuvar $B(x, r)$, $(x - r, x + r)$ aralığıdır ve kapalı yuvar $[x - r, x + r]$ aralığıdır. Düzlemde orijin merkezli 1 yarıçaplı yuvarlar, $d_1$, $d_2$ ve $d_\infty$ metriklerinin her biri için bir tane olmak üzere @fig:ms-opening içindeki üç kümedir. $X$'in bir $Y$ alt uzayında, $Y$'nin bir $y$ noktası merkezli yuvar, $X$'teki yuvarın $Y$'ye kısıtlanmış hâlidir: $B(y, r) \cap Y$. Örneğin $\mathbb{R}$'nin alt uzayı olarak $[0, 1]$'de, $0$ merkezli $\tfrac12$ yarıçaplı açık yuvar $[0, \tfrac12)$ olur.
@@ -40,6 +43,9 @@ $\lVert x \rVert = 1$ olan bir $x$ noktası alın ve yarıçapı $r = 2$ seçin.
 Bir $X$ metrik uzayının bir $A$ kümesi bir yuvarın içinde kalıyorsa, yani $A \subseteq B(x, r)$ olacak biçimde bir $x \in X$ noktası ve bir $r > 0$ yarıçapı varsa, $A$'ya **sınırlı küme** (bounded set) denir. Boş küme sınırlıdır.
 :::
 
+::: lean def:ms-bounded
+:::
+
 Yani bir noktadan $A$'nın noktalarına olan uzaklıkların bir üst sınırı varsa $A$ kümesi **sınırlı**dır. Noktanın seçimi önemli değildir. $A \subseteq B(x, r)$ ise ve $z$ başka herhangi bir noktaysa, her $a \in A$ için $d(z, a) \le d(z, x) + d(x, a) < d(z, x) + r$ olur, yani $A \subseteq B(z, r + d(z, x))$. $\mathbb{R}$'de sınırlı kümeler, N1'deki alttan ve üstten sınırlı kümelerdir (@def:reals-bounded).
 
 Bir kümenin sınırlı olup olmadığı metriğe bağlıdır. $\mathbb{R}$ doğrusu olağan metrikle sınırlı değildir. @ex:ms-metric-from-injection örneğindeki $|\arctan x - \arctan y|$ metriğiyle 0 merkezli 4 yarıçaplı yuvarın içinde kalır, yani sınırlıdır. Ayrık metrikte her küme sınırlıdır. Bir kümenin merkeze bağlı olmayan bir büyüklüğü, onun çapıdır.
@@ -48,6 +54,9 @@ Bir kümenin sınırlı olup olmadığı metriğe bağlıdır. $\mathbb{R}$ doğ
 Bir metrik uzayın boş olmayan bir $A$ kümesi verilsin. Bu **kümenin çapı** (diameter) şudur:
 $$ \operatorname{diam} A = \sup \{ d(x, y) : x, y \in A \} , $$
 yani negatif olmayan bir sayı ya da $\infty$. Boş kümenin çapı 0'dır.
+:::
+
+::: lean def:ms-diameter
 :::
 
 Boş olmayan bir küme, ancak ve ancak çapı sonluysa sınırlıdır. $A \subseteq B(x, r)$ ise $A$'daki her $a$ ve $b$ için $d(a, b) \le d(a, x) + d(x, b) < 2r$ olur, yani $\operatorname{diam} A \le 2r$. Tersine, $\operatorname{diam} A = D$ sonluysa ve $a \in A$ ise $A$'nın her noktasının $a$'ya uzaklığı en çok $D$'dir, yani $A \subseteq B(a, D + 1)$.
@@ -66,6 +75,9 @@ Bir kasabanın kıyıya uzaklığı ya da düzlemde bir noktanın bir doğruya u
 ::: definition def:ms-distance-to-set (Bir noktanın bir kümeye uzaklığı)
 $A$, bir $X$ metrik uzayının boş olmayan bir kümesi ve $x \in X$ olsun. $x$ noktasından $A$ kümesine olan uzaklık şu sayıdır; bu sayıya **kümeye uzaklık** (distance to a set) denir:
 $$ d(x, A) = \inf \{ d(x, a) : a \in A \} . $$
+:::
+
+::: lean def:ms-distance-to-set
 :::
 
 Uzaklıklar en az 0 olduğu için infimum vardır (@def:reals-infimum). $d(x, A)$ sayısı, $x$ merkezli ve $A$ ile kesişmeyen en büyük açık yuvarın yarıçapıdır. $B(x, d(x, A))$ yuvarı $A$'dan hiçbir nokta içermez, çünkü her $a \in A$ için $d(x, a) \ge d(x, A)$. $r > d(x, A)$ olan daha büyük her $B(x, r)$ yuvarı ise $A$'dan bir nokta içerir, çünkü $r$ uzaklıkların bir alt sınırı değildir (@fig:ms-distance-to-set).
@@ -88,6 +100,9 @@ $$ |d(x, A) - d(y, A)| \le d(x, y) . $$
 
 ::: proof
 Her $a \in A$ için üçgen eşitsizliği $d(x, A) \le d(x, a) \le d(x, y) + d(y, a)$ verir. Yani $d(x, A) - d(x, y)$, $a \in A$ için $d(y, a)$ sayılarının bir alt sınırıdır. İnfimum, alt sınırların en büyüğüdür, bu yüzden $d(x, A) - d(x, y) \le d(y, A)$ olur, yani $d(x, A) - d(y, A) \le d(x, y)$. $x$ ile $y$'nin yerlerini değiştirmek $d(y, A) - d(x, A)$ için sınırı verir.
+:::
+
+::: lean prop:ms-distance-to-set-lipschitz
 :::
 
 $A = \{z\}$ için bu, @prop:ms-reverse-triangle önermesidir. N1'in diliyle, $x \mapsto d(x, A)$ fonksiyonu 1 sabitli bir Lipschitz koşulunu sağlar. Bölüm 5 bu fonksiyonu, ayrık iki kapalı küme üzerinde verilen değerleri alan sürekli fonksiyonlar kurmak için kullanır.

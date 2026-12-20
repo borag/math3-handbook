@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/C3-numerical-linear-algebra/00-front/01-c3-how-to-use.md
-source_hash: "f17ed602"
+source_hash: "c56fd96a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,6 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Yoğun özdeğer problemleri: Bölüm 1, 2, 5, 6 ve 7.
 - Seyrek ve yinelemeli yöntemler: Bölüm 1, sonra Bölüm 8 ile 13.
 - C10 Sayısal KDD'ye giden yol: Bölüm 1, 3, 8, 9, 12 ve 13.
-- C5 Veri Analizi ve C26 Rastgele Sayısal Doğrusal Cebir kitaplarına giden yol: Bölüm 1, 2, 4, 5 ve 10.
+- C5 Veri Analizi ve C26 Rastgele Sayısal Doğrusal Cebir kitaplarına giden yol: Bölüm 1, 2, 4, 5, 6 ve 10.
 - Bilim insanları ve mühendisler için: Bölüm 1, 3, 4, 5, 8, 11, 12 ve 13, her (Hesaplama) alıştırmasıyla birlikte.
 - Bir dönemlik ders: Bölüm 1 ile 5, 7 ve 12.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/03-complete-spaces/exercises.md
-source_hash: "f63ffab4"
+source_hash: "6eeb6da6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $\mathbb{N} = \{1, 2, 3, \dots\}$ üzerinde $d(m, n) = |1/m - 1/n|$ olsun.
 
 ::: exercise exr:cmpl-closed-lean {level=2 lean=true}
 Mathlib içinde `CompleteSpace X`, `X`'in her Cauchy dizisinin yakınsadığını söyler ve `IsComplete s` aynısını bir `s` kümesi için söyler. Tam bir metrik uzayın kapalı bir `s` kümesinin tam olduğunu `IsClosed.isComplete` ile ve `s`'nin alt tipinin tam bir uzay olduğunu `IsClosed.completeSpace_coe` ile Lean içinde ispatlayın. Sonra `Set.Icc (0 : ℝ) 1` kümesinin tam olduğunu gösterin.
+:::
+
+::: lean exr:cmpl-closed-lean
 :::
 
 ::: exercise exr:cmpl-hensel-compute {level=2 compute=true}

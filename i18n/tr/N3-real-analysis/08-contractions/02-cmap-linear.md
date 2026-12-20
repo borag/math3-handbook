@@ -1,7 +1,7 @@
 ---
 title: Doğrusal denklemler ve Neumann serisi
 source: content/N3-real-analysis/08-contractions/02-cmap-linear.md
-source_hash: "fc979f37"
+source_hash: "71996405"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ (I - T) S_n = S_n (I - T) = I - T^{n+1} . $$
 Yakınsak bir serinin terimleri $0$'a yakınsar, bu yüzden $\lVert T^{n+1} \rVert \to 0$ olur. Sabit $I - T$ operatörüyle çarpma, $L(V)$'nin sınırlı bir doğrusal dönüşümüdür. Dolayısıyla sürekli olur ve $(I - T) S_n \to (I - T) S$ elde edilir. Limitte $(I - T) S = S (I - T) = I$ olur. Yani $I - T$ birebir örtendir ve tersi $S$'dir.
 :::
 
+::: lean prop:cmap-neumann
+:::
+
 $\sum_k T^k$ serisine $T$'nin **Neumann serisi** (Neumann series) denir. Bu seri, $t$ sayısının yerine bir operatör konmuş $1/(1 - t) = \sum t^k$ geometrik serisidir. Kısmi toplamları yukarıdaki yinelemelerdir, bu yüzden @prop:cmap-a-posteriori onlar için bir hata sınırı verir. $\sum \lVert T^k \rVert < \infty$ koşulu $\lVert T \rVert < 1$ koşulundan daha zayıftır. @sec:cmap-integral-equations bu koşulu, kuvvetleri hızla küçülen ama kendisi küçük olmayan operatörler için kullanır.
 
 Önerme ayrıca, tersinir bir operatöre yakın olan sınırlı bir operatörün tersinir olduğunu gösterir. Bu olgu Bölüm 11'de, ters fonksiyon teoreminin ispatında yeniden karşımıza çıkar.
@@ -38,6 +41,9 @@ $V$ bir Banach uzayı olsun ve $A \in L(V)$ sınırlı bir tersi olan bir operat
 
 ::: proof
 $B = A(I - T)$ yazın, burada $T = A^{-1}(A - B)$ olsun. O zaman $\lVert T \rVert \le \lVert A^{-1} \rVert \, \lVert A - B \rVert < 1$ olur. Bu yüzden @prop:cmap-neumann gereğince $I - T$'nin sınırlı bir tersi vardır. Böylece $B$'nin sınırlı tersi $(I - T)^{-1} A^{-1}$ olur.
+:::
+
+::: lean cor:cmap-invertible-open
 :::
 
 ## Jacobi yinelemesi

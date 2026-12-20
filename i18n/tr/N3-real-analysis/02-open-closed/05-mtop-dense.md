@@ -1,7 +1,7 @@
 ---
 title: Yoğun kümeler ve ayrılabilir uzaylar
 source: content/N3-real-analysis/02-open-closed/05-mtop-dense.md
-source_hash: "e460121a"
+source_hash: "fd5f3157"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ N1, her $(x, y)$ aralığı $D$'nin bir noktasını içerdiğinde gerçek sayıl
 $\overline{D} = X$ ise $D \subseteq X$ kümesine $X$'in bir **yoğun alt küme**si (dense subset) denir; $D$'nin $X$'te **yoğun** olduğu da söylenir. Başka bir deyişle, $X$'in her $B(x, r)$ yuvarı $D$'den bir nokta içerir ve $X$'in her noktası $D$'nin noktalarından oluşan bir dizinin limitidir.
 :::
 
+::: lean def:mtop-dense
+:::
+
 Üç biçim @def:mtop-closure ve @thm:mtop-closure-limits gereğince uyuşur. Yoğun bir küme, $X$'in her noktasına daha küçük ve daha basit bir kümenin noktalarının limiti olarak ulaşmamızı sağlar. Bir bilgisayar böyle bir kümeyle çalışır: sonlu ikili açılımı olan rasyonel sayıları saklar ve bu sayılar $\mathbb{R}$'de yoğundur.
 
 ::: definition def:mtop-separable (Ayrılabilir uzay)
 Sayılabilir bir yoğun alt kümesi olan metrik uzaya **ayrılabilir** (separable) denir.
+:::
+
+::: lean def:mtop-separable
 :::
 
 ::: example ex:mtop-separable-spaces (Ayrılabilir uzaylar)

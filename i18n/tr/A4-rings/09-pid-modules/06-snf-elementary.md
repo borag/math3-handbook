@@ -1,7 +1,7 @@
 ---
 title: Yapı teoremi, elemanter bölenler biçimi
 source: content/A4-rings/09-pid-modules/06-snf-elementary.md
-source_hash: "ac0bb6e4"
+source_hash: "8c27e46a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ olur. Bu, $a + (d) \mapsto (a + (p_1^{e_1}), \dots, a + (p_k^{e_k}))$ ile verile
 
 ::: proof
 $i \neq j$ için $p_i^{e_i}$ ve $p_j^{e_j}$ elemanlarının ortak bir indirgenemez çarpanı yoktur. Bu yüzden tek türlü çarpanlama gereğince en büyük ortak bölenleri $1$'dir. @prop:ufd-pid-bezout gereğince $(p_i^{e_i}) + (p_j^{e_j}) = R$ olur, yani idealler ikişer ikişer aralarında asaldır. Çarpımları $(p_1^{e_1} \cdots p_k^{e_k}) = (d)$'dir. @thm:rcrt-crt gereğince önermedeki dönüşüm, $R/(d) \to R/(p_1^{e_1}) \times \dots \times R/(p_k^{e_k})$ halka izomorfizmasıdır. Dönüşüm toplamları ve $R$'nin elemanlarıyla çarpmayı korur, bu yüzden bir $R$-modül izomorfizmasıdır. Sonlu sayıda modülün çarpımı da onların direkt toplamıdır.
+:::
+
+::: lean prop:snf-crt-split
 :::
 
 ::: definition def:snf-elementary-divisors (Bir modülün elemanter bölenleri)

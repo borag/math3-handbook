@@ -1,7 +1,7 @@
 ---
 title: Kutu ve temel cisimler için Gauss teoremi
 source: content/N2-multivariable-calculus/15-stokes-gauss/04-sg-gauss-box.md
-source_hash: "0582637d"
+source_hash: "03f05097"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Normalleri $\pm \mathbf{e}_1$ olan iki yüzün $\iiint_Q \partial F_1 / \partial
 $x_1 = b_1$ yüzünde $\mathbf{F} \cdot \mathbf{n} = F_1$, $x_1 = a_1$ yüzünde $\mathbf{F} \cdot \mathbf{n} = -F_1$'dir. Her yüz, uzayda taşınmış bir $A = [a_2, b_2] \times [a_3, b_3]$ dikdörtgenidir ve $dS = dx_2 \, dx_3$'tür. Böylece iki yüzün katkısı şudur:
 $$ \iint_A \big( F_1(b_1, x_2, x_3) - F_1(a_1, x_2, x_3) \big) \, dx_2 \, dx_3 = \iint_A \int_{a_1}^{b_1} \frac{\partial F_1}{\partial x_1}(x_1, x_2, x_3) \, dx_1 \, dx_2 \, dx_3 , $$
 burada son eşitlik, sabit $(x_2, x_3)$ için $x_1$ değişkeninde analizin temel teoreminden gelir. $\partial F_1 / \partial x_1$ fonksiyonu $Q$ üzerinde süreklidir, bu yüzden Fubini teoremi (@thm:fubini-box) ardışık integrali $\iiint_Q \partial F_1 / \partial x_1 \, dV$ integraline çevirir.
+:::
+
+::: lean thm:gauss-box
 :::
 
 Aynı ispat, $\mathbb{R}^n$ içindeki $2n$ yüzlü bir kutu için de geçerlidir. $n = 2$ için bu, bir dikdörtgen üzerinde Green teoreminin akı biçimidir (@prop:green-flux-form).

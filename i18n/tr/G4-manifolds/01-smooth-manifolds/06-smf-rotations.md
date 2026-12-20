@@ -1,7 +1,7 @@
 ---
 title: Dönme grubu
 source: content/G4-manifolds/01-smooth-manifolds/06-smf-rotations.md
-source_hash: "b03bdc75"
+source_hash: "0c9d0937"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $$ F(\mathbf{v}) = I + \frac{\sin \lVert \mathbf{v} \rVert}{\lVert \mathbf{v} \r
 $\pi$ yarıçaplı kapalı yuvar olarak dönme grubu. Merkez, birim matris $I$'dır. $R_1$ noktası düşey eksen etrafında $\pi/2$ kadar dönmedir, $R_2$ ise okuyucuya doğru bir eksen etrafında $2\pi/3$ kadar dönmedir. Kesikli çapın iki ucu tek bir $R_3$ dönmesidir: birinci koordinat ekseni etrafında $\pi$ kadar dönme.
 :::
 
-Yuvar, matrislerden görmesi zor bir olguyu gösterir. $I$'dan başlayıp bir çap boyunca sınıra doğru ilerleyin. Zıt uca varırsınız ve $I$'ya geri dönersiniz. Bu dönme döngüsü, yani bir eksen etrafında $0$'dan $2\pi$'ye kadar olan dönmeler, $SO(3)$ içinde $I$'ya büzülemez; aynı döngü iki kez izlenirse büzülebilir. Fizikteki “kemer hilesi”nin nedeni budur ve G5 bunu $\mathbb{R}P^3$'ün temel grubuyla ispatlar.
+Yuvar, matrislerden görmesi zor bir olguyu gösterir. $I$'dan başlayıp bir çap boyunca sınıra doğru ilerleyin. Zıt uca varırsınız ve $I$'ya geri dönersiniz. Bu dönme döngüsü, yani bir eksen etrafında $0$'dan $2\pi$'ye kadar olan dönmeler, $SO(3)$ içinde $I$'ya büzülemez; aynı döngü iki kez izlenirse büzülebilir. Fizikteki “kemer hilesi”nin nedeni budur ve Bölüm 12 bunu, döngüleri $S^3 \to SO(3)$ çift örtüsü üzerinden kaldırarak ispatlar.
 
 ## Cayley haritaları
 

@@ -1,7 +1,7 @@
 ---
 title: Bir operatörün modülü
 source: content/A4-rings/10-canonical-forms/01-canf-module.md
-source_hash: "21653644"
+source_hash: "197a7374"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $V$, bir $F$ cismi üzerinde sonlu boyutu $n$ olan bir vektör uzayı ve $T$ de 
 $T$ operatörünün [[module-of-operator|modülü]], elemanları $V$'nin vektörleri, toplamı $V$'nin toplamı ve çarpımı şu olan $V_T$ $F[x]$-modülüdür:
 $$ f \cdot v = f(T)\,v \qquad (f \in F[x],\ v \in V) . $$
  $F$ üzerinde $n \times n$ bir $A$ matrisi için $V_A$, $F^n$ üzerinde $T(v) = Av$ operatörünün $V_T$ modülüdür.
+:::
+
+::: lean def:canf-module-of-operator
 :::
 
 $F[x]$'in sabitleri $V$'nin skalerleri gibi etki eder. Bu yüzden $V$'nin $F$ üzerindeki bir tabanı, $V_T$'yi $F[x]$ üzerinde üretir. Dolayısıyla $V_T$ sonlu üreteçlidir. $V_T$ modülü $T$'yi de hatırlar, çünkü $x \cdot v = Tv$. @ex:modh-homomorphisms gereğince ancak ve ancak $A$ ile $B$ benzer ise $V_A \cong V_B$ olur. Yani benzerliğe göre matris sınıfları, izomorfizma farkıyla $V_A$ modüllerinin sınıflarıdır.
@@ -30,6 +33,9 @@ $T$, $V$ üzerinde bir operatör olsun ve $\dim V = n$ olsun.
 3. $v, Tv, \dots, T^n v$ olan $n + 1$ vektör bağımlıdır, yani en az biri sıfırdan farklı $c_k$ katsayıları için $\sum_{k=0}^{n} c_k T^k v = 0$ olur. O zaman $f = \sum c_k x^k$ sıfırdan farklı bir polinomdur ve $f \cdot v = 0$ olur. Bir burulma modülünün rankı, @thm:snf-uniqueness içindeki rankın tekliği gereğince $0$'dır.
 :::
 
+::: lean prop:canf-submodules-invariant
+:::
+
 Madde 3'ün ispatı Cayley-Hamilton teoremini kullanmaz. @sec:canf-cayley-hamilton bu teoremi yapı teoreminden yeniden ispatlar, bu yüzden teorem araçlar arasında yer almamalıdır.
 
 Bir modülün sıfırlayanı, her elemanı sıfırlayan halka elemanlarının idealidir (@sec:modh-torsion). $V_T$ için bu, eski bir tanıdıktır.
@@ -40,6 +46,9 @@ $\operatorname{Ann}(V_T) = (m_T)$ olur; burada $m_T$, $T$'nin minimal polinomudu
 
 ::: proof
 Bir $f$ polinomu ancak ve ancak her $v$ için $f(T) v = 0$, yani $f(T) = 0$ ise $\operatorname{Ann}(V_T)$ içindedir. @thm:minp-minimal-polynomial gereğince bu $f$ polinomları $m_T$'nin katlarıdır. Aynı biçimde ancak ve ancak $m_{T,v} \mid f$ ise $f \cdot v = 0$ olur.
+:::
+
+::: lean prop:canf-annihilator-minpoly
 :::
 
 Yani A2'deki minimal polinom, Bölüm 8'deki sıfırlayandır ve bir vektörün minimal polinomu, bir elemanın sıfırlayanıdır. @prop:modh-cyclic gereğince $F[x]\,v$ devirli alt modülü $F[x]/(m_{T,v})$ ile izomorftur. $F[x]/(f)$ bölüm halkasının $F$ üzerindeki boyutu, kalanlı bölme gereğince $\deg f$ olur. Dolayısıyla @thm:rcf-cyclic-companion içindeki gibi $\dim Z(v) = \deg m_{T,v}$ olur.

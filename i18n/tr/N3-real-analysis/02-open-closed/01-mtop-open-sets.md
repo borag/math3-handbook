@@ -1,7 +1,7 @@
 ---
 title: Açık kümeler
 source: content/N3-real-analysis/02-open-closed/01-mtop-open-sets.md
-source_hash: "4cb23773"
+source_hash: "6e2f7341"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bu bölümde $(X, d)$ bir metrik uzaydır ve yuvarlar, @def:ms-ball içindeki $B
 
 ::: definition def:mtop-open-set (Açık küme)
 Her $x \in U$ için $B(x, r) \subseteq U$ olacak şekilde bir $r > 0$ yarıçapı varsa, $U \subseteq X$ kümesine $X$'in bir **açık küme**si (open set) denir. Bu durumda $U$'ya $X$'te **açık** da deriz.
+:::
+
+::: lean def:mtop-open-set
 :::
 
 Yarıçap noktaya bağlı olabilir. $\mathbb{R}$'de $(0, 1)$ aralığı açıktır: $x \in (0, 1)$ için $r = \min(x, 1 - x)$ yarıçapı işe yarar. $[0, 1)$ aralığı açık değildir, çünkü $0$ noktası etrafındaki her $(-r, r)$ yuvarı negatif sayılar içerir. “Her $x \in U$ için” ifadesi boş kümeyi de açık yapar, çünkü boş kümede denetlenecek nokta yoktur.
@@ -22,6 +25,9 @@ Her $x \in X$ ve $r > 0$ için $B(x, r)$ yuvarı bir açık kümedir.
 $y \in B(x, r)$ olsun ve $s = r - d(x, y)$ diyelim. Bu sayı pozitiftir. $z \in B(y, s)$ için üçgen eşitsizliği şunu verir:
 $$ d(x, z) \le d(x, y) + d(y, z) < d(x, y) + s = r , $$
 yani $z \in B(x, r)$. Böylece $B(y, s) \subseteq B(x, r)$ olur (@fig:mtop-ball-is-open).
+:::
+
+::: lean prop:mtop-ball-open
 :::
 
 ::: figure fig:mtop-ball-is-open {fig=n3-mtop-ball-is-open width=0.5}
@@ -40,6 +46,9 @@ $s = r - d(x, y)$ olmak üzere $B(y, s)$ yuvarı, $B(x, r)$ yuvarının içinde 
 
 ::: proof
 Birinci madde için: boş kümenin noktası yoktur ve $X$'in her yuvarı $X$'in içinde kalır. İkinci madde için: $x$, $U_i$ açık kümelerinden oluşan bir ailenin birleşiminde olsun. O zaman bir $i$ için $x \in U_i$ olur ve bir $B(x, r)$ yuvarı $U_i$'nin içinde kalır, dolayısıyla birleşimin içinde kalır. Üçüncü madde için: $x$, $U_1 \cap \dots \cap U_n$ kümesinde olsun. Her $k$ için $B(x, r_k) \subseteq U_k$ olacak şekilde bir $r_k > 0$ vardır. $r = \min(r_1, \dots, r_n)$ yarıçapı pozitiftir ve $B(x, r)$ her $U_k$'nin içinde kalır.
+:::
+
+::: lean thm:mtop-open-set-algebra
 :::
 
 “Sonlu” sözü önemlidir, çünkü sonsuz sayıda yarıçapın minimumu 0 olabilir. $\mathbb{R}$'de $(-1/n, 1/n)$ açık aralıklarının kesişimi $\{0\}$'dır ve bu küme açık değildir. Madde 2'ye göre açık yuvarların her birleşimi açıktır. Tersine, her $U$ açık kümesi yuvarların birleşimidir: her $x \in U$ için $B(x, r_x) \subseteq U$ olan bir yuvar seçin, $U$ bu yuvarların birleşimidir.

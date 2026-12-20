@@ -1,7 +1,7 @@
 ---
 title: Bağlantılılığı kullanmak
 source: content/N3-real-analysis/06-connectedness/06-mcon-uses.md
-source_hash: "a348e392"
+source_hash: "db357cbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Bağlantılılık topolojik bir özelliktir, bu yüzden iki uzayın homeomorf ol
 $X$ bağlantılı bir metrik uzay olsun. $X \setminus \{ p \}$ bağlantılı değilse $p \in X$ noktasına $X$'in **kesim noktası** (cut point) denir.
 :::
 
+::: lean def:mcon-cut-point
+:::
+
 ::: proposition prop:mcon-cut-points (Homeomorfizmalar kesim noktalarını korur)
 $h \colon X \to Y$ bir homeomorfizma olsun ve $p \in X$ alalım. O zaman $X \setminus \{ p \}$ ile $Y \setminus \{ h(p) \}$ homeomorftur ve aynı sayıda bileşenleri vardır. Özel olarak, $X$ bağlantılıysa $p$, ancak ve ancak $h(p)$, $Y$'nin bir kesim noktası ise $X$'in bir kesim noktasıdır.
 :::
 
 ::: proof
 $h$'nin $X \setminus \{ p \}$ üzerindeki kısıtlaması, $Y \setminus \{ h(p) \}$ üzerine sürekli ve birebir örten bir dönüşümdür. Tersi, $h^{-1}$'in kısıtlamasıdır ve o da süreklidir. Yani iki uzay homeomorftur. Bir $g$ homeomorfizması her $C$ bileşenini bir bileşenin üzerine gönderir: @thm:mcon-image gereğince $g(C)$ bağlantılıdır, bu yüzden bir $D$ bileşeninin içinde kalır. $g^{-1}(D)$ ise $C$'yi içeren bağlantılı bir kümedir, bu yüzden $C$'ye eşittir. Böylece $g$, iki uzayın bileşenleri arasında birebir örten bir dönüşüm verir.
+:::
+
+::: lean prop:mcon-cut-points
 :::
 
 $X \setminus \{ p \}$ uzayının bileşen sayısı, $p$ noktasının bir homeomorfizmanın koruduğu bir özelliğidir. Yani homeomorf iki uzayda, her $k$ için, çıkarıldığında $k$ bileşen bırakan noktaların sayısı aynıdır.
@@ -71,6 +77,9 @@ $X$ bağlantılı, $Y$ tümüyle bağlantısız olsun. Her sürekli $f \colon X 
 
 ::: proof
 @thm:mcon-image gereğince $f(X)$ bağlantılıdır. $Y$'nin bağlantılı bir alt kümesi tek bir bileşenin içinde kalır ve bu bileşen bir noktadır. Yani $f(X)$ en çok bir noktadan oluşur.
+:::
+
+::: lean prop:mcon-constant
 :::
 
 Böylece yalnızca rasyonel değerler alan sürekli bir $f \colon \mathbb{R} \to \mathbb{R}$ fonksiyonu sabittir, çünkü değerleri $\mathbb{Q}$'nun bağlantılı bir alt kümesini oluşturur. Aynısı bir aralıktan Cantor kümesine ya da $\mathbb{Q}_p$'ye giden sürekli dönüşümler için de geçerlidir.

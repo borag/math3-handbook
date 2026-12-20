@@ -1,7 +1,7 @@
 ---
 title: Gradyan teoremi
 source: content/N2-multivariable-calculus/12-line-integrals/04-li-gradient.md
-source_hash: "8e5fc7ab"
+source_hash: "2b19ae4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Aralığın uçlarında $\boldsymbol{\gamma}$'nın türevi tek taraflıdır, $g$
 Şimdi $\boldsymbol{\gamma}$ parçalı pürüzsüz olsun ve bölüntüsü $t_0 < t_1 < \dots < t_k$ olsun. İlk durumu her parçaya uygulayın ve toplayın:
 $$ \int_{\boldsymbol{\gamma}} \nabla f \cdot d\mathbf{r} = \sum_{i=1}^k \big( f(\boldsymbol{\gamma}(t_i)) - f(\boldsymbol{\gamma}(t_{i-1})) \big) = f(\boldsymbol{\gamma}(t_k)) - f(\boldsymbol{\gamma}(t_0)) . $$
 Toplam teleskop gibi sadeleşir: her iç değer bir kez eklenir ve bir kez çıkarılır. $\boldsymbol{\gamma}$ kapalıysa iki uç eşittir ve sonuç 0'dır.
+:::
+
+::: lean thm:gradient-theorem
 :::
 
 @fig:li-gradient-contours teoremin iş başında olduğunu gösteriyor. Gradyan, $f$'nin düzey eğrilerine diktir ve daha büyük değerlere doğru yönelir. Bir eğri her kısa sürede $\nabla f \cdot \boldsymbol{\gamma}' \, dt$ kazanır. Bu, $f$'nin o kısa parça boyunca değişimidir. Toplam kazanç, $f$'nin başlangıçtan sona değişimidir ve aradaki yola bağlı değildir.

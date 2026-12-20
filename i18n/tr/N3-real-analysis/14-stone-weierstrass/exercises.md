@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/14-stone-weierstrass/exercises.md
-source_hash: "3a30b439"
+source_hash: "739a84db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -139,4 +139,7 @@ Mathlib'de `polynomialFunctions s`, bir `s` kümesi üzerindeki sürekli fonksiy
 2. `polynomialFunctions (Set.Icc (0 : ℝ) 1)` kümesinin kapanışı bütün uzaydır.
 
 Birinci madde için `exists_polynomial_near_of_continuousOn` kullanın. 2. madde için, @thm:sw-stone-weierstrass içindeki gibi, `ContinuousMap.subalgebra_topologicalClosure_eq_top_of_separatesPoints` ve `polynomialFunctions_separatesPoints` kullanın.
+:::
+
+::: lean exr:sw-lean
 :::

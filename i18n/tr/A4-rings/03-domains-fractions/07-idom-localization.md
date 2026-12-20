@@ -1,7 +1,7 @@
 ---
 title: Kesirler halkaları
 source: content/A4-rings/03-domains-fractions/07-idom-localization.md
-source_hash: "39af859b"
+source_hash: "e3114017"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Paydaların kümesi çarpımlar altında kapalı olmalıdır, çünkü $\frac{a}
 
 ::: definition def:idom-multiplicative-set (Çarpımsal küme)
 $R$ değişmeli bir halka olsun. $1 \in S$ olan ve $S$'deki her $s$ ve $t$ için $st \in S$ olan bir $S \subseteq R$ alt kümesine $R$'nin bir **çarpımsal küme**si (multiplicative set) denir.
+:::
+
+::: lean def:idom-multiplicative-set
 :::
 
 ::: example ex:idom-multiplicative-sets (Çarpımsal kümeler)
@@ -33,6 +36,9 @@ $R$ bir tamlık bölgesi ve $S$, $R$'nin $0 \notin S$ olan bir çarpımsal küme
 $$ S^{-1}R = \Big\{ \frac{a}{s} : a \in R, \ s \in S \Big\} \subseteq \operatorname{Frac} R . $$
 :::
 
+::: lean def:idom-ring-of-fractions
+:::
+
 ::: proposition prop:idom-ring-of-fractions (Kesirler halkaları halkadır)
 $S^{-1}R$ kümesi, $\operatorname{Frac} R$ cisminin $R$'yi içeren bir alt halkasıdır ve $S$'nin her elemanı $S^{-1}R$'nin bir tersinir elemanıdır.
 :::
@@ -41,6 +47,9 @@ $S^{-1}R$ kümesi, $\operatorname{Frac} R$ cisminin $R$'yi içeren bir alt halka
 Küme $1 = 1/1$'i ve $R$'deki her $a$ için $a = a/1$'i içerir. $S^{-1}R$ içindeki $a/s$ ve $b/t$ için
 $$ \frac{a}{s} - \frac{b}{t} = \frac{at - bs}{st}, \qquad \frac{a}{s} \cdot \frac{b}{t} = \frac{ab}{st} , $$
 ve $st \in S$ olur. Böylece @prop:rng-subring-test gereğince $S^{-1}R$ bir alt halkadır. $S$'deki her $s$ için $1/s$ elemanı $S^{-1}R$ içindedir ve $s \cdot (1/s) = 1$.
+:::
+
+::: lean prop:idom-ring-of-fractions
 :::
 
 Kesirler halkası, bir cismin alt halkası olduğu için bir tamlık bölgesidir. Kesirler cismi yine $\operatorname{Frac} R$'dir, çünkü $b \neq 0$ olan her $a/b$, $S^{-1}R$ içinde $a$ ile $b$'nin oranıdır.
@@ -75,6 +84,9 @@ $p$ bir asal olsun. $\mathbb{Z}_{(p)}$'nin tersinir elemanları, $p \nmid a$ ola
 
 ::: proof
 $p \nmid a$ ise $b/a$, $\mathbb{Z}_{(p)}$ içindedir ve $a/b$'nin tersidir. $p \mid a$ ve $p \nmid e$ için $(a/b)(c/e) = 1$ ise $ac = be$ olur, yani $p$, $be$'yi böler ve Öklid lemmasına göre $p \mid b$ ya da $p \mid e$ olur. Bu yanlıştır. Demek ki tersinir olmayan elemanlar, $0$ ve @eq:idom-zp-form içinde $k \geq 1$ olan elemanlardır; bunlar $M = p\mathbb{Z}_{(p)}$ kümesini oluşturur. Bu küme bir esas idealdir. $I \neq \mathbb{Z}_{(p)}$ olan bir ideal tersinir eleman içermez, bu yüzden $I \subseteq M$. Dolayısıyla $M$ maksimaldir ve bütün halkadan farklı her ideal $M$ içindedir. Yani $M$ tek maksimal idealdir.
+:::
+
+::: lean prop:idom-local
 :::
 
 Tek bir maksimal ideali olan değişmeli halkaya yerel halka denir. A7'nin göstereceği gibi, $R_P$ yerelleştirmesi her zaman yereldir ve maksimal ideali $P R_P$'dir. @exr:idom-zp-ideals, $\mathbb{Z}_{(p)}$'nin ideallerinin şu zinciri oluşturduğunu gösterir:

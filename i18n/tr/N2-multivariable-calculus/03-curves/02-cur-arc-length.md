@@ -1,7 +1,7 @@
 ---
 title: Yay uzunluğu
 source: content/N2-multivariable-calculus/03-curves/02-cur-arc-length.md
-source_hash: "e1e0628e"
+source_hash: "224b40c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ bir eğri olsun ve $a < c <
 
 ::: proof
 $[a, c]$ aralığının bir $P_1$ bölüntüsü ile $[c, b]$ aralığının bir $P_2$ bölüntüsü birlikte, $\ell(\boldsymbol{\gamma}, P) = \ell(\boldsymbol{\gamma}, P_1) + \ell(\boldsymbol{\gamma}, P_2)$ olan, $[a, b]$ aralığının bir $P$ bölüntüsünü oluşturur. Önce $P_1$ üzerinden, sonra $P_2$ üzerinden supremum alırız ve $[a, b]$ üzerindeki uzunluğun en az bu toplam kadar olduğunu buluruz. Öbür eşitsizlik için $[a, b]$ aralığının bir $P$ bölüntüsü alalım ve ona $c$ noktasını ekleyelim. Bu işlem çokgeni kısaltmaz ve yeni bölüntü, $[a, c]$ aralığının bir $P_1$ bölüntüsüne ve $[c, b]$ aralığının bir $P_2$ bölüntüsüne ayrılır. Böylece $\ell(\boldsymbol{\gamma}, P)$ en çok iki uzunluğun toplamı kadardır ve supremumu da öyledir.
+:::
+
+::: lean prop:cur-length-additive
 :::
 
 ## Pürüzsüz bir eğrinin uzunluğu

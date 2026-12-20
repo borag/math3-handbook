@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.24pt" height="153.89pt" viewBox="0 0 310.24 153.89">
 <!-- figure d1-monty-hall from figs/D1/d1-monty-hall.py, function monty; fig:monty-hall -->
-<metadata id="m3-figure">{"name": "d1-monty-hall", "source": "figs/D1/d1-monty-hall.py", "function": "monty", "labels": ["fig:monty-hall"], "sha256": "bad0846b4c3eb9db98ed1e9efed321570fddf24b2ce3e87cba579e0faf54d08b", "alt": "A tree that grows to the right. From the root, three edges with 1/3 go to 'car behind 1', 'car behind 2' and 'car behind 3'. From car behind 1, edges with 1/2 go to 'host opens 2' and 'host opens 3', each a leaf of probability 1/6 where staying wins. From car behind 2, an edge with 1 goes to 'host opens 3'; from car behind 3, an edge with 1 goes to 'host opens 2'. These two leaves have probability 1/3 each, and switching wins there."}</metadata>
+<metadata id="m3-figure">{"name": "d1-monty-hall", "source": "figs/D1/d1-monty-hall.py", "function": "monty", "labels": ["fig:monty-hall"], "sha256": "8e903d64eee84bab2153b96d49c34f98c08ac3b2c4b8db35255804ea1a9e6886", "alt": "A tree that grows to the right. From the root, three edges with 1/3 go to 'car behind 1', 'car behind 2' and 'car behind 3'. From car behind 1, edges with 1/2 go to 'host opens 2' and 'host opens 3', each a leaf of probability 1/6 where staying wins. From car behind 2, an edge with 1 goes to 'host opens 3'; from car behind 3, an edge with 1 goes to 'host opens 2'. These two leaves have probability 1/3 each, and switching wins there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,14 +143,14 @@
 <use xlink:href="#glyph-0-1" x="45.231" y="113.184"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="77.727" y="139.248"/>
-<use xlink:href="#glyph-1-1" x="81.36" y="139.248"/>
-<use xlink:href="#glyph-1-0" x="84.318" y="139.248"/>
-<use xlink:href="#glyph-1-2" x="87.951" y="139.248"/>
-<use xlink:href="#glyph-1-0" x="91.871" y="139.248"/>
+<use xlink:href="#glyph-1-0" x="93.607" y="140.266"/>
+<use xlink:href="#glyph-1-1" x="97.241" y="140.266"/>
+<use xlink:href="#glyph-1-0" x="100.198" y="140.266"/>
+<use xlink:href="#glyph-1-2" x="103.832" y="140.266"/>
+<use xlink:href="#glyph-1-0" x="107.752" y="140.266"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="97.492" y="139.248"/>
+<use xlink:href="#glyph-1-5" x="113.373" y="140.266"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="130.94" y="19.917"/>

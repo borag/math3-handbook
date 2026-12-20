@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/12-bounded-variation/exercises.md
-source_hash: "bbe6ecd7"
+source_hash: "01ae463d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ Mathlib'de `f` fonksiyonunun bir `s` kümesi üzerindeki değişimi, $[0, \infty
 3. $[a, b]$ üzerinde Lipschitz olan bir fonksiyon, $[a, b]$ üzerinde sınırlı değişimlidir.
 
 `MonotoneOn.locallyBoundedVariationOn`, `MonotoneOn.eVariationOn_eq` ve `LipschitzOnWith.locallyBoundedVariationOn` ile `LocallyBoundedVariationOn` tanımını kullanın.
+:::
+
+::: lean exr:bv-lean
 :::
 
 ::: exercise exr:bv-jordan-minimal {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Karakteristik
 source: content/A4-rings/03-domains-fractions/03-idom-characteristic.md
-source_hash: "7cb4c2dd"
+source_hash: "1a6e8ebe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Bir tamlık bölgesinin karakteristiği $0$ ya da bir asal sayıdır.
 $R$, $n = \operatorname{char} R > 0$ olan bir tamlık bölgesi olsun. $R$ içinde $1 \neq 0$ olduğundan $n \neq 1$ olur. $1 \leq a, b \leq n$ olan $a$, $b$ tam sayıları için $n = ab$ olsun. O zaman $(a \cdot 1)(b \cdot 1) = (ab) \cdot 1 = 0$ olur, bu yüzden $a \cdot 1 = 0$ ya da $b \cdot 1 = 0$ olur. $n$'nin seçimi gereğince bu, $a = n$ ya da $b = n$ demektir. Yani $n$'nin $1$ ve $n$ dışında böleni yoktur ve $n$ asaldır.
 :::
 
+::: lean thm:idom-characteristic
+:::
+
 İkinci bir ispat $\chi$'nin görüntüsünü kullanır. Görüntü, $R$ tamlık bölgesinin bir alt halkasıdır, bu yüzden bir tamlık bölgesidir ve $\mathbb{Z}/n$ ile izomorftur. O zaman @thm:rquo-prime-maximal gereğince $(n)$, $\mathbb{Z}$'nin bir asal idealidir, bu yüzden $n = 0$ ya da $n$ asaldır. A2'deki cisimler için ispat birinci ispattır. O ispat tersleri yalnızca bir cismin sıfır böleni olmadığını göstermek için kullanır.
 
 Teorem, $\mathbb{Z}/6$'nın gösterdiği gibi, sıfır bölenleri olan halkalar için geçerli değildir. Karşıtı da geçerli değildir: $\mathbb{Z}/5 \times \mathbb{Z}/5$ halkasının karakteristiği $5$ asalıdır ama $(1, 0)(0, 1) = (0, 0)$.
@@ -61,6 +64,9 @@ Sonlu bir $R$ tamlık bölgesi, bir $p$ asalı için karakteristiği $p$ olan bi
 
 ::: proof
 @thm:idom-finite-domain-field gereğince $R$ bir cisimdir. @pit:idom-char-not-size gereğince karakteristiği pozitiftir, bu yüzden @thm:idom-characteristic gereğince bir $p$ asalıdır. $\mathbb{F}_p$ üzerinde $k$ boyutlu bir vektör uzayı olarak $R$'nin $p^k$ elemanı vardır.
+:::
+
+::: lean cor:idom-finite-domain-size
 :::
 
 Yani $6$ ya da $10$ elemanlı bir tamlık bölgesi yoktur. A2, bir $F$ cisminin en küçük alt cismine [[prime-field|asal cisim]] der (@def:fld-prime-field). Karakteristik $p$ ise bu $\mathbb{F}_p$, karakteristik $0$ ise $\mathbb{Q}$'dur. Karakteristiği $0$ olan bir $R$ tamlık bölgesi $\mathbb{Z}$'nin bir kopyasını içerir ama $\mathbb{Q}$'yu içermesi gerekmez: $\mathbb{Z}$ bir örnektir. @sec:idom-universal, böyle bir $R$'nin kesirler cisminin $\mathbb{Q}$'yu içerdiğini gösterir.

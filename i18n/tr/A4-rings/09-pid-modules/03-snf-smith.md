@@ -1,7 +1,7 @@
 ---
 title: Smith normal biçimi
 source: content/A4-rings/09-pid-modules/03-snf-smith.md
-source_hash: "c2599f85"
+source_hash: "9423adb0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $R$ bir esas ideal bölgesi olsun. $a \mid b$ ifadesinin, bir $c \in R$ için $b
 ::: definition def:snf-smith-form (Smith normal biçimi)
 $R$ üzerinde $n \times k$ boyutlu bir $D$ matrisinde $i \neq j$ için $d_{ij} = 0$ ise ve $m = \min(n, k)$ olmak üzere $d_1 = d_{11}, \dots, d_m = d_{mm}$ köşegen elemanları şu koşulu sağlıyorsa $D$ matrisi **esas ideal bölgesi üzerinde Smith normal biçimi**ndedir (Smith normal form over a PID):
 $$ d_1 \mid d_2 \mid \dots \mid d_m . $$
+:::
+
+::: lean def:snf-smith-form
 :::
 
 $0$ yalnızca $0$'ı böldüğü için köşegenin sıfır elemanları en sona gelir. Yani $D = \operatorname{diag}(d_1, \dots, d_r, 0, \dots, 0)$ olur ve $d_1, \dots, d_r$ sıfırdan farklıdır. $r$ sayısına $D$'nin *rankı* deriz. Her $d_i$, $i$. satırı bir $u_i$ tersinir elemanıyla çarparak, ilişkili bir $u_i d_i$ elemanıyla değiştirilebilir. $\mathbb{Z}$ üzerinde $d_i$'leri pozitif yaparız ve A3'teki @def:fab-smith-form biçimini elde ederiz. $F[x]$ üzerinde onları monik yaparız ve A2'deki @def:rcf-smith-form biçimini elde ederiz.
@@ -28,6 +31,9 @@ $$ U = \begin{pmatrix} s & t \\ -b/g & a/g \end{pmatrix} \quad \text{için} \qua
 
 ::: proof
 $g$, $a$ ile $b$'yi böldüğü için $a/g$ ve $b/g$ elemanları $R$ içindedir. O zaman $\det U = s \cdot a/g + t \cdot b/g = (sa + tb)/g = 1$ olur. $U(a, b)$'nin ilk bileşeni $sa + tb = g$, ikincisi $-ba/g + ab/g = 0$'dır.
+:::
+
+::: lean lem:snf-bezout-step
 :::
 
 $U$'yu bir matrisin $i$ ve $j$ satırlarında kullanmak için birim matrisi alın ve $U$'nun elemanlarını $(i, i)$, $(i, j)$, $(j, i)$ ve $(j, j)$ yerlerine koyun. Sonucun determinantı $1$'dir, dolayısıyla tersinirdir. Soldan onunla çarpmak, $i$ ve $j$ satırlarını $s \cdot \text{satır } i + t \cdot \text{satır } j$ ve $-b/g \cdot \text{satır } i + a/g \cdot \text{satır } j$ bileşimleriyle değiştirir. Sütunlarda, $(a \ \ b)$ satırını $(g \ \ 0)$'a gönderen $U$'nun devriğiyle sağdan çarparız. @fig:snf-bezout-step, $\mathbb{Z}$ üzerinde bir Bézout adımı gösteriyor.

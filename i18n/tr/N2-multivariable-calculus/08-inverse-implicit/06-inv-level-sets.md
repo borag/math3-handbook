@@ -1,7 +1,7 @@
 ---
 title: Düzey kümeleri ve teğet uzaylar
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "735066fd"
+source_hash: "512147a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\{\mathbf{x} : \mathbf{F}(\mathbf{x}) = \mathbf{c}\}$ düzey kümesi, küre gib
 
 ::: definition def:regular-value (Regüler nokta ve regüler değer)
 $U \subseteq \mathbb{R}^n$ açık olsun ve $\mathbf{F} \colon U \to \mathbb{R}^m$, $m \le n$ olmak üzere $C^1$ sınıfından olsun. $D\mathbf{F}(\mathbf{x})$ matrisinin rankı $m$ ise $U$'nun $\mathbf{x}$ noktasına $\mathbf{F}$'nin **regüler nokta**sı (regular point) denir. $U$'nun $\mathbf{F}(\mathbf{x}) = \mathbf{c}$ olan her $\mathbf{x}$ noktası bir regüler nokta ise $\mathbb{R}^m$'nin $\mathbf{c}$ vektörüne $\mathbf{F}$'nin **regüler değer**i (regular value) denir. $\mathbf{F}(\mathbf{a}) = \mathbf{c}$ ve $\mathbf{a}$ bir regüler nokta ise $\mathbf{c}$'ye $\mathbf{a}$ yakınında bir regüler değer deriz.
+:::
+
+::: lean def:regular-value
 :::
 
 $m$ rankı, bir $m \times n$ matrisin olabilecek en büyük rankıdır. Bu, $D\mathbf{F}(\mathbf{x})$ matrisinin $m$ satırının, yani $F_1, \dots, F_m$ bileşenlerinin gradyanlarının doğrusal bağımsız olması demektir. Tek bir fonksiyon için, yani $m = 1$ iken, bir nokta $\nabla F(\mathbf{x}) \ne \mathbf{0}$ olduğunda regülerdir. Bu yüzden regüler olmayan noktalar Bölüm 7'deki kritik noktalardır (@def:critical-point). $\mathbf{F}$'nin almadığı bir değer, kontrol edilecek bir şey olmadığı için bir regüler değerdir.

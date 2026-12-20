@@ -1,7 +1,7 @@
 ---
 title: Modüller
 source: content/A4-rings/08-modules/01-modh-modules.md
-source_hash: "fb4e3157"
+source_hash: "ca0ed92a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $R$ değişmeli bir halka olsun. $(r, m) \mapsto rm$ diye yazılan bir $R \times
 4. $1m = m$.
 :::
 
+::: lean def:modh-module
+:::
+
 Bunlar, cismin yerine bir halka konmuş bir vektör uzayının aksiyomlarıdır. $R$'nin elemanları *skalerler*dir. İşaret kuralları, vektör uzaylarında olduğu gibi, aksiyomlardan çıkar.
 
 ::: proposition prop:modh-signs (İşaret kuralları)
@@ -27,6 +30,9 @@ Bir $R$-modül $M$ içinde, bütün $r \in R$ ve $m \in M$ için: $0m = 0$, $r0 
 
 ::: proof
 2. aksiyomdan $0m = (0 + 0)m = 0m + 0m$ olur ve iki yana $-(0m)$ eklemek $0m = 0$ verir. Aynı biçimde 1. aksiyom $r0 = r0 + r0$ verir, yani $r0 = 0$. Sonra $rm + (-r)m = (r + (-r))m = 0m = 0$ olur, bu yüzden $(-r)m = -(rm)$. $r = 1$ alın ve 4. aksiyomu kullanın: $(-1)m = -m$ bulunur.
+:::
+
+::: lean prop:modh-signs
 :::
 
 ## Örnekler
@@ -49,6 +55,9 @@ Her $A$ değişmeli grubu, yukarıdaki gibi $na$ ile bir $\mathbb{Z}$-modüldür
 Dört aksiyom, katlar için geçerli yasalardır: $A$ değişmeli olduğu için $n(a + b) = na + nb$, ayrıca $(n + k)a = na + ka$, $(nk)a = n(ka)$ ve $1a = a$. Teklik için $(n, a) \mapsto n * a$ başka böyle bir çarpım olsun. 4. ve 2. aksiyom $1 * a = a$ ve $(n + 1) * a = n * a + a$ verir, bu yüzden tümevarımla $n \geq 0$ için $n * a = na$ olur. @prop:modh-signs gereğince $(-n) * a = -(n * a) = -(na)$, dolayısıyla her $n$ için $n * a = na$ olur.
 :::
 
+::: lean prop:modh-abelian-z
+:::
+
 Demek ki bir $\mathbb{Z}$-modül bir değişmeli gruptan başka bir şey değildir. Bu bölümün modüller hakkında ispatladığı her şey değişmeli gruplar için de geçerlidir ve A3, Bölüm 8, Bölüm 9'un $R = \mathbb{Z}$ durumudur.
 
 Üçüncü aile A2, Bölüm 7'den gelir. $T$, bir $F$ cismi üzerindeki $V$ vektör uzayında bir doğrusal operatör olsun. Bir $f \in F[x]$ polinomu için $f \cdot v = f(T) v$ koyun. Bu, $V$'yi $V_T$ diye yazılan bir $F[x]$-modül yapar (@def:rcf-module-of-operator). Aksiyomlar geçerlidir, çünkü $(fg)(T) = f(T) g(T)$ ve $(f + g)(T) = f(T) + g(T)$. Sabitler skaler olarak etki eder ve $x$, $T$ olarak etki eder.
@@ -69,6 +78,9 @@ $V_T$ modülü, $V$ vektör uzayından daha fazla yapıya sahiptir. Sonraki kıs
 $M$ ve $N$ birer $R$-modül olsun. Bir $\varphi: M \to N$ dönüşümü
 $$ \varphi(m + m') = \varphi(m) + \varphi(m') \quad\text{ve}\quad \varphi(rm) = r \varphi(m) $$
 koşullarını bütün $m, m' \in M$ ve $r \in R$ için sağlıyorsa $\varphi$ dönüşümüne **modül homomorfizması** (module homomorphism) ya da $R$-doğrusal dönüşüm denir. Birebir örten bir homomorfizma bir *izomorfizma*dır ve $M \cong N$ yazılışı böyle bir izomorfizmanın var olduğunu söyler.
+:::
+
+::: lean def:modh-homomorphism
 :::
 
 Bir izomorfizmanın tersi, doğrusal dönüşümlerdekiyle aynı kısa ispatla, bir homomorfizmadır. Homomorfizmaların bileşkesi bir homomorfizmadır.

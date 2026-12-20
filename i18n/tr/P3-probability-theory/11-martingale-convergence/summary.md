@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/11-martingale-convergence/summary.md
-source_hash: "b43b95d5"
+source_hash: "cffceade"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,20 +16,23 @@ reviewed_by: ""
 
 ## Semboller
 
-| sembol | anlam |
-| --- | --- |
-| $R_n$, $B_n$, $M_n$ | Pólya torbasındaki kırmızı ve mavi top sayıları ile kırmızı oranı |
-| $\beta_{r,b}$ | $r$ ve $b$ parametreli beta yoğunluğu |
-| $\Theta$ | dağılımı $\beta_{r,b}$ olan rastgele yanlılık |
-| $U_n[a, b]$ | $n$ anına kadar $[a, b]$ aralığının yukarı geçiş sayısı |
-| $\sigma_j$, $\tau_j$ | $j$-inci alım satımın başladığı ve bittiği anlar |
-| $H_k$, $(H \cdot X)_n$ | $k$ anındaki pozisyon ve alım satımların kazancı |
-| $X_\infty$ | bir martingalin hemen hemen kesin limiti |
-| $\mathcal{F}_\infty$ | $\sigma\big(\bigcup_n \mathcal{F}_n\big)$ σ-cebiri |
-| $\mathcal{G}_n$, $\mathcal{G}_\infty$ | azalan bir σ-cebir dizisi ve bunların kesişimi |
-| $\mathcal{D}_n$ | uzunluğu $2^{-n}$ olan dyadik aralıkların σ-cebiri |
-| $Z_n$, $m$ | bir dallanma sürecinin büyüklüğü ve ortalama çocuk sayısı |
-| $W_n$ | normlanmış dallanma süreci $Z_n / m^n$ |
-| $L_n$ | ilk $n$ koordinatın olabilirlik oranı |
-| $\xi_k$ | $g_k(X_k)$ biçiminde, ortalaması $1$ olan, $\ge 0$ bağımsız çarpanlar |
-| $\rho_k$ | $\mathbb{E}\sqrt{\xi_k}$ ortalaması ya da $\int \sqrt{g_k} \, d\mu_k$ |
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $R_n$ | Pólya torbasındaki kırmızı top sayısı | @sec:mconv-polya |
+| $B_n$ | Pólya torbasındaki mavi top sayısı | @sec:mconv-zero-one |
+| $M_n$ | Pólya torbasındaki kırmızı topların oranı | @sec:mconv-polya |
+| $\beta_{r,b}$ | $r$ ve $b$ parametreli beta yoğunluğu | @sec:mconv-polya |
+| $\Theta$ | dağılımı $\beta_{r,b}$ olan rastgele yanlılık | @sec:mconv-polya |
+| $U_n[a, b]$ | $n$ anına kadar $[a, b]$ aralığının yukarı geçiş sayısı | @sec:mconv-upcrossings |
+| $\sigma_j$, $\tau_j$ | $j$-inci alım satımın başladığı ve bittiği anlar | @sec:mconv-upcrossings |
+| $H_k$, $(H \cdot X)_n$ | $k$ anındaki pozisyon ve alım satımların kazancı | @sec:mconv-upcrossings |
+| $X_\infty$ | bir martingalin hemen hemen kesin limiti | @sec:mconv-doob |
+| $\mathcal{F}_\infty$ | $\sigma\big(\bigcup_n \mathcal{F}_n\big)$ σ-cebiri | @sec:mconv-levy-upward |
+| $\mathcal{G}_n$ | azalan bir σ-cebir dizisi | @sec:mconv-backward |
+| $\mathcal{G}_\infty$ | $\mathcal{G}_n$ σ-cebirlerinin kesişimi | @sec:mconv-backward |
+| $\mathcal{D}_n$ | uzunluğu $2^{-n}$ olan dyadik aralıkların σ-cebiri | @sec:mconv-levy-upward |
+| $Z_n$, $m$ | bir dallanma sürecinin büyüklüğü ve ortalama çocuk sayısı | @sec:mconv-doob |
+| $W_n$ | normlanmış dallanma süreci $Z_n / m^n$ | @sec:mconv-doob |
+| $L_n$ | ilk $n$ koordinatın olabilirlik oranı | @sec:mconv-likelihood |
+| $\xi_k$ | $g_k(X_k)$ biçiminde, ortalaması $1$ olan, $\ge 0$ bağımsız çarpanlar | @sec:mconv-likelihood |
+| $\rho_k$ | $\mathbb{E}\sqrt{\xi_k}$ ortalaması ya da $\int \sqrt{g_k} \, d\mu_k$ | @sec:mconv-likelihood |

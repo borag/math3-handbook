@@ -1,7 +1,7 @@
 ---
 title: İçeriği sıfır olan kümeler
 source: content/N2-multivariable-calculus/10-multiple-integrals/03-mult-content.md
-source_hash: "7244f480"
+source_hash: "90e4761b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ $$ \int_{D_1 \cup D_2} f = \int_{D_1} f + \int_{D_2} f . $$
 $D_1 \cup D_2$'nin her sınır noktası $D_1$'in ya da $D_2$'nin bir sınır noktasıdır, bu yüzden $\partial(D_1 \cup D_2)$, içeriği sıfır olan $\partial D_1 \cup \partial D_2$ içinde kalır. $D = D_1 \cup D_2$ olsun. $D$'yi içeren bir $Q$ kutusu üzerinde şu eşitlik geçerlidir:
 $$ f_D = f_{D_1} + f_{D_2} - f_{D_1 \cap D_2} . $$
 Son fonksiyon sınırlıdır ve içeriği sıfır olan $D_1 \cap D_2$ kümesinin dışında sıfırdır. @thm:mult-integrable-content-zero teoreminden sonraki açıklama gereğince bu fonksiyon integrallenebilirdir ve integrali 0'dır. Kural, @thm:mult-integral-properties teoreminin 1. maddesinden çıkar.
+:::
+
+::: lean prop:volume-additive
 :::
 
 Demek ki yalnızca bir eğri boyunca kesişen iki bölgenin alanları, beklendiği gibi toplanır. Köşegeniyle kesilen bir kare iki üçgendir ve her birinin alanı karenin alanının yarısıdır.

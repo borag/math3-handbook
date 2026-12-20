@@ -1,7 +1,7 @@
 ---
 title: Artan zincir koşulu
 source: content/A4-rings/11-noetherian-rings/01-noeth-acc.md
-source_hash: "cb603c3f"
+source_hash: "6e5e9d2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $M$ bir $R$-modülü olsun. Alt modüllerin bir *artan zinciri*, $M$'nin alt mod
 
 ::: definition def:noeth-acc (Artan zincir koşulu)
 $M$'nin alt modüllerinin her artan zinciri duruyorsa, $R$-modülü $M$ **artan zincir koşulu**nu (ascending chain condition) sağlar. $R$ halkası, $R$-modülü olarak bu koşulu sağlıyorsa, yani $R$'nin ideallerinin her artan zinciri duruyorsa, halka da bu koşulu sağlar.
+:::
+
+::: lean def:noeth-acc
 :::
 
 Bölüm 4, koşulu esas ideal bölgeleri için ispatladı (@lem:ufd-ascending-principal). İspat zincirin birleşimini aldı ve onun üretecini kullandı. Her alt modül sonlu üreteçli olduğunda aynı fikir işe yarar ve tersi de doğrudur. Koşulun üçüncü biçimi maksimal elemanlardan söz eder: alt modüllerin bir $\mathcal{S}$ kümesinin bir $N$ elemanına, $\mathcal{S}$'nin hiçbir elemanı $N$'yi kesin olarak kapsamıyorsa $\mathcal{S}$'de *maksimal* denir.
@@ -34,14 +37,23 @@ Bir $R$-modülü $M$ için aşağıdakiler denktir.
 3'ten 1 çıkar. $N_1 \subseteq N_2 \subseteq \cdots$ bir zincir ve $N$ de birleşimi olsun. Birleşim bir alt modüldür: $N$'nin iki elemanı bir $N_k$ ve $N_l$ içinde bulunur, yani ikisi de $N_{\max(k, l)}$ içindedir. Toplamları ve katları da öyledir. 3'e göre $N$, sonlu sayıda $m_1, \dots, m_r$ elemanıyla üretilir. Her $m_i$ bir $N_{k_i}$ içinde bulunur. $n$, $k_i$ sayılarının en büyüğü olsun. O zaman bütün $m_i$ elemanları $N_n$ içindedir. Bu yüzden $m \geq n$ için $N \subseteq N_n \subseteq N_m \subseteq N$ olur ve zincir $n$'de durur.
 :::
 
+::: lean thm:noeth-equivalent
+:::
+
 İlk adım $N_2, N_3, \dots$ elemanlarını birbiri ardına seçer, yani sonsuz bir seçim dizisi kurar. Bu, kitabın kabul ettiği F3'teki bağımlı seçim aksiyomunu kullanır. Üçüncü adım, bir üreteç yerine $r$ üreteç alınmış @lem:ufd-ascending-principal ispatıdır.
 
 ::: definition def:noeth-noetherian-module (Noether modülü)
 Bir $R$-modülü, @thm:noeth-equivalent içindeki üç koşulu sağlıyorsa bir **Noether modülü**dür (Noetherian module).
 :::
 
+::: lean def:noeth-noetherian-module
+:::
+
 ::: definition def:noeth-noetherian-ring (Noether halkası)
 Bir $R$ halkası, kendi üzerinde bir Noether modülü ise bir **Noether halkası**dır (Noetherian ring). Aynı anlama gelen ifadeler şunlardır: $R$'nin ideallerinin her artan zinciri durur, ya da boş olmayan her ideal kümesinin bir maksimal elemanı vardır, ya da $R$'nin her ideali sonlu üreteçlidir.
+:::
+
+::: lean def:noeth-noetherian-ring
 :::
 
 Üçüncü biçim, en sık test ettiğimiz biçimdir. İkinci biçim, ispatlarda en sık kullandığımız biçimdir. Bir tümevarımın yerini alır: her idealin bir özelliği olduğunu ispatlamak için, bu özelliği taşımayan idealler arasında maksimal olan bir ideal alınır ve bir çelişkiye ulaşılır. Bu akıl yürütmeye *Noether tümevarımı* denir.
@@ -54,6 +66,9 @@ Her cisim ve her esas ideal bölgesi bir Noether halkasıdır. $\mathbb{Z}$, bir
 
 ::: proof
 Bir esas ideal bölgesinde her idealin tek bir üreteci vardır, bu yüzden 3. biçim geçerlidir. Bir cismin yalnızca $0$ ve $(1)$ idealleri vardır ve cisim bir esas ideal bölgesidir. $\mathbb{Z}$, $F[x]$ ve $\mathbb{Z}[i]$ Öklid bölgesidir (Bölüm 4), dolayısıyla esas ideal bölgesidir (@thm:ufd-euclidean-pid). $\mathbb{Z}/n$ halkasının yalnızca sonlu sayıda ideali vardır, bu yüzden her zincir durur.
+:::
+
+::: lean prop:noeth-pid
 :::
 
 $n$ asal değilse $\mathbb{Z}/n$ halkası bir tamlık bölgesi değildir ama yine de Noether halkasıdır. Aynı gerekçeyle her sonlu halka bir Noether halkasıdır.

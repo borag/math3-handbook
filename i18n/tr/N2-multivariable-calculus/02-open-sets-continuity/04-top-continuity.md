@@ -1,7 +1,7 @@
 ---
 title: Limitler ve süreklilik
 source: content/N2-multivariable-calculus/02-open-sets-continuity/04-top-continuity.md
-source_hash: "f498c1d5"
+source_hash: "11eceb4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ N1'deki dizisel ölçütün (@thm:sequential-criterion) ispatı, normlarla kelim
 
 ::: proposition prop:top-sequential-criterion ($\mathbb{R}^n$ içinde dizisel ölçüt)
 $\mathbf{f} \colon D \to \mathbb{R}^m$ fonksiyonu ancak ve ancak $D$ içindeki, $\mathbf{x}_k \to \mathbf{a}$ koşulunu sağlayan her $(\mathbf{x}_k)$ dizisi için $\mathbf{f}(\mathbf{x}_k) \to \mathbf{f}(\mathbf{a})$ ise $\mathbf{a} \in D$ noktasında süreklidir. Aynı biçimde, ancak ve ancak $D \setminus \{\mathbf{a}\}$ içinde $\mathbf{a}$'ya yakınsayan her dizi için $\mathbf{f}(\mathbf{x}_k) \to \mathbf{L}$ ise $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{L}$ olur.
+:::
+
+::: lean prop:top-sequential-criterion
 :::
 
 ::: proposition prop:top-continuity-rules (Sürekli fonksiyonlar oluşturmak)

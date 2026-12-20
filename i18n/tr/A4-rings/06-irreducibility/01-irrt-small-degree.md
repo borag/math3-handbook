@@ -1,7 +1,7 @@
 ---
 title: Küçük dereceli polinomlar
 source: content/A4-rings/06-irreducibility/01-irrt-small-degree.md
-source_hash: "d65bde72"
+source_hash: "e4b32e7d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $F$ bir cisim olsun ve $f \in F[x]$ polinomunun derecesi 2 ya da 3 olsun. O zama
 $f$ polinomunun $F$ içinde bir $c$ kökü olsun. Çarpan teoremi (@prop:pring-factor-theorem) gereğince $f = (x - c)q$ olur ve $q$ polinomunun derecesi $\deg f - 1 \geq 1$ olur. Böylece $f$, daha küçük dereceli iki polinomun çarpımıdır ve $f$ indirgenebilirdir.
 
 Tersine, $1 \leq \deg g$ ve $1 \leq \deg h$ olmak üzere $f = gh$ olsun. Dereceler toplamı 2 ya da 3 eder, bu yüzden çarpanlardan biri birinci derecedendir; bu çarpan $g$ olsun. O zaman $a \neq 0$ olmak üzere $g = ax + b$ olur ve $c = -b/a$, $g$ polinomunun köküdür. Böylece $f(c) = g(c) h(c) = 0$ olur ve $f$ polinomunun bir kökü vardır.
+:::
+
+::: lean thm:irrt-degree-three
 :::
 
 İspat yalnızca şunu kullanır: derecesi en çok 3 olan bir polinomun çarpanlara ayrılışında birinci dereceden bir çarpan vardır. Dördüncü derecede çarpanların dereceleri 2 ve 2 olabilir ve kök araması onları görmez.

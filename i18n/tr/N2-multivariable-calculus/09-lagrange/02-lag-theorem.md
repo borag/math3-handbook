@@ -1,7 +1,7 @@
 ---
 title: Lagrange teoremi
 source: content/N2-multivariable-calculus/09-lagrange/02-lag-theorem.md
-source_hash: "b34cadab"
+source_hash: "1c4de0bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \partial_i f(\mathbf{a}) + \partial_n f(\mathbf{a}) \, \partial_i \varphi(\ma
 $\lambda = \partial_n f(\mathbf{a}) / \partial_n g(\mathbf{a})$ olsun. O zaman $\partial_n f(\mathbf{a}) = \lambda \, \partial_n g(\mathbf{a})$ olur. $i < n$ için son gösterilen eşitlik ve @eq:lag-implicit-slope şunu verir:
 $$ \partial_i f(\mathbf{a}) = -\partial_n f(\mathbf{a}) \, \partial_i \varphi(\mathbf{b}) = -\lambda \, \partial_n g(\mathbf{a}) \, \partial_i \varphi(\mathbf{b}) = \lambda \, \partial_i g(\mathbf{a}) . $$
 Böylece $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$ olur. $\nabla g(\mathbf{a}) \ne \mathbf{0}$ olduğundan $\lambda$ sayısı tektir.
+:::
+
+::: lean thm:lagrange-one-constraint
 :::
 
 ::: definition def:lagrange-multiplier (Lagrange çarpanı ve Lagrange fonksiyonu)

@@ -1,7 +1,7 @@
 ---
 title: Frenet çatısı ve burulma
 source: content/N2-multivariable-calculus/03-curves/05-cur-frenet.md
-source_hash: "79eb099c"
+source_hash: "5d9a4941"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ \mathbf{T}' = \kappa \mathbf{N} , \qquad \mathbf{N}' = -\kappa \mathbf{T} + \
 Birinci denklem $\mathbf{N}$'nin tanımıdır, üçüncüsü $\tau$'nun tanımıdır. İkinci denklem için $\mathbf{N}'$ vektörünü ortonormal tabanda yazarız: $\mathbf{N}' = (\mathbf{N}' \cdot \mathbf{T})\mathbf{T} + (\mathbf{N}' \cdot \mathbf{N})\mathbf{N} + (\mathbf{N}' \cdot \mathbf{B})\mathbf{B}$. Sabit olan $\mathbf{N} \cdot \mathbf{T} = 0$, $\mathbf{N} \cdot \mathbf{N} = 1$ ve $\mathbf{N} \cdot \mathbf{B} = 0$ çarpımlarının türevini alırız:
 $$ \mathbf{N}' \cdot \mathbf{T} = -\mathbf{N} \cdot \mathbf{T}' = -\kappa , \qquad \mathbf{N}' \cdot \mathbf{N} = 0 , \qquad \mathbf{N}' \cdot \mathbf{B} = -\mathbf{N} \cdot \mathbf{B}' = \tau . $$
 Bunlar aranan üç katsayıdır.
+:::
+
+::: lean thm:frenet-equations
 :::
 
 Matris biçiminde bu denklemler, çatının ters simetrik bir matrisle döndüğünü söyler:

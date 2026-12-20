@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N3-real-analysis/02-open-closed/exercises.md
-source_hash: "3d03ea71"
+source_hash: "42081b8c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Gerçek $x$ ve $y$ için $d(x, y) = |\arctan x - \arctan y|$ olsun.
 
 ::: exercise exr:mtop-closed-lean {level=2 lean=true}
 Mathlib'de `IsClosed s`, bir metrik uzayın `s` kümesinin kapalı olduğunu söyler. `Filter.Tendsto x Filter.atTop (nhds a)` ise `x` dizisinin `a`'ya yakınsadığını söyler. Lean'de `Metric.closedBall a r` kümesinin kapalı olduğunu ispatlayın. Ayrıca `s` kapalı ve her `n` için `x n ∈ s` ise ve `x` dizisi `a`'ya yakınsıyorsa `a ∈ s` olduğunu ispatlayın.
+:::
+
+::: lean exr:mtop-closed-lean
 :::
 
 ::: exercise exr:mtop-binary-compute {level=2 compute=true}

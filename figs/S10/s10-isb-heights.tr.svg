@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.63pt" height="192.17pt" viewBox="0 0 185.63 192.17">
 <!-- figure s10-isb-heights from figs/S10/s10-isb-heights.py, function heights; fig:isb-heights -->
-<metadata id="m3-figure">{"name": "s10-isb-heights", "source": "figs/S10/s10-isb-heights.py", "function": "heights", "labels": ["fig:isb-heights"], "sha256": "f312516d0b604de2b48d096559f0970dc82cef03f2da080df501fa8fb0910db6", "alt": "A vertical scale of heights from -12 to 15 metres, with 0 at sea level. A dot at 12 is marked gull and a dot at -9 is marked fish. A brace beside the scale from -9 to 12 is marked 21 m."}</metadata>
+<metadata id="m3-figure">{"name": "s10-isb-heights", "source": "figs/S10/s10-isb-heights.py", "function": "heights", "labels": ["fig:isb-heights"], "sha256": "e0b10a99153fef0c07be9af63442bd699aa580a9b0c8aa4b4bd34f78ef48352f", "alt": "A vertical scale of heights from -12 to 15 metres, with 0 at sea level. A dot at 12 is marked gull and a dot at -9 is marked fish. A brace beside the scale from -9 to 12 is marked 21 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,6 +126,7 @@
 <use xlink:href="#glyph-0-2" x="31.245" y="123.938"/>
 <use xlink:href="#glyph-0-5" x="36.388" y="123.938"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 40.57 100.36 L 35.89 100.36 C 35.34 100.36 34.9 100.81 34.9 101.36 L 34.9 107.27 C 34.9 107.82 35.34 108.26 35.89 108.26 L 40.57 108.26 C 41.12 108.26 41.57 107.82 41.57 107.27 L 41.57 101.36 C 41.57 100.81 41.12 100.36 40.57 100.36 Z M 40.57 100.36 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="36.388" y="106.692"/>
 </g>

@@ -1,7 +1,7 @@
 ---
 title: Birkaç değişken
 source: content/A4-rings/05-polynomial-rings/03-pring-several.md
-source_hash: "7181a343"
+source_hash: "6d3cfb3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $R$ bir tamlık bölgesi olsun. O zaman $R[x_1, \dots, x_n]$ bir tamlık bölges
 $n$ üzerinden tümevarımla. $n = 1$ durumu @prop:pring-degree ve @prop:pring-units ile gelir. $R[x_1, \dots, x_n]$ halkası, $R[x_1, \dots, x_{n-1}]$ üzerinde $x_n$ değişkenli polinom halkasıdır ve tümevarım gereğince bu halka, tersinir elemanları $R$'nin tersinir elemanları olan bir tamlık bölgesidir. $n = 1$ durumunu bu halkaya uygulamak iddiayı verir.
 :::
 
+::: lean prop:pring-several-domain
+:::
+
 Bir tamlık bölgesi üzerinde bir çarpımın toplam derecesi, toplam derecelerin toplamıdır. $f = f_d + (\text{daha düşük toplam dereceli terimler})$ yazın; burada $f_d$, $d = \deg f$ olmak üzere toplam derecesi $d$ olan terimlerin toplamıdır. $g$ için de $g_e$ ile aynısını yapın. $fg$ içinde toplam derecesi $d + e$ olan terimler $f_d g_e$'dir ve $R[x, y]$ bir tamlık bölgesi olduğundan $f_d g_e \neq 0$ olur.
 
 ## Esas olmayan bir ideal
@@ -50,6 +53,9 @@ $F$ bir cisim olsun. $F[x, y]$ halkasının $(x, y)$ ideali, sabit terimi $0$ ol
 $(x, y)$ idealinin her $xg + yh$ elemanının sabit terimi $0$'dır. Tersine, sabit terimi $0$ olan bir polinomda her tek terimlinin bir çarpanı $x$ ya da $y$'dir. Bu yüzden polinom $(x, y)$ içindedir. Bu küme, $F$ üzerine örten olan $(0, 0)$ noktasındaki değer alma dönüşümünün çekirdeğidir. Böylece $F[x, y]/(x, y) \cong F$ bir cisimdir ve @thm:rquo-prime-maximal gereğince $(x, y)$ maksimaldir.
 
 $(x, y) = (h)$ olsun. O zaman $h$, $x$'i böler; $x = hk$ olsun. Toplam dereceler $\deg h + \deg k = 1$ verir. $\deg h = 0$ ise $h$ sıfırdan farklı bir sabittir, yani tersinirdir ve $(h) = F[x, y]$ olur. Ama $1$'in sabit terimi $1$'dir, bu yüzden $1 \notin (x, y)$ olur. $\deg h = 1$ ise $k$ sıfırdan farklı bir sabittir ve $h = k^{-1}x$ olur. O zaman $h$, $y$'yi böler; $y = k^{-1}x \, l$ olsun. $x = 0$ koyun: bu, $F[y]$ içinde $y = 0$ verir ve bu yanlıştır. Demek ki böyle bir $h$ yoktur.
+:::
+
+::: lean prop:pring-not-principal
 :::
 
 @fig:pring-not-principal içindeki resim, $(x, y)$ idealini tek terimliler resminde gösteriyor. $(0, 0)$ köşesi dışındaki her nokta idealin bir tek terimlisidir. $x$'in katları $i = 0$ ekseninin sağındaki sütunları, $y$'nin katları $j = 0$ ekseninin üstündeki satırları doldurur ve iki küme birlikte geri kalanı kaplar. $(x)$ esas ideali yalnızca kaydırılmış tek bir çeyrek düzlem kopyasının tek terimlilerini içerir, $(y)$ de öyle. Hiçbir kopya iki ekseni birden kaplamaz.

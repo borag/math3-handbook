@@ -1,7 +1,7 @@
 ---
 title: Dikdörtgen için Green teoremi
 source: content/N2-multivariable-calculus/13-green/01-green-rectangle.md
-source_hash: "02589e71"
+source_hash: "36011d03"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $\mathbf{F} = (-y, x)$ için $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$ bul
 ::: theorem thm:green-rectangle (Dikdörtgen için Green teoremi)
 $R = [a, b] \times [c, d]$ olsun, $U$, $R$'yi içeren bir açık küme olsun ve $\mathbf{F} = (P, Q)$, $U$ üzerinde $C^1$ sınıfından bir vektör alanı olsun. O zaman şu eşitlik sağlanır:
 $$ \int_{\partial R} P \, dx + Q \, dy = \iint_R \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$ {#eq:green-formula}
+:::
+
+::: lean thm:green-rectangle
 :::
 
 @eq:green-formula ile verilen formül **Green teoremi**dir (Green's theorem). Bunu burada bir dikdörtgen için ispatlıyoruz ve sonraki kısımlarda diğer bölgelere genişletiyoruz. @fig:green-rectangle içindeki resim dört kenarı ve ispatın fikrini gösteriyor.

@@ -1,7 +1,7 @@
 ---
 title: Birim yuvarın biçimi
 source: content/N7-functional-analysis/01-banach-spaces/05-bsp-convexity.md
-source_hash: "d74c967a"
+source_hash: "e65cdd4d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,10 @@ $$ \Big\lVert \frac{f + g}{2} \Big\rVert_p^q + \Big\lVert \frac{f - g}{2} \Big\r
 ve aynı adımlar $\delta = 1 - (1 - (\varepsilon/2)^q)^{1/q}$ değerini verir.
 :::
 
+::: example ex:bsp-delta-numbers ($\varepsilon = 1$ için $\delta$ sayısı)
+$\varepsilon = 1$ alın. $L^2(\mu)$ içinde @ex:bsp-l2-uniformly-convex örneği $\delta = 1 - \sqrt3/2 \approx 0.134$ verir. $L^4(\mu)$ içinde yukarıdaki ispat $\delta = 1 - (15/16)^{1/4} \approx 0.0160$ verir; bu daha küçüktür ama yine pozitiftir. $\ell^4$ uzayının $e_1$ ve $e_2$ birim vektörleri için $\lVert e_1 - e_2 \rVert_4 = 2^{1/4} \ge 1$ ve $\lVert \frac12 (e_1 + e_2) \rVert_4 = 2^{-3/4} \approx 0.595$ olur; bu değer $1 - \delta$'nın çok altındadır. $\ell^1$ içinde hiçbir $\delta > 0$ işe yaramaz. $x = e_1$ ve $y = \frac12 (e_1 + e_2)$ birim vektörleri için $\lVert x - y \rVert_1 = 1$ olur ve orta noktaları $(\frac34, \frac14, 0, \ldots)$'ın normu $1$'dir.
+:::
+
 ## En yakın noktalar
 
 ::: theorem thm:bsp-nearest-point (En yakın noktalar)
@@ -65,10 +69,14 @@ $C$ yerine $C - x$ alın; o zaman $x = 0$ olur. $d = \inf_{z \in C} \lVert z \rV
 3. $c' \in C$ de $\lVert c' \rVert = d$ koşulunu sağlıyor ve $c' \ne c$ ise, $c/d$ ve $c'/d$ vektörlerine uygulanan kesin dışbükeylik $\lVert \frac12 (c + c') \rVert < d$ verir, üstelik $\frac12 (c + c') \in C$ olur. Bu imkânsızdır, dolayısıyla $c$ tektir.
 :::
 
-$X$ bir Hilbert uzayı ise bu, @thm:lsp-projection teoreminin 1. maddesidir. Düzgün dışbükeylik olmadan teorem bozulur. Düzlemde $\lVert \cdot \rVert_1$ normuyla, $0 \le t \le 1$ için her $(t, t)$ noktası $(1, 0)$ noktasına $1$ uzaklıktadır ve bu yüzden bu noktaların her biri, $(1, 1)$ noktasından geçen doğru üzerinde $(1, 0)$ noktasına en yakın noktadır (@exr:bsp-l1-nearest).
+$X$ bir Hilbert uzayı ise bu, @thm:lsp-projection teoreminin 1. maddesidir. Düzgün dışbükeylik olmadan teorem bozulur. Düzlemde $\lVert \cdot \rVert_1$ normuyla, $0 \le t \le 1$ için her $(t, t)$ noktası $(1, 0)$ noktasına $1$ uzaklıktadır ve bu yüzden bu noktaların her biri, $(1, 1)$ noktasından geçen doğru üzerinde $(1, 0)$ noktasına en yakın noktadır (@exr:bsp-l1-nearest). $c_0$ içinde varlık bile bozulur.
+
+::: example ex:bsp-no-nearest ($c_0$ içinde en yakın nokta yok)
+$c_0$ içinde $\varphi(x) = \sum_{k \ge 1} 2^{-k} x_k$ ve $C = \{ x \in c_0 : \varphi(x) = 1 \}$ olsun. $|\varphi(x)| \le \lVert x \rVert_\infty$ olduğundan $\varphi$ sınırlıdır, $C$ de kapalı ve dışbükeydir. Her $x \in C$ için $\lVert x \rVert_\infty > 1$ olur. Gerçekten, $1 = \varphi(x) \le \sum_k 2^{-k} |x_k| \le \lVert x \rVert_\infty$ olur ve ikinci adımdaki eşitlik her $k$ için $|x_k| = \lVert x \rVert_\infty$ gerektirir. $x \ne 0$ ve $x_k \to 0$ olduğundan bu sağlanmaz. Ama ilk $n$ terimi $t_n = 1/(1 - 2^{-n})$, geri kalanı $0$ olan $x^{(n)}$ noktası $C$ içindedir ve $\lVert x^{(n)} \rVert_\infty = t_n \to 1$ olur. Demek ki $0$'ın $C$'ye uzaklığı $1$'dir ve $C$'nin hiçbir noktasında bu uzaklığa ulaşılmaz.
+:::
 
 ::: check chk:bsp-convexity
-1. Düzlemde $x = (1, 0)$ ve $y = (0, 1)$ için $\lVert \frac12 (x + y) \rVert_4$ değerini bulun ve onu $\lVert \frac12 (x + y) \rVert_1$ ile karşılaştırın.
-2. $\varepsilon = 1$ için $\ell^2$ ve $\ell^4$ içinde $\delta$ değerini bulun.
+1. Düzlemde $x = (1, 0)$ ve $y = (0, 1)$ için $\lVert \frac34 x + \frac14 y \rVert_4$ değerini bulun ve onu $\lVert \frac34 x + \frac14 y \rVert_1$ ile karşılaştırın.
+2. $\varepsilon = \frac12$ için $\ell^2$ ve $\ell^4$ içinde $\delta$ değerini bulun.
 3. @thm:bsp-nearest-point teoreminin ispatında hangi adım $C$'nin dışbükey olduğunu kullanır?
 :::

@@ -1,7 +1,7 @@
 ---
 title: n boyutta Gauss integralleri
 source: content/N2-multivariable-calculus/11-change-of-variables/06-cov-gaussian.md
-source_hash: "2c60e2cc"
+source_hash: "84307f72"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ B^{\mathsf{T}} A B = \Lambda^{-1/2} Q^{\mathsf{T}} Q \Lambda Q^{\mathsf{T}} Q
 bu yüzden $\mathbf{x} = B\mathbf{u}$ için $\mathbf{x} \cdot A\mathbf{x} = \mathbf{u} \cdot B^{\mathsf{T}} A B \mathbf{u} = \lVert \mathbf{u} \rVert^2$ buluruz. $Q$'nun determinantı $\pm 1$'dir, dolayısıyla $|\det B| = 1/\sqrt{\lambda_1 \cdots \lambda_n} = 1/\sqrt{\det A}$ olur. @thm:linear-change-volume gereğince şunu buluruz:
 $$ \int_{B(Q_a)} e^{-\mathbf{x} \cdot A\mathbf{x}} \, d\mathbf{x} = \frac{1}{\sqrt{\det A}} \int_{Q_a} e^{-\lVert \mathbf{u} \rVert^2} \, d\mathbf{u} . $$
 $B(Q_a)$ paralelyüzleri $a$ ile birlikte büyür ve $\mathbb{R}^n$'yi doldurur. Bunların her biri bir $Q_b$ küpünün içinde yer alır ve her $Q_b$ küpü bir $B(Q_a)$ içinde yer alır, çünkü $B$ ve $B^{-1}$ uzunlukları en çok $\lVert B \rVert$ ve $\lVert B^{-1} \rVert$ çarpanlarıyla değiştirir. Bu yüzden $a \to \infty$ iken sol taraf $\mathbb{R}^n$ üzerindeki integrale, sağ taraf ise @eq:cov-gauss-standard gereğince $\pi^{n/2} / \sqrt{\det A}$ değerine yakınsar.
+:::
+
+::: lean prop:gaussian-integral-rn
 :::
 
 @fig:cov-ellipse-area değişken değiştirmeyi $n = 2$ için gösteriyor. $\mathbf{x} \cdot A\mathbf{x}$ ifadesinin düzey kümeleri, eksenleri $A$'nın özvektörleri doğrultusunda olan elipslerdir. $B$ dönüşümü çemberleri bu elipslere gönderir ve $1/\sqrt{\det A}$ çarpanı, $\mathbf{x} \cdot A\mathbf{x} \le 1$ elipsinin alanının $\pi$'ye bölünmüş hâlidir.

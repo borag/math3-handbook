@@ -1,7 +1,7 @@
 ---
 title: Tam diziler
 source: content/A4-rings/08-modules/06-modh-exact.md
-source_hash: "245a5c7e"
+source_hash: "e565f5de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $0 \to \mathbb{Z} \to \mathbb{Z} \to \mathbb{Z}/3 \to 0$ kısa tam dizisi. Üstt
 $g s = \mathrm{id}_P$ olacak şekilde bir $s: P \to M$ homomorfizması varsa $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ kısa tam dizisine **parçalanan tam dizi** (split exact sequence) denir ve dizinin *parçalandığı* söylenir.
 :::
 
+::: lean def:modh-split
+:::
+
 ::: theorem thm:modh-split (Parçalanma lemması)
 $R$-modüllerinin bir $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ kısa tam dizisi için aşağıdakiler denktir.
 
@@ -48,6 +51,9 @@ $R$-modüllerinin bir $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ kısa 
 1'den 3 çıkar. $h(n, p) = f(n) + s(p)$ alın. Bu bir homomorfizmadır, $h(n, 0) = f(n)$ olur ve $gf = 0$ olduğundan $g h(n, p) = gf(n) + gs(p) = 0 + p = p$ olur. Birebirdir: $f(n) + s(p) = 0$ ise $g$ uygulayınca $p = 0$ bulunur, sonra $f(n) = 0$ olduğundan $n = 0$ olur. Örtendir: $m \in M$ için $p = g(m)$ alın. O zaman $g(m - s(p)) = p - p = 0$ olur. $M$ noktasındaki tamlık gereğince bir $n$ için $m - s(p) = f(n)$ olur ve $m = h(n, p)$ bulunur.
 
 2'den 3'ün çıkması @exr:modh-splitting-lemma alıştırmasıdır. Bu alıştırma $h^{-1}(m) = (r(m), g(m))$ dönüşümünü kurar.
+:::
+
+::: lean thm:modh-split
 :::
 
 Demek ki bir kısa tam dizi ancak ve ancak ortadaki modül, dönüşümlerle uyumlu bir biçimde iki ucun direkt toplamı ise parçalanır. O zaman $f(N)$, $M$'nin bir direkt toplam terimidir ve tümleyeni $s(P)$'dir.
@@ -70,6 +76,9 @@ $P$ serbest ise $0 \to N \to M \xrightarrow{g} P \to 0$ biçimindeki her kısa t
 
 ::: proof
 $(e_i)$, $P$'nin bir tabanı olsun. $g$ örten olduğundan $g(m_i) = e_i$ olacak şekilde $m_i \in M$ seçin. @thm:modh-free-universal gereğince $s(e_i) = m_i$ olan bir $s: P \to M$ homomorfizması vardır. O zaman $gs$ ve $\mathrm{id}_P$ tabanda çakışır, bu yüzden aynı teoremdeki teklik gereğince $gs = \mathrm{id}_P$ olur.
+:::
+
+::: lean prop:modh-free-splits
 :::
 
 Örneğin $\varphi: M \to \mathbb{Z}^k$ değişmeli gruplar arasında örten bir homomorfizma olsun. O zaman $M \cong \ker\varphi \oplus \mathbb{Z}^k$ olur. Bölüm 9, bir esas ideal bölgesi üzerindeki bir modülün serbest kısmını ayırmak için bunu kullanır.

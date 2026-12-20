@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/07-lindeberg-feller/summary.md
-source_hash: "c5e4dbf2"
+source_hash: "cc51a2f8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,16 +18,16 @@ reviewed_by: ""
 
 ## Semboller
 
-| sembol | anlam |
-| --- | --- |
-| $X_{n,k}$ | üçgensel bir dizinin $n$. satırının $k$. terimi |
-| $\sigma_{n,k}^2$ | $X_{n,k}$'nin varyansı |
-| $s_n$ | standartlaştırmadan önce bir toplamın yayılımı $\sqrt{\operatorname{Var} S_n}$ |
-| $L_n(\varepsilon)$ | Lindeberg toplamı |
-| $K_n$ | $n$ elemanlı rastgele bir permütasyonun devir sayısı |
-| $H_n$ | harmonik sayı $\sum_{k \le n} 1/k$ |
-| $\rho_n$ | standartlaştırılmış bir dizi için Lyapunov oranı $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ |
-| $N(\mu, \Sigma)$ | ortalaması $\mu$, kovaryansı $\Sigma$ olan Gauss vektörü |
-| $d_n$ | $\sup_x \lvert F_n(x) - \Phi(x) \rvert$ uzaklığı |
-| $h_T$, $\omega_T$ | düzleştirme yoğunluğu ve onun karakteristik fonksiyonu |
-| $c_\alpha$ | $\alpha \int_0^\infty (1 - \cos u) u^{-\alpha - 1} \, du$ sabiti |
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $X_{n,k}$ | üçgensel bir dizinin $n$. satırının $k$. terimi | @sec:lind-arrays |
+| $\sigma_{n,k}^2$ | $X_{n,k}$'nin varyansı | @sec:lind-arrays |
+| $s_n$ | standartlaştırmadan önce bir toplamın yayılımı $\sqrt{\operatorname{Var} S_n}$ | @sec:lind-arrays |
+| $L_n(\varepsilon)$ | Lindeberg toplamı | @sec:lind-condition |
+| $K_n$ | $n$ elemanlı rastgele bir permütasyonun devir sayısı | @sec:lind-arrays |
+| $H_n$ | harmonik sayı $\sum_{k \le n} 1/k$ | @sec:lind-arrays |
+| $\rho_n$ | standartlaştırılmış bir dizi için Lyapunov oranı $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ | @sec:lind-berry-esseen |
+| $N(\mu, \Sigma)$ | ortalaması $\mu$, kovaryansı $\Sigma$ olan Gauss vektörü | @sec:lind-multivariate |
+| $d_n$ | $\sup_x \lvert F_n(x) - \Phi(x) \rvert$ uzaklığı | @sec:lind-examples |
+| $h_T$, $\omega_T$ | düzleştirme yoğunluğu ve onun karakteristik fonksiyonu | @sec:lind-berry-esseen |
+| $c_\alpha$ | $\alpha \int_0^\infty (1 - \cos u) u^{-\alpha - 1} \, du$ sabiti | @sec:lind-stable |

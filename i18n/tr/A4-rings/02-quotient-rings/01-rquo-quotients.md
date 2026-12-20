@@ -1,7 +1,7 @@
 ---
 title: Bölüm halkaları
 source: content/A4-rings/02-quotient-rings/01-rquo-quotients.md
-source_hash: "8bde4fd2"
+source_hash: "14ba4b43"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,16 +28,25 @@ $ay$, $xb$ ve $xy$ terimleri $I$ içindedir, çünkü $I$ çarpımları iki yand
 Tersine, kuralın iyi tanımlı olduğunu varsayalım ve $x \in I$, $r \in R$ alalım. O zaman $x + I = 0 + I$ olur. Kural $(x + I)(r + I) = xr + I$ ve ayrıca $(0 + I)(r + I) = 0 + I$ verir, dolayısıyla $xr \in I$ olur. Aynı biçimde $(r + I)(x + I) = (r + I)(0 + I)$ eşitliği $rx \in I$ verir. Yani $I$ bir idealdir.
 :::
 
+::: lean prop:rquo-well-defined
+:::
+
 Bu ispat, A3'teki @prop:hom-quotient-group ispatıdır; yalnızca grup işleminin yerinde bir çarpım vardır. Orada normallik, yan kümelerin çarpımını iyi tanımlı yapıyordu. Burada @def:rng-ideal içindeki emme özelliği aynı işi görür.
 
 ::: definition def:rquo-quotient-ring (Bölüm halkası)
 $I$, $R$'nin bir ideali olsun. $a + I$ yan kümelerinin $R/I$ kümesine, $(a + I) + (b + I) = (a + b) + I$ toplamı ve @eq:rquo-product çarpımıyla birlikte $R$'nin $I$ idealine göre **bölüm halkası** (quotient ring) denir ve “$R$ modülo $I$” diye okunur. $\pi : R \to R/I$, $\pi(a) = a + I$ dönüşümüne bölüm dönüşümü denir.
 :::
 
+::: lean def:rquo-quotient-ring
+:::
+
 Halka aksiyomları $R/I$ içinde geçerlidir, çünkü temsilciler için geçerlidir: örneğin $(\bar a \bar b)\bar c = \overline{(ab)c} = \overline{a(bc)} = \bar a(\bar b \bar c)$. $R/I$'nin sıfırı $\bar 0 = I$, birim elemanı $\bar 1$'dir. $R$ değişmeliyse $R/I$ de değişmelidir. $\pi$ bölüm dönüşümü, işlemlerin tanımı gereği bir halka homomorfizmasıdır ve örtendir. Çekirdeği, $a + I = I$ olan $a$ elemanlarının kümesidir, yani $I$'dır. Böylece her ideal bir halka homomorfizmasının çekirdeğidir. @thm:rng-kernel-ideal ile birlikte bu, aşağıdaki sonucu verir.
 
 ::: proposition prop:rquo-ideals-kernels (İdealler çekirdeklerdir)
 $R$'nin bir alt kümesi, ancak ve ancak $R$'den çıkan bir [[ring-homomorphism|halka homomorfizmasının]] [[ring-kernel|çekirdeği]] ise bir idealdir.
+:::
+
+::: lean prop:rquo-ideals-kernels
 :::
 
 $R/R$ bölüm halkası sıfır halkasıdır ve $R/\{0\}$, $R$'nin bir kopyasıdır.

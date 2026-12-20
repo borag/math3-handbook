@@ -1,7 +1,7 @@
 ---
 title: Ortalama değer eşitsizliği
 source: content/N2-multivariable-calculus/05-chain-rule/04-chain-mvt.md
-source_hash: "3c692ac0"
+source_hash: "f6d37e54"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ \varphi(t) = \mathbf{v} \cdot \mathbf{f}(\mathbf{a} + t(\mathbf{b} - \mathbf{
 Bu, afin yolun, $\mathbf{f}$ dönüşümünün ve $\mathbf{y} \mapsto \mathbf{v} \cdot \mathbf{y}$ doğrusal fonksiyonunun bileşkesidir. @thm:chain-rule-rn gereğince bu fonksiyon türevlenebilirdir ve $\mathbf{x}_t = \mathbf{a} + t(\mathbf{b} - \mathbf{a})$ olmak üzere $\varphi'(t) = \mathbf{v} \cdot D\mathbf{f}(\mathbf{x}_t)(\mathbf{b} - \mathbf{a})$ olur. @thm:mean-value gereğince $\varphi(1) - \varphi(0) = \varphi'(\tau)$ olacak şekilde bir $\tau \in (0, 1)$ vardır. Sol taraf $\mathbf{v} \cdot \mathbf{v} = \lVert \mathbf{v} \rVert^2$ olur. Sağ tarafta Cauchy-Schwarz eşitsizliği ve @eq:rn-operator-inequality ile şunu elde ederiz:
 $$ \lVert \mathbf{v} \rVert^2 = \mathbf{v} \cdot D\mathbf{f}(\mathbf{x}_\tau)(\mathbf{b} - \mathbf{a}) \le \lVert \mathbf{v} \rVert \, \lVert D\mathbf{f}(\mathbf{x}_\tau) \rVert \, \lVert \mathbf{b} - \mathbf{a} \rVert \le \lVert \mathbf{v} \rVert \, M \, \lVert \mathbf{b} - \mathbf{a} \rVert . $$
 $\lVert \mathbf{v} \rVert > 0$ ile bölün.
+:::
+
+::: lean thm:mean-value-inequality
 :::
 
 $\mathbf{v}$'nin seçimi ispatın fikridir. $\mathbf{f}$'nin farklı yönlerdeki bütün bileşenleri arasında, $\mathbf{f}(\mathbf{b}) - \mathbf{f}(\mathbf{a})$ yönündeki bileşen değişimin tamamını taşır ve bu tek gerçek değerli fonksiyona N1 uygulanır. @ex:chain-circle-no-mvt örneğindeki çember için $\lVert \mathbf{f}'(t) \rVert = 1$ olur ve teorem $\lVert \mathbf{f}(t) - \mathbf{f}(s) \rVert \le |t - s|$ eşitsizliğini verir: bir kiriş, yayından uzun değildir.

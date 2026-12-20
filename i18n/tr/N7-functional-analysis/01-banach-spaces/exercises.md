@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N7-functional-analysis/01-banach-spaces/exercises.md
-source_hash: "42ab53ae"
+source_hash: "5721ea42"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,8 +40,9 @@ $\mathbf{1} = (1, 1, \ldots)$ ve ardından gelen $e_1, e_2, \ldots$ dizilerinin 
 ::: exercise exr:bsp-c-c0-norms {level=2}
 $T \colon c \to c_0$, @prop:bsp-c-c0 ispatındaki izomorfizma olsun.
 
-1. $\lVert T \rVert = 2$ ve $\lVert T^{-1} \rVert = 2$ olduğunu gösterin.
-2. $S$, $c$ uzayından $c_0$ uzayına herhangi bir izomorfizma olsun. $\lVert S \rVert \, \lVert S^{-1} \rVert > 1$ olduğunu gösterin.
+1. $a > 0$ için $L = \lim x_n$ olmak üzere $T_a x = (a L, x_1 - L, x_2 - L, \ldots)$ olsun; böylece $T_1 = T$ olur. $T_a$'nın $c$ uzayından $c_0$ üzerine, $\lVert T_a \rVert = \max(a, 2)$ ve $\lVert T_a^{-1} \rVert = 1 + 1/a$ olan bir izomorfizma olduğunu gösterin.
+2. $\lVert T_a \rVert \, \lVert T_a^{-1} \rVert \ge 3$ olduğunu ve eşitliğin $a = 2$ için sağlandığını gösterin. Buradan $d(c, c_0) \le 3$ sonucunu çıkarın.
+3. $S$, $c$ uzayından $c_0$ uzayına herhangi bir izomorfizma olsun. $\lVert S \rVert \, \lVert S^{-1} \rVert > 1$ olduğunu gösterin.
 :::
 
 ::: exercise exr:bsp-dist-c0 {level=2}
@@ -79,8 +80,8 @@ $\lVert \cdot \rVert_1$ normlu düzlemde, $(1, 1)$ noktasından geçen doğrunun
 Banach'ın tezi [@banach1922], gerçek bir vektör uzayının kurallarını, bir normu ve tamlığı aksiyom olarak alır. Sonra toplamsal ve sürekli işlemleri inceler. $X$ ve $Y$ normlu uzaylar olsun ve $F \colon X \to Y$ için bütün $x, y$ değerlerinde $F(x + y) = F(x) + F(y)$ olsun.
 
 1. Her rasyonel $r$ sayısı için $F(r x) = r F(x)$ olduğunu gösterin.
-2. $F$ sürekli ise $F$'nin doğrusal olduğunu gösterin.
-3. $\lVert x \rVert \le 1$ için $\lVert F(x) \rVert \le B$ ise $F$'nin sürekli olduğunu gösterin.
+2. $\lVert x \rVert \le 1$ için $\lVert F(x) \rVert \le B$ ise $F$'nin sürekli olduğunu gösterin.
+3. $F$ sürekli ise $F$'nin doğrusal olduğunu gösterin. Buradan, birim yuvarda sınırlı olan toplamsal bir dönüşümün sınırlı doğrusal bir dönüşüm olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:bsp-clarkson-1936 {level=4 source=clarkson1936}

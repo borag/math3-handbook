@@ -1,7 +1,7 @@
 ---
 title: Tamlık bölgelerinin kesirler cisimleri
 source: content/A4-rings/03-domains-fractions/05-idom-fractions.md
-source_hash: "fe2bcac6"
+source_hash: "6c43ad8e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $\sim$ bağıntısı, $R \times R^{*}$ üzerinde bir [[equivalence-relation|denk
 
 ::: proof
 Bağıntı yansıyandır, çünkü $ab = ba$. Simetriktir, çünkü $ad = bc$ eşitliğinden $cb = da$ çıkar. Geçişkenlik için $ad = bc$ ve $cf = de$ olsun. Birinci eşitliği $f$ ile çarpın ve ikinciyi kullanın: $adf = bcf = bde$. Buradan $d(af - be) = 0$ bulunur. $d \neq 0$ ve $R$ bir tamlık bölgesi olduğundan $af = be$ olur ve $(a, b) \sim (e, f)$ elde edilir.
+:::
+
+::: lean prop:idom-pairs-relation
 :::
 
 Bu, eşlik eden cildin ispatının kelimesi kelimesine aynısıdır. Halka kurallarının ötesindeki tek adım $d$'nin sadeleştirilmesidir. Bu adım olmadan bağıntı geçişken olmaz. $\mathbb{Z}/6$ içinde ikinci bileşeni sıfırdan farklı bütün ikililere izin verin. O zaman $1 \cdot 3 = 1 \cdot 3$ olduğundan $(1, 1) \sim (3, 3)$ olur ve $3 \cdot 1 = 3 \cdot 3 = 3$ olduğundan $(3, 3) \sim (3, 1)$ olur. Ama $1 \cdot 1 \neq 1 \cdot 3$ olduğundan $(1, 1) \not\sim (3, 1)$ olur. @fig:idom-pairs içindeki resim ikilileri iki durumda da gösterir.
@@ -43,6 +46,9 @@ Böylece $(a, b)$ ve $(a', b')$ için sonuçlar aynıdır. Aynı akıl yürütme
 $R$ bir tamlık bölgesi olsun. $a, b \in R$ ve $b \neq 0$ olmak üzere $a/b$ sınıflarının, @eq:idom-frac-ops işlemleriyle birlikte $\operatorname{Frac} R$ kümesine $R$'nin **kesirler cismi** (field of fractions) denir.
 :::
 
+::: lean def:idom-field-of-fractions
+:::
+
 ::: theorem thm:idom-fraction-field (Kesirler cismi bir cisimdir)
 $R$ bir tamlık bölgesi olsun.
 
@@ -55,6 +61,9 @@ $R$ bir tamlık bölgesi olsun.
 1. Değişmeli halkanın kuralları sınıflar için geçerlidir, çünkü her biri $a, b, c, d, e, f$ cinsinden ifadeler arasındaki bir özdeşliktir. Örneğin dağılma özelliğinin iki tarafı da, $b$ çarpanı $a/b = ac/bc$ ile sadeleştirildikten sonra $(acf + ade)/(bdf)$ ifadesine indirgenir. Kontroller, $\mathbb{Z}$ yerine $R$ alınarak @prop:rat-pair-field-ops içindeki kontrollerdir. Sonra $1 \cdot 1 \neq 0 \cdot 1$ olduğundan $1/1 \neq 0/1$ olur. $a/b \neq 0/1$ olsun. O zaman $a \neq 0$ olur, dolayısıyla $b/a$ bir sınıftır ve $(a/b)(b/a) = ab/ba = 1/1$ olur. Demek ki $\operatorname{Frac} R$ bir cisimdir.
 2. @eq:idom-frac-ops gereğince $a/1 + c/1 = (a + c)/1$ ve $(a/1)(c/1) = ac/1$ olur, ayrıca $\iota(1) = 1/1$ olur. $a/1 = 0/1$ ise $a \cdot 1 = 0 \cdot 1$ olur, yani $a = 0$. Böylece $\iota$'nın çekirdeği $0$'dır.
 3. $a/b = (a/1)(1/b)$ olur ve $1/b$, $b/1$'in tersidir.
+:::
+
+::: lean thm:idom-fraction-field
 :::
 
 Rasyonel sayılarda olduğu gibi $a$ ile $a/1$ özdeşleştirilir. O zaman $R$, $\operatorname{Frac} R$ içinde bir alt halkadır ve $a/b = ab^{-1}$ bu cisimde bir orandır.

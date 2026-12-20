@@ -1,7 +1,7 @@
 ---
 title: Halka homomorfizmaları
 source: content/A4-rings/01-rings-ideals/05-rng-homomorphisms.md
-source_hash: "1a61765f"
+source_hash: "676d28dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $5$ modülünde indirgeme her tam sayıyı kendi kalan sınıfına götürür ve
 ::: definition def:rng-homomorphism (Halka homomorfizması)
 $R$ ve $S$ iki halka olsun. Her $a, b \in R$ için şu koşulları sağlayan bir $\varphi : R \to S$ dönüşümüne **halka homomorfizması** (ring homomorphism) denir:
 $$ \varphi(a + b) = \varphi(a) + \varphi(b), \qquad \varphi(ab) = \varphi(a)\varphi(b), \qquad \varphi(1) = 1 . $$
+:::
+
+::: lean def:rng-homomorphism
 :::
 
 Birinci kural, $\varphi$'nin toplamsal gruplar arasında bir homomorfizma olduğunu söyler. Bu yüzden A3'e göre (@def:hom-homomorphism) $\varphi(0) = 0$ ve $\varphi(-a) = -\varphi(a)$ olur. Üçüncü kural, ilk ikisinden çıkmaz. $\mathbb{Z} \to \mathbb{Z} \times \mathbb{Z}$, $a \mapsto (a, 0)$ dönüşümü toplama ve çarpmaya saygı gösterir, ama $1$'i $(1, 0)$'a götürür ve bu, birim eleman $(1, 1)$ değildir. Bu dönüşümü halka homomorfizması saymayız.
@@ -50,12 +53,18 @@ Her $R$ halkası için $\mathbb{Z} \to R$ biçiminde tek bir halka homomorfizmas
 $\varphi : \mathbb{Z} \to R$ bir halka homomorfizması olsun. O zaman $\varphi(1) = 1$ olur, dolayısıyla $k \geq 1$ için $\varphi(k) = \varphi(1 + \dots + 1) = k \cdot 1$, ayrıca $\varphi(0) = 0$ ve $\varphi(-k) = -(k \cdot 1)$ olur. Yani en çok bir tane vardır. Tersine, $k \mapsto k \cdot 1$ dönüşümü, $(R, +)$ grubundaki katlar kurallarıyla toplamlara saygı gösterir. Dağılma özellikleri gereğince $(j \cdot 1)(k \cdot 1) = jk \cdot (1 \cdot 1) = jk \cdot 1$ olduğundan çarpımlara da saygı gösterir ve $1$'i $1$'e götürür.
 :::
 
+::: lean prop:rng-from-z
+:::
+
 $R = \mathbb{Z}/n$ için bu homomorfizma $n$ modülünde indirgemedir. $R = M_2(\mathbb{R})$ için $k$'yi $kI_2$ skaler matrisine götürür. Bölüm 3, bir halkanın karakteristiğini tanımlamak için bunun çekirdeğini kullanır.
 
 ## Çekirdek ve görüntü
 
 ::: definition def:rng-kernel (Halka homomorfizmasının çekirdeği)
 $\varphi : R \to S$ bir halka homomorfizması olsun. $\ker \varphi = \{a \in R : \varphi(a) = 0\}$ kümesine $\varphi$ **halka homomorfizmasının çekirdeği** (kernel of a ring homomorphism) denir. $\varphi$'nin görüntüsü ise $\operatorname{im} \varphi = \{\varphi(a) : a \in R\}$ kümesidir.
+:::
+
+::: lean def:rng-kernel
 :::
 
 Çekirdek, $\varphi$'nin toplamsal gruplar arasındaki bir homomorfizma olarak çekirdeğidir (@def:hom-kernel). Bu yüzden @prop:hom-injective-kernel gereğince $\varphi$ ancak ve ancak $\ker \varphi = \{0\}$ ise birebirdir. Görüntü, $S$'nin bir alt halkasıdır: $\varphi(1) = 1$'i içerir ve $\varphi(a) - \varphi(b) = \varphi(a - b)$ ile $\varphi(a)\varphi(b) = \varphi(ab)$ de içinde yer alır.
@@ -73,6 +82,9 @@ $\varphi : R \to S$ bir halka homomorfizması olsun. $\ker \varphi = \{a \in R :
 
 ::: definition def:rng-isomorphism (Halka izomorfizması)
 Birebir örten olan bir halka homomorfizmasına **halka izomorfizması** (ring isomorphism) denir. $R \to S$ biçiminde bir halka izomorfizması varsa $R$ ve $S$ halkalarına izomorf halkalar denir ve $R \cong S$ yazarız.
+:::
+
+::: lean def:rng-isomorphism
 :::
 
 Bir $\varphi$ halka izomorfizmasının ters dönüşümü de bir halka izomorfizmasıdır. Gerçekten, $x = \varphi(a)$ ve $y = \varphi(b)$ için $\varphi(ab) = xy$ olur, dolayısıyla $\varphi^{-1}(xy) = ab = \varphi^{-1}(x)\varphi^{-1}(y)$ elde edilir. Toplamlar için de aynıdır. İzomorf halkaların yapısı aynıdır: tersinir elemanlarının, sıfır bölenlerinin ve nilpotent elemanlarının sayıları aynıdır; bir sonraki kısım anlamında idealleri de aynıdır.

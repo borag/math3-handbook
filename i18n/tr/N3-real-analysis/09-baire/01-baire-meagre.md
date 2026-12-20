@@ -1,7 +1,7 @@
 ---
 title: Hiçbir yerde yoğun olmayan ve birinci kategoriden kümeler
 source: content/N3-real-analysis/09-baire/01-baire-meagre.md
-source_hash: "8d09e51b"
+source_hash: "843fa296"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm 2'deki iç ve kapanışı kullanırız (@def:mtop-interior, @def:mtop-cl
 
 ::: definition def:baire-nowhere-dense (Hiçbir yerde yoğun olmayan küme)
 $X$ bir metrik uzay olsun. Kapanışının içi boşsa, yani $\operatorname{int} \overline{A} = \varnothing$ ise, bir $A \subseteq X$ kümesine $X$'in bir **hiçbir yerde yoğun olmayan küme**si (nowhere dense set) denir; $A$ için $X$ içinde **hiçbir yerde yoğun olmayan** bir kümedir de denir.
+:::
+
+::: lean def:baire-nowhere-dense
 :::
 
 Ad, $A$'nın hiçbir yuvarda yoğun olmadığını söyler. $A$ bir $B(x, r)$ yuvarında yoğun olsaydı, yuvarın her noktası $\overline{A}$ içinde olurdu ve yuvar $\overline{A}$'nın içinde kalırdı. Sonraki sonuç, tanımın bu bölümün ispatlarında kullanılan biçimini verir.
@@ -30,6 +33,9 @@ $A$ ve $A'$, $X$ metrik uzayının alt kümeleri olsun.
 1. $\operatorname{int} \overline{A} = \varnothing$ olsun ve $U$ açık ve boş olmayan bir küme olsun. O zaman $U \not\subseteq \overline{A}$ olur, çünkü aksi hâlde $U \subseteq \operatorname{int} \overline{A}$ olurdu. Yani $V = U \setminus \overline{A}$ boş değildir. $V$, $U$ ile açık $X \setminus \overline{A}$ kümesinin kesişimi olarak açıktır ve $A$ ile kesişmez. Tersine, $U = \operatorname{int} \overline{A}$ boş olmasın ve $V \subseteq U$ açık ve boş olmayan bir küme olsun. Bir $x \in V$ noktası $\overline{A}$ içindedir ve açık $V$ kümesi $x$ çevresinde bir yuvar içerir, dolayısıyla $V$, $A$ ile kesişir. Yani böyle her $V$ kümesi $A$ ile kesişir.
 2. Bir $D$ kümesi ancak ve ancak boş olmayan her açık kümeyle kesişiyorsa yoğundur. $X \setminus \overline{A}$ kümesi, boş olmayan her $U$ açık kümesiyle ancak ve ancak böyle hiçbir $U$ kümesi $\overline{A}$ içinde kalmıyorsa, yani $\operatorname{int} \overline{A} = \varnothing$ ise kesişir.
 3. $U$ açık ve boş olmayan bir küme olsun. 1. madde gereğince $A$ ile kesişmeyen, boş olmayan açık bir $V \subseteq U$ vardır; sonra $A'$ ile kesişmeyen, boş olmayan açık bir $V' \subseteq V$ vardır. Böylece $V'$, $A \cup A'$ ile kesişmez. $A$ ile kesişmeyen her küme, $A$'nın bir alt kümesiyle de kesişmez.
+:::
+
+::: lean prop:baire-nowhere-dense-balls
 :::
 
 Tümevarımla, hiçbir yerde yoğun olmayan kümelerin sonlu bir birleşimi de hiçbir yerde yoğun olmayan bir kümedir. Aşağıda rasyonel sayıların gösterdiği gibi, sayılabilir bir birleşim böyle olmak zorunda değildir.
@@ -57,6 +63,9 @@ Rasyonel sayılar noktaların sayılabilir bir birleşimidir ve her nokta $\math
 $X$ bir metrik uzay olsun. Bir $M \subseteq X$ kümesi, $X$'in hiçbir yerde yoğun olmayan $A_n$ kümelerinin sayılabilir bir $M = \bigcup_{n \ge 1} A_n$ birleşimi ise $M$'ye $X$'in bir **birinci kategoriden küme**si (meagre set) denir; $M$ için $X$ içinde **birinci kategoriden**dir de denir.
 :::
 
+::: lean def:baire-meagre
+:::
+
 @prop:baire-nowhere-dense-balls önermesinin 3. maddesi gereğince, birinci kategoriden bir kümenin her alt kümesi de birinci kategoridendir. Birinci kategoriden kümelerin sayılabilir bir birleşimi de birinci kategoridendir, çünkü sayılabilir ailelerin sayılabilir bir birleşimi sayılabilir bir ailedir.
 
 ::: example ex:baire-meagre (Birinci kategoriden kümeler)
@@ -72,6 +81,9 @@ Küçük bir kümenin tümleyeni büyük bir kümedir.
 $X$ bir metrik uzay olsun. Tümleyeni $X \setminus R$, $X$ içinde birinci kategoriden ise bir $R \subseteq X$ kümesine $X$'in bir **rezidüel küme**si (residual set) denir; $R$ için $X$ içinde rezidüeldir de denir.
 :::
 
+::: lean def:baire-residual
+:::
+
 Bazı kitaplar rezidüel kümeye “comeagre” der. İrrasyonel sayılar $\mathbb{R}$'nin rezidüel bir kümesini oluşturur, çünkü tümleyenleri olan $\mathbb{Q}$ birinci kategoridendir. Rezidüel kümelerin sayılabilir bir kesişimi rezidüeldir ve rezidüel bir küme içeren her küme rezidüeldir. Rezidüel kümelerin yoğun açık kümelerle bir betimlemesi vardır.
 
 ::: proposition prop:baire-residual-dense-open (Yoğun açık kümelerle rezidüel kümeler)
@@ -84,6 +96,9 @@ $$ \bigcap_n U_n = X \setminus \bigcup_n \overline{A_n} \subseteq X \setminus \b
 Tersine, her $U_n$ açık ve yoğun olmak üzere $\bigcap_n U_n \subseteq R$ olsun. $F_n = X \setminus U_n$ kümesi kapalıdır. $F_n$ içinde kalan boş olmayan bir açık küme, yoğun $U_n$ kümesiyle kesişmezdi; bu yüzden $F_n$'nin içi boştur ve $F_n$ kendi kapanışı olduğundan hiçbir yerde yoğun olmayan bir kümedir. O zaman $X \setminus R \subseteq \bigcup_n F_n$ olur; bu birleşim birinci kategoriden bir küme olduğundan $X \setminus R$ birinci kategoridendir.
 :::
 
+::: lean prop:baire-residual-dense-open
+:::
+
 ## G-delta ve F-sigma kümeleri
 
 @prop:baire-residual-dense-open önermesindeki kesişimlerin bir adı vardır. Açık kümelerin bir birleşimi açıktır ve açık kümelerin sonlu bir kesişimi açıktır, ama sayılabilir bir kesişim açık olmak zorunda değildir: $(-\tfrac1n, \tfrac1n)$ aralıklarının kesişimi $\{0\}$ kümesidir.
@@ -92,8 +107,14 @@ Tersine, her $U_n$ açık ve yoğun olmak üzere $\bigcap_n U_n \subseteq R$ ols
 Bir $X$ metrik uzayının bir kümesi, $X$'in sayılabilir çoklukta açık kümesinin kesişimi ise bu kümeye bir **G-delta kümesi** (G-delta set) denir ve $G_\delta$ ile gösterilir.
 :::
 
+::: lean def:baire-g-delta
+:::
+
 ::: definition def:baire-f-sigma (F-sigma kümesi)
 Bir $X$ metrik uzayının bir kümesi, $X$'in sayılabilir çoklukta kapalı kümesinin birleşimi ise bu kümeye bir **F-sigma kümesi** (F-sigma set) denir ve $F_\sigma$ ile gösterilir.
+:::
+
+::: lean def:baire-f-sigma
 :::
 
 Harfler Hausdorff'tan gelir. $G$ harfi, açık bölge anlamına gelen Almanca Gebiet sözcüğünün, $\delta$ ise kesişim anlamına gelen Durchschnitt sözcüğünün baş harfidir. $F$ harfi, kapalı anlamına gelen Fransızca fermé sözcüğünün, $\sigma$ ise birleşim anlamına gelen Summe sözcüğünün baş harfidir. De Morgan kuralları gereğince bir küme ancak ve ancak tümleyeni $F_\sigma$ ise $G_\delta$ kümesidir.

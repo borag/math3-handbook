@@ -1,14 +1,14 @@
 ---
 title: Hermite normal biçimi
 source: content/A6-modules/04-pid-modules-at-work/03-pidm-hermite.md
-source_hash: "08f7f57a"
+source_hash: "e493f15b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Yalnızca satır hareketleri
 
-Smith normal biçimi satırlar ve sütunlar üzerinde hareketler kullanır. Satır hareketleri, satırların gerdiği alt grubu korur: $H = UA$ ise ve $U$, $\mathbb{Z}$ üzerinde tersinirse, $H$'nin her satırı $A$'nın satırlarının bir tam sayı kombinasyonudur ve $A = U^{-1}H$'nin her satırı da $H$'nin satırlarının bir tam sayı kombinasyonudur. Yalnızca satır hareketleriyle genel olarak köşegen bir matrise ulaşamayız ama bir basamak yapısına ulaşabiliriz ve bir kural daha eklenirse bu basamak yapısı tek olur. A2, @sec:rcf-smith içinde $F[x]$ üzerindeki basamak yapısıyla tanışmıştı. A4'teki Bölüm 8 de @alg:modh-quotient-order içinde mertebeleri bulmak için indirgenmemiş bir basamak yapısı kullanmıştı.
+Smith normal biçimi satırlar ve sütunlar üzerinde hareketler kullanır. Satır hareketleri, satırların gerdiği alt grubu korur: $H = UA$ ise ve $U$, $\mathbb{Z}$ üzerinde tersinirse, $H$'nin her satırı $A$'nın satırlarının bir tam sayı kombinasyonudur ve $A = U^{-1}H$'nin her satırı da $H$'nin satırlarının bir tam sayı kombinasyonudur. Yalnızca satır hareketleriyle genel olarak köşegen bir matrise ulaşamayız ama bir basamak yapısına ulaşabiliriz ve bir kural daha eklenirse bu basamak yapısı tek olur.
 
 ::: definition def:pidm-hermite-form (Hermite normal biçimi)
 $m \times n$ boyutlu bir tam sayı matrisi $H$, bir $r \geq 0$ için şu koşullar sağlandığında **Hermite normal biçimi** (Hermite normal form) içindedir:
@@ -19,7 +19,7 @@ $m \times n$ boyutlu bir tam sayı matrisi $H$, bir $r \geq 0$ için şu koşull
 4. her pivotun üstündeki elemanlar indirgenmiştir: $k < i$ için $0 \leq h_{k j_i} < h_{i j_i}$.
 :::
 
-Koşul 1 ve koşul 2 bir basamak yapısı oluşturur, dolayısıyla her pivotun altındaki elemanlar $0$'dır. $r$ tam sayısı $H$'nin rankıdır ve sıfırdan farklı satırlar doğrusal bağımsızdır. Bir cisim üzerinde, pivotların $1$ olduğu aynı koşullar A1'in indirgenmiş satır basamak biçimini verir. $\mathbb{Z}$ üzerinde bir pivot genel olarak satır hareketleriyle $1$ yapılamaz ve koşul 4, “pivotun üstündeki elemanlar $0$'dır” ifadesini “pivota göre kalanlardır” ifadesiyle değiştirir.
+Koşul 1 ve koşul 2 bir basamak yapısı oluşturur, dolayısıyla her pivotun altındaki elemanlar $0$'dır. $r$ tam sayısı $H$'nin rankıdır ve sıfırdan farklı satırlar doğrusal bağımsızdır. $\mathbb{Z}$ üzerinde bir pivot genel olarak satır hareketleriyle $1$ yapılamaz ve koşul 4, “pivotun üstündeki elemanlar $0$'dır” ifadesini “pivota göre kalanlardır” ifadesiyle değiştirir.
 
 ::: theorem thm:pidm-hermite (Hermite normal biçimi)
 $A$, $m \times n$ boyutlu bir tam sayı matrisi olsun.
@@ -38,7 +38,7 @@ $A$, $m \times n$ boyutlu bir tam sayı matrisi olsun.
 $B = VA$ ise $A$ ile $B$'nin satırları aynı $\Lambda$'yı gerer, bu yüzden aynı Hermite normal biçimine sahiptirler. Tersine, $UA = H = U'B$ ise $B = U'^{-1}UA$ olur.
 :::
 
-Teorem, $\mathbb{Z}^n$'nin alt grupları için bir normal biçim verir, çünkü her alt grup sonlu sayıda vektörle gerilir (@thm:fab-subgroup-free). Sonlu iki vektör listesi, ancak ve ancak Hermite normal biçimlerinin sıfırdan farklı satırları aynıysa aynı alt grubu gerer. Smith normal biçimi bunu yapamaz: o, $\mathbb{Z}^n / \Lambda$ bölümünü izomorfizma farkıyla betimler ve birçok farklı alt grubun bölümleri izomorftur.
+Teorem, $\mathbb{Z}^n$'nin alt grupları için bir normal biçim verir, çünkü her alt grup sonlu sayıda vektörle gerilir (@thm:fab-subgroup-free). Smith normal biçimi bunu yapamaz: o, $\mathbb{Z}^n / \Lambda$ bölümünü izomorfizma farkıyla betimler ve birçok farklı alt grubun bölümleri izomorftur.
 
 ::: example ex:pidm-hermite-circulant (Dairesel matris)
 @ex:pidm-circulant içindeki dairesel matrisin satırlarını alın. Sütun 1'in en küçük elemanı $2$'dir ve satır 2'dedir. $R_1$ ile $R_2$'yi değiştirin, sonra $R_2 - 2R_1$ ve $R_3 - 3R_1$ işlemlerini yapın:
@@ -82,7 +82,7 @@ for i := 0; i < r; i++ {
 r++
 ```
 
-`math/big` içindeki `Div` fonksiyonu, bölen pozitif olduğunda $-\infty$ yönüne yuvarlar. Bu, adım 6'daki taban fonksiyonudur. Testler fonksiyonu $300$ rastgele matris üzerinde çalıştırır, $H = UA$, $\det U = \pm 1$ ve @def:pidm-hermite-form koşullarını kontrol eder, ayrıca teoremdeki madde 2'yi kontrol eder: rastgele tersinir bir $V$ için $A$ ve $VA$ matrisleri aynı $H$'yi verir.
+`math/big` içindeki `Div` fonksiyonu, bölen pozitif olduğunda $-\infty$ yönüne yuvarlar. Bu, adım 6'daki taban fonksiyonudur.
 
 ## Düzlemin alt kafesleri
 
@@ -155,8 +155,6 @@ for i := range c {
     y[i] = q
 }
 ```
-
-Testler @ex:pidm-system örneğini elle bulunan $P$ ve $Q$ matrisleriyle kontrol eder. Birkaç sistem daha üzerinde $x_0$'ın sistemi çözdüğünü ve $A$'nın çekirdek tabanının her vektörünü sıfırladığını kontrol ederler. Determinantı sıfırdan farklı $2 \times 2$ boyutlu $200$ rastgele sistemde ise cevabı bir kutu içindeki çözüm aramasıyla karşılaştırırlar.
 
 ::: check chk:pidm-hermite
 1. $\begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$ matrisinin Hermite normal biçimini bulun.

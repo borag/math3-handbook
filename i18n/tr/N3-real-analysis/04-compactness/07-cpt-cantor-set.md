@@ -1,7 +1,7 @@
 ---
 title: Cantor kümesi
 source: content/N3-real-analysis/04-compactness/07-cpt-cantor-set.md
-source_hash: "f7213ab0"
+source_hash: "c875869a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ burada $\tfrac13 C_n$, $x \in C_n$ için $x/3$ sayılarının kümesidir, $\tfra
 
 ::: definition def:cpt-cantor-set (Cantor kümesi)
 $C = \bigcap_{n \ge 0} C_n$ kümesine **Cantor kümesi** (Cantor set) denir.
+:::
+
+::: lean def:cpt-cantor-set
 :::
 
 ::: figure fig:cpt-cantor-steps {fig=n3-cpt-cantor-steps width=0.8}
@@ -41,6 +44,9 @@ $$ s_{w'} - s_w \ge 2 \cdot 3^{-j} - \sum_{k = j+1}^{n} 2 \cdot 3^{-k} = 3^{-j} 
 yani $I_w$ ve $I_{w'}$ aralıkları kesişmez.
 
 İkinci madde için, her $a_k \in \{0, 2\}$ olmak üzere $x = \sum_k a_k 3^{-k}$ olsun. Her $n$ için $\sum_{k > n} a_k 3^{-k}$ kuyruğu $0$ ile $3^{-n}$ arasındadır, dolayısıyla $x$, $I_{a_1 \dots a_n} \subseteq C_n$ içinde yer alır. Böylece $x \in C$ olur. Tersine, $x \in C$ olsun. 1. madde gereğince, her $n$ için $x$, uzunluğu $n$ olan bir $w_n$ kelimesiyle adlandırılan, $C_n$'nin tek bir $I_{w_n}$ aralığında yer alır. $I_{w_{n+1}}$ aralığı, $w_{n+1}$'in ilk $n$ harfinin adlandırdığı $C_n$ aralığının içindedir, dolayısıyla o kelime $w_n$'dir. Böylece $w_n$ kelimeleri birbirini uzatır ve tek bir $(a_k)$ dizisinin ilk $n$ harfidir. $x$ ve $s_{w_n}$ ikisi de $I_{w_n}$ içinde olduğundan $|x - s_{w_n}| \le 3^{-n}$ elde ederiz ve böylece $x = \sum_k a_k 3^{-k}$ olur. $0$ ve $2$ basamaklarından oluşan iki farklı dizi bir $j$'inci yerde ilk kez farklılaşır ve o zaman $C_j$'nin iki ayrık aralığını adlandırır. Bu yüzden farklı sayılar verirler.
+:::
+
+::: lean prop:cpt-cantor-digits
 :::
 
 Demek ki $C$'nin noktaları, üçlü basamakları arasında $1$ bulunmayan sayılardır. Burada $\tfrac13$ gibi bir uç nokta için $0.0222\dots_3$ yazılışını alırız. Örneğin $\tfrac{1}{10} = 0.\overline{0022}_3$ olur ($0022$ bloğu tekrarlanır), dolayısıyla $\tfrac{1}{10} \in C$ olur. $\tfrac12 = 0.111\dots_3$ sayısının yalnızca bu yazılışı vardır ve ilk orta üçte birin içinde yer aldığı için $C$ içinde değildir. @fig:cpt-cantor-tree basamakları bir ağaç olarak gösterir: $C$'nin her noktası, kökten başlayan sonsuz bir yoldur.

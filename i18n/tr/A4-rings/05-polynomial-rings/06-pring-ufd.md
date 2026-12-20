@@ -1,7 +1,7 @@
 ---
 title: R[x] bir UFD'dir
 source: content/A4-rings/05-polynomial-rings/06-pring-ufd.md
-source_hash: "25636d9b"
+source_hash: "a041c959"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Tersine, $p \in R$ elemanı $R$ içinde indirgenemez olsun ve $R[x]$ içinde $p 
 $f$, 2. türden olsun ve $R[x]$ içinde $f \mid gh$ olsun. O zaman $K[x]$ içinde $f \mid gh$ olur ve orada $f$ indirgenemez, dolayısıyla asaldır. Bu yüzden $f$, $K[x]$ içinde $g$ ya da $h$ elemanını böler; bu eleman $g$ olsun. $f$ ilkel olduğundan, @lem:pring-divides-primitive gereğince $f$, $R[x]$ içinde $g$ elemanını böler.
 :::
 
+::: lean prop:pring-irreducibles
+:::
+
 $\mathbb{Z}[x]$ halkasında indirgenemez elemanlar, $\pm 2, \pm 3, \pm 5, \dots$ asalları ve $\mathbb{Q}$ üzerinde indirgenemez olan ilkel polinomlardır. $x + 1$, $2x + 3$ ve $x^2 + 1$ bunlara örnektir. $2x + 2$ polinomu iki türden de değildir.
 
 ## Teorem
@@ -43,6 +46,9 @@ $R$ bir UFD ise $R[x]$ de bir UFD'dir.
 $R[x]$ halkası bir tamlık bölgesidir (@prop:pring-degree). @prop:ufd-prime-criterion ve @prop:pring-irreducibles gereğince, $R[x]$ halkasının sıfırdan farklı ve tersinir olmayan her $f$ elemanının indirgenemez elemanların çarpımı olduğunu göstermek yeterlidir.
 
 $c = \operatorname{cont}(f)$ ve $f_1$ ilkel olmak üzere $f = c f_1$ yazın. $c$ tersinir değilse, $R$ içindeki indirgenemez elemanların çarpımıdır ve bu elemanlar $R[x]$ içinde de indirgenemezdir. $\deg f_1 \geq 1$ iken $f_1$ elemanını çarpanlarına ayırmak kalıyor. Derece üzerinden tümevarım kullanırız. $f_1$ indirgenemezse işimiz biter. Değilse $g$ ve $h$ tersinir olmamak üzere $f_1 = gh$ olur. Çarpanların hiçbiri sabit değildir: bir sabit çarpan $f_1$ elemanının bütün katsayılarını böler, $f_1$ ilkel olduğundan bu sabit tersinirdir. Bu yüzden $g$ ve $h$ polinomlarının dereceleri en az $1$ ve $\deg f_1$ değerinden küçüktür. İkisi de ilkeldir, çünkü $g$ polinomunun bütün katsayılarını bölen bir asal, $f_1$ polinomunun bütün katsayılarını da böler. Tümevarım gereğince $g$ ve $h$ indirgenemezlerin çarpımıdır, dolayısıyla $f_1$ de öyledir.
+:::
+
+::: lean thm:pring-ufd
 :::
 
 İspat, $R[x]$ içinde $f$ elemanını nasıl çarpanlarına ayıracağımızı da söyler. İçeriği $R$ içinde çarpanlarına ayırın, ilkel kısmı $K[x]$ içinde çarpanlarına ayırın. Sonra $K$ üzerindeki çarpanları, @prop:pring-irreducible-over-fraction-field içindeki gibi $R$ üzerinde ilkel polinomlara ölçekleyin.
@@ -63,6 +69,9 @@ $R$ bir UFD ise her $n$ için $R[x_1, \dots, x_n]$ bir UFD'dir. Özellikle $\mat
 
 ::: proof
 $R[x_1, \dots, x_n] = R[x_1, \dots, x_{n-1}][x_n]$ eşitliği ve @thm:pring-ufd ile $n$ üzerinden tümevarım kullanın. $\mathbb{Z}$ halkası F1 gereğince bir UFD'dir ve bir cisim, sıfırdan farklı ve tersinir olmayan elemanı bulunmayan bir UFD'dir. $\mathbb{Z}[x]$ halkasının $(2, x)$ ideali ve $F[x, y]$ halkasının $(x, y)$ ideali esas değildir (@exr:pring-two-x ve @prop:pring-not-principal).
+:::
+
+::: lean cor:pring-z-ufd
 :::
 
 @fig:pring-hierarchy içindeki resim, bu halkaları Bölüm 4'teki zincirin içine yerleştirir. PID olmayan bir UFD'de en büyük ortak bölenler yine vardır ama Bézout özdeşliği geçersiz olabilir. $\mathbb{Z}[x]$ içinde $\gcd(2, x) = 1$ olur, ancak $1$, $(2, x)$ idealinde değildir. Bu yüzden $\mathbb{Z}[x]$ içindeki hiçbir $g$ ve $h$ için $1 = 2g + xh$ olmaz.

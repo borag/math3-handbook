@@ -1,7 +1,7 @@
 ---
 title: Düzgün süreklilik ve Lipschitz dönüşümleri
 source: content/N3-real-analysis/05-continuous-maps/05-mcont-uniform.md
-source_hash: "5fb25fd9"
+source_hash: "e6947411"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:mcont-uniformly-continuous (Düzgün sürekli dönüşüm)
 Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $\delta > 0$ varsa, $f \colon X \to Y$ dönüşümüne **düzgün sürekli dönüşüm** (uniformly continuous map) denir:
 $$ d_Y(f(x), f(y)) < \varepsilon \quad \text{şu koşulu sağlayan her } x, y \in X \text{ için: } d_X(x, y) < \delta . $$
+:::
+
+::: lean def:mcont-uniformly-continuous
 :::
 
 Süreklilikten tek fark, sözcüklerin sırasıdır. Süreklilik şunu söyler: her $x$ ve her $\varepsilon$ için bir $\delta$ vardır. Düzgün süreklilik şunu söyler: her $\varepsilon$ için bütün $x$'ler için işe yarayan bir $\delta$ vardır. Bir aralık üzerindeki gerçek fonksiyonlar için bu, N1'deki @def:uniformly-continuous tanımıdır. Düzgün sürekli bir dönüşüm süreklidir.
@@ -25,6 +28,9 @@ $K$ kompakt bir metrik uzay olsun. Her sürekli $f \colon K \to Y$ dönüşümü
 $f$ düzgün sürekli olmasın. O zaman bir $\varepsilon > 0$ için hiçbir $\delta$ işe yaramaz. Yani her $n$ için $d(x_n, y_n) < 1/n$ ve $d(f(x_n), f(y_n)) \ge \varepsilon$ olan $x_n, y_n \in K$ noktaları vardır. $K$ dizisel kompakt olduğundan (@thm:cpt-sequential-equivalence), bir $x_{n_k}$ alt dizisi bir $x \in K$ noktasına yakınsar. O zaman $d(y_{n_k}, x) \le d(y_{n_k}, x_{n_k}) + d(x_{n_k}, x) \to 0$ olur, yani $y_{n_k} \to x$ de olur. $x$ noktasındaki süreklilikten dolayı hem $f(x_{n_k})$ hem $f(y_{n_k})$, $f(x)$'e yakınsar. Böylece $d(f(x_{n_k}), f(y_{n_k})) \to 0$ olur. Bu, $d(f(x_{n_k}), f(y_{n_k})) \ge \varepsilon$ ile çelişir.
 :::
 
+::: lean thm:mcont-heine-cantor
+:::
+
 $K = [a, b]$ için bu, N1'deki teoremdir (@thm:heine-cantor). @exr:mcont-heine-cantor-lebesgue alıştırması, bir Lebesgue sayısıyla ikinci bir ispat verir. Bu ispat, Heine'nin 1872 tarihli ispatına daha yakındır.
 
 ## Lipschitz ve Hölder dönüşümleri
@@ -37,6 +43,9 @@ $$ d_Y(f(x), f(y)) \le L\, d_X(x, y) \quad \text{şu değerlerin her biri için:
 Böyle bir $L$, $f$'nin bir Lipschitz sabitidir.
 :::
 
+::: lean def:mcont-lipschitz
+:::
+
 $L > 0$ sabitli bir Lipschitz dönüşümü, $\delta = \varepsilon / L$ ile düzgün süreklidir. @sec:mcont-continuity kısmındaki örnekler Lipschitz dönüşümleridir. Bir kümeye uzaklığın sabiti $1$'dir. $d_\infty$ ile $C[a, b]$ uzayında bir noktadaki değerlendirmenin sabiti de $1$'dir. İntegralin sabiti $d_\infty$ için $b - a$, $d_1$ için $1$'dir. Bir izometrinin sabiti $1$'dir. N1'de Picard teoremi, tek değişkenli bir Lipschitz koşulu kullanmıştı (@def:lipschitz).
 
 Bir aralıkta türevlenebilir ve her $x$ için $|f'(x)| \le L$ olan bir $f$ fonksiyonu için ortalama değer teoremi (@thm:mean-value) $|f(x) - f(y)| = |f'(\xi)|\, |x - y| \le L |x - y|$ verir. Bu yüzden $\sin$, $\mathbb{R}$ üzerinde $1$ sabitli bir Lipschitz fonksiyonudur. $x^2$ ise $[-R, R]$ üzerinde $2R$ sabitli bir Lipschitz fonksiyonudur. Tersine, türevlenebilir bir Lipschitz fonksiyonu için $|f'| \le L$ olur, çünkü her fark bölümünün mutlak değeri en çok $L$'dir.
@@ -46,6 +55,9 @@ Bazı fonksiyonlar, Lipschitz sabiti olmadan düzgün süreklidir. $[0, 1]$ üze
 ::: definition def:mcont-holder (Hölder sürekli dönüşüm)
 $0 < \alpha \le 1$ olsun. Şu koşulu sağlayan bir $C \ge 0$ sayısı varsa, $f \colon X \to Y$ dönüşümüne $\alpha$ üssüyle **Hölder sürekli** (Hölder continuous) dönüşüm denir:
 $$ d_Y(f(x), f(y)) \le C\, d_X(x, y)^\alpha \quad \text{şu değerlerin her biri için: } x, y \in X . $$
+:::
+
+::: lean def:mcont-holder
 :::
 
 $1$ üssü, Lipschitz dönüşümlerini verir. Hölder sürekli bir dönüşüm düzgün süreklidir. $C > 0$ olduğunda $\delta = (\varepsilon/C)^{1/\alpha}$ alınır. Üs en çok $1$'dir, çünkü daha büyük üsler bir aralıkta yeni bir şey vermez: $|f(x) - f(y)| \le C|x - y|^\alpha$ ve $\alpha > 1$ olan bir fonksiyonun her noktada türevi $0$'dır, dolayısıyla sabittir.
@@ -72,6 +84,9 @@ $$ \omega_f(\delta) = \sup \{ d_Y(f(x), f(y)) : x, y \in X, \ d_X(x, y) \le \del
 Değerleri $[0, \infty]$ aralığındadır.
 :::
 
+::: lean def:mcont-modulus
+:::
+
 Modül, $\delta$ büyüdükçe azalmaz ve $\omega_f(0) = 0$ olur. Bu kısmın bütün özelliklerini bir arada betimler.
 
 ::: proposition prop:mcont-modulus (Modül ile düzgün süreklilik)
@@ -84,6 +99,9 @@ $f \colon X \to Y$ olsun.
 ::: proof
 1. $f$ düzgün sürekli ve $\varepsilon > 0$ olsun. $\delta$'yı @def:mcont-uniformly-continuous tanımındaki gibi seçin. $\eta < \delta$ için $d(x, y) \le \eta$ olan her çift için $d(f(x), f(y)) < \varepsilon$ olur, dolayısıyla $\omega_f(\eta) \le \varepsilon$ olur. Tersine, $\omega_f(\delta) \to 0$ ve $\varepsilon > 0$ olsun. $\omega_f(\delta) < \varepsilon$ olacak biçimde bir $\delta$ seçin. O zaman $d(x, y) < \delta$ ise $d(f(x), f(y)) \le \omega_f(\delta) < \varepsilon$ olur.
 2. $\omega_f(\delta) \le C\delta^\alpha$ ise $\delta = d(x, y)$ alın. Tersine, $d(f(x), f(y)) \le C d(x, y)^\alpha$ ise $d(x, y) \le \delta$ olan her çift için $d(f(x), f(y)) \le C\delta^\alpha$ olur.
+:::
+
+::: lean prop:mcont-modulus
 :::
 
 ::: example ex:mcont-sqrt-modulus (Karekökün modülü)

@@ -1,7 +1,7 @@
 ---
 title: Rotasyonel ve diverjans
 source: content/N2-multivariable-calculus/15-stokes-gauss/01-sg-curl-div.md
-source_hash: "1f003df3"
+source_hash: "5f9fd5c0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bu bölümde uzaydaki bir vektör alanı, $U \subseteq \mathbb{R}^3$ açık küm
 ::: definition def:curl (Rotasyonel)
 $\mathbf{F} = (P, Q, R)$, $U \subseteq \mathbb{R}^3$ açık kümesi üzerinde $C^1$ sınıfından bir vektör alanı olsun. $\mathbf{F}$'nin **rotasyonel**i (curl) şu vektör alanıdır:
 $$ \operatorname{curl} \mathbf{F} = \Big( \frac{\partial R}{\partial y} - \frac{\partial Q}{\partial z}, \ \frac{\partial P}{\partial z} - \frac{\partial R}{\partial x}, \ \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \quad \text{şu küme üzerinde: } U . $$ {#eq:sg-curl}
+:::
+
+::: lean def:curl
 :::
 
 ::: definition def:divergence (Diverjans)

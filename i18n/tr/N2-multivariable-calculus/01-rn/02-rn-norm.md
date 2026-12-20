@@ -1,7 +1,7 @@
 ---
 title: Norm ve uzaklık
 source: content/N2-multivariable-calculus/01-rn/02-rn-norm.md
-source_hash: "239ea40d"
+source_hash: "154ec733"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Vektör biçiminde, $\mathbb{R}^n$ içindeki her $\mathbf{x}$ ve $\mathbf{y}$ i�
 İlk eşitsizlik, N1'deki üçgen eşitsizliğinin (@thm:reals-triangle) $n - 1$ kez uygulanmasıdır. İkincisi için, $\mathbf{x} = \mathbf{0}$ ya da $\mathbf{y} = \mathbf{0}$ ise iki taraf da 0'dır. Değilse $\mathbf{u} = \mathbf{x} / \lVert \mathbf{x} \rVert$ ve $\mathbf{v} = \mathbf{y} / \lVert \mathbf{y} \rVert$ alın, böylece $\sum u_i^2 = \sum v_i^2 = 1$ olur. $a = |u_i|$ ve $b = |v_i|$ ile $2ab \le a^2 + b^2$ eşitsizliğinden,
 $$ \sum_{i=1}^{n} |u_i v_i| \le \sum_{i=1}^{n} \frac{u_i^2 + v_i^2}{2} = \frac{1 + 1}{2} = 1 . $$
 $|x_i y_i| = \lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert \, |u_i v_i|$ olduğundan, $\lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert$ ile çarpmak ikinci eşitsizliği verir.
+:::
+
+::: lean prop:rn-cauchy-schwarz-sums
 :::
 
 İspat, eşitliğin ne zaman sağlandığını da gösterir. $2|u_i||v_i| \le u_i^2 + v_i^2$ adımı yalnızca $|u_i| = |v_i|$ olduğunda eşitliktir. İlk eşitsizlik de yalnızca bütün $x_i y_i$ çarpımları aynı işaretli olduğunda eşitliktir. Birlikte ele alınırsa, sıfırdan farklı vektörler için $|\mathbf{x} \cdot \mathbf{y}| = \lVert \mathbf{x} \rVert \, \lVert \mathbf{y} \rVert$ eşitliği yalnızca $\mathbf{u} = \mathbf{v}$ ya da $\mathbf{u} = -\mathbf{v}$ olduğunda, yani $\mathbf{y}$ vektörü $\mathbf{x}$ vektörünün bir katı olduğunda geçerlidir. Bu, A1 ile uyumludur.

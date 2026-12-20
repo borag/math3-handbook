@@ -1,7 +1,7 @@
 ---
 title: Parametreyi değiştirmek
 source: content/N2-multivariable-calculus/12-line-integrals/03-li-reparametrization.md
-source_hash: "15ad1bc2"
+source_hash: "88001cbf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $g(t) = \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$ olsun;
 $\varphi$ yönü koruyorsa sınırlar $a$ ve $b$ olur ve $\int_a^b g(t) \, dt = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ bulunur. $\varphi$ yönü ters çeviriyorsa sınırlar $b$ ve $a$ olur ve $\int_b^a g(t) \, dt = -\int_a^b g(t) \, dt$ bulunur. Bu, 1. ve 2. maddeleri ispatlar.
 
 Üçüncü madde için integrand, $\varphi'$ türevinin mutlak değerini içeren $f(\boldsymbol{\gamma}(\varphi(u))) \, \lVert \boldsymbol{\gamma}'(\varphi(u)) \rVert \, |\varphi'(u)|$ ifadesidir. $\varphi' > 0$ ise değişken değiştirme $\int_a^b f(\boldsymbol{\gamma}(t)) \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ verir. $\varphi' < 0$ ise $|\varphi'| = -\varphi'$ olur ve değişken değiştirme, aynı fonksiyonun $-\int_b^a$ değerini verir; bu da yine $\int_a^b$ değeridir.
+:::
+
+::: lean thm:line-integral-reparametrization
 :::
 
 Demek ki bir vektör alanının eğrisel integrali izin yanı sıra bir yöne de bağlıdır. Bu yöne eğrinin yönlendirmesi diyoruz. Bir fonksiyonun eğrisel integrali ise yalnızca ize bağlıdır. @fig:li-reversal nedenini gösteriyor. Yön değişince her hız vektörü ters döner ve her $\mathbf{F} \cdot \boldsymbol{\gamma}'$ iç çarpımı işaret değiştirir, ama $\lVert \boldsymbol{\gamma}' \rVert$ hızı aynı kalır.

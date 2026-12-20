@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P3-probability-theory/09-conditional-expectations/summary.md
-source_hash: "d3d5e7d1"
+source_hash: "a5e6f869"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,15 +16,16 @@ reviewed_by: ""
 
 ## Semboller
 
-| sembol | anlam |
-| --- | --- |
-| $\mathbb{E}[X \mid \mathcal{G}]$ | $X$'in $\mathcal{G}$ σ-cebiri verilince koşullu beklenen değeri |
-| $\mathbb{E}[X \mid Z]$ | $\sigma(Z)$ verilince koşullu beklenen değer |
-| $L^2(\mathcal{G})$ | karesi integrallenebilir $\mathcal{G}$-ölçülebilir değişkenler |
-| $\mathbb{P}(A \mid \mathcal{G})$ | koşullu olasılık $\mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$ |
-| $\operatorname{Var}(X \mid \mathcal{G})$ | koşullu varyans |
-| $\kappa(y, B)$ | bir olasılık çekirdeği ya da $Y = y$ verilince $X$'in düzenli koşullu dağılımı |
-| $\mathbb{P}_Y$ | $Y$'nin dağılımı |
-| $m_k$, $p_k$ | Kalman filtresinde durumun koşullu ortalaması ve varyansı |
-| $p_k^-$, $g_k$ | ölçümden önceki varyans ve kazanç |
-| $q$, $r$ | durum gürültüsünün ve ölçüm gürültüsünün varyansları |
+| Sembol | Anlam | Kısım |
+| --- | --- | --- |
+| $\mathbb{E}[X \mid \mathcal{G}]$ | $X$'in $\mathcal{G}$ σ-cebiri verilince koşullu beklenen değeri | @sec:cexp-partition |
+| $\mathbb{E}[X \mid Z]$ | $\sigma(Z)$ verilince koşullu beklenen değer | @sec:cexp-partition |
+| $L^2(\mathcal{G})$ | $\mathcal{G}$'ye göre ölçülebilir, karesi integrallenebilir değişkenler | @sec:cexp-projection |
+| $\mathbb{P}(A \mid \mathcal{G})$ | koşullu olasılık $\mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$ | @sec:cexp-probability |
+| $\operatorname{Var}(X \mid \mathcal{G})$ | koşullu varyans | @sec:cexp-properties |
+| $\kappa(y, B)$ | bir olasılık çekirdeği ya da $Y = y$ verilince $X$'in düzenli koşullu dağılımı | @sec:cexp-regular |
+| $\mathbb{P}_Y$ | $Y$'nin dağılımı | @sec:cexp-regular |
+| $m_k$, $p_k$ | Kalman filtresinde durumun koşullu ortalaması ve varyansı | @sec:cexp-gaussian |
+| $p_k^-$, $g_k$ | ölçümden önceki varyans ve Kalman filtresinin $k$. adımdaki kazancı | @sec:cexp-gaussian |
+| $q$ | durum gürültüsünün varyansı | @sec:cexp-gaussian |
+| $r$ | ölçüm gürültüsünün varyansı | @sec:cexp-gaussian |

@@ -1,7 +1,7 @@
 ---
 title: Kısmi ve yönlü türevler
 source: content/N2-multivariable-calculus/04-total-derivative/01-tot-partial.md
-source_hash: "6989a67e"
+source_hash: "c48d98aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu bölümde $U$, $\mathbb{R}^n$ uzayının bir açık alt kümesidir. $U$'nun h
 $f \colon U \to \mathbb{R}$ olsun, $\mathbf{a} \in U$ olsun ve $1 \le i \le n$ olsun. $f$'nin $\mathbf{a}$ noktasında $x_i$'ye göre **kısmi türev**i (partial derivative), limit varsa, şudur:
 $$ \partial_i f(\mathbf{a}) = \lim_{t \to 0} \frac{f(\mathbf{a} + t\mathbf{e}_i) - f(\mathbf{a})}{t} , $$ {#eq:tot-partial}
 Bunu $\frac{\partial f}{\partial x_i}(\mathbf{a})$ diye de yazarız. $(x, y)$ değişkenlerinin bir fonksiyonu için $\partial_1 f$ ve $\partial_2 f$ yerine $f_x$ ve $f_y$ yazarız.
+:::
+
+::: lean def:partial-derivative
 :::
 
 $\varphi(t) = f(\mathbf{a} + t\mathbf{e}_i)$ olsun. Tek değişkenli bu fonksiyon $i$. koordinatı hareket ettirir, öbürlerini sabit tutar. @eq:tot-partial eşitliği $\partial_i f(\mathbf{a}) = \varphi'(0)$ olduğunu söyler. Bu yüzden N1'in bütün kuralları geçerlidir. $\partial f / \partial x$ değerini hesaplamak için $y$ ve diğer değişkenleri sabit sayarsınız ve $x$'e göre türev alırsınız.

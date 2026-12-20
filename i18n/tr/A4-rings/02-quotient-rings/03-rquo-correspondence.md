@@ -1,7 +1,7 @@
 ---
 title: İdealler arasındaki karşılık
 source: content/A4-rings/02-quotient-rings/03-rquo-correspondence.md
-source_hash: "68d971a2"
+source_hash: "30b1dbd3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $\varphi : R \to S$ bir halka homomorfizması olsun.
 2. Bir alt grubun görüntüsü bir alt gruptur. $s \in S$ ve $b \in \varphi(I)$ olsun, yani $a \in I$ için $b = \varphi(a)$ olsun. $\varphi$ örten olduğu için bir $r$ ile $s = \varphi(r)$ yazılır ve $sb = \varphi(ra) \in \varphi(I)$ olur. Aynı biçimde $bs \in \varphi(I)$ olur.
 :::
 
+::: lean prop:rquo-image-preimage
+:::
+
 Önermenin 2. maddesi için $\varphi$'nin örten olması gerekir. $\mathbb{Z} \to \mathbb{Q}$ içerme dönüşümü $2\mathbb{Z}$ idealini $2\mathbb{Z}$'ye götürür. Bu küme $\mathbb{Q}$'nun bir ideali değildir, çünkü $\tfrac12 \cdot 2 = 1$'i içermez.
 
 ## Karşılık teoremi
@@ -32,6 +35,9 @@ $I$, $R$'nin bir ideali ve $\pi : R \to R/I$ bölüm dönüşümü olsun. $J \ma
 
 ::: proof
 Toplamsal gruplar için @thm:hom-correspondence gereğince $J \mapsto \pi(J)$, $I$'yı içeren $(R, +)$ alt gruplarından $(R/I, +)$ alt gruplarına birebir örten bir dönüşümdür. Tersi $K \mapsto \pi^{-1}(K)$'dır ve iki dönüşüm de kapsamayı korur. @prop:rquo-image-preimage gereğince $\pi$ örten olduğu için idealleri ideallere götürür ve $\pi^{-1}$ de idealleri ideallere götürür. Böylece bu dönüşüm, idealler arasında birebir örten bir dönüşüme kısıtlanır.
+:::
+
+::: lean thm:rquo-correspondence
 :::
 
 ::: example ex:rquo-z12 ($\mathbb{Z}/12$ halkasının idealleri)
@@ -47,6 +53,9 @@ Solda: $12\mathbb{Z}$'yi içeren $\mathbb{Z}$'nin $d\mathbb{Z}$ idealleri. Her i
 ::: proposition prop:rquo-third-isomorphism (Halkalar için üçüncü izomorfizma teoremi)
 $I$ ve $J$, $R$'nin $I \subseteq J$ koşulunu sağlayan idealleri olsun. O zaman $J/I$, $R/I$'nın bir idealidir ve
 $$ (R/I)/(J/I) \cong R/J, \qquad (a + I) + J/I \mapsto a + J . $$
+:::
+
+::: lean prop:rquo-third-isomorphism
 :::
 
 İspat @exr:rquo-third-proof alıştırmasındadır. @prop:rquo-universal sonucunu $R \to R/J$ bölüm dönüşümüne uygulayın, sonra @thm:rquo-first-isomorphism sonucunu kullanın. Örneğin $(\mathbb{Z}/12)/(\bar 4) \cong \mathbb{Z}/4$: önce 12 modülünde, sonra 4 modülünde indirgemek, 4 modülünde indirgemekle aynıdır.
@@ -74,6 +83,9 @@ $$ S/(S \cap I) \cong (S + I)/I, \qquad s + S \cap I \mapsto s + I . $$
 $S + I$ kümesi 1'i içerir ve farklar altında kapalıdır. Çarpımlar altında da kapalıdır, çünkü
 $$ (s + a)(s' + a') = ss' + (sa' + as' + aa') $$
 ifadesinde $ss' \in S$ ve parantez $I$ içindedir. $\psi : S \to R/I$ dönüşümü $\psi(s) = s + I$ olsun, yani bölüm dönüşümünün $S$'ye kısıtlaması. Bu, çekirdeği $S \cap I$ olan bir halka homomorfizmasıdır, dolayısıyla $S \cap I$, $S$'nin bir idealidir. Görüntüsü $s + I$ sınıflarının kümesidir ve $a \in I$ olmak üzere her $(s + a) + I$ sınıfı bunlardan biridir. Yani görüntü $(S + I)/I$'dır ve @thm:rquo-first-isomorphism izomorfizmayı verir.
+:::
+
+::: lean prop:rquo-second-isomorphism
 :::
 
 ::: example ex:rquo-second-z5 ($\mathbb{Z}[i]/(2 + i)$ üzerine ikinci bir bakış)

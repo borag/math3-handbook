@@ -1,7 +1,7 @@
 ---
 title: İki Smith biçimi, tek teorem
 source: content/A4-rings/09-pid-modules/01-snf-two-forms.md
-source_hash: "3ac4287a"
+source_hash: "a81993e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Bu bölümde, aksini söylemediğimiz sürece $R$ bir esas ideal bölgesidir. So
 
 ::: definition def:snf-equivalent (Denk matrisler)
 $R$ bir değişmeli halka olsun. $R$ üzerindeki iki $n \times k$ matrisi $A$ ve $B$, $R$ üzerinde tersinir bir $n \times n$ matrisi $P$ ve tersinir bir $k \times k$ matrisi $Q$ için $B = PAQ$ ise *denk* (equivalent) matrislerdir.
+:::
+
+::: lean def:snf-equivalent
 :::
 
 Denklik bir denklik bağıntısıdır, çünkü her boyuttaki tersinir matrisler bir grup oluşturur. @prop:modh-free-matrices gereğince $R$ üzerindeki bir kare matris ancak ve ancak determinantı $R$'nin tersinir bir elemanıysa tersinirdir. @prop:modh-change-presentation gereğince denk matrisler izomorf modülleri sunar. Tersi doğru değildir: $1 \times 1$ matrisi $(2)$ ve $2 \times 2$ matrisi $\operatorname{diag}(1, 2)$ ikisi de $\mathbb{Z}/2$'yi sunar ve farklı boyutlu matrisler hiçbir zaman denk değildir. @sec:snf-uniqueness modülün doğru değişmezini bulur.

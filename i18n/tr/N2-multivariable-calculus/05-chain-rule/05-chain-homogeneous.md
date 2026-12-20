@@ -1,7 +1,7 @@
 ---
 title: Homojen fonksiyonlar ve Euler özdeşliği
 source: content/N2-multivariable-calculus/05-chain-rule/05-chain-homogeneous.md
-source_hash: "cfbaa37e"
+source_hash: "e30f1cd1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ \frac{d}{dt} f(t\mathbf{x}) = \nabla f(t\mathbf{x}) \cdot \mathbf{x} . $$
 Tersine, @eq:chain-euler eşitliğinin geçerli olduğunu varsayalım. $t > 0$ için $\psi(t) = t^{-k} f(t\mathbf{x})$ olsun. Çarpım kuralı ve @eq:chain-euler eşitliğinin $t\mathbf{x}$ noktasındaki hâliyle şunu buluruz:
 $$ \psi'(t) = -k t^{-k-1} f(t\mathbf{x}) + t^{-k} \, \nabla f(t\mathbf{x}) \cdot \mathbf{x} = t^{-k-1} \big( (t\mathbf{x}) \cdot \nabla f(t\mathbf{x}) - k f(t\mathbf{x}) \big) = 0 . $$
 @prop:zero-derivative-constant gereğince $\psi$, $(0, \infty)$ üzerinde sabittir; bu yüzden $\psi(t) = \psi(1) = f(\mathbf{x})$, yani $f(t\mathbf{x}) = t^k f(\mathbf{x})$ olur.
+:::
+
+::: lean prop:euler-homogeneous
 :::
 
 ::: example ex:chain-cobb-douglas (Ekonomide Euler özdeşliği)

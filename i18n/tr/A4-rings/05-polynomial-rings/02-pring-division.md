@@ -1,7 +1,7 @@
 ---
 title: Kalanlı bölme
 source: content/A4-rings/05-polynomial-rings/02-pring-division.md
-source_hash: "70207dd4"
+source_hash: "4b59d4b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $g$ polinomunun baş katsayısı $R$ halkasında tersinir eleman olduğunda da a
 Varlık, $f$ polinomunun derecesi üzerinden tümevarımla gösterilir. $f = 0$ ya da $\deg f < n$ ise $q = 0$ ve $r = f$ alın. $\deg f = m \geq n$ olsun ve baş katsayı $a$ olsun. O zaman $g$ monik olduğu için $f_1 = f - a x^{m - n} g$ polinomunun $m$ dereceli terimi yoktur. Yani $f_1 = 0$ ya da $\deg f_1 < m$ olur. Tümevarımla $f_1 = q_1 g + r$ yazılır ve $r = 0$ ya da $\deg r < n$ olur. Buradan $f = (a x^{m-n} + q_1) g + r$ bulunur.
 
 Teklik. $qg + r = q'g + r'$ olsun ve iki kalan da istenen biçimde olsun. O zaman $(q - q')g = r' - r$ olur. $q \neq q'$ ise $(q - q')g$ polinomunun baş katsayısı, $q - q'$ polinomunun baş katsayısının $1$ ile çarpımıdır, yani sıfır değildir. @prop:pring-degree gereğince sol tarafın derecesi en az $n$'dir. Sağ taraf ise $0$'dır ya da derecesi $n$'den küçüktür. Demek ki $q = q'$ olur ve sonra $r = r'$ bulunur. $g$ polinomunun baş katsayısı $u$ tersinir eleman ise sonucu $u^{-1}g$ monik polinomuna uygulayın.
+:::
+
+::: lean thm:pring-division
 :::
 
 İspat, okul ciltlerindeki gibi bir uzun bölmedir. Her adım kalanın baş terimini yok eder. @fig:pring-long-division içindeki resim, $x^4 + 3x + 1$ polinomunun $x^2 - x + 2$ polinomuna bölünmesinin adımlarını gösteriyor.
@@ -75,6 +78,9 @@ $R$ bir değişmeli halka olsun, $f \in R[x]$ ve $c \in R$ olsun.
 @thm:pring-division gereğince $f = (x - c)q + r$ olur ve $r$ bir sabittir. $c$ noktasındaki değerlendirme bir homomorfizmadır (@prop:pring-universal), bu yüzden $f(c) = 0 \cdot q(c) + r = r$ olur. Bu 1. maddedir ve 2. madde ondan çıkar. Değerlendirmenin çekirdeği $f(c) = 0$ olan $f$ polinomlarından oluşur. 2. madde gereğince bunlar $x - c$ polinomunun katlarıdır. Dönüşüm örtendir, çünkü bir $a$ sabiti $a$ elemanına gider. Birinci izomorfizma teoremi (@thm:rquo-first-isomorphism) 3. maddeyi verir.
 :::
 
+::: lean prop:pring-factor-theorem
+:::
+
 ## Kaç kök var
 
 Bölüm 3, bir tamlık bölgesi üzerinde sıfırdan farklı bir polinomun kök sayısının en çok derecesi kadar olduğunu ispatlamıştı (@prop:idom-roots). Çarpan teoremi bunun daha keskin bir biçimini verir.
@@ -89,6 +95,9 @@ Böylece $f$ polinomunun $R$ içinde en çok $n$ kökü vardır.
 $k$ üzerinden tümevarım. $k = 1$ için bu @prop:pring-factor-theorem sonucudur. $k \geq 2$ olsun. $f = (x - c_1)q$ yazın. $j \geq 2$ için
 $$ 0 = f(c_j) = (c_j - c_1) q(c_j) , $$
 olur ve $c_j - c_1 \neq 0$ olur. $R$ bir tamlık bölgesi olduğu için $q(c_j) = 0$ olur. Yani $c_2, \dots, c_k$, $q$ polinomunun $k - 1$ farklı köküdür ve tümevarımla $(x - c_2) \cdots (x - c_k)$ çarpımı $q$ polinomunu böler. O zaman $k$ çarpanın hepsinin çarpımı $f$ polinomunu böler. Bu çarpım derecesi $k$ olan moniktir, bu yüzden sıfır olmayan katlarının derecesi @prop:pring-degree gereğince en az $k$'dir. Dolayısıyla $k \leq n$ olur.
+:::
+
+::: lean thm:pring-roots
 :::
 
 Tamlık bölgesi varsayımı gereklidir. $\mathbb{Z}/8$ içinde $x^2 - 1$ polinomunun $1, 3, 5, 7$ olmak üzere dört kökü vardır (@fig:pring-roots-z8). Monik doğrusal çarpanlara iki farklı ayrışımı da vardır:

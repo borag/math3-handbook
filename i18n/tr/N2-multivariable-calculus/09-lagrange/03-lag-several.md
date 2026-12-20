@@ -1,7 +1,7 @@
 ---
 title: Birden çok kısıt
 source: content/N2-multivariable-calculus/09-lagrange/03-lag-several.md
-source_hash: "3b0fa0c9"
+source_hash: "262c6518"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ \nabla f(\mathbf{a}) = \lambda_1 \nabla g_1(\mathbf{a}) + \dots + \lambda_m \
 $m = n$ ise $n$ tane bağımsız gradyan $\mathbb{R}^n$ için bir taban oluşturur ve önerme açıktır. O hâlde $m < n$ ve $M = D\mathbf{g}(\mathbf{a})$ olsun. $M$ matrisinin sıfır uzayı $N(M)$ içindeki her $\mathbf{v}$ için @lem:lag-tangent-curves, $S$ içinde $\mathbf{a}$ noktasından geçen ve hız vektörü $\mathbf{v}$ olan bir eğri verir. @prop:lag-curve-velocity ise $\nabla f(\mathbf{a}) \cdot \mathbf{v} = 0$ sonucunu verir. Demek ki $\nabla f(\mathbf{a})$, $N(M)^\perp$ içindedir.
 
 @prop:fundamental-orthogonality gereğince $N(M) = C(M^T)^\perp$ ve @thm:complement gereğince $N(M)^\perp = (C(M^T)^\perp)^\perp = C(M^T)$ olur. $C(M^T)$ sütun uzayı, $M$ matrisinin satırlarının, yani $\nabla g_i(\mathbf{a})$ gradyanlarının doğrusal birleşimlerinin kümesidir. Böylece $\nabla f(\mathbf{a})$ böyle bir birleşimdir; @eq:lag-several-rule eşitliğinin söylediği de budur. Gradyanlar bağımsız olduğu için $\lambda_i$ sayıları tek türlü belirlidir.
+:::
+
+::: lean thm:lagrange-several-constraints
 :::
 
 $\lambda_1, \dots, \lambda_m$ sayıları yine Lagrange çarpanlarıdır (her kısıt için bir tane) ve Lagrange fonksiyonu şudur:

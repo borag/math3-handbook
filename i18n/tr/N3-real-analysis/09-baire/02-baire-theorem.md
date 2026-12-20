@@ -1,7 +1,7 @@
 ---
 title: Baire kategori teoremi
 source: content/N3-real-analysis/09-baire/02-baire-theorem.md
-source_hash: "b204322a"
+source_hash: "85b5af9e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $n \ge 2$ olsun ve $B_{n-1} = \overline{B}(c_{n-1}, r_{n-1})$ seçilmiş olsun. 
 $$ B_n \subseteq B_{n-1} \cap U_n , \qquad r_n \le 2^{1-n} . $$ {#eq:baire-nested}
 
 $B_n$ kümeleri boş değildir, kapalıdır ve iç içedir; çapları en çok $2r_n \to 0$ olur. $X$ tam olduğu için Cantor kesişim teoremi (@thm:cmpl-cantor-intersection) gereğince bu kümelerin ortak bir $x$ noktası vardır. Her $n$ için @eq:baire-nested gereğince $x \in B_n \subseteq U_n$ olur, ayrıca $x \in B_1 \subseteq W$ olur. Yani $W$, $\bigcap_n U_n$ ile kesişir. $W$ boş olmayan herhangi bir açık küme olduğundan $\bigcap_n U_n$ yoğundur.
+:::
+
+::: lean thm:baire-category
 :::
 
 @fig:baire-nested-balls içindeki resim, kuruluşu düzlemde gösterir; burada her $U_n$ bir eğrinin tümleyenidir. Eğriler kapalıdır ve hiçbir daire içermez, bu yüzden tümleyenleri yoğun açık kümelerdir. Her yeni yuvar bir öncekinin içinde yer alır ve bir sonraki eğriyle kesişmez.
@@ -49,6 +52,9 @@ $X$ boş olmayan tam bir metrik uzay olsun.
 3. $A_n = F_n \setminus \operatorname{int} F_n$ kümesi, $F_n$ ile $X \setminus \operatorname{int} F_n$ kapalı kümesinin kesişimi olarak kapalıdır. İçi boştur: $A_n$ içindeki bir açık küme $F_n$ içindedir, dolayısıyla $\operatorname{int} F_n$ içindedir, ama aynı zamanda $\operatorname{int} F_n$ ile kesişmez. Yani her $A_n$ hiçbir yerde yoğun olmayan bir kümedir. $V$, $X \setminus \overline{\bigcup_n \operatorname{int} F_n}$ açık kümesi olsun. $V$'nin her noktası bir $F_n$ içindedir ve hiçbir $\operatorname{int} F_n$ içinde değildir, yani bir $A_n$ içindedir. Böylece $V \subseteq \bigcup_n A_n$ birinci kategoridendir ve 2. madde gereğince $V = \varnothing$ olur. Bu, $\bigcup_n \operatorname{int} F_n$ kümesinin yoğun olduğunu söyler.
 :::
 
+::: lean cor:baire-category
+:::
+
 Uygulamaların çoğunun kullandığı biçim 3. maddedir. Sayılabilir çoklukta kapalı kümeyle örtülen tam bir uzayda, bu kümelerden birinin içinde kalan bir yuvar vardır. Sonraki kısımlardaki uygulamalar $F_n$ kapalı kümelerini $n$ sayısını içeren bir sınırla seçer; sonra 3. madde, bu sınırın geçerli olduğu bir yuvar verir.
 
 ## Baire uzayları
@@ -57,6 +63,9 @@ Uygulamaların çoğunun kullandığı biçim 3. maddedir. Sayılabilir çoklukt
 
 ::: definition def:baire-space (Baire uzayı)
 Bir $X$ metrik uzayında yoğun açık kümelerin her sayılabilir kesişimi $X$ içinde yoğunsa $X$'e bir **Baire uzayı** (Baire space) denir.
+:::
+
+::: lean def:baire-space
 :::
 
 Yani @thm:baire-category, her tam metrik uzayın bir Baire uzayı olduğunu söyler. @prop:baire-residual-dense-open ve @cor:baire-category ispatları yalnızca bu özelliği kullanır, bu yüzden bu sonuç boş olmayan her Baire uzayında geçerlidir.

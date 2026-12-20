@@ -1,7 +1,7 @@
 ---
 title: Fonksiyonların yüzey integralleri
 source: content/N2-multivariable-calculus/14-surfaces/04-surf-integral.md
-source_hash: "7d380a9c"
+source_hash: "69e72110"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $\mathbf{r}$, parametre tanım kümesi $D$ olan bir regüler yüzey yaması olsun, $S = \mathbf{r}(D)$ olsun ve $f$, $S$ üzerinde sürekli bir fonksiyon olsun. $f$ fonksiyonunun $S$ üzerindeki **yüzey integrali** (surface integral) şudur:
 $$ \iint_S f \, dS = \iint_D f\big( \mathbf{r}(u, v) \big) \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, dA . $$ {#eq:surf-integral}
 Görüntüleri yalnızca kenarları boyunca kesişen sonlu sayıda yamadan oluşan bir yüzey için bu, yamalar üzerindeki integrallerin toplamıdır.
+:::
+
+::: lean def:surface-integral-scalar
 :::
 
 Sağdaki integrand $D$ üzerinde süreklidir, bu yüzden integral vardır. $f = 1$ için @def:surface-area ile verilen alanı elde ederiz. Yüzey integrali, Bölüm 10'daki integrallerin kurallarına uyar. $f$ bakımından doğrusaldır, $f \ge 0$ olduğunda negatif değildir ve $\min f \cdot \operatorname{area}(S)$ ile $\max f \cdot \operatorname{area}(S)$ arasında kalır. Yamanın seçimine bağlı olmadığını @sec:surf-reparametrization kısmında ispatlarız.

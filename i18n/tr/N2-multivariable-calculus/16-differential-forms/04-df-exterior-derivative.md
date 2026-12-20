@@ -1,7 +1,7 @@
 ---
 title: Dış türev
 source: content/N2-multivariable-calculus/16-differential-forms/04-df-exterior-derivative.md
-source_hash: "bebdd4a2"
+source_hash: "eb184933"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $\omega$, $U$ üzerinde $C^2$ sınıfından bir $k$-form olsun. O zaman $d(d\ome
 Doğrusallık nedeniyle $\omega = f \, dx_I$ alın. $f_j = \partial f / \partial x_j$ ve $f_{jl} = \partial f_j / \partial x_l$ yazın. O zaman $d\omega = \sum_j f_j \, dx_j \wedge dx_I$ ve
 $$ d(d\omega) = \sum_{j=1}^{n} \sum_{l=1}^{n} f_{jl} \, dx_l \wedge dx_j \wedge dx_I . $$
 $l = j$ olan terimler 0'dır, çünkü $dx_j \wedge dx_j = 0$. $l \ne j$ için $(j, l)$ ve $(l, j)$ terimleri birbirini götürür: Schwarz teoremine (@thm:schwarz) göre $f_{jl} = f_{lj}$ ve $dx_j \wedge dx_l = -dx_l \wedge dx_j$.
+:::
+
+::: lean thm:d-squared-zero
 :::
 
 @eq:df-grad-curl-div ile birlikte, teorem $\mathbb{R}^3$ içindeki bir fonksiyon için $\operatorname{curl} \nabla f = \mathbf{0}$ der, bir 1-form için ise $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ der. Bunlar @prop:curl-grad-zero ve @prop:div-curl-zero önermeleridir: tek bir ispatı olan tek bir teoremin iki durumu.

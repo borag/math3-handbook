@@ -1,7 +1,7 @@
 ---
 title: Teorem
 source: content/A4-rings/07-chinese-remainder-rings/02-rcrt-theorem.md
-source_hash: "cc57b15d"
+source_hash: "41b6815e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ e_i \equiv 1 \pmod{I_i}, \qquad e_i \equiv 0 \pmod{I_j} \text{ şu durumda: }
 $(r_1 + I_1, \dots, r_k + I_k)$ çarpımın herhangi bir elemanı olsun. Şunu alın:
 $$ r = r_1 e_1 + r_2 e_2 + \dots + r_k e_k . $$
 $I_i$ modülünde $r_i e_i$ dışındaki her terim $0$'dır ve $r_i e_i \equiv r_i$ olur. Yani $\varphi(r) = (r_1 + I_1, \dots, r_k + I_k)$ ve $\varphi$ örtendir. Çekirdeği $I_1 \cap \dots \cap I_k$'dir ve bu, @prop:rcrt-product-inter gereğince $I_1 \cdots I_k$'ye eşittir. Birinci izomorfizma teoremi izomorfizmayı verir.
+:::
+
+::: lean thm:rcrt-crt
 :::
 
 Bütün işi $e_i$ elemanları yapar. $I = I_1 \cdots I_k$ modülündeki sınıfları, $R/I$ içinde şunları sağlar:
@@ -58,6 +61,9 @@ sisteminin bir çözümü vardır ve herhangi iki çözüm $M$'nin bir katı kad
 
 ::: proof
 @ex:rcrt-coprime-z gereğince $m_i \mathbb{Z}$ idealleri ikişer ikişer aralarında asaldır ve çarpımları $M\mathbb{Z}$'dir. @thm:rcrt-crt teoremini uygulayın. Sistemin bir çözümü, $\varphi(x) = (a_1, \dots, a_k)$ olan bir $x$'tir. $\varphi$ örten olduğu için çözüm vardır ve iki çözüm, $M\mathbb{Z}$ çekirdeğinin bir elemanı kadar farklıdır.
+:::
+
+::: lean cor:rcrt-f1
 :::
 
 Bu sonuç, F1'deki @thm:chinese-remainder ve @cor:pc-crt-many sonuçlarını içerir. A3'teki $\mathbb{Z}/mn \cong \mathbb{Z}/m \times \mathbb{Z}/n$ grup izomorfizmasını da içerir (@thm:sdp-crt), çünkü bir halka izomorfizması toplamayı korur. İspat bir yöntem verir. $M_i = M / m_i$ sayısı $m_i$ ile aralarında asal olduğu için $m_i$ modülünde bir $u_i$ tersi vardır ve $e_i = u_i M_i$ elemanı, öbür ideallerin çarpımı olan $M_i \mathbb{Z}$ içinde bulunur.

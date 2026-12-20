@@ -1,7 +1,7 @@
 ---
 title: Kapalı fonksiyon teoremi
 source: content/N3-real-analysis/11-banach-derivatives/07-bder-implicit.md
-source_hash: "95689519"
+source_hash: "f44b36db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Bu dönüşümün sınırlı tersi $(u, w) \mapsto \big( u, \; D_2 F(a, b)^{-1}(
 $U_0 = \{ x \in X : (x, 0) \in V_0 \}$ olsun. Bu küme açıktır, $a$'yı içerir ve $g(x) = \psi(x, 0)$ alırız. O zaman $g$ bir $C^1$ dönüşümdür ve $g(a) = b$ olur. $(x, y) \in W_0$ için $F(x, y) = 0$, $\Phi(x, y) = (x, 0)$ demektir. $\Phi$, $W_0$'ı $V_0$'a birebir örten biçimde gönderdiği ve tersi $\Psi$ olduğu için bu, ancak ve ancak $(x, 0) \in V_0$ ve $(x, y) = \Psi(x, 0)$ ise, yani $x \in U_0$ ve $y = g(x)$ ise doğrudur.
 
 Tersinir operatörlerin kümesi açıktır (@prop:bder-inverse-operators) ve $x \mapsto D_2 F(x, g(x))$ süreklidir. Bu yüzden $U_0$'ı küçülttükten sonra, $x \in U_0$ için $D_2 F(x, g(x))$ tersinirdir. $F(x, g(x)) = 0$ eşitliğine uygulanan zincir kuralı $D_1 F(x, g(x)) + D_2 F(x, g(x)) \, Dg(x) = 0$ verir. Bu da @eq:bder-implicit-derivative eşitliğidir.
+:::
+
+::: lean thm:bder-implicit-function
 :::
 
 $Dg$ formülü, $F(x, g(x)) = 0$ eşitliğinin türevini alıp $Dg$'yi çözerek elde edilen formüldür. Teorem, $g$'nin var olduğunu ve $C^1$ olduğunu garanti eder, bu yüzden bu hesap meşrudur. Birim çember için, yani $F(x, y) = x^2 + y^2 - 1$ için formül $g'(x) = -x/y$ verir. @fig:bder-implicit içindeki resim, varsayımın iki durumunu gösterir.

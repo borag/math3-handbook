@@ -1,7 +1,7 @@
 ---
 title: Kompakt kümelerde global ekstremumlar
 source: content/N2-multivariable-calculus/07-extrema/05-ext-compact.md
-source_hash: "a443be14"
+source_hash: "3e90a3ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $K \subseteq \mathbb{R}^n$ kompakt ve boş olmayan bir küme olsun. $f \colon K 
 
 ::: proof
 Bu değerler @thm:extreme-value-rn gereğince vardır. $f(\mathbf{q})$ en büyük değer olsun. $\mathbf{q}$, $K$'nin bir iç noktasıysa (@def:interior), $B(\mathbf{q}, r) \subseteq K$ olan bir yuvar vardır. Bu açık yuvar üzerinde $f$'nin $\mathbf{q}$'da yerel bir maksimumu vardır, bu yüzden @thm:fermat-rn gereğince $\nabla f(\mathbf{q}) = \mathbf{0}$ olur. $\mathbf{q}$ bir iç nokta değilse, $\mathbf{q}$ çevresindeki her yuvar $K$'nin tümleyenini keser ve $K$'nin bir noktası olan $\mathbf{q}$'yu da içerir. Yani $\mathbf{q} \in \partial K$ olur (@def:boundary). Aynı akıl yürütme en küçük değer için de geçerlidir.
+:::
+
+::: lean prop:ext-candidates
 :::
 
 Bu, üç adımlı bir yöntem verir.

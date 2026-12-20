@@ -1,7 +1,7 @@
 ---
 title: Kutupsal, silindirik ve küresel koordinatlar
 source: content/N2-multivariable-calculus/05-chain-rule/06-chain-coordinates.md
-source_hash: "4d758ce4"
+source_hash: "7dea4713"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ $$ J_{\mathbf{Q}} = \begin{bmatrix} \sin\varphi & \rho\cos\varphi & 0 \\ 0 & 0 &
 Determinantı ikinci satıra göre açalım: 0 olmayan tek eleman 2. satır ve 3. sütundaki 1'dir ve işareti $(-1)^{2+3} = -1$'dir, bu yüzden şunu buluruz:
 $$ \det J_{\mathbf{Q}} = -\det \begin{bmatrix} \sin\varphi & \rho\cos\varphi \\ \cos\varphi & -\rho\sin\varphi \end{bmatrix} = -(-\rho\sin^2\varphi - \rho\cos^2\varphi) = \rho . $$
 @eq:chain-det ve @eq:chain-cylindrical gereğince $\det J_{\mathbf{S}} = \det J_{\mathbf{C}}(\mathbf{Q}) \cdot \det J_{\mathbf{Q}} = \rho\sin\varphi \cdot \rho$ bulunur.
+:::
+
+::: lean prop:chain-spherical-determinant
 :::
 
 $\rho^2\sin\varphi$ çarpanının bir resmi vardır. Kenarları $\Delta\rho$, $\Delta\varphi$ ve $\Delta\theta$ olan küçük bir kutu, kenarları yaklaşık $\Delta\rho$, bir meridyen boyunca $\rho\,\Delta\varphi$ ve bir enlem çemberi boyunca $\rho\sin\varphi\,\Delta\theta$ olan bir küresel kabuk parçasına gider; bu çemberin yarıçapı $\rho\sin\varphi$'dir. Üç kenarın çarpımı $\rho^2\sin\varphi \, \Delta\rho \, \Delta\varphi \, \Delta\theta$ olur.

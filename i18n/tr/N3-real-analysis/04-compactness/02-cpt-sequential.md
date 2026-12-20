@@ -1,7 +1,7 @@
 ---
 title: Dizisel kompaktlık
 source: content/N3-real-analysis/04-compactness/02-cpt-sequential.md
-source_hash: "c8a1d99d"
+source_hash: "0629fcd4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $X$ içindeki bir $(x_n)$ dizisinin alt dizisi, N1'deki gibi (@def:subsequence),
 
 ::: definition def:cpt-sequentially-compact (Dizisel kompakt küme)
 Bir $X$ metrik uzayının bir $K$ alt kümesi için, $K$'nin noktalarından oluşan her dizinin $K$'nin bir noktasına yakınsayan bir alt dizisi varsa $K$'ye **dizisel kompakt** (sequentially compact) denir.
+:::
+
+::: lean def:cpt-sequentially-compact
 :::
 
 Limit $K$ içinde olmalıdır. $(0, 1]$ aralığı dizisel kompakt değildir: $1/n$ dizisi $\mathbb{R}$ içinde $0$'a yakınsar, bu yüzden her alt dizisi de $0$'a yakınsar ve $0$, $(0, 1]$ içinde değildir. Kompaktlıkta olduğu gibi, tanım yalnızca $K$'nin noktaları arasındaki uzaklıkları kullanır. Bu yüzden $K$, ancak ve ancak $K$ metrik uzayı dizisel kompakt ise $X$ içinde dizisel kompakttır.
@@ -28,6 +31,9 @@ $\mathbb{R}^m$ içindeki her kapalı sınırlı $K$ alt kümesi, $d_1$, $d_2$ ve
 @thm:bolzano-weierstrass gereğince, ilk koordinatların $(x_{n,1})$ dizisinin yakınsak bir alt dizisi vardır. Bu alt diziye geçin. Onun ikinci koordinatları yine sınırlıdır, bu yüzden onların da yakınsak bir alt dizisi vardır ve bu alt diziye geçeriz. Yakınsak bir dizinin alt dizisi yine yakınsar, bu yüzden ilk koordinatlar yakınsamaya devam eder. $m$ adımdan sonra, her koordinatı yakınsayan bir $(x_{n_k})$ alt dizisi elde ederiz. Koordinatlar sırasıyla $y_j$'ye yakınsasın. O zaman $y = (y_1, \dots, y_m)$ için $d_\infty(x_{n_k}, y) \to 0$ olur, çünkü $0$'a yakınsayan $m$ niceliğin maksimumu $0$'a yakınsar. $K$ kapalı olduğundan, @thm:mtop-closed-sequential gereğince $y \in K$ olur.
 :::
 
+::: lean prop:cpt-rm-sequential
+:::
+
 $m = 1$ ve $K = [a, b]$ için bu, N1'deki teoremin, limitlerin $a \le x_n \le b$ eşitsizliklerini koruduğu olgusuyla birlikte ifadesidir. Karşıtı her metrik uzayda geçerlidir, bunu sonraki önerme gösterir.
 
 ::: proposition prop:cpt-sequential-closed-bounded (Dizisel kompakt kümeler kapalı ve sınırlıdır)
@@ -38,6 +44,9 @@ Bir $X$ metrik uzayının her dizisel kompakt $K$ kümesi kapalı ve sınırlıd
 $x_n \in K$ olsun ve $X$ içinde $x_n \to x$ olsun. Bir alt dizi $K$'nin bir noktasına yakınsar ve aynı zamanda $x$'e de yakınsar, bu yüzden limitler tek olduğundan $x \in K$ olur. @thm:mtop-closed-sequential gereğince $K$ kapalıdır.
 
 $K$'nin sınırlı olmadığını varsayın ve bir $a \in X$ sabitleyin. Her $n$ için $d(x_n, a) > n$ olacak biçimde $x_n \in K$ seçin. Bir alt dizi $y$'ye yakınsasaydı, $d(x_{n_k}, a) \le d(x_{n_k}, y) + d(y, a)$ sınırlı kalırdı. Ama $d(x_{n_k}, a) > n_k \ge k$ olur. Bu yüzden hiçbir alt dizi yakınsamaz, bu bir çelişkidir.
+:::
+
+::: lean prop:cpt-sequential-closed-bounded
 :::
 
 ## İki araç
@@ -52,6 +61,9 @@ $(x_n)$, $X$ içinde bir dizi olsun ve $x \in X$ olsun. $(x_n)$'nin bir alt dizi
 $x_{n_k} \to x$ ise her $B(x, r)$ yuvarı yeterince büyük her $k$ için $x_{n_k}$'yi içerir ve bunlar sonsuz sayıda indistir. Tersine, $x_{n_1} \in B(x, 1)$ olacak biçimde $n_1$ seçin. $n_k$ verildiğinde, $B(x, 1/(k + 1))$ yuvarı sonsuz sayıda $n$ için $x_n$ içerir, dolayısıyla bir $n_{k+1} > n_k$ için de içerir. O zaman $d(x_{n_k}, x) < 1/k$ olur, yani $x_{n_k} \to x$.
 :::
 
+::: lean lem:cpt-cluster
+:::
+
 İkinci araç, dizisel kompaktlığı tamlıkla bağlar.
 
 ::: proposition prop:cpt-sequential-complete (Dizisel kompakt uzaylar tamdır)
@@ -60,6 +72,9 @@ Her dizisel kompakt metrik uzay tamdır. Özellikle, bir metrik uzayın her dizi
 
 ::: proof
 $(x_n)$, dizisel kompakt $K$ uzayında bir Cauchy dizisi olsun. Bir alt dizi $x \in K$ noktasına yakınsar. @prop:cmpl-cauchy-bounded önermesinin 3. maddesi gereğince, bütün dizi $x$'e yakınsar.
+:::
+
+::: lean prop:cpt-sequential-complete
 :::
 
 ## Yakınsak alt dizisi olmayan sınırlı diziler

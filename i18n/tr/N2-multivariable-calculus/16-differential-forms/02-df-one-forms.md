@@ -1,7 +1,7 @@
 ---
 title: 1 dereceli formlar
 source: content/N2-multivariable-calculus/16-differential-forms/02-df-one-forms.md
-source_hash: "e8a76182"
+source_hash: "fc28b030"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $U$ üzerinde bir **1-form**, şu biçimde bir ifadedir:
 $$ \omega = a_1 \, dx_1 + a_2 \, dx_2 + \dots + a_n \, dx_n , $$
 burada $a_1, \dots, a_n$ katsayıları $U$ üzerinde fonksiyonlardır. Katsayıları $C^k$ sınıfından ise form da $C^k$ sınıfındandır. Bir $\mathbf{x} \in U$ noktasında form, bir $\mathbf{v} \in \mathbb{R}^n$ vektörünü şu sayıya götürür:
 $$ \omega(\mathbf{x})(\mathbf{v}) = a_1(\mathbf{x}) \, v_1 + a_2(\mathbf{x}) \, v_2 + \dots + a_n(\mathbf{x}) \, v_n . $$ {#eq:df-one-form-value}
+:::
+
+::: lean def:differential-1-form
 :::
 
 Özel olarak $dx_i(\mathbf{v}) = v_i$ olur: $dx_i$ formu bir vektörü onun $i$. koordinatına götürür. Her noktada $\omega(\mathbf{x})$, $\mathbb{R}^n$ üzerinde doğrusal bir fonksiyondur, yani bir satır vektörüdür. Bir vektör alanı ise bir sütun vektörü verir.

@@ -1,7 +1,7 @@
 ---
 title: Doğru üzerinde ve düzlemde uzaklıklar
 source: content/N3-real-analysis/01-metric-spaces/01-ms-distances.md
-source_hash: "9419dbd1"
+source_hash: "bcdf82c0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $$ q(t) = \sum_{k=1}^n (t a_k + b_k)^2 = A t^2 + 2 C t + B $$
 en az 0'dır. $t = -C/A$ alın; $q$ ikinci dereceden polinomu en küçük değerini burada alır. O zaman $q(-C/A) = B - C^2/A \ge 0$ olur, yani $C^2 \le AB$. Karekök almak $|C| \le \sqrt{A}\sqrt{B}$ verir.
 :::
 
+::: lean lem:ms-cauchy-schwarz-sums
+:::
+
 ::: proposition prop:ms-euclidean-triangle (Öklid uzaklığı için üçgen eşitsizliği)
 $\mathbb{R}^n$'nin her $x$, $y$ ve $z$ noktası için, $d_2(x, y) = \big( \sum_{k=1}^n (x_k - y_k)^2 \big)^{1/2}$ olmak üzere,
 $$ d_2(x, z) \le d_2(x, y) + d_2(y, z) . $$
@@ -72,6 +75,9 @@ $$ d_2(x, z) \le d_2(x, y) + d_2(y, z) . $$
 $a_k = x_k - y_k$ ve $b_k = y_k - z_k$ yazın; böylece $a_k + b_k = x_k - z_k$ olur. @lem:ms-cauchy-schwarz-sums gereğince
 $$ \sum (a_k + b_k)^2 = \sum a_k^2 + 2 \sum a_k b_k + \sum b_k^2 \le \sum a_k^2 + 2 \Big(\sum a_k^2\Big)^{1/2} \Big(\sum b_k^2\Big)^{1/2} + \sum b_k^2 . $$
 Sağ taraf, $(\sum a_k^2)^{1/2} + (\sum b_k^2)^{1/2}$ toplamının karesidir. Böylece $d_2(x, z)^2 \le \big(d_2(x, y) + d_2(y, z)\big)^2$ olur ve iki tarafın karekökü istenen sonucu verir.
+:::
+
+::: lean prop:ms-euclidean-triangle
 :::
 
 Aynı formüller, her $n$ için $\mathbb{R}^n$ üzerinde $n$ koordinat üzerinden toplamlar ve maksimumlarla $d_1$, $d_2$ ve $d_\infty$ uzaklıklarını tanımlar. Yukarıdaki ispatlar her $n$ için değişmeden işler. @eq:ms-plane-comparison yerine $d_\infty \le d_2 \le d_1 \le n\, d_\infty$ elde ederiz, çünkü $n$ terimli bir toplam, en büyük terimin en çok $n$ katıdır.

@@ -1,7 +1,7 @@
 ---
 title: Halkaların çarpımı
 source: content/A4-rings/07-chinese-remainder-rings/03-rcrt-products.md
-source_hash: "62e4970a"
+source_hash: "6cce171b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Teorem, bir bölüm halkasını halkaların bir çarpımına dönüştürür. Bu
 $R_1, \dots, R_k$ halkalar olsun. $r_i \in R_i$ olmak üzere $(r_1, \dots, r_k)$ dizilimlerinin kümesine **halkaların çarpımı** (product of rings) denir ve bu küme $R_1 \times \dots \times R_k$ ile gösterilir. İşlemler her bileşende ayrı ayrı yapılır:
 $$ (r_i) + (s_i) = (r_i + s_i), \qquad (r_i)(s_i) = (r_i s_i) . $$
 Sıfırı $(0, \dots, 0)$, birim elemanı $(1, \dots, 1)$'dir.
+:::
+
+::: lean def:rcrt-product-ring
 :::
 
 Halka aksiyomları her bileşende geçerlidir, bu yüzden dizilimler için de geçerlidir. Her çarpan değişmeli ise çarpım da değişmelidir. $\pi_i \colon (r_1, \dots, r_k) \mapsto r_i$ izdüşümü örten bir homomorfizmadır. Çekirdeği, $i$. bileşeni $0$ olan dizilimlerdir.
@@ -42,6 +45,9 @@ $R_1, \dots, R_k$ değişmeli halkalar olsun ve $P = R_1 \times \dots \times R_k
 3. $(e_i)^2 = (e_i^2)$ olur ve bu, ancak ve ancak her bileşende $e_i^2 = e_i$ ise $(e_i)$'ye eşittir.
 :::
 
+::: lean prop:rcrt-units-product
+:::
+
 2. madde bölüm halkalarını ve maksimal idealleri verir. $P$'nin $I_1 \times \dots \times I_k$ idealine göre bölüm halkası, her bileşeni indirgeyen dönüşüme uygulanan birinci izomorfizma teoremiyle $R_1/I_1 \times \dots \times R_k/I_k$ olur. Bu bölüm halkası ancak ve ancak çarpanlardan biri olan $R_i/I_i$ bir cisim ve öbür bütün çarpanlar sıfır ise bir cisimdir. Bu yüzden $R \times S$ halkasının maksimal idealleri, $M$, $R$ içinde ve $N$, $S$ içinde maksimal olmak üzere $M \times S$ ve $R \times N$ idealleridir.
 
 3. madde idempotent elemanları sayar. Bir $D$ tamlık bölgesinin yalnızca $0$ ve $1$ idempotent elemanları vardır: $e^2 = e$ ise $e(1 - e) = 0$ olur, dolayısıyla $e = 0$ ya da $e = 1$ olur. Bu yüzden $k$ tamlık bölgesinin çarpımının tam olarak $2^k$ idempotent elemanı vardır: sıfırlardan ve birlerden oluşan dizilimler. @fig:rcrt-idempotents içindeki resim bunları $\mathbb{Z}/30 \cong \mathbb{Z}/2 \times \mathbb{Z}/3 \times \mathbb{Z}/5$ için gösteriyor.
@@ -68,6 +74,9 @@ $(1 - e)^2 = 1 - 2e + e^2 = 1 - e$ ve $e(1 - e) = e - e^2 = 0$ olur. $e + (1 - e
 $R \to Re$, $r \mapsto re$ dönüşümü toplamsaldır ve çarpımları korur, çünkü $e^2 = e$ olduğunda $(rs)e = (re)(se)$ olur. Dönüşüm $1$'i $e$'ye gönderir ve $e$, $Re$ halkasının birim elemanıdır. Dönüşüm örtendir ve çekirdeği $re = 0$ olan $r$ elemanlarının kümesidir. $(1 - e)$ idealinin her elemanı için $r(1 - e)e = 0$ olur ve $re = 0$ ise $r = r(1 - e)$ olur. Bu yüzden çekirdek $(1 - e)$'dir ve $Re \cong R/(1 - e)$ olur.
 
 $e \neq 0, 1$ olsun. $1 = r(1 - e)$ ise $e$ ile çarparak $e = r(1 - e)e = 0$ buluruz, bu yanlıştır. Bu yüzden $(1 - e) \neq R$ olur ve $R/(1 - e)$ sıfır değildir. Aynı biçimde, $e$ ile $1 - e$ yer değiştirerek, $R/(e) \neq 0$ olur. Son cümle için bir yönde $(1, 0)$ elemanını, öbür yönde izomorfizmayı kullanın.
+:::
+
+::: lean prop:rcrt-idempotent-split
 :::
 
 Böylece $R$, $Re \times R(1 - e)$ olarak ayrılır. $Re$ kümesi, Bölüm 1 anlamında $R$'nin bir alt halkası değildir, çünkü birim elemanı olan $e$, $R$'nin birim elemanı $1$ değildir. Ama kendi başına bir halkadır.

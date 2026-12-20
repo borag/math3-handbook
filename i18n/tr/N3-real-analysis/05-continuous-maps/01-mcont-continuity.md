@@ -1,7 +1,7 @@
 ---
 title: Bir noktada süreklilik
 source: content/N3-real-analysis/05-continuous-maps/01-mcont-continuity.md
-source_hash: "1dcb16bb"
+source_hash: "170c74a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu bölüm boyunca $X$ ve $Y$, $d_X$ ve $d_Y$ metriklerine sahip metrik uzaylard
 Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $\delta > 0$ varsa, $f \colon X \to Y$ dönüşümü $x \in X$ noktasında süreklidir:
 $$ d_Y(f(x'), f(x)) < \varepsilon \quad \text{şu koşulu sağlayan her } x' \in X \text{ için: } d_X(x', x) < \delta . $$
 $f$ dönüşümü $X$'in her noktasında sürekli ise $f$'ye **sürekli dönüşüm** (continuous map) denir.
+:::
+
+::: lean def:mcont-continuous
 :::
 
 Yuvar diliyle, $f$ dönüşümünün $x$ noktasında sürekli olması, her $B(f(x), \varepsilon)$ yuvarının, $x$ çevresindeki bir yuvarın $f(B(x, \delta))$ görüntüsünü içermesi demektir. $|x - y|$ uzaklığıyla donatılmış, gerçek sayılardan oluşan bir küme üzerindeki bir fonksiyon için bu, N1'in tanımıdır (@def:continuous-at). $\delta$ sayısı $\varepsilon$'a ve $x$ noktasına bağlı olabilir.
@@ -32,6 +35,9 @@ $f$ dönüşümü $x$ noktasında sürekli olsun, $x_n \to x$ olsun ve $\varepsi
 Tersine, $f$ dönüşümü $x$ noktasında sürekli olmasın. O zaman bir $\varepsilon > 0$ için hiçbir $\delta$ işe yaramaz. Yani her $n$ için $\delta = 1/n$ işe yaramaz ve $d(x_n, x) < 1/n$ ile $d(f(x_n), f(x)) \ge \varepsilon$ koşullarını sağlayan bir $x_n$ noktası vardır. $(x_n)$ dizisi $x$'e yakınsar, $(f(x_n))$ dizisi ise $f(x)$'e yakınsamaz.
 :::
 
+::: lean prop:mcont-sequential
+:::
+
 Dizi biçimi, sürekli dönüşümleri birleştirme kurallarını kısa hâle getirir.
 
 ::: proposition prop:mcont-composition (Bileşkeler ve işlemler)
@@ -42,6 +48,9 @@ Dizi biçimi, sürekli dönüşümleri birleştirme kurallarını kısa hâle ge
 ::: proof
 1. $x_n \to x$ olsun. O zaman @prop:mcont-sequential gereğince $f(x_n) \to f(x)$ olur, yine @prop:mcont-sequential gereğince $g(f(x_n)) \to g(f(x))$ olur.
 2. $x_n \to x$ olsun. O zaman $f(x_n) \to f(x)$ ve $g(x_n) \to g(x)$ olur. Gerçek sayı dizileri için limit kuralları $f(x_n) + g(x_n)$, $f(x_n) g(x_n)$ ve $f(x_n)/g(x_n)$ dizilerinin limitlerini verir. Maksimum için $\max(a, b) = \tfrac12 (a + b + |a - b|)$ eşitliğini ve mutlak değerin sürekliliğini kullanın.
+:::
+
+::: lean prop:mcont-composition
 :::
 
 ## Örnekler

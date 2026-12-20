@@ -1,7 +1,7 @@
 ---
 title: Banach uzayları
 source: content/N3-real-analysis/07-normed-spaces/03-nsp-banach.md
-source_hash: "59c3e9dc"
+source_hash: "3dc7a559"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm 3'teki tamlık sonuçları metrik uzaylar hakkındaydı. Bu uzayların �
 
 ::: definition def:nsp-banach-space (Banach uzayı)
 $d(x, y) = \lVert x - y \rVert$ metriğine göre tam olan normlu uzaya **Banach uzayı** (Banach space) denir.
+:::
+
+::: lean def:nsp-banach-space
 :::
 
 Bir Banach uzayının her kapalı alt uzayı, @thm:cmpl-closed-subspace gereğince bir Banach uzayıdır. Bir uzayda iki denk norm aynı Cauchy dizilerini verir, bu yüzden uzay ya her iki norm için de Banach uzayıdır ya da hiçbiri için değildir. Sonraki teorem önceki bölümlerdeki Banach uzaylarını toplar ve yenisini ekler: bir metrik uzay üzerindeki sınırlı sürekli fonksiyonların uzayı.
@@ -31,6 +34,9 @@ $$ \sum_{k = 1}^{K} \big| x^{(n)}_k - x^{(m)}_k \big| < \varepsilon . $$
 Bu sonlu toplamda $m \to \infty$, sonra $K \to \infty$ yapın. Bu, $\sum_k |x^{(n)}_k - x_k| \le \varepsilon$ sonucunu verir. Yani $x^{(n)} - x$, $\ell^1$ içindedir ve $x = x^{(n)} - (x^{(n)} - x)$ de öyledir. Ayrıca her $n \ge N$ için $\lVert x^{(n)} - x \rVert_1 \le \varepsilon$ olur ve $\ell^1$ içinde $x^{(n)} \to x$ olur.
 :::
 
+::: lean thm:nsp-ck-banach
+:::
+
 Aynı ispat, $1 \le p < \infty$ için $\ell^p$ uzayının, @exr:ms-lp-spaces içindeki normla bir Banach uzayı olduğunu gösterir. @exr:nsp-c0-closed, $c_0$ uzayının $\ell^\infty$'un kapalı bir alt uzayı olduğunu gösterir, dolayısıyla o da bir Banach uzayıdır.
 
 Bazı normlu uzaylar tam değildir. $\lVert \cdot \rVert_1$ ile $C[0, 1]$ uzayı, @prop:cmpl-l1-incomplete gereğince tam değildir. $c_{00}$ uzayı, @chk:nsp-normed gereğince $\ell^\infty$'da kapalı değildir, bu yüzden tam değildir. $[0, 1]$ üzerindeki polinomlar sup normuyla $C[0, 1]$'in bir alt uzayını oluşturur ve $\sum_{k \le n} x^k/k!$ Taylor polinomları orada $e^x$'e düzgün yakınsar. $e^x$ fonksiyonu bir polinom değildir, çünkü türevlerinin hiçbiri $0$ değildir. Dolayısıyla polinomların alt uzayı kapalı değildir ve tam değildir. N1'in Weierstrass yaklaşım teoremi (@thm:weierstrass-approximation) daha fazlasını söyler: bu alt uzayın kapanışı $C[0, 1]$'in tamamıdır.
@@ -50,6 +56,9 @@ $$ \lVert s_m - s_n \rVert = \Big\lVert \sum_{k = n+1}^{m} x_k \Big\rVert \le \s
 Sağ taraf, yakınsak bir gerçek sayı serisinin kuyruğudur, bu yüzden $n \to \infty$ iken $0$'a yakınsar. Böylece $(s_n)$ bir Cauchy dizisidir ve $V$ tam olduğu için yakınsar. Her $n$ için $\lVert s_n \rVert \le \sum_{k \le n} \lVert x_k \rVert$ eşitsizliği geçerlidir ve norm süreklidir, bu yüzden toplam için sınır $n \to \infty$ iken çıkar. Ters yön @exr:nsp-absolute-series alıştırmasındadır.
 :::
 
+::: lean thm:nsp-absolute-series
+:::
+
 N1'in M-testi (@thm:weierstrass-m-test), bu teoremin $B(X)$ Banach uzayındaki hâlidir. $X$ artık herhangi bir küme olabilir ve fonksiyonlar $\mathbb{R}^m$'ye ya da başka bir Banach uzayına giden dönüşümler olabilir.
 
 ::: proposition prop:nsp-m-test (Weierstrass M-testi)
@@ -60,6 +69,9 @@ $X$ bir metrik uzaysa ve her $u_k$ sürekliyse, $f$ süreklidir.
 
 ::: proof
 $\sum \lVert u_k \rVert_\infty \le \sum M_k$ olduğundan $\sum u_k$ serisi $B(X)$ içinde mutlak yakınsar. $B(X)$ tamdır, bu yüzden seri @thm:nsp-absolute-series gereğince $B(X)$ içinde yakınsar ve $B(X)$ içindeki yakınsama düzgün yakınsamadır. $f - s_n$ farkı, $\sum_{k > n} u_k$ serisinin toplamıdır ve @thm:nsp-absolute-series içindeki sınır kuyruk sınırını verir. Her $u_k$ sürekliyse kısmi toplamlar kapalı $C_b(X)$ alt uzayında yer alır ve limitleri $f$ de öyledir.
+:::
+
+::: lean prop:nsp-m-test
 :::
 
 ::: example ex:nsp-cosine-series (Kosinüslerden bir seri)

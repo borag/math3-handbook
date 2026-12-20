@@ -1,14 +1,14 @@
 ---
 title: Esas ideal bölgelerinin ötesi
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "52078a67"
+source_hash: "5ec10de3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Yapı teoreminin durduğu yer
 
-Yapı teoreminin (@thm:snf-structure) iki varsayımı vardır: halka bir esas ideal bölgesidir ve modül sonlu üreteçlidir. Bu kısım her birini sırayla bırakır ve devirli modüllerin direkt toplamı olmayan bir modül gösterir. Her örnek tek bir fikre dayanır: bir bölgede sıfırdan farklı iki eleman her zaman buluşur.
+Yapı teoreminin (@thm:snf-structure) iki varsayımı vardır: halka bir esas ideal bölgesidir ve modül sonlu üreteçlidir. Her örnek tek bir fikre dayanır: bir bölgede sıfırdan farklı iki eleman her zaman buluşur.
 
 ## İki değişken
 
@@ -48,11 +48,11 @@ $\mathbb{Z}$'nin sayılabilir sonsuz kopyasının çarpımı olan $\mathbb{Z}^{\
 3. Her $\mathbb{Z}^{\mathbb{N}} \to \mathbb{Z}$ homomorfizması, bir $N$ için, $N$ tane sıfırla başlayan dizilerde sıfırdır. Dolayısıyla $e_n$'lere kısıtlama yoluyla $\operatorname{Hom}(\mathbb{Z}^{\mathbb{N}}, \mathbb{Z}) \cong \mathbb{Z}^{(\mathbb{N})}$ olur [@specker1950].
 :::
 
-Madde 2, madde 1'deki başarısızlığı hiçbir sayılabilir sınamanın göremeyeceğini gösterir: $\mathbb{Z}^{\mathbb{N}}$'nin her sayılabilir parçası serbesttir ama bütünü değildir. Madde 3, madde 1'i verir. $\mathbb{Z}^{\mathbb{N}}$'nin bir $B$ tabanı olsaydı $B$ sayılamaz olurdu, çünkü $\mathbb{Z}^{\mathbb{N}}$ sayılamazdır ve sayılabilir bir küme üzerindeki serbest değişmeli grup sayılabilirdir. @thm:modh-free-universal gereğince $\mathbb{Z}$'ye giden homomorfizmalar $B \to \mathbb{Z}$ dönüşümleriyle eşleşirdi ve bunlardan sayılamaz sonsuz çoklukta vardır. Madde 3 ise yalnızca sayılabilir sonsuz çoklukta olduğunu söyler.
+Madde 3, madde 1'i verir. $\mathbb{Z}^{\mathbb{N}}$'nin bir $B$ tabanı olsaydı $B$ sayılamaz olurdu, çünkü $\mathbb{Z}^{\mathbb{N}}$ sayılamazdır ve sayılabilir bir küme üzerindeki serbest değişmeli grup sayılabilirdir. @thm:modh-free-universal gereğince $\mathbb{Z}$'ye giden homomorfizmalar $B \to \mathbb{Z}$ dönüşümleriyle eşleşirdi ve bunlardan sayılamaz sonsuz çoklukta vardır. Madde 3 ise yalnızca sayılabilir sonsuz çoklukta olduğunu söyler.
 
 ## Dedekind bölgeleri
 
-Esas ideal bölgeleriyle $k[x, y]$ arasında, $\mathbb{Z}[\sqrt{-5}]$ gibi sayı cisimlerinin tam sayılar halkaları yer alır. Burada ideallerin esas olması gerekmez ama sıfırdan farklı her ideal projektiftir. Steinitz teoremi (@thm:proj-steinitz) sonlu üreteçli projektif modülleri betimler: sıfırdan farklı her biri, bir $J$ ideali için $R^{n-1} \oplus J$ biçimindedir. Burada $n \geq 1$ onun rankıdır ve $J$, kesirler cisminin sıfırdan farklı bir elemanıyla çarpmaya kadar önemlidir. Böyle bir halka üzerinde burulmasız sonlu üreteçli bir modül ideallerin direkt toplamıdır, dolayısıyla projektiftir [@steinitz1911]. Burulma alt modülü $T$ olan sonlu üreteçli bir $M$ modülü için $M/T$ burulmasızdır, yani projektiftir ve $0 \to T \to M \to M/T \to 0$ dizisi @thm:proj-equivalent gereğince parçalanır. Böylece $M \neq T$ iken $M \cong T \oplus R^{n-1} \oplus J$ olur. Yapı teoremi tek bir değişiklikle geçerli kalır: serbest kısım $R^n$, $R^{n-1} \oplus J$ olur ve $J$'nin sınıfı yeni bir değişmezdir. A7 bu sonuçları bütün Dedekind bölgeleri için ispatlar.
+Esas ideal bölgeleriyle $k[x, y]$ arasında, $\mathbb{Z}[\sqrt{-5}]$ gibi sayı cisimlerinin tam sayılar halkaları yer alır. Burada ideallerin esas olması gerekmez ama sıfırdan farklı her ideal projektiftir. Steinitz teoremi (@thm:proj-steinitz) sonlu üreteçli projektif modülleri betimler: sıfırdan farklı her biri, bir $J$ ideali için $R^{n-1} \oplus J$ biçimindedir. Burada $n \geq 1$ onun rankıdır ve $J$, kesirler cisminin sıfırdan farklı bir elemanıyla çarpmaya kadar önemlidir. Böyle bir halka üzerinde burulmasız sonlu üreteçli bir modül ideallerin direkt toplamıdır, dolayısıyla projektiftir [@steinitz1911]. Burulma alt modülü $T$ olan sonlu üreteçli bir $M$ modülü için $M/T$ burulmasızdır, yani projektiftir ve $0 \to T \to M \to M/T \to 0$ dizisi @thm:proj-equivalent gereğince parçalanır. Böylece $M \neq T$ iken $M \cong T \oplus R^{n-1} \oplus J$ olur. Yapı teoremi tek bir değişiklikle geçerli kalır: serbest kısım $R^n$, $R^{n-1} \oplus J$ olur ve $J$'nin sınıfı yeni bir değişmezdir.
 
 ::: check chk:pidm-beyond
 1. $r \cdot x^2 + s \cdot (xy + y^2) = 0$ olacak biçimde, ikisi birden $0$ olmayan $r, s \in k[x, y]$ bulun.

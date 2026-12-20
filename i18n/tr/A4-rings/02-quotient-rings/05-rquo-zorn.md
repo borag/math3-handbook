@@ -1,7 +1,7 @@
 ---
 title: Maksimal idealler vardır
 source: content/A4-rings/02-quotient-rings/05-rquo-zorn.md
-source_hash: "f0fd1d0f"
+source_hash: "d92f61a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Ayrıca $I \subseteq U$ ve $1 \notin U$, çünkü $1$ hiçbir has idealde yer al
 Zorn lemmasına göre $\mathcal{S}$'nin bir [[maximal-element|maksimal elemanı]] $M$ vardır. O zaman $M$ bir maksimal idealdir. Gerçekten, $M \subseteq J \neq R$ olacak şekilde bir $J$ ideali alalım. O zaman $J \in \mathcal{S}$ olur, dolayısıyla $M$'nin seçimine göre $J = M$.
 :::
 
+::: lean prop:rquo-maximal-exists
+:::
+
 Dikkat isteyen adım $1 \notin U$ olmasıdır. Has ideal, $1$'i içermeyen bir idealdir ve $1$ içermeyen ideallerin birleşiminde de $1$ yoktur. Halkanın birim elemanına ihtiyaç duyduğu yer burasıdır.
 
 ::: corollary cor:rquo-nonunit-maximal (Tersinir olmayan her eleman bir maksimal idealde yer alır)
@@ -47,6 +50,9 @@ $R$, $1 \neq 0$ olan değişmeli bir halka olsun.
 ::: proof
 1. @prop:rquo-maximal-exists önermesini $I = \{0\}$ için uygulayın; $1 \neq 0$ olduğundan bu ideal hastır.
 2. $(a) = \{ra : r \in R\}$ ideali, ancak ve ancak bir $r$ için $ra = 1$ ise, yani $a$ tersinir ise $1$'i içerir. Dolayısıyla $(a)$ hastır ve @prop:rquo-maximal-exists ona uygulanır.
+:::
+
+::: lean cor:rquo-nonunit-maximal
 :::
 
 ::: pitfall pit:rquo-no-one (Birim elemanı olmayan halka)

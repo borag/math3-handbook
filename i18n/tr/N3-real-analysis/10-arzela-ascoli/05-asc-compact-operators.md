@@ -1,7 +1,7 @@
 ---
 title: Kompakt operatörler
 source: content/N3-real-analysis/10-arzela-ascoli/05-asc-compact-operators.md
-source_hash: "1473960d"
+source_hash: "d850e83a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:asc-compact-operator (Kompakt operatör)
 $V$ ve $W$ normlu uzaylar olsun ve $B = \{ x \in V : \lVert x \rVert \le 1 \}$, $V$'nin kapalı birim yuvarı olsun. $T(B)$ kümesi $W$ içinde göreli kompakt ise $T \colon V \to W$ doğrusal dönüşümüne **kompakt operatör** (compact operator) denir.
+:::
+
+::: lean def:asc-compact-operator
 :::
 
 Tanımdan hemen üç sonuç çıkar. Birincisi, kompakt bir operatör sınırlıdır, çünkü göreli kompakt bir küme sınırlıdır ve $\lVert x \rVert \le 1$ için $\lVert Tx \rVert \le \sup T(B)$ olur. İkincisi, sınırlı bir $A \subseteq V$ kümesi bir $rB$ yuvarının içinde kalır, bu yüzden $T(A) \subseteq r T(B)$ de göreli kompakttır. Üçüncüsü, @prop:asc-relatively-compact gereğince $T$, ancak ve ancak $V$ içindeki her sınırlı $(x_n)$ dizisi için $(T x_n)$ dizisinin $W$ içinde yakınsayan bir alt dizisi varsa kompakttır. Limitin $Tx$ biçiminde olması gerekmez.
@@ -53,6 +56,9 @@ $V$ normlu bir uzay, $W$ bir Banach uzayı olsun. $T_n \colon V \to W$ kompakt o
 
 ::: proof
 @prop:asc-relatively-compact önermesinin 2. maddesi gereğince $T(B)$'nin tümüyle sınırlı olduğunu göstermek yeter. $\varepsilon > 0$ olsun ve $\lVert T_n - T \rVert < \varepsilon/2$ olacak biçimde bir $n$ alalım. $T_n(B)$ kümesi göreli kompakttır, bu yüzden tümüyle sınırlıdır ve sonlu bir $\varepsilon/2$-ağı $\{ w_1, \dots, w_m \}$ vardır. $x \in B$ olsun. Bir $w_j$ için $\lVert T_n x - w_j \rVert < \varepsilon/2$ olur ve $\lVert Tx - T_n x \rVert < \varepsilon/2$ olur. Böylece $\lVert Tx - w_j \rVert < \varepsilon$ olur ve $w_j$ noktaları $T(B)$'nin sonlu bir $\varepsilon$-ağını oluşturur.
+:::
+
+::: lean prop:asc-compact-limit
 :::
 
 Bu, @thm:asc-integral-operator için ikinci bir ispat verir. $[a, b]$ aralığını $i = 0, \dots, m$ için $x_i = a + i(b - a)/m$ noktalarıyla bölün ve $\varphi_i$, $\varphi_i(x_i) = 1$ olan, her parçada doğrusal olan ve diğer noktalarda sıfır olan şapka fonksiyonu olsun. O zaman $[a, b]$ üzerinde $\sum_i \varphi_i = 1$ olur ve yalnızca $|x - x_i| < (b - a)/m$ iken $\varphi_i(x) \ne 0$ olabilir. Şu çekirdeği alın:

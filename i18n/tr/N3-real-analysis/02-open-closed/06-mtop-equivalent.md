@@ -1,7 +1,7 @@
 ---
 title: Denk metrikler
 source: content/N3-real-analysis/02-open-closed/06-mtop-equivalent.md
-source_hash: "0c0b2148"
+source_hash: "2bee80ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir uzayın açık kümeleri ve yakınsak dizileri metriğe yalnızca yuvarlar a
 
 ::: definition def:mtop-equivalent-metrics (Denk metrikler)
 Bir $X$ kümesi üzerindeki $d$ ve $d'$ metrikleri aynı açık kümeleri veriyorsa bunlara **denk metrikler** (equivalent metrics) denir.
+:::
+
+::: lean def:mtop-equivalent-metrics
 :::
 
 ::: proposition prop:mtop-equivalent-same-open (Denk metrikler için testler)
@@ -32,6 +35,9 @@ $X$ üzerindeki $d$ ve $d'$ metrikleri için şunlar birbirine denktir:
 3'ten 2'ye: 2'nin bir $x$ ve $r$ için bozulduğunu varsayın; diyelim ki hiçbir $B_{d'}(x, s)$ yuvarı $B_d(x, r)$ içinde değildir. Her $n$ için $d(x_n, x) \ge r$ olacak biçimde $x_n \in B_{d'}(x, 1/n)$ seçin. O zaman $d'$ için $x_n \to x$ olur, $d$ için olmaz. Bu, 3 ile çelişir.
 
 Son iddia için $B_{d'}(x, a r) \subseteq B_d(x, r)$ ve $B_d(x, r/b) \subseteq B_{d'}(x, r)$ olduğundan 2 sağlanır.
+:::
+
+::: lean prop:mtop-equivalent-same-open
 :::
 
 ::: figure fig:mtop-equivalent-balls {fig=n3-mtop-equivalent-balls width=0.5}

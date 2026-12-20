@@ -1,7 +1,7 @@
 ---
 title: Ters fonksiyon teoremi
 source: content/N3-real-analysis/11-banach-derivatives/06-bder-inverse.md
-source_hash: "a6d71442"
+source_hash: "096f4056"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sınırlı bir tersi olan sınırlı bir $A$ doğrusal dönüşümü, $X$'ten $Y
 
 ::: definition def:bder-local-inverse (Yerel ters)
 $U \subseteq X$ açık olsun, $f \colon U \to Y$ olsun ve $a \in U$ olsun. $a$'yı içeren açık bir $U_0 \subseteq U$ kümesi ve $f(a)$'yı içeren açık bir $V_0 \subseteq Y$ kümesi, $f$ dönüşümü $U_0$'ı $V_0$ üzerine birebir örten biçimde taşıyacak şekilde verilsin. Bu birebir örten dönüşümün tersi olan $g \colon V_0 \to U_0$ dönüşümüne $f$'nin $a$ noktasında bir **yerel ters**i (local inverse) denir.
+:::
+
+::: lean def:bder-local-inverse
 :::
 
 Yerel bir ters, $y \in V_0$ için $f(x) = y$ denkleminin $U_0$ içindeki bütün $x$ çözümlerini betimler: tek bir çözüm vardır ve o da $g(y)$'dir. Başka çözümler $U_0$'ın dışında kalabilir.
@@ -49,6 +52,9 @@ $$ g(y + k) - g(y) - B^{-1} k = h - B^{-1}\big( f(x + h) - f(x) \big) = -B^{-1} 
 $\varepsilon > 0$ olsun. Küçük $k$ için $h$ küçüktür, $\lVert r_x(h) \rVert \le \varepsilon \lVert h \rVert$ olur ve sağ tarafın normu en çok $2\beta \varepsilon \cdot 2\beta \lVert k \rVert$'dir. Böylece $g$, $y$ noktasında türevlenebilirdir ve $Dg(y) = B^{-1}$ olur; bu da @eq:bder-inverse-derivative-g eşitliğidir.
 
 *Adım 6: süreklilik.* $Dg$ dönüşümü, $g$'nin, $Df$'nin ve $B \mapsto B^{-1}$ tersleme dönüşümünün bileşkesidir. Üçü de süreklidir; sonuncusu @prop:bder-inverse-operators gereğince. Dolayısıyla $g$ bir $C^1$ dönüşümdür.
+:::
+
+::: lean thm:bder-inverse-function
 :::
 
 İspat, yarıçapları iki sayıdan verir: $A^{-1}$'in normu olan $\beta$ ve $Df$'nin $A$'ya $1/(2\beta)$ kadar yakın kaldığı bir yarıçap. @fig:bder-inverse-balls içindeki resim bunları karmaşık kare alma dönüşümü için gösterir.

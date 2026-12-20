@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="62.49pt" viewBox="0 0 377.57 62.49">
 <!-- figure s22-sty-design from figs/S22/s22-sty-design.py, function design; fig:sty-design -->
-<metadata id="m3-figure">{"name": "s22-sty-design", "source": "figs/S22/s22-sty-design.py", "function": "design", "labels": ["fig:sty-design"], "sha256": "baca23c221794d6fa3e0c6d231aa32bd83d8227c72358bea3784405cc5849575", "alt": "A flow chart. A box of volunteers on the left has two arrows marked by chance, to a box treatment group above and a box control group below. These lead to the boxes vaccine and placebo, and both lead to a box compare the rates on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s22-sty-design", "source": "figs/S22/s22-sty-design.py", "function": "design", "labels": ["fig:sty-design"], "sha256": "f84786a783f856730a55dfc135ab63c1156540a962b8d8829475632e41065fe2", "alt": "A flow chart. A box of volunteers on the left has two arrows marked by chance, to a box treatment group above and a box control group below. These lead to the boxes vaccine and placebo, and both lead to a box compare the rates on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -209,13 +209,13 @@
 <use xlink:href="#glyph-0-16" x="357.542" y="33.077"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-1-0" x="72.057" y="32.823"/>
-<use xlink:href="#glyph-1-1" x="74.998" y="32.823"/>
-<use xlink:href="#glyph-1-2" x="78.611" y="32.823"/>
-<use xlink:href="#glyph-1-3" x="81.694" y="32.823"/>
-<use xlink:href="#glyph-1-4" x="84.192" y="32.823"/>
-<use xlink:href="#glyph-1-5" x="88.145" y="32.823"/>
-<use xlink:href="#glyph-1-6" x="91.679" y="32.823"/>
-<use xlink:href="#glyph-1-5" x="93.766" y="32.823"/>
+<use xlink:href="#glyph-1-0" x="77.118" y="32.823"/>
+<use xlink:href="#glyph-1-1" x="80.059" y="32.823"/>
+<use xlink:href="#glyph-1-2" x="83.672" y="32.823"/>
+<use xlink:href="#glyph-1-3" x="86.755" y="32.823"/>
+<use xlink:href="#glyph-1-4" x="89.253" y="32.823"/>
+<use xlink:href="#glyph-1-5" x="93.206" y="32.823"/>
+<use xlink:href="#glyph-1-6" x="96.74" y="32.823"/>
+<use xlink:href="#glyph-1-5" x="98.827" y="32.823"/>
 </g>
 </svg>

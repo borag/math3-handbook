@@ -1,7 +1,7 @@
 ---
 title: En küçük kareler
 source: content/N2-multivariable-calculus/07-extrema/06-ext-least-squares.md
-source_hash: "39066124"
+source_hash: "1866b0ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $A$, $m \times n$ boyutlu bir matris olsun, $\mathbf{b} \in \mathbb{R}^m$ olsun 
 $$ E(\hat{\mathbf{x}} + \mathbf{h}) = E(\hat{\mathbf{x}}) + \lVert A\mathbf{h} \rVert^2 \ge E(\hat{\mathbf{x}}) \qquad \text{şu değerlerin her biri için: } \mathbf{h} . $$
 Yani $\hat{\mathbf{x}}$ bir global minimum noktasıdır. Tersine, $E$'nin $\mathbb{R}^n$ üzerindeki bir global minimum noktası @thm:fermat-rn gereğince kritik noktadır. Dolayısıyla $\nabla E(\hat{\mathbf{x}}) = \mathbf{0}$ olur ve bu, @eq:ext-lsq-gradient gereğince normal denklemlerdir.
 2. $A$'nın sütunları bağımsızsa $\mathbf{h} \ne \mathbf{0}$ için $A\mathbf{h} \ne \mathbf{0}$ olur. Bu yüzden $\mathbf{h}^{\mathsf T}A^{\mathsf T}A\mathbf{h} = \lVert A\mathbf{h} \rVert^2 > 0$ ve $A^{\mathsf T}A$ pozitif tanımlıdır. O zaman tersinirdir (@thm:ata-invertible) ve normal denklemlerin tek bir çözümü vardır. 1. maddedeki eşitlik gereğince $\mathbf{h} \ne \mathbf{0}$ için $E(\hat{\mathbf{x}} + \mathbf{h}) > E(\hat{\mathbf{x}})$ olur, yani en küçük değeri başka hiçbir nokta vermez.
+:::
+
+::: lean prop:least-squares-minimum
 :::
 
 İspat ikinci türev testini kullanmaz. İkinci dereceden bir polinom için Taylor formülü kesindir ve @eq:ext-lsq-expansion bütün fonksiyonu bir kerede gösterir. $2A^{\mathsf T}A$ Hesse matrisi her $A$ için pozitif yarı tanımlıdır. @sec:ext-convex kısmının diliyle bu, $E$'nin dışbükey olduğu anlamına gelir ve her kritik noktanın neden bir global minimum olduğunu açıklar.

@@ -1,7 +1,7 @@
 ---
 title: Kapalı kümeler, yığılma noktaları ve yalıtılmış noktalar
 source: content/N3-real-analysis/02-open-closed/03-mtop-closed-sets.md
-source_hash: "272125a4"
+source_hash: "ae15ccfc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,12 +10,18 @@ reviewed_by: ""
 $X \setminus F$ tümleyeni açık olduğunda, $F \subseteq X$ kümesine $X$'in **kapalı küme**si (closed set) denir. Bu durumda $F$'nin $X$ içinde **kapalı** olduğunu da söyleriz.
 :::
 
+::: lean def:mtop-closed-set
+:::
+
 $[a, b]$ aralığı $\mathbb{R}$'nin kapalı bir kümesidir, çünkü tümleyeni $(-\infty, a)$ ve $(b, \infty)$ açık kümelerinin birleşimidir. Her $\overline{B}(x, r)$ kapalı yuvarı kapalı bir kümedir. $d(x, y) > r$ ise $y$ merkezli ve $s = d(x, y) - r$ yarıçaplı yuvar $\overline{B}(x, r)$ ile kesişmez: $d(y, z) < s$ olan bir $z$ noktası için $d(x, z) \ge d(x, y) - d(y, z) > r$ olur. Aynı akıl yürütme $r = 0$ için de geçerlidir, bu yüzden tek noktalı her $\{x\}$ kümesi kapalıdır.
 
 Açık ve kapalı birbirinin karşıtı değildir. $[0, 1)$ aralığı $\mathbb{R}$ içinde ne açıktır ne kapalıdır. $\emptyset$ ve $X$ kümeleri hem açık hem kapalıdır. Ayrık metrikte her küme hem açık hem kapalıdır, çünkü her kümenin tümleyeni açıktır. @thm:mtop-open-set-algebra içindeki kümelerin De Morgan kurallarıyla (@prop:sets-de-morgan-families) tümleyenleri alınırsa kapalı kümelerin kuralları elde edilir.
 
 ::: corollary cor:mtop-closed-set-algebra (Kapalı kümelerin kesişimleri ve birleşimleri)
 $\emptyset$ ve $X$ kümeleri kapalıdır. Kapalı kümelerden oluşan herhangi bir ailenin kesişimi kapalıdır ve sonlu sayıda kapalı kümenin birleşimi kapalıdır.
+:::
+
+::: lean cor:mtop-closed-set-algebra
 :::
 
 Burada da “sonlu” sözcüğü önemlidir: $[1/n, 1]$ kapalı aralıklarının birleşimi $(0, 1]$'dir ve bu küme kendi yığılma noktası $0$'ı içermez. Her sonlu küme, tek noktalı kümelerin sonlu birleşimi olarak kapalıdır.
@@ -34,6 +40,9 @@ $F$ kapalı olsun ve $x_n \in F$, $x_n \to x$ olsun. $x \notin F$ olduğunu vars
 Tersine, $F$ bu özelliğe sahip olsun ve $x \notin F$ olsun. $x$ merkezli bir yuvarın $F$ ile kesişmediğini gösteririz. Aksi hâlde her $B(x, 1/n)$ yuvarı $F$'den bir $x_n$ noktası içerir. O zaman $d(x_n, x) < 1/n$ olur, yani $x_n \to x$ ve özellik $x \in F$ verir. Bu bir çelişkidir. Demek ki $F$'nin tümleyeni açıktır ve $F$ kapalıdır.
 :::
 
+::: lean thm:mtop-closed-sequential
+:::
+
 Teorem, tümleyenin bütün noktaları hakkındaki bir soruyu dizilerle ilgili bir soruya çevirir ve ikinci biçimi kontrol etmek çoğu zaman daha kolaydır (@fig:mtop-closed-limit). Bir kümenin kapalı olup olmadığı sorusunun cevabı metriğe bağlı olabilir, sonraki örnek bunu gösterir.
 
 ::: figure fig:mtop-closed-limit {fig=n3-mtop-closed-limit width=0.55}
@@ -50,8 +59,14 @@ $F$, $[0, 1]$ üzerinde $f(0) = 0$ olan sürekli $f$ fonksiyonlarının kümesi 
 $A \subseteq X$ olsun. Her $B(x, r)$ yuvarı $A$'nın $x$'ten farklı bir noktasını içeriyorsa, $x \in X$ noktasına $A$'nın **yığılma noktası** (limit point) denir.
 :::
 
+::: lean def:mtop-limit-point
+:::
+
 ::: definition def:mtop-isolated-point (Yalıtılmış nokta)
 Bir $B(a, r)$ yuvarı $A$'nın $a$'dan başka hiçbir noktasını içermiyorsa, $a \in A$ noktasına $A$'nın **yalıtılmış nokta**sı (isolated point) denir.
+:::
+
+::: lean def:mtop-isolated-point
 :::
 
 $A$'nın bir yığılma noktası $A$ içinde olmak zorunda değildir ve $A$'nın her noktası ya $A$'nın bir yığılma noktasıdır ya da $A$'nın bir yalıtılmış noktasıdır. $\mathbb{R}$ içinde $[0, 1]$'in her noktası $(0, 1)$'in bir yığılma noktasıdır. $\mathbb{Z}$'nin her noktası $\mathbb{Z}$'nin bir yalıtılmış noktasıdır ve $\mathbb{Z}$'nin yığılma noktası yoktur. Her gerçek sayı $\mathbb{Q}$'nun bir yığılma noktasıdır. Ayrık metrikte hiçbir kümenin yığılma noktası yoktur.
@@ -74,6 +89,9 @@ $A \subseteq X$ ve $x \in X$ için şunlar denktir:
 
 ::: proof
 1'den 2'ye: $a_n \ne x$ olacak şekilde $a_n \in A \cap B(x, 1/n)$ seçin; o zaman $a_n \to x$. 2'den 3'e: $A \setminus \{x\}$ içinde $a_n \to x$ olsun ve $r > 0$ olsun. $B(x, r)$ yuvarı $A$'nın yalnızca sonlu sayıda noktasını içerseydi, pozitif $d(a_n, x)$ sayıları yalnızca sonlu sayıda değer alırdı ve 0'a yakınsayamazlardı. 3'ten 1'e: $A$'nın sonsuz sayıda noktasını içeren bir yuvar, $x$'ten farklı bir nokta içerir.
+:::
+
+::: lean prop:mtop-limit-point-sequence
 :::
 
 @thm:mtop-closed-sequential ve madde 2 gereğince, kapalı bir küme bütün yığılma noktalarını içerir. Tersine, yığılma noktalarını içeren bir $F$ kümesi kapalıdır: $x_n \in F$ ve $x_n \to x$ ise ya bir $n$ için $x_n = x$ olur ya da madde 2 gereğince $x$, $F$'nin bir yığılma noktasıdır. Her iki durumda da $x \in F$. Demek ki bir küme ancak ve ancak bütün yığılma noktalarını içeriyorsa kapalıdır. Kapalı kümenin ilk tanımı buydu; Cantor bu tanımı 1884'te sayı kümeleri için vermişti.

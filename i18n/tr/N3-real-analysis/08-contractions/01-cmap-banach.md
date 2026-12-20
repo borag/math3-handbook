@@ -1,7 +1,7 @@
 ---
 title: Büzülme dönüşümleri ve sabit nokta teoremi
 source: content/N3-real-analysis/08-contractions/01-cmap-banach.md
-source_hash: "fd40286a"
+source_hash: "9d51e966"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $f \colon X \to X$ dönüşümünün [sabit nokta]{.idx}sı, $f(p) = p$ olan bir
 $(X, d)$ bir metrik uzay olsun. $0 \le L < 1$ olan ve şu koşulu sağlayan bir $L$ sayısı varsa $f \colon X \to X$ dönüşümüne **büzülme dönüşümü** (contraction mapping) ya da kısaca büzülme denir:
 $$ d(f(x), f(y)) \le L \, d(x, y) \qquad \text{şu değerlerin her biri için: } x, y \in X . $$ {#eq:cmap-contraction}
 Böyle bir $L$ sayısına $f$'nin bir büzülme sabiti denir.
+:::
+
+::: lean def:cmap-contraction
 :::
 
 Büzülme dönüşümü, sabiti $1$'den küçük olan bir Lipschitz dönüşümüdür (@def:mcont-lipschitz), bu yüzden süreklidir. @fig:cmap-shrinking-images içinde düzlemin bir büzülme dönüşümü bir daireyi daha küçük bir daireye, sonra yine daha küçüğüne götürür ve görüntüler tek bir noktada toplanır.
@@ -37,6 +40,9 @@ $n \ge 1$ için @eq:cmap-contraction bize $d(x_n, x_{n+1}) = d(f(x_{n-1}), f(x_n
 $f$ sürekli olduğundan $f(x_n) \to f(p)$ olur. Ama $f(x_n) = x_{n+1} \to p$ ve bir dizinin en çok bir limiti vardır (@prop:mtop-limit-unique). Demek ki $f(p) = p$. $q$ ikinci bir sabit nokta ise $d(p, q) = d(f(p), f(q)) \le L \, d(p, q)$ olur. $L < 1$ olduğundan bu, $d(p, q) = 0$ yani $q = p$ demektir. Bu, madde 1 ve 2'yi ispatlar. Madde 3 için $d(x_n, x_m)$ sınırında, uzaklığın sürekliliğini kullanarak $m \to \infty$ alın.
 :::
 
+::: lean thm:cmap-banach
+:::
+
 Önsel sınır, istenen doğruluk için kaç adım gerektiğini önceden söyler. İkinci bir sınır yinelemenin son adımını kullanır ve çoğu zaman çok daha keskindir.
 
 ::: proposition prop:cmap-a-posteriori (Sonsal sınır)
@@ -47,6 +53,9 @@ olur ve yinelemeler $n \ge 1$ için $d(x_n, p) \le \dfrac{L}{1 - L} \, d(x_{n-1}
 
 ::: proof
 Üçgen eşitsizliğiyle $d(x, p) \le d(x, f(x)) + d(f(x), f(p)) \le d(x, f(x)) + L \, d(x, p)$ olur. Son terimi sol tarafa alın ve $1 - L$'ye bölün. İkinci sınır için $d(x_n, p) = d(f(x_{n-1}), f(p)) \le L \, d(x_{n-1}, p)$ olur ve @eq:cmap-distance-bound, $x = x_{n-1}$ için $d(x_{n-1}, p) \le d(x_{n-1}, x_n)/(1 - L)$ verir.
+:::
+
+::: lean prop:cmap-a-posteriori
 :::
 
 @eq:cmap-distance-bound sınırı, yinelemeler üzerindeki sınırdan daha fazlasını söyler. $f$'nin yalnızca az hareket ettirdiği bir nokta sabit noktaya yakındır. Bu yüzden $d(x, f(x))$ değerinin büyüklüğü, kaynağı ne olursa olsun her yaklaşık çözümü test eder.

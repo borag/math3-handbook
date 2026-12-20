@@ -1,7 +1,7 @@
 ---
 title: Ayrılabilirlik ve tabanlar
 source: content/N7-functional-analysis/01-banach-spaces/06-bsp-bases.md
-source_hash: "322ceea2"
+source_hash: "6a0bd751"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,8 @@ Bir $X$ Banach uzayındaki bir $(e_n)_{n \ge 1}$ dizisi için her $x \in X$ elem
 
 Seri mutlak yakınsak olmak zorunda olmadığından terimlerin sırası önemlidir. $e_n$ birim vektörleri, $p < \infty$ için $\ell^p$ uzayının ve $c_0$ uzayının bir Schauder tabanıdır. $\sum_{n \le N} x_n e_n$ kısmi toplamı ile $x$ arasındaki fark, $x$'in $0$'a yakınsayan kuyruğudur. Katsayılar tektir, çünkü normda yakınsayan bir $\sum a_n e_n$ toplamının $k$-inci terimi $a_k$'dir. $\ell^\infty$ içinde birim vektörler bir taban değildir: onların her sonlu bileşimi $\mathbf{1} = (1, 1, \ldots)$ vektöründen en az $1$ uzaktadır.
 
+$c$ uzayının $\mathbf{1}, e_1, e_2, \ldots$ Schauder tabanı vardır (@exr:bsp-basis-c).
+
 ## Faber-Schauder sistemi
 
 $C[0, 1]$ uzayının bir tabanı şapkalardan kurulur. $j \ge 0$ ve $0 \le k < 2^j$ için, $j$ düzeyindeki ve $k$ konumundaki $h_{j,k}$ şapkası, $[k 2^{-j}, (k + 1) 2^{-j}]$ dışında $0$, bu aralığın orta noktasında $1$ olan ve her yarısında doğrusal olan fonksiyondur. **Faber-Schauder sistemi** (Faber-Schauder system) şu dizidir:
@@ -46,7 +48,7 @@ Düzeyler sırayla, bir düzeyin içinde de konumlar sırayla gelir. @fig:bsp-fa
 Faber-Schauder sisteminin $0$, $1$ ve $2$ düzeylerindeki şapkaları: $[0, 1]$ üzerinde bir şapka, yarılar üzerinde iki şapka ve dörtte birlik aralıklar üzerinde dört şapka. Her şapkanın yüksekliği, aralığının orta noktasında $1$'dir.
 :::
 
-$f \in C[0, 1]$ fonksiyonunun katsayıları, onun $m/2^n$ ikili noktalarındaki değerlerinden gelir. $L_n f$, $m = 0, \dots, 2^n$ için $(m/2^n, f(m/2^n))$ noktalarından geçen kırık doğru olsun. O zaman $L_0 f = f(0) + (f(1) - f(0)) x$ olur. $L_{j+1} f - L_j f$ farkı, $m/2^j$ noktalarında sıfır olan bir kırık doğrudur, dolayısıyla $j$ düzeyindeki şapkaların toplamıdır. Bir şapkanın orta noktasındaki değeri şu katsayıyı verir:
+$f \in C[0, 1]$ fonksiyonunun katsayıları, onun $m/2^n$ ikili noktalarındaki değerlerinden gelir. $L_n f$, $m = 0, \dots, 2^n$ için $(m/2^n, f(m/2^n))$ noktalarından geçen kırık doğru, yani $f$'nin $n$ düzeyindeki interpolantı olsun. O zaman $L_0 f = f(0) + (f(1) - f(0)) x$ olur. $L_{j+1} f - L_j f$ farkı, $m/2^j$ noktalarında sıfır olan bir kırık doğrudur, dolayısıyla $j$ düzeyindeki şapkaların toplamıdır. Bir şapkanın orta noktasındaki değeri şu katsayıyı verir:
 $$ a_{j,k} = f\big((2k + 1) 2^{-j-1}\big) - \tfrac12 \big( f(k 2^{-j}) + f((k + 1) 2^{-j}) \big) , $$
 ve $L_n f = f(0) + (f(1) - f(0)) x + \sum_{j < n} \sum_k a_{j,k} h_{j,k}$ olur.
 

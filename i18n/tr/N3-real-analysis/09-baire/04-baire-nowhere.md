@@ -1,7 +1,7 @@
 ---
 title: Hiçbir yerde türevlenemeyen fonksiyonlar
 source: content/N3-real-analysis/09-baire/04-baire-nowhere.md
-source_hash: "ee57fee3"
+source_hash: "0a6c212c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Takagi fonksiyonunun $x_0 = \tfrac{3}{10}$ noktasının iki yanına uzanan kiri�
 ::: definition def:baire-weierstrass-function (Weierstrass fonksiyonu)
 $0 < a < 1$ ve $b > 1$ olsun. $a$ ve $b$ sabitli **Weierstrass fonksiyonu** (Weierstrass function) şudur:
 $$ W(x) = \sum_{k=0}^\infty a^k \cos(b^k \pi x) , \qquad x \in \mathbb{R} . $$ {#eq:baire-weierstrass}
+:::
+
+::: lean def:baire-weierstrass-function
 :::
 
 Terimler süreklidir ve $\sum a^k < \infty$ olmak üzere $|a^k \cos(b^k \pi x)| \le a^k$ olur. Bu yüzden Weierstrass M-testi (@thm:weierstrass-m-test) gereğince seri düzgün yakınsar ve $W$ süreklidir. $ab < 1$ olduğunda, terimleri $-\pi (ab)^k \sin(b^k \pi x)$ olan türevler serisi de düzgün yakınsar ve $W$ her noktada türevlenebilirdir. İlginç durum $ab \ge 1$ durumudur. Weierstrass 1872'de, $b$ bir tek tam sayı ve $ab > 1 + \tfrac{3\pi}{2}$ olduğunda $W$'nin hiçbir noktada türevi olmadığını ispatladı [@duboisreymond1875]. Onun ispatını veriyoruz.

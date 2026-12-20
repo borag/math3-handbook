@@ -1,7 +1,7 @@
 ---
 title: Bölüm uzayları ve tümleyenler
 source: content/N7-functional-analysis/01-banach-spaces/04-bsp-quotient.md
-source_hash: "ffffd1fe"
+source_hash: "4951ee30"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,6 +78,12 @@ $M$, $X$ Banach uzayının kapalı bir alt uzayı olsun ve $X/M$ uzayının boyu
 
 ::: proof
 $X/M$ uzayının bir $\xi_1, \dots, \xi_n$ tabanını ve $\pi x_k = \xi_k$ olan $x_k \in X$ noktalarını alın. Her $\xi \in X/M$ elemanını $\xi = \sum_k c_k(\xi) \xi_k$ olarak yazın. $c_k$ koordinat dönüşümleri sonlu boyutlu bir uzayda doğrusaldır, dolayısıyla sınırlıdır (@cor:nsp-finite-dim). Böylece $Q x = \sum_k c_k(\pi x) \, x_k$ sınırlı doğrusal bir dönüşümdür ve $\pi Q x = \pi x$ sağlar. $P = I - Q$ olsun. O zaman $\pi P x = 0$ olur, yani $P x \in M$'dir. $m \in M$ için $\pi m = 0$ olduğundan $Q m = 0$ ve $P m = m$ çıkar. Demek ki $P$, görüntü kümesi $M$ olan sınırlı bir izdüşümdür.
+:::
+
+::: example ex:bsp-codim-two (İki uçta sıfır olan fonksiyonlar)
+$X = C[0, 1]$ içinde $M = \{ f : f(0) = f(1) = 0 \}$ olsun. $f \mapsto (f(0), f(1))$ dönüşümü $X$'ten $\mathbb{R}^2$ üzerine doğrusaldır ve çekirdeği $M$'dir, dolayısıyla $X/M$ uzayının boyutu $2$'dir. Yukarıdaki ispat, $x_1(t) = 1 - t$ ve $x_2(t) = t$ ile $Q f(t) = f(0) (1 - t) + f(1) t$ dönüşümünü verir. Bu, $f$'nin grafiğinin uç noktalarından geçen doğrudur. İspat ayrıca $M$ üzerine $P f = f - Q f$ izdüşümünü verir. Her $Q f(t)$ değeri $f(0)$ ile $f(1)$ arasındadır, dolayısıyla şu olur:
+$$ \lVert Q f \rVert_\infty = \max(|f(0)|, |f(1)|) \le \lVert f \rVert_\infty , \qquad \lVert P \rVert \le 2 . $$
+@ex:bsp-quadratics örneğindeki $q(x) = 1 - 8x(1 - x)$ için $Q q = 1$ ve $P q(\frac12) = -2$ olur, oysa $\lVert q \rVert_\infty = 1$'dir. Demek ki $\lVert P \rVert = 2$'dir. Her $g \in M$ için $\lVert f - g \rVert_\infty \ge |f(0)|$ ve $\lVert f - g \rVert_\infty \ge |f(1)|$ olur, $g = P f$ ise $f - g = Q f$ verir. Böylece bölüm normu $\lVert [f] \rVert = \max(|f(0)|, |f(1)|)$ olur.
 :::
 
 Bölüm 4, sonlu boyutlu bir alt uzayın da tümlenmiş olduğunu ispatlar. Her kapalı alt uzay tümlenmiş değildir: Kısım 5.6, $c_0$ uzayının $\ell^\infty$ içinde tümlenmiş olmadığını söyleyen Phillips teoremini verir.

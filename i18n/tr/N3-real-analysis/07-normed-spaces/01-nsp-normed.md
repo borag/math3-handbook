@@ -1,7 +1,7 @@
 ---
 title: Normlu uzaylar
 source: content/N3-real-analysis/07-normed-spaces/01-nsp-normed.md
-source_hash: "a9a9d499"
+source_hash: "1b19a6db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Gerçek bir $V$ vektör uzayı üzerinde bir [norm]{.idx}, her $x, y \in V$ ve $
 Normu olan bir vektör uzayına **normlu uzay** (normed space) denir.
 :::
 
+::: lean def:nsp-normed-space
+:::
+
 Üçüncü özellik üçgen eşitsizliğidir. İkinci özellik $\lVert 0 \rVert = 0$ ve $\lVert -x \rVert = \lVert x \rVert$ sonuçlarını verir.
 
 ::: proposition prop:nsp-norm-metric (Bir normun metriği)
@@ -29,6 +32,9 @@ $$ d(x + z, y + z) = d(x, y) , \qquad d(cx, cy) = |c| \, d(x, y) , \qquad \big| 
 
 ::: proof
 Normun birinci özelliği $d(x, y) \ge 0$ verir ve eşitlik yalnızca $x = y$ için geçerlidir. $y - x = (-1)(x - y)$ olduğundan ikinci özellik simetriyi verir. $x - z = (x - y) + (y - z)$ olduğundan üçüncü özellik üçgen eşitsizliğini verir. $d$ için olan iki kural $(x + z) - (y + z) = x - y$ ve $cx - cy = c(x - y)$ eşitliklerinden çıkar. Son olarak $\lVert x \rVert \le \lVert x - y \rVert + \lVert y \rVert$ olur ve aynısı $x$ ile $y$ yer değiştirince de geçerlidir.
+:::
+
+::: lean prop:nsp-norm-metric
 :::
 
 Demek ki her normlu uzay bir metrik uzaydır ve Bölüm 2 ile 6 arasındaki bütün kavramlar ona uygulanır: açık kümeler, limitler, Cauchy dizileri, kompakt kümeler. Bir $x_n$ dizisi ancak ve ancak $\lVert x_n - x \rVert \to 0$ ise $x$'e yakınsar. Önermenin son eşitsizliği, normun $1$ sabitli bir Lipschitz fonksiyonu olduğunu söyler.
@@ -57,6 +63,9 @@ $$ \lVert c_n x_n - c x \rVert \le |c_n| \, \lVert x_n - x \rVert + |c_n - c| \,
 $|c_n|$ sayıları sınırlıdır, bu yüzden sağ taraf $0$'a yakınsar. $W$ bir alt uzay olsun ve $x, y$ onun kapanışında yer alsın. @thm:mtop-closure-limits gereğince, $x_n, y_n \in W$ olacak biçimde $x_n \to x$ ve $y_n \to y$ vardır. O zaman $W$ içindeki $x_n + y_n$ ve $c x_n$, $x + y$ ve $c x$'e yakınsar, dolayısıyla bunlar kapanışta yer alır.
 :::
 
+::: lean prop:nsp-operations
+:::
+
 ## Yuvarlar ve denk normlar
 
 Normlu bir uzayda her yuvar, birim yuvarın bir kopyasıdır. @prop:nsp-norm-metric içindeki iki kural gereğince $y \mapsto x + r y$ dönüşümü $B(0, 1)$'i $B(x, r)$ üzerine gönderir. Birim yuvar, herhangi iki noktası arasındaki doğru parçasını da içerir: $\lVert x \rVert, \lVert y \rVert < 1$ ve $0 \le t \le 1$ ise
@@ -72,6 +81,9 @@ Bir uzay üzerindeki iki norm, yuvarları farklı olsa bile aynı yakınsak dizi
 ::: definition def:nsp-equivalent-norms (Denk normlar)
 Bir $V$ vektör uzayı üzerindeki $\lVert \cdot \rVert$ ve $\lVert \cdot \rVert'$ normları, şu koşulu sağlayan $a, b > 0$ sabitleri varsa [denk normlar]{.idx}dır:
 $$ a \lVert x \rVert \le \lVert x \rVert' \le b \lVert x \rVert \quad \text{şu değerlerin her biri için: } x \in V . $$
+:::
+
+::: lean def:nsp-equivalent-norms
 :::
 
 Denk normlarda, $V$'nin birim dönüşümü iki yönde de bir Lipschitz dönüşümüdür. Bu yüzden iki norm, @prop:mtop-equivalent-same-open gereğince aynı açık kümeleri, aynı yakınsak dizileri ve aynı Cauchy dizilerini verir. Özellikle $V$ bir norm için ancak ve ancak öbür norm için tam ise tamdır. $\mathbb{R}^n$ üzerinde $\lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1 \le n \lVert x \rVert_\infty$ eşitsizlikleri üç normun denk olduğunu gösterir ve @sec:nsp-finite-dim, $\mathbb{R}^n$ üzerindeki bütün normların denk olduğunu ispatlar.

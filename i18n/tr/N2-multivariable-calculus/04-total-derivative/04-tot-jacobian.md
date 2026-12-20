@@ -1,7 +1,7 @@
 ---
 title: Jacobi matrisi
 source: content/N2-multivariable-calculus/04-total-derivative/04-tot-jacobian.md
-source_hash: "d19c8450"
+source_hash: "e3943786"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ D\mathbf{f}(\mathbf{a})\mathbf{h} = J_{\mathbf{f}}(\mathbf{a})\mathbf{h} \qqu
 
 ::: proof
 @prop:tot-directional-linear gereğince $\partial_j \mathbf{f}(\mathbf{a})$ kısmi türevi vardır ve $D\mathbf{f}(\mathbf{a})\mathbf{e}_j$ değerine eşittir. Koordinatları $\partial_j f_i(\mathbf{a})$ sayılarıdır, yani $J_{\mathbf{f}}(\mathbf{a})$ matrisinin $j$. sütunudur. @thm:matrix-of-map gereğince, sütunları $D\mathbf{f}(\mathbf{a})\mathbf{e}_j$ olan matris, $D\mathbf{f}(\mathbf{a})$ dönüşümünün matrisidir.
+:::
+
+::: lean thm:jacobian-represents-derivative
 :::
 
 Demek ki türevlenebilir bir dönüşüm için türevi, tek değişkenli türevler olan kısmi türevlerle hesaplarız. Koordinatlarda @eq:tot-jacobian-derivative şunu söyler:

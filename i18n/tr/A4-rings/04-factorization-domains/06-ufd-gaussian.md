@@ -1,7 +1,7 @@
 ---
 title: Gauss tam sayıları
 source: content/A4-rings/04-factorization-domains/06-ufd-gaussian.md
-source_hash: "bb15aff7"
+source_hash: "c76b764b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \mathbb{Z}[i]/(p) \cong \mathbb{F}_p[x]/(x^2 + 1) . $$
 Bu, @ex:rquo-two-steps içindeki argümandır; $3$ yerine $p$ vardır. $\mathbb{Z}[x]$ içinde $J = (p, x^2 + 1)$ olsun. $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$ olduğundan (@ex:rquo-integer-adjoin), üçüncü izomorfizma teoremi $\mathbb{Z}[x]/J \cong \mathbb{Z}[i]/(p)$ verir. Katsayıları $p$ modülünde indirgemek, aynı biçimde $\mathbb{Z}[x]/J \cong \mathbb{F}_p[x]/(x^2 + 1)$ verir.
 :::
 
+::: lean prop:ufd-gaussian-mod-p
+:::
+
 Demek ki $p$, ancak ve ancak $\mathbb{F}_p[x]/(x^2 + 1)$ bir tamlık bölgesi ise bir Gauss asalıdır (@prop:ufd-prime-ideal). Bir cisim üzerinde ikinci dereceden bir polinom, ancak ve ancak kökü yoksa indirgenemezdir. $x^2 + 1$ polinomunun $\mathbb{F}_p$ içinde kökü yoksa bölüm halkası bir cisimdir (@prop:rquo-irreducible-maximal). Bir $c$ kökü varsa bölüm halkasında $(x - c)(x + c) = 0$ olur ve iki çarpan da sıfırdan farklıdır. Yani $p$, ancak ve ancak $-1$ sayısı $p$ modülünde bir kare değilse $\mathbb{Z}[i]$ içinde asal kalır.
 
 ::: lemma lem:ufd-minus-one-square (Eksi bir ne zaman karedir)
@@ -33,6 +36,9 @@ $a^2 \equiv -1$ ise $a^4 \equiv 1$ ve $a^2 \not\equiv 1$ olur. Bu yüzden $a$, m
 Tersine, $p = 4m + 1$ olsun. $1, \dots, 2m$ içindeki her $k$'yi $p - k \equiv -k$ ile eşleştirin. Wilson teoremi (@exr:pc-wilson) şunu verir:
 $$ -1 \equiv (p - 1)! = \prod_{k=1}^{2m} k (p - k) \equiv \prod_{k=1}^{2m} (-k^2) = (-1)^{2m} \bigl( (2m)! \bigr)^2 . $$
 Yani $a = (2m)!$ için $a^2 \equiv -1 \pmod p$ olur.
+:::
+
+::: lean lem:ufd-minus-one-square
 :::
 
 $p = 13$ için $m = 3$ ve $6! = 720 \equiv 5 \pmod{13}$'tür. Gerçekten de $5^2 = 25 \equiv -1$.
@@ -59,6 +65,9 @@ Teoremin 3. maddesi için, lemma gereğince $p \mid c^2 + 1 = (c + i)(c - i)$ ol
 Son olarak $\pi$ herhangi bir Gauss asalı ve $p$ onun altındaki asal olsun. O zaman $\pi$, $p$'nin listedeki çarpanlara ayrılışını böler. Bu çarpanlar asal olduğu için $\pi$, çarpanlardan birinin ilişkili elemanıdır. Listede aynı $p$ ile ve $N(\pi) = p$ olan iki asal $\pi$ ve $\bar\pi$'dir ve bunlar ilişkili elemanlar değildir.
 :::
 
+::: lean thm:ufd-gaussian-primes
+:::
+
 Cebirsel sayı teorisinin dilinde, $2$ asalı $\mathbb{Z}[i]$ içinde *dallanır*, $p \equiv 3 \pmod 4$ olan bir asal *eylemsizdir*, $p \equiv 1 \pmod 4$ olan bir asal ise *ayrışır*. @fig:ufd-split-inert, $p < 50$ için üç türü gösterir. @fig:ufd-gaussian-primes ise normu en çok 400 olan bütün Gauss asallarını gösterir.
 
 ::: figure fig:ufd-split-inert {fig=a4-ufd-split-inert width=0.95}
@@ -79,6 +88,9 @@ Bir tek $p$ asalı, ancak ve ancak $p \equiv 1 \pmod 4$ ise $a^2 + b^2$ biçimin
 Bir kare 4 modülünde $0$ ya da $1$'dir, bu yüzden $a^2 + b^2 \not\equiv 3 \pmod 4$. $p \equiv 1 \pmod 4$ ise @thm:ufd-gaussian-primes içindeki gibi $p = \pi \bar\pi$ yazın ve $\pi = a + bi$ olsun. O zaman $p = N(\pi) = a^2 + b^2$.
 
 Ayrıca $p = c^2 + d^2$ ise $p = (c + di)(c - di)$, normu $p$ olan ve dolayısıyla asal olan elemanlara ikinci bir çarpanlara ayrılıştır. Tek türlü çarpanlamaya göre $c + di$, $\pi$'nin ya da $\bar\pi$'nin ilişkili elemanıdır. $\pm a \pm bi$ ve $\pm b \pm ai$ biçimindeki sekiz ilişkili elemanın hepsi $\{c^2, d^2\} = \{a^2, b^2\}$ verir.
+:::
+
+::: lean thm:ufd-two-squares
 :::
 
 İspat bir algoritma verir. $c^2 \equiv -1 \pmod p$ olan bir $c$ bulun. O zaman $\gcd(p, c + i)$, $p$'nin normu $p$ olan bir çarpanıdır, çünkü $p$'nin bir $\pi$ çarpanı $c + i$ ya da $c - i$ sayısını böler ve ikinci durumda $\bar\pi$, $c + i$ sayısını böler. $p = 13$ ve $c = 5$ için Öklid algoritması $13 = 3(5 + i) + (-2 - 3i)$ ve $5 + i = (-1 + i)(-2 - 3i)$ verir. Böylece bir tersinir eleman farkıyla $\gcd(13, 5 + i) = 2 + 3i$ ve $13 = 2^2 + 3^2$ olur. @fig:ufd-two-squares, 100'ün altındaki her asal için sonucu gösterir.

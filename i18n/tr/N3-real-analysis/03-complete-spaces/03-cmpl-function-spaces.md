@@ -1,7 +1,7 @@
 ---
 title: Fonksiyon uzayları tamdır
 source: content/N3-real-analysis/03-complete-spaces/03-cmpl-function-spaces.md
-source_hash: "e391921b"
+source_hash: "9197e9ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ |f_n(x) - f_m(x)| < \varepsilon . $$
 $m \to \infty$ olsun. Sol taraf $|f_n(x) - f(x)|$ değerine yakınsar, dolayısıyla $|f_n(x) - f(x)| \le \varepsilon$ olur. Bu, her $x$ için aynı $N$ ile geçerlidir. $n = N$ almak $|f(x)| \le |f_N(x)| + \varepsilon$ verir, yani $f$ sınırlıdır ve $B(X)$ içindedir. $x$ üzerinden supremum almak her $n \ge N$ için $d_\infty(f_n, f) \le \varepsilon$ verir. Böylece $B(X)$ içinde $f_n \to f$ olur.
 :::
 
+::: lean thm:cmpl-bounded-functions
+:::
+
 İspattaki $f$ limiti, $f_n$ fonksiyonlarının noktasal limitidir ve yakınsama düzgündür; N1'deki düzgün yakınsaklık için Cauchy ölçütünde (@prop:uniform-cauchy) olduğu gibi. @fig:cmpl-uniform-limit, $f_N$ etrafındaki yarı genişliği $\varepsilon$ olan ve sonraki tüm terimleri ile limiti içinde tutan bandı gösterir.
 
 ::: figure fig:cmpl-uniform-limit {fig=n3-cmpl-uniform-limit width=0.8}
@@ -36,6 +39,9 @@ Düzgün uzaklık $d_\infty$ ile $C[a, b]$ uzayı tamdır.
 Sürekli fonksiyonların $B([a, b])$ içindeki bir limiti düzgün bir limittir, bu yüzden @thm:uniform-limit-continuous gereğince süreklidir. Böylece @thm:mtop-closed-sequential gereğince $C[a, b]$, $B([a, b])$ içinde kapalı bir kümedir ve @thm:cmpl-closed-subspace gereğince tamdır.
 :::
 
+::: lean cor:cmpl-continuous-functions
+:::
+
 $N$'yi sabitleyip öbür indisi sonsuza götürme fikri, $\ell^2$ içindeki kareler toplamı için de, her seferinde bir kısmi toplamla çalışır.
 
 ::: proposition prop:cmpl-l2-complete ($\ell^2$ uzayı tamdır)
@@ -48,6 +54,9 @@ $(x^{(n)})$, $\ell^2$ uzayının bir Cauchy dizisi olsun ve $x^{(n)}$ dizisinin 
 $\varepsilon > 0$ olsun ve $m, n \ge N$ için $d_2(x^{(n)}, x^{(m)}) < \varepsilon$ olacak biçimde $N$ seçin. $n \ge N$ ve bir $K$ sayısı sabitleyin. $m \ge N$ için
 $$ \sum_{k=1}^K \big( x^{(n)}_k - x^{(m)}_k \big)^2 \le d_2\big(x^{(n)}, x^{(m)}\big)^2 < \varepsilon^2 . $$
 Bu sonlu toplamda $m \to \infty$ olsun: $\sum_{k=1}^K (x^{(n)}_k - y_k)^2 \le \varepsilon^2$. Sınır her $K$ için geçerlidir, bu yüzden $\sum_k (x^{(n)}_k - y_k)^2$ serisi yakınsar ve toplamı en çok $\varepsilon^2$'dir. Böylece $x^{(n)} - y$ dizisi $\ell^2$ içindedir. Gerçek $a$ ve $b$ için $(a - b)^2 \le 2a^2 + 2b^2$ olduğundan, $\ell^2$ içindeki iki dizinin farkı $\ell^2$ içindedir. Dolayısıyla $y = x^{(n)} - (x^{(n)} - y)$ dizisi $\ell^2$ içindedir. Son olarak her $n \ge N$ için $d_2(x^{(n)}, y) \le \varepsilon$ olur, yani $x^{(n)} \to y$.
+:::
+
+::: lean prop:cmpl-l2-complete
 :::
 
 Aynı ispat mutlak değerlerin toplamlarıyla yapılırsa $\ell^1$ uzayının tam olduğunu gösterir (@exr:cmpl-l1-complete).

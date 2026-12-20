@@ -1,7 +1,7 @@
 ---
 title: Serbest modüllerin alt modülleri
 source: content/A4-rings/09-pid-modules/02-snf-submodules.md
-source_hash: "3fd4a90a"
+source_hash: "e62d0678"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $n$ üzerinden tümevarım kullanırız. $n = 0$ için $R^0$ modülü $0$'dır, 
 $n \geq 1$ olsun ve $\pi: R^n \to R$ bir vektörü son bileşenine göndersin. Bu bir homomorfizmadır, bu yüzden $\pi(N)$, $R$'nin bir alt modülüdür, yani bir idealdir. $R$ bir esas ideal bölgesi olduğundan bir $d \in R$ için $\pi(N) = (d)$ olur. $N' = N \cap \ker \pi$ çekirdeği, $N$'nin son bileşeni $0$ olan vektörlerinden oluşur. Bu çekirdek, $R^{n-1}$'in bir kopyası olan $R^{n-1} \oplus 0$ modülünün bir alt modülüdür. Tümevarım varsayımı gereğince $N'$ modülünün $k \leq n - 1$ olmak üzere $h_1, \dots, h_k$ tabanı vardır.
 
 $d = 0$ ise $N = N'$ olur ve işimiz biter. Değilse $\pi(h) = d$ olacak şekilde $h \in N$ seçin. $h_1, \dots, h_k, h$ kümesinin $N$ için bir taban olduğunu gösteririz. $v \in N$ olsun. O zaman bir $c \in R$ için $\pi(v) = cd$ olur. Bu yüzden $v - ch$, $N$ içindedir ve son bileşeni $0$'dır. Yani $v - ch \in N'$ olur ve bazı $a_i \in R$ için $v - ch = a_1 h_1 + \dots + a_k h_k$ olur. Bu, $v$'yi bir doğrusal bileşim olarak yazar. Bağımsızlık için $a_1 h_1 + \dots + a_k h_k + ch = 0$ olsun. $\pi$'yi uygulayın: $cd = 0$. $R$ bir bölge ve $d \neq 0$ olduğundan $c = 0$ olur. $h_i$ bağımsız olduğundan $a_1 = \dots = a_k = 0$ olur. Böylece $N$ serbesttir ve rankı $k + 1 \leq n$'dir.
+:::
+
+::: lean thm:snf-submodule-free
 :::
 
 Bu ispat, A3 içindeki @thm:fab-subgroup-free ispatıdır ve tek bir değişiklik içerir. A3, $\mathbb{Z}$ grubunun bir alt grubunun $d\mathbb{Z}$ olduğunu kullandı. Burada $R$'nin bir idealinin $(d)$ olduğunu ve $R$'de sıfır bölen bulunmadığını kullanırız. $R$ üzerindeki varsayımın devreye girdiği iki yer bunlardır.
@@ -46,6 +49,9 @@ $R$ bir esas ideal bölgesi ve $M$, $n$ elemanla gerilen bir $R$-modülü olsun.
 
 ::: proof
 $\pi: R^n \to M$, $e_i$ vektörünü $i$. üretece göndersin. @prop:modh-quotient-of-free gereğince $\pi$ örtendir. $M$'nin bir $L$ alt modülü için $\pi^{-1}(L)$, $R^n$ modülünün bir alt modülüdür. @thm:snf-submodule-free gereğince bunun en çok $n$ elemanlı bir tabanı vardır ve bu elemanların görüntüleri $L$'yi gerer. Bu, 1. maddeyi ispatlar. 2. madde için $L = 0$ alın: $K = \ker \pi$ çekirdeğinin, $k \leq n$ olmak üzere $c_1, \dots, c_k$ tabanı vardır. Sütunları $c_j$ olan matris $K$'yi gerer, bu yüzden $R^n / K \cong M$ modülünü sunar ve sütunları bağımsızdır.
+:::
+
+::: lean prop:snf-presentation-exists
 :::
 
 $\mathbb{Z}$ üzerinde 1. madde, A3 içindeki @cor:fab-subgroup-fg sonucudur. Esas ideal bölgesi olmayan bir halka üzerinde bu madde bozulabilir. Bölüm 11, sonlu üreteçli bir modülün her alt modülünün sonlu üreteçli olduğu halkaları inceler ve @exr:modh-not-finitely-generated bunun yanlış olduğu bir halka verir.

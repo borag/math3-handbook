@@ -1,7 +1,7 @@
 ---
 title: Yay uzunluğuyla yeniden parametrizasyon
 source: content/N2-multivariable-calculus/03-curves/03-cur-arc-parameter.md
-source_hash: "ddc627e9"
+source_hash: "6e5368ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Kapalı bir aralık üzerinde tanımlı, $C^1$ sınıfından bir $\boldsymbol{\g
 $\varphi \colon [c, d] \to [a, b]$ yönü korusun; yani $\varphi' > 0$, $\varphi(c) = a$ ve $\varphi(d) = b$ olsun. @thm:arc-length-integral ve N1'deki değişken değiştirme kuralı (@thm:substitution) gereğince
 $$ L(\boldsymbol{\delta}) = \int_c^d \lVert \boldsymbol{\gamma}'(\varphi(u)) \rVert \, \varphi'(u) \, du = \int_a^b \lVert \boldsymbol{\gamma}'(t) \rVert \, dt = L(\boldsymbol{\gamma}) . $$
 $\varphi' < 0$ ise $|\varphi'| = -\varphi'$ olur, uçlar yer değiştirir ve aynı hesap aynı sonucu verir.
+:::
+
+::: lean prop:cur-length-invariant
 :::
 
 ## Yay uzunluğu fonksiyonu

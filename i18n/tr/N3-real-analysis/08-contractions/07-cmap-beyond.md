@@ -1,7 +1,7 @@
 ---
 title: Büzülme olmadan sabit noktalar
 source: content/N3-real-analysis/08-contractions/07-cmap-beyond.md
-source_hash: "3ed9f55b"
+source_hash: "0e2ec81c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ O zaman $f$'nin tek bir $p$ sabit noktası vardır ve her $x_0 \in X$ için $f^n
 $f$ dönüşümü $1$ sabitli bir Lipschitz dönüşümüdür, bu yüzden süreklidir ve $g(x) = d(x, f(x))$ de süreklidir. @thm:mcont-extreme-value gereğince $g$, bir $p$ noktasında minimum değerini alır. $f(p) \ne p$ olsaydı şu olurdu:
 $$ g(f(p)) = d(f(p), f(f(p))) < d(p, f(p)) = g(p) , $$
 Bu, $p$'nin seçimiyle çelişir. Demek ki $f(p) = p$. $q$ ikinci bir sabit nokta ise $p = q$ olmadıkça $d(p, q) = d(f(p), f(q)) < d(p, q)$ olur. Yinelemelerin yakınsaması @exr:cmap-edelstein-iterates alıştırmasıdır.
+:::
+
+::: lean prop:cmap-edelstein
 :::
 
 Teorem bir yakınsama hızı vermez ve yinelemeler yavaş olabilir.

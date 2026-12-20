@@ -1,7 +1,7 @@
 ---
 title: Yönlendirme ve akı
 source: content/N2-multivariable-calculus/14-surfaces/05-surf-flux.md
-source_hash: "2f241f07"
+source_hash: "44ac0502"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbf{F} \cdot \mathbf{n}$ işareti bize yönü söyler. Akışkan $\mathbf{n
 
 ::: definition def:orientation-surface (Bir yüzeyin yönlendirmesi)
 $S$ bir yüzey olsun. $S$'nin her pürüzsüz $\mathbf{p}$ noktasına, $S$'nin $\mathbf{p}$ noktasındaki teğet düzlemine ortogonal bir $\mathbf{n}(\mathbf{p})$ birim vektörü karşılık getiren sürekli bir $\mathbf{n}$ dönüşümüne, $S$'nin bir **yönlendirme**si (orientation) denir. Yönlendirmesi verilmiş bir yüzey bir [yönlendirilmiş yüzey]{.idx}dir, yönlendirmesi olan bir yüzey de [yönlendirilebilir]{.idx}dir.
+:::
+
+::: lean def:orientation-surface
 :::
 
 Her pürüzsüz noktada teğet düzleme ortogonal iki birim vektör vardır ve bir yönlendirme bunlardan birini sürekli bir biçimde seçer. $\mathbf{n}$ bir yönlendirmeyse $-\mathbf{n}$ de bir yönlendirmedir.

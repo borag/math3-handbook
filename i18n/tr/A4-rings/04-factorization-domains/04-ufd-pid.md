@@ -1,7 +1,7 @@
 ---
 title: Esas ideal bölgeleri
 source: content/A4-rings/04-factorization-domains/04-ufd-pid.md
-source_hash: "9b641422"
+source_hash: "53591517"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Bölüm 1, $\mathbb{Z}$'nin her idealinin esas olduğunu gösterdi (@thm:rng-ide
 Her ideali esas olan bir tamlık bölgesine **esas ideal bölgesi** (principal ideal domain) ya da kısaca PID denir: her $I$ ideali, $R$ içindeki bir $d$ için $(d)$'dir.
 :::
 
+::: lean def:ufd-pid
+:::
+
 ::: theorem thm:ufd-euclidean-pid (Öklid bölgesi bir PID'dir)
 Her Öklid bölgesi bir esas ideal bölgesidir.
 :::
 
 ::: proof
 $I$, $R$ Öklid bölgesinin bir ideali olsun. $I = \{0\}$ ise $I = (0)$ olur. Aksi durumda $I$ içinden $\delta$ değeri en küçük olan $d \neq 0$ elemanını seçin. O zaman $(d) \subseteq I$ olur. $I$ içindeki bir $a$ için bölme yapın: $a = qd + r$, burada $r = 0$ ya da $\delta(r) < \delta(d)$. Şimdi $r = a - qd$ elemanı $I$ içindedir, bu yüzden $\delta(r) < \delta(d)$ olması $d$'nin seçimiyle çelişirdi. Yani $r = 0$ ve $a \in (d)$ olur. Böylece $I = (d)$ bulunur.
+:::
+
+::: lean thm:ufd-euclidean-pid
 :::
 
 Demek ki $\mathbb{Z}$, $F[x]$ ve $\mathbb{Z}[i]$ esas ideal bölgeleridir. Her ideal, sıfırdan farklı elemanlarından büyüklüğü en küçük olan herhangi biri tarafından üretilir: en küçük pozitif tam sayı, derecesi en küçük bir polinom, normu en küçük bir Gauss tam sayısı.
@@ -42,6 +48,9 @@ $R$ bir PID olsun ve $a$ ile $b$, $R$'nin elemanları olsun. $d$, $(a, b) = \{sa
 $d \in (a, b)$ olduğu için bazı $s$ ve $t$ için $d = sa + tb$ olur. $a \in (d)$ ve $b \in (d)$ olduğu için $d$, $a$'yı ve $b$'yi böler. $c$, $a$'yı ve $b$'yi bölüyorsa $c$, $sa + tb = d$'yi de böler.
 :::
 
+::: lean prop:ufd-pid-bezout
+:::
+
 Yani “$\gcd(a, b) = 1$” demek $(a, b) = R$ demektir: bir $sa + tb$ bileşimi $1$'e eşittir. Böyle $a$ ve $b$ elemanlarına, F1'deki gibi, [[coprime|aralarında asal]] denir.
 
 ## Bir PID'de indirgenemez elemanlar
@@ -56,6 +65,9 @@ $R$ bir PID ve $p$, $R$'nin indirgenemez bir elemanı olsun. O zaman $(p)$ bir m
 $p$ tersinir olmadığı için $(p) \neq R$ olur. $J$, $(p) \subseteq J \subseteq R$ koşulunu sağlayan bir ideal olsun. O zaman bir $d$ için $J = (d)$ olur ve $p \in (d)$ olduğundan $p = dc$ yazılır. $p$ indirgenemez olduğu için $d$ ya da $c$ tersinirdir. $d$ tersinirse $J = R$ olur. $c$ tersinirse $d = c^{-1}p$ olur ve $J = (p)$ bulunur. Yani $(p)$ maksimaldir. @prop:rquo-maximal-is-prime gereğince asaldır, bu yüzden @prop:ufd-prime-ideal gereğince $p$ asaldır ve @thm:rquo-prime-maximal gereğince $R/(p)$ bir cisimdir.
 :::
 
+::: lean prop:ufd-pid-irreducible-maximal
+:::
+
 Demek ki bir PID'de “indirgenemez” ve “asal” sözcükleri elemanlar için aynı anlama gelir ve $p$ indirgenemez olmak üzere $(p)$ idealleri maksimaldir. @exr:ufd-pid-prime-maximal, bir PID'nin sıfırdan farklı her asal idealinin bu biçimde olduğunu gösterir. Polinomlar için bu şu sonucu verir.
 
 ::: corollary cor:ufd-polynomial-field (F[x]'in idealleri)
@@ -64,6 +76,9 @@ $F$ bir cisim olsun. O zaman $F[x]$ bir PID'dir. Sıfırdan farklı asal idealle
 
 ::: proof
 $F[x]$ Öklid bölgesidir, bu yüzden @thm:ufd-euclidean-pid gereğince bir PID'dir. Sıfırdan farklı bir $(f)$ ideali, ancak ve ancak $f$ bir asal elemansa asaldır (@prop:ufd-prime-ideal). Bu da @prop:ufd-prime-irreducible ve @prop:ufd-pid-irreducible-maximal ile ancak ve ancak $f$ indirgenemezse olur. O zaman $(f)$ maksimaldir. $(f)$'nin üreteçleri, $c \neq 0$ olmak üzere $cf$ ilişkili elemanlarıdır ve bunlardan tek biri moniktir.
+:::
+
+::: lean cor:ufd-polynomial-field
 :::
 
 Bu sonuç @prop:rquo-irreducible-maximal ile uyuşur. O önerme, $F[x]/(f)$'nin ancak ve ancak $f$ indirgenemezse bir cisim olduğunu bulmuştu.

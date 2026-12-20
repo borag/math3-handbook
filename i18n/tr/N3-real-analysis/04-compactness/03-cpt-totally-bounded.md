@@ -1,7 +1,7 @@
 ---
 title: Tümüyle sınırlı kümeler
 source: content/N3-real-analysis/04-compactness/03-cpt-totally-bounded.md
-source_hash: "9b2a8d6e"
+source_hash: "fd7cf589"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Sınırlı bir küme tek bir yuvarın içinde yer alır. $\mathbb{R}^m$ içinde 
 $A$, bir $X$ metrik uzayının alt kümesi olsun ve $\varepsilon > 0$ olsun. $A$'nın her noktası $S$ kümesinin bir noktasına $\varepsilon$'dan küçük uzaklıkta ise $S \subseteq X$ kümesine $A$'nın bir **ε-ağı** (ε-net) denir. Başka bir deyişle, $A \subseteq \bigcup_{s \in S} B(s, \varepsilon)$ olur.
 :::
 
+::: lean def:cpt-epsilon-net
+:::
+
 ::: definition def:cpt-totally-bounded (Tümüyle sınırlı küme)
 Bir metrik uzayın bir $A$ alt kümesinin her $\varepsilon > 0$ için sonlu bir $\varepsilon$-ağı varsa $A$'ya **tümüyle sınırlı** (totally bounded) denir.
+:::
+
+::: lean def:cpt-totally-bounded
 :::
 
 Bir $\varepsilon$-ağının noktaları $A$'nın dışında da olabilir. Bu sayede, tümüyle sınırlı bir kümenin alt kümesinin de tümüyle sınırlı olduğu açıkça görülür, çünkü daha büyük kümenin bir $\varepsilon$-ağı daha küçük kümenin de bir $\varepsilon$-ağıdır. Aşağıdaki ispatlarda çoğu zaman noktaların $A$'nın içinde olmasını isteriz. Sonraki önerme, bunun bize yalnızca 2 çarpanına mal olduğunu gösterir.
@@ -24,6 +30,9 @@ $A$'nın $n$ noktalı sonlu bir $\varepsilon$-ağı varsa $A$'nın en çok $n$ n
 
 ::: proof
 $S$, $A$'nın $n$ noktalı bir $\varepsilon$-ağı olsun. $B(s, \varepsilon)$ yuvarı $A$ ile kesişen her $s \in S$ için bir $a_s \in A \cap B(s, \varepsilon)$ noktası seçin. Her $x \in A$ bir $B(s, \varepsilon)$ içinde yer alır ve o zaman $d(x, a_s) \le d(x, s) + d(s, a_s) < 2\varepsilon$ olur. Böylece $a_s$ noktaları $A$'nın bir $2\varepsilon$-ağını oluşturur.
+:::
+
+::: lean prop:cpt-net-inside
 :::
 
 Bir $A$ kümesi ve $\varepsilon > 0$ için, $A$'nın noktalarından oluşan bir $\varepsilon$-ağının en az nokta sayısına [örtü sayısı]{.idx} $N(A, \varepsilon)$ denir. Bu sayı, ancak ve ancak $A$ tümüyle sınırlı ise her $\varepsilon$ için sonludur ve $\varepsilon$ küçüldükçe büyür. $[0, 1]$ aralığında, noktalar iyi seçildiğinde, $n$ noktanın çevresindeki $2\varepsilon$ uzunluklu açık aralıklar ancak ve ancak $2\varepsilon n > 1$ ise $[0, 1]$ aralığını örter. Dolayısıyla $N([0, 1], \varepsilon) = \lfloor 1/(2\varepsilon) \rfloor + 1$ olur. @fig:cpt-epsilon-net içindeki ağ, @prop:cpt-net-inside önermesinin izin verdiği gibi, kümenin kendi noktalarından oluşur.
@@ -42,6 +51,9 @@ $\mathbb{R}^m$ içindeki her sınırlı alt küme, $d_1$, $d_2$ ve $d_\infty$ me
 
 ::: proof
 $A$ sınırlı olsun, yani $A$ bir $[-R, R]^m$ küpünün içinde yer alsın. $\varepsilon > 0$ alın, $h = \varepsilon / m$ olsun ve $G$, koordinatları $[-R - h, R + h]$ içinde $h$'nin tam sayı katları olan noktaların kümesi olsun. Bu küme sonludur. Her koordinatı $h$'nin en yakın katına yuvarlayarak, her $x \in A$ için, her $j$ için $|x_j - g_j| \le h/2$ olan bir $g \in G$ noktası bulunur. O zaman $d_\infty(x, g) \le d_2(x, g) \le d_1(x, g) \le mh/2 < \varepsilon$ olur. Böylece $G$, üç metriğin her biri için $A$'nın sonlu bir $\varepsilon$-ağıdır.
+:::
+
+::: lean prop:cpt-rm-totally-bounded
 :::
 
 Sonsuz boyutta sınırlı kümelerin tümüyle sınırlı olması gerekmez.

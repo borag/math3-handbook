@@ -1,7 +1,7 @@
 ---
 title: Aralarında asal idealler
 source: content/A4-rings/07-chinese-remainder-rings/01-rcrt-coprime.md
-source_hash: "f09e52de"
+source_hash: "496ddb78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ F1'de $m$ ve $n$ tam sayıları, $\gcd(m, n) = 1$ olduğunda aralarında asaldı
 
 ::: definition def:rcrt-coprime (Aralarında asal idealler)
 $R$ değişmeli bir halka olsun. $R$'nin $I$ ve $J$ ideallerine, $I + J = R$ olduğunda **aralarında asal idealler** (coprime ideals) denir. $I_1, \dots, I_k$ idealleri, her $i \neq j$ için $I_i + I_j = R$ olduğunda ikişer ikişer aralarında asaldır.
+:::
+
+::: lean def:rcrt-coprime
 :::
 
 $I + J$ toplamı bir idealdir (@prop:rng-ideal-operations) ve $1$'i içeren bir ideal halkanın tamamıdır. Bu yüzden $I$ ve $J$ ancak ve ancak şu eşitliği sağlayan $a \in I$ ve $b \in J$ elemanları varsa aralarında asaldır:
@@ -60,6 +63,9 @@ $I$, $J$, $J_1, \dots, J_k$, $R$ değişmeli halkasının idealleri olsun.
 3. 2. maddeyi $I$ ve $J$'nin $n$ kopyasına uygulayın: $I$ ve $J^n$ aralarında asal olur. 2. maddeyi bir daha $J^n$ ve $I$'nın $m$ kopyasına uygulayın.
 :::
 
+::: lean lem:rcrt-coprime-product
+:::
+
 ## Çarpımlar ve kesişimler
 
 Herhangi iki ideal için $IJ \subseteq I \cap J$ olur (@prop:rng-ideal-operations). Bu kapsama has olabilir. $\mathbb{Z}$ içinde $4\mathbb{Z} \cdot 6\mathbb{Z} = 24\mathbb{Z}$ iken $4\mathbb{Z} \cap 6\mathbb{Z} = 12\mathbb{Z}$'dir, yani en küçük ortak katın katlarıdır. Aralarında asal idealler için ikisi eşittir.
@@ -76,6 +82,9 @@ $ca = ac$ terimi $IJ$ içindedir, çünkü $a \in I$ ve $c \in J$. $cb$ terimi d
 
 $k$ ideal için $k$ üzerinden tümevarım kullanırız. $k = 2$ durumunu gösterdik. $k \geq 3$ olsun ve $I_1 \cdots I_{k-1} = I_1 \cap \dots \cap I_{k-1}$ olduğunu varsayın. @lem:rcrt-coprime-product gereğince $I_k$, $I_1 \cdots I_{k-1}$ çarpımı ile aralarında asaldır. $k = 2$ durumu şunu verir:
 $$ I_1 \cdots I_{k-1} I_k = (I_1 \cdots I_{k-1}) \cap I_k = I_1 \cap \dots \cap I_k . $$
+:::
+
+::: lean prop:rcrt-product-inter
 :::
 
 $\mathbb{Z}$ içinde önerme, $\gcd(m, n) = 1$ olduğunda $\operatorname{lcm}(m, n) = mn$ olduğunu söyler. $F[x]$ içinde ise $f$ ve $g$'nin ortak çarpanı yoksa, $f$ ile $g$'nin her ortak katının $fg$'nin katı olduğunu söyler.

@@ -1,7 +1,7 @@
 ---
 title: Vektör alanları ve akış çizgileri
 source: content/N2-multivariable-calculus/12-line-integrals/01-li-fields.md
-source_hash: "f34d2089"
+source_hash: "73ba0ab1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir hava durumu haritası rüzgârı küçük oklarla gösterir. Her yerde ok, r
 
 ::: definition def:vector-field (Vektör alanı)
 $U$, $\mathbb{R}^n$ içinde bir açık küme olsun. $U$ üzerinde bir **vektör alanı** (vector field), bir $\mathbf{F} \colon U \to \mathbb{R}^n$ dönüşümüdür. $\mathbf{F}$ dönüşümü sürekli ya da $C^1$ sınıfından ise vektör alanına da sürekli ya da $C^1$ sınıfından denir.
+:::
+
+::: lean def:vector-field
 :::
 
 Bir vektör alanını okları ile çizeriz: bir $\mathbf{p}$ noktasında, $\mathbf{F}(\mathbf{p})$ vektörünü kuyruğu $\mathbf{p}$ noktasında olacak biçimde çizeriz. Gerçek bir alanın okları çoğu zaman resim için çok uzundur. Bu yüzden bütün resim için sabit bir $c > 0$ çarpanıyla $c \, \mathbf{F}(\mathbf{p})$ çizeriz. Düzlemde $\mathbf{F} = (P, Q)$ yazarız; burada $P, Q \colon U \to \mathbb{R}$ iki fonksiyondur. Uzayda $\mathbf{F} = (P, Q, R)$ yazarız.

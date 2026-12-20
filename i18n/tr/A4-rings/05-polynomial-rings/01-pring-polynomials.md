@@ -1,7 +1,7 @@
 ---
 title: Polinom halkaları
 source: content/A4-rings/05-polynomial-rings/01-pring-polynomials.md
-source_hash: "77950d7e"
+source_hash: "898d0b5e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $x$ harfi nedir? Okulda bir sayının yerine geçer. Ama $\mathbb{F}_p$ üzerind
 ::: definition def:pring-polynomial-ring (Polinom halkası)
 $R$ değişmeli bir halka olsun. $R$'nin elemanlarından oluşan ve yalnızca sonlu sayıda $a_i \neq 0$ içeren $(a_0, a_1, a_2, \dots)$ dizilerinin kümesine **polinom halkası** (polynomial ring) denir ve bu küme $R[x]$ ile gösterilir. Toplam terim terim alınır. $(a_i)$ ve $(b_j)$ dizilerinin çarpımı, şu şekilde tanımlanan $(c_k)$ dizisidir:
 $$ c_k = \sum_{i + j = k} a_i b_j = a_0 b_k + a_1 b_{k-1} + \dots + a_k b_0 . $$
+:::
+
+::: lean def:pring-polynomial-ring
 :::
 
 Halka aksiyomları doğrudan kontrol edilir. Her $c_k$ toplamı sonludur ve yalnızca sonlu sayıda $c_k$ sıfırdan farklı olabilir. Sıfır $(0, 0, \dots)$, birim eleman $(1, 0, 0, \dots)$ dizisidir. Birleşme özelliği için, $(fg)h$ ve $f(gh)$ çarpımlarının ikisinde de $k$ indisli katsayı, $i + j + l = k$ olan $a_i b_j c_l$ terimlerinin toplamıdır. $R$ değişmeli olduğu için çarpım da değişmelidir.
@@ -72,6 +75,9 @@ $f$ ve $g$, $R[x]$ içinde baş katsayıları $a$ ve $b$ olan sıfırdan farklı
 $m = \deg f$ ve $n = \deg g$ olsun. $\max(m, n)$'den büyük indisli her katsayı $f$'de ve $g$'de sıfırdır, bu yüzden $f + g$'de de sıfırdır. Çarpımda $c_k$, $i + j = k$ olan $a_i b_j$ terimlerinin toplamıdır. $k > m + n$ için her terimde $i > m$ ya da $j > n$ olur, bu yüzden terim sıfırdır. $k = m + n$ için sıfırdan farklı olabilecek tek terim $a_m b_n = ab$'dir. Bu, 1. ve 2. maddeleri verir. 3. madde, 2. maddeden çıkar. Bir tamlık bölgesinde $a \neq 0$ ve $b \neq 0$ için $ab \neq 0$ olur, dolayısıyla $fg \neq 0$ olur.
 :::
 
+::: lean prop:pring-degree
+:::
+
 Sıfır bölenleri olan bir halka üzerinde derece düşebilir: $(\mathbb{Z}/6)[x]$ içinde $(2x + 1)(3x + 1) = 6x^2 + 5x + 1 = 5x + 1$.
 
 ::: proposition prop:pring-units (Bir polinom halkasının tersinir elemanları)
@@ -80,6 +86,9 @@ $R$ bir tamlık bölgesi olsun. O zaman $R[x]$'in tersinir elemanları, $a \in R
 
 ::: proof
 $R$'nin bir tersinir elemanı $a$, aynı tersiyle $R[x]$'in de tersinir elemanıdır. Tersine, $R[x]$ içinde $fg = 1$ olsun. O zaman $f \neq 0$ ve $g \neq 0$ olur ve @prop:pring-degree, $\deg f + \deg g = \deg 1 = 0$ sonucunu verir. Böylece $f = a$ ve $g = b$ sabittir ve $R$ içinde $ab = 1$ olur.
+:::
+
+::: lean prop:pring-units
 :::
 
 Demek ki $\mathbb{Z}[x]$'in tersinir elemanları $\pm 1$'dir ve $F[x]$'in tersinir elemanları, A2'de olduğu gibi, sıfırdan farklı sabitlerdir. Tamlık bölgesi varsayımı gereklidir: Bölüm 1, $(\mathbb{Z}/4)[x]$ içinde $(2x + 1)^2 = 1$ olduğunu bulmuştu. @exr:pring-nilpotent-units, her değişmeli $R$ halkası için $R[x]$'in bütün tersinir elemanlarını bulur.
@@ -97,6 +106,9 @@ $$ \Phi(a_0 + a_1 x + \dots + a_m x^m) = \varphi(a_0) + \varphi(a_1) s + \dots +
 İki özelliği sağlayan bir $\Phi$ homomorfizması için $\Phi(a_i x^i) = \Phi(a_i)\Phi(x)^i = \varphi(a_i) s^i$ olur ve $\Phi$ toplamları korur. Bu yüzden $\Phi$ formülle verilmek zorundadır ve en çok bir tane vardır. Şimdi $\Phi$'yi formülle tanımlayın. Toplamları korur ve $\Phi(1) = \varphi(1) = 1$ olur. $f = \sum a_i x^i$ ve $g = \sum b_j x^j$ polinomlarının çarpımı için
 $$ \Phi(f)\Phi(g) = \sum_{i, j} \varphi(a_i)\varphi(b_j) s^{i + j} = \sum_k \Big( \sum_{i + j = k} \varphi(a_i b_j) \Big) s^k = \Phi(fg) . $$
 İlk adım $s^i \varphi(b_j) = \varphi(b_j) s^i$ eşitliğini kullanır, bu yüzden $S$'nin değişmeli olması gerekir.
+:::
+
+::: lean prop:pring-universal
 :::
 
 $\varphi$ açık olduğunda $\Phi(f)$ yerine $f(s)$ yazarız. Önerme, bu cildin homomorfizmalarının çoğunu verir.

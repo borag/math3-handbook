@@ -1,7 +1,7 @@
 ---
 title: Yönlü türevler ve Gâteaux türevi
 source: content/N3-real-analysis/11-banach-derivatives/03-bder-gateaux.md
-source_hash: "0dc70aa5"
+source_hash: "c99ca419"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ limitidir. Burada $t$ gerçek sayıdır ve $t \ne 0$'dır. $X = \mathbb{R}^n$ ve
 Her $v \in X$ için $\partial_v f(a)$ varsa ve $v \mapsto \partial_v f(a)$ dönüşümü doğrusal ve sınırlıysa $f$, $a$ noktasında Gâteaux türevlenebilirdir. Bu sınırlı doğrusal dönüşüm, $f$'nin $a$ noktasındaki **Gâteaux türevi** (Gâteaux derivative) olarak adlandırılır.
 :::
 
+::: lean def:bder-gateaux
+:::
+
 Bazı kitaplar doğrusallığı ya da sınırlılığı istemez. Biz ikisini de istiyoruz; böylece Gâteaux türevi, Fréchet türevi gibi $L(X, Y)$'nin bir elemanı olur.
 
 ::: proposition prop:bder-frechet-gateaux (Fréchet türevlenebilirlik Gâteaux türevlenebilirliği gerektirir)
@@ -28,6 +31,9 @@ $f$, $a$ noktasında türevlenebilir olsun. O zaman $f$, $a$ noktasında Gâteau
 $v = 0$ için iki taraf da $0$'dır. $v \ne 0$ için @eq:bder-frechet içinde $h = t v$ yazın. O zaman şu eşitlik geçerlidir:
 $$ \Big\lVert \frac{f(a + t v) - f(a)}{t} - Df(a) v \Big\rVert = \frac{\lVert r(t v) \rVert}{\lVert t v \rVert} \, \lVert v \rVert , $$
 ve sağ taraf $t \to 0$ iken $0$'a yakınsar.
+:::
+
+::: lean prop:bder-frechet-gateaux
 :::
 
 Yani bir Fréchet türevi, yönlere tek tek bakılarak hesaplanabilir. Pratik yöntem budur: $\partial_v f(a)$'yı gerçek değişken $t$'nin türevi olarak hesaplayın, sonucun $v$ bakımından doğrusal ve sınırlı olduğunu kontrol edin, sonra kalanı sınırlayın. @sec:bder-examples kısmındaki türevler bu yolla bulunur. $F(f) = \int_0^1 f^2$ için
@@ -47,6 +53,9 @@ $$ \frac{f(t u, t w)}{t} = \frac{t u^3 w}{t^4 u^6 + w^2} . $$
 $w = 0$ için oran $0$'dır. $w \ne 0$ için oran, $t \to 0$ iken $0 / w^2 = 0$'a yakınsar. Böylece her $v$ için $\partial_v f(0) = 0$ olur ve sıfır dönüşümü doğrusal ve sınırlıdır. $x \ne 0$ olmak üzere $y = s x^3$ eğrisi üzerinde
 $$ f(x, s x^3) = \frac{s x^6}{x^6 + s^2 x^6} = \frac{s}{1 + s^2} . $$
 $s = 1$ için bu değer $\frac12$'dir ve bu değer orijine istediğimiz kadar yakın noktalarda alınır. Demek ki $f$, $0$ noktasında sürekli değildir ve @prop:bder-unique gereğince orada türevlenebilir değildir.
+:::
+
+::: lean prop:bder-gateaux-not-frechet
 :::
 
 @fig:bder-gateaux-fail içindeki resim seviye eğrilerini gösterir. $f$ fonksiyonu her $y = s x^3$ kübik eğrisi üzerinde sabittir. Eğimi $m \ne 0$ olan bir doğrunun $(x, m x)$ noktası, $s = m / x^2$ olan kübik eğri üzerindedir ve $x \to 0$ iken $s / (1 + s^2) \to 0$ olur. Böylece $f$, her doğru boyunca $0$'a yakınsar; ama kübik eğriler orijine $x$ eksenine teğet olarak girer ve $\frac12$ değerini yanlarında taşır.

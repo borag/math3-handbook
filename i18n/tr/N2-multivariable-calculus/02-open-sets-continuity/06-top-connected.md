@@ -1,7 +1,7 @@
 ---
 title: Yol bağlantılı kümeler
 source: content/N2-multivariable-calculus/02-open-sets-continuity/06-top-connected.md
-source_hash: "d96620fb"
+source_hash: "c994e7ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $A \subseteq \mathbb{R}^n$ yol bağlantılı olsun ve $f \colon A \to \mathbb{R}
 
 ::: proof
 $\boldsymbol{\gamma}$, $A$ içinde $\mathbf{a}$ noktasından $\mathbf{b}$ noktasına giden bir yol olsun. $g = f \circ \boldsymbol{\gamma} \colon [0, 1] \to \mathbb{R}$ fonksiyonu @prop:top-continuity-rules gereğince süreklidir ve $g(0) = f(\mathbf{a})$, $g(1) = f(\mathbf{b})$ olur. @thm:intermediate-value gereğince $g(t) = c$ olan bir $t \in [0, 1]$ vardır. $\mathbf{x} = \boldsymbol{\gamma}(t)$ alın.
+:::
+
+::: lean prop:path-connected-ivt
 :::
 
 Bu önerme, bir kümenin yol bağlantılı olmadığını ispatlar. @fig:top-path-connected içindeki (b) resminde verilen $A = \{(x, y) : |x| \ge 1\}$ kümesinde $f(x, y) = x$ fonksiyonu $-1$ ve $1$ değerlerini alır ama 0 değerini almaz. Demek ki $A$ yol bağlantılı değildir. Aynı biçimde, düzlemden iki eksenin çıkarılmasıyla elde edilen $\{(x, y) : xy \ne 0\}$ kümesi de yol bağlantılı değildir: $f(x, y) = xy$ fonksiyonu $\pm 1$ değerlerini alır ama 0 değerini almaz.

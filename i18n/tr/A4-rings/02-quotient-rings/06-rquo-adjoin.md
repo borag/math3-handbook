@@ -1,7 +1,7 @@
 ---
 title: Eski cisimlerden yeni cisimler
 source: content/A4-rings/02-quotient-rings/06-rquo-adjoin.md
-source_hash: "d9fef233"
+source_hash: "7b6c66d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $F[x]/(f)$ içinde $sf$'nin sınıfı sıfırdır, dolayısıyla $\bar t \bar g 
 $f$ indirgenemez olmasın; örneğin $f = gh$ olsun ve $g$ ile $h$'nin dereceleri 1 ile $n - 1$ arasında olsun. $\bar g$ ve $\bar h$ sınıfları sıfırdan farklıdır, çünkü $f$, kendisinden küçük dereceli sıfırdan farklı bir polinomu bölmez. Ama $\bar g \bar h = \bar f = \bar 0$ olur. Yani $F[x]/(f)$ bir tamlık bölgesi değildir.
 :::
 
+::: lean prop:rquo-irreducible-maximal
+:::
+
 İspat aynı zamanda bir yöntemdir. $\bar g$'nin tersini bulmak için $f$ ve $g$ üzerinde [[extended-euclidean-algorithm|genişletilmiş Öklid algoritmasını]] çalıştırın ve $t$'yi okuyun.
 
 ## Kronecker kurulumu
@@ -51,6 +54,9 @@ $f \in F[x]$, derecesi $n$ olan indirgenemez bir polinom olsun. $K = F[x]/(f)$ o
 4. Bu, @prop:quo-polys-mod-p önermesidir: $1, x, \dots, x^{n-1}$ sınıfları $F[x]/(f)$'nin bir tabanını oluşturur.
 :::
 
+::: lean thm:rquo-adjoin-root
+:::
+
 $F$'yi $K$ içindeki kopyasıyla özdeşleştirir ve $K = F(\alpha)$ yazarız. $\alpha$ sınıfına $f$'nin bir **eklenen kök**ü (adjoined root) denir. $K$'nin her elemanı, $F$ içindeki $a_i$ katsayılarının tek bir seçimiyle $a_0 + a_1\alpha + \cdots + a_{n-1}\alpha^{n-1}$ biçiminde yazılır. İki elemanı çarpmak için onları $\alpha$'nın polinomları olarak çarpın, sonra $f(\alpha) = 0$ kuralıyla indirgeyin. $n$ sayısı, $K$'nin $F$ üzerindeki [[extension-degree|derecesidir]].
 
 ::: corollary cor:rquo-root-exists (Her polinomun bir yerde kökü vardır)
@@ -59,6 +65,9 @@ $g \in F[x]$ polinomunun derecesi en az 1 olsun. O zaman $F$'yi içeren ve için
 
 ::: proof
 $g$'nin indirgenemez bir $f$ çarpanı vardır: $g$'nin, derecesi $\geq 1$ olan çarpanları arasından derecesi en küçük olan birini alın. O zaman @thm:rquo-adjoin-root gereğince $f$'nin $K = F[x]/(f)$ içinde bir $\alpha$ kökü vardır ve $f$, $g$'yi böldüğü için $g(\alpha) = 0$ olur.
+:::
+
+::: lean cor:rquo-root-exists
 :::
 
 Bu sonucu her seferinde bir kök ekleyerek yineleyin: yeterince büyük bir cisim üzerinde $g$ doğrusal çarpanlara ayrılır. A5 bu noktadan başlar.

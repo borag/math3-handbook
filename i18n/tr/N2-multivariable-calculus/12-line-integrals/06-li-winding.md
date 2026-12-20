@@ -1,7 +1,7 @@
 ---
 title: Açı alanı ve dolanım sayısı
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "a596924f"
+source_hash: "394829db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bu kısım, orijin çıkarılmış düzlemde tanımlı tek bir alanı inceler. B
 ::: definition def:angle-field (Açı alanı)
 $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde tanımlı şu vektör alanına **açı alanı** (angle field) denir:
 $$ \mathbf{A}(x, y) = \Big( \frac{-y}{x^2 + y^2}, \ \frac{x}{x^2 + y^2} \Big) . $$ {#eq:li-angle-field}
+:::
+
+::: lean def:angle-field
 :::
 
 Alanın okları orijin etrafında saat yönünün tersine döner ve uzunlukları $1/\lVert (x, y) \rVert$ olur. Bu yüzden oklar orijin yakınında uzun, uzakta kısadır (@fig:li-angle-field). Alan $C^1$ sınıfındandır ve kapalıdır:

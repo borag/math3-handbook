@@ -1,7 +1,7 @@
 ---
 title: Tam türev
 source: content/N2-multivariable-calculus/04-total-derivative/03-tot-derivative.md
-source_hash: "2fa9fe28"
+source_hash: "66de6a9d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $\mathbf{f} \colon U \to \mathbb{R}^m$ ve $\mathbf{a} \in U$ olsun. $T$ ve $S$ d
 $\mathbf{u}$ bir birim vektör olsun. Küçük $t > 0$ için $\mathbf{a} + t\mathbf{u}$ noktası $U$ içindedir ve $\lVert t\mathbf{u} \rVert = t$ olur. $\mathbf{h} = t\mathbf{u}$ alalım. Üçgen eşitsizliğinden şu çıkar:
 $$ \lVert (T - S)(t\mathbf{u}) \rVert \le \lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - S\mathbf{h} \rVert + \lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - T\mathbf{h} \rVert . $$
 $T - S$ doğrusal olduğundan sol taraf $t \, \lVert (T - S)\mathbf{u} \rVert$ olur. $t = \lVert \mathbf{h} \rVert$ sayısına böler ve $t \to 0$ alırız. Sağdaki iki terim de @eq:tot-derivative gereğince 0'a yakınsar, bu yüzden $(T - S)\mathbf{u} = \mathbf{0}$ olur. Sıfırdan farklı her vektör bir birim vektörün katıdır, bu yüzden $T - S$ sıfır dönüşümüdür.
+:::
+
+::: lean thm:total-derivative-unique
 :::
 
 İspat, $U$ kümesinin açık olmasını kullanır: $\mathbf{a}$ noktasından her $\mathbf{u}$ yönünde biraz ilerleyebiliriz. Sıradaki sonuç tam türevi yönlü türevlerle bağlar.

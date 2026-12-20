@@ -1,7 +1,7 @@
 ---
 title: Yinelenen fonksiyon sistemleri
 source: content/N3-real-analysis/08-contractions/06-cmap-fractals.md
-source_hash: "090f7c7b"
+source_hash: "832e4973"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $(X, d)$ bir metrik uzay olsun ve $\mathcal{K}(X)$, $X$'in boş olmayan kompakt 
 ::: definition def:cmap-hausdorff-distance (Hausdorff uzaklığı)
 $A, B \in \mathcal{K}(X)$ kümelerinin **Hausdorff uzaklığı** (Hausdorff distance) şu sayıdır:
 $$ d_H(A, B) = \max \Big( \sup_{a \in A} d(a, B), \ \sup_{b \in B} d(b, A) \Big) . $$
+:::
+
+::: lean def:cmap-hausdorff-distance
 :::
 
 Yani $d_H(A, B) \le \varepsilon$ eşitsizliği ancak ve ancak $A \subseteq B_\varepsilon$ ve $B \subseteq A_\varepsilon$ ise geçerlidir. Her küme ötekine yakın durmalıdır, tek bir kapsama yetmez. @fig:cmap-hausdorff-distance içinde daire doğru parçasına yakındır, ama doğru parçasının bir ucu daireden uzaktır.
@@ -33,6 +36,9 @@ Kompakt kümeler sınırlıdır (@prop:cpt-closed-bounded), bu yüzden $d_H(A, B
 Üçgen eşitsizliği için $A, B, C \in \mathcal{K}(X)$ ve $a \in A$ alalım. @cor:mcont-nearest-point gereğince $d(a, b) = d(a, B)$ olan bir $b \in B$ vardır. O zaman şu olur:
 $$ d(a, C) \le d(a, b) + d(b, C) \le d_H(A, B) + d_H(B, C) . $$
 $c \in C$ için $d(c, A)$ sınırı, $A$ ile $C$'nin rolleri değiştirilerek aynı biçimde elde edilir.
+:::
+
+::: lean prop:cmap-hausdorff-metric
 :::
 
 ::: example ex:cmap-hausdorff-cantor (Cantor kümesinin aşamaları)
@@ -56,11 +62,17 @@ $$ A = \{ x \in X : d(x, A_k) \to 0 \text{ şu durumda: } k \to \infty \} . $$
 *Adım 3: $A$ kompakttır.* $x \mapsto d(x, A_k)$ fonksiyonu, sabiti $1$ olan bir Lipschitz fonksiyonudur (@prop:ms-distance-to-set-lipschitz). $y_m \in A$ ve $y_m \to y$ olsun. Adım 2 gereğince $d(y, A_k) \le d(y, y_m) + d(y_m, A_k) \le d(y, y_m) + 2^{1-k}$ olur, dolayısıyla $d(y, A_k) \to 0$ ve $y \in A$ bulunur. Yani $A$ kapalıdır ve @thm:cmpl-closed-subspace gereğince tamdır. $\varepsilon > 0$ verilsin. $2^{1-k} < \varepsilon$ olan bir $k$ ve kompakt $A_k$ kümesinin sonlu bir $\varepsilon$-ağı $N$ alın. Adım 2 gereğince $A$'nın her noktasının $A_k$'ye uzaklığı en çok $2^{1-k}$'dir, dolayısıyla $N$'ye uzaklığı en çok $2\varepsilon$'dur. Yani $A$ tümüyle sınırlıdır ve @cor:cpt-closed-totally-bounded gereğince kompakttır. Adım 1 ve 2 gereğince $d_H(A_k, A) \le 2^{1-k} \to 0$ olur.
 :::
 
+::: lean thm:cmap-hausdorff-complete
+:::
+
 ## Yinelenen fonksiyon sistemleri
 
 ::: definition def:cmap-ifs (Yinelenen fonksiyon sistemi)
 $X$ tam bir metrik uzay olsun. $X$ üzerinde bir **yinelenen fonksiyon sistemi** (iterated function system), $X$'in $f_1, \dots, f_m$ büzülmelerinden oluşan sonlu bir listedir. Hutchinson operatörü, bir $A \subseteq X$ kümesini şu kümeye götürür:
 $$ H(A) = f_1(A) \cup f_2(A) \cup \cdots \cup f_m(A) . $$
+:::
+
+::: lean def:cmap-ifs
 :::
 
 ::: theorem thm:cmap-hutchinson (Hutchinson teoremi)

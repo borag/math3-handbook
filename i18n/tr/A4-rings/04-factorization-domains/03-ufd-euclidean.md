@@ -1,7 +1,7 @@
 ---
 title: Öklid bölgeleri
 source: content/A4-rings/04-factorization-domains/03-ufd-euclidean.md
-source_hash: "f359807d"
+source_hash: "4c9abe0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ F1, $\mathbb{Z}$ içinde tek türlü çarpanlamayı kalanlı bölmeden ispatlad�
 ::: definition def:ufd-euclidean (Öklid bölgesi)
 Bir $R$ tamlık bölgesi, aşağıdaki özelliği sağlayan bir $\delta : R \setminus \{0\} \to \{0, 1, 2, \dots\}$ fonksiyonuyla birlikte verilmişse $R$'ye **Öklid bölgesi** (Euclidean domain), $\delta$'ya da bir **Öklid fonksiyonu** (Euclidean function) denir. Özellik şudur: $R$ içindeki, $b \neq 0$ olan her $a$ ve $b$ için $R$ içinde öyle $q$ ve $r$ vardır ki
 $$ a = qb + r , \qquad r = 0 \text{ ya da } \delta(r) < \delta(b) . $$
+:::
+
+::: lean def:ufd-euclidean
 :::
 
 $q$ elemanı bölmenin bir bölümü, $r$ de bir kalanıdır. Bunların tek olması gerekmez ve aşağıdaki ispatlar hiçbir yerde teklik istemez.
@@ -32,6 +35,9 @@ $b \neq 0$ olan her $a$ ve $b \in \mathbb{Z}[i]$ için $\mathbb{Z}[i]$ içinde �
 ::: proof
 $\mathbb{C}$ içinde $a/b = x + yi$ oranını hesaplayın. $x$ ve $y$ kısımları rasyonel sayılardır. $\lvert x - m \rvert \leq \tfrac12$ ve $\lvert y - n \rvert \leq \tfrac12$ olacak biçimde $m$ ve $n$ tam sayılarını seçin ve $q = m + ni$ alın. O zaman $r = a - qb$ elemanı $\mathbb{Z}[i]$ içindedir ve
 $$ N(r) = \lvert b \rvert^2 \, \Bigl\lvert \frac ab - q \Bigr\rvert^2 \leq N(b) \Bigl( \frac14 + \frac14 \Bigr) = \frac12 N(b) . $$
+:::
+
+::: lean prop:ufd-gaussian-euclidean
 :::
 
 Sözle söylersek: $q$, $a/b$'ye en yakın kafes noktasıdır ve kalan, hatanın $b$ ile çarpımıdır. Hata, $q$ çevresindeki kenarı 1 olan bir karenin içinde kalır, bu yüzden uzunluğu en çok $\sqrt 2 / 2$'dir (@fig:ufd-division-gaussian).
@@ -70,6 +76,9 @@ $R$ bir Öklid bölgesi, $a$ ve $b$ de $R$'nin ikisi birden sıfır olmayan elem
 
 ::: proof
 @thm:euclid-algorithm ispatı kelimesi kelimesine uygulanır. $a = qb + r$ ise $a$ ve $b$'nin ortak bölenleri, $b$ ve $r$'nin ortak bölenleridir. Böylece algoritmanın bütün çiftlerinin ortak bölenleri aynıdır ve son çift $(d, 0)$'dır; bunun ortak bölenleri $d$'nin bölenleridir. Demek ki $d$ bir ortak bölendir ve her ortak bölen $d$'yi böler. $s$ ve $t$ için, @thm:bezout içindeki gibi algoritma boyunca tümevarımla her kalan, $a$'nın bir elemanla çarpımı ile $b$'nin bir elemanla çarpımının toplamıdır.
+:::
+
+::: lean prop:ufd-euclid-gcd
 :::
 
 ::: example ex:ufd-euclid-gaussian (Z[i] içinde bir en büyük ortak bölen)

@@ -1,7 +1,7 @@
 ---
 title: Evrensel özellik
 source: content/A4-rings/03-domains-fractions/06-idom-universal.md
-source_hash: "2d7d0107"
+source_hash: "3f272273"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \varphi(ad + bc)\varphi(bd)^{-1} = \varphi(a)\varphi(d)\varphi(b)^{-1}\varphi
 Ayrıca $\Phi(1/1) = 1$ ve $\Phi(a/1) = \varphi(a)$ olur. Son olarak $\Phi$, bir cisimden bir cisme giden homomorfizmadır, bu yüzden @prop:rng-hom-from-field gereğince birebirdir.
 :::
 
+::: lean thm:idom-universal
+:::
+
 @fig:idom-universal içindeki resim teoremi bir üçgen olarak çizer. $R$'den $K$'ye giden iki yol aynı sonucu verir ve kesikli ok, bunları aynı yapan tek oktur. İspat, ilk adımda $\varphi$'nin birebir olmasını kullanır. Bir $b$ paydası, tersi olan bir $\varphi(b)$ elemanına gitmelidir.
 
 ::: figure fig:idom-universal {fig=a4-idom-universal width=0.9}
@@ -52,6 +55,9 @@ $R$, bir $K$ cisminin alt halkası olsun. $L$ de $K$ içinde $a, b \in R$ ve $b 
 ::: proof
 1. $L$, $\Phi$ homomorfizmasının görüntüsüdür. Bir cismin birebir bir homomorfizma altındaki görüntüsü bir cisimdir: görüntü bir alt halkadır ve $\Phi(x)^{-1} = \Phi(x^{-1})$ görüntünün içindedir. Yani $L$ bir alt cisimdir ve $\Phi$, $L$ üzerine bir izomorfizmadır.
 2. $R \subseteq E$ olan bir $E$ alt cismi, $R$ içindeki her $b \neq 0$ için $b^{-1}$'i ve dolayısıyla bütün $ab^{-1}$ çarpımlarını içerir.
+:::
+
+::: lean cor:idom-smallest-field
 :::
 
 Yani $\operatorname{Frac} R$, izomorfizma farkıyla, $R$'yi içeren en küçük cisimdir. Bu, kısmın başındaki soruyu yanıtlar.

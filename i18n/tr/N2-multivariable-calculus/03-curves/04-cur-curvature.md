@@ -1,7 +1,7 @@
 ---
 title: Eğrilik
 source: content/N2-multivariable-calculus/03-curves/04-cur-curvature.md
-source_hash: "18b6155e"
+source_hash: "8a436e89"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\boldsymbol{\beta}$, birim hızlı ve $C^2$ sınıfından bir eğri olsun ve bi
 
 ::: definition def:curvature (Eğrilik)
 $C^2$ sınıfından birim hızlı bir $\boldsymbol{\beta}$ eğrisi için $\kappa(s) = \lVert \boldsymbol{\beta}''(s) \rVert = \lVert \mathbf{T}'(s) \rVert$ sayısına eğrinin $s$ noktasındaki **eğrilik** (curvature) değeri denir. $C^2$ sınıfından regüler bir $\boldsymbol{\gamma}$ eğrisinin $t$ anındaki eğriliği, yay uzunluğuyla yeniden parametrizasyonunun (@thm:arc-length-parametrization) $s(t)$ noktasındaki eğriliğidir.
+:::
+
+::: lean def:curvature
 :::
 
 Birim hızlı iki parametrizasyon birbirinden bir $s \mapsto \pm s + c$ dönüşümüyle elde edilir. Bu yüzden noktaların sırası farkıyla $\boldsymbol{\beta}''$ değerleri aynıdır ve eğrilik seçime bağlı değildir. Yönü ters çevirirsek $\mathbf{T}$ işaret değiştirir ama $\lVert \mathbf{T}' \rVert$ değişmez.

@@ -1,7 +1,7 @@
 ---
 title: Dizgiler ve kodlar
 source: content/N3-real-analysis/01-metric-spaces/04-ms-hamming.md
-source_hash: "2cc1a180"
+source_hash: "ca05058a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\Sigma$ alfabesi üzerinde $n$ uzunluğunda bir kelime, $\Sigma$'dan $n$ harfte
 ::: definition def:ms-hamming-distance (Hamming uzaklığı)
 $\Sigma^n$, $\Sigma$ alfabesi üzerinde $n$ uzunluğundaki kelimelerin kümesi olsun. $\Sigma^n$ içindeki iki $u$ ve $v$ kelimesinin **Hamming uzaklığı** (Hamming distance), farklı oldukları yerlerin sayısıdır:
 $$ d_H(u, v) = \#\{ i : 1 \le i \le n, \ u_i \ne v_i \} . $$
+:::
+
+::: lean def:ms-hamming-distance
 :::
 
 Örneğin $d_H(\mathtt{karolin}, \mathtt{kathrin}) = 3$, çünkü iki kelime 3, 4 ve 5. yerlerde farklıdır. Ayrıca $d_H(\mathtt{1011101}, \mathtt{1001001}) = 2$. Hamming uzaklığı $\Sigma^n$ üzerinde bir metriktir. En az 0'dır ve yalnızca kelimeler her yerde aynıysa 0'dır. Simetriktir. Üçgen eşitsizliği için üç kelime alın: $u$, $v$ ve $w$. Bir $i$ yerinde $u_i \ne w_i$ ise $u_i \ne v_i$ ya da $v_i \ne w_i$ olur, çünkü aksi hâlde $u_i = v_i = w_i$ olurdu. Böylece $u$ ile $w$'nin farklı olduğu yerlerin kümesi, iki kümenin birleşimi içinde kalır: $u$ ile $v$'nin farklı olduğu yerler ve $v$ ile $w$'nin farklı olduğu yerler. Sayarsak $d_H(u, w) \le d_H(u, v) + d_H(v, w)$ elde ederiz.
@@ -128,6 +131,9 @@ $C$, en küçük uzaklığı en az $2e + 1$ olan bir ikili kod olsun. Bir $c$ ko
 ::: proof
 $r$ alınan kelime olsun, yani $d_H(c, r) \le e$. Diğer her $c'$ kod kelimesi için üçgen eşitsizliği şunu verir:
 $$ d_H(c', r) \ge d_H(c', c) - d_H(c, r) \ge (2e + 1) - e = e + 1 > d_H(c, r) . $$
+:::
+
+::: lean prop:ms-code-corrects
 :::
 
 İspat yalnızca üçgen eşitsizliğini kullanır, bu yüzden her metrik uzayda geçerlidir. İyi bir kodun büyük bir en küçük uzaklığa ve çok sayıda kod kelimesine ihtiyacı vardır. Sonraki teorem bu iki hedefin birbiriyle çatıştığını gösterir.

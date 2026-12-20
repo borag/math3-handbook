@@ -1,7 +1,7 @@
 ---
 title: Alan, hacim ve kütle
 source: content/N2-multivariable-calculus/10-multiple-integrals/06-mult-mass.md
-source_hash: "bc63dc60"
+source_hash: "7164d4a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir levha, iğnenin ucu levhanın kütle merkezinin altındaysa, düşmeden iğn
 $D \subseteq \mathbb{R}^n$ kümesi $v(D) > 0$ olacak şekilde Jordan ölçülebilir olsun ve $\rho$, $D$'nin kapanışında sürekli ve pozitif olsun. $D$'nin $\rho$ yoğunluğuyla kütlesi $m = \int_D \rho$ değeridir. $D$'nin **kütle merkezi** (centre of mass), koordinatları şunlar olan $\bar{\mathbf{x}}$ noktasıdır:
 $$ \bar x_i = \frac{1}{m} \int_D x_i \, \rho(\mathbf{x}) \, d\mathbf{x} , \qquad i = 1, \dots, n . $$
 $\rho$ sabit olduğunda $\bar{\mathbf{x}}$, $\rho$'ya bağlı değildir ve $D$'nin ağırlık merkezidir.
+:::
+
+::: lean def:centre-of-mass
 :::
 
 Tanım, her $i$ için $\int_D (x_i - \bar x_i) \rho(\mathbf{x}) \, d\mathbf{x} = 0$ olduğunu söyler: levha, $\bar{\mathbf{x}}$ noktasından geçen ve bir eksene paralel olan her doğru üzerinde dengede durur. $\int_D x_i \rho$ integrali, levhanın $x_i = 0$ düzlemine göre momentidir. Ağırlık merkezi bir ortalamadır: $\bar x_i$, $x_i$ koordinatının $D$ üzerindeki ortalama değeri olan $\frac{1}{v(D)} \int_D x_i$ sayısıdır.

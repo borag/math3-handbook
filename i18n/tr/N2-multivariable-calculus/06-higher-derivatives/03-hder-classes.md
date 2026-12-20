@@ -1,7 +1,7 @@
 ---
 title: $C^k$ ve $C^\infty$ sınıfları
 source: content/N2-multivariable-calculus/06-higher-derivatives/03-hder-classes.md
-source_hash: "de3d2642"
+source_hash: "8b44d7a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $k$ üzerinden tümevarım kullanırız. $k = \infty$ durumu sonlu durumlardan �
 2. Klasik biçimdeki zincir kuralına göre (@eq:chain-classical), her $g_l \circ \mathbf{f}$ bileşeninin kısmi türevleri şöyledir:
 $$ \partial_i (g_l \circ \mathbf{f}) = \sum_{q=1}^{m} \big( (\partial_q g_l) \circ \mathbf{f} \big) \, \partial_i f_q . $$
 Burada $\partial_q g_l$, $V$ üzerinde $C^{k-1}$ sınıfındadır ve $\mathbf{f}$ de $C^{k-1}$ sınıfındadır. Bu yüzden $(\partial_q g_l) \circ \mathbf{f}$ tümevarım hipotezine göre $C^{k-1}$ sınıfındandır. $\partial_i f_q$ fonksiyonları $C^{k-1}$ sınıfındadır. $k - 1$ için 1. madde gereğince çarpımların toplamı $C^{k-1}$ sınıfındadır. Dolayısıyla $g_l \circ \mathbf{f}$ fonksiyonu $C^k$ sınıfındandır.
+:::
+
+::: lean prop:hder-ck-rules
 :::
 
 $C^k$ sınıfındaki fonksiyonlarda türev alma sırası, $k$'ye kadar her mertebede önemli değildir.

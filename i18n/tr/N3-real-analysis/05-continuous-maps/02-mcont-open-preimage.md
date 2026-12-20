@@ -1,7 +1,7 @@
 ---
 title: Açık kümeler ve süreklilik
 source: content/N3-real-analysis/05-continuous-maps/02-mcont-open-preimage.md
-source_hash: "d3282976"
+source_hash: "3259f123"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Metrik uzaylar arasındaki bir $f \colon X \to Y$ dönüşümü için aşağıda
 *(2)'den (1) çıkar.* $x \in X$ ve $\varepsilon > 0$ olsun. $V = B(f(x), \varepsilon)$ yuvarı açıktır, bu yüzden $f^{-1}(V)$, $x$'i içeren açık bir kümedir. Bir $B(x, \delta)$ yuvarı bunun içinde kalır ve bu, $f(B(x, \delta)) \subseteq B(f(x), \varepsilon)$ demektir.
 
 *(2) ile (3) denktir.* Bir küme ancak ve ancak tümleyeni açık ise kapalıdır ve $f^{-1}(Y \setminus V) = X \setminus f^{-1}(V)$ olur.
+:::
+
+::: lean thm:mcont-open-preimage
 :::
 
 Teorem, bir kümenin açık ya da kapalı olduğunu görmenin hızlı bir yolunu verir: kümeyi bir ters görüntü olarak yazın. Sürekli bir $g \colon X \to \mathbb{R}$ fonksiyonu ve bir $c$ sayısı için $\{ x : g(x) < c \}$ kümesi, $(-\infty, c)$ açık aralığının ters görüntüsüdür, bu yüzden açıktır. $\{ x : g(x) \le c \}$ ve $\{ x : g(x) = c \}$ kümeleri kapalı kümelerin ters görüntüleridir, bu yüzden kapalıdır. Özellikle, sürekli bir fonksiyonun sıfır kümesi kapalıdır.

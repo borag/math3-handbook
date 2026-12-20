@@ -1,7 +1,7 @@
 ---
 title: İzomorfizmalar
 source: content/N7-functional-analysis/01-banach-spaces/07-bsp-isomorphism.md
-source_hash: "431b55c6"
+source_hash: "d1e5e3c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,13 +28,23 @@ Limiti $L$ olan $x \in c$ için $T x = (L, x_1 - L, x_2 - L, \ldots)$ olsun. Bu 
 Dışbükey bir $K$ kümesinin bir $u$ noktası, $K$'nin iki farklı noktasının orta noktası değilse $K$'nin bir uç noktasıdır. Bu noktaları Kısım 7.7 inceler. İzometrik bir izomorfizma birim yuvarı birim yuvara taşır ve orta noktaları korur, bu yüzden uç noktaları uç noktalara taşır. $\mathbf{1} = (1, 1, \ldots)$ noktası $c$'nin birim yuvarının bir uç noktasıdır. Gerçekten, $|y_n|, |z_n| \le 1$ olmak üzere $\mathbf{1} = \frac12 (y + z)$ ise her $n$ için $y_n = z_n = 1$ olur. $c_0$'ın birim yuvarının hiç uç noktası yoktur. Yuvardaki bir $x$ için $x_n \to 0$ olduğundan $|x_N| < \frac12$ olan bir $N$ vardır. O zaman $x \pm \frac12 e_N$, orta noktası $x$ olan yuvarın iki farklı noktasıdır.
 :::
 
-$T$'nin arkasındaki ayrışım $x = (x - L \mathbf{1}) + L \mathbf{1}$ yazılışıdır. Bu yazılış, @sec:bsp-quotient kısmındaki gibi, $c$'yi $c_0$ ile $\mathbf{1}$'den geçen doğrunun toplamı olarak yazar. Sonra $T$, $\mathbf{1}$ boyunca olan koordinatı sıfır limitli dizinin önüne koyar. @exr:bsp-c-c0-norms alıştırması $\lVert T \rVert = \lVert T^{-1} \rVert = 2$ olduğunu gösterir.
+$T$'nin arkasındaki ayrışım $x = (x - L \mathbf{1}) + L \mathbf{1}$ yazılışıdır. Bu yazılış, @sec:bsp-quotient kısmındaki gibi, $c$'yi $c_0$ ile $\mathbf{1}$'den geçen doğrunun toplamı olarak yazar. Sonra $T$, $\mathbf{1}$ boyunca olan koordinatı sıfır limitli dizinin önüne koyar. $c$'nin $\mathbf{1}, e_1, e_2, \ldots$ tabanında (@exr:bsp-basis-c) $T$, $x$'in katsayılarını sıralar.
+
+::: example ex:bsp-c-c0-attained (Sınırlara ulaşılır)
+$x_n = 1 - \frac2n$ olsun, yani $x = (-1, 0, \frac13, \frac12, \frac35, \ldots)$. Bu dizi $L = 1$'e yakınsar ve $n = 1$'de ulaşılan $\lVert x \rVert_\infty = 1$ değerine sahiptir. Görüntüsünün terimleri $(T x)_{n+1} = x_n - 1 = -\frac2n$'dir:
+$$ T x = (1, -2, -1, -\tfrac23, -\tfrac12, -\tfrac25, \ldots) . $$
+Böylece $\lVert T x \rVert_\infty = 2 = 2 \lVert x \rVert_\infty$ olur ve $\lVert T \rVert = 2$ değerine $x$'te ulaşılır. @fig:bsp-c-c0 içindeki resim $x$'i ve $T x$'i gösteriyor. Ters dönüşüm için $y = (1, 1, 0, 0, \ldots) \in c_0$ dizisinin görüntüsü $T^{-1} y = (y_{n+1} + y_1)_n = (2, 1, 1, \ldots)$'dir. Böylece $\lVert T^{-1} y \rVert_\infty = 2 = 2 \lVert y \rVert_\infty$ olur ve $\lVert T^{-1} \rVert = 2$ değerine de ulaşılır.
+:::
+
+::: figure fig:bsp-c-c0 {fig=n7-bsp-c-c0 width=0.95}
+Solda: $x_n = 1 - 2/n$ yakınsak dizisinin ilk on iki terimi; terimler, $L = 1$ limitindeki kesikli doğruya doğru yükselir. Sağda: sıfır limitli bir dizi olan $T x$'in ilk on üç terimi. İlk terimi $L$'yi taşır, ikinci terimi $x_1 - L = -2$ ise $\lVert T x \rVert_\infty = 2 \lVert x \rVert_\infty$ verir.
+:::
 
 ## Banach'ın sorusu
 
 Banach kitabında, sonsuz boyutlu ayrılabilir Banach uzaylarından hangilerinin birbirine izomorf olduğunu sordu [@banach1932]. Şu sayı, izomorf iki uzayın izometrik olmaya ne kadar uzak olduğunu ölçer:
 $$ d(X, Y) = \inf \{ \lVert T \rVert \, \lVert T^{-1} \rVert : T \colon X \to Y \text{ bir izomorfizma} \} $$
-Bu sayıya bugün Banach-Mazur uzaklığı denir. @prop:bsp-c-c0 gereğince $d(c, c_0) \le 4$ olur ve @exr:bsp-c-c0-norms alıştırması, $c$'yi $c_0$'a taşıyan her $T$ izomorfizması için $\lVert T \rVert \, \lVert T^{-1} \rVert > 1$ olduğunu gösterir. Burada bu uzaklığın yalnızca adını veriyoruz.
+Bu sayıya bugün Banach-Mazur uzaklığı denir. @prop:bsp-c-c0 gereğince $d(c, c_0) \le 4$ olur. @exr:bsp-c-c0-norms alıştırması, $T$'nin ilk terimini değiştirerek bu sınırı $d(c, c_0) \le 3$'e indirir ve $c$'yi $c_0$'a taşıyan her $S$ izomorfizması için $\lVert S \rVert \, \lVert S^{-1} \rVert > 1$ olduğunu gösterir. Burada bu uzaklığın yalnızca adını veriyoruz.
 
 ::: check chk:bsp-isomorphism
 1. @prop:bsp-c-c0 ispatındaki $T$ ile, $x_n = 1 + \frac1n$ olan $x$ dizisi için $T x$'i hesaplayın.

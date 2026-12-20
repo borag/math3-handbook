@@ -1,7 +1,7 @@
 ---
 title: Tamlık bölgeleri
 source: content/A4-rings/03-domains-fractions/01-idom-domains.md
-source_hash: "eefc67ee"
+source_hash: "4a2ab58c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{Z}$ içinde $3a = 3b$ ise $a = b$ olur: $3$ çarpanını sadeleştirebi
 
 ::: definition def:idom-domain (Tamlık bölgesi)
 $1 \neq 0$ olan ve sıfır böleni olmayan bir $R$ değişmeli halkasına **tamlık bölgesi** (integral domain) denir. Yani $R$ içindeki her $a$ ve $b$ için $ab = 0$ ise $a = 0$ ya da $b = 0$ olur.
+:::
+
+::: lean def:idom-domain
 :::
 
 Bölüm 2'deki gibi, kısaca yalnızca bölge de denir. $1 \neq 0$ koşulu sıfır halkasını dışarıda bırakır, tıpkı $1$ sayısının asal olmaması gibi. @thm:rquo-prime-maximal gereğince bir değişmeli halka $R$ ancak ve ancak $(0)$ ideali bir [[prime-ideal|asal ideal]] ise tamlık bölgesidir.
@@ -39,6 +42,9 @@ $R$, $1 \neq 0$ olan bir değişmeli halka olsun. O zaman $R$ ancak ve ancak $R$
 $R$ bir tamlık bölgesi olsun ve $c \neq 0$ için $ac = bc$ olsun. O zaman $(a - b)c = 0$ olur, dolayısıyla $a - b = 0$ ve $a = b$. Tersine, sadeleştirme geçerli olsun ve $a \neq 0$ için $ab = 0$ olsun. O zaman $ba = 0 \cdot a$ olur ve $a$'nın sadeleştirilmesi $b = 0$ verir.
 :::
 
+::: lean prop:idom-cancellation
+:::
+
 Başka bir deyişle $R$, ancak ve ancak her $c \neq 0$ için $R$'den $R$'ye giden $x \mapsto cx$ dönüşümü birebir ise bir tamlık bölgesidir. @fig:idom-cancellation içindeki resim bu dönüşümü $c = 3$ için $\mathbb{Z}/6$ ve $\mathbb{Z}/7$ içinde gösterir.
 
 ::: figure fig:idom-cancellation {fig=a4-idom-cancellation width=0.85}
@@ -53,6 +59,9 @@ $n \geq 2$ olsun. $\mathbb{Z}/n$ halkası ancak ve ancak $n$ asal ise bir tamlı
 $1 < a, b < n$ için $n = ab$ ise $\mathbb{Z}/n$ içinde $a \neq 0$ ve $b \neq 0$ olur ama $ab = 0$'dır. Dolayısıyla $\mathbb{Z}/n$ bir tamlık bölgesi değildir. $n = p$ asal olsun ve $\mathbb{Z}/p$ içinde $ab = 0$ olsun. O zaman $p$, $ab$ tam sayısını böler, dolayısıyla Öklid lemması (@thm:euclid-lemma) gereğince $p$, $a$'yı ya da $b$'yi böler. Yani $\mathbb{Z}/p$ içinde $a = 0$ ya da $b = 0$ olur.
 :::
 
+::: lean prop:idom-zn-domain
+:::
+
 Bölüm 2 daha fazlasını ispatladı: $\mathbb{Z}/p$ bir cisimdir (@cor:rquo-zn-field). Sıradaki teorem bunun neden böyle olması gerektiğini açıklar. Sonlu bir tamlık bölgesinde tersi olmayan elemanlara yer yoktur.
 
 ::: theorem thm:idom-finite-domain-field (Sonlu bir tamlık bölgesi bir cisimdir)
@@ -61,6 +70,9 @@ Her sonlu tamlık bölgesi bir cisimdir.
 
 ::: proof
 $R$ sonlu bir tamlık bölgesi olsun ve $R$ içinde $a \neq 0$ olsun. $R$'den $R$'ye giden $x \mapsto ax$ dönüşümü @prop:idom-cancellation gereğince birebirdir. Sonlu bir kümeden kendisine giden birebir bir dönüşüm örtendir. Dolayısıyla $ax = 1$ olan bir $x$ vardır ve $R$ değişmeli olduğu için $xa = 1$ de olur. Böylece sıfırdan farklı her eleman tersinirdir ve $R$ bir cisimdir.
+:::
+
+::: lean thm:idom-finite-domain-field
 :::
 
 Bu, Bölüm 1'deki @exr:rng-finite-domain alıştırmasıdır. İspat tersi bulmaz: yalnızca tersin var olduğunu gösterir. @fig:idom-cancellation içindeki $x \mapsto 3x$ dönüşümü $\mathbb{Z}/7$ içinde $x = 5$ için $1$'e ulaşır, yani $3^{-1} = 5$. “Sonlu” sözcüğü gereklidir: $\mathbb{Z}$ ve $F[x]$ cisim olmayan sonsuz tamlık bölgeleridir.
@@ -81,6 +93,9 @@ $R$ bir tamlık bölgesi olsun ve $f \in R[x]$, derecesi $n$ olan sıfırdan far
 
 ::: proof
 Önce, $R$ içindeki her $r$ için $R[x]$ içinde $f(x) = (x - r)q(x) + f(r)$ olan bir $q$ vardır. Gerçekten de $f(x) - f(r)$, $a_k(x^k - r^k)$ terimlerinin toplamıdır ve $x^k - r^k = (x - r)(x^{k-1} + x^{k-2}r + \dots + r^{k-1})$. İddiayı $n$ üzerinden tümevarımla ispatlayalım. $n = 0$ için $f$ sıfırdan farklı bir sabittir ve kökü yoktur. $n \geq 1$ olsun ve $r$ bir kök olsun. O zaman $f = (x - r)q$ olur ve derece kuralı gereğince $\deg q = n - 1$'dir. $s \neq r$ başka bir kök ise $(s - r)q(s) = 0$ ve $s - r \neq 0$ olduğundan $q(s) = 0$ olur. Tümevarımla $q$'nun en çok $n - 1$ kökü vardır, dolayısıyla $f$'nin en çok $n$ kökü vardır.
+:::
+
+::: lean prop:idom-roots
 :::
 
 @sec:idom-frobenius bunu, Frobenius dönüşümünün sabit bıraktığı elemanları bulmak için kullanır.

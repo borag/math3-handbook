@@ -1,7 +1,7 @@
 ---
 title: Genel teorem
 source: content/N2-multivariable-calculus/13-green/04-green-general.md
-source_hash: "e71259ef"
+source_hash: "6a82ed8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:simple-closed-curve (Basit kapalı eğri)
 $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ olan ve $[a, b)$ üzerinde birebir olan bir $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ eğrisine **basit kapalı eğri** (simple closed curve) denir.
+:::
+
+::: lean def:simple-closed-curve
 :::
 
 Çember, dikdörtgenin sınırı ve dışbükey bir çokgenin sınırı basit kapalı eğrilerdir. Sekiz şekli kapalı bir eğridir ama basit değildir, çünkü merkezinden iki kez geçer.

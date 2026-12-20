@@ -1,7 +1,7 @@
 ---
 title: Salınım
 source: content/N3-real-analysis/13-lebesgue/02-leb-oscillation.md
-source_hash: "c17fa540"
+source_hash: "36d2d71f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $f$, $[a, b]$ üzerinde sınırlı olsun ve $x \in [a, b]$ alalım. $\delta > 0$
 $$ \omega_f(x) = \lim_{\delta \to 0^+} \operatorname{osc}(f, J_\delta) = \inf_{\delta > 0} \operatorname{osc}(f, J_\delta) . $$ {#eq:leb-oscillation}
 :::
 
+::: lean def:leb-oscillation
+:::
+
 Limit vardır, çünkü $\operatorname{osc}(f, J_\delta)$ değeri $\delta$ küçüldükçe azalır ve en az $0$'dır.
 
 ::: proposition prop:leb-oscillation-continuity (Salınım ve süreklilik)
@@ -25,6 +28,9 @@ $[a, b]$ üzerinde sınırlı bir $f$ fonksiyonu ancak ve ancak $\omega_f(x) = 0
 
 ::: proof
 $f$, $x$ noktasında sürekli olsun ve $\varepsilon > 0$ alalım. Bir $\delta > 0$ için $y \in J_\delta$ iken $|f(y) - f(x)| < \varepsilon$ olur. O zaman $y, z \in J_\delta$ için $|f(y) - f(z)| < 2 \varepsilon$ olur, dolayısıyla $\omega_f(x) \le 2 \varepsilon$ bulunur. Tersine, $\omega_f(x) = 0$ ve $\varepsilon > 0$ ise bir $\delta$ için $\operatorname{osc}(f, J_\delta) < \varepsilon$ olur. $x \in J_\delta$ olduğundan, bu her $y \in J_\delta$ için $|f(y) - f(x)| < \varepsilon$ verir.
+:::
+
+::: lean prop:leb-oscillation-continuity
 :::
 
 ::: example ex:leb-oscillations (Salınımlar)

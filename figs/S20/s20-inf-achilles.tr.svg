@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.26pt" height="149.75pt" viewBox="0 0 285.26 149.75">
 <!-- figure s20-inf-achilles from figs/S20/s20-inf-achilles.py, function achilles; fig:inf-achilles -->
-<metadata id="m3-figure">{"name": "s20-inf-achilles", "source": "figs/S20/s20-inf-achilles.py", "function": "achilles", "labels": ["fig:inf-achilles"], "sha256": "c9125d47d9f3b1b7edcf8786d09df4fd39b1ec22a448c10a83b5bc1d11f8d014", "alt": "A graph of place in metres against time in seconds. A steep line for Achilles starts at 0. A flat line for the tortoise starts at 10 metres. Dots on the steep line at the times 1, 1.1 and 1.11 seconds crowd towards the point where the lines meet, at ten ninths of a second and about 11.1 metres."}</metadata>
+<metadata id="m3-figure">{"name": "s20-inf-achilles", "source": "figs/S20/s20-inf-achilles.py", "function": "achilles", "labels": ["fig:inf-achilles"], "sha256": "c6995bdce6e627e4fcc2f43f59bbe23197da8d1b4c9f86ce5c20b87d48c1efdd", "alt": "A graph of place in metres against time in seconds. A steep line for Achilles starts at 0. A flat line for the tortoise starts at 10 metres. Dots on the steep line at the times 1, 1.1 and 1.11 seconds crowd towards the point where the lines meet, at ten ninths of a second and about 11.1 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -155,10 +155,10 @@
 <use xlink:href="#glyph-2-0" x="8.765" y="60.505"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-3-0" x="87.796" y="107.26"/>
-<use xlink:href="#glyph-3-1" x="93.321" y="107.26"/>
-<use xlink:href="#glyph-3-2" x="96.421" y="107.26"/>
-<use xlink:href="#glyph-3-3" x="98.575" y="107.26"/>
+<use xlink:href="#glyph-3-0" x="87.174" y="114.073"/>
+<use xlink:href="#glyph-3-1" x="92.698" y="114.073"/>
+<use xlink:href="#glyph-3-2" x="95.799" y="114.073"/>
+<use xlink:href="#glyph-3-3" x="97.953" y="114.073"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-4" x="30.546" y="50.778"/>

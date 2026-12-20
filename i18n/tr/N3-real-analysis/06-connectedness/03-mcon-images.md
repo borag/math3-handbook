@@ -1,7 +1,7 @@
 ---
 title: Görüntüler, birleşimler ve kapanışlar
 source: content/N3-real-analysis/06-connectedness/03-mcon-images.md
-source_hash: "fa0de7cb"
+source_hash: "756beda1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $f \colon X \to Y$ sürekli olsun ve $A \subseteq X$ bağlantılı bir küme ols
 
 ::: proof
 $g \colon f(A) \to \{ 0, 1 \}$ sürekli bir dönüşüm olsun. $A$ alt uzayından $\{ 0, 1 \}$ kümesine giden $g \circ f$ dönüşümü süreklidir. $A$ bağlantılı olduğu için bu dönüşüm sabittir. $f(A)$ kümesinin her noktası, bir $a \in A$ için $f(a)$ biçimindedir. Bu yüzden $g$, $f(A)$ üzerinde sabittir. Böylece $f(A)$, @prop:mcon-two-values testinden geçer.
+:::
+
+::: lean thm:mcon-image
 :::
 
 Bir homeomorfizma ve tersi, bağlantılı kümeleri bağlantılı kümelere götürür. Dolayısıyla bağlantılılık, @def:mcont-topological-property anlamında bir topolojik özelliktir. Gerçek değerli bir fonksiyon için bu teorem, @thm:mcon-intervals ile birlikte, bir aralığın görüntüsünün bir aralık olduğunu söyleyen N1 sonucunu verir (@cor:int-image-interval).
@@ -45,6 +48,9 @@ Bağlantılı iki kümenin birleşimi parçalara ayrılabilir. $[0, 1] \cup [2, 
 *Madde 2.* $A_0$ boşsa hiçbir $A_i$ kümesi yoktur ve ispatlanacak bir şey kalmaz. Değilse $p \in A_0$ alın. Her $i$ için $q_i \in A_0 \cap A_i$ olan bir nokta seçin. Madde 1, ortak nokta olarak $q_i$ ile $A_0 \cup A_i$ kümesinin bağlantılı olduğunu gösterir. Bu kümelerin hepsi $p$ noktasını içerir ve madde 1 onlara yeniden uygulanır.
 :::
 
+::: lean prop:mcon-unions
+:::
+
 ::: figure fig:mcon-union-common-point {fig=n3-mcon-union-common-point width=0.6}
 Her biri bağlantılı olan bir $A_1$ doğru parçası, bir $A_2$ çemberi ve bir $A_3$ dalgalı eğrisi, ortak bir $p$ noktasından geçiyor. Birleşimleri bağlantılı bir kümedir.
 :::
@@ -59,6 +65,9 @@ $A$ bağlantılı bir küme olsun ve $A \subseteq B \subseteq \overline{A}$ olsu
 
 ::: proof
 $g \colon B \to \{ 0, 1 \}$ sürekli bir dönüşüm olsun. $A$ boşsa $B$ de boştur. Değilse $g$, $A$ üzerinde sabittir ve değeri bir $v$ olur. Her $b \in B$ noktası $\overline{A}$ içindedir. Bu yüzden @thm:mtop-closure-limits gereğince $a_n \to b$ olan bir $(a_n)$ dizisi $A$ içinde vardır. $g$ sürekli olduğundan $g(b) = \lim g(a_n) = v$ olur. Böylece $g$, $B$ üzerinde sabittir.
+:::
+
+::: lean prop:mcon-closure
 :::
 
 Bağlantılı bir kümeye yığılma noktaları eklemek onu bağlantılı tutar. $(0, 1)$ aralığı bu yolla $(0, 1]$, $[0, 1)$ ve $[0, 1]$ aralıklarını verir. Daha az uysal bir durum, $0 < x \le 1$ için $\sin(1/x)$ fonksiyonunun $G$ grafiğidir. @ex:mcon-images gereğince bu bir bağlantılı kümedir ve kapanışı da öyledir. @sec:mcon-paths kısmında, bu kapanışta hiçbir sürekli eğrinin birleştirmediği iki nokta bulunduğu gösterilir.

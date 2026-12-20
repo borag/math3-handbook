@@ -1,7 +1,7 @@
 ---
 title: Uygulamalar
 source: content/N2-multivariable-calculus/09-lagrange/04-lag-applications.md
-source_hash: "bbdc8c17"
+source_hash: "b82ddabc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ ve eşitlik yalnızca $x_1 = x_2 = \dots = x_n$ olduğunda sağlanır.
 $s > 0$ sabitleyin ve $P(\mathbf{x}) = x_1 x_2 \cdots x_n$ fonksiyonunu, bütün $x_i \ge 0$ ve $x_1 + \dots + x_n = s$ olan noktaların $T$ kümesinde ele alın. $T$ kümesi kapalı ve sınırlıdır, bu yüzden $P$, $T$ üzerinde bir en büyük değer alır. $P(s/n, \dots, s/n) > 0$ olduğundan bu değer pozitiftir; bu yüzden değer, bütün $a_i > 0$ olan bir $\mathbf{a}$ noktasında alınır, çünkü aksi hâlde $P$ orada 0 olurdu. O zaman $\mathbf{a}$, $P$'nin $U = (0, \infty)^n$ açık kümesindeki $x_1 + \dots + x_n = s$ kümesi üzerinde bir yerel maksimumudur.
 
 $g(\mathbf{x}) = x_1 + \dots + x_n$ kısıtının gradyanı $\nabla g = (1, \dots, 1) \ne \mathbf{0}$'dır. $U$ üzerinde $\partial_i P(\mathbf{x}) = P(\mathbf{x})/x_i$ olduğundan Lagrange teoremi her $i$ için $P(\mathbf{a})/a_i = \lambda$ verir. Böylece bütün $a_i$ değerleri $P(\mathbf{a})/\lambda$'ya, dolayısıyla $s/n$'ye eşittir ve $\mathbf{a}$, $T$ içinde $P$'nin en büyük olduğu tek noktadır. Bu, $T$ üzerinde $x_1 \cdots x_n \le (s/n)^n$ verir ve eşitlik yalnızca $\mathbf{a}$ noktasında olur. $s = x_1 + \dots + x_n$ alın ve iki tarafın $n$. dereceden kökünü alın.
+:::
+
+::: lean prop:lag-am-gm
 :::
 
 İspat, birçok eşitsizliğin örüntüsünü gösterir: $F \le G$ ispatlamak için $G$'yi sabitleyin ve çarpanlar yöntemiyle $F$'nin en büyük değerinin en çok $G$ olduğunu gösterin. @exr:lag-weighted-am-gm, ağırlıklı bir biçimi bu yolla ispatlar.

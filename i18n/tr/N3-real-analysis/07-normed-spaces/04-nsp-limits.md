@@ -1,7 +1,7 @@
 ---
 title: Limitler, integraller ve türevler
 source: content/N3-real-analysis/07-normed-spaces/04-nsp-limits.md
-source_hash: "f0f3a797"
+source_hash: "f290a8e1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $K$ bir kompakt metrik uzay olsun ve $f_n, f \colon K \to \mathbb{R}$ sürekli o
 
 ::: proof
 $g_n = f - f_n$ olsun. Her $g_n$ süreklidir, $g_n \ge g_{n+1} \ge 0$ ve her $x$ için $g_n(x) \to 0$ olur. $\varepsilon > 0$ olsun ve $U_n = \{ x \in K : g_n(x) < \varepsilon \}$ alalım. Her $U_n$, sürekli bir dönüşümün altında açık bir kümenin ters görüntüsü olduğu için açıktır. $g_{n+1} \le g_n$ olduğundan $U_n \subseteq U_{n+1}$ olur. $g_n(x) \to 0$ olduğundan her $x$ bir $U_n$ içindedir. Böylece $U_n$ kümeleri $K$'nin bir açık örtüsünü oluşturur ve bunların sonlu tanesi $K$'yi örter. Bu kümeler artan olduğundan, bunların en büyüğü $U_N$, $K$'nin tamamıdır. $n \ge N$ ve her $x$ için bu, $0 \le g_n(x) \le g_N(x) < \varepsilon$ verir. Azalan $f_n$ için bunu $-f_n$ üzerine uygulayın.
+:::
+
+::: lean prop:nsp-dini
 :::
 
 İspat dört varsayımın hepsine ihtiyaç duyar. Kompakt olmayan $[0, 1)$ üzerinde $x^n$ fonksiyonları sürekli $0$ limitine azalır ve yakınsama düzgün değildir. $[0, 1]$ üzerinde ise sürekli olmayan bir limite azalırlar. @exr:nsp-dini-fails, monotonluk koşulu olmayan örnekleri ister.

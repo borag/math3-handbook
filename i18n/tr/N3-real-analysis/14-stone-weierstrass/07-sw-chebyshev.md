@@ -1,7 +1,7 @@
 ---
 title: En iyi yaklaşım
 source: content/N3-real-analysis/14-stone-weierstrass/07-sw-chebyshev.md
-source_hash: "3bffbc53"
+source_hash: "1b792c0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Weierstrass teoremi, polinomların her $f \in C[a, b]$ fonksiyonuna istenildiği
 $f \in C[a, b]$ ve $n \ge 0$ olsun. Şu sayıya $n$ dereceli en iyi yaklaşımın hatası denir:
 $$ E_n(f) = \inf_{p \in P_n} \lVert f - p \rVert $$
 $\lVert f - p^* \rVert = E_n(f)$ koşulunu sağlayan bir $p^* \in P_n$ polinomuna $f$'ye $n$ dereceli bir **en iyi düzgün yaklaşım** (best uniform approximation) denir.
+:::
+
+::: lean def:sw-best-approximation
 :::
 
 $P_n \subseteq P_{n+1}$ olduğu için $E_n(f)$ sayıları $n$ büyüdükçe azalır ve Weierstrass teoremi gereğince $0$'a yakınsar.
@@ -77,6 +80,9 @@ ayrıca $c = e^{-1} + s - E = 1.26428$ olur. @exr:sw-unique alıştırması, en 
 ::: definition def:sw-chebyshev-polynomial (Chebyshev polinomu)
 $n \ge 0$ için $[-1, 1]$ üzerinde şu koşulu sağlayan $T_n$ fonksiyonuna **Chebyshev polinomu** (Chebyshev polynomial) denir:
 $$ T_n(\cos \theta) = \cos n\theta \qquad (0 \le \theta \le \pi) . $$
+:::
+
+::: lean def:sw-chebyshev-polynomial
 :::
 
 $\cos (n + 1)\theta + \cos (n - 1)\theta = 2 \cos\theta \cos n\theta$ formülü şu özyinelemeyi verir:

@@ -1,7 +1,7 @@
 ---
 title: $\mathbb{R}^n$ içinde diziler
 source: content/N2-multivariable-calculus/02-open-sets-continuity/02-top-sequences.md
-source_hash: "5805dfbc"
+source_hash: "a41df1da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $\mathbb{R}^n$ içindeki bir $(\mathbf{x}_k)$ dizisi ancak ve ancak her $i = 1, 
 Her $i$ için @eq:rn-coordinate-bound eşitsizliği $|x_{k,i} - a_i| \le \lVert \mathbf{x}_k - \mathbf{a} \rVert$ verir. Bu yüzden $\mathbf{x}_k \to \mathbf{a}$ ise sıkıştırma teoremi (@thm:squeeze) gereğince her koordinat yakınsar. Tersine, Öklid normu en çok 1-normu kadardır (@eq:rn-norm-inequalities), dolayısıyla şu geçerlidir:
 $$ \lVert \mathbf{x}_k - \mathbf{a} \rVert \le |x_{k,1} - a_1| + \dots + |x_{k,n} - a_n| . $$
 Her koordinat yakınsıyorsa sağ taraf 0'a yakınsayan $n$ dizinin toplamıdır, dolayısıyla 0'a yakınsar ve sıkıştırma teoremi gereğince $\mathbf{x}_k \to \mathbf{a}$ olur.
+:::
+
+::: lean prop:coordinatewise-convergence
 :::
 
 ::: example ex:top-sequence-limits ($\mathbb{R}^3$ içinde limitler)

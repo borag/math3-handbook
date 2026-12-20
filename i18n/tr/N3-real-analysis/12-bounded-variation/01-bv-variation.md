@@ -1,7 +1,7 @@
 ---
 title: Toplam değişim
 source: content/N3-real-analysis/12-bounded-variation/01-bv-variation.md
-source_hash: "5e98bc73"
+source_hash: "c9cfd675"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,12 +19,18 @@ $$ V_a^b(f) = \sup_P V(f, P) , $$
 burada supremum, $[a, b]$ aralığının bütün $P$ bölüntüleri üzerinden alınır. Bu, $[0, \infty]$ içinde bir sayıdır.
 :::
 
+::: lean def:bv-variation
+:::
+
 $x_{i-1}$ ile $x_i$ arasına bir $y$ noktası eklersek $|f(x_i) - f(x_{i-1})|$ terimi $|f(y) - f(x_{i-1})| + |f(x_i) - f(y)|$ olur. Üçgen eşitsizliği gereğince bu en az onun kadar büyüktür. Bu yüzden $P$'nin bir inceltmesi olan $Q$ için şu eşitsizlik geçerlidir:
 $$ V(f, Q) \ge V(f, P) . $$ {#eq:bv-refinement}
 $\{a, b\}$ bölüntüsü $V_a^b(f) \ge |f(b) - f(a)|$ verir. @fig:bv-opening içindeki fonksiyon için dört dönüş noktasındaki bölüntü $6.08$ toplamını verir. $f$ dönüş noktaları arasında monoton olduğundan her inceltme bu değeri korur. Böylece $V_0^3(f) = 6.08$ olur.
 
 ::: definition def:bv-bounded-variation (Sınırlı değişim)
 $V_a^b(f) < \infty$ olduğunda $f \colon [a, b] \to \mathbb{R}$ fonksiyonunun **sınırlı değişim**i (bounded variation) vardır. Bu fonksiyonların kümesini $BV[a, b]$ ile gösteririz.
+:::
+
+::: lean def:bv-bounded-variation
 :::
 
 Sınırlı değişimli bir fonksiyon sınırlıdır. $x \in [a, b]$ için $\{a, x, b\}$ bölüntüsü $|f(x) - f(a)| \le V_a^b(f)$ verir, yani $|f(x)| \le |f(a)| + V_a^b(f)$ olur. Üçgen eşitsizliği $V(f + g, P) \le V(f, P) + V(g, P)$ ve $V(cf, P) = |c| \, V(f, P)$ verir. Dolayısıyla sınırlı değişimli fonksiyonların toplamları ve katları da sınırlı değişimlidir ve $BV[a, b]$ bir vektör uzayıdır. Çarpımlar @exr:bv-algebra alıştırmasında ele alınır.
@@ -42,6 +48,9 @@ $$ V_a^b(f) = \int_a^b |f'(x)| \, dx . $$ {#eq:bv-variation-integral}
 ::: proof
 1. Her bölüntü için $V(f, P) \le \sum L (x_i - x_{i-1}) = L (b - a)$ olur.
 2. Analizin temel teoremi (@thm:ftc-second) gereğince $|f(x_i) - f(x_{i-1})| = \big| \int_{x_{i-1}}^{x_i} f' \big| \le \int_{x_{i-1}}^{x_i} |f'|$ olur. $i$ üzerinden toplarız ve $V(f, P) \le \int_a^b |f'|$ buluruz. Ters eşitsizlik için ortalama değer teoremi (@thm:mean-value), $f(x_i) - f(x_{i-1}) = f'(s_i)(x_i - x_{i-1})$ olacak biçimde bir $s_i \in (x_{i-1}, x_i)$ noktası verir. Böylece $V(f, P) = \sum |f'(s_i)| (x_i - x_{i-1})$, en az $|f'|$ fonksiyonunun $P$ için alt toplamı kadardır. Alt toplamların $P$ üzerinden supremumu $\int_a^b |f'|$ integralidir, dolayısıyla $V_a^b(f) \ge \int_a^b |f'|$ olur.
+:::
+
+::: lean prop:bv-lipschitz
 :::
 
 Örneğin $V_0^{2\pi}(\sin) = \int_0^{2\pi} |\cos x| \, dx = 4$ olur. Sinüs $1$ artar, $2$ azalır ve $1$ artar. $0$'da değeri $0$ olan $x^2 \sin(1/x)$ fonksiyonunun türevi, $x \ne 0$ için $2x \sin(1/x) - \cos(1/x)$ ve $0$'da $0$'dır. Türev $[0, 1]$ üzerinde $3$ ile sınırlıdır. Bu yüzden ortalama değer teoremi fonksiyonu $3$ sabitiyle Lipschitz yapar ve fonksiyonun $[0, 1]$ üzerinde sınırlı değişimi vardır. $x^2$ çarpanı önemlidir.
@@ -64,6 +73,9 @@ $a < c < b$ olsun. O zaman $V_a^b(f) = V_a^c(f) + V_c^b(f)$ olur; $\infty$ için
 
 ::: proof
 $[a, c]$ aralığının bir $P_1$ bölüntüsü ile $[c, b]$ aralığının bir $P_2$ bölüntüsü birlikte, $V(f, P) = V(f, P_1) + V(f, P_2)$ olan bir $P$ bölüntüsü oluşturur. Önce $P_1$ üzerinden, sonra $P_2$ üzerinden supremum alırız ve $V_a^b(f) \ge V_a^c(f) + V_c^b(f)$ buluruz. Tersine, $P$, $[a, b]$ aralığının bir bölüntüsü ve $Q = P \cup \{c\}$ olsun. @eq:bv-refinement gereğince $V(f, P) \le V(f, Q)$ olur ve $Q$, $[a, c]$ ile $[c, b]$ aralıklarının bölüntülerine ayrılır. Böylece $V(f, P) \le V_a^c(f) + V_c^b(f)$ olur ve supremum için de aynısı geçerlidir.
+:::
+
+::: lean prop:bv-additive
 :::
 
 ## Değişimi hesaplamak
