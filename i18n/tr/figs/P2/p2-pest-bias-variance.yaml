@@ -1,0 +1,5 @@
+# The labels of figs/P2/p2-pest-bias-variance.py in Turkish.
+'$\text{small bias, small variance}$': '$\text{küçük yanlılık, küçük varyans}$'
+'$\text{large bias, small variance}$': '$\text{büyük yanlılık, küçük varyans}$'
+'$\text{small bias, large variance}$': '$\text{küçük yanlılık, büyük varyans}$'
+'$\text{large bias, large variance}$': '$\text{büyük yanlılık, büyük varyans}$'

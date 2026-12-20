@@ -1,0 +1,7 @@
+# The labels of figs/D11/d11-php-grid.py in Turkish.
+'$\text{girl } g$': '$\text{kız } g$'
+'$\text{boy } b$': '$\text{erkek } b$'
+'11 cells: a problem solved by at least 3 boys': '11 hücre: en az 3 erkeğin çözdüğü problem'
+'each row has at least 11 such cells': 'her satırda en az 11 böyle hücre var'
+'this column has 10 white cells,': 'bu sütunda 10 beyaz hücre var,'
+'but needs 11 for problems solved by 3 girls': 'ama 3 kızın çözdüğü problemler için 11 gerek'

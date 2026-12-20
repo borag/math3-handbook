@@ -1,0 +1,4 @@
+# The labels of figs/D11/d11-php-board.py in Turkish.
+'the path has 6 steps': 'yol 6 adımdır'
+'from 1 to 64 it climbs 63, so some step': '1''den 64''e 63 çıkar, yani bir adım'
+'climbs at least 63/6; here 12 to 57': 'en az 63/6 çıkar; burada 12''den 57''ye'

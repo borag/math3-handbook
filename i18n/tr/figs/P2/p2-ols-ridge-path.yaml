@@ -1,0 +1,7 @@
+# The labels of figs/P2/p2-ols-ridge-path.py in Turkish.
+'(a)~the ridge path of one sample': '(a)~bir örneklemin ridge yolu'
+'$\text{MSE}$': '$\text{HKO}$'
+'$\text{variance}$': '$\text{varyans}$'
+'$\text{bias}^2$': '$\text{yanlılık}^2$'
+'$\text{total}$': '$\text{toplam}$'
+'(b)~exact mean squared error': '(b)~kesin hata kareler ortalaması'

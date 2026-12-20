@@ -1,0 +1,11 @@
+# The labels of figs/D11/d11-ivt-state-graph.py in Turkish.
+'TTT': 'YYY'
+'HHT': 'TTY'
+'THH': 'YTT'
+'HTH': 'TYT'
+'HHH': 'TTT'
+'HTT': 'TYY'
+'TTH': 'YYT'
+'THT': 'YTY'
+'even number of heads': 'tura sayısı çift'
+'odd number of heads': 'tura sayısı tek'

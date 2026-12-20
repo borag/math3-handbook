@@ -1,0 +1,5 @@
+# The labels of figs/P2/p2-boot-coverage.py in Turkish.
+'$\text{coverage}$': '$\text{kapsama}$'
+'percentile': 'yüzdelik'
+'basic': 'temel'
+'bootstrap-t': 'bootstrap-t'

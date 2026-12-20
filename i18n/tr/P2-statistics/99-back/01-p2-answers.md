@@ -1,0 +1,27 @@
+---
+title: Testin cevapları
+source: content/P2-statistics/99-back/01-p2-answers.md
+source_hash: "b745f027"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+## Hazır mısınız?
+
+Bunlar, kitabın başındaki @sec:p2-are-you-ready testinin yanıtlarıdır. Her yanıtın ardından parantez içinde, o beceriyi öğreten P1, A1, A2, N1 ya da N2 kısmı yazılıdır. Bir soruyu kaçırdıysanız o kısmı okuyun, sonra soruyu yeniden çözün.
+
+1. Tura sayısı $n = 10$ ve $p = \frac12$ olan binom dağılımına sahiptir. Bu yüzden $P(7 \text{ tura}) = \binom{10}{7} 2^{-10} = \frac{120}{1024} \approx 0.117$. En az 9 tura, 9 ya da 10 tura demektir, bu yüzden olasılık $(10 + 1)/1024 = \frac{11}{1024} \approx 0.0107$ olur. (P1, Kısım 5.1.)
+2. $\operatorname{Var}(X + Y) = 4 + 9 + 2(-1) = 11$. $\operatorname{Var}(2X - Y) = 4 \cdot 4 + 9 - 2 \cdot 2 \cdot (-1) = 29$. (P1, Kısım 7.5.)
+3. $N$ verildiğinde $H$, $N$ denemeli ve $p = \frac12$ olan binom dağılımına sahiptir, bu yüzden $E(H \mid N) = N/2$ ve $\operatorname{Var}(H \mid N) = N/4$ olur. Kule kuralı $E H = E N / 2 = 3.5/2 = 1.75$ verir. Koşullu varyans formülü $\operatorname{Var} H = E(N/4) + \operatorname{Var}(N/2) = \frac{3.5}{4} + \frac14 \cdot \frac{35}{12} = \frac{77}{48} \approx 1.60$ verir. (P1, Kısım 8.3 ve 8.4.)
+4. $Z = (X - 10)/2$ standart normaldir. Bu yüzden $P(X > 13) = P(Z > 1.5) = 1 - 0.9332 = 0.0668$. $P(X \le c) = \Phi((c - 10)/2) = 0.975$ eşitliği $(c - 10)/2 = 1.96$ verir, yani $c = 13.92$. (P1, Kısım 6.3.)
+5. Yoğunluk, $\alpha = 3$ ve $\lambda = 2$ için $\frac{\lambda^\alpha}{\Gamma(\alpha)} x^{\alpha - 1} e^{-\lambda x}$ biçimindedir, çünkü $2^3/\Gamma(3) = 8/2 = 4$. Bu yüzden $X$, şekli 3 ve hızı 2 olan gama dağılımına sahiptir. O zaman $E X = \alpha/\lambda = \frac32$ ve $\operatorname{Var} X = \alpha/\lambda^2 = \frac34$ olur. (P1, Kısım 6.4.)
+6. Bağımsız $X$ ve $Y$ için $X + Y$'nin moment üreten fonksiyonu $\exp(\lambda(e^t - 1)) \exp(\mu(e^t - 1)) = \exp((\lambda + \mu)(e^t - 1))$ çarpımıdır. Bu, ortalaması $\lambda + \mu$ olan Poisson dağılımının moment üreten fonksiyonudur. 0 yakınında sonlu olan bir moment üreten fonksiyon dağılımı belirler, bu yüzden $X + Y$ bu dağılıma sahiptir. (P1, Kısım 9.4 ve 9.5.)
+7. Gelen altıların sayısı $S$'nin ortalaması $600 \cdot \frac16 = 100$, varyansı $600 \cdot \frac16 \cdot \frac56 = \frac{250}{3}$'tür, dolayısıyla standart sapması yaklaşık 9.13'tür. Süreklilik düzeltmesiyle $P(S \ge 115) \approx P(Z \ge (114.5 - 100)/9.13) = P(Z \ge 1.59) = 1 - 0.9441 \approx 0.056$. (P1, Kısım 11.3 ve 11.7.)
+8. $P(X > x) = P(-2 \ln U > x) = P(U < e^{-x/2}) = e^{-x/2}$. Bu yüzden $X$, ortalaması 2 olan üstel dağılıma sahiptir. Bu aynı zamanda şekli 1 ve hızı $\frac12$ olan gama dağılımıdır ve Bölüm 2 buna 2 serbestlik dereceli ki-kare dağılımı der. (P1, Kısım 3.6 ve 6.2.)
+9. Karakteristik polinom $(2 - x)^2 - 1 = (x - 1)(x - 3)$ olur, bu yüzden özdeğerler 3 ve 1'dir. Birim özvektörler 3 için $\frac{1}{\sqrt 2}(1, 1)$, 1 için $\frac{1}{\sqrt 2}(1, -1)$'dir ve ortogonaldir. İki özdeğer de pozitiftir, bu yüzden $A$ pozitif tanımlıdır. (A1, Kısım 12.2 ve 12.4.)
+10. $P^\top = (u u^\top)^\top = u u^\top = P$ ve $u^\top u = 1$ olduğundan $P^2 = u (u^\top u) u^\top = P$. $P$, her elemanı $\frac13$ olan matristir. İzi 1, rankı 1'dir, çünkü sütunları eşittir. $I - P$'nin izi $3 - 1 = 2$, rankı 2'dir. $Px$ her elemanı ortalama olan 3 ile değiştirir, bu yüzden $Px = (3, 3, 3)$ ve $(I - P)x = (-2, -1, 3)$. (A1, Kısım 10.4.)
+11. Burada $n = 4$, $\sum x_i = 6$, $\sum x_i^2 = 14$, $\sum y_i = 12$ ve $\sum x_i y_i = 23$. Normal denklemler $4a + 6b = 12$ ve $6a + 14b = 23$'tür. Birincisi $a = 3 - 1.5b$ verir, sonra ikincisi $5b = 5$ verir. Böylece $b = 1$, $a = 1.5$ ve doğru $y = 1.5 + x$ olur. Artıklar $-0.5$, $0.5$, $0.5$ ve $-0.5$'tir ve toplamları 0'dır. (A1, Kısım 11.2 ve 11.3.)
+12. $S$'nin özdeğerleri 9 ve 1, birim özvektörleri $\frac{1}{\sqrt 2}(1, 1)$ ve $\frac{1}{\sqrt 2}(1, -1)$'dir. Pozitif karekök özvektörleri korur ve özdeğerlerin pozitif karekökleri olan 3 ve 1'i alır. Böylece $R = 3 \cdot \frac12 \begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix} + 1 \cdot \frac12 \begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$. Kontrol: $R^2 = \begin{bmatrix} 5 & 4 \\ 4 & 5 \end{bmatrix}$. (A2, Kısım 9.6.)
+13. Gradyan $(2x + y - 3, x + 2y)$'dir. $x = -2y$ ve $-4y + y = 3$ olduğunda sıfırdır, bu yüzden tek kritik nokta $(2, -1)$'dir. Hesse matrisi $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$'dir ve Soru 9'a göre pozitif tanımlıdır. Bu yüzden $(2, -1)$ bir minimumdur ve $f(2, -1) = -3$ olur. (N2, Kısım 7.1 ve 7.3.)
+14. Kutupsal koordinatlarda $dx \, dy = r \, dr \, d\theta$ olur, bu yüzden integral $\int_0^{2\pi} \int_0^\infty e^{-r^2/2} r \, dr \, d\theta = 2\pi \left[ -e^{-r^2/2} \right]_0^\infty = 2\pi$ eder. Fubini teoremine göre düzlem üzerindeki integral $\left( \int_{-\infty}^{\infty} e^{-x^2/2} \, dx \right)^2$'dir. Bu yüzden $\int_{-\infty}^{\infty} e^{-x^2/2} \, dx = \sqrt{2\pi}$. (N2, Kısım 11.3 ve 11.6.)
+15. $\ell'(p) = \frac{7}{p} - \frac{13}{1 - p}$ ifadesi $7(1 - p) = 13p$ olduğunda, yani $p = \frac{7}{20} = 0.35$ noktasında sıfırdır. Her $p$ için $\ell''(p) = -\frac{7}{p^2} - \frac{13}{(1 - p)^2} < 0$ olduğundan $\ell$ en büyük değerini bu noktada alır. $p = 0.35$ için $\ell''(p) = -\frac{20}{0.35 \cdot 0.65} \approx -87.9$ olur. Bölüm 4 bu fonksiyona log-olabilirlik der. (N1, Kısım 8.4 ve 9.4.)
