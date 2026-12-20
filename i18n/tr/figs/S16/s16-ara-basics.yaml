@@ -1,0 +1,11 @@
+# The labels of figs/S16/s16-ara-basics.py in Turkish.
+'(a)~area $3$': '(a)~alan $3$'
+'(b)~side $\sqrt{3}$': '(b)~kenar $\sqrt{3}$'
+'(a)~$D''$ between $A$ and $B$': '(a)~$D''$, $AB$ üstünde'
+'(b)~$D''$ beyond $B$': '(b)~$D''$ dışarıda'
+'(a)~6 unit squares': '(a)~6 birim kare'
+'(a)~five triangles': '(a)~beş üçgen'
+'(b)~four triangles': '(b)~dört üçgen'
+'(a)~equal areas': '(a)~eşit alanlar'
+'(a)~half of $ABDC$': '(a)~yarım $ABDC$'
+'(b)~the height outside': '(b)~dışta yükseklik'

@@ -1,0 +1,25 @@
+---
+title: Dönüm noktası kontrolünün cevapları
+source: content/S17-functions-and-graphs/99-back/02-s17-answers.md
+source_hash: "ceb99c7f"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+Bunlar @sec:s17-milestone-check sorularının cevaplarıdır. @sec:s17-are-you-ready sorularının cevapları, soruların bulunduğu sayfadadır. Her cevaptan sonra parantez içinde, yeniden okumanız gereken bu kitap kısımları yazılıdır.
+
+1. Kök için $x \ge 1$ gerekir ve payda için $x \ne 3$ gerekir. Yani tanım kümesi, $x \ne 3$ olan bütün $x \ge 1$ sayılarıdır. Sonra, $g(x) = (x - 2)^2 - 3 \ge -3$ olur ve her $y \ge -3$ bir değerdir: $x = 2 + \sqrt{y + 3}$ için. Görüntü kümesi $[-3, \infty)$ olur. (@sec:dom-domain ve @sec:dom-range.)
+2. $y = 2(x - 3)^2 - 1$. $\sqrt x$ grafiğini 2 birim sola öteleyin, $x$ eksenine göre yansıtın ve 1 birim yukarı öteleyin. (@sec:tr-left-right, @sec:tr-stretch, @sec:tr-reflect ve @sec:tr-combine.)
+3. (a) Çift. (b) Tek. (c) İkisi de değil, çünkü $(x + 1)^2$ ifadesi 1'de 4, $-1$'de 0 değerini alır. Çift kısmı $x^2 + 1$, tek kısmı $2x$ olur. (@sec:eo-even, @sec:eo-odd ve @sec:eo-split.)
+4. $2x - 3 = x + 3$ denkleminden $x = 6$ bulunur ve $2x - 3 = -(x + 3)$ denkleminden $x = 0$ bulunur. İkisi de $x + 3 \ge 0$ koşulunu sağlar, bu yüzden çözümler 0 ve 6'dır. $-2 \le x \le 1$ için toplam $(1 - x) + (x + 2) = 3$ olur. Bu aralığın dışında toplam daha büyüktür: solda $-2x - 1$, sağda $2x + 1$. En küçük değer 3'tür ve $[-2, 1]$ aralığının tamamında alınır. (@sec:abs-equations ve @sec:abs-pieces.)
+5. $x \ge 1$ için $f(g(x)) = (x - 1) + 1 = x$ olur. Her gerçek sayı $x$ için $g(f(x)) = \sqrt{x^2} = |x|$ olur. Bunlar birbirinin tersi değildir: $g(f(-2)) = 2$. Ama $g$, $f$ fonksiyonunun $x \ge 0$ için kısıtlanmış hâlinin ters fonksiyonudur. (@sec:fcomp-row, @sec:fcomp-domain ve @sec:finv-restrict.)
+6. $f(x) = 2 + \frac{7}{x - 3}$. $f(a) = f(b)$ ise $\frac{7}{a - 3} = \frac{7}{b - 3}$ olur, yani $a = b$. $y = \frac{2x + 1}{x - 3}$ denklemini $x$ için çözünce $x(y - 2) = 3y + 1$ bulunur, dolayısıyla $f^{-1}(x) = \frac{3x + 1}{x - 2}$ olur. $f$ fonksiyonunun tanım kümesi $x \ne 3$, görüntü kümesi $y \ne 2$'dir. Ters fonksiyonda bunlar yer değiştirir: tanım kümesi $x \ne 2$, görüntü kümesi $y \ne 3$ olur. (@sec:finv-one-to-one, @sec:finv-inverse ve @sec:rfn-reciprocal.)
+7. $2x^3 - 3x^2 + 4x - 5 = (x^2 + 1)(2x - 3) + 2x - 2$ olur, yani sonuç $2x - 3 + \frac{2x - 2}{x^2 + 1}$ biçimindedir. 2 ile Horner yöntemi 1, 2, 0 satırını ve 2 kalanını verir: $x^3 - 4x + 2 = (x - 2)(x^2 + 2x) + 2$. (@sec:pdiv-long, @sec:pdiv-synthetic ve @sec:pdiv-fractions.)
+8. Çarpan teoremine göre $p(2) = 8 + 4k - 2 + 6 = 0$ olur, yani $k = -3$. O zaman $x^3 - 3x^2 - x + 6 = (x - 2)(x^2 - x - 3)$ olur ve kökler 2 ile $\frac{1 \pm \sqrt{13}}{2}$ sayılarıdır. (@sec:rft-remainder ve @sec:rft-factor.)
+9. Aday kökler $\pm 1$, $\pm 2$, $\pm 3$, $\pm 6$, $\pm \frac12$ ve $\pm \frac32$ sayılarıdır. 1'deki değer 0'dır ve $2x^3 - x^2 - 7x + 6 = (x - 1)(2x^2 + x - 6) = (x - 1)(2x - 3)(x + 2)$ olur. Rasyonel kökler 1, $\frac32$ ve $-2$'dir. $x^3 - 3x - 1$ için tek aday kökler $\pm 1$'dir ve oradaki değerler $-3$ ile 1'dir. (@sec:rrt-theorem ve @sec:rrt-search.)
+10. Baş terim $-x^3$ olduğu için grafik solda yukarı, sağda aşağı gider. $y$-kesişimi 2'dir. Grafik, çift katlı kök olan $-1$'de $x$ eksenine değer ve 2'de ekseni keser. $x < 2$ için, $-1$ dışında, eksenin üstündedir; $x > 2$ için eksenin altındadır. (@sec:pgr-ends, @sec:pgr-multiplicity ve @sec:pgr-sketch.)
+11. $f(x) = \frac{(x - 2)(x + 1)}{(x - 1)(x + 1)}$ ve tanım kümesi $x \ne \pm 1$ olur. Tanım kümesinde $f(x) = \frac{x - 2}{x - 1} = 1 - \frac{1}{x - 1}$ olur. Boşluk $\left(-1, \frac32\right)$ noktasındadır. Asimptotlar $x = 1$ ve $y = 1$ doğrularıdır. Kesişimler $x = 2$ ve $y = 2$'dir. Grafik, merkezi $(1, 1)$ olan bir hiperboldür ve kolları merkezin sol üstünde ve sağ altındadır. (@sec:rfn-vertical, @sec:rfn-horizontal ve @sec:rfn-sketch.)
+12. $x^2 + 3x = (x - 1)(x + 4) + 4$ olur, yani eğik asimptot $y = x + 4$ doğrusudur. $\frac{4}{x - 1}$ farkı $x > 1$ için pozitiftir, bu yüzden grafik doğrunun üstünde kalır. (@sec:rfn-slant.)
+13. İşaretlenen noktalar $-2$ (çift katlı), 1 ve 4'tür. İşaretler $(-\infty, -2)$ ve $(-2, 1)$ aralıklarında $+$, $(1, 4)$ aralığında $-$, $(4, \infty)$ aralığında $+$ olur. Çözümler $x = -2$ ve $1 \le x \le 4$ olur. (@sec:sgn-chart ve @sec:sgn-polynomial.)
+14. $\frac{x + 3}{x - 1} - 2 = \frac{5 - x}{x - 1} \ge 0$ olur. 1 ve 5 noktalarıyla yapılan bir işaret tablosu $1 < x \le 5$ sonucunu verir. Hata şudur: $x < 1$ için $x - 1$ çarpanı negatiftir ve çarpma eşitsizliğin yönünü çevirir. Örneğin $x = 0$, $x \le 5$ koşulunu sağlar ama $\frac{3}{-1} = -3 < 2$ olur. (@sec:sgn-rational.)
+15. Tanım kümesi $x \ge -2$ olur. $-2 \le x < 0$ için sol taraf en az 0'dır ve sağ taraf negatiftir, bu yüzden böyle her $x$ bir çözümdür. $x \ge 0$ için iki taraf da en az 0'dır, bu yüzden karesini alabiliriz: $x + 2 > x^2$, yani $(x - 2)(x + 1) < 0$ olur ve bu $0 \le x < 2$ sonucunu verir. Çözümler $-2 \le x < 2$ olur. (@sec:sgn-abs-roots.)

@@ -1,0 +1,12 @@
+# The labels of figs/S15/s15-fac-plan.py in Turkish.
+'1. common factor': '1. ortak çarpan'
+'2. count the terms': '2. terimleri sayın'
+'two terms': 'iki terim'
+'squares, cubes': 'kare, küp'
+'three terms': 'üç terim'
+'square, pair, split': 'kare, çift, ayırma'
+'four terms': 'dört terim'
+'grouping': 'gruplama'
+'4. check by expansion': '4. açarak kontrol'
+'3. each new factor': '3. her yeni çarpan'
+'nothing splits': 'artık ayrılmaz'
