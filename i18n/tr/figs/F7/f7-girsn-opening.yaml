@@ -1,0 +1,8 @@
+# The labels of figs/F7/f7-girsn-opening.py in Turkish.
+'candidates': 'adaylar'
+'interpretation': 'yorum'
+'adequacy': 'yeterlilik'
+'consistency': 'tutarlılık'
+'$\text{no } M : \forall X.X$': '$\text{yok: } M : \forall X.X$'
+'the price': 'bedel'
+'$\text{not in } \mathsf{PA}_2$': '$\mathsf{PA}_2\text{ dışında}$'

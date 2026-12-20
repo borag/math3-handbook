@@ -1,0 +1,5 @@
+# The labels of figs/C3/c3-pcd-flexible.py in Turkish.
+'outer step': 'dış adım'
+'GMRES, ILU(0)': 'GMRES, ILU(0)'
+'FGMRES, inner ILU(0)': 'FGMRES, iç ILU(0)'
+'FGMRES, inner none': 'FGMRES, iç yok'

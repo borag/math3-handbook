@@ -1,0 +1,4 @@
+# The labels of figs/N6/n6-salg-pi-lambda.py in Turkish.
+'step 1: $B \in \mathcal{P}$ gives $A \cap B \in d(\mathcal{P})$ for $A \in d(\mathcal{P})$': 'adım 1: $B \in \mathcal{P}$, $A \in d(\mathcal{P})$ ise $A \cap B \in d(\mathcal{P})$'
+'step 2: $A \cap B \in d(\mathcal{P})$ for $A, B \in d(\mathcal{P})$': 'adım 2: $A, B \in d(\mathcal{P})$ ise $A \cap B \in d(\mathcal{P})$'
+'so $d(\mathcal{P})$ is a $\sigma$-algebra': '$d(\mathcal{P})$ bir $\sigma$-cebir'

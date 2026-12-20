@@ -1,0 +1,5 @@
+# The labels of figs/C3/c3-bks-formats.py in Turkish.
+'double': 'çift'
+'single': 'tek'
+'bfloat16': 'bfloat16'
+'half': 'yarım'

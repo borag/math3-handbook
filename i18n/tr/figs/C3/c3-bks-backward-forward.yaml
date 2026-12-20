@@ -1,0 +1,6 @@
+# The labels of figs/C3/c3-bks-backward-forward.py in Turkish.
+'data': 'veri'
+'results': 'sonuçlar'
+'algorithm': 'algoritma'
+'backward error': 'geri hata'
+'forward error': 'ileri hata'

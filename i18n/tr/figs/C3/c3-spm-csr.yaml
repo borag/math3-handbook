@@ -1,0 +1,9 @@
+# The labels of figs/C3/c3-spm-csr.py in Turkish.
+'$\text{row } 0$': '$\text{satır } 0$'
+'$\text{row } 1$': '$\text{satır } 1$'
+'$\text{row } 2$': '$\text{satır } 2$'
+'$\text{row } 3$': '$\text{satır } 3$'
+'$\text{row } 4$': '$\text{satır } 4$'
+'\texttt{RowPtr}': '\texttt{RowPtr}'
+'\texttt{Col}': '\texttt{Col}'
+'\texttt{Val}': '\texttt{Val}'

@@ -1,0 +1,5 @@
+# The labels of figs/F7/f7-stlc-degrees.py in Turkish.
+'$\texttt{b}:\ \text{degree } 3$': '$\texttt{b}:\ \text{derece } 3$'
+'$\texttt{ba}:\ \text{degree } 3,\ \text{contracted next}$': '$\texttt{ba}:\ \text{derece } 3,\ \text{ilk indirgenen}$'
+'$N = (o \to o) \to o \to o,\ \text{degree } 3$': '$N = (o \to o) \to o \to o,\ \text{derece } 3$'
+'after the step at ba:': 'ba adımından sonra:'

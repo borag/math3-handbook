@@ -1,0 +1,6 @@
+# The labels of figs/F7/f7-stlc-rules.py in Turkish.
+'$\mathrm{var}$': '$\mathrm{var}$'
+'$x : A \text{ in } \Gamma$': '$x : A \in \Gamma$'
+'a variable': 'değişken'
+'an abstraction': 'soyutlama'
+'an application': 'uygulama'
