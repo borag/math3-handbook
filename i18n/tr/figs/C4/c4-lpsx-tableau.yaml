@@ -1,0 +1,8 @@
+# The labels of figs/C4/c4-lpsx-tableau.py in Turkish.
+'$\text{rhs}$': '$\text{sağ}$'
+'vertex $(6, 0)$, cost 18': 'köşe $(6, 0)$, değer 18'
+'$x_2$ enters, $s_2$ leaves': '$x_2$ girer, $s_2$ çıkar'
+'vertex $(\tfrac32, \tfrac32)$, cost $\tfrac{15}2$': 'köşe $(\tfrac32, \tfrac32)$, değer $\tfrac{15}2$'
+'$s_3$ enters, $s_1$ leaves': '$s_3$ girer, $s_1$ çıkar'
+'vertex $(1, 2)$, cost 7': 'köşe $(1, 2)$, değer 7'
+'no negative reduced cost': 'negatif $\bar c_j$ yok'
