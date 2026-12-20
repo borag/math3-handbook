@@ -5204,87 +5204,106 @@
   term:
     en: de Rham cohomology
     vi: đối đồng điều de Rham
+    tr: de Rham kohomolojisi
   forms:
     en: [de Rham group, de Rham groups, de Rham cohomology group]
     vi: [nhóm de Rham, các nhóm de Rham]
+    tr: [de Rham grubu, de Rham grupları, de Rham kohomoloji grubu]
   home: G4/10-de-rham/01-drc-definition
   prerequisites: [closed-form, exact-form, differential-form-on-manifold]
 - id: cohomology-class
   term:
     en: cohomology class
     vi: lớp đối đồng điều
+    tr: kohomoloji sınıfı
   forms:
     en: [cohomology classes, cohomologous]
     vi: [các lớp đối đồng điều]
+    tr: [kohomoloji sınıfları, kohomolog]
   home: G4/10-de-rham/01-drc-definition
   prerequisites: [de-rham-cohomology]
 - id: induced-map-cohomology
   term:
     en: induced map
     vi: ánh xạ cảm sinh
+    tr: indüklenmiş dönüşüm
   forms:
     en: [induced maps, induced map on cohomology]
     vi: [các ánh xạ cảm sinh]
+    tr: [indüklenmiş dönüşümler, kohomolojide indüklenmiş dönüşüm]
   home: G4/10-de-rham/01-drc-definition
   prerequisites: [de-rham-cohomology, pullback-of-form-manifold]
 - id: homotopy-operator
   term:
     en: homotopy operator
     vi: toán tử đồng luân
+    tr: homotopi operatörü
   forms:
     en: [homotopy operators]
     vi: [các toán tử đồng luân]
+    tr: [homotopi operatörleri]
   home: G4/10-de-rham/02-drc-homotopy
   prerequisites: [differential-form-on-manifold, cartan-formula]
 - id: homotopy-invariance-de-rham
   term:
     en: homotopy invariance
     vi: tính bất biến đồng luân
+    tr: homotopi değişmezliği
   forms:
     en: [homotopy invariance of de Rham cohomology]
     vi: [bất biến đồng luân]
+    tr: [de Rham kohomolojisinin homotopi değişmezliği]
   home: G4/10-de-rham/02-drc-homotopy
   prerequisites: [homotopy-operator, smooth-homotopy, induced-map-cohomology]
 - id: mayer-vietoris-sequence
   term:
     en: Mayer-Vietoris sequence
     vi: dãy Mayer-Vietoris
+    tr: Mayer-Vietoris dizisi
   forms:
     en: [Mayer-Vietoris sequences, Mayer-Vietoris]
     vi: [các dãy Mayer-Vietoris]
+    tr: [Mayer-Vietoris dizileri, Mayer-Vietoris]
   home: G4/10-de-rham/03-drc-mayer-vietoris
   prerequisites: [de-rham-cohomology, exact-sequence, connecting-homomorphism, partition-of-unity]
 - id: betti-number
   term:
     en: Betti number
     vi: số Betti
+    tr: Betti sayısı
   forms:
     en: [Betti numbers]
     vi: [các số Betti]
+    tr: [Betti sayıları]
   home: G4/10-de-rham/04-drc-spheres-tori
   prerequisites: [de-rham-cohomology]
 - id: euler-characteristic-of-manifold
   term:
     en: Euler characteristic of a manifold
     vi: đặc trưng Euler của đa tạp
+    tr: manifoldun Euler karakteristiği
   forms:
     en: [Euler characteristics of manifolds]
     vi: []
+    tr: [manifoldların Euler karakteristikleri]
   home: G4/10-de-rham/04-drc-spheres-tori
   prerequisites: [betti-number, euler-characteristic]
 - id: degree-of-smooth-map
   term:
     en: degree of a smooth map
     vi: bậc của ánh xạ trơn
+    tr: pürüzsüz dönüşümün derecesi
   forms:
     en: [degrees of smooth maps, degree of a map, Brouwer degree]
     vi: [bậc Brouwer]
+    tr: [pürüzsüz dönüşümlerin dereceleri, dönüşümün derecesi, Brouwer derecesi]
   home: G4/10-de-rham/06-drc-degree
   prerequisites: [integral-of-form, orientable-manifold, regular-value, mod-2-degree, degree-of-circle-map]
 - id: hairy-ball-even-spheres
   term:
     en: hairy ball theorem for even spheres
     vi: định lý quả cầu lông cho mặt cầu chẵn chiều
+    tr: çift boyutlu küreler için tüylü top teoremi
   forms:
     en: []
     vi: []
@@ -5294,15 +5313,18 @@
   term:
     en: good cover
     vi: phủ tốt
+    tr: iyi örtü
   forms:
     en: [good covers]
     vi: [các phủ tốt]
+    tr: [iyi örtüler]
   home: G4/10-de-rham/07-drc-de-rham-theorem
   prerequisites: [de-rham-cohomology]
 - id: de-rham-theorem
   term:
     en: de Rham theorem
     vi: định lý de Rham
+    tr: de Rham teoremi
   forms:
     en: [de Rham's theorem]
     vi: []
@@ -5312,60 +5334,73 @@
   term:
     en: Poincaré duality
     vi: đối ngẫu Poincaré
+    tr: Poincaré dualitesi
   forms:
     en: [Poincare duality]
     vi: []
+    tr: [Poincare dualitesi]
   home: G4/10-de-rham/07-drc-de-rham-theorem
   prerequisites: [de-rham-cohomology, integral-of-form, orientable-manifold]
 - id: distribution-on-manifold
   term:
     en: distribution on a manifold
     vi: phân bố trên đa tạp
+    tr: manifold üzerinde distribüsyon
   forms:
     en: [distributions on a manifold, tangent distribution, tangent distributions, plane field, plane fields, field of planes]
     vi: [các phân bố trên đa tạp]
+    tr: [manifold üzerinde distribüsyonlar, teğet distribüsyon, teğet distribüsyonlar, düzlem alanı, düzlem alanları, düzlemler alanı]
   home: G4/11-frobenius/01-frb-plane-fields
   prerequisites: [tangent-bundle, vector-bundle, vector-field-on-manifold]
 - id: integral-manifold
   term:
     en: integral manifold
     vi: đa tạp tích phân
+    tr: integral manifoldu
   forms:
     en: [integral manifolds, integral surface, integral surfaces]
     vi: [các đa tạp tích phân, mặt tích phân]
+    tr: [integral manifoldları, integral yüzeyi, integral yüzeyleri]
   home: G4/11-frobenius/02-frb-involutive
   prerequisites: [distribution-on-manifold, immersed-submanifold]
 - id: involutive-distribution
   term:
     en: involutive
     vi: đối hợp
+    tr: involütif
   forms:
     en: [involutive distribution, involutivity]
     vi: [phân bố đối hợp, tính đối hợp]
+    tr: [involütif distribüsyon, involütiflik]
   home: G4/11-frobenius/02-frb-involutive
   prerequisites: [distribution-on-manifold, lie-bracket-vector-fields]
 - id: integrable-distribution
   term:
     en: integrable distribution
     vi: phân bố khả tích
+    tr: integrallenebilir distribüsyon
   forms:
     en: [integrable distributions]
     vi: [các phân bố khả tích]
+    tr: [integrallenebilir distribüsyonlar]
   home: G4/11-frobenius/02-frb-involutive
   prerequisites: [distribution-on-manifold, integral-manifold]
 - id: contact-structure
   term:
     en: contact structure
     vi: cấu trúc tiếp xúc
+    tr: kontak yapı
   forms:
     en: [contact form, contact forms, contact structures]
     vi: [dạng tiếp xúc]
+    tr: [kontak form, kontak formlar, kontak yapılar]
   home: G4/11-frobenius/02-frb-involutive
   prerequisites: [distribution-on-manifold, exterior-derivative-on-manifold]
 - id: frobenius-theorem
   term:
     en: Frobenius theorem
     vi: định lý Frobenius
+    tr: Frobenius teoremi
   forms:
     en: [theorem of Frobenius, Frobenius's theorem]
     vi: []
@@ -5375,24 +5410,29 @@
   term:
     en: foliation
     vi: phân lá
+    tr: yapraklanma
   forms:
     en: [foliations]
     vi: [các phân lá]
+    tr: [yapraklanmalar]
   home: G4/11-frobenius/04-frb-foliations
   prerequisites: [frobenius-theorem, immersed-submanifold]
 - id: leaf-of-foliation
   term:
     en: leaf of a foliation
     vi: lá của phân lá
+    tr: yapraklanmanın yaprağı
   forms:
     en: [leaves of a foliation, leaf of the foliation, leaves of the foliation]
     vi: [các lá của phân lá]
+    tr: [yapraklanmanın yaprakları]
   home: G4/11-frobenius/04-frb-foliations
   prerequisites: [foliation, integral-manifold]
 - id: reeb-foliation
   term:
     en: Reeb foliation
     vi: phân lá Reeb
+    tr: Reeb yapraklanması
   forms:
     en: []
     vi: []
@@ -5402,9 +5442,11 @@
   term:
     en: Chow's theorem
     vi: định lý Chow
+    tr: Chow teoremi
   forms:
     en: [Chow-Rashevsky theorem]
     vi: [định lý Chow-Rashevsky]
+    tr: [Chow-Rashevsky teoremi]
   home: G4/11-frobenius/06-frb-holonomy
   prerequisites: [distribution-on-manifold, lie-bracket-vector-fields]
 
@@ -5413,9 +5455,11 @@
   term:
     en: homotopy relative to a subspace
     vi: đồng luân tương đối với một không gian con
+    tr: alt uzaya göre homotopi
   forms:
     en: [homotopies relative to a subspace, homotopic relative to]
     vi: [đồng luân tương đối]
+    tr: [alt uzaya göre homotopiler, alt uzaya göre homotop]
   home: G5/01-homotopy/02-htpy-classes
   prerequisites: [homotopy, subspace-topology]
   mathlib: ContinuousMap.HomotopyRel
@@ -5423,9 +5467,11 @@
   term:
     en: homotopy class
     vi: lớp đồng luân
+    tr: homotopi sınıfı
   forms:
     en: [homotopy classes]
     vi: [các lớp đồng luân]
+    tr: [homotopi sınıfları]
   home: G5/01-homotopy/02-htpy-classes
   prerequisites: [homotopy, equivalence-relation]
   mathlib: ContinuousMap.Homotopic
@@ -5433,9 +5479,11 @@
   term:
     en: nullhomotopic map
     vi: ánh xạ đồng luân không
+    tr: sıfıra homotop dönüşüm
   forms:
     en: [nullhomotopic maps, nullhomotopic]
     vi: [đồng luân không]
+    tr: [sıfıra homotop dönüşümler, sıfıra homotop]
   home: G5/01-homotopy/02-htpy-classes
   prerequisites: [homotopy]
   mathlib: ContinuousMap.Nullhomotopic
@@ -5443,9 +5491,11 @@
   term:
     en: homotopy equivalence
     vi: tương đương đồng luân
+    tr: homotopi denkliği
   forms:
     en: [homotopy equivalences, homotopy equivalent]
     vi: [các tương đương đồng luân]
+    tr: [homotopi denklikleri, homotopi denk]
   home: G5/01-homotopy/03-htpy-equivalence
   prerequisites: [homotopy, composition]
   mathlib: ContinuousMap.HomotopyEquiv
@@ -5453,18 +5503,22 @@
   term:
     en: homotopy type
     vi: kiểu đồng luân
+    tr: homotopi tipi
   forms:
     en: [homotopy types]
     vi: [các kiểu đồng luân]
+    tr: [homotopi tipleri]
   home: G5/01-homotopy/03-htpy-equivalence
   prerequisites: [homotopy-equivalence]
 - id: contractible-space
   term:
     en: contractible space
     vi: không gian co rút được
+    tr: büzülebilir uzay
   forms:
     en: [contractible spaces, contractible]
     vi: [co rút được]
+    tr: [büzülebilir uzaylar, büzülebilir]
   home: G5/01-homotopy/03-htpy-equivalence
   prerequisites: [homotopy-equivalence, nullhomotopic-map]
   mathlib: ContractibleSpace
@@ -5472,80 +5526,98 @@
   term:
     en: retraction onto a subspace
     vi: phép co rút lên một không gian con
+    tr: alt uzaya retraksiyon
   forms:
     en: [retractions onto a subspace]
     vi: [các phép co rút lên không gian con]
+    tr: [alt uzaya retraksiyonlar]
   home: G5/01-homotopy/04-htpy-retraction
   prerequisites: [top-continuous-map, subspace-topology]
 - id: deformation-retraction
   term:
     en: deformation retraction
     vi: phép co rút biến dạng
+    tr: deformasyon retraksiyonu
   forms:
     en: [deformation retractions, deformation retract]
     vi: [các phép co rút biến dạng, co rút biến dạng]
+    tr: [deformasyon retraksiyonları, deformasyon retraktı]
   home: G5/01-homotopy/04-htpy-retraction
   prerequisites: [topological-retraction, homotopy-rel]
 - id: mapping-cylinder
   term:
     en: mapping cylinder
     vi: trụ ánh xạ
+    tr: dönüşüm silindiri
   forms:
     en: [mapping cylinders]
     vi: [các trụ ánh xạ]
+    tr: [dönüşüm silindirleri]
   home: G5/01-homotopy/05-htpy-cylinder
   prerequisites: [adjunction-space, product-topology]
 - id: cone-on-space
   term:
     en: cone on a space
     vi: nón trên một không gian
+    tr: uzay üzerinde koni
   forms:
     en: [cones on spaces]
     vi: [nón trên không gian]
+    tr: [uzaylar üzerinde koniler]
   home: G5/01-homotopy/05-htpy-cylinder
   prerequisites: [quotient-topology, product-topology]
 - id: suspension-of-space
   term:
     en: suspension of a space
     vi: phép treo của một không gian
+    tr: uzayın süspansiyonu
   forms:
     en: [suspensions of spaces]
     vi: [phép treo]
+    tr: [uzayların süspansiyonları]
   home: G5/01-homotopy/05-htpy-cylinder
   prerequisites: [quotient-topology, product-topology]
 - id: homotopy-extension-property
   term:
     en: homotopy extension property
     vi: tính chất mở rộng đồng luân
+    tr: homotopi genişleme özelliği
   forms:
     en: [homotopy extension properties]
     vi: []
+    tr: [homotopi genişleme özellikleri]
   home: G5/01-homotopy/06-htpy-extension
   prerequisites: [homotopy, subspace-topology]
 - id: finite-topological-space
   term:
     en: finite topological space
     vi: không gian tôpô hữu hạn
+    tr: sonlu topolojik uzay
   forms:
     en: [finite topological spaces, finite space, finite spaces]
     vi: [không gian hữu hạn]
+    tr: [sonlu topolojik uzaylar, sonlu uzay, sonlu uzaylar]
   home: G5/01-homotopy/07-htpy-finite
   prerequisites: [topological-space, partial-order]
 - id: beat-point
   term:
     en: beat point
     vi: điểm đập
+    tr: vuruş noktası
   forms:
     en: [beat points, down beat point, up beat point]
     vi: [các điểm đập, điểm beat, điểm đập dưới, điểm đập trên]
+    tr: [vuruş noktaları, aşağı vuruş noktası, yukarı vuruş noktası]
   home: G5/01-homotopy/07-htpy-finite
   prerequisites: [finite-topological-space]
 - id: minimal-finite-space
   term:
     en: minimal finite space
     vi: không gian hữu hạn cực tiểu
+    tr: minimal sonlu uzay
   forms:
     en: [minimal finite spaces]
     vi: [các không gian hữu hạn cực tiểu]
+    tr: [minimal sonlu uzaylar]
   home: G5/01-homotopy/07-htpy-finite
   prerequisites: [beat-point]

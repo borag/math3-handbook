@@ -976,6 +976,274 @@
    ],
    "note": "",
    "where": "A3"
+  },
+  {
+   "id": "t-distribution-on-manifold",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Geometri ve topoloji",
+   "en": "distribution on a manifold",
+   "current": "manifold üzerinde distribüsyon",
+   "options": [
+    "manifold üzerinde distribüsyon",
+    "manifold üzerinde dağılım",
+    "teğet alt demet"
+   ],
+   "note": "TMD gives only \"dağılım\", but the registry already uses dağılım for probability distributions; geometry courses often say \"distribüsyon\". involutive-distribution and integrable-distribution follow this choice.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-computably-enumerable-set",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "computably enumerable set",
+   "current": "hesaplanabilir sayılabilir küme",
+   "options": [
+    "hesaplanabilir sayılabilir küme",
+    "hesaplanabilir numaralanabilir küme",
+    "özyinelemeli sayılabilir küme"
+   ],
+   "note": "\"sayılabilir\" is also countable (sayılabilir küme) in the registry; \"h.s.\" as the Turkish form of \"c.e.\" is a coinage (could keep \"c.e.\"). co-ce-set follows.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-co-ce-set",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "co-c.e. set",
+   "current": "ko-hesaplanabilir sayılabilir küme",
+   "options": [
+    "ko-hesaplanabilir sayılabilir küme",
+    "tümleyeni hesaplanabilir sayılabilir küme",
+    "ko-c.e. küme"
+   ],
+   "note": "follows the ko- decision; the descriptive form is clearer but long.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-well-powered-category",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "well-powered category",
+   "current": "iyi kuvvetli kategori",
+   "options": [
+    "iyi kuvvetli kategori",
+    "alt nesneleri küme olan kategori",
+    "iyi güçlü kategori"
+   ],
+   "note": "no Turkish term; coinage from iyi sıralama and kuvvet kümesi.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-comma-category",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "comma category",
+   "current": "virgül kategorisi",
+   "options": [
+    "virgül kategorisi",
+    "comma kategorisi",
+    "ok kategorisi"
+   ],
+   "note": "literal translation; no settled Turkish usage.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-beat-point",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Geometri ve topoloji",
+   "en": "beat point",
+   "current": "vuruş noktası",
+   "options": [
+    "vuruş noktası",
+    "beat noktası",
+    "atım noktası"
+   ],
+   "note": "no Turkish literature on finite spaces; literal coinage.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-quine",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "quine",
+   "current": "kendini yazdıran program",
+   "options": [
+    "kendini yazdıran program",
+    "quine",
+    "kendini üreten program"
+   ],
+   "note": "programmers say \"quine\"; the descriptive form is plainer for readers. The English word could stay in the forms.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-nullhomotopic-map",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Geometri ve topoloji",
+   "en": "nullhomotopic map",
+   "current": "sıfıra homotop dönüşüm",
+   "options": [
+    "sıfıra homotop dönüşüm",
+    "sabite homotop dönüşüm",
+    "null-homotop dönüşüm"
+   ],
+   "note": "courses use both \"sıfıra homotop\" and \"sabit dönüşüme homotop\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-suspension-of-space",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Geometri ve topoloji",
+   "en": "suspension of a space",
+   "current": "uzayın süspansiyonu",
+   "options": [
+    "uzayın süspansiyonu",
+    "uzayın asması",
+    "uzayın askısı"
+   ],
+   "note": "loanword is most common; Turkish coinages exist but are rare.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-contact-structure",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Geometri ve topoloji",
+   "en": "contact structure",
+   "current": "kontak yapı",
+   "options": [
+    "kontak yapı",
+    "temas yapısı",
+    "kontak yapısı"
+   ],
+   "note": "\"kontak geometri\" is the usual name; temas is already order-of-contact (temas mertebesi).",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-split-preconditioning",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "split preconditioning",
+   "current": "parçalanmış ön koşullandırma",
+   "options": [
+    "parçalanmış ön koşullandırma",
+    "iki taraflı ön koşullandırma",
+    "bölünmüş ön koşullandırma"
+   ],
+   "note": "follows matris parçalanışı; numerical texts also say \"iki taraflı\" (it is left and right at once).",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-two-covering",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Sayılar teorisi",
+   "en": "2-covering",
+   "current": "2-örtü",
+   "options": [
+    "2-örtü",
+    "2-kaplama",
+    "2-örtüleme"
+   ],
+   "note": "örtü is open cover in the registry; a 2-covering is a curve with a map, not a cover by sets.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-polya-urn",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Olasılık ve istatistik",
+   "en": "Pólya's urn",
+   "current": "Pólya torbası",
+   "options": [
+    "Pólya torbası",
+    "Pólya kavanozu",
+    "Pólya vazosu"
+   ],
+   "note": "probability texts vary; torba matches the school volumes' word for bag.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-levy-upward-theorem",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Olasılık ve istatistik",
+   "en": "Lévy's upward theorem",
+   "current": "Lévy yukarı doğru teoremi",
+   "options": [
+    "Lévy yukarı doğru teoremi",
+    "Lévy yukarı teoremi",
+    "Lévy artan yakınsama teoremi"
+   ],
+   "note": "no settled Turkish name; backward-martingale (geriye doğru martingal) uses the same \"doğru\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-kakutani-dichotomy",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Olasılık ve istatistik",
+   "en": "Kakutani's dichotomy",
+   "current": "Kakutani dikotomisi",
+   "options": [
+    "Kakutani dikotomisi",
+    "Kakutani ikilemi",
+    "Kakutani ikiliği"
+   ],
+   "note": "\"ikilem\" means dilemma; \"dikotomi\" is the usual loanword.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-c0-space",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "space of null sequences",
+   "current": "sıfır limitli diziler uzayı",
+   "options": [
+    "sıfır limitli diziler uzayı",
+    "sıfıra yakınsayan diziler uzayı",
+    "sıfır dizileri uzayı"
+   ],
+   "note": "TMD gives \"sıfır limitli dizi\" for null sequence; courses often say \"sıfıra yakınsayan\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "s-long-division",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Cebir",
+   "en": "polynomial long division",
+   "current": "polinom bölmesi",
+   "options": [
+    "polinom bölmesi",
+    "polinomlarda uzun bölme"
+   ],
+   "note": "Metin hep 'uzun bölme' diyor; 'polinom bölmesi' Horner yöntemini de kapsar.",
+   "where": "S17 Bölüm 7"
+  },
+  {
+   "id": "s-horner",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Cebir",
+   "en": "synthetic division / Horner's scheme",
+   "current": "Horner yöntemi (ikisi için)",
+   "options": [
+    "Horner yöntemi (ikisi için)",
+    "sentetik bölme / Horner şeması"
+   ],
+   "note": "İngilizcede iki ad var; Türkçede ikisi de 'Horner yöntemi' olunca bazı cümleler kendini tekrar ediyor.",
+   "where": "S15, S17"
   }
  ]
 }

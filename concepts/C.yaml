@@ -1812,117 +1812,143 @@
   term:
     en: left preconditioning
     vi: tiền điều kiện trái
+    tr: soldan ön koşullandırma
   forms:
     en: [left preconditioner, left preconditioned]
     vi: [tiền điều kiện bên trái]
+    tr: [soldan ön koşullandırıcı, soldan ön koşullandırılmış]
   home: C3/13-preconditioning/02-pcd-forms
   prerequisites: [preconditioner, gmres-method]
 - id: right-preconditioning
   term:
     en: right preconditioning
     vi: tiền điều kiện phải
+    tr: sağdan ön koşullandırma
   forms:
     en: [right preconditioner, right preconditioned]
     vi: [tiền điều kiện bên phải]
+    tr: [sağdan ön koşullandırıcı, sağdan ön koşullandırılmış]
   home: C3/13-preconditioning/02-pcd-forms
   prerequisites: [preconditioner, gmres-method]
 - id: split-preconditioning
   term:
     en: split preconditioning
     vi: tiền điều kiện tách
+    tr: parçalanmış ön koşullandırma
   forms:
     en: [split preconditioner, split preconditioned]
     vi: [tiền điều kiện hai phía]
+    tr: [parçalanmış ön koşullandırıcı, parçalanmış ön koşullandırılmış]
   home: C3/13-preconditioning/02-pcd-forms
   prerequisites: [preconditioner, cholesky-factorization]
 - id: flexible-gmres
   term:
     en: flexible GMRES
     vi: GMRES linh hoạt
+    tr: esnek GMRES
   forms:
     en: [FGMRES]
     vi: [FGMRES]
+    tr: [FGMRES]
   home: C3/13-preconditioning/02-pcd-forms
   prerequisites: [gmres-method, right-preconditioning]
 - id: spectral-equivalence
   term:
     en: spectral equivalence
     vi: tương đương phổ
+    tr: spektral denklik
   forms:
     en: [spectrally equivalent]
     vi: [tương đương về phổ]
+    tr: [spektral denk]
   home: C3/13-preconditioning/03-pcd-equivalence
   prerequisites: [positive-definite, condition-number]
 - id: incomplete-cholesky
   term:
     en: incomplete Cholesky factorization
     vi: phân tích Cholesky không đầy đủ
+    tr: eksik Cholesky ayrışımı
   forms:
     en: [IC(0), incomplete Cholesky]
     vi: [IC(0), Cholesky không đầy đủ]
+    tr: [IC(0), eksik Cholesky]
   home: C3/13-preconditioning/04-pcd-incomplete
   prerequisites: [cholesky-factorization, fill-in]
 - id: incomplete-lu
   term:
     en: incomplete LU factorization
     vi: phân tích LU không đầy đủ
+    tr: eksik LU ayrışımı
   forms:
     en: [ILU(0), ILUT, incomplete LU]
     vi: [ILU(0), ILUT, LU không đầy đủ]
+    tr: [ILU(0), ILUT, eksik LU]
   home: C3/13-preconditioning/04-pcd-incomplete
   prerequisites: [lu-factorization, fill-in]
 - id: level-of-fill
   term:
     en: level of fill
     vi: mức lấp đầy
+    tr: dolgu düzeyi
   forms:
     en: [levels of fill, ILU(k)]
     vi: [các mức lấp đầy, ILU(k)]
+    tr: [dolgu düzeyleri, ILU(k)]
   home: C3/13-preconditioning/04-pcd-incomplete
   prerequisites: [incomplete-lu, matrix-graph]
 - id: modified-incomplete-cholesky
   term:
     en: modified incomplete Cholesky factorization
     vi: phân tích Cholesky không đầy đủ cải biên
+    tr: değiştirilmiş eksik Cholesky ayrışımı
   forms:
     en: [MIC, modified incomplete Cholesky]
     vi: [MIC, Cholesky không đầy đủ cải biên]
+    tr: [MIC, değiştirilmiş eksik Cholesky]
   home: C3/13-preconditioning/04-pcd-incomplete
   prerequisites: [incomplete-cholesky]
 - id: ssor-preconditioner
   term:
     en: SSOR preconditioner
     vi: bộ tiền điều kiện SSOR
+    tr: SSOR ön koşullandırıcısı
   forms:
     en: [SSOR preconditioners]
     vi: [các bộ tiền điều kiện SSOR]
+    tr: [SSOR ön koşullandırıcıları]
   home: C3/13-preconditioning/05-pcd-splitting
   prerequisites: [ssor-method, preconditioner]
 - id: polynomial-preconditioner
   term:
     en: polynomial preconditioner
     vi: bộ tiền điều kiện đa thức
+    tr: polinom ön koşullandırıcı
   forms:
     en: [polynomial preconditioners, Neumann preconditioner]
     vi: [các bộ tiền điều kiện đa thức, bộ tiền điều kiện Neumann]
+    tr: [polinom ön koşullandırıcılar, Neumann ön koşullandırıcısı]
   home: C3/13-preconditioning/05-pcd-splitting
   prerequisites: [preconditioner, krylov-subspace]
 - id: sparse-approximate-inverse
   term:
     en: sparse approximate inverse
     vi: nghịch đảo xấp xỉ thưa
+    tr: seyrek yaklaşık ters
   forms:
     en: [SPAI, sparse approximate inverses]
     vi: [SPAI, các nghịch đảo xấp xỉ thưa]
+    tr: [SPAI, seyrek yaklaşık tersler]
   home: C3/13-preconditioning/05-pcd-splitting
   prerequisites: [sparse-matrix, least-squares-solution]
 - id: saddle-point-system
   term:
     en: saddle point system
     vi: hệ điểm yên ngựa
+    tr: eyer noktası sistemi
   forms:
     en: [saddle point systems, saddle point matrix]
     vi: [các hệ điểm yên ngựa, ma trận điểm yên ngựa]
+    tr: [eyer noktası sistemleri, eyer noktası matrisi]
   home: C3/13-preconditioning/06-pcd-saddle
   prerequisites: [schur-complement, minres-method]
 # Chapter 2 Floating point arithmetic and backward stability

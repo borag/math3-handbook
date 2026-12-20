@@ -5376,18 +5376,22 @@
   term:
     en: minimal left ideal
     vi: iđêan trái tối tiểu
+    tr: minimal sol ideal
   forms:
     en: [minimal left ideals]
     vi: [các iđêan trái tối tiểu]
+    tr: [minimal sol idealler]
   home: A6/11-artin-wedderburn/01-artw-matrix-rings
   prerequisites: [simple-module]
 - id: simple-ring
   term:
     en: simple ring
     vi: vành đơn
+    tr: basit halka
   forms:
     en: [simple rings]
     vi: [các vành đơn]
+    tr: [basit halkalar]
   home: A6/11-artin-wedderburn/01-artw-matrix-rings
   prerequisites: [division-ring]
   mathlib: IsSimpleRing
@@ -5395,6 +5399,7 @@
   term:
     en: Artin-Wedderburn theorem
     vi: định lý Artin-Wedderburn
+    tr: Artin-Wedderburn teoremi
   home: A6/11-artin-wedderburn/04-artw-artin-wedderburn
   prerequisites: [semisimple-ring, simple-ring]
   mathlib: IsSemisimpleRing.exists_ringEquiv_pi_matrix_divisionRing
@@ -5402,8 +5407,10 @@
   term:
     en: semisimple algebra
     vi: đại số nửa đơn
+    tr: yarı basit cebir
   forms:
     en: [semisimple algebras]
     vi: [các đại số nửa đơn]
+    tr: [yarı basit cebirler]
   home: A6/11-artin-wedderburn/04-artw-artin-wedderburn
   prerequisites: [semisimple-ring]
