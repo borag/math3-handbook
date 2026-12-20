@@ -11,7 +11,7 @@ Düzlemde bir üçgenin açıları toplamı $\pi$'dir. Bir top üzerine büyük 
 ## Açılar toplamı
 
 ::: definition def:lgb-geodesic-triangle (Geodezik üçgen)
-Pozitif yönlendirilmiş sınırı, kenarları geodezik yayları (@def:geo-geodesic) olan bir eğrisel çokgen olan basit bir bölgeye [geodezik çokgen]{.idx} (geodesic polygon) denir. Üç köşesi olan bir geodezik çokgene **geodezik üçgen** (geodesic triangle) denir. Bir geodezik çokgenin iç açıları, $\theta_i$ dış açıları olmak üzere $\pi - \theta_i$ sayılarıdır.
+Pozitif yönlendirilmiş sınırı, kenarları geodezik yayları (@def:geo-geodesic) olan bir eğrisel çokgen olan basit bir bölgeye **geodezik çokgen** (geodesic polygon) denir. Üç köşesi olan bir geodezik çokgene **geodezik üçgen** (geodesic triangle) denir. Bir geodezik çokgenin iç açıları, $\theta_i$ dış açıları olmak üzere $\pi - \theta_i$ sayılarıdır.
 :::
 
 Dış açılar $(-\pi, \pi)$ aralığında olduğundan iç açılar $(0, 2\pi)$ aralığındadır. Birim hızlı bir geodeziğin her noktasında $\kappa_g = 0$ olur, bu yüzden bir geodezik çokgenin kenarları boyunca @eq:lgb-gauss-bonnet içindeki ilk toplam $0$'dır.

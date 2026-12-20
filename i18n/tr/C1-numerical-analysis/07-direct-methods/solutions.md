@@ -114,7 +114,7 @@ Her adımda pivot satırın köşegeninde bir 1 vardır, sağındaki elemanlar s
 
 ::: solution exr:dls-dominance-columns
 1. Her $i \ge 2$ için $\lvert a_{11} \rvert > \sum_{i \ge 2} \lvert a_{i1} \rvert \ge \lvert a_{i1} \rvert$, yani $a_{11}$ en büyük adaydır ve değişim yoktur.
-2. $a'_{ij} = a_{ij} - a_{i1} a_{1j}/a_{11}$ formülü, $A$ yerine $A^{\mathsf T}$ ve $(i, j)$ yerine $(j, i)$ konduğunda değişmez. Yani $A^{\mathsf T}$'nin kalan bloğu, $A$'nın kalan bloğunun devriğidir. $A^{\mathsf T}$ satırlara göre kesin köşegen baskın olduğundan, @thm:dls-diagonal-dominance teoremine göre kalan bloğu da öyledir ve $A$'nın kalan bloğu sütunlara göre kesin köşegen baskındır.
+2. $a'_{ij} = a_{ij} - a_{i1} a_{1j}/a_{11}$ formülü, $A$ yerine $A^{\mathsf T}$ ve $(i, j)$ yerine $(j, i)$ konduğunda değişmez. Yani $A^{\mathsf T}$'nin kalan bloğu, $A$'nın kalan bloğunun devriğidir. $A^{\mathsf T}$ satırlara göre kesin olarak köşegen baskın olduğundan, @thm:dls-diagonal-dominance teoremine göre kalan bloğu da öyledir ve $A$'nın kalan bloğu sütunlara göre kesin olarak köşegen baskındır.
 3. Tümevarımla, madde 1 ve 2 her adımda geçerlidir.
 :::
 

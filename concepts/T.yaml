@@ -1005,7 +1005,7 @@
     tr: büküm
   forms:
     en: [flexes, flex point, flex points]
-    tr: [bükümler, büküm noktası, büküm noktaları]
+    tr: [bükümler]
   home: T4/01-plane-cubics/03-cubc-intersection
   prerequisites: [intersection-multiplicity, tangent-line]
 - id: bezout-theorem-curves

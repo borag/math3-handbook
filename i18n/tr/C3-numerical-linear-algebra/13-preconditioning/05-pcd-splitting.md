@@ -36,7 +36,7 @@ $A = I - B$ ve $\rho(B) < 1$ olsun, ayrıca $p_k(A) = I + B + \dots + B^{k - 1}$
 Toplam sadeleşir: $(I + B + \dots + B^{k - 1})(I - B) = I - B^{k}$. $B = I - A$ olduğundan $p_k(A)$, $A$'nın bir polinomudur. $I - B^{k}$'nın özdeğerleri $1 - \mu^{k}$'dır ve $\lvert \mu^{k} \rvert \le \rho(B)^{k}$ sağlanır.
 :::
 
-Jacobi ölçeklemesinden sonra $D^{-1/2} A D^{-1/2} = I - B$ olur. Köşegeni pozitif ve kesin köşegen baskın bir $A$ için $\rho(B) < 1$ geçerlidir (@exr:pcd-neumann). Neumann polinomu yalnızca $\lambda = 1$ civarında iyidir. $A$'nın spektrumu bilinen bir $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$ aralığındaysa en iyi seçim, $1 - \lambda p(\lambda)$'yı @eq:cit-chebyshev-p içindeki ölçeklenmiş Chebyshev polinomu yapan seçimdir (hatırlatma). O zaman $\lambda p(\lambda)$, bu aralıkta 1'e en çok $1 / T_k(\sigma)$ kadar uzaktadır.
+Jacobi ölçeklemesinden sonra $D^{-1/2} A D^{-1/2} = I - B$ olur. Köşegeni pozitif ve kesin olarak köşegen baskın bir $A$ için $\rho(B) < 1$ geçerlidir (@exr:pcd-neumann). Neumann polinomu yalnızca $\lambda = 1$ civarında iyidir. $A$'nın spektrumu bilinen bir $[\lambda_{\mathrm{lo}}, \lambda_{\mathrm{hi}}]$ aralığındaysa en iyi seçim, $1 - \lambda p(\lambda)$'yı @eq:cit-chebyshev-p içindeki ölçeklenmiş Chebyshev polinomu yapan seçimdir (hatırlatma). O zaman $\lambda p(\lambda)$, bu aralıkta 1'e en çok $1 / T_k(\sigma)$ kadar uzaktadır.
 
 Bir sınır vardır. CG, gerçek spektrum için en iyi polinomu zaten uygular. $k - 1$ dereceli bir polinom ön koşullandırıcı, her dış adımın maliyetini $k$ çarpıma çıkarır ve çarpımların toplam sayısı CG'ninkinin altına düşmez. Kazandırdığı şey iç çarpımlardır. Paralel bir makinede her iç çarpım bir global toplam gerektirir.
 

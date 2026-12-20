@@ -18,7 +18,7 @@ $X$ bir küme olsun. $X$ üzerinde bir **metrik** (metric), $X$ içindeki her $x
 Bir **metrik uzay** (metric space), bir $X$ kümesi ile $X$ üzerindeki bir $d$ metriğinden oluşan $(X, d)$ ikilisidir. $d(x, y)$ sayısı, $x$ ile $y$ arasındaki uzaklıktır.
 :::
 
-Bir metriğe uzaklık fonksiyonu (distance function) da denir. Metrik bağlamdan anlaşıldığında $(X, d)$ metrik uzayı için $X$ yazarız. Bir küme birçok metrik taşıyabilir ve o zaman metriğin adını söylemeliyiz: $d_1$ ile düzlem ve $d_2$ ile düzlem, aynı küme üzerinde iki farklı metrik uzaydır.
+Bir metriğe **uzaklık fonksiyonu** (distance function) da denir. Metrik bağlamdan anlaşıldığında $(X, d)$ metrik uzayı için $X$ yazarız. Bir küme birçok metrik taşıyabilir ve o zaman metriğin adını söylemeliyiz: $d_1$ ile düzlem ve $d_2$ ile düzlem, aynı küme üzerinde iki farklı metrik uzaydır.
 
 İlk örnekler @sec:ms-distances içindekilerdir. $d(x, y) = |x - y|$ ile $\mathbb{R}$ doğrusu bir metrik uzaydır ve $\mathbb{R}$'den metrik uzay olarak söz ettiğimizde bu metriği kastederiz. $d_1$, $d_2$ ya da $d_\infty$ ile $\mathbb{R}^n$ uzayı, @prop:ms-euclidean-triangle ve ondan önceki tartışma gereğince bir metrik uzaydır. Metrik belirtmeden $\mathbb{R}^n$'den metrik uzay olarak söz ettiğimizde $d_2$'yi kastederiz.
 

@@ -19,7 +19,7 @@ $F$ istatistiği, her biri kendi serbest doğrultu sayısına bölünmüş iki u
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - normal doğrusal modeli yazmak, en çok olabilirlik kestiricilerini bulmak ve $\sigma^2$ için $\frac{\operatorname{RSS}}{n}$ kestiricisinin neden yanlı olduğunu açıklamak;
-- katsayıların bir doğrusal fonksiyonunun tahmin edilebilir olup olmadığına karar vermek ve onun bütün doğrusal yansız kestiricilerini bulmak;
+- katsayıların bir doğrusal fonksiyonunun kestirilebilir olup olmadığına karar vermek ve onun bütün doğrusal yansız kestiricilerini bulmak;
 - Gauss-Markov teoremini skaler biçimde ve matris biçiminde ispatlamak ve ridge regresyonunun ona neden ters düşmediğini açıklamak;
 - korelasyonlu ya da eşit olmayan hatalı bir modeli genelleştirilmiş ya da ağırlıklı en küçük karelerle uydurmak ve Aitken teoremini beyazlatma ile ispatlamak;
 - normal bir vektörün kuadratik formunun dağılımını bulmak, Cochran teoremini ispatlamak ve merkezî olmayan ki-kare dağılımını kullanmak;

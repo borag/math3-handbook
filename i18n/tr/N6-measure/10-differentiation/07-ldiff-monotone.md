@@ -9,7 +9,7 @@ reviewed_by: ""
 Artan bir fonksiyonun sayılabilir sayıda sıçraması olabilir ve Cantor fonksiyonunun yaptığı gibi bir sıfır ölçülü küme üzerinde yükselebilir. Lebesgue, böyle bir fonksiyonun yine de hemen her yerde türevlenebilir olduğunu ispatladı. Biz bunu ölçülerle ispatlıyoruz: $F$'nin türevi $\mu_F$ ölçüsünün yoğunluğudur ve $\mu_F$'nin tekil kısmı buna bir şey katmaz.
 
 ::: proposition prop:ldiff-measure-derivative (Doğru üzerinde ölçülerin türevleri)
-$\nu$, $\mathbb{R}$ üzerinde sınırlı kümelerde sonlu olan ve $\lambda \perp m$ olmak üzere $\nu = g \cdot m + \lambda$ Lebesgue ayrışımına sahip bir Borel ölçüsü olsun (@thm:radn-lebesgue-decomposition, @thm:radn-radon-nikodym). O zaman hemen her $x$ için, $x$'e düzgünce büzülen her $E_k$ Borel kümeleri dizisi için şu sağlanır:
+$\nu$, $\mathbb{R}$ üzerinde sınırlı kümelerde sonlu olan ve $\lambda \perp m$ olmak üzere $\nu = g \cdot m + \lambda$ Lebesgue ayrışımına sahip bir Borel ölçüsü olsun (@thm:radn-lebesgue-decomposition, @thm:radn-radon-nikodym). O zaman hemen her $x$ için, $x$'e iyi biçimde büzülen her $E_k$ Borel kümeleri dizisi için şu sağlanır:
 $$ \lim_{k \to \infty} \frac{\nu(E_k)}{m(E_k)} = g(x) $$
 :::
 
@@ -32,7 +32,7 @@ $$ \int_a^b F'(x) \, dx \le F(b) - F(a) . $$ {#eq:ldiff-monotone}
 :::
 
 ::: proof
-Önce $F$ sağdan sürekli olsun. $a$'nın solunda $F = F(a)$, $b$'nin sağında $F = F(b)$ alın ve @prop:ldiff-measure-derivative içindeki gibi $\mu_F = g \cdot m + \lambda$ yazın. $h_k \downarrow 0$ için $(x, x + h_k]$ ve $(x - h_k, x]$ aralıkları $x$'e düzgünce büzülür (@sec:ldiff-nicely) ve $\mu_F$ bunlara $F(x + h_k) - F(x)$ ve $F(x) - F(x - h_k)$ kütlelerini verir. Dolayısıyla hemen her $x$ için iki tek taraflı fark bölümü de $g(x)$'e yakınsar ve $F'(x) = g(x)$ olur. Ayrıca $\int_a^b g \le \mu_F((a, b]) = F(b) - F(a)$ olur.
+Önce $F$ sağdan sürekli olsun. $a$'nın solunda $F = F(a)$, $b$'nin sağında $F = F(b)$ alın ve @prop:ldiff-measure-derivative içindeki gibi $\mu_F = g \cdot m + \lambda$ yazın. $h_k \downarrow 0$ için $(x, x + h_k]$ ve $(x - h_k, x]$ aralıkları $x$'e iyi biçimde büzülür (@sec:ldiff-nicely) ve $\mu_F$ bunlara $F(x + h_k) - F(x)$ ve $F(x) - F(x - h_k)$ kütlelerini verir. Dolayısıyla hemen her $x$ için iki tek taraflı fark bölümü de $g(x)$'e yakınsar ve $F'(x) = g(x)$ olur. Ayrıca $\int_a^b g \le \mu_F((a, b]) = F(b) - F(a)$ olur.
 
 Genel bir artan $F$ için, $a \le x < b$ iken $G(x) = F(x^+)$ ve $G(b) = F(b)$ olsun. O zaman $G$ artan ve sağdan süreklidir, dolayısıyla $G$ hemen her yerde türevlenebilirdir. Ayrıca $F(y^-) = G(y^-)$ ve $F(y) \le G(y)$ olduğundan şu sağlanır:
 $$ G(y^-) \le F(y) \le G(y) \qquad (a < y < b) . $$

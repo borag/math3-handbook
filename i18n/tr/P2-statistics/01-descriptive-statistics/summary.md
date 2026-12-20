@@ -13,7 +13,7 @@ reviewed_by: ""
 - $p$ mertebesinden örneklem kantili $X_{(\lceil np \rceil)}$ değeridir (@def:desc-sample-quantile). Programlar başka kurallar kullanır; bunlar en çok, komşu iki değer arasındaki aşağı yukarı bir boşluk kadar farklıdır. Kutu grafiği, beş sayı özetini $1.5 (Q_3 - Q_1)$ uzaklığındaki sınırlarla çizer.
 - Ampirik dağılım fonksiyonu $F_n$, her değere $\frac1n$ kütle verir (@def:desc-ecdf). $n F_n(x)$ binom dağılımlıdır, bu yüzden $F_n(x)$'in beklenen değeri $F(x)$, varyansı $\frac{F(x)(1 - F(x))}{n}$ olur ve $F_n(x)$, $F(x)$'e hemen hemen kesin yakınsar (@prop:desc-ecdf-moments, @thm:desc-ecdf-pointwise).
 - Glivenko-Cantelli teoremi: her $F$ için hemen hemen kesin olarak $D_n = \sup_x \lvert F_n(x) - F(x) \rvert \to 0$ (@thm:desc-glivenko-cantelli). $\mathbb{P}(D_n > \varepsilon) \le 2e^{-2n\varepsilon^2}$ DKW eşitsizliği, $F$'nin tamamını en az $1 - \alpha$ olasılıkla içeren, yarı genişliği $\sqrt{\ln(2/\alpha)/(2n)}$ olan bir bant verir (@thm:desc-dkw).
-- Histogram bir yoğunluğu, aralık genişliğiyle artan bir yanlılık ve genişlik küçüldükçe artan bir varyansla kestirir. Çekirdek yoğunluk tahmini $\hat{f}_h$, genişliği $h$ olan $n$ tümseğin ortalamasıdır ve bir yoğunluktur (@def:desc-kde, @prop:desc-kde-density). En iyi bant genişliği $n^{-1/5}$ gibi küçülür ve Silverman kuralı $0.9 \min(s, \frac{Q_3 - Q_1}{1.34}) \, n^{-1/5}$ sık kullanılan bir ilk seçimdir (@alg:desc-kde).
+- Histogram bir yoğunluğu, aralık genişliğiyle artan bir yanlılık ve genişlik küçüldükçe artan bir varyansla kestirir. Çekirdek yoğunluk kestirimi $\hat{f}_h$, genişliği $h$ olan $n$ tümseğin ortalamasıdır ve bir yoğunluktur (@def:desc-kde, @prop:desc-kde-density). En iyi bant genişliği $n^{-1/5}$ gibi küçülür ve Silverman kuralı $0.9 \min(s, \frac{Q_3 - Q_1}{1.34}) \, n^{-1/5}$ sık kullanılan bir ilk seçimdir (@alg:desc-kde).
 - Kantil-kantil grafiği, sıralanmış veriyi $p_k = \frac{k - 1/2}{n}$ noktalarında bir model dağılımın kantillerine karşı çizer. Bir doğru, verinin bir konum-ölçek ailesine uyduğunu gösterir; eğriler ise çarpıklığı ve ağır kuyrukları gösterir.
 - Değer çiftleri için örneklem kovaryansı ve korelasyon katsayısı $r$ yalnızca doğrusal bir eğilimi ölçer. Anscombe'un dört veri kümesi ve $y = x^2$ parabolü, bir korelasyonun her zaman bir serpilme grafiğiyle birlikte verilmesi gerektiğini gösterir.
 
@@ -27,4 +27,4 @@ reviewed_by: ""
 | $X_{(k)}$ | bir örneklemin $k$-inci sıra istatistiği | @sec:desc-order |
 | $F_n$ | bir örneklemin ilk $n$ değerinin ampirik dağılım fonksiyonu | @sec:desc-ecdf |
 | $D_n$ | ampirik dağılım fonksiyonu ile gerçek dağılım fonksiyonu arasındaki en büyük uzaklık $\sup_x \lvert F_n(x) - F(x) \rvert$ | @sec:desc-glivenko |
-| $\hat{f}_h$ | bant genişliği $h$ olan çekirdek yoğunluk tahmini | @sec:desc-density |
+| $\hat{f}_h$ | bant genişliği $h$ olan çekirdek yoğunluk kestirimi | @sec:desc-density |

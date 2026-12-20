@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Afin uzay, ötelemelerden oluşan bir vektör uzayıyla birlikte verilen bir nokta kümesidir (@def:afg-affine-space). Ağırlıklarının toplamı $1$ olan noktaların toplamı bir noktadır ve bir afin taban, tek türlü barisentrik koordinatlar verir (@prop:afg-combination-origin, @thm:afg-barycentric-unique).
-- Afin alt uzay, bir nokta artı yönlerden oluşan bir alt uzaydır ve afin kombinasyonlar altında kapalıdır (@def:afg-affine-subspace, @prop:afg-subspace-combinations). Paralel alt uzayların yönleri iç içedir (@def:afg-parallel).
+- Afin alt uzay, bir nokta artı yönlerden oluşan bir alt uzaydır ve afin bileşimler altında kapalıdır (@def:afg-affine-subspace, @prop:afg-subspace-combinations). Paralel alt uzayların yönleri iç içedir (@def:afg-parallel).
 - Afin dönüşüm, bir doğrusal dönüşüm artı bir ötelemedir ve bir afin tabanın görüntüleri onu belirler (@def:afg-affine-map, @thm:afg-maps-basis). $\mathrm{AGL}_n(F) \cong F^n \rtimes \mathrm{GL}_n(F)$ (@prop:afg-semidirect) ve afin dönüşümler paralel doğru parçalarının oranını korur (@prop:afg-ratio-kept).
 - $n \ge 2$ için, doğruları doğrulara gönderen $\mathbb{R}^n$ üzerindeki her bire bir örten fonksiyon afindir (@thm:afg-fundamental), çünkü $\mathbb{R}$ cisminin tek otomorfizması özdeşliktir (@lem:afg-real-automorphism).
 - İşaretli oranların çarpımı $1$ olduğunda üç Ceva doğrusu noktadaştır ya da paraleldir (@thm:afg-ceva). Çarpım $-1$ olduğunda, kenar doğruları üzerindeki üç nokta doğrusaldır (@thm:afg-menelaus).

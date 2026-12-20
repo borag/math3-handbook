@@ -35,7 +35,7 @@ $n = 2$, $m = 1$, $A = I$ ve $B = (1, 0)$ olsun. @thm:pcd-saddle-three teoremind
 :::
 
 ::: exercise exr:pcd-neumann {level=2}
-$A$, pozitif köşegeni $D$ olan ve satırlara göre kesin köşegen baskın bir matris, $D^{-1/2} A D^{-1/2} = I - B$ olsun. $\rho(B) < 1$ olduğunu, dolayısıyla @prop:pcd-neumann önermesinin uygulanabildiğini gösterin. $p_2$ için ön koşullandırıcı, $A$ ve $D$ cinsinden nedir?
+$A$, pozitif köşegeni $D$ olan ve satırlara göre kesin olarak köşegen baskın bir matris, $D^{-1/2} A D^{-1/2} = I - B$ olsun. $\rho(B) < 1$ olduğunu, dolayısıyla @prop:pcd-neumann önermesinin uygulanabildiğini gösterin. $p_2$ için ön koşullandırıcı, $A$ ve $D$ cinsinden nedir?
 :::
 
 ::: exercise exr:pcd-spai-columns {level=2}
@@ -59,7 +59,7 @@ Doğal sıralamayla alınan $m \times m$ ızgaranın 5 noktalı matrisi için, I
 :::
 
 ::: exercise exr:pcd-meijerink {level=3}
-Pozitif köşegenli, kesin köşegen baskın bir Z-matrisin ILU(0) ayrışımı için @thm:pcd-meijerink teoremini, her indirgenmiş matrisin kesin köşegen baskın kaldığını göstererek ispatlayın.
+Pozitif köşegenli, kesin olarak köşegen baskın bir Z-matrisin ILU(0) ayrışımı için @thm:pcd-meijerink teoremini, her indirgenmiş matrisin kesin olarak köşegen baskın kaldığını göstererek ispatlayın.
 :::
 
 ::: exercise exr:pcd-saddle-three {level=3}

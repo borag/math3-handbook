@@ -20,7 +20,7 @@ Dış normalle cisimden dışarı çıkan akıyı Gauss teoremini kullanarak hes
 
 1. Birim yuvardan dışarı çıkan $\mathbf{F} = (x^3, \ y^3, \ z^3)$ akısı.
 2. $[0, 1] \times [0, 2] \times [0, 3]$ kutusundan dışarı çıkan $\mathbf{F} = (x + y, \ y + z, \ z + x)$ akısı.
-3. Herhangi bir basit cisimden dışarı çıkan $\mathbf{F} = (e^y, \ z \sin x, \ x^2)$ akısı.
+3. Herhangi bir temel cisimden dışarı çıkan $\mathbf{F} = (e^y, \ z \sin x, \ x^2)$ akısı.
 4. $x^2 + y^2 \le 1$, $0 \le z \le 2$ dolu silindirinden dışarı çıkan $\mathbf{F} = (x, y, z)$ akısı.
 :::
 

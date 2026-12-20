@@ -96,7 +96,7 @@ $(0, 1)$ üzerinde $u(0) = u(1) = 0$ koşuluyla $- \nu u'' + u'$ için $\nu = 0.
 :::
 
 ::: exercise exr:ept-lean {level=2 lean=true}
-Satırları $(4, 1)$ ve $(2, 5)$ olan matris kesin köşegen baskındır. `det_ne_zero_of_sum_row_lt_diag` kullanarak bu matrisin tekil olmadığını Lean'de ispatlayın.
+Satırları $(4, 1)$ ve $(2, 5)$ olan matris kesin olarak köşegen baskındır. `det_ne_zero_of_sum_row_lt_diag` kullanarak bu matrisin tekil olmadığını Lean'de ispatlayın.
 
 ```lean
 import Mathlib

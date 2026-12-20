@@ -38,19 +38,19 @@ Aynı resim her doğrusal modelde geçerlidir ve @sec:nlm-gauss-markov bunu ispa
 Yay örneğinde $i = 1, \dots, 5$ için $x_i = i$ olsun. $\beta_1$ eğimi için üç doğrusal yansız kestirici şunlardır. Uç noktalardan geçen doğru $\frac{Y_5 - Y_1}{4}$ verir; burada $\mathbf{c} = \frac{1}{4}(-1, 0, 0, 0, 1)$ ve varyans $\frac{2}{16}\sigma^2 = 0.125\sigma^2$'dir. İlk iki noktanın ortalaması ile son iki noktanın ortalamasından geçen doğru $\frac{(Y_4 + Y_5) - (Y_1 + Y_2)}{6}$ verir; varyansı $\frac{4}{36}\sigma^2 = 0.111\sigma^2$'dir. En küçük kareler $\frac{\sigma^2}{S_{xx}} = 0.1\sigma^2$ verir. Her $\mathbf{c}$ için $\sum_i c_i = 0$ ve $\sum_i c_i x_i = 1$ sağlanır; bu, $\mathbf{a} = (0, 1)$ için @eq:nlm-unbiased koşuludur.
 :::
 
-## Tahmin edilebilir fonksiyonlar
+## Kestirilebilir fonksiyonlar
 
 $X$'in rankı $p$ olduğunda her $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ doğrusal fonksiyonunun bir doğrusal yansız kestiricisi vardır; örneğin $\mathbf{a}^{\mathsf T}\hat{\boldsymbol{\beta}}$. Bazı tasarımlar, verinin ayırt edebileceğinden daha fazla katsayıyla yazılır. Yalnızca bu alt kısım için $X$'in rankı $r < p$ olsun.
 
-::: definition def:nlm-estimable (Tahmin edilebilir fonksiyon)
-Bir $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ doğrusal fonksiyonunun en az bir doğrusal yansız kestiricisi varsa bu fonksiyona **tahmin edilebilir fonksiyon** (estimable function) denir.
+::: definition def:nlm-estimable (Kestirilebilir fonksiyon)
+Bir $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ doğrusal fonksiyonunun en az bir doğrusal yansız kestiricisi varsa bu fonksiyona **kestirilebilir fonksiyon** (estimable function) denir.
 :::
 
-::: proposition prop:nlm-estimable (Hangi fonksiyonlar tahmin edilebilir)
+::: proposition prop:nlm-estimable (Hangi fonksiyonlar kestirilebilir)
 $X$, herhangi bir ranka sahip $n \times p$ boyutlu bir matris olsun.
 
-1. $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ fonksiyonu ancak ve ancak $\mathbf{a}$, $X$'in [[row-space|satır uzayında]] ise tahmin edilebilirdir.
-2. $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ tahmin edilebilirse, $\mathbf{a}^{\mathsf T}\mathbf{b}$ değeri, $X^{\mathsf T}X\mathbf{b} = X^{\mathsf T}\mathbf{y}$ [[normal-equations|normal denklemlerinin]] her $\mathbf{b}$ çözümü için aynıdır.
+1. $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ fonksiyonu ancak ve ancak $\mathbf{a}$, $X$'in [[row-space|satır uzayında]] ise kestirilebilirdir.
+2. $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ kestirilebilirse, $\mathbf{a}^{\mathsf T}\mathbf{b}$ değeri, $X^{\mathsf T}X\mathbf{b} = X^{\mathsf T}\mathbf{y}$ [[normal-equations|normal denklemlerinin]] her $\mathbf{b}$ çözümü için aynıdır.
 :::
 
 ::: proof
@@ -59,11 +59,11 @@ $X$, herhangi bir ranka sahip $n \times p$ boyutlu bir matris olsun.
 :::
 
 ::: example ex:nlm-two-groups (Katsayısı fazla iki grup)
-İki gözlem grubu $i = 1, 2$ için $Y_{ij} = \mu + \alpha_i + \varepsilon_{ij}$ biçiminde yazılır. $X$'in satırları grup 1 için $(1, 1, 0)$, grup 2 için $(1, 0, 1)$'dir; yani $p = 3$ ve $r = 2$'dir. $\mu + \alpha_1$ ve $\mu + \alpha_2$ grup ortalamaları tahmin edilebilir; farkları $\alpha_1 - \alpha_2$ de öyledir ve $\mathbf{a} = (0, 1, -1) = (1, 1, 0) - (1, 0, 1)$'dir. $\mu$ fonksiyonu ise tahmin edilebilir değildir: $s(1, 1, 0) + t(1, 0, 1) = (1, 0, 0)$ eşitliği $s = t = 0$ olmasını gerektirir, o zaman da $s + t = 1$ olur ve bu bir çelişkidir. Veri, $\mu$ hakkında, $\alpha_1$ ve $\alpha_2$ hakkında da söylemediği hiçbir şey söylemez.
+İki gözlem grubu $i = 1, 2$ için $Y_{ij} = \mu + \alpha_i + \varepsilon_{ij}$ biçiminde yazılır. $X$'in satırları grup 1 için $(1, 1, 0)$, grup 2 için $(1, 0, 1)$'dir; yani $p = 3$ ve $r = 2$'dir. $\mu + \alpha_1$ ve $\mu + \alpha_2$ grup ortalamaları kestirilebilir; farkları $\alpha_1 - \alpha_2$ de öyledir ve $\mathbf{a} = (0, 1, -1) = (1, 1, 0) - (1, 0, 1)$'dir. $\mu$ fonksiyonu ise kestirilebilir değildir: $s(1, 1, 0) + t(1, 0, 1) = (1, 0, 0)$ eşitliği $s = t = 0$ olmasını gerektirir, o zaman da $s + t = 1$ olur ve bu bir çelişkidir. Veri, $\mu$ hakkında, $\alpha_1$ ve $\alpha_2$ hakkında da söylemediği hiçbir şey söylemez.
 :::
 
 ::: pitfall pit:nlm-not-estimable (Tahmin edilemeyen katsayılar için yazılım çıktısı)
-Rankı $r < p$ olan bir tasarımla karşılaşan bir program, onu kendi yöntemiyle tam ranklı hâle getirir. Bir program son gösterge sütununu atar, bir başkası $\sum_i \alpha_i = 0$ kısıtını ekler. Bildirilen “$\alpha_1$ kestirimi” de programdan programa değişir. Yalnızca grup ortalamalarının farkları gibi tahmin edilebilir fonksiyonların kestirimi her seçimde aynıdır. Bir katsayıyı, programın hangi kısıtı kullandığını öğrendikten sonra yorumlayın.
+Rankı $r < p$ olan bir tasarımla karşılaşan bir program, onu kendi yöntemiyle tam ranklı hâle getirir. Bir program son gösterge sütununu atar, bir başkası $\sum_i \alpha_i = 0$ kısıtını ekler. Bildirilen “$\alpha_1$ kestirimi” de programdan programa değişir. Yalnızca grup ortalamalarının farkları gibi kestirilebilir fonksiyonların kestirimi her seçimde aynıdır. Bir katsayıyı, programın hangi kısıtı kullandığını öğrendikten sonra yorumlayın.
 :::
 
 Bundan sonra, bir ifade aksini söylemedikçe $X$'in rankı yine $p$'dir.
@@ -71,5 +71,5 @@ Bundan sonra, bir ifade aksini söylemedikçe $X$'in rankı yine $p$'dir.
 ::: check chk:nlm-linear-unbiased
 1. $X = \mathbf{1}$ ve $n = 3$ iken $\frac{Y_1 + 2Y_2 + Y_3}{4}$, $\mu$'nün bir doğrusal yansız kestiricisi midir? Varyansını bulun.
 2. @ex:nlm-slopes içinde $\mathbf{c} = \frac{1}{6}(-1, -1, 0, 1, 1)$ vektörünün @eq:nlm-unbiased koşulunu sağladığını kontrol edin.
-3. @ex:nlm-two-groups içinde $2\mu + \alpha_1 + \alpha_2$ tahmin edilebilir mi?
+3. @ex:nlm-two-groups içinde $2\mu + \alpha_1 + \alpha_2$ kestirilebilir mi?
 :::

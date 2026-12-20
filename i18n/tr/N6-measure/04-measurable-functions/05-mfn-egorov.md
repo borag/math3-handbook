@@ -24,14 +24,14 @@ Bunun yerine sıfır ölçülü bir küme çıkaramayız. Sıfır ölçülü her
 
 ## Teorem
 
-::: definition def:mfn-almost-uniform (Hemen düzgün yakınsaklık)
-$(X, \mathcal{A}, \mu)$ bir ölçü uzayı olsun. Her $\varepsilon > 0$ için $\mu(E) < \varepsilon$ olan ve $X \setminus E$ üzerinde $f_n \to f$ düzgün yakınsaması sağlanan bir $E \in \mathcal{A}$ kümesi varsa, $f_n$ fonksiyonları $f$'ye hemen düzgün yakınsar. Buna **hemen düzgün yakınsaklık** (almost uniform convergence) denir.
+::: definition def:mfn-almost-uniform (Hemen hemen düzgün yakınsaklık)
+$(X, \mathcal{A}, \mu)$ bir ölçü uzayı olsun. Her $\varepsilon > 0$ için $\mu(E) < \varepsilon$ olan ve $X \setminus E$ üzerinde $f_n \to f$ düzgün yakınsaması sağlanan bir $E \in \mathcal{A}$ kümesi varsa, $f_n$ fonksiyonları $f$'ye hemen hemen düzgün yakınsar. Buna **hemen hemen düzgün yakınsaklık** (almost uniform convergence) denir.
 :::
 
-Hemen düzgün yakınsaklık, h.h.y. yakınsamayı gerektirir. $\mu(E_k) < 1/k$ olan ve dışında $f_n \to f$ düzgün yakınsayan $E_k$ kümelerini alın. O zaman $Z = \bigcap_k E_k$ kümesinin dışındaki her noktada $f_n \to f$ olur ve $\mu(Z) = 0$'dır. Egorov teoremi, sonlu ölçülü bir uzayda bunun tersini verir.
+Hemen hemen düzgün yakınsaklık, h.h.y. yakınsamayı gerektirir. $\mu(E_k) < 1/k$ olan ve dışında $f_n \to f$ düzgün yakınsayan $E_k$ kümelerini alın. O zaman $Z = \bigcap_k E_k$ kümesinin dışındaki her noktada $f_n \to f$ olur ve $\mu(Z) = 0$'dır. Egorov teoremi, sonlu ölçülü bir uzayda bunun tersini verir.
 
 ::: theorem thm:mfn-egorov (Egorov)
-$(X, \mathcal{A}, \mu)$, $\mu(X) < \infty$ olan bir ölçü uzayı olsun. $f_n$ ve $f$, $X$ üzerinde ölçülebilir gerçek fonksiyonlar olsun ve hemen her yerde $f_n \to f$ olsun. O zaman $f_n \to f$ hemen düzgün yakınsar.
+$(X, \mathcal{A}, \mu)$, $\mu(X) < \infty$ olan bir ölçü uzayı olsun. $f_n$ ve $f$, $X$ üzerinde ölçülebilir gerçek fonksiyonlar olsun ve hemen her yerde $f_n \to f$ olsun. O zaman $f_n \to f$ hemen hemen düzgün yakınsar.
 :::
 
 ::: proof

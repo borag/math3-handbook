@@ -40,10 +40,10 @@ Satırları $(-1, 2, -1)$ olan 4 mertebeli üç köşegenli matrisin ve sağ tar
 :::
 
 ::: exercise exr:dls-dominance-columns {level=2}
-$A$ sütunlara göre kesin köşegen baskın olsun.
+$A$ sütunlara göre kesin olarak köşegen baskın olsun.
 
 1. Kısmi pivotlamanın ilk adımda hiçbir yer değiştirme yapmadığını gösterin.
-2. Kalan bloğun yine sütunlara göre kesin köşegen baskın olduğunu gösterin. $A^{\mathsf T}$ için @thm:dls-diagonal-dominance teoremini ve $A^{\mathsf T}$'nin kalan bloğunun $A$'nın kalan bloğunun devriği olduğunu kullanın.
+2. Kalan bloğun yine sütunlara göre kesin olarak köşegen baskın olduğunu gösterin. $A^{\mathsf T}$ için @thm:dls-diagonal-dominance teoremini ve $A^{\mathsf T}$'nin kalan bloğunun $A$'nın kalan bloğunun devriği olduğunu kullanın.
 3. Kısmi pivotlamanın hiç yer değiştirme yapmadığı sonucuna varın.
 :::
 

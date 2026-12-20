@@ -90,7 +90,7 @@ $$ f'(x_k) - p_n'(x_k) = \frac{f^{(n + 1)}(\xi)}{(n + 1)!} \, \ell'(x_k) . $$
 :::
 
 ::: exercise exr:itp-clamped-system {level=3}
-1. @sec:itp-splines içindeki uç satırlarla kurulan kenetli spline sisteminin kesin köşegen baskın olduğunu ve dolayısıyla kenetli spline'ın var ve tek olduğunu gösterin.
+1. @sec:itp-splines içindeki uç satırlarla kurulan kenetli spline sisteminin kesin olarak köşegen baskın olduğunu ve dolayısıyla kenetli spline'ın var ve tek olduğunu gösterin.
 2. $\alpha = f'(a)$ ve $\beta = f'(b)$ olmak üzere, bir kübik $f$'nin kenetli spline'ının $f$ olduğunu gösterin.
 :::
 

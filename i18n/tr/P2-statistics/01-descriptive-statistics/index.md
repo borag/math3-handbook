@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir sıra istatistiğinin dağılımını bulmak ve örneklem kantillerini iki kurala göre hesaplamak;
 - ampirik dağılım fonksiyonunun yansız olduğunu ve her noktada hemen hemen kesin yakınsadığını ispatlamak, Glivenko-Cantelli teoremini ispatlamak;
 - Dvoretzky, Kiefer ve Wolfowitz eşitsizliğinden $F$ için bir güven bandı çizmek;
-- bir histogram ve bir çekirdek yoğunluk tahmini kurmak ve aralık genişliğinin ya da bant genişliğinin yanlılık ile varyans arasındaki dengeyi nasıl kurduğunu açıklamak;
+- bir histogram ve bir çekirdek yoğunluk kestirimi kurmak ve aralık genişliğinin ya da bant genişliğinin yanlılık ile varyans arasındaki dengeyi nasıl kurduğunu açıklamak;
 - bir normal kantil-kantil grafiğini okumak, iki değişkenli verinin örneklem kovaryansını ve korelasyonunu hesaplamak.
 
 ## Ön koşullar

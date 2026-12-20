@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- $\mathbb{R}^n$ içindeki bir kutu, $n$ kapalı aralığın çarpımıdır. Hacmi $v(Q)$, kenar uzunluklarının çarpımıdır (@def:box). Bir kutunun bölüntüsü her kenarı keser ve alt kutuların hacimlerinin toplamı $v(Q)$ eder (@def:box-partition, @lem:mult-volume-sum).
+- $\mathbb{R}^n$ içindeki bir kutu, $n$ kapalı aralığın çarpımıdır. Hacmi $v(Q)$, kenar uzunluklarının çarpımıdır (@def:box). Bir kutu bölüntüsü her kenarı keser ve alt kutuların hacimlerinin toplamı $v(Q)$ eder (@def:box-partition, @lem:mult-volume-sum).
 - Alt ve üst toplamlar, alt ve üst integral ve Riemann ölçütü N1'den kelimesi kelimesine geçer (@def:riemann-integral-box, @prop:mult-riemann-criterion). Bir kutu üzerinde sürekli olan her fonksiyon integrallenebilirdir ve alt kutular küçüldükçe Riemann toplamları integrale yakınsar (@thm:continuous-integrable-box).
 - Toplam hacmi istediğimiz kadar küçük olan sonlu sayıda kutu bir kümeyi örtüyorsa, bu kümenin içeriği sıfırdır (@def:content-zero). Sürekli fonksiyonların grafiklerinin içeriği sıfırdır (@prop:content-zero-graph). Süreksizlikleri içeriği sıfır olan bir kümede yer alan sınırlı bir fonksiyon integrallenebilirdir (@thm:mult-integrable-content-zero).
 - Sınırının içeriği sıfır olan sınırlı bir küme Jordan ölçülebilirdir (@def:jordan-measurable). Böyle bir $D$ bölgesi üzerindeki integral, $D$'nin dışında 0 olan fonksiyonun bir kutu üzerindeki integralidir (@def:integral-over-region). $D$'nin hacmi ise 1'in integralidir.

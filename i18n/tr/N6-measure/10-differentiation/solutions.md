@@ -99,7 +99,7 @@ $m(E) > 0$ olduğunu varsayın. @thm:ldiff-density gereğince $E$'nin hemen her 
 :::
 
 ::: solution exr:ldiff-jump-derivative
-$J$ fonksiyonu artandır ve sağdan süreklidir, ayrıca $J(x) \le \sum_k d_k$ olur. Lebesgue-Stieltjes ölçüsü $\mu_J$, $(s, t]$ aralığına $\sum_{s < x_k \le t} d_k$ kütlesini verdiği için her $x_k$ noktasına $d_k$ kütlesini koyar. $\mu_J$ ölçüsü, sıfır kümesi olan sayılabilir $\{ x_1, x_2, \dots \}$ kümesi üzerinde yaşar, bu yüzden $\mu_J \perp m$ olur ve @prop:ldiff-measure-derivative içinde $g = 0$ olur. $(x, x + h]$ ve $(x - h, x]$ aralıkları $x$'e düzgünce büzülür ve $\mu_J$ onlara $J(x + h) - J(x)$ ve $J(x) - J(x - h)$ kütlelerini verir. Dolayısıyla hemen her $x$ için iki tek taraflı fark bölümü de $0$'a yakınsar ve $J'(x) = 0$ olur.
+$J$ fonksiyonu artandır ve sağdan süreklidir, ayrıca $J(x) \le \sum_k d_k$ olur. Lebesgue-Stieltjes ölçüsü $\mu_J$, $(s, t]$ aralığına $\sum_{s < x_k \le t} d_k$ kütlesini verdiği için her $x_k$ noktasına $d_k$ kütlesini koyar. $\mu_J$ ölçüsü, sıfır kümesi olan sayılabilir $\{ x_1, x_2, \dots \}$ kümesi üzerinde yaşar, bu yüzden $\mu_J \perp m$ olur ve @prop:ldiff-measure-derivative içinde $g = 0$ olur. $(x, x + h]$ ve $(x - h, x]$ aralıkları $x$'e iyi biçimde büzülür ve $\mu_J$ onlara $J(x + h) - J(x)$ ve $J(x) - J(x - h)$ kütlelerini verir. Dolayısıyla hemen her $x$ için iki tek taraflı fark bölümü de $0$'a yakınsar ve $J'(x) = 0$ olur.
 :::
 
 ::: solution exr:ldiff-vitali-proof

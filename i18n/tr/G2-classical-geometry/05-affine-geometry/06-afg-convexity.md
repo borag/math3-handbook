@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kısımda $\mathcal{A}$, $\mathbb{R}^n$ gibi, $\mathbb{R}$ üzerinde $n$ boyutlu bir afin uzaydır. $P$ ile $Q$ arasındaki doğru parçası, $0 \le t \le 1$ için $(1 - t) P + t Q$ noktalarının kümesidir.
 
-Bir $C$ nokta kümesi, herhangi iki noktası arasındaki doğru parçasını içeriyorsa [dışbükey]{.idx sub="küme"} bir kümedir. Bütün $\lambda_i \ge 0$ olan bir $\sum_i \lambda_i P_i$ afin kombinasyonuna [dışbükey bileşim]{.idx} denir. Daireler, yarı düzlemler ve afin alt uzaylar dışbükeydir ve dışbükey kümelerin kesişimi dışbükeydir.
+Bir $C$ nokta kümesi, herhangi iki noktası arasındaki doğru parçasını içeriyorsa [dışbükey]{.idx sub="küme"} bir kümedir. Bütün $\lambda_i \ge 0$ olan bir $\sum_i \lambda_i P_i$ afin bileşimine [dışbükey bileşim]{.idx} denir. Daireler, yarı düzlemler ve afin alt uzaylar dışbükeydir ve dışbükey kümelerin kesişimi dışbükeydir.
 
 ::: proposition prop:afg-convex-combinations (Dışbükey kümeler ve bileşimler)
 Dışbükey bir küme, noktalarının her dışbükey bileşimini içerir.

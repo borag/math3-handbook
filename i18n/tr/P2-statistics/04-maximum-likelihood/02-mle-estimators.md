@@ -11,7 +11,7 @@ Olabilirlik fonksiyonu, parametrenin değerlerini verileri ne kadar iyi açıkla
 ## Tanım
 
 ::: definition def:mle-mle (En çok olabilirlik kestiricisi)
-$L_n$, parametre uzayı $\Theta$ olan bir modelin olabilirlik fonksiyonu olsun. Şu koşulu sağlayan bir $\hat\theta \in \Theta$ değerine bir **en çok olabilirlik tahmini** denir:
+$L_n$, parametre uzayı $\Theta$ olan bir modelin olabilirlik fonksiyonu olsun. Şu koşulu sağlayan bir $\hat\theta \in \Theta$ değerine bir **en çok olabilirlik kestirimi** denir:
 $$ L_n(\hat\theta) = \sup_{\theta \in \Theta} L_n(\theta) . $$
 Böyle bir değer her olası örneklem için varsa ve sabit bir $\hat\theta = t(x)$ kuralıyla seçiliyorsa, $\hat\theta_n = t(X)$ [[estimator|kestiricisine]] $\theta$'nın bir **en çok olabilirlik kestiricisi** (maximum likelihood estimator) ya da kısaca MLE denir.
 :::

@@ -58,14 +58,14 @@ Bu ifade $y^{\mathsf T} S y$'ye eşittir. $(x, y)$ vektörü 0 değildir, bu yü
 
 $k = 1$ için teorem, [[cholesky-factorization|Cholesky ayrışımının]] varlığını yeniden verir (@thm:cholesky): $a_{11}$ pivotu pozitiftir, Schur tümleyeni pozitif tanımlıdır ve gerisini tümevarım yapar. Yani pivotlamasız yok etme, pozitif tanımlı bir matris üzerinde asla başarısız olmaz ve her pivot pozitiftir. `TestSchur` testi bunu mertebesi 12 olan rastgele pozitif tanımlı matrislerde her $k$ için kontrol eder.
 
-Aynısı köşegen baskınlık için de geçerlidir. C1, yok etmenin bir adımının satırlara göre kesin köşegen baskınlığı koruduğunu ispatlamıştı (@thm:dls-diagonal-dominance).
+Aynısı köşegen baskınlık için de geçerlidir. C1, yok etmenin bir adımının satırlara göre kesin olarak köşegen baskınlığı koruduğunu ispatlamıştı (@thm:dls-diagonal-dominance).
 
 ::: proposition prop:luc-dominance-kept (Köşegen baskın matrislerin Schur tümleyenleri)
-$A$ satırlara göre [[strictly-diagonally-dominant|kesin köşegen baskın]] ise her $k$ için $A_{11}$ bloğu tersinirdir ve $A_{11}$'in Schur tümleyeni satırlara göre kesin köşegen baskındır. Aynısı sütunlara göre de geçerlidir.
+$A$ satırlara göre [[strictly-diagonally-dominant|kesin olarak köşegen baskın]] ise her $k$ için $A_{11}$ bloğu tersinirdir ve $A_{11}$'in Schur tümleyeni satırlara göre kesin olarak köşegen baskındır. Aynısı sütunlara göre de geçerlidir.
 :::
 
 ::: proof
-@thm:dls-diagonal-dominance gereğince pivotlamasız yok etme, sıfırdan farklı pivotlarla $k$ adım çalışır ve her etkin blok satırlara göre kesin köşegen baskındır. @prop:luc-schur-det içindeki 3. maddeye göre $A_{11}$ tersinirdir ve $k$ adımdan sonra etkin blok $S$'dir. Sütunlar için bunu $A^{\mathsf T}$'ye uygulayın: $A^{\mathsf T}$ içinde $A_{11}^{\mathsf T}$'in Schur tümleyeni $A_{22}^{\mathsf T} - A_{12}^{\mathsf T} A_{11}^{-\mathsf T} A_{21}^{\mathsf T} = S^{\mathsf T}$'dir.
+@thm:dls-diagonal-dominance gereğince pivotlamasız yok etme, sıfırdan farklı pivotlarla $k$ adım çalışır ve her etkin blok satırlara göre kesin olarak köşegen baskındır. @prop:luc-schur-det içindeki 3. maddeye göre $A_{11}$ tersinirdir ve $k$ adımdan sonra etkin blok $S$'dir. Sütunlar için bunu $A^{\mathsf T}$'ye uygulayın: $A^{\mathsf T}$ içinde $A_{11}^{\mathsf T}$'in Schur tümleyeni $A_{22}^{\mathsf T} - A_{12}^{\mathsf T} A_{11}^{-\mathsf T} A_{21}^{\mathsf T} = S^{\mathsf T}$'dir.
 :::
 
 @sec:spm-nested-dissection içindeki çok cepheli yöntem Schur tümleyenlerini bir ağaçta yukarı doğru iletir, bölge ayrıştırma yöntemi ise ara yüzlerde bir Schur tümleyeni sistemini çözer.

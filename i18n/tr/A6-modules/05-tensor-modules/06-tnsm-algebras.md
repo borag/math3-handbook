@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Değişmeli bir halka üzerinde cebirler
 
 ::: definition def:tnsm-algebra (Değişmeli bir halka üzerinde cebir)
-$R$ değişmeli bir halka olsun. Görüntüsü $A$'nın merkezinde bulunan, yani her $r \in R$ ve $a \in A$ için $\iota(r)a = a\iota(r)$ koşulunu sağlayan bir $\iota : R \to A$ halka homomorfizmasıyla birlikte verilen bir $A$ halkasına **halka üzerinde cebir** (algebra over a ring), açıkça $R$ üzerinde bir cebir ya da kısaca bir $R$-cebiri ($R$-algebra) denir. $R$-cebirlerinin bir $A \to B$ homomorfizması, her $r$ için $f(\iota_A(r)) = \iota_B(r)$ olan bir $f$ halka homomorfizmasıdır.
+$R$ değişmeli bir halka olsun. Görüntüsü $A$'nın merkezinde bulunan, yani her $r \in R$ ve $a \in A$ için $\iota(r)a = a\iota(r)$ koşulunu sağlayan bir $\iota : R \to A$ halka homomorfizmasıyla birlikte verilen bir $A$ halkasına **halka üzerinde cebir** (algebra over a ring), açıkça $R$ üzerinde bir cebir ya da kısaca bir **$R$-cebiri** ($R$-algebra) denir. $R$-cebirlerinin bir $A \to B$ homomorfizması, her $r$ için $f(\iota_A(r)) = \iota_B(r)$ olan bir $f$ halka homomorfizmasıdır.
 :::
 
 $A$ bir $R$-cebiri ise $ra = \iota(r)a$ ile $A$ bir $R$-modüldür ve $\iota(r)$ merkezde olduğu için çarpımı $R$-çift doğrusaldır. Tersine, birleşmeli çift doğrusal bir çarpımı ve bir $1$ birimi olan bir $R$-modül, $\iota(r) = r1$ ile bir $R$-cebiridir.

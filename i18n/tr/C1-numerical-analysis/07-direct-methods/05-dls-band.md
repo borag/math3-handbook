@@ -76,25 +76,25 @@ Sınırda büyüme çarpanı yoktur, bu yüzden Cholesky her pozitif tanımlı m
 
 ## Köşegen baskınlık
 
-::: definition def:dls-diagonally-dominant (Kesin köşegen baskın)
-Kare bir $A$ matrisi, her $i$ için $\lvert a_{ii} \rvert > \sum_{j \ne i} \lvert a_{ij} \rvert$ ise satırlara göre **kesin köşegen baskın** (strictly diagonally dominant) olarak adlandırılır. $A^{\mathsf T}$ satırlara göre kesin köşegen baskınsa $A$, sütunlara göre kesin köşegen baskındır.
+::: definition def:dls-diagonally-dominant (Kesin olarak köşegen baskın)
+Kare bir $A$ matrisi, her $i$ için $\lvert a_{ii} \rvert > \sum_{j \ne i} \lvert a_{ij} \rvert$ ise satırlara göre **kesin olarak köşegen baskın** (strictly diagonally dominant) olarak adlandırılır. $A^{\mathsf T}$ satırlara göre kesin olarak köşegen baskınsa $A$, sütunlara göre kesin olarak köşegen baskındır.
 :::
 
-Örnek: spline matrisinin köşegen elemanı $2(h_{i - 1} + h_i)$, köşegen dışı toplamı $h_{i - 1} + h_i$ olduğundan matris satırlara göre kesin köşegen baskındır. Satırları $(-1, 2, -1)$ olan ikinci fark matrisi öyle değildir: iç satırlarda eşitlik vardır. Bunun yerine pozitif tanımlıdır.
+Örnek: spline matrisinin köşegen elemanı $2(h_{i - 1} + h_i)$, köşegen dışı toplamı $h_{i - 1} + h_i$ olduğundan matris satırlara göre kesin olarak köşegen baskındır. Satırları $(-1, 2, -1)$ olan ikinci fark matrisi öyle değildir: iç satırlarda eşitlik vardır. Bunun yerine pozitif tanımlıdır.
 
 ::: theorem thm:dls-diagonal-dominance (Köşegen baskın matrislerde yok etme)
-$A$ satırlara göre kesin köşegen baskın olsun. O zaman pivotsuz yok etme sonuna kadar çalışır, kalan her blok satırlara göre kesin köşegen baskındır ve büyüme çarpanı $\rho_n \le 2$ koşulunu sağlar.
+$A$ satırlara göre kesin olarak köşegen baskın olsun. O zaman pivotsuz yok etme sonuna kadar çalışır, kalan her blok satırlara göre kesin olarak köşegen baskındır ve büyüme çarpanı $\rho_n \le 2$ koşulunu sağlar.
 :::
 
 ::: proof
 İlk adımı ele alalım. Diğerleri, kalan blok üzerinde aynı adımdır. $\lvert a_{11} \rvert > \sum_{j \ge 2} \lvert a_{1j} \rvert \ge 0$ olduğundan pivot sıfır değildir. Yeni elemanlar $i, j \ge 2$ için $a'_{ij} = a_{ij} - a_{i1} a_{1j} / a_{11}$ biçimindedir. $i \ge 2$ olan bir satır için şu eşitsizlikler geçerlidir:
 $$ \sum_{j \ge 2, \, j \ne i} \lvert a'_{ij} \rvert \le \sum_{j \ge 2, \, j \ne i} \lvert a_{ij} \rvert + \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \sum_{j \ge 2, \, j \ne i} \lvert a_{1j} \rvert , \qquad \lvert a'_{ii} \rvert \ge \lvert a_{ii} \rvert - \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \lvert a_{1i} \rvert . $$
-Çıkaralım: $\lvert a'_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a'_{ij} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a_{ij} \rvert - \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \sum_{j \ge 2} \lvert a_{1j} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ne i} \lvert a_{ij} \rvert > 0$. Burada $\sum_{j \ge 2} \lvert a_{1j} \rvert \le \lvert a_{11} \rvert$ eşitsizliğini kullandık. Böylece kalan blok satırlara göre kesin köşegen baskındır ve tümevarımla her pivot sıfırdan farklıdır.
+Çıkaralım: $\lvert a'_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a'_{ij} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a_{ij} \rvert - \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \sum_{j \ge 2} \lvert a_{1j} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ne i} \lvert a_{ij} \rvert > 0$. Burada $\sum_{j \ge 2} \lvert a_{1j} \rvert \le \lvert a_{11} \rvert$ eşitsizliğini kullandık. Böylece kalan blok satırlara göre kesin olarak köşegen baskındır ve tümevarımla her pivot sıfırdan farklıdır.
 
 Büyüme için, $j = i$ terimi çıkarılmadan aynı kestirim $\sum_{j \ge 2} \lvert a'_{ij} \rvert \le \sum_{j \ge 2} \lvert a_{ij} \rvert + \lvert a_{i1} \rvert = \sum_{j} \lvert a_{ij} \rvert$ verir. Yani bir satırdaki mutlak değerlerin toplamı yok etme boyunca hiç artmaz ve her ara matrisin $i$. satırındaki her eleman en çok $\sum_j \lvert a_{ij} \rvert < 2 \lvert a_{ii} \rvert \le 2 \max \lvert a_{ij} \rvert$ olur. Buradan $\rho_n \le 2$ çıkar.
 :::
 
-@thm:dls-wilkinson ve @cor:dls-normwise gereğince, pivotsuz yok etme bu durumda geriye doğru kararlıdır. Sütunlara göre kesin köşegen baskın bir matris için kısmi pivotlama hiç satır değiştirmez (@exr:dls-dominance-columns) ve yine $\rho_n \le 2$ olur.
+@thm:dls-wilkinson ve @cor:dls-normwise gereğince, pivotsuz yok etme bu durumda geriye doğru kararlıdır. Sütunlara göre kesin olarak köşegen baskın bir matris için kısmi pivotlama hiç satır değiştirmez (@exr:dls-dominance-columns) ve yine $\rho_n \le 2$ olur.
 
 ## Thomas algoritması
 
@@ -126,7 +126,7 @@ for i := n - 2; i >= 0; i-- { // back substitution, Ux = y
 }
 ```
 
-@thm:dls-diagonal-dominance gereğince bu bağıntılar, @prop:itp-spline-system önermesindeki spline sistemi için ve kesin köşegen baskın her üç köşegenli matris için güvenlidir. Pozitif tanımlı üç köşegenli matrisler için de güvenlidir, çünkü pozitif tanımlı bir matriste pivotsuz yok etmede $\rho_n \le 1$ olur (@exr:dls-cholesky-positive).
+@thm:dls-diagonal-dominance gereğince bu bağıntılar, @prop:itp-spline-system önermesindeki spline sistemi için ve kesin olarak köşegen baskın her üç köşegenli matris için güvenlidir. Pozitif tanımlı üç köşegenli matrisler için de güvenlidir, çünkü pozitif tanımlı bir matriste pivotsuz yok etmede $\rho_n \le 1$ olur (@exr:dls-cholesky-positive).
 
 Karşı örnek: $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ için Thomas algoritması $u_1 = 0$ ile bölme yapar, oysa matris bir permütasyondur. Genel bir üç köşegenli sistem kısmi pivotlama gerektirir ve o zaman $U$'nun iki üst köşegeni olur.
 
@@ -137,5 +137,5 @@ Bir bant matrisin tersi genel olarak doludur. Satırları $(-1, 2, -1)$ olan ü�
 ::: check chk:dls-band
 1. Üst iki köşegenli bir matrisin alt ve üst bant genişlikleri nedir?
 2. Thomas algoritması $n = 1000$ için kaç flop tutar?
-3. $\begin{pmatrix} 3 & 1 & 1 \\ 1 & 3 & 1 \\ 2 & 0 & 3 \end{pmatrix}$ matrisi satırlara göre kesin köşegen baskın mıdır? Sütunlara göre?
+3. $\begin{pmatrix} 3 & 1 & 1 \\ 1 & 3 & 1 \\ 2 & 0 & 3 \end{pmatrix}$ matrisi satırlara göre kesin olarak köşegen baskın mıdır? Sütunlara göre?
 :::

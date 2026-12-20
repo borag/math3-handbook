@@ -17,12 +17,12 @@ $$ v(Q) = (b_1 - a_1)(b_2 - a_2) \cdots (b_n - a_n) . $$
 
 $\mathbb{R}^2$ içinde hacim alandır. $\mathbb{R}^1$ içinde bir kutu kapalı bir aralıktır ve hacmi onun uzunluğudur. Bir kutu kapalı ve sınırlıdır, bu yüzden @thm:heine-borel gereğince kompakttır.
 
-## Bir kutunun bölüntüleri
+## Bir kutu bölüntüleri
 
 Bir kutuyu daha küçük kutulara ayırmak için, @def:ri-partition tanımındaki gibi her kenarı aralıklara ayırın.
 
-::: definition def:box-partition (Kutunun bölüntüsü)
-$Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ bir kutu olsun. $Q$ kutusunun bir bölüntüsü, yani bir **kutunun bölüntüsü** (partition of a box), her $P_i$ bileşeni $[a_i, b_i]$ aralığının bir bölüntüsü olan bir $P = (P_1, \dots, P_n)$ listesidir. $P_i$, $[a_i, b_i]$ aralığını $I_{i,1}, \dots, I_{i,k_i}$ aralıklarına ayırıyorsa, $P$ bölüntüsünün alt kutuları
+::: definition def:box-partition (Kutu bölüntüsü)
+$Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ bir kutu olsun. $Q$ kutusunun bir bölüntüsü, yani bir **kutu bölüntüsü** (partition of a box), her $P_i$ bileşeni $[a_i, b_i]$ aralığının bir bölüntüsü olan bir $P = (P_1, \dots, P_n)$ listesidir. $P_i$, $[a_i, b_i]$ aralığını $I_{i,1}, \dots, I_{i,k_i}$ aralıklarına ayırıyorsa, $P$ bölüntüsünün alt kutuları
 $$ R = I_{1,j_1} \times I_{2,j_2} \times \dots \times I_{n,j_n} , $$
 kutularıdır. Her $j_1, \dots, j_n$ indis seçimi için bir alt kutu vardır. Her $P'_i$, $P_i$ bölüntüsünün bütün noktalarını içeriyorsa, $Q$ kutusunun bir $P'$ bölüntüsü $P$ bölüntüsünün bir inceltmesidir.
 :::

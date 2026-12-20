@@ -12,7 +12,7 @@ $f$ fonksiyonunun ortalamasını $x$ çevresindeki küçük bir pencere üzerind
 Solda: $[0, 1)$ üzerinde $f = 1$, $[1, 1.5]$ üzerinde $f = 2$ ve başka yerde $f = 0$ olan basamak fonksiyonu $f$ (mürekkep rengi) ve $(x - r, x + r)$ pencereleri üzerindeki $A_r f$ ortalamaları: $r = 0.3$ için gri, $r = 0.05$ için vurgu rengi. Sağda: bütün bu ortalamaların en büyüğü olan $Mf$ maksimal fonksiyonu (vurgu rengi) ve mürekkep renginde $f$. Basamaklardan uzakta $Mf(x)$, $\frac{1}{|x|}$ gibi azalır ve integrallenebilir değildir.
 :::
 
-$\mathbb{R}^n$ içinde yuvarlar üzerinden ortalama alırız (@sec:ldiff-averages). Vitali'nin bir örtü lemması, sonlu bir aileden ayrık yuvarlar seçer (@sec:ldiff-vitali-lemma). Bu lemma Hardy ve Littlewood'un maksimal eşitsizliğini verir (@sec:ldiff-maximal). Onunla birlikte Lebesgue türev teoremi ve yoğunluk teoremi elde edilir (@sec:ldiff-theorem). Yuvarlar, dyadik aralıklar gibi düzgünce büzülen kümelerle değiştirilebilir (@sec:ldiff-nicely). Doğru üzerinde teorem, Lebesgue integrali için analizin temel teoremini ve mutlak sürekli fonksiyonları verir (@sec:ldiff-ftc). Son olarak her artan fonksiyon hemen her yerde türevlenebilirdir (@sec:ldiff-monotone).
+$\mathbb{R}^n$ içinde yuvarlar üzerinden ortalama alırız (@sec:ldiff-averages). Vitali'nin bir örtü lemması, sonlu bir aileden ayrık yuvarlar seçer (@sec:ldiff-vitali-lemma). Bu lemma Hardy ve Littlewood'un maksimal eşitsizliğini verir (@sec:ldiff-maximal). Onunla birlikte Lebesgue türev teoremi ve yoğunluk teoremi elde edilir (@sec:ldiff-theorem). Yuvarlar, dyadik aralıklar gibi iyi biçimde büzülen kümelerle değiştirilebilir (@sec:ldiff-nicely). Doğru üzerinde teorem, Lebesgue integrali için analizin temel teoremini ve mutlak sürekli fonksiyonları verir (@sec:ldiff-ftc). Son olarak her artan fonksiyon hemen her yerde türevlenebilirdir (@sec:ldiff-monotone).
 
 ## Hedefler
 
@@ -21,7 +21,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - yuvarlar üzerinde ortalamaları ve maksimal fonksiyonları hesaplamak ve $Mf$'nin neden integrallenebilir olmadığını açıklamak;
 - Vitali örtü lemmasını ve maksimal eşitsizliği ispatlamak ve bunları kullanarak türev teoremini ispatlamak;
 - bir fonksiyonun Lebesgue noktalarını ve bir kümenin yoğunluk noktalarını bulmak;
-- düzgünce büzülen kümeler ve yaklaşık birimler üzerinden ortalama almak;
+- iyi biçimde büzülen kümeler ve yaklaşık birimler üzerinden ortalama almak;
 - mutlak sürekli fonksiyonlar için analizin temel teoremini ispatlamak;
 - artan fonksiyonların ve sınırlı değişimli fonksiyonların hemen her yerde türevlenebilir olduğunu ispatlamak.
 

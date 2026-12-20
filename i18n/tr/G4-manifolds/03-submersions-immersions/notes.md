@@ -16,7 +16,7 @@ Hopf, $S^3 \to S^2$ dönüşümünü 1931'de buldu. Amacı, farklı boyutlu kür
 
 ## Buradan nereye
 
-Bölüm 4, Sard teoremini ispatlar: pürüzsüz bir dönüşümün kritik değerleri sıfır ölçümlüdür, bu yüzden hemen her değer regülerdir ve @thm:sie-regular-level-set hemen her seviye kümesine uygulanır. Sonra Whitney gömme teoremini kolay biçimiyle ispatlar: her manifold, bir $\mathbb{R}^N$ içindeki gömülü bir altmanifoldla difeomorftur. Bölüm 6, izdüşümleri batırma olan ve @cor:sie-local-forms içindeki yerel biçime sahip vektör demetlerini kurar. Bölüm 12, @sec:sie-level-sets içindeki matris gruplarının Lie grupları olduğunu gösterir ve $I$ noktasındaki teğet uzayı, yani $O(n)$ için çarpık simetrik matrisleri, Lie cebiri olarak kullanır.
+Bölüm 4, Sard teoremini ispatlar: pürüzsüz bir dönüşümün kritik değerleri sıfır ölçülüdür, bu yüzden hemen her değer regülerdir ve @thm:sie-regular-level-set hemen her seviye kümesine uygulanır. Sonra Whitney gömme teoremini kolay biçimiyle ispatlar: her manifold, bir $\mathbb{R}^N$ içindeki gömülü bir altmanifoldla difeomorftur. Bölüm 6, izdüşümleri batırma olan ve @cor:sie-local-forms içindeki yerel biçime sahip vektör demetlerini kurar. Bölüm 12, @sec:sie-level-sets içindeki matris gruplarının Lie grupları olduğunu gösterir ve $I$ noktasındaki teğet uzayı, yani $O(n)$ için çarpık simetrik matrisleri, Lie cebiri olarak kullanır.
 
 ## Başka kitaplar
 

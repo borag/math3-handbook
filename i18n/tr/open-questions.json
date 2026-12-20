@@ -532,8 +532,9 @@
    "level": "üniversite",
    "subject": "",
    "en": "shrinks-nicely",
-   "current": "düzgünce büzülür",
+   "current": "iyi biçimde büzülür",
    "options": [
+    "iyi biçimde büzülür",
     "düzgünce büzülür",
     "iyi büzülür",
     "düzgün daralır"

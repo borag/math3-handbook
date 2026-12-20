@@ -1,12 +1,12 @@
 ---
-title: Histogramlar ve çekirdek yoğunluk tahminleri
+title: Histogramlar ve çekirdek yoğunluk kestirimleri
 source: content/P2-statistics/01-descriptive-statistics/06-desc-density.md
 source_hash: "0937c890"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$F$'nin bir $f$ yoğunluğu olduğunda, $f$'nin grafiği $F$'nin grafiğinden daha fazlasını gösterir: değerlerin nerede yığıldığını, bir tepe mi iki tepe mi olduğunu, kuyrukların ne kadar hızlı düştüğünü. Ampirik dağılım fonksiyonunun yoğunluğu yoktur, bu yüzden onu düzleştirmemiz gerekir. Bu kısım iki yaygın yolu inceliyor: histogram ve çekirdek yoğunluk tahmini. Her birinde düzleştirme miktarını belirleyen tek bir sayı vardır ve her biri yanlılık ile varyans arasında bir ödünleşim kurar.
+$F$'nin bir $f$ yoğunluğu olduğunda, $f$'nin grafiği $F$'nin grafiğinden daha fazlasını gösterir: değerlerin nerede yığıldığını, bir tepe mi iki tepe mi olduğunu, kuyrukların ne kadar hızlı düştüğünü. Ampirik dağılım fonksiyonunun yoğunluğu yoktur, bu yüzden onu düzleştirmemiz gerekir. Bu kısım iki yaygın yolu inceliyor: histogram ve çekirdek yoğunluk kestirimi. Her birinde düzleştirme miktarını belirleyen tek bir sayı vardır ve her biri yanlılık ile varyans arasında bir ödünleşim kurar.
 
 ## Kestirim olarak histogram
 
@@ -30,8 +30,8 @@ Histogramın iki kusuru daha vardır. Değeri grup aralıklarının başlangıc�
 
 Çekirdek kestirimi, her veri değerine küçük, pürüzsüz bir tümsek koyar ve tümsekleri toplar. Tümsek, bir $h$ genişliğiyle ölçeklenmiş bir $K$ yoğunluğudur; $K$'ye çekirdek denir.
 
-::: definition def:desc-kde (Çekirdek yoğunluk tahmini)
-$K$, $\mathbb{R}$ üzerinde bir olasılık yoğunluğu ve $h > 0$ olsun. Şu fonksiyona $X_1, \ldots, X_n$ örnekleminin $K$ çekirdeği ve $h$ **bant genişliği** (bandwidth) ile **çekirdek yoğunluk tahmini** (kernel density estimate) denir:
+::: definition def:desc-kde (Çekirdek yoğunluk kestirimi)
+$K$, $\mathbb{R}$ üzerinde bir olasılık yoğunluğu ve $h > 0$ olsun. Şu fonksiyona $X_1, \ldots, X_n$ örnekleminin $K$ çekirdeği ve $h$ **bant genişliği** (bandwidth) ile **çekirdek yoğunluk kestirimi** (kernel density estimate) denir:
 $$ \hat{f}_h(x) = \frac{1}{nh} \sum_{i=1}^n K\Bigl( \frac{x - X_i}{h} \Bigr) , \qquad x \in \mathbb{R} . $$
 :::
 
@@ -56,7 +56,7 @@ $n^{-1/5}$'in önündeki en iyi sabit, bilmediğimiz $f''$'ye bağlıdır. Bir p
 $$ h = 0.9 \, \min\Bigl( s, \frac{Q_3 - Q_1}{1.34} \Bigr) \, n^{-1/5} . $$
 Kural, tek tepeli bir dağılım için iyi bir başlangıçtır. İki tepeli bir dağılım için fazla düzleştirir ve değerin yarısını ve iki katını denemek akıllıcadır.
 
-::: algorithm alg:desc-kde (Çekirdek yoğunluk tahmini)
+::: algorithm alg:desc-kde (Çekirdek yoğunluk kestirimi)
 Girdi: $x_1, \ldots, x_n$ verisi, bir $h > 0$ bant genişliği ve $z_1, \ldots, z_m$ noktalarından oluşan bir ızgara. Çıktı: $\hat{f}_h$'nin ızgara noktalarındaki değerleri.
 
 1. $h$ verilmemişse $s$'yi ve çeyrekleri hesaplayın ve $h$'yi Silverman değeri yapın.

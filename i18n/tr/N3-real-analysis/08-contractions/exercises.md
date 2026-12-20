@@ -37,7 +37,7 @@ $4x + y + z = 6$, $x + 5y + 2z = 8$, $x + 2y + 6z = 9$ sistemini ele alın. Çö
 1. Maksimum normu için Jacobi yinelemesinin $L$ sabitini bulun.
 2. $0$'dan başlayarak Jacobi yinelemesinin üç adımını yapın. Önsel sınırı, sonsal sınırı ve gerçek hatayı karşılaştırın.
 3. $0$'dan başlayarak Gauss ve Seidel yönteminin üç adımını yapın. Burada her yeni koordinat sonraki denklemlerde hemen kullanılır.
-4. $A$ satırlara göre kesin köşegen baskın olsun ve Jacobi sabiti $L$ olsun. Gauss ve Seidel yönteminin bir adımının, maksimum normu için $L$ sabitiyle bir büzülme dönüşümü olduğunu gösterin.
+4. $A$ satırlara göre kesin olarak köşegen baskın olsun ve Jacobi sabiti $L$ olsun. Gauss ve Seidel yönteminin bir adımının, maksimum normu için $L$ sabitiyle bir büzülme dönüşümü olduğunu gösterin.
 :::
 
 ::: exercise exr:cmap-a-posteriori {level=2}

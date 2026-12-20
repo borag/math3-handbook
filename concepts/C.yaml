@@ -650,7 +650,7 @@
   term:
     en: strictly diagonally dominant
     vi: chéo trội ngặt
-    tr: kesin köşegen baskın
+    tr: kesin olarak köşegen baskın
   forms:
     en: [diagonally dominant]
     vi: [chéo trội]
@@ -2672,11 +2672,11 @@
   term:
     en: L-smooth
     vi: L-trơn
-    tr: L-düzgün
+    tr: L-pürüzsüz
   forms:
     en: [L-smooth function, L-smooth functions, Lipschitz gradient]
     vi: [hàm L-trơn, các hàm L-trơn, gradient Lipschitz]
-    tr: [L-düzgün fonksiyon]
+    tr: [L-pürüzsüz fonksiyon]
   home: C4/02-convex-functions/04-cvxf-strong-smooth
   prerequisites: [lipschitz-map, gradient]
 - id: descent-lemma

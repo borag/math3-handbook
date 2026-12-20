@@ -43,7 +43,7 @@ Her $i$ için $|a_{ii}| > R_i$ ise $A$ tersinirdir.
 Hiçbir disk $0$ değerini içermez, bu yüzden $0$ bir özdeğer değildir.
 :::
 
-Her $i$ için $|a_{ii}| > R_i$ olan bir matrise kesin köşegen baskın denir. Bu tür matrisler birçok ayrık modelden gelir ve @exr:man-iteration içindeki Jacobi yinelemesi bunlar için yakınsar. `examples/A2/gershgorin` içindeki diskler, satırlar üzerinden tek bir geçişle bulunur:
+Her $i$ için $|a_{ii}| > R_i$ olan bir matrise kesin olarak köşegen baskın denir. Bu tür matrisler birçok ayrık modelden gelir ve @exr:man-iteration içindeki Jacobi yinelemesi bunlar için yakınsar. `examples/A2/gershgorin` içindeki diskler, satırlar üzerinden tek bir geçişle bulunur:
 
 ```go file=examples/A2/gershgorin/gershgorin.go region=discs
 discs := make([]Disc, n)

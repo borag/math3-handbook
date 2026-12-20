@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gauss teoremini basit cisimler için ispatladık. Karşılaştığımız cisimlerin çoğu sonlu sayıda basit cisme kesilebilir, tıpkı Bölüm 13'te düzlem bölgelerini temel bölgelere kestiğimiz gibi (@prop:green-pieces). O zaman teorem bütün cisim için geçerlidir. Her iç yüz iki parçaya aittir ve orada iki dış normal birbirinin tersidir, bu yüzden iç yüzlerden geçen akılar birbirini götürür. Geriye bütün cismin sınırından geçen akı kalır.
+Gauss teoremini temel cisimler için ispatladık. Karşılaştığımız cisimlerin çoğu sonlu sayıda temel cisme kesilebilir, tıpkı Bölüm 13'te düzlem bölgelerini temel bölgelere kestiğimiz gibi (@prop:green-pieces). O zaman teorem bütün cisim için geçerlidir. Her iç yüz iki parçaya aittir ve orada iki dış normal birbirinin tersidir, bu yüzden iç yüzlerden geçen akılar birbirini götürür. Geriye bütün cismin sınırından geçen akı kalır.
 
 ::: theorem thm:gauss-general (Gauss teoremi ya da diverjans teoremi)
 $E \subseteq \mathbb{R}^3$, sınırı $\partial E$ her biri sonlu sayıda regüler yüzey yamasından oluşan sonlu sayıda kapalı yüzeyin birleşimi olan kompakt bir küme olsun ve $\partial E$ üzerinde $\mathbf{n}$ dış normali alınsın. $\mathbf{F}$, $E$'yi içeren bir açık küme üzerinde $C^1$ sınıfından bir vektör alanı olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_{\partial E} \mathbf{F} \cdot \mathbf{n} \, dS = \iiint_E \operatorname{div} \mathbf{F} \, dV . $$ {#eq:sg-gauss-general}
 :::
 
-@eq:sg-gauss-general formülüne **diverjans teoremi** (divergence theorem) ya da Gauss teoremi denir. Bunu bu genellikte ispatlamıyoruz. $E$, yüzler boyunca buluşan basit cisimlere kesilirse ispat, @thm:gauss-elementary eşitliğinin parçalar üzerinden toplanmasıdır. Teoremdeki her $E$ için bir ispat, ya bulunması zor olabilen böyle bir kesimi ya da G4 Manifoldlar cildinin araçlarını gerektirir. Teorem $\mathbb{R}^n$ içinde de, boyutu $n - 1$ olan bir sınırla geçerlidir.
+@eq:sg-gauss-general formülüne **diverjans teoremi** (divergence theorem) ya da Gauss teoremi denir. Bunu bu genellikte ispatlamıyoruz. $E$, yüzler boyunca buluşan temel cisimlere kesilirse ispat, @thm:gauss-elementary eşitliğinin parçalar üzerinden toplanmasıdır. Teoremdeki her $E$ için bir ispat, ya bulunması zor olabilen böyle bir kesimi ya da G4 Manifoldlar cildinin araçlarını gerektirir. Teorem $\mathbb{R}^n$ içinde de, boyutu $n - 1$ olan bir sınırla geçerlidir.
 
 ## Varsayımlar
 

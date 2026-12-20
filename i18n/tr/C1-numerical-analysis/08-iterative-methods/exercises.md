@@ -77,7 +77,7 @@ $h = \frac{1}{100}$ olan model problemi ele alın, yani $n = 99^{2} = 9801$.
 :::
 
 ::: exercise exr:itm-gs-dominant {level=3}
-$A$ satırlara göre kesin köşegen baskın olsun ve $\gamma = \lVert G_J \rVert_\infty < 1$ olsun.
+$A$ satırlara göre kesin olarak köşegen baskın olsun ve $\gamma = \lVert G_J \rVert_\infty < 1$ olsun.
 
 1. $\lVert x \rVert_\infty = 1$ olmak üzere $y = G_{GS} x$ olsun. $y_i$ için denklemi, $b = 0$ alarak @eq:itm-gauss-seidel biçiminde yazın.
 2. $i$ üzerinden tümevarımla $\lvert y_i \rvert \le \gamma$ olduğunu gösterin.

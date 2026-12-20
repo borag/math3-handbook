@@ -52,7 +52,7 @@ Bir $A$ Z-matrisi için aşağıdakiler denktir.
 (3)'ten (1) çıkar. $s$, $A$'nın en büyük köşegen elemanı olsun ve $B = sI - A$ alın. $A$ bir Z-matris olduğundan $B \ge 0$ olur. $Ax > 0$ koşulu $Bx < sx$ demektir ve @lem:cit-nonnegative ile $\rho(B) < s$ elde edilir.
 :::
 
-Kontrol etmesi en kolay olan, 3. maddedeki koşuldur. Köşegeni pozitif ve kesin köşegen baskın bir Z-matris için birlerden oluşan vektör $Ax > 0$ verir (@exr:cit-dominant-m). 5 noktalı matris yalnızca zayıf biçimde baskındır: $A e$ vektörünün iç satırlarındaki eleman 0'dır. Elemanları $\sin(i\pi h) \sin(j\pi h)$ olan $x$ vektörü işe yarar, çünkü @prop:itm-laplacian-eigen ile bu vektör bir özvektördür ve $Ax = (8 \sin^{2}(\pi h/2)) x > 0$ olur.
+Kontrol etmesi en kolay olan, 3. maddedeki koşuldur. Köşegeni pozitif ve kesin olarak köşegen baskın bir Z-matris için birlerden oluşan vektör $Ax > 0$ verir (@exr:cit-dominant-m). 5 noktalı matris yalnızca zayıf biçimde baskındır: $A e$ vektörünün iç satırlarındaki eleman 0'dır. Elemanları $\sin(i\pi h) \sin(j\pi h)$ olan $x$ vektörü işe yarar, çünkü @prop:itm-laplacian-eigen ile bu vektör bir özvektördür ve $Ax = (8 \sin^{2}(\pi h/2)) x > 0$ olur.
 
 Teoremin 2. maddesi bir ayrık maksimum ilkesidir: $Au = f$ ve $f \ge 0$ ise $u \ge 0$ olur. Poisson denklemi için negatif olmayan bir kaynak, negatif olmayan bir çözüm verir.
 

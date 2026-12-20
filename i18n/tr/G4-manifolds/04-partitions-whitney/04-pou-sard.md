@@ -13,7 +13,7 @@ $F \colon M \to N$ pürüzsüz bir dönüşüm olsun. Bu dönüşümün diferans
 N2 ve N3, sıfır ölçülü kümeleri kutularla ya da aralıklarla yapılan sayılabilir örtülerle tanımladı (@rem:mult-measure-zero, @def:leb-measure-zero). Tanımı $\mathbb{R}^n$ içinde hatırlatır ve manifoldlara taşırız.
 
 ::: definition def:pou-measure-zero (Sıfır ölçülü küme)
-Her $\varepsilon > 0$ için $A$ kümesini örten ve $\sum_j \operatorname{vol}(Q_j) < \varepsilon$ olan sayılabilir çoklukta kapalı küp $Q_1, Q_2, \dots$ varsa, $A \subseteq \mathbb{R}^n$ kümesi sıfır ölçülüdür. Pürüzsüz bir $n$-manifold $M$ içindeki bir $A$ alt kümesi, $M$'nin her pürüzsüz haritası $(U, \varphi)$ için $\varphi(A \cap U)$ kümesi $\mathbb{R}^n$ içinde sıfır ölçülü olduğunda $M$ içinde sıfır ölçülüdür. Bu, **manifoldda sıfır ölçümlü** (measure zero in a manifold) olma kavramıdır.
+Her $\varepsilon > 0$ için $A$ kümesini örten ve $\sum_j \operatorname{vol}(Q_j) < \varepsilon$ olan sayılabilir çoklukta kapalı küp $Q_1, Q_2, \dots$ varsa, $A \subseteq \mathbb{R}^n$ kümesi sıfır ölçülüdür. Pürüzsüz bir $n$-manifold $M$ içindeki bir $A$ alt kümesi, $M$'nin her pürüzsüz haritası $(U, \varphi)$ için $\varphi(A \cap U)$ kümesi $\mathbb{R}^n$ içinde sıfır ölçülü olduğunda $M$ içinde sıfır ölçülüdür. Bu, **manifoldda sıfır ölçülü** (measure zero in a manifold) olma kavramıdır.
 :::
 
 Kutular ve küpler aynı sıfır ölçülü kümeleri verir, çünkü bir kutu, toplam hacmi kendi hacmine istediğimiz kadar yakın olan sonlu sayıda küçük küple örtülebilir. Açık ve kapalı küpler de aynı kümeleri verir: her küpü biraz büyütün. $\mathbb{R}^n$ içinde üç olgu tekrar tekrar kullanılır.

@@ -46,12 +46,12 @@ $A$, elemanları $a_{ij}$ olan $n \times n$ bir matris olsun ve $b \in \mathbb{R
 $$ x_i = \frac{1}{a_{ii}} \Big( b_i - \sum_{j \ne i} a_{ij} x_j \Big) . $$
 [Jacobi yinelemesi]{.idx} bütün bilinmeyenlerin eski değerlerini sağ tarafa koyar ve yeni değerleri hesaplar. Matris biçiminde $A = D + R$ yazın, burada $D$, $A$'nın köşegen kısmıdır. O zaman adım $x \mapsto Tx + D^{-1} b$ olur, burada $T = -D^{-1} R$'dir. $T$ matrisinin köşegen dışındaki elemanları $-a_{ij}/a_{ii}$, köşegendeki elemanları $0$'dır.
 
-Her $i$ için $|a_{ii}| > \sum_{j \ne i} |a_{ij}|$ ise $A$ matrisi satırlara göre kesin köşegen baskındır. $\mathbb{R}^n$ üzerindeki maksimum normu için bir matrisin normu, en büyük satır toplamıdır (@ex:nsp-operators). Dolayısıyla şu eşitsizlik geçerlidir:
+Her $i$ için $|a_{ii}| > \sum_{j \ne i} |a_{ij}|$ ise $A$ matrisi satırlara göre kesin olarak köşegen baskındır. $\mathbb{R}^n$ üzerindeki maksimum normu için bir matrisin normu, en büyük satır toplamıdır (@ex:nsp-operators). Dolayısıyla şu eşitsizlik geçerlidir:
 $$ \lVert T \rVert_\infty = \max_i \frac{1}{|a_{ii}|} \sum_{j \ne i} |a_{ij}| < 1 , $$
-Buradan @thm:cmap-banach şunu verir. $A$ satırlara göre kesin köşegen baskınsa $Ax = b$ sisteminin tek bir çözümü vardır. Jacobi yinelemeleri her başlangıçtan bu çözüme yakınsar ve hata sınırlarındaki sabit $L = \lVert T \rVert_\infty$ olur.
+Buradan @thm:cmap-banach şunu verir. $A$ satırlara göre kesin olarak köşegen baskınsa $Ax = b$ sisteminin tek bir çözümü vardır. Jacobi yinelemeleri her başlangıçtan bu çözüme yakınsar ve hata sınırlarındaki sabit $L = \lVert T \rVert_\infty$ olur.
 
 ::: example ex:cmap-jacobi (Bir Jacobi yinelemesi)
-$4x + y = 9$, $2x + 5y = 9$ sistemini alın. Çözümü $(2, 1)$'dir. Matris satırlara göre kesin köşegen baskındır ve $L = \max(\tfrac14, \tfrac25) = \tfrac25$ olur. Adım şu dönüşümdür:
+$4x + y = 9$, $2x + 5y = 9$ sistemini alın. Çözümü $(2, 1)$'dir. Matris satırlara göre kesin olarak köşegen baskındır ve $L = \max(\tfrac14, \tfrac25) = \tfrac25$ olur. Adım şu dönüşümdür:
 $$ (x, y) \mapsto \big( \tfrac14 (9 - y), \ \tfrac15 (9 - 2x) \big) . $$
 $(0, 0)$ noktasından başlayan yinelemeler $(2.25, 1.8)$, $(1.8, 0.9)$, $(2.025, 1.08)$, $(1.98, 0.99)$ ve $(2.0025, 1.008)$ olur. @fig:cmap-jacobi bunları gösteriyor. Son adımın büyüklüğü $0.0225$'tir, bu yüzden sonsal hata sınırı $\tfrac{0.4}{0.6} \cdot 0.0225 = 0.015$ olur. Gerçek hata $0.008$'dir.
 :::
@@ -60,10 +60,10 @@ $(0, 0)$ noktasından başlayan yinelemeler $(2.25, 1.8)$, $(1.8, 0.9)$, $(2.025
 $4x + y = 9$, $2x + 5y = 9$ sisteminin orijinden başlayan Jacobi yinelemeleri. İki doğru, iki denklemin çözüm kümeleridir ve $(2, 1)$ noktasında kesişir. Yinelemeler çözümün karşılıklı taraflarına sıçrar ve çözüme olan uzaklık her adımda en çok $\tfrac25$ çarpanıyla küçülür.
 :::
 
-Yinelemenin her adımı, $R$ ile bir vektörün bir çarpımını gerektirir. Her satırında az sayıda sıfırdan farklı eleman olan büyük bir sistem için bir adım ucuzdur, Gauss yok etmesinden çok daha ucuzdur. Gauss ve Seidel'in yöntemi, her yeni değeri bilinir bilinmez kullanır. O da kesin köşegen baskın matrisler için yakınsar (@exr:cmap-jacobi-practice).
+Yinelemenin her adımı, $R$ ile bir vektörün bir çarpımını gerektirir. Her satırında az sayıda sıfırdan farklı eleman olan büyük bir sistem için bir adım ucuzdur, Gauss yok etmesinden çok daha ucuzdur. Gauss ve Seidel'in yöntemi, her yeni değeri bilinir bilinmez kullanır. O da kesin olarak köşegen baskın matrisler için yakınsar (@exr:cmap-jacobi-practice).
 
 ::: check chk:cmap-linear
 1. Satırları $(0, a)$ ve $(0, 0)$ olan $T$ matrisinin Neumann serisini ve $I - T$'nin tersini bulun. Seri hangi $a$ değerleri için yakınsar?
-2. Satırları $(3, 1, 1)$, $(1, 3, 1)$ ve $(1, 1, 3)$ olan matris satırlara göre kesin köşegen baskın mıdır? Jacobi yinelemesi için $L$ değerini bulun.
+2. Satırları $(3, 1, 1)$, $(1, 3, 1)$ ve $(1, 1, 3)$ olan matris satırlara göre kesin olarak köşegen baskın mıdır? Jacobi yinelemesi için $L$ değerini bulun.
 3. $\lVert T \rVert = \tfrac12$ olsun. $\lVert (I - T)^{-1} - (I + T) \rVert$ için bir sınır bulun.
 :::

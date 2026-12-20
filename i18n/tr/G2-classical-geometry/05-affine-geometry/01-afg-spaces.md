@@ -30,17 +30,17 @@ $P$, $Q$, $R$ noktaları için 2. koşul şunu verir:
 $$ (Q - P) + (R - Q) = R - P . $$
 Bu, [Chasles bağıntısı]{.idx}dır. Bu bağıntıdan $P - Q = -(Q - P)$ çıkar.
 
-## Afin kombinasyonlar
+## Afin bileşimler
 
 Bir $O$ orijini seçmek, $P \mapsto P - O$ ile $\mathcal{A}$'yı $V$'nin bir kopyası yapar. Noktaların bazı ağırlıklı toplamları bu seçime bağlı değildir.
 
-::: definition def:afg-affine-combination (Afin kombinasyon)
-$P_1, \dots, P_k$ noktalar ve $\lambda_1, \dots, \lambda_k \in F$, $\lambda_1 + \dots + \lambda_k = 1$ olsun. Noktaların bu ağırlıklarla **afin kombinasyon**u (affine combination), herhangi bir $O$ noktası için
+::: definition def:afg-affine-combination (Afin bileşim)
+$P_1, \dots, P_k$ noktalar ve $\lambda_1, \dots, \lambda_k \in F$, $\lambda_1 + \dots + \lambda_k = 1$ olsun. Noktaların bu ağırlıklarla **afin bileşim**i (affine combination), herhangi bir $O$ noktası için
 $$ \lambda_1 P_1 + \dots + \lambda_k P_k = O + \lambda_1 (P_1 - O) + \dots + \lambda_k (P_k - O) , $$
 noktasıdır.
 :::
 
-::: proposition prop:afg-combination-origin (Afin kombinasyonlar orijine bağlı değildir)
+::: proposition prop:afg-combination-origin (Afin bileşimler orijine bağlı değildir)
 $\lambda_1 + \dots + \lambda_k = 1$ ise $O + \sum_i \lambda_i (P_i - O)$ noktası her $O$ seçimi için aynıdır. $\lambda_1 + \dots + \lambda_k = 0$ ise $\sum_i \lambda_i (P_i - O)$ vektörü her $O$ seçimi için aynıdır.
 :::
 
@@ -52,10 +52,10 @@ Ağırlıkların toplamı $1$ ise sağ taraf $O' + u + \sum_i \lambda_i (P_i - O
 
 Demek ki ağırlıklarının toplamı $0$ olan noktaların toplamı, $Q - P$ gibi bir vektördür ve onu da $\sum_i \lambda_i P_i$ diye yazarız. Diğer ağırlıklı toplamlar bir orijine ihtiyaç duyar.
 
-$P \ne Q$ olan iki noktanın $(1 - t) P + t Q = P + t (Q - P)$ afin kombinasyonları, @fig:afg-combination içindeki (a) resminde olduğu gibi $PQ$ doğrusunu oluşturur. $t = 1/2$ değeri orta noktayı verir. Üç noktanın $\tfrac13 P + \tfrac13 Q + \tfrac13 R$ afin kombinasyonu, onların [ağırlık merkezi]{.idx}dir.
+$P \ne Q$ olan iki noktanın $(1 - t) P + t Q = P + t (Q - P)$ afin bileşimleri, @fig:afg-combination içindeki (a) resminde olduğu gibi $PQ$ doğrusunu oluşturur. $t = 1/2$ değeri orta noktayı verir. Üç noktanın $\tfrac13 P + \tfrac13 Q + \tfrac13 R$ afin bileşimi, onların [ağırlık merkezi]{.idx}dir.
 
 ::: figure fig:afg-combination {fig=g2-afg-combination}
-Afin kombinasyonlar. (a) $PQ$ doğrusu üzerindeki $(1 - t) P + t Q$ noktaları. (b) $X = \tfrac12 P + \tfrac14 Q + \tfrac14 R$ noktasının ağırlıkları pozitiftir ve üçgenin içinde yer alır, $Y = -\tfrac12 P + Q + \tfrac12 R$ ise dışında yer alır.
+Afin bileşimler. (a) $PQ$ doğrusu üzerindeki $(1 - t) P + t Q$ noktaları. (b) $X = \tfrac12 P + \tfrac14 Q + \tfrac14 R$ noktasının ağırlıkları pozitiftir ve üçgenin içinde yer alır, $Y = -\tfrac12 P + Q + \tfrac12 R$ ise dışında yer alır.
 :::
 
 ## Barisentrik koordinatlar
@@ -63,7 +63,7 @@ Afin kombinasyonlar. (a) $PQ$ doğrusu üzerindeki $(1 - t) P + t Q$ noktaları.
 $\mathcal{A}$'nın boyutu $n$ olsun ve $P_0, \dots, P_n$, $P_1 - P_0, \dots, P_n - P_0$ vektörleri $V$'nin bir [[basis]]ı olacak biçimde noktalar olsun. Böyle bir liste bir afin tabandır (@def:afg-affine-independent).
 
 ::: theorem thm:afg-barycentric-unique (Barisentrik koordinatlar)
-$P_0, \dots, P_n$, $\mathcal{A}$'nın bir afin tabanı olsun. Her $X$ noktası, toplamı $1$ olan tek bir $(\lambda_0, \dots, \lambda_n)$ ağırlık listesi için $X = \lambda_0 P_0 + \dots + \lambda_n P_n$ afin kombinasyonudur.
+$P_0, \dots, P_n$, $\mathcal{A}$'nın bir afin tabanı olsun. Her $X$ noktası, toplamı $1$ olan tek bir $(\lambda_0, \dots, \lambda_n)$ ağırlık listesi için $X = \lambda_0 P_0 + \dots + \lambda_n P_n$ afin bileşimidir.
 :::
 
 ::: proof

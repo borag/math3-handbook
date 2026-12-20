@@ -1017,7 +1017,7 @@
   term:
     en: kernel density estimate
     vi: ước lượng mật độ hạt nhân
-    tr: çekirdek yoğunluk tahmini
+    tr: çekirdek yoğunluk kestirimi
   forms:
     en: [kernel density estimates]
   home: P2/01-descriptive-statistics/06-desc-density
@@ -1288,7 +1288,7 @@
     tr: en çok olabilirlik kestiricisi
   forms:
     en: [maximum likelihood estimators, maximum likelihood estimate, maximum likelihood estimates, MLE]
-    tr: [en çok olabilirlik tahmini]
+    tr: [en çok olabilirlik kestirimi]
   home: P2/04-maximum-likelihood/02-mle-estimators
   prerequisites: [likelihood-function, estimator]
 - id: score-function
@@ -1523,7 +1523,7 @@
     tr: en küçük kareler kestiricisi
   forms:
     en: [least squares estimators, least squares estimate, least squares estimates, OLS estimator]
-    tr: [en küçük kareler tahmini]
+    tr: [en küçük kareler kestirimi]
   home: P2/10-least-squares-regression/03-ols-estimator
   prerequisites: [linear-regression-model, estimator, least-squares-solution, normal-equations]
 - id: hat-matrix
@@ -1633,7 +1633,7 @@
     tr: yerine koyma ilkesi
   forms:
     en: [plug-in estimate, plug-in estimates, plug-in estimator]
-    tr: [yerine koyma tahmini]
+    tr: [yerine koyma kestirimi]
   home: P2/09-bootstrap/01-boot-plug-in
   prerequisites: [statistical-functional, empirical-distribution-function, estimator]
 - id: bootstrap
@@ -1991,7 +1991,7 @@
     tr: Bayes kestiricisi
   forms:
     en: [Bayes estimators, Bayes estimate]
-    tr: [Bayes tahmini]
+    tr: [Bayes kestirimi]
   home: P2/07-bayesian-inference/05-conj-decision
   prerequisites: [bayes-risk, posterior-distribution]
   mathlib: ProbabilityTheory.IsBayesEstimator
@@ -2333,10 +2333,10 @@
   term:
     en: estimable function
     vi: hàm ước lượng được
-    tr: tahmin edilebilir fonksiyon
+    tr: kestirilebilir fonksiyon
   forms:
     en: [estimable functions, estimable]
-    tr: [tahmin edilebilir]
+    tr: [kestirilebilir]
   home: P2/12-normal-linear-model/02-nlm-linear-unbiased
   prerequisites: [linear-unbiased-estimator, row-space]
 - id: gauss-markov-theorem

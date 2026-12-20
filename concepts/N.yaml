@@ -1863,7 +1863,7 @@
   term:
     en: partition of a box
     vi: phân hoạch của một hộp
-    tr: kutunun bölüntüsü
+    tr: kutu bölüntüsü
   forms:
     en: [partition of the box, partitions of a box]
     vi: [phân hoạch của hộp, các phân hoạch của một hộp]
@@ -2317,7 +2317,7 @@
   term:
     en: elementary solid
     vi: khối sơ cấp
-    tr: basit cisim
+    tr: temel cisim
   forms:
     en: [elementary solids]
     vi: [các khối sơ cấp]
@@ -2508,6 +2508,7 @@
   forms:
     en: [metrics, distance function]
     vi: [các mêtric, hàm khoảng cách]
+    tr: [metrikler, uzaklık fonksiyonu]
   home: N3/01-metric-spaces/02-ms-metric-spaces
   prerequisites: [absolute-value, function, cartesian-product]
   mathlib: dist
@@ -7073,11 +7074,11 @@
   term:
     en: almost uniform convergence
     vi: hội tụ hầu đều
-    tr: hemen düzgün yakınsaklık
+    tr: hemen hemen düzgün yakınsaklık
   forms:
     en: [converges almost uniformly, almost uniformly]
     vi: [hội tụ hầu đều]
-    tr: [hemen düzgün yakınsar]
+    tr: [hemen hemen düzgün yakınsar]
   home: N6/04-measurable-functions/05-mfn-egorov
   prerequisites: [uniform-convergence, measure-on-sigma-algebra]
 - id: image-measure
@@ -8237,11 +8238,11 @@
   term:
     en: shrinks nicely
     vi: co lại đều
-    tr: düzgünce büzülür
+    tr: iyi biçimde büzülür
   forms:
     en: [shrink nicely, shrinking nicely]
     vi: [co đều]
-    tr: [düzgünce büzülmek, düzgünce büzülen]
+    tr: [iyi biçimde büzülmek, iyi biçimde büzülen]
   home: N6/10-differentiation/05-ldiff-nicely
   prerequisites: [open-ball, lebesgue-measure]
   mathlib: VitaliFamily

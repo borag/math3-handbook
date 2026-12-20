@@ -104,7 +104,7 @@ Adım 1. $x \pm \delta e_i$ köşelerine sahip çapraz politop $S$'nin her nokta
 :::
 
 ::: solution exr:cvxf-cocoercive-proof
-1. $g$, $f$'den doğrusal bir fonksiyon kadar farklıdır, bu yüzden dışbükeydir ve L-düzgündür, ve $\nabla g(z) = \nabla f(z) - \nabla f(x)$ olur; bu $z = x$ noktasında sıfırdır. @thm:cvxf-first-order gereğince $x$, $g$'yi minimize eder.
+1. $g$, $f$'den doğrusal bir fonksiyon kadar farklıdır, bu yüzden dışbükeydir ve L-pürüzsüzdür, ve $\nabla g(z) = \nabla f(z) - \nabla f(x)$ olur; bu $z = x$ noktasında sıfırdır. @thm:cvxf-first-order gereğince $x$, $g$'yi minimize eder.
 2. $g$ için $y$ noktasında @eq:cvxf-sufficient-decrease ile $g(x) \le g\big(y - \frac1L \nabla g(y)\big) \le g(y) - \frac{1}{2L} \lVert \nabla f(y) - \nabla f(x) \rVert^2$ olur. $g(x)$ ve $g(y)$'yi açıp yazın.
 3. $x$ ile $y$'nin yerini değiştirmek $f(y) \le f(x) - \langle \nabla f(y), x - y \rangle - \frac{1}{2L} \lVert \nabla f(x) - \nabla f(y) \rVert^2$ verir. İkisinin toplamı @eq:cvxf-cocoercive eşitsizliğidir.
 :::

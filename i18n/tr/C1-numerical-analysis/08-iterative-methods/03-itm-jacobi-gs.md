@@ -53,7 +53,7 @@ Karşı örnek: $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ matrisi tersinird
 Jacobi ne zaman yakınsar? Kolay bir durum, Bölüm 7'deki [köşegen baskın]{.idx} matrislerdir (@def:dls-diagonally-dominant).
 
 ::: theorem thm:itm-jacobi-dominant (Köşegen baskın matrisler için Jacobi yakınsar)
-$A$ satırlara göre kesin köşegen baskınsa $\lVert G_J \rVert_\infty < 1$ olur ve Jacobi yöntemi her başlangıç için yakınsar; ayrıca $\lVert e_k \rVert_\infty \le \lVert G_J \rVert_\infty^{k} \lVert e_0 \rVert_\infty$ olur.
+$A$ satırlara göre kesin olarak köşegen baskınsa $\lVert G_J \rVert_\infty < 1$ olur ve Jacobi yöntemi her başlangıç için yakınsar; ayrıca $\lVert e_k \rVert_\infty \le \lVert G_J \rVert_\infty^{k} \lVert e_0 \rVert_\infty$ olur.
 :::
 
 ::: proof
@@ -63,7 +63,7 @@ bu kesin baskınlıktan gelir. Sonra $\lVert e_k \rVert_\infty = \lVert G_J^{k} 
 :::
 
 ::: pitfall pit:itm-weak-dominance
-Model problem kesin köşegen baskın değildir. Dört iç komşusu olan bir noktada $\lvert a_{ii} \rvert = 4/h^{2}$, diğer elemanların toplamına eşittir ve teorem yalnızca $\lVert G_J \rVert_\infty = 1$ verir. Jacobi model problemde yakınsar, ama bunu görmek için özdeğerlere ihtiyacımız vardır. Genel olarak pozitif tanımlı matrisler de yardımcı olmaz: Jacobi, simetrik pozitif tanımlı bir matriste ıraksayabilir (@exr:itm-jacobi-spd-diverges).
+Model problem kesin olarak köşegen baskın değildir. Dört iç komşusu olan bir noktada $\lvert a_{ii} \rvert = 4/h^{2}$, diğer elemanların toplamına eşittir ve teorem yalnızca $\lVert G_J \rVert_\infty = 1$ verir. Jacobi model problemde yakınsar, ama bunu görmek için özdeğerlere ihtiyacımız vardır. Genel olarak pozitif tanımlı matrisler de yardımcı olmaz: Jacobi, simetrik pozitif tanımlı bir matriste ıraksayabilir (@exr:itm-jacobi-spd-diverges).
 :::
 
 ## Gauss-Seidel yöntemi

@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - döngüsüz bir çizgenin yollarını saymak ve en uzun yollarını $O(n + m)$ adımda bulmak;
 - güçlü bileşenleri Kosaraju-Sharir algoritmasıyla bulmak ve doğruluğunu ispatlamak, Tarjan algoritmasını çalıştırmak ve bunlarla 2-sağlanabilirliğe karar vermek;
 - negatif yayları olan bir çizgede bir köşeden başlayan en kısa yolları Bellman-Ford algoritmasıyla bulmak ve negatif ağırlıklı bir döngüyü saptamak;
-- bütün en kısa yolları Floyd-Warshall algoritmasıyla ya da Johnson'ın yeniden ağırlıklandırmasıyla, geçişli kapanışı da Warshall algoritmasıyla bulmak;
+- bütün en kısa yolları Floyd-Warshall algoritmasıyla ya da Johnson'ın yeniden ağırlıklandırmasıyla, geçişken kapanışı da Warshall algoritmasıyla bulmak;
 - bir fark kısıtları sistemini çözmek ya da çözümünün olmadığını göstermek.
 
 ## Ön koşullar

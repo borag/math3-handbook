@@ -17,13 +17,13 @@ burada $P$ bir nokta ve $W$, $V$'nin bir alt uzayıdır. $W$ uzayı $S$'nin yön
 $W$ yönü, $Q, R \in S$ için $Q - R$ farklarının kümesidir. $Mx = b$ denkleminin çözümleri, varsa, $F^n$ içinde yönü $\{ x : Mx = 0 \}$ olan bir afin alt uzay oluşturur.
 
 ::: proposition prop:afg-subspace-combinations (Alt uzaylar ve kombinasyonlar)
-Boş olmayan bir $S$ nokta kümesi, ancak ve ancak kendi noktalarından oluşan her sonlu listenin her afin kombinasyonunu içeriyorsa bir afin alt uzaydır.
+Boş olmayan bir $S$ nokta kümesi, ancak ve ancak kendi noktalarından oluşan her sonlu listenin her afin bileşimini içeriyorsa bir afin alt uzaydır.
 :::
 
 ::: proof
-$S = P + W$ ve $X_i = P + w_i$ olsun. $\sum_i \lambda_i = 1$ ise $\sum_i \lambda_i X_i = P + \sum_i \lambda_i w_i$ noktası $S$ içindedir. Tersine, $S$ kendi noktalarının afin kombinasyonlarını içersin, $P \in S$ seçelim ve $W = \{ Q - P : Q \in S \}$ olsun. $Q, R \in S$ ve $t \in F$ için
+$S = P + W$ ve $X_i = P + w_i$ olsun. $\sum_i \lambda_i = 1$ ise $\sum_i \lambda_i X_i = P + \sum_i \lambda_i w_i$ noktası $S$ içindedir. Tersine, $S$ kendi noktalarının afin bileşimlerini içersin, $P \in S$ seçelim ve $W = \{ Q - P : Q \in S \}$ olsun. $Q, R \in S$ ve $t \in F$ için
 $$ (Q - P) + (R - P) = (Q + R - P) - P , \qquad t (Q - P) = \bigl( t Q + (1 - t) P \bigr) - P . $$
-$Q + R - P$ ve $tQ + (1 - t)P$ noktaları $S$'nin noktalarının afin kombinasyonlarıdır, bu yüzden iki vektör de $W$ içindedir. Böylece $W$ bir alt uzaydır ve $S = P + W$ olur.
+$Q + R - P$ ve $tQ + (1 - t)P$ noktaları $S$'nin noktalarının afin bileşimleridir, bu yüzden iki vektör de $W$ içindedir. Böylece $W$ bir alt uzaydır ve $S = P + W$ olur.
 :::
 
 Demek ki afin alt uzayların kesişimi boştur ya da bir afin alt uzaydır.
@@ -46,7 +46,7 @@ Demek ki afin alt uzayların kesişimi boştur ya da bir afin alt uzaydır.
 Boş olmayan bir $X$ nokta kümesinin **afin germe**si (affine span) $\operatorname{aff} X$, $X$'i içeren bütün afin alt uzayların kesişimidir.
 :::
 
-@prop:afg-subspace-combinations gereğince $\operatorname{aff} X$, $X$'in noktalarından oluşan sonlu listelerin afin kombinasyonlarının kümesidir. $X = \{ P_0, \dots, P_k \}$ ise $\operatorname{aff} X = P_0 + \operatorname{span}(P_1 - P_0, \dots, P_k - P_0)$ olur; burada $\operatorname{span}$, A1'deki [[span]] işlemidir.
+@prop:afg-subspace-combinations gereğince $\operatorname{aff} X$, $X$'in noktalarından oluşan sonlu listelerin afin bileşimlerinin kümesidir. $X = \{ P_0, \dots, P_k \}$ ise $\operatorname{aff} X = P_0 + \operatorname{span}(P_1 - P_0, \dots, P_k - P_0)$ olur; burada $\operatorname{span}$, A1'deki [[span]] işlemidir.
 
 ::: definition def:afg-affine-independent (Afin bağımsızlık ve afin tabanlar)
 $P_1 - P_0, \dots, P_k - P_0$ vektörleri doğrusal bağımsız ise $P_0, \dots, P_k$ noktaları **afin bağımsız**dır (affinely independent). $\mathcal{A}$'nın bir **afin taban**ı (affine basis), afin germesi $\mathcal{A}$ olan, afin bağımsız noktaların bir listesidir.

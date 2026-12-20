@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:man-gershgorin
 1. Disklerin merkezleri $4$, $0$ ve $-4$, yarıçapları $1$, $2$ ve $1$'dir. Gerçek ekseni $[3, 5]$, $[-2, 2]$ ve $[-5, -3]$ aralıklarında keserler ve ayrıktırlar. Bu yüzden her biri bir özdeğer içerir ve matris simetrik olduğundan bu özdeğer gerçektir.
-2. Evet. Kesin köşegen baskındır: $3 > 2$, $4 > 3$ ve $2 > 1$.
+2. Evet. Kesin olarak köşegen baskındır: $3 > 2$, $4 > 3$ ve $2 > 1$.
 3. $\kappa_2(V) = 1$ ile @prop:man-bauer-fike gereğince her özdeğerin $1$, $2$ ya da $3$'e uzaklığı en çok $0.1$'dir. Üç disk ayrıktır ve $A + tE$ için @thm:man-gershgorin ispatındaki akıl yürütme her birine bir özdeğer yerleştirir.
 :::
 

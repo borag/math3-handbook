@@ -1,5 +1,5 @@
 ---
-title: Kutu ve basit cisimler için Gauss teoremi
+title: Kutu ve temel cisimler için Gauss teoremi
 source: content/N2-multivariable-calculus/15-stokes-gauss/04-sg-gauss-box.md
 source_hash: "0582637d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -38,24 +38,24 @@ Aynı ispat, $\mathbb{R}^n$ içindeki $2n$ yüzlü bir kutu için de geçerlidir
 
 Şimdi @eq:sg-div-limit eşitliğini ispatlayalım. $Q_h$, merkezi $\mathbf{p}$ olan ve kenarı $h$ olan küp olsun. @thm:gauss-box gereğince $Q_h$'den dışarı akı $\iiint_{Q_h} \operatorname{div} \mathbf{F} \, dV$'dir. $\varepsilon > 0$ olsun. Diverjans süreklidir, bu yüzden $h$ küçükken $Q_h$ üzerinde $\operatorname{div} \mathbf{F}(\mathbf{p})$'den $\varepsilon$'dan az farklıdır. O zaman akı, $h^3 \operatorname{div} \mathbf{F}(\mathbf{p})$'den en çok $h^3 \varepsilon$ kadar farklıdır. Bu, @eq:sg-div-limit eşitliğidir.
 
-## Basit cisimler
+## Temel cisimler
 
 İki grafik arasındaki bir cisim, @def:elementary-region içindeki temel bölgenin uzaydaki benzeridir. Gauss teoremi için böyle bir betimleme üç yönün her birinde gerekir.
 
-::: definition def:elementary-solid (Basit cisim)
-Üç koordinatın her biri için aşağıdaki biçimde olan bir $E \subseteq \mathbb{R}^3$ kümesine **basit cisim** (elementary solid) denir. $z$ koordinatı için bu biçim şudur:
+::: definition def:elementary-solid (Temel cisim)
+Üç koordinatın her biri için aşağıdaki biçimde olan bir $E \subseteq \mathbb{R}^3$ kümesine **temel cisim** (elementary solid) denir. $z$ koordinatı için bu biçim şudur:
 $$ E = \{ (x, y, z) : (x, y) \in D, \ \varphi(x, y) \le z \le \psi(x, y) \} , $$
 burada $D$, $xy$-düzleminin bir temel bölgesidir ve $\varphi \le \psi$, $D$ üzerinde sürekli, $D$'nin içinde $C^1$ sınıfından fonksiyonlardır. $x$ ve $y$ koordinatları için de harflerin rolleri değiştirilerek aynısı geçerlidir. Ayrıca $E$'nin sınırı sonlu sayıda regüler yüzey yamasından oluşur.
 :::
 
-Kutular, dört yüzlüler, yuvarlar ve dolu silindirler basit cisimlerdir. $a$ yarıçaplı yuvar için $D$ bölgesi $a$ yarıçaplı dairedir ve $\psi = -\varphi = \sqrt{a^2 - x^2 - y^2}$'dir. Bu fonksiyonun $x^2 + y^2 = a^2$ çemberinde türevi yoktur ve tanımın türevi yalnızca $D$'nin içinde istemesinin nedeni budur. Dolu bir koni basit cisim değildir, çünkü ucu $D$'nin içinde bir noktadır ve orada $\varphi$'nin türevi yoktur. Basit bir cismin sınırının üç parçası vardır; @fig:sg-gauss-elementary içindeki resme bakın. Bunlar üst yüz, yani $\psi$'nin grafiği; alt yüz, yani $\varphi$'nin grafiği; ve yan duvardır. Yan duvar, $(x, y)$'nin $\partial D$ üzerinde ve $\varphi \le z \le \psi$ olduğu $(x, y, z)$ noktalarının kümesidir. Yan duvar düşeydir ve boş olabilir.
+Kutular, dört yüzlüler, yuvarlar ve dolu silindirler temel cisimlerdir. $a$ yarıçaplı yuvar için $D$ bölgesi $a$ yarıçaplı dairedir ve $\psi = -\varphi = \sqrt{a^2 - x^2 - y^2}$'dir. Bu fonksiyonun $x^2 + y^2 = a^2$ çemberinde türevi yoktur ve tanımın türevi yalnızca $D$'nin içinde istemesinin nedeni budur. Dolu bir koni temel cisim değildir, çünkü ucu $D$'nin içinde bir noktadır ve orada $\varphi$'nin türevi yoktur. Basit bir cismin sınırının üç parçası vardır; @fig:sg-gauss-elementary içindeki resme bakın. Bunlar üst yüz, yani $\psi$'nin grafiği; alt yüz, yani $\varphi$'nin grafiği; ve yan duvardır. Yan duvar, $(x, y)$'nin $\partial D$ üzerinde ve $\varphi \le z \le \psi$ olduğu $(x, y, z)$ noktalarının kümesidir. Yan duvar düşeydir ve boş olabilir.
 
 ::: figure fig:sg-gauss-elementary {fig=n2-gauss-elementary width=0.75}
 $xy$-düzleminin bir $D$ dairesi üzerinde, aşağıda $\varphi$'nin grafiği ile yukarıda $\psi$'nin grafiği arasında kalan bir cisim. Dış normal üstte yukarı, altta aşağı, düşey yan duvarda yana doğrudur. Düşey bir doğru parçası cisme alttan girer, üstten çıkar.
 :::
 
-::: theorem thm:gauss-elementary (Basit cisim için Gauss teoremi)
-$E$ bir basit cisim olsun ve $\mathbf{F}$, $E$'yi içeren bir açık küme üzerinde $C^1$ sınıfından bir vektör alanı olsun. O zaman şu eşitlik geçerlidir:
+::: theorem thm:gauss-elementary (Temel cisim için Gauss teoremi)
+$E$ bir temel cisim olsun ve $\mathbf{F}$, $E$'yi içeren bir açık küme üzerinde $C^1$ sınıfından bir vektör alanı olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_{\partial E} \mathbf{F} \cdot d\mathbf{S} = \iiint_E \operatorname{div} \mathbf{F} \, dV , $$ {#eq:sg-gauss}
 burada $\partial E$ üzerinde dış normal alınır.
 :::

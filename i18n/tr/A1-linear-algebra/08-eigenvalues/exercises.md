@@ -118,7 +118,7 @@ $G = \begin{bmatrix} 0.95 & 0.05 \\ 0.05 & 0.95 \end{bmatrix}$ olsun; özdeğerl
 
 1. $\mathbf{v} \neq \mathbf{0}$ için $A\mathbf{v} = \lambda\mathbf{v}$ olsun ve $v_i$, $\mathbf{v}$'nin mutlak değeri en büyük olan elemanı olsun. $A\mathbf{v} = \lambda\mathbf{v}$ eşitliğinin $i$. satırını kullanarak $|\lambda - a_{ii}| \le R_i$ olduğunu ispatlayın. Böylece her özdeğer $D_1, \dots, D_n$ dairelerinden birinin içindedir.
 2. $\begin{bmatrix} 10 & 1 & 0 \\ 1 & 5 & 1 \\ 0 & 1 & 1 \end{bmatrix}$ matrisi için daireleri çizin. Özdeğerler hakkında ne söylüyorlar? Kuvvet yöntemi ve ters yineleme ile yapılan bir hesapla karşılaştırın.
-3. Her $i$ için $|a_{ii}| > R_i$ ise matris kesin köşegen baskın (strictly diagonally dominant) bir matristir. Böyle bir matrisin tersinir olduğunu ispatlayın.
+3. Her $i$ için $|a_{ii}| > R_i$ ise matris kesin olarak köşegen baskın (strictly diagonally dominant) bir matristir. Böyle bir matrisin tersinir olduğunu ispatlayın.
 :::
 
 ::: exercise exr:eig-ab-ba {level=4 source=hornjohnson2013}

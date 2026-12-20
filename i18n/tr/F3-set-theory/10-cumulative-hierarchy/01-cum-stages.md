@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölüm 1, kalıtsal sonlu kümeleri $H_0 \subseteq H_1 \subseteq \dots$ aşamalarıyla kurdu. Her aşama, bir öncekinin kuvvet kümesiydi. Şimdi aşamaları $\omega$'nın ötesine taşıyoruz. Bir limitte, önceki bütün aşamaların birleşimini alırız.
 
 ::: definition def:cum-stage (Kümülatif hiyerarşinin aşaması)
-Her ordinal $\alpha$ için bir tane olmak üzere *aşama*lar (stage) $V_\alpha$, sonlu ötesi özyinelemeyle tanımlanır:
+Her ordinal $\alpha$ için bir tane olmak üzere **aşama**lar (stage) $V_\alpha$, sonlu ötesi özyinelemeyle tanımlanır:
 $$
 V_0 = \emptyset, \qquad V_{\alpha + 1} = \mathcal{P}(V_\alpha), \qquad V_\lambda = \bigcup_{\alpha < \lambda} V_\alpha \text{, şu limit ordinaller için: } \lambda .
 $$ {#eq:cum-stages}

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir [[linear-map]] vektörlerin toplamlarını korur, bir afin dönüşüm ise noktaların afin kombinasyonlarını korur. Bu kısımda $\mathcal{A}$ ve $\mathcal{B}$, aynı $F$ cismi üzerindeki $V$ ve $V'$ vektör uzayları üzerinde birer afin uzaydır.
+Bir [[linear-map]] vektörlerin toplamlarını korur, bir afin dönüşüm ise noktaların afin bileşimlerini korur. Bu kısımda $\mathcal{A}$ ve $\mathcal{B}$, aynı $F$ cismi üzerindeki $V$ ve $V'$ vektör uzayları üzerinde birer afin uzaydır.
 
 ::: definition def:afg-affine-map (Afin dönüşüm)
 Bir $f \colon \mathcal{A} \to \mathcal{B}$ dönüşümü için, her $P$ noktası ve her $v \in V$ için
@@ -16,7 +16,7 @@ olacak biçimde bir $L \colon V \to V'$ doğrusal dönüşümü varsa $f$'ye **a
 
 Koşul, $f(Q) - f(P) = L(Q - P)$ demektir. $F^n \to F^m$ afin dönüşümleri, $m \times n$ türünde bir $M$ matrisi ve $t = f(0)$ ile $x \mapsto Mx + t$ biçimindeki dönüşümlerdir. Bunlar, homojen koordinatlarda @prop:affine-matrix ile verilen matrislerdir. $\tau_v(P) = P + v$ ötelemesi, doğrusal kısmı $I$ olan bir afin dönüşümdür.
 
-::: proposition prop:afg-map-combinations (Afin dönüşümler afin kombinasyonları korur)
+::: proposition prop:afg-map-combinations (Afin dönüşümler afin bileşimleri korur)
 Bir $f \colon \mathcal{A} \to \mathcal{B}$ dönüşümü ancak ve ancak bütün $P_i$ noktaları ve $\lambda_1 + \dots + \lambda_k = 1$ olan bütün ağırlıklar için
 $$ f(\lambda_1 P_1 + \dots + \lambda_k P_k) = \lambda_1 f(P_1) + \dots + \lambda_k f(P_k) $$
 eşitliği sağlanıyorsa afindir.
@@ -25,7 +25,7 @@ eşitliği sağlanıyorsa afindir.
 ::: proof
 $f$ afin olsun. Orijin olarak $P_1$ alınırsa $\sum_i \lambda_i P_i$ noktası $P_1 + \sum_i \lambda_i (P_i - P_1)$ olur ve $f$ onu $f(P_1) + \sum_i \lambda_i L(P_i - P_1) = f(P_1) + \sum_i \lambda_i \bigl(f(P_i) - f(P_1)\bigr)$ noktasına gönderir. Bu nokta $\sum_i \lambda_i f(P_i)$'dir.
 
-Tersine, $f$ afin kombinasyonları korusun. Bir $O$ noktası seçin ve $L(v) = f(O + v) - f(O)$ olsun. $O + tv$ noktası $(1 - t) O + t (O + v)$ olduğundan $f(O + tv) = (1 - t) f(O) + t f(O + v)$ ve $L(tv) = t L(v)$ bulunur. $O + u + v$ noktası, $1$, $1$, $-1$ ağırlıklarıyla $(O + u) + (O + v) - O$ olduğundan $L(u + v) = L(u) + L(v)$ olur. Demek ki $L$ doğrusaldır. Son olarak $f(P + v) = f(O + (P - O) + v) = f(O) + L(P - O) + L(v) = f(P) + L(v)$.
+Tersine, $f$ afin bileşimleri korusun. Bir $O$ noktası seçin ve $L(v) = f(O + v) - f(O)$ olsun. $O + tv$ noktası $(1 - t) O + t (O + v)$ olduğundan $f(O + tv) = (1 - t) f(O) + t f(O + v)$ ve $L(tv) = t L(v)$ bulunur. $O + u + v$ noktası, $1$, $1$, $-1$ ağırlıklarıyla $(O + u) + (O + v) - O$ olduğundan $L(u + v) = L(u) + L(v)$ olur. Demek ki $L$ doğrusaldır. Son olarak $f(P + v) = f(O + (P - O) + v) = f(O) + L(P - O) + L(v) = f(P) + L(v)$.
 :::
 
 Demek ki bir afin dönüşüm bir doğruyu bir doğruya ya da bir noktaya gönderir, orta noktaları ve barisentrik koordinatları korur, $P + W$ kümesini $f(P) + L(W)$ kümesine gönderir. Bu da paralel alt uzayları paralel tutar.
@@ -50,7 +50,7 @@ $(1, 1) = -P_0 + P_1 + P_2$ noktası $-Q_0 + Q_1 + Q_2 = (4, 5)$ noktasına gide
 
 ## Afin grup
 
-Bir afin bire bir örten dönüşümün tersi afin kombinasyonları korur, dolayısıyla afindir.
+Bir afin bire bir örten dönüşümün tersi afin bileşimleri korur, dolayısıyla afindir.
 
 ::: definition def:afg-affine-group (Afin grup)
 $\mathcal{A} \to \mathcal{A}$ afin bire bir örten dönüşümlerinin grubuna $\mathcal{A}$'nın **afin grup** (affine group) denir. $\mathcal{A} = F^n$ için bu grup $\mathrm{AGL}_n(F)$'dir. Bu grubun $x \mapsto Mx + t$ elemanını, $M \in \mathrm{GL}_n(F)$ ve $t \in F^n$ olmak üzere $(M, t)$ diye yazarız.

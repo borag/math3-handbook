@@ -4911,7 +4911,7 @@
   forms:
     en: [$R$-algebra, algebras over a ring]
     vi: [$R$-đại số]
-    tr: [R-cebiri]
+    tr: [$R$-cebiri]
   home: A6/05-tensor-modules/06-tnsm-algebras
   prerequisites: [ring, left-module]
   mathlib: Algebra

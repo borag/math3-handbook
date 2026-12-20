@@ -74,12 +74,12 @@ $A$ normal bir matris olsun.
 $A = D + R$ olsun ve $D$, $A$ matrisinin köşegeni olsun. Jacobi yöntemi $Ax = b$ denklemini $x_{k+1} = D^{-1}(b - R x_k)$ ile çözer.
 
 1. Yöntemin, @sec:man-spectral-radius içindeki $x_{k+1} = B x_k + c$ biçiminde olduğunu ve burada $B = -D^{-1} R$ olduğunu gösterin.
-2. $A$ kesin köşegen baskınsa $\lVert B \rVert_\infty < 1$ olduğunu ve bu yüzden yöntemin her başlangıçtan yakınsadığını gösterin.
+2. $A$ kesin olarak köşegen baskınsa $\lVert B \rVert_\infty < 1$ olduğunu ve bu yüzden yöntemin her başlangıçtan yakınsadığını gösterin.
 3. $A = \begin{bmatrix} 4 & 1 \\ 1 & 3 \end{bmatrix}$ ve $b = (5, 4)$ için $x_0 = 0$ noktasından üç adım atın.
 :::
 
 ::: exercise exr:man-diag-dominant {level=2}
-$A$ Hermitsel ve kesin köşegen baskın olsun, her $i$ için $a_{ii} > 0$ olsun. $A$ matrisinin pozitif tanımlı olduğunu ispatlamak için @thm:man-gershgorin teoremini kullanın. Tersi doğru mudur?
+$A$ Hermitsel ve kesin olarak köşegen baskın olsun, her $i$ için $a_{ii} > 0$ olsun. $A$ matrisinin pozitif tanımlı olduğunu ispatlamak için @thm:man-gershgorin teoremini kullanın. Tersi doğru mudur?
 :::
 
 ::: exercise exr:man-row-sums {level=2}

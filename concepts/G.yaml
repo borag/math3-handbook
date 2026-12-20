@@ -837,7 +837,7 @@
   term:
     en: affine combination
     vi: tổ hợp afin
-    tr: afin kombinasyon
+    tr: afin bileşim
   forms:
     en: [affine combinations]
     vi: []
@@ -3471,6 +3471,7 @@
   forms:
     en: [normal neighbourhoods, radial geodesic, radial geodesics]
     vi: [đường trắc địa xuyên tâm]
+    tr: [radyal geodezik, radyal geodezikler]
   home: G3/08-geodesics/05-geo-exponential
   prerequisites: [exponential-map]
 - id: geodesic-polar-coordinates
@@ -3602,6 +3603,7 @@
   forms:
     en: [geodesic triangles, geodesic polygon]
     vi: [đa giác trắc địa]
+    tr: [geodezik çokgen]
   home: G3/09-local-gauss-bonnet/04-lgb-triangles
   prerequisites: [curvilinear-polygon]
 - id: holonomy-angle
@@ -4081,10 +4083,11 @@
   term:
     en: manifold with boundary
     vi: đa tạp có biên
-    tr: sınırlı manifold
+    tr: sınırı olan manifold
   forms:
     en: [manifolds with boundary, smooth manifold with boundary, smooth manifolds with boundary]
     vi: [các đa tạp có biên, đa tạp trơn có biên]
+    tr: [sınırı olan manifoldlar, sınırı olan pürüzsüz manifold, sınırı olan pürüzsüz manifoldlar]
   home: G4/01-smooth-manifolds/07-smf-boundary
   prerequisites: [upper-half-space, smooth-manifold]
   mathlib: ModelWithCorners
@@ -4415,7 +4418,7 @@
   term:
     en: measure zero in a manifold
     vi: độ đo không trong đa tạp
-    tr: manifoldda sıfır ölçümlü
+    tr: manifoldda sıfır ölçülü
   home: G4/04-partitions-whitney/04-pou-sard
   prerequisites: [measure-zero, smooth-chart]
 - id: sard-theorem

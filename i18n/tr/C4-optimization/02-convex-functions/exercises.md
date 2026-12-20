@@ -26,7 +26,7 @@ $f \colon \mathbb{R}^n \to \mathbb{R}$ türevlenebilir olsun ve her $x, y$ için
 $a \ne 0$ olan bir $a \in \mathbb{R}^n$ vektörü ve $b \in \{ -1, 1 \}$ etiketi için $\ell(x) = \log(1 + e^{-b \langle a, x \rangle})$ tek bir örneğin lojistik kaybı olsun.
 
 1. $u = b \langle a, x \rangle$ ve $\sigma(u) = 1 / (1 + e^{-u})$ için $\nabla^2 \ell(x) = \sigma(u) \sigma(-u) \, a a^{\mathsf T}$ olduğunu gösterin.
-2. $\ell$ fonksiyonunun dışbükey ve $L = \frac14 \lVert a \rVert^2$ ile L-düzgün olduğunu ve bu $L$ değerinin en iyi sabit olduğunu gösterin.
+2. $\ell$ fonksiyonunun dışbükey ve $L = \frac14 \lVert a \rVert^2$ ile L-pürüzsüz olduğunu ve bu $L$ değerinin en iyi sabit olduğunu gösterin.
 3. $\ell$ fonksiyonunun kuvvetli dışbükey olmadığını gösterin. $\ell(x) + \frac{\lambda}{2} \lVert x \rVert^2$ fonksiyonunun $\mu$ ve $L$ değerleri nedir?
 :::
 
@@ -85,7 +85,7 @@ theorem convexOn_sq_add_norm :
 ::: exercise exr:cvxf-cocoercive-proof {level=3}
 @prop:cvxf-cocoercive önermesini, ondan sonra verilen fikirle ispatlayın.
 
-1. $g(z) = f(z) - \langle \nabla f(x), z \rangle$ fonksiyonunun dışbükey ve L-düzgün olduğunu ve minimumunu $z = x$ noktasında aldığını gösterin.
+1. $g(z) = f(z) - \langle \nabla f(x), z \rangle$ fonksiyonunun dışbükey ve L-pürüzsüz olduğunu ve minimumunu $z = x$ noktasında aldığını gösterin.
 2. @eq:cvxf-sufficient-decrease eşitsizliğini $g$ fonksiyonuna $y$ noktasında uygulayarak $f(x) \le f(y) - \langle \nabla f(x), y - x \rangle - \frac{1}{2L} \lVert \nabla f(y) - \nabla f(x) \rVert^2$ eşitsizliğini elde edin.
 3. $x$ ile $y$ noktalarının yerlerini değiştirin ve toplayın.
 :::

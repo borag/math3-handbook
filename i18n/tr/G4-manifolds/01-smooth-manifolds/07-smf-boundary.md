@@ -23,7 +23,7 @@ $A \subseteq \mathbb{R}^n$ kümesinden $\mathbb{R}^k$'ya giden bir $F$ dönüş�
 ## Kenarlı haritalar
 
 ::: definition def:smf-manifold-with-boundary (Sınırı olan manifold)
-Hausdorff, ikinci sayılabilir ve yerel olarak $\mathbb{H}^n$'ye benzeyen bir $M$ uzayına $n$ boyutlu topolojik **sınırlı manifold** (manifold with boundary), yani sınırı olan manifold denir. Yani $M$'nin her noktasının bir açık komşuluğu $U$ ve $U$'dan $\mathbb{H}^n$'nin bir açık kümesi üzerine bir homeomorfizma $\varphi$ vardır. Böyle bir $(U, \varphi)$ ikilisi $M$'nin bir haritasıdır. $M$'nin pürüzsüz atlası, $M$'yi örten ve geçiş dönüşümleri yukarıdaki anlamda pürüzsüz olan haritalardan oluşan bir ailedir. Sınırı olan pürüzsüz manifold, maksimal bir pürüzsüz atlası olan böyle bir uzaydır.
+Hausdorff, ikinci sayılabilir ve yerel olarak $\mathbb{H}^n$'ye benzeyen bir $M$ uzayına $n$ boyutlu topolojik **sınırı olan manifold** (manifold with boundary) denir. Yani $M$'nin her noktasının bir açık komşuluğu $U$ ve $U$'dan $\mathbb{H}^n$'nin bir açık kümesi üzerine bir homeomorfizma $\varphi$ vardır. Böyle bir $(U, \varphi)$ ikilisi $M$'nin bir haritasıdır. $M$'nin pürüzsüz atlası, $M$'yi örten ve geçiş dönüşümleri yukarıdaki anlamda pürüzsüz olan haritalardan oluşan bir ailedir. Sınırı olan pürüzsüz manifold, maksimal bir pürüzsüz atlası olan böyle bir uzaydır.
 :::
 
 Bir $n$-manifoldun her noktasının $\mathbb{R}^n$'nin bir açık yuvarı üzerine bir haritası vardır ve bir öteleme yuvarı $\mathbb{H}^n$'nin $x^n > 0$ açık kümesine taşır. Böylece her manifold, sınırı olan bir manifolddur. @sec:smf-atlases içindeki sonuçlar aynı ispatlarla geçerlidir: her pürüzsüz atlas tek bir maksimal atlasın içinde yer alır.

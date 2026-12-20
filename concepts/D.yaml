@@ -4041,11 +4041,11 @@
   term:
     en: transitive closure of a graph
     vi: bao đóng bắc cầu của đồ thị
-    tr: çizgenin geçişli kapanışı
+    tr: çizgenin geçişken kapanışı
   forms:
     en: [transitive closure]
     vi: [bao đóng bắc cầu]
-    tr: [geçişli kapanış]
+    tr: [geçişken kapanış]
   home: D12/06-graph-algorithms/06-gra-all-pairs
   prerequisites: [directed-graph, walk]
 - id: johnson-reweighting

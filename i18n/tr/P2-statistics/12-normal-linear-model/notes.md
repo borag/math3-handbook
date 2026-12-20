@@ -20,7 +20,7 @@ Bölüm 11, genel biçimini bu bölümün ispatladığı $F$ testini bir ya da d
 
 ## Başka kitaplar
 
-Seber ve Lee (2003), doğrusal modeli kuadratik formlarla, doğrusal hipotez testleriyle ve eşzamanlı aralıklarla eksiksiz biçimde işler [@seber2003]. Rao (1973), Bölüm 4'te tahmin edilebilir fonksiyonları ve Gauss-Markov teoremini, daha düşük ranklı bir tasarıma izin veren genel bir çerçevede ele alır [@rao1973]. Lehmann ve Casella (1998), en küçük kareleri yansız kestirim kuramının içine yerleştirir [@lehmann1998]. Stewart'ın Gauss makalesi çevirisi (1995), teoremin özgün ispatını okumanızı sağlar [@gauss1995].
+Seber ve Lee (2003), doğrusal modeli kuadratik formlarla, doğrusal hipotez testleriyle ve eşzamanlı aralıklarla eksiksiz biçimde işler [@seber2003]. Rao (1973), Bölüm 4'te kestirilebilir fonksiyonları ve Gauss-Markov teoremini, daha düşük ranklı bir tasarıma izin veren genel bir çerçevede ele alır [@rao1973]. Lehmann ve Casella (1998), en küçük kareleri yansız kestirim kuramının içine yerleştirir [@lehmann1998]. Stewart'ın Gauss makalesi çevirisi (1995), teoremin özgün ispatını okumanızı sağlar [@gauss1995].
 
 ## Lean
 
