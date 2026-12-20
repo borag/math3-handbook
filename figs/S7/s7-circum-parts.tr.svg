@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.49pt" height="133.9pt" viewBox="0 0 324.49 133.9">
 <!-- figure s7-circum-parts from figs/S7/s7-circum-parts.py, function circum_parts; fig:circum-parts -->
-<metadata id="m3-figure">{"name": "s7-circum-parts", "source": "figs/S7/s7-circum-parts.py", "function": "circum_parts", "labels": ["fig:circum-parts"], "sha256": "8ffa4a246f5bfe8d81546f1a6ca0333dc7378a1a3b266dedefbc3f98223354ec", "alt": "(a) A circle with its centre O and four radii to points of the circle, one of them OA. (b) The same circle with a diameter BC through the centre, made of two equal radii."}</metadata>
+<metadata id="m3-figure">{"name": "s7-circum-parts", "source": "figs/S7/s7-circum-parts.py", "function": "circum_parts", "labels": ["fig:circum-parts"], "sha256": "055657c8099a106793974896f7feac6b7c71fe8168b977a1eab4ee8493070b3c", "alt": "(a) A circle with its centre O and four radii to points of the circle, one of them OA. (b) The same circle with a diameter BC through the centre, made of two equal radii."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -109,13 +109,13 @@
 <use xlink:href="#glyph-0-1" x="113.885" y="42.382"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="53.73" y="43.258"/>
-<use xlink:href="#glyph-1-1" x="58.341" y="43.258"/>
-<use xlink:href="#glyph-1-2" x="62.432" y="43.258"/>
-<use xlink:href="#glyph-1-3" x="65.762" y="43.258"/>
-<use xlink:href="#glyph-1-4" x="68.188" y="43.258"/>
-<use xlink:href="#glyph-1-1" x="72.02" y="43.258"/>
-<use xlink:href="#glyph-1-5" x="76.111" y="43.258"/>
+<use xlink:href="#glyph-1-0" x="64.145" y="39.465"/>
+<use xlink:href="#glyph-1-1" x="68.756" y="39.465"/>
+<use xlink:href="#glyph-1-2" x="72.847" y="39.465"/>
+<use xlink:href="#glyph-1-3" x="76.177" y="39.465"/>
+<use xlink:href="#glyph-1-4" x="78.603" y="39.465"/>
+<use xlink:href="#glyph-1-1" x="82.435" y="39.465"/>
+<use xlink:href="#glyph-1-5" x="86.526" y="39.465"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="17.471" y="126.347"/>
@@ -163,7 +163,7 @@
 <path fill="#1f2328" d="M 210.71 81.46 C 210.71 80.53 209.95 79.77 209.02 79.77 C 208.08 79.77 207.32 80.53 207.32 81.46 C 207.32 82.39 208.08 83.15 209.02 83.15 C 209.95 83.15 210.71 82.39 210.71 81.46 Z M 210.71 81.46 "/>
 <path fill="#1f2328" d="M 311.04 34.68 C 311.04 33.74 310.28 32.98 309.35 32.98 C 308.41 32.98 307.66 33.74 307.66 34.68 C 307.66 35.61 308.41 36.37 309.35 36.37 C 310.28 36.37 311.04 35.61 311.04 34.68 Z M 311.04 34.68 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="248.602" y="68.611"/>
+<use xlink:href="#glyph-0-0" x="263.208" y="68.611"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="198.214" y="84.668"/>

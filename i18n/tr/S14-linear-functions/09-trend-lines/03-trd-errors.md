@@ -12,10 +12,10 @@ Gerçek verilerin bütün noktalarından geçen bir eğilim doğrusu yoktur. Her
 
 $y = mx + b$ bir eğilim doğrusu olsun ve $(x_i, y_i)$ verinin bir noktası olsun. Doğru, $x_i$ için $mx_i + b$ tahminini verir. Noktanın hatası, veri değerinden tahminin çıkarılmasıyla bulunur:
 $$e_i = y_i - (mx_i + b).$$
-Nokta doğrunun üstündeyse hata pozitif, altındaysa negatiftir. Hatanın büyüklüğü, noktadan doğruya olan dikey uzaklıktır. @fig:trd-errors, sekiz öğrencinin $y = x$ doğrusuna göre hatalarını gösteriyor.
+Nokta doğrunun üstündeyse hata pozitif, altındaysa negatiftir. Hatanın büyüklüğü, noktadan doğruya olan düşey uzaklıktır. @fig:trd-errors, sekiz öğrencinin $y = x$ doğrusuna göre hatalarını gösteriyor.
 
 ::: figure fig:trd-errors {fig=s14-trd-errors width=0.6}
-$y = x$ eğilim doğrusu ve sekiz öğrenci. Dikey bir doğru parçası her noktayı doğruya bağlar. Uzunluğu hatanın büyüklüğüdür. Hatalar $2, 0, 2, -4, -1, 4, -2, -1$'dir ve toplamları 0'dır.
+$y = x$ eğilim doğrusu ve sekiz öğrenci. Düşey bir doğru parçası her noktayı doğruya bağlar. Uzunluğu hatanın büyüklüğüdür. Hatalar $2, 0, 2, -4, -1, 4, -2, -1$'dir ve toplamları 0'dır.
 :::
 
 ::: example ex:trd-errors (y = x doğrusunun hataları)

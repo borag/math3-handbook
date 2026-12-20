@@ -36,7 +36,7 @@ Ondalık gösterimli ve yüzdeli hikâyeler için S5'teki şerit modelini de yen
 
 Lan, Ben ve Kim üç arkadaştır. Onlarla S5'te tanıştınız ve bu kitabın hemen her bölümünde yeniden karşılaşırsınız. Bitkileri ölçerler, yarışlarda süre tutarlar, alışverişe giderler ve oyunlarda puan tutarlar. Her zaman doğru cevabı bulamazlar. Biri bir hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki pek çok hata gerçek öğrencilerin yaptığı hatalardır, bu yüzden onları tanımak işinize yarar.
 
-## Yanınızda bulunması gerekenler
+## Elinizin altında bulunması gerekenler
 
 Gerçek şeyleri ölçerken ondalık gösterimleri anlamak daha kolaydır. Milimetreli bir cetvel bu kitaptaki en yararlı araçtır. @fig:s6-front-ruler nedenini gösteriyor: cetveldeki her santimetre 10 eşit parçaya bölünmüştür, bu yüzden her milimetre bir santimetrenin onda biridir.
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her satır, @sec:s1-milestone-check içindeki bir sorunun cevabını verir. Son sütun, o konuyu öğreten kısmı gösterir. Cevabınız yanlışsa o kısmı yeniden okuyun.
+Her satır, @sec:s1-milestone-check kısmındaki bir sorunun cevabını verir. Son sütun, o konuyu öğreten kısmı gösterir. Cevabınız yanlışsa o kısmı yeniden okuyun.
 
 | Soru | Cevap | Yeniden okuyun |
 | ---- | -------------------------- | ------------ |
@@ -26,7 +26,7 @@ Her satır, @sec:s1-milestone-check içindeki bir sorunun cevabını verir. Son 
 | 14 | 7 ataş | @sec:measure-with-units |
 | 15 | (a) saat tam 4 (b) 9 buçuk | @sec:read-the-clock |
 
-## Bazı cevaplar hakkında notlar
+## Bazı cevaplar üzerine notlar
 
 Soru 1. Yıldızlar düzgün sıralarda durmuyor, bu yüzden bir yıldızı iki kez saymak kolaydır. Saydıkça her yıldıza dokunun ya da üzerine bir nokta koyun.
 

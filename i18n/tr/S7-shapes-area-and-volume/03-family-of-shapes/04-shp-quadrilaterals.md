@@ -10,7 +10,7 @@ Lan'ın uçurtmasının, bir kitap sayfasının ve uzun bir tepsiden kesilmiş b
 
 ## Dört kenar
 
-**Dörtgen**, dört kenarı olan bir çokgendir. Dört köşesi ve dört açısı vardır ve dört açısının toplamı $360^\circ$ eder (@prop:prot-four-sides). Bir köşede buluşan iki kenar yan yanadır. Buluşmayan iki kenar karşılıklı kenarlardır.
+**Dörtgen**, dört kenarı olan bir çokgendir. Dört köşesi ve dört açısı vardır ve dört açısının toplamı $360^\circ$ eder (@prop:prot-four-sides). Bir köşede kesişen iki kenar yan yanadır. Kesişmeyen iki kenar karşılıklı kenarlardır.
 
 İki dörtgeni zaten biliyorsunuz. [[rectangle|Dikdörtgen]], dört dik açısı olan bir dörtgendir. [[square|Kare]], dört dik açısı ve dört eşit kenarı olan bir dörtgendir.
 
@@ -28,7 +28,7 @@ Lan'ın uçurtmasının, bir kitap sayfasının ve uzun bir tepsiden kesilmiş b
 Yamuğun paralel kenarları çoğu zaman @fig:shp-quads içindeki (a) resminde olduğu gibi üstte ve altta çizilir, ama yamuk yan yatmış da olabilir.
 
 ::: pitfall pit:shp-trapezoid-meaning (Yamuğun iki anlamı)
-Bazı kitaplar yamuğun tam olarak bir çift paralel kenarı olduğunu söyler. Bu kitapta yamuğun en az bir çifti vardır. Bu yüzden iki çift paralel kenarı olan paralelkenar da bir yamuktur. Her iki anlam da kullanılıyor, bu yüzden başka bir kitapta yamukları okurken hangi anlamın kullanıldığını kontrol edin. “En az bir” diyoruz, çünkü bu, Kısım 5'te göreceğiniz gibi, her ailenin içinde daha küçük aileleri tutmasını sağlar.
+Bazı kitaplar yamuğun tek bir çift paralel kenarı olduğunu söyler. Bu kitapta yamuğun en az bir çifti vardır. Bu yüzden iki çift paralel kenarı olan paralelkenar da bir yamuktur. Her iki anlam da kullanılıyor, bu yüzden başka bir kitapta yamukları okurken hangi anlamın kullanıldığını kontrol edin. “En az bir” diyoruz, çünkü bu, Kısım 5'te göreceğiniz gibi, her ailenin içinde daha küçük aileleri tutmasını sağlar.
 :::
 
 Bir paralelkenarın kenarlarını ve açılarını ölçün. Karşılıklı kenarlar eşit çıkar, karşılıklı açılar da eşit çıkar. Nedeni şudur.
@@ -63,7 +63,7 @@ Kareli kâğıt üzerinde bir yamuk, bir paralelkenar ve bir deltoit. Her köşe
 Paralelkenarda yatay iki kenar 3 kare yana gider, eğik iki kenar da 1 kare yana ve 2 kare yukarı gider. Deltoitte alttaki iki kenar 1 kare yana ve 2 kare yukarı ya da aşağı gider, üstteki iki kenar ise 1 kare yana ve 1 kare yukarı ya da aşağı gider.
 
 ::: check chk:shp-quads
-1. Bir dörtgenin tam olarak bir çift paralel kenarı var. Yamuk mudur? Paralelkenar mıdır?
+1. Bir dörtgenin tek bir çift paralel kenarı var. Yamuk mudur? Paralelkenar mıdır?
 2. ABCD paralelkenarında AB 7 cm ve BC 4 cm'dir. CD ve DA kaç santimetredir?
 3. Bir dörtgenin kenarları çevresinde sırayla 4 cm, 6 cm, 4 cm ve 6 cm'dir. Deltoit midir? Nedenini söyleyin.
 :::

@@ -123,7 +123,7 @@ Leo'nun 4 L meyve suyuna ihtiyacı var. A dükkânı 1.5 L'lik şişeleri 27'ye 
 :::
 
 ::: exercise exr:urt-proof-same-money {level=3}
-A paketinin birim fiyatı B paketinden düşüktür. Aynı parayla A paketinin B paketinden daha çok şey verdiğini sözle gösterin. @prop:urt-lower-unit-price içindeki önermeyi kullanın.
+A paketinin birim fiyatı B paketinden düşüktür. Aynı parayla A paketinin B paketinden daha çok şey verdiğini sözle gösterin. @prop:urt-lower-unit-price önermesindeki önermeyi kullanın.
 :::
 
 ::: exercise exr:urt-taxi {level=3}

@@ -46,7 +46,7 @@ Bu, $\angle BC'D = \angle BCD$ ile çelişir. $C$, $M$ ile $C'$ arasındaysa $C$
 :::
 
 ::: example ex:cir-rectangle-cyclic (Hangi dörtgenler kirişler dörtgenidir)
-Bir dikdörtgende $\angle A + \angle C = 90^\circ + 90^\circ = 180^\circ$ olur, bu yüzden @thm:cir-cyclic-converse gereğince kirişler dörtgenidir. Çemberinin merkezi köşegenlerin kesişim noktasıdır. Kare olmayan bir eşkenar dörtgende $\angle A = \angle C \ne 90^\circ$ olduğundan $\angle A + \angle C \ne 180^\circ$ olur ve @thm:cir-cyclic gereğince kirişler dörtgeni değildir. Bir paralelkenar yalnızca dikdörtgense kirişler dörtgenidir (@exr:cir-parallelogram).
+Bir dikdörtgende $\angle A + \angle C = 90^\circ + 90^\circ = 180^\circ$ olur, bu yüzden @thm:cir-cyclic-converse gereğince kirişler dörtgenidir. Çemberinin merkezi köşegenlerin kesişme noktasıdır. Kare olmayan bir eşkenar dörtgende $\angle A = \angle C \ne 90^\circ$ olduğundan $\angle A + \angle C \ne 180^\circ$ olur ve @thm:cir-cyclic gereğince kirişler dörtgeni değildir. Bir paralelkenar yalnızca dikdörtgense kirişler dörtgenidir (@exr:cir-parallelogram).
 :::
 
 ## Teğet ile kiriş arasındaki açı

@@ -18,7 +18,7 @@ Thomas Harriot, 1600 dolaylarında İngiltere'de cebir için sadeleştirilmiş b
 
 ## Buradan nereye
 
-Bölüm 9, $y = ax^2 + bx + c$ grafiğini çizer. Kökler grafiğin $x$ ekseniyle buluştuğu noktalardır ve diskriminantın üç durumu @fig:qf-three-cases içindeki üç resimdir. Bölüm 10, formülü hareket ve alan problemlerinde kullanır. Bölüm 11, iki kökün toplamı olan $-\frac{b}{a}$ değerini ve çarpımı olan $\frac{c}{a}$ değerini doğrudan formülden bulur. Bölüm 12 ise bir doğrunun bir eğriyle buluşup buluşmadığına karar vermek için diskriminantı kullanır (@thm:sys-line-parabola).
+Bölüm 9, $y = ax^2 + bx + c$ grafiğini çizer. Kökler grafiğin $x$ ekseniyle kesiştiği noktalardır ve diskriminantın üç durumu @fig:qf-three-cases içindeki üç resimdir. Bölüm 10, formülü hareket ve alan problemlerinde kullanır. Bölüm 11, iki kökün toplamı olan $-\frac{b}{a}$ değerini ve çarpımı olan $\frac{c}{a}$ değerini doğrudan formülden bulur. Bölüm 12 ise bir doğrunun bir eğriyle kesişip kesişmediğine karar vermek için diskriminantı kullanır (@thm:sys-line-parabola).
 
 $D < 0$ olduğunda gerçek kök yoktur. S23 cildi, $i^2 = -1$ olan yeni bir $i$ sayısı ekler. Bununla $\sqrt{D}$ her $D$ için anlam kazanır ve her ikinci dereceden denklemin kökleri vardır. Bu bölümün formülü o zaman hiçbir değişiklik olmadan işler.
 

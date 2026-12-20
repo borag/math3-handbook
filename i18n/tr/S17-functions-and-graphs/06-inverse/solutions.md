@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:finv-one-to-one
 1. $5 - 3x$ bire birdir: $5 - 3x_1 = 5 - 3x_2$ eşitliğinden $x_1 = x_2$ çıkar. $x^2 - 2x$ bire bir değildir: 0 ve 2 ikisi de 0 verir. $\frac{2}{x + 4}$ bire birdir: payı 2 olan eşit kesirlerin paydaları da eşittir, bu yüzden $x_1 + 4 = x_2 + 4$. $|x - 1|$ bire bir değildir: 0 ve 2 ikisi de 1 verir.
-2. Parabolü tepe noktası biçiminde $y = a(x - p)^2 + q$ olarak yazın. $p - 1$ ve $p + 1$ girdilerinin ikisi de $a + q$ verir. Bu yüzden $y = a + q$ yatay doğrusu grafikle iki noktada buluşur.
+2. Parabolü tepe noktası biçiminde $y = a(x - p)^2 + q$ olarak yazın. $p - 1$ ve $p + 1$ girdilerinin ikisi de $a + q$ verir. Bu yüzden $y = a + q$ yatay doğrusu grafikle iki noktada kesişir.
 3. $2 \le x_1 < x_2$ olsun. O zaman $0 \le x_1 - 2 < x_2 - 2$ olur. @prop:finv-square-increasing gereği $(x_1 - 2)^2 < (x_2 - 2)^2$.
 :::
 
@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:finv-mirror
 1. $(2, 0)$, $(3, 1)$ ve $(11, 3)$.
 2. $f(x) = 4x - 2$. $f^{-1}$ fonksiyonunun grafiğinin eğimi $\frac14$ olur ve grafik $(-2, 0)$ noktasından geçer. $y = 4x - 2$ denklemini çözün: $f^{-1}(x) = \frac{x + 2}{4}$.
-3. $f$ artandır, tıpkı @ex:finv-sum-increasing içindeki gibi. @prop:finv-meet gereği grafikler yalnızca $f(a) = a$ olan yerde buluşur, yani $a^3 - 8 = 0$. Böylece $a = 2$ olur ve nokta $(2, 2)$'dir.
+3. $f$ artandır, tıpkı @ex:finv-sum-increasing içindeki gibi. @prop:finv-meet gereği grafikler yalnızca $f(a) = a$ olan yerde kesişir, yani $a^3 - 8 = 0$. Böylece $a = 2$ olur ve nokta $(2, 2)$'dir.
 :::
 
 ::: answer chk:finv-restrict
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:finv-rules
 1. $f = s_7 \circ m_{1/4}$: 4'e bölün, sonra 7 ekleyin. Ters çevrilmiş dizi $m_4 \circ s_{-7}$ olur: 7 çıkarın, sonra 4 ile çarpın. Yani $f^{-1}(x) = 4(x - 7) = 4x - 28$.
 2. $(g \circ f)(x) = 2x^3 - 1$ ve $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$ eşitliği $\sqrt[3]{\frac{x + 1}{2}}$ verir. $(f \circ g)(x) = (2x - 1)^3$ ve $(f \circ g)^{-1} = g^{-1} \circ f^{-1}$ eşitliği $\frac{\sqrt[3]{x} + 1}{2}$ verir.
-3. $f(f(x)) = 6 - (6 - x) = x$. Grafik, $6 - x = x$ olan yerde, yani $(3, 3)$ noktasında $y = x$ doğrusuyla buluşur.
+3. $f(f(x)) = 6 - (6 - x) = x$. Grafik, $6 - x = x$ olan yerde, yani $(3, 3)$ noktasında $y = x$ doğrusuyla kesişir.
 :::
 
 ## Alıştırmalar
@@ -111,7 +111,7 @@ Yani $x \ne 2$ için $f^{-1}(x) = \frac{3x + 1}{2 - x}$. $f$ fonksiyonunun gör�
 
 (b) $f(1) = 4$, $f(2) = 14$ ve $f(-3) = -36$. Yani $f^{-1}(4) = 1$, $f^{-1}(14) = 2$ ve $f^{-1}(-36) = -3$.
 
-(c) @prop:finv-meet gereği grafikler yalnızca $f(a) = a$ olan yerde buluşur: $a^3 + 2a = 0$, yani $a(a^2 + 2) = 0$. $a^2 + 2 > 0$ olduğundan $a = 0$. Tek ortak nokta $(0, 0)$'dır.
+(c) @prop:finv-meet gereği grafikler yalnızca $f(a) = a$ olan yerde kesişir: $a^3 + 2a = 0$, yani $a(a^2 + 2) = 0$. $a^2 + 2 > 0$ olduğundan $a = 0$. Tek ortak nokta $(0, 0)$'dır.
 :::
 
 ::: solution exr:finv-compose
@@ -131,7 +131,7 @@ $$ 3f(x) + 4 = \frac{3(3x + 4) + 4(x - 3)}{x - 3} = \frac{13x}{x - 3}, \qquad f(
 ::: solution exr:finv-meet
 (a) $x^2$ fonksiyonu $[0, \infty)$ üzerinde artandır, bu yüzden @prop:finv-meet uygulanır. $x^2 = x$ eşitliğinden $x = 0$ ya da $x = 1$ bulunur. Ortak noktalar $(0, 0)$ ve $(1, 1)$'dir.
 
-(b) Fonksiyon $[0, \infty)$ üzerinde artandır. $x^2 + 1 = x$ denkleminin diskriminantı $1 - 4 < 0$'dır, yani denklemin çözümü yoktur. @prop:finv-meet gereği iki grafik buluşmaz. Resimde $f$ grafiği $y = x$ doğrusunun üstünde, $f^{-1}$ grafiği altında kalır.
+(b) Fonksiyon $[0, \infty)$ üzerinde artandır. $x^2 + 1 = x$ denkleminin diskriminantı $1 - 4 < 0$'dır, yani denklemin çözümü yoktur. @prop:finv-meet gereği iki grafik kesişmez. Resimde $f$ grafiği $y = x$ doğrusunun üstünde, $f^{-1}$ grafiği altında kalır.
 :::
 
 ::: solution exr:finv-moved

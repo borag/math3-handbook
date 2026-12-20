@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-*Matematik Sanatı Üzerine Dokuz Bölüm* adlı eserin 8. bölümündeki pozitif ve negatif sayılar kuralının toplama için bir kısmı, çıkarma için de bir kısmı vardır [@shen1999]. Çıkarma için, adlar aynıysa küçük büyüklüğü büyük olandan çıkarmanızı, adlar farklıysa büyüklükleri toplamanızı söyler [@shen1999]. Bugünkü dille $-7 - (-2) = -5$ ve $5 - (-3) = 8$ olur. İkinci kısım, @prop:isb-minus-negative içindeki kuraldır.
+*Matematik Sanatı Üzerine Dokuz Bölüm* adlı eserin sekizinci bölümündeki pozitif ve negatif sayılar kuralının toplama için bir kısmı, çıkarma için de bir kısmı vardır [@shen1999]. Çıkarma için, adlar aynıysa küçük büyüklüğü büyük olandan çıkarmanızı, adlar farklıysa büyüklükleri toplamanızı söyler [@shen1999]. Bugünkü dille $-7 - (-2) = -5$ ve $5 - (-3) = 8$ olur. İkinci kısım, @prop:isb-minus-negative içindeki kuraldır.
 
 Brahmagupta da 628 tarihli kitabında servetler ve borçlarla çıkarma kuralları da verdi [@smith1925]. Kurallarından biri, bir servetten bir borç çıkarılınca daha büyük bir servet elde edildiğini söyler. Bu, pozitif $a$ ve $b$ için $a - (-b) = a + b$ demektir.
 

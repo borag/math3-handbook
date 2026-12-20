@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:find-the-hidden-number içinde Lan'ın annesi her birinde 6 yumurta olan 3 kutu aldı, 7 yumurta kullandı ve 11 yumurta kaldı. 11 doğru mu? Cevaptan geriye doğru çalışın. Önce son adımı geri alın: 7 yumurta kullanıldı, o hâlde onları geri koyun, $11 + 7 = 18$. Sonra ilk adımı geri alın: 3 kutudaki 18 yumurta, her kutuda $18 \div 3 = 6$ yumurta eder. @fig:tws-check içinde gösterildiği gibi, hikâyedeki 6 yumurtaya geri dönersiniz. Cevap uyuyor.
+@sec:find-the-hidden-number kısmında Lan'ın annesi her birinde 6 yumurta olan 3 kutu aldı, 7 yumurta kullandı ve 11 yumurta kaldı. 11 doğru mu? Cevaptan geriye doğru çalışın. Önce son adımı geri alın: 7 yumurta kullanıldı, o hâlde onları geri koyun, $11 + 7 = 18$. Sonra ilk adımı geri alın: 3 kutudaki 18 yumurta, her kutuda $18 \div 3 = 6$ yumurta eder. @fig:tws-check içinde gösterildiği gibi, hikâyedeki 6 yumurtaya geri dönersiniz. Cevap uyuyor.
 
 ::: figure fig:tws-check {fig=s3-tws-check width=1}
 Kontrol için geriye doğru çalışın. Üst satır ileri gider: 6 yumurta, 3 ile çarpınca 18, 7 çıkarınca 11. Alt satır ters işlemlerle geri gider: 11, 7 ekleyince 18, 3'e bölünce 6.

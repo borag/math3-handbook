@@ -32,7 +32,7 @@ Bu, okul cebirindeki en yaygın hatadır. Doğru olan $(ab)^2 = a^2 b^2$ kuralı
 
 ### Diskriminantın işareti
 
-$D = b^2 - 4ac$ diskriminantı gerçek köklerin sayısını belirler. Öğrenciler onu hesaplarken işaret hataları yapar. Bu hatalar en çok $b$ ya da $c$ negatif olduğunda görülür. Örneğin $(-5)^2$ sayısı 25'tir, $-25$ değildir ve $a$ ile $c$ farklı işaretliyse $-4ac$ pozitiftir. Bölüm 8, öğrencilerden $D$'yi hesaplamadan önce $a$, $b$ ve $c$ değerlerini işaretleriyle yazmalarını ister. Bölüm 9 işaretin anlamını grafik üzerinde gösterir: parabol $x$ eksenini iki noktada keser, ona değer ya da onunla hiç buluşmaz.
+$D = b^2 - 4ac$ diskriminantı gerçek köklerin sayısını belirler. Öğrenciler onu hesaplarken işaret hataları yapar. Bu hatalar en çok $b$ ya da $c$ negatif olduğunda görülür. Örneğin $(-5)^2$ sayısı 25'tir, $-25$ değildir ve $a$ ile $c$ farklı işaretliyse $-4ac$ pozitiftir. Bölüm 8, öğrencilerden $D$'yi hesaplamadan önce $a$, $b$ ve $c$ değerlerini işaretleriyle yazmalarını ister. Bölüm 9 işaretin anlamını grafik üzerinde gösterir: parabol $x$ eksenini iki noktada keser, ona değer ya da onunla hiç kesişmez.
 
 ## Kitabı kullanmak
 

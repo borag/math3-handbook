@@ -19,7 +19,7 @@ Bölüm 4'te bir kuralı tablo olarak yazdınız, Bölüm 5'te ise noktalar çiz
 Bu bölümde şunları öğreneceksiniz:
 
 - bir girdi-çıktı tablosunun her sütununu bir noktaya çevirmek ve çizmek;
-- dikey çizgi için bir ölçek seçmek;
+- düşey çizgi için bir ölçek seçmek;
 - “$\times d$, sonra $+ c$” kuralının noktalarının neden bir doğru üzerinde olduğunu görmek;
 - bir kuralın grafiğinden değerleri ileriye ve geriye doğru okumak;
 - iki kuralı tek bir ızgarada karşılaştırmak;
@@ -30,5 +30,5 @@ Bu bölümde şunları öğreneceksiniz:
 Bir girdi-çıktı tablosunu doldurabilir ve bir tablonun kuralını bulabilirsiniz (@sec:iro-tables, @sec:iro-find-rule). Koordinatlarından bir nokta çizebilirsiniz (@sec:pog-across-up). Bir çizgi grafiğinin ölçeğini seçebilir ve okuyabilirsiniz (@sec:lgraph-scale).
 
 ::: note {for=parents}
-Bu bölüm bir kuralı grafik olarak çizer. Tablo, kural ve resim tek bir şeyin üç görünümüdür ve bunlar arasında geçiş yapmak, sonraki yıllarda cebirin özüdür. Temel bilgi şudur: “$d$ ile çarpın, sonra $c$ ekleyin” kuralı bir doğru üzerinde noktalar verir, çünkü sağa atılan her adım aynı miktar yükselir. Sık görülen hatalar şunlardır: çıktıyı yatay çizgiye, girdiyi dikey çizgiye koymak, aralıkları eşit olmayan bir ölçek kullanmak ve ayrı kalması gereken noktaları birleştirmek. Nasıl yardım edebilirsiniz: otobüs biletlerinin fiyatı gibi günlük hayattan bir tablo alın ve onu birlikte kareli kâğıda çizin.
+Bu bölüm bir kuralı grafik olarak çizer. Tablo, kural ve resim tek bir şeyin üç görünümüdür ve bunlar arasında geçiş yapmak, sonraki yıllarda cebirin özüdür. Temel bilgi şudur: “$d$ ile çarpın, sonra $c$ ekleyin” kuralı bir doğru üzerinde noktalar verir, çünkü sağa atılan her adım aynı miktar yükselir. Sık görülen hatalar şunlardır: çıktıyı yatay çizgiye, girdiyi düşey çizgiye koymak, aralıkları eşit olmayan bir ölçek kullanmak ve ayrı kalması gereken noktaları birleştirmek. Nasıl yardım edebilirsiniz: otobüs biletlerinin fiyatı gibi günlük hayattan bir tablo alın ve onu birlikte kareli kâğıda çizin.
 :::

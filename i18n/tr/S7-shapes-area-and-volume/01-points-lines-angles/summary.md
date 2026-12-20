@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Nokta bir yeri gösterir. Onu bir benekle gösteririz ve büyük bir harfle adlandırırız.
 - Doğru parçası, iki nokta arasındaki düz yoldur. İki ucu ve bir uzunluğu vardır. Doğru iki yönde de sonsuza gider. Işın bir noktadan başlar ve tek yönde sonsuza gider; onu adlandırırken başlangıç noktasını başa yazarız.
-- İki noktadan geçen tam olarak bir doğru vardır.
+- İki noktadan geçen tek bir doğru vardır.
 - Hiçbir üçü bir doğru üzerinde olmayan $n$ nokta, $n \times (n - 1) \div 2$ doğru parçası verir (@prop:pla-count-segments).
 - Açı, aynı noktadan çıkan iki ışınla oluşur. Bu noktaya köşe denir. Açının büyüklüğü, bir kolundan öbürüne olan dönüş miktarıdır. Kolların uzunluğu açıyı değiştirmez.
 - Doğru açı yarım dönüştür: kolları tek bir doğru oluşturur. Dik açı, doğru açının yarısıdır. Bir noktanın çevresindeki dört dik açı tam dönüşü doldurur (@prop:pla-four-right).

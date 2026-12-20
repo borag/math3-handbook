@@ -30,7 +30,7 @@ Bu, @thm:ctr-centroid teoremini yeniden ispatlar. Bölüm 9'daki ispat orta taba
 Köşeleri $(1, 2)$, $(7, 0)$ ve $(4, 7)$ olan üçgenin ağırlık merkezi $\left( \frac{1 + 7 + 4}{3}, \frac{2 + 0 + 7}{3} \right) = (4, 3)$ noktasıdır.
 :::
 
-## Bir dik üçgenin çevrel çemberinin merkezi
+## Dik üçgenin çevrel çemberinin merkezi
 
 ::: example ex:cop-right-circumcentre (Hipotenüsün orta noktası)
 $ABC$ üçgeninin $C$ köşesinde dik açısı olsun. @prop:ctr-right-triangle önermesini yeniden ispatlıyoruz: $AB$ hipotenüsünün orta noktası $M$, $A$, $B$ ve $C$'ye eşit uzaklıktadır.

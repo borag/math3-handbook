@@ -4857,7 +4857,7 @@
   term:
     en: rise
     vi: độ dời dọc
-    tr: dikey değişim
+    tr: düşey değişim
   forms:
     en: [rises]
   home: S14/02-how-steep/01-slp-rise-run
@@ -5564,7 +5564,7 @@
     tr: gözlemsel çalışma
   forms:
     en: [observational studies, treatment group, control group]
-    tr: [deney grubu, kontrol grubu]
+    tr: [gözlemsel çalışmalar, deney grubu, kontrol grubu]
   home: S22/01-studies-experiments/04-sty-observational
   prerequisites: [population]
 - id: confounding-variable
@@ -5727,7 +5727,7 @@
   term:
     en: median of a density curve
     vi: trung vị của đường cong mật độ
-    tr: yoğunluk eğrisinin medyanı
+    tr: yoğunluk eğrisinin ortancası
   home: S22/04-normal-curve/01-nor-density
   prerequisites: [density-curve, data-median]
 - id: standard-normal-curve

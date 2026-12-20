@@ -16,14 +16,14 @@ Bir doğru düzlemi iki parçaya ayırır. Her parça doğrunun bir yanındadır
 Düzlemde bir doğrunun bir yanındaki noktalar bir **yarı düzlem** oluşturur. Doğru, yarı düzlemin **sınır doğrusu**dur. Bir yarı düzlem sınır doğrusunu içeriyorsa kapalı, içermiyorsa açıktır.
 :::
 
-Dikey olmayan bir $y = mx + b$ doğrusu için $(x_0, y_0)$ noktası, doğrunun aynı birinci koordinatlı noktasının, yani $(x_0, mx_0 + b)$ noktasının üstündeyse doğrunun üstündedir. O noktanın altındaysa doğrunun altındadır. Doğrunun iki yarı düzlemi, üstündeki noktalar ve altındaki noktalardır.
+Düşey olmayan bir $y = mx + b$ doğrusu için $(x_0, y_0)$ noktası, doğrunun aynı birinci koordinatlı noktasının, yani $(x_0, mx_0 + b)$ noktasının üstündeyse doğrunun üstündedir. O noktanın altındaysa doğrunun altındadır. Doğrunun iki yarı düzlemi, üstündeki noktalar ve altındaki noktalardır.
 
 ::: theorem thm:hpl-above (y > mx + b eşitsizliğinin çözümleri)
 $y > mx + b$ eşitsizliğinin çözümleri $y = mx + b$ doğrusunun üstündeki noktalardır. $y < mx + b$ eşitsizliğinin çözümleri doğrunun altındaki noktalardır. $y \geq mx + b$ ve $y \leq mx + b$ eşitsizliklerinin çözümleri, aynı yarı düzlemlerin doğruyla birlikte alınmış hâlidir.
 :::
 
 ::: proof
-Bir $(x_0, y_0)$ noktası alın. $(x_0, mx_0 + b)$ noktası doğrunun üzerindedir ve $(x_0, y_0)$ ile aynı dikey doğru üzerindedir. Bu yüzden $(x_0, y_0)$ noktası, ancak ve ancak $y_0 > mx_0 + b$ ise doğrunun üstündedir, yani ancak ve ancak $y > mx + b$ eşitsizliğinin bir çözümüdür. Aynı biçimde, ancak ve ancak $y_0 < mx_0 + b$ ise doğrunun altındadır ve ancak ve ancak $y_0 = mx_0 + b$ ise doğrunun üzerindedir. $y \geq mx + b$ eşitsizliği, $y > mx + b$ ya da $y = mx + b$ demektir. Bu yüzden çözümleri doğrunun üstündeki noktalar ile doğrunun üzerindeki noktalardır. Aynısı $\leq$ için de geçerlidir.
+Bir $(x_0, y_0)$ noktası alın. $(x_0, mx_0 + b)$ noktası doğrunun üzerindedir ve $(x_0, y_0)$ ile aynı düşey doğru üzerindedir. Bu yüzden $(x_0, y_0)$ noktası, ancak ve ancak $y_0 > mx_0 + b$ ise doğrunun üstündedir, yani ancak ve ancak $y > mx + b$ eşitsizliğinin bir çözümüdür. Aynı biçimde, ancak ve ancak $y_0 < mx_0 + b$ ise doğrunun altındadır ve ancak ve ancak $y_0 = mx_0 + b$ ise doğrunun üzerindedir. $y \geq mx + b$ eşitsizliği, $y > mx + b$ ya da $y = mx + b$ demektir. Bu yüzden çözümleri doğrunun üstündeki noktalar ile doğrunun üzerindeki noktalardır. Aynısı $\leq$ için de geçerlidir.
 :::
 
 O hâlde $<$ ya da $>$ içeren katı bir eşitsizliğin [[solution-set|çözüm kümesi]] açık bir yarı düzlemdir. Doğrunun noktalarının çözüm olmadığını göstermek için sınır doğrusunu kesikli çizeriz. $\leq$ ya da $\geq$ içeren bir eşitsizliğin çözüm kümesi kapalı bir yarı düzlemdir ve sınır doğrusunu kesiksiz çizeriz. @fig:hpl-two her iki türü de gösteriyor.

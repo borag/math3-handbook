@@ -46,7 +46,7 @@ $y = mx + b$ doğrusal fonksiyonunun noktalarını $x_1$, $x_1 + h$, $x_1 + 2h$ 
 :::
 
 ::: proof
-Bir girdiden sonrakine geçerken girdi $h$ artar. @prop:fn-equal-steps gereğince çıktı her yerde $m \times h$ artar. Girdi yatay hareket, çıktı dikey harekettir. Bu yüzden merdivenin her basamağı $h$ sağa ve $m \times h$ yukarıdır.
+Bir girdiden sonrakine geçerken girdi $h$ artar. @prop:fn-equal-steps gereğince çıktı her yerde $m \times h$ artar. Girdi yatay hareket, çıktı düşey harekettir. Bu yüzden merdivenin her basamağı $h$ sağa ve $m \times h$ yukarıdır.
 :::
 
 Merdivenin basamaklarının genişliği de yüksekliği de her yerde aynıdır. Bölüm 2, benzer üçgenlerle bu noktaların tek bir doğru üzerinde olduğunu ve aralarındaki grafiğin her noktasının aynı doğru üzerinde olduğunu gösterir. Şimdilik bir doğrusal fonksiyonun grafiğini noktalarından bir cetvelle geçirerek çizeriz ve doğruyu üçüncü bir noktayla kontrol ederiz.

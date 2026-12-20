@@ -14,7 +14,7 @@ Büyük sayıları kâğıt üzerinde, adım adım toplayacak ve çıkaracaksın
 
 Kitabı bitirdiğinizde 1000'e kadar olan herhangi iki sayıyı toplayabilir ve çıkarabilirsiniz. Sayıları alt alta yazarsınız ve her cevabı ters işlemle kontrol edersiniz.
 
-## Lan, Ben ve Kim'le yeniden tanışın
+## Lan, Ben ve Kim ile yeniden buluşun
 
 Lan, Ben ve Kim'i ilk kitaptan tanıyorsunuz. Artık bir yaş daha büyükler. @fig:three-friends onları gösteriyor. Bloklarla sayılar kurarlar, dükkâna giderler ve oyunlar oynarlar.
 

@@ -30,15 +30,15 @@ Bir çözüm bir ikilidir ve bir ikili düzlemin bir noktasıdır. Bu yüzden ik
 $px + qy = r$ iki bilinmeyenli birinci dereceden bir denklem olsun.
 
 1. $q \neq 0$ ise çözümleri, eğimi $-\tfrac{p}{q}$ ve $y$-kesişimi $\tfrac{r}{q}$ olan $y = -\tfrac{p}{q}x + \tfrac{r}{q}$ doğrusunun noktalarıdır.
-2. $q = 0$ ise çözümleri, $x = \tfrac{r}{p}$ dikey doğrusunun noktalarıdır.
+2. $q = 0$ ise çözümleri, $x = \tfrac{r}{p}$ düşey doğrusunun noktalarıdır.
 :::
 
 ::: proof
 1. $q \neq 0$ olsun. Denklemi, bir formülde [[change-the-subject|değişkeni yalnız bıraktığımız]] zamanki gibi, S11'deki hamlelerle değiştiririz. İki yandan $px$ çıkarın: $qy = -px + r$. Her terimi 0 olmayan $q$'ya bölün: $y = -\tfrac{p}{q}x + \tfrac{r}{q}$. Her hamle geri alınabilir: $q$ ile çarpmak ve $px$ eklemek bunu yapar. Bu yüzden bir $(x, y)$ ikilisi, ancak ve ancak son denklemi doğru yapıyorsa ilk denklemi doğru yapar. İki denklemin çözümleri aynıdır. Bölüm 2'ye göre son denklemin çözümleri, eğimi $-\tfrac{p}{q}$ olan bir doğrunun noktalarıdır.
-2. $q = 0$ olsun. O zaman $p \neq 0$ ve denklem $px = r$ olur. Çözümleri, $x = \tfrac{r}{p}$ olan ve $y$'si herhangi bir sayı olan ikililerdir. Bunlar, $(\tfrac{r}{p}, 0)$ noktasından geçen dikey doğrunun noktalarıdır.
+2. $q = 0$ olsun. O zaman $p \neq 0$ ve denklem $px = r$ olur. Çözümleri, $x = \tfrac{r}{p}$ olan ve $y$'si herhangi bir sayı olan ikililerdir. Bunlar, $(\tfrac{r}{p}, 0)$ noktasından geçen düşey doğrunun noktalarıdır.
 :::
 
-Demek ki iki bilinmeyenli her birinci dereceden denklemin grafiği bir doğrudur. Tersi de doğrudur. $x = k$ dikey doğrusu, $1x + 0y = k$ denkleminin grafiğidir. Dikey olmayan bir doğru, @thm:yeq-unique gereği bir $y = mx + b$ denkleminin grafiğidir ve bu denklem $-mx + 1y = b$ ile aynıdır. Yani düzlemin doğruları ile iki bilinmeyenli birinci dereceden denklemler birbirine karşılık gelir.
+Demek ki iki bilinmeyenli her birinci dereceden denklemin grafiği bir doğrudur. Tersi de doğrudur. $x = k$ düşey doğrusu, $1x + 0y = k$ denkleminin grafiğidir. Düşey olmayan bir doğru, @thm:yeq-unique gereği bir $y = mx + b$ denkleminin grafiğidir ve bu denklem $-mx + 1y = b$ ile aynıdır. Yani düzlemin doğruları ile iki bilinmeyenli birinci dereceden denklemler birbirine karşılık gelir.
 
 Dükkâna dönelim. $2x + 3y = 12$ denklemi $3y = -2x + 12$ ve $y = -\tfrac{2}{3}x + 4$ verir. Grafiği, eğimi $-\tfrac{2}{3}$ ve $y$-kesişimi 4 olan doğrudur. Bir kalem fazla almak, $\tfrac{2}{3}$ defter eksik almak demektir. Hikâyede yalnızca doğal sayılar anlamlıdır, bu yüzden Mai'nin doğru üzerinde $(0, 4)$, $(3, 2)$ ve $(6, 0)$ olmak üzere üç seçeneği vardır.
 
@@ -64,12 +64,12 @@ $2x + 3y = 6$ doğrusu, iki kesişimi $(0, 2)$ ve $(3, 0)$ üzerinden çizilmiş
 
 Bu yöntem, kesişimler tam sayı olduğunda hızlıdır. $x - y = 0$ gibi orijinden geçen bir doğruda işe yaramaz, çünkü iki kesişim de aynı $(0, 0)$ noktasını verir. O zaman $(1, 1)$ gibi ikinci bir noktaya ihtiyacımız olur.
 
-## Yatay ve dikey doğrular
+## Yatay ve düşey doğrular
 
 İki özel durumun denklemleri kısadır.
 
 - $(a, k)$ noktasından geçen yatay doğru $y = k$'dir. Üzerindeki her noktanın ikinci koordinatı, birinci koordinatı ne olursa olsun $k$'dir. Eğimi 0'dır.
-- $(k, a)$ noktasından geçen dikey doğru $x = k$'dir. Üzerindeki her noktanın birinci koordinatı $k$'dir. Eğimi yoktur ve bir fonksiyonun grafiği değildir, ama $x = k$ denkleminin grafiğidir.
+- $(k, a)$ noktasından geçen düşey doğru $x = k$'dir. Üzerindeki her noktanın birinci koordinatı $k$'dir. Eğimi yoktur ve bir fonksiyonun grafiği değildir, ama $x = k$ denkleminin grafiğidir.
 
 Örneğin yatay eksen $y = 0$ doğrusu, düşey eksen $x = 0$ doğrusudur.
 
@@ -93,5 +93,5 @@ Leo, $3y = -2x + 6$ denkleminde $y$'yi yalnız bırakıyor ve $y = -2x + 2$ yaz�
 1. Şunlardan hangileri iki bilinmeyenli birinci dereceden denklemdir: $3x - y = 7$, $xy = 4$, $y = 9$, $x^{2} - y = 1$?
 2. $x + 2y = 8$ denklemini eğim-kesişim biçiminde yazın. Eğimi ve iki kesişimi söyleyin.
 3. $3x - 4y = 12$ doğrusunu iki kesişimiyle çizin.
-4. $(-3, 5)$ noktasından geçen yatay doğrunun ve dikey doğrunun denklemlerini yazın.
+4. $(-3, 5)$ noktasından geçen yatay doğrunun ve düşey doğrunun denklemlerini yazın.
 :::

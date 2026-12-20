@@ -10,7 +10,7 @@ Bir kutunun, bir zarın ve bir çadırın düz yüzleri vardır. Bu kısımda bu
 
 ## Bir cismin parçaları
 
-@fig:nets-parts içindeki küpe bakın. Her yüz bir karedir. İki yüz bir çizgi boyunca buluşur. Bu çizgi, cismin bir **ayrıt**ıdır. Üç ayrıt küpün bir köşesinde buluşur. Ayrıtların buluştuğu bu noktaya cismin bir **köşe**si denir. (İngilizcede köşe “vertex”, birden fazla köşe “vertices” diye söylenir.)
+@fig:nets-parts içindeki küpe bakın. Her yüz bir karedir. İki yüz bir çizgi boyunca kesişir. Bu çizgi, cismin bir **ayrıt**ıdır. Üç ayrıt küpün bir köşesinde kesişir. Ayrıtların buluştuğu bu noktaya cismin bir **köşe**si denir. (İngilizcede köşe “vertex”, birden fazla köşe “vertices” diye söylenir.)
 
 ::: figure fig:nets-parts {fig=s7-nets-parts width=0.45}
 Bir yüzü boyalı, bir ayrıtı kalın çizilmiş ve bir köşesi noktayla işaretlenmiş bir küp. Kesikli çizgiler, göremediğiniz arka ayrıtlardır.
@@ -32,7 +32,7 @@ Ben, küpün ayrıtlarını yüz yüz sayıyor. Her yüzün 4 ayrıtı var ve $6
 
 @fig:nets-solids düz yüzlü daha fazla cisim gösteriyor. İlk ikisine bakın. Her birinin, uçlarda birer tane olmak üzere, aynı çokgen olan iki yüzü vardır. Öbür yüzler bu iki ucu birleştiren dikdörtgenlerdir. Böyle bir cisim bir **prizma**dır. Bir kutu, uçlarında dikdörtgenler olan bir prizmadır. Bir çadır ve her ucunda bir üçgen olan bir çikolata kalıbı üçgen prizmadır.
 
-Şimdi son ikisine bakın. Her birinin altta bir yüzü vardır ve diğer bütün yüzleri üstte tek bir köşede buluşan üçgenlerdir. Böyle bir cisim bir **piramit**tir. Mısır'daki piramitlerin tabanı karedir, bu yüzden her biri bir kare piramittir.
+Şimdi son ikisine bakın. Her birinin altta bir yüzü vardır ve diğer bütün yüzleri üstte tek bir köşede kesişen üçgenlerdir. Böyle bir cisim bir **piramit**tir. Mısır'daki piramitlerin tabanı karedir, bu yüzden her biri bir kare piramittir.
 
 ::: figure fig:nets-solids {fig=s7-nets-solids width=1}
 Düz yüzlü dört cisim. (a) Bir üçgen prizma. (b) Her ucunda bir altıgen bulunan bir altıgen prizma. (c) Bir kare piramit. (d) Bir üçgen piramit.

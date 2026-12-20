@@ -167,5 +167,5 @@ $(a + b) + (-a + (-b)) = 0$ olduğunu gösterin. Sonra bir sayıyla toplandığ�
 ::: solution exr:isb-triangle
 1. $a$'dan $c$'ye: $\lvert 1 - (-3) \rvert = 4$. $a$'dan $b$'ye: $\lvert 5 - (-3) \rvert = 8$. $b$'den $c$'ye: $\lvert 1 - 5 \rvert = 4$. Ayrıca $4 < 8 + 4$.
 2. Sayı doğrusunda önce $a$'dan $b$'ye, sonra $b$'den $c$'ye yürüyün. Yürüyüş $a$'da başlar ve $c$'de biter, bu yüzden $a$ ile $c$ arasındaki her noktadan geçer. Dolayısıyla uzunluğu en az $a$'dan $c$'ye uzaklık kadardır. Yürüyüşün uzunluğu, $a$'dan $b$'ye uzaklık ile $b$'den $c$'ye uzaklığın toplamıdır.
-3. İkisi, yürüyüş hiç geri dönmediğinde eşittir: $b$, $a$ ile $c$ arasındayken ya da $b$, $a$'ya veya $c$'ye eşitken. 1. kısımda $b = 5$, $-3$ ile 1 arasında değildir ve yürüyüş 5'te geri döner.
+3. İkisi, yürüyüş hiç geri dönmediğinde eşittir: $b$, $a$ ile $c$ arasındayken ya da $b$, $a$'ya veya $c$'ye eşitken. 1. maddede $b = 5$, $-3$ ile 1 arasında değildir ve yürüyüş 5'te geri döner.
 :::

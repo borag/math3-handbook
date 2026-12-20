@@ -10,7 +10,7 @@ Pisagor bağıntısı, uzunluklarla ilgili soruları aritmetiğe çevirir. Bu k�
 
 ## İki nokta arasındaki uzaklık
 
-S10, Bölüm 11'de, birbirine dik iki eksenle bir düzlemde noktalar yerleştirdiniz ve her $P$ noktası $(x, y)$ koordinatlarını aldı. Yatay bir doğru üzerinde iki nokta arasındaki uzaklık, $x$ koordinatlarının farkının pozitif alınmış hâlidir. Dikey bir doğru üzerinde ise $y$ koordinatlarının farkının pozitif alınmış hâlidir. Bölüm 12 eksenleri aksiyomlarımızdan kurar. Burada bu bilgileri önceki ciltlerden alıyoruz. @fig:pyt-distance, Pisagor bağıntısının bunları nasıl bir formüle çevirdiğini gösteriyor.
+S10, Bölüm 11'de, birbirine dik iki eksenle bir düzlemde noktalar yerleştirdiniz ve her $P$ noktası $(x, y)$ koordinatlarını aldı. Yatay bir doğru üzerinde iki nokta arasındaki uzaklık, $x$ koordinatlarının farkının pozitif alınmış hâlidir. Düşey bir doğru üzerinde ise $y$ koordinatlarının farkının pozitif alınmış hâlidir. Bölüm 12 eksenleri aksiyomlarımızdan kurar. Burada bu bilgileri önceki ciltlerden alıyoruz. @fig:pyt-distance, Pisagor bağıntısının bunları nasıl bir formüle çevirdiğini gösteriyor.
 
 ::: corollary cor:pyt-distance (İki nokta arasındaki uzaklık)
 $P = (x_1, y_1)$ ve $Q = (x_2, y_2)$ noktaları arasındaki uzaklık şudur:
@@ -48,7 +48,7 @@ $a$, $b$ ve $c$ ayrıtlı bir kutunun cisim köşegeni $d = \sqrt{a^2 + b^2 + c^
 :::
 
 ::: proof
-$PR$, kenarları $a$ ve $b$ olan bir dikdörtgen olan tabanın köşegeni olsun. Tabandaki Pisagor bağıntısı $PR^2 = a^2 + b^2$ verir. Dikey $RS$ ayrıtı tabana diktir, bu yüzden tabanda bulunan $PR$ doğrusuna da diktir. $PRS$ dik üçgeninde $PS^2 = PR^2 + RS^2 = a^2 + b^2 + c^2$ olur.
+$PR$, kenarları $a$ ve $b$ olan bir dikdörtgen olan tabanın köşegeni olsun. Tabandaki Pisagor bağıntısı $PR^2 = a^2 + b^2$ verir. Düşey $RS$ ayrıtı tabana diktir, bu yüzden tabanda bulunan $PR$ doğrusuna da diktir. $PRS$ dik üçgeninde $PS^2 = PR^2 + RS^2 = a^2 + b^2 + c^2$ olur.
 :::
 
 İspat, uzaya ait bir bilgiyi kullanır: tabana dik bir ayrıt, ayağından geçen ve tabanda bulunan her doğruya diktir. Aksiyomlarımız yalnızca bir düzlemi anlatır, bu yüzden kutularla ilgili bu bilgiyi S7, Bölüm 10'dan alıyoruz. S23'te uzaydaki vektörler, $(x, y, z)$ vektörünün uzunluğu için $\sqrt{x^2 + y^2 + z^2}$ ile aynı formülü verir.

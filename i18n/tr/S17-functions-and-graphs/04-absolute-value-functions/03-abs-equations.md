@@ -69,11 +69,11 @@ $x \ge 2$ durumu: denklem $x - 2 = 2x - 1$ olur, yani $x = -1$. Ama $-1$, bu dur
 
 $x < 2$ durumu: denklem $2 - x = 2x - 1$ olur, yani $x = 1$. Bu, $x < 2$ aralığı içindedir.
 
-Demek ki tek çözüm $x = 1$'dir. Kontrol: $|1 - 2| = 1$ ve $2 \cdot 1 - 1 = 1$. @fig:abs-meet çözümün neden bir tane olduğunu gösterir: $y = 2x - 1$ doğrusu, $y = |x - 2|$ grafiğinin V'siyle bir kez buluşur. Reddedilen $-1$ sayısı, doğrunun V'nin sağ yarısının noktalı uzantısıyla buluştuğu yerdir.
+Demek ki tek çözüm $x = 1$'dir. Kontrol: $|1 - 2| = 1$ ve $2 \cdot 1 - 1 = 1$. @fig:abs-meet çözümün neden bir tane olduğunu gösterir: $y = 2x - 1$ doğrusu, $y = |x - 2|$ grafiğinin V'siyle bir kez kesişir. Reddedilen $-1$ sayısı, doğrunun V'nin sağ yarısının noktalı uzantısıyla kesiştiği yerdir.
 :::
 
 ::: figure fig:abs-meet {fig=s17-abs-meet width=0.65}
-$y = |x - 2|$ grafiğinin V'si (düz çizgi), $y = 2x - 1$ doğrusu (kesik çizgi) ve ortak noktaları $(1, 1)$. Noktalı $y = x - 2$ doğrusu kesik çizgili doğruyla $(-1, -3)$ noktasında buluşur. Bu nokta V üzerinde değildir.
+$y = |x - 2|$ grafiğinin V'si (düz çizgi), $y = 2x - 1$ doğrusu (kesik çizgi) ve ortak noktaları $(1, 1)$. Noktalı $y = x - 2$ doğrusu kesik çizgili doğruyla $(-1, -3)$ noktasında kesişir. Bu nokta V üzerinde değildir.
 :::
 
 ## Mutlak değerlerin toplamları
@@ -95,7 +95,7 @@ Demek ki $x = 2$ ya da $x = -3$. Uzaklık resmi de aynı sonucu verir. Sol taraf
 :::
 
 ::: figure fig:abs-sum {fig=s17-abs-sum width=0.65}
-$y = |x - 1| + |x + 2|$ grafiği: eğim $x < -2$ için $-2$, $[-2, 1]$ üzerinde 0 ve $x > 1$ için 2'dir. $y = 5$ doğrusu grafikle $x = -3$ ve $x = 2$ noktalarında buluşur.
+$y = |x - 1| + |x + 2|$ grafiği: eğim $x < -2$ için $-2$, $[-2, 1]$ üzerinde 0 ve $x > 1$ için 2'dir. $y = 5$ doğrusu grafikle $x = -3$ ve $x = 2$ noktalarında kesişir.
 :::
 
 ::: pitfall pit:abs-forget-check (Yanlış durumun çözümünü tutmak)

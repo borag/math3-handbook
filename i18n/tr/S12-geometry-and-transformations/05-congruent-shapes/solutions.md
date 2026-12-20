@@ -32,7 +32,7 @@ reviewed_by: ""
 
 ::: answer chk:cng-quadrilaterals
 1. $CD = 7$ ve $\angle C = 65^\circ$, @thm:cng-parallelogram ile.
-2. Köşegenler birbirini ortalar, bu yüzden yarılar 5, 5, 3 ve 3'tür.
+2. Köşegenler birbirini ikiye böler, bu yüzden yarılar 5, 5, 3 ve 3'tür.
 3. Her eşkenar dörtgen bir deltoittir, çünkü dört kenarı eşittir. Her deltoit eşkenar dörtgen değildir: $AB = AD = 2$ ve $CB = CD = 3$ olan bir deltoitin kenarları birbirine eşit değildir.
 :::
 
@@ -67,7 +67,7 @@ Karşılıklı kenarlar eşit olduğundan $CD = 6$ cm ve $DA = 4$ cm'dir. Karş�
 :::
 
 ::: solution exr:cng-diagonal-numbers
-1. @prop:cng-rectangle gereği $BD = 10$ cm'dir. Köşegenler birbirini ortalar, bu yüzden $AM = BM = 5$ cm'dir.
+1. @prop:cng-rectangle gereği $BD = 10$ cm'dir. Köşegenler birbirini ikiye böler, bu yüzden $AM = BM = 5$ cm'dir.
 2. @prop:cng-kite gereği $AC$, $BD$'nin orta dikmesidir. Yani $BM = 4$ cm ve $\angle AMB = 90^\circ$'dir.
 :::
 
@@ -91,11 +91,11 @@ $ABC$'nin üç kenarı eşit olsun. $AB = AC$ olduğundan @thm:cng-base-angles i
 :::
 
 ::: solution exr:cng-median
-$ABM$ ve $ACM$ üçgenlerini karşılaştırın. $AB = AC$, $BM = CM$ ve $AM$ ortak kenardır. KKK eşlik kuralı ile $ABM \cong ACM$. Yani $\angle BAM = \angle CAM$ ve $AM$, $A$ köşesindeki açıyı ortalar. Ayrıca $\angle AMB = \angle AMC$'dir. Bu iki açı $BC$ doğrusu üzerinde komşudur, bu yüzden toplamları $180^\circ$'dir ve her biri $90^\circ$'dir.
+$ABM$ ve $ACM$ üçgenlerini karşılaştırın. $AB = AC$, $BM = CM$ ve $AM$ ortak kenardır. KKK eşlik kuralı ile $ABM \cong ACM$. Yani $\angle BAM = \angle CAM$ ve $AM$, $A$ köşesindeki açıyı ikiye böler. Ayrıca $\angle AMB = \angle AMC$'dir. Bu iki açı $BC$ doğrusu üzerinde komşudur, bu yüzden toplamları $180^\circ$'dir ve her biri $90^\circ$'dir.
 :::
 
 ::: solution exr:cng-copy-triangle
-Bir doğru çizin ve üzerinde bir $D$ noktası işaretleyin. $AB$ uzunluğunu $D$'den başlayarak doğru boyunca taşıyın ve ucuna $E$ deyin. $D$ merkezli $AC$ yarıçaplı bir yay ve $E$ merkezli $BC$ yarıçaplı bir yay çizin. Kesişim noktalarından birine $F$ deyin. O zaman $DE = AB$, $DF = AC$ ve $EF = BC$ olur, bu yüzden KKK eşlik kuralı ile $ABC \cong DEF$.
+Bir doğru çizin ve üzerinde bir $D$ noktası işaretleyin. $AB$ uzunluğunu $D$'den başlayarak doğru boyunca taşıyın ve ucuna $E$ deyin. $D$ merkezli $AC$ yarıçaplı bir yay ve $E$ merkezli $BC$ yarıçaplı bir yay çizin. Kesişme noktalarından birine $F$ deyin. O zaman $DE = AB$, $DF = AC$ ve $EF = BC$ olur, bu yüzden KKK eşlik kuralı ile $ABC \cong DEF$.
 :::
 
 ::: solution exr:cng-aas
@@ -133,7 +133,7 @@ Köşegenler $M$ noktasında kesişsin. $MA$, $MB$, $MC$ ve $MD$'nin eşit oldu�
 :::
 
 ::: solution exr:cng-square-test
-Köşegenler $M$ noktasında kesişsin. Birbirini ortalarlar ve eşittirler, bu yüzden $MA = MB = MC = MD$'dir. $AMB$, $BMC$, $CMD$ ve $DMA$ üçgenlerinin $M$ köşesindeki açıları diktir ve aynı iki dik kenara sahiptirler. @prop:cng-legs gereği eştirler, yani $AB = BC = CD = DA$.
+Köşegenler $M$ noktasında kesişsin. Birbirlerini ikiye bölerler ve eşittirler, bu yüzden $MA = MB = MC = MD$'dir. $AMB$, $BMC$, $CMD$ ve $DMA$ üçgenlerinin $M$ köşesindeki açıları diktir ve aynı iki dik kenara sahiptirler. @prop:cng-legs gereği eştirler, yani $AB = BC = CD = DA$.
 
 Dört üçgenin her biri $M$ köşesinde dik açılı bir ikizkenar üçgendir. @thm:cng-base-angles gereği diğer iki açısı eşittir ve toplamları $90^\circ$ olduğundan her biri $45^\circ$'dir. $ABCD$'nin $B$ köşesindeki açısı $\angle ABM + \angle MBC = 45^\circ + 45^\circ = 90^\circ$'dir. Diğer üç köşe de aynıdır. Yani $ABCD$'nin dört kenarı eşit ve dört açısı diktir: bir karedir.
 :::

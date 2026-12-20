@@ -14,21 +14,21 @@ Aynı ölçekte iki rampa. A rampası 5 m yatayda 2 m yükseliyor. B rampası 8 
 
 Rampaları adil biçimde karşılaştırmanın yolu, her birinin yatayda her metre için ne kadar yükseldiğini sormaktır. A rampası her metre için $2 \div 5 = 0.4$ m yükselir. B rampası her metre için $3 \div 8 = 0.375$ m yükselir. Demek ki B rampası daha yüksek olsa da A rampası daha diktir. Dikliği belirleyen yükseklik değildir. Dikliği belirleyen, yükselmenin yatay uzaklığa [[ratio|oranı]]dır.
 
-Bu bölüm, bu fikri [[coordinate-plane|koordinat düzlemi]]ndeki her doğru için bir sayıya dönüştürür. Bir doğrunun iki noktası arasında iki şey ölçeriz: dikey değişimi, yani yükseklikteki değişimi ve yatay değişimi, yani yatay yöndeki değişimi. Bunların bölümü eğimdir. Bölümün ana sonucu, eğimin seçtiğimiz iki noktaya bağlı olmamasıdır. Bir doğrunun herhangi iki noktası aynı eğimi verir. İspat, S12'deki benzer üçgenleri kullanır. Bu sonuçla Bölüm 1'deki sözümüzü de tutarız: $y = mx + b$ doğrusal fonksiyonunun noktaları tek bir doğru üzerinde durur ve bu doğrunun eğimi $m$'dir.
+Bu bölüm, bu fikri [[coordinate-plane|koordinat düzlemi]]ndeki her doğru için bir sayıya dönüştürür. Bir doğrunun iki noktası arasında iki şey ölçeriz: düşey değişimi, yani yükseklikteki değişimi ve yatay değişimi, yani yatay yöndeki değişimi. Bunların bölümü eğimdir. Bölümün ana sonucu, eğimin seçtiğimiz iki noktaya bağlı olmamasıdır. Bir doğrunun herhangi iki noktası aynı eğimi verir. İspat, S12'deki benzer üçgenleri kullanır. Bu sonuçla Bölüm 1'deki sözümüzü de tutarız: $y = mx + b$ doğrusal fonksiyonunun noktaları tek bir doğru üzerinde durur ve bu doğrunun eğimi $m$'dir.
 
 ::: note {for=teachers}
-Bölüm, iki nokta arasındaki dikey ve yatay değişimi koordinat farkları olarak tanımlar, dolayısıyla bunlar negatif olabilir. Eğimi de bunların bölümü olarak tanımlar. Benzer üçgenlerle, eğimin dikey olmayan bir doğrunun her nokta çifti için aynı olduğunu ispatlar. Sonra $y = mx + b$ grafiğinin eğimi $m$ olan bir doğru olduğunu ispatlar. İspatlar S12'den iki bilgiyi kullanır: paralel doğrularda yöndeş açılar eşittir ve benzer üçgenlerin kenarları orantılıdır. Bölüm ayrıca dik kenarları orantılı olan dik üçgenlerin benzerlik kuralını da kullanır. Sık görülen hatalar şunlardır: dikey ve yatay değişimin yer değiştirmesi, noktalar farklı sırayla alındığında işaretin kaybolması ve dikey bir doğruya 0 eğiminin verilmesi. Öğrenciler ayrıca, açılıştaki gibi dikliği yükseklikle değerlendirir ve daha uzun bir doğrunun daha dik olduğunu düşünür.
+Bölüm, iki nokta arasındaki düşey ve yatay değişimi koordinat farkları olarak tanımlar, dolayısıyla bunlar negatif olabilir. Eğimi de bunların bölümü olarak tanımlar. Benzer üçgenlerle, eğimin düşey olmayan bir doğrunun her nokta çifti için aynı olduğunu ispatlar. Sonra $y = mx + b$ grafiğinin eğimi $m$ olan bir doğru olduğunu ispatlar. İspatlar S12'den iki bilgiyi kullanır: paralel doğrularda yöndeş açılar eşittir ve benzer üçgenlerin kenarları orantılıdır. Bölüm ayrıca dik kenarları orantılı olan dik üçgenlerin benzerlik kuralını da kullanır. Sık görülen hatalar şunlardır: düşey ve yatay değişimin yer değiştirmesi, noktalar farklı sırayla alındığında işaretin kaybolması ve düşey bir doğruya 0 eğiminin verilmesi. Öğrenciler ayrıca, açılıştaki gibi dikliği yükseklikle değerlendirir ve daha uzun bir doğrunun daha dik olduğunu düşünür.
 :::
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- iki nokta arasındaki dikey değişimi, yatay değişimi ve eğimi koordinatlardan ya da bir ızgaradan bulmak;
+- iki nokta arasındaki düşey değişimi, yatay değişimi ve eğimi koordinatlardan ya da bir ızgaradan bulmak;
 - iki noktanın sırasının eğimi neden değiştirmediğini açıklamak;
 - bir doğrunun her nokta çiftinin aynı eğimi verdiğini benzer üçgenlerle ispatlamak;
 - $y = mx + b$ grafiğinin eğimi $m$ olan bir doğru olduğunu ispatlamak;
-- eğimi pozitif, negatif ve sıfır olan doğruları ayırt etmek ve dikey bir doğrunun neden eğimi olmadığını açıklamak;
+- eğimi pozitif, negatif ve sıfır olan doğruları ayırt etmek ve düşey bir doğrunun neden eğimi olmadığını açıklamak;
 - doğruların dikliğini eğimlerine bakarak karşılaştırmak;
 - bir doğruyu bir noktasından ve eğiminden çizmek ve eğimi birimli bir oran olarak okumak.
 

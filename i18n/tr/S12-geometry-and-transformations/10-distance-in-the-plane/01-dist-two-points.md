@@ -6,17 +6,17 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S10'da tek bir ızgara doğrusu üzerindeki iki nokta arasındaki uzaklığı bulmuştunuz (@prop:quad-distance). $(a, b)$ ve $(c, b)$ noktaları aynı yatay doğru üzerindedir ve aralarındaki uzaklık $|a - c|$'dir. $(a, b)$ ve $(a, d)$ noktaları aynı dikey doğru üzerindedir ve aralarındaki uzaklık $|b - d|$'dir. Şimdi iki nokta düzlemin herhangi bir yerinde olabilir.
+S10'da tek bir ızgara doğrusu üzerindeki iki nokta arasındaki uzaklığı bulmuştunuz (@prop:quad-distance). $(a, b)$ ve $(c, b)$ noktaları aynı yatay doğru üzerindedir ve aralarındaki uzaklık $|a - c|$'dir. $(a, b)$ ve $(a, d)$ noktaları aynı düşey doğru üzerindedir ve aralarındaki uzaklık $|b - d|$'dir. Şimdi iki nokta düzlemin herhangi bir yerinde olabilir.
 
 ## Izgara üzerinde bir dik üçgen
 
 $A(x_1, y_1)$ ve $B(x_2, y_2)$ noktalarını alın. Harflerin altındaki küçük 1 ve 2 sayıları, koordinatın hangi noktaya ait olduğunu söyler. $A$'dan yatay doğru boyunca, $B$'nin altına ya da üstüne gelene kadar gidin. @fig:dist-legs içindeki gibi $C(x_2, y_1)$ köşesinde durursunuz.
 
 ::: figure fig:dist-legs {fig=s12-dist-legs width=0.55}
-$A(x_1, y_1)$ ve $B(x_2, y_2)$ noktaları ve $C(x_2, y_1)$ köşesi. $AC$ dik kenarı yataydır, $CB$ dik kenarı dikeydir, bu yüzden $C$'deki açı bir dik açıdır.
+$A(x_1, y_1)$ ve $B(x_2, y_2)$ noktaları ve $C(x_2, y_1)$ köşesi. $AC$ dik kenarı yataydır, $CB$ dik kenarı düşeydir, bu yüzden $C$'deki açı bir dik açıdır.
 :::
 
-$AC$ doğru parçası yatay, $CB$ doğru parçası dikeydir. Bu yüzden $ACB$ üçgeninin $C$'de bir dik açısı vardır ve $AB$ onun hipotenüsüdür. @prop:quad-distance gereğince dik kenarlar şunlardır:
+$AC$ doğru parçası yatay, $CB$ doğru parçası düşeydir. Bu yüzden $ACB$ üçgeninin $C$'de bir dik açısı vardır ve $AB$ onun hipotenüsüdür. @prop:quad-distance gereğince dik kenarlar şunlardır:
 $$
 AC = |x_2 - x_1|, \qquad CB = |y_2 - y_1| .
 $$
@@ -32,7 +32,7 @@ $$
 ::: proof
 $x_1 = x_2$ ya da $y_1 = y_2$ ise iki nokta aynı ızgara doğrusu üzerindedir. O zaman iki karenin biri 0 olur ve formül, @prop:quad-distance içindeki gibi $|y_2 - y_1|$ ya da $|x_2 - x_1|$ verir.
 
-Diğer durumda $C(x_2, y_1)$ köşesi hem $A$'dan hem $B$'den farklıdır. $AC$ doğru parçası $y = y_1$ yatay doğrusu üzerinde, $CB$ doğru parçası $x = x_2$ dikey doğrusu üzerindedir. Bu doğrular birbirine diktir, bu yüzden $ACB$ üçgeninin $C$'de bir dik açısı vardır. @prop:quad-distance gereğince $AC = |x_2 - x_1|$ ve $CB = |y_2 - y_1|$'dir. @thm:pyth-theorem gereğince
+Diğer durumda $C(x_2, y_1)$ köşesi hem $A$'dan hem $B$'den farklıdır. $AC$ doğru parçası $y = y_1$ yatay doğrusu üzerinde, $CB$ doğru parçası $x = x_2$ düşey doğrusu üzerindedir. Bu doğrular birbirine diktir, bu yüzden $ACB$ üçgeninin $C$'de bir dik açısı vardır. @prop:quad-distance gereğince $AC = |x_2 - x_1|$ ve $CB = |y_2 - y_1|$'dir. @thm:pyth-theorem gereğince
 $$
 AB^2 = |x_2 - x_1|^2 + |y_2 - y_1|^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2 .
 $$

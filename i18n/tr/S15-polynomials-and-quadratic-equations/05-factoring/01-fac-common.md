@@ -16,15 +16,15 @@ Alanı $6x^2 + 9x$ olan ve bir kenarı $3x$ olan bir dikdörtgen. Dikdörtgen, $
 
 Bir polinomu *çarpanlarına ayırmak*, onu iki ya da daha fazla polinomun çarpımı olarak yazmaktır. Polinomdan daha basit çarpanlar istiyoruz: sayı olmayan her çarpanın derecesi daha düşüktür. Bu sözcük önceki yıllardan gelir; orada $12 = 2 \cdot 2 \cdot 3$ ve $2a + 2b = 2(a + b)$ yazmıştık.
 
-## En büyük ortak çarpan
+## En büyük ortak bölen
 
 $6x^2 + 9x$ ifadesinde her terim $3x$'in katıdır. Bir polinomun her terimini bölen bir tek terimliye, terimlerin *ortak çarpanı* denir.
 
-::: definition def:fac-gcf (En büyük ortak çarpan)
-Bir polinomun terimlerinin katsayıları tam sayı olsun. Terimlerin *en büyük ortak çarpanı*, katsayısı katsayıların en büyük ortak böleni olan ve her harfin kuvveti o harfin terimlerdeki en küçük üssü olan tek terimlidir.
+::: definition def:fac-gcf (En büyük ortak bölen)
+Bir polinomun terimlerinin katsayıları tam sayı olsun. Terimlerin *en büyük ortak böleni*, katsayısı katsayıların en büyük ortak böleni olan ve her harfin kuvveti o harfin terimlerdeki en küçük üssü olan tek terimlidir.
 :::
 
-$6x^2 + 9x$ için 6 ile 9'un en büyük ortak böleni 3'tür ve $x$'in en küçük kuvveti $x^1$'dir. Bu yüzden en büyük ortak çarpan $3x$'tir. Onu dışarı almak için her terimi ona bölün ve bölümleri bir parantezin içine yazın.
+$6x^2 + 9x$ için 6 ile 9'un en büyük ortak böleni 3'tür ve $x$'in en küçük kuvveti $x^1$'dir. Bu yüzden en büyük ortak bölen $3x$'tir. Onu dışarı almak için her terimi ona bölün ve bölümleri bir parantezin içine yazın.
 
 ::: example ex:fac-gcf
 (a) $10a^3 - 15a^2 = 5a^2(2a - 3)$.
@@ -111,7 +111,7 @@ Demek ki $n^3 - n$ üç ardışık tam sayının çarpımıdır. İki ardışık
 Örneğin $5^3 - 5 = 120 = 4 \cdot 5 \cdot 6$ ve $120 = 6 \cdot 20$.
 
 ::: check chk:fac-common
-1. En büyük ortak çarpanı dışarı alın: $14x^2 - 21x$, $9a^3b^2 + 6a^2b^3 - 3a^2b^2$.
+1. En büyük ortak böleni dışarı alın: $14x^2 - 21x$, $9a^3b^2 + 6a^2b^3 - 3a^2b^2$.
 2. $3x(x - 5) + 7(x - 5)$ ve $a(b - 4) - 2(4 - b)$ ifadelerini çarpanlarına ayırın.
 3. Gruplandırarak çarpanlarına ayırın: $x^3 + 5x^2 + 2x + 10$ ve $ab + 3a - 2b - 6$.
 4. $37 \cdot 64 + 37 \cdot 36$ işlemini aklınızdan hesaplayın.

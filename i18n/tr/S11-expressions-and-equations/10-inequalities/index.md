@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - sayı doğrusunu kullanarak bir sayı eklemenin sıralamayı neden koruduğunu ve negatif bir sayıyla çarpmanın sıralamayı neden tersine çevirdiğini açıklamak;
 - birinci dereceden bir eşitsizliği adımlarını belirterek çözmek ve cevabı içinden ve dışından birer sayıyla kontrol etmek;
 - çift taraflı bir eşitsizliği çözmek ve çözüm kümesini bir doğru parçası olarak çizmek;
-- bir sınır içeren problem için eşitsizlik yazmak ve problemin gerektirdiği durumlarda cevabı tam sayı olarak vermek.
+- bir sınır içeren problem için eşitsizlik yazmak ve problemin gerektirdiği durumlarda cevabı doğal sayı olarak vermek.
 
 ## Başlamadan önce
 

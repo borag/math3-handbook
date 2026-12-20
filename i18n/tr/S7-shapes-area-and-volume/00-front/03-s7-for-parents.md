@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kitap, okulda 3. ile 5. sınıflar arasındaki bir çocuk için ve ilkokul geometrisini yeniden öğrenmek isteyen her yetişkin için yazıldı. Kitap, Ondalık Gösterimler ve Yüzde (S6) kitabından sonra gelir ve onun ondalık gösterimlerini ve birimlerini kullanır. Çocuk metni kendi başına okuyabilir, ama bir yetişkin çocukla birlikte keserse, katlarsa, ölçerse ve oyunları oynarsa çok yardımcı olur.
 
-## Kitap neyi öğretir
+## Kitap ne öğretiyor
 
 Bölüm 1 ile 4 şekiller hakkındadır. Bölüm 1 açıyı, kollarının uzunluğu olarak değil, bir dönüş miktarı olarak kurar. Bölüm 2 açıları derece ile ölçer ve bir üçgenin açılarının birlikte bir doğru açı oluşturduğunu bulur. Bölüm 3 dörtgenleri bir soy ağacına yerleştirir: kare özel bir dikdörtgendir, dikdörtgen de özel bir paralelkenardır. Bölüm 4 simetriyi katlayarak ve döndürerek bulur.
 
@@ -16,7 +16,7 @@ Bölüm 5 ile 11 ölçüler hakkındadır: çevre uzunluğu (Bölüm 5), bir dik
 
 $\pi$ sayısı bir ölçüm olarak girer ve yaklaşık 3.14'tür. Kitap, $\pi$ sayısının 3 ile 4 arasında olduğunu gösterir. Ancak aynı sayının her çember için geçerli olduğunun ispatı ve dairenin alanının ispatı S12 (Geometri ve Dönüşümler) kitabını bekler.
 
-## Üç sık görülen güçlük
+## Üç sık güçlük
 
 Bu hatalar çocuklarda da yetişkinlerde de yaygındır ve zayıf bir öğrencinin belirtisi değildir. Her bölümdeki “Aileler için” notu, bölümün hedefini, sık görülen hataları ve nasıl yardım edileceğini verir.
 

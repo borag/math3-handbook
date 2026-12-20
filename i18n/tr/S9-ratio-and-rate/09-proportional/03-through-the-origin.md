@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$(x, y)$ değer ikilisi bir ızgara üzerinde bir noktadır: $x$ kadar sağa, $y$ kadar yukarı gidin. İki eksenin buluştuğu $(0, 0)$ noktasına ızgaranın orijini denir. Bölüm 4'te sabit bir hızın noktaları orijinden geçen bir doğru üzerinde duruyordu. Bu, her doğru orantı için geçerlidir.
+$(x, y)$ değer ikilisi bir ızgara üzerinde bir noktadır: $x$ kadar sağa, $y$ kadar yukarı gidin. İki eksenin kesiştiği $(0, 0)$ noktasına ızgaranın orijini denir. Bölüm 4'te sabit bir hızın noktaları orijinden geçen bir doğru üzerinde duruyordu. Bu, her doğru orantı için geçerlidir.
 
 ## 0'dan geçen bir doğru
 
@@ -49,15 +49,15 @@ Sabit hızla giden iki arabanın süreye göre aldığı yol. A arabası $(2, 16
 Tersi de doğrudur: orijinden geçen bir doğru her zaman bir doğru orantının grafiğidir.
 
 ::: proposition prop:prp-line-converse (Orijinden geçen bir doğru orantılıdır)
-Bir ilişkinin $(x, y)$ noktaları orijinden geçen bir doğru üzerinde dursun ve bu doğru dikey eksen olmasın. O zaman $y$, $x$ ile orantılıdır.
+Bir ilişkinin $(x, y)$ noktaları orijinden geçen bir doğru üzerinde dursun ve bu doğru düşey eksen olmasın. O zaman $y$, $x$ ile orantılıdır.
 :::
 
 ::: proof
-Doğru dikey eksen değildir, bu yüzden $x = 1$ üzerindeki dikey doğruyu bir noktada keser. Bu noktaya $(1, k)$ deyin. @prop:prp-line uyarınca $y = k \times x$ grafiği, $(0, 0)$ ve $(1, k)$ noktalarından geçen bir doğrudur. Verilen iki noktadan yalnızca bir doğru geçer. Bu yüzden ilişkinin doğrusu $y = k \times x$ grafiğidir ve her ikilide $y = k \times x$ olur. @prop:prp-equation uyarınca $y$, $x$ ile orantılıdır.
+Doğru düşey eksen değildir, bu yüzden $x = 1$ üzerindeki düşey doğruyu bir noktada keser. Bu noktaya $(1, k)$ deyin. @prop:prp-line uyarınca $y = k \times x$ grafiği, $(0, 0)$ ve $(1, k)$ noktalarından geçen bir doğrudur. Verilen iki noktadan yalnızca bir doğru geçer. Bu yüzden ilişkinin doğrusu $y = k \times x$ grafiğidir ve her ikilide $y = k \times x$ olur. @prop:prp-equation uyarınca $y$, $x$ ile orantılıdır.
 :::
 
 ::: pitfall pit:prp-straight-not-enough (Bir doğru olması yetmez)
-Orijinden geçmeyen bir doğru, bir doğru orantının grafiği değildir. @sec:same-ratio-every-time içindeki taksinin noktaları $(1, 7)$, $(2, 9)$ ve $(3, 11)$'dir. Bunlar bir doğru üzerinde durur ama doğru dikey ekseni 0'da değil, 5'te keser. İkisini de kontrol edin: bir doğru olması ve orijinden geçmesi.
+Orijinden geçmeyen bir doğru, bir doğru orantının grafiği değildir. @sec:same-ratio-every-time kısmındaki taksinin noktaları $(1, 7)$, $(2, 9)$ ve $(3, 11)$'dir. Bunlar bir doğru üzerinde durur ama doğru düşey ekseni 0'da değil, 5'te keser. İkisini de kontrol edin: bir doğru olması ve orijinden geçmesi.
 :::
 
 ::: check chk:prp-graph

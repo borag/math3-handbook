@@ -16,4 +16,4 @@ Bölüm 10'da kesirleri böleceksiniz. Orada kesirlerin çarpmasını kullanırs
 
 ## Çocukla birlikte okuyan yetişkin için
 
-$\frac{a}{b} \times \frac{c}{d} = \frac{ac}{bd}$ eşitliğinin bir dikdörtgenin alanından nasıl çıktığı, [@wu2011] kaynağının 2. Kısmındadır. Orada çarpım önce “$\frac{c}{d}$ kesrinin $\frac{a}{b}$ kadarı” olarak tanımlanır ve alan modeli yalnızca bir resim değil, bir ispattır. Kâğıt katlamayla ders fikirleri ve sık yapılan hatalar (bir çarpım için ortak payda bulmak ve çarpmanın sayıyı hep büyüttüğüne inanmak) [@vandewalle2019] kaynağının 16. Bölümündedir.
+$\frac{a}{b} \times \frac{c}{d} = \frac{ac}{bd}$ eşitliğinin bir dikdörtgenin alanından nasıl çıktığı, [@wu2011] kaynağında Kısım 2'dedir. Orada çarpım önce “$\frac{c}{d}$ kesrinin $\frac{a}{b}$ kadarı” olarak tanımlanır ve alan modeli yalnızca bir resim değil, bir ispattır. Kâğıt katlamayla ders fikirleri ve sık yapılan hatalar (bir çarpım için ortak payda bulmak ve çarpmanın sayıyı hep büyüttüğüne inanmak) [@vandewalle2019] kaynağında Bölüm 16'dadır.

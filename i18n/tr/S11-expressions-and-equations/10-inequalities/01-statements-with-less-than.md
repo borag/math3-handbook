@@ -52,7 +52,7 @@ Adım 2. Çözümler $2$, $2.5$ ve $10$'dur. Bunlar @fig:ine-four-signs içindek
 
 ## Sayıları bir tabloda deneyin
 
-Bir değer tablosu, bir eşitsizliğin hangi sayılar için doğru olduğunu gösterir. @fig:ine-test-numbers, $2x + 1 < 9$ eşitsizliğinde $0$'dan $6$'ya kadar olan tam sayıları dener.
+Bir değer tablosu, bir eşitsizliğin hangi sayılar için doğru olduğunu gösterir. @fig:ine-test-numbers, $2x + 1 < 9$ eşitsizliğinde $0$'dan $6$'ya kadar olan doğal sayıları dener.
 
 ::: figure fig:ine-test-numbers {fig=s11-ine-test-numbers width=0.75}
 $2x + 1 < 9$ eşitsizliği $0, 1, 2, 3$ için doğru, $4, 5, 6$ için yanlıştır. Değişim, $2x + 1 = 9$ eşitliğinin sağlandığı $4$'te olur.

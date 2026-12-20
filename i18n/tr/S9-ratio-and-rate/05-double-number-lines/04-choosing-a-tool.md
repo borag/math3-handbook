@@ -16,7 +16,7 @@ Bir problem, üç araç. (a) Şeritler: 5 kutu 35 eder, bu yüzden bir kutu 7 ed
 
 ## Her araç neyi en iyi gösterir
 
-Şerit modeli bir bütünün parçalarını gösterir. Her kutu oranın bir birimidir ve iki niceliğin toplamını ve farkını görebilirsiniz. Hikâye bir miktarı paylaştırıyorsa ya da bir toplam veya fark veriyorsa şerit kullanın, @sec:sharing-in-a-ratio içindeki gibi.
+Şerit modeli bir bütünün parçalarını gösterir. Her kutu oranın bir birimidir ve iki niceliğin toplamını ve farkını görebilirsiniz. Hikâye bir miktarı paylaştırıyorsa ya da bir toplam veya fark veriyorsa şerit kullanın, @sec:sharing-in-a-ratio kısmındaki gibi.
 
 Oran tablosu çiftleri sütunlar hâlinde sıralar ve oklar adımları gösterir. Sütunların sıralı olması ya da ölçeğe uygun olması gerekmez. Sayılar büyükse ya da kullanışsızsa veya çok sayıda çifte ihtiyacınız varsa tablo kullanın.
 

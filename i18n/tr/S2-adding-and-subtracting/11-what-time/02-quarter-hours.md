@@ -14,7 +14,7 @@ Dört saat kadranı. Her biri, bir öncekinden bir saatin dörtte biri kadar son
 
 Yelkovan 3'ü gösterdiğinde turun dörtte biri kadar gitmiştir. Bu, saatin **çeyrek geçe** olduğunu gösterir: saat başını 15 dakika geçmiştir. Yelkovan 9'u gösterdiğinde turun dörtte üçü kadar gitmiştir. Bir sonraki tam saate saatin yalnızca dörtte biri kalmıştır. Bu, bir sonraki saate **çeyrek kala** olduğunu gösterir: saat başını 45 dakika geçmiştir ve bir sonraki saate 15 dakika vardır.
 
-::: proposition prop:time-quarters (Saatin çeyrekleri)
+::: proposition prop:time-quarters (Bir saatin çeyrekleri)
 Bir saatin dörtte biri 15 dakikadır, yarım saat ise 30 dakikadır. 3'ü çeyrek geçe, 3'ü 15 dakika geçe demektir. 3 buçuk, 3'ü 30 dakika geçe demektir. 4'e çeyrek kala, 3'ü 45 dakika geçe demektir, yani 4'e 15 dakika vardır.
 :::
 

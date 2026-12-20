@@ -81,7 +81,7 @@ Her durumda en uzun kenarın karesini, diğer iki karenin toplamıyla karşıla�
 :::
 
 ::: solution exr:pyt-triples-table
-$(5, 1)$ için $(24, 10, 26)$, $(5, 3)$ için $(16, 30, 34)$, $(6, 5)$ için $(11, 60, 61)$ ve $(7, 2)$ için $(45, 28, 53)$ bulunur. Kontrol: $45^2 + 28^2 = 2025 + 784 = 2809 = 53^2$. İlk ikisinin ortak çarpanı 2'dir, çünkü $m$ ve $n$ ikisi de tektir. Son ikisi ilkeldir: 61 ve 53 asal sayıdır ve diğer sayıları bölmez.
+$(5, 1)$ için $(24, 10, 26)$, $(5, 3)$ için $(16, 30, 34)$, $(6, 5)$ için $(11, 60, 61)$ ve $(7, 2)$ için $(45, 28, 53)$ bulunur. Kontrol: $45^2 + 28^2 = 2025 + 784 = 2809 = 53^2$. İlk ikisinin ortak böleni 2'dir, çünkü $m$ ve $n$ ikisi de tektir. Son ikisi ilkeldir: 61 ve 53 asal sayıdır ve diğer sayıları bölmez.
 :::
 
 ::: solution exr:pyt-screen
@@ -192,7 +192,7 @@ Uzunluğu $s$ olan bir doğru parçası üzerindeki yarım dairenin alanı $\tfr
 
 (b) $x$ ve $y$ ikisi de tekse, $x^2 + y^2$ sayısının 4'e bölümünden kalan 2'dir. (a) ile hiçbir kare böyle değildir. Bu yüzden $x$ ya da $y$ çifttir.
 
-(c) $x$ ve $y$ ikisi de çiftse $z^2$ çifttir, bu yüzden $z$ çifttir ve 2 ortak çarpandır. İlkel bir üçlüde bu olamaz, bu yüzden (b) ile $x$ ile $y$'den yalnızca biri çifttir. O zaman $z^2 = x^2 + y^2$ sayısının 4'e bölümünden kalan 1'dir, bu yüzden $z$ tektir.
+(c) $x$ ve $y$ ikisi de çiftse $z^2$ çifttir, bu yüzden $z$ çifttir ve 2 ortak bölendir. İlkel bir üçlüde bu olamaz, bu yüzden (b) ile $x$ ile $y$'den yalnızca biri çifttir. O zaman $z^2 = x^2 + y^2$ sayısının 4'e bölümünden kalan 1'dir, bu yüzden $z$ tektir.
 :::
 
 ::: hint exr:pyt-spider
@@ -204,5 +204,5 @@ Yol bir yüzden komşu bir yüze geçer. İki yüzü tek bir dikdörtgene açın
 :::
 
 ::: hint exr:pyt-all-triples
-$y^2 = (z - x)(z + x)$ yazın. $z - x$ ve $z + x$ sayılarının çift olduğunu ve $\tfrac{z + x}{2}$ ile $\tfrac{z - x}{2}$ sayılarının ortak çarpanı olmadığını gösterin. Çarpımları $(\tfrac{y}{2})^2$ karesidir, bu yüzden her biri bir karedir: $\tfrac{z + x}{2} = m^2$ ve $\tfrac{z - x}{2} = n^2$.
+$y^2 = (z - x)(z + x)$ yazın. $z - x$ ve $z + x$ sayılarının çift olduğunu ve $\tfrac{z + x}{2}$ ile $\tfrac{z - x}{2}$ sayılarının ortak böleni olmadığını gösterin. Çarpımları $(\tfrac{y}{2})^2$ karesidir, bu yüzden her biri bir karedir: $\tfrac{z + x}{2} = m^2$ ve $\tfrac{z - x}{2} = n^2$.
 :::

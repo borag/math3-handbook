@@ -36,7 +36,7 @@ $\frac{1}{\sqrt{3} - 1}$ için ne yapmalı? $\sqrt{3}$ ile çarparsak payda $3 -
 $$ \left(\sqrt{3} - 1\right)\left(\sqrt{3} + 1\right) = 3 + \sqrt{3} - \sqrt{3} - 1 = 2. $$
 
 ::: definition def:surd-conjugate (Eşlenik)
-$p$, $q$ ve $r$ rasyonel sayılar olsun; $r > 0$, $q \ne 0$ ve $\sqrt{r}$ kareköklü bir ifade olsun. $p + q\sqrt{r}$ sayısının **eşlenik**i $p - q\sqrt{r}$ sayısıdır. Aynı biçimde $\sqrt{a} + \sqrt{b}$ sayısının eşleniği $\sqrt{a} - \sqrt{b}$ sayısıdır.
+$p$, $q$ ve $r$ rasyonel sayılar olsun; $r > 0$, $q \ne 0$ ve $\sqrt{r}$ kareköklü bir ifade olsun. $p + q\sqrt{r}$ sayısı için $p - q\sqrt{r}$ sayısına **eşlenik** denir. Aynı biçimde $\sqrt{a} + \sqrt{b}$ sayısının eşleniği $\sqrt{a} - \sqrt{b}$ sayısıdır.
 :::
 
 Buna göre $2 + 3\sqrt{5}$ sayısının eşleniği $2 - 3\sqrt{5}$, $\sqrt{3} - 1 = -1 + \sqrt{3}$ sayısının eşleniği $-1 - \sqrt{3}$ ve $\sqrt{7} - \sqrt{2}$ sayısının eşleniği $\sqrt{7} + \sqrt{2}$ sayısıdır. İşaret yalnızca kareköklü kısmın önünde değişir. $\sqrt{3} - 1$ için $\sqrt{3} + 1$ sayısını da kullanabiliriz: bu, eşleniğin $-1$ katıdır ve aynı işi görür.

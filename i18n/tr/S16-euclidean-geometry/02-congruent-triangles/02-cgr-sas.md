@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir üçgenin iki kenarı bir köşede buluşur ve orada bir açı oluşturur. $ABC$ üçgeninde $AB$ ve $AC$ kenarları $A$ köşesinde buluşur ve $\angle BAC$ açısı bu kenarların arasında kalır. Bu açıya $AB$ ve $AC$ kenarlarının **aradaki açı**sı deriz. $\angle B$ açısı $AB$ ve $AC$ kenarlarının arasında değildir: yalnızca $AB$ kenarının bir ucunda yer alır.
+Bir üçgenin iki kenarı bir köşede kesişir ve orada bir açı oluşturur. $ABC$ üçgeninde $AB$ ve $AC$ kenarları $A$ köşesinde kesişir ve $\angle BAC$ açısı bu kenarların arasında kalır. Bu açıya $AB$ ve $AC$ kenarlarının **aradaki açı**sı deriz. $\angle B$ açısı $AB$ ve $AC$ kenarlarının arasında değildir: yalnızca $AB$ kenarının bir ucunda yer alır.
 
 Bir üçgenin iki kenarını ve bu kenarların arasındaki açıyı bildiğinizi varsayın. Açıyı çizin ve iki uzunluğu kollarının üzerine işaretleyin. İki işaret öbür iki köşedir ve aralarındaki doğru parçası üçüncü kenardır. Demek ki iki kenar ve aradaki açı üçgeni belirliyor gibi görünür. İlk kuralımız tam da bunu söyler ve onu bir aksiyom olarak kabul ederiz.
 
@@ -56,7 +56,7 @@ $AB$ ve $CD$ doğru parçaları, @fig:cgr-bisect içindeki gibi, ikisinin de ort
 Aynı eşlik, ek bir çaba gerektirmeden $\angle MAC = \angle MBD$ ve $\angle MCA = \angle MDB$ eşitliklerini de verir.
 :::
 
-2. satıra bakın. $\angle AMC$ açısı, 1. ve 3. satırlardaki $AM$ ve $CM$ kenarlarının arasında kalır. Yani KAK kuralının istediği gibi aradaki açıdır. KAK kuralını kullanmadan önce açının iki kenarın arasında, onların buluştuğu köşede durduğunu kontrol edin. Böyle olmadığında nelerin ters gidebileceğini @sec:cgr-using gösterir.
+2. satıra bakın. $\angle AMC$ açısı, 1. ve 3. satırlardaki $AM$ ve $CM$ kenarlarının arasında kalır. Yani KAK kuralının istediği gibi aradaki açıdır. KAK kuralını kullanmadan önce açının iki kenarın arasında, onların kesiştiği köşede durduğunu kontrol edin. Böyle olmadığında nelerin ters gidebileceğini @sec:cgr-using gösterir.
 
 ::: check chk:cgr-sas
 1. $PQR$ üçgeninde $PQ$ ve $QR$ kenarlarının arasındaki açı hangisidir?

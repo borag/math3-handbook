@@ -63,7 +63,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pcof-two-shops
-A mağazasında indirim 120'nin dörtte biridir, yani 30'dur. Bu yüzden oyuncak 90'a gelir. B mağazasında indirim 100'ün %5'idir, yani 5'tir. Bu yüzden oyuncak 95'e gelir. Oyuncak A mağazasında $95 - 90 = 5$ daha ucuzdur.
+A dükkânında indirim 120'nin dörtte biridir, yani 30'dur. Bu yüzden oyuncak 90'a gelir. B dükkânında indirim 100'ün %5'idir, yani 5'tir. Bu yüzden oyuncak 95'e gelir. Oyuncak A dükkânında $95 - 90 = 5$ daha ucuzdur.
 :::
 
 ::: solution exr:pcof-quiz-order

@@ -16,7 +16,7 @@ $r$ ve $s$ harflerinden oluşan bir ifade, $r$ ile $s$ yer değiştirdiğinde de
 
 $r + s$ toplamı ve $rs$ çarpımı simetriktir. $r^2 + s^2$, $\frac1r + \frac1s$, $(r - s)^2$ ve $r^2s + rs^2$ ifadeleri de simetriktir. $r - s$ farkı simetrik değildir: yer değiştirme $s - r$ verir ve $r \ne s$ iken bu farklı bir sayıdır. $r + 2s$ ifadesi de simetrik değildir.
 
-Simetrik ifadeler neden Vieta formülleri için uygundur? Bir denklemin katsayıları hangi kökün $r$, hangisinin $s$ olduğunu söylemez. $S$ toplamı ve $P$ çarpımı çifti verir ama sırasını vermez. @fig:vieta-swap içinde $x + y = 5$ doğrusu ile $xy = 3$ eğrisi iki noktada buluşur: $(r, s)$ ve $(s, r)$. Bu noktalar birbirinin $y = x$ doğrusuna göre ayna görüntüsüdür. Yalnızca $S$ ve $P$ kullanarak hesapladığımız bir sayı, iki sıra için de aynı olmalıdır.
+Simetrik ifadeler neden Vieta formülleri için uygundur? Bir denklemin katsayıları hangi kökün $r$, hangisinin $s$ olduğunu söylemez. $S$ toplamı ve $P$ çarpımı çifti verir ama sırasını vermez. @fig:vieta-swap içinde $x + y = 5$ doğrusu ile $xy = 3$ eğrisi iki noktada kesişir: $(r, s)$ ve $(s, r)$. Bu noktalar birbirinin $y = x$ doğrusuna göre ayna görüntüsüdür. Yalnızca $S$ ve $P$ kullanarak hesapladığımız bir sayı, iki sıra için de aynı olmalıdır.
 
 ::: figure fig:vieta-swap {fig=s15-vieta-swap width=0.8}
 Toplamı $x + y = 5$ olan (bir doğru) ve çarpımı $xy = 3$ olan (iki kollu bir eğri) $(x, y)$ noktaları. İki ortak nokta $(r, s)$ ve $(s, r)$ noktalarıdır ve kesik çizgili $y = x$ doğrusuna göre birbirinin ayna görüntüsüdür.

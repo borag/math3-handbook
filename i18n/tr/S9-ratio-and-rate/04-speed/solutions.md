@@ -96,7 +96,7 @@ Toplam yol $4 + 6 = 10$ km'dir. Toplam süre $10 + 5 + 15 = 30$ dakikadır, yani
 :::
 
 ::: solution exr:spd-there-back-again
-Gidiş $90 \div 45 = 2$ saat sürer. Dönüş $90 \div 90 = 1$ saat sürer. Kamyonet 3 saatte 180 km gider, yani ortalama hız $180 \div 3 = 60$ km/sa'tir. İki hızın aritmetik ortalaması $(45 + 90) \div 2 = 67.5$ km/sa'tir. Ortalama hız, @prop:spd-equal-distances içindeki önermenin söylediği gibi aritmetik ortalamadan azdır.
+Gidiş $90 \div 45 = 2$ saat sürer. Dönüş $90 \div 90 = 1$ saat sürer. Kamyonet 3 saatte 180 km gider, yani ortalama hız $180 \div 3 = 60$ km/sa'tir. İki hızın aritmetik ortalaması $(45 + 90) \div 2 = 67.5$ km/sa'tir. Ortalama hız, @prop:spd-equal-distances önermesindeki önermenin söylediği gibi aritmetik ortalamadan azdır.
 :::
 
 ::: solution exr:spd-draw-graph

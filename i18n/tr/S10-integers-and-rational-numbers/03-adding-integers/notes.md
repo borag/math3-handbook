@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-*Matematik Sanatı Üzerine Dokuz Bölüm* adlı eserin 8. bölümü, pozitif ve negatif sayıları toplama ve çıkarma için bir kural içerir [@shen1999]. Bu kural, birkaç bilinmeyen miktar içeren problemleri sayma çubuklarından oluşan dizilerle çözmek için gereklidir. Kural, aynı işaretli sayılar için “aynı ad”, farklı işaretli sayılar için “farklı adlar” ifadelerini kullanır. Toplama için, adlar aynıysa büyüklükleri toplamanızı, adlar farklıysa küçük büyüklüğü büyük olandan çıkarmanızı söyler [@shen1999]. Bunlar @sec:rules-for-adding içindeki iki kuraldır.
+*Matematik Sanatı Üzerine Dokuz Bölüm* adlı eserin sekizinci bölümü, pozitif ve negatif sayıları toplama ve çıkarma için bir kural içerir [@shen1999]. Bu kural, birkaç bilinmeyen miktar içeren problemleri sayma çubuklarından oluşan dizilerle çözmek için gereklidir. Kural, aynı işaretli sayılar için “aynı ad”, farklı işaretli sayılar için “farklı adlar” ifadelerini kullanır. Toplama için, adlar aynıysa büyüklükleri toplamanızı, adlar farklıysa küçük büyüklüğü büyük olandan çıkarmanızı söyler [@shen1999]. Bunlar @sec:rules-for-adding içindeki iki kuraldır.
 
 Brahmagupta, 628 tarihli kitabında servet, borç ve sıfır toplamları için kurallar verdi [@smith1925]. Bugünkü sözcüklerle, iki borcun toplamı bir borçtur, bir servet ile bir borcun toplamı ise ikisinin farkıdır. Bir servet ile ona eşit bir borcun toplamı sıfırdır.
 

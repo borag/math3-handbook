@@ -22,7 +22,7 @@ Bu, @prop:equiv-multiply önermesinin tersten okunuşudur: $\frac{3}{4} = \frac{
 
 $\frac{3}{4}$ kesrini daha sade yapabilir miyiz? 3 ve 4 sayılarının 1'den büyük bir ortak böleni yoktur. Dörtte birleri, hem boyalı 3 tane dörtte bire hem de 4 tane dörtte bire uyan eşit gruplar hâlinde bir araya getiremeyiz. Yani $\frac{3}{4}$ olabildiğince sadedir.
 
-Payı ile paydasının 1'den büyük ortak böleni yoksa kesir **en sade biçim**dedir. Her kesrin en sade biçimde tam olarak bir denk kesri vardır. Bu, en küçük sayılı addır.
+Payı ile paydasının 1'den büyük ortak böleni yoksa kesir **en sade biçim**dedir. Her kesrin en sade biçimde tek bir denk kesri vardır. Bu, en küçük sayılı addır.
 
 ::: example ex:equiv-twelve-eighteen (On sekizde on iki)
 $\frac{12}{18}$ kesrini en sade biçimde yazın. 12 ve 18 çifttir, ikisini de 2'ye bölün: $\frac{12}{18} = \frac{6}{9}$. Şimdi 6 ve 9 ikisi de 3'ün çarpım tablosundadır, ikisini de 3'e bölün: $\frac{6}{9} = \frac{2}{3}$. 2 ve 3 sayılarının 1'den büyük ortak böleni yoktur. Demek ki en sade biçim $\frac{2}{3}$'dir.

@@ -17,7 +17,7 @@ $ABCD$ bir paralelkenar olsun.
 
 1. Karşılıklı kenarları eşittir: $AB = CD$ ve $BC = DA$.
 2. Karşılıklı açıları eşittir: $\angle A = \angle C$ ve $\angle B = \angle D$.
-3. Köşegenleri birbirini ortalar.
+3. Köşegenleri birbirini ikiye böler.
 :::
 
 @fig:cng-parallelogram ispatın iki adımını gösteriyor.
@@ -27,9 +27,9 @@ $ABCD$ bir paralelkenar olsun.
 :::
 
 ::: proof
-1. ve 2. kısımlar. $AC$ köşegeni $AB$ ve $DC$ paralel doğrularını keser. @thm:apl-alternate gereğince $\angle BAC = \angle DCA$ olur. $AC$ aynı zamanda $AD$ ve $BC$ paralel doğrularını da keser, bu yüzden $\angle BCA = \angle DAC$ olur. $ABC$ ve $CDA$ üçgenlerinin ortak kenarı $AC$'dir ve bu kenarın uçlarındaki açılar eşittir. @thm:cng-asa gereğince $ABC \cong CDA$ olur. Böylece $AB = CD$, $BC = DA$ ve $\angle B = \angle D$ bulunur. $A$ açısı, $BAC$ ve $CAD$ açılarının toplamıdır. $C$ açısı da bunlara eşit iki açının toplamıdır. Böylece $\angle A = \angle C$ olur.
+1. ve 2. maddeler. $AC$ köşegeni $AB$ ve $DC$ paralel doğrularını keser. @thm:apl-alternate gereğince $\angle BAC = \angle DCA$ olur. $AC$ aynı zamanda $AD$ ve $BC$ paralel doğrularını da keser, bu yüzden $\angle BCA = \angle DAC$ olur. $ABC$ ve $CDA$ üçgenlerinin ortak kenarı $AC$'dir ve bu kenarın uçlarındaki açılar eşittir. @thm:cng-asa gereğince $ABC \cong CDA$ olur. Böylece $AB = CD$, $BC = DA$ ve $\angle B = \angle D$ bulunur. $A$ açısı, $BAC$ ve $CAD$ açılarının toplamıdır. $C$ açısı da bunlara eşit iki açının toplamıdır. Böylece $\angle A = \angle C$ olur.
 
-3. kısım. Köşegenler $M$'de kesişsin. $ABM$ ve $CDM$ üçgenlerini karşılaştırın. 1. kısım gereğince $AB = CD$ olur. $AC$ köşegeni $\angle BAM = \angle DCM$ eşitliğini, $BD$ köşegeni de $\angle ABM = \angle CDM$ eşitliğini verir. İkisi de @thm:apl-alternate ile bulunur. @thm:cng-asa gereğince $ABM \cong CDM$ olur. Böylece $AM = CM$ ve $BM = DM$ bulunur.
+3. madde. Köşegenler $M$'de kesişsin. $ABM$ ve $CDM$ üçgenlerini karşılaştırın. 1. madde gereğince $AB = CD$ olur. $AC$ köşegeni $\angle BAM = \angle DCM$ eşitliğini, $BD$ köşegeni de $\angle ABM = \angle CDM$ eşitliğini verir. İkisi de @thm:apl-alternate ile bulunur. @thm:cng-asa gereğince $ABM \cong CDM$ olur. Böylece $AM = CM$ ve $BM = DM$ bulunur.
 :::
 
 1. kısmın karşıtı da doğrudur. $ABCD$ dörtgeninde $AB = CD$ ve $BC = DA$ ise @thm:cng-sss gereğince $ABC \cong CDA$ olur. Böylece $\angle BAC = \angle DCA$ olur ve @thm:apl-parallel-test, $AB \parallel DC$ sonucunu verir. Aynı biçimde $AD \parallel BC$ olur, yani $ABCD$ bir paralelkenardır.
@@ -59,7 +59,7 @@ $ABCD$ bir dikdörtgen olsun. $ABC$ ve $BAD$ üçgenlerini karşılaştırın. O
 :::
 
 ::: proposition prop:cng-kite (Deltoitin köşegenleri)
-$ABCD$, $AB = AD$ ve $CB = CD$ olan bir deltoit olsun. O zaman $AC$ doğrusu, $BD$ köşegeninin orta dikmesidir. Yani köşegenler dik açıyla kesişir ve $AC$, $BD$'yi ortalar.
+$ABCD$, $AB = AD$ ve $CB = CD$ olan bir deltoit olsun. O zaman $AC$ doğrusu, $BD$ köşegeninin orta dikmesidir. Yani köşegenler dik açıyla kesişir ve $AC$, $BD$'yi ikiye böler.
 :::
 
 ::: proof
@@ -81,7 +81,7 @@ Dikdörtgenin köşegenleri eşittir. Bir öğrenci bunu tersinden okur: “Kö�
 ::: example ex:cng-rhombus (Eşkenar dörtgenin bir köşegeni)
 $ABCD$ eşkenar dörtgeninin kenarları 5 cm'dir ve $AC$ köşegeni 8 cm'dir. $BD$ köşegeni kaç cm'dir?
 
-Adım 1. Köşegenler $M$ noktasında dik açıyla kesişir ve birbirini ortalar. Yani $AM = 4$ cm olur.
+Adım 1. Köşegenler $M$ noktasında dik açıyla kesişir ve birbirini ikiye böler. Yani $AM = 4$ cm olur.
 
 Adım 2. $ABM$ üçgeninin $M$'de dik açısı vardır ve $AB = 5$ cm, $AM = 4$ cm'dir. $AM$'yi çizin, $M$'de ona dik doğruyu çizin ve $A$ merkezli 5 cm yarıçaplı bir yay çizin. Yay, bu dik doğruyu $B$'de keser ve $BM = 3$ cm ölçersiniz. Bölüm 9 bu uzunluğu bir hesapla bulur (@thm:pyth-theorem).
 

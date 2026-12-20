@@ -16,7 +16,7 @@ reviewed_by: ""
 ::: answer chk:hpl-test
 1. $0 + 0 \geq 4$ yanlıştır, bu yüzden çözümler $x + 2y = 4$ doğrusunun $(0, 0)$ noktasını içermeyen tarafındadır, yani doğrunun üstündedir.
 2. $2y < 8 - 4x$, yani $y < -2x + 4$. Çözümler sınır doğrusunun altındadır.
-3. $x = -1$ dikey doğrusunun solundaki noktalar. Eşitsizlik katı olduğu için doğru kesiklidir.
+3. $x = -1$ düşey doğrusunun solundaki noktalar. Eşitsizlik katı olduğu için doğru kesiklidir.
 4. Burada $q = 3 > 0$ olduğundan $-x + 3y \leq 6$ alt tarafı verirdi. Eşitsizlikte $\geq$ var, bu yüzden çözümler öbür taraftadır, yani doğrunun üzerinde ve üstündedir. Doğrudan: $3y \geq x + 6$ ifadesi $y \geq \frac{1}{3}x + 2$ verir.
 :::
 
@@ -41,7 +41,7 @@ $(0, 0)$ için: $0 \leq -2$ yanlıştır. $(1, 1)$ için: $1 \leq 1$ doğrudur. 
 ::: solution exr:hpl-solid-dashed
 1. Kesikli, alt taraf.
 2. Kesiksiz, üst taraf.
-3. Kesikli, $x = 4$ dikey doğrusunun sağı.
+3. Kesikli, $x = 4$ düşey doğrusunun sağı.
 4. Kesiksiz, alt taraf.
 :::
 
@@ -105,7 +105,7 @@ $v_A = 0 + 12 = 12$ ve $v_B = 12 + 3 = 15$. $A$'dan $B$'ye giden yolun üçte bi
 :::
 
 ::: solution exr:hpl-garden
-Eşitsizlikler $x + y \leq 20$, $3x + y \leq 36$, $x \geq 0$ ve $y \geq 0$'dır. Köşeler $(0, 0)$, $3x = 36$ olan $(12, 0)$, $y = 20$ olan $(0, 20)$ ve $x + y = 20$ ile $3x + y = 36$ doğrularının kesişim noktasıdır. Denklemleri çıkarmak $2x = 16$ verir, yani $x = 8$ ve $y = 12$.
+Eşitsizlikler $x + y \leq 20$, $3x + y \leq 36$, $x \geq 0$ ve $y \geq 0$'dır. Köşeler $(0, 0)$, $3x = 36$ olan $(12, 0)$, $y = 20$ olan $(0, 20)$ ve $x + y = 20$ ile $3x + y = 36$ doğrularının kesişme noktasıdır. Denklemleri çıkarmak $2x = 16$ verir, yani $x = 8$ ve $y = 12$.
 
 Köşelerde $5x + 3y$ değeri 0, 60, 60 ve $40 + 36 = 76$'dır. En iyi plan, 8 metrekare domates ve 12 metrekare fasulyedir ve getirisi 76'dır.
 :::
@@ -135,7 +135,7 @@ Bölüm 8'deki, bir denklem sisteminin çözüm formülünü kullanın.
 :::
 
 ::: solution exr:hpl-whole-corner
-$ae - bd \neq 0$ olduğundan Bölüm 8'deki formül tek kesişim noktasını verir:
+$ae - bd \neq 0$ olduğundan Bölüm 8'deki formül tek kesişme noktasını verir:
 $$x = \frac{ce - bf}{ae - bd}, \qquad y = \frac{af - cd}{ae - bd}.$$
 Paylar tam sayıdır ve payda 1 ya da $-1$'dir. Yani $x$ ve $y$ tam sayıdır.
 

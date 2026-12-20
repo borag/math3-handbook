@@ -18,7 +18,7 @@ Her el sıkışma için bir çizgi. 2 kişi 1, 3 kişi 3, 4 kişi 6 ve 5 kişi 1
 | --- | --- | --- | --- | --- | --- |
 | El sıkışma | 1 | 3 | 6 | 10 | 15 |
 
-El sıkışmalar, @sec:grw-square-triangle içindeki üçgensel sayılardır. Gruba katılan yeni bir kişi, orada bulunan herkesle el sıkışır. Böylece 6. kişi 5 el sıkışma ekler ve $10 + 5 = 15$ olur. Büyük bir grup için harfli bir kural daha hızlıdır.
+El sıkışmalar, @sec:grw-square-triangle kısmındaki üçgensel sayılardır. Gruba katılan yeni bir kişi, orada bulunan herkesle el sıkışır. Böylece 6. kişi 5 el sıkışma ekler ve $10 + 5 = 15$ olur. Büyük bir grup için harfli bir kural daha hızlıdır.
 
 ::: proposition prop:pzr-hands (El sıkışma kuralı)
 $n$ kişi diğerlerinin her biriyle bir kez el sıkıştığında $n \times (n - 1) \div 2$ el sıkışma olur.

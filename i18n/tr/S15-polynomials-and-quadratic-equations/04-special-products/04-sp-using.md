@@ -10,7 +10,7 @@ Bu bölümün özel çarpımları birer araçtır. Bu kısımda onları üç bi�
 
 ## Özdeşliği seçmek
 
-Açmadan önce çarpımın biçimine bakın. Bir toplamın ya da farkın karesi, bir toplamla bir farkın çarpımı, bir küp: her birinin kendi özdeşliği vardır. Hiçbiri uymuyorsa Bölüm 3'teki tabloyu kullanın.
+Açmadan önce çarpımın biçimine bakın. Bir toplamın ya da farkın karesi, bir toplamla bir farkın çarpımı, bir küp: her birinin kendi özdeşliği vardır. Hiçbiri uymuyorsa Bölüm 3'teki ızgarayı kullanın.
 
 ::: example ex:sp-choose
 (a) $(3x - 4)^2 = 9x^2 - 24x + 16$, farkın karesi ile.

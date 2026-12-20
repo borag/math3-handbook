@@ -29,7 +29,7 @@ Bu bir karşı örnektir. $x^3$ ve $x$ polinomları $-1$, 0 ve 1'de aynı değer
 :::
 
 ::: figure fig:rft-agree {fig=s17-rft-agree width=0.8}
-$y = x^3$ ve $y = x$ grafikleri. $-1$, 0 ve 1 üzerindeki üç noktada buluşurlar ve başka yerde buluşmazlar. Üç sayıda aynı değeri alan, en çok 3 dereceli iki polinom farklı olabilir.
+$y = x^3$ ve $y = x$ grafikleri. $-1$, 0 ve 1 üzerindeki üç noktada kesişirler ve başka yerde kesişmezler. Üç sayıda aynı değeri alan, en çok 3 dereceli iki polinom farklı olabilir.
 :::
 
 ## Katsayıları karşılaştırmak

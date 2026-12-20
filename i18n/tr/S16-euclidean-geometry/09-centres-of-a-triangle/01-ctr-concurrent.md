@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki farklı doğru en çok bir noktada kesişir (@thm:prf-lines-meet-once). Paralel değillerse tek bir noktada kesişirler. Üç doğruda daha çok durum vardır. Üç doğru birbirine paralel olabilir ya da ikisi paralel olup üçüncüsü ikisini de kesebilir. Hiçbir ikisi paralel değilse her ikili kesişir ve üç kesişim noktası üç farklı nokta olabilir ya da tek bir nokta olabilir.
+İki farklı doğru en çok bir noktada kesişir (@thm:prf-lines-meet-once). Paralel değillerse tek bir noktada kesişirler. Üç doğruda daha çok durum vardır. Üç doğru birbirine paralel olabilir ya da ikisi paralel olup üçüncüsü ikisini de kesebilir. Hiçbir ikisi paralel değilse her ikili kesişir ve üç kesişme noktası üç farklı nokta olabilir ya da tek bir nokta olabilir.
 
 ::: definition def:ctr-concurrent (Noktadaş doğrular)
 Üç ya da daha fazla doğrunun hepsinin üzerinde bulunduğu bir nokta varsa bu doğrular **noktadaş**tır.
 :::
 
-Rastgele çizilen üç doğru hemen hemen hiçbir zaman noktadaş olmaz. Üç kesişim noktası küçük bir üçgen oluşturur. Bu yüzden bir üçgenin üç doğrusunun noktadaş olduğunu söyleyen bir ifade güçlü bir ifadedir ve ispat ister.
+Rastgele çizilen üç doğru hemen hemen hiçbir zaman noktadaş olmaz. Üç kesişme noktası küçük bir üçgen oluşturur. Bu yüzden bir üçgenin üç doğrusunun noktadaş olduğunu söyleyen bir ifade güçlü bir ifadedir ve ispat ister.
 
 ::: pitfall pit:ctr-drawing (Ortak bir nokta gösteriyor gibi görünen çizim)
 Bir kurşun kalem çizgisi yaklaşık 0.3 mm kalınlığındadır. Üç doğru bir noktayı 0.1 mm ıskalayabilir ve kâğıt üzerinde yine de tek bir noktadan geçiyor gibi görünebilir. $AB = 7$ cm, $BC = 8$ cm ve $CA = 9$ cm olan bir üçgen çizin. $BC$'nin orta noktası $D$'yi, $CA$'nın orta noktası $E$'yi ve $AB$ üzerinde $AF = 3.6$ cm olan $F$ noktasını işaretleyin. $AD$, $BE$ ve $CF$ doğru parçaları tek bir noktada kesişiyor gibi görünür. Kesişmezler: kenarları 1 mm'den kısa küçük bir üçgen oluştururlar. $AF = 3.5$ cm olursa @thm:ctr-centroid gereği kesişirler. Bir çizim bir teorem düşündürür. Onu yalnızca bir ispat karara bağlar.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim, Ben ve Lan tatilde okudukları kitapları sayıyor. @fig:bgr-books içindeki sütun grafiğini çiziyorlar. Ölçek ikişer ikişer artıyor: 0, 2, 4, 6 ve böyle devam ediyor, tıpkı @sec:one-picture-for-two içinde 2'yi gösteren resimler gibi. Lan'ın sütunu 12 işaretinde bitiyor, yani Lan 12 kitap okumuş. Kim'in sütunu 10'da bitiyor.
+Kim, Ben ve Lan tatilde okudukları kitapları sayıyor. @fig:bgr-books içindeki sütun grafiğini çiziyorlar. Ölçek ikişer ikişer artıyor: 0, 2, 4, 6 ve böyle devam ediyor, tıpkı @sec:one-picture-for-two kısmında 2'yi gösteren resimler gibi. Lan'ın sütunu 12 işaretinde bitiyor, yani Lan 12 kitap okumuş. Kim'in sütunu 10'da bitiyor.
 
 ::: figure fig:bgr-books {fig=s3-bgr-books width=0.65}
 Tatilde okunan kitaplar, ölçek ikişer ikişer artıyor: Lan 12, Ben 7, Kim 10.

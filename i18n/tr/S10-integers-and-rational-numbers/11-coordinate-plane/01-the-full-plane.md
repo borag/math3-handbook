@@ -6,19 +6,19 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Bir sayı doğrusu her sayıya bir nokta, her noktaya da bir sayı verir. Bu, bir termometre ya da bir yol için yeterlidir; bunlarda hareket tek bir yönde ileri ve geri olur. Bir harita, ekran ya da satranç tahtası için iki yön gerekir. Bir kâğıt yaprağında bir yeri bulmak için iki sayıya ihtiyacımız vardır: biri “yatay”, biri de “dikey” konum için. Bu yüzden iki sayı doğrusu alıp birbirini kesecek şekilde çizeriz.
+Bir sayı doğrusu her sayıya bir nokta, her noktaya da bir sayı verir. Bu, bir termometre ya da bir yol için yeterlidir; bunlarda hareket tek bir yönde ileri ve geri olur. Bir harita, ekran ya da satranç tahtası için iki yön gerekir. Bir kâğıt yaprağında bir yeri bulmak için iki sayıya ihtiyacımız vardır: biri “yatay”, biri de “düşey” konum için. Bu yüzden iki sayı doğrusu alıp birbirini kesecek şekilde çizeriz.
 
 ::: definition def:quad-plane (Koordinat düzlemi) {lean="none: the school picture of the plane as two crossed number lines; Mathlib models the plane as the product type ℚ × ℚ or ℝ × ℝ of pairs"}
-Yatay bir sayı doğrusu çizin; pozitif sayılar 0'ın sağında olsun. Bu doğrunun 0 noktasından geçen dikey bir sayı doğrusu çizin; pozitif sayılar 0'ın üstünde olsun. İki doğruda da aynı birimi kullanın. Bu iki doğru, çevrelerindeki düz kâğıt yaprağının bütün noktalarıyla birlikte **koordinat düzlemi**ni oluşturur. Yatay doğruya $x$ ekseni, dikey doğruya $y$ ekseni, kesiştikleri noktaya da orijin (başlangıç noktası) denir.
+Yatay bir sayı doğrusu çizin; pozitif sayılar 0'ın sağında olsun. Bu doğrunun 0 noktasından geçen düşey bir sayı doğrusu çizin; pozitif sayılar 0'ın üstünde olsun. İki doğruda da aynı birimi kullanın. Bu iki doğru, çevrelerindeki düz kâğıt yaprağının bütün noktalarıyla birlikte **koordinat düzlemi**ni oluşturur. Yatay doğruya $x$ ekseni, düşey doğruya $y$ ekseni, kesiştikleri noktaya da orijin (başlangıç noktası) denir.
 :::
 
 İki eksen de Bölüm 1'deki anlamıyla birer sayı doğrusudur. Her birinin pozitif ve negatif yarısı vardır. $x$ ekseninde negatif sayılar orijinin solundadır. $y$ ekseninde negatif sayılar orijinin altındadır. $x$ ve $y$ adları burada yalnızca iki eksenin adıdır. Harfler, S11'de sayıların yerine kullanılır.
 
 ## Bir noktanın koordinatları
 
-Düzlemde bir $A$ noktası alın. $A$'dan geçen dikey bir doğru çizin. Bu doğru $x$ eksenini bir sayıda keser; bu sayıya $a$ deyin. $A$'dan geçen yatay bir doğru çizin. Bu doğru $y$ eksenini bir sayıda keser; bu sayıya $b$ deyin. Bunu $A(a, b)$ ya da $A = (a, b)$ diye yazarız. $a$ sayısı $A$'nın birinci koordinatı, $b$ sayısı da ikinci koordinatıdır. Orijin $(0, 0)$ noktasıdır.
+Düzlemde bir $A$ noktası alın. $A$'dan geçen düşey bir doğru çizin. Bu doğru $x$ eksenini bir sayıda keser; bu sayıya $a$ deyin. $A$'dan geçen yatay bir doğru çizin. Bu doğru $y$ eksenini bir sayıda keser; bu sayıya $b$ deyin. Bunu $A(a, b)$ ya da $A = (a, b)$ diye yazarız. $a$ sayısı $A$'nın birinci koordinatı, $b$ sayısı da ikinci koordinatıdır. Orijin $(0, 0)$ noktasıdır.
 
-@fig:quad-plot, $A(-2, 3)$ noktasını gösteriyor. $A$'dan geçen dikey doğru $x$ eksenini $-2$'de, $A$'dan geçen yatay doğru da $y$ eksenini 3'te keser. Birinci koordinat, noktanın sağa ya da sola ne kadar uzakta olduğunu söyler. İkinci koordinat, ne kadar yukarıda ya da aşağıda olduğunu söyler.
+@fig:quad-plot, $A(-2, 3)$ noktasını gösteriyor. $A$'dan geçen düşey doğru $x$ eksenini $-2$'de, $A$'dan geçen yatay doğru da $y$ eksenini 3'te keser. Birinci koordinat, noktanın sağa ya da sola ne kadar uzakta olduğunu söyler. İkinci koordinat, ne kadar yukarıda ya da aşağıda olduğunu söyler.
 
 ::: figure fig:quad-plot {fig=s10-quad-plot width=0.62}
 $A(-2, 3)$ noktası: orijinden başlayın, 2 birim sola, sonra 3 birim yukarı ilerleyin. $B(3, -1)$ noktası: 3 birim sağa, sonra 1 birim aşağı ilerleyin.
@@ -29,7 +29,7 @@ Koordinat düzlemindeki her noktanın tam olarak bir $(a, b)$ koordinat ikilisi 
 :::
 
 ::: proof
-Bir $A$ noktası alın. $A$'dan geçen tam olarak bir dikey doğru vardır ve bu doğru $x$ eksenini tam olarak bir noktada keser. Sayı doğrusu her noktaya bir sayı verdiği için bu nokta, $x$ eksenindeki tam olarak bir $a$ sayısının yeridir. Aynı şekilde, $A$'dan geçen tek yatay doğru, $y$ ekseninde tam olarak bir $b$ sayısı verir. Böylece $A$'nın tam olarak bir $(a, b)$ ikilisi vardır. Şimdi bir $(a, b)$ ikilisi alın. $a$ sayısının $x$ ekseninde bir yeri vardır ve bu yerden geçen tam olarak bir dikey doğru vardır. $b$ sayısının $y$ ekseninde bir yeri vardır ve bu yerden geçen tam olarak bir yatay doğru vardır. Bir dikey doğru ile bir yatay doğru tam olarak bir noktada kesişir. Bu nokta, koordinatları $(a, b)$ olan noktadır.
+Bir $A$ noktası alın. $A$'dan geçen tam olarak bir düşey doğru vardır ve bu doğru $x$ eksenini tam olarak bir noktada keser. Sayı doğrusu her noktaya bir sayı verdiği için bu nokta, $x$ eksenindeki tam olarak bir $a$ sayısının yeridir. Aynı şekilde, $A$'dan geçen tek yatay doğru, $y$ ekseninde tam olarak bir $b$ sayısı verir. Böylece $A$'nın tam olarak bir $(a, b)$ ikilisi vardır. Şimdi bir $(a, b)$ ikilisi alın. $a$ sayısının $x$ ekseninde bir yeri vardır ve bu yerden geçen tam olarak bir düşey doğru vardır. $b$ sayısının $y$ ekseninde bir yeri vardır ve bu yerden geçen tam olarak bir yatay doğru vardır. Bir düşey doğru ile bir yatay doğru tam olarak bir noktada kesişir. Bu nokta, koordinatları $(a, b)$ olan noktadır.
 :::
 
 Önerme, düzlem ile ikililerin bire bir eşleştiğini söyler. Böylece $(-2, 3)$ noktasından sanki ikilinin kendisiymiş gibi söz edebilir, noktalar hakkında bilgi edinmek için ikililerle hesap yapabiliriz.
@@ -61,7 +61,7 @@ Adım 3. İkinci koordinatı, 3'ü okuyun. Bu sayı pozitiftir, bu yüzden $y$ e
 
 Adım 4. Noktayı işaretleyin ve adını yazın: $A(-2, 3)$.
 
-Adım 5. Kontrol: $A$'dan $x$ eksenine aşağı doğru dikey bir doğru çizin. Bu doğru ekseni $-2$'de keser. $A$'dan $y$ eksenine yatay bir doğru çizin. Bu doğru ekseni 3'te keser.
+Adım 5. Kontrol: $A$'dan $x$ eksenine aşağı doğru düşey bir doğru çizin. Bu doğru ekseni $-2$'de keser. $A$'dan $y$ eksenine yatay bir doğru çizin. Bu doğru ekseni 3'te keser.
 :::
 
 Önceden çizilmiş bir noktanın koordinatlarını okumak için yolu tersine izleyin. Noktadan $x$ eksenine doğru dümdüz aşağı ya da yukarı gidin ve birinci koordinatı okuyun. Sonra $y$ eksenine doğru yatay olarak dümdüz gidin ve ikinci koordinatı okuyun.

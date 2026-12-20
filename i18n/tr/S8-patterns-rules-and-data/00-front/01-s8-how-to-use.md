@@ -36,7 +36,7 @@ Bölüm 7, eksik bir sayıyı bulmak için kuralları kullanır. Bölüm 8 ile 1
 
 Lan, Ben ve Kim üç arkadaştır. Onlarla önceki kitaplarda tanışmıştınız. Bu kitapta örüntüler kurarlar, zar ve çarkla oyunlar oynarlar, madenî para biriktirirler ve sınıflarına sorular sorarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini ve nasıl düzeltileceğini söyleyin. Bu kitaptaki hataların çoğu gerçek öğrencilerin yaptığı hatalardır, bu yüzden onları tanımak işinize yarar.
 
-## Elinizin altında olması gerekenler
+## Elinizin altında bulunması gerekenler
 
 Örüntüleri elinizle kurduğunuzda anlamak daha kolaydır. @fig:s8-front-tools en çok işe yarayan şeyleri gösteriyor.
 
@@ -62,7 +62,7 @@ Her bölümün şu kısımları vardır.
 4. Aileler ve öğretmenler için bir not. Siz de okuyabilirsiniz.
 5. Kısımlar. Her kısım yeni bir şey öğretir. “Örnek” adlı bir kutu bir problemi adım adım çözer. Adımları bir kartla kapatın, problemi deneyin ve sonra bakın.
 6. “Önerme” adlı bir kutu her zaman doğru olan bir kuralı içerir. Ondan sonra gelen “İspat (Neden işe yarar)” kutusu gerekçeyi verir, çoğu zaman bir resimle.
-7. “Tuzak” adlı bir kutu, birçok öğrencinin yaptığı bir hatayı gösterir.
+7. “Dikkat” adlı bir kutu, birçok öğrencinin yaptığı bir hatayı gösterir.
 8. Her kısmın sonunda, devam etmeden önce “Kendinizi sınayın” adlı soruları deneyin. Cevapları bölümün sonundadır.
 9. Her bölümde bir oyun ya da bir bulmaca vardır. Onu bir arkadaşınızla ya da ailenizle oynayın.
 10. “Biliyor musunuz?” adlı bir kutu, bu fikirleri çok eskiden bulan insanları anlatır.

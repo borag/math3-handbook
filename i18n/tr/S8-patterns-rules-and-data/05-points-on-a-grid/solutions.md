@@ -27,13 +27,13 @@ reviewed_by: ""
 ::: answer chk:pog-move
 1. $(3 + 5, 4 + 1) = (8, 5)$.
 2. $(8 - 3, 6 - 6) = (5, 0)$, alttaki sayı doğrusu üzerinde.
-3. Kaydırma 3 sağa ve 5 yukarı gider. $(2, 2)$ noktasını $(5, 7)$ noktasına götürür.
+3. Öteleme 3 sağa ve 5 yukarı gider. $(2, 2)$ noktasını $(5, 7)$ noktasına götürür.
 :::
 
 ::: answer chk:pog-between
 1. $(0.5, 2)$, sağa doğru 0 ile 1'in tam ortasında ve 2 yukarıdadır. $(3, 1.5)$, 3 sağda ve yukarı doğru 1 ile 2'nin tam ortasındadır. $(5.5, 5.5)$ bir karenin ortasındadır.
 2. $(2, 6)$, çünkü $3 + 9 = 12$ ve $12 \div 2 = 6$.
-3. İki isabet aynı dikey çizgi üzerindedir, bu yüzden gemi de büyük olasılıkla yukarı doğru uzanıyor. $(4, 1)$ ya da $(4, 4)$ noktasını denemelidir.
+3. İki isabet aynı düşey çizgi üzerindedir, bu yüzden gemi de büyük olasılıkla yukarı doğru uzanıyor. $(4, 1)$ ya da $(4, 4)$ noktasını denemelidir.
 :::
 
 ::: solution exr:pog-read
@@ -93,7 +93,7 @@ Noktalar orijinden başlayıp eğik olarak yukarı çıkan tek bir doğru üzeri
 :::
 
 ::: solution exr:pog-count
-5 dikey çizgi (0'dan 4'e) ve 4 yatay çizgi (0'dan 3'e) var. Her dikey çizgi her yatay çizgiyi bir kez keser. Böylece $5 \times 4 = 20$ kesişim noktası vardır.
+5 düşey çizgi (0'dan 4'e) ve 4 yatay çizgi (0'dan 3'e) var. Her düşey çizgi her yatay çizgiyi bir kez keser. Böylece $5 \times 4 = 20$ kesişme noktası vardır.
 :::
 
 ::: solution exr:pog-tilted

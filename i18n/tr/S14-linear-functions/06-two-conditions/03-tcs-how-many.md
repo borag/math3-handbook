@@ -35,7 +35,7 @@ Durum 2. $m_1 = m_2$ ve $b_1 \neq b_2$ ise denklem $0 \times x = b_2 - b_1$ olur
 Durum 3. $m_1 = m_2$ ve $b_1 = b_2$ ise iki denklem aynıdır ve denklem $0 \times x = 0$ olur. Bu, her $x$ için doğrudur. Her $x$ sayısı $(x, m_1 x + b_1)$ çözümünü verir ve farklı $x$ sayıları farklı ikililer verir. Bu yüzden sonsuz çoklukta çözüm vardır.
 :::
 
-Dikey doğrular da aynı resme uyar. $x = k$ dikey doğrusu ile $y = mx + b$ doğrusu tam olarak bir noktada, $(k, mk + b)$ noktasında kesişir. $x = k_1$ ve $x = k_2$ dikey doğrularının ortak noktası, $k_1 \neq k_2$ iken yoktur. $k_1 = k_2$ iken ise aynı doğrudurlar.
+Düşey doğrular da aynı resme uyar. $x = k$ düşey doğrusu ile $y = mx + b$ doğrusu tam olarak bir noktada, $(k, mk + b)$ noktasında kesişir. $x = k_1$ ve $x = k_2$ düşey doğrularının ortak noktası, $k_1 \neq k_2$ iken yoktur. $k_1 = k_2$ iken ise aynı doğrudurlar.
 
 ## Hiçbir zaman tam iki çözüm yok
 

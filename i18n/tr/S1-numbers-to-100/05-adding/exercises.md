@@ -71,7 +71,7 @@ Ben, $6 + 3$ işlemini ileriye doğru sayarak buluyor: “altı, yedi, sekiz”.
 :::
 
 ::: exercise exr:cover-play {level=3}
-@sec:adding-stories içindeki “Toplamı kapatma” oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Şeritteki hangi sayıyı kapatmak en zordur? Neden?
+@sec:adding-stories kısmındaki “Toplamı kapatma” oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Şeritteki hangi sayıyı kapatmak en zordur? Neden?
 :::
 
 ## Konuşalım

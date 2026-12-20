@@ -32,7 +32,7 @@ Bir liste $a$'dan başlıyor ve her adımda $d$ artıyor. O zaman $n$. adımdaki
 :::
 
 ::: example ex:ltr-crosses-list (Artıların listesinden)
-Artılar 5, 9, 13, 17 listesini verir. Sıçrama 4'tür ve 5'ten bir sıçrama geriye gidince 1 bulunur. Kural $4n + 1$'dir. Bu, resmin @sec:ltr-words içinde verdiği kuralın aynısıdır.
+Artılar 5, 9, 13, 17 listesini verir. Sıçrama 4'tür ve 5'ten bir sıçrama geriye gidince 1 bulunur. Kural $4n + 1$'dir. Bu, resmin @sec:ltr-words kısmında verdiği kuralın aynısıdır.
 :::
 
 ::: example ex:ltr-jump-two (2'lik sıçrama)

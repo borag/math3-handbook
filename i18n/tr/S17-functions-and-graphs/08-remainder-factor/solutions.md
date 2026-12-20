@@ -26,7 +26,7 @@ reviewed_by: ""
 1. En çok altı. Örneğin $x^6 + 1$'in kökü yoktur, çünkü $x^6 + 1 \ge 1$.
 2. $x^3 - 4x = x(x - 2)(x + 2)$ ve kökleri 0, 2 ve $-2$'dir. Derece 3'tür, bu yüzden @thm:rft-at-most-n gereğince başka kök yoktur.
 3. Dört kökü var, bu 3'ten fazladır. @cor:rft-zero gereğince $p$ sıfır polinomudur.
-4. Hayır. @cor:rft-horizontal gereğince bir doğru, bir kübiğin grafiğiyle en çok üç noktada buluşur.
+4. Hayır. @cor:rft-horizontal gereğince bir doğru, bir kübiğin grafiğiyle en çok üç noktada kesişir.
 :::
 
 ::: answer chk:rft-identity
@@ -105,9 +105,9 @@ Bölenin derecesi 2'dir, bu yüzden $p(x) = (x - 1)(x + 2)\,q(x) + cx + d$. Kala
 ::: solution exr:rft-horizontal
 (a) $x^3 - 3x = x\left(x^2 - 3\right)$ ifadesi 0, $\sqrt{3}$ ve $-\sqrt{3}$ için 0 olur. Noktalar $(0, 0)$, $(\sqrt{3}, 0)$ ve $(-\sqrt{3}, 0)$'dır.
 
-(b) $(x + 1)^2(x - 2) = \left(x^2 + 2x + 1\right)(x - 2) = x^3 - 3x - 2$. $y = 2$ doğrusu grafikle $x^3 - 3x - 2 = 0$ olduğu yerlerde, yani $x = -1$ ve $x = 2$'de buluşur. Demek ki grafikle iki kez buluşur.
+(b) $(x + 1)^2(x - 2) = \left(x^2 + 2x + 1\right)(x - 2) = x^3 - 3x - 2$. $y = 2$ doğrusu grafikle $x^3 - 3x - 2 = 0$ olduğu yerlerde, yani $x = -1$ ve $x = 2$'de kesişir. Demek ki grafikle iki kez kesişir.
 
-(c) Derece 3'tür, bu yüzden @cor:rft-horizontal gereğince her yatay doğru grafikle en çok üç kez buluşur.
+(c) Derece 3'tür, bu yüzden @cor:rft-horizontal gereğince her yatay doğru grafikle en çok üç kez kesişir.
 :::
 
 ::: solution exr:rft-shift-form

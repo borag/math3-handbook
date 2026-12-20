@@ -24,7 +24,7 @@ Kitabın sayıları kareler ve karekökleridir. Alanı 2 olan bir karenin bir ke
 
 ### Yöndeş ve iç ters açıların karıştırılması
 
-Bir doğru iki paralel doğruyu kestiğinde sekiz açı oluşur. Yöndeş açılar, iki kesişim noktasında aynı konumdadır. İç ters açılar kesen doğrunun farklı yanlarındadır ve paralel doğruların arasındadır. Birçok öğrenci iki adı karıştırır ve bazıları doğrular paralel değilken bile bu adları kullanır. Bölüm 1, göze yardımcı olarak F ve Z biçimlerini gösterir. Öğrenciden önce paralel doğruları oklarla işaretlemesini ve her açıyı hangi bilginin verdiğini söylemesini isteyin.
+Bir doğru iki paralel doğruyu kestiğinde sekiz açı oluşur. Yöndeş açılar, iki kesişme noktasında aynı konumdadır. İç ters açılar kesen doğrunun farklı yanlarındadır ve paralel doğruların arasındadır. Birçok öğrenci iki adı karıştırır ve bazıları doğrular paralel değilken bile bu adları kullanır. Bölüm 1, göze yardımcı olarak F ve Z biçimlerini gösterir. Öğrenciden önce paralel doğruları oklarla işaretlemesini ve her açıyı hangi bilginin verdiğini söylemesini isteyin.
 
 ### Dik açı olmadan $a^2 + b^2 = c^2$
 

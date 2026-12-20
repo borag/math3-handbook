@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: answer chk:yeq-intercepts
 1. $y = 4x + 8$ için $y$-kesişimi 8'dir ve $4x + 8 = 0$ denkleminden $x$-kesişimi $-2$ bulunur. $y = -x + 5$ için iki kesişim de 5'tir.
-2. Yatay doğru $y = 3$'tür. $y$-kesişimi 3'tür ve yatay eksenle hiç kesişmez. $y = 2x$ doğrusunun iki kesişimi de 0'dır. $x = 3$ dikey doğrusunun $x$-kesişimi vardır ama $y$-kesişimi yoktur.
+2. Yatay doğru $y = 3$'tür. $y$-kesişimi 3'tür ve yatay eksenle hiç kesişmez. $y = 2x$ doğrusunun iki kesişimi de 0'dır. $x = 3$ düşey doğrusunun $x$-kesişimi vardır ama $y$-kesişimi yoktur.
 3. Şarj $c = -6t + 90$'dır. $c$-kesişimi 90, başlangıçtaki şarjdır. $c = 0$ koyun: $6t = 90$, yani $t = 15$. 15 olan $t$-kesişimi, telefonun şarjının bittiği zamandır (saat olarak).
 4. $(2, 0)$ noktası doğru üzerindedir, bu yüzden $0 = 2m + 4$ ve $m = -2$ olur.
 :::
@@ -24,7 +24,7 @@ reviewed_by: ""
 1. $3x - y = 7$ ve $y = 9$ iki bilinmeyenli birinci dereceden denklemlerdir. $xy = 4$ ve $x^{2} - y = 1$ değildir.
 2. $2y = -x + 8$, yani $y = -\tfrac{1}{2}x + 4$. Eğim $-\tfrac{1}{2}$, $y$-kesişimi 4 ve $x$-kesişimi 8'dir.
 3. $x = 0$ için: $-4y = 12$, yani $y = -3$. $y = 0$ için: $3x = 12$, yani $x = 4$. $(0, -3)$ ve $(4, 0)$ noktalarından geçen doğruyu çizin.
-4. Yatay doğru $y = 5$, dikey doğru $x = -3$'tür.
+4. Yatay doğru $y = 5$, düşey doğru $x = -3$'tür.
 :::
 
 ::: answer chk:yeq-changing
@@ -64,7 +64,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:yeq-h-v
-1. Yatay doğru $y = -7$, dikey doğru $x = 2$'dir.
+1. Yatay doğru $y = -7$, düşey doğru $x = 2$'dir.
 2. $y = 0$.
 3. $x = 0$, yani düşey eksen. $y = 0$ doğrusu yataydır ve $x + y = 0$, eğimi $-1$ olan $y = -x$ doğrusudur.
 :::
@@ -111,7 +111,7 @@ reviewed_by: ""
 
 ::: solution exr:yeq-moves-ex
 1. $y = -2x + 9$.
-2. Doğru $y = -2x + 3$'tür. 1 birim aşağı kaydırılınca $y = -2x + 2$ olur.
+2. Doğru $y = -2x + 3$'tür. 1 birim aşağı ötelenince $y = -2x + 2$ olur.
 :::
 
 ::: solution exr:yeq-find-b
@@ -138,7 +138,7 @@ $(a, 0)$ noktasından $(0, b)$ noktasına eğimi bulun, denklemi eğim-kesişim 
 :::
 
 ::: solution exr:yeq-intercept-form
-Doğru $(a, 0)$ ve $(0, b)$ noktalarından geçer. $a \neq 0$ olduğundan iki nokta farklıdır ve doğru dikey değildir. Eğimi $\frac{b - 0}{0 - a} = -\tfrac{b}{a}$, $y$-kesişimi $b$'dir. Böylece denklemi $y = -\tfrac{b}{a}x + b$ olur. Her terimi 0 olmayan $b$'ye bölün: $\tfrac{y}{b} = -\tfrac{x}{a} + 1$. İki tarafa $\tfrac{x}{a}$ ekleyin: $\tfrac{x}{a} + \tfrac{y}{b} = 1$.
+Doğru $(a, 0)$ ve $(0, b)$ noktalarından geçer. $a \neq 0$ olduğundan iki nokta farklıdır ve doğru düşey değildir. Eğimi $\frac{b - 0}{0 - a} = -\tfrac{b}{a}$, $y$-kesişimi $b$'dir. Böylece denklemi $y = -\tfrac{b}{a}x + b$ olur. Her terimi 0 olmayan $b$'ye bölün: $\tfrac{y}{b} = -\tfrac{x}{a} + 1$. İki tarafa $\tfrac{x}{a}$ ekleyin: $\tfrac{x}{a} + \tfrac{y}{b} = 1$.
 
 Kesişimleri 3 ve 5 olan doğru için denklem $\tfrac{x}{3} + \tfrac{y}{5} = 1$'dir. 15 ile çarpın: $5x + 3y = 15$.
 :::
@@ -158,11 +158,11 @@ Demek ki $x$-kesişimi ancak ve ancak $m \neq 0$ ise vardır.
 :::
 
 ::: hint exr:yeq-multiples
-1. kısım için iki tarafı 2 ile çarpın ve 2'ye bölün. 2. kısım için bir ikilinin iki denklemi de sağladığını varsayın ve sol tarafları karşılaştırın.
+1. madde için iki tarafı 2 ile çarpın ve 2'ye bölün. 2. madde için bir ikilinin iki denklemi de sağladığını varsayın ve sol tarafları karşılaştırın.
 :::
 
 ::: solution exr:yeq-multiples
 1. $px + qy = r$ ise iki tarafı 2 ile çarpmak $2px + 2qy = 2r$ verir. $2px + 2qy = 2r$ ise iki tarafı 2'ye bölmek $px + qy = r$ verir. Böylece bir ikili, ancak ve ancak öbür denklemi sağlıyorsa bir denklemi sağlar.
 2. $(x, y)$ ikilisinin ikisini de sağladığını varsayın. O zaman $r = px + qy = s$, yani $r = s$ olur. Bu yanlıştır. Demek ki ortak çözüm yoktur.
-3. 1. kısımda iki denklemin grafiği aynıdır: aynı doğruyu anlatırlar. 2. kısımda iki doğrunun ortak noktası yoktur. $q \neq 0$ iken iki doğrunun da eğimi $-\tfrac{p}{q}$ olur ve $y$-kesişimleri $\tfrac{r}{q}$ ile $\tfrac{s}{q}$ farklıdır.
+3. 1. maddede iki denklemin grafiği aynıdır: aynı doğruyu anlatırlar. 2. maddede iki doğrunun ortak noktası yoktur. $q \neq 0$ iken iki doğrunun da eğimi $-\tfrac{p}{q}$ olur ve $y$-kesişimleri $\tfrac{r}{q}$ ile $\tfrac{s}{q}$ farklıdır.
 :::

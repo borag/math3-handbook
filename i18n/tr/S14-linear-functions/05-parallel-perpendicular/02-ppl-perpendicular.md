@@ -17,17 +17,17 @@ $P = (p, q)$ bir nokta olsun, $u$ ve $v$ de sayılar olsun. $P$ etrafındaki çe
 :::
 
 ::: proof
-$E = (p + u, q)$ olsun. $P$'den $A$'ya gitmek için önce $P$'den $E$'ye yatay olarak $u$ kadar, sonra $E$'den $A$'ya dikey olarak $v$ kadar yürüyebiliriz. Dönme, $P, E, A$ yolunu aynı uzunluklara ve köşede aynı açıya sahip bir $P, E', A'$ yoluna taşır.
+$E = (p + u, q)$ olsun. $P$'den $A$'ya gitmek için önce $P$'den $E$'ye yatay olarak $u$ kadar, sonra $E$'den $A$'ya düşey olarak $v$ kadar yürüyebiliriz. Dönme, $P, E, A$ yolunu aynı uzunluklara ve köşede aynı açıya sahip bir $P, E', A'$ yoluna taşır.
 
-$P$'den $E$'ye yatay yürüyüş, $u > 0$ ise sağa $u$ kadar, $u < 0$ ise sola $-u$ kadardır. Dönme “sağa”yı “yukarı”ya, “sola”yı “aşağı”ya çevirir. Böylece $PE'$, $u$ kadar dikey bir yürüyüştür: iki durumda da $E' = (p, q + u)$.
+$P$'den $E$'ye yatay yürüyüş, $u > 0$ ise sağa $u$ kadar, $u < 0$ ise sola $-u$ kadardır. Dönme “sağa”yı “yukarı”ya, “sola”yı “aşağı”ya çevirir. Böylece $PE'$, $u$ kadar düşey bir yürüyüştür: iki durumda da $E' = (p, q + u)$.
 
-$E$'den $A$'ya dikey yürüyüş, $v > 0$ ise yukarı $v$ kadar, $v < 0$ ise aşağı $-v$ kadardır. Dönme “yukarı”yı “sola”, “aşağı”yı “sağa” çevirir. Böylece $E'A'$, $-v$ kadar yatay bir yürüyüştür: iki durumda da $A' = (p - v, q + u)$. $u$ ya da $v$ sıfır olduğunda yürüyüşlerden biri boştur ve aynı formül geçerlidir.
+$E$'den $A$'ya düşey yürüyüş, $v > 0$ ise yukarı $v$ kadar, $v < 0$ ise aşağı $-v$ kadardır. Dönme “yukarı”yı “sola”, “aşağı”yı “sağa” çevirir. Böylece $E'A'$, $-v$ kadar yatay bir yürüyüştür: iki durumda da $A' = (p - v, q + u)$. $u$ ya da $v$ sıfır olduğunda yürüyüşlerden biri boştur ve aynı formül geçerlidir.
 :::
 
 @fig:ppl-turn, önermeyi $P = (2, 1)$, $u = 2$ ve $v = 4$ için gösteriyor. $PEA$ eğim üçgeni, kendisine eş olan $PE'A'$ üçgenine döner ve $A = (4, 5)$ noktası $A' = (-2, 3)$ noktasına taşınır.
 
 ::: figure fig:ppl-turn {fig=s14-ppl-turn width=0.6}
-$P = (2, 1)$ etrafında bir çeyrek dönüş. Yatay değişimi 2, dikey değişimi 4 olan eğim üçgeni, dikey kenarı 2 ve sola doğru yatay kenarı 4 olan eş bir üçgene döner. $(4, 5)$ noktası $(-2, 3)$ noktasına taşınır ve iki uzun kenar arasındaki $P$ açısı dik açıdır.
+$P = (2, 1)$ etrafında bir çeyrek dönüş. Yatay değişimi 2, düşey değişimi 4 olan eğim üçgeni, düşey kenarı 2 ve sola doğru yatay kenarı 4 olan eş bir üçgene döner. $(4, 5)$ noktası $(-2, 3)$ noktasına taşınır ve iki uzun kenar arasındaki $P$ açısı dik açıdır.
 :::
 
 $PA$ doğrusunun eğimi $\frac{4}{2} = 2$'dir. Dönmüş $PA'$ doğrusunun eğimi $\frac{3 - 1}{-2 - 2} = \frac{2}{-4} = -\tfrac{1}{2}$'dir. Yeni eğim $-2$ değildir. $-\tfrac{1}{2}$'dir: kesir ters çevrilmiş ve işaret değiştirilmiştir.
@@ -60,12 +60,12 @@ Başka bir deyişle, $m_1 \neq 0$ iken doğrular ancak ve ancak $m_2$, $m_1$'in 
 
 $A = (p + 1, q + m_1)$ noktası $L_1$ üzerindedir, çünkü $P$'den $A$'ya eğim $\frac{m_1}{1} = m_1$'dir. @prop:ppl-turn gereği $P$ etrafındaki çeyrek dönüş $A$'yı $A' = (p - m_1, q + 1)$ noktasına taşır. Dönme, $P$'den çıkıp $A$'dan geçen ışını $P$'den çıkıp $A'$'den geçen ışına taşır, bu yüzden $APA'$ açısı dik açıdır. $K$, $P$ ve $A'$ noktalarından geçen doğru olsun. O zaman $K$, $L_1$'e $P$ noktasında diktir. S12 gereği $P$'den geçen ve $L_1$'e dik olan tam olarak bir doğru vardır. Yani $L_2$ ancak ve ancak $L_2 = K$ olduğunda $L_1$'e diktir.
 
-Durum $m_1 = 0$. O zaman $A' = (p, q + 1)$ olur ve $K$, $P$'den geçen dikey doğrudur. $L_2$ doğrusunun eğimi vardır, yani dikey değildir ve $L_2 \neq K$. Böylece $L_2$, $L_1$'e dik değildir. Ayrıca $m_1 \times m_2 = 0 \neq -1$. Teoremin iki tarafı da yanlıştır.
+Durum $m_1 = 0$. O zaman $A' = (p, q + 1)$ olur ve $K$, $P$'den geçen düşey doğrudur. $L_2$ doğrusunun eğimi vardır, yani düşey değildir ve $L_2 \neq K$. Böylece $L_2$, $L_1$'e dik değildir. Ayrıca $m_1 \times m_2 = 0 \neq -1$. Teoremin iki tarafı da yanlıştır.
 
 Durum $m_1 \neq 0$. $K$'nin $P$'den $A'$'ya eğimi $\frac{(q + 1) - q}{(p - m_1) - p} = \frac{1}{-m_1} = -\tfrac{1}{m_1}$'dir. $L_2$ ve $K$ doğrularının ikisi de $P$'den geçer. Bölüm 4 gereği, ancak ve ancak eğimleri eşitse, yani $m_2 = -\tfrac{1}{m_1}$ ise aynı doğrudurlar. $m_1$ ile çarpın: bu, $m_1 \times m_2 = -1$ demektir. Böylece $L_2$ ancak ve ancak $m_1 \times m_2 = -1$ olduğunda $L_1$'e diktir.
 :::
 
-Teorem, eğimi olan doğruları ele alır. Yatay bir $y = k$ doğrusu ile dikey bir $x = h$ doğrusu da, iki eksen gibi, diktir. Teorem bunu söyleyemez, çünkü dikey doğrunun eğimi yoktur.
+Teorem, eğimi olan doğruları ele alır. Yatay bir $y = k$ doğrusu ile düşey bir $x = h$ doğrusu da, iki eksen gibi, diktir. Teorem bunu söyleyemez, çünkü düşey doğrunun eğimi yoktur.
 
 ## Teoremi kullanmak
 
@@ -85,7 +85,7 @@ Adım 4. @thm:ppl-perp gereği doğrular diktir. $2x - 1 = -\tfrac{1}{2}x + 4$ o
 $y = 2x - 1$ ve $y = -\tfrac{1}{2}x + 4$ doğruları $(2, 3)$ noktasında dik açıyla kesişir. Eğimleri olan 2 ile $-\tfrac{1}{2}$'nin çarpımı $-1$'dir.
 :::
 
-Dik açıyı, S12'deki Pisagor bağıntısının karşıtıyla da kontrol edebiliriz. Kesişim noktası $P = (2, 3)$, birinci doğru üzerindeki $A = (3, 5)$ noktası ve ikinci doğru üzerindeki $B = (4, 2)$ noktasını alın. S12'deki koordinat düzleminde uzaklıkla $PA^{2} = 1^{2} + 2^{2} = 5$, $PB^{2} = 2^{2} + 1^{2} = 5$ ve $AB^{2} = 1^{2} + 3^{2} = 10$ bulunur. $5 + 5 = 10$ olduğundan $P$ açısı dik açıdır. İki farklı ispat aynı cevabı verir.
+Dik açıyı, S12'deki Pisagor bağıntısının karşıtıyla da kontrol edebiliriz. Kesişme noktası $P = (2, 3)$, birinci doğru üzerindeki $A = (3, 5)$ noktası ve ikinci doğru üzerindeki $B = (4, 2)$ noktasını alın. S12'deki koordinat düzleminde uzaklıkla $PA^{2} = 1^{2} + 2^{2} = 5$, $PB^{2} = 2^{2} + 1^{2} = 5$ ve $AB^{2} = 1^{2} + 3^{2} = 10$ bulunur. $5 + 5 = 10$ olduğundan $P$ açısı dik açıdır. İki farklı ispat aynı cevabı verir.
 
 ::: example ex:ppl-not-perp (Örnek olmayan bir durum)
 $y = 2x$ ve $y = \tfrac{1}{2}x$ doğrularının ikisi de orijinden geçer. Eğimler birbirinin çarpmaya göre tersidir ama aynı işaretlidir ve çarpımları $2 \times \tfrac{1}{2} = 1$'dir, $-1$ değil. Yani doğrular dik değildir. İkisi de sağa doğru yükselir, bu yüzden aralarındaki açı dik açıdan küçüktür. $y = 2x$ ve $y = -2x$ doğruları da dik değildir: eğimlerinin çarpımı $-4$'tür.

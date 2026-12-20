@@ -113,7 +113,7 @@ $a > 0$ olsun ve $h$, $f(x) = ax^2 + bx + c$ parabolünün tepe noktasının $x$
 :::
 
 ::: exercise exr:par-same-a {level=3}
-$y = ax^2 + bx + c$ ve $y = ax^2 + b'x + c'$ parabolleri farklıdır ve $a$ değerleri aynıdır. $b \ne b'$ iken bu parabollerin tek bir noktada buluştuğunu, $b = b'$ iken hiçbir noktada buluşmadığını ispatlayın.
+$y = ax^2 + bx + c$ ve $y = ax^2 + b'x + c'$ parabolleri farklıdır ve $a$ değerleri aynıdır. $b \ne b'$ iken bu parabollerin tek bir noktada kesiştiğini, $b = b'$ iken hiçbir noktada kesişmediğini ispatlayın.
 :::
 
 ::: exercise exr:par-symmetric-points {level=3}

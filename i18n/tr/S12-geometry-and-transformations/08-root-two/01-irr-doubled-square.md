@@ -49,7 +49,7 @@ Ortadan katlanan bir A4 kâğıdı iki A5 kâğıdı verir, ortadan katlanan bir
 :::
 
 ::: check chk:irr-diagonal
-1. Kenarı 5 cm olan bir karenin köşegeni kaç santimetredir? Kesin değeri ve bir ondalık basamaklı değeri verin.
+1. Kenarı 5 cm olan bir karenin köşegeni kaç santimetredir? Tam değeri ve bir ondalık basamaklı değeri verin.
 2. Bir karenin alanı 8'dir. Kenarı kaçtır? Sonucu @fig:irr-meno ile karşılaştırın.
 3. $\sqrt{2}$ sayısını üç ondalık basamaklı iki sayı arasına sıkıştırın.
 :::

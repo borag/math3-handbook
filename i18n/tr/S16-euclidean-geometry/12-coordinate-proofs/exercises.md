@@ -126,7 +126,7 @@ $$ P = \bigl( x_1 + t(x_2 - x_1),\ y_1 + t(y_2 - y_1) \bigr) . $$
 $$ F = \left( \frac{pr}{p^2 + q^2},\ \frac{qr}{p^2 + q^2} \right) , $$
 ayrıca $O$'dan $\ell$'ye uzaklığın $\frac{|r|}{\sqrt{p^2 + q^2}}$ olduğunu gösterin.
 
-(b) Orijini kaydırarak $(x_0, y_0)$ noktasının $\ell$'ye uzaklığının $\frac{|p x_0 + q y_0 - r|}{\sqrt{p^2 + q^2}}$ olduğunu gösterin. Bunu @ex:cop-foot ile karşılaştırarak kontrol edin.
+(b) Orijini öteleyerek $(x_0, y_0)$ noktasının $\ell$'ye uzaklığının $\frac{|p x_0 + q y_0 - r|}{\sqrt{p^2 + q^2}}$ olduğunu gösterin. Bunu @ex:cop-foot ile karşılaştırarak kontrol edin.
 :::
 
 ::: exercise exr:cop-line-points {level=3}

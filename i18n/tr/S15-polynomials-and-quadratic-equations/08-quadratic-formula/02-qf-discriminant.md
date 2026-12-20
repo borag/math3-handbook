@@ -53,7 +53,7 @@ Her denklemin kaç kökü var? Çözmeyin.
 $a = 1$ ve $b = -4$ olan üç grafik. (a) $D = 4 > 0$ olan $y = x^2 - 4x + 3$, $x$ eksenini 1 ve 3'te iki kez keser. (b) $D = 0$ olan $y = x^2 - 4x + 4$, eksene 2'de bir kez değer. (c) $D = -4 < 0$ olan $y = x^2 - 4x + 5$, eksenin üstünde kalır.
 :::
 
-$ax^2 + bx + c = 0$ denkleminin kökleri, $y = ax^2 + bx + c$ grafiğinin $x$ ekseniyle buluştuğu sayılardır. Grafiğin neden bu biçimde olduğunu Bölüm 9 açıklar. Burada, bir kâsenin bir doğruyu iki kez kesebileceğini, bir kez değebileceğini ya da onunla hiç buluşmayabileceğini bilmek yeter.
+$ax^2 + bx + c = 0$ denkleminin kökleri, $y = ax^2 + bx + c$ grafiğinin $x$ ekseniyle kesiştiği sayılardır. Grafiğin neden bu biçimde olduğunu Bölüm 9 açıklar. Burada, bir kâsenin bir doğruyu iki kez kesebileceğini, bir kez değebileceğini ya da onunla hiç kesişmeyebileceğini bilmek yeter.
 
 ::: pitfall pit:qf-minus-square
 Diskriminantta $b^2$ vardır ve $b^2$ hiçbir zaman negatif olmaz. $b = -4$ için $b^2 = (-4)^2 = 16$'dır, $-16$ değil. Hesap makinesinde $-4^2$ çoğu zaman $-(4^2) = -16$ anlamına gelir, bu yüzden $(-4)^2$'yi parantezle yazın.
@@ -75,13 +75,13 @@ $a \ne 0$ olmak üzere $ax^2 + bx + c = a(x - r)^2$ ise $r$, polinomun ve $ax^2 
 
 Yani ikinci dereceden bir denklemin ancak ve ancak diskriminantı 0 ise çift katlı kökü vardır. Örneğin $4x^2 - 12x + 9 = (2x - 3)^2 = 4\left(x - \frac{3}{2}\right)^2$ denkleminin çift katlı kökü $\frac{3}{2}$'dir ve $D = 144 - 144 = 0$'dır.
 
-Neden “çift”? Sabit terimi biraz değiştirin. $x^2 - 6x + 9 = 0$ denkleminin çift katlı kökü 3'tür. $x^2 - 6x + 8.99 = 0$ denkleminin iki kökü $3 \pm 0.1$'dir, yani 2.9 ve 3.1. Sabit terim büyüyüp 9'a yaklaşırken iki kök birbirine yaklaşır ve 3'te buluşur. Bir bakıma çift katlı kök, aynı yerdeki iki köktür. Bölüm 11 çift katlı kökü iki kez sayar, Bölüm 12 ise teğet doğruları bulmak için çift katlı kökleri kullanır (@def:sys-tangent).
+Neden “çift”? Sabit terimi biraz değiştirin. $x^2 - 6x + 9 = 0$ denkleminin çift katlı kökü 3'tür. $x^2 - 6x + 8.99 = 0$ denkleminin iki kökü $3 \pm 0.1$'dir, yani 2.9 ve 3.1. Sabit terim büyüyüp 9'a yaklaşırken iki kök birbirine yaklaşır ve 3'te birleşir. Bir bakıma çift katlı kök, aynı yerdeki iki köktür. Bölüm 11 çift katlı kökü iki kez sayar, Bölüm 12 ise teğet doğruları bulmak için çift katlı kökleri kullanır (@def:sys-tangent).
 
 ## İki kökün simetrisi
 
 Formül iki kökü şöyle yazar:
 $$ x = -\frac{b}{2a} \pm \frac{\sqrt{D}}{2a}. $$
-Yani kökler, $-\frac{b}{2a}$ sayısının iki yanında ve ondan aynı uzaklıkta, $\frac{\sqrt{D}}{2|a|}$ uzaklığında bulunur (@fig:qf-symmetric). $-\frac{b}{2a}$ sayısı iki kökün aritmetik ortalamasıdır. $D$ küçülüp 0 olduğunda uzaklık da 0 olur ve iki kök çift katlı kökte buluşur.
+Yani kökler, $-\frac{b}{2a}$ sayısının iki yanında ve ondan aynı uzaklıkta, $\frac{\sqrt{D}}{2|a|}$ uzaklığında bulunur (@fig:qf-symmetric). $-\frac{b}{2a}$ sayısı iki kökün aritmetik ortalamasıdır. $D$ küçülüp 0 olduğunda uzaklık da 0 olur ve iki kök çift katlı kökte birleşir.
 
 ::: figure fig:qf-symmetric {fig=s15-qf-symmetric width=0.85}
 Sayı doğrusu üzerinde iki kök. İkisi de $-\frac{b}{2a}$ merkezinden $\frac{\sqrt{D}}{2|a|}$ uzaklıktadır, biri bir yanda, biri öbür yanda. Aritmetik ortalamaları $-\frac{b}{2a}$'dır.

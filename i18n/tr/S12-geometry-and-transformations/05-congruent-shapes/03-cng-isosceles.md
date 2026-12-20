@@ -47,7 +47,7 @@ Yani iki okuma, bir kenarda ve bu kenarın uçlarındaki iki açıda uyuşur. @t
 Üç kenarı eşit olan bir üçgen üç farklı biçimde ikizkenardır. Bu yüzden @thm:cng-base-angles gereği üç açısı da eşittir. @thm:cng-base-angles-converse gereği üç açısı eşit olan bir üçgenin üç kenarı da eşittir.
 
 ::: pitfall pit:cng-base-angles (Taban açıları hangileridir?)
-Taban açıları, üçüncü kenarın, yani tabanın uçlarındadır. Eşit kenarların buluştuğu köşede değildir. $PQ = QR$ olan bir $PQR$ üçgeninde eşit kenarlar $Q$'da buluşur, bu yüzden taban $PR$'dir ve eşit açılar $P$ ile $R$'dedir. Önce iki eşit kenarın buluştuğu köşeyi bulun, sonra diğer iki köşeyi alın.
+Taban açıları, üçüncü kenarın, yani tabanın uçlarındadır. Eşit kenarların kesiştiği köşede değildir. $PQ = QR$ olan bir $PQR$ üçgeninde eşit kenarlar $Q$'da kesişir, bu yüzden taban $PR$'dir ve eşit açılar $P$ ile $R$'dedir. Önce iki eşit kenarın kesiştiği köşeyi bulun, sonra diğer iki köşeyi alın.
 :::
 
 ## Orta dikme
@@ -66,9 +66,9 @@ $AB$ bir doğru parçası ve $M$ onun orta noktası olsun.
 :::
 
 ::: proof
-1. kısım. $P = M$ ise $PA = MA = MB = PB$ olur. $P \ne M$ ise $PMA$ ve $PMB$ üçgenlerini karşılaştırın. $PM$ kenarı ortaktır ve $MA = MB$'dir. $M$'deki açıların ikisi de dik açıdır, çünkü $PM$ doğrusu $AB$'ye diktir. @thm:cng-sas gereği $PMA \cong PMB$ olur, bu yüzden $PA = PB$.
+1. madde. $P = M$ ise $PA = MA = MB = PB$ olur. $P \ne M$ ise $PMA$ ve $PMB$ üçgenlerini karşılaştırın. $PM$ kenarı ortaktır ve $MA = MB$'dir. $M$'deki açıların ikisi de dik açıdır, çünkü $PM$ doğrusu $AB$'ye diktir. @thm:cng-sas gereği $PMA \cong PMB$ olur, bu yüzden $PA = PB$.
 
-2. kısım. $PA = PB$ olsun. $P = M$ ise $P$ orta dikme üzerindedir. $P$ noktası, $AB$ doğrusu üzerinde başka bir yerde olamaz. Doğru parçasının dışında kalan bir nokta uçlardan birine ötekinden daha yakındır. Doğru parçası üzerinde $M$'den farklı bir nokta da öyledir.
+2. madde. $PA = PB$ olsun. $P = M$ ise $P$ orta dikme üzerindedir. $P$ noktası, $AB$ doğrusu üzerinde başka bir yerde olamaz. Doğru parçasının dışında kalan bir nokta uçlardan birine ötekinden daha yakındır. Doğru parçası üzerinde $M$'den farklı bir nokta da öyledir.
 
 O hâlde $P$, $AB$ doğrusunun dışında olsun. $PAB$ üçgeni $PA = PB$ olan bir ikizkenar üçgendir, bu yüzden @thm:cng-base-angles gereği $\angle A = \angle B$ olur. Bu durumda $PMA$ ve $PMB$ üçgenlerinde $PA = PB$, $\angle A = \angle B$ ve $MA = MB$ vardır. @thm:cng-sas gereği $PMA \cong PMB$ olur. Bu yüzden $PMA$ ve $PMB$ açıları eşittir. Bunlar aynı zamanda $AB$ doğrusu üzerinde komşu açılardır, yani toplamları $180^\circ$'dir. Demek ki her biri $90^\circ$'dir ve $PM$ doğrusu $AB$'ye $M$'de diktir. @prop:apl-one-perpendicular gereği böyle yalnızca bir doğru vardır: orta dikme. Yani $P$ onun üzerindedir.
 :::

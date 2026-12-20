@@ -39,10 +39,10 @@ $a \ne 0$ olsun ve $ax^2 + bx + c = 0$ denklemini $D = b^2 - 4ac$, $S = -\frac{b
 (c) $3x^2 + 100x - 1 = 0$. Burada $P = -\frac13 < 0$ olur. Köklerin işaretleri zıttır. $S = -\frac{100}{3}$ toplamı negatif olduğu için negatif kök, 0'a pozitif kökten daha uzaktadır.
 :::
 
-$a > 0$ iken $y = ax^2 + bx + c$ parabolü yukarı doğru açılır ve $y$ ekseniyle $c$ yüksekliğinde buluşur. @fig:vieta-signs-graphs üç durumu gösteriyor. $c < 0$ ise grafik $x = 0$ noktasında $x$ ekseninin altındadır, çok soldaki ve çok sağdaki noktalarda ise üstündedir. Bu yüzden $x$ eksenini 0'ın her iki yanında birer kez keser. Bu, önermenin 1. maddesinin resimle gösterilişidir.
+$a > 0$ iken $y = ax^2 + bx + c$ parabolü yukarı doğru açılır ve $y$ ekseniyle $c$ yüksekliğinde kesişir. @fig:vieta-signs-graphs üç durumu gösteriyor. $c < 0$ ise grafik $x = 0$ noktasında $x$ ekseninin altındadır, çok soldaki ve çok sağdaki noktalarda ise üstündedir. Bu yüzden $x$ eksenini 0'ın her iki yanında birer kez keser. Bu, önermenin 1. maddesinin resimle gösterilişidir.
 
 ::: figure fig:vieta-signs-graphs {fig=s15-vieta-signs-graphs width=1}
-Yukarı açılan üç parabol ve kökleri. (a) $y = x^2 - 5x + 4$: $S = 5$, $P = 4$, iki pozitif kök. (b) $y = x^2 + 5x + 4$: $S = -5$, $P = 4$, iki negatif kök. (c) $y = x^2 - 2x - 3$: $P = -3$, işaretleri zıt kökler ve grafik $y$ ekseniyle 0'ın altında buluşur.
+Yukarı açılan üç parabol ve kökleri. (a) $y = x^2 - 5x + 4$: $S = 5$, $P = 4$, iki pozitif kök. (b) $y = x^2 + 5x + 4$: $S = -5$, $P = 4$, iki negatif kök. (c) $y = x^2 - 2x - 3$: $P = -3$, işaretleri zıt kökler ve grafik $y$ ekseniyle 0'ın altında kesişir.
 :::
 
 @fig:vieta-sign-regions bütün durumları Kısım 2'deki $S$ ve $P$ düzlemine yerleştirir. $S$ ekseninin altında köklerin işaretleri zıttır. $S$ ekseni ile parabol arasında kökler $S$'nin işaretini taşır. Parabolün üstünde kök yoktur.

@@ -16,4 +16,4 @@ Bölüm 10'da bir oyunun kaç farklı biçimde gidebileceğini sayarsınız. Bu 
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Önce soru gelir, sonra grafik. Van de Walle ve arkadaşları, çocukların birçok grafik türünün adını öğrenmeden önce kendi verilerini toplamasını ve sonra bu verinin iki grafiğini karşılaştırmasını önerir [@vandewalle2019]. Daire grafiği bir kesir resmidir: “dairenin yarısını” gören çocuk “çocukların yarısı” demelidir, sonra da “Kaçının yarısı?” diye sormalıdır. @sec:wgr-tricks içindeki hileler reklamlarda sık görülür. Çocuklar bu hileleri bulmaktan hoşlanır ve bu oyun, ölçeği dikkatle okumayı bir alışkanlık hâline getirir.
+Önce soru gelir, sonra grafik. Van de Walle ve arkadaşları, çocukların birçok grafik türünün adını öğrenmeden önce kendi verilerini toplamasını ve sonra bu verinin iki grafiğini karşılaştırmasını önerir [@vandewalle2019]. Daire grafiği bir kesir resmidir: “dairenin yarısını” gören çocuk “çocukların yarısı” demelidir, sonra da “Kaçının yarısı?” diye sormalıdır. @sec:wgr-tricks kısmındaki hileler reklamlarda sık görülür. Çocuklar bu hileleri bulmaktan hoşlanır ve bu oyun, ölçeği dikkatle okumayı bir alışkanlık hâline getirir.

@@ -14,7 +14,7 @@ Denizin üzerinde bir gece gökyüzü. Kim, A, B, C ve D yıldızlarını düz y
 
 “Senin yolların yıldızlarda bitiyor,” diyor Ben. “Huzme lambadan başlıyor ama bitmiyor. Gökyüzüne doğru devam ediyor.” Lan denizin kıyısına bakıyor. “Denizin ise ne başı var ne sonu. Sola ve sağa doğru uzanıp gidiyor.”
 
-Üç çocuk üç çeşit düz yol görüyor. Biri iki ucunda da bitiyor, biri bir ucunda bitiyor, biri hiç bitmiyor. Bu bölümde her çeşide bir ad vereceksiniz. Sonra iki yolun buluştuğu yerde ne olduğuna bakacaksınız. İki yol bir köşe oluşturur ve köşe sivri ya da geniş olabilir. Bu köşe bir açıdır. Açılar, bu kitaptaki bütün şekillerin başlangıcıdır.
+Üç çocuk üç çeşit düz yol görüyor. Biri iki ucunda da bitiyor, biri bir ucunda bitiyor, biri hiç bitmiyor. Bu bölümde her çeşide bir ad vereceksiniz. Sonra iki yolun kesiştiği yerde ne olduğuna bakacaksınız. İki yol bir köşe oluşturur ve köşe sivri ya da geniş olabilir. Bu köşe bir açıdır. Açılar, bu kitaptaki bütün şekillerin başlangıcıdır.
 
 ## Hedefler
 

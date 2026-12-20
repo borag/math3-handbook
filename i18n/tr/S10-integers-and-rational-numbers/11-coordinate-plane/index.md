@@ -28,7 +28,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - koordinatları verilen bir noktayı, koordinatlarından biri ya da ikisi negatif olduğunda da düzlemde işaretlemek;
 - bir noktanın hangi bölgede olduğunu koordinatlarının işaretlerine bakarak söylemek;
 - bir noktanın bir eksene ve orijine göre ayna görüntüsünü bulmak;
-- yatay ya da dikey bir doğru üzerindeki iki nokta arasındaki uzaklığı ve düzlemdeki bir dikdörtgenin kenar uzunluklarını, alanını ve çevresini bulmak;
+- yatay ya da düşey bir doğru üzerindeki iki nokta arasındaki uzaklığı ve düzlemdeki bir dikdörtgenin kenar uzunluklarını, alanını ve çevresini bulmak;
 - negatif değerler içeren basit bir grafiği, örneğin 0'ın altındaki sıcaklıkların grafiğini okumak ve çizmek.
 
 ## Başlamadan önce

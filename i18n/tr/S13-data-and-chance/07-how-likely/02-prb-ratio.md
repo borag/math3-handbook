@@ -13,7 +13,7 @@ Mai'nin torbasında 6 pul var ve bunların 3'ü kırmızı. S8'de kırmızı gel
 Olay, bir deneyde gerçekleşebilecek bir durumdur. Mai'nin torbası için “kırmızı” ya da bir zar için “çift sayı” bir olaydır. Her olay bazı çıktılarda gerçekleşir, diğerlerinde gerçekleşmez. “Çift sayı” olayı 2, 4 ve 6 çıktılarında gerçekleşir. Bu çıktıların olayın içinde olduğunu söyleriz.
 
 ::: definition def:prb-probability (Olasılık) {lean="none: the school definition of the probability of an event as a ratio of counts of equally likely outcomes, the uniform measure on a finite set"}
-Çıktıları eş olasılıklı bir deney ve bir A olayı alın. A olayının **olasılık**ı, A içindeki çıktıların sayısının bütün çıktıların sayısına bölünmesiyle bulunur. Bunu $P(A)$ ile yazarız:
+Çıktıları eş olasılıklı bir deney ve bir A olayı alın. A içindeki çıktıların sayısının bütün çıktıların sayısına bölümüne A olayının **olasılık** denir. Bunu $P(A)$ ile yazarız:
 $$P(A) = \frac{\text{şu olaydaki çıktıların sayısı: } A}{\text{bütün çıktıların sayısı}}.$$
 :::
 

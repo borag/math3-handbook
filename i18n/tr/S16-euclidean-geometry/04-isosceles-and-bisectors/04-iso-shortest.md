@@ -1,5 +1,5 @@
 ---
-title: Doğruya giden en kısa yol
+title: Bir doğruya giden en kısa yol
 source: content/S16-euclidean-geometry/04-isosceles-and-bisectors/04-iso-shortest.md
 source_hash: "be462e22"
 translator: agent:tr-claude-sonnet-5-5-2026-12

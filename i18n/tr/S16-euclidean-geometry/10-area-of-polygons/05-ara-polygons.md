@@ -34,7 +34,7 @@ Her $O A_k A_{k+1}$ üçgeninin tabanı $A_k A_{k+1}$, yüksekliği $r$'dir. $\t
 
 Bölüm 9, her üçgenin böyle bir noktası olduğunu gösterir: iç teğet çemberin merkezi (@thm:ctr-incentre). Üçgen için formül, yarı çevre $s$ ile $\operatorname{area}(ABC) = rs$ biçimindedir (@sec:ctr-incentre). Her düzgün çokgenin de böyle bir noktası vardır: merkezi. Kenarı $a$ olan bir karede merkez için $r = \tfrac12 a$ olur ve formül $\tfrac12 \cdot 4a \cdot \tfrac12 a = a^2$ verir.
 
-## Girintili çokgenler
+## İçe göçük yeri olan çokgenler
 
 ::: remark rem:ara-diagonal (Her çokgen üçgenlere ayrılabilir)
 Kenarları birbirini kesmeyen her çokgenin, içinde kalan köşegenlerle üçgenlere ayrılabileceğinin ispatının bir taslağı şöyledir. İçinde kalan böyle bir köşegeni bulmak yeter. Çünkü çokgenin içindeki bir köşegen onu daha az köşeli iki çokgene ayırır ve bu işlemi tekrarlayabiliriz. İç açısı $180^\circ$'den küçük olan bir $V$ köşesi alın. Bir çizimdeki en alçak köşe bu iş için uygundur. $U$ ve $W$ onun komşuları olsun. $UVW$ üçgeninin içinde başka köşe yoksa $UW$, çokgenin içinde kalan bir köşegendir. Varsa, $UW$ doğrusuna en uzak olanı alın, ona $X$ deyin. O zaman $VX$ çokgenin içinde kalan bir köşegendir. $n$ köşeli bir çokgen bu yolla @fig:ara-polygon (b) içindeki gibi $n - 2$ üçgene ayrılır. 1975'te Gary Meisters ilgili bir ispat verdi: en az dört köşeli her çokgenin bir “kulağı” vardır. Bu, iki komşusu çokgenin içindeki bir köşegenle birleştirilebilen bir köşedir [@meisters1975].

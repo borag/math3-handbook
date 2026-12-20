@@ -42,7 +42,7 @@ Pozitif bir sayıyla negatif bir sayıyı toplamak için küçük mutlak değeri
 İki sayıyı sayma pullarıyla gösterin: bir grup pozitif pul ve bir grup negatif pul. Küçük gruptaki her pul, büyük gruptaki bir pulla bir sıfır çifti oluşturur. Böylece sıfır çiftlerinin sayısı küçük olan büyüklüğe eşittir. Geriye kalan pulların hepsi büyük gruptan gelir, bu yüzden onun türündendir. Bu pulların sayısı, büyük büyüklükten küçük büyüklüğün çıkarılmasıyla bulunur. İki büyüklük eşitse her pul bir sıfır çiftindedir ve toplam 0'dır.
 :::
 
-::: example ex:iad-rules (Kuralları kullanma)
+::: example ex:iad-rules (Kuralları kullanmak)
 1. $-7 + 4$: farklı işaretler. $7 - 4 = 3$ ve mutlak değeri daha büyük olan $-7$'dir, bu yüzden toplam $-3$'tür.
 2. $8 + (-3)$: farklı işaretler. $8 - 3 = 5$ ve mutlak değeri daha büyük olan $8$'dir, bu yüzden toplam $5$'tir.
 3. $-348 + 275$: farklı işaretler. $348 - 275 = 73$ ve mutlak değeri daha büyük olan $-348$'dir, bu yüzden toplam $-73$'tür.

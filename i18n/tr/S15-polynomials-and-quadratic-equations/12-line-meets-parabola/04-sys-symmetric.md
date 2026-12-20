@@ -91,7 +91,7 @@ $S = 8$ için: $P = \frac{39}{2}$ ve $S^2 - 4P = 64 - 78 < 0$. Ortak nokta yoktu
 $x^2 + y^2 = 25$ çemberi ve üç paralel doğru. $x + y = 7$ doğrusu çemberi $(3, 4)$ ve $(4, 3)$ noktalarında keser. $x + y = 1$ doğrusu çemberi $(4, -3)$ ve $(-3, 4)$ noktalarında keser. $x + y = 8$ doğrusu çembere değmez.
 :::
 
-Bir doğru ile bir çember de iki noktada ya da bir noktada buluşabilir ya da hiç buluşmayabilir. Tek bir ortak noktası olan doğru çemberin teğetidir. S16 bu tür teğetleri geometriyle inceler. @exr:sys-circle-tangent ile $x + y = S$ doğrusunun çembere değdiği $S$ sayılarını bulabilirsiniz.
+Bir doğru ile bir çember de iki noktada ya da bir noktada kesişebilir ya da hiç kesişmeyebilir. Tek bir ortak noktası olan doğru çemberin teğetidir. S16 bu tür teğetleri geometriyle inceler. @exr:sys-circle-tangent ile $x + y = S$ doğrusunun çembere değdiği $S$ sayılarını bulabilirsiniz.
 
 ::: pitfall pit:sys-forgot-swap (Kaybolan çözüm ve olanaksız ikili)
 Simetrik sistemlerde iki hata sık yapılır. Birincisi: öğrenci $t^2 - 5t + 6 = 0$ denklemini çözer ve tek çözüm olarak $x = 2$, $y = 3$ yazar. Oysa $(3, 2)$ de bir çözümdür. İkincisi: öğrenci $x + y = 2$, $xy = 5$ sistemini çözerken kontrol etmeden “$x$ ve $y$, $t^2 - 2t + 5 = 0$ denkleminin kökleridir” yazar. Burada $S^2 = 4 < 20 = 4P$ olduğu için gerçek kök yoktur ve sistemin çözümü yoktur.

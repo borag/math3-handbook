@@ -30,7 +30,7 @@ $\pi$ yerine $\frac{22}{7}$ kullanın. Çapları 7 cm, 21 cm ve 35 cm olan çemb
 :::
 
 ::: exercise exr:circum-measure-home {level=1}
-Evde bir fincan, bir tencere ve bir şişe gibi yuvarlak üç nesne bulun. Her birinin çapını cetvelle, çemberinin uzunluğunu iple ölçün. @sec:circum-measure içindeki tablo gibi bir tablo yapın ve her çemberin uzunluğunu çapına bölün. 3.14'e ne kadar yaklaşıyorsunuz?
+Evde bir fincan, bir tencere ve bir şişe gibi yuvarlak üç nesne bulun. Her birinin çapını cetvelle, çemberinin uzunluğunu iple ölçün. @sec:circum-measure kısmındaki tablo gibi bir tablo yapın ve her çemberin uzunluğunu çapına bölün. 3.14'e ne kadar yaklaşıyorsunuz?
 :::
 
 ::: exercise exr:circum-practice-shapes {level=2}
@@ -62,7 +62,7 @@ Ben ince bir ipi bir kurşun kalemin çevresine 10 kez, sıkı ve yan yana sarı
 :::
 
 ::: exercise exr:circum-arcs-unequal {level=3}
-A ve B noktaları birbirinden 12 cm uzaktadır. Kim, AB doğru parçasını 2 cm, 4 cm ve 6 cm'lik üç parçaya ayırıyor ve her parçanın üzerine bir yarım daire çiziyor. Lan ise AB üzerine tek bir yarım daire çiziyor. İki eğri yolun uzunluğunu da bulun. Sonra @prop:circum-equal-parts içinde parçaların neden eşit olmasının gerekmediğini açıklayın.
+A ve B noktaları birbirinden 12 cm uzaktadır. Kim, AB doğru parçasını 2 cm, 4 cm ve 6 cm'lik üç parçaya ayırıyor ve her parçanın üzerine bir yarım daire çiziyor. Lan ise AB üzerine tek bir yarım daire çiziyor. İki eğri yolun uzunluğunu da bulun. Sonra @prop:circum-equal-parts önermesinde parçaların neden eşit olmasının gerekmediğini açıklayın.
 :::
 
 ::: exercise exr:circum-rope {level=3}

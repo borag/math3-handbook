@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Eski Mısır'ın inşaatçıları bir piramidin dikliğini seked denen bir sayıyla ölçüyordu. Kâtip Ahmes'in 3500 yıldan fazla önce kopyaladığı problem kitabı Rhind papirüsünde 56 ile 60 arasında numaralanmış beş problem bu konudadır [@robins1987]. Seked, her bir arşın yükseklik için avuç cinsinden yatay uzaklıktır. Bir arşın 7 avuçtu. Yani seked, bir yatay değişimin bir dikey değişime bölümüdür: bizim eğimimizin ters sırasıdır.
+Eski Mısır'ın inşaatçıları bir piramidin dikliğini seked denen bir sayıyla ölçüyordu. Kâtip Ahmes'in 3500 yıldan fazla önce kopyaladığı problem kitabı Rhind papirüsünde 56 ile 60 arasında numaralanmış beş problem bu konudadır [@robins1987]. Seked, her bir arşın yükseklik için avuç cinsinden yatay uzaklıktır. Bir arşın 7 avuçtu. Yani seked, bir yatay değişimin bir düşey değişime bölümüdür: bizim eğimimizin ters sırasıdır.
 
 Öklid bu bölümün ana olgusunu M.Ö. 300 dolaylarında ispatladı. *Elementler*'in VI. kitabındaki 4. önerme, açıları eşit olan iki üçgende eşit açıların komşu kenarlarının orantılı olduğunu söyler [@joyce1996vi4]. Bu önerme, bir doğrunun eğimini onun her nokta çifti için aynı yapar. Koordinatlar çok daha sonra, 1630'larda Descartes ve Fermat'nın çalışmalarında ortaya çıktı [@oconnor1997d] [@oconnor2002f]. Bir doğrunun dikliği ancak o zaman iki noktadan elde edilen bir sayı oldu.
 

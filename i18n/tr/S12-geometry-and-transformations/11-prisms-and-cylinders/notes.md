@@ -24,7 +24,7 @@ Bölüm 12, Cavalieri ilkesini piramitler, koniler ve küreler için yeniden kul
 
 Sonraki kitaplarda Cavalieri ilkesi bir teorem olur. İnce dilimlerin alanları bir integralle toplanır. Aynı fikir, kesitlerini bildiğiniz her cismin hacmini bulur: bir vazo ya da bir fıçı gibi.
 
-Alıştırmaların küçük projesi, $1000\ \text{cm}^3$ alan ve en az metal kullanan konserve kutusunu sorar. Bir tabloyla en iyi yarıçapa yalnızca yaklaşabilirsiniz. Sonraki kitaplarda kalkülüs en iyi konserve kutusunu tam olarak bulur: yüksekliği genişliğine eşittir.
+Alıştırmaların küçük projesi, $1000\ \text{cm}^3$ alan ve en az metal kullanan konserve kutusunu sorar. Bir tabloyla en iyi yarıçapa yalnızca yaklaşabilirsiniz. Sonraki kitaplarda analiz en iyi konserve kutusunu tam olarak bulur: yüksekliği genişliğine eşittir.
 
 ## Başka kitaplar
 

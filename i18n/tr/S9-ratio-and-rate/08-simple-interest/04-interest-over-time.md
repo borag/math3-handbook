@@ -23,7 +23,7 @@ Bir $P$ anaparasının yıllık $\%r$ ile $m$ aylık basit faizi $P \times \tfra
 :::
 
 ::: proof
-$m$ ay, yılın $\tfrac{m}{12}$ kadarıdır. @prop:sint-formula içinde $t = \tfrac{m}{12}$ alın.
+$m$ ay, yılın $\tfrac{m}{12}$ kadarıdır. @prop:sint-formula önermesinde $t = \tfrac{m}{12}$ alın.
 :::
 
 ::: example ex:sint-three-months (Kısa bir borç)

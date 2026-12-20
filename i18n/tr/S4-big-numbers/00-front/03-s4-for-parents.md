@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kitap, okulun 3. ve 4. sınıfındaki bir çocuk içindir. Doğal sayıları ve uzun yöntemleri baştan yeniden öğrenmek isteyen her yetişkin için de yazıldı. Toplama ve Çıkarma (S2) ile Çarpma ve Bölme (S3) kitaplarından sonra gelir. Bu kitaptan itibaren çocuk metni yardım almadan okuyabilir: cümleler kısadır, her sayfada sorular vardır ve cevaplar kitaptadır. Yine de bir yetişkin çok yardımcı olur: çocuktan bir resmi açıklamasını isteyerek ve oyunları onunla oynayarak.
 
-## Kitap neyi öğretir
+## Kitap ne öğretiyor
 
 Kitabın tek bir ana fikri vardır: basamak değeri. Her basamak, sağındaki basamağın 10 katı değerindedir. Bu yüzden basamaklar 1, 10, 100, 1000 diye gider. Kitaptaki her yöntem bu fikirden çıkar ve kitap her adımın nedenini verir. Doğal sayıları ve yöntemlerini öğretmenler için özenle anlatan bir kaynak da aynısını yapar [@wu2011].
 

@@ -63,7 +63,7 @@ $8.12 \div 4$ işlemini bulun. 8 birliğin 4'e bölümü 2 birliktir. 1 onda bir
 :::
 
 ::: pitfall pit:ddiv-lost-zero (Sıfırı kaybetmeyin)
-@ex:ddiv-long-zero içinde bazı öğrenciler $8.12 \div 4 = 2.3$ yazar. 0 onda biri unuturlar. Oysa $4 \times 2.3 = 9.2$ eder, 8.12 değil. 0 rakamı bir basamağı tutar, S4'teki $816 \div 8 = 102$ işleminde olduğu gibi. Hızlı bir tahmin de hatayı bulur: 8.12 yaklaşık 8'dir ve $8 \div 4 = 2$, bu yüzden cevap 2'den biraz büyüktür.
+@ex:ddiv-long-zero örneğinde bazı öğrenciler $8.12 \div 4 = 2.3$ yazar. 0 onda biri unuturlar. Oysa $4 \times 2.3 = 9.2$ eder, 8.12 değil. 0 rakamı bir basamağı tutar, S4'teki $816 \div 8 = 102$ işleminde olduğu gibi. Hızlı bir tahmin de hatayı bulur: 8.12 yaklaşık 8'dir ve $8 \div 4 = 2$, bu yüzden cevap 2'den biraz büyüktür.
 :::
 
 ::: check chk:ddiv-sharing

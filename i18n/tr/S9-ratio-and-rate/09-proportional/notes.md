@@ -16,7 +16,7 @@ Biliyor musunuz? İngilizcede “proportion” (orantı) sözcüğü, Latince �
 
 ## Buradan nereye
 
-Bölüm 10, bir çizimin uzunlukları ile gerçek nesnenin uzunlukları arasındaki doğru orantıyı kullanır: ölçek bir orantı sabitidir. Bölüm 11, $x \times y$ çarpımının aynı kaldığı ve grafiğin bir eğri olduğu ters orantıyı inceler. S11 İfadeler ve Denklemler cildinde $y = k \times x$ doğrusu, dikey eksenin herhangi bir yerinden başlayabilen $y = m \times x + c$ doğrusuna dönüşür. O zaman $k$ sabiti bir doğrunun eğimi olur.
+Bölüm 10, bir çizimin uzunlukları ile gerçek nesnenin uzunlukları arasındaki doğru orantıyı kullanır: ölçek bir orantı sabitidir. Bölüm 11, $x \times y$ çarpımının aynı kaldığı ve grafiğin bir eğri olduğu ters orantıyı inceler. S11 İfadeler ve Denklemler cildinde $y = k \times x$ doğrusu, düşey eksenin herhangi bir yerinden başlayabilen $y = m \times x + c$ doğrusuna dönüşür. O zaman $k$ sabiti bir doğrunun eğimi olur.
 
 ## Başka kitaplar
 

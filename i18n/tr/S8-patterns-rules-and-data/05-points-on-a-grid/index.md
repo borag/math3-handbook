@@ -12,7 +12,7 @@ Kim, okul bahçesinde küçük bir hazine kutusu saklıyor. Kareli kâğıda bir
 Kim'in kareli kâğıda çizdiği okul bahçesi haritası. Kapıdan başlayan yol, çit boyunca 4 kare, sonra 3 kare yukarı giderek elma ağacının altındaki hazineye ulaşır.
 :::
 
-Kutuyu bulmak için iki sayı yetti: 4 ve 3. Bu bölümde bir ızgaranın herhangi bir noktasını iki sayıyla adlandırmayı öğreneceksiniz. İki sayının sırasının neden önemli olduğunu göreceksiniz. Şekilleri köşelerinden çizeceksiniz, noktaları ızgara üzerinde kaydıracak ve çizgilerin arasındaki noktaları bulacaksınız.
+Kutuyu bulmak için iki sayı yetti: 4 ve 3. Bu bölümde bir ızgaranın herhangi bir noktasını iki sayıyla adlandırmayı öğreneceksiniz. İki sayının sırasının neden önemli olduğunu göreceksiniz. Şekilleri köşelerinden çizeceksiniz, noktaları ızgara üzerinde öteleyecek ve çizgilerin arasındaki noktaları bulacaksınız.
 
 ## Hedefler
 
@@ -22,7 +22,7 @@ Bu bölümde şunları öğreneceksiniz:
 - bir noktayı iki sayısından yararlanarak işaretlemek;
 - $(1, 4)$ ile $(4, 1)$ noktalarının neden farklı olduğunu görmek;
 - bir şekli köşelerindeki noktalardan çizmek ve kenarlarının uzunluklarını bulmak;
-- bir noktayı ya da bir şekli ızgara üzerinde kaydırmak;
+- bir noktayı ya da bir şekli ızgara üzerinde ötelemek;
 - ızgaranın çizgileri arasındaki noktaları bulmak.
 
 ## Başlamadan önce

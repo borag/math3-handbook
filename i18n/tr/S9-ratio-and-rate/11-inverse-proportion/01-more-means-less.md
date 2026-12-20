@@ -59,7 +59,7 @@ Her hikâye için, birinci nicelik arttıkça ikincinin arttığını mı, azald
 3. Bir kitapta okuduğunuz sayfa sayısı ve kalan sayfa sayısı. Okunan sayfa arttıkça kalan sayfa azalır.
 4. Aldığınız bilet sayısı ve tutar. Bilet sayısı arttıkça tutar artar.
 
-1. ve 2. hikâyelerde bir bütün paylaşılır. 3. hikâyede iki parça toplanıp bir bütün oluşturur. 4. hikâyede nicelikler birlikte büyür. @sec:direct-or-inverse içindeki testler bu hikâyeleri birbirinden ayırır.
+1. ve 2. hikâyelerde bir bütün paylaşılır. 3. hikâyede iki parça toplanıp bir bütün oluşturur. 4. hikâyede nicelikler birlikte büyür. @sec:direct-or-inverse kısmındaki testler bu hikâyeleri birbirinden ayırır.
 :::
 
 ::: pitfall pit:ivp-not-every-less (Süre iki katına çıkınca su yarıya mı iner?)

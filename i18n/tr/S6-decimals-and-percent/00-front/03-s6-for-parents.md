@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kitap, okulda 4. ve 5. sınıftaki bir çocuk için ve ondalık gösterimleri ile yüzdeyi baştan öğrenmek isteyen her yetişkin için yazıldı. Kesirler (S5) kitabının devamıdır ve o kitabı sürekli kullanır. Çocuk metni yardım almadan okuyabilir: cümleler kısadır, her sayfada sorular vardır ve cevaplar kitabın içindedir. Yine de yetişkin, çocuktan bir resmi açıklamasını istediğinde ve oyunları oynadığında çok yardımcı olur.
 
-## Kitap neyi öğretir
+## Kitap ne öğretiyor
 
 Ondalık gösterim yeni bir sayı türü değildir. Paydası 10, 100, 1000 ya da 10'un daha büyük bir kuvveti olan bir kesri yazmanın yeni bir yoludur. Yani 0.7, $\frac{7}{10}$'dir ve 0.35, $\frac{35}{100}$'tir. Kitap, ondalık gösterimler için bütün kuralları bu tek fikirden ve S5'teki kesir kurallarından kurar. Öğretmenler için yazılmış özenli bir ondalık gösterim anlatımı da aynısını yapar [@wu2011].
 

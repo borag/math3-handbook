@@ -12,7 +12,7 @@ Bir sayının üçte biri ile dörtte biri 7 eder. Sayı kaçtır? Denklem $\fra
 12 eşit parçaya bölünmüş $x$ şeridi. Kalın çizgiler onu üç eşit parçaya böler. Üçte bir 4 parça, dörtte bir 3 parçadır; bu yüzden $\frac{x}{3} + \frac{x}{4}$, 7 parçadır. Bu 7 parça 7'ye eşittir, yani bir parça 1'dir ve $x = 12$ olur.
 :::
 
-Şeridin parçalarının büyüklüğü $\frac{x}{12}$'dir. On ikide birlik parçalarla saymak, 12 ile çarpmakla aynı şeydir. Bunu denklemle yapın: her iki tarafı 12 ile çarpın. Her kesir, @fig:fra-times12 içinde gösterildiği gibi, $x$'in tam sayı katına dönüşür.
+Şeridin parçalarının büyüklüğü $\frac{x}{12}$'dir. On ikide birlik parçalarla saymak, 12 ile çarpmakla aynı şeydir. Bunu denklemle yapın: her iki tarafı 12 ile çarpın. Her kesir, @fig:fra-times12 içinde gösterildiği gibi, $x$'in doğal sayı katına dönüşür.
 
 ::: figure fig:fra-times12 {fig=s11-fra-times12 width=0.6}
 $\frac{x}{3} + \frac{x}{4} = 7$ denkleminin her terimini 12 ile çarpın. O zaman $12 \cdot \frac{x}{3} = 4x$, $12 \cdot \frac{x}{4} = 3x$ ve $12 \cdot 7 = 84$ olur. Yeni denklemde kesir yoktur.

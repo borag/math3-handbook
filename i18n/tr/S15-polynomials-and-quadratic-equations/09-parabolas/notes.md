@@ -14,7 +14,7 @@ Galileo Galilei, atılan bir cismin yolunu son kitabı olan 1638 tarihli İki Ye
 
 ## Buradan nereye
 
-Tepe noktası, grafiğin en yüksek ya da en alçak noktasıdır. Bölüm 10, alan, kâr ve hareket problemlerinde ikinci dereceden bir fonksiyonun en büyük ve en küçük değerini bulmak için onu kullanır. Bölüm 11, köklerin toplamını ve çarpımını bulur ve $x = -\frac{b}{2a}$ ekseni iki kökün aritmetik ortalamasıdır. Bölüm 12, bir parabolü bir doğruyla keser (@thm:sys-line-parabola) ve parabolün teğetlerini bulur (@prop:sys-tangent-general). Parabolle yalnızca bir noktada buluşan ve onu kesmeyen doğru bir teğettir.
+Tepe noktası, grafiğin en yüksek ya da en alçak noktasıdır. Bölüm 10, alan, kâr ve hareket problemlerinde ikinci dereceden bir fonksiyonun en büyük ve en küçük değerini bulmak için onu kullanır. Bölüm 11, köklerin toplamını ve çarpımını bulur ve $x = -\frac{b}{2a}$ ekseni iki kökün aritmetik ortalamasıdır. Bölüm 12, bir parabolü bir doğruyla keser (@thm:sys-line-parabola) ve parabolün teğetlerini bulur (@prop:sys-tangent-general). Parabolle yalnızca bir noktada kesişen ve onu kesmeyen doğru bir teğettir.
 
 @exr:par-focus parabolü bir nokta ve bir doğruyla, yani odak ve doğrultmanla tanımlar. Eksene paralel gelen ışık, parabolik bir ayna tarafından odağa yansıtılır. Çanak antenler ve güneş ocakları bu özelliği kullanır. Sonraki ciltler parabolü, elipsi ve hiperbolü odaklarıyla birlikte ele alır.
 

@@ -75,7 +75,7 @@ Kim, “$\frac{50}{100}$, $\frac{4}{5}$'ten büyüktür, çünkü 50, 4'ten büy
 :::
 
 ::: exercise exr:line-game-play {level=3}
-@sec:placing-fractions içindeki Nerede? oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Sonra 1 ile 2 arasında kesirler yazılı iki yeni kart hazırlayın ve her birinin nerede olduğunu söyleyin.
+@sec:placing-fractions kısmındaki Nerede? oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Sonra 1 ile 2 arasında kesirler yazılı iki yeni kart hazırlayın ve her birinin nerede olduğunu söyleyin.
 :::
 
 ## Konuşalım

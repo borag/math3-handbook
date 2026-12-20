@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir sayfa üzerinde düz duran şekle **düzlemsel şekil** denir. Birçok düzlemsel şeklin çevresinde düz çizgiler vardır. Bu düz çizgilerin her biri şeklin bir **kenar**ıdır. İki kenarın buluştuğu noktaya **köşe** denir. @fig:sides-corners içindeki (a) resmine bakın. Bir kenar kalın çizgiyle gösterilmiş, bir köşenin de etiketi var.
+Bir sayfa üzerinde düz duran şekle **düzlemsel şekil** denir. Birçok düzlemsel şeklin çevresinde düz çizgiler vardır. Bu düz çizgilerin her biri şeklin bir **kenar**ıdır. İki kenarın kesiştiği noktaya **köşe** denir. @fig:sides-corners içindeki (a) resmine bakın. Bir kenar kalın çizgiyle gösterilmiş, bir köşenin de etiketi var.
 
 ::: figure fig:sides-corners {fig=s1-sides-corners width=0.99}
 (a) Bir kenarı ve bir köşesi gösterilen üçgen. (b) Bir dikdörtgen. (c) Bir daire.

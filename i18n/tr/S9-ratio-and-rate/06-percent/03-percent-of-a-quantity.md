@@ -14,7 +14,7 @@ Bir torbada 240 g pirinç var ve Mai bunun %30'unu pişiriyor. Kaç gram pişiri
 **Yüzde şeridi**, bir bütünü gösteren ve boyunca bir çift sayı doğrusu bulunan bir şerittir. %0'dan %100'e kadar yüzdeler şeridin üstünde, 0'dan bütüne kadar miktarlar şeridin altındadır. Parça, 0'dan kendi yüzdesine kadar boyanır.
 :::
 
-Yüzde şeridi bir çift sayı doğrusudur, bu yüzden @sec:two-scales içindeki kurallar geçerlidir. %0, 0'ın üstündedir; %100, bütünün üstündedir ve eşit yüzde adımları eşit miktar adımlarının üstündedir. @fig:pct-bar içindeki resim pirinç torbasını gösteriyor.
+Yüzde şeridi bir çift sayı doğrusudur, bu yüzden @sec:two-scales kısmındaki kurallar geçerlidir. %0, 0'ın üstündedir; %100, bütünün üstündedir ve eşit yüzde adımları eşit miktar adımlarının üstündedir. @fig:pct-bar içindeki resim pirinç torbasını gösteriyor.
 
 ::: figure fig:pct-bar {fig=s9-pct-bar width=1}
 240 g pirinçlik bir torba için yüzde şeridi. %100, 240 g'ın üstündedir. %10, şeridin onda biridir ve 24 g'ın üstündedir. Boyalı parça %30'dur, yani %10'luk üç adımdır ve 72 g'ın üstündedir.
@@ -33,7 +33,7 @@ Adım adım 60'ın %35'i. 60'ın %10'u 6'dır, bu yüzden %30'u 18'dir. %5, %10'
 Adımlar @prop:dnl-add önermesini kullanır: uç uca konan %30'luk bir adım ile %5'lik bir adım 18 ile 3'ün üstündedir, bu yüzden %35, $18 + 3 = 21$'in üstündedir. Adımlar büyüklük için bir kontrol de verir: %35, üçte birden biraz fazladır ve 21 de 60'ın üçte birinden biraz fazladır.
 
 ::: example ex:pct-steps-tip (Bir fiyatın bir parçası)
-Bir montun fiyatı 80. Bir mağaza fiyatın %15'ini hediye kartı olarak geri veriyor. Hediye kartının değeri ne kadar?
+Bir montun fiyatı 80. Bir dükkân fiyatın %15'ini hediye kartı olarak geri veriyor. Hediye kartının değeri ne kadar?
 
 80'in %10'u 8'dir. %5, bunun yarısıdır, yani 4'tür. Böylece %15, $8 + 4 = 12$ eder. Hediye kartının değeri 12'dir.
 :::

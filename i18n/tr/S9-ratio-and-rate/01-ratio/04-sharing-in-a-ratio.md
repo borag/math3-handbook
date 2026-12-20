@@ -77,7 +77,7 @@ Bazen problem bir payı verir. Leo'nun parasının Mai'nin parasına oranı $2 :
 Bu kısımdaki üç problemin tek bir yöntemi var. Bilinen sayının hangi kutuları doldurduğunu bulun: bütün kutuları mı, fazla kutuları mı, yoksa bir payın kutularını mı. Bir kutuyu bulmak için bölün. Sonra sorunun istediğini bulmak için çarpın.
 
 ::: example ex:rat-share-recipe (Yine kreplere dönelim)
-Mai'nin tarifi her 2 yumurta için 3 su bardağı un kullanıyor ve Mai'nin 10 yumurtası var. @fig:rat-bars içindeki gibi unu 3 kutu, yumurtayı 2 kutu olarak çizin. Bilinen sayı, bir niceliğin kutularını doldurur: yumurtanın 2 kutusu 10 yumurta tutar. Yani bir kutu $10 \div 2 = 5$ eder ve un $3 \times 5 = 15$ su bardağıdır. Bu, @ex:rat-scale-batches içindeki cevabın başka bir yolla bulunmuş hâlidir.
+Mai'nin tarifi her 2 yumurta için 3 su bardağı un kullanıyor ve Mai'nin 10 yumurtası var. @fig:rat-bars içindeki gibi unu 3 kutu, yumurtayı 2 kutu olarak çizin. Bilinen sayı, bir niceliğin kutularını doldurur: yumurtanın 2 kutusu 10 yumurta tutar. Yani bir kutu $10 \div 2 = 5$ eder ve un $3 \times 5 = 15$ su bardağıdır. Bu, @ex:rat-scale-batches örneğindeki cevabın başka bir yolla bulunmuş hâlidir.
 :::
 
 ::: check chk:rat-share

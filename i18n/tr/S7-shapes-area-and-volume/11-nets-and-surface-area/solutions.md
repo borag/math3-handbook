@@ -96,7 +96,7 @@ Kutular 1 × 1 × 24 ($98\ \text{cm}^2$), 1 × 2 × 12 ($76\ \text{cm}^2$) ve 1 
 :::
 
 ::: hint exr:nets-painted-4
-@ex:nets-painted içindeki gibi büyük küpün köşelerine, ayrıtlarına, yüzlerine ve içine bakın. Her ayrıtın ortasında artık 2 küçük küp vardır.
+@ex:nets-painted örneğindeki gibi büyük küpün köşelerine, ayrıtlarına, yüzlerine ve içine bakın. Her ayrıtın ortasında artık 2 küçük küp vardır.
 :::
 
 ::: solution exr:nets-painted-4

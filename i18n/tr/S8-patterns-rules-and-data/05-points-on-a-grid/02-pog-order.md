@@ -13,14 +13,14 @@ $(1, 4)$ ve $(4, 1)$ noktalarında aynı sayılar farklı sırada. Bunlar farkl�
 :::
 
 ::: proposition prop:pog-one-pair (Bir nokta, bir çift)
-Izgaranın çizgilerinin kesiştiği her noktanın tam olarak bir koordinat çifti vardır. İki çift, ancak birinci koordinatları eşit ve ikinci koordinatları eşitse aynı noktayı adlandırır.
+Izgaranın çizgilerinin kesiştiği her noktanın tek bir koordinat çifti vardır. İki çift, ancak birinci koordinatları eşit ve ikinci koordinatları eşitse aynı noktayı adlandırır.
 :::
 
 ::: proof (Neden işe yarar)
-Birinci koordinat, noktanın hangi dikey çizgi üzerinde olduğunu söyler. İkinci koordinat, noktanın hangi yatay çizgi üzerinde olduğunu söyler. Bir dikey çizgi ile bir yatay çizgi tam olarak bir noktada kesişir. Yani bir çift bir nokta verir. Birinci koordinatlar farklıysa noktalar farklı dikey çizgiler üzerindedir, bu yüzden farklı noktalardır. İkinci koordinatlar için de aynısı doğrudur.
+Birinci koordinat, noktanın hangi düşey çizgi üzerinde olduğunu söyler. İkinci koordinat, noktanın hangi yatay çizgi üzerinde olduğunu söyler. Bir düşey çizgi ile bir yatay çizgi tek bir noktada kesişir. Yani bir çift bir nokta verir. Birinci koordinatlar farklıysa noktalar farklı düşey çizgiler üzerindedir, bu yüzden farklı noktalardır. İkinci koordinatlar için de aynısı doğrudur.
 :::
 
-::: example ex:pog-same (Sıranın önemli olmadığı durum)
+::: example ex:pog-same (Sıra önemli olmadığında)
 $(3, 3)$'ün sayılarının yerini değiştirin, yine $(3, 3)$ elde edersiniz: aynı nokta. @prop:pog-one-pair ile, yer değiştirme ancak iki sayı eşitse aynı noktayı verir.
 :::
 

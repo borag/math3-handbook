@@ -82,7 +82,7 @@ Basit faizle bir tutarın iki katına çıkması yıllık %5, yıllık %8 ve yı
 :::
 
 ::: exercise exr:sint-pay-later {level=2}
-Bir mağaza bir koltuğu 1200'e satıyor. Alıcı sonra da ödeyebilir: mağaza 1200'ü yıllık %12 basit faizle 6 ay için borç veriyor. Alıcı sonra öderse toplam ne kadar öder?
+Bir dükkân bir koltuğu 1200'e satıyor. Alıcı sonra da ödeyebilir: dükkân 1200'ü yıllık %12 basit faizle 6 ay için borç veriyor. Alıcı sonra öderse toplam ne kadar öder?
 :::
 
 ::: exercise exr:sint-difference {level=3}

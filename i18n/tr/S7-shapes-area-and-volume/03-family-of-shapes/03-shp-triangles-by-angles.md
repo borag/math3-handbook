@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Kısım 2'de üçgenleri kenarlarına göre ayırdınız. Şimdi onları açılarına göre ayıracaksınız. Bölüm 1'deki dik açı denetleyicinizi ya da bir açıölçer kullanın.
 
-## Üç çeşit üçgen
+## Üç tür üçgen
 
 Bir üçgenin en büyük açısına bakın. Üçgenin çeşidini o belirler.
 

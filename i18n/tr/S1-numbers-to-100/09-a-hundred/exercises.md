@@ -71,7 +71,7 @@ Kaç tane beş 100 eder? Bulmak için @fig:skip-count-chart şeklini kullanın.
 :::
 
 ::: exercise exr:race-play {level=3}
-@sec:add-ten-chart bölümündeki 100'e yarış oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Her zardan önce, bir sonraki destenizi tamamlamak için kaç çubuğa daha ihtiyacınız olduğunu söyleyin.
+@sec:add-ten-chart kısmındaki 100'e yarış oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Her zardan önce, bir sonraki destenizi tamamlamak için kaç çubuğa daha ihtiyacınız olduğunu söyleyin.
 :::
 
 ## Konuşalım

@@ -92,14 +92,14 @@ Bir eşkenar üçgenin kenarı 2'dir.
 :::
 
 ::: exercise exr:pyth-rhombus {level=2}
-Bir eşkenar dörtgenin köşegenleri birbirini dik açıyla ortalar. Köşegenleri 6 cm ve 8 cm olan bir eşkenar dörtgenin kenarını ve çevre uzunluğunu bulun.
+Bir eşkenar dörtgenin köşegenleri birbirini dik açıyla ikiye böler. Köşegenleri 6 cm ve 8 cm olan bir eşkenar dörtgenin kenarını ve çevre uzunluğunu bulun.
 :::
 
 ::: exercise exr:pyth-box {level=2}
 Bir kutu 3 dm uzunluğunda, 4 dm genişliğinde ve 12 dm yüksekliğindedir. İnce bir çubuk, tabanın bir köşesinden üst yüzün karşı köşesine gidiyor.
 
 1. Tabanın köşegenini bulun.
-2. Çubuk, tabanın köşegeni ve dikey bir ayrıt, taban köşesinde dik açılı bir üçgen oluşturur. Çubuğun uzunluğunu bulun.
+2. Çubuk, tabanın köşegeni ve düşey bir ayrıt, taban köşesinde dik açılı bir üçgen oluşturur. Çubuğun uzunluğunu bulun.
 :::
 
 ::: exercise exr:pyth-even-rule {level=2}
@@ -123,7 +123,7 @@ Bir $a$, $b$, $c$ Pisagor üçlüsünde $a$ ve $b$ dik kenarlarının ikisinin b
 :::
 
 ::: exercise exr:pyth-bamboo {level=3}
-Bu problem eski bir Çin kitabından, *Dokuz Bölüm*'den geliyor [@shen1999]. Bir bambu 10 chi yüksekliğindedir. Chi, eski bir Çin uzunluk birimidir. Rüzgâr bambuyu kırıyor ve ucu, dibinden 3 chi uzakta yere değiyor. Alt kısım dikey kalıyor. Bambu hangi yükseklikten kırıldı?
+Bu problem eski bir Çin kitabından, *Dokuz Bölüm*'den geliyor [@shen1999]. Bir bambu 10 chi yüksekliğindedir. Chi, eski bir Çin uzunluk birimidir. Rüzgâr bambuyu kırıyor ve ucu, dibinden 3 chi uzakta yere değiyor. Alt kısım düşey kalıyor. Bambu hangi yükseklikten kırıldı?
 :::
 
 ## Konuşalım

@@ -52,14 +52,14 @@ Bir kurdele ve altındaki ataşlar.
 İki saat, (a) ve (b).
 :::
 
-## Nasıl gitti?
+## Nasıl geçti?
 
-Cevaplar @sec:s1-answers bölümündedir. Parçalı bir soru, bütün parçaları doğruysa doğru sayılır. Doğru cevaplarınızı sayın.
+Cevaplar @sec:s1-answers kısmındadır. Parçalı bir soru, bütün parçaları doğruysa doğru sayılır. Doğru cevaplarınızı sayın.
 
 13 ya da daha fazla doğru cevabınız varsa sonraki kitaba hazırsınız.
 
 Daha azsa bu da sorun değil. Her yanlış cevap için cevap tablosu bu kitaptan bir kısmın adını verir. O kısmı sayma pullarınızla yeniden okuyun ve o bölümün alıştırmalarından ikisini çözün. Birkaç gün sonra soruyu yeniden deneyin. Çoğu çocuğun 20 içindeki işlemlerde (7 ile 11 arasındaki sorular) biraz daha zamana ihtiyacı olur. Her gün birkaç dakika çalışmak, tek bir uzun çalışmadan daha çok işe yarar.
 
-## Sonraki adım
+## Sırada ne var
 
 Sonraki kitap S2 *Toplama ve Çıkarma*. 1000'e kadar olan sayıları işler. Büyük sayıları kâğıt üzerinde adım adım toplar ve çıkarırsınız, her cevabı da kontrol edersiniz. Ayrıca uzunlukları santimetre ve metreyle ölçer, madenî paraları sayar ve saati okursunuz.

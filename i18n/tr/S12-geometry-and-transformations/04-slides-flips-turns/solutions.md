@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:mov-flips
 1. $x$ eksenine göre $(3, 5)$, $y$ eksenine göre $(-3, -5)$, $y = x$ doğrusuna göre $(-5, 3)$.
-2. $(2, 6)$ noktasından $(2, -6)$ noktasına giden doğru parçası dikeydir ve orta noktası $(2, 0)$'dır. Ayna doğrusu, $(2, 0)$ noktasından geçen yatay doğrudur: $x$ ekseni.
+2. $(2, 6)$ noktasından $(2, -6)$ noktasına giden doğru parçası düşeydir ve orta noktası $(2, 0)$'dır. Ayna doğrusu, $(2, 0)$ noktasından geçen yatay doğrudur: $x$ ekseni.
 3. Görüntü, koordinatları yer değiştirmiş noktadır, yani bu yansıma $y = x$ doğrusuna göre yansımadır. $(1, 1)$ noktası bu doğru üzerindedir. Doğru parçasının orta noktası $(1.5, 1.5)$ da bu doğru üzerindedir.
 4. $y$ ekseninin noktaları, yani $(0, y)$ noktaları.
 :::
@@ -89,9 +89,9 @@ $(0, 3)$, $(-3, 0)$, $(-5, 2)$, $(-1, -4)$ ve $(3, -2)$.
 :::
 
 ::: solution exr:mov-border
-1. Sağa doğru bir öteleme, dikey bir doğruya göre yansıma ve bir yarım dönüş.
+1. Sağa doğru bir öteleme, düşey bir doğruya göre yansıma ve bir yarım dönüş.
 2. Bir öteleme ile bir yansıma birlikte, @prop:mov-sense uyarınca dönüş yönünü değiştirir. Bu yüzden 3. kopyanın köşeleri, 1. kopyanın köşelerinden ters yönde dolanır. Bir öteleme ya da bir dönme yönü korur, bu yüzden hiçbir öteleme ve hiçbir dönme bunu yapamaz.
-3. Ayna doğrusu, 1. kopyanın bir noktası ile onun 3. kopyadaki görüntüsünün orta dikmesidir. İki bayrak direğinin tam ortasındaki dikey doğrudur.
+3. Ayna doğrusu, 1. kopyanın bir noktası ile onun 3. kopyadaki görüntüsünün orta dikmesidir. İki bayrak direğinin tam ortasındaki düşey doğrudur.
 :::
 
 ::: solution exr:mov-flip-then-flip
@@ -111,7 +111,7 @@ Ayna doğrusu, doğru parçasının orta dikmesidir.
 
 1. Doğru parçası yataydır ve orta noktası $(3, 3)$'tür, yani doğru $x = 3$'tür.
 2. Koordinatlar yer değiştirmiştir, yani doğru $y = x$'tir. Orta noktası $(2, 2)$ bu doğru üzerindedir.
-3. Doğru parçası dikeydir ve orta noktası $(2, 2)$'dir, yani doğru $y = 2$'dir.
+3. Doğru parçası düşeydir ve orta noktası $(2, 2)$'dir, yani doğru $y = 2$'dir.
 :::
 
 ::: solution exr:mov-rigid-or-not
@@ -146,7 +146,7 @@ Her yansımanın kuralını yazın ve bir $(x, y)$ noktasını iki yansımadan g
 ::: solution exr:mov-order-matters
 1. $(x, y) \mapsto (x, -y) \mapsto (-x, -y)$ ve ters sırada $(x, y) \mapsto (-x, y) \mapsto (-x, -y)$. Sıra önemli değildir: ikisi de yarım dönüş verir.
 2. $(x, y) \mapsto (x, -y) \mapsto (-y, x)$, çeyrek dönüş. Ters sırada $(x, y) \mapsto (y, x) \mapsto (y, -x)$, $270^\circ$'lik dönme. Sıra önemlidir.
-3. 1. kısımda $m$ doğrusundan $n$ doğrusuna açı iki sırada da $90^\circ$'dir, bu yüzden iki sıra da $180^\circ$'lik dönme verir. 2. kısımda $x$ ekseninden $y = x$ doğrusuna açı $45^\circ$'dir ve bu $90^\circ$ verir. $y = x$ doğrusundan $x$ eksenine saat yönünün tersine açı $135^\circ$'dir ve bu $270^\circ$ verir.
+3. 1. maddede $m$ doğrusundan $n$ doğrusuna açı iki sırada da $90^\circ$'dir, bu yüzden iki sıra da $180^\circ$'lik dönme verir. 2. maddede $x$ ekseninden $y = x$ doğrusuna açı $45^\circ$'dir ve bu $90^\circ$ verir. $y = x$ doğrusundan $x$ eksenine saat yönünün tersine açı $135^\circ$'dir ve bu $270^\circ$ verir.
 :::
 
 ::: hint exr:mov-turn-fixed
@@ -160,7 +160,7 @@ Dönme $O$'yu yerinde bırakır. $O$'dan farklı bir $P$ noktası alın. $OP$ ı
 :::
 
 ::: hint exr:mov-flip-antidiagonal
-@prop:mov-flip-diagonal ispatını izleyin. $P(x, y)$ noktasından $Q(-y, -x)$ noktasına giden doğru parçasının orta noktasını ve $P$'den $Q$'ya yatay ve dikey adımları bulun.
+@prop:mov-flip-diagonal ispatını izleyin. $P(x, y)$ noktasından $Q(-y, -x)$ noktasına giden doğru parçasının orta noktasını ve $P$'den $Q$'ya yatay ve düşey adımları bulun.
 :::
 
 ::: solution exr:mov-flip-antidiagonal

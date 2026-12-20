@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Kısım 1'deki en büyük ortak çarpanın eski bir atası vardır. Öklid'in yaklaşık MÖ 300'de yazdığı Elemanlar'ın VII. kitabı, iki doğal sayının en büyük ortak ölçüsünü bulur. İki sayı eşit olana kadar küçük sayıyı büyük sayıdan tekrar tekrar çıkarın [@heath1921v1]. Bu, Öklid algoritmasıdır. Tekrarlanan çıkarma yerine bölme kullanıldığında, bu algoritma bugün de iki büyük sayının en büyük ortak bölenini bulmanın standart yoludur.
+Kısım 1'deki en büyük ortak bölenin eski bir atası vardır. Öklid'in yaklaşık MÖ 300'de yazdığı Elemanlar'ın VII. kitabı, iki doğal sayının en büyük ortak ölçüsünü bulur. İki sayı eşit olana kadar küçük sayıyı büyük sayıdan tekrar tekrar çıkarın [@heath1921v1]. Bu, Öklid algoritmasıdır. Tekrarlanan çıkarma yerine bölme kullanıldığında, bu algoritma bugün de iki büyük sayının en büyük ortak bölenini bulmanın standart yoludur.
 
 Polinomları çarpanlarına ayırmak için sayıların yerine harfler gerekiyordu. Bu da ancak 1600 dolaylarında Viète ve Harriot'un cebiriyle mümkün oldu. Bölüm 6 bunu anlatır. Ondan önce el-Harezmi ve izleyicileri ikinci dereceden problemleri kare ve dikdörtgen resimleriyle çözüyordu [@oconnor1999a]. Bu resimler, bu bölümdeki karolara çok yakındır.
 

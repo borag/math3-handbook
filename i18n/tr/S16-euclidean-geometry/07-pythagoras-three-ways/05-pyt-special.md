@@ -40,7 +40,7 @@ Kenarı $t$ olan bir eşkenar üçgenin yüksekliği $\tfrac{\sqrt3}{2} t$'dir. 
 
 ## Pisagor üçlüleri
 
-Kenarları 3, 4 ve 5 olan üçgenin kenarları doğal sayıdır. Kenarları 5, 12 ve 13 olan üçgen de öyledir. $x^2 + y^2 = z^2$ eşitliğini sağlayan üç doğal sayıya ($x$, $y$, $z$) Pisagor üçlüsü denir. @thm:pyt-converse gereğince her üçlü bir dik üçgen verir ve açılışta kullanılan ip her üçlü için işe yarar. $(x, y, z)$ bir üçlü ise her $k \ge 1$ doğal sayısı için $(kx, ky, kz)$ de bir üçlüdür, çünkü $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. Bu yüzden $(6, 8, 10)$ ve $(9, 12, 15)$ üçlüleri yeni değildir. Üç sayısının 1'den büyük ortak çarpanı olmayan bir üçlüye ilkel denir. Öklid, *Elemanlar*'ın X. Kitabında üçlü üreten bir kural verir [@heath1908].
+Kenarları 3, 4 ve 5 olan üçgenin kenarları doğal sayıdır. Kenarları 5, 12 ve 13 olan üçgen de öyledir. $x^2 + y^2 = z^2$ eşitliğini sağlayan üç doğal sayıya ($x$, $y$, $z$) Pisagor üçlüsü denir. @thm:pyt-converse gereğince her üçlü bir dik üçgen verir ve açılışta kullanılan ip her üçlü için işe yarar. $(x, y, z)$ bir üçlü ise her $k \ge 1$ doğal sayısı için $(kx, ky, kz)$ de bir üçlüdür, çünkü $(kx)^2 + (ky)^2 = k^2 (x^2 + y^2) = (kz)^2$. Bu yüzden $(6, 8, 10)$ ve $(9, 12, 15)$ üçlüleri yeni değildir. Üç sayısının 1'den büyük ortak böleni olmayan bir üçlüye ilkel denir. Öklid, *Elemanlar*'ın X. Kitabında üçlü üreten bir kural verir [@heath1908].
 
 ::: proposition prop:pyt-euclid-formula (Öklid formülü)
 $m > n \ge 1$ doğal sayıları için
@@ -63,7 +63,7 @@ $$ x^2 + y^2 = m^4 - 2m^2n^2 + n^4 + 4m^2n^2 = m^4 + 2m^2n^2 + n^4 = (m^2 + n^2)
 | 5 | 4 | 9 | 40 | 41 |
 | 3 | 1 | 8 | 6 | 10 |
 
-Son satır $2 \cdot (4, 3, 5)$'tir, ilkel değildir: $m$ ve $n$ ikisi de tek olduğunda üç sayı da çifttir. Önermenin karşıtı da doğrudur. $y$ çift olan her ilkel üçlü, ortak çarpanı olmayan ve ikisi birden tek olmayan $m$ ve $n$ ile Öklid formülünden gelir. @exr:pyt-all-triples ispatın taslağını verir. Bu ispat geometriden çok sayılar kuramına aittir.
+Son satır $2 \cdot (4, 3, 5)$'tir, ilkel değildir: $m$ ve $n$ ikisi de tek olduğunda üç sayı da çifttir. Önermenin karşıtı da doğrudur. $y$ çift olan her ilkel üçlü, ortak böleni olmayan ve ikisi birden tek olmayan $m$ ve $n$ ile Öklid formülünden gelir. @exr:pyt-all-triples ispatın taslağını verir. Bu ispat geometriden çok sayılar kuramına aittir.
 
 ::: example ex:pyt-triple-leg (Dik kenarı verilmiş bir üçlü)
 Bir dik kenarı 20 olan ve kenarları doğal sayı olan bir dik üçgen var mıdır? Öklid formülünde $2mn = 20$, yani $mn = 10$ alınırsa $(m, n) = (5, 2)$ ya da $(10, 1)$ bulunur ve $(21, 20, 29)$ ile $(99, 20, 101)$ üçlüleri elde edilir. $m^2 - n^2 = 20$ için $(m, n) = (6, 4)$ ve $(20, 48, 52)$ üçlüsü bulunur. Bu üçlü $4 \cdot (5, 12, 13)$'tür. Formül her üçlüyü vermez: $5 \cdot (3, 4, 5) = (15, 20, 25)$ üçlüsünün de bir dik kenarı 20'dir. Bu, formülün verdiği $(3, 4, 5)$ üçlüsünün 5 katıdır.

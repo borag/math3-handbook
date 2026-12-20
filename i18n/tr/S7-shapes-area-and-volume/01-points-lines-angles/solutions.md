@@ -61,7 +61,7 @@ Dar açı: a, e ve h. Dik açı: b ve f. Geniş açı: c ve g. Doğru açı: d.
 :::
 
 ::: solution exr:pla-letters
-L'nin 1 dik açısı, T'nin 2, E'nin 4, H'nin 4 ve F'nin 3 dik açısı var. Hepsi birlikte $1 + 2 + 4 + 4 + 3 = 14$ dik açı eder. E'de orta çizgi dik çizgiyle buluşur ve 2 dik açı yapar: biri üstünde, biri altında.
+L'nin 1 dik açısı, T'nin 2, E'nin 4, H'nin 4 ve F'nin 3 dik açısı var. Hepsi birlikte $1 + 2 + 4 + 4 + 3 = 14$ dik açı eder. E'de orta çizgi düşey çizgiyle kesişir ve 2 dik açı yapar: biri üstünde, biri altında.
 :::
 
 ::: solution exr:pla-minute-turns

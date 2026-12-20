@@ -29,7 +29,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 1. bir ifadenin tek terimli mi yoksa polinom mu olduğunu söylemek; derecesini, katsayılarını ve baş katsayısını bulmak;
 2. bir polinomu standart biçimde yazmak ve verilen bir sayı için değerini bulmak;
 3. polinomları toplamak ve çıkarmak, bu sırada dereceye ne olduğunu söylemek;
-4. polinomları tablo yöntemiyle çarpmak ve bir çarpımın derecesinin derecelerin toplamı olduğunu ispatlamak;
+4. polinomları ızgara yöntemiyle çarpmak ve bir çarpımın derecesinin derecelerin toplamı olduğunu ispatlamak;
 5. bir polinomun $x = 10$ için değerini onluk tabandaki bir sayıya bağlamak ve bir açılımı $x$'in değerleriyle kontrol etmek.
 
 ## Başlamadan önce

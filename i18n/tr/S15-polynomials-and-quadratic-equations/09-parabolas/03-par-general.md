@@ -82,7 +82,7 @@ Her grafik hangi resme uyar? Çizmeyin.
 :::
 
 ::: pitfall pit:par-c-not-vertex
-$c$ sayısı, parabolün $y$ ekseniyle buluştuğu yüksekliktir, tepe noktasının yüksekliği değil. İkisi yalnızca $b = 0$ olduğunda eşittir. $y = x^2 - 4x + 3$ için $y$-kesişimi 3'tür, ama tepe noktasının yüksekliği $-1$'dir.
+$c$ sayısı, parabolün $y$ ekseniyle kesiştiği yüksekliktir, tepe noktasının yüksekliği değil. İkisi yalnızca $b = 0$ olduğunda eşittir. $y = x^2 - 4x + 3$ için $y$-kesişimi 3'tür, ama tepe noktasının yüksekliği $-1$'dir.
 :::
 
 ::: check chk:par-general

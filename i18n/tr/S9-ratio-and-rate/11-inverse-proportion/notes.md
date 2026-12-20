@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-@sec:constant-product içindeki alan modeli eskidir. Öklid'in *Elemanlar* adlı eserinin VI. kitabındaki 14. önerme, alanları eşit ve açıları eşit olan iki paralelkenar hakkındadır. Bu önerme, kenarlarının “ters orantılı” olduğunu söyler [@joyce1996vi]. Birinin ilk kenarının öbürünün ilk kenarına oranı, öbürünün ikinci kenarının birinin ikinci kenarına oranına eşittir. 4'e 6 ve 8'e 3 boyutlarındaki iki dikdörtgen için bu, $4 : 8 = 3 : 6$ olur. Bu bölümün diliyle: alan sabitken genişlik ile yükseklik ters orantılıdır.
+@sec:constant-product kısmındaki alan modeli eskidir. Öklid'in *Elemanlar* adlı eserinin VI. kitabındaki 14. önerme, alanları eşit ve açıları eşit olan iki paralelkenar hakkındadır. Bu önerme, kenarlarının “ters orantılı” olduğunu söyler [@joyce1996vi]. Birinin ilk kenarının öbürünün ilk kenarına oranı, öbürünün ikinci kenarının birinin ikinci kenarına oranına eşittir. 4'e 6 ve 8'e 3 boyutlarındaki iki dikdörtgen için bu, $4 : 8 = 3 : 6$ olur. Bu bölümün diliyle: alan sabitken genişlik ile yükseklik ters orantılıdır.
 
 Arşimet yaklaşık 2200 yıl önce Sirakuza'da yaşadı. *Düzlemlerin Dengesi Üzerine* adlı kitabında kaldıraç yasasını ispatladı: iki ağırlığın dayanak noktasına uzaklıkları ağırlıkların ters oranındaysa ağırlıklar dengede kalır [@heath1921]. 3 m uzaktaki 2 kg'lık bir ağırlık, 2 m uzaktaki 3 kg'lık bir ağırlığı ya da 1 m uzaktaki 6 kg'lık bir ağırlığı dengeler. Her iki tarafta da ağırlık çarpı uzaklık 6'dır. Çarpım sabitken ağırlık ile uzaklık ters orantılıdır.
 
@@ -18,7 +18,7 @@ Biliyor musunuz? Tahterevalli bir kaldıraçtır. Ortadan 2 m uzağa oturan 30 k
 
 ## Buradan nereye
 
-Bu bölümde $x \times y = c$ çarpımı hep bir hikâyedeki toplamdı. S11 İfadeler ve Denklemler cildinde $6 \times x = 48$ gibi denklemleri çözeceksiniz. Bu, “toplamı yeni değere bölün” adımının bir harfle yazılmış hâlidir. Sonraki ciltlerde $y = c \div x$ bir fonksiyondur. Grafiği hiperbol adlı bir eğridir ve bu eğrinin eksenlere neden gitgide yaklaşıp onlara hiç değmediğini inceleyeceksiniz. Bilimde aynı örüntü sık görülür: sabit sıcaklıktaki bir gazın basıncı ile hacmi ya da bir ses dalgasının frekansı ile dalga boyu.
+Bu bölümde $x \times y = c$ çarpımı hep bir hikâyedeki toplamdı. S11 İfadeler ve Denklemler cildinde $6 \times x = 48$ gibi denklemleri çözeceksiniz. Bu, “toplamı yeni değere bölün” adımının bir harfle yazılmış hâlidir. Sonraki ciltlerde $y = c \div x$ bir fonksiyondur. Grafiği hiperbol adlı bir eğridir ve bu eğrinin eksenlere neden gitgide yaklaşıp onlarla hiç kesişmediğini inceleyeceksiniz. Bilimde aynı örüntü sık görülür: sabit sıcaklıktaki bir gazın basıncı ile hacmi ya da bir ses dalgasının frekansı ile dalga boyu.
 
 ## Başka kitaplar
 

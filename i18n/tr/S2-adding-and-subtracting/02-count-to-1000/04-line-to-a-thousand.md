@@ -14,7 +14,7 @@ reviewed_by: ""
 
 430 nerede? Onun 4 yüzlüğü var, yani 400'ü geçmiştir. 500'den küçüktür. Demek ki 430, 400 ile 500 çizgilerinin arasındadır. Yerini daha iyi bulmak için @fig:count-line-1000 içindeki alt doğruya bakın. Alt doğru yalnızca 400 ile 500 arasındaki bölümü, her onlukta bir çizgiyle gösterir. 430, 400'ün üç çizgi ilerisindedir.
 
-::: example ex:thou-between (İki yüzlüğün arasında)
+::: example ex:thou-between (İki yüzlük arasında)
 735 hangi yüzlüklerin arasındadır? Onun 7 yüzlüğü var, yani 700'ü geçmiştir. 800'den küçüktür. Demek ki 735, 700 ile 800 arasındadır. 700'e biraz daha yakındır, çünkü 735, 700'ün 35 ilerisinde ve 800'ün 65 gerisindedir.
 :::
 

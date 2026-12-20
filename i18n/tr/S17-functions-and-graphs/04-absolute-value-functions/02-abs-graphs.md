@@ -14,7 +14,7 @@ Her girdi için tek bir çıktı veren kurala fonksiyon denir ve mutlak değer d
 Tanım kümesi $\mathbb{R}$ olan $x \mapsto |x|$ fonksiyonuna **mutlak değer fonksiyonu** denir.
 :::
 
-@prop:abs-cases uyarınca $y = |x|$ grafiği iki parçadan oluşur. $x \ge 0$ için $y = x$ doğrusu, $x < 0$ için $y = -x$ doğrusudur. @fig:abs-v iki yarım doğruyu gösteriyor. Bunlar orijinde buluşur ve sivri bir köşesi olan bir V oluşturur.
+@prop:abs-cases uyarınca $y = |x|$ grafiği iki parçadan oluşur. $x \ge 0$ için $y = x$ doğrusu, $x < 0$ için $y = -x$ doğrusudur. @fig:abs-v iki yarım doğruyu gösteriyor. Bunlar orijinde kesişir ve sivri bir köşesi olan bir V oluşturur.
 
 ::: figure fig:abs-v {fig=s17-abs-v width=0.6}
 $y = |x|$ grafiği (düz çizgi): $x \ge 0$ için $y = x$ doğrusunun yarısı ve $x < 0$ için $y = -x$ doğrusunun yarısı. Noktalı çizgiler, iki doğrunun öbür yarılarıdır.
@@ -31,7 +31,7 @@ Formülden üç özellik okuyoruz ve bunları resimde görüyoruz.
 Bölüm 2'de grafikleri @thm:tr-combined ile hareket ettirmiştik. $y = a f(x - h) + k$ grafiği, $y = f(x)$ grafiğinden düşey yönde $a$ oranında uzatma, $h$ birim sağa ve $k$ birim yukarı öteleme ile elde edilir. Bunu $f(x) = |x|$ için kullanırız.
 
 ::: proposition prop:abs-v-shape ($a|x - h| + k$ grafiği)
-$a \ne 0$, $h$ ve $k$ gerçek sayılar olsun. $y = a|x - h| + k$ grafiği, eğimleri $a$ ve $-a$ olan ve $(h, k)$ köşesinde buluşan iki yarım doğrudan oluşur. Grafik $x = h$ doğrusuna göre simetriktir. $a > 0$ için V yukarı doğru açılır ve $k$ en küçük değerdir. $a < 0$ için V aşağı doğru açılır ve $k$ en büyük değerdir.
+$a \ne 0$, $h$ ve $k$ gerçek sayılar olsun. $y = a|x - h| + k$ grafiği, eğimleri $a$ ve $-a$ olan ve $(h, k)$ köşesinde kesişen iki yarım doğrudan oluşur. Grafik $x = h$ doğrusuna göre simetriktir. $a > 0$ için V yukarı doğru açılır ve $k$ en küçük değerdir. $a < 0$ için V aşağı doğru açılır ve $k$ en büyük değerdir.
 :::
 
 ::: proof

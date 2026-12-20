@@ -67,7 +67,7 @@ Evde sayısı sıfır olan üç şey bulun. Örneğin: mutfakta sıfır fil. Bir
 :::
 
 ::: exercise exr:flash-play {level=3}
-@sec:ten-frame içindeki “Onluk çerçeve flaşı” oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Hangi sayıları bir bakışta görmek en kolay? Hangileri en zor? Neden?
+@sec:ten-frame kısmındaki “Onluk çerçeve flaşı” oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Hangi sayıları bir bakışta görmek en kolay? Hangileri en zor? Neden?
 :::
 
 ::: exercise exr:floor-number-line {level=3}

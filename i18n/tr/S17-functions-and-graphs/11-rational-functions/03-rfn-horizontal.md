@@ -68,10 +68,10 @@ $y = c$ doğrusu sağ uçta yatay asimptot olsaydı, $\varepsilon = 1$ alabilir 
 
 ## Asimptotun üstünde mi, altında mı
 
-2. maddede fark $f(x) - \frac ab = \frac{r(x)}{q(x)}$ olur. Farkın işareti, grafiğin asimptotun hangi yanında kaldığını; farkın kökleri ise grafiğin asimptotla nerede buluştuğunu söyler.
+2. maddede fark $f(x) - \frac ab = \frac{r(x)}{q(x)}$ olur. Farkın işareti, grafiğin asimptotun hangi yanında kaldığını; farkın kökleri ise grafiğin asimptotla nerede kesiştiğini söyler.
 
 ::: proposition prop:rfn-side (Asimptotun hangi yanında)
-$f = \frac pq$ ve dereceler eşit olsun, ayrıca $c = \frac ab$ ve $\frac rq$ basit olmak üzere $f(x) = c + \frac{r(x)}{q(x)}$ olsun. O zaman $f$ fonksiyonunun grafiği $y = c$ doğrusuyla tam olarak tanım kümesindeki $r(x) = 0$ olan $x$ sayılarında buluşur. Grafik, $\frac{r(x)}{q(x)} > 0$ olan yerde doğrunun üstünde, $\frac{r(x)}{q(x)} < 0$ olan yerde altındadır. $r \ne 0$ ise büyük $|x|$ için bu işaret, $r$ ve $q$ polinomlarının baş terimlerinin bölümünün işaretidir.
+$f = \frac pq$ ve dereceler eşit olsun, ayrıca $c = \frac ab$ ve $\frac rq$ basit olmak üzere $f(x) = c + \frac{r(x)}{q(x)}$ olsun. O zaman $f$ fonksiyonunun grafiği $y = c$ doğrusuyla tam olarak tanım kümesindeki $r(x) = 0$ olan $x$ sayılarında kesişir. Grafik, $\frac{r(x)}{q(x)} > 0$ olan yerde doğrunun üstünde, $\frac{r(x)}{q(x)} < 0$ olan yerde altındadır. $r \ne 0$ ise büyük $|x|$ için bu işaret, $r$ ve $q$ polinomlarının baş terimlerinin bölümünün işaretidir.
 :::
 
 ::: proof
@@ -81,7 +81,7 @@ $f(x) = c$ eşitliği ancak ve ancak $\frac{r(x)}{q(x)} = 0$, yani $r(x) = 0$ is
 ::: example ex:rfn-cross (Asimptotunu kesen bir grafik)
 $f(x) = \frac{2x^2 + x}{x^2 + 1}$ olsun. Dereceler eşittir ve $2x^2 + x = 2(x^2 + 1) + x - 2$ olur. Bu yüzden
 $$ f(x) = 2 + \frac{x - 2}{x^2 + 1}. $$
-$y = 2$ doğrusu yatay asimptottur. Grafik onunla $x = 2$ noktasında buluşur, orada $f(2) = \frac{10}{5} = 2$ olur. $x > 2$ için $\frac{x - 2}{x^2 + 1}$ farkı pozitiftir, yani grafik doğrunun üstündedir. $x < 2$ için fark negatiftir, yani grafik doğrunun altındadır ve en solda doğruya aşağıdan yaklaşır (@fig:rfn-cross).
+$y = 2$ doğrusu yatay asimptottur. Grafik onunla $x = 2$ noktasında kesişir, orada $f(2) = \frac{10}{5} = 2$ olur. $x > 2$ için $\frac{x - 2}{x^2 + 1}$ farkı pozitiftir, yani grafik doğrunun üstündedir. $x < 2$ için fark negatiftir, yani grafik doğrunun altındadır ve en solda doğruya aşağıdan yaklaşır (@fig:rfn-cross).
 :::
 
 ::: figure fig:rfn-cross {fig=s17-rfn-cross width=0.7}
@@ -94,6 +94,6 @@ Asimptot bir çit değildir. Tanım yalnızca uzakta farkın küçülmesini iste
 
 ::: check chk:rfn-horizontal
 1. $\frac{4x - 3}{2x + 7}$, $\frac{x^2 - 1}{x^3 + x}$ ve $\frac{x^3}{1 - x^2}$ fonksiyonlarının yatay asimptotlarını bulun.
-2. $\frac{x^2 + 3x}{x^2 + 1}$ fonksiyonunun grafiği yatay asimptotuyla nerede buluşur? Büyük pozitif $x$ için grafik asimptotun üstünde mi, altında mı?
+2. $\frac{x^2 + 3x}{x^2 + 1}$ fonksiyonunun grafiği yatay asimptotuyla nerede kesişir? Büyük pozitif $x$ için grafik asimptotun üstünde mi, altında mı?
 3. Hangi $t > 0$ değerleri için $c(t) = \frac{30t}{t + 20}$ derişimi litrede en az 29 gramdır?
 :::

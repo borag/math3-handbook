@@ -16,7 +16,7 @@ Bir daire grafiği çizmek için her dilimin açısını bilmeniz gerekir. 24 ç
 | bisikletle | 2 | $2 \times 15^\circ = 30^\circ$ |
 | toplam | 24 | $360^\circ$ |
 
-@prop:wgr-whole içinde söylendiği gibi, açıların toplamının $360^\circ$ ettiğini kontrol edin. Sonra dilimleri açıölçerle, birbiri ardına çizin. @fig:wgr-draw bunu gösteriyor.
+@prop:wgr-whole önermesinde söylendiği gibi, açıların toplamının $360^\circ$ ettiğini kontrol edin. Sonra dilimleri açıölçerle, birbiri ardına çizin. @fig:wgr-draw bunu gösteriyor.
 
 ::: figure fig:wgr-draw {fig=s8-wgr-draw width=1}
 Üç adımda bir daire grafiği çizin. (a) Bir daire çizin ve merkezden yukarı doğru bir çizgi çizin. (b) Bu çizgiden başlayarak $180^\circ$ ölçün ve yürüyenlerin dilimini çizin. (c) Son çizdiğiniz çizgiden devam edin: önce $90^\circ$, sonra $60^\circ$. Son dilim olan $30^\circ$, geriye kalandır.

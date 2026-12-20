@@ -12,7 +12,7 @@ reviewed_by: ""
 
 ## Buradan nereye
 
-S10'da asal sayılarla ve rasyonel sayılarla, yani kesirlerle ve onların negatifleriyle tanışacaksınız. Her rasyonel sayının, @prop:rep-repeat içindeki nedenle, ya biten ya da devreden bir ondalık gösterimi vardır. Tersi de doğrudur: her devirli ondalık gösterim bir kesirdir ve daha sonra bu kesri bulmak için bir yöntem öğreneceksiniz. Asal sayıları kullanarak paydaya uygulanan testin neden iki yönde de işe yaradığını görebilirsiniz. Kenarı 1 olan bir karenin köşegeninin uzunluğu gibi bazı sayıların ondalık gösterimi ne biter ne de devreder. Bu sayılarla sonraki kitaplarda karşılaşacaksınız.
+S10'da asal sayılarla ve rasyonel sayılarla, yani kesirlerle ve onların negatifleriyle tanışacaksınız. Her rasyonel sayının, @prop:rep-repeat önermesindeki nedenle, ya biten ya da devreden bir ondalık gösterimi vardır. Tersi de doğrudur: her devirli ondalık gösterim bir kesirdir ve daha sonra bu kesri bulmak için bir yöntem öğreneceksiniz. Asal sayıları kullanarak paydaya uygulanan testin neden iki yönde de işe yaradığını görebilirsiniz. Kenarı 1 olan bir karenin köşegeninin uzunluğu gibi bazı sayıların ondalık gösterimi ne biter ne de devreder. Bu sayılarla sonraki kitaplarda karşılaşacaksınız.
 
 ## Çocukla birlikte okuyan yetişkin için
 

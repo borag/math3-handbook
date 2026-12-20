@@ -16,7 +16,7 @@ Biliyor musunuz? Dünya üzerindeki bir yerin de iki koordinatı vardır. Enlemi
 
 ## Buradan nereye
 
-S11'de sayıların yerine harfler kullanılır ve bir denklemi doğru kılan $(a, b)$ noktaları çizilir. S12'de düzlemdeki şekiller kaydırılır, yansıtılır ve döndürülür. S12'deki yansıtmalar da bu bölümün ayna görüntüleridir. S12, Pisagor teoremiyle ayrıca yalnızca bir ızgara çizgisi üzerindeki iki noktanın değil, herhangi iki noktanın arasındaki uzaklığı bulur. S14'te dört bölgenin tümünde doğrular çizilir. S17'de fonksiyonlar grafikleri aracılığıyla incelenir, S23'te ise düzlemdeki bir nokta, orijinden çıkan bir ok, yani bir vektör olarak ele alınır.
+S11'de sayıların yerine harfler kullanılır ve bir denklemi doğru kılan $(a, b)$ noktaları çizilir. S12'de düzlemdeki şekiller ötelenir, yansıtılır ve döndürülür. S12'deki yansımalar da bu bölümün ayna görüntüleridir. S12, Pisagor bağıntısıyla ayrıca yalnızca bir ızgara çizgisi üzerindeki iki noktanın değil, herhangi iki noktanın arasındaki uzaklığı bulur. S14'te dört bölgenin tümünde doğrular çizilir. S17'de fonksiyonlar grafikleri aracılığıyla incelenir, S23'te ise düzlemdeki bir nokta, orijinden çıkan bir ok, yani bir vektör olarak ele alınır.
 
 ## Başka kitaplar
 

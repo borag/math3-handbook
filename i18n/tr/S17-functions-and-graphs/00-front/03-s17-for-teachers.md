@@ -18,7 +18,7 @@ Kitabın sonunda öğrenci, bir polinomun ya da rasyonel fonksiyonun grafiğini 
 
 Kitaptaki her önermenin tam bir ispatı vardır. Bir grafik hakkındaki önerme, grafiğin noktaları hakkındaki bir önerme olarak ispatlanır: $(a, b)$ noktası, ancak ve ancak $b = f(a)$ olduğunda $f$ fonksiyonunun grafiği üzerindedir. Bu tek cümleyi öğrenen öğrenciler Bölüm 2 ve 3'teki her kuralı kendileri kontrol edebilir. Onlardan bunu yapmalarını isteyin; grafik hareketlerinin kurallarını ezberlemelerini istemeyin.
 
-Kitap hiçbir yerde kalkülüs kullanmaz. Uç davranış ve asimptotlar, büyük $x$ değerleri için terimlerin büyüklüğünden bulunur. Bunun için öğrencilerin sayılarla kontrol edebileceği eşitsizlikler kullanılır. “Limit” sözcüğü yalnızca notlarda, sonraki kitaplara bir yönlendirme olarak geçer.
+Kitap hiçbir yerde analiz kullanmaz. Uç davranış ve asimptotlar, büyük $x$ değerleri için terimlerin büyüklüğünden bulunur. Bunun için öğrencilerin sayılarla kontrol edebileceği eşitsizlikler kullanılır. “Limit” sözcüğü yalnızca notlarda, sonraki kitaplara bir yönlendirme olarak geçer.
 
 ## Dört sık güçlük
 

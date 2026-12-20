@@ -22,7 +22,7 @@ Bu lemma karekökler için bir ölçüt verir. Bir $x$ sayısının $\sqrt{c}$ s
 
 ## Çarpım kuralı
 
-::: proposition prop:surd-product (Çarpımın kökü)
+::: proposition prop:surd-product (Çarpımın karekökü)
 $a \ge 0$ ve $b \ge 0$ olsun. O zaman $\sqrt{a} \cdot \sqrt{b} = \sqrt{ab}$ olur.
 :::
 
@@ -64,7 +64,7 @@ Hayır. Kural yalnızca $a \ge 0$ ve $b \ge 0$ için geçerlidir. $\sqrt{-4}$ ve
 
 ## Bölüm kuralı
 
-::: proposition prop:surd-quotient (Bölümün kökü)
+::: proposition prop:surd-quotient (Bölümün karekökü)
 $a \ge 0$ ve $b > 0$ olsun. O zaman $\dfrac{\sqrt{a}}{\sqrt{b}} = \sqrt{\dfrac{a}{b}}$ olur.
 :::
 

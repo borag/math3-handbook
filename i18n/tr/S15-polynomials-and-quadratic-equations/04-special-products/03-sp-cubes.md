@@ -68,7 +68,7 @@ $$ a^3 + b^3 = (a + b)\left(a^2 - ab + b^2\right), \qquad a^3 - b^3 = (a - b)\le
 İlk formülün sol tarafı **iki küp toplamı**dır. İkinci çarpan $a^2 - ab + b^2$ bir kareye benzer ama orta terimi $-2ab$ değil, $-ab$'dir.
 
 ::: proof
-Sağ tarafları bir tabloyla açarız.
+Sağ tarafları bir ızgarayla açarız.
 $$ (a + b)\left(a^2 - ab + b^2\right) = a^3 - a^2b + ab^2 + a^2b - ab^2 + b^3 = a^3 + b^3. $$
 $a^2b$ ve $ab^2$ terimleri bir kez $+$ ile, bir kez $-$ ile görünür, bu yüzden birbirini götürür. İkinci formül için $b$ yerine $-b$ koyun: $a^3 + (-b)^3 = a^3 - b^3$ ve $\left(a + (-b)\right)\left(a^2 - a(-b) + (-b)^2\right) = (a - b)\left(a^2 + ab + b^2\right)$.
 :::

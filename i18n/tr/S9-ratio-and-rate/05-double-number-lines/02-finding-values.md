@@ -17,7 +17,7 @@ Bildiğiniz bir ikiliyle başlar ve yeni ikililer yaparsınız. Her hamle iki do
 - Bire inin. İki değeri de üstteki değere bölün. 8 dakika ve 12 L'den 1 dakika ve $12 \div 8 = 1.5$ L elde edersiniz.
 - Parçaları toplayın. Bilinen iki ikiliyi uç uca ekleyin. 4 dakika ve 6 L ile 1 dakika ve 1.5 L'den 5 dakika ve 7.5 L elde edersiniz.
 
-@fig:dnl-strategies musluk sorusunu yanıtlayan üç hamleyi gösteriyor.
+@fig:dnl-strategies musluk sorusunu cevaplayan üç hamleyi gösteriyor.
 
 ::: figure fig:dnl-strategies {fig=s9-dnl-strategies width=1}
 Dakika ve litre çift sayı doğrusu üzerinde üç hamle. Üst: 4 dakika ve 6 L elde etmek için 8 dakika ve 12 L'yi ikiye bölün. Orta: 1 dakika ve 1.5 L elde etmek için 8'e bölün. Alt: 5 dakika ve 7.5 L elde etmek için 4 dakika ve 1 dakika ikililerini toplayın.

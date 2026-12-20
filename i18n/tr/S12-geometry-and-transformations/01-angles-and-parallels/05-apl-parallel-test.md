@@ -64,7 +64,7 @@ $P$'den geçen $m$ doğrusu, $t$ ile $l$'nin yaptığı yöndeş açı $x$'in ay
 
 @fig:apl-slide içindeki gönye, ispattaki $m$ doğrusunu çizer: cetveli $t$ boyunca koyun, gönyeyi $A$'dan $P$'ye kaydırın ve çizin. Bölüm 3'te aynı paraleli cetvel ve pergelle çizeceksiniz.
 
-## Dikler ve paraleller
+## Dikmeler ve paraleller
 
 ::: corollary cor:apl-two-perpendiculars (Bir doğruya iki dik)
 Aynı doğruya dik olan, birbirinden farklı iki doğru paraleldir.

@@ -10,7 +10,7 @@ reviewed_by: ""
 1. $y - 6 = 3(x - 2)$: $(2, 6)$ noktası ve eğim 3. $y + 1 = -\tfrac{1}{2}(x - 4)$: $(4, -1)$ noktası ve eğim $-\tfrac{1}{2}$. $y = 5(x + 2)$ ifadesi $y - 0 = 5(x - (-2))$ demektir: $(-2, 0)$ noktası ve eğim 5.
 2. $y + 5 = 4(x - 1)$, bu yüzden $y = 4x - 4 - 5 = 4x - 9$.
 3. Birincisi $y = -3x + 3 + 2 = -3x + 5$ verir. İkincisi $y = -3x + 9 - 4 = -3x + 5$ verir. İkisinin de eğim-kesişim biçimindeki denklemi aynıdır, bu yüzden aynı doğruyu gösterirler.
-4. Hayır. İki noktanın birinci koordinatları aynıdır, bu yüzden doğru dikeydir ve eğimi yoktur. Denklemi $x = -2$'dir.
+4. Hayır. İki noktanın birinci koordinatları aynıdır, bu yüzden doğru düşeydir ve eğimi yoktur. Denklemi $x = -2$'dir.
 :::
 
 ::: answer chk:tpt-two-points
@@ -89,7 +89,7 @@ Eğim $\frac{7 - 1}{4 - 1} = 2$'dir ve $1 = 2 + b$ eşitliğinden $b = -1$ bulun
 :::
 
 ::: solution exr:tpt-error
-Hoa, dikey değişimi birinci noktadan ikinciye doğru aldı: $1 - 7 = -6$. Ama yatay değişimi ikinci noktadan birinciye doğru aldı: $2 - 5 = -3$. Doğru eğim $\frac{1 - 7}{5 - 2} = -2$'dir. O zaman $y - 7 = -2(x - 2)$, yani $y = -2x + 11$. İkinci noktayla yapılan kontrol hatayı bulurdu: Hoa'nın doğrusu $x = 5$'te 1 değil, $2 \times 5 + 3 = 13$ verir. Resim de yardımcı olur: ikinci nokta daha aşağıda ve sağdadır, bu yüzden eğim negatif olmalıdır.
+Hoa, düşey değişimi birinci noktadan ikinciye doğru aldı: $1 - 7 = -6$. Ama yatay değişimi ikinci noktadan birinciye doğru aldı: $2 - 5 = -3$. Doğru eğim $\frac{1 - 7}{5 - 2} = -2$'dir. O zaman $y - 7 = -2(x - 2)$, yani $y = -2x + 11$. İkinci noktayla yapılan kontrol hatayı bulurdu: Hoa'nın doğrusu $x = 5$'te 1 değil, $2 \times 5 + 3 = 13$ verir. Resim de yardımcı olur: ikinci nokta daha aşağıda ve sağdadır, bu yüzden eğim negatif olmalıdır.
 :::
 
 ::: solution exr:tpt-taxi
@@ -145,7 +145,7 @@ $x_1 \neq x_2$ olduğunda, iki tarafı da $x_2 - x_1$'e bölün. Hangi biçimi e
 ::: solution exr:tpt-two-point-form
 $x_1 \neq x_2$ olsun ve $m = \frac{y_2 - y_1}{x_2 - x_1}$ olsun. Denklemin iki tarafını da 0 olmayan $x_2 - x_1$'e bölün. $y - y_1 = m(x - x_1)$ bulunur ve geri çarpabiliriz. Yani denklem, bu nokta-eğim denklemiyle aynı çözümlere sahiptir. @thm:tpt-point-slope gereği grafiği, $(x_1, y_1)$ noktasından geçen ve eğimi $m$ olan doğrudur. @thm:tpt-two-points gereği bu, iki noktadan geçen doğrudur.
 
-Şimdi $x_1 = x_2$ ve $y_1 \neq y_2$ olsun. Sol taraf $(y - y_1) \times 0 = 0$'dır. Yani denklem $(y_2 - y_1)(x - x_1) = 0$ der. $y_2 - y_1 \neq 0$ olduğu için bu, ancak ve ancak $x = x_1$ olduğunda sağlanır. Yani grafik, @prop:tpt-vertical gereği iki noktadan geçen doğru olan $x = x_1$ dikey doğrusudur.
+Şimdi $x_1 = x_2$ ve $y_1 \neq y_2$ olsun. Sol taraf $(y - y_1) \times 0 = 0$'dır. Yani denklem $(y_2 - y_1)(x - x_1) = 0$ der. $y_2 - y_1 \neq 0$ olduğu için bu, ancak ve ancak $x = x_1$ olduğunda sağlanır. Yani grafik, @prop:tpt-vertical gereği iki noktadan geçen doğru olan $x = x_1$ düşey doğrusudur.
 :::
 
 ::: hint exr:tpt-symmetric

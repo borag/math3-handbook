@@ -79,7 +79,7 @@ Her eşitsizliği @prop:sgn-sqrt ile çözün.
 :::
 
 ::: exercise exr:sgn-graphs-above {level=2}
-$y = x^3$ fonksiyonunun grafiği, $y = x^2 + 2x$ fonksiyonunun grafiğinin nerede üstündedir? İki grafik nerede buluşur?
+$y = x^3$ fonksiyonunun grafiği, $y = x^2 + 2x$ fonksiyonunun grafiğinin nerede üstündedir? İki grafik nerede kesişir?
 :::
 
 ::: exercise exr:sgn-box-design {level=3}

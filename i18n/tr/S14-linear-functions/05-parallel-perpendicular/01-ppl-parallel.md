@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir demir yolunun rayları birbirinden hep aynı uzaklıkta kalmalıdır, bu yüzden hiç kesişmezler. Bir ızgara üzerinde iki ray, $y = \tfrac{1}{2}x + 3$ ve $y = \tfrac{1}{2}x - 1$ doğruları olabilir. Bölüm 3'te, eğimleri aynı ve $y$-kesişimleri farklı olan iki doğrunun hiç kesişmediğini ispatladık. Burada bunun tersini de ispatlıyoruz: hiç kesişmeyen iki doğrunun eğimi aynıdır. Yani dikey olmayan doğrular için “paralel” ile “eğimleri eşit” aynı şeyi söyler.
+Bir demir yolunun rayları birbirinden hep aynı uzaklıkta kalmalıdır, bu yüzden hiç kesişmezler. Bir ızgara üzerinde iki ray, $y = \tfrac{1}{2}x + 3$ ve $y = \tfrac{1}{2}x - 1$ doğruları olabilir. Bölüm 3'te, eğimleri aynı ve $y$-kesişimleri farklı olan iki doğrunun hiç kesişmediğini ispatladık. Burada bunun tersini de ispatlıyoruz: hiç kesişmeyen iki doğrunun eğimi aynıdır. Yani düşey olmayan doğrular için “paralel” ile “eğimleri eşit” aynı şeyi söyler.
 
 ## Paralel doğrular
 
 S12'den hatırlayın: bir düzlemdeki iki doğru, hiç kesişmiyorsa paraleldir. Bu kitapta bir doğru kendisine paralel değildir: paralel doğrulardan yalnızca birbirinden farklı iki doğru için söz ederiz. @fig:ppl-parallel eğimi $\tfrac{1}{2}$ olan dört paralel doğruyu gösteriyor.
 
 ::: figure fig:ppl-parallel {fig=s14-ppl-parallel width=0.6}
-$b = -3$, $-1$, 1 ve 3 için $y = \tfrac{1}{2}x + b$ doğruları. Eğimleri aynıdır, $\tfrac{1}{2}$, ve hiç kesişmezler. Her biri, $y = \tfrac{1}{2}x - 3$ doğrusunun yukarı kaydırılmış hâlidir.
+$b = -3$, $-1$, 1 ve 3 için $y = \tfrac{1}{2}x + b$ doğruları. Eğimleri aynıdır, $\tfrac{1}{2}$, ve hiç kesişmezler. Her biri, $y = \tfrac{1}{2}x - 3$ doğrusunun yukarı ötelenmiş hâlidir.
 :::
 
 ::: theorem thm:ppl-parallel (Paralel doğrular ve eğimler)
@@ -31,13 +31,13 @@ $m_1 = m_2$ olsun. Doğrular farklıdır, bu yüzden Bölüm 3'teki doğrunun de
 Demek ki $m_1 = m_2$ iken doğrular paraleldir, $m_1 \neq m_2$ iken kesişir.
 :::
 
-İspat teoremden fazlasını verir. Eğimler farklı olduğunda doğruların kesiştiği noktayı bulur. $y = 2x + 1$ ve $y = -x + 7$ için $2x + 1 = -x + 7$ olur, yani $3x = 6$, $x = 2$ ve $y = 5$. Doğrular $(2, 5)$ noktasında kesişir. Bölüm 6, 7 ve 8 böyle kesişim noktalarını daha ayrıntılı inceler.
+İspat teoremden fazlasını verir. Eğimler farklı olduğunda doğruların kesiştiği noktayı bulur. $y = 2x + 1$ ve $y = -x + 7$ için $2x + 1 = -x + 7$ olur, yani $3x = 6$, $x = 2$ ve $y = 5$. Doğrular $(2, 5)$ noktasında kesişir. Bölüm 6, 7 ve 8 böyle kesişme noktalarını daha ayrıntılı inceler.
 
-## Dikey doğrular
+## Düşey doğrular
 
-Teorem dikey doğrular için bir şey söylemez, çünkü onların eğimi yoktur. Farklı iki dikey doğru $x = k_1$ ve $x = k_2$, $k_1 \neq k_2$ iken hiç kesişmez: ikisi üzerinde de olan bir noktanın birinci koordinatı aynı anda hem $k_1$ hem $k_2$ olurdu. Yani farklı her iki dikey doğru paraleldir. Bir dikey doğru $x = k$ ile bir $y = mx + b$ doğrusu her zaman $(k, mk + b)$ noktasında kesişir. Yani bir dikey doğru, eğimi olan bir doğruya hiçbir zaman paralel değildir.
+Teorem düşey doğrular için bir şey söylemez, çünkü onların eğimi yoktur. Farklı iki düşey doğru $x = k_1$ ve $x = k_2$, $k_1 \neq k_2$ iken hiç kesişmez: ikisi üzerinde de olan bir noktanın birinci koordinatı aynı anda hem $k_1$ hem $k_2$ olurdu. Yani farklı her iki düşey doğru paraleldir. Bir düşey doğru $x = k$ ile bir $y = mx + b$ doğrusu her zaman $(k, mk + b)$ noktasında kesişir. Yani bir düşey doğru, eğimi olan bir doğruya hiçbir zaman paralel değildir.
 
-Bütün durumları tek cümlede toplayabiliriz. Farklı iki doğru, ancak ve ancak ikisi de dikeyse ya da ikisinin de eğimi varsa ve eğimler eşitse paraleldir.
+Bütün durumları tek cümlede toplayabiliriz. Farklı iki doğru, ancak ve ancak ikisi de düşeyse ya da ikisinin de eğimi varsa ve eğimler eşitse paraleldir.
 
 ## Paralellik testi
 
@@ -69,7 +69,7 @@ $$y - y_1 = m(x - x_1).$$
 :::
 
 ::: proof
-Bu denklemin doğrusu $K$, Bölüm 4'teki nokta-eğim biçimine göre $P$'den geçer ve eğimi $m$'dir. $K$, $L$ değildir, çünkü $P$ noktası $K$ üzerindedir ama $L$ üzerinde değildir. Yani $K$ ve $L$ eğimleri aynı olan iki farklı doğrudur ve @thm:ppl-parallel gereğince paraleldirler. $P$'den geçen ve $L$'ye paralel olan başka bir doğru ya dikeydir, o zaman $L$ ile kesişir, ya da eğimi vardır. @thm:ppl-parallel gereğince eğimi $m$ olmalıdır. O hâlde $P$'den geçen ve eğimi $m$ olan doğrudur, yani $K$'dir.
+Bu denklemin doğrusu $K$, Bölüm 4'teki nokta-eğim biçimine göre $P$'den geçer ve eğimi $m$'dir. $K$, $L$ değildir, çünkü $P$ noktası $K$ üzerindedir ama $L$ üzerinde değildir. Yani $K$ ve $L$ eğimleri aynı olan iki farklı doğrudur ve @thm:ppl-parallel gereğince paraleldirler. $P$'den geçen ve $L$'ye paralel olan başka bir doğru ya düşeydir, o zaman $L$ ile kesişir, ya da eğimi vardır. @thm:ppl-parallel gereğince eğimi $m$ olmalıdır. O hâlde $P$'den geçen ve eğimi $m$ olan doğrudur, yani $K$'dir.
 :::
 
 ::: example ex:ppl-through (Paralel bir doğru yazmak)

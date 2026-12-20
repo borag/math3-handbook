@@ -723,14 +723,14 @@
    "kind": "yazım",
    "level": "okul",
    "subject": "Olasılık",
-   "en": "H / T (heads / tails) in figures",
-   "current": "Y / T",
+   "en": "H / T (heads / tails) as letters for coin outcomes (HHT, {H, T})",
+   "current": "T / Y (T = tura, Y = yazı)",
    "options": [
-    "Y / T",
+    "T / Y (T = tura, Y = yazı)",
     "H / T (İngilizcedeki gibi)"
    ],
-   "note": "Para atışı resimlerindeki harfler: Yazı / Tura.",
-   "where": "S13 resimleri"
+   "note": "Türkçe harfler doğal okunur, ama İngilizcede T 'tails' (yazı) demektir, Türkçede T 'tura'. Sergilenen formüllerdeki harfler İngilizceyle aynı kalmak zorunda.",
+   "where": "S13 ve S21 (metin ve resimler)"
   },
   {
    "id": "s-chance",
@@ -1244,6 +1244,120 @@
    ],
    "note": "İngilizcede iki ad var; Türkçede ikisi de 'Horner yöntemi' olunca bazı cümleler kendini tekrar ediyor.",
    "where": "S15, S17"
+  },
+  {
+   "id": "s-shift",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Cebir",
+   "en": "shift (a graph)",
+   "current": "öteleme",
+   "options": [
+    "öteleme",
+    "kaydırma"
+   ],
+   "note": "Grafiği yukarı, aşağı ya da yana taşımak. S17 'öteleme' (sözlükteki biçim), S19 'kaydırma' kullanıyordu.",
+   "where": "S17, S19, S24"
+  },
+  {
+   "id": "s-double",
+   "kind": "yazım",
+   "level": "okul",
+   "subject": "Olasılık",
+   "en": "a double (two dice showing the same number)",
+   "current": "iki zar aynı",
+   "options": [
+    "iki zar aynı",
+    "çift",
+    "düşeş"
+   ],
+   "note": "'çift' çift sayıyla karışabilir; 'düşeş' tavlada yalnızca 6-6 için de kullanılır.",
+   "where": "S21"
+  },
+  {
+   "id": "s-meets",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Geometri",
+   "en": "two lines/graphs meet · a graph crosses an axis · touches",
+   "current": "kesişir · keser · değer",
+   "options": [
+    "kesişir · keser · değer",
+    "buluşur · keser · değer"
+   ],
+   "note": "İki doğru ya da grafik bir noktada 'kesişir'; grafik ekseni 'keser'; bir noktada 'değer'. S15 ve S17 bir ara 'buluşur' kullanıyordu.",
+   "where": "S14–S17, S24"
+  },
+  {
+   "id": "s-vertical",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Cebir",
+   "en": "vertical (change, line, axis)",
+   "current": "düşey",
+   "options": [
+    "düşey",
+    "dikey"
+   ],
+   "note": "'Dikey' çoğu zaman 'dik' anlamına da kullanılır; TDK'de 'düşey' = vertical. Yatay / düşey değişim.",
+   "where": "S8, S14, S16"
+  },
+  {
+   "id": "s-bisect",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Geometri",
+   "en": "bisect (an angle or a segment)",
+   "current": "ikiye böler",
+   "options": [
+    "ikiye böler",
+    "ortalar",
+    "iki eş parçaya ayırır"
+   ],
+   "note": "",
+   "where": "S12, S16"
+  },
+  {
+   "id": "s-exact",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Cebir",
+   "en": "exact value",
+   "current": "tam değer",
+   "options": [
+    "tam değer",
+    "kesin değer"
+   ],
+   "note": "Sözlükte 'tam değer'; style.md 'exact' için 'kesin' diyor; 'tam değer fonksiyonu' (floor) ile de karışabilir.",
+   "where": "S19, S24"
+  },
+  {
+   "id": "s-data-shift",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Veri ve istatistik",
+   "en": "shift (data values: add a constant to every value)",
+   "current": "kaydırma",
+   "options": [
+    "kaydırma",
+    "öteleme"
+   ],
+   "note": "Grafik için 'öteleme' seçildi; veri değerlerine sabit eklemek için hangisi?",
+   "where": "S13, S21, S22"
+  },
+  {
+   "id": "s-sides-meet",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Geometri",
+   "en": "two sides meet at a corner",
+   "current": "kesişir",
+   "options": [
+    "kesişir",
+    "birleşir"
+   ],
+   "note": "Bir çokgenin iki kenarının köşede buluşması.",
+   "where": "S7, S12, S16"
   }
  ]
 }

@@ -20,7 +20,7 @@ Basamak tablosunda rakamlar bir basamak sağa kayar ve birler basamağındaki 0 
 
 Aynı biçimde, 100'e bölmek rakamları iki basamak sağa, 1000'e bölmek üç basamak sağa kaydırır.
 
-::: proposition prop:tens4-divide (10'a, 100'e ve 1000'e bölmek)
+::: proposition prop:tens4-divide (10, 100 ve 1000'e bölmek)
 Sonu en az bir 0 ile biten bir doğal sayı alın. 10'a bölünce her rakam bir basamak sağa kayar ve son 0 düşer. Sonu en az iki sıfırla biten bir sayı 100'e bölününce iki sıfırını kaybeder. Sonu en az üç sıfırla biten bir sayı 1000'e bölününce üç sıfırını kaybeder.
 :::
 

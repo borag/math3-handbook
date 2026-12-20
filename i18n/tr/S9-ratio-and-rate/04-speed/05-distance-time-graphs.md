@@ -11,13 +11,13 @@ Leo, bisikletiyle bir arkadaşının evine gidiyor. 30 dakikada 6 km gidiyor, bi
 ## Bir yolculuğun grafiği
 
 ::: definition def:spd-distance-time-graph (Yol-zaman grafiği) {lean="none: school language for the graph of a position as a function of time; the hidden layer states the facts about the numbers"}
-**Yol-zaman grafiği** bir yolculuğu iki eksen üzerinde gösterir. Zaman yatay eksen boyunca, sabit bir yerden olan uzaklık dikey eksen boyunca yukarı doğru gider. Grafikteki bir $(t, d)$ noktası, $t$ anında yolcunun o yerden $d$ uzaklıkta olduğunu söyler.
+**Yol-zaman grafiği** bir yolculuğu iki eksen üzerinde gösterir. Zaman yatay eksen boyunca, sabit bir yerden olan uzaklık düşey eksen boyunca yukarı doğru gider. Grafikteki bir $(t, d)$ noktası, $t$ anında yolcunun o yerden $d$ uzaklıkta olduğunu söyler.
 :::
 
 Sabit yer çoğu zaman yolculuğun başlangıcıdır ve zaman, yolculuk başlayınca 0'dan başlar. @fig:spd-graph-steady, 2 saat boyunca sabit hızlarla yapılan üç yolculuğu gösteriyor: 4 km/sa hızla yürüyüş, 12 km/sa hızla bisiklet sürüşü ve 20 km/sa hızla scooter yolculuğu.
 
 ::: figure fig:spd-graph-steady {fig=s9-spd-graph-steady width=1}
-Üç sabit hızın yol-zaman grafikleri. Her biri 0'dan geçen bir doğrudur ve hız ne kadar büyükse doğru o kadar diktir. Bisiklet doğrusunda yatayda 1 saatlik bir adım, dikeyde 12 km yukarı çıkar.
+Üç sabit hızın yol-zaman grafikleri. Her biri 0'dan geçen bir doğrudur ve hız ne kadar büyükse doğru o kadar diktir. Bisiklet doğrusunda yatayda 1 saatlik bir adım, düşeyde 12 km yukarı çıkar.
 :::
 
 Bisiklet doğrusunu okuyun. 1 saat sonra bisiklet başlangıçtan 12 km uzaktadır, bu yüzden $(1, 12)$ noktası doğru üzerindedir. 1.5 saat sonra başlangıçtan $12 \times 1.5 = 18$ km uzaktadır, bu yüzden $(1.5, 18)$ de doğru üzerindedir. Her nokta, @fig:spd-steady içindeki çift sayı doğrusunda olduğu gibi, bir zaman ve bir uzaklık ikilisidir.
@@ -32,10 +32,10 @@ Sabit bir hızda yol-zaman grafiği, $(0, 0)$ noktasından geçen bir doğrudur.
 
 0'dan geçen bir doğru, doğru orantının grafiğidir. Bölüm 9 bu tür bütün doğrularla ilgilidir.
 
-0'dan geçen bir doğrudan hızı okumak için doğru üzerinde iki sayıyı da iyi okuyabileceğiniz bir nokta seçin ve uzaklığı zamana bölün. @fig:spd-graph-steady içindeki scooter doğrusunda $(2, 40)$ noktası $40 \div 2 = 20$ km/sa verir. Doğru boyunca herhangi bir adımı da kullanabilirsiniz: bisiklet doğrusunda $(1, 12)$ noktasından $(2, 24)$ noktasına adım, yatayda 1 saat ve dikeyde 12 km'dir, bu yüzden hız 12 km/sa'tir.
+0'dan geçen bir doğrudan hızı okumak için doğru üzerinde iki sayıyı da iyi okuyabileceğiniz bir nokta seçin ve uzaklığı zamana bölün. @fig:spd-graph-steady içindeki scooter doğrusunda $(2, 40)$ noktası $40 \div 2 = 20$ km/sa verir. Doğru boyunca herhangi bir adımı da kullanabilirsiniz: bisiklet doğrusunda $(1, 12)$ noktasından $(2, 24)$ noktasına adım, yatayda 1 saat ve düşeyde 12 km'dir, bu yüzden hız 12 km/sa'tir.
 
 ::: example ex:spd-not-a-graph (Yolculuk olamayacak bir doğru)
-Dikey bir doğru, bir yol-zaman grafiğinin parçası olamaz. $(1, 5)$ noktasından $(1, 8)$ noktasına giden dikey bir doğru, 1 saat anında yolcunun evden 5 km uzakta ve aynı zamanda 8 km uzakta olduğunu söylerdi. Hiç kimse aynı anda iki yerde bulunamaz. Sola giden bir doğru da zamanda geriye giderdi. Bir yol-zaman grafiği yukarı çıkabilir, aşağı inebilir ya da yatay kalabilir, ama hiçbir zaman dik yukarı gitmez ve hiçbir zaman sola gitmez.
+Düşey bir doğru, bir yol-zaman grafiğinin parçası olamaz. $(1, 5)$ noktasından $(1, 8)$ noktasına giden düşey bir doğru, 1 saat anında yolcunun evden 5 km uzakta ve aynı zamanda 8 km uzakta olduğunu söylerdi. Hiç kimse aynı anda iki yerde bulunamaz. Sola giden bir doğru da zamanda geriye giderdi. Bir yol-zaman grafiği yukarı çıkabilir, aşağı inebilir ya da yatay kalabilir, ama hiçbir zaman dik yukarı gitmez ve hiçbir zaman sola gitmez.
 :::
 
 ## Duraklar ve hız değişimleri
@@ -53,7 +53,7 @@ Leo'nun sürüşü bir yol-zaman grafiği olarak: 30 dakikada 6 km, 15 dakikalı
 
 Adım 1. Grafiğin köşelerini bulun. Zaman dakika, uzaklık km cinsinden olmak üzere bunlar $(0, 0)$, $(30, 6)$, $(45, 6)$ ve $(65, 10)$ noktalarıdır.
 
-Adım 2. Her parça için dikeyde ne kadar yukarı çıktığını, yatayda ne kadar gittiğine, saat cinsinden bölün. İlk parça 30 dakikada, yani 0.5 saatte 6 km gider ve $6 \div 0.5 = 12$ km/sa olur. İkinci parça yataydır: 0 km/sa, bir mola. Üçüncü parça 20 dakikada, yani $\tfrac{1}{3}$ saatte 4 km gider ve $4 \div \tfrac{1}{3} = 12$ km/sa olur.
+Adım 2. Her parça için düşeyde ne kadar yukarı çıktığını, yatayda ne kadar gittiğine, saat cinsinden bölün. İlk parça 30 dakikada, yani 0.5 saatte 6 km gider ve $6 \div 0.5 = 12$ km/sa olur. İkinci parça yataydır: 0 km/sa, bir mola. Üçüncü parça 20 dakikada, yani $\tfrac{1}{3}$ saatte 4 km gider ve $4 \div \tfrac{1}{3} = 12$ km/sa olur.
 
 Adım 3. Ortalama hız için bütün sürüşü kullanın. Leo 65 dakikada, yani $\tfrac{65}{60} = \tfrac{13}{12}$ saatte 10 km gider. Ortalama hızı $10 \div \tfrac{13}{12} = \tfrac{120}{13} \approx 9.2$ km/sa'tir. Bu, 12 km/sa'ten azdır, çünkü mola süreye ekler ama yola eklemez.
 :::

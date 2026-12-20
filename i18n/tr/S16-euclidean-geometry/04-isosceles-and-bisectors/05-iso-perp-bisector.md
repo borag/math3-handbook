@@ -63,8 +63,8 @@ $P \ne Q$ noktaları için $PA = PB$ ve $QA = QB$ olsun. O zaman $PQ$ doğrusu $
 
 S12'deki cetvel ve pergelle çizimin neden işe yaradığı buradan anlaşılır. $A$ ve $B$ merkezli, yarıçapları eşit iki çember çizin. Kesiştikleri $P$ ve $Q$ noktalarında $PA = PB$ ve $QA = QB$ olur. $PQ$ doğrusu orta dikmedir. (Çemberlerin kesişmesi için Bölüm 11'deki çember aksiyomu gerekir.)
 
-::: example ex:iso-kite (Bir deltoidin köşegenleri)
-$ABCD$ deltoidinde $AB = AD$ ve $CB = CD$ olsun, $A \ne C$ olsun. @cor:iso-two-points gereği $AC$ doğrusu, diğer köşegen $BD$'nin orta dikmesidir. Yani deltoidin köşegenleri diktir ve $AC$ doğrusu $BD$'nin orta noktasından geçer.
+::: example ex:iso-kite (Deltoitin köşegenleri)
+$ABCD$ deltoitinde $AB = AD$ ve $CB = CD$ olsun, $A \ne C$ olsun. @cor:iso-two-points gereği $AC$ doğrusu, diğer köşegen $BD$'nin orta dikmesidir. Yani deltoitin köşegenleri diktir ve $AC$ doğrusu $BD$'nin orta noktasından geçer.
 :::
 
 ::: example ex:iso-station (İki kasaba arasındaki istasyon)

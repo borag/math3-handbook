@@ -29,7 +29,7 @@ Adım 1. Pergeli $AB$'nin yarısından daha fazla açın. İyi bir seçim, $AB$'
 
 Adım 2. Ucu $A$'ya koyun ve $AB$'nin üstüne bir yay, altına bir yay çizin.
 
-Adım 3. Açıklığı koruyun. Ucu $B$'ye koyun ve Adım 2'deki yayları kesen yaylar çizin. Kesişim noktalarına üstteki için $P$, alttaki için $Q$ deyin.
+Adım 3. Açıklığı koruyun. Ucu $B$'ye koyun ve Adım 2'deki yayları kesen yaylar çizin. Kesişme noktalarına üstteki için $P$, alttaki için $Q$ deyin.
 
 Adım 4. $PQ$ doğrusunu çizin. Bu doğru $AB$'nin orta dikmesidir. $AB$'yi orta noktası $M$'de keser.
 :::
@@ -61,11 +61,11 @@ O köşesi merkezli bir yay kolları A ve B noktalarında keser. A merkezli ve B
 :::
 
 ::: example ex:ruc-angle-bisector (Bir açının açıortayını çizin)
-Adım 1. Merkezi $O$ olan ve iki kolu da kesen bir yay çizin. Kesişim noktalarına $A$ ve $B$ deyin.
+Adım 1. Merkezi $O$ olan ve iki kolu da kesen bir yay çizin. Kesişme noktalarına $A$ ve $B$ deyin.
 
 Adım 2. Bir açıklık seçin, ucu $A$'ya koyun ve açının içine bir yay çizin.
 
-Adım 3. Açıklığı koruyun. Ucu $B$'ye koyun ve Adım 2'deki yayı kesin. Kesişim noktasına $C$ deyin.
+Adım 3. Açıklığı koruyun. Ucu $B$'ye koyun ve Adım 2'deki yayı kesin. Kesişme noktasına $C$ deyin.
 
 Adım 4. $O$'dan çıkıp $C$'den geçen ışını çizin. Bu ışın açıortaydır.
 :::

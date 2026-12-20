@@ -37,17 +37,17 @@ Polinom bölmesiyle eğik asimptotu bulun.
 :::
 
 ::: exercise exr:rfn-intercepts {level=1}
-$f(x) = \frac{x^2 - x - 6}{x^2 - 1}$ olsun. Kesişim noktalarını, düşey asimptotları ve yatay asimptotu bulun. Grafik yatay asimptotla nerede buluşur?
+$f(x) = \frac{x^2 - x - 6}{x^2 - 1}$ olsun. Kesişimleri, düşey asimptotları ve yatay asimptotu bulun. Grafik yatay asimptotla nerede kesişir?
 :::
 
 ::: exercise exr:rfn-sketch-hole {level=2}
-$f(x) = \frac{x^2 + x - 2}{x^2 - 4}$ fonksiyonunun grafiğini kabaca çizin. Boşluğu, asimptotları ve kesişim noktalarını işaretleyin.
+$f(x) = \frac{x^2 + x - 2}{x^2 - 4}$ fonksiyonunun grafiğini kabaca çizin. Boşluğu, asimptotları ve kesişimleri işaretleyin.
 :::
 
 ::: exercise exr:rfn-sketch-even {level=2}
 $f(x) = \frac{x^2 - 4}{x^2 + 1}$ olsun.
 
-(a) $f(x) = 1 - \frac{5}{x^2 + 1}$ olduğunu gösterin ve asimptotu ile kesişim noktalarını bulun.
+(a) $f(x) = 1 - \frac{5}{x^2 + 1}$ olduğunu gösterin, sonra asimptotu ve kesişimleri bulun.
 
 (b) Her $x$ için $f(x) \ge -4$ olduğunu gösterin ve $f$'nin görüntü kümesini bulun.
 
@@ -87,7 +87,7 @@ Her özelliğe sahip bir rasyonel fonksiyon bulun.
 ::: exercise exr:rfn-cross {level=2}
 $f(x) = \frac{x^2 + 4x}{x^2 + 4}$ olsun.
 
-(a) Yatay asimptotu ve grafiğin onunla buluştuğu noktayı bulun.
+(a) Yatay asimptotu ve grafiğin onunla kesiştiği noktayı bulun.
 
 (b) $f$'nin görüntü kümesini bulun. İpucu: hangi $y$ için $f(x) = y$ denkleminin çözümü vardır? @prop:dom-range-discriminant içindeki gibi diskriminantı kullanın.
 
@@ -131,23 +131,23 @@ $f(x) = \frac{x^2 + 1}{x - 1}$ olsun.
 
 (a) Her $t \ne 0$ için $f(1 - t) + f(1 + t) = 4$ olduğunu gösterin ve grafiğin $(1, 2)$ noktasına göre simetrik olduğunu sonuç olarak çıkarın.
 
-(b) $(1, 2)$ noktasının iki asimptotun buluştuğu nokta olduğunu gösterin.
+(b) $(1, 2)$ noktasının iki asimptotun kesiştiği nokta olduğunu gösterin.
 
 (c) Simetriyi ve sağ kolun çukurunu kullanarak sol kolun tepesini bulun.
 :::
 
 ::: exercise exr:rfn-meet-count {level=3}
-$f = \frac pq$ olsun; $p$ ve $q$ aynı $n \ge 1$ derecesinde olsun. $f$ tanım kümesinde sabit değilse grafiğin yatay asimptotuyla en çok $n - 1$ noktada buluştuğunu ispatlayın. $n = 3$ için asimptotla tam iki noktada buluşan bir örnek verin.
+$f = \frac pq$ olsun; $p$ ve $q$ aynı $n \ge 1$ derecesinde olsun. $f$ tanım kümesinde sabit değilse grafiğin yatay asimptotuyla en çok $n - 1$ noktada kesiştiğini ispatlayın. $n = 3$ için asimptotla tam iki noktada kesişen bir örnek verin.
 :::
 
 ::: exercise exr:rfn-hobbes {level=4 source=miller2026a}
-Apollonius, asimptot için kullanılan Yunanca sözcüğü birbiriyle buluşmayan her çizgi için kullandı. Hobbes 1656'da asimptotların “gittikçe yaklaşır ama hiç değmez” olduğunu yazdı.
+Apollonius, asimptot için kullanılan Yunanca sözcüğü birbiriyle kesişmeyen her çizgi için kullandı. Hobbes 1656'da asimptotların “gittikçe yaklaşır ama hiç değmez” olduğunu yazdı.
 
 (a) Hobbes'un betimlemesini $y = \frac1x$ eğrisi ve onun iki asimptotu için kontrol edin.
 
-(b) $\frac{2x^2 + x}{x^2 + 1}$ fonksiyonunun grafiğinin yatay asimptotuyla buluştuğu noktaları bulun. Hobbes'un betimlemesi bu fonksiyon için geçerli midir?
+(b) $\frac{2x^2 + x}{x^2 + 1}$ fonksiyonunun grafiğinin yatay asimptotuyla kesiştiği noktaları bulun. Hobbes'un betimlemesi bu fonksiyon için geçerli midir?
 
-(c) $f$, sağ uçta $y = mx + c$ yatay ya da eğik asimptotuna sahip bir rasyonel fonksiyon olsun. Bütün tanım kümesinde $f(x) = mx + c$ değilse, $x > M$ için grafiğin doğruyla buluşmadığı bir $M$ sayısının var olduğunu ispatlayın. Yani Hobbes'un “hiç değmez” sözü yeterince uzakta geçerlidir.
+(c) $f$, sağ uçta $y = mx + c$ yatay ya da eğik asimptotuna sahip bir rasyonel fonksiyon olsun. Bütün tanım kümesinde $f(x) = mx + c$ değilse, $x > M$ için grafiğin doğruyla kesişmediği bir $M$ sayısının var olduğunu ispatlayın. Yani Hobbes'un “hiç değmez” sözü yeterince uzakta geçerlidir.
 
 (d) Hobbes'un sözleriyle bir asimptot tanımı yazın ve onu @def:rfn-horizontal ile karşılaştırın. Kitap hangisini kullanıyor ve neden?
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çizim alıştırmasında adımları verin, sonra sonucun istenen özelliği taşıdığını ispatlayın. İki doğrunun ya da iki çemberin buluştuğu her noktayı hangi aksiyomun ya da teoremin verdiğini söyleyin.
+Bir çizim alıştırmasında adımları verin, sonra sonucun istenen özelliği taşıdığını ispatlayın. İki doğrunun ya da iki çemberin kesiştiği her noktayı hangi aksiyomun ya da teoremin verdiğini söyleyin.
 
 ::: exercise exr:cns-which-meet {level=1}
 İki çemberin yarıçapları $r$ ve $s$, merkezleri arasındaki uzaklık $d$'dir. Kaç ortak noktaları vardır?

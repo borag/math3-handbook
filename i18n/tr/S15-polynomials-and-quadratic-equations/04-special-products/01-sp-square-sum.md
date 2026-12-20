@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 3'te [[polynomial|polinomları]] bir tabloyla çarptık. Bazı çarpımlar o kadar sık karşımıza çıkar ki sonucunu tablo kullanmadan hemen bilmek isteriz. Bunların ilki toplamın karesidir: $(a + b)^2 = (a + b)(a + b)$.
+Bölüm 3'te [[polynomial|polinomları]] bir ızgarayla çarptık. Bazı çarpımlar o kadar sık karşımıza çıkar ki sonucunu ızgara kullanmadan hemen bilmek isteriz. Bunların ilki toplamın karesidir: $(a + b)^2 = (a + b)(a + b)$.
 
 ::: definition def:sp-special-product (Özel çarpım)
 **Özel çarpım**, belirli bir biçimdeki bir çarpımın açılımını, harflerinin bütün değerleri için veren bir özdeşliktir. Onu ezbere öğreniriz ve harflerin yerine herhangi bir sayı ya da ifade koyarak kullanırız.

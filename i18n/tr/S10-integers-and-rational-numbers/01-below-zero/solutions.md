@@ -143,7 +143,7 @@ $a$ ve $b$ sayıları pozitiftir, bu yüzden 0'ın sırasıyla $a$ birim ve $b$ 
 :::
 
 ::: hint exr:bz-no-largest
-2. kısım için herhangi bir negatif sayı alın, örneğin $-0.1$. 0'a daha yakın bir negatif sayı bulabilir misiniz?
+2. madde için herhangi bir negatif sayı alın, örneğin $-0.1$. 0'a daha yakın bir negatif sayı bulabilir misiniz?
 :::
 
 ::: solution exr:bz-no-largest

@@ -75,7 +75,7 @@ Bir sürahide $3\frac{1}{2}$ litre su var. Bu sürahiden $\frac{1}{2}$ litrelik 
 :::
 
 ::: exercise exr:mixed-game-cards {level=3}
-@sec:subtracting-mixed içindeki Beşe yarış oyununda hangi iki kart bir pulu 0'dan tam olarak 3'e götürür? Bütün çiftleri bulun.
+@sec:subtracting-mixed kısmındaki Beşe yarış oyununda hangi iki kart bir pulu 0'dan tam olarak 3'e götürür? Bütün çiftleri bulun.
 :::
 
 ## Konuşalım

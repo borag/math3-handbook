@@ -63,7 +63,7 @@ Bir oyun, rastgele gelen rakam 0 ya da 1 ise 3, 2 ile 4 arasında ise 1 ödüyor
 :::
 
 ::: exercise exr:fair-streak-list {level=2}
-HHTTTHTHHHHT listesinin serilerini ve uzunluklarını yazın. Listede kaç değişim var? Seri sayısının değişim sayısından bir fazla olduğunu kontrol edin.
+TTYYYTYTTTTY listesinin serilerini ve uzunluklarını yazın. Listede kaç değişim var? Seri sayısının değişim sayısından bir fazla olduğunu kontrol edin.
 :::
 
 ::: exercise exr:fair-hot-coin {level=2}

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Asimptot sözcüğü Apollonius'a kadar uzanır. Apollonius onu bu bölümdekinden daha geniş bir anlamda kullandı: ona göre asimptotlar, birbiriyle buluşmayan herhangi çizgilerdi [@miller2026a]. Oxford English Dictionary'deki en eski İngilizce kullanım 1656 tarihlidir ve Hobbes'un Elements of Philosophy adlı kitabında geçer. Kitap, asimptotların “gittikçe yaklaşır ama hiç değmez” olduğunu söyler [@miller2026a]. @exr:rfn-hobbes bu tanımı kitaptaki tanımla karşılaştırır. Kısım 3'teki grafikler, bir eğrinin asimptotuna değebileceğini, hatta onu kesebileceğini gösterir. Bu yüzden modern tanım, buluşma noktalarından değil, uzaktaki küçük farklardan söz eder.
+Asimptot sözcüğü Apollonius'a kadar uzanır. Apollonius onu bu bölümdekinden daha geniş bir anlamda kullandı: ona göre asimptotlar, birbiriyle kesişmeyen herhangi çizgilerdi [@miller2026a]. Oxford English Dictionary'deki en eski İngilizce kullanım 1656 tarihlidir ve Hobbes'un Elements of Philosophy adlı kitabında geçer. Kitap, asimptotların “gittikçe yaklaşır ama hiç değmez” olduğunu söyler [@miller2026a]. @exr:rfn-hobbes bu tanımı kitaptaki tanımla karşılaştırır. Kısım 3'teki grafikler, bir eğrinin asimptotuna değebileceğini, hatta onu kesebileceğini gösterir. Bu yüzden modern tanım, kesişme noktalarından değil, uzaktaki küçük farklardan söz eder.
 
 ## Buradan nereye
 

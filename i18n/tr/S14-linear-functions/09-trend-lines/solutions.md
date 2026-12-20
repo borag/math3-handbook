@@ -149,7 +149,7 @@ Yani $(p, q)$ noktası $AB$ doğrusu üzerindedir.
 :::
 
 ::: solution exr:trd-shift-data
-Birinci sayılar değişmez, bu yüzden iki grup aynı kalır. Her grupta bütün ikinci sayılar 5 artar, bu yüzden ikinci sayıların aritmetik ortalaması 5 artar. Yani ortalama noktaları $A = (a_1, a_2)$ ve $B = (b_1, b_2)$ noktalarından $(a_1, a_2 + 5)$ ve $(b_1, b_2 + 5)$ noktalarına kayar.
+Birinci sayılar değişmez, bu yüzden iki grup aynı kalır. Her grupta bütün ikinci sayılar 5 artar, bu yüzden ikinci sayıların aritmetik ortalaması 5 artar. Yani ortalama noktaları $A = (a_1, a_2)$ ve $B = (b_1, b_2)$ noktalarından $(a_1, a_2 + 5)$ ve $(b_1, b_2 + 5)$ noktalarına ötelenir.
 
-Yeni eğim $\frac{(b_2 + 5) - (a_2 + 5)}{b_1 - a_1} = \frac{b_2 - a_2}{b_1 - a_1}$'dir, yani eski eğim $m$'dir. Eski doğru $y = mx + c$ ise $a_2 + 5 = m a_1 + (c + 5)$ olur. Yani yeni doğru $y = mx + c + 5$'tir. Bu, eski doğrunun 5 birim yukarı kaydırılmış hâlidir.
+Yeni eğim $\frac{(b_2 + 5) - (a_2 + 5)}{b_1 - a_1} = \frac{b_2 - a_2}{b_1 - a_1}$'dir, yani eski eğim $m$'dir. Eski doğru $y = mx + c$ ise $a_2 + 5 = m a_1 + (c + 5)$ olur. Yani yeni doğru $y = mx + c + 5$'tir. Bu, eski doğrunun 5 birim yukarı ötelenmiş hâlidir.
 :::

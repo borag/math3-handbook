@@ -115,12 +115,12 @@ Köşegenler eşkenar dörtgeni dik kenarları 3 cm ve 4 cm olan dört dik üçg
 
 ::: solution exr:pyth-box
 1. $\sqrt{9 + 16} = 5$ dm.
-2. Dik kenarlar tabanın köşegeni olan 5 dm ve dikey ayrıt olan 12 dm'dir. Çubuk $\sqrt{25 + 144} = \sqrt{169} = 13$ dm'dir.
+2. Dik kenarlar tabanın köşegeni olan 5 dm ve düşey ayrıt olan 12 dm'dir. Çubuk $\sqrt{25 + 144} = \sqrt{169} = 13$ dm'dir.
 :::
 
 ::: solution exr:pyth-even-rule
 1. $(b + 2)^2 = b^2 + 4b + 4$. Bu yüzden $a^2 + b^2 = (b + 2)^2$ ancak ve ancak $a^2 = 4b + 4$ olduğunda sağlanır.
-2. $a = 2m$ yazın. O zaman $\frac{a^2}{4} = m^2$ olur, bu yüzden $b = m^2 - 1$ bir doğal sayıdır ve $m \ge 2$ olduğundan $b \ge 3$'tür. Ayrıca $4b + 4 = a^2$ olduğundan 1. kısım gereği $a$, $b$, $b + 2$ sayıları bir üçlüdür.
+2. $a = 2m$ yazın. O zaman $\frac{a^2}{4} = m^2$ olur, bu yüzden $b = m^2 - 1$ bir doğal sayıdır ve $m \ge 2$ olduğundan $b \ge 3$'tür. Ayrıca $4b + 4 = a^2$ olduğundan 1. madde gereği $a$, $b$, $b + 2$ sayıları bir üçlüdür.
 3. Tablo:
 
 | $a$ | 4 | 6 | 8 | 10 | 12 |
@@ -132,7 +132,7 @@ Köşegenler eşkenar dörtgeni dik kenarları 3 cm ve 4 cm olan dört dik üçg
 :::
 
 ::: hint exr:pyth-trapezoid
-1. kısım için bağıntıyı $GDF$ ve $FEK$ üçgenlerinde kullanın. 2. kısım için $EFK$ açısının $DGF$ açısına eşit olduğunu gösterin ve $GDF$ üçgeninin iç açıları toplamını kullanın.
+1. madde için bağıntıyı $GDF$ ve $FEK$ üçgenlerinde kullanın. 2. madde için $EFK$ açısının $DGF$ açısına eşit olduğunu gösterin ve $GDF$ üçgeninin iç açıları toplamını kullanın.
 :::
 
 ::: solution exr:pyth-trapezoid

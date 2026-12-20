@@ -71,11 +71,11 @@ Bir $p$ polinomunun $x - 1$ ile bölümünden kalan 2, $x + 2$ ile bölümünden
 ::: exercise exr:rft-horizontal {level=2}
 $p(x) = x^3 - 3x$ olsun.
 
-(a) $y = 0$ doğrusunun $p$'nin grafiğiyle buluştuğu noktaları bulun.
+(a) $y = 0$ doğrusunun $p$'nin grafiğiyle kesiştiği noktaları bulun.
 
-(b) $x^3 - 3x - 2 = (x + 1)^2(x - 2)$ olduğunu gösterin. $y = 2$ doğrusu grafikle kaç kez buluşur?
+(b) $x^3 - 3x - 2 = (x + 1)^2(x - 2)$ olduğunu gösterin. $y = 2$ doğrusu grafikle kaç kez kesişir?
 
-(c) Hiçbir yatay doğrunun grafikle dört kez buluşmadığını açıklayın.
+(c) Hiçbir yatay doğrunun grafikle dört kez kesişmediğini açıklayın.
 :::
 
 ::: exercise exr:rft-shift-form {level=2}
@@ -135,4 +135,4 @@ Derecesi en çok 2 olan hiçbir polinomun $(0, 0)$, $(1, 1)$, $(2, 4)$ ve $(3, 1
 1. Arkadaşınız şöyle diyor: “Kalanı bulmak için bölenin kökünü polinomda yerine koyuyorum.” Bu ne zaman doğrudur, ne zaman yetmez?
 2. Kalan teoremi ve çarpan teoremi: hangisi ötekinin özel bir durumudur? Kendi sözlerinizle açıklayın.
 3. Bir makine size derecesi en çok 5 olan gizli bir polinomun değerlerini veriyor. Polinomu bilmek için kaç değere ihtiyacınız var? Daha az değer neden yetmez?
-4. Proje: Bir çember üzerinde $n$ nokta işaretleyin ve her ikisini bir doğru parçasıyla birleştirin. İçeride hiçbir üç doğru parçası tek noktada buluşmasın. $n = 1, 2, 3, 4, 5$ için, sonra $n = 6$ için dairenin kaç parçaya ayrıldığını sayın. @pit:rft-next-term ile karşılaştırın.
+4. Proje: Bir çember üzerinde $n$ nokta işaretleyin ve her ikisini bir doğru parçasıyla birleştirin. İçeride hiçbir üç doğru parçası tek noktada kesişmesin. $n = 1, 2, 3, 4, 5$ için, sonra $n = 6$ için dairenin kaç parçaya ayrıldığını sayın. @pit:rft-next-term ile karşılaştırın.

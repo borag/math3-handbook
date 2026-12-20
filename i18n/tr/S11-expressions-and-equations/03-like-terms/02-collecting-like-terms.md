@@ -9,7 +9,7 @@ reviewed_by: "Bora Gonul"
 @fig:lik-opening içindeki karolar, bir ifadeyi görmenin bir yoludur. Bu bölümün tamamında onları kullanacağız, bu yüzden onlara bir ad veriyoruz.
 
 ::: definition def:lik-tiles (Cebir karoları) {lean="none: a picture for expressions, not a statement"}
-Bir ifadenin terimlerinin yerine geçen yassı parçalara **cebir karoları** denir. Küçük bir kare $1$'in yerine geçer. Uzun bir karo $x$'in yerine geçer: uzunluğu, küçük kare kenarının tam sayıda katı değildir, çünkü $x$ herhangi bir sayı olabilir. Büyük bir kare $x^2$'nin yerine geçer. Kesikli kenarlı beyaz bir karo, aynı biçimdeki renkli karonun tersinin yerine geçer.
+Bir ifadenin terimlerinin yerine geçen yassı parçalara **cebir karoları** denir. Küçük bir kare $1$'in yerine geçer. Uzun bir karo $x$'in yerine geçer: uzunluğu, küçük kare kenarının doğal sayı katı değildir, çünkü $x$ herhangi bir sayı olabilir. Büyük bir kare $x^2$'nin yerine geçer. Kesikli kenarlı beyaz bir karo, aynı biçimdeki renkli karonun tersinin yerine geçer.
 :::
 
 @fig:lik-tile-set her karo türünü gösteriyor. Bir **cebir karosu**, bir sayının resmidir. Karoları bir masanın üzerine dizebilir, çizebilir ya da kartondan kesebilirsiniz.

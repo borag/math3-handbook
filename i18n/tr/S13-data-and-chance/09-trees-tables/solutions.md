@@ -7,8 +7,8 @@ reviewed_by: ""
 ---
 
 ::: answer chk:tre-table
-1. Hücreler HH, HT, TH ve TT'dir. Bir yazı ve bir tura HT ya da TH'dir, bu yüzden olasılık $\tfrac{2}{4} = \tfrac{1}{2}$'dir.
-2. T5 ve T6 hücreleri, yani $\tfrac{2}{12} = \tfrac{1}{6}$.
+1. Hücreler TT, TY, YT ve YY'dir. Bir yazı ve bir tura TY ya da YT'dir, bu yüzden olasılık $\tfrac{2}{4} = \tfrac{1}{2}$'dir.
+2. Y5 ve Y6 hücreleri, yani $\tfrac{2}{12} = \tfrac{1}{6}$.
 3. (4, 6), (5, 5) ve (6, 4) ikilileri, yani $\tfrac{3}{36} = \tfrac{1}{12}$. @prop:tre-mirror ile $14 - 10 = 4$ toplamının olasılığı da aynıdır.
 4. Tabloda 9 hücre vardır ve bunların 3'ünde, (1, 1), (2, 2) ve (3, 3) hücrelerinde, sayılar eşittir. Olasılık $\tfrac{3}{9} = \tfrac{1}{3}$'dir.
 :::
@@ -35,11 +35,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tre-two-coins
-Hücreler HH, HT, TH ve TT'dir. $P(\text{iki tura}) = \tfrac{1}{4}$. En az bir yazı gelmesi “iki tura gelmemesi” demektir, bu yüzden olasılığı $1 - \tfrac{1}{4} = \tfrac{3}{4}$'tür.
+Hücreler TT, TY, YT ve YY'dir. $P(\text{iki tura}) = \tfrac{1}{4}$. En az bir yazı gelmesi “iki tura gelmemesi” demektir, bu yüzden olasılığı $1 - \tfrac{1}{4} = \tfrac{3}{4}$'tür.
 :::
 
 ::: solution exr:tre-coin-spinner
-Tablonun 2 satırı ve 4 sütunu vardır, yani 8 hücre: H1'den H4'e ve T1'den T4'e. $P(\text{T3}) = \tfrac{1}{8}$. Bir tura ve bir çift sayı H2 ya da H4'tür, bu yüzden olasılığı $\tfrac{2}{8} = \tfrac{1}{4}$'dir.
+Tablonun 2 satırı ve 4 sütunu vardır, yani 8 hücre: T1'den T4'e ve Y1'den Y4'e. $P(\text{Y3}) = \tfrac{1}{8}$. Bir tura ve bir çift sayı T2 ya da T4'tür, bu yüzden olasılığı $\tfrac{2}{8} = \tfrac{1}{4}$'dir.
 :::
 
 ::: solution exr:tre-dice-same

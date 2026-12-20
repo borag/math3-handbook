@@ -48,7 +48,7 @@ $\frac{5}{6} + \frac{3}{8}$ toplamını bulun. Büyük payda 8'dir. 8, 6'nın ka
 :::
 
 ::: example ex:common-three-nine (Biri diğerinin katı olduğunda)
-$\frac{2}{3} + \frac{2}{9}$ toplamını bulun. Büyük payda 9, 3'ün katıdır. Bu yüzden @sec:rename-one içindeki gibi en küçük ortak payda 9'dur. $\frac{2}{3} = \frac{6}{9}$ ve toplam $\frac{8}{9}$'dir.
+$\frac{2}{3} + \frac{2}{9}$ toplamını bulun. Büyük payda 9, 3'ün katıdır. Bu yüzden @sec:rename-one kısmındaki gibi en küçük ortak payda 9'dur. $\frac{2}{3} = \frac{6}{9}$ ve toplam $\frac{8}{9}$'dir.
 :::
 
 ::: example ex:common-no-shared (Çarpım en küçük olduğunda)

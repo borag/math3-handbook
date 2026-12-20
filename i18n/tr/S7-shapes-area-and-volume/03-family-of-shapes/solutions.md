@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:shp-quads
 1. Evet, en az bir çift paralel kenarı olduğu için yamuktur. Hayır, paralelkenar değildir, çünkü paralelkenar için iki çift gerekir.
 2. CD 7 cm, DA 4 cm'dir (@prop:shp-para-opposite).
-3. Hayır. Eşit kenarlar yan yana değil, karşılıklıdır. Deltoitte her çiftin iki kenarı bir köşede buluşur.
+3. Hayır. Eşit kenarlar yan yana değil, karşılıklıdır. Deltoitte her çiftin iki kenarı bir köşede kesişir.
 :::
 
 ::: answer chk:shp-family

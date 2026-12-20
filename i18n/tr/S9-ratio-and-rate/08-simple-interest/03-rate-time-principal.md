@@ -32,7 +32,7 @@ $$r = \frac{100 \times I}{P \times t}, \qquad t = \frac{100 \times I}{P \times r
 ::: example ex:sint-find-rate (Bir borcun faiz oranı)
 3 yıllık 2000'lik bir borcun basit faizi 360'tır. Faiz oranı kaçtır?
 
-Bir yıllık faiz $360 \div 3 = 120$'dir. $\tfrac{120}{2000} \times 100 = 6$ olur. Faiz oranı yılda %6'dır. @prop:sint-unknowns içindeki biçimle: $r = \tfrac{100 \times 360}{2000 \times 3} = \tfrac{36\,000}{6000} = 6$.
+Bir yıllık faiz $360 \div 3 = 120$'dir. $\tfrac{120}{2000} \times 100 = 6$ olur. Faiz oranı yılda %6'dır. @prop:sint-unknowns önermesindeki biçimle: $r = \tfrac{100 \times 360}{2000 \times 3} = \tfrac{36\,000}{6000} = 6$.
 :::
 
 ## Süreyi bulmak

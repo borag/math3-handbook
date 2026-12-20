@@ -98,7 +98,7 @@ $(-5, 3)$ ile $(1, 3)$ noktalarının orta noktasını bulun. Sonra $(2, -7)$ il
 ::: exercise exr:quad-weather {level=2}
 Bir dağ kulübesinde sıcaklık, 0. saatten 12. saate kadar her 2 saatte bir ölçülüyor: $-8$, $-9$, $-7$, $-3$, $1$, $2$ ve $-1$ °C.
 
-1. Ölçümleri, zaman yatay eksende ve sıcaklık dikey eksende olacak şekilde noktalar olarak yazın.
+1. Ölçümleri, zaman yatay eksende ve sıcaklık düşey eksende olacak şekilde noktalar olarak yazın.
 2. Grafiği çizin. Yatay eksende 2 saat için bir birim kullanın.
 3. En alttaki nokta hangisidir? Noktalar hangi bölgelerdedir?
 4. Sıcaklık 2. saatten 10. saate kadar kaç derece yükselir?

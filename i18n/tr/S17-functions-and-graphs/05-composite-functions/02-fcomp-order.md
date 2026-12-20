@@ -13,7 +13,7 @@ reviewed_by: ""
 @ex:fcomp-formulas içinde $f(x) = x + 3$ ve $g(x) = x^2$ fonksiyonları $(g \circ f)(x) = (x + 3)^2$ ve $(f \circ g)(x) = x^2 + 3$ sonuçlarını verdi. Bunlar farklı fonksiyonlardır. @fig:fcomp-order bunların grafiklerini gösteriyor. İlk grafik, $y = x^2$ parabolünün 3 birim sola ötelenmiş hâlidir. İkincisi, aynı parabolün 3 birim yukarı ötelenmiş hâlidir.
 
 ::: figure fig:fcomp-order {fig=s17-fcomp-order width=0.7}
-$y = (x + 3)^2$ (sürekli çizgi) ve $y = x^2 + 3$ (kesikli çizgi) grafikleri. Tek bir noktada buluşurlar: $(-1, 4)$.
+$y = (x + 3)^2$ (sürekli çizgi) ve $y = x^2 + 3$ (kesikli çizgi) grafikleri. Tek bir noktada kesişirler: $(-1, 4)$.
 :::
 
 İki fonksiyon bir girdide aynı değeri alır. $(x + 3)^2 = x^2 + 3$ denklemi $x^2 + 6x + 9 = x^2 + 3$ verir, buradan $6x = -6$ ve $x = -1$ bulunur. Orada iki değer de 4'tür. İki fonksiyon ancak aynı tanım kümesine sahipse ve her girdide aynı değeri alıyorsa eşittir. Tek bir ortak değer yeterli değildir.

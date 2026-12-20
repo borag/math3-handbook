@@ -28,7 +28,7 @@ Bir şeyi atlamak da kolaydır. O zaman bulduğunuz sayı gerçeğinden küçük
 
 ## Her şeyi bir kez saymanın üç yolu
 
-Her şeyin tam olarak bir sözcük almasını sağlamanın üç yolu şunlardır.
+Her şeyin tek bir sözcük almasını sağlamanın üç yolu şunlardır.
 
 1. Saydığınız her şeyi yerinden oynatın. Onu yeni bir yere koyun. Eski yerde kalanlar henüz saymadıklarınızdır. @fig:move-to-row bunu düğmelerle gösteriyor.
 2. Kâğıt üzerinde, Ben'in @fig:fish-marked içinde balıklarla yaptığı gibi, saydığınız her şeyin üzerine küçük bir işaret koyun.

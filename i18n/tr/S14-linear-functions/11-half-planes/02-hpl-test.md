@@ -17,16 +17,16 @@ $p$, $q$ ve $r$ birer sayı olsun. $p$ ve $q$ aynı anda 0 olmasın.
 
 1. $q > 0$ ise $px + qy < r$ eşitsizliğinin çözümleri $px + qy = r$ doğrusunun altındaki noktalardır.
 2. $q < 0$ ise çözümler bu doğrunun üstündeki noktalardır.
-3. $q = 0$ ise doğru, $x = \frac{r}{p}$ dikey doğrusudur. $p > 0$ iken çözümler doğrunun solundaki noktalar, $p < 0$ iken sağındaki noktalardır.
+3. $q = 0$ ise doğru, $x = \frac{r}{p}$ düşey doğrusudur. $p > 0$ iken çözümler doğrunun solundaki noktalar, $p < 0$ iken sağındaki noktalardır.
 
 Böylece çözümler her zaman, sınır doğrusu $px + qy = r$ olan açık bir yarı düzlem oluşturur. $\leq$ için yarı düzlem kapalıdır. $>$ ve $\geq$ için ise öbür yarı düzlemdir.
 :::
 
 ::: proof
-İki taraftan $px$ çıkarın: $qy < r - px$. $q > 0$ ise $q$'ya bölün ve işareti koruyun: $y < -\frac{p}{q}x + \frac{r}{q}$. @thm:hpl-above uyarınca çözümler $y = -\frac{p}{q}x + \frac{r}{q}$ doğrusunun altındadır ve bu doğru $px + qy = r$ doğrusudur. $q < 0$ ise $q$'ya bölmek, S11'deki gibi eşitsizliğin yönünü değiştirir: $y > -\frac{p}{q}x + \frac{r}{q}$. Yani çözümler doğrunun üstündedir. $q = 0$ ise $p \neq 0$ olur ve eşitsizlik $px < r$ biçimini alır. $p > 0$ için bu, $x < \frac{r}{p}$ demektir: dikey doğrunun solundaki noktalar. $p < 0$ için $x > \frac{r}{p}$ demektir: sağdaki noktalar. $\leq$ için doğrunun noktaları eklenir, $>$ ve $\geq$ ise öbür tarafı verir.
+İki taraftan $px$ çıkarın: $qy < r - px$. $q > 0$ ise $q$'ya bölün ve işareti koruyun: $y < -\frac{p}{q}x + \frac{r}{q}$. @thm:hpl-above uyarınca çözümler $y = -\frac{p}{q}x + \frac{r}{q}$ doğrusunun altındadır ve bu doğru $px + qy = r$ doğrusudur. $q < 0$ ise $q$'ya bölmek, S11'deki gibi eşitsizliğin yönünü değiştirir: $y > -\frac{p}{q}x + \frac{r}{q}$. Yani çözümler doğrunun üstündedir. $q = 0$ ise $p \neq 0$ olur ve eşitsizlik $px < r$ biçimini alır. $p > 0$ için bu, $x < \frac{r}{p}$ demektir: düşey doğrunun solundaki noktalar. $p < 0$ için $x > \frac{r}{p}$ demektir: sağdaki noktalar. $\leq$ için doğrunun noktaları eklenir, $>$ ve $\geq$ ise öbür tarafı verir.
 :::
 
-Örneğin $x \geq 3$ kapalı bir yarı düzlemdir: $x = 3$ dikey doğrusunun üzerindeki ve sağındaki noktalar.
+Örneğin $x \geq 3$ kapalı bir yarı düzlemdir: $x = 3$ düşey doğrusunun üzerindeki ve sağındaki noktalar.
 
 ## Deneme noktası
 

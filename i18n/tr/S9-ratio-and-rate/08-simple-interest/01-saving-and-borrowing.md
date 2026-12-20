@@ -26,7 +26,7 @@ Demek ki anapara bütündür, bir yıllık faiz de onun bir parçasıdır. Oran,
 
 ## Bir yıllık faiz
 
-Bir yıllık faiz, anaparanın oran kadarıdır. Bu, @prop:pct-of içindeki gibi bir niceliğin yüzdesidir. Mai için anapara 2000, oran yıllık %5'tir. @fig:sint-rate içindeki resim, 2000'in %5'ini bir [[ratio-table|oran tablosunda]] buluyor.
+Bir yıllık faiz, anaparanın oran kadarıdır. Bu, @prop:pct-of önermesindeki gibi bir niceliğin yüzdesidir. Mai için anapara 2000, oran yıllık %5'tir. @fig:sint-rate içindeki resim, 2000'in %5'ini bir [[ratio-table|oran tablosunda]] buluyor.
 
 ::: figure fig:sint-rate {fig=s9-sint-rate width=1}
 2000'in %5 ile bir yıllık faizi. Anaparanın %100'ü 2000'dir. İkisini de 100'e bölün: %1'i 20'dir. İkisini de 5 ile çarpın: %5'i 100'dür.
@@ -54,6 +54,6 @@ Leo yıllık %8 oranıyla 500 borç alıyor. O yıl için 8 ödeyeceğini düş�
 
 ::: check chk:sint-words
 1. Mai yıllık %2 oranıyla 3000 biriktiriyor. Anaparayı ve oranı söyleyin, bir yıllık faizi bulun.
-2. Bir mağaza yıllık %15 oranıyla 1200 ödünç veriyor. Bir yıllık faiz nedir?
+2. Bir dükkân yıllık %15 oranıyla 1200 ödünç veriyor. Bir yıllık faiz nedir?
 3. A bankası 1500 için yıllık %4 öder. B bankası 1200 için yıllık %5 öder. Hangi banka bir yılda daha fazla faiz öder?
 :::

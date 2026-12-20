@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:ara-axioms
 1. Aksiyom 7 (d) 16 cm² ve 12 cm² alanlarını verir, parçalar çakışmadığı için (c) bunları toplar: 28 cm².
-2. Evet. Her üçgen bir üçgensel bölgedir ve ikisi en çok bir ortak köşede buluşur.
+2. Evet. Her üçgen bir üçgensel bölgedir ve ikisi en çok bir ortak köşede kesişir.
 3. Eşlik, Bölüm 2'de üçgenler için tanımlandı. Eş iki çokgen için eşit alanlar şuradan çıkar: aynı üçgenlere ayırma ikisinde de işe yarar, gerisini (b) ve (c) yapar.
 :::
 
@@ -141,7 +141,7 @@ bu da $(a - b + c)(a + b - c)(b + c - a)(a + b + c) = 16 (s - b)(s - c)(s - a) s
 ::: solution exr:ara-cut-parallelogram
 (a) Üst kenarlar sırasıyla $(5, 1)$ ile $(7, 1)$ arası, sonra $(3, 1)$ ile $(5, 1)$ arası, sonra $(1, 1)$ ile $(3, 1)$ arasıdır. Sonuncusu, $(1, 1)$ ile $(2, 1)$ arasındaki parçayı dikdörtgenin $(0, 1)$ ile $(2, 1)$ arasındaki üst kenarıyla paylaşır. Böylece zincirde üç paralelkenar vardır ve Durum 1'in üç adımı dikdörtgene götürür.
 
-(b) Üst kenarı $(1, 1)$ ile $(3, 1)$ arasında olan paralelkenar, sağ ucunda köşeleri $B$, $(2, 1)$ ve $(3, 1)$ olan üçgeni kaybeder. 2 birim sola kaydırılınca bu üçgen, köşeleri $A$, $(0, 1)$ ve $(1, 1)$ olan üçgeni doldurur ve parçalar dikdörtgeni oluşturur.
+(b) Üst kenarı $(1, 1)$ ile $(3, 1)$ arasında olan paralelkenar, sağ ucunda köşeleri $B$, $(2, 1)$ ve $(3, 1)$ olan üçgeni kaybeder. 2 birim sola ötelenince bu üçgen, köşeleri $A$, $(0, 1)$ ve $(1, 1)$ olan üçgeni doldurur ve parçalar dikdörtgeni oluşturur.
 :::
 
 ::: hint exr:ara-two-squares
@@ -155,11 +155,11 @@ Köşeleri $(0, 0)$, $(4, 0)$, $(7, 0)$ noktalarına koyun, böylece $P = (3, 0)
 :::
 
 ::: hint exr:ara-shoelace
-Üçgen, köşeleri $(0, 0)$ ve $(x_1, y_2)$ olan dikdörtgenin içinde yer alır. Üç dik üçgeni çıkarın. İkinci kısım için önce üçgeni, bir köşesi orijinde olacak biçimde kaydırın.
+Üçgen, köşeleri $(0, 0)$ ve $(x_1, y_2)$ olan dikdörtgenin içinde yer alır. Üç dik üçgeni çıkarın. İkinci kısım için önce üçgeni, bir köşesi orijinde olacak biçimde öteleyin.
 :::
 
 ::: solution exr:ara-shoelace
 $OPQ$'nun dışındaki üç dik üçgenin alanları $\tfrac12 x_1 y_1$, $\tfrac12 x_2 y_2$ ve $\tfrac12 (x_1 - x_2)(y_2 - y_1)$'dir. Böylece
 $$ \operatorname{area}(OPQ) = x_1 y_2 - \tfrac12 x_1 y_1 - \tfrac12 x_2 y_2 - \tfrac12 (x_1 y_2 - x_1 y_1 - x_2 y_2 + x_2 y_1) = \tfrac12 (x_1 y_2 - x_2 y_1) . $$
-Üçgeni $(-2, -1)$ kadar kaydırınca köşeleri $(0, 0)$, $(5, 2)$ ve $(2, 7)$ olan eş bir üçgen elde edilir (KKK) ve bu üçgen koşullara uyar. Alanı $\tfrac12 (35 - 4) = 15.5$'tir.
+Üçgeni $(-2, -1)$ kadar öteleyince köşeleri $(0, 0)$, $(5, 2)$ ve $(2, 7)$ olan eş bir üçgen elde edilir (KKK) ve bu üçgen koşullara uyar. Alanı $\tfrac12 (35 - 4) = 15.5$'tir.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Başlangıç noktasından uzakta, bir polinomun grafiği baş teriminin grafiğine benzer. Bu kısımda bunu kesin hâle getiriyoruz. Diğer terimlerin işareti değiştiremeyeceği bir sayı buluyoruz ve grafiğin iki ucunu polinomun derecesinden ve baş katsayının işaretinden okuyoruz.
+Orijinden uzakta, bir polinomun grafiği baş teriminin grafiğine benzer. Bu kısımda bunu kesin hâle getiriyoruz. Diğer terimlerin işareti değiştiremeyeceği bir sayı buluyoruz ve grafiğin iki ucunu polinomun derecesinden ve baş katsayının işaretinden okuyoruz.
 
 ## Büyük girdiler
 
@@ -26,11 +26,11 @@ $$ p(x) = a_n x^n \left(1 + \frac{a_{n - 1}}{a_n} \cdot \frac1x + \frac{a_{n - 2
 
 $p(x) = x^3 - 4x^2 + x + 6$ için $C = 6$ ve $R = 2 \cdot 3 \cdot 6 = 36$ buluruz. Bu sınır cömerttir: $p$ zaten $x > 3$ için pozitiftir. Ama sınır her polinom için çalışır ve bir resme ihtiyaç duymaz.
 
-## Uç davranışı
+## Uç davranış
 
 $p(x)$ yeterince büyük her $x$ için verilen herhangi bir sayıdan büyük oluyorsa, $x$ sonsuza giderken $p(x)$ sonsuza gider deriz. Sembollerle, $x \to \infty$ iken $p(x) \to \infty$. Aynı biçimde $p(x) \to -\infty$, $p(x)$'in verilen herhangi bir negatif sayıdan küçük olması demektir.
 
-::: definition def:pgr-end-behaviour (Uç davranışı)
+::: definition def:pgr-end-behaviour (Uç davranış)
 Bir $f$ fonksiyonunun uç davranışı, büyük pozitif $x$ ve büyük negatif $x$ için aldığı değerleri anlatır. Bir polinom için, her uçta $f(x) \to \infty$ mu yoksa $f(x) \to -\infty$ mu olduğunu söyler.
 :::
 
@@ -87,10 +87,10 @@ $p = a x^m + (\text{alt terimler})$ ve $q = b x^k + (\text{alt terimler})$ olsun
 
 ## Uzaktan görünüm
 
-@fig:pgr-zoom, $p(x) = x^3 - 4x^2 + x + 6 = (x + 1)(x - 2)(x - 3)$ polinomunu ve $y = x^3$ küpünü iki pencerede gösteriyor. Başlangıç noktasının yakınında birbirlerinden çok farklıdırlar: $p$'nin üç kökü ve iki dönüşü vardır. Çok daha büyük bir pencerede iki grafik neredeyse aynıdır. @lem:pgr-tail nedeni verir: orada $p(x)$, $\frac12 x^3$ ile $\frac32 x^3$ arasında ve aslında $x^3$'e çok daha yakındır.
+@fig:pgr-zoom, $p(x) = x^3 - 4x^2 + x + 6 = (x + 1)(x - 2)(x - 3)$ polinomunu ve $y = x^3$ küpünü iki pencerede gösteriyor. Orijinin yakınında birbirlerinden çok farklıdırlar: $p$'nin üç kökü ve iki dönüşü vardır. Çok daha büyük bir pencerede iki grafik neredeyse aynıdır. @lem:pgr-tail nedeni verir: orada $p(x)$, $\frac12 x^3$ ile $\frac32 x^3$ arasında ve aslında $x^3$'e çok daha yakındır.
 
 ::: figure fig:pgr-zoom {fig=s17-pgr-zoom width=1}
-(a) Başlangıç noktasının yakınında, $y = (x + 1)(x - 2)(x - 3)$ (düz çizgi) ile $y = x^3$ (kesikli çizgi) farklı görünür. (b) $-40$ ile $40$ arasındaki pencerede, değerler binlik olarak alındığında, iki grafik neredeyse aynı eğridir.
+(a) Orijinin yakınında, $y = (x + 1)(x - 2)(x - 3)$ (düz çizgi) ile $y = x^3$ (kesikli çizgi) farklı görünür. (b) $-40$ ile $40$ arasındaki pencerede, değerler binlik olarak alındığında, iki grafik neredeyse aynı eğridir.
 :::
 
 ::: pitfall pit:pgr-ends-middle (Uçlar ortayı söylemez)

@@ -12,7 +12,7 @@ Bölüm 9'da doğru orantının grafiği, $(0, 0)$ noktasından geçen bir doğr
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saat $y$ | 24 | 12 | 8 | 6 | 4 | 3 | 2 | 1 |
 
-Her sütun bir ızgara üzerinde bir $(x, y)$ noktasıdır: boyacılar yatay eksende, saatler dikey eksendedir. @fig:ivp-graph sekiz noktayı gösteriyor.
+Her sütun bir ızgara üzerinde bir $(x, y)$ noktasıdır: boyacılar yatay eksende, saatler düşey eksendedir. @fig:ivp-graph sekiz noktayı gösteriyor.
 
 ::: figure fig:ivp-graph {fig=s9-ivp-graph width=0.85}
 Boyacıların tablosundaki noktalar. Her noktada $x \times y = 24$ olur. Düzgün bir eğri bu noktalardan geçer. Solda dik biçimde iner, sağda yataylaşır ve hiçbir eksene değmez.
@@ -46,16 +46,16 @@ Grafiğin her $(x, y)$ noktası, bir köşesi $(0, 0)$ noktasında olan bir dikd
 $x \times y = 24$ eğrisi üzerindeki üç nokta ve her birinin $(0, 0)$ noktasından çizilen dikdörtgeni. (a) 2'ye 12. (b) 4'e 6. (c) 8'e 3. Dikdörtgenlerin biçimleri farklıdır, alanları aynıdır: 24.
 :::
 
-Bu, @sec:constant-product içindeki alan modelinin ızgara üzerine çizilmiş hâlidir. Uzun ve ince bir dikdörtgenle geniş ve basık bir dikdörtgenin alanı aynı olabilir. Köşe eğri boyunca sağa gittikçe dikdörtgen genişler ve basıklaşır, alanı ise 24 kalır.
+Bu, @sec:constant-product kısmındaki alan modelinin ızgara üzerine çizilmiş hâlidir. Uzun ve ince bir dikdörtgenle geniş ve basık bir dikdörtgenin alanı aynı olabilir. Köşe eğri boyunca sağa gittikçe dikdörtgen genişler ve basıklaşır, alanı ise 24 kalır.
 
-## Eğri eksenlerle hiç buluşmaz
+## Eğri eksenlerle hiç kesişmez
 
 ::: proposition prop:ivp-no-axis (Grafik eksenlerden uzak durur)
 $x$ ve $y$, sabit çarpımı $c$ olan ters orantılı nicelikler olsun. O hâlde grafiğin hiçbir noktası bir eksen üzerinde değildir ve grafik bir doğru değildir.
 :::
 
 ::: proof
-Dikey eksendeki bir noktada $x = 0$ olur. O zaman $y$ ne olursa olsun $x \times y = 0 \times y = 0$ olur. Oysa çarpım $c$ olmalıdır ve $x$ ile $y$ sıfırdan büyük olduğu için $c$ sıfırdan büyüktür. Bu yüzden grafiğin hiçbir noktasında $x = 0$ değildir. Aynı biçimde, $y = 0$ olan bir noktada çarpım 0 olur, bu yüzden grafiğin hiçbir noktası yatay eksen üzerinde değildir.
+Düşey eksendeki bir noktada $x = 0$ olur. O zaman $y$ ne olursa olsun $x \times y = 0 \times y = 0$ olur. Oysa çarpım $c$ olmalıdır ve $x$ ile $y$ sıfırdan büyük olduğu için $c$ sıfırdan büyüktür. Bu yüzden grafiğin hiçbir noktasında $x = 0$ değildir. Aynı biçimde, $y = 0$ olan bir noktada çarpım 0 olur, bu yüzden grafiğin hiçbir noktası yatay eksen üzerinde değildir.
 
 Şimdi grafiğin üç noktasını alın: $(1, c)$, $(2, c \div 2)$ ve $(4, c \div 4)$. Birinci noktadan ikinciye $x$ 1 artar ve $y$ de $c \div 2$ azalır. İkinci noktadan üçüncüye $x$ 2 artar, yani iki kat fazla. Bir doğru üzerinde $y$ bu kez $2 \times (c \div 2) = c$ azalırdı. Oysa $y$ yalnızca $c \div 2 - c \div 4 = c \div 4$ azalır. Demek ki üç nokta aynı doğru üzerinde değildir.
 :::
@@ -67,7 +67,7 @@ Birinci kısmı hikâyede de görebilirsiniz. Sıfır boyacı çiti hiçbir zama
 @fig:ivp-two-graphs iki grafik türünü yan yana gösteriyor. Aşağıdaki tablo farkları veriyor.
 
 ::: figure fig:ivp-two-graphs {fig=s9-ivp-two-graphs width=1}
-İki grafik. (a) Bir doğru orantı, $y = 2 \times x$: $(0, 0)$ noktasından geçen ve yükselen bir doğru. (b) Bir ters orantı, $y = 12 \div x$: alçalan ve eksenlerle buluşmayan bir eğri.
+İki grafik. (a) Bir doğru orantı, $y = 2 \times x$: $(0, 0)$ noktasından geçen ve yükselen bir doğru. (b) Bir ters orantı, $y = 12 \div x$: alçalan ve eksenlerle kesişmeyen bir eğri.
 :::
 
 | | Doğru orantı | Ters orantı |
@@ -75,10 +75,10 @@ Birinci kısmı hikâyede de görebilirsiniz. Sıfır boyacı çiti hiçbir zama
 | Aynı kalan | $y \div x$ | $x \times y$ |
 | $x$ arttıkça $y$ | artar | küçülür |
 | Grafiğin biçimi | bir doğru | bir eğri |
-| $(0, 0)$'dan geçer mi? | evet | hayır, hiçbir eksenle buluşmaz |
+| $(0, 0)$'dan geçer mi? | evet | hayır, hiçbir eksenle kesişmez |
 
 ::: example ex:ivp-line-down (Örnek olmayan bir durum: alçalan bir doğru)
-@fig:ivp-tank içindeki depoda kalan su da zaman arttıkça azalır. Ama noktaları bir doğru üzerindedir ve bu doğru iki eksenle de buluşur: musluk açıldığında $(0, 60)$ noktasında, depo boşaldığında $(6, 0)$ noktasında. Alçalan bir grafik her zaman ters orantı değildir. Noktalar bir doğru üzerindeyse ya da grafik bir eksenle buluşuyorsa nicelikler ters orantılı değildir.
+@fig:ivp-tank içindeki depoda kalan su da zaman arttıkça azalır. Ama noktaları bir doğru üzerindedir ve bu doğru iki eksenle de kesişir: musluk açıldığında $(0, 60)$ noktasında, depo boşaldığında $(6, 0)$ noktasında. Alçalan bir grafik her zaman ters orantı değildir. Noktalar bir doğru üzerindeyse ya da grafik bir eksenle buluşuyorsa nicelikler ters orantılı değildir.
 :::
 
 ::: pitfall pit:ivp-ruler (Noktaları cetvelle birleştirmek)

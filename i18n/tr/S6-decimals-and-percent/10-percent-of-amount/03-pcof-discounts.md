@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir mağazada indirim var. Bir tabelada “%20 indirim” yazıyor. Şimdi ne kadar ödersiniz?
+Bir dükkânda indirim var. Bir tabelada “%20 indirim” yazıyor. Şimdi ne kadar ödersiniz?
 
 ## İndirim ve ödenecek fiyat
 
-İndirim, mağazanın fiyattan düştüğü paydır. “%20 indirim” tabelası, indirimin fiyatın %20'si olduğunu söyler. Ödenecek fiyatı bulmak için önce indirimi bulun, sonra onu fiyattan çıkarın.
+İndirim, dükkânın fiyattan düştüğü paydır. “%20 indirim” tabelası, indirimin fiyatın %20'si olduğunu söyler. Ödenecek fiyatı bulmak için önce indirimi bulun, sonra onu fiyattan çıkarın.
 
 Kim, 80 tutan bir palto istiyor. Paltoda %20 indirim var. @fig:pcof-discount içindeki resme bakın.
 
@@ -42,10 +42,10 @@ Dört fiyat etiketi. A: 60, %50 indirim. B: 80, %25 indirim. C: 120, %10 indirim
 Ben, 150 tutan ve %20 indirimli bir çanta görüyor. “$150 - 20 = 130$ öderim” diyor. Ama 20 bir yüzdedir, bir para miktarı değil. İndirim 150'nin %20'sidir, yani $150 \div 5 = 30$. Ben $150 - 30 = 120$ öder.
 :::
 
-::: example ex:pcof-two-shops (İki mağaza)
-A mağazası bir topu %25 indirimle 60'a satıyor. B mağazası aynı topu %10 indirimle 50'ye satıyor. Top nerede daha ucuz?
+::: example ex:pcof-two-shops (İki dükkân)
+A dükkânı bir topu %25 indirimle 60'a satıyor. B dükkânı aynı topu %10 indirimle 50'ye satıyor. Top nerede daha ucuz?
 
-*Cevap.* A mağazasında indirim 60'ın %25'idir, yani 15. Top $60 - 15 = 45$ tutar. B mağazasında indirim 50'nin %10'udur, yani 5. Top $50 - 5 = 45$ tutar. İki fiyat aynıdır. Büyük yüzde her zaman daha düşük fiyat vermez, çünkü indirimden önceki fiyatlar aynı değildir.
+*Cevap.* A dükkânında indirim 60'ın %25'idir, yani 15. Top $60 - 15 = 45$ tutar. B dükkânında indirim 50'nin %10'udur, yani 5. Top $50 - 5 = 45$ tutar. İki fiyat aynıdır. Büyük yüzde her zaman daha düşük fiyat vermez, çünkü indirimden önceki fiyatlar aynı değildir.
 :::
 
 ## Oyun: İndirim günü

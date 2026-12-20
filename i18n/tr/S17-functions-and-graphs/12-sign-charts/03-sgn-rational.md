@@ -53,7 +53,7 @@ Böylece eşitsizlik $\frac{-(x - 3)(x + 2)}{x} > 0$ olur. Sıfırlar $-2$, 0 ve
 :::
 
 ::: figure fig:sgn-compare {fig=s17-sgn-compare width=0.8}
-$y = \frac{6}{x}$ ve $y = x - 1$ grafikleri. $x = -2$ ve $x = 3$ noktalarında buluşurlar. $\frac{6}{x}$ grafiği, $x$ ekseninde işaretlenen $(-\infty, -2)$ ve $(0, 3)$ aralıklarında doğrunun üstündedir.
+$y = \frac{6}{x}$ ve $y = x - 1$ grafikleri. $x = -2$ ve $x = 3$ noktalarında kesişirler. $\frac{6}{x}$ grafiği, $x$ ekseninde işaretlenen $(-\infty, -2)$ ve $(0, 3)$ aralıklarında doğrunun üstündedir.
 :::
 
 ::: example ex:sgn-rat-two (İki kesir)

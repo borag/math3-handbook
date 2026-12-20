@@ -88,7 +88,7 @@ Genel olarak, $P(p, q)$ etrafında çeyrek dönüş, $(p + u, \; q + v)$ noktas�
 Bir şekli ve bir dönme altındaki görüntüsünü görüyorsunuz ama merkezi görmüyorsunuz. Merkez nerede? $O$ merkezi, $A$'ya ne kadar uzaksa $A'$'ya de o kadar uzaktır, çünkü $OA' = OA$. $A$'ya ve $A'$'ya eşit uzaklıktaki noktalar, @prop:ruc-equidistant gereği $AA'$ doğru parçasının orta dikmesinin noktalarıdır. Bölüm 5 bu bilgiyi ispatlar (@thm:cng-equidistant).
 
 ::: proposition prop:mov-find-centre (Merkez orta dikmelerin üzerindedir)
-Bir dönme $A$'yı $A'$'ya ve $B$'yi $B'$'ye götürüyorsa ($A' \ne A$ ve $B' \ne B$), merkezi $AA'$ doğru parçasının orta dikmesi üzerinde ve $BB'$ doğru parçasının orta dikmesi üzerindedir. İki orta dikme kesişiyorsa merkez, onların kesişim noktasıdır.
+Bir dönme $A$'yı $A'$'ya ve $B$'yi $B'$'ye götürüyorsa ($A' \ne A$ ve $B' \ne B$), merkezi $AA'$ doğru parçasının orta dikmesi üzerinde ve $BB'$ doğru parçasının orta dikmesi üzerindedir. İki orta dikme kesişiyorsa merkez, onların kesişme noktasıdır.
 :::
 
 ::: proof

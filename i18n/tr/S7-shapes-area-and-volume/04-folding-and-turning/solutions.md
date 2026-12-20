@@ -21,7 +21,7 @@ reviewed_by: ""
 ::: answer chk:symm-count
 1. 8 doğru. Bunların dördü karşılıklı köşeleri, dördü karşılıklı kenarların orta noktalarını birleştirir (@prop:symm-regular).
 2. Köşegenleridir: bir köşeden karşı köşeye giden doğrular.
-3. Cevap adınıza göre değişir. Örneğin A, H, I, M, O, T, U, V, W, X ve Y harflerinin dikey bir simetri doğrusu, B, C, D, E, H, I, K, O ve X harflerinin yatay bir simetri doğrusu vardır.
+3. Cevap adınıza göre değişir. Örneğin A, H, I, M, O, T, U, V, W, X ve Y harflerinin düşey bir simetri doğrusu, B, C, D, E, H, I, K, O ve X harflerinin yatay bir simetri doğrusu vardır.
 :::
 
 ::: answer chk:symm-grid
@@ -43,7 +43,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:symm-which-shapes
-A, deltoit: 1 doğru, eşit kenarların buluştuğu iki köşeden geçer. B, eşkenar dörtgen: 2 doğru, köşegenleri. C, paralelkenar: doğru yok. D, ok: 1 doğru, ortadan yukarı doğru. E, düzgün sekizgen: 8 doğru (@prop:symm-regular). F, artı işareti: 4 doğru; biri dikey, biri yatay, ikisi köşeden köşeye.
+A, deltoit: 1 doğru, eşit kenarların kesiştiği iki köşeden geçer. B, eşkenar dörtgen: 2 doğru, köşegenleri. C, paralelkenar: doğru yok. D, ok: 1 doğru, ortadan yukarı doğru. E, düzgün sekizgen: 8 doğru (@prop:symm-regular). F, artı işareti: 4 doğru; biri düşey, biri yatay, ikisi köşeden köşeye.
 :::
 
 ::: solution exr:symm-which-turn
@@ -59,7 +59,7 @@ Tamamlanmış resimler aşağıdadır. (a) şıkkında, doğruyla arasında $k$ 
 :::
 
 ::: solution exr:symm-digits
-Yatay doğru: 0, 1, 3 ve 8. Dikey doğru: 0 ve 8. Yarım dönüş: 0, 2, 5 ve 8. Yarım dönüş 6'yı 9'a, 9'u 6'ya götürür, yani her biri ötekine dönüşür.
+Yatay doğru: 0, 1, 3 ve 8. Düşey doğru: 0 ve 8. Yarım dönüş: 0, 2, 5 ve 8. Yarım dönüş 6'yı 9'a, 9'u 6'ya götürür, yani her biri ötekine dönüşür.
 :::
 
 ::: solution exr:symm-image-distance
@@ -83,11 +83,11 @@ Kim haklıdır. Bir üçgenin simetri doğrusu bir köşeden geçer ve o köşed
 :::
 
 ::: solution exr:symm-make-one
-Bir doğru: T şekli, yan yana üç kare ve ortadakinin altında bir kare. İki doğru: tek satırda dört kare. Dönme simetrisi var, doğru yok: S şekli, bir satırda iki kare ve üstteki satırda bir kare sağa kaydırılmış iki kare daha.
+Bir doğru: T şekli, yan yana üç kare ve ortadakinin altında bir kare. İki doğru: tek satırda dört kare. Dönme simetrisi var, doğru yok: S şekli, bir satırda iki kare ve üstteki satırda bir kare sağa ötelenmiş iki kare daha.
 :::
 
 ::: solution exr:symm-words
-Örneğin MOM, WOW, TOOT ve AHA sözcüklerinin dikey bir simetri doğrusu vardır. Her harf simetrik olmalı ve sözcük sağdan da aynı okunmalıdır. BOX, HIDE, CODE, DICE ve ECHO sözcüklerinin yatay bir simetri doğrusu vardır, çünkü harflerinin her birinin yatay bir simetri doğrusu vardır.
+Örneğin MOM, WOW, TOOT ve AHA sözcüklerinin düşey bir simetri doğrusu vardır. Her harf simetrik olmalı ve sözcük sağdan da aynı okunmalıdır. BOX, HIDE, CODE, DICE ve ECHO sözcüklerinin yatay bir simetri doğrusu vardır, çünkü harflerinin her birinin yatay bir simetri doğrusu vardır.
 :::
 
 ::: solution exr:symm-clock
@@ -103,7 +103,7 @@ $60^\circ$'de 6 madenî para görürsünüz. $90^\circ$'de 4, $45^\circ$'de 8 ma
 :::
 
 ::: solution exr:symm-parallel-lines
-Hayır. İki doğrunun dikey olduğunu ve aralarında 2 cm bulunduğunu varsayın. Önce sol doğru boyunca, sonra sağ doğru boyunca katlayın. Şeklin her noktası 4 cm sağa gider ve yine şeklin bir noktasıdır. Şimdi şeklin en sağdaki noktasını alın. İki katlamadan sonra 4 cm daha sağdadır ve yine şeklin içindedir. Bu olamaz. Demek ki bir sayfadaki şeklin iki paralel simetri doğrusu olamaz.
+Hayır. İki doğrunun düşey olduğunu ve aralarında 2 cm bulunduğunu varsayın. Önce sol doğru boyunca, sonra sağ doğru boyunca katlayın. Şeklin her noktası 4 cm sağa gider ve yine şeklin bir noktasıdır. Şimdi şeklin en sağdaki noktasını alın. İki katlamadan sonra 4 cm daha sağdadır ve yine şeklin içindedir. Bu olamaz. Demek ki bir sayfadaki şeklin iki paralel simetri doğrusu olamaz.
 :::
 
 ::: hint exr:symm-one-line-turn

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Çokgen, yalnızca uçlarında buluşan düz kenarlardan oluşan, düzlemsel ve kapalı bir şekildir. Her köşede iki kenar buluşur. Köşe sayısı kenar sayısına eşittir (@prop:shp-sides-corners).
+- Çokgen, yalnızca uçlarında kesişen düz kenarlardan oluşan, düzlemsel ve kapalı bir şekildir. Her köşede iki kenar kesişir. Köşe sayısı kenar sayısına eşittir (@prop:shp-sides-corners).
 - 3 kenarlı çokgen üçgen, 4 kenarlı dörtgen, 5 kenarlı beşgen, 6 kenarlı altıgen, 8 kenarlı sekizgen adını alır.
 - Düzgün çokgenin bütün kenarları eşit, bütün açıları eşittir. Düzgün üçgenin, karenin, düzgün beşgenin, düzgün altıgenin ve düzgün sekizgenin her açısı sırasıyla $60^\circ$, $90^\circ$, $108^\circ$, $120^\circ$ ve $135^\circ$'dir.
 - Kenarlarına göre bir üçgen eşkenar üçgen (üç kenarı eşit), ikizkenar üçgen (en az iki kenarı eşit) ya da çeşitkenar üçgen (hiçbir kenarı eşit değil) olur. Her eşkenar üçgen ikizkenardır.

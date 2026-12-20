@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol, kitabın dönüm noktasını sınar: oranlar, birimli oranlar ve yüzde değişim hakkındaki her problemi bir tabloyla, bir çift sayı doğrusuyla ya da $y = kx$ denklemiyle çözebilirsiniz. Kontrolde 15 soru var, her bölümden bir ya da iki soru. Kitaptaki araçlardan istediğinizi kullanın, büyük sayılar için de hesap makinesi kullanın. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar @sec:ratio-test-answers içindedir ve her cevap, gerekirse yeniden okuyacağınız bölümü belirtir.
+Bu kontrol, kitabın dönüm noktasını sınar: oranlar, birimli oranlar ve yüzde değişim hakkındaki her problemi bir tabloyla, bir çift sayı doğrusuyla ya da $y = kx$ denklemiyle çözebilirsiniz. Kontrolde 15 soru var, her bölümden bir ya da iki soru. Kitaptaki araçlardan istediğinizi kullanın, büyük sayılar için de hesap makinesi kullanın. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar @sec:ratio-test-answers kısmındadır ve her cevap, gerekirse yeniden okuyacağınız bölümü belirtir.
 
 13 ya da daha fazla soruyu doğru yaparsanız sonraki kitaplara hazırsınız. Bir soruyu kaçırırsanız cevabın belirttiği bölümü okuyun ve o bölümün 2. düzeydeki alıştırmalarını yapın.
 

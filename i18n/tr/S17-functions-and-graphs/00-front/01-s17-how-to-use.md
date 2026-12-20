@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$y = x^2 - 4x + 3$ gibi bir formül aynı zamanda bir resimdir. S15'te bu tür resimleri nokta nokta çizdiniz ve bir denklemin köklerini, parabolün $x$ ekseniyle buluştuğu noktalardan okudunuz. Bu kitap, formül ile resmi arasındaki bağı iki yönde de işler hâle getirir. Formülü değiştirirsiniz ve resmin nasıl değiştiğini görürsünüz. Bir resme bakarsınız ve onun için bir formül yazarsınız.
+$y = x^2 - 4x + 3$ gibi bir formül aynı zamanda bir resimdir. S15'te bu tür resimleri nokta nokta çizdiniz ve bir denklemin köklerini, parabolün $x$ ekseniyle kesiştiği noktalardan okudunuz. Bu kitap, formül ile resmi arasındaki bağı iki yönde de işler hâle getirir. Formülü değiştirirsiniz ve resmin nasıl değiştiğini görürsünüz. Bir resme bakarsınız ve onun için bir formül yazarsınız.
 
 Kitabın ana konusu fonksiyondur: bir sayıyı alıp bir sayı veren kural. Bir fonksiyon ötelenebilir, uzatılabilir, yansıtılabilir, başka bir fonksiyonla birleştirilebilir ve bazen geriye doğru çalıştırılabilir. En çok polinomları ve polinomların bölümlerini inceleriz, çünkü onlarla ilgili her şeyi S15'teki cebirle hesaplayabiliriz.
 

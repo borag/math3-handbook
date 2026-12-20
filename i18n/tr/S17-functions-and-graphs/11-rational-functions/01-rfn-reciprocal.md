@@ -51,7 +51,7 @@ $x \ne 0$ için $f(x) = \frac1x$ olsun.
 4. $0 < |x| < \frac1M$ ise $|f(x)| = \frac{1}{|x|} > M$. $|x| > M$ ise $|f(x)| = \frac{1}{|x|} < \frac1M$.
 :::
 
-1. madde, $f$'nin kendisinin ters fonksiyonu olduğunu söyler (@prop:finv-self). Bu yüzden grafik, $y = x$ doğrusuna göre kendi ayna görüntüsüdür. 4. madde asıl olgudur. 0'ın yakınında değerler mutlak değerce büyüktür, 0'dan uzakta küçüktür. Grafik pozitif $y$ ekseni boyunca yukarı çıkar, negatif $y$ ekseni boyunca aşağı iner ve iki uçta da $x$ eksenine yaklaşır. Eksenlerin hiçbiriyle buluşmaz. Bu eğri bir hiperboldür ve iki parçasına kolları denir.
+1. madde, $f$'nin kendisinin ters fonksiyonu olduğunu söyler (@prop:finv-self). Bu yüzden grafik, $y = x$ doğrusuna göre kendi ayna görüntüsüdür. 4. madde asıl olgudur. 0'ın yakınında değerler mutlak değerce büyüktür, 0'dan uzakta küçüktür. Grafik pozitif $y$ ekseni boyunca yukarı çıkar, negatif $y$ ekseni boyunca aşağı iner ve iki uçta da $x$ eksenine yaklaşır. Eksenlerin hiçbiriyle kesişmez. Bu eğri bir hiperboldür ve iki parçasına kolları denir.
 
 $g(x) = \frac{1}{x^2}$ fonksiyonu 0'ın yakınında ve uzağında aynı biçimde davranır, yalnızca bir farkla. Çift ve pozitiftir, bu yüzden iki kolu da $x$ ekseninin üstündedir. @fig:rfn-reciprocal iki grafiği gösteriyor.
 
@@ -77,7 +77,7 @@ $$ f(x) = \frac ac - \frac{D}{c} \cdot \frac{1}{c\left(x + \frac dc\right)} = \f
 Bu, $A = -\frac{D}{c^2}$, $h = -\frac dc$ ve $k = \frac ac$ ile $A \cdot \frac{1}{x - h} + k$ biçimindedir ve ötelemeleri @thm:tr-combined verir. $D = 0$ ise ikinci terim 0'dır.
 :::
 
-$\left(-\frac dc, \frac ac\right)$ merkezi, $x = -\frac dc$ ve $y = \frac ac$ doğrularının buluştuğu noktadır. @thm:eo-centre gereği grafik bu noktaya göre simetriktir, çünkü $\frac{A}{t}$, $t$'ye göre tektir. @fig:rfn-moved içinde görüldüğü gibi grafik iki doğruya da yaklaşır.
+$\left(-\frac dc, \frac ac\right)$ merkezi, $x = -\frac dc$ ve $y = \frac ac$ doğrularının kesiştiği noktadır. @thm:eo-centre gereği grafik bu noktaya göre simetriktir, çünkü $\frac{A}{t}$, $t$'ye göre tektir. @fig:rfn-moved içinde görüldüğü gibi grafik iki doğruya da yaklaşır.
 
 ::: figure fig:rfn-moved {fig=s17-rfn-moved width=0.6}
 $y = \frac{3x - 1}{x - 2} = 3 + \frac{5}{x - 2}$ grafiği. Bu, $\frac1x$ grafiğinin 5 kat uzatılıp merkezi $(2, 3)$ olacak biçimde ötelenmiş hâlidir. Noktalı $x = 2$ ve $y = 3$ doğruları merkezde birbirini keser.

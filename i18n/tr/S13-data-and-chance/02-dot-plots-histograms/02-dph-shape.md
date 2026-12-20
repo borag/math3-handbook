@@ -27,7 +27,7 @@ Bunlar gündelik sözcüklerdir ve kesin değildir. İki kişi, iki noktanın bi
 Her $d$ sayısı için $c - d$ değerinin sıklığı $c + d$ değerinin sıklığına eşitse veri $c$ değerine göre **simetrik veri**dir. Nokta grafiğinin bir yanında uzun bir kuyruk varsa, diğer yanında yoksa veri **çarpık veri**dir. Uzun kuyruk büyük değerlerdeyse veri sağa çarpık, küçük değerlerdeyse sola çarpıktır.
 :::
 
-(a) resmindeki veri 5'e göre simetriktir. 4 değerinin sıklığı 4'tür, 6 değerinin de öyle. 3 ve 7 değerlerinin ikisinin de sıklığı 3'tür ve böyle sürer. Nokta grafiğini 5'ten geçen dikey bir doğru boyunca katlarsak her sütun, aynı yükseklikteki bir sütunun üzerine düşer.
+(a) resmindeki veri 5'e göre simetriktir. 4 değerinin sıklığı 4'tür, 6 değerinin de öyle. 3 ve 7 değerlerinin ikisinin de sıklığı 3'tür ve böyle sürer. Nokta grafiğini 5'ten geçen düşey bir doğru boyunca katlarsak her sütun, aynı yükseklikteki bir sütunun üzerine düşer.
 
 “Simetrik” sözcüğü kesindir ama gerçek veri nadiren tam simetriktir. İki yan hemen hemen birbirinin ayna görüntüsü ise “yaklaşık simetrik” deriz. “Çarpık” sözcüğü kesin değildir: gözün gördüğünü söyler.
 

@@ -17,7 +17,7 @@ Kitabın sonunda çocuk 100'e kadar her sayıyı sayabilir, okuyabilir, yazabili
 ## Birlikte nasıl okunur
 
 - Her seferinde bir kısım okuyun. Her gün yapılan kısa bir çalışma, haftada bir yapılan uzun bir çalışmadan daha çok yarar sağlar.
-- Gerçek nesneler kullanın. Bu yaşta tek başına resimler yetmez. Çocuk saydığı her nesneye dokunsun ve onu yerinden oynatsın. Elinizde bulunması gereken şeylerin listesi @sec:how-to-use içinde var.
+- Gerçek nesneler kullanın. Bu yaşta tek başına resimler yetmez. Çocuk saydığı her nesneye dokunsun ve onu yerinden oynatsın. Elinizde bulunması gereken şeylerin listesi @sec:how-to-use kısmında var.
 - “Doğru mu?” diye sormaktan çok “Nereden biliyorsun?” diye sorun. Bir sayımı açıklayan çocuk, yalnızca bir sayı söyleyen çocuktan daha çok öğrenir.
 - Çocuğun hata yapmasına ve hatayı bulmasına izin verin. Kitabın iki arkadaşı Lan ve Ben, sık yapılan hataları bilerek yapar. Çocuk hatayı bulur ve nasıl düzeltileceğini söyler.
 - “Kendinizi sınayın” sorularını birlikte yapın ve bölümün sonundaki cevaplara ancak denedikten sonra bakın.

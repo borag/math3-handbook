@@ -6,34 +6,34 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir sayfadaki iki doğru kesişebilir ya da yan yana uzanıp hiç buluşmayabilir. Bu kısımda iki özel doğru çiftinin adlarını ve bu doğruları nasıl çizeceğinizi öğreneceksiniz.
+Bir sayfadaki iki doğru kesişebilir ya da yan yana uzanıp hiç kesişmeyebilir. Bu kısımda iki özel doğru çiftinin adlarını ve bu doğruları nasıl çizeceğinizi öğreneceksiniz.
 
 ## Dik açıyla kesişen doğrular
 
-İki doğru kesiştiğinde, buluştukları noktanın çevresinde dört açı oluşturur. İki doğru dik açıyla kesişiyorsa bu doğrular **dik**tir. Bir sayfanın kenarları diktir. Bir yol tabelasındaki artı işaretinin çizgileri de diktir. Kareli kâğıtta yatay ve dikey giden çizgiler de öyledir.
+İki doğru kesiştiğinde, kesiştikleri noktanın çevresinde dört açı oluşturur. İki doğru dik açıyla kesişiyorsa bu doğrular **dik**tir. Bir sayfanın kenarları diktir. Bir yol tabelasındaki artı işaretinin çizgileri de diktir. Kareli kâğıtta yatay ve düşey giden çizgiler de öyledir.
 
 ::: proposition prop:pla-one-right-four (Bir dik açı dört dik açı verir)
 İki doğru kesiştiğinde dört açıdan biri dik açıysa, diğer üç açı da dik açıdır.
 :::
 
 ::: proof (Neden işe yarar)
-Kesişen iki doğru alın ve kesişim noktasının çevresindeki dört açıya sırayla 1, 2, 3 ve 4 deyin. 1. ve 2. açılar doğrulardan biri boyunca yan yana durur, bu yüzden birlikte bir doğru açı oluşturur. Doğru açı iki dik açıdır (@prop:pla-four-right). O hâlde 1. açı dik açıysa 2. açı doğru açının diğer yarısıdır ve o da dik açıdır. 2. ve 3. açılar öbür doğru boyunca yan yana durur, bu yüzden aynı biçimde 3. açı dik açıdır. Aynı biçimde 4. açı da dik açıdır.
+Kesişen iki doğru alın ve kesişme noktasının çevresindeki dört açıya sırayla 1, 2, 3 ve 4 deyin. 1. ve 2. açılar doğrulardan biri boyunca yan yana durur, bu yüzden birlikte bir doğru açı oluşturur. Doğru açı iki dik açıdır (@prop:pla-four-right). O hâlde 1. açı dik açıysa 2. açı doğru açının diğer yarısıdır ve o da dik açıdır. 2. ve 3. açılar öbür doğru boyunca yan yana durur, bu yüzden aynı biçimde 3. açı dik açıdır. Aynı biçimde 4. açı da dik açıdır.
 :::
 
 Bu yüzden iki doğrunun dik olup olmadığını denemek için dört açıdan birini denetleyicinizle kontrol edin.
 
-## Hiç buluşmayan doğrular
+## Hiç kesişmeyen doğrular
 
-Bir demir yolunun rayları yan yana uzanır. Hiç buluşmazlar ve aralarındaki uzaklık her yerde aynı kalır. Birbirine yaklaşsalardı tren raydan çıkardı. Düz bir sayfadaki iki doğru, ne kadar uzatırsak uzatalım hiç buluşmuyorsa **paralel**dir. Paralel doğrular arasındaki uzaklık, doğrular boyunca her yerde aynıdır. @fig:pla-meet-or-not farkı gösteriyor.
+Bir demir yolunun rayları yan yana uzanır. Hiç kesişmezler ve aralarındaki uzaklık her yerde aynı kalır. Birbirine yaklaşsalardı tren raydan çıkardı. Düz bir sayfadaki iki doğru, ne kadar uzatırsak uzatalım hiç buluşmuyorsa **paralel**dir. Paralel doğrular arasındaki uzaklık, doğrular boyunca her yerde aynıdır. @fig:pla-meet-or-not farkı gösteriyor.
 
 ::: figure fig:pla-meet-or-not {fig=s7-pla-meet-or-not width=0.9}
-Üç doğru çifti. Paralel doğrular arasındaki iki kesik çizgili aralık aynı uzunluktadır. Paralel olmayan doğrular, daha uzun çizdiğimizde buluşur.
+Üç doğru çifti. Paralel doğrular arasındaki iki kesik çizgili aralık aynı uzunluktadır. Paralel olmayan doğrular, daha uzun çizdiğimizde kesişir.
 :::
 
 Defter kâğıdındaki çizgiler paraleldir. Bir kapının üst kenarı ile alt kenarı da paraleldir. Uzun, düz bir yolun iki yanı da öyledir.
 
-::: pitfall pit:pla-not-meet-yet (Sayfada buluşmuyorlar)
-Lan birbirine değmeyen iki kısa doğru parçası çiziyor. “Bunlar paralel,” diyor. Ama @fig:pla-meet-or-not içindeki (c) resminde olduğu gibi daha uzun çizerseniz buluşurlar. Doğrular ancak ne kadar uzatırsak uzatalım hiç buluşmuyorsa paraleldir. Bu yüzden aralarındaki uzaklığa bakın. Bir yönde küçülüyorsa doğrular paralel değildir.
+::: pitfall pit:pla-not-meet-yet (Sayfada kesişmiyorlar)
+Lan birbirine değmeyen iki kısa doğru parçası çiziyor. “Bunlar paralel,” diyor. Ama @fig:pla-meet-or-not içindeki (c) resminde olduğu gibi daha uzun çizerseniz kesişirler. Doğrular ancak ne kadar uzatırsak uzatalım hiç kesişmiyorsa paraleldir. Bu yüzden aralarındaki uzaklığa bakın. Bir yönde küçülüyorsa doğrular paralel değildir.
 :::
 
 ## Gönye ile çizin
@@ -46,11 +46,11 @@ Paralel doğrular çizmek için @fig:pla-draw-parallel içindeki gibi cetveli ve
 Gönye, cetvel boyunca kesik çizgili yerden boyalı yere kayar. Uzun kenarı boyunca çizilen doğrular paraleldir.
 :::
 
-Gönye kayarken dönmez. Bu yüzden uzun kenarı iki yerde de aynı yönü gösterir ve iki doğru aynı yöne gider. Aynı yöne giden iki doğru birbirine yaklaşmaz, bu yüzden hiç buluşmaz.
+Gönye kayarken dönmez. Bu yüzden uzun kenarı iki yerde de aynı yönü gösterir ve iki doğru aynı yöne gider. Aynı yöne giden iki doğru birbirine yaklaşmaz, bu yüzden hiç kesişmez.
 
 ## Kareli kâğıttaki doğrular
 
-Kareli kâğıt paralel ve dik doğrularla doludur. Çizgileri yatay ve dikey gider, bu yüzden her yatay çizgi diğer her yatay çizgiye paraleldir ve her dikey çizgiye diktir. Eğik doğrular da paralel ya da dik olabilir. @fig:pla-grid-lines kareli kâğıt üzerinde altı doğruyu gösteriyor.
+Kareli kâğıt paralel ve dik doğrularla doludur. Çizgileri yatay ve düşey gider, bu yüzden her yatay çizgi diğer her yatay çizgiye paraleldir ve her düşey çizgiye diktir. Eğik doğrular da paralel ya da dik olabilir. @fig:pla-grid-lines kareli kâğıt üzerinde altı doğruyu gösteriyor.
 
 ::: figure fig:pla-grid-lines {fig=s7-pla-grid-lines width=0.8}
 Kareli kâğıt üzerinde a'dan f'ye altı doğru.

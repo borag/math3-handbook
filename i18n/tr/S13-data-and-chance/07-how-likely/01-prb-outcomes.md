@@ -12,7 +12,7 @@ Leo bir zar atıyor. Zar 1, 2, 3, 4, 5 ya da 6 gösterebilir, başka bir şey g�
 
 Rastgele deney, sonucunu önceden kestiremediğimiz bir eylemdir. Zar atmak, madenî para atmak ya da bir torbadan çekmek bunun örnekleridir. Olası her sonuç bir çıktıdır. Bir deneyi anlatmak için önce bütün çıktılarını sıralarız.
 
-- Bir madenî para atışının iki çıktısı vardır: tura (H) ve yazı (T). Harfler, resimlerdeki gibi İngilizce “heads” ve “tails” sözcüklerinden gelir.
+- Bir madenî para atışının iki çıktısı vardır: tura (T) ve yazı (Y).
 - Bir zar atışının altı çıktısı vardır: 1, 2, 3, 4, 5 ve 6.
 - Mai'nin torbasından bir çekilişin altı çıktısı vardır, her pul için bir tane. Pulları numaralandırırsak çıktılar kırmızı 1, kırmızı 2, kırmızı 3, mavi 1, mavi 2 ve yeşildir.
 

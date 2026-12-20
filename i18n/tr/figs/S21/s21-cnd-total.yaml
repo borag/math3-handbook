@@ -1,0 +1,8 @@
+# The labels of figs/S21/s21-cnd-total.py in Turkish.
+'machine 1': 'makine 1'
+'faulty: 0.010': 'kusurlu 0.010'
+'good': 'iyi'
+'machine 2': 'makine 2'
+'faulty: 0.009': 'kusurlu 0.009'
+'machine 3': 'makine 3'
+'faulty in all: 0.010 + 0.009 + 0.010 = 0.029': 'toplam kusur: 0.010 + 0.009 + 0.010 = 0.029'

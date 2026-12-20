@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kitabın sonuna geldiniz. Bu kontrol şimdi neler yapabildiğinizi gösterir. Bütün bölümlerden 15 soru içerir. Kurşun kalem, cetvel ve kâğıt kullanın, işinize yaradığında bir resim çizin. $\pi$ için 3.14 kullanın. Kontrol yaklaşık 45 dakika sürer. Cevaplar @sec:s7-answers içindedir ve her fikri öğreten bölüm de orada belirtilmiştir.
+Kitabın sonuna geldiniz. Bu kontrol şimdi neler yapabildiğinizi gösterir. Bütün bölümlerden 15 soru içerir. Kurşun kalem, cetvel ve kâğıt kullanın, işinize yaradığında bir resim çizin. $\pi$ için 3.14 kullanın. Kontrol yaklaşık 45 dakika sürer. Cevaplar @sec:s7-answers kısmındadır ve her fikri öğreten bölüm de orada belirtilmiştir.
 
 12 soru ya da daha fazlasını cevaplayabiliyorsanız sonraki kitaba hazırsınız. Bir soru zor geliyorsa bölümü yeniden okuyun, sonra soruyu yeniden deneyin.
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Tüccarlar, okullar onlara bir ad vermeden çok önce birimli oranları kullanıyordu. Pisalı Leonardo, 1202 tarihli *Liber Abaci* adlı kitabında mal fiyatlarına tam bir bölüm ayırır [@sigler2002, Bölüm 8]. Tipik bir problemde belirli miktardaki bir kumaşın belirli bir fiyata satıldığı söylenir ve başka bir miktarın fiyatı sorulur. Leonardo'nun yöntemi dördüncü bir sayıyı bulmak için bilinen üç sayıyı kullanır, bu yüzden ona üçlü kural denmiştir. Bu, @sec:unitary-method içindeki problemdir: bir alışverişin miktarı ve fiyatı ile ikinci alışverişin miktarı, ikinci alışverişin fiyatını verir.
+Tüccarlar, okullar onlara bir ad vermeden çok önce birimli oranları kullanıyordu. Pisalı Leonardo, 1202 tarihli *Liber Abaci* adlı kitabında mal fiyatlarına tam bir bölüm ayırır [@sigler2002, Bölüm 8]. Tipik bir problemde belirli miktardaki bir kumaşın belirli bir fiyata satıldığı söylenir ve başka bir miktarın fiyatı sorulur. Leonardo'nun yöntemi dördüncü bir sayıyı bulmak için bilinen üç sayıyı kullanır, bu yüzden ona üçlü kural denmiştir. Bu, @sec:unitary-method kısmındaki problemdir: bir alışverişin miktarı ve fiyatı ile ikinci alışverişin miktarı, ikinci alışverişin fiyatını verir.
 
 Yüzlerce yıl boyunca okul kitapları üçlü kuralı bir tarif olarak öğretti: ikinci ve üçüncü sayıyı çarpın ve birinciye bölün. Birçok öğrenci tarifi nedenini bilmeden kullandı ve sayıları sık sık yanlış yerlere koydu. Birime indirgeme yöntemi aynı cevabı, sözle söyleyebileceğiniz bir nedenle verir: önce 1 birimin miktarını bulun, sonra birçok birimin miktarını bulun.
 

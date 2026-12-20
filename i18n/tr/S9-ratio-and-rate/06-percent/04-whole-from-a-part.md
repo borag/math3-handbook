@@ -48,7 +48,7 @@ Leo bir kitabın %65'ini okudu ve okuyacağı 84 sayfa kaldı. Kitap kaç sayfa?
 Geriye kalan sayfalar kitabın $\%(100 - 65) = \%35$'idir. Yani %35, 84 sayfadır. %5, %35'in yedide biridir, yani $84 \div 7 = 12$ sayfa eder. Kitap %5'lik 20 adımdır, bu yüzden $20 \times 12 = 240$ sayfadır. Kontrol edin: 240'ın %65'i 156 eder ve $156 + 84 = 240$.
 :::
 
-@ex:pct-whole-2 içinde, hikâyedeki sayı, Leo'nun okuduğu sayfalara değil, geriye kalan sayfalara aittir. Geriye doğru çalışmadan önce her sayıyı kendi yüzdesiyle eşleştirin.
+@ex:pct-whole-2 örneğinde, hikâyedeki sayı, Leo'nun okuduğu sayfalara değil, geriye kalan sayfalara aittir. Geriye doğru çalışmadan önce her sayıyı kendi yüzdesiyle eşleştirin.
 
 ::: pitfall pit:pct-wrong-whole (Parçanın yüzdesini almayın)
 Öğrencilerin %30'u yürüyerek gidiyor ve yürüyerek giden 42 öğrenci var. Mai 42'nin %30'unu buluyor, yani 12.6'yı, ve bunu 42'ye ekliyor. Bu yanlıştır: 42 parçadır, bütün değildir, bu yüzden %30'unu alacağınız sayı değildir. Bütün bilinmiyor. Geriye doğru çalışın: %10'luk bir adım $42 \div 3 = 14$'tür ve bütün $10 \times 14 = 140$'tır. Bir kontrol işe yarar: yüzde 100'den küçükse bütün, parçadan büyük olmalıdır.

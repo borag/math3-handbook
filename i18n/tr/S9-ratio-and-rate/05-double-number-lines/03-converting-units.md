@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yol levhası, sonraki kasabanın 2.4 km uzakta olduğunu söylüyor. Bu kaç metre eder? Bir koşucu yarışı 2.4 saatte bitiriyor. Bu 2 saat 40 dakika mıdır? Çift sayı doğrusu her iki soruyu da yanıtlar, çünkü aynı niceliğin iki birimi sabit bir oran içindedir.
+Bir yol levhası, sonraki kasabanın 2.4 km uzakta olduğunu söylüyor. Bu kaç metre eder? Bir koşucu yarışı 2.4 saatte bitiriyor. Bu 2 saat 40 dakika mıdır? Çift sayı doğrusu her iki soruyu da cevaplar, çünkü aynı niceliğin iki birimi sabit bir oran içindedir.
 
 ## Dönüşüm çarpanı
 

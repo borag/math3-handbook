@@ -28,17 +28,17 @@ Ben otobüs bileti fiyatının noktalarını birleştirir: 1 bilet 3, 2 bilet 6 
 
 Kareli kâğıt, cetvel, kalem ve iki oyuncu gerekir.
 
-1. Her oyuncu, yatayda 0'dan 10'a, dikeyde 0'dan 20'ye kadar, dikeyde 2'şer adımla bir ızgara çizer.
-2. Birinci oyuncu, dikey çizgi üzerinde bir doğal sayıdan başlayan ve yatayda her 1 için birkaç tam kare yükselen bir doğru çizer. Kuralını söylemez. @fig:drw-game bu türden bir doğruyu gösteriyor.
+1. Her oyuncu, yatayda 0'dan 10'a, düşeyde 0'dan 20'ye kadar, düşeyde 2'şer adımla bir ızgara çizer.
+2. Birinci oyuncu, düşey çizgi üzerinde bir doğal sayıdan başlayan ve yatayda her 1 için birkaç tam kare yükselen bir doğru çizer. Kuralını söylemez. @fig:drw-game bu türden bir doğruyu gösteriyor.
 3. İkinci oyuncu doğrunun kuralını “$\times d$, sonra $+ c$” biçiminde söylemelidir. Bir nokta isteyebilir: “4 için çıktı nedir?”
 4. Kuralı doğrunun iki noktasında deneyin. Uyuyorsa turu o kazanır. Sonra yer değiştirin.
 
 ::: figure fig:drw-game {fig=s8-drw-game width=0.8}
-“Doğrumun kuralı” oyunundan bir tur. Doğru, dikey çizgiyi 3'te keser ve tahmin eden oyuncu 4 için çıktıyı sordu: 15. Kural nedir?
+“Doğrumun kuralı” oyunundan bir tur. Doğru, düşey çizgiyi 3'te keser ve tahmin eden oyuncu 4 için çıktıyı sordu: 15. Kural nedir?
 :::
 
 ::: check chk:drw-join
 1. Birleştirilir mi, birleştirilmez mi? (a) 1, 2 ya da 3 sinema biletinin fiyatı. (b) Dakikada 10 litre dolan bir küvetteki su. (c) 1, 2 ya da 3 köpeğin bacak sayısı.
-2. @ex:drw-candle içindeki mum kaç saat sonra 12 cm boyunda olur? Ne zaman tamamen yanıp biter?
+2. @ex:drw-candle örneğindeki mum kaç saat sonra 12 cm boyunda olur? Ne zaman tamamen yanıp biter?
 3. @fig:drw-game içindeki turda kural nedir?
 :::

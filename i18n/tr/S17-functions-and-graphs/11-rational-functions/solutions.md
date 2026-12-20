@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:rfn-horizontal
 1. $y = 2$; $y = 0$; yok.
-2. $f(x) = 1 + \frac{3x - 1}{x^2 + 1}$. Grafik $y = 1$ doğrusuyla $x = \frac13$'te buluşur ve büyük pozitif $x$ için doğrunun üstündedir.
+2. $f(x) = 1 + \frac{3x - 1}{x^2 + 1}$. Grafik $y = 1$ doğrusuyla $x = \frac13$'te kesişir ve büyük pozitif $x$ için doğrunun üstündedir.
 3. $\frac{600}{t + 20} \le 1$ eşitsizliği ancak ve ancak $t \ge 580$ dakika ise sağlanır.
 :::
 
@@ -67,7 +67,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rfn-intercepts
-$f(x) = \frac{(x - 3)(x + 2)}{(x - 1)(x + 1)}$. $x$-kesişimleri 3 ve $-2$'dir ve $f(0) = 6$. Düşey asimptotlar $x = \pm 1$, yatay asimptot $y = 1$'dir. $f(x) = 1 - \frac{x + 5}{x^2 - 1}$ olduğundan grafik $y = 1$ doğrusuyla $(-5, 1)$ noktasında buluşur.
+$f(x) = \frac{(x - 3)(x + 2)}{(x - 1)(x + 1)}$. $x$-kesişimleri 3 ve $-2$'dir ve $f(0) = 6$. Düşey asimptotlar $x = \pm 1$, yatay asimptot $y = 1$'dir. $f(x) = 1 - \frac{x + 5}{x^2 - 1}$ olduğundan grafik $y = 1$ doğrusuyla $(-5, 1)$ noktasında kesişir.
 :::
 
 ::: solution exr:rfn-sketch-hole
@@ -103,7 +103,7 @@ $x \ne \pm 2$ için $f(x) = \frac{(x + 2)(x - 1)}{(x - 2)(x + 2)} = 1 + \frac{1}
 :::
 
 ::: solution exr:rfn-cross
-(a) $f(x) = 1 + \frac{4x - 4}{x^2 + 4}$: asimptot $y = 1$'dir ve grafik onunla $(1, 1)$ noktasında buluşur.
+(a) $f(x) = 1 + \frac{4x - 4}{x^2 + 4}$: asimptot $y = 1$'dir ve grafik onunla $(1, 1)$ noktasında kesişir.
 
 (b) $f(x) = y$ denklemi $(y - 1)x^2 - 4x + 4y = 0$ olur. $y = 1$ için $x = 1$. $y \ne 1$ için, $16 - 16y(y - 1) \ge 0$, yani $y^2 - y - 1 \le 0$ olduğunda çözüm vardır. Görüntü kümesi $\left[\frac{1 - \sqrt5}{2}, \frac{1 + \sqrt5}{2}\right]$'dir.
 
@@ -143,9 +143,9 @@ $x \ne \pm 2$ için $f(x) = \frac{(x + 2)(x - 1)}{(x - 2)(x + 2)} = 1 + \frac{1}
 :::
 
 ::: solution exr:rfn-meet-count
-İpucu. $f = c + \frac rq$ yazın, tıpkı @prop:rfn-side içindeki gibi. Grafik $y = c$ doğrusuyla yalnızca $r$'nin köklerinde buluşur ve $r$ ya 0'dır ya da derecesi $n$'den küçüktür. $r = 0$ ise $f$, $c$ sabitidir. Değilse @thm:rft-at-most-n en çok $n - 1$ kök verir. Örnek: $f(x) = \frac{x^3 + x^2 - 1}{x^3} = 1 + \frac{x^2 - 1}{x^3}$ fonksiyonu $y = 1$ doğrusuyla yalnızca $x = \pm 1$'de buluşur.
+İpucu. $f = c + \frac rq$ yazın, tıpkı @prop:rfn-side içindeki gibi. Grafik $y = c$ doğrusuyla yalnızca $r$'nin köklerinde kesişir ve $r$ ya 0'dır ya da derecesi $n$'den küçüktür. $r = 0$ ise $f$, $c$ sabitidir. Değilse @thm:rft-at-most-n en çok $n - 1$ kök verir. Örnek: $f(x) = \frac{x^3 + x^2 - 1}{x^3} = 1 + \frac{x^2 - 1}{x^3}$ fonksiyonu $y = 1$ doğrusuyla yalnızca $x = \pm 1$'de kesişir.
 :::
 
 ::: solution exr:rfn-hobbes
-İpucu. (a) $\frac1x$ hiçbir zaman 0 olmaz ve grafikte $x = 0$ olan bir nokta yoktur. $x > 0$ için $\frac1x$ azalır, bu yüzden $x$ büyüdükçe fark küçülür. (b) Grafik $y = 2$ doğrusuyla $(2, 2)$ noktasında buluşur (@ex:rfn-cross), yani grafik asimptota değer; bu Hobbes'a ters düşer. (c) @prop:rfn-unique-line ve bölme gereği $f(x) - (mx + c) = \frac{r(x)}{q(x)}$. $r \ne 0$ ise sonlu sayıda kökü vardır; hepsinden büyük bir $M$ alın. (d) Kitabın tanımı buluşma noktalarına izin verir ve yalnızca uzakta küçük farklar ister. Bu, Kısım 3 ve 4'teki teoremleri yazıldığı gibi doğru kılar.
+İpucu. (a) $\frac1x$ hiçbir zaman 0 olmaz ve grafikte $x = 0$ olan bir nokta yoktur. $x > 0$ için $\frac1x$ azalır, bu yüzden $x$ büyüdükçe fark küçülür. (b) Grafik $y = 2$ doğrusuyla $(2, 2)$ noktasında kesişir (@ex:rfn-cross), yani grafik asimptota değer; bu Hobbes'a ters düşer. (c) @prop:rfn-unique-line ve bölme gereği $f(x) - (mx + c) = \frac{r(x)}{q(x)}$. $r \ne 0$ ise sonlu sayıda kökü vardır; hepsinden büyük bir $M$ alın. (d) Kitabın tanımı kesişme noktalarına izin verir ve yalnızca uzakta küçük farklar ister. Bu, Kısım 3 ve 4'teki teoremleri yazıldığı gibi doğru kılar.
 :::

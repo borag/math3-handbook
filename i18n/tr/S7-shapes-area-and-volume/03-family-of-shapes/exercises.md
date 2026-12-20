@@ -75,5 +75,5 @@ ABCD deltoitinde AB, AD'ye ve CB, CD'ye eşittir. B köşesindeki açının D k�
 - Lan'ın uçurtmasının neden eşkenar dörtgen olmadığını ve her eşkenar dörtgenin neden bir deltoit olduğunu bir yetişkine anlatın.
 - Bir eşkenar üçgenin neden hiçbir zaman dik açısı olmaz?
 - Evde ya da sokakta üç çokgen bulun. Her birini kenarlarına göre adlandırın ve düzgün olup olmadığını söyleyin.
-- Bazı kitaplar bir yamuğun tam olarak bir çift paralel kenarı olduğunu söyler. Bu anlamı kullanırsanız soy ağacında ne değişir?
+- Bazı kitaplar bir yamuğun tek bir çift paralel kenarı olduğunu söyler. Bu anlamı kullanırsanız soy ağacında ne değişir?
 - Köşesi üzerinde duran bir kareyi eşkenar dörtgenden nasıl ayırt edeceğinizi birine açıklayın.

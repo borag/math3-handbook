@@ -15,13 +15,13 @@ $x^3 - 4x = 0$ denklemini çözün.
 
 Ortak çarpan $x$'tir ve geriye kalan iki kare farkıdır:
 $$ x^3 - 4x = x(x^2 - 4) = x(x - 2)(x + 2). $$
-@cor:zp-three-factors gereği $x = 0$ ya da $x - 2 = 0$ ya da $x + 2 = 0$ olur. Demek ki kökler $-2$, 0 ve 2'dir. @fig:zp-cubic içinde bu kökler, grafiğin $x$ ekseniyle buluştuğu üç nokta olarak görünür.
+@cor:zp-three-factors gereği $x = 0$ ya da $x - 2 = 0$ ya da $x + 2 = 0$ olur. Demek ki kökler $-2$, 0 ve 2'dir. @fig:zp-cubic içinde bu kökler, grafiğin $x$ ekseniyle kesiştiği üç nokta olarak görünür.
 
 Başta $x$'e bölen bir öğrenci $x^2 = 4$ bulur ve 0 kökünü kaybeder. Bu, @pit:zp-divide içindeki hatadır.
 :::
 
 ::: figure fig:zp-cubic {fig=s15-zp-cubic width=0.5}
-$y = x^3 - 4x$ grafiği, $x$ ekseniyle $-2$, 0 ve 2 olan üç kökte buluşur.
+$y = x^3 - 4x$ grafiği, $x$ ekseniyle $-2$, 0 ve 2 olan üç kökte kesişir.
 :::
 
 ::: example ex:zp-grouping
@@ -70,7 +70,7 @@ $x^2$'nin katsayısı $a \ne 0$ olduğundan denklem ikinci derecedendir.
 :::
 
 ::: figure fig:zp-given-roots {fig=s15-zp-given-roots width=0.5}
-$a = 1$ (düz çizgi), $a = \frac{1}{2}$ (kesik çizgi) ve $a = -1$ (açık renk) için $y = a(x - 1)(x - 4)$ grafikleri. Hepsi $x$ ekseniyle aynı iki kökte, 1 ve 4'te buluşur.
+$a = 1$ (düz çizgi), $a = \frac{1}{2}$ (kesik çizgi) ve $a = -1$ (açık renk) için $y = a(x - 1)(x - 4)$ grafikleri. Hepsi $x$ ekseniyle aynı iki kökte, 1 ve 4'te kesişir.
 :::
 
 ::: example ex:zp-from-roots
@@ -85,7 +85,7 @@ $r = s = 7$ alın: $(x - 7)^2 = 0$ denkleminin, yani $x^2 - 14x + 49 = 0$ denkle
 
 @prop:zp-given-roots içindeki standart biçim bir örüntü gösterir. $a = 1$ olduğunda $x$'in katsayısı köklerin toplamının ters işaretlisidir ve sabit terim köklerin çarpımıdır. Yukarıdaki örnekte $-(2 + (-5)) = 3$ ve $2 \cdot (-5) = -10$ olur. Bölüm 11, bu örüntüyü her ikinci dereceden denklem için inceler (@thm:vieta-factor).
 
-Önerme ayrıca, kökleri verilen bir denklemin tek olmadığını da gösterir: sıfırdan farklı her $a$ bir denklem verir. @fig:zp-given-roots içinde eğriler farklıdır ama $x$ ekseniyle aynı iki noktada buluşur. S17'de aynı fikir, herhangi bir $n$ derecesi için verilen $n$ kökten polinomlar kurar ve böyle bir polinomun en çok $n$ kökü olduğunu gösterir.
+Önerme ayrıca, kökleri verilen bir denklemin tek olmadığını da gösterir: sıfırdan farklı her $a$ bir denklem verir. @fig:zp-given-roots içinde eğriler farklıdır ama $x$ ekseniyle aynı iki noktada kesişir. S17'de aynı fikir, herhangi bir $n$ derecesi için verilen $n$ kökten polinomlar kurar ve böyle bir polinomun en çok $n$ kökü olduğunu gösterir.
 
 ::: pitfall pit:zp-sign-of-root (Çarpandaki işaret)
 $r$ kökü, eksi işaretli $x - r$ çarpanını verir. Yani $-5$ kökü $x - (-5) = x + 5$ çarpanını verir, $x - 5$ değil. Kökü çarpanda yerine koyarak kontrol edin: sonuç 0 olmalıdır.

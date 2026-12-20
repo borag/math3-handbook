@@ -20,8 +20,8 @@ Sözcükler Latinceden gelir. “Numerator”, yani pay, “sayan” demektir, �
 
 ## Buradan nereye
 
-Bölüm 2'de kesirleri sayı doğrusuna yerleştireceksiniz. Orada bir kesir, tıpkı doğal sayılar gibi bir noktadır. Bölüm 3'te, farklı sayılarla yazılmış iki kesrin aynı miktarı gösterebildiğini göreceksiniz, örneğin $\frac{2}{4}$ ve $\frac{1}{2}$. Bölüm 4'te kesirleri karşılaştıracaksınız ve eşit parça sayısı arttıkça parçaların küçüldüğü kuralını yeniden kullanacaksınız. Bölüm 8'de, 12'nin $\frac{1}{4}$'i gibi, bir sayının kesir kadarını, @sec:parts-of-a-set içindeki eşit gruplarla bulacaksınız.
+Bölüm 2'de kesirleri sayı doğrusuna yerleştireceksiniz. Orada bir kesir, tıpkı doğal sayılar gibi bir noktadır. Bölüm 3'te, farklı sayılarla yazılmış iki kesrin aynı miktarı gösterebildiğini göreceksiniz, örneğin $\frac{2}{4}$ ve $\frac{1}{2}$. Bölüm 4'te kesirleri karşılaştıracaksınız ve eşit parça sayısı arttıkça parçaların küçüldüğü kuralını yeniden kullanacaksınız. Bölüm 8'de, 12'nin $\frac{1}{4}$'i gibi, bir sayının kesir kadarını, @sec:parts-of-a-set kısmındaki eşit gruplarla bulacaksınız.
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Kesirlerin eşit parçalar olarak ve sayı doğrusu üzerindeki noktalar olarak yetişkinlere açık bir anlatımı [@wu2011] kaynağının 2. kısmındadır. Kâğıt şeritlerle, alan resimleriyle ve kümelerle ders fikirleri ile çocukların sık yaptığı hatalar [@vandewalle2019] kaynağında Bölüm 15'tedir. Doğal sayıların kurallarının çocukları kesirlerde neden yanılttığı, örneğin “8, 6'dan büyüktür, o hâlde sekizde bir altıda birden büyüktür” düşüncesi, [@ni2005] kaynağının konusudur.
+Kesirlerin eşit parçalar olarak ve sayı doğrusu üzerindeki noktalar olarak yetişkinlere açık bir anlatımı [@wu2011] kaynağında Kısım 2'dedir. Kâğıt şeritlerle, alan resimleriyle ve kümelerle ders fikirleri ile çocukların sık yaptığı hatalar [@vandewalle2019] kaynağında Bölüm 15'tedir. Doğal sayıların kurallarının çocukları kesirlerde neden yanılttığı, örneğin “8, 6'dan büyüktür, o hâlde sekizde bir altıda birden büyüktür” düşüncesi, [@ni2005] kaynağının konusudur.

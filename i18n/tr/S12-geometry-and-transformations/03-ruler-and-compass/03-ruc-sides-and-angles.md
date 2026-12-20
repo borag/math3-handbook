@@ -17,11 +17,11 @@ Köşesi $O$ olan bir açınız ve bir $P$ noktasından başlayan bir ışının
 :::
 
 ::: example ex:ruc-copy-angle (Bir açıyı kopyalayın)
-Adım 1. Merkezi $O$ olan ve verilen açının iki kolunu da kesen bir yay çizin. Kesişim noktalarına $A$ ve $B$ deyin.
+Adım 1. Merkezi $O$ olan ve verilen açının iki kolunu da kesen bir yay çizin. Kesişme noktalarına $A$ ve $B$ deyin.
 
-Adım 2. Açıklığı koruyun. Aynı yayı merkezi $P$ olacak şekilde, ışını kesecek biçimde çizin. Kesişim noktasına $A'$ deyin.
+Adım 2. Açıklığı koruyun. Aynı yayı merkezi $P$ olacak şekilde, ışını kesecek biçimde çizin. Kesişme noktasına $A'$ deyin.
 
-Adım 3. Pergeli $AB$ uzunluğuna açın. Pergelin ucunu $A'$ üzerine koyun ve Adım 2'deki yayı kesin. Kesişim noktasına $B'$ deyin.
+Adım 3. Pergeli $AB$ uzunluğuna açın. Pergelin ucunu $A'$ üzerine koyun ve Adım 2'deki yayı kesin. Kesişme noktasına $B'$ deyin.
 
 Adım 4. $P$'den çıkıp $B'$ noktasından geçen ışını çizin. $A'PB'$ açısı kopyadır.
 :::
@@ -36,7 +36,7 @@ Bu neden işe yarar? $OAB$ ve $PA'B'$ üçgenlerine bakın. $OA$, $OB$, $PA'$ ve
 
 ## İki kenar ve aralarındaki açı
 
-Bir üçgenin iki kenarını ve bu kenarların buluştuğu açıyı bildiğinizi düşünün. Örneğin $AB = 5$ cm, $AC = 4$ cm ve $A$'daki açı $50^\circ$ olsun. $A$'daki açı verilen iki kenarın arasındadır. @fig:ruc-sas-asa (a) üçgeni gösteriyor.
+Bir üçgenin iki kenarını ve bu kenarların kesiştiği köşedeki açıyı bildiğinizi düşünün. Örneğin $AB = 5$ cm, $AC = 4$ cm ve $A$'daki açı $50^\circ$ olsun. $A$'daki açı verilen iki kenarın arasındadır. @fig:ruc-sas-asa (a) üçgeni gösteriyor.
 
 ::: figure fig:ruc-sas-asa {fig=s12-ruc-sas-asa width=0.95}
 (a) 5 cm ve 4 cm uzunluğunda iki kenar ve aralarında 50 derecelik açı. (b) 6 cm uzunluğunda bir kenar ve uçlarında 40 ve 70 derecelik açılar. Her durumda tek bir üçgen vardır.
@@ -58,7 +58,7 @@ Her adımın tek bir sonucu vardır; yalnızca açıyı $AB$'nin hangi tarafına
 
 Şimdi bir kenarı ve iki ucundaki açıları bildiğinizi düşünün. Örneğin $AB = 6$ cm, $A$'daki açı $40^\circ$ ve $B$'deki açı $70^\circ$ olsun. $AB$'yi çizin. $A$'da $40^\circ$'lik açıyı, $B$'de $70^\circ$'lik açıyı, ikisi de $AB$'nin aynı tarafında olacak şekilde kopyalayın. İki yeni kol, @fig:ruc-sas-asa (b)'deki gibi $C$ noktasında kesişir.
 
-Kollar yalnızca iki açının toplamı $180^\circ$'den küçükse kesişir. Bölüm 2'ye göre üçüncü açı $180^\circ - 40^\circ - 70^\circ = 70^\circ$'dir. Verilen iki açının toplamı $180^\circ$ ya da daha fazlaysa kollar o tarafta buluşmaz ve üçgen yoktur.
+Kollar yalnızca iki açının toplamı $180^\circ$'den küçükse kesişir. Bölüm 2'ye göre üçüncü açı $180^\circ - 40^\circ - 70^\circ = 70^\circ$'dir. Verilen iki açının toplamı $180^\circ$ ya da daha fazlaysa kollar o tarafta kesişmez ve üçgen yoktur.
 
 ::: example ex:ruc-asa (Bir kenar ve iki açı)
 $AB = 6$ cm, $A$'da $40^\circ$ ve $B$'de $70^\circ$ açısı olan bir üçgen çizin. $AC$'yi ölçün.
@@ -70,7 +70,7 @@ Kollar $C$ noktasında kesişir. $B$ ve $C$'deki açıların ikisi de $70^\circ$
 
 Son durum, iki kenar ve bir açı durumuna benzer ama farklı davranır. $A$'daki açı $30^\circ$, $AB = 6$ cm olsun ve $BC$ verilmiş bir uzunlukta olsun. $A$'daki açı, $AB$ ve $BC$ kenarlarının arasında değildir.
 
-$A$'da $30^\circ$'lik açıyı çizin ve $AB = 6$ cm uzunluğunu bir kola ayırın. $C$ noktası öbür kolun üzerinde olmalı ve $B$'ye uzaklığı verilen uzunluk olmalıdır. Yani $C$, öbür kolun $B$ merkezli bir çemberle kesişim noktasıdır. @fig:ruc-ssa neler olabileceğini gösteriyor.
+$A$'da $30^\circ$'lik açıyı çizin ve $AB = 6$ cm uzunluğunu bir kola ayırın. $C$ noktası öbür kolun üzerinde olmalı ve $B$'ye uzaklığı verilen uzunluk olmalıdır. Yani $C$, öbür kolun $B$ merkezli bir çemberle kesişme noktasıdır. @fig:ruc-ssa neler olabileceğini gösteriyor.
 
 ::: figure fig:ruc-ssa {fig=s12-ruc-ssa width=0.95}
 A'daki açı 30 derece ve AB = 6 cm. (a) BC = 4 cm iken B merkezli çember kolu C ve C' noktalarında iki kez keser. (b) BC = 3 cm iken kola bir kez, dik açıyla değer. (c) BC = 2 cm iken kola ulaşmaz.

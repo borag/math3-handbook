@@ -20,7 +20,7 @@ Demek ki $x^2 - 9 = (x + 3)(x - 3)$ olduğu için $2x\left(x^2 - 9\right)$ tamam
 
 @fig:fac-plan ile gösterilen plan, bu bölümün yöntemlerini bir sıraya koyar.
 
-1. Bütün terimlerin en büyük ortak çarpanını dışarı alın. Baş katsayı negatifse negatif bir çarpanı dışarı alın.
+1. Bütün terimlerin en büyük ortak bölenini dışarı alın. Baş katsayı negatifse negatif bir çarpanı dışarı alın.
 2. Parantezdeki terimleri sayın. İki terim: iki kare farkını ve iki küp toplamını ya da farkını deneyin. Üç terim: önce tam kareyi, sonra toplam ve çarpım kuralını ya da orta terimi ayırmayı deneyin. Dört terim: gruplandırmayı deneyin.
 3. Her yeni çarpana yeniden bakın ve onun için 2. adıma dönün.
 4. Açarak kontrol edin.

@@ -75,7 +75,7 @@ $y = x^3 - 6x^2 + 9x - 4$ kübiği $(2, -2)$ noktasına göre simetriktir. $(0, 
 :::
 
 ::: example ex:eo-fraction-centre
-Bölüm 2'de $\frac{x + 1}{x - 2} = 1 + \frac{3}{x - 2}$ yazmıştık. $m = 2$ ve $c = 1$ ile $g(t) = \frac{3}{t}$ fonksiyonu tektir. Demek ki $\frac{x + 1}{x - 2}$ grafiği $(2, 1)$ noktasına göre simetriktir. Bu nokta grafiğin üzerinde değildir: grafiğin yaklaştığı $x = 2$ ve $y = 1$ doğrularının buluşma noktasıdır.
+Bölüm 2'de $\frac{x + 1}{x - 2} = 1 + \frac{3}{x - 2}$ yazmıştık. $m = 2$ ve $c = 1$ ile $g(t) = \frac{3}{t}$ fonksiyonu tektir. Demek ki $\frac{x + 1}{x - 2}$ grafiği $(2, 1)$ noktasına göre simetriktir. Bu nokta grafiğin üzerinde değildir: grafiğin yaklaştığı $x = 2$ ve $y = 1$ doğrularının kesişme noktasıdır.
 :::
 
 ::: pitfall pit:eo-centre-on-graph (Merkezin grafik üzerinde olması gerekmez)

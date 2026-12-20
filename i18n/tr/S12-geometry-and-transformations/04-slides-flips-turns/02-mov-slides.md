@@ -69,7 +69,7 @@ $(a, b)$ ile öteleme ve ardından $(c, d)$ ile öteleme, $(a + c, \; b + d)$ il
 :::
 
 ::: pitfall pit:mov-slide-order (Önce sağa, sonra yukarı)
-Bir öğrenci $(2, 5)$ noktasını $(3, -2)$ ile öteliyor ve $(0, 8)$ yazıyor. Öğrenci ikinci koordinata $3$, birinci koordinata $-2$ eklemiş. Ötelemenin birinci sayısı $x$ ile, yani yatay yönle; ikinci sayısı $y$ ile, yani dikey yönle ilgilidir. Görüntü $(2 + 3, \; 5 - 2) = (5, 3)$ noktasıdır.
+Bir öğrenci $(2, 5)$ noktasını $(3, -2)$ ile öteliyor ve $(0, 8)$ yazıyor. Öğrenci ikinci koordinata $3$, birinci koordinata $-2$ eklemiş. Ötelemenin birinci sayısı $x$ ile, yani yatay yönle; ikinci sayısı $y$ ile, yani düşey yönle ilgilidir. Görüntü $(2 + 3, \; 5 - 2) = (5, 3)$ noktasıdır.
 :::
 
 ::: check chk:mov-slides

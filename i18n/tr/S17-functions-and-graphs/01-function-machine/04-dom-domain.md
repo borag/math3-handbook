@@ -67,7 +67,7 @@ Bu düzeyde bir formülde iki şey ters gidebilir. Bir payda 0 olabilir ve bir k
 :::
 
 ::: figure fig:dom-natural {fig=s17-dom-natural width=1}
-(a) $y = \sqrt{3 - x}$ grafiği $(3, 0)$ noktasında biter. Grafiğin $x$ eksenindeki gölgesi, yani en geniş tanım kümesi $(-\infty, 3]$ işaretlenmiştir. (b) $y = \frac{1}{x - 2}$ grafiğinin iki parçası vardır. $x = 2$ düşey doğrusu grafikle buluşmaz ve en geniş tanım kümesinde 2'de bir boşluk vardır.
+(a) $y = \sqrt{3 - x}$ grafiği $(3, 0)$ noktasında biter. Grafiğin $x$ eksenindeki gölgesi, yani en geniş tanım kümesi $(-\infty, 3]$ işaretlenmiştir. (b) $y = \frac{1}{x - 2}$ grafiğinin iki parçası vardır. $x = 2$ düşey doğrusu grafikle kesişmez ve en geniş tanım kümesinde 2'de bir boşluk vardır.
 :::
 
 ## İki çarpanın çarpımı

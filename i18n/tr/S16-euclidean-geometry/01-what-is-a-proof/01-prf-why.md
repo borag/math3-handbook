@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölümün girişinde bir örüntü verilmişti: 1, 2, 4, 8, 16. Her sayı kendinden öncekinin iki katıdır ve 6 nokta için 32 bölge tahmini güvenli görünür. @fig:prf-six-points içindeki resimde 6 noktalı iki çizim var.
 
 ::: figure fig:prf-six-points {fig=s16-prf-six-points width=0.68}
-Çember üzerinde altı nokta. (a) Genel konumdaki noktalar 31 bölge verir. (b) Düzgün altıgenin köşelerinde üç doğru merkezde buluşur ve yalnızca 30 bölge vardır.
+Çember üzerinde altı nokta. (a) Genel konumdaki noktalar 31 bölge verir. (b) Düzgün altıgenin köşelerinde üç doğru merkezde kesişir ve yalnızca 30 bölge vardır.
 :::
 
 (a) çiziminde hiçbir üç doğru bir noktadan geçmez ve 31 bölge vardır. (b) çiziminde üç uzun doğru merkezden geçer ve ortadaki küçük bir bölge kaybolur: 30 bölge. İki çizim de 32 vermez. Genel konumdaki 7 nokta için 57 bölge vardır, bu da 64'ten çok uzaktır. Gerçek kural @exr:prf-regions-formula alıştırmasında bulunur.

@@ -23,11 +23,11 @@ Bir müze bileti 8 avro. Bir sınıf biletler için 96 avro ödüyor. Sınıf ka
 :::
 
 ::: exercise exr:wor-consecutive-1 {level=1}
-Ardışık üç tam sayının toplamı 51'dir. Bu sayıları bulun.
+Ardışık üç doğal sayının toplamı 51'dir. Bu sayıları bulun.
 :::
 
 ::: exercise exr:wor-rect-1 {level=1}
-Bir dikdörtgenin uzunluğu genişliğinin iki katıdır ve çevresi 36 cm'dir. Bir taslak çizin, bir denklem yazın ve genişlikle uzunluğu bulun.
+Bir dikdörtgenin uzunluğu genişliğinin iki katıdır ve çevresi 36 cm'dir. Kabaca bir resim çizin, bir denklem yazın ve genişlikle uzunluğu bulun.
 :::
 
 ::: exercise exr:wor-speed-1 {level=1}

@@ -22,7 +22,7 @@ Bir şeklin karelerini taşıyarak yeni bir şekil yaparsanız ve hiçbir kare e
 Alan, karelerin sayısıdır. Kareleri taşıdığınızda kaç tane olduklarını değiştirmezsiniz. Bu yüzden sayı da alan da aynı kalır.
 :::
 
-::: example ex:csq-cut (Kesin ve taşıyın)
+::: example ex:csq-cut (Kesip taşıyın)
 6'şar kareden oluşan 2 satırlık bir şeridin alanı 12 karedir. Onu 3'er karelik 2 satırdan oluşan iki parçaya kesin ve bir parçayı ötekinin üstüne koyun. Yeni şekil 3'er kareden oluşan 4 satırdır ve alanı yine 12 karedir.
 :::
 

@@ -105,7 +105,7 @@ Uzunluk boyunca $60 \div 20 = 3$ kutu sığar. Genişlik boyunca $40 \div 10 = 4
 :::
 
 ::: hint exr:cubv-grow
-Yeni kutuyu @prop:cubv-double içindeki gibi $2l \times 2w \times 2h$ diye yazın. 2 çarpanlarını sayın.
+Yeni kutuyu @prop:cubv-double önermesindeki gibi $2l \times 2w \times 2h$ diye yazın. 2 çarpanlarını sayın.
 :::
 
 ::: hint exr:cubv-crate

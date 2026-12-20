@@ -136,7 +136,7 @@ $n^2 + 6n + 20 = (n + 3)^2 + 11$. Bu, $m \ge 0$ olmak üzere $m^2$ ise $\left(m 
 :::
 
 ::: hint exr:cs-cubic
-(b) $(y - 2)^3 + 6(y - 2)^2 + 9(y - 2) + 1 = y^3 - 3y - 1$. (c) $(y + s)^3 + b(y + s)^2 + \dots$ ifadesinde $y^2$'li terim $(3s + b)y^2$'dir, bu yüzden $s = -\frac{b}{3}$. Tam kareye tamamlama, $x^2 + bx + c$ ifadesindeki $x$'li terimi yok etmek için $-\frac{b}{2}$ kaydırmasını kullanır.
+(b) $(y - 2)^3 + 6(y - 2)^2 + 9(y - 2) + 1 = y^3 - 3y - 1$. (c) $(y + s)^3 + b(y + s)^2 + \dots$ ifadesinde $y^2$'li terim $(3s + b)y^2$'dir, bu yüzden $s = -\frac{b}{3}$. Tam kareye tamamlama, $x^2 + bx + c$ ifadesindeki $x$'li terimi yok etmek için $-\frac{b}{2}$ ötelemesini kullanır.
 :::
 
 ::: hint exr:cs-least-two

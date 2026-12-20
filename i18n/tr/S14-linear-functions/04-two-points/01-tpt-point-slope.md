@@ -13,7 +13,7 @@ Tekerlekli sandalyeler için yapılan bir rampa, bir kapı basamağında başlar
 $(2, 1)$ noktasından geçen ve eğimi $\tfrac{3}{2}$ olan $L$ doğrusunu alın. @fig:tpt-point-slope bu doğruyu gösteriyor. Hangi $(x, y)$ noktaları $L$ üzerindedir?
 
 ::: figure fig:tpt-point-slope {fig=s14-tpt-point-slope width=0.6}
-$(2, 1)$ noktasından geçen ve eğimi $\tfrac{3}{2}$ olan doğru. $(2, 1)$ noktasından doğrunun bir $(x, y)$ noktasına yatay değişim $x - 2$, dikey değişim $y - 1$'dir. Bunların bölümü her zaman $\tfrac{3}{2}$'tür.
+$(2, 1)$ noktasından geçen ve eğimi $\tfrac{3}{2}$ olan doğru. $(2, 1)$ noktasından doğrunun bir $(x, y)$ noktasına yatay değişim $x - 2$, düşey değişim $y - 1$'dir. Bunların bölümü her zaman $\tfrac{3}{2}$'tür.
 :::
 
 Bölüm 2 bir test vermişti. $x \neq 2$ olan bir $(x, y)$ noktası, ancak ve ancak $(2, 1)$ noktasından $(x, y)$ noktasına eğim $\tfrac{3}{2}$ ise $L$ üzerindedir:
@@ -52,7 +52,7 @@ Durum 1: $x \neq x_1$. Bölüm 2'deki teste göre $C$, ancak ve ancak $P$'den $C
 $$\frac{y - y_1}{x - x_1} = m.$$
 $x - x_1$ sayısı 0 değildir. Bu yüzden iki tarafı onunla çarpabiliriz ve tekrar bölebiliriz. Yani bu koşul $y - y_1 = m(x - x_1)$ ile aynı şeyi söyler.
 
-Durum 2: $x = x_1$. O zaman denklemin sağ tarafı $m \times 0 = 0$ olur, yani denklem $y = y_1$, yani $C = P$ der. $P$ ise $L$'nin birinci koordinatı $x_1$ olan tek noktasıdır. Gerçekten de $L$'nin bu birinci koordinata sahip ikinci bir noktası olsaydı, $L$ alt alta duran iki noktadan geçerdi ve $L$ dikey olurdu. Ama $L$'nin eğimi var, yani dikey değildir. Bu durumda da $C$, ancak ve ancak denklemi sağlıyorsa $L$ üzerindedir.
+Durum 2: $x = x_1$. O zaman denklemin sağ tarafı $m \times 0 = 0$ olur, yani denklem $y = y_1$, yani $C = P$ der. $P$ ise $L$'nin birinci koordinatı $x_1$ olan tek noktasıdır. Gerçekten de $L$'nin bu birinci koordinata sahip ikinci bir noktası olsaydı, $L$ alt alta duran iki noktadan geçerdi ve $L$ düşey olurdu. Ama $L$'nin eğimi var, yani düşey değildir. Bu durumda da $C$, ancak ve ancak denklemi sağlıyorsa $L$ üzerindedir.
 
 Son olarak denklemi açarız: $y - y_1 = mx - m x_1$, yani $y = mx + (y_1 - m x_1)$. Bu eğim-kesişim biçimidir ve $y$-kesişimi $y_1 - m x_1$'dir.
 :::
@@ -81,11 +81,11 @@ $$y = 1 - \tfrac{1}{12} \times 6 = 1 - \tfrac{1}{2} = \tfrac{1}{2}.$$
 Yani rampa orada $\tfrac{1}{2}$ m yüksekliktedir. Rampa, $-\tfrac{1}{12}(x - 2) = -1$ olduğunda, yani $x - 2 = 12$ ve $x = 14$ iken, 0 yüksekliğinde sokağa ulaşır. Rampa planda 12 m uzunluğundadır.
 :::
 
-## Bir doğru, çok denklem
+## Bir doğru, birçok denklem
 
 @fig:tpt-point-slope içindeki doğru $(2, 1)$ noktasından ve $(6, 7)$ noktasından da geçer. Bu yüzden nokta-eğim biçiminde iki denklemi vardır:
 $$y - 1 = \tfrac{3}{2}(x - 2) \quad \text{ve} \quad y - 7 = \tfrac{3}{2}(x - 6).$$
-Farklı görünürler. Ama ikisini de açın. Birincisi $y = \tfrac{3}{2}x - 3 + 1 = \tfrac{3}{2}x - 2$ verir. İkincisi $y = \tfrac{3}{2}x - 9 + 7 = \tfrac{3}{2}x - 2$ verir. Eğim-kesişim biçiminde aynı denklemdirler, yani aynı doğruyu anlatırlar. Bu her zaman olur. Bölüm 3'teki teoreme göre dikey olmayan bir doğrunun eğim-kesişim biçiminde yalnızca bir denklemi vardır. Yani bir doğrunun nokta-eğim biçimindeki bütün denklemleri, her noktası için bir tane, açıldığında aynı $y = mx + b$ denklemi olur.
+Farklı görünürler. Ama ikisini de açın. Birincisi $y = \tfrac{3}{2}x - 3 + 1 = \tfrac{3}{2}x - 2$ verir. İkincisi $y = \tfrac{3}{2}x - 9 + 7 = \tfrac{3}{2}x - 2$ verir. Eğim-kesişim biçiminde aynı denklemdirler, yani aynı doğruyu anlatırlar. Bu her zaman olur. Bölüm 3'teki teoreme göre düşey olmayan bir doğrunun eğim-kesişim biçiminde yalnızca bir denklemi vardır. Yani bir doğrunun nokta-eğim biçimindeki bütün denklemleri, her noktası için bir tane, açıldığında aynı $y = mx + b$ denklemi olur.
 
 Demek ki bir doğrunun nokta-eğim biçiminde çok denklemi vardır, ama eğim-kesişim biçiminde yalnızca bir tane. Nokta-eğim biçimi çabuk yazılır. Eğim-kesişim biçimi ise doğruları karşılaştırmak ve cevap vermek için kullanılandır.
 
@@ -95,9 +95,9 @@ $2(y - 1) = x - 4$ denklemi nokta-eğim biçiminde değildir, çünkü $y - 1$'i
 $y - 3 = 2(x^{2} - 1)$ denklemi de nokta-eğim biçiminde değildir ve bu biçime sokulamaz. Parantezin içinde $x$ değil $x^{2}$ vardır. Grafiği bir doğru değildir: $(0, 1)$ noktasından $(1, 3)$ noktasına eğim 2, $(1, 3)$ noktasından $(2, 9)$ noktasına eğim 6'dır.
 :::
 
-## Dikey doğrular
+## Düşey doğrular
 
-Nokta-eğim biçimi bir eğim ister. Dikey bir doğrunun eğimi yoktur, bu yüzden nokta-eğim biçiminde denklemi de yoktur. Denklemi, Bölüm 3'teki gibi, $x = x_1$'dir. Burada $x_1$, doğrunun herhangi bir noktasının birinci koordinatıdır. Örneğin $(5, -2)$ noktasından geçen dikey doğru $x = 5$'tir.
+Nokta-eğim biçimi bir eğim ister. Düşey bir doğrunun eğimi yoktur, bu yüzden nokta-eğim biçiminde denklemi de yoktur. Denklemi, Bölüm 3'teki gibi, $x = x_1$'dir. Burada $x_1$, doğrunun herhangi bir noktasının birinci koordinatıdır. Örneğin $(5, -2)$ noktasından geçen düşey doğru $x = 5$'tir.
 
 ::: pitfall pit:tpt-sign (Noktanın işareti)
 Minh, $y - 4 = 2(x + 3)$ denkleminin noktasını $(3, 4)$ diye okuyor. Ama biçimde eksi işaretleri var: $y - y_1$ ve $x - x_1$. $x + 3 = x - (-3)$ olduğundan nokta $(-3, 4)$'tür. Kontrol edin: $x = -3$ için sağ taraf $2 \times 0 = 0$, yani $y = 4$ olur. $x = 3$ için sağ taraf 12 ve $y = 16$ olur, 4 değil. Noktayla yapılan hızlı bir kontrol bu hatayı yakalar.

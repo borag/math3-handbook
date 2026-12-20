@@ -33,13 +33,13 @@ Adım 3. Satırlar arasındaki farka bakın. Fark, bir sütundan sonrakine geçe
 $3x + 4 = x + 10$ denkleminin her iki tarafını da birer doğru olarak çizebiliriz. Ana için $(x, 3x + 4)$ noktalarını, Ben için $(x, x + 10)$ noktalarını alın. Her nokta kümesi, @fig:bot-graph içindeki gibi bir doğru üzerinde durur. İki doğru bir noktada kesişir.
 
 ::: figure fig:bot-graph {fig=s11-bot-graph width=0.7}
-$y = 3x + 4$ ve $y = x + 10$ doğruları $(3, 13)$ noktasında kesişir. $x = 3$ çözümünü okumak için kesişim noktasından $x$ eksenine bir doğru indirin.
+$y = 3x + 4$ ve $y = x + 10$ doğruları $(3, 13)$ noktasında kesişir. $x = 3$ çözümünü okumak için kesişme noktasından $x$ eksenine bir doğru indirin.
 :::
 
-Kesişim noktasında iki doğrunun da yüksekliği aynıdır. Bu yüzden kesişim noktasının birinci koordinatı denklemin bir çözümü, ikinci koordinatı da iki tarafın ortak değeridir.
+Kesişme noktasında iki doğrunun da yüksekliği aynıdır. Bu yüzden kesişme noktasının birinci koordinatı denklemin bir çözümü, ikinci koordinatı da iki tarafın ortak değeridir.
 
-::: remark rem:bot-graph (Çözümler kesişim noktalarıdır)
-Bir $s$ sayısı, $y = A$ ve $y = B$ grafikleri birinci koordinatı $s$ olan bir noktada buluştuğunda ve yalnızca bu durumda $A = B$ denkleminin bir çözümüdür. Birinci dereceden denklem için grafikler doğrulardır. Eğimleri farklı iki doğru tam olarak bir noktada kesişir. Bu, @prop:bot-one-solution ile örtüşür.
+::: remark rem:bot-graph (Çözümler kesişme noktalarıdır)
+Bir $s$ sayısı, $y = A$ ve $y = B$ grafikleri birinci koordinatı $s$ olan bir noktada kesiştiğinde ve yalnızca bu durumda $A = B$ denkleminin bir çözümüdür. Birinci dereceden denklem için grafikler doğrulardır. Eğimleri farklı iki doğru tam olarak bir noktada kesişir. Bu, @prop:bot-one-solution ile örtüşür.
 :::
 
 Bir doğrunun eğimi, $x$'in katsayısıdır. Ana'nın doğrusu sağa doğru her 1 adımda 3 yükselir, Ben'in doğrusu ise 1 yükselir. Bölüm 12 ve sonraki ciltler eğimi daha ayrıntılı anlatır.

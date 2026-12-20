@@ -31,7 +31,7 @@ Her dikdörtgen bir paralelkenardır.
 :::
 
 ::: proof (Neden işe yarar)
-AB altta olacak biçimde bir ABCD dikdörtgeni alın. DA ve BC kenarlarının ikisi de AB ile dik açıyla buluşur, yani ikisi de AB'ye diktir. Bir doğruya dik olan iki doğru aynı yönü gösterir; Bölüm 1'de bir gönyeyi cetvel boyunca kaydırdığınızda olduğu gibi. Yani DA ve BC paraleldir. Aynı biçimde AB ve DC de BC'ye diktir, bu yüzden paraleldir. İki çift paralel kenar bir paralelkenar oluşturur.
+AB altta olacak biçimde bir ABCD dikdörtgeni alın. DA ve BC kenarlarının ikisi de AB ile dik açıyla kesişir, yani ikisi de AB'ye diktir. Bir doğruya dik olan iki doğru aynı yönü gösterir; Bölüm 1'de bir gönyeyi cetvel boyunca kaydırdığınızda olduğu gibi. Yani DA ve BC paraleldir. Aynı biçimde AB ve DC de BC'ye diktir, bu yüzden paraleldir. İki çift paralel kenar bir paralelkenar oluşturur.
 :::
 
 ::: proposition prop:shp-rhombus-para (Eşkenar dörtgen bir paralelkenar ve bir deltoittir)

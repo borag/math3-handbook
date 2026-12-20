@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir taksi, bindiğinizde 3, her kilometre için de 2 ücret alır. $x$ km'lik bir yolculuğun ücreti $y = 2x + 3$'tür. 0 km'lik bir yolculuk için ücret 3'tür. Grafikte bu, doğrunun düşey ekseni kestiği $(0, 3)$ noktasıdır. 3 sayısı, hikâyenin başlangıç değeridir. Dikey olmayan bir doğru düşey ekseni tam olarak bir noktada keser ve bu noktanın bir adı vardır.
+Bir taksi, bindiğinizde 3, her kilometre için de 2 ücret alır. $x$ km'lik bir yolculuğun ücreti $y = 2x + 3$'tür. 0 km'lik bir yolculuk için ücret 3'tür. Grafikte bu, doğrunun düşey ekseni kestiği $(0, 3)$ noktasıdır. 3 sayısı, hikâyenin başlangıç değeridir. Düşey olmayan bir doğru düşey ekseni tam olarak bir noktada keser ve bu noktanın bir adı vardır.
 
 ## İki kesişim
 
@@ -16,7 +16,7 @@ $L$, koordinat düzleminde bir doğru olsun. $L$ düşey ekseni tam olarak bir $
 
 Kesişim bir sayıdır, bir nokta değildir. Taksi doğrusunun $y$-kesişimi olan 3, $(0, 3)$ noktasına aittir. Düşey eksende birinci koordinat her zaman 0'dır, bu yüzden noktayı adlandırmak için 3 sayısı yeterlidir. Yatay eksende ikinci koordinat her zaman 0'dır.
 
-@fig:yeq-intercepts iki kesişimi de olan bir doğruyu gösteriyor. Çoğu doğrunun ikisi de vardır. $y = 4$ gibi yatay bir doğru yatay ekseni hiç kesmez, bu yüzden $x$-kesişimi yoktur. $x = -2$ gibi dikey bir doğrunun $y$-kesişimi yoktur. Orijinden geçen bir doğrunun $x$-kesişimi 0, $y$-kesişimi de 0'dır.
+@fig:yeq-intercepts iki kesişimi de olan bir doğruyu gösteriyor. Çoğu doğrunun ikisi de vardır. $y = 4$ gibi yatay bir doğru yatay ekseni hiç kesmez, bu yüzden $x$-kesişimi yoktur. $x = -2$ gibi düşey bir doğrunun $y$-kesişimi yoktur. Orijinden geçen bir doğrunun $x$-kesişimi 0, $y$-kesişimi de 0'dır.
 
 ::: figure fig:yeq-intercepts {fig=s14-yeq-intercepts width=0.55}
 $y = -\tfrac{1}{2}x + 2$ doğrusu. Düşey ekseni $(0, 2)$ noktasında keser, bu yüzden $y$-kesişimi 2'dir. Yatay ekseni $(4, 0)$ noktasında keser, bu yüzden $x$-kesişimi 4'tür.
@@ -74,7 +74,7 @@ Bir hikâyede harfler çoğu zaman $x$ ve $y$ değildir. Her kesişime, eksenini
 Her kesişim bir hikâyede anlamlı olmaz. $y = 2x + 3$ taksi doğrusunun $x$-kesişimi $-\tfrac{3}{2}$'tür, çünkü $2 \times (-\tfrac{3}{2}) + 3 = 0$. Ama $-\tfrac{3}{2}$ km'lik bir yolculuğun anlamı yoktur. Hikâyenin grafiği $x = 0$'da başlar ve doğrunun yalnızca düşey eksenin sağındaki kısmı hikâyeye aittir.
 
 ::: pitfall pit:yeq-swap (Birbirine karıştırılan iki kesişim)
-Leo, $y = 3x - 6$ doğrusunun $x$-kesişimini $x = 0$ koyarak buluyor ve $-6$ elde ediyor. Bu, $y$-kesişimidir. Bir doğrunun bir ekseni nerede kestiğini bulmak için öbür koordinatı 0 yapın. $x$-kesişimi yatay eksendedir, orada $y = 0$'dır. $y$-kesişimi düşey eksendedir, orada $x = 0$'dır. Doğrunun hızlı bir taslağı hangi noktanın hangisi olduğunu gösterir.
+Leo, $y = 3x - 6$ doğrusunun $x$-kesişimini $x = 0$ koyarak buluyor ve $-6$ elde ediyor. Bu, $y$-kesişimidir. Bir doğrunun bir ekseni nerede kestiğini bulmak için öbür koordinatı 0 yapın. $x$-kesişimi yatay eksendedir, orada $y = 0$'dır. $y$-kesişimi düşey eksendedir, orada $x = 0$'dır. Doğrunun kabaca çizilmiş grafiği hangi noktanın hangisi olduğunu gösterir.
 :::
 
 ::: check chk:yeq-intercepts

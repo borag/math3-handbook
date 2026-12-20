@@ -111,7 +111,7 @@ $p(x) = x^2 (x^3 - 3x^2 + 3x - 1)$ ve ikinci çarpan 0'da $-1$'dir. Yani 0'ın k
 
 (b) $x \le 2$ için $(x + 1)^2 \ge 0$ ve $x - 2 \le 0$, bu yüzden $p(x) - 2 \le 0$. $x \ge -2$ için $(x - 1)^2 \ge 0$ ve $x + 2 \ge 0$, bu yüzden $p(x) + 2 \ge 0$. Tepe $(-1, 2)$, çukur $(1, -2)$'dir. Bunlar bütün grafiğin en yüksek ve en alçak noktaları değildir, çünkü uçlarda $p(x) \to \pm\infty$.
 
-(c) Grafik tek fonksiyonun grafiğidir. Ekseni 0'da ve $\pm\sqrt3$'te keser, $y = 2$'ye $(-1, 2)$'de değer ve onunla $(2, 2)$'de yeniden buluşur, $y = -2$'ye $(1, -2)$'de değer ve onunla $(-2, -2)$'de yeniden buluşur.
+(c) Grafik tek fonksiyonun grafiğidir. Ekseni 0'da ve $\pm\sqrt3$'te keser, $y = 2$'ye $(-1, 2)$'de değer ve onunla $(2, 2)$'de yeniden kesişir, $y = -2$'ye $(1, -2)$'de değer ve onunla $(-2, -2)$'de yeniden kesişir.
 :::
 
 ::: solution exr:pgr-square-box

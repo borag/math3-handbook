@@ -106,7 +106,7 @@ Bir bisikletli 30 km yol gidiyor. İlk 15 km'yi 10 km/sa hızla gidiyor.
 :::
 
 ::: exercise exr:spd-any-distance {level=3}
-Bir gidiş dönüş yolculuğunda bir yönde 60 km/sa, öbür yönde 40 km/sa hızla gidiliyor. @sec:average-speed içinde her yöndeki yol 120 km idi ve ortalama hız 48 km/sa bulunmuştu. Her yöndeki yol 60 km olduğunda ve 240 km olduğunda ortalama hızı bulun. Sonra her yöndeki yolun ortalama hızı neden değiştirmediğini açıklayın.
+Bir gidiş dönüş yolculuğunda bir yönde 60 km/sa, öbür yönde 40 km/sa hızla gidiliyor. @sec:average-speed kısmında her yöndeki yol 120 km idi ve ortalama hız 48 km/sa bulunmuştu. Her yöndeki yol 60 km olduğunda ve 240 km olduğunda ortalama hızı bulun. Sonra her yöndeki yolun ortalama hızı neden değiştirmediğini açıklayın.
 :::
 
 ## Konuşalım

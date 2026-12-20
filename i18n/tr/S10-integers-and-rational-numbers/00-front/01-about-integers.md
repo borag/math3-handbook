@@ -30,16 +30,16 @@ Doğal sayıları, kesirleri ve ondalık gösterimleri, hepsi 0 ya da 0'dan büy
 
 Her bölümün parçaları aynıdır, böylece nerede olduğunuzu her zaman bilirsiniz.
 
-1. Günlük hayattan bir soru. Bölüm bu soruyu yanıtlar ve özet nasıl yanıtlandığını söyler.
+1. Günlük hayattan bir soru. Bölüm bu soruyu cevaplar ve özet nasıl cevaplandığını söyler.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Başlamadan önce: önceki bölümlerden ve kitaplardan neye ihtiyacınız olduğu.
 4. Aileler ve öğretmenler için bir not. Siz de okuyabilirsiniz. Sık yapılan hataları belirtir.
 5. Kısımlar. Her kısım tek bir fikir öğretir. Bir örnekle başlar, sonra yeni sözcüğü kalın yazılmış hâlde verir, sonra daha fazla örnek gelir. Çözümlü örneklerde numaralı adımlar vardır. Adımları kapatın, kendiniz yapın, sonra karşılaştırın.
 6. “Dikkat” adlı kutular. Bu kutular, pek çok öğrencinin yaptığı bir hata üzerinedir. Her kutu hatayı küçük bir örnekle gösterir ve nasıl kaçınılacağını söyler.
-7. Her kısmın sonunda “Kendinizi sınayın”: iki ile dört arasında kısa soru. Devam etmeden önce bunları yapın. Yanıtlar bölümün sonundadır.
+7. Her kısmın sonunda “Kendinizi sınayın”: iki ile dört arasında kısa soru. Devam etmeden önce bunları yapın. Cevaplar bölümün sonundadır.
 8. Notlar: biraz tarih ve fikirlerin nereye vardığı.
 9. Bölümün özeti.
-10. Üç basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★) kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın bölümün sonunda bir yanıtı ya da tam çözümü vardır.
+10. Üç basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★) kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın bölümün sonunda bir cevabı ya da tam çözümü vardır.
 11. “Konuşalım”: bir arkadaşınızla ya da bir grupla tartışmak için sorular, bir başkasına açıklanacak bir fikir ve başkalarına göstermek için küçük bir proje.
 
 Bazı bölümlerde ayrıca “Bir bilgisayar bunu denetledi” adlı bir kutu da vardır. Kitabın bir kuralının, ispatları sınayan bir bilgisayar programıyla denetlendiğini gösterir. Programı okumanız gerekmez. Kutu, metindeki gerekçenin eksiksiz olduğunu söyler.
@@ -54,7 +54,7 @@ Negatif bir sayının önünde küçük bir çizgi vardır: $-4$, “negatif dö
 
 Kitap metrik birimleri kullanır: metre, kilogram, litre, saniye ve Celsius derece. Kitapta paranın bir adı yoktur. 36 fiyatı, ülkenizin parasından 36 birim demektir ve madenî paralar 1, 2, 5, 10, 20, 50 ve 100 değerindedir. 30 borç, bir banka hesabında $-30$ diye yazılır. Ondalık gösterimler uzunluklardan, kütlelerden, zamanlardan ve sıcaklıklardan gelir.
 
-Mai ve Leo adlı iki arkadaş pek çok bölümde yer alır. Yolculuk ederler, oyun oynarlar, puan tutarlar ve küçük bir dükkâna bakarlar. Her zaman doğru yanıtı bulamazlar. Biri hata yaptığında hatayı bulun, neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu, öğrenmenin en iyi yollarından biridir.
+Mai ve Leo adlı iki arkadaş pek çok bölümde yer alır. Yolculuk ederler, oyun oynarlar, puan tutarlar ve küçük bir dükkâna bakarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı bulun, neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu, öğrenmenin en iyi yollarından biridir.
 
 ## Başkalarıyla öğrenin
 

@@ -54,7 +54,7 @@ Adım 3. Çözün: $3x + 1 = 7$, yani $3x = 6$ ve $x = 2$.
 
 Adım 4. $x = 2$'yi 1. adıma koyun: $y = 2 \times 2 + 1 = 5$.
 
-Kontrol: $5 = 2 \times 2 + 1$ ve $2 + 5 = 7$. Çözüm $(2, 5)$'tir, yani @fig:sub-opening içindeki kesişim noktası.
+Kontrol: $5 = 2 \times 2 + 1$ ve $2 + 5 = 7$. Çözüm $(2, 5)$'tir, yani @fig:sub-opening içindeki kesişme noktası.
 :::
 
 Cevap bir ikilidir. 3. adım yalnızca $x$'i verir, $y$ için 4. adım gerekir. Yalnızca bir bilinmeyeni bulunmuş bir çözüm bitmiş sayılmaz.

@@ -64,7 +64,7 @@ Adım 2. Sadeleştirin. 6 ile 15'in en büyük ortak böleni 3'tür, bu yüzden 
 Adım 3. Kontrol edin. $0.6 \div 2 = 0.3$ ve $1.5 \div 5 = 0.3$, yani iki ip de 0.3 m'lik parçalardan oluşur: 2 parça ve 5 parça.
 :::
 
-Nicelikler farklı birimlerdeyse, @sec:order-and-units içinde olduğu gibi önce hepsini tek bir birime çevirin. 50 cm'nin 2 m'ye oranı $50 : 200$'dür ve bu, en sade biçimde $1 : 4$'tür.
+Nicelikler farklı birimlerdeyse, @sec:order-and-units kısmında olduğu gibi önce hepsini tek bir birime çevirin. 50 cm'nin 2 m'ye oranı $50 : 200$'dür ve bu, en sade biçimde $1 : 4$'tür.
 
 ::: pitfall pit:eqr-stop-early (Çok erken durmayın)
 Leo $18 : 27$ oranını sadeleştiriyor ve iki terimi de 3'e bölüyor. $6 : 9$ buluyor ve duruyor. Ama 6 ile 9'un hâlâ 3 ortak böleni var, bu yüzden $6 : 9$ en sade biçimde değildir. En sade biçim $2 : 3$'tür. En büyük ortak bölenle bölün ya da durmadan önce cevapta ortak bölen olup olmadığını kontrol edin.

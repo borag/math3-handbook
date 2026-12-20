@@ -36,7 +36,7 @@ Kim $1236 \div 4 = 39$ buluyor. Kontrol: $39 \times 4 = 156$ ve 156, 1236 değil
 
 ## Kontrolün iki parçası
 
-::: pitfall pit:ldiv-big-remainder (Çok büyük bir kalan)
+::: pitfall pit:ldiv-big-remainder (Fazla büyük bir kalan)
 Lan $757 \div 4 = 188 \text{ kalan } 5$ buluyor. Kontrol ediyor: $188 \times 4 = 752$ ve $752 + 5 = 757$. Toplam doğru. Ama kalan 5, bölen 4'ten büyüktür, yani her tepsiye bir tane daha konabilir. Doğru cevap $189 \text{ kalan } 1$ olur. İki parçayı da her zaman kontrol edin.
 :::
 

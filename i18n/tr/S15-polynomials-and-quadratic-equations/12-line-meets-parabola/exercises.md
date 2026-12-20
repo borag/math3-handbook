@@ -43,7 +43,7 @@ Sistemi toplam ve çarpım yardımıyla çözün.
 :::
 
 ::: exercise exr:sys-n {level=2}
-$y = 2x + n$ doğrusu, $y = x^2$ parabolüyle hangi $n$ sayıları için iki noktada, hangileri için bir noktada buluşur, hangileri için hiç buluşmaz? Bir nokta durumunda bu noktayı bulun.
+$y = 2x + n$ doğrusu, $y = x^2$ parabolüyle hangi $n$ sayıları için iki noktada, hangileri için bir noktada kesişir, hangileri için hiç kesişmez? Bir nokta durumunda bu noktayı bulun.
 :::
 
 ::: exercise exr:sys-k-origin {level=2}
@@ -95,9 +95,9 @@ $x + y = S$ doğrusunun $x^2 + y^2 = 25$ çemberiyle tek bir ortak noktası olma
 ::: exercise exr:sys-tangent-perpendicular {level=3}
 $t \ne u$ olsun. $y = x^2$ parabolünün $(t, t^2)$ ve $(u, u^2)$ noktalarındaki teğetlerini alın.
 
-(a) İki teğetin $\left(\frac{t + u}{2}, tu\right)$ noktasında buluştuğunu gösterin.
+(a) İki teğetin $\left(\frac{t + u}{2}, tu\right)$ noktasında kesiştiğini gösterin.
 
-(b) Eğimleri $m_1$ ve $m_2$ olan iki doğru, $m_1 m_2 = -1$ olduğunda diktir (S14, Bölüm 5). İki teğetin, ancak ve ancak $y = -\frac14$ doğrusu üzerinde buluşuyorlarsa dik olduğunu gösterin.
+(b) Eğimleri $m_1$ ve $m_2$ olan iki doğru, $m_1 m_2 = -1$ olduğunda diktir (S14, Bölüm 5). İki teğetin, ancak ve ancak $y = -\frac14$ doğrusu üzerinde kesişiyorlarsa dik olduğunu gösterin.
 :::
 
 ::: exercise exr:sys-two-points-line {level=3}
@@ -111,7 +111,7 @@ $y = 4$ doğrusunun, $y = ax^2 + bx$ parabolüne $(2, 4)$ değme noktasıyla te�
 ::: exercise exr:sys-archimedes {level=4 source=heath1897}
 $r < s$ olsun ve $y = x^2$ parabolünün $R = (r, r^2)$ ve $Q = (s, s^2)$ noktalarını alın. $RQ$ doğru parçası parabolün bir kirişidir.
 
-(a) $R$ ve $Q$ noktalarındaki teğetlerin $x = \frac{r + s}{2}$ olan bir noktada buluştuğunu gösterin.
+(a) $R$ ve $Q$ noktalarındaki teğetlerin $x = \frac{r + s}{2}$ olan bir noktada kesiştiğini gösterin.
 
 (b) $M$, parabolün $x = \frac{r + s}{2}$ olan noktası olsun. $M$ noktasındaki teğetin $RQ$ kirişine paralel olduğunu gösterin.
 
@@ -123,6 +123,6 @@ $r < s$ olsun ve $y = x^2$ parabolünün $R = (r, r^2)$ ve $Q = (s, s^2)$ noktal
 ## Konuşalım
 
 1. Kısım 1'de sistemin çözümleri tam olarak köklerden elde edilen ikililerdi ve kontrol yalnızca hesap hatalarını yakalamak içindi. Yöntemin hangi adımında yanlış bir çözüm girebilirdi ve neden girmez?
-2. Bir parabolün teğeti onunla tek bir noktada buluşur. Bu tanımın neden “düşey olmayan” sözlerine ihtiyaç duyduğunu ve her eğri için neden işe yaramayacağını bir sınıf arkadaşınıza açıklayın.
+2. Bir parabolün teğeti onunla tek bir noktada kesişir. Bu tanımın neden “düşey olmayan” sözlerine ihtiyaç duyduğunu ve her eğri için neden işe yaramayacağını bir sınıf arkadaşınıza açıklayın.
 3. $x^2 + y^2 = 13$, $x + y = 5$ sistemi için yerine koyma yöntemini toplam ve çarpım yöntemiyle karşılaştırın. Hangisini tercih edersiniz ve ikinci yöntem ne zaman işe yaramaz?
-4. Bir doğru ile bir parabol en fazla iki noktada buluşur, iki farklı parabol de öyle. Bir parabol ile bir çemberin en fazla kaç ortak noktası olabilir? Bir çizimden tahmin edin.
+4. Bir doğru ile bir parabol en fazla iki noktada kesişir, iki farklı parabol de öyle. Bir parabol ile bir çemberin en fazla kaç ortak noktası olabilir? Bir çizimden tahmin edin.

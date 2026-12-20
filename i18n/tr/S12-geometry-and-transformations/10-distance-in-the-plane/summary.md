@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. $A(x_1, y_1)$ ile $B(x_2, y_2)$ arasındaki uzaklık $AB = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$'dir. Bu formül, bir dik kenarı yatay, öbür dik kenarı dikey olan dik üçgende Pisagor bağıntısından gelir.
+1. $A(x_1, y_1)$ ile $B(x_2, y_2)$ arasındaki uzaklık $AB = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$'dir. Bu formül, bir dik kenarı yatay, öbür dik kenarı düşey olan dik üçgende Pisagor bağıntısından gelir.
 2. Farkların kareleri hiçbir zaman negatif olmaz. Çıkarmadan önce negatif koordinatları parantez içine alın. İki noktanın sırası uzaklığı değiştirmez.
 3. Orijinden $P(x, y)$ noktasına olan uzaklık $\sqrt{x^2 + y^2}$'dir. Örneğin $(3, 4)$ noktası orijinden 5 birim uzaktadır.
 4. $A(x_1, y_1)$ noktasından $B(x_2, y_2)$ noktasına çizilen doğru parçasının orta noktası $\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)$'dir: birinci koordinatların ortalaması ve ikinci koordinatların ortalaması. Bir $A$ ucundan ve $M$ orta noktasından öbür uç, her koordinat için ayrı ayrı $2M - A$ olur.

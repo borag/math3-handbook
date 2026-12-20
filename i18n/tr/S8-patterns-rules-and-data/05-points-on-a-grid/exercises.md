@@ -43,11 +43,11 @@ Her çiftteki noktalar birbirinden ne kadar uzaktır? (a) $(2, 7)$ ve $(9, 7)$ (
 :::
 
 ::: exercise exr:pog-slide-square {level=2}
-Köşeleri $(1, 1)$, $(3, 1)$, $(3, 3)$ ve $(1, 3)$ olan kareyi 4 kare sağa ve 2 kare yukarı kaydırın. Yeni köşelerini yazın.
+Köşeleri $(1, 1)$, $(3, 1)$, $(3, 3)$ ve $(1, 3)$ olan kareyi 4 kare sağa ve 2 kare yukarı öteleyin. Yeni köşelerini yazın.
 :::
 
 ::: exercise exr:pog-find-slide {level=2}
-Bir kaydırma $(2, 3)$ noktasını $(7, 4)$ noktasına götürüyor. Ne kadar sağa ve ne kadar yukarı gidiyor? Aynı kaydırma orijini nereye götürür?
+Bir öteleme $(2, 3)$ noktasını $(7, 4)$ noktasına götürüyor. Ne kadar sağa ve ne kadar yukarı gidiyor? Aynı öteleme orijini nereye götürür?
 :::
 
 ::: exercise exr:pog-halfway {level=2}
@@ -59,7 +59,7 @@ Bir kaydırma $(2, 3)$ noktasını $(7, 4)$ noktasına götürüyor. Ne kadar sa
 :::
 
 ::: exercise exr:pog-sum-six {level=3}
-İki koordinatının toplamı 6 olan bütün kesişim noktalarını işaretleyin, örneğin $(1, 5)$. Kaç tane var? Ne görüyorsunuz?
+İki koordinatının toplamı 6 olan bütün kesişme noktalarını işaretleyin, örneğin $(1, 5)$. Kaç tane var? Ne görüyorsunuz?
 :::
 
 ::: exercise exr:pog-equal {level=3}
@@ -67,7 +67,7 @@ Bir kaydırma $(2, 3)$ noktasını $(7, 4)$ noktasına götürüyor. Ne kadar sa
 :::
 
 ::: exercise exr:pog-count {level=3}
-Bir ızgara sağa doğru 0'dan 4'e, yukarı doğru 0'dan 3'e kadar gidiyor. Kaç kesişim noktası var? Onları tek tek saymadan nasıl sayabileceğinizi açıklayın.
+Bir ızgara sağa doğru 0'dan 4'e, yukarı doğru 0'dan 3'e kadar gidiyor. Kaç kesişme noktası var? Onları tek tek saymadan nasıl sayabileceğinizi açıklayın.
 :::
 
 ::: exercise exr:pog-tilted {level=3}

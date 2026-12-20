@@ -43,8 +43,8 @@ Bir ızgara üzerinde üç nokta.
 
 ## Nasıl geçti?
 
-Cevaplar @sec:s8-answers içinde. Parçalı bir soru, yalnızca bütün parçaları doğruysa doğru sayılır. 12 ya da daha fazla doğrunuz varsa ve bunların arasında 2, 3, 4 ve 8. sorular da varsa sonraki kitaplara hazırsınız. Değilse her yanlış cevap için cevap tablosunun gösterdiği kısmı yeniden okuyun, o bölümden iki alıştırma yapın ve soruyu birkaç gün sonra yeniden deneyin.
+Cevaplar @sec:s8-answers kısmında. Parçalı bir soru, yalnızca bütün parçaları doğruysa doğru sayılır. 12 ya da daha fazla doğrunuz varsa ve bunların arasında 2, 3, 4 ve 8. sorular da varsa sonraki kitaplara hazırsınız. Değilse her yanlış cevap için cevap tablosunun gösterdiği kısmı yeniden okuyun, o bölümden iki alıştırma yapın ve soruyu birkaç gün sonra yeniden deneyin.
 
-## Sonra nereye gitmeli
+## Sırada ne var
 
 Sırada, istediğiniz sırayla, S9 *Oran ve Birimli Oran* ile S10 *Tam Sayılar ve Rasyonel Sayılar* var. Daha sonra S11 *İfadeler ve Denklemler*, Bölüm 3 ve 7'deki harfleri ve denklemleri çok daha ileri götürür.

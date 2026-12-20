@@ -48,7 +48,7 @@ $x = 0$ olduğunda $x$'e bölmek, $0$'a bölmektir. Bölüm 5'teki teorem yalnı
 $(x^2 + 1) \cdot x = (x^2 + 1) \cdot 5$ denklemini çözün. $x^2 + 1$ ifadesi hiçbir zaman $0$ olmaz, çünkü $x^2$, $0$'a eşit ya da daha büyüktür. Bu yüzden $x^2 + 1$, $1$'e eşit ya da daha büyüktür. Demek ki her $x$ sayısı için iki tarafı da $x^2 + 1$ ifadesine bölebilirsiniz. $x = 5$ elde edersiniz ve hiçbir çözüm kaybolmaz. Çözüm kümesi $\{5\}$ olur.
 :::
 
-## İki tarafın da karesini almak
+## Her iki tarafın karesini almak
 
 $x = 3$ denkleminin iki tarafının da karesini alınca $x^2 = 9$ elde edersiniz. Bölüm 5'te $x^2 = 9$ denkleminin çözüm kümesini bulmuştunuz: $\{-3, 3\}$. @fig:how-square iki çözüm kümesini de işaretliyor. Bu adım $-3$ çözümünü ekledi.
 

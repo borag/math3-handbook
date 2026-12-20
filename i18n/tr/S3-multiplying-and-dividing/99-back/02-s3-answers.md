@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her satır, @sec:s3-milestone-check içindeki bir sorunun cevabını verir. Son sütun, o konuyu öğreten kısmı gösterir. Cevabınız yanlışsa o kısmı yeniden okuyun.
+Her satır, @sec:s3-milestone-check kısmındaki bir sorunun cevabını verir. Son sütun, o konuyu öğreten kısmı gösterir. Cevabınız yanlışsa o kısmı yeniden okuyun.
 
 | Soru | Cevap | Yeniden okuyun |
 | ---- | -------------------------- | ------------ |

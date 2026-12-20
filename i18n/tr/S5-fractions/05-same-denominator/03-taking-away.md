@@ -34,7 +34,7 @@ Sayı doğrusunda çıkarmak için sola doğru sıçrarız. $\frac{7}{8}$'den ba
 
 Sözle de geriye doğru sayabiliriz: “sekizde yedi, sonra sekizde altı, sekizde beş, sekizde dört”.
 
-## Aralarında ne kadar var?
+## Aralarında ne kadar fark var?
 
 Bir çıkarma, iki kesrin birbirinden ne kadar uzak olduğunu da söyler. Sekizlere bölünmüş sayı doğrusunda $\frac{3}{8}$ ile $\frac{7}{8}$ arasında 4 adım vardır. Yani $\frac{7}{8}$, $\frac{3}{8}$'ten $\frac{4}{8}$ fazladır ve $\frac{7}{8} - \frac{3}{8} = \frac{4}{8}$.
 

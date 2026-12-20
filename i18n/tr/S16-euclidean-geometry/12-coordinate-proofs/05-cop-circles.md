@@ -68,7 +68,7 @@ Bu ispat, $OPQ$ üçgeninde cebirle bulunmuş Pisagor bağıntısıdır. $p \ne 
 $(3, 4)$ noktası $x^2 + y^2 = 25$ çemberinin üzerindedir. Bu noktadaki teğet $3x + 4y = 25$ doğrusudur. Merkezi orijin olmayan, $(a, b)$ olan bir çember için orijini merkeze taşıyın: @eq:cop-circle çemberinin $(p, q)$ noktasındaki teğeti $(p - a)(x - a) + (q - b)(y - b) = r^2$ doğrusudur.
 :::
 
-## Yarım çemberi gören açı
+## Yarım çemberdeki açı
 
 ::: example ex:cop-thales (Eğimlerle yarım çemberi gören açı)
 @cor:cir-semicircle (a) sonucunu yeniden ispatlıyoruz. Çemberin merkezini orijine, $AB$ çapını $x$ eksenine koyun: $A = (-r, 0)$ ve $B = (r, 0)$. $P = (x, y)$, çemberin $A$ ve $B$'den farklı bir noktası olsun. O zaman $y \ne 0$ olur, dolayısıyla $x^2 = r^2 - y^2 < r^2$ ve $x \ne \pm r$'dir. $PA$ ve $PB$ doğrularının eğimleri $\frac{y}{x + r}$ ve $\frac{y}{x - r}$'dir ve şu eşitlik sağlanır:

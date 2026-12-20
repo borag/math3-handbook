@@ -98,7 +98,7 @@ $P$ noktası $O$ köşesindeki açının açıortayı üzerindedir. $P$'den iki 
 :::
 
 ::: exercise exr:cng-square-test {level=3}
-$ABCD$ dörtgeninin köşegenleri eşittir, birbirini ortalar ve dik açıyla kesişir. $ABCD$'nin bir kare olduğunu ispatlayın.
+$ABCD$ dörtgeninin köşegenleri eşittir, birbirini ikiye böler ve dik açıyla kesişir. $ABCD$'nin bir kare olduğunu ispatlayın.
 :::
 
 ## Konuşalım

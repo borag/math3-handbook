@@ -54,7 +54,7 @@ Leo $(-18) \div (-6) = -3$ yazıyor ve şöyle diyor: “İki sayı da negatif, 
 
 Kesir çizgisi de bölme anlamına gelir. Bu yüzden $\tfrac{-12}{3} = (-12) \div 3 = -4$ ve $\tfrac{12}{-3} = 12 \div (-3) = -4$. Bölüm 9, negatif kesirleri üç biçimde yazmak için bundan yararlanır.
 
-## Her bölüm için bir yöntem
+## Her bölme işlemi için bir yöntem
 
 ::: example ex:idv-method-signs (İşaretli iki sayıyı bölmek)
 $(-84) \div (-12)$ ve $(-84) \div 12$ bölümlerini bulun.

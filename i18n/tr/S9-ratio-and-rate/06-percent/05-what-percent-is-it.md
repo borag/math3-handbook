@@ -42,7 +42,7 @@ $\tfrac{7}{9} \times 100 = \tfrac{700}{9} = 77\tfrac{7}{9}$. Bir ondalık basama
 
 ## Birimler ve sözcüklerin sırası
 
-Bölmeden önce parçayı ve bütünü @sec:order-and-units içindeki gibi aynı birimle yazın. Sorudaki sözcükler bütünü söyler: “$A$, $B$'nin yüzde kaçıdır?” sorusunda bütün $B$, parça $A$'dır.
+Bölmeden önce parçayı ve bütünü @sec:order-and-units kısmındaki gibi aynı birimle yazın. Sorudaki sözcükler bütünü söyler: “$A$, $B$'nin yüzde kaçıdır?” sorusunda bütün $B$, parça $A$'dır.
 
 ::: example ex:pct-what-units (İki birim)
 350 g, 2 kg'ın yüzde kaçıdır?

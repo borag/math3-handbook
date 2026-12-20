@@ -24,7 +24,7 @@ Lan, Ben ve Kim.
 
 Üç arkadaş her zaman doğru cevabı bulamaz. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin.
 
-## Elinizin altında bulunacak şeyler
+## Elinizin altında bulunması gerekenler
 
 Yalnızca resimleri değil, gerçek nesneleri de kullanın. @fig:s3-things işinize yarayacak şeyleri gösteriyor.
 

@@ -13,7 +13,7 @@ reviewed_by: ""
 Bir [[cuboid|kutu]]nun 8 köşesi vardır. Aynı yüzde olmayan iki köşe, karşılıklı köşelerdir. Bir kutunun **cisim köşegeni**, iki karşılıklı köşeyi birleştiren doğru parçasıdır. Kutunun içinden geçer. Bir kutunun dört cisim köşegeni vardır. Bölüm 9'daki @exr:pyth-box alıştırmasında bunlardan birinin uzunluğunu, tek bir kutu için zaten bulmuştunuz. Şimdi bunu her kutu için yapıyoruz. @fig:dist-box, ayrıtları $a$, $b$ ve $c$ olan bir kutuyu gösteriyor.
 
 ::: figure fig:dist-box {fig=s12-dist-box width=0.5}
-Ayrıtları $a$, $b$ ve $c$ olan bir kutu. Tabanın $AE$ köşegeni ile dikey $EG$ ayrıtı $E$ noktasında bir dik açı oluşturur. $AG$ cisim köşegeni, $AEG$ üçgeninin hipotenüsüdür.
+Ayrıtları $a$, $b$ ve $c$ olan bir kutu. Tabanın $AE$ köşegeni ile düşey $EG$ ayrıtı $E$ noktasında bir dik açı oluşturur. $AG$ cisim köşegeni, $AEG$ üçgeninin hipotenüsüdür.
 :::
 
 ::: theorem thm:dist-space-diagonal (Bir kutunun cisim köşegeni)
@@ -26,7 +26,7 @@ $$
 ::: proof
 Kutunun tabanı $a$ çarpı $b$, yüksekliği $c$'dir. Adım 1: taban bir dikdörtgendir ve $AE$ onun köşegenidir. Köşegen tabanı, dik kenarları $a$ ve $b$ olan iki dik üçgene ayırır, bu yüzden @thm:pyth-theorem gereği $AE^2 = a^2 + b^2$ olur.
 
-Adım 2: $EG$ ayrıtı dikeydir, bu yüzden tabanda $E$'den geçen her doğruya, dolayısıyla $AE$'ye de diktir. Yani $AEG$ üçgeninin $E$ noktasında bir dik açısı vardır ve dik kenarları $AE$ ile $EG = c$'dir. Yine @thm:pyth-theorem gereğince
+Adım 2: $EG$ ayrıtı düşeydir, bu yüzden tabanda $E$'den geçen her doğruya, dolayısıyla $AE$'ye de diktir. Yani $AEG$ üçgeninin $E$ noktasında bir dik açısı vardır ve dik kenarları $AE$ ile $EG = c$'dir. Yine @thm:pyth-theorem gereğince
 $$
 AG^2 = AE^2 + c^2 = a^2 + b^2 + c^2 .
 $$

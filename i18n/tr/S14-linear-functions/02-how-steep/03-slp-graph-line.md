@@ -17,12 +17,12 @@ $y = mx + b$ doğrusal bir fonksiyon olsun ve $(x_1, y_1)$ ile $(x_2, y_2)$, gra
 :::
 
 ::: proof
-Noktalar grafiğin üzerindedir, bu yüzden $y_1 = mx_1 + b$ ve $y_2 = mx_2 + b$ olur. Dikey değişim şudur:
+Noktalar grafiğin üzerindedir, bu yüzden $y_1 = mx_1 + b$ ve $y_2 = mx_2 + b$ olur. Düşey değişim şudur:
 $$y_2 - y_1 = (mx_2 + b) - (mx_1 + b) = mx_2 - mx_1 = m \times (x_2 - x_1).$$
 Yatay değişim $x_2 - x_1$'dir ve 0 değildir. Bu yüzden eğim $\frac{m \times (x_2 - x_1)}{x_2 - x_1} = m$ olur.
 :::
 
-Bu, Bölüm 1'deki eşit adım özelliğinin yeni bir biçimidir. Orada girdideki $h$ kadar artış, çıktıda $m \times h$ kadar artış veriyordu. Burada yatay değişim girdinin artışıdır, dikey değişim de çıktının artışıdır.
+Bu, Bölüm 1'deki eşit adım özelliğinin yeni bir biçimidir. Orada girdideki $h$ kadar artış, çıktıda $m \times h$ kadar artış veriyordu. Burada yatay değişim girdinin artışıdır, düşey değişim de çıktının artışıdır.
 
 ## Grafik bir doğrudur
 
@@ -33,7 +33,7 @@ $y = mx + b$ fonksiyonunun grafiği, eğimi $m$ olan bir doğrudur. Bu doğru, $
 :::
 
 ::: proof
-$A = (0, b)$ ve $B = (1, m + b)$ noktaları grafiğin üzerindedir, çünkü $m \times 0 + b = b$ ve $m \times 1 + b = m + b$. $L$, $A$ ve $B$ noktalarından geçen doğru olsun. $A$'dan $B$'ye yatay değişim 1'dir, bu yüzden $L$ dikey değildir ve eğimi $\frac{(m + b) - b}{1} = m$ olur.
+$A = (0, b)$ ve $B = (1, m + b)$ noktaları grafiğin üzerindedir, çünkü $m \times 0 + b = b$ ve $m \times 1 + b = m + b$. $L$, $A$ ve $B$ noktalarından geçen doğru olsun. $A$'dan $B$'ye yatay değişim 1'dir, bu yüzden $L$ düşey değildir ve eğimi $\frac{(m + b) - b}{1} = m$ olur.
 
 Önce grafiğin her noktasının $L$ üzerinde olduğunu gösterelim. $A$ noktası $L$ üzerindedir. $C = (x, mx + b)$, grafiğin $x \neq 0$ olan bir noktası olsun. @prop:slp-graph-slope gereğince $A$'dan $C$'ye eğim $m$'dir. @prop:slp-test gereğince $C$ noktası $L$ üzerindedir.
 
@@ -42,10 +42,10 @@ Sonra $L$'nin her noktasının grafik üzerinde olduğunu gösterelim. $D = (x, 
 Demek ki grafikle $L$ doğrusunun noktaları aynıdır.
 :::
 
-@fig:slp-graph-line içinde ispat $y = \tfrac{1}{2}x + 1$ için gösteriliyor. Renkli iki üçgen $A = (0, 1)$ noktasından başlar. Her birinin dikey değişimi, yatay değişiminin $\tfrac{1}{2}$ katıdır.
+@fig:slp-graph-line içinde ispat $y = \tfrac{1}{2}x + 1$ için gösteriliyor. Renkli iki üçgen $A = (0, 1)$ noktasından başlar. Her birinin düşey değişimi, yatay değişiminin $\tfrac{1}{2}$ katıdır.
 
 ::: figure fig:slp-graph-line {fig=s14-slp-graph-line width=0.65}
-$y = \tfrac{1}{2}x + 1$ fonksiyonunun grafiği. $A = (0, 1)$ noktasından $B = (1, \tfrac{3}{2})$ noktasına yatay değişim 1, dikey değişim $\tfrac{1}{2}$'dir. $A$'dan $C = (4, 3)$ noktasına yatay değişim 4, dikey değişim 2'dir. Grafiğin her noktası $A$ ile birlikte $\tfrac{1}{2}$ eğimini verir, bu yüzden $AB$ doğrusu üzerindedir.
+$y = \tfrac{1}{2}x + 1$ fonksiyonunun grafiği. $A = (0, 1)$ noktasından $B = (1, \tfrac{3}{2})$ noktasına yatay değişim 1, düşey değişim $\tfrac{1}{2}$'dir. $A$'dan $C = (4, 3)$ noktasına yatay değişim 4, düşey değişim 2'dir. Grafiğin her noktası $A$ ile birlikte $\tfrac{1}{2}$ eğimini verir, bu yüzden $AB$ doğrusu üzerindedir.
 :::
 
 Teoremin iki kısmı vardır ve ikisi de önemlidir. İlk kısım, grafiğin noktalarının, $\tfrac{1}{3}$ gibi girdilerde bile doğrudan sapmadığını söyler. İkinci kısım, doğrunun grafikte olmayan fazladan noktaları bulunmadığını söyler. Bu yüzden grafiğin iki noktasından bir doğru çizdiğimizde doğrunun tamamı grafiktir ve üzerindeki her nokta $y = mx + b$ denklemini sağlar.

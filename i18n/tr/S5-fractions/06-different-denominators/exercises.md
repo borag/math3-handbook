@@ -31,7 +31,7 @@ Toplamak için paydaların çarpımını kullanın. (a) $\frac{1}{2} + \frac{1}{
 :::
 
 ::: exercise exr:common-ben-two-sevenths {level=1}
-Ben, $\frac{1}{3} + \frac{1}{4} = \frac{2}{7}$ yazıyor. @sec:not-tops-and-bottoms içindeki testle onun yanlış olduğunu gösterin. Sonra doğru toplamı bulun.
+Ben, $\frac{1}{3} + \frac{1}{4} = \frac{2}{7}$ yazıyor. @sec:not-tops-and-bottoms kısmındaki testle onun yanlış olduğunu gösterin. Sonra doğru toplamı bulun.
 :::
 
 ::: exercise exr:common-lcd-add {level=2}
@@ -75,7 +75,7 @@ $\frac{3}{4}$ kesrini iki farklı birim kesrin toplamı olarak yazın. Sonra ayn
 :::
 
 ::: exercise exr:common-game-pairs {level=3}
-@sec:subtract-unlike içindeki On ikiden bire oyununu oynayın. Hangi kart çiftleri tahtanın tam yarısını doldurur? Hepsini bulun.
+@sec:subtract-unlike kısmındaki On ikiden bire oyununu oynayın. Hangi kart çiftleri tahtanın tam yarısını doldurur? Hepsini bulun.
 :::
 
 ## Konuşalım

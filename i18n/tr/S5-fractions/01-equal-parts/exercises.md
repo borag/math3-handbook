@@ -83,7 +83,7 @@ $\frac{3}{1}$ ne anlama gelir? Payın ve paydanın anlamını kullanın. Bir res
 :::
 
 ::: exercise exr:parts-game-play {level=3}
-@sec:parts-of-a-set içindeki Kesir çiftleri oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Sonra farklı şekillerle $\frac{3}{4}$ gösteren iki yeni resimli kart yapın.
+@sec:parts-of-a-set kısmındaki Kesir çiftleri oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Sonra farklı şekillerle $\frac{3}{4}$ gösteren iki yeni resimli kart yapın.
 :::
 
 ## Konuşalım

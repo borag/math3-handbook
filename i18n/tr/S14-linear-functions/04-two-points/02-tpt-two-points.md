@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Önce eğim, sonra denklem
 
-$(1, 2)$ ve $(3, 8)$ noktalarını alın. Bu noktalardan geçen ve dikey olmayan bir doğrunun denklemi $y = mx + b$ biçimindedir. Önce $m$'yi, sonra $b$'yi buluruz.
+$(1, 2)$ ve $(3, 8)$ noktalarını alın. Bu noktalardan geçen ve düşey olmayan bir doğrunun denklemi $y = mx + b$ biçimindedir. Önce $m$'yi, sonra $b$'yi buluruz.
 
 ::: example ex:tpt-two (İki noktadan geçen doğru)
 $(1, 2)$ ve $(3, 8)$ noktalarından geçen doğrunun denklemini yazın. @fig:tpt-two-points içinde doğru görülüyor.
@@ -25,7 +25,7 @@ Adım 4. Diğer noktayla kontrol edin: $3 \times 3 - 1 = 9 - 1 = 8$. $(3, 8)$ no
 :::
 
 ::: figure fig:tpt-two-points {fig=s14-tpt-two-points width=0.55}
-$(1, 2)$ ve $(3, 8)$ noktalarından geçen doğru. Yatay değişim 2, dikey değişim 6'dır, bu yüzden eğim 3'tür. Doğru düşey ekseni $-1$'de keser ve denklemi $y = 3x - 1$'dir.
+$(1, 2)$ ve $(3, 8)$ noktalarından geçen doğru. Yatay değişim 2, düşey değişim 6'dır, bu yüzden eğim 3'tür. Doğru düşey ekseni $-1$'de keser ve denklemi $y = 3x - 1$'dir.
 :::
 
 Adım 2'de $(3, 8)$ noktasını da kullanabilirdik: $y - 8 = 3(x - 3)$, yani $y = 3x - 9 + 8 = 3x - 1$. Cevap aynıdır. Adım 4'te Adım 2'de kullanmadığımız noktayı kontrol ettik. Bu kontrol az emek ister ve işaret hatalarının çoğunu bulur.
@@ -63,11 +63,11 @@ Teoremdeki $m$ sayısı, Bölüm 2'de tanımlandığı gibi $P$'den $Q$'ya eğim
 Bir doğrunun birçok noktası vardır. Aynı doğrunun başka iki noktasını alırsak adımlar aynı denklemi verir.
 
 ::: proposition prop:tpt-any-two (İki noktanın seçimi önemli değildir)
-$L$ dikey olmayan bir doğru, $R$ ve $S$ de $L$'nin iki farklı noktası olsun. @thm:tpt-two-points ile verilen yöntem, $R$ ve $S$ ile kullanıldığında, $R$ ve $S$ noktalarını nasıl seçersek seçelim, Bölüm 3'teki $L$ doğrusunun $y = mx + b$ denklemini verir.
+$L$ düşey olmayan bir doğru, $R$ ve $S$ de $L$'nin iki farklı noktası olsun. @thm:tpt-two-points ile verilen yöntem, $R$ ve $S$ ile kullanıldığında, $R$ ve $S$ noktalarını nasıl seçersek seçelim, Bölüm 3'teki $L$ doğrusunun $y = mx + b$ denklemini verir.
 :::
 
 ::: proof
-Bölüm 3'ün teoremine göre $L$, tek bir $y = mx + b$ denkleminin grafiğidir. $L$ dikey olmadığı için $R$ ve $S$ noktalarının birinci koordinatları farklıdır. İki nokta da $L$ üzerindedir, bu yüzden $y = mx + b$ grafiği ikisinden de geçer. @thm:tpt-two-points gereği bu özelliği taşıyan yalnızca bir denklem vardır. Demek ki yöntem, $R$ ve $S$ ile kullanıldığında $y = mx + b$ verir.
+Bölüm 3'ün teoremine göre $L$, tek bir $y = mx + b$ denkleminin grafiğidir. $L$ düşey olmadığı için $R$ ve $S$ noktalarının birinci koordinatları farklıdır. İki nokta da $L$ üzerindedir, bu yüzden $y = mx + b$ grafiği ikisinden de geçer. @thm:tpt-two-points gereği bu özelliği taşıyan yalnızca bir denklem vardır. Demek ki yöntem, $R$ ve $S$ ile kullanıldığında $y = mx + b$ verir.
 :::
 
 Bu yüzden iki noktadan geçen doğrunun “o” denkleminden söz edebiliriz. Doğrunun farklı noktalarını seçen iki öğrenci aynı cevabı bulur.
@@ -91,7 +91,7 @@ Adım 4. $(-4, 5)$ ile kontrol edin: $(-\tfrac{2}{3}) \times (-4) + \tfrac{7}{3}
 İki noktanın birinci koordinatı aynıysa ne olur? O zaman yatay değişim 0'dır ve eğim tanımsızdır. @fig:tpt-vertical bu durumu solda gösteriyor.
 
 ::: proposition prop:tpt-vertical (Alt alta duran iki nokta)
-$P = (k, y_1)$ ve $Q = (k, y_2)$ birinci koordinatları aynı, $k$ olan iki farklı nokta olsun. O zaman $P$ ve $Q$ noktalarından geçen doğru, dikey $x = k$ doğrusudur. Grafiğinde her iki nokta da bulunan bir $y = mx + b$ denklemi yoktur.
+$P = (k, y_1)$ ve $Q = (k, y_2)$ birinci koordinatları aynı, $k$ olan iki farklı nokta olsun. O zaman $P$ ve $Q$ noktalarından geçen doğru, düşey $x = k$ doğrusudur. Grafiğinde her iki nokta da bulunan bir $y = mx + b$ denklemi yoktur.
 :::
 
 ::: proof
@@ -101,17 +101,17 @@ $y = mx + b$ grafiğinin her iki noktadan geçtiğini varsayın. O zaman $y_1 = 
 :::
 
 ::: figure fig:tpt-vertical {fig=s14-tpt-vertical width=0.8}
-Solda: $(3, -1)$ ve $(3, 4)$ noktalarının birinci koordinatı aynıdır. Bunlardan geçen doğru dikey $x = 3$ doğrusudur ve eğimi yoktur. Sağda: $(-2, 3)$ ve $(4, 3)$ noktalarının ikinci koordinatı aynıdır. Bunlardan geçen doğru yatay $y = 3$ doğrusudur ve eğimi 0'dır.
+Solda: $(3, -1)$ ve $(3, 4)$ noktalarının birinci koordinatı aynıdır. Bunlardan geçen doğru düşey $x = 3$ doğrusudur ve eğimi yoktur. Sağda: $(-2, 3)$ ve $(4, 3)$ noktalarının ikinci koordinatı aynıdır. Bunlardan geçen doğru yatay $y = 3$ doğrusudur ve eğimi 0'dır.
 :::
 
 Diğer özel durum @fig:tpt-vertical içindeki resmin sağındadır. İkinci koordinatları aynı olan $(-2, 3)$ ve $(4, 3)$ gibi iki nokta, $\frac{3 - 3}{4 - (-2)} = 0$ eğimini verir. @thm:tpt-two-points yöntemi her zamanki gibi işler: $b = 3 - 0 \times (-2) = 3$ ve doğru $y = 3$'tür.
 
 ::: example ex:tpt-same-point (Örnek olmayan bir durum)
-“İki nokta” olarak verilen $(2, 5)$ ve $(2, 5)$ aslında tek bir noktadır. Yöntem işlemez: yatay ve dikey değişimin ikisi de 0'dır ve $\frac{0}{0}$ bir sayı değildir. Tek bir doğru da yoktur: $(2, 5)$ noktasından geçen her doğru her iki “noktadan” geçer. Bir doğruyu belirlemek için iki farklı nokta gerekir.
+“İki nokta” olarak verilen $(2, 5)$ ve $(2, 5)$ aslında tek bir noktadır. Yöntem işlemez: yatay ve düşey değişimin ikisi de 0'dır ve $\frac{0}{0}$ bir sayı değildir. Tek bir doğru da yoktur: $(2, 5)$ noktasından geçen her doğru her iki “noktadan” geçer. Bir doğruyu belirlemek için iki farklı nokta gerekir.
 :::
 
 ::: pitfall pit:tpt-order (Eğimde karışık sıra)
-Lan, $(1, 2)$ ve $(3, 8)$ noktalarından geçen doğrunun eğimini $\frac{8 - 2}{1 - 3} = -3$ diye hesaplıyor. Dikey değişimi birinci noktadan ikinciye, yatay değişimi ise ikinci noktadan birinciye almış. Cevabın işareti yanlış. İki farkı da aynı sırayla alın: $\frac{8 - 2}{3 - 1}$ ya da $\frac{2 - 8}{1 - 3}$. İkisi de 3 verir. Resme bakmak da yardım eder: doğru sağa doğru yükseliyor, bu yüzden eğimi pozitif olmalı.
+Lan, $(1, 2)$ ve $(3, 8)$ noktalarından geçen doğrunun eğimini $\frac{8 - 2}{1 - 3} = -3$ diye hesaplıyor. Düşey değişimi birinci noktadan ikinciye, yatay değişimi ise ikinci noktadan birinciye almış. Cevabın işareti yanlış. İki farkı da aynı sırayla alın: $\frac{8 - 2}{3 - 1}$ ya da $\frac{2 - 8}{1 - 3}$. İkisi de 3 verir. Resme bakmak da yardım eder: doğru sağa doğru yükseliyor, bu yüzden eğimi pozitif olmalı.
 :::
 
 ::: check chk:tpt-two-points

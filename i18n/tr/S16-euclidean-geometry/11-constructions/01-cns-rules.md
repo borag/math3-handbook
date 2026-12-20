@@ -12,13 +12,13 @@ S12, Bölüm 3'te cetvel ve pergelle çizim tanımlanmıştı. Bu bölümde kura
 
 1. elimizde olan iki noktadan geçen doğruyu çizmek (cetvelin işareti yoktur, bu yüzden yalnızca doğru çizer);
 2. merkezi elimizde olan bir nokta, yarıçapı da elimizde olan iki nokta arasındaki uzaklığa eşit olan çemberi çizmek;
-3. şimdiye kadar çizilen doğrulardan ve çemberlerden ikisinin buluştuğu bir noktayı işaretlemek.
+3. şimdiye kadar çizilen doğrulardan ve çemberlerden ikisinin kesiştiği bir noktayı işaretlemek.
 
 Daha sonra kullanabileceğimiz yeni noktalar yalnızca 3. adımdaki noktalardır. Sonuç seçime bağlı değilse bir doğru ya da çember üzerinde ya da düzlemde “gelişigüzel” bir nokta da seçebiliriz. Bir çizim sonlu sayıda adımdan sonra biter. Bir şekli çizmek, böyle adımları vermek ve sonra sonucun istenen özelliğe sahip olduğunu ispatlamak demektir.
 
 İkinci kural, pergelin bir uzunluğu bir yerden başka bir yere taşımasına izin verir. Öklid'in üçüncü postülatı yalnızca merkezi verilmiş ve verilmiş bir noktadan geçen bir çember çizer. Okurlar onun pergelinin kâğıttan kalkınca “kapandığını” sık sık söyler [@joyce1996i2]. Öklid'in ikinci önermesi, böyle kapanan bir pergelin de bir uzunluğu taşıyabildiğini gösterir. Bu yüzden iki kural takımı aynı noktaları çizer. Biz modern kuralı kullanıyoruz.
 
-3. adım bir soruyu gizler: iki çember ne zaman buluşur? Bir doğru ve bir çember için Bölüm 8 cevabı Pisagor bağıntısıyla verdi. Yarıçapı $r$ olan bir çemberin merkezine $d$ uzaklıktaki bir doğru, $d < r$ olduğunda çemberle iki noktada buluşur (@prop:cir-line-distance). Özellikle bir çemberin içindeki bir noktadan geçen doğru çemberle iki noktada buluşur. İki çember için cevabı aksiyom olarak kabul ederiz.
+3. adım bir soruyu gizler: iki çember ne zaman kesişir? Bir doğru ve bir çember için Bölüm 8 cevabı Pisagor bağıntısıyla verdi. Yarıçapı $r$ olan bir çemberin merkezine $d$ uzaklıktaki bir doğru, $d < r$ olduğunda çemberle iki noktada kesişir (@prop:cir-line-distance). Özellikle bir çemberin içindeki bir noktadan geçen doğru çemberle iki noktada kesişir. İki çember için cevabı aksiyom olarak kabul ederiz.
 
 ## Çember aksiyomu
 
@@ -34,7 +34,7 @@ Koşul, $d$, $r$ ve $s$ sayılarının üçgen eşitsizliğini sağladığını 
 Merkezleri $A$ ve $B$, yarıçapları $r$ ve $s$ olan, $d = AB$ olan iki çember. (a) Çemberler birbirinden çok uzaktır. (b) Aksiyom, $AB$'nin her iki yanında birer tane olan $P$ ve $Q$ ortak noktalarını verir. (c) Bir çember ötekinin içinde kalır.
 :::
 
-::: proposition prop:cns-two-circles (İki çember ne zaman buluşur)
+::: proposition prop:cns-two-circles (İki çember ne zaman kesişir)
 İki çemberin merkezleri $A \ne B$, yarıçapları $r$ ve $s$ olsun ve $d = AB$ olsun.
 
 (a) $|r - s| < d < r + s$ ise çemberlerin tam iki ortak noktası vardır ve bunlar $AB$ doğrusunun iki yanında birer tanedir.
@@ -51,7 +51,7 @@ Merkezleri $A$ ve $B$, yarıçapları $r$ ve $s$ olan, $d = AB$ olan iki çember
 Önermenin dışarıda bıraktığı $d = r + s$ ve $d = |r - s|$ durumlarında çemberler $AB$ doğrusunun bir noktasında teğet olur (@exr:cns-touching).
 
 ::: remark rem:cns-axiom-provable (Neden bir aksiyom?)
-Öklid, çemberlerin buluşmasını tek söz etmeden kullandı. Hilbert'in 1899 tarihli aksiyomları [@hilbert1902], ek bir süreklilik aksiyomu olmadan bunu vermez [@greenberg2010]. Bizim sistemimiz daha güçlüdür, çünkü cetvel aksiyomu bütün gerçek sayıları işin içine katar. Aslında cetvel aksiyomu, dikmeler ve Pisagor bağıntısıyla Aksiyom 8 ispatlanabilir. Bu, @prop:cir-line-distance önermesinin bir doğru için ispatlandığı yolla yapılır: @exr:cns-prove-axiom nasıl yapılacağını gösterir. Yine de onu bir aksiyom olarak listeliyoruz. Böylece bu bölüm Öklid'in çizimleriyle aynı kurallardan başlar ve çizimlerin ispatları o uzun hesaba bağlı kalmaz.
+Öklid, çemberlerin kesişmesini tek söz etmeden kullandı. Hilbert'in 1899 tarihli aksiyomları [@hilbert1902], ek bir süreklilik aksiyomu olmadan bunu vermez [@greenberg2010]. Bizim sistemimiz daha güçlüdür, çünkü cetvel aksiyomu bütün gerçek sayıları işin içine katar. Aslında cetvel aksiyomu, dikmeler ve Pisagor bağıntısıyla Aksiyom 8 ispatlanabilir. Bu, @prop:cir-line-distance önermesinin bir doğru için ispatlandığı yolla yapılır: @exr:cns-prove-axiom nasıl yapılacağını gösterir. Yine de onu bir aksiyom olarak listeliyoruz. Böylece bu bölüm Öklid'in çizimleriyle aynı kurallardan başlar ve çizimlerin ispatları o uzun hesaba bağlı kalmaz.
 :::
 
 ## Öklid'in birinci önermesi
@@ -63,7 +63,7 @@ $AB$ bir doğru parçası olsun. Merkezi $A$ olan ve $B$'den geçen çemberi, me
 :::
 
 ::: figure fig:cns-triangles {fig=s16-cns-triangles width=0.85}
-(a) Öklid'in ilk çizimi: yarıçapı $AB$ olan iki çember $C$'de buluşur. (b) Üç uzunluktan bir üçgen. Merkezi $B$ ve yarıçapı $c$ olan çember, merkezi $C$ ve yarıçapı $b$ olan çemberle $A$'da ve $BC$'nin öbür yanındaki ikinci bir $A'$ noktasında buluşur.
+(a) Öklid'in ilk çizimi: yarıçapı $AB$ olan iki çember $C$'de kesişir. (b) Üç uzunluktan bir üçgen. Merkezi $B$ ve yarıçapı $c$ olan çember, merkezi $C$ ve yarıçapı $b$ olan çemberle $A$'da ve $BC$'nin öbür yanındaki ikinci bir $A'$ noktasında kesişir.
 :::
 
 ::: proof
@@ -71,13 +71,13 @@ $d = AB$ olsun. İki çemberin de yarıçapı $d$'dir ve $|d - d| = 0 < d < 2d$ 
 :::
 
 ::: pitfall pit:cns-euclid-gap (Öklid'in ilk boşluğu)
-Öklid'in ispatı, yukarıdakinin ikinci cümlesi olmadan yazılmış hâlidir. $C$ noktasını şekilden alır. Bir şekil, iki çemberin buluştuğunu ispatlayamaz. İşte çemberlerin buluşmadığı bir “düzlem”: yalnızca iki koordinatı da kesir olan $(x, y)$ noktalarını, olağan uzaklıkla birlikte alın. $(0, 0)$ ve $(1, 0)$ merkezli, yarıçapı 1 olan çemberler $(\frac12, \frac{\sqrt3}{2})$ noktasında buluşurdu, ama bu nokta düzlemde değildir, çünkü $\frac{\sqrt3}{2}$ bir kesir değildir. Doğrularla ilgili birçok olgu bu kesirler düzleminde hâlâ geçerlidir. Demek ki iki çemberin buluştuğunu gösteren bir ispat daha fazla bir şey kullanmalıdır ve bizim için bu Aksiyom 8'dir. Kesişim noktasını şekilden okumayın: onu hangi aksiyomun ya da teoremin verdiğini söyleyin.
+Öklid'in ispatı, yukarıdakinin ikinci cümlesi olmadan yazılmış hâlidir. $C$ noktasını şekilden alır. Bir şekil, iki çemberin kesiştiğini ispatlayamaz. İşte çemberlerin kesişmediği bir “düzlem”: yalnızca iki koordinatı da kesir olan $(x, y)$ noktalarını, olağan uzaklıkla birlikte alın. $(0, 0)$ ve $(1, 0)$ merkezli, yarıçapı 1 olan çemberler $(\frac12, \frac{\sqrt3}{2})$ noktasında kesişirdi, ama bu nokta düzlemde değildir, çünkü $\frac{\sqrt3}{2}$ bir kesir değildir. Doğrularla ilgili birçok olgu bu kesirler düzleminde hâlâ geçerlidir. Demek ki iki çemberin kesiştiğini gösteren bir ispat daha fazla bir şey kullanmalıdır ve bizim için bu Aksiyom 8'dir. Kesişme noktasını şekilden okumayın: onu hangi aksiyomun ya da teoremin verdiğini söyleyin.
 :::
 
 Aynı fikir, verilen üç uzunluktan bir üçgen çizer. Bölüm 4 bir üçgenin kenarlarının üçgen eşitsizliğini sağladığını ispatlamış ve karşıtının çember aksiyomunu gerektirdiğini söylemişti. İşte o karşıt.
 
 ::: proposition prop:cns-sss-exists (Üç kenardan bir üçgen)
-$a$, $b$ ve $c$, her biri diğer ikisinin toplamından küçük olan pozitif sayılar olsun. $BC$, uzunluğu $a$ olan bir doğru parçası olsun. Merkezi $B$ ve yarıçapı $c$ olan çemberi, merkezi $C$ ve yarıçapı $b$ olan çemberi çizin. Bunlar bir $A$ noktasında buluşur ve $ABC$, $BC = a$, $CA = b$ ve $AB = c$ olan bir üçgendir. Kenarları bunlar olan her üçgen $ABC$'ye eştir.
+$a$, $b$ ve $c$, her biri diğer ikisinin toplamından küçük olan pozitif sayılar olsun. $BC$, uzunluğu $a$ olan bir doğru parçası olsun. Merkezi $B$ ve yarıçapı $c$ olan çemberi, merkezi $C$ ve yarıçapı $b$ olan çemberi çizin. Bunlar bir $A$ noktasında kesişir ve $ABC$, $BC = a$, $CA = b$ ve $AB = c$ olan bir üçgendir. Kenarları bunlar olan her üçgen $ABC$'ye eştir.
 :::
 
 ::: proof

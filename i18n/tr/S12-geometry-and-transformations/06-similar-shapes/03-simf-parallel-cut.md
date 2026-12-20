@@ -102,7 +102,7 @@ $OA'B'$ üçgeninde @prop:simf-converse, $AB$'nin $A'B'$'ye paralel olduğunu g�
 
 $O$, $A$ ve $B$ aynı doğru üzerindeyse $A'$ ve $B'$ de bu doğru üzerindedir. $A$ ve $B$, $O$'dan çıkan aynı ışın üzerindeyse ve $A$ daha yakınsa $A'B' = OB' - OA' = k \times OB - k \times OA = k \times AB$ olur. Zıt ışınlar üzerindeyseler $A'B' = OA' + OB' = k \times AB$ olur.
 
-Adım 2. Koordinat düzlemi kuralı. @prop:simf-origin önermesini ispatlıyoruz. $P = (x, y)$ olsun. $P$, $x$ ekseni üzerindeyse $P'$ eksenin aynı yarısındadır ve $O$'ya $k$ kat uzaklıktadır, bu yüzden $P' = (kx, 0)$ olur. $y$ ekseni üzerindeki noktalar için de aynı akıl yürütme geçerlidir. Aksi durumda $X = (x, 0)$ olsun, böylece $XP$ dikey bir doğru parçası olur. Büyütme $X$'i $X' = (kx, 0)$ noktasına götürür. Adım 1 gereği $X'P'$, $XP$'ye paraleldir, yani o da dikeydir ve $X'P' = k \times XP$ olur. $P'$ noktası $OP$ ışını üzerindedir ve $x$ ekseninin $P$ ile aynı tarafındadır. Böylece $P' = (kx, ky)$ olur.
+Adım 2. Koordinat düzlemi kuralı. @prop:simf-origin önermesini ispatlıyoruz. $P = (x, y)$ olsun. $P$, $x$ ekseni üzerindeyse $P'$ eksenin aynı yarısındadır ve $O$'ya $k$ kat uzaklıktadır, bu yüzden $P' = (kx, 0)$ olur. $y$ ekseni üzerindeki noktalar için de aynı akıl yürütme geçerlidir. Aksi durumda $X = (x, 0)$ olsun, böylece $XP$ düşey bir doğru parçası olur. Büyütme $X$'i $X' = (kx, 0)$ noktasına götürür. Adım 1 gereği $X'P'$, $XP$'ye paraleldir, yani o da düşeydir ve $X'P' = k \times XP$ olur. $P'$ noktası $OP$ ışını üzerindedir ve $x$ ekseninin $P$ ile aynı tarafındadır. Böylece $P' = (kx, ky)$ olur.
 
 Adım 2 yalnızca Adım 1'i kullanır. Bu yüzden bundan sonra @prop:simf-origin, @prop:simf-any-centre ve @prop:simf-two-centres önermelerini kullanabiliriz.
 

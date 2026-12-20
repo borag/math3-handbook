@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-1611'de astronom Johannes Kepler, bir arkadaşına yeni yıl hediyesi olarak küçük bir kitap verdi. Kitabın adı Altı köşeli kar tanesi üzerine idi. Kepler, her kar tanesinin neden beş ya da yedi değil de altı koluna sahip olduğunu sordu. Soruyu yanıtlayamadı ama nar tohumları gibi küçük yuvarlak topların nasıl bir arada durabileceğine baktı. Aynı kitapta, aynı boyutta topları dizmenin en iyi yolunu tahmin etti: satıcıların pazarda portakalları dizdiği yol. Bu tahmin ancak 1998'de, uzun bir bilgisayar taramasıyla ispatlandı. Sonra bir matematikçi ekibi bu ispatı, ispatları denetleyen bilgisayar programlarıyla satır satır kontrol etti. Çalışmayı 2014'te bitirdiler ve 2017'de yayımladılar [@hales2017]. Bugün kar tanesinin altı kolunun, su moleküllerinin buzda birbirine tutunma biçiminden geldiğini biliyoruz.
+1611'de astronom Johannes Kepler, bir arkadaşına yeni yıl hediyesi olarak küçük bir kitap verdi. Kitabın adı Altı köşeli kar tanesi üzerine idi. Kepler, her kar tanesinin neden beş ya da yedi değil de altı koluna sahip olduğunu sordu. Soruyu cevaplayamadı ama nar tohumları gibi küçük yuvarlak topların nasıl bir arada durabileceğine baktı. Aynı kitapta, aynı boyutta topları dizmenin en iyi yolunu tahmin etti: satıcıların pazarda portakalları dizdiği yol. Bu tahmin ancak 1998'de, uzun bir bilgisayar taramasıyla ispatlandı. Sonra bir matematikçi ekibi bu ispatı, ispatları denetleyen bilgisayar programlarıyla satır satır kontrol etti. Çalışmayı 2014'te bitirdiler ve 2017'de yayımladılar [@hales2017]. Bugün kar tanesinin altı kolunun, su moleküllerinin buzda birbirine tutunma biçiminden geldiğini biliyoruz.
 :::
 
 ## Buradan nereye

@@ -16,7 +16,7 @@ Biliyor musunuz? “%70'e varan indirim” yazan bir dükkân, %70 indirimi yaln
 
 ## Buradan nereye
 
-Bölüm 8, bankadaki para için değişim çarpanını kullanır. Basit faiz her yıl aynı tutarı ekler. Bileşik faiz ise @sec:changes-in-a-row içindeki gibi her yıl aynı değişim çarpanıyla çarpar. S11 İfadeler ve Denklemler cildinde $1 + \tfrac{p}{100}$ değişim çarpanı bir katsayıdır ve @prop:pch-back ile verilen geri adım, $m \times x = y$ denkleminin çözümüdür. Daha sonra, aynı değişim çarpanıyla tekrar tekrar yapılan bir değişim üstel büyümeyi verir.
+Bölüm 8, bankadaki para için değişim çarpanını kullanır. Basit faiz her yıl aynı tutarı ekler. Bileşik faiz ise @sec:changes-in-a-row kısmındaki gibi her yıl aynı değişim çarpanıyla çarpar. S11 İfadeler ve Denklemler cildinde $1 + \tfrac{p}{100}$ değişim çarpanı bir katsayıdır ve @prop:pch-back ile verilen geri adım, $m \times x = y$ denkleminin çözümüdür. Daha sonra, aynı değişim çarpanıyla tekrar tekrar yapılan bir değişim üstel büyümeyi verir.
 
 ## Başka kitaplar
 

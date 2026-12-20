@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in haritasında iki sayı doğrusu var. Biri ızgaranın altında sağa doğru, öbürü sol kenarında yukarı doğru gidiyor. İkisi köşede buluşuyor ve orada ikisi de 0'ı gösteriyor. Bu köşe ızgaranın **orijin**idir. Kim'in haritasında kapı orijinde.
+Kim'in haritasında iki sayı doğrusu var. Biri ızgaranın altında sağa doğru, öbürü sol kenarında yukarı doğru gidiyor. İkisi köşede kesişiyor ve orada ikisi de 0'ı gösteriyor. Bu köşe ızgaranın **orijin**idir. Kim'in haritasında kapı orijinde.
 
 Izgaranın iki çizgisinin kesiştiği bir noktayı adlandırmak için orijinden başlayın. Önce ne kadar sağa, sonra ne kadar yukarı gittiğinizi sayın. @fig:pog-across 3 sağa ve 2 yukarıda olan bir noktayı gösteriyor. Onu $(3, 2)$ diye yazarız: iki sayı parantez içinde, aralarında bir virgül.
 

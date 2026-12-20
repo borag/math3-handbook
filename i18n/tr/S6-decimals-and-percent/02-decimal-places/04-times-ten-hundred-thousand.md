@@ -1,5 +1,5 @@
 ---
-title: 10, 100 ve 1000 ile çarpmak
+title: 10, 100 ve 1000 ile çarpma
 source: content/S6-decimals-and-percent/02-decimal-places/04-times-ten-hundred-thousand.md
 source_hash: "935ef705"
 translator: agent:tr-claude-sonnet-5-5-2026-12

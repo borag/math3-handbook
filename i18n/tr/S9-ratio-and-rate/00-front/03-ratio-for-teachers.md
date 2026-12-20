@@ -8,13 +8,13 @@ reviewed_by: ""
 
 Bu kitap, okulun altıncı ve yedinci yıllarındaki öğrenciler ile matematiğe yeniden başlayan yetişkinler içindir. Bu yaştaki bir öğrenci metni kendi başına okur. Sizin göreviniz onunla metin üzerine konuşmaktır: “Nereden biliyorsun?” diye sormak, gerekçeleri dinlemek ve her bölümün sonundaki küçük projeleri vermek.
 
-## Kitap ne öğretir
+## Kitap ne öğretiyor
 
 Kitap çarpımsal akıl yürütmeyi kurar. İki nicelik aynı çarpanla birlikte değişiyorsa aralarında bir oran vardır. Yumurta sayısı 2'den 6'ya çıkarsa un 3 bardaktan 9 bardağa çıkar, çünkü ikisi de 3 ile çarpılmıştır. Kitaptaki bütün konular bu tek fikirden çıkar. Birim oran, bir birime düşen orandır. Yüzde, 100'e göre bir orandır. Ölçek, bir çizimin gerçek nesneye oranıdır. Doğru orantı, aynı oranda olan ikililer kümesidir ve grafiği 0'dan geçen bir doğrudur.
 
 Kitap üç aracı tekrar tekrar kullanır: oran tablosu, çift sayı doğrusu ve grafik. Önceki kitaplardaki şerit modeli, oranda paylaştırma ve yüzde için geri döner. Sonunda öğrenci $y = kx$ kuralını yazar ve $k$ sabitini kullanır. Bu, cebire ilk adımdır. Denklemlerin kendisi S11 İfadeler ve Denklemler cildini bekler.
 
-## Üç sık görülen güçlük
+## Üç sık güçlük
 
 ### İkisine de aynı sayıyı eklemek
 

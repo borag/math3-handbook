@@ -60,5 +60,5 @@ Açılış hikâyesindeki bahçe tarhının çiti 20 m uzunluğundadır. Çitin 
 1. Bir halı 2.5 m uzunluğunda ve 1.5 m genişliğinde. Halının çevresine kaç metre kenarlık gerekir?
 2. Kare biçimli bir tarlanın kenarları 40 m. Her köşede bir direk var, sonra çit boyunca her 5 m'de bir direk duruyor. Kaç direk vardır?
 3. 30 cm'ye 20 cm'lik bir resmin 3 cm genişliğinde bir çerçevesi var. Çerçevenin dış kenarının çevre uzunluğu kaçtır?
-4. Bandın her metresi 2 tutuyor. @ex:perim-desk içindeki masanın çevresindeki bant ne kadar tutar? Dükkân yalnızca tam metre sattığı için önce tam metreye yukarı yuvarlayın.
+4. Bandın her metresi 2 tutuyor. @ex:perim-desk örneğindeki masanın çevresindeki bant ne kadar tutar? Dükkân yalnızca tam metre sattığı için önce tam metreye yukarı yuvarlayın.
 :::

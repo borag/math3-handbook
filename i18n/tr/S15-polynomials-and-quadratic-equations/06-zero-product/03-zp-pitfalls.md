@@ -14,10 +14,10 @@ $x^2 = 3x$ denklemine bakın. Aceleci bir öğrenci her iki tarafı $x$'e böler
 
 Hata bölmededir. Her iki tarafı $x$'e ancak $x \ne 0$ ise bölebiliriz, öğrenci ise $x$'in 0 olup olmadığını bilmiyordu. Güvenli yöntem bütün terimleri bir tarafa taşır ve çarpanlarına ayırır:
 $$ x^2 - 3x = 0, \qquad x(x - 3) = 0, \qquad x = 0 \ \text{ya da} \ x = 3. $$
-@fig:zp-lost-root içinde iki kök, $y = x^2$ ve $y = 3x$ grafiklerinin buluştuğu iki nokta olarak gösterilmiştir.
+@fig:zp-lost-root içinde iki kök, $y = x^2$ ve $y = 3x$ grafiklerinin kesiştiği iki nokta olarak gösterilmiştir.
 
 ::: figure fig:zp-lost-root {fig=s15-zp-lost-root width=0.5}
-$y = x^2$ parabolü ve $y = 3x$ doğrusu iki noktada, $x = 0$ ve $x = 3$ noktalarında buluşur. $x$'e bölmek yalnızca $(3, 9)$ noktasını bulur.
+$y = x^2$ parabolü ve $y = 3x$ doğrusu iki noktada, $x = 0$ ve $x = 3$ noktalarında kesişir. $x$'e bölmek yalnızca $(3, 9)$ noktasını bulur.
 :::
 
 ::: pitfall pit:zp-divide (Bilinmeyene bölmeyin)
@@ -69,10 +69,10 @@ Güvenli yöntem önce sağ tarafı 0 yapar:
 $$ x^2 + x - 6 = 6, \qquad x^2 + x - 12 = 0, \qquad (x + 4)(x - 3) = 0. $$
 Yani $x = -4$ ya da $x = 3$. $x = -4$'ü kontrol edin: $(-6) \cdot (-1) = 6$. 8 ve 3 yazan öğrenci $-4$ kökünü kaybetmiş ve yanlış kök olan 8'i eklemiştir.
 
-@fig:zp-product-six içinde kökler, $y = (x - 2)(x + 3)$ grafiğinin $y = 6$ doğrusuyla buluştuğu noktalar olarak gösterilmiştir.
+@fig:zp-product-six içinde kökler, $y = (x - 2)(x + 3)$ grafiğinin $y = 6$ doğrusuyla kesiştiği noktalar olarak gösterilmiştir.
 
 ::: figure fig:zp-product-six {fig=s15-zp-product-six width=0.5}
-$y = (x - 2)(x + 3)$ grafiği $y = 6$ doğrusuyla $x = -4$ ve $x = 3$ noktalarında buluşur. Yanlış yöntemden gelen 8 sayısı orada yoktur.
+$y = (x - 2)(x + 3)$ grafiği $y = 6$ doğrusuyla $x = -4$ ve $x = 3$ noktalarında kesişir. Yanlış yöntemden gelen 8 sayısı orada yoktur.
 :::
 
 ::: pitfall pit:zp-not-zero (Yalnızca sıfır çarpım ayrılır)
@@ -108,10 +108,10 @@ Her iki tarafın karesini alın: $x^2 = 2x + 3$, yani $x^2 - 2x - 3 = 0$ ve $(x 
 Şimdi kontrol etmeliyiz, çünkü kare alma kök ekleyebilir. $x = 3$ için: $\sqrt{9} = 3$, yani 3 bir köktür. $x = -1$ için: $\sqrt{1} = 1$ ve bu $-1$ değildir. Yani $-1$ bir kök değildir. O, $x = -\sqrt{2x + 3}$ denkleminin, yani @prop:zp-squaring içindeki $A = -B$ denkleminin köküdür. Tek kök 3'tür.
 :::
 
-@fig:zp-extra-root nedenini gösterir. $y = x$ doğrusu düz çizgili $y = \sqrt{2x + 3}$ eğrisiyle yalnızca bir kez buluşur. Kare alma, kesik çizgili $y = -\sqrt{2x + 3}$ eğrisini de hesaba katar ve doğru bu eğriyle yanlış kökte buluşur.
+@fig:zp-extra-root nedenini gösterir. $y = x$ doğrusu düz çizgili $y = \sqrt{2x + 3}$ eğrisiyle yalnızca bir kez kesişir. Kare alma, kesik çizgili $y = -\sqrt{2x + 3}$ eğrisini de hesaba katar ve doğru bu eğriyle yanlış kökte kesişir.
 
 ::: figure fig:zp-extra-root {fig=s15-zp-extra-root width=0.5}
-$y = x$ doğrusu $y = \sqrt{2x + 3}$ eğrisiyle (düz çizgili) $(3, 3)$ noktasında buluşur. $(-1, -1)$ noktası (içi boş) kesik çizgili $y = -\sqrt{2x + 3}$ eğrisi üzerindedir, bu yüzden $-1$, kare almanın eklediği fazladan bir köktür.
+$y = x$ doğrusu $y = \sqrt{2x + 3}$ eğrisiyle (düz çizgili) $(3, 3)$ noktasında kesişir. $(-1, -1)$ noktası (içi boş) kesik çizgili $y = -\sqrt{2x + 3}$ eğrisi üzerindedir, bu yüzden $-1$, kare almanın eklediği fazladan bir köktür.
 :::
 
 ::: pitfall pit:zp-check-squares (Kare aldıktan sonra kontrol edin)

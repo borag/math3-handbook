@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$x + 3$ ile $x - 3$ ifadelerini bir tabloyla çarpın: $x^2 - 3x + 3x - 9 = x^2 - 9$. Ortadaki iki terim birbirini götürür ve yalnızca iki kare kalır. Bu, her toplamın ona karşılık gelen farkla çarpımında olur.
+$x + 3$ ile $x - 3$ ifadelerini bir ızgarayla çarpın: $x^2 - 3x + 3x - 9 = x^2 - 9$. Ortadaki iki terim birbirini götürür ve yalnızca iki kare kalır. Bu, her toplamın ona karşılık gelen farkla çarpımında olur.
 
 ::: theorem thm:sp-difference-squares (İki kare farkı)
 Her $a$ ve $b$ sayısı için,

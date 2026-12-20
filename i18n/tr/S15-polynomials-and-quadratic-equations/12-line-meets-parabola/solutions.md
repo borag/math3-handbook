@@ -110,7 +110,7 @@ Burada $P = \frac{S^2 - 25}{2}$'dir. Tek ortak nokta $S^2 = 4P$ olduğunda vard�
 :::
 
 ::: hint exr:sys-tangent-perpendicular
-(a) $2tx - t^2 = 2ux - u^2$ denklemini çözün: denklem $2(t - u)x = (t - u)(t + u)$ olur. $t - u \ne 0$ ile bölün. Sonra $y = 2t \cdot \frac{t + u}{2} - t^2 = tu$ bulunur. (b) Eğimler $2t$ ve $2u$'dur. Teğetler $4tu = -1$ olduğunda diktir, yani $tu = -\frac14$. (a) şıkkına göre bu, buluşma noktasının $y$ koordinatıdır.
+(a) $2tx - t^2 = 2ux - u^2$ denklemini çözün: denklem $2(t - u)x = (t - u)(t + u)$ olur. $t - u \ne 0$ ile bölün. Sonra $y = 2t \cdot \frac{t + u}{2} - t^2 = tu$ bulunur. (b) Eğimler $2t$ ve $2u$'dur. Teğetler $4tu = -1$ olduğunda diktir, yani $tu = -\frac14$. (a) şıkkına göre bu, kesişme noktasının $y$ koordinatıdır.
 :::
 
 ::: hint exr:sys-two-points-line

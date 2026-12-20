@@ -71,7 +71,7 @@ Her cümleyi doğru yapan iki sayı bulun. Mümkünse birden fazla cevap bulun. 
 :::
 
 ::: exercise exr:war-play {level=3}
-@sec:compare-numbers içindeki “Sayı savaşı” oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Kartlar eşit olduğunda cümleyi $=$ ile yazın. Hangi kart çifti karşılaştırmak için en kolay? Hangisi en zor?
+@sec:compare-numbers kısmındaki “Sayı savaşı” oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Kartlar eşit olduğunda cümleyi $=$ ile yazın. Hangi kart çifti karşılaştırmak için en kolay? Hangisi en zor?
 :::
 
 ## Konuşalım

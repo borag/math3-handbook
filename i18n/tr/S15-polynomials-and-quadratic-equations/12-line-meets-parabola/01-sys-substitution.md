@@ -39,7 +39,7 @@ Kontrol: $4 = 2^2$ ve $4 = 2 + 2$; $1 = (-1)^2$ ve $1 = -1 + 2$. @fig:sys-substi
 :::
 
 ::: figure fig:sys-substitution {fig=s15-sys-substitution width=0.8}
-$y = x^2$ parabolü ile $y = x + 2$ doğrusu $(-1, 1)$ ve $(2, 4)$ noktalarında buluşur. $x^2 - x - 2 = 0$ denkleminin $-1$ ve $2$ kökleri, ortak noktaların $x$ koordinatlarıdır.
+$y = x^2$ parabolü ile $y = x + 2$ doğrusu $(-1, 1)$ ve $(2, 4)$ noktalarında kesişir. $x^2 - x - 2 = 0$ denkleminin $-1$ ve $2$ kökleri, ortak noktaların $x$ koordinatlarıdır.
 :::
 
 3. adımdaki denklemin kökleri, ortak noktaların $x$ koordinatlarıdır. $x^2 - x - 2$ ifadesi $x^2 - (x + 2)$ farkıdır, yani parabolün doğrunun üstündeki yüksekliğidir. Parabol doğrunun üstünde olduğu yerde pozitif, altında olduğu yerde negatif, ortak noktalarda ise 0'dır.

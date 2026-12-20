@@ -12,7 +12,7 @@ reviewed_by: ""
 4. Polinomun derecesi, standart biçimindeki en büyük üstür ve $a_n$ onun baş katsayısıdır. İkinci dereceden polinom, $a \ne 0$ olmak üzere $ax^2 + bx + c$ biçimindedir.
 5. Polinomları toplamak ya da çıkarmak için benzer terimleri toplayın. Parantezin önündeki eksi işareti, içindeki her terimin işaretini değiştirir.
 6. Bir toplamın derecesi en çok büyük olan derece kadardır. Derece, ancak dereceler eşit olduğunda ve baş katsayıların toplamı 0 olduğunda daha küçük olur.
-7. Polinomları çarpmak için birinin her terimini ötekinin her terimiyle çarpın (bir tablo işe yarar), sonra benzer terimleri toplayın.
+7. Polinomları çarpmak için birinin her terimini ötekinin her terimiyle çarpın (bir ızgara işe yarar), sonra benzer terimleri toplayın.
 8. Bir çarpımın derecesi, derecelerin toplamıdır ve baş katsayısı baş katsayıların çarpımıdır. Bu yüzden 0 olmayan polinomların çarpımı 0 değildir.
 9. Onluk tabandaki bir sayı, rakamları katsayı olan bir polinomun $x = 10$ için değeridir. Alt alta çarpma, polinomları çarpıp ardından eldeleri aktarmaktır.
 10. Bir toplamın ya da bir çarpımın değeri, değerlerin toplamı ya da çarpımıdır. Değerlerle yapılan bir kontrol bir açılımın yanlış olduğunu gösterebilir ama doğru olduğunu ispatlayamaz.

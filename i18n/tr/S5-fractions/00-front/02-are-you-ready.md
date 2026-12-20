@@ -29,5 +29,5 @@ Cevaplar kitabın sonundadır (@sec:answers-tests). Her cevabın yanında, o kon
 15. Boşlukları doldurun. 1 m ___ cm'dir. 1 kg ___ g'dır. 1 km ___ m'dir. 1 saat ___ dakikadır.
 
 ::: figure fig:ready-line {fig=s5-ready-line width=0.8}
-0'dan 10'a kadar bir sayı doğrusu. Her tam sayıda bir çentik var. Yalnızca 0 ve 10'un sayıları yazılı. Bir nokta çentiklerden birinin üzerinde duruyor.
+0'dan 10'a kadar bir sayı doğrusu. Her doğal sayıda bir çentik var. Yalnızca 0 ve 10'un sayıları yazılı. Bir nokta çentiklerden birinin üzerinde duruyor.
 :::

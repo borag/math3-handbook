@@ -31,7 +31,7 @@ Her puanı yüzde olarak yazın. (a) 10 üzerinden 9 (b) 20 üzerinden 14 (c) 25
 :::
 
 ::: exercise exr:pcof-sale-tags {level=1}
-Bir mağazada indirimde şu fiyatlar var: 30 olan bir şapkada %10 indirim, 60 olan bir çantada %50 indirim ve 100 olan bir lambada %25 indirim. Her biri için indirimi ve ödenecek fiyatı bulun.
+Bir dükkânda indirimde şu fiyatlar var: 30 olan bir şapkada %10 indirim, 60 olan bir çantada %50 indirim ve 100 olan bir lambada %25 indirim. Her biri için indirimi ve ödenecek fiyatı bulun.
 :::
 
 ::: exercise exr:pcof-steps {level=2}
@@ -43,7 +43,7 @@ Her miktarı %10, %5 ve %1 adımlarıyla bulun. Adımlarınızı gösterin. (a) 
 :::
 
 ::: exercise exr:pcof-two-shops {level=2}
-A mağazası bir oyuncağı 120'ye %25 indirimle satıyor. B mağazası aynı oyuncağı 100'e %5 indirimle satıyor. Oyuncak hangi mağazada daha ucuzdur ve ne kadar?
+A dükkânı bir oyuncağı 120'ye %25 indirimle satıyor. B dükkânı aynı oyuncağı 100'e %5 indirimle satıyor. Oyuncak hangi dükkânda daha ucuzdur ve ne kadar?
 :::
 
 ::: exercise exr:pcof-quiz-order {level=2}
@@ -71,12 +71,12 @@ Kim, 500 g unu yüzlük bir kareye, her hücreye aynı miktarda gelecek şekilde
 :::
 
 ::: exercise exr:pcof-whole-discounts {level=3}
-Bir mağaza, %20 indirim için de %25 indirim için de doğal sayı veren bir fiyat istiyor. 1'den 100'e kadar olan hangi fiyatlar uygundur? Cevabınızı açıklayın.
+Bir dükkân, %20 indirim için de %25 indirim için de doğal sayı veren bir fiyat istiyor. 1'den 100'e kadar olan hangi fiyatlar uygundur? Cevabınızı açıklayın.
 :::
 
 ## Konuşalım
 
 - Okuldaki kitap satışının hikâyesini bir yetişkine anlatın. 40'ın %25'i kadar indirimin 10 olduğunu bir şerit üzerinde gösterin.
-- Bir mağazada ya da gazetede bir indirim tabelası bulun. Bir fiyat seçin ve indirimi iki yolla bulun.
+- Bir dükkânda ya da gazetede bir indirim tabelası bulun. Bir fiyat seçin ve indirimi iki yolla bulun.
 - Bir miktarın %20'si neden o miktarın 20'ye bölünmesi değildir?
 - İki çocuğun sınavlarının toplam puanları farklı. Hangisinin daha iyi yaptığını nasıl görebilirler?

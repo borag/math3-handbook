@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Artık iki kural biliyorsunuz: önce parantez gelir, çarpma ve bölme de toplamadan ve çıkarmadan önce gelir. Bir soru kaldı. Aynı türden iki işaret olduğunda ne yaparsınız?
 
-## Üç basamak
+## Üç adım
 
 İşte anlaşmanın tamamı. Buna **işlem önceliği** diyoruz.
 

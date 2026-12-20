@@ -13,7 +13,7 @@ Bir kuş denizin 12 m üzerinde uçuyor, bir dalgıç da yüzeyin 12 m altında 
 Uzaklık asla negatif değildir. İki nokta arasındaki birimleri sayar ve yönü önemsemez. Bir sayının 0'dan uzaklığının kendine özgü bir adı vardır.
 
 ::: definition def:opp-absolute-value (Mutlak değer) {lean="none: school language for the absolute value as a distance on the line; Lean has abs"}
-Bir sayının **mutlak değer**i, sayı doğrusu üzerinde 0'dan uzaklığıdır. Bir $a$ sayısının mutlak değerini, her iki yanına birer dikey çizgi koyarak $\lvert a \rvert$ biçiminde yazarız.
+Bir sayının **mutlak değer**i, sayı doğrusu üzerinde 0'dan uzaklığıdır. Bir $a$ sayısının mutlak değerini, her iki yanına birer düşey çizgi koyarak $\lvert a \rvert$ biçiminde yazarız.
 :::
 
 @fig:opp-distance üç mutlak değeri gösteriyor. $-5$ sayısı 0'dan 5 birim uzakta olduğu için $\lvert -5 \rvert = 5$. $5$ sayısı da 0'dan 5 birim uzakta olduğu için $\lvert 5 \rvert = 5$. $-2.5$ sayısı 0'dan 2.5 birim uzakta olduğu için $\lvert -2.5 \rvert = 2.5$.

@@ -39,11 +39,11 @@ Aynı kurallar $a \le b$ için de geçerlidir: $<$ yerine $\le$, $>$ yerine $\ge
 ::: proof
 $a < b$ cümlesi, $b$ sayısı $a$'nın sağında olduğu için $b - a$ farkının pozitif bir sayı olduğunu söyler. Her kısımda bu ölçütü kullanırız.
 
-1. kısım. $(b + c) - (a + c)$ farkı $b - a$ ifadesine eşittir. Bu fark pozitiftir, dolayısıyla $a + c < b + c$. $c$ çıkarmak $-c$ eklemektir, bu yüzden aynı gerekçe geçerlidir.
+1. madde. $(b + c) - (a + c)$ farkı $b - a$ ifadesine eşittir. Bu fark pozitiftir, dolayısıyla $a + c < b + c$. $c$ çıkarmak $-c$ eklemektir, bu yüzden aynı gerekçe geçerlidir.
 
-2. kısım. $bc - ac$ farkı $(b - a)c$ ifadesine eşittir. Bu, iki pozitif sayının çarpımıdır, dolayısıyla pozitiftir. O hâlde $ac < bc$.
+2. madde. $bc - ac$ farkı $(b - a)c$ ifadesine eşittir. Bu, iki pozitif sayının çarpımıdır, dolayısıyla pozitiftir. O hâlde $ac < bc$.
 
-3. kısım. Yine $bc - ac = (b - a)c$. Şimdi $b - a$ pozitif, $c$ negatiftir, bu yüzden çarpım negatiftir. O hâlde $bc < ac$; bu da $ac > bc$ ile aynıdır.
+3. madde. Yine $bc - ac = (b - a)c$. Şimdi $b - a$ pozitif, $c$ negatiftir, bu yüzden çarpım negatiftir. O hâlde $bc < ac$; bu da $ac > bc$ ile aynıdır.
 
 $c$ ile bölmek, $\frac{1}{c}$ ile çarpmaktır. $\frac{1}{c}$ sayısı $c$ ile aynı işaretlidir, bu yüzden bölme de çarpmayla aynı kuralları izler.
 :::
@@ -51,7 +51,7 @@ $c$ ile bölmek, $\frac{1}{c}$ ile çarpmaktır. $\frac{1}{c}$ sayısı $c$ ile 
 ::: lean prop:ine-moves
 :::
 
-İspat, $bc - ac = (b - a)c$ dağılma özelliğini ve bir çarpımın işaretine ilişkin kuralı kullanır. $c = -1$ için 3. kısım, @fig:ine-mirror içindeki aynalamaya karşılık gelir.
+İspat, $bc - ac = (b - a)c$ dağılma özelliğini ve bir çarpımın işaretine ilişkin kuralı kullanır. $c = -1$ için 3. madde, @fig:ine-mirror içindeki aynalamaya karşılık gelir.
 
 Bu hamleler, [[equivalent-equations|denk denklemler]] veren hamlelerin denklemler için yaptığı gibi, bir eşitsizliği ona denk bir eşitsizliğe dönüştürür. Her hamle geri alınabilir. $3$ eklemek, $3$ çıkarılarak geri alınır. $-2$ ile çarpmak $-2$'ye bölünerek geri alınır ve bu da işareti eski yönüne döndürür.
 

@@ -50,7 +50,7 @@ $2x^2 - 7x + 3 = 0$ denkleminde $D = 49 - 24 = 25$ ve kökleri $\frac{7 \pm 5}{4
 $x^2 - 10x + 21 = 0$ denkleminin kökleri, formülleri grafikte gösterir (@fig:vieta-parabola). $y = x^2 - 10x + 21$ parabolünün ekseni köklerin tam ortasındadır (@prop:par-factored-axis), yani $x = \frac{r + s}{2} = 5$ noktasında, toplamın yarısındadır. Tepe noktasının yüksekliği $21 - 25 = -4$'tür.
 
 ::: figure fig:vieta-parabola {fig=s15-vieta-parabola width=0.8}
-$y = x^2 - 10x + 21$ parabolü $x$ ekseniyle 3 ve 7 köklerinde buluşur. Ekseni olan $x = 5$, köklerin toplamının yarısındadır ve her kök eksenden 2 uzaklıktadır.
+$y = x^2 - 10x + 21$ parabolü $x$ ekseniyle 3 ve 7 köklerinde kesişir. Ekseni olan $x = 5$, köklerin toplamının yarısındadır ve her kök eksenden 2 uzaklıktadır.
 :::
 
 ::: pitfall pit:vieta-no-roots (Kökü olmayan formüller)

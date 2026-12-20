@@ -21,25 +21,25 @@ Ad, iki sayının ne olduğunu söyler. $x$'in önündeki sayı eğimdir, sonda 
 3. $y = \tfrac{2}{3}x$: eğim $\tfrac{2}{3}$, $y$-kesişimi 0'dır.
 4. $y = 5$: eğim 0, $y$-kesişimi 5'tir. Bunu $y = 0x + 5$ diye okuyabiliriz.
 
-$y = 3 - 2x$ denklemi eğim-kesişim biçiminde yazılmamıştır ama onu bu biçime getirebiliriz: $y = -2x + 3$. $x = 4$ denklemi bu biçime getirilemez. Doğrusu dikeydir ve Kısım 3 bunu ele alır.
+$y = 3 - 2x$ denklemi eğim-kesişim biçiminde yazılmamıştır ama onu bu biçime getirebiliriz: $y = -2x + 3$. $x = 4$ denklemi bu biçime getirilemez. Doğrusu düşeydir ve Kısım 3 bunu ele alır.
 
-## Dikey olmayan her doğrunun böyle bir denklemi vardır
+## Düşey olmayan her doğrunun böyle bir denklemi vardır
 
 Bölüm 2, her $y = mx + b$ denkleminin bir doğru verdiğini gösterdi. Şimdi ters yöne gidiyoruz: doğrudan denkleme.
 
 ::: theorem thm:yeq-unique (Bir doğrunun denklemi)
-$L$ dikey olmayan bir doğru olsun. Eğimi $m$, $y$-kesişimi $b$ olsun. O hâlde $L$, $y = mx + b$ denkleminin grafiğidir. Eğim-kesişim biçiminde yazılmış başka hiçbir denklemin grafiği $L$ değildir.
+$L$ düşey olmayan bir doğru olsun. Eğimi $m$, $y$-kesişimi $b$ olsun. O hâlde $L$, $y = mx + b$ denkleminin grafiğidir. Eğim-kesişim biçiminde yazılmış başka hiçbir denklemin grafiği $L$ değildir.
 :::
 
 ::: proof
-$L$ doğrusu dikey olmadığından düşey ekseni tam olarak bir $A = (0, b)$ noktasında keser. Yani $y$-kesişimi $b$ vardır. Bölüm 2'ye göre $L$ doğrusunun bir $m$ eğimi de vardır.
+$L$ doğrusu düşey olmadığından düşey ekseni tam olarak bir $A = (0, b)$ noktasında keser. Yani $y$-kesişimi $b$ vardır. Bölüm 2'ye göre $L$ doğrusunun bir $m$ eğimi de vardır.
 
 $B = (1, m + b)$ olsun. $A$'dan $B$'ye eğim $\frac{(m + b) - b}{1 - 0} = m$'dir. Bölüm 2'deki bir noktanın doğru üzerinde olup olmadığını kontrol etme kuralına göre $B$ noktası $L$ üzerindedir. Böylece $L$, $A$ ve $B$ noktalarından geçen doğrudur. Bölüm 2'nin ana teoremine göre $y = mx + b$ denkleminin grafiği de $A$ ve $B$ noktalarından geçen doğrudur. İki farklı noktadan yalnızca bir doğru geçer. Demek ki $L$, $y = mx + b$ denkleminin grafiğidir.
 
 Şimdi $L$ doğrusunun $y = m'x + b'$ denkleminin de grafiği olduğunu varsayalım. @prop:yeq-y-intercept uyarınca bu grafiğin $y$-kesişimi $b'$'dür ve Bölüm 2'ye göre eğimi $m'$'dür. Ama $L$ doğrusunun bir tane $y$-kesişimi ve bir tane eğimi vardır. Bu yüzden $b' = b$ ve $m' = m$ olur, iki denklem aynıdır.
 :::
 
-Böylece dikey olmayan her doğrunun $y = mx + b$ biçiminde bir “adı” vardır ve iki farklı ad iki farklı doğru verir. Bir doğrunun “denklemi”nden söz edebilmemizin nedeni budur.
+Böylece düşey olmayan her doğrunun $y = mx + b$ biçiminde bir “adı” vardır ve iki farklı ad iki farklı doğru verir. Bir doğrunun “denklemi”nden söz edebilmemizin nedeni budur.
 
 ## Denklemden doğruya
 
@@ -52,7 +52,7 @@ Adım 1. İki sayıyı okuyun. $y$-kesişimi $-2$, eğim $\tfrac{3}{4}$'tür.
 
 Adım 2. Düşey eksen üzerinde $(0, -2)$ noktasını işaretleyin.
 
-Adım 3. $\tfrac{3}{4}$ eğimi, 4 yatay değişim ve 3 dikey değişim demektir. Sağa 4, yukarı 3 yürüyün: $(4, 1)$ noktasına varırsınız. Bir kez daha yürüyün: $(8, 4)$.
+Adım 3. $\tfrac{3}{4}$ eğimi, 4 yatay değişim ve 3 düşey değişim demektir. Sağa 4, yukarı 3 yürüyün: $(4, 1)$ noktasına varırsınız. Bir kez daha yürüyün: $(8, 4)$.
 
 Adım 4. Noktalardan geçen doğruyu çizin. Bir noktayı denklemde kontrol edin: $\tfrac{3}{4} \times 4 - 2 = 3 - 2 = 1$.
 :::

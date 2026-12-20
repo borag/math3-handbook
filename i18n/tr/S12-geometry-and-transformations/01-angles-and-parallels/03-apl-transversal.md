@@ -25,15 +25,15 @@ $t$ keseni $l$ doğrusunu $A$ noktasında, $m$ doğrusunu $B$ noktasında keser 
 Aşağıdaki her ad, biri $A$ noktasında, biri $B$ noktasında olan bir açı çifti içindir.
 
 ::: definition def:apl-corresponding (Yöndeş açılar)
-Bir kesenin iki kesişim noktasındaki iki açı, kesişim noktalarında aynı konumdaysa **yöndeş açılar**dır. Bu açılar kesenin aynı yanındadır ve kendi doğrularının da aynı yanındadır.
+Bir kesenin iki kesişme noktasındaki iki açı, kesişme noktalarında aynı konumdaysa **yöndeş açılar**dır. Bu açılar kesenin aynı yanındadır ve kendi doğrularının da aynı yanındadır.
 :::
 
 ::: definition def:apl-alternate (İç ters açılar)
-Bir kesenin iki kesişim noktasındaki iki açı, ikisi de iki doğrunun arasındaysa ve kesenin farklı yanlarındaysa **iç ters açılar**dır.
+Bir kesenin iki kesişme noktasındaki iki açı, ikisi de iki doğrunun arasındaysa ve kesenin farklı yanlarındaysa **iç ters açılar**dır.
 :::
 
 ::: definition def:apl-co-interior (Karşı durumlu açılar)
-Bir kesenin iki kesişim noktasındaki iki açı, ikisi de iki doğrunun arasındaysa ve kesenin aynı yanındaysa **karşı durumlu açılar**dır.
+Bir kesenin iki kesişme noktasındaki iki açı, ikisi de iki doğrunun arasındaysa ve kesenin aynı yanındaysa **karşı durumlu açılar**dır.
 :::
 
 @fig:apl-eight içindeki çiftler şunlardır:

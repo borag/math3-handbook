@@ -77,7 +77,7 @@ Lan evinden 600 m uzaklıktaki bir dükkâna yürüyor. Yürüyüş 10 dakika s�
 :::
 
 ::: exercise exr:lgraph-burn-out {level=3}
-@exr:lgraph-candle içindeki muma bakın. Mum her 10 dakikada aynı uzunlukta kısalıyor. Bu böyle sürerse mum kaç dakika sonra biter?
+@exr:lgraph-candle alıştırmasındaki muma bakın. Mum her 10 dakikada aynı uzunlukta kısalıyor. Bu böyle sürerse mum kaç dakika sonra biter?
 :::
 
 ::: exercise exr:lgraph-cut-scale {level=3}

@@ -69,9 +69,9 @@ $A = (0, 0)$, $B = (8, 0)$ ve $C = (2, 6)$ olsun.
 
 (a) Ağırlık merkezi $G$'yi bulun.
 
-(b) Çevrel çemberin merkezi $O$'yu, $AB$ ile $AC$'nin orta dikmelerinin kesişim noktası olarak bulun.
+(b) Çevrel çemberin merkezi $O$'yu, $AB$ ile $AC$'nin orta dikmelerinin kesişme noktası olarak bulun.
 
-(c) Diklik merkezi $H$'yi, $C$ ve $A$ köşelerinden inen yüksekliklerin kesişim noktası olarak bulun.
+(c) Diklik merkezi $H$'yi, $C$ ve $A$ köşelerinden inen yüksekliklerin kesişme noktası olarak bulun.
 
 (d) $O$, $G$ ve $H$'nin bir doğru üzerinde olduğunu ve $GH = 2\,OG$ olduğunu kontrol edin.
 :::

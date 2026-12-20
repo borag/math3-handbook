@@ -16,7 +16,7 @@ Mai'nin her zamanki karışımını şeritlerle çizin: 2 kutu şurup ve 3 kutu 
 (a) Şeritlerle gösterilen $2 : 3$ karışımı. (b) Her kutusu ikiye bölünmüş aynı şeritler. Şimdi 4 parça şurup ve 6 parça su var, bu yüzden $4 : 6$, $2 : 3$ ile aynı karışımdır.
 :::
 
-Mai'nin büyük sürahisinde 4 tam bardak şurup ve 6 tam bardak su var. Bu, @prop:rat-groups içindeki gibi, $2 : 3$ oranından 2 gruptur. Her grubun tadı her zamanki bardağıyla aynıdır ve ikisi birlikte dökülünce de tat aynı kalır. Bu yüzden $2 : 3$ ve $4 : 6$ oranları aynı karışımı anlatır. Bu oranlara denk deriz.
+Mai'nin büyük sürahisinde 4 tam bardak şurup ve 6 tam bardak su var. Bu, @prop:rat-groups önermesindeki gibi, $2 : 3$ oranından 2 gruptur. Her grubun tadı her zamanki bardağıyla aynıdır ve ikisi birlikte dökülünce de tat aynı kalır. Bu yüzden $2 : 3$ ve $4 : 6$ oranları aynı karışımı anlatır. Bu oranlara denk deriz.
 
 ::: definition def:eqr-equivalent (Denk oranlar) {lean="none: school language for a ratio as a scaled pair; the proposition below gives the rule"}
 $a : b$ oranının her iki terimini aynı sayıyla çarparak $c : d$ oranını elde edebiliyorsanız $a : b$ ve $c : d$ oranlarına **denk oran**lar denir. $a : b$ oranının $c : d$ oranına denk olduğunu da söyleriz ve $a : b = c : d$ yazarız.
@@ -50,7 +50,7 @@ Her içeceğin şurup olan kısmı. (a) $2 : 3$ karışımı: şurup içeceğin 
 
 Ortak payda 45 ile $\tfrac{2}{5} = \tfrac{18}{45}$ ve $\tfrac{4}{9} = \tfrac{20}{45}$ olur. Yani Leo'nun sürahisi Mai'nin bardağından daha yoğundur. Her iki terime aynı miktarı eklemek denk bir oran vermez.
 
-::: example ex:eqr-not-equivalent (Bir karşı örnek)
+::: example ex:eqr-not-equivalent (Örnek olmayan bir durum)
 $3 : 4$ oranı $5 : 6$ oranına denk mi? 3'ten 5'e 2 ekliyorsunuz, 4'ten 6'ya da 2 ekliyorsunuz. Ama 3'ten 5 elde etmek için $\tfrac{5}{3}$ ile çarpmanız gerekir ve $4 \times \tfrac{5}{3} = \tfrac{20}{3}$, bu da 6 değildir. $3 : 4$ oranının iki terimini birden $5 : 6$ oranının terimlerine götüren tek bir sayı yoktur. Yani bu oranlar denk değildir.
 :::
 

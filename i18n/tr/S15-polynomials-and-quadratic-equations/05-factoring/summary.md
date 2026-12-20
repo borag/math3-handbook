@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 1. Bir polinomu çarpanlarına ayırmak, onu daha basit polinomların çarpımı olarak yazmaktır. Her çarpanlara ayırma, açılımla kontrol edilir.
-2. Önce terimlerin en büyük ortak çarpanını dışarı alın: katsayıların en büyük ortak böleni ile her harfin en küçük kuvvetinin çarpımı. Ortak bir parantez de aynı biçimde dışarı alınır.
+2. Önce terimlerin en büyük ortak bölenini dışarı alın: katsayıların en büyük ortak böleni ile her harfin en küçük kuvvetinin çarpımı. Ortak bir parantez de aynı biçimde dışarı alınır.
 3. Gruplandırarak çarpanlara ayırma, terimleri ortak çarpanı olan gruplara böler ve sonra bütün gruplarda ortak olan bir parantezi dışarı alır: $ax + ay + bx + by = (a + b)(x + y)$.
 4. $x^2 + bx + c$ ikinci dereceden üç terimlisi, ancak ve ancak $p + q = b$ ve $pq = c$ olduğunda $(x + p)(x + q)$ olur. $b$ ile $c$'nin işaretleri, $p$ ile $q$'nun işaretlerini söyler.
 5. $ax^2 + bx + c$ ifadesini çarpanlarına ayırmak için orta terimi ayırın: $m + n = b$ ve $mn = ac$ olan $m$ ve $n$ sayılarını bulun, $bx = mx + nx$ yazın ve gruplandırın.

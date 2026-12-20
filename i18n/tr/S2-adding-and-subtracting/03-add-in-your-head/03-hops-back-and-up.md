@@ -28,7 +28,7 @@ Ben, $63 - 28$ işlemini başka bir yolla yapıyor. Şöyle düşünüyor: “28
 
 Ben, 28'den 30'a 2 sıçrıyor. Sonra 30'dan 60'a 30 sıçrıyor. Sonra 60'tan 63'e 3 sıçrıyor. Sıçramaları topluyor: $2 + 30 + 3 = 35$. Bu, Lan'ın bulduğu cevapla aynıdır.
 
-::: proposition prop:head-count-up (Çıkarmak için ileriye doğru sayma)
+::: proposition prop:head-count-up (Çıkarmak için ileriye doğru sayın)
 $63 - 28$ işlemini bulmak için 28'den başlayıp 63'e doğru ileriye doğru sıçrayabilirsiniz. Sıçramaların toplamı farkı verir.
 :::
 

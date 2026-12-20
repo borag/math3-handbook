@@ -36,7 +36,7 @@ Adım 3. Dört duvarcı bunu paylaşır: $48 \div 4 = 12$ gün.
 Adım 4. Kontrol edin: 12, Adım 1'in söylediği gibi 8'den büyüktür ve $4 \times 12 = 48$.
 :::
 
-## Hız ve süre
+## Hız ve zaman
 
 ::: example ex:ivp-train (Daha yavaş bir tren)
 Bir tren bir şehirden ötekine 90 km/sa hızla 4 saatte gidiyor. Hatta çalışma olan bir günde yalnızca 60 km/sa hızla gidebiliyor. Yolculuk ne kadar sürer?
@@ -82,7 +82,7 @@ Bir zeminin karoları başka türden bir toplam verir: bir alan. Bir boydaki kar
 Kare karolarla döşenmiş 120 cm'ye 180 cm'lik bir zemin. (a) Kenarı 20 cm olan karolar: 6'ya 9, yani 54 karo. (b) Kenarı 30 cm olan karolar: 4'e 6, yani 24 karo. (c) Kenarı 60 cm olan karolar: 2'ye 3, yani 6 karo.
 :::
 
-::: example ex:ivp-tiles (Bir zemindeki karolar)
+::: example ex:ivp-tiles (Zemindeki karolar)
 @fig:ivp-tiles içindeki zeminin alanı $120 \times 180 = 21\,600$ santimetrekaredir.
 
 - 20 cm'lik bir karonun alanı $20 \times 20 = 400$ santimetrekaredir ve $21\,600 \div 400 = 54$ karo gerekir.
@@ -99,7 +99,7 @@ Alan yerine karonun kenarına bakın. 30 cm'den 60 cm'ye geçerken kenar iki kat
 Bu kısımdaki her problem bir varsayıma dayanır. Varsayımı cevapla birlikte yazın.
 
 - İşçiler: bütün işçiler aynı hızla çalışır ve daha çok işçi birbirini engellemez.
-- Hız ve süre: hız bütün yolculuk boyunca aynı kalır.
+- Hız ve zaman: hız bütün yolculuk boyunca aynı kalır.
 - Yiyecek: her kişi her gün aynı miktarda yer.
 - Karolar: karolar zemine boşluksuz oturur ve hiçbir karo kesilmez.
 

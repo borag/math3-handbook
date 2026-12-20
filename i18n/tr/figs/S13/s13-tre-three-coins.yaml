@@ -1,2 +1,12 @@
 # The labels of figs/S13/s13-tre-three-coins.py in Turkish.
 'heads': 'tura'
+'$\mathrm{H}$': '$\mathrm{T}$'
+'$\mathrm{T}$': '$\mathrm{Y}$'
+'$\mathrm{HHH}\quad 3$': '$\mathrm{TTT}\quad 3$'
+'$\mathrm{HHT}\quad 2$': '$\mathrm{TTY}\quad 2$'
+'$\mathrm{HTH}\quad 2$': '$\mathrm{TYT}\quad 2$'
+'$\mathrm{HTT}\quad 1$': '$\mathrm{TYY}\quad 1$'
+'$\mathrm{THH}\quad 2$': '$\mathrm{YTT}\quad 2$'
+'$\mathrm{THT}\quad 1$': '$\mathrm{YTY}\quad 1$'
+'$\mathrm{TTH}\quad 1$': '$\mathrm{YYT}\quad 1$'
+'$\mathrm{TTT}\quad 0$': '$\mathrm{YYY}\quad 0$'

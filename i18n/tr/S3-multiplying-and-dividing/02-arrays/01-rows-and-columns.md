@@ -19,7 +19,7 @@ Pullar 4'erli 3 satır oluşturur. Her satır 4'lük bir gruptur, bu yüzden diz
 :::
 
 ::: proof (Neden işe yarar)
-Bir dizilimde her satırda aynı sayıda nesne vardır. Bu yüzden satırlar eşit gruplardır. Her satır için bir grup vardır. 4'lük 3 grubun $3 \times 4$ olduğunu @sec:times-sign içinde öğrendiniz.
+Bir dizilimde her satırda aynı sayıda nesne vardır. Bu yüzden satırlar eşit gruplardır. Her satır için bir grup vardır. 4'lük 3 grubun $3 \times 4$ olduğunu @sec:times-sign kısmında öğrendiniz.
 :::
 
 @fig:arr-rows (b) içindeki düğmeler satırlar hâlinde duruyor ama satırların uzunluğu aynı değil. Bunlar bir dizilim değildir. Düğmeleri saymak için satırları toplayın: $4 + 2 + 3 = 9$.

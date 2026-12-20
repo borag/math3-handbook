@@ -52,7 +52,7 @@ Bazı bölümlerde ayrıca “Bir bilgisayar bunu denetledi” adlı bir kutu va
 
 Bu kitap çok sayıda doğru çizer. Yanınızda kareli kâğıt ve bir cetvel bulundurun. Metin bir grafik çizdiğinde siz de çizin. Önce eksenleri yapın, üzerlerine sayıları yazın, sonra noktaları işaretleyin. Çözümlü bir örnek bir adım verdiğinde, onu okumadan önce adımı yapın. Grafik çizen bir hesap makinesi ya da bir bilgisayar doğruları hızlı çizebilir ve iyi bir kontroldür. Ama her kısmın ilk doğrularını elle çizin, çünkü eliniz sayıların nereye gittiğini böyle öğrenir.
 
-Bu kitaptaki grafiklerin çoğu iki eksende aynı ölçeği kullanır. Hikâyelerle ilgili bazı grafikler farklı ölçekler kullanır, örneğin yatayda 1 saat, dikeyde 10 km. Bir resimden eğimi okumadan önce eksenlerdeki sayılara her zaman bakın.
+Bu kitaptaki grafiklerin çoğu iki eksende aynı ölçeği kullanır. Hikâyelerle ilgili bazı grafikler farklı ölçekler kullanır, örneğin yatayda 1 saat, düşeyde 10 km. Bir resimden eğimi okumadan önce eksenlerdeki sayılara her zaman bakın.
 
 ## İşaretler, para ve birimler
 

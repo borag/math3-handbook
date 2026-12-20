@@ -17,7 +17,7 @@ Bir doğru ve üzerinde bir $P$ noktası var. $P$'den geçen ve bu doğruya dik 
 :::
 
 ::: example ex:ruc-perp-at-point (Doğrunun bir noktasında dikme)
-Adım 1. Merkezi $P$ olan ve doğruyu iki noktada kesen bir çember çizin. Kesişim noktalarına $A$ ve $B$ deyin.
+Adım 1. Merkezi $P$ olan ve doğruyu iki noktada kesen bir çember çizin. Kesişme noktalarına $A$ ve $B$ deyin.
 
 Adım 2. Pergeli $PA$'dan daha fazla açın. Bu yarıçapla $A$ ve $B$ merkezli, doğrunun üstünde bir $C$ noktasında kesişen yaylar çizin.
 
@@ -31,7 +31,7 @@ Neden işe yarar: $PA = PB$, çünkü ikisi de Adım 1'deki çemberin yarıçap�
 Şimdi $P$ noktası doğru üzerinde değil. $P$'den geçen ve bu doğruya dik olan doğruyu çizmek istiyorsunuz. Bu doğrunun dikme ayağı $F$, doğrunun $P$'ye en yakın noktasıdır ve $PF$ uzunluğu $P$'nin doğruya uzaklığıdır.
 
 ::: example ex:ruc-perp-from-point (Doğrunun dışındaki bir noktadan dikme)
-Adım 1. Merkezi $P$ olan ve doğruyu iki noktada kesen bir yay çizin. Kesişim noktalarına $A$ ve $B$ deyin.
+Adım 1. Merkezi $P$ olan ve doğruyu iki noktada kesen bir yay çizin. Kesişme noktalarına $A$ ve $B$ deyin.
 
 Adım 2. $A$ ve $B$ merkezli, aynı yarıçaplı ve doğrunun öbür tarafında bir $D$ noktasında kesişen yaylar çizin.
 
@@ -51,7 +51,7 @@ Bu bölümdeki çizimlerle bazı açıları açıölçer olmadan tam olarak çiz
 :::
 
 - $90^\circ$: @ex:ruc-perp-at-point içindeki gibi bir doğrunun bir noktasında dikme çizin.
-- $60^\circ$: @prop:ruc-equilateral içindeki gibi bir $AB$ doğru parçası üzerinde eşkenar üçgen çizin. Bölüm 2 gereği her açısı $60^\circ$'dir. Uygulamada yalnızca $A$ merkezli ve $B$'den geçen bir yay ile $B$ merkezli aynı yarıçaplı kısa bir yay çizersiniz ve $A$'yı kesişim noktası $C$ ile birleştirirsiniz.
+- $60^\circ$: @prop:ruc-equilateral içindeki gibi bir $AB$ doğru parçası üzerinde eşkenar üçgen çizin. Bölüm 2 gereği her açısı $60^\circ$'dir. Uygulamada yalnızca $A$ merkezli ve $B$'den geçen bir yay ile $B$ merkezli aynı yarıçaplı kısa bir yay çizersiniz ve $A$'yı kesişme noktası $C$ ile birleştirirsiniz.
 - $30^\circ$: $60^\circ$'lik bir açının açıortayını çizin.
 - $45^\circ$: $90^\circ$'lik bir açının açıortayını çizin.
 
@@ -80,7 +80,7 @@ P'den geçen bir doğru l'yi Q'da keser. Q'daki l ile QP arasındaki açı, P'ni
 :::
 
 ::: example ex:ruc-parallel (Bir noktadan geçen paralel)
-Adım 1. $P$'den geçen ve $l$'yi kesen herhangi bir doğru çizin. Kesişim noktasına $Q$ deyin.
+Adım 1. $P$'den geçen ve $l$'yi kesen herhangi bir doğru çizin. Kesişme noktasına $Q$ deyin.
 
 Adım 2. $P$'de, @ex:ruc-copy-angle içindeki gibi, $Q$'daki $l$ ile $QP$ arasındaki açıyı kopyalayın. Kopyayı $QP$ doğrusu üzerinde $P$'nin ötesine, $Q$'daki açıyla $QP$'nin aynı tarafına koyun.
 

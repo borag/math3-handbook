@@ -50,12 +50,12 @@ Demek ki iki iki terimlinin çarpımında, benzer terimleri toplamadan önce dö
 (c) $(x^2 + 1)(x - 2) = x^3 - 2x^2 + x - 2$. Burada benzer terim yoktur, bu yüzden dört çarpımın dördü de kalır.
 :::
 
-## Tablo yöntemi
+## Izgara yöntemi
 
-Daha uzun polinomlar için çarpımları bir tabloya yazarız. Bir polinomun terimlerini üst satıra, ötekinin terimlerini sol sütuna koyun. Her hücreye, sütununun başındaki terimle satırının başındaki terimin çarpımı yazılır. @fig:poly-grid, $\left(x^2 + 2x - 1\right)(x - 3)$ çarpımını gösterir.
+Daha uzun polinomlar için çarpımları bir ızgaraya yazarız. Bir polinomun terimlerini üst satıra, ötekinin terimlerini sol sütuna koyun. Her hücreye, sütununun başındaki terimle satırının başındaki terimin çarpımı yazılır. @fig:poly-grid, $\left(x^2 + 2x - 1\right)(x - 3)$ çarpımını gösterir.
 
 ::: figure fig:poly-grid {fig=s15-poly-grid width=0.75}
-$\left(x^2 + 2x - 1\right)(x - 3)$ için tablo. Üstte üç terim ve solda iki terim $3 \cdot 2 = 6$ hücre verir. Benzer terimler, sağ üstten sol alta giden aynı eğik doğru üzerinde durur. Boyalı iki hücrede $x^2$ terimleri, yani $-3x^2$ ve $2x^2$ vardır.
+$\left(x^2 + 2x - 1\right)(x - 3)$ için ızgara. Üstte üç terim ve solda iki terim $3 \cdot 2 = 6$ hücre verir. Benzer terimler, sağ üstten sol alta giden aynı eğik doğru üzerinde durur. Boyalı iki hücrede $x^2$ terimleri, yani $-3x^2$ ve $2x^2$ vardır.
 :::
 
 Altı hücreyi toplarız. Benzer terimler sola doğru inen doğrular üzerinde durur, çünkü sağa atılan bir adım kuvveti 1 artırır, aşağı atılan bir adım 1 azaltır.
@@ -65,7 +65,7 @@ Artık açılıştaki iddiayı ispatlayabiliriz. Önce @ex:poly-binomials sonucu
 $$ V = x\left(4x^2 - 100x + 600\right) = 4x^3 - 100x^2 + 600x. $$
 
 ::: example ex:poly-grid
-$\left(x^2 + 3x - 1\right)\left(2x^2 - x + 4\right)$ çarpımını hesaplayın. Tabloda $3 \cdot 3 = 9$ hücre vardır.
+$\left(x^2 + 3x - 1\right)\left(2x^2 - x + 4\right)$ çarpımını hesaplayın. Izgarada $3 \cdot 3 = 9$ hücre vardır.
 
 | $\times$ | $2x^2$ | $-x$ | $4$ |
 | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ Kuvvetlere göre toplarız: $x^4$: $2$; $x^3$: $-1 + 6 = 5$; $x^2$: $4 - 3 - 2 =
 :::
 
 ::: pitfall pit:poly-missing-term
-$k$ terimli bir polinomla $l$ terimli bir polinomun çarpımında, benzer terimleri toplamadan önce $kl$ çarpım vardır. Daha az yazdıysanız bir çarpım eksiktir. En sık görülen hata $(x + 3)(x - 2) = x^2 - 6$ yazmaktır: ortadaki iki çarpım $-2x$ ve $3x$ kaybolur. Doğru çarpım $x^2 + x - 6$'dır. Toplamadan önce tablonun hücrelerini ya da yazdığınız satırdaki çarpımları sayın.
+$k$ terimli bir polinomla $l$ terimli bir polinomun çarpımında, benzer terimleri toplamadan önce $kl$ çarpım vardır. Daha az yazdıysanız bir çarpım eksiktir. En sık görülen hata $(x + 3)(x - 2) = x^2 - 6$ yazmaktır: ortadaki iki çarpım $-2x$ ve $3x$ kaybolur. Doğru çarpım $x^2 + x - 6$'dır. Toplamadan önce ızgaranın hücrelerini ya da yazdığınız satırdaki çarpımları sayın.
 :::
 
 ## Bir çarpımın derecesi
@@ -89,7 +89,7 @@ $p$ ve $q$, 0 olmayan polinomlar olsun; dereceleri $m$ ve $n$, baş katsayılar�
 :::
 
 ::: proof
-$p = ax^m + (\text{derecesi } m\text{'den küçük terimler})$ ve $q = bx^n + (\text{derecesi } n\text{'den küçük terimler})$ yazın; $a \ne 0$ ve $b \ne 0$ olsun. $pq$ için olan tabloda her hücre, $p$'nin bir terimi ile $q$'nun bir teriminin çarpımını içerir. @prop:poly-mono-product önermesine göre hücrenin üssü, iki üssün toplamıdır.
+$p = ax^m + (\text{derecesi } m\text{'den küçük terimler})$ ve $q = bx^n + (\text{derecesi } n\text{'den küçük terimler})$ yazın; $a \ne 0$ ve $b \ne 0$ olsun. $pq$ için olan ızgarada her hücre, $p$'nin bir terimi ile $q$'nun bir teriminin çarpımını içerir. @prop:poly-mono-product önermesine göre hücrenin üssü, iki üssün toplamıdır.
 
 İki baş terimin hücresi $ax^m \cdot bx^n = abx^{m+n}$ içerir. Öteki her hücrede, $p$'nin üssü $m$'den küçük bir terimi ya da $q$'nun üssü $n$'den küçük bir terimi ya da ikisi birden vardır. Bu hücrenin üssü en çok $m + n - 1$'dir. Demek ki $x^{m+n}$ kuvvetini taşıyan tek hücre baş terimlerin hücresidir ve hiçbir hücre daha yüksek bir kuvvet taşımaz.
 
@@ -114,7 +114,7 @@ $p \ne 0$ ve $q \ne 0$ ise @prop:poly-degree-product önermesine göre $pq \ne 0
 (c) Bir çarpımın sabit terimi, sabit terimlerin çarpımıdır, çünkü iki sabit terimin hücresi $x$ içermeyen tek hücredir. $(x + 2)(x + 3)(x + 4)$ için bu $2 \cdot 3 \cdot 4 = 24$'tür. Tam çarpım $x^3 + 9x^2 + 26x + 24$'tür.
 :::
 
-Polinomların çarpımları, sayıların çarpımlarının kurallarına uyar: $pq = qp$, $(pq)r = p(qr)$ ve $p(q + r) = pq + pr$. Örneğin $qp$ için olan tablo, $pq$ için olan tablonun satırları ve sütunları değiştirilmiş hâlidir, bu yüzden hücreleri aynıdır. Demek ki $(x + 2)(x + 3)(x + 4)$ ifadesinde önce çarpanlardan herhangi ikisini çarpabiliriz.
+Polinomların çarpımları, sayıların çarpımlarının kurallarına uyar: $pq = qp$, $(pq)r = p(qr)$ ve $p(q + r) = pq + pr$. Örneğin $qp$ için olan ızgara, $pq$ için olan ızgaranın satırları ve sütunları değiştirilmiş hâlidir, bu yüzden hücreleri aynıdır. Demek ki $(x + 2)(x + 3)(x + 4)$ ifadesinde önce çarpanlardan herhangi ikisini çarpabiliriz.
 
 ::: example ex:poly-three-factors
 $(x + 2)(x + 3)(x + 4)$ çarpımını hesaplamak için önce $(x + 2)(x + 3) = x^2 + 5x + 6$ bulunur. Sonra
@@ -128,7 +128,7 @@ Bir toplamın kuvveti, kuvvetlerin toplamı değildir. $(x + 3)^2$, $(x + 3)(x +
 
 ::: check chk:poly-multiplying
 1. $-4x\left(x^2 - 3x + 2\right)$ ve $(2x - 5)(x + 3)$ çarpımlarını hesaplayın.
-2. $\left(x^2 - x + 2\right)(x + 1)$ çarpımını bir tabloyla hesaplayın.
+2. $\left(x^2 - x + 2\right)(x + 1)$ çarpımını bir ızgarayla hesaplayın.
 3. Tam çarpımı yazmadan $(2x^3 - 1)(3x^2 + x + 5)$ çarpımının derecesini, baş katsayısını ve sabit terimini verin.
 4. $(x - 1)(x + 1) = x^2 - 1$ doğru mu? Açarak kontrol edin.
 :::

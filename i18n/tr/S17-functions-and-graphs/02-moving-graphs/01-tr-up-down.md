@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir top yerden yukarı doğru atılıyor. $t$ saniye sonra yüksekliği $h(t) = 20t - 5t^2$ metredir. Şimdi bir kız aynı topu aynı biçimde yerden 15 m yüksekteki bir balkondan atıyor. Her anda top, öncekinden 15 m daha yüksektedir. Yeni yükseklik $h(t) + 15$ olur. Yeni yüksekliğin grafiği, eski grafiğin 15 birim yukarı ötelenmiş hâlidir. Bu kısımda bunu her fonksiyon için ispatlayacağız.
 
-## Kaydırılacak bir şekil
+## Hareket ettirilecek bir şekil
 
 Formüldeki bir değişikliğin ne yaptığını görmek için grafiği belirgin bir şekle sahip bir fonksiyona ihtiyacımız var. Tanım kümesi $[-3, 3]$ olan ve grafiği şu dört noktadan geçen kırık çizgi olan $f$ fonksiyonunu kullanıyoruz:
 $$ (-3, 1), \quad (-1, 3), \quad (1, 0), \quad (3, 2). $$
@@ -37,7 +37,7 @@ Bu harekete **düşey öteleme** denir. Her nokta düşey bir doğru boyunca har
 :::
 
 ::: example ex:tr-up-family
-@fig:tr-up, $y = x^2$, $y = x^2 + 3$ ve $y = x^2 - 2$ grafiklerini gösteriyor. $(0, 0)$ tepe noktası $(0, 3)$ ve $(0, -2)$ noktalarına kayar. $[0, \infty)$ görüntü kümesi $[3, \infty)$ ve $[-2, \infty)$ olur. $y = x^2 - 2$ grafiği $x$ ekseniyle $x^2 = 2$ olduğu yerde, yani $x = \pm\sqrt2$ noktalarında buluşur. $y = x^2 + 3$ grafiği ise eksene hiç değmez.
+@fig:tr-up, $y = x^2$, $y = x^2 + 3$ ve $y = x^2 - 2$ grafiklerini gösteriyor. $(0, 0)$ tepe noktası $(0, 3)$ ve $(0, -2)$ noktalarına kayar. $[0, \infty)$ görüntü kümesi $[3, \infty)$ ve $[-2, \infty)$ olur. $y = x^2 - 2$ grafiği $x$ ekseniyle $x^2 = 2$ olduğu yerde, yani $x = \pm\sqrt2$ noktalarında kesişir. $y = x^2 + 3$ grafiği ise eksene hiç değmez.
 :::
 
 ::: figure fig:tr-up {fig=s17-tr-up width=0.8}
@@ -49,7 +49,7 @@ $y = x^2$ parabolü (düz çizgi) ve kopyaları $y = x^2 + 3$ ile $y = x^2 - 2$ 
 Düşey öteleme tanım kümesini kaydırmaz ama kökleri kaydırır. $g(x) = f(x) + k$ fonksiyonunun kökleri $f(x) = -k$ denkleminin çözümleridir. Bu yüzden düşey öteleme, @ex:tr-up-family içinde olduğu gibi kök oluşturabilir ve kökleri ortadan kaldırabilir.
 
 ::: example ex:tr-roots-shift
-$k$ hangi sayılar olduğunda $x^2 - 4x + k = 0$ denkleminin iki kökü vardır? $x^2 - 4x + k = (x - 2)^2 - 4 + k$ yazın. $y = x^2 - 4x$ grafiğinin tepe noktası $(2, -4)$ noktasıdır. $k$ eklemek tepe noktasını $(2, k - 4)$ noktasına taşır. Parabol yukarı doğru açıldığı için, ancak ve ancak tepe noktası eksenin altındaysa $x$ ekseniyle iki kez buluşur: $k - 4 < 0$, yani $k < 4$. Diskriminant koşulu $16 - 4k > 0$ da aynı cevabı verir.
+$k$ hangi sayılar olduğunda $x^2 - 4x + k = 0$ denkleminin iki kökü vardır? $x^2 - 4x + k = (x - 2)^2 - 4 + k$ yazın. $y = x^2 - 4x$ grafiğinin tepe noktası $(2, -4)$ noktasıdır. $k$ eklemek tepe noktasını $(2, k - 4)$ noktasına taşır. Parabol yukarı doğru açıldığı için, ancak ve ancak tepe noktası eksenin altındaysa $x$ ekseniyle iki kez kesişir: $k - 4 < 0$, yani $k < 4$. Diskriminant koşulu $16 - 4k > 0$ da aynı cevabı verir.
 :::
 
 ::: example ex:tr-reciprocal-up

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kitap okulun beşinci yılındaki bir çocuk ve cebirin ve verinin ilk fikirleriyle baştan yeniden tanışmak isteyen her yetişkin için yazıldı. Kitap Şekiller, Alan ve Hacim (S7) kitabından sonra gelir ve önceki bütün kitapların sayılarını kullanır: doğal sayılar, kesirler, ondalık gösterimler ve yüzdeler. Çocuk metni yardım almadan okuyabilir: cümleler kısadır, her sayfada sorular vardır ve cevaplar kitabın içindedir. Yine de bir yetişkin, çocukla birlikte örüntüleri kurduğunda ve oyunları oynadığında çok yardımcı olur.
 
-## Kitap neyi öğretir
+## Kitap ne öğretiyor
 
 Kitap üç bölüm grubundan oluşur. Bölüm 1 ile 7 ilk cebiri kurar. Bölüm 1 tekrar eden örüntülere ve eşit adımlarla artan sayı listelerine bakar. Bölüm 2, adımdan adıma büyüyen nokta, karo ve kibrit çöpü örüntülerini kurar ve çocuktan her adımı, aynı kalan bir parça ve büyüyen parçalar olarak görmesini ister. Bölüm 3 böyle bir kuralı bir harfle yazar: kibrit çöpünden karelerin $n$. adımında $3 \times n + 1$ kibrit çöpü vardır. Bölüm 4 kuralı bir makineye ve bir girdi-çıktı tablosuna koyar ve bir tablonun kuralını bulur. Bölüm 5 iki sayıyla bir ızgara üzerine noktalar yerleştirir, Bölüm 6 bir kuralı ızgara üzerinde noktalar olarak çizer. Bölüm 7, $4 \times \square + 3 = 31$ gibi bir matematik cümlesindeki kutunun sayısını, adımları ters sırayla geri alarak bulur.
 
@@ -24,7 +24,7 @@ Kitabın kalbi harftir. Japonya'da üst ilkokul yıllarının öğretim program�
 
 Kitap harfleri yumuşak bir biçimde kullanır. Önce $3 \times n + 1$ yazar, kısa yazım olan $3n + 1$'i ancak sonra yazar. Çocuktan bir ifadenin biçimini değiştirmesini ya da iki tarafında da harf olan bir denklemi çözmesini istemez. Bu çalışma S11'de (İfadeler ve Denklemler) başlar. Burada çocuk harfin yerine bir sayı koyar, bir kutunun yerine geçen sayıyı bulur ve bir kuralı bir resimden okur.
 
-## Üç yaygın güçlük
+## Üç sık güçlük
 
 Bu üç hata çocuklar ve yetişkinler arasında yaygındır. Zayıf bir öğrencinin belirtisi değildir. Her bölümde “Aileler için” başlığı altında size bir not vardır. Bu not bölümün amacını, sık yapılan hataları ve nasıl yardım edeceğinizi anlatır.
 

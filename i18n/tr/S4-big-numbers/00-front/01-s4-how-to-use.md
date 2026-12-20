@@ -35,7 +35,7 @@ S2 ve S3'teki sayı doğrusunu, dizilimleri ve şerit modelini de kullanırsın�
 
 Lan, Ben ve Kim üç arkadaş. Onlarla S2'de ve S3'te tanıştınız. Bu kitabın hemen her bölümünde onlarla yeniden buluşursunuz. Bir stadyumdaki koltukları sayarlar, okul fuarı için kutuları paketlerler, uzun bir yürüyüşü ölçerler ve kartlarla oyun oynarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki pek çok hata gerçek öğrencilerin yaptığı hatalardır. Bu yüzden onları tanımak işinize yarar.
 
-## Elinizin altında bulunacak şeyler
+## Elinizin altında bulunması gerekenler
 
 - Birkaç kareli kâğıt. Her kareye bir rakam yazın, böylece basamaklar aynı hizada kalır.
 - Varsa onluk taban blokları, yoksa çubuklar ve plakalar kesmek için kareli kâğıt.

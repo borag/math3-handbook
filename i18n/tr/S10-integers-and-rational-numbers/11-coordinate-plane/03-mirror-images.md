@@ -17,7 +17,7 @@ $A(a, b)$, koordinat düzleminde bir nokta olsun.
 :::
 
 ::: proof
-$A$'nın $x$ eksenine göre ayna görüntüsü, $A$ ile aynı dikey doğru üzerindedir; $x$ ekseninden aynı uzaklıkta, ama diğer taraftadır. Aynı dikey doğru, birinci koordinatın aynı $a$ olması demektir. $b$ ikinci koordinatı, $A$'nın dikey bir sayı doğrusundaki yeridir. 0'ın diğer tarafında ve 0'dan aynı uzaklıkta olan nokta, $b$'nin ters işaretli sayısı olan $-b$'dir. Böylece görüntü $(a, -b)$ olur. $y$ ekseni için görüntü aynı yatay doğru üzerindedir, bu yüzden ikinci koordinat $b$ olarak kalır. Birinci koordinat, ters işaretli sayısı olan $-a$'ya dönüşür; böylece görüntü $(-a, b)$ olur. Orijin için önce $x$ eksenine göre görüntüyü, $(a, -b)$'yi, sonra onun $y$ eksenine göre görüntüsünü alalım. Bu, birinci koordinatı $-a$ yapar ve $-b$'yi değiştirmez; sonuç $(-a, -b)$ olur.
+$A$'nın $x$ eksenine göre ayna görüntüsü, $A$ ile aynı düşey doğru üzerindedir; $x$ ekseninden aynı uzaklıkta, ama diğer taraftadır. Aynı düşey doğru, birinci koordinatın aynı $a$ olması demektir. $b$ ikinci koordinatı, $A$'nın düşey bir sayı doğrusundaki yeridir. 0'ın diğer tarafında ve 0'dan aynı uzaklıkta olan nokta, $b$'nin ters işaretli sayısı olan $-b$'dir. Böylece görüntü $(a, -b)$ olur. $y$ ekseni için görüntü aynı yatay doğru üzerindedir, bu yüzden ikinci koordinat $b$ olarak kalır. Birinci koordinat, ters işaretli sayısı olan $-a$'ya dönüşür; böylece görüntü $(-a, b)$ olur. Orijin için önce $x$ eksenine göre görüntüyü, $(a, -b)$'yi, sonra onun $y$ eksenine göre görüntüsünü alalım. Bu, birinci koordinatı $-a$ yapar ve $-b$'yi değiştirmez; sonuç $(-a, -b)$ olur.
 :::
 
 @fig:quad-mirror, $A(3, 2)$ noktasının üç görüntüsünü gösterir. Dört nokta, merkezi orijinde olan bir dikdörtgenin köşelerini oluşturur.
@@ -50,7 +50,7 @@ Adım 2. İkinci koordinatı ters işaretli sayısıyla değiştirin: 1.5 sayıs
 
 Adım 3. Görüntüyü yazın ve ona yeni bir ad verin: $Q(-4, -1.5)$.
 
-Adım 4. Kontrol: $P$, $x$ ekseninin 1.5 birim üzerinde, $Q$ ise 1.5 birim altındadır; ikisi de $-4$'ten geçen dikey doğru üzerindedir. $Q$'nün $x$ eksenine göre görüntüsü yeniden $P$'dir.
+Adım 4. Kontrol: $P$, $x$ ekseninin 1.5 birim üzerinde, $Q$ ise 1.5 birim altındadır; ikisi de $-4$'ten geçen düşey doğru üzerindedir. $Q$'nün $x$ eksenine göre görüntüsü yeniden $P$'dir.
 :::
 
 Aynı doğruya göre alınan bir ayna görüntüsünün ayna görüntüsü, başladığınız noktadır. Çünkü bir sayının ters işaretli sayısının ters işaretli sayısı yine sayının kendisidir: $-(-b) = b$.

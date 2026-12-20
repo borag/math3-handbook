@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:fair-memory
 1. $\tfrac{1}{6}$. Zarın hafızası yoktur.
 2. İkisinin de olasılığı $\tfrac{1}{16}$'dir.
-3. TT, H, TTT ve HH. Listede 3 değişim var.
+3. YY, T, YYY ve TT. Listede 3 değişim var.
 4. 20 komşu ikili var, bu yüzden yaklaşık $20 \div 2 = 10$ değişim olur.
 :::
 
@@ -39,7 +39,7 @@ Mai $\tfrac{2}{6} = \tfrac{1}{3}$ ile, Leo $\tfrac{4}{6} = \tfrac{2}{3}$ ile kaz
 :::
 
 ::: solution exr:fair-two-heads
-HH, HT, TH ve TT eş olasılıklıdır. Mai HH ile, Leo TT ile kazanır ve her birinin olasılığı $\tfrac{1}{4}$'dir. Oyunların yarısı berabere bitse de oyun adildir.
+TT, TY, YT ve YY eş olasılıklıdır. Mai TT ile, Leo YY ile kazanır ve her birinin olasılığı $\tfrac{1}{4}$'dir. Oyunların yarısı berabere bitse de oyun adildir.
 :::
 
 ::: solution exr:fair-coin-win
@@ -71,7 +71,7 @@ Hiç 6 gelmemesi $5 \times 5 = 25$ ikilide olur, bu yüzden en az bir 6 gelmesi 
 :::
 
 ::: solution exr:fair-three-coins
-8 çıktıdan HHH ve TTT aynı yüzü gösterir, bu yüzden Mai $\tfrac{2}{8}$ ile kazanır. HHT, HTH ve THH tam iki tura içerir, bu yüzden Leo $\tfrac{3}{8}$ ile kazanır. $q : p$ oranı $3 : 2$'dir, bu yüzden Mai 3 puan, Leo 2 puan alır. İki beklenen değer de $\tfrac{2}{8} \times 3 = \tfrac{3}{8} \times 2 = \tfrac{6}{8}$ olur.
+8 çıktıdan TTT ve YYY aynı yüzü gösterir, bu yüzden Mai $\tfrac{2}{8}$ ile kazanır. TTY, TYT ve YTT tam iki tura içerir, bu yüzden Leo $\tfrac{3}{8}$ ile kazanır. $q : p$ oranı $3 : 2$'dir, bu yüzden Mai 3 puan, Leo 2 puan alır. İki beklenen değer de $\tfrac{2}{8} \times 3 = \tfrac{3}{8} \times 2 = \tfrac{6}{8}$ olur.
 :::
 
 ::: solution exr:fair-raffle-two
@@ -91,7 +91,7 @@ $E = \tfrac{2}{10} \times 3 + \tfrac{3}{10} \times 1 + \tfrac{5}{10} \times 0 = 
 :::
 
 ::: solution exr:fair-streak-list
-Seriler HH, TTT, H, T, HHHH ve T'dir ve uzunlukları 2, 3, 1, 1, 4 ve 1'dir. Listede 5 değişim ve 6 seri vardır ve $6 = 5 + 1$.
+Seriler TT, YYY, T, Y, TTTT ve Y'dir ve uzunlukları 2, 3, 1, 1, 4 ve 1'dir. Listede 5 değişim ve 6 seri vardır ve $6 = 5 + 1$.
 :::
 
 ::: solution exr:fair-hot-coin

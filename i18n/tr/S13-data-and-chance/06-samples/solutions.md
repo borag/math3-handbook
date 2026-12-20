@@ -15,7 +15,7 @@ reviewed_by: ""
 
 ::: answer chk:smp-bias
 1. Evet. Otobüs durağındaki öğrencilerin hepsi otobüsle gelir, bu yüzden örneklemde otobüsle gelenler gereğinden fazladır.
-2. Örnekleme yalnızca yanıt vermeyi seçen okurlar girer. Bunlar web sitesini ziyaret eden ve ona önem veren okurlardır ve birçoğu siteyi beğenir. Bu yüzden yanıt büyük olasılıkla fazla yüksektir.
+2. Örnekleme yalnızca cevap vermeyi seçen okurlar girer. Bunlar web sitesini ziyaret eden ve ona önem veren okurlardır ve birçoğu siteyi beğenir. Bu yüzden cevap büyük olasılıkla fazla yüksektir.
 3. Aritmetik ortalama $(20 \times 8 + 30 \times 9) \div 50 = 430 \div 50 = 8.6$ saattir.
 4. Kütüphaneden daha çok öğrenci almak, aynı türden daha çok öğrenci almaktır. Yöntem yine yanlıdır, bu yüzden tahmin yine fazla yüksek kalır.
 :::
@@ -74,7 +74,7 @@ Toplam $12 + 5 + 20 + 8 + 15 + 10 + 25 + 9 = 104$'tür ve örneklemin aritmetik 
 
 ::: solution exr:smp-direction
 1. Fazla yüksek. Spor salonundaki insanlar çoğu kişiden daha fazla spor yapar.
-2. Fazla düşük. Çalışan yetişkinlerin çoğu hafta içi sabah saat 11'de evde değildir, bu yüzden yanıt verenler çoğu kişiden daha az saat çalışır.
+2. Fazla düşük. Çalışan yetişkinlerin çoğu hafta içi sabah saat 11'de evde değildir, bu yüzden cevap verenler çoğu kişiden daha az saat çalışır.
 3. Fazla yüksek. Öğle yemeğini her gün yiyen öğrencilerin onu beğenmesi olasıdır.
 :::
 
@@ -125,7 +125,7 @@ Toplam $0 + 20 + 30 + 45 + 60 + 60 + 90 + 120 + 240 = 665$'tir, bu yüzden aritm
 :::
 
 ::: solution exr:smp-size
-50 öğrenciye sormalıdır. @fig:smp-means içinde görüldüğü gibi daha büyük rastgele örneklemlerin aritmetik ortalamaları daha az değişir, bu yüzden tahmini büyük olasılıkla gerçeğe daha yakın olur. Büyük örneklem ona daha çok zamana mal olur: sorulacak soru ve sayılacak yanıt beş kat fazladır.
+50 öğrenciye sormalıdır. @fig:smp-means içinde görüldüğü gibi daha büyük rastgele örneklemlerin aritmetik ortalamaları daha az değişir, bu yüzden tahmini büyük olasılıkla gerçeğe daha yakın olur. Büyük örneklem ona daha çok zamana mal olur: sorulacak soru ve sayılacak cevap beş kat fazladır.
 :::
 
 ::: hint exr:smp-three-parts

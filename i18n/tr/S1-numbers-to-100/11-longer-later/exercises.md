@@ -67,7 +67,7 @@ Okul saat 8'de başlıyor, öğle yemeği saat 12'de. Bir saat üzerinde 8'den 1
 :::
 
 ::: exercise exr:guess-measure-play {level=3}
-@sec:measure-with-units içindeki Tahmin et ve ölç oyununu oynayın. Aynı şeyle bir tur ataşlarla, bir tur pipetlerle oynayın. Hangi sayı daha büyük? Neden?
+@sec:measure-with-units kısmındaki Tahmin et ve ölç oyununu oynayın. Aynı şeyle bir tur ataşlarla, bir tur pipetlerle oynayın. Hangi sayı daha büyük? Neden?
 :::
 
 ## Konuşalım

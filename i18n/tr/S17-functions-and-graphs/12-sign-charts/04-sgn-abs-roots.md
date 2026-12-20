@@ -18,7 +18,7 @@ $D$ bir gerçek sayı kümesi olsun. $x$ cinsinden iki eşitsizlik, $D$ içinde 
 
 ## Her iki tarafın karesini almak
 
-::: proposition prop:sgn-square (İki tarafın karesini almak)
+::: proposition prop:sgn-square (Her iki tarafın karesini almak)
 $u \ge 0$ ve $v \ge 0$ olsun. O zaman ancak ve ancak $u^2 < v^2$ ise $u < v$ olur, ancak ve ancak $u^2 \le v^2$ ise $u \le v$ olur.
 :::
 
@@ -53,7 +53,7 @@ $x < \frac{3}{2}$ durumu. O zaman $2x - 3 < 0$ olur ve eşitsizlik $-(2x - 3) < 
 :::
 
 ::: figure fig:sgn-abs {fig=s17-sgn-abs width=0.75}
-$y = \lvert 2x - 3 \rvert$ grafiği ve $y = x$ doğrusu. $x = 1$ ve $x = 3$ noktalarında buluşurlar. Bu noktaların arasında mutlak değer grafiği doğrunun altındadır.
+$y = \lvert 2x - 3 \rvert$ grafiği ve $y = x$ doğrusu. $x = 1$ ve $x = 3$ noktalarında kesişirler. Bu noktaların arasında mutlak değer grafiği doğrunun altındadır.
 :::
 
 @ex:sgn-abs-cases örneğini @prop:abs-basic ile de çözebiliriz. $x > 0$ için $\lvert 2x - 3 \rvert < x$ eşitsizliği $-x < 2x - 3 < x$ demektir. $x \le 0$ için çözüm yoktur, çünkü $\lvert 2x - 3 \rvert$, $x \le 0$ olan bir sayıdan hiçbir zaman küçük olmaz.
@@ -88,7 +88,7 @@ $x \ge 0$ durumu. $x + 2 > x^2$ olmalıdır, yani $x^2 - x - 2 < 0$, ya da $(x -
 :::
 
 ::: figure fig:sgn-sqrt {fig=s17-sgn-sqrt width=0.75}
-$y = \sqrt{x + 2}$ grafiği $(-2, 0)$ noktasında başlar ve $[-2, 2)$ üzerinde $y = x$ doğrusunun üstündedir. $(2, 2)$ noktasında buluşurlar. $[-2, -1]$ üzerinde doğru $x$ ekseninin altındadır ve iki tarafın karesini hemen alırsak çözümün bu parçası kaybolur.
+$y = \sqrt{x + 2}$ grafiği $(-2, 0)$ noktasında başlar ve $[-2, 2)$ üzerinde $y = x$ doğrusunun üstündedir. $(2, 2)$ noktasında kesişirler. $[-2, -1]$ üzerinde doğru $x$ ekseninin altındadır ve iki tarafın karesini hemen alırsak çözümün bu parçası kaybolur.
 :::
 
 ::: example ex:sgn-sqrt-less (Bir doğrunun altındaki kök)

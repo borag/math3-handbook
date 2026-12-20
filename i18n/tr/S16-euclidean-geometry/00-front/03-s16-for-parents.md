@@ -16,7 +16,7 @@ Kitabın hedeflediği dönüm noktası, öğrencinin bir teoremi aksiyomlardan v
 
 ## Dört sık güçlük
 
-### İspatlanacak şeyi varsayan ispat
+### İspatlanacak olanı varsayan bir ispat
 
 İki açının eşit olduğunu ispatlaması gereken bir öğrenci, yalnızca açılar eşitse doğru olan bir adım yazar. Bu hataya döngüsel akıl yürütme denir ve kişinin kendi ispatında görülmesi zordur. Bölüm 1 bunu bir “Dikkat” kutusunda gösterir ve birçok alıştırma öğrenciden bir ispattaki hatalı adımı bulmasını ister. Öğrenciden ispatı sondan başa doğru okumasını ve her gerekçenin daha önceki bir satırdan ya da daha önceki bir teoremden geldiğini kontrol etmesini isteyin.
 

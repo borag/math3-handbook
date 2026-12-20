@@ -28,10 +28,10 @@ Durum 2. 0 sayısı bir çözümdür. $x^2 = 0$ ise $|x|^2 = 0$ olur, dolayısı
 
 Durum 1'deki iki çözüm yalnızca işaretleriyle ayrılır. Onları birlikte $x = \pm\sqrt{c}$ diye yazarız ve “artı eksi kök $c$” diye okuruz. $\pm$ işareti iki sayıyı kısa yazmanın bir yoludur: biri $+$ ile, öbürü $-$ ile.
 
-@fig:surd-parabola üç durumu gösteriyor. $x^2 = c$ denkleminin çözümleri, $y = x^2$ grafiğinin $y = c$ doğrusuyla buluştuğu noktaların ilk koordinatlarıdır.
+@fig:surd-parabola üç durumu gösteriyor. $x^2 = c$ denkleminin çözümleri, $y = x^2$ grafiğinin $y = c$ doğrusuyla kesiştiği noktaların ilk koordinatlarıdır.
 
 ::: figure fig:surd-parabola {fig=s15-surd-parabola width=0.8}
-$y = x^2$ grafiği ve üç yatay doğru. $y = 5$ doğrusu grafikle $x = \pm\sqrt{5} \approx \pm 2.24$ olan iki noktada buluşur. $y = 0$ doğrusu grafiğe $x = 0$ olan tek noktada değer. $y = -2$ doğrusu grafikle buluşmaz.
+$y = x^2$ grafiği ve üç yatay doğru. $y = 5$ doğrusu grafikle $x = \pm\sqrt{5} \approx \pm 2.24$ olan iki noktada kesişir. $y = 0$ doğrusu grafiğe $x = 0$ olan tek noktada değer. $y = -2$ doğrusu grafikle kesişmez.
 :::
 
 ::: example ex:surd-square-equation
@@ -56,7 +56,7 @@ Hayır. $\sqrt{9}$ tek bir sayıdır, 3'tür, çünkü bir karekök hiçbir zama
 Hayır. $x^2 = 16$ denkleminin $x = -4$ çözümü de vardır. $x^2 = c$ denkleminin iki tarafının karekökünü alınca @prop:surd-sqrt-square gereğince $x = \sqrt{c}$ değil, $|x| = \sqrt{c}$ elde edersiniz. Negatif çözümü ancak bir karenin kenarında olduğu gibi $x \ge 0$ olduğunu bildiğimizde atarız.
 :::
 
-## Kaydırılmış bir sayının karesi
+## Ötelenmiş bir sayının karesi
 
 Aynı yöntem $(x - h)^2 = c$ denklemini de çözer. $x - h$ ifadesini tek bir bilinmeyen sayı $u$ gibi ele alırız.
 

@@ -28,7 +28,7 @@ Tanımda neden “birim” sözü geçiyor? Çünkü oran, ölçtüğünüz ya d
 - Bir sınıfta her 25 öğrenci için 2 öğretmen var. Öğretmenlerin öğrencilere oranı $2 : 25$'tir.
 - Çay, her 2 su bardağı su için 1 kaşık çayla demlenir. Kaşık çayın su bardağı suya oranı $1 : 2$'dir.
 - Bir bisikletin ön dişlisinde 48, arka dişlisinde 16 diş var. Ön dişlerin arka dişlere oranı $48 : 16$'dır.
-- Bir haritada kâğıt üzerinde 1 cm, yerde 500 m'ye karşılık gelir. Oran 1 cm'ye 500 m'dir. Bunu tek birimle nasıl yazacağınızı @sec:order-and-units içinde görürsünüz.
+- Bir haritada kâğıt üzerinde 1 cm, yerde 500 m'ye karşılık gelir. Oran 1 cm'ye 500 m'dir. Bunu tek birimle nasıl yazacağınızı @sec:order-and-units kısmında görürsünüz.
 :::
 
 ## Tekrar eden gruplar

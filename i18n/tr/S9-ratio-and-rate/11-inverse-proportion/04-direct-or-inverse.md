@@ -10,7 +10,7 @@ Bir fırıncı ekmek satıyor. On ekmek 30'a, 20 ekmek 60'a satılıyor. Bir ö�
 
 ## İki test
 
-Bölüm 9'dan doğru [[proportion]] testini biliyorsunuz: bütün ikililerde $y \div x$ [[ratio|oranı]] aynıdır. @sec:constant-product içinde ters orantı testini gördünüz: bütün ikililerde $x \times y$ çarpımı aynıdır. @fig:ivp-tests bu iki testi üç tabloda gösteriyor.
+Bölüm 9'dan doğru [[proportion]] testini biliyorsunuz: bütün ikililerde $y \div x$ [[ratio|oranı]] aynıdır. @sec:constant-product kısmında ters orantı testini gördünüz: bütün ikililerde $x \times y$ çarpımı aynıdır. @fig:ivp-tests bu iki testi üç tabloda gösteriyor.
 
 ::: figure fig:ivp-tests {fig=s9-ivp-tests width=1}
 Üç tabloda iki test. (a) Her ikilide $y \div x$ 3'tür: nicelikler doğru orantılıdır. (b) Her ikilide $x \times y$ 36'dır: nicelikler ters orantılıdır. (c) $x \times y$ 9, 14 ve 12'dir ve $y \div x$ de değişir: nicelikler ne doğru ne ters orantılıdır.
@@ -30,7 +30,7 @@ Adım 2. Her sütun için çarpımı hesaplayın: $3 \times 20 = 60$, $5 \times 
 Adım 3. Bütün çarpımlar 60. Demek ki $x$ ve $y$ ters orantılıdır ve sabit çarpım 60'tır.
 :::
 
-Adım 1 çabuk bir ilk bakıştır. Bir türü eleyebilir ama öbür türü kanıtlayamaz. Karar veren test Adım 2'dir.
+Adım 1 çabuk bir ilk bakıştır. Bir türü eleyebilir ama öbür türü ispatlayamaz. Karar veren test Adım 2'dir.
 
 ::: proposition prop:ivp-not-both (Asla ikisi birden değil)
 Değerleri değişen iki nicelik hem doğru orantılı hem de ters orantılı olamaz.

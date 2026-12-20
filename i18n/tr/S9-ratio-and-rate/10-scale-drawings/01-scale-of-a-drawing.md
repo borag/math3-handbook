@@ -15,7 +15,7 @@ Bir telefondaki kedi fotoğrafı küçüktür ama fotoğraftaki kedi gerçek ked
 :::
 
 ::: definition def:scl-scale (Ölçek) {lean="none: school name for the ratio of two lengths; the propositions state the facts"}
-Bir ölçekli çizimin **ölçek**i, çizimdeki bir uzunluğun gerçek uzunluğa oranıdır. İki uzunluk da aynı birimle alınır. Ölçek çoğu zaman $1 : n$ diye yazılır: gerçek dünyadaki $n$ birim için çizimde 1 birim.
+Ölçekli bir çizimde, çizimdeki bir uzunluğun gerçek uzunluğa oranına **ölçek** denir. İki uzunluk da aynı birimle alınır. Ölçek çoğu zaman $1 : n$ diye yazılır: gerçek dünyadaki $n$ birim için çizimde 1 birim.
 :::
 
 Mai'nin planının ölçeği $1 : 50$'dir. İki uzunluğun birimi aynı olduğu için ölçeğin birimi yoktur. Plandaki 1 cm odada 50 cm'dir, plandaki 1 mm odada 50 mm'dir ve plandaki 1 m gerçekte 50 m olurdu. Ölçek, iki birimle sözcüklerle de söylenebilir: “1 cm için 50 cm” ya da “2 cm için 1 m”. Bunu oran olarak yazmak için önce birimleri aynı yapın.

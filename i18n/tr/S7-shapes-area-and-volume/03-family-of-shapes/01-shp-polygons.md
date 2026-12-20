@@ -10,12 +10,12 @@ Bir üçgenin, bir karenin ve Lan'ın uçurtmasının kenarlarının hepsi düzd
 
 ## Çokgen nedir?
 
-**Çokgen**, kenarları denen düz [[line-segment|doğru parçalarından]] oluşan, düzlemsel ve kapalı bir şekildir. İki kenarın buluştuğu nokta çokgenin bir [[vertex-of-angle|köşesidir]]. Bir şeklin çokgen olması için şu dört koşulun dördü de sağlanmalıdır:
+**Çokgen**, kenarları denen düz [[line-segment|doğru parçalarından]] oluşan, düzlemsel ve kapalı bir şekildir. İki kenarın kesiştiği nokta çokgenin bir [[vertex-of-angle|köşesidir]]. Bir şeklin çokgen olması için şu dört koşulun dördü de sağlanmalıdır:
 
 1. şekil düzlemseldir, sayfadaki bir çizim gibi;
 2. bütün kenarları düzdür;
 3. şekil kapalıdır: çevresini dolaşıp başladığınız yere dönebilirsiniz;
-4. kenarları yalnızca uçlarında buluşur, her köşede iki kenar.
+4. kenarları yalnızca uçlarında kesişir, her köşede iki kenar.
 
 @fig:shp-polygon-or-not içindeki altı şekli bu dört koşulla kontrol edin.
 
@@ -24,7 +24,7 @@ Altı şekil. Hangileri çokgendir?
 :::
 
 ::: example ex:shp-which-polygons (Çokgen mi, değil mi?)
-@fig:shp-polygon-or-not içindeki şekillere bakın. A şeklinin beş düz kenarı var ve şekil kapalı, bu yüzden bir çokgendir. B şekli kapalı değildir: iki ucu buluşmaz. C şekli bir oka benzer. İçe doğru bir çentiği vardır ama yedi kenarı da düzdür, kenarları yalnızca uçlarında buluşur ve şekil kapalıdır. Bu yüzden C bir çokgendir. D şeklinin eğri bir kenarı var, bu yüzden çokgen değildir. E şekli bir üçgendir, yani çokgendir. F şeklinde iki kenar ortada birbirini keser, bu yüzden F çokgen değildir.
+@fig:shp-polygon-or-not içindeki şekillere bakın. A şeklinin beş düz kenarı var ve şekil kapalı, bu yüzden bir çokgendir. B şekli kapalı değildir: iki ucu birleşmez. C şekli bir oka benzer. İçe doğru bir çentiği vardır ama yedi kenarı da düzdür, kenarları yalnızca uçlarında kesişir ve şekil kapalıdır. Bu yüzden C bir çokgendir. D şeklinin eğri bir kenarı var, bu yüzden çokgen değildir. E şekli bir üçgendir, yani çokgendir. F şeklinde iki kenar ortada birbirini keser, bu yüzden F çokgen değildir.
 :::
 
 ## Kenar sayısına göre adlar
@@ -61,7 +61,7 @@ Bazı çokgenler özeldir, çünkü bütün parçaları aynıdır. **Düzgün ç
 Ben, @fig:shp-regular içindeki (b) resminde yer alan altıgene bakıp şöyle diyor: “Bütün kenarları eşit, o hâlde düzgündür.” Ama iki açısı öbür dördünden küçüktür. Düzgün çokgenin kenarlarının eşit olması ve açılarının da eşit olması gerekir. (c) resmindeki dikdörtgende ise öbür kusur vardır: dört açısı eşittir ama kenarları eşit değildir. İki şekil de düzgün çokgen değildir.
 :::
 
-## Düzgün çokgenin açıları
+## Düzgün bir çokgenin açıları
 
 Bölüm 2'de bir üçgenin açılarının toplamının $180^\circ$ olduğunu (@prop:prot-triangle-sum) ve dört kenarlı bir şeklin açılarının toplamının $360^\circ$ olduğunu (@prop:prot-four-sides) bulmuştunuz. Aynı fikir çentiği olmayan her çokgen için işe yarar. Bir köşeden, yanında olmayan bütün köşelere doğrular çizin. Bunlar çokgeni üçgenlere ayırır. 5 kenarlı bir çokgen 3 üçgen, 6 kenarlı bir çokgen 4 üçgen verir. Her seferinde üçgen sayısı kenar sayısından ikisi azdır. Düzgün çokgende bütün açılar eşittir, bu yüzden toplamı açı sayısına böleriz.
 

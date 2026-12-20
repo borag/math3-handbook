@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok oda ve bahçenin, L harfi gibi bir basamağı vardır. Kenarları yatay ya da dikey gider. Bir plan çoğu zaman kenarların bir kısmını verir, hepsini vermez. Burada eksik kenarları, sonra da çevre uzunluğunu bulacaksınız.
+Birçok oda ve bahçenin, L harfi gibi bir basamağı vardır. Kenarları yatay ya da düşey gider. Bir plan çoğu zaman kenarların bir kısmını verir, hepsini vermez. Burada eksik kenarları, sonra da çevre uzunluğunu bulacaksınız.
 
 ## L şeklinin eksik kenarları
 
@@ -25,7 +25,7 @@ Artık altı kenarın hepsi biliniyor: 10 m, 3 m, 6 m, 4 m, 4 m ve 7 m. Çevresi
 :::
 
 ::: pitfall pit:perim-wrong-side (Doğru kenarları çıkarın)
-Lan, basamağın yatay kenarını $7 - 4 = 3$ m diye buluyor. Ama 7 m yukarı giden sol kenardır, basamak kenarı ise yatay gider. Bir kenarı yalnızca aynı yönde giden kenarlarla karşılaştırın: yatay kenarları yatay kenarlarla, dikey kenarları dikey kenarlarla. @fig:perim-l-shape içindeki (b) resminde olduğu gibi onları iki renge boyayın.
+Lan, basamağın yatay kenarını $7 - 4 = 3$ m diye buluyor. Ama 7 m yukarı giden sol kenardır, basamak kenarı ise yatay gider. Bir kenarı yalnızca aynı yönde giden kenarlarla karşılaştırın: yatay kenarları yatay kenarlarla, düşey kenarları düşey kenarlarla. @fig:perim-l-shape içindeki (b) resminde olduğu gibi onları iki renge boyayın.
 :::
 
 ## Merdiven hilesi
@@ -35,11 +35,11 @@ Lan, basamağın yatay kenarını $7 - 4 = 3$ m diye buluyor. Ama 7 m yukarı gi
 Bu, bir merdivenin yaptığı gibi soldan sağa doğru inen basamaklı her şekilde işe yarar. @fig:perim-push üç basamaklı bir şekli gösteriyor.
 
 ::: figure fig:perim-push {fig=s7-perim-push width=0.85}
-(a) Sağ üst köşesinde üç basamak bulunan ve 6 cm'ye 5 cm'lik kesikli çizgili bir dikdörtgenin içinde duran şekil. Oklar, yatay her kenarı yukarıya, dikey her kenarı sağa doğru iter. (b) İtilen kenarlar 6 cm'ye 5 cm'lik dikdörtgenin tamamını oluşturur.
+(a) Sağ üst köşesinde üç basamak bulunan ve 6 cm'ye 5 cm'lik kesikli çizgili bir dikdörtgenin içinde duran şekil. Oklar, yatay her kenarı yukarıya, düşey her kenarı sağa doğru iter. (b) İtilen kenarlar 6 cm'ye 5 cm'lik dikdörtgenin tamamını oluşturur.
 :::
 
 ::: proposition prop:perim-staircase (Merdiven hilesi)
-Bir dikdörtgen alın ve bir köşesinden basamaklar kesin, öyle ki basamakların kenarları yatay ya da dikey gitsin. O zaman geriye kalan şeklin çevre uzunluğu dikdörtgeninkiyle aynıdır.
+Bir dikdörtgen alın ve bir köşesinden basamaklar kesin, öyle ki basamakların kenarları yatay ya da düşey gitsin. O zaman geriye kalan şeklin çevre uzunluğu dikdörtgeninkiyle aynıdır.
 :::
 
 ::: proof (Neden işe yarar)
@@ -63,7 +63,7 @@ Her biri 6 cm'ye 4 cm olan ve 2 cm'lik bir karesi kesilmiş iki kart. (a) Kare b
 :::
 
 ::: pitfall pit:perim-notch (Basamaklı her şekil değil)
-Kim, merdiven hilesini köşeleri dik olan her şekil için kullanıyor. Ama bir kenarın ortasındaki boşluk yolun içeri girip yeniden çıkmasına yol açar ve hile bu fazladan kenarları kaçırır. Bu yüzden önce şekli kontrol edin. Bir kalemi şeklin üzerinden herhangi bir yükseklikte yatay, herhangi bir yerde dikey tutun. Kalem şekli her zaman tek parçada kesiyorsa basamaklar dikdörtgenin köşelerindedir ve ispattaki itme her köşede işler. @fig:perim-notch içindeki (b) resminde, üste yakın tutulan yatay bir kalem kartı iki parçada keser, bu yüzden bütün kenarları toplayın.
+Kim, merdiven hilesini köşeleri dik olan her şekil için kullanıyor. Ama bir kenarın ortasındaki boşluk yolun içeri girip yeniden çıkmasına yol açar ve hile bu fazladan kenarları kaçırır. Bu yüzden önce şekli kontrol edin. Bir kalemi şeklin üzerinden herhangi bir yükseklikte yatay, herhangi bir yerde düşey tutun. Kalem şekli her zaman tek parçada kesiyorsa basamaklar dikdörtgenin köşelerindedir ve ispattaki itme her köşede işler. @fig:perim-notch içindeki (b) resminde, üste yakın tutulan yatay bir kalem kartı iki parçada keser, bu yüzden bütün kenarları toplayın.
 :::
 
 ::: check chk:perim-l-shapes

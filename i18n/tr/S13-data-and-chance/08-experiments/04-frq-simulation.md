@@ -42,7 +42,7 @@ Adım 3. Denemeleri yapın. @fig:frq-sim içinde 20 blok var. Bir blokta 7, 8 ya
 Adım 4. Deneysel olasılık $\tfrac{7}{20} = 0.35$'tir. Bölüm 9 çıktıları sayar ve tam değeri 0.343 bulur.
 :::
 
-Bir zar eş olasılıklı altı çıktı verir, bu yüzden altıda birlerle ifade edilen olasılıkları simüle edebilir. Sıradaki örnek, bir simülasyonun ne kadar beklememiz gerektiği sorularını da yanıtlayabileceğini gösterir.
+Bir zar eş olasılıklı altı çıktı verir, bu yüzden altıda birlerle ifade edilen olasılıkları simüle edebilir. Sıradaki örnek, bir simülasyonun ne kadar beklememiz gerektiği sorularını da cevaplayabileceğini gösterir.
 
 ::: example ex:frq-cards (Üç kart toplamak)
 Her mısır gevreği kutusunda A, B ve C kartlarından biri bulunuyor ve her biri eş olasılıklı. Mai'nin üç kartı da toplaması için kaç kutu alması gerekir?

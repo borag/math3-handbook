@@ -87,10 +87,10 @@ olur. $d^2$ değerinin en küçüğü $x = 4$ için $20$ olur. Bir uzaklık hiç
 :::
 
 ::: figure fig:mm-distance {fig=s15-mm-distance width=0.7}
-$y = 10 - 2x$ doğrusu, $O$ orijini ve $O$'dan doğrunun üç noktasına giden üç doğru parçası. En kısa olan $(4, 2)$ noktasına gider ve uzunluğu $2\sqrt5$ olur. Doğruyla dik açı yaparak buluşur.
+$y = 10 - 2x$ doğrusu, $O$ orijini ve $O$'dan doğrunun üç noktasına giden üç doğru parçası. En kısa olan $(4, 2)$ noktasına gider ve uzunluğu $2\sqrt5$ olur. Doğruyla dik açı yaparak kesişir.
 :::
 
-Şekil, en kısa doğru parçasının doğruyla dik açı yaparak buluştuğunu gösteriyor. $OP$ doğrusunun eğimi $\frac{2}{4} = \frac12$, doğrunun eğimi ise $-2$ olur. Çarpımları $-1$ eder.
+Şekil, en kısa doğru parçasının doğruyla dik açı yaparak kesiştiğini gösteriyor. $OP$ doğrusunun eğimi $\frac{2}{4} = \frac12$, doğrunun eğimi ise $-2$ olur. Çarpımları $-1$ eder.
 
 ::: pitfall pit:mm-distance-square
 En küçük uzaklığı bulmak için uzaklığın karesini en küçük yapın. Karenin kök işareti yoktur ve ikinci dereceden bir fonksiyondur. Bu işe yarar, çünkü $d \ge 0$ için daha küçük bir $d^2$, daha küçük bir $d$ demektir.

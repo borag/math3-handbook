@@ -27,7 +27,7 @@ Altı şekil: A deltoit, B eşkenar dörtgen, C paralelkenar, D ok, E düzgün s
 :::
 
 ::: exercise exr:symm-digits {level=1}
-0'dan 9'a kadar rakamları dijital saatteki gibi, her birini aynı boyutta bir kutuya yazın. Yalnızca kutunun ortasından geçen çizgileri kullanın. Hangilerinin yatay bir simetri doğrusu vardır? Hangilerinin dikey bir simetri doğrusu vardır? Hangileri yarım dönüşten sonra kendisiyle çakışır?
+0'dan 9'a kadar rakamları dijital saatteki gibi, her birini aynı boyutta bir kutuya yazın. Yalnızca kutunun ortasından geçen çizgileri kullanın. Hangilerinin yatay bir simetri doğrusu vardır? Hangilerinin düşey bir simetri doğrusu vardır? Hangileri yarım dönüşten sonra kendisiyle çakışır?
 :::
 
 ::: exercise exr:symm-image-distance {level=1}
@@ -51,11 +51,11 @@ Kare bir kâğıdı ikiye katlayın, sonra yine ikiye katlayın, sonra köşeyi 
 :::
 
 ::: exercise exr:symm-make-one {level=2}
-Kareli kâğıda, kenar kenara birleşen 4 kareden oluşan ve tam olarak bir simetri doğrusu olan bir şekil çizin. Sonra tam olarak iki simetri doğrusu olan bir şekil ve dönme simetrisi olup simetri doğrusu olmayan bir şekil çizin.
+Kareli kâğıda, kenar kenara birleşen 4 kareden oluşan ve tek bir simetri doğrusu olan bir şekil çizin. Sonra tam olarak iki simetri doğrusu olan bir şekil ve dönme simetrisi olup simetri doğrusu olmayan bir şekil çizin.
 :::
 
 ::: exercise exr:symm-words {level=2}
-Büyük harflerle yan yana yazdığınızda dikey bir simetri doğrusu olan, en az üç harfli üç sözcük bulun. Yan yana yazdığınızda yatay bir doğrusu olan iki sözcük bulun.
+Büyük harflerle yan yana yazdığınızda düşey bir simetri doğrusu olan, en az üç harfli üç sözcük bulun. Yan yana yazdığınızda yatay bir doğrusu olan iki sözcük bulun.
 :::
 
 ::: exercise exr:symm-clock {level=2}

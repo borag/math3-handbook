@@ -40,7 +40,7 @@ reviewed_by: ""
 ::: solution exr:dist-find
 1. $\sqrt{9 + 16} = 5$.
 2. $\sqrt{64 + 225} = \sqrt{289} = 17$.
-3. Noktalar aynı dikey doğru üzerindedir: uzaklık $|9 - (-2)| = 11$'dir.
+3. Noktalar aynı düşey doğru üzerindedir: uzaklık $|9 - (-2)| = 11$'dir.
 4. $\sqrt{9 + 4} = \sqrt{13}$.
 :::
 
@@ -88,7 +88,7 @@ Her noktanın $(-2, 3)$ noktasına uzaklığının karesini $13^2 = 169$ ile kar
 :::
 
 ::: solution exr:dist-unknown
-Karelerden $3^2 + (5 - k)^2 = 25$ elde edilir, bu yüzden $(5 - k)^2 = 16$ olur. O zaman $5 - k = 4$ ya da $5 - k = -4$ olur ve $k = 1$ ya da $k = 9$ bulunur. $(4, 5)$ noktasına uzaklığı 5 olan noktalar, yarıçapı 5 olan bir çember oluşturur. $x = 1$ dikey doğrusu bu çemberi iki noktada keser: $(1, 1)$ ve $(1, 9)$.
+Karelerden $3^2 + (5 - k)^2 = 25$ elde edilir, bu yüzden $(5 - k)^2 = 16$ olur. O zaman $5 - k = 4$ ya da $5 - k = -4$ olur ve $k = 1$ ya da $k = 9$ bulunur. $(4, 5)$ noktasına uzaklığı 5 olan noktalar, yarıçapı 5 olan bir çember oluşturur. $x = 1$ düşey doğrusu bu çemberi iki noktada keser: $(1, 1)$ ve $(1, 9)$.
 :::
 
 ::: solution exr:dist-other-end

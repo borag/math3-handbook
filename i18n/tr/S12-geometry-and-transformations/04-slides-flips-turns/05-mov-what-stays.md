@@ -26,9 +26,9 @@ Hareket bir öteleme, bir yansıma ya da bir dönme olsun.
 :::
 
 ::: proof
-1. kısım, yukarıdaki akıl yürütmedir. $AC$ doğru parçasının noktalarının görüntüleri $A'C'$ doğru parçası üzerindedir. $A'C'$ doğru parçasının her $X$ noktası da bir görüntüdür: hareketimizi geri alan hareket yine bir öteleme, yansıma ya da dönmedir. Bu hareket, yukarıdaki akıl yürütmeyle $A'C'$'yi $AC$'nin içine götürür ve $X$'i, $AC$ üzerinde $Y' = X$ olan bir $Y$ noktasına götürür.
+1. madde, yukarıdaki akıl yürütmedir. $AC$ doğru parçasının noktalarının görüntüleri $A'C'$ doğru parçası üzerindedir. $A'C'$ doğru parçasının her $X$ noktası da bir görüntüdür: hareketimizi geri alan hareket yine bir öteleme, yansıma ya da dönmedir. Bu hareket, yukarıdaki akıl yürütmeyle $A'C'$'yi $AC$'nin içine götürür ve $X$'i, $AC$ üzerinde $Y' = X$ olan bir $Y$ noktasına götürür.
 
-2. kısım için $AC$ doğrusu üzerinde, $AC$ doğru parçasının dışında bir $D$ noktası alın. $A$, $C$, $D$ noktalarından biri diğer ikisinin arasındadır. Bu üç nokta için 1. kısım, $D'$'nin $A'C'$ doğrusu üzerinde olduğunu gösterir. $A'C'$ doğrusunun her noktası, 1. kısımdaki gibi geri alan hareketle $AC$ doğrusunun bir noktasının görüntüsüdür.
+2. madde için $AC$ doğrusu üzerinde, $AC$ doğru parçasının dışında bir $D$ noktası alın. $A$, $C$, $D$ noktalarından biri diğer ikisinin arasındadır. Bu üç nokta için 1. madde, $D'$'nin $A'C'$ doğrusu üzerinde olduğunu gösterir. $A'C'$ doğrusunun her noktası, 1. maddedeki gibi geri alan hareketle $AC$ doğrusunun bir noktasının görüntüsüdür.
 :::
 
 Geri alan hareketler şunlardır. $(-a, -b)$ ile öteleme, $(a, b)$ ile ötelemeyi geri alır. $m$ doğrusuna göre yansıma kendini geri alır. $O$ etrafında $360^\circ - \theta$ kadar dönme, $O$ etrafında $\theta$ kadar dönmeyi geri alır.
@@ -73,13 +73,13 @@ $m$ ve $n$ iki doğru olsun. Önce $m$'ye göre, sonra $n$'ye göre yansıtın.
 :::
 
 ::: proof
-1. kısım. Koordinat eksenlerini, $m$ doğrusu $x = h$ ve $n$ doğrusu $x = h + d$ olacak biçimde koyun. $y$ ekseninde olduğu gibi, $x = h$ dikey doğrusuna göre yansıma $(x, y) \mapsto (2h - x, \; y)$ hareketidir: $(x, y)$'den $(2h - x, y)$'ye giden doğru parçası yataydır ve ortası $(h, y)$ doğru üzerindedir. Böylece iki yansıma şunu verir:
+1. madde. Koordinat eksenlerini, $m$ doğrusu $x = h$ ve $n$ doğrusu $x = h + d$ olacak biçimde koyun. $y$ ekseninde olduğu gibi, $x = h$ düşey doğrusuna göre yansıma $(x, y) \mapsto (2h - x, \; y)$ hareketidir: $(x, y)$'den $(2h - x, y)$'ye giden doğru parçası yataydır ve ortası $(h, y)$ doğru üzerindedir. Böylece iki yansıma şunu verir:
 $$
 (x, y) \mapsto (2h - x, \; y) \mapsto \bigl(2(h + d) - (2h - x), \; y\bigr) = (x + 2d, \; y).
 $$
 Bu, $(2d, 0)$ ile öteleme demektir.
 
-2. kısım. $O$ noktası iki doğru üzerindedir, bu yüzden iki yansıma da onu yerinden oynatmaz. $O$'dan farklı bir $P$ noktası alın ve $O$'dan çıkan ışınların doğrultularını $m$ doğrusundan başlayarak saat yönünün tersine ölçün. $OP$ ışınının doğrultusu $\beta$ olsun. $m$'ye göre yansıma, $O$'ya uzaklığı ve $m$ ile yapılan açıyı korur ve $P_1$'i $m$'nin öbür tarafına koyar. Yani $OP_1 = OP$ ve $OP_1$ ışınının doğrultusu $-\beta$'dır. $n$ doğrusunun doğrultusu $\alpha$'dır. $OP_1$ ışını $n$'den saat yönünde $\alpha + \beta$ kadar uzaktadır, bu yüzden görüntüsü $OP_2$, $n$'den saat yönünün tersinde $\alpha + \beta$ kadar uzaktadır: doğrultusu $2\alpha + \beta$'dır. Böylece $OP_2 = OP$ ve $OP$'den $OP_2$'ye açı $2\alpha$'dır. Dönmenin tanımı gereği $P_2$, $P$'nin $O$ etrafında $2\alpha$ kadar dönmesiyle elde edilen görüntüsüdür.
+2. madde. $O$ noktası iki doğru üzerindedir, bu yüzden iki yansıma da onu yerinden oynatmaz. $O$'dan farklı bir $P$ noktası alın ve $O$'dan çıkan ışınların doğrultularını $m$ doğrusundan başlayarak saat yönünün tersine ölçün. $OP$ ışınının doğrultusu $\beta$ olsun. $m$'ye göre yansıma, $O$'ya uzaklığı ve $m$ ile yapılan açıyı korur ve $P_1$'i $m$'nin öbür tarafına koyar. Yani $OP_1 = OP$ ve $OP_1$ ışınının doğrultusu $-\beta$'dır. $n$ doğrusunun doğrultusu $\alpha$'dır. $OP_1$ ışını $n$'den saat yönünde $\alpha + \beta$ kadar uzaktadır, bu yüzden görüntüsü $OP_2$, $n$'den saat yönünün tersinde $\alpha + \beta$ kadar uzaktadır: doğrultusu $2\alpha + \beta$'dır. Böylece $OP_2 = OP$ ve $OP$'den $OP_2$'ye açı $2\alpha$'dır. Dönmenin tanımı gereği $P_2$, $P$'nin $O$ etrafında $2\alpha$ kadar dönmesiyle elde edilen görüntüsüdür.
 :::
 
 $\alpha = 90^\circ$ için $180^\circ$ kadar bir dönme, yani yarım dönüş elde ederiz. Bu, S7, Bölüm 4'teki, iki dik simetri doğrusunun bir yarım dönüş verdiği bilgidir. Her yansıma dönüş yönünü değiştirir, bu yüzden iki yansıma onu, bir öteleme ve bir dönme gibi, korur. Teorem tersine de işler: her öteleme ve her dönme iki yansımadan oluşur. $O$ etrafında $\theta$ kadar bir dönme için $O$'dan geçen herhangi bir $m$ doğrusunu ve $O$'dan geçip $m$'den $\tfrac{\theta}{2}$ açısı yapan $n$ doğrusunu alın.

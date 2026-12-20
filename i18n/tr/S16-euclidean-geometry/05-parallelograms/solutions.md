@@ -16,8 +16,8 @@ reviewed_by: ""
 
 ::: answer chk:pgm-tests
 1. Hayır. $X$ noktası $KM$'nin orta noktasıdır ama $LN$'nin orta noktası değildir. Aslında $KLMN$ hiçbir biçimde paralelkenar değildir, çünkü @thm:pgm-properties (c) gereği bir paralelkenarın köşegenleri birbirini ikiye böler.
-2. Hayır. $BA = BC$ ve $DA = DC$ olan bir $ABCD$ deltoidinde $\angle A = \angle C$ olur ve bu açılar $75^\circ$ olabilirken $\angle B = 120^\circ$ ve $\angle D = 90^\circ$ olabilir. (b) testi, karşılıklı açıların her iki çiftini de ister.
-3. (c) testi. Kesişim noktası $O$ verilmiştir ve bu, $B$ ile $D$'nin $AC$ doğrusunun zıt yanlarında olduğunu gösterir. Diğer testler bu bilgiyi @lem:pgm-diagonals ile elde etmek için dışbükeyliğe ihtiyaç duyar.
+2. Hayır. $BA = BC$ ve $DA = DC$ olan bir $ABCD$ deltoitinde $\angle A = \angle C$ olur ve bu açılar $75^\circ$ olabilirken $\angle B = 120^\circ$ ve $\angle D = 90^\circ$ olabilir. (b) testi, karşılıklı açıların her iki çiftini de ister.
+3. (c) testi. Kesişme noktası $O$ verilmiştir ve bu, $B$ ile $D$'nin $AC$ doğrusunun zıt yanlarında olduğunu gösterir. Diğer testler bu bilgiyi @lem:pgm-diagonals ile elde etmek için dışbükeyliğe ihtiyaç duyar.
 :::
 
 ::: answer chk:pgm-special
@@ -61,7 +61,7 @@ reviewed_by: ""
 
 (e) Hayır. $AB = AD = 2$ ve $CB = CD = 4$ olan bir deltoit.
 
-(f) Hayır. Aynı deltoidin köşegenleri diktir.
+(f) Hayır. Aynı deltoitin köşegenleri diktir.
 :::
 
 ::: solution exr:pgm-midsegment-numbers
@@ -85,7 +85,7 @@ reviewed_by: ""
 ::: solution exr:pgm-intercepts-numbers
 (a) İkinci kesen üzerindeki dört parçanın hepsi $4.2$'ye eşittir; bunun nedeni @thm:pgm-equal-intercepts teoreminin art arda gelen her üç doğruya uygulanmasıdır. Bu yüzden $B_1 B_5 = 4 \cdot 4.2 = 16.8$ ve $B_2 B_4 = 2 \cdot 4.2 = 8.4$.
 
-(b) Hayır. İkinci keseni yönünü koruyarak doğrular boyunca kaydırın. Parçalar $4.2$ kalır ama $A_1 B_1$ değişir.
+(b) Hayır. İkinci keseni yönünü koruyarak doğrular boyunca öteleyin. Parçalar $4.2$ kalır ama $A_1 B_1$ değişir.
 :::
 
 ::: solution exr:pgm-true-false
@@ -160,7 +160,7 @@ $K$, $AC$ köşegeninin orta noktası olsun. $ACD$ ve $CAB$ üçgenlerinde orta 
 ::: solution exr:pgm-trapezoid-midsegment
 $K$, $AC$'nin orta noktası olsun. $ADC$ üçgeninde $MK$ bir orta tabandır, bu yüzden $MK \parallel DC$ ve $MK = \tfrac{1}{2} DC$. $CBA$ üçgeninde $KN$ bir orta tabandır, bu yüzden $KN \parallel AB$ ve $KN = \tfrac{1}{2} AB$. $MK$ doğrusu $DC$'ye paraleldir ve $DC \parallel AB$, bu yüzden @cor:pll-transitive gereği $MK \parallel AB$. $MK$ ve $KN$ doğruları $K$'den geçer ve $AB$'ye paraleldir, bu yüzden Aksiyom 6 gereği aynı doğrudur. Demek ki $M$, $K$ ve $N$, $AB$'ye paralel bir doğru üzerindedir.
 
-@lem:pgm-diagonals gereği $B$ ve $D$, $AC$ doğrusunun zıt yanlarındadır. $M$ noktası $AD$ ışını üzerinde, $N$ noktası $CB$ ışını üzerindedir, bu yüzden @lem:prf-ray-one-side gereği $M$ ve $N$ de zıt yanlardadır. Bu yüzden $MN$ doğru parçası $AC$ doğrusunu keser ve kesişim noktası, $MN$ ile $AC$ doğrularının tek ortak noktası olan $K$'dir. Demek ki $K$, $M$ ile $N$ arasındadır ve
+@lem:pgm-diagonals gereği $B$ ve $D$, $AC$ doğrusunun zıt yanlarındadır. $M$ noktası $AD$ ışını üzerinde, $N$ noktası $CB$ ışını üzerindedir, bu yüzden @lem:prf-ray-one-side gereği $M$ ve $N$ de zıt yanlardadır. Bu yüzden $MN$ doğru parçası $AC$ doğrusunu keser ve kesişme noktası, $MN$ ile $AC$ doğrularının tek ortak noktası olan $K$'dir. Demek ki $K$, $M$ ile $N$ arasındadır ve
 $$ MN = MK + KN = \tfrac{1}{2} DC + \tfrac{1}{2} AB = \tfrac{1}{2} (AB + DC). $$
 :::
 

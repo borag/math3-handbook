@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık verinin yanıtlayabileceği bir soru sorabilir, veriyi nokta grafikleri, histogramlar ve kutu grafikleriyle çizip anlatabilirsiniz. Merkezi ve yayılımı ölçebilir, rastgele bir örneklemin bütün bir grup hakkında ne söylediğini belirtebilirsiniz. İki ya da üç aşamalı bir olayın olasılığını bulabilir ve bir deneyle kontrol edebilirsiniz. Bu beceriler üç yol açar.
+Artık verinin cevaplayabileceği bir soru sorabilir, veriyi nokta grafikleri, histogramlar ve kutu grafikleriyle çizip anlatabilirsiniz. Merkezi ve yayılımı ölçebilir, rastgele bir örneklemin bütün bir grup hakkında ne söylediğini belirtebilirsiniz. İki ya da üç aşamalı bir olayın olasılığını bulabilir ve bir deneyle kontrol edebilirsiniz. Bu beceriler üç yol açar.
 
 ## S14 Doğrusal Fonksiyonlar
 

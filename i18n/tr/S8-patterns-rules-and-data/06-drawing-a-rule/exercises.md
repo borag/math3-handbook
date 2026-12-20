@@ -19,11 +19,11 @@ Alıştırmalar için grafikler. (a) Bir kuralın grafiği. (b) $P$, $Q$ ve $R$ 
 :::
 
 ::: exercise exr:drw-scale {level=1}
-Bir tablonun çıktıları 10, 20, 30, 40 ve 50'dir. Dikey çizgi için hangi adımı seçersiniz? Açıklayın.
+Bir tablonun çıktıları 10, 20, 30, 40 ve 50'dir. Düşey çizgi için hangi adımı seçersiniz? Açıklayın.
 :::
 
 ::: exercise exr:drw-stair {level=1}
-$5n + 2$ kuralının her basamağı ne kadar yüksektir? Kuralın doğrusu dikey çizgiyi nerede keser?
+$5n + 2$ kuralının her basamağı ne kadar yüksektir? Kuralın doğrusu düşey çizgiyi nerede keser?
 :::
 
 ::: exercise exr:drw-plot-rule {level=1}
@@ -59,7 +59,7 @@ Telefon tarifesi A ayda 10, her film için 1 tutuyor. B tarifesinin aylık ücre
 :::
 
 ::: exercise exr:drw-through-two {level=3}
-Bir doğru $(1, 6)$ ve $(3, 12)$ noktalarından geçiyor ve kuralı “$\times d$, sonra $+ c$” biçiminde. Kuralı bulun. Doğru, dikey çizgiyi nerede keser?
+Bir doğru $(1, 6)$ ve $(3, 12)$ noktalarından geçiyor ve kuralı “$\times d$, sonra $+ c$” biçiminde. Kuralı bulun. Doğru, düşey çizgiyi nerede keser?
 :::
 
 ::: exercise exr:drw-same-start {level=3}

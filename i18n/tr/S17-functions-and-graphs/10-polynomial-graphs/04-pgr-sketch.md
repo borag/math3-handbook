@@ -35,7 +35,7 @@ Grafik sol alttan yükselir, $-2$'de ekseni keser, bir tepeye çıkar, 1'de ekse
 :::
 
 ::: figure fig:pgr-cubic {fig=s17-pgr-cubic width=0.6}
-$y = x^3 - 3x + 2 = (x - 1)^2 (x + 2)$ fonksiyonunun grafiği. $x$ eksenini $-2$'de keser, 1'de ona değer ve $(-1, 4)$ noktasında bir tepesi vardır. Noktalı $y = 4$ doğrusu grafiğe $(-1, 4)$ noktasında değer ve onunla $(2, 4)$ noktasında yeniden buluşur.
+$y = x^3 - 3x + 2 = (x - 1)^2 (x + 2)$ fonksiyonunun grafiği. $x$ eksenini $-2$'de keser, 1'de ona değer ve $(-1, 4)$ noktasında bir tepesi vardır. Noktalı $y = 4$ doğrusu grafiğe $(-1, 4)$ noktasında değer ve onunla $(2, 4)$ noktasında yeniden kesişir.
 :::
 
 ## Çift katlı köklerden tepeler ve çukurlar
@@ -80,7 +80,7 @@ Adaylar $\pm 1$, $\pm 2$ ve $\pm 4$'tür. Burada $p(-1) = 1 + 3 - 4 = 0$. $x + 1
 
 ## Kaç dönüş var?
 
-Bir yatay doğru, $n$ dereceli bir polinomun grafiğiyle en çok $n$ noktada buluşur (@cor:rft-horizontal). Bu, dalgalanmaları sınırlar. Bir kübik W gibi görünemez: bir W, bazı yatay doğruları dört noktada keser. N1'de türev, $n$ dereceli bir polinomun grafiğinin en çok $n - 1$ dönüşü olduğunu gösterir. Kabaca bir çizim için, buluşma noktalarındaki bu sınır yanlış resimlerin çoğunu elemeye yeter.
+Bir yatay doğru, $n$ dereceli bir polinomun grafiğiyle en çok $n$ noktada kesişir (@cor:rft-horizontal). Bu, dalgalanmaları sınırlar. Bir kübik W gibi görünemez: bir W, bazı yatay doğruları dört noktada keser. N1'de türev, $n$ dereceli bir polinomun grafiğinin en çok $n - 1$ dönüşü olduğunu gösterir. Kabaca bir çizim için, kesişme noktalarındaki bu sınır yanlış resimlerin çoğunu elemeye yeter.
 
 ::: pitfall pit:pgr-midpoint (Tepe tam ortada değildir)
 Bir tepeyi ya da çukuru iki kökün tam ortasına koymak cazip gelir. $x^3 - 3x + 2$ için kökler $-2$ ve 1'dir ve ortadaki nokta $-0.5$'tir. Ama $p(-0.5) = 3.375$ iken tepe $p(-1) = 4$ değerindedir. Ortadaki noktayı değil, hesaplanmış değerleri ya da çift katlı kök yöntemini kullanın. İkinci dereceden bir polinomda, parabolün simetrisi yüzünden ortadaki nokta doğrudur. Daha yüksek derecelerde genellikle yanlıştır.

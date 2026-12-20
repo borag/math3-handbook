@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bazı şeylerin olması kesindir, bazıları ise hiçbir zaman olamaz. Çoğu şey ikisinin arasındadır. Bir şeyin **olabilirlik**i, o şeyin ne kadar olası olduğudur. Bir olabilirliği beş sözcükle anlatırız.
+Bazı şeylerin olması kesindir, bazıları ise hiçbir zaman olamaz. Çoğu şey ikisinin arasındadır. Bir şeyin ne kadar olası olduğuna **olabilirlik** denir. Bir olabilirliği beş sözcükle anlatırız.
 
 - *imkânsız*: Hiçbir zaman olamaz. Bir zar 7 gelir.
 - *az olası*: Olabilir ama olmamasından daha seyrek olur. Bir zar 6 gelir.

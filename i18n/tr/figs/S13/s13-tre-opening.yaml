@@ -1,3 +1,11 @@
 # The labels of figs/S13/s13-tre-opening.py in Turkish.
 '(a) a table': '(a) tablo'
 '(b) a tree': '(b) ağaç'
+'$\mathrm{H}$': '$\mathrm{T}$'
+'$\mathrm{HR}$': '$\mathrm{TR}$'
+'$\mathrm{HB}$': '$\mathrm{TB}$'
+'$\mathrm{HG}$': '$\mathrm{TG}$'
+'$\mathrm{T}$': '$\mathrm{Y}$'
+'$\mathrm{TR}$': '$\mathrm{YR}$'
+'$\mathrm{TB}$': '$\mathrm{YB}$'
+'$\mathrm{TG}$': '$\mathrm{YG}$'

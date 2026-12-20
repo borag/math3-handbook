@@ -14,7 +14,7 @@ reviewed_by: "Bora Gonul"
 - Birinci dereceden eşitsizliği çözmek için denklemdeki adımları kullanın ve negatif bir sayıyla yapılan her adımda işaretin yönünü değiştirin.
 - Çözüm kümesinin içinden bir sayıyı ve dışından bir sayıyı kontrol edin. Uç noktadaki sayıyla yapılan kontrol, yalnızca noktanın açık mı kapalı mı olduğunu gösterir.
 - Çift taraflı eşitsizlik $a < x \le b$, $a < x$ ve $x \le b$ demektir. Çözüm kümesi bir doğru parçasıdır. Her işlemi üç parçaya da uygulayın.
-- Bir hikâyede “en çok” $\le$, “en az” $\ge$ verir. Cevabın tam sayı olması gerektiğinde “en çok” için aşağı, “en az” için yukarı yuvarlayın.
+- Bir hikâyede “en çok” $\le$, “en az” $\ge$ verir. Cevabın doğal sayı olması gerektiğinde “en çok” için aşağı, “en az” için yukarı yuvarlayın.
 
 ## Semboller
 

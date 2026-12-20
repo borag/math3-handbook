@@ -14,7 +14,7 @@ Kim ve Ben yeni bir oyun oynuyor. Bir torbadan bakmadan bir pul çekiyorsunuz ve
 
 Ben, daha çok kırmızı pul olduğu için B torbasını seçiyor. Ama B torbasında mavi pul de çok daha fazla. Her pul bir yoldur ve bütün yollar eş olasılıklıdır. A torbasında kırmızı çekme olabilirliği 5'te 2, B torbasında 10'da 3'tür.
 
-$\frac{2}{5}$ ile $\frac{3}{10}$ kesirlerini karşılaştırmak için onları @sec:common-denominator içinde yaptığımız gibi aynı paydayla yazın: $\frac{2}{5} = \frac{4}{10}$. Şimdi $\frac{4}{10}$, $\frac{3}{10}$'ten büyüktür, bu yüzden A torbası daha iyi bir olabilirlik verir.
+$\frac{2}{5}$ ile $\frac{3}{10}$ kesirlerini karşılaştırmak için onları @sec:common-denominator kısmında yaptığımız gibi aynı paydayla yazın: $\frac{2}{5} = \frac{4}{10}$. Şimdi $\frac{4}{10}$, $\frac{3}{10}$'ten büyüktür, bu yüzden A torbası daha iyi bir olabilirlik verir.
 
 ::: pitfall pit:chc-more-red (Daha fazla kırmızı her zaman daha iyi değildir)
 Kırmızı pul sayısı tek başına olabilirliği söylemez. Bütün pulların sayısını da bilmeniz gerekir. İçinde yalnızca 1 kırmızı pul olan bir torba kazancı kesin yapar. 50 kırmızı ve 50 mavi pullu bir torba ise yalnızca yarı yarıya bir olabilirlik verir.

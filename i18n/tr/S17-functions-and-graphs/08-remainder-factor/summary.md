@@ -13,7 +13,7 @@ reviewed_by: ""
 5. $a_1, \ldots, a_k$ sayıları $p$ polinomunun farklı kökleriyse $(x - a_1) \cdots (x - a_k)$, $p$ polinomunun bir çarpanıdır.
 6. Kökü olmayan bir polinomun birinci dereceden çarpanı yoktur ama daha yüksek dereceden çarpanları olabilir. Örneğin $x^4 + 4 = \left(x^2 + 2x + 2\right)\left(x^2 - 2x + 2\right)$.
 7. Sıfır polinomunun bütün katsayıları 0'dır ve her sayı onun köküdür. Derecesi $n \ge 0$ olan bir polinomun en çok $n$ farklı kökü vardır.
-8. Yatay bir doğru, derecesi $n \ge 1$ olan bir polinomun grafiğiyle en çok $n$ noktada buluşur.
+8. Yatay bir doğru, derecesi $n \ge 1$ olan bir polinomun grafiğiyle en çok $n$ noktada kesişir.
 9. 0 olan ya da derecesi en çok $n$ olan ve $n$'den fazla kökü bulunan bir polinom, sıfır polinomudur.
 10. Derecesi en çok $n$ olan iki polinom $n + 1$ farklı sayıda aynı değeri alıyorsa katsayıları aynıdır. Bu yüzden polinomlar arasındaki bir özdeşlik, katsayıların eşit olması demektir.
 11. Belirsiz katsayılar yöntemi bir özdeşlikteki bilinmeyen sayıları bulur: her kuvvetin katsayılarını karşılaştırın ya da seçilen sayılardaki değerleri karşılaştırın.

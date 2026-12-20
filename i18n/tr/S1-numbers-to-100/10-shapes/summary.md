@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Bölümün başında duvarında düzlemsel şekiller, masasında geometrik cisimler olan bir oda görüyoruz.
-- Bir düzlemsel şeklin köşelerde buluşan düz kenarları vardır ya da yuvarlaktır. Köşe sayısı kenar sayısı kadardır (@prop:sides-corners).
+- Bir düzlemsel şeklin köşelerde kesişen düz kenarları vardır ya da yuvarlaktır. Köşe sayısı kenar sayısı kadardır (@prop:sides-corners).
 - Bir üçgenin 3 kenarı ve 3 köşesi vardır. Bir daire yuvarlaktır, kenarı ve köşesi yoktur.
 - Bir dikdörtgenin 4 kenarı ve 4 dik köşesi vardır. Kare, 4 kenarının uzunluğu aynı olan bir dikdörtgendir. Döndürülmüş bir şekil adını korur.
 - Bir küpün 6 kare yüzü vardır. Küre bir top gibi yuvarlaktır. Bir silindirin 2 daire yüzü vardır. Bir koninin 1 daire yüzü ve bir ucu vardır.

@@ -58,7 +58,7 @@ $$V = \pi \times 0.5^2 \times 1.2 = 0.3\pi \approx 0.942\ \text{m}^3.$$
 Bir metreküp 1000 litre olduğu için depo yaklaşık 942 litre alır.
 :::
 
-::: example ex:cyl-tank-height (Bilinmeyen bir yükseklik)
+::: example ex:cyl-tank-height (Eksik bir yükseklik)
 Bir aile yarıçapı 0.5 m olan ve 1000 litre, yani $1\ \text{m}^3$ alan bir depo istiyor. Depo ne kadar yüksek olmalıdır? Tabanın alanı $\pi \times 0.5^2 = 0.25\pi \approx 0.785\ \text{m}^2$'dir. Yüksekliğe $h$ deyin. O zaman $0.785h = 1$ olur, yani $h = \frac{1}{0.785} \approx 1.27$ m.
 :::
 

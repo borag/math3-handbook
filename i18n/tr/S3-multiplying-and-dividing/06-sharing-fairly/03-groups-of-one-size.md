@@ -15,7 +15,7 @@ Ben'in de 12 çileği var. Kaç arkadaşının geleceğini bilmiyor, bu yüzden 
 Ben'in sorusu şudur: “12'de kaç tane 4'lük grup var?” Bunu da bir bölme olarak yazarız: $12 \div 4 = 3$.
 
 ::: proposition prop:shr-grouping (İki soru, tek işaret)
-Bir bölme iki soruyu yanıtlar. $12 \div 3$, 12 tane 3 paya paylaştırıldığında her payın büyüklüğüdür. $12 \div 4$, 12 tane 4'erli gruplara ayrıldığında grup sayısıdır. İkisi de $3 \times 4 = 12$ eşitliğinden gelir.
+Bir bölme iki soruyu cevaplar. $12 \div 3$, 12 tane 3 paya paylaştırıldığında her payın büyüklüğüdür. $12 \div 4$, 12 tane 4'erli gruplara ayrıldığında grup sayısıdır. İkisi de $3 \times 4 = 12$ eşitliğinden gelir.
 :::
 
 ::: proof (Neden işe yarar)

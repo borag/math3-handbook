@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Dört merkezden ikisi Öklid'in *Elemanlar* adlı kitabındadır. IV. Kitabın 4. önermesi, verilen bir üçgenin içine bir çember çizer: Öklid iki açının açıortayını çizer, kesişim noktasını merkez alır ve üç kenara inilen dikmelerin eşit olduğunu gösterir [@joyce1996iv4]. 5. önerme, iki orta dikmeyle bir üçgenin çevresine bir çember çizer [@joyce1996iv5]. Öklid üçüncü orta dikmenin de aynı noktadan geçtiğini söylemez, ama ispatları bunu gösterir [@heath1908].
+Dört merkezden ikisi Öklid'in *Elemanlar* adlı kitabındadır. IV. Kitabın 4. önermesi, verilen bir üçgenin içine bir çember çizer: Öklid iki açının açıortayını çizer, kesişme noktasını merkez alır ve üç kenara inilen dikmelerin eşit olduğunu gösterir [@joyce1996iv4]. 5. önerme, iki orta dikmeyle bir üçgenin çevresine bir çember çizer [@joyce1996iv5]. Öklid üçüncü orta dikmenin de aynı noktadan geçtiğini söylemez, ama ispatları bunu gösterir [@heath1908].
 
 Arşimet, milattan önce üçüncü yüzyılda, düzlemsel şekillerin dengesi üzerine bir kitap yazdı. Orada bir üçgenin ağırlık merkezinin her kenarortay üzerinde olduğunu, yani kenarortayların kesiştiği noktada bulunduğunu ispatladı [@heath1897]. @rem:ctr-balance içindeki ince şeritlerle yapılan akıl yürütme, onun ispatının kısa bir biçimidir.
 

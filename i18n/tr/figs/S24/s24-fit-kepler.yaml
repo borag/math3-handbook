@@ -1,0 +1,10 @@
+# The labels of figs/S24/s24-fit-kepler.py in Turkish.
+'Mercury': 'Merkür'
+'Venus': 'Venüs'
+'Earth': 'Dünya'
+'Mars': 'Mars'
+'Jupiter': 'Jüpiter'
+'Saturn': 'Satürn'
+'Uranus': 'Uranüs'
+'Neptune': 'Neptün'
+'$\text{slope } \tfrac32$': '$\text{eğim } \tfrac32$'

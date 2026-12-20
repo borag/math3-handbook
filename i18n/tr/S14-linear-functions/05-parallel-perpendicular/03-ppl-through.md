@@ -16,13 +16,13 @@ Kısım 1, bir noktadan geçen paraleli buldu. Eğimini bildiğimiz sürece dik 
 $L$, $y = mx + b$ doğrusu olsun ve $P = (x_1, y_1)$ herhangi bir nokta olsun.
 
 1. $m \neq 0$ ise $P$'den geçen ve $L$'ye dik olan doğru $y - y_1 = -\tfrac{1}{m}(x - x_1)$ doğrusudur.
-2. $m = 0$ ise, yani $L$ yatay ise, $P$'den geçen ve $L$'ye dik olan doğru $x = x_1$ dikey doğrusudur.
+2. $m = 0$ ise, yani $L$ yatay ise, $P$'den geçen ve $L$'ye dik olan doğru $x = x_1$ düşey doğrusudur.
 :::
 
 ::: proof
 1. $K$, $y - y_1 = -\tfrac{1}{m}(x - x_1)$ doğrusu olsun. Bu doğru $P$'den geçer ve Bölüm 4'e göre eğimi $-\tfrac{1}{m}$'dir. $m \times (-\tfrac{1}{m}) = -1$ olduğundan $K$ doğrusu, @thm:ppl-perp gereği $L$'ye diktir. S12'ye göre $P$'den geçen ve $L$'ye dik olan yalnızca bir doğru vardır, o da $K$'dir.
 
-2. $L$ yataydır ve $x = x_1$ dikey doğrusu $P$'den geçer. İki eksenin dik olması gibi, bir yatay doğru ile bir dikey doğru diktir. Yine $P$'den geçen yalnızca bir dik doğru vardır.
+2. $L$ yataydır ve $x = x_1$ düşey doğrusu $P$'den geçer. İki eksenin dik olması gibi, bir yatay doğru ile bir düşey doğru diktir. Yine $P$'den geçen yalnızca bir dik doğru vardır.
 :::
 
 @fig:ppl-through, $y = 2x - 1$ doğrusunu, $P = (7, 3)$ noktasını ve $P$'den geçen iki doğruyu gösteriyor: paralel olanı ve dik olanı.
@@ -40,13 +40,13 @@ Adım 2. Hendek $y - 3 = -\tfrac{1}{2}(x - 7)$ doğrusu üzerindedir, yani $y = 
 
 Adım 3. Hendek kanalı $2x - 1 = -\tfrac{1}{2}x + \tfrac{13}{2}$ olduğu yerde keser. İki tarafa $\tfrac{1}{2}x + 1$ ekleyin: $\tfrac{5}{2}x = \tfrac{15}{2}$, yani $x = 3$. O zaman $y = 2 \times 3 - 1 = 5$. En yakın nokta $(3, 5)$'tir.
 
-Adım 4. $(7, 3)$'ten $(3, 5)$'e yatay değişim $-4$, dikey değişim 2'dir. S12'deki koordinat düzleminde uzaklık formülüne göre uzunluk $\sqrt{4^{2} + 2^{2}} = \sqrt{20}$ birimdir. Her birim 10 m olduğundan bu, $\sqrt{20} \times 10 = \sqrt{2000}$ m eder. $44^{2} = 1936$ ve $45^{2} = 2025$ olduğundan bu uzunluk 44 m ile 45 m arasındadır.
+Adım 4. $(7, 3)$'ten $(3, 5)$'e yatay değişim $-4$, düşey değişim 2'dir. S12'deki koordinat düzleminde uzaklık formülüne göre uzunluk $\sqrt{4^{2} + 2^{2}} = \sqrt{20}$ birimdir. Her birim 10 m olduğundan bu, $\sqrt{20} \times 10 = \sqrt{2000}$ m eder. $44^{2} = 1936$ ve $45^{2} = 2025$ olduğundan bu uzunluk 44 m ile 45 m arasındadır.
 :::
 
 $P$'den geçen paralel daha kolaydır: eğimi aynı olan 2'dir, yani $y - 3 = 2(x - 7)$, bu da $y = 2x - 11$ demektir.
 
 ::: example ex:ppl-vertical-case (Örnek olmayan bir durum)
-$(3, -2)$ noktasından geçen ve $x = 5$ doğrusuna dik olan doğruyu bulun. “Eğimin çarpmaya göre tersinin ters işaretlisini alın” kuralı burada uygulanmaz, çünkü $x = 5$ dikey doğrusunun eğimi yoktur. Dikey bir doğruya dik olan doğru yataydır. Bu yüzden cevap $y = -2$'dir. @prop:ppl-perp-through içindeki formül, eğimi 0 olmayan bir doğru ister.
+$(3, -2)$ noktasından geçen ve $x = 5$ doğrusuna dik olan doğruyu bulun. “Eğimin çarpmaya göre tersinin ters işaretlisini alın” kuralı burada uygulanmaz, çünkü $x = 5$ düşey doğrusunun eğimi yoktur. Düşey bir doğruya dik olan doğru yataydır. Bu yüzden cevap $y = -2$'dir. @prop:ppl-perp-through içindeki formül, eğimi 0 olmayan bir doğru ister.
 :::
 
 ## Bir doğru parçasının orta noktası
@@ -60,9 +60,9 @@ noktası $AB$ doğru parçası üzerindedir ve $A$'ya olan uzaklığı $B$'ye ol
 :::
 
 ::: proof
-$A$'dan $M$'ye yatay değişim $\frac{x_1 + x_2}{2} - x_1 = \frac{x_2 - x_1}{2}$, dikey değişim $\frac{y_2 - y_1}{2}$'dir. $M$'den $B$'ye yatay değişim $x_2 - \frac{x_1 + x_2}{2} = \frac{x_2 - x_1}{2}$, dikey değişim $\frac{y_2 - y_1}{2}$'dir, yani aynıdır. Böylece $A$'dan $B$'ye gidiş, $A$'dan $M$'ye gidişin iki kez yapılmasıdır. Dolayısıyla $M$, $AB$ doğru parçası üzerinde, $A$ ile $B$ arasındadır.
+$A$'dan $M$'ye yatay değişim $\frac{x_1 + x_2}{2} - x_1 = \frac{x_2 - x_1}{2}$, düşey değişim $\frac{y_2 - y_1}{2}$'dir. $M$'den $B$'ye yatay değişim $x_2 - \frac{x_1 + x_2}{2} = \frac{x_2 - x_1}{2}$, düşey değişim $\frac{y_2 - y_1}{2}$'dir, yani aynıdır. Böylece $A$'dan $B$'ye gidiş, $A$'dan $M$'ye gidişin iki kez yapılmasıdır. Dolayısıyla $M$, $AB$ doğru parçası üzerinde, $A$ ile $B$ arasındadır.
 
-Gidişin yatay ya da dikey bir parçası yoksa $AM$ ve $MB$, yatay ya da dikey bir doğru parçasının iki yarısıdır ve uzunlukları eşittir. Aksi hâlde $AM$ ve $MB$, iki dik kenarı aynı olan iki dik üçgenin hipotenüsleridir. Bu dik kenarlar $\left|\frac{x_2 - x_1}{2}\right|$ ve $\left|\frac{y_2 - y_1}{2}\right|$'dir. S12'ye göre bu üçgenler eştir, yani $AM = MB$.
+Gidişin yatay ya da düşey bir parçası yoksa $AM$ ve $MB$, yatay ya da düşey bir doğru parçasının iki yarısıdır ve uzunlukları eşittir. Aksi hâlde $AM$ ve $MB$, iki dik kenarı aynı olan iki dik üçgenin hipotenüsleridir. Bu dik kenarlar $\left|\frac{x_2 - x_1}{2}\right|$ ve $\left|\frac{y_2 - y_1}{2}\right|$'dir. S12'ye göre bu üçgenler eştir, yani $AM = MB$.
 :::
 
 Orta noktanın birinci koordinatı birinci koordinatların, ikinci koordinatı da ikinci koordinatların aritmetik ortalamasıdır. Örneğin $(1, 2)$ ve $(5, 4)$ noktalarının orta noktası $\left(\frac{1 + 5}{2}, \frac{2 + 4}{2}\right) = (3, 3)$'tür.

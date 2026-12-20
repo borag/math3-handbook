@@ -95,7 +95,7 @@ Bir veri kümesinin nokta sayısı tektir. Kümeyi $k$ noktalı bir sol gruba ve
 :::
 
 ::: exercise exr:trd-shift-data {level=3}
-Bir veri kümesinin bütün ikinci sayılarına 5 ekliyoruz. İki grubun doğrusunun 5 birim yukarı kaydığını ve eğiminin değişmediğini ispatlayın.
+Bir veri kümesinin bütün ikinci sayılarına 5 ekliyoruz. İki grubun doğrusunun 5 birim yukarı ötelendiğini ve eğiminin değişmediğini ispatlayın.
 :::
 
 ## Konuşalım

@@ -40,22 +40,22 @@ Bu, iki karenin toplamıdır. Bu yüzden yalnızca $x_2 = 0$ ve $x_1 + \frac{x_2
 
 ## Yatay doğru testi
 
-Grafikte bir $c$ çıktısı bir yüksekliktir. Çıktısı $c$ olan girdiler, grafiğin $y = c$ yatay doğrusuyla buluştuğu noktaların birinci koordinatlarıdır. Bundan cetvelle yapılan bir test çıkar.
+Grafikte bir $c$ çıktısı bir yüksekliktir. Çıktısı $c$ olan girdiler, grafiğin $y = c$ yatay doğrusuyla kesiştiği noktaların birinci koordinatlarıdır. Bundan cetvelle yapılan bir test çıkar.
 
 ::: theorem thm:finv-horizontal-line (Yatay doğru testi)
-Bir $f$ fonksiyonu, ancak ve ancak her yatay doğru $f$'nin grafiğiyle en çok bir noktada buluşursa bire birdir.
+Bir $f$ fonksiyonu, ancak ve ancak her yatay doğru $f$'nin grafiğiyle en çok bir noktada kesişirse bire birdir.
 :::
 
 ::: proof
-$f$ bire bir olsun ve $y = c$ doğrusu grafikle $(x_1, c)$ ve $(x_2, c)$ noktalarında buluşsun. O zaman $f(x_1) = c = f(x_2)$ olur, dolayısıyla $x_1 = x_2$ ve iki nokta aynıdır.
+$f$ bire bir olsun ve $y = c$ doğrusu grafikle $(x_1, c)$ ve $(x_2, c)$ noktalarında kesişsin. O zaman $f(x_1) = c = f(x_2)$ olur, dolayısıyla $x_1 = x_2$ ve iki nokta aynıdır.
 
-Tersine, her yatay doğru grafikle en çok bir noktada buluşsun ve $f(x_1) = f(x_2) = c$ olsun. $(x_1, c)$ ve $(x_2, c)$ noktaları grafik üzerinde ve $y = c$ doğrusu üzerindedir. Bu yüzden aynı noktadır ve $x_1 = x_2$ olur.
+Tersine, her yatay doğru grafikle en çok bir noktada kesişsin ve $f(x_1) = f(x_2) = c$ olsun. $(x_1, c)$ ve $(x_2, c)$ noktaları grafik üzerinde ve $y = c$ doğrusu üzerindedir. Bu yüzden aynı noktadır ve $x_1 = x_2$ olur.
 :::
 
-@thm:dom-vertical-line teoremindeki düşey doğru testi, bir eğrinin bir fonksiyonun grafiği olup olmadığına karar verir. Yatay doğru testi ise bir fonksiyonun bire bir olup olmadığına karar verir. @fig:finv-hline her iki durumu gösteriyor. Her yatay doğru $y = x^3$ grafiğiyle yalnızca bir kez buluşur. $y = 4$ doğrusu $y = x^2$ parabolüyle $x = -2$ ve $x = 2$ noktalarında iki kez buluşur.
+@thm:dom-vertical-line teoremindeki düşey doğru testi, bir eğrinin bir fonksiyonun grafiği olup olmadığına karar verir. Yatay doğru testi ise bir fonksiyonun bire bir olup olmadığına karar verir. @fig:finv-hline her iki durumu gösteriyor. Her yatay doğru $y = x^3$ grafiğiyle yalnızca bir kez kesişir. $y = 4$ doğrusu $y = x^2$ parabolüyle $x = -2$ ve $x = 2$ noktalarında iki kez kesişir.
 
 ::: figure fig:finv-hline {fig=s17-finv-hline width=1}
-(a) Her yatay doğru $y = x^3$ grafiğiyle bir kez buluşur, bu yüzden küp fonksiyonu bire birdir. (b) $y = 4$ doğrusu $y = x^2$ grafiğiyle $(-2, 4)$ ve $(2, 4)$ noktalarında buluşur, bu yüzden kare fonksiyonu bire bir değildir.
+(a) Her yatay doğru $y = x^3$ grafiğiyle bir kez kesişir, bu yüzden küp fonksiyonu bire birdir. (b) $y = 4$ doğrusu $y = x^2$ grafiğiyle $(-2, 4)$ ve $(2, 4)$ noktalarında kesişir, bu yüzden kare fonksiyonu bire bir değildir.
 :::
 
 ## Artan ve azalan fonksiyonlar
@@ -75,7 +75,7 @@ $x \mapsto x^2$ fonksiyonu $[0, \infty)$ üzerinde artan, $(-\infty, 0]$ üzerin
 ::: proof
 $0 \le x_1 < x_2$ olsun. O zaman $x_2^2 - x_1^2 = (x_2 - x_1)(x_2 + x_1)$ olur. Birinci çarpan pozitiftir. İkinci çarpan da $x_2 > 0$ olduğu için pozitiftir. Bu yüzden $x_1^2 < x_2^2$ olur.
 
-$x_1 < x_2 \le 0$ olsun. O zaman $-x_1 > -x_2 \ge 0$ olur ve birinci kısım $(-x_2)^2 < (-x_1)^2$ verir, yani $x_2^2 < x_1^2$.
+$x_1 < x_2 \le 0$ olsun. O zaman $-x_1 > -x_2 \ge 0$ olur ve ilk paragraf $(-x_2)^2 < (-x_1)^2$ verir, yani $x_2^2 < x_1^2$.
 :::
 
 ::: proposition prop:finv-monotone (Artan fonksiyonlar bire birdir)

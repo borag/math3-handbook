@@ -67,7 +67,7 @@ $PQ$ ve $SR$ doğruları farklı doğrulardır. Gerçekten, @lem:pgm-diagonals g
 Teorem, @fig:pgm-opening (b) içindeki gibi çöküntülü bir dörtgen için de geçerlidir. Orada köşegenlerden biri dışarıdadır ve ispatta doğruların tarafları için hangi köşegenin kullanılacağını seçmemiz gerekir. Ayrıntıları @exr:pgm-varignon-dent alıştırması istiyor. $PQRS$ paralelkenarının çevresi de basittir: $PQ + QR + RS + SP = AC + BD$, yani $ABCD$'nin köşegenlerinin toplamı.
 
 ::: remark rem:pgm-varignon-family
-Teoreme göre $PQRS$'nin biçimi yalnızca $ABCD$'nin köşegenlerine bağlıdır. Bu yüzden @sec:pgm-special içindeki sonuçlara göre $AC = BD$ olduğunda $PQRS$ bir eşkenar dörtgen, $AC \perp BD$ olduğunda bir dikdörtgendir. Örneğin bir dikdörtgenin kenarlarının orta noktaları bir eşkenar dörtgen, bir deltoidin kenarlarının orta noktaları bir dikdörtgen oluşturur.
+Teoreme göre $PQRS$'nin biçimi yalnızca $ABCD$'nin köşegenlerine bağlıdır. Bu yüzden @sec:pgm-special içindeki sonuçlara göre $AC = BD$ olduğunda $PQRS$ bir eşkenar dörtgen, $AC \perp BD$ olduğunda bir dikdörtgendir. Örneğin bir dikdörtgenin kenarlarının orta noktaları bir eşkenar dörtgen, bir deltoitin kenarlarının orta noktaları bir dikdörtgen oluşturur.
 :::
 
 ::: check chk:pgm-intercepts

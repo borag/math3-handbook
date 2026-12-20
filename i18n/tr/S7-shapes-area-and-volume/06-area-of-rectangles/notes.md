@@ -12,7 +12,7 @@ reviewed_by: ""
 
 ## Buradan nereye
 
-Bölüm 7'de bir paralelkenarı, bir üçgeni ya da bir yamuğu parçalara ayıracak ve parçaları taşıyarak bir dikdörtgen yapacaksınız. Sonra uzunluk çarpı genişlik alanı verir. Bölüm 9'da aynı işi daire için yapacaksınız. Bölüm 10'da uzunluk çarpı genişlik çarpı yükseklik bir kutunun hacmini verir, Bölüm 11'de ise bir kutuyu kaplayan dikdörtgenlerin alanlarını toplayacaksınız. Daha sonra bu bölümün resimleri cebire dönüşür. Öklid, kenarı iki uzunluğun toplamı olan karenin nasıl oluştuğunu, iki kareye ve iki dikdörtgene bölünmüş bir kareyle gösterdi [@joyce1996]. @prop:arect-square-wins için verilen ispat, bir kareden küçük bir kare çıkarır. Bu da aynı türden bir kuralın resmidir.
+Bölüm 7'de bir paralelkenarı, bir üçgeni ya da bir yamuğu parçalara ayıracak ve parçaları taşıyarak bir dikdörtgen yapacaksınız. Sonra uzunluk çarpı genişlik alanı verir. Bölüm 9'da aynı işi daire için yapacaksınız. Bölüm 10'da uzunluk çarpı genişlik çarpı yükseklik bir kutunun hacmini verir, Bölüm 11'de ise bir kutuyu kaplayan dikdörtgenlerin alanlarını toplayacaksınız. Daha sonra bu bölümün resimleri cebire dönüşür. Öklid, kenarı iki uzunluğun toplamı olan karenin nasıl oluştuğunu, iki kareye ve iki dikdörtgene bölünmüş bir kareyle gösterdi [@joyce1996]. @prop:arect-square-wins önermesi için verilen ispat, bir kareden küçük bir kare çıkarır. Bu da aynı türden bir kuralın resmidir.
 
 ## Çocukla birlikte okuyan yetişkin için
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kitap, serinin ilk kitabından sonra okulun birinci ya da ikinci yılındaki bir çocuk için yazılmıştır. Çocuk 100'e kadar sayabilir, 20 içindeki toplamları ve farkları bilir, onlukları ve birlikleri tanır. Başta metni siz sesli okursunuz, çocuk resimlere bakar ve soruları cevaplar. Kitabın ikinci yarısında birçok çocuk bazı kısımları kendi başına okur.
 
-## Kitap ne öğretir
+## Kitap ne öğretiyor
 
 Kitabın iki yarısı vardır. Bölüm 1'den Bölüm 7'ye kadar 1000'e kadar olan sayılar ve bu sayıları yazılı olarak toplama ve çıkarma yolları kurulur. Bölüm 8'den Bölüm 12'ye kadar bu sayılar kullanılır: problemlerde, uzunlukta, parada, zamanda ve resim grafiklerinde.
 
@@ -27,7 +27,7 @@ Kitabın sonunda çocuk, 1000'e kadar olan herhangi iki sayıyı, elde ve onluk 
 
 Her bölüm, “Aileler için” başlığı altında size yazılmış bir notla başlar. Not, bölümün hedefini, olağan hataları ve nasıl yardım edeceğinizi verir. Her bölümün sonundaki notlar, fikirlerin kaynaklarını verir.
 
-## Üç olağan güçlük
+## Üç sık güçlük
 
 Kitap özellikle üç güçlük üzerinde çalışır. Bunlar yaygındır ve çocuğun zayıf olduğunu göstermez.
 

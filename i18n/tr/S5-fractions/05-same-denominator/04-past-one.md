@@ -18,7 +18,7 @@ Aynı büyüklükte iki kek, şerit olarak, her biri 8 eşit dilimde. 5 dilim bo
 
 Demek ki $\frac{11}{8}$, bir bütün ve ek olarak $\frac{3}{8}$'tür. Şöyle yazabiliriz:
 $$\frac{11}{8} = \frac{8}{8} + \frac{3}{8} = 1 + \frac{3}{8}.$$
-@sec:joining-parts içindeki kural, toplam 1'den büyük olduğunda da işler. Pay paydadan büyük olabilir. O zaman kesir 1'den büyüktür. Bölüm 7'de “1 ve $\frac{3}{8}$” ifadesini yazmanın kısa bir yolunu öğreneceksiniz.
+@sec:joining-parts kısmındaki kural, toplam 1'den büyük olduğunda da işler. Pay paydadan büyük olabilir. O zaman kesir 1'den büyüktür. Bölüm 7'de “1 ve $\frac{3}{8}$” ifadesini yazmanın kısa bir yolunu öğreneceksiniz.
 
 ## Sayı doğrusunda
 
@@ -55,7 +55,7 @@ Paydası $n$ olan ve payı $n$'den büyük olmayan bir kesir için, payı $n$'de
 :::
 
 ::: proof (Neden işe yarar)
-$n$ eşit parçaya kesilmiş bir bütün $n$ parçadır, bu yüzden $1 = \frac{n}{n}$. @fig:same-one-minus içinde $n = 8$ ve bütün şerit $\frac{8}{8}$'dir. Şimdi iki sayı da paydaları eşit kesirlerdir ve @sec:taking-away içindeki kural $\frac{8}{8} - \frac{3}{8} = \frac{5}{8}$ sonucunu verir.
+$n$ eşit parçaya kesilmiş bir bütün $n$ parçadır, bu yüzden $1 = \frac{n}{n}$. @fig:same-one-minus içinde $n = 8$ ve bütün şerit $\frac{8}{8}$'dir. Şimdi iki sayı da paydaları eşit kesirlerdir ve @sec:taking-away kısmındaki kural $\frac{8}{8} - \frac{3}{8} = \frac{5}{8}$ sonucunu verir.
 :::
 
 ::: example ex:same-from-two (2'den çıkarmak)

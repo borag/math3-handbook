@@ -67,7 +67,7 @@ Lan şöyle diyor: “Benim 9 tek çubuğum var, senin yalnızca 1 tek çubuğun
 :::
 
 ::: exercise exr:grab-play {level=3}
-@sec:add-tens içindeki Avuçla ve destele oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Her avuçtan sonra, desteleri yapmadan önce sayınızı tahmin edin. Tahmininiz ne kadar yakın?
+@sec:add-tens kısmındaki Avuçla ve destele oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Her avuçtan sonra, desteleri yapmadan önce sayınızı tahmin edin. Tahmininiz ne kadar yakın?
 :::
 
 ## Konuşalım

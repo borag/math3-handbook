@@ -67,11 +67,11 @@ On küp üç kuleye ayrılmış. Bir kulede 5 küp, bir kulede 3 küp var. Üç�
 :::
 
 ::: exercise exr:shake-ten {level=3}
-@sec:all-the-ways içindeki “Sallayıp dökme” oyununu 10 sayma puluyla oynayın. Elde ettiğiniz her ikiliyi yazın. Her ikili bir on çifti mi? Hangi on çiftlerini elde etmediniz?
+@sec:all-the-ways kısmındaki “Sallayıp dökme” oyununu 10 sayma puluyla oynayın. Elde ettiğiniz her ikiliyi yazın. Her ikili bir on çifti mi? Hangi on çiftlerini elde etmediniz?
 :::
 
 ::: exercise exr:memory-play {level=3}
-Bir arkadaşınızla ya da bir yetişkinle @sec:pairs-that-make-ten içindeki “On eden çiftler” oyununu oynayın. Hangi kartın eşinde aynı sayı var? Hangi kartın eşinde hiç nokta yok?
+Bir arkadaşınızla ya da bir yetişkinle @sec:pairs-that-make-ten kısmındaki “On eden çiftler” oyununu oynayın. Hangi kartın eşinde aynı sayı var? Hangi kartın eşinde hiç nokta yok?
 :::
 
 ## Konuşalım

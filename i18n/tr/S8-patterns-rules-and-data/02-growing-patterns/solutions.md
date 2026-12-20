@@ -89,11 +89,11 @@ $10 + 15 = 25$ ve $15 + 21 = 36$. 4 satırlı karede, bir çaprazdaki noktaları
 :::
 
 ::: solution exr:grw-ladder
-Bir yol: solda 2 çöp dik durur ve her sütun 3 yatay çöp ve 2 dikey çöp ekler, yani 5 çöp. Üst üste 10'ar karelik merdiven için $2 + 5 \times 10 = 52$ çöp gerekir.
+Bir yol: solda 2 çöp dik durur ve her sütun 3 yatay çöp ve 2 düşey çöp ekler, yani 5 çöp. Üst üste 10'ar karelik merdiven için $2 + 5 \times 10 = 52$ çöp gerekir.
 :::
 
 ::: solution exr:grw-frame-ways
-10. adım, 12'ye 12 karoluk bir karedir, yani 144 karo; içinde 10'a 10'luk bir boşluk vardır, yani 100 karo. Çerçevede $144 - 100 = 44$ karo var: @exr:grw-frame-ten içindeki sayının aynısı.
+10. adım, 12'ye 12 karoluk bir karedir, yani 144 karo; içinde 10'a 10'luk bir boşluk vardır, yani 100 karo. Çerçevede $144 - 100 = 44$ karo var: @exr:grw-frame-ten alıştırmasındaki sayının aynısı.
 :::
 
 ::: solution exr:grw-make

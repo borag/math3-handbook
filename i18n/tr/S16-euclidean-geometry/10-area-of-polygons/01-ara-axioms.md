@@ -9,7 +9,7 @@ reviewed_by: ""
 Bu kitapta bir üçgen, üç doğru parçasıdır. Alanı, doğru parçalarının çevrelediği düzlem parçasına aittir. Bu yüzden önce o parçaya ad veririz. Bir nokta, şu üç koşul sağlandığında $ABC$ üçgeninin içindedir. Nokta $BC$ doğrusunun $A$'nın bulunduğu tarafında, $CA$ doğrusunun $B$'nin bulunduğu tarafında ve $AB$ doğrusunun $C$'nin bulunduğu tarafında yer alır (Aksiyom 3, @def:prf-axiom-plane). Üçgen ve içindeki noktalar birlikte $ABC$ *üçgensel bölgesini* oluşturur.
 
 ::: definition def:ara-polygonal-region (Çokgensel bölge)
-Sonlu sayıda üçgensel bölgeye, bu bölgelerden herhangi ikisi en çok ortak bir köşede ya da ortak bir kenarın bir parçasında buluşacak biçimde kesilebilen şekle **çokgensel bölge** denir. İki bölgenin içinde birlikte bulunan hiçbir nokta yoksa bu bölgeler *çakışmaz*. Kenarlarındaki noktaları paylaşabilirler.
+Sonlu sayıda üçgensel bölgeye, bu bölgelerden herhangi ikisi en çok ortak bir köşede ya da ortak bir kenarın bir parçasında kesişecek biçimde kesilebilen şekle **çokgensel bölge** denir. İki bölgenin içinde birlikte bulunan hiçbir nokta yoksa bu bölgeler *çakışmaz*. Kenarlarındaki noktaları paylaşabilirler.
 :::
 
 Dışbükey bir çokgenin bölgesi çokgensel bir bölgedir: bir köşeden çıkan köşegenler onu üçgenlere böler, @thm:pll-polygon-sum ispatındaki gibi. @fig:ara-regions, girintili bir bölgeyi iki yolla üçgenlere kesilmiş olarak gösteriyor. @fig:ara-opening içindeki L çokgensel bir bölgedir. Yalnızca bir köşede değen iki kareden oluşan şekil de öyledir. Bir daire çokgensel bölge değildir, çünkü sonlu sayıda üçgen onu tam olarak dolduramaz.

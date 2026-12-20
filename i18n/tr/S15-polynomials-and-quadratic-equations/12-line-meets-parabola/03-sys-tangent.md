@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kısım 2'de $y = 2x - 4$ doğrusu, $y = x^2 - 4x + 5$ parabolüyle tek bir noktada buluştu ve parabolü kesmedi. Parabole değdi. Düşey bir doğru da parabolle tek bir noktada buluşur, ama parabolü keser. Bu kısımda birinci türden doğruya bir ad veriyoruz ve bu türden bütün doğruları buluyoruz.
+Kısım 2'de $y = 2x - 4$ doğrusu, $y = x^2 - 4x + 5$ parabolüyle tek bir noktada kesişti ve parabolü kesmedi. Parabole değdi. Düşey bir doğru da parabolle tek bir noktada kesişir, ama parabolü keser. Bu kısımda birinci türden doğruya bir ad veriyoruz ve bu türden bütün doğruları buluyoruz.
 
 ## Tanım
 
-$y = ax^2 + bx + c$ parabolünün ekseni düşey bir doğrudur (@def:par-vertex). Eksene paralel doğrular düşey doğrulardır ve @prop:sys-vertical gereği her biri parabolle bir noktada buluşur. Bu doğruları saymıyoruz. @fig:sys-vertical, böyle bir doğruyu istediğimiz türden bir doğruyla karşılaştırıyor.
+$y = ax^2 + bx + c$ parabolünün ekseni düşey bir doğrudur (@def:par-vertex). Eksene paralel doğrular düşey doğrulardır ve @prop:sys-vertical gereği her biri parabolle bir noktada kesişir. Bu doğruları saymıyoruz. @fig:sys-vertical, böyle bir doğruyu istediğimiz türden bir doğruyla karşılaştırıyor.
 
 ::: definition def:sys-tangent (Teğet)
 $a \ne 0$ olsun. $y = ax^2 + bx + c$ parabolünün **teğet**i, düşey olmayan ve parabolle tek bir ortak noktası olan bir doğrudur. Ortak nokta değme noktasıdır ve doğrunun parabole bu noktada değdiğini söyleriz.
@@ -19,7 +19,7 @@ $a \ne 0$ olsun. $y = ax^2 + bx + c$ parabolünün **teğet**i, düşey olmayan 
 @thm:sys-line-parabola gereği $y = mx + n$ doğrusu, ancak ve ancak birleşik denklem olan $ax^2 + (b - m)x + (c - n) = 0$ denkleminin diskriminantı 0 ise teğettir. O zaman kök bir çift katlı köktür (@def:qf-double-root) ve değme noktasının $x$ koordinatıdır.
 
 ::: figure fig:sys-vertical {fig=s15-sys-vertical width=1}
-(a) $x = 1$ düşey doğrusu $y = x^2$ parabolüyle yalnızca $(1, 1)$ noktasında buluşur, ama parabolü keser: teğet değildir. (b) $y = 2x - 1$ doğrusu da parabolle yalnızca $(1, 1)$ noktasında buluşur. Parabol onun üstünde kalır. Bu doğru, $(1, 1)$ noktasındaki teğettir.
+(a) $x = 1$ düşey doğrusu $y = x^2$ parabolüyle yalnızca $(1, 1)$ noktasında kesişir, ama parabolü keser: teğet değildir. (b) $y = 2x - 1$ doğrusu da parabolle yalnızca $(1, 1)$ noktasında kesişir. Parabol onun üstünde kalır. Bu doğru, $(1, 1)$ noktasındaki teğettir.
 :::
 
 ## y = x² parabolünün teğeti
@@ -38,10 +38,10 @@ Sıfır çarpım özelliği (@thm:zp-zero-product) gereği kökler $x = t$ ve $x
 $2t$ eğimi $t$ ile birlikte büyür. $(0, 0)$ tepe noktasında teğet, yatay $y = 0$ doğrusudur. Sağda uzaklarda teğetler dik biçimde yükselir, solda ise dik biçimde alçalır (@fig:sys-tangents).
 
 ::: figure fig:sys-tangents {fig=s15-sys-tangents width=0.8}
-$y = x^2$ parabolü ve $t = -1$, $0$, $1$ ve $2$ olan noktalardaki teğetleri. Eğimleri $-2$, $0$, $2$ ve $4$'tür. Her teğet $y$ ekseniyle $-t^2$ yüksekliğinde buluşur.
+$y = x^2$ parabolü ve $t = -1$, $0$, $1$ ve $2$ olan noktalardaki teğetleri. Eğimleri $-2$, $0$, $2$ ve $4$'tür. Her teğet $y$ ekseniyle $-t^2$ yüksekliğinde kesişir.
 :::
 
-$y = 2tx - t^2$ teğeti $y$ ekseniyle $(0, -t^2)$ noktasında buluşur. Bu nokta orijinin, değme noktasının $x$ ekseninin üstündeki yüksekliği kadar altındadır. Böylece $(t, t^2)$ noktasındaki teğeti bir cetvelle çizebiliriz: değme noktasını $(0, -t^2)$ noktasıyla birleştirin. $t = 2$ için $(2, 4)$ ile $(0, -4)$ noktalarını birleştirin.
+$y = 2tx - t^2$ teğeti $y$ ekseniyle $(0, -t^2)$ noktasında kesişir. Bu nokta orijinin, değme noktasının $x$ ekseninin üstündeki yüksekliği kadar altındadır. Böylece $(t, t^2)$ noktasındaki teğeti bir cetvelle çizebiliriz: değme noktasını $(0, -t^2)$ noktasıyla birleştirin. $t = 2$ için $(2, 4)$ ile $(0, -4)$ noktalarını birleştirin.
 
 ::: example ex:sys-tangent-at
 $y = x^2$ parabolünün $(3, 9)$ noktasındaki teğetini bulun ve diskriminantla kontrol edin.
@@ -93,7 +93,7 @@ $(0, -1)$ noktasından $y = x^2$ parabolüne iki teğet gider. Parabole $(1, 1)$
 :::
 
 ::: pitfall pit:sys-vertical-tangent (Bir ortak nokta yetmez)
-$x = 2$ doğrusu $y = x^2$ parabolüyle yalnızca $(2, 4)$ noktasında buluşur. Yine de teğet değildir: düşeydir ve parabolü keser. Bir parabol için “tek bir ortak nokta”, teğeti yalnızca düşey olmayan doğrular için tanımlar. Başka eğriler için bu sözler teğeti vermez. $y = 3x - 2$ doğrusu $y = x^3$ grafiğine $(1, 1)$ noktasında değer ve grafikle $(-2, -8)$ noktasında yeniden buluşur. Sonraki ciltler böyle eğrilerin teğetini başka bir yolla tanımlar.
+$x = 2$ doğrusu $y = x^2$ parabolüyle yalnızca $(2, 4)$ noktasında kesişir. Yine de teğet değildir: düşeydir ve parabolü keser. Bir parabol için “tek bir ortak nokta”, teğeti yalnızca düşey olmayan doğrular için tanımlar. Başka eğriler için bu sözler teğeti vermez. $y = 3x - 2$ doğrusu $y = x^3$ grafiğine $(1, 1)$ noktasında değer ve grafikle $(-2, -8)$ noktasında yeniden kesişir. Sonraki ciltler böyle eğrilerin teğetini başka bir yolla tanımlar.
 :::
 
 ::: check chk:sys-tangent

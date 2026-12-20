@@ -22,7 +22,7 @@ Aynı oylar, 48, 50 ve 52, iki sütun grafiğinde. (a) Ölçek 0'dan başlıyor.
 Adımlar 0'dan başlayarak eşitse, miktarın her birimi sütuna aynı uzunluğu ekler. Bu yüzden bir sütunun uzunluğu, miktar ile bir birimin uzunluğunun çarpımıdır. Miktar iki katına çıkınca uzunluk da iki katına çıkar. Ölçek 46'dan başlayınca her sütundan ilk 46 birim kesilir ve uzunluklar artık miktarları izlemez.
 :::
 
-Çizgi grafiği farklıdır. Çizgi grafiğini inişleri ve çıkışları için okursunuz, bu yüzden ölçeği ölçümlere yakın bir yerden başlayabilir. Bunu @sec:lgraph-scale içinde gördünüz. Ölçeğin altındaki zikzak, okuyucuya bir parçanın kesildiğini söyler. Sütun grafiğinde okuyucu uzunlukları karşılaştırır, bu yüzden ölçeği 0'dan başlatın.
+Çizgi grafiği farklıdır. Çizgi grafiğini inişleri ve çıkışları için okursunuz, bu yüzden ölçeği ölçümlere yakın bir yerden başlayabilir. Bunu @sec:lgraph-scale kısmında gördünüz. Ölçeğin altındaki zikzak, okuyucuya bir parçanın kesildiğini söyler. Sütun grafiğinde okuyucu uzunlukları karşılaştırır, bu yüzden ölçeği 0'dan başlatın.
 
 İkinci hile resimleri kullanır. Ben'in sınıfı 10 kg, Mai'nin sınıfı 20 kg kâğıt topluyor. @fig:wgr-picture içindeki (a) grafiğinde Mai'nin kutusu Ben'in kutusundan iki kat yüksek ve aynı zamanda iki kat geniştir.
 
@@ -33,7 +33,7 @@ Ben'in sınıfı 10 kg, Mai'nin sınıfı 20 kg kâğıt topluyor. (a) Mai'nin k
 Bir dikdörtgenin alanı uzunluğu ile genişliğinin çarpımıdır (@sec:arect-length-times-width). İki kat yüksek ve iki kat geniş olunca alan $2 \times 2 = 4$ kat büyür. Böylece göz, iki kat değil 4 kat kâğıt görür. (b) grafiği adildir: her kutu 10 kg'dır ve Mai'nin 2 kutusu var.
 
 ::: pitfall pit:wgr-steps (Adımları eşit olmayan bir ölçek)
-Sütunlara bakmadan önce ölçekteki sayılara bakın. Bazı grafiklerde sayılar 0, 5, 10, 50, 100 diye, aralarındaki boşluk aynı olacak biçimde gider. O zaman sütunlar miktarları izlemez. Bu hileyle @sec:wgr-story içindeki oyunda karşılaşırsınız.
+Sütunlara bakmadan önce ölçekteki sayılara bakın. Bazı grafiklerde sayılar 0, 5, 10, 50, 100 diye, aralarındaki boşluk aynı olacak biçimde gider. O zaman sütunlar miktarları izlemez. Bu hileyle @sec:wgr-story kısmındaki oyunda karşılaşırsınız.
 :::
 
 ::: check chk:wgr-tricks

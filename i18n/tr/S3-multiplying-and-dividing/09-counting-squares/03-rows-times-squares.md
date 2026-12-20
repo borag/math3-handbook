@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Büyük bir dikdörtgenin alanını bulmak için her kareyi tek tek saymanız gerekmez. Bir dikdörtgendeki kareler satırlar hâlindedir ve satırların uzunluğu aynıdır. Yani dikdörtgen, @sec:squared-paper içinde gördüğünüz gibi bir dizilimdir. @fig:csq-rows içindeki dikdörtgende 5 kareden oluşan 3 satır var, bu yüzden alanı $3 \times 5 = 15$ karedir.
+Büyük bir dikdörtgenin alanını bulmak için her kareyi tek tek saymanız gerekmez. Bir dikdörtgendeki kareler satırlar hâlindedir ve satırların uzunluğu aynıdır. Yani dikdörtgen, @sec:squared-paper kısmında gördüğünüz gibi bir dizilimdir. @fig:csq-rows içindeki dikdörtgende 5 kareden oluşan 3 satır var, bu yüzden alanı $3 \times 5 = 15$ karedir.
 
 ::: figure fig:csq-rows {fig=s3-csq-rows width=0.7}
 5 kareden oluşan 3 satırı olan bir dikdörtgen: alanı 15 karedir.

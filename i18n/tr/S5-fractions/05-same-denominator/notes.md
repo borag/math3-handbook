@@ -20,8 +20,8 @@ Pek çok çocuk ve yetişkin, bölümün başında Kim'in yaptığı gibi paylar
 
 ## Buradan nereye
 
-Bölüm 6'da $\frac{1}{2} + \frac{1}{3}$ gibi paydaları farklı kesirleri toplayıp çıkaracaksınız. Orada önce, Bölüm 4'te yaptığınız gibi kesirleri ortak paydaya getireceksiniz ve böylece bunlar paydaları eşit kesirler olur. Gerisini bu bölümün kuralları yapar. Bölüm 7'de $\frac{11}{8}$ gibi bir kesri bir doğal sayı ve bir kesir olarak yazmayı, bu tür sayıları toplayıp çıkarmayı öğreneceksiniz. Bölüm 11'de daha uzun hikâyeler için @sec:stories-of-parts içindeki gibi şerit modelleri kullanacaksınız.
+Bölüm 6'da $\frac{1}{2} + \frac{1}{3}$ gibi paydaları farklı kesirleri toplayıp çıkaracaksınız. Orada önce, Bölüm 4'te yaptığınız gibi kesirleri ortak paydaya getireceksiniz ve böylece bunlar paydaları eşit kesirler olur. Gerisini bu bölümün kuralları yapar. Bölüm 7'de $\frac{11}{8}$ gibi bir kesri bir doğal sayı ve bir kesir olarak yazmayı, bu tür sayıları toplayıp çıkarmayı öğreneceksiniz. Bölüm 11'de daha uzun hikâyeler için @sec:stories-of-parts kısmındaki gibi şerit modelleri kullanacaksınız.
 
 ## Çocukla birlikte okuyan yetişkin için
 
-$\frac{a}{n}$ ile $\frac{b}{n}$ toplamının neden $\frac{a + b}{n}$ olduğu, toplamın sayı doğrusunda uç uca konan iki doğru parçasının uzunluğu olarak tanımlanmasıyla birlikte, [@wu2011] kaynağının 2. kısmındadır. Çocukların kesirlerle işlemlerde yaptığı yaygın hatalar ve bunlara yönelik dersler [@vandewalle2019] kaynağında Bölüm 16'dadır. 2'ye yarış oyununa benzeyen, evde alıştırma için kısa oyunlar [@clements2014] kaynağındadır.
+$\frac{a}{n}$ ile $\frac{b}{n}$ toplamının neden $\frac{a + b}{n}$ olduğu, toplamın sayı doğrusunda uç uca konan iki doğru parçasının uzunluğu olarak tanımlanmasıyla birlikte, [@wu2011] kaynağında Kısım 2'dedir. Çocukların kesirlerle işlemlerde yaptığı yaygın hatalar ve bunlara yönelik dersler [@vandewalle2019] kaynağında Bölüm 16'dadır. 2'ye yarış oyununa benzeyen, evde alıştırma için kısa oyunlar [@clements2014] kaynağındadır.

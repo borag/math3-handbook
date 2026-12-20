@@ -57,7 +57,7 @@ Köşeleri $(1, 1)$, $(3, 1)$ ve $(1, 2)$ olan üçgeni orijinden, ölçek çarp
 
 Adım 1. Her koordinatı 2 ile çarpın. Üçgen $(2, 2)$, $(6, 2)$ ve $(2, 4)$ noktalarına gider.
 
-Adım 2. Kenarları kontrol edin. Alt kenar 2 uzunluğundaydı, şimdi 4 uzunluğunda. Dikey kenar 1 uzunluğundaydı, şimdi 2 uzunluğunda. İkisi de iki katına çıktı.
+Adım 2. Kenarları kontrol edin. Alt kenar 2 uzunluğundaydı, şimdi 4 uzunluğunda. Düşey kenar 1 uzunluğundaydı, şimdi 2 uzunluğunda. İkisi de iki katına çıktı.
 
 Adım 3. Dikdörtgenin her koordinatını $\tfrac{1}{2}$ ile çarpın. Köşeler $(1, 1)$, $(3, 1)$, $(3, 2)$ ve $(1, 2)$ noktalarına gider. Dikdörtgen 4'e 2 idi, şimdi 2'ye 1.
 :::

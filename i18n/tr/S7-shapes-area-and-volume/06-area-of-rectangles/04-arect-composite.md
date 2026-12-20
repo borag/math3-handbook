@@ -13,12 +13,12 @@ Birçok zemin, bahçe ve duvar dikdörtgen değildir. Ama çoğu zaman onları d
 Dikdörtgenler gibi daha basit şekillerden oluşan şekle **bileşik şekil** denir. @fig:arect-composite içindeki L, bir bileşik şekildir. Bütün köşeleri dik açıdır. S3'te bir L'yi iki dikdörtgene ayırmış ve alanlarını toplamıştınız. Burada bunu sayılabilen karelerle değil, uzunluklarla yapacağız.
 
 ::: figure fig:arect-composite {fig=s7-arect-composite width=0.95}
-Aynı L'nin alanını bulmanın üç yolu. (a) Yatay kesin. (b) Dikey kesin. (c) Kesik çizgili köşeyi büyük dikdörtgenden çıkarın.
+Aynı L'nin alanını bulmanın üç yolu. (a) Yatay kesin. (b) Düşey kesin. (c) Kesik çizgili köşeyi büyük dikdörtgenden çıkarın.
 :::
 
 (a) resminde yatay bir kesim, altta 9 m'ye 3 m'lik bir dikdörtgen ve üstte 4 m'ye 4 m'lik bir dikdörtgen verir. Üst parçanın yan kenarındaki 4 m nereden geliyor? L'nin yüksekliği 7 m, alt parçanın yüksekliği 3 m'dir, bu yüzden üst parçanın yüksekliği $7 - 3 = 4$ m'dir. Alan $9 \times 3 + 4 \times 4 = 27 + 16 = 43\ \text{m}^2$ olur.
 
-(b) resminde dikey bir kesim, 4 m'ye 7 m'lik bir dikdörtgen ve 5 m'ye 3 m'lik bir dikdörtgen verir. 5 m, $9 - 4$ işleminden gelir. Alan $28 + 15 = 43\ \text{m}^2$ olur. İki kesim de aynı alanı verir. Böyle olması gerekir, çünkü şekil aynıdır.
+(b) resminde düşey bir kesim, 4 m'ye 7 m'lik bir dikdörtgen ve 5 m'ye 3 m'lik bir dikdörtgen verir. 5 m, $9 - 4$ işleminden gelir. Alan $28 + 15 = 43\ \text{m}^2$ olur. İki kesim de aynı alanı verir. Böyle olması gerekir, çünkü şekil aynıdır.
 
 ## Bir parçayı çıkarın
 

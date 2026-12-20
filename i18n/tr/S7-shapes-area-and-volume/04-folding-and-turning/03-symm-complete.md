@@ -20,7 +20,7 @@ Kareli kâğıtta bir resmi katlamadan ve ayna kullanmadan tamamlayabiliriz. Kar
 (a) Doğrunun solunda roketin yarısı. (b) Her kare, doğrunun öbür tarafında aynı satırda, doğruya aynı uzaklıktaki kareye kopyalanır.
 :::
 
-Bu kopya, yarımın sağa kaydırılmasıyla aynı değildir. Doğruya yakın bir kare doğruya yakın kalır, doğruya uzak bir kare de doğruya uzak kalır. Roketin sol kanadı sağ kanat olur. Yarımı çevirmek yerine kaydırırsanız iki kanat da aynı yöne bakar ve roket simetrik olmaz.
+Bu kopya, yarımın sağa ötelenmesiyle aynı değildir. Doğruya yakın bir kare doğruya yakın kalır, doğruya uzak bir kare de doğruya uzak kalır. Roketin sol kanadı sağ kanat olur. Yarımı çevirmek yerine ötelerseniz iki kanat da aynı yöne bakar ve roket simetrik olmaz.
 
 ::: example ex:symm-count-squares (Doğrunun yanından başlayarak sayın)
 Bir simetri doğrusu kareli kâğıtta yukarıdan aşağıya iner. Boyalı bir kare 3. satırdadır ve onunla doğru arasında 4 kare vardır. Görüntüsü nerededir? O da 3. satırdadır, doğrunun öbür tarafındadır ve onunla doğru arasında 4 kare vardır. Doğru yukarıdan aşağıya giderken satırlar değişmez. Doğru yatay giderken sütunlar değişmez.
@@ -34,7 +34,7 @@ Bir simetri doğrusu, @fig:symm-diagonal-mirror içindeki gibi, kareleri köşed
 Kareli kâğıdı köşeden köşeye kesen bir simetri doğrusu. Her boyalı karenin görüntüsü öbür taraftadır. $PP'$ doğru parçası doğruyu dik açıyla keser.
 :::
 
-Bu neden işe yarar? P'den $P'$'ne giden doğru parçası kareleri köşeden köşeye, yukarı ve sola doğru keser. Doğru ise onları yukarı ve sağa doğru keser. Bir karenin iki köşegeni dik açıyla kesiştiği için doğru parçası doğruyu dik açıyla keser. Doğru parçası doğruyla 3.5 sağdaki ve 3.5 yukarıdaki noktada, yani tam ortasında buluşur. @prop:symm-point-image bir nokta ve görüntüsü için tam olarak bunu söyler.
+Bu neden işe yarar? P'den $P'$'ne giden doğru parçası kareleri köşeden köşeye, yukarı ve sola doğru keser. Doğru ise onları yukarı ve sağa doğru keser. Bir karenin iki köşegeni dik açıyla kesiştiği için doğru parçası doğruyu dik açıyla keser. Doğru parçası doğruyla 3.5 sağdaki ve 3.5 yukarıdaki noktada, yani tam ortasında kesişir. @prop:symm-point-image bir nokta ve görüntüsü için tam olarak bunu söyler.
 
 ::: check chk:symm-grid
 1. Yukarıdan aşağıya giden bir doğrusu olan kareli kâğıtta, boyalı bir kare doğrunun solunda doğruya değiyor. Görüntüsü nerededir?

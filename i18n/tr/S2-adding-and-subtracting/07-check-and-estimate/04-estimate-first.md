@@ -26,7 +26,7 @@ Bir sayıyı en yakın onluğa yuvarladığınızda onu en fazla 5 adım kaydır
 
 En yakın yüzlüğe yuvarlamak daha hızlıdır ama tahmin daha uzak olabilir. Her sayı 50 adıma kadar kayabilir, bu yüzden toplam 100 adıma kadar kayabilir. Yakın bir tahmin için onlukları seçin. Hızlı bir tahmin için yüzlükleri seçin.
 
-Bir farkı da aynı yolla tahmin edebilirsiniz. $604 - 278$ için en yakın onluğa yuvarlayın: $600 - 280 = 320$. Cevap olan 326, 320'ye yakındır. Kim, @sec:undo-to-check içinde 326 bulmuştu, yani onun cevabı da bu kontrolden geçer.
+Bir farkı da aynı yolla tahmin edebilirsiniz. $604 - 278$ için en yakın onluğa yuvarlayın: $600 - 280 = 320$. Cevap olan 326, 320'ye yakındır. Kim, @sec:undo-to-check kısmında 326 bulmuştu, yani onun cevabı da bu kontrolden geçer.
 
 ::: example ex:est-enough (500 yeter mi?)
 Bir sınıfın 500 çıkartması var. Bir oyun için 238, başka bir oyun için 247 çıkartmaya ihtiyacı var. 500 çıkartma yeter mi? Tahmin edin: 238 yaklaşık 240, 247 yaklaşık 250'dir. Demek ki sınıfın yaklaşık $240 + 250 = 490$ çıkartmaya ihtiyacı var. Bu, 500'e yakındır, bu yüzden tahmin size kesin bir şey söylemez. Cevabı bulun: $238 + 247 = 485$. 485, 500'den azdır, yani çıkartmalar yeter ve 15 tane artar.

@@ -78,7 +78,7 @@ $y = a(x + 2)(x - 4)$ ve $x = 0$ için: $-8a = -16$, bu yüzden $a = 2$. Böylec
 :::
 
 ::: solution exr:par-sign
-(a) $x^2 - x - 6 = (x - 3)(x + 2)$. Parabol yukarı doğru açılır ve $x$ ekseniyle $-2$ ve $3$'te buluşur. Bu köklerin dışında eksenin üstündedir: $x < -2$ ya da $x > 3$.
+(a) $x^2 - x - 6 = (x - 3)(x + 2)$. Parabol yukarı doğru açılır ve $x$ ekseniyle $-2$ ve $3$'te kesişir. Bu köklerin dışında eksenin üstündedir: $x < -2$ ya da $x > 3$.
 
 (b) $a = 2 > 0$ ve $D = 9 - 40 = -31 < 0$. @prop:par-sign gereği değer her $x$ için pozitiftir.
 

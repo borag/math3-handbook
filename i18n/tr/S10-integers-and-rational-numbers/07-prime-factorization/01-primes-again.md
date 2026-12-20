@@ -42,7 +42,7 @@ $n$'nin bileşik olduğunu varsayalım. O zaman $a$ ve $b$ 1'den büyük olmak �
 36'nın bölenleri ikililer hâlinde: $1 \times 36$, $2 \times 18$, $3 \times 12$, $4 \times 9$ ve $6 \times 6$. Her ikilide küçük olan bölen en fazla 6'dır.
 :::
 
-::: example ex:prm-test (Testin kullanımı)
+::: example ex:prm-test (Testi kullanmak)
 1. 97: $p \times p \le 97$ koşulunu sağlayan asal sayılar 2, 3, 5 ve 7'dir. Hiçbiri 97'yi bölmez. Demek ki 97 asaldır.
 2. 91: 2, 3, 5 ve 7'yi deneyin. $91 = 7 \times 13$ olduğu için 7, 91'i böler. Demek ki 91 bileşiktir.
 3. 113: $11 \times 11 = 121$ olduğundan $p \times p \le 113$ koşulunu sağlayan asal sayılar 2, 3, 5 ve 7'dir. Hiçbiri 113'ü bölmez. Demek ki 113 asaldır.

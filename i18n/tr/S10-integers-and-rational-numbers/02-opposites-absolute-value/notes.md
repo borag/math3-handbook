@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $+$ ve $-$ işaretleri basılı olarak ilk kez, Johann Widman'ın ticari aritmetik üzerine yazdığı ve 1489'da Leipzig'de basılan bir kitapta görülür [@cajori1928]. Widman bunları pozitif ve negatif sayılar için kullanmadı. Bunları, örneğin bir mal yükünün ağırlığındaki fazlalığı ve eksikliği göstermek için kullandı [@cajori1928]. Aynı işaretler ancak çok daha sonra toplama, çıkarma ve bir sayının işareti anlamlarını kazandı.
 
-Mutlak değeri gösteren iki dikey çizgi daha da sonra ortaya çıktı. Cajori, Karl Weierstrass'ın 1841 tarihli, ancak 1894'te basılan bir makalesinde mutlak değer için $\lvert z \rvert$ gösterimini kullandığını bildirir [@cajori1928].
+Mutlak değeri gösteren iki düşey çizgi daha da sonra ortaya çıktı. Cajori, Karl Weierstrass'ın 1841 tarihli, ancak 1894'te basılan bir makalesinde mutlak değer için $\lvert z \rvert$ gösterimini kullandığını bildirir [@cajori1928].
 
 ::: note {for=history}
 Biliyor musunuz? Birçok hesap makinesinde negatif sayı tuşu, çıkarma tuşuyla aynı değildir. $-4$ girmek için $(-)$ ya da $+/-$ işaretli tuşa, çıkarma yapmak için ise $-$ tuşuna basarsınız. Hesap makinesi, kısa çizginin ilk iki görevini üçüncüsünden ayrı tutar. Yakınınızdaki bir hesap makinesine bakın. Önce $-$ tuşuna, sonra 4 tuşuna basarsanız ne olur?

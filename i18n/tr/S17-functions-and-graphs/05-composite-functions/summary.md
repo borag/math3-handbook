@@ -16,6 +16,6 @@ reviewed_by: ""
 8. Bir fonksiyonu parçalara ayırmak için hangi işlemin en son geldiğini sorun. $a f(b(x - h)) + k$ biçimindeki her birleşik hareket, doğrusal $A$ ve $B$ ile $A \circ f \circ B$ biçimindedir.
 9. $g(f(x)) = c$ denklemini çözmek için önce $g(u) = c$ denklemini çözün, sonra $f$'nin görüntü kümesinde bulunan her $u$ için $f(x) = u$ denklemini çözün.
 10. Yinelemeler $f^1 = f$ ve $f^{n + 1} = f \circ f^n$ ile verilir. $f^2(x) = f(f(x))$ yinelemesi, $\big(f(x)\big)^2$ karesi değildir.
-11. Bir sabit nokta $f(p) = p$ eşitliğini sağlar. Sabit noktalar, $f$'nin grafiğinin $y = x$ doğrusuyla buluştuğu yerlerdir.
+11. Bir sabit nokta $f(p) = p$ eşitliğini sağlar. Sabit noktalar, $f$'nin grafiğinin $y = x$ doğrusuyla kesiştiği yerlerdir.
 12. $a \ne 1$ olmak üzere $f(x) = ax + b$ için sabit nokta $p = \frac{b}{1 - a}$ ve $f^n(x) - p = a^n (x - p)$ olur. $|a| < 1$ için yinelemeler $p$'ye yaklaşır; $|a| > 1$ için ondan uzaklaşır.
 13. Bir örümcek ağı şeması yinelemeleri gösterir: düşey olarak $f$'nin grafiğine, sonra yatay olarak $y = x$ doğrusuna gidin ve bunu yineleyin.

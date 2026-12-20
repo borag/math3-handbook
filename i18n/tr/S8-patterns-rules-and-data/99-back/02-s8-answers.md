@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her satır, @sec:s8-milestone-check içindeki bir sorunun cevabını verir. Son sütun, o konuyu öğreten bölümün adını gösterir. Cevabınız yanlışsa o bölümü yeniden okuyun.
+Her satır, @sec:s8-milestone-check kısmındaki bir sorunun cevabını verir. Son sütun, o konuyu öğreten bölümün adını gösterir. Cevabınız yanlışsa o bölümü yeniden okuyun.
 
 | Soru | Cevap | Yeniden okuyun |
 | ---- | -------------------------- | ------------ |
@@ -28,7 +28,7 @@ Her satır, @sec:s8-milestone-check içindeki bir sorunun cevabını verir. Son 
 
 ## Bazı cevaplar üzerine notlar
 
-Soru 2. Her yeni adım 5 çubuk ekler: 3 yatay, 2 dikey. 1. adımda 7 çubuk vardır, bu da $5 + 2$ eder. Böylece $n$. adımda $5n + 2$ çubuk vardır. Aynı kurala götüren başka bir görme biçimi de var: $3n$ çubuk yatay, $2 \times (n + 1)$ çubuk dikey gider.
+Soru 2. Her yeni adım 5 çubuk ekler: 3 yatay, 2 düşey. 1. adımda 7 çubuk vardır, bu da $5 + 2$ eder. Böylece $n$. adımda $5n + 2$ çubuk vardır. Aynı kurala götüren başka bir görme biçimi de var: $3n$ çubuk yatay, $2 \times (n + 1)$ çubuk düşey gider.
 
 Soru 8. Her nokta, bir öncekinden 1 sağda ve 2 yukarıdadır. Bu yüzden noktalar bir doğru üzerinde durur (@sec:drw-in-a-line). Doğrunun adımı, kuraldaki 2'dir.
 

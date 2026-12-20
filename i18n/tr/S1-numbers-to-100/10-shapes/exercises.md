@@ -67,7 +67,7 @@ Lan şöyle diyor: “Bir koni üst üste dizilebilir ve yuvarlanabilir.” Hakl
 :::
 
 ::: exercise exr:feel-bag-play {level=3}
-@sec:solid-shapes bölümündeki Dokunma torbası oyununu oynayın. Torbaya kutu olan ama küp olmayan bir şey koyun, örneğin bir çay kutusu. Dokunarak onu bir küpten nasıl ayırt edersiniz?
+@sec:solid-shapes kısmındaki Dokunma torbası oyununu oynayın. Torbaya kutu olan ama küp olmayan bir şey koyun, örneğin bir çay kutusu. Dokunarak onu bir küpten nasıl ayırt edersiniz?
 :::
 
 ## Konuşalım

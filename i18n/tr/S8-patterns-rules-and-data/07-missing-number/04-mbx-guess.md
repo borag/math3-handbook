@@ -14,7 +14,7 @@ $\square \times \square + \square = 90$ için tahmin, kontrol ve düzeltme. (a) 
 
 İlk tahmini 5: $5 \times 5 + 5 = 30$, çok küçük. İkinci tahmini 10: $10 \times 10 + 10 = 110$, çok büyük. Demek ki sayı 5 ile 10 arasında. 8'i deniyor: $64 + 8 = 72$, çok küçük. 9'u deniyor: $81 + 9 = 90$. Bu doğru, yani Kim'in sayısı 9.
 
-“Çok küçük” sonucu neden daha büyük bir tahmin ister? Kutudaki sayı büyüyünce sol tarafın her parçası büyür, bu yüzden sonuç tahminle birlikte artar. Bunu @prop:mbx-one-answer içinde de görürsünüz. Böylece her kontrol size hangi yöne gitmeniz gerektiğini söyler.
+“Çok küçük” sonucu neden daha büyük bir tahmin ister? Kutudaki sayı büyüyünce sol tarafın her parçası büyür, bu yüzden sonuç tahminle birlikte artar. Bunu @prop:mbx-one-answer önermesinde de görürsünüz. Böylece her kontrol size hangi yöne gitmeniz gerektiğini söyler.
 
 ::: example ex:mbx-card (40 karelik bir kart)
 Bir kart bir dikdörtgendir. Uzunluğu genişliğinden 3 cm fazladır ve kenarı 1 cm olan tam 40 kareyle kaplanır. Genişliği kaç cm'dir? @fig:mbx-card içindeki gibi genişliği tahmin edin, uzunluğu bulmak için 3 ekleyin ve ikisini çarpın. 4'ü tahmin edin: $4 \times 7 = 28$, çok küçük. 6'yı tahmin edin: $6 \times 9 = 54$, çok büyük. 5'i tahmin edin: $5 \times 8 = 40$. Kartın genişliği 5 cm, uzunluğu 8 cm'dir.

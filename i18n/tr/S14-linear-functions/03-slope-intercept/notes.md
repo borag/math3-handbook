@@ -18,7 +18,7 @@ Biliyor musunuz? Fermat geometrik yerler üzerine çalışmasını yayımlamadı
 
 ## Buradan nereye
 
-Bölüm 4, verilen iki noktadan geçen bir doğrunun denklemini ve verilen bir eğimle bir noktadan geçen bir doğrunun denklemini yazar. Bölüm 5, iki doğrunun ancak ve ancak eğimleri aynıysa hiç kesişmediğini gösterir. Bölüm 6, 7 ve 8'de iki bilinmeyenli iki birinci dereceden denklem aynı anda çözülür: geometrik olarak, iki doğrunun kesiştiği nokta bulunur. S17'de Kısım 4'teki hareketler bütün bir yönteme dönüşür: bir grafiği, formülündeki sayıları değiştirerek kaydırmak ve uzatmak.
+Bölüm 4, verilen iki noktadan geçen bir doğrunun denklemini ve verilen bir eğimle bir noktadan geçen bir doğrunun denklemini yazar. Bölüm 5, iki doğrunun ancak ve ancak eğimleri aynıysa hiç kesişmediğini gösterir. Bölüm 6, 7 ve 8'de iki bilinmeyenli iki birinci dereceden denklem aynı anda çözülür: geometrik olarak, iki doğrunun kesiştiği nokta bulunur. S17'de Kısım 4'teki hareketler bütün bir yönteme dönüşür: bir grafiği, formülündeki sayıları değiştirerek ötelemek ve uzatmak.
 
 ## Başka kitaplar
 

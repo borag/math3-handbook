@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kitabın sonuna geldiniz. Bu kontrol, artık neler yapabildiğinizi gösterir. 15 sorusu var ve sorular bütün bölümlerden geliyor. Kurşun kalem ve kâğıt kullanın, yardımı olacaksa bir resim çizin. Yaklaşık 40 dakika sürer. Cevaplar, her fikri öğreten bölümle birlikte @sec:s4-answers içinde verilmiştir.
+Kitabın sonuna geldiniz. Bu kontrol, artık neler yapabildiğinizi gösterir. 15 sorusu var ve sorular bütün bölümlerden geliyor. Kurşun kalem ve kâğıt kullanın, yardımı olacaksa bir resim çizin. Yaklaşık 40 dakika sürer. Cevaplar, her fikri öğreten bölümle birlikte @sec:s4-answers kısmında verilmiştir.
 
 12 ya da daha fazla soruyu cevaplayabiliyorsanız bir sonraki kitaba hazırsınız. Bir soru zor geldiyse bölümü yeniden okuyun, sonra soruyu yeniden deneyin.
 

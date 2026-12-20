@@ -117,7 +117,7 @@ Bir sütun yanlış. Onu bulun, Mai'nin ne yaptığını söyleyin ve düzeltin.
 :::
 
 ::: exercise exr:eqr-simplest-proof {level=3}
-Mai, $60 : 84$ oranını 4'e bölüyor ve $15 : 21$ buluyor. $15 : 21$ oranının neden en sade biçimde olmadığını açıklayın. Sonra @prop:eqr-gcf için verilen ispatı kullanarak en büyük ortak bölene bölmenin neden her zaman tek adımda en sade biçimi verdiğini açıklayın.
+Mai, $60 : 84$ oranını 4'e bölüyor ve $15 : 21$ buluyor. $15 : 21$ oranının neden en sade biçimde olmadığını açıklayın. Sonra @prop:eqr-gcf önermesi için verilen ispatı kullanarak en büyük ortak bölene bölmenin neden her zaman tek adımda en sade biçimi verdiğini açıklayın.
 :::
 
 ::: exercise exr:eqr-same-value-proof {level=3}

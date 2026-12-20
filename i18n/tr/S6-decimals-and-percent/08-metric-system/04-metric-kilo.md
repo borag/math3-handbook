@@ -45,7 +45,7 @@ Bir sürahinin sığası, içine aldığı sıvı miktarıdır. Büyük bir su �
 
 Su 700 mL düzeyindedir. Sol tarafta aynı çizgi 0.7 L'dir, çünkü $700 \div 1000 = 0.7$. 100 mL'lik her çizgi 0.1 L'dir, yani litrenin onda biridir. Demek ki ölçü kabı, ayakta duran, onda birlerle bölünmüş bir sayı doğrusudur.
 
-::: example ex:metric-juice (Bardaklarda meyve suyu)
+::: example ex:metric-juice (Meyve suyu bardakları)
 Bir şişede 1.2 L meyve suyu var. Lan 200 mL'lik bardaklara döküyor. Kaç bardak doldurabilir? 1.2 L, 1200 mL'dir ve $1200 \div 200 = 6$. 6 bardak doldurur.
 :::
 

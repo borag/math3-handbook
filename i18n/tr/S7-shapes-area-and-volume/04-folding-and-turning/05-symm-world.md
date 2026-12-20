@@ -29,7 +29,7 @@ Bir şeklin birbirine dik iki simetri doğrusu varsa, o şeklin dönme simetrisi
 :::
 
 ::: proof (Neden işe yarar)
-Şekli kareli kâğıda koyun. Simetri doğrularından biri aşağı yukarı, öbürü yatay gitsin. Şeklin herhangi bir noktasını alın, örneğin kesişim noktasının 3 kare sağında ve 2 kare yukarısındaki nokta. Aşağı yukarı doğru boyunca katlayın: nokta 3 kare solda ve 2 kare yukarıdaki noktaya gider. Bu nokta hâlâ şeklin bir noktasıdır. Şimdi yatay doğru boyunca katlayın: nokta 3 kare solda ve 2 kare aşağıdaki noktaya gider. Kesişim noktası etrafındaki bir yarım dönüş, ilk noktayı tam olarak buraya götürür. Aynı şey şeklin her noktası için olur. İki katlama da şekli kendi üzerine getirir, bu yüzden yarım dönüş de şekli kendi üzerine getirir.
+Şekli kareli kâğıda koyun. Simetri doğrularından biri aşağı yukarı, öbürü yatay gitsin. Şeklin herhangi bir noktasını alın, örneğin kesişme noktasının 3 kare sağında ve 2 kare yukarısındaki nokta. Aşağı yukarı doğru boyunca katlayın: nokta 3 kare solda ve 2 kare yukarıdaki noktaya gider. Bu nokta hâlâ şeklin bir noktasıdır. Şimdi yatay doğru boyunca katlayın: nokta 3 kare solda ve 2 kare aşağıdaki noktaya gider. Kesişme noktası etrafındaki bir yarım dönüş, ilk noktayı tam olarak buraya götürür. Aynı şey şeklin her noktası için olur. İki katlama da şekli kendi üzerine getirir, bu yüzden yarım dönüş de şekli kendi üzerine getirir.
 :::
 
 Tersi doğru değildir. Bir şeklin yarım dönüşle dönme simetrisi olup hiç simetri doğrusu olmayabilir. S, N ve Z harfleri, paralelkenar ve rüzgâr gülü bunun örnekleridir.

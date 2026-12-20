@@ -85,11 +85,11 @@ Kontrol edin: $4 - 5 \cdot 2 + 6 = 0$ ve $9 - 5 \cdot 3 + 6 = 0$.
 ::: example ex:qf-fraction
 $x + \dfrac{6}{x} = 5$ denklemini çözün.
 
-Kesir için $x \ne 0$ gerekir. İki tarafı $x$ ile çarpın: $x^2 + 6 = 5x$, yani $x^2 - 5x + 6 = 0$. Buradan $x = 2$ ya da $x = 3$. İkisi de 0 değildir, bu yüzden ikisi de köktür. Kontrol edin: $2 + 3 = 5$ ve $3 + 2 = 5$. @fig:qf-fraction iki çözümü buluşma noktaları olarak gösteriyor.
+Kesir için $x \ne 0$ gerekir. İki tarafı $x$ ile çarpın: $x^2 + 6 = 5x$, yani $x^2 - 5x + 6 = 0$. Buradan $x = 2$ ya da $x = 3$. İkisi de 0 değildir, bu yüzden ikisi de köktür. Kontrol edin: $2 + 3 = 5$ ve $3 + 2 = 5$. @fig:qf-fraction iki çözümü kesişme noktaları olarak gösteriyor.
 :::
 
 ::: figure fig:qf-fraction {fig=s15-qf-fraction width=0.75}
-$x > 0$ için $y = x + \frac{6}{x}$ eğrisinin grafiği ve $y = 5$ doğrusu. $x + \frac{6}{x} = 5$ denkleminin kökleri olan $x = 2$ ve $x = 3$ noktalarında buluşurlar. Eğrinin en alçak noktası $x = \sqrt{6}$ noktasındadır ve orada $y = 2\sqrt{6} \approx 4.9$'dur.
+$x > 0$ için $y = x + \frac{6}{x}$ eğrisinin grafiği ve $y = 5$ doğrusu. $x + \frac{6}{x} = 5$ denkleminin kökleri olan $x = 2$ ve $x = 3$ noktalarında kesişirler. Eğrinin en alçak noktası $x = \sqrt{6}$ noktasındadır ve orada $y = 2\sqrt{6} \approx 4.9$'dur.
 :::
 
 $x$ ile çarpmak yalnızca $x \ne 0$ için güvenli bir adımdır. Payda $x$ içerdiğinde yeni denklemin bir kökü eski paydayı 0 yapabilir. Böyle bir sayı eski denklemin kökü değildir.
@@ -119,7 +119,7 @@ $x = 3$ için kontrol edin: $\sqrt{9} = 3$. Köktür. $x = -2$ için kontrol edi
 $-2$ nereden geldi? @prop:zp-squaring uyarınca, $x^2 = \left(\sqrt{x + 6}\right)^2$ eşitliği ancak ve ancak $x = \sqrt{x + 6}$ ya da $x = -\sqrt{x + 6}$ olduğunda geçerlidir. $-2$ sayısı ikinci denklemi sağlar: $-\sqrt{4} = -2$. @fig:qf-root-curve, $y = x$ doğrusunu ve $y = \sqrt{x + 6}$ ile $y = -\sqrt{x + 6}$ eğrilerini gösteriyor.
 
 ::: figure fig:qf-root-curve {fig=s15-qf-root-curve width=0.75}
-$y = x$ doğrusu, üstteki $y = \sqrt{x + 6}$ eğrisiyle $(3, 3)$ noktasında, alttaki $y = -\sqrt{x + 6}$ eğrisiyle $(-2, -2)$ noktasında buluşur. Kare aldıktan sonra denklem iki eğriyi birbirinden ayıramaz, bu yüzden iki noktayı da verir. Yalnızca ilki $x = \sqrt{x + 6}$ denkleminin köküdür.
+$y = x$ doğrusu, üstteki $y = \sqrt{x + 6}$ eğrisiyle $(3, 3)$ noktasında, alttaki $y = -\sqrt{x + 6}$ eğrisiyle $(-2, -2)$ noktasında kesişir. Kare aldıktan sonra denklem iki eğriyi birbirinden ayıramaz, bu yüzden iki noktayı da verir. Yalnızca ilki $x = \sqrt{x + 6}$ denkleminin köküdür.
 :::
 
 ::: pitfall pit:qf-no-check

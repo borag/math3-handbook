@@ -46,7 +46,7 @@ Böyle bir denklemde $x^2$ terimleri her zaman sadeleşir. İki noktaya eşit uz
 
 ## Paralelkenarın dördüncü köşesi
 
-Bir paralelkenarda köşegenler birbirini ortalar (@thm:cng-parallelogram). Yani iki köşegenin orta noktası aynıdır. Orta nokta formülüyle bu bilgi dördüncü köşeyi verir.
+Bir paralelkenarda köşegenler birbirini ikiye böler (@thm:cng-parallelogram). Yani iki köşegenin orta noktası aynıdır. Orta nokta formülüyle bu bilgi dördüncü köşeyi verir.
 
 ::: example ex:dist-parallelogram (Dördüncü köşe)
 $A(-2, -1)$, $B(3, 0)$ ve $D(0, 3)$ noktaları bir $ABCD$ paralelkenarının üç köşesidir. $C$ köşesini bulun.

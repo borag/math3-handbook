@@ -36,7 +36,7 @@ $x$ eksenine göre yansıma $(x, y) \mapsto (x, -y)$ hareketidir. $y$ eksenine g
 :::
 
 ::: proof
-$y \ne 0$ olan bir $P(x, y)$ noktası alın, yani $P$ noktası $x$ ekseni üzerinde değildir, ve $Q = (x, -y)$ olsun. $P$ ve $Q$ noktalarının birinci koordinatları aynıdır, bu yüzden $PQ$ doğru parçası dikeydir. $x$ ekseni yataydır, bu yüzden $PQ$ ona diktir. $PQ$ doğru parçasının orta noktası $(x, 0)$ noktasıdır, çünkü $y$ ve $-y$, 0'dan aynı uzaklıktadır. Bu nokta $x$ ekseni üzerindedir. Böylece $Q$ noktası, $P$ noktasının görüntüsünün iki özelliğine sahiptir ve $Q = P'$ olur. $y = 0$ ise $P$ noktası eksen üzerindedir ve $(x, -0) = (x, 0) = P$ olur, tanımın istediği gibi. $y$ ekseni için ispat, $x$ ile $y$'nin rolleri değiştirilerek aynıdır.
+$y \ne 0$ olan bir $P(x, y)$ noktası alın, yani $P$ noktası $x$ ekseni üzerinde değildir, ve $Q = (x, -y)$ olsun. $P$ ve $Q$ noktalarının birinci koordinatları aynıdır, bu yüzden $PQ$ doğru parçası düşeydir. $x$ ekseni yataydır, bu yüzden $PQ$ ona diktir. $PQ$ doğru parçasının orta noktası $(x, 0)$ noktasıdır, çünkü $y$ ve $-y$, 0'dan aynı uzaklıktadır. Bu nokta $x$ ekseni üzerindedir. Böylece $Q$ noktası, $P$ noktasının görüntüsünün iki özelliğine sahiptir ve $Q = P'$ olur. $y = 0$ ise $P$ noktası eksen üzerindedir ve $(x, -0) = (x, 0) = P$ olur, tanımın istediği gibi. $y$ ekseni için ispat, $x$ ile $y$'nin rolleri değiştirilerek aynıdır.
 :::
 
 @fig:mov-flip-axes, $A(1, 1)$, $B(4, 2)$, $C(2, 4)$ üçgenini ve görüntülerini gösteriyor. $x$ eksenine göre yansımada görüntü $A'(1, -1)$, $B'(4, -2)$, $C'(2, -4)$ olur ve eksenin altında baş aşağı durur. $y$ eksenine göre yansımada görüntü $A'(-1, 1)$, $B'(-4, 2)$, $C'(-2, 4)$ olur.

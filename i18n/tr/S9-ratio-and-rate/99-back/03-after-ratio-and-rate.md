@@ -1,5 +1,5 @@
 ---
-title: Sonra nereye gitmeli
+title: Sırada ne var
 source: content/S9-ratio-and-rate/99-back/03-after-ratio-and-rate.md
 source_hash: "79c2b05f"
 translator: agent:tr-claude-sonnet-5-5-2026-12

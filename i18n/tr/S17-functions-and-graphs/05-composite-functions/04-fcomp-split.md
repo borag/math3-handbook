@@ -65,7 +65,7 @@ $x^2 - 2x = 3$ iç denklemi $x^2 - 2x - 3 = 0$ verir, yani $(x - 3)(x + 1) = 0$.
 :::
 
 ::: figure fig:fcomp-split {fig=s17-fcomp-split width=1}
-(a) $g(u) = u^2 - 2u - 3$ dış fonksiyonunun kökleri $u = -1$ ve $u = 3$'tür. (b) $f(x) = x^2 - 2x$ iç fonksiyonu $y = 3$ doğrusuyla $x = -1$ ve $x = 3$ noktalarında buluşur, $y = -1$ doğrusuna ise $x = 1$ noktasında değer.
+(a) $g(u) = u^2 - 2u - 3$ dış fonksiyonunun kökleri $u = -1$ ve $u = 3$'tür. (b) $f(x) = x^2 - 2x$ iç fonksiyonu $y = 3$ doğrusuyla $x = -1$ ve $x = 3$ noktalarında kesişir, $y = -1$ doğrusuna ise $x = 1$ noktasında değer.
 :::
 
 ::: pitfall pit:fcomp-inner-range (Dış denklemin bir kökü erişilemez olabilir)

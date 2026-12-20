@@ -71,7 +71,7 @@ Bütünü 10'dan büyük olmayan, bir işlem ailesi oluşturan üç sayı seçin
 :::
 
 ::: exercise exr:bowling-play {level=3}
-@sec:think-addition içindeki Bowling oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Her atıştan sonra devrilen lobutlar için çıkarma cümlesini ve toplama cümlesini söyleyin. Devrilen hangi lobut sayısı için cümleyi söylemek en kolay? Neden?
+@sec:think-addition kısmındaki Bowling oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Her atıştan sonra devrilen lobutlar için çıkarma cümlesini ve toplama cümlesini söyleyin. Devrilen hangi lobut sayısı için cümleyi söylemek en kolay? Neden?
 :::
 
 ## Konuşalım

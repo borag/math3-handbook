@@ -48,7 +48,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:pll-eight-angles
-$72^\circ$'lik açının bulunduğu kesişim noktasında ters açı $72^\circ$'dir (@thm:prf-vertical-angles), öbür iki açı da $180^\circ - 72^\circ = 108^\circ$'dir (komşu bütünler açılar, @eq:pll-linear-pair). Doğrular paralel olduğundan, öbür kesişim noktasındaki her açı @thm:pll-parallel-alternate uyarınca ilk kesişim noktasındaki yöndeşine eşittir. Böylece yedi açının üçü $72^\circ$, dördü $108^\circ$'dir.
+$72^\circ$'lik açının bulunduğu kesişme noktasında ters açı $72^\circ$'dir (@thm:prf-vertical-angles), öbür iki açı da $180^\circ - 72^\circ = 108^\circ$'dir (komşu bütünler açılar, @eq:pll-linear-pair). Doğrular paralel olduğundan, öbür kesişme noktasındaki her açı @thm:pll-parallel-alternate uyarınca ilk kesişme noktasındaki yöndeşine eşittir. Böylece yedi açının üçü $72^\circ$, dördü $108^\circ$'dir.
 :::
 
 ::: solution exr:pll-exterior-numbers
@@ -152,7 +152,7 @@ $B$ merkezli, yarıçapı 4 cm olan çember, $A$'daki açının ikinci kenarın�
 :::
 
 ::: solution exr:pll-star
-İhtiyacımız olan kesişim noktalarına ad verelim. $P$, $AC$ ile $BE$'nin kesiştiği nokta, $Q$ de $AD$ ile $BE$'nin kesiştiği nokta olsun. O zaman $P$, $A$ ile $C$ arasında, $Q$, $A$ ile $D$ arasındadır ve $P$, $Q$ ikisi de $B$ ile $E$ arasındadır; $P$, $B$'ye daha yakındır.
+İhtiyacımız olan kesişme noktalarına ad verelim. $P$, $AC$ ile $BE$'nin kesiştiği nokta, $Q$ de $AD$ ile $BE$'nin kesiştiği nokta olsun. O zaman $P$, $A$ ile $C$ arasında, $Q$, $A$ ile $D$ arasındadır ve $P$, $Q$ ikisi de $B$ ile $E$ arasındadır; $P$, $B$'ye daha yakındır.
 
 $PCE$ üçgeninde $C$'deki açı $\angle ACE$ uç açısıdır, $E$'deki açı da $\angle CEB$ uç açısıdır. $\angle APE$ açısı bu üçgenin $P$'deki bir dış açısıdır, bu yüzden @cor:pll-exterior-angle uyarınca $\angle APQ = \angle APE = \angle C + \angle E$. Aynı şekilde $QDB$ üçgeninde $D$ ve $B$'deki açılar oradaki uç açılarıdır ve $\angle AQP = \angle AQB = \angle D + \angle B$. Şimdi $APQ$ üçgeninin iç açılar toplamı $180^\circ$'dir:
 $$ \angle A + (\angle C + \angle E) + (\angle D + \angle B) = 180^\circ. $$

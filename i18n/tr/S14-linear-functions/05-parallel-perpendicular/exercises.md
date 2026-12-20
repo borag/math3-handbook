@@ -115,7 +115,7 @@ $L$, eğimi $m \neq 0$ olan bir doğru olsun.
 :::
 
 ::: exercise exr:ppl-rhombus {level=3}
-Eşkenar dörtgen, dört kenarı eşit olan bir paralelkenardır. $O = (0, 0)$, $A = (p, q)$, $C = (r, s)$ ve $B = (p + r, q + s)$ olsun ve $p^{2} + q^{2} = r^{2} + s^{2}$ olsun, böylece $OABC$ bir eşkenar dörtgen olur. Köşegenlerden hiçbirinin dikey olmadığını ve hiçbirinin yatay olmadığını varsayın.
+Eşkenar dörtgen, dört kenarı eşit olan bir paralelkenardır. $O = (0, 0)$, $A = (p, q)$, $C = (r, s)$ ve $B = (p + r, q + s)$ olsun ve $p^{2} + q^{2} = r^{2} + s^{2}$ olsun, böylece $OABC$ bir eşkenar dörtgen olur. Köşegenlerden hiçbirinin düşey olmadığını ve hiçbirinin yatay olmadığını varsayın.
 
 1. $OB$ ve $AC$ köşegenlerinin dik olduğunu gösterin.
 2. Bunu $O = (0, 0)$, $A = (3, 4)$, $B = (8, 4)$ ve $C = (5, 0)$ için kontrol edin.
@@ -132,6 +132,6 @@ Bir $P$ noktası etrafındaki yarım dönüş, $P$ etrafında iki kez yapılan �
 ## Konuşalım
 
 - Verilen bir doğruya dik olan doğrunun eğimini nasıl bulacağınızı bir arkadaşınıza öğretin. $y = 2x$ doğrusu için $-2$'nin neden yanlış olduğunu kareli kâğıtta bir çizimle gösterin.
-- Dik doğrular için kullanılan test, bir yatay ve bir dikey doğru için neden işe yaramaz? Bu durumu nasıl ele alırsınız?
+- Dik doğrular için kullanılan test, bir yatay ve bir düşey doğru için neden işe yaramaz? Bu durumu nasıl ele alırsınız?
 - Bir çizim, 93 derecelik bir açıyı dik açı gibi gösterebilir. Bu test için eğimler neden açıölçerden daha iyidir? Açıölçer ne zaman yine de işe yarar?
 - Küçük proje: kasabanızın bir sokak haritasını ya da okulunuzun kareli kâğıda çizilmiş bir planını bulun. Dört doğru sokak ya da duvar seçin, denklemlerini yazın ve hangilerinin paralel, hangilerinin dik olduğunu kontrol edin.

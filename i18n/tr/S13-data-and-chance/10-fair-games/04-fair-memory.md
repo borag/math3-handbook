@@ -18,10 +18,10 @@ Hileli olmayan bir madenî parayı $n + 1$ kez atın ve L, $n$ sonuçtan oluşan
 Çarpma kuralına göre $n + 1$ atışın $2 \times 2 \times \ldots \times 2 = 2^{n + 1}$ çıktısı vardır ve bunlar eş olasılıklıdır. $n + 1$ sonuçtan oluşan her liste bu çıktılardan tam olarak biridir. Bu yüzden “L, sonra tura” ve “L, sonra yazı” çıktılarının her birinin olasılığı $\tfrac{1}{2^{n + 1}}$'dir.
 :::
 
-Leo için $n = 5$ ve L, HHHHH listesidir. HHHHHH ve HHHHHT çıktılarının ikisinin de olasılığı $\tfrac{1}{64}$'dir. Altışar atıştan oluşan çok sayıda küme düşünün. İlk beşi tura olanlar, uzun vadede, turayla da yazıyla da aynı sıklıkta biter. Madenî para beş turayı hatırlamaz. Her atışta, öncesinde ne gelmiş olursa olsun, tura gelme olasılığı $\tfrac{1}{2}$'dir. Bu yüzden Leo'nun yazı bahsi turaya bahisten daha iyi değildir, yalnızca onun kadar iyidir. Aynısı zarlar ve çarklar için de geçerlidir.
+Leo için $n = 5$ ve L, TTTTT listesidir. TTTTTT ve TTTTTY çıktılarının ikisinin de olasılığı $\tfrac{1}{64}$'dir. Altışar atıştan oluşan çok sayıda küme düşünün. İlk beşi tura olanlar, uzun vadede, turayla da yazıyla da aynı sıklıkta biter. Madenî para beş turayı hatırlamaz. Her atışta, öncesinde ne gelmiş olursa olsun, tura gelme olasılığı $\tfrac{1}{2}$'dir. Bu yüzden Leo'nun yazı bahsi turaya bahisten daha iyi değildir, yalnızca onun kadar iyidir. Aynısı zarlar ve çarklar için de geçerlidir.
 
 ::: example ex:fair-lists (Bir örnek: altılı iki liste)
-Mai, HTTHTH listesinin karışık göründüğü için HHHHHH listesinden daha olası olduğunu düşünüyor. Oysa her liste, eş olasılıklı 64 çıktıdan biridir, bu yüzden her birinin olasılığı $\tfrac{1}{64}$'dir. Genel olarak karışık bir liste altı turadan daha olasıdır, çünkü çok sayıda karışık liste vardır ve altı turalık yalnızca bir liste vardır.
+Mai, TYYTYT listesinin karışık göründüğü için TTTTTT listesinden daha olası olduğunu düşünüyor. Oysa her liste, eş olasılıklı 64 çıktıdan biridir, bu yüzden her birinin olasılığı $\tfrac{1}{64}$'dir. Genel olarak karışık bir liste altı turadan daha olasıdır, çünkü çok sayıda karışık liste vardır ve altı turalık yalnızca bir liste vardır.
 :::
 
 ::: example ex:fair-bag-memory (Örnek olmayan bir durum: bir torba hatırlar)
@@ -34,14 +34,14 @@ Bir torbada 2 kırmızı ve 2 mavi pul var. Mai pulları geri koymadan çekiyor.
 Bir sonuç listesinde **seri**, yan yana duran eşit sonuçlardan oluşan bir bloktur. Bloğun her iki yanında farklı bir sonuç ya da listenin sonu bulunur. Serinin uzunluğu, içindeki sonuçların sayısıdır.
 :::
 
-HHTHHHT listesinin serileri HH, T, HHH ve T'dir ve uzunlukları 2, 1, 3 ve 1'dir. Değişim, bir sonucun kendinden önceki sonuçtan farklı olduğu yerdir. Bu listede 3 değişim ve $3 + 1 = 4$ seri vardır.
+TTYTTTY listesinin serileri TT, Y, TTT ve Y'dir ve uzunlukları 2, 1, 3 ve 1'dir. Değişim, bir sonucun kendinden önceki sonuçtan farklı olduğu yerdir. Bu listede 3 değişim ve $3 + 1 = 4$ seri vardır.
 
 ::: proposition prop:fair-change (Her yerde bir değişim)
 Hileli olmayan bir madenî paranın atışlarında yan yana iki atışın farklı olma olasılığı $\tfrac{1}{2}$'dir.
 :::
 
 ::: proof
-İki atışın eş olasılıklı 4 çıktısı vardır: HH, HT, TH ve TT. Atışlar HT ve TH çıktılarında farklıdır, bu yüzden olasılık $\tfrac{2}{4} = \tfrac{1}{2}$'dir.
+İki atışın eş olasılıklı 4 çıktısı vardır: TT, TY, YT ve YY. Atışlar TY ve YT çıktılarında farklıdır, bu yüzden olasılık $\tfrac{2}{4} = \tfrac{1}{2}$'dir.
 :::
 
 40 atışlık bir listede 39 komşu ikili vardır. @prop:fair-change uyarınca gerçek bir listede bunların yaklaşık yarısı, yani yaklaşık 20 tanesi değişimdir. Bir atış listesi uyduran kişiler sonucu çoğunlukla fazla sık değiştirir ve uzun serilerden kaçınır. @fig:fair-streaks gerçek bir listeyi ve uydurulmuş bir listeyi gösteriyor.
@@ -66,7 +66,7 @@ Beş turalık bir seriden sonra Mai, paranın hileli olması gerektiğini düş�
 
 ::: check chk:fair-memory
 1. Bir zar üst üste üç kez 6 geliyor. Bir sonraki atışın 6 olma olasılığını bulun.
-2. Bir madenî para dört kez atılıyor. HHHH ile HTHT çıktılarından hangisi daha olasıdır?
-3. TTHTTTHH listesinin serilerini yazın. Kaç değişimi var?
+2. Bir madenî para dört kez atılıyor. TTTT ile TYTY çıktılarından hangisi daha olasıdır?
+3. YYTYYYTT listesinin serilerini yazın. Kaç değişimi var?
 4. Bir madenî para 21 kez atılıyor. Yaklaşık kaç değişim beklersiniz?
 :::

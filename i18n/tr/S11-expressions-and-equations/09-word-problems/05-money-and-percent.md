@@ -70,7 +70,7 @@ Adım 3. İki tarafa da $4w$ ekleyin: $40 + 10w = 70$. 40 çıkarın: $10w = 30$
 Adım 4. 3 hafta sonra paraları eşit olur. Kontrol: $40 + 18 = 58$ ve $70 - 12 = 58$.
 :::
 
-[[table-of-values|Değer tablosu]] haftayı deneyerek bulur. Denklem ise cevap tablonun çok dışında kaldığında ya da tam sayı olmadığında da haftayı hemen bulur.
+[[table-of-values|Değer tablosu]] haftayı deneyerek bulur. Denklem ise cevap tablonun çok dışında kaldığında ya da doğal sayı olmadığında da haftayı hemen bulur.
 
 ::: check chk:wor-money
 1. Bir oyunun fiyatı yüzde 25 indirimden sonra 30 avro oluyor. Tam fiyatı neydi?

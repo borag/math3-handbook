@@ -28,10 +28,10 @@ Tersine, $(x, y)$ ikinci sistemin bir çözümü olsun. Yine $k(ax + by) = kc$ o
 $k = 1$ için birinci denklemi ikinciye ekleriz. $k = -1$ için ondan çıkarırız. @fig:elm-family, teoremi baştaki doğrularla gösteriyor.
 
 ::: figure fig:elm-family {fig=s14-elm-family width=0.55}
-$x + y = 10$ ve $x - y = 4$ doğruları $(7, 3)$ noktasında kesişir. Toplamları olan $2x = 14$, $x = 7$ dikey doğrusudur. Farkları olan $2y = 6$ ise $y = 3$ yatay doğrusudur. Dört doğrunun hepsi $(7, 3)$ noktasından geçer.
+$x + y = 10$ ve $x - y = 4$ doğruları $(7, 3)$ noktasında kesişir. Toplamları olan $2x = 14$, $x = 7$ düşey doğrusudur. Farkları olan $2y = 6$ ise $y = 3$ yatay doğrusudur. Dört doğrunun hepsi $(7, 3)$ noktasından geçer.
 :::
 
-Teoremdeki her yeni denklem için $(7, 3)$ kesişim noktası bir çözümdür, bu yüzden denklemin doğrusu o noktadan geçer. $k$ iyi seçilirse katsayılardan biri 0 olan bir doğru elde edilir ve bu doğru kolayca okunur.
+Teoremdeki her yeni denklem için $(7, 3)$ kesişme noktası bir çözümdür, bu yüzden denklemin doğrusu o noktadan geçer. $k$ iyi seçilirse katsayılardan biri 0 olan bir doğru elde edilir ve bu doğru kolayca okunur.
 
 ## Yöntem
 

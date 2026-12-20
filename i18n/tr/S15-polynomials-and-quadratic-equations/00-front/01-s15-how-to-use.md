@@ -10,7 +10,7 @@ Bu kitap, cebire giriş dersinin ikinci yarısıdır. S11'de birinci dereceden d
 
 ## Kitabın sonunda neler yapabilirsiniz
 
-Kitabı bitirdiğinizde herhangi bir ikinci dereceden denklemi üç yolla çözebilirsiniz: çarpanlarına ayırarak, tam kareye tamamlayarak ve kök formülüyle. Formülü ispatlayabilirsiniz ve ispatın her adımının neden doğru olduğunu bilirsiniz. Tek bir sayıdan, diskriminanttan, bir denklemin kaç gerçek çözümü olduğunu denklemi çözmeden söyleyebilirsiniz. Ayrıca herhangi bir parabolü denkleminden çizebilir, en yüksek ya da en alçak noktasını bulabilir ve bir doğrunun onunla nerede buluştuğunu bulabilirsiniz.
+Kitabı bitirdiğinizde herhangi bir ikinci dereceden denklemi üç yolla çözebilirsiniz: çarpanlarına ayırarak, tam kareye tamamlayarak ve kök formülüyle. Formülü ispatlayabilirsiniz ve ispatın her adımının neden doğru olduğunu bilirsiniz. Tek bir sayıdan, diskriminanttan, bir denklemin kaç gerçek çözümü olduğunu denklemi çözmeden söyleyebilirsiniz. Ayrıca herhangi bir parabolü denkleminden çizebilir, en yüksek ya da en alçak noktasını bulabilir ve bir doğrunun onunla nerede kesiştiğini bulabilirsiniz.
 
 ## Kitapta izlenecek yol
 
@@ -19,7 +19,7 @@ On iki bölüm dört grup oluşturur.
 1. Sayılar. Bölüm 1 üs kurallarını verir ve $2^0$ ile $2^{-3}$ ifadelerine bir anlam verir. Bölüm 2 karekökleri ve kareköklerle hesap yapmayı anlatır.
 2. Polinomlar. Bölüm 3 polinomları toplar ve çarpar. Bölüm 4, $(a + b)^2 = a^2 + 2ab + b^2$ gibi özel çarpımları verir. Bölüm 5 çarpmayı geri alır: bir polinomu çarpım olarak yazar.
 3. Denklemler. Bölüm 6 ikinci dereceden denklemleri çarpanlarına ayırarak çözer. Bölüm 7 tam kareye tamamlar, Bölüm 8 bu yöntemi kök formülüne dönüştürür.
-4. Grafikler ve uygulamalar. Bölüm 9 parabolleri çizer, Bölüm 10 en büyük ve en küçük değerleri bulur. Bölüm 11 bir denklemin kökleriyle katsayılarını ilişkilendirir. Bölüm 12 bir doğrunun bir parabolle nerede buluştuğunu bulur.
+4. Grafikler ve uygulamalar. Bölüm 9 parabolleri çizer, Bölüm 10 en büyük ve en küçük değerleri bulur. Bölüm 11 bir denklemin kökleriyle katsayılarını ilişkilendirir. Bölüm 12 bir doğrunun bir parabolle nerede kesiştiğini bulur.
 
 Bölümleri bu sırayla okuyun. Her bölüm kendinden önceki bölümleri kullanır.
 

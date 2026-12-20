@@ -24,4 +24,4 @@ S17'de polinomlar, doğal sayılar gibi kalanlı olarak bölünür ve kalan teor
 
 ## Başka kitaplar
 
-Gelfand ve Shen [@gelfand1993], polinomları @exr:poly-coefficient gibi katsayılar üzerine pek çok problemle işler ve bir çarpımın tablosunu aynı biçimde açıklar. Rusczyk [@rusczyk2007], polinomlara uzun bir bölüm ayırır ve @exr:poly-even-coefficients yöntemini kullanır. Jacobs [@jacobs1979], polinomları Kısım 4'teki gibi alan modeli ve tabloyla çarpar. Japonya'daki 9. sınıf kitabı [@kodaira1992b], yılına Bölüm 4'teki özel çarpımlardan önce polinom çarpımlarının açılımıyla başlar.
+Gelfand ve Shen [@gelfand1993], polinomları @exr:poly-coefficient gibi katsayılar üzerine pek çok problemle işler ve bir çarpımın ızgarasını aynı biçimde açıklar. Rusczyk [@rusczyk2007], polinomlara uzun bir bölüm ayırır ve @exr:poly-even-coefficients yöntemini kullanır. Jacobs [@jacobs1979], polinomları Kısım 4'teki gibi alan modeli ve ızgarayla çarpar. Japonya'daki 9. sınıf kitabı [@kodaira1992b], yılına Bölüm 4'teki özel çarpımlardan önce polinom çarpımlarının açılımıyla başlar.

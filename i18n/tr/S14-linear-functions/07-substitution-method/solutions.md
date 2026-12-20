@@ -74,7 +74,7 @@ Birinci denklemden $y = -1 - 2x$. Yerine koyun: $3x - 2(-1 - 2x) = 9$, yani $3x 
 :::
 
 ::: solution exr:sub-fraction-answer
-Yerine koyun: $x + 2(3x - 2) = 4$, yani $7x - 4 = 4$ ve $x = \frac{8}{7}$. O zaman $y = \frac{24}{7} - 2 = \frac{10}{7}$. Kontrol: $\frac{8}{7} + \frac{20}{7} = \frac{28}{7} = 4$. Koordinatlar tam sayı değildir, bu yüzden ızgara üzerinde kesişim noktası ızgara çizgilerinin arasında kalır ve onu yalnızca tahmin edebiliriz.
+Yerine koyun: $x + 2(3x - 2) = 4$, yani $7x - 4 = 4$ ve $x = \frac{8}{7}$. O zaman $y = \frac{24}{7} - 2 = \frac{10}{7}$. Kontrol: $\frac{8}{7} + \frac{20}{7} = \frac{28}{7} = 4$. Koordinatlar tam sayı değildir, bu yüzden ızgara üzerinde kesişme noktası ızgara çizgilerinin arasında kalır ve onu yalnızca tahmin edebiliriz.
 :::
 
 ::: solution exr:sub-no-one

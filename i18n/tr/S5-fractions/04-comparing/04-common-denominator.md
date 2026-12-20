@@ -31,7 +31,7 @@ Fikir şudur: parçaları yeniden kesip daha küçük eşit parçalar elde ederi
 
 ## İki sürahi
 
-Şimdi sürahilerle ilgili soruyu yanıtlayabiliriz. $\frac{3}{4}$ ile $\frac{5}{7}$ kesirlerini karşılaştırın. 4 ile 7'nin bir ortak katı $4 \times 7 = 28$'dir. @fig:cmp-cut-again içindeki resme bakın. Her kare 4 sütuna ve 7 satıra, yani 28 eşit küçük dikdörtgene kesilmiştir.
+Şimdi sürahilerle ilgili soruyu cevaplayabiliriz. $\frac{3}{4}$ ile $\frac{5}{7}$ kesirlerini karşılaştırın. 4 ile 7'nin bir ortak katı $4 \times 7 = 28$'dir. @fig:cmp-cut-again içindeki resme bakın. Her kare 4 sütuna ve 7 satıra, yani 28 eşit küçük dikdörtgene kesilmiştir.
 
 ::: figure fig:cmp-cut-again {fig=s5-cmp-cut-again width=0.9}
 Aynı büyüklükte iki kare. Her biri 28 eşit küçük dikdörtgene kesilmiştir. (a) 4 sütunun 3'ü boyalıdır: 21 küçük dikdörtgen. (b) 7 satırın 5'i boyalıdır: 20 küçük dikdörtgen.
@@ -47,7 +47,7 @@ Aynı büyüklükte iki kare. Her biri 28 eşit küçük dikdörtgene kesilmişt
 :::
 
 ::: proof (Neden işe yarar)
-@fig:cmp-cut-again içindeki kareyi alın. Birinci payda için sütunlara, ikinci payda için satırlara kesin. Bütün küçük dikdörtgenler aynı büyüklüktedir ve sayıları paydaların çarpımıdır. Her kesir artık küçük dikdörtgenlerin bir kısmını, yarım dikdörtgen kalmadan kaplar. Böylece iki kesir de aynı küçük parçanın sayılarıdır ve @sec:same-size-parts içinde yaptığımız gibi sayıları karşılaştırırız.
+@fig:cmp-cut-again içindeki kareyi alın. Birinci payda için sütunlara, ikinci payda için satırlara kesin. Bütün küçük dikdörtgenler aynı büyüklüktedir ve sayıları paydaların çarpımıdır. Her kesir artık küçük dikdörtgenlerin bir kısmını, yarım dikdörtgen kalmadan kaplar. Böylece iki kesir de aynı küçük parçanın sayılarıdır ve @sec:same-size-parts kısmında yaptığımız gibi sayıları karşılaştırırız.
 :::
 
 ## Daha küçük bir ortak payda

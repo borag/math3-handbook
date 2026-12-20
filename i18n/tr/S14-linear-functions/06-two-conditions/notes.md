@@ -22,4 +22,4 @@ Bölüm 7 her sistemi yerine koyma yöntemiyle, Bölüm 8 ise yok etme yöntemiy
 
 ## Başka kitaplar
 
-Gelfand, Glagoleva ve Kirillov [@gelfand1990], sistemleri düzlemdeki doğruların kesişim noktaları olarak çözer. Rusczyk [@rusczyk2007], hikâyeleri sisteme dönüştüren, madenî paralar ve yaşlar da dahil birçok problem içerir. Wu [@wu2020], bir sistemin çözümlerinin iki doğrunun ortak noktaları olduğunu özenle ispatlar. Japonya'nın 8. sınıf kitabı [@kodaira1992c], sistemleri grafiklerle ve fiyat ile yol hikâyeleriyle çözer.
+Gelfand, Glagoleva ve Kirillov [@gelfand1990], sistemleri düzlemdeki doğruların kesişme noktaları olarak çözer. Rusczyk [@rusczyk2007], hikâyeleri sisteme dönüştüren, madenî paralar ve yaşlar da dahil birçok problem içerir. Wu [@wu2020], bir sistemin çözümlerinin iki doğrunun ortak noktaları olduğunu özenle ispatlar. Japonya'nın 8. sınıf kitabı [@kodaira1992c], sistemleri grafiklerle ve fiyat ile yol hikâyeleriyle çözer.

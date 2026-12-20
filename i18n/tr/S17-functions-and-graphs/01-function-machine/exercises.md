@@ -39,7 +39,7 @@ En geniş tanım kümesini bulun ve aralıklarla yazın.
 :::
 
 ::: exercise exr:dom-vlt {level=1}
-Bu eğrilerden hangileri bir fonksiyonun grafiğidir? Düşey doğru testini kullanın. Test sağlanmadığında eğriyle iki noktada buluşan bir düşey doğru verin.
+Bu eğrilerden hangileri bir fonksiyonun grafiğidir? Düşey doğru testini kullanın. Test sağlanmadığında eğriyle iki noktada kesişen bir düşey doğru verin.
 
 (a) $y = 3x - 1$ doğrusu (b) $x = -2$ doğrusu (c) $x^2 + y^2 = 1$ çemberi (d) $y = x^3$ eğrisi (e) $x = y^2 - 1$ eğrisi
 :::

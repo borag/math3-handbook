@@ -40,7 +40,7 @@ Demek ki $\frac{3}{4} \div \frac{2}{4} = 1\frac{1}{2}$. Kuralla: $3 \div 2 = \fr
 @fig:fdiv-part-group içinde 1 dörtte bir artıyor. Cevap $1\frac{1}{4}$ değildir. 2 dörtte birlik grupları sayıyoruz, bu yüzden artan dörtte bir, grubun yarısıdır. Her zaman şunu sorun: bir grup nedir?
 :::
 
-## Paydaları farklı kesirler
+## Farklı paydalar
 
 $\frac{2}{3}$ içinde kaç tane $\frac{1}{4}$ var? Parçaların büyüklükleri farklı. Önce Bölüm 6'daki gibi iki kesri de aynı paydayla yazın. 3 ile 4'ün bir ortak paydası 12'dir. O zaman $\frac{2}{3} = \frac{8}{12}$ ve $\frac{1}{4} = \frac{3}{12}$ olur. Şimdi
 

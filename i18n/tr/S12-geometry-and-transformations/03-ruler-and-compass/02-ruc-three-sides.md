@@ -21,7 +21,7 @@ Adım 1. Bir doğru çizin, üzerinde bir $A$ noktası işaretleyin ve 6 cm'lik 
 
 Adım 2. Pergeli 5 cm açın. Pergelin ucunu $A$'ya koyun ve doğrunun üstüne bir yay çizin.
 
-Adım 3. Pergeli 4 cm açın. Pergelin ucunu $B$'ye koyun ve birinci yayı kesen bir yay çizin. Kesişim noktasına $C$ deyin.
+Adım 3. Pergeli 4 cm açın. Pergelin ucunu $B$'ye koyun ve birinci yayı kesen bir yay çizin. Kesişme noktasına $C$ deyin.
 
 Adım 4. $AC$ ve $BC$ doğru parçalarını çizin.
 
@@ -58,10 +58,10 @@ $C$ noktası, merkezi $A$ ve yarıçapı $AB$ olan çemberin üzerindedir. Bu y�
 
 ## Üçgen olmadığında
 
-Şimdi 2 cm, 3 cm ve 6 cm uzunluklarını deneyin. $AB = 6$ cm çizin, $A$ merkezli yarıçapı 2 cm olan bir yay ve $B$ merkezli yarıçapı 3 cm olan bir yay çizin. Yaylar, @fig:ruc-no-triangle (a)'daki gibi hiç buluşmaz. İki kısa kenar birlikte 5 cm eder ve 6 cm'lik açıklığa erişemez.
+Şimdi 2 cm, 3 cm ve 6 cm uzunluklarını deneyin. $AB = 6$ cm çizin, $A$ merkezli yarıçapı 2 cm olan bir yay ve $B$ merkezli yarıçapı 3 cm olan bir yay çizin. Yaylar, @fig:ruc-no-triangle (a)'daki gibi hiç kesişmez. İki kısa kenar birlikte 5 cm eder ve 6 cm'lik açıklığa erişemez.
 
 ::: figure fig:ruc-no-triangle {fig=s12-ruc-no-triangle width=0.9}
-(a) AB = 6 cm ve yarıçaplar 2 cm ile 3 cm iken çemberler buluşmaz. (b) AB = 7 cm ve yarıçaplar 3 cm ile 4 cm iken çemberler AB doğru parçasının T noktasında birbirine değer.
+(a) AB = 6 cm ve yarıçaplar 2 cm ile 3 cm iken çemberler kesişmez. (b) AB = 7 cm ve yarıçaplar 3 cm ile 4 cm iken çemberler AB doğru parçasının T noktasında birbirine değer.
 :::
 
 Sonra 3 cm, 4 cm ve 7 cm'yi deneyin. $A$ ve $B$ merkezli çemberler bir $T$ noktasında birbirine değer ve $T$, @fig:ruc-no-triangle (b)'deki gibi $AB$ doğru parçasının üzerindedir. $A$, $T$ ve $B$ noktaları bir doğru üzerindedir. Bu, içinde bir nokta olan 7 cm'lik bir doğru parçasıdır, üçgen değildir.

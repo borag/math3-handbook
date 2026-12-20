@@ -26,7 +26,7 @@ Bu bölüm, Bölüm 3 ve 4'teki özdeşlikleri tersine çevirir. Kısım 1 ortak
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-1. bir polinomun terimlerinin en büyük ortak çarpanını dışarı almak ve gruplandırarak çarpanlarına ayırmak;
+1. bir polinomun terimlerinin en büyük ortak bölenini dışarı almak ve gruplandırarak çarpanlarına ayırmak;
 2. toplamı $b$, çarpımı $c$ olan iki sayıyı bularak $x^2 + bx + c$ ifadesini çarpanlarına ayırmak ve bunun neden işe yaradığını ispatlamak;
 3. orta terimi ayırarak $ax^2 + bx + c$ ifadesini çarpanlarına ayırmak;
 4. iki kare farkını, tam kare üç terimliyi ve iki küpün toplamını ya da farkını tanımak ve çarpanlarına ayırmak;

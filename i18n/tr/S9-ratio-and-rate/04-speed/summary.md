@@ -13,7 +13,7 @@ reviewed_by: ""
 - 36 km/sa hızı 10 m/s eder. km/sa değerini m/s değerine çevirmek için 3.6'ya bölün. m/s değerini km/sa değerine çevirmek için 3.6 ile çarpın. Başka birimler için hızı bir zamanda alınan bir yol olarak yazın, her birimi çevirin ve bölün.
 - Bir yolculuğun ortalama hızı, toplam yolun toplam zamana bölünmesiyle bulunur. Duraklamalar da zamana katılır.
 - İki parça eşit sürelerde alınıyorsa ortalama hız, iki hızın aritmetik ortalamasıdır. İki parçanın yolları eşit, hızları farklıysa ortalama hız, aritmetik ortalamadan küçüktür.
-- Yol-zaman grafiğinde zaman yatay eksende, yol dikey eksendedir. Sabit hız, 0'dan geçen bir doğrudur ve daha dik bir doğru daha büyük hız demektir. Yatay bir parça duraklamadır.
+- Yol-zaman grafiğinde zaman yatay eksende, yol düşey eksendedir. Sabit hız, 0'dan geçen bir doğrudur ve daha dik bir doğru daha büyük hız demektir. Yatay bir parça duraklamadır.
 - Düz bir parçadan hızı okumak için, parçanın ne kadar yukarı çıktığını ne kadar yatay gittiğine bölün. İki yolcu, doğruları kesiştiği yerde karşılaşır.
 
 ## Semboller

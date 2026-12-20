@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın önceki kitaplardan kullandığı becerileri denetler. 15 soru var. Soruları kalemle çözün, hesap makinesi kullanmayın. Çoğu kişi için yaklaşık 20 dakika yeter. Cevaplar kitabın sonunda, @sec:ratio-test-answers içinde yer alıyor ve her cevap, o beceriyi öğreten bölümü gösteriyor.
+Bu test, bu kitabın önceki kitaplardan kullandığı becerileri denetler. 15 soru var. Soruları kalemle çözün, hesap makinesi kullanmayın. Çoğu kişi için yaklaşık 20 dakika yeter. Cevaplar kitabın sonunda, @sec:ratio-test-answers kısmında yer alıyor ve her cevap, o beceriyi öğreten bölümü gösteriyor.
 
 13 ya da daha fazla soruyu doğru yaparsanız Bölüm 1 ile başlayın. Bir konuda iki ya da daha fazla soruyu yanlış yaparsanız, önce cevapların o konu için gösterdiği bölümü okuyun. İhtiyacınız olan zamanı ayırın. Şimdi kesirlere ayıracağınız bir hafta, bu kitabın her bölümünü kolaylaştırır.
 

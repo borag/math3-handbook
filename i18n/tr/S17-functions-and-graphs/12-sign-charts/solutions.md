@@ -117,7 +117,7 @@ $x \ge 1$ için toplam $2x + 1$'dir ve $2x + 1 < 5$ eşitsizliği $x < 2$ verir.
 :::
 
 ::: solution exr:sgn-graphs-above
-$x^3 - x^2 - 2x = x(x - 2)(x + 1) > 0$ eşitsizliğini çözeriz. Sağdan sola işaretler $+$, $-$, $+$, $-$'dir. Kübik, $(-1, 0) \cup (2, \infty)$ üzerinde üsttedir ve grafikler $x = -1$, 0 ve 2'de buluşur.
+$x^3 - x^2 - 2x = x(x - 2)(x + 1) > 0$ eşitsizliğini çözeriz. Sağdan sola işaretler $+$, $-$, $+$, $-$'dir. Kübik, $(-1, 0) \cup (2, \infty)$ üzerinde üsttedir ve grafikler $x = -1$, 0 ve 2'de kesişir.
 :::
 
 ::: solution exr:sgn-box-design

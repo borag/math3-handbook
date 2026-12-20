@@ -20,7 +20,7 @@ Mai'nin ablası bir fırında yardım ediyor. Cumartesi günü 5 saat çalışı
 **Birime indirgeme yöntemi**, sabit bir birimli oranı olan bir problemi iki adımda çözer. Önce 1 birimin miktarı bulunur, bölmeyle. Sonra istenen birimlerin miktarı bulunur, çarpmayla.
 :::
 
-İlk adım, @sec:unit-rate içindeki gibi birim oranı bulur. İkinci adım @prop:urt-times-amount sonucunu kullanır. Bu yüzden yöntem her sabit birimli oran için doğrudur.
+İlk adım, @sec:unit-rate kısmındaki gibi birim oranı bulur. İkinci adım @prop:urt-times-amount sonucunu kullanır. Bu yüzden yöntem her sabit birimli oran için doğrudur.
 
 ::: proposition prop:urt-unitary (Birime indirgeme yöntemi doğru miktarı verir)
 Sabit bir birimli oranda birinci niceliğin $a$ birimi, ikinci niceliğin $b$ birimine karşılık gelir. O zaman ikinci niceliğin $n$ birimi, birinci niceliğin $(a \div b) \times n$ birimine karşılık gelir.

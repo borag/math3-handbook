@@ -16,7 +16,7 @@ Hız, bir zaman biriminde alınan yoldur. Bu yüzden hız biriminde bir uzunluk 
 - Saniyede metre, m/s: koşucular, rüzgâr, ses ve bilim için.
 - Dakikada metre, m/dk: yürüyenler ve kısa yolculuklar için.
 
-Bir hızın sayısı birimle değişir ama hızın kendisi değişmez. @sec:how-fast içinde Mai her dakikada 80 m yürür. 60 dakikada $60 \times 80 = 4800$ m yürür, bu da 4.8 km eder. Yani onun hızı 80 m/dk ve aynı zamanda 4.8 km/sa'tir.
+Bir hızın sayısı birimle değişir ama hızın kendisi değişmez. @sec:how-fast kısmında Mai her dakikada 80 m yürür. 60 dakikada $60 \times 80 = 4800$ m yürür, bu da 4.8 km eder. Yani onun hızı 80 m/dk ve aynı zamanda 4.8 km/sa'tir.
 
 ## Saatte kilometreden saniyede metreye
 

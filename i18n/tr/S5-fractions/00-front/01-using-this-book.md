@@ -43,7 +43,7 @@ Aynı uzunlukta dört kâğıt şerit. Birincisi bir bütündür. Diğerleri yar
 :::
 
 - Hepsi aynı uzunlukta kâğıt şeritler. 24 cm'lik bir şerit iyidir, çünkü 24 cm, 2, 3, 4, 6, 8 ya da 12 eşit parçaya bölünür ve bir santimetrenin hiçbir parçası artmaz.
-- Birkaç kare kâğıt, bir kurşun kalem ve silgi.
+- Birkaç kareli kâğıt, bir kurşun kalem ve silgi.
 - Parçaları boyamak için renkli kalemler.
 - Santimetre ve milimetre bölmeli bir cetvel.
 - Makas.

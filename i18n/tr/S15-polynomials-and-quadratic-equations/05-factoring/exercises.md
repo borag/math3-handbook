@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:fac-gcf {level=1}
-En büyük ortak çarpanı dışarı alın.
+En büyük ortak böleni dışarı alın.
 
 (a) $12x^2 + 18x$ (b) $7a^3 - 14a^2 + 21a$ (c) $5x^2y - 10xy^2$ (d) $-6x^2 - 9x$ (e) $4x(x - 1) + 3(x - 1)$
 :::

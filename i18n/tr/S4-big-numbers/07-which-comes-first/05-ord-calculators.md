@@ -44,7 +44,7 @@ Oyuncular: 2. Üç zar, her oyuncu için bir kalem ve kâğıt, bir de oyun taht
 2. Üç sayıyla bir ifade yazın. Her sayıyı bir kez kullanın. İki sayının arasına $+$, $-$ ya da $\times$ işareti koyun. Aynı işareti iki kez kullanabilirsiniz, parantez de kullanabilirsiniz.
 3. İfadenin değerini bulun. Değer tahtada varsa ve boşsa pulunuzu üzerine koyun.
 4. Arkadaşınız değerinizi işlem önceliğiyle kontrol eder. Yanlışsa pulunuzu geri alın.
-5. 4 pulunu bir çizgi üzerinde, yatay, dikey ya da çapraz olarak ilk sıralayan oyuncu kazanır.
+5. 4 pulunu bir çizgi üzerinde, yatay, düşey ya da çapraz olarak ilk sıralayan oyuncu kazanır.
 
 Örneğin @fig:s4-ord-game içindeki zarlar 2, 3 ve 5 gösteriyor. $(2 + 3) \times 5 = 25$, $2 + 3 \times 5 = 17$, $2 \times 3 + 5 = 11$, $2 \times (3 + 5) = 16$, $3 \times 5 - 2 = 13$ ya da $2 \times 5 - 3 = 7$ elde edebilirsiniz. Size en çok yardım eden sayıyı ya da arkadaşınızın çizgisini engelleyen sayıyı seçin.
 

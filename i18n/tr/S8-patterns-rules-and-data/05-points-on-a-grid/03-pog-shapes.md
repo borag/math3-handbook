@@ -15,7 +15,7 @@ Lan dört nokta işaretliyor: $(1, 1)$, $(5, 1)$, $(5, 3)$ ve $(1, 3)$. Noktalar
 Alt kenar ne kadar uzun? Uçlarının, $(1, 1)$ ve $(5, 1)$'in, ikinci koordinatları aynı, bu yüzden kenar dümdüz sağa gider. 1 sağda başlar ve 5 sağda biter. Yani $5 - 1 = 4$ kare uzunluğundadır. Sol kenar $(1, 1)$ noktasından $(1, 3)$ noktasına yukarı doğru gider. Yani $3 - 1 = 2$ kare uzunluğundadır.
 
 ::: proposition prop:pog-length (Sağa ve yukarı giden kenarlar)
-İkinci koordinatları aynı olan iki nokta bir yatay çizgi üzerindedir. Aralarındaki uzaklık, büyük birinci koordinattan küçük olanı çıkarınca bulunur. Aynı biçimde, birinci koordinatları aynı olan iki nokta bir dikey çizgi üzerindedir ve aralarındaki uzaklık ikinci koordinatlarının farkıdır.
+İkinci koordinatları aynı olan iki nokta bir yatay çizgi üzerindedir. Aralarındaki uzaklık, büyük birinci koordinattan küçük olanı çıkarınca bulunur. Aynı biçimde, birinci koordinatları aynı olan iki nokta bir düşey çizgi üzerindedir ve aralarındaki uzaklık ikinci koordinatlarının farkıdır.
 :::
 
 ::: proof (Neden işe yarar)

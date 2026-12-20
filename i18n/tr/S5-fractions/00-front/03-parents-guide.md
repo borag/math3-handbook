@@ -16,13 +16,13 @@ Her kuralın, çocuğun görebileceği bir gerekçesi vardır. Çarpma kuralı, 
 
 Resimler; Singapur, Japonya, Vietnam ve Amerika Birleşik Devletleri'ndeki okulların ortak kullandığı resimlerdir: alan modeli, sayı doğrusu ve şerit modeli. Burada bir resimle tanışan çocuk, aynı resimle ulusal bir ders kitabında da karşılaşır.
 
-## Üç sık görülen güçlük
+## Üç sık güçlük
 
 Bu üç hata, çocuklar ve yetişkinler arasında yaygındır. Zayıf bir öğrencinin belirtisi değildir. Her bölümde, “Aileler için” başlığı altında size ayrılmış bir not vardır. Bu not bölümün hedefini, sık görülen hataları ve nasıl yardım edeceğinizi anlatır.
 
 ### Payları ve paydaları toplamak
 
-Birçok öğrenci $\frac{1}{2} + \frac{1}{3} = \frac{2}{5}$ yazar. Kesri tek bir sayı olarak değil, iki tam sayı olarak görürler. Hızlı bir kontrol hatayı gösterir: $\frac{2}{5}$, $\frac{1}{2}$'den küçüktür, yani toplam, toplanan sayılardan birinden küçük çıkar. Bölüm 5 ve 6 toplamayı eşit parçaları sayarak kurar: 2 tane beşte bir ile 1 tane beşte bir, 3 tane beşte bir eder; tıpkı 2 elma ile 1 elmanın 3 elma etmesi gibi. Farklı büyüklükteki parçalar önce aynı büyüklükte parçalara ayrılmalıdır. Çocuk paydaları topladığında şunu sorun: “Cevabın, topladığın sayıların her birinden büyük mü?”
+Birçok öğrenci $\frac{1}{2} + \frac{1}{3} = \frac{2}{5}$ yazar. Kesri tek bir sayı olarak değil, iki doğal sayı olarak görürler. Hızlı bir kontrol hatayı gösterir: $\frac{2}{5}$, $\frac{1}{2}$'den küçüktür, yani toplam, toplanan sayılardan birinden küçük çıkar. Bölüm 5 ve 6 toplamayı eşit parçaları sayarak kurar: 2 tane beşte bir ile 1 tane beşte bir, 3 tane beşte bir eder; tıpkı 2 elma ile 1 elmanın 3 elma etmesi gibi. Farklı büyüklükteki parçalar önce aynı büyüklükte parçalara ayrılmalıdır. Çocuk paydaları topladığında şunu sorun: “Cevabın, topladığın sayıların her birinden büyük mü?”
 
 ### Paydası büyük olan kesir daha büyüktür
 
@@ -35,7 +35,7 @@ Birçok yetişkin, bir kesirle bölmek için onu ters çevirip çarpmak gerekti�
 ## Nasıl yardım edebilirsiniz
 
 - “Doğru mu?” sorusundan çok “Nereden biliyorsun?” diye sorun. Bir resmi açıklayan çocuk, yalnızca bir sayı veren çocuktan daha çok öğrenir.
-- Gerçek nesneler kullanın: kâğıt şeritler katlayın, bir kek kesin, ölçü kabına su doldurun. Elinizin altında bulunması gerekenler @sec:using-this-book içinde yazılıdır.
+- Gerçek nesneler kullanın: kâğıt şeritler katlayın, bir kek kesin, ölçü kabına su doldurun. Elinizin altında bulunması gerekenler @sec:using-this-book kısmında yazılıdır.
 - Sayılar kolay olsa bile çocuğun her problem için resmi çizmesine izin verin. Resim, kuralın gerekçesidir ve sayılar zorlaştığında daha sonra yardımcı olur.
 - Başlangıçta “Kendinizi sınayın” sorularını birlikte çözün. Cevaplara ancak denedikten sonra bakın.
 - Oyunları birden çok kez oynayın. Her yeni tur, alıştırma yapmak için yeni kesirler getirir.

@@ -72,7 +72,7 @@ P salonunun tutarı $15x + 40$, Q salonunun tutarı $20x$'tir. Q salonunun birim
 :::
 
 ::: solution exr:mdl-three-taxis
-Ücretler şöyledir: A: $2x + 3$, B: $x + 10$ ve C: 16. Kesişim noktaları A ile B için 7, A ile C için $6.5$, B ile C için 6'dır.
+Ücretler şöyledir: A: $2x + 3$, B: $x + 10$ ve C: 16. Kesişme noktaları A ile B için 7, A ile C için $6.5$, B ile C için 6'dır.
 
 $x < 6.5$ için A, C'den daha ucuzdur ve $x < 7$ olduğundan A, B'den de daha ucuzdur. $x > 6.5$ için C, A'dan daha ucuzdur ve $x > 6$ olduğundan C, B'den de daha ucuzdur. Bu yüzden 6.5 km'den kısa yolculuklarda A taksisine, daha uzun yolculuklarda C taksisine binin. 6.5 km'de A ve C ikisi de 16 tutar.
 
@@ -121,7 +121,7 @@ $b_3 - b_1 = (b_3 - b_2) + (b_2 - b_1)$ yazın ve $b_2 - b_1 = (m_1 - m_2)x_{12}
 :::
 
 ::: solution exr:mdl-three-proof
-İki modelin kesişim noktası $m_i x + b_i = m_j x + b_j$ denklemini sağlar. Böylece $(m_1 - m_2)x_{12} = b_2 - b_1$, $(m_2 - m_3)x_{23} = b_3 - b_2$ ve $(m_1 - m_3)x_{13} = b_3 - b_1$ olur. İlk ikisini toplamak şunu verir:
+İki modelin kesişme noktası $m_i x + b_i = m_j x + b_j$ denklemini sağlar. Böylece $(m_1 - m_2)x_{12} = b_2 - b_1$, $(m_2 - m_3)x_{23} = b_3 - b_2$ ve $(m_1 - m_3)x_{13} = b_3 - b_1$ olur. İlk ikisini toplamak şunu verir:
 $$(m_1 - m_2)x_{12} + (m_2 - m_3)x_{23} = b_3 - b_1 = (m_1 - m_3)x_{13}.$$
 Formülü elde etmek için $m_1 - m_3 > 0$ ile bölün.
 

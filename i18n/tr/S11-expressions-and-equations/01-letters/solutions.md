@@ -103,7 +103,7 @@ Büyük kare $(n + 2)^2$ karo içerir ve havuz bunların $n^2$ tanesini kaplar, 
 :::
 
 ::: solution exr:let-diophantus
-84 yıl için: çocukluk $\frac{84}{6} = 14$ yıl sürer, sakal $\frac{84}{12} = 7$ yıl daha sonra çıkar, evlilik $\frac{84}{7} = 12$ yıl daha sonra gelir ve oğul $5$ yıl sonra doğar. Oğul $\frac{84}{2} = 42$ yıl yaşar ve baba ondan $4$ yıl sonra ölür. Parçaların toplamı tutar: $14 + 7 + 12 + 5 + 42 + 4 = 84$. Her parça tam sayıda yılsa, ömür 6, 12, 7 ve 2'nin her birine tam bölünen bir sayı olmalıdır. Böyle sayıların en küçüğü $84$'tür, bir sonraki $168$ ise bir ömür için fazla uzundur.
+84 yıl için: çocukluk $\frac{84}{6} = 14$ yıl sürer, sakal $\frac{84}{12} = 7$ yıl daha sonra çıkar, evlilik $\frac{84}{7} = 12$ yıl daha sonra gelir ve oğul $5$ yıl sonra doğar. Oğul $\frac{84}{2} = 42$ yıl yaşar ve baba ondan $4$ yıl sonra ölür. Parçaların toplamı tutar: $14 + 7 + 12 + 5 + 42 + 4 = 84$. Her parçanın yıl sayısı bir doğal sayıysa, ömür 6, 12, 7 ve 2'nin her birine tam bölünen bir sayı olmalıdır. Böyle sayıların en küçüğü $84$'tür, bir sonraki $168$ ise bir ömür için fazla uzundur.
 :::
 
 ::: solution exr:let-pattern-break

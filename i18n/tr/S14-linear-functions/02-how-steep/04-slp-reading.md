@@ -10,10 +10,10 @@ Bir bisikletli, tepelerin arasından geçen düz bir yolda gidiyor. Yol haritas�
 
 ## Dört çeşit doğru
 
-@fig:slp-four-kinds dört çeşit doğruyu gösteriyor. Bir doğru sağa doğru yukarı gidebilir, sağa doğru aşağı gidebilir, yatay olabilir ya da dikey olabilir.
+@fig:slp-four-kinds dört çeşit doğruyu gösteriyor. Bir doğru sağa doğru yukarı gidebilir, sağa doğru aşağı gidebilir, yatay olabilir ya da düşey olabilir.
 
 ::: figure fig:slp-four-kinds {fig=s14-slp-four-kinds width=0.95}
-Dört doğru. Soldan sağa: eğimi 2 olan doğru sağa doğru yukarı gider; eğimi $-\tfrac{1}{2}$ olan doğru sağa doğru aşağı gider; eğimi 0 olan doğru yataydır; dikey bir doğrunun eğimi yoktur.
+Dört doğru. Soldan sağa: eğimi 2 olan doğru sağa doğru yukarı gider; eğimi $-\tfrac{1}{2}$ olan doğru sağa doğru aşağı gider; eğimi 0 olan doğru yataydır; düşey bir doğrunun eğimi yoktur.
 :::
 
 ::: proposition prop:slp-sign (Eğimin işareti)
@@ -21,12 +21,12 @@ $L$, eğimi $m$ olan bir doğru olsun. $m > 0$ ise $L$ soldan sağa doğru yukar
 :::
 
 ::: proof
-$L$ doğrusunun, $Q$ noktası $P$ noktasının sağında olacak biçimde iki noktasını, $P$ ve $Q$'yu alın. O zaman $P$'den $Q$'ya yatay değişim pozitiftir. Eğimin tanımına göre dikey değişim, eğim çarpı yatay değişimdir. Pozitif bir sayı ile pozitif bir yatay değişimin çarpımı pozitiftir, bu yüzden $m > 0$ için dikey değişim pozitiftir ve $Q$, $P$'den daha yüksektedir. $m < 0$ için dikey değişim negatiftir ve $Q$, $P$'den daha alçaktadır. $m = 0$ için dikey değişim 0'dır ve $Q$, $P$ ile aynı yüksekliktedir. @thm:slp-same gereği bu, $L$ doğrusunun her nokta çifti için geçerlidir.
+$L$ doğrusunun, $Q$ noktası $P$ noktasının sağında olacak biçimde iki noktasını, $P$ ve $Q$'yu alın. O zaman $P$'den $Q$'ya yatay değişim pozitiftir. Eğimin tanımına göre düşey değişim, eğim çarpı yatay değişimdir. Pozitif bir sayı ile pozitif bir yatay değişimin çarpımı pozitiftir, bu yüzden $m > 0$ için düşey değişim pozitiftir ve $Q$, $P$'den daha yüksektedir. $m < 0$ için düşey değişim negatiftir ve $Q$, $P$'den daha alçaktadır. $m = 0$ için düşey değişim 0'dır ve $Q$, $P$ ile aynı yüksekliktedir. @thm:slp-same gereği bu, $L$ doğrusunun her nokta çifti için geçerlidir.
 :::
 
 Bu, Bölüm 1'de yalnızca resimlerde gördüğümüz kuralı ispatlar: $y = mx + b$ grafiği, $m > 0$ olduğunda yukarı, $m < 0$ olduğunda aşağı gider.
 
-Dikey doğru özel bir durumdur. Bütün noktalarının ilk koordinatı aynıdır, örneğin $x = 3$. Bu bir doğrusal fonksiyonun grafiği değildir, çünkü 3 girdisinin birçok çıktısı vardır. Üzerindeki her yatay değişim 0'dır, bu yüzden eğimi yoktur. $y = 3$ yatay doğrusu ise $m = 0$ ve $b = 3$ olan doğrusal fonksiyonun grafiğidir ve eğimi 0'dır.
+Düşey doğru özel bir durumdur. Bütün noktalarının ilk koordinatı aynıdır, örneğin $x = 3$. Bu bir doğrusal fonksiyonun grafiği değildir, çünkü 3 girdisinin birçok çıktısı vardır. Üzerindeki her yatay değişim 0'dır, bu yüzden eğimi yoktur. $y = 3$ yatay doğrusu ise $m = 0$ ve $b = 3$ olan doğrusal fonksiyonun grafiğidir ve eğimi 0'dır.
 
 ## Daha dik ve daha az dik
 
@@ -55,7 +55,7 @@ Bir doğrunun bir noktasını ve eğimini bildiğimizde, formül kullanmadan do�
 ::: example ex:slp-draw (Bir noktadan ve bir eğimden doğru çizmek)
 @fig:slp-draw içindeki gibi, $(-3, 4)$ noktasından geçen ve eğimi $-\tfrac{2}{3}$ olan doğruyu çizin.
 
-Adım 1. Eğimi tam sayılarla bir dikey değişim bölü yatay değişim olarak yazın: $-\tfrac{2}{3} = \tfrac{-2}{3}$. Yani 3 birimlik yatay değişim, $-2$ birimlik dikey değişimle gider.
+Adım 1. Eğimi tam sayılarla bir düşey değişim bölü yatay değişim olarak yazın: $-\tfrac{2}{3} = \tfrac{-2}{3}$. Yani 3 birimlik yatay değişim, $-2$ birimlik düşey değişimle gider.
 
 Adım 2. $(-3, 4)$ noktasından başlayın. Sağa 3, aşağı 2 gidin. $(0, 2)$ noktasına varırsınız.
 
@@ -72,7 +72,7 @@ $-\tfrac{2}{3} = \tfrac{2}{-3}$ de yazabilir, sola 3 ve yukarı 2 yürüyebilird
 
 ## Birimli oran olarak eğim
 
-Eksenler nicelikleri taşıdığında eğim, birimi olan bir [[rate|birimli oran]]dır. Dikey değişimin birimi çıktının birimidir, yatay değişimin birimi girdinin birimidir. Böylece eğimin birimi “her girdi birimi için çıktı birimi”dir.
+Eksenler nicelikleri taşıdığında eğim, birimi olan bir [[rate|birimli oran]]dır. Düşey değişimin birimi çıktının birimidir, yatay değişimin birimi girdinin birimidir. Böylece eğimin birimi “her girdi birimi için çıktı birimi”dir.
 
 ::: example ex:slp-rates (Birimli eğimler)
 1. Bir bisikletli sabit hızla gidiyor. 2 saat sonra 30 km, 5 saat sonra 75 km yol almış. Yolun zamana göre grafiğinde eğim $\frac{75 - 30}{5 - 2} = \frac{45}{3} = 15$'tir. Birimi, her saat için km'dir. Eğim onun hızıdır: 15 km/sa.
@@ -80,14 +80,14 @@ Eksenler nicelikleri taşıdığında eğim, birimi olan bir [[rate|birimli oran
 3. Bölüm 1'deki bisiklet kiralamanın ücreti $c = 4h + 6$'dır. Eğim, her saat için 4'tür. Bu, bir saat daha kiralamanın ücretidir.
 :::
 
-Yani yolun zamana göre grafiği ne kadar dikse hareket o kadar hızlıdır. Böyle bir grafiğin yatay bir bölümü, cismin hareket etmediği anlamına gelir. Bir yol grafiği dikey olamaz, çünkü bir cisim aynı anda iki uzaklıkta bulunamaz.
+Yani yolun zamana göre grafiği ne kadar dikse hareket o kadar hızlıdır. Böyle bir grafiğin yatay bir bölümü, cismin hareket etmediği anlamına gelir. Bir yol grafiği düşey olamaz, çünkü bir cisim aynı anda iki uzaklıkta bulunamaz.
 
 ::: pitfall pit:slp-zero-none (Sıfır eğim ve eğimin olmaması)
-Leo, $x = 2$ dikey doğrusunun eğiminin 0 olduğunu söylüyor, çünkü “yatayda ilerlemiyor”. İki özel durumu karıştırdı. Yatay bir doğruda dikey değişim 0'dır ve eğim $\tfrac{0}{\text{yatay değişim}} = 0$ olur. Dikey bir doğruda yatay değişim 0'dır ve $\tfrac{\text{dikey değişim}}{0}$ bir sayı değildir. Eğimi 0 olan yatay bir yolda yürümek kolaydır. Dikey bir duvarda yürünemez ve onun eğimi yoktur.
+Leo, $x = 2$ düşey doğrusunun eğiminin 0 olduğunu söylüyor, çünkü “yatayda ilerlemiyor”. İki özel durumu karıştırdı. Yatay bir doğruda düşey değişim 0'dır ve eğim $\tfrac{0}{\text{yatay değişim}} = 0$ olur. Düşey bir doğruda yatay değişim 0'dır ve $\tfrac{\text{düşey değişim}}{0}$ bir sayı değildir. Eğimi 0 olan yatay bir yolda yürümek kolaydır. Düşey bir duvarda yürünemez ve onun eğimi yoktur.
 :::
 
 ::: check chk:slp-reading
-1. Çizim yapmadan, her doğrunun yukarı mı gittiğini, aşağı mı gittiğini, yatay mı yoksa dikey mi olduğunu söyleyin: $y = 7 - 3x$, $y = \tfrac{1}{4}x - 2$, $y = -5$, $x = -5$.
+1. Çizim yapmadan, her doğrunun yukarı mı gittiğini, aşağı mı gittiğini, yatay mı yoksa düşey mi olduğunu söyleyin: $y = 7 - 3x$, $y = \tfrac{1}{4}x - 2$, $y = -5$, $x = -5$.
 2. $y = 2x$, $y = -4x$, $y = \tfrac{1}{2}x$ ve $y = -x$ doğrularını en az dikten en dike doğru sıralayın.
 3. $(1, -2)$ noktasından geçen ve eğimi $\tfrac{3}{2}$ olan doğruyu çizin. Üzerinde iki nokta daha verin.
 4. Bir depoda 500 litre su var. Su sabit bir hızla akıp gidiyor ve 10 dakika sonra depoda 380 litre su kalıyor. Suyun zamana göre grafiğinin eğimini birimiyle bulun.

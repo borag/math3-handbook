@@ -19,11 +19,11 @@ Her aşamanın sonuçları eş olasılıklı ise ve birinci aşama ikinciyi değ
 @fig:tre-coin-die bir madenî para ile bir zarın tablosunu gösteriyor.
 
 ::: figure fig:tre-coin-die {fig=s13-tre-coin-die width=0.8}
-Bir madenî para ile bir zarın tablosu: 2 satır ve 6 sütun, yani 12 çıktı. Boyalı H2, H4 ve H6 hücreleri “tura gelmesi ve çift sayı gelmesi” olayını oluşturur.
+Bir madenî para ile bir zarın tablosu: 2 satır ve 6 sütun, yani 12 çıktı. Boyalı T2, T4 ve T6 hücreleri “tura gelmesi ve çift sayı gelmesi” olayını oluşturur.
 :::
 
 ::: example ex:tre-coin-die (Bir madenî para ve bir zar)
-12 hücre eş olasılıklıdır. “Tura gelmesi ve çift sayı gelmesi” olayının 3 hücresi vardır, bu yüzden olasılığı $\tfrac{3}{12} = \tfrac{1}{4}$'dir. “Yazı gelmesi ya da 6 gelmesi” olayının, T satırının 6 hücresi ve H6 hücresi olmak üzere 7 hücresi vardır, bu yüzden olasılığı $\tfrac{7}{12}$'dir.
+12 hücre eş olasılıklıdır. “Tura gelmesi ve çift sayı gelmesi” olayının 3 hücresi vardır, bu yüzden olasılığı $\tfrac{3}{12} = \tfrac{1}{4}$'dir. “Yazı gelmesi ya da 6 gelmesi” olayının, Y satırının 6 hücresi ve T6 hücresi olmak üzere 7 hücresi vardır, bu yüzden olasılığı $\tfrac{7}{12}$'dir.
 :::
 
 ::: example ex:tre-two-colours (Örnek olmayan bir durum: renklerin tablosu)

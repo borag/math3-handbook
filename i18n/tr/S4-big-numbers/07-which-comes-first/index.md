@@ -1,5 +1,5 @@
 ---
-title: "Önce hangisi? İşlem önceliği"
+title: "Hangisi önce gelir? İşlem önceliği"
 source: content/S4-big-numbers/07-which-comes-first/index.md
 source_hash: "fe5b4e7f"
 translator: agent:tr-claude-sonnet-5-5-2026-12

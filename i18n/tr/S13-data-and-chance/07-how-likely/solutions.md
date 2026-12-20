@@ -92,7 +92,7 @@ $P(\text{yeşil}) = 1 - \tfrac{1}{4} - \tfrac{1}{3} = \tfrac{12}{12} - \tfrac{3}
 :::
 
 ::: solution exr:prb-two-coins
-Leo'nun üç çıktısı eş olasılıklı değildir. Bir kırmızı ve bir mavi madenî parayla dört çıktı HH, HT, TH ve TT'dir ve ilk harf kırmızı paraya aittir. Bu dördü eş olasılıklıdır. Bir tura ve bir yazı bunlardan ikisinde, HT ve TH'de olur. Bu yüzden $P(\text{iki tura}) = \tfrac{1}{4}$, $P(\text{iki yazı}) = \tfrac{1}{4}$ ve $P(\text{bir tura ve bir yazı}) = \tfrac{2}{4} = \tfrac{1}{2}$.
+Leo'nun üç çıktısı eş olasılıklı değildir. Bir kırmızı ve bir mavi madenî parayla dört çıktı TT, TY, YT ve YY'dir ve ilk harf kırmızı paraya aittir. Bu dördü eş olasılıklıdır. Bir tura ve bir yazı bunlardan ikisinde, TY ve YT'de olur. Bu yüzden $P(\text{iki tura}) = \tfrac{1}{4}$, $P(\text{iki yazı}) = \tfrac{1}{4}$ ve $P(\text{bir tura ve bir yazı}) = \tfrac{2}{4} = \tfrac{1}{2}$.
 :::
 
 ::: solution exr:prb-class

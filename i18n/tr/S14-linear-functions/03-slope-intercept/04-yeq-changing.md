@@ -13,7 +13,7 @@ Bir kentte üç taksi şirketi çalışıyor. A şirketi başlangıçta 3, her k
 $y = mx + 2$ biçimindeki bütün doğrular, $m$ eğimi ne olursa olsun $(0, 2)$ noktasından geçer. @fig:yeq-same-b bunlardan dördünü gösteriyor.
 
 ::: figure fig:yeq-same-b {fig=s14-yeq-same-b width=0.55}
-$y = 2x + 2$, $y = \tfrac{1}{2}x + 2$, $y = 2$ ve $y = -x + 2$ doğruları. Hepsi $(0, 2)$ noktasından geçer. Eğim büyüdükçe doğru dikeye doğru döner.
+$y = 2x + 2$, $y = \tfrac{1}{2}x + 2$, $y = 2$ ve $y = -x + 2$ doğruları. Hepsi $(0, 2)$ noktasından geçer. Eğim büyüdükçe doğru düşeye doğru döner.
 :::
 
 Eğim büyüdüğünde doğru $(0, b)$ noktası çevresinde döner. Düşey eksenin sağında yükselir, solunda alçalır. A ve C şirketlerinin başlangıç ücreti aynıdır, bu yüzden doğruları $(0, 3)$ noktasında kesişir. 0 km'den uzun her yolculukta C şirketi daha pahalıdır, çünkü doğrusu daha diktir: $x$ km'lik bir yolculukta ücret farkı $(3x + 3) - (2x + 3) = x$ olur.
@@ -23,15 +23,15 @@ Eğim büyüdüğünde doğru $(0, b)$ noktası çevresinde döner. Düşey ekse
 $y = \tfrac{1}{2}x + b$ doğrularının hepsinin eğimi $\tfrac{1}{2}$'dir. @fig:yeq-same-m bunlardan dördünü, $b = -3$, $-1$, 1 ve 3 için gösteriyor.
 
 ::: figure fig:yeq-same-m {fig=s14-yeq-same-m width=0.55}
-$y = \tfrac{1}{2}x - 3$, $y = \tfrac{1}{2}x - 1$, $y = \tfrac{1}{2}x + 1$ ve $y = \tfrac{1}{2}x + 3$ doğruları. Eğimleri aynıdır. Her biri, $y = \tfrac{1}{2}x$ doğrusunun yukarı ya da aşağı kaydırılmış hâlidir. Hiç kesişmezler.
+$y = \tfrac{1}{2}x - 3$, $y = \tfrac{1}{2}x - 1$, $y = \tfrac{1}{2}x + 1$ ve $y = \tfrac{1}{2}x + 3$ doğruları. Eğimleri aynıdır. Her biri, $y = \tfrac{1}{2}x$ doğrusunun yukarı ya da aşağı ötelenmiş hâlidir. Hiç kesişmezler.
 :::
 
-::: proposition prop:yeq-shift ($b$'yi değiştirmek doğruyu yukarı ya da aşağı kaydırır)
-$k$ bir sayı olsun. $y = mx + b + k$ doğrusunun grafiği, $y = mx + b$ doğrusunun grafiğinin $k$ birim yukarı kaydırılmış hâlidir. $k$ negatifse $|k|$ birim aşağı kayar.
+::: proposition prop:yeq-shift ($b$'yi değiştirmek doğruyu yukarı ya da aşağı öteler)
+$k$ bir sayı olsun. $y = mx + b + k$ doğrusunun grafiği, $y = mx + b$ doğrusunun grafiğinin $k$ birim yukarı ötelenmiş hâlidir. $k$ negatifse $|k|$ birim aşağı ötelenir.
 :::
 
 ::: proof
-Her $x$ girdisi için birinci doğrunun noktası $(x, mx + b)$, ikinci doğrunun noktası $(x, mx + b + k)$ olur. İkinci nokta, birinci noktanın $k$ birim yukarı kaydırılmış hâlidir. Yani birinci doğrunun her noktasını $k$ birim yukarı kaydırmak, ikinci doğrunun her noktasını verir.
+Her $x$ girdisi için birinci doğrunun noktası $(x, mx + b)$, ikinci doğrunun noktası $(x, mx + b + k)$ olur. İkinci nokta, birinci noktanın $k$ birim yukarı ötelenmiş hâlidir. Yani birinci doğrunun her noktasını $k$ birim yukarı ötelemek, ikinci doğrunun her noktasını verir.
 :::
 
 ::: proposition prop:yeq-never-meet (Aynı eğim, farklı kesişimler)
@@ -42,12 +42,12 @@ $b \neq c$ olsun. $y = mx + b$ ve $y = mx + c$ doğrularının ortak noktası yo
 Bir $(x, y)$ noktasının iki doğru üzerinde de olduğunu varsayalım. O zaman $y = mx + b$ ve $y = mx + c$ olur, yani $mx + b = mx + c$. İki taraftan $mx$ çıkarırsak $b = c$ buluruz. Bu yanlıştır. Demek ki iki doğru üzerinde de olan bir nokta yoktur.
 :::
 
-A ve B şirketlerinin doğrularının eğimi aynı ve 2'dir, $y$-kesişimleri 3 ve 5'tir. @prop:yeq-shift uyarınca B'nin doğrusu, A'nın doğrusunun 2 birim yukarı kaydırılmış hâlidir: B şirketi her yolculukta 2 daha pahalıdır. @prop:yeq-never-meet uyarınca iki doğru hiç kesişmez, yani iki şirket hiçbir zaman aynı ücreti almaz. Bölüm 5 böyle doğrulara paralel der ve karşıtını ispatlar: hiç kesişmeyen iki doğrunun eğimi aynıdır.
+A ve B şirketlerinin doğrularının eğimi aynı ve 2'dir, $y$-kesişimleri 3 ve 5'tir. @prop:yeq-shift uyarınca B'nin doğrusu, A'nın doğrusunun 2 birim yukarı ötelenmiş hâlidir: B şirketi her yolculukta 2 daha pahalıdır. @prop:yeq-never-meet uyarınca iki doğru hiç kesişmez, yani iki şirket hiçbir zaman aynı ücreti almaz. Bölüm 5 böyle doğrulara paralel der ve karşıtını ispatlar: hiç kesişmeyen iki doğrunun eğimi aynıdır.
 
-::: example ex:yeq-moves (Bir doğruyu kaydırmak)
-1. $y = 3x - 2$ doğrusunun 5 birim yukarı kaydırılmışı $y = 3x - 2 + 5$, yani $y = 3x + 3$ olur.
-2. $y = 3x - 2$ doğrusunun 2 birim aşağı kaydırılmışı $y = 3x - 4$ olur.
-3. Eğimi $y = -4x + 1$ doğrusununkiyle aynı olan ve $y$-kesişimi 6 olan doğru $y = -4x + 6$'dır. Bu, birinci doğrunun 5 birim yukarı kaydırılmış hâlidir.
+::: example ex:yeq-moves (Bir doğruyu ötelemek)
+1. $y = 3x - 2$ doğrusunun 5 birim yukarı ötelenmişi $y = 3x - 2 + 5$, yani $y = 3x + 3$ olur.
+2. $y = 3x - 2$ doğrusunun 2 birim aşağı ötelenmişi $y = 3x - 4$ olur.
+3. Eğimi $y = -4x + 1$ doğrusununkiyle aynı olan ve $y$-kesişimi 6 olan doğru $y = -4x + 6$'dır. Bu, birinci doğrunun 5 birim yukarı ötelenmiş hâlidir.
 4. $y = 2x + 1$ ve $y = 1 + 2x$ aynı doğrudur. İki denklem yalnızca terimlerin sırasıyla ayrılır, yani $m$ ve $b$ aynıdır.
 :::
 
@@ -70,12 +70,12 @@ Adım 4. İkisinin nerede eşitlendiğini bulun: $15x + 40 = 20x$ denkleminden $
 Bölüm 10 bu türden tarifeleri ayrıntılı karşılaştırır, Bölüm 6, 7 ve 8 ise iki denklemi aynı anda çözer.
 
 ::: pitfall pit:yeq-b-steep (Daha büyük $b$ daha dik demek değildir)
-Mai, $y = 2x + 9$ doğrusunun $y = 2x + 1$ doğrusundan daha dik olduğunu söylüyor, çünkü doğrusu daha yukarıda. Oysa diklik eğimdir ve iki eğim de 2'dir. İkinci doğru, @fig:yeq-same-m içindeki gibi, birinci doğrunun 8 birim aşağı kaydırılmış hâlidir. $b$ sayısı bir doğruyu yukarı ve aşağı kaydırır, diklik yalnızca $m$ ile değişir.
+Mai, $y = 2x + 9$ doğrusunun $y = 2x + 1$ doğrusundan daha dik olduğunu söylüyor, çünkü doğrusu daha yukarıda. Oysa diklik eğimdir ve iki eğim de 2'dir. İkinci doğru, @fig:yeq-same-m içindeki gibi, birinci doğrunun 8 birim aşağı ötelenmiş hâlidir. $b$ sayısı bir doğruyu yukarı ve aşağı öteler, diklik yalnızca $m$ ile değişir.
 :::
 
 ::: check chk:yeq-changing
 1. Şu doğrulardan hangileri düşey eksenin aynı noktasından geçer: $y = 4x - 1$, $y = -1 + x$, $y = x + 1$, $y = -1$?
-2. $y = -2x + 7$ doğrusunun 3 birim aşağı kaydırılmışının denklemini yazın.
+2. $y = -2x + 7$ doğrusunun 3 birim aşağı ötelenmişinin denklemini yazın.
 3. $y = 5x - 3$ ve $y = 5x + 2$ doğruları kesişir mi? Açıklayın.
 4. Bir tesisatçı gelmek için 30, her saat için 25 alıyor. Kuralı yazın ve eğimin ile $y$-kesişiminin ne anlama geldiğini söyleyin.
 :::

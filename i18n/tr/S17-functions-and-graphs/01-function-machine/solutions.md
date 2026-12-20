@@ -24,9 +24,9 @@ reviewed_by: ""
 
 ::: answer chk:dom-graph
 1. $f(1) = -1$, $f(-2) = 5$, $f(0) = -3$ ve $f(-1) = -1$. Demek ki $(1, -1)$, $(-2, 5)$ ve $(-1, -1)$ grafiğin üzerindedir, $(0, 3)$ değildir.
-2. $x = 2$ doğrusu bir grafik değildir: $x = 2$ düşey doğrusu onunla sonsuz sayıda noktada buluşur. $y = 2$ doğrusu, her $x$ için değeri 2 olan fonksiyonun grafiğidir.
-3. Hayır: $x = 3$ doğrusu $y^2 = x + 1$ eğrisiyle $(3, 2)$ ve $(3, -2)$ noktalarında buluşur. Alt yarı testi geçer. O, tanım kümesi $[-1, \infty)$ olan $x \mapsto -\sqrt{x + 1}$ fonksiyonunun grafiğidir.
-4. Bir çözüm. $y = 5$ yatay doğrusu grafikle yalnızca bir kez, $x = 3$ ile $x = 4$ arasında buluşur, çünkü $f(3) = 0$ ve $f(4) = 7.5$.
+2. $x = 2$ doğrusu bir grafik değildir: $x = 2$ düşey doğrusu onunla sonsuz sayıda noktada kesişir. $y = 2$ doğrusu, her $x$ için değeri 2 olan fonksiyonun grafiğidir.
+3. Hayır: $x = 3$ doğrusu $y^2 = x + 1$ eğrisiyle $(3, 2)$ ve $(3, -2)$ noktalarında kesişir. Alt yarı testi geçer. O, tanım kümesi $[-1, \infty)$ olan $x \mapsto -\sqrt{x + 1}$ fonksiyonunun grafiğidir.
+4. Bir çözüm. $y = 5$ yatay doğrusu grafikle yalnızca bir kez, $x = 3$ ile $x = 4$ arasında kesişir, çünkü $f(3) = 0$ ve $f(4) = 7.5$.
 :::
 
 ::: answer chk:dom-domain
@@ -72,7 +72,7 @@ Her $x$ değerini $x^3 - 2x$ içine koyun: $8 - 4 = 4$, $-1 + 2 = 1$, $0$, $-8 +
 :::
 
 ::: solution exr:dom-vlt
-(a) Bir grafiktir. (b) Grafik değildir: $x = -2$ doğrusunun kendisi onunla sonsuz sayıda noktada buluşur. (c) Grafik değildir: $x = 0$ doğrusu onunla $(0, 1)$ ve $(0, -1)$ noktalarında buluşur. (d) Bir grafiktir. (e) Grafik değildir: $x = 0$ doğrusu onunla $(0, 1)$ ve $(0, -1)$ noktalarında buluşur.
+(a) Bir grafiktir. (b) Grafik değildir: $x = -2$ doğrusunun kendisi onunla sonsuz sayıda noktada kesişir. (c) Grafik değildir: $x = 0$ doğrusu onunla $(0, 1)$ ve $(0, -1)$ noktalarında kesişir. (d) Bir grafiktir. (e) Grafik değildir: $x = 0$ doğrusu onunla $(0, 1)$ ve $(0, -1)$ noktalarında kesişir.
 :::
 
 ::: solution exr:dom-substitute
@@ -136,5 +136,5 @@ $x^2 = c$ denkleminin çözümleri $c \ge 0$ için $\pm\sqrt{c}$ olur ve yalnız
 :::
 
 ::: hint exr:dom-dirichlet
-(a) $0$, $1$, $0$, $1$. Her gerçek sayı ya rasyoneldir ya irrasyoneldir, ikisi birden değildir, bu yüzden her girdinin tek bir çıktısı vardır. Görüntü kümesi $\{0, 1\}$ olur. (b) $x$ rasyonelse $x + r$ de rasyoneldir. $x$ irrasyonelse verilen bilgi uyarınca $x + r$ de irrasyoneldir. (c) $D(x)$ ya 0 ya 1'dir ve ikisi de rasyoneldir. (d) Her düşey doğru grafikle yalnızca bir kez buluşur. Her aralıkta grafiğin 0 yüksekliğinde ve 1 yüksekliğinde, istediğimiz kadar birbirine yakın noktaları vardır, bu yüzden kalemle çizilen hiçbir doğru onu gösteremez.
+(a) $0$, $1$, $0$, $1$. Her gerçek sayı ya rasyoneldir ya irrasyoneldir, ikisi birden değildir, bu yüzden her girdinin tek bir çıktısı vardır. Görüntü kümesi $\{0, 1\}$ olur. (b) $x$ rasyonelse $x + r$ de rasyoneldir. $x$ irrasyonelse verilen bilgi uyarınca $x + r$ de irrasyoneldir. (c) $D(x)$ ya 0 ya 1'dir ve ikisi de rasyoneldir. (d) Her düşey doğru grafikle yalnızca bir kez kesişir. Her aralıkta grafiğin 0 yüksekliğinde ve 1 yüksekliğinde, istediğimiz kadar birbirine yakın noktaları vardır, bu yüzden kalemle çizilen hiçbir doğru onu gösteremez.
 :::

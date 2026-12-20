@@ -24,12 +24,12 @@ $(x, y)$ ikilisi, hem birinci denklemi hem de ikinci denklemi doğru yapıyorsa 
 
 Bir sistemi grafikle çözmek için dört adımı izleyin.
 
-1. Her denklemi $y = mx + b$ biçiminde yazın; dikey bir doğru için $x = k$ biçiminde yazın.
+1. Her denklemi $y = mx + b$ biçiminde yazın; düşey bir doğru için $x = k$ biçiminde yazın.
 2. Her doğrunun iki noktasını kullanarak iki doğruyu da kareli kâğıda çizin.
 3. Doğruların kesiştiği noktanın koordinatlarını okuyun.
 4. İkiliyi sistemin her iki denkleminde kontrol edin.
 
-4. adım yöntemin bir parçasıdır, fazladan bir şey değil. Bir çizim hiçbir zaman kesin değildir, bu yüzden noktanın bir çözüm olduğunu yalnızca kontrol kanıtlar.
+4. adım yöntemin bir parçasıdır, fazladan bir şey değil. Bir çizim hiçbir zaman kesin değildir, bu yüzden noktanın bir çözüm olduğunu yalnızca kontrol ispatlar.
 
 ::: example ex:tcs-graph (Grafikle çözülen bir sistem)
 $x + y = 6$, $x - y = 2$ sistemini çözün.
@@ -49,11 +49,11 @@ $-1$ ve 1 eğimleri farklıdır, bu yüzden Bölüm 5'e göre doğrular paralel 
 $y = -x + 6$ ve $y = x - 2$ doğruları $(4, 2)$ noktasında kesişir. $(4, 2)$ ikilisi, $x + y = 6$, $x - y = 2$ sisteminin çözümüdür.
 :::
 
-Dikey bir doğru da aynı biçimde işler. $x = 3$ doğrusu ile $y = 2x - 1$ doğrusu, $x = 3$ ve $y = 2 \times 3 - 1 = 5$ olduğu yerde kesişir. Yani $x = 3$, $y = 2x - 1$ sisteminin çözümü $(3, 5)$'tir.
+Düşey bir doğru da aynı biçimde işler. $x = 3$ doğrusu ile $y = 2x - 1$ doğrusu, $x = 3$ ve $y = 2 \times 3 - 1 = 5$ olduğu yerde kesişir. Yani $x = 3$, $y = 2x - 1$ sisteminin çözümü $(3, 5)$'tir.
 
 ## Grafik yalnızca bir tahmin verdiğinde
 
-Kesişim noktasının koordinatları tam sayı olduğunda grafik noktayı iyi gösterir. Koordinatlar kesir olduğunda nokta ızgaranın çizgileri arasına düşer ve onu yalnızca tahmin edebiliriz.
+Kesişme noktasının koordinatları tam sayı olduğunda grafik noktayı iyi gösterir. Koordinatlar kesir olduğunda nokta ızgaranın çizgileri arasına düşer ve onu yalnızca tahmin edebiliriz.
 
 ::: example ex:tcs-estimate (Örnek olmayan bir durum: okumak çözmek değildir)
 $y = 2x - 1$, $y = -x + 3$ sistemini çözün. @fig:tcs-estimate iki doğruyu gösteriyor. Doğrular $(1, 2)$ yakınında kesişiyor gibi görünür. Ama ikiliyi kontrol edin: $2 \times 1 - 1 = 1$, 2 değil. İkinci denklem sağlanır, çünkü $-1 + 3 = 2$, ama birincisi sağlanmaz. Yani $(1, 2)$ bir çözüm değildir.
@@ -65,10 +65,10 @@ Kesin nokta Bölüm 5'teki ispattan gelir. İki doğru üzerinde de $y$ aynıdı
 $y = 2x - 1$ ve $y = -x + 3$ doğruları, ızgaranın çizgileri arasında kalan $(\tfrac{4}{3}, \tfrac{5}{3})$ noktasında kesişir. Izgaranın en yakın noktası olan $(1, 2)$ birinci doğru üzerinde değildir.
 :::
 
-Demek ki bir grafik kaç çözüm olduğunu gösterir ve her biri için iyi bir tahmin verir. Kesin değerler için Bölüm 7 ve 8'deki cebire ihtiyacımız var. Grafik bundan sonra da yararlı bir kontrol olarak kalır: çizimdeki kesişim noktasından uzak çıkan kesin bir cevapta hata vardır.
+Demek ki bir grafik kaç çözüm olduğunu gösterir ve her biri için iyi bir tahmin verir. Tam değerler için Bölüm 7 ve 8'deki cebire ihtiyacımız var. Grafik bundan sonra da yararlı bir kontrol olarak kalır: çizimdeki kesişme noktasından uzak çıkan kesin bir cevapta hata vardır.
 
 ::: pitfall pit:tcs-read-off (Bir grafikten okunan nokta)
-Bao, $y = 3x - 5$ ve $y = -x + 2$ doğrularını çiziyor ve kesişim noktasını $(2, 1)$ olarak okuyor. Kontrol etmeden bunu cevap olarak yazıyor. Birinci denklem sağlanır, çünkü $6 - 5 = 1$, ama ikinci denklem $-2 + 2 = 0$ verir, 1 değil. Kesin nokta $(\tfrac{7}{4}, \tfrac{1}{4})$'dir. Bir grafikten okunan her ikiliyi iki denklemde de yerine koyun. Bir kontrol tutmazsa ikili yalnızca bir tahmindir.
+Bao, $y = 3x - 5$ ve $y = -x + 2$ doğrularını çiziyor ve kesişme noktasını $(2, 1)$ olarak okuyor. Kontrol etmeden bunu cevap olarak yazıyor. Birinci denklem sağlanır, çünkü $6 - 5 = 1$, ama ikinci denklem $-2 + 2 = 0$ verir, 1 değil. Kesin nokta $(\tfrac{7}{4}, \tfrac{1}{4})$'dir. Bir grafikten okunan her ikiliyi iki denklemde de yerine koyun. Bir kontrol tutmazsa ikili yalnızca bir tahmindir.
 :::
 
 ::: check chk:tcs-graph

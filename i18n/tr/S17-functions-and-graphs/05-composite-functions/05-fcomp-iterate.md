@@ -33,7 +33,7 @@ $f$'nin tanım kümesindeki bir $p$ sayısı, $f(p) = p$ olduğunda $f$'nin bir 
 $f$'nin **sabit nokta**ları, makinenin değiştirmediği girdilerdir. $p$ bir sabit noktaysa $f^2(p) = f(f(p)) = f(p) = p$ olur ve aynı biçimde her $n$ için $f^n(p) = p$ olur. Yani bir sabit noktadan başlayan yinelemeler orada kalır.
 
 ::: proposition prop:fcomp-fixed-graph (Grafikte sabit noktalar)
-Bir $p$ sayısı, ancak ve ancak $(p, p)$ noktası $f$'nin grafiği üzerindeyse $f$'nin sabit noktasıdır. Yani $f$'nin sabit noktaları, $f$'nin grafiğinin $y = x$ doğrusuyla buluştuğu noktaların birinci koordinatlarıdır.
+Bir $p$ sayısı, ancak ve ancak $(p, p)$ noktası $f$'nin grafiği üzerindeyse $f$'nin sabit noktasıdır. Yani $f$'nin sabit noktaları, $f$'nin grafiğinin $y = x$ doğrusuyla kesiştiği noktaların birinci koordinatlarıdır.
 :::
 
 ::: proof

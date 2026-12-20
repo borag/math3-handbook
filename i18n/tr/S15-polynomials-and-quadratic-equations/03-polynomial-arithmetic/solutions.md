@@ -132,7 +132,7 @@ $\left(x^2 + 3\right)\left(x^2 + 7\right) = x^4 + 10x^2 + 21$. Eldeleri aktarır
 :::
 
 ::: solution exr:poly-check
-(a) $x = 1$ ($4 \cdot 7 = 28$) ve $x = -1$ ($2 \cdot 13 = 26$) için yapılan kontroller tutar. Açılım doğrudur: tablo $x^3 - 3x^2 + 9x + 3x^2 - 9x + 27 = x^3 + 27$ verir.
+(a) $x = 1$ ($4 \cdot 7 = 28$) ve $x = -1$ ($2 \cdot 13 = 26$) için yapılan kontroller tutar. Açılım doğrudur: ızgara $x^3 - 3x^2 + 9x + 3x^2 - 9x + 27 = x^3 + 27$ verir.
 
 (b) $x = 1$ için: $1$ ve $3$. Yani yanlıştır. Doğru çarpım $4x^2 - 4x + 1$'dir.
 

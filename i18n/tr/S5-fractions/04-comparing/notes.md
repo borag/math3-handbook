@@ -20,4 +20,4 @@ Bölüm 3'te $\frac{2}{3}$ ve $\frac{4}{6}$ gibi aynı miktarı gösteren kesirl
 
 ## Çocukla birlikte okuyan yetişkin için
 
-İki kesrin karşılaştırılmasının neden bir ortak paydaya çıktığı ve “içler dışlar çarpımı” sınamasının ($a \times d < b \times c$ olduğunda $\frac{a}{b} < \frac{c}{d}$) neden işe yaradığı [@wu2011] kitabının 2. kısmında anlatılır. Bu bölümdeki hızlı yollar (aynı pay, yarım, eksik parça) ve bunlar için dersler [@vandewalle2019] kitabında Bölüm 15'tedir. Kısa alıştırma için kart oyunları [@clements2014] kitabındadır.
+İki kesrin karşılaştırılmasının neden bir ortak paydaya çıktığı ve “içler dışlar çarpımı” sınamasının ($a \times d < b \times c$ olduğunda $\frac{a}{b} < \frac{c}{d}$) neden işe yaradığı [@wu2011] kitabında Kısım 2'de anlatılır. Bu bölümdeki hızlı yollar (aynı pay, yarım, eksik parça) ve bunlar için dersler [@vandewalle2019] kitabında Bölüm 15'tedir. Kısa alıştırma için kart oyunları [@clements2014] kitabındadır.

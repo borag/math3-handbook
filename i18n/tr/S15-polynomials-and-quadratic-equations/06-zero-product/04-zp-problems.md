@@ -72,7 +72,7 @@ Demek ki $t = 1$ ya da $t = 3$ (@fig:zp-throw). İki kök de soruyu cevaplar: to
 Topun $h = 20t - 5t^2$ yüksekliği. $t = 1$ ve $t = 3$ anlarında 15 m'dir, en yüksek noktaya $t = 2$ anında çıkar ve $t = 4$ anında ele geri döner.
 :::
 
-@fig:zp-throw iki soruyu gösteriyor. $h = 15$ doğrusu eğriyle iki kez buluşur. Eğrinin tepesi, 1 ile 3'ün tam ortasındaki $t = 2$ anındadır. Bu bir rastlantı değildir: @eq:zp-sum-of-roots gereğince iki kökün toplamı $-\frac{b}{a} = 4$'tür ve Bölüm 9, tepenin her zaman bu iki kökün tam ortasında olduğunu gösterir.
+@fig:zp-throw iki soruyu gösteriyor. $h = 15$ doğrusu eğriyle iki kez kesişir. Eğrinin tepesi, 1 ile 3'ün tam ortasındaki $t = 2$ anındadır. Bu bir rastlantı değildir: @eq:zp-sum-of-roots gereğince iki kökün toplamı $-\frac{b}{a} = 4$'tür ve Bölüm 9, tepenin her zaman bu iki kökün tam ortasında olduğunu gösterir.
 
 ::: pitfall pit:zp-forget-problem (Probleme dönün)
 Denklemin kökleri henüz cevap değildir. Her kök için sorun: bu kök probleme uyuyor mu? Uzunluklar ve süreler pozitiftir, bir yol da tarlasından geniş olamaz. Sonra cevabı birimiyle birlikte sözcüklerle yazın.

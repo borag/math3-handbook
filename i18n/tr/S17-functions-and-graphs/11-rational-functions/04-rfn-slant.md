@@ -28,12 +28,12 @@ $$ f(x) - (mx + c) = \frac{r(x)}{q(x)}, $$
 ve $\frac rq$ basit cebirsel kesirdir. @prop:pdiv-proper-small gereği, $|x| \ge M_0$ için $\left|\frac{r(x)}{q(x)}\right| \le \frac{C}{|x|}$ olacak şekilde pozitif $C$ ve $M_0$ sayıları vardır. $\varepsilon > 0$ verildiğinde, $M_0$ ile $\frac{C}{\varepsilon}$ sayılarından büyüğü her iki uçta da $M$ olarak işe yarar.
 :::
 
-Yatay asimptotlarda olduğu gibi, $\frac{r(x)}{q(x)}$ farkının işareti grafiğin doğrunun hangi yanında kaldığını söyler. $r$ polinomunun kökleri de grafiğin doğruyla nerede buluştuğunu söyler. @prop:rfn-side ispatı değişmeden geçerlidir.
+Yatay asimptotlarda olduğu gibi, $\frac{r(x)}{q(x)}$ farkının işareti grafiğin doğrunun hangi yanında kaldığını söyler. $r$ polinomunun kökleri de grafiğin doğruyla nerede kesiştiğini söyler. @prop:rfn-side ispatı değişmeden geçerlidir.
 
 ::: example ex:rfn-slant-find (Uzun bölmeyle asimptotlar)
 $f(x) = \frac{x^2 + 1}{x - 1}$ olsun. Bölme $x^2 + 1 = (x - 1)(x + 1) + 2$ verir, yani
 $$ f(x) = x + 1 + \frac{2}{x - 1}. $$
-Pay 1'de 2 olduğu için $x = 1$ doğrusu düşey asimptottur. $y = x + 1$ doğrusu eğik asimptottur. $\frac{2}{x - 1}$ farkı $x > 1$ için pozitif, $x < 1$ için negatiftir. Bu yüzden grafik 1'in sağında eğik doğrunun üstünde, solunda altında kalır. Kalan 2 hiçbir zaman 0 olmadığı için grafik doğruyla hiç buluşmaz (@fig:rfn-slant).
+Pay 1'de 2 olduğu için $x = 1$ doğrusu düşey asimptottur. $y = x + 1$ doğrusu eğik asimptottur. $\frac{2}{x - 1}$ farkı $x > 1$ için pozitif, $x < 1$ için negatiftir. Bu yüzden grafik 1'in sağında eğik doğrunun üstünde, solunda altında kalır. Kalan 2 hiçbir zaman 0 olmadığı için grafik doğruyla hiç kesişmez (@fig:rfn-slant).
 :::
 
 ::: figure fig:rfn-slant {fig=s17-rfn-slant width=1}

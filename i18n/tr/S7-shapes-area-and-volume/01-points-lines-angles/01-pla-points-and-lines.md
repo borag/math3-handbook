@@ -38,7 +38,7 @@ AB doğru parçası ile BA doğru parçası aynı yoldur. Ama EF ışını ile F
 
 ## İki nokta, bir doğru
 
-Bir sayfada iki nokta işaretleyin ve bunlardan geçen bir doğru çizin. Şimdi aynı iki noktadan geçen ikinci bir doğru çizmeyi deneyin. Çizemezsiniz: o, birincinin üzerine biner. İki noktadan tam olarak bir doğru geçer.
+Bir sayfada iki nokta işaretleyin ve bunlardan geçen bir doğru çizin. Şimdi aynı iki noktadan geçen ikinci bir doğru çizmeyi deneyin. Çizemezsiniz: o, birincinin üzerine biner. İki noktadan tek bir doğru geçer.
 
 Bu yüzden bir usta, düz bir duvarı işaretlemek için yalnızca iki kazığa ve gergin bir ipe ihtiyaç duyar.
 

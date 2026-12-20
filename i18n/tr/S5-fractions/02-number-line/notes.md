@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: note {for=history}
-Bir saatte neden 100 değil de 60 dakika var? Yaklaşık 4000 yıl önce Babil'de insanlar altmışlık sistemle sayardı. Altmışın birçok eşit parçası vardır: yarısı, üçte biri, dörtte biri, beşte biri, altıda biri, onda biri ve on ikide biri, hepsi tam sayıda dakikadır. Bir saatin dakikaları ve bir dakikanın saniyeleri için bugün de onların altmışlık sistemini kullanıyoruz [@ifrah2000].
+Bir saatte neden 100 değil de 60 dakika var? Yaklaşık 4000 yıl önce Babil'de insanlar altmışlık sistemle sayardı. Altmışın birçok eşit parçası vardır: yarısı, üçte biri, dörtte biri, beşte biri, altıda biri, onda biri ve on ikide biri, hepsi tam dakika eder. Bir saatin dakikaları ve bir dakikanın saniyeleri için bugün de onların altmışlık sistemini kullanıyoruz [@ifrah2000].
 :::
 
 ## Buradan nereye
@@ -20,4 +20,4 @@ Bölüm 3'te, doğru üzerindeki tek bir noktanın birçok kesir adı olabilece�
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Birçok çocuk bir kesri yalnızca bir pizzanın parçası olarak görür. Sayı doğrusu, kesrin bir sayı olduğunu ve doğal sayıların arasında bir yeri bulunduğunu gösterir. Kesri doğru üzerinde bir nokta olarak ele alan, yetişkinler için açık bir anlatım [@wu2011] kaynağının 2. kısmıdır. İlk kesir derslerinden itibaren sayı doğrusunu isteyen bir öğretmen kılavuzu [@siegler2010] kaynağıdır. Cetvel, şerit ve çamaşır ipiyle yapılacak derslere ilişkin fikirler [@vandewalle2019] kaynağında Bölüm 15'tedir.
+Birçok çocuk bir kesri yalnızca bir pizzanın parçası olarak görür. Sayı doğrusu, kesrin bir sayı olduğunu ve doğal sayıların arasında bir yeri bulunduğunu gösterir. Kesri doğru üzerinde bir nokta olarak ele alan, yetişkinler için açık bir anlatım [@wu2011] kaynağında Kısım 2'dedir. İlk kesir derslerinden itibaren sayı doğrusunu isteyen bir öğretmen kılavuzu [@siegler2010] kaynağıdır. Cetvel, şerit ve çamaşır ipiyle yapılacak derslere ilişkin fikirler [@vandewalle2019] kaynağında Bölüm 15'tedir.

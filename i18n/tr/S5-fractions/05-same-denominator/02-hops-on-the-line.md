@@ -15,7 +15,7 @@ Toplamayı sayı doğrusunda da yapabiliriz. 0 ile 1 arasındaki doğruyu 7 eşi
 Sıçramalar $\frac{5}{7}$'te biter. Yani yine
 $$\frac{2}{7} + \frac{3}{7} = \frac{5}{7}.$$
 
-Her sıçramanın uzunluğu aynıdır: $\frac{1}{7}$. Yedide birleri toplamak, aynı uzunlukta daha fazla sıçrama yapmak demektir. Sıçramaları sayarız ve bir sıçramanın uzunluğu $\frac{1}{7}$ olarak kalır. Bu, @sec:joining-parts içindeki nedenin aynısıdır, yalnızca yeni bir resimle.
+Her sıçramanın uzunluğu aynıdır: $\frac{1}{7}$. Yedide birleri toplamak, aynı uzunlukta daha fazla sıçrama yapmak demektir. Sıçramaları sayarız ve bir sıçramanın uzunluğu $\frac{1}{7}$ olarak kalır. Bu, @sec:joining-parts kısmındaki nedenin aynısıdır, yalnızca yeni bir resimle.
 
 ## İleriye doğru sayın
 

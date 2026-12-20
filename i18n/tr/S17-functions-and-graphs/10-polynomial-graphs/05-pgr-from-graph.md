@@ -58,7 +58,7 @@ $$ x^3 - 25x^2 + 150x - 250 = (x - 5)(x^2 - 20x + 50). $$
 :::
 
 ::: figure fig:pgr-box {fig=s17-pgr-box width=0.7}
-$0 \le x \le 10$ için $V(x) = 4x(15 - x)(10 - x)$ grafiği ve noktalı $V = 1000$ doğrusu. İkisi $x = 10 - 5\sqrt2 \approx 2.93$ ve $x = 5$ noktalarında buluşur. Bu iki kesim arasında kutu bir litreden fazla alır.
+$0 \le x \le 10$ için $V(x) = 4x(15 - x)(10 - x)$ grafiği ve noktalı $V = 1000$ doğrusu. İkisi $x = 10 - 5\sqrt2 \approx 2.93$ ve $x = 5$ noktalarında kesişir. Bu iki kesim arasında kutu bir litreden fazla alır.
 :::
 
 $V(x) - 1000 = 4(x - 5)(x^2 - 20x + 50)$ ifadesinin işaret tablosu bize daha fazlasını söyler. Kökler $10 - 5\sqrt2$, 5 ve $10 + 5\sqrt2$'dir, hepsi basittir ve baş katsayı pozitiftir. Sağdan başlayınca işaretler $+$, $-$, $+$, $-$ olur. Böylece $(0, 10)$ aralığında kutu, ancak ve ancak $10 - 5\sqrt2 < x < 5$ ise bir litreden fazla alır. En büyük hacim bu aralığın bir yerindedir. Grafik, $x = 3.9$ civarında $V \approx 1056$ olan bir tepe gösteriyor. N1 bu tepenin tam yerini türevle bulur.

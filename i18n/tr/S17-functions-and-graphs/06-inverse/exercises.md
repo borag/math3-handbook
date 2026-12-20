@@ -72,7 +72,7 @@ $f(x) = x^3 + 3x$ olsun.
 
 (b) $f^{-1}(4)$, $f^{-1}(14)$ ve $f^{-1}(-36)$ değerlerini bulun.
 
-(c) $f$ ve $f^{-1}$ fonksiyonlarının grafiklerinin buluştuğu bütün noktaları bulun.
+(c) $f$ ve $f^{-1}$ fonksiyonlarının grafiklerinin kesiştiği bütün noktaları bulun.
 :::
 
 ::: exercise exr:finv-compose {level=2}
@@ -90,9 +90,9 @@ $f(x) = 2x + 1$ ve $g(x) = x^3$ olsun.
 :::
 
 ::: exercise exr:finv-meet {level=2}
-(a) $x \ge 0$ için $y = x^2$ grafiğinin, kendi tersinin grafiğiyle buluştuğu noktaları bulun.
+(a) $x \ge 0$ için $y = x^2$ grafiğinin, kendi tersinin grafiğiyle kesiştiği noktaları bulun.
 
-(b) $x \ge 0$ için $y = x^2 + 1$ grafiğinin, kendi tersinin grafiğiyle buluşmadığını gösterin. İki grafiği de çizin.
+(b) $x \ge 0$ için $y = x^2 + 1$ grafiğinin, kendi tersinin grafiğiyle kesişmediğini gösterin. İki grafiği de çizin.
 :::
 
 ::: exercise exr:finv-moved {level=2}

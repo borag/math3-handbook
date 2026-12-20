@@ -26,7 +26,7 @@ Mai'nin tablosunda (limon, bardak su) ikilileri $(2, 5)$, $(4, 10)$, $(6, 15)$ v
 $y \div x$ değerleri $5 \div 2 = 2.5$, $10 \div 4 = 2.5$, $15 \div 6 = 2.5$ ve $25 \div 10 = 2.5$'tir. Hepsi eşittir, yani evet. Her limon için 2.5 bardak su vardır.
 :::
 
-## Bir karşı örnek
+## Örnek olmayan bir durum
 
 Leo 5 yaşında, ağabeyi Ben 8 yaşında. Leo 10 yaşında olunca Ben 13 yaşında olur. Leo 20 yaşında olunca Ben 23 yaşında olur. İki yaş da artıyor. Orantılılar mı? @fig:prp-not-table içindeki resim bunu kontrol ediyor.
 

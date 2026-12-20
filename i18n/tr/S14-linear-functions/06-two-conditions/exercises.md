@@ -113,6 +113,6 @@ Bir sistemde $x$ ve $y$ cinsinden üç denklem olabilir.
 ## Konuşalım
 
 - Bir ikilinin bir sistemin çözümü olup olmadığını nasıl kontrol edeceğinizi bir arkadaşınıza öğretin. Mai'nin madenî paralarını kullanın ve $(1, 6)$ ikilisinin neden çözüm olmadığını gösterin.
-- Bir grafik iki doğrunun kesişim noktasını gösterir, ama bazen yalnızca bir tahmin olarak. Grafik ne zaman yeterlidir, ne zaman hesap yapmanız gerekir?
+- Bir grafik iki doğrunun kesişme noktasını gösterir, ama bazen yalnızca bir tahmin olarak. Grafik ne zaman yeterlidir, ne zaman hesap yapmanız gerekir?
 - İki doğru neden tam olarak iki noktada kesişemez? Önce bir çizimle, sonra Bölüm 4'teki teoremle açıklayın.
 - Küçük proje: Kısım 3'teki teoremin her durumu için bir tane olmak üzere kendi üç hikâyenizi yazın. Bunları bir arkadaşınıza çözmesi için verin ve hangi hikâyenin cevabı olmadığını, nedenini sorun.

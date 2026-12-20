@@ -17,7 +17,7 @@ reviewed_by: ""
 1. $-\tfrac{1}{5}$, $\tfrac{7}{2}$, $-4$ ve 1.
 2. Burada $u = 3$ ve $v = 1$'dir, bu yüzden nokta $(1 - 1, 2 + 3) = (0, 5)$ noktasına gider.
 3. $\tfrac{2}{3}$'nin çarpmaya göre tersinin ters işaretlisi $-\tfrac{3}{2}$'tür. $y = -\tfrac{3}{2}x + 5$ doğrusu diktir, $y = -\tfrac{3}{2}x + 2$ olan $3x + 2y = 4$ doğrusu da diktir. Diğer ikisi dik değildir.
-4. $x = -1$ doğrusu dikeydir ve eğimi yoktur, bu yüzden çarpım da yoktur. Doğrular yine de diktir: biri yataydır, öbürü dikeydir.
+4. $x = -1$ doğrusu düşeydir ve eğimi yoktur, bu yüzden çarpım da yoktur. Doğrular yine de diktir: biri yataydır, öbürü düşeydir.
 :::
 
 ::: answer chk:ppl-through
@@ -43,7 +43,7 @@ $-\tfrac{1}{4}$, 3, $-\tfrac{2}{5}$, $\tfrac{1}{7}$ ve $-1$.
 2. Dik: $2 \times (-\tfrac{1}{2}) = -1$.
 3. İkisi de değil: eğimler farklı ve $4 \times (-4) = -16$.
 4. İkisi de değil: eğimler farklı ve $\tfrac{2}{3} \times \tfrac{3}{2} = 1$.
-5. Dik: biri yatay, öbürü dikey.
+5. Dik: biri yatay, öbürü düşey.
 :::
 
 ::: solution exr:ppl-write-par
@@ -55,7 +55,7 @@ $-\tfrac{1}{4}$, 3, $-\tfrac{2}{5}$, $\tfrac{1}{7}$ ve $-1$.
 ::: solution exr:ppl-write-perp
 1. Eğim $-\tfrac{1}{3}$'dir: $y - 2 = -\tfrac{1}{3}(x - 3)$, yani $y = -\tfrac{1}{3}x + 3$.
 2. Eğim 2'dir: $y = 2x$.
-3. Verilen doğru yataydır, bu yüzden dik doğru dikeydir: $x = 5$.
+3. Verilen doğru yataydır, bu yüzden dik doğru düşeydir: $x = 5$.
 :::
 
 ::: solution exr:ppl-turn
@@ -75,7 +75,7 @@ Orijin etrafında $(u, v)$ noktası $(-v, u)$ noktasına gider. Bu yüzden $(3, 
 
 ::: solution exr:ppl-find-k
 1. $k = 5$ için paralel, $k = -\tfrac{1}{5}$ için diktir.
-2. $k = 0$ için doğru $x = \tfrac{3}{2}$'tür, dikeydir ve $y = x$ doğrusuna dik değildir. $k \neq 0$ için doğru $y = -\tfrac{2}{k}x + \tfrac{3}{k}$'dir ve eğimi $-\tfrac{2}{k}$'dir. $-\tfrac{2}{k} \times 1 = -1$ olduğunda, yani $k = 2$ için $y = x$ doğrusuna diktir.
+2. $k = 0$ için doğru $x = \tfrac{3}{2}$'tür, düşeydir ve $y = x$ doğrusuna dik değildir. $k \neq 0$ için doğru $y = -\tfrac{2}{k}x + \tfrac{3}{k}$'dir ve eğimi $-\tfrac{2}{k}$'dir. $-\tfrac{2}{k} \times 1 = -1$ olduğunda, yani $k = 2$ için $y = x$ doğrusuna diktir.
 :::
 
 ::: solution exr:ppl-meet
@@ -87,7 +87,7 @@ Orijin etrafında $(u, v)$ noktası $(-v, u)$ noktasına gider. Bu yüzden $(3, 
 ::: solution exr:ppl-streets
 1. Eğimler $\tfrac{1}{2}$ ve $-2$'dir ve $\tfrac{1}{2} \times (-2) = -1$.
 2. $-2x + 6 = \tfrac{1}{2}x + 1$ denkleminden $\tfrac{5}{2}x = 5$, yani $x = 2$ bulunur ve nokta $(2, 2)$'dir. $-2x + 6 = \tfrac{1}{2}x - 4$ denkleminden $\tfrac{5}{2}x = 10$, yani $x = 4$ bulunur ve nokta $(4, -2)$'dir.
-3. Yatay değişim 2, dikey değişim $-4$'tür, bu yüzden uzunluk $\sqrt{2^{2} + 4^{2}} = \sqrt{20}$ birimdir. Her birim 20 m ise bu $\sqrt{20} \times 20 = \sqrt{8000}$ m eder. $89^{2} = 7921$ ve $90^{2} = 8100$ olduğundan sokağın uzunluğu 89 m ile 90 m arasındadır.
+3. Yatay değişim 2, düşey değişim $-4$'tür, bu yüzden uzunluk $\sqrt{2^{2} + 4^{2}} = \sqrt{20}$ birimdir. Her birim 20 m ise bu $\sqrt{20} \times 20 = \sqrt{8000}$ m eder. $89^{2} = 7921$ ve $90^{2} = 8100$ olduğundan sokağın uzunluğu 89 m ile 90 m arasındadır.
 :::
 
 ::: solution exr:ppl-bisector-ex
@@ -115,19 +115,19 @@ Eğimlerin çarpımı $4 \times (-4) = -16$'dır, $-1$ değildir. Lan eğimin i�
 :::
 
 ::: solution exr:ppl-altitude
-1. $AB$ kenarı yatay eksen üzerindedir. Bu yüzden $C$'den inen yükseklik dikey $x = 2$ doğrusudur.
+1. $AB$ kenarı yatay eksen üzerindedir. Bu yüzden $C$'den inen yükseklik düşey $x = 2$ doğrusudur.
 2. $BC$'nin eğimi $\frac{4 - 0}{2 - 6} = -1$'dir. $A$'dan inen yüksekliğin eğimi 1'dir ve orijinden geçer, yani $y = x$'tir.
 3. $x = 2$ için $y = x$ doğrusunda $y = 2$'dir. Yükseklikler $(2, 2)$ noktasında kesişir.
 :::
 
 ::: hint exr:ppl-two-perps
-$L$'ye dik bir doğrunun eğimi nedir? Böyle bir doğru dikey olabilir mi?
+$L$'ye dik bir doğrunun eğimi nedir? Böyle bir doğru düşey olabilir mi?
 :::
 
 ::: solution exr:ppl-two-perps
-1. $L$ doğrusu yatay değildir, çünkü $m \neq 0$. S12'deki dikmenin tekliğine göre dikey bir doğru yalnızca yatay doğrulara diktir. Bu yüzden $L$'ye dik bir doğru dikey değildir ve $m \times m' = -1$ olan bir $m'$ eğimine sahiptir, yani $m' = -\tfrac{1}{m}$. $L$'ye dik iki farklı doğrunun ikisinin de eğimi $-\tfrac{1}{m}$'dir, bu yüzden @thm:ppl-parallel gereği paraleldirler.
+1. $L$ doğrusu yatay değildir, çünkü $m \neq 0$. S12'deki dikmenin tekliğine göre düşey bir doğru yalnızca yatay doğrulara diktir. Bu yüzden $L$'ye dik bir doğru düşey değildir ve $m \times m' = -1$ olan bir $m'$ eğimine sahiptir, yani $m' = -\tfrac{1}{m}$. $L$'ye dik iki farklı doğrunun ikisinin de eğimi $-\tfrac{1}{m}$'dir, bu yüzden @thm:ppl-parallel gereği paraleldirler.
 2. @thm:ppl-parallel gereği $K$ doğrusunun eğimi $m$'dir. $L$'ye dik bir doğrunun eğimi, 1. soruda olduğu gibi $-\tfrac{1}{m}$'dir. $K$'nin eğimiyle çarpımı $m \times (-\tfrac{1}{m}) = -1$'dir. Bu yüzden @thm:ppl-perp gereği $K$'ye diktir.
-3. $L$ yatay olduğunda $L$'ye dik doğrular dikey doğrulardır. İki farklı dikey doğru da paraleldir, bu yüzden sonuç yine geçerlidir.
+3. $L$ yatay olduğunda $L$'ye dik doğrular düşey doğrulardır. İki farklı düşey doğru da paraleldir, bu yüzden sonuç yine geçerlidir.
 :::
 
 ::: hint exr:ppl-rhombus
@@ -135,7 +135,7 @@ $L$'ye dik bir doğrunun eğimi nedir? Böyle bir doğru dikey olabilir mi?
 :::
 
 ::: solution exr:ppl-rhombus
-1. $OB$'nin eğimi $\frac{q + s}{p + r}$, $AC$'nin eğimi $\frac{s - q}{r - p}$'dir. Paydalar 0 değildir, çünkü hiçbir köşegen dikey değildir. Çarpım şudur:
+1. $OB$'nin eğimi $\frac{q + s}{p + r}$, $AC$'nin eğimi $\frac{s - q}{r - p}$'dir. Paydalar 0 değildir, çünkü hiçbir köşegen düşey değildir. Çarpım şudur:
 $$\frac{(q + s)(s - q)}{(p + r)(r - p)} = \frac{s^{2} - q^{2}}{r^{2} - p^{2}}.$$
 $p^{2} + q^{2} = r^{2} + s^{2}$ eşitliğinden $s^{2} - q^{2} = p^{2} - r^{2} = -(r^{2} - p^{2})$ bulunur. Bu yüzden çarpım $-1$'dir ve köşegenler @thm:ppl-perp gereği diktir.
 2. Burada $p = 3$, $q = 4$, $r = 5$ ve $s = 0$'dır ve $3^{2} + 4^{2} = 25 = 5^{2} + 0^{2}$. $OB$'nin eğimi $\frac{4}{8} = \tfrac{1}{2}$, $AC$'nin eğimi $\frac{0 - 4}{5 - 3} = -2$'dir. Çarpım $-1$'dir.

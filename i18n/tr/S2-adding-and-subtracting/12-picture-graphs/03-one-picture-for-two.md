@@ -12,7 +12,7 @@ reviewed_by: ""
 2B sınıfındaki çocuklar okula nasıl geliyor? Bir yüz 2 çocuğu, yarım yüz 1 çocuğu gösterir.
 :::
 
-Bir satırı okumak için @sec:skip-count içindeki gibi ikişer sayın. Otobüs satırında 6 yüz var: 2, 4, 6, 8, 10, 12. Yani 12 çocuk otobüsle geliyor. Bisiklet satırında 2 yüz ve bir yarım yüz var. İki yüz 4 çocuktur, yarım yüz de 1 çocuk daha ekler. Yani 5 çocuk bisikletle geliyor.
+Bir satırı okumak için @sec:skip-count kısmındaki gibi ikişer sayın. Otobüs satırında 6 yüz var: 2, 4, 6, 8, 10, 12. Yani 12 çocuk otobüsle geliyor. Bisiklet satırında 2 yüz ve bir yarım yüz var. İki yüz 4 çocuktur, yarım yüz de 1 çocuk daha ekler. Yani 5 çocuk bisikletle geliyor.
 
 ::: proposition prop:pic-count-twos (İkişer sayın)
 Bir resim 2'yi gösteriyorsa, bir satırdaki tam resimleri ikişer sayın. Satır yarım bir resimle bitiyorsa 1 daha ekleyin.

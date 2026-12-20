@@ -169,4 +169,4 @@ Sayı doğrusunda $a$, $b$ ve $c$ gibi üç sayı alın.
 - Leo şöyle diyor: “Çıkarma bir sayıyı her zaman küçültür.” Bu ne zaman doğruydu ve artık neden doğru değil?
 - Bazı insanlar “iki eksi bir artı eder” kuralını öğrenir. Bu kural ne zaman doğru cevabı verir ve ne zaman hataya yol açar? $5 - (-3)$ ve $-3 - 5$ örneklerini kullanın.
 - Bir arkadaşınıza $5 - (-3) = 8$ olduğunun nedenini öğretin. @fig:isb-opening içindeki termometreyi, @fig:isb-take-negative içindeki pulları ya da borçlarla ilgili bir hikâyeyi kullanın.
-- Küçük proje: Bir hafta boyunca, soğuk bir kasabanın her günkü en düşük ve en yüksek sıcaklığını bir hava durumu raporundan not edin. Her günün açıklığını ve her günden ertesi güne olan değişimi bulun. Açıklıkları, termometredeki gibi, dikey bir sayı doğrusu üzerinde doğru parçaları olarak çizin.
+- Küçük proje: Bir hafta boyunca, soğuk bir kasabanın her günkü en düşük ve en yüksek sıcaklığını bir hava durumu raporundan not edin. Her günün açıklığını ve her günden ertesi güne olan değişimi bulun. Açıklıkları, termometredeki gibi, düşey bir sayı doğrusu üzerinde doğru parçaları olarak çizin.

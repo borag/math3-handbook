@@ -35,7 +35,7 @@ $$\frac{a}{b} \times \frac{b}{a} = 1, \qquad 1 \div \frac{a}{b} = \frac{b}{a}.$$
 Bölüm 9'daki kurala göre $\frac{a}{b} \times \frac{b}{a} = \frac{a \times b}{b \times a}$ olur. Pay ve payda aynı sayıdır, bu yüzden kesir 1'dir. İkinci kısım için @fig:fdiv-reciprocal içindeki resme yeniden bakın. Bir bütün, her biri $\frac{1}{b}$ büyüklüğünde $b$ parçadır ve $\frac{a}{b}$ uzunluğundaki bir sıçrama bu parçalardan $a$ tanedir. Demek ki 1'in içinde $b \div a = \frac{b}{a}$ sıçrama vardır.
 :::
 
-Bir sayının çarpmaya göre tersi şu soruyu yanıtlar: “Bu sayıdan 1'in içine kaç tane sığar?” 1'in içine iki tane yarım sığar ve $\frac{1}{2}$ sayısının çarpmaya göre tersi 2'dir. 1'in içine $\frac{4}{3}$ tane $\frac{3}{4}$ sığar ve $\frac{3}{4}$ sayısının çarpmaya göre tersi $\frac{4}{3}$'tür.
+Bir sayının çarpmaya göre tersi şu soruyu cevaplar: “Bu sayıdan 1'in içine kaç tane sığar?” 1'in içine iki tane yarım sığar ve $\frac{1}{2}$ sayısının çarpmaya göre tersi 2'dir. 1'in içine $\frac{4}{3}$ tane $\frac{3}{4}$ sığar ve $\frac{3}{4}$ sayısının çarpmaya göre tersi $\frac{4}{3}$'tür.
 
 ::: example ex:fdiv-check-reciprocal (Bir çarpmaya göre tersi kontrol edin)
 $\frac{5}{2}$, $\frac{2}{5}$ sayısının çarpmaya göre tersi midir? Çarpın: $\frac{2}{5} \times \frac{5}{2} = \frac{10}{10} = 1$. Evet, öyledir.

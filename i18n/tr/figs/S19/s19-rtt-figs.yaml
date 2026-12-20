@@ -1,0 +1,12 @@
+# The labels of figs/S19/s19-rtt-figs.py in Turkish.
+'wall': 'duvar'
+'ground': 'zemin'
+'opposite $a$': 'karşı $a$'
+'adjacent $b$': 'komşu $b$'
+'(a)~seen from $A$': '(a)~$A$''dan bakış'
+'adjacent $a$': 'komşu $a$'
+'opposite $b$': 'karşı $b$'
+'(b)~seen from $B$': '(b)~$B$''den bakış'
+'(a)~hypotenuse 1': '(a)~hipotenüs 1'
+'(b)~hypotenuse $c$': '(b)~hipotenüs $c$'
+'(b)~the sine grows, the cosine falls': '(b)~sinüs artar, kosinüs azalır'

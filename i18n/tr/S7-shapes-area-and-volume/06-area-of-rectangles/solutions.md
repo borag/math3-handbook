@@ -56,7 +56,7 @@ Bir posta pulu: milimetrekare ya da santimetrekare. Bir sınıfın zemini: metre
 :::
 
 ::: solution exr:arect-practice-shapes
-A: üstteki yatay parça $8 \times 2 = 16\ \text{cm}^2$'dir. Dikey parça $6 - 2 = 4$ cm yüksekliğinde ve 2 cm genişliğindedir, yani $8\ \text{cm}^2$'dir. T harfi $16 + 8 = 24\ \text{cm}^2$'dir. B: $9 \times 6 - 3 \times 2 = 54 - 6 = 48\ \text{cm}^2$. C: şekli yatay olarak üç dikdörtgene bölün: $6 \times 2 + 4 \times 2 + 2 \times 2 = 12 + 8 + 4 = 24\ \text{cm}^2$.
+A: üstteki yatay parça $8 \times 2 = 16\ \text{cm}^2$'dir. Düşey parça $6 - 2 = 4$ cm yüksekliğinde ve 2 cm genişliğindedir, yani $8\ \text{cm}^2$'dir. T harfi $16 + 8 = 24\ \text{cm}^2$'dir. B: $9 \times 6 - 3 \times 2 = 54 - 6 = 48\ \text{cm}^2$. C: şekli yatay olarak üç dikdörtgene bölün: $6 \times 2 + 4 \times 2 + 2 \times 2 = 12 + 8 + 4 = 24\ \text{cm}^2$.
 :::
 
 ::: solution exr:arect-tiles

@@ -73,9 +73,9 @@ $4x(x - 3) = 0$ denkleminden 0 ve 3 çıkar. $5x(x + 3) = 0$ denkleminden 0 ve $
 :::
 
 ::: solution exr:zp-graph-read
-(a) Grafik $x$ ekseniyle $-2$ ve 3'te buluşur. Kontrol edin: $4 + 2 - 6 = 0$ ve $9 - 3 - 6 = 0$.
+(a) Grafik $x$ ekseniyle $-2$ ve 3'te kesişir. Kontrol edin: $4 + 2 - 6 = 0$ ve $9 - 3 - 6 = 0$.
 
-(b) $x^2 - 4 = (x - 2)(x + 2) = 0$, yani grafik $x$ ekseniyle $(-2, 0)$ ve $(2, 0)$ noktalarında buluşur.
+(b) $x^2 - 4 = (x - 2)(x + 2) = 0$, yani grafik $x$ ekseniyle $(-2, 0)$ ve $(2, 0)$ noktalarında kesişir.
 :::
 
 ::: solution exr:zp-standard-then-factor

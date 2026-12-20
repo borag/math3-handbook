@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Pek çok hikâyede bir bütün ve onun bir parçası vardır. Hikâye bize üç şeyden ikisini söyler: bütünü, kesri ve parçayı. Üçüncüsünü biz buluruz. @sec:read-draw-work-check içinde bütünü biliyorduk ve parçayı bulduk. Şimdi bütünü bulacağız.
+Pek çok hikâyede bir bütün ve onun bir parçası vardır. Hikâye bize üç şeyden ikisini söyler: bütünü, kesri ve parçayı. Üçüncüsünü biz buluruz. @sec:read-draw-work-check kısmında bütünü biliyorduk ve parçayı bulduk. Şimdi bütünü bulacağız.
 
 ## Bütünü bulun
 

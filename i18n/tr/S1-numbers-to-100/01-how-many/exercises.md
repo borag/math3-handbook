@@ -71,7 +71,7 @@ Bir arkadaşınızla oynayın. Arkadaşınız 1 ile 10 arasında bir sayıda el 
 :::
 
 ::: exercise exr:play-grab {level=3}
-@sec:see-at-once içindeki “Bir avuç, bir tahmin” oyununu üç kez oynayın. Her seferinde tahmininizi ve sayımı yazın. Hangi tahmin sayımına en yakındı? Tahminleriniz yaklaştı mı?
+@sec:see-at-once kısmındaki “Bir avuç, bir tahmin” oyununu üç kez oynayın. Her seferinde tahmininizi ve sayımı yazın. Hangi tahmin sayımına en yakındı? Tahminleriniz yaklaştı mı?
 :::
 
 ## Konuşalım

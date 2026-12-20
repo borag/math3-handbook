@@ -31,7 +31,7 @@ Bir polinom ile onun standart biçimi $r$ için aynı değeri alır, çünkü bi
 
 Toplam için: $p$ ve $q$ polinomlarının bütün terimlerinin toplamında $x$ yerine $r$ koyun. $p$'nin terimleri $p(r)$'yi, $q$'nun terimleri $q(r)$'yi verir. Böylece $p + q$ polinomunun $r$ için değeri $p(r) + q(r)$'dir.
 
-Çarpım için: dağılma özelliğine göre $p(r)\,q(r)$, $p$'nin her teriminin $r$ için değeri ile $q$'nun her teriminin $r$ için değerinin çarpımlarının toplamıdır. Bunlar, $pq$ için kurulan tablonun hücrelerinin $r$ için değerleridir. Hücrelerin toplamı $pq$'dur. Böylece $pq$ polinomunun $r$ için değeri $p(r)\,q(r)$'dir.
+Çarpım için: dağılma özelliğine göre $p(r)\,q(r)$, $p$'nin her teriminin $r$ için değeri ile $q$'nun her teriminin $r$ için değerinin çarpımlarının toplamıdır. Bunlar, $pq$ için kurulan ızgaranın hücrelerinin $r$ için değerleridir. Hücrelerin toplamı $pq$'dur. Böylece $pq$ polinomunun $r$ için değeri $p(r)\,q(r)$'dir.
 :::
 
 ## Elde
@@ -67,7 +67,7 @@ $x = 1$ için: sol taraf $1 \cdot 2 = 2$, sağ taraf $2 + 5 - 7 + 2 = 2$'dir. Ta
 
 $x = -1$ için: sol taraf $(-3)(-4) = 12$, sağ taraf $-2 + 5 + 7 + 2 = 12$'dir. Taraflar uyuşur.
 
-$x = 2$ için: sol taraf $3 \cdot 8 = 24$, sağ taraf $16 + 20 - 14 + 2 = 24$'tür. Taraflar yine uyuşur. Bir tablonun da göstereceği gibi açılım doğrudur.
+$x = 2$ için: sol taraf $3 \cdot 8 = 24$, sağ taraf $16 + 20 - 14 + 2 = 24$'tür. Taraflar yine uyuşur. Bir ızgaranın da göstereceği gibi açılım doğrudur.
 :::
 
 ::: pitfall pit:poly-one-value

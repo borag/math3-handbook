@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:slp-compute {level=1}
-Birinci noktadan ikinci noktaya yatay değişimi, dikey değişimi ve eğimi bulun.
+Birinci noktadan ikinci noktaya yatay değişimi, düşey değişimi ve eğimi bulun.
 
 1. $(2, 3)$ noktasından $(6, 11)$ noktasına.
 2. $(-1, 4)$ noktasından $(3, -4)$ noktasına.
@@ -16,7 +16,7 @@ Birinci noktadan ikinci noktaya yatay değişimi, dikey değişimi ve eğimi bul
 :::
 
 ::: exercise exr:slp-order {level=1}
-$P = (-2, 7)$ noktasından $Q = (4, -5)$ noktasına eğimi, sonra $Q$ noktasından $P$ noktasına eğimi bulun. Her iki durumda da yatay değişimi ve dikey değişimi yazın ve eğimlerin neden aynı olduğunu açıklayın.
+$P = (-2, 7)$ noktasından $Q = (4, -5)$ noktasına eğimi, sonra $Q$ noktasından $P$ noktasına eğimi bulun. Her iki durumda da yatay değişimi ve düşey değişimi yazın ve eğimlerin neden aynı olduğunu açıklayın.
 :::
 
 ::: exercise exr:slp-formula {level=1}
@@ -137,7 +137,7 @@ Rhind papirüsünün 57. problemi, tabanı kare olan bir piramidi anlatır. Taba
 
 ## Konuşalım
 
-- Bir arkadaşınıza eğimi öğretin. Kareli kâğıtta iki nokta kullanın, yatay değişimi ve dikey değişimi bir üçgenin dik kenarları olarak gösterin ve noktaların sırasının eğimi neden değiştirmediğini açıklayın.
-- Dikey bir doğruya neden çok büyük bir eğim değil de hiç eğim verilmez? 0'a bölünce ne ters gider?
+- Bir arkadaşınıza eğimi öğretin. Kareli kâğıtta iki nokta kullanın, yatay değişimi ve düşey değişimi bir üçgenin dik kenarları olarak gösterin ve noktaların sırasının eğimi neden değiştirmediğini açıklayın.
+- Düşey bir doğruya neden çok büyük bir eğim değil de hiç eğim verilmez? 0'a bölünce ne ters gider?
 - Mısırlılar her birim yükseklik için yatay ilerlemeyi ölçtü, biz ise her birim yatay ilerleme için yüksekliği ölçüyoruz. Dik bir piramit için hangi sayı daha büyüktür?
 - Küçük proje: evinizin ya da okulunuzun yakınındaki üç rampanın, merdivenin ya da yolun eğimini ölçün. Her eğimi hem kesir hem yüzde olarak bulun ve onları diklik sırasına koyun.

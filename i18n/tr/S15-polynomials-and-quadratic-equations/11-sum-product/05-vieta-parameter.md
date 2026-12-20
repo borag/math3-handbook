@@ -16,10 +16,10 @@ Parametreli bir problemin üç adımı vardır.
 2. Köklerle ilgili koşulu $S$ ve $P$ ile, böylece $m$ ile yazın. $m$ için çözün.
 3. 2. adımdan gelen $m$ değerlerinden yalnızca 1. adımı sağlayanları tutun.
 
-@fig:vieta-family, 1. adımın neden önemli olduğunu gösteriyor. Parametrenin bazı değerlerinde parabol $x$ ekseniyle buluşmaz ve denklemin kökü yoktur.
+@fig:vieta-family, 1. adımın neden önemli olduğunu gösteriyor. Parametrenin bazı değerlerinde parabol $x$ ekseniyle kesişmez ve denklemin kökü yoktur.
 
 ::: figure fig:vieta-family {fig=s15-vieta-family width=0.8}
-$m = 0, 1, 2, 3$ için $y = x^2 - 2(m + 1)x + m^2 + 3$ parabolleri. $m = 0$ için grafik $x$ ekseniyle buluşmaz. $m = 1$ için grafik eksene 2 çift katlı kökünde değer. $m = 2$ ve $m = 3$ için iki kök vardır.
+$m = 0, 1, 2, 3$ için $y = x^2 - 2(m + 1)x + m^2 + 3$ parabolleri. $m = 0$ için grafik $x$ ekseniyle kesişmez. $m = 1$ için grafik eksene 2 çift katlı kökünde değer. $m = 2$ ve $m = 3$ için iki kök vardır.
 :::
 
 ::: example ex:vieta-parameter

@@ -57,7 +57,7 @@ Bir telefon tarifesi her ay 10, her gigabayt veri için de 3 tutuyor. Bir ayın 
 ::: example ex:prp-two-plans (Orantılı bir tarife)
 Başka bir tarifenin aylık ücreti yok, her gigabayt için 4 tutuyor. Bu tarifenin ücreti veriyle orantılı mıdır? 8 GB için hangi tarife daha ucuzdur?
 
-Evet: $g$ GB için ücret $4 \times g$'dir, yani $k = 4$ olan bir $y = k \times x$ denklemidir. 8 GB için bu tarife 32 tutar, @ex:prp-phone içindeki tarife ise $10 + 3 \times 8 = 34$ tutar. Yani 8 GB için bu tarife daha ucuzdur. 12 GB için bu tarife 48, öbürü 46 tutar.
+Evet: $g$ GB için ücret $4 \times g$'dir, yani $k = 4$ olan bir $y = k \times x$ denklemidir. 8 GB için bu tarife 32 tutar, @ex:prp-phone örneğindeki tarife ise $10 + 3 \times 8 = 34$ tutar. Yani 8 GB için bu tarife daha ucuzdur. 12 GB için bu tarife 48, öbürü 46 tutar.
 :::
 
 ::: pitfall pit:prp-one-pair (Tek bir ikili hiçbir şeyi ispatlamaz)

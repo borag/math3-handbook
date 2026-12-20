@@ -20,7 +20,7 @@ $46 \times 25 = 1150$ çarpımı, $40 \times 20 = 800$ ile $50 \times 30 = 1500$
 Ben $38 \times 52 = 1976$ buluyor. Bu yaklaşık olarak doğru mu? 38, 30 ile 40 arasındadır. 52 de 50 ile 60 arasındadır. Bu yüzden çarpım $30 \times 50 = 1500$ ile $40 \times 60 = 2400$ arasındadır. 1976 cevabı aralığın içindedir, bu yüzden doğru olabilir. Kim bunu alt alta kontrol eder: $38 \times 2 = 76$, $38 \times 50 = 1900$ ve $76 + 1900 = 1976$.
 :::
 
-## Çarpanların yerini değiştirme
+## Çarpanların yerini değiştirin
 
 Bir çarpımın iki çarpanının yerini değiştirebilirsiniz (S3, Bölüm 4). Yani $25 \times 46$, $46 \times 25$ ile aynıdır. Ama $25 \times 46$'nın alt alta çarpmasında başka satırlar vardır: $25 \times 6 = 150$ ve $25 \times 40 = 1000$. @fig:s4-lmul-turn içindeki resme bakın. İki yol da aynı cevabı veriyorsa cevap büyük olasılıkla doğrudur.
 

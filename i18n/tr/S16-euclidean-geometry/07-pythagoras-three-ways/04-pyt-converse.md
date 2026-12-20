@@ -1,5 +1,5 @@
 ---
-title: Karşıt teorem
+title: Karşıt
 source: content/S16-euclidean-geometry/07-pythagoras-three-ways/04-pyt-converse.md
 source_hash: "ad9f3e59"
 translator: agent:tr-claude-sonnet-5-5-2026-12

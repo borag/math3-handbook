@@ -31,7 +31,7 @@ Bir karenin çevre uzunluğu 36 cm. Dört kenarı eşittir, bu yüzden her kenar
 :::
 
 ::: pitfall pit:perim-half-first (Önce yarıya bölün)
-Kim, çevre uzunluğu 30 cm ve uzunluğu 9 cm olan bir dikdörtgenin genişliğini bulmak istiyor. $30 - 9 = 21$ cm yazıyor. Ama 30 cm dikdörtgenin tamamını dolaşır ve içinde bir değil iki uzunluk vardır. İki uzunluğu da çıkarın: $30 - 9 - 9 = 12$ cm. Bu iki genişliktir, yani genişlik 6 cm'dir. Ya da @ex:perim-missing-width içindeki gibi önce yarıya bölün.
+Kim, çevre uzunluğu 30 cm ve uzunluğu 9 cm olan bir dikdörtgenin genişliğini bulmak istiyor. $30 - 9 = 21$ cm yazıyor. Ama 30 cm dikdörtgenin tamamını dolaşır ve içinde bir değil iki uzunluk vardır. İki uzunluğu da çıkarın: $30 - 9 - 9 = 12$ cm. Bu iki genişliktir, yani genişlik 6 cm'dir. Ya da @ex:perim-missing-width örneğindeki gibi önce yarıya bölün.
 :::
 
 ## Yirmi santimetrelik çit

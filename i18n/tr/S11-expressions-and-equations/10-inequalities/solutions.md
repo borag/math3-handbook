@@ -113,7 +113,7 @@ $v$ ziyaret için kart $30 + 2v$ avro, kartsız ziyaretler $5v$ avro tutar. Kart
 :::
 
 ::: solution exr:ine-why-turn
-Yeni sayılar $(-1) \cdot (-2) = 2$ ve $3 \cdot (-2) = -6$ olur ve $2 > -6$. Sayı doğrusunda $-1$, $3$'ün solundadır. $-2$ ile çarpmak, $2$ ile genişletme ve $0$'a göre yansımadır. Genişletme $-1$'i $-2$'ye, $3$'ü $6$'ya gönderir ve sıralamayı korur. Yansıma $-2$'yi $2$'ye, $6$'yı $-6$'ya gönderir ve sıralamayı tersine çevirir. Böylece $2$ artık $-6$'nın sağındadır.
+Yeni sayılar $(-1) \cdot (-2) = 2$ ve $3 \cdot (-2) = -6$ olur ve $2 > -6$. Sayı doğrusunda $-1$, $3$'ün solundadır. $-2$ ile çarpmak, $2$ ile uzatma ve $0$'a göre yansımadır. Uzatma $-1$'i $-2$'ye, $3$'ü $6$'ya gönderir ve sıralamayı korur. Yansıma $-2$'yi $2$'ye, $6$'yı $-6$'ya gönderir ve sıralamayı tersine çevirir. Böylece $2$ artık $-6$'nın sağındadır.
 :::
 
 ::: solution exr:ine-no-solution

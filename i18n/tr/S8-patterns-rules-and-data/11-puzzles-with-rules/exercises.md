@@ -43,7 +43,7 @@ Bir davette her konuk, diğer konukların her biriyle bir kez kadeh tokuşturuyo
 :::
 
 ::: exercise exr:pzr-twenty {level=1}
-@sec:pzr-tricks içindeki Kim'in numarasını 20 sayısıyla yapın. Her adımı yazın.
+@sec:pzr-tricks kısmındaki Kim'in numarasını 20 sayısıyla yapın. Her adımı yazın.
 :::
 
 ::: exercise exr:pzr-four {level=2}

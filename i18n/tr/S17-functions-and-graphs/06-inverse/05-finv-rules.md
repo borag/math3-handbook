@@ -89,5 +89,5 @@ $g \circ f$ fonksiyonunun tersi $f^{-1} \circ g^{-1}$'dir, $g^{-1} \circ f^{-1}$
 ::: check chk:finv-rules
 1. $f(x) = \frac{x}{4} + 7$ fonksiyonunu iki makineden oluşan bir dizi olarak yazın ve tersi ters çevrilmiş diziden bulun.
 2. $f(x) = x^3$ ve $g(x) = 2x - 1$ olsun. $(g \circ f)^{-1}$ ve $(f \circ g)^{-1}$ fonksiyonlarını bulun.
-3. $f(x) = 6 - x$ fonksiyonunun kendi tersi olduğunu gösterin. Grafiği $y = x$ doğrusuyla nerede buluşur?
+3. $f(x) = 6 - x$ fonksiyonunun kendi tersi olduğunu gösterin. Grafiği $y = x$ doğrusuyla nerede kesişir?
 :::

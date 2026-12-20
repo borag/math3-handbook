@@ -25,12 +25,12 @@ $h$ için karekök yüzünden $4 - x^2 \ge 0$, payda yüzünden $\sqrt{4 - x^2} 
 
 ## Bir grafik ötekinin üstünde
 
-$(x, f(x))$ noktası, ancak ve ancak $f(x) > g(x)$, yani $f(x) - g(x) > 0$ ise $(x, g(x))$ noktasının üstündedir. Bu yüzden $f$ grafiğinin $g$ grafiğinin üstünde olduğu küme, $f(x) - g(x) > 0$ eşitsizliğinin çözüm kümesidir. İki grafik, $f(x) - g(x) = 0$ olduğu yerde buluşur. Bu fikirle @fig:sgn-compare ve @fig:sgn-sqrt içinde tanışmıştık.
+$(x, f(x))$ noktası, ancak ve ancak $f(x) > g(x)$, yani $f(x) - g(x) > 0$ ise $(x, g(x))$ noktasının üstündedir. Bu yüzden $f$ grafiğinin $g$ grafiğinin üstünde olduğu küme, $f(x) - g(x) > 0$ eşitsizliğinin çözüm kümesidir. İki grafik, $f(x) - g(x) = 0$ olduğu yerde kesişir. Bu fikirle @fig:sgn-compare ve @fig:sgn-sqrt içinde tanışmıştık.
 
 ::: example ex:sgn-above (Bir kübik ve bir doğru)
 $y = x^3$ grafiği, $y = 4x$ doğrusunun nerede üstündedir?
 
-$x^3 - 4x > 0$ eşitsizliğini çözeriz. $x^3 - 4x = x(x - 2)(x + 2)$ olduğundan, kökler $-2$, 0 ve 2'dir ve sağdan sola işaretler $+$, $-$, $+$, $-$ olur. Böylece kübik, doğrunun $(-2, 0) \cup (2, \infty)$ üzerinde üstünde, $(-\infty, -2) \cup (0, 2)$ üzerinde altındadır. Grafikler $x = -2$, 0 ve 2'de buluşur.
+$x^3 - 4x > 0$ eşitsizliğini çözeriz. $x^3 - 4x = x(x - 2)(x + 2)$ olduğundan, kökler $-2$, 0 ve 2'dir ve sağdan sola işaretler $+$, $-$, $+$, $-$ olur. Böylece kübik, doğrunun $(-2, 0) \cup (2, \infty)$ üzerinde üstünde, $(-\infty, -2) \cup (0, 2)$ üzerinde altındadır. Grafikler $x = -2$, 0 ve 2'de kesişir.
 :::
 
 ## Çitler ve kutular

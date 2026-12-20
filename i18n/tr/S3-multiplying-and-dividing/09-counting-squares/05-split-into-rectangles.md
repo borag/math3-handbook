@@ -21,7 +21,7 @@ Bir şekli üst üste binmeyen parçalara keserseniz, şeklin alanı parçaları
 :::
 
 ::: example ex:csq-big (Büyük bir dikdörtgen)
-Bir dikdörtgende 13 kareden oluşan 4 satır var. @sec:split-tens-and-ones içindeki gibi her satırı 10 kareye ve 3 kareye ayırın. İki parçada $4 \times 10 = 40$ ve $4 \times 3 = 12$ kare vardır. Alan $40 + 12 = 52$ karedir.
+Bir dikdörtgende 13 kareden oluşan 4 satır var. @sec:split-tens-and-ones kısmındaki gibi her satırı 10 kareye ve 3 kareye ayırın. İki parçada $4 \times 10 = 40$ ve $4 \times 3 = 12$ kare vardır. Alan $40 + 12 = 52$ karedir.
 :::
 
 ::: pitfall pit:csq-overlap (Bir parçayı iki kez saymayın)

@@ -44,9 +44,9 @@ Her doğruyu $y$-kesişiminden ve eğiminden yararlanarak çizin. Her doğrunun 
 :::
 
 ::: exercise exr:yeq-h-v {level=1}
-1. $(2, -7)$ noktasından geçen yatay doğrunun ve dikey doğrunun denklemlerini yazın.
+1. $(2, -7)$ noktasından geçen yatay doğrunun ve düşey doğrunun denklemlerini yazın.
 2. Yatay eksenin denklemini yazın.
-3. $x = 0$, $y = 0$ ve $x + y = 0$ doğrularından hangisi dikeydir?
+3. $x = 0$, $y = 0$ ve $x + y = 0$ doğrularından hangisi düşeydir?
 :::
 
 ::: exercise exr:yeq-rewrite-ex {level=1}
@@ -102,8 +102,8 @@ $C$ derece Celsius sıcaklık, $F = \tfrac{9}{5}C + 32$ derece Fahrenheit eder.
 :::
 
 ::: exercise exr:yeq-moves-ex {level=2}
-1. $y = -2x + 5$ doğrusunun 4 birim yukarı kaydırılmış hâlinin denklemini yazın.
-2. $2x + y = 3$ doğrusunun 1 birim aşağı kaydırılmış hâlinin denklemini yazın.
+1. $y = -2x + 5$ doğrusunun 4 birim yukarı ötelenmiş hâlinin denklemini yazın.
+2. $2x + y = 3$ doğrusunun 1 birim aşağı ötelenmiş hâlinin denklemini yazın.
 :::
 
 ::: exercise exr:yeq-find-b {level=2}

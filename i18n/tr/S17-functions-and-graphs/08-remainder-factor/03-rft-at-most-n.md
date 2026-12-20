@@ -46,25 +46,25 @@ Teorem bir sınır verir. Kaç kök olduğunu söylemez. @fig:rft-root-counts ü
 
 ## Yatay doğrular
 
-$p(x) - c$ polinomunun kökleri, $p(x) = c$ olan $x$ sayılarıdır. Bunlar, $y = c$ doğrusunun $p$'nin grafiğiyle buluştuğu noktaların birinci koordinatlarıdır.
+$p(x) - c$ polinomunun kökleri, $p(x) = c$ olan $x$ sayılarıdır. Bunlar, $y = c$ doğrusunun $p$'nin grafiğiyle kesiştiği noktaların birinci koordinatlarıdır.
 
-::: corollary cor:rft-horizontal (Yatay bir doğru grafikle en fazla n kez buluşur)
-$p$, derecesi $n \ge 1$ olan bir polinom ve $c$ bir sayı olsun. O zaman $y = c$ doğrusu $y = p(x)$ grafiğiyle en fazla $n$ kez buluşur.
+::: corollary cor:rft-horizontal (Yatay bir doğru grafikle en fazla n kez kesişir)
+$p$, derecesi $n \ge 1$ olan bir polinom ve $c$ bir sayı olsun. O zaman $y = c$ doğrusu $y = p(x)$ grafiğiyle en fazla $n$ kez kesişir.
 :::
 
 ::: proof
-$p(x) - c$ polinomu $p$'den yalnızca sabit terimde ayrılır. $n \ge 1$ olduğu için sabit terim baş terim değildir, bu yüzden $p(x) - c$'nin derecesi de $n$'dir ve bu polinom sıfır değildir. Doğru, grafikle $p(x) = c$ olan $(x, c)$ noktalarında, yani $p(x) - c$ polinomunun köklerinde buluşur. @thm:rft-at-most-n uyarınca bunlardan en fazla $n$ tane vardır.
+$p(x) - c$ polinomu $p$'den yalnızca sabit terimde ayrılır. $n \ge 1$ olduğu için sabit terim baş terim değildir, bu yüzden $p(x) - c$'nin derecesi de $n$'dir ve bu polinom sıfır değildir. Doğru, grafikle $p(x) = c$ olan $(x, c)$ noktalarında, yani $p(x) - c$ polinomunun köklerinde kesişir. @thm:rft-at-most-n uyarınca bunlardan en fazla $n$ tane vardır.
 :::
 
 ::: example ex:rft-horizontal
-$p(x) = x^4 - 5x^2 + 4$ polinomunun derecesi 4'tür (@fig:rft-horizontal). $y = 2$ doğrusu grafikle dört kez buluşur: $x^4 - 5x^2 + 2 = 0$ denkleminden $x^2 = \frac{5 \pm \sqrt{17}}{2}$ bulunur ve iki değer de pozitiftir. $y = 5$ doğrusu grafikle iki kez buluşur: $x^4 - 5x^2 - 1 = 0$ denkleminden $x^2 = \frac{5 + \sqrt{29}}{2}$ bulunur, çünkü öbür değer negatiftir. $y = -3$ doğrusu grafikle buluşmaz: $p(x) = \left(x^2 - \frac{5}{2}\right)^2 - \frac{9}{4} \ge -\frac{9}{4}$.
+$p(x) = x^4 - 5x^2 + 4$ polinomunun derecesi 4'tür (@fig:rft-horizontal). $y = 2$ doğrusu grafikle dört kez kesişir: $x^4 - 5x^2 + 2 = 0$ denkleminden $x^2 = \frac{5 \pm \sqrt{17}}{2}$ bulunur ve iki değer de pozitiftir. $y = 5$ doğrusu grafikle iki kez kesişir: $x^4 - 5x^2 - 1 = 0$ denkleminden $x^2 = \frac{5 + \sqrt{29}}{2}$ bulunur, çünkü öbür değer negatiftir. $y = -3$ doğrusu grafikle kesişmez: $p(x) = \left(x^2 - \frac{5}{2}\right)^2 - \frac{9}{4} \ge -\frac{9}{4}$.
 :::
 
 ::: figure fig:rft-horizontal {fig=s17-rft-horizontal width=0.8}
-$y = x^4 - 5x^2 + 4$ grafiği ve üç yatay doğru. Her doğrunun sağındaki sayı buluşma noktalarını sayar: $y = 2$ için 4, $y = 5$ için 2, $y = -3$ için 0. Hiçbir yatay doğru bu grafikle 4'ten fazla buluşmaz.
+$y = x^4 - 5x^2 + 4$ grafiği ve üç yatay doğru. Her doğrunun sağındaki sayı kesişme noktalarını sayar: $y = 2$ için 4, $y = 5$ için 2, $y = -3$ için 0. Hiçbir yatay doğru bu grafikle 4'ten fazla kesişmez.
 :::
 
-Sonuç, bir grafiğin küçük dereceli bir polinoma ait olmadığını gösteren bir test verir. $x$ ekseniyle yirmi kez buluşan bir dalga, 10. dereceden bir polinomun grafiği olamaz.
+Sonuç, bir grafiğin küçük dereceli bir polinoma ait olmadığını gösteren bir test verir. $x$ ekseniyle yirmi kez kesişen bir dalga, 10. dereceden bir polinomun grafiği olamaz.
 
 ## Çok fazla kök
 
@@ -96,5 +96,5 @@ Teorem “en fazla $n$ kök” der, “tam $n$ kök” demez. $x^3 + x$ kübiği
 1. Derecesi 6 olan bir polinomun kaç kökü olabilir? Derecesi 6 olan ve hiç kökü olmayan bir polinom verin.
 2. $x^3 - 4x$ polinomunun bütün köklerini bulun. Neden başka kök yoktur?
 3. $p$ polinomu 0'dır ya da derecesi en fazla 3'tür ve $p(1) = p(2) = p(3) = p(4) = 0$. $p$ nedir?
-4. $y = 7$ doğrusu bir üçüncü dereceden polinomun grafiğiyle dört kez buluşabilir mi? Açıklayın.
+4. $y = 7$ doğrusu bir üçüncü dereceden polinomun grafiğiyle dört kez kesişebilir mi? Açıklayın.
 :::

@@ -16,7 +16,7 @@ Her oyuncunun kazanma olasılığının aynı olduğu oyuna **adil oyun** denir.
 
 Bir oyun, kimse kazanmadığında berabere de bitebilir. Tanım yalnızca kazanma olasılıklarını karşılaştırır.
 
-İki paranın tablosunda eş olasılıklı dört çıktı vardır: HH, HT, TH ve TT. Mai, HH ve TT ile kazanır. Leo, HT ve TH ile kazanır. Her oyuncu $\tfrac{2}{4} = \tfrac{1}{2}$ olasılıkla kazanır, bu yüzden oyun adildir. Leo'nun üç sonucu eş olasılıklı değildir, çünkü “her birinden bir tane” iki çıktı içerir.
+İki paranın tablosunda eş olasılıklı dört çıktı vardır: TT, TY, YT ve YY. Mai, TT ve YY ile kazanır. Leo, TY ve YT ile kazanır. Her oyuncu $\tfrac{2}{4} = \tfrac{1}{2}$ olasılıkla kazanır, bu yüzden oyun adildir. Leo'nun üç sonucu eş olasılıklı değildir, çünkü “her birinden bir tane” iki çıktı içerir.
 
 ::: proposition prop:fair-half (İki oyuncu ve bir kazanan)
 İki oyunculu her oyunun tam olarak bir kazananı olsun. O zaman oyun, ancak ve ancak her oyuncu $\tfrac{1}{2}$ olasılıkla kazanıyorsa adildir.

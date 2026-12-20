@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cgr-sas
-1. İki kenarın buluştuğu $Q$ köşesindeki $\angle PQR$ açısı.
+1. İki kenarın kesiştiği $Q$ köşesindeki $\angle PQR$ açısı.
 2. Evet: $\angle B$ açısı $AB$ ile $BC$ arasındadır ve $\triangle ABC \cong \triangle XYZ$.
 3. Hayır. $A$ köşesindeki açı $AB$ ile $BC$ kenarlarının arasında değildir, bu yüzden bu bir KAK durumu değildir.
 :::
@@ -67,7 +67,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cgr-included
-(a) $\angle HGI$, yani $G$ köşesindeki açı. (b) $HI$. (c) $HI$ ve $IG$ kenarları $I$'da buluşur. $G$ ve $H$ köşelerindeki açılar aradaki açı değildir.
+(a) $\angle HGI$, yani $G$ köşesindeki açı. (b) $HI$. (c) $HI$ ve $IG$ kenarları $I$'da kesişir. $G$ ve $H$ köşelerindeki açılar aradaki açı değildir.
 :::
 
 ::: solution exr:cgr-letter-error

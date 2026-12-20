@@ -22,7 +22,7 @@ Kalanlı bir bölmeden sonra soruyu yeniden okuyun. Bazen cevap dolu grupların 
 Bölme yalnızca kaç dolu grup olduğunu ve kaç tanenin arttığını söyler. Grupların ne için olduğunu hikâye söyler. Her çocuğun bir koltuğa ihtiyacı vardır, bu yüzden son çocuklar için de bir araba gerekir. Dolu kutu satan bir dükkân, artan kekleri satamaz.
 :::
 
-::: example ex:rem-pages (Cevap kalandır)
+::: example ex:rem-pages (Kalan cevaptır)
 Lan'ın 17 fotoğrafı var ve albümün her sayfasına 5 tane koyuyor. Dolu olmayan son sayfada kaç fotoğraf var? $17 \div 5 = 3 \text{ kalan } 2$, yani son sayfada 2 fotoğraf vardır.
 :::
 

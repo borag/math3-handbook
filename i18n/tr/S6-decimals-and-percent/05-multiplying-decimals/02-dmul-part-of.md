@@ -22,7 +22,7 @@ S5'te 20'nin $\frac{3}{4}$'ü, 20'nin dörtte üçü demekti. Aynı şekilde $0.
 Bir ip 12 m uzunluğunda. Lan ipin 0.25'ini kesiyor. Kesilen parça kaç metredir? 0.25 dörtte birdir ve 12'nin dörtte biri 3'tür. Kuralla kontrol edin: $25 \times 12 = 300$ ve 0.25'in noktadan sonra iki rakamı var, bu yüzden $0.25 \times 12 = 3.00$ olur. Parça 3 m uzunluğundadır.
 :::
 
-## Fazla mı, az mı?
+## Daha fazla mı, daha az mı?
 
 @fig:dmul-compare içindeki resim 8'in üç sayıyla çarpımını gösteriyor. $8 \times 0.5 = 4$, 8'den küçüktür. $8 \times 1 = 8$, 8'e eşittir. $8 \times 1.5 = 12$, 8'den büyüktür.
 

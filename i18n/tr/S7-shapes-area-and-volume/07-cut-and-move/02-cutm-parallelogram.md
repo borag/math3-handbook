@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Kim, A tarhını bir kesme ve bir taşıma ile dikdörtgene çevirdi. Bu kısımda aynı işi herhangi bir paralelkenarla yapacaksınız. Sonra alanını hemen veren bir kural bulacaksınız.
 
-## Kesin ve taşıyın
+## Kesip taşıyın
 
 Kâğıda bir paralelkenar çizin ve kesip çıkarın. @fig:cutm-para-cut içindeki (a) resminde olduğu gibi tabanı 6 cm, yüksekliği 4 cm olsun. Yüksekliği sol üst köşeden çizin ve yükseklik boyunca kesin. Sol uçtan bir üçgen ayrılır. Onu sağ uca taşıyın. Orada tam oturur, çünkü bir paralelkenarın iki eğik kenarı paralel ve eşittir (Bölüm 3). (b) resmindeki şekil bir dikdörtgendir.
 

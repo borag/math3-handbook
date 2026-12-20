@@ -75,7 +75,7 @@ $\frac{2}{3}$ kesrine eşit olan ve payı ile paydasının toplamı 20 olan bir 
 :::
 
 ::: exercise exr:equiv-game-play {level=3}
-@sec:fraction-wall içindeki Aynı miktar çiftleri oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Sonra iki kartın da en sade biçimde olmadığı iki yeni kart çifti yapın.
+@sec:fraction-wall kısmındaki Aynı miktar çiftleri oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Sonra iki kartın da en sade biçimde olmadığı iki yeni kart çifti yapın.
 :::
 
 ## Konuşalım

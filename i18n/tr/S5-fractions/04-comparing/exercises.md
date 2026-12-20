@@ -79,7 +79,7 @@ Bir yetişkin şöyle diyor: “Bir kekin sekizde biri altıda birinden büyükt
 :::
 
 ::: exercise exr:cmp-war-play {level=3}
-@sec:putting-in-order içindeki Kesir savaşı oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Hangi kart çiftlerini karşılaştırmak en zordur? Bu bölümün hangi yolu onlar için en çok işe yarar?
+@sec:putting-in-order kısmındaki Kesir savaşı oyununu bir arkadaşınızla ya da bir yetişkinle oynayın. Hangi kart çiftlerini karşılaştırmak en zordur? Bu bölümün hangi yolu onlar için en çok işe yarar?
 :::
 
 ## Konuşalım

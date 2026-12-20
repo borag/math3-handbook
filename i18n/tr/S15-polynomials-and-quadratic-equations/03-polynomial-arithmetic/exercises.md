@@ -73,7 +73,7 @@ Eşitliğin her $x$ için doğru olması için $a$, $b$ ve $c$ sayılarını bul
 ::: exercise exr:poly-three {level=2}
 (a) $(x + 1)(x + 2)(x + 3)$ çarpımını açın.
 
-(b) Çarpımın tamamını bulmadan $(x + 1)(x + 2)(x + 3)(x + 4)$ çarpımında $x^2$'nin katsayısını bulun. İpucu: bir çarpım tablosunun hangi hücreleri $x^2$ verir?
+(b) Çarpımın tamamını bulmadan $(x + 1)(x + 2)(x + 3)(x + 4)$ çarpımında $x^2$'nin katsayısını bulun. İpucu: bir çarpımın ızgarasının hangi hücreleri $x^2$ verir?
 :::
 
 ::: exercise exr:poly-mental {level=2}
@@ -127,6 +127,6 @@ $p(x) = \left(1 - 2x + 3x^2\right)^4$ olsun. Açılımı yapmadan şunları bulu
 ## Konuşalım
 
 1. Arkadaşınız şöyle diyor: “Polinom, rakamları negatif ya da 9'dan büyük olabilen bir sayıdır.” Bu cümlede nelerin doğru olduğunu ve neyin eksik olduğunu açıklayın.
-2. Bir toplamın derecesi, parçalarının derecelerinden küçük olabilir ama bir çarpımın derecesi her zaman derecelerin toplamıdır. Bunun nedenini küçük bir tabloyla bir arkadaşınıza açıklayın.
+2. Bir toplamın derecesi, parçalarının derecelerinden küçük olabilir ama bir çarpımın derecesi her zaman derecelerin toplamıdır. Bunun nedenini küçük bir ızgarayla bir arkadaşınıza açıklayın.
 3. Bir açılımı yalnızca $x = 0$ için kontrol etmek neden kötü bir fikirdir? Siz $x$'in hangi değerini kullanmayı seçersiniz, neden?
 4. Proje: 30 cm × 20 cm boyutlarındaki karton ya da kâğıt levhalardan $x = 2, 3, 4, 5$ cm kesimleriyle kutular yapın. Kutuları pirinç ya da kumla doldurun ve hacimleri Kısım 2'deki tabloyla karşılaştırın. Sonra 24 cm × 24 cm boyutlarında kare bir levha deneyin. Şimdi hangi kesim en büyük kutuyu verir?

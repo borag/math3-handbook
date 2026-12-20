@@ -69,7 +69,7 @@ Bir üçgenin üç elemanı onu her zaman belirlemez. @fig:cng-not-tests iki dur
 İki açı ve bunların arasında olmayan bir kenar ise eşlik verir. Bölüm 2'deki @thm:asum-triangle-sum gereği bir üçgenin üç açısının toplamı $180^\circ$'dir. Bu yüzden bir üçgenin iki açısı başka bir üçgenin iki açısına eşitse üçüncü açılar da eşittir. O zaman verilen kenar iki çift eşit açının arasında kalır ve @thm:cng-asa uygulanır. Buna AAK eşlik kuralı diyoruz.
 
 ::: pitfall pit:cng-ssa (KKA bir eşlik kuralı değildir)
-Bir öğrenci $AB = DE$, $BC = EF$ ve $\angle A = \angle D$ görür ve “üçgenler KAK eşlik kuralıyla eştir” yazar. Ama $A$ açısı $AB$ ve $BC$ kenarlarının arasında değildir. Açı, verilen iki kenarın buluştuğu köşede olmalıdır.
+Bir öğrenci $AB = DE$, $BC = EF$ ve $\angle A = \angle D$ görür ve “üçgenler KAK eşlik kuralıyla eştir” yazar. Ama $A$ açısı $AB$ ve $BC$ kenarlarının arasında değildir. Açı, verilen iki kenarın kesiştiği köşede olmalıdır.
 :::
 
 Tablo kuralları özetliyor.

@@ -28,7 +28,7 @@ Hayır. Her okuma, iki yönde de bir dereceye kadar şaşabilir. Bu yüzden ger�
 
 Bir resim ispat mıdır? Buna kuşkuyla bakmak için bir neden var. Dünya'nın yüzeyi bir topa çok benzer. Bir top üzerinde iki nokta arasındaki en kısa yol, ekvator ya da bir boylam doğrusu gibi bir büyük çember boyunca gider. Bu büyük çemberler topun doğrularıdır.
 
-Bir uçak Kuzey Kutbu'ndaki $N$ noktasından yola çıkar ve @fig:asum-ball içindeki gibi bir boylam doğrusu boyunca güneye uçarak ekvator üzerindeki $A$ noktasına gelir. Orada dik açıyla döner ve ekvator boyunca, Dünya'nın çevresinin dörtte biri kadar doğuya uçarak $B$'ye gelir. $B$'de yine dik açıyla döner ve kuzeye uçarak $N$'ye geri döner. Bu yol, üç düz kenarı olan bir üçgendir. $A$ ve $B$ köşelerindeki açıları dik açıdır. İki boylam doğrusu $N$'de çeyrek dönüşle buluşur, bu yüzden $N$'deki açı da $90^\circ$'dir.
+Bir uçak Kuzey Kutbu'ndaki $N$ noktasından yola çıkar ve @fig:asum-ball içindeki gibi bir boylam doğrusu boyunca güneye uçarak ekvator üzerindeki $A$ noktasına gelir. Orada dik açıyla döner ve ekvator boyunca, Dünya'nın çevresinin dörtte biri kadar doğuya uçarak $B$'ye gelir. $B$'de yine dik açıyla döner ve kuzeye uçarak $N$'ye geri döner. Bu yol, üç düz kenarı olan bir üçgendir. $A$ ve $B$ köşelerindeki açıları dik açıdır. İki boylam doğrusu $N$'de çeyrek dönüşle kesişir, bu yüzden $N$'deki açı da $90^\circ$'dir.
 
 ::: figure fig:asum-ball {fig=s12-asum-ball width=0.45}
 Bir top üzerinde bir üçgen. Kenarları iki boylam doğrusu ve ekvatorun dörtte biridir. Üç açısı da dik açıdır, bu yüzden açılarının toplamı $270^\circ$'dir.

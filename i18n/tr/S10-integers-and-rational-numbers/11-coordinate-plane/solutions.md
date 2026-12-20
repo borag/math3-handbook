@@ -31,7 +31,7 @@ reviewed_by: ""
 1. $|-6 - 2| = 8$ ve $|-8 - (-2)| = |-6| = 6$.
 2. Kenarlar $|-2 - 3| = 5$ ve $|-1 - 4| = 5$ olduğundan bu bir karedir. Alanı $5 \times 5 = 25$ birim kare ve çevresi $4 \times 5 = 20$ birimdir.
 3. 0, 3, 6, 9 ve 21. saatlerde.
-4. Hayır. İki noktanın birinci koordinatları da ikinci koordinatları da farklıdır, bu yüzden aynı yatay ya da dikey doğru üzerinde değildirler.
+4. Hayır. İki noktanın birinci koordinatları da ikinci koordinatları da farklıdır, bu yüzden aynı yatay ya da düşey doğru üzerinde değildirler.
 :::
 
 ::: solution exr:quad-describe
@@ -82,7 +82,7 @@ Alt kenar $(-5, -3)$ noktasından $(1, -3)$ noktasına gittiği için uzunluğu 
 :::
 
 ::: solution exr:quad-fourth-corner
-$(-4, -1)$ noktasından $(2, -1)$ noktasına giden kenar yatay, $(2, -1)$ noktasından $(2, 3)$ noktasına giden kenar dikeydir. Dördüncü köşe $(-4, -1)$ noktasının yukarısında ve $(2, 3)$ noktasıyla aynı yatay hizadadır, bu yüzden $(-4, 3)$ olur. Kenarlar $|-4 - 2| = 6$ ve $|-1 - 3| = 4$ olur. Alanı $6 \times 4 = 24$ birim kare ve çevresi $2 \times (6 + 4) = 20$ birimdir.
+$(-4, -1)$ noktasından $(2, -1)$ noktasına giden kenar yatay, $(2, -1)$ noktasından $(2, 3)$ noktasına giden kenar düşeydir. Dördüncü köşe $(-4, -1)$ noktasının yukarısında ve $(2, 3)$ noktasıyla aynı yatay hizadadır, bu yüzden $(-4, 3)$ olur. Kenarlar $|-4 - 2| = 6$ ve $|-1 - 3| = 4$ olur. Alanı $6 \times 4 = 24$ birim kare ve çevresi $2 \times (6 + 4) = 20$ birimdir.
 :::
 
 ::: solution exr:quad-square
@@ -102,7 +102,7 @@ IV. bölgede $a > 0$ ve $b < 0$ olur.
 :::
 
 ::: solution exr:quad-triangle
-$AB$ yataydır ve uzunluğu $|-3 - 5| = 8$ olur. $AC$ dikeydir ve uzunluğu $|-1 - 4| = 5$ olur. Dördüncü köşe olarak $(5, 4)$ noktası alınırsa üçgen, kenarları 8 ve 5 olan bir dikdörtgenin yarısıdır. Dikdörtgenin alanı $8 \times 5 = 40$ olduğundan üçgenin alanı $40 \div 2 = 20$ birim karedir.
+$AB$ yataydır ve uzunluğu $|-3 - 5| = 8$ olur. $AC$ düşeydir ve uzunluğu $|-1 - 4| = 5$ olur. Dördüncü köşe olarak $(5, 4)$ noktası alınırsa üçgen, kenarları 8 ve 5 olan bir dikdörtgenin yarısıdır. Dikdörtgenin alanı $8 \times 5 = 40$ olduğundan üçgenin alanı $40 \div 2 = 20$ birim karedir.
 :::
 
 ::: solution exr:quad-mirror-shape
@@ -110,7 +110,7 @@ $AB$ yataydır ve uzunluğu $|-3 - 5| = 8$ olur. $AC$ dikeydir ve uzunluğu $|-1
 :::
 
 ::: solution exr:quad-halfway
-İlk iki nokta yatay bir doğru üzerindedir ve aralarındaki uzaklık $|-5 - 1| = 6$ olur. Bunun yarısı 3'tür ve $-5 + 3 = -2$ olur. Böylece orta nokta $(-2, 3)$ olur. Diğer iki nokta dikey bir doğru üzerindedir ve aralarındaki uzaklık $|-7 - 1| = 8$ olur. Bunun yarısı 4'tür ve $-7 + 4 = -3$ olur. Böylece orta nokta $(2, -3)$ olur.
+İlk iki nokta yatay bir doğru üzerindedir ve aralarındaki uzaklık $|-5 - 1| = 6$ olur. Bunun yarısı 3'tür ve $-5 + 3 = -2$ olur. Böylece orta nokta $(-2, 3)$ olur. Diğer iki nokta düşey bir doğru üzerindedir ve aralarındaki uzaklık $|-7 - 1| = 8$ olur. Bunun yarısı 4'tür ve $-7 + 4 = -3$ olur. Böylece orta nokta $(2, -3)$ olur.
 :::
 
 ::: solution exr:quad-weather

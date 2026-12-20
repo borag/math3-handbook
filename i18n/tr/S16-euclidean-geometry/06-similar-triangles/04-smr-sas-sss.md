@@ -44,7 +44,7 @@ Kenarları 4, 6, 8 ve 6, 9, 12 olan üçgenler benzer mi? Kenarları artan sıra
 $ABC$ üçgeninde $AB = 12$ ve $AC = 9$ olsun. $D$ noktası $AC$ üzerinde ve $AD = 3$, $E$ noktası $AB$ üzerinde ve $AE = 4$ olsun. $ADE$ ve $ABC$ üçgenlerinin $A$ açısı ortaktır. $D \to B$, $E \to C$ eşlemesinde $A$ köşesindeki kenarların oranları $AD / AB = 3/12$ ve $AE / AC = 4/9$ olur ve bunlar farklıdır. $D \to C$, $E \to B$ eşlemesinde ise $AD / AC = 3/9 = 1/3$ ve $AE / AB = 4/12 = 1/3$ olur. $A$ açısı ortaktır, bu yüzden @thm:smr-sas ile $\triangle ADE \sim \triangle ACB$ olur, oran $\tfrac{1}{3}$'tür. Buradan $DE = \tfrac{1}{3} BC$ bulunur, ama $DE$, $BC$ doğrusuna paralel değildir.
 :::
 
-## Kural olmayan koşullar
+## İşe yaramayan kurallar
 
 Her koşul kümesi bir kural değildir. Eş üçgenlerde iki kenar ve bunların arasında olmayan bir açı üçgeni belirlemez (@pit:cgr-ssa). Aynı örnek, oranlı biçimi de çürütür.
 

@@ -35,7 +35,7 @@ Altı karenin bir dizilişinde düz bir sırada beş kare ya da bir nokta çevre
 :::
 
 ::: proof (Neden işe yarar)
-Bir sırada beş kare alın. @prop:nets-opposite gereği birinci ve üçüncü kare karşılıklı yüzleri oluşturur. Üçüncü ve beşinci kare de karşılıklı yüzleri oluşturur. Böylece birinci ve beşinci kare aynı yüzü oluşturur ve çakışır. Şimdi bir nokta çevresinde dört kare alın. Bir küpün köşesinde yalnızca üç yüz buluşur, bu yüzden dört kare tek bir köşe çevresinde katlanamaz. Bunlardan ikisi çakışır.
+Bir sırada beş kare alın. @prop:nets-opposite gereği birinci ve üçüncü kare karşılıklı yüzleri oluşturur. Üçüncü ve beşinci kare de karşılıklı yüzleri oluşturur. Böylece birinci ve beşinci kare aynı yüzü oluşturur ve çakışır. Şimdi bir nokta çevresinde dört kare alın. Bir küpün köşesinde yalnızca üç yüz kesişir, bu yüzden dört kare tek bir köşe çevresinde katlanamaz. Bunlardan ikisi çakışır.
 :::
 
 ::: example ex:nets-test (Bir dizilişi deneyin)

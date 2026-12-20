@@ -59,7 +59,7 @@ Bir karıncanın 6 bacağı, bir örümceğin 8 bacağı var. Bir kutuda $a$ kar
 :::
 
 ::: exercise exr:ltr-same-rule {level=3}
-Kim @ex:ltr-chairs içindeki sandalyeleri, biri masaların üstünde, biri altında olmak üzere $t + 1$'er sandalyelik iki sıra olarak görüyor. Bu yüzden $2 \times (t + 1)$ yazıyor. Onun kuralının ve $2t + 2$'nin $t = 1$, 2 ve 3 için aynı sayıları verdiğini kontrol edin. İkisinin neden her zaman aynı sonucu verdiğini açıklayın.
+Kim @ex:ltr-chairs örneğindeki sandalyeleri, biri masaların üstünde, biri altında olmak üzere $t + 1$'er sandalyelik iki sıra olarak görüyor. Bu yüzden $2 \times (t + 1)$ yazıyor. Onun kuralının ve $2t + 2$'nin $t = 1$, 2 ve 3 için aynı sayıları verdiğini kontrol edin. İkisinin neden her zaman aynı sonucu verdiğini açıklayın.
 :::
 
 ::: exercise exr:ltr-take-away {level=3}

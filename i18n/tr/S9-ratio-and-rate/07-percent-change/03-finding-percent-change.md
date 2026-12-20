@@ -18,7 +18,7 @@ Bir ayçiçeği 40 cm'den 52 cm'ye büyüyor. Değişim $52 - 40 = 12$ cm'dir. Y
 Eski bir değerden yeni bir değere **yüzde değişim**, eski değerin yüzdesi olarak yazılan değişimdir. Yeni değer daha büyükse bu bir artıştır, yeni değer daha küçükse bir azalıştır.
 :::
 
-Değişim parçadır, eski değer ise bütündür. Bu yüzden yüzde değişim, @prop:pct-what içindeki gibi bir niceliğin başka bir niceliğin yüzde kaçı olduğunu söyler.
+Değişim parçadır, eski değer ise bütündür. Bu yüzden yüzde değişim, @prop:pct-what önermesindeki gibi bir niceliğin başka bir niceliğin yüzde kaçı olduğunu söyler.
 
 ::: proposition prop:pch-change (Yüzde değişim)
 Bir nicelik eski değeri $x$'ten yeni değeri $y$'ye değişiyor ve $x$ sıfır değil. O zaman yüzde değişim $\%(\tfrac{y - x}{x} \times 100)$'dür. Bu, $\tfrac{y}{x}$ değişim çarpanıyla $\%\left[\left(\tfrac{y}{x} - 1\right) \times 100\right]$ olarak da yazılır.

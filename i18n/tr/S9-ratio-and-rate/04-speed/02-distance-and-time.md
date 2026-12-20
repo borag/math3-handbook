@@ -46,7 +46,7 @@ Tren sabit 90 km/sa hızla gidiyor.
 ::: example ex:spd-not-steady (Örnek olmayan durum: sabit olmayan bir yolculuk)
 Bir otobüs, çok duraklı bir kasabadan geçerek ilk saatinde 30 km gidiyor. İkinci saatinde ana yolda 80 km gidiyor. Yolculuk 2 saatte 110 km. Otobüs ilk yarım saatte ne kadar yol aldı?
 
-@prop:spd-three-facts içindeki bilgiler buna cevap vermez. Bunlar sabit hız ister, yani her saatin aynı büyüklükte bir kutu olmasını. Burada iki kutu 30 km ve 80 km'dir, bu yüzden şerit eşit kutulardan oluşmaz. $110 \div 2 = 55$ km/sa bölmesi bir sayı verir ama otobüs iki saatin hiçbirinde 55 km gitmedi ve $55 \times 0.5 = 27.5$ km ilk yarım saatin yolu değildir. Otobüs o sürenin 10 dakikasında bir durakta beklemiş olabilir. 55 km/sa sayısı yolculuğun ortalama hızıdır ve @sec:average-speed bunu açıklar.
+@prop:spd-three-facts önermesindeki bilgiler buna cevap vermez. Bunlar sabit hız ister, yani her saatin aynı büyüklükte bir kutu olmasını. Burada iki kutu 30 km ve 80 km'dir, bu yüzden şerit eşit kutulardan oluşmaz. $110 \div 2 = 55$ km/sa bölmesi bir sayı verir ama otobüs iki saatin hiçbirinde 55 km gitmedi ve $55 \times 0.5 = 27.5$ km ilk yarım saatin yolu değildir. Otobüs o sürenin 10 dakikasında bir durakta beklemiş olabilir. 55 km/sa sayısı yolculuğun ortalama hızıdır ve @sec:average-speed bunu açıklar.
 :::
 
 ## Saat ve dakika

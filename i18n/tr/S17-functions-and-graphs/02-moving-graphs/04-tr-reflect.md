@@ -20,7 +20,7 @@ $f$ bir fonksiyon olsun ve $f$'nin tanım kümesinde $g(x) = -f(x)$ olsun. O zam
 Tanım kümeleri aynıdır. Tanım kümesindeki $p$ için ancak ve ancak $-q = -f(p) = g(p)$ ise $q = f(p)$ olur.
 :::
 
-Bu harekete **x eksenine göre yansıma** denir. Tanım kümesini korur. Her değerin işaretini değiştirir, bu yüzden $-f$'nin görüntü kümesi, $y$ değeri $f$'nin görüntü kümesinde olan $-y$ sayılarının kümesidir. $x$ ekseni üzerindeki noktalar yerinden oynamaz, bu yüzden $f$ ve $-f$ aynı köklere sahiptir. İki grafik yalnızca bu noktalarda buluşur, çünkü $f(p) = -f(p)$ eşitliği $f(p) = 0$ verir.
+Bu harekete **x eksenine göre yansıma** denir. Tanım kümesini korur. Her değerin işaretini değiştirir, bu yüzden $-f$'nin görüntü kümesi, $y$ değeri $f$'nin görüntü kümesinde olan $-y$ sayılarının kümesidir. $x$ ekseni üzerindeki noktalar yerinden oynamaz, bu yüzden $f$ ve $-f$ aynı köklere sahiptir. İki grafik yalnızca bu noktalarda kesişir, çünkü $f(p) = -f(p)$ eşitliği $f(p) = 0$ verir.
 
 ::: example ex:tr-mirror-parabola
 $y = -x^2$ grafiği, $y = x^2$ parabolünün $x$ eksenine göre görüntüsüdür. Aşağı doğru açılır ve görüntü kümesi $(-\infty, 0]$'dır. Aynı biçimde $y = -\sqrt x$, $x = y^2$ parabolünün alt yarısıdır; görüntü kümesi $(-\infty, 0]$, tanım kümesi $[0, \infty)$'dır.

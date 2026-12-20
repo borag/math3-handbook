@@ -24,7 +24,7 @@ Ben'in elinde pizzanın $\frac{5}{12}$'i kalır. Toplamayla kontrol edin: $\frac
 
 ## Ne kadar fazla?
 
-Çıkarma, “ne kadar fazla?” sorusunu da yanıtlar. Lan $\frac{1}{2}$ litre meyve suyu içiyor. Kim $\frac{1}{5}$ litre içiyor. Lan ne kadar fazla içiyor? @fig:common-difference-bar içindeki gibi bir şerit modeli yardımcı olur.
+Çıkarma, “ne kadar fazla?” sorusunu da cevaplar. Lan $\frac{1}{2}$ litre meyve suyu içiyor. Kim $\frac{1}{5}$ litre içiyor. Lan ne kadar fazla içiyor? @fig:common-difference-bar içindeki gibi bir şerit modeli yardımcı olur.
 
 ::: figure fig:common-difference-bar {fig=s5-common-difference-bar width=0.9}
 Litrenin onda birleriyle çizilmiş iki şerit. Lan'ın şeridi onda 5'tir. Kim'in şeridi onda 2'dir. Soru işareti, Lan'ın şeridinin daha uzun olduğu onda 3'lük kısmı gösterir.

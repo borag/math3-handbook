@@ -10,14 +10,14 @@ Bao, kareli kâğıda dört köşeli bir şekil çiziyor. Şekil bir dikdörtgen
 
 ## Bir üçgende dik açılar
 
-Izgara üzerindeki bir üçgenin her köşesi, iki kenarın buluştuğu noktadır. @thm:ppl-perp gereğince, oradaki açının dik açı olup olmadığını iki kenarın eğimleriyle sınayabiliriz.
+Izgara üzerindeki bir üçgenin her köşesi, iki kenarın kesiştiği noktadır. @thm:ppl-perp gereğince, oradaki açının dik açı olup olmadığını iki kenarın eğimleriyle sınayabiliriz.
 
 ::: proposition prop:ppl-right-angle (Bir köşede dik açı)
-$A$, $B$ ve $C$ aynı doğru üzerinde olmayan üç nokta olsun. $BA$ ve $BC$ doğruları dikey olmasın ve eğimleri $m_1$ ve $m_2$ olsun. O zaman $ABC$ açısı, ancak ve ancak $m_1 \times m_2 = -1$ ise dik açıdır. İki doğrudan biri dikeyse, açı ancak ve ancak diğeri yatay ise dik açıdır.
+$A$, $B$ ve $C$ aynı doğru üzerinde olmayan üç nokta olsun. $BA$ ve $BC$ doğruları düşey olmasın ve eğimleri $m_1$ ve $m_2$ olsun. O zaman $ABC$ açısı, ancak ve ancak $m_1 \times m_2 = -1$ ise dik açıdır. İki doğrudan biri düşeyse, açı ancak ve ancak diğeri yatay ise dik açıdır.
 :::
 
 ::: proof
-$ABC$ açısı, ancak ve ancak $BA$ ve $BC$ doğruları dik ise dik açıdır. İki doğrunun da eğimi varsa bu, @thm:ppl-perp gereğince ancak ve ancak $m_1 \times m_2 = -1$ olduğunda olur. $BA$ dikeyse, $B$'den geçen ve ona dik olan tek doğru, S12 gereğince $B$'den geçen yatay doğrudur. Yani açı ancak ve ancak $BC$ yatay ise dik açıdır. $A$ ve $C$ adları yer değiştirdiğinde de aynısı geçerlidir.
+$ABC$ açısı, ancak ve ancak $BA$ ve $BC$ doğruları dik ise dik açıdır. İki doğrunun da eğimi varsa bu, @thm:ppl-perp gereğince ancak ve ancak $m_1 \times m_2 = -1$ olduğunda olur. $BA$ düşeyse, $B$'den geçen ve ona dik olan tek doğru, S12 gereğince $B$'den geçen yatay doğrudur. Yani açı ancak ve ancak $BC$ yatay ise dik açıdır. $A$ ve $C$ adları yer değiştirdiğinde de aynısı geçerlidir.
 :::
 
 ::: example ex:ppl-right-triangle (Bir dik üçgen)
@@ -67,15 +67,15 @@ $A$, $B$, $C$ ve $D$ dört nokta olsun ve $D$, $AB$ doğrusu üzerinde olmasın.
 ::: proof
 $A$'dan $B$'ye ve $D$'den $C$'ye yürüyüş $u$ yana ve $v$ yukarı olsun. O zaman $A$'dan $D$'ye yürüyüş ile $B$'den $C$'ye yürüyüş de eşittir. Gerçekten, $A = (a_1, a_2)$ ve $D = (d_1, d_2)$ ise $B = (a_1 + u, a_2 + v)$ ve $C = (d_1 + u, d_2 + v)$'dir. Yani $B$'den $C$'ye yürüyüş $d_1 - a_1$ yana ve $d_2 - a_2$ yukarıdır, bu da $A$'dan $D$'ye yürüyüştür.
 
-İki eşit yürüyüş, aynı doğrultulu doğrular verir. $u \neq 0$ ise $AB$ ve $DC$ doğrularının ikisinin de eğimi $\frac{v}{u}$'dur. $u = 0$ ise iki doğru da dikeydir. Doğrular farklıdır, çünkü $D$, $AB$ doğrusu üzerinde değildir. Yani Kısım 1 gereğince $AB$ ve $DC$ paraleldir.
+İki eşit yürüyüş, aynı doğrultulu doğrular verir. $u \neq 0$ ise $AB$ ve $DC$ doğrularının ikisinin de eğimi $\frac{v}{u}$'dur. $u = 0$ ise iki doğru da düşeydir. Doğrular farklıdır, çünkü $D$, $AB$ doğrusu üzerinde değildir. Yani Kısım 1 gereğince $AB$ ve $DC$ paraleldir.
 
 $AD$ ve $BC$ doğruları da farklıdır. $D$, $AB$ doğrusu üzerinde olmadığı için $A$, $B$ ve $D$ aynı doğru üzerinde değildir, dolayısıyla $B$, $AD$ doğrusu üzerinde değildir. $A$'dan $D$'ye ve $B$'den $C$'ye yürüyüşler eşittir, bu yüzden $AD$ ve $BC$ aynı biçimde paraleldir. Yani $ABCD$ bir paralelkenardır.
 :::
 
-Bu sınama, bir paralelkenarın dördüncü köşesini hemen verir. $A = (1, 1)$, $B = (5, 2)$ ve $D = (2, 4)$ ise $C$, $D$'nin $A$'dan $B$'ye yürüyüş kadar, yani 4 yana ve 1 yukarı kaydırılmış hâlidir: $C = (6, 5)$.
+Bu sınama, bir paralelkenarın dördüncü köşesini hemen verir. $A = (1, 1)$, $B = (5, 2)$ ve $D = (2, 4)$ ise $C$, $D$'nin $A$'dan $B$'ye yürüyüş kadar, yani 4 yana ve 1 yukarı ötelenmiş hâlidir: $C = (6, 5)$.
 
 ::: pitfall pit:ppl-wrong-pairs (Yanlış çiftlerdeki kenarlar)
-Nam, $ABCD$'nin paralelkenar olup olmadığını $AB$ ve $BC$'nin eğimlerini karşılaştırarak sınıyor. Bu kenarlar $B$'de buluşur, bu yüzden hiçbir zaman paralel olmazlar. Paralelkenar için karşılıklı kenarları karşılaştırın: $AB$ ile $CD$'yi ve $BC$ ile $DA$'yı. Dik açı için bir köşede buluşan iki kenarı karşılaştırın. Başlamadan önce dört kenarı sırayla yazın.
+Nam, $ABCD$'nin paralelkenar olup olmadığını $AB$ ve $BC$'nin eğimlerini karşılaştırarak sınıyor. Bu kenarlar $B$'de kesişir, bu yüzden hiçbir zaman paralel olmazlar. Paralelkenar için karşılıklı kenarları karşılaştırın: $AB$ ile $CD$'yi ve $BC$ ile $DA$'yı. Dik açı için bir köşede kesişen iki kenarı karşılaştırın. Başlamadan önce dört kenarı sırayla yazın.
 :::
 
 ::: check chk:ppl-shapes

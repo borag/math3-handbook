@@ -19,7 +19,7 @@ Bu kontrol kitabın son sınavıdır. 15 soru içerir ve her bölümden en az bi
 7. $x^2 - 6x + 11$ ifadesini $(x - h)^2 + k$ biçiminde yazın ve en küçük değerini bulun. $x^2 + 4x - 1 = 0$ denklemini tam kareye tamamlama ile çözün.
 8. $2x^2 + 3x - 1 = 0$ denklemini çözün ve formülün nereden geldiğini iki cümleyle anlatın. $k$ hangi sayılar olduğunda $x^2 + kx + 9 = 0$ denkleminin çift katlı kökü vardır?
 9. $x^4 - 5x^2 + 4 = 0$ denklemini çözün.
-10. $y = -2x^2 + 8x - 6$ parabolünün tepe noktasını, eksenini ve eksenlerle kesişim noktalarını bulun ve parabolü kabaca çizin.
+10. $y = -2x^2 + 8x - 6$ parabolünün tepe noktasını, eksenini ve eksenlerle kesişme noktalarını bulun ve parabolü kabaca çizin.
 11. Bir çiftçinin 40 m çiti var. Uzun bir duvarın yanına, çiti diğer üç kenara gelecek biçimde dikdörtgen bir ağıl yapıyor. Ağılın en büyük alanını ve kenarlarını bulun.
 12. $r$ ve $s$, $x^2 - 7x + 3 = 0$ denkleminin kökleri olsun. Önce köklerin var olduğunu gösterin. Sonra denklemi çözmeden $r + s$, $rs$ ve $r^2 + s^2$ değerlerini bulun.
 13. $k$ hangi sayı olduğunda $x^2 - 9x + k = 0$ denkleminin köklerinden biri diğerinin iki katı olur?
@@ -34,4 +34,4 @@ Bu kontrol kitabın son sınavıdır. 15 soru içerir ve her bölümden en az bi
 
 ## Sırada ne var
 
-Bu kitap iki yol açar. S16 Öklid Geometrisi, geometriyi aksiyomlardan ve ispatlardan kurar. Orada bir çemberin teğetleriyle karşılaşırsınız ve bu kitaptaki ispatlar kendi ispatlarınızı yazmanıza yardım eder. S17 Fonksiyonlar ve Grafikler, fonksiyonları genel olarak inceler. Polinomları böler, daha yüksek dereceli polinomların grafiklerini çizer ve bir fonksiyonun tersiyle karşılaşır. İki kitap da bu kitabı gerektirir ve onları istediğiniz sırayla okuyabilirsiniz. Daha sonra S24 Önkalkülüs, parabolü bir konik kesit olarak yeniden ele alır ve N1 Kalkülüs, Bölüm 12'deki teğet eğimi $2at + b$ ifadesini türeve dönüştürür.
+Bu kitap iki yol açar. S16 Öklid Geometrisi, geometriyi aksiyomlardan ve ispatlardan kurar. Orada bir çemberin teğetleriyle karşılaşırsınız ve bu kitaptaki ispatlar kendi ispatlarınızı yazmanıza yardım eder. S17 Fonksiyonlar ve Grafikler, fonksiyonları genel olarak inceler. Polinomları böler, daha yüksek dereceli polinomların grafiklerini çizer ve bir fonksiyonun tersiyle karşılaşır. İki kitap da bu kitabı gerektirir ve onları istediğiniz sırayla okuyabilirsiniz. Daha sonra S24 Önkalkülüs, parabolü bir konik kesit olarak yeniden ele alır ve N1 Analiz, Bölüm 12'deki teğet eğimi $2at + b$ ifadesini türeve dönüştürür.

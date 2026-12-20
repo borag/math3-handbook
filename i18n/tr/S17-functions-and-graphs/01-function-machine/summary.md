@@ -13,8 +13,8 @@ reviewed_by: ""
 5. Bir ifadedeki değeri bulmak için, ifadenin tamamını parantez içinde $x$'in bulunduğu her yere koyun. Genel olarak $f(a + b) \ne f(a) + f(b)$ olur. $mx + c$ kurallarından yalnızca $c = 0$ olanlar toplamı korur.
 6. $\frac{f(x + h) - f(x)}{h}$ fark bölümü, grafiğin $x$ ve $x + h$ üzerindeki noktalarından geçen doğrunun eğimidir.
 7. $f$'nin grafiği, $(x, f(x))$ noktalarının kümesidir. $(a, b)$ noktası ancak ve ancak $a$ tanım kümesindeyse ve $b = f(a)$ ise bu grafiğin üzerindedir.
-8. Düşey doğru testi: Bir nokta kümesi, ancak ve ancak her düşey doğru onunla en fazla bir kez buluşuyorsa bir fonksiyonun grafiğidir.
-9. Bir grafikte tanım kümesi $x$ eksenindeki gölgedir, görüntü kümesi $y$ eksenindeki gölgedir. $f(x) = c$ denkleminin çözümleri, $y = c$ doğrusunun grafikle buluştuğu noktaların altındadır.
+8. Düşey doğru testi: Bir nokta kümesi, ancak ve ancak her düşey doğru onunla en fazla bir kez kesişiyorsa bir fonksiyonun grafiğidir.
+9. Bir grafikte tanım kümesi $x$ eksenindeki gölgedir, görüntü kümesi $y$ eksenindeki gölgedir. $f(x) = c$ denkleminin çözümleri, $y = c$ doğrusunun grafikle kesiştiği noktaların altındadır.
 10. Aralıklar: $[a, b]$, $(a, b)$, $[a, b)$, $(a, b]$, $[a, \infty)$, $(-\infty, b]$ ve diğerleri. Köşeli parantez uç noktayı içerir. $\infty$ yanındaki parantez her zaman yuvarlaktır.
 11. Bir formülün en geniş tanım kümesi, formülün gerçek sayı verdiği $x$ değerlerinin kümesidir: payda 0 olmaz ve karekökün içinde negatif sayı olmaz. Bir durum tanım kümesini daha da küçültebilir.
 12. $a < b$ için $(x - a)(x - b)$ çarpımı $[a, b]$ dışında pozitif, $(a, b)$ içinde negatiftir.

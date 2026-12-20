@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, serinin ikinci kitabından sonra okulun ikinci ya da üçüncü yılındaki bir çocuk içindir. Çocuk 1000'e kadar sayıları toplayabilir ve çıkarabilir, ikişer, beşer ve onar ritmik sayabilir ve basit bir hikâyeyi şeritlerle çizebilir. Başta metni siz yüksek sesle okursunuz, çocuk da resimlere bakar ve soruları yanıtlar. Daha sonra birçok çocuk kitabın bazı bölümlerini kendi başına okur.
+Bu kitap, serinin ikinci kitabından sonra okulun ikinci ya da üçüncü yılındaki bir çocuk içindir. Çocuk 1000'e kadar sayıları toplayabilir ve çıkarabilir, ikişer, beşer ve onar ritmik sayabilir ve basit bir hikâyeyi şeritlerle çizebilir. Başta metni siz yüksek sesle okursunuz, çocuk da resimlere bakar ve soruları cevaplar. Daha sonra birçok çocuk kitabın bazı bölümlerini kendi başına okur.
 
-## Kitap ne öğretir
+## Kitap ne öğretiyor
 
 Kitap üç kısımdan oluşur. Bölüm 1'den Bölüm 5'e kadar çarpma kurulur. Bölüm 1 eşit gruplardan başlar, Bölüm 2 grupları satırlara ve sütunlara yerleştirir, yani bir dizilim oluşturur. Bölüm 3 ve 5'te çarpım tabloları, her biri kendi örüntüsüyle öğrenilir. Bölüm 4 ise $3 \times 7$ işleminin neden $7 \times 3$ ile aynı olduğunu dizilimlerle gösterir. Bu kuralla öğrenilecek işlem sayısı yaklaşık yarıya iner.
 
@@ -29,7 +29,7 @@ Kitabın sonunda çocuk $10 \times 10$'a kadar çarpım tablolarını bilir, kal
 
 Her bölüm, “Aileler için” başlığı altında sizin için yazılmış bir notla başlar. Notta bölümün amacı, olağan hatalar ve nasıl yardım edeceğiniz yer alır. Her bölümün sonundaki notlar fikirlerin kaynaklarını verir.
 
-## Üç olağan güçlük
+## Üç sık güçlük
 
 Kitap özellikle üç güçlük üzerinde çalışır. Bu güçlükler sık görülür ve çocuğun zayıf olduğunu göstermez.
 

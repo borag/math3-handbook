@@ -60,10 +60,10 @@ $$ x^2 - x - 6 = (x - 3)(x + 2) = 0, $$
 ve $x = 3$ ya da $x = -2$. Kontrol: $9 - 3 - 6 = 0$ ve $4 + 2 - 6 = 0$.
 :::
 
-Köklerin bir resmi vardır. $y = x^2 - x - 6$ fonksiyonunun grafiği, $y = x^2 - x - 6$ olan $(x, y)$ noktalarının kümesidir. Kök, $y = 0$ olan bir $x$ sayısıdır, yani grafiğin $x$ ekseniyle buluştuğu bir noktadır (@fig:zp-roots-graph). Bölüm 9 bu tür grafikleri, yani parabolleri inceler.
+Köklerin bir resmi vardır. $y = x^2 - x - 6$ fonksiyonunun grafiği, $y = x^2 - x - 6$ olan $(x, y)$ noktalarının kümesidir. Kök, $y = 0$ olan bir $x$ sayısıdır, yani grafiğin $x$ ekseniyle kesiştiği bir noktadır (@fig:zp-roots-graph). Bölüm 9 bu tür grafikleri, yani parabolleri inceler.
 
 ::: figure fig:zp-roots-graph {fig=s15-zp-roots-graph width=0.5}
-$y = x^2 - x - 6$ grafiği $x$ ekseniyle iki kökte buluşur: $-2$ ve 3. $y$ ekseniyle sabit terimde, yani $-6$'da buluşur.
+$y = x^2 - x - 6$ grafiği $x$ ekseniyle iki kökte kesişir: $-2$ ve 3. $y$ ekseniyle sabit terimde, yani $-6$'da kesişir.
 :::
 
 ::: example ex:zp-factor-2

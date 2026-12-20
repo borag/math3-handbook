@@ -45,7 +45,7 @@ Bir okulun çocuklarının seçtiği sporlar.
 
 ## Nasıl geçti?
 
-Cevaplar @sec:s3-answers içinde. Birkaç kısımlı bir soru, bütün kısımları doğruysa doğrudur. Doğru cevaplarınızı sayın.
+Cevaplar @sec:s3-answers kısmında. Birkaç kısımlı bir soru, bütün kısımları doğruysa doğrudur. Doğru cevaplarınızı sayın.
 
 13 ya da daha fazla doğru yaptıysanız bir sonraki kitaba hazırsınız.
 

@@ -24,7 +24,7 @@ Lan, Ben ve Kim.
 
 Lan ve Ben her zaman doğru cevabı bulamaz. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Öğrenmenin iyi bir yolu budur.
 
-## Hazır bulundurulacak şeyler
+## Elinizin altında bulunması gerekenler
 
 Yalnızca resimlerdeki şeyleri değil, gerçek şeyleri de sayın. Gerçek şeylere dokunabilir ve onları yerinden oynatabilirsiniz. @fig:things-to-have işinize yarayacak şeyleri gösteriyor.
 

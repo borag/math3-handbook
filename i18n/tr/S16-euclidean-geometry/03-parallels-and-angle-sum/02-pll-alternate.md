@@ -97,7 +97,7 @@ $\ell$ bir doğru, $P$ de $\ell$ üzerinde olmayan bir nokta olsun. $P$ noktası
 :::
 
 ::: example ex:pll-test-parallel
-Bir kesen, $\ell$ ve $m$ doğrularını kesiyor. Kesenin $\ell$ ile kesişim noktasındaki bir açı $64^\circ$, $m$ ile kesişim noktasında aynı taraftaki karşı durumlu açı $116^\circ$'dir. $64^\circ + 116^\circ = 180^\circ$ olduğu için doğrular @cor:pll-corresponding-parallel ile paraleldir. İkinci açı $115^\circ$ olsaydı ölçüt hiçbir şey söylemezdi ve aslında doğrular kesişirdi. @sec:pll-postulate bunu ispatlar.
+Bir kesen, $\ell$ ve $m$ doğrularını kesiyor. Kesenin $\ell$ ile kesişme noktasındaki bir açı $64^\circ$, $m$ ile kesişme noktasında aynı taraftaki karşı durumlu açı $116^\circ$'dir. $64^\circ + 116^\circ = 180^\circ$ olduğu için doğrular @cor:pll-corresponding-parallel ile paraleldir. İkinci açı $115^\circ$ olsaydı ölçüt hiçbir şey söylemezdi ve aslında doğrular kesişirdi. @sec:pll-postulate bunu ispatlar.
 :::
 
 ::: pitfall pit:pll-converse-direction (Ölçüt tek yönlüdür)

@@ -18,7 +18,7 @@ reviewed_by: ""
 
 Geri dönmek için bölün. 2500 etmesi için kaç tane 100'lük madenî para gerekir? $2500 \div 100 = 25$ madenî para. 2500 etmesi için kaç tane 10'luk madenî para gerekir? $2500 \div 10 = 250$ madenî para. Değeri küçük madenî paradan daha çok tane gerekir.
 
-## Metreler ve santimetreler
+## Metre ve santimetre
 
 1 m'nin 100 cm olduğunu biliyorsunuz (S2, Bölüm 9). Yani 7 m, $7 \times 100 = 700$ cm eder, 30 m de $30 \times 100 = 3000$ cm eder. Santimetreyi metreye çevirmek için 100'e bölün: 4500 cm, $4500 \div 100 = 45$ m eder. Bölüm 10'da aynısını kilometre, kilogram ve litre ile, 100 yerine 1000 ile yapacaksınız.
 

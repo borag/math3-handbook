@@ -20,4 +20,4 @@ Bölüm 8'de 12'nin $\frac{3}{4}$ kadarı gibi bir sayının kesir kadarını bu
 
 ## Çocukla birlikte okuyan yetişkin için
 
-$\frac{a}{b}$ kesrinin sayı doğrusu üzerinde bir nokta olarak ve tam sayılı kesirlerin toplam olarak anlatımı, yetişkinler için [@wu2011] kaynağının 2. kısmında yer alır. [@ma1999] kaynağının 1. Bölümü, doğal sayılarda onluk bozarak çıkarmayı anlatır. Aynı fikir, @sec:subtracting-mixed içinde bir bütünü dörtte birlere ayırır. Tam sayılı kesirler için şeritler ve sayı doğrularıyla yapılan etkinlikler, [@vandewalle2019] kaynağının 15. ve 16. bölümlerindedir.
+$\frac{a}{b}$ kesrinin sayı doğrusu üzerinde bir nokta olarak ve tam sayılı kesirlerin toplam olarak anlatımı, yetişkinler için [@wu2011] kaynağında Kısım 2'de yer alır. [@ma1999] kaynağında Bölüm 1, doğal sayılarda onluk bozarak çıkarmayı anlatır. Aynı fikir, @sec:subtracting-mixed kısmında bir bütünü dörtte birlere ayırır. Tam sayılı kesirler için şeritler ve sayı doğrularıyla yapılan etkinlikler, [@vandewalle2019] kaynağında Bölüm 15 ve 16'dadır.

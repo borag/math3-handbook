@@ -43,7 +43,7 @@ $a \ne 0$ olsun. $y = a(x - h)^2 + k$ grafiği, $y = ax^2$ grafiğinin $h$ kadar
 ::: proof
 $y = ax^2$ grafiğinin bir $(u, au^2)$ noktasını alın. Bu nokta $(u + h, au^2 + k)$ noktasına gider. Bu nokta yeni grafik üzerindedir, çünkü $a\big((u + h) - h\big)^2 + k = au^2 + k$. Tersine, yeni grafiğin bir $(x, y)$ noktası $(x - h, y - k)$ noktasından gelir ve $y - k = a(x - h)^2$ olduğundan bu nokta $y = ax^2$ grafiği üzerindedir. Yani yeni grafik, ötelenmiş grafiktir.
 
-Kaydırma, $y = ax^2$ grafiğinin tepe noktası $(0, 0)$ noktasını $(h, k)$ noktasına, $x = 0$ eksenini $x = h$ doğrusuna götürür. Sayılarla: her $t$ için
+Öteleme, $y = ax^2$ grafiğinin tepe noktası $(0, 0)$ noktasını $(h, k)$ noktasına, $x = 0$ eksenini $x = h$ doğrusuna götürür. Sayılarla: her $t$ için
 $$ f(h + t) = at^2 + k = a(-t)^2 + k = f(h - t), $$
 yani $x = h$ doğrusunun iki yanında aynı $t$ uzaklığındaki noktaların yüksekliği aynıdır. $a > 0$ ise $f(x) - k = a(x - h)^2 \ge 0$ olur ve eşitlik yalnızca $x = h$ için sağlanır, bu yüzden $(h, k)$ en alçak noktadır. $a < 0$ ise aynı fark $\le 0$ olur ve $(h, k)$ en yüksek noktadır.
 :::
@@ -63,10 +63,10 @@ Tepe noktasını, ekseni ve açılma yönünü okuyun.
 @fig:par-vertex-form, (a) şıkkındaki parabolü tepe noktasıyla, eksenle ve iki simetrik noktayla gösteriyor.
 
 ::: figure fig:par-vertex-form {fig=s15-par-vertex-form width=0.75}
-$y = 2(x - 1)^2 - 3$ grafiği, tepe noktası $(1, -3)$ ve kesikli çizgiyle gösterilen $x = 1$ ekseniyle. $(0, -1)$ ve $(2, -1)$ noktaları eksenin iki yanında aynı yüksekliktedir. Grafik $x$ ekseniyle $1 \pm \sqrt{1.5}$ noktalarında buluşur.
+$y = 2(x - 1)^2 - 3$ grafiği, tepe noktası $(1, -3)$ ve kesikli çizgiyle gösterilen $x = 1$ ekseniyle. $(0, -1)$ ve $(2, -1)$ noktaları eksenin iki yanında aynı yüksekliktedir. Grafik $x$ ekseniyle $1 \pm \sqrt{1.5}$ noktalarında kesişir.
 :::
 
-Tepe noktası biçimi kesişim noktalarını da verir. (a) şıkkında $x = 0$ için $y = 2 \cdot 1 - 3 = -1$. $x$-kesişimleri için $2(x - 1)^2 - 3 = 0$ denklemini çözün: $(x - 1)^2 = \frac{3}{2}$, yani $x = 1 \pm \sqrt{1.5}$, yaklaşık $-0.22$ ve $2.22$. (b) şıkkında $-(x + 2)^2 + 4 = 0$ denkleminden $(x + 2)^2 = 4$ bulunur, yani $x = 0$ ya da $x = -4$.
+Tepe noktası biçimi kesişimleri de verir. (a) şıkkında $x = 0$ için $y = 2 \cdot 1 - 3 = -1$. $x$-kesişimleri için $2(x - 1)^2 - 3 = 0$ denklemini çözün: $(x - 1)^2 = \frac{3}{2}$, yani $x = 1 \pm \sqrt{1.5}$, yaklaşık $-0.22$ ve $2.22$. (b) şıkkında $-(x + 2)^2 + 4 = 0$ denkleminden $(x + 2)^2 = 4$ bulunur, yani $x = 0$ ya da $x = -4$.
 
 ## Resimden denkleme
 

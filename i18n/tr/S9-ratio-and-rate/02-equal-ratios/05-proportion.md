@@ -46,7 +46,7 @@ Adım 2. İç terimleri çarpın. $8 \times 9 = 72$.
 Adım 3. Karşılaştırın. Çarpımlar eşit, bu yüzden orantı doğrudur.
 :::
 
-$3 : 4 = 5 : 6$ için dış çarpım $3 \times 6 = 18$, iç çarpım $4 \times 5 = 20$'dir. Çarpımlar eşit değil, bu yüzden bu orantı yanlıştır. Bu, @sec:same-mix içindeki karşı örnektir.
+$3 : 4 = 5 : 6$ için dış çarpım $3 \times 6 = 18$, iç çarpım $4 \times 5 = 20$'dir. Çarpımlar eşit değil, bu yüzden bu orantı yanlıştır. Bu, @sec:same-mix kısmındaki karşı örnektir.
 
 ## Eksik terimi bulmak
 

@@ -20,7 +20,7 @@ Bütün bu doğru parçalarının uzunluğu aynıdır, çünkü tepe noktası ta
 (a) Yarıçapı $r$, yüksekliği $h$ ve ana doğrusu $l$ olan dik bir koni. (b) Koniden çıkarılan dik üçgen. Dik kenarları $h$ ve $r$, uzun kenarı $l$'dir.
 :::
 
-Yükseklik tepe noktasından tabanın merkezine iner. Yarıçap merkezden çemberin bir noktasına gider. Yükseklik tabana dik olduğu için bunlar dik açıyla buluşur. Ana doğru, bu ikisinin diğer uçlarını birleştirir. Böylece üç doğru parçası, dik kenarları $h$ ve $r$, uzun kenarı $l$ olan bir dik üçgen oluşturur.
+Yükseklik tepe noktasından tabanın merkezine iner. Yarıçap merkezden çemberin bir noktasına gider. Yükseklik tabana dik olduğu için bunlar dik açıyla kesişir. Ana doğru, bu ikisinin diğer uçlarını birleştirir. Böylece üç doğru parçası, dik kenarları $h$ ve $r$, uzun kenarı $l$ olan bir dik üçgen oluşturur.
 
 ::: proposition prop:cone-slant (Koninin ana doğrusu)
 Yarıçapı $r$ ve yüksekliği $h$ olan dik bir koninin ana doğrusu şudur:

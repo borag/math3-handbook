@@ -25,7 +25,7 @@ $$n \times 3 + 1, \quad \text{ya da} \quad 3 \times n + 1.$$
 $n$ harfi bir sayıdır. Örüntünün adım numarasıdır, bu yüzden 1, 2, 3, 100 ya da başka herhangi bir adım numarası olabilir. Herhangi bir adımdaki sayıyı adım numarasından veren kurala örüntünün **genel kural**ı denir.
 
 ::: example ex:ltr-crosses (Lan'ın artıları)
-@sec:grw-steps içindeki Lan'ın artılarında $n$. adımda bir orta karo ve $n$'er karoluk 4 kol var. Sözcüklerle: “Adım numarasını 4 ile çarpın ve 1 ekleyin.” Harfle: $4 \times n + 1$.
+@sec:grw-steps kısmındaki Lan'ın artılarında $n$. adımda bir orta karo ve $n$'er karoluk 4 kol var. Sözcüklerle: “Adım numarasını 4 ile çarpın ve 1 ekleyin.” Harfle: $4 \times n + 1$.
 :::
 
 ::: example ex:ltr-corners (Kim'in köşeleri)

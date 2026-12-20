@@ -7,14 +7,14 @@ reviewed_by: ""
 ---
 
 1. Farklı girdiler farklı çıktılar veriyorsa $f$ fonksiyonu bire birdir: $f(x_1) = f(x_2)$ ise $x_1 = x_2$ olur.
-2. Yatay doğru testi: $f$, ancak ve ancak her yatay doğru grafiğiyle en çok bir noktada buluşuyorsa bire birdir.
+2. Yatay doğru testi: $f$, ancak ve ancak her yatay doğru grafiğiyle en çok bir noktada kesişiyorsa bire birdir.
 3. Tanım kümesi üzerinde artan ya da tanım kümesi üzerinde azalan bir fonksiyon bire birdir. Karşıtı yanlıştır: $\frac1x$ bire birdir ama bütün tanım kümesi üzerinde ne artan ne de azalandır.
 4. $f$, tanım kümesi $A$ ve görüntü kümesi $B$ olan bire bir bir fonksiyon olsun. $f^{-1}$ ters fonksiyonunun tanım kümesi $B$'dir ve $f^{-1}(y)$, $A$ içinde $f(x) = y$ olan tek $x$'tir.
 5. Sadeleştirme kuralları: $A$ içindeki $x$ için $f^{-1}(f(x)) = x$ ve $B$ içindeki $y$ için $f(f^{-1}(y)) = y$. İki kuralı da sağlayan bir $g$ fonksiyonu $f^{-1}$'dir.
 6. $f^{-1}$'i bulmak için $y = f(x)$ denklemini $x$ için çözün. Bunun bir çözümü olduğu $y$ değerleri $f$'nin görüntü kümesini, yani $f^{-1}$'in tanım kümesini oluşturur.
 7. $f^{-1}(x)$ gösterimi $\frac{1}{f(x)}$ değildir.
 8. $(a, b)$ noktası, ancak ve ancak $(b, a)$ noktası $f^{-1}$'in grafiği üzerindeyse $f$'nin grafiği üzerindedir. Bu yüzden $f^{-1}$'in grafiği, $f$'nin grafiğinin $y = x$ doğrusuna göre yansımasıdır.
-9. Artan bir fonksiyonun ters fonksiyonu da artandır. Artan bir $f$ için $f$ ile $f^{-1}$'in grafikleri yalnızca $y = x$ doğrusu üzerinde, yani $f(a) = a$ olan noktalarda buluşur.
+9. Artan bir fonksiyonun ters fonksiyonu da artandır. Artan bir $f$ için $f$ ile $f^{-1}$'in grafikleri yalnızca $y = x$ doğrusu üzerinde, yani $f(a) = a$ olan noktalarda kesişir.
 10. Bire bir olmayan bir fonksiyon, tanım kümesi kısıtlanınca bir ters fonksiyona sahip olur. Karekök, $x^2$ fonksiyonunun $[0, \infty)$ üzerindeki ters fonksiyonudur.
 11. $a > 0$ olmak üzere $a(x - p)^2 + q$ fonksiyonunun $[p, \infty)$ üzerindeki kısıtlamasının $[q, \infty)$ üzerinde $p + \sqrt{\frac{x - q}{a}}$ ters fonksiyonu vardır.
 12. $(f^{-1})^{-1} = f$ ve $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$: çorap ve ayakkabıda olduğu gibi, önce son makineyi geri alın.

@@ -17,7 +17,7 @@ Bir taksi şirketi her yolculuk için sabit bir ücret ve her kilometre için ay
 Bölüm 3'te bir doğrunun eğimini ve düşey ekseni kestiği noktayı bildiğimizde doğrunun denklemini yazmıştık. Uygulamada bu noktayı nadiren biliriz. Lan'ın durumundaki gibi iki noktayı ya da bir noktayı ve eğimi biliriz. Bu bölüm her durumda doğrunun denklemini bulur ve doğrunun hangi noktalarını kullanırsak kullanalım denklemin hep aynı olduğunu ispatlar. Sonra iki noktadan geçen doğruyu, bu noktaların arasındaki değerleri tahmin etmek için kullanır.
 
 ::: note {for=teachers}
-Bölüm, eğimi verilen bir noktadan geçen doğrunun $y - y_1 = m(x - x_1)$ nokta-eğim biçimini ispatlar. Sonra birinci koordinatları farklı iki noktadan, dikey olmayan tam olarak bir doğru geçtiğini ispatlar ve bu doğrunun eğimini ve $y$-kesişimini verir. Tekliğin ispatı salt cebirdir: iki denklemi taraf tarafa çıkarırız. Üçüncü kısım bir hikâyenin iki bilgisini doğrusal bir kurala çevirir. Son kısım, bilinen iki değer arasındaki bir değerin tahmini olan doğrusal interpolasyonu ele alır ve verinin çok dışındaki bir tahmine karşı uyarır. Sık yapılan hatalar şunlardır: $y - (-3)$ içinde kaybedilen bir işaret, dikey ve yatay değişimin farklı sırayla alındığı bir eğim ve 0'a bölen bir dikey doğru formülü. Öğrenciler ayrıca verinin çok dışındaki bir tahmine de güvenir.
+Bölüm, eğimi verilen bir noktadan geçen doğrunun $y - y_1 = m(x - x_1)$ nokta-eğim biçimini ispatlar. Sonra birinci koordinatları farklı iki noktadan, düşey olmayan tam olarak bir doğru geçtiğini ispatlar ve bu doğrunun eğimini ve $y$-kesişimini verir. Tekliğin ispatı salt cebirdir: iki denklemi taraf tarafa çıkarırız. Üçüncü kısım bir hikâyenin iki bilgisini doğrusal bir kurala çevirir. Son kısım, bilinen iki değer arasındaki bir değerin tahmini olan doğrusal interpolasyonu ele alır ve verinin çok dışındaki bir tahmine karşı uyarır. Sık yapılan hatalar şunlardır: $y - (-3)$ içinde kaybedilen bir işaret, düşey ve yatay değişimin farklı sırayla alındığı bir eğim ve 0'a bölen bir düşey doğru formülü. Öğrenciler ayrıca verinin çok dışındaki bir tahmine de güvenir.
 :::
 
 ## Hedefler
@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - eğimi verilen bir noktadan geçen doğrunun denklemini nokta-eğim biçiminde ve eğim-kesişim biçiminde yazmak;
 - verilen iki noktadan geçen doğrunun denklemini yazmak;
-- iki noktanın ne zaman dikey bir doğru verdiğini fark etmek ve onun denklemini yazmak;
+- iki noktanın ne zaman düşey bir doğru verdiğini fark etmek ve onun denklemini yazmak;
 - denklemin, doğrunun kullandığınız iki noktasına bağlı olmadığını açıklamak;
 - bir hikâyenin iki bilgisini doğrusal bir kurala çevirmek ve eğimin ve kesişimin ne anlama geldiğini söylemek;
 - bilinen iki değer arasındaki bir değeri doğrusal interpolasyonla tahmin etmek;
@@ -34,4 +34,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 2'den iki nokta arasındaki [[slope-of-line|eğim]] bilgisine ihtiyacınız var. Bir doğru üzerindeki nokta için Bölüm 2'deki testi de bilmelisiniz. Bir nokta, ancak ve ancak $A$'dan o noktaya eğim $m$ ise $A$'dan geçen ve eğimi $m$ olan doğru üzerindedir. Bölüm 3'ten $y = mx + b$ [[slope-intercept-form|eğim-kesişim biçimini]], [[y-intercept|y-kesişimini]] ve dikey doğruların $x = k$ denklemlerini bilmeniz gerekir. S11, Bölüm 6 ve 7'deki gibi tek bilinmeyenli [[linear-equation|birinci dereceden denklemleri]] çözebilmeli ve S10'daki gibi negatif sayılarla ve kesirlerle işlem yapabilmelisiniz.
+Bölüm 2'den iki nokta arasındaki [[slope-of-line|eğim]] bilgisine ihtiyacınız var. Bir doğru üzerindeki nokta için Bölüm 2'deki testi de bilmelisiniz. Bir nokta, ancak ve ancak $A$'dan o noktaya eğim $m$ ise $A$'dan geçen ve eğimi $m$ olan doğru üzerindedir. Bölüm 3'ten $y = mx + b$ [[slope-intercept-form|eğim-kesişim biçimini]], [[y-intercept|y-kesişimini]] ve düşey doğruların $x = k$ denklemlerini bilmeniz gerekir. S11, Bölüm 6 ve 7'deki gibi tek bilinmeyenli [[linear-equation|birinci dereceden denklemleri]] çözebilmeli ve S10'daki gibi negatif sayılarla ve kesirlerle işlem yapabilmelisiniz.

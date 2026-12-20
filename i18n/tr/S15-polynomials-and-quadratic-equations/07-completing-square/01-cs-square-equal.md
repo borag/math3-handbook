@@ -50,13 +50,13 @@ $k < 0$ ise $u^2 = k$ denkleminin çözümü yoktur. Bu yüzden $(x + h)^2 = k$ 
 
 ## Resim: bir parabol ve bir doğru
 
-Üç durumu görebiliriz. $y = (x - 2)^2$ grafiğini çizin. Grafik bir kâse biçimindedir ve en alçak noktası $(2, 0)$'dır. $(x - 2)^2 = k$ denkleminin bir çözümü, grafiğin $k$ yüksekliğinde olduğu bir $x$ sayısıdır. Bu yüzden $y = k$ yatay doğrusunu çizeriz ve grafikle buluştuğu noktalara bakarız (@fig:cs-shifted).
+Üç durumu görebiliriz. $y = (x - 2)^2$ grafiğini çizin. Grafik bir kâse biçimindedir ve en alçak noktası $(2, 0)$'dır. $(x - 2)^2 = k$ denkleminin bir çözümü, grafiğin $k$ yüksekliğinde olduğu bir $x$ sayısıdır. Bu yüzden $y = k$ yatay doğrusunu çizeriz ve grafikle kesiştiği noktalara bakarız (@fig:cs-shifted).
 
 ::: figure fig:cs-shifted {fig=s15-cs-shifted width=0.8}
-$y = (x - 2)^2$ grafiği ve üç yatay doğru. $y = 9$ doğrusu grafikle $x = -1$ ve $x = 5$ noktalarında buluşur. $y = 0$ doğrusu grafikle yalnızca $x = 2$ noktasında buluşur. $y = -1$ doğrusu grafikle buluşmaz.
+$y = (x - 2)^2$ grafiği ve üç yatay doğru. $y = 9$ doğrusu grafikle $x = -1$ ve $x = 5$ noktalarında kesişir. $y = 0$ doğrusu grafikle yalnızca $x = 2$ noktasında kesişir. $y = -1$ doğrusu grafikle kesişmez.
 :::
 
-$y = 9$ doğrusu grafikle iki noktada buluşur: $x = -1$ ve $x = 5$. Bu noktalar 2'nin iki yanında, ondan aynı 3 uzaklığındadır. $y = 0$ doğrusu grafiğe tek bir noktada, $x = 2$ noktasında değer. $y = -1$ doğrusu bütün grafiğin altında kalır ve çözüm yoktur. Bölüm 9 parabol denen bu grafikleri inceler.
+$y = 9$ doğrusu grafikle iki noktada kesişir: $x = -1$ ve $x = 5$. Bu noktalar 2'nin iki yanında, ondan aynı 3 uzaklığındadır. $y = 0$ doğrusu grafiğe tek bir noktada, $x = 2$ noktasında değer. $y = -1$ doğrusu bütün grafiğin altında kalır ve çözüm yoktur. Bölüm 9 parabol denen bu grafikleri inceler.
 
 ## İkinci bir yöntem: iki kare farkı
 

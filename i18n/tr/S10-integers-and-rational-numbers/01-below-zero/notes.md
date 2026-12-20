@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Pozitif ve negatif sayılarla ilgili bilinen en eski kurallar, Çin'de yazılmış *Matematik Sanatı Üzerine Dokuz Bölüm* adlı kitapta yer alır. Kitabın 8. bölümü, sayma çubuklarının dizilimleriyle birkaç bilinmeyen miktar içeren problemleri çözer ve bu dizilimlerde kazanç ve kayıplarla işlem yapma kurallarını verir [@shen1999]. Liu Hui, 263 yılındaki yorumunda kırmızı çubukların pozitif sayıların, siyah çubukların da negatif sayıların yerine geçtiğini söyler [@shen1999]. Bu iki renk, bu kitapta negatif işaretinin gördüğü işi görüyordu.
+Pozitif ve negatif sayılarla ilgili bilinen en eski kurallar, Çin'de yazılmış *Matematik Sanatı Üzerine Dokuz Bölüm* adlı kitapta yer alır. Kitabın sekizinci bölümü, sayma çubuklarının dizilimleriyle birkaç bilinmeyen miktar içeren problemleri çözer ve bu dizilimlerde kazanç ve kayıplarla işlem yapma kurallarını verir [@shen1999]. Liu Hui, 263 yılındaki yorumunda kırmızı çubukların pozitif sayıların, siyah çubukların da negatif sayıların yerine geçtiğini söyler [@shen1999]. Bu iki renk, bu kitapta negatif işaretinin gördüğü işi görüyordu.
 
 Hindistan'da Brahmagupta, astronomi kitabı *Brahmasphutasiddhanta*'yı 628 yılında yazdı. Kitap, servet ve borçla, yani pozitif ve negatif sayılarla, ve sıfırla hesap yapmanın kurallarını verir [@smith1925]. Avrupa'da negatif sayılar çok daha sonra kabul gördü. On altıncı yüzyılın bazı yazarları onları hâlâ anlamsız ya da yanlış sayılar olarak adlandırıyordu [@smith1925].
 

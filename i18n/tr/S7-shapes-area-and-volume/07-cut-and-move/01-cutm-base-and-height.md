@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir dikdörtgenin bir uzunluğu ve bir genişliği vardır ve bunlar dik açıyla buluşur. Bir paralelkenar ya da bir üçgen yatıktır, bu yüzden kenarları dik açıyla buluşmaz. Bu şekillerin alanını bulmak için iki yeni sözcüğe ihtiyacımız var: taban ve yükseklik.
+Bir dikdörtgenin bir uzunluğu ve bir genişliği vardır ve bunlar dik açıyla kesişir. Bir paralelkenar ya da bir üçgen yatıktır, bu yüzden kenarları dik açıyla kesişmez. Bu şekillerin alanını bulmak için iki yeni sözcüğe ihtiyacımız var: taban ve yükseklik.
 
 ## Bir taban seçin
 

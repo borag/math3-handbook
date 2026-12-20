@@ -26,7 +26,7 @@ Demek ki $\frac{3}{4} \div 3 = \frac{1}{4}$. Pay doğal sayıya bölünüyorsa p
 (a) Bir karenin $\frac{2}{3}$ kadarı. (b) Kare 4 satıra kesilmiştir. Boyalı kısmın bir satırı, yani taralı hücreler, $\frac{2}{12}$ eder.
 :::
 
-Demek ki $\frac{2}{3} \div 4 = \frac{2}{12} = \frac{1}{6}$. 4 kişiye paylaştırmak, parçanın $\frac{1}{4}$ kadarını almaktır, bu yüzden $\frac{2}{3} \div 4 = \frac{1}{4} \times \frac{2}{3}$. Bu, @sec:multiply-by-reciprocal içindeki kuralın yine kendisidir: 4'ün çarpmaya göre tersi $\frac{1}{4}$'dir.
+Demek ki $\frac{2}{3} \div 4 = \frac{2}{12} = \frac{1}{6}$. 4 kişiye paylaştırmak, parçanın $\frac{1}{4}$ kadarını almaktır, bu yüzden $\frac{2}{3} \div 4 = \frac{1}{4} \times \frac{2}{3}$. Bu, @sec:multiply-by-reciprocal kısmındaki kuralın yine kendisidir: 4'ün çarpmaya göre tersi $\frac{1}{4}$'dir.
 
 ::: example ex:fdiv-ribbon-shared (İkiye kesilen kurdele)
 Lan'ın $\frac{3}{5}$ m kurdelesi var. Kurdeleyi 2 eşit parçaya kesiyor. Her parça kaç metre uzunluğundadır? $\frac{3}{5} \div 2 = \frac{3}{5} \times \frac{1}{2} = \frac{3}{10}$ m. Bu 30 cm eder, çünkü $\frac{1}{10}$ m 10 cm'dir.

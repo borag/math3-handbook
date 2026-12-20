@@ -24,7 +24,7 @@ Yunan matematikçiler üç problemi yalnızca cetvel ve pergelle çözmeye çok 
 
 ## Buradan nereye
 
-Bölüm 4 yansımaları inceler. @fig:ruc-two-triangles içindeki $C$ ve $C'$ kesişim noktaları, $AB$ doğrusuna göre birbirinin yansımasıdır. Bölüm 5, bu bölümün ispatlamadan kabul ettiği bilgileri ispatlar. Üç kenarı aynı olan iki üçgen, iki kenarı ve aradaki açısı aynı olan iki üçgen ya da bir kenarı ve uçlarındaki iki açısı aynı olan iki üçgen eştir. Bu bilgilerden @prop:ruc-copy-angle ve @prop:ruc-equidistant ispatlanır, böylece bu bölümdeki her çizim de ispatlanmış olur.
+Bölüm 4 yansımaları inceler. @fig:ruc-two-triangles içindeki $C$ ve $C'$ kesişme noktaları, $AB$ doğrusuna göre birbirinin yansımasıdır. Bölüm 5, bu bölümün ispatlamadan kabul ettiği bilgileri ispatlar. Üç kenarı aynı olan iki üçgen, iki kenarı ve aradaki açısı aynı olan iki üçgen ya da bir kenarı ve uçlarındaki iki açısı aynı olan iki üçgen eştir. Bu bilgilerden @prop:ruc-copy-angle ve @prop:ruc-equidistant ispatlanır, böylece bu bölümdeki her çizim de ispatlanmış olur.
 
 Girişteki bahçıvanlar 3 m, 4 m ve 5 m uzunluğunda ipler kullandı ve üçgenlerinin $C$ köşesinde bir dik açı vardır. Bölüm 9, bunun nedenini Pisagor bağıntısıyla açıklar.
 

@@ -67,7 +67,7 @@ Kim kibrit çöpünden karelerle 2 satırlı bir merdiven yapıyor. Üst üste 1
 :::
 
 ::: exercise exr:grw-frame-ways {level=3}
-Ben $n$ numaralı çerçeveyi $n + 2$ karoluk $n + 2$ satırdan oluşan bir kare olarak görüyor. Bu karenin içinde $n$ karoluk $n$ satırdan oluşan kare bir boşluk var. Onun yolunu kullanarak 10. adımdaki karoları bulun. @exr:grw-frame-ten içindeki sayının aynısını buluyor musunuz?
+Ben $n$ numaralı çerçeveyi $n + 2$ karoluk $n + 2$ satırdan oluşan bir kare olarak görüyor. Bu karenin içinde $n$ karoluk $n$ satırdan oluşan kare bir boşluk var. Onun yolunu kullanarak 10. adımdaki karoları bulun. @exr:grw-frame-ten alıştırmasındaki sayının aynısını buluyor musunuz?
 :::
 
 ::: exercise exr:grw-make {level=3}

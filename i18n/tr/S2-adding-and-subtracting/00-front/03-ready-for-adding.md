@@ -32,16 +32,16 @@ Neredeyse hepsini doğru yaparsanız hazırsınız. Bazılarını yanlış yapar
 
 ## Cevaplar
 
-1. 36. 3 onluk deste ve 6 tek çubuk var. Çalışmak için @sec:bundles-of-ten bölümüne bakın.
-2. 57. 5 onluğu ve 7 birliği var. Çalışmak için @sec:tens-place-ones-place bölümüne bakın.
-3. 84 daha büyüktür: $84 > 48$ ya da $48 < 84$. Önce onluklara bakın: 8 onluk, 4 onluktan fazladır. Çalışmak için @sec:compare ve @sec:signs-to-compare bölümlerine bakın.
-4. 53 ve 63. Her adım bir onluk ekler ve birlikler 3 olarak kalır. Çalışmak için @sec:add-ten-chart bölümüne bakın.
-5. 60 ve 79. Çalışmak için @sec:hundred-chart bölümüne bakın.
-6. 3, çünkü 7 ile 3 on eder. Çalışmak için @sec:pairs-that-make-ten bölümüne bakın.
-7. 14. 6'dan 2 alın ve $8 + 2 = 10$ yapın, sonra kalan 4'ü ekleyin. Çalışmak için @sec:make-ten-to-add bölümüne bakın.
-8. 8. 10'a gelmek için 5 çıkarın, sonra 2 çıkarın. Çalışmak için @sec:break-ten bölümüne bakın.
-9. $9 + 9 = 18$ ve $18 - 9 = 9$. Çalışmak için @sec:zero-and-doubles ve @sec:think-addition bölümlerine bakın.
-10. $40 + 30 = 70$ ve $46 + 20 = 66$. Çalışmak için @sec:add-tens bölümüne bakın.
-11. 4 fazla. 9'dan 13'e doğru sayın: 10, 11, 12, 13. Bu 4 adımdır. Çalışmak için @sec:how-many-more bölümüne bakın.
-12. Dördü buçuk. Yelkovan 6'yı gösterir ve akrep 4 ile 5 arasındaki yolun yarısındadır. Çalışmak için @sec:read-the-clock bölümüne bakın.
-13. 5 ataç uzunluğunda. Çalışmak için @sec:measure-with-units bölümüne bakın.
+1. 36. 3 onluk deste ve 6 tek çubuk var. Çalışmak için @sec:bundles-of-ten kısmına bakın.
+2. 57. 5 onluğu ve 7 birliği var. Çalışmak için @sec:tens-place-ones-place kısmına bakın.
+3. 84 daha büyüktür: $84 > 48$ ya da $48 < 84$. Önce onluklara bakın: 8 onluk, 4 onluktan fazladır. Çalışmak için @sec:compare ve @sec:signs-to-compare kısımlarına bakın.
+4. 53 ve 63. Her adım bir onluk ekler ve birlikler 3 olarak kalır. Çalışmak için @sec:add-ten-chart kısmına bakın.
+5. 60 ve 79. Çalışmak için @sec:hundred-chart kısmına bakın.
+6. 3, çünkü 7 ile 3 on eder. Çalışmak için @sec:pairs-that-make-ten kısmına bakın.
+7. 14. 6'dan 2 alın ve $8 + 2 = 10$ yapın, sonra kalan 4'ü ekleyin. Çalışmak için @sec:make-ten-to-add kısmına bakın.
+8. 8. 10'a gelmek için 5 çıkarın, sonra 2 çıkarın. Çalışmak için @sec:break-ten kısmına bakın.
+9. $9 + 9 = 18$ ve $18 - 9 = 9$. Çalışmak için @sec:zero-and-doubles ve @sec:think-addition kısımlarına bakın.
+10. $40 + 30 = 70$ ve $46 + 20 = 66$. Çalışmak için @sec:add-tens kısmına bakın.
+11. 4 fazla. 9'dan 13'e doğru sayın: 10, 11, 12, 13. Bu 4 adımdır. Çalışmak için @sec:how-many-more kısmına bakın.
+12. Dördü buçuk. Yelkovan 6'yı gösterir ve akrep 4 ile 5 arasındaki yolun yarısındadır. Çalışmak için @sec:read-the-clock kısmına bakın.
+13. 5 ataç uzunluğunda. Çalışmak için @sec:measure-with-units kısmına bakın.

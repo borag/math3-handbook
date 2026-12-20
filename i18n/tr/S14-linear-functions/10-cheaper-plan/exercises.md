@@ -95,7 +95,7 @@ Bir sınıf gezi planlıyor. Otobüs 400, müze her öğrenci için 15 tutuyor. 
 :::
 
 ::: exercise exr:mdl-three-proof {level=3}
-$i = 1, 2, 3$ için $y = m_i x + b_i$ biçimindeki üç doğrusal modelin birimli oranları $m_1 > m_2 > m_3$ olsun. $x_{12}$, $x_{23}$ ve $x_{13}$ ikililerin kesişim noktaları olsun. Şunu ispatlayın:
+$i = 1, 2, 3$ için $y = m_i x + b_i$ biçimindeki üç doğrusal modelin birimli oranları $m_1 > m_2 > m_3$ olsun. $x_{12}$, $x_{23}$ ve $x_{13}$ ikililerin kesişme noktaları olsun. Şunu ispatlayın:
 $$x_{13} = \frac{(m_1 - m_2)x_{12} + (m_2 - m_3)x_{23}}{m_1 - m_3},$$
 yani $x_{13}$, $x_{12}$ ile $x_{23}$ arasındadır. $x_{12} > x_{23}$ olduğunda bunun ortadaki tarife hakkında ne söylediğini açıklayın.
 :::

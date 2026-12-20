@@ -39,7 +39,7 @@ Bir arabanın ve bir otobüsün her dakikadan sonra bulunduğu yerler, aynı öl
 :::
 
 ::: example ex:spd-bus (Sabit olmayan bir yolculuk)
-@fig:spd-not-steady içindeki beş dakikada otobüs 0.5, 0, 0.8, 0.3 ve 0.8 km gidiyor. Eşit sürelerde farklı yollar alıyor, bu yüzden otobüs sabit hızla hareket etmiyor. Otobüs için “bir dakikadaki yol”un tek bir cevabı yoktur. @sec:average-speed içinde böyle bir yolculuk için hangi hızın verileceğini görürsünüz.
+@fig:spd-not-steady içindeki beş dakikada otobüs 0.5, 0, 0.8, 0.3 ve 0.8 km gidiyor. Eşit sürelerde farklı yollar alıyor, bu yüzden otobüs sabit hızla hareket etmiyor. Otobüs için “bir dakikadaki yol”un tek bir cevabı yoktur. @sec:average-speed kısmında böyle bir yolculuk için hangi hızın verileceğini görürsünüz.
 :::
 
 ## Daha hızlı demek daha uzağa ve daha önce demektir

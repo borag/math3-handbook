@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:ctr-circumcentre
 1. Hipotenüs $\sqrt{25 + 144} = 13$ cm'dir ve @prop:ctr-right-triangle ile çevrel çemberin yarıçapı 6.5 cm'dir.
 2. @prop:cir-three-points, $AB$'nin $m$ orta dikmesi ile $BC$'nin $n$ orta dikmesinin kesiştiği adım için.
-3. $m$ ile $n$'nin kesişim noktası $O$'nun üçüncü orta dikme üzerinde olduğunu gösteririz. O zaman üçüncü orta dikme $O$'dan geçer ve bu yüzden $m$ ile $n$'yi orada keser.
+3. $m$ ile $n$'nin kesişme noktası $O$'nun üçüncü orta dikme üzerinde olduğunu gösteririz. O zaman üçüncü orta dikme $O$'dan geçer ve bu yüzden $m$ ile $n$'yi orada keser.
 4. $PA = PC$, çünkü ikisi de yarıçaptır. @thm:iso-perp-bisector ile $P$, $AC$'nin orta dikmesi üzerindedir.
 :::
 
@@ -137,7 +137,7 @@ $P$ noktası $C$ değildir: aksi hâlde $\angle ACB = 90^\circ$ olurdu. $P$'nin 
 ::: solution exr:ctr-circumcentre-position
 $\angle AOB$, $OAB$ üçgeninin bir açısıdır, bu yüzden $\angle AOB < 180^\circ$. $C$ ve $O$ noktaları $AB$ doğrusu üzerinde değildir, bu yüzden ya aynı tarafta ya da zıt taraflardadır. Aynı taraftaysalar @thm:cir-inscribed (a) ile $\angle C = \tfrac{1}{2} \angle AOB < 90^\circ$. Zıt taraflardaysalar @thm:cir-inscribed (b) ile $\angle C = 180^\circ - \tfrac{1}{2} \angle AOB > 90^\circ$. Bu yüzden $\angle C < 90^\circ$ ikinci durumu, $\angle C > 90^\circ$ birinci durumu dışlar.
 
-Şimdi üçgen dar açılı olsun. $O$, $AB$ doğrusu üzerinde olsaydı hem $AB$ üzerinde hem $AB$'nin orta dikmesi üzerinde olurdu, yani $AB$'nin orta noktası olurdu. O zaman $AB$ çevrel çemberin çapı olurdu ve @cor:cir-semicircle (a) ile $\angle C = 90^\circ$ olurdu; bu yanlıştır. Bu yüzden $O$, $AB$ doğrusu üzerinde değildir ve birinci kısımdan $O$, $AB$'ye göre $C$ ile aynı taraftadır. Aynı şekilde $O$, $BC$'ye göre $A$ ile ve $CA$'ya göre $B$ ile aynı taraftadır. Böylece $O$ üçgenin içindedir.
+Şimdi üçgen dar açılı olsun. $O$, $AB$ doğrusu üzerinde olsaydı hem $AB$ üzerinde hem $AB$'nin orta dikmesi üzerinde olurdu, yani $AB$'nin orta noktası olurdu. O zaman $AB$ çevrel çemberin çapı olurdu ve @cor:cir-semicircle (a) ile $\angle C = 90^\circ$ olurdu; bu yanlıştır. Bu yüzden $O$, $AB$ doğrusu üzerinde değildir ve ilk paragraftan $O$, $AB$'ye göre $C$ ile aynı taraftadır. Aynı şekilde $O$, $BC$'ye göre $A$ ile ve $CA$'ya göre $B$ ile aynı taraftadır. Böylece $O$ üçgenin içindedir.
 :::
 
 ::: solution exr:ctr-centroid-parallelogram

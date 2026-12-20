@@ -21,7 +21,7 @@ reviewed_by: ""
 ::: answer chk:drw-read
 1. 9 ve 17. Kontrol edin: $2 \times 3 + 3 = 9$ ve $2 \times 7 + 3 = 17$.
 2. 5 km'lik bir yolculuk: $13 - 3 = 10$ ve $10 \div 2 = 5$.
-3. 0 km'lik bir yolculuk bile açılıştaki 3'ü tutar. Bu yüzden doğru, dikey çizgiyi 0'da değil, 3'te keser.
+3. 0 km'lik bir yolculuk bile açılıştaki 3'ü tutar. Bu yüzden doğru, düşey çizgiyi 0'da değil, 3'te keser.
 :::
 
 ::: answer chk:drw-two-rules
@@ -49,7 +49,7 @@ Girdi 2 için 8, girdi 5 için 17.
 :::
 
 ::: solution exr:drw-stair
-Her basamak 5 yüksekliğindedir. Doğru, dikey çizgiyi $(0, 2)$ noktasında keser.
+Her basamak 5 yüksekliğindedir. Doğru, düşey çizgiyi $(0, 2)$ noktasında keser.
 :::
 
 ::: solution exr:drw-plot-rule
@@ -57,7 +57,7 @@ Her basamak 5 yüksekliğindedir. Doğru, dikey çizgiyi $(0, 2)$ noktasında ke
 :::
 
 ::: solution exr:drw-find-rule
-Doğru, dikey çizgiyi 2'de keser ve her basamak 3 yüksekliğindedir. Kural “$\times 3$, sonra $+ 2$”dir. Kontrol edin: $(1, 5)$ ve $(4, 14)$ doğru üzerindedir ve $3 + 2 = 5$, $12 + 2 = 14$.
+Doğru, düşey çizgiyi 2'de keser ve her basamak 3 yüksekliğindedir. Kural “$\times 3$, sonra $+ 2$”dir. Kontrol edin: $(1, 5)$ ve $(4, 14)$ doğru üzerindedir ve $3 + 2 = 5$, $12 + 2 = 14$.
 :::
 
 ::: solution exr:drw-which-line
@@ -85,11 +85,11 @@ A tarifesi $n + 10$, B tarifesi $3n$'dir. Doğrular $(5, 15)$ noktasında kesiş
 :::
 
 ::: solution exr:drw-through-two
-$(1, 6)$ noktasından $(3, 12)$ noktasına doğru yatayda 2, yukarı 6 gidilir, bu yüzden her basamak 3 yüksekliğindedir. O zaman $1 \times 3 = 3$ ve çıktı 6'dır, yani 3 ekleyin. Kural “$\times 3$, sonra $+ 3$”tür. Doğru, dikey çizgiyi $(0, 3)$ noktasında keser.
+$(1, 6)$ noktasından $(3, 12)$ noktasına doğru yatayda 2, yukarı 6 gidilir, bu yüzden her basamak 3 yüksekliğindedir. O zaman $1 \times 3 = 3$ ve çıktı 6'dır, yani 3 ekleyin. Kural “$\times 3$, sonra $+ 3$”tür. Doğru, düşey çizgiyi $(0, 3)$ noktasında keser.
 :::
 
 ::: solution exr:drw-same-start
-Üç doğru da dikey çizgiyi $(0, 2)$ noktasında keser. Basamakları 1, 2 ve 3 yüksekliğindedir, bu yüzden $3n + 2$ en diktir ve $n + 2$ en az diktir.
+Üç doğru da düşey çizgiyi $(0, 2)$ noktasında keser. Basamakları 1, 2 ve 3 yüksekliğindedir, bu yüzden $3n + 2$ en diktir ve $n + 2$ en az diktir.
 :::
 
 ::: solution exr:drw-parallel

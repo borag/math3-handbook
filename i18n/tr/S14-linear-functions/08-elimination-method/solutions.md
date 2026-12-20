@@ -126,7 +126,7 @@ Bu sistem için $ae - bd$ değerini hesaplayın ve @thm:elm-formula teoremini ku
 ::: solution exr:elm-always-one
 Burada ikinci denklemin katsayıları $b$ ve $-a$'dır. Yani $ae - bd = a \times (-a) - b \times b = -(a^2 + b^2)$. $a$ ve $b$ ikisi birden 0 olmadığı için $a^2 + b^2$ pozitiftir, bu yüzden $ae - bd \neq 0$. @thm:elm-formula ile sistemin her $c$ ve $d$ için tam olarak bir çözümü vardır.
 
-Doğrular diktir. $a$ ve $b$ 0 değilse eğimleri $-\frac{a}{b}$ ve $\frac{b}{a}$'dir ve eğimlerin çarpımı $-1$'dir, Bölüm 5'teki gibi. $b = 0$ ise ilk doğru dikey, ikincisi yataydır. $a = 0$ ise ilki yatay, ikincisi dikeydir.
+Doğrular diktir. $a$ ve $b$ 0 değilse eğimleri $-\frac{a}{b}$ ve $\frac{b}{a}$'dir ve eğimlerin çarpımı $-1$'dir, Bölüm 5'teki gibi. $b = 0$ ise ilk doğru düşey, ikincisi yataydır. $a = 0$ ise ilki yatay, ikincisi düşeydir.
 :::
 
 ::: hint exr:elm-whole

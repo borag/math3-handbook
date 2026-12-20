@@ -36,7 +36,7 @@ $ABCD$ dörtgeni aşağıdakilerden biri doğruysa bir paralelkenardır:
 (d) @fig:pgm-tests (b) içindeki resme bakın. @lem:pgm-diagonals gereği $B$ ve $D$, $AC$ doğrusunun zıt taraflarındadır, bu yüzden $\angle BAC$ ve $\angle DCA$, paralel $AB$ ve $DC$ doğrularının iç ters açılarıdır. @thm:pll-parallel-alternate gereği bunlar eşittir. $AB = CD$ ve ortak kenar $AC$ ile KAK $\triangle BAC \cong \triangle DCA$ verir. Böylece $\angle BCA = \angle DAC$ olur ve bu iç ters açılar, @thm:pll-alternate-parallel gereği $BC \parallel AD$ verir.
 :::
 
-(c) testi dışbükeylik varsayımı istemez, çünkü $O$ kesişim noktası verilmiştir. Diğer üç test dörtgenin dışbükey olduğunu varsayar ve sonraki “Dikkat” kutusu (a) için bunun gerekli olduğunu gösterir.
+(c) testi dışbükeylik varsayımı istemez, çünkü $O$ kesişme noktası verilmiştir. Diğer üç test dörtgenin dışbükey olduğunu varsayar ve sonraki “Dikkat” kutusu (a) için bunun gerekli olduğunu gösterir.
 
 ::: pitfall pit:pgm-crossed (Dört çubuk çaprazlanabilir)
 İkisi 5, ikisi 3 uzunluğunda dört çubuk alın. Bunları, iki uzun çubuk karşılıklı olacak biçimde @fig:pgm-crossed (a) içindeki gibi bir halka olarak birleştirin. $ABCD$ çerçevesinde $AB = CD$ ve $BC = DA$ olur ve bu çerçeve bir paralelkenardır. Ama aynı dört çubuk @fig:pgm-crossed (b) içindeki çerçeveyi de oluşturur. Burada $AB$ ve $CD$ uzun kenarları çaprazlanır. Bu çerçevenin de karşılıklı kenarları eşittir, yine de $AB$ ve $CD$ paralel değildir, çünkü kesişirler. (a) ispatı ilk adımında bozulur: burada $B$ ve $D$, $AC$ doğrusunun aynı tarafındadır ve eşit açılar iç ters açı değildir. Demek ki “karşılıklı kenarlar eşit” ifadesi yalnızca dışbükey bir dörtgen için, ya da $AC$ köşegeninin zıt taraflarında $B$ ve $D$ bulunan bir dörtgen için bir testtir.

@@ -7,17 +7,17 @@ reviewed_by: ""
 ---
 
 ::: answer chk:slp-rise-run
-1. Yatay değişim $6 - 2 = 4$, dikey değişim $9 - 1 = 8$ ve eğim $\tfrac{8}{4} = 2$'dir.
-2. $(-1, 3)$ noktasından $(3, -5)$ noktasına yatay değişim 4, dikey değişim $-8$'dir, bu yüzden eğim $-2$'dir. Ters sırayla yatay değişim $-4$, dikey değişim 8'dir ve eğim yine $\tfrac{8}{-4} = -2$'dir.
-3. $(4, 2)$ ile $(4, -7)$ arasında eğim yoktur, çünkü yatay değişim 0'dır. $(4, 2)$ ile $(0, 2)$ arasındaki eğim 0'dır, çünkü dikey değişim 0'dır.
+1. Yatay değişim $6 - 2 = 4$, düşey değişim $9 - 1 = 8$ ve eğim $\tfrac{8}{4} = 2$'dir.
+2. $(-1, 3)$ noktasından $(3, -5)$ noktasına yatay değişim 4, düşey değişim $-8$'dir, bu yüzden eğim $-2$'dir. Ters sırayla yatay değişim $-4$, düşey değişim 8'dir ve eğim yine $\tfrac{8}{-4} = -2$'dir.
+3. $(4, 2)$ ile $(4, -7)$ arasında eğim yoktur, çünkü yatay değişim 0'dır. $(4, 2)$ ile $(0, 2)$ arasındaki eğim 0'dır, çünkü düşey değişim 0'dır.
 4. Eğim $\tfrac{30}{400} = \tfrac{3}{40}$'tür. Bu, $\tfrac{7.5}{100}$'e eşittir, yani $\%7.5$.
 :::
 
 ::: answer chk:slp-same
 1. Eğim $\frac{11 - 2}{4 - 1} = \frac{9}{3} = 3$'tür. $(1, 2)$ noktasından $(2, 5)$ noktasına eğim $\frac{3}{1} = 3$'tür, aynıdır.
 2. Evet. $(0, 5)$ noktasından $(2, 1)$ noktasına eğim $\frac{-4}{2} = -2$, $(0, 5)$ noktasından $(5, -5)$ noktasına eğim $\frac{-10}{5} = -2$'dir. @prop:slp-test uyarınca üç nokta aynı doğru üzerindedir.
-3. Yatay değişim $4 - (-2) = 6$'dır, bu yüzden dikey değişim $(-\tfrac{1}{2}) \times 6 = -3$'tür. Nokta $(4, 3 + (-3)) = (4, 0)$'dır.
-4. @prop:slp-order uyarınca iki noktayı yer değiştirdiğimizde eğim değişmez. Bu yüzden noktaları, ikinci nokta birincinin sağında olacak biçimde adlandırabiliriz. Doğru dikey olmadığı için yatay değişimler 0 değildir.
+3. Yatay değişim $4 - (-2) = 6$'dır, bu yüzden düşey değişim $(-\tfrac{1}{2}) \times 6 = -3$'tür. Nokta $(4, 3 + (-3)) = (4, 0)$'dır.
+4. @prop:slp-order uyarınca iki noktayı yer değiştirdiğimizde eğim değişmez. Bu yüzden noktaları, ikinci nokta birincinin sağında olacak biçimde adlandırabiliriz. Doğru düşey olmadığı için yatay değişimler 0 değildir.
 :::
 
 ::: answer chk:slp-graph-line
@@ -28,21 +28,21 @@ reviewed_by: ""
 :::
 
 ::: answer chk:slp-reading
-1. $y = 7 - 3x$ aşağı iner, $y = \tfrac{1}{4}x - 2$ yukarı çıkar, $y = -5$ yataydır ve $x = -5$ dikeydir.
+1. $y = 7 - 3x$ aşağı iner, $y = \tfrac{1}{4}x - 2$ yukarı çıkar, $y = -5$ yataydır ve $x = -5$ düşeydir.
 2. Sırayla $y = \tfrac{1}{2}x$, $y = -x$, $y = 2x$, $y = -4x$. İşaretsiz eğim büyüklükleri $\tfrac{1}{2}$, 1, 2 ve 4'tür.
 3. $(1, -2)$ noktasından 2 sağa ve 3 yukarı yürüyerek $(3, 1)$ noktasına, bir daha yürüyerek $(5, 4)$ noktasına ulaşırsınız. Geriye yürümek $(-1, -5)$ noktasını verir.
 4. Eğim, her dakika için $\frac{380 - 500}{10 - 0} = -12$ litredir. Su her dakika 12 litre azalır.
 :::
 
 ::: solution exr:slp-compute
-1. Yatay değişim 4, dikey değişim 8 ve eğim 2'dir.
-2. Yatay değişim $3 - (-1) = 4$, dikey değişim $(-4) - 4 = -8$ ve eğim $-2$'dir.
-3. Yatay değişim 5, dikey değişim 0 ve eğim 0'dır.
-4. Yatay değişim $(-1) - (-3) = 2$, dikey değişim $1 - (-5) = 6$ ve eğim 3'tür.
+1. Yatay değişim 4, düşey değişim 8 ve eğim 2'dir.
+2. Yatay değişim $3 - (-1) = 4$, düşey değişim $(-4) - 4 = -8$ ve eğim $-2$'dir.
+3. Yatay değişim 5, düşey değişim 0 ve eğim 0'dır.
+4. Yatay değişim $(-1) - (-3) = 2$, düşey değişim $1 - (-5) = 6$ ve eğim 3'tür.
 :::
 
 ::: solution exr:slp-order
-$P$'den $Q$'ya yatay değişim $4 - (-2) = 6$, dikey değişim $(-5) - 7 = -12$'dir, bu yüzden eğim $\frac{-12}{6} = -2$'dir. $Q$'dan $P$'ye yatay değişim $-6$, dikey değişim 12'dir, bu yüzden eğim $\frac{12}{-6} = -2$'dir. Yatay ve dikey değişimin ikisi de işaret değiştirir ve iki işaret birden değişince bölüm değişmez.
+$P$'den $Q$'ya yatay değişim $4 - (-2) = 6$, düşey değişim $(-5) - 7 = -12$'dir, bu yüzden eğim $\frac{-12}{6} = -2$'dir. $Q$'dan $P$'ye yatay değişim $-6$, düşey değişim 12'dir, bu yüzden eğim $\frac{12}{-6} = -2$'dir. Yatay ve düşey değişimin ikisi de işaret değiştirir ve iki işaret birden değişince bölüm değişmez.
 :::
 
 ::: solution exr:slp-formula
@@ -66,14 +66,14 @@ Eğimler $\tfrac{30}{360} = \tfrac{1}{12}$, $\tfrac{50}{500} = \tfrac{1}{10}$ ve
 :::
 
 ::: solution exr:slp-missing
-1. Yatay değişim 3'tür, bu yüzden dikey değişim $2 \times 3 = 6$ olmalıdır. Yani $10 - k = 6$ ve $k = 4$.
-2. Dikey değişim 6'dır, bu yüzden yatay değişim $6 \div 3 = 2$ olmalıdır. Yani $6 - k = 2$ ve $k = 4$.
+1. Yatay değişim 3'tür, bu yüzden düşey değişim $2 \times 3 = 6$ olmalıdır. Yani $10 - k = 6$ ve $k = 4$.
+2. Düşey değişim 6'dır, bu yüzden yatay değişim $6 \div 3 = 2$ olmalıdır. Yani $6 - k = 2$ ve $k = 4$.
 :::
 
 ::: solution exr:slp-three-points
 1. Evet. $(-1, -5)$ noktasından $(1, 1)$ noktasına eğim $\tfrac{6}{2} = 3$, $(-1, -5)$ noktasından $(4, 10)$ noktasına eğim $\tfrac{15}{5} = 3$'tür. @prop:slp-test uyarınca üçüncü nokta, ilk ikisinin doğrusu üzerindedir.
 2. Hayır. $(0, 3)$ noktasından $(3, 1)$ noktasına eğim $-\tfrac{2}{3} = -\tfrac{6}{9}$, $(0, 3)$ noktasından $(9, -2)$ noktasına eğim $-\tfrac{5}{9}$'tir. Eğimler farklıdır.
-3. Evet. Üç noktanın da birinci koordinatı 2'dir, bu yüzden hepsi $x = 2$ dikey doğrusu üzerindedir. Burada eğimler yoktur ve eğimlerle yapılan test uygulanmaz.
+3. Evet. Üç noktanın da birinci koordinatı 2'dir, bu yüzden hepsi $x = 2$ düşey doğrusu üzerindedir. Burada eğimler yoktur ve eğimlerle yapılan test uygulanmaz.
 :::
 
 ::: solution exr:slp-on-graph
@@ -101,7 +101,7 @@ $(2, -2)$ noktasından $(0, 4)$ noktasına eğim $\frac{4 - (-2)}{0 - 2} = \frac
 :::
 
 ::: solution exr:slp-error
-Leo dikey değişimi birinci noktadan ikinciye, yatay değişimi ise ikinci noktadan birinciye aldı. Bu yüzden işareti yanlıştır. Mai yatay değişimi dikey değişime böldü. Eğim $\frac{8 - 2}{4 - 1} = \frac{6}{3} = 2$'dir.
+Leo düşey değişimi birinci noktadan ikinciye, yatay değişimi ise ikinci noktadan birinciye aldı. Bu yüzden işareti yanlıştır. Mai yatay değişimi düşey değişime böldü. Eğim $\frac{8 - 2}{4 - 1} = \frac{6}{3} = 2$'dir.
 :::
 
 ::: solution exr:slp-proportional
@@ -111,8 +111,8 @@ Leo dikey değişimi birinci noktadan ikinciye, yatay değişimi ise ikinci nokt
 :::
 
 ::: solution exr:slp-find-point
-1. Yatay değişim $6 - (-2) = 8$'dir, bu yüzden dikey değişim $(-\tfrac{3}{4}) \times 8 = -6$'dır. Nokta $(6, -1)$'dir.
-2. Dikey değişim $11 - 5 = 6$'dır. Yatay değişim $(-\tfrac{3}{4}) \times \text{yatay değişim} = 6$ olmalıdır, bu yüzden yatay değişim $6 \div (-\tfrac{3}{4}) = -8$'dir. Nokta $(-10, 11)$'dir.
+1. Yatay değişim $6 - (-2) = 8$'dir, bu yüzden düşey değişim $(-\tfrac{3}{4}) \times 8 = -6$'dır. Nokta $(6, -1)$'dir.
+2. Düşey değişim $11 - 5 = 6$'dır. Yatay değişim $(-\tfrac{3}{4}) \times \text{yatay değişim} = 6$ olmalıdır, bu yüzden yatay değişim $6 \div (-\tfrac{3}{4}) = -8$'dir. Nokta $(-10, 11)$'dir.
 :::
 
 ::: solution exr:slp-table-line
@@ -124,13 +124,13 @@ $P$'den $M$'ye eğimi bulun ve @prop:slp-test önermesini kullanın.
 :::
 
 ::: solution exr:slp-midpoint
-$P$'den $M$'ye yatay değişim $\frac{x_1 + x_2}{2} - x_1 = \frac{x_2 - x_1}{2}$'dir. $x_1 \neq x_2$ olduğu için bu 0 değildir. Dikey değişim $\frac{y_1 + y_2}{2} - y_1 = \frac{y_2 - y_1}{2}$'dir. Bu yüzden $P$'den $M$'ye eğim şudur:
+$P$'den $M$'ye yatay değişim $\frac{x_1 + x_2}{2} - x_1 = \frac{x_2 - x_1}{2}$'dir. $x_1 \neq x_2$ olduğu için bu 0 değildir. Düşey değişim $\frac{y_1 + y_2}{2} - y_1 = \frac{y_2 - y_1}{2}$'dir. Bu yüzden $P$'den $M$'ye eğim şudur:
 $$\frac{(y_2 - y_1) \div 2}{(x_2 - x_1) \div 2} = \frac{y_2 - y_1}{x_2 - x_1},$$
 yani $PQ$ doğrusunun eğimi. @prop:slp-test uyarınca $M$, $PQ$ doğrusu üzerindedir.
 :::
 
 ::: hint exr:slp-chain
-Her eğimi “dikey değişim = $m$ çarpı yatay değişim” biçiminde yazın ve iki denklemi toplayın.
+Her eğimi “düşey değişim = $m$ çarpı yatay değişim” biçiminde yazın ve iki denklemi toplayın.
 :::
 
 ::: solution exr:slp-chain
@@ -154,5 +154,5 @@ Sekedi, her bir arşın yükseklik için kaç arşın yatay gidildiğine çeviri
 :::
 
 ::: solution exr:slp-seked
-Seked $5\tfrac{1}{4} = \tfrac{21}{4}$ avuçtur. Arşın cinsinden bu, $\tfrac{21}{4} \div 7 = \tfrac{3}{4}$ eder: her arşın yükseklik için $\tfrac{3}{4}$ arşın yatay uzaklık. Bir yüzün yatay değişimi kenarın yarısı, yani 70 arşındır. Bu yüzden yükseklik $70 \div \tfrac{3}{4} = \tfrac{280}{3} = 93\tfrac{1}{3}$ arşındır. Yüzün eğimi dikey değişimin yatay değişime oranıdır: $\tfrac{280}{3} \div 70 = \tfrac{4}{3}$. Bu, $\tfrac{3}{4}$'ün çarpmaya göre tersidir, çünkü seked bir yatay değişimin dikey değişime oranıdır.
+Seked $5\tfrac{1}{4} = \tfrac{21}{4}$ avuçtur. Arşın cinsinden bu, $\tfrac{21}{4} \div 7 = \tfrac{3}{4}$ eder: her arşın yükseklik için $\tfrac{3}{4}$ arşın yatay uzaklık. Bir yüzün yatay değişimi kenarın yarısı, yani 70 arşındır. Bu yüzden yükseklik $70 \div \tfrac{3}{4} = \tfrac{280}{3} = 93\tfrac{1}{3}$ arşındır. Yüzün eğimi düşey değişimin yatay değişime oranıdır: $\tfrac{280}{3} \div 70 = \tfrac{4}{3}$. Bu, $\tfrac{3}{4}$'ün çarpmaya göre tersidir, çünkü seked bir yatay değişimin düşey değişime oranıdır.
 :::

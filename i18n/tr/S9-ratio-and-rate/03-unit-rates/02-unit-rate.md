@@ -20,7 +20,7 @@ Bir market 3 kg portakalı 12'ye satıyor. Leo 5 kg istiyor. Ne öder? “3 kg i
 İkinci niceliğin 1 birim olduğu birimli orana **birim oran** denir. Birim oran, ikinci niceliğin 1 birimine birinci niceliğin ne kadarının karşılık geldiğini söyler.
 :::
 
-Bir birim oranı bulmak için birimli oranın birinci sayısını ikinci sayısına bölün. Portakallar için $12 \div 3 = 4$ ve birim oran kg başına 4'tür. @sec:rates içindeki musluk için yine $12 \div 3 = 4$ ve birim oran dakikada 4 litredir.
+Bir birim oranı bulmak için birimli oranın birinci sayısını ikinci sayısına bölün. Portakallar için $12 \div 3 = 4$ ve birim oran kg başına 4'tür. @sec:rates kısmındaki musluk için yine $12 \div 3 = 4$ ve birim oran dakikada 4 litredir.
 
 ::: example ex:urt-find-unit-rates (Birimli oranlardan birim oranlar)
 - 2 saatte 150 km: $150 \div 2 = 75$, yani saatte 75 km.

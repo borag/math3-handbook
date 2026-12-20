@@ -28,7 +28,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. bir polinomun $x - a$ ya da $ax - b$ ile bölümünden kalanı bölme yapmadan bulmak ve bunu bilinmeyen katsayıları bulmak için kullanmak;
 2. çarpan teoremini ifade etmek ve ispatlamak, bazı kökleri bildiğinizde polinomları çarpanlarına ayırmak için kullanmak;
-3. $n$. dereceden bir polinomun en çok $n$ kökü olduğunu ve yatay bir doğrunun grafiğiyle en çok $n$ noktada buluştuğunu ispatlamak;
+3. $n$. dereceden bir polinomun en çok $n$ kökü olduğunu ve yatay bir doğrunun grafiğiyle en çok $n$ noktada kesiştiğini ispatlamak;
 4. derecesi en çok $n$ olan ve $n + 1$ sayıda aynı değeri alan iki polinomun katsayılarının aynı olduğunu ispatlamak ve bilinmeyen katsayıları bir karşılaştırmayla bulmak;
 5. verilen noktalardan geçen en küçük dereceli polinomu bulmak ve bir değer listesinin sonraki değeri neden belirlemediğini açıklamak.
 

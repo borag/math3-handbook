@@ -20,7 +20,7 @@ Bölüm 1'deki krepler her 3 su bardağı un için 2 yumurta kullanır. Mai 2 ki
 Her 3 su bardağı un için 2 yumurta kullanan bir oran tablosu. İşaretli sütun tariftir. Her sıçrama iki satırı da aynı sayıyla çarpar ya da böler, bu yüzden her sütun $2 : 3$ oranındadır.
 :::
 
-Bir sıçrama her zaman bütün sütuna uygulanır. Yumurtayı 2 ile çarptığınızda su bardağı sayısını da 2 ile çarpmanız gerekir. Bu, @prop:eqr-same-mix içindeki kuraldır, bu yüzden her yeni sütun eskisiyle aynı orandadır. Sütunların sıralı olması gerekmez ve tablonun tarifle başlaması gerekmez.
+Bir sıçrama her zaman bütün sütuna uygulanır. Yumurtayı 2 ile çarptığınızda su bardağı sayısını da 2 ile çarpmanız gerekir. Bu, @prop:eqr-same-mix önermesindeki kuraldır, bu yüzden her yeni sütun eskisiyle aynı orandadır. Sütunların sıralı olması gerekmez ve tablonun tarifle başlaması gerekmez.
 
 Üçüncü bir hamle daha var. 4 yumurtalı ve 6 yumurtalı sütunlara bakın. Birincisi $4 : 6$, ikincisi $6 : 9$'dur. Bunları toplayın: $4 + 6 = 10$ yumurta ve $6 + 9 = 15$ su bardağı. $10 : 15$ sütunu da tablodadır. @fig:eqr-add-columns bu toplamı gösteriyor.
 
@@ -84,7 +84,7 @@ Adım 3. Oranı kontrol edin. $30 \div 2 = 15$ ve $45 \div 3 = 15$, yani sütun 
 | --- | --- | --- | --- | --- |
 | ikinci satır | 3 | 5 | 7 | 9 |
 
-Her sütun iki sayıya da 2 ekler. İlk sütun $2 : 3$'tür ama ikinci sütun $4 : 5$, @sec:same-mix içinde gösterildiği gibi $2 : 3$'e denk değildir. Bu yüzden bu bir oran tablosu değildir. Bir tabloyu sınamak için ikinci satırdaki her sayıyı üstündeki sayıya bölün. Bir oran tablosunda bu bölme sonuçlarının hepsi aynıdır.
+Her sütun iki sayıya da 2 ekler. İlk sütun $2 : 3$'tür ama ikinci sütun $4 : 5$, @sec:same-mix kısmında gösterildiği gibi $2 : 3$'e denk değildir. Bu yüzden bu bir oran tablosu değildir. Bir tabloyu sınamak için ikinci satırdaki her sayıyı üstündeki sayıya bölün. Bir oran tablosunda bu bölme sonuçlarının hepsi aynıdır.
 
 ::: pitfall pit:eqr-table-add (Hamleler iki satıra birden uygulanır)
 Mai'nin 4 yumurta ve 6 su bardaklık bir sütunu var. 5 yumurta istiyor, bu yüzden 1 yumurta ve 1 su bardağı ekleyip 5 ve 7 yazıyor. Bu, @pit:eqr-add-same içindeki toplamsal hatadır. Toplama, ancak tablonun bütün bir sütununu eklediğinizde bir hamledir. Burada 1 yumurta ve 1.5 su bardaklık sütunu ekleyip 5 yumurta ve 7.5 su bardağı bulabilir.

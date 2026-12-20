@@ -34,7 +34,7 @@ Bunlar, kitabın sonundaki dönüm noktası kontrolünün (@sec:s7-milestone-che
 2. (a) Bir üçgenin üç açısı $180^\circ$ eder, bu yüzden C'deki açı $180^\circ - 48^\circ - 75^\circ = 57^\circ$ olur. (b) Yelkovan 60 dakikada $360^\circ$ döner, yani her dakikada $6^\circ$ ve 20 dakikada $20 \times 6 = 120^\circ$ döner. Bkz. Bölüm 2.
 3. (a) Bir eşkenar dörtgen. (b) Evet. Dikdörtgen, dört kenarı ve dört dik açısı olan bir şekildir. Karenin de dört kenarı ve dört dik açısı vardır, bu yüzden kare, bütün kenarları eşit olan bir dikdörtgendir. Bkz. Bölüm 3.
 4. (a) 5 simetri doğrusu. Dönme simetrisinin mertebesi 5'tir ve en küçük dönüş $360^\circ \div 5 = 72^\circ$ olur. (b) H ve A'nın bir simetri doğrusu vardır. H, S ve Z'nin dönme simetrisi vardır: her biri yarım dönüşten sonra kendi üzerine oturur. Bkz. Bölüm 4.
-5. (a) Basamak, yatayda $10 - 6 = 4$ cm ve dikeyde $7 - 4 = 3$ cm'dir. Çevre uzunluğu $10 + 4 + 4 + 3 + 6 + 7 = 34$ cm olur. (b) $36 \div 4 = 9$ cm. Bkz. Bölüm 5.
+5. (a) Basamak, yatayda $10 - 6 = 4$ cm ve düşeyde $7 - 4 = 3$ cm'dir. Çevre uzunluğu $10 + 4 + 4 + 3 + 6 + 7 = 34$ cm olur. (b) $36 \div 4 = 9$ cm. Bkz. Bölüm 5.
 6. Şekli 6 cm'ye 7 cm'lik bir dikdörtgene ve 4 cm'ye 4 cm'lik bir dikdörtgene ayırın. Alan $42 + 16 = 58\ \text{cm}^2$ olur. Ya da 10 cm'ye 7 cm'lik dikdörtgeni alıp 4 cm'ye 3 cm'lik köşeyi çıkarın: $70 - 12 = 58\ \text{cm}^2$. Bkz. Bölüm 6.
 7. (a) $1\ \text{m}^2 = 100 \times 100 = 10\,000\ \text{cm}^2$, bu yüzden $3\ \text{m}^2 = 30\,000\ \text{cm}^2$. (b) $200 \times 150 = 30\,000\ \text{m}^2$. Bir hektar $10\,000\ \text{m}^2$ olduğu için tarla 3 hektardır. Bkz. Bölüm 6.
 8. (a) $8 \times 5 = 40\ \text{cm}^2$. (b) $6 \times 5 \div 2 = 15\ \text{cm}^2$. (c) $(4 + 10) \times 6 \div 2 = 42\ \text{cm}^2$. Bkz. Bölüm 7.

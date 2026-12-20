@@ -41,7 +41,7 @@ $4x^2 = 12x$, $5x^2 + 15x = 0$ ve $x^2 = x$ denklemlerini çözün. $x$'e bölme
 ::: exercise exr:zp-graph-read {level=1}
 (a) $x^2 - x - 6$ polinomunun köklerini @fig:zp-roots-graph içinden okuyun ve hesapla kontrol edin.
 
-(b) Çizim yapmadan $y = x^2 - 4$ grafiğinin $x$ ekseniyle nerede buluştuğunu bulun.
+(b) Çizim yapmadan $y = x^2 - 4$ grafiğinin $x$ ekseniyle nerede kesiştiğini bulun.
 :::
 
 ::: exercise exr:zp-standard-then-factor {level=2}

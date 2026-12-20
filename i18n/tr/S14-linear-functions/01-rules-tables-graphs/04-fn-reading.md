@@ -78,7 +78,7 @@ Adım 4. Üçüncü bir noktayla kontrol edin. $x = 2$ için $3 \times 2 - 2 = 4
 Bölüm 2, $m$'yi yalnızca bir adım arayla duran iki noktadan değil, doğrunun herhangi iki noktasından bulmanın bir yolunu verir. Bölüm 3, grafiğin $m$ ve $b$ sayılarını ayrıntılı biçimde inceler.
 
 ::: pitfall pit:fn-wrong-axis (Yanlış eksenden başlamak)
-Mai, @fig:fn-read içindeki grafikte 4 saatin ücretini bulmak istiyor. Ücret ekseninde 4'ü bulup yatay gidiyor. Yolu doğruya rastlamıyor, çünkü doğru 6 ücretinden başlıyor. Mai şaşırıyor. Yanlış eksenden başlamış. Girdi her zaman yatay eksene yazılır. Bir çıktıyı bulmak için yatay eksenden başlayıp yukarı çıkın. Bir girdiyi bulmak için düşey eksenden başlayıp yatay gidin. Başlamadan önce her eksenin adını söyleyin: “saat yatayda, ücret dikeyde”.
+Mai, @fig:fn-read içindeki grafikte 4 saatin ücretini bulmak istiyor. Ücret ekseninde 4'ü bulup yatay gidiyor. Yolu doğruya rastlamıyor, çünkü doğru 6 ücretinden başlıyor. Mai şaşırıyor. Yanlış eksenden başlamış. Girdi her zaman yatay eksene yazılır. Bir çıktıyı bulmak için yatay eksenden başlayıp yukarı çıkın. Bir girdiyi bulmak için düşey eksenden başlayıp yatay gidin. Başlamadan önce her eksenin adını söyleyin: “saat yatayda, ücret düşeyde”.
 :::
 
 ::: check chk:fn-reading
