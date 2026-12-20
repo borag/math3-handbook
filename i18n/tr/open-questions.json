@@ -1,0 +1,981 @@
+{
+ "about": "Açık sorular: terms and wording not yet decided. Edited by Claude; teachers answer at /inceleme/sorular.",
+ "questions": [
+  {
+   "id": "t-socle",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Cebir",
+   "en": "socle",
+   "current": "kaide",
+   "options": [
+    "kaide",
+    "taban",
+    "sokl"
+   ],
+   "note": "Turkish module theory often writes \"taban\", but taban is already basis; kaide avoids the clash but is less established.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-interior-product",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Geometri ve topoloji",
+   "en": "interior product",
+   "current": "içsel çarpım",
+   "options": [
+    "içsel çarpım",
+    "iç çarpım",
+    "vektörle daraltma"
+   ],
+   "note": "\"iç çarpım\" is the usual geometry term but is already dot-product in the registry.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-coproduct",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "coproduct",
+   "current": "koçarpım",
+   "options": [
+    "koçarpım",
+    "eş çarpım",
+    "toplam"
+   ],
+   "note": "TÜBA \"toplam\" is too generic; ko- follows koçevrim, eş- follows eş boyut; the whole co- family (koeşitleyici, kokoni, kolimit, kotam, kobirim) follows this choice.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-categorical-colimit",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "colimit of a diagram",
+   "current": "diyagramın kolimiti",
+   "options": [
+    "diyagramın kolimiti",
+    "diyagramın eş limiti",
+    "diyagramın ters limiti"
+   ],
+   "note": "depends on the co- prefix decision; \"eşlimit\" is also seen.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-cocomplete-category",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "cocomplete category",
+   "current": "kotam kategori",
+   "options": [
+    "kotam kategori",
+    "eş tam kategori",
+    "kolimitli tam kategori"
+   ],
+   "note": "\"kotam\" is a coinage; follows the co- decision.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-terminal-object",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "terminal object",
+   "current": "son nesne",
+   "options": [
+    "son nesne",
+    "terminal nesne",
+    "varış nesnesi"
+   ],
+   "note": "TÜBA term is unused in courses; \"son\" and \"terminal\" both appear.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-initial-object",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "initial object",
+   "current": "başlangıç nesnesi",
+   "options": [
+    "başlangıç nesnesi",
+    "ilk nesne",
+    "başlayış nesnesi"
+   ],
+   "note": "TÜBA term is unused in courses.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-adjunction",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "adjunction",
+   "current": "eşleniklik",
+   "options": [
+    "eşleniklik",
+    "ek funktörler",
+    "adjoint funktörler"
+   ],
+   "note": "follows adjoint operator = eşlenik operatör; some texts say \"ek (adjoint) funktör\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-sequent",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "sequent",
+   "current": "sekuent",
+   "options": [
+    "sekuent",
+    "ardışık",
+    "dizilim"
+   ],
+   "note": "no settled Turkish term; loanword style as with konfluent, disjonktif.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-sequent-calculus",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "sequent calculus",
+   "current": "sekuent hesabı",
+   "options": [
+    "sekuent hesabı",
+    "ardışık hesabı",
+    "sıralı hesap"
+   ],
+   "note": "follows sequent.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-cut-elimination",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "cut elimination",
+   "current": "kesme elemesi",
+   "options": [
+    "kesme elemesi",
+    "kesmenin elenmesi",
+    "kesim eleme"
+   ],
+   "note": "registry has kesim (graph cut) and eleme kuralı; logic texts favour \"kesme\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-proof-detour",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "detour",
+   "current": "dolambaç",
+   "options": [
+    "dolambaç",
+    "sapma",
+    "dolaylı yol"
+   ],
+   "note": "no standard Turkish term in proof theory.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-inhabitation-problem",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "",
+   "en": "inhabitation-problem",
+   "current": "doluluk problemi",
+   "options": [
+    "doluluk problemi",
+    "tip sakinliği problemi",
+    "boş olmama problemi"
+   ],
+   "note": "no standard Turkish term.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-subject-reduction",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "subject reduction",
+   "current": "özne indirgemesi",
+   "options": [
+    "özne indirgemesi",
+    "tip korunumu",
+    "konu indirgemesi"
+   ],
+   "note": "literal translation; \"tip korunumu\" describes the content.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-dovetailing",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "dovetailing",
+   "current": "dönüşümlü yürütme",
+   "options": [
+    "dönüşümlü yürütme",
+    "kırlangıç kuyruğu yöntemi",
+    "geçmeli yürütme"
+   ],
+   "note": "no standard Turkish term; chosen form says what it does.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-free-theorem",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "free theorem",
+   "current": "bedava teorem",
+   "options": [
+    "bedava teorem",
+    "serbest teorem",
+    "ücretsiz teorem"
+   ],
+   "note": "\"free\" means \"for free\", not \"serbest\" as in free module.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-impredicative-encoding",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "impredicative encoding",
+   "current": "impredikatif kodlama",
+   "options": [
+    "impredikatif kodlama",
+    "öngüsüz kodlama",
+    "kendine gönderimli kodlama"
+   ],
+   "note": "philosophy texts keep \"impredikatif\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-disjunction-property",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "disjunction property",
+   "current": "disjonksiyon özelliği",
+   "options": [
+    "disjonksiyon özelliği",
+    "veya özelliği",
+    "ayrılma özelliği"
+   ],
+   "note": "follows disjonktif normal biçim; \"veya özelliği\" is plainer.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-negative-translation",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Mantık ve temeller",
+   "en": "negative translation",
+   "current": "negatif çeviri",
+   "options": [
+    "negatif çeviri",
+    "olumsuz çeviri",
+    "çifte değilleme çevirisi"
+   ],
+   "note": "either reading is used.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-flat-module",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Cebir",
+   "en": "flat module",
+   "current": "düz modül",
+   "options": [
+    "düz modül",
+    "yassı modül",
+    "flat modül"
+   ],
+   "note": "\"düz\" is most common but some write \"yassı\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-indecomposable-module",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Cebir",
+   "en": "indecomposable module",
+   "current": "ayrışmaz modül",
+   "options": [
+    "ayrışmaz modül",
+    "parçalanamaz modül",
+    "ayrıştırılamaz modül"
+   ],
+   "note": "TÜBA uses \"parçalanamayan\" for irreducible varieties, so \"ayrışmaz\" avoids a clash.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-field-of-values",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "field of values",
+   "current": "değerler alanı",
+   "options": [
+    "değerler alanı",
+    "sayısal değer kümesi",
+    "nümerik değer bölgesi"
+   ],
+   "note": "operator theory papers vary; \"değer kümesi\" alone is codomain.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-lanczos-biorthogonalization",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "Lanczos biorthogonalization",
+   "current": "Lanczos biortogonalleştirmesi",
+   "options": [
+    "Lanczos biortogonalleştirmesi",
+    "Lanczos çift ortogonalleştirmesi",
+    "iki taraflı Lanczos süreci"
+   ],
+   "note": "\"bi-\" is kept in numerical texts; registry has çift modül for bimodule.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-biconjugate-gradient",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "biconjugate gradient method",
+   "current": "çift eşlenik gradyan yöntemi",
+   "options": [
+    "çift eşlenik gradyan yöntemi",
+    "bikonjuge gradyan yöntemi",
+    "iki eşlenik gradyan yöntemi"
+   ],
+   "note": "follows eşlenik gradyan yöntemi; \"bikonjuge\" is also seen.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-bulge-chasing",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "bulge chasing",
+   "current": "tümsek kovalama",
+   "options": [
+    "tümsek kovalama",
+    "çıkıntı kovalama",
+    "şişkinlik kovalama"
+   ],
+   "note": "literal translation; tümsek follows tümsek fonksiyonu.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-complementary-slackness",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "complementary slackness",
+   "current": "tamamlayıcı gevşeklik",
+   "options": [
+    "tamamlayıcı gevşeklik",
+    "tümler gevşeklik",
+    "tamamlayıcı aylaklık"
+   ],
+   "note": "\"tamamlayıcı gevşeklik\" is most usual in OR courses but sits beside aylak değişken.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-slack-variable",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "slack variable",
+   "current": "aylak değişken",
+   "options": [
+    "aylak değişken",
+    "gevşek değişken",
+    "boş değişken"
+   ],
+   "note": "both aylak and gevşek are common in Turkish OR courses.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-simplex-cycling",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "cycling",
+   "current": "döngüye girme",
+   "options": [
+    "döngüye girme",
+    "dönme",
+    "devirlenme"
+   ],
+   "note": "no fixed noun; OR books say \"döngüye girme\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-primal-problem",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "primal problem",
+   "current": "primal problem",
+   "options": [
+    "primal problem",
+    "asıl problem",
+    "birincil problem"
+   ],
+   "note": "OR courses use \"primal\" and \"asıl\" about equally.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-duality-gap",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "duality gap",
+   "current": "dualite boşluğu",
+   "options": [
+    "dualite boşluğu",
+    "dualite aralığı",
+    "dualite farkı"
+   ],
+   "note": "registry mixes dualite and düalite; \"boşluk\" is the usual word.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-water-filling",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Hesaplama",
+   "en": "water-filling",
+   "current": "su doldurma",
+   "options": [
+    "su doldurma",
+    "su doldurma algoritması",
+    "su seviyesi yöntemi"
+   ],
+   "note": "engineering term without a fixed Turkish form.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-twist-map",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "twist map",
+   "current": "burulma dönüşümü",
+   "options": [
+    "burulma dönüşümü",
+    "büküm dönüşümü",
+    "twist dönüşümü"
+   ],
+   "note": "burulma is also torsion; büküm is also flex.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-caustic",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "caustic",
+   "current": "kostik",
+   "options": [
+    "kostik",
+    "yakı eğrisi",
+    "odak eğrisi"
+   ],
+   "note": "optics loanword vs older Turkish \"yakı eğrisi\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-recurrent-point",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "recurrent point",
+   "current": "tekrarlayan nokta",
+   "options": [
+    "tekrarlayan nokta",
+    "kalıcı nokta",
+    "yinelgen nokta"
+   ],
+   "note": "registry has kalıcı durum (Markov) and TÜBA yinelgen durum; dynamics texts say \"tekrarlayan\".",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-equidistributed",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "",
+   "en": "equidistributed",
+   "current": "eşit dağılımlı",
+   "options": [
+    "eşit dağılımlı",
+    "düzgün dağılmış",
+    "eşdağılımlı"
+   ],
+   "note": "\"düzgün dağılmış dizi (mod 1)\" is also common.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-shrinks-nicely",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "",
+   "en": "shrinks-nicely",
+   "current": "düzgünce büzülür",
+   "options": [
+    "düzgünce büzülür",
+    "iyi büzülür",
+    "düzgün daralır"
+   ],
+   "note": "informal phrase from Rudin; no fixed Turkish form.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-lebesgue-differentiation-theorem",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "Lebesgue differentiation theorem",
+   "current": "Lebesgue türev teoremi",
+   "options": [
+    "Lebesgue türev teoremi",
+    "Lebesgue diferansiyelleme teoremi",
+    "Lebesgue türevlenme teoremi"
+   ],
+   "note": "all three are used.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-exponential-rate",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Olasılık ve istatistik",
+   "en": "rate of an exponential law",
+   "current": "üstel dağılımın oran parametresi",
+   "options": [
+    "üstel dağılımın oran parametresi",
+    "üstel dağılımın hızı",
+    "üstel dağılımın yoğunluğu"
+   ],
+   "note": "Poisson process rate is often \"hız/yoğunluk\"; chose \"oran\" to match rate function.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-optional-stopping-theorem",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Olasılık ve istatistik",
+   "en": "optional stopping theorem",
+   "current": "isteğe bağlı durdurma teoremi",
+   "options": [
+    "isteğe bağlı durdurma teoremi",
+    "seçimli durdurma teoremi",
+    "opsiyonel durdurma teoremi"
+   ],
+   "note": "no settled Turkish form.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "t-area-preserving-map",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "area-preserving map",
+   "current": "alan koruyan dönüşüm",
+   "options": [
+    "alan koruyan dönüşüm",
+    "alankorur dönüşüm",
+    "alan koruyan gönderim"
+   ],
+   "note": "same tr as existing equiareal-map; reviewer may want them told apart.",
+   "where": "Kaynak kitaba yeni eklenen bölümler (çevirisi sürüyor)"
+  },
+  {
+   "id": "s-rhs",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Geometri",
+   "en": "RHS congruence rule",
+   "current": "DHK",
+   "options": [
+    "DHK",
+    "DKH",
+    "dik açı-hipotenüs-kenar (kısaltmasız)"
+   ],
+   "note": "Dik üçgenlerde eşlik kuralı. Kısaltma Dik açı, Hipotenüs, Kenar sırasından gelir.",
+   "where": "S16 Bölüm 4"
+  },
+  {
+   "id": "s-intercept",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Geometri",
+   "en": "intercept theorem",
+   "current": "temel orantı teoremi",
+   "options": [
+    "temel orantı teoremi",
+    "kesen teoremi",
+    "Tales teoremi"
+   ],
+   "note": "MEB 'temel orantı teoremi' der. 'kesen' sözcüğü 'secant' için de kullanılıyor; 'Tales teoremi' yarım çemberdeki açı için de söylenir.",
+   "where": "S16 Bölüm 6, 7, 10–12"
+  },
+  {
+   "id": "s-parallel-postulate",
+   "kind": "terim",
+   "level": "ortak",
+   "subject": "Geometri",
+   "en": "parallel postulate",
+   "current": "paralellik aksiyomu",
+   "options": [
+    "paralellik aksiyomu",
+    "paralellik postülatı"
+   ],
+   "note": "Kitap Öklid'in beş ilkesine 'postülat', kendi aksiyomlarına 'aksiyom' diyor.",
+   "where": "S16 Bölüm 1 ve 3"
+  },
+  {
+   "id": "s-whatyouneed",
+   "kind": "yazım",
+   "level": "okul",
+   "subject": "",
+   "en": "What you need (bölüm başı kutusu)",
+   "current": "Başlamadan önce",
+   "options": [
+    "Başlamadan önce",
+    "Neye ihtiyacınız var",
+    "Gerekenler"
+   ],
+   "note": "Bölümün başındaki ön bilgi kutusunun başlığı. Ciltler arasında üç biçim karışmış durumda.",
+   "where": "S12–S17"
+  },
+  {
+   "id": "s-reflex",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Geometri",
+   "en": "reflex angle",
+   "current": "içbükey açı",
+   "options": [
+    "içbükey açı",
+    "yansıma açısı",
+    "180°'den büyük açı"
+   ],
+   "note": "180° ile 360° arasındaki açı.",
+   "where": "S7, S9"
+  },
+  {
+   "id": "s-perpendicular",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Geometri",
+   "en": "perpendicular (line)",
+   "current": "dikme",
+   "options": [
+    "dikme",
+    "dik doğru",
+    "dik"
+   ],
+   "note": "Bir doğruya dik çizilen doğru ya da parça.",
+   "where": "S7, S9, S16"
+  },
+  {
+   "id": "s-circle",
+   "kind": "terim",
+   "level": "ortak",
+   "subject": "Geometri",
+   "en": "circle (curve) / disc (region)",
+   "current": "çember / daire",
+   "options": [
+    "çember / daire",
+    "her ikisine daire"
+   ],
+   "note": "Kitap eğriye 'çember', bölgeye 'daire' diyor; 'yarım çember' ve 'yarım daire' de buna göre.",
+   "where": "S7, S9, S16"
+  },
+  {
+   "id": "s-integer-part",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Sayılar",
+   "en": "integer part",
+   "current": "tam kısım",
+   "options": [
+    "tam kısım",
+    "tam değer"
+   ],
+   "note": "Bir ondalık sayının virgülden önceki kısmı.",
+   "where": "S6, S12"
+  },
+  {
+   "id": "s-coin",
+   "kind": "yazım",
+   "level": "okul",
+   "subject": "Olasılık",
+   "en": "H / T (heads / tails) in figures",
+   "current": "Y / T",
+   "options": [
+    "Y / T",
+    "H / T (İngilizcedeki gibi)"
+   ],
+   "note": "Para atışı resimlerindeki harfler: Yazı / Tura.",
+   "where": "S13 resimleri"
+  },
+  {
+   "id": "s-chance",
+   "kind": "yazım",
+   "level": "okul",
+   "subject": "Olasılık",
+   "en": "games of chance",
+   "current": "şans oyunları",
+   "options": [
+    "şans oyunları",
+    "talih oyunları"
+   ],
+   "note": "Olasılığın tarihçesini anlatan cümlelerde.",
+   "where": "S13"
+  },
+  {
+   "id": "s-s18-title",
+   "kind": "yazım",
+   "level": "okul",
+   "subject": "Cebir",
+   "en": "Exponential Functions and Logarithms (S18 title)",
+   "current": "Üstel Fonksiyonlar ve Logaritmalar",
+   "options": [
+    "Üstel Fonksiyonlar ve Logaritmalar",
+    "Üstel ve Logaritmik Fonksiyonlar"
+   ],
+   "note": "Cildin adı.",
+   "where": "S18"
+  },
+  {
+   "id": "s-room",
+   "kind": "yazım",
+   "level": "okul",
+   "subject": "Ölçme",
+   "en": "bedroom (floor plan label)",
+   "current": "oda",
+   "options": [
+    "oda",
+    "yatak odası"
+   ],
+   "note": "Kat planı resmindeki etiket; 'yatak odası' sığmayabilir.",
+   "where": "S7 resmi s7-arect-plan"
+  },
+  {
+   "id": "s-linquad",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Cebir",
+   "en": "linear-quadratic system",
+   "current": "doğrusal-ikinci dereceden sistem",
+   "options": [
+    "doğrusal-ikinci dereceden sistem",
+    "doğrusal ve ikinci dereceden denklem sistemi"
+   ],
+   "note": "Bir denklemi doğrusal, diğeri ikinci dereceden olan sistem.",
+   "where": "S15"
+  },
+  {
+   "id": "s-rationalize",
+   "kind": "terim",
+   "level": "okul",
+   "subject": "Cebir",
+   "en": "rationalize the denominator",
+   "current": "paydayı rasyonel yapmak",
+   "options": [
+    "paydayı rasyonel yapmak",
+    "paydayı kökten kurtarmak"
+   ],
+   "note": "",
+   "where": "S15 Bölüm 2"
+  },
+  {
+   "id": "s-area-title",
+   "kind": "yazım",
+   "level": "okul",
+   "subject": "Geometri",
+   "en": "Area from rectangles to any polygon (S16 chapter 10 title)",
+   "current": "Dikdörtgenlerden herhangi bir çokgene alan",
+   "options": [
+    "Dikdörtgenlerden herhangi bir çokgene alan",
+    "Alan: dikdörtgenlerden herhangi bir çokgene",
+    "Dikdörtgenden çokgene alan"
+   ],
+   "note": "Bölüm başlığı.",
+   "where": "S16 Bölüm 10"
+  },
+  {
+   "id": "u-parts",
+   "kind": "yazım",
+   "level": "ortak",
+   "subject": "",
+   "en": "parts of a theorem or exercise: (a), (b), 1, 2",
+   "current": "madde",
+   "options": [
+    "madde",
+    "şık",
+    "kısım"
+   ],
+   "note": "Bir önermenin ya da alıştırmanın numaralı parçaları. 'kısım' kitapta 'section' için kullanılıyor.",
+   "where": "Bütün ciltler"
+  },
+  {
+   "id": "u-book-part",
+   "kind": "yazım",
+   "level": "üniversite",
+   "subject": "",
+   "en": "Part I, Part II (of a book)",
+   "current": "Kesim",
+   "options": [
+    "Kesim",
+    "Kısım",
+    "Bölüm grubu"
+   ],
+   "note": "Kitapların büyük parçaları. 'Kısım' section için, 'Bölüm' chapter için kullanılıyor.",
+   "where": "Üniversite ciltleri"
+  },
+  {
+   "id": "u-decimal",
+   "kind": "yazım",
+   "level": "ortak",
+   "subject": "",
+   "en": "decimal point inside formulas ($0.7$)",
+   "current": "nokta (İngilizcedeki gibi)",
+   "options": [
+    "nokta (İngilizcedeki gibi)",
+    "virgül (TDK yazımı)"
+   ],
+   "note": "Metinde Türkçe virgül kullanılıyor; formüllerin içi şimdilik İngilizceyle aynı. Virgüle geçmek araçta değişiklik gerektirir.",
+   "where": "Bütün ciltler"
+  },
+  {
+   "id": "u-mesh",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "mesh (of a partition)",
+   "current": "incelik",
+   "options": [
+    "incelik",
+    "ağ genişliği",
+    "bölüntü normu"
+   ],
+   "note": "Bir bölüntüdeki en uzun alt aralığın uzunluğu.",
+   "where": "N1"
+  },
+  {
+   "id": "u-convergence",
+   "kind": "yazım",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "convergence (noun)",
+   "current": "yakınsaklık",
+   "options": [
+    "yakınsaklık",
+    "yakınsama"
+   ],
+   "note": "Özellik adı olarak 'yakınsaklık', eylem olarak 'yakınsama' mı, yoksa her yerde biri mi?",
+   "where": "N1, N2, C1"
+  },
+  {
+   "id": "u-word",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Cebir",
+   "en": "word (in a free group)",
+   "current": "kelime",
+   "options": [
+    "kelime",
+    "sözcük"
+   ],
+   "note": "Serbest gruplarda harflerden oluşan dizi; 'indirgenmiş kelime'.",
+   "where": "A3"
+  },
+  {
+   "id": "u-nullity",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Cebir",
+   "en": "nullity",
+   "current": "sıfırlık",
+   "options": [
+    "sıfırlık",
+    "çekirdek boyutu",
+    "boşluk boyutu"
+   ],
+   "note": "Bir doğrusal dönüşümün çekirdeğinin boyutu.",
+   "where": "A1"
+  },
+  {
+   "id": "u-dot",
+   "kind": "terim",
+   "level": "ortak",
+   "subject": "Cebir",
+   "en": "dot product / inner product",
+   "current": "iç çarpım (ikisi için)",
+   "options": [
+    "iç çarpım (ikisi için)",
+    "nokta çarpım / iç çarpım",
+    "skaler çarpım / iç çarpım"
+   ],
+   "note": "Okul ciltleri ve A1 ikisine de 'iç çarpım' diyor.",
+   "where": "A1, S21"
+  },
+  {
+   "id": "u-even-part",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Analiz",
+   "en": "even part / odd part (of a function)",
+   "current": "çift kısım / tek kısım",
+   "options": [
+    "çift kısım / tek kısım",
+    "çift bileşen / tek bileşen"
+   ],
+   "note": "",
+   "where": "N1"
+  },
+  {
+   "id": "u-kernel",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Cebir",
+   "en": "kernel (of a homomorphism)",
+   "current": "çekirdek",
+   "options": [
+    "çekirdek",
+    "homomorfizmanın çekirdeği"
+   ],
+   "note": "Tanımda kalın yazılan terim.",
+   "where": "A3"
+  },
+  {
+   "id": "u-conjugation",
+   "kind": "terim",
+   "level": "üniversite",
+   "subject": "Cebir",
+   "en": "conjugation (in a group)",
+   "current": "eşleme",
+   "options": [
+    "eşleme",
+    "eşlenik alma",
+    "konjugasyon"
+   ],
+   "note": "",
+   "where": "A3"
+  }
+ ]
+}
