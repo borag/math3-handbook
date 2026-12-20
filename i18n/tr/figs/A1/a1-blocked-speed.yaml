@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-blocked-speed.py in Turkish.
+'billions of operations per second': 'saniyede milyar işlem'
+'by rows': 'satırlarla'
+'tiled, $t = 64$': 'karolu, $t = 64$'
+'by entries': 'elemanlarla'

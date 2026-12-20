@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-markov-convergence.py in Turkish.
+'sunny $(1, 0, 0)$': 'güneşli $(1, 0, 0)$'
+'cloudy $(0, 1, 0)$': 'bulutlu $(0, 1, 0)$'
+'rainy $(0, 0, 1)$': 'yağmurlu $(0, 0, 1)$'

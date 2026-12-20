@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-trace-det-stability.py in Turkish.
+'stable': 'kararlı'
+'unstable': 'kararsız'
+'saddles': 'eyerler'
+'$\text{saddle}$': '$\text{eyer}$'
+'$\text{node}$': '$\text{düğüm}$'
+'$\text{spiral}$': '$\text{spiral}$'
+'$\text{center}$': '$\text{merkez}$'

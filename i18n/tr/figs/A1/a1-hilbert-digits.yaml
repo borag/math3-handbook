@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-hilbert-digits.py in Turkish.
+'exact': 'kesin'
+'size $n$ of the Hilbert matrix': 'Hilbert matrisinin boyutu $n$'
+'correct digits': 'doğru basamak'
+'float64': 'float64'

@@ -31,7 +31,9 @@ structure check (I001) must pass.
 - Mathematics is shared with English and stays as it is: formulas, labels, numbers in `$...$`.
 - The decimal separator is the **point** in the whole book, in formulas and in prose, so that a number reads the same
   in a sentence and in the formula beside it. The front matter of each volume says so once.
-- Numbers in prose are written as in English, with no thousands separator inside formulas.
+- Thousands: four-digit numbers have no separator (2300). From five digits on, a thin space separates thousands,
+  in prose and in inline math: 25 000, `$25\,000$`. Never a comma (Turkish readers take it as a decimal) and never a
+  dot (the book's decimal sign). Display math keeps the English form, because it must equal the English.
 - Words inside `\text{...}` are translated; the formula around them is not changed.
 
 ## 3a. Everyday words
@@ -83,8 +85,9 @@ Decided while fixing S1 to S6 (with S10 and S11), approved 2026-12-20. Use them 
 - **Box names** exactly as `strings.yaml` prints them: "Kendinizi sınayın", "Dikkat", "Biliyor musunuz?", "Aileler
   için". The parents' note is "Aileler ve öğretmenler için bir not"; its help list starts "Nasıl yardım edebilirsiniz:".
   ("Kendinizi sınayın" is the box name; for checking a result the verb is still "kontrol edin".)
-- **Headings and references.** "Why it works" is "Neden işe yarar". Chapter goals: "Bu bölümde şunları
-  öğreneceksiniz:" then "-mak/-mek" items. A chapter of the book: "Bölüm 4'te", "(Bölüm 4)", "Bölüm 4 ve 5'te",
+- **Headings and references.** "Why it works" is "Neden işe yarar". Chapter goals follow the English
+  lead line: "In this chapter you will learn:" is "Bu bölümde şunları öğreneceksiniz:", "After this chapter you
+  can:" is "Bu bölümün sonunda şunları yapabileceksiniz:"; then "-mak/-mek" items. A chapter of the book: "Bölüm 4'te", "(Bölüm 4)", "Bölüm 4 ve 5'te",
   never "4. bölümde". A figure: "@fig:x içindeki resme bakın", never "@fig:x şekline bakın". Game names are noun
   phrases ("Toplamı kapatma"), not imperatives.
 - **Names.** Ann is Ana. Where the character Kim appears, do not use "kim/kimin" as a question word: "hangi çocuk",
@@ -112,12 +115,51 @@ Decided while fixing S1 to S6 (with S10 and S11), approved 2026-12-20. Use them 
   and of chairs: "sıra". A bar in a bar graph: "sütun"; a bar model: "şerit"; a ribbon: "kurdele". Shaded "boyalı",
   hatched "taralı". A cell of a hundred square: "hücre".
 - **Time.** "saat tam 3", "3 buçuk", "3'ü çeyrek geçe", "4'e çeyrek kala", "saat başı"; never "üç buçuk saat" for a
-  clock reading. Day names are lowercase in a sentence.
+  clock reading. Day names are lowercase in a sentence. Durations in a sentence are written out: "2 saat 30 dakika",
+  "45 saniye", for the English "2 h 30 min", "45 s". Short forms only in compound units (km/sa, m/dk, L/dk) and in
+  figure labels and tables.
 - **English words.** Where the English is about English words (fourteen and forty, tenths, improper), keep the point
   and mark it: "İngilizcede “fourteen” (on dört) …". Do not rewrite it for Turkish; reviewers may propose
   adaptations.
 - **Figure labels.** Place-value headings (birler, onlar, onda birler …) may be longer than the English when the
   picture has room; look at the drawn picture.
+
+## 4c. University volumes: rules decided in the A1 pilot
+
+These hold in every university volume, beside sections 1–4b.
+
+**Logic words.** "if and only if" and "exactly when" are "ancak ve ancak … ise", with the condition before the
+main verb; never "gerek ve yeter koşul", "tam olarak … iken" or a bare "ancak". "exactly one" is "tek bir",
+never "tam bir". "unique" is "tek". Keep every quantifier, negation and direction of an implication exactly:
+the pilot found "some pairs" written as "no pair" and a dropped "not".
+
+**Bold terms.** At a concept's home: `**registry term**suffix (English term)`, the gloss once, only at the home,
+and not when the two words are the same (no "**limit** (limit)"). A sentence never starts with the bold term:
+write "… **term** denir". No bold where the English has none.
+
+**References.** Chapter "Bölüm N", never "N. Bölüm" (a line starting "N." becomes a numbered list); section
+"kısım": "Bu kısımda", "@sec:x kısmında". No suffix after an @ref: "@thm:x gereğince", "@eq:x eşitliğinden",
+"@exr:x alıştırmasında". Citation locators in Turkish: "[@key, Bölüm 8]", "Kısım 3.4", "Ders 20 ile 22 arası", "s. 45".
+
+**Display math.** It keeps the English symbols, their order and the final "." or ",". Words in `\text{}` are
+translated, keeping the number and order of the groups: `\text{ve}`, `\text{yani}`, `\text{eğer }`,
+`\text{şu değerler için: } i = 1, \dots, n`, `\text{uzay: } \mathbb{R}^n`. Put the verb before the display
+("… şudur:"), never a bare "olur." after it. Percent inside display math stays as in the English (`50\%`).
+
+**Suffixes on letters** follow the Turkish letter name: $W$'nin, $k$'nin (ke), $q$'nun, $H$'nin, $A'$'nın.
+
+**Algorithms** in `::: algorithm` blocks are Turkish, with "-In" imperatives: "girdi:", "… için:",
+"$x = …$ olsun", "döndürün" (return). Index terms `[…]{.idx}` are Turkish in base form, suffix outside.
+
+**Fixed words.** ispat, teorem, lemma, önerme, sonuç (corollary), tanım, açıklama (remark), test / test etmek.
+Matrix or vector entry "eleman" ("girdi" only for an algorithm's input). direction "yön". stretch "uzatma"
+(germe is span), shear "kayma", shift "kaydırma". dot product "standart iç çarpım" where the text tells it from
+a general inner product. exact "kesin". library "kütüphane". Lean function "fonksiyon". zero space
+"$\{\mathbf{0}\}$ uzayı" (sıfır uzayı is the null space). Picture in prose "resim". Headings "Ön koşullar",
+"Kendinizi sınayın".
+
+**Names** of theorems and methods keep the person's name in Turkish spelling (Pisagor, Öklid, Gauss);
+Lean code, bibliography keys, URLs and book titles stay as they are.
 
 ## 5. Front matter
 

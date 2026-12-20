@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-circle-ellipse.py in Turkish.
+'(a)~the unit circle, enlarged': '(a)~birim çember, büyütülmüş'
+'(b)~its image under $A$': '(b)~$A$ altındaki görüntüsü'
+'(c)~$\lVert A\mathbf{x}\rVert$ at $\mathbf{x} = (\cos t, \sin t)$': '(c)~$\mathbf{x} = (\cos t, \sin t)$ için $\lVert A\mathbf{x}\rVert$'
