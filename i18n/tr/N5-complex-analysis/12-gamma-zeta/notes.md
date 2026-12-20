@@ -1,0 +1,21 @@
+---
+title: Notlar
+source: content/N5-complex-analysis/12-gamma-zeta/notes.md
+source_hash: "e714400d"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+## Tarihçe
+
+Euler gama fonksiyonunu 1729'da faktöriyellerin bir aradeğerlemesi olarak buldu ve sonra onu @eq:gz-euler-integral içindeki integral olarak yazdı. 1748 tarihli Introductio adlı kitabında, sinüs için olan çarpımla birlikte, @thm:gz-euler-product içindeki asallar üzerinden çarpımı verdi [@euler1748]. Gauss, hipergeometrik seri üzerine yazdığı makalede fonksiyonu inceledi [@gauss1813b]; tanım olarak @eq:gz-gauss içindeki limiti aldı. Weierstrass sonradan $\frac{1}{\Gamma}$ fonksiyonunu @eq:gz-weierstrass çarpımıyla yazdı. Bu çarpım, onun tam fonksiyonları çarpanlara ayırma yöntemine örnek oldu.
+
+Riemann, 1859'da verilen bir sınırın altındaki asalların sayısı üzerine kısa bir makale yazdı [@riemann1859]. Bu makale $\zeta$ fonksiyonunu düzleme devam ettirir, fonksiyonel denklemi iki kez ispatlar, şeritteki sıfırların sayısını tahmin eder ve hipotezi ortaya koyar. Hadamard [@hadamard1896] ve de la Vallée Poussin [@vallee1896], asal sayı teoremini 1896'da @sec:gz-primes içindeki yoldan ispatladılar. Hadamard'ın tezi [@hadamard1892], @thm:gz-gap içindeki boşluk teoremini içerir. @exr:gz-bohr-mollerup içindeki $\Gamma$ fonksiyonunun dışbükeylikle karakterizasyonu Bohr ve Mollerup'a aittir ve Artin onu kısa kitabının temeli yaptı [@artin1931]. Edwards [@edwards1974], Riemann'ın makalesini satır satır okur ve ispatları tamamlar.
+
+## Buradan nereye
+
+N1, Bölüm 12, Stirling formülü ve Euler sabitiyle birlikte $\Gamma$ fonksiyonunu gerçek doğru üzerinde inceler. Bu bölüm o çalışmayı karmaşık düzleme genişletir. Tam fonksiyonlar bölümü, @exr:gz-reflection-product içinde kullanılan sinüs çarpımını ve $\xi(s) = \frac12 s(s - 1) \Lambda(s)$ ifadesini $\zeta$ fonksiyonunun sıfırları üzerinden bir çarpım olarak yazan Hadamard çarpanlara ayırmasını ispatlar. Eliptik fonksiyonlar bölümü iki değişkenli teta fonksiyonlarını kullanır. Sayılar kuramı ciltlerinde T1, $\pi(x)$ için Chebyshev sınırlarını temel yöntemlerle verir ve T3, asal sayı teoremini @thm:gz-no-zeros-line sonucundan ispatlar. N8, @prop:gz-theta sonucunun dayandığı Poisson toplam formülünü ispatlar. G6, bir fonksiyon elemanının Riemann yüzeyini kurar; bu, @sec:gz-monodromy kısmındaki resimdir.
+
+## Başka kitaplar
+
+[@ahlfors1979, Bölüm 8] analitik devamı, monodromi teoremini ve Riemann yüzeylerini; [@ahlfors1979, Bölüm 5] ise gama fonksiyonunu ve zeta fonksiyonunu ele alır. [@steinshakarchi2003, Bölüm 6 ve 7] gama fonksiyonunu, teta ile fonksiyonel denklemi ve asal sayı teoreminin bir ispatını verir. [@needham2023], $\log$ ve $\sqrt z$ fonksiyonlarının devamını yollar boyunca çizer. Lanczos yaklaşımı [@lanczos1964] kaynağından, @alg:gz-zeta içindeki yöntem ise [@borwein2000] kaynağındandır. Mathlib'de [@mathlib2026] gama fonksiyonu `Complex.Gamma` adını taşır; `Complex.GammaIntegral`, `Complex.Gamma_eq_integral`, `Complex.Gamma_add_one`, `Complex.Gamma_one`, `Complex.Gamma_conj` ve `Real.Gamma_one_half_eq` ile birlikte bulunur. @thm:gz-gamma-continuation `Complex.differentiableAt_Gamma`, @cor:gz-gamma-no-zeros `Complex.Gamma_ne_zero` ve @thm:gz-gamma-product `Complex.GammaSeq_tendsto_Gamma` adını taşır. Yansıma ve ikileme formülleri `Complex.Gamma_mul_Gamma_one_sub` ve `Complex.Gamma_mul_Gamma_add_half` adlarını taşır. Beta fonksiyonu `Complex.betaIntegral` adını taşır ve `Complex.Gamma_mul_Gamma_eq_betaIntegral` ile birlikte bulunur. Zeta fonksiyonu `riemannZeta` adını taşır; `zeta_eq_tsum_one_div_nat_cpow`, `riemannZeta_eulerProduct_tprod`, `differentiableAt_riemannZeta` ve `riemannZeta_residue_one` ile birlikte bulunur. Fonksiyonel denklem `riemannZeta_one_sub` ve `completedRiemannZeta_one_sub` adlarını taşır, teta fonksiyonu `jacobiTheta` adını taşır ve `jacobiTheta_S_smul` ile birlikte bulunur, @prop:gz-zeta-bernoulli ise `riemannZeta_neg_nat_eq_bernoulli` adını taşır. @thm:gz-no-zeros-line `riemannZeta_ne_zero_of_one_le_re` adını taşır. @thm:gz-uniqueness, `AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq` sonucundan çıkar. Monodromi teoremi, @prop:gz-lacunary ve @thm:gz-gap Mathlib'de bu biçimlerle yer almaz.

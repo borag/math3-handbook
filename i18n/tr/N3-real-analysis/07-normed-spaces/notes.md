@@ -1,0 +1,23 @@
+---
+title: Notlar
+source: content/N3-real-analysis/07-normed-spaces/notes.md
+source_hash: "e5f72483"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+## Tarihçe
+
+Düzgün yakınsaklık analize bir hata yoluyla girdi. Augustin-Louis Cauchy, 1821 tarihli Cours d'analyse adlı kitabında, sürekli fonksiyonlardan oluşan yakınsak bir serinin toplamının sürekli olduğunu söyledi [@cauchy1821; @bradley2009]. N1, toplamlarında sıçramalar olan sinüs serilerinin bu iddiayı nasıl çürüttüğünü anlatır. 1847'de Philipp Ludwig von Seidel ve George Gabriel Stokes bu tür serilere bir sıçramanın yakınında baktı. İkisi de kendi terimleriyle, yakınsamanın orada istenildiği kadar yavaşladığını buldu [@viertel2021]. Bu, @thm:nsp-uniform-limit içindeki düzgünlük koşulunun sağlanmamasıdır.
+
+Karl Weierstrass, 1856'dan itibaren Berlin'deki derslerinde düzgün yakınsaklığı standart bir kavram hâline getirdi [@oconnor1998w]. Kuvvet serileri üzerine bir makalesi 1841 tarihini taşır ve bu terimi kullanır, ama makale ancak toplu eserlerinde basıldı. Klaus Viertel, kavramın izini Weierstrass'ın öğrencilerinin notlarında sürdü ve bu makalenin son biçimini 1841'den çok sonra aldığını savundu [@viertel2021]. Ulisse Dini, 1878 tarihli kitabında @prop:nsp-dini içindeki teoremi bir aralık için ispatladı [@oconnor2000u].
+
+Normlu fonksiyon uzayları yirminci yüzyılın ilk on yıllarında ortaya çıktı. Frigyes Riesz, $x - Tx = y$ denklemlerini maksimum normlu sürekli fonksiyonlar uzayında inceledi. Burada $T$, birim yuvarı kompakt bir kümeye gönderir. 1918 tarihli makalesi @thm:nsp-riesz-lemma içindeki lemmayı ve @cor:nsp-compact-ball içindeki sonucu içerir [@riesz1918]. Stefan Banach, 1922'de basılan tezinde tam normlu uzayın aksiyomlarını verdi [@banach1922]. Hans Hahn ve Norbert Wiener normlu uzaylara yaklaşık aynı zamanda ulaştı. Albrecht Pietsch bu çizgilerin nasıl birleştiğini anlatır [@pietsch2007]. Banach'ın tezi, Bölüm 8'deki büzülme ilkesini de ispatlar. 1935'te Pascual Jordan ve John von Neumann hangi normların bir iç çarpımdan geldiğini buldu: @exr:nsp-parallelogram alıştırmasında olduğu gibi, paralelkenar kuralını sağlayanlar [@jordanvonneumann1935].
+
+## Buradan nereye
+
+Bölüm 8, büzülme ilkesini tam metrik uzaylarda ispatlar ve onu sürekli fonksiyonların Banach uzaylarında uygular: Neumann serisine, integral denklemlerine ve Picard ve Lindelöf teoremine. Bölüm 9, çoğu sürekli fonksiyonun hiçbir noktada türevi olmadığını göstermek için $C[0, 1]$ uzayının tamlığını kullanır. Bölüm 10, $C(K)$ uzayının kompakt kümelerini Arzelà-Ascoli teoremiyle bulur. Bu, @cor:nsp-compact-ball sonucunun bu uzaydaki karşılığı olan cevaptır. Bölüm 11, Banach uzayları arasındaki bir dönüşümün türevini $L(V, W)$ uzayının bir elemanı olarak tanımlar. Bölüm 14, Stone-Weierstrass teoremini $C(K)$ içinde ispatlar ve @exr:nsp-riesz-best içindeki kompaktlıkla polinomlarla en iyi yaklaşımları bulur. N rafında ölçü üzerine olan cilt, $C[a, b]$ uzayını $\lVert f \rVert_p$ normları için tamamlayan $L^p$ Banach uzaylarını kurar. Fonksiyonel analiz cildi N7, Banach uzaylarını ve sınırlı doğrusal dönüşümleri genel olarak inceler. @exr:nsp-dual-c0 içindeki $c_0$ uzayının dualı gibi dual uzayları, Hahn ve Banach teoremlerini ve Riesz'in kompakt operatörlerini ele alır.
+
+## Başka kitaplar
+
+[@rudin1976, Bölüm 7] düzgün yakınsaklığı, onun integraller ve türevlerle ilişkisini ve sup normlu $C(X)$ uzayını ele alır. [@pugh2015, Bölüm 4] fonksiyon uzaylarını düzgün yakınsaklık, M-testi ve Dini teoremiyle ve çok sayıda resimle ele alır. [@tao2016b, Bölüm 3 ve 4] metrik uzaylar arasındaki dönüşümler için düzgün yakınsaklığı ve düzgün metriği ele alır. [@searcoid2006] normlu uzayları ve fonksiyon uzaylarının tamlığını çok sayıda örnekle ele alır. Mathlib, normlu bir uzayı `NormedAddCommGroup` ve `NormedSpace` ile kurar. Düzgün yakınsaklık `TendstoUniformly` ve `TendstoUniformlyOn` ile verilir. @thm:nsp-uniform-limit için `TendstoUniformly.continuous`, @def:nsp-uniformly-cauchy için `UniformCauchySeqOn` kullanılır. Sınırlı sürekli fonksiyonlar `BoundedContinuousFunction` ile verilir ve `BoundedContinuousFunction.instCompleteSpace` örneğiyle tamdır. M-testi `tendstoUniformlyOn_tsum`, Dini teoremi `Monotone.tendstoUniformly_of_forall_tendsto` ile verilir. Sınırlı doğrusal dönüşümler `ContinuousLinearMap` ile, norm `ContinuousLinearMap.opNorm` ile, sınır `ContinuousLinearMap.opNorm_le_bound` ile verilir. Sonlu boyutta `LinearMap.continuous_of_finiteDimensional` ve `FiniteDimensional.complete`, @cor:nsp-finite-dim sonucunu verir. Riesz lemması `riesz_lemma` ile verilir. Bir operatörün üstel fonksiyonu `NormedSpace.exp` ile verilir [@mathlib2026].

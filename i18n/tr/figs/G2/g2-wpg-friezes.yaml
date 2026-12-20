@@ -1,0 +1,8 @@
+# The labels of figs/G2/g2-wpg-friezes.py in Turkish.
+'hop': 'sekme'
+'step': 'adım'
+'sidle': 'yan yürüyüş'
+'spinning hop': 'dönen sekme'
+'spinning sidle': 'dönen yan yürüyüş'
+'jump': 'sıçrama'
+'spinning jump': 'dönen sıçrama'
