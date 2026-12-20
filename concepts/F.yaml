@@ -4181,6 +4181,296 @@
   home: F6/04-yoneda/06-yon-elements
   prerequisites: [presheaf, category]
   mathlib: CategoryTheory.Functor.Elements
+# F6 Chapter 5: Limits and colimits
+- id: terminal-object
+  term:
+    en: terminal object
+    vi: vật cuối
+  forms:
+    en: [terminal objects]
+    vi: [các vật cuối]
+  home: F6/05-limits/01-lim-products
+  prerequisites: [category]
+  mathlib: CategoryTheory.Limits.IsTerminal
+- id: initial-object
+  term:
+    en: initial object
+    vi: vật đầu
+  forms:
+    en: [initial objects]
+    vi: [các vật đầu]
+  home: F6/05-limits/01-lim-products
+  prerequisites: [category]
+  mathlib: CategoryTheory.Limits.IsInitial
+- id: categorical-product
+  term:
+    en: product in a category
+    vi: tích trong một phạm trù
+  forms:
+    en: [categorical product, categorical products, products in a category]
+    vi: [tích phạm trù]
+  home: F6/05-limits/01-lim-products
+  prerequisites: [category]
+  mathlib: CategoryTheory.Limits.prod
+- id: coproduct
+  term:
+    en: coproduct
+    vi: đối tích
+  forms:
+    en: [coproducts]
+    vi: [các đối tích]
+  home: F6/05-limits/01-lim-products
+  prerequisites: [category, categorical-product]
+  mathlib: CategoryTheory.Limits.coprod
+- id: equalizer
+  term:
+    en: equalizer
+    vi: bộ cân bằng
+  forms:
+    en: [equalizers]
+    vi: [các bộ cân bằng]
+  home: F6/05-limits/02-lim-equalizers
+  prerequisites: [category, monomorphism]
+  mathlib: CategoryTheory.Limits.equalizer
+- id: coequalizer
+  term:
+    en: coequalizer
+    vi: bộ đối cân bằng
+  forms:
+    en: [coequalizers]
+    vi: [các bộ đối cân bằng]
+  home: F6/05-limits/02-lim-equalizers
+  prerequisites: [category, equalizer]
+  mathlib: CategoryTheory.Limits.coequalizer
+- id: pullback-square
+  term:
+    en: pullback square
+    vi: hình vuông tích thớ
+  forms:
+    en: [pullback squares, fibre product, fibre products]
+    vi: [các hình vuông tích thớ, tích thớ, các tích thớ]
+  home: F6/05-limits/03-lim-pullbacks
+  prerequisites: [categorical-product, equalizer]
+  mathlib: CategoryTheory.IsPullback
+- id: pushout-square
+  term:
+    en: pushout square
+    vi: hình vuông đối tích thớ
+  forms:
+    en: [pushout squares, pushout, pushouts]
+    vi: [các hình vuông đối tích thớ, đối tích thớ, các đối tích thớ]
+  home: F6/05-limits/03-lim-pullbacks
+  prerequisites: [coproduct, coequalizer]
+  mathlib: CategoryTheory.IsPushout
+- id: diagram-in-category
+  term:
+    en: diagram in a category
+    vi: biểu đồ trong một phạm trù
+  forms:
+    en: [diagrams in a category]
+    vi: [các biểu đồ trong một phạm trù]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [functor, small-category]
+- id: cone-over-diagram
+  term:
+    en: cone over a diagram
+    vi: nón trên một biểu đồ
+  forms:
+    en: [cones over a diagram]
+    vi: [các nón trên một biểu đồ]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [diagram-in-category, natural-transformation]
+  mathlib: CategoryTheory.Limits.Cone
+- id: cocone
+  term:
+    en: cocone over a diagram
+    vi: đối nón trên một biểu đồ
+  forms:
+    en: [cocone, cocones, cocones over a diagram]
+    vi: [đối nón]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [diagram-in-category, natural-transformation]
+  mathlib: CategoryTheory.Limits.Cocone
+- id: categorical-limit
+  term:
+    en: limit of a diagram
+    vi: giới hạn của một biểu đồ
+  forms:
+    en: [limits of a diagram, limits of diagrams]
+    vi: [giới hạn của biểu đồ]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [cone-over-diagram, terminal-object]
+  mathlib: CategoryTheory.Limits.IsLimit
+- id: categorical-colimit
+  term:
+    en: colimit of a diagram
+    vi: đối giới hạn của một biểu đồ
+  forms:
+    en: [colimit, colimits, colimits of diagrams]
+    vi: [đối giới hạn]
+  home: F6/05-limits/04-lim-general
+  prerequisites: [cocone, initial-object]
+  mathlib: CategoryTheory.Limits.IsColimit
+- id: complete-category
+  term:
+    en: complete category
+    vi: phạm trù đầy đủ
+  forms:
+    en: [complete categories]
+    vi: [các phạm trù đầy đủ]
+  home: F6/05-limits/05-lim-construction
+  prerequisites: [categorical-limit]
+  mathlib: CategoryTheory.Limits.HasLimits
+- id: cocomplete-category
+  term:
+    en: cocomplete category
+    vi: phạm trù đối đầy đủ
+  forms:
+    en: [cocomplete categories, cocomplete]
+    vi: [các phạm trù đối đầy đủ]
+  home: F6/05-limits/05-lim-construction
+  prerequisites: [categorical-colimit]
+  mathlib: CategoryTheory.Limits.HasColimits
+- id: preserves-limits
+  term:
+    en: preserves limits
+    vi: bảo toàn giới hạn
+  forms:
+    en: [preserve limits, preserving limits]
+    vi: [bảo toàn các giới hạn]
+  home: F6/05-limits/06-lim-preservation
+  prerequisites: [functor, categorical-limit]
+  mathlib: CategoryTheory.Limits.PreservesLimit
+- id: creates-limits
+  term:
+    en: creates limits
+    vi: tạo giới hạn
+  forms:
+    en: [create limits, creating limits]
+    vi: [tạo các giới hạn]
+  home: F6/05-limits/06-lim-preservation
+  prerequisites: [preserves-limits]
+  mathlib: CategoryTheory.CreatesLimit
+- id: filtered-category
+  term:
+    en: filtered category
+    vi: phạm trù lọc
+  forms:
+    en: [filtered categories, filtered]
+    vi: [các phạm trù lọc]
+  home: F6/05-limits/07-lim-filtered
+  prerequisites: [category, directed-set]
+  mathlib: CategoryTheory.IsFiltered
+- id: filtered-colimit
+  term:
+    en: filtered colimit
+    vi: đối giới hạn lọc
+  forms:
+    en: [filtered colimits]
+    vi: [các đối giới hạn lọc]
+  home: F6/05-limits/07-lim-filtered
+  prerequisites: [filtered-category, categorical-colimit]
+# F6 Chapter 6: Adjunctions
+- id: adjunction
+  term:
+    en: adjunction
+    vi: phép liên hợp
+  forms:
+    en: [adjunctions, adjoint functors]
+    vi: [các phép liên hợp, hàm tử liên hợp]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [functor, natural-isomorphism]
+  mathlib: CategoryTheory.Adjunction
+- id: left-adjoint
+  term:
+    en: left adjoint
+    vi: liên hợp trái
+  forms:
+    en: [left adjoints]
+    vi: [các liên hợp trái]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction]
+  mathlib: CategoryTheory.Functor.IsLeftAdjoint
+- id: right-adjoint
+  term:
+    en: right adjoint
+    vi: liên hợp phải
+  forms:
+    en: [right adjoints]
+    vi: [các liên hợp phải]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction]
+  mathlib: CategoryTheory.Functor.IsRightAdjoint
+- id: adjunction-unit
+  term:
+    en: unit of an adjunction
+    vi: đơn vị của phép liên hợp
+  forms:
+    en: [unit of the adjunction, units of adjunctions]
+    vi: [đơn vị của một phép liên hợp]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction, natural-transformation]
+  mathlib: CategoryTheory.Adjunction.unit
+- id: adjunction-counit
+  term:
+    en: counit of an adjunction
+    vi: đối đơn vị của phép liên hợp
+  forms:
+    en: [counit of the adjunction, counits of adjunctions]
+    vi: [đối đơn vị của một phép liên hợp]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction, natural-transformation]
+  mathlib: CategoryTheory.Adjunction.counit
+- id: triangle-identities
+  term:
+    en: triangle identities
+    vi: các đẳng thức tam giác
+  forms:
+    en: [triangle identity]
+    vi: [đẳng thức tam giác]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [adjunction-unit, adjunction-counit]
+  mathlib: CategoryTheory.Adjunction.right_triangle_components
+- id: universal-arrow
+  term:
+    en: universal arrow
+    vi: mũi tên phổ dụng
+  forms:
+    en: [universal arrows]
+    vi: [các mũi tên phổ dụng]
+  home: F6/06-adjunctions/02-adj-definition
+  prerequisites: [functor]
+  mathlib: CategoryTheory.StructuredArrow
+- id: reflective-subcategory
+  term:
+    en: reflective subcategory
+    vi: phạm trù con phản xạ
+  forms:
+    en: [reflective subcategories]
+    vi: [các phạm trù con phản xạ]
+  home: F6/06-adjunctions/04-adj-reflective
+  prerequisites: [full-subcategory, left-adjoint]
+  mathlib: CategoryTheory.Reflective
+- id: galois-connection
+  term:
+    en: Galois connection
+    vi: liên thông Galois
+  forms:
+    en: [Galois connections]
+    vi: [các liên thông Galois]
+  home: F6/06-adjunctions/06-adj-galois
+  prerequisites: [partial-order, adjunction]
+  mathlib: GaloisConnection
+- id: adjoint-equivalence
+  term:
+    en: adjoint equivalence
+    vi: tương đương liên hợp
+  forms:
+    en: [adjoint equivalences]
+    vi: [các tương đương liên hợp]
+  home: F6/06-adjunctions/07-adj-equivalence
+  prerequisites: [equivalence-of-categories, adjunction]
+  mathlib: CategoryTheory.Equivalence
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
@@ -4466,3 +4756,419 @@
     en: [Church's thesis, Turing's thesis]
   home: F5/04-partial-recursive/06-murec-church-turing
   prerequisites: [algorithm, computable-function, turing-computable, partial-recursive-function]
+- id: simple-type
+  term:
+    en: simple type
+    vi: kiểu đơn giản
+  forms:
+    en: [simple types]
+  home: F7/02-simple-types/02-stlc-rules
+  prerequisites: [function-type]
+- id: typing-context
+  term:
+    en: typing context
+    vi: ngữ cảnh định kiểu
+  forms:
+    en: [typing contexts]
+  home: F7/02-simple-types/02-stlc-rules
+  prerequisites: [simple-type]
+- id: typing-judgement
+  term:
+    en: typing judgement
+    vi: phán đoán định kiểu
+  forms:
+    en: [typing judgements]
+  home: F7/02-simple-types/02-stlc-rules
+  prerequisites: [typing-context, pure-lambda-term]
+- id: simply-typed-lambda-calculus
+  term:
+    en: simply typed λ-calculus
+    vi: phép tính λ có kiểu đơn giản
+  home: F7/02-simple-types/02-stlc-rules
+  prerequisites: [typing-judgement, natural-deduction]
+- id: subject-reduction
+  term:
+    en: subject reduction
+    vi: tính bảo toàn kiểu qua rút gọn
+  home: F7/02-simple-types/03-stlc-properties
+  prerequisites: [simply-typed-lambda-calculus, capture-avoiding-substitution]
+- id: unifier
+  term:
+    en: unifier
+    vi: phép thế hợp nhất
+  forms:
+    en: [unifiers]
+  home: F7/02-simple-types/04-stlc-inference
+  prerequisites: [simple-type]
+- id: principal-type
+  term:
+    en: principal type
+    vi: kiểu chính
+  forms:
+    en: [principal types]
+  home: F7/02-simple-types/04-stlc-inference
+  prerequisites: [unifier, simply-typed-lambda-calculus]
+- id: tait-reducibility
+  term:
+    en: reducible term
+    vi: hạng thức khả quy
+  forms:
+    en: [reducible terms]
+  home: F7/02-simple-types/06-stlc-tait
+  prerequisites: [strongly-normalizing, simply-typed-lambda-calculus]
+- id: bhk-interpretation
+  term:
+    en: BHK interpretation
+    vi: diễn giải BHK
+  home: F7/03-curry-howard/01-cuho-bhk
+  prerequisites: [intuitionistic-logic]
+- id: curry-howard-correspondence
+  term:
+    en: Curry-Howard correspondence
+    vi: tương ứng Curry-Howard
+  home: F7/03-curry-howard/02-cuho-correspondence
+  prerequisites: [natural-deduction, simply-typed-lambda-calculus, bhk-interpretation, propositions-as-types]
+- id: proof-detour
+  term:
+    en: detour
+    vi: đường vòng
+  forms:
+    en: [detours]
+  home: F7/03-curry-howard/04-cuho-normalization
+  prerequisites: [curry-howard-correspondence, natural-deduction]
+- id: subformula-property
+  term:
+    en: subformula property
+    vi: tính chất công thức con
+  home: F7/03-curry-howard/04-cuho-normalization
+  prerequisites: [proof-detour, subformula]
+- id: disjunction-property
+  term:
+    en: disjunction property
+    vi: tính chất tuyển
+  home: F7/03-curry-howard/04-cuho-normalization
+  prerequisites: [intuitionistic-logic, proof-detour]
+- id: type-inhabitation
+  term:
+    en: inhabitation problem
+    vi: bài toán cư trú
+  home: F7/03-curry-howard/05-cuho-inhabitation
+  prerequisites: [simply-typed-lambda-calculus, curry-howard-correspondence]
+- id: kripke-model
+  term:
+    en: Kripke model
+    vi: mô hình Kripke
+  forms:
+    en: [Kripke models]
+  home: F7/03-curry-howard/06-cuho-kripke
+  prerequisites: [intuitionistic-logic, partial-order]
+- id: negative-translation
+  term:
+    en: negative translation
+    vi: phép dịch âm
+  home: F7/03-curry-howard/07-cuho-classical
+  prerequisites: [intuitionistic-logic, reductio-ad-absurdum]
+- id: sequent
+  term:
+    en: sequent
+    vi: dãy suy diễn
+  forms:
+    en: [sequents]
+  home: F7/04-cut-elimination/01-cutel-sequents
+  prerequisites: [intuitionistic-logic]
+- id: sequent-calculus
+  term:
+    en: sequent calculus
+    vi: phép tính dãy suy diễn
+  home: F7/04-cut-elimination/01-cutel-sequents
+  prerequisites: [sequent, natural-deduction]
+- id: cut-rule
+  term:
+    en: cut rule
+    vi: quy tắc cắt
+  home: F7/04-cut-elimination/02-cutel-structural
+  prerequisites: [sequent-calculus]
+- id: cut-elimination
+  term:
+    en: cut elimination
+    vi: khử cắt
+  home: F7/04-cut-elimination/04-cutel-hauptsatz
+  prerequisites: [cut-rule, subformula-property]
+- id: craig-interpolation
+  term:
+    en: Craig interpolation
+    vi: nội suy Craig
+  forms:
+    en: [interpolant, interpolants]
+  home: F7/04-cut-elimination/05-cutel-consequences
+  prerequisites: [cut-elimination]
+- id: contraction-free-calculus
+  term:
+    en: contraction-free sequent calculus
+    vi: phép tính dãy suy diễn không co
+  home: F7/04-cut-elimination/06-cutel-g4ip
+  prerequisites: [sequent-calculus, well-founded-relation]
+# F5 Chapter 5: The lambda calculus as a model of computation
+- id: lambda-term
+  term:
+    en: λ-term
+    vi: λ-hạng thức
+  forms:
+    en: [λ-terms, lambda term, lambda terms]
+  home: F5/05-lambda-calculus/01-lcalc-terms
+  prerequisites: [bound-variable]
+- id: lambda-free-variable
+  term:
+    en: free variable of a λ-term
+    vi: biến tự do của λ-hạng thức
+  forms:
+    en: [free variables of a λ-term]
+  home: F5/05-lambda-calculus/01-lcalc-terms
+  prerequisites: [lambda-term, bound-variable]
+- id: alpha-equivalence
+  term:
+    en: α-equivalence
+    vi: tương đương α
+  forms:
+    en: [alpha-equivalence, α-equivalent]
+  home: F5/05-lambda-calculus/01-lcalc-terms
+  prerequisites: [lambda-term, lambda-free-variable]
+- id: beta-reduction
+  term:
+    en: β-reduction
+    vi: phép β-rút gọn
+  forms:
+    en: [beta-reduction, β-reductions]
+  home: F5/05-lambda-calculus/02-lcalc-beta
+  prerequisites: [lambda-term, term-substitution]
+- id: beta-redex
+  term:
+    en: redex
+    vi: β-redex
+  forms:
+    en: [redexes, β-redex, β-redexes]
+  home: F5/05-lambda-calculus/02-lcalc-beta
+  prerequisites: [lambda-term]
+- id: beta-normal-form
+  term:
+    en: β-normal form
+    vi: dạng chuẩn β
+  forms:
+    en: [β-normal forms, beta-normal form]
+  home: F5/05-lambda-calculus/02-lcalc-beta
+  prerequisites: [beta-reduction, beta-redex]
+- id: church-rosser-theorem
+  term:
+    en: Church-Rosser theorem
+    vi: định lý Church-Rosser
+  forms:
+    en: [confluence of β-reduction]
+  home: F5/05-lambda-calculus/03-lcalc-church-rosser
+  prerequisites: [beta-reduction, beta-normal-form]
+- id: church-numeral
+  term:
+    en: Church numeral
+    vi: số Church
+  forms:
+    en: [Church numerals]
+  home: F5/05-lambda-calculus/04-lcalc-numerals
+  prerequisites: [lambda-term]
+- id: fixed-point-combinator
+  term:
+    en: fixed point combinator
+    vi: tổ hợp tử điểm bất động
+  forms:
+    en: [fixed point combinators, fixed-point combinator, Y combinator]
+  home: F5/05-lambda-calculus/05-lcalc-fixed-points
+  prerequisites: [lambda-term, beta-reduction]
+- id: lambda-definable
+  term:
+    en: λ-definable
+    vi: λ-định nghĩa được
+  forms:
+    en: [λ-definable function, λ-definable functions, lambda-definable]
+  home: F5/05-lambda-calculus/06-lcalc-equivalence
+  prerequisites: [church-numeral, beta-normal-form, partial-recursive-function]
+- id: combinator
+  term:
+    en: combinator
+    vi: tổ hợp tử
+  forms:
+    en: [combinators]
+  home: F5/05-lambda-calculus/07-lcalc-combinators
+  prerequisites: [lambda-term, lambda-free-variable]
+# F5 Chapter 6: Universal machines and the halting problem
+- id: program-index
+  term:
+    en: index
+    vi: chỉ số
+  forms:
+    en: [indices, index of a function]
+    vi: [chỉ số của hàm]
+  home: F5/06-halting-problem/01-halt-indices
+  prerequisites: [register-program, computable-function]
+- id: padding-lemma
+  term:
+    en: padding lemma
+    vi: bổ đề độn
+  home: F5/06-halting-problem/01-halt-indices
+  prerequisites: [program-index, primitive-recursive-function]
+- id: universal-function
+  term:
+    en: universal function
+    vi: hàm phổ dụng
+  forms:
+    en: [universal functions, universal program, universal programs]
+    vi: [chương trình phổ dụng]
+  home: F5/06-halting-problem/02-halt-universal
+  prerequisites: [program-index, partial-function, kleene-normal-form]
+- id: universal-turing-machine
+  term:
+    en: universal Turing machine
+    vi: máy Turing phổ dụng
+  forms:
+    en: [universal Turing machines, universal machine, universal machines]
+    vi: [máy phổ dụng]
+  home: F5/06-halting-problem/02-halt-universal
+  prerequisites: [universal-function, turing-machine-model]
+- id: smn-theorem
+  term:
+    en: s-m-n theorem
+    vi: định lý s-m-n
+  home: F5/06-halting-problem/03-halt-smn
+  prerequisites: [program-index, primitive-recursive-function]
+- id: halting-problem
+  term:
+    en: halting problem
+    vi: bài toán dừng
+  forms:
+    en: [halting problems]
+  home: F5/06-halting-problem/04-halt-halting
+  prerequisites: [decidable-set, universal-function]
+- id: halting-set
+  term:
+    en: halting set
+    vi: tập dừng
+  forms:
+    en: [halting sets]
+  home: F5/06-halting-problem/04-halt-halting
+  prerequisites: [halting-problem, program-index]
+- id: dovetailing
+  term:
+    en: dovetailing
+    vi: chạy đan xen
+  home: F5/06-halting-problem/06-halt-dovetail
+  prerequisites: [universal-function, halting-set]
+- id: system-f
+  term:
+    en: System F
+    vi: Hệ F
+  home: F7/05-system-f/02-sysf-rules
+  prerequisites: [simply-typed-lambda-calculus, typing-judgement]
+- id: polymorphic-type
+  term:
+    en: polymorphic type
+    vi: kiểu đa hình
+  forms:
+    en: [polymorphic types]
+  home: F7/05-system-f/02-sysf-rules
+  prerequisites: [simple-type]
+- id: impredicative-encoding
+  term:
+    en: impredicative encoding
+    vi: mã hóa phi vị từ
+  forms:
+    en: [impredicative encodings]
+  home: F7/05-system-f/03-sysf-encodings
+  prerequisites: [system-f]
+- id: second-order-propositional-logic
+  term:
+    en: second-order propositional logic
+    vi: logic mệnh đề bậc hai
+  home: F7/05-system-f/04-sysf-logic
+  prerequisites: [system-f, curry-howard-correspondence, intuitionistic-logic]
+- id: parametricity
+  term:
+    en: parametricity
+    vi: tính tham số
+  forms:
+    en: [parametric]
+  home: F7/05-system-f/06-sysf-parametricity
+  prerequisites: [system-f, relation]
+- id: free-theorem
+  term:
+    en: free theorem
+    vi: định lý miễn phí
+  forms:
+    en: [free theorems]
+  home: F7/05-system-f/06-sysf-parametricity
+  prerequisites: [parametricity]
+- id: many-one-reduction
+  term:
+    en: many-one reduction
+    vi: phép quy dẫn nhiều-một
+  forms:
+    en: [many-one reductions, m-reducible, many-one reducible]
+    vi: [quy dẫn nhiều-một được]
+  home: F5/07-reductions/01-rice-reductions
+  prerequisites: [computable-function, decidable-set]
+- id: one-one-reduction
+  term:
+    en: one-one reduction
+    vi: phép quy dẫn một-một
+  forms:
+    en: [one-one reductions, one-one reducible]
+    vi: [quy dẫn một-một được]
+  home: F5/07-reductions/01-rice-reductions
+  prerequisites: [many-one-reduction]
+- id: index-set
+  term:
+    en: index set
+    vi: tập chỉ số
+  forms:
+    en: [index sets]
+    vi: [các tập chỉ số]
+  home: F5/07-reductions/03-rice-theorem
+  prerequisites: [program-index]
+- id: rice-theorem
+  term:
+    en: Rice's theorem
+    vi: định lý Rice
+  home: F5/07-reductions/03-rice-theorem
+  prerequisites: [index-set, many-one-reduction, halting-set, smn-theorem]
+- id: post-correspondence-problem
+  term:
+    en: Post correspondence problem
+    vi: bài toán tương ứng Post
+  home: F5/07-reductions/04-rice-pcp
+  prerequisites: [word, many-one-reduction, turing-machine-model]
+- id: thue-system
+  term:
+    en: Thue system
+    vi: hệ Thue
+  forms:
+    en: [Thue systems, semi-Thue system, semi-Thue systems]
+    vi: [hệ nửa Thue]
+  home: F5/07-reductions/05-rice-word
+  prerequisites: [word]
+- id: semigroup-word-problem
+  term:
+    en: word problem for semigroups
+    vi: bài toán từ cho nửa nhóm
+  home: F5/07-reductions/05-rice-word
+  prerequisites: [thue-system, monoid, many-one-reduction]
+- id: wang-tile
+  term:
+    en: Wang tile
+    vi: viên gạch Wang
+  forms:
+    en: [Wang tiles]
+    vi: [các viên gạch Wang]
+  home: F5/07-reductions/05-rice-word
+  prerequisites: [konig-lemma]
+- id: church-theorem
+  term:
+    en: Church's theorem
+    vi: định lý Church
+  home: F5/07-reductions/06-rice-church
+  prerequisites: [valid-formula, first-order-sentence, turing-machine-model, many-one-reduction]

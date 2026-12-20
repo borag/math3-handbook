@@ -2218,11 +2218,11 @@
 - id: group-of-units
   term:
     en: group of units
-    vi: nhóm các phần tử khả nghịch modulo n
+    vi: nhóm các phần tử khả nghịch
     tr: birimler grubu
   forms:
     en: [groups of units]
-    vi: [nhóm các phần tử khả nghịch]
+    vi: [nhóm các phần tử khả nghịch modulo n]
   home: A3/01-symmetries/03-grp-examples
   prerequisites: [group, residue-class, modular-inverse, euler-phi]
   mathlib: ZMod.unitsEquivCoprime
@@ -4923,3 +4923,375 @@
   home: A6/05-tensor-modules/06-tnsm-algebras
   prerequisites: [algebra-over-ring, tensor-product-modules]
   mathlib: Algebra.TensorProduct
+# A5 Galois Theory, Chapter 11: Algebraic closure and transcendence bases.
+- id: algebraically-closed-field
+  term:
+    en: algebraically closed field
+    vi: trường đóng đại số
+  forms:
+    en: [algebraically closed fields, algebraically closed]
+    vi: [đóng đại số]
+  home: A5/11-algebraic-closure/01-aclo-closed
+  prerequisites: [field, algebraic-extension, splitting-field]
+  mathlib: IsAlgClosed
+- id: algebraic-closure
+  term:
+    en: algebraic closure
+    vi: bao đóng đại số
+  forms:
+    en: [algebraic closures]
+  home: A5/11-algebraic-closure/02-aclo-closure
+  prerequisites: [algebraically-closed-field, algebraic-extension, maximal-ideal, zorns-lemma]
+  mathlib: AlgebraicClosure
+- id: transcendental-number
+  term:
+    en: transcendental number
+    vi: số siêu việt
+  forms:
+    en: [transcendental numbers]
+  home: A5/11-algebraic-closure/03-aclo-countable
+  prerequisites: [algebraic-number, transcendental-element]
+- id: liouville-number
+  term:
+    en: Liouville number
+    vi: số Liouville
+  forms:
+    en: [Liouville numbers]
+  home: A5/11-algebraic-closure/03-aclo-countable
+  prerequisites: [transcendental-number, algebraic-number]
+  mathlib: Liouville
+- id: algebraically-independent
+  term:
+    en: algebraically independent
+    vi: độc lập đại số
+  forms:
+    en: [algebraic independence, algebraically dependent]
+    vi: [phụ thuộc đại số]
+  home: A5/11-algebraic-closure/04-aclo-independence
+  prerequisites: [transcendental-element, multivariate-polynomial-ring, linear-independence]
+  mathlib: AlgebraicIndependent
+- id: transcendence-basis
+  term:
+    en: transcendence basis
+    vi: cơ sở siêu việt
+  forms:
+    en: [transcendence bases]
+  home: A5/11-algebraic-closure/05-aclo-bases
+  prerequisites: [algebraically-independent, algebraic-extension, basis]
+  mathlib: IsTranscendenceBasis
+- id: transcendence-degree
+  term:
+    en: transcendence degree
+    vi: bậc siêu việt
+  home: A5/11-algebraic-closure/05-aclo-bases
+  prerequisites: [transcendence-basis, cardinality]
+  mathlib: Algebra.trdeg
+- id: purely-transcendental-extension
+  term:
+    en: purely transcendental extension
+    vi: mở rộng siêu việt thuần túy
+  forms:
+    en: [purely transcendental extensions, purely transcendental]
+    vi: [siêu việt thuần túy]
+  home: A5/11-algebraic-closure/06-aclo-luroth
+  prerequisites: [algebraically-independent, field-extension]
+- id: luroth-theorem
+  term:
+    en: Lüroth's theorem
+    vi: định lý Lüroth
+  home: A5/11-algebraic-closure/06-aclo-luroth
+  prerequisites: [purely-transcendental-extension, extension-degree]
+- id: profinite-integers
+  term:
+    en: profinite integers
+    vi: số nguyên profinite
+  home: A5/12-infinite-galois/01-igal-closure-fp
+  prerequisites: [chinese-remainder-theorem, finite-field, frobenius-automorphism]
+- id: inverse-limit
+  term:
+    en: inverse limit
+    vi: giới hạn ngược
+  forms:
+    en: [inverse limits, projective limit]
+  home: A5/12-infinite-galois/02-igal-limits
+  prerequisites: [group-homomorphism, profinite-integers]
+- id: profinite-group
+  term:
+    en: profinite group
+    vi: nhóm profinite
+  forms:
+    en: [profinite groups]
+  home: A5/12-infinite-galois/02-igal-limits
+  prerequisites: [inverse-limit, subgroup]
+  mathlib: ProfiniteGrp
+- id: krull-topology
+  term:
+    en: Krull topology
+    vi: tôpô Krull
+  home: A5/12-infinite-galois/03-igal-krull
+  prerequisites: [galois-group, galois-extension, profinite-group]
+  mathlib: krullTopology
+- id: maximal-abelian-extension
+  term:
+    en: maximal abelian extension
+    vi: mở rộng abel cực đại
+  home: A5/12-infinite-galois/05-igal-cyclotomic
+  prerequisites: [cyclotomic-field, kronecker-weber-theorem, abelian-group]
+- id: absolute-galois-group
+  term:
+    en: absolute Galois group
+    vi: nhóm Galois tuyệt đối
+  forms:
+    en: [absolute Galois groups]
+  home: A5/12-infinite-galois/07-igal-absolute
+  prerequisites: [krull-topology, separable-extension, profinite-group]
+  mathlib: Field.absoluteGaloisGroup
+- id: dual-module
+  term:
+    en: dual module
+    vi: môđun đối ngẫu
+  forms:
+    en: [dual modules]
+    vi: [các môđun đối ngẫu]
+  home: A6/06-hom-adjunction/03-hadj-dual
+  prerequisites: [module-homomorphism, dual-space]
+  mathlib: Module.Dual
+- id: tensor-hom-adjunction
+  term:
+    en: tensor-Hom adjunction
+    vi: phép liên hợp tensor-Hom
+  home: A6/06-hom-adjunction/04-hadj-adjunction
+  prerequisites: [tensor-product-modules, bimodule, module-homomorphism]
+  mathlib: TensorProduct.lift.equiv
+- id: induced-module
+  term:
+    en: induced module
+    vi: môđun cảm sinh
+  forms:
+    en: [induced modules, induced representation]
+    vi: [các môđun cảm sinh, biểu diễn cảm sinh]
+  home: A6/06-hom-adjunction/05-hadj-scalars
+  prerequisites: [group-algebra, extension-of-scalars, restriction-of-scalars]
+- id: injective-module
+  term:
+    en: injective module
+    vi: môđun nội xạ
+  forms:
+    en: [injective modules]
+    vi: [các môđun nội xạ]
+  home: A6/07-injective-flat/01-injf-injective
+  prerequisites: [left-module, exact-sequence, projective-module]
+  mathlib: Module.Injective
+- id: divisible-module
+  term:
+    en: divisible module
+    vi: môđun chia được
+  forms:
+    en: [divisible modules, divisible group, divisible groups]
+    vi: [nhóm chia được, các nhóm chia được]
+  home: A6/07-injective-flat/02-injf-baer
+  prerequisites: [module, integral-domain]
+  mathlib: DivisibleBy
+- id: prufer-group
+  term:
+    en: Prüfer group
+    vi: nhóm Prüfer
+  forms:
+    en: [Prüfer groups]
+  home: A6/07-injective-flat/03-injf-divisible
+  prerequisites: [abelian-group, divisible-module]
+- id: character-module
+  term:
+    en: character module
+    vi: môđun đặc trưng
+  forms:
+    en: [character modules]
+  home: A6/07-injective-flat/03-injf-divisible
+  prerequisites: [left-module, injective-module]
+- id: flat-module
+  term:
+    en: flat module
+    vi: môđun phẳng
+  forms:
+    en: [flat modules]
+    vi: [các môđun phẳng]
+  home: A6/07-injective-flat/04-injf-flat
+  prerequisites: [tensor-product-modules, exact-sequence]
+  mathlib: Module.Flat
+- id: localized-module
+  term:
+    en: localized module
+    vi: môđun địa phương hóa
+  forms:
+    en: [localization of a module, localizations of modules, localized modules]
+    vi: [địa phương hóa của môđun]
+  home: A6/07-injective-flat/05-injf-localization
+  prerequisites: [multiplicative-set, ring-of-fractions, module]
+  mathlib: LocalizedModule
+- id: tensor-algebra
+  term:
+    en: tensor algebra
+    vi: đại số tensor
+  forms:
+    en: [tensor algebras]
+    vi: [các đại số tensor]
+  home: A6/08-tensor-algebras/01-talg-tensor-algebra
+  prerequisites: [tensor-product-modules, algebra-over-ring]
+  mathlib: TensorAlgebra
+- id: free-algebra
+  term:
+    en: free algebra
+    vi: đại số tự do
+  forms:
+    en: [free algebras]
+    vi: [các đại số tự do]
+  home: A6/08-tensor-algebras/01-talg-tensor-algebra
+  prerequisites: [tensor-algebra, free-module]
+  mathlib: FreeAlgebra
+- id: symmetric-algebra
+  term:
+    en: symmetric algebra
+    vi: đại số đối xứng
+  forms:
+    en: [symmetric algebras]
+    vi: [các đại số đối xứng]
+  home: A6/08-tensor-algebras/02-talg-symmetric
+  prerequisites: [tensor-algebra, polynomial-ring]
+  mathlib: SymmetricAlgebra
+- id: fitting-ideal
+  term:
+    en: Fitting ideal
+    vi: iđêan Fitting
+  forms:
+    en: [Fitting ideals]
+    vi: [các iđêan Fitting]
+  home: A6/08-tensor-algebras/05-talg-fitting
+  prerequisites: [module-presentation, minor, ideal]
+- id: clifford-algebra
+  term:
+    en: Clifford algebra
+    vi: đại số Clifford
+  forms:
+    en: [Clifford algebras]
+    vi: [các đại số Clifford]
+  home: A6/08-tensor-algebras/06-talg-clifford
+  prerequisites: [tensor-algebra, quadratic-form-field]
+  mathlib: CliffordAlgebra
+# A6 Modules, Chapter 9: Chain conditions, length and the Krull-Schmidt theorem.
+- id: artinian-module
+  term:
+    en: Artinian module
+    vi: môđun Artin
+  forms:
+    en: [Artinian modules, descending chain condition]
+    vi: [các môđun Artin, điều kiện dây chuyền giảm]
+  home: A6/09-length-krull-schmidt/01-flen-chains
+  prerequisites: [noetherian-module, submodule]
+  mathlib: IsArtinian
+- id: finite-length-module
+  term:
+    en: module of finite length
+    vi: môđun có độ dài hữu hạn
+  forms:
+    en: [modules of finite length, finite length]
+    vi: [các môđun có độ dài hữu hạn, độ dài hữu hạn]
+  home: A6/09-length-krull-schmidt/03-flen-jordan-holder
+  prerequisites: [composition-series, artinian-module, noetherian-module]
+  mathlib: IsFiniteLength
+- id: module-length
+  term:
+    en: length of a module
+    vi: độ dài của môđun
+  forms:
+    en: [lengths of modules]
+    vi: [các độ dài của môđun]
+  home: A6/09-length-krull-schmidt/03-flen-jordan-holder
+  prerequisites: [composition-series, module]
+  mathlib: Module.length
+- id: indecomposable-module
+  term:
+    en: indecomposable module
+    vi: môđun không phân tích được
+  forms:
+    en: [indecomposable modules, indecomposable]
+    vi: [các môđun không phân tích được, không phân tích được]
+  home: A6/09-length-krull-schmidt/05-flen-fitting
+  prerequisites: [direct-sum, module]
+- id: local-ring
+  term:
+    en: local ring
+    vi: vành địa phương
+  forms:
+    en: [local rings]
+    vi: [các vành địa phương]
+  home: A6/09-length-krull-schmidt/06-flen-local
+  prerequisites: [endomorphism-ring]
+  mathlib: IsLocalRing
+- id: krull-schmidt-theorem
+  term:
+    en: Krull-Schmidt theorem
+    vi: định lý Krull-Schmidt
+  forms:
+    en: [Krull-Schmidt]
+    vi: [Krull-Schmidt]
+  home: A6/09-length-krull-schmidt/07-flen-krull-schmidt
+  prerequisites: [indecomposable-module, local-ring, finite-length-module]
+- id: simple-module
+  term:
+    en: simple module
+    vi: môđun đơn
+  forms:
+    en: [simple modules]
+    vi: [các môđun đơn]
+  home: A6/10-semisimple-modules/01-ssm-simple
+  prerequisites: [module]
+  mathlib: IsSimpleModule
+- id: schur-lemma
+  term:
+    en: Schur's lemma
+    vi: bổ đề Schur
+  forms:
+    en: [lemma of Schur]
+    vi: [bổ đề của Schur]
+  home: A6/10-semisimple-modules/02-ssm-schur
+  prerequisites: [simple-module, endomorphism-ring, division-ring]
+  mathlib: LinearMap.bijective_or_eq_zero
+- id: semisimple-module
+  term:
+    en: semisimple module
+    vi: môđun nửa đơn
+  forms:
+    en: [semisimple modules]
+    vi: [các môđun nửa đơn]
+  home: A6/10-semisimple-modules/03-ssm-semisimple
+  prerequisites: [simple-module, direct-sum]
+  mathlib: IsSemisimpleModule
+- id: isotypic-component
+  term:
+    en: isotypic component
+    vi: thành phần đẳng hình
+  forms:
+    en: [isotypic components]
+    vi: [các thành phần đẳng hình]
+  home: A6/10-semisimple-modules/06-ssm-isotypic
+  prerequisites: [semisimple-module, simple-module]
+  mathlib: isotypicComponent
+- id: socle
+  term:
+    en: socle
+    vi: đế
+  forms:
+    en: [socles]
+    vi: [các đế]
+  home: A6/10-semisimple-modules/06-ssm-isotypic
+  prerequisites: [simple-module, semisimple-module]
+- id: semisimple-ring
+  term:
+    en: semisimple ring
+    vi: vành nửa đơn
+  forms:
+    en: [semisimple rings]
+    vi: [các vành nửa đơn]
+  home: A6/10-semisimple-modules/07-ssm-rings
+  prerequisites: [semisimple-module, projective-module]
+  mathlib: IsSemisimpleRing
