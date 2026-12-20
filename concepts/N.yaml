@@ -8827,3 +8827,225 @@
   home: N7/01-banach-spaces/07-bsp-isomorphism
   prerequisites: [normed-space, bounded-operator, isomorphism]
   mathlib: ContinuousLinearEquiv
+- id: parallelogram-law
+  term:
+    en: parallelogram law
+    vi: đẳng thức hình bình hành
+  home: N7/02-hilbert-spaces/02-hilb-parallelogram
+  prerequisites: [normed-space, inner-product-space]
+  mathlib: parallelogram_law_with_norm
+- id: riesz-frechet-theorem
+  term:
+    en: Riesz-Fréchet theorem
+    vi: định lý Riesz-Fréchet
+  home: N7/02-hilbert-spaces/04-hilb-riesz
+  prerequisites: [hilbert-space, linear-functional, bounded-operator]
+  mathlib: InnerProductSpace.toDual
+- id: complete-orthonormal-system
+  term:
+    en: complete orthonormal system
+    vi: hệ trực chuẩn đầy đủ
+  forms:
+    en: [complete orthonormal systems]
+    vi: [các hệ trực chuẩn đầy đủ]
+  home: N7/02-hilbert-spaces/05-hilb-orthonormal
+  prerequisites: [hilbert-space, orthonormal]
+  mathlib: HilbertBasis
+- id: parseval-identity
+  term:
+    en: Parseval's identity
+    vi: đẳng thức Parseval
+  home: N7/02-hilbert-spaces/05-hilb-orthonormal
+  prerequisites: [complete-orthonormal-system]
+  mathlib: HilbertBasis.tsum_inner_mul_inner
+- id: separable-hilbert-space
+  term:
+    en: separable Hilbert space
+    vi: không gian Hilbert khả li
+  forms:
+    en: [separable Hilbert spaces]
+    vi: [các không gian Hilbert khả li]
+  home: N7/02-hilbert-spaces/05-hilb-orthonormal
+  prerequisites: [hilbert-space, separable-space]
+  mathlib: none
+- id: coercive-bilinear-form
+  term:
+    en: coercive bilinear form
+    vi: dạng song tuyến tính cưỡng bức
+  forms:
+    en: [coercive bilinear forms]
+    vi: [các dạng song tuyến tính cưỡng bức]
+  home: N7/02-hilbert-spaces/07-hilb-lax-milgram
+  prerequisites: [bilinear-form, hilbert-space]
+  mathlib: IsCoercive
+- id: lax-milgram-theorem
+  term:
+    en: Lax-Milgram theorem
+    vi: định lý Lax-Milgram
+  home: N7/02-hilbert-spaces/07-hilb-lax-milgram
+  prerequisites: [coercive-bilinear-form, riesz-frechet-theorem, contraction]
+  mathlib: IsCoercive.continuousLinearEquivOfBilin
+- id: integral-operator
+  term:
+    en: integral operator
+    vi: toán tử tích phân
+  forms:
+    en: [integral operators]
+    vi: [các toán tử tích phân]
+  home: N7/03-bounded-operators/01-bop-examples
+  prerequisites: [bounded-operator, lebesgue-integral, lp-space]
+  mathlib: none
+- id: volterra-operator
+  term:
+    en: Volterra operator
+    vi: toán tử Volterra
+  forms:
+    en: [Volterra operators]
+    vi: [các toán tử Volterra]
+  home: N7/03-bounded-operators/01-bop-examples
+  prerequisites: [integral-operator]
+  mathlib: none
+- id: shift-operator
+  term:
+    en: shift operator
+    vi: toán tử dịch
+  forms:
+    en: [shift operators, right shift, left shift, right shifts, left shifts]
+    vi: [các toán tử dịch, dịch phải, dịch trái]
+  home: N7/03-bounded-operators/01-bop-examples
+  prerequisites: [bounded-operator, sequence-space]
+  mathlib: none
+- id: multiplication-operator
+  term:
+    en: multiplication operator
+    vi: toán tử nhân
+  forms:
+    en: [multiplication operators]
+    vi: [các toán tử nhân]
+  home: N7/03-bounded-operators/01-bop-examples
+  prerequisites: [bounded-operator, lp-space]
+  mathlib: none
+- id: invertible-operator
+  term:
+    en: invertible operator
+    vi: toán tử khả nghịch
+  forms:
+    en: [invertible operators]
+    vi: [các toán tử khả nghịch]
+  home: N7/03-bounded-operators/03-bop-inverse
+  prerequisites: [bounded-operator, operator-space]
+  mathlib: Units.isOpen
+- id: normed-dual-space
+  term:
+    en: dual of a normed space
+    vi: đối ngẫu của không gian định chuẩn
+  forms:
+    en: [duals of normed spaces]
+    vi: [các đối ngẫu của không gian định chuẩn]
+  home: N7/03-bounded-operators/04-bop-dual
+  prerequisites: [normed-space, linear-functional, operator-space]
+  mathlib: StrongDual
+- id: dual-norm-normed
+  term:
+    en: norm of a functional
+    vi: chuẩn của phiếm hàm
+  forms:
+    en: [norms of functionals]
+    vi: [các chuẩn của phiếm hàm]
+  home: N7/03-bounded-operators/04-bop-dual
+  prerequisites: [normed-dual-space, operator-norm]
+  mathlib: ContinuousLinearMap.opNorm
+- id: isometric-isomorphism
+  term:
+    en: isometric isomorphism
+    vi: đẳng cấu đẳng cự
+  forms:
+    en: [isometric isomorphisms, isometrically isomorphic]
+    vi: [các đẳng cấu đẳng cự, đẳng cự đẳng cấu]
+  home: N7/03-bounded-operators/07-bop-isometry
+  prerequisites: [isomorphism-normed, isometry]
+  mathlib: LinearIsometryEquiv
+- id: sublinear-functional
+  term:
+    en: sublinear functional
+    vi: phiếm hàm dưới tuyến tính
+  forms:
+    en: [sublinear functionals, sublinear]
+    vi: [các phiếm hàm dưới tuyến tính, dưới tuyến tính]
+  home: N7/04-hahn-banach/02-hahn-analytic
+  prerequisites: [linear-functional]
+  mathlib: none
+- id: hahn-banach-theorem
+  term:
+    en: Hahn-Banach theorem
+    vi: định lý Hahn-Banach
+  home: N7/04-hahn-banach/02-hahn-analytic
+  prerequisites: [sublinear-functional, zorns-lemma, normed-dual-space]
+  mathlib: exists_extension_of_le_sublinear
+- id: absorbing-set
+  term:
+    en: absorbing set
+    vi: tập hút
+  forms:
+    en: [absorbing sets, absorbing]
+    vi: [các tập hút, hút]
+  home: N7/04-hahn-banach/05-hahn-minkowski
+  prerequisites: [convex-set]
+  mathlib: Absorbent
+- id: balanced-set
+  term:
+    en: balanced set
+    vi: tập cân
+  forms:
+    en: [balanced sets, balanced]
+    vi: [các tập cân, cân]
+  home: N7/04-hahn-banach/05-hahn-minkowski
+  prerequisites: [convex-set]
+  mathlib: Balanced
+- id: minkowski-functional
+  term:
+    en: Minkowski functional
+    vi: phiếm hàm Minkowski
+  forms:
+    en: [Minkowski functionals, gauge]
+    vi: [các phiếm hàm Minkowski, cỡ]
+  home: N7/04-hahn-banach/05-hahn-minkowski
+  prerequisites: [absorbing-set, sublinear-functional]
+  mathlib: gauge
+- id: hahn-banach-separation
+  term:
+    en: Hahn-Banach separation theorem
+    vi: định lý tách Hahn-Banach
+  home: N7/04-hahn-banach/06-hahn-separation
+  prerequisites: [minkowski-functional, hahn-banach-theorem, hyperplane]
+  mathlib: geometric_hahn_banach_open
+- id: normed-bidual
+  term:
+    en: bidual of a normed space
+    vi: song đối ngẫu của không gian định chuẩn
+  forms:
+    en: [bidual, biduals of normed spaces]
+    vi: [song đối ngẫu, không gian song đối ngẫu]
+  home: N7/04-hahn-banach/04-hahn-bidual
+  prerequisites: [normed-dual-space, double-dual]
+  mathlib: none
+- id: canonical-embedding-bidual
+  term:
+    en: canonical embedding into the bidual
+    vi: phép nhúng chính tắc vào song đối ngẫu
+  forms:
+    en: [canonical embedding]
+    vi: [phép nhúng chính tắc]
+  home: N7/04-hahn-banach/04-hahn-bidual
+  prerequisites: [normed-bidual, isometry]
+  mathlib: NormedSpace.inclusionInDoubleDualLi
+- id: banach-limit
+  term:
+    en: Banach limit
+    vi: giới hạn Banach
+  forms:
+    en: [Banach limits]
+    vi: [các giới hạn Banach]
+  home: N7/04-hahn-banach/07-hahn-banach-limit
+  prerequisites: [normed-dual-space, sequence-space, hahn-banach-theorem]
+  mathlib: none

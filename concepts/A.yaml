@@ -5414,3 +5414,182 @@
     tr: [yarı basit cebirler]
   home: A6/11-artin-wedderburn/04-artw-artin-wedderburn
   prerequisites: [semisimple-ring]
+# A6 Modules, Chapter 12: The Jacobson radical and Nakayama's lemma.
+- id: jacobson-radical
+  term:
+    en: Jacobson radical
+    vi: căn Jacobson
+  home: A6/12-jacobson-radical/01-jrad-radical
+  prerequisites: [simple-module, maximal-ideal]
+  mathlib: Ring.jacobson
+- id: nil-ideal
+  term:
+    en: nil ideal
+    vi: iđêan nil
+  forms:
+    en: [nil ideals, nil left ideal, nil left ideals]
+    vi: [các iđêan nil]
+  home: A6/12-jacobson-radical/02-jrad-examples
+  prerequisites: [nilpotent-element]
+- id: nilpotent-ideal
+  term:
+    en: nilpotent ideal
+    vi: iđêan lũy linh
+  forms:
+    en: [nilpotent ideals, nilpotent left ideal, nilpotent left ideals]
+    vi: [các iđêan lũy linh]
+  home: A6/12-jacobson-radical/02-jrad-examples
+  prerequisites: [nilpotent-element]
+  mathlib: IsNilpotent
+- id: nakayama-lemma
+  term:
+    en: Nakayama's lemma
+    vi: bổ đề Nakayama
+  home: A6/12-jacobson-radical/03-jrad-nakayama
+  prerequisites: [jacobson-radical]
+  mathlib: Submodule.FG.eq_bot_of_le_jacobson_smul
+- id: primitive-idempotent
+  term:
+    en: primitive idempotent
+    vi: lũy đẳng nguyên thủy
+  forms:
+    en: [primitive idempotents]
+    vi: [các lũy đẳng nguyên thủy]
+  home: A6/12-jacobson-radical/06-jrad-idempotents
+  prerequisites: [idempotent-element]
+- id: principal-indecomposable-module
+  term:
+    en: principal indecomposable module
+    vi: môđun không phân tích được chính
+  forms:
+    en: [principal indecomposable modules]
+    vi: [các môđun không phân tích được chính]
+  home: A6/12-jacobson-radical/06-jrad-idempotents
+  prerequisites: [primitive-idempotent, projective-module]
+# A6 Modules, Chapter 13: Central simple algebras and the Brauer group.
+- id: quaternion-algebra
+  term:
+    en: quaternion algebra
+    vi: đại số quaternion
+  forms:
+    en: [quaternion algebras]
+    vi: [các đại số quaternion]
+  home: A6/13-central-simple-algebras/01-csa-quaternions
+  prerequisites: [clifford-algebra, quadratic-form]
+  mathlib: QuaternionAlgebra
+- id: quaternion-norm
+  term:
+    en: norm of a quaternion
+    vi: chuẩn của quaternion
+  home: A6/13-central-simple-algebras/01-csa-quaternions
+  prerequisites: [quaternion-algebra]
+  mathlib: Quaternion.normSq
+- id: central-simple-algebra
+  term:
+    en: central simple algebra
+    vi: đại số đơn tâm
+  forms:
+    en: [central simple algebras]
+    vi: [các đại số đơn tâm]
+  home: A6/13-central-simple-algebras/02-csa-central-simple
+  prerequisites: [simple-ring, algebra-over-ring]
+  mathlib: Algebra.IsCentral
+- id: division-algebra
+  term:
+    en: division algebra
+    vi: đại số chia
+  forms:
+    en: [division algebras, central division algebra, central division algebras]
+    vi: [các đại số chia]
+  home: A6/13-central-simple-algebras/02-csa-central-simple
+  prerequisites: [division-ring, algebra-over-ring]
+- id: skolem-noether-theorem
+  term:
+    en: Skolem-Noether theorem
+    vi: định lý Skolem-Noether
+  home: A6/13-central-simple-algebras/03-csa-skolem-noether
+  prerequisites: [central-simple-algebra, inner-automorphism]
+- id: centralizer-of-subalgebra
+  term:
+    en: centralizer of a subalgebra
+    vi: tâm hóa tử của đại số con
+  home: A6/13-central-simple-algebras/04-csa-centralizer
+  prerequisites: [centralizer, algebra-over-ring]
+  mathlib: Subalgebra.centralizer
+- id: double-centralizer-theorem
+  term:
+    en: double centralizer theorem
+    vi: định lý tâm hóa tử kép
+  home: A6/13-central-simple-algebras/04-csa-centralizer
+  prerequisites: [centralizer-of-subalgebra, skolem-noether-theorem]
+- id: brauer-equivalence
+  term:
+    en: Brauer equivalence
+    vi: tương đương Brauer
+  forms:
+    en: [Brauer equivalent]
+    vi: [tương đương Brauer với nhau]
+  home: A6/13-central-simple-algebras/05-csa-brauer
+  prerequisites: [central-simple-algebra, division-algebra]
+  mathlib: IsBrauerEquivalent
+- id: brauer-group
+  term:
+    en: Brauer group
+    vi: nhóm Brauer
+  forms:
+    en: [Brauer groups]
+    vi: [các nhóm Brauer]
+  home: A6/13-central-simple-algebras/05-csa-brauer
+  prerequisites: [brauer-equivalence, tensor-product-algebras]
+  mathlib: BrauerGroup
+- id: wedderburn-little-theorem
+  term:
+    en: Wedderburn's little theorem
+    vi: định lý nhỏ Wedderburn
+  home: A6/13-central-simple-algebras/06-csa-little-wedderburn
+  prerequisites: [division-ring, finite-field, class-equation]
+  mathlib: littleWedderburn
+- id: algebra-splitting-field
+  term:
+    en: splitting field of an algebra
+    vi: trường phân rã của đại số
+  home: A6/13-central-simple-algebras/07-csa-splitting
+  prerequisites: [central-simple-algebra, field-extension]
+- id: morita-equivalence
+  term:
+    en: Morita equivalence
+    vi: tương đương Morita
+  forms:
+    en: [Morita equivalent]
+    vi: [tương đương Morita với nhau]
+  home: A6/14-morita-equivalence/02-mrt-equivalences
+  prerequisites: [left-module, equivalence-of-categories]
+  mathlib: IsMoritaEquivalent
+- id: module-generator
+  term:
+    en: generator of a module category
+    vi: môđun sinh của phạm trù môđun
+  forms:
+    en: [generator of a module]
+    vi: [môđun sinh của một môđun]
+  home: A6/14-morita-equivalence/03-mrt-progenerators
+  prerequisites: [left-module, module-direct-sum]
+  mathlib: CategoryTheory.IsSeparator
+- id: progenerator
+  term:
+    en: progenerator
+    vi: môđun sinh xạ ảnh
+  forms:
+    en: [progenerators]
+    vi: [môđun sinh xạ ảnh hữu hạn sinh]
+  home: A6/14-morita-equivalence/03-mrt-progenerators
+  prerequisites: [projective-module, module-generator]
+- id: basic-algebra
+  term:
+    en: basic algebra
+    vi: đại số cơ bản
+  forms:
+    en: [basic ring]
+    vi: [vành cơ bản]
+  home: A6/14-morita-equivalence/06-mrt-basic
+  prerequisites: [principal-indecomposable-module, morita-equivalence]

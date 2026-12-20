@@ -1371,3 +1371,142 @@
     tr: [Tate-Shafarevich grupları, Shafarevich-Tate grubu]
   home: T4/05-two-descent/06-tdsc-selmer
   prerequisites: [selmer-group, quotient-group, hasse-principle]
+- id: frobenius-endomorphism
+  term:
+    en: Frobenius endomorphism
+    vi: tự đồng cấu Frobenius
+  forms:
+    en: [Frobenius endomorphisms]
+  home: T4/06-curves-finite-fields/02-ecff-frobenius
+  prerequisites: [frobenius-automorphism, elliptic-curve-field, group-law-elliptic]
+- id: trace-of-frobenius
+  term:
+    en: trace of Frobenius
+    vi: vết Frobenius
+  home: T4/06-curves-finite-fields/02-ecff-frobenius
+  prerequisites: [frobenius-endomorphism]
+- id: hasse-bound
+  term:
+    en: Hasse's bound
+    vi: chặn Hasse
+  forms:
+    en: [Hasse bound, Hasse's theorem]
+  home: T4/06-curves-finite-fields/03-ecff-hasse
+  prerequisites: [trace-of-frobenius, quadratic-form]
+- id: supersingular-curve
+  term:
+    en: supersingular elliptic curve
+    vi: đường cong eliptic siêu kỳ dị
+  forms:
+    en: [supersingular elliptic curves, supersingular curve, supersingular curves]
+  home: T4/06-curves-finite-fields/05-ecff-supersingular
+  prerequisites: [trace-of-frobenius]
+- id: ordinary-curve
+  term:
+    en: ordinary elliptic curve
+    vi: đường cong eliptic thường
+  forms:
+    en: [ordinary elliptic curves, ordinary curve, ordinary curves]
+  home: T4/06-curves-finite-fields/05-ecff-supersingular
+  prerequisites: [trace-of-frobenius]
+- id: curve-zeta-function
+  term:
+    en: zeta function of a curve
+    vi: hàm zeta của một đường cong
+  forms:
+    en: [zeta functions of curves, zeta function of a curve over a finite field]
+  home: T4/06-curves-finite-fields/06-ecff-zeta
+  prerequisites: [trace-of-frobenius, formal-power-series, riemann-zeta-function]
+# T4 Elliptic Curves, Chapter 7
+- id: elliptic-discrete-logarithm
+  term:
+    en: elliptic curve discrete logarithm problem
+    vi: bài toán logarit rời rạc trên đường cong eliptic
+  forms:
+    en: [elliptic curve discrete logarithm, ECDLP]
+    vi: [logarit rời rạc trên đường cong eliptic]
+  home: T4/07-cryptography/01-eccr-dlp
+  prerequisites: [discrete-logarithm, group-law-elliptic]
+- id: elliptic-diffie-hellman
+  term:
+    en: elliptic curve Diffie-Hellman
+    vi: trao đổi khóa Diffie-Hellman trên đường cong eliptic
+  forms:
+    en: [ECDH, elliptic curve Diffie-Hellman exchange]
+  home: T4/07-cryptography/01-eccr-dlp
+  prerequisites: [diffie-hellman, elliptic-discrete-logarithm]
+- id: montgomery-ladder
+  term:
+    en: Montgomery ladder
+    vi: thang Montgomery
+  forms:
+    en: [Montgomery's ladder]
+  home: T4/07-cryptography/02-eccr-scalar
+  prerequisites: [modular-exponentiation, group-law-elliptic]
+- id: lenstra-ecm
+  term:
+    en: elliptic curve method
+    vi: phương pháp đường cong eliptic
+  forms:
+    en: [Lenstra's elliptic curve method, elliptic curve factoring method]
+    vi: [phương pháp đường cong eliptic của Lenstra]
+  home: T4/07-cryptography/04-eccr-ecm
+  prerequisites: [pollard-p-minus-one, smooth-number, group-law-elliptic, hasse-bound]
+- id: ecpp
+  term:
+    en: elliptic curve primality proving
+    vi: chứng minh tính nguyên tố bằng đường cong eliptic
+  forms:
+    en: [ECPP, elliptic curve primality proof]
+  home: T4/07-cryptography/05-eccr-ecpp
+  prerequisites: [group-law-elliptic, lucas-primality-test, hasse-bound]
+- id: ecdsa
+  term:
+    en: elliptic curve digital signature algorithm
+    vi: thuật toán chữ ký số trên đường cong eliptic
+  forms:
+    en: [ECDSA]
+  home: T4/07-cryptography/06-eccr-ecdsa
+  prerequisites: [elliptic-discrete-logarithm, hash-function]
+# T4 Elliptic Curves, Chapter 8
+- id: homothetic-lattices
+  term:
+    en: homothetic lattices
+    vi: các dàn vị tự
+  forms:
+    en: [homothetic lattice, homothetic, homothety of lattices]
+    vi: [dàn vị tự, vị tự]
+  home: T4/08-complex-tori/02-ctor-uniformization
+  prerequisites: [period-lattice]
+- id: periods-of-curve
+  term:
+    en: periods of an elliptic curve
+    vi: các chu kỳ của một đường cong eliptic
+  forms:
+    en: [period of an elliptic curve, period lattice of an elliptic curve, periods of the curve]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [elliptic-curve-field, period-lattice, elliptic-integral]
+- id: real-period
+  term:
+    en: real period
+    vi: chu kỳ thực
+  forms:
+    en: [real periods, real period of an elliptic curve]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [periods-of-curve, arithmetic-geometric-mean]
+- id: abel-jacobi-map
+  term:
+    en: Abel-Jacobi map
+    vi: ánh xạ Abel-Jacobi
+  forms:
+    en: [Abel-Jacobi maps, elliptic logarithm]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [periods-of-curve, complex-torus]
+- id: genus-one-curve
+  term:
+    en: curve of genus one
+    vi: đường cong giống một
+  forms:
+    en: [curves of genus one, genus-one curve, genus-one curves]
+  home: T4/08-complex-tori/07-ctor-link-g3
+  prerequisites: [elliptic-curve-field, torus]
