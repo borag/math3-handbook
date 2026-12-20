@@ -23,7 +23,7 @@ $a \ne 0$ olsun ve $D = b^2 - 4ac$ olsun. $y = ax^2 + bx + c$ grafiği, $y = ax^
 
 ::: proof
 @prop:cs-general-form gereği
-$$ ax^2 + bx + c = a(x - h)^2 + k \quad\text{with}\quad h = -\frac{b}{2a}, \quad k = c - \frac{b^2}{4a} = \frac{4ac - b^2}{4a} = -\frac{D}{4a}. $$
+$$ ax^2 + bx + c = a(x - h)^2 + k \quad\text{burada}\quad h = -\frac{b}{2a}, \quad k = c - \frac{b^2}{4a} = \frac{4ac - b^2}{4a} = -\frac{D}{4a}. $$
 Böylece 1. ve 2. maddeler @prop:par-vertex-form önermesinden çıkar.
 
 3. $x = 0$ için değer $a \cdot 0 + b \cdot 0 + c = c$'dir.

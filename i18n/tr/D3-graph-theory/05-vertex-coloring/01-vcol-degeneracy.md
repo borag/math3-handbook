@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 D1'in sınırlarını hatırlayalım. $n$ köşeli her $G$ çizgesi için
-$$ \omega(G) \le \chi(G) \qquad \text{and} \qquad \frac{n}{\alpha(G)} \le \chi(G) \le \Delta(G) + 1 . $$ {#eq:vcol-bounds}
+$$ \omega(G) \le \chi(G) \qquad \text{ve} \qquad \frac{n}{\alpha(G)} \le \chi(G) \le \Delta(G) + 1 . $$ {#eq:vcol-bounds}
 Alt sınırlar @prop:col-lower-bounds ile gelir. Üst sınır ise herhangi bir sırayla yapılan açgözlü boyamadan gelir (@thm:greedy-bound). Üst sınır en büyük dereceyi kullanır, bu yüzden derecesi yüksek tek bir köşe onu zayıflatır. $K_{1,n}$ yıldızında $\Delta = n$ ve $\chi = 2$'dir. Daha iyi bir sınır, açgözlü algoritmanın köşeleri hangi sırayla boyadığına bakar.
 
 ## Dejenerelik

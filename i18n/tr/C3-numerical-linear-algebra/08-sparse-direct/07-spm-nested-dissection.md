@@ -29,12 +29,12 @@ Bir çizgeyi aşağıdaki gibi sıralayan yönteme **iç içe bölme** (nested d
 Yöntemi 1973'te A. George tanıttı [@george1973]. Bizim kuralımız, ızgaranın bir dikdörtgenini, yüksekliği kadar ya da daha geniş ise orta sütunundan, değilse orta satırından keser.
 
 ::: algorithm alg:spm-nested-dissection (Bir ızgaranın iç içe bölmesi)
-1. procedure ND(rectangle $R$)
-2. | if $R$ is empty, return
-3. | if $R$ is at least as wide as it is high, $S \leftarrow$ the middle column of $R$; else $S \leftarrow$ the middle row
-4. | ND(the part of $R$ before $S$), ND(the part of $R$ after $S$)
-5. | number the vertices of $S$ next
-6. ND(the whole $k \times k$ grid)
+1. ND($R$ dikdörtgeni) yordamı
+2. | $R$ boşsa dönün
+3. | $R$ en az yüksekliği kadar genişse $S \leftarrow$ $R$'nin orta sütunu; değilse $S \leftarrow$ orta satırı
+4. | ND($R$'nin $S$'den önceki kısmı), ND($R$'nin $S$'den sonraki kısmı)
+5. | sonraki numaraları $S$'nin köşelerine verin
+6. ND(bütün $k \times k$ ızgara)
 :::
 
 @fig:spm-nd-grid içindeki resim, $15 \times 15$ boyutlu ızgarada ilk üç düzeyi gösterir.

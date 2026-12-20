@@ -12,7 +12,7 @@ Sonraki bölümlerdeki yüzeylerin çoğu üç yapıdan gelir. Bir düzlem eğri
 
 $\boldsymbol{\beta}(v) = (f(v), g(v))$, $v \in I$, $xz$-düzleminin $f > 0$ yarı düzlemindeki bir eğri olsun. Bu eğri $z$-ekseni etrafında dönerken [[surface-of-revolution|dönel yüzeyi]] çizer:
 $$ \mathbf{x}(u, v) = \big( f(v) \cos u, \ f(v) \sin u, \ g(v) \big) . $$ {#eq:rsf-revolution}
-$u = \text{const}$ eğrilerine [meridyen]{.idx}ler, $v = \text{const}$ eğrilerine ise [paralel]{.idx}ler denir.
+$u = \text{sabit}$ eğrilerine [meridyen]{.idx}ler, $v = \text{sabit}$ eğrilerine ise [paralel]{.idx}ler denir.
 
 ::: proposition prop:rsf-revolution (Dönel yüzeyler regülerdir)
 $\boldsymbol{\beta}$, açık bir $I$ aralığında regüler ve bire bir olsun ve görüntüsü üzerinde sürekli bir tersi bulunsun. O zaman @eq:rsf-revolution ile verilen $S$ görüntüsü regüler bir yüzeydir ve $\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert = f\sqrt{f'^2 + g'^2}$ olur.

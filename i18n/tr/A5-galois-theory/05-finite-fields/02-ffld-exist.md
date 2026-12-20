@@ -12,7 +12,7 @@ reviewed_by: ""
 
 ::: proposition prop:ffld-roots-xq (Sonlu bir cismin elemanları x^q − x polinomunun kökleridir)
 $F$, $q$ elemanlı sonlu bir cisim olsun. O zaman her $a \in F$ için $a^q = a$ olur ve
-$$ x^q - x = \prod_{a \in F} (x - a) \quad \text{in } F[x] . $$
+$$ x^q - x = \prod_{a \in F} (x - a) \quad \text{şu halkada: } F[x] . $$
 :::
 
 ::: proof

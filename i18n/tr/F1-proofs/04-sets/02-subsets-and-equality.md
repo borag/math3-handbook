@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: definition def:subset (Alt küme)
 $A$ ve $B$ birer küme olsun. $A$ kümesinin her elemanı $B$ kümesinin de elemanı ise $A$, $B$'nin bir **alt küme**si (subset) olur ve $A \subseteq B$ yazılır:
-$$ \text{for all } x, \quad x \in A \implies x \in B . $$
+$$ \text{şu değerlerin her biri için: } x, \quad x \in A \implies x \in B . $$
 $A \subseteq B$ ve $A \neq B$ ise $A$, $B$'nin bir **öz alt küme**sidir (proper subset) ve $A \subsetneq B$ yazılır.
 :::
 

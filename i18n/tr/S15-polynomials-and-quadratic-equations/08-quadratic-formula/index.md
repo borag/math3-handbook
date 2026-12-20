@@ -9,7 +9,7 @@ reviewed_by: ""
 Şu denklemi çözün:
 $$ 2x^2 + 3x - 1 = 0. $$
 Bölüm 5, bu denklemin tam sayılarla çarpanlarına ayrılmadığını söyler: çarpımı $ac = -2$ olan çiftler $1, -2$ ve $-1, 2$'dir, toplamları $-1$ ve $1$'dir ve hiçbir toplam 3 değildir. Bölüm 7 yine de bu denklemi çözer. 2'ye bölün, tam kareye tamamlayın ve karekök alın:
-$$ \left(x + \frac{3}{4}\right)^2 = \frac{17}{16}, \quad\text{so}\quad x = \frac{-3 \pm \sqrt{17}}{4}. $$
+$$ \left(x + \frac{3}{4}\right)^2 = \frac{17}{16}, \quad\text{yani}\quad x = \frac{-3 \pm \sqrt{17}}{4}. $$
 $y = 2x^2 + 3x - 1$ grafiği, $x$ eksenini 0.28 ve $-1.78$ sayılarına yakın bu iki sayıda keser (@fig:qf-opening).
 
 ::: figure fig:qf-opening {fig=s15-qf-opening width=0.75}

@@ -54,7 +54,7 @@ Her $n \ge 0$ için, $n$'nin tek parçalı bölüntülerinin sayısı, $n$'nin f
 Her $k \ge 1$ için $1 + x^k = \frac{1 - x^{2k}}{1 - x^k}$ olur, çünkü $(1 + x^k)(1 - x^k) = 1 - x^{2k}$. Bir $K \ge 1$ sabitleyin ve $k = 1, \dots, K$ üzerinden çarpın:
 $$ \prod_{k=1}^{K} (1 + x^k) = \frac{(1 - x^2)(1 - x^4) \cdots (1 - x^{2K})}{(1 - x)(1 - x^2) \cdots (1 - x^K)} . $$
 Paydadaki $j$ çift olan her $1 - x^{j}$ çarpanı, payın $1 - x^{j}$ çarpanıyla sadeleşir, çünkü $j \le K \le 2K$. Geriye kalan şudur:
-$$ \prod_{k=1}^{K} (1 + x^k) = \prod_{\substack{j \le K \\ j \text{ odd}}} \frac{1}{1 - x^j} \cdot \prod_{K < 2k \le 2K} (1 - x^{2k}) . $$
+$$ \prod_{k=1}^{K} (1 + x^k) = \prod_{\substack{j \le K \\ j \text{ tek}}} \frac{1}{1 - x^j} \cdot \prod_{K < 2k \le 2K} (1 - x^{2k}) . $$
 Son çarpım, 1 ile derecesi $K$'den büyük terimlerin toplamıdır. $n \le K$ için iki yandaki $x^n$ katsayılarını karşılaştırın: $n$'nin parçaları en çok $K$ olan farklı parçalı bölüntüleri, $n$'nin parçaları en çok $K$ olan tek parçalı bölüntüleri kadardır. $n \le K$ olduğundan, parçalar üzerindeki $K$ sınırı bir koşul değildir ve teorem çıkar.
 :::
 

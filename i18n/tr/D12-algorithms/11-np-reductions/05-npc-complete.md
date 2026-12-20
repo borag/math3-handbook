@@ -99,7 +99,7 @@ return c
 ::: proof
 Çağrılar, 1. satırdaki bir çağrı ve her $v$ için bir çağrıdır. $G$'nin $k$ köşeli bir klik içerdiğini varsayalım. Döngü, $H$'nin $k$ köşeli bir klik içerdiği değişmezini korur, çünkü $H$ yalnızca $D$'nin evet dediği bir $H'$ ile değişir. $H_{\text{son}}$ son çizge, $K$ de onun içindeki $k$ köşeli bir klik olsun.
 
-$v$, $H_{\text{son}}$'de ayrıtı olan bir köşe olsun ve $H_v$, $v$'nin denendiği andaki çizge olsun. $v$'deki ayrıtlar korunduğundan $D(H_v', k)$ yanlıştı: $H_v$'nin $k$ köşeli her kliği $v$'yi içerir. Döngü yalnızca ayrıt sildiğinden $H_{\text{end}} \subseteq H_v$ olur ve $K$, $H_v$'nin bir kliğidir. Dolayısıyla $v \in K$ olur. Tersine, $k \ge 2$ olduğundan $K$'nin her köşesinin $K$ içinde bir ayrıtı vardır. Yani $H_{\text{son}}$'de ayrıtı olan köşeler, $K$'nin köşeleri ve yalnızca onlardır.
+$v$, $H_{\text{son}}$'de ayrıtı olan bir köşe olsun ve $H_v$, $v$'nin denendiği andaki çizge olsun. $v$'deki ayrıtlar korunduğundan $D(H_v', k)$ yanlıştı: $H_v$'nin $k$ köşeli her kliği $v$'yi içerir. Döngü yalnızca ayrıt sildiğinden $H_{\text{son}} \subseteq H_v$ olur ve $K$, $H_v$'nin bir kliğidir. Dolayısıyla $v \in K$ olur. Tersine, $k \ge 2$ olduğundan $K$'nin her köşesinin $K$ içinde bir ayrıtı vardır. Yani $H_{\text{son}}$'de ayrıtı olan köşeler, $K$'nin köşeleri ve yalnızca onlardır.
 
 $D$ polinom zamanda çalışıyorsa algoritmanın tamamı da polinom zamanda çalışır, çünkü aynı büyüklükteki çizgeler üzerinde $n + 1$ çağrı yapar ve her silme $O(n)$ adım alır.
 :::

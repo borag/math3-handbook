@@ -16,7 +16,7 @@ $S$ ve $P$ birer sayı olsun.
 1. $u$ ve $v$ sayıları $u + v = S$ ve $uv = P$ koşullarını sağlıyorsa, $u$ ve $v$ şu denklemin kökleridir:
 $$ t^2 - St + P = 0. $$
 2. Böyle iki sayı ancak ve ancak $S^2 \ge 4P$ olduğunda vardır. O zaman bu sayılar, herhangi bir sırayla,
-$$ \frac{S + \sqrt{S^2 - 4P}}{2} \quad \text{and} \quad \frac{S - \sqrt{S^2 - 4P}}{2}, $$
+$$ \frac{S + \sqrt{S^2 - 4P}}{2} \quad \text{ve} \quad \frac{S - \sqrt{S^2 - 4P}}{2}, $$
 sayılarıdır.
 :::
 
@@ -29,7 +29,7 @@ Böylece ancak ve ancak $(t - u)(t - v) = 0$ ise, yani $t = u$ ya da $t = v$ ise
 :::
 
 Önermedeki formül, bölüm girişindeki Babil yöntemidir. Onu şöyle yazın:
-$$ \frac{S}{2} + \sqrt{\left(\frac{S}{2}\right)^2 - P} \quad \text{and} \quad \frac{S}{2} - \sqrt{\left(\frac{S}{2}\right)^2 - P}. $$
+$$ \frac{S}{2} + \sqrt{\left(\frac{S}{2}\right)^2 - P} \quad \text{ve} \quad \frac{S}{2} - \sqrt{\left(\frac{S}{2}\right)^2 - P}. $$
 Toplamın yarısını alın, karesini alın, çarpımı çıkarın ve kökünü alın. İki sayı, toplamın yarısına bu kökün eklenmesi ve çıkarılmasıyla bulunur.
 
 ::: example ex:vieta-two-numbers

@@ -96,7 +96,7 @@ $$ D = b^2 - 4ac = (m + n)^2 - 4mn = m^2 - 2mn + n^2 = (m - n)^2. $$
 Demek ki $D$ bir tam karedir.
 
 Tersine, $d \ge 0$ bir tam sayı olmak üzere $D = d^2$ olsun. $b^2$ ve $d^2 = b^2 - 4ac$ sayıları 4'ün bir katı kadar farklıdır, bu yüzden ikisi de çifttir ya da ikisi de tektir. Çift sayının karesi çifttir, tek sayının karesi tektir. Dolayısıyla $b$ ve $d$ ikisi de çifttir ya da ikisi de tektir ve $b + d$ ile $b - d$ çifttir. Bu yüzden
-$$ m = \frac{b + d}{2} \quad\text{and}\quad n = \frac{b - d}{2} $$
+$$ m = \frac{b + d}{2} \quad\text{ve}\quad n = \frac{b - d}{2} $$
 tam sayılardır. Toplamları $b$, çarpımları $\frac{b^2 - d^2}{4} = \frac{4ac}{4} = ac$'dir.
 :::
 

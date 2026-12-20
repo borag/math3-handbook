@@ -31,9 +31,9 @@ Kısa adı CSR'dir. @fig:spm-csr içindeki resim, 5 mertebeli bir matrisin dizil
 $y = Ax$ çarpımı, bir seyrek matris üzerindeki en sık işlemdir. Bölüm 9 ile 13 arasındaki bölümlerin yinelemeli yöntemleri $A$'dan başka hiçbir şey istemez.
 
 ::: algorithm alg:spm-csr-matvec (Sıkıştırılmış seyrek satır biçiminde y = Ax çarpımı)
-1. for $i = 0, \dots, n - 1$
+1. $i = 0, \dots, n - 1$ için
 2. | $s \leftarrow 0$
-3. | for $p = \mathrm{RowPtr}[i], \dots, \mathrm{RowPtr}[i + 1] - 1$
+3. | $p = \mathrm{RowPtr}[i], \dots, \mathrm{RowPtr}[i + 1] - 1$ için
 4. | | $s \leftarrow s + \mathrm{Val}[p] \cdot x[\mathrm{Col}[p]]$
 5. | $y[i] \leftarrow s$
 :::

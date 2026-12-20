@@ -16,7 +16,7 @@ Simetrik pozitif tanımlı bir matriste pivotlar köşegende kalır ve $r_i = c_
 
 ::: algorithm alg:spm-min-degree (Yok etme çizgesinde en küçük derece)
 1. $G \leftarrow G(A)$
-2. for $t = 1, \dots, n$
+2. $t = 1, \dots, n$ için
 3. | $v \leftarrow$ $G$'nin en küçük dereceli bir köşesi, eşitlikte en düşük numaralı
 4. | $v$'ye $t$ numarasını verin
 5. | $v$'nin komşularını ikişer ikişer birleştirin ve $v$'yi $G$'den çıkarın

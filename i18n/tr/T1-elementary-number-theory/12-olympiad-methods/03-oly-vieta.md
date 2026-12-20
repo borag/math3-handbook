@@ -11,7 +11,7 @@ Bölümün girişinde, bir denklemin bir çözümünü, ikinci dereceden bir den
 ::: definition def:oly-vieta-jump (Vieta atlaması)
 $F(x, y) = x^2 - B(y) x + C(y)$ olsun. Burada $B$ ve $C$ tam sayı katsayılı polinomlardır. $(x, y)$, $F(x, y) = 0$ denkleminin bir tam sayı çözümü ise
 $$
-x' = B(y) - x, \qquad \text{and} \qquad x' = C(y)/x \ \text{ if } x \neq 0 ,
+x' = B(y) - x, \qquad \text{ve} \qquad x' = C(y)/x \ \text{ eğer } x \neq 0 ,
 $$
 öbür köktür ve $(x', y)$ yine bir tam sayı çözümüdür. $(x, y)$ çiftinden $(x', y)$ çiftine geçen adıma, ya da aynı adımın $y$ için yapılmasına bir Vieta adımı denir. Bu tür adımları kullanan bir inişe (@prop:dio-descent) **Vieta atlaması** (Vieta jumping) denir.
 :::

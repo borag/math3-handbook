@@ -27,10 +27,10 @@ Bu, bir iç çarpım ve bir güncellemedir; $m$ uzunluğundaki vektörler için 
 ## Householder QR ve maliyeti
 
 ::: algorithm alg:qrl-householder-qr (Householder QR)
-1. for $k = 1, \dots, n$:
+1. $k = 1, \dots, n$ için:
 2. | $(v_k, \beta_k, \alpha_k) \leftarrow \operatorname{House}(A(k{:}m, k))$
 3. | $A(k{:}m, k{+}1{:}n) \leftarrow A(k{:}m, k{+}1{:}n) - \beta_k v_k (v_k^{\mathsf T} A(k{:}m, k{+}1{:}n))$
-4. | $a_{kk} \leftarrow \alpha_k$, and $A(k{+}1{:}m, k) \leftarrow$ the entries $2, \dots, m - k + 1$ of $v_k$
+4. | $a_{kk} \leftarrow \alpha_k$ ve $A(k{+}1{:}m, k) \leftarrow$ $v_k$'nın $2, \dots, m - k + 1$ elemanları
 :::
 
 Döngüden sonra $A$'nın üst üçgeni $R$'yi, köşegenin altındaki kısım ise baştaki 1'leri olmayan $v_k$ vektörlerini tutar. $Q = H_1 H_2 \cdots H_n$ matrisi oluşturulmaz: $Q^{\mathsf T} b = H_n \cdots H_1 b$ ve $Q y$, yansımaları sırayla uygular. `HouseholderQR` fonksiyonu vektörleri bir listede tutar. @fig:qrl-householder-steps her yansımanın değiştirdiği elemanları gösteriyor.

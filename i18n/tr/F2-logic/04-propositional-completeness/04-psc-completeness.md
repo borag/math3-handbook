@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Doğruluk lemması
 
 $\Gamma^*$ maksimal tutarlı bir küme olsun. Atamayı $v$ ile, bütün değişkenler üzerinde şöyle tanımlayın:
-$$ v(p) = \begin{cases} 1 & \text{if } p \in \Gamma^*, \\ 0 & \text{if } p \notin \Gamma^*. \end{cases} $$
+$$ v(p) = \begin{cases} 1 & \text{eğer } p \in \Gamma^*, \\ 0 & \text{eğer } p \notin \Gamma^*. \end{cases} $$
 Tanım yalnızca değişkenlere bakar. Sıradaki lemma, formüllerin bunu izlediğini söyler.
 
 ::: lemma lem:psc-truth-lemma (Doğruluk lemması)

@@ -65,7 +65,7 @@ Her tutarlı formül kümesi, bir maksimal tutarlı kümenin içinde yer alır.
 
 ::: proof
 $\Gamma$ tutarlı olsun ve $\varphi_0, \varphi_1, \dots$, @lem:psc-formulas-countable lemmasındaki liste olsun. $\Gamma_n$ kümelerini özyinelemeyle tanımlayın:
-$$ \Gamma_0 = \Gamma, \qquad \Gamma_{n + 1} = \begin{cases} \Gamma_n \cup \{\varphi_n\} & \text{if } \Gamma_n \cup \{\varphi_n\} \text{ is consistent}, \\ \Gamma_n & \text{otherwise}. \end{cases} $$
+$$ \Gamma_0 = \Gamma, \qquad \Gamma_{n + 1} = \begin{cases} \Gamma_n \cup \{\varphi_n\} & \text{eğer } \Gamma_n \cup \{\varphi_n\} \text{ tutarlıysa}, \\ \Gamma_n & \text{aksi hâlde}. \end{cases} $$
 $\Gamma^*$, bütün $\Gamma_n$ kümelerinin birleşimi olsun. Her $\Gamma_n$ tutarlıdır; bunu $n$ üzerinde tümevarımla görürüz: $\Gamma_0$ tutarlıdır ve tanım gereğince $\Gamma_{n + 1}$, $\Gamma_n$ ya da tutarlı bir kümedir.
 
 $\Gamma^*$ tutarlıdır. Değilse, @prop:psc-consistent-iff önermesindeki 4. madde gereğince $\Gamma^*$ kümesinin sonlu bir $\Delta$ alt kümesi $\bot$ türetir. $\Delta$ içindeki her formül bir $\Gamma_n$ kümesindedir ve $\Gamma_n$ kümeleri $n$ ile büyür. Böylece, bu $n$ sayılarının en büyüğüne $N$ dersek, $\Delta \subseteq \Gamma_N$ olur. O zaman zayıflatma gereğince $\Gamma_N \vdash \bot$ olur ve bu yanlıştır.

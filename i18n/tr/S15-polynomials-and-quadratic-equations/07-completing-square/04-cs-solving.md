@@ -41,7 +41,7 @@ Ondalık gösterimle $x \approx -0.76$ ya da $x \approx -5.24$. $x = -3 + \sqrt{
 $2x^2 - 3x - 1 = 0$ denklemini çözün.
 
 1. adım: $x^2 - \frac{3}{2}x - \frac{1}{2} = 0$. 2. adım: $x^2 - \frac{3}{2}x = \frac{1}{2}$. 3. adım: $-\frac{3}{2}$'nin yarısı $-\frac{3}{4}$'tür ve karesi $\frac{9}{16}$'dır. 4. adım: $\left(x - \frac{3}{4}\right)^2 = \frac{1}{2} + \frac{9}{16} = \frac{17}{16}$. 5. adım:
-$$ x - \frac{3}{4} = \pm\frac{\sqrt{17}}{4}, \quad\text{so}\quad x = \frac{3 \pm \sqrt{17}}{4}. $$
+$$ x - \frac{3}{4} = \pm\frac{\sqrt{17}}{4}, \quad\text{yani}\quad x = \frac{3 \pm \sqrt{17}}{4}. $$
 Ondalık gösterimle $x \approx 1.78$ ya da $x \approx -0.28$.
 :::
 

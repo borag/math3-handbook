@@ -52,7 +52,7 @@ Diskteki veriler birkaç bin baytlık bloklar hâlinde okunur ve bir bloğun oku
 
 2-3-4 ağacı, $t = 2$ olan bir B-ağacıdır. Yüksekliği $h$ olan bir B-ağacı $n$ anahtar tutsun. Kökün en az 2 çocuğu vardır ve öbür her iç düğümün en az $t$ çocuğu vardır. Bu yüzden $d \ge 1$ derinliğinde en az $2t^{d-1}$ düğüm vardır ve her birinde en az $t - 1$ anahtar bulunur:
 $$
-n \ge 1 + (t - 1) \sum_{d=1}^{h} 2t^{d-1} = 2t^h - 1 , \quad \text{so} \quad h \le \log_t \frac{n + 1}{2} .
+n \ge 1 + (t - 1) \sum_{d=1}^{h} 2t^{d-1} = 2t^h - 1 , \quad \text{yani} \quad h \le \log_t \frac{n + 1}{2} .
 $$
 $t = 500$ ve $n = 10^9$ anahtar için bu, $h \le 3$ verir, yani bir arama en çok 4 blok okur. $2t - 1$ anahtarlı dolu bir düğümle karşılaşan bir ekleme, onu $t - 1$ anahtarlı iki düğüme böler ve ortadaki anahtarı ebeveyne taşır. Kökte yapılan bir bölme ağacı bir düzey yükseltir ve yüksekliğin artmasının tek yolu budur. Böylece bütün yapraklar aynı derinlikte kalır [@cormen2022, Bölüm 18].
 

@@ -12,7 +12,7 @@ Galois grubu cisimlerden gruplara gider: $K$ ile $L$ arasındaki bir $E$ cismi, 
 
 ::: definition def:ftgt-fixed-field (Sabit cisim)
 $L$ bir cisim ve $H$, $L$'nin otomorfizmalarından oluşan bir küme olsun. $H$'ye ait **sabit cisim** (fixed field) şudur:
-$$ L^H = \{ a \in L : h(a) = a \text{ for every } h \in H \} . $$
+$$ L^H = \{ a \in L : h(a) = a \text{ şu elemanların her biri için: } h \in H \} . $$
 :::
 
 $L^H$, $L$'nin bir alt cismidir. 0 ve 1'i içerir. $h(a) = a$ ve $h(b) = b$ ise $h(a - b) = a - b$, $h(ab) = ab$ olur ve $a \neq 0$ için $h(a^{-1}) = a^{-1}$ olur. $H \subseteq \operatorname{Gal}(L/K)$ ise $K \subseteq L^H$ olur. Böylece $L^H$, $L/K$ genişlemesinin bir ara cismidir. Bir kümenin sabit cismi, o kümenin ürettiği alt grubun sabit cismidir. Bu yüzden $H$'nin bir alt grup olduğunu varsayabiliriz.
@@ -61,7 +61,7 @@ Her $\sigma \colon L \to M$ cisim homomorfizması, bir $L^\times \to M^\times$ k
 
 ::: theorem thm:ftgt-dedekind (Karakterlerin bağımsızlığı için Dedekind teoremi)
 $\chi_1, \dots, \chi_n$, bir $G$ grubunun bir $L$ cismi içine farklı karakterleri olsun. $c_1, \dots, c_n \in L$ ve
-$$ c_1\chi_1(g) + \dots + c_n\chi_n(g) = 0 \quad \text{for every } g \in G , $$
+$$ c_1\chi_1(g) + \dots + c_n\chi_n(g) = 0 \quad \text{şu elemanların her biri için: } g \in G , $$
 ise $c_1 = \dots = c_n = 0$ olur.
 :::
 
@@ -69,9 +69,9 @@ ise $c_1 = \dots = c_n = 0$ olur.
 Teoremin yanlış olduğunu varsayalım ve sıfırdan farklı katsayısı en az olan bir bağıntı seçelim. Katsayısı 0 olan karakterleri atın ve yeniden numaralandırın, böylece $c_1, \dots, c_m$ hepsi sıfırdan farklı olsun. O zaman $m \geq 2$ olur, çünkü $c_1\chi_1(g) = 0$ eşitliği $\chi_1(g) \neq 0$ olduğundan $c_1 = 0$ olmasını gerektirir.
 
 $\chi_1 \neq \chi_m$ olduğundan, $\chi_1(h) \neq \chi_m(h)$ olan bir $h \in G$ vardır. Bağıntıyı $hg$ üzerine uygulayın ve $\chi_i(hg) = \chi_i(h)\chi_i(g)$ eşitliğini kullanın:
-$$ \sum_{i=1}^m c_i\chi_i(h)\chi_i(g) = 0 \quad \text{for every } g . $$
+$$ \sum_{i=1}^m c_i\chi_i(h)\chi_i(g) = 0 \quad \text{şu elemanların her biri için: } g . $$
 İlk bağıntıyı $\chi_m(h)$ ile çarpın ve çıkarın:
-$$ \sum_{i=1}^{m-1} c_i\bigl(\chi_i(h) - \chi_m(h)\bigr)\chi_i(g) = 0 \quad \text{for every } g . $$
+$$ \sum_{i=1}^{m-1} c_i\bigl(\chi_i(h) - \chi_m(h)\bigr)\chi_i(g) = 0 \quad \text{şu elemanların her biri için: } g . $$
 $i = m$ terimi düştü ve $\chi_1$'in katsayısı $c_1(\chi_1(h) - \chi_m(h)) \neq 0$ olur. Bu, sıfırdan farklı katsayısı $m$'den az olan aşikâr olmayan bir bağıntıdır ve bu bir çelişkidir.
 :::
 

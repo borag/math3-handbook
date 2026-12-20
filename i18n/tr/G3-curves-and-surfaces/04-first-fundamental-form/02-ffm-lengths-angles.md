@@ -26,7 +26,7 @@ $\mathbf{w}_i = a_i\,\mathbf{x}_u + b_i\,\mathbf{x}_v$ olan iki teğet vektörü
 $$ \langle \mathbf{w}_1, \mathbf{w}_2 \rangle = E\,a_1 a_2 + F\,(a_1 b_2 + a_2 b_1) + G\,b_1 b_2 . $$ {#eq:ffm-inner}
 $S$ üzerinde $\mathbf{p}$ noktasından $\mathbf{w}_1$ ve $\mathbf{w}_2$ hızlarıyla geçen iki regüler eğri, şu eşitliği sağlayan $\vartheta \in [0, \pi]$ [[angle|açısı]] ile kesişir:
 $$ \cos\vartheta = \frac{\langle \mathbf{w}_1, \mathbf{w}_2 \rangle}{\lVert \mathbf{w}_1 \rVert \, \lVert \mathbf{w}_2 \rVert} . $$ {#eq:ffm-angle}
-@fig:ffm-angles bu açıyı teğet düzlemde gösteriyor. $v = \text{const}$ ve $u = \text{const}$ koordinat eğrilerinin hızları $\mathbf{x}_u$ ve $\mathbf{x}_v$'dir. Bu yüzden $\cos\vartheta = F/\sqrt{EG}$ olan açıyla kesişirler ve ancak ve ancak $F = 0$ ise her noktada [[orthogonal|ortogonal]]dırlar. @sec:ffm-definition içindeki bütün haritalarda $F = 0$'dır. Bir dönel yüzeyde meridyenler ve paraleller dik açıyla kesişir.
+@fig:ffm-angles bu açıyı teğet düzlemde gösteriyor. $v = \text{sabit}$ ve $u = \text{sabit}$ koordinat eğrilerinin hızları $\mathbf{x}_u$ ve $\mathbf{x}_v$'dir. Bu yüzden $\cos\vartheta = F/\sqrt{EG}$ olan açıyla kesişirler ve ancak ve ancak $F = 0$ ise her noktada [[orthogonal|ortogonal]]dırlar. @sec:ffm-definition içindeki bütün haritalarda $F = 0$'dır. Bir dönel yüzeyde meridyenler ve paraleller dik açıyla kesişir.
 
 ::: figure fig:ffm-angles {fig=g3-ffm-angles width=0.75}
 Bir yüzey üzerinde $\mathbf{p}$ noktasından geçen iki eğri, bunların $T_{\mathbf{p}}S$ teğet düzlemindeki $\mathbf{w}_1$, $\mathbf{w}_2$ hızları ve aralarındaki $\vartheta$ açısı.

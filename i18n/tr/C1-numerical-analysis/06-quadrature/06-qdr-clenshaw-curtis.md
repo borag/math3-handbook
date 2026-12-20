@@ -16,7 +16,7 @@ $$ \int_{-1}^{1} T_k(x) \, dx = \int_0^{\pi} \cos k\theta \, \sin \theta \, d\th
 
 ::: definition def:qdr-clenshaw-curtis (Clenshaw-Curtis kuralı)
 $n \ge 1$ olsun ve $p_n = \sum_{k = 0}^{n} c_k T_k$, $f$ fonksiyonunun @def:itp-chebyshev-points içindeki $n + 1$ tane $x_j = \cos(j\pi/n)$ Chebyshev noktasındaki interpolasyon polinomu olsun. Clenshaw-Curtis kuralı şudur:
-$$ Q^{\mathrm{CC}}_{n}(f) = \int_{-1}^{1} p_n(x) \, dx = \sum_{\substack{k = 0 \\ k \text{ even}}}^{n} \frac{2 \, c_k}{1 - k^{2}} . $$
+$$ Q^{\mathrm{CC}}_{n}(f) = \int_{-1}^{1} p_n(x) \, dx = \sum_{\substack{k = 0 \\ k \text{ çift}}}^{n} \frac{2 \, c_k}{1 - k^{2}} . $$
 Bu kurallarla, başka aralıklarda ise doğrusal bir değişken değiştirmesinden sonra integral almaya **Clenshaw-Curtis kuadratürü** (Clenshaw-Curtis quadrature) denir.
 :::
 

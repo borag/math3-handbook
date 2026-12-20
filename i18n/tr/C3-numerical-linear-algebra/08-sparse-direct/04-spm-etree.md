@@ -61,13 +61,13 @@ Bu kümeye $i$'nin satır alt ağacı diyoruz. Onu bulmak için, $a_{ik} \ne 0$ 
 Liu'nun algoritması ağacı $A$'nın deseninden satır satır bulur [@liu1990]. İlk $i - 1$ köşenin ağacı, $A$'nın ağacının bir parçasıdır. @thm:spm-etree-rows gereğince, $i$'nin bir $k < i$ komşusundan başlayan yol bu ormanda kendi ağacının köküne kadar çıkar ve bu kök $i$'yi ebeveyn olarak alır. Kısayollardan oluşan ikinci bir `anc` dizisi tırmanışları kısa tutar.
 
 ::: algorithm alg:spm-etree (Yok etme ağacı, yol sıkıştırmalı Liu algoritması)
-1. for $i = 1, \dots, n$
+1. $i = 1, \dots, n$ için
 2. | $\mathrm{parent}(i) \leftarrow 0$, $\mathrm{anc}(i) \leftarrow 0$
-3. | for each $k < i$ with $a_{ik} \ne 0$
+3. | $a_{ik} \ne 0$ olan her $k < i$ için
 4. | | $r \leftarrow k$
-5. | | while $r \ne 0$ and $r < i$
+5. | | $r \ne 0$ ve $r < i$ olduğu sürece
 6. | | | $t \leftarrow \mathrm{anc}(r)$, $\mathrm{anc}(r) \leftarrow i$
-7. | | | if $t = 0$ then $\mathrm{parent}(r) \leftarrow i$
+7. | | | $t = 0$ ise $\mathrm{parent}(r) \leftarrow i$
 8. | | | $r \leftarrow t$
 :::
 
@@ -108,10 +108,10 @@ $c$, $j$'nin çocuğuysa ve $i > j$ için $l_{ic} \ne 0$ ise @lem:spm-etree-clim
 :::
 
 ::: algorithm alg:spm-symbolic (Ayrışım çarpanının sütun sayıları)
-1. find the elimination tree by @alg:spm-etree
-2. for $j = 1, \dots, n$
+1. yok etme ağacını @alg:spm-etree ile bulun
+2. $j = 1, \dots, n$ için
 3. | $S_j \leftarrow \{ i > j : a_{ij} \ne 0 \}$
-4. | for each child $c$ of $j$: $S_j \leftarrow S_j \cup (S_c \setminus \{j\})$, and free $S_c$
+4. | $j$'nin her $c$ çocuğu için: $S_j \leftarrow S_j \cup (S_c \setminus \{j\})$ ve $S_c$'yi serbest bırakın
 5. | $c_j \leftarrow \lvert S_j \rvert + 1$
 :::
 
@@ -130,13 +130,13 @@ $$\begin{pmatrix} A_{11} & a_{12} \\ a_{12}^{\mathsf T} & a_{kk} \end{pmatrix} =
 O zaman $L_{11} \ell_{12} = a_{12}$ ve $l_{kk} = \sqrt{a_{kk} - \ell_{12}^{\mathsf T} \ell_{12}}$ olur. $\ell_{12}$'nin deseni $k$'nın satır alt ağacıdır ve program yalnızca bu bilinmeyenler için çözer.
 
 ::: algorithm alg:spm-sparse-cholesky (Yukarı bakan seyrek Cholesky)
-1. for $k = 1, \dots, n$
-2. | $S \leftarrow$ the vertices on the paths from each $j < k$ with $a_{kj} \ne 0$ up to $k$, without $k$
-3. | $x_j \leftarrow a_{kj}$ for $j \in S$
+1. $k = 1, \dots, n$ için
+2. | $S \leftarrow$ $a_{kj} \ne 0$ olan her $j < k$ köşesinden $k$'ya giden yollardaki köşeler, $k$ hariç
+3. | $j \in S$ için $x_j \leftarrow a_{kj}$
 4. | $d \leftarrow a_{kk}$
-5. | for $j \in S$ in increasing order
+5. | artan sırayla her $j \in S$ için
 6. | | $l_{kj} \leftarrow x_j / l_{jj}$, $d \leftarrow d - l_{kj}^{2}$
-7. | | for each $i$ with $j < i < k$ and $l_{ij} \ne 0$: $x_i \leftarrow x_i - l_{ij} l_{kj}$
+7. | | $j < i < k$ ve $l_{ij} \ne 0$ olan her $i$ için: $x_i \leftarrow x_i - l_{ij} l_{kj}$
 8. | $l_{kk} \leftarrow \sqrt{d}$
 :::
 

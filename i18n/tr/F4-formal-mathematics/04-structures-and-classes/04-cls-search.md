@@ -59,12 +59,12 @@ Hedef tablosu, Lean 4'ün bu aramaya getirdiği değişikliktir [@selsam2020]. T
 `examples/F4/instances` programı bu aramayı küçük bir kural tablosu üzerinde yapar. Bir terim, argümanları olan bir baştır ve `?` ile başlayan bir baş bir kuralın değişkenidir.
 
 ::: algorithm alg:cls-instance-search (Örnek arama)
-1. if the goal $G$ is in the table of solved goals, return it
-2. for each rule $r$ in order:
-3. | match the head of $r$ against $G$; if there is no match, go to the next rule
-4. | for each goal that $r$ needs, with the variables of the match put in, search for it by this procedure
-5. | if each search succeeds, put $G$ in the table, and return $r$ with the derivations of its goals
-6. report that $G$ has no instance
+1. $G$ hedefi çözülmüş hedefler tablosundaysa onu döndürün
+2. sırayla her $r$ kuralı için:
+3. | $r$'nin başını $G$ ile eşleştirin; eşleşme yoksa sonraki kurala geçin
+4. | $r$'nin ihtiyaç duyduğu her hedef için, eşleşmenin değişkenlerini yerine koyarak, o hedefi bu yordamla arayın
+5. | her arama başarılı olursa $G$'yi tabloya koyun ve $r$'yi, hedeflerinin türetimleriyle birlikte döndürün
+6. $G$'nin örneği olmadığını bildirin
 :::
 
 Testin kuralları, Mathlib tarzı adlarla hazırlanmış bir oyuncak tablodur:

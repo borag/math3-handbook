@@ -50,7 +50,7 @@ Bu, yukarıdaki uzun hesapla aynı sonucu verir.
 $5x^2 + 8x - 4 = 0$ denklemini çözün.
 
 Burada $a = 5$, $b' = 4$, $c = -4$. Böylece $D' = 16 + 20 = 36$ ve $\sqrt{D'} = 6$:
-$$ x = \frac{-4 \pm 6}{5}, \quad\text{so}\quad x = \frac{2}{5} \quad\text{or}\quad x = -2. $$
+$$ x = \frac{-4 \pm 6}{5}, \quad\text{yani}\quad x = \frac{2}{5} \quad\text{veya}\quad x = -2. $$
 $x = -2$ değerini kontrol edin: $5 \cdot 4 - 16 - 4 = 0$. $x = \frac{2}{5}$ değerini kontrol edin: $5 \cdot \frac{4}{25} + \frac{16}{5} - 4 = \frac{4}{5} + \frac{16}{5} - \frac{20}{5} = 0$.
 :::
 

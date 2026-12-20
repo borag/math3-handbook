@@ -57,7 +57,7 @@ $$
 $$
 $M$ sayısının bileşik olduğunu varsayalım ve $q$ onun en küçük asal çarpanı olsun, böylece $q^2 \leq M$ olur ve $q$ tektir. $X$, $a, b \in \mathbb{Z}_q$ için $a + b\sqrt 3$ elemanlarının kümesi olsun ve çarpma $(\sqrt 3)^2 = 3$ kuralıyla yapılsın. Bu, $q^2$ elemanlı bir halkadır, dolayısıyla elemanlarından en çok $q^2 - 1$ tanesi tersinirdir. $q \mid s_{p-2}$ olduğundan $X$ içinde
 $$
-\omega^{2^{p-2}} = -\bar\omega^{2^{p-2}}, \qquad \text{so} \qquad \omega^{2^{p-1}} = -(\omega \bar\omega)^{2^{p-2}} = -1 .
+\omega^{2^{p-2}} = -\bar\omega^{2^{p-2}}, \qquad \text{yani} \qquad \omega^{2^{p-1}} = -(\omega \bar\omega)^{2^{p-2}} = -1 .
 $$
 Yani $\omega$, $X$ içinde $\omega^{2^p} = 1$ ve $\omega^{2^{p-1}} \neq 1$ olan bir tersinir elemandır ve mertebesi @prop:ord-divides önermesindeki argümanla $2^p$ olur. Kuvvetleri $\omega, \omega^2, \dots, \omega^{2^p}$ birbirinden farklı tersinir elemanlardır, dolayısıyla $2^p \leq q^2 - 1 < M = 2^p - 1$ olur. Bu bir çelişkidir.
 :::

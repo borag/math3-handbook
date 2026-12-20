@@ -31,7 +31,7 @@ $|u_{n,k}| \ge 0$ terimleri için her yinelemeli toplam, sonlu $F$ kümeleri üz
 
 ::: theorem thm:cps-recentering (Kuvvet serisi kendi diskinde analitiktir)
 $f(z) = \sum_{n=0}^{\infty} a_n (z - c)^n$ serisinin yarıçapı $R > 0$ olsun ve $|b - c| = r < R$ olsun. O zaman
-$$ f(z) = \sum_{k=0}^{\infty} b_k (z - b)^k \quad \text{for } |z - b| < R - r , \qquad b_k = \sum_{n=k}^{\infty} \binom{n}{k} a_n (b - c)^{n-k} = \frac{f^{(k)}(b)}{k!} . $$ {#eq:cps-recentering}
+$$ f(z) = \sum_{k=0}^{\infty} b_k (z - b)^k \quad \text{şu durumda: } |z - b| < R - r , \qquad b_k = \sum_{n=k}^{\infty} \binom{n}{k} a_n (b - c)^{n-k} = \frac{f^{(k)}(b)}{k!} . $$ {#eq:cps-recentering}
 Yani $f$, yakınsaklık diskinde analitiktir.
 :::
 

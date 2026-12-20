@@ -86,7 +86,7 @@ Paketin testleri `Countermodel` fonksiyonunu F1, Bölüm 1'in totolojileri üzer
 ## Üç değerli bir tablo
 
 Bölüm 3, Peirce yasasının her türetiminin RAA kullandığını (@prop:pnd-peirce) ve $p \vee \neg p$ için sezgici bir türetim olmadığını iddia etti. $0$ ve $1$ değerleriyle sağlamlık bunu gösteremez, çünkü bu formüller totolojidir. Değerleri değiştiririz. $0 < \tfrac{1}{2} < 1$ üç değerini alalım ve bunlar üzerinde fonksiyonlar tanımlayalım:
-$$ a \wedge b = \min(a, b), \qquad a \vee b = \max(a, b), \qquad a \to b = \begin{cases} 1 & \text{if } a \leq b, \\ b & \text{if } a > b, \end{cases} \qquad \bot = 0. $$
+$$ a \wedge b = \min(a, b), \qquad a \vee b = \max(a, b), \qquad a \to b = \begin{cases} 1 & \text{eğer } a \leq b, \\ b & \text{eğer } a > b, \end{cases} \qquad \bot = 0. $$
 $0$ ve $1$ üzerinde bunlar Bölüm 1'in doğruluk tablolarıdır. $\neg a = a \to 0$ ile $\neg 0 = 1$ ve $\neg \tfrac{1}{2} = \neg 1 = 0$ elde ederiz. Üç değerli bir $w$ ataması her değişkene üç değerden birini verir ve @thm:plf-valuation-extension teoremindeki gibi bu fonksiyonlarla bütün formüllere genişler. $\varphi$'nin değerini $\overline{w}(\varphi)$ ile yazarız.
 
 ::: proposition prop:psc-peirce-not-intuitionistic (Üç değer ve sezgici mantık)
