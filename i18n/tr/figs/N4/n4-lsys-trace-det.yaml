@@ -1,0 +1,7 @@
+# The labels of figs/N4/n4-lsys-trace-det.py in Turkish.
+'saddle': 'eyer'
+'stable node': 'kararlı düğüm'
+'unstable node': 'kararsız düğüm'
+'stable focus': 'kararlı odak'
+'unstable focus': 'kararsız odak'
+'center': 'merkez'

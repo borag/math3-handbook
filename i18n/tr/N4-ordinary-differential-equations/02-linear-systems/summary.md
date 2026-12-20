@@ -1,0 +1,15 @@
+---
+title: Özet
+source: content/N4-ordinary-differential-equations/02-linear-systems/summary.md
+source_hash: "ff5879f0"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+- Sabit katsayılı bir doğrusal sistem $\mathbf{x}' = A\mathbf{x} + \mathbf{b}(t)$ biçimindedir (@def:lsys-linear-system). $n$. mertebeden bir denklem, eşlik matrisi ile bir sisteme dönüşür (@eq:lsys-companion). Yay, RLC devresi ve birbirine bağlı iki kütle bunun örnekleridir (@ex:lsys-spring, @ex:lsys-rlc, @ex:lsys-coupled).
+- $e^{tA}$ serisi operatör normunda yakınsar, $e^{(t + s)A} = e^{tA}e^{sA}$ olur ve $\frac{d}{dt}e^{tA} = Ae^{tA}$ eşitliği geçerlidir (@lem:lsys-exp-commute, @prop:lsys-exp-derivative). $\mathbf{x}(0) = \mathbf{x}_0$ koşuluyla $\mathbf{x}' = A\mathbf{x}$ denkleminin tek çözümü $e^{tA}\mathbf{x}_0$'dır ve çözümler $n$ boyutlu bir uzay oluşturur (@thm:lsys-exp-solution, @cor:lsys-solution-space). $t$'ye bağlı bir matris için integralin üsteli genel olarak bir çözüm değildir (@pit:lsys-variable-coefficients).
+- Bir özvektör $e^{\lambda t}\mathbf{v}$ çözümünü verir. $a \pm ib$ çifti ise gerçek bir tabanda $e^{at}$ çarpanıyla bir dönme verir (@prop:lsys-real-pair). Bir Jordan bloğu, $t$'de polinom çarpanlar ekler (@eq:lsys-jordan-exp). Putzer yöntemi, $e^{tA}$ ifadesini Jordan biçimine başvurmadan özdeğerlerden yazar (@prop:lsys-putzer). $2 \times 2$ matrisler için iz ve determinant kullanan kapalı bir biçim vardır (@alg:lsys-expm2).
+- $\det A \ne 0$ olan düzlemsel bir sistemin $\mathbf{0}$ noktasında eyer, düğüm, odak ya da merkez vardır (@def:lsys-saddle, @def:lsys-node, @def:lsys-focus, @def:lsys-center). Tür yalnızca $T = \operatorname{tr} A$ ve $D = \det A$ değerlerine bağlıdır: $D < 0$ eyer verir. $D > 0$ için $D = T^2/4$ parabolü düğümleri odaklardan ayırır ve merkezler $T = 0$ üzerindedir (@thm:lsys-classification, @alg:lsys-classify).
+- Sabitlerin değişimi zorlanmış sistemi çözer: $\mathbf{x}(t) = e^{tA}\mathbf{x}_0 + \int_0^t e^{(t - s)A}\mathbf{b}(s) \, ds$ (@thm:lsys-variation-constants). Kararlı bir $A$ için basamak girdisine tepki bir denge noktasına yakınsar. Periyodik bir kuvvetin tek bir periyodik tepkisi vardır, buna durağan durum denir (@prop:lsys-periodic).
+- $p(\lambda) = 0$ karakteristik denkleminin kökleri, $p(D)y = 0$ denkleminin çözümleri için $t^k e^{\lambda t}$ tabanını verir (@thm:lsys-order-n-basis). $q(t)e^{\mu t}$ biçimindeki bir kuvvet için belirsiz katsayılar özel bir çözüm verir. $\mu$, katlılığı $m$ olan bir kök ise ek bir $t^m$ çarpanı gelir (@prop:lsys-undetermined). Zorlanmış yayda ancak ve ancak $c^2 < 2\omega_0^2$ ise rezonans tepesi vardır (@prop:lsys-resonance). Sönüm yokken birbirine yakın frekanslar vuruş verir (@fig:lsys-beats).
+- Laplace dönüşümü türevleri çarpıma çevirir, $\mathcal{L}\{y'\} = sY - y(0)$, böylece bir başlangıç değer problemi cebirsel bir denkleme dönüşür (@def:lsys-laplace, @thm:lsys-laplace-derivative). Evrişim bir çarpıma dönüşür. Bir kuvvete tepki, dürtü yanıtıyla evrişimdir ve dürtü yanıtının dönüşümü $1/p(s)$ transfer fonksiyonudur (@prop:lsys-convolution, @eq:lsys-transfer).

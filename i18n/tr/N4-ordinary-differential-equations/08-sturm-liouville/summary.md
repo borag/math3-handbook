@@ -1,0 +1,15 @@
+---
+title: Özet
+source: content/N4-ordinary-differential-equations/08-sturm-liouville/summary.md
+source_hash: "e8ddec07"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+- Sturm-Liouville problemi, her uçta açılar $\alpha$ ve $\beta$ ile verilen birer ayrık koşul içeren $-(p y')' + q y = \lambda w y$ denklemidir (@def:strm-problem). Aralık sınırlıysa, $p$ fonksiyonu $C^1$ sınıfındaysa, $q$ ve $w$ sürekliyse ve kapalı aralıkta $p, w > 0$ ise problem düzgündür (@def:strm-regular). İkinci mertebeden her doğrusal denklem bu biçime getirilebilir ve @ex:strm-euler örneğindeki tel için açık modlar @eq:strm-euler ile verilir.
+- Lagrange özdeşliği @eq:strm-lagrange ve onun integral biçimi @eq:strm-green, ayrık koşullar altında $L$ operatörünü simetrik yapar (@prop:strm-lagrange). Bu yüzden özdeğerler gerçektir, farklı özdeğerlere ait özfonksiyonlar @eq:strm-weighted ağırlıklı iç çarpımına göre ortogonaldir (@thm:strm-real-orthogonal) ve her özdeğer basittir (@prop:strm-simple).
+- Sturm karşılaştırma teoremi şunu söyler: katsayısı daha büyük olan denklemin bir çözümü, öbür denklemin bir çözümünün ardışık iki sıfırı arasında bir sıfıra sahiptir (@thm:strm-comparison). Aynı denklemin iki bağımsız çözümünün sıfırları sırayla gelir (@thm:strm-separation). $u'' + Q u = 0$ için $m \le Q \le M$ sınırları sıfırlar arasındaki aralıklara sınır verir (@ex:strm-spacing) ve Euler denklemi bir denklemin ne zaman salınımlı olduğuna karar verir (@def:strm-oscillatory, @ex:strm-kneser).
+- @eq:strm-polar eşitliklerindeki $\theta$ Prüfer açısı, birinci mertebeden @eq:strm-pruefer denklemini sağlar (@def:strm-pruefer). Açı, $y$ fonksiyonunun sıfırlarında $\pi$'nin her katını yukarı doğru geçer ve $\lambda$ ile kesin olarak artar (@lem:strm-angle-comparison, @prop:strm-pruefer-monotone). Özdeğerler @eq:strm-eigen-angle denkleminin çözümleridir ve açı üzerinde ikiye bölme ile yapılan atış onları bulur (@alg:strm-pruefer-shoot).
+- Düzgün bir problemin $\lambda_1 < \lambda_2 < \cdots \to \infty$ özdeğerleri vardır ve $k$-ıncı özfonksiyonun $(a, b)$ aralığında tam olarak $k - 1$ sıfırı vardır (@thm:strm-oscillation). Özdeğerler, $\ell = \int_a^b \sqrt{w / p} \, dt$ olmak üzere $(k\pi/\ell)^2$ gibi büyür (@eq:strm-weyl, @fig:strm-weyl).
+- $q$ kaydırıldıktan sonra $L$ operatörünün tersi, özdeğerleri $1 / \lambda_k$ olan kompakt ve simetrik @eq:strm-green-operator integral operatörüdür (@prop:strm-green-compact). Normalleştirilmiş özfonksiyonlar tamdır: koşulları sağlayan $C^2$ sınıfındaki her $f$ düzgün yakınsayan bir açılıma sahiptir, sürekli her $f$ ise ortalamada yakınsayan bir açılıma sahiptir ve Parseval özdeşliği geçerlidir (@thm:strm-expansion).
+- Dirichlet koşullarında ilk özdeğer, kabul edilebilir fonksiyonlar üzerinde @eq:strm-rayleigh Rayleigh bölümünün minimumudur. İlk $k - 1$ özfonksiyona ortogonal fonksiyonlar için $\int y \, L y \ge \lambda_k \| y \|_w^2$ olur (@thm:strm-rayleigh). Her deneme fonksiyonu bir üst sınır verir, katsayıların karşılaştırılması ise alt sınırlar verir. Min-maks ilkesi @eq:strm-minmax, $\lambda_k$ değerini özfonksiyonlar olmadan karakterize eder.

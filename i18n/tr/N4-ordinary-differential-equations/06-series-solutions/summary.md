@@ -1,0 +1,16 @@
+---
+title: Özet
+source: content/N4-ordinary-differential-equations/06-series-solutions/summary.md
+source_hash: "f8f782c5"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+- $y'' + p y' + q y = 0$ denkleminin bir adi noktasında katsayılar analitiktir (@def:frob-ordinary-point). Kuvvet serisi çözümlerinin katsayıları @eq:frob-recurrence indirgeme bağıntısından gelir ve bir majorant, bu serilerin en azından $p$ ve $q$ serilerinin yakınsadığı yerde yakınsadığını gösterir (@thm:frob-analytic). Yarıçap, çözümün var olduğu aralıktan küçük olabilir (@ex:frob-radius).
+- $(1 - t^2) y'' - 2t y' + \lambda y = 0$ Legendre denkleminin bir polinom çözümü ancak ve ancak $\lambda = n(n + 1)$ ise vardır. $P_n(1) = 1$ olan Legendre polinomları $P_n$ (@def:frob-legendre-poly) Rodrigues formülünü sağlar (@prop:frob-rodrigues) ve $[-1, 1]$ üzerinde ortogonaldir (@thm:frob-legendre-orthogonal); ayrıca $\int P_n^2 = \frac{2}{2n + 1}$ olur.
+- Hermite denklemi $y'' - 2t y' + 2\mu y = 0$, $\mu = n$ için $H_n$ polinom çözümlerine sahiptir. Bunlar, enerjileri $2n + 1$ olan harmonik osilatörün durumlarını verir (@eq:frob-oscillator). Airy denklemi $y'' = t y$ için çözümler $t < 0$ iken salınır, $t > 0$ iken büyür ya da azalır ve $\mathrm{Ai}$ azalan çözümdür (@eq:frob-ai-bi, @fig:frob-airy).
+- Bir düzgün tekil noktada $t p$ ve $t^2 q$ analitiktir (@def:frob-regular-singular) ve denklem bir Euler-Cauchy denklemine yakındır. Üsler, $r(r - 1) + p_0 r + q_0 = 0$ indis denkleminin kökleridir (@def:frob-indicial). Düzgün olmayan bir tekil noktada, bir formal seri $0$ dışında her yerde ıraksayabilir (@ex:frob-singular-kinds).
+- Frobenius teoremi, büyük üs için $t^{r_1} h_1(t)$ biçiminde bir çözüm verir. $r_1 - r_2$ bir tam sayı değilse, $t^{r_2} h_2(t)$ biçiminde ikinci bir çözüm de verir. Bu çözümlerin serileri, $p$ ve $q$ serilerinin yakınsadığı yere kadar yakınsar (@thm:frob-frobenius). Üsler bir $N$ tam sayısı kadar farklıysa ikinci çözüm $y_1 \ln t$ terimini içerebilir ve $N = 0$ için içermek zorundadır (@prop:frob-log-case, @ex:frob-log-needed).
+- Bessel denklemi $x^2 y'' + x y' + (x^2 - \nu^2) y = 0$, @eq:frob-bessel-series serisindeki $J_\nu$ çözümlerine sahiptir (@thm:frob-bessel-series); tam sayılar için $J_{-n} = (-1)^n J_n$ olur. $J_{1/2}$ ve $J_{-1/2}$, sırasıyla $\sin x$ ve $\cos x$ ile $\sqrt{2/(\pi x)}$ çarpımıdır (@prop:frob-bessel-half). @eq:frob-bessel-derivative ve @eq:frob-bessel-three-term indirgeme bağıntıları komşu mertebeleri birbirine bağlar (@prop:frob-bessel-recurrence). Tam sayı mertebeler için ikinci çözüm $Y_n$ bir logaritma içerir (@eq:frob-y0).
+- $J_n$ için indirgeme bağıntısı, $n > x$ iken yukarı doğru kararsızdır (@pit:frob-forward-recurrence). Büyük bir mertebeden aşağı doğru işletilir ve $J_0 + 2J_2 + 2J_4 + \cdots = 1$ ile normalleştirilirse, $J_n(x)$ değerini tam duyarlıkla verir (@alg:frob-bessel).
+- $J_\nu$ fonksiyonunun sonsuz sayıda pozitif sıfırı vardır; bu sıfırlar arasındaki uzaklık $\pi$'ye yakınsar ve $J_\nu$ ile $J_{\nu + 1}$ fonksiyonlarının sıfırları sırayla gelir (@ex:frob-interlace). Büyük $x$ için $J_\nu(x)$, $\sqrt{2/(\pi x)} \cos(x - \frac{\nu\pi}{2} - \frac{\pi}{4})$ ifadesine yakındır (@eq:frob-bessel-asymptotic). Dairesel bir davulun frekansları $j_{n,k}$ sıfırlarıyla orantılıdır ve bu frekansların oranları tam sayı değildir.

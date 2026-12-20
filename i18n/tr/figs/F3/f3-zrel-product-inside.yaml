@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-zrel-product-inside.py in Turkish.
+'(a)~the subsets of $A \cup B$': '(a)~$A \cup B$ alt kümeleri'
+'$\mathcal{P}(\mathcal{P}(A \cup B)),\ 256 \text{ elements}$': '$\mathcal{P}(\mathcal{P}(A \cup B)),\ 256 \text{ eleman}$'
+'(b)~$A \times B$, cut out by separation': '(b)~ayırmayla ayrılan $A \times B$'

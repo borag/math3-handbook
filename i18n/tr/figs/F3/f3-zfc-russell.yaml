@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-zfc-russell.py in Turkish.
+'fails the test': 'testi geçemez'
+'(a)~assume $R \in R$': '(a)~$R \in R$ olsun'
+'passes the test': 'testi geçer'
+'(b)~assume $R \notin R$': '(b)~$R \notin R$ olsun'

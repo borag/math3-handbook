@@ -1,0 +1,16 @@
+---
+title: Özet
+source: content/N4-ordinary-differential-equations/12-poincare-bendixson/summary.md
+source_hash: "f5462069"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+- Periyodik yörünge, sabit olmayan bir periyodik çözümün yörüngesidir (@def:pbt-periodic-orbit). Limit çevrim, yakınında başka periyodik yörünge bulunmayan bir periyodik yörüngedir ve çekebilir ya da itebilir (@def:pbt-limit-cycle). Doğrusal sistemlerde limit çevrim yoktur. @eq:pbt-polar sistemi, birim çemberi çekici bir limit çevrim olarak içerir (@ex:pbt-polar). Van der Pol denklemi @eq:pbt-van-der-pol ise yarıçapı $2$ olan çemberin yakınında bir limit çevrime sahiptir (@fig:pbt-opening).
+- Bir çözümün $\omega$-limit kümesi, keyfi olarak geç zamanlarda çözümün yakınına geri döndüğü noktaların kümesidir (@def:pbt-omega-limit, @eq:pbt-omega-intersection). Kompakt bir kümede kalan bir çözüm için bu küme boş değildir, kompakttır, bağlantılıdır ve değişmezdir; çözüm de ona yakınsar (@thm:pbt-limit-set). Düzlemde bu küme bir nokta, bir çevrim ya da eyerlerden oluşan bir çevrim olabilir (@fig:pbt-omega).
+- Transversal, vektör alanının hep aynı yönde kestiği bir doğru parçasıdır (@def:pbt-transversal). Onun yakınında akış bir akış kutusudur (@lem:pbt-flow-box). Jordan eğri teoremi gereğince bir çözümün transversalı art arda kestiği noktalar onun üzerinde monotondur (@thm:pbt-monotone). Bu yüzden bir limit kümesi ya da bir periyodik yörünge transversalı en çok bir kez keser (@prop:pbt-one-crossing).
+- Poincaré-Bendixson teoremi: bir çözüm kompakt bir kümede kalıyorsa ve $\omega$-limit kümesi hiçbir denge noktası içermiyorsa, bu limit kümesi bir periyodik yörüngedir (@thm:pbt-poincare-bendixson). Denge noktaları sonlu sayıdaysa, bir limit kümesi bir denge noktası, bir periyodik yörünge ya da yörüngelerle birleşen denge noktalarıdır (@cor:pbt-general).
+- Tuzak bölgesi, akışın dışına çıkmadığı kompakt bir kümedir (@def:pbt-trapping). Yalnızca sınırını kontrol etmek yeterlidir (@lem:pbt-boundary). Bütün denge noktaları itici olan bir tuzak bölgesi bir periyodik yörünge içerir (@thm:pbt-trapping). Bu, bir dairesel halka için (@ex:pbt-annulus), Sel'kov'un glikoliz modeli için (@ex:pbt-glycolysis) ve Liénard düzleminde enerji tahminleriyle, her $\mu > 0$ için van der Pol denklemi için (@prop:pbt-van-der-pol) çevrimler verir.
+- Bir periyodik yörüngenin Poincaré dönüşümü, transversalın bir noktasını onun bir sonraki kesişim noktasına gönderir (@def:pbt-poincare-map). Yörüngedeki türevi, diverjansın yörünge boyunca integralinin üstelidir (@thm:pbt-cycle-stability, @eq:pbt-multiplier) ve bu değer $1$'in altındaysa çevrim çeker. Liénard teoremi, van der Pol denklemini de içeren bir denklem sınıfı için tek ve çekici bir çevrim verir (@prop:pbt-lienard). @alg:pbt-poincare-map dönüşümü ve sabit noktasını hesaplar.
+- Büyük $\mu$ için van der Pol çevrimi bir gevşeme salınımıdır: kübik eğri boyunca yavaş evreler ve hızlı sıçramalar içerir, periyodu da $(3 - 2\ln 2)\mu$'ye yakındır (@fig:pbt-relaxation).
+- Teorem simit üzerinde geçerli değildir, çünkü orada bir yörünge yoğun olabilir. Üç boyutta da geçerli değildir, çünkü orada sınırlı çözümler Lorenz sisteminde olduğu gibi kaotik olabilir (@sec:pbt-next).
