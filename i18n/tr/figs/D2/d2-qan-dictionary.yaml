@@ -1,0 +1,13 @@
+# The labels of figs/D2/d2-qan-dictionary.py in Turkish.
+'sets': 'kümeler'
+'subspaces': 'alt uzaylar'
+'$\text{the set } [n]$': '$\text{küme } [n]$'
+'$\text{the space } \mathbb{F}_q^n$': '$\text{uzay } \mathbb{F}_q^n$'
+'$\text{elements: } n$': '$\text{eleman: } n$'
+'$\text{lines: } [n]_q = \tfrac{q^n - 1}{q - 1}$': '$\text{doğru: } [n]_q = \tfrac{q^n - 1}{q - 1}$'
+'$k\text{-subsets: } \binom{n}{k}$': '$k\text{-alt küme: } \binom{n}{k}$'
+'$k\text{-subspaces: } \binom{n}{k}_q$': '$k\text{-alt uzay: } \binom{n}{k}_q$'
+'$\text{orderings: } n!$': '$\text{sıralama: } n!$'
+'$\text{maximal chains: } [n]_q!$': '$\text{maksimal zincir: } [n]_q!$'
+'$\text{inclusion of subsets}$': '$\text{alt küme kapsaması}$'
+'$\text{inclusion of subspaces}$': '$\text{alt uzay kapsaması}$'

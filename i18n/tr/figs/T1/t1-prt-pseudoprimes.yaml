@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-prt-pseudoprimes.py in Turkish.
+'$\log_{10} \text{count}$': '$\log_{10} \text{sayı}$'
+'$\text{primes}, 78498$': '$\text{asallar}, 78498$'
+'$\text{base-2 pseudoprimes}, 245$': '$\text{2 tabanlı sahte asal}, 245$'
+'$\text{Carmichael}, 43$': '$\text{Carmichael}, 43$'

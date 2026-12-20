@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-dio-conic-local.py in Turkish.
+'equation': 'denklem'
+'signs': 'işaret'
+'$-bc$ mod $|a|$': '$-bc$ mod $|a|$'
+'$-ca$ mod $|b|$': '$-ca$ mod $|b|$'
+'$-ab$ mod $|c|$': '$-ab$ mod $|c|$'
+'solution': 'çözüm'
+'yes': 'evet'
+'no': 'hayır'
+'$\text{none}$': '$\text{yok}$'

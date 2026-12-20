@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-prt-cost.py in Turkish.
+'$\text{digits}$': '$\text{basamak}$'
+'$\log_{10} \text{seconds}$': '$\log_{10} \text{saniye}$'
+'one second': 'bir saniye'
+'one year': 'bir yıl'
+'age of the universe': 'evrenin yaşı'
+'trial division': 'deneme bölmesi'
+'Miller-Rabin, 20 bases': 'Miller-Rabin, 20 taban'
