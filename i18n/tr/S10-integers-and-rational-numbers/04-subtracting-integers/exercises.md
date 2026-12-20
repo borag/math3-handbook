@@ -101,7 +101,7 @@ Bir binanın katları $-4$'ten 12'ye kadardır. Asansörün her yolculuğunu bir
 ::: exercise exr:isb-sea {level=2}
 Yükseklikler deniz seviyesinden ölçülür ve deniz seviyesinin altındaki derinlikler negatiftir.
 
-1. Bir dağcı 1,250 m'de duruyor, bir dalgıç da $-35$ m'de yüzüyor. Yükseklikleri arasında kaç metre var?
+1. Bir dağcı 1250 m'de duruyor, bir dalgıç da $-35$ m'de yüzüyor. Yükseklikleri arasında kaç metre var?
 2. $-240$ m'deki bir denizaltı $-95$ m'ye yükseliyor. Yüksekliğindeki değişimi bulun.
 3. Bir mağaranın tabanı $-18$ m'de, tavanı $-3$ m'dedir. Mağaranın yüksekliği kaç metredir?
 :::

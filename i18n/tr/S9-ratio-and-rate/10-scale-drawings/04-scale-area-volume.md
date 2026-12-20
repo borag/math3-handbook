@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mai'nin odası 4 m'ye 3 m ve odanın $1 : 50$ ölçekli planı 8 cm'ye 6 cm. Odanın alanı planın alanının 50 katı mıdır? Planın alanı $8 \times 6 = 48$ cm²'dir. Odanın alanı $400 \times 300 = 120{,}000$ cm²'dir. $120{,}000 \div 48 = 2500$ eder. Demek ki alan 50 kat değil, $2500 = 50 \times 50$ kat daha büyüktür.
+Mai'nin odası 4 m'ye 3 m ve odanın $1 : 50$ ölçekli planı 8 cm'ye 6 cm. Odanın alanı planın alanının 50 katı mıdır? Planın alanı $8 \times 6 = 48$ cm²'dir. Odanın alanı $400 \times 300 = 120\,000$ cm²'dir. $120\,000 \div 48 = 2500$ eder. Demek ki alan 50 kat değil, $2500 = 50 \times 50$ kat daha büyüktür.
 
 ## Alan
 
@@ -29,7 +29,7 @@ Aynısı her şekil için doğrudur, çünkü bir şekil küçük karelerle dold
 ::: example ex:scl-carpet (Planda bir halı)
 $1 : 50$ ölçekli bir planda bir halı 12 cm² yer kaplıyor. Gerçek halının alanı kaçtır?
 
-Plandan odaya ölçek çarpanı 50'dir. Bu yüzden alan $50 \times 50 = 2500$ kat daha büyüktür: $2500 \times 12 = 30{,}000$ cm². 1 m² $100 \times 100 = 10{,}000$ cm² olduğundan halı 3 m² yer kaplar.
+Plandan odaya ölçek çarpanı 50'dir. Bu yüzden alan $50 \times 50 = 2500$ kat daha büyüktür: $2500 \times 12 = 30\,000$ cm². 1 m² $100 \times 100 = 10\,000$ cm² olduğundan halı 3 m² yer kaplar.
 :::
 
 ## Hacim
@@ -54,7 +54,7 @@ Bir su deposunun maketi $1 : 10$ ölçekle yapılıyor. Maket 2 L alıyor. Gerç
 Maketten depoya ölçek çarpanı 10'dur. Bu yüzden hacim $10 \times 10 \times 10 = 1000$ kat daha büyüktür: $1000 \times 2 = 2000$ L.
 :::
 
-Demek ki uzunluklar, alanlar ve hacimler üç farklı çarpanla değişir: $k$, $k \times k$ ve $k \times k \times k$. $1 : 100$ ölçekli bir maket geminin uzunlukları 100 kat, güvertesi $10{,}000$ kat küçüktür ve gövdesi $1{,}000{,}000$ kat daha az alır.
+Demek ki uzunluklar, alanlar ve hacimler üç farklı çarpanla değişir: $k$, $k \times k$ ve $k \times k \times k$. $1 : 100$ ölçekli bir maket geminin uzunlukları 100 kat, güvertesi $10\,000$ kat küçüktür ve gövdesi $1\,000\,000$ kat daha az alır.
 
 ::: pitfall pit:scl-area-factor (Alan, ölçek çarpanıyla çarpılmaz)
 10 cm'ye 15 cm'lik bir fotoğraf 2 ölçek çarpanıyla büyütülüyor. Leo yeni fotoğrafın iki kat kâğıt istediğini söylüyor. Ama iki kenar da iki katına çıkar, yani fotoğraf 20 cm'ye 30 cm olur ve alanı $600$ cm²'dir, bu da $150$ cm²'nin 4 katıdır.

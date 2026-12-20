@@ -42,7 +42,7 @@ Ondalık basamak sayısı, sayıdaki en küçük parçanın büyüklüğünü s�
 ::: example ex:dpl-count-places (En küçük basamakla sayın)
 2.345'in 3 ondalık basamağı var, bu yüzden binde birlerle sayar. Bir bütün 1000 binde birdir, bu yüzden 2 bütün 2000 binde birdir. Sayı $2000 + 345 = 2345$ binde birdir:
 $$2.345 = \frac{2345}{1000}.$$
-Aynı biçimde 306.07'nin 2 ondalık basamağı var, bu yüzden $306.07 = \frac{30607}{100}$.
+Aynı biçimde 306.07'nin 2 ondalık basamağı var, bu yüzden $306.07 = \frac{30\,607}{100}$.
 :::
 
 ::: example ex:dpl-read-aloud (Okumanın iki yolu)

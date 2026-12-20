@@ -1,0 +1,8 @@
+# The labels of figs/S12/s12-irr-proof-chain.py in Turkish.
+'$\frac{p}{q} = \sqrt{2}$ in simplest form': '$\frac{p}{q} = \sqrt{2}$ en sade biçimde'
+'$p^2 = 2q^2$ is even': '$p^2 = 2q^2$ çift'
+'$p$ is even: $p = 2m$': '$p$ çift: $p = 2m$'
+'$q^2 = 2m^2$ is even': '$q^2 = 2m^2$ çift'
+'$q$ is even': '$q$ çift'
+'$\frac{p}{q}$ is not in simplest form': '$\frac{p}{q}$ en sade biçimde değil'
+'contradiction': 'çelişki'

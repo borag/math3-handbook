@@ -43,5 +43,5 @@ Bunlar dönüm noktası kontrolünün cevaplarıdır. Her cevaptan sonra parante
 11. Değişim çarpanları 1.2 ve 0.8'dir ve $1.2 \times 0.8 = 0.96$'dır. Son fiyat ilk fiyatın %96'sıdır: %4'lük bir azalış. (Bölüm 7.)
 12. Bir yıllık faiz 600'ün %3'üdür, yani 18'dir. 4 yılda faiz $4 \times 18 = 72$ olur. Bu yüzden Mai'nin o zaman 672'si olur. (Bölüm 8.)
 13. Evet. Her sütunda $y : x$ oranı $7 : 2$'dir, çünkü $7 \div 2 = 17.5 \div 5 = 28 \div 8 = 3.5$. Yani $k = 3.5$ ve $y = 3.5x$. (Bölüm 9.)
-14. Gerçek patika $6.4 \times 25{,}000 = 160{,}000$ cm'dir, bu da 1.6 km'dir. (Bölüm 10.)
+14. Gerçek patika $6.4 \times 25\,000 = 160\,000$ cm'dir, bu da 1.6 km'dir. (Bölüm 10.)
 15. Duvar $6 \times 10 = 60$ işçi-gün iş ister. Bu yüzden 4 işçiye $60 \div 4 = 15$ gün gerekir. (Bölüm 11.)

@@ -13,7 +13,7 @@ Tüccarlar, okullar onlara bir ad vermeden çok önce birimli oranları kullanı
 Yüzlerce yıl boyunca okul kitapları üçlü kuralı bir tarif olarak öğretti: ikinci ve üçüncü sayıyı çarpın ve birinciye bölün. Birçok öğrenci tarifi nedenini bilmeden kullandı ve sayıları sık sık yanlış yerlere koydu. Birime indirgeme yöntemi aynı cevabı, sözle söyleyebileceğiniz bir nedenle verir: önce 1 birimin miktarını bulun, sonra birçok birimin miktarını bulun.
 
 ::: note {for=history}
-Biliyor musunuz? Dinlenme hâlindeki bir insan kalbi dakikada yaklaşık 70 kez atar. Bir saatte 60 dakika, bir günde 24 saat vardır. Bu yüzden kalp bir günde yaklaşık $70 \times 60 \times 24 = 100{,}800$ kez atar. Kendi hızınızı bulun: bileğinizdeki atışları 15 saniye boyunca sayın ve dakikadaki atış sayısını bulmak için 4 ile çarpın.
+Biliyor musunuz? Dinlenme hâlindeki bir insan kalbi dakikada yaklaşık 70 kez atar. Bir saatte 60 dakika, bir günde 24 saat vardır. Bu yüzden kalp bir günde yaklaşık $70 \times 60 \times 24 = 100\,800$ kez atar. Kendi hızınızı bulun: bileğinizdeki atışları 15 saniye boyunca sayın ve dakikadaki atış sayısını bulmak için 4 ile çarpın.
 :::
 
 ## Buradan nereye

@@ -118,7 +118,7 @@ Toplam tutarlar yaklaşık 1080, 1166, 1260, 1360, 1469, 1587, 1714, 1851, 1999 
 ::: solution exr:sint-three-years
 Dağılma özelliğine göre $(1 + s) \times (1 + s) = 1 + 2 \times s + s^2$. Bir kez daha $1 + s$ ile çarpın: $(1 + 2 \times s + s^2) \times (1 + s) = 1 + 2 \times s + s^2 + s + 2 \times s^2 + s^3 = 1 + 3 \times s + 3 \times s^2 + s^3$. Basit faizle toplam tutar $P \times (1 + 3 \times s)$'tir. Bu yüzden fark $P \times (3 \times s^2 + s^3)$'tür.
 
-$P = 10{,}000$ ve $s = 0.1$ ile: $10{,}000 \times (0.03 + 0.001) = 310$. @fig:sint-compound içindeki resimde 3. yılın bileşik sütunu $13{,}310$, basit sütunu $13{,}000$'dir. Fark 310'dur.
+$P = 10\,000$ ve $s = 0.1$ ile: $10\,000 \times (0.03 + 0.001) = 310$. @fig:sint-compound içindeki resimde 3. yılın bileşik sütunu $13\,310$, basit sütunu $13\,000$'dir. Fark 310'dur.
 :::
 
 ::: solution exr:sint-two-savers

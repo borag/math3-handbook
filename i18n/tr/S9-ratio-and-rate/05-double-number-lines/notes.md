@@ -13,7 +13,7 @@ Sayı doğruları, oranlarla karşılaştırıldığında gençtir. Sayıların 
 Çift sayı doğrusu, yirminci yüzyılın sonlarında okullarda yaygın bir araç oldu. Birçok ders kitabı bugün onu şerit modeli ile grafik arasında bir köprü olarak kullanıyor [@vandewalle2019].
 
 ::: note {for=history}
-Biliyor musunuz? 1790'larda Fransa, metreyi Paris'ten geçen bir doğru boyunca Kuzey Kutbu'ndan ekvatora olan uzaklığın on milyonda biri olarak tanımladı. Demek ki kutuptan ekvatora uzaklık yaklaşık $10{,}000$ km'dir. Bunu bir dönüşüm çarpanıyla kontrol edin: $10{,}000$ km, $10{,}000{,}000$ m eder.
+Biliyor musunuz? 1790'larda Fransa, metreyi Paris'ten geçen bir doğru boyunca Kuzey Kutbu'ndan ekvatora olan uzaklığın on milyonda biri olarak tanımladı. Demek ki kutuptan ekvatora uzaklık yaklaşık $10\,000$ km'dir. Bunu bir dönüşüm çarpanıyla kontrol edin: $10\,000$ km, $10\,000\,000$ m eder.
 :::
 
 ## Buradan nereye

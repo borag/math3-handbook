@@ -23,13 +23,13 @@ Oran tablosu çiftleri sütunlar hâlinde sıralar ve oklar adımları gösterir
 Çift sayı doğrusu her değerin büyüklüğünü gösterir. 250 km'nin 200 km ile 300 km'nin tam ortasında olduğunu görebilirsiniz, böylece iki işaretin arasındaki değerleri bulabilirsiniz. Bir değer iki işaretin arasında kalıyorsa, birim değiştiriyorsanız ya da Bölüm 6'daki gibi bir doğru $\%0$'dan $\%100$'e gidiyorsa çift sayı doğrusu kullanın.
 
 ::: example ex:dnl-big-numbers (Büyük sayılar için bir tablo)
-Bir fabrika sabit bir hızla 5 saatte $12{,}000$ şişe dolduruyor. 8 saatte kaç şişe doldurur?
+Bir fabrika sabit bir hızla 5 saatte $12\,000$ şişe dolduruyor. 8 saatte kaç şişe doldurur?
 
-Ölçeğe uygun bir çift sayı doğrusunda $12{,}000$ için bir işaret ve daha fazlası için yer gerekir, bu yüzden oran tablosu daha kolaydır. İki satırı da 5'e bölün: 1 saatte $12{,}000 \div 5 = 2400$ şişe dolar. İki satırı da 8 ile çarpın: 8 saatte $8 \times 2400 = 19{,}200$ şişe dolar.
+Ölçeğe uygun bir çift sayı doğrusunda $12\,000$ için bir işaret ve daha fazlası için yer gerekir, bu yüzden oran tablosu daha kolaydır. İki satırı da 5'e bölün: 1 saatte $12\,000 \div 5 = 2400$ şişe dolar. İki satırı da 8 ile çarpın: 8 saatte $8 \times 2400 = 19\,200$ şişe dolar.
 
 | saat | 5 | 1 | 8 |
 | --- | --- | --- | --- |
-| şişe | $12{,}000$ | 2400 | $19{,}200$ |
+| şişe | $12\,000$ | 2400 | $19\,200$ |
 :::
 
 ::: example ex:dnl-bars-share (Bir pay için şeritler)
@@ -57,5 +57,5 @@ Her problem için hangi aracı kullanacağınızı ve nedenini söyleyin. Sonra 
 
 1. 30 şekerlik bir torba iki çocuk arasında $1 : 4$ oranında paylaştırılıyor.
 2. Bir araba her 100 km için 7 L yakıt kullanıyor. 150 km için ne kadar yakıt kullanır?
-3. $60{,}000$ kişilik bir kasabada her 2000 kişi için 3 doktor var. Kasabada kaç doktor var?
+3. $60\,000$ kişilik bir kasabada her 2000 kişi için 3 doktor var. Kasabada kaç doktor var?
 :::

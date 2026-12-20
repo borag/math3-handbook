@@ -1,0 +1,25 @@
+---
+title: Özet
+source: content/S14-linear-functions/02-how-steep/summary.md
+source_hash: "6dabfb64"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+- $P = (x_1, y_1)$ noktasından $Q = (x_2, y_2)$ noktasına yatay değişim $x_2 - x_1$, dikey değişim $y_2 - y_1$'dir. İkisi de negatif olabilir: negatif yatay değişim sola, negatif dikey değişim aşağıya gider.
+- $x_1 \neq x_2$ olduğunda $P$'den $Q$'ya eğim $\dfrac{\text{dikey değişim}}{\text{yatay değişim}} = \dfrac{y_2 - y_1}{x_2 - x_1}$'dir. Eğim, her birim yatay değişim için dikey değişimdir.
+- $P$'den $Q$'ya eğim, $Q$'dan $P$'ye eğime eşittir. İki farkı da aynı başlangıç noktasından alın.
+- Dikey değişim üste, yatay değişim alta yazılır. Dikliğin ölçüsü bir orandır, bir yükseklik değildir: daha yüksek bir rampa daha az dik olabilir.
+- Dikey olmayan bir doğru üzerinde her nokta çifti aynı eğimi verir. İspatta, paralel yatay doğrularda eşit açıları olan benzer eğim üçgenleri kullanılır. Yani bir doğrunun tek bir eğimi vardır.
+- $C$ noktası, ancak ve ancak $A$'dan $C$'ye eğim $m$ ise $A$'dan geçen ve eğimi $m$ olan doğru üzerindedir.
+- $y = mx + b$ grafiğinin herhangi iki noktası arasındaki eğim $m$'dir. Grafik, $(0, b)$ ve $(1, m + b)$ noktalarından geçen doğrudur ve eğimi $m$'dir.
+- $y = kx$ doğru orantısının grafiği, orijinden geçen ve eğimi $k$ olan doğrudur. $k$ birim orandır.
+- Pozitif eğim sağa doğru yukarı çıkar, negatif eğim aşağı iner, 0 eğim ise yataydır. Dikey bir doğrunun eğimi yoktur.
+- Eğimin işaretsiz değeri ne kadar büyükse doğru o kadar diktir.
+- Bir noktadan ve $\tfrac{p}{q}$ eğiminden bir doğru çizmek için noktadan $q$ kadar sağa ve $p$ kadar yukarı yürüyün, sonra bunu yineleyin.
+- Eksenler nicelikleri gösterdiğinde eğim, birimi “her girdi birimi için çıktı birimi” olan bir birimli orandır; örneğin her saat için km.
+- Açılıştaki rampalar: A rampasının eğimi $\tfrac{2}{5} = \tfrac{16}{40}$, B rampasının eğimi $\tfrac{3}{8} = \tfrac{15}{40}$'tir, bu yüzden A rampası daha diktir.
+
+## Semboller
+
+Bu bölüm yeni bir sembol getirmez.

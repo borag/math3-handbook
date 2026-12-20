@@ -12,7 +12,7 @@ Bir metre ne kadar uzundur ve onu kim seçti? Fransa'da bir grup bilim insanı 1
 
 ## Buradan nereye
 
-Bölüm 9'da yüzde ile tanışacaksınız. Yüzde de yine bir yüzde birdir: bir metrenin %1'i 1 cm'dir. Bölüm 11'de, bir bitkinin her hafta santimetre cinsinden boyu gibi ölçümlerin çizgi grafiklerini çizeceksiniz. S9'da birimleri bir birimli oranla değiştireceksiniz, örneğin saatte kilometre ve saniyede metre gibi. Bir haritadaki uzunlukları gerçek uzunluklara çevirmek için ölçek kullanacaksınız. Daha sonra alan ve hacim birimleriyle tanışacaksınız. Bir metrekare $100 \times 100 = 10000$ santimetrekaredir, bu yüzden merdivenin basamakları büyür, ama bu bölümün kuralı yine işe yarar.
+Bölüm 9'da yüzde ile tanışacaksınız. Yüzde de yine bir yüzde birdir: bir metrenin %1'i 1 cm'dir. Bölüm 11'de, bir bitkinin her hafta santimetre cinsinden boyu gibi ölçümlerin çizgi grafiklerini çizeceksiniz. S9'da birimleri bir birimli oranla değiştireceksiniz, örneğin saatte kilometre ve saniyede metre gibi. Bir haritadaki uzunlukları gerçek uzunluklara çevirmek için ölçek kullanacaksınız. Daha sonra alan ve hacim birimleriyle tanışacaksınız. Bir metrekare $100 \times 100 = 10\,000$ santimetrekaredir, bu yüzden merdivenin basamakları büyür, ama bu bölümün kuralı yine işe yarar.
 
 ## Çocukla birlikte okuyan yetişkin için
 

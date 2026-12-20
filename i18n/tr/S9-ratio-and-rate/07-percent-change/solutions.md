@@ -95,7 +95,7 @@ Mai, %10'u 10 sanarak fiyata 10 ekledi. Oysa 60'ın %10'u 6'dır. Yeni fiyat $60
 :::
 
 ::: solution exr:pch-town
-Düşüşten sonra: $0.96 \times 12500 = 12000$ kişi. Geri büyüme 500 kişidir ve $\tfrac{500}{12000} \approx 0.04167$. Kasaba yaklaşık %4.17 geri büyüdü, yani %4'ten fazla, çünkü bütün artık daha küçüktür.
+Düşüşten sonra: $0.96 \times 12\,500 = 12\,000$ kişi. Geri büyüme 500 kişidir ve $\tfrac{500}{12000} \approx 0.04167$. Kasaba yaklaşık %4.17 geri büyüdü, yani %4'ten fazla, çünkü bütün artık daha küçüktür.
 :::
 
 ::: solution exr:pch-shops
@@ -135,7 +135,7 @@ Alan, uzunluk çarpı genişliktir. Yeni uzunluk eski uzunluğun $1.2$ katı, ye
 :::
 
 ::: solution exr:pch-three-years
-Bir yıl sonra: $11000$. İki yıl sonra: $1.1 \times 11000 = 12100$. Üç yıl sonra: $1.1 \times 12100 = 13310$. Değişim %30 değildir. Değişim çarpanı $1.1 \times 1.1 \times 1.1 = 1.331$'dir, yani değişim %33.1 artıştır.
+Bir yıl sonra: $11\,000$. İki yıl sonra: $1.1 \times 11\,000 = 12\,100$. Üç yıl sonra: $1.1 \times 12\,100 = 13\,310$. Değişim %30 değildir. Değişim çarpanı $1.1 \times 1.1 \times 1.1 = 1.331$'dir, yani değişim %33.1 artıştır.
 :::
 
 ::: solution exr:pch-find-p

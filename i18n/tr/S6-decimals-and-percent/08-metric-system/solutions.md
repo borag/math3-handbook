@@ -97,7 +97,7 @@ Gram cinsinden: $250 + 350 + 600 = 1200$ g. Bu da 1.2 kg'dır.
 :::
 
 ::: solution exr:metric-tank
-24 L, 24000 mL'dir ve $24000 \div 750 = 32$. Kontrol edin: 4 sürahi 3000 mL eder, bu da 3 L'dir ve $24 \div 3 = 8$, bu yüzden $8 \times 4 = 32$ sürahiye ihtiyacı vardır.
+24 L, 24 000 mL'dir ve $24\,000 \div 750 = 32$. Kontrol edin: 4 sürahi 3000 mL eder, bu da 3 L'dir ve $24 \div 3 = 8$, bu yüzden $8 \times 4 = 32$ sürahiye ihtiyacı vardır.
 :::
 
 ::: hint exr:metric-steps
@@ -113,5 +113,5 @@ Metreyi kilometreye çevirmek için 1000'e bölün. Meridyenin tamamı 4 çeyrek
 :::
 
 ::: solution exr:metric-meridian
-(a) $10000000 \div 1000 = 10000$ km. (b) Yaklaşık $4 \times 10000 = 40000$ km. (c) $40000 \div 800 = 50$, bu yüzden yaklaşık 50 saat.
+(a) $10\,000\,000 \div 1000 = 10\,000$ km. (b) Yaklaşık $4 \times 10\,000 = 40\,000$ km. (c) $40\,000 \div 800 = 50$, bu yüzden yaklaşık 50 saat.
 :::

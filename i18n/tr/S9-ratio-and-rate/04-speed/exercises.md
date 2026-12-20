@@ -31,8 +31,8 @@ Her yolculuk sabit hızla yapılıyor. Süreyi bulun.
 :::
 
 ::: exercise exr:spd-hours-minutes {level=1}
-1. Her süreyi saat cinsinden, ondalık gösterim ya da kesir olarak yazın: 15 dk, 1 sa 12 dk, 2 sa 40 dk.
-2. Her süreyi saat ve dakika olarak yazın: 0.6 sa, 1.75 sa, 2.1 sa.
+1. Her süreyi saat cinsinden, ondalık gösterim ya da kesir olarak yazın: 15 dakika, 1 saat 12 dakika, 2 saat 40 dakika.
+2. Her süreyi saat ve dakika olarak yazın: 0.6 saat, 1.75 saat, 2.1 saat.
 :::
 
 ::: exercise exr:spd-steady-or-not {level=1}
@@ -60,7 +60,7 @@ Bir tren 09:40'ta kalkıyor ve 12:10'da varıyor. Yolculuk 200 km. Trenin ortala
 :::
 
 ::: exercise exr:spd-two-forty-five {level=2}
-Bir yolculuk sabit 60 km/sa hızla 2 sa 45 dk sürüyor. Leo $2.45 \times 60 = 147$ km buluyor. Leo'nun hatasını ve doğru yolu bulun.
+Bir yolculuk sabit 60 km/sa hızla 2 saat 45 dakika sürüyor. Leo $2.45 \times 60 = 147$ km buluyor. Leo'nun hatasını ve doğru yolu bulun.
 :::
 
 ::: exercise exr:spd-thunder {level=2}

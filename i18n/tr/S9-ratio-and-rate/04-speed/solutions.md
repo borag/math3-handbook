@@ -16,9 +16,9 @@ reviewed_by: ""
 ::: answer chk:spd-distance-time
 1. $24 \times 5 = 120$ km.
 2. $54 \div 18 = 3$ saat.
-3. 1 sa 45 dk, $1 + \tfrac{45}{60} = 1.75$ saattir. 40 dk, $\tfrac{40}{60} = \tfrac{2}{3}$ saattir.
-4. 2 sa 30 dk, 2.5 saattir ve $210 \div 2.5 = 84$ olduğundan hız 84 km/sa'tir.
-5. 0.2 saat, $0.2 \times 60 = 12$ dakikadır, yani 3.2 saat 3 sa 12 dk'dır.
+3. 1 saat 45 dakika, $1 + \tfrac{45}{60} = 1.75$ saattir. 40 dakika, $\tfrac{40}{60} = \tfrac{2}{3}$ saattir.
+4. 2 saat 30 dakika, 2.5 saattir ve $210 \div 2.5 = 84$ olduğundan hız 84 km/sa'tir.
+5. 0.2 saat, $0.2 \times 60 = 12$ dakikadır, yani 3.2 saat 3 saat 12 dakikadır.
 :::
 
 ::: answer chk:spd-units
@@ -51,18 +51,18 @@ reviewed_by: ""
 ::: solution exr:spd-find-distance
 1. $70 \times 4 = 280$ km.
 2. $6 \times 2.5 = 15$ km.
-3. Bir dakika 60 s'dir, bu yüzden koşucu $5 \times 60 = 300$ m gider.
+3. Bir dakika 60 saniyedir, bu yüzden koşucu $5 \times 60 = 300$ m gider.
 :::
 
 ::: solution exr:spd-find-time
 1. $240 \div 80 = 3$ saat.
-2. $9 \div 6 = 1.5$ saat, yani 1 sa 30 dk.
+2. $9 \div 6 = 1.5$ saat, yani 1 saat 30 dakika.
 3. 1.8 km, 1800 m'dir ve $1800 \div 120 = 15$ olduğundan Mai'nin 15 dakikaya ihtiyacı vardır.
 :::
 
 ::: solution exr:spd-hours-minutes
-1. 15 dk, $\tfrac{15}{60} = \tfrac{1}{4}$ saat, yani 0.25 saattir. 1 sa 12 dk, $1 + \tfrac{12}{60} = 1.2$ saattir. 2 sa 40 dk, $2 + \tfrac{40}{60} = 2\tfrac{2}{3}$ saattir.
-2. 0.6 saat, $0.6 \times 60 = 36$ dk'dır. 1.75 saat, 1 saat ve $0.75 \times 60 = 45$ dk, yani 1 sa 45 dk'dır. 2.1 saat, 2 saat ve $0.1 \times 60 = 6$ dk, yani 2 sa 6 dk'dır.
+1. 15 dakika, $\tfrac{15}{60} = \tfrac{1}{4}$ saat, yani 0.25 saattir. 1 saat 12 dakika, $1 + \tfrac{12}{60} = 1.2$ saattir. 2 saat 40 dakika, $2 + \tfrac{40}{60} = 2\tfrac{2}{3}$ saattir.
+2. 0.6 saat, $0.6 \times 60 = 36$ dakikadır. 1.75 saat, 1 saat ve $0.75 \times 60 = 45$ dakika, yani 1 saat 45 dakikadır. 2.1 saat, 2 saat ve $0.1 \times 60 = 6$ dakika, yani 2 saat 6 dakikadır.
 :::
 
 ::: solution exr:spd-steady-or-not
@@ -79,11 +79,11 @@ A bisikletlisi: $36 \div 2 = 18$ km/sa. B bisikletlisi: $50 \div 2.5 = 20$ km/sa
 :::
 
 ::: solution exr:spd-timetable
-09:40'tan 12:10'a kadar 2 sa 30 dk, yani 2.5 saattir. Ortalama hız $200 \div 2.5 = 80$ km/sa'tir.
+09:40'tan 12:10'a kadar 2 saat 30 dakika, yani 2.5 saattir. Ortalama hız $200 \div 2.5 = 80$ km/sa'tir.
 :::
 
 ::: solution exr:spd-two-forty-five
-Leo, 2 sa 45 dk'yı 2.45 saat diye yazmış. Ama 0.45 saat, $0.45 \times 60 = 27$ dk'dır, yani 2.45 saat 2 sa 27 dk'dır. Doğru süre $2 + \tfrac{45}{60} = 2.75$ saattir ve yol $60 \times 2.75 = 165$ km'dir.
+Leo, 2 saat 45 dakikayı 2.45 saat diye yazmış. Ama 0.45 saat, $0.45 \times 60 = 27$ dakikadır, yani 2.45 saat 2 saat 27 dakikadır. Doğru süre $2 + \tfrac{45}{60} = 2.75$ saattir ve yol $60 \times 2.75 = 165$ km'dir.
 :::
 
 ::: solution exr:spd-thunder

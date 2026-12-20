@@ -1681,72 +1681,88 @@
   term:
     en: residual polynomial
     vi: đa thức phần dư
+    tr: artık polinomu
   forms:
     en: [residual polynomials]
     vi: [các đa thức phần dư]
+    tr: [artık polinomları]
   home: C3/11-gmres/03-gmr-polynomial
   prerequisites: [gmres-method, polynomial-of-operator, residual]
 - id: restarted-gmres
   term:
     en: restarted GMRES
     vi: GMRES khởi động lại
+    tr: yeniden başlatılan GMRES
   forms:
     en: ["GMRES(m)"]
     vi: ["GMRES(m)"]
+    tr: [GMRES(m)]
   home: C3/11-gmres/05-gmr-restart
   prerequisites: [gmres-method]
 - id: full-orthogonalization-method
   term:
     en: full orthogonalization method
     vi: phương pháp trực giao hóa đầy đủ
+    tr: tam ortogonalleştirme yöntemi
   forms:
     en: [FOM]
     vi: [FOM]
+    tr: [FOM]
   home: C3/11-gmres/05-gmr-restart
   prerequisites: [arnoldi-iteration, krylov-subspace]
 - id: minres-method
   term:
     en: MINRES
     vi: MINRES
+    tr: MINRES
   forms:
     en: [MINRES method, minimal residual method]
     vi: [phương pháp MINRES, phương pháp phần dư cực tiểu]
+    tr: [MINRES yöntemi, minimal artık yöntemi]
   home: C3/11-gmres/06-gmr-minres
   prerequisites: [gmres-method, lanczos-iteration, symmetric-matrix]
 - id: lanczos-biorthogonalization
   term:
     en: Lanczos biorthogonalization
     vi: song trực giao hóa Lanczos
+    tr: Lanczos biortogonalleştirmesi
   forms:
     en: [nonsymmetric Lanczos process, two-sided Lanczos process]
     vi: [quá trình Lanczos không đối xứng, quá trình Lanczos hai phía]
+    tr: [simetrik olmayan Lanczos süreci, iki taraflı Lanczos süreci]
   home: C3/11-gmres/07-gmr-bicg
   prerequisites: [lanczos-iteration, transpose, krylov-subspace]
 - id: biconjugate-gradient
   term:
     en: biconjugate gradient method
     vi: phương pháp gradient song liên hợp
+    tr: çift eşlenik gradyan yöntemi
   forms:
     en: [BiCG, biconjugate gradients]
     vi: [BiCG]
+    tr: [BiCG, çift eşlenik gradyanlar]
   home: C3/11-gmres/07-gmr-bicg
   prerequisites: [lanczos-biorthogonalization, conjugate-gradient]
 - id: qmr-method
   term:
     en: quasi-minimal residual method
     vi: phương pháp phần dư tựa cực tiểu
+    tr: yarı minimal artık yöntemi
   forms:
     en: [QMR]
     vi: [QMR]
+    tr: [QMR]
   home: C3/11-gmres/07-gmr-bicg
   prerequisites: [lanczos-biorthogonalization, minres-method]
 - id: bicgstab
   term:
     en: BiCGSTAB
     vi: BiCGSTAB
+    tr: BiCGSTAB
   forms:
     en: [Bi-CGSTAB, stabilized biconjugate gradient method]
     vi: [Bi-CGSTAB, phương pháp gradient song liên hợp ổn định hóa]
+    tr: [Bi-CGSTAB, kararlılaştırılmış çift eşlenik gradyan yöntemi]
   home: C3/11-gmres/07-gmr-bicg
   prerequisites: [biconjugate-gradient, residual-polynomial]
 
@@ -1755,33 +1771,40 @@
   term:
     en: energy norm
     vi: chuẩn năng lượng
+    tr: enerji normu
   forms:
     en: [energy norms, A-norm]
     vi: [các chuẩn năng lượng, chuẩn A]
+    tr: [enerji normları, A-normu]
   home: C3/12-conjugate-gradients/02-cgm-derivation
   prerequisites: [positive-definite, inner-product]
 - id: conjugate-directions
   term:
     en: conjugate directions
     vi: các hướng liên hợp
+    tr: eşlenik doğrultular
   forms:
     en: [A-conjugate, conjugate direction]
     vi: [liên hợp theo A, hướng liên hợp]
+    tr: [A-eşlenik, eşlenik doğrultu]
   home: C3/12-conjugate-gradients/02-cgm-derivation
   prerequisites: [energy-norm, positive-definite]
 - id: cgnr
   term:
     en: CGNR
     vi: CGNR
+    tr: CGNR
   forms:
     en: [CGLS]
     vi: [CGLS]
+    tr: [CGLS]
   home: C3/12-conjugate-gradients/07-cgm-normal
   prerequisites: [conjugate-gradient, normal-equations]
 - id: lsqr
   term:
     en: LSQR
     vi: LSQR
+    tr: LSQR
   home: C3/12-conjugate-gradients/07-cgm-normal
   prerequisites: [golub-kahan-bidiagonalization, least-squares-solution]
 # Chapter 2 Floating point arithmetic and backward stability
@@ -1945,78 +1968,94 @@
   term:
     en: bidiagonal matrix
     vi: ma trận hai đường chéo
+    tr: iki köşegenli matris
   forms:
     en: [bidiagonal matrices, upper bidiagonal, bidiagonal]
     vi: [các ma trận hai đường chéo, hai đường chéo trên]
+    tr: [iki köşegenli matrisler, üst iki köşegenli, iki köşegenli]
   home: C3/05-singular-value-decomposition/03-svdc-bidiagonal
   prerequisites: [tridiagonal-matrix]
 - id: golub-kahan-bidiagonalization
   term:
     en: Golub-Kahan bidiagonalization
     vi: phép đưa về dạng hai đường chéo Golub-Kahan
+    tr: Golub-Kahan iki köşegenleştirmesi
   forms:
     en: [Golub-Kahan reduction, bidiagonalization]
     vi: [phép rút gọn Golub-Kahan]
+    tr: [Golub-Kahan indirgemesi, iki köşegenleştirme]
   home: C3/05-singular-value-decomposition/03-svdc-bidiagonal
   prerequisites: [bidiagonal-matrix, householder-reflection, svd]
 - id: numerical-rank
   term:
     en: numerical rank
     vi: hạng số
+    tr: sayısal rank
   home: C3/05-singular-value-decomposition/05-svdc-rank
   prerequisites: [rank-of-matrix, singular-value]
 - id: truncated-svd
   term:
     en: truncated SVD
     vi: SVD cắt cụt
+    tr: kesik tekil değer ayrışımı
   forms:
     en: [truncated singular value decomposition]
     vi: [phân tích giá trị kỳ dị cắt cụt]
+    tr: [kesik tekil değer ayrışımı]
   home: C3/05-singular-value-decomposition/05-svdc-rank
   prerequisites: [svd]
 - id: low-rank-approximation
   term:
     en: low-rank approximation
     vi: xấp xỉ hạng thấp
+    tr: düşük ranklı yaklaşım
   forms:
     en: [low-rank approximations]
     vi: [các xấp xỉ hạng thấp]
+    tr: [düşük ranklı yaklaşımlar]
   home: C3/05-singular-value-decomposition/05-svdc-rank
   prerequisites: [truncated-svd, frobenius-norm, spectral-norm]
 - id: randomized-svd
   term:
     en: randomized SVD
     vi: SVD ngẫu nhiên
+    tr: rastgele tekil değer ayrışımı
   home: C3/05-singular-value-decomposition/05-svdc-rank
   prerequisites: [truncated-svd, randomized-algorithm]
 - id: tikhonov-regularization
   term:
     en: Tikhonov regularization
     vi: chỉnh hóa Tikhonov
+    tr: Tikhonov düzenlileştirmesi
   forms:
     en: [Tikhonov solution]
     vi: [nghiệm Tikhonov]
+    tr: [Tikhonov çözümü]
   home: C3/05-singular-value-decomposition/06-svdc-regularization
   prerequisites: [least-squares-solution, svd]
 - id: discrete-picard-condition
   term:
     en: discrete Picard condition
     vi: điều kiện Picard rời rạc
+    tr: ayrık Picard koşulu
   home: C3/05-singular-value-decomposition/06-svdc-regularization
   prerequisites: [svd]
 - id: l-curve
   term:
     en: L-curve
     vi: đường cong L
+    tr: L-eğrisi
   home: C3/05-singular-value-decomposition/06-svdc-regularization
   prerequisites: [tikhonov-regularization]
 - id: total-least-squares
   term:
     en: total least squares
     vi: bình phương tối thiểu toàn phần
+    tr: toplam en küçük kareler
   forms:
     en: [total least squares problem, TLS]
     vi: [bài toán bình phương tối thiểu toàn phần]
+    tr: [toplam en küçük kareler problemi, TLS]
   home: C3/05-singular-value-decomposition/07-svdc-tls
   prerequisites: [least-squares-solution, svd]
 # Chapter 6 Perturbation theory for eigenvalues
@@ -2024,54 +2063,65 @@
   term:
     en: left eigenvector
     vi: vectơ riêng trái
+    tr: sol özvektör
   forms:
     en: [left eigenvectors]
     vi: [các vectơ riêng trái]
+    tr: [sol özvektörler]
   home: C3/06-eigenvalue-perturbation/02-ept-left-right
   prerequisites: [eigenvector, conjugate-transpose]
 - id: departure-from-normality
   term:
     en: departure from normality
     vi: độ lệch khỏi tính chuẩn tắc
+    tr: normallikten sapma
   home: C3/06-eigenvalue-perturbation/03-ept-normality
   prerequisites: [schur-form, normal-operator]
 - id: canonical-angles
   term:
     en: canonical angles
     vi: các góc chính tắc
+    tr: kanonik açılar
   forms:
     en: [principal angles, canonical angle]
     vi: [các góc chính, góc chính tắc]
+    tr: [asli açılar, kanonik açı]
   home: C3/06-eigenvalue-perturbation/05-ept-subspaces
   prerequisites: [singular-value, invariant-subspace]
 - id: pseudospectrum
   term:
     en: pseudospectrum
     vi: giả phổ
+    tr: sözde spektrum
   forms:
     en: [pseudospectra, epsilon-pseudospectrum]
     vi: [các giả phổ, epsilon-giả phổ]
+    tr: [sözde spektrumlar, epsilon-sözde spektrum]
   home: C3/06-eigenvalue-perturbation/06-ept-pseudospectra
   prerequisites: [eigenvalue, singular-value]
 - id: field-of-values
   term:
     en: field of values
     vi: miền giá trị số
+    tr: değerler alanı
   forms:
     en: [numerical range, fields of values]
     vi: [vùng số]
+    tr: [sayısal değer kümesi, değerler alanları]
   home: C3/06-eigenvalue-perturbation/07-ept-field
   prerequisites: [conjugate-transpose, convex-set]
 - id: numerical-abscissa
   term:
     en: numerical abscissa
     vi: hoành độ số
+    tr: sayısal apsis
   home: C3/06-eigenvalue-perturbation/07-ept-field
   prerequisites: [field-of-values, matrix-exponential]
 - id: transient-growth
   term:
     en: transient growth
     vi: tăng trưởng tạm thời
+    tr: geçici büyüme
   home: C3/06-eigenvalue-perturbation/07-ept-field
   prerequisites: [spectral-radius, pseudospectrum]
 # Chapter 7 The QR algorithm
@@ -2079,87 +2129,106 @@
   term:
     en: QR algorithm
     vi: thuật toán QR
+    tr: QR algoritması
   forms:
     en: [QR iteration, shifted QR algorithm]
     vi: [lặp QR, thuật toán QR có dịch chuyển]
+    tr: [QR yinelemesi, kaydırmalı QR algoritması]
   home: C3/07-qr-algorithm/01-qra-subspace
   prerequisites: [qr-factorization, simultaneous-iteration]
 - id: hessenberg-reduction
   term:
     en: Hessenberg reduction
     vi: rút gọn về dạng Hessenberg
+    tr: Hessenberg indirgemesi
   forms:
     en: [reduction to Hessenberg form]
     vi: [đưa về dạng Hessenberg]
+    tr: [Hessenberg biçimine indirgeme]
   home: C3/07-qr-algorithm/02-qra-hessenberg
   prerequisites: [hessenberg-matrix, householder-reflection]
 - id: unreduced-hessenberg
   term:
     en: unreduced Hessenberg matrix
     vi: ma trận Hessenberg không rút gọn
+    tr: indirgenmemiş Hessenberg matrisi
   forms:
     en: [unreduced Hessenberg matrices, unreduced Hessenberg]
     vi: [các ma trận Hessenberg không rút gọn]
+    tr: [indirgenmemiş Hessenberg matrisleri, indirgenmemiş Hessenberg]
   home: C3/07-qr-algorithm/03-qra-step
   prerequisites: [hessenberg-matrix]
 - id: implicit-q-theorem
   term:
     en: implicit Q theorem
     vi: định lý Q ẩn
+    tr: kapalı Q teoremi
   home: C3/07-qr-algorithm/03-qra-step
   prerequisites: [unreduced-hessenberg, krylov-subspace, qr-factorization]
 - id: francis-double-shift
   term:
     en: Francis double shift
     vi: dịch chuyển kép Francis
+    tr: Francis çift kaydırması
   forms:
     en: [double shift, Francis step, Francis double shift step]
     vi: [dịch chuyển kép, bước Francis]
+    tr: [çift kaydırma, Francis adımı, Francis çift kaydırma adımı]
   home: C3/07-qr-algorithm/05-qra-francis
   prerequisites: [qr-algorithm, implicit-q-theorem]
 - id: bulge-chasing
   term:
     en: bulge chasing
     vi: đuổi chỗ phình
+    tr: tümsek kovalama
   forms:
     en: [bulge, chase the bulge]
     vi: [chỗ phình]
+    tr: [tümsek, tümseği kovalamak]
   home: C3/07-qr-algorithm/05-qra-francis
   prerequisites: [hessenberg-matrix, householder-reflection]
 - id: exceptional-shift
   term:
     en: exceptional shift
     vi: dịch chuyển ngoại lệ
+    tr: istisnai kaydırma
   forms:
     en: [exceptional shifts]
     vi: [các dịch chuyển ngoại lệ]
+    tr: [istisnai kaydırmalar]
   home: C3/07-qr-algorithm/05-qra-francis
   prerequisites: [qr-algorithm]
 - id: real-schur-form
   term:
     en: real Schur form
     vi: dạng Schur thực
+    tr: gerçek Schur biçimi
   forms:
     en: [real Schur decomposition, quasi-triangular]
     vi: [phân tích Schur thực, tựa tam giác]
+    tr: [gerçek Schur ayrışımı, yarı üçgensel]
   home: C3/07-qr-algorithm/06-qra-schur
   prerequisites: [schur-form, orthogonal-matrix]
 - id: secular-equation
   term:
     en: secular equation
     vi: phương trình thế kỷ
+    tr: seküler denklem
   forms:
     en: [secular function]
     vi: [hàm thế kỷ]
+    tr: [seküler fonksiyon]
   home: C3/07-qr-algorithm/07-qra-symmetric
   prerequisites: [eigenvalue, symmetric-matrix]
 - id: divide-and-conquer-eigen
   term:
     en: divide and conquer eigenvalue method
     vi: phương pháp chia để trị cho trị riêng
+    tr: böl ve fethet özdeğer yöntemi
   forms:
     en: [divide and conquer, Cuppen's method]
     vi: [chia để trị, phương pháp Cuppen]
+    tr: [böl ve fethet, Cuppen yöntemi]
   home: C3/07-qr-algorithm/07-qra-symmetric
   prerequisites: [secular-equation, tridiagonal-matrix]
 # C4 Optimization
@@ -2379,10 +2448,10 @@
   term:
     en: loss of orthogonality
     vi: sự mất tính trực giao
+    tr: ortogonallik kaybı
   forms:
     en: []
     vi: [mất tính trực giao]
-    tr: ortogonallik kaybı
   home: C3/04-qr-least-squares/01-qrl-opening
   prerequisites: [orthogonal-matrix, condition-number]
 - id: column-pivoting
@@ -2565,45 +2634,55 @@
   term:
     en: objective function
     vi: hàm mục tiêu
+    tr: amaç fonksiyonu
   forms:
     en: [objective functions]
     vi: [các hàm mục tiêu]
+    tr: [amaç fonksiyonları]
   home: C4/03-optimality-kkt/01-kkt-problems
   prerequisites: [function]
 - id: feasible-set
   term:
     en: feasible set
     vi: tập chấp nhận được
+    tr: olurlu küme
   forms:
     en: [feasible sets, feasible point, feasible points, feasible region]
     vi: [các tập chấp nhận được, điểm chấp nhận được, các điểm chấp nhận được, miền chấp nhận được]
+    tr: [olurlu kümeler, olurlu nokta, olurlu noktalar, olurlu bölge]
   home: C4/03-optimality-kkt/01-kkt-problems
   prerequisites: [objective-function]
 - id: optimal-value
   term:
     en: optimal value
     vi: giá trị tối ưu
+    tr: optimal değer
   forms:
     en: [optimal values]
     vi: [các giá trị tối ưu]
+    tr: [optimal değerler]
   home: C4/03-optimality-kkt/01-kkt-problems
   prerequisites: [feasible-set, infimum]
 - id: convex-optimization-problem
   term:
     en: convex optimization problem
     vi: bài toán tối ưu lồi
+    tr: dışbükey optimizasyon problemi
   forms:
     en: [convex optimization problems, convex program, convex programs]
     vi: [các bài toán tối ưu lồi, quy hoạch lồi, các quy hoạch lồi]
+    tr: [dışbükey optimizasyon problemleri, dışbükey program, dışbükey programlar]
   home: C4/03-optimality-kkt/01-kkt-problems
   prerequisites: [feasible-set, convex-function-rn]
 - id: tangent-cone
   term:
     en: tangent cone
     vi: nón tiếp tuyến
+    tr: teğet koni
   forms:
     en: [tangent cones, tangent direction, tangent directions]
     vi: [các nón tiếp tuyến, hướng tiếp tuyến, các hướng tiếp tuyến]
+    tr: [teğet koniler, teğet doğrultu, teğet doğrultular]
   home: C4/03-optimality-kkt/03-kkt-convex-set
   prerequisites: [convex-cone]
   mathlib: tangentConeAt
@@ -2611,99 +2690,121 @@
   term:
     en: normal cone
     vi: nón pháp tuyến
+    tr: normal koni
   forms:
     en: [normal cones]
     vi: [các nón pháp tuyến]
+    tr: [normal koniler]
   home: C4/03-optimality-kkt/03-kkt-convex-set
   prerequisites: [convex-cone, convex-set]
 - id: active-constraint
   term:
     en: active constraint
     vi: ràng buộc tích cực
+    tr: aktif kısıt
   forms:
     en: [active constraints, active set, active sets]
     vi: [các ràng buộc tích cực, tập tích cực, các tập tích cực]
+    tr: [aktif kısıtlar, aktif küme, aktif kümeler]
   home: C4/03-optimality-kkt/04-kkt-theorem
   prerequisites: [feasible-set]
 - id: constraint-qualification
   term:
     en: constraint qualification
     vi: điều kiện chính quy của ràng buộc
+    tr: kısıt nitelemesi
   forms:
     en: [constraint qualifications]
     vi: [các điều kiện chính quy của ràng buộc]
+    tr: [kısıt nitelemeleri]
   home: C4/03-optimality-kkt/04-kkt-theorem
   prerequisites: [active-constraint, tangent-cone]
 - id: licq
   term:
     en: linear independence constraint qualification
     vi: điều kiện chính quy độc lập tuyến tính
+    tr: doğrusal bağımsızlık kısıt nitelemesi
   forms:
     en: [LICQ]
     vi: [LICQ]
+    tr: [LICQ]
   home: C4/03-optimality-kkt/04-kkt-theorem
   prerequisites: [constraint-qualification, linear-independence]
 - id: mfcq
   term:
     en: Mangasarian-Fromovitz constraint qualification
     vi: điều kiện chính quy Mangasarian-Fromovitz
+    tr: Mangasarian-Fromovitz kısıt nitelemesi
   forms:
     en: [MFCQ, Mangasarian-Fromovitz condition]
     vi: [MFCQ, điều kiện Mangasarian-Fromovitz]
+    tr: [MFCQ, Mangasarian-Fromovitz koşulu]
   home: C4/03-optimality-kkt/04-kkt-theorem
   prerequisites: [constraint-qualification]
 - id: complementary-slackness
   term:
     en: complementary slackness
     vi: điều kiện bù
+    tr: tamamlayıcı gevşeklik
   forms:
     en: [complementary slackness condition, complementary slackness conditions]
     vi: [các điều kiện bù]
+    tr: [tamamlayıcı gevşeklik koşulu, tamamlayıcı gevşeklik koşulları]
   home: C4/03-optimality-kkt/04-kkt-theorem
   prerequisites: [active-constraint, lagrange-multiplier]
 - id: kkt-point
   term:
     en: KKT point
     vi: điểm KKT
+    tr: KKT noktası
   forms:
     en: [KKT points]
     vi: [các điểm KKT]
+    tr: [KKT noktaları]
   home: C4/03-optimality-kkt/04-kkt-theorem
   prerequisites: [karush-kuhn-tucker-conditions, complementary-slackness]
 - id: fritz-john-conditions
   term:
     en: Fritz John conditions
     vi: điều kiện Fritz John
+    tr: Fritz John koşulları
   forms:
     en: [Fritz John condition]
     vi: [các điều kiện Fritz John]
+    tr: [Fritz John koşulu]
   home: C4/03-optimality-kkt/04-kkt-theorem
   prerequisites: [karush-kuhn-tucker-conditions]
 - id: critical-cone
   term:
     en: critical cone
     vi: nón tới hạn
+    tr: kritik koni
   forms:
     en: [critical cones]
     vi: [các nón tới hạn]
+    tr: [kritik koniler]
   home: C4/03-optimality-kkt/05-kkt-second-order
   prerequisites: [kkt-point, tangent-cone]
 - id: slater-condition
   term:
     en: Slater's condition
     vi: điều kiện Slater
+    tr: Slater koşulu
   forms:
     en: [Slater condition, Slater point, Slater points]
     vi: [điểm Slater, các điểm Slater]
+    tr: [Slater koşulu, Slater noktası, Slater noktaları]
   home: C4/03-optimality-kkt/06-kkt-convex
   prerequisites: [convex-optimization-problem]
 - id: water-filling
   term:
     en: water-filling
     vi: rót nước
+    tr: su doldurma
   forms:
     en: [water filling]
     vi: [phương pháp rót nước]
+    tr: [su doldurma]
   home: C4/03-optimality-kkt/07-kkt-worked
   prerequisites: [kkt-point]
 # C4 Optimization, Chapter 4
@@ -2711,90 +2812,109 @@
   term:
     en: primal problem
     vi: bài toán gốc
+    tr: primal problem
   forms:
     en: [primal problems, primal]
     vi: [các bài toán gốc]
+    tr: [primal problemler, primal]
   home: C4/04-lagrange-duality/01-ldual-function
   prerequisites: [optimal-value]
 - id: lagrange-dual-function
   term:
     en: dual function
     vi: hàm đối ngẫu
+    tr: dual fonksiyon
   forms:
     en: [dual functions, Lagrange dual function]
     vi: [hàm đối ngẫu Lagrange, các hàm đối ngẫu]
+    tr: [dual fonksiyonlar, Lagrange dual fonksiyonu]
   home: C4/04-lagrange-duality/01-ldual-function
   prerequisites: [lagrange-function, primal-problem]
 - id: lagrange-dual-problem
   term:
     en: dual problem
     vi: bài toán đối ngẫu
+    tr: dual problem
   forms:
     en: [dual problems, Lagrange dual problem]
     vi: [các bài toán đối ngẫu]
+    tr: [dual problemler, Lagrange dual problemi]
   home: C4/04-lagrange-duality/02-ldual-weak
   prerequisites: [lagrange-dual-function]
 - id: weak-duality
   term:
     en: weak duality
     vi: đối ngẫu yếu
+    tr: zayıf dualite
   home: C4/04-lagrange-duality/02-ldual-weak
   prerequisites: [lagrange-dual-problem]
 - id: duality-gap
   term:
     en: duality gap
     vi: khe đối ngẫu
+    tr: dualite boşluğu
   forms:
     en: [duality gaps]
     vi: [các khe đối ngẫu]
+    tr: [dualite boşlukları]
   home: C4/04-lagrange-duality/02-ldual-weak
   prerequisites: [weak-duality]
 - id: lagrangian-saddle-point
   term:
     en: saddle point of the Lagrange function
     vi: điểm yên ngựa của hàm Lagrange
+    tr: Lagrange fonksiyonunun eyer noktası
   forms:
     en: [saddle points of the Lagrange function]
     vi: [các điểm yên ngựa của hàm Lagrange]
+    tr: [Lagrange fonksiyonunun eyer noktaları]
   home: C4/04-lagrange-duality/03-ldual-saddle
   prerequisites: [lagrange-function, lagrange-dual-problem]
 - id: strong-duality
   term:
     en: strong duality
     vi: đối ngẫu mạnh
+    tr: güçlü dualite
   home: C4/04-lagrange-duality/04-ldual-strong
   prerequisites: [weak-duality, slater-condition]
 - id: optimal-value-function
   term:
     en: optimal value function
     vi: hàm giá trị tối ưu
+    tr: optimal değer fonksiyonu
   forms:
     en: [optimal value functions, perturbation function]
     vi: [các hàm giá trị tối ưu]
+    tr: [optimal değer fonksiyonları, pertürbasyon fonksiyonu]
   home: C4/04-lagrange-duality/05-ldual-sensitivity
   prerequisites: [optimal-value, convex-optimization-problem]
 - id: fenchel-duality
   term:
     en: Fenchel duality
     vi: đối ngẫu Fenchel
+    tr: Fenchel dualitesi
   home: C4/04-lagrange-duality/06-ldual-fenchel
   prerequisites: [convex-conjugate, strong-duality]
 - id: support-vector-machine
   term:
     en: support vector machine
     vi: máy vectơ hỗ trợ
+    tr: destek vektör makinesi
   forms:
     en: [support vector machines, SVM, SVMs]
     vi: [các máy vectơ hỗ trợ]
+    tr: [destek vektör makineleri, SVM, "SVM'ler"]
   home: C4/04-lagrange-duality/07-ldual-applications
   prerequisites: [lagrange-dual-problem, kkt-point]
 - id: support-vector
   term:
     en: support vector
     vi: vectơ hỗ trợ
+    tr: destek vektörü
   forms:
     en: [support vectors]
     vi: [các vectơ hỗ trợ]
+    tr: [destek vektörleri]
   home: C4/04-lagrange-duality/07-ldual-applications
   prerequisites: [support-vector-machine]
 # C4 Optimization, Chapter 5
@@ -2802,152 +2922,184 @@
   term:
     en: linear program
     vi: quy hoạch tuyến tính
+    tr: doğrusal program
   forms:
     en: [linear programs, linear programming]
     vi: [bài toán quy hoạch tuyến tính, các quy hoạch tuyến tính]
+    tr: [doğrusal programlar, doğrusal programlama]
   home: C4/05-linear-programming/01-lpsx-programs
   prerequisites: [polyhedron-convex]
 - id: lp-standard-form
   term:
     en: standard form of a linear program
     vi: dạng chuẩn của quy hoạch tuyến tính
+    tr: doğrusal programın standart biçimi
   home: C4/05-linear-programming/01-lpsx-programs
   prerequisites: [linear-program]
 - id: slack-variable
   term:
     en: slack variable
     vi: biến bù
+    tr: aylak değişken
   forms:
     en: [slack variables]
     vi: [các biến bù]
+    tr: [aylak değişkenler]
   home: C4/05-linear-programming/01-lpsx-programs
   prerequisites: [lp-standard-form]
 - id: transportation-problem
   term:
     en: transportation problem
     vi: bài toán vận tải
+    tr: ulaştırma problemi
   forms:
     en: [transportation problems]
     vi: [các bài toán vận tải]
+    tr: [ulaştırma problemleri]
   home: C4/05-linear-programming/01-lpsx-programs
   prerequisites: [linear-program]
 - id: basic-feasible-solution
   term:
     en: basic feasible solution
     vi: nghiệm cơ sở chấp nhận được
+    tr: temel olurlu çözüm
   forms:
     en: [basic feasible solutions, basic solution, basic solutions]
     vi: [các nghiệm cơ sở chấp nhận được, nghiệm cơ sở, các nghiệm cơ sở]
+    tr: [temel olurlu çözümler, temel çözüm, temel çözümler]
   home: C4/05-linear-programming/02-lpsx-geometry
   prerequisites: [lp-standard-form, extreme-point]
 - id: minkowski-weyl-theorem
   term:
     en: Minkowski-Weyl theorem
     vi: định lý Minkowski-Weyl
+    tr: Minkowski-Weyl teoremi
   home: C4/05-linear-programming/02-lpsx-geometry
   prerequisites: [polyhedron-convex, polytope, convex-cone]
 - id: simplex-method
   term:
     en: simplex method
     vi: phương pháp đơn hình
+    tr: simpleks yöntemi
   forms:
     en: [simplex algorithm]
     vi: [thuật toán đơn hình]
+    tr: [simpleks algoritması]
   home: C4/05-linear-programming/03-lpsx-simplex
   prerequisites: [basic-feasible-solution]
 - id: reduced-cost
   term:
     en: reduced cost
     vi: chi phí rút gọn
+    tr: indirgenmiş maliyet
   forms:
     en: [reduced costs]
     vi: [các chi phí rút gọn]
+    tr: [indirgenmiş maliyetler]
   home: C4/05-linear-programming/03-lpsx-simplex
   prerequisites: [basic-feasible-solution]
 - id: ratio-test
   term:
     en: ratio test of the simplex method
     vi: phép thử tỉ số của phương pháp đơn hình
+    tr: simpleks yönteminin oran testi
   forms:
     en: [ratio test]
     vi: [phép thử tỉ số]
+    tr: [oran testi]
   home: C4/05-linear-programming/03-lpsx-simplex
   prerequisites: [reduced-cost]
 - id: simplex-tableau
   term:
     en: simplex tableau
     vi: bảng đơn hình
+    tr: simpleks tablosu
   forms:
     en: [simplex tableaux]
     vi: [các bảng đơn hình]
+    tr: [simpleks tabloları]
   home: C4/05-linear-programming/03-lpsx-simplex
   prerequisites: [simplex-method]
 - id: degenerate-basic-solution
   term:
     en: degenerate basic feasible solution
     vi: nghiệm cơ sở chấp nhận được suy biến
+    tr: dejenere temel olurlu çözüm
   forms:
     en: [degenerate basic feasible solutions]
     vi: [nghiệm cơ sở suy biến]
+    tr: [dejenere temel olurlu çözümler]
   home: C4/05-linear-programming/04-lpsx-degeneracy
   prerequisites: [basic-feasible-solution]
 - id: simplex-cycling
   term:
     en: cycling
     vi: hiện tượng xoay vòng
+    tr: döngüye girme
   forms:
     en: [cycling of the simplex method]
     vi: [xoay vòng]
+    tr: [simpleks yönteminin döngüye girmesi]
   home: C4/05-linear-programming/04-lpsx-degeneracy
   prerequisites: [simplex-method, degenerate-basic-solution]
 - id: blands-rule
   term:
     en: Bland's rule
     vi: quy tắc Bland
+    tr: Bland kuralı
   home: C4/05-linear-programming/04-lpsx-degeneracy
   prerequisites: [simplex-cycling]
 - id: two-phase-method
   term:
     en: two-phase method
     vi: phương pháp hai pha
+    tr: iki aşamalı yöntem
   home: C4/05-linear-programming/05-lpsx-start
   prerequisites: [simplex-method]
 - id: lp-duality-theorem
   term:
     en: duality theorem of linear programming
     vi: định lý đối ngẫu của quy hoạch tuyến tính
+    tr: doğrusal programlamanın dualite teoremi
   home: C4/05-linear-programming/06-lpsx-duality
   prerequisites: [linear-program, lagrange-dual-problem, farkas-lemma-cones]
 - id: shadow-price
   term:
     en: shadow price
     vi: giá ẩn
+    tr: gölge fiyat
   forms:
     en: [shadow prices]
     vi: [các giá ẩn]
+    tr: [gölge fiyatlar]
   home: C4/05-linear-programming/06-lpsx-duality
   prerequisites: [lp-duality-theorem]
 - id: matrix-game
   term:
     en: matrix game
     vi: trò chơi ma trận
+    tr: matris oyunu
   forms:
     en: [matrix games, mixed strategy, mixed strategies]
     vi: [các trò chơi ma trận, chiến lược hỗn hợp, các chiến lược hỗn hợp]
+    tr: [matris oyunları, karma strateji, karma stratejiler]
   home: C4/05-linear-programming/07-lpsx-applications
   prerequisites: [linear-program]
 - id: minimax-theorem
   term:
     en: minimax theorem
     vi: định lý minimax
+    tr: minimaks teoremi
   forms:
     en: [von Neumann's minimax theorem]
     vi: [định lý minimax của von Neumann]
+    tr: [von Neumann minimaks teoremi]
   home: C4/05-linear-programming/07-lpsx-applications
   prerequisites: [matrix-game, lp-duality-theorem]
 - id: klee-minty-cube
   term:
     en: Klee-Minty cube
     vi: khối lập phương Klee-Minty
+    tr: Klee-Minty küpü
   home: C4/05-linear-programming/07-lpsx-applications
   prerequisites: [simplex-method]

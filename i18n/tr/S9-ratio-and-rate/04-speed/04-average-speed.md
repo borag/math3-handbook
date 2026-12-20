@@ -24,7 +24,7 @@ Toplam zamana her duruş ve her yavaş bölüm dâhildir. Sabit hızla yapılan 
 
 ::: example ex:spd-averages (Ortalama hızlar)
 - @fig:spd-not-steady içindeki otobüs 5 dakikada 2.4 km gider. Ortalama hızı $2.4 \div 5 = 0.48$ km/dk, yani $0.48 \times 60 = 28.8$ km/sa'tir. Sabit 28.8 km/sa hızla giden bir araba 5 dakika boyunca otobüsle aynı yolu alırdı, ama dakika dakika aynı yolu almazdı.
-- Mai bir dükkâna 1.2 km yürüyerek 15 dakikada gider, dükkânda 10 dakika kalır ve 1.2 km'yi 15 dakikada geri yürür. Toplam yol 2.4 km, toplam zaman 40 dakikadır, bu da $\tfrac{2}{3}$ sa eder. Ortalama hızı $2.4 \div \tfrac{2}{3} = 3.6$ km/sa'tir. Duruş olmasaydı 4.8 km/sa olurdu.
+- Mai bir dükkâna 1.2 km yürüyerek 15 dakikada gider, dükkânda 10 dakika kalır ve 1.2 km'yi 15 dakikada geri yürür. Toplam yol 2.4 km, toplam zaman 40 dakikadır, bu da $\tfrac{2}{3}$ saat eder. Ortalama hızı $2.4 \div \tfrac{2}{3} = 3.6$ km/sa'tir. Duruş olmasaydı 4.8 km/sa olurdu.
 :::
 
 ## Eşit zamanlar ve eşit yollar
@@ -62,17 +62,17 @@ Demek ki iki hızın ortalaması, zamanlar eşit olduğunda ortalama hızdır. Y
 ::: example ex:spd-there-back (Gidiş dönüş)
 Mai bir yokuşu 12 km boyunca 8 km/sa hızla bisikletle çıkıyor ve aynı yoldan 24 km/sa hızla geri iniyor. Ortalama hızını bulun.
 
-Adım 1. Her bölümün zamanını bulun. Yokuş yukarı: $12 \div 8 = 1.5$ sa. Yokuş aşağı: $12 \div 24 = 0.5$ sa.
+Adım 1. Her bölümün zamanını bulun. Yokuş yukarı: $12 \div 8 = 1.5$ saat. Yokuş aşağı: $12 \div 24 = 0.5$ saat.
 
-Adım 2. Toplam yolu ve toplam zamanı bulun. Yol $12 + 12 = 24$ km'dir. Zaman $1.5 + 0.5 = 2$ sa'tir.
+Adım 2. Toplam yolu ve toplam zamanı bulun. Yol $12 + 12 = 24$ km'dir. Zaman $1.5 + 0.5 = 2$ saattir.
 
 Adım 3. Bölün. Ortalama hız $24 \div 2 = 12$ km/sa'tir.
 
-Adım 4. Kontrol için ortalamayla karşılaştırın. 8 ile 24'ün ortalaması 16'dır. 12 km/sa olan ortalama hız bundan küçüktür, tıpkı @prop:spd-equal-distances önermesinin söylediği gibi. Mai yavaş hızda 1.5 sa, hızlı hızda yalnızca 0.5 sa geçirir.
+Adım 4. Kontrol için ortalamayla karşılaştırın. 8 ile 24'ün ortalaması 16'dır. 12 km/sa olan ortalama hız bundan küçüktür, tıpkı @prop:spd-equal-distances önermesinin söylediği gibi. Mai yavaş hızda 1.5 saat, hızlı hızda yalnızca 0.5 saat geçirir.
 :::
 
 ::: pitfall pit:spd-mean-of-speeds (Hızların ortalamasını almak)
-Leo'nun annesi 60 km'yi 30 km/sa hızla, sonra 60 km'yi 90 km/sa hızla gidiyor. Leo, ortalama hızının $(30 + 90) \div 2 = 60$ km/sa olduğunu söylüyor. Ama ilk bölüm 2 saat, ikinci bölüm yalnızca $\tfrac{2}{3}$ sa sürer. Yolculuk $2\tfrac{2}{3}$ saatte 120 km'dir ve $120 \div 2\tfrac{2}{3} = 45$ km/sa'tir. Zamanlar eşit değilse hızların ortalamasını almayın. Duruşlar dâhil toplam yolu ve toplam zamanı bulun ve bölün.
+Leo'nun annesi 60 km'yi 30 km/sa hızla, sonra 60 km'yi 90 km/sa hızla gidiyor. Leo, ortalama hızının $(30 + 90) \div 2 = 60$ km/sa olduğunu söylüyor. Ama ilk bölüm 2 saat, ikinci bölüm yalnızca $\tfrac{2}{3}$ saat sürer. Yolculuk $2\tfrac{2}{3}$ saatte 120 km'dir ve $120 \div 2\tfrac{2}{3} = 45$ km/sa'tir. Zamanlar eşit değilse hızların ortalamasını almayın. Duruşlar dâhil toplam yolu ve toplam zamanı bulun ve bölün.
 :::
 
 ::: check chk:spd-average

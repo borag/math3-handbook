@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: answer chk:pwr-what-a-power-is
 1. $7 \times 7 \times 7 = 7^{3}$ ve $\tfrac{2}{3} \times \tfrac{2}{3} = (\tfrac{2}{3})^{2}$.
-2. $2^{6} = 64$, $4^{3} = 64$ ve $10^{5} = 100{,}000$.
+2. $2^{6} = 64$, $4^{3} = 64$ ve $10^{5} = 100\,000$.
 3. Taban 9, üs 4'tür.
 4. $2^{10} = 1024$ sayısı $10^{3} = 1000$'den büyüktür.
 :::
@@ -42,7 +42,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pwr-compute
-$2^{7} = 128$, $3^{3} = 27$, $5^{4} = 625$, $10^{4} = 10{,}000$ ve $1^{20} = 1$.
+$2^{7} = 128$, $3^{3} = 27$, $5^{4} = 625$, $10^{4} = 10\,000$ ve $1^{20} = 1$.
 :::
 
 ::: solution exr:pwr-base-exponent
@@ -108,9 +108,9 @@ $(2 + 3) \times 4 - 1 = 19$, $2 + 3 \times (4 - 1) = 11$ ve $(2 + 3) \times (4 -
 :::
 
 ::: solution exr:pwr-metric
-1. $300 \times 300 = 90{,}000$ metrekare, yani $9 \times 10^{4}$ metrekare.
+1. $300 \times 300 = 90\,000$ metrekare, yani $9 \times 10^{4}$ metrekare.
 2. $0.5^{3} = 0.5 \times 0.5 \times 0.5 = 0.125$ metreküp.
-3. Bir metre 100 santimetredir, bu yüzden büyük küp $100^{3} = 1{,}000{,}000$ küçük küp içerir, bu da $10^{6}$ demektir.
+3. Bir metre 100 santimetredir, bu yüzden büyük küp $100^{3} = 1\,000\,000$ küçük küp içerir, bu da $10^{6}$ demektir.
 :::
 
 ::: solution exr:pwr-errors

@@ -25,7 +25,7 @@ $-1$'in kuvvetleri en basit durumdur. Bunlar $-1, 1, -1, 1, \ldots$ şeklindedir
 ::: example ex:pwr-negative (Negatif sayıların ve kesirlerin kuvvetleri)
 1. $(-3)^{2} = 9$: üs olan 2 çifttir.
 2. $(-3)^{3} = -27$: üs olan 3 tektir.
-3. $(-10)^{4} = 10{,}000$ ve $(-10)^{5} = -100{,}000$.
+3. $(-10)^{4} = 10\,000$ ve $(-10)^{5} = -100\,000$.
 4. $(-\tfrac{1}{2})^{3} = -\tfrac{1}{8}$ ve $(-\tfrac{2}{3})^{2} = \tfrac{4}{9}$.
 5. $(-0.1)^{2} = 0.01$ ve $(-0.1)^{3} = -0.001$.
 :::

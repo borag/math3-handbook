@@ -49,7 +49,7 @@ $1 \div 0$ ifadesinin değeri olarak neden çok büyük bir sayı seçmiyoruz? B
 
 | Bölen | $0.1$ | $0.01$ | $0.001$ | $-0.001$ | $-0.01$ | $-0.1$ |
 | --- | --- | --- | --- | --- | --- | --- |
-| $1 \div$ bölen | $10$ | $100$ | $1{,}000$ | $-1{,}000$ | $-100$ | $-10$ |
+| $1 \div$ bölen | $10$ | $100$ | $1000$ | $-1000$ | $-100$ | $-10$ |
 
 Bölen 0'a sağdan yaklaşırken bölümler sınırsızca büyür. Soldan yaklaşırken bölümler negatiftir ve büyüklükleri sınırsızca artar. Hiçbir sayı $1 \div 0$ ifadesinin değeri olamaz. “Çok büyük bir sayı” düşüncesi bile işe yaramaz, çünkü iki tarafta işaret farklıdır.
 

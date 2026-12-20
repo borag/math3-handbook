@@ -75,7 +75,7 @@ Kim'in adımı yaklaşık 60 cm uzunluğunda. 1.2 km yürümek için yaklaşık 
 :::
 
 ::: exercise exr:metric-meridian {level=3}
-Tarihçe notunu okuyun. Dünya'nın meridyeninin dörtte biri 10000000 m'dir. (a) Kilometre cinsinden uzunluğu kaçtır? (b) Bütün meridyen, yani iki kutuptan geçen ve Dünya'yı saran çember, yaklaşık ne kadar uzundur? (c) Bir uçak saatte 800 km uçuyor. Meridyen boyunca Dünya'nın çevresini bir kez dolaşmak yaklaşık kaç saat sürer?
+Tarihçe notunu okuyun. Dünya'nın meridyeninin dörtte biri 10 000 000 m'dir. (a) Kilometre cinsinden uzunluğu kaçtır? (b) Bütün meridyen, yani iki kutuptan geçen ve Dünya'yı saran çember, yaklaşık ne kadar uzundur? (c) Bir uçak saatte 800 km uçuyor. Meridyen boyunca Dünya'nın çevresini bir kez dolaşmak yaklaşık kaç saat sürer?
 :::
 
 ## Konuşalım

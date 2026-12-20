@@ -29,7 +29,7 @@ reviewed_by: ""
 
 ::: answer chk:urt-unitary
 1. Bire gidin: 1 m için $48 \div 6 = 8$ öderiz. Çoğa gidin: 11 m için $11 \times 8 = 88$ öderiz.
-2. Bire gidin: dakikada $450 \div 9 = 50$ şişe. Çoğa gidin: $20 \times 50 = 1{,}000$ şişe.
+2. Bire gidin: dakikada $450 \div 9 = 50$ şişe. Çoğa gidin: $20 \times 50 = 1000$ şişe.
 3. Bire gidin: km başına $8 \div 100 = 0.08$ L. Çoğa gidin: $225 \times 0.08 = 18$ L.
 4. Hayır. 2 giriş $20 + 2 \times 5 = 30$, 10 giriş $20 + 10 \times 5 = 70$ tutar; $5 \times 30 = 150$ değil. Katılım ücreti yüzünden fiyat sabit bir birimli oran değildir.
 :::
@@ -95,8 +95,8 @@ Küçük şişe: litre başına $9 \div 0.75 = 900 \div 75 = 12$. Büyük şişe
 :::
 
 ::: solution exr:urt-pool
-1. $1{,}620 \div 18 = 90$ dakika, yani 1 saat 30 dakika.
-2. İki hortum dakikada $2 \times 18 = 36$ L verir. $1{,}620 \div 36 = 45$ dakika sürer.
+1. $1620 \div 18 = 90$ dakika, yani 1 saat 30 dakika.
+2. İki hortum dakikada $2 \times 18 = 36$ L verir. $1620 \div 36 = 45$ dakika sürer.
 :::
 
 ::: solution exr:urt-typing
@@ -116,7 +116,7 @@ Leo haklı değil. Torbaların fiyatlarını karşılaştırıyor ama torbalar f
 :::
 
 ::: solution exr:urt-heart
-Bir dakika 60 saniyedir, bu da 15 saniyelik 4 gruptur. Yani kalbi dakikada $4 \times 21 = 84$ kez atar. Bir saatte $60 \times 84 = 5{,}040$ kez atar.
+Bir dakika 60 saniyedir, bu da 15 saniyelik 4 gruptur. Yani kalbi dakikada $4 \times 21 = 84$ kez atar. Bir saatte $60 \times 84 = 5040$ kez atar.
 :::
 
 ::: solution exr:urt-nuts

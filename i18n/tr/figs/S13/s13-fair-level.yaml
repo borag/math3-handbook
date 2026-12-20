@@ -1,0 +1,6 @@
+# The labels of figs/S13/s13-fair-level.py in Turkish.
+'win': 'kazanç'
+'$\text{price } 3$': '$\text{fiyat } 3$'
+'(a) price 3: gains 3, losses 7': '(a) fiyat 3: kazanç 3, kayıp 7'
+'$\text{price } 2$': '$\text{fiyat } 2$'
+'(b) price 2: gains 4, losses 4': '(b) fiyat 2: kazanç 4, kayıp 4'

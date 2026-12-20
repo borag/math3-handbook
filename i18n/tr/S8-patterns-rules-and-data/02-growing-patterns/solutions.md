@@ -77,7 +77,7 @@ Bunlar ilk 10 tek sayıdır. Toplamları 10. kare sayıya eşittir: $10 \times 1
 :::
 
 ::: solution exr:grw-sum-hundred
-$100 \times 101 \div 2 = 10100 \div 2 = 5050$.
+$100 \times 101 \div 2 = 10\,100 \div 2 = 5050$.
 :::
 
 ::: solution exr:grw-stairs

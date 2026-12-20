@@ -39,5 +39,5 @@ Bu kontrol, kitabın dönüm noktasını sınar: oranlar, birimli oranlar ve yü
 | --- | --- | --- | --- |
 | $y$ | 7 | 17.5 | 28 |
 
-14. Bir haritanın ölçeği $1 : 25{,}000$'dir. Haritadaki bir patika 6.4 cm uzunluğundadır. Gerçek patika kaç kilometredir?
+14. Bir haritanın ölçeği $1 : 25\,000$'dir. Haritadaki bir patika 6.4 cm uzunluğundadır. Gerçek patika kaç kilometredir?
 15. Altı işçi bir duvarı 10 günde örüyor. Hepsi aynı hızla çalışırsa 4 işçi duvarı kaç günde örer?

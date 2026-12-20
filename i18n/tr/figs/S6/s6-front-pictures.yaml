@@ -1,7 +1,7 @@
 # The labels of figs/S6/s6-front-pictures.py in Turkish.
 '(a)~hundred square': '(a)~yüzlük kare'
 'ones': 'birler'
-'tenths': 'onda birler'
-'hundredths': 'yüzde birler'
+'tenths': '\footnotesize onda birler'
+'hundredths': '\footnotesize yüzde birler'
 '(b)~place value chart': '(b)~basamak tablosu'
 '(c)~number line': '(c)~sayı doğrusu'

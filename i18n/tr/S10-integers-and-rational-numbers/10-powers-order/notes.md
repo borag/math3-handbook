@@ -13,7 +13,7 @@ Eşit çarpanların çarpımları çok eskiye dayanır. Öklid'in *Elemanlar* ad
 Kısa gösterim çok daha sonra ortaya çıktı. Uzun süre boyunca yazarlar kare ve küp için sözcükler ya da kendilerine özgü işaretler kullandı. René Descartes, 1637 tarihli *Geometri* adlı eserinde $a^{3}$ ve $a^{4}$ ifadelerini küçük ve yukarı kaldırılmış bir üsle yazdı, ama $a^{2}$ için çoğu zaman hâlâ $aa$ yazıyordu [@cajori1928]. Yukarı kaldırılmış üs, daha sonra okurlarının kitapları yoluyla yayıldı.
 
 ::: note {for=history}
-Biliyor musunuz? $2^{10} = 1024$, $10^{3} = 1000$ sayısına yakındır. Bu yüzden art arda 10 kez iki katına çıkmak, sayıyı yaklaşık 1000 ile çarpar. 20 saat sonra açılıştaki hücrelerin sayısı $2^{20} = 1{,}048{,}576$, yani yaklaşık bir milyon olur. Bilgisayar belleklerinde 1024 ve 1,048,576 gibi boyutların kullanılmasının nedeni budur.
+Biliyor musunuz? $2^{10} = 1024$, $10^{3} = 1000$ sayısına yakındır. Bu yüzden art arda 10 kez iki katına çıkmak, sayıyı yaklaşık 1000 ile çarpar. 20 saat sonra açılıştaki hücrelerin sayısı $2^{20} = 1\,048\,576$, yani yaklaşık bir milyon olur. Bilgisayar belleklerinde 1024 ve 1 048 576 gibi boyutların kullanılmasının nedeni budur.
 :::
 
 ## Buradan nereye

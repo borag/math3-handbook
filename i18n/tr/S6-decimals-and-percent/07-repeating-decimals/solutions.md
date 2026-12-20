@@ -99,7 +99,7 @@ Her payda üzerinde testi uygulayın. Ondalık gösterim yalnızca payda 2'lerin
 :::
 
 ::: solution exr:rep-between
-$\frac{1}{3} = 0.3333\ldots$ olduğu için 0.3335, $\frac{1}{3}$'den büyük ve 0.334'ten küçüktür. Kesir olarak $0.3335 = \frac{3335}{10000} = \frac{667}{2000}$. $0.3334 = \frac{1667}{5000}$ gibi başka cevaplar da mümkündür.
+$\frac{1}{3} = 0.3333\ldots$ olduğu için 0.3335, $\frac{1}{3}$'den büyük ve 0.334'ten küçüktür. Kesir olarak $0.3335 = \frac{3335}{10\,000} = \frac{667}{2000}$. $0.3334 = \frac{1667}{5000}$ gibi başka cevaplar da mümkündür.
 :::
 
 ::: hint exr:rep-screen

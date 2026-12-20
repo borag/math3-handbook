@@ -986,9 +986,11 @@
   term:
     en: midpoint rule
     vi: công thức trung điểm
+    tr: orta nokta kuralı
   forms:
     en: [midpoint rules, explicit midpoint rule, implicit midpoint rule]
     vi: [công thức trung điểm hiện, công thức trung điểm ẩn]
+    tr: [orta nokta kuralları, açık orta nokta kuralı, kapalı orta nokta kuralı]
   prerequisites: [function, interval]
 - id: richardson-extrapolation
   term:
@@ -6945,9 +6947,11 @@
   term:
     en: Smale horseshoe
     vi: móng ngựa Smale
+    tr: Smale at nalı
   forms:
     en: [horseshoe map, horseshoe maps, horseshoe, horseshoes]
     vi: [ánh xạ móng ngựa, các ánh xạ móng ngựa, móng ngựa, các móng ngựa]
+    tr: [at nalı dönüşümü, at nalı dönüşümleri, at nalı, at nalları]
   home: N10/09-horseshoe/01-hors-horseshoe
   prerequisites: [diffeomorphism, cantor-set, two-sided-shift, conjugacy-of-maps]
   mathlib: none
@@ -6955,9 +6959,11 @@
   term:
     en: hyperbolic set
     vi: tập hyperbolic
+    tr: hiperbolik küme
   forms:
     en: [hyperbolic sets]
     vi: [các tập hyperbolic]
+    tr: [hiperbolik kümeler]
   home: N10/09-horseshoe/03-hors-hyperbolic-sets
   prerequisites: [diffeomorphism, invariant-set, hyperbolic-fixed-point]
   mathlib: none
@@ -6965,9 +6971,11 @@
   term:
     en: Anosov diffeomorphism
     vi: vi phôi Anosov
+    tr: Anosov difeomorfizması
   forms:
     en: [Anosov diffeomorphisms]
     vi: [các vi phôi Anosov]
+    tr: [Anosov difeomorfizmaları]
   home: N10/09-horseshoe/03-hors-hyperbolic-sets
   prerequisites: [hyperbolic-set, torus, hyperbolic-toral-automorphism]
   mathlib: none
@@ -6975,9 +6983,11 @@
   term:
     en: local product structure
     vi: cấu trúc tích địa phương
+    tr: yerel çarpım yapısı
   forms:
     en: [local product structures]
     vi: [các cấu trúc tích địa phương]
+    tr: [yerel çarpım yapıları]
   home: N10/09-horseshoe/04-hors-properties
   prerequisites: [hyperbolic-set, stable-manifold, unstable-manifold, expansive-map]
   mathlib: none
@@ -6985,9 +6995,11 @@
   term:
     en: Hénon map
     vi: ánh xạ Hénon
+    tr: Hénon dönüşümü
   forms:
     en: [Hénon maps, Henon map]
     vi: [các ánh xạ Hénon]
+    tr: [Hénon dönüşümleri, Henon dönüşümü]
   home: N10/09-horseshoe/05-hors-henon
   prerequisites: [diffeomorphism, smale-horseshoe, shift-map]
   mathlib: none
@@ -6995,9 +7007,11 @@
   term:
     en: lambda lemma
     vi: bổ đề lambda
+    tr: lambda lemması
   forms:
     en: [inclination lemma]
     vi: [bổ đề độ nghiêng]
+    tr: [eğim lemması]
   home: N10/09-horseshoe/06-hors-smale-birkhoff
   prerequisites: [stable-manifold, unstable-manifold, transverse-intersection, homoclinic-point, poincare-map]
   mathlib: none
@@ -7539,9 +7553,11 @@
   term:
     en: Radon measure
     vi: độ đo Radon
+    tr: Radon ölçüsü
   forms:
     en: [Radon measures]
     vi: [các độ đo Radon]
+    tr: [Radon ölçüleri]
   home: N6/12-riesz-representation/01-rmk-radon
   prerequisites: [locally-compact, borel-sigma-algebra, outer-regular-measure, inner-regular-measure]
   mathlib: MeasureTheory.Measure.Regular
@@ -7549,9 +7565,11 @@
   term:
     en: continuous function with compact support
     vi: hàm liên tục có giá compact
+    tr: kompakt destekli sürekli fonksiyon
   forms:
     en: [continuous functions with compact support]
     vi: [các hàm liên tục có giá compact]
+    tr: [kompakt destekli sürekli fonksiyonlar]
   home: N6/12-riesz-representation/02-rmk-cc
   prerequisites: [continuous-function, function-support, locally-compact]
   mathlib: CompactlySupportedContinuousMap
@@ -7559,18 +7577,22 @@
   term:
     en: positive linear functional
     vi: phiếm hàm tuyến tính dương
+    tr: pozitif doğrusal fonksiyonel
   forms:
     en: [positive linear functionals, positive functional, positive functionals]
     vi: [các phiếm hàm tuyến tính dương, phiếm hàm dương]
+    tr: [pozitif doğrusal fonksiyoneller, pozitif fonksiyonel, pozitif fonksiyoneller]
   home: N6/12-riesz-representation/03-rmk-functionals
   prerequisites: [compactly-supported-continuous-function, linear-map]
 - id: riesz-markov-kakutani-theorem
   term:
     en: Riesz representation theorem for positive functionals
     vi: định lý biểu diễn Riesz cho phiếm hàm dương
+    tr: pozitif fonksiyoneller için Riesz temsil teoremi
   forms:
     en: [Riesz-Markov-Kakutani theorem]
     vi: [định lý Riesz-Markov-Kakutani]
+    tr: [Riesz-Markov-Kakutani teoremi]
   home: N6/12-riesz-representation/04-rmk-theorem
   prerequisites: [positive-linear-functional, radon-measure, integral-against-measure]
   mathlib: RealRMK.rieszMeasure
@@ -7578,18 +7600,22 @@
   term:
     en: weak convergence of measures
     vi: hội tụ yếu của độ đo
+    tr: ölçülerin zayıf yakınsaması
   forms:
     en: [converges weakly, converge weakly, weak convergence]
     vi: [hội tụ yếu]
+    tr: [zayıf yakınsar, zayıf yakınsamak, zayıf yakınsama]
   home: N6/12-riesz-representation/06-rmk-dual
   prerequisites: [finite-measure, integral-against-measure, continuous-function]
 - id: haar-measure
   term:
     en: Haar measure
     vi: độ đo Haar
+    tr: Haar ölçüsü
   forms:
     en: [Haar measures]
     vi: [các độ đo Haar]
+    tr: [Haar ölçüleri]
   home: N6/12-riesz-representation/07-rmk-haar
   prerequisites: [topological-group, radon-measure]
   mathlib: MeasureTheory.Measure.IsHaarMeasure
@@ -7598,9 +7624,11 @@
   term:
     en: metric outer measure
     vi: độ đo ngoài mêtric
+    tr: metrik dış ölçü
   forms:
     en: [metric outer measures]
     vi: [các độ đo ngoài mêtric]
+    tr: [metrik dış ölçüler]
   home: N6/13-hausdorff/02-haus-metric-outer
   prerequisites: [outer-measure, metric-space, caratheodory-measurable]
   mathlib: MeasureTheory.OuterMeasure.IsMetric
@@ -7608,9 +7636,11 @@
   term:
     en: Hausdorff measure
     vi: độ đo Hausdorff
+    tr: Hausdorff ölçüsü
   forms:
     en: [Hausdorff measures]
     vi: [các độ đo Hausdorff]
+    tr: [Hausdorff ölçüleri]
   home: N6/13-hausdorff/03-haus-measure
   prerequisites: [metric-outer-measure, set-diameter]
   mathlib: MeasureTheory.Measure.hausdorffMeasure
@@ -7618,9 +7648,11 @@
   term:
     en: Hausdorff dimension
     vi: số chiều Hausdorff
+    tr: Hausdorff boyutu
   forms:
     en: [Hausdorff dimensions]
     vi: [các số chiều Hausdorff]
+    tr: [Hausdorff boyutları]
   home: N6/13-hausdorff/04-haus-dimension
   prerequisites: [hausdorff-measure]
   mathlib: dimH
@@ -7628,9 +7660,11 @@
   term:
     en: similarity dimension
     vi: số chiều đồng dạng
+    tr: benzerlik boyutu
   forms:
     en: [similarity dimensions]
     vi: [các số chiều đồng dạng]
+    tr: [benzerlik boyutları]
   home: N6/13-hausdorff/05-haus-self-similar
   prerequisites: [iterated-function-system]
   mathlib: none
@@ -7638,9 +7672,11 @@
   term:
     en: mass distribution principle
     vi: nguyên lý phân bố khối lượng
+    tr: kütle dağılımı ilkesi
   forms:
     en: [mass distribution principles]
     vi: [các nguyên lý phân bố khối lượng]
+    tr: [kütle dağılımı ilkeleri]
   home: N6/13-hausdorff/05-haus-self-similar
   prerequisites: [hausdorff-measure, measure-on-sigma-algebra]
   mathlib: none
@@ -7648,9 +7684,11 @@
   term:
     en: open set condition
     vi: điều kiện tập mở
+    tr: açık küme koşulu
   forms:
     en: [open set conditions]
     vi: [các điều kiện tập mở]
+    tr: [açık küme koşulları]
   home: N6/13-hausdorff/05-haus-self-similar
   prerequisites: [iterated-function-system, attractor]
   mathlib: none
@@ -7658,9 +7696,11 @@
   term:
     en: upper box-counting dimension
     vi: số chiều đếm hộp trên
+    tr: üst kutu sayma boyutu
   forms:
     en: [upper box-counting dimensions, lower box-counting dimension, lower box-counting dimensions, lower and upper box-counting dimensions]
     vi: [số chiều đếm hộp dưới, các số chiều đếm hộp dưới và trên]
+    tr: [üst kutu sayma boyutları, alt kutu sayma boyutu, alt kutu sayma boyutları, alt ve üst kutu sayma boyutları]
   home: N6/13-hausdorff/06-haus-box
   prerequisites: [hausdorff-dimension]
   mathlib: none
@@ -8116,9 +8156,11 @@
   term:
     en: locally integrable function
     vi: hàm khả tích địa phương
+    tr: yerel integrallenebilir fonksiyon
   forms:
     en: [locally integrable functions, locally integrable]
     vi: [các hàm khả tích địa phương, khả tích địa phương]
+    tr: [yerel integrallenebilir fonksiyonlar, yerel integrallenebilir]
   home: N6/10-differentiation/01-ldiff-averages
   prerequisites: [integrable-function-measure, compact-set, lebesgue-measure]
   mathlib: MeasureTheory.LocallyIntegrable
@@ -8126,9 +8168,11 @@
   term:
     en: Vitali covering lemma
     vi: bổ đề phủ Vitali
+    tr: Vitali örtü lemması
   forms:
     en: [Vitali lemma]
     vi: [bổ đề Vitali]
+    tr: [Vitali lemması]
   home: N6/10-differentiation/02-ldiff-vitali-lemma
   prerequisites: [open-ball, lebesgue-measure]
   mathlib: Vitali.exists_disjoint_subfamily_covering_enlargement
@@ -8136,27 +8180,33 @@
   term:
     en: Hardy-Littlewood maximal function
     vi: hàm cực đại Hardy-Littlewood
+    tr: Hardy-Littlewood maksimal fonksiyonu
   forms:
     en: [Hardy-Littlewood maximal functions, maximal function]
     vi: [các hàm cực đại Hardy-Littlewood, hàm cực đại]
+    tr: [Hardy-Littlewood maksimal fonksiyonları, maksimal fonksiyon]
   home: N6/10-differentiation/03-ldiff-maximal
   prerequisites: [locally-integrable-function, open-ball]
 - id: weak-type-inequality
   term:
     en: weak type inequality
     vi: bất đẳng thức kiểu yếu
+    tr: zayıf tip eşitsizliği
   forms:
     en: [weak type inequalities, weak type bound]
     vi: [các bất đẳng thức kiểu yếu]
+    tr: [zayıf tip eşitsizlikleri, zayıf tip sınırı]
   home: N6/10-differentiation/03-ldiff-maximal
   prerequisites: [hardy-littlewood-maximal-function, markov-inequality-measure]
 - id: lebesgue-differentiation-theorem
   term:
     en: Lebesgue differentiation theorem
     vi: định lý vi phân Lebesgue
+    tr: Lebesgue türev teoremi
   forms:
     en: [Lebesgue's differentiation theorem]
     vi: [định lý vi phân của Lebesgue]
+    tr: [Lebesgue türev teoremi]
   home: N6/10-differentiation/04-ldiff-theorem
   prerequisites: [hardy-littlewood-maximal-function, weak-type-inequality, locally-integrable-function, almost-everywhere]
   mathlib: IsUnifLocDoublingMeasure.ae_tendsto_average
@@ -8164,18 +8214,22 @@
   term:
     en: Lebesgue point
     vi: điểm Lebesgue
+    tr: Lebesgue noktası
   forms:
     en: [Lebesgue points]
     vi: [các điểm Lebesgue]
+    tr: [Lebesgue noktaları]
   home: N6/10-differentiation/04-ldiff-theorem
   prerequisites: [locally-integrable-function, open-ball]
 - id: density-point
   term:
     en: point of density
     vi: điểm mật độ
+    tr: yoğunluk noktası
   forms:
     en: [points of density, density point, density points]
     vi: [các điểm mật độ]
+    tr: [yoğunluk noktaları]
   home: N6/10-differentiation/04-ldiff-theorem
   prerequisites: [lebesgue-measure, open-ball]
   mathlib: Besicovitch.ae_tendsto_measure_inter_div
@@ -8183,9 +8237,11 @@
   term:
     en: shrinks nicely
     vi: co lại đều
+    tr: düzgünce büzülür
   forms:
     en: [shrink nicely, shrinking nicely]
     vi: [co đều]
+    tr: [düzgünce büzülmek, düzgünce büzülen]
   home: N6/10-differentiation/05-ldiff-nicely
   prerequisites: [open-ball, lebesgue-measure]
   mathlib: VitaliFamily
@@ -8193,9 +8249,11 @@
   term:
     en: absolutely continuous function
     vi: hàm liên tục tuyệt đối
+    tr: mutlak sürekli fonksiyon
   forms:
     en: [absolutely continuous functions]
     vi: [các hàm liên tục tuyệt đối]
+    tr: [mutlak sürekli fonksiyonlar]
   home: N6/10-differentiation/06-ldiff-ftc
   prerequisites: [bounded-variation, lipschitz-map, lebesgue-integral]
   mathlib: AbsolutelyContinuousOnInterval
@@ -8339,9 +8397,11 @@
   term:
     en: Birkhoff average
     vi: trung bình Birkhoff
+    tr: Birkhoff ortalaması
   forms:
     en: [Birkhoff averages, time average, time averages]
     vi: [các trung bình Birkhoff, trung bình theo thời gian]
+    tr: [Birkhoff ortalamaları, zaman ortalaması, zaman ortalamaları]
   home: N10/11-ergodic-basics/01-erg-averages
   prerequisites: [forward-orbit, continuous-function]
   mathlib: birkhoffAverage
@@ -8349,9 +8409,11 @@
   term:
     en: invariant integral
     vi: tích phân bất biến
+    tr: değişmez integral
   forms:
     en: [invariant integrals]
     vi: [các tích phân bất biến]
+    tr: [değişmez integraller]
   home: N10/11-ergodic-basics/02-erg-invariant-integrals
   prerequisites: [continuous-function, compact-set, birkhoff-average]
   mathlib: none
@@ -8359,9 +8421,11 @@
   term:
     en: uniquely ergodic
     vi: ergodic duy nhất
+    tr: tek türlü ergodik
   forms:
     en: [unique ergodicity]
     vi: [tính ergodic duy nhất]
+    tr: [tek türlü ergodiklik]
   home: N10/11-ergodic-basics/03-erg-unique
   prerequisites: [invariant-integral]
   mathlib: none
@@ -8369,9 +8433,11 @@
   term:
     en: equidistributed
     vi: phân bố đều
+    tr: eşit dağılımlı
   forms:
     en: [equidistributed sequence, equidistributed sequences, equidistribution]
     vi: [dãy phân bố đều, các dãy phân bố đều]
+    tr: [eşit dağılımlı dizi, eşit dağılımlı diziler, eşit dağılım]
   home: N10/11-ergodic-basics/04-erg-weyl
   prerequisites: [riemann-integral]
   mathlib: none
@@ -8379,9 +8445,11 @@
   term:
     en: Benford's law
     vi: luật Benford
+    tr: Benford yasası
   forms:
     en: [law of Benford]
     vi: [định luật Benford]
+    tr: [Benford yasası]
   home: N10/11-ergodic-basics/05-erg-applications
   prerequisites: [equidistributed-sequence]
   mathlib: none
@@ -8389,9 +8457,11 @@
   term:
     en: minimal set
     vi: tập cực tiểu
+    tr: minimal küme
   forms:
     en: [minimal sets]
     vi: [các tập cực tiểu]
+    tr: [minimal kümeler]
   home: N10/11-ergodic-basics/06-erg-recurrence
   prerequisites: [compact-set, forward-orbit]
   mathlib: AddAction.IsMinimal
@@ -8399,9 +8469,11 @@
   term:
     en: recurrent point
     vi: điểm hồi quy
+    tr: tekrarlayan nokta
   forms:
     en: [recurrent points]
     vi: [các điểm hồi quy]
+    tr: [tekrarlayan noktalar]
   home: N10/11-ergodic-basics/06-erg-recurrence
   prerequisites: [omega-limit-set, forward-orbit]
   mathlib: none
@@ -8410,9 +8482,11 @@
   term:
     en: Sard's theorem for maps of $\mathbb{R}^n$ into $\mathbb{R}^n$
     vi: định lý Sard cho ánh xạ từ $\mathbb{R}^n$ vào $\mathbb{R}^n$
+    tr: "$\\mathbb{R}^n$'den $\\mathbb{R}^n$'ye dönüşümler için Sard teoremi"
   forms:
     en: [Sard's theorem in R^n]
     vi: [định lý Sard trong R^n]
+    tr: ["$\\mathbb{R}^n$'de Sard teoremi"]
   home: N6/11-change-of-variables-rn/02-cvar-cubes
   prerequisites: [jacobian-determinant, class-c1-rn, lebesgue-measure]
   mathlib: MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero
@@ -8420,9 +8494,11 @@
   term:
     en: surface measure
     vi: độ đo mặt
+    tr: yüzey ölçüsü
   forms:
     en: [surface measures, surface measure on the sphere]
     vi: [các độ đo mặt, độ đo mặt trên mặt cầu]
+    tr: [yüzey ölçüleri, küre üzerinde yüzey ölçüsü]
   home: N6/11-change-of-variables-rn/04-cvar-polar
   prerequisites: [lebesgue-measure, borel-set, euclidean-norm]
   mathlib: MeasureTheory.Measure.toSphere
@@ -8430,9 +8506,11 @@
   term:
     en: integration in polar coordinates
     vi: tích phân trong tọa độ cực
+    tr: kutupsal koordinatlarda integral
   forms:
     en: [polar integration formula, formula for integration in polar coordinates]
     vi: [công thức tích phân trong tọa độ cực]
+    tr: [kutupsal integral formülü, kutupsal koordinatlarda integral formülü]
   home: N6/11-change-of-variables-rn/04-cvar-polar
   prerequisites: [surface-measure, product-measure, polar-coordinates]
   mathlib: MeasureTheory.Measure.measurePreserving_homeomorphUnitSphereProd
@@ -8440,9 +8518,11 @@
   term:
     en: radial
     vi: xuyên tâm
+    tr: radyal
   forms:
     en: [radial function, radial functions]
     vi: [hàm xuyên tâm, các hàm xuyên tâm]
+    tr: [radyal fonksiyon, radyal fonksiyonlar]
   home: N6/11-change-of-variables-rn/04-cvar-polar
   prerequisites: [euclidean-norm]
   mathlib: MeasureTheory.integral_fun_norm_addHaar
@@ -8450,9 +8530,11 @@
   term:
     en: area-preserving map
     vi: ánh xạ bảo toàn diện tích
+    tr: alan koruyan dönüşüm
   forms:
     en: [area-preserving maps]
     vi: [các ánh xạ bảo toàn diện tích]
+    tr: [alan koruyan dönüşümler]
   home: N10/12-area-preserving/01-apm-liouville
   prerequisites: [jacobian-determinant, diffeomorphism, jordan-measurable]
   mathlib: none
@@ -8460,9 +8542,11 @@
   term:
     en: symplectic matrix
     vi: ma trận symplectic
+    tr: simplektik matris
   forms:
     en: [symplectic matrices]
     vi: [các ma trận symplectic]
+    tr: [simplektik matrisler]
   home: N10/12-area-preserving/02-apm-symplectic
   prerequisites: [symplectic-basis, determinant, eigenvalue]
   mathlib: Matrix.symplecticGroup
@@ -8470,9 +8554,11 @@
   term:
     en: elliptic fixed point
     vi: điểm bất động eliptic
+    tr: eliptik sabit nokta
   forms:
     en: [elliptic fixed points]
     vi: [các điểm bất động eliptic]
+    tr: [eliptik sabit noktalar]
   home: N10/12-area-preserving/02-apm-symplectic
   prerequisites: [fixed-point, trace, area-preserving-map]
   mathlib: none
@@ -8480,9 +8566,11 @@
   term:
     en: twist map
     vi: ánh xạ xoắn
+    tr: burulma dönüşümü
   forms:
     en: [twist maps]
     vi: [các ánh xạ xoắn]
+    tr: [burulma dönüşümleri]
   home: N10/12-area-preserving/04-apm-twist
   prerequisites: [area-preserving-map, annulus]
   mathlib: none
@@ -8490,9 +8578,11 @@
   term:
     en: standard map
     vi: ánh xạ chuẩn
+    tr: standart dönüşüm
   forms:
     en: [standard maps]
     vi: [các ánh xạ chuẩn]
+    tr: [standart dönüşümler]
   home: N10/12-area-preserving/04-apm-twist
   prerequisites: [twist-map, hamiltonian-system]
   mathlib: none
@@ -8500,9 +8590,11 @@
   term:
     en: invariant circle
     vi: đường tròn bất biến
+    tr: değişmez çember
   forms:
     en: [invariant circles]
     vi: [các đường tròn bất biến]
+    tr: [değişmez çemberler]
   home: N10/12-area-preserving/05-apm-kam
   prerequisites: [twist-map, rotation-number, circle-homeomorphism]
   mathlib: none
@@ -8510,9 +8602,11 @@
   term:
     en: billiard map
     vi: ánh xạ bi-a
+    tr: bilardo dönüşümü
   forms:
     en: [billiard maps]
     vi: [các ánh xạ bi-a]
+    tr: [bilardo dönüşümleri]
   home: N10/12-area-preserving/06-apm-billiards
   prerequisites: [convex-set, twist-map]
   mathlib: none
@@ -8520,9 +8614,11 @@
   term:
     en: caustic
     vi: tụ quang
+    tr: kostik
   forms:
     en: [caustics]
     vi: [các tụ quang]
+    tr: [kostikler]
   home: N10/12-area-preserving/06-apm-billiards
   prerequisites: [billiard-map, ellipse, conic-section]
   mathlib: none
@@ -8530,9 +8626,11 @@
   term:
     en: quadratic family
     vi: họ bậc hai
+    tr: kuadratik aile
   forms:
     en: [quadratic families]
     vi: [các họ bậc hai]
+    tr: [kuadratik aileler]
   home: N10/13-julia-sets/01-jul-quadratic
   prerequisites: [complex-number, polynomial, conjugacy-of-maps]
   mathlib: none
@@ -8540,9 +8638,11 @@
   term:
     en: escape radius
     vi: bán kính thoát
+    tr: kaçış yarıçapı
   forms:
     en: [escape radii]
     vi: [các bán kính thoát]
+    tr: [kaçış yarıçapları]
   home: N10/13-julia-sets/01-jul-quadratic
   prerequisites: [quadratic-family, orbit]
   mathlib: none
@@ -8550,9 +8650,11 @@
   term:
     en: filled Julia set
     vi: tập Julia đặc
+    tr: dolu Julia kümesi
   forms:
     en: [filled Julia sets]
     vi: [các tập Julia đặc]
+    tr: [dolu Julia kümeleri]
   home: N10/13-julia-sets/01-jul-quadratic
   prerequisites: [quadratic-family, escape-radius, compact-set]
   mathlib: none
@@ -8560,9 +8662,11 @@
   term:
     en: Julia set
     vi: tập Julia
+    tr: Julia kümesi
   forms:
     en: [Julia sets]
     vi: [các tập Julia]
+    tr: [Julia kümeleri]
   home: N10/13-julia-sets/01-jul-quadratic
   prerequisites: [filled-julia-set, boundary]
   mathlib: none
@@ -8570,9 +8674,11 @@
   term:
     en: completely invariant set
     vi: tập bất biến hoàn toàn
+    tr: tamamen değişmez küme
   forms:
     en: [completely invariant, completely invariant sets]
     vi: [bất biến hoàn toàn, các tập bất biến hoàn toàn]
+    tr: [tamamen değişmez, tamamen değişmez kümeler]
   home: N10/13-julia-sets/04-jul-properties
   prerequisites: [invariant-set, julia-set]
   mathlib: none
@@ -8580,9 +8686,11 @@
   term:
     en: Mandelbrot set
     vi: tập Mandelbrot
+    tr: Mandelbrot kümesi
   forms:
     en: [Mandelbrot sets]
     vi: [các tập Mandelbrot]
+    tr: [Mandelbrot kümeleri]
   home: N10/13-julia-sets/05-jul-mandelbrot
   prerequisites: [quadratic-family, filled-julia-set, escape-radius]
   mathlib: none
@@ -8590,9 +8698,11 @@
   term:
     en: main cardioid
     vi: đường tim chính
+    tr: ana kardiyoid
   forms:
     en: [main cardioids]
     vi: [các đường tim chính]
+    tr: [ana kardiyoidler]
   home: N10/13-julia-sets/05-jul-mandelbrot
   prerequisites: [mandelbrot-set, cardioid, attracting-fixed-point]
   mathlib: none
@@ -8600,9 +8710,11 @@
   term:
     en: Fatou set
     vi: tập Fatou
+    tr: Fatou kümesi
   forms:
     en: [Fatou sets]
     vi: [các tập Fatou]
+    tr: [Fatou kümeleri]
   home: N10/13-julia-sets/07-jul-link-n5
   prerequisites: [julia-set, complement]
   mathlib: none

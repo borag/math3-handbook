@@ -27,9 +27,9 @@ Bir plan “1 cm için 2 m” diyor. Ölçeği oran olarak yazın.
 :::
 
 ::: example ex:scl-ratio-to-words (Orandan sözcüklere)
-Bir haritanın ölçeği $1 : 25{,}000$'dir. Haritadaki 1 cm, yerde hangi uzunluğa karşılık gelir?
+Bir haritanın ölçeği $1 : 25\,000$'dir. Haritadaki 1 cm, yerde hangi uzunluğa karşılık gelir?
 
-Haritadaki 1 cm yerde $25{,}000$ cm'dir. $25{,}000$ cm, 250 m'dir. Yani haritadaki 1 cm yerde 250 m'dir.
+Haritadaki 1 cm yerde $25\,000$ cm'dir. $25\,000$ cm, 250 m'dir. Yani haritadaki 1 cm yerde 250 m'dir.
 :::
 
 ## Çizimden gerçeğe

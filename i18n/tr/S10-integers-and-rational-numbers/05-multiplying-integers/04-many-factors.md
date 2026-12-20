@@ -50,9 +50,9 @@ Adım 1. 0 çarpanı olup olmadığına bakın. Yok.
 
 Adım 2. Negatif çarpanları sayın: $-25$, $-7$ ve $-2$. Bunlar 3 tane, yani tek sayıda; bu yüzden çarpım negatiftir.
 
-Adım 3. Mutlak değerleri kolay bir sırayla çarpın: $25 \times 4 = 100$ ve $7 \times 2 = 14$, bu yüzden büyüklük $100 \times 14 = 1{,}400$ olur.
+Adım 3. Mutlak değerleri kolay bir sırayla çarpın: $25 \times 4 = 100$ ve $7 \times 2 = 14$, bu yüzden büyüklük $100 \times 14 = 1400$ olur.
 
-Adım 4. İşaretle büyüklüğü birleştirin. Çarpım $-1{,}400$ olur.
+Adım 4. İşaretle büyüklüğü birleştirin. Çarpım $-1400$ olur.
 :::
 
 ::: pitfall pit:imu-count-factors (Eksi işaretlerini değil, çarpanları sayın)

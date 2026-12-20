@@ -6,24 +6,24 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir musluk bir depoyu sabit bir hızla dolduruyor: 8 dakikada 12 L su. 5 dakikada ne kadar su akar? 5 sayısı 8'in çarpanı değildir, bu yüzden (8 dk, 12 L) ikilisinin hiçbir doğal sayıda kopyası 5 dk vermez. Çift sayı doğrusu, güvenebileceğiniz küçük adımlarla 5 dk'ya ulaşmanızı sağlar.
+Bir musluk bir depoyu sabit bir hızla dolduruyor: 8 dakikada 12 L su. 5 dakikada ne kadar su akar? 5 sayısı 8'in çarpanı değildir, bu yüzden (8 dakika, 12 L) ikilisinin hiçbir doğal sayıda kopyası 5 dakika vermez. Çift sayı doğrusu, güvenebileceğiniz küçük adımlarla 5 dakikaya ulaşmanızı sağlar.
 
 ## Dört hamle
 
 Bildiğiniz bir ikiliyle başlar ve yeni ikililer yaparsınız. Her hamle iki doğruya da aynı şeyi yapar ve @prop:dnl-same-ratio yeni ikilinin aynı çift sayı doğrusu üzerinde olduğunu söyler.
 
-- Çarpın. İki doğru boyunca da 2, 3 ya da daha fazla kat ilerleyin. 8 dk ve 12 L'den 16 dk ve 24 L elde edersiniz.
-- İkiye ya da başka bir sayıya bölün. İki doğru boyunca da yarısı kadar ilerleyin. 8 dk ve 12 L'den 4 dk ve 6 L elde edersiniz.
-- Bire inin. İki değeri de üstteki değere bölün. 8 dk ve 12 L'den 1 dk ve $12 \div 8 = 1.5$ L elde edersiniz.
-- Parçaları toplayın. Bilinen iki ikiliyi uç uca ekleyin. 4 dk ve 6 L ile 1 dk ve 1.5 L'den 5 dk ve 7.5 L elde edersiniz.
+- Çarpın. İki doğru boyunca da 2, 3 ya da daha fazla kat ilerleyin. 8 dakika ve 12 L'den 16 dakika ve 24 L elde edersiniz.
+- İkiye ya da başka bir sayıya bölün. İki doğru boyunca da yarısı kadar ilerleyin. 8 dakika ve 12 L'den 4 dakika ve 6 L elde edersiniz.
+- Bire inin. İki değeri de üstteki değere bölün. 8 dakika ve 12 L'den 1 dakika ve $12 \div 8 = 1.5$ L elde edersiniz.
+- Parçaları toplayın. Bilinen iki ikiliyi uç uca ekleyin. 4 dakika ve 6 L ile 1 dakika ve 1.5 L'den 5 dakika ve 7.5 L elde edersiniz.
 
 @fig:dnl-strategies musluk sorusunu yanıtlayan üç hamleyi gösteriyor.
 
 ::: figure fig:dnl-strategies {fig=s9-dnl-strategies width=1}
-Dakika ve litre çift sayı doğrusu üzerinde üç hamle. Üst: 4 dk ve 6 L elde etmek için 8 dk ve 12 L'yi ikiye bölün. Orta: 1 dk ve 1.5 L elde etmek için 8'e bölün. Alt: 5 dk ve 7.5 L elde etmek için 4 dk ve 1 dk ikililerini toplayın.
+Dakika ve litre çift sayı doğrusu üzerinde üç hamle. Üst: 4 dakika ve 6 L elde etmek için 8 dakika ve 12 L'yi ikiye bölün. Orta: 1 dakika ve 1.5 L elde etmek için 8'e bölün. Alt: 5 dakika ve 7.5 L elde etmek için 4 dakika ve 1 dakika ikililerini toplayın.
 :::
 
-Demek ki musluk 5 dakikada 7.5 L verir. Aynı cevaba başka yollarla da ulaşabilirsiniz. 1 dakikanın ikilisi 1 dk ve 1.5 L'dir, 5 dakika bunun 5 kopyasıdır, yani $5 \times 1.5 = 7.5$ L eder. Aynı cevaba giden iki yol iyi bir kontroldür.
+Demek ki musluk 5 dakikada 7.5 L verir. Aynı cevaba başka yollarla da ulaşabilirsiniz. 1 dakikanın ikilisi 1 dakika ve 1.5 L'dir, 5 dakika bunun 5 kopyasıdır, yani $5 \times 1.5 = 7.5$ L eder. Aynı cevaba giden iki yol iyi bir kontroldür.
 
 “Parçaları toplama” hamlesinin bir gerekçesi olmalı, çünkü bu bir çarpma değildir. Aşağıdaki önerme bunu verir.
 
@@ -62,7 +62,7 @@ Bir fırıncı 2 somun ekmek için 750 g un kullanıyor. 5 somun için ne kadar 
 @ex:dnl-flour örneğinin ikinci sorusu alt doğrudan üst doğruya gider. Çift sayı doğrusu iki yönde de işler. Her iki doğrudaki bir değerden başlayabilirsiniz.
 
 ::: pitfall pit:dnl-add-same (İki doğruya da aynı sayıyı eklemeyin)
-Musluk 8 dakikada 12 L veriyor. Leo diyor ki: “10 dakika, 8'den 2 dakika fazladır, bu yüzden musluk $12 + 2 = 14$ L verir.” Bu yanlıştır. Üst doğrudaki 2 dk'lık adım, alt doğrudaki 2 L'lik adımla gitmez. $2 \times 1.5 = 3$ L'lik adımla gider, yani musluk 10 dakikada $12 + 3 = 15$ L verir. İki doğrunun ölçekleri farklıdır. Üst doğrudaki bir hamle, alt doğrudaki aynı miktarla değil, aynı çarpanla yapılan bir hamleyle gider.
+Musluk 8 dakikada 12 L veriyor. Leo diyor ki: “10 dakika, 8'den 2 dakika fazladır, bu yüzden musluk $12 + 2 = 14$ L verir.” Bu yanlıştır. Üst doğrudaki 2 dakikalık adım, alt doğrudaki 2 L'lik adımla gitmez. $2 \times 1.5 = 3$ L'lik adımla gider, yani musluk 10 dakikada $12 + 3 = 15$ L verir. İki doğrunun ölçekleri farklıdır. Üst doğrudaki bir hamle, alt doğrudaki aynı miktarla değil, aynı çarpanla yapılan bir hamleyle gider.
 :::
 
 ::: check chk:dnl-finding

@@ -45,7 +45,7 @@ Her kütleyi parantez içindeki birimle yazın.
 
 1. 1.25 kg (g)
 2. 850 g (kg)
-3. $15{,}000$ g (kg)
+3. $15\,000$ g (kg)
 4. 0.4 kg (g)
 :::
 
@@ -99,8 +99,8 @@ Kumaşın metresi 8. Mai 175 cm, Leo 2.25 m kumaş alıyor. Her biri ne öder? H
 Her problem için hangi aracı kullanacağınızı söyleyin: şeritler, oran tablosu ya da çift sayı doğrusu. Bir gerekçe verin, sonra problemi çözün.
 
 1. 84 cm'lik bir ip $3 : 4$ oranında iki parçaya kesiliyor.
-2. Bir koşucu 400 m'yi 80 s'de koşuyor. Aynı tempoyla 30 s'de ne kadar koşar?
-3. Bir çiftlikte $24{,}000$ tavuk var ve her 4000 tavuk için 3 işçi çalışıyor. Çiftlikte kaç işçi var?
+2. Bir koşucu 400 m'yi 80 saniyede koşuyor. Aynı tempoyla 30 saniyede ne kadar koşar?
+3. Bir çiftlikte $24\,000$ tavuk var ve her 4000 tavuk için 3 işçi çalışıyor. Çiftlikte kaç işçi var?
 :::
 
 ::: exercise exr:dnl-not-ratio {level=2}

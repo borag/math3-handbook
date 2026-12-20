@@ -4779,18 +4779,22 @@
   term:
     en: covector field
     vi: trường đối vectơ
+    tr: kovektör alanı
   forms:
     en: [covector fields, smooth covector field, smooth covector fields]
     vi: [các trường đối vectơ, trường đối vectơ trơn]
+    tr: [kovektör alanları, pürüzsüz kovektör alanı, pürüzsüz kovektör alanları]
   home: G4/07-tensors-lie-derivative/01-tlie-covectors
   prerequisites: [covector, cotangent-bundle, section-of-bundle]
 - id: covariant-tensor
   term:
     en: covariant tensor
     vi: tensor hiệp biến
+    tr: kovaryant tensör
   forms:
     en: [covariant tensors, covariant k-tensor, covariant k-tensors]
     vi: [các tensor hiệp biến]
+    tr: [kovaryant tensörler, kovaryant k-tensör, kovaryant k-tensörler]
   home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
   prerequisites: [multilinear-map, dual-space, tensor-product]
   mathlib: ContinuousMultilinearMap
@@ -4798,27 +4802,33 @@
   term:
     en: tensor bundle
     vi: phân thớ tensor
+    tr: tensör demeti
   forms:
     en: [tensor bundles]
     vi: [các phân thớ tensor]
+    tr: [tensör demetleri]
   home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
   prerequisites: [covariant-tensor, cotangent-bundle, vector-bundle]
 - id: tensor-field
   term:
     en: tensor field
     vi: trường tensor
+    tr: tensör alanı
   forms:
     en: [tensor fields, covariant tensor field, covariant tensor fields]
     vi: [các trường tensor]
+    tr: [tensör alanları, kovaryant tensör alanı, kovaryant tensör alanları]
   home: G4/07-tensors-lie-derivative/02-tlie-tensor-bundles
   prerequisites: [tensor-bundle, section-of-bundle]
 - id: riemannian-metric
   term:
     en: Riemannian metric
     vi: mêtric Riemann
+    tr: Riemann metriği
   forms:
     en: [Riemannian metrics, metric tensor]
     vi: [các mêtric Riemann]
+    tr: [Riemann metrikleri, metrik tensör]
   home: G4/07-tensors-lie-derivative/03-tlie-metrics
   prerequisites: [tensor-field, inner-product, smooth-manifold]
   mathlib: Bundle.RiemannianMetric
@@ -4826,9 +4836,11 @@
   term:
     en: Riemannian manifold
     vi: đa tạp Riemann
+    tr: Riemann manifoldu
   forms:
     en: [Riemannian manifolds]
     vi: [các đa tạp Riemann]
+    tr: [Riemann manifoldları]
   home: G4/07-tensors-lie-derivative/03-tlie-metrics
   prerequisites: [riemannian-metric, smooth-manifold]
   mathlib: IsRiemannianManifold
@@ -4836,27 +4848,33 @@
   term:
     en: induced metric
     vi: mêtric cảm sinh
+    tr: indüklenmiş metrik
   forms:
     en: [induced metrics, pullback metric]
     vi: [các mêtric cảm sinh]
+    tr: [indüklenmiş metrikler, geri çekme metriği]
   home: G4/07-tensors-lie-derivative/03-tlie-metrics
   prerequisites: [riemannian-metric, immersion, embedded-submanifold]
 - id: round-metric
   term:
     en: round metric
     vi: mêtric tròn
+    tr: yuvarlak metrik
   forms:
     en: [round metrics]
     vi: [các mêtric tròn]
+    tr: [yuvarlak metrikler]
   home: G4/07-tensors-lie-derivative/03-tlie-metrics
   prerequisites: [induced-metric]
 - id: riemannian-distance
   term:
     en: Riemannian distance
     vi: khoảng cách Riemann
+    tr: Riemann uzaklığı
   forms:
     en: [Riemannian distances]
     vi: [các khoảng cách Riemann]
+    tr: [Riemann uzaklıkları]
   home: G4/07-tensors-lie-derivative/03-tlie-metrics
   prerequisites: [riemannian-metric, metrizable-space]
   mathlib: Manifold.riemannianEDist
@@ -4864,54 +4882,66 @@
   term:
     en: isometry of Riemannian manifolds
     vi: phép đẳng cự giữa các đa tạp Riemann
+    tr: Riemann manifoldlarının izometrisi
   forms:
     en: [isometries of Riemannian manifolds, Riemannian isometry, Riemannian isometries]
     vi: [phép đẳng cự Riemann]
+    tr: [Riemann manifoldlarının izometrileri, Riemann izometrisi, Riemann izometrileri]
   home: G4/07-tensors-lie-derivative/03-tlie-metrics
   prerequisites: [riemannian-metric, induced-metric]
 - id: musical-isomorphism
   term:
     en: musical isomorphisms
     vi: các đẳng cấu nhạc
+    tr: müzikal izomorfizmalar
   forms:
     en: [musical isomorphism]
     vi: [đẳng cấu nhạc]
+    tr: [müzikal izomorfizma]
   home: G4/07-tensors-lie-derivative/04-tlie-gradient
   prerequisites: [riemannian-metric, covector-field]
 - id: riemannian-gradient
   term:
     en: gradient on a Riemannian manifold
     vi: gradient trên đa tạp Riemann
+    tr: Riemann manifoldu üzerinde gradyan
   forms:
     en: [Riemannian gradient, Riemannian gradients]
     vi: [gradient Riemann]
+    tr: [Riemann gradyanı, Riemann gradyanları]
   home: G4/07-tensors-lie-derivative/04-tlie-gradient
   prerequisites: [musical-isomorphism, gradient]
 - id: lie-derivative
   term:
     en: Lie derivative
     vi: đạo hàm Lie
+    tr: Lie türevi
   forms:
     en: [Lie derivatives]
     vi: [các đạo hàm Lie]
+    tr: [Lie türevleri]
   home: G4/07-tensors-lie-derivative/05-tlie-lie-derivative
   prerequisites: [flow-of-vector-field, tensor-field, lie-bracket-vector-fields]
 - id: killing-field
   term:
     en: Killing field
     vi: trường Killing
+    tr: Killing alanı
   forms:
     en: [Killing fields, Killing vector field, Killing vector fields]
     vi: [các trường Killing]
+    tr: [Killing alanları, Killing vektör alanı, Killing vektör alanları]
   home: G4/07-tensors-lie-derivative/07-tlie-killing
   prerequisites: [lie-derivative, riemannian-metric]
 - id: alternating-tensor
   term:
     en: alternating tensor
     vi: tensor thay phiên
+    tr: alterne tensör
   forms:
     en: [alternating tensors, alternating k-tensor, alternating k-tensors, alternating covariant tensor]
     vi: [các tensor thay phiên, tensor thay phiên bậc k]
+    tr: [alterne tensörler, alterne k-tensör, alterne k-tensörler, alterne kovaryant tensör]
   home: G4/08-forms-on-manifolds/01-dfm-alternating
   prerequisites: [covariant-tensor, alternating-map]
   mathlib: AlternatingMap
@@ -4919,206 +4949,252 @@
   term:
     en: interior product
     vi: phép nhân trong
+    tr: içsel çarpım
   forms:
     en: [interior products, contraction with a vector, interior multiplication]
     vi: [các phép nhân trong, phép co với một vectơ]
+    tr: [içsel çarpımlar, vektörle daraltma, içsel çarpma]
   home: G4/08-forms-on-manifolds/01-dfm-alternating
   prerequisites: [alternating-tensor]
 - id: differential-form-on-manifold
   term:
     en: differential form on a manifold
     vi: dạng vi phân trên đa tạp
+    tr: manifold üzerinde diferansiyel form
   forms:
     en: [differential forms on a manifold, differential forms on manifolds, k-form on a manifold, k-forms on a manifold]
     vi: [các dạng vi phân trên đa tạp, k-dạng trên đa tạp]
+    tr: [manifold üzerinde diferansiyel formlar, manifoldlar üzerinde diferansiyel formlar, manifold üzerinde k-form, manifold üzerinde k-formlar]
   home: G4/08-forms-on-manifolds/02-dfm-forms
   prerequisites: [alternating-tensor, tensor-field, differential-form]
 - id: pullback-of-form-manifold
   term:
     en: pullback of a form
     vi: kéo lùi của một dạng
+    tr: formun geri çekmesi
   forms:
     en: [pullbacks of forms, pullback of a form by a smooth map, pullback of differential forms]
     vi: [kéo lùi của dạng vi phân]
+    tr: [formların geri çekmeleri, formun pürüzsüz dönüşümle geri çekmesi, diferansiyel formların geri çekmesi]
   home: G4/08-forms-on-manifolds/03-dfm-pullback
   prerequisites: [differential-form-on-manifold, pullback-form]
 - id: exterior-derivative-on-manifold
   term:
     en: exterior derivative on a manifold
     vi: đạo hàm ngoài trên đa tạp
+    tr: manifold üzerinde dış türev
   forms:
     en: [exterior derivatives on manifolds, exterior differential on a manifold]
     vi: [vi phân ngoài trên đa tạp]
+    tr: [manifoldlar üzerinde dış türevler, manifold üzerinde dış diferansiyel]
   home: G4/08-forms-on-manifolds/04-dfm-exterior-derivative
   prerequisites: [differential-form-on-manifold, exterior-derivative]
 - id: cartan-formula
   term:
     en: Cartan's formula
     vi: công thức Cartan
+    tr: Cartan formülü
   forms:
     en: [Cartan formula, Cartan identity]
     vi: [công thức kỳ diệu của Cartan]
+    tr: [Cartan formülü, Cartan özdeşliği]
   home: G4/08-forms-on-manifolds/05-dfm-cartan
   prerequisites: [lie-derivative, interior-product, exterior-derivative-on-manifold]
 - id: electromagnetic-two-form
   term:
     en: electromagnetic field form
     vi: dạng trường điện từ
+    tr: elektromanyetik alan formu
   forms:
     en: [electromagnetic field forms, electromagnetic 2-form, Faraday form, electromagnetic field tensor]
     vi: [2-dạng điện từ, dạng Faraday]
+    tr: [elektromanyetik alan formları, elektromanyetik 2-form, Faraday formu, elektromanyetik alan tensörü]
   home: G4/08-forms-on-manifolds/07-dfm-maxwell
   prerequisites: [differential-form-on-manifold, exterior-derivative-on-manifold, hodge-star]
 - id: tautological-one-form
   term:
     en: tautological one-form
     vi: 1-dạng chính tắc
+    tr: totolojik 1-form
   forms:
     en: [tautological 1-form, Liouville form, canonical one-form, canonical 1-form]
     vi: [dạng Liouville, 1-dạng tự nhiên]
+    tr: [totolojik 1-form, Liouville formu, kanonik 1-form]
   home: G4/08-forms-on-manifolds/08-dfm-symplectic
   prerequisites: [cotangent-bundle, differential-form-on-manifold]
 - id: symplectic-form
   term:
     en: symplectic form
     vi: dạng symplectic
+    tr: simplektik form
   forms:
     en: [symplectic forms, symplectic manifold, symplectic manifolds, symplectic structure]
     vi: [các dạng symplectic, đa tạp symplectic]
+    tr: [simplektik formlar, simplektik manifold, simplektik manifoldlar, simplektik yapı]
   home: G4/08-forms-on-manifolds/08-dfm-symplectic
   prerequisites: [differential-form-on-manifold, exterior-derivative-on-manifold, alternating-form]
 - id: hamiltonian-vector-field
   term:
     en: Hamiltonian vector field
     vi: trường vectơ Hamilton
+    tr: Hamilton vektör alanı
   forms:
     en: [Hamiltonian vector fields, Hamiltonian field, Hamiltonian fields, Hamiltonian flow]
     vi: [các trường vectơ Hamilton, dòng Hamilton]
+    tr: [Hamilton vektör alanları, Hamilton alanı, Hamilton alanları, Hamilton akışı]
   home: G4/08-forms-on-manifolds/08-dfm-symplectic
   prerequisites: [symplectic-form, vector-field, hamiltonian-system]
 - id: vector-space-orientation
   term:
     en: orientation of a vector space
     vi: định hướng của không gian vectơ
+    tr: vektör uzayının yönlendirmesi
   forms:
     en: [orientation, orientations, orientations of a vector space, positive basis, positive bases, negative basis, negative bases]
     vi: [định hướng, các định hướng, cơ sở dương, cơ sở âm]
+    tr: [yönlendirme, yönlendirmeler, vektör uzaylarının yönlendirmeleri, pozitif taban, pozitif tabanlar, negatif taban, negatif tabanlar]
   home: G4/09-integration-stokes/01-stk-orientation
   prerequisites: [vector-space, basis, determinant]
 - id: orientation-of-manifold
   term:
     en: orientation of a manifold
     vi: định hướng của đa tạp
+    tr: manifoldun yönlendirmesi
   forms:
     en: [orientations of manifolds, oriented manifold, oriented manifolds, pointwise orientation]
     vi: [đa tạp có định hướng, định hướng từng điểm]
+    tr: [manifoldların yönlendirmeleri, yönlendirilmiş manifold, yönlendirilmiş manifoldlar, noktasal yönlendirme]
   home: G4/09-integration-stokes/01-stk-orientation
   prerequisites: [vector-space-orientation, smooth-manifold, tangent-space-manifold]
 - id: orientable-manifold
   term:
     en: orientable manifold
     vi: đa tạp định hướng được
+    tr: yönlendirilebilir manifold
   forms:
     en: [orientable, orientable manifolds, nonorientable, not orientable, orientability]
     vi: [định hướng được, không định hướng được, các đa tạp định hướng được]
+    tr: [yönlendirilebilir, yönlendirilebilir manifoldlar, yönlendirilemez, yönlendirilebilirlik]
   home: G4/09-integration-stokes/01-stk-orientation
   prerequisites: [orientation-of-manifold]
 - id: oriented-atlas
   term:
     en: oriented atlas
     vi: tập bản đồ định hướng
+    tr: yönlendirilmiş atlas
   forms:
     en: [oriented atlases]
     vi: [các tập bản đồ định hướng]
+    tr: [yönlendirilmiş atlaslar]
   home: G4/09-integration-stokes/01-stk-orientation
   prerequisites: [smooth-atlas, jacobian-determinant, orientation-of-manifold]
 - id: volume-form
   term:
     en: volume form
     vi: dạng thể tích
+    tr: hacim formu
   forms:
     en: [volume forms]
     vi: [các dạng thể tích]
+    tr: [hacim formları]
   home: G4/09-integration-stokes/02-stk-volume-forms
   prerequisites: [differential-form-on-manifold, orientable-manifold]
 - id: orientation-preserving
   term:
     en: orientation preserving
     vi: bảo toàn định hướng
+    tr: yön koruyan
   forms:
     en: [orientation-preserving, orientation reversing, orientation-reversing]
     vi: [đảo định hướng]
+    tr: [yönü koruyan, yön değiştiren]
   home: G4/09-integration-stokes/02-stk-volume-forms
   prerequisites: [orientation-of-manifold, local-diffeomorphism]
 - id: orientation-double-cover
   term:
     en: orientation double cover
     vi: phủ kép định hướng
+    tr: yönlendirme çift örtüsü
   forms:
     en: [orientation double covers, orientation covering]
     vi: [các phủ kép định hướng]
+    tr: [yönlendirme çift örtüleri, yönlendirme örtüsü]
   home: G4/09-integration-stokes/02-stk-volume-forms
   prerequisites: [orientation-of-manifold, local-diffeomorphism]
 - id: boundary-orientation
   term:
     en: boundary orientation
     vi: định hướng biên
+    tr: sınır yönlendirmesi
   forms:
     en: [boundary orientations]
     vi: [các định hướng biên]
+    tr: [sınır yönlendirmeleri]
   home: G4/09-integration-stokes/02-stk-volume-forms
   prerequisites: [orientation-of-manifold, manifold-with-boundary, boundary-of-manifold]
 - id: jordan-brouwer-separation
   term:
     en: Jordan-Brouwer separation theorem
     vi: định lý tách Jordan-Brouwer
+    tr: Jordan-Brouwer ayırma teoremi
   forms:
     en: [Jordan-Brouwer theorem]
     vi: [định lý Jordan-Brouwer]
+    tr: [Jordan-Brouwer teoremi]
   home: G4/09-integration-stokes/03-stk-hypersurfaces
   prerequisites: [jordan-curve-theorem, mod-2-degree, embedded-submanifold]
 - id: integral-of-form
   term:
     en: integral of a differential form
     vi: tích phân của dạng vi phân
+    tr: diferansiyel formun integrali
   forms:
     en: [integral of a form, integrals of forms, integrals of differential forms, integration of forms]
     vi: [tích phân của dạng, tích phân các dạng vi phân]
+    tr: [formun integrali, formların integralleri, diferansiyel formların integralleri, formların integrasyonu]
   home: G4/09-integration-stokes/04-stk-integration
   prerequisites: [differential-form-on-manifold, orientation-of-manifold, partition-of-unity, multiple-integral]
 - id: stokes-theorem-manifolds
   term:
     en: Stokes's theorem for manifolds
     vi: định lý Stokes trên đa tạp
+    tr: manifoldlar için Stokes teoremi
   forms:
     en: [general Stokes theorem, Stokes's theorem on manifolds]
     vi: [định lý Stokes tổng quát]
+    tr: [genel Stokes teoremi, manifoldlarda Stokes teoremi]
   home: G4/09-integration-stokes/05-stk-stokes
   prerequisites: [integral-of-form, exterior-derivative-on-manifold, boundary-orientation, stokes-theorem]
 - id: riemannian-volume-form
   term:
     en: Riemannian volume form
     vi: dạng thể tích Riemann
+    tr: Riemann hacim formu
   forms:
     en: [Riemannian volume forms, Riemannian volume]
     vi: [thể tích Riemann]
+    tr: [Riemann hacim formları, Riemann hacmi]
   home: G4/09-integration-stokes/07-stk-riemannian
   prerequisites: [riemannian-metric, volume-form]
 - id: riemannian-divergence
   term:
     en: divergence on a Riemannian manifold
     vi: độ phân kỳ trên đa tạp Riemann
+    tr: Riemann manifoldu üzerinde diverjans
   forms:
     en: [Riemannian divergence]
     vi: [độ phân kỳ Riemann]
+    tr: [Riemann diverjansı]
   home: G4/09-integration-stokes/07-stk-riemannian
   prerequisites: [riemannian-volume-form, lie-derivative, divergence]
 - id: laplace-beltrami
   term:
     en: Laplace-Beltrami operator
     vi: toán tử Laplace-Beltrami
+    tr: Laplace-Beltrami operatörü
   forms:
     en: [Laplace-Beltrami operators, Laplacian on a manifold]
     vi: [các toán tử Laplace-Beltrami]
+    tr: [Laplace-Beltrami operatörleri, manifold üzerinde Laplace operatörü]
   home: G4/09-integration-stokes/07-stk-riemannian
   prerequisites: [riemannian-divergence, riemannian-gradient, laplacian]

@@ -83,13 +83,13 @@ Kare karolarla döşenmiş 120 cm'ye 180 cm'lik bir zemin. (a) Kenarı 20 cm ola
 :::
 
 ::: example ex:ivp-tiles (Bir zemindeki karolar)
-@fig:ivp-tiles içindeki zeminin alanı $120 \times 180 = 21{,}600$ santimetrekaredir.
+@fig:ivp-tiles içindeki zeminin alanı $120 \times 180 = 21\,600$ santimetrekaredir.
 
-- 20 cm'lik bir karonun alanı $20 \times 20 = 400$ santimetrekaredir ve $21{,}600 \div 400 = 54$ karo gerekir.
-- 30 cm'lik bir karonun alanı 900 santimetrekaredir ve $21{,}600 \div 900 = 24$ karo gerekir.
-- 60 cm'lik bir karonun alanı 3600 santimetrekaredir ve $21{,}600 \div 3600 = 6$ karo gerekir.
+- 20 cm'lik bir karonun alanı $20 \times 20 = 400$ santimetrekaredir ve $21\,600 \div 400 = 54$ karo gerekir.
+- 30 cm'lik bir karonun alanı 900 santimetrekaredir ve $21\,600 \div 900 = 24$ karo gerekir.
+- 60 cm'lik bir karonun alanı 3600 santimetrekaredir ve $21\,600 \div 3600 = 6$ karo gerekir.
 
-Bir karonun alanı ile karo sayısı ters orantılıdır: $400 \times 54$, $900 \times 24$ ve $3600 \times 6$ çarpımlarının hepsi $21{,}600$'dür.
+Bir karonun alanı ile karo sayısı ters orantılıdır: $400 \times 54$, $900 \times 24$ ve $3600 \times 6$ çarpımlarının hepsi $21\,600$'dür.
 :::
 
 Alan yerine karonun kenarına bakın. 30 cm'den 60 cm'ye geçerken kenar iki katına çıkar, ama karo sayısı 24'ten 6'ya düşer: 2'ye değil, 4'e bölünür. Demek ki karonun kenarı ile karo sayısı ters orantılı değildir. Karo sayısıyla ters orantılı olan nicelik, karonun alanıdır. Varsayım, karoların boşluksuz oturması ve hiçbir karonun kesilmemesidir.

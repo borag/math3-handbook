@@ -46,7 +46,7 @@ Adım 3. Oranı sorudaki sırayla yazın. Unun tereyağına oranı $1200 : 300$'
 Adım 4. Cevabı sözcüklerle yazın. Her 300 g tereyağına karşılık 1200 g un vardır, yani un tereyağının 4 katıdır.
 :::
 
-Bazı oranlar farklı türden nicelikleri karşılaştırır: her 2 yumurtaya karşılık 3 su bardağı un ya da haritada 1 cm'ye karşılık yerde 500 m gibi. Su bardağını ve yumurtayı tek bir birimle yazamazsınız. O zaman birimleri sözcüklerle korursunuz: “her 2 yumurtaya 3 su bardağı un”. Bölüm 3 bu türden bir orana birimli oran der. Harita farklıdır: iki nicelik de uzunluktur, bu yüzden 500 m'yi 50000 cm'ye çevirip ölçeği $1 : 50{,}000$ diye yazabilirsiniz. Bölüm 10 ölçekler hakkındadır.
+Bazı oranlar farklı türden nicelikleri karşılaştırır: her 2 yumurtaya karşılık 3 su bardağı un ya da haritada 1 cm'ye karşılık yerde 500 m gibi. Su bardağını ve yumurtayı tek bir birimle yazamazsınız. O zaman birimleri sözcüklerle korursunuz: “her 2 yumurtaya 3 su bardağı un”. Bölüm 3 bu türden bir orana birimli oran der. Harita farklıdır: iki nicelik de uzunluktur, bu yüzden 500 m'yi 50 000 cm'ye çevirip ölçeği $1 : 50\,000$ diye yazabilirsiniz. Bölüm 10 ölçekler hakkındadır.
 
 ::: pitfall pit:rat-mixed-units (Bir oranda iki birim)
 Leo okula 800 m, spor sahasına 3 km yürüyor. İki yürüyüşün oranını $800 : 3$ diye yazıyor. Bu, okula yürüyüşün çok daha uzun olduğunu söyler ve yanlıştır. Metre cinsinden ikinci yürüyüş $3 \times 1000 = 3000$ m'dir ve oran $800 : 3000$'dir. İki uzunluğun, iki kütlenin ya da iki sürenin oranını yazmadan önce iki sayının aynı birimde olduğunu kontrol edin.

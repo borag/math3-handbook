@@ -21,7 +21,7 @@ reviewed_by: "Bora Gonul"
 ::: answer chk:fra-decimal
 1. 10 ile çarpın: $6x - 2 = 10$, buradan $x = 2$. Kontrol: $1.2 - 0.2 = 1$.
 2. $0.4x = 26$, buradan $4x = 260$ ve $x = 65$.
-3. $1.25x = 750$, buradan $125x = 75000$ ve $x = 600$. Kontrol: 600'ün $\%25$'i 150'dir ve $600 + 150 = 750$.
+3. $1.25x = 750$, buradan $125x = 75\,000$ ve $x = 600$. Kontrol: 600'ün $\%25$'i 150'dir ve $600 + 150 = 750$.
 :::
 
 ::: answer chk:fra-prop

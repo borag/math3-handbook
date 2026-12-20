@@ -54,9 +54,9 @@ Ters yön de aynı biçimde işler. 45 dakikayı saat olarak yazmak için çarpa
 
 Bir [[speed|hızın]] iki birimi vardır: biri uzaklık için, biri zaman için. 36 km/sa hızla giden bir araba her saatte 36 km yol alır. Peki her saniyede kaç metre gider? Birimleri birer birer değiştirin.
 
-- 36 km, $36 \times 1000 = 36{,}000$ m eder.
-- 1 saat, $60 \times 60 = 3600$ s eder.
-- Böylece araba 3600 s'de $36{,}000$ m gider. Bu, her saniyede $36{,}000 \div 3600 = 10$ m eder.
+- 36 km, $36 \times 1000 = 36\,000$ m eder.
+- 1 saat, $60 \times 60 = 3600$ saniye eder.
+- Böylece araba 3600 saniyede $36\,000$ m gider. Bu, her saniyede $36\,000 \div 3600 = 10$ m eder.
 
 Demek ki 36 km/sa, 10 m/s eder. @fig:dnl-speed iki birimin daha fazla çiftini gösteriyor.
 
@@ -67,9 +67,9 @@ Demek ki 36 km/sa, 10 m/s eder. @fig:dnl-speed iki birimin daha fazla çiftini g
 Adımlar 18 km/sa'in 5 m/s olduğunu gösterir. km/sa cinsinden her hız, m/s cinsinden değerinin $18 \div 5 = 3.6$ katıdır. Yani m/s'den km/sa'e dönüşüm çarpanı 3.6'dır ve km/saatten m/s'ye dönüşüm çarpanı $\tfrac{1}{3.6}$'dır.
 
 ::: example ex:dnl-sprinter (Bir sprinter)
-Bir sprinter 100 m'yi 10 s'de koşuyor. Hızı km/sa cinsinden kaçtır?
+Bir sprinter 100 m'yi 10 saniyede koşuyor. Hızı km/sa cinsinden kaçtır?
 
-Hızı $100 \div 10 = 10$ m/s'dir. m/s'den km/sa'e dönüşüm çarpanı 3.6 olduğu için hızı $10 \times 3.6 = 36$ km/sa olur. Birimlerle kontrol edin: 1 saatte $10 \times 3600 = 36{,}000$ m, yani 36 km koşardı.
+Hızı $100 \div 10 = 10$ m/s'dir. m/s'den km/sa'e dönüşüm çarpanı 3.6 olduğu için hızı $10 \times 3.6 = 36$ km/sa olur. Birimlerle kontrol edin: 1 saatte $10 \times 3600 = 36\,000$ m, yani 36 km koşardı.
 :::
 
 ::: example ex:dnl-fabric (Her metre için bir fiyat)

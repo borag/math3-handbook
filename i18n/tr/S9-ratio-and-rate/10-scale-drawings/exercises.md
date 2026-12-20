@@ -24,7 +24,7 @@ Bir çizimin ölçeği $1 : 20$'dir. Gerçek uzunlukları 1 m, 60 cm ve 2.4 m ol
 :::
 
 ::: exercise exr:scl-map-distance {level=1}
-Bir haritanın ölçeği $1 : 50{,}000$'dir. Haritadaki 1 cm, yerde kaç metredir? Haritadaki 2 cm, 5.5 cm ve 12 cm uzunluklarının gerçek uzaklıklarını kilometre cinsinden bulun.
+Bir haritanın ölçeği $1 : 50\,000$'dir. Haritadaki 1 cm, yerde kaç metredir? Haritadaki 2 cm, 5.5 cm ve 12 cm uzunluklarının gerçek uzaklıklarını kilometre cinsinden bulun.
 :::
 
 ::: exercise exr:scl-find-scale {level=1}
@@ -51,11 +51,11 @@ Bir salon 30 m uzunluğunda ve 18 m genişliğindedir. Planı için sayfada ayr�
 :::
 
 ::: exercise exr:scl-walk-time {level=2}
-$1 : 25{,}000$ ölçekli bir haritada bir patika 14 cm uzunluğundadır. Gerçek patika kaç kilometredir? Leo 5 km/sa hızla yürüyor. Yürüyüş kaç dakika sürer?
+$1 : 25\,000$ ölçekli bir haritada bir patika 14 cm uzunluğundadır. Gerçek patika kaç kilometredir? Leo 5 km/sa hızla yürüyor. Yürüyüş kaç dakika sürer?
 :::
 
 ::: exercise exr:scl-two-maps {level=2}
-Bir yol $1 : 50{,}000$ ölçekli bir haritada 6 cm uzunluğundadır. $1 : 25{,}000$ ölçekli bir haritada ve $1 : 100{,}000$ ölçekli bir haritada uzunluğu ne kadardır? Hangi harita daha çok ayrıntı gösterir?
+Bir yol $1 : 50\,000$ ölçekli bir haritada 6 cm uzunluğundadır. $1 : 25\,000$ ölçekli bir haritada ve $1 : 100\,000$ ölçekli bir haritada uzunluğu ne kadardır? Hangi harita daha çok ayrıntı gösterir?
 :::
 
 ::: exercise exr:scl-factor-find {level=2}
@@ -83,11 +83,11 @@ Kenarı 2 cm olan bir tahta küpün kütlesi 6 g'dır ve onu 0.5 mL boya kaplar.
 :::
 
 ::: exercise exr:scl-copy-scale {level=3}
-Bir planın ölçeği $1 : n$'dir ve ölçek çarpanı $c$ ile kopyalanıyor. Kopyanın ölçeğinin $c : n$, yani $1 : \tfrac{n}{c}$ olduğunu gösterin. Kuralınızı, iki katı boyutta kopyalanan $1 : 25{,}000$ ölçekli bir haritayla kontrol edin.
+Bir planın ölçeği $1 : n$'dir ve ölçek çarpanı $c$ ile kopyalanıyor. Kopyanın ölçeğinin $c : n$, yani $1 : \tfrac{n}{c}$ olduğunu gösterin. Kuralınızı, iki katı boyutta kopyalanan $1 : 25\,000$ ölçekli bir haritayla kontrol edin.
 :::
 
 ::: exercise exr:scl-park-area {level=3}
-$1 : 10{,}000$ ölçekli bir haritada bir park 6 cm² alan kaplıyor. Yerde kaç metrekare alan kaplar? Başka bir haritada 1 km² büyüklüğündeki kare bir tarla 4 cm² alan kaplıyor. O haritanın ölçeği nedir?
+$1 : 10\,000$ ölçekli bir haritada bir park 6 cm² alan kaplıyor. Yerde kaç metrekare alan kaplar? Başka bir haritada 1 km² büyüklüğündeki kare bir tarla 4 cm² alan kaplıyor. O haritanın ölçeği nedir?
 :::
 
 ::: exercise exr:scl-yard {level=3}

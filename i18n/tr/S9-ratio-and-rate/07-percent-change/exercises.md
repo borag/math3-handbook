@@ -75,7 +75,7 @@ Leo ayda 2000 kazanıyor. Maaşı bu yıl %3, gelecek yıl %5 artıyor. Her art�
 :::
 
 ::: exercise exr:pch-town {level=2}
-Bir kasabada $12500$ kişi vardı. Nüfusu %4 azaldı. Sonra yeniden $12500$'e çıktı. Azalıştan sonraki nüfusu bulun. Nüfus yüzde kaç artarak eski değerine döndü? Cevabı iki ondalık basamakla verin.
+Bir kasabada $12\,500$ kişi vardı. Nüfusu %4 azaldı. Sonra yeniden $12\,500$'e çıktı. Azalıştan sonraki nüfusu bulun. Nüfus yüzde kaç artarak eski değerine döndü? Cevabı iki ondalık basamakla verin.
 :::
 
 ::: exercise exr:pch-shops {level=2}
@@ -115,7 +115,7 @@ Bir dikdörtgenin uzunluğu %20 artıyor, genişliği %10 azalıyor. Alanı yüz
 :::
 
 ::: exercise exr:pch-three-years {level=3}
-$10000$ kişilik bir kasaba üç yıl boyunca her yıl %10 büyüyor. Her yıldan sonraki nüfusu bulun. Üç yıl boyunca değişim %30 müdür? Doğru yüzdeyi bulun.
+$10\,000$ kişilik bir kasaba üç yıl boyunca her yıl %10 büyüyor. Her yıldan sonraki nüfusu bulun. Üç yıl boyunca değişim %30 müdür? Doğru yüzdeyi bulun.
 :::
 
 ::: exercise exr:pch-find-p {level=3}

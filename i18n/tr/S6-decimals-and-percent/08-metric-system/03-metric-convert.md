@@ -49,11 +49,11 @@ Bir vida 35 mm uzunluğundadır. Santimetre cinsinden bu $35 \div 10 = 3.5$ cm'd
 Cevabı yazmadan önce tek bir soru sorun: “Yeni birim daha büyük mü, daha küçük mü?” Daha küçükse ondan daha çok gerekir, yani sayı büyümelidir. Daha büyükse ondan daha az gerekir, yani sayı küçülmelidir.
 
 ::: pitfall pit:metric-wrong-way (Çarpmak mı, bölmek mi?)
-Kim 250 cm'yi metreye çeviriyor ve 25000 m yazıyor. Bu 25 km'dir, uzun bir yolun uzunluğudur. 250 cm'lik bir kurdele o kadar uzun değildir. Kim çarptı, ama metre santimetreden büyüktür, bu yüzden bölmesi gerekir: $250 \div 100 = 2.5$ m. Bir tahmin bu hatayı bulur: 250 cm, 2 m'den biraz fazladır.
+Kim 250 cm'yi metreye çeviriyor ve 25 000 m yazıyor. Bu 25 km'dir, uzun bir yolun uzunluğudur. 250 cm'lik bir kurdele o kadar uzun değildir. Kim çarptı, ama metre santimetreden büyüktür, bu yüzden bölmesi gerekir: $250 \div 100 = 2.5$ m. Bir tahmin bu hatayı bulur: 250 cm, 2 m'den biraz fazladır.
 :::
 
 ::: pitfall pit:metric-two-steps (İki basamak aşağı)
-Kilometreyi santimetreye çevirmek için iki basamak aşağı inin: önce 1000 ile, sonra 100 ile çarpın. Böylece 0.3 km, 300 m'dir ve bu $300 \times 100 = 30000$ cm eder. Yalnızca 100 ile çarpmayın.
+Kilometreyi santimetreye çevirmek için iki basamak aşağı inin: önce 1000 ile, sonra 100 ile çarpın. Böylece 0.3 km, 300 m'dir ve bu $300 \times 100 = 30\,000$ cm eder. Yalnızca 100 ile çarpmayın.
 :::
 
 ::: check chk:metric-convert

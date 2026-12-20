@@ -14,10 +14,10 @@ Birçok banka faizi başka bir biçimde öder. Her yılın sonunda faizi anapara
 
 ## Yıl yıl
 
-Mai yıllık %10 bileşik faizle $10{,}000$ biriktiriyor. İlk yıl faiz $10{,}000$'in %10'u, yani 1000 olur ve Mai'nin $11{,}000$'ı olur. İkinci yıl faiz $11{,}000$'ın %10'u, yani 1100 olur ve Mai'nin $12{,}100$'ü olur. Üçüncü yıl faiz $12{,}100$'ün %10'u, yani 1210 olur ve Mai'nin $13{,}310$'u olur. @fig:sint-compound içindeki resim bunu basit faizle karşılaştırıyor.
+Mai yıllık %10 bileşik faizle $10\,000$ biriktiriyor. İlk yıl faiz $10\,000$'in %10'u, yani 1000 olur ve Mai'nin $11\,000$'ı olur. İkinci yıl faiz $11\,000$'ın %10'u, yani 1100 olur ve Mai'nin $12\,100$'ü olur. Üçüncü yıl faiz $12\,100$'ün %10'u, yani 1210 olur ve Mai'nin $13\,310$'u olur. @fig:sint-compound içindeki resim bunu basit faizle karşılaştırıyor.
 
 ::: figure fig:sint-compound {fig=s9-sint-compound width=1}
-Yıllık %10 ile 3 yıl boyunca $10{,}000$. Basit faiz (S) her yıl 1000 ekler. Bileşik faiz (C) anapara üzerinden aynı 1000'i, ayrıca o ana kadarki faizin %10'unu ekler: 2. yılda 100, 3. yılda 210. Koyu blok, faizin faizidir.
+Yıllık %10 ile 3 yıl boyunca $10\,000$. Basit faiz (S) her yıl 1000 ekler. Bileşik faiz (C) anapara üzerinden aynı 1000'i, ayrıca o ana kadarki faizin %10'unu ekler: 2. yılda 100, 3. yılda 210. Koyu blok, faizin faizidir.
 :::
 
 Tutar her yıl %10 artar. Yani her yıl, değişim çarpanı 1.1 olan bir [[percent-increase|yüzde artıştır]] (@prop:pch-increase) ve yıllar art arda gelen değişimlerdir (@prop:pch-row).
@@ -32,7 +32,7 @@ bu da kısaca $P \times m^t$ diye yazılır.
 Tutar her yıl kendisinin $\%r$'si kadar artar. @prop:pch-increase uyarınca yıl sonundaki tutar, yıl başındaki tutarın $m$ katıdır. Bu yüzden 1 yıl sonra tutar $P \times m$, 2 yıl sonra $P \times m \times m$ olur ve sonraki her yıl bir $m$ çarpanı daha ekler. $t$ yıl sonra $t$ çarpan vardır.
 :::
 
-Mai için: $10{,}000 \times 1.1 \times 1.1 \times 1.1 = 10{,}000 \times 1.331 = 13{,}310$. Bileşik faiz $13{,}310 - 10{,}000 = 3310$ olur. Basit faizle $3 \times 1000 = 3000$ olurdu.
+Mai için: $10\,000 \times 1.1 \times 1.1 \times 1.1 = 10\,000 \times 1.331 = 13\,310$. Bileşik faiz $13\,310 - 10\,000 = 3310$ olur. Basit faizle $3 \times 1000 = 3000$ olurdu.
 
 ::: example ex:sint-compound-small (%5 ile üç yıl)
 Leo yıllık %5 ile 3 yıl boyunca 8000 biriktiriyor. Bileşik faizi basit faizle karşılaştırın.
@@ -56,7 +56,7 @@ Bir $P$ anaparası 2 yıl boyunca yıllık $\%r$ kazanıyor. O zaman bileşik fa
 $s = \tfrac{r}{100}$ olsun. @prop:sint-compound uyarınca bileşik tutar $P \times (1 + s) \times (1 + s)$ olur. Dağılma özelliğine göre $(1 + s) \times (1 + s) = 1 + s + s + s \times s = 1 + 2 \times s + s^2$ olur. @prop:sint-formula uyarınca basit faizli tutar $P \times (1 + 2 \times s)$ olur. Fark $P \times s^2$ olur.
 :::
 
-Mai için $P \times s^2 = 10{,}000 \times 0.1 \times 0.1 = 100$ olur: @fig:sint-compound içindeki resimde 2. yılın koyu bloğu. Yıllar arttıkça fark daha hızlı büyür. @fig:sint-compare içindeki resim, yıllık %10 ile 10 yıl boyunca 1000'i gösteriyor.
+Mai için $P \times s^2 = 10\,000 \times 0.1 \times 0.1 = 100$ olur: @fig:sint-compound içindeki resimde 2. yılın koyu bloğu. Yıllar arttıkça fark daha hızlı büyür. @fig:sint-compare içindeki resim, yıllık %10 ile 10 yıl boyunca 1000'i gösteriyor.
 
 ::: figure fig:sint-compare {fig=s9-sint-compare width=1}
 Yıllık %10 ile 10 yıl boyunca 1000. Basit faizde noktalar 1000'den 2000'e giden bir doğru üzerinde durur. Bileşik faizde her nokta bir öncekinin 1.1 katıdır, bu yüzden noktalar yukarı doğru kıvrılır. 10 yıl sonra tutar yaklaşık 2594 olur.

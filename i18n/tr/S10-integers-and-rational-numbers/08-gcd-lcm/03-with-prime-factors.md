@@ -37,7 +37,7 @@ Bir asal sayıya bakalım. Bu asalın $a$'daki üssü $i$, $b$'deki üssü $j$ o
 
 ::: example ex:gcl-exponents (Üsleri kullanma)
 1. $12 = 2^2 \times 3$ ve $18 = 2 \times 3^2$. O hâlde $\gcd(12, 18) = 2 \times 3 = 6$ ve $\operatorname{lcm}(12, 18) = 2^2 \times 3^2 = 36$. Kontrol: $6 \times 36 = 216 = 12 \times 18$.
-2. $\gcd(360, 84) = 12$ ve $\operatorname{lcm}(360, 84) = 2520$. Kontrol: $12 \times 2520 = 30{,}240 = 360 \times 84$.
+2. $\gcd(360, 84) = 12$ ve $\operatorname{lcm}(360, 84) = 2520$. Kontrol: $12 \times 2520 = 30\,240 = 360 \times 84$.
 3. $45 = 3^2 \times 5$ ve $28 = 2^2 \times 7$ sayılarının ortak asalı yoktur, bu yüzden $\gcd(45, 28) = 1$ ve $\operatorname{lcm}(45, 28) = 45 \times 28 = 1260$.
 :::
 
@@ -58,7 +58,7 @@ Adım 3. EBOB için küçük üsleri alın: $2^2 \times 3 = 12$.
 
 Adım 4. EKOK için büyük üsleri alın: $2^3 \times 3^2 \times 5 \times 7 = 2520$.
 
-Adım 5. @prop:gcl-product ile kontrol edin: $12 \times 2520 = 30{,}240$ ve $120 \times 252 = 30{,}240$.
+Adım 5. @prop:gcl-product ile kontrol edin: $12 \times 2520 = 30\,240$ ve $120 \times 252 = 30\,240$.
 :::
 
 ::: pitfall pit:gcl-missing-prime (EKOK'ta bir asalı atlamayın)

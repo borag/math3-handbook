@@ -12,7 +12,7 @@ Bir yıllık faizi bulun.
 1. Yıllık %5 faizle 600
 2. Yıllık %3 faizle 2400
 3. Yıllık %4 faizle 750
-4. Yıllık %1.5 faizle $10{,}000$
+4. Yıllık %1.5 faizle $10\,000$
 :::
 
 ::: exercise exr:sint-formula {level=1}
@@ -45,7 +45,7 @@ Mai yıllık %10 basit faizle 2 yıl için 1500 borç alıyor. Toplam olarak ne 
 :::
 
 ::: exercise exr:sint-error {level=1}
-Leo şöyle yazıyor: “Yıllık %3 faizle 4 yıl için 2000'in basit faizi $2000 \times 3 \times 4 = 24{,}000$ eder.” Hatası nedir? Doğru faizi bulun.
+Leo şöyle yazıyor: “Yıllık %3 faizle 4 yıl için 2000'in basit faizi $2000 \times 3 \times 4 = 24\,000$ eder.” Hatası nedir? Doğru faizi bulun.
 :::
 
 ::: exercise exr:sint-find-rate {level=2}
@@ -94,7 +94,7 @@ Yıllık %6 faizle 5000'in 2 yıl sonraki tutarını bileşik faizle ve basit fa
 :::
 
 ::: exercise exr:sint-three-years {level=3}
-$s = \tfrac{r}{100}$ olsun. Bir $P$ anaparası için 3 yıl sonra bileşik faizin basit faizden $P \times (3 \times s^2 + s^3)$ kadar fazla olduğunu gösterin. Kuralınızı yıllık %10 faizle $10{,}000$ için @fig:sint-compound içindeki resmi kullanarak kontrol edin.
+$s = \tfrac{r}{100}$ olsun. Bir $P$ anaparası için 3 yıl sonra bileşik faizin basit faizden $P \times (3 \times s^2 + s^3)$ kadar fazla olduğunu gösterin. Kuralınızı yıllık %10 faizle $10\,000$ için @fig:sint-compound içindeki resmi kullanarak kontrol edin.
 :::
 
 ::: exercise exr:sint-two-savers {level=3}

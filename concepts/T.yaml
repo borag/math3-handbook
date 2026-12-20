@@ -952,96 +952,120 @@
   term:
     en: projective plane over a field
     vi: mặt phẳng xạ ảnh trên một trường
+    tr: cisim üzerinde projektif düzlem
   forms:
     en: [projective planes over a field]
+    tr: [cisim üzerinde projektif düzlemler]
   home: T4/01-plane-cubics/02-cubc-projective
   prerequisites: [field, vector-space, homogeneous-coordinates]
 - id: homogeneous-polynomial
   term:
     en: homogeneous polynomial
     vi: đa thức thuần nhất
+    tr: homojen polinom
   forms:
     en: [homogeneous polynomials]
+    tr: [homojen polinomlar]
   home: T4/01-plane-cubics/02-cubc-projective
   prerequisites: [multivariate-polynomial-ring]
 - id: projective-plane-curve
   term:
     en: projective plane curve
     vi: đường cong phẳng xạ ảnh
+    tr: projektif düzlem eğrisi
   forms:
     en: [projective plane curves]
+    tr: [projektif düzlem eğrileri]
   home: T4/01-plane-cubics/02-cubc-projective
   prerequisites: [projective-plane-field, homogeneous-polynomial]
 - id: plane-cubic
   term:
     en: plane cubic
     vi: đường bậc ba phẳng
+    tr: düzlem kübiği
   forms:
     en: [plane cubics, cubic curve, cubic curves]
+    tr: [düzlem kübikleri, kübik eğri, kübik eğriler]
   home: T4/01-plane-cubics/02-cubc-projective
   prerequisites: [projective-plane-curve]
 - id: intersection-multiplicity
   term:
     en: intersection multiplicity
     vi: bội giao
+    tr: kesişim katlılığı
   forms:
     en: [intersection multiplicities]
+    tr: [kesişim katlılıkları]
   home: T4/01-plane-cubics/03-cubc-intersection
   prerequisites: [projective-plane-curve, multiple-root]
 - id: flex-point
   term:
     en: flex
     vi: điểm uốn của đường cong
+    tr: büküm
   forms:
     en: [flexes, flex point, flex points]
+    tr: [bükümler, büküm noktası, büküm noktaları]
   home: T4/01-plane-cubics/03-cubc-intersection
   prerequisites: [intersection-multiplicity, tangent-line]
 - id: bezout-theorem-curves
   term:
     en: Bézout's theorem for curves
     vi: định lý Bézout cho đường cong
+    tr: eğriler için Bézout teoremi
   forms:
     en: [Bézout's theorem]
+    tr: [Bézout teoremi]
   home: T4/01-plane-cubics/03-cubc-intersection
   prerequisites: [intersection-multiplicity, algebraically-closed-field]
 - id: singular-point-curve
   term:
     en: singular point of a curve
     vi: điểm kỳ dị của đường cong
+    tr: eğrinin tekil noktası
   forms:
     en: [singular point, singular points, singular points of a curve]
+    tr: [tekil nokta, tekil noktalar, eğrinin tekil noktaları]
   home: T4/01-plane-cubics/04-cubc-singular
   prerequisites: [projective-plane-curve, formal-derivative]
 - id: nonsingular-curve
   term:
     en: nonsingular curve
     vi: đường cong không kỳ dị
+    tr: tekil olmayan eğri
   forms:
     en: [nonsingular curves, smooth curve, smooth curves]
+    tr: [tekil olmayan eğriler, pürüzsüz eğri, pürüzsüz eğriler]
   home: T4/01-plane-cubics/04-cubc-singular
   prerequisites: [singular-point-curve, algebraically-closed-field]
 - id: node-of-cubic
   term:
     en: node of a cubic
     vi: điểm nút của đường bậc ba
+    tr: kübiğin düğümü
   forms:
     en: [node, nodes]
+    tr: [düğüm, düğümler]
   home: T4/01-plane-cubics/04-cubc-singular
   prerequisites: [singular-point-curve, plane-cubic]
 - id: cusp-of-cubic
   term:
     en: cusp of a cubic
     vi: điểm lùi của đường bậc ba
+    tr: kübiğin sivri noktası
   forms:
     en: [cusp, cusps]
+    tr: [sivri nokta, sivri noktalar]
   home: T4/01-plane-cubics/04-cubc-singular
   prerequisites: [singular-point-curve, plane-cubic]
 - id: chord-tangent-rule
   term:
     en: chord-and-tangent rule
     vi: quy tắc dây cung và tiếp tuyến
+    tr: kiriş-teğet kuralı
   forms:
     en: [chord and tangent rule, chord-tangent rule]
+    tr: [kiriş ve teğet kuralı, kiriş-teğet kuralı]
   home: T4/01-plane-cubics/05-cubc-chord-tangent
   prerequisites: [plane-cubic, nonsingular-curve, rational-point]
 # T4 Elliptic Curves, Chapter 2
@@ -1049,9 +1073,11 @@
   term:
     en: group law of an elliptic curve
     vi: luật nhóm của đường cong eliptic
+    tr: eliptik eğrinin grup işlemi
   forms:
     en: [group law, group laws, chord-and-tangent group law]
     vi: [luật nhóm]
+    tr: [grup işlemi, grup işlemleri, kiriş-teğet grup işlemi]
   home: T4/02-group-law/01-glaw-group
   prerequisites: [elliptic-curve, abelian-group, rational-point, tangent-line]
   mathlib: WeierstrassCurve.Affine.Point
@@ -1059,17 +1085,21 @@
   term:
     en: Cayley-Bacharach theorem
     vi: định lý Cayley-Bacharach
+    tr: Cayley-Bacharach teoremi
   forms:
     en: [theorem of Cayley and Bacharach]
+    tr: [Cayley ve Bacharach teoremi]
   home: T4/02-group-law/03-glaw-associativity
   prerequisites: [homogeneous-coordinates]
 - id: weierstrass-equation
   term:
     en: Weierstrass equation
     vi: phương trình Weierstrass
+    tr: Weierstrass denklemi
   forms:
     en: [Weierstrass equations, general Weierstrass equation, Weierstrass form]
     vi: [các phương trình Weierstrass]
+    tr: [Weierstrass denklemleri, genel Weierstrass denklemi, Weierstrass biçimi]
   home: T4/02-group-law/04-glaw-weierstrass
   prerequisites: [elliptic-curve, characteristic]
   mathlib: WeierstrassCurve
@@ -1077,8 +1107,10 @@
   term:
     en: discriminant of a Weierstrass equation
     vi: biệt thức của phương trình Weierstrass
+    tr: Weierstrass denkleminin diskriminantı
   forms:
     en: [discriminant of the Weierstrass equation, discriminants of Weierstrass equations]
+    tr: [Weierstrass denkleminin diskriminantı, Weierstrass denklemlerinin diskriminantları]
   home: T4/02-group-law/04-glaw-weierstrass
   prerequisites: [weierstrass-equation, polynomial-discriminant]
   mathlib: WeierstrassCurve.Δ
@@ -1086,8 +1118,10 @@
   term:
     en: elliptic curve over a field
     vi: đường cong eliptic trên một trường
+    tr: cisim üzerinde eliptik eğri
   forms:
     en: [elliptic curves over a field, elliptic curves over fields]
+    tr: [cisim üzerinde eliptik eğriler, cisimler üzerinde eliptik eğriler]
   home: T4/02-group-law/04-glaw-weierstrass
   prerequisites: [weierstrass-equation, discriminant-weierstrass, elliptic-curve]
   mathlib: WeierstrassCurve.IsElliptic
@@ -1095,8 +1129,10 @@
   term:
     en: admissible change of variables
     vi: phép đổi biến chấp nhận được
+    tr: izin verilebilir değişken dönüşümü
   forms:
     en: [admissible changes of variables, admissible change]
+    tr: [izin verilebilir değişken dönüşümleri, izin verilebilir dönüşüm]
   home: T4/02-group-law/05-glaw-j-invariant
   prerequisites: [weierstrass-equation]
   mathlib: WeierstrassCurve.VariableChange
@@ -1104,8 +1140,10 @@
   term:
     en: j-invariant of a Weierstrass equation
     vi: bất biến j của phương trình Weierstrass
+    tr: Weierstrass denkleminin j-değişmezi
   forms:
     en: [j-invariant of the Weierstrass equation, j-invariants of Weierstrass equations]
+    tr: [Weierstrass denkleminin j-değişmezi, Weierstrass denklemlerinin j-değişmezleri]
   home: T4/02-group-law/05-glaw-j-invariant
   prerequisites: [discriminant-weierstrass, j-invariant, admissible-change-of-variables]
   mathlib: WeierstrassCurve.j
@@ -1114,18 +1152,22 @@
   term:
     en: torsion point
     vi: điểm xoắn
+    tr: burulma noktası
   forms:
     en: [torsion points, point of finite order, points of finite order]
     vi: [các điểm xoắn, điểm có cấp hữu hạn]
+    tr: [burulma noktaları, sonlu mertebeli nokta, sonlu mertebeli noktalar]
   home: T4/03-torsion/01-tors-points
   prerequisites: [elliptic-curve-field, torsion-subgroup]
 - id: division-polynomial
   term:
     en: division polynomial
     vi: đa thức chia
+    tr: bölme polinomu
   forms:
     en: [division polynomials]
     vi: [các đa thức chia]
+    tr: [bölme polinomları]
   home: T4/03-torsion/02-tors-division
   prerequisites: [torsion-point, group-law-elliptic]
   mathlib: WeierstrassCurve.ψ
@@ -1133,45 +1175,55 @@
   term:
     en: Nagell-Lutz theorem
     vi: định lý Nagell-Lutz
+    tr: Nagell-Lutz teoremi
   forms:
     en: [theorem of Nagell and Lutz]
+    tr: [Nagell ve Lutz teoremi]
   home: T4/03-torsion/03-tors-nagell-lutz
   prerequisites: [torsion-point, discriminant-weierstrass]
 - id: reduction-of-curve
   term:
     en: reduction of a curve modulo p
     vi: rút gọn đường cong modulo p
+    tr: eğrinin mod p indirgemesi
   forms:
     en: [reduction of a curve modulo $p$, reduction of the curve modulo $p$, reduced curve]
     vi: [đường cong rút gọn]
+    tr: [eğrinin mod $p$ indirgemesi, indirgenmiş eğri]
   home: T4/03-torsion/05-tors-reduction
   prerequisites: [weierstrass-equation, finite-field, reduction-mod-p]
 - id: good-reduction
   term:
     en: good reduction
     vi: rút gọn tốt
+    tr: iyi indirgeme
   home: T4/03-torsion/05-tors-reduction
   prerequisites: [reduction-of-curve, discriminant-weierstrass]
 - id: bad-reduction
   term:
     en: bad reduction
     vi: rút gọn xấu
+    tr: kötü indirgeme
   home: T4/03-torsion/05-tors-reduction
   prerequisites: [good-reduction]
 - id: minimal-weierstrass-equation
   term:
     en: minimal Weierstrass equation
     vi: phương trình Weierstrass tối tiểu
+    tr: minimal Weierstrass denklemi
   forms:
     en: [minimal Weierstrass equations, minimal equation, minimal model]
     vi: [các phương trình Weierstrass tối tiểu]
+    tr: [minimal Weierstrass denklemleri, minimal denklem, minimal model]
   home: T4/03-torsion/05-tors-reduction
   prerequisites: [weierstrass-equation, discriminant-weierstrass, admissible-change-of-variables]
 - id: mazur-torsion-theorem
   term:
     en: Mazur's torsion theorem
     vi: định lý xoắn của Mazur
+    tr: Mazur burulma teoremi
   forms:
     en: [Mazur's theorem, theorem of Mazur]
+    tr: [Mazur teoremi]
   home: T4/03-torsion/06-tors-mazur
   prerequisites: [torsion-point, nagell-lutz-theorem]

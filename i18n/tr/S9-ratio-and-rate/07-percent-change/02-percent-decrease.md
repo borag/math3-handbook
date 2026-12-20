@@ -51,9 +51,9 @@ Değişim çarpanı $1 - 0.15 = 0.85$'tir. Ayakkabı $0.85 \times 60 = 51$, çan
 :::
 
 ::: example ex:pch-water (Yazın bir gölet)
-Bir gölette $12000$ L su var. Sıcak bir haftada gölet suyunun %8'ini kaybediyor. Geriye ne kadar su kalır?
+Bir gölette $12\,000$ L su var. Sıcak bir haftada gölet suyunun %8'ini kaybediyor. Geriye ne kadar su kalır?
 
-Değişim çarpanı $1 - 0.08 = 0.92$'dir. Kalan su $0.92 \times 12000 = 11040$ L'dir.
+Değişim çarpanı $1 - 0.08 = 0.92$'dir. Kalan su $0.92 \times 12\,000 = 11\,040$ L'dir.
 :::
 
 ::: pitfall pit:pch-subtract-percent (Yüzdeyi fiyattan çıkarmayın)

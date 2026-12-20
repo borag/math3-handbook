@@ -123,7 +123,7 @@ Her önerme yanlıştır. Nedenini açıklayın ve önermeyi düzeltin.
 ::: exercise exr:prm-endless {level=3}
 1. 2, 3, 5 ve 7 asal sayılarını çarpın ve 1 ekleyin. 2, 3, 5 ve 7'nin hiçbirinin sonucu bölmediğini gösterin.
 2. Birinin size bir asal sayı listesi verdiğini varsayın. Neden listede olmayan bir asal sayı olduğunu açıklayın.
-3. $2 \times 3 \times 5 \times 7 \times 11 \times 13 + 1$ sayısı $30{,}031 = 59 \times 509$'dur. Yani asal değildir. Bu, 2. bentteki gerekçenizi geçersiz kılar mı?
+3. $2 \times 3 \times 5 \times 7 \times 11 \times 13 + 1$ sayısı $30\,031 = 59 \times 509$'dur. Yani asal değildir. Bu, 2. bentteki gerekçenizi geçersiz kılar mı?
 :::
 
 ::: exercise exr:prm-twelve {level=3}

@@ -66,7 +66,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:gcl-primes
-$\gcd(a, b) = 2^2 \times 3 \times 5 = 60$ ve $\operatorname{lcm}(a, b) = 2^3 \times 3^3 \times 5^2 = 5400$. Kontrol: $a = 600$, $b = 540$ ve $60 \times 5400 = 324{,}000 = 600 \times 540$.
+$\gcd(a, b) = 2^2 \times 3 \times 5 = 60$ ve $\operatorname{lcm}(a, b) = 2^3 \times 3^3 \times 5^2 = 5400$. Kontrol: $a = 600$, $b = 540$ ve $60 \times 5400 = 324\,000 = 600 \times 540$.
 :::
 
 ::: solution exr:gcl-subtract
@@ -142,5 +142,5 @@ Hayır. 2, 4 ve 6 için $\gcd(2, 4, 6) = 2$ ve $\operatorname{lcm}(2, 4, 6) = 12
 :::
 
 ::: solution exr:gcl-big-lcm
-Öklid'in yöntemiyle, @ex:gcl-method-euclid içindeki gibi $\gcd(391, 493) = 17$. @prop:gcl-product gereğince, $\operatorname{lcm}(391, 493) = (391 \times 493) \div 17$. Sayıları küçük tutmak için önce bölün: $391 \div 17 = 23$, yani EKOK $23 \times 493 = 11{,}339$. Kontrol: $11{,}339 = 391 \times 29$ ve $493 = 17 \times 29$.
+Öklid'in yöntemiyle, @ex:gcl-method-euclid içindeki gibi $\gcd(391, 493) = 17$. @prop:gcl-product gereğince, $\operatorname{lcm}(391, 493) = (391 \times 493) \div 17$. Sayıları küçük tutmak için önce bölün: $391 \div 17 = 23$, yani EKOK $23 \times 493 = 11\,339$. Kontrol: $11\,339 = 391 \times 29$ ve $493 = 17 \times 29$.
 :::

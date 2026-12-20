@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:idv-no-division-by-zero
 1. $0 \div (-3) = 0$. Diğer ikisinin değeri yoktur.
 2. $(-4) \div 0$ bölümünü bulmak için $c \times 0 = -4$ olacak bir $c$ sayısı gerekir. Ama her $c$ için $c \times 0 = 0$ olduğundan hiçbir sayı uymaz.
-3. $1 \div (-0.001) = -1{,}000$ ve $1 \div 0.001 = 1{,}000$.
+3. $1 \div (-0.001) = -1000$ ve $1 \div 0.001 = 1000$.
 4. Hayır. Bölen $7 + (-7) = 0$'dır ve $10 \div 0$ işleminin değeri yoktur.
 :::
 

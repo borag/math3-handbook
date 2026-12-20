@@ -105,7 +105,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:isb-sea
-1. $1{,}250 - (-35) = 1{,}285$. Yükseklikleri arasında 1,285 m var.
+1. $1250 - (-35) = 1285$. Yükseklikleri arasında 1285 m var.
 2. $-95 - (-240) = 145$. Denizaltı 145 m yükselir.
 3. $-3 - (-18) = 15$. Mağaranın yüksekliği 15 m'dir.
 :::

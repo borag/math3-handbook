@@ -28,7 +28,7 @@ reviewed_by: ""
 ::: answer chk:dnl-choose
 1. Şeritler, çünkü hikâye bir toplamı paylaştırıyor. 5 kutuda 30 şeker var, bu yüzden bir kutuda 6 şeker vardır. Çocuklar 6 ve 24 şeker alır.
 2. Çift sayı doğrusu, çünkü 150 km, 100 km ile 200 km çentikleri arasında kalır. Yarıya bölün: 3.5 L'nin üstünde 50 km. O zaman 150 km, $7 + 3.5 = 10.5$ L yakar.
-3. Oran tablosu, çünkü sayılar büyük. İki satırı da $60{,}000 \div 2000 = 30$ ile çarpın: kasabada $30 \times 3 = 90$ doktor var.
+3. Oran tablosu, çünkü sayılar büyük. İki satırı da $60\,000 \div 2000 = 30$ ile çarpın: kasabada $30 \times 3 = 90$ doktor var.
 :::
 
 ::: solution exr:dnl-read
@@ -62,7 +62,7 @@ Her adım, üst doğruda $8 \div 4 = 2$ torba, alt doğruda $100 \div 4 = 25$ kg
 ::: solution exr:dnl-convert-mass
 1. $1.25 \times 1000 = 1250$ g.
 2. $850 \div 1000 = 0.85$ kg.
-3. $15{,}000 \div 1000 = 15$ kg.
+3. $15\,000 \div 1000 = 15$ kg.
 4. $0.4 \times 1000 = 400$ g.
 :::
 
@@ -108,8 +108,8 @@ Mai haklı. Saatten dakikaya dönüşüm çarpanı 60'tır, bu yüzden 0.85 saat
 
 ::: solution exr:dnl-choose
 1. Şeritler, çünkü hikâye bir toplamı paylaştırıyor. $3 + 4 = 7$ kutu vardır ve bir kutu $84 \div 7 = 12$ cm'dir. Parçalar $3 \times 12 = 36$ cm ve $4 \times 12 = 48$ cm'dir.
-2. Çift sayı doğrusu, çünkü 30 s, 80 s'nin tam katı değildir. 8'e bölün: 10 s'nin üstünde 50 m. O zaman 30 s, 10 s'lik 3 adımdır, bu yüzden koşucu $3 \times 50 = 150$ m koşar.
-3. Oran tablosu, çünkü sayılar büyük. İki satırı da $24{,}000 \div 4000 = 6$ ile çarpın: çiftlikte $6 \times 3 = 18$ işçi var.
+2. Çift sayı doğrusu, çünkü 30 saniye, 80 saniyenin tam katı değildir. 8'e bölün: 10 saniyenin üstünde 50 m. O zaman 30 saniye, 10 saniyelik 3 adımdır, bu yüzden koşucu $3 \times 50 = 150$ m koşar.
+3. Oran tablosu, çünkü sayılar büyük. İki satırı da $24\,000 \div 4000 = 6$ ile çarpın: çiftlikte $6 \times 3 = 18$ işçi var.
 :::
 
 ::: solution exr:dnl-not-ratio
@@ -121,11 +121,11 @@ Bire inin: 1'in üstünde $15 \div 6 = 2.5$ vardır, bu yüzden 10'un üstünde 
 :::
 
 ::: solution exr:dnl-two-factors
-$x$ birim A, @prop:dnl-convert ile $f \times x$ birim B'dir. Bu da $g \times (f \times x) = (f \times g) \times x$ birim C eder. Yani 1 birim A, $f \times g$ birim C'dir ve $f \times g$, A'dan C'ye dönüşüm çarpanıdır. Saatten saniyeye: $60 \times 60 = 3600$. Kilometreden santimetreye: $1000 \times 100 = 100{,}000$.
+$x$ birim A, @prop:dnl-convert ile $f \times x$ birim B'dir. Bu da $g \times (f \times x) = (f \times g) \times x$ birim C eder. Yani 1 birim A, $f \times g$ birim C'dir ve $f \times g$, A'dan C'ye dönüşüm çarpanıdır. Saatten saniyeye: $60 \times 60 = 3600$. Kilometreden santimetreye: $1000 \times 100 = 100\,000$.
 :::
 
 ::: solution exr:dnl-snail
-Metreden milimetreye çarpan 1000'dir, bu yüzden 6 m, 6000 mm'dir. Saatten saniyeye çarpan 3600'dür, bu yüzden 1 saat 3600 s'dir. Salyangoz 3600 s'de 6000 mm gider, bu da her saniyede $6000 \div 3600 = \tfrac{5}{3}$ mm, yani yaklaşık 1.7 mm/s eder.
+Metreden milimetreye çarpan 1000'dir, bu yüzden 6 m, 6000 mm'dir. Saatten saniyeye çarpan 3600'dür, bu yüzden 1 saat 3600 saniyedir. Salyangoz 3600 saniyede 6000 mm gider, bu da her saniyede $6000 \div 3600 = \tfrac{5}{3}$ mm, yani yaklaşık 1.7 mm/s eder.
 :::
 
 ::: solution exr:dnl-two-lines

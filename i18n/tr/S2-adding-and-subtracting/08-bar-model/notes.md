@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Biliyor musunuz? Sayılarla kurulan hikâyeler çok eskidir. Yaklaşık 3,650 yıl önce Ahmes adlı bir kâtip, Mısır'da uzun bir matematik papirüsünü kopyaladı. Bu papirüste 87 problem var [@oconnor1997]. İlk problemler, ekmek somunlarının on kişi arasında nasıl paylaştırılacağını anlatır. Kâtiplik öğrenen çocuklar bu tür hikâyeleri çözerdi, çünkü işleri tahılı, ekmeği ve işçileri saymaktı. Bugün birçok ülkede çocuklar bu tür hikâyeler için şerit modelini öğrenir. Singapur'daki çocuklar buna şerit modeli der, Japon kitapları bant diyagramı der, Vietnam kitapları ise doğru parçası diyagramı der. Resim aynıdır.
+Biliyor musunuz? Sayılarla kurulan hikâyeler çok eskidir. Yaklaşık 3650 yıl önce Ahmes adlı bir kâtip, Mısır'da uzun bir matematik papirüsünü kopyaladı. Bu papirüste 87 problem var [@oconnor1997]. İlk problemler, ekmek somunlarının on kişi arasında nasıl paylaştırılacağını anlatır. Kâtiplik öğrenen çocuklar bu tür hikâyeleri çözerdi, çünkü işleri tahılı, ekmeği ve işçileri saymaktı. Bugün birçok ülkede çocuklar bu tür hikâyeler için şerit modelini öğrenir. Singapur'daki çocuklar buna şerit modeli der, Japon kitapları bant diyagramı der, Vietnam kitapları ise doğru parçası diyagramı der. Resim aynıdır.
 :::
 
 ## Buradan nereye

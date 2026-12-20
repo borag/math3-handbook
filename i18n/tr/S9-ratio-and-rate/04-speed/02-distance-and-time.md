@@ -51,41 +51,41 @@ Bir otobüs, çok duraklı bir kasabadan geçerek ilk saatinde 30 km gidiyor. İ
 
 ## Saat ve dakika
 
-Gerçek süreler çoğu zaman 1 sa 30 dk gibi saat ve dakika cinsindendir. Hız km/sa cinsindeyse zaman saat cinsinden olmalıdır. @fig:spd-time-line dakikaları ve saatleri bir çift sayı doğrusu olarak gösteriyor.
+Gerçek süreler çoğu zaman 1 saat 30 dakika gibi saat ve dakika cinsindendir. Hız km/sa cinsindeyse zaman saat cinsinden olmalıdır. @fig:spd-time-line dakikaları ve saatleri bir çift sayı doğrusu olarak gösteriyor.
 
 ::: figure fig:spd-time-line {fig=s9-spd-time-line width=1}
 Üst doğruda dakikalar, alt doğruda saatler. 60 dakika 1 saattir, bu yüzden 20 dakika bir saatin $\tfrac{1}{3}$'idir, 30 dakika 0.5 saattir ve 90 dakika 1.5 saattir.
 :::
 
-Dakikayı saat olarak yazmak için dakikayı 60'a bölün. Böylece 45 dk, $\tfrac{45}{60} = \tfrac{3}{4}$ sa, yani 0.75 sa eder. Ama 20 dk, $\tfrac{20}{60} = \tfrac{1}{3}$ sa eder ve bu ondalık gösterim sonlanmaz: 0.3333 sa, 3'ler sürüp gider. Böyle bir süreyi kesir olarak tutun.
+Dakikayı saat olarak yazmak için dakikayı 60'a bölün. Böylece 45 dakika, $\tfrac{45}{60} = \tfrac{3}{4}$ saat, yani 0.75 saat eder. Ama 20 dakika, $\tfrac{20}{60} = \tfrac{1}{3}$ saat eder ve bu ondalık gösterim sonlanmaz: 0.3333 saat, 3'ler sürüp gider. Böyle bir süreyi kesir olarak tutun.
 
 ::: example ex:spd-minutes (Dakika cinsinden süreler)
-- Bir otobüs 45 km/sa hızla 20 dakika gidiyor. Süre $\tfrac{1}{3}$ sa'tir, bu yüzden yol $45 \div 3 = 15$ km'dir.
-- Bir araba 80 km/sa hızla 1 sa 15 dk gidiyor. Süre $1 + \tfrac{15}{60} = 1.25$ sa'tir, bu yüzden yol $80 \times 1.25 = 100$ km'dir.
+- Bir otobüs 45 km/sa hızla 20 dakika gidiyor. Süre $\tfrac{1}{3}$ saattir, bu yüzden yol $45 \div 3 = 15$ km'dir.
+- Bir araba 80 km/sa hızla 1 saat 15 dakika gidiyor. Süre $1 + \tfrac{15}{60} = 1.25$ saattir, bu yüzden yol $80 \times 1.25 = 100$ km'dir.
 :::
 
-Geri dönüş yolu, yani saatten dakikaya geçiş, 60 ile çarpar. 0.4 sa'lik süre $0.4 \times 60 = 24$ dakikadır. 2.25 sa'lik süre 2 saat ile $0.25 \times 60 = 15$ dakikadır, yani 2 sa 15 dk'dır.
+Geri dönüş yolu, yani saatten dakikaya geçiş, 60 ile çarpar. 0.4 saatlik süre $0.4 \times 60 = 24$ dakikadır. 2.25 saatlik süre 2 saat ile $0.25 \times 60 = 15$ dakikadır, yani 2 saat 15 dakikadır.
 
 ::: example ex:spd-how-long (Ne kadar sürer?)
 Mai'nin teyzesi bir göle sabit 90 km/sa hızla 75 km gidiyor. Yolculuk saat ve dakika olarak ne kadar sürer?
 
 Adım 1. Bilgiyi seçin. Yolu ve hızı biliyorsunuz, zamanı istiyorsunuz: zaman $=$ yol $\div$ hız.
 
-Adım 2. Uyumlu birimlerle bölün. Hız km/sa, yol km cinsinden olduğu için zaman saat cinsinden çıkar: $75 \div 90 = \tfrac{75}{90} = \tfrac{5}{6}$ sa.
+Adım 2. Uyumlu birimlerle bölün. Hız km/sa, yol km cinsinden olduğu için zaman saat cinsinden çıkar: $75 \div 90 = \tfrac{75}{90} = \tfrac{5}{6}$ saat.
 
 Adım 3. Saati dakikaya çevirin. 60 ile çarpın: $\tfrac{5}{6} \times 60 = 50$ dakika.
 
-Adım 4. İlk bilgiyle kontrol edin. $\tfrac{5}{6}$ sa olan 50 dakikada araba $90 \times \tfrac{5}{6} = 75$ km gider. Yolculuk 50 dakika sürer.
+Adım 4. İlk bilgiyle kontrol edin. $\tfrac{5}{6}$ saat olan 50 dakikada araba $90 \times \tfrac{5}{6} = 75$ km gider. Yolculuk 50 dakika sürer.
 :::
 
-::: pitfall pit:spd-one-thirty (1 sa 30 dk, 1.30 sa değildir)
-130 km'lik bir yolculuk 1 sa 30 dk sürer. Leo 1.30 sa yazıyor ve hızı $130 \div 1.3 = 100$ km/sa buluyor. Ama 1.30 sa ile 1.3 sa aynı sayıdır ve 0.3 sa, $0.3 \times 60 = 18$ dakikadır. Yani 1.3 sa, 1 sa 18 dk eder. Noktadan sonraki rakamlar bir saatin onda birlerini ve yüzde birlerini sayar, dakikaları değil. Otuz dakika yarım saattir, bu yüzden 1 sa 30 dk, 1.5 sa eder ve hız $130 \div 1.5 \approx 86.7$ km/sa olur.
+::: pitfall pit:spd-one-thirty (1 saat 30 dakika, 1.30 saat değildir)
+130 km'lik bir yolculuk 1 saat 30 dakika sürer. Leo 1.30 saat yazıyor ve hızı $130 \div 1.3 = 100$ km/sa buluyor. Ama 1.30 saat ile 1.3 saat aynı sayıdır ve 0.3 saat, $0.3 \times 60 = 18$ dakikadır. Yani 1.3 saat, 1 saat 18 dakika eder. Noktadan sonraki rakamlar bir saatin onda birlerini ve yüzde birlerini sayar, dakikaları değil. Otuz dakika yarım saattir, bu yüzden 1 saat 30 dakika, 1.5 saat eder ve hız $130 \div 1.5 \approx 86.7$ km/sa olur.
 :::
 
 ::: check chk:spd-distance-time
 1. Bir gemi sabit 24 km/sa hızla 5 saat gidiyor. Ne kadar yol alır?
 2. Bir bisikletli kadın sabit 18 km/sa hızla 54 km gidiyor. Ne kadar zaman harcar?
-3. 1 sa 45 dk ve 40 dk sürelerini saat olarak yazın.
-4. Bir araba sabit hızla 2 sa 30 dk içinde 210 km gidiyor. Hızını bulun.
-5. Bir hesap makinesi bir yolculuğun 3.2 sa sürdüğünü söylüyor. Süreyi saat ve dakika olarak yazın.
+3. 1 saat 45 dakika ve 40 dakika sürelerini saat olarak yazın.
+4. Bir araba sabit hızla 2 saat 30 dakika içinde 210 km gidiyor. Hızını bulun.
+5. Bir hesap makinesi bir yolculuğun 3.2 saat sürdüğünü söylüyor. Süreyi saat ve dakika olarak yazın.
 :::

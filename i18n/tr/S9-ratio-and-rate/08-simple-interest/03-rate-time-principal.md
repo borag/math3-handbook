@@ -32,7 +32,7 @@ $$r = \frac{100 \times I}{P \times t}, \qquad t = \frac{100 \times I}{P \times r
 ::: example ex:sint-find-rate (Bir borcun faiz oranı)
 3 yıllık 2000'lik bir borcun basit faizi 360'tır. Faiz oranı kaçtır?
 
-Bir yıllık faiz $360 \div 3 = 120$'dir. $\tfrac{120}{2000} \times 100 = 6$ olur. Faiz oranı yılda %6'dır. @prop:sint-unknowns içindeki biçimle: $r = \tfrac{100 \times 360}{2000 \times 3} = \tfrac{36{,}000}{6000} = 6$.
+Bir yıllık faiz $360 \div 3 = 120$'dir. $\tfrac{120}{2000} \times 100 = 6$ olur. Faiz oranı yılda %6'dır. @prop:sint-unknowns içindeki biçimle: $r = \tfrac{100 \times 360}{2000 \times 3} = \tfrac{36\,000}{6000} = 6$.
 :::
 
 ## Süreyi bulmak
@@ -43,7 +43,7 @@ Mai, yılda %5 faizle 800 biriktiriyor. Parasının 1000'e çıkması kaç yıl 
 Süreyi bulmak. Her yıl 40 ekler. 800'den 1000'e kadar 40'lık 5 adım vardır, yani 5 yıl sürer.
 :::
 
-Tek adımda: $t = \tfrac{100 \times 200}{800 \times 5} = \tfrac{20{,}000}{4000} = 5$ yıl.
+Tek adımda: $t = \tfrac{100 \times 200}{800 \times 5} = \tfrac{20\,000}{4000} = 5$ yıl.
 
 ::: example ex:sint-double (İki katına çıkma süresi)
 Yılda %4 basit faizle bir para kaç yılda iki katına çıkar?
@@ -58,7 +58,7 @@ Leo, yılda %5 faizle 3 yılda 150 faiz kazanmak istiyor. Ne kadar biriktirmeli?
 ::: example ex:sint-find-principal (Ne kadar biriktirmeli)
 Bir aile, yılda %3 faiz veren bir bankadan her yıl 600 faiz almak istiyor. Ne kadar biriktirmeli?
 
-600, anaparanın %3'üdür. %1'i $600 \div 3 = 200$'dür, yani %100'ü $100 \times 200 = 20{,}000$'dir. Aile $20{,}000$ biriktirmelidir.
+600, anaparanın %3'üdür. %1'i $600 \div 3 = 200$'dür, yani %100'ü $100 \times 200 = 20\,000$'dir. Aile $20\,000$ biriktirmelidir.
 :::
 
 ::: pitfall pit:sint-time-first (Bir yıllık faizi kullanın)
