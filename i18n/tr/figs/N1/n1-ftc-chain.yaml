@@ -1,0 +1,4 @@
+# The labels of figs/N1/n1-ftc-chain.py in Turkish.
+'(a)~$f$, with a jump at 2': '(a)~$f$, 2''de bir sıçrama'
+'(b)~$F(x) = \int_0^x f$, with a corner at 2': '(b)~$F(x) = \int_0^x f$, 2''de bir köşe'
+'(c)~$F'' = f$ except at 2': '(c)~2 dışında $F'' = f$'

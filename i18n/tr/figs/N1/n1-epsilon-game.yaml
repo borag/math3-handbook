@@ -1,0 +1,3 @@
+# The labels of figs/N1/n1-epsilon-game.py in Turkish.
+'(a)~$1/\sqrt{n}$, $\varepsilon = 0.2$: the prover wins': '(a)~$1/\sqrt{n}$, $\varepsilon = 0.2$: ispatlayan kazanır'
+'(b)~$(-1)^n$ and $L = 1$, $\varepsilon = \tfrac12$: the challenger wins': '(b)~$(-1)^n$ ve $L = 1$, $\varepsilon = \tfrac12$: meydan okuyan kazanır'
