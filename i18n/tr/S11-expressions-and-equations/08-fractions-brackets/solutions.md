@@ -21,7 +21,7 @@ reviewed_by: "Bora Gonul"
 ::: answer chk:fra-decimal
 1. 10 ile çarpın: $6x - 2 = 10$, buradan $x = 2$. Kontrol: $1.2 - 0.2 = 1$.
 2. $0.4x = 26$, buradan $4x = 260$ ve $x = 65$.
-3. $1.25x = 750$, buradan $125x = 75000$ ve $x = 600$. Kontrol: 600'ün $25\%$'i 150'dir ve $600 + 150 = 750$.
+3. $1.25x = 750$, buradan $125x = 75000$ ve $x = 600$. Kontrol: 600'ün $\%25$'i 150'dir ve $600 + 150 = 750$.
 :::
 
 ::: answer chk:fra-prop
@@ -69,7 +69,7 @@ reviewed_by: "Bora Gonul"
 
 ::: solution exr:fra-percent-1
 1. $\frac{x}{4} = 18$, buradan $x = 72$.
-2. $1.1x = 33$. 10 ile çarpın: $11x = 330$, buradan $x = 30$. Kontrol: 30'un $10\%$'u 3'tür ve $30 + 3 = 33$.
+2. $1.1x = 33$. 10 ile çarpın: $11x = 330$, buradan $x = 30$. Kontrol: 30'un $\%10$'u 3'tür ve $30 + 3 = 33$.
 :::
 
 ::: solution exr:fra-every-term
@@ -106,7 +106,7 @@ $\frac{3x}{8} + \frac{x}{4} + 9 = x$. 8 ile çarpın: $3x + 2x + 72 = 8x$, burad
 :::
 
 ::: solution exr:fra-sale
-$0.7x = 63$, buradan $7x = 630$ ve $x = 90$. Kontrol: 90'ın $30\%$'u 27'dir ve $90 - 27 = 63$. Bu $30\%$'lik indirim eski fiyat üzerinden hesaplanır, 63 üzerinden değil. $63 + 18.9 = 81.9$ sayısı kontrolü geçemez: $81.9$'un $30\%$'u $24.57$'dir ve $81.9 - 24.57 = 57.33$.
+$0.7x = 63$, buradan $7x = 630$ ve $x = 90$. Kontrol: 90'ın $\%30$'u 27'dir ve $90 - 27 = 63$. Bu $\%30$'luk indirim eski fiyat üzerinden hesaplanır, 63 üzerinden değil. $63 + 18.9 = 81.9$ sayısı kontrolü geçemez: $81.9$'un $\%30$'u $24.57$'dir ve $81.9 - 24.57 = 57.33$.
 :::
 
 ::: solution exr:fra-map
@@ -127,7 +127,7 @@ $x$ sayısı 1 ya da $-1$ olamaz. İçler dışlar çarpımı yapın: $5(x + 1) 
 :::
 
 ::: solution exr:fra-up-down
-Zamdan sonra fiyat $1.2x$ olur. İndirimden sonra $0.8 \cdot 1.2x = 0.96x$ olur. $0.96x = 96$ eşitliğinden $96x = 9600$ ve $x = 100$ buluruz. Son fiyat 100 değil, 96'dır. Zam, 100'ün $20\%$'si kadardır, yani 20'dir. İndirim, 120'nin $20\%$'si kadardır, yani 24'tür; bu yüzden indirim daha büyüktür.
+Zamdan sonra fiyat $1.2x$ olur. İndirimden sonra $0.8 \cdot 1.2x = 0.96x$ olur. $0.96x = 96$ eşitliğinden $96x = 9600$ ve $x = 100$ buluruz. Son fiyat 100 değil, 96'dır. Zam, 100'ün $\%20$'si kadardır, yani 20'dir. İndirim, 120'nin $\%20$'si kadardır, yani 24'tür; bu yüzden indirim daha büyüktür.
 :::
 
 ::: solution exr:fra-puzzle

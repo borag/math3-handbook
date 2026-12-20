@@ -8,62 +8,75 @@
   term:
     en: double precision
     vi: độ chính xác kép
+    tr: çift duyarlık
   forms:
     en: [IEEE double precision, binary64]
     vi: [độ chính xác kép IEEE, binary64]
+    tr: [IEEE çift duyarlık, binary64]
   home: C1/01-floating-point/01-flp-numbers
   prerequisites: [floating-point-number]
 - id: unit-in-the-last-place
   term:
     en: unit in the last place
     vi: đơn vị ở vị trí cuối
+    tr: son basamak birimi
   forms:
     en: [ulp, units in the last place]
     vi: [ulp]
+    tr: [ulp]
   home: C1/01-floating-point/01-flp-numbers
   prerequisites: [floating-point-number]
 - id: subnormal-number
   term:
     en: subnormal number
     vi: số dưới chuẩn
+    tr: alt normal sayı
   forms:
     en: [subnormal numbers, subnormal]
+    tr: [alt normal]
   home: C1/01-floating-point/01-flp-numbers
   prerequisites: [floating-point-number]
 - id: unit-roundoff
   term:
     en: unit roundoff
     vi: đơn vị làm tròn
+    tr: birim yuvarlama
   home: C1/01-floating-point/01-flp-numbers
   prerequisites: [floating-point-number, machine-epsilon]
 - id: standard-model-floating-point
   term:
     en: standard model of floating point arithmetic
     vi: mô hình chuẩn của số học dấu phẩy động
+    tr: kayan nokta aritmetiğinin standart modeli
   home: C1/01-floating-point/02-flp-rounding
   prerequisites: [unit-roundoff, round-off-error]
 - id: catastrophic-cancellation
   term:
     en: catastrophic cancellation
     vi: triệt tiêu nghiêm trọng
+    tr: yıkıcı sadeleşme
   forms:
     en: [cancellation]
     vi: [triệt tiêu, sự triệt tiêu]
+    tr: [sadeleşme]
   home: C1/01-floating-point/04-flp-cancellation
   prerequisites: [standard-model-floating-point]
 - id: compensated-summation
   term:
     en: compensated summation
     vi: phép cộng có bù
+    tr: telafili toplama
   forms:
     en: [Kahan summation]
     vi: [phép cộng Kahan, tổng có bù]
+    tr: [Kahan toplaması]
   home: C1/01-floating-point/03-flp-sums
   prerequisites: [standard-model-floating-point]
 - id: relative-condition-number
   term:
     en: relative condition number
     vi: số điều kiện tương đối
+    tr: bağıl koşul sayısı
   forms:
     en: [relative condition numbers]
   home: C1/01-floating-point/05-flp-conditioning
@@ -72,6 +85,7 @@
   term:
     en: forward error
     vi: sai số thuận
+    tr: ileri hata
   forms:
     en: [forward errors]
   home: C1/01-floating-point/06-flp-stability
@@ -80,6 +94,7 @@
   term:
     en: backward error
     vi: sai số ngược
+    tr: geri hata
   forms:
     en: [backward errors]
   home: C1/01-floating-point/06-flp-stability
@@ -88,9 +103,11 @@
   term:
     en: Horner's method
     vi: lược đồ Horner
+    tr: Horner algoritması
   forms:
     en: [Horner's rule, Horner scheme]
     vi: [quy tắc Horner, phương pháp Horner]
+    tr: [Horner şeması]
   home: C1/01-floating-point/07-flp-horner
   prerequisites: [polynomial, backward-error]
 # Chapter 2 Solving one equation: bisection, Newton's method and fixed points
@@ -98,23 +115,28 @@
   term:
     en: regula falsi
     vi: phương pháp dây cung
+    tr: regula falsi
   forms:
     en: [method of false position, false position]
     vi: [regula falsi, phương pháp vị trí sai]
+    tr: [yanlış konum yöntemi]
   home: C1/02-nonlinear-equations/01-nle-brackets
   prerequisites: [bisection-method]
 - id: superlinear-convergence
   term:
     en: superlinear convergence
     vi: hội tụ siêu tuyến tính
+    tr: süperlineer yakınsama
   forms:
     en: [converges superlinearly, superlinearly convergent]
+    tr: [süperlineer yakınsak]
   home: C1/02-nonlinear-equations/02-nle-fixed-point
   prerequisites: [order-of-convergence]
 - id: asymptotic-error-constant
   term:
     en: asymptotic error constant
     vi: hằng số sai số tiệm cận
+    tr: asimptotik hata sabiti
   forms:
     en: [asymptotic error constants]
   home: C1/02-nonlinear-equations/02-nle-fixed-point
@@ -123,39 +145,46 @@
   term:
     en: Aitken's Δ² process
     vi: quá trình Δ² của Aitken
+    tr: Aitken Δ² yöntemi
   forms:
     en: [Aitken extrapolation, Aitken's process]
     vi: [ngoại suy Aitken, quá trình Aitken]
+    tr: [Aitken ekstrapolasyonu]
   home: C1/02-nonlinear-equations/02-nle-fixed-point
   prerequisites: [order-of-convergence]
 - id: steffensen-method
   term:
     en: Steffensen's method
     vi: phương pháp Steffensen
+    tr: Steffensen yöntemi
   home: C1/02-nonlinear-equations/02-nle-fixed-point
   prerequisites: [aitken-extrapolation, contraction]
 - id: secant-method
   term:
     en: secant method
     vi: phương pháp cát tuyến
+    tr: kiriş yöntemi
   home: C1/02-nonlinear-equations/04-nle-secant
   prerequisites: [newton-method]
 - id: inverse-quadratic-interpolation
   term:
     en: inverse quadratic interpolation
     vi: nội suy bậc hai ngược
+    tr: ters ikinci dereceden interpolasyon
   home: C1/02-nonlinear-equations/05-nle-brent
   prerequisites: [secant-method, interpolating-polynomial]
 - id: brent-method
   term:
     en: Brent's method
     vi: phương pháp Brent
+    tr: Brent yöntemi
   home: C1/02-nonlinear-equations/05-nle-brent
   prerequisites: [inverse-quadratic-interpolation, bisection-method]
 - id: newton-method-systems
   term:
     en: Newton's method for systems
     vi: phương pháp Newton cho hệ
+    tr: sistemler için Newton yöntemi
   home: C1/02-nonlinear-equations/07-nle-systems
   prerequisites: [newton-method, jacobian-matrix]
 # Chapter 3 Polynomial interpolation and the Runge phenomenon
@@ -163,6 +192,7 @@
   term:
     en: Vandermonde matrix
     vi: ma trận Vandermonde
+    tr: Vandermonde matrisi
   forms:
     en: [Vandermonde matrices]
   home: C1/03-interpolation/01-itp-problem
@@ -171,21 +201,25 @@
   term:
     en: node polynomial
     vi: đa thức nút
+    tr: düğüm polinomu
   home: C1/03-interpolation/02-itp-barycentric
   prerequisites: [interpolating-polynomial]
 - id: barycentric-formula
   term:
     en: barycentric formula
     vi: công thức trọng tâm
+    tr: barisentrik formül
   forms:
     en: [barycentric interpolation formula, barycentric weights]
     vi: [công thức nội suy trọng tâm, trọng số trọng tâm]
+    tr: [barisentrik interpolasyon formülü, barisentrik ağırlıklar]
   home: C1/03-interpolation/02-itp-barycentric
   prerequisites: [node-polynomial, lagrange-basis]
 - id: divided-difference
   term:
     en: divided difference
     vi: tỉ sai phân
+    tr: bölünmüş fark
   forms:
     en: [divided differences]
   home: C1/03-interpolation/03-itp-newton
@@ -194,59 +228,72 @@
   term:
     en: Newton form
     vi: dạng Newton
+    tr: Newton biçimi
   forms:
     en: [Newton form of the interpolating polynomial]
+    tr: [interpolasyon polinomunun Newton biçimi]
   home: C1/03-interpolation/03-itp-newton
   prerequisites: [divided-difference]
 - id: lebesgue-constant
   term:
     en: Lebesgue constant
     vi: hằng số Lebesgue
+    tr: Lebesgue sabiti
   forms:
     en: [Lebesgue constants, Lebesgue function]
     vi: [hàm Lebesgue]
+    tr: [Lebesgue fonksiyonu]
   home: C1/03-interpolation/05-itp-runge
   prerequisites: [lagrange-basis, uniform-norm]
 - id: runge-phenomenon
   term:
     en: Runge phenomenon
     vi: hiện tượng Runge
+    tr: Runge olayı
   home: C1/03-interpolation/05-itp-runge
   prerequisites: [interpolating-polynomial]
 - id: chebyshev-points
   term:
     en: Chebyshev points
     vi: điểm Chebyshev
+    tr: Chebyshev noktaları
   forms:
     en: [Chebyshev nodes]
     vi: [nút Chebyshev]
+    tr: [Chebyshev düğümleri]
   home: C1/03-interpolation/05-itp-runge
   prerequisites: [interpolating-polynomial]
 - id: hermite-interpolation
   term:
     en: Hermite interpolation
     vi: nội suy Hermite
+    tr: Hermite interpolasyonu
   forms:
     en: [Hermite interpolant]
     vi: [đa thức nội suy Hermite]
+    tr: [Hermite interpolasyon polinomu]
   home: C1/03-interpolation/06-itp-hermite
   prerequisites: [divided-difference]
 - id: cubic-spline
   term:
     en: cubic spline
     vi: spline bậc ba
+    tr: kübik spline
   forms:
     en: [cubic splines, spline, splines]
     vi: [spline]
+    tr: [spline]
   home: C1/03-interpolation/07-itp-splines
   prerequisites: [interpolating-polynomial]
 - id: natural-spline
   term:
     en: natural cubic spline
     vi: spline bậc ba tự nhiên
+    tr: doğal kübik spline
   forms:
     en: [natural spline, natural splines]
     vi: [spline tự nhiên]
+    tr: [doğal spline]
   home: C1/03-interpolation/07-itp-splines
   prerequisites: [cubic-spline]
 # Chapter 4 Best approximation and Chebyshev polynomials
@@ -254,12 +301,14 @@
   term:
     en: best approximation from a subspace
     vi: xấp xỉ tốt nhất từ một không gian con
+    tr: alt uzaydan en iyi yaklaşım
   home: C1/04-best-approximation/01-bap-normed
   prerequisites: [norm, uniform-norm]
 - id: hilbert-matrix
   term:
     en: Hilbert matrix
     vi: ma trận Hilbert
+    tr: Hilbert matrisi
   forms:
     en: [Hilbert matrices]
   home: C1/04-best-approximation/02-bap-least-squares
@@ -268,63 +317,77 @@
   term:
     en: orthogonal polynomials
     vi: đa thức trực giao
+    tr: ortogonal polinomlar
   forms:
     en: [orthogonal polynomial]
+    tr: [ortogonal polinom]
   home: C1/04-best-approximation/02-bap-least-squares
   prerequisites: [gram-schmidt]
 - id: three-term-recurrence
   term:
     en: three-term recurrence
     vi: hệ thức truy hồi ba số hạng
+    tr: üç terimli indirgeme bağıntısı
   home: C1/04-best-approximation/02-bap-least-squares
   prerequisites: [orthogonal-polynomial]
 - id: legendre-polynomial
   term:
     en: Legendre polynomials
     vi: đa thức Legendre
+    tr: Legendre polinomları
   forms:
     en: [Legendre polynomial]
+    tr: [Legendre polinomu]
   home: C1/04-best-approximation/02-bap-least-squares
   prerequisites: [orthogonal-polynomial]
 - id: minimax-approximation
   term:
     en: minimax approximation
     vi: xấp xỉ minimax
+    tr: minimax yaklaşımı
   forms:
     en: [minimax polynomial]
     vi: [đa thức minimax]
+    tr: [minimax polinomu]
   home: C1/04-best-approximation/04-bap-minimax
   prerequisites: [best-approximation-subspace, uniform-norm]
 - id: equioscillation-theorem
   term:
     en: equioscillation theorem
     vi: định lý dao động đều
+    tr: eşit salınım teoremi
   forms:
     en: [alternation theorem]
     vi: [định lý xen kẽ]
+    tr: [alternans teoremi]
   home: C1/04-best-approximation/04-bap-minimax
   prerequisites: [minimax-approximation]
 - id: remez-algorithm
   term:
     en: Remez algorithm
     vi: thuật toán Remez
+    tr: Remez algoritması
   forms:
     en: [Remez exchange algorithm]
+    tr: [Remez değiş tokuş algoritması]
   home: C1/04-best-approximation/04-bap-minimax
   prerequisites: [equioscillation-theorem]
 - id: chebyshev-series
   term:
     en: Chebyshev series
     vi: chuỗi Chebyshev
+    tr: Chebyshev serisi
   forms:
     en: [Chebyshev coefficients]
     vi: [hệ số Chebyshev]
+    tr: [Chebyshev katsayıları]
   home: C1/04-best-approximation/05-bap-series
   prerequisites: [fourier-coefficient]
 - id: bernstein-ellipse
   term:
     en: Bernstein ellipse
     vi: elip Bernstein
+    tr: Bernstein elipsi
   forms:
     en: [Bernstein ellipses]
   home: C1/04-best-approximation/05-bap-series
@@ -334,70 +397,85 @@
   term:
     en: trigonometric interpolant
     vi: đa thức nội suy lượng giác
+    tr: trigonometrik interpolasyon polinomu
   forms:
     en: [trigonometric interpolation]
     vi: [nội suy lượng giác]
+    tr: [trigonometrik interpolasyon]
   home: C1/05-trigonometric-fft/01-tgi-interpolation
   prerequisites: [discrete-fourier-transform]
 - id: aliasing
   term:
     en: aliasing
     vi: chồng phổ
+    tr: örtüşme
   home: C1/05-trigonometric-fft/02-tgi-aliasing
   prerequisites: [trigonometric-interpolant]
 - id: butterfly-operation
   term:
     en: butterfly
     vi: phép toán cánh bướm
+    tr: kelebek
   forms:
     en: [butterflies, butterfly operation]
     vi: [sơ đồ cánh bướm]
+    tr: [kelebek işlemi]
   home: C1/05-trigonometric-fft/03-tgi-fft
   prerequisites: [discrete-fourier-transform]
 - id: bit-reversal-permutation
   term:
     en: bit-reversal permutation
     vi: hoán vị đảo bit
+    tr: bit tersleme permütasyonu
   forms:
     en: [bit reversal]
     vi: [đảo bit]
+    tr: [bit tersleme]
   home: C1/05-trigonometric-fft/03-tgi-fft
   prerequisites: [butterfly-operation]
 - id: circular-convolution
   term:
     en: circular convolution
     vi: tích chập vòng
+    tr: dairesel evrişim
   forms:
     en: [cyclic convolution]
+    tr: [çevrimsel evrişim]
   home: C1/05-trigonometric-fft/04-tgi-convolution
   prerequisites: [discrete-fourier-transform]
 - id: convolution-theorem
   term:
     en: convolution theorem
     vi: định lý tích chập
+    tr: evrişim teoremi
   home: C1/05-trigonometric-fft/04-tgi-convolution
   prerequisites: [circular-convolution]
 - id: zero-padding
   term:
     en: zero padding
     vi: đệm số không
+    tr: sıfır doldurma
   home: C1/05-trigonometric-fft/04-tgi-convolution
   prerequisites: [circular-convolution]
 - id: spectral-differentiation
   term:
     en: spectral differentiation
     vi: đạo hàm phổ
+    tr: spektral türev alma
   forms:
     en: [spectral derivative]
+    tr: [spektral türev]
   home: C1/05-trigonometric-fft/05-tgi-spectral
   prerequisites: [trigonometric-interpolant]
 - id: discrete-cosine-transform
   term:
     en: discrete cosine transform
     vi: biến đổi côsin rời rạc
+    tr: ayrık kosinüs dönüşümü
   forms:
     en: [DCT]
     vi: [biến đổi côsin]
+    tr: [DCT]
   home: C1/05-trigonometric-fft/06-tgi-chebyshev
   prerequisites: [discrete-fourier-transform, chebyshev-series]
 # Chapter 6 Numerical differentiation and quadrature
@@ -405,39 +483,47 @@
   term:
     en: finite difference
     vi: sai phân hữu hạn
+    tr: sonlu fark
   forms:
     en: [finite differences, finite difference formula]
     vi: [công thức sai phân hữu hạn, các sai phân hữu hạn]
+    tr: [sonlu fark formülü]
   home: C1/06-quadrature/01-qdr-differences
   prerequisites: [taylor-remainder]
 - id: complex-step-derivative
   term:
     en: complex step derivative
     vi: đạo hàm bước phức
+    tr: karmaşık adım türevi
   forms:
     en: [complex step]
     vi: [bước phức]
+    tr: [karmaşık adım]
   home: C1/06-quadrature/01-qdr-differences
   prerequisites: [finite-difference-formula]
 - id: degree-of-exactness
   term:
     en: degree of exactness
     vi: bậc chính xác
+    tr: kesinlik derecesi
   home: C1/06-quadrature/02-qdr-interpolatory
   prerequisites: [polynomial]
 - id: newton-cotes-formula
   term:
     en: Newton-Cotes formula
     vi: công thức Newton-Cotes
+    tr: Newton-Cotes formülü
   forms:
     en: [Newton-Cotes formulas, Newton-Cotes rule, Newton-Cotes rules]
     vi: [các công thức Newton-Cotes]
+    tr: [Newton-Cotes kuralı]
   home: C1/06-quadrature/02-qdr-interpolatory
   prerequisites: [degree-of-exactness, interpolating-polynomial]
 - id: peano-kernel
   term:
     en: Peano kernel
     vi: nhân Peano
+    tr: Peano çekirdeği
   forms:
     en: [Peano kernels]
     vi: [các nhân Peano]
@@ -447,42 +533,51 @@
   term:
     en: Bernoulli numbers
     vi: số Bernoulli
+    tr: Bernoulli sayıları
   forms:
     en: [Bernoulli number, Bernoulli polynomials]
     vi: [các số Bernoulli, đa thức Bernoulli, các đa thức Bernoulli]
+    tr: [Bernoulli sayısı, Bernoulli polinomları]
   home: C1/06-quadrature/04-qdr-euler-maclaurin
   prerequisites: [taylor-polynomial]
 - id: euler-maclaurin-formula
   term:
     en: Euler-Maclaurin formula
     vi: công thức Euler-Maclaurin
+    tr: Euler-Maclaurin formülü
   home: C1/06-quadrature/04-qdr-euler-maclaurin
   prerequisites: [bernoulli-number, trapezoidal-rule]
 - id: gaussian-quadrature
   term:
     en: Gaussian quadrature
     vi: cầu phương Gauss
+    tr: Gauss kuadratürü
   forms:
     en: [Gauss rule, Gauss rules, Gauss quadrature]
     vi: [công thức Gauss, các công thức Gauss]
+    tr: [Gauss kuralı]
   home: C1/06-quadrature/05-qdr-gauss
   prerequisites: [orthogonal-polynomial, degree-of-exactness]
 - id: clenshaw-curtis-quadrature
   term:
     en: Clenshaw-Curtis quadrature
     vi: cầu phương Clenshaw-Curtis
+    tr: Clenshaw-Curtis kuadratürü
   forms:
     en: [Clenshaw-Curtis rule]
     vi: [công thức Clenshaw-Curtis]
+    tr: [Clenshaw-Curtis kuralı]
   home: C1/06-quadrature/06-qdr-clenshaw-curtis
   prerequisites: [chebyshev-points, discrete-cosine-transform]
 - id: adaptive-quadrature
   term:
     en: adaptive quadrature
     vi: cầu phương thích nghi
+    tr: uyarlamalı kuadratür
   forms:
     en: [adaptive Simpson]
     vi: [Simpson thích nghi]
+    tr: [uyarlamalı Simpson]
   home: C1/06-quadrature/07-qdr-adaptive
   prerequisites: [simpson-rule]
 # Chapter 7 Direct methods for linear systems
@@ -490,6 +585,7 @@
   term:
     en: forward substitution
     vi: thế xuôi
+    tr: ileri yerine koyma
   forms:
     vi: [phép thế xuôi]
   home: C1/07-direct-methods/01-dls-lu
@@ -498,21 +594,25 @@
   term:
     en: pivot growth factor
     vi: hệ số tăng trưởng trụ
+    tr: pivot büyüme çarpanı
   forms:
     en: [growth factor of elimination]
     vi: [hệ số tăng trưởng]
+    tr: [yok etmenin büyüme çarpanı]
   home: C1/07-direct-methods/02-dls-pivoting
   prerequisites: [partial-pivoting]
 - id: complete-pivoting
   term:
     en: complete pivoting
     vi: chọn trụ toàn phần
+    tr: tam pivotlama
   home: C1/07-direct-methods/02-dls-pivoting
   prerequisites: [partial-pivoting]
 - id: iterative-refinement
   term:
     en: iterative refinement
     vi: tinh chỉnh lặp
+    tr: yinelemeli iyileştirme
   forms:
     vi: [phép tinh chỉnh lặp]
   home: C1/07-direct-methods/04-dls-refinement
@@ -521,47 +621,57 @@
   term:
     en: band matrix
     vi: ma trận băng
+    tr: bant matris
   forms:
     en: [band matrices, banded matrix, bandwidth]
     vi: [độ rộng băng]
+    tr: [bant genişliği]
   home: C1/07-direct-methods/05-dls-band
   prerequisites: [lu-factorization]
 - id: tridiagonal-matrix
   term:
     en: tridiagonal matrix
     vi: ma trận ba đường chéo
+    tr: üç köşegenli matris
   forms:
     en: [tridiagonal matrices, tridiagonal]
     vi: [ba đường chéo]
+    tr: [üç köşegenli]
   home: C1/07-direct-methods/05-dls-band
   prerequisites: [band-matrix]
 - id: thomas-algorithm
   term:
     en: Thomas algorithm
     vi: thuật toán Thomas
+    tr: Thomas algoritması
   home: C1/07-direct-methods/05-dls-band
   prerequisites: [tridiagonal-matrix]
 - id: strictly-diagonally-dominant
   term:
     en: strictly diagonally dominant
     vi: chéo trội ngặt
+    tr: kesin köşegen baskın
   forms:
     en: [diagonally dominant]
     vi: [chéo trội]
+    tr: [köşegen baskın]
   home: C1/07-direct-methods/05-dls-band
   prerequisites: [gaussian-elimination]
 - id: sparse-matrix
   term:
     en: sparse matrix
     vi: ma trận thưa
+    tr: seyrek matris
   forms:
     en: [sparse matrices, sparse]
+    tr: [seyrek]
   home: C1/07-direct-methods/06-dls-sparse
   prerequisites: [gaussian-elimination]
 - id: fill-in
   term:
     en: fill-in
     vi: phần tử lấp đầy
+    tr: dolgu
   forms:
     vi: [lấp đầy, phần lấp đầy]
   home: C1/07-direct-methods/06-dls-sparse
@@ -571,63 +681,77 @@
   term:
     en: discrete Laplacian
     vi: toán tử Laplace rời rạc
+    tr: ayrık Laplasyen
   forms:
     en: [model problem]
     vi: [bài toán mẫu]
+    tr: [model problem]
   home: C1/08-iterative-methods/01-itm-model
   prerequisites: [finite-difference-formula]
 - id: matrix-splitting
   term:
     en: splitting
     vi: phép tách
+    tr: matris parçalanışı
   forms:
     en: [splittings, matrix splitting]
     vi: [các phép tách, phép tách ma trận]
+    tr: [matris parçalanışı]
   home: C1/08-iterative-methods/02-itm-splitting
   prerequisites: [spectral-radius]
 - id: jacobi-iteration
   term:
     en: Jacobi iteration
     vi: phép lặp Jacobi
+    tr: Jacobi yöntemi
   forms:
     en: [Jacobi method]
     vi: [phương pháp Jacobi]
+    tr: [Jacobi yinelemesi]
   home: C1/08-iterative-methods/03-itm-jacobi-gs
   prerequisites: [matrix-splitting]
 - id: gauss-seidel-iteration
   term:
     en: Gauss-Seidel iteration
     vi: phép lặp Gauss-Seidel
+    tr: Gauss-Seidel yöntemi
   forms:
     en: [Gauss-Seidel method]
     vi: [phương pháp Gauss-Seidel]
+    tr: [Gauss-Seidel yinelemesi]
   home: C1/08-iterative-methods/03-itm-jacobi-gs
   prerequisites: [matrix-splitting]
 - id: successive-over-relaxation
   term:
     en: successive over-relaxation
     vi: giảm dư liên tiếp
+    tr: ardışık aşırı gevşetme
   forms:
     en: [SOR]
     vi: [phương pháp giảm dư liên tiếp, SOR]
+    tr: [SOR]
   home: C1/08-iterative-methods/04-itm-sor
   prerequisites: [gauss-seidel-iteration]
 - id: preconditioner
   term:
     en: preconditioner
     vi: bộ tiền điều kiện
+    tr: ön koşullandırıcı
   forms:
     en: [preconditioners, preconditioning]
     vi: [các bộ tiền điều kiện, tiền điều kiện, phép tiền điều kiện]
+    tr: [ön koşullandırma]
   home: C1/08-iterative-methods/07-itm-preconditioning
   prerequisites: [conjugate-gradient]
 - id: gmres-method
   term:
     en: GMRES
     vi: GMRES
+    tr: GMRES
   forms:
     en: [GMRES method]
     vi: [phương pháp GMRES]
+    tr: [GMRES yöntemi]
   home: C1/08-iterative-methods/07-itm-preconditioning
   prerequisites: [krylov-subspace]
 # Chapter 9 A first look at eigenvalue computation
@@ -635,45 +759,54 @@
   term:
     en: condition number of an eigenvalue
     vi: số điều kiện của trị riêng
+    tr: özdeğerin koşul sayısı
   forms:
     en: [eigenvalue condition number, condition number of the eigenvalue]
     vi: [số điều kiện của một trị riêng]
+    tr: [özdeğer koşul sayısı]
   home: C1/09-eigenvalue-computation/01-evc-conditioning
   prerequisites: [eigenvalue, condition-number]
 - id: power-method
   term:
     en: power method
     vi: phương pháp lũy thừa
+    tr: kuvvet yöntemi
   forms:
     en: [power iteration]
     vi: [phép lặp lũy thừa]
+    tr: [kuvvet yinelemesi]
   home: C1/09-eigenvalue-computation/02-evc-power
   prerequisites: [eigenvalue]
 - id: inverse-iteration
   term:
     en: inverse iteration
     vi: phép lặp nghịch đảo
+    tr: ters yineleme
   home: C1/09-eigenvalue-computation/03-evc-inverse
   prerequisites: [power-method]
 - id: rayleigh-quotient-iteration
   term:
     en: Rayleigh quotient iteration
     vi: phép lặp thương Rayleigh
+    tr: Rayleigh bölümü yinelemesi
   home: C1/09-eigenvalue-computation/03-evc-inverse
   prerequisites: [inverse-iteration, rayleigh-quotient]
 - id: simultaneous-iteration
   term:
     en: simultaneous iteration
     vi: phép lặp đồng thời
+    tr: eş zamanlı yineleme
   forms:
     en: [subspace iteration]
     vi: [phép lặp không gian con]
+    tr: [alt uzay yinelemesi]
   home: C1/09-eigenvalue-computation/04-evc-qr
   prerequisites: [power-method, qr-factorization]
 - id: matrix-deflation
   term:
     en: deflation
     vi: phép hạ bậc
+    tr: deflasyon
   forms:
     vi: [hạ bậc]
   home: C1/09-eigenvalue-computation/04-evc-qr
@@ -682,12 +815,14 @@
   term:
     en: Wilkinson shift
     vi: phép dịch Wilkinson
+    tr: Wilkinson kaydırması
   home: C1/09-eigenvalue-computation/04-evc-qr
   prerequisites: [hessenberg-matrix]
 - id: sturm-sequence
   term:
     en: Sturm sequence
     vi: dãy Sturm
+    tr: Sturm dizisi
   forms:
     en: [Sturm sequences]
     vi: [các dãy Sturm]
@@ -697,6 +832,7 @@
   term:
     en: Jacobi eigenvalue method
     vi: phương pháp Jacobi tìm trị riêng
+    tr: Jacobi özdeğer yöntemi
   home: C1/09-eigenvalue-computation/05-evc-sturm
   prerequisites: [eigenvalue]
 # Chapter 10 One-step methods for ODEs: Euler and Runge-Kutta
@@ -704,6 +840,7 @@
   term:
     en: one-step method
     vi: phương pháp một bước
+    tr: tek adımlı yöntem
   forms:
     en: [one-step methods]
     vi: [các phương pháp một bước]
@@ -713,20 +850,24 @@
   term:
     en: local truncation error
     vi: sai số chặt cụt địa phương
+    tr: yerel kesme hatası
   forms:
     en: [truncation error]
+    tr: [kesme hatası]
   home: C1/10-one-step-methods/02-osm-one-step
   prerequisites: [one-step-method]
 - id: global-error
   term:
     en: global error
     vi: sai số toàn cục
+    tr: global hata
   home: C1/10-one-step-methods/02-osm-one-step
   prerequisites: [one-step-method]
 - id: consistent-method
   term:
     en: consistent method
     vi: phương pháp nhất quán
+    tr: tutarlı yöntem
   forms:
     en: [consistent methods]
     vi: [các phương pháp nhất quán]
@@ -736,6 +877,7 @@
   term:
     en: order of a method
     vi: bậc của phương pháp
+    tr: yöntemin mertebesi
   forms:
     en: [order of the method]
   home: C1/10-one-step-methods/02-osm-one-step
@@ -744,6 +886,7 @@
   term:
     en: convergent method
     vi: phương pháp hội tụ
+    tr: yakınsak yöntem
   forms:
     en: [convergent methods]
     vi: [các phương pháp hội tụ]
@@ -753,12 +896,14 @@
   term:
     en: discrete Gronwall lemma
     vi: bổ đề Gronwall rời rạc
+    tr: ayrık Gronwall lemması
   home: C1/10-one-step-methods/02-osm-one-step
   prerequisites: [global-error]
 - id: taylor-method
   term:
     en: Taylor method
     vi: phương pháp Taylor
+    tr: Taylor yöntemi
   forms:
     en: [Taylor methods]
     vi: [các phương pháp Taylor]
@@ -768,6 +913,7 @@
   term:
     en: Runge-Kutta method
     vi: phương pháp Runge-Kutta
+    tr: Runge-Kutta yöntemi
   forms:
     en: [Runge-Kutta methods]
     vi: [các phương pháp Runge-Kutta]
@@ -777,6 +923,7 @@
   term:
     en: Butcher tableau
     vi: bảng Butcher
+    tr: Butcher tablosu
   forms:
     en: [Butcher tableaux]
     vi: [các bảng Butcher]
@@ -786,39 +933,47 @@
   term:
     en: classical Runge-Kutta method
     vi: phương pháp Runge-Kutta cổ điển
+    tr: klasik Runge-Kutta yöntemi
   forms:
     en: [RK4]
     vi: [RK4]
+    tr: [RK4]
   home: C1/10-one-step-methods/04-osm-runge-kutta
   prerequisites: [runge-kutta-method]
 - id: embedded-runge-kutta-pair
   term:
     en: embedded pair
     vi: cặp nhúng
+    tr: gömülü çift
   forms:
     en: [embedded pairs, embedded Runge-Kutta pair]
     vi: [các cặp nhúng, cặp Runge-Kutta nhúng]
+    tr: [gömülü Runge-Kutta çifti]
   home: C1/10-one-step-methods/05-osm-step-control
   prerequisites: [runge-kutta-method]
 - id: step-size-control
   term:
     en: step size control
     vi: điều khiển cỡ bước
+    tr: adım uzunluğu kontrolü
   home: C1/10-one-step-methods/05-osm-step-control
   prerequisites: [embedded-runge-kutta-pair]
 - id: implicit-euler-method
   term:
     en: implicit Euler method
     vi: phương pháp Euler ẩn
+    tr: kapalı Euler yöntemi
   forms:
     en: [backward Euler method]
     vi: [phương pháp Euler lùi]
+    tr: [geri Euler yöntemi]
   home: C1/10-one-step-methods/06-osm-implicit
   prerequisites: [euler-method]
 - id: trapezoidal-method
   term:
     en: trapezoidal method
     vi: phương pháp hình thang
+    tr: yamuk yöntemi
   home: C1/10-one-step-methods/06-osm-implicit
   prerequisites: [one-step-method, trapezoidal-rule]
 # Chapter 11 Linear multistep methods and Dahlquist's equivalence theorem
@@ -826,6 +981,7 @@
   term:
     en: Adams-Bashforth method
     vi: phương pháp Adams-Bashforth
+    tr: Adams-Bashforth yöntemi
   forms:
     en: [Adams-Bashforth methods]
     vi: [các phương pháp Adams-Bashforth]
@@ -835,6 +991,7 @@
   term:
     en: Adams-Moulton method
     vi: phương pháp Adams-Moulton
+    tr: Adams-Moulton yöntemi
   forms:
     en: [Adams-Moulton methods]
     vi: [các phương pháp Adams-Moulton]
@@ -844,6 +1001,7 @@
   term:
     en: predictor-corrector method
     vi: phương pháp dự báo và hiệu chỉnh
+    tr: öngörücü-düzeltici yöntem
   forms:
     en: [predictor-corrector methods]
     vi: [các phương pháp dự báo và hiệu chỉnh]
@@ -853,39 +1011,47 @@
   term:
     en: linear multistep method
     vi: phương pháp đa bước tuyến tính
+    tr: doğrusal çok adımlı yöntem
   forms:
     en: [linear multistep methods, multistep method]
     vi: [các phương pháp đa bước tuyến tính, phương pháp đa bước]
+    tr: [çok adımlı yöntem]
   home: C1/11-multistep-methods/02-lmm-general
   prerequisites: [adams-bashforth-method]
 - id: characteristic-polynomials-lmm
   term:
     en: characteristic polynomials of a multistep method
     vi: các đa thức đặc trưng của một phương pháp đa bước
+    tr: çok adımlı yöntemin karakteristik polinomları
   forms:
     en: [first characteristic polynomial, second characteristic polynomial]
     vi: [đa thức đặc trưng thứ nhất, đa thức đặc trưng thứ hai]
+    tr: [birinci karakteristik polinom, ikinci karakteristik polinom]
   home: C1/11-multistep-methods/02-lmm-general
   prerequisites: [linear-multistep-method]
 - id: error-constant
   term:
     en: error constant
     vi: hằng số sai số
+    tr: hata sabiti
   home: C1/11-multistep-methods/02-lmm-general
   prerequisites: [characteristic-polynomials-lmm, order-of-a-method]
 - id: backward-differentiation-formula
   term:
     en: backward differentiation formula
     vi: công thức vi phân lùi
+    tr: geriye doğru türev formülü
   forms:
     en: [backward differentiation formulas, BDF]
     vi: [các công thức vi phân lùi, BDF]
+    tr: [BDF]
   home: C1/11-multistep-methods/02-lmm-general
   prerequisites: [linear-multistep-method]
 - id: linear-difference-equation
   term:
     en: linear difference equation
     vi: phương trình sai phân tuyến tính
+    tr: doğrusal fark denklemi
   forms:
     en: [linear difference equations]
     vi: [các phương trình sai phân tuyến tính]
@@ -895,27 +1061,32 @@
   term:
     en: root condition
     vi: điều kiện nghiệm
+    tr: kök koşulu
   home: C1/11-multistep-methods/04-lmm-zero-stability
   prerequisites: [characteristic-polynomials-lmm]
 - id: zero-stability
   term:
     en: zero-stable
     vi: ổn định không
+    tr: sıfır kararlı
   forms:
     en: [zero-stability]
     vi: [tính ổn định không]
+    tr: [sıfır kararlılık]
   home: C1/11-multistep-methods/04-lmm-zero-stability
   prerequisites: [root-condition]
 - id: dahlquist-equivalence-theorem
   term:
     en: Dahlquist's equivalence theorem
     vi: định lý tương đương của Dahlquist
+    tr: Dahlquist denklik teoremi
   home: C1/11-multistep-methods/05-lmm-equivalence
   prerequisites: [zero-stability, consistent-method, convergent-method]
 - id: dahlquist-first-barrier
   term:
     en: first Dahlquist barrier
     vi: rào cản Dahlquist thứ nhất
+    tr: birinci Dahlquist engeli
   home: C1/11-multistep-methods/06-lmm-first-barrier
   prerequisites: [zero-stability, order-of-a-method]
 # Chapter 12 Stiffness, stability regions and the second Dahlquist barrier
@@ -923,78 +1094,94 @@
   term:
     en: stiff
     vi: cứng
+    tr: katı
   forms:
     en: [stiffness, stiff problem, stiff problems]
     vi: [tính cứng, bài toán cứng, các bài toán cứng]
+    tr: [katılık, katı problem]
   home: C1/12-stiffness/01-stf-stiffness
   prerequisites: [initial-value-problem]
 - id: dahlquist-test-equation
   term:
     en: test equation
     vi: phương trình thử
+    tr: test denklemi
   forms:
     en: [Dahlquist test equation]
     vi: [phương trình thử Dahlquist]
+    tr: [Dahlquist test denklemi]
   home: C1/12-stiffness/02-stf-regions
   prerequisites: [initial-value-problem]
 - id: stability-function
   term:
     en: stability function
     vi: hàm ổn định
+    tr: kararlılık fonksiyonu
   home: C1/12-stiffness/02-stf-regions
   prerequisites: [runge-kutta-method, dahlquist-test-equation]
 - id: region-of-absolute-stability
   term:
     en: region of absolute stability
     vi: miền ổn định tuyệt đối
+    tr: mutlak kararlılık bölgesi
   forms:
     en: [stability region, stability regions]
     vi: [miền ổn định, các miền ổn định]
+    tr: [kararlılık bölgesi]
   home: C1/12-stiffness/02-stf-regions
   prerequisites: [stability-function]
 - id: boundary-locus
   term:
     en: boundary locus
     vi: quỹ tích biên
+    tr: sınır eğrisi
   home: C1/12-stiffness/03-stf-multistep-regions
   prerequisites: [region-of-absolute-stability, characteristic-polynomials-lmm]
 - id: a-stability
   term:
     en: A-stable
     vi: A-ổn định
+    tr: A-kararlı
   forms:
     en: [A-stability]
     vi: [tính A-ổn định]
+    tr: [A-kararlılık]
   home: C1/12-stiffness/04-stf-a-stability
   prerequisites: [region-of-absolute-stability]
 - id: l-stability
   term:
     en: L-stable
     vi: L-ổn định
+    tr: L-kararlı
   forms:
     en: [L-stability]
     vi: [tính L-ổn định]
+    tr: [L-kararlılık]
   home: C1/12-stiffness/04-stf-a-stability
   prerequisites: [a-stability]
 - id: a-alpha-stability
   term:
     en: A(α)-stable
     vi: A(α)-ổn định
+    tr: A(α)-kararlı
   forms:
     en: [A(α)-stability]
     vi: [tính A(α)-ổn định]
+    tr: [A(α)-kararlılık]
   home: C1/12-stiffness/04-stf-a-stability
   prerequisites: [a-stability]
 - id: dahlquist-second-barrier
   term:
     en: second Dahlquist barrier
     vi: rào cản Dahlquist thứ hai
+    tr: ikinci Dahlquist engeli
   home: C1/12-stiffness/05-stf-second-barrier
   prerequisites: [a-stability, linear-multistep-method, error-constant]
 - id: order-star
   term:
     en: order star
     vi: sao bậc
+    tr: mertebe yıldızı
   forms:
     en: [order stars]
     vi: [các sao bậc]
@@ -1004,6 +1191,7 @@
   term:
     en: collocation method
     vi: phương pháp collocation
+    tr: kolokasyon yöntemi
   forms:
     en: [collocation methods]
     vi: [các phương pháp collocation]
@@ -1013,15 +1201,18 @@
   term:
     en: Gauss method
     vi: phương pháp Gauss
+    tr: Gauss yöntemi
   forms:
     en: [Gauss methods, Gauss-Legendre method]
     vi: [các phương pháp Gauss, phương pháp Gauss-Legendre]
+    tr: [Gauss-Legendre yöntemi]
   home: C1/12-stiffness/06-stf-implicit-rk
   prerequisites: [collocation-method, gaussian-quadrature]
 - id: radau-iia-method
   term:
     en: Radau IIA method
     vi: phương pháp Radau IIA
+    tr: Radau IIA yöntemi
   forms:
     en: [Radau IIA methods]
     vi: [các phương pháp Radau IIA]
@@ -1034,6 +1225,7 @@
   term:
     en: p-norm
     vi: chuẩn p
+    tr: p-norm
   forms:
     en: [$p$-norm, p-norms, $p$-norms]
     vi: [chuẩn $p$, các chuẩn $p$]
@@ -1043,78 +1235,95 @@
   term:
     en: dual norm
     vi: chuẩn đối ngẫu
+    tr: dual norm
   forms:
     en: [dual norms, dual vector, dual vectors]
     vi: [các chuẩn đối ngẫu, vectơ đối ngẫu, các vectơ đối ngẫu]
+    tr: [dual vektör]
   home: C3/01-norms-conditioning/02-cond-vector-norms
   prerequisites: [norm]
 - id: absolute-norm
   term:
     en: absolute norm
     vi: chuẩn tuyệt đối
+    tr: mutlak norm
   forms:
     en: [absolute norms, absolute]
     vi: [các chuẩn tuyệt đối, tuyệt đối]
+    tr: [mutlak]
   home: C3/01-norms-conditioning/02-cond-vector-norms
   prerequisites: [norm, absolute-value]
 - id: monotone-norm
   term:
     en: monotone norm
     vi: chuẩn đơn điệu
+    tr: monoton norm
   forms:
     en: [monotone norms, monotone]
     vi: [các chuẩn đơn điệu, đơn điệu]
+    tr: [monoton]
   home: C3/01-norms-conditioning/02-cond-vector-norms
   prerequisites: [norm]
 - id: consistent-matrix-norm
   term:
     en: consistent
     vi: tương thích
+    tr: tutarlı
   forms:
     en: [consistent norm, consistent norms, consistent matrix norm]
     vi: [chuẩn tương thích, các chuẩn tương thích, chuẩn ma trận tương thích]
+    tr: [tutarlı norm, tutarlı matris normu]
   home: C3/01-norms-conditioning/03-cond-matrix-norms
   prerequisites: [norm, operator-norm]
 - id: unitarily-invariant-norm
   term:
     en: unitarily invariant
     vi: bất biến unita
+    tr: üniter değişmez
   forms:
     en: [unitarily invariant norm, unitarily invariant norms]
     vi: [chuẩn bất biến unita, các chuẩn bất biến unita]
+    tr: [üniter değişmez norm]
   home: C3/01-norms-conditioning/03-cond-matrix-norms
   prerequisites: [norm, unitary-operator]
 - id: schatten-norm
   term:
     en: Schatten p-norm
     vi: chuẩn Schatten p
+    tr: Schatten p-norm
   forms:
     en: [Schatten $p$-norm, Schatten norm, Schatten norms]
     vi: [chuẩn Schatten $p$, chuẩn Schatten, các chuẩn Schatten]
+    tr: [Schatten normu]
   home: C3/01-norms-conditioning/03-cond-matrix-norms
   prerequisites: [singular-value, p-norm]
 - id: ky-fan-norm
   term:
     en: Ky Fan k-norm
     vi: chuẩn Ky Fan k
+    tr: Ky Fan k-norm
   forms:
     en: [Ky Fan $k$-norm, Ky Fan norm, Ky Fan norms]
     vi: [chuẩn Ky Fan $k$, chuẩn Ky Fan, các chuẩn Ky Fan]
+    tr: [Ky Fan normu]
   home: C3/01-norms-conditioning/03-cond-matrix-norms
   prerequisites: [singular-value]
 - id: distance-to-singularity
   term:
     en: distance to singularity
     vi: khoảng cách tới tập ma trận suy biến
+    tr: tekilliğe uzaklık
   forms:
     en: [distance to the singular matrices]
     vi: [khoảng cách tới các ma trận suy biến]
+    tr: [tekil matrislere uzaklık]
   home: C3/01-norms-conditioning/05-cond-distance
   prerequisites: [condition-number, operator-norm]
 - id: componentwise-condition-number
   term:
     en: componentwise condition number
     vi: số điều kiện theo thành phần
+    tr: bileşen bazında koşul sayısı
   forms:
     en: [componentwise condition numbers]
     vi: [các số điều kiện theo thành phần]
@@ -1124,6 +1333,7 @@
   term:
     en: Skeel's condition number
     vi: số điều kiện Skeel
+    tr: Skeel koşul sayısı
   forms:
     en: [Skeel condition number]
     vi: [số Skeel]
@@ -1133,9 +1343,11 @@
   term:
     en: equilibration
     vi: cân bằng hóa
+    tr: dengeleme
   forms:
     en: [row equilibration, equilibrated]
     vi: [cân bằng hóa hàng, đã cân bằng hóa]
+    tr: [dengelenmiş]
   home: C3/01-norms-conditioning/06-cond-componentwise
   prerequisites: [skeel-condition-number]
 
@@ -1144,33 +1356,40 @@
   term:
     en: sparsity pattern
     vi: mẫu thưa
+    tr: seyreklik deseni
   forms:
     en: [sparsity patterns, pattern of a matrix, nonzero structure]
     vi: [các mẫu thưa, cấu trúc khác không]
+    tr: [sıfır olmayan yapı]
   home: C3/08-sparse-direct/02-spm-storage
   prerequisites: [sparse-matrix]
 - id: compressed-sparse-row
   term:
     en: compressed sparse row format
     vi: định dạng hàng thưa nén
+    tr: sıkıştırılmış seyrek satır biçimi
   forms:
     en: [CSR, compressed sparse row, compressed row storage]
     vi: [CSR, lưu trữ hàng nén]
+    tr: [CSR]
   home: C3/08-sparse-direct/02-spm-storage
   prerequisites: [sparse-matrix, sparsity-pattern]
 - id: compressed-sparse-column
   term:
     en: compressed sparse column format
     vi: định dạng cột thưa nén
+    tr: sıkıştırılmış seyrek sütun biçimi
   forms:
     en: [CSC, compressed sparse column]
     vi: [CSC]
+    tr: [CSC]
   home: C3/08-sparse-direct/02-spm-storage
   prerequisites: [compressed-sparse-row]
 - id: spy-plot
   term:
     en: spy plot
     vi: biểu đồ mẫu thưa
+    tr: spy grafiği
   forms:
     en: [spy plots]
     vi: [các biểu đồ mẫu thưa]
@@ -1180,15 +1399,18 @@
   term:
     en: graph of a matrix
     vi: đồ thị của ma trận
+    tr: matrisin çizgesi
   forms:
     en: [graphs of matrices, adjacency graph of a matrix]
     vi: [các đồ thị của ma trận]
+    tr: [matrisin komşuluk çizgesi]
   home: C3/08-sparse-direct/03-spm-graph
   prerequisites: [sparsity-pattern, simple-graph, adjacency-matrix]
 - id: elimination-tree
   term:
     en: elimination tree
     vi: cây khử
+    tr: yok etme ağacı
   forms:
     en: [elimination trees, etree]
     vi: [các cây khử]
@@ -1198,42 +1420,51 @@
   term:
     en: symbolic factorization
     vi: phân tích ký hiệu
+    tr: sembolik ayrışım
   forms:
     en: [symbolic factorizations, symbolic phase]
     vi: [pha ký hiệu]
+    tr: [sembolik aşama]
   home: C3/08-sparse-direct/04-spm-etree
   prerequisites: [elimination-tree, fill-in]
 - id: envelope-of-matrix
   term:
     en: envelope of a matrix
     vi: bao của ma trận
+    tr: matrisin zarfı
   forms:
     en: [envelope, envelopes, profile of a matrix]
     vi: [bao, hình dạng của ma trận]
+    tr: [zarf, matrisin profili]
   home: C3/08-sparse-direct/05-spm-rcm
   prerequisites: [band-matrix, sparsity-pattern]
 - id: reverse-cuthill-mckee
   term:
     en: reverse Cuthill-McKee ordering
     vi: thứ tự Cuthill-McKee ngược
+    tr: ters Cuthill-McKee sıralaması
   forms:
     en: [reverse Cuthill-McKee, RCM, Cuthill-McKee ordering]
     vi: [Cuthill-McKee ngược, RCM]
+    tr: [ters Cuthill-McKee, Cuthill-McKee sıralaması]
   home: C3/08-sparse-direct/05-spm-rcm
   prerequisites: [envelope-of-matrix, breadth-first-search, matrix-graph]
 - id: minimum-degree-ordering
   term:
     en: minimum degree ordering
     vi: thứ tự bậc nhỏ nhất
+    tr: en küçük derece sıralaması
   forms:
     en: [minimum degree, minimum degree order, approximate minimum degree]
     vi: [bậc nhỏ nhất]
+    tr: [en küçük derece]
   home: C3/08-sparse-direct/06-spm-min-degree
   prerequisites: [matrix-graph, fill-in]
 - id: vertex-separator
   term:
     en: vertex separator
     vi: tập tách đỉnh
+    tr: köşe ayırıcı
   forms:
     en: [vertex separators]
     vi: [các tập tách đỉnh]
@@ -1243,15 +1474,18 @@
   term:
     en: nested dissection
     vi: chia cắt lồng nhau
+    tr: iç içe bölme
   forms:
     en: [nested dissection ordering, nested dissection order]
     vi: [thứ tự chia cắt lồng nhau]
+    tr: [iç içe bölme sıralaması]
   home: C3/08-sparse-direct/07-spm-nested-dissection
   prerequisites: [vertex-separator, elimination-tree, fill-in]
 - id: supernode
   term:
     en: supernode
     vi: siêu nút
+    tr: süperdüğüm
   forms:
     en: [supernodes, supernodal]
     vi: [các siêu nút]
@@ -1261,33 +1495,40 @@
   term:
     en: multifrontal method
     vi: phương pháp đa mặt trước
+    tr: çok cepheli yöntem
   forms:
     en: [multifrontal methods, frontal matrix]
     vi: [ma trận mặt trước]
+    tr: [cephe matrisi]
   home: C3/08-sparse-direct/07-spm-nested-dissection
   prerequisites: [elimination-tree, supernode, cholesky-factorization]
 - id: threshold-pivoting
   term:
     en: threshold pivoting
     vi: chọn trụ ngưỡng
+    tr: eşik pivotlama
   forms:
     en: [threshold partial pivoting]
     vi: [chọn phần tử trụ theo ngưỡng]
+    tr: [eşik kısmi pivotlama]
   home: C3/08-sparse-direct/07-spm-nested-dissection
   prerequisites: [partial-pivoting, sparse-matrix, lu-factorization]
 - id: m-matrix
   term:
     en: M-matrix
     vi: ma trận M
+    tr: M-matris
   forms:
     en: [M-matrices, Z-matrix, Z-matrices]
     vi: [các ma trận M, ma trận Z]
+    tr: [Z-matris]
   home: C3/09-classical-iteration/02-cit-m-matrices
   prerequisites: [spectral-radius, perron-root]
 - id: regular-splitting
   term:
     en: regular splitting
     vi: phép tách chính quy
+    tr: düzenli parçalanış
   forms:
     en: [regular splittings]
     vi: [các phép tách chính quy]
@@ -1297,21 +1538,25 @@
   term:
     en: property A
     vi: tính chất A
+    tr: A özelliği
   home: C3/09-classical-iteration/04-cit-young
   prerequisites: [matrix-graph, bipartite-graph]
 - id: consistently-ordered
   term:
     en: consistently ordered matrix
     vi: ma trận sắp thứ tự nhất quán
+    tr: tutarlı sıralı matris
   forms:
     en: [consistently ordered, consistent ordering, consistently ordered matrices]
     vi: [sắp thứ tự nhất quán, thứ tự nhất quán]
+    tr: [tutarlı sıralı, tutarlı sıralama]
   home: C3/09-classical-iteration/04-cit-young
   prerequisites: [property-a, jacobi-iteration]
 - id: red-black-ordering
   term:
     en: red-black ordering
     vi: thứ tự đỏ đen
+    tr: kırmızı-siyah sıralama
   forms:
     en: [red-black order]
     vi: [cách đánh số đỏ đen]
@@ -1321,27 +1566,33 @@
   term:
     en: Richardson iteration
     vi: phép lặp Richardson
+    tr: Richardson yöntemi
   forms:
     en: [Richardson method]
     vi: [phương pháp Richardson]
+    tr: [Richardson yinelemesi]
   home: C3/09-classical-iteration/05-cit-chebyshev
   prerequisites: [matrix-splitting]
 - id: chebyshev-semi-iteration
   term:
     en: Chebyshev semi-iteration
     vi: phép bán lặp Chebyshev
+    tr: Chebyshev yarı yinelemesi
   forms:
     en: [Chebyshev semi-iterative method, Chebyshev acceleration, Chebyshev iteration]
     vi: [phương pháp bán lặp Chebyshev, tăng tốc Chebyshev, phép lặp Chebyshev]
+    tr: [Chebyshev hızlandırması, Chebyshev yinelemesi]
   home: C3/09-classical-iteration/05-cit-chebyshev
   prerequisites: [richardson-iteration, chebyshev-polynomial]
 - id: ssor-method
   term:
     en: symmetric successive over-relaxation
     vi: giảm dư liên tiếp đối xứng
+    tr: simetrik ardışık aşırı gevşetme
   forms:
     en: [SSOR, SSOR method]
     vi: [SSOR, phương pháp SSOR]
+    tr: [SSOR]
   home: C3/09-classical-iteration/06-cit-ssor
   prerequisites: [successive-over-relaxation]
 
@@ -1350,15 +1601,18 @@
   term:
     en: Arnoldi process
     vi: quá trình Arnoldi
+    tr: Arnoldi süreci
   forms:
     en: [Arnoldi iteration, Arnoldi method, Arnoldi algorithm]
     vi: [phép lặp Arnoldi, phương pháp Arnoldi]
+    tr: [Arnoldi yöntemi, Arnoldi yinelemesi, Arnoldi algoritması]
   home: C3/10-arnoldi-lanczos/02-arn-arnoldi
   prerequisites: [krylov-subspace, hessenberg-matrix, gram-schmidt]
 - id: rayleigh-ritz
   term:
     en: Rayleigh-Ritz procedure
     vi: thủ tục Rayleigh-Ritz
+    tr: Rayleigh-Ritz yöntemi
   forms:
     en: [Rayleigh-Ritz method]
     vi: [phương pháp Rayleigh-Ritz]
@@ -1368,48 +1622,57 @@
   term:
     en: Ritz value
     vi: giá trị Ritz
+    tr: Ritz değeri
   home: C3/10-arnoldi-lanczos/03-arn-ritz
   prerequisites: [rayleigh-ritz]
 - id: ritz-vector
   term:
     en: Ritz vector
     vi: vectơ Ritz
+    tr: Ritz vektörü
   home: C3/10-arnoldi-lanczos/03-arn-ritz
   prerequisites: [rayleigh-ritz, eigenvector]
 - id: harmonic-ritz-value
   term:
     en: harmonic Ritz value
     vi: giá trị Ritz điều hòa
+    tr: harmonik Ritz değeri
   home: C3/10-arnoldi-lanczos/03-arn-ritz
   prerequisites: [ritz-value]
 - id: lanczos-iteration
   term:
     en: Lanczos process
     vi: quá trình Lanczos
+    tr: Lanczos süreci
   forms:
     en: [Lanczos iteration, Lanczos method, Lanczos algorithm]
     vi: [phép lặp Lanczos, phương pháp Lanczos]
+    tr: [Lanczos yöntemi, Lanczos yinelemesi, Lanczos algoritması]
   home: C3/10-arnoldi-lanczos/04-arn-lanczos
   prerequisites: [arnoldi-iteration, tridiagonal-matrix, orthogonal-polynomial]
 - id: ghost-eigenvalue
   term:
     en: ghost eigenvalue
     vi: trị riêng ma
+    tr: hayalet özdeğer
   home: C3/10-arnoldi-lanczos/06-arn-finite
   prerequisites: [lanczos-iteration, machine-epsilon]
 - id: selective-reorthogonalization
   term:
     en: selective reorthogonalization
     vi: trực giao hóa lại chọn lọc
+    tr: seçici yeniden ortogonalleştirme
   home: C3/10-arnoldi-lanczos/06-arn-finite
   prerequisites: [lanczos-iteration, ritz-vector]
 - id: implicit-restart
   term:
     en: implicit restart
     vi: khởi động lại ẩn
+    tr: kapalı yeniden başlatma
   forms:
     en: [implicitly restarted Arnoldi method, implicitly restarted Lanczos method]
     vi: [phương pháp Arnoldi khởi động lại ẩn, phương pháp Lanczos khởi động lại ẩn]
+    tr: [kapalı yeniden başlatılan Arnoldi yöntemi, kapalı yeniden başlatılan Lanczos yöntemi]
   home: C3/10-arnoldi-lanczos/07-arn-restart
   prerequisites: [arnoldi-iteration, hessenberg-matrix]
 
@@ -1418,69 +1681,83 @@
   term:
     en: fused multiply-add
     vi: phép nhân cộng hợp nhất
+    tr: birleşik çarpma-toplama
   forms:
     en: [FMA, fused multiply-adds]
     vi: [FMA, các phép nhân cộng hợp nhất]
+    tr: [FMA]
   home: C3/02-backward-stability/02-bks-model
   prerequisites: [standard-model-floating-point]
 - id: half-precision
   term:
     en: half precision
     vi: độ chính xác nửa
+    tr: yarım duyarlık
   forms:
     en: [bfloat16, half-precision]
     vi: [bfloat16]
+    tr: [bfloat16]
   home: C3/02-backward-stability/02-bks-model
   prerequisites: [floating-point-number, unit-roundoff]
 - id: forward-stability
   term:
     en: forward stable
     vi: ổn định thuận
+    tr: ileri kararlı
   forms:
     en: [forward stability]
     vi: [tính ổn định thuận]
+    tr: [ileri kararlılık]
   home: C3/02-backward-stability/04-bks-stability
   prerequisites: [backward-stability, relative-condition-number]
 - id: mixed-stability
   term:
     en: mixed forward-backward stable
     vi: ổn định hỗn hợp thuận ngược
+    tr: karma ileri-geri kararlı
   forms:
     en: [mixed stability, mixed stable]
     vi: [tính ổn định hỗn hợp, ổn định hỗn hợp]
+    tr: [karma kararlılık, karma kararlı]
   home: C3/02-backward-stability/04-bks-stability
   prerequisites: [backward-stability, forward-stability]
 - id: normwise-backward-error
   term:
     en: normwise backward error
     vi: sai số ngược theo chuẩn
+    tr: norm bazında geri hata
   home: C3/02-backward-stability/05-bks-backward-error
   prerequisites: [backward-error, condition-number]
 - id: componentwise-backward-error
   term:
     en: componentwise backward error
     vi: sai số ngược theo thành phần
+    tr: bileşen bazında geri hata
   home: C3/02-backward-stability/05-bks-backward-error
   prerequisites: [normwise-backward-error, componentwise-condition-number]
 - id: running-error-bound
   term:
     en: running error bound
     vi: cận sai số chạy cùng phép tính
+    tr: yürüyen hata sınırı
   forms:
     en: [running error bounds, running bound]
     vi: [các cận sai số chạy cùng phép tính, cận chạy cùng phép tính]
+    tr: [yürüyen sınır]
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [standard-model-floating-point]
 - id: stochastic-rounding
   term:
     en: stochastic rounding
     vi: làm tròn ngẫu nhiên
+    tr: stokastik yuvarlama
   home: C3/02-backward-stability/07-bks-precision
   prerequisites: [standard-model-floating-point, unit-roundoff]
 - id: mixed-precision
   term:
     en: mixed precision
     vi: độ chính xác hỗn hợp
+    tr: karma duyarlık
   forms:
     en: [Mixed precision, mixed-precision]
     vi: [Độ chính xác hỗn hợp]
@@ -1491,30 +1768,36 @@
   term:
     en: blocked algorithm
     vi: thuật toán khối
+    tr: bloklu algoritma
   forms:
     en: [blocked algorithms, blocked LU]
     vi: [các thuật toán khối, LU khối]
+    tr: [bloklu LU]
   home: C3/03-lu-cholesky/02-luc-lu
   prerequisites: [lu-factorization, matrix-product]
 - id: blas
   term:
     en: BLAS
     vi: BLAS
+    tr: BLAS
   forms:
     en: [level-3 BLAS, level 3 BLAS, Basic Linear Algebra Subprograms]
     vi: [BLAS cấp 3, các chương trình con đại số tuyến tính cơ bản]
+    tr: [3. düzey BLAS]
   home: C3/03-lu-cholesky/02-luc-lu
   prerequisites: [matrix-product]
 - id: rook-pivoting
   term:
     en: rook pivoting
     vi: chọn trụ kiểu quân xe
+    tr: kale pivotlama
   home: C3/03-lu-cholesky/03-luc-pivoting
   prerequisites: [partial-pivoting, complete-pivoting, pivot-growth-factor]
 - id: schur-complement
   term:
     en: Schur complement
     vi: phần bù Schur
+    tr: Schur tümleyeni
   forms:
     en: [Schur complements]
     vi: [các phần bù Schur]
@@ -1524,24 +1807,29 @@
   term:
     en: LDLᵀ factorization
     vi: phân tích LDLᵀ
+    tr: LDLᵀ ayrışımı
   forms:
     en: [LDLT factorization, LDLᵀ factorizations]
     vi: [phân tích LDLT, các phân tích LDLᵀ]
+    tr: [LDLT ayrışımı]
   home: C3/03-lu-cholesky/05-luc-symmetric
   prerequisites: [symmetric-matrix, cholesky-factorization]
 - id: bunch-kaufman-pivoting
   term:
     en: Bunch-Kaufman pivoting
     vi: chọn trụ Bunch-Kaufman
+    tr: Bunch-Kaufman pivotlama
   home: C3/03-lu-cholesky/05-luc-symmetric
   prerequisites: [ldlt-factorization, pivot-growth-factor]
 - id: condition-estimator
   term:
     en: condition estimator
     vi: bộ ước lượng số điều kiện
+    tr: koşul kestiricisi
   forms:
     en: [condition estimators, condition estimation]
     vi: [các bộ ước lượng số điều kiện, ước lượng số điều kiện]
+    tr: [koşul kestirimi]
   home: C3/03-lu-cholesky/06-luc-estimate
   prerequisites: [condition-number, lu-factorization]
 # C4 Optimization
@@ -1550,6 +1838,7 @@
   term:
     en: convex combination
     vi: tổ hợp lồi
+    tr: dışbükey bileşim
   forms:
     en: [convex combinations]
     vi: [các tổ hợp lồi]
@@ -1559,6 +1848,7 @@
   term:
     en: convex hull
     vi: bao lồi
+    tr: dışbükey örtü
   forms:
     en: [convex hulls]
     vi: [các bao lồi]
@@ -1569,6 +1859,7 @@
   term:
     en: Carathéodory's theorem
     vi: định lý Carathéodory
+    tr: Carathéodory teoremi
   forms:
     en: [theorem of Carathéodory]
     vi: []
@@ -1578,6 +1869,7 @@
   term:
     en: affine hull
     vi: bao afin
+    tr: afin örtü
   forms:
     en: [affine hulls]
     vi: [các bao afin]
@@ -1588,6 +1880,7 @@
   term:
     en: relative interior
     vi: phần trong tương đối
+    tr: bağıl iç
   forms:
     en: [relative interiors]
     vi: []
@@ -1598,6 +1891,7 @@
   term:
     en: convex cone
     vi: nón lồi
+    tr: dışbükey koni
   forms:
     en: [convex cones]
     vi: [các nón lồi]
@@ -1608,6 +1902,7 @@
   term:
     en: conic combination
     vi: tổ hợp nón
+    tr: konik bileşim
   forms:
     en: [conic combinations]
     vi: [các tổ hợp nón]
@@ -1617,6 +1912,7 @@
   term:
     en: dual cone
     vi: nón đối ngẫu
+    tr: dual koni
   forms:
     en: [dual cones]
     vi: [các nón đối ngẫu]
@@ -1627,24 +1923,29 @@
   term:
     en: self-dual cone
     vi: nón tự đối ngẫu
+    tr: öz-dual koni
   forms:
     en: [self-dual cones, self-dual]
     vi: [các nón tự đối ngẫu, tự đối ngẫu]
+    tr: [öz-dual]
   home: C4/01-convex-sets/03-cvxs-cones
   prerequisites: [dual-cone]
 - id: convex-projection
   term:
     en: projection onto a convex set
     vi: phép chiếu lên tập lồi
+    tr: dışbükey kümeye izdüşüm
   forms:
     en: [metric projection, projections onto convex sets]
     vi: [phép chiếu mêtric]
+    tr: [metrik izdüşüm]
   home: C4/01-convex-sets/04-cvxs-projection
   prerequisites: [convex-set, closed-set, euclidean-distance, orthogonal-projection]
 - id: separating-hyperplane
   term:
     en: separating hyperplane
     vi: siêu phẳng tách
+    tr: ayıran hiperdüzlem
   forms:
     en: [separating hyperplanes]
     vi: [các siêu phẳng tách]
@@ -1654,15 +1955,18 @@
   term:
     en: supporting hyperplane
     vi: siêu phẳng tựa
+    tr: destek hiperdüzlemi
   forms:
     en: [supporting hyperplanes, supporting line, supporting lines]
     vi: [các siêu phẳng tựa, đường thẳng tựa]
+    tr: [destek doğrusu]
   home: C4/01-convex-sets/05-cvxs-separation
   prerequisites: [hyperplane, convex-set, boundary]
 - id: farkas-lemma-cones
   term:
     en: Farkas's lemma
     vi: bổ đề Farkas về nón
+    tr: Farkas lemması
   forms:
     en: []
     vi: []
@@ -1672,6 +1976,7 @@
   term:
     en: theorem of the alternative
     vi: định lý luân phiên
+    tr: alternatif teoremi
   forms:
     en: [theorems of the alternative]
     vi: [các định lý luân phiên]
@@ -1681,15 +1986,18 @@
   term:
     en: polyhedron
     vi: tập đa diện
+    tr: çokyüzlü
   forms:
     en: [polyhedra, polyhedral set, polyhedral sets]
     vi: [các tập đa diện]
+    tr: [çokyüzlü küme]
   home: C4/01-convex-sets/07-cvxs-polyhedra
   prerequisites: [hyperplane, linear-inequality, convex-set]
 - id: polytope
   term:
     en: polytope
     vi: đa diện lồi
+    tr: politop
   forms:
     en: [polytopes]
     vi: [các đa diện lồi]
@@ -1699,6 +2007,7 @@
   term:
     en: extreme point
     vi: điểm cực biên
+    tr: uç nokta
   forms:
     en: [extreme points]
     vi: [các điểm cực biên]
@@ -1708,6 +2017,7 @@
 - id: givens-rotation
   term:
     en: Givens rotation
+    tr: Givens dönmesi
   forms:
     en: [Givens rotations]
   home: C3/04-qr-least-squares/03-qrl-givens
@@ -1715,31 +2025,37 @@
 - id: wy-representation
   term:
     en: WY representation
+    tr: WY gösterimi
   home: C3/04-qr-least-squares/02-qrl-householder
   prerequisites: [householder-reflection]
 - id: classical-gram-schmidt
   term:
     en: classical Gram-Schmidt
+    tr: klasik Gram-Schmidt
   home: C3/04-qr-least-squares/01-qrl-opening
   prerequisites: [gram-schmidt]
 - id: modified-gram-schmidt
   term:
     en: modified Gram-Schmidt
+    tr: değiştirilmiş Gram-Schmidt
   home: C3/04-qr-least-squares/01-qrl-opening
   prerequisites: [gram-schmidt]
 - id: loss-of-orthogonality
   term:
     en: loss of orthogonality
+    tr: ortogonallik kaybı
   home: C3/04-qr-least-squares/01-qrl-opening
   prerequisites: [orthogonal-matrix, condition-number]
 - id: column-pivoting
   term:
     en: column pivoting
+    tr: sütun pivotlama
   home: C3/04-qr-least-squares/07-qrl-pivoting
   prerequisites: [qr-factorization, householder-reflection]
 - id: rank-revealing-qr
   term:
     en: rank-revealing QR factorization
+    tr: rank belirleyen QR ayrışımı
   forms:
     en: [rank-revealing QR factorizations]
   home: C3/04-qr-least-squares/07-qrl-pivoting
@@ -1747,6 +2063,7 @@
 - id: augmented-system
   term:
     en: augmented system
+    tr: genişletilmiş sistem
   forms:
     en: [augmented systems]
   home: C3/04-qr-least-squares/06-qrl-ls-condition
@@ -1754,6 +2071,7 @@
 - id: kahan-matrix
   term:
     en: Kahan matrix
+    tr: Kahan matrisi
   forms:
     en: [Kahan matrices]
   home: C3/04-qr-least-squares/07-qrl-pivoting
@@ -1763,6 +2081,7 @@
   term:
     en: epigraph
     vi: trên đồ thị
+    tr: epigraf
   forms:
     en: [epigraphs]
     vi: [các trên đồ thị]
@@ -1772,6 +2091,7 @@
   term:
     en: sublevel set
     vi: tập mức dưới
+    tr: alt düzey kümesi
   forms:
     en: [sublevel sets]
     vi: [các tập mức dưới]
@@ -1781,9 +2101,11 @@
   term:
     en: strongly convex
     vi: lồi mạnh
+    tr: kuvvetli dışbükey
   forms:
     en: [strongly convex function, strongly convex functions, strong convexity]
     vi: [hàm lồi mạnh, các hàm lồi mạnh, tính lồi mạnh]
+    tr: [kuvvetli dışbükey fonksiyon, kuvvetli dışbükeylik]
   home: C4/02-convex-functions/04-cvxf-strong-smooth
   prerequisites: [convex-function-rn]
   mathlib: StrongConvexOn
@@ -1791,15 +2113,18 @@
   term:
     en: L-smooth
     vi: L-trơn
+    tr: L-düzgün
   forms:
     en: [L-smooth function, L-smooth functions, Lipschitz gradient]
     vi: [hàm L-trơn, các hàm L-trơn, gradient Lipschitz]
+    tr: [L-düzgün fonksiyon]
   home: C4/02-convex-functions/04-cvxf-strong-smooth
   prerequisites: [lipschitz-map, gradient]
 - id: descent-lemma
   term:
     en: descent lemma
     vi: bổ đề giảm
+    tr: iniş lemması
   forms:
     en: []
     vi: []
@@ -1809,6 +2134,7 @@
   term:
     en: subgradient
     vi: dưới gradient
+    tr: alt gradyan
   forms:
     en: [subgradients]
     vi: [các dưới gradient]
@@ -1818,6 +2144,7 @@
   term:
     en: subdifferential
     vi: dưới vi phân
+    tr: alt diferansiyel
   forms:
     en: [subdifferentials]
     vi: [các dưới vi phân]
@@ -1827,6 +2154,7 @@
   term:
     en: indicator function of a set
     vi: hàm chỉ của một tập
+    tr: kümenin gösterge fonksiyonu
   forms:
     en: [indicator functions of sets]
     vi: [các hàm chỉ của tập]
@@ -1836,15 +2164,18 @@
   term:
     en: convex conjugate
     vi: liên hợp lồi
+    tr: dışbükey eşlenik
   forms:
     en: [Fenchel conjugate, conjugate function, conjugate functions]
     vi: [liên hợp Fenchel, hàm liên hợp, các hàm liên hợp]
+    tr: [Fenchel eşleniği, eşlenik fonksiyon]
   home: C4/02-convex-functions/06-cvxf-conjugate
   prerequisites: [convex-function-rn, supremum]
 - id: fenchel-young-inequality
   term:
     en: Fenchel-Young inequality
     vi: bất đẳng thức Fenchel-Young
+    tr: Fenchel-Young eşitsizliği
   forms:
     en: []
     vi: []
@@ -1854,18 +2185,22 @@
   term:
     en: log-sum-exp
     vi: log-sum-exp
+    tr: log-sum-exp
   forms:
     en: [log-sum-exp function]
     vi: [hàm log-sum-exp]
+    tr: [log-sum-exp fonksiyonu]
   home: C4/02-convex-functions/01-cvxf-definition
   prerequisites: [convex-function-rn, logarithm]
 - id: quasiconvex-function
   term:
     en: quasiconvex
     vi: tựa lồi
+    tr: yarı dışbükey
   forms:
     en: [quasiconvex function, quasiconvex functions]
     vi: [hàm tựa lồi, các hàm tựa lồi]
+    tr: [yarı dışbükey fonksiyon]
   home: C4/02-convex-functions/07-cvxf-quasiconvex
   prerequisites: [sublevel-set]
   mathlib: QuasiconvexOn
@@ -1873,8 +2208,10 @@
   term:
     en: log-concave
     vi: lõm loga
+    tr: log-içbükey
   forms:
     en: [log-concave function, log-concave functions]
     vi: [hàm lõm loga, các hàm lõm loga]
+    tr: [log-içbükey fonksiyon]
   home: C4/02-convex-functions/07-cvxf-quasiconvex
   prerequisites: [quasiconvex-function, logarithm]

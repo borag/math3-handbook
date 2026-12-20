@@ -9,6 +9,7 @@
   term:
     en: topology
     vi: tôpô
+    tr: topoloji
   forms:
     en: [topologies]
     vi: [tôpô]
@@ -19,9 +20,11 @@
   term:
     en: topological space
     vi: không gian tôpô
+    tr: topolojik uzay
   forms:
     en: [topological spaces, space, spaces]
     vi: [không gian]
+    tr: [uzay]
   home: G1/01-spaces-and-bases/01-tsp-axioms
   prerequisites: [topology]
   mathlib: TopologicalSpace
@@ -29,9 +32,11 @@
   term:
     en: open set of a topological space
     vi: tập mở trong không gian tôpô
+    tr: topolojik uzayda açık küme
   forms:
     en: [open set, open sets, open]
     vi: [tập mở, mở]
+    tr: [açık küme, açık]
   home: G1/01-spaces-and-bases/01-tsp-axioms
   prerequisites: [topological-space, metric-open-set]
   mathlib: IsOpen
@@ -39,6 +44,7 @@
   term:
     en: discrete topology
     vi: tôpô rời rạc
+    tr: ayrık topoloji
   forms:
     en: [discrete space, discrete]
     vi: [không gian rời rạc]
@@ -49,6 +55,7 @@
   term:
     en: indiscrete topology
     vi: tôpô thô
+    tr: aşikâr topoloji
   forms:
     en: [indiscrete space, indiscrete]
     vi: [không gian thô]
@@ -58,6 +65,7 @@
   term:
     en: cofinite topology
     vi: tôpô đối hữu hạn
+    tr: sonlu tümleyenler topolojisi
   forms:
     en: [cofinite]
     vi: [đối hữu hạn]
@@ -68,6 +76,7 @@
   term:
     en: cocountable topology
     vi: tôpô đối đếm được
+    tr: sayılabilir tümleyenler topolojisi
   forms:
     en: [cocountable]
     vi: [đối đếm được]
@@ -77,6 +86,7 @@
   term:
     en: Sierpiński space
     vi: không gian Sierpiński
+    tr: Sierpiński uzayı
   forms:
     en: []
     vi: []
@@ -88,9 +98,11 @@
   term:
     en: closed set of a topological space
     vi: tập đóng trong không gian tôpô
+    tr: topolojik uzayda kapalı küme
   forms:
     en: [closed set, closed sets, closed]
     vi: [tập đóng, đóng]
+    tr: [kapalı küme, kapalı]
   home: G1/01-spaces-and-bases/02-tsp-closed
   prerequisites: [top-open-set, complement, metric-closed-set]
   mathlib: IsClosed
@@ -98,9 +110,11 @@
   term:
     en: closure of a set of a topological space
     vi: bao đóng của một tập trong không gian tôpô
+    tr: topolojik uzayda bir kümenin kapanışı
   forms:
     en: [closure, closures]
     vi: [bao đóng]
+    tr: [kapanış]
   home: G1/01-spaces-and-bases/02-tsp-closed
   prerequisites: [top-closed-set, metric-closure]
   mathlib: closure
@@ -108,9 +122,11 @@
   term:
     en: interior of a set of a topological space
     vi: phần trong của một tập trong không gian tôpô
+    tr: topolojik uzayda bir kümenin içi
   forms:
     en: [interior]
     vi: [phần trong]
+    tr: [iç]
   home: G1/01-spaces-and-bases/02-tsp-closed
   prerequisites: [top-open-set, metric-interior]
   mathlib: interior
@@ -118,9 +134,11 @@
   term:
     en: boundary of a set of a topological space
     vi: biên của một tập trong không gian tôpô
+    tr: topolojik uzayda bir kümenin sınırı
   forms:
     en: [boundary]
     vi: [biên]
+    tr: [sınır]
   home: G1/01-spaces-and-bases/02-tsp-closed
   prerequisites: [top-closure, top-interior, metric-boundary]
   mathlib: frontier
@@ -128,9 +146,11 @@
   term:
     en: limit point of a set of a topological space
     vi: điểm giới hạn của một tập trong không gian tôpô
+    tr: topolojik uzayda bir kümenin yığılma noktası
   forms:
     en: [limit point, limit points]
     vi: [điểm giới hạn]
+    tr: [yığılma noktası]
   home: G1/01-spaces-and-bases/02-tsp-closed
   prerequisites: [top-open-set, limit-point]
   mathlib: AccPt
@@ -138,6 +158,7 @@
   term:
     en: Kuratowski closure operator
     vi: toán tử bao đóng Kuratowski
+    tr: Kuratowski kapanış operatörü
   forms:
     en: [closure operator, closure operators]
     vi: [toán tử bao đóng]
@@ -147,9 +168,11 @@
   term:
     en: neighbourhood of a point of a topological space
     vi: lân cận của một điểm trong không gian tôpô
+    tr: topolojik uzayda bir noktanın komşuluğu
   forms:
     en: [neighbourhood, neighbourhoods]
     vi: [lân cận]
+    tr: [komşuluk]
   home: G1/01-spaces-and-bases/03-tsp-neighbourhoods
   prerequisites: [top-open-set]
   mathlib: nhds
@@ -157,9 +180,11 @@
   term:
     en: convergent sequence of a topological space
     vi: dãy hội tụ trong không gian tôpô
+    tr: topolojik uzayda yakınsak dizi
   forms:
     en: [converges, convergent, limit, limits]
     vi: [hội tụ, giới hạn]
+    tr: [yakınsar, yakınsak, limit]
   home: G1/01-spaces-and-bases/03-tsp-neighbourhoods
   prerequisites: [top-neighbourhood, sequence, metric-limit]
   mathlib: Filter.Tendsto
@@ -167,9 +192,11 @@
   term:
     en: basis for a topology
     vi: cơ sở của tôpô
+    tr: topoloji tabanı
   forms:
     en: [basis, bases, basis sets]
     vi: [cơ sở]
+    tr: [taban]
   home: G1/01-spaces-and-bases/04-tsp-bases
   prerequisites: [topology]
   mathlib: TopologicalSpace.IsTopologicalBasis
@@ -177,15 +204,18 @@
   term:
     en: finer topology
     vi: tôpô mịn hơn
+    tr: daha ince topoloji
   forms:
     en: [finer, coarser, strictly finer]
     vi: [mịn hơn, thô hơn, mịn hơn thực sự]
+    tr: [daha ince, daha kaba, kesin olarak daha ince]
   home: G1/01-spaces-and-bases/04-tsp-bases
   prerequisites: [topology]
 - id: sorgenfrey-line
   term:
     en: Sorgenfrey line
     vi: đường thẳng Sorgenfrey
+    tr: Sorgenfrey doğrusu
   forms:
     en: []
     vi: []
@@ -195,6 +225,7 @@
   term:
     en: subbasis
     vi: tiền cơ sở
+    tr: alt taban
   forms:
     en: [subbases]
     vi: [tiền cơ sở]
@@ -205,6 +236,7 @@
   term:
     en: order topology
     vi: tôpô thứ tự
+    tr: sıralama topolojisi
   forms:
     en: []
     vi: []
@@ -217,9 +249,11 @@
   term:
     en: continuous map
     vi: ánh xạ liên tục
+    tr: sürekli dönüşüm
   forms:
     en: [continuous maps, continuous]
     vi: [liên tục]
+    tr: [sürekli]
   home: G1/02-maps-and-homeomorphisms/01-tmap-continuity
   prerequisites: [top-open-set, continuous-map]
   mathlib: Continuous
@@ -228,9 +262,11 @@
   term:
     en: homeomorphism
     vi: phép đồng phôi
+    tr: homeomorfizma
   forms:
     en: [homeomorphisms, homeomorphic]
     vi: [đồng phôi]
+    tr: [homeomorf]
   home: G1/02-maps-and-homeomorphisms/03-tmap-homeomorphisms
   prerequisites: [top-continuous-map, homeomorphism]
   mathlib: Homeomorph
@@ -238,9 +274,11 @@
   term:
     en: embedding
     vi: phép nhúng
+    tr: gömme
   forms:
     en: [embeddings, embedded]
     vi: [nhúng]
+    tr: [gömülü]
   home: G1/02-maps-and-homeomorphisms/03-tmap-homeomorphisms
   prerequisites: [top-homeomorphism]
   mathlib: Topology.IsEmbedding
@@ -248,6 +286,7 @@
   term:
     en: open map
     vi: ánh xạ mở
+    tr: açık dönüşüm
   forms:
     en: [open maps]
     vi: []
@@ -258,6 +297,7 @@
   term:
     en: closed map
     vi: ánh xạ đóng
+    tr: kapalı dönüşüm
   forms:
     en: [closed maps]
     vi: []
@@ -268,6 +308,7 @@
   term:
     en: initial topology
     vi: tôpô đầu
+    tr: başlangıç topolojisi
   forms:
     en: [initial topologies]
     vi: []
@@ -278,6 +319,7 @@
   term:
     en: final topology
     vi: tôpô cuối
+    tr: varış topolojisi
   forms:
     en: [final topologies]
     vi: []
@@ -290,9 +332,11 @@
   term:
     en: subspace topology
     vi: tôpô con
+    tr: alt uzay topolojisi
   forms:
     en: [topological subspace]
     vi: [không gian con tôpô]
+    tr: [topolojik alt uzay]
   home: G1/03-subspaces-products-quotients/01-spq-subspaces
   prerequisites: [topology, initial-topology, relatively-open]
   mathlib: instTopologicalSpaceSubtype
@@ -301,9 +345,11 @@
   term:
     en: product topology
     vi: tôpô tích
+    tr: çarpım topolojisi
   forms:
     en: [product of spaces, product space]
     vi: [không gian tích]
+    tr: [çarpım uzayı]
   home: G1/03-subspaces-products-quotients/02-spq-products
   prerequisites: [initial-topology, cartesian-product, indexed-family, product-metric]
   mathlib: Pi.topologicalSpace
@@ -311,6 +357,7 @@
   term:
     en: box topology
     vi: tôpô hộp
+    tr: kutu topolojisi
   forms:
     en: []
     vi: []
@@ -320,9 +367,11 @@
   term:
     en: quotient topology
     vi: tôpô thương
+    tr: bölüm topolojisi
   forms:
     en: [quotient space, quotient spaces]
     vi: [không gian thương]
+    tr: [bölüm uzayı]
   home: G1/03-subspaces-products-quotients/03-spq-quotients
   prerequisites: [final-topology, equivalence-relation, quotient-set]
   mathlib: instTopologicalSpaceQuotient
@@ -330,6 +379,7 @@
   term:
     en: quotient map
     vi: ánh xạ thương
+    tr: bölüm dönüşümü
   forms:
     en: [quotient maps]
     vi: []
@@ -340,6 +390,7 @@
   term:
     en: wedge sum
     vi: tổng nêm
+    tr: kama toplamı
   forms:
     en: [wedge]
     vi: []
@@ -349,6 +400,7 @@
   term:
     en: adjunction space
     vi: không gian dán
+    tr: yapıştırma uzayı
   forms:
     en: [adjunction spaces]
     vi: []
@@ -359,6 +411,7 @@
   term:
     en: topological group
     vi: nhóm tôpô
+    tr: topolojik grup
   forms:
     en: [topological groups]
     vi: []
@@ -369,6 +422,7 @@
   term:
     en: orbit space
     vi: không gian quỹ đạo
+    tr: yörünge uzayı
   forms:
     en: [orbit spaces]
     vi: []
@@ -381,9 +435,11 @@
   term:
     en: connected space
     vi: không gian liên thông
+    tr: bağlantılı uzay
   forms:
     en: [connected, connected spaces, connected set, connected sets]
     vi: [liên thông, tập liên thông]
+    tr: [bağlantılı]
   home: G1/04-connected-spaces/01-tcon-connected
   prerequisites: [topology, subspace-topology, connected-set]
   mathlib: ConnectedSpace
@@ -392,9 +448,11 @@
   term:
     en: component
     vi: thành phần liên thông
+    tr: bileşen
   forms:
     en: [components, connected component, connected components]
     vi: [thành phần]
+    tr: [bağlantılı bileşen]
   home: G1/04-connected-spaces/03-tcon-components
   prerequisites: [top-connected-space, metric-connected-component]
   mathlib: connectedComponent
@@ -402,6 +460,7 @@
   term:
     en: quasi-component
     vi: tựa thành phần
+    tr: yarı bileşen
   forms:
     en: [quasi-components]
     vi: [tựa thành phần liên thông]
@@ -413,9 +472,11 @@
   term:
     en: path-connected space
     vi: không gian liên thông đường
+    tr: yol bağlantılı uzay
   forms:
     en: [path-connected, path-connected spaces]
     vi: [liên thông đường]
+    tr: [yol bağlantılı]
   home: G1/04-connected-spaces/04-tcon-paths
   prerequisites: [top-continuous-map, metric-path-connected]
   mathlib: PathConnectedSpace
@@ -423,6 +484,7 @@
   term:
     en: path component
     vi: thành phần liên thông đường
+    tr: yol bileşeni
   forms:
     en: [path components]
     vi: [thành phần đường]
@@ -433,6 +495,7 @@
   term:
     en: locally connected
     vi: liên thông địa phương
+    tr: yerel bağlantılı
   forms:
     en: [locally connected space, locally connected spaces]
     vi: [không gian liên thông địa phương]
@@ -443,6 +506,7 @@
   term:
     en: locally path-connected
     vi: liên thông đường địa phương
+    tr: yerel yol bağlantılı
   forms:
     en: [locally path-connected space, locally path-connected spaces]
     vi: [không gian liên thông đường địa phương]
@@ -456,6 +520,7 @@
   term:
     en: osculating plane
     vi: mặt phẳng mật tiếp
+    tr: oskülatör düzlem
   forms:
     en: [osculating planes]
     vi: [các mặt phẳng mật tiếp]
@@ -465,6 +530,7 @@
   term:
     en: normal plane
     vi: mặt phẳng pháp
+    tr: normal düzlem
   forms:
     en: [normal planes]
     vi: [các mặt phẳng pháp]
@@ -474,6 +540,7 @@
   term:
     en: rectifying plane
     vi: mặt phẳng trực đạc
+    tr: rektifiyan düzlem
   forms:
     en: [rectifying planes]
     vi: [các mặt phẳng trực đạc]
@@ -483,6 +550,7 @@
   term:
     en: proper rigid motion
     vi: phép dời hình thuận
+    tr: yön koruyan rijit hareket
   forms:
     en: [proper rigid motions]
     vi: [các phép dời hình thuận]
@@ -493,6 +561,7 @@
   term:
     en: improper rigid motion
     vi: phép dời hình nghịch
+    tr: yön değiştiren rijit hareket
   forms:
     en: [improper rigid motions]
     vi: [các phép dời hình nghịch]
@@ -502,6 +571,7 @@
   term:
     en: spherical curve
     vi: đường cong cầu
+    tr: küresel eğri
   forms:
     en: [spherical curves]
     vi: [các đường cong cầu]
@@ -511,6 +581,7 @@
   term:
     en: generalized helix
     vi: đường đinh ốc tổng quát
+    tr: genel helis
   forms:
     en: [generalized helices]
     vi: [các đường đinh ốc tổng quát]
@@ -520,6 +591,7 @@
   term:
     en: Bertrand curve
     vi: đường cong Bertrand
+    tr: Bertrand eğrisi
   forms:
     en: [Bertrand curves]
     vi: [các đường cong Bertrand]
@@ -529,6 +601,7 @@
   term:
     en: involute
     vi: đường thân khai
+    tr: involüt
   forms:
     en: [involutes]
     vi: [các đường thân khai]
@@ -538,6 +611,7 @@
   term:
     en: evolute
     vi: đường túc bế
+    tr: evolüt
   forms:
     en: [evolutes]
     vi: [các đường túc bế]
@@ -549,9 +623,11 @@
   term:
     en: compact space
     vi: không gian compact
+    tr: kompakt uzay
   forms:
     en: [compact, compact spaces, compact topological space]
     vi: [compact, không gian tôpô compact]
+    tr: [kompakt]
   home: G1/05-compact-spaces/01-tcpt-covers
   prerequisites: [topology, subspace-topology, metric-compact-set]
   mathlib: CompactSpace
@@ -559,6 +635,7 @@
   term:
     en: Hausdorff space
     vi: không gian Hausdorff
+    tr: Hausdorff uzayı
   forms:
     en: [Hausdorff spaces, Hausdorff]
     vi: [Hausdorff]
@@ -569,6 +646,7 @@
   term:
     en: limit point compact
     vi: compact theo điểm tụ
+    tr: yığılma noktası kompakt
   forms:
     en: [limit point compact space, limit point compactness]
     vi: [không gian compact theo điểm tụ]
@@ -579,6 +657,7 @@
   term:
     en: countably compact
     vi: compact đếm được
+    tr: sayılabilir kompakt
   forms:
     en: [countably compact space, countable compactness]
     vi: [không gian compact đếm được]
@@ -589,6 +668,7 @@
   term:
     en: locally compact
     vi: compact địa phương
+    tr: yerel kompakt
   forms:
     en: [locally compact space, locally compact spaces, local compactness]
     vi: [không gian compact địa phương]
@@ -599,6 +679,7 @@
   term:
     en: one-point compactification
     vi: compact hóa một điểm
+    tr: tek nokta kompaktlaştırması
   forms:
     en: [one-point compactifications, Alexandroff compactification]
     vi: [compact hóa Alexandroff]
@@ -609,9 +690,11 @@
   term:
     en: proper map
     vi: ánh xạ riêng
+    tr: has dönüşüm
   forms:
     en: [proper, proper maps]
     vi: [riêng]
+    tr: [has]
   home: G1/05-compact-spaces/06-tcpt-proper
   prerequisites: [top-compact-space, top-continuous-map]
   mathlib: IsProperMap
@@ -620,6 +703,7 @@
   term:
     en: Playfair's axiom
     vi: tiên đề Playfair
+    tr: Playfair aksiyomu
   forms:
     en: [Playfair axiom, axiom of Playfair]
     vi: []
@@ -629,6 +713,7 @@
   term:
     en: incidence geometry
     vi: hình học liên thuộc
+    tr: geliş geometrisi
   forms:
     en: [incidence geometries, axioms of incidence, incidence axioms]
     vi: []
@@ -638,6 +723,7 @@
   term:
     en: model of an axiom system
     vi: mô hình của một hệ tiên đề
+    tr: aksiyom sisteminin modeli
   forms:
     en: [models of an axiom system]
     vi: []
@@ -647,6 +733,7 @@
   term:
     en: axioms of order
     vi: các tiên đề thứ tự
+    tr: sıralama aksiyomları
   forms:
     en: [order axioms, betweenness axioms, axiom of order]
     vi: []
@@ -657,6 +744,7 @@
   term:
     en: Pasch's axiom
     vi: tiên đề Pasch
+    tr: Pasch aksiyomu
   forms:
     en: [Pasch axiom, axiom of Pasch]
     vi: []
@@ -666,15 +754,18 @@
   term:
     en: side of a line
     vi: phía của một đường thẳng
+    tr: doğrunun tarafı
   forms:
     en: [sides of a line, sides of the line, side of the line]
     vi: []
+    tr: [doğrunun tarafları]
   home: G2/01-hilbert-axioms/03-hax-betweenness
   prerequisites: [pasch-axiom]
 - id: crossbar-theorem
   term:
     en: crossbar theorem
     vi: định lý thanh ngang
+    tr: çapraz çubuk teoremi
   forms:
     en: []
     vi: []
@@ -684,6 +775,7 @@
   term:
     en: Hilbert plane
     vi: mặt phẳng Hilbert
+    tr: Hilbert düzlemi
   forms:
     en: [Hilbert planes]
     vi: []
@@ -693,6 +785,7 @@
   term:
     en: neutral geometry
     vi: hình học trung tính
+    tr: nötr geometri
   forms:
     en: []
     vi: []
@@ -702,6 +795,7 @@
   term:
     en: axiom of Archimedes
     vi: tiên đề Archimedes
+    tr: Arşimet aksiyomu
   forms:
     en: [Archimedes' axiom, Archimedean axiom]
     vi: []
@@ -711,6 +805,7 @@
   term:
     en: Saccheri quadrilateral
     vi: tứ giác Saccheri
+    tr: Saccheri dörtgeni
   forms:
     en: [Saccheri quadrilaterals]
     vi: []
@@ -720,6 +815,7 @@
   term:
     en: finite affine plane
     vi: mặt phẳng afin hữu hạn
+    tr: sonlu afin düzlem
   forms:
     en: [finite affine planes]
     vi: []
@@ -730,6 +826,7 @@
   term:
     en: affine space
     vi: không gian afin
+    tr: afin uzay
   forms:
     en: [affine spaces]
     vi: []
@@ -740,6 +837,7 @@
   term:
     en: affine combination
     vi: tổ hợp afin
+    tr: afin kombinasyon
   forms:
     en: [affine combinations]
     vi: []
@@ -750,6 +848,7 @@
   term:
     en: barycentric coordinates
     vi: tọa độ trọng tâm
+    tr: barisentrik koordinatlar
   forms:
     en: [barycentric coordinate]
     vi: []
@@ -760,6 +859,7 @@
   term:
     en: affine subspace
     vi: không gian con afin
+    tr: afin alt uzay
   forms:
     en: [affine subspaces]
     vi: []
@@ -770,15 +870,18 @@
   term:
     en: parallel affine subspaces
     vi: các không gian con afin song song
+    tr: paralel afin alt uzaylar
   forms:
     en: [parallel affine subspace]
     vi: []
+    tr: [paralel afin alt uzay]
   home: G2/05-affine-geometry/02-afg-subspaces
   prerequisites: [affine-subspace]
 - id: affine-span
   term:
     en: affine span
     vi: bao afin
+    tr: afin germe
   forms:
     en: [affine spans, affine hull]
     vi: []
@@ -789,9 +892,11 @@
   term:
     en: affine independence
     vi: độc lập afin
+    tr: afin bağımsızlık
   forms:
     en: [affinely independent, affinely dependent]
     vi: []
+    tr: [afin bağımsız, afin bağımlı]
   home: G2/05-affine-geometry/02-afg-subspaces
   prerequisites: [affine-space, linear-independence]
   mathlib: AffineIndependent
@@ -799,6 +904,7 @@
   term:
     en: affine basis
     vi: cơ sở afin
+    tr: afin taban
   forms:
     en: [affine bases]
     vi: []
@@ -809,6 +915,7 @@
   term:
     en: affine map
     vi: ánh xạ afin
+    tr: afin dönüşüm
   forms:
     en: [affine maps, affine transformation, affine transformations]
     vi: []
@@ -819,6 +926,7 @@
   term:
     en: affine group
     vi: nhóm afin
+    tr: afin grup
   forms:
     en: [affine groups]
     vi: []
@@ -828,6 +936,7 @@
   term:
     en: ratio of parallel segments
     vi: tỉ số của hai đoạn thẳng song song
+    tr: paralel doğru parçalarının oranı
   forms:
     en: [ratios of parallel segments]
     vi: []
@@ -837,6 +946,7 @@
   term:
     en: fundamental theorem of affine geometry
     vi: định lý cơ bản của hình học afin
+    tr: afin geometrinin temel teoremi
   forms:
     en: []
     vi: []
@@ -846,6 +956,7 @@
   term:
     en: convex hull
     vi: bao lồi
+    tr: dışbükey örtü
   forms:
     en: [convex hulls]
     vi: []
@@ -858,6 +969,7 @@
   term:
     en: Dandelin sphere
     vi: mặt cầu Dandelin
+    tr: Dandelin küresi
   forms:
     en: [Dandelin spheres]
     vi: [các mặt cầu Dandelin]
@@ -867,6 +979,7 @@
   term:
     en: matrix of a conic
     vi: ma trận của cônic
+    tr: koniğin matrisi
   forms:
     en: [matrix of the conic, matrices of conics]
     vi: [ma trận của đường cônic]
@@ -876,24 +989,29 @@
   term:
     en: degenerate conic
     vi: cônic suy biến
+    tr: dejenere konik
   forms:
     en: [degenerate conics, nondegenerate conic, nondegenerate conics]
     vi: [cônic không suy biến]
+    tr: [dejenere olmayan konik]
   home: G2/06-conics-quadrics/02-cnq-matrices
   prerequisites: [conic-matrix, determinant]
 - id: quadric
   term:
     en: quadric
     vi: mặt bậc hai
+    tr: kuadrik
   forms:
     en: [quadrics, quadric surface, quadric surfaces]
     vi: [các mặt bậc hai]
+    tr: [kuadrik yüzey]
   home: G2/06-conics-quadrics/05-cnq-quadrics
   prerequisites: [quadratic-form, conic-matrix]
 - id: ellipsoid
   term:
     en: ellipsoid
     vi: mặt ellipsoid
+    tr: elipsoit
   forms:
     en: [ellipsoids]
     vi: []
@@ -903,6 +1021,7 @@
   term:
     en: hyperboloid of one sheet
     vi: mặt hyperboloid một tầng
+    tr: tek kanatlı hiperboloit
   forms:
     en: [hyperboloids of one sheet]
     vi: []
@@ -912,6 +1031,7 @@
   term:
     en: hyperboloid of two sheets
     vi: mặt hyperboloid hai tầng
+    tr: iki kanatlı hiperboloit
   forms:
     en: [hyperboloids of two sheets]
     vi: []
@@ -921,6 +1041,7 @@
   term:
     en: elliptic paraboloid
     vi: mặt paraboloid eliptic
+    tr: eliptik paraboloit
   forms:
     en: [elliptic paraboloids]
     vi: []
@@ -930,6 +1051,7 @@
   term:
     en: hyperbolic paraboloid
     vi: mặt paraboloid hyperbolic
+    tr: hiperbolik paraboloit
   forms:
     en: [hyperbolic paraboloids]
     vi: [mặt yên ngựa]
@@ -939,6 +1061,7 @@
   term:
     en: ruling
     vi: họ đường sinh thẳng
+    tr: doğrular ailesi
   forms:
     en: [rulings]
     vi: []
@@ -948,6 +1071,7 @@
   term:
     en: elliptic cylinder
     vi: mặt trụ eliptic
+    tr: eliptik silindir
   forms:
     en: [elliptic cylinders]
     vi: []
@@ -957,6 +1081,7 @@
   term:
     en: hyperbolic cylinder
     vi: mặt trụ hyperbolic
+    tr: hiperbolik silindir
   forms:
     en: [hyperbolic cylinders]
     vi: []
@@ -966,6 +1091,7 @@
   term:
     en: parabolic cylinder
     vi: mặt trụ parabolic
+    tr: parabolik silindir
   forms:
     en: [parabolic cylinders]
     vi: []
@@ -975,6 +1101,7 @@
   term:
     en: pencil of conics
     vi: chùm cônic
+    tr: konik demeti
   forms:
     en: [pencils of conics]
     vi: []
@@ -986,6 +1113,7 @@
   term:
     en: great circle
     vi: đường tròn lớn
+    tr: büyük çember
   forms:
     en: [great circles]
     vi: []
@@ -995,6 +1123,7 @@
   term:
     en: spherical distance
     vi: khoảng cách cầu
+    tr: küresel uzaklık
   forms:
     en: [great circle distance, distance on the sphere]
     vi: []
@@ -1005,15 +1134,18 @@
   term:
     en: antipodal points
     vi: điểm xuyên tâm đối
+    tr: antipodal noktalar
   forms:
     en: [antipodal point, antipode, antipodes]
     vi: []
+    tr: [antipodal nokta]
   home: G2/07-spherical-geometry/01-sph-great-circles
   prerequisites: [great-circle]
 - id: spherical-isometry
   term:
     en: isometry of the sphere
     vi: phép đẳng cự của mặt cầu
+    tr: kürenin izometrisi
   forms:
     en: [isometries of the sphere, spherical isometry, spherical isometries]
     vi: []
@@ -1024,6 +1156,7 @@
   term:
     en: reflection in a great circle
     vi: phép đối xứng qua một đường tròn lớn
+    tr: büyük çembere göre yansıma
   forms:
     en: [reflections in great circles, spherical reflection]
     vi: []
@@ -1034,6 +1167,7 @@
   term:
     en: spherical triangle
     vi: tam giác cầu
+    tr: küresel üçgen
   forms:
     en: [spherical triangles]
     vi: []
@@ -1043,6 +1177,7 @@
   term:
     en: polar triangle
     vi: tam giác cực
+    tr: kutupsal üçgen
   forms:
     en: [polar triangles]
     vi: []
@@ -1052,6 +1187,7 @@
   term:
     en: lune
     vi: múi cầu
+    tr: küresel ikigen
   forms:
     en: [lunes]
     vi: []
@@ -1061,15 +1197,18 @@
   term:
     en: spherical excess
     vi: số dư cầu
+    tr: küresel fazlalık
   forms:
     en: [angle excess, excess of a triangle]
     vi: []
+    tr: [açı fazlalığı]
   home: G2/07-spherical-geometry/04-sph-area
   prerequisites: [spherical-triangle]
 - id: girard-theorem
   term:
     en: Girard's theorem
     vi: định lý Girard
+    tr: Girard teoremi
   forms:
     en: [Girard theorem, theorem of Girard]
     vi: []
@@ -1079,6 +1218,7 @@
   term:
     en: stereographic projection
     vi: phép chiếu nổi
+    tr: stereografik izdüşüm
   forms:
     en: [stereographic projections]
     vi: []
@@ -1089,6 +1229,7 @@
   term:
     en: elliptic plane
     vi: mặt phẳng eliptic
+    tr: eliptik düzlem
   forms:
     en: [elliptic geometry]
     vi: []
@@ -1098,6 +1239,7 @@
   term:
     en: signed curvature
     vi: độ cong có dấu
+    tr: işaretli eğrilik
   forms:
     en: [signed curvatures]
     vi: [các độ cong có dấu]
@@ -1107,6 +1249,7 @@
   term:
     en: angle function
     vi: hàm góc
+    tr: açı fonksiyonu
   forms:
     en: [angle functions]
     vi: [các hàm góc]
@@ -1116,6 +1259,7 @@
   term:
     en: rotation index
     vi: chỉ số quay
+    tr: dönme indeksi
   forms:
     en: [rotation indices]
     vi: [các chỉ số quay]
@@ -1125,6 +1269,7 @@
   term:
     en: theorem of turning tangents
     vi: định lý quay tiếp tuyến
+    tr: dönen teğetler teoremi
   forms:
     en: [Umlaufsatz]
     vi: [Umlaufsatz]
@@ -1134,6 +1279,7 @@
   term:
     en: convex curve
     vi: đường cong lồi
+    tr: dışbükey eğri
   forms:
     en: [convex curves]
     vi: [các đường cong lồi]
@@ -1143,6 +1289,7 @@
   term:
     en: total curvature
     vi: độ cong toàn phần
+    tr: toplam eğrilik
   forms:
     en: [total curvatures]
     vi: [các độ cong toàn phần]
@@ -1152,6 +1299,7 @@
   term:
     en: tangent indicatrix
     vi: chỉ đồ tiếp tuyến
+    tr: teğet göstergesi
   forms:
     en: [tangent indicatrices]
     vi: [các chỉ đồ tiếp tuyến]
@@ -1161,6 +1309,7 @@
   term:
     en: isoperimetric inequality
     vi: bất đẳng thức đẳng chu
+    tr: izoperimetrik eşitsizlik
   forms:
     en: [isoperimetric inequalities]
     vi: [các bất đẳng thức đẳng chu]
@@ -1170,6 +1319,7 @@
   term:
     en: vertex
     vi: đỉnh của đường cong
+    tr: tepe noktası
   forms:
     en: [vertices]
     vi: [các đỉnh của đường cong]
@@ -1179,6 +1329,7 @@
   term:
     en: four vertex theorem
     vi: định lý bốn đỉnh
+    tr: dört tepe noktası teoremi
   forms:
     en: [four-vertex theorem]
     vi: [định lý 4 đỉnh]
@@ -1188,9 +1339,11 @@
   term:
     en: first countable space
     vi: không gian thỏa tiên đề đếm được thứ nhất
+    tr: birinci sayılabilir uzay
   forms:
     en: [first countable, first countable spaces]
     vi: [đếm được thứ nhất]
+    tr: [birinci sayılabilir]
   home: G1/06-countability-separation/01-sax-countability
   prerequisites: [top-neighbourhood, countable-set]
   mathlib: FirstCountableTopology
@@ -1198,9 +1351,11 @@
   term:
     en: second countable space
     vi: không gian thỏa tiên đề đếm được thứ hai
+    tr: ikinci sayılabilir uzay
   forms:
     en: [second countable, second countable spaces]
     vi: [đếm được thứ hai]
+    tr: [ikinci sayılabilir]
   home: G1/06-countability-separation/01-sax-countability
   prerequisites: [topology-basis, countable-set]
   mathlib: SecondCountableTopology
@@ -1208,6 +1363,7 @@
   term:
     en: Lindelöf space
     vi: không gian Lindelöf
+    tr: Lindelöf uzayı
   forms:
     en: [Lindelöf spaces, Lindelöf]
     vi: [Lindelöf]
@@ -1218,6 +1374,7 @@
   term:
     en: $T_0$ space
     vi: không gian $T_0$
+    tr: $T_0$ uzayı
   forms:
     en: [$T_0$ spaces, $T_0$, Kolmogorov space]
     vi: [$T_0$]
@@ -1228,6 +1385,7 @@
   term:
     en: $T_1$ space
     vi: không gian $T_1$
+    tr: $T_1$ uzayı
   forms:
     en: [$T_1$ spaces, $T_1$]
     vi: [$T_1$]
@@ -1238,9 +1396,11 @@
   term:
     en: regular space
     vi: không gian chính quy
+    tr: regüler uzay
   forms:
     en: [regular, regular spaces]
     vi: [chính quy]
+    tr: [regüler]
   home: G1/06-countability-separation/02-sax-t-axioms
   prerequisites: [t1-space, top-closed-set, hausdorff-space]
   mathlib: T3Space
@@ -1248,9 +1408,11 @@
   term:
     en: normal space
     vi: không gian chuẩn tắc
+    tr: normal uzay
   forms:
     en: [normal, normal spaces]
     vi: [chuẩn tắc]
+    tr: [normal]
   home: G1/06-countability-separation/02-sax-t-axioms
   prerequisites: [t1-space, top-closed-set, regular-space]
   mathlib: T4Space
@@ -1258,6 +1420,7 @@
   term:
     en: Moore plane
     vi: mặt phẳng Moore
+    tr: Moore düzlemi
   forms:
     en: [Niemytzki plane, Niemytzki tangent disc topology]
     vi: [mặt phẳng Niemytzki]
@@ -1268,6 +1431,7 @@
   term:
     en: support
     vi: giá
+    tr: destek
   forms:
     en: [support of a function, supports]
     vi: [giá của hàm]
@@ -1278,6 +1442,7 @@
   term:
     en: partition of unity
     vi: phân hoạch đơn vị
+    tr: birimin ayrışımı
   forms:
     en: [partitions of unity]
     vi: [phân hoạch của đơn vị]
@@ -1288,9 +1453,11 @@
   term:
     en: topological manifold
     vi: đa tạp tôpô
+    tr: topolojik manifold
   forms:
     en: [topological manifolds, manifold, manifolds, chart, charts]
     vi: [đa tạp, bản đồ]
+    tr: [manifold, harita]
   home: G1/07-urysohn-tietze/04-ury-partitions
   prerequisites: [hausdorff-space, second-countable, top-homeomorphism]
   mathlib: ChartedSpace
@@ -1298,9 +1465,11 @@
   term:
     en: completely regular space
     vi: không gian chính quy hoàn toàn
+    tr: tam regüler uzay
   forms:
     en: [completely regular, completely regular spaces, Tychonoff space, Tychonoff spaces]
     vi: [chính quy hoàn toàn, không gian Tychonoff]
+    tr: [tam regüler]
   home: G1/07-urysohn-tietze/05-ury-completely-regular
   prerequisites: [t1-space, top-continuous-map, regular-space]
   mathlib: T35Space
@@ -1309,9 +1478,11 @@
   term:
     en: sequential space
     vi: không gian dãy
+    tr: dizisel uzay
   forms:
     en: [sequential spaces, sequential, sequentially closed]
     vi: [đóng theo dãy]
+    tr: [dizisel]
   home: G1/08-filters-nets/01-fil-sequences
   prerequisites: [top-closed-set, top-convergent-sequence]
   mathlib: SequentialSpace
@@ -1319,6 +1490,7 @@
   term:
     en: directed set
     vi: tập định hướng
+    tr: yönlendirilmiş küme
   forms:
     en: [directed sets, directed]
     vi: [các tập định hướng]
@@ -1328,6 +1500,7 @@
   term:
     en: net
     vi: lưới
+    tr: ağ
   forms:
     en: [nets, limit of a net]
     vi: [các lưới, giới hạn của lưới]
@@ -1337,6 +1510,7 @@
   term:
     en: subnet
     vi: lưới con
+    tr: alt ağ
   forms:
     en: [subnets]
     vi: [các lưới con]
@@ -1346,6 +1520,7 @@
   term:
     en: cluster point
     vi: điểm tụ
+    tr: kümelenme noktası
   forms:
     en: [cluster points, cluster point of a net]
     vi: [các điểm tụ, điểm tụ của lưới]
@@ -1356,6 +1531,7 @@
   term:
     en: filter base
     vi: cơ sở lọc
+    tr: filtre bazı
   forms:
     en: [filter bases, base of a filter]
     vi: [các cơ sở lọc]
@@ -1366,6 +1542,7 @@
   term:
     en: neighbourhood filter
     vi: bộ lọc lân cận
+    tr: komşuluk filtresi
   forms:
     en: [neighbourhood filters]
     vi: [các bộ lọc lân cận]
@@ -1376,9 +1553,11 @@
   term:
     en: convergence of a filter
     vi: sự hội tụ của bộ lọc
+    tr: filtrenin yakınsaması
   forms:
     en: [converges, limit of a filter, limits of filters]
     vi: [hội tụ, giới hạn của bộ lọc]
+    tr: [yakınsar]
   home: G1/08-filters-nets/03-fil-filters
   prerequisites: [neighbourhood-filter]
   mathlib: Filter.Tendsto
@@ -1386,6 +1565,7 @@
   term:
     en: universal net
     vi: lưới phổ dụng
+    tr: evrensel ağ
   forms:
     en: [universal nets, universal]
     vi: [các lưới phổ dụng]
@@ -1396,6 +1576,7 @@
   term:
     en: Cantor cube
     vi: khối lập phương Cantor
+    tr: Cantor küpü
   forms:
     en: [Cantor cubes]
     vi: [các khối lập phương Cantor]
@@ -1405,6 +1586,7 @@
   term:
     en: Stone-Čech compactification
     vi: compact hóa Stone-Čech
+    tr: Stone-Čech kompaktlaştırması
   forms:
     en: [Stone-Čech compactifications, Stone-Cech compactification]
     vi: [các compact hóa Stone-Čech]
@@ -1416,9 +1598,11 @@
   term:
     en: metrizable space
     vi: không gian khả mêtric
+    tr: metriklenebilir uzay
   forms:
     en: [metrizable, metrizable spaces]
     vi: [khả mêtric]
+    tr: [metriklenebilir]
   home: G1/10-metrization/01-metz-question
   prerequisites: [metric-space, topological-space]
   mathlib: TopologicalSpace.MetrizableSpace
@@ -1426,9 +1610,11 @@
   term:
     en: locally finite family
     vi: họ hữu hạn địa phương
+    tr: yerel sonlu aile
   forms:
     en: [locally finite, locally finite families]
     vi: [hữu hạn địa phương]
+    tr: [yerel sonlu]
   home: G1/10-metrization/04-metz-paracompact
   prerequisites: [top-neighbourhood]
   mathlib: LocallyFinite
@@ -1436,9 +1622,11 @@
   term:
     en: paracompact space
     vi: không gian paracompact
+    tr: parakompakt uzay
   forms:
     en: [paracompact, paracompact spaces]
     vi: [paracompact]
+    tr: [parakompakt]
   home: G1/10-metrization/04-metz-paracompact
   prerequisites: [locally-finite-family, open-cover, top-compact-space]
   mathlib: ParacompactSpace
@@ -1446,6 +1634,7 @@
   term:
     en: σ-locally finite
     vi: σ-hữu hạn địa phương
+    tr: σ-yerel sonlu
   forms:
     en: [sigma-locally finite, σ-locally finite family, σ-locally finite families]
     vi: [họ σ-hữu hạn địa phương]
@@ -1456,9 +1645,11 @@
   term:
     en: completely metrizable space
     vi: không gian khả mêtric đầy đủ
+    tr: tam metriklenebilir uzay
   forms:
     en: [completely metrizable, completely metrizable spaces]
     vi: [khả mêtric đầy đủ]
+    tr: [tam metriklenebilir]
   home: G1/11-complete-baire/01-cplt-recall
   prerequisites: [complete-metric-space, metrizable-space]
   mathlib: TopologicalSpace.IsCompletelyMetrizableSpace
@@ -1466,6 +1657,7 @@
   term:
     en: Polish space
     vi: không gian Ba Lan
+    tr: Polonya uzayı
   forms:
     en: [Polish spaces, Polish]
     vi: [các không gian Ba Lan]
@@ -1476,6 +1668,7 @@
   term:
     en: Baire space of sequences
     vi: không gian Baire của các dãy
+    tr: dizilerin Baire uzayı
   forms:
     en: [Baire sequence space]
     vi: [không gian dãy Baire]
@@ -1485,9 +1678,11 @@
   term:
     en: uniform space
     vi: không gian đều
+    tr: düzgün uzay
   forms:
     en: [uniform spaces, uniform structure, uniform structures]
     vi: [các không gian đều, cấu trúc đều]
+    tr: [düzgün yapı]
   home: G1/11-complete-baire/05-cplt-uniform
   prerequisites: [set-filter, cartesian-product, topological-space]
   mathlib: UniformSpace
@@ -1495,6 +1690,7 @@
   term:
     en: entourage
     vi: lân cận đều
+    tr: dolay
   forms:
     en: [entourages]
     vi: [các lân cận đều]
@@ -1505,6 +1701,7 @@
   term:
     en: Cauchy filter
     vi: bộ lọc Cauchy
+    tr: Cauchy filtresi
   forms:
     en: [Cauchy filters]
     vi: [các bộ lọc Cauchy]
@@ -1516,6 +1713,7 @@
   term:
     en: topology of pointwise convergence
     vi: tôpô hội tụ điểm
+    tr: noktasal yakınsama topolojisi
   forms:
     en: [pointwise topology]
     vi: [tôpô hội tụ từng điểm]
@@ -1525,6 +1723,7 @@
   term:
     en: topology of compact convergence
     vi: tôpô hội tụ compact
+    tr: kompakt yakınsama topolojisi
   forms:
     en: [compact convergence]
     vi: [hội tụ đều trên các tập compact]
@@ -1535,6 +1734,7 @@
   term:
     en: compact-open topology
     vi: tôpô compact-mở
+    tr: kompakt-açık topoloji
   forms:
     en: [compact-open topologies]
     vi: [các tôpô compact-mở]
@@ -1545,6 +1745,7 @@
   term:
     en: evaluation map
     vi: ánh xạ định giá
+    tr: değerlendirme dönüşümü
   forms:
     en: [evaluation maps, evaluation]
     vi: [phép định giá]
@@ -1555,9 +1756,11 @@
   term:
     en: homotopy
     vi: đồng luân
+    tr: homotopi
   forms:
     en: [homotopies, homotopic]
     vi: [các đồng luân, đồng luân với nhau]
+    tr: [homotop]
   home: G1/12-function-spaces/04-fsp-evaluation
   prerequisites: [top-continuous-map, product-topology, path-component]
   mathlib: ContinuousMap.Homotopy
@@ -1566,6 +1769,7 @@
   term:
     en: point at infinity
     vi: điểm ở vô cực
+    tr: sonsuzdaki nokta
   forms:
     en: [points at infinity]
     vi: [các điểm ở vô cực]
@@ -1575,6 +1779,7 @@
   term:
     en: line at infinity
     vi: đường thẳng ở vô cực
+    tr: sonsuzdaki doğru
   forms:
     en: []
     vi: []
@@ -1584,6 +1789,7 @@
   term:
     en: projective space
     vi: không gian xạ ảnh
+    tr: projektif uzay
   forms:
     en: [projective spaces]
     vi: []
@@ -1594,6 +1800,7 @@
   term:
     en: affine chart
     vi: bản đồ afin
+    tr: afin harita
   forms:
     en: [affine charts]
     vi: []
@@ -1603,6 +1810,7 @@
   term:
     en: projective plane
     vi: mặt phẳng xạ ảnh
+    tr: projektif düzlem
   forms:
     en: [projective planes]
     vi: [các mặt phẳng xạ ảnh]
@@ -1612,6 +1820,7 @@
   term:
     en: finite projective plane
     vi: mặt phẳng xạ ảnh hữu hạn
+    tr: sonlu projektif düzlem
   forms:
     en: [finite projective planes]
     vi: []
@@ -1621,6 +1830,7 @@
   term:
     en: order of a projective plane
     vi: cấp của mặt phẳng xạ ảnh
+    tr: projektif düzlemin mertebesi
   forms:
     en: []
     vi: []
@@ -1630,6 +1840,7 @@
   term:
     en: Fano plane
     vi: mặt phẳng Fano
+    tr: Fano düzlemi
   forms:
     en: []
     vi: []
@@ -1639,15 +1850,18 @@
   term:
     en: projective duality
     vi: đối ngẫu xạ ảnh
+    tr: projektif dualite
   forms:
     en: [principle of duality]
     vi: [nguyên lý đối ngẫu]
+    tr: [dualite ilkesi]
   home: G2/08-projective-plane/04-rpp-duality
   prerequisites: [projective-plane]
 - id: desargues-theorem
   term:
     en: Desargues's theorem
     vi: định lý Desargues
+    tr: Desargues teoremi
   forms:
     en: [theorem of Desargues]
     vi: []
@@ -1657,6 +1871,7 @@
   term:
     en: Desarguesian plane
     vi: mặt phẳng Desargues
+    tr: Desargues düzlemi
   forms:
     en: [Desarguesian planes]
     vi: []
@@ -1666,6 +1881,7 @@
   term:
     en: Pappus's theorem
     vi: định lý Pappus
+    tr: Pappus teoremi
   forms:
     en: [theorem of Pappus]
     vi: []
@@ -1676,6 +1892,7 @@
   term:
     en: Lorentz form
     vi: dạng Lorentz
+    tr: Lorentz formu
   forms:
     en: []
     vi: []
@@ -1685,6 +1902,7 @@
   term:
     en: timelike vector
     vi: vectơ kiểu thời gian
+    tr: zaman benzeri vektör
   forms:
     en: [timelike vectors]
     vi: []
@@ -1694,6 +1912,7 @@
   term:
     en: spacelike vector
     vi: vectơ kiểu không gian
+    tr: uzay benzeri vektör
   forms:
     en: [spacelike vectors]
     vi: []
@@ -1703,6 +1922,7 @@
   term:
     en: lightlike vector
     vi: vectơ kiểu ánh sáng
+    tr: ışık benzeri vektör
   forms:
     en: [lightlike vectors]
     vi: []
@@ -1712,6 +1932,7 @@
   term:
     en: light cone
     vi: nón ánh sáng
+    tr: ışık konisi
   forms:
     en: []
     vi: []
@@ -1721,6 +1942,7 @@
   term:
     en: hyperboloid model
     vi: mô hình hyperboloid
+    tr: hiperboloit modeli
   forms:
     en: []
     vi: []
@@ -1730,6 +1952,7 @@
   term:
     en: hyperbolic line
     vi: đường thẳng hyperbolic
+    tr: hiperbolik doğru
   forms:
     en: [hyperbolic lines]
     vi: []
@@ -1739,6 +1962,7 @@
   term:
     en: Lorentz group
     vi: nhóm Lorentz
+    tr: Lorentz grubu
   forms:
     en: []
     vi: []
@@ -1748,6 +1972,7 @@
   term:
     en: hyperbolic isometry
     vi: phép đẳng cự hyperbolic
+    tr: hiperbolik izometri
   forms:
     en: [hyperbolic isometries]
     vi: []
@@ -1757,6 +1982,7 @@
   term:
     en: hyperbolic reflection
     vi: phép phản xạ hyperbolic
+    tr: hiperbolik yansıma
   forms:
     en: [hyperbolic reflections]
     vi: []
@@ -1766,6 +1992,7 @@
   term:
     en: elliptic isometry
     vi: phép đẳng cự eliptic
+    tr: eliptik izometri
   forms:
     en: [elliptic isometries]
     vi: []
@@ -1775,6 +2002,7 @@
   term:
     en: parabolic isometry
     vi: phép đẳng cự parabolic
+    tr: parabolik izometri
   forms:
     en: [parabolic isometries]
     vi: []
@@ -1784,6 +2012,7 @@
   term:
     en: hyperbolic translation
     vi: phép tịnh tiến hyperbolic
+    tr: hiperbolik öteleme
   forms:
     en: [hyperbolic translations]
     vi: []
@@ -1793,6 +2022,7 @@
   term:
     en: hyperbolic triangle
     vi: tam giác hyperbolic
+    tr: hiperbolik üçgen
   forms:
     en: [hyperbolic triangles]
     vi: []
@@ -1802,15 +2032,18 @@
   term:
     en: defect of a triangle
     vi: độ hụt của tam giác
+    tr: üçgenin eksikliği
   forms:
     en: [defect]
     vi: []
+    tr: [eksiklik]
   home: G2/10-hyperboloid/05-hyb-trigonometry
   prerequisites: [hyperbolic-triangle, angle-excess]
 - id: ideal-point
   term:
     en: ideal point
     vi: điểm lý tưởng
+    tr: ideal nokta
   forms:
     en: [ideal points]
     vi: []
@@ -1820,6 +2053,7 @@
   term:
     en: limiting parallel
     vi: song song giới hạn
+    tr: limit paralel
   forms:
     en: [limiting parallels]
     vi: []
@@ -1829,15 +2063,18 @@
   term:
     en: ultraparallel lines
     vi: các đường thẳng siêu song song
+    tr: ultraparalel doğrular
   forms:
     en: [ultraparallel]
     vi: []
+    tr: [ultraparalel]
   home: G2/10-hyperboloid/06-hyb-parallels
   prerequisites: [ideal-point]
 - id: angle-of-parallelism
   term:
     en: angle of parallelism
     vi: góc song song
+    tr: paralellik açısı
   forms:
     en: []
     vi: []
@@ -1847,6 +2084,7 @@
   term:
     en: Klein geometry
     vi: hình học Klein
+    tr: Klein geometrisi
   forms:
     en: [Klein geometries]
     vi: [các hình học Klein]
@@ -1856,15 +2094,18 @@
   term:
     en: invariant
     vi: bất biến
+    tr: değişmez
   forms:
     en: [invariants, complete invariant, complete invariants]
     vi: [các bất biến, bất biến đầy đủ]
+    tr: [tam değişmez]
   home: G2/12-erlangen/01-erl-program
   prerequisites: [klein-geometry]
 - id: erlangen-program
   term:
     en: Erlangen program
     vi: chương trình Erlangen
+    tr: Erlangen programı
   forms:
     en: []
     vi: []
@@ -1874,6 +2115,7 @@
   term:
     en: homogeneous space
     vi: không gian thuần nhất
+    tr: homojen uzay
   forms:
     en: [homogeneous spaces]
     vi: [các không gian thuần nhất]
@@ -1883,6 +2125,7 @@
   term:
     en: Klein model
     vi: mô hình Klein
+    tr: Klein modeli
   forms:
     en: []
     vi: []
@@ -1892,6 +2135,7 @@
   term:
     en: Cayley-Klein distance
     vi: khoảng cách Cayley-Klein
+    tr: Cayley-Klein uzaklığı
   forms:
     en: []
     vi: []
@@ -1901,15 +2145,18 @@
   term:
     en: reflection of a form
     vi: phép phản xạ của một dạng
+    tr: formun yansıması
   forms:
     en: [reflections of a form, anisotropic, anisotropic vector]
     vi: [vectơ không đẳng hướng]
+    tr: [anizotrop]
   home: G2/12-erlangen/05-erl-three-reflections
   prerequisites: [bilinear-form, nondegenerate-form, householder-reflection, hyperbolic-reflection]
 - id: cartan-dieudonne-theorem
   term:
     en: theorem of Cartan and Dieudonné
     vi: định lý Cartan-Dieudonné
+    tr: Cartan-Dieudonné teoremi
   forms:
     en: [Cartan-Dieudonné theorem]
     vi: []
@@ -1919,6 +2166,7 @@
   term:
     en: regular surface
     vi: mặt chính quy
+    tr: regüler yüzey
   forms:
     en: [regular surfaces]
     vi: [các mặt chính quy]
@@ -1928,6 +2176,7 @@
   term:
     en: surface parametrization
     vi: tham số hóa mặt
+    tr: yüzey parametrizasyonu
   forms:
     en: [surface parametrizations, parametrization of a surface]
     vi: [các tham số hóa mặt]
@@ -1937,6 +2186,7 @@
   term:
     en: coordinate chart
     vi: bản đồ tọa độ
+    tr: koordinat haritası
   forms:
     en: [coordinate charts]
     vi: [các bản đồ tọa độ]
@@ -1946,6 +2196,7 @@
   term:
     en: stereographic chart
     vi: bản đồ chiếu nổi
+    tr: stereografik harita
   forms:
     en: [stereographic charts]
     vi: [các bản đồ chiếu nổi]
@@ -1955,6 +2206,7 @@
   term:
     en: smooth function on the surface
     vi: hàm trơn trên mặt
+    tr: yüzey üzerinde pürüzsüz fonksiyon
   forms:
     en: [smooth function on a surface, smooth functions on a surface]
     vi: [các hàm trơn trên mặt]
@@ -1964,6 +2216,7 @@
   term:
     en: smooth map of surfaces
     vi: ánh xạ trơn giữa các mặt
+    tr: yüzeyler arası pürüzsüz dönüşüm
   forms:
     en: [smooth maps of surfaces]
     vi: [các ánh xạ trơn giữa các mặt]
@@ -1973,6 +2226,7 @@
   term:
     en: surface diffeomorphism
     vi: vi phôi giữa các mặt
+    tr: yüzey difeomorfizması
   forms:
     en: [surface diffeomorphisms]
     vi: [các vi phôi giữa các mặt]
@@ -1982,6 +2236,7 @@
   term:
     en: tangent plane
     vi: mặt phẳng tiếp xúc
+    tr: teğet düzlem
   forms:
     en: [tangent planes]
     vi: [các mặt phẳng tiếp xúc]
@@ -1991,6 +2246,7 @@
   term:
     en: differential of the map
     vi: vi phân của ánh xạ
+    tr: dönüşümün diferansiyeli
   forms:
     en: [differential of a smooth map, differentials of maps]
     vi: [các vi phân của ánh xạ]
@@ -2000,6 +2256,7 @@
   term:
     en: unit normal field
     vi: trường pháp tuyến đơn vị
+    tr: birim normal alan
   forms:
     en: [unit normal fields]
     vi: [các trường pháp tuyến đơn vị]
@@ -2009,15 +2266,18 @@
   term:
     en: orientable
     vi: định hướng được
+    tr: yönlendirilebilir
   forms:
     en: [orientable surface, orientable surfaces, orientability]
     vi: [mặt định hướng được]
+    tr: [yönlendirilebilir yüzey]
   home: G3/03-regular-surfaces/05-rsf-orientation
   prerequisites: [unit-normal-field]
 - id: ruled-surface
   term:
     en: ruled surface
     vi: mặt kẻ
+    tr: regle yüzey
   forms:
     en: [ruled surfaces]
     vi: [các mặt kẻ]
@@ -2027,6 +2287,7 @@
   term:
     en: doubly ruled surface
     vi: mặt kẻ kép
+    tr: çift regle yüzey
   forms:
     en: [doubly ruled surfaces]
     vi: [các mặt kẻ kép]
@@ -2036,6 +2297,7 @@
   term:
     en: tube
     vi: mặt ống
+    tr: tüp
   forms:
     en: [tubes, tube about a curve]
     vi: [các mặt ống]
@@ -2046,6 +2308,7 @@
   term:
     en: projective transformation
     vi: phép biến đổi xạ ảnh
+    tr: projektif dönüşüm
   forms:
     en: [projective transformations]
     vi: []
@@ -2056,6 +2319,7 @@
   term:
     en: projective linear group
     vi: nhóm tuyến tính xạ ảnh
+    tr: projektif doğrusal grup
   forms:
     en: [projective linear groups]
     vi: []
@@ -2065,6 +2329,7 @@
   term:
     en: collineation
     vi: phép cộng tuyến
+    tr: kolineasyon
   forms:
     en: [collineations]
     vi: []
@@ -2074,6 +2339,7 @@
   term:
     en: projective frame
     vi: mục tiêu xạ ảnh
+    tr: projektif çatı
   forms:
     en: [projective frames, frame, frames]
     vi: []
@@ -2083,6 +2349,7 @@
   term:
     en: cross ratio
     vi: tỉ số kép xạ ảnh
+    tr: çapraz oran
   forms:
     en: [cross ratios]
     vi: []
@@ -2092,6 +2359,7 @@
   term:
     en: harmonic quadruple
     vi: hàng điểm điều hòa
+    tr: harmonik dörtlü
   forms:
     en: [harmonic quadruples]
     vi: []
@@ -2101,6 +2369,7 @@
   term:
     en: complete quadrangle
     vi: tứ đỉnh toàn phần
+    tr: tam dörtgen
   forms:
     en: [complete quadrangles]
     vi: []
@@ -2110,6 +2379,7 @@
   term:
     en: perspectivity
     vi: phép phối cảnh
+    tr: perspektivite
   forms:
     en: [perspectivities]
     vi: []
@@ -2119,6 +2389,7 @@
   term:
     en: projectivity
     vi: phép xạ ảnh
+    tr: projektivite
   forms:
     en: [projectivities]
     vi: []
@@ -2128,6 +2399,7 @@
   term:
     en: projective conic
     vi: cônic xạ ảnh
+    tr: projektif konik
   forms:
     en: [projective conics]
     vi: []
@@ -2137,6 +2409,7 @@
   term:
     en: polar
     vi: đường đối cực
+    tr: kutup doğrusu
   forms:
     en: [polars]
     vi: []
@@ -2146,6 +2419,7 @@
   term:
     en: Pascal's theorem
     vi: định lý Pascal
+    tr: Pascal teoremi
   forms:
     en: [theorem of Pascal]
     vi: []
@@ -2158,6 +2432,7 @@
   term:
     en: isometry of the plane
     vi: phép đẳng cự của mặt phẳng
+    tr: düzlemin izometrisi
   forms:
     en: [isometries of the plane, plane isometry, plane isometries]
     vi: []
@@ -2167,6 +2442,7 @@
   term:
     en: reflection of the plane
     vi: phép phản xạ của mặt phẳng
+    tr: düzlemin yansıması
   forms:
     en: [reflections of the plane, reflection in a line of the plane]
     vi: []
@@ -2177,6 +2453,7 @@
   term:
     en: orthogonal group
     vi: nhóm trực giao
+    tr: ortogonal grup
   forms:
     en: [orthogonal groups]
     vi: []
@@ -2187,6 +2464,7 @@
   term:
     en: special orthogonal group
     vi: nhóm trực giao đặc biệt
+    tr: özel ortogonal grup
   forms:
     en: [special orthogonal groups]
     vi: []
@@ -2197,6 +2475,7 @@
   term:
     en: Euclidean group
     vi: nhóm Euclid
+    tr: Öklid grubu
   forms:
     en: [Euclidean groups]
     vi: []
@@ -2206,6 +2485,7 @@
   term:
     en: direct isometry
     vi: phép đẳng cự thuận
+    tr: yön koruyan izometri
   forms:
     en: [direct isometries]
     vi: []
@@ -2215,6 +2495,7 @@
   term:
     en: opposite isometry
     vi: phép đẳng cự nghịch
+    tr: yön değiştiren izometri
   forms:
     en: [opposite isometries]
     vi: []
@@ -2224,6 +2505,7 @@
   term:
     en: glide reflection
     vi: phép đối xứng trượt
+    tr: kayan yansıma
   forms:
     en: [glide reflections]
     vi: []
@@ -2233,6 +2515,7 @@
   term:
     en: similarity transformation
     vi: phép đồng dạng
+    tr: benzerlik dönüşümü
   forms:
     en: [similarity transformations]
     vi: []
@@ -2242,6 +2525,7 @@
   term:
     en: dilation
     vi: phép vị tự
+    tr: homoteti
   forms:
     en: [dilations, homothety, homotheties]
     vi: []
@@ -2252,6 +2536,7 @@
   term:
     en: spiral similarity
     vi: phép đồng dạng xoắn
+    tr: sarmal benzerlik
   forms:
     en: [spiral similarities]
     vi: []
@@ -2262,6 +2547,7 @@
   term:
     en: screw motion
     vi: phép xoắn vít
+    tr: vida hareketi
   forms:
     en: [screw motions, screw displacement]
     vi: []
@@ -2271,6 +2557,7 @@
   term:
     en: rotary reflection
     vi: phép quay phản xạ
+    tr: dönel yansıma
   forms:
     en: [rotary reflections, rotoreflection, improper rotation]
     vi: []
@@ -2280,6 +2567,7 @@
   term:
     en: point reflection
     vi: phép đối xứng tâm
+    tr: noktaya göre yansıma
   forms:
     en: [point reflections, central inversion, inversion in a point]
     vi: []
@@ -2289,6 +2577,7 @@
   term:
     en: axis of rotation
     vi: trục quay
+    tr: dönme ekseni
   forms:
     en: [axes of rotation, rotation axis]
     vi: []
@@ -2298,6 +2587,7 @@
   term:
     en: regular polyhedron
     vi: đa diện đều
+    tr: düzgün çokyüzlü
   forms:
     en: [regular polyhedra]
     vi: []
@@ -2307,6 +2597,7 @@
   term:
     en: Platonic solid
     vi: khối Platon
+    tr: Platon cismi
   forms:
     en: [Platonic solids]
     vi: []
@@ -2316,6 +2607,7 @@
   term:
     en: Schläfli symbol
     vi: ký hiệu Schläfli
+    tr: Schläfli simgesi
   forms:
     en: [Schläfli symbols, Schlafli symbol]
     vi: []
@@ -2325,6 +2617,7 @@
   term:
     en: dual polyhedron
     vi: đa diện đối ngẫu
+    tr: dual çokyüzlü
   forms:
     en: [dual polyhedra, dual of a polyhedron]
     vi: []
@@ -2334,6 +2627,7 @@
   term:
     en: tetrahedral group
     vi: nhóm tứ diện
+    tr: dörtyüzlü grubu
   forms:
     en: [tetrahedral groups]
     vi: []
@@ -2343,6 +2637,7 @@
   term:
     en: octahedral group
     vi: nhóm bát diện
+    tr: sekizyüzlü grubu
   forms:
     en: [octahedral groups]
     vi: []
@@ -2352,6 +2647,7 @@
   term:
     en: icosahedral group
     vi: nhóm hai mươi mặt
+    tr: yirmiyüzlü grubu
   forms:
     en: [icosahedral groups]
     vi: []
@@ -2361,6 +2657,7 @@
   term:
     en: pole
     vi: cực
+    tr: kutup
   forms:
     en: [poles, pole of a rotation, poles of a rotation group]
     vi: []
@@ -2370,6 +2667,7 @@
   term:
     en: mixed group
     vi: nhóm hỗn hợp
+    tr: karma grup
   forms:
     en: [mixed groups]
     vi: []
@@ -2380,6 +2678,7 @@
   term:
     en: discrete group of isometries
     vi: nhóm rời rạc các phép đẳng cự
+    tr: ayrık izometri grubu
   forms:
     en: [discrete groups of isometries]
     vi: []
@@ -2389,6 +2688,7 @@
   term:
     en: translation subgroup
     vi: nhóm con tịnh tiến
+    tr: öteleme alt grubu
   forms:
     en: [translation subgroups, translation lattice]
     vi: []
@@ -2398,6 +2698,7 @@
   term:
     en: point group
     vi: nhóm điểm
+    tr: nokta grubu
   forms:
     en: [point groups]
     vi: []
@@ -2407,6 +2708,7 @@
   term:
     en: frieze group
     vi: nhóm diềm
+    tr: friz grubu
   forms:
     en: [frieze groups]
     vi: []
@@ -2416,6 +2718,7 @@
   term:
     en: hop
     vi: nhảy lò cò
+    tr: sekme
   forms:
     en: []
     vi: []
@@ -2425,6 +2728,7 @@
   term:
     en: step
     vi: bước
+    tr: adım
   forms:
     en: []
     vi: []
@@ -2434,6 +2738,7 @@
   term:
     en: sidle
     vi: đi ngang
+    tr: yan yürüyüş
   forms:
     en: []
     vi: []
@@ -2443,6 +2748,7 @@
   term:
     en: spinning hop
     vi: nhảy lò cò xoay
+    tr: dönen sekme
   forms:
     en: []
     vi: []
@@ -2452,6 +2758,7 @@
   term:
     en: spinning sidle
     vi: đi ngang xoay
+    tr: dönen yan yürüyüş
   forms:
     en: []
     vi: []
@@ -2461,6 +2768,7 @@
   term:
     en: jump
     vi: nhảy chụm
+    tr: sıçrama
   forms:
     en: []
     vi: []
@@ -2470,6 +2778,7 @@
   term:
     en: spinning jump
     vi: nhảy chụm xoay
+    tr: dönen sıçrama
   forms:
     en: []
     vi: []
@@ -2479,6 +2788,7 @@
   term:
     en: plane lattice
     vi: lưới phẳng
+    tr: düzlem kafesi
   forms:
     en: [plane lattices]
     vi: []
@@ -2488,6 +2798,7 @@
   term:
     en: reduced basis
     vi: cơ sở rút gọn
+    tr: indirgenmiş taban
   forms:
     en: [reduced bases]
     vi: []
@@ -2497,6 +2808,7 @@
   term:
     en: crystallographic restriction
     vi: giới hạn tinh thể học
+    tr: kristalografik kısıtlama
   forms:
     en: []
     vi: []
@@ -2506,6 +2818,7 @@
   term:
     en: lattice type
     vi: kiểu lưới
+    tr: kafes tipi
   forms:
     en: [lattice types]
     vi: []
@@ -2515,6 +2828,7 @@
   term:
     en: wallpaper group
     vi: nhóm hình nền
+    tr: duvar kâğıdı grubu
   forms:
     en: [wallpaper groups]
     vi: []
@@ -2524,15 +2838,18 @@
   term:
     en: symmorphic group
     vi: nhóm symmorphic
+    tr: simorfik grup
   forms:
     en: [symmorphic groups, symmorphic]
     vi: []
+    tr: [simorfik]
   home: G2/04-wallpaper-groups/04-wpg-wallpaper
   prerequisites: [wallpaper-group, semidirect-product]
 - id: fundamental-domain
   term:
     en: fundamental domain
     vi: miền cơ bản
+    tr: temel bölge
   forms:
     en: [fundamental domains]
     vi: []
@@ -2542,6 +2859,7 @@
   term:
     en: orbifold signature
     vi: ký hiệu orbifold
+    tr: orbifold imzası
   forms:
     en: [orbifold signatures]
     vi: []
@@ -2551,6 +2869,7 @@
   term:
     en: first fundamental form
     vi: dạng cơ bản thứ nhất
+    tr: birinci temel form
   forms:
     en: [first fundamental forms]
     vi: []
@@ -2560,15 +2879,18 @@
   term:
     en: coefficients of the first fundamental form
     vi: các hệ số của dạng cơ bản thứ nhất
+    tr: birinci temel formun katsayıları
   forms:
     en: [metric coefficients]
     vi: []
+    tr: [metrik katsayılar]
   home: G3/04-first-fundamental-form/01-ffm-definition
   prerequisites: [first-fundamental-form, surface-parametrization]
 - id: loxodrome
   term:
     en: loxodrome
     vi: đường tà hành
+    tr: loksodrom
   forms:
     en: [loxodromes, rhumb line, rhumb lines]
     vi: []
@@ -2578,33 +2900,40 @@
   term:
     en: isometry of surfaces
     vi: phép đẳng cự giữa các mặt
+    tr: yüzeylerin izometrisi
   forms:
     en: [isometries of surfaces, isometry, isometries]
     vi: []
+    tr: [izometri]
   home: G3/04-first-fundamental-form/04-ffm-isometries
   prerequisites: [first-fundamental-form, surface-diffeomorphism, differential-of-map]
 - id: local-isometry
   term:
     en: local isometry
     vi: phép đẳng cự địa phương
+    tr: yerel izometri
   forms:
     en: [local isometries, locally isometric]
     vi: []
+    tr: [yerel izometrik]
   home: G3/04-first-fundamental-form/04-ffm-isometries
   prerequisites: [isometry-of-surfaces]
 - id: conformal-map-of-surfaces
   term:
     en: conformal map of surfaces
     vi: ánh xạ bảo giác giữa các mặt
+    tr: yüzeylerin konform dönüşümü
   forms:
     en: [conformal maps of surfaces, conformal]
     vi: []
+    tr: [konform]
   home: G3/04-first-fundamental-form/05-ffm-conformal
   prerequisites: [first-fundamental-form, local-diffeomorphism]
 - id: mercator-projection
   term:
     en: Mercator projection
     vi: phép chiếu Mercator
+    tr: Mercator izdüşümü
   forms:
     en: [Mercator's projection]
     vi: []
@@ -2614,15 +2943,18 @@
   term:
     en: equiareal map
     vi: ánh xạ bảo toàn diện tích
+    tr: alan koruyan dönüşüm
   forms:
     en: [equiareal maps, equiareal]
     vi: []
+    tr: [alan koruyan]
   home: G3/04-first-fundamental-form/05-ffm-conformal
   prerequisites: [first-fundamental-form, surface-area]
 - id: tissot-indicatrix
   term:
     en: Tissot indicatrix
     vi: chỉ đồ Tissot
+    tr: Tissot göstergesi
   forms:
     en: [Tissot's indicatrix, Tissot indicatrices, Tissot's ellipses]
     vi: []
@@ -2632,6 +2964,7 @@
   term:
     en: isothermal coordinates
     vi: tọa độ đẳng nhiệt
+    tr: izotermal koordinatlar
   forms:
     en: [isothermal chart, isothermal charts]
     vi: []
@@ -2641,6 +2974,7 @@
   term:
     en: tractrix
     vi: đường tractrix
+    tr: traktris
   forms:
     en: [tractrices]
     vi: []
@@ -2650,6 +2984,7 @@
   term:
     en: pseudosphere
     vi: mặt giả cầu
+    tr: psödoküre
   forms:
     en: [pseudospheres]
     vi: []
@@ -2659,6 +2994,7 @@
   term:
     en: Minding's theorem
     vi: định lý Minding
+    tr: Minding teoremi
   forms:
     en: [theorem of Minding]
     vi: []
@@ -2668,6 +3004,7 @@
   term:
     en: hyperbolic plane
     vi: mặt phẳng hyperbolic
+    tr: hiperbolik düzlem
   forms:
     en: [hyperbolic planes]
     vi: []
@@ -2677,6 +3014,7 @@
   term:
     en: Liebmann's theorem
     vi: định lý Liebmann
+    tr: Liebmann teoremi
   forms:
     en: [theorem of Liebmann]
     vi: []
@@ -2686,6 +3024,7 @@
   term:
     en: complete surface
     vi: mặt đầy đủ
+    tr: tam yüzey
   forms:
     en: [complete surfaces]
     vi: []
@@ -2695,6 +3034,7 @@
   term:
     en: Chebyshev net
     vi: lưới Chebyshev
+    tr: Chebyshev ağı
   forms:
     en: [Chebyshev nets]
     vi: []
@@ -2704,6 +3044,7 @@
   term:
     en: sine-Gordon equation
     vi: phương trình sine-Gordon
+    tr: sine-Gordon denklemi
   forms:
     en: []
     vi: []
@@ -2713,6 +3054,7 @@
   term:
     en: Hilbert's theorem
     vi: định lý Hilbert
+    tr: Hilbert teoremi
   forms:
     en: [Hilbert's theorem on surfaces, theorem of Hilbert]
     vi: []
@@ -2722,6 +3064,7 @@
   term:
     en: isometric embedding of a surface
     vi: phép nhúng đẳng cự của mặt
+    tr: yüzeyin izometrik gömmesi
   forms:
     en: [isometric embeddings of surfaces]
     vi: []
@@ -2731,6 +3074,7 @@
   term:
     en: Gauss map
     vi: ánh xạ Gauss
+    tr: Gauss dönüşümü
   forms:
     en: [Gauss maps, spherical image]
     vi: []
@@ -2740,6 +3084,7 @@
   term:
     en: shape operator
     vi: toán tử hình dạng
+    tr: şekil operatörü
   forms:
     en: [shape operators, Weingarten map]
     vi: []
@@ -2749,6 +3094,7 @@
   term:
     en: second fundamental form
     vi: dạng cơ bản thứ hai
+    tr: ikinci temel form
   forms:
     en: [second fundamental forms]
     vi: []
@@ -2758,6 +3104,7 @@
   term:
     en: normal curvature
     vi: độ cong pháp tuyến
+    tr: normal eğrilik
   forms:
     en: [normal curvatures]
     vi: []
@@ -2767,6 +3114,7 @@
   term:
     en: "Meusnier's theorem"
     vi: định lý Meusnier
+    tr: Meusnier teoremi
   forms:
     en: [Meusnier theorem, Meusnier sphere]
     vi: []
@@ -2776,15 +3124,18 @@
   term:
     en: principal curvature
     vi: độ cong chính
+    tr: asli eğrilik
   forms:
     en: [principal curvatures]
     vi: []
+    tr: [asli eğrilikler]
   home: G3/05-gauss-map/04-gmap-principal
   prerequisites: [shape-operator, eigenvalue, spectral-decomposition]
 - id: principal-direction-surface
   term:
     en: principal direction
     vi: phương chính
+    tr: asli doğrultu
   forms:
     en: [principal directions]
     vi: []
@@ -2794,6 +3145,7 @@
   term:
     en: umbilical point
     vi: điểm rốn
+    tr: göbek noktası
   forms:
     en: [umbilical points, umbilic, umbilics]
     vi: []
@@ -2803,6 +3155,7 @@
   term:
     en: line of curvature
     vi: đường cong chính
+    tr: eğrilik çizgisi
   forms:
     en: [lines of curvature]
     vi: []
@@ -2812,6 +3165,7 @@
   term:
     en: asymptotic direction
     vi: phương tiệm cận
+    tr: asimptotik doğrultu
   forms:
     en: [asymptotic directions]
     vi: []
@@ -2821,6 +3175,7 @@
   term:
     en: asymptotic curve
     vi: đường tiệm cận
+    tr: asimptotik eğri
   forms:
     en: [asymptotic curves]
     vi: []
@@ -2830,6 +3185,7 @@
   term:
     en: Dupin indicatrix
     vi: chỉ đồ Dupin
+    tr: Dupin göstergesi
   forms:
     en: ["Dupin's indicatrix", indicatrix of Dupin]
     vi: []
@@ -2839,6 +3195,7 @@
   term:
     en: elliptic point
     vi: điểm eliptic
+    tr: eliptik nokta
   forms:
     en: [elliptic points]
     vi: []
@@ -2848,6 +3205,7 @@
   term:
     en: hyperbolic point
     vi: điểm hyperbolic
+    tr: hiperbolik nokta
   forms:
     en: [hyperbolic points]
     vi: []
@@ -2857,6 +3215,7 @@
   term:
     en: parabolic point
     vi: điểm parabolic
+    tr: parabolik nokta
   forms:
     en: [parabolic points]
     vi: []
@@ -2866,6 +3225,7 @@
   term:
     en: planar point
     vi: điểm dẹt
+    tr: düzlemsel nokta
   forms:
     en: [planar points]
     vi: []
@@ -2875,6 +3235,7 @@
   term:
     en: Gauss curvature
     vi: độ cong Gauss
+    tr: Gauss eğriliği
   forms:
     en: [Gaussian curvature, measure of curvature]
     vi: []
@@ -2884,6 +3245,7 @@
   term:
     en: mean curvature
     vi: độ cong trung bình
+    tr: ortalama eğrilik
   forms:
     en: []
     vi: []
@@ -2893,6 +3255,7 @@
   term:
     en: total curvature
     vi: độ cong toàn phần
+    tr: toplam eğrilik
   forms:
     en: [total Gauss curvature, integral curvature]
     vi: []
@@ -2902,6 +3265,7 @@
   term:
     en: parallel surface
     vi: mặt song song
+    tr: paralel yüzey
   forms:
     en: [parallel surfaces]
     vi: []
@@ -2911,6 +3275,7 @@
   term:
     en: Steiner formula
     vi: công thức Steiner
+    tr: Steiner formülü
   forms:
     en: [Steiner's formula]
     vi: []
@@ -2920,6 +3285,7 @@
   term:
     en: angle defect
     vi: khuyết góc
+    tr: açı eksikliği
   forms:
     en: [angle defects, discrete Gauss curvature]
     vi: []
@@ -2929,6 +3295,7 @@
   term:
     en: discrete mean curvature
     vi: độ cong trung bình rời rạc
+    tr: ayrık ortalama eğrilik
   forms:
     en: [cotangent formula]
     vi: []
@@ -2939,6 +3306,7 @@
   term:
     en: Christoffel symbols
     vi: ký hiệu Christoffel
+    tr: Christoffel sembolleri
   forms:
     en: [Christoffel symbol]
     vi: []
@@ -2948,6 +3316,7 @@
   term:
     en: Gauss equation
     vi: phương trình Gauss
+    tr: Gauss denklemi
   forms:
     en: [Gauss equations, Gauss's equation]
     vi: []
@@ -2957,6 +3326,7 @@
   term:
     en: Codazzi-Mainardi equations
     vi: phương trình Codazzi-Mainardi
+    tr: Codazzi-Mainardi denklemleri
   forms:
     en: [Codazzi equations, Mainardi-Codazzi equations, compatibility equations]
     vi: []
@@ -2966,6 +3336,7 @@
   term:
     en: Theorema Egregium
     vi: Theorema Egregium
+    tr: Theorema Egregium
   forms:
     en: [Gauss's Theorema Egregium, remarkable theorem]
     vi: [định lý tuyệt vời]
@@ -2975,6 +3346,7 @@
   term:
     en: Brioschi formula
     vi: công thức Brioschi
+    tr: Brioschi formülü
   forms:
     en: [Brioschi's formula]
     vi: []
@@ -2984,6 +3356,7 @@
   term:
     en: Bonnet's theorem
     vi: định lý Bonnet
+    tr: Bonnet teoremi
   forms:
     en: [fundamental theorem of surfaces, Bonnet theorem]
     vi: [định lý cơ bản của mặt]
@@ -2993,15 +3366,18 @@
   term:
     en: intrinsic property
     vi: tính chất nội tại
+    tr: içsel özellik
   forms:
     en: [intrinsic properties, intrinsic, intrinsic quantity]
     vi: [nội tại]
+    tr: [içsel]
   home: G3/07-theorema-egregium/06-egr-intrinsic
   prerequisites: [local-isometry]
 - id: abstract-surface-metric
   term:
     en: abstract surface
     vi: mặt trừu tượng
+    tr: soyut yüzey
   forms:
     en: [abstract surfaces, abstract metric]
     vi: []
@@ -3011,6 +3387,7 @@
   term:
     en: covariant derivative
     vi: đạo hàm hiệp biến
+    tr: kovaryant türev
   forms:
     en: [covariant derivatives]
     vi: []
@@ -3020,6 +3397,7 @@
   term:
     en: parallel field
     vi: trường song song
+    tr: paralel alan
   forms:
     en: [parallel fields, parallel vector field, parallel tangent field]
     vi: [trường vectơ song song]
@@ -3029,6 +3407,7 @@
   term:
     en: parallel transport
     vi: vận chuyển song song
+    tr: paralel taşıma
   forms:
     en: [transport]
     vi: [phép vận chuyển song song]
@@ -3038,6 +3417,7 @@
   term:
     en: geodesic curvature
     vi: độ cong trắc địa
+    tr: geodezik eğrilik
   forms:
     en: []
     vi: []
@@ -3047,6 +3427,7 @@
   term:
     en: geodesic
     vi: đường trắc địa
+    tr: geodezik
   forms:
     en: [geodesics]
     vi: [trắc địa]
@@ -3056,6 +3437,7 @@
   term:
     en: geodesic equations
     vi: phương trình đường trắc địa
+    tr: geodezik denklemleri
   forms:
     en: [equations of geodesics]
     vi: []
@@ -3065,6 +3447,7 @@
   term:
     en: "Clairaut's relation"
     vi: hệ thức Clairaut
+    tr: Clairaut bağıntısı
   forms:
     en: [Clairaut constant]
     vi: [hằng số Clairaut]
@@ -3074,6 +3457,7 @@
   term:
     en: exponential map
     vi: ánh xạ mũ
+    tr: üstel dönüşüm
   forms:
     en: []
     vi: []
@@ -3083,6 +3467,7 @@
   term:
     en: normal neighbourhood
     vi: lân cận chuẩn tắc
+    tr: normal komşuluk
   forms:
     en: [normal neighbourhoods, radial geodesic, radial geodesics]
     vi: [đường trắc địa xuyên tâm]
@@ -3092,6 +3477,7 @@
   term:
     en: geodesic polar coordinates
     vi: tọa độ cực trắc địa
+    tr: geodezik kutupsal koordinatlar
   forms:
     en: []
     vi: []
@@ -3101,6 +3487,7 @@
   term:
     en: lemma of Gauss
     vi: bổ đề Gauss
+    tr: Gauss lemması
   forms:
     en: [Gauss lemma]
     vi: []
@@ -3110,6 +3497,7 @@
   term:
     en: geodesic circle
     vi: đường tròn trắc địa
+    tr: geodezik çember
   forms:
     en: [geodesic circles, geodesic disc]
     vi: [đĩa trắc địa]
@@ -3119,15 +3507,18 @@
   term:
     en: energy of a curve
     vi: năng lượng của đường cong
+    tr: eğrinin enerjisi
   forms:
     en: [energy]
     vi: [năng lượng]
+    tr: [enerji]
   home: G3/08-geodesics/06-geo-shortest
   prerequisites: [arc-length]
 - id: first-variation
   term:
     en: first variation of length
     vi: biến phân bậc nhất của độ dài
+    tr: uzunluğun birinci varyasyonu
   forms:
     en: [first variation, variation field]
     vi: [trường biến phân]
@@ -3137,6 +3528,7 @@
   term:
     en: intrinsic distance
     vi: khoảng cách nội tại
+    tr: içsel uzaklık
   forms:
     en: [intrinsic distances]
     vi: []
@@ -3146,6 +3538,7 @@
   term:
     en: Jacobi equation
     vi: phương trình Jacobi
+    tr: Jacobi denklemi
   forms:
     en: [equation of Jacobi]
     vi: []
@@ -3155,6 +3548,7 @@
   term:
     en: flat surface
     vi: mặt dẹt
+    tr: düz yüzey
   forms:
     en: [flat surfaces]
     vi: [các mặt dẹt]
@@ -3164,6 +3558,7 @@
   term:
     en: curvilinear polygon
     vi: đa giác cong
+    tr: eğrisel çokgen
   forms:
     en: [curvilinear polygons]
     vi: []
@@ -3173,6 +3568,7 @@
   term:
     en: exterior angle of a curvilinear polygon
     vi: góc ngoài của đa giác cong
+    tr: eğrisel çokgenin dış açısı
   forms:
     en: [exterior angle, exterior angles]
     vi: [góc ngoài]
@@ -3182,6 +3578,7 @@
   term:
     en: simple region
     vi: miền đơn
+    tr: basit bölge
   forms:
     en: [simple regions]
     vi: []
@@ -3191,6 +3588,7 @@
   term:
     en: local Gauss-Bonnet theorem
     vi: định lý Gauss-Bonnet địa phương
+    tr: yerel Gauss-Bonnet teoremi
   forms:
     en: [Gauss-Bonnet theorem for a simple region]
     vi: []
@@ -3200,6 +3598,7 @@
   term:
     en: geodesic triangle
     vi: tam giác trắc địa
+    tr: geodezik üçgen
   forms:
     en: [geodesic triangles, geodesic polygon]
     vi: [đa giác trắc địa]
@@ -3209,6 +3608,7 @@
   term:
     en: holonomy angle
     vi: góc holonomy
+    tr: holonomi açısı
   forms:
     en: [holonomy]
     vi: [holonomy]
@@ -3218,6 +3618,7 @@
   term:
     en: Foucault pendulum
     vi: con lắc Foucault
+    tr: Foucault sarkacı
   forms:
     en: [Foucault's pendulum]
     vi: []
@@ -3227,6 +3628,7 @@
   term:
     en: normal variation
     vi: biến phân pháp tuyến
+    tr: normal varyasyon
   forms:
     en: [normal variations]
     vi: []
@@ -3236,6 +3638,7 @@
   term:
     en: minimal surface
     vi: mặt cực tiểu
+    tr: minimal yüzey
   forms:
     en: [minimal surfaces]
     vi: []
@@ -3245,6 +3648,7 @@
   term:
     en: minimal surface equation
     vi: phương trình mặt cực tiểu
+    tr: minimal yüzey denklemi
   forms:
     en: [equation of minimal surfaces]
     vi: []
@@ -3254,6 +3658,7 @@
   term:
     en: catenoid
     vi: mặt dây xích
+    tr: katenoit
   forms:
     en: [catenoids]
     vi: []
@@ -3263,6 +3668,7 @@
   term:
     en: helicoid
     vi: mặt đinh ốc
+    tr: helikoit
   forms:
     en: [helicoids]
     vi: []
@@ -3272,6 +3678,7 @@
   term:
     en: Scherk's surface
     vi: mặt Scherk
+    tr: Scherk yüzeyi
   forms:
     en: [Scherk surface]
     vi: []
@@ -3281,6 +3688,7 @@
   term:
     en: Enneper's surface
     vi: mặt Enneper
+    tr: Enneper yüzeyi
   forms:
     en: [Enneper surface]
     vi: []
@@ -3290,15 +3698,18 @@
   term:
     en: Weierstrass-Enneper representation
     vi: biểu diễn Weierstrass-Enneper
+    tr: Weierstrass-Enneper gösterimi
   forms:
     en: [Weierstrass data, Weierstrass-Enneper formulas]
     vi: [dữ liệu Weierstrass]
+    tr: [Weierstrass verisi]
   home: G3/11-minimal-surfaces/04-msf-weierstrass
   prerequisites: [minimal-surface, isothermal-coordinates, harmonic-function]
 - id: associate-family
   term:
     en: associate family
     vi: họ liên kết
+    tr: ilişkili aile
   forms:
     en: [associate families]
     vi: []
@@ -3308,6 +3719,7 @@
   term:
     en: Plateau's problem
     vi: bài toán Plateau
+    tr: Plateau problemi
   forms:
     en: [Plateau problem]
     vi: []
@@ -3317,6 +3729,7 @@
   term:
     en: Bernstein's theorem
     vi: định lý Bernstein
+    tr: Bernstein teoremi
   forms:
     en: [Bernstein theorem]
     vi: []
@@ -3327,6 +3740,7 @@
   term:
     en: inversion in a circle
     vi: phép nghịch đảo qua đường tròn
+    tr: çembere göre evirtim
   forms:
     en: [circle inversion]
     vi: []
@@ -3336,6 +3750,7 @@
   term:
     en: generalized circle
     vi: đường tròn suy rộng
+    tr: genelleştirilmiş çember
   forms:
     en: []
     vi: []
@@ -3345,15 +3760,18 @@
   term:
     en: orthogonal circles
     vi: hai đường tròn trực giao
+    tr: dik çemberler
   forms:
     en: []
     vi: []
+    tr: [dik çember]
   home: G2/11-disc-half-plane/01-pdh-inversion
   prerequisites: [circle, tangent-line]
 - id: inversive-group
   term:
     en: inversive group
     vi: nhóm nghịch đảo
+    tr: evirtim grubu
   forms:
     en: []
     vi: []
@@ -3363,6 +3781,7 @@
   term:
     en: Poincaré disc
     vi: đĩa Poincaré
+    tr: Poincaré diski
   forms:
     en: [Poincaré disc model, Poincaré disk]
     vi: []
@@ -3372,6 +3791,7 @@
   term:
     en: half-plane model
     vi: mô hình nửa mặt phẳng
+    tr: yarı düzlem modeli
   forms:
     en: [upper half-plane model]
     vi: []
@@ -3381,6 +3801,7 @@
   term:
     en: hyperbolic length element
     vi: phần tử độ dài hyperbolic
+    tr: hiperbolik uzunluk elemanı
   forms:
     en: [hyperbolic length]
     vi: []
@@ -3390,6 +3811,7 @@
   term:
     en: hyperbolic area
     vi: diện tích hyperbolic
+    tr: hiperbolik alan
   forms:
     en: []
     vi: []
@@ -3399,6 +3821,7 @@
   term:
     en: ideal triangle
     vi: tam giác lý tưởng
+    tr: ideal üçgen
   forms:
     en: []
     vi: []
@@ -3408,6 +3831,7 @@
   term:
     en: horocycle
     vi: đường horocycle
+    tr: horosikl
   forms:
     en: []
     vi: []
@@ -3417,15 +3841,18 @@
   term:
     en: equidistant curve
     vi: đường cách đều
+    tr: eşuzaklık eğrisi
   forms:
     en: [hypercycle]
     vi: []
+    tr: [hipersikl]
   home: G2/11-disc-half-plane/06-pdh-tilings
   prerequisites: [hyperbolic-line, half-plane-model]
 - id: regular-hyperbolic-tiling
   term:
     en: regular tiling
     vi: lát đều
+    tr: düzgün döşeme
   forms:
     en: [regular hyperbolic tiling]
     vi: []
@@ -3437,6 +3864,7 @@
   term:
     en: regular region
     vi: miền chính quy
+    tr: regüler bölge
   forms:
     en: [regular regions]
     vi: [các miền chính quy]
@@ -3446,6 +3874,7 @@
   term:
     en: triangulation
     vi: phép tam giác phân
+    tr: üçgenleme
   forms:
     en: [triangulations, triangulation of a surface]
     vi: [tam giác phân]
@@ -3455,6 +3884,7 @@
   term:
     en: Euler characteristic
     vi: đặc trưng Euler
+    tr: Euler karakteristiği
   forms:
     en: [Euler characteristics, Euler number]
     vi: []
@@ -3464,6 +3894,7 @@
   term:
     en: global Gauss-Bonnet theorem
     vi: định lý Gauss-Bonnet toàn cục
+    tr: global Gauss-Bonnet teoremi
   forms:
     en: [Gauss-Bonnet theorem]
     vi: [định lý Gauss-Bonnet]
@@ -3473,6 +3904,7 @@
   term:
     en: handle
     vi: quai
+    tr: kulp
   forms:
     en: [handles]
     vi: [các quai]
@@ -3482,6 +3914,7 @@
   term:
     en: genus
     vi: giống
+    tr: cins
   forms:
     en: [genus of a surface]
     vi: [giống của mặt]
@@ -3491,6 +3924,7 @@
   term:
     en: classification of compact surfaces
     vi: định lý phân loại mặt compact
+    tr: kompakt yüzeylerin sınıflandırılması
   forms:
     en: [classification of surfaces]
     vi: []
@@ -3500,6 +3934,7 @@
   term:
     en: index
     vi: chỉ số
+    tr: indeks
   forms:
     en: [index of a zero, index of a vector field, indices]
     vi: [chỉ số của trường vectơ]
@@ -3509,6 +3944,7 @@
   term:
     en: Poincaré-Hopf theorem
     vi: định lý Poincaré-Hopf
+    tr: Poincaré-Hopf teoremi
   forms:
     en: [theorem of Poincaré and Hopf]
     vi: []
@@ -3518,6 +3954,7 @@
   term:
     en: hairy ball theorem
     vi: định lý quả cầu lông
+    tr: tüylü top teoremi
   forms:
     en: []
     vi: []
@@ -3527,6 +3964,7 @@
   term:
     en: Descartes's theorem
     vi: định lý Descartes về khuyết góc
+    tr: Descartes teoremi
   forms:
     en: [Descartes's theorem on angle defects]
     vi: []
@@ -3537,6 +3975,7 @@
   term:
     en: transition map
     vi: ánh xạ chuyển
+    tr: geçiş dönüşümü
   forms:
     en: [transition maps]
     vi: [các ánh xạ chuyển]
@@ -3546,6 +3985,7 @@
   term:
     en: smoothly compatible
     vi: tương thích trơn
+    tr: pürüzsüz uyumlu
   forms:
     en: [smoothly compatible charts]
     vi: [các bản đồ tương thích trơn]
@@ -3555,6 +3995,7 @@
   term:
     en: smooth atlas
     vi: tập bản đồ trơn
+    tr: pürüzsüz atlas
   forms:
     en: [smooth atlases]
     vi: [các tập bản đồ trơn]
@@ -3564,6 +4005,7 @@
   term:
     en: maximal atlas
     vi: tập bản đồ cực đại
+    tr: maksimal atlas
   forms:
     en: [maximal atlases, maximal smooth atlas]
     vi: [các tập bản đồ cực đại]
@@ -3574,6 +4016,7 @@
   term:
     en: smooth structure
     vi: cấu trúc trơn
+    tr: pürüzsüz yapı
   forms:
     en: [smooth structures]
     vi: [các cấu trúc trơn]
@@ -3583,6 +4026,7 @@
   term:
     en: smooth manifold
     vi: đa tạp trơn
+    tr: pürüzsüz manifold
   forms:
     en: [smooth manifolds]
     vi: [các đa tạp trơn]
@@ -3593,6 +4037,7 @@
   term:
     en: smooth chart
     vi: bản đồ trơn
+    tr: pürüzsüz harita
   forms:
     en: [smooth charts, smooth coordinate ball, smooth coordinate balls]
     vi: [các bản đồ trơn, quả cầu tọa độ trơn]
@@ -3603,6 +4048,7 @@
   term:
     en: real projective space
     vi: không gian xạ ảnh thực
+    tr: gerçek projektif uzay
   forms:
     en: [real projective spaces]
     vi: [các không gian xạ ảnh thực]
@@ -3613,6 +4059,7 @@
   term:
     en: Grassmannian
     vi: đa tạp Grassmann
+    tr: Grassmann manifoldu
   forms:
     en: [Grassmannians]
     vi: [các đa tạp Grassmann]
@@ -3623,6 +4070,7 @@
   term:
     en: closed upper half-space
     vi: nửa không gian trên đóng
+    tr: kapalı üst yarı uzay
   forms:
     en: [closed upper half-spaces]
     vi: []
@@ -3633,6 +4081,7 @@
   term:
     en: manifold with boundary
     vi: đa tạp có biên
+    tr: sınırlı manifold
   forms:
     en: [manifolds with boundary, smooth manifold with boundary, smooth manifolds with boundary]
     vi: [các đa tạp có biên, đa tạp trơn có biên]
@@ -3643,6 +4092,7 @@
   term:
     en: boundary of a manifold
     vi: biên của đa tạp
+    tr: manifoldun sınırı
   forms:
     en: [boundaries of manifolds]
     vi: []
@@ -3653,6 +4103,7 @@
   term:
     en: interior of a manifold
     vi: phần trong của đa tạp
+    tr: manifoldun içi
   forms:
     en: [interiors of manifolds]
     vi: []
@@ -3664,9 +4115,11 @@
   term:
     en: smooth map between manifolds
     vi: ánh xạ trơn giữa các đa tạp
+    tr: manifoldlar arası pürüzsüz dönüşüm
   forms:
     en: [smooth maps between manifolds, smooth map, smooth maps, smooth function on a manifold, smooth functions on a manifold]
     vi: [ánh xạ trơn, hàm trơn trên đa tạp]
+    tr: [pürüzsüz dönüşüm, manifold üzerinde pürüzsüz fonksiyon]
   home: G4/02-tangent-spaces/01-tgt-smooth-maps
   prerequisites: [smooth-manifold, smooth-function]
   mathlib: ContMDiff
@@ -3674,9 +4127,11 @@
   term:
     en: diffeomorphism of manifolds
     vi: vi phôi giữa các đa tạp
+    tr: manifoldların difeomorfizması
   forms:
     en: [diffeomorphisms of manifolds, diffeomorphic]
     vi: [vi phôi]
+    tr: [difeomorf]
   home: G4/02-tangent-spaces/01-tgt-smooth-maps
   prerequisites: [smooth-map-of-manifolds, diffeomorphism]
   mathlib: Diffeomorph
@@ -3684,6 +4139,7 @@
   term:
     en: derivation at a point
     vi: đạo hàm tại một điểm
+    tr: bir noktada türetme
   forms:
     en: [derivations at a point]
     vi: [các đạo hàm tại một điểm]
@@ -3694,6 +4150,7 @@
   term:
     en: tangent space of a manifold
     vi: không gian tiếp xúc của đa tạp
+    tr: manifoldun teğet uzayı
   forms:
     en: [tangent spaces of manifolds, tangent space of the manifold]
     vi: [không gian tiếp xúc của đa tạp]
@@ -3704,6 +4161,7 @@
   term:
     en: tangent vector
     vi: vectơ tiếp xúc
+    tr: teğet vektör
   forms:
     en: [tangent vectors]
     vi: [các vectơ tiếp xúc]
@@ -3713,9 +4171,11 @@
   term:
     en: differential of a map between manifolds
     vi: vi phân của ánh xạ giữa các đa tạp
+    tr: manifoldlar arası dönüşümün diferansiyeli
   forms:
     en: [differential, differentials, pushforward]
     vi: [vi phân]
+    tr: [diferansiyel]
   home: G4/02-tangent-spaces/04-tgt-differential
   prerequisites: [smooth-map-of-manifolds, tangent-space-manifold, total-derivative]
   mathlib: mfderiv
@@ -3723,24 +4183,29 @@
   term:
     en: coordinate tangent vectors
     vi: các vectơ tiếp xúc tọa độ
+    tr: koordinat teğet vektörleri
   forms:
     en: [coordinate tangent vector]
     vi: [vectơ tiếp xúc tọa độ]
+    tr: [koordinat teğet vektörü]
   home: G4/02-tangent-spaces/04-tgt-differential
   prerequisites: [tangent-space-manifold, smooth-chart, partial-derivative]
 - id: velocity-of-curve-manifold
   term:
     en: velocity of a curve in a manifold
     vi: vận tốc của đường cong trong đa tạp
+    tr: manifoldda bir eğrinin hızı
   forms:
     en: [velocity of a curve, velocities of curves]
     vi: [vận tốc của đường cong]
+    tr: [bir eğrinin hızı]
   home: G4/02-tangent-spaces/04-tgt-differential
   prerequisites: [differential-of-manifold-map, velocity]
 - id: tangent-bundle
   term:
     en: tangent bundle
     vi: phân thớ tiếp xúc
+    tr: teğet demet
   forms:
     en: [tangent bundles]
     vi: [các phân thớ tiếp xúc]
@@ -3751,6 +4216,7 @@
   term:
     en: cotangent space
     vi: không gian đối tiếp xúc
+    tr: kotanjant uzay
   forms:
     en: [cotangent spaces]
     vi: [các không gian đối tiếp xúc]
@@ -3760,6 +4226,7 @@
   term:
     en: covector
     vi: đối vectơ
+    tr: kovektör
   forms:
     en: [covectors, cotangent vector, cotangent vectors]
     vi: [các đối vectơ, vectơ đối tiếp xúc]
@@ -3769,6 +4236,7 @@
   term:
     en: cotangent bundle
     vi: phân thớ đối tiếp xúc
+    tr: kotanjant demet
   forms:
     en: [cotangent bundles]
     vi: [các phân thớ đối tiếp xúc]
@@ -3779,15 +4247,18 @@
   term:
     en: rank of a smooth map
     vi: hạng của ánh xạ trơn
+    tr: pürüzsüz dönüşümün rankı
   forms:
     en: [rank of a smooth map at a point, constant rank]
     vi: [hạng không đổi]
+    tr: [sabit rank]
   home: G4/03-submersions-immersions/01-sie-rank
   prerequisites: [differential-of-manifold-map, rank-of-map]
 - id: immersion
   term:
     en: immersion
     vi: phép dìm
+    tr: daldırma
   forms:
     en: [immersions, smooth immersion, smooth immersions]
     vi: [các phép dìm]
@@ -3798,6 +4269,7 @@
   term:
     en: submersion
     vi: phép ngập
+    tr: batırma
   forms:
     en: [submersions, smooth submersion, smooth submersions]
     vi: [các phép ngập]
@@ -3808,6 +4280,7 @@
   term:
     en: rank theorem
     vi: định lý hạng
+    tr: rank teoremi
   forms:
     en: [constant rank theorem]
     vi: [định lý hạng không đổi]
@@ -3817,6 +4290,7 @@
   term:
     en: smooth embedding
     vi: phép nhúng trơn
+    tr: pürüzsüz gömme
   forms:
     en: [smooth embeddings]
     vi: [các phép nhúng trơn]
@@ -3827,6 +4301,7 @@
   term:
     en: slice chart
     vi: bản đồ lát cắt
+    tr: dilim haritası
   forms:
     en: [slice charts]
     vi: [các bản đồ lát cắt]
@@ -3836,6 +4311,7 @@
   term:
     en: embedded submanifold
     vi: đa tạp con nhúng
+    tr: gömülü altmanifold
   forms:
     en: [embedded submanifolds, regular submanifold, regular submanifolds]
     vi: [các đa tạp con nhúng]
@@ -3845,6 +4321,7 @@
   term:
     en: critical point of a smooth map
     vi: điểm tới hạn của ánh xạ trơn
+    tr: pürüzsüz dönüşümün kritik noktası
   forms:
     en: [critical points of a smooth map]
     vi: [các điểm tới hạn của ánh xạ trơn]
@@ -3854,6 +4331,7 @@
   term:
     en: critical value of a smooth map
     vi: giá trị tới hạn của ánh xạ trơn
+    tr: pürüzsüz dönüşümün kritik değeri
   forms:
     en: [critical values of a smooth map]
     vi: [các giá trị tới hạn của ánh xạ trơn]
@@ -3863,15 +4341,18 @@
   term:
     en: regular value of a smooth map
     vi: giá trị chính quy của ánh xạ trơn
+    tr: pürüzsüz dönüşümün regüler değeri
   forms:
     en: [regular values of a smooth map, regular point of a smooth map, regular points of a smooth map]
     vi: [các giá trị chính quy của ánh xạ trơn, điểm chính quy của ánh xạ trơn]
+    tr: [regüler nokta]
   home: G4/03-submersions-immersions/05-sie-level-sets
   prerequisites: [critical-point-smooth-map, regular-value]
 - id: regular-level-set
   term:
     en: regular level set
     vi: tập mức chính quy
+    tr: regüler seviye kümesi
   forms:
     en: [regular level sets]
     vi: [các tập mức chính quy]
@@ -3881,15 +4362,18 @@
   term:
     en: Hopf map
     vi: ánh xạ Hopf
+    tr: Hopf dönüşümü
   forms:
     en: [Hopf fibration, Hopf fibre, Hopf fibres]
     vi: [phân thớ Hopf]
+    tr: [Hopf lifleri]
   home: G4/03-submersions-immersions/06-sie-submersions
   prerequisites: [submersion, smooth-manifold]
 - id: immersed-submanifold
   term:
     en: immersed submanifold
     vi: đa tạp con dìm
+    tr: daldırılmış altmanifold
   forms:
     en: [immersed submanifolds]
     vi: [các đa tạp con dìm]
@@ -3899,6 +4383,7 @@
   term:
     en: bump function
     vi: hàm bướu
+    tr: tümsek fonksiyonu
   forms:
     en: [bump functions, smooth bump function, smooth bump functions]
     vi: [các hàm bướu]
@@ -3909,6 +4394,7 @@
   term:
     en: smooth partition of unity
     vi: phân hoạch đơn vị trơn
+    tr: pürüzsüz birimin ayrışımı
   forms:
     en: [smooth partitions of unity]
     vi: [các phân hoạch đơn vị trơn]
@@ -3919,6 +4405,7 @@
   term:
     en: exhaustion function
     vi: hàm vét cạn
+    tr: tüketme fonksiyonu
   forms:
     en: [exhaustion functions]
     vi: [các hàm vét cạn]
@@ -3928,18 +4415,21 @@
   term:
     en: measure zero in a manifold
     vi: độ đo không trong đa tạp
+    tr: manifoldda sıfır ölçümlü
   home: G4/04-partitions-whitney/04-pou-sard
   prerequisites: [measure-zero, smooth-chart]
 - id: sard-theorem
   term:
     en: Sard's theorem
     vi: định lý Sard
+    tr: Sard teoremi
   home: G4/04-partitions-whitney/04-pou-sard
   prerequisites: [measure-zero-manifold, critical-value-smooth-map]
 - id: whitney-embedding-theorem
   term:
     en: Whitney embedding theorem
     vi: định lý nhúng Whitney
+    tr: Whitney gömme teoremi
   home: G4/04-partitions-whitney/05-pou-whitney
   prerequisites: [smooth-embedding, sard-theorem, smooth-partition-of-unity]
   mathlib: exists_embedding_euclidean_of_compact
@@ -3947,24 +4437,29 @@
   term:
     en: smooth homotopy
     vi: đồng luân trơn
+    tr: pürüzsüz homotopi
   forms:
     en: [smooth homotopies, smoothly homotopic]
     vi: [đồng luân trơn với nhau]
+    tr: [pürüzsüz homotop]
   home: G4/04-partitions-whitney/06-pou-transversality
   prerequisites: [homotopy, smooth-map-of-manifolds]
 - id: transverse-maps
   term:
     en: transverse
     vi: hoành
+    tr: transversal
   forms:
     en: [transversality, transverse map, transverse maps]
     vi: [tính hoành]
+    tr: [transversallik]
   home: G4/04-partitions-whitney/06-pou-transversality
   prerequisites: [embedded-submanifold, differential-of-manifold-map]
 - id: mod-2-degree
   term:
     en: degree modulo 2
     vi: bậc modulo 2
+    tr: mod 2 derece
   forms:
     en: [mod 2 degree]
     vi: [bậc mod 2]
@@ -3974,6 +4469,7 @@
   term:
     en: retraction
     vi: phép co rút
+    tr: retraksiyon
   forms:
     en: [retractions, smooth retraction]
     vi: [phép co rút trơn]
@@ -3983,6 +4479,7 @@
   term:
     en: Brouwer's fixed point theorem
     vi: định lý điểm bất động Brouwer
+    tr: Brouwer sabit nokta teoremi
   forms:
     en: [Brouwer fixed point theorem]
     vi: [định lý Brouwer]
@@ -3992,6 +4489,7 @@
   term:
     en: triangulation of a manifold
     vi: phép tam giác phân đa tạp
+    tr: manifoldun üçgenlemesi
   forms:
     en: [triangulations of manifolds, smooth triangulation]
     vi: [tam giác phân đa tạp]
@@ -4002,6 +4500,7 @@
   term:
     en: vector field on a manifold
     vi: trường vectơ trên đa tạp
+    tr: manifold üzerinde vektör alanı
   forms:
     en: [vector fields on a manifold, smooth vector field, smooth vector fields]
     vi: [các trường vectơ trên đa tạp, trường vectơ trơn]
@@ -4011,6 +4510,7 @@
   term:
     en: integral curve
     vi: đường cong tích phân
+    tr: integral eğrisi
   forms:
     en: [integral curves, maximal integral curve, maximal integral curves]
     vi: [các đường cong tích phân, đường cong tích phân cực đại]
@@ -4021,6 +4521,7 @@
   term:
     en: Kronecker flow
     vi: dòng Kronecker
+    tr: Kronecker akışı
   forms:
     en: [Kronecker flows, linear flow on the torus]
     vi: [dòng tuyến tính trên xuyến]
@@ -4030,15 +4531,18 @@
   term:
     en: flow of a vector field
     vi: dòng của trường vectơ
+    tr: vektör alanının akışı
   forms:
     en: [flows of vector fields, maximal flow, flow domain]
     vi: [dòng cực đại, miền của dòng]
+    tr: [akış]
   home: G4/05-vector-fields-flows/03-vff-flows
   prerequisites: [integral-curve-manifold]
 - id: complete-vector-field
   term:
     en: complete vector field
     vi: trường vectơ đầy đủ
+    tr: tam vektör alanı
   forms:
     en: [complete vector fields, complete]
     vi: [các trường vectơ đầy đủ]
@@ -4048,24 +4552,29 @@
   term:
     en: one-parameter group of diffeomorphisms
     vi: nhóm một tham số các vi phôi
+    tr: difeomorfizmaların tek parametreli grubu
   forms:
     en: [one-parameter groups of diffeomorphisms, one-parameter group]
     vi: [nhóm một tham số]
+    tr: [tek parametreli grup]
   home: G4/05-vector-fields-flows/04-vff-complete
   prerequisites: [flow-of-vector-field, manifold-diffeomorphism]
 - id: related-vector-fields
   term:
     en: F-related
     vi: liên hệ F
+    tr: $F$-ilişkili
   forms:
     en: [related vector fields, related]
     vi: [các trường vectơ liên hệ, liên hệ]
+    tr: [ilişkili]
   home: G4/05-vector-fields-flows/05-vff-related
   prerequisites: [vector-field-on-manifold, differential-of-manifold-map]
 - id: pushforward-vector-field
   term:
     en: pushforward of a vector field
     vi: đẩy tiến của trường vectơ
+    tr: vektör alanının ileri itmesi
   forms:
     en: [pushforwards of vector fields]
     vi: [đẩy tiến]
@@ -4076,9 +4585,11 @@
   term:
     en: Lie bracket of vector fields
     vi: móc Lie của các trường vectơ
+    tr: vektör alanlarının Lie parantezi
   forms:
     en: [Lie bracket, Lie brackets, bracket of vector fields]
     vi: [móc Lie]
+    tr: [Lie parantezi]
   home: G4/05-vector-fields-flows/06-vff-bracket
   prerequisites: [vector-field-on-manifold, derivation-at-point]
   mathlib: VectorField.mlieBracket
@@ -4086,6 +4597,7 @@
   term:
     en: Jacobi identity
     vi: đồng nhất thức Jacobi
+    tr: Jacobi özdeşliği
   forms:
     en: [identity of Jacobi]
     vi: []
@@ -4095,9 +4607,11 @@
   term:
     en: flow box theorem
     vi: định lý hộp dòng
+    tr: akış kutusu teoremi
   forms:
     en: [flow box, flow boxes, straightening theorem]
     vi: [hộp dòng]
+    tr: [akış kutusu]
   home: G4/05-vector-fields-flows/07-vff-canonical
   prerequisites: [flow-of-vector-field, coordinate-tangent-vectors]
 # G4 Manifolds, Chapter 6: Vector bundles.
@@ -4105,9 +4619,11 @@
   term:
     en: vector bundle
     vi: phân thớ vectơ
+    tr: vektör demeti
   forms:
     en: [vector bundles, smooth vector bundle, smooth vector bundles, line bundle, line bundles, rank of a vector bundle]
     vi: [các phân thớ vectơ, phân thớ đường thẳng]
+    tr: [doğru demeti]
   home: G4/06-vector-bundles/02-vbd-definition
   prerequisites: [smooth-manifold, tangent-bundle]
   mathlib: VectorBundle
@@ -4115,6 +4631,7 @@
   term:
     en: local trivialization
     vi: tầm thường hóa địa phương
+    tr: yerel aşikârlaştırma
   forms:
     en: [local trivializations, trivialization, trivializations]
     vi: [các tầm thường hóa địa phương]
@@ -4125,6 +4642,7 @@
   term:
     en: transition function
     vi: hàm chuyển
+    tr: geçiş fonksiyonu
   forms:
     en: [transition functions]
     vi: [các hàm chuyển]
@@ -4134,6 +4652,7 @@
   term:
     en: cocycle condition
     vi: điều kiện đối chu trình
+    tr: koçevrim koşulu
   forms:
     en: [cocycle, cocycles]
     vi: [đối chu trình]
@@ -4144,6 +4663,7 @@
   term:
     en: bundle homomorphism
     vi: đồng cấu phân thớ
+    tr: demet homomorfizması
   forms:
     en: [bundle homomorphisms, bundle map, bundle maps, bundle isomorphism, bundle isomorphisms]
     vi: [các đồng cấu phân thớ, đẳng cấu phân thớ]
@@ -4153,9 +4673,11 @@
   term:
     en: section of a bundle
     vi: lát cắt của phân thớ
+    tr: demetin kesiti
   forms:
     en: [sections of a bundle, section, sections, smooth section, smooth sections]
     vi: [các lát cắt của phân thớ, lát cắt]
+    tr: [kesit]
   home: G4/06-vector-bundles/03-vbd-sections
   prerequisites: [vector-bundle]
   mathlib: ContMDiffSection
@@ -4163,6 +4685,7 @@
   term:
     en: local frame
     vi: khung địa phương
+    tr: yerel çatı
   forms:
     en: [local frames, global frame, global frames]
     vi: [các khung địa phương, khung toàn cục]
@@ -4173,6 +4696,7 @@
   term:
     en: trivial bundle
     vi: phân thớ tầm thường
+    tr: aşikâr demet
   forms:
     en: [trivial bundles, product bundle, product bundles]
     vi: [các phân thớ tầm thường, phân thớ tích]
@@ -4183,6 +4707,7 @@
   term:
     en: parallelizable
     vi: khả song
+    tr: paralelleştirilebilir
   forms:
     en: [parallelizable manifold, parallelizable manifolds]
     vi: [đa tạp khả song]
@@ -4192,6 +4717,7 @@
   term:
     en: Whitney sum
     vi: tổng Whitney
+    tr: Whitney toplamı
   forms:
     en: [Whitney sums]
     vi: [các tổng Whitney]
@@ -4201,6 +4727,7 @@
   term:
     en: pullback bundle
     vi: phân thớ kéo lùi
+    tr: geri çekme demeti
   forms:
     en: [pullback bundles, pullback of a bundle]
     vi: [các phân thớ kéo lùi]
@@ -4211,6 +4738,7 @@
   term:
     en: normal bundle
     vi: phân thớ pháp
+    tr: normal demet
   forms:
     en: [normal bundles, normal space, normal spaces]
     vi: [các phân thớ pháp, không gian pháp]
@@ -4220,6 +4748,7 @@
   term:
     en: tubular neighbourhood
     vi: lân cận ống
+    tr: tüp komşuluk
   forms:
     en: [tubular neighbourhoods, tubular neighbourhood theorem]
     vi: [các lân cận ống, định lý lân cận ống]
@@ -4229,6 +4758,7 @@
   term:
     en: tautological bundle
     vi: phân thớ chính tắc
+    tr: totolojik demet
   forms:
     en: [tautological bundles, canonical line bundle]
     vi: [các phân thớ chính tắc]
@@ -4238,6 +4768,7 @@
   term:
     en: clutching function
     vi: hàm dán
+    tr: yapıştırma fonksiyonu
   forms:
     en: [clutching functions, clutching map]
     vi: [các hàm dán]

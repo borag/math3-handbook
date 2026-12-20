@@ -110,9 +110,9 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.28 0 L 0.81 0.93 L 1.63 0 L 0.81 -0.93 Z M 3.28 0 " transform="matrix(0.996, 0, 0, -0.996, 145.303, 49.124)"/>
 <path fill="#ffffff" d="M 50.63 58.48 L 101.16 58.48 L 101.16 50.32 L 50.63 50.32 Z M 50.63 58.48 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="51.624" y="57.367"/>
-<use xlink:href="#glyph-0-1" x="56.236" y="57.367"/>
-<use xlink:href="#glyph-0-2" x="60.848" y="57.367"/>
+<use xlink:href="#glyph-0-2" x="51.624" y="57.367"/>
+<use xlink:href="#glyph-0-4" x="57.942" y="57.367"/>
+<use xlink:href="#glyph-0-1" x="62.554" y="57.367"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="69.368" y="57.367"/>

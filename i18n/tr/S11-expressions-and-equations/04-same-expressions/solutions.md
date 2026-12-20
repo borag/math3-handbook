@@ -67,7 +67,7 @@ $10 - (3 - x) = 10 - 3 + x$ (parantezin önündeki eksi iki işareti de değişt
 :::
 
 ::: solution exr:sam-fractions
-1. $x = 6$ alın. Sol taraf $3 + 2 = 5$ olur. Sağ taraf $\frac{12}{5}$'tir.
+1. $x = 6$ alın. Sol taraf $3 + 2 = 5$ olur. Sağ taraf $\frac{12}{5}$'dir.
 2. $\frac{x}{2} + \frac{x}{2}$ ifadesi iki tane $\frac{x}{2}$ demektir, bu da $2 \cdot \frac{x}{2} = x$ eder.
 :::
 

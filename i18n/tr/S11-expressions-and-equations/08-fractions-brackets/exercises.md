@@ -50,8 +50,8 @@ Her orantıyı çözün.
 ::: exercise exr:fra-percent-1 {level=1}
 Bir denklem yazın ve çözün.
 
-1. Bir sayının $25\%$'i 18'dir. Sayıyı bulun.
-2. Bir fiyat $10\%$ artarak 33 avro oluyor. Artıştan önceki fiyatı bulun.
+1. Bir sayının $\%25$'i 18'dir. Sayıyı bulun.
+2. Bir fiyat $\%10$ artarak 33 avro oluyor. Artıştan önceki fiyatı bulun.
 :::
 
 ::: exercise exr:fra-every-term {level=2}
@@ -84,11 +84,11 @@ Rhind papirüsündeki 24. problem şöyle der: Bir miktar ile o miktarın dörtt
 :::
 
 ::: exercise exr:fra-class {level=2}
-Bir sınıfta öğrencilerin $\frac{3}{8}$'i okula yürüyerek gidiyor, $\frac{1}{4}$'ü otobüsle geliyor ve diğer 9 öğrenci bisikletle geliyor. Sınıfta kaç öğrenci var?
+Bir sınıfta öğrencilerin $\frac{3}{8}$'ü okula yürüyerek gidiyor, $\frac{1}{4}$'i otobüsle geliyor ve diğer 9 öğrenci bisikletle geliyor. Sınıfta kaç öğrenci var?
 :::
 
 ::: exercise exr:fra-sale {level=2}
-$30\%$ indirimden sonra bir ceketin fiyatı 63 avrodur. İndirimden önceki fiyatı bulun. Sonra $63 + 30\%$ yazmanın, yani 63'e 63'ün yüzde 30'unu eklemenin neden cevap olmadığını açıklayın.
+$\%30$ indirimden sonra bir ceketin fiyatı 63 avrodur. İndirimden önceki fiyatı bulun. Sonra $63 + \%30$ yazmanın, yani 63'e 63'ün yüzde 30'unu eklemenin neden cevap olmadığını açıklayın.
 :::
 
 ::: exercise exr:fra-map {level=2}
@@ -109,7 +109,7 @@ $\frac{5}{x - 1} = \frac{3}{x + 1}$ denklemini çözün. $x$ hangi değerleri al
 :::
 
 ::: exercise exr:fra-up-down {level=3}
-Bir dükkân bir fiyatı $20\%$ artırıyor. Daha sonra yeni fiyatı $20\%$ düşürüyor. Son fiyat 96 avro. İlk fiyatı bulun. Son fiyat ilk fiyatla aynı mı? Açıklayın.
+Bir dükkân bir fiyatı $\%20$ artırıyor. Daha sonra yeni fiyatı $\%20$ düşürüyor. Son fiyat 96 avro. İlk fiyatı bulun. Son fiyat ilk fiyatla aynı mı? Açıklayın.
 :::
 
 ::: exercise exr:fra-puzzle {level=3}

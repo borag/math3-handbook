@@ -38,7 +38,7 @@ $n$ değişkeni bir kutunun adıdır. Kutu bugün 2'yi, yarın 5'i, öbür gün 
 
 Matematikteki her harf bir değişken değildir. “İp $5$ m uzunluğunda” cümlesinde m harfi “metre”nin kısaltmasıdır. Bir birimin adıdır ve bir sayının yerine geçmez. “$a$ üçgenin bir kenarıdır” cümlesinde harf bir kenara ad verir. Kenarın uzunluğu da bir sayıdır ve ona da $a$ diyebiliriz. Bir harfle karşılaştığınızda şunu sorun: bu harf hangi sayının yerine geçiyor?
 
-## Oyun neden işe yarıyor
+## Oyun neden işe yarar
 
 Artık oyunun her zaman 3 verdiğini ispatlayabiliriz. @fig:let-opening içindeki kutuyu izleriz ve hiçbir zaman içine bakmayız.
 

@@ -1,0 +1,5 @@
+# The labels of figs/S6/s6-lgraph-bad-scale.py in Turkish.
+'week': 'hafta'
+'height in cm': 'boy (cm)'
+'(a)~uneven scale: wrong': '(a)~düzensiz: yanlış'
+'(b)~even scale: right': '(b)~düzenli: doğru'

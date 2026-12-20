@@ -35,7 +35,7 @@ Adım 2. [[like-terms|Benzer terimleri]] toplayın: $3x + 2x = 5x$ ve $6 - 2 = 4
 :::
 
 ::: figure fig:sam-chain {fig=s11-sam-chain width=0.65}
-Zincirin her satırı, adımı ve $x = 5$ ile $x = -1$ için değerleriyle birlikte. Gölgeli her sütundaki değerler eşittir.
+Zincirin her satırı, adımı ve $x = 5$ ile $x = -1$ için değerleriyle birlikte. Boyalı her sütundaki değerler eşittir.
 :::
 
 Değerlerle yapılan bir kontrol zinciri ispatlamaz ama zincirdeki hataların çoğunu bulur. Bir zincirin iki satırı bir sayı için farklı değerler alıyorsa bir adım yanlıştır.

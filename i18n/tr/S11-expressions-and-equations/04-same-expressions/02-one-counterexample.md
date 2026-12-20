@@ -21,7 +21,7 @@ Bir iddia, bir şeyin her sayı için doğru olduğunu söyler. Bir iddiaya **ka
 İki ifadenin denk olmadığını göstermek için bir karşı örneğe ihtiyacınız vardır. Denk olduklarını göstermek için ise ne kadar örnek verirseniz verin yetmez: bir ispata ihtiyacınız vardır. @fig:sam-counter-table, Mia'nın iddiasını beş ikili için denetliyor.
 
 ::: figure fig:sam-counter-table {fig=s11-sam-counter-table width=0.65}
-Beş ikili için $(a + b)^2$ ve $a^2 + b^2$. Çerçeveli sütunlardaki değerler aynıdır, çünkü $a = 0$ ya da $b = 0$. Gölgeli her sütun bir karşı örnektir.
+Beş ikili için $(a + b)^2$ ve $a^2 + b^2$. Çerçeveli sütunlardaki değerler aynıdır, çünkü $a = 0$ ya da $b = 0$. Boyalı her sütun bir karşı örnektir.
 :::
 
 Tablo bir uyarı da içerir. Mia yalnızca içinde sıfır olan ikilileri denerse hiçbir karşı örnek bulamaz. Deneme sayılarının kötü seçilmesi gerçeği gizleyebilir.

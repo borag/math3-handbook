@@ -8,6 +8,7 @@
     vi: đếm
     zh-CN: 数数
     ja: 数える
+    tr: saymak
   reading:
     ja: かぞえる
   forms:
@@ -21,6 +22,7 @@
     vi: số
     zh-CN: 数
     ja: 数
+    tr: sayı
   reading:
     ja: かず
   forms:
@@ -34,6 +36,7 @@
     vi: vạch đếm
     zh-CN: 计数符号
     ja: 画線法
+    tr: çetele çizgisi
   reading:
     ja: かくせんほう
   forms:
@@ -46,6 +49,7 @@
     vi: chữ số
     zh-CN: 数字
     ja: 数字
+    tr: rakam
   reading:
     ja: すうじ
   forms:
@@ -59,6 +63,7 @@
     vi: số không
     zh-CN: 零
     ja: 零
+    tr: sıfır
   reading:
     ja: れい
   home: S1/02-up-to-ten/02-zero-is-none
@@ -69,6 +74,7 @@
     vi: thêm một
     zh-CN: 多一
     ja: 1 大きい
+    tr: bir fazla
   reading:
     ja: いちおおきい
   home: S1/02-up-to-ten/03-one-more-one-less
@@ -80,6 +86,7 @@
     vi: bớt một
     zh-CN: 少一
     ja: 1 小さい
+    tr: bir eksik
   reading:
     ja: いちちいさい
   home: S1/02-up-to-ten/03-one-more-one-less
@@ -91,6 +98,7 @@
     vi: khung mười ô
     zh-CN: 十格框
     ja: 10 のわく
+    tr: onluk çerçeve
   reading:
     ja: じゅうのわく
   forms:
@@ -103,6 +111,7 @@
     vi: tia số
     zh-CN: 数轴
     ja: 数直線
+    tr: sayı doğrusu
   reading:
     ja: すうちょくせん
   forms:
@@ -115,6 +124,7 @@
     vi: ghép cặp
     zh-CN: 一一对应
     ja: 1 対 1 対応
+    tr: eşleştirmek
   reading:
     ja: いちたいいちたいおう
   forms:
@@ -127,6 +137,7 @@
     vi: nhiều hơn
     zh-CN: 多
     ja: 多い
+    tr: fazla
   reading:
     ja: おおい
   home: S1/03-which-has-more/01-match-one-to-one
@@ -137,6 +148,7 @@
     vi: ít hơn
     zh-CN: 少
     ja: 少ない
+    tr: az
   reading:
     ja: すくない
   home: S1/03-which-has-more/01-match-one-to-one
@@ -147,6 +159,7 @@
     vi: bằng nhau
     zh-CN: 同样多
     ja: 同じ数
+    tr: eşit
   reading:
     ja: おなじかず
   home: S1/03-which-has-more/01-match-one-to-one
@@ -157,6 +170,7 @@
     vi: lớn hơn
     zh-CN: 大于
     ja: より大きい
+    tr: büyük
   reading:
     ja: よりおおきい
   home: S1/03-which-has-more/03-signs-to-compare
@@ -168,6 +182,7 @@
     vi: bé hơn
     zh-CN: 小于
     ja: より小さい
+    tr: küçük
   reading:
     ja: よりちいさい
   home: S1/03-which-has-more/03-signs-to-compare
@@ -179,6 +194,7 @@
     vi: dấu bằng
     zh-CN: 等号
     ja: 等号
+    tr: eşittir işareti
   reading:
     ja: とうごう
   forms:
@@ -192,6 +208,7 @@
     vi: số thứ tự
     zh-CN: 序数
     ja: 順序数
+    tr: sıra sayısı
   reading:
     ja: じゅんじょすう
   forms:
@@ -204,6 +221,7 @@
     vi: sơ đồ tách gộp
     zh-CN: 分合图
     ja: 数の分解図
+    tr: sayı bağı
   reading:
     ja: かずのぶんかいず
   forms:
@@ -216,6 +234,7 @@
     vi: phần
     zh-CN: 部分
     ja: 部分
+    tr: parça
   reading:
     ja: ぶぶん
   forms:
@@ -228,6 +247,7 @@
     vi: toàn bộ
     zh-CN: 整体
     ja: 全体
+    tr: bütün
   reading:
     ja: ぜんたい
   home: S1/04-make-ten/01-parts-and-whole
@@ -238,6 +258,7 @@
     vi: cặp số tạo thành 10
     zh-CN: 凑十的一对数
     ja: 10 の補数
+    tr: on çifti
   reading:
     ja: じゅうのほすう
   forms:
@@ -250,6 +271,7 @@
     vi: phép cộng
     zh-CN: 加法
     ja: たし算
+    tr: toplamak
   reading:
     ja: たしざん
   forms:
@@ -263,6 +285,7 @@
     vi: tổng
     zh-CN: 和
     ja: 和
+    tr: toplam
   reading:
     ja: わ
   forms:
@@ -275,6 +298,7 @@
     vi: dấu cộng
     zh-CN: 加号
     ja: プラス記号
+    tr: artı işareti
   reading:
     ja: ぷらすきごう
   forms:
@@ -287,6 +311,7 @@
     vi: đếm thêm
     zh-CN: 接着数
     ja: 数えたし
+    tr: ileriye doğru saymak
   reading:
     ja: かぞえたし
   forms:
@@ -299,6 +324,7 @@
     vi: gấp đôi
     zh-CN: 双倍
     ja: 倍
+    tr: iki katı
   reading:
     ja: ばい
   forms:
@@ -311,6 +337,7 @@
     vi: phép tính
     zh-CN: 算式
     ja: 式
+    tr: matematik cümlesi
   reading:
     ja: しき
   forms:
@@ -323,6 +350,7 @@
     vi: phép trừ
     zh-CN: 减法
     ja: ひき算
+    tr: çıkarmak
   reading:
     ja: ひきざん
   forms:
@@ -336,6 +364,7 @@
     vi: hiệu
     zh-CN: 差
     ja: 差
+    tr: fark
   reading:
     ja: さ
   forms:
@@ -348,6 +377,7 @@
     vi: dấu trừ
     zh-CN: 减号
     ja: マイナス記号
+    tr: eksi işareti
   reading:
     ja: まいなすきごう
   forms:
@@ -360,6 +390,7 @@
     vi: đếm lùi
     zh-CN: 倒着数
     ja: 数えひき
+    tr: geriye doğru saymak
   reading:
     ja: かぞえひき
   forms:
@@ -372,6 +403,7 @@
     vi: nhóm phép tính
     zh-CN: 一图四式
     ja: たし算とひき算の関係
+    tr: işlem ailesi
   reading:
     ja: たしざんとひきざんのかんけい
   forms:
@@ -384,6 +416,7 @@
     vi: số mười mấy
     zh-CN: 十几
     ja: 十いくつ
+    tr: onlu sayı
   reading:
     ja: じゅういくつ
   forms:
@@ -396,6 +429,7 @@
     vi: gộp cho đủ 10
     zh-CN: 凑十法
     ja: 加数分解
+    tr: onluğa tamamlama
   reading:
     ja: かすうぶんかい
   forms:
@@ -408,6 +442,7 @@
     vi: tách 10 để trừ
     zh-CN: 破十法
     ja: 減加法
+    tr: onluktan çıkarma
   reading:
     ja: げんかほう
   forms:
@@ -420,6 +455,7 @@
     vi: chục
     zh-CN: 十
     ja: 十のまとまり
+    tr: onluk
   reading:
     ja: じゅうのまとまり
   forms:
@@ -432,6 +468,7 @@
     vi: đơn vị
     zh-CN: 一
     ja: ばら
+    tr: birlik
   reading:
     ja: ばら
   forms:
@@ -444,6 +481,7 @@
     vi: giá trị theo hàng
     zh-CN: 数位
     ja: 位
+    tr: basamak değeri
   reading:
     ja: くらい
   home: S1/08-tens-and-ones/02-tens-place-ones-place
@@ -455,6 +493,7 @@
     vi: trăm
     zh-CN: 百
     ja: 百
+    tr: yüzlük
   reading:
     ja: ひゃく
   forms:
@@ -467,6 +506,7 @@
     vi: bảng 100 số
     zh-CN: 百数表
     ja: 100 の表
+    tr: yüzlük tablo
   reading:
     ja: ひゃくのひょう
   forms:
@@ -479,6 +519,7 @@
     vi: đếm cách
     zh-CN: 跳着数
     ja: とびとびに数える
+    tr: ritmik saymak
   reading:
     ja: とびとびにかぞえる
   forms:
@@ -491,6 +532,7 @@
     vi: ước lượng
     zh-CN: 估计
     ja: 見積もり
+    tr: tahmin
   reading:
     ja: みつもり
   forms:
@@ -503,6 +545,7 @@
     vi: hình phẳng
     zh-CN: 平面图形
     ja: 平面図形
+    tr: düzlemsel şekil
   reading:
     ja: へいめんずけい
   forms:
@@ -515,6 +558,7 @@
     vi: cạnh
     zh-CN: 边
     ja: 辺
+    tr: kenar
   reading:
     ja: へん
   forms:
@@ -527,6 +571,7 @@
     vi: đỉnh
     zh-CN: 顶点
     ja: 頂点
+    tr: köşe
   reading:
     ja: ちょうてん
   forms:
@@ -539,6 +584,7 @@
     vi: hình tam giác
     zh-CN: 三角形
     ja: 三角形
+    tr: üçgen
   reading:
     ja: さんかくけい
   forms:
@@ -551,6 +597,7 @@
     vi: hình tròn
     zh-CN: 圆
     ja: 円
+    tr: daire
   reading:
     ja: えん
   forms:
@@ -563,6 +610,7 @@
     vi: hình vuông
     zh-CN: 正方形
     ja: 正方形
+    tr: kare
   reading:
     ja: せいほうけい
   forms:
@@ -575,6 +623,7 @@
     vi: hình chữ nhật
     zh-CN: 长方形
     ja: 長方形
+    tr: dikdörtgen
   reading:
     ja: ちょうほうけい
   forms:
@@ -587,6 +636,7 @@
     vi: khối hình
     zh-CN: 立体图形
     ja: 立体
+    tr: geometrik cisim
   reading:
     ja: りったい
   forms:
@@ -599,6 +649,7 @@
     vi: mặt
     zh-CN: 面
     ja: 面
+    tr: yüz
   reading:
     ja: めん
   forms:
@@ -611,6 +662,7 @@
     vi: khối lập phương
     zh-CN: 正方体
     ja: 立方体
+    tr: küp
   reading:
     ja: りっぽうたい
   forms:
@@ -623,6 +675,7 @@
     vi: khối cầu
     zh-CN: 球
     ja: 球
+    tr: küre
   reading:
     ja: きゅう
   forms:
@@ -635,6 +688,7 @@
     vi: khối trụ
     zh-CN: 圆柱
     ja: 円柱
+    tr: silindir
   reading:
     ja: えんちゅう
   forms:
@@ -647,6 +701,7 @@
     vi: khối nón
     zh-CN: 圆锥
     ja: 円すい
+    tr: koni
   reading:
     ja: えんすい
   forms:
@@ -659,6 +714,7 @@
     vi: độ dài
     zh-CN: 长度
     ja: 長さ
+    tr: uzunluk
   reading:
     ja: ながさ
   forms:
@@ -671,6 +727,7 @@
     vi: dài hơn
     zh-CN: 更长
     ja: より長い
+    tr: daha uzun
   reading:
     ja: よりながい
   home: S1/11-longer-later/01-compare-length
@@ -681,6 +738,7 @@
     vi: ngắn hơn
     zh-CN: 更短
     ja: より短い
+    tr: daha kısa
   reading:
     ja: よりみじかい
   home: S1/11-longer-later/01-compare-length
@@ -691,6 +749,7 @@
     vi: đo
     zh-CN: 测量
     ja: 測る
+    tr: ölçmek
   reading:
     ja: はかる
   forms:
@@ -703,6 +762,7 @@
     vi: đơn vị đo
     zh-CN: 单位
     ja: 単位
+    tr: birim
   reading:
     ja: たんい
   forms:
@@ -715,6 +775,7 @@
     vi: sớm hơn
     zh-CN: 早
     ja: 前
+    tr: önce
   reading:
     ja: まえ
   home: S1/11-longer-later/03-earlier-later
@@ -725,6 +786,7 @@
     vi: muộn hơn
     zh-CN: 晚
     ja: 後
+    tr: sonra
   reading:
     ja: あと
   home: S1/11-longer-later/03-earlier-later
@@ -735,6 +797,7 @@
     vi: kim giờ
     zh-CN: 时针
     ja: 短針
+    tr: akrep
   reading:
     ja: たんしん
   forms:
@@ -747,6 +810,7 @@
     vi: kim phút
     zh-CN: 分针
     ja: 長針
+    tr: yelkovan
   reading:
     ja: ちょうしん
   forms:
@@ -759,6 +823,7 @@
     vi: giờ đúng
     zh-CN: 整时
     ja: ちょうど
+    tr: tam
   reading:
     ja: ちょうど
   home: S1/11-longer-later/04-read-the-clock
@@ -769,6 +834,7 @@
     vi: rưỡi
     zh-CN: 半
     ja: 半
+    tr: buçuk
   reading:
     ja: はん
   home: S1/11-longer-later/04-read-the-clock
@@ -780,6 +846,7 @@
   term:
     en: base ten blocks
     vi: khối cơ số mười
+    tr: onluk taban blokları
   forms:
     en: [base ten block]
   home: S2/01-hundreds-tens-ones/01-count-in-hundreds
@@ -788,6 +855,7 @@
   term:
     en: place value chart
     vi: bảng giá trị theo hàng
+    tr: basamak tablosu
   forms:
     en: [place value charts]
   home: S2/01-hundreds-tens-ones/02-three-places
@@ -796,6 +864,7 @@
   term:
     en: three-digit number
     vi: số có ba chữ số
+    tr: üç basamaklı sayı
   forms:
     en: [three-digit numbers]
   home: S2/01-hundreds-tens-ones/02-three-places
@@ -805,6 +874,7 @@
   term:
     en: expanded form
     vi: dạng khai triển
+    tr: çözümlenmiş hâl
   forms:
     en: [expanded forms]
   home: S2/01-hundreds-tens-ones/04-hundreds-plus-tens
@@ -814,6 +884,7 @@
   term:
     en: borrow
     vi: mượn
+    tr: onluk bozmak
   forms:
     en: [borrows, borrowed, borrowing]
   home: S2/05-break-a-ten/02-not-enough-ones
@@ -824,6 +895,7 @@
   term:
     en: thousand
     vi: nghìn
+    tr: binlik
   forms:
     en: [thousands]
   home: S2/02-count-to-1000/03-ten-hundreds
@@ -834,6 +906,7 @@
   term:
     en: open number line
     vi: tia số trống
+    tr: boş sayı doğrusu
   forms:
     en: [open number lines]
   home: S2/03-add-in-your-head/02-open-number-line
@@ -844,6 +917,7 @@
   term:
     en: carry
     vi: nhớ
+    tr: elde
   forms:
     en: [carries, carried, carrying]
   home: S2/04-carrying/02-ten-ones-make-a-ten
@@ -854,12 +928,14 @@
   term:
     en: column addition
     vi: cộng theo cột
+    tr: alt alta toplama
   home: S2/06-columns/02-add-in-columns
   prerequisites: [carry, place-value]
 - id: column-subtraction
   term:
     en: column subtraction
     vi: trừ theo cột
+    tr: alt alta çıkarma
   home: S2/06-columns/03-subtract-in-columns
   prerequisites: [borrow, place-value]
 
@@ -868,6 +944,7 @@
   term:
     en: round
     vi: làm tròn
+    tr: yuvarlamak
   forms:
     en: [rounds, rounded, rounding]
   home: S2/07-check-and-estimate/02-nearest-ten
@@ -878,6 +955,7 @@
   term:
     en: centimetre
     vi: xăng-ti-mét
+    tr: santimetre
   forms:
     en: [centimetres]
   home: S2/09-centimetres-and-metres/01-same-for-everyone
@@ -886,6 +964,7 @@
   term:
     en: ruler
     vi: thước kẻ
+    tr: cetvel
   forms:
     en: [rulers]
   home: S2/09-centimetres-and-metres/02-use-a-ruler
@@ -894,6 +973,7 @@
   term:
     en: metre
     vi: mét
+    tr: metre
   forms:
     en: [metres]
   home: S2/09-centimetres-and-metres/03-metres-for-long-things
@@ -904,6 +984,7 @@
   term:
     en: coin
     vi: đồng xu
+    tr: madenî para
   forms:
     en: [coins]
   home: S2/10-coins-and-notes/01-pieces-of-money
@@ -912,6 +993,7 @@
   term:
     en: banknote
     vi: tờ tiền
+    tr: kâğıt para
   forms:
     en: [banknotes]
   home: S2/10-coins-and-notes/01-pieces-of-money
@@ -920,6 +1002,7 @@
   term:
     en: change
     vi: tiền thừa
+    tr: para üstü
   home: S2/10-coins-and-notes/04-change
   prerequisites: [coin, subtraction]
 
@@ -928,6 +1011,7 @@
   term:
     en: minute
     vi: phút
+    tr: dakika
   forms:
     en: [minutes]
   home: S2/11-what-time/01-minutes-and-hours
@@ -936,6 +1020,7 @@
   term:
     en: hour
     vi: giờ
+    tr: saat
   forms:
     en: [hours]
   home: S2/11-what-time/01-minutes-and-hours
@@ -944,18 +1029,21 @@
   term:
     en: quarter past
     vi: giờ mười lăm phút
+    tr: çeyrek geçe
   home: S2/11-what-time/02-quarter-hours
   prerequisites: [half-past, minute]
 - id: quarter-to
   term:
     en: quarter to
     vi: kém mười lăm phút
+    tr: çeyrek kala
   home: S2/11-what-time/02-quarter-hours
   prerequisites: [quarter-past]
 - id: week
   term:
     en: week
     vi: tuần
+    tr: hafta
   forms:
     en: [weeks]
   home: S2/11-what-time/05-days-and-weeks
@@ -966,6 +1054,7 @@
   term:
     en: tally chart
     vi: bảng kiểm đếm
+    tr: çetele tablosu
   forms:
     en: [tally charts]
   home: S2/12-picture-graphs/01-collect-data
@@ -974,6 +1063,7 @@
   term:
     en: picture graph
     vi: biểu đồ tranh
+    tr: şekil grafiği
   forms:
     en: [picture graphs]
   home: S2/12-picture-graphs/02-picture-graph
@@ -985,14 +1075,17 @@
   term:
     en: equal groups
     vi: các nhóm bằng nhau
+    tr: eşit gruplar
   forms:
     en: [equal group]
+    tr: [eşit grup]
   home: S3/01-equal-groups/01-same-size-groups
   prerequisites: [skip-counting]
 - id: multiplication
   term:
     en: multiplication
     vi: phép nhân
+    tr: çarpma
   forms:
     en: [multiply, multiplies, multiplying, multiplied]
   home: S3/01-equal-groups/02-times-sign
@@ -1001,6 +1094,7 @@
   term:
     en: product
     vi: tích
+    tr: çarpım
   forms:
     en: [products]
   home: S3/01-equal-groups/03-count-the-groups
@@ -1011,6 +1105,7 @@
   term:
     en: array
     vi: mảng
+    tr: dizilim
   forms:
     en: [arrays]
   home: S3/02-arrays/01-rows-and-columns
@@ -1021,6 +1116,7 @@
   term:
     en: times table
     vi: bảng cửu chương
+    tr: çarpım tablosu
   forms:
     en: [times tables]
   home: S3/03-tables-of-2-5-10/01-table-of-two
@@ -1031,6 +1127,7 @@
   term:
     en: factor
     vi: thừa số
+    tr: çarpan
   forms:
     en: [factors]
   home: S3/04-turn-around/02-name-the-factors
@@ -1041,6 +1138,7 @@
   term:
     en: division
     vi: phép chia
+    tr: bölme
   forms:
     en: [divisions]
   home: S3/06-sharing-fairly/02-division-sign
@@ -1051,6 +1149,7 @@
   term:
     en: area
     vi: diện tích
+    tr: alan
   forms:
     en: [areas]
   home: S3/09-counting-squares/02-area-in-squares
@@ -1061,6 +1160,7 @@
   term:
     en: bar graph
     vi: biểu đồ cột
+    tr: sütun grafiği
   forms:
     en: [bar graphs]
   home: S3/10-bar-graphs/01-from-pictures-to-bars
@@ -1074,6 +1174,7 @@
     vi: số có bốn chữ số
     zh-CN: 四位数
     ja: 四桁の数
+    tr: dört basamaklı sayı
   reading:
     ja: よんけたのかず
   forms:
@@ -1087,6 +1188,7 @@
     vi: mười nghìn
     zh-CN: 一万
     ja: 一万
+    tr: on bin
   reading:
     ja: いちまん
   home: S4/01-thousand-and-million/02-mil-ten-thousand
@@ -1097,6 +1199,7 @@
     vi: một trăm nghìn
     zh-CN: 十万
     ja: 十万
+    tr: yüz bin
   reading:
     ja: じゅうまん
   home: S4/01-thousand-and-million/02-mil-ten-thousand
@@ -1107,6 +1210,7 @@
     vi: một triệu
     zh-CN: 百万
     ja: 百万
+    tr: milyon
   reading:
     ja: ひゃくまん
   forms:
@@ -1121,6 +1225,7 @@
     vi: lớp
     zh-CN: 数级
     ja: 位の区切り
+    tr: bölük
   reading:
     ja: くらいのくぎり
   forms:
@@ -1136,6 +1241,7 @@
     vi: tích riêng
     zh-CN: 部分积
     ja: 部分積
+    tr: kısmi çarpım
   reading:
     ja: ぶぶんせき
   forms:
@@ -1148,6 +1254,7 @@
     vi: phép nhân nhiều chữ số
     zh-CN: 竖式乘法
     ja: 筆算のかけ算
+    tr: alt alta çarpma
   reading:
     ja: ひっさんのかけざん
   home: S4/05-long-multiplication/03-lmul-columns
@@ -1159,6 +1266,7 @@
     vi: số bị chia
     zh-CN: 被除数
     ja: 割られる数
+    tr: bölünen
   reading:
     ja: わられるかず
   forms:
@@ -1171,6 +1279,7 @@
     vi: số chia
     zh-CN: 除数
     ja: 割る数
+    tr: bölen
   reading:
     ja: わるかず
   forms:
@@ -1183,6 +1292,7 @@
     vi: thương
     zh-CN: 商
     ja: 商
+    tr: bölüm
   reading:
     ja: しょう
   forms:
@@ -1196,6 +1306,7 @@
     vi: phép chia nhiều chữ số
     zh-CN: 竖式除法
     ja: 筆算のわり算
+    tr: uzun bölme
   reading:
     ja: ひっさんのわりざん
   home: S4/06-long-division/02-ldiv-written
@@ -1208,6 +1319,7 @@
     vi: dấu ngoặc
     zh-CN: 括号
     ja: 括弧
+    tr: parantez
   reading:
     ja: かっこ
   forms:
@@ -1220,6 +1332,7 @@
     vi: thứ tự thực hiện phép tính
     zh-CN: 运算顺序
     ja: 計算の順序
+    tr: işlem önceliği
   reading:
     ja: けいさんのじゅんじょ
   home: S4/07-which-comes-first/03-ord-rules
@@ -1232,6 +1345,7 @@
     vi: bội
     zh-CN: 倍数
     ja: 倍数
+    tr: kat
   reading:
     ja: ばいすう
   forms:
@@ -1245,6 +1359,7 @@
     vi: cặp thừa số
     zh-CN: 因数对
     ja: 因数の組
+    tr: çarpan çifti
   reading:
     ja: いんすうのくみ
   forms:
@@ -1258,6 +1373,7 @@
     vi: chia hết
     zh-CN: 整除
     ja: 割り切れる
+    tr: bölünebilir
   reading:
     ja: わりきれる
   home: S4/08-factors-and-multiples/04-fmul-divisible
@@ -1269,6 +1385,7 @@
     vi: bội chung
     zh-CN: 公倍数
     ja: 公倍数
+    tr: ortak kat
   reading:
     ja: こうばいすう
   forms:
@@ -1281,6 +1398,7 @@
     vi: ước chung
     zh-CN: 公因数
     ja: 公約数
+    tr: ortak bölen
   reading:
     ja: こうやくすう
   forms:
@@ -1295,6 +1413,7 @@
     vi: số nguyên tố
     zh-CN: 质数
     ja: 素数
+    tr: asal sayı
   reading:
     ja: そすう
   forms:
@@ -1307,6 +1426,7 @@
     vi: hợp số
     zh-CN: 合数
     ja: 合成数
+    tr: bileşik sayı
   reading:
     ja: ごうせいすう
   forms:
@@ -1321,6 +1441,7 @@
     vi: mi-li-mét
     zh-CN: 毫米
     ja: ミリメートル
+    tr: milimetre
   reading:
     ja: みりめーとる
   forms:
@@ -1333,6 +1454,7 @@
     vi: ki-lô-mét
     zh-CN: 千米
     ja: キロメートル
+    tr: kilometre
   reading:
     ja: きろめーとる
   forms:
@@ -1345,6 +1467,7 @@
     vi: khối lượng
     zh-CN: 质量
     ja: 重さ
+    tr: kütle
   reading:
     ja: おもさ
   forms:
@@ -1357,6 +1480,7 @@
     vi: gam
     zh-CN: 克
     ja: グラム
+    tr: gram
   reading:
     ja: ぐらむ
   forms:
@@ -1369,6 +1493,7 @@
     vi: ki-lô-gam
     zh-CN: 千克
     ja: キログラム
+    tr: kilogram
   reading:
     ja: きろぐらむ
   forms:
@@ -1381,6 +1506,7 @@
     vi: lít
     zh-CN: 升
     ja: リットル
+    tr: litre
   reading:
     ja: りっとる
   forms:
@@ -1393,6 +1519,7 @@
     vi: mi-li-lít
     zh-CN: 毫升
     ja: ミリリットル
+    tr: mililitre
   reading:
     ja: みりりっとる
   forms:
@@ -1407,6 +1534,7 @@
     vi: ước lượng thừa
     zh-CN: 高估
     ja: 過大な見積もり
+    tr: fazla tahmin
   reading:
     ja: かだいなみつもり
   forms:
@@ -1419,6 +1547,7 @@
     vi: ước lượng thiếu
     zh-CN: 低估
     ja: 過小な見積もり
+    tr: eksik tahmin
   reading:
     ja: かしょうなみつもり
   forms:
@@ -1433,10 +1562,12 @@
     vi: phần bằng nhau
     zh-CN: 相等的部分
     ja: 等しい部分
+    tr: eşit parçalar
   reading:
     ja: ひとしいぶぶん
   forms:
     en: [equal part]
+    tr: [eşit parça]
   home: S5/01-equal-parts/01-fair-shares
   prerequisites: [whole]
 - id: half
@@ -1445,10 +1576,12 @@
     vi: một nửa
     zh-CN: 一半
     ja: 半分
+    tr: yarım
   reading:
     ja: はんぶん
   forms:
     en: [halves]
+    tr: [yarı]
   home: S5/01-equal-parts/01-fair-shares
   prerequisites: [equal-parts]
 - id: unit-fraction
@@ -1457,6 +1590,7 @@
     vi: phân số đơn vị
     zh-CN: 单位分数
     ja: 単位分数
+    tr: birim kesir
   reading:
     ja: たんいぶんすう
   forms:
@@ -1469,6 +1603,7 @@
     vi: phân số
     zh-CN: 分数
     ja: 分数
+    tr: kesir
   reading:
     ja: ぶんすう
   forms:
@@ -1482,6 +1617,7 @@
     vi: tử số
     zh-CN: 分子
     ja: 分子
+    tr: pay
   reading:
     ja: ぶんし
   forms:
@@ -1495,6 +1631,7 @@
     vi: mẫu số
     zh-CN: 分母
     ja: 分母
+    tr: payda
   reading:
     ja: ぶんぼ
   forms:
@@ -1508,6 +1645,7 @@
     vi: đoạn thẳng đơn vị
     zh-CN: 单位线段
     ja: 単位線分
+    tr: birim aralık
   reading:
     ja: たんいせんぶん
   forms:
@@ -1520,6 +1658,7 @@
     vi: mẫu số chung
     zh-CN: 公分母
     ja: 公分母
+    tr: ortak payda
   reading:
     ja: こうぶんぼ
   forms:
@@ -1532,10 +1671,12 @@
     vi: phân số cùng mẫu số
     zh-CN: 同分母分数
     ja: 同分母分数
+    tr: paydaları eşit kesirler
   reading:
     ja: どうぶんぼぶんすう
   forms:
     en: [like fraction]
+    tr: [paydaları eşit kesir]
   home: S5/05-same-denominator/01-joining-parts
   prerequisites: [fraction, denominator]
 - id: least-common-denominator
@@ -1544,6 +1685,7 @@
     vi: mẫu số chung nhỏ nhất
     zh-CN: 最小公分母
     ja: 最小公分母
+    tr: en küçük ortak payda
   reading:
     ja: さいしょうこうぶんぼ
   forms:
@@ -1556,6 +1698,7 @@
     vi: phân số bé hơn 1
     zh-CN: 真分数
     ja: 真分数
+    tr: basit kesir
   reading:
     ja: しんぶんすう
   forms:
@@ -1568,6 +1711,7 @@
     vi: phân số lớn hơn hoặc bằng 1
     zh-CN: 假分数
     ja: 仮分数
+    tr: bileşik kesir
   reading:
     ja: かぶんすう
   forms:
@@ -1580,6 +1724,7 @@
     vi: hỗn số
     zh-CN: 带分数
     ja: 帯分数
+    tr: tam sayılı kesir
   reading:
     ja: たいぶんすう
   forms:
@@ -1593,6 +1738,7 @@
     vi: phân số của một số
     zh-CN: 一个数的几分之几
     ja: ある数の何分の何
+    tr: bir sayının kesir kadarı
   reading:
     ja: あるかずのなんぶんのなん
   forms:
@@ -1605,10 +1751,12 @@
     vi: phân số bằng nhau
     zh-CN: 等值分数
     ja: 同値な分数
+    tr: denk kesirler
   reading:
     ja: どうちなぶんすう
   forms:
     en: [equivalent fraction]
+    tr: [denk kesir]
   home: S5/03-equivalent/01-same-point
   prerequisites: [fraction, number-line]
   mathlib: Rat.divInt_eq_divInt
@@ -1618,6 +1766,7 @@
     vi: phân số tối giản
     zh-CN: 最简分数
     ja: 既約分数
+    tr: en sade biçim
   reading:
     ja: きやくぶんすう
   forms:
@@ -1632,6 +1781,7 @@
     vi: số nghịch đảo
     zh-CN: 倒数
     ja: 逆数
+    tr: çarpmaya göre ters
   reading:
     ja: ぎゃくすう
   forms:
@@ -1648,6 +1798,7 @@
     vi: số thập phân
     zh-CN: 小数
     ja: 小数
+    tr: ondalık gösterim
   reading:
     ja: しょうすう
   forms:
@@ -1660,6 +1811,7 @@
     vi: dấu thập phân
     zh-CN: 小数点
     ja: 小数点
+    tr: ondalık nokta
   reading:
     ja: しょうすうてん
   forms:
@@ -1672,6 +1824,7 @@
     vi: một phần mười
     zh-CN: 十分之一
     ja: 十分の一
+    tr: onda bir
   reading:
     ja: じゅうぶんのいち
   forms:
@@ -1684,6 +1837,7 @@
     vi: một phần trăm
     zh-CN: 百分之一
     ja: 百分の一
+    tr: yüzde bir
   reading:
     ja: ひゃくぶんのいち
   forms:
@@ -1697,6 +1851,7 @@
     vi: một phần nghìn
     zh-CN: 千分之一
     ja: 千分の一
+    tr: binde bir
   reading:
     ja: せんぶんのいち
   forms:
@@ -1709,6 +1864,7 @@
     vi: chữ số thập phân
     zh-CN: 小数位
     ja: 小数の位
+    tr: ondalık basamak
   reading:
     ja: しょうすうのくらい
   forms:
@@ -1722,10 +1878,12 @@
     vi: số thập phân bằng nhau
     zh-CN: 等值小数
     ja: 同値な小数
+    tr: denk ondalık gösterimler
   reading:
     ja: どうちなしょうすう
   forms:
     en: [equivalent decimal]
+    tr: [denk ondalık gösterim]
   home: S6/03-comparing-rounding/01-rnd-equal-decimals
   prerequisites: [decimal, equivalent-fractions]
 - id: approximately-equal
@@ -1734,6 +1892,7 @@
     vi: xấp xỉ bằng
     zh-CN: 约等于
     ja: 近似的に等しい
+    tr: yaklaşık eşit
   reading:
     ja: きんじてきにひとしい
   home: S6/03-comparing-rounding/04-rnd-nearest-whole
@@ -1745,6 +1904,7 @@
     vi: số thập phân hữu hạn
     zh-CN: 有限小数
     ja: 有限小数
+    tr: sonlu ondalık gösterim
   reading:
     ja: ゆうげんしょうすう
   forms:
@@ -1757,6 +1917,7 @@
     vi: số thập phân vô hạn tuần hoàn
     zh-CN: 循环小数
     ja: 循環小数
+    tr: devirli ondalık gösterim
   reading:
     ja: じゅんかんしょうすう
   forms:
@@ -1770,6 +1931,7 @@
     vi: hệ mét
     zh-CN: 公制
     ja: メートル法
+    tr: metrik sistem
   reading:
     ja: めーとるほう
   forms:
@@ -1784,6 +1946,7 @@
     vi: biểu đồ đoạn thẳng
     zh-CN: 折线统计图
     ja: 折れ線グラフ
+    tr: çizgi grafiği
   reading:
     ja: おれせんぐらふ
   forms:
@@ -1799,6 +1962,7 @@
     vi: điểm
     zh-CN: 点
     ja: 点
+    tr: nokta
   reading:
     ja: てん
   forms:
@@ -1811,6 +1975,7 @@
     vi: đoạn thẳng
     zh-CN: 线段
     ja: 線分
+    tr: doğru parçası
   reading:
     ja: せんぶん
   forms:
@@ -1824,6 +1989,7 @@
     vi: đường thẳng
     zh-CN: 直线
     ja: 直線
+    tr: doğru
   reading:
     ja: ちょくせん
   forms:
@@ -1837,6 +2003,7 @@
     vi: tia
     zh-CN: 射线
     ja: 半直線
+    tr: ışın
   reading:
     ja: はんちょくせん
   forms:
@@ -1849,6 +2016,7 @@
     vi: góc
     zh-CN: 角
     ja: 角
+    tr: açı
   reading:
     ja: かく
   forms:
@@ -1862,6 +2030,7 @@
     vi: đỉnh
     zh-CN: 顶点
     ja: 頂点
+    tr: köşe
   reading:
     ja: ちょうてん
   forms:
@@ -1874,6 +2043,7 @@
     vi: góc vuông
     zh-CN: 直角
     ja: 直角
+    tr: dik açı
   reading:
     ja: ちょっかく
   forms:
@@ -1886,6 +2056,7 @@
     vi: góc nhọn
     zh-CN: 锐角
     ja: 鋭角
+    tr: dar açı
   reading:
     ja: えいかく
   forms:
@@ -1898,6 +2069,7 @@
     vi: góc tù
     zh-CN: 钝角
     ja: 鈍角
+    tr: geniş açı
   reading:
     ja: どんかく
   forms:
@@ -1910,6 +2082,7 @@
     vi: góc bẹt
     zh-CN: 平角
     ja: 平角
+    tr: doğru açı
   reading:
     ja: へいかく
   forms:
@@ -1922,6 +2095,7 @@
     vi: vuông góc
     zh-CN: 垂直
     ja: 垂直
+    tr: dik
   reading:
     ja: すいちょく
   home: S7/01-points-lines-angles/04-pla-perpendicular-parallel
@@ -1932,6 +2106,7 @@
     vi: song song
     zh-CN: 平行
     ja: 平行
+    tr: paralel
   reading:
     ja: へいこう
   home: S7/01-points-lines-angles/04-pla-perpendicular-parallel
@@ -1943,6 +2118,7 @@
     vi: một vòng
     zh-CN: 一周
     ja: 一回転
+    tr: tam dönüş
   reading:
     ja: いっかいてん
   forms:
@@ -1955,6 +2131,7 @@
     vi: theo chiều kim đồng hồ
     zh-CN: 顺时针
     ja: 時計回り
+    tr: saat yönü
   reading:
     ja: とけいまわり
   home: S7/01-points-lines-angles/05-pla-turns
@@ -1965,6 +2142,7 @@
     vi: ngược chiều kim đồng hồ
     zh-CN: 逆时针
     ja: 反時計回り
+    tr: saat yönünün tersi
   reading:
     ja: はんとけいまわり
   home: S7/01-points-lines-angles/05-pla-turns
@@ -1976,6 +2154,7 @@
     vi: độ
     zh-CN: 度
     ja: 度
+    tr: derece
   reading:
     ja: ど
   forms:
@@ -1988,6 +2167,7 @@
     vi: thước đo góc
     zh-CN: 量角器
     ja: 分度器
+    tr: açıölçer
   reading:
     ja: ぶんどき
   forms:
@@ -2001,6 +2181,7 @@
     vi: đa giác
     zh-CN: 多边形
     ja: 多角形
+    tr: çokgen
   reading:
     ja: たかくけい
   forms:
@@ -2013,6 +2194,7 @@
     vi: hình ngũ giác
     zh-CN: 五边形
     ja: 五角形
+    tr: beşgen
   reading:
     ja: ごかくけい
   forms:
@@ -2025,6 +2207,7 @@
     vi: hình lục giác
     zh-CN: 六边形
     ja: 六角形
+    tr: altıgen
   reading:
     ja: ろっかくけい
   forms:
@@ -2037,6 +2220,7 @@
     vi: hình bát giác
     zh-CN: 八边形
     ja: 八角形
+    tr: sekizgen
   reading:
     ja: はっかくけい
   forms:
@@ -2049,6 +2233,7 @@
     vi: đa giác đều
     zh-CN: 正多边形
     ja: 正多角形
+    tr: düzgün çokgen
   reading:
     ja: せいたかくけい
   forms:
@@ -2061,6 +2246,7 @@
     vi: tam giác đều
     zh-CN: 等边三角形
     ja: 正三角形
+    tr: eşkenar üçgen
   reading:
     ja: せいさんかくけい
   forms:
@@ -2073,6 +2259,7 @@
     vi: tam giác cân
     zh-CN: 等腰三角形
     ja: 二等辺三角形
+    tr: ikizkenar üçgen
   reading:
     ja: にとうへんさんかくけい
   forms:
@@ -2085,6 +2272,7 @@
     vi: tam giác thường
     zh-CN: 不等边三角形
     ja: 不等辺三角形
+    tr: çeşitkenar üçgen
   reading:
     ja: ふとうへんさんかくけい
   forms:
@@ -2097,6 +2285,7 @@
     vi: tam giác vuông
     zh-CN: 直角三角形
     ja: 直角三角形
+    tr: dik üçgen
   reading:
     ja: ちょっかくさんかくけい
   forms:
@@ -2109,6 +2298,7 @@
     vi: tam giác nhọn
     zh-CN: 锐角三角形
     ja: 鋭角三角形
+    tr: dar açılı üçgen
   reading:
     ja: えいかくさんかくけい
   forms:
@@ -2121,6 +2311,7 @@
     vi: tam giác tù
     zh-CN: 钝角三角形
     ja: 鈍角三角形
+    tr: geniş açılı üçgen
   reading:
     ja: どんかくさんかくけい
   forms:
@@ -2133,6 +2324,7 @@
     vi: tứ giác
     zh-CN: 四边形
     ja: 四角形
+    tr: dörtgen
   reading:
     ja: しかくけい
   forms:
@@ -2145,6 +2337,7 @@
     vi: hình thang
     zh-CN: 梯形
     ja: 台形
+    tr: yamuk
   reading:
     ja: だいけい
   forms:
@@ -2157,6 +2350,7 @@
     vi: hình bình hành
     zh-CN: 平行四边形
     ja: 平行四辺形
+    tr: paralelkenar
   reading:
     ja: へいこうしへんけい
   forms:
@@ -2169,6 +2363,7 @@
     vi: hình thoi
     zh-CN: 菱形
     ja: ひし形
+    tr: eşkenar dörtgen
   reading:
     ja: ひしがた
   forms:
@@ -2181,6 +2376,7 @@
     vi: hình cánh diều
     zh-CN: 筝形
     ja: たこ形
+    tr: deltoit
   reading:
     ja: たこがた
   forms:
@@ -2193,6 +2389,7 @@
     vi: đường chéo
     zh-CN: 对角线
     ja: 対角線
+    tr: köşegen
   reading:
     ja: たいかくせん
   forms:
@@ -2206,6 +2403,7 @@
     vi: trục đối xứng
     zh-CN: 对称轴
     ja: 対称の軸
+    tr: simetri doğrusu
   reading:
     ja: たいしょうのじく
   forms:
@@ -2218,6 +2416,7 @@
     vi: đối xứng
     zh-CN: 轴对称
     ja: 線対称
+    tr: simetrik
   reading:
     ja: せんたいしょう
   home: S7/04-folding-and-turning/01-symm-fold
@@ -2228,6 +2427,7 @@
     vi: đối xứng quay
     zh-CN: 旋转对称
     ja: 回転対称
+    tr: dönme simetrisi
   reading:
     ja: かいてんたいしょう
   home: S7/04-folding-and-turning/04-symm-turn
@@ -2239,6 +2439,7 @@
     vi: chu vi
     zh-CN: 周长
     ja: 周りの長さ
+    tr: çevre uzunluğu
   reading:
     ja: まわりのながさ
   forms:
@@ -2252,6 +2453,7 @@
     vi: mét vuông
     zh-CN: 平方米
     ja: 平方メートル
+    tr: metrekare
   reading:
     ja: へいほうメートル
   forms:
@@ -2264,6 +2466,7 @@
     vi: héc-ta
     zh-CN: 公顷
     ja: ヘクタール
+    tr: hektar
   reading:
     ja: ヘクタール
   forms:
@@ -2276,6 +2479,7 @@
     vi: ki-lô-mét vuông
     zh-CN: 平方千米
     ja: 平方キロメートル
+    tr: kilometrekare
   reading:
     ja: へいほうキロメートル
   forms:
@@ -2288,6 +2492,7 @@
     vi: hình ghép
     zh-CN: 组合图形
     ja: 複合図形
+    tr: bileşik şekil
   reading:
     ja: ふくごうずけい
   forms:
@@ -2301,6 +2506,7 @@
     vi: đáy
     zh-CN: 底
     ja: 底辺
+    tr: taban
   reading:
     ja: ていへん
   forms:
@@ -2313,6 +2519,7 @@
     vi: chiều cao
     zh-CN: 高
     ja: 高さ
+    tr: yükseklik
   reading:
     ja: たかさ
   forms:
@@ -2326,6 +2533,7 @@
     vi: tâm
     zh-CN: 圆心
     ja: 中心
+    tr: merkez
   reading:
     ja: ちゅうしん
   forms:
@@ -2338,6 +2546,7 @@
     vi: bán kính
     zh-CN: 半径
     ja: 半径
+    tr: yarıçap
   reading:
     ja: はんけい
   forms:
@@ -2350,6 +2559,7 @@
     vi: đường kính
     zh-CN: 直径
     ja: 直径
+    tr: çap
   reading:
     ja: ちょっけい
   forms:
@@ -2362,6 +2572,7 @@
     vi: chu vi hình tròn
     zh-CN: 圆周长
     ja: 円周
+    tr: çemberin uzunluğu
   reading:
     ja: えんしゅう
   forms:
@@ -2374,6 +2585,7 @@
     vi: số pi
     zh-CN: 圆周率
     ja: 円周率
+    tr: pi sayısı
   reading:
     ja: えんしゅうりつ
   home: S7/08-around-a-circle/03-circum-pi
@@ -2385,6 +2597,7 @@
     vi: nửa hình tròn
     zh-CN: 半圆
     ja: 半円
+    tr: yarım daire
   reading:
     ja: はんえん
   forms:
@@ -2398,6 +2611,7 @@
     vi: hình quạt
     zh-CN: 扇形
     ja: おうぎ形
+    tr: daire dilimi
   reading:
     ja: おうぎがた
   forms:
@@ -2411,6 +2625,7 @@
     vi: thể tích
     zh-CN: 体积
     ja: 体積
+    tr: hacim
   reading:
     ja: たいせき
   forms:
@@ -2424,6 +2639,7 @@
     vi: hình lập phương đơn vị
     zh-CN: 单位立方体
     ja: 単位立方体
+    tr: birim küp
   reading:
     ja: たんいりっぽうたい
   forms:
@@ -2436,6 +2652,7 @@
     vi: xăng-ti-mét khối
     zh-CN: 立方厘米
     ja: 立方センチメートル
+    tr: santimetreküp
   reading:
     ja: りっぽうセンチメートル
   forms:
@@ -2448,6 +2665,7 @@
     vi: mét khối
     zh-CN: 立方米
     ja: 立方メートル
+    tr: metreküp
   reading:
     ja: りっぽうメートル
   forms:
@@ -2460,6 +2678,7 @@
     vi: hình hộp chữ nhật
     zh-CN: 长方体
     ja: 直方体
+    tr: dikdörtgenler prizması
   reading:
     ja: ちょくほうたい
   forms:
@@ -2472,6 +2691,7 @@
     vi: dung tích
     zh-CN: 容积
     ja: 容積
+    tr: sığa
   reading:
     ja: ようせき
   home: S7/10-volume-of-boxes/04-cubv-litres
@@ -2483,6 +2703,7 @@
     vi: cạnh
     zh-CN: 棱
     ja: 辺
+    tr: ayrıt
   reading:
     ja: へん
   forms:
@@ -2495,6 +2716,7 @@
     vi: đỉnh
     zh-CN: 顶点
     ja: 頂点
+    tr: köşe
   reading:
     ja: ちょうてん
   forms:
@@ -2507,6 +2729,7 @@
     vi: hình lăng trụ
     zh-CN: 棱柱
     ja: 角柱
+    tr: prizma
   reading:
     ja: かくちゅう
   forms:
@@ -2519,6 +2742,7 @@
     vi: hình chóp
     zh-CN: 棱锥
     ja: 角錐
+    tr: piramit
   reading:
     ja: かくすい
   forms:
@@ -2531,6 +2755,7 @@
     vi: hình khai triển
     zh-CN: 展开图
     ja: 展開図
+    tr: açınım
   reading:
     ja: てんかいず
   forms:
@@ -2543,6 +2768,7 @@
     vi: diện tích toàn phần
     zh-CN: 表面积
     ja: 表面積
+    tr: yüzey alanı
   reading:
     ja: ひょうめんせき
   home: S7/11-nets-and-surface-area/04-nets-surface-area
@@ -2553,6 +2779,7 @@
   term:
     en: repeating pattern
     vi: mẫu lặp lại
+    tr: tekrarlayan örüntü
   forms:
     en: [repeating patterns]
   home: S8/01-what-comes-next/01-nxt-repeat
@@ -2561,6 +2788,7 @@
   term:
     en: core
     vi: phần lặp
+    tr: tekrar eden birim
   forms:
     en: [cores]
   home: S8/01-what-comes-next/01-nxt-repeat
@@ -2569,6 +2797,7 @@
   term:
     en: step rule
     vi: quy tắc bước
+    tr: adım kuralı
   forms:
     en: [step rules]
   home: S8/01-what-comes-next/03-nxt-step-rule
@@ -2578,6 +2807,7 @@
   term:
     en: growing pattern
     vi: mẫu tăng dần
+    tr: büyüyen örüntü
   forms:
     en: [growing patterns]
   home: S8/02-growing-patterns/01-grw-steps
@@ -2586,6 +2816,7 @@
   term:
     en: square number
     vi: số chính phương
+    tr: kare sayı
   forms:
     en: [square numbers]
   home: S8/02-growing-patterns/04-grw-square-triangle
@@ -2594,6 +2825,7 @@
   term:
     en: triangle number
     vi: số tam giác
+    tr: üçgensel sayı
   forms:
     en: [triangle numbers]
   home: S8/02-growing-patterns/04-grw-square-triangle
@@ -2603,6 +2835,7 @@
   term:
     en: general rule
     vi: quy tắc tổng quát
+    tr: genel kural
   forms:
     en: [general rules]
   home: S8/03-a-letter-for-a-number/01-ltr-words
@@ -2612,6 +2845,7 @@
   term:
     en: input-output table
     vi: bảng đầu vào và đầu ra
+    tr: girdi-çıktı tablosu
   forms:
     en: [input-output tables]
   home: S8/04-input-rule-output/02-iro-tables
@@ -2621,12 +2855,14 @@
   term:
     en: origin
     vi: gốc tọa độ
+    tr: orijin
   home: S8/05-points-on-a-grid/01-pog-across-up
   prerequisites: [number-line, point]
 - id: coordinates
   term:
     en: coordinates
     vi: tọa độ
+    tr: koordinat
   forms:
     en: [coordinate]
   home: S8/05-points-on-a-grid/01-pog-across-up
@@ -2638,6 +2874,7 @@
   term:
     en: mean
     vi: số trung bình cộng
+    tr: aritmetik ortalama
   forms:
     en: [means]
   home: S8/08-the-mean/01-fsh-level
@@ -2648,6 +2885,7 @@
   term:
     en: pie chart
     vi: biểu đồ hình quạt tròn
+    tr: daire grafiği
   forms:
     en: [pie charts]
   home: S8/09-which-graph/01-wgr-pie
@@ -2657,6 +2895,7 @@
   term:
     en: chance
     vi: khả năng
+    tr: olabilirlik
   forms:
     en: [chances]
   home: S8/10-likely-or-unlikely/01-chc-words
@@ -2668,6 +2907,7 @@
   term:
     en: ratio
     vi: tỉ số
+    tr: oran
   forms:
     en: [ratios]
   home: S9/01-ratio/01-for-every
@@ -2676,6 +2916,7 @@
   term:
     en: part-to-part ratio
     vi: tỉ số phần với phần
+    tr: parçanın parçaya oranı
   forms:
     en: [part-to-part ratios]
   home: S9/01-ratio/02-part-and-whole-ratios
@@ -2684,6 +2925,7 @@
   term:
     en: part-to-whole ratio
     vi: tỉ số phần với toàn thể
+    tr: parçanın bütüne oranı
   forms:
     en: [part-to-whole ratios]
   home: S9/01-ratio/02-part-and-whole-ratios
@@ -2692,6 +2934,7 @@
   term:
     en: share in a ratio
     vi: chia theo tỉ số
+    tr: oranda paylaştırmak
   forms:
     en: [shared in a ratio, sharing in a ratio]
   home: S9/01-ratio/04-sharing-in-a-ratio
@@ -2701,15 +2944,18 @@
   term:
     en: equivalent ratios
     vi: các tỉ số bằng nhau
+    tr: denk oranlar
   forms:
     en: [equivalent ratio, equivalent to]
     vi: [tỉ số bằng nhau, hai tỉ số bằng nhau]
+    tr: [denk oran]
   home: S9/02-equal-ratios/01-same-mix
   prerequisites: [ratio]
 - id: simplest-form-of-ratio
   term:
     en: simplest form
     vi: dạng tối giản
+    tr: en sade biçim
   forms:
     en: [simplest form of a ratio]
   home: S9/02-equal-ratios/02-simplest-form
@@ -2718,6 +2964,7 @@
   term:
     en: ratio table
     vi: bảng tỉ số
+    tr: oran tablosu
   forms:
     en: [ratio tables]
   home: S9/02-equal-ratios/03-ratio-tables
@@ -2726,6 +2973,7 @@
   term:
     en: value of a ratio
     vi: giá trị của tỉ số
+    tr: oranın değeri
   forms:
     en: [values of ratios, value of the ratio]
   home: S9/02-equal-ratios/04-comparing-ratios
@@ -2734,6 +2982,7 @@
   term:
     en: proportion
     vi: tỉ lệ thức
+    tr: orantı
   forms:
     en: [proportions]
   home: S9/02-equal-ratios/05-proportion
@@ -2743,6 +2992,7 @@
   term:
     en: rate
     vi: tỉ suất
+    tr: birimli oran
   forms:
     en: [rates]
   home: S9/03-unit-rates/01-rates
@@ -2751,6 +3001,7 @@
   term:
     en: unit rate
     vi: tỉ suất đơn vị
+    tr: birim oran
   forms:
     en: [unit rates]
   home: S9/03-unit-rates/02-unit-rate
@@ -2759,6 +3010,7 @@
   term:
     en: unit price
     vi: đơn giá
+    tr: birim fiyat
   forms:
     en: [unit prices]
   home: S9/03-unit-rates/03-better-buy
@@ -2767,6 +3019,7 @@
   term:
     en: unitary method
     vi: phương pháp rút về đơn vị
+    tr: birime indirgeme yöntemi
   forms:
     en: []
   home: S9/03-unit-rates/04-unitary-method
@@ -2776,15 +3029,18 @@
   term:
     en: speed
     vi: tốc độ
+    tr: hız
   forms:
     en: [speeds, steady speed]
     vi: [tốc độ đều]
+    tr: [sabit hız]
   home: S9/04-speed/01-how-fast
   prerequisites: [rate, length]
 - id: average-speed
   term:
     en: average speed
     vi: tốc độ trung bình
+    tr: ortalama hız
   forms:
     en: [average speeds]
   home: S9/04-speed/04-average-speed
@@ -2793,6 +3049,7 @@
   term:
     en: distance-time graph
     vi: đồ thị quãng đường theo thời gian
+    tr: yol-zaman grafiği
   forms:
     en: [distance-time graphs]
   home: S9/04-speed/05-distance-time-graphs
@@ -2802,6 +3059,7 @@
   term:
     en: double number line
     vi: trục số kép
+    tr: çift sayı doğrusu
   forms:
     en: [double number lines]
   home: S9/05-double-number-lines/01-two-scales
@@ -2810,6 +3068,7 @@
   term:
     en: conversion factor
     vi: hệ số đổi đơn vị
+    tr: dönüşüm çarpanı
   forms:
     en: [conversion factors]
   home: S9/05-double-number-lines/03-converting-units
@@ -2819,6 +3078,7 @@
   term:
     en: percent
     vi: phần trăm
+    tr: yüzde
   forms:
     en: [percents, percentage, percentages, per cent]
   home: S9/06-percent/01-percent-out-of-100
@@ -2827,6 +3087,7 @@
   term:
     en: percent bar
     vi: thanh phần trăm
+    tr: yüzde şeridi
   forms:
     en: [percent bars]
   home: S9/06-percent/03-percent-of-a-quantity
@@ -2836,6 +3097,7 @@
   term:
     en: percent increase
     vi: phần trăm tăng
+    tr: yüzde artış
   forms:
     en: [percent increases]
   home: S9/07-percent-change/01-percent-increase
@@ -2844,6 +3106,7 @@
   term:
     en: multiplier
     vi: hệ số nhân
+    tr: değişim çarpanı
   forms:
     en: [multipliers]
   home: S9/07-percent-change/01-percent-increase
@@ -2852,6 +3115,7 @@
   term:
     en: percent decrease
     vi: phần trăm giảm
+    tr: yüzde azalış
   forms:
     en: [percent decreases]
   home: S9/07-percent-change/02-percent-decrease
@@ -2860,6 +3124,7 @@
   term:
     en: percent change
     vi: phần trăm thay đổi
+    tr: yüzde değişim
   forms:
     en: [percent changes]
   home: S9/07-percent-change/03-finding-percent-change
@@ -2869,6 +3134,7 @@
   term:
     en: principal
     vi: tiền gốc
+    tr: anapara
   forms:
     en: []
   home: S9/08-simple-interest/01-saving-and-borrowing
@@ -2877,6 +3143,7 @@
   term:
     en: interest
     vi: tiền lãi
+    tr: faiz
   forms:
     en: []
   home: S9/08-simple-interest/01-saving-and-borrowing
@@ -2885,6 +3152,7 @@
   term:
     en: interest rate
     vi: lãi suất
+    tr: faiz oranı
   forms:
     en: [interest rates, rate of interest]
   home: S9/08-simple-interest/01-saving-and-borrowing
@@ -2893,6 +3161,7 @@
   term:
     en: simple interest
     vi: lãi đơn
+    tr: basit faiz
   forms:
     en: []
   home: S9/08-simple-interest/02-interest-formula
@@ -2901,6 +3170,7 @@
   term:
     en: compound interest
     vi: lãi kép
+    tr: bileşik faiz
   forms:
     en: []
   home: S9/08-simple-interest/05-interest-on-interest
@@ -2910,6 +3180,7 @@
   term:
     en: proportional relationship
     vi: quan hệ tỉ lệ thuận
+    tr: doğru orantı
   forms:
     en: [proportional relationships, proportional, directly proportional]
   home: S9/09-proportional/01-same-ratio-every-time
@@ -2918,6 +3189,7 @@
   term:
     en: constant of proportionality
     vi: hệ số tỉ lệ
+    tr: orantı sabiti
   forms:
     en: []
   home: S9/09-proportional/02-constant-of-proportionality
@@ -2927,6 +3199,7 @@
   term:
     en: scale drawing
     vi: hình vẽ theo tỉ lệ
+    tr: ölçekli çizim
   forms:
     en: [scale drawings]
   home: S9/10-scale-drawings/01-scale-of-a-drawing
@@ -2935,6 +3208,7 @@
   term:
     en: scale
     vi: tỉ lệ
+    tr: ölçek
   forms:
     en: [scales]
   home: S9/10-scale-drawings/01-scale-of-a-drawing
@@ -2943,6 +3217,7 @@
   term:
     en: scale bar
     vi: thước tỉ lệ
+    tr: çizgi ölçek
   forms:
     en: [scale bars]
   home: S9/10-scale-drawings/02-maps-and-scale-bars
@@ -2951,6 +3226,7 @@
   term:
     en: scale factor
     vi: hệ số phóng
+    tr: ölçek çarpanı
   forms:
     en: [scale factors]
   home: S9/10-scale-drawings/03-drawing-to-scale
@@ -2960,6 +3236,7 @@
   term:
     en: inverse proportion
     vi: tỉ lệ nghịch
+    tr: ters orantı
   forms:
     en: [inversely proportional, inverse proportions]
   home: S9/11-inverse-proportion/02-constant-product
@@ -2971,6 +3248,7 @@
   term:
     en: negative number
     vi: số âm
+    tr: negatif sayı
   forms:
     en: [negative numbers]
   home: S10/01-below-zero/01-colder-than-zero
@@ -2979,6 +3257,7 @@
   term:
     en: positive number
     vi: số dương
+    tr: pozitif sayı
   forms:
     en: [positive numbers]
   home: S10/01-below-zero/01-colder-than-zero
@@ -2987,6 +3266,7 @@
   term:
     en: integer
     vi: số nguyên
+    tr: tam sayı
   forms:
     en: [integers]
   home: S10/01-below-zero/02-the-line-both-ways
@@ -2997,6 +3277,7 @@
   term:
     en: opposite
     vi: số đối
+    tr: ters işaretli sayı
   forms:
     en: [opposites, opposite number, opposite numbers]
   home: S10/02-opposites-absolute-value/01-opposites
@@ -3006,6 +3287,7 @@
   term:
     en: absolute value
     vi: giá trị tuyệt đối
+    tr: mutlak değer
   forms:
     en: [absolute values]
   home: S10/02-opposites-absolute-value/02-absolute-value
@@ -3016,6 +3298,7 @@
   term:
     en: zero pair
     vi: cặp triệt tiêu
+    tr: sıfır çifti
   forms:
     en: [zero pairs]
   home: S10/03-adding-integers/02-zero-pairs
@@ -3025,6 +3308,7 @@
   term:
     en: distance between two numbers
     vi: khoảng cách giữa hai số
+    tr: iki sayı arasındaki uzaklık
   forms:
     en: [distance between]
   home: S10/04-subtracting-integers/04-distance-between-numbers
@@ -3034,6 +3318,7 @@
   term:
     en: factor tree
     vi: cây thừa số
+    tr: çarpan ağacı
   forms:
     en: [factor trees]
   home: S10/07-prime-factorization/02-factor-trees
@@ -3042,6 +3327,7 @@
   term:
     en: prime factorization
     vi: phân tích ra thừa số nguyên tố
+    tr: asal çarpanlara ayırma
   forms:
     en: [prime factorizations]
   home: S10/07-prime-factorization/02-factor-trees
@@ -3052,6 +3338,7 @@
   term:
     en: greatest common divisor
     vi: ước chung lớn nhất
+    tr: en büyük ortak bölen
   forms:
     en: [greatest common divisors]
   home: S10/08-gcd-lcm/01-common-divisors
@@ -3061,6 +3348,7 @@
   term:
     en: coprime
     vi: nguyên tố cùng nhau
+    tr: aralarında asal
   home: S10/08-gcd-lcm/01-common-divisors
   prerequisites: [gcd-of-numbers]
   mathlib: Nat.Coprime
@@ -3068,6 +3356,7 @@
   term:
     en: least common multiple
     vi: bội chung nhỏ nhất
+    tr: en küçük ortak kat
   forms:
     en: [least common multiples]
   home: S10/08-gcd-lcm/02-common-multiples
@@ -3078,6 +3367,7 @@
   term:
     en: rational number
     vi: số hữu tỉ
+    tr: rasyonel sayı
   forms:
     en: [rational numbers]
   home: S10/09-rational-numbers/02-the-rational-numbers
@@ -3088,6 +3378,7 @@
   term:
     en: power
     vi: lũy thừa
+    tr: kuvvet
   forms:
     en: [powers]
   home: S10/10-powers-order/01-what-a-power-is
@@ -3097,6 +3388,7 @@
   term:
     en: exponent
     vi: số mũ
+    tr: üs
   forms:
     en: [exponents]
   home: S10/10-powers-order/01-what-a-power-is
@@ -3105,6 +3397,7 @@
   term:
     en: base
     vi: cơ số
+    tr: taban
   forms:
     en: [bases]
   home: S10/10-powers-order/01-what-a-power-is
@@ -3114,12 +3407,14 @@
   term:
     en: coordinate plane
     vi: mặt phẳng tọa độ
+    tr: koordinat düzlemi
   home: S10/11-coordinate-plane/01-the-full-plane
   prerequisites: [integer-on-number-line]
 - id: quadrant
   term:
     en: quadrant
     vi: góc phần tư
+    tr: bölge
   forms:
     en: [quadrants]
   home: S10/11-coordinate-plane/02-quadrants
@@ -3515,30 +3810,37 @@
   term:
     en: supplementary angles
     vi: góc bù nhau
+    tr: bütünler açılar
   forms:
     en: [supplementary, supplementary angle]
+    tr: [bütünler açı, bütünler]
   home: S12/01-angles-and-parallels/01-apl-angle-pairs
   prerequisites: [straight-angle, angle-turn]
 - id: complementary-angles
   term:
     en: complementary angles
     vi: góc phụ nhau
+    tr: tümler açılar
   forms:
     en: [complementary, complementary angle]
+    tr: [tümler açı, tümler]
   home: S12/01-angles-and-parallels/01-apl-angle-pairs
   prerequisites: [right-angle, angle-turn]
 - id: vertically-opposite-angles
   term:
     en: vertically opposite angles
     vi: góc đối đỉnh
+    tr: ters açılar
   forms:
     en: [vertically opposite, vertically opposite angle]
+    tr: [ters açı]
   home: S12/01-angles-and-parallels/02-apl-crossing
   prerequisites: [straight-line, angle-turn, supplementary-angles]
 - id: transversal
   term:
     en: transversal
     vi: cát tuyến
+    tr: kesen
   forms:
     en: [transversals]
   home: S12/01-angles-and-parallels/03-apl-transversal
@@ -3547,24 +3849,30 @@
   term:
     en: corresponding angles
     vi: góc đồng vị
+    tr: yöndeş açılar
   forms:
     en: [corresponding angle]
+    tr: [yöndeş açı]
   home: S12/01-angles-and-parallels/03-apl-transversal
   prerequisites: [transversal]
 - id: alternate-angles
   term:
     en: alternate angles
     vi: góc so le trong
+    tr: iç ters açılar
   forms:
     en: [alternate angle]
+    tr: [iç ters açı]
   home: S12/01-angles-and-parallels/03-apl-transversal
   prerequisites: [transversal]
 - id: co-interior-angles
   term:
     en: co-interior angles
     vi: góc trong cùng phía
+    tr: karşı durumlu açılar
   forms:
     en: [co-interior angle, co-interior]
+    tr: [karşı durumlu açı, karşı durumlu]
   home: S12/01-angles-and-parallels/03-apl-transversal
   prerequisites: [transversal]
 
@@ -3573,14 +3881,17 @@
   term:
     en: angle sum of a triangle
     vi: tổng các góc của tam giác
+    tr: üçgenin iç açıları toplamı
   forms:
     en: [angle sum, triangle angle sum]
+    tr: [iç açılar toplamı]
   home: S12/02-triangle-angle-sum/02-asum-proof
   prerequisites: [triangle, angle-turn, alternate-angles, straight-angle]
 - id: exterior-angle
   term:
     en: exterior angle
     vi: góc ngoài
+    tr: dış açı
   forms:
     en: [exterior angles]
   home: S12/02-triangle-angle-sum/03-asum-exterior
@@ -3589,6 +3900,7 @@
   term:
     en: interior angle
     vi: góc trong của đa giác
+    tr: iç açı
   forms:
     en: [interior angles, interior angle of a polygon]
   home: S12/02-triangle-angle-sum/04-asum-polygons
@@ -3597,6 +3909,7 @@
   term:
     en: angle sum of a polygon
     vi: tổng các góc trong của đa giác
+    tr: çokgenin iç açıları toplamı
   forms:
     en: [angle sum of polygons]
   home: S12/02-triangle-angle-sum/04-asum-polygons
@@ -3607,6 +3920,7 @@
   term:
     en: construction with ruler and compasses
     vi: dựng hình bằng thước và compa
+    tr: cetvel ve pergelle çizim
   forms:
     en: [constructions with ruler and compasses]
   home: S12/03-ruler-and-compass/01-ruc-tools
@@ -3615,12 +3929,14 @@
   term:
     en: triangle inequality
     vi: bất đẳng thức tam giác
+    tr: üçgen eşitsizliği
   home: S12/03-ruler-and-compass/02-ruc-three-sides
   prerequisites: [triangle, line-segment]
 - id: midpoint
   term:
     en: midpoint
     vi: trung điểm
+    tr: orta nokta
   forms:
     en: [midpoints]
   home: S12/03-ruler-and-compass/04-ruc-bisectors
@@ -3629,6 +3945,7 @@
   term:
     en: perpendicular bisector
     vi: đường trung trực
+    tr: orta dikme
   forms:
     en: [perpendicular bisectors]
   home: S12/03-ruler-and-compass/04-ruc-bisectors
@@ -3637,6 +3954,7 @@
   term:
     en: angle bisector
     vi: tia phân giác
+    tr: açıortay
   forms:
     en: [angle bisectors]
   home: S12/03-ruler-and-compass/04-ruc-bisectors
@@ -3647,6 +3965,7 @@
   term:
     en: transformation
     vi: phép biến hình
+    tr: dönüşüm
   forms:
     en: [transformations, transformation of the plane, transformations of the plane]
     vi: [các phép biến hình]
@@ -3656,6 +3975,7 @@
   term:
     en: image of a point
     vi: ảnh của một điểm
+    tr: noktanın görüntüsü
   forms:
     en: [images of points]
     vi: [ảnh của các điểm]
@@ -3665,6 +3985,7 @@
   term:
     en: rigid motion
     vi: phép dời hình
+    tr: izometri
   forms:
     en: [rigid motions]
     vi: [các phép dời hình]
@@ -3674,6 +3995,7 @@
   term:
     en: translation
     vi: phép tịnh tiến
+    tr: öteleme
   forms:
     en: [translations, slide, slides]
     vi: [các phép tịnh tiến]
@@ -3683,15 +4005,18 @@
   term:
     en: reflection in a line
     vi: phép đối xứng trục
+    tr: doğruya göre yansıma
   forms:
     en: [reflections in a line, reflection, reflections, flip, flips]
     vi: [các phép đối xứng trục]
+    tr: [yansıma]
   home: S12/04-slides-flips-turns/03-mov-flips
   prerequisites: [rigid-motion, perpendicular-bisector, line-of-symmetry]
 - id: rotation-about-a-point
   term:
     en: rotation
     vi: phép quay
+    tr: dönme
   forms:
     en: [rotations, rotation about a point, rotations about a point, turn about a point, turns about a point]
     vi: [các phép quay]
@@ -3701,6 +4026,7 @@
   term:
     en: centre of rotation
     vi: tâm quay
+    tr: dönme merkezi
   forms:
     en: [centres of rotation, centre of the turn, center of rotation]
   home: S12/04-slides-flips-turns/04-mov-turns
@@ -3709,6 +4035,7 @@
   term:
     en: half turn
     vi: phép quay nửa vòng
+    tr: yarım dönüş
   forms:
     en: [half turns, half-turn, half-turns]
     vi: []
@@ -3720,34 +4047,41 @@
   term:
     en: congruent figures
     vi: hai hình bằng nhau
+    tr: eş şekiller
   forms:
     en: [congruent figure]
+    tr: [eş şekil]
   home: S12/05-congruent-shapes/01-cng-same-size
   prerequisites: [rigid-motion, translation, reflection-in-a-line, rotation-about-a-point]
 - id: corresponding-parts
   term:
     en: corresponding parts
     vi: các yếu tố tương ứng
+    tr: karşılıklı elemanlar
   forms:
     en: [corresponding part]
+    tr: [karşılıklı eleman]
   home: S12/05-congruent-shapes/01-cng-same-size
   prerequisites: [congruent-figures, triangle]
 - id: sas-test
   term:
     en: SAS test
     vi: trường hợp bằng nhau cạnh góc cạnh
+    tr: KAK eşlik kuralı
   home: S12/05-congruent-shapes/02-cng-sas-asa
   prerequisites: [congruent-figures, triangle, angle-turn]
 - id: asa-test
   term:
     en: ASA test
     vi: trường hợp bằng nhau góc cạnh góc
+    tr: AKA eşlik kuralı
   home: S12/05-congruent-shapes/02-cng-sas-asa
   prerequisites: [congruent-figures, triangle, angle-turn]
 - id: sss-test
   term:
     en: SSS test
     vi: trường hợp bằng nhau cạnh cạnh cạnh
+    tr: KKK eşlik kuralı
   home: S12/05-congruent-shapes/04-cng-sss
   prerequisites: [congruent-figures, triangle, perpendicular-bisector]
 
@@ -3756,6 +4090,7 @@
   term:
     en: enlargement
     vi: phép vị tự
+    tr: büyütme
   forms:
     en: [enlargements, stretch from a point, stretches from a point]
     vi: [các phép vị tự]
@@ -3765,6 +4100,7 @@
   term:
     en: centre of enlargement
     vi: tâm vị tự
+    tr: büyütme merkezi
   forms:
     en: [centres of enlargement, centre of an enlargement]
   home: S12/06-similar-shapes/01-simf-enlarge
@@ -3773,14 +4109,17 @@
   term:
     en: similar figures
     vi: hai hình đồng dạng
+    tr: benzer şekiller
   forms:
     en: [similar figure, similar triangles, similar]
+    tr: [benzer şekil, benzer üçgenler, benzer]
   home: S12/06-similar-shapes/02-simf-similar
   prerequisites: [enlargement, rigid-motion]
 - id: aa-test
   term:
     en: AA test
     vi: trường hợp đồng dạng góc góc
+    tr: AA benzerlik kuralı
   home: S12/06-similar-shapes/04-simf-two-angles
   prerequisites: [similar-figures, angle-sum-of-triangle]
 
@@ -3789,6 +4128,7 @@
   term:
     en: square root
     vi: căn bậc hai
+    tr: karekök
   forms:
     en: [square roots]
   home: S12/07-squares-and-roots/02-sqr-roots
@@ -3798,6 +4138,7 @@
   term:
     en: cube root
     vi: căn bậc ba
+    tr: küpkök
   forms:
     en: [cube roots]
   home: S12/07-squares-and-roots/05-sqr-cubes
@@ -3808,8 +4149,10 @@
   term:
     en: irrational number
     vi: số vô tỉ
+    tr: irrasyonel sayı
   forms:
     en: [irrational numbers, irrational]
+    tr: [irrasyonel]
   home: S12/08-root-two/03-irr-proof
   prerequisites: [rational-number-on-line, square-root]
   mathlib: Irrational
@@ -3817,6 +4160,7 @@
   term:
     en: real number
     vi: số thực
+    tr: gerçek sayı
   forms:
     en: [real numbers]
   home: S12/08-root-two/05-irr-real-line
@@ -3828,12 +4172,14 @@
   term:
     en: hypotenuse
     vi: cạnh huyền
+    tr: hipotenüs
   home: S12/09-pythagoras/01-pyth-squares
   prerequisites: [right-triangle]
 - id: leg-of-right-triangle
   term:
     en: leg
     vi: cạnh góc vuông
+    tr: dik kenar
   forms:
     en: [legs]
   home: S12/09-pythagoras/01-pyth-squares
@@ -3842,6 +4188,7 @@
   term:
     en: Pythagorean theorem
     vi: định lý Pythagore
+    tr: Pisagor bağıntısı
   forms:
     en: [theorem of Pythagoras]
   home: S12/09-pythagoras/02-pyth-proof
@@ -3851,6 +4198,7 @@
   term:
     en: Pythagorean triple
     vi: bộ ba Pythagore
+    tr: Pisagor üçlüsü
   forms:
     en: [Pythagorean triples]
   home: S12/09-pythagoras/05-pyth-triples
@@ -3862,6 +4210,7 @@
   term:
     en: distance formula
     vi: công thức khoảng cách
+    tr: uzaklık formülü
   home: S12/10-distance-in-the-plane/01-dist-two-points
   prerequisites: [coordinate-plane, pythagorean-theorem, square-root]
   mathlib: EuclideanSpace.dist_eq
@@ -3869,12 +4218,14 @@
   term:
     en: midpoint formula
     vi: công thức trung điểm
+    tr: orta nokta formülü
   home: S12/10-distance-in-the-plane/02-dist-midpoint
   prerequisites: [midpoint, distance-formula, mean]
 - id: equation-of-circle
   term:
     en: equation of a circle
     vi: phương trình đường tròn
+    tr: çemberin denklemi
   forms:
     en: [equation of the circle, equations of circles]
   home: S12/10-distance-in-the-plane/03-dist-circles
@@ -3883,6 +4234,7 @@
   term:
     en: space diagonal
     vi: đường chéo của hình hộp
+    tr: cisim köşegeni
   forms:
     en: [space diagonals]
   home: S12/10-distance-in-the-plane/05-dist-space
@@ -3893,6 +4245,7 @@
   term:
     en: cross-section
     vi: mặt cắt
+    tr: kesit
   forms:
     en: [cross-sections]
   home: S12/11-prisms-and-cylinders/01-cyl-prisms
@@ -3901,24 +4254,28 @@
   term:
     en: volume of a prism
     vi: thể tích hình lăng trụ
+    tr: prizmanın hacmi
   home: S12/11-prisms-and-cylinders/02-cyl-prism-volume
   prerequisites: [volume, prism, cuboid]
 - id: cavalieri-principle
   term:
     en: principle of Cavalieri
     vi: nguyên lý Cavalieri
+    tr: Cavalieri ilkesi
   home: S12/11-prisms-and-cylinders/03-cyl-cavalieri
   prerequisites: [volume, cross-section]
 - id: volume-of-cylinder
   term:
     en: volume of a cylinder
     vi: thể tích hình trụ
+    tr: silindirin hacmi
   home: S12/11-prisms-and-cylinders/04-cyl-cylinder-volume
   prerequisites: [cylinder, volume, pi-ratio, cavalieri-principle]
 - id: surface-area-of-cylinder
   term:
     en: surface area of a cylinder
     vi: diện tích toàn phần của hình trụ
+    tr: silindirin yüzey alanı
   home: S12/11-prisms-and-cylinders/05-cyl-surface
   prerequisites: [cylinder, net, surface-area-of-solid, circumference]
 
@@ -3927,18 +4284,21 @@
   term:
     en: volume of a pyramid
     vi: thể tích hình chóp
+    tr: piramidin hacmi
   home: S12/12-cones-and-spheres/01-cone-pyramids
   prerequisites: [pyramid, volume-of-prism, cavalieri-principle]
 - id: volume-of-cone
   term:
     en: volume of a cone
     vi: thể tích hình nón
+    tr: koninin hacmi
   home: S12/12-cones-and-spheres/02-cone-cones
   prerequisites: [cone, volume-of-pyramid, pi-ratio]
 - id: slant-height
   term:
     en: slant height
     vi: đường sinh
+    tr: ana doğru
   forms:
     en: [slant heights]
   home: S12/12-cones-and-spheres/03-cone-slant
@@ -3947,6 +4307,7 @@
   term:
     en: hemisphere
     vi: nửa hình cầu
+    tr: yarım küre
   forms:
     en: [hemispheres]
   home: S12/12-cones-and-spheres/04-cone-sphere-volume
@@ -3955,12 +4316,14 @@
   term:
     en: volume of a sphere
     vi: thể tích hình cầu
+    tr: kürenin hacmi
   home: S12/12-cones-and-spheres/04-cone-sphere-volume
   prerequisites: [sphere, volume-of-cylinder, volume-of-cone, cavalieri-principle]
 - id: surface-area-of-sphere
   term:
     en: surface area of a sphere
     vi: diện tích mặt cầu
+    tr: kürenin yüzey alanı
   home: S12/12-cones-and-spheres/05-cone-sphere-area
   prerequisites: [sphere, volume-of-sphere, volume-of-pyramid]
 
@@ -3970,6 +4333,7 @@
   term:
     en: statistical question
     vi: câu hỏi thống kê
+    tr: istatistiksel soru
   forms:
     en: [statistical questions]
   home: S13/01-asking-questions/01-ask-questions
@@ -3979,6 +4343,7 @@
   term:
     en: categorical data
     vi: dữ liệu định tính
+    tr: nitel veri
   home: S13/01-asking-questions/02-ask-kinds
   prerequisites: [statistical-question]
 
@@ -3986,6 +4351,7 @@
   term:
     en: numerical data
     vi: dữ liệu định lượng
+    tr: nicel veri
   home: S13/01-asking-questions/02-ask-kinds
   prerequisites: [statistical-question]
 
@@ -3993,6 +4359,7 @@
   term:
     en: frequency
     vi: tần số
+    tr: sıklık
   forms:
     en: [frequencies]
   home: S13/01-asking-questions/03-ask-frequency
@@ -4002,8 +4369,10 @@
   term:
     en: frequency table
     vi: bảng tần số
+    tr: sıklık tablosu
   forms:
     en: [frequency tables]
+    tr: [sıklık tabloları]
   home: S13/01-asking-questions/03-ask-frequency
   prerequisites: [frequency]
 
@@ -4011,6 +4380,7 @@
   term:
     en: survey
     vi: cuộc khảo sát
+    tr: anket
   forms:
     en: [surveys]
   home: S13/01-asking-questions/04-ask-plan
@@ -4021,8 +4391,10 @@
   term:
     en: dot plot
     vi: biểu đồ chấm
+    tr: nokta grafiği
   forms:
     en: [dot plots]
+    tr: [nokta grafikleri]
   home: S13/02-dot-plots-histograms/01-dph-dot-plots
   prerequisites: [numerical-data, frequency]
 
@@ -4030,6 +4402,7 @@
   term:
     en: symmetric data
     vi: dữ liệu đối xứng
+    tr: simetrik veri
   home: S13/02-dot-plots-histograms/02-dph-shape
   prerequisites: [dot-plot]
 
@@ -4037,6 +4410,7 @@
   term:
     en: skewed data
     vi: dữ liệu lệch
+    tr: çarpık veri
   home: S13/02-dot-plots-histograms/02-dph-shape
   prerequisites: [dot-plot]
 
@@ -4044,8 +4418,10 @@
   term:
     en: class interval
     vi: khoảng nhóm
+    tr: grup aralığı
   forms:
     en: [class intervals]
+    tr: [grup aralıkları]
   home: S13/02-dot-plots-histograms/03-dph-intervals
   prerequisites: [numerical-data]
 
@@ -4053,8 +4429,10 @@
   term:
     en: grouped frequency table
     vi: bảng tần số ghép nhóm
+    tr: gruplandırılmış sıklık tablosu
   forms:
     en: [grouped frequency tables]
+    tr: [gruplandırılmış sıklık tabloları]
   home: S13/02-dot-plots-histograms/03-dph-intervals
   prerequisites: [class-interval, frequency-table]
 
@@ -4062,6 +4440,7 @@
   term:
     en: histogram
     vi: biểu đồ tần số ghép nhóm
+    tr: histogram
   forms:
     en: [histograms]
   home: S13/02-dot-plots-histograms/04-dph-histograms
@@ -4073,6 +4452,7 @@
   term:
     en: median
     vi: số trung vị
+    tr: ortanca
   forms:
     en: [medians]
   home: S13/03-mean-median-mode/02-mid-median
@@ -4082,6 +4462,7 @@
   term:
     en: mode
     vi: mốt
+    tr: tepe değer
   forms:
     en: [modes]
   home: S13/03-mean-median-mode/03-mid-mode
@@ -4091,8 +4472,10 @@
   term:
     en: measure of centre
     vi: số đo xu thế trung tâm
+    tr: merkezî eğilim ölçüsü
   forms:
     en: [measures of centre]
+    tr: [merkezî eğilim ölçüleri]
   home: S13/03-mean-median-mode/03-mid-mode
   prerequisites: [mean, data-median, data-mode]
 
@@ -4100,6 +4483,7 @@
   term:
     en: outlier
     vi: giá trị ngoại lai
+    tr: aykırı değer
   forms:
     en: [outliers]
   home: S13/03-mean-median-mode/04-mid-outliers
@@ -4110,6 +4494,7 @@
   term:
     en: range
     vi: khoảng biến thiên
+    tr: açıklık
   forms:
     en: [ranges]
   home: S13/04-range-quartiles/01-spr-range
@@ -4119,6 +4504,7 @@
   term:
     en: quartile
     vi: tứ phân vị
+    tr: çeyrek
   forms:
     en: [quartiles]
   home: S13/04-range-quartiles/02-spr-quartiles
@@ -4128,6 +4514,7 @@
   term:
     en: interquartile range
     vi: khoảng tứ phân vị
+    tr: çeyrekler açıklığı
   forms:
     en: [interquartile ranges]
   home: S13/04-range-quartiles/03-spr-iqr
@@ -4137,6 +4524,7 @@
   term:
     en: mean absolute deviation
     vi: độ lệch tuyệt đối trung bình
+    tr: ortalama mutlak sapma
   home: S13/04-range-quartiles/04-spr-mad
   prerequisites: [mean]
 
@@ -4145,6 +4533,7 @@
   term:
     en: five-number summary
     vi: bộ năm số tóm tắt
+    tr: beş sayı özeti
   forms:
     en: [five-number summaries]
   home: S13/05-box-plots/01-box-five
@@ -4154,8 +4543,10 @@
   term:
     en: box plot
     vi: biểu đồ hộp
+    tr: kutu grafiği
   forms:
     en: [box plots]
+    tr: [kutu grafikleri]
   home: S13/05-box-plots/02-box-draw
   prerequisites: [five-number-summary, interquartile-range]
 
@@ -4163,6 +4554,7 @@
   term:
     en: fence
     vi: ngưỡng ngoại lai
+    tr: sınır
   forms:
     en: [fences]
   home: S13/05-box-plots/03-box-outliers
@@ -4172,6 +4564,9 @@
   term:
     en: parallel box plots
     vi: các biểu đồ hộp song song
+    tr: paralel kutu grafikleri
+  forms:
+    tr: [paralel kutu grafiği]
   home: S13/05-box-plots/04-box-compare
   prerequisites: [box-plot]
 
@@ -4180,6 +4575,7 @@
   term:
     en: population
     vi: tổng thể
+    tr: evren
   forms:
     en: [populations]
   home: S13/06-samples/01-smp-population
@@ -4189,6 +4585,7 @@
   term:
     en: sample
     vi: mẫu
+    tr: örneklem
   forms:
     en: [samples]
   home: S13/06-samples/01-smp-population
@@ -4198,6 +4595,7 @@
   term:
     en: biased sample
     vi: mẫu bị lệch
+    tr: yanlı örneklem
   forms:
     en: [biased samples]
   home: S13/06-samples/02-smp-bias
@@ -4207,6 +4605,7 @@
   term:
     en: random sample
     vi: mẫu ngẫu nhiên
+    tr: rastgele örneklem
   forms:
     en: [random samples]
   home: S13/06-samples/03-smp-random
@@ -4216,6 +4615,7 @@
   term:
     en: sampling variation
     vi: sự dao động của mẫu
+    tr: örneklem değişkenliği
   home: S13/06-samples/04-smp-vary
   prerequisites: [random-sample, measure-of-centre]
 
@@ -4224,6 +4624,9 @@
   term:
     en: equally likely outcomes
     vi: các kết quả đồng khả năng
+    tr: eş olasılıklı çıktılar
+  forms:
+    tr: [eş olasılıklı]
   home: S13/07-how-likely/01-prb-outcomes
   prerequisites: [chance]
 
@@ -4231,6 +4634,7 @@
   term:
     en: probability
     vi: xác suất
+    tr: olasılık
   forms:
     en: [probabilities]
   home: S13/07-how-likely/02-prb-ratio
@@ -4240,6 +4644,7 @@
   term:
     en: impossible event
     vi: biến cố không thể
+    tr: imkânsız olay
   forms:
     en: [impossible events]
   home: S13/07-how-likely/03-prb-scale
@@ -4249,6 +4654,7 @@
   term:
     en: certain event
     vi: biến cố chắc chắn
+    tr: kesin olay
   forms:
     en: [certain events]
   home: S13/07-how-likely/03-prb-scale
@@ -4258,6 +4664,7 @@
   term:
     en: complementary event
     vi: biến cố đối
+    tr: tümleyen olay
   forms:
     en: [complementary events]
   home: S13/07-how-likely/04-prb-not
@@ -4269,6 +4676,7 @@
   term:
     en: trial
     vi: phép thử
+    tr: deneme
   forms:
     en: [trials]
   home: S13/08-experiments/01-frq-relative
@@ -4278,6 +4686,7 @@
   term:
     en: relative frequency
     vi: tần số tương đối
+    tr: bağıl sıklık
   forms:
     en: [relative frequencies]
   home: S13/08-experiments/01-frq-relative
@@ -4287,8 +4696,10 @@
   term:
     en: relative frequency graph
     vi: đồ thị tần số tương đối
+    tr: bağıl sıklık grafiği
   forms:
     en: [relative frequency graphs]
+    tr: [bağıl sıklık grafikleri]
   home: S13/08-experiments/02-frq-settle
   prerequisites: [relative-frequency]
 
@@ -4296,6 +4707,7 @@
   term:
     en: experimental probability
     vi: xác suất thực nghiệm
+    tr: deneysel olasılık
   forms:
     en: [experimental probabilities]
   home: S13/08-experiments/03-frq-estimate
@@ -4305,6 +4717,7 @@
   term:
     en: simulation
     vi: mô phỏng
+    tr: simülasyon
   forms:
     en: [simulations]
   home: S13/08-experiments/04-frq-simulation
@@ -4316,6 +4729,7 @@
   term:
     en: two-stage experiment
     vi: phép thử hai giai đoạn
+    tr: iki aşamalı deney
   forms:
     en: [two-stage experiments]
   home: S13/09-trees-tables/01-tre-table
@@ -4325,8 +4739,10 @@
   term:
     en: table of outcomes
     vi: bảng kết quả
+    tr: çıktı tablosu
   forms:
     en: [tables of outcomes]
+    tr: [çıktı tabloları]
   home: S13/09-trees-tables/01-tre-table
   prerequisites: [two-stage-experiment]
 
@@ -4334,8 +4750,10 @@
   term:
     en: tree diagram
     vi: sơ đồ cây
+    tr: ağaç şeması
   forms:
     en: [tree diagrams]
+    tr: [ağaç şemaları]
   home: S13/09-trees-tables/02-tre-tree
   prerequisites: [two-stage-experiment]
 
@@ -4343,6 +4761,7 @@
   term:
     en: with replacement
     vi: có hoàn lại
+    tr: geri koyarak
   home: S13/09-trees-tables/02-tre-tree
   prerequisites: [two-stage-experiment]
 
@@ -4350,6 +4769,7 @@
   term:
     en: without replacement
     vi: không hoàn lại
+    tr: geri koymadan
   home: S13/09-trees-tables/02-tre-tree
   prerequisites: [two-stage-experiment]
 
@@ -4359,6 +4779,7 @@
   term:
     en: fair game
     vi: trò chơi công bằng
+    tr: adil oyun
   forms:
     en: [fair games]
   home: S13/10-fair-games/01-fair-game
@@ -4368,6 +4789,7 @@
   term:
     en: expected value
     vi: giá trị kỳ vọng
+    tr: beklenen değer
   forms:
     en: [expected values]
   home: S13/10-fair-games/02-fair-expected
@@ -4377,6 +4799,7 @@
   term:
     en: fair price
     vi: giá công bằng
+    tr: adil fiyat
   forms:
     en: [fair prices]
   home: S13/10-fair-games/03-fair-price
@@ -4386,6 +4809,7 @@
   term:
     en: streak
     vi: chuỗi kết quả liên tiếp
+    tr: seri
   forms:
     en: [streaks]
   home: S13/10-fair-games/04-fair-memory
@@ -4396,6 +4820,7 @@
   term:
     en: input
     vi: đầu vào
+    tr: girdi
   forms:
     en: [inputs]
   home: S14/01-rules-tables-graphs/01-fn-depends
@@ -4404,6 +4829,7 @@
   term:
     en: output
     vi: đầu ra
+    tr: çıktı
   forms:
     en: [outputs]
   home: S14/01-rules-tables-graphs/01-fn-depends
@@ -4412,6 +4838,7 @@
   term:
     en: linear function
     vi: hàm số bậc nhất
+    tr: doğrusal fonksiyon
   forms:
     en: [linear functions]
   home: S14/01-rules-tables-graphs/02-fn-steps
@@ -4421,6 +4848,7 @@
   term:
     en: run
     vi: độ dời ngang
+    tr: yatay değişim
   forms:
     en: [runs]
   home: S14/02-how-steep/01-slp-rise-run
@@ -4429,6 +4857,7 @@
   term:
     en: rise
     vi: độ dời dọc
+    tr: dikey değişim
   forms:
     en: [rises]
   home: S14/02-how-steep/01-slp-rise-run
@@ -4437,6 +4866,7 @@
   term:
     en: slope
     vi: hệ số góc
+    tr: eğim
   forms:
     en: [slopes]
   home: S14/02-how-steep/01-slp-rise-run
@@ -4447,6 +4877,7 @@
   term:
     en: y-intercept
     vi: tung độ gốc
+    tr: y-kesişimi
   forms:
     en: [y-intercepts]
   home: S14/03-slope-intercept/01-yeq-intercepts
@@ -4455,6 +4886,7 @@
   term:
     en: x-intercept
     vi: hoành độ giao điểm với trục hoành
+    tr: x-kesişimi
   forms:
     en: [x-intercepts]
   home: S14/03-slope-intercept/01-yeq-intercepts
@@ -4463,12 +4895,14 @@
   term:
     en: slope-intercept form
     vi: dạng hệ số góc và tung độ gốc
+    tr: eğim-kesişim biçimi
   home: S14/03-slope-intercept/02-yeq-slope-intercept
   prerequisites: [slope-of-line, y-intercept, linear-function]
 - id: linear-equation-in-two-variables
   term:
     en: linear equation in two variables
     vi: phương trình bậc nhất hai ẩn
+    tr: iki bilinmeyenli birinci dereceden denklem
   forms:
     en: [linear equations in two variables]
   home: S14/03-slope-intercept/03-yeq-two-variables
@@ -4478,18 +4912,21 @@
   term:
     en: point-slope form
     vi: dạng điểm và hệ số góc
+    tr: nokta-eğim biçimi
   home: S14/04-two-points/01-tpt-point-slope
   prerequisites: [slope-of-line, slope-intercept-form]
 - id: linear-interpolation
   term:
     en: linear interpolation
     vi: nội suy tuyến tính
+    tr: doğrusal interpolasyon
   home: S14/04-two-points/04-tpt-between
   prerequisites: [point-slope-form, linear-function]
 - id: negative-reciprocal
   term:
     en: negative reciprocal
     vi: số đối của nghịch đảo
+    tr: çarpmaya göre tersinin ters işaretlisi
   home: S14/05-parallel-perpendicular/02-ppl-perpendicular
   prerequisites: [reciprocal]
 
@@ -4497,16 +4934,20 @@
   term:
     en: system of equations
     vi: hệ phương trình
+    tr: denklem sistemi
   forms:
     en: [systems of equations]
+    tr: [denklem sistemleri]
   home: S14/06-two-conditions/01-tcs-systems
   prerequisites: [linear-equation-in-two-variables, solution]
 - id: solution-of-system
   term:
     en: solution of a system
     vi: nghiệm của hệ
+    tr: sistemin çözümü
   forms:
     en: [solutions of a system, solutions of the system, solution of the system]
+    tr: [sistemin çözümleri]
   home: S14/06-two-conditions/01-tcs-systems
   prerequisites: [system-of-equations, solution]
 
@@ -4514,6 +4955,7 @@
   term:
     en: substitution method
     vi: phương pháp thế
+    tr: yerine koyma yöntemi
   home: S14/07-substitution-method/01-sub-method
   prerequisites: [system-of-equations, substitution]
 
@@ -4521,6 +4963,7 @@
   term:
     en: elimination method
     vi: phương pháp cộng đại số
+    tr: yok etme yöntemi
   home: S14/08-elimination-method/01-elm-adding
   prerequisites: [system-of-equations, equivalent-equations]
 
@@ -4528,6 +4971,9 @@
   term:
     en: scatter plot
     vi: biểu đồ phân tán
+    tr: serpilme grafiği
+  forms:
+    tr: [serpilme grafikleri]
   home: S14/09-trend-lines/01-trd-scatter
   prerequisites: [coordinates]
 
@@ -4535,6 +4981,9 @@
   term:
     en: trend line
     vi: đường xu hướng
+    tr: eğilim doğrusu
+  forms:
+    tr: [eğilim doğruları]
   home: S14/09-trend-lines/02-trd-line
   prerequisites: [scatter-plot, slope-intercept-form]
 
@@ -4542,6 +4991,7 @@
   term:
     en: linear model
     vi: mô hình tuyến tính
+    tr: doğrusal model
   forms:
     en: [linear models]
   home: S14/10-cheaper-plan/01-mdl-model
@@ -4551,6 +5001,9 @@
   term:
     en: break-even point
     vi: điểm hòa vốn
+    tr: başa baş noktası
+  forms:
+    tr: [başa baş noktaları]
   home: S14/10-cheaper-plan/03-mdl-profit
   prerequisites: [linear-model, solution-of-system]
 
@@ -4558,6 +5011,7 @@
   term:
     en: half-plane
     vi: nửa mặt phẳng
+    tr: yarı düzlem
   forms:
     en: [half-planes]
   home: S14/11-half-planes/01-hpl-above
@@ -4567,8 +5021,10 @@
   term:
     en: boundary line
     vi: đường biên
+    tr: sınır doğrusu
   forms:
     en: [boundary lines]
+    tr: [sınır doğruları]
   home: S14/11-half-planes/01-hpl-above
   prerequisites: [half-plane]
 
@@ -4577,6 +5033,7 @@
   term:
     en: power
     vi: lũy thừa
+    tr: kuvvet
   forms:
     en: [powers]
   home: S15/01-exponents/01-exp-powers
@@ -4586,6 +5043,7 @@
   term:
     en: base
     vi: cơ số
+    tr: taban
   forms:
     en: [bases]
   home: S15/01-exponents/01-exp-powers
@@ -4594,6 +5052,7 @@
   term:
     en: exponent
     vi: số mũ
+    tr: üs
   forms:
     en: [exponents]
   home: S15/01-exponents/01-exp-powers
@@ -4602,8 +5061,10 @@
   term:
     en: laws of exponents
     vi: quy tắc tính lũy thừa
+    tr: üs kuralları
   forms:
     en: [law of exponents]
+    tr: [üs kuralı]
   home: S15/01-exponents/02-exp-laws
   prerequisites: [power, exponent]
   mathlib: pow_add
@@ -4611,6 +5072,7 @@
   term:
     en: zero exponent
     vi: số mũ không
+    tr: sıfır üs
   home: S15/01-exponents/03-exp-zero-negative
   prerequisites: [laws-of-exponents]
   mathlib: pow_zero
@@ -4618,6 +5080,7 @@
   term:
     en: negative exponent
     vi: số mũ âm
+    tr: negatif üs
   forms:
     en: [negative exponents]
   home: S15/01-exponents/03-exp-zero-negative
@@ -4627,12 +5090,14 @@
   term:
     en: scientific notation
     vi: ký hiệu khoa học
+    tr: bilimsel gösterim
   home: S15/01-exponents/04-exp-scientific
   prerequisites: [negative-exponent]
 - id: surd
   term:
     en: surd
     vi: căn thức
+    tr: kareköklü ifade
   forms:
     en: [surds]
   home: S15/02-square-roots/01-surd-roots
@@ -4642,26 +5107,33 @@
   term:
     en: simplest surd form
     vi: dạng căn thức tối giản
+    tr: en sade kök biçimi
   home: S15/02-square-roots/03-surd-simplest
   prerequisites: [surd]
 - id: like-surds
   term:
     en: like surds
     vi: căn thức đồng dạng
+    tr: benzer kareköklü ifadeler
+  forms:
+    tr: [benzer kareköklü ifade]
   home: S15/02-square-roots/03-surd-simplest
   prerequisites: [simplest-surd-form]
 - id: rationalize-denominator
   term:
     en: rationalize the denominator
     vi: trục căn thức ở mẫu
+    tr: paydayı rasyonel yapmak
   forms:
     en: [rationalizing the denominator, rationalize]
+    tr: [paydayı rasyonel yapma]
   home: S15/02-square-roots/04-surd-denominators
   prerequisites: [surd]
 - id: conjugate-surd
   term:
     en: conjugate surd
     vi: biểu thức liên hợp
+    tr: eşlenik
   forms:
     en: [conjugate surds]
   home: S15/02-square-roots/04-surd-denominators
@@ -4670,6 +5142,7 @@
   term:
     en: monomial
     vi: đơn thức
+    tr: tek terimli
   forms:
     en: [monomials]
   home: S15/03-polynomial-arithmetic/01-poly-monomials
@@ -4679,12 +5152,14 @@
   term:
     en: degree of a monomial
     vi: bậc của đơn thức
+    tr: tek terimlinin derecesi
   home: S15/03-polynomial-arithmetic/01-poly-monomials
   prerequisites: [monomial]
 - id: polynomial
   term:
     en: polynomial
     vi: đa thức
+    tr: polinom
   forms:
     en: [polynomials]
   home: S15/03-polynomial-arithmetic/02-poly-polynomials
@@ -4694,6 +5169,7 @@
   term:
     en: degree of a polynomial
     vi: bậc của đa thức
+    tr: polinomun derecesi
   forms:
     en: [degree of the polynomial]
   home: S15/03-polynomial-arithmetic/02-poly-polynomials
@@ -4703,6 +5179,7 @@
   term:
     en: leading coefficient
     vi: hệ số cao nhất
+    tr: baş katsayı
   forms:
     en: [leading coefficients]
   home: S15/03-polynomial-arithmetic/02-poly-polynomials
@@ -4712,12 +5189,14 @@
   term:
     en: standard form
     vi: dạng chuẩn
+    tr: standart biçim
   home: S15/03-polynomial-arithmetic/02-poly-polynomials
   prerequisites: [polynomial]
 - id: quadratic-polynomial
   term:
     en: quadratic polynomial
     vi: đa thức bậc hai
+    tr: ikinci dereceden polinom
   forms:
     en: [quadratic polynomials, quadratic]
   home: S15/03-polynomial-arithmetic/02-poly-polynomials
@@ -4726,6 +5205,7 @@
   term:
     en: special product
     vi: hằng đẳng thức đáng nhớ
+    tr: özel çarpım
   forms:
     en: [special products]
   home: S15/04-special-products/01-sp-square-sum
@@ -4734,8 +5214,10 @@
   term:
     en: square of a sum
     vi: bình phương của một tổng
+    tr: toplamın karesi
   forms:
     en: [square of a difference]
+    tr: [farkın karesi]
   home: S15/04-special-products/01-sp-square-sum
   prerequisites: [special-product]
   mathlib: add_sq
@@ -4743,6 +5225,7 @@
   term:
     en: difference of two squares
     vi: hiệu hai bình phương
+    tr: iki kare farkı
   forms:
     en: [difference of squares]
   home: S15/04-special-products/02-sp-difference-squares
@@ -4752,8 +5235,10 @@
   term:
     en: cube of a sum
     vi: lập phương của một tổng
+    tr: toplamın küpü
   forms:
     en: [cube of a difference]
+    tr: [farkın küpü]
   home: S15/04-special-products/03-sp-cubes
   prerequisites: [square-of-sum]
   mathlib: add_pow_three
@@ -4761,22 +5246,27 @@
   term:
     en: sum of two cubes
     vi: tổng hai lập phương
+    tr: iki küp toplamı
   forms:
     en: [difference of two cubes, sum of cubes]
+    tr: [iki küp farkı]
   home: S15/04-special-products/03-sp-cubes
   prerequisites: [special-product]
 - id: factor-by-grouping
   term:
     en: factoring by grouping
     vi: nhóm hạng tử
+    tr: gruplandırarak çarpanlara ayırma
   forms:
     en: [grouping]
+    tr: [gruplandırma]
   home: S15/05-factoring/01-fac-common
   prerequisites: [polynomial]
 - id: quadratic-trinomial
   term:
     en: quadratic trinomial
     vi: tam thức bậc hai
+    tr: ikinci dereceden üç terimli
   forms:
     en: [quadratic trinomials]
   home: S15/05-factoring/02-fac-trinomials
@@ -4785,30 +5275,37 @@
   term:
     en: splitting the middle term
     vi: tách hạng tử ở giữa
+    tr: orta terimi ayırma
   forms:
     en: [split the middle term]
+    tr: [orta terimi ayırmak]
   home: S15/05-factoring/03-fac-leading
   prerequisites: [quadratic-trinomial, factor-by-grouping]
 - id: perfect-square-trinomial
   term:
     en: perfect square trinomial
     vi: tam thức chính phương
+    tr: tam kare üç terimli
   forms:
     en: [perfect square trinomials, perfect square]
+    tr: [tam kare]
   home: S15/05-factoring/04-fac-special
   prerequisites: [square-of-sum]
 - id: complete-factorization
   term:
     en: factored completely
     vi: phân tích hoàn toàn
+    tr: tamamen çarpanlarına ayrılmış
   forms:
     en: [factor completely, complete factorization]
+    tr: [tamamen çarpanlarına ayırmak]
   home: S15/05-factoring/05-fac-strategy
   prerequisites: [polynomial]
 - id: zero-product-property
   term:
     en: zero-product property
     vi: tính chất tích bằng không
+    tr: sıfır çarpım özelliği
   home: S15/06-zero-product/01-zp-property
   prerequisites: []
   mathlib: mul_eq_zero
@@ -4816,6 +5313,7 @@
   term:
     en: quadratic equation
     vi: phương trình bậc hai
+    tr: ikinci dereceden denklem
   forms:
     en: [quadratic equations]
   home: S15/06-zero-product/02-zp-quadratic
@@ -4824,6 +5322,7 @@
   term:
     en: root
     vi: nghiệm của đa thức
+    tr: kök
   forms:
     en: [roots]
   home: S15/06-zero-product/02-zp-quadratic
@@ -4833,14 +5332,17 @@
   term:
     en: completing the square
     vi: phương pháp hoàn thành bình phương
+    tr: tam kareye tamamlama
   forms:
     en: [complete the square]
+    tr: [tam kareye tamamlamak]
   home: S15/07-completing-square/02-cs-completing
   prerequisites: [square-of-sum]
 - id: quadratic-formula
   term:
     en: quadratic formula
     vi: công thức nghiệm
+    tr: kök formülü
   home: S15/08-quadratic-formula/01-qf-formula
   prerequisites: [completing-the-square, quadratic-equation]
   mathlib: quadratic_eq_zero_iff
@@ -4848,6 +5350,7 @@
   term:
     en: discriminant
     vi: biệt thức
+    tr: diskriminant
   forms:
     en: [discriminants]
   home: S15/08-quadratic-formula/02-qf-discriminant
@@ -4857,20 +5360,24 @@
   term:
     en: double root
     vi: nghiệm kép
+    tr: çift katlı kök
   forms:
     en: [double roots]
+    tr: [çift katlı kökler]
   home: S15/08-quadratic-formula/02-qf-discriminant
   prerequisites: [discriminant]
 - id: reduced-discriminant
   term:
     en: reduced discriminant
     vi: biệt thức thu gọn
+    tr: indirgenmiş diskriminant
   home: S15/08-quadratic-formula/03-qf-even
   prerequisites: [discriminant]
 - id: biquadratic-equation
   term:
     en: biquadratic equation
     vi: phương trình trùng phương
+    tr: iki kareli denklem
   forms:
     en: [biquadratic equations]
   home: S15/08-quadratic-formula/05-qf-reducible
@@ -4879,6 +5386,7 @@
   term:
     en: quadratic function
     vi: hàm số bậc hai
+    tr: ikinci dereceden fonksiyon
   forms:
     en: [quadratic functions]
   home: S15/09-parabolas/01-par-basic
@@ -4887,6 +5395,7 @@
   term:
     en: parabola
     vi: parabol
+    tr: parabol
   forms:
     en: [parabolas]
   home: S15/09-parabolas/01-par-basic
@@ -4895,42 +5404,51 @@
   term:
     en: vertex
     vi: đỉnh
+    tr: tepe noktası
   forms:
     en: [vertices]
+    tr: [tepe noktaları]
   home: S15/09-parabolas/01-par-basic
   prerequisites: [parabola]
 - id: axis-of-symmetry
   term:
     en: axis of symmetry
     vi: trục đối xứng
+    tr: simetri ekseni
   home: S15/09-parabolas/01-par-basic
   prerequisites: [parabola]
 - id: vertex-form
   term:
     en: vertex form
     vi: dạng đỉnh
+    tr: tepe noktası biçimi
   home: S15/09-parabolas/02-par-shifts
   prerequisites: [vertex-of-parabola, completing-the-square]
 - id: maximum-value
   term:
     en: maximum value
     vi: giá trị lớn nhất
+    tr: en büyük değer
   forms:
     en: [maximum, greatest value]
+    tr: [maksimum]
   home: S15/10-max-min/01-mm-values
   prerequisites: [quadratic-function]
 - id: minimum-value
   term:
     en: minimum value
     vi: giá trị nhỏ nhất
+    tr: en küçük değer
   forms:
     en: [minimum, least value]
+    tr: [minimum]
   home: S15/10-max-min/01-mm-values
   prerequisites: [quadratic-function]
 - id: vieta-formulas
   term:
     en: Vieta's formulas
     vi: hệ thức Vi-ét
+    tr: Vieta formülleri
   forms:
     en: [Vieta formulas]
   home: S15/11-sum-product/01-vieta-formulas
@@ -4939,6 +5457,7 @@
   term:
     en: symmetric expression
     vi: biểu thức đối xứng
+    tr: simetrik ifade
   forms:
     en: [symmetric expressions]
   home: S15/11-sum-product/03-vieta-symmetric
@@ -4947,14 +5466,17 @@
   term:
     en: linear-quadratic system
     vi: hệ gồm một phương trình bậc nhất và một phương trình bậc hai
+    tr: doğrusal-ikinci dereceden sistem
   forms:
     en: [linear-quadratic systems]
+    tr: [doğrusal-ikinci dereceden sistemler]
   home: S15/12-line-meets-parabola/01-sys-substitution
   prerequisites: [quadratic-equation]
 - id: tangent-to-parabola
   term:
     en: tangent
     vi: tiếp tuyến
+    tr: teğet
   forms:
     en: [tangents]
   home: S15/12-line-meets-parabola/03-sys-tangent
@@ -4963,6 +5485,7 @@
   term:
     en: symmetric system
     vi: hệ đối xứng
+    tr: simetrik sistem
   forms:
     en: [symmetric systems]
   home: S15/12-line-meets-parabola/04-sys-symmetric
@@ -4975,6 +5498,7 @@
   term:
     en: parameter
     vi: tham số
+    tr: parametre
   forms:
     en: [parameters]
   home: S22/01-studies-experiments/01-sty-population
@@ -4983,6 +5507,7 @@
   term:
     en: statistic
     vi: thống kê
+    tr: istatistik
   forms:
     en: [statistics]
   home: S22/01-studies-experiments/01-sty-population
@@ -4991,6 +5516,7 @@
   term:
     en: simple random sample
     vi: mẫu ngẫu nhiên đơn giản
+    tr: basit rastgele örneklem
   forms:
     en: [simple random samples]
   home: S22/01-studies-experiments/02-sty-random
@@ -4999,6 +5525,7 @@
   term:
     en: sampling frame
     vi: khung chọn mẫu
+    tr: örnekleme çerçevesi
   forms:
     en: [sampling frames]
   home: S22/01-studies-experiments/02-sty-random
@@ -5007,52 +5534,64 @@
   term:
     en: stratified sample
     vi: mẫu phân tầng
+    tr: tabakalı örneklem
   forms:
     en: [stratified samples, stratum, strata, proportional allocation]
+    tr: [tabaka, orantılı dağıtım]
   home: S22/01-studies-experiments/02-sty-random
   prerequisites: [simple-random-sample]
 - id: selection-bias
   term:
     en: selection bias
     vi: sai lệch chọn mẫu
+    tr: seçim yanlılığı
   home: S22/01-studies-experiments/03-sty-bias
   prerequisites: [biased-sample, sampling-frame]
 - id: nonresponse-bias
   term:
     en: nonresponse bias
     vi: sai lệch do không trả lời
+    tr: yanıtsızlık yanlılığı
   forms:
     en: [response rate]
+    tr: [yanıt oranı]
   home: S22/01-studies-experiments/03-sty-bias
   prerequisites: [biased-sample]
 - id: observational-study
   term:
     en: observational study
     vi: nghiên cứu quan sát
+    tr: gözlemsel çalışma
   forms:
     en: [observational studies, treatment group, control group]
+    tr: [deney grubu, kontrol grubu]
   home: S22/01-studies-experiments/04-sty-observational
   prerequisites: [population]
 - id: confounding-variable
   term:
     en: confounding variable
     vi: biến gây nhiễu
+    tr: karıştırıcı değişken
   forms:
     en: [confounding variables, confounder, confounding]
+    tr: [karıştırıcı]
   home: S22/01-studies-experiments/04-sty-observational
   prerequisites: [observational-study]
 - id: randomized-controlled-experiment
   term:
     en: randomized controlled experiment
     vi: thí nghiệm có đối chứng ngẫu nhiên hóa
+    tr: rastgele kontrollü deney
   forms:
     en: [randomized controlled experiments, experiment, randomized experiment]
+    tr: [deney, rastgele deney]
   home: S22/01-studies-experiments/05-sty-experiments
   prerequisites: [observational-study, simple-random-sample]
 - id: placebo
   term:
     en: placebo
     vi: giả dược
+    tr: plasebo
   forms:
     en: [placebos]
   home: S22/01-studies-experiments/05-sty-experiments
@@ -5061,15 +5600,18 @@
   term:
     en: double-blind experiment
     vi: thí nghiệm mù đôi
+    tr: çift kör deney
   forms:
     en: [double-blind]
     vi: [mù đôi]
+    tr: [çift kör]
   home: S22/01-studies-experiments/05-sty-experiments
   prerequisites: [randomized-controlled-experiment]
 - id: percentage-point
   term:
     en: percentage point
     vi: điểm phần trăm
+    tr: yüzde puan
   forms:
     en: [percentage points]
   home: S22/01-studies-experiments/03-sty-bias
@@ -5080,6 +5622,7 @@
   term:
     en: distribution
     vi: phân phối
+    tr: dağılım
   forms:
     en: [distributions]
   home: S22/02-distributions/01-dst-variables
@@ -5088,30 +5631,35 @@
   term:
     en: density scale
     vi: thang mật độ
+    tr: yoğunluk ölçeği
   home: S22/02-distributions/02-dst-density
   prerequisites: [histogram, relative-frequency]
 - id: unimodal-distribution
   term:
     en: unimodal
     vi: một đỉnh
+    tr: tek tepeli
   home: S22/02-distributions/03-dst-shape
   prerequisites: [data-distribution]
 - id: bimodal-distribution
   term:
     en: bimodal
     vi: hai đỉnh
+    tr: iki tepeli
   home: S22/02-distributions/03-dst-shape
   prerequisites: [data-distribution]
 - id: list-mean
   term:
     en: mean of a list
     vi: trung bình cộng của dãy số liệu
+    tr: liste ortalaması
   home: S22/02-distributions/04-dst-mean
   prerequisites: [mean, sigma-notation]
 - id: deviation-from-mean
   term:
     en: deviation
     vi: độ lệch
+    tr: sapma
   forms:
     en: [deviations]
   home: S22/02-distributions/04-dst-mean
@@ -5120,6 +5668,7 @@
   term:
     en: weighted mean
     vi: trung bình có trọng số
+    tr: ağırlıklı ortalama
   forms:
     en: [weighted means]
   home: S22/02-distributions/04-dst-mean
@@ -5128,6 +5677,7 @@
   term:
     en: resistant
     vi: bền vững
+    tr: dirençli
   home: S22/02-distributions/05-dst-centre
   prerequisites: [list-mean, data-median]
 
@@ -5136,24 +5686,28 @@
   term:
     en: root-mean-square
     vi: căn bậc hai của trung bình bình phương
+    tr: karesel ortalama
   home: S22/03-standard-deviation/01-sdv-rms
   prerequisites: [list-mean]
 - id: list-variance
   term:
     en: variance of a list
     vi: phương sai của dãy số liệu
+    tr: liste varyansı
   home: S22/03-standard-deviation/02-sdv-sd
   prerequisites: [root-mean-square, deviation-from-mean]
 - id: list-standard-deviation
   term:
     en: standard deviation of a list
     vi: độ lệch chuẩn của dãy số liệu
+    tr: liste standart sapması
   home: S22/03-standard-deviation/02-sdv-sd
   prerequisites: [list-variance]
 - id: sample-standard-deviation
   term:
     en: sample standard deviation
     vi: độ lệch chuẩn mẫu
+    tr: örneklem standart sapması
   forms:
     en: [sample standard deviations]
   home: S22/03-standard-deviation/05-sdv-sample
@@ -5164,6 +5718,7 @@
   term:
     en: density curve
     vi: đường cong mật độ
+    tr: yoğunluk eğrisi
   forms:
     en: [density curves]
   home: S22/04-normal-curve/01-nor-density
@@ -5172,12 +5727,14 @@
   term:
     en: median of a density curve
     vi: trung vị của đường cong mật độ
+    tr: yoğunluk eğrisinin medyanı
   home: S22/04-normal-curve/01-nor-density
   prerequisites: [density-curve, data-median]
 - id: standard-normal-curve
   term:
     en: standard normal curve
     vi: đường cong chuẩn tắc
+    tr: standart normal eğri
   home: S22/04-normal-curve/02-nor-standard
   prerequisites: [density-curve, natural-exponential]
   mathlib: ProbabilityTheory.gaussianPDFReal
@@ -5185,12 +5742,14 @@
   term:
     en: standard normal table
     vi: bảng phân phối chuẩn tắc
+    tr: standart normal tablo
   home: S22/04-normal-curve/03-nor-areas
   prerequisites: [standard-normal-curve]
 - id: normal-curve
   term:
     en: normal curve
     vi: đường cong chuẩn
+    tr: normal eğri
   forms:
     en: [normal curves]
   home: S22/04-normal-curve/04-nor-any
@@ -5200,12 +5759,14 @@
   term:
     en: 68-95-99.7 rule
     vi: quy tắc 68-95-99,7
+    tr: 68-95-99.7 kuralı
   home: S22/04-normal-curve/04-nor-any
   prerequisites: [normal-curve]
 - id: continuity-correction-school
   term:
     en: continuity correction
     vi: hiệu chỉnh liên tục
+    tr: süreklilik düzeltmesi
   home: S22/04-normal-curve/05-nor-data
   prerequisites: [normal-curve, binomial-distribution-school]
 
@@ -5214,14 +5775,17 @@
   term:
     en: z-score
     vi: điểm z
+    tr: z puanı
   forms:
     en: [z-scores, standard score, standard scores]
+    tr: [standart puan]
   home: S22/05-z-scores/01-zsc-scores
   prerequisites: [mean, normal-curve]
 - id: percentile-rank
   term:
     en: percentile rank
     vi: hạng bách phân vị
+    tr: yüzdelik sıra
   forms:
     en: [percentile ranks]
   home: S22/05-z-scores/04-zsc-percentiles
@@ -5230,6 +5794,7 @@
   term:
     en: percentile
     vi: bách phân vị
+    tr: yüzdelik
   forms:
     en: [percentiles]
   home: S22/05-z-scores/04-zsc-percentiles
@@ -5238,6 +5803,7 @@
   term:
     en: percentile of a normal curve
     vi: bách phân vị của đường cong chuẩn
+    tr: normal eğrinin yüzdeliği
   forms:
     en: [percentiles of a normal curve]
   home: S22/05-z-scores/04-zsc-percentiles
@@ -5246,8 +5812,10 @@
   term:
     en: normal percentile plot
     vi: biểu đồ bách phân vị chuẩn
+    tr: normal yüzdelik grafiği
   forms:
     en: [normal percentile plots, normal quantile plot]
+    tr: [normal kantil grafiği]
   home: S22/05-z-scores/05-zsc-checking
   prerequisites: [normal-percentile, scatter-plot]
 
@@ -5256,6 +5824,7 @@
   term:
     en: positive association
     vi: liên hệ thuận
+    tr: pozitif ilişki
   forms:
     en: [positive associations, positively associated]
   home: S22/06-correlation/01-crr-association
@@ -5264,6 +5833,7 @@
   term:
     en: negative association
     vi: liên hệ nghịch
+    tr: negatif ilişki
   forms:
     en: [negative associations, negatively associated]
   home: S22/06-correlation/01-crr-association
@@ -5272,6 +5842,7 @@
   term:
     en: correlation coefficient
     vi: hệ số tương quan
+    tr: korelasyon katsayısı
   forms:
     en: [correlation coefficients, correlation of a list of pairs]
   home: S22/06-correlation/02-crr-coefficient
@@ -5280,6 +5851,7 @@
   term:
     en: influential point
     vi: điểm có ảnh hưởng
+    tr: etkili nokta
   forms:
     en: [influential points]
   home: S22/06-correlation/04-crr-limits
@@ -5288,6 +5860,7 @@
   term:
     en: ecological correlation
     vi: tương quan sinh thái
+    tr: ekolojik korelasyon
   forms:
     en: [ecological correlations]
   home: S22/06-correlation/04-crr-limits
@@ -5298,6 +5871,7 @@
   term:
     en: residual
     vi: phần dư
+    tr: artık
   forms:
     en: [residuals]
   home: S22/07-least-squares-line/01-lsl-residuals
@@ -5306,6 +5880,7 @@
   term:
     en: residual sum of squares
     vi: tổng bình phương phần dư
+    tr: artık kareler toplamı
   forms:
     en: [residual sums of squares]
   home: S22/07-least-squares-line/01-lsl-residuals
@@ -5314,6 +5889,7 @@
   term:
     en: least-squares line
     vi: đường thẳng bình phương tối thiểu
+    tr: en küçük kareler doğrusu
   forms:
     en: [least-squares lines]
   home: S22/07-least-squares-line/02-lsl-line
@@ -5322,14 +5898,17 @@
   term:
     en: regression effect
     vi: hiệu ứng hồi quy
+    tr: regresyon etkisi
   forms:
     en: [regression to the mean]
+    tr: [ortalamaya dönüş]
   home: S22/07-least-squares-line/03-lsl-regression
   prerequisites: [least-squares-line, z-score]
 - id: coefficient-of-determination
   term:
     en: coefficient of determination
     vi: hệ số xác định
+    tr: belirlilik katsayısı
   forms:
     en: [coefficients of determination]
   home: S22/07-least-squares-line/04-lsl-fit
@@ -5338,6 +5917,7 @@
   term:
     en: residual plot
     vi: biểu đồ phần dư
+    tr: artık grafiği
   forms:
     en: [residual plots]
   home: S22/07-least-squares-line/04-lsl-fit
@@ -5346,6 +5926,7 @@
   term:
     en: extrapolation
     vi: ngoại suy
+    tr: ekstrapolasyon
   forms:
     en: [extrapolations, extrapolate]
   home: S22/07-least-squares-line/05-lsl-predict
@@ -5356,6 +5937,7 @@
   term:
     en: sample proportion
     vi: tỉ lệ mẫu
+    tr: örneklem oranı
   forms:
     en: [sample proportions]
   home: S22/08-sampling-distributions/01-sdi-parameter
@@ -5364,6 +5946,7 @@
   term:
     en: sampling distribution
     vi: phân phối mẫu
+    tr: örnekleme dağılımı
   forms:
     en: [sampling distributions]
   home: S22/08-sampling-distributions/02-sdi-simulation
@@ -5372,14 +5955,17 @@
   term:
     en: independent random variables
     vi: các biến ngẫu nhiên độc lập
+    tr: bağımsız rastgele değişkenler
   forms:
     en: [independent random variable]
+    tr: [bağımsız rastgele değişken]
   home: S22/08-sampling-distributions/03-sdi-proportion
   prerequisites: [random-variable-school, independent-events-school]
 - id: standard-error-school
   term:
     en: standard error
     vi: sai số chuẩn
+    tr: standart hata
   forms:
     en: [standard errors]
   home: S22/08-sampling-distributions/03-sdi-proportion
@@ -5388,6 +5974,7 @@
   term:
     en: central limit theorem
     vi: định lý giới hạn trung tâm
+    tr: merkezî limit teoremi
   home: S22/08-sampling-distributions/05-sdi-clt
   prerequisites: [standard-error-school, sampling-distribution-school]
 
@@ -5396,6 +5983,7 @@
   term:
     en: margin of error
     vi: biên sai số
+    tr: hata payı
   forms:
     en: [margins of error]
   home: S22/09-confidence-intervals/01-cfi-estimate
@@ -5404,14 +5992,17 @@
   term:
     en: unbiased estimate
     vi: ước lượng không chệch
+    tr: yansız tahmin
   forms:
     en: [unbiased estimates, unbiased]
+    tr: [yansız]
   home: S22/09-confidence-intervals/01-cfi-estimate
   prerequisites: [sample-statistic, expected-value]
 - id: confidence-interval-school
   term:
     en: confidence interval
     vi: khoảng tin cậy
+    tr: güven aralığı
   forms:
     en: [confidence intervals]
   home: S22/09-confidence-intervals/02-cfi-proportion
@@ -5420,6 +6011,7 @@
   term:
     en: confidence level
     vi: độ tin cậy
+    tr: güven düzeyi
   forms:
     en: [confidence levels]
   home: S22/09-confidence-intervals/02-cfi-proportion
@@ -5428,6 +6020,7 @@
   term:
     en: critical value
     vi: giá trị tới hạn
+    tr: kritik değer
   forms:
     en: [critical values]
   home: S22/09-confidence-intervals/03-cfi-meaning
@@ -5436,12 +6029,14 @@
   term:
     en: t distribution
     vi: phân phối t
+    tr: t dağılımı
   home: S22/09-confidence-intervals/05-cfi-mean
   prerequisites: [normal-curve, confidence-interval-school]
 - id: degrees-of-freedom-school
   term:
     en: degrees of freedom
     vi: bậc tự do
+    tr: serbestlik derecesi
   home: S22/09-confidence-intervals/05-cfi-mean
   prerequisites: [t-distribution-school]
 
@@ -5450,6 +6045,7 @@
   term:
     en: null hypothesis
     vi: giả thuyết không
+    tr: sıfır hipotezi
   forms:
     en: [null hypotheses]
   home: S22/10-significance-tests/01-tst-hypotheses
@@ -5458,6 +6054,7 @@
   term:
     en: alternative hypothesis
     vi: giả thuyết đối
+    tr: alternatif hipotez
   forms:
     en: [alternative hypotheses]
   home: S22/10-significance-tests/01-tst-hypotheses
@@ -5466,6 +6063,7 @@
   term:
     en: test statistic
     vi: thống kê kiểm định
+    tr: test istatistiği
   forms:
     en: [test statistics]
   home: S22/10-significance-tests/01-tst-hypotheses
@@ -5474,6 +6072,7 @@
   term:
     en: p-value
     vi: giá trị p
+    tr: p-değeri
   forms:
     en: [p-values]
   home: S22/10-significance-tests/02-tst-pvalue
@@ -5482,6 +6081,7 @@
   term:
     en: significance level
     vi: mức ý nghĩa
+    tr: anlamlılık düzeyi
   forms:
     en: [significance levels]
   home: S22/10-significance-tests/02-tst-pvalue
@@ -5490,12 +6090,14 @@
   term:
     en: statistically significant
     vi: có ý nghĩa thống kê
+    tr: istatistiksel olarak anlamlı
   home: S22/10-significance-tests/02-tst-pvalue
   prerequisites: [p-value-school, significance-level-school]
 - id: one-sided-test
   term:
     en: one-sided test
     vi: kiểm định một phía
+    tr: tek yönlü test
   forms:
     en: [one-sided tests]
   home: S22/10-significance-tests/03-tst-proportion
@@ -5504,6 +6106,7 @@
   term:
     en: two-sided test
     vi: kiểm định hai phía
+    tr: iki yönlü test
   forms:
     en: [two-sided tests]
   home: S22/10-significance-tests/03-tst-proportion
@@ -5512,6 +6115,7 @@
   term:
     en: Type I error
     vi: sai lầm loại I
+    tr: I. tip hata
   forms:
     en: [Type I errors]
   home: S22/10-significance-tests/05-tst-errors
@@ -5520,6 +6124,7 @@
   term:
     en: Type II error
     vi: sai lầm loại II
+    tr: II. tip hata
   forms:
     en: [Type II errors]
   home: S22/10-significance-tests/05-tst-errors
@@ -5528,6 +6133,7 @@
   term:
     en: power of a test
     vi: lực của kiểm định
+    tr: testin gücü
   home: S22/10-significance-tests/05-tst-errors
   prerequisites: [type-ii-error]
 
@@ -5536,6 +6142,7 @@
   term:
     en: truncated axis
     vi: trục bị cắt
+    tr: kesik eksen
   forms:
     en: [truncated axes]
   home: S22/11-mistakes/01-mis-graphs
@@ -5544,6 +6151,7 @@
   term:
     en: pictogram
     vi: biểu đồ tranh
+    tr: şekil grafiği
   forms:
     en: [pictograms]
   home: S22/11-mistakes/01-mis-graphs
@@ -5552,18 +6160,21 @@
   term:
     en: Simpson's paradox
     vi: nghịch lý Simpson
+    tr: Simpson paradoksu
   home: S22/11-mistakes/02-mis-simpson
   prerequisites: [weighted-mean, confounding-variable]
 - id: post-hoc-fallacy
   term:
     en: post hoc fallacy
     vi: ngụy biện post hoc
+    tr: post hoc yanılgısı
   home: S22/11-mistakes/03-mis-cause
   prerequisites: [observational-study]
 - id: bonferroni-correction
   term:
     en: Bonferroni correction
     vi: hiệu chỉnh Bonferroni
+    tr: Bonferroni düzeltmesi
   home: S22/11-mistakes/04-mis-pvalue
   prerequisites: [significance-level-school, type-i-error]
 
@@ -5573,6 +6184,7 @@
   term:
     en: directed segment
     vi: đoạn thẳng có hướng
+    tr: yönlü doğru parçası
   forms:
     en: [directed segments]
   home: S23/01-arrows-that-add/01-moves-and-arrows
@@ -5581,26 +6193,31 @@
   term:
     en: triangle rule
     vi: quy tắc ba điểm
+    tr: üçgen kuralı
   home: S23/01-arrows-that-add/02-adding-arrows
   prerequisites: [directed-segment]
 - id: parallelogram-rule
   term:
     en: parallelogram rule
     vi: quy tắc hình bình hành
+    tr: paralelkenar kuralı
   home: S23/01-arrows-that-add/02-adding-arrows
   prerequisites: [triangle-rule]
 - id: opposite-vector
   term:
     en: opposite vector
     vi: vectơ đối
+    tr: ters vektör
   forms:
     en: [opposite]
+    tr: [ters]
   home: S23/01-arrows-that-add/02-adding-arrows
   prerequisites: []
 - id: scalar
   term:
     en: scalar
     vi: số vô hướng
+    tr: skaler
   forms:
     en: [scalars]
   home: S23/01-arrows-that-add/03-stretching-arrows
@@ -5609,15 +6226,18 @@
   term:
     en: parallel
     vi: cùng phương
+    tr: paralel
   forms:
     en: [parallel vectors]
     vi: [hai vectơ cùng phương]
+    tr: [paralel vektörler]
   home: S23/01-arrows-that-add/03-stretching-arrows
   prerequisites: [scalar]
 - id: component
   term:
     en: component
     vi: thành phần
+    tr: bileşen
   forms:
     en: [components]
   home: S23/02-coordinates/01-components
@@ -5626,6 +6246,7 @@
   term:
     en: position vector
     vi: vectơ vị trí
+    tr: yer vektörü
   forms:
     en: [position vectors]
   home: S23/02-coordinates/02-position-vectors
@@ -5634,6 +6255,7 @@
   term:
     en: projection
     vi: hình chiếu
+    tr: izdüşüm
   forms:
     en: [projections]
   home: S23/03-dot-product/04-projection
@@ -5642,6 +6264,7 @@
   term:
     en: direction vector
     vi: vectơ chỉ phương
+    tr: doğrultu vektörü
   forms:
     en: [direction vectors]
   home: S23/04-lines/01-vector-equation
@@ -5650,31 +6273,38 @@
   term:
     en: parametric equations
     vi: phương trình tham số
+    tr: parametrik denklemler
   forms:
     en: [parametric equation]
+    tr: [parametrik denklem]
   home: S23/04-lines/01-vector-equation
   prerequisites: []
 - id: right-handed-system
   term:
     en: right-handed system
     vi: hệ tọa độ thuận
+    tr: sağ el sistemi
   forms:
     en: [right-handed]
+    tr: [sağ elli]
   home: S23/05-space/01-three-axes
   prerequisites: []
 - id: skew-lines
   term:
     en: skew lines
     vi: đường thẳng chéo nhau
+    tr: aykırı doğrular
   forms:
     en: [skew]
     vi: [chéo nhau, hai đường thẳng chéo nhau]
+    tr: [aykırı]
   home: S23/05-space/03-lines-in-space
   prerequisites: []
 - id: imaginary-unit
   term:
     en: imaginary unit
     vi: đơn vị ảo
+    tr: sanal birim
   home: S23/06-square-minus-one/02-complex-numbers
   prerequisites: []
   mathlib: Complex.I
@@ -5682,6 +6312,7 @@
   term:
     en: complex number
     vi: số phức
+    tr: karmaşık sayı
   forms:
     en: [complex numbers]
   home: S23/06-square-minus-one/02-complex-numbers
@@ -5691,6 +6322,7 @@
   term:
     en: real part
     vi: phần thực
+    tr: gerçek kısım
   home: S23/06-square-minus-one/02-complex-numbers
   prerequisites: [complex-number]
   mathlib: Complex.re
@@ -5698,6 +6330,7 @@
   term:
     en: imaginary part
     vi: phần ảo
+    tr: sanal kısım
   home: S23/06-square-minus-one/02-complex-numbers
   prerequisites: [complex-number]
   mathlib: Complex.im
@@ -5705,6 +6338,7 @@
   term:
     en: purely imaginary
     vi: thuần ảo
+    tr: saf sanal
   forms:
     vi: [số thuần ảo]
   home: S23/06-square-minus-one/02-complex-numbers
@@ -5713,9 +6347,11 @@
   term:
     en: conjugate
     vi: số phức liên hợp
+    tr: eşlenik
   forms:
     en: [conjugates, complex conjugate]
     vi: [liên hợp, số liên hợp]
+    tr: [karmaşık eşlenik]
   home: S23/06-square-minus-one/04-conjugate
   prerequisites: [complex-number]
   mathlib: starRingEnd
@@ -5723,24 +6359,28 @@
   term:
     en: complex plane
     vi: mặt phẳng phức
+    tr: karmaşık düzlem
   home: S23/07-complex-plane/01-numbers-as-points
   prerequisites: [complex-number]
 - id: real-axis
   term:
     en: real axis
     vi: trục thực
+    tr: gerçek eksen
   home: S23/07-complex-plane/01-numbers-as-points
   prerequisites: [complex-plane]
 - id: imaginary-axis
   term:
     en: imaginary axis
     vi: trục ảo
+    tr: sanal eksen
   home: S23/07-complex-plane/01-numbers-as-points
   prerequisites: [complex-plane]
 - id: modulus
   term:
     en: modulus
     vi: môđun
+    tr: modül
   forms:
     en: [moduli]
   home: S23/07-complex-plane/02-modulus
@@ -5749,6 +6389,7 @@
   term:
     en: argument
     vi: acgumen
+    tr: argüman
   forms:
     en: [arguments]
   home: S23/08-polar-form/01-argument
@@ -5757,6 +6398,7 @@
   term:
     en: principal argument
     vi: acgumen chính
+    tr: esas argüman
   home: S23/08-polar-form/01-argument
   prerequisites: [argument]
   mathlib: Complex.arg
@@ -5764,12 +6406,14 @@
   term:
     en: polar form
     vi: dạng lượng giác
+    tr: kutupsal biçim
   home: S23/08-polar-form/02-the-polar-form
   prerequisites: [argument, modulus]
 - id: de-moivre-formula
   term:
     en: "De Moivre's formula"
     vi: công thức De Moivre
+    tr: De Moivre formülü
   home: S23/09-de-moivre/01-powers
   prerequisites: [polar-form]
   mathlib: Complex.cos_add_sin_mul_I_pow
@@ -5777,6 +6421,7 @@
   term:
     en: exponential form
     vi: dạng mũ
+    tr: üstel biçim
   home: S23/09-de-moivre/04-exponential-form
   prerequisites: [polar-form]
   mathlib: Complex.exp
@@ -5784,9 +6429,11 @@
   term:
     en: root of unity
     vi: căn của đơn vị
+    tr: birim kök
   forms:
     en: [roots of unity, n-th root of unity, n-th roots of unity]
     vi: [căn bậc n của đơn vị]
+    tr: [n. dereceden birim kök]
   home: S23/10-roots-of-unity/01-unity-equation
   prerequisites: [de-moivre-formula]
   mathlib: rootsOfUnity
@@ -5794,6 +6441,7 @@
   term:
     en: n-th root
     vi: căn bậc n
+    tr: n. dereceden kök
   forms:
     en: [n-th roots]
   home: S23/10-roots-of-unity/02-nth-roots
@@ -5802,9 +6450,11 @@
   term:
     en: primitive n-th root of unity
     vi: căn nguyên thủy bậc n của đơn vị
+    tr: ilkel n. dereceden birim kök
   forms:
     en: [primitive, primitive root of unity, primitive roots of unity]
     vi: [nguyên thủy, căn nguyên thủy của đơn vị]
+    tr: [ilkel, ilkel birim kök]
   home: S23/10-roots-of-unity/03-sums-and-products
   prerequisites: [root-of-unity]
   mathlib: IsPrimitiveRoot
@@ -5812,6 +6462,7 @@
   term:
     en: fundamental theorem of algebra
     vi: định lý cơ bản của đại số
+    tr: cebirin temel teoremi
   home: S23/11-every-polynomial/02-fundamental-theorem
   prerequisites: [complex-number]
   mathlib: Complex.exists_root
@@ -5822,6 +6473,7 @@
   term:
     en: undefined term
     vi: khái niệm không định nghĩa
+    tr: tanımsız terim
   forms:
     en: [undefined terms]
   home: S16/01-what-is-a-proof/02-prf-terms
@@ -5830,6 +6482,7 @@
   term:
     en: collinear
     vi: thẳng hàng
+    tr: doğrusal
   forms:
     en: [collinear points]
   home: S16/01-what-is-a-proof/02-prf-terms
@@ -5838,30 +6491,37 @@
   term:
     en: between
     vi: nằm giữa
+    tr: arasında
   forms:
     en: [betweenness]
+    tr: [arada olma]
   home: S16/01-what-is-a-proof/03-prf-ruler
   prerequisites: [collinear, point]
 - id: opposite-rays
   term:
     en: opposite rays
     vi: hai tia đối nhau
+    tr: zıt ışınlar
   forms:
     en: [opposite ray]
+    tr: [zıt ışın]
   home: S16/01-what-is-a-proof/03-prf-ruler
   prerequisites: [ray, betweenness]
 - id: linear-pair
   term:
     en: linear pair
     vi: hai góc kề bù
+    tr: komşu bütünler açılar
   forms:
     en: [linear pairs]
+    tr: [komşu bütünler açı]
   home: S16/01-what-is-a-proof/04-prf-angles
   prerequisites: [angle, opposite-rays]
 - id: two-column-proof
   term:
     en: two-column proof
     vi: chứng minh hai cột
+    tr: iki sütunlu ispat
   forms:
     en: [two-column proofs]
   home: S16/01-what-is-a-proof/05-prf-first-theorems
@@ -5872,6 +6532,7 @@
   term:
     en: included angle
     vi: góc xen giữa
+    tr: aradaki açı
   forms:
     en: [included angles]
   home: S16/02-congruent-triangles/02-cgr-sas
@@ -5880,14 +6541,17 @@
   term:
     en: base angle
     vi: góc ở đáy
+    tr: taban açısı
   forms:
     en: [base angles]
+    tr: [taban açıları]
   home: S16/02-congruent-triangles/03-cgr-base-angles
   prerequisites: [isosceles-triangle]
 - id: included-side
   term:
     en: included side
     vi: cạnh xen giữa
+    tr: aradaki kenar
   forms:
     en: [included sides]
   home: S16/02-congruent-triangles/04-cgr-asa
@@ -5898,6 +6562,7 @@
   term:
     en: remote interior angle
     vi: góc trong không kề
+    tr: komşu olmayan iç açı
   forms:
     en: [remote interior angles]
   home: S16/03-parallels-and-angle-sum/01-pll-exterior
@@ -5906,12 +6571,14 @@
   term:
     en: parallel postulate
     vi: tiên đề song song
+    tr: paralellik aksiyomu
   home: S16/03-parallels-and-angle-sum/03-pll-postulate
   prerequisites: [parallel, axiom]
 - id: convex-polygon
   term:
     en: convex polygon
     vi: đa giác lồi
+    tr: dışbükey çokgen
   forms:
     en: [convex polygons]
   home: S16/03-parallels-and-angle-sum/05-pll-polygons
@@ -5922,14 +6589,17 @@
   term:
     en: foot of the perpendicular
     vi: chân đường vuông góc
+    tr: dikme ayağı
   forms:
     en: [feet of the perpendiculars, foot of a perpendicular]
+    tr: [dikme ayakları]
   home: S16/04-isosceles-and-bisectors/04-iso-shortest
   prerequisites: [perpendicular, point, line]
 - id: distance-to-line
   term:
     en: distance to a line
     vi: khoảng cách từ một điểm đến một đường thẳng
+    tr: doğruya uzaklık
   forms:
     en: [distances to a line]
   home: S16/04-isosceles-and-bisectors/04-iso-shortest
@@ -5938,6 +6608,7 @@
   term:
     en: locus
     vi: quỹ tích
+    tr: geometrik yer
   forms:
     en: [loci]
   home: S16/04-isosceles-and-bisectors/05-iso-perp-bisector
@@ -5948,6 +6619,7 @@
   term:
     en: isosceles trapezoid
     vi: hình thang cân
+    tr: ikizkenar yamuk
   forms:
     en: [isosceles trapezoids]
   home: S16/05-parallelograms/03-pgm-special
@@ -5956,6 +6628,7 @@
   term:
     en: midsegment
     vi: đường trung bình
+    tr: orta taban
   forms:
     en: [midsegments]
   home: S16/05-parallelograms/04-pgm-midpoint
@@ -5966,6 +6639,7 @@
   term:
     en: similarity ratio
     vi: tỉ số đồng dạng
+    tr: benzerlik oranı
   forms:
     en: [similarity ratios, ratio of similarity]
   home: S16/06-similar-triangles/03-smr-similar
@@ -5978,6 +6652,7 @@
   term:
     en: chord
     vi: dây cung
+    tr: kiriş
   forms:
     en: [chords]
   home: S16/08-circle-theorems/01-cir-chords
@@ -5986,6 +6661,7 @@
   term:
     en: central angle
     vi: góc ở tâm
+    tr: merkez açı
   forms:
     en: [central angles]
   home: S16/08-circle-theorems/01-cir-chords
@@ -5994,6 +6670,7 @@
   term:
     en: secant
     vi: cát tuyến
+    tr: kesen
   forms:
     en: [secants]
   home: S16/08-circle-theorems/02-cir-tangents
@@ -6002,6 +6679,7 @@
   term:
     en: tangent to a circle
     vi: tiếp tuyến của đường tròn
+    tr: çembere teğet
   forms:
     en: [tangents to a circle]
   home: S16/08-circle-theorems/02-cir-tangents
@@ -6010,6 +6688,7 @@
   term:
     en: arc
     vi: cung
+    tr: yay
   forms:
     en: [arcs]
   home: S16/08-circle-theorems/03-cir-inscribed
@@ -6018,6 +6697,7 @@
   term:
     en: inscribed angle
     vi: góc nội tiếp
+    tr: çevre açı
   forms:
     en: [inscribed angles]
   home: S16/08-circle-theorems/03-cir-inscribed
@@ -6026,6 +6706,7 @@
   term:
     en: cyclic quadrilateral
     vi: tứ giác nội tiếp
+    tr: kirişler dörtgeni
   forms:
     en: [cyclic quadrilaterals]
   home: S16/08-circle-theorems/04-cir-cyclic
@@ -6034,6 +6715,7 @@
   term:
     en: power of a point
     vi: phương tích của một điểm
+    tr: noktanın kuvveti
   home: S16/08-circle-theorems/05-cir-power
   prerequisites: [circle, radius]
 
@@ -6042,6 +6724,7 @@
   term:
     en: concurrent
     vi: đồng quy
+    tr: noktadaş
   forms:
     en: [concurrent lines]
   home: S16/09-centres-of-a-triangle/01-ctr-concurrent
@@ -6050,6 +6733,7 @@
   term:
     en: circumcentre
     vi: tâm đường tròn ngoại tiếp
+    tr: çevrel çemberin merkezi
   forms:
     en: [circumcentres, circumcenter]
   home: S16/09-centres-of-a-triangle/02-ctr-circumcentre
@@ -6058,6 +6742,7 @@
   term:
     en: circumcircle
     vi: đường tròn ngoại tiếp
+    tr: çevrel çember
   forms:
     en: [circumcircles, circumscribed circle]
   home: S16/09-centres-of-a-triangle/02-ctr-circumcentre
@@ -6066,6 +6751,7 @@
   term:
     en: incentre
     vi: tâm đường tròn nội tiếp
+    tr: iç teğet çemberin merkezi
   forms:
     en: [incentres, incenter]
   home: S16/09-centres-of-a-triangle/03-ctr-incentre
@@ -6074,6 +6760,7 @@
   term:
     en: incircle
     vi: đường tròn nội tiếp
+    tr: iç teğet çember
   forms:
     en: [incircles, inscribed circle]
   home: S16/09-centres-of-a-triangle/03-ctr-incentre
@@ -6082,6 +6769,7 @@
   term:
     en: median of a triangle
     vi: đường trung tuyến
+    tr: kenarortay
   forms:
     en: [medians of a triangle]
   home: S16/09-centres-of-a-triangle/04-ctr-centroid
@@ -6090,6 +6778,7 @@
   term:
     en: altitude of a triangle
     vi: đường cao
+    tr: yükseklik
   forms:
     en: [altitude, altitudes, altitudes of a triangle]
   home: S16/09-centres-of-a-triangle/05-ctr-orthocentre
@@ -6098,6 +6787,7 @@
   term:
     en: orthocentre
     vi: trực tâm
+    tr: diklik merkezi
   forms:
     en: [orthocentres, orthocenter]
   home: S16/09-centres-of-a-triangle/05-ctr-orthocentre
@@ -6106,6 +6796,7 @@
   term:
     en: Euler line
     vi: đường thẳng Euler
+    tr: Euler doğrusu
   forms:
     en: [Euler lines]
   home: S16/09-centres-of-a-triangle/06-ctr-euler-line
@@ -6114,6 +6805,7 @@
   term:
     en: nine-point circle
     vi: đường tròn chín điểm
+    tr: dokuz nokta çemberi
   forms:
     en: [nine-point circles]
   home: S16/09-centres-of-a-triangle/06-ctr-euler-line
@@ -6124,6 +6816,7 @@
   term:
     en: polygonal region
     vi: miền đa giác
+    tr: çokgensel bölge
   forms:
     en: [polygonal regions]
   home: S16/10-area-of-polygons/01-ara-axioms
@@ -6133,6 +6826,7 @@
   term:
     en: equidecomposable
     vi: tương đương cắt ghép
+    tr: eş parçalanabilir
   forms:
     en: [equidecomposable regions]
   home: S16/10-area-of-polygons/06-ara-bolyai
@@ -6143,6 +6837,7 @@
   term:
     en: constructible length
     vi: độ dài dựng được
+    tr: çizilebilir uzunluk
   forms:
     en: [constructible lengths]
   home: S16/11-constructions/04-cns-lengths
@@ -6151,6 +6846,7 @@
   term:
     en: fourth proportional
     vi: đoạn tỉ lệ thứ tư
+    tr: dördüncü orantılı
   forms:
     en: [fourth proportionals]
   home: S16/11-constructions/04-cns-lengths
@@ -6161,6 +6857,7 @@
   term:
     en: section formula
     vi: công thức chia đoạn thẳng
+    tr: bölen nokta formülü
   forms:
     en: [section formulas]
   home: S16/12-coordinate-proofs/01-cop-axes
@@ -6169,6 +6866,7 @@
   term:
     en: coordinate proof
     vi: chứng minh bằng tọa độ
+    tr: analitik ispat
   forms:
     en: [coordinate proofs]
   home: S16/12-coordinate-proofs/03-cop-choosing
@@ -6177,6 +6875,7 @@
   term:
     en: equation of a circle
     vi: phương trình đường tròn
+    tr: çemberin denklemi
   forms:
     en: [equations of a circle, equation of the circle]
   home: S16/12-coordinate-proofs/05-cop-circles
@@ -6187,6 +6886,7 @@
   term:
     en: function
     vi: hàm số
+    tr: fonksiyon
   forms:
     en: [functions]
   home: S17/01-function-machine/01-dom-machine
@@ -6196,6 +6896,7 @@
   term:
     en: domain
     vi: tập xác định
+    tr: tanım kümesi
   forms:
     en: [domains]
   home: S17/01-function-machine/01-dom-machine
@@ -6204,6 +6905,7 @@
   term:
     en: codomain
     vi: tập đích
+    tr: değer kümesi
   forms:
     en: [codomains]
   home: S17/01-function-machine/01-dom-machine
@@ -6212,6 +6914,7 @@
   term:
     en: range
     vi: tập giá trị
+    tr: görüntü kümesi
   forms:
     en: [ranges]
   home: S17/01-function-machine/01-dom-machine
@@ -6221,6 +6924,7 @@
   term:
     en: value of a function
     vi: giá trị của hàm số
+    tr: fonksiyonun değeri
   forms:
     en: [value of f, values of a function]
   home: S17/01-function-machine/02-dom-notation
@@ -6229,6 +6933,7 @@
   term:
     en: graph of a function
     vi: đồ thị của hàm số
+    tr: fonksiyonun grafiği
   forms:
     en: [graphs of functions]
   home: S17/01-function-machine/03-dom-graph
@@ -6237,12 +6942,14 @@
   term:
     en: vertical line test
     vi: phép thử đường thẳng đứng
+    tr: düşey doğru testi
   home: S17/01-function-machine/03-dom-graph
   prerequisites: [function-graph]
 - id: interval-of-numbers
   term:
     en: interval
     vi: khoảng
+    tr: aralık
   forms:
     en: [intervals]
   home: S17/01-function-machine/04-dom-domain
@@ -6251,6 +6958,7 @@
   term:
     en: natural domain
     vi: tập xác định tự nhiên
+    tr: en geniş tanım kümesi
   forms:
     en: [natural domains]
   home: S17/01-function-machine/04-dom-domain
@@ -6259,6 +6967,7 @@
   term:
     en: vertical shift
     vi: phép tịnh tiến theo phương thẳng đứng
+    tr: düşey öteleme
   forms:
     en: [vertical shifts]
   home: S17/02-moving-graphs/01-tr-up-down
@@ -6267,6 +6976,7 @@
   term:
     en: horizontal shift
     vi: phép tịnh tiến theo phương ngang
+    tr: yatay öteleme
   forms:
     en: [horizontal shifts]
   home: S17/02-moving-graphs/02-tr-left-right
@@ -6275,6 +6985,7 @@
   term:
     en: vertical stretch
     vi: phép co giãn theo phương thẳng đứng
+    tr: düşey uzatma
   forms:
     en: [vertical stretches]
   home: S17/02-moving-graphs/03-tr-stretch
@@ -6283,6 +6994,7 @@
   term:
     en: horizontal stretch
     vi: phép co giãn theo phương ngang
+    tr: yatay uzatma
   forms:
     en: [horizontal stretches]
   home: S17/02-moving-graphs/03-tr-stretch
@@ -6291,18 +7003,21 @@
   term:
     en: reflection in the x-axis
     vi: phép đối xứng qua trục hoành
+    tr: x eksenine göre yansıma
   home: S17/02-moving-graphs/04-tr-reflect
   prerequisites: [function-graph]
 - id: reflection-y-axis
   term:
     en: reflection in the y-axis
     vi: phép đối xứng qua trục tung
+    tr: y eksenine göre yansıma
   home: S17/02-moving-graphs/04-tr-reflect
   prerequisites: [function-graph]
 - id: even-function
   term:
     en: even function
     vi: hàm số chẵn
+    tr: çift fonksiyon
   forms:
     en: [even functions]
   home: S17/03-symmetry/01-eo-even
@@ -6312,6 +7027,7 @@
   term:
     en: odd function
     vi: hàm số lẻ
+    tr: tek fonksiyon
   forms:
     en: [odd functions]
   home: S17/03-symmetry/02-eo-odd
@@ -6321,18 +7037,21 @@
   term:
     en: even part
     vi: phần chẵn
+    tr: çift kısım
   home: S17/03-symmetry/04-eo-split
   prerequisites: [even-function]
 - id: odd-part
   term:
     en: odd part
     vi: phần lẻ
+    tr: tek kısım
   home: S17/03-symmetry/04-eo-split
   prerequisites: [odd-function]
 - id: absolute-value-function
   term:
     en: absolute value function
     vi: hàm số giá trị tuyệt đối
+    tr: mutlak değer fonksiyonu
   home: S17/04-absolute-value-functions/02-abs-graphs
   prerequisites: [absolute-value-as-distance, function-machine]
   mathlib: abs
@@ -6340,14 +7059,17 @@
   term:
     en: piecewise function
     vi: hàm số cho bởi nhiều công thức
+    tr: parçalı fonksiyon
   forms:
     en: [piecewise functions, function in pieces, functions in pieces]
+    tr: [parçalı tanımlı fonksiyon]
   home: S17/04-absolute-value-functions/04-abs-pieces
   prerequisites: [function-machine]
 - id: floor-function
   term:
     en: floor function
     vi: hàm phần nguyên
+    tr: tam değer fonksiyonu
   forms:
     en: [floor functions]
   home: S17/04-absolute-value-functions/05-abs-steps
@@ -6357,6 +7079,7 @@
   term:
     en: step function
     vi: hàm bậc thang
+    tr: basamak fonksiyonu
   forms:
     en: [step functions]
   home: S17/04-absolute-value-functions/05-abs-steps
@@ -6365,8 +7088,10 @@
   term:
     en: composition
     vi: hàm hợp
+    tr: bileşke
   forms:
     en: [composite function, composite functions]
+    tr: [bileşke fonksiyon]
   home: S17/05-composite-functions/01-fcomp-row
   prerequisites: [function-machine]
   mathlib: Function.comp
@@ -6374,6 +7099,7 @@
   term:
     en: iterate
     vi: phép lặp
+    tr: yineleme
   forms:
     en: [iterates]
   home: S17/05-composite-functions/05-fcomp-iterate
@@ -6383,6 +7109,7 @@
   term:
     en: fixed point
     vi: điểm bất động
+    tr: sabit nokta
   forms:
     en: [fixed points]
   home: S17/05-composite-functions/05-fcomp-iterate
@@ -6392,8 +7119,10 @@
   term:
     en: one-to-one
     vi: đơn ánh
+    tr: bire bir
   forms:
     en: [one-to-one function, one-to-one functions]
+    tr: [bire bir fonksiyon]
   home: S17/06-inverse/01-finv-one-to-one
   prerequisites: [function-machine]
   mathlib: Function.Injective
@@ -6401,8 +7130,10 @@
   term:
     en: increasing
     vi: đồng biến
+    tr: artan
   forms:
     en: [increasing function, increasing functions]
+    tr: [artan fonksiyon]
   home: S17/06-inverse/01-finv-one-to-one
   prerequisites: [function-machine]
   mathlib: StrictMono
@@ -6410,8 +7141,10 @@
   term:
     en: decreasing
     vi: nghịch biến
+    tr: azalan
   forms:
     en: [decreasing function, decreasing functions]
+    tr: [azalan fonksiyon]
   home: S17/06-inverse/01-finv-one-to-one
   prerequisites: [function-machine]
   mathlib: StrictAnti
@@ -6419,8 +7152,10 @@
   term:
     en: inverse function
     vi: hàm số ngược
+    tr: ters fonksiyon
   forms:
     en: [inverse, inverse functions]
+    tr: [ters]
   home: S17/06-inverse/02-finv-inverse
   prerequisites: [one-to-one-function]
   mathlib: Function.invFun
@@ -6428,6 +7163,7 @@
   term:
     en: restriction
     vi: thu hẹp
+    tr: kısıtlama
   forms:
     en: [restrictions]
   home: S17/06-inverse/04-finv-restrict
@@ -6436,12 +7172,14 @@
   term:
     en: long division of polynomials
     vi: phép chia đa thức
+    tr: polinom bölmesi
   home: S17/07-dividing-polynomials/01-pdiv-long
   prerequisites: [polynomial]
 - id: polynomial-quotient
   term:
     en: quotient
     vi: thương
+    tr: bölüm
   forms:
     en: [quotients]
   home: S17/07-dividing-polynomials/02-pdiv-theorem
@@ -6451,6 +7189,7 @@
   term:
     en: remainder
     vi: dư
+    tr: kalan
   forms:
     en: [remainders]
   home: S17/07-dividing-polynomials/02-pdiv-theorem
@@ -6460,12 +7199,14 @@
   term:
     en: synthetic division
     vi: sơ đồ Horner
+    tr: Horner yöntemi
   home: S17/07-dividing-polynomials/03-pdiv-synthetic
   prerequisites: [polynomial-long-division]
 - id: polynomial-gcd
   term:
     en: greatest common divisor of two polynomials
     vi: ước chung lớn nhất của hai đa thức
+    tr: iki polinomun en büyük ortak böleni
   home: S17/07-dividing-polynomials/05-pdiv-gcd
   prerequisites: [polynomial-remainder]
   mathlib: EuclideanDomain.gcd
@@ -6473,8 +7214,10 @@
   term:
     en: monic
     vi: đa thức monic
+    tr: monik
   forms:
     en: [monic polynomial, monic polynomials]
+    tr: [monik polinom]
   home: S17/07-dividing-polynomials/02-pdiv-theorem
   prerequisites: [leading-coefficient]
   mathlib: Polynomial.Monic
@@ -6482,6 +7225,7 @@
   term:
     en: proper algebraic fraction
     vi: phân thức thực sự
+    tr: basit cebirsel kesir
   forms:
     en: [proper algebraic fractions]
   home: S17/07-dividing-polynomials/04-pdiv-fractions
@@ -6490,12 +7234,14 @@
   term:
     en: remainder theorem
     vi: định lý Bézout
+    tr: kalan teoremi
   home: S17/08-remainder-factor/01-rft-remainder
   prerequisites: [polynomial-remainder]
 - id: factor-theorem
   term:
     en: factor theorem
     vi: định lý về nghiệm và nhân tử
+    tr: çarpan teoremi
   home: S17/08-remainder-factor/02-rft-factor
   prerequisites: [remainder-theorem]
   mathlib: Polynomial.mul_divByMonic_eq_iff_isRoot
@@ -6503,6 +7249,7 @@
   term:
     en: interpolating polynomial
     vi: đa thức nội suy
+    tr: interpolasyon polinomu
   forms:
     en: [interpolating polynomials]
   home: S17/08-remainder-factor/05-rft-interpolate
@@ -6512,6 +7259,7 @@
   term:
     en: zero polynomial
     vi: đa thức không
+    tr: sıfır polinomu
   home: S17/08-remainder-factor/03-rft-at-most-n
   prerequisites: [polynomial]
   mathlib: Polynomial.eq_zero_of_natDegree_lt_card_of_eval_eq_zero
@@ -6519,6 +7267,7 @@
   term:
     en: method of undetermined coefficients
     vi: phương pháp hệ số bất định
+    tr: belirsiz katsayılar yöntemi
   home: S17/08-remainder-factor/04-rft-identity
   prerequisites: [polynomial]
   mathlib: Polynomial.funext
@@ -6526,6 +7275,7 @@
   term:
     en: rational root theorem
     vi: định lý về nghiệm hữu tỉ
+    tr: rasyonel kök teoremi
   home: S17/09-rational-roots/02-rrt-theorem
   prerequisites: [root-of-polynomial]
   mathlib: num_dvd_of_is_root
@@ -6533,6 +7283,7 @@
   term:
     en: polynomial with integer coefficients
     vi: đa thức với hệ số nguyên
+    tr: tam sayı katsayılı polinom
   forms:
     en: [polynomials with integer coefficients]
   home: S17/09-rational-roots/01-rrt-integer
@@ -6541,6 +7292,7 @@
   term:
     en: candidate root
     vi: nghiệm khả dĩ
+    tr: aday kök
   forms:
     en: [candidate roots]
   home: S17/09-rational-roots/03-rrt-search
@@ -6549,6 +7301,7 @@
   term:
     en: algebraic number
     vi: số đại số
+    tr: cebirsel sayı
   forms:
     en: [algebraic numbers]
   home: S17/09-rational-roots/04-rrt-irrational
@@ -6558,6 +7311,7 @@
   term:
     en: depressed cubic
     vi: phương trình bậc ba thu gọn
+    tr: indirgenmiş kübik
   forms:
     en: [depressed cubics]
   home: S17/09-rational-roots/05-rrt-cubics
@@ -6566,12 +7320,14 @@
   term:
     en: end behaviour
     vi: dáng điệu ở hai đầu
+    tr: uç davranış
   home: S17/10-polynomial-graphs/01-pgr-ends
   prerequisites: [polynomial, function-graph]
 - id: root-multiplicity
   term:
     en: multiplicity
     vi: bội
+    tr: katlılık
   forms:
     en: [multiplicities]
   home: S17/10-polynomial-graphs/02-pgr-multiplicity
@@ -6581,6 +7337,7 @@
   term:
     en: rational function
     vi: hàm phân thức
+    tr: rasyonel fonksiyon
   forms:
     en: [rational functions]
   home: S17/11-rational-functions/01-rfn-reciprocal
@@ -6589,6 +7346,7 @@
   term:
     en: vertical asymptote
     vi: tiệm cận đứng
+    tr: düşey asimptot
   forms:
     en: [vertical asymptotes]
   home: S17/11-rational-functions/02-rfn-vertical
@@ -6597,6 +7355,7 @@
   term:
     en: hole
     vi: điểm bị khuyết
+    tr: boşluk
   forms:
     en: [holes]
   home: S17/11-rational-functions/02-rfn-vertical
@@ -6605,6 +7364,7 @@
   term:
     en: horizontal asymptote
     vi: tiệm cận ngang
+    tr: yatay asimptot
   forms:
     en: [horizontal asymptotes]
   home: S17/11-rational-functions/03-rfn-horizontal
@@ -6613,6 +7373,7 @@
   term:
     en: slant asymptote
     vi: tiệm cận xiên
+    tr: eğik asimptot
   forms:
     en: [slant asymptotes]
   home: S17/11-rational-functions/04-rfn-slant
@@ -6621,6 +7382,7 @@
   term:
     en: sign chart
     vi: bảng xét dấu
+    tr: işaret tablosu
   forms:
     en: [sign charts]
   home: S17/12-sign-charts/01-sgn-chart
@@ -6629,6 +7391,7 @@
   term:
     en: polynomial inequality
     vi: bất phương trình đa thức
+    tr: polinom eşitsizliği
   forms:
     en: [polynomial inequalities]
   home: S17/12-sign-charts/02-sgn-polynomial
@@ -6637,6 +7400,7 @@
   term:
     en: rational inequality
     vi: bất phương trình phân thức
+    tr: rasyonel eşitsizlik
   forms:
     en: [rational inequalities]
   home: S17/12-sign-charts/03-sgn-rational
@@ -6645,6 +7409,7 @@
   term:
     en: equivalent inequalities
     vi: bất phương trình tương đương
+    tr: denk eşitsizlikler
   forms:
     en: [equivalent inequality]
   home: S17/12-sign-charts/04-sgn-abs-roots
@@ -6653,6 +7418,7 @@
   term:
     en: geometric mean
     vi: trung bình nhân
+    tr: geometrik ortalama
   forms:
     en: [geometric means]
   home: S17/12-sign-charts/05-sgn-uses
@@ -6663,6 +7429,7 @@
   term:
     en: growth factor
     vi: hệ số tăng
+    tr: büyüme çarpanı
   forms:
     en: [growth factors]
   home: S18/01-doubling/02-dbl-growth-factor
@@ -6671,6 +7438,7 @@
   term:
     en: initial value
     vi: giá trị ban đầu
+    tr: başlangıç değeri
   forms:
     en: [initial values, starting value]
   home: S18/01-doubling/02-dbl-growth-factor
@@ -6679,6 +7447,7 @@
   term:
     en: exponential growth
     vi: tăng trưởng theo hàm mũ
+    tr: üstel büyüme
   forms:
     en: [grows exponentially]
   home: S18/01-doubling/02-dbl-growth-factor
@@ -6687,6 +7456,7 @@
   term:
     en: decay factor
     vi: hệ số giảm
+    tr: azalma çarpanı
   forms:
     en: [decay factors]
   home: S18/01-doubling/03-dbl-halving
@@ -6695,6 +7465,7 @@
   term:
     en: exponential decay
     vi: suy giảm theo hàm mũ
+    tr: üstel azalma
   forms:
     en: [decays exponentially]
   home: S18/01-doubling/03-dbl-halving
@@ -6704,6 +7475,7 @@
   term:
     en: n-th root
     vi: căn bậc n
+    tr: n. dereceden kök
   forms:
     en: [n-th roots, nth root, nth roots]
   home: S18/02-fractional-exponents/01-rtx-nth-roots
@@ -6712,6 +7484,7 @@
   term:
     en: index of a root
     vi: chỉ số căn
+    tr: kökün derecesi
   forms:
     en: [index of the root]
   home: S18/02-fractional-exponents/01-rtx-nth-roots
@@ -6720,6 +7493,7 @@
   term:
     en: radical
     vi: căn thức
+    tr: köklü ifade
   forms:
     en: [radicals]
   home: S18/02-fractional-exponents/01-rtx-nth-roots
@@ -6728,6 +7502,7 @@
   term:
     en: rational exponent
     vi: số mũ hữu tỉ
+    tr: rasyonel üs
   forms:
     en: [rational exponents, fractional exponent, fractional exponents]
   home: S18/02-fractional-exponents/04-rtx-rational
@@ -6738,6 +7513,7 @@
   term:
     en: real exponent
     vi: số mũ thực
+    tr: gerçek sayı üs
   forms:
     en: [real exponents]
   home: S18/03-real-exponents/02-rexp-squeeze
@@ -6748,6 +7524,7 @@
   term:
     en: exponential function
     vi: hàm số mũ
+    tr: üstel fonksiyon
   forms:
     en: [exponential functions]
   home: S18/04-exponential-functions/01-expf-definition
@@ -6757,6 +7534,7 @@
   term:
     en: exponential model
     vi: mô hình hàm mũ
+    tr: üstel model
   forms:
     en: [exponential models]
   home: S18/04-exponential-functions/04-expf-two-points
@@ -6766,6 +7544,7 @@
   term:
     en: compounding period
     vi: kỳ ghép lãi
+    tr: faiz dönemi
   forms:
     en: [compounding periods]
   home: S18/05-compound-interest/02-cmpd-periods
@@ -6774,14 +7553,17 @@
   term:
     en: effective annual rate
     vi: lãi suất thực tế hằng năm
+    tr: yıllık efektif faiz oranı
   forms:
     en: [effective rate, effective rates]
+    tr: [efektif faiz oranı]
   home: S18/05-compound-interest/03-cmpd-effective
   prerequisites: [compounding-period]
 - id: depreciation
   term:
     en: depreciation
     vi: khấu hao
+    tr: değer kaybı
   forms:
     en: []
   home: S18/05-compound-interest/05-cmpd-depreciation
@@ -6791,6 +7573,7 @@
   term:
     en: number e
     vi: số e
+    tr: e sayısı
   forms:
     en: [the number e]
   home: S18/06-number-e/02-enum-limit
@@ -6800,6 +7583,7 @@
   term:
     en: continuous compounding
     vi: ghép lãi liên tục
+    tr: sürekli bileşik faiz
   forms:
     en: [compounded continuously]
   home: S18/06-number-e/03-enum-continuous
@@ -6808,6 +7592,7 @@
   term:
     en: natural exponential function
     vi: hàm mũ tự nhiên
+    tr: doğal üstel fonksiyon
   forms:
     en: [natural exponential]
   home: S18/06-number-e/04-enum-natural-exp
@@ -6818,6 +7603,7 @@
   term:
     en: logarithm
     vi: lôgarit
+    tr: logaritma
   forms:
     en: [logarithms]
   home: S18/07-logarithms/02-logd-definition
@@ -6827,6 +7613,7 @@
   term:
     en: base of a logarithm
     vi: cơ số của lôgarit
+    tr: logaritmanın tabanı
   forms:
     en: []
   home: S18/07-logarithms/02-logd-definition
@@ -6835,6 +7622,7 @@
   term:
     en: common logarithm
     vi: lôgarit thập phân
+    tr: onluk logaritma
   forms:
     en: [common logarithms, common log]
   home: S18/07-logarithms/03-logd-common-natural
@@ -6843,6 +7631,7 @@
   term:
     en: natural logarithm
     vi: lôgarit tự nhiên
+    tr: doğal logaritma
   forms:
     en: [natural logarithms, natural log]
   home: S18/07-logarithms/03-logd-common-natural
@@ -6852,6 +7641,7 @@
   term:
     en: logarithmic function
     vi: hàm số lôgarit
+    tr: logaritma fonksiyonu
   forms:
     en: [logarithmic functions]
   home: S18/07-logarithms/04-logd-graphs
@@ -6862,6 +7652,7 @@
   term:
     en: laws of logarithms
     vi: các quy tắc lôgarit
+    tr: logaritmanın özellikleri
   forms:
     en: [law of logarithms]
   home: S18/08-laws-of-logarithms/02-logl-quotient-power
@@ -6871,6 +7662,7 @@
   term:
     en: change of base
     vi: đổi cơ số
+    tr: taban değiştirme
   forms:
     en: [change-of-base formula]
   home: S18/08-laws-of-logarithms/03-logl-change-base
@@ -6880,6 +7672,7 @@
   term:
     en: exponential equation
     vi: phương trình mũ
+    tr: üstel denklem
   forms:
     en: [exponential equations]
   home: S18/09-exponential-equations/01-xeq-same-base
@@ -6888,6 +7681,7 @@
   term:
     en: logarithmic equation
     vi: phương trình lôgarit
+    tr: logaritmik denklem
   forms:
     en: [logarithmic equations]
   home: S18/09-exponential-equations/04-xeq-log-equations
@@ -6897,6 +7691,7 @@
   term:
     en: doubling time
     vi: thời gian nhân đôi
+    tr: ikiye katlanma süresi
   forms:
     en: [doubling times]
   home: S18/10-half-lives/01-hlf-doubling-time
@@ -6905,6 +7700,7 @@
   term:
     en: half-life
     vi: chu kỳ bán rã
+    tr: yarı ömür
   forms:
     en: [half-lives]
   home: S18/10-half-lives/02-hlf-half-life
@@ -6913,6 +7709,7 @@
   term:
     en: rule of 70
     vi: quy tắc 70
+    tr: 70 kuralı
   forms:
     en: [rule of seventy]
   home: S18/10-half-lives/03-hlf-rule-of-70
@@ -6921,6 +7718,7 @@
   term:
     en: semi-log graph
     vi: đồ thị nửa lôgarit
+    tr: yarı logaritmik grafik
   forms:
     en: [semi-log graphs, semi-log paper]
   home: S18/10-half-lives/05-hlf-semi-log
@@ -6930,6 +7728,7 @@
   term:
     en: order of magnitude
     vi: bậc độ lớn
+    tr: büyüklük mertebesi
   forms:
     en: [orders of magnitude]
   home: S18/11-log-scales/01-lsc-orders
@@ -6938,6 +7737,7 @@
   term:
     en: logarithmic scale
     vi: thang lôgarit
+    tr: logaritmik ölçek
   forms:
     en: [logarithmic scales, log scale]
   home: S18/11-log-scales/01-lsc-orders
@@ -6946,6 +7746,7 @@
   term:
     en: decibel
     vi: đêxiben
+    tr: desibel
   forms:
     en: [decibels, dB]
   home: S18/11-log-scales/02-lsc-decibels
@@ -6954,16 +7755,20 @@
   term:
     en: pH
     vi: độ pH
+    tr: pH
   forms:
     en: [pH value]
+    tr: [pH değeri]
   home: S18/11-log-scales/03-lsc-ph
   prerequisites: [logarithmic-scale]
 - id: earthquake-magnitude
   term:
     en: magnitude of an earthquake
     vi: độ lớn động đất
+    tr: depremin büyüklüğü
   forms:
     en: [earthquake magnitude, Richter magnitude]
+    tr: [deprem büyüklüğü]
   home: S18/11-log-scales/04-lsc-earthquakes
   prerequisites: [logarithmic-scale]
 
@@ -6973,6 +7778,7 @@
   term:
     en: sequence
     vi: dãy số
+    tr: dizi
   forms:
     en: [sequences]
   home: S20/01-number-patterns/01-npt-lists
@@ -6981,6 +7787,7 @@
   term:
     en: term of a sequence
     vi: số hạng của dãy số
+    tr: dizinin terimi
   forms:
     en: [terms of a sequence, term of the sequence, terms of the sequence]
   home: S20/01-number-patterns/01-npt-lists
@@ -6989,6 +7796,7 @@
   term:
     en: n-th term
     vi: số hạng thứ n
+    tr: genel terim
   forms:
     en: [nth term, n-th terms, formula for the n-th term]
   home: S20/01-number-patterns/02-npt-formulas
@@ -6997,6 +7805,7 @@
   term:
     en: sequence of differences
     vi: dãy hiệu
+    tr: farklar dizisi
   forms:
     en: [sequences of differences, first differences]
   home: S20/01-number-patterns/03-npt-differences
@@ -7005,6 +7814,7 @@
   term:
     en: second differences
     vi: hiệu bậc hai
+    tr: ikinci farklar
   forms:
     en: [second difference]
   home: S20/01-number-patterns/03-npt-differences
@@ -7013,6 +7823,7 @@
   term:
     en: increasing sequence
     vi: dãy số tăng
+    tr: artan dizi
   forms:
     en: [increasing sequences]
   home: S20/01-number-patterns/05-npt-behaviour
@@ -7021,6 +7832,7 @@
   term:
     en: decreasing sequence
     vi: dãy số giảm
+    tr: azalan dizi
   forms:
     en: [decreasing sequences]
   home: S20/01-number-patterns/05-npt-behaviour
@@ -7030,6 +7842,7 @@
   term:
     en: arithmetic sequence
     vi: cấp số cộng
+    tr: aritmetik dizi
   forms:
     en: [arithmetic sequences]
   home: S20/02-arithmetic-sequences/01-ari-same-step
@@ -7038,6 +7851,7 @@
   term:
     en: common difference
     vi: công sai
+    tr: ortak fark
   forms:
     en: [common differences]
   home: S20/02-arithmetic-sequences/01-ari-same-step
@@ -7047,6 +7861,7 @@
   term:
     en: arithmetic series
     vi: tổng của cấp số cộng
+    tr: aritmetik seri
   home: S20/03-gauss-sum/03-gau-arith-series
   prerequisites: [arithmetic-sequence, triangle-number]
   mathlib: Finset.sum_range_id_mul_two
@@ -7054,6 +7869,7 @@
   term:
     en: sum of the first n terms
     vi: tổng n số hạng đầu
+    tr: ilk n terimin toplamı
   forms:
     en: [sums of the first n terms]
   home: S20/03-gauss-sum/03-gau-arith-series
@@ -7064,6 +7880,7 @@
   term:
     en: geometric sequence
     vi: cấp số nhân
+    tr: geometrik dizi
   forms:
     en: [geometric sequences]
   home: S20/04-geometric-sequences/01-gsq-same-factor
@@ -7072,6 +7889,7 @@
   term:
     en: common ratio
     vi: công bội
+    tr: ortak oran
   forms:
     en: [common ratios]
   home: S20/04-geometric-sequences/01-gsq-same-factor
@@ -7081,6 +7899,7 @@
   term:
     en: geometric series
     vi: tổng của cấp số nhân
+    tr: geometrik seri
   home: S20/05-geometric-sums/01-gsm-formula
   prerequisites: [geometric-sequence, sum-of-first-terms]
   mathlib: geom_sum_eq
@@ -7088,6 +7907,7 @@
   term:
     en: annuity
     vi: niên kim
+    tr: anüite
   forms:
     en: [annuities]
   home: S20/05-geometric-sums/03-gsm-savings
@@ -7096,6 +7916,7 @@
   term:
     en: present value
     vi: giá trị hiện tại
+    tr: bugünkü değer
   forms:
     en: [present values]
   home: S20/05-geometric-sums/04-gsm-loans
@@ -7104,6 +7925,7 @@
   term:
     en: repayment table
     vi: bảng trả nợ
+    tr: geri ödeme tablosu
   forms:
     en: [repayment tables]
   home: S20/05-geometric-sums/04-gsm-loans
@@ -7113,6 +7935,7 @@
   term:
     en: sigma notation
     vi: ký hiệu tổng sigma
+    tr: toplam sembolü
   home: S20/06-sigma-notation/01-sig-symbol
   prerequisites: [sum-of-first-terms]
   mathlib: Finset.sum
@@ -7120,6 +7943,7 @@
   term:
     en: index of summation
     vi: chỉ số lấy tổng
+    tr: toplam indisi
   forms:
     en: [indices of summation]
   home: S20/06-sigma-notation/01-sig-symbol
@@ -7128,6 +7952,7 @@
   term:
     en: telescoping sum
     vi: tổng thu gọn
+    tr: teleskopik toplam
   forms:
     en: [telescoping sums]
   home: S20/06-sigma-notation/05-sig-telescoping
@@ -7138,6 +7963,7 @@
   term:
     en: recursive rule
     vi: công thức truy hồi
+    tr: indirgeme bağıntısı
   forms:
     en: [recursive rules]
   home: S20/07-recursion-fibonacci/01-rcs-rules
@@ -7146,6 +7972,7 @@
   term:
     en: explicit formula
     vi: công thức tường minh
+    tr: açık formül
   forms:
     en: [explicit formulas]
   home: S20/07-recursion-fibonacci/01-rcs-rules
@@ -7154,8 +7981,10 @@
   term:
     en: Fibonacci sequence
     vi: dãy Fibonacci
+    tr: Fibonacci dizisi
   forms:
     en: [Fibonacci numbers, Fibonacci number]
+    tr: [Fibonacci sayıları, Fibonacci sayısı]
   home: S20/07-recursion-fibonacci/02-rcs-rabbits
   prerequisites: [recursive-rule]
   mathlib: Nat.fib
@@ -7163,6 +7992,7 @@
   term:
     en: golden ratio
     vi: tỉ số vàng
+    tr: altın oran
   home: S20/07-recursion-fibonacci/05-rcs-golden
   prerequisites: [fibonacci-sequence, quadratic-equation]
   mathlib: Real.goldenRatio
@@ -7171,8 +8001,10 @@
   term:
     en: proof by induction
     vi: chứng minh quy nạp
+    tr: tümevarımla ispat
   forms:
     en: [proofs by induction, induction, mathematical induction]
+    tr: [tümevarım, matematiksel tümevarım]
   home: S20/08-proof-by-induction/02-dmn-principle
   prerequisites: [number-sequence, counterexample]
   mathlib: Nat.rec
@@ -7180,6 +8012,7 @@
   term:
     en: base case
     vi: bước cơ sở
+    tr: başlangıç adımı
   forms:
     en: [base cases]
   home: S20/08-proof-by-induction/02-dmn-principle
@@ -7188,6 +8021,7 @@
   term:
     en: induction step
     vi: bước quy nạp
+    tr: tümevarım adımı
   forms:
     en: [induction steps]
   home: S20/08-proof-by-induction/02-dmn-principle
@@ -7196,6 +8030,7 @@
   term:
     en: induction hypothesis
     vi: giả thiết quy nạp
+    tr: tümevarım hipotezi
   home: S20/08-proof-by-induction/02-dmn-principle
   prerequisites: [induction-step]
 # S20 Chapter 9
@@ -7203,6 +8038,7 @@
   term:
     en: square pyramidal number
     vi: số hình chóp vuông
+    tr: kare piramit sayısı
   forms:
     en: [square pyramidal numbers]
   home: S20/09-squares-and-cubes/02-sqc-squares-proof
@@ -7211,6 +8047,7 @@
   term:
     en: tetrahedral number
     vi: số tứ diện
+    tr: dörtyüzlü sayı
   forms:
     en: [tetrahedral numbers]
   home: S20/09-squares-and-cubes/05-sqc-mixed
@@ -7220,12 +8057,14 @@
   term:
     en: infinite series
     vi: chuỗi vô hạn
+    tr: sonsuz seri
   home: S20/10-infinite-sums/02-inf-partial-sums
   prerequisites: [number-sequence, sum-of-first-terms]
 - id: series-partial-sum
   term:
     en: partial sum
     vi: tổng riêng
+    tr: kısmi toplam
   forms:
     en: [partial sums]
   home: S20/10-infinite-sums/02-inf-partial-sums
@@ -7234,14 +8073,17 @@
   term:
     en: sum of an infinite series
     vi: tổng của chuỗi vô hạn
+    tr: sonsuz serinin toplamı
   forms:
     en: [sum of the series, sums of infinite series]
+    tr: [serinin toplamı]
   home: S20/10-infinite-sums/02-inf-partial-sums
   prerequisites: [series-partial-sum]
 - id: divergent-infinite-series
   term:
     en: divergent series
     vi: chuỗi phân kỳ
+    tr: ıraksak seri
   forms:
     en: [divergent series]
   home: S20/10-infinite-sums/03-inf-without-bound
@@ -7251,6 +8093,7 @@
   term:
     en: infinite geometric series
     vi: chuỗi cấp số nhân vô hạn
+    tr: sonsuz geometrik seri
   home: S20/11-infinite-geometric-series/01-igs-formula
   prerequisites: [geometric-sum, sum-of-infinite-series]
   mathlib: tsum_geometric_of_lt_one
@@ -7258,6 +8101,7 @@
   term:
     en: perpetuity
     vi: niên kim vĩnh viễn
+    tr: sürekli anüite
   forms:
     en: [perpetuities]
   home: S20/11-infinite-geometric-series/05-igs-money
@@ -7269,6 +8113,7 @@
   term:
     en: opposite side
     vi: cạnh đối
+    tr: karşı kenar
   forms:
     en: [opposite sides, side opposite]
   home: S19/01-right-triangles/01-rtt-sides
@@ -7277,6 +8122,7 @@
   term:
     en: adjacent side
     vi: cạnh kề
+    tr: komşu kenar
   forms:
     en: [adjacent sides, side adjacent]
   home: S19/01-right-triangles/01-rtt-sides
@@ -7285,6 +8131,7 @@
   term:
     en: sine
     vi: sin
+    tr: sinüs
   forms:
     en: [sines, sine of an angle]
   home: S19/01-right-triangles/02-rtt-ratios
@@ -7294,6 +8141,7 @@
   term:
     en: cosine
     vi: côsin
+    tr: kosinüs
   forms:
     en: [cosines, cosine of an angle]
   home: S19/01-right-triangles/02-rtt-ratios
@@ -7303,6 +8151,7 @@
   term:
     en: tangent
     vi: tang
+    tr: tanjant
   forms:
     en: [tangents, tangent of an angle]
   home: S19/01-right-triangles/02-rtt-ratios
@@ -7312,6 +8161,7 @@
   term:
     en: solve a triangle
     vi: giải tam giác
+    tr: üçgeni çözmek
   forms:
     en: [solving a triangle, solve the triangle, solved]
   home: S19/01-right-triangles/04-rtt-solve
@@ -7322,6 +8172,7 @@
   term:
     en: special angle
     vi: góc đặc biệt
+    tr: özel açı
   forms:
     en: [special angles]
   home: S19/02-special-angles/01-spa-values
@@ -7330,6 +8181,7 @@
   term:
     en: exact value
     vi: giá trị chính xác
+    tr: tam değer
   forms:
     en: [exact values]
   home: S19/02-special-angles/02-spa-exact
@@ -7338,6 +8190,7 @@
   term:
     en: golden triangle
     vi: tam giác vàng
+    tr: altın üçgen
   forms:
     en: [golden triangles]
   home: S19/02-special-angles/04-spa-golden
@@ -7348,6 +8201,7 @@
   term:
     en: angle of elevation
     vi: góc nâng
+    tr: yükselme açısı
   forms:
     en: [angles of elevation]
   home: S19/03-heights-distances/01-hgt-elevation
@@ -7356,6 +8210,7 @@
   term:
     en: angle of depression
     vi: góc hạ
+    tr: alçalma açısı
   forms:
     en: [angles of depression]
   home: S19/03-heights-distances/01-hgt-elevation
@@ -7364,6 +8219,7 @@
   term:
     en: bearing
     vi: phương vị
+    tr: yön açısı
   forms:
     en: [bearings]
   home: S19/03-heights-distances/03-hgt-bearings
@@ -7372,8 +8228,10 @@
   term:
     en: angle with a plane
     vi: góc với mặt phẳng
+    tr: doğru ile düzlem arasındaki açı
   forms:
     en: [angle with the plane, angles with a plane, angle between a line and a plane]
+    tr: [düzlemle yaptığı açı]
   home: S19/03-heights-distances/04-hgt-space
   prerequisites: [foot-of-perpendicular, perpendicular, right-triangle, tangent-of-angle]
 
@@ -7382,6 +8240,7 @@
   term:
     en: law of sines
     vi: định lý sin
+    tr: sinüs teoremi
   forms:
     en: [sine rule]
   home: S19/04-sine-cosine-laws/02-law-sines
@@ -7390,6 +8249,7 @@
   term:
     en: law of cosines
     vi: định lý côsin
+    tr: kosinüs teoremi
   forms:
     en: [cosine rule]
   home: S19/04-sine-cosine-laws/03-law-cosines
@@ -7398,6 +8258,7 @@
   term:
     en: ambiguous case
     vi: trường hợp không xác định duy nhất
+    tr: belirsiz durum
   forms:
     en: [ambiguous cases]
   home: S19/04-sine-cosine-laws/04-law-solving
@@ -7408,12 +8269,14 @@
   term:
     en: standard position
     vi: vị trí chuẩn
+    tr: standart konum
   home: S19/05-any-angle/01-uci-standard
   prerequisites: [angle-turn, origin]
 - id: coterminal-angles
   term:
     en: coterminal angles
     vi: góc cùng cạnh cuối
+    tr: esas ölçüleri eşit açılar
   forms:
     en: [coterminal, coterminal angle]
   home: S19/05-any-angle/01-uci-standard
@@ -7422,12 +8285,14 @@
   term:
     en: unit circle
     vi: đường tròn đơn vị
+    tr: birim çember
   home: S19/05-any-angle/02-uci-unit-circle
   prerequisites: [circle, origin]
 - id: sine-any-angle
   term:
     en: sine
     vi: sin
+    tr: sinüs
   forms:
     en: [sines, sine of an angle]
   home: S19/05-any-angle/02-uci-unit-circle
@@ -7437,6 +8302,7 @@
   term:
     en: cosine
     vi: côsin
+    tr: kosinüs
   forms:
     en: [cosines, cosine of an angle]
   home: S19/05-any-angle/02-uci-unit-circle
@@ -7446,6 +8312,7 @@
   term:
     en: tangent
     vi: tang
+    tr: tanjant
   forms:
     en: [tangents, tangent of an angle]
   home: S19/05-any-angle/02-uci-unit-circle
@@ -7455,6 +8322,7 @@
   term:
     en: reference angle
     vi: góc tham chiếu
+    tr: referans açı
   forms:
     en: [reference angles]
   home: S19/05-any-angle/03-uci-reference
@@ -7463,6 +8331,7 @@
   term:
     en: angle of inclination
     vi: góc nghiêng
+    tr: eğim açısı
   forms:
     en: [inclination]
   home: S19/05-any-angle/04-uci-coordinates
@@ -7473,6 +8342,7 @@
   term:
     en: radian
     vi: radian
+    tr: radyan
   forms:
     en: [radians, radian measure]
   home: S19/06-radians/01-rad-radian
@@ -7481,12 +8351,14 @@
   term:
     en: angular speed
     vi: tốc độ góc
+    tr: açısal hız
   home: S19/06-radians/02-rad-arcs
   prerequisites: [radian]
 - id: trigonometric-function
   term:
     en: trigonometric function
     vi: hàm số lượng giác
+    tr: trigonometrik fonksiyon
   forms:
     en: [trigonometric functions]
   home: S19/06-radians/03-rad-real
@@ -7495,6 +8367,7 @@
   term:
     en: small-angle approximation
     vi: xấp xỉ góc nhỏ
+    tr: küçük açı yaklaşımı
   home: S19/06-radians/04-rad-small
   prerequisites: [radian, trigonometric-function]
 
@@ -7503,14 +8376,17 @@
   term:
     en: periodic function
     vi: hàm số tuần hoàn
+    tr: periyodik fonksiyon
   forms:
     en: [periodic, periodic functions]
+    tr: [periyodik]
   home: S19/07-waves/01-wav-graphs
   prerequisites: [trigonometric-function]
 - id: function-period
   term:
     en: period
     vi: chu kỳ
+    tr: periyot
   forms:
     en: [periods]
   home: S19/07-waves/01-wav-graphs
@@ -7520,12 +8396,14 @@
   term:
     en: amplitude
     vi: biên độ
+    tr: genlik
   home: S19/07-waves/02-wav-stretch
   prerequisites: [periodic-function, vertical-stretch]
 - id: sinusoid
   term:
     en: sinusoid
     vi: hàm sin tổng quát
+    tr: sinüzoit
   forms:
     en: [sinusoids]
   home: S19/07-waves/03-wav-shift
@@ -7534,12 +8412,14 @@
   term:
     en: midline
     vi: đường trung bình
+    tr: orta çizgi
   home: S19/07-waves/03-wav-shift
   prerequisites: [sinusoid]
 - id: phase-shift
   term:
     en: phase shift
     vi: độ lệch pha
+    tr: faz kayması
   forms:
     en: [phase shifts]
   home: S19/07-waves/03-wav-shift
@@ -7550,6 +8430,7 @@
   term:
     en: Pythagorean identity
     vi: hằng đẳng thức Pythagore
+    tr: Pisagor özdeşliği
   home: S19/08-identities/01-idn-pythagorean
   prerequisites: [unit-circle, trigonometric-function, pythagorean-theorem]
   mathlib: Real.sin_sq_add_cos_sq
@@ -7557,6 +8438,7 @@
   term:
     en: trigonometric identity
     vi: đẳng thức lượng giác
+    tr: trigonometrik özdeşlik
   forms:
     en: [trigonometric identities]
   home: S19/08-identities/03-idn-proving
@@ -7567,6 +8449,7 @@
   term:
     en: addition formulas
     vi: công thức cộng
+    tr: toplam formülleri
   forms:
     en: [addition formula, the addition formulas]
   home: S19/09-addition-formulas/02-afm-sum
@@ -7576,6 +8459,7 @@
   term:
     en: angle between two lines
     vi: góc giữa hai đường thẳng
+    tr: iki doğru arasındaki açı
   forms:
     en: [angle between the lines, angle between the two lines]
   home: S19/09-addition-formulas/03-afm-tangent
@@ -7584,6 +8468,7 @@
   term:
     en: harmonic form
     vi: dạng một sóng
+    tr: harmonik biçim
   forms:
     en: [harmonic forms]
   home: S19/09-addition-formulas/04-afm-one-wave
@@ -7594,6 +8479,7 @@
   term:
     en: double angle formulas
     vi: công thức nhân đôi
+    tr: iki kat açı formülleri
   forms:
     en: [double angle formula, double-angle formulas]
   home: S19/10-double-half-angles/01-dha-double
@@ -7603,6 +8489,7 @@
   term:
     en: power reduction
     vi: công thức hạ bậc
+    tr: kuvvet indirgeme
   forms:
     en: [power reduction formulas, power reduction formula]
   home: S19/10-double-half-angles/02-dha-half
@@ -7612,6 +8499,7 @@
   term:
     en: half angle formulas
     vi: công thức góc chia đôi
+    tr: yarım açı formülleri
   forms:
     en: [half angle formula, half-angle formulas]
   home: S19/10-double-half-angles/02-dha-half
@@ -7621,6 +8509,7 @@
   term:
     en: triple angle formulas
     vi: công thức nhân ba
+    tr: üç kat açı formülleri
   forms:
     en: [triple angle formula, triple-angle formulas]
   home: S19/10-double-half-angles/03-dha-triple
@@ -7630,6 +8519,7 @@
   term:
     en: tangent half-angle formulas
     vi: công thức theo tang của góc chia đôi
+    tr: yarım açının tanjantı formülleri
   forms:
     en: [tangent half-angle formula, tangent half angle formulas]
   home: S19/10-double-half-angles/04-dha-tangent-half
@@ -7640,8 +8530,10 @@
   term:
     en: arcsine
     vi: hàm arcsin
+    tr: arksinüs
   forms:
     en: [arcsine function, inverse sine]
+    tr: [ters sinüs]
   home: S19/11-inverse-trig/01-atr-arcsine
   prerequisites: [sine, inverse-of-function, domain-restriction]
   mathlib: Real.arcsin
@@ -7649,6 +8541,7 @@
   term:
     en: principal value
     vi: giá trị chính
+    tr: esas değer
   forms:
     en: [principal values]
   home: S19/11-inverse-trig/01-atr-arcsine
@@ -7657,8 +8550,10 @@
   term:
     en: arccosine
     vi: hàm arccos
+    tr: arkkosinüs
   forms:
     en: [arccosine function, inverse cosine]
+    tr: [ters kosinüs]
   home: S19/11-inverse-trig/02-atr-arccos-arctan
   prerequisites: [cosine, inverse-of-function, domain-restriction]
   mathlib: Real.arccos
@@ -7668,6 +8563,7 @@
   term:
     en: trigonometric equation
     vi: phương trình lượng giác
+    tr: trigonometrik denklem
   forms:
     en: [trigonometric equations]
   home: S19/12-trig-equations/01-teq-basic
@@ -7676,6 +8572,7 @@
   term:
     en: general solution
     vi: nghiệm tổng quát
+    tr: genel çözüm
   forms:
     en: [general solutions]
   home: S19/12-trig-equations/01-teq-basic
@@ -7687,6 +8584,7 @@
   term:
     en: multiplication principle
     vi: quy tắc nhân
+    tr: çarpma yoluyla sayma ilkesi
   home: S21/01-multiplication-principle/02-mpr-product
   prerequisites: [tree-diagram, two-stage-experiment]
   mathlib: Finset.card_product
@@ -7694,6 +8592,7 @@
   term:
     en: addition principle
     vi: quy tắc cộng
+    tr: toplama yoluyla sayma ilkesi
   home: S21/01-multiplication-principle/03-mpr-addition
   prerequisites: [counting]
   mathlib: Finset.card_union_of_disjoint
@@ -7701,6 +8600,7 @@
   term:
     en: string
     vi: xâu
+    tr: dizgi
   forms:
     en: [strings]
   home: S21/01-multiplication-principle/04-mpr-words
@@ -7709,6 +8609,7 @@
   term:
     en: subset
     vi: tập con
+    tr: alt küme
   forms:
     en: [subsets]
   home: S21/01-multiplication-principle/04-mpr-words
@@ -7719,6 +8620,7 @@
   term:
     en: arrangement
     vi: hoán vị
+    tr: sıralama
   forms:
     en: [arrangements]
   home: S21/02-lining-up/01-pmn-orders
@@ -7727,6 +8629,7 @@
   term:
     en: factorial
     vi: giai thừa
+    tr: faktöriyel
   forms:
     en: [factorials]
   home: S21/02-lining-up/02-pmn-factorial
@@ -7736,6 +8639,7 @@
   term:
     en: permutation
     vi: chỉnh hợp
+    tr: permütasyon
   forms:
     en: [permutations]
   home: S21/02-lining-up/03-pmn-some
@@ -7746,6 +8650,7 @@
   term:
     en: combination
     vi: tổ hợp
+    tr: kombinasyon
   forms:
     en: [combinations]
   home: S21/03-choosing-subsets/02-cmb-formula
@@ -7755,6 +8660,7 @@
   term:
     en: binomial coefficient
     vi: hệ số nhị thức
+    tr: binom katsayısı
   forms:
     en: [binomial coefficients]
   home: S21/03-choosing-subsets/02-cmb-formula
@@ -7764,6 +8670,7 @@
   term:
     en: stars and bars
     vi: phương pháp chia kẹo
+    tr: yıldızlar ve çubuklar
   home: S21/03-choosing-subsets/05-cmb-stars
   prerequisites: [binomial-coefficient-school]
 # S21 Chapter 4
@@ -7771,12 +8678,14 @@
   term:
     en: Pascal's triangle
     vi: tam giác Pascal
+    tr: Pascal üçgeni
   home: S21/04-pascals-triangle/01-pas-rows
   prerequisites: [binomial-coefficient-school]
 - id: pascals-rule
   term:
     en: Pascal's rule
     vi: quy tắc Pascal
+    tr: Pascal kuralı
   home: S21/04-pascals-triangle/02-pas-rule
   prerequisites: [pascal-triangle-school]
   mathlib: Nat.choose_succ_succ
@@ -7784,6 +8693,7 @@
   term:
     en: lattice path
     vi: đường đi trên lưới
+    tr: kafes yolu
   forms:
     en: [lattice paths]
   home: S21/04-pascals-triangle/03-pas-paths
@@ -7792,6 +8702,7 @@
   term:
     en: hockey stick identity
     vi: đẳng thức gậy khúc côn cầu
+    tr: hokey sopası özdeşliği
   home: S21/04-pascals-triangle/04-pas-patterns
   prerequisites: [pascals-rule]
   mathlib: Nat.sum_Icc_choose
@@ -7800,6 +8711,7 @@
   term:
     en: binomial theorem
     vi: định lý nhị thức
+    tr: binom teoremi
   home: S21/05-binomial-expansion/02-bnt-theorem
   prerequisites: [binomial-coefficient-school, pascals-rule]
   mathlib: add_pow
@@ -7807,6 +8719,7 @@
   term:
     en: general term
     vi: số hạng tổng quát
+    tr: açılımın genel terimi
   home: S21/05-binomial-expansion/03-bnt-terms
   prerequisites: [binomial-theorem-school]
 # S21 Chapter 6
@@ -7814,12 +8727,14 @@
   term:
     en: complementary counting
     vi: đếm phần bù
+    tr: tümleyen yoluyla sayma
   home: S21/06-complements-inclusion-exclusion/01-inx-complement
   prerequisites: [addition-principle]
 - id: venn-diagram
   term:
     en: Venn diagram
     vi: biểu đồ Venn
+    tr: Venn şeması
   forms:
     en: [Venn diagrams]
   home: S21/06-complements-inclusion-exclusion/02-inx-two
@@ -7828,6 +8743,7 @@
   term:
     en: union
     vi: hợp
+    tr: birleşim
   forms:
     en: [unions]
   home: S21/06-complements-inclusion-exclusion/02-inx-two
@@ -7836,6 +8752,7 @@
   term:
     en: intersection
     vi: giao
+    tr: kesişim
   forms:
     en: [intersections]
   home: S21/06-complements-inclusion-exclusion/02-inx-two
@@ -7844,6 +8761,7 @@
   term:
     en: inclusion-exclusion principle
     vi: nguyên lý bao hàm và loại trừ
+    tr: içerme-dışlama ilkesi
   home: S21/06-complements-inclusion-exclusion/03-inx-three
   prerequisites: [count-union, count-intersection]
   mathlib: Finset.card_union_add_card_inter
@@ -7851,6 +8769,7 @@
   term:
     en: derangement
     vi: hoán vị không điểm cố định
+    tr: düzensiz sıralama
   forms:
     en: [derangements]
   home: S21/06-complements-inclusion-exclusion/04-inx-derange
@@ -7861,6 +8780,7 @@
   term:
     en: sample space
     vi: không gian mẫu
+    tr: örnek uzay
   forms:
     en: [sample spaces]
   home: S21/07-equally-likely/01-eql-space
@@ -7869,6 +8789,7 @@
   term:
     en: event
     vi: biến cố
+    tr: olay
   forms:
     en: [events]
   home: S21/07-equally-likely/01-eql-space
@@ -7877,12 +8798,14 @@
   term:
     en: mutually exclusive
     vi: xung khắc
+    tr: ayrık
   home: S21/07-equally-likely/02-eql-rules
   prerequisites: [event-school]
 - id: addition-rule-probability
   term:
     en: addition rule
     vi: công thức cộng xác suất
+    tr: toplama kuralı
   home: S21/07-equally-likely/02-eql-rules
   prerequisites: [mutually-exclusive-events, inclusion-exclusion-school]
 # S21 Chapter 8
@@ -7890,6 +8813,7 @@
   term:
     en: conditional probability
     vi: xác suất có điều kiện
+    tr: koşullu olasılık
   forms:
     en: [conditional probabilities]
   home: S21/08-given-information/02-cnd-definition
@@ -7899,6 +8823,7 @@
   term:
     en: multiplication rule
     vi: công thức nhân xác suất
+    tr: çarpma kuralı
   home: S21/08-given-information/03-cnd-product
   prerequisites: [conditional-probability-school, tree-diagram]
   mathlib: ProbabilityTheory.cond_mul_eq_inter
@@ -7906,6 +8831,7 @@
   term:
     en: law of total probability
     vi: công thức xác suất toàn phần
+    tr: toplam olasılık kuralı
   home: S21/08-given-information/04-cnd-total
   prerequisites: [multiplication-rule-probability, addition-rule-probability]
 # S21 Chapter 9
@@ -7913,6 +8839,7 @@
   term:
     en: independent
     vi: độc lập
+    tr: bağımsız
   home: S21/09-independent-events/01-idp-definition
   prerequisites: [conditional-probability-school]
   mathlib: ProbabilityTheory.IndepSet
@@ -7920,6 +8847,7 @@
   term:
     en: independent trials
     vi: các phép thử độc lập
+    tr: bağımsız denemeler
   home: S21/09-independent-events/03-idp-repeat
   prerequisites: [independent-events-school, trial]
 # S21 Chapter 10
@@ -7927,6 +8855,7 @@
   term:
     en: base rate
     vi: tỉ lệ nền
+    tr: temel oran
   forms:
     en: [base rates]
   home: S21/10-bayes-rule/01-bay-test
@@ -7935,6 +8864,7 @@
   term:
     en: false positive
     vi: dương tính giả
+    tr: yanlış pozitif
   forms:
     en: [false positives]
   home: S21/10-bayes-rule/01-bay-test
@@ -7943,18 +8873,21 @@
   term:
     en: sensitivity
     vi: độ nhạy
+    tr: duyarlılık
   home: S21/10-bayes-rule/01-bay-test
   prerequisites: [conditional-probability-school]
 - id: test-specificity
   term:
     en: specificity
     vi: độ đặc hiệu
+    tr: özgüllük
   home: S21/10-bayes-rule/01-bay-test
   prerequisites: [conditional-probability-school]
 - id: bayes-rule-school
   term:
     en: Bayes' rule
     vi: công thức Bayes
+    tr: Bayes kuralı
   home: S21/10-bayes-rule/02-bay-rule
   prerequisites: [total-probability-school, multiplication-rule-probability]
   mathlib: ProbabilityTheory.cond_eq_inv_mul_cond_mul
@@ -7962,12 +8895,14 @@
   term:
     en: odds
     vi: tỉ số cược
+    tr: bahis oranı
   home: S21/10-bayes-rule/04-bay-update
   prerequisites: [probability-of-event]
 - id: likelihood-ratio-school
   term:
     en: likelihood ratio
     vi: tỉ số khả năng
+    tr: olabilirlik oranı
   forms:
     en: [likelihood ratios]
   home: S21/10-bayes-rule/04-bay-update
@@ -7977,6 +8912,7 @@
   term:
     en: random variable
     vi: biến ngẫu nhiên
+    tr: rastgele değişken
   forms:
     en: [random variables]
   home: S21/11-numbers-from-chance/01-rvr-numbers
@@ -7985,6 +8921,7 @@
   term:
     en: probability distribution
     vi: phân phối xác suất
+    tr: olasılık dağılımı
   forms:
     en: [probability distributions]
   home: S21/11-numbers-from-chance/02-rvr-distribution
@@ -7993,12 +8930,14 @@
   term:
     en: linearity of expectation
     vi: tính tuyến tính của kỳ vọng
+    tr: beklenen değerin doğrusallığı
   home: S21/11-numbers-from-chance/04-rvr-linearity
   prerequisites: [expected-value, random-variable-school]
 - id: indicator-of-event
   term:
     en: indicator variable
     vi: biến chỉ thị
+    tr: gösterge değişkeni
   forms:
     en: [indicator variables]
   home: S21/11-numbers-from-chance/04-rvr-linearity
@@ -8007,12 +8946,14 @@
   term:
     en: variance
     vi: phương sai
+    tr: varyans
   home: S21/11-numbers-from-chance/05-rvr-spread
   prerequisites: [expected-value, random-variable-school]
 - id: standard-deviation-school
   term:
     en: standard deviation
     vi: độ lệch chuẩn
+    tr: standart sapma
   home: S21/11-numbers-from-chance/05-rvr-spread
   prerequisites: [variance-school]
 # S21 Chapter 12
@@ -8020,6 +8961,7 @@
   term:
     en: Bernoulli trial
     vi: phép thử Bernoulli
+    tr: Bernoulli denemesi
   forms:
     en: [Bernoulli trials]
   home: S21/12-binomial-distribution/01-bdi-trials
@@ -8028,6 +8970,7 @@
   term:
     en: binomial distribution
     vi: phân phối nhị thức
+    tr: binom dağılımı
   forms:
     en: [binomial distributions]
   home: S21/12-binomial-distribution/02-bdi-formula
@@ -8040,6 +8983,7 @@
   term:
     en: basic function
     vi: hàm số cơ bản
+    tr: temel fonksiyon
   forms:
     en: [basic functions]
   home: S24/01-twelve-functions/01-twf-powers
@@ -8048,6 +8992,7 @@
   term:
     en: logistic function
     vi: hàm logistic
+    tr: lojistik fonksiyon
   forms:
     en: [logistic functions]
   home: S24/01-twelve-functions/02-twf-exp-log
@@ -8056,8 +9001,10 @@
   term:
     en: bounded function
     vi: hàm số bị chặn
+    tr: sınırlı fonksiyon
   forms:
     en: [bounded functions, bounded]
+    tr: [sınırlı]
   home: S24/01-twelve-functions/05-twf-features
   prerequisites: [function-range]
 # S24 Chapter 2
@@ -8065,24 +9012,30 @@
   term:
     en: sum of two functions
     vi: tổng của hai hàm số
+    tr: iki fonksiyonun toplamı
   forms:
     en: [sum of functions]
+    tr: [fonksiyonların toplamı]
   home: S24/02-new-from-old/01-nfo-sums-products
   prerequisites: [function-value]
 - id: product-of-functions
   term:
     en: product of two functions
     vi: tích của hai hàm số
+    tr: iki fonksiyonun çarpımı
   forms:
     en: [product of functions]
+    tr: [fonksiyonların çarpımı]
   home: S24/02-new-from-old/01-nfo-sums-products
   prerequisites: [function-value]
 - id: quotient-of-functions
   term:
     en: quotient of two functions
     vi: thương của hai hàm số
+    tr: iki fonksiyonun bölümü
   forms:
     en: [quotient of functions]
+    tr: [fonksiyonların bölümü]
   home: S24/02-new-from-old/02-nfo-quotients
   prerequisites: [rational-function]
 # S24 Chapter 3
@@ -8090,6 +9043,7 @@
   term:
     en: absolute value inequality
     vi: bất phương trình chứa giá trị tuyệt đối
+    tr: mutlak değerli eşitsizlik
   forms:
     en: [absolute value inequalities]
   home: S24/03-inequalities-and-means/02-ieq-absolute
@@ -8098,6 +9052,7 @@
   term:
     en: triangle inequality for absolute values
     vi: bất đẳng thức tam giác cho giá trị tuyệt đối
+    tr: mutlak değer için üçgen eşitsizliği
   home: S24/03-inequalities-and-means/03-ieq-triangle
   prerequisites: [absolute-value-as-distance]
   mathlib: abs_add
@@ -8105,8 +9060,10 @@
   term:
     en: mean inequality
     vi: bất đẳng thức giữa trung bình cộng và trung bình nhân
+    tr: ortalamalar eşitsizliği
   forms:
     en: [AM-GM inequality]
+    tr: [aritmetik-geometrik ortalama eşitsizliği]
   home: S24/03-inequalities-and-means/04-ieq-am-gm
   prerequisites: [geometric-mean]
   mathlib: Real.geom_mean_le_arith_mean2_weighted
@@ -8115,14 +9072,17 @@
   term:
     en: conic section
     vi: đường cônic
+    tr: konik kesit
   forms:
     en: [conic sections, conic, conics]
+    tr: [konik]
   home: S24/04-conic-sections/01-con-slices
   prerequisites: [equation-of-circle, parabola]
 - id: ellipse
   term:
     en: ellipse
     vi: đường elip
+    tr: elips
   forms:
     en: [ellipses]
   home: S24/04-conic-sections/02-con-ellipse
@@ -8131,6 +9091,7 @@
   term:
     en: focus
     vi: tiêu điểm
+    tr: odak
   forms:
     en: [foci]
   home: S24/04-conic-sections/02-con-ellipse
@@ -8139,14 +9100,17 @@
   term:
     en: major axis
     vi: trục lớn
+    tr: asal eksen
   forms:
     en: [minor axis]
+    tr: [yedek eksen]
   home: S24/04-conic-sections/02-con-ellipse
   prerequisites: [ellipse]
 - id: hyperbola
   term:
     en: hyperbola
     vi: đường hypebol
+    tr: hiperbol
   forms:
     en: [hyperbolas]
   home: S24/04-conic-sections/03-con-hyperbola
@@ -8156,6 +9120,7 @@
   term:
     en: directrix
     vi: đường chuẩn
+    tr: doğrultman
   forms:
     en: [directrices]
   home: S24/05-focus-directrix/01-fdx-parabola
@@ -8164,12 +9129,14 @@
   term:
     en: reflection property
     vi: tính chất phản xạ
+    tr: yansıma özelliği
   home: S24/05-focus-directrix/02-fdx-reflection
   prerequisites: [directrix, tangent-to-parabola]
 - id: eccentricity
   term:
     en: eccentricity
     vi: tâm sai
+    tr: dış merkezlik
   home: S24/05-focus-directrix/03-fdx-eccentricity
   prerequisites: [directrix]
 # S24 Chapter 6
@@ -8177,6 +9144,7 @@
   term:
     en: parametric curve
     vi: đường cong tham số
+    tr: parametrik eğri
   forms:
     en: [parametric curves]
   home: S24/06-parametric-curves/01-pmc-motion
@@ -8185,14 +9153,17 @@
   term:
     en: eliminating the parameter
     vi: khử tham số
+    tr: parametreyi yok etmek
   forms:
     en: [eliminate the parameter]
+    tr: [parametrenin yok edilmesi]
   home: S24/06-parametric-curves/02-pmc-eliminate
   prerequisites: [parametric-curve]
 - id: cycloid
   term:
     en: cycloid
     vi: đường xicloit
+    tr: sikloid
   forms:
     en: [cycloids]
   home: S24/06-parametric-curves/03-pmc-cycloid
@@ -8201,6 +9172,7 @@
   term:
     en: Lissajous curve
     vi: đường Lissajous
+    tr: Lissajous eğrisi
   forms:
     en: [Lissajous curves]
   home: S24/06-parametric-curves/04-pmc-lissajous
@@ -8210,6 +9182,7 @@
   term:
     en: polar coordinates
     vi: tọa độ cực
+    tr: kutupsal koordinatlar
   home: S24/07-polar-curves/01-plr-coordinates
   prerequisites: [radian, polar-form]
   mathlib: polarCoord
@@ -8217,6 +9190,7 @@
   term:
     en: polar curve
     vi: đường cong trong tọa độ cực
+    tr: kutupsal eğri
   forms:
     en: [polar curves]
   home: S24/07-polar-curves/03-plr-curves
@@ -8225,6 +9199,7 @@
   term:
     en: cardioid
     vi: đường hình tim
+    tr: kardiyoid
   forms:
     en: [cardioids]
   home: S24/07-polar-curves/03-plr-curves
@@ -8233,16 +9208,20 @@
   term:
     en: Archimedean spiral
     vi: đường xoắn ốc Archimedes
+    tr: Arşimet spirali
   forms:
     en: [spiral of Archimedes]
+    tr: [Arşimet sarmalı]
   home: S24/07-polar-curves/03-plr-curves
   prerequisites: [polar-curve]
 - id: rose-curve
   term:
     en: rose curve
     vi: đường hoa hồng
+    tr: gül eğrisi
   forms:
     en: [rose, roses]
+    tr: [gül]
   home: S24/07-polar-curves/04-plr-roses
   prerequisites: [polar-curve]
 # S24 Chapter 8
@@ -8250,14 +9229,19 @@
   term:
     en: limit of a sequence
     vi: giới hạn của dãy số
+    tr: dizinin limiti
   forms:
     en: [limit, limits]
+    tr: [limit]
   home: S24/08-sequence-limits/02-sql-tends
   prerequisites: [number-sequence]
 - id: tends-to-infinity-school
   term:
     en: tends to infinity
     vi: dần tới vô cực
+    tr: sonsuza ıraksamak
+  forms:
+    tr: [sonsuza ıraksar]
   home: S24/08-sequence-limits/04-sql-growth
   prerequisites: [limit-of-sequence-school]
 # S24 Chapter 9
@@ -8265,20 +9249,24 @@
   term:
     en: average rate of change
     vi: tốc độ thay đổi trung bình
+    tr: ortalama değişim hızı
   home: S24/09-secant-slopes/01-sec-average-rate
   prerequisites: [slope-of-line]
 - id: secant-slope
   term:
     en: slope of a secant line
     vi: hệ số góc của cát tuyến
+    tr: kesenin eğimi
   forms:
     en: [secant slope, secant slopes]
+    tr: [kesen eğimi]
   home: S24/09-secant-slopes/01-sec-average-rate
   prerequisites: [average-rate-of-change, secant-line]
 - id: slope-of-curve
   term:
     en: slope of a curve
     vi: hệ số góc của đường cong
+    tr: eğrinin eğimi
   forms:
     en: [slope of the curve]
   home: S24/09-secant-slopes/02-sec-shrinking
@@ -8287,6 +9275,7 @@
   term:
     en: slope function
     vi: hàm hệ số góc
+    tr: eğim fonksiyonu
   home: S24/09-secant-slopes/05-sec-slope-function
   prerequisites: [slope-of-curve]
 # S24 Chapter 10
@@ -8294,6 +9283,7 @@
   term:
     en: left sum
     vi: tổng trái
+    tr: sol toplam
   forms:
     en: [left sums]
   home: S24/10-area-rectangles/01-are-rectangles
@@ -8302,6 +9292,7 @@
   term:
     en: right sum
     vi: tổng phải
+    tr: sağ toplam
   forms:
     en: [right sums]
   home: S24/10-area-rectangles/01-are-rectangles
@@ -8310,6 +9301,7 @@
   term:
     en: midpoint sum
     vi: tổng điểm giữa
+    tr: orta nokta toplamı
   forms:
     en: [midpoint sums]
   home: S24/10-area-rectangles/03-are-midpoint-trapezoid
@@ -8318,6 +9310,7 @@
   term:
     en: trapezoid sum
     vi: tổng hình thang
+    tr: yamuk toplamı
   forms:
     en: [trapezoid sums]
   home: S24/10-area-rectangles/03-are-midpoint-trapezoid
@@ -8326,12 +9319,14 @@
   term:
     en: signed area
     vi: diện tích có dấu
+    tr: işaretli alan
   home: S24/10-area-rectangles/04-are-distance
   prerequisites: [left-sum]
 - id: area-function
   term:
     en: area function
     vi: hàm diện tích
+    tr: alan fonksiyonu
   home: S24/10-area-rectangles/05-are-area-function
   prerequisites: [signed-area]
 # S24 Chapter 11
@@ -8339,6 +9334,7 @@
   term:
     en: semi-log plot
     vi: đồ thị nửa lôgarit
+    tr: yarı logaritmik çizim
   forms:
     en: [semi-log plots]
   home: S24/11-fitting-models/02-fit-ratios
@@ -8347,6 +9343,7 @@
   term:
     en: log-log plot
     vi: đồ thị log-log
+    tr: log-log çizimi
   forms:
     en: [log-log plots]
   home: S24/11-fitting-models/03-fit-power-laws
@@ -8355,6 +9352,7 @@
   term:
     en: power model
     vi: mô hình lũy thừa
+    tr: kuvvet modeli
   forms:
     en: [power models]
   home: S24/11-fitting-models/03-fit-power-laws
@@ -8364,14 +9362,17 @@
   term:
     en: bisection method
     vi: phương pháp chia đôi
+    tr: ikiye bölme yöntemi
   forms:
     en: [bisection]
+    tr: [ikiye bölme]
   home: S24/12-ready-for-calculus/02-rfc-equations
   prerequisites: [function-value]
 - id: linear-approximation-school
   term:
     en: linear approximation
     vi: xấp xỉ tuyến tính
+    tr: doğrusal yaklaşım
   forms:
     en: [linear approximations]
   home: S24/12-ready-for-calculus/04-rfc-approximation

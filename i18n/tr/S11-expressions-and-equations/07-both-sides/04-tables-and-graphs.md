@@ -49,7 +49,7 @@ Bir doğrunun eğimi, $x$'in katsayısıdır. Ana'nın doğrusu sağa doğru her
 Doğal sayılarla yapılan bir tablo bir çözümü kaçırabilir. $6x + 5 = 2x + 7$ denkleminin çözümü $\frac{1}{2}$'dir ve bu çözüm $x = 0$ ile $x = 1$ sütunlarının arasında kalır. $x = 0$'da sol taraf daha küçük, $x = 1$'de daha büyüktür. Bu yüzden bu iki değer arasında tarafların büyüklük sırası değişir. @fig:bot-between, 0 ile 1 arasındaki sütunları ekler.
 
 ::: figure fig:bot-between {fig=s11-bot-between width=0.7}
-$6x + 5 = 2x + 7$ denkleminin iki tarafının, $x$ 0'dan 1'e $\frac{1}{4}$'lük adımlarla ilerlerken aldığı değerler. Taraflar $x = \frac{1}{2}$ için aynı değeri alır; burada ikisi de 8'dir.
+$6x + 5 = 2x + 7$ denkleminin iki tarafının, $x$ 0'dan 1'e $\frac{1}{4}$'lik adımlarla ilerlerken aldığı değerler. Taraflar $x = \frac{1}{2}$ için aynı değeri alır; burada ikisi de 8'dir.
 :::
 
 Grafik de aynı şeyi gösterir: doğrular, ızgara çizgilerinin arasında kesişir. Yaklaşık olarak nerede kesiştiklerini görebilirsiniz ama tam değeri göremezsiniz. Bu yüzden bir tablo ya da grafik tahmin etmenize yardımcı olur; @sec:moving-terms içindeki işlemler ise tam cevabı bulur.

@@ -7,6 +7,7 @@
   term:
     en: sample space
     vi: không gian mẫu
+    tr: örnek uzay
   forms:
     en: [sample spaces]
   home: P1/01-probability-spaces/01-ps-outcomes-events
@@ -15,6 +16,7 @@
   term:
     en: outcome
     vi: kết cục
+    tr: sonuç
   forms:
     en: [outcomes]
   home: P1/01-probability-spaces/01-ps-outcomes-events
@@ -23,6 +25,7 @@
   term:
     en: σ-algebra
     vi: σ-đại số
+    tr: σ-cebir
   forms:
     en: [σ-algebras, sigma-algebra, sigma-algebras]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -31,6 +34,7 @@
   term:
     en: measurable space
     vi: không gian đo được
+    tr: ölçülebilir uzay
   forms:
     en: [measurable spaces]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -39,6 +43,7 @@
   term:
     en: event
     vi: biến cố
+    tr: olay
   forms:
     en: [events]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -47,6 +52,7 @@
   term:
     en: probability measure
     vi: độ đo xác suất
+    tr: olasılık ölçüsü
   forms:
     en: [probability measures]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -55,6 +61,7 @@
   term:
     en: probability space
     vi: không gian xác suất
+    tr: olasılık uzayı
   forms:
     en: [probability spaces]
   home: P1/01-probability-spaces/03-ps-axioms
@@ -63,6 +70,7 @@
   term:
     en: discrete probability space
     vi: không gian xác suất rời rạc
+    tr: kesikli olasılık uzayı
   forms:
     en: [discrete probability spaces]
   home: P1/01-probability-spaces/06-ps-discrete
@@ -71,6 +79,7 @@
   term:
     en: uniform probability
     vi: xác suất đều
+    tr: düzgün olasılık
   forms:
     en: [uniform probability on an interval]
   home: P1/01-probability-spaces/07-ps-uniform-interval
@@ -79,6 +88,7 @@
   term:
     en: Vitali set
     vi: tập Vitali
+    tr: Vitali kümesi
   forms:
     en: [Vitali sets]
   home: P1/01-probability-spaces/08-ps-vitali
@@ -89,6 +99,7 @@
   term:
     en: conditional probability
     vi: xác suất có điều kiện
+    tr: koşullu olasılık
   forms:
     en: [conditional probabilities]
   home: P1/02-conditional-probability/01-cp-conditioning
@@ -97,6 +108,7 @@
   term:
     en: independent
     vi: độc lập
+    tr: bağımsız
   forms:
     en: [independent events]
   home: P1/02-conditional-probability/03-cp-independence
@@ -105,6 +117,7 @@
   term:
     en: mutually independent
     vi: độc lập toàn phần
+    tr: karşılıklı bağımsız
   forms:
     en: [mutual independence]
   home: P1/02-conditional-probability/03-cp-independence
@@ -113,6 +126,7 @@
   term:
     en: pairwise independent
     vi: độc lập từng đôi
+    tr: ikişerli bağımsız
   forms:
     en: [pairwise independence]
   home: P1/02-conditional-probability/03-cp-independence
@@ -121,6 +135,7 @@
   term:
     en: limit superior of events
     vi: giới hạn trên của dãy biến cố
+    tr: olayların üst limiti
   forms:
     en: [lim sup of events]
   home: P1/02-conditional-probability/05-cp-borel-cantelli
@@ -131,14 +146,17 @@
   term:
     en: measurable function
     vi: hàm đo được
+    tr: ölçülebilir fonksiyon
   forms:
     en: [measurable functions, measurable]
+    tr: [ölçülebilir]
   home: P1/03-random-variables/01-rv-random-variables
   prerequisites: [sigma-algebra, preimage]
 - id: random-variable
   term:
     en: random variable
     vi: biến ngẫu nhiên
+    tr: rastgele değişken
   forms:
     en: [random variables]
   home: P1/03-random-variables/01-rv-random-variables
@@ -147,6 +165,7 @@
   term:
     en: distribution
     vi: phân phối
+    tr: dağılım
   forms:
     en: [distributions, law]
   home: P1/03-random-variables/02-rv-distributions
@@ -155,6 +174,7 @@
   term:
     en: distribution function
     vi: hàm phân phối
+    tr: dağılım fonksiyonu
   forms:
     en: [distribution functions, cumulative distribution function]
   home: P1/03-random-variables/03-rv-distribution-functions
@@ -163,6 +183,7 @@
   term:
     en: discrete random variable
     vi: biến ngẫu nhiên rời rạc
+    tr: kesikli rastgele değişken
   forms:
     en: [discrete random variables]
   home: P1/03-random-variables/04-rv-discrete
@@ -171,6 +192,7 @@
   term:
     en: probability mass function
     vi: hàm khối xác suất
+    tr: olasılık kütle fonksiyonu
   forms:
     en: [probability mass functions, pmf]
   home: P1/03-random-variables/04-rv-discrete
@@ -179,6 +201,7 @@
   term:
     en: density
     vi: mật độ
+    tr: yoğunluk
   forms:
     en: [densities, probability density]
   home: P1/03-random-variables/05-rv-densities
@@ -187,6 +210,7 @@
   term:
     en: quantile function
     vi: hàm phân vị
+    tr: kantil fonksiyonu
   forms:
     en: [quantile functions]
   home: P1/03-random-variables/07-rv-quantiles
@@ -195,6 +219,7 @@
   term:
     en: median
     vi: trung vị
+    tr: ortanca
   forms:
     en: [medians]
   home: P1/03-random-variables/07-rv-quantiles
@@ -205,6 +230,7 @@
   term:
     en: expectation
     vi: kỳ vọng
+    tr: beklenen değer
   forms:
     en: [expectations, expected value, mean]
   home: P1/04-expectation/01-exp-discrete
@@ -213,6 +239,7 @@
   term:
     en: integrable
     vi: khả tích
+    tr: integrallenebilir
   forms:
     en: [integrable random variable]
   home: P1/04-expectation/03-exp-general
@@ -221,6 +248,7 @@
   term:
     en: variance
     vi: phương sai
+    tr: varyans
   forms:
     en: [variances]
   home: P1/04-expectation/05-exp-variance
@@ -229,6 +257,7 @@
   term:
     en: standard deviation
     vi: độ lệch chuẩn
+    tr: standart sapma
   forms:
     en: [standard deviations]
   home: P1/04-expectation/05-exp-variance
@@ -237,6 +266,7 @@
   term:
     en: moment
     vi: mômen
+    tr: moment
   forms:
     en: [moments]
   home: P1/04-expectation/05-exp-variance
@@ -247,6 +277,7 @@
   term:
     en: Bernoulli distribution
     vi: phân phối Bernoulli
+    tr: Bernoulli dağılımı
   forms:
     en: [Bernoulli distributions, Bernoulli law]
   home: P1/05-discrete-distributions/01-dl-binomial
@@ -255,6 +286,7 @@
   term:
     en: binomial distribution
     vi: phân phối nhị thức
+    tr: binom dağılımı
   forms:
     en: [binomial distributions, binomial law]
   home: P1/05-discrete-distributions/01-dl-binomial
@@ -263,6 +295,7 @@
   term:
     en: geometric distribution
     vi: phân phối hình học
+    tr: geometrik dağılım
   forms:
     en: [geometric distributions, geometric law]
   home: P1/05-discrete-distributions/02-dl-geometric
@@ -271,6 +304,7 @@
   term:
     en: negative binomial distribution
     vi: phân phối nhị thức âm
+    tr: negatif binom dağılımı
   forms:
     en: [negative binomial distributions, negative binomial law]
   home: P1/05-discrete-distributions/02-dl-geometric
@@ -279,6 +313,7 @@
   term:
     en: memoryless
     vi: không nhớ
+    tr: belleksiz
   forms:
     en: [memoryless property, lack of memory]
   home: P1/05-discrete-distributions/02-dl-geometric
@@ -287,6 +322,7 @@
   term:
     en: hypergeometric distribution
     vi: phân phối siêu bội
+    tr: hipergeometrik dağılım
   forms:
     en: [hypergeometric distributions, hypergeometric law]
   home: P1/05-discrete-distributions/03-dl-hypergeometric
@@ -295,6 +331,7 @@
   term:
     en: Poisson distribution
     vi: phân phối Poisson
+    tr: Poisson dağılımı
   forms:
     en: [Poisson distributions, Poisson law]
   home: P1/05-discrete-distributions/04-dl-poisson
@@ -305,6 +342,7 @@
   term:
     en: uniform distribution
     vi: phân phối đều
+    tr: düzgün dağılım
   forms:
     en: [uniform distributions, uniform law]
   home: P1/06-continuous-distributions/01-cl-uniform
@@ -313,6 +351,7 @@
   term:
     en: exponential distribution
     vi: phân phối mũ
+    tr: üstel dağılım
   forms:
     en: [exponential distributions, exponential law]
   home: P1/06-continuous-distributions/02-cl-exponential
@@ -321,6 +360,7 @@
   term:
     en: normal distribution
     vi: phân phối chuẩn
+    tr: normal dağılım
   forms:
     en: [normal distributions, normal law, Gaussian distribution]
   home: P1/06-continuous-distributions/03-cl-normal
@@ -329,6 +369,7 @@
   term:
     en: standard normal distribution
     vi: phân phối chuẩn tắc
+    tr: standart normal dağılım
   forms:
     en: [standard normal, standard normal law]
   home: P1/06-continuous-distributions/03-cl-normal
@@ -337,6 +378,7 @@
   term:
     en: gamma distribution
     vi: phân phối gamma
+    tr: gama dağılımı
   forms:
     en: [gamma distributions, gamma law]
   home: P1/06-continuous-distributions/04-cl-gamma-beta
@@ -345,6 +387,7 @@
   term:
     en: beta distribution
     vi: phân phối beta
+    tr: beta dağılımı
   forms:
     en: [beta distributions, beta law]
   home: P1/06-continuous-distributions/04-cl-gamma-beta
@@ -353,6 +396,7 @@
   term:
     en: chi-squared distribution
     vi: phân phối khi bình phương
+    tr: ki-kare dağılımı
   forms:
     en: [chi-squared distributions, chi-squared law]
   home: P1/06-continuous-distributions/05-cl-normal-functions
@@ -361,6 +405,7 @@
   term:
     en: Cauchy distribution
     vi: phân phối Cauchy
+    tr: Cauchy dağılımı
   forms:
     en: [Cauchy distributions, Cauchy law]
   home: P1/06-continuous-distributions/05-cl-normal-functions
@@ -371,6 +416,7 @@
   term:
     en: random vector
     vi: vectơ ngẫu nhiên
+    tr: rastgele vektör
   forms:
     en: [random vectors]
   home: P1/07-joint-distributions/01-jd-random-vectors
@@ -379,6 +425,7 @@
   term:
     en: joint distribution function
     vi: hàm phân phối đồng thời
+    tr: ortak dağılım fonksiyonu
   forms:
     en: [joint distribution functions]
   home: P1/07-joint-distributions/01-jd-random-vectors
@@ -387,6 +434,7 @@
   term:
     en: joint probability mass function
     vi: hàm khối xác suất đồng thời
+    tr: ortak olasılık kütle fonksiyonu
   forms:
     en: [joint probability mass functions, joint pmf]
   home: P1/07-joint-distributions/02-jd-joint-densities
@@ -395,6 +443,7 @@
   term:
     en: joint density
     vi: mật độ đồng thời
+    tr: ortak yoğunluk
   forms:
     en: [joint densities]
   home: P1/07-joint-distributions/02-jd-joint-densities
@@ -403,6 +452,7 @@
   term:
     en: marginal distribution
     vi: phân phối biên
+    tr: marjinal dağılım
   forms:
     en: [marginal distributions, marginal, marginals]
   home: P1/07-joint-distributions/02-jd-joint-densities
@@ -411,14 +461,17 @@
   term:
     en: independent random variables
     vi: các biến ngẫu nhiên độc lập
+    tr: bağımsız rastgele değişkenler
   forms:
     en: [independent random variable]
+    tr: [bağımsız rastgele değişken]
   home: P1/07-joint-distributions/03-jd-independence
   prerequisites: [random-variable, independent-events]
 - id: convolution
   term:
     en: convolution
     vi: tích chập
+    tr: evrişim
   forms:
     en: [convolutions]
   home: P1/07-joint-distributions/04-jd-sums
@@ -427,6 +480,7 @@
   term:
     en: covariance
     vi: hiệp phương sai
+    tr: kovaryans
   forms:
     en: [covariances]
   home: P1/07-joint-distributions/05-jd-covariance
@@ -435,20 +489,24 @@
   term:
     en: correlation
     vi: hệ số tương quan
+    tr: korelasyon
   forms:
     en: [correlation coefficient, correlations]
+    tr: [korelasyon katsayısı]
   home: P1/07-joint-distributions/05-jd-covariance
   prerequisites: [covariance, standard-deviation]
 - id: uncorrelated
   term:
     en: uncorrelated
     vi: không tương quan
+    tr: korelasyonsuz
   home: P1/07-joint-distributions/05-jd-covariance
   prerequisites: [covariance]
 - id: bivariate-normal-distribution
   term:
     en: bivariate normal distribution
     vi: phân phối chuẩn hai chiều
+    tr: iki değişkenli normal dağılım
   forms:
     en: [bivariate normal distributions, bivariate normal law]
   home: P1/07-joint-distributions/07-jd-bivariate-normal
@@ -459,6 +517,7 @@
   term:
     en: conditional probability mass function
     vi: hàm khối xác suất có điều kiện
+    tr: koşullu olasılık kütle fonksiyonu
   forms:
     en: [conditional probability mass functions, conditional pmf]
   home: P1/08-conditional-expectation/01-ce-discrete
@@ -467,6 +526,7 @@
   term:
     en: conditional density
     vi: mật độ có điều kiện
+    tr: koşullu yoğunluk
   forms:
     en: [conditional densities]
   home: P1/08-conditional-expectation/02-ce-densities
@@ -475,6 +535,7 @@
   term:
     en: conditional expectation
     vi: kỳ vọng có điều kiện
+    tr: koşullu beklenen değer
   forms:
     en: [conditional expectations]
   home: P1/08-conditional-expectation/03-ce-tower
@@ -483,6 +544,7 @@
   term:
     en: conditional variance
     vi: phương sai có điều kiện
+    tr: koşullu varyans
   forms:
     en: [conditional variances]
   home: P1/08-conditional-expectation/04-ce-variance
@@ -493,6 +555,7 @@
   term:
     en: probability generating function
     vi: hàm sinh xác suất
+    tr: olasılık üreten fonksiyon
   forms:
     en: [probability generating functions, pgf]
   home: P1/09-generating-functions-and-transforms/01-gf-pgf
@@ -501,6 +564,7 @@
   term:
     en: branching process
     vi: quá trình phân nhánh
+    tr: dallanma süreci
   forms:
     en: [branching processes, Galton-Watson process]
   home: P1/09-generating-functions-and-transforms/03-gf-branching
@@ -509,6 +573,7 @@
   term:
     en: extinction probability
     vi: xác suất tuyệt chủng
+    tr: tükenme olasılığı
   forms:
     en: [probability of extinction]
   home: P1/09-generating-functions-and-transforms/03-gf-branching
@@ -517,6 +582,7 @@
   term:
     en: moment generating function
     vi: hàm sinh mômen
+    tr: moment üreten fonksiyon
   forms:
     en: [moment generating functions, mgf]
   home: P1/09-generating-functions-and-transforms/04-gf-mgf
@@ -526,30 +592,37 @@
   term:
     en: convergence in probability
     vi: hội tụ theo xác suất
+    tr: olasılıkta yakınsama
   forms:
     en: [converges in probability, converge in probability]
+    tr: [olasılıkta yakınsar, olasılıkta yakınsarlar]
   home: P1/10-laws-of-large-numbers/01-lln-modes
   prerequisites: [random-variable, limit-of-sequence]
 - id: almost-sure-convergence
   term:
     en: almost sure convergence
     vi: hội tụ hầu chắc chắn
+    tr: hemen hemen kesin yakınsama
   forms:
     en: [converges almost surely, converge almost surely]
+    tr: [hemen hemen kesin yakınsar, hemen hemen kesin yakınsarlar]
   home: P1/10-laws-of-large-numbers/01-lln-modes
   prerequisites: [random-variable, limit-of-sequence]
 - id: convergence-in-distribution
   term:
     en: convergence in distribution
     vi: hội tụ theo phân phối
+    tr: dağılımda yakınsama
   forms:
     en: [converges in distribution, converge in distribution]
+    tr: [dağılımda yakınsar, dağılımda yakınsarlar]
   home: P1/10-laws-of-large-numbers/01-lln-modes
   prerequisites: [distribution-function, limit-of-sequence]
 - id: sample-mean
   term:
     en: sample mean
     vi: trung bình mẫu
+    tr: örneklem ortalaması
   forms:
     en: [sample means]
   home: P1/10-laws-of-large-numbers/02-lln-weak-law
@@ -558,8 +631,10 @@
   term:
     en: Monte Carlo integration
     vi: tích phân Monte Carlo
+    tr: Monte Carlo integrali
   forms:
     en: [Monte Carlo method]
+    tr: [Monte Carlo yöntemi]
   home: P1/10-laws-of-large-numbers/05-lln-monte-carlo
   prerequisites: [sample-mean, riemann-integral]
 # P1 Probability, Chapter 11
@@ -567,6 +642,7 @@
   term:
     en: standardized sum
     vi: tổng chuẩn hóa
+    tr: standartlaştırılmış toplam
   forms:
     en: [standardized sums]
   home: P1/11-central-limit-theorem/01-clt-statement
@@ -575,6 +651,7 @@
   term:
     en: Gumbel law
     vi: phân phối Gumbel
+    tr: Gumbel dağılımı
   forms:
     en: [Gumbel distribution]
   home: P1/11-central-limit-theorem/02-clt-distribution
@@ -583,6 +660,7 @@
   term:
     en: Galton board
     vi: bảng Galton
+    tr: Galton tahtası
   forms:
     en: [Galton boards, quincunx]
   home: P1/11-central-limit-theorem/03-clt-de-moivre
@@ -591,6 +669,7 @@
   term:
     en: continuity correction
     vi: hiệu chỉnh liên tục
+    tr: süreklilik düzeltmesi
   forms:
     en: [continuity corrections]
   home: P1/11-central-limit-theorem/07-clt-uses
@@ -599,6 +678,7 @@
   term:
     en: standard error
     vi: sai số chuẩn
+    tr: standart hata
   forms:
     en: [standard errors]
   home: P1/11-central-limit-theorem/07-clt-uses
@@ -607,6 +687,7 @@
   term:
     en: confidence interval
     vi: khoảng tin cậy
+    tr: güven aralığı
   forms:
     en: [confidence intervals]
   home: P1/11-central-limit-theorem/07-clt-uses
@@ -617,6 +698,7 @@
   term:
     en: transition matrix
     vi: ma trận chuyển
+    tr: geçiş matrisi
   forms:
     en: [transition matrices]
   home: P1/12-markov/01-markov-property
@@ -626,12 +708,14 @@
   term:
     en: Markov property
     vi: tính chất Markov
+    tr: Markov özelliği
   home: P1/12-markov/01-markov-property
   prerequisites: [transition-matrix, conditional-probability]
 - id: transition-graph
   term:
     en: transition graph
     vi: đồ thị chuyển
+    tr: geçiş çizgesi
   forms:
     en: [transition graphs]
   home: P1/12-markov/01-markov-property
@@ -640,6 +724,7 @@
   term:
     en: simple random walk
     vi: bước ngẫu nhiên đơn giản
+    tr: basit rastgele yürüyüş
   forms:
     en: [simple random walks]
   home: P1/12-markov/01-markov-property
@@ -648,6 +733,7 @@
   term:
     en: communicating class
     vi: lớp liên thông
+    tr: haberleşen sınıf
   forms:
     en: [communicating classes]
   home: P1/12-markov/03-markov-classes
@@ -656,6 +742,7 @@
   term:
     en: closed class
     vi: lớp đóng
+    tr: kapalı sınıf
   forms:
     en: [closed classes]
   home: P1/12-markov/03-markov-classes
@@ -664,6 +751,7 @@
   term:
     en: absorbing state
     vi: trạng thái hấp thụ
+    tr: yutucu durum
   forms:
     en: [absorbing states]
   home: P1/12-markov/03-markov-classes
@@ -672,9 +760,11 @@
   term:
     en: irreducible chain
     vi: xích tối giản
+    tr: indirgenemez zincir
   forms:
     en: [irreducible, irreducible chains]
     vi: [tối giản]
+    tr: [indirgenemez]
   home: P1/12-markov/03-markov-classes
   prerequisites: [communicating-class]
   mathlib: Matrix.IsIrreducible
@@ -682,23 +772,28 @@
   term:
     en: period
     vi: chu kỳ
+    tr: periyot
   forms:
     en: [periods]
+    tr: [periyodu]
   home: P1/12-markov/03-markov-classes
   prerequisites: [transition-graph, greatest-common-divisor]
 - id: aperiodic-chain
   term:
     en: aperiodic chain
     vi: xích không tuần hoàn
+    tr: aperiyodik zincir
   forms:
     en: [aperiodic, aperiodic chains]
     vi: [không tuần hoàn]
+    tr: [aperiyodik]
   home: P1/12-markov/03-markov-classes
   prerequisites: [period]
 - id: hitting-probability
   term:
     en: hitting probability
     vi: xác suất chạm
+    tr: ulaşma olasılığı
   forms:
     en: [hitting probabilities]
   home: P1/12-markov/04-markov-hitting
@@ -707,39 +802,47 @@
   term:
     en: first step analysis
     vi: phân tích bước đầu
+    tr: birinci adım analizi
   home: P1/12-markov/04-markov-hitting
   prerequisites: [hitting-probability, conditional-probability]
 - id: recurrent-state
   term:
     en: recurrent state
     vi: trạng thái hồi quy
+    tr: kalıcı durum
   forms:
     en: [recurrent, recurrent states]
     vi: [hồi quy]
+    tr: [kalıcı]
   home: P1/12-markov/05-markov-recurrence
   prerequisites: [hitting-probability]
 - id: transient-state
   term:
     en: transient state
     vi: trạng thái tạm thời
+    tr: geçici durum
   forms:
     en: [transient, transient states]
     vi: [tạm thời]
+    tr: [geçici]
   home: P1/12-markov/05-markov-recurrence
   prerequisites: [hitting-probability]
 - id: positive-recurrent-state
   term:
     en: positive recurrent state
     vi: trạng thái hồi quy dương
+    tr: pozitif kalıcı durum
   forms:
     en: [positive recurrent, positive recurrent states]
     vi: [hồi quy dương]
+    tr: [pozitif kalıcı]
   home: P1/12-markov/05-markov-recurrence
   prerequisites: [recurrent-state, expectation]
 - id: stationary-distribution
   term:
     en: stationary distribution
     vi: phân phối dừng
+    tr: durağan dağılım
   forms:
     en: [stationary distributions, stationary law, stationary laws]
   home: P1/12-markov/06-markov-stationary
@@ -749,6 +852,7 @@
   term:
     en: total variation distance
     vi: khoảng cách biến phân toàn phần
+    tr: toplam varyasyon uzaklığı
   forms:
     en: [total variation]
   home: P1/12-markov/07-markov-convergence
@@ -757,6 +861,7 @@
   term:
     en: coupling
     vi: ghép cặp
+    tr: eşleme
   forms:
     en: [couplings]
   home: P1/12-markov/07-markov-convergence
@@ -765,15 +870,18 @@
   term:
     en: detailed balance
     vi: cân bằng chi tiết
+    tr: ayrıntılı denge
   home: P1/12-markov/08-markov-ergodic
   prerequisites: [stationary-distribution]
 - id: reversible-chain
   term:
     en: reversible chain
     vi: xích khả nghịch
+    tr: tersinir zincir
   forms:
     en: [reversible, reversible chains]
     vi: [khả nghịch]
+    tr: [tersinir]
   home: P1/12-markov/08-markov-ergodic
   prerequisites: [detailed-balance]
   mathlib: ProbabilityTheory.Kernel.IsReversible
@@ -781,6 +889,7 @@
   term:
     en: pseudorandom generator
     vi: bộ sinh số giả ngẫu nhiên
+    tr: sözde rastgele üreteç
   forms:
     en: [pseudorandom generators, random number generator]
   home: P1/13-simulation/01-sim-generators
@@ -789,6 +898,7 @@
   term:
     en: alias table
     vi: bảng bí danh
+    tr: takma ad tablosu
   forms:
     en: [alias tables, alias method]
   home: P1/13-simulation/03-sim-discrete
@@ -797,14 +907,17 @@
   term:
     en: rejection sampler
     vi: bộ lấy mẫu loại bỏ
+    tr: reddetme örnekleyicisi
   forms:
     en: [rejection samplers, rejection sampling]
+    tr: [reddetme örneklemesi]
   home: P1/13-simulation/04-sim-rejection
   prerequisites: [density, uniform-distribution, geometric-distribution]
 - id: monte-carlo-estimator
   term:
     en: Monte Carlo estimator
     vi: ước lượng Monte Carlo
+    tr: Monte Carlo kestiricisi
   forms:
     en: [Monte Carlo estimators]
   home: P1/13-simulation/06-sim-monte-carlo
@@ -813,6 +926,7 @@
   term:
     en: chi-squared statistic
     vi: thống kê khi bình phương
+    tr: ki-kare istatistiği
   home: P1/13-simulation/08-sim-testing
   prerequisites: [binomial-distribution, chi-squared-distribution]
 # P2 Statistics, Chapter 1
@@ -820,6 +934,7 @@
   term:
     en: i.i.d. sample
     vi: mẫu độc lập cùng phân phối
+    tr: b.a.d. örneklem
   forms:
     en: [i.i.d. samples, iid sample]
   home: P2/01-descriptive-statistics/01-desc-samples
@@ -828,6 +943,7 @@
   term:
     en: sample variance
     vi: phương sai mẫu
+    tr: örneklem varyansı
   forms:
     en: [sample variances]
   home: P2/01-descriptive-statistics/02-desc-summaries
@@ -836,6 +952,7 @@
   term:
     en: trimmed mean
     vi: trung bình cắt tỉa
+    tr: kırpılmış ortalama
   forms:
     en: [trimmed means]
   home: P2/01-descriptive-statistics/02-desc-summaries
@@ -844,6 +961,7 @@
   term:
     en: median absolute deviation
     vi: độ lệch tuyệt đối trung vị
+    tr: ortanca mutlak sapma
   forms:
     en: [median absolute deviations, MAD]
   home: P2/01-descriptive-statistics/02-desc-summaries
@@ -852,6 +970,7 @@
   term:
     en: order statistic
     vi: thống kê thứ tự
+    tr: sıra istatistiği
   forms:
     en: [order statistics]
   home: P2/01-descriptive-statistics/03-desc-order
@@ -860,6 +979,7 @@
   term:
     en: sample quantile
     vi: phân vị mẫu
+    tr: örneklem kantili
   forms:
     en: [sample quantiles]
   home: P2/01-descriptive-statistics/03-desc-order
@@ -868,6 +988,7 @@
   term:
     en: empirical distribution function
     vi: hàm phân phối thực nghiệm
+    tr: ampirik dağılım fonksiyonu
   forms:
     en: [empirical distribution functions]
   home: P2/01-descriptive-statistics/04-desc-ecdf
@@ -876,12 +997,14 @@
   term:
     en: Glivenko-Cantelli theorem
     vi: định lý Glivenko-Cantelli
+    tr: Glivenko-Cantelli teoremi
   home: P2/01-descriptive-statistics/05-desc-glivenko
   prerequisites: [empirical-distribution-function, almost-sure-convergence]
 - id: kernel-density-estimate
   term:
     en: kernel density estimate
     vi: ước lượng mật độ hạt nhân
+    tr: çekirdek yoğunluk tahmini
   forms:
     en: [kernel density estimates]
   home: P2/01-descriptive-statistics/06-desc-density
@@ -890,6 +1013,7 @@
   term:
     en: bandwidth
     vi: độ rộng băng
+    tr: bant genişliği
   forms:
     en: [bandwidths]
   home: P2/01-descriptive-statistics/06-desc-density
@@ -898,8 +1022,10 @@
   term:
     en: quantile-quantile plot
     vi: biểu đồ phân vị-phân vị
+    tr: kantil-kantil grafiği
   forms:
     en: [quantile-quantile plots, Q-Q plot, QQ plot]
+    tr: [Q-Q grafiği]
   home: P2/01-descriptive-statistics/07-desc-qq
   prerequisites: [sample-quantile, quantile-function]
 
@@ -908,46 +1034,57 @@
   term:
     en: statistical model
     vi: mô hình thống kê
+    tr: istatistiksel model
   forms:
     en: [statistical models, parametric model, parametric models]
+    tr: [parametrik model]
   home: P2/03-point-estimation/01-pest-models
   prerequisites: [distribution, independent-random-variables]
 - id: identifiable-model
   term:
     en: identifiable model
     vi: mô hình khả định
+    tr: tanımlanabilir model
   forms:
     en: [identifiable models, identifiable, identifiability]
+    tr: [tanımlanabilir]
   home: P2/03-point-estimation/01-pest-models
   prerequisites: [statistical-model]
 - id: estimator
   term:
     en: estimator
     vi: ước lượng
+    tr: kestirici
   forms:
     en: [estimators, point estimator, point estimators]
+    tr: [nokta kestirici]
   home: P2/03-point-estimation/02-pest-estimators
   prerequisites: [statistical-model]
 - id: estimator-bias
   term:
     en: bias of an estimator
     vi: độ chệch của ước lượng
+    tr: kestiricinin yanlılığı
   forms:
     en: [bias, biased]
+    tr: [yanlılık, yanlılığı, yanlı]
   home: P2/03-point-estimation/02-pest-estimators
   prerequisites: [estimator, expectation]
 - id: unbiased-estimator
   term:
     en: unbiased estimator
     vi: ước lượng không chệch
+    tr: yansız kestirici
   forms:
     en: [unbiased estimators, unbiased]
+    tr: [yansız]
   home: P2/03-point-estimation/02-pest-estimators
   prerequisites: [estimator-bias]
 - id: mean-squared-error
   term:
     en: mean squared error
     vi: sai số bình phương trung bình
+    tr: hata kareler ortalaması
   forms:
     en: [mean squared errors, MSE]
   home: P2/03-point-estimation/02-pest-estimators
@@ -956,14 +1093,17 @@
   term:
     en: consistent estimator
     vi: ước lượng vững
+    tr: tutarlı kestirici
   forms:
     en: [consistent estimators, strongly consistent, consistency of an estimator]
+    tr: [güçlü tutarlı]
   home: P2/03-point-estimation/03-pest-consistency
   prerequisites: [estimator, convergence-in-probability, almost-sure-convergence]
 - id: method-of-moments
   term:
     en: method of moments
     vi: phương pháp mômen
+    tr: momentler yöntemi
   forms:
     en: [method of moments estimator, moment estimator, moment estimators]
   home: P2/03-point-estimation/04-pest-moments
@@ -972,22 +1112,27 @@
   term:
     en: sufficient statistic
     vi: thống kê đủ
+    tr: yeterli istatistik
   forms:
     en: [sufficient statistics, sufficient, sufficiency]
+    tr: [yeterli]
   home: P2/03-point-estimation/05-pest-sufficiency
   prerequisites: [statistical-model, conditional-expectation]
 - id: exponential-family
   term:
     en: exponential family
     vi: họ mũ
+    tr: üstel aile
   forms:
     en: [exponential families, natural parameter, log-normalizer]
+    tr: [doğal parametre, log-normalleştirici]
   home: P2/03-point-estimation/06-pest-exponential-families
   prerequisites: [statistical-model, density, sufficient-statistic]
 - id: rao-blackwell-theorem
   term:
     en: Rao-Blackwell theorem
     vi: định lý Rao-Blackwell
+    tr: Rao-Blackwell teoremi
   forms:
     en: [Rao-Blackwellization]
   home: P2/03-point-estimation/07-pest-rao-blackwell
@@ -996,6 +1141,7 @@
   term:
     en: complete statistic
     vi: thống kê đầy đủ
+    tr: tam istatistik
   forms:
     en: [complete statistics, complete sufficient statistic]
   home: P2/03-point-estimation/07-pest-rao-blackwell
@@ -1004,6 +1150,7 @@
   term:
     en: minimum variance unbiased estimator
     vi: ước lượng không chệch phương sai nhỏ nhất
+    tr: en küçük varyanslı yansız kestirici
   forms:
     en: [minimum variance unbiased estimators, UMVU estimator, UMVUE]
   home: P2/03-point-estimation/07-pest-rao-blackwell
@@ -1013,6 +1160,7 @@
   term:
     en: statistic
     vi: thống kê
+    tr: istatistik
   forms:
     en: [statistics]
   home: P2/02-sampling-laws/01-sdist-statistics
@@ -1022,6 +1170,7 @@
   term:
     en: sampling distribution
     vi: phân phối mẫu
+    tr: örnekleme dağılımı
   forms:
     en: [sampling distributions]
   home: P2/02-sampling-laws/01-sdist-statistics
@@ -1031,6 +1180,7 @@
   term:
     en: covariance matrix
     vi: ma trận hiệp phương sai
+    tr: kovaryans matrisi
   forms:
     en: [covariance matrices]
   home: P2/02-sampling-laws/02-sdist-mvn
@@ -1039,6 +1189,7 @@
   term:
     en: multivariate normal distribution
     vi: phân phối chuẩn nhiều chiều
+    tr: çok değişkenli normal dağılım
   forms:
     en: [multivariate normal distributions, multivariate normal law, normal vector, normal vectors]
   home: P2/02-sampling-laws/02-sdist-mvn
@@ -1048,6 +1199,7 @@
   term:
     en: Helmert matrix
     vi: ma trận Helmert
+    tr: Helmert matrisi
   forms:
     en: [Helmert matrices]
   home: P2/02-sampling-laws/03-sdist-orthogonal
@@ -1056,6 +1208,7 @@
   term:
     en: t distribution
     vi: phân phối t
+    tr: t dağılımı
   forms:
     en: [t law, Student's t distribution]
   home: P2/02-sampling-laws/06-sdist-t
@@ -1065,6 +1218,7 @@
   term:
     en: studentized mean
     vi: trung bình chuẩn hóa Student
+    tr: studentlaştırılmış ortalama
   forms:
     en: [studentized means]
   home: P2/02-sampling-laws/06-sdist-t
@@ -1073,6 +1227,7 @@
   term:
     en: F distribution
     vi: phân phối F
+    tr: F dağılımı
   forms:
     en: [F law, Snedecor's F distribution]
   home: P2/02-sampling-laws/07-sdist-f
@@ -1081,6 +1236,7 @@
   term:
     en: Slutsky's theorem
     vi: định lý Slutsky
+    tr: Slutsky teoremi
   forms:
     en: [Slutsky theorem]
   home: P2/02-sampling-laws/08-sdist-large-samples
@@ -1090,6 +1246,7 @@
   term:
     en: delta method
     vi: phương pháp delta
+    tr: delta yöntemi
   home: P2/02-sampling-laws/08-sdist-large-samples
   prerequisites: [convergence-in-distribution, derivative, slutsky-theorem]
 # P2 Statistics, Chapter 4
@@ -1097,6 +1254,7 @@
   term:
     en: likelihood
     vi: hàm hợp lý
+    tr: olabilirlik fonksiyonu
   forms:
     en: [likelihood function, likelihood functions, likelihoods]
   home: P2/04-maximum-likelihood/01-mle-likelihood
@@ -1105,6 +1263,7 @@
   term:
     en: log-likelihood
     vi: hàm log hợp lý
+    tr: log-olabilirlik
   forms:
     en: [log-likelihoods, log-likelihood function]
   home: P2/04-maximum-likelihood/01-mle-likelihood
@@ -1113,22 +1272,27 @@
   term:
     en: maximum likelihood estimator
     vi: ước lượng hợp lý cực đại
+    tr: en çok olabilirlik kestiricisi
   forms:
     en: [maximum likelihood estimators, maximum likelihood estimate, maximum likelihood estimates, MLE]
+    tr: [en çok olabilirlik tahmini]
   home: P2/04-maximum-likelihood/02-mle-estimators
   prerequisites: [likelihood-function, estimator]
 - id: score-function
   term:
     en: score
     vi: hàm điểm
+    tr: skor
   forms:
     en: [score function, score functions, scores]
+    tr: [skor fonksiyonu]
   home: P2/04-maximum-likelihood/03-mle-information
   prerequisites: [log-likelihood]
 - id: fisher-information
   term:
     en: Fisher information
     vi: thông tin Fisher
+    tr: Fisher bilgisi
   forms:
     en: [Fisher information matrix, information matrix]
   home: P2/04-maximum-likelihood/03-mle-information
@@ -1137,6 +1301,7 @@
   term:
     en: Cramér-Rao bound
     vi: cận Cramér-Rao
+    tr: Cramér-Rao alt sınırı
   forms:
     en: [Cramér-Rao inequality, information inequality, Cramer-Rao bound]
   home: P2/04-maximum-likelihood/04-mle-cramer-rao
@@ -1145,6 +1310,7 @@
   term:
     en: efficient estimator
     vi: ước lượng hiệu quả
+    tr: etkin kestirici
   forms:
     en: [efficient estimators]
   home: P2/04-maximum-likelihood/04-mle-cramer-rao
@@ -1153,6 +1319,7 @@
   term:
     en: Kullback-Leibler divergence
     vi: độ phân kỳ Kullback-Leibler
+    tr: Kullback-Leibler ıraksaması
   forms:
     en: [KL divergence, relative entropy, Kullback-Leibler divergences]
   home: P2/04-maximum-likelihood/05-mle-consistency
@@ -1162,14 +1329,17 @@
   term:
     en: asymptotically normal estimator
     vi: ước lượng chuẩn tiệm cận
+    tr: asimptotik normal kestirici
   forms:
     en: [asymptotically normal estimators, asymptotically normal, asymptotic normality]
+    tr: [asimptotik normal]
   home: P2/04-maximum-likelihood/06-mle-asymptotic
   prerequisites: [estimator, convergence-in-distribution, normal-distribution]
 - id: fisher-scoring
   term:
     en: Fisher scoring
     vi: phương pháp điểm Fisher
+    tr: Fisher skorlama yöntemi
   forms:
     en: [method of scoring]
   home: P2/04-maximum-likelihood/07-mle-computing
@@ -1178,6 +1348,7 @@
   term:
     en: observed information
     vi: thông tin quan sát
+    tr: gözlenen bilgi
   forms:
     en: [observed Fisher information]
   home: P2/04-maximum-likelihood/08-mle-standard-errors
@@ -1186,6 +1357,7 @@
   term:
     en: profile likelihood
     vi: hàm hợp lý profile
+    tr: profil olabilirlik
   forms:
     en: [profile log-likelihood, profile likelihoods]
   home: P2/04-maximum-likelihood/08-mle-standard-errors
@@ -1196,6 +1368,7 @@
   term:
     en: coverage probability
     vi: xác suất phủ
+    tr: kapsama olasılığı
   forms:
     en: [coverage probabilities]
   home: P2/05-interval-estimation/01-cint-meaning
@@ -1204,14 +1377,17 @@
   term:
     en: pivot
     vi: đại lượng trục
+    tr: pivot
   forms:
     en: [pivots, pivotal quantity, pivotal quantities]
+    tr: [pivot nicelik]
   home: P2/05-interval-estimation/02-cint-pivots
   prerequisites: [statistical-model, confidence-interval]
 - id: t-interval
   term:
     en: t interval
     vi: khoảng t
+    tr: t aralığı
   forms:
     en: [t intervals, Student t interval]
   home: P2/05-interval-estimation/02-cint-pivots
@@ -1220,6 +1396,7 @@
   term:
     en: pooled variance
     vi: phương sai gộp
+    tr: birleştirilmiş varyans
   forms:
     en: [pooled variances, pooled sample variance]
   home: P2/05-interval-estimation/03-cint-two-samples
@@ -1228,6 +1405,7 @@
   term:
     en: Welch interval
     vi: khoảng Welch
+    tr: Welch aralığı
   forms:
     en: [Welch intervals, Welch's interval]
   home: P2/05-interval-estimation/03-cint-two-samples
@@ -1236,6 +1414,7 @@
   term:
     en: Wald interval
     vi: khoảng Wald
+    tr: Wald aralığı
   forms:
     en: [Wald intervals]
   home: P2/05-interval-estimation/04-cint-proportion
@@ -1244,6 +1423,7 @@
   term:
     en: Wilson score interval
     vi: khoảng điểm Wilson
+    tr: Wilson skor aralığı
   forms:
     en: [Wilson score intervals, Wilson interval, Wilson intervals]
   home: P2/05-interval-estimation/04-cint-proportion
@@ -1252,6 +1432,7 @@
   term:
     en: Clopper-Pearson interval
     vi: khoảng Clopper-Pearson
+    tr: Clopper-Pearson aralığı
   forms:
     en: [Clopper-Pearson intervals, exact binomial interval]
   home: P2/05-interval-estimation/04-cint-proportion
@@ -1260,6 +1441,7 @@
   term:
     en: variance-stabilizing transformation
     vi: phép biến đổi ổn định phương sai
+    tr: varyans dengeleyici dönüşüm
   forms:
     en: [variance-stabilizing transformations, variance-stabilizing transform]
   home: P2/05-interval-estimation/05-cint-wald
@@ -1268,6 +1450,7 @@
   term:
     en: likelihood interval
     vi: khoảng hợp lý
+    tr: olabilirlik aralığı
   forms:
     en: [likelihood intervals]
   home: P2/05-interval-estimation/06-cint-likelihood
@@ -1276,6 +1459,7 @@
   term:
     en: prediction interval
     vi: khoảng dự báo
+    tr: öngörü aralığı
   forms:
     en: [prediction intervals]
   home: P2/05-interval-estimation/07-cint-prediction
@@ -1284,6 +1468,7 @@
   term:
     en: simultaneous coverage
     vi: độ phủ đồng thời
+    tr: eşzamanlı kapsama
   forms:
     en: [simultaneous confidence level, simultaneous level]
   home: P2/05-interval-estimation/08-cint-simultaneous
@@ -1293,14 +1478,17 @@
   term:
     en: linear regression model
     vi: mô hình hồi quy tuyến tính
+    tr: doğrusal regresyon modeli
   forms:
     en: [linear regression models, linear model, linear models, normal linear regression model]
+    tr: [doğrusal model]
   home: P2/10-least-squares-regression/02-ols-model
   prerequisites: [random-vector, expectation, covariance-matrix, rank-of-matrix]
 - id: design-matrix
   term:
     en: design matrix
     vi: ma trận thiết kế
+    tr: tasarım matrisi
   forms:
     en: [design matrices]
   home: P2/10-least-squares-regression/02-ols-model
@@ -1309,22 +1497,27 @@
   term:
     en: indicator regressor
     vi: biến hồi quy chỉ thị
+    tr: gösterge regresörü
   forms:
     en: [indicator regressors, indicator column, indicator columns, dummy variable, dummy variables]
+    tr: [kukla değişken]
   home: P2/10-least-squares-regression/02-ols-model
   prerequisites: [design-matrix]
 - id: least-squares-estimator
   term:
     en: least squares estimator
     vi: ước lượng bình phương tối thiểu
+    tr: en küçük kareler kestiricisi
   forms:
     en: [least squares estimators, least squares estimate, least squares estimates, OLS estimator]
+    tr: [en küçük kareler tahmini]
   home: P2/10-least-squares-regression/03-ols-estimator
   prerequisites: [linear-regression-model, estimator, least-squares-solution, normal-equations]
 - id: hat-matrix
   term:
     en: hat matrix
     vi: ma trận mũ
+    tr: şapka matrisi
   forms:
     en: [hat matrices]
   home: P2/10-least-squares-regression/03-ols-estimator
@@ -1333,6 +1526,7 @@
   term:
     en: fitted value
     vi: giá trị khớp
+    tr: uyum değeri
   forms:
     en: [fitted values]
   home: P2/10-least-squares-regression/03-ols-estimator
@@ -1341,6 +1535,7 @@
   term:
     en: standardized residual
     vi: phần dư chuẩn hóa
+    tr: standartlaştırılmış artık
   forms:
     en: [standardized residuals]
   home: P2/10-least-squares-regression/06-ols-diagnostics
@@ -1349,6 +1544,7 @@
   term:
     en: hat value
     vi: giá trị mũ
+    tr: şapka değeri
   forms:
     en: [hat values]
   home: P2/10-least-squares-regression/06-ols-diagnostics
@@ -1357,6 +1553,7 @@
   term:
     en: Cook's distance
     vi: khoảng cách Cook
+    tr: Cook uzaklığı
   forms:
     en: [Cook's distances]
   home: P2/10-least-squares-regression/06-ols-diagnostics
@@ -1365,6 +1562,7 @@
   term:
     en: multicollinearity
     vi: đa cộng tuyến
+    tr: çoklu doğrusal bağlantı
   forms:
     en: [collinearity, collinear regressors]
   home: P2/10-least-squares-regression/07-ols-ridge
@@ -1373,6 +1571,7 @@
   term:
     en: variance inflation factor
     vi: hệ số phóng đại phương sai
+    tr: varyans şişirme faktörü
   forms:
     en: [variance inflation factors, VIF]
   home: P2/10-least-squares-regression/07-ols-ridge
@@ -1381,6 +1580,7 @@
   term:
     en: ridge regression
     vi: hồi quy ridge
+    tr: ridge regresyonu
   forms:
     en: [ridge estimator, ridge estimators, ridge estimate]
   home: P2/10-least-squares-regression/07-ols-ridge
@@ -1389,6 +1589,7 @@
   term:
     en: cross-validation
     vi: kiểm định chéo
+    tr: çapraz doğrulama
   forms:
     en: [leave-one-out cross-validation, cross-validation error]
   home: P2/10-least-squares-regression/08-ols-model-choice
@@ -1397,6 +1598,7 @@
   term:
     en: adjusted R squared
     vi: R bình phương hiệu chỉnh
+    tr: düzeltilmiş R kare
   forms:
     en: [adjusted R-squared, adjusted coefficient of determination]
   home: P2/10-least-squares-regression/08-ols-model-choice
@@ -1406,6 +1608,7 @@
   term:
     en: statistical functional
     vi: phiếm hàm thống kê
+    tr: istatistiksel fonksiyonel
   forms:
     en: [statistical functionals, functional of the law]
   home: P2/09-bootstrap/01-boot-plug-in
@@ -1414,14 +1617,17 @@
   term:
     en: plug-in principle
     vi: nguyên lý thế vào
+    tr: yerine koyma ilkesi
   forms:
     en: [plug-in estimate, plug-in estimates, plug-in estimator]
+    tr: [yerine koyma tahmini]
   home: P2/09-bootstrap/01-boot-plug-in
   prerequisites: [statistical-functional, empirical-distribution-function, estimator]
 - id: bootstrap
   term:
     en: bootstrap
     vi: bootstrap
+    tr: bootstrap
   forms:
     en: [the bootstrap, nonparametric bootstrap, bootstrap method]
   home: P2/09-bootstrap/02-boot-idea
@@ -1430,6 +1636,7 @@
   term:
     en: bootstrap sample
     vi: mẫu bootstrap
+    tr: bootstrap örneklemi
   forms:
     en: [bootstrap samples, resample, resamples]
   home: P2/09-bootstrap/02-boot-idea
@@ -1438,6 +1645,7 @@
   term:
     en: bootstrap distribution
     vi: phân phối bootstrap
+    tr: bootstrap dağılımı
   forms:
     en: [bootstrap law, bootstrap distributions]
   home: P2/09-bootstrap/02-boot-idea
@@ -1446,6 +1654,7 @@
   term:
     en: bootstrap standard error
     vi: sai số chuẩn bootstrap
+    tr: bootstrap standart hatası
   forms:
     en: [bootstrap standard errors]
   home: P2/09-bootstrap/03-boot-standard-error
@@ -1454,14 +1663,17 @@
   term:
     en: bootstrap percentile interval
     vi: khoảng phân vị bootstrap
+    tr: bootstrap yüzdelik aralığı
   forms:
     en: [percentile interval, percentile intervals]
+    tr: [yüzdelik aralık]
   home: P2/09-bootstrap/04-boot-intervals
   prerequisites: [bootstrap-distribution, sample-quantile, confidence-interval]
 - id: bootstrap-t-interval
   term:
     en: bootstrap-t interval
     vi: khoảng bootstrap-t
+    tr: bootstrap-t aralığı
   forms:
     en: [bootstrap-t intervals, studentized bootstrap interval]
   home: P2/09-bootstrap/04-boot-intervals
@@ -1470,6 +1682,7 @@
   term:
     en: parametric bootstrap
     vi: bootstrap tham số
+    tr: parametrik bootstrap
   forms:
     en: [the parametric bootstrap]
   home: P2/09-bootstrap/06-boot-parametric
@@ -1478,6 +1691,7 @@
   term:
     en: jackknife
     vi: phương pháp jackknife
+    tr: jackknife
   forms:
     en: [the jackknife, jackknife estimate, leave-one-out estimate]
   home: P2/09-bootstrap/07-boot-jackknife
@@ -1487,14 +1701,17 @@
   term:
     en: statistical hypothesis
     vi: giả thuyết thống kê
+    tr: istatistiksel hipotez
   forms:
     en: [statistical hypotheses, simple hypothesis, composite hypothesis]
+    tr: [basit hipotez, bileşik hipotez]
   home: P2/06-hypothesis-tests/01-hyt-logic
   prerequisites: [statistical-model]
 - id: null-hypothesis
   term:
     en: null hypothesis
     vi: giả thuyết không
+    tr: sıfır hipotezi
   forms:
     en: [null hypotheses, "null"]
   home: P2/06-hypothesis-tests/01-hyt-logic
@@ -1504,6 +1721,7 @@
   term:
     en: alternative hypothesis
     vi: giả thuyết đối
+    tr: alternatif hipotez
   forms:
     en: [alternative hypotheses]
   home: P2/06-hypothesis-tests/01-hyt-logic
@@ -1513,6 +1731,7 @@
   term:
     en: test statistic
     vi: thống kê kiểm định
+    tr: test istatistiği
   forms:
     en: [test statistics]
   home: P2/06-hypothesis-tests/01-hyt-logic
@@ -1522,22 +1741,27 @@
   term:
     en: rejection region
     vi: miền bác bỏ
+    tr: ret bölgesi
   forms:
     en: [rejection regions, critical region, critical regions]
+    tr: [kritik bölge]
   home: P2/06-hypothesis-tests/01-hyt-logic
   prerequisites: [test-statistic]
 - id: size-of-test
   term:
     en: size
     vi: kích thước của kiểm định
+    tr: büyüklük
   forms:
     en: [size of a test, sizes of tests]
+    tr: [büyüklüğü]
   home: P2/06-hypothesis-tests/01-hyt-logic
   prerequisites: [rejection-region, null-hypothesis]
 - id: significance-level
   term:
     en: significance level
     vi: mức ý nghĩa
+    tr: anlamlılık düzeyi
   forms:
     en: [significance levels, level of a test]
   home: P2/06-hypothesis-tests/01-hyt-logic
@@ -1547,6 +1771,7 @@
   term:
     en: power function
     vi: hàm lực
+    tr: güç fonksiyonu
   forms:
     en: [power functions]
   home: P2/06-hypothesis-tests/01-hyt-logic
@@ -1555,6 +1780,7 @@
   term:
     en: p-value
     vi: giá trị p
+    tr: p-değeri
   forms:
     en: [p-values]
   home: P2/06-hypothesis-tests/02-hyt-p-values
@@ -1564,6 +1790,7 @@
   term:
     en: randomized test
     vi: kiểm định ngẫu nhiên hóa
+    tr: rastgeleleştirilmiş test
   forms:
     en: [randomized tests, test function]
   home: P2/06-hypothesis-tests/03-hyt-neyman-pearson
@@ -1572,6 +1799,7 @@
   term:
     en: Neyman-Pearson lemma
     vi: bổ đề Neyman-Pearson
+    tr: Neyman-Pearson lemması
   forms:
     en: [fundamental lemma]
   home: P2/06-hypothesis-tests/03-hyt-neyman-pearson
@@ -1580,6 +1808,7 @@
   term:
     en: uniformly most powerful test
     vi: kiểm định mạnh nhất đều
+    tr: düzgün en güçlü test
   forms:
     en: [UMP test, UMP tests, uniformly most powerful tests]
   home: P2/06-hypothesis-tests/04-hyt-ump
@@ -1588,6 +1817,7 @@
   term:
     en: monotone likelihood ratio
     vi: tỉ số hợp lý đơn điệu
+    tr: monoton olabilirlik oranı
   forms:
     en: [monotone likelihood ratios]
   home: P2/06-hypothesis-tests/04-hyt-ump
@@ -1596,6 +1826,7 @@
   term:
     en: t test
     vi: kiểm định t
+    tr: t testi
   forms:
     en: [t tests, one-sample t test, paired t test, Student t test]
   home: P2/06-hypothesis-tests/05-hyt-t-tests
@@ -1604,6 +1835,7 @@
   term:
     en: two-sample t test
     vi: kiểm định t hai mẫu
+    tr: iki örneklem t testi
   forms:
     en: [two-sample t tests, pooled t test]
   home: P2/06-hypothesis-tests/05-hyt-t-tests
@@ -1612,6 +1844,7 @@
   term:
     en: "Welch's test"
     vi: kiểm định Welch
+    tr: Welch testi
   forms:
     en: [Welch test, Welch t test]
   home: P2/06-hypothesis-tests/05-hyt-t-tests
@@ -1620,6 +1853,7 @@
   term:
     en: likelihood ratio test
     vi: kiểm định tỉ số hợp lý
+    tr: olabilirlik oranı testi
   forms:
     en: [likelihood ratio tests, likelihood ratio statistic]
   home: P2/06-hypothesis-tests/06-hyt-likelihood-ratio
@@ -1628,6 +1862,7 @@
   term:
     en: "Wilks's theorem"
     vi: định lý Wilks
+    tr: Wilks teoremi
   forms:
     en: [Wilks theorem]
   home: P2/06-hypothesis-tests/06-hyt-likelihood-ratio
@@ -1636,6 +1871,7 @@
   term:
     en: goodness-of-fit test
     vi: kiểm định độ phù hợp
+    tr: uyum iyiliği testi
   forms:
     en: [goodness-of-fit tests, Pearson's test, chi-squared test of fit]
   home: P2/06-hypothesis-tests/07-hyt-chi-squared
@@ -1644,14 +1880,17 @@
   term:
     en: chi-squared test of independence
     vi: kiểm định khi bình phương về tính độc lập
+    tr: ki-kare bağımsızlık testi
   forms:
     en: [test of independence, tests of independence]
+    tr: [bağımsızlık testi]
   home: P2/06-hypothesis-tests/07-hyt-chi-squared
   prerequisites: [goodness-of-fit-test]
 - id: family-wise-error-rate
   term:
     en: family-wise error rate
     vi: tỉ lệ sai lầm theo họ
+    tr: aile bazında hata oranı
   forms:
     en: [family-wise error, familywise error rate]
   home: P2/06-hypothesis-tests/08-hyt-duality
@@ -1660,6 +1899,7 @@
   term:
     en: Holm procedure
     vi: thủ tục Holm
+    tr: Holm yöntemi
   forms:
     en: [Holm's procedure]
   home: P2/06-hypothesis-tests/08-hyt-duality
@@ -1669,16 +1909,20 @@
   term:
     en: prior distribution
     vi: phân phối tiên nghiệm
+    tr: önsel dağılım
   forms:
     en: [prior distributions, prior, priors, prior density]
+    tr: [önsel]
   home: P2/07-bayesian-inference/01-conj-posterior
   prerequisites: [distribution, density, conditional-density]
 - id: posterior-distribution
   term:
     en: posterior distribution
     vi: phân phối hậu nghiệm
+    tr: sonsal dağılım
   forms:
     en: [posterior distributions, posterior, posteriors, posterior density]
+    tr: [sonsal]
   home: P2/07-bayesian-inference/01-conj-posterior
   prerequisites: [prior-distribution, conditional-density, likelihood-function]
   mathlib: ProbabilityTheory.posterior
@@ -1686,6 +1930,7 @@
   term:
     en: conjugate prior
     vi: tiên nghiệm liên hợp
+    tr: eşlenik önsel
   forms:
     en: [conjugate priors, conjugate family, conjugate families]
   home: P2/07-bayesian-inference/03-conj-families
@@ -1694,6 +1939,7 @@
   term:
     en: posterior mean
     vi: kỳ vọng hậu nghiệm
+    tr: sonsal ortalama
   forms:
     en: [posterior means]
   home: P2/07-bayesian-inference/04-conj-summaries
@@ -1702,6 +1948,7 @@
   term:
     en: credible interval
     vi: khoảng tin cậy Bayes
+    tr: inanılır aralık
   forms:
     en: [credible intervals, credible set, credible sets]
   home: P2/07-bayesian-inference/04-conj-summaries
@@ -1710,6 +1957,7 @@
   term:
     en: highest posterior density interval
     vi: khoảng mật độ hậu nghiệm cao nhất
+    tr: en yüksek sonsal yoğunluk aralığı
   forms:
     en: [highest posterior density intervals, HPD interval, HPD intervals, HPD set]
   home: P2/07-bayesian-inference/04-conj-summaries
@@ -1718,6 +1966,7 @@
   term:
     en: loss function
     vi: hàm tổn thất
+    tr: kayıp fonksiyonu
   forms:
     en: [loss functions, loss, squared loss, absolute loss]
   home: P2/07-bayesian-inference/05-conj-decision
@@ -1726,8 +1975,10 @@
   term:
     en: Bayes estimator
     vi: ước lượng Bayes
+    tr: Bayes kestiricisi
   forms:
     en: [Bayes estimators, Bayes estimate]
+    tr: [Bayes tahmini]
   home: P2/07-bayesian-inference/05-conj-decision
   prerequisites: [bayes-risk, posterior-distribution]
   mathlib: ProbabilityTheory.IsBayesEstimator
@@ -1735,6 +1986,7 @@
   term:
     en: Bayes risk
     vi: rủi ro Bayes
+    tr: Bayes riski
   forms:
     en: [Bayes risks]
   home: P2/07-bayesian-inference/05-conj-decision
@@ -1744,6 +1996,7 @@
   term:
     en: posterior predictive distribution
     vi: phân phối dự báo hậu nghiệm
+    tr: sonsal öngörü dağılımı
   forms:
     en: [posterior predictive distributions, predictive law, predictive distribution]
   home: P2/07-bayesian-inference/06-conj-predictive
@@ -1752,6 +2005,7 @@
   term:
     en: beta-binomial distribution
     vi: phân phối beta-nhị thức
+    tr: beta-binom dağılımı
   forms:
     en: [beta-binomial law, beta-binomial distributions]
   home: P2/07-bayesian-inference/06-conj-predictive
@@ -1760,6 +2014,7 @@
   term:
     en: improper prior
     vi: tiên nghiệm phi chính quy
+    tr: uygun olmayan önsel
   forms:
     en: [improper priors]
   home: P2/07-bayesian-inference/07-conj-priors
@@ -1768,6 +2023,7 @@
   term:
     en: Jeffreys prior
     vi: tiên nghiệm Jeffreys
+    tr: Jeffreys önseli
   forms:
     en: [Jeffreys priors, Jeffreys's prior]
   home: P2/07-bayesian-inference/07-conj-priors
@@ -1776,6 +2032,7 @@
   term:
     en: Bayes factor
     vi: hệ số Bayes
+    tr: Bayes faktörü
   forms:
     en: [Bayes factors]
   home: P2/07-bayesian-inference/09-conj-large-samples
@@ -1785,6 +2042,7 @@
   term:
     en: exchangeable
     vi: hoán đổi được
+    tr: değiştirilebilir
   forms:
     en: [exchangeable random variables, exchangeability]
   home: P2/08-rank-permutation-tests/01-perm-symmetry
@@ -1793,14 +2051,17 @@
   term:
     en: rank statistic
     vi: thống kê hạng
+    tr: rank istatistiği
   forms:
     en: [rank statistics, rank test, rank tests]
+    tr: [rank testi]
   home: P2/08-rank-permutation-tests/01-perm-symmetry
   prerequisites: [statistic, sample-order-statistic]
 - id: permutation-distribution
   term:
     en: permutation distribution
     vi: phân phối hoán vị
+    tr: permütasyon dağılımı
   forms:
     en: [permutation law, permutation distributions]
   home: P2/08-rank-permutation-tests/01-perm-symmetry
@@ -1809,6 +2070,7 @@
   term:
     en: sign test
     vi: kiểm định dấu
+    tr: işaret testi
   forms:
     en: [sign tests]
   home: P2/08-rank-permutation-tests/02-perm-sign
@@ -1817,14 +2079,17 @@
   term:
     en: Wilcoxon signed-rank test
     vi: kiểm định hạng có dấu Wilcoxon
+    tr: Wilcoxon işaretli sıra testi
   forms:
     en: [signed-rank test, signed-rank tests, signed-rank statistic]
+    tr: [işaretli sıra testi]
   home: P2/08-rank-permutation-tests/03-perm-signed-rank
   prerequisites: [rank-statistic, sign-test, probability-generating-function]
 - id: hodges-lehmann-estimator
   term:
     en: Hodges-Lehmann estimator
     vi: ước lượng Hodges-Lehmann
+    tr: Hodges-Lehmann kestiricisi
   forms:
     en: [Hodges-Lehmann estimate, Hodges-Lehmann estimates]
   home: P2/08-rank-permutation-tests/03-perm-signed-rank
@@ -1833,14 +2098,17 @@
   term:
     en: rank-sum test
     vi: kiểm định tổng hạng
+    tr: sıra toplamı testi
   forms:
     en: [Wilcoxon rank-sum test, Mann-Whitney test, Mann-Whitney U test, rank-sum tests]
+    tr: [Wilcoxon sıra toplamı testi, Mann-Whitney testi]
   home: P2/08-rank-permutation-tests/04-perm-rank-sum
   prerequisites: [rank-statistic, hypergeometric-distribution]
 - id: permutation-test
   term:
     en: permutation test
     vi: kiểm định hoán vị
+    tr: permütasyon testi
   forms:
     en: [permutation tests, randomization test, randomization tests]
   home: P2/08-rank-permutation-tests/05-perm-permutation
@@ -1849,6 +2117,7 @@
   term:
     en: Kruskal-Wallis test
     vi: kiểm định Kruskal-Wallis
+    tr: Kruskal-Wallis testi
   forms:
     en: [Kruskal-Wallis statistic]
   home: P2/08-rank-permutation-tests/06-perm-kruskal
@@ -1857,6 +2126,7 @@
   term:
     en: Spearman rank correlation
     vi: hệ số tương quan hạng Spearman
+    tr: Spearman sıra korelasyonu
   forms:
     en: [Spearman's rho, Spearman correlation, rank correlation]
   home: P2/08-rank-permutation-tests/06-perm-kruskal
@@ -1865,6 +2135,7 @@
   term:
     en: Kendall's tau
     vi: hệ số tau Kendall
+    tr: Kendall tau
   forms:
     en: [Kendall tau, Kendall rank correlation]
   home: P2/08-rank-permutation-tests/06-perm-kruskal
@@ -1873,6 +2144,7 @@
   term:
     en: Kolmogorov-Smirnov test
     vi: kiểm định Kolmogorov-Smirnov
+    tr: Kolmogorov-Smirnov testi
   forms:
     en: [Kolmogorov-Smirnov statistic, KS test]
   home: P2/08-rank-permutation-tests/07-perm-ks
@@ -1881,6 +2153,7 @@
   term:
     en: asymptotic relative efficiency
     vi: hiệu quả tương đối tiệm cận
+    tr: asimptotik göreli etkinlik
   forms:
     en: [Pitman efficiency, relative efficiency]
   home: P2/08-rank-permutation-tests/08-perm-efficiency
@@ -1890,14 +2163,17 @@
   term:
     en: one-way analysis of variance
     vi: phân tích phương sai một nhân tố
+    tr: tek yönlü varyans analizi
   forms:
     en: [one-way ANOVA, analysis of variance, ANOVA]
+    tr: [varyans analizi]
   home: P2/11-analysis-of-variance/01-anova-one-way
   prerequisites: [normal-distribution, sample-mean, variance]
 - id: treatment-effect
   term:
     en: treatment effect
     vi: hiệu ứng xử lý
+    tr: işlem etkisi
   forms:
     en: [treatment effects, effect of a treatment]
   home: P2/11-analysis-of-variance/01-anova-one-way
@@ -1906,6 +2182,7 @@
   term:
     en: between-group sum of squares
     vi: tổng bình phương giữa các nhóm
+    tr: gruplar arası kareler toplamı
   forms:
     en: [sum of squares between groups, between sum of squares]
   home: P2/11-analysis-of-variance/02-anova-sums-of-squares
@@ -1914,6 +2191,7 @@
   term:
     en: within-group sum of squares
     vi: tổng bình phương trong nhóm
+    tr: gruplar içi kareler toplamı
   forms:
     en: [sum of squares within groups, within sum of squares]
   home: P2/11-analysis-of-variance/02-anova-sums-of-squares
@@ -1922,6 +2200,7 @@
   term:
     en: mean square
     vi: bình phương trung bình
+    tr: kareler ortalaması
   forms:
     en: [mean squares]
   home: P2/11-analysis-of-variance/02-anova-sums-of-squares
@@ -1930,14 +2209,17 @@
   term:
     en: ANOVA table
     vi: bảng ANOVA
+    tr: ANOVA tablosu
   forms:
     en: [ANOVA tables, analysis of variance table]
+    tr: [varyans analizi tablosu]
   home: P2/11-analysis-of-variance/02-anova-sums-of-squares
   prerequisites: [mean-square, f-distribution]
 - id: f-test
   term:
     en: F test
     vi: kiểm định F
+    tr: F testi
   forms:
     en: [F tests, F-test]
   home: P2/11-analysis-of-variance/02-anova-sums-of-squares
@@ -1946,6 +2228,7 @@
   term:
     en: contrast
     vi: tương phản
+    tr: kontrast
   forms:
     en: [contrasts, orthogonal contrasts]
   home: P2/11-analysis-of-variance/04-anova-contrasts
@@ -1954,6 +2237,7 @@
   term:
     en: 'Tukey''s method'
     vi: phương pháp Tukey
+    tr: Tukey yöntemi
   forms:
     en: [Tukey method, studentized range, Tukey intervals]
   home: P2/11-analysis-of-variance/04-anova-contrasts
@@ -1962,6 +2246,7 @@
   term:
     en: 'Scheffé''s method'
     vi: phương pháp Scheffé
+    tr: Scheffé yöntemi
   forms:
     en: [Scheffe method, Scheffé intervals]
   home: P2/11-analysis-of-variance/04-anova-contrasts
@@ -1970,6 +2255,7 @@
   term:
     en: two-way analysis of variance
     vi: phân tích phương sai hai nhân tố
+    tr: iki yönlü varyans analizi
   forms:
     en: [two-way ANOVA, two-way layout]
   home: P2/11-analysis-of-variance/05-anova-two-way
@@ -1978,22 +2264,27 @@
   term:
     en: interaction effect
     vi: hiệu ứng tương tác
+    tr: etkileşim etkisi
   forms:
     en: [interaction, interactions]
+    tr: [etkileşim]
   home: P2/11-analysis-of-variance/05-anova-two-way
   prerequisites: [two-way-anova]
 - id: balanced-design
   term:
     en: balanced design
     vi: thiết kế cân bằng
+    tr: dengeli tasarım
   forms:
     en: [balanced, balanced designs]
+    tr: [dengeli]
   home: P2/11-analysis-of-variance/05-anova-two-way
   prerequisites: [two-way-anova]
 - id: randomized-block-design
   term:
     en: randomized block design
     vi: thiết kế khối ngẫu nhiên
+    tr: rastgele blok tasarımı
   forms:
     en: [randomized block designs, block design, blocking]
   home: P2/11-analysis-of-variance/06-anova-blocks
@@ -2002,6 +2293,7 @@
   term:
     en: normal linear model
     vi: mô hình tuyến tính chuẩn
+    tr: normal doğrusal model
   forms:
     en: [normal linear models, Gaussian linear model, Gaussian linear models]
   home: P2/12-normal-linear-model/01-nlm-model
@@ -2010,6 +2302,7 @@
   term:
     en: linear unbiased estimator
     vi: ước lượng tuyến tính không chệch
+    tr: doğrusal yansız kestirici
   forms:
     en: [linear unbiased estimators]
   home: P2/12-normal-linear-model/02-nlm-linear-unbiased
@@ -2018,6 +2311,7 @@
   term:
     en: best linear unbiased estimator
     vi: ước lượng tuyến tính không chệch tốt nhất
+    tr: en iyi doğrusal yansız kestirici
   forms:
     en: [best linear unbiased estimators, BLUE]
   home: P2/12-normal-linear-model/02-nlm-linear-unbiased
@@ -2026,14 +2320,17 @@
   term:
     en: estimable function
     vi: hàm ước lượng được
+    tr: tahmin edilebilir fonksiyon
   forms:
     en: [estimable functions, estimable]
+    tr: [tahmin edilebilir]
   home: P2/12-normal-linear-model/02-nlm-linear-unbiased
   prerequisites: [linear-unbiased-estimator, row-space]
 - id: gauss-markov-theorem
   term:
     en: Gauss-Markov theorem
     vi: định lý Gauss-Markov
+    tr: Gauss-Markov teoremi
   forms:
     en: [theorem of Gauss and Markov]
   home: P2/12-normal-linear-model/03-nlm-gauss-markov
@@ -2042,6 +2339,7 @@
   term:
     en: generalized least squares
     vi: bình phương tối thiểu tổng quát
+    tr: genelleştirilmiş en küçük kareler
   forms:
     en: [GLS, generalized least squares estimator, Aitken estimator]
   home: P2/12-normal-linear-model/04-nlm-gls
@@ -2050,6 +2348,7 @@
   term:
     en: weighted least squares
     vi: bình phương tối thiểu có trọng số
+    tr: ağırlıklı en küçük kareler
   forms:
     en: [WLS, weighted least squares estimator]
   home: P2/12-normal-linear-model/04-nlm-gls
@@ -2058,14 +2357,17 @@
   term:
     en: noncentral chi-squared distribution
     vi: phân phối khi bình phương không trung tâm
+    tr: merkezî olmayan ki-kare dağılımı
   forms:
     en: [noncentral chi-squared distributions, noncentral chi-squared law, noncentrality parameter]
+    tr: [merkezî olmama parametresi]
   home: P2/12-normal-linear-model/05-nlm-quadratic-forms
   prerequisites: [chi-squared-distribution, multivariate-normal-distribution]
 - id: noncentral-f-distribution
   term:
     en: noncentral F distribution
     vi: phân phối F không trung tâm
+    tr: merkezî olmayan F dağılımı
   forms:
     en: [noncentral F distributions, noncentral F law]
   home: P2/12-normal-linear-model/05-nlm-quadratic-forms
@@ -2074,6 +2376,7 @@
   term:
     en: "Cochran's theorem"
     vi: định lý Cochran
+    tr: Cochran teoremi
   forms:
     en: [Cochran theorem]
   home: P2/12-normal-linear-model/06-nlm-cochran
@@ -2082,22 +2385,27 @@
   term:
     en: general linear hypothesis
     vi: giả thuyết tuyến tính tổng quát
+    tr: genel doğrusal hipotez
   forms:
     en: [general linear hypotheses, linear hypothesis, linear hypotheses]
+    tr: [doğrusal hipotez]
   home: P2/12-normal-linear-model/07-nlm-f-test
   prerequisites: [normal-linear-model, f-distribution, likelihood-ratio-test]
 - id: confidence-ellipsoid
   term:
     en: confidence ellipsoid
     vi: ellipsoid tin cậy
+    tr: güven elipsoidi
   forms:
     en: [confidence ellipsoids, confidence ellipse, confidence ellipses]
+    tr: [güven elipsi]
   home: P2/12-normal-linear-model/08-nlm-ellipsoids
   prerequisites: [confidence-interval, normal-linear-model, f-distribution]
 - id: working-hotelling-band
   term:
     en: Working-Hotelling band
     vi: dải Working-Hotelling
+    tr: Working-Hotelling bandı
   forms:
     en: [Working-Hotelling bands, confidence band for the regression line]
   home: P2/12-normal-linear-model/08-nlm-ellipsoids
@@ -2106,6 +2414,7 @@
   term:
     en: sandwich estimator
     vi: ước lượng sandwich
+    tr: sandviç kestiricisi
   forms:
     en: [sandwich estimators, sandwich standard errors, heteroscedasticity-consistent standard errors]
   home: P2/12-normal-linear-model/09-nlm-robustness
@@ -2114,6 +2423,7 @@
   term:
     en: random element
     vi: phần tử ngẫu nhiên
+    tr: rastgele eleman
   forms:
     en: [random elements]
   home: P3/01-measure-foundations/03-pspace-laws
@@ -2122,6 +2432,7 @@
   term:
     en: σ-algebra generated by a random variable
     vi: σ-đại số sinh bởi biến ngẫu nhiên
+    tr: rastgele değişkenin ürettiği σ-cebir
   forms:
     en: [σ-algebra of a random variable, σ-algebras generated by random variables]
   home: P3/01-measure-foundations/04-pspace-generated
@@ -2130,12 +2441,14 @@
   term:
     en: Doob-Dynkin lemma
     vi: bổ đề Doob-Dynkin
+    tr: Doob-Dynkin lemması
   home: P3/01-measure-foundations/04-pspace-generated
   prerequisites: [generated-sigma-algebra-of-variable, measurable-function]
 - id: singular-continuous-law
   term:
     en: singular continuous law
     vi: phân phối liên tục kỳ dị
+    tr: tekil sürekli dağılım
   forms:
     en: [singular continuous laws, singular continuous distribution]
   home: P3/01-measure-foundations/05-pspace-line
@@ -2144,20 +2457,24 @@
   term:
     en: convergence in mean
     vi: hội tụ theo trung bình
+    tr: ortalamada yakınsama
   forms:
     en: [converges in mean, convergence in L^p, convergence in mean of order p]
+    tr: [ortalamada yakınsar]
   home: P3/02-expectation-integral/06-pexp-modes
   prerequisites: [expectation, convergence-in-probability]
 - id: lyapunov-inequality
   term:
     en: Lyapunov's inequality
     vi: bất đẳng thức Lyapunov
+    tr: Lyapunov eşitsizliği
   home: P3/02-expectation-integral/02-pexp-inequalities
   prerequisites: [moment, expectation]
 - id: de-la-vallee-poussin-criterion
   term:
     en: de la Vallée Poussin criterion
     vi: tiêu chuẩn de la Vallée Poussin
+    tr: de la Vallée Poussin ölçütü
   forms:
     en: [criterion of de la Vallée Poussin]
   home: P3/02-expectation-integral/04-pexp-ui
@@ -2166,12 +2483,14 @@
   term:
     en: Scheffé's lemma
     vi: bổ đề Scheffé
+    tr: Scheffé lemması
   home: P3/02-expectation-integral/05-pexp-vitali
   prerequisites: [density, total-variation-distance, almost-sure-convergence]
 - id: change-of-probability
   term:
     en: change of probability
     vi: phép đổi xác suất
+    tr: olasılık değişimi
   forms:
     en: [changes of probability]
   home: P3/02-expectation-integral/07-pexp-change-measure
@@ -2182,14 +2501,17 @@
   term:
     en: independent σ-algebras
     vi: các σ-đại số độc lập
+    tr: bağımsız σ-cebirler
   forms:
     en: [independent σ-algebra, independence of σ-algebras]
+    tr: [bağımsız σ-cebir]
   home: P3/03-independence-zero-one/01-indep-generators
   prerequisites: [sigma-algebra, mutually-independent]
 - id: tail-sigma-algebra
   term:
     en: tail σ-algebra
     vi: σ-đại số đuôi
+    tr: kuyruk σ-cebiri
   forms:
     en: [tail σ-algebras]
   home: P3/03-independence-zero-one/05-indep-tail
@@ -2198,6 +2520,7 @@
   term:
     en: tail event
     vi: biến cố đuôi
+    tr: kuyruk olayı
   forms:
     en: [tail events]
   home: P3/03-independence-zero-one/05-indep-tail
@@ -2206,6 +2529,7 @@
   term:
     en: Kolmogorov's 0-1 law
     vi: luật 0-1 Kolmogorov
+    tr: Kolmogorov 0-1 yasası
   forms:
     en: [Kolmogorov 0-1 law, 0-1 law of Kolmogorov]
   home: P3/03-independence-zero-one/05-indep-tail
@@ -2214,14 +2538,17 @@
   term:
     en: exchangeable σ-algebra
     vi: σ-đại số khả hoán
+    tr: değiştirilebilir σ-cebir
   forms:
     en: [exchangeable event, exchangeable events]
+    tr: [değiştirilebilir olay]
   home: P3/03-independence-zero-one/06-indep-hewitt-savage
   prerequisites: [sigma-algebra, random-variable, permutation]
 - id: hewitt-savage-zero-one-law
   term:
     en: Hewitt-Savage 0-1 law
     vi: luật 0-1 Hewitt-Savage
+    tr: Hewitt-Savage 0-1 yasası
   forms:
     en: [0-1 law of Hewitt and Savage]
   home: P3/03-independence-zero-one/06-indep-hewitt-savage
@@ -2230,6 +2557,7 @@
   term:
     en: random series
     vi: chuỗi ngẫu nhiên
+    tr: rastgele seri
   forms:
     en: [random series]
   home: P3/04-strong-law/01-slaw-random-series
@@ -2238,6 +2566,7 @@
   term:
     en: Kolmogorov's maximal inequality
     vi: bất đẳng thức cực đại Kolmogorov
+    tr: Kolmogorov maksimal eşitsizliği
   forms:
     en: [maximal inequality of Kolmogorov]
   home: P3/04-strong-law/02-slaw-maximal
@@ -2246,6 +2575,7 @@
   term:
     en: three series theorem
     vi: định lý ba chuỗi
+    tr: üç seri teoremi
   forms:
     en: [Kolmogorov's three series theorem]
   home: P3/04-strong-law/04-slaw-three-series
@@ -2254,6 +2584,7 @@
   term:
     en: Kronecker's lemma
     vi: bổ đề Kronecker
+    tr: Kronecker lemması
   forms:
     en: [lemma of Kronecker]
   home: P3/04-strong-law/05-slaw-kolmogorov
@@ -2262,6 +2593,7 @@
   term:
     en: Kolmogorov's strong law
     vi: luật mạnh Kolmogorov
+    tr: Kolmogorov güçlü yasası
   forms:
     en: [strong law of Kolmogorov]
   home: P3/04-strong-law/05-slaw-kolmogorov
@@ -2270,6 +2602,7 @@
   term:
     en: law of the iterated logarithm
     vi: luật logarit lặp
+    tr: yinelenmiş logaritma yasası
   forms:
     en: [laws of the iterated logarithm]
   home: P3/04-strong-law/07-slaw-uses
@@ -2278,6 +2611,7 @@
   term:
     en: continuity set
     vi: tập liên tục
+    tr: süreklilik kümesi
   forms:
     en: [continuity sets]
   home: P3/05-weak-convergence/02-wconv-portmanteau
@@ -2286,6 +2620,7 @@
   term:
     en: portmanteau theorem
     vi: định lý portmanteau
+    tr: portmanteau teoremi
   home: P3/05-weak-convergence/02-wconv-portmanteau
   prerequisites: [convergence-in-distribution, continuity-set, closed-set, open-set]
   mathlib: MeasureTheory.ProbabilityMeasure.limsup_measure_closed_le_of_tendsto
@@ -2293,12 +2628,14 @@
   term:
     en: continuous mapping theorem
     vi: định lý ánh xạ liên tục
+    tr: sürekli dönüşüm teoremi
   home: P3/05-weak-convergence/03-wconv-mapping
   prerequisites: [convergence-in-distribution, continuous-function]
 - id: helly-selection-theorem
   term:
     en: Helly's selection theorem
     vi: định lý chọn Helly
+    tr: Helly seçim teoremi
   forms:
     en: [Helly selection theorem]
   home: P3/05-weak-convergence/04-wconv-helly
@@ -2307,8 +2644,10 @@
   term:
     en: tight
     vi: chặt
+    tr: sıkı
   forms:
     en: [tight family, tightness]
+    tr: [sıkı aile]
   home: P3/05-weak-convergence/05-wconv-prokhorov
   prerequisites: [probability-measure, compact-set]
   mathlib: MeasureTheory.IsTightMeasureSet
@@ -2316,6 +2655,7 @@
   term:
     en: Prokhorov's theorem
     vi: định lý Prokhorov
+    tr: Prokhorov teoremi
   forms:
     en: [Prokhorov theorem]
   home: P3/05-weak-convergence/05-wconv-prokhorov
@@ -2325,6 +2665,7 @@
   term:
     en: Skorokhod's representation theorem
     vi: định lý biểu diễn Skorokhod
+    tr: Skorokhod temsil teoremi
   forms:
     en: [Skorokhod representation]
   home: P3/05-weak-convergence/06-wconv-skorokhod
@@ -2333,12 +2674,14 @@
   term:
     en: Slutsky's lemma
     vi: bổ đề Slutsky
+    tr: Slutsky lemması
   home: P3/05-weak-convergence/07-wconv-slutsky
   prerequisites: [convergence-in-distribution, convergence-in-probability, continuous-mapping-theorem]
 - id: levy-prokhorov-metric
   term:
     en: Lévy-Prokhorov metric
     vi: metric Lévy-Prokhorov
+    tr: Lévy-Prokhorov metriği
   forms:
     en: [Lévy distance]
   home: P3/05-weak-convergence/07-wconv-slutsky

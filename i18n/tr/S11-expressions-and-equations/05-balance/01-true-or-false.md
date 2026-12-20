@@ -15,7 +15,7 @@ reviewed_by: "Bora Gonul"
 Üçüncü cümle bazı sayılar için doğru, bazıları için yanlıştır. @fig:bal-true-table, $0$ ile $5$ arasındaki sayıları dener. Her sayı için sol taraftaki $2x + 1$ ifadesinin [[value-of-expression|değeri]]ni hesaplarız ve onu sağ taraftaki $7$ ile karşılaştırırız. İki taraf yalnızca bir sütunda aynı değeri verir: $x = 3$.
 
 ::: figure fig:bal-true-table {fig=s11-bal-true-table width=0.75}
-$2x + 1 = 7$ denkleminin iki tarafı, $x = 0$ ile $5$ arasında. Cümle, iki tarafın da $7$ olduğu gölgeli $x = 3$ sütununda doğrudur. Diğer her sütunda yanlıştır.
+$2x + 1 = 7$ denkleminin iki tarafı, $x = 0$ ile $5$ arasında. Cümle, iki tarafın da $7$ olduğu boyalı $x = 3$ sütununda doğrudur. Diğer her sütunda yanlıştır.
 :::
 
 ## Denklemler ve çözümler

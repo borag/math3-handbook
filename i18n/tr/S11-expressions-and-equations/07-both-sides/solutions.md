@@ -109,7 +109,7 @@ Sayıya $n$ deyin. O zaman $5n - 7 = 2n + 8$. Buradan $3n = 15$ ve $n = 5$. Kont
 :::
 
 ::: solution exr:bot-jars
-$d$ gün sonra A kavanozunda $50 + 4d$, B kavanozunda $110 - 2d$ madeni para olur. $50 + 4d = 110 - 2d$ denklemini çözün: $6d = 60$, buradan $d = 10$. 10 gün sonra iki kavanozda da 90 madeni para olur.
+$d$ gün sonra A kavanozunda $50 + 4d$, B kavanozunda $110 - 2d$ madenî para olur. $50 + 4d = 110 - 2d$ denklemini çözün: $6d = 60$, buradan $d = 10$. 10 gün sonra iki kavanozda da 90 madenî para olur.
 :::
 
 ::: solution exr:bot-ages

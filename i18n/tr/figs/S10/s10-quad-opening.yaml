@@ -1,0 +1,7 @@
+# The labels of figs/S10/s10-quad-opening.py in Turkish.
+'east': 'doğu'
+'north': 'kuzey'
+'town hall': 'belediye'
+'$\text{school}\ (3, 2)$': '$\text{okul}\ (3, 2)$'
+'$\text{park}\ (-3, 2)$': '$\text{park}\ (-3, 2)$'
+'$\text{pond}\ (-2, -3)$': '$\text{göl}\ (-2, -3)$'

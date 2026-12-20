@@ -104,7 +104,7 @@ Bir sayı tuttum. Bu sayının beş katının 7 eksiği, iki katının 8 fazlas�
 :::
 
 ::: exercise exr:bot-jars {level=2}
-A kavanozunda 50 madeni para var ve her gün 4 madeni para ekliyorsunuz. B kavanozunda 110 madeni para var ve her gün 2 madeni para çıkarıyorsunuz. Kaç gün sonra kavanozlarda aynı sayıda madeni para olur?
+A kavanozunda 50 madenî para var ve her gün 4 madenî para ekliyorsunuz. B kavanozunda 110 madenî para var ve her gün 2 madenî para çıkarıyorsunuz. Kaç gün sonra kavanozlarda aynı sayıda madenî para olur?
 :::
 
 ::: exercise exr:bot-ages {level=3}

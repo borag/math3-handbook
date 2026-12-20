@@ -41,7 +41,7 @@ $x^2 = 2x$ denkleminin iki tarafı $x = 0$ ve $x = 2$ için aynı değeri alır.
 
 ::: example ex:bot-not-linear (Birinci dereceden olmayan denklemler)
 - $x^2 = 2x$ denkleminde $x^2$ karesi vardır. Çözümleri $0$ ve $2$'dir.
-- $\frac{1}{x} = 4$ denkleminde bilinmeyen paydadadır. Çözümü $\frac{1}{4}$'tür ama denklem $ax + b = cx + d$ biçiminde değildir.
+- $\frac{1}{x} = 4$ denkleminde bilinmeyen paydadadır. Çözümü $\frac{1}{4}$'dir ama denklem $ax + b = cx + d$ biçiminde değildir.
 - $3x + 4$ ise hiç denklem değildir. “$=$” işareti içermeyen bir ifadedir.
 :::
 

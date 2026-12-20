@@ -76,6 +76,49 @@ Sentences follow Turkish order, not English order: “Ben'in bilye sayısı Ana'
   "2'ye bölün" for "halve", "$n$ tutun" for "think of $n$".
 - After drawing, look at each picture before the file is committed.
 
+## 4b. Words and forms decided in the school volumes
+
+Decided while fixing S1 to S6 (with S10 and S11), approved 2026-12-20. Use them in every volume.
+
+- **Box names** exactly as `strings.yaml` prints them: "Kendinizi sınayın", "Dikkat", "Biliyor musunuz?", "Aileler
+  için". The parents' note is "Aileler ve öğretmenler için bir not"; its help list starts "Nasıl yardım edebilirsiniz:".
+  ("Kendinizi sınayın" is the box name; for checking a result the verb is still "kontrol edin".)
+- **Headings and references.** "Why it works" is "Neden işe yarar". Chapter goals: "Bu bölümde şunları
+  öğreneceksiniz:" then "-mak/-mek" items. A chapter of the book: "Bölüm 4'te", "(Bölüm 4)", "Bölüm 4 ve 5'te",
+  never "4. bölümde". A figure: "@fig:x içindeki resme bakın", never "@fig:x şekline bakın". Game names are noun
+  phrases ("Toplamı kapatma"), not imperatives.
+- **Names.** Ann is Ana. Where the character Kim appears, do not use "kim/kimin" as a question word: "hangi çocuk",
+  "hangisi". Do not put the pronoun "ben" next to the name Ben.
+- **Place value.** Places: "birler / onlar / yüzler / binler basamağı", "onda birler / yüzde birler / binde birler
+  basamağı". Units: "birlik / onluk / yüzlük / binlik", "on binlik / yüz binlik". Thousand as a plain number is "bin".
+  Base ten blocks: küçük küp, çubuk, plaka (büyük plaka). Sticks: deste (a bundle of ten), tek çubuk, lastik.
+- **Numbers.** Whole number is "doğal sayı"; "tam sayı" is only integer; the whole part of a mixed number or a decimal
+  is "tam kısım". "Exact" is "kesin" (kesin sayı, kesin toplam). Thousands in prose have no separator: 2300.
+  Number words have no commas: "üç milyon kırk bin beş yüz". Decimals are read with "nokta": "iki nokta sıfır beş".
+- **Suffixes after mathematics** follow the last spoken word: $\frac{3}{4}$'ü (dörtte üçü), $\frac{1}{4}$'i,
+  $\frac{2}{3}$'si, $46 \times 25$'i, 1 kg'ın, 600 g'ı. "2 sevenths" is "2 tane yedide bir"; a decimal count needs
+  no "tane": "35 yüzde bir".
+- **Percent** is written with the sign first, as Turkish does: $\%35$, read "yüzde 35", suffix by the reading:
+  $\%35$'i, $\%20$'si. "Hundredth" (yüzde bir) is the place or the fraction; where it could be read as 1 percent,
+  write "yüzde birlik" or rephrase.
+- **Operations.** Remainder: `\text{ kalan }`, read "14 bölü 4 eşittir 3, kalan 2"; in long division the rest after
+  each step is "artan", only the last one is "kalan". Carrying: "4 yazın, 1 elde var", "1'i elde olarak aktarın";
+  borrowing: "onluk bozmak" (for adults "komşudan onluk almak"). Double: "iki katı"; "ikiz toplama" only for sums
+  like 7 + 7. "In columns" is "alt alta".
+- **Everyday words.** sayma pulu / pul (counter), boya kalemi (crayon), ataş, pipet, torba (bag), kek (cake and
+  muffin), turta (pie), madenî para, kâğıt para, "10'luk madenî para" with no currency unless the English names one,
+  satıcı, kese, tabaka (sheet of paper), ızgara (grid), terazi, sürahi, ölçü kabı.
+- **Rows and bars.** Rows of an array, a grid or a table: "satır"; columns "sütun"; rows of counters in a ten frame
+  and of chairs: "sıra". A bar in a bar graph: "sütun"; a bar model: "şerit"; a ribbon: "kurdele". Shaded "boyalı",
+  hatched "taralı". A cell of a hundred square: "hücre".
+- **Time.** "saat tam 3", "3 buçuk", "3'ü çeyrek geçe", "4'e çeyrek kala", "saat başı"; never "üç buçuk saat" for a
+  clock reading. Day names are lowercase in a sentence.
+- **English words.** Where the English is about English words (fourteen and forty, tenths, improper), keep the point
+  and mark it: "İngilizcede “fourteen” (on dört) …". Do not rewrite it for Turkish; reviewers may propose
+  adaptations.
+- **Figure labels.** Place-value headings (birler, onlar, onda birler …) may be longer than the English when the
+  picture has room; look at the drawn picture.
+
 ## 5. Front matter
 
 ```yaml

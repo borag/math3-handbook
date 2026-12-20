@@ -40,7 +40,7 @@ reviewed_by: "Bora Gonul"
 ::: solution exr:wor-name-unknown
 1. Kısa parçanın cm cinsinden uzunluğu $s$ olsun. 3 m'yi 300 cm olarak yazın, böylece iki uzunluk da cm cinsinden olur.
 2. Yolculuğun saat cinsinden süresi $t$ olsun.
-3. Madeni para sayısı $c$ olsun. Bu sayı bir doğal sayı olmalıdır.
+3. Madenî para sayısı $c$ olsun. Bu sayı bir doğal sayı olmalıdır.
 :::
 
 ::: solution exr:wor-write-eq
@@ -119,8 +119,8 @@ $t$ saatte birinci musluk deponun $\frac{t}{6}$ kadarını, ikinci musluk $\frac
 :::
 
 ::: solution exr:wor-coins
-1. 2 avroluk madeni paraların sayısı $t$ olsun. O zaman $20 - t$ madeni para 50 sentliktir ve bunların değeri $0.5(20 - t)$ avrodur. Model $2t + 0.5(20 - t) = 25$, buradan $1.5t + 10 = 25$, $1.5t = 15$ ve $t = 10$. Her türden 10 madeni para vardır. Kontrol: $20 + 5 = 25$ avro.
-2. Hayır. $1.5t + 10 = 30$ modeli $t = \frac{40}{3}$ verir; bu bir doğal sayı olmadığı için madeni para sayısı olamaz.
+1. 2 avroluk madenî paraların sayısı $t$ olsun. O zaman $20 - t$ madenî para 50 sentliktir ve bunların değeri $0.5(20 - t)$ avrodur. Model $2t + 0.5(20 - t) = 25$, buradan $1.5t + 10 = 25$, $1.5t = 15$ ve $t = 10$. Her türden 10 madenî para vardır. Kontrol: $20 + 5 = 25$ avro.
+2. Hayır. $1.5t + 10 = 30$ modeli $t = \frac{40}{3}$ verir; bu bir doğal sayı olmadığı için madenî para sayısı olamaz.
 :::
 
 ::: solution exr:wor-average-speed

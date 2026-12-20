@@ -11,7 +11,7 @@ Her hikâye için bilinmeyenin ne olduğunu söyleyin, ona bir harf verin ve bir
 
 1. 3 m uzunluğunda bir kalas iki parçaya kesiliyor ve parçalardan biri diğerinden 40 cm daha uzun. Kısa parça ne kadar uzunluktadır?
 2. Bir araba 60 km/sa hızla 150 km yol alıyor. Yolculuk ne kadar sürer?
-3. 2 avroluk kaç madeni para 18 avro eder?
+3. 2 avroluk kaç madenî para 18 avro eder?
 :::
 
 ::: exercise exr:wor-write-eq {level=1}
@@ -80,10 +80,10 @@ Bir musluk bir depoyu 6 saatte, ikinci musluk 3 saatte dolduruyor. İki musluk b
 :::
 
 ::: exercise exr:wor-coins {level=3}
-Bir kutuda 20 madeni para var. Bazıları 2 avroluk, diğerleri 50 sentlik madeni paralardır. Toplam değerleri 25 avrodur.
+Bir kutuda 20 madenî para var. Bazıları 2 avroluk, diğerleri 50 sentlik madenî paralardır. Toplam değerleri 25 avrodur.
 
-1. Kutuda her türden kaç madeni para var?
-2. Bu iki türden 20 madeni paranın toplam değeri 30 avro olabilir mi? Bir gerekçe gösterin.
+1. Kutuda her türden kaç madenî para var?
+2. Bu iki türden 20 madenî paranın toplam değeri 30 avro olabilir mi? Bir gerekçe gösterin.
 :::
 
 ::: exercise exr:wor-average-speed {level=3}

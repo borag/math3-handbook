@@ -81,7 +81,7 @@ Kutulu ve birimli terazi $x = -5$ cevabını gösteremez, çünkü bir kefe sıf
 Cevap bir kesir de olabilir. $4x + 1 = 7$ denkleminde iki taraftan da 1 çıkarın: $4x = 6$. Dört eşit parça 6 eder, bu yüzden her parça $\frac{6}{4} = \frac{3}{2}$ olur. @fig:und-fraction-bar dört eşit parçaya bölünmüş 6 birimi gösteriyor.
 
 ::: figure fig:und-fraction-bar {fig=s11-und-fraction-bar width=0.6}
-(a) Dört $x$ parçası ve 1'lik bir parça 7 eder, bu yüzden dört parça 6 eder. (b) Dört eşit parçaya bölünmüş altı birim: her parça $\frac{3}{2}$'dir.
+(a) Dört $x$ parçası ve 1'lik bir parça 7 eder, bu yüzden dört parça 6 eder. (b) Dört eşit parçaya bölünmüş altı birim: her parça $\frac{3}{2}$'tür.
 :::
 
 ::: example ex:und-fraction (Cevap olarak bir kesir)

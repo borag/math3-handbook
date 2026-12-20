@@ -1,0 +1,12 @@
+# The labels of figs/S6/s6-lgraph-practice-two.py in Turkish.
+'Mon': 'Pzt'
+'Tue': 'Sal'
+'Wed': 'Çar'
+'Thu': 'Per'
+'Fri': 'Cum'
+'Sat': 'Cmt'
+'Sun': 'Paz'
+'day': 'gün'
+'temperature in °C': 'sıcaklık (°C)'
+'Hilltown': 'Hilltown'
+'Seaside': 'Seaside'

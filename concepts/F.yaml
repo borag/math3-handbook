@@ -9,6 +9,7 @@
   term:
     en: set
     vi: tập hợp
+    tr: küme
   forms:
     en: [sets]
     vi: [tập]
@@ -19,6 +20,7 @@
   term:
     en: element
     vi: phần tử
+    tr: eleman
   forms:
     en: [elements]
   home: F1/04-sets/01-sets-and-elements
@@ -28,6 +30,7 @@
   term:
     en: empty set
     vi: tập rỗng
+    tr: boş küme
   home: F1/04-sets/01-sets-and-elements
   prerequisites: [set, element]
   mathlib: EmptyCollection
@@ -35,6 +38,7 @@
   term:
     en: subset
     vi: tập con
+    tr: alt küme
   forms:
     en: [subsets]
   home: F1/04-sets/02-subsets-and-equality
@@ -44,6 +48,7 @@
   term:
     en: proper subset
     vi: tập con thực sự
+    tr: öz alt küme
   forms:
     en: [proper subsets]
   home: F1/04-sets/02-subsets-and-equality
@@ -53,6 +58,7 @@
   term:
     en: union
     vi: hợp
+    tr: birleşim
   forms:
     en: [unions]
   home: F1/04-sets/03-set-operations
@@ -62,6 +68,7 @@
   term:
     en: intersection
     vi: giao
+    tr: kesişim
   forms:
     en: [intersections]
   home: F1/04-sets/03-set-operations
@@ -71,6 +78,7 @@
   term:
     en: disjoint
     vi: rời nhau
+    tr: ayrık
   home: F1/04-sets/03-set-operations
   prerequisites: [intersection, empty-set]
   mathlib: Disjoint
@@ -78,6 +86,7 @@
   term:
     en: difference
     vi: hiệu
+    tr: fark
   forms:
     en: [differences]
   home: F1/04-sets/03-set-operations
@@ -87,6 +96,7 @@
   term:
     en: universal set
     vi: tập vũ trụ
+    tr: evrensel küme
   home: F1/04-sets/03-set-operations
   prerequisites: [set, subset]
   mathlib: Set.univ
@@ -94,6 +104,7 @@
   term:
     en: complement
     vi: phần bù
+    tr: tümleyen
   forms:
     en: [complements]
   home: F1/04-sets/03-set-operations
@@ -103,8 +114,10 @@
   term:
     en: indexed family
     vi: họ được đánh chỉ số
+    tr: indisli aile
   forms:
     en: [indexed families]
+    tr: [indisli aileler]
   home: F1/04-sets/05-indexed-families
   prerequisites: [set, union, intersection]
   mathlib: Set.iUnion
@@ -112,8 +125,10 @@
   term:
     en: power set
     vi: tập lũy thừa
+    tr: kuvvet kümesi
   forms:
     en: [power sets]
+    tr: [kuvvet kümeleri]
   home: F1/04-sets/06-power-sets-and-products
   prerequisites: [subset]
   mathlib: Set.powerset
@@ -121,6 +136,7 @@
   term:
     en: ordered pair
     vi: cặp có thứ tự
+    tr: sıralı ikili
   forms:
     en: [ordered pairs]
   home: F1/04-sets/06-power-sets-and-products
@@ -130,6 +146,7 @@
   term:
     en: Cartesian product
     vi: tích Descartes
+    tr: Kartezyen çarpım
   forms:
     en: [Cartesian products]
   home: F1/04-sets/06-power-sets-and-products
@@ -141,6 +158,7 @@
   term:
     en: function
     vi: hàm
+    tr: fonksiyon
   forms:
     en: [functions, map, maps, mapping]
     vi: [hàm số]
@@ -150,6 +168,7 @@
   term:
     en: domain
     vi: tập xác định
+    tr: tanım kümesi
   forms:
     en: [domains]
   home: F1/05-functions/01-rules-and-graphs
@@ -158,6 +177,7 @@
   term:
     en: codomain
     vi: tập đích
+    tr: değer kümesi
   forms:
     en: [codomains]
   home: F1/05-functions/01-rules-and-graphs
@@ -166,6 +186,7 @@
   term:
     en: range
     vi: tập giá trị
+    tr: görüntü kümesi
   forms:
     en: [ranges]
   home: F1/05-functions/01-rules-and-graphs
@@ -175,6 +196,7 @@
   term:
     en: graph
     vi: đồ thị
+    tr: grafik
   forms:
     en: [graphs, graph of a function]
   home: F1/05-functions/01-rules-and-graphs
@@ -183,6 +205,7 @@
   term:
     en: image
     vi: ảnh
+    tr: görüntü
   forms:
     en: [images, image of a set]
   home: F1/05-functions/02-image-preimage
@@ -192,6 +215,7 @@
   term:
     en: preimage
     vi: nghịch ảnh
+    tr: ters görüntü
   forms:
     en: [preimages, inverse image]
   home: F1/05-functions/02-image-preimage
@@ -201,6 +225,7 @@
   term:
     en: composition
     vi: hàm hợp
+    tr: bileşke
   forms:
     en: [composite, composites, compositions]
   home: F1/05-functions/03-composition
@@ -210,6 +235,7 @@
   term:
     en: identity function
     vi: hàm đồng nhất
+    tr: birim fonksiyon
   forms:
     en: [identity functions]
   home: F1/05-functions/03-composition
@@ -219,6 +245,7 @@
   term:
     en: injective
     vi: đơn ánh
+    tr: bire bir
   forms:
     en: [injection, injections, one-to-one]
   home: F1/05-functions/04-injective-surjective
@@ -228,6 +255,7 @@
   term:
     en: surjective
     vi: toàn ánh
+    tr: örten
   forms:
     en: [surjection, surjections, onto]
   home: F1/05-functions/04-injective-surjective
@@ -237,6 +265,7 @@
   term:
     en: bijective
     vi: song ánh
+    tr: bire bir örten
   forms:
     en: [bijection, bijections, one-to-one correspondence]
   home: F1/05-functions/04-injective-surjective
@@ -246,6 +275,7 @@
   term:
     en: inverse function
     vi: hàm ngược
+    tr: ters fonksiyon
   forms:
     en: [inverse functions]
   home: F1/05-functions/05-inverse-functions
@@ -255,6 +285,7 @@
   term:
     en: left inverse
     vi: nghịch đảo trái
+    tr: sol ters
   forms:
     en: [left inverses]
   home: F1/05-functions/05-inverse-functions
@@ -264,6 +295,7 @@
   term:
     en: right inverse
     vi: nghịch đảo phải
+    tr: sağ ters
   forms:
     en: [right inverses]
   home: F1/05-functions/05-inverse-functions
@@ -273,6 +305,7 @@
   term:
     en: sequence
     vi: dãy
+    tr: dizi
   forms:
     en: [sequences]
   home: F1/05-functions/06-sequences-families
@@ -283,6 +316,7 @@
   term:
     en: relation
     vi: quan hệ
+    tr: bağıntı
   forms:
     en: [relations, binary relation, binary relations]
   home: F1/06-relations/01-relations-as-pairs
@@ -291,6 +325,7 @@
   term:
     en: reflexive
     vi: phản xạ
+    tr: yansıyan
   forms:
     en: [reflexive relation, reflexive relations]
   home: F1/06-relations/02-relation-properties
@@ -300,6 +335,7 @@
   term:
     en: symmetric
     vi: đối xứng
+    tr: simetrik
   forms:
     en: [symmetric relation, symmetric relations]
   home: F1/06-relations/02-relation-properties
@@ -309,6 +345,7 @@
   term:
     en: antisymmetric
     vi: phản đối xứng
+    tr: ters simetrik
   forms:
     en: [antisymmetric relation, antisymmetric relations]
   home: F1/06-relations/02-relation-properties
@@ -318,6 +355,7 @@
   term:
     en: transitive
     vi: bắc cầu
+    tr: geçişken
   forms:
     en: [transitive relation, transitive relations]
   home: F1/06-relations/02-relation-properties
@@ -327,8 +365,10 @@
   term:
     en: equivalence relation
     vi: quan hệ tương đương
+    tr: denklik bağıntısı
   forms:
     en: [equivalence relations]
+    tr: [denklik bağıntıları]
   home: F1/06-relations/03-equivalence-classes
   prerequisites: [reflexive, symmetric-relation, transitive]
   mathlib: Equivalence
@@ -336,8 +376,10 @@
   term:
     en: equivalence class
     vi: lớp tương đương
+    tr: denklik sınıfı
   forms:
     en: [equivalence classes]
+    tr: [denklik sınıfları]
   home: F1/06-relations/03-equivalence-classes
   prerequisites: [equivalence-relation]
   mathlib: Quotient.mk
@@ -345,6 +387,7 @@
   term:
     en: partition
     vi: phân hoạch
+    tr: bölüntü
   forms:
     en: [partitions]
   home: F1/06-relations/04-partitions
@@ -354,8 +397,10 @@
   term:
     en: quotient set
     vi: tập thương
+    tr: bölüm kümesi
   forms:
     en: [quotient sets]
+    tr: [bölüm kümeleri]
   home: F1/06-relations/05-quotient-sets
   prerequisites: [equivalence-class]
   mathlib: Quotient
@@ -363,6 +408,7 @@
   term:
     en: partial order
     vi: thứ tự bộ phận
+    tr: kısmi sıralama
   forms:
     en: [partial orders, partially ordered set, partially ordered sets, poset, posets]
   home: F1/06-relations/06-orders-hasse
@@ -372,6 +418,7 @@
   term:
     en: total order
     vi: thứ tự toàn phần
+    tr: tam sıralama
   forms:
     en: [total orders, linear order, linear orders]
   home: F1/06-relations/06-orders-hasse
@@ -381,14 +428,17 @@
   term:
     en: Hasse diagram
     vi: biểu đồ Hasse
+    tr: Hasse diyagramı
   forms:
     en: [Hasse diagrams]
+    tr: [Hasse diyagramları]
   home: F1/06-relations/06-orders-hasse
   prerequisites: [partial-order]
 - id: greatest-element
   term:
     en: greatest element
     vi: phần tử lớn nhất
+    tr: en büyük eleman
   forms:
     en: [greatest elements]
   home: F1/06-relations/07-upper-bounds
@@ -398,6 +448,7 @@
   term:
     en: maximal element
     vi: phần tử tối đại
+    tr: maksimal eleman
   forms:
     en: [maximal elements]
   home: F1/06-relations/07-upper-bounds
@@ -407,6 +458,7 @@
   term:
     en: upper bound
     vi: cận trên
+    tr: üst sınır
   forms:
     en: [upper bounds]
   home: F1/06-relations/07-upper-bounds
@@ -416,6 +468,7 @@
   term:
     en: lower bound
     vi: cận dưới
+    tr: alt sınır
   forms:
     en: [lower bounds]
   home: F1/06-relations/07-upper-bounds
@@ -425,6 +478,7 @@
   term:
     en: least upper bound
     vi: cận trên nhỏ nhất
+    tr: en küçük üst sınır
   forms:
     en: [least upper bounds]
   home: F1/06-relations/07-upper-bounds
@@ -434,6 +488,7 @@
   term:
     en: greatest lower bound
     vi: cận dưới lớn nhất
+    tr: en büyük alt sınır
   forms:
     en: [greatest lower bounds]
   home: F1/06-relations/07-upper-bounds
@@ -445,6 +500,7 @@
   term:
     en: statement
     vi: mệnh đề
+    tr: önerme
   forms:
     en: [statements]
   home: F1/01-statements/01-truth-values
@@ -453,14 +509,17 @@
   term:
     en: truth value
     vi: giá trị chân lý
+    tr: doğruluk değeri
   forms:
     en: [truth values]
+    tr: [doğruluk değerleri]
   home: F1/01-statements/01-truth-values
   prerequisites: [statement]
 - id: connective
   term:
     en: connective
     vi: phép nối
+    tr: bağlaç
   forms:
     en: [connectives]
   home: F1/01-statements/02-not-and-or
@@ -469,6 +528,7 @@
   term:
     en: negation
     vi: phủ định
+    tr: değilleme
   forms:
     en: [negations]
   home: F1/01-statements/02-not-and-or
@@ -477,6 +537,7 @@
   term:
     en: conjunction
     vi: hội
+    tr: tümel evetleme
   forms:
     en: [conjunctions]
   home: F1/01-statements/02-not-and-or
@@ -485,6 +546,7 @@
   term:
     en: disjunction
     vi: tuyển
+    tr: tikel evetleme
   forms:
     en: [disjunctions]
   home: F1/01-statements/02-not-and-or
@@ -493,22 +555,27 @@
   term:
     en: truth table
     vi: bảng chân trị
+    tr: doğruluk tablosu
   forms:
     en: [truth tables]
+    tr: [doğruluk tabloları]
   home: F1/01-statements/02-not-and-or
   prerequisites: [connective, truth-value]
 - id: implication
   term:
     en: implication
     vi: phép kéo theo
+    tr: koşullu önerme
   forms:
     en: [implications]
+    tr: [koşullu önermeler]
   home: F1/01-statements/03-if-then
   prerequisites: [connective]
 - id: converse
   term:
     en: converse
     vi: mệnh đề đảo
+    tr: karşıt
   forms:
     en: [converses]
   home: F1/01-statements/03-if-then
@@ -517,6 +584,7 @@
   term:
     en: biconditional
     vi: phép tương đương
+    tr: iki yönlü koşullu önerme
   forms:
     en: [biconditionals]
   home: F1/01-statements/03-if-then
@@ -525,6 +593,7 @@
   term:
     en: logically equivalent
     vi: tương đương logic
+    tr: mantıksal olarak denk
   forms:
     en: [logical equivalence, logical equivalences]
   home: F1/01-statements/04-equivalence
@@ -533,6 +602,7 @@
   term:
     en: contrapositive
     vi: mệnh đề phản đảo
+    tr: karşıt ters
   forms:
     en: [contrapositives]
   home: F1/01-statements/04-equivalence
@@ -541,6 +611,7 @@
   term:
     en: tautology
     vi: hằng đúng
+    tr: totoloji
   forms:
     en: [tautologies]
   home: F1/01-statements/05-tautologies
@@ -549,6 +620,7 @@
   term:
     en: contradiction
     vi: hằng sai
+    tr: çelişki
   forms:
     en: [contradictions]
   home: F1/01-statements/05-tautologies
@@ -557,6 +629,7 @@
   term:
     en: valid argument
     vi: suy luận hợp lệ
+    tr: geçerli çıkarım
   forms:
     en: [valid arguments, valid]
   home: F1/01-statements/05-tautologies
@@ -565,6 +638,7 @@
   term:
     en: modus ponens
     vi: modus ponens
+    tr: modus ponens
   forms:
     en: [Modus ponens]
   home: F1/01-statements/05-tautologies
@@ -573,6 +647,7 @@
   term:
     en: modus tollens
     vi: modus tollens
+    tr: modus tollens
   forms:
     en: [Modus tollens]
   home: F1/01-statements/05-tautologies
@@ -582,6 +657,7 @@
   term:
     en: predicate
     vi: vị từ
+    tr: yüklem
   forms:
     en: [predicates]
   home: F1/02-quantifiers/01-predicates
@@ -590,6 +666,7 @@
   term:
     en: truth set
     vi: tập chân lý
+    tr: doğruluk kümesi
   forms:
     en: [truth sets]
   home: F1/02-quantifiers/01-predicates
@@ -598,6 +675,7 @@
   term:
     en: universal quantifier
     vi: lượng từ phổ dụng
+    tr: evrensel niceleyici
   forms:
     en: [universal quantifiers]
   home: F1/02-quantifiers/02-for-all-there-exists
@@ -606,6 +684,7 @@
   term:
     en: existential quantifier
     vi: lượng từ tồn tại
+    tr: varlıksal niceleyici
   forms:
     en: [existential quantifiers]
   home: F1/02-quantifiers/02-for-all-there-exists
@@ -614,6 +693,7 @@
   term:
     en: bound variable
     vi: biến ràng buộc
+    tr: bağlı değişken
   forms:
     en: [bound variables]
   home: F1/02-quantifiers/02-for-all-there-exists
@@ -622,6 +702,7 @@
   term:
     en: unique existence
     vi: tồn tại duy nhất
+    tr: tek türlü varlık
   forms:
     en: []
   home: F1/02-quantifiers/05-unique-existence
@@ -631,6 +712,7 @@
   term:
     en: axiom
     vi: tiên đề
+    tr: aksiyom
   forms:
     en: [axioms]
   home: F1/03-proofs/01-what-a-proof-is
@@ -639,6 +721,7 @@
   term:
     en: theorem
     vi: định lý
+    tr: teorem
   forms:
     en: [theorems]
   home: F1/03-proofs/01-what-a-proof-is
@@ -647,6 +730,7 @@
   term:
     en: proof
     vi: chứng minh
+    tr: ispat
   forms:
     en: [proofs]
   home: F1/03-proofs/01-what-a-proof-is
@@ -655,6 +739,7 @@
   term:
     en: even integer
     vi: số chẵn
+    tr: çift tam sayı
   forms:
     en: [even integers, even, even number, even numbers]
     vi: [số nguyên chẵn, chẵn]
@@ -664,6 +749,7 @@
   term:
     en: odd integer
     vi: số lẻ
+    tr: tek tam sayı
   forms:
     en: [odd integers, odd, odd number, odd numbers]
     vi: [số nguyên lẻ, lẻ]
@@ -673,6 +759,7 @@
   term:
     en: direct proof
     vi: chứng minh trực tiếp
+    tr: doğrudan ispat
   forms:
     en: [direct proofs]
   home: F1/03-proofs/02-direct-proof
@@ -681,6 +768,7 @@
   term:
     en: proof by contrapositive
     vi: chứng minh bằng phản đảo
+    tr: karşıt tersle ispat
   forms:
     en: []
   home: F1/03-proofs/03-proof-by-contrapositive
@@ -689,6 +777,7 @@
   term:
     en: proof by contradiction
     vi: chứng minh bằng phản chứng
+    tr: çelişkiyle ispat
   forms:
     en: [proofs by contradiction]
   home: F1/03-proofs/04-proof-by-contradiction
@@ -697,6 +786,7 @@
   term:
     en: rational number
     vi: số hữu tỉ
+    tr: rasyonel sayı
   forms:
     en: [rational numbers, rational]
     vi: [hữu tỉ]
@@ -706,6 +796,7 @@
   term:
     en: irrational number
     vi: số vô tỉ
+    tr: irrasyonel sayı
   forms:
     en: [irrational numbers, irrational]
     vi: [vô tỉ]
@@ -715,6 +806,7 @@
   term:
     en: proof by cases
     vi: chứng minh chia trường hợp
+    tr: durumlara ayırarak ispat
   forms:
     en: [proofs by cases]
   home: F1/03-proofs/05-proof-by-cases
@@ -723,6 +815,7 @@
   term:
     en: proof by exhaustion
     vi: chứng minh vét cạn
+    tr: tüketme yoluyla ispat
   forms:
     en: []
   home: F1/03-proofs/05-proof-by-cases
@@ -732,6 +825,7 @@
   term:
     en: natural number
     vi: số tự nhiên
+    tr: doğal sayı
   forms:
     en: [natural numbers]
   home: F1/07-induction/01-natural-numbers
@@ -741,6 +835,7 @@
   term:
     en: successor
     vi: số liền sau
+    tr: ardıl
   forms:
     en: [successors]
   home: F1/07-induction/01-natural-numbers
@@ -750,6 +845,7 @@
   term:
     en: proof by induction
     vi: chứng minh bằng quy nạp
+    tr: tümevarımla ispat
   forms:
     en: [proofs by induction]
   home: F1/07-induction/01-natural-numbers
@@ -759,6 +855,7 @@
   term:
     en: base case
     vi: bước cơ sở
+    tr: başlangıç adımı
   forms:
     en: [base cases]
   home: F1/07-induction/01-natural-numbers
@@ -767,6 +864,7 @@
   term:
     en: inductive step
     vi: bước quy nạp
+    tr: tümevarım adımı
   forms:
     en: [inductive steps]
   home: F1/07-induction/01-natural-numbers
@@ -775,12 +873,14 @@
   term:
     en: induction hypothesis
     vi: giả thiết quy nạp
+    tr: tümevarım hipotezi
   home: F1/07-induction/01-natural-numbers
   prerequisites: [inductive-step]
 - id: strong-induction
   term:
     en: strong induction
     vi: quy nạp mạnh
+    tr: güçlü tümevarım
   home: F1/07-induction/03-strong-induction
   prerequisites: [proof-by-induction]
   mathlib: Nat.strong_induction_on
@@ -788,6 +888,7 @@
   term:
     en: least element
     vi: phần tử nhỏ nhất
+    tr: en küçük eleman
   forms:
     en: [least elements]
   home: F1/07-induction/04-well-ordering
@@ -796,6 +897,7 @@
   term:
     en: well-ordering principle
     vi: nguyên lý sắp thứ tự tốt
+    tr: iyi sıralama ilkesi
   home: F1/07-induction/04-well-ordering
   prerequisites: [least-element]
   mathlib: Nat.find
@@ -803,6 +905,7 @@
   term:
     en: recursive definition
     vi: định nghĩa đệ quy
+    tr: özyinelemeli tanım
   forms:
     en: [recursive definitions]
   home: F1/07-induction/05-recursive-definitions
@@ -811,6 +914,7 @@
   term:
     en: sum notation
     vi: ký hiệu tổng
+    tr: toplam gösterimi
   home: F1/07-induction/05-recursive-definitions
   prerequisites: [recursive-definition]
   mathlib: Finset.sum
@@ -818,6 +922,7 @@
   term:
     en: product notation
     vi: ký hiệu tích
+    tr: çarpım gösterimi
   home: F1/07-induction/05-recursive-definitions
   prerequisites: [recursive-definition]
   mathlib: Finset.prod
@@ -825,6 +930,7 @@
   term:
     en: factorial
     vi: giai thừa
+    tr: faktöriyel
   forms:
     en: [factorials]
   home: F1/07-induction/05-recursive-definitions
@@ -834,8 +940,10 @@
   term:
     en: Fibonacci number
     vi: số Fibonacci
+    tr: Fibonacci sayısı
   forms:
     en: [Fibonacci numbers]
+    tr: [Fibonacci sayıları]
   home: F1/07-induction/05-recursive-definitions
   prerequisites: [recursive-definition]
   mathlib: Nat.fib
@@ -843,8 +951,10 @@
   term:
     en: binomial coefficient
     vi: hệ số nhị thức
+    tr: binom katsayısı
   forms:
     en: [binomial coefficients]
+    tr: [binom katsayıları]
   home: F1/07-induction/06-binomial-theorem
   prerequisites: [recursive-definition, factorial]
   mathlib: Nat.choose
@@ -852,12 +962,14 @@
   term:
     en: Pascal's triangle
     vi: tam giác Pascal
+    tr: Pascal üçgeni
   home: F1/07-induction/06-binomial-theorem
   prerequisites: [binomial-coefficient]
 - id: equinumerous
   term:
     en: equinumerous
     vi: cùng lực lượng
+    tr: eşgüçlü
   forms:
     en: [equinumerous sets]
     vi: [có cùng lực lượng]
@@ -868,6 +980,7 @@
   term:
     en: finite set
     vi: tập hữu hạn
+    tr: sonlu küme
   forms:
     en: [finite, finite sets]
     vi: [hữu hạn]
@@ -878,6 +991,7 @@
   term:
     en: infinite set
     vi: tập vô hạn
+    tr: sonsuz küme
   forms:
     en: [infinite, infinite sets]
     vi: [vô hạn]
@@ -888,6 +1002,7 @@
   term:
     en: cardinality
     vi: lực lượng
+    tr: kardinalite
   forms:
     en: [number of elements]
     vi: [số phần tử]
@@ -898,6 +1013,7 @@
   term:
     en: pigeonhole principle
     vi: nguyên lý chuồng bồ câu
+    tr: güvercin yuvası ilkesi
   home: F1/10-cardinality/02-finite-sets
   prerequisites: [injective, cardinality]
   mathlib: Fintype.exists_ne_map_eq_of_card_lt
@@ -905,6 +1021,7 @@
   term:
     en: countably infinite
     vi: vô hạn đếm được
+    tr: sayılabilir sonsuz
   forms:
     en: [countably infinite sets]
     vi: [tập vô hạn đếm được]
@@ -915,6 +1032,7 @@
   term:
     en: countable set
     vi: tập đếm được
+    tr: sayılabilir küme
   forms:
     en: [countable, countable sets]
     vi: [đếm được]
@@ -925,6 +1043,7 @@
   term:
     en: uncountable set
     vi: tập không đếm được
+    tr: sayılamaz küme
   forms:
     en: [uncountable, uncountable sets]
     vi: [không đếm được]
@@ -935,6 +1054,7 @@
   term:
     en: diagonal argument
     vi: lập luận đường chéo
+    tr: köşegen yöntemi
   home: F1/10-cardinality/05-diagonal-argument
   prerequisites: [uncountable-set, sequence]
   mathlib: Function.cantor_surjective
@@ -942,6 +1062,7 @@
   term:
     en: indicator function
     vi: hàm chỉ thị
+    tr: gösterge fonksiyonu
   forms:
     en: [indicator functions, indicator]
   home: F1/10-cardinality/05-diagonal-argument
@@ -953,6 +1074,7 @@
   term:
     en: integer
     vi: số nguyên
+    tr: tam sayı
   forms:
     en: [integers]
   home: F1/08-integers/01-integer-rules
@@ -962,9 +1084,11 @@
   term:
     en: divides
     vi: chia hết
+    tr: bölmek
   forms:
     en: [divide, divisor, divisors, divisible]
     vi: [ước, là ước của, chia hết cho]
+    tr: [böler]
   home: F1/08-integers/02-divisibility
   prerequisites: [integer]
   mathlib: Dvd
@@ -972,6 +1096,7 @@
   term:
     en: multiple
     vi: bội
+    tr: kat
   forms:
     en: [multiples]
   home: F1/08-integers/02-divisibility
@@ -980,6 +1105,7 @@
   term:
     en: quotient
     vi: thương
+    tr: bölüm
   forms:
     en: [quotients]
   home: F1/08-integers/03-division-algorithm
@@ -989,6 +1115,7 @@
   term:
     en: remainder
     vi: số dư
+    tr: kalan
   forms:
     en: [remainders]
   home: F1/08-integers/03-division-algorithm
@@ -998,14 +1125,17 @@
   term:
     en: common divisor
     vi: ước chung
+    tr: ortak bölen
   forms:
     en: [common divisors]
+    tr: [ortak bölenler]
   home: F1/08-integers/04-gcd
   prerequisites: [divides]
 - id: greatest-common-divisor
   term:
     en: greatest common divisor
     vi: ước chung lớn nhất
+    tr: en büyük ortak bölen
   forms:
     en: [greatest common divisors]
   home: F1/08-integers/04-gcd
@@ -1015,6 +1145,7 @@
   term:
     en: Euclid's algorithm
     vi: thuật toán Euclid
+    tr: Öklid algoritması
   forms:
     en: [Euclidean algorithm]
   home: F1/08-integers/04-gcd
@@ -1023,6 +1154,7 @@
   term:
     en: Bézout's identity
     vi: đẳng thức Bézout
+    tr: Bézout özdeşliği
   home: F1/08-integers/05-bezout
   prerequisites: [greatest-common-divisor]
   mathlib: Nat.gcd_eq_gcd_ab
@@ -1030,6 +1162,7 @@
   term:
     en: extended Euclidean algorithm
     vi: thuật toán Euclid mở rộng
+    tr: genişletilmiş Öklid algoritması
   home: F1/08-integers/05-bezout
   prerequisites: [euclidean-algorithm, bezout-identity]
   mathlib: Nat.xgcd
@@ -1037,6 +1170,7 @@
   term:
     en: coprime
     vi: nguyên tố cùng nhau
+    tr: aralarında asal
   forms:
     en: [relatively prime]
   home: F1/08-integers/05-bezout
@@ -1046,6 +1180,7 @@
   term:
     en: common multiple
     vi: bội chung
+    tr: ortak kat
   forms:
     en: [common multiples]
   home: F1/08-integers/05-bezout
@@ -1054,6 +1189,7 @@
   term:
     en: least common multiple
     vi: bội chung nhỏ nhất
+    tr: en küçük ortak kat
   forms:
     en: [least common multiples]
   home: F1/08-integers/05-bezout
@@ -1063,6 +1199,7 @@
   term:
     en: base representation
     vi: biểu diễn theo cơ số
+    tr: taban gösterimi
   forms:
     en: [base representations]
   home: F1/08-integers/06-base-representation
@@ -1074,6 +1211,7 @@
   term:
     en: prime
     vi: số nguyên tố
+    tr: asal
   forms:
     en: [primes, prime number, prime numbers]
   home: F1/09-primes-congruences/01-primes
@@ -1083,6 +1221,7 @@
   term:
     en: composite
     vi: hợp số
+    tr: bileşik
   forms:
     en: [composite number, composite numbers]
   home: F1/09-primes-congruences/01-primes
@@ -1091,12 +1230,14 @@
   term:
     en: sieve of Eratosthenes
     vi: sàng Eratosthenes
+    tr: Eratosthenes kalburu
   home: F1/09-primes-congruences/01-primes
   prerequisites: [prime]
 - id: euclid-lemma
   term:
     en: "Euclid's lemma"
     vi: bổ đề Euclid
+    tr: Öklid lemması
   home: F1/09-primes-congruences/01-primes
   prerequisites: [prime, bezout-identity]
   mathlib: Nat.Prime.dvd_mul
@@ -1104,6 +1245,7 @@
   term:
     en: prime factorization
     vi: phân tích ra thừa số nguyên tố
+    tr: asal çarpanlara ayırma
   forms:
     en: [prime factorizations]
   home: F1/09-primes-congruences/03-unique-factorization
@@ -1113,6 +1255,7 @@
   term:
     en: fundamental theorem of arithmetic
     vi: định lý cơ bản của số học
+    tr: aritmetiğin temel teoremi
   home: F1/09-primes-congruences/03-unique-factorization
   prerequisites: [prime-factorization, euclid-lemma, strong-induction]
   mathlib: Nat.primeFactorsList_unique
@@ -1120,6 +1263,7 @@
   term:
     en: congruent
     vi: đồng dư
+    tr: denk
   forms:
     en: [congruence, congruences]
   home: F1/09-primes-congruences/04-congruences
@@ -1129,8 +1273,10 @@
   term:
     en: residue class
     vi: lớp đồng dư
+    tr: kalan sınıfı
   forms:
     en: [residue classes]
+    tr: [kalan sınıfları]
   home: F1/09-primes-congruences/04-congruences
   prerequisites: [congruence, equivalence-class]
   mathlib: ZMod
@@ -1138,6 +1284,7 @@
   term:
     en: modular inverse
     vi: nghịch đảo môđun
+    tr: modüler ters
   forms:
     en: [modular inverses]
   home: F1/09-primes-congruences/05-fermat-euler
@@ -1146,6 +1293,7 @@
   term:
     en: "Fermat's little theorem"
     vi: định lý Fermat nhỏ
+    tr: "Fermat'nın küçük teoremi"
   home: F1/09-primes-congruences/05-fermat-euler
   prerequisites: [congruence, prime]
   mathlib: ZMod.pow_card_sub_one_eq_one
@@ -1153,6 +1301,7 @@
   term:
     en: "Euler's phi function"
     vi: hàm phi Euler
+    tr: Euler phi fonksiyonu
   home: F1/09-primes-congruences/05-fermat-euler
   prerequisites: [coprime]
   mathlib: Nat.totient
@@ -1160,6 +1309,7 @@
   term:
     en: "Euler's theorem"
     vi: định lý Euler
+    tr: Euler teoremi
   home: F1/09-primes-congruences/05-fermat-euler
   prerequisites: [euler-phi, modular-inverse]
   mathlib: Nat.ModEq.pow_totient
@@ -1167,6 +1317,7 @@
   term:
     en: Chinese remainder theorem
     vi: định lý phần dư Trung Hoa
+    tr: Çin kalan teoremi
   home: F1/09-primes-congruences/06-chinese-remainder
   prerequisites: [congruence, bezout-identity]
   mathlib: Nat.chineseRemainder
@@ -1174,12 +1325,14 @@
   term:
     en: RSA
     vi: RSA
+    tr: RSA
   home: F1/09-primes-congruences/07-rsa
   prerequisites: [euler-theorem, chinese-remainder-theorem]
 - id: public-key
   term:
     en: public key
     vi: khóa công khai
+    tr: açık anahtar
   forms:
     en: [public keys]
   home: F1/09-primes-congruences/07-rsa
@@ -1190,6 +1343,7 @@
   term:
     en: Peano system
     vi: hệ Peano
+    tr: Peano sistemi
   forms:
     en: [Peano systems]
   home: F1/11-n-to-q/01-peano-axioms
@@ -1199,6 +1353,7 @@
   term:
     en: recursion theorem
     vi: định lý đệ quy
+    tr: özyineleme teoremi
   home: F1/11-n-to-q/01-peano-axioms
   prerequisites: [peano-system, recursive-definition, function]
   mathlib: Nat.rec
@@ -1208,6 +1363,7 @@
   term:
     en: tactic
     vi: tactic
+    tr: taktik
   forms:
     en: [tactics]
   home: F1/12-lean-proofs/04-paper-to-lean
@@ -1218,20 +1374,24 @@
   term:
     en: proof assistant
     vi: trợ lý chứng minh
+    tr: ispat asistanı
   forms:
     en: [proof assistants]
+    tr: [ispat asistanları]
   home: F4/01-lean-and-the-editor/01-ide-install
   prerequisites: [proof]
 - id: infoview
   term:
     en: infoview
     vi: khung infoview
+    tr: infoview
   home: F4/01-lean-and-the-editor/03-ide-infoview
   prerequisites: [proof-assistant]
 - id: goal
   term:
     en: goal
     vi: mục tiêu
+    tr: hedef
   forms:
     en: [goals]
   home: F4/01-lean-and-the-editor/03-ide-infoview
@@ -1240,6 +1400,7 @@
   term:
     en: sorry placeholder
     vi: chỗ trống sorry
+    tr: sorry yer tutucusu
   home: F4/01-lean-and-the-editor/04-ide-errors
   prerequisites: [proof-assistant, goal]
 
@@ -1248,6 +1409,7 @@
   term:
     en: typed term
     vi: hạng thức có kiểu
+    tr: tipli terim
   forms:
     en: [typed terms]
   home: F4/02-terms-and-types/01-typ-terms
@@ -1256,6 +1418,7 @@
   term:
     en: function type
     vi: kiểu hàm
+    tr: fonksiyon tipi
   forms:
     en: [function types]
   home: F4/02-terms-and-types/02-typ-functions
@@ -1264,6 +1427,7 @@
   term:
     en: lambda abstraction
     vi: trừu tượng hóa lambda
+    tr: lambda soyutlaması
   forms:
     en: [lambda abstractions]
   home: F4/02-terms-and-types/02-typ-functions
@@ -1272,6 +1436,7 @@
   term:
     en: dependent function type
     vi: kiểu hàm phụ thuộc
+    tr: bağımlı fonksiyon tipi
   forms:
     en: [dependent function types]
   home: F4/02-terms-and-types/03-typ-dependent
@@ -1280,12 +1445,14 @@
   term:
     en: dependent type theory
     vi: lý thuyết kiểu phụ thuộc
+    tr: bağımlı tip teorisi
   home: F4/02-terms-and-types/03-typ-dependent
   prerequisites: [dependent-function-type]
 - id: universe-of-types
   term:
     en: universe
     vi: vũ trụ kiểu
+    tr: evren
   forms:
     en: [universes]
   home: F4/02-terms-and-types/04-typ-universes
@@ -1294,24 +1461,28 @@
   term:
     en: type of propositions
     vi: kiểu của các mệnh đề
+    tr: önermeler tipi
   home: F4/02-terms-and-types/04-typ-universes
   prerequisites: [universe-of-types, statement]
 - id: propositions-as-types
   term:
     en: propositions as types
     vi: mệnh đề là kiểu
+    tr: tip olarak önermeler
   home: F4/02-terms-and-types/05-typ-propositions
   prerequisites: [proposition-type, dependent-function-type, proof]
 - id: proof-irrelevance
   term:
     en: proof irrelevance
     vi: tính không phân biệt chứng minh
+    tr: ispat ilgisizliği
   home: F4/02-terms-and-types/05-typ-propositions
   prerequisites: [propositions-as-types]
 - id: inductive-type
   term:
     en: inductive type
     vi: kiểu quy nạp
+    tr: tümevarımsal tip
   forms:
     en: [inductive types]
   home: F4/02-terms-and-types/06-typ-inductive
@@ -1320,6 +1491,7 @@
   term:
     en: constructor
     vi: hàm tạo
+    tr: kurucu
   forms:
     en: [constructors]
   home: F4/02-terms-and-types/06-typ-inductive
@@ -1328,6 +1500,7 @@
   term:
     en: recursor
     vi: hàm đệ quy nguyên thủy
+    tr: özyineleyici
   forms:
     en: [recursors]
   home: F4/02-terms-and-types/07-typ-recursion
@@ -1336,12 +1509,14 @@
   term:
     en: structural recursion
     vi: đệ quy cấu trúc
+    tr: yapısal özyineleme
   home: F4/02-terms-and-types/07-typ-recursion
   prerequisites: [inductive-type, recursive-definition]
 - id: definitional-equality
   term:
     en: definitional equality
     vi: đẳng thức định nghĩa
+    tr: tanımsal eşitlik
   forms:
     en: [definitionally equal]
     vi: [bằng nhau theo định nghĩa]
@@ -1352,6 +1527,7 @@
   term:
     en: tactic state
     vi: trạng thái tactic
+    tr: taktik durumu
   forms:
     en: [tactic states]
   home: F4/03-tactic-and-term-proofs/01-tac-state
@@ -1360,6 +1536,7 @@
   term:
     en: proof term
     vi: hạng thức chứng minh
+    tr: ispat terimi
   forms:
     en: [proof terms]
   home: F4/03-tactic-and-term-proofs/01-tac-state
@@ -1368,6 +1545,7 @@
   term:
     en: tactic proof
     vi: chứng minh bằng tactic
+    tr: taktik ispatı
   forms:
     en: [tactic proofs]
   home: F4/03-tactic-and-term-proofs/01-tac-state
@@ -1376,6 +1554,7 @@
   term:
     en: term proof
     vi: chứng minh bằng hạng thức
+    tr: terim ispatı
   forms:
     en: [term proofs]
   home: F4/03-tactic-and-term-proofs/03-tac-terms
@@ -1384,12 +1563,14 @@
   term:
     en: elaboration
     vi: sự tinh chế
+    tr: ayrıntılandırma
   home: F4/03-tactic-and-term-proofs/07-tac-kernel
   prerequisites: [proof-term, tactic-proof]
 - id: proof-kernel
   term:
     en: kernel
     vi: nhân kiểm tra
+    tr: çekirdek
   forms:
     en: [proof kernel, kernels]
   home: F4/03-tactic-and-term-proofs/07-tac-kernel
@@ -1398,34 +1579,41 @@
   term:
     en: de Bruijn criterion
     vi: tiêu chuẩn de Bruijn
+    tr: de Bruijn ölçütü
   home: F4/03-tactic-and-term-proofs/07-tac-kernel
   prerequisites: [proof-kernel]
 - id: standard-axioms
   term:
     en: standard axioms
     vi: các tiên đề chuẩn
+    tr: standart aksiyomlar
   home: F4/03-tactic-and-term-proofs/07-tac-kernel
   prerequisites: [proof-kernel, axiom]
 - id: propositional-variable
   term:
     en: propositional variable
     vi: biến mệnh đề
+    tr: önerme değişkeni
   forms:
     en: [propositional variables]
+    tr: [önerme değişkenleri]
   home: F2/01-propositional-formulas/01-plf-formulas
   prerequisites: [statement, truth-value]
 - id: propositional-formula
   term:
     en: propositional formula
     vi: công thức mệnh đề
+    tr: önerme formülü
   forms:
     en: [propositional formulas]
+    tr: [önerme formülleri]
   home: F2/01-propositional-formulas/01-plf-formulas
   prerequisites: [propositional-variable, connective, sequence]
 - id: formula-tree
   term:
     en: formation tree
     vi: cây cấu tạo
+    tr: oluşum ağacı
   forms:
     en: [formation trees]
   home: F2/01-propositional-formulas/02-plf-unique-readability
@@ -1434,18 +1622,21 @@
   term:
     en: unique readability
     vi: tính đọc duy nhất
+    tr: tek türlü okunabilirlik
   home: F2/01-propositional-formulas/02-plf-unique-readability
   prerequisites: [propositional-formula, formula-tree]
 - id: induction-on-formulas
   term:
     en: induction on formulas
     vi: quy nạp theo công thức
+    tr: formüller üzerinde tümevarım
   home: F2/01-propositional-formulas/03-plf-induction
   prerequisites: [propositional-formula, strong-induction, unique-readability]
 - id: subformula
   term:
     en: subformula
     vi: công thức con
+    tr: alt formül
   forms:
     en: [subformulas]
   home: F2/01-propositional-formulas/03-plf-induction
@@ -1454,14 +1645,17 @@
   term:
     en: truth assignment
     vi: phép gán chân trị
+    tr: doğruluk ataması
   forms:
     en: [truth assignments]
+    tr: [doğruluk atamaları]
   home: F2/01-propositional-formulas/04-plf-valuations
   prerequisites: [propositional-variable, truth-value, function]
 - id: satisfiable-formula
   term:
     en: satisfiable
     vi: thỏa được
+    tr: sağlanabilir
   forms:
     en: [unsatisfiable]
   home: F2/01-propositional-formulas/05-plf-consequence
@@ -1470,6 +1664,7 @@
   term:
     en: semantic consequence
     vi: hệ quả ngữ nghĩa
+    tr: anlamsal sonuç
   forms:
     en: [semantic consequences]
   home: F2/01-propositional-formulas/05-plf-consequence
@@ -1479,6 +1674,7 @@
   term:
     en: literal
     vi: literal
+    tr: literal
   forms:
     en: [literals]
   home: F2/02-boolean-algebras-sat/01-bool-normal-forms
@@ -1487,6 +1683,7 @@
   term:
     en: clause
     vi: mệnh đề tuyển
+    tr: tümce
   forms:
     en: [clauses]
   home: F2/02-boolean-algebras-sat/01-bool-normal-forms
@@ -1495,34 +1692,41 @@
   term:
     en: conjunctive normal form
     vi: dạng chuẩn hội
+    tr: konjonktif normal biçim
   home: F2/02-boolean-algebras-sat/01-bool-normal-forms
   prerequisites: [clause, conjunction, logical-equivalence]
 - id: disjunctive-normal-form
   term:
     en: disjunctive normal form
     vi: dạng chuẩn tuyển
+    tr: disjonktif normal biçim
   home: F2/02-boolean-algebras-sat/01-bool-normal-forms
   prerequisites: [literal, conjunction, disjunction, logical-equivalence]
 - id: boolean-function
   term:
     en: Boolean function
     vi: hàm Boole
+    tr: Boole fonksiyonu
   forms:
     en: [Boolean functions]
+    tr: [Boole fonksiyonları]
   home: F2/02-boolean-algebras-sat/02-bool-complete-sets
   prerequisites: [function, truth-value]
 - id: functionally-complete-set
   term:
     en: functionally complete
     vi: đầy đủ hàm
+    tr: fonksiyonel olarak tam
   home: F2/02-boolean-algebras-sat/02-bool-complete-sets
   prerequisites: [boolean-function, connective, propositional-formula]
 - id: boolean-algebra
   term:
     en: Boolean algebra
     vi: đại số Boole
+    tr: Boole cebiri
   forms:
     en: [Boolean algebras]
+    tr: [Boole cebirleri]
   home: F2/02-boolean-algebras-sat/03-bool-algebras
   prerequisites: [power-set, union, intersection, complement]
   mathlib: BooleanAlgebra
@@ -1530,12 +1734,14 @@
   term:
     en: Lindenbaum algebra
     vi: đại số Lindenbaum
+    tr: Lindenbaum cebiri
   home: F2/02-boolean-algebras-sat/03-bool-algebras
   prerequisites: [boolean-algebra, logical-equivalence, equivalence-class, quotient-set]
 - id: boolean-atom
   term:
     en: atom
     vi: nguyên tử
+    tr: atom
   forms:
     en: [atoms]
   home: F2/02-boolean-algebras-sat/04-bool-atoms
@@ -1545,6 +1751,7 @@
   term:
     en: homomorphism of Boolean algebras
     vi: đồng cấu đại số Boole
+    tr: Boole cebirlerinin homomorfizması
   forms:
     en: [homomorphisms of Boolean algebras]
   home: F2/02-boolean-algebras-sat/04-bool-atoms
@@ -1553,6 +1760,7 @@
   term:
     en: filter
     vi: lọc
+    tr: filtre
   forms:
     en: [filters]
   home: F2/02-boolean-algebras-sat/05-bool-ultrafilters
@@ -1561,6 +1769,7 @@
   term:
     en: ultrafilter
     vi: siêu lọc
+    tr: ultrafiltre
   forms:
     en: [ultrafilters]
   home: F2/02-boolean-algebras-sat/05-bool-ultrafilters
@@ -1570,44 +1779,52 @@
   term:
     en: Stone representation
     vi: biểu diễn Stone
+    tr: Stone temsili
   home: F2/02-boolean-algebras-sat/05-bool-ultrafilters
   prerequisites: [ultrafilter, boolean-homomorphism, power-set]
 - id: sat-problem
   term:
     en: satisfiability problem
     vi: bài toán thỏa được
+    tr: sağlanabilirlik problemi
   home: F2/02-boolean-algebras-sat/07-bool-sat
   prerequisites: [conjunctive-normal-form, satisfiable-formula]
 - id: horn-formula
   term:
     en: Horn formula
     vi: công thức Horn
+    tr: Horn formülü
   forms:
     en: [Horn formulas]
+    tr: [Horn formülleri]
   home: F2/02-boolean-algebras-sat/07-bool-sat
   prerequisites: [clause, conjunctive-normal-form]
 - id: tseitin-transformation
   term:
     en: Tseitin transformation
     vi: phép biến đổi Tseitin
+    tr: Tseitin dönüşümü
   home: F2/02-boolean-algebras-sat/07-bool-sat
   prerequisites: [conjunctive-normal-form, formula-tree, satisfiable-formula]
 - id: dpll-algorithm
   term:
     en: DPLL algorithm
     vi: thuật toán DPLL
+    tr: DPLL algoritması
   home: F2/02-boolean-algebras-sat/08-bool-dpll
   prerequisites: [sat-problem, unit-propagation]
 - id: unit-propagation
   term:
     en: unit propagation
     vi: lan truyền đơn vị
+    tr: birim yayılımı
   home: F2/02-boolean-algebras-sat/08-bool-dpll
   prerequisites: [clause, truth-assignment]
 - id: structure-type
   term:
     en: structure
     vi: cấu trúc
+    tr: yapı
   forms:
     en: [structures, structure type]
   home: F4/04-structures-and-classes/01-cls-structures
@@ -1616,6 +1833,7 @@
   term:
     en: subtype
     vi: kiểu con
+    tr: alt tip
   forms:
     en: [subtypes]
   home: F4/04-structures-and-classes/02-cls-subtypes
@@ -1624,6 +1842,7 @@
   term:
     en: bundled
     vi: đóng gói
+    tr: paketli
   forms:
     en: [bundled structure, unbundled]
   home: F4/04-structures-and-classes/02-cls-subtypes
@@ -1632,14 +1851,17 @@
   term:
     en: type class
     vi: lớp kiểu
+    tr: tip sınıfı
   forms:
     en: [type classes, class, classes]
+    tr: [tip sınıfları]
   home: F4/04-structures-and-classes/03-cls-classes
   prerequisites: [structure-type]
 - id: instance
   term:
     en: instance
     vi: thể hiện
+    tr: örnek
   forms:
     en: [instances]
   home: F4/04-structures-and-classes/03-cls-classes
@@ -1648,18 +1870,21 @@
   term:
     en: instance search
     vi: tìm kiếm thể hiện
+    tr: örnek arama
   home: F4/04-structures-and-classes/04-cls-search
   prerequisites: [instance]
 - id: algebraic-hierarchy
   term:
     en: algebraic hierarchy
     vi: hệ thống cấp bậc đại số
+    tr: cebirsel hiyerarşi
   home: F4/04-structures-and-classes/05-cls-hierarchy
   prerequisites: [type-class, vector-space]
 - id: coercion
   term:
     en: coercion
     vi: ép kiểu
+    tr: zorlama
   forms:
     en: [coercions]
   home: F4/04-structures-and-classes/06-cls-coercions
@@ -1668,6 +1893,7 @@
   term:
     en: decidable
     vi: quyết định được
+    tr: karar verilebilir
   forms:
     en: [decidable proposition, decidable propositions]
   home: F4/04-structures-and-classes/07-cls-decidable
@@ -1677,20 +1903,24 @@
   term:
     en: natural deduction
     vi: suy diễn tự nhiên
+    tr: doğal çıkarım
   home: F2/03-propositional-deduction/02-pnd-trees
   prerequisites: [propositional-formula, proof]
 - id: inference-rule
   term:
     en: inference rule
     vi: quy tắc suy luận
+    tr: çıkarım kuralı
   forms:
     en: [inference rules]
+    tr: [çıkarım kuralları]
   home: F2/03-propositional-deduction/02-pnd-trees
   prerequisites: [propositional-formula]
 - id: formal-derivation
   term:
     en: derivation
     vi: phép suy dẫn
+    tr: türetim
   forms:
     en: [derivations]
   home: F2/03-propositional-deduction/02-pnd-trees
@@ -1699,6 +1929,7 @@
   term:
     en: discharged
     vi: được rút bỏ
+    tr: kapatılmış
   forms:
     en: [discharged assumption, discharged assumptions]
   home: F2/03-propositional-deduction/02-pnd-trees
@@ -1707,6 +1938,7 @@
   term:
     en: derivable
     vi: suy dẫn được
+    tr: türetilebilir
   forms:
     en: [derivable formula]
   home: F2/03-propositional-deduction/02-pnd-trees
@@ -1715,34 +1947,41 @@
   term:
     en: introduction rule
     vi: quy tắc đưa vào
+    tr: giriş kuralı
   forms:
     en: [introduction rules]
+    tr: [giriş kuralları]
   home: F2/03-propositional-deduction/03-pnd-and-implies
   prerequisites: [inference-rule, connective]
 - id: elimination-rule
   term:
     en: elimination rule
     vi: quy tắc loại bỏ
+    tr: eleme kuralı
   forms:
     en: [elimination rules]
+    tr: [eleme kuralları]
   home: F2/03-propositional-deduction/03-pnd-and-implies
   prerequisites: [inference-rule, connective]
 - id: reductio-ad-absurdum
   term:
     en: reductio ad absurdum
     vi: quy về vô lý
+    tr: reductio ad absurdum
   home: F2/03-propositional-deduction/05-pnd-classical
   prerequisites: [proof-by-contradiction, formal-derivation]
 - id: intuitionistic-logic
   term:
     en: intuitionistic logic
     vi: logic trực giác
+    tr: sezgici mantık
   home: F2/03-propositional-deduction/05-pnd-classical
   prerequisites: [natural-deduction, reductio-ad-absurdum]
 - id: hilbert-system
   term:
     en: Hilbert system
     vi: hệ Hilbert
+    tr: Hilbert sistemi
   forms:
     en: [Hilbert systems]
   home: F2/03-propositional-deduction/07-pnd-hilbert
@@ -1751,6 +1990,7 @@
   term:
     en: deduction theorem
     vi: định lý suy diễn
+    tr: çıkarım teoremi
   home: F2/03-propositional-deduction/07-pnd-hilbert
   prerequisites: [hilbert-system, implication]
 
@@ -1759,12 +1999,14 @@
   term:
     en: Mathlib
     vi: Mathlib
+    tr: Mathlib
   home: F4/05-mathlib-layout/01-mlib-what
   prerequisites: [proof-assistant, theorem]
 - id: import-graph
   term:
     en: import graph
     vi: đồ thị import
+    tr: içe aktarma çizgesi
   forms:
     en: [import graphs]
   home: F4/05-mathlib-layout/03-mlib-imports
@@ -1773,6 +2015,7 @@
   term:
     en: namespace
     vi: không gian tên
+    tr: ad alanı
   forms:
     en: [namespaces]
   home: F4/05-mathlib-layout/04-mlib-namespaces
@@ -1781,8 +2024,10 @@
   term:
     en: naming convention
     vi: quy ước đặt tên
+    tr: adlandırma kuralı
   forms:
     en: [naming conventions]
+    tr: [adlandırma kuralları]
   home: F4/05-mathlib-layout/05-mlib-naming
   prerequisites: [mathlib, theorem]
 # F2 Chapter 4 Soundness and completeness for propositional logic
@@ -1790,12 +2035,14 @@
   term:
     en: soundness theorem
     vi: định lý đúng đắn
+    tr: sağlamlık teoremi
   home: F2/04-propositional-completeness/01-psc-soundness
   prerequisites: [derivable-formula, semantic-consequence, formal-derivation]
 - id: consistent-set
   term:
     en: consistent set
     vi: tập phi mâu thuẫn
+    tr: tutarlı küme
   forms:
     en: [consistent sets, consistent]
   home: F2/04-propositional-completeness/02-psc-consistent
@@ -1804,6 +2051,7 @@
   term:
     en: maximal consistent set
     vi: tập phi mâu thuẫn tối đại
+    tr: maksimal tutarlı küme
   forms:
     en: [maximal consistent sets, maximal consistent]
   home: F2/04-propositional-completeness/03-psc-maximal
@@ -1812,30 +2060,35 @@
   term:
     en: Lindenbaum's lemma
     vi: bổ đề Lindenbaum
+    tr: Lindenbaum lemması
   home: F2/04-propositional-completeness/03-psc-maximal
   prerequisites: [maximal-consistent-set, countable-set]
 - id: propositional-completeness
   term:
     en: completeness theorem
     vi: định lý đầy đủ
+    tr: tamlık teoremi
   home: F2/04-propositional-completeness/04-psc-completeness
   prerequisites: [lindenbaum-lemma, truth-assignment, semantic-consequence]
 - id: finitely-satisfiable
   term:
     en: finitely satisfiable
     vi: khả thỏa hữu hạn
+    tr: sonlu sağlanabilir
   home: F2/04-propositional-completeness/05-psc-compactness
   prerequisites: [satisfiable-formula, finite-set]
 - id: propositional-compactness
   term:
     en: compactness theorem
     vi: định lý compact
+    tr: kompaktlık teoremi
   home: F2/04-propositional-completeness/05-psc-compactness
   prerequisites: [finitely-satisfiable, propositional-completeness]
 - id: string-tree
   term:
     en: tree of binary strings
     vi: cây xâu nhị phân
+    tr: ikili dizgiler ağacı
   forms:
     en: [trees of binary strings]
   home: F2/04-propositional-completeness/06-psc-konig
@@ -1844,12 +2097,14 @@
   term:
     en: König's lemma
     vi: bổ đề König
+    tr: König lemması
   home: F2/04-propositional-completeness/06-psc-konig
   prerequisites: [string-tree, recursive-definition]
 - id: library-search
   term:
     en: library search
     vi: tìm kiếm thư viện
+    tr: kütüphane araması
   forms:
     en: [library searches]
   home: F4/06-lemma-search/02-srch-library-search
@@ -1858,6 +2113,7 @@
   term:
     en: search by pattern
     vi: tìm kiếm theo mẫu
+    tr: kalıpla arama
   forms:
     en: [searches by pattern]
   home: F4/06-lemma-search/03-srch-pattern
@@ -1866,30 +2122,37 @@
   term:
     en: constant symbol
     vi: ký hiệu hằng
+    tr: sabit sembolü
   forms:
     en: [constant symbols]
+    tr: [sabit sembolleri]
   home: F2/05-first-order-languages/02-fol-terms
   prerequisites: [predicate]
 - id: function-symbol
   term:
     en: function symbol
     vi: ký hiệu hàm
+    tr: fonksiyon sembolü
   forms:
     en: [function symbols]
+    tr: [fonksiyon sembolleri]
   home: F2/05-first-order-languages/02-fol-terms
   prerequisites: [function]
 - id: relation-symbol
   term:
     en: relation symbol
     vi: ký hiệu quan hệ
+    tr: bağıntı sembolü
   forms:
     en: [relation symbols]
+    tr: [bağıntı sembolleri]
   home: F2/05-first-order-languages/02-fol-terms
   prerequisites: [relation, predicate]
 - id: first-order-language
   term:
     en: first-order language
     vi: ngôn ngữ bậc nhất
+    tr: birinci mertebeden dil
   forms:
     en: [first-order languages]
   home: F2/05-first-order-languages/02-fol-terms
@@ -1898,6 +2161,7 @@
   term:
     en: term
     vi: hạng thức
+    tr: terim
   forms:
     en: [terms]
   home: F2/05-first-order-languages/02-fol-terms
@@ -1906,6 +2170,7 @@
   term:
     en: first-order formula
     vi: công thức bậc nhất
+    tr: birinci mertebeden formül
   forms:
     en: [first-order formulas]
   home: F2/05-first-order-languages/03-fol-formulas
@@ -1914,6 +2179,7 @@
   term:
     en: free occurrence
     vi: xuất hiện tự do
+    tr: serbest bulunuş
   forms:
     en: [free occurrences]
   home: F2/05-first-order-languages/03-fol-formulas
@@ -1922,6 +2188,7 @@
   term:
     en: sentence
     vi: câu
+    tr: cümle
   forms:
     en: [sentences]
   home: F2/05-first-order-languages/03-fol-formulas
@@ -1930,6 +2197,7 @@
   term:
     en: structure
     vi: cấu trúc
+    tr: yapı
   forms:
     en: [structures]
   home: F2/05-first-order-languages/04-fol-structures
@@ -1938,20 +2206,24 @@
   term:
     en: variable assignment
     vi: phép gán biến
+    tr: değişken ataması
   forms:
     en: [variable assignments]
+    tr: [değişken atamaları]
   home: F2/05-first-order-languages/05-fol-satisfaction
   prerequisites: [first-order-structure, function]
 - id: satisfaction-relation
   term:
     en: satisfaction relation
     vi: quan hệ thỏa mãn
+    tr: sağlama bağıntısı
   home: F2/05-first-order-languages/05-fol-satisfaction
   prerequisites: [variable-assignment, first-order-formula]
 - id: model-of-theory
   term:
     en: model
     vi: mô hình
+    tr: model
   forms:
     en: [models]
   home: F2/05-first-order-languages/06-fol-models
@@ -1960,6 +2232,7 @@
   term:
     en: valid
     vi: hằng đúng logic
+    tr: geçerli
   forms:
     en: [valid formula, valid formulas]
   home: F2/05-first-order-languages/06-fol-models
@@ -1968,6 +2241,7 @@
   term:
     en: substitution of a term
     vi: phép thế hạng thức
+    tr: terim yerine koyma
   forms:
     en: [substitution]
   home: F2/05-first-order-languages/07-fol-substitution
@@ -1976,12 +2250,14 @@
   term:
     en: substitutable
     vi: thế được
+    tr: yerine konabilir
   home: F2/05-first-order-languages/07-fol-substitution
   prerequisites: [term-substitution]
 - id: first-order-substructure
   term:
     en: substructure
     vi: cấu trúc con
+    tr: alt yapı
   forms:
     en: [substructures]
   home: F2/05-first-order-languages/08-fol-isomorphism
@@ -1990,6 +2266,7 @@
   term:
     en: isomorphism
     vi: đẳng cấu
+    tr: izomorfizma
   forms:
     en: [isomorphisms, isomorphic]
   home: F2/05-first-order-languages/08-fol-isomorphism
@@ -1998,6 +2275,7 @@
   term:
     en: prenex form
     vi: dạng chuẩn tiền tố
+    tr: prenex biçim
   forms:
     en: [prenex normal form, prenex formula, prenex formulas]
   home: F2/05-first-order-languages/08-fol-isomorphism
@@ -2007,6 +2285,7 @@
   term:
     en: eigenvariable condition
     vi: điều kiện biến riêng
+    tr: özdeğişken koşulu
   forms:
     en: [eigenvariable conditions]
   home: F2/06-first-order-deduction/01-fnd-forall
@@ -2015,12 +2294,16 @@
   term:
     en: rules for equality
     vi: các quy tắc cho đẳng thức
+    tr: eşitlik kuralları
+  forms:
+    tr: [eşitlik kuralı]
   home: F2/06-first-order-deduction/03-fnd-equality
   prerequisites: [inference-rule, term-substitution]
 - id: first-order-derivation
   term:
     en: first-order derivation
     vi: suy diễn bậc nhất
+    tr: birinci mertebeden türetim
   forms:
     en: [first-order derivations]
   home: F2/06-first-order-deduction/03-fnd-equality
@@ -2029,12 +2312,14 @@
   term:
     en: soundness theorem for first-order logic
     vi: định lý đúng đắn cho logic bậc nhất
+    tr: birinci mertebeden mantık için sağlamlık teoremi
   home: F2/06-first-order-deduction/05-fnd-soundness
   prerequisites: [first-order-derivation, satisfaction-relation, propositional-soundness]
 - id: consistent-theory
   term:
     en: consistent theory
     vi: lý thuyết phi mâu thuẫn
+    tr: tutarlı teori
   forms:
     en: [consistent theories]
   home: F2/06-first-order-deduction/06-fnd-theories
@@ -2043,6 +2328,7 @@
   term:
     en: simp set
     vi: tập simp
+    tr: simp kümesi
   forms:
     en: [simp sets]
   home: F4/07-automation/01-auto-simp
@@ -2051,6 +2337,7 @@
   term:
     en: normal form
     vi: dạng chuẩn tắc
+    tr: normal biçim
   forms:
     en: [normal forms]
   home: F4/07-automation/01-auto-simp
@@ -2059,6 +2346,7 @@
   term:
     en: decision procedure
     vi: thủ tục quyết định
+    tr: karar yöntemi
   forms:
     en: [decision procedures]
   home: F4/07-automation/02-auto-numbers
@@ -2067,6 +2355,7 @@
   term:
     en: certificate
     vi: chứng chỉ
+    tr: sertifika
   forms:
     en: [certificates]
   home: F4/07-automation/04-auto-inequalities
@@ -2075,6 +2364,7 @@
   term:
     en: Farkas lemma
     vi: bổ đề Farkas
+    tr: Farkas lemması
   forms:
     en: [lemma of Farkas]
   home: F4/07-automation/04-auto-inequalities
@@ -2084,6 +2374,7 @@
   term:
     en: Henkin witness
     vi: nhân chứng Henkin
+    tr: Henkin tanığı
   forms:
     en: [Henkin witnesses]
   home: F2/07-first-order-completeness/02-henk-witnesses
@@ -2092,6 +2383,7 @@
   term:
     en: Henkin theory
     vi: lý thuyết Henkin
+    tr: Henkin teorisi
   forms:
     en: [Henkin theories]
   home: F2/07-first-order-completeness/03-henk-maximal
@@ -2100,6 +2392,7 @@
   term:
     en: term model
     vi: mô hình hạng thức
+    tr: terim modeli
   forms:
     en: [term models]
   home: F2/07-first-order-completeness/04-henk-term-model
@@ -2108,18 +2401,21 @@
   term:
     en: model existence theorem
     vi: định lý tồn tại mô hình
+    tr: model varlığı teoremi
   home: F2/07-first-order-completeness/05-henk-completeness
   prerequisites: [term-model, henkin-theory, consistent-theory]
 - id: goedel-completeness-theorem
   term:
     en: Gödel's completeness theorem
     vi: định lý đầy đủ của Gödel
+    tr: "Gödel'in tamlık teoremi"
   home: F2/07-first-order-completeness/05-henk-completeness
   prerequisites: [model-existence-theorem, first-order-soundness, propositional-completeness]
 - id: set-as-predicate
   term:
     en: set as a predicate
     vi: tập hợp như vị từ
+    tr: yüklem olarak küme
   forms:
     en: [sets as predicates]
   home: F4/08-sets-functions-quotients/01-sfq-sets
@@ -2128,6 +2424,7 @@
   term:
     en: bundled bijection
     vi: song ánh đóng gói
+    tr: paketli eşleme
   forms:
     en: [bundled bijections, equivalence of types]
   home: F4/08-sets-functions-quotients/03-sfq-functions
@@ -2136,6 +2433,7 @@
   term:
     en: finset
     vi: tập hữu hạn tường minh
+    tr: finset
   forms:
     en: [finsets]
   home: F4/08-sets-functions-quotients/04-sfq-finite
@@ -2144,6 +2442,7 @@
   term:
     en: setoid
     vi: setoid
+    tr: setoid
   forms:
     en: [setoids]
   home: F4/08-sets-functions-quotients/06-sfq-quotients
@@ -2152,6 +2451,7 @@
   term:
     en: quotient type
     vi: kiểu thương
+    tr: bölüm tipi
   forms:
     en: [quotient types]
   home: F4/08-sets-functions-quotients/06-sfq-quotients
@@ -2160,6 +2460,7 @@
   term:
     en: quotient lift
     vi: phép nâng qua thương
+    tr: bölüme yükseltme
   forms:
     en: [quotient lifts]
   home: F4/08-sets-functions-quotients/06-sfq-quotients
@@ -2168,6 +2469,7 @@
   term:
     en: function extensionality
     vi: tính ngoại diên của hàm
+    tr: fonksiyon genişlemesi
   forms:
     en: []
   home: F4/08-sets-functions-quotients/07-sfq-extensionality
@@ -2176,6 +2478,7 @@
   term:
     en: propositional extensionality
     vi: tính ngoại diên của mệnh đề
+    tr: önerme genişlemesi
   forms:
     en: []
   home: F4/08-sets-functions-quotients/07-sfq-extensionality
@@ -2185,6 +2488,7 @@
   term:
     en: formalization
     vi: hình thức hóa
+    tr: biçimselleştirme
   forms:
     en: [formalizations]
   home: F4/09-formalizing-linear-maps/01-fla-plan
@@ -2193,6 +2497,7 @@
   term:
     en: formal statement
     vi: phát biểu hình thức
+    tr: biçimsel önerme
   forms:
     en: [formal statements]
   home: F4/09-formalizing-linear-maps/01-fla-plan
@@ -2201,6 +2506,7 @@
   term:
     en: blueprint
     vi: bản thiết kế
+    tr: blueprint
   forms:
     en: [blueprints]
   home: F4/10-large-projects/02-blue-blueprint
@@ -2209,6 +2515,7 @@
   term:
     en: dependency graph
     vi: đồ thị phụ thuộc
+    tr: bağımlılık çizgesi
   forms:
     en: [dependency graphs]
   home: F4/10-large-projects/02-blue-blueprint
@@ -2217,6 +2524,7 @@
   term:
     en: book tie
     vi: liên kết sách
+    tr: kitap bağı
   forms:
     en: [book ties]
   home: F4/11-math3-lean/02-m3l-attribute
@@ -2225,12 +2533,14 @@
   term:
     en: continuous integration
     vi: tích hợp liên tục
+    tr: sürekli entegrasyon
   home: F4/11-math3-lean/03-m3l-checks
   prerequisites: [standard-axioms, sorry-placeholder, import-graph]
 - id: toolchain-pin
   term:
     en: toolchain pin
     vi: ghim bộ công cụ
+    tr: araç zinciri sabitlemesi
   forms:
     en: [toolchain pins]
   home: F4/11-math3-lean/04-m3l-pin
@@ -2239,12 +2549,14 @@
   term:
     en: compactness theorem for first-order logic
     vi: định lý compact của logic bậc nhất
+    tr: birinci mertebeden mantık için kompaktlık teoremi
   home: F2/08-compactness-lowenheim-skolem/01-lsk-compactness
   prerequisites: [goedel-completeness-theorem, finitely-satisfiable, propositional-compactness, model-of-theory]
 - id: nonstandard-model
   term:
     en: nonstandard model
     vi: mô hình không chuẩn
+    tr: standart olmayan model
   forms:
     en: [nonstandard models]
   home: F2/08-compactness-lowenheim-skolem/02-lsk-uses
@@ -2253,6 +2565,7 @@
   term:
     en: ultraproduct
     vi: siêu tích
+    tr: ultraçarpım
   forms:
     en: [ultraproducts]
   home: F2/08-compactness-lowenheim-skolem/03-lsk-ultraproducts
@@ -2261,12 +2574,14 @@
   term:
     en: Łoś's theorem
     vi: định lý Łoś
+    tr: Łoś teoremi
   home: F2/08-compactness-lowenheim-skolem/03-lsk-ultraproducts
   prerequisites: [ultraproduct, satisfaction-relation, first-order-formula]
 - id: elementary-equivalence
   term:
     en: elementary equivalence
     vi: tương đương sơ cấp
+    tr: elemanter denklik
   forms:
     en: [elementarily equivalent]
   home: F2/08-compactness-lowenheim-skolem/04-lsk-elementary
@@ -2275,6 +2590,7 @@
   term:
     en: elementary substructure
     vi: cấu trúc con sơ cấp
+    tr: elemanter alt yapı
   forms:
     en: [elementary substructures]
   home: F2/08-compactness-lowenheim-skolem/04-lsk-elementary
@@ -2283,12 +2599,14 @@
   term:
     en: Tarski-Vaught test
     vi: tiêu chuẩn Tarski-Vaught
+    tr: Tarski-Vaught testi
   home: F2/08-compactness-lowenheim-skolem/04-lsk-elementary
   prerequisites: [elementary-substructure, existential-quantifier]
 - id: elementary-embedding
   term:
     en: elementary embedding
     vi: phép nhúng sơ cấp
+    tr: elemanter gömme
   forms:
     en: [elementary embeddings]
   home: F2/08-compactness-lowenheim-skolem/04-lsk-elementary
@@ -2297,6 +2615,7 @@
   term:
     en: Skolem function
     vi: hàm Skolem
+    tr: Skolem fonksiyonu
   forms:
     en: [Skolem functions]
   home: F2/08-compactness-lowenheim-skolem/05-lsk-downward
@@ -2305,6 +2624,7 @@
   term:
     en: Löwenheim-Skolem theorem
     vi: định lý Löwenheim-Skolem
+    tr: Löwenheim-Skolem teoremi
   forms:
     en: [Löwenheim-Skolem theorems]
   home: F2/08-compactness-lowenheim-skolem/05-lsk-downward
@@ -2314,12 +2634,14 @@
   term:
     en: Russell's paradox
     vi: nghịch lý Russell
+    tr: Russell paradoksu
   home: F3/01-paradoxes-axioms/01-zfc-russell
   prerequisites: [set, element]
 - id: class-of-sets
   term:
     en: class
     vi: lớp
+    tr: sınıf
   forms:
     en: [classes]
   home: F3/01-paradoxes-axioms/02-zfc-language
@@ -2329,6 +2651,7 @@
   term:
     en: proper class
     vi: lớp thực sự
+    tr: öz sınıf
   forms:
     en: [proper classes]
   home: F3/01-paradoxes-axioms/02-zfc-language
@@ -2337,6 +2660,7 @@
   term:
     en: axiom of extensionality
     vi: tiên đề mở rộng
+    tr: genişleme aksiyomu
   home: F3/01-paradoxes-axioms/03-zfc-separation
   prerequisites: [set, element]
   mathlib: ZFSet.ext
@@ -2344,6 +2668,7 @@
   term:
     en: axiom schema of separation
     vi: sơ đồ tiên đề tách
+    tr: ayırma aksiyom şeması
   home: F3/01-paradoxes-axioms/03-zfc-separation
   prerequisites: [set, class-of-sets]
   mathlib: ZFSet.sep
@@ -2351,6 +2676,7 @@
   term:
     en: axiom of pairing
     vi: tiên đề cặp
+    tr: çiftleme aksiyomu
   home: F3/01-paradoxes-axioms/04-zfc-pairing-union
   prerequisites: [set, element]
   mathlib: ZFSet.mem_pair
@@ -2358,6 +2684,7 @@
   term:
     en: axiom of union
     vi: tiên đề hợp
+    tr: birleşim aksiyomu
   home: F3/01-paradoxes-axioms/04-zfc-pairing-union
   prerequisites: [set, union]
   mathlib: ZFSet.mem_sUnion
@@ -2365,6 +2692,7 @@
   term:
     en: axiom of power set
     vi: tiên đề tập lũy thừa
+    tr: kuvvet kümesi aksiyomu
   home: F3/01-paradoxes-axioms/04-zfc-pairing-union
   prerequisites: [power-set]
   mathlib: ZFSet.mem_powerset
@@ -2372,6 +2700,7 @@
   term:
     en: inductive set
     vi: tập quy nạp
+    tr: tümevarımsal küme
   forms:
     en: [inductive sets]
   home: F3/01-paradoxes-axioms/05-zfc-infinity-replacement
@@ -2380,6 +2709,7 @@
   term:
     en: axiom of infinity
     vi: tiên đề vô hạn
+    tr: sonsuzluk aksiyomu
   home: F3/01-paradoxes-axioms/05-zfc-infinity-replacement
   prerequisites: [inductive-set]
   mathlib: ZFSet.omega
@@ -2387,6 +2717,7 @@
   term:
     en: axiom schema of replacement
     vi: sơ đồ tiên đề thay thế
+    tr: değiştirme aksiyom şeması
   home: F3/01-paradoxes-axioms/05-zfc-infinity-replacement
   prerequisites: [class-of-sets, function]
   mathlib: ZFSet.image
@@ -2394,6 +2725,7 @@
   term:
     en: axiom of foundation
     vi: tiên đề chính quy
+    tr: temel aksiyomu
   home: F3/01-paradoxes-axioms/06-zfc-foundation-choice
   prerequisites: [set, element, empty-set]
   mathlib: ZFSet.regularity
@@ -2401,6 +2733,7 @@
   term:
     en: axiom of choice
     vi: tiên đề chọn
+    tr: seçim aksiyomu
   home: F3/01-paradoxes-axioms/06-zfc-foundation-choice
   prerequisites: [function, empty-set]
   mathlib: Classical.choice
@@ -2408,6 +2741,7 @@
   term:
     en: ZFC
     vi: ZFC
+    tr: ZFC
   home: F3/01-paradoxes-axioms/06-zfc-foundation-choice
   prerequisites: [axiom-of-extensionality, axiom-schema-of-separation, axiom-of-pairing, axiom-of-union, axiom-of-power-set, axiom-of-infinity, axiom-schema-of-replacement, axiom-of-foundation, axiom-of-choice]
   mathlib: ZFSet
@@ -2415,6 +2749,7 @@
   term:
     en: hereditarily finite set
     vi: tập hữu hạn di truyền
+    tr: kalıtsal sonlu küme
   forms:
     en: [hereditarily finite sets]
   home: F3/01-paradoxes-axioms/07-zfc-hereditarily-finite
@@ -2423,6 +2758,7 @@
   term:
     en: Kuratowski pair
     vi: cặp Kuratowski
+    tr: Kuratowski ikilisi
   forms:
     en: [Kuratowski pairs]
   home: F3/02-relations-naturals/01-zrel-pairs
@@ -2432,6 +2768,7 @@
   term:
     en: transitive set
     vi: tập bắc cầu
+    tr: geçişken küme
   forms:
     en: [transitive sets]
   home: F3/02-relations-naturals/04-zrel-von-neumann
@@ -2441,8 +2778,10 @@
   term:
     en: von Neumann naturals
     vi: số tự nhiên von Neumann
+    tr: von Neumann doğal sayıları
   forms:
     en: [von Neumann natural, von Neumann natural numbers]
+    tr: [von Neumann doğal sayısı]
   home: F3/02-relations-naturals/04-zrel-von-neumann
   prerequisites: [inductive-set, successor, natural-number]
   mathlib: ZFSet.omega
@@ -2452,6 +2791,7 @@
   term:
     en: definable set
     vi: tập định nghĩa được
+    tr: tanımlanabilir küme
   forms:
     en: [definable, definable sets, definable without parameters, definable with parameters]
   home: F2/09-definability-theories/01-dfn-definable
@@ -2460,6 +2800,7 @@
   term:
     en: deductively closed theory
     vi: lý thuyết đóng suy diễn
+    tr: çıkarım altında kapalı teori
   forms:
     en: [deductively closed, deductively closed theories]
   home: F2/09-definability-theories/02-dfn-theories
@@ -2468,6 +2809,7 @@
   term:
     en: axiomatizable class
     vi: lớp tiên đề hóa được
+    tr: aksiyomlaştırılabilir sınıf
   forms:
     en: [axiomatizable, axiomatizable classes, finitely axiomatizable]
   home: F2/09-definability-theories/02-dfn-theories
@@ -2476,6 +2818,7 @@
   term:
     en: theory of a structure
     vi: lý thuyết của một cấu trúc
+    tr: yapının teorisi
   forms:
     en: [theory of the structure, theories of structures]
   home: F2/09-definability-theories/02-dfn-theories
@@ -2484,6 +2827,7 @@
   term:
     en: complete theory
     vi: lý thuyết đầy đủ
+    tr: tam teori
   forms:
     en: [complete, complete theories]
   home: F2/09-definability-theories/02-dfn-theories
@@ -2492,6 +2836,7 @@
   term:
     en: dense linear order
     vi: thứ tự tuyến tính trù mật
+    tr: yoğun doğrusal sıralama
   forms:
     en: [dense linear orders, dense linear order without endpoints]
   home: F2/09-definability-theories/03-dfn-categoricity
@@ -2500,6 +2845,7 @@
   term:
     en: back and forth
     vi: phương pháp tiến lùi
+    tr: ileri geri yöntemi
   forms:
     en: [back-and-forth, back-and-forth method, back-and-forth argument]
   home: F2/09-definability-theories/03-dfn-categoricity
@@ -2508,6 +2854,7 @@
   term:
     en: categorical theory
     vi: lý thuyết phạm trù
+    tr: kategorik teori
   forms:
     en: [categorical, countably categorical, categorical theories]
   home: F2/09-definability-theories/03-dfn-categoricity
@@ -2516,6 +2863,7 @@
   term:
     en: quantifier rank
     vi: hạng lượng từ
+    tr: niceleyici derecesi
   forms:
     en: [quantifier ranks]
   home: F2/09-definability-theories/04-dfn-ef-games
@@ -2524,6 +2872,7 @@
   term:
     en: Ehrenfeucht-Fraïssé game
     vi: trò chơi Ehrenfeucht-Fraïssé
+    tr: Ehrenfeucht-Fraïssé oyunu
   forms:
     en: [Ehrenfeucht-Fraïssé games]
   home: F2/09-definability-theories/04-dfn-ef-games
@@ -2532,6 +2881,7 @@
   term:
     en: quantifier elimination
     vi: khử lượng từ
+    tr: niceleyici eleme
   forms:
     en: [elimination of quantifiers, eliminates quantifiers]
   home: F2/09-definability-theories/05-dfn-quantifier-elimination
@@ -2540,6 +2890,7 @@
   term:
     en: interpretation
     vi: phép diễn giải
+    tr: yorum
   forms:
     en: [interpretations, interpretable]
   home: F2/09-definability-theories/06-dfn-interpretations
@@ -2548,6 +2899,7 @@
   term:
     en: well-order
     vi: thứ tự tốt
+    tr: iyi sıralama
   forms:
     en: [well-orders, well-ordered set, well-ordered sets]
   home: F3/03-well-orders-ordinals/01-wo-well-orders
@@ -2557,6 +2909,7 @@
   term:
     en: order isomorphism
     vi: đẳng cấu thứ tự
+    tr: sıra izomorfizması
   forms:
     en: [order isomorphisms]
   home: F3/03-well-orders-ordinals/02-wo-segments
@@ -2566,6 +2919,7 @@
   term:
     en: initial segment
     vi: đoạn đầu
+    tr: başlangıç dilimi
   forms:
     en: [initial segments]
   home: F3/03-well-orders-ordinals/02-wo-segments
@@ -2575,6 +2929,7 @@
   term:
     en: ordinal
     vi: số thứ tự (von Neumann)
+    tr: ordinal
   forms:
     en: [ordinals]
     vi: [số thứ tự]
@@ -2585,6 +2940,7 @@
   term:
     en: order type
     vi: kiểu thứ tự
+    tr: sıra tipi
   forms:
     en: [order types]
   home: F3/03-well-orders-ordinals/05-wo-order-types
@@ -2594,6 +2950,7 @@
   term:
     en: successor ordinal
     vi: số thứ tự kế tiếp
+    tr: ardıl ordinal
   forms:
     en: [successor ordinals]
   home: F3/03-well-orders-ordinals/06-wo-burali-forti
@@ -2603,6 +2960,7 @@
   term:
     en: limit ordinal
     vi: số thứ tự giới hạn
+    tr: limit ordinal
   forms:
     en: [limit ordinals]
   home: F3/03-well-orders-ordinals/06-wo-burali-forti
@@ -2612,6 +2970,7 @@
   term:
     en: Burali-Forti paradox
     vi: nghịch lý Burali-Forti
+    tr: Burali-Forti paradoksu
   home: F3/03-well-orders-ordinals/06-wo-burali-forti
   prerequisites: [ordinal]
   mathlib: not_small_ordinal
@@ -2620,6 +2979,7 @@
   term:
     en: transfinite induction
     vi: quy nạp siêu hạn
+    tr: sonlu ötesi tümevarım
   home: F3/04-transfinite-recursion/01-tfr-induction
   prerequisites: [well-order, ordinal, strong-induction]
   mathlib: WellFoundedLT.induction
@@ -2627,6 +2987,7 @@
   term:
     en: well-founded relation
     vi: quan hệ bị chặn dưới tốt
+    tr: iyi temelli bağıntı
   forms:
     en: [well-founded, well-founded relations]
   home: F3/04-transfinite-recursion/02-tfr-well-founded
@@ -2636,6 +2997,7 @@
   term:
     en: transfinite recursion
     vi: đệ quy siêu hạn
+    tr: sonlu ötesi özyineleme
   home: F3/04-transfinite-recursion/03-tfr-recursion
   prerequisites: [transfinite-induction, recursion-theorem, axiom-schema-of-replacement]
   mathlib: WellFounded.fix
@@ -2643,6 +3005,7 @@
   term:
     en: normal function
     vi: hàm chuẩn tắc
+    tr: normal fonksiyon
   forms:
     en: [normal functions]
   home: F3/04-transfinite-recursion/05-tfr-normal
@@ -2652,6 +3015,7 @@
   term:
     en: Mostowski collapse
     vi: phép co Mostowski
+    tr: Mostowski çöküşü
   home: F3/04-transfinite-recursion/06-tfr-mostowski
   prerequisites: [well-founded-relation, transitive-set, axiom-of-extensionality, transfinite-recursion]
 # F2 Chapter 10 Peano arithmetic and its nonstandard models
@@ -2659,6 +3023,7 @@
   term:
     en: standard model of arithmetic
     vi: mô hình chuẩn của số học
+    tr: aritmetiğin standart modeli
   forms:
     en: [standard model]
   home: F2/10-peano-arithmetic/02-pa-axioms
@@ -2667,6 +3032,7 @@
   term:
     en: numeral
     vi: số hạng số
+    tr: sayı terimi
   forms:
     en: [numerals]
   home: F2/10-peano-arithmetic/02-pa-axioms
@@ -2675,6 +3041,7 @@
   term:
     en: Robinson arithmetic
     vi: số học Robinson
+    tr: Robinson aritmetiği
   forms:
     en: []
   home: F2/10-peano-arithmetic/02-pa-axioms
@@ -2683,6 +3050,7 @@
   term:
     en: induction schema
     vi: lược đồ quy nạp
+    tr: tümevarım şeması
   forms:
     en: [induction axiom schema]
   home: F2/10-peano-arithmetic/02-pa-axioms
@@ -2691,14 +3059,17 @@
   term:
     en: axiom schema
     vi: lược đồ tiên đề
+    tr: aksiyom şeması
   forms:
     en: [axiom schemas]
+    tr: [aksiyom şemaları]
   home: F2/10-peano-arithmetic/02-pa-axioms
   prerequisites: [first-order-formula, first-order-sentence]
 - id: peano-arithmetic
   term:
     en: Peano arithmetic
     vi: số học Peano
+    tr: Peano aritmetiği
   forms:
     en: []
   home: F2/10-peano-arithmetic/02-pa-axioms
@@ -2707,6 +3078,7 @@
   term:
     en: bounded formula
     vi: công thức bị chặn
+    tr: sınırlı formül
   forms:
     en: [bounded formulas]
   home: F2/10-peano-arithmetic/03-pa-proves
@@ -2715,6 +3087,7 @@
   term:
     en: overspill
     vi: tràn
+    tr: taşma
   forms:
     en: []
   home: F2/10-peano-arithmetic/05-pa-overspill
@@ -2723,6 +3096,7 @@
   term:
     en: Presburger arithmetic
     vi: số học Presburger
+    tr: Presburger aritmetiği
   forms:
     en: []
   home: F2/10-peano-arithmetic/06-pa-presburger
@@ -2731,6 +3105,7 @@
   term:
     en: Goodstein sequence
     vi: dãy Goodstein
+    tr: Goodstein dizisi
   forms:
     en: [Goodstein sequences]
   home: F2/10-peano-arithmetic/07-pa-independent
@@ -2739,6 +3114,7 @@
   term:
     en: ordinal addition
     vi: phép cộng số thứ tự
+    tr: ordinal toplama
   forms:
     en: [sum of ordinals, ordinal sum]
   home: F3/05-ordinal-arithmetic/01-oar-addition
@@ -2748,6 +3124,7 @@
   term:
     en: ordinal multiplication
     vi: phép nhân số thứ tự
+    tr: ordinal çarpma
   forms:
     en: [product of ordinals, ordinal product]
   home: F3/05-ordinal-arithmetic/02-oar-multiplication
@@ -2757,6 +3134,7 @@
   term:
     en: ordinal exponentiation
     vi: phép lũy thừa số thứ tự
+    tr: ordinal üs alma
   forms:
     en: [power of ordinals, ordinal power]
   home: F3/05-ordinal-arithmetic/03-oar-exponentiation
@@ -2766,6 +3144,7 @@
   term:
     en: Cantor normal form
     vi: dạng chuẩn Cantor
+    tr: Cantor normal biçimi
   forms:
     en: [normal form of an ordinal]
   home: F3/05-ordinal-arithmetic/05-oar-cantor-normal-form
@@ -2775,6 +3154,7 @@
   term:
     en: epsilon number
     vi: số epsilon
+    tr: epsilon sayısı
   forms:
     en: [epsilon numbers]
   home: F3/05-ordinal-arithmetic/06-oar-computing
@@ -2785,6 +3165,7 @@
   term:
     en: initial ordinal
     vi: số thứ tự đầu
+    tr: başlangıç ordinali
   forms:
     en: [initial ordinals]
   home: F3/06-cardinals/01-crd-cardinals
@@ -2794,6 +3175,7 @@
   term:
     en: cardinal number
     vi: bản số
+    tr: kardinal sayı
   forms:
     en: [cardinal numbers]
   home: F3/06-cardinals/01-crd-cardinals
@@ -2803,6 +3185,7 @@
   term:
     en: Hartogs number
     vi: số Hartogs
+    tr: Hartogs sayısı
   forms:
     en: [Hartogs numbers]
   home: F3/06-cardinals/02-crd-hartogs
@@ -2811,6 +3194,7 @@
   term:
     en: aleph
     vi: aleph
+    tr: alef
   forms:
     en: [alephs]
   home: F3/06-cardinals/02-crd-hartogs
@@ -2820,6 +3204,7 @@
   term:
     en: cardinal addition
     vi: phép cộng bản số
+    tr: kardinal toplama
   home: F3/06-cardinals/03-crd-arithmetic
   prerequisites: [cardinal-number, cartesian-product]
   mathlib: Cardinal.mk_sum
@@ -2827,6 +3212,7 @@
   term:
     en: cardinal multiplication
     vi: phép nhân bản số
+    tr: kardinal çarpma
   home: F3/06-cardinals/03-crd-arithmetic
   prerequisites: [cardinal-number, cartesian-product]
   mathlib: Cardinal.mk_prod
@@ -2834,6 +3220,7 @@
   term:
     en: cardinal exponentiation
     vi: phép lũy thừa bản số
+    tr: kardinal üs alma
   home: F3/06-cardinals/05-crd-exponentiation
   prerequisites: [cardinal-multiplication, power-set, axiom-of-choice]
   mathlib: Cardinal.power_def
@@ -2841,6 +3228,7 @@
   term:
     en: beth number
     vi: số beth
+    tr: bet sayısı
   forms:
     en: [beth numbers]
   home: F3/06-cardinals/07-crd-beth
@@ -2851,6 +3239,7 @@
   term:
     en: choice function
     vi: hàm chọn
+    tr: seçim fonksiyonu
   forms:
     en: [choice functions]
   home: F3/07-axiom-of-choice/01-cho-choice-functions
@@ -2860,6 +3249,7 @@
   term:
     en: well-ordering theorem
     vi: định lý sắp thứ tự tốt
+    tr: iyi sıralama teoremi
   home: F3/07-axiom-of-choice/02-cho-well-ordering
   prerequisites: [well-order, axiom-of-choice]
   mathlib: WellOrderingRel
@@ -2867,6 +3257,7 @@
   term:
     en: chain
     vi: xích
+    tr: zincir
   forms:
     en: [chains]
   home: F3/07-axiom-of-choice/03-cho-zorn
@@ -2876,6 +3267,7 @@
   term:
     en: Zorn's lemma
     vi: bổ đề Zorn
+    tr: Zorn lemması
   home: F3/07-axiom-of-choice/03-cho-zorn
   prerequisites: [chain-in-poset, upper-bound, maximal-element]
   mathlib: zorn_le
@@ -2883,30 +3275,35 @@
   term:
     en: finite character
     vi: đặc trưng hữu hạn
+    tr: sonlu karakter
   home: F3/07-axiom-of-choice/05-cho-uses
   prerequisites: [finite-set, subset]
 - id: tukey-lemma
   term:
     en: Tukey's lemma
     vi: bổ đề Tukey
+    tr: Tukey lemması
   home: F3/07-axiom-of-choice/05-cho-uses
   prerequisites: [finite-character, zorn-lemma]
 - id: hausdorff-maximal-principle
   term:
     en: Hausdorff maximal principle
     vi: nguyên lý cực đại Hausdorff
+    tr: Hausdorff maksimallik ilkesi
   home: F3/07-axiom-of-choice/05-cho-uses
   prerequisites: [chain-in-poset, zorn-lemma]
 - id: countable-choice
   term:
     en: countable choice
     vi: tiên đề chọn đếm được
+    tr: sayılabilir seçim
   home: F3/07-axiom-of-choice/06-cho-weak-forms
   prerequisites: [choice-function, countable-set]
 - id: dependent-choice
   term:
     en: dependent choice
     vi: tiên đề chọn phụ thuộc
+    tr: bağımlı seçim
   home: F3/07-axiom-of-choice/06-cho-weak-forms
   prerequisites: [axiom-of-choice, sequence]
 # F3 Chapter 8: cofinality, regular cardinals and König's theorem.
@@ -2914,6 +3311,7 @@
   term:
     en: cofinal subset
     vi: tập con đồng cuối
+    tr: kofinal alt küme
   forms:
     en: [cofinal subsets, cofinal]
   home: F3/08-cofinality-konig/01-cof-cofinality
@@ -2922,6 +3320,7 @@
   term:
     en: cofinality
     vi: độ đồng cuối
+    tr: kofinalite
   home: F3/08-cofinality-konig/01-cof-cofinality
   prerequisites: [cofinal-subset, order-type, cardinal-number]
   mathlib: Ordinal.cof
@@ -2929,6 +3328,7 @@
   term:
     en: regular cardinal
     vi: bản số chính quy
+    tr: düzenli kardinal
   forms:
     en: [regular cardinals, regular]
   home: F3/08-cofinality-konig/02-cof-regular
@@ -2938,6 +3338,7 @@
   term:
     en: singular cardinal
     vi: bản số kỳ dị
+    tr: tekil kardinal
   forms:
     en: [singular cardinals, singular]
   home: F3/08-cofinality-konig/02-cof-regular
@@ -2946,6 +3347,7 @@
   term:
     en: König's theorem
     vi: định lý König
+    tr: König teoremi
   home: F3/08-cofinality-konig/03-cof-konig
   prerequisites: [cardinal-addition, cardinal-multiplication, axiom-of-choice]
   mathlib: Cardinal.sum_lt_prod
@@ -2953,18 +3355,21 @@
   term:
     en: continuum hypothesis
     vi: giả thuyết continuum
+    tr: süreklilik hipotezi
   home: F3/08-cofinality-konig/05-cof-continuum
   prerequisites: [aleph, cardinal-exponentiation]
 - id: generalized-continuum-hypothesis
   term:
     en: generalized continuum hypothesis
     vi: giả thuyết continuum suy rộng
+    tr: genelleştirilmiş süreklilik hipotezi
   home: F3/08-cofinality-konig/05-cof-continuum
   prerequisites: [continuum-hypothesis]
 - id: strong-limit-cardinal
   term:
     en: strong limit cardinal
     vi: bản số giới hạn mạnh
+    tr: güçlü limit kardinal
   forms:
     en: [strong limit cardinals, strong limit]
   home: F3/08-cofinality-konig/06-cof-gch
@@ -2975,6 +3380,7 @@
   term:
     en: Gödel numbering
     vi: đánh số Gödel
+    tr: Gödel numaralaması
   forms:
     en: [Gödel number, Gödel numbers]
   home: F2/11-incompleteness/01-inc-numbering
@@ -2983,6 +3389,7 @@
   term:
     en: Gödel's $\beta$ function
     vi: hàm β của Gödel
+    tr: "Gödel'in $\\beta$ fonksiyonu"
   forms:
     en: [$\beta$ function]
   home: F2/11-incompleteness/02-inc-beta
@@ -2991,6 +3398,7 @@
   term:
     en: representable function
     vi: hàm biểu diễn được
+    tr: temsil edilebilir fonksiyon
   forms:
     en: [representable functions, represents]
   home: F2/11-incompleteness/03-inc-representable
@@ -2999,6 +3407,7 @@
   term:
     en: diagonal lemma
     vi: bổ đề đường chéo
+    tr: köşegen lemması
   forms:
     en: []
   home: F2/11-incompleteness/04-inc-diagonal
@@ -3007,6 +3416,7 @@
   term:
     en: undefinability of truth
     vi: tính không định nghĩa được của chân lý
+    tr: doğruluğun tanımlanamazlığı
   forms:
     en: []
   home: F2/11-incompleteness/05-inc-tarski
@@ -3015,6 +3425,7 @@
   term:
     en: provability predicate
     vi: vị từ khả chứng
+    tr: ispatlanabilirlik yüklemi
   forms:
     en: [provability predicates]
   home: F2/11-incompleteness/06-inc-statements
@@ -3023,6 +3434,7 @@
   term:
     en: incompleteness theorem
     vi: định lý bất toàn
+    tr: eksiklik teoremi
   forms:
     en: [incompleteness theorems]
   home: F2/11-incompleteness/06-inc-statements
@@ -3031,6 +3443,7 @@
   term:
     en: filter
     vi: bộ lọc
+    tr: filtre
   forms:
     en: [filters, filter on a set]
   home: F3/09-filters-clubs/01-club-filters
@@ -3040,6 +3453,7 @@
   term:
     en: principal filter
     vi: bộ lọc chính
+    tr: esas filtre
   forms:
     en: [principal filters]
   home: F3/09-filters-clubs/01-club-filters
@@ -3049,6 +3463,7 @@
   term:
     en: Fréchet filter
     vi: bộ lọc Fréchet
+    tr: Fréchet filtresi
   forms:
     en: [cofinite filter]
   home: F3/09-filters-clubs/01-club-filters
@@ -3058,6 +3473,7 @@
   term:
     en: ideal
     vi: iđêan
+    tr: ideal
   forms:
     en: [ideals, ideal on a set]
   home: F3/09-filters-clubs/01-club-filters
@@ -3066,6 +3482,7 @@
   term:
     en: ultrafilter
     vi: siêu lọc
+    tr: ultrafiltre
   forms:
     en: [ultrafilters, ultrafilter on a set]
   home: F3/09-filters-clubs/02-club-ultrafilters
@@ -3075,6 +3492,7 @@
   term:
     en: club
     vi: tập club
+    tr: club
   forms:
     en: [clubs, closed unbounded set]
   home: F3/09-filters-clubs/04-club-clubs
@@ -3084,6 +3502,7 @@
   term:
     en: diagonal intersection
     vi: giao chéo
+    tr: köşegen kesişim
   forms:
     en: [diagonal intersections]
   home: F3/09-filters-clubs/05-club-stationary
@@ -3092,6 +3511,7 @@
   term:
     en: stationary
     vi: tập dừng
+    tr: durağan
   forms:
     en: [stationary set, stationary sets]
   home: F3/09-filters-clubs/05-club-stationary
@@ -3101,6 +3521,7 @@
   term:
     en: regressive
     vi: hàm lùi
+    tr: regresif
   forms:
     en: [regressive function, regressive functions]
   home: F3/09-filters-clubs/06-club-fodor
@@ -3109,6 +3530,7 @@
   term:
     en: Fodor's lemma
     vi: bổ đề Fodor
+    tr: Fodor lemması
   forms:
     en: [pressing-down lemma]
   home: F3/09-filters-clubs/06-club-fodor
@@ -3118,6 +3540,7 @@
   term:
     en: cumulative hierarchy
     vi: phân cấp tích lũy
+    tr: kümülatif hiyerarşi
   forms:
     en: [von Neumann hierarchy, stage of the cumulative hierarchy, stages]
     vi: [phân cấp von Neumann, tầng của phân cấp tích lũy, tầng]
@@ -3128,12 +3551,14 @@
   term:
     en: transitive closure
     vi: bao đóng bắc cầu
+    tr: geçişken kapanış
   home: F3/10-cumulative-hierarchy/02-cum-rank
   prerequisites: [transitive-set, von-neumann-natural]
 - id: set-rank
   term:
     en: rank
     vi: hạng
+    tr: rank
   forms:
     en: [rank of a set, ranks]
   home: F3/10-cumulative-hierarchy/02-cum-rank
@@ -3143,6 +3568,7 @@
   term:
     en: ∈-induction
     vi: quy nạp theo ∈
+    tr: ∈-tümevarımı
   forms:
     en: [epsilon-induction, ∈-recursion]
   home: F3/10-cumulative-hierarchy/03-cum-epsilon-induction
@@ -3152,6 +3578,7 @@
   term:
     en: inaccessible cardinal
     vi: bản số không đạt tới được
+    tr: erişilemez kardinal
   forms:
     en: [inaccessible cardinals, strongly inaccessible cardinal, inaccessible]
   home: F3/10-cumulative-hierarchy/05-cum-inaccessible
@@ -3161,6 +3588,7 @@
   term:
     en: reflection principle
     vi: nguyên lý phản chiếu
+    tr: yansıma ilkesi
   forms:
     en: [Lévy reflection principle]
   home: F3/10-cumulative-hierarchy/06-cum-reflection
@@ -3169,6 +3597,7 @@
   term:
     en: universe level
     vi: cấp vũ trụ
+    tr: evren düzeyi
   forms:
     en: [universe levels]
   home: F3/11-sets-in-lean/02-stl-cardinal
@@ -3177,6 +3606,7 @@
   term:
     en: pre-set
     vi: tiền tập hợp
+    tr: ön küme
   forms:
     en: [pre-sets]
   home: F3/11-sets-in-lean/05-stl-zfset
@@ -3187,6 +3617,7 @@
   term:
     en: algorithm
     vi: thuật toán
+    tr: algoritma
   forms:
     en: [algorithms]
   home: F5/01-register-machines/01-rgm-algorithms
@@ -3195,14 +3626,17 @@
   term:
     en: register machine
     vi: máy thanh ghi
+    tr: yazmaç makinesi
   forms:
     en: [register machines]
+    tr: [yazmaç makineleri]
   home: F5/01-register-machines/02-rgm-machines
   prerequisites: [algorithm, natural-number]
 - id: register-program
   term:
     en: program
     vi: chương trình
+    tr: program
   forms:
     en: [register program, programs, register programs]
   home: F5/01-register-machines/02-rgm-machines
@@ -3211,6 +3645,7 @@
   term:
     en: configuration of a machine
     vi: cấu hình của máy
+    tr: makine konfigürasyonu
   forms:
     en: [configurations of a machine]
   home: F5/01-register-machines/02-rgm-machines
@@ -3219,6 +3654,7 @@
   term:
     en: trace of a computation
     vi: vết của một tính toán
+    tr: hesaplama izi
   forms:
     en: [traces of computations]
   home: F5/01-register-machines/02-rgm-machines
@@ -3227,6 +3663,7 @@
   term:
     en: partial function
     vi: hàm bộ phận
+    tr: kısmi fonksiyon
   forms:
     en: [partial functions]
   home: F5/01-register-machines/03-rgm-computable
@@ -3236,6 +3673,7 @@
   term:
     en: computable function
     vi: hàm tính được
+    tr: hesaplanabilir fonksiyon
   forms:
     en: [computable functions, computable partial function]
   home: F5/01-register-machines/03-rgm-computable
@@ -3245,6 +3683,7 @@
   term:
     en: decidable set
     vi: tập quyết định được
+    tr: karar verilebilir küme
   forms:
     en: [decidable sets, decidable predicate]
   home: F5/01-register-machines/06-rgm-decidable
@@ -3255,6 +3694,7 @@
   term:
     en: category
     vi: phạm trù
+    tr: kategori
   forms:
     en: [categories]
   home: F6/01-categories/02-cat-definition
@@ -3264,6 +3704,7 @@
   term:
     en: morphism
     vi: cấu xạ
+    tr: morfizma
   forms:
     en: [morphisms, arrow of a category, arrows of a category]
   home: F6/01-categories/02-cat-definition
@@ -3272,6 +3713,7 @@
   term:
     en: identity morphism
     vi: cấu xạ đồng nhất
+    tr: birim morfizma
   forms:
     en: [identity morphisms, identity of an object]
   home: F6/01-categories/02-cat-definition
@@ -3281,6 +3723,7 @@
   term:
     en: hom-set
     vi: tập hom
+    tr: hom-kümesi
   forms:
     en: [hom-sets]
   home: F6/01-categories/02-cat-definition
@@ -3289,6 +3732,7 @@
   term:
     en: commutative diagram
     vi: biểu đồ giao hoán
+    tr: değişmeli diyagram
   forms:
     en: [commutative diagrams]
   home: F6/01-categories/02-cat-definition
@@ -3297,6 +3741,7 @@
   term:
     en: monoid
     vi: vị nhóm
+    tr: monoid
   forms:
     en: [monoids]
   home: F6/01-categories/03-cat-small
@@ -3306,6 +3751,7 @@
   term:
     en: preorder
     vi: tiền thứ tự
+    tr: ön sıralama
   forms:
     en: [preorders, preordered set]
   home: F6/01-categories/03-cat-small
@@ -3315,12 +3761,14 @@
   term:
     en: category of matrices
     vi: phạm trù ma trận
+    tr: matrisler kategorisi
   home: F6/01-categories/03-cat-small
   prerequisites: [category, matrix]
 - id: discrete-category
   term:
     en: discrete category
     vi: phạm trù rời rạc
+    tr: ayrık kategori
   forms:
     en: [discrete categories]
   home: F6/01-categories/03-cat-small
@@ -3330,6 +3778,7 @@
   term:
     en: isomorphism in a category
     vi: đẳng cấu trong một phạm trù
+    tr: kategoride izomorfizma
   forms:
     en: [isomorphisms in a category, isomorphic objects]
   home: F6/01-categories/04-cat-isomorphisms
@@ -3339,6 +3788,7 @@
   term:
     en: groupoid
     vi: grupoit
+    tr: grupoit
   forms:
     en: [groupoids]
   home: F6/01-categories/04-cat-isomorphisms
@@ -3348,6 +3798,7 @@
   term:
     en: monomorphism
     vi: đơn cấu
+    tr: monomorfizma
   forms:
     en: [monomorphisms, mono, monic]
   home: F6/01-categories/05-cat-mono-epi
@@ -3357,6 +3808,7 @@
   term:
     en: epimorphism
     vi: toàn cấu
+    tr: epimorfizma
   forms:
     en: [epimorphisms, epi, epic]
   home: F6/01-categories/05-cat-mono-epi
@@ -3366,6 +3818,7 @@
   term:
     en: split monomorphism
     vi: đơn cấu chẻ
+    tr: parçalanan monomorfizma
   forms:
     en: [split monomorphisms, split mono, section of a morphism]
   home: F6/01-categories/05-cat-mono-epi
@@ -3375,6 +3828,7 @@
   term:
     en: split epimorphism
     vi: toàn cấu chẻ
+    tr: parçalanan epimorfizma
   forms:
     en: [split epimorphisms, split epi, retraction of a morphism]
   home: F6/01-categories/05-cat-mono-epi
@@ -3384,6 +3838,7 @@
   term:
     en: opposite category
     vi: phạm trù đối
+    tr: karşıt kategori
   forms:
     en: [opposite categories, dual category]
   home: F6/01-categories/06-cat-constructions
@@ -3393,6 +3848,7 @@
   term:
     en: duality principle
     vi: nguyên lý đối ngẫu
+    tr: düalite ilkesi
   forms:
     en: [principle of duality, dual statement]
   home: F6/01-categories/06-cat-constructions
@@ -3401,6 +3857,7 @@
   term:
     en: product category
     vi: phạm trù tích
+    tr: çarpım kategorisi
   forms:
     en: [product categories, product of categories]
   home: F6/01-categories/06-cat-constructions
@@ -3410,6 +3867,7 @@
   term:
     en: slice category
     vi: phạm trù lát cắt
+    tr: dilim kategorisi
   forms:
     en: [slice categories, category over an object]
   home: F6/01-categories/06-cat-constructions
@@ -3419,6 +3877,7 @@
   term:
     en: subcategory
     vi: phạm trù con
+    tr: alt kategori
   forms:
     en: [subcategories]
   home: F6/01-categories/06-cat-constructions
@@ -3427,6 +3886,7 @@
   term:
     en: full subcategory
     vi: phạm trù con đầy
+    tr: tam alt kategori
   forms:
     en: [full subcategories]
   home: F6/01-categories/06-cat-constructions
@@ -3436,6 +3896,7 @@
   term:
     en: small category
     vi: phạm trù nhỏ
+    tr: küçük kategori
   forms:
     en: [small categories, large category, large categories]
   home: F6/01-categories/07-cat-size
@@ -3445,6 +3906,7 @@
   term:
     en: locally small category
     vi: phạm trù nhỏ địa phương
+    tr: yerel olarak küçük kategori
   forms:
     en: [locally small categories, locally small]
   home: F6/01-categories/07-cat-size
@@ -3454,6 +3916,7 @@
   term:
     en: functor
     vi: hàm tử
+    tr: funktör
   forms:
     en: [functors]
   home: F6/02-functors/01-fnt-functors
@@ -3463,6 +3926,7 @@
   term:
     en: forgetful functor
     vi: hàm tử quên
+    tr: unutkan funktör
   forms:
     en: [forgetful functors]
   home: F6/02-functors/01-fnt-functors
@@ -3472,6 +3936,7 @@
   term:
     en: free functor
     vi: hàm tử tự do
+    tr: serbest funktör
   forms:
     en: [free functors]
   home: F6/02-functors/01-fnt-functors
@@ -3480,6 +3945,7 @@
   term:
     en: contravariant functor
     vi: hàm tử phản biến
+    tr: kontravaryant funktör
   forms:
     en: [contravariant functors]
   home: F6/02-functors/02-fnt-contravariant
@@ -3488,6 +3954,7 @@
   term:
     en: hom-functor
     vi: hàm tử Hom
+    tr: hom-funktörü
   forms:
     en: [hom-functors, hom functor, hom functors]
   home: F6/02-functors/02-fnt-contravariant
@@ -3497,6 +3964,7 @@
   term:
     en: faithful functor
     vi: hàm tử trung thành
+    tr: sadık funktör
   forms:
     en: [faithful functors]
   home: F6/02-functors/03-fnt-full-faithful
@@ -3506,6 +3974,7 @@
   term:
     en: full functor
     vi: hàm tử đầy
+    tr: tam funktör
   forms:
     en: [full functors]
   home: F6/02-functors/03-fnt-full-faithful
@@ -3515,6 +3984,7 @@
   term:
     en: fully faithful functor
     vi: hàm tử đầy đủ và trung thành
+    tr: tam sadık funktör
   forms:
     en: [fully faithful functors, fully faithful]
   home: F6/02-functors/03-fnt-full-faithful
@@ -3524,6 +3994,7 @@
   term:
     en: concrete category
     vi: phạm trù cụ thể
+    tr: somut kategori
   forms:
     en: [concrete categories]
   home: F6/02-functors/03-fnt-full-faithful
@@ -3533,8 +4004,10 @@
   term:
     en: natural transformation
     vi: phép biến đổi tự nhiên
+    tr: doğal dönüşüm
   forms:
     en: [natural transformations]
+    tr: [doğal dönüşümler]
   home: F6/02-functors/05-fnt-natural
   prerequisites: [functor, commutative-diagram]
   mathlib: CategoryTheory.NatTrans
@@ -3542,6 +4015,7 @@
   term:
     en: natural isomorphism
     vi: đẳng cấu tự nhiên
+    tr: doğal izomorfizma
   forms:
     en: [natural isomorphisms, naturally isomorphic]
   home: F6/02-functors/05-fnt-natural
@@ -3551,6 +4025,7 @@
   term:
     en: functor category
     vi: phạm trù hàm tử
+    tr: funktör kategorisi
   forms:
     en: [functor categories]
   home: F6/02-functors/06-fnt-functor-categories
@@ -3560,6 +4035,7 @@
   term:
     en: horizontal composition
     vi: phép hợp thành ngang
+    tr: yatay bileşke
   forms:
     en: [horizontal composite, horizontal composites]
   home: F6/02-functors/06-fnt-functor-categories
@@ -3569,6 +4045,7 @@
   term:
     en: category of small categories
     vi: phạm trù các phạm trù nhỏ
+    tr: küçük kategoriler kategorisi
   forms:
     en: [category of categories]
   home: F6/02-functors/07-fnt-cat
@@ -3579,6 +4056,7 @@
   term:
     en: isomorphism of categories
     vi: đẳng cấu phạm trù
+    tr: kategorilerin izomorfizması
   forms:
     en: [isomorphisms of categories, isomorphic categories]
   home: F6/03-equivalences/02-eqv-isomorphism
@@ -3587,6 +4065,7 @@
   term:
     en: equivalence of categories
     vi: tương đương phạm trù
+    tr: kategorilerin denkliği
   forms:
     en: [equivalences of categories, equivalent categories]
     vi: [các phạm trù tương đương]
@@ -3597,6 +4076,7 @@
   term:
     en: essentially surjective
     vi: toàn ánh cốt yếu
+    tr: özünde örten
   forms:
     en: [essentially surjective functor, essentially surjective functors]
   home: F6/03-equivalences/04-eqv-criterion
@@ -3606,6 +4086,7 @@
   term:
     en: skeletal category
     vi: phạm trù khung
+    tr: iskeletsel kategori
   forms:
     en: [skeletal categories, skeletal]
   home: F6/03-equivalences/05-eqv-skeleton
@@ -3615,6 +4096,7 @@
   term:
     en: skeleton
     vi: khung
+    tr: iskelet
   forms:
     en: [skeletons]
   home: F6/03-equivalences/05-eqv-skeleton
@@ -3624,6 +4106,7 @@
   term:
     en: dual equivalence
     vi: tương đương đối ngẫu
+    tr: düal denklik
   forms:
     en: [dual equivalences, dually equivalent]
   home: F6/03-equivalences/06-eqv-duality
@@ -3633,14 +4116,17 @@
   term:
     en: presheaf
     vi: tiền bó
+    tr: ön demet
   forms:
     en: [presheaves]
+    tr: [ön demetler]
   home: F6/04-yoneda/02-yon-representable
   prerequisites: [contravariant-functor, functor-category]
 - id: representable-functor
   term:
     en: representable functor
     vi: hàm tử biểu diễn được
+    tr: temsil edilebilir funktör
   forms:
     en: [representable functors, representable, representable presheaf, representable presheaves]
     vi: [biểu diễn được]
@@ -3651,6 +4137,7 @@
   term:
     en: Yoneda lemma
     vi: bổ đề Yoneda
+    tr: Yoneda lemması
   forms:
     en: [lemma of Yoneda]
   home: F6/04-yoneda/03-yon-lemma
@@ -3660,6 +4147,7 @@
   term:
     en: Yoneda embedding
     vi: phép nhúng Yoneda
+    tr: Yoneda gömmesi
   forms:
     en: [Yoneda embeddings]
   home: F6/04-yoneda/04-yon-embedding
@@ -3669,6 +4157,7 @@
   term:
     en: universal element
     vi: phần tử phổ dụng
+    tr: evrensel eleman
   forms:
     en: [universal elements]
   home: F6/04-yoneda/05-yon-universal
@@ -3677,6 +4166,7 @@
   term:
     en: universal property
     vi: tính chất phổ dụng
+    tr: evrensel özellik
   forms:
     en: [universal properties]
   home: F6/04-yoneda/05-yon-universal
@@ -3685,6 +4175,7 @@
   term:
     en: category of elements
     vi: phạm trù các phần tử
+    tr: elemanlar kategorisi
   forms:
     en: [categories of elements]
   home: F6/04-yoneda/06-yon-elements
@@ -3695,9 +4186,11 @@
   term:
     en: Turing machine
     vi: máy Turing
+    tr: Turing makinesi
   forms:
     en: [Turing machines]
     vi: [các máy Turing]
+    tr: [Turing makineleri]
   home: F5/02-turing-machines/02-turm-machine
   prerequisites: [algorithm, partial-function]
   mathlib: Turing.TM0.Machine
@@ -3705,6 +4198,7 @@
   term:
     en: configuration of a Turing machine
     vi: cấu hình của máy Turing
+    tr: Turing makinesi konfigürasyonu
   forms:
     en: [configurations of a Turing machine]
   home: F5/02-turing-machines/02-turm-machine
@@ -3714,6 +4208,7 @@
   term:
     en: Turing computable
     vi: tính được bằng máy Turing
+    tr: Turing hesaplanabilir
   forms:
     en: [Turing computable function, Turing computable functions]
   home: F5/02-turing-machines/02-turm-machine
@@ -3722,6 +4217,7 @@
   term:
     en: space-time diagram
     vi: biểu đồ không-thời gian
+    tr: uzay-zaman diyagramı
   forms:
     en: [space-time diagrams]
   home: F5/02-turing-machines/03-turm-examples
@@ -3730,14 +4226,17 @@
   term:
     en: multi-tape Turing machine
     vi: máy Turing nhiều băng
+    tr: çok şeritli Turing makinesi
   forms:
     en: [multi-tape Turing machines]
+    tr: [çok şeritli Turing makineleri]
   home: F5/02-turing-machines/04-turm-variants
   prerequisites: [turing-machine-model]
 - id: busy-beaver-function
   term:
     en: busy beaver function
     vi: hàm hải ly bận rộn
+    tr: meşgul kunduz fonksiyonu
   forms:
     en: [busy beaver functions]
   home: F5/02-turing-machines/07-turm-busy-beaver
@@ -3747,14 +4246,17 @@
   term:
     en: initial functions
     vi: các hàm ban đầu
+    tr: başlangıç fonksiyonları
   forms:
     en: [initial function]
+    tr: [başlangıç fonksiyonu]
   home: F5/03-primitive-recursion/01-prec-initial
   prerequisites: [function]
 - id: primitive-recursion
   term:
     en: primitive recursion
     vi: đệ quy nguyên thủy
+    tr: ilkel özyineleme
   forms:
     en: [schema of primitive recursion]
   home: F5/03-primitive-recursion/02-prec-recursion
@@ -3763,9 +4265,11 @@
   term:
     en: primitive recursive function
     vi: hàm đệ quy nguyên thủy
+    tr: ilkel özyinelemeli fonksiyon
   forms:
     en: [primitive recursive functions]
     vi: [các hàm đệ quy nguyên thủy]
+    tr: [ilkel özyinelemeli fonksiyonlar]
   home: F5/03-primitive-recursion/02-prec-recursion
   prerequisites: [initial-function, primitive-recursion]
   mathlib: Nat.Primrec
@@ -3773,6 +4277,7 @@
   term:
     en: primitive recursive predicate
     vi: vị từ đệ quy nguyên thủy
+    tr: ilkel özyinelemeli yüklem
   forms:
     en: [primitive recursive predicates, primitive recursive set, primitive recursive sets]
   home: F5/03-primitive-recursion/03-prec-predicates
@@ -3782,6 +4287,7 @@
   term:
     en: bounded minimization
     vi: cực tiểu hóa bị chặn
+    tr: sınırlı minimizasyon
   forms:
     en: [bounded search, bounded μ-operator]
   home: F5/03-primitive-recursion/03-prec-predicates
@@ -3790,14 +4296,17 @@
   term:
     en: LOOP program
     vi: chương trình LOOP
+    tr: LOOP programı
   forms:
     en: [LOOP programs]
+    tr: [LOOP programları]
   home: F5/03-primitive-recursion/04-prec-loop
   prerequisites: [register-program, primitive-recursive-function]
 - id: course-of-values-recursion
   term:
     en: course-of-values recursion
     vi: đệ quy theo toàn bộ giá trị trước
+    tr: değerler geçmişi özyinelemesi
   forms:
     en: [recursion on the course of values]
   home: F5/03-primitive-recursion/05-prec-course-of-values
@@ -3806,6 +4315,7 @@
   term:
     en: Ackermann-Péter function
     vi: hàm Ackermann-Péter
+    tr: Ackermann-Péter fonksiyonu
   home: F5/03-primitive-recursion/06-prec-ackermann
   prerequisites: [primitive-recursive-function, ackermann-function]
   mathlib: ack
@@ -3813,14 +4323,17 @@
   term:
     en: pure λ-term
     vi: λ-hạng thức thuần
+    tr: saf λ-terimi
   forms:
     en: [pure λ-terms]
+    tr: [saf λ-terimleri]
   home: F7/01-untyped-lambda/02-ulc-terms
   prerequisites: [bound-variable, lambda-abstraction]
 - id: capture-avoiding-substitution
   term:
     en: capture-avoiding substitution
     vi: phép thế tránh bắt biến
+    tr: yakalamasız yerine koyma
   forms:
     en: [capture-avoiding substitutions]
   home: F7/01-untyped-lambda/03-ulc-substitution
@@ -3829,14 +4342,17 @@
   term:
     en: de Bruijn index
     vi: chỉ số de Bruijn
+    tr: de Bruijn indisi
   forms:
     en: [de Bruijn indices]
+    tr: [de Bruijn indisleri]
   home: F7/01-untyped-lambda/04-ulc-de-bruijn
   prerequisites: [pure-lambda-term, natural-number]
 - id: eta-reduction
   term:
     en: η-reduction
     vi: phép rút gọn η
+    tr: η-indirgeme
   forms:
     en: [η-reductions]
   home: F7/01-untyped-lambda/05-ulc-beta-eta
@@ -3845,12 +4361,14 @@
   term:
     en: βη-conversion
     vi: phép chuyển đổi βη
+    tr: βη-çevrim
   home: F7/01-untyped-lambda/05-ulc-beta-eta
   prerequisites: [eta-reduction, equivalence-relation]
 - id: weakly-normalizing
   term:
     en: weakly normalizing
     vi: chuẩn hóa yếu
+    tr: zayıf normalleşen
   forms:
     en: [weak normalization]
   home: F7/01-untyped-lambda/05-ulc-beta-eta
@@ -3859,6 +4377,7 @@
   term:
     en: strongly normalizing
     vi: chuẩn hóa mạnh
+    tr: güçlü normalleşen
   forms:
     en: [strong normalization]
   home: F7/01-untyped-lambda/05-ulc-beta-eta
@@ -3867,12 +4386,14 @@
   term:
     en: diamond property
     vi: tính chất kim cương
+    tr: elmas özelliği
   home: F7/01-untyped-lambda/06-ulc-confluence
   prerequisites: [relation]
 - id: confluent-relation
   term:
     en: confluent
     vi: hợp lưu
+    tr: konfluent
   forms:
     en: [confluence]
   home: F7/01-untyped-lambda/06-ulc-confluence
@@ -3881,6 +4402,7 @@
   term:
     en: complete development
     vi: khai triển đầy đủ
+    tr: tam açılım
   forms:
     en: [complete developments]
   home: F7/01-untyped-lambda/06-ulc-confluence
@@ -3890,6 +4412,7 @@
   term:
     en: minimization
     vi: phép cực tiểu hóa
+    tr: minimizasyon
   forms:
     en: [unbounded search, μ operator, unbounded minimization]
   home: F5/04-partial-recursive/01-murec-minimization
@@ -3899,8 +4422,10 @@
   term:
     en: partial recursive function
     vi: hàm đệ quy bộ phận
+    tr: kısmi özyinelemeli fonksiyon
   forms:
     en: [partial recursive functions, μ-recursive function, μ-recursive functions]
+    tr: [kısmi özyinelemeli fonksiyonlar]
   home: F5/04-partial-recursive/02-murec-partial
   prerequisites: [initial-function, primitive-recursion, minimization, partial-function]
   mathlib: Nat.Partrec
@@ -3908,6 +4433,7 @@
   term:
     en: total recursive function
     vi: hàm đệ quy toàn phần
+    tr: tam özyinelemeli fonksiyon
   forms:
     en: [total recursive functions]
   home: F5/04-partial-recursive/02-murec-partial
@@ -3917,6 +4443,7 @@
   term:
     en: Kleene's T predicate
     vi: vị từ T của Kleene
+    tr: Kleene T yüklemi
   forms:
     en: [T predicate]
   home: F5/04-partial-recursive/04-murec-from-machines
@@ -3925,6 +4452,7 @@
   term:
     en: Kleene normal form
     vi: dạng chuẩn Kleene
+    tr: Kleene normal biçimi
   forms:
     en: [normal form theorem]
   home: F5/04-partial-recursive/04-murec-from-machines
@@ -3933,6 +4461,7 @@
   term:
     en: Church-Turing thesis
     vi: luận đề Church-Turing
+    tr: Church-Turing tezi
   forms:
     en: [Church's thesis, Turing's thesis]
   home: F5/04-partial-recursive/06-murec-church-turing

@@ -7,6 +7,7 @@
   term:
     en: sum rule
     vi: quy tắc cộng
+    tr: toplama ilkesi
   forms:
     en: [rule of sum, addition principle]
   home: D1/01-counting/02-sum-rule
@@ -16,6 +17,7 @@
   term:
     en: product rule
     vi: quy tắc nhân
+    tr: çarpma ilkesi
   forms:
     en: [rule of product, multiplication principle]
   home: D1/01-counting/03-rule-of-product
@@ -25,6 +27,7 @@
   term:
     en: word
     vi: từ
+    tr: kelime
   forms:
     en: [words]
     vi: [các từ]
@@ -34,6 +37,7 @@
   term:
     en: bijective proof
     vi: chứng minh song ánh
+    tr: eşleme yoluyla ispat
   forms:
     en: [bijective proofs, proof by bijection]
   home: D1/01-counting/05-double-counting
@@ -43,6 +47,7 @@
   term:
     en: double counting
     vi: đếm bằng hai cách
+    tr: iki yoldan sayma
   forms:
     en: [counting in two ways]
   home: D1/01-counting/05-double-counting
@@ -53,6 +58,7 @@
   term:
     en: permutation
     vi: hoán vị
+    tr: permütasyon
   forms:
     en: [permutations]
     vi: [các hoán vị]
@@ -63,6 +69,7 @@
   term:
     en: falling factorial
     vi: giai thừa giảm
+    tr: azalan faktöriyel
   forms:
     en: [falling factorials]
   home: D1/02-permutations-combinations/01-arrangements
@@ -72,6 +79,7 @@
   term:
     en: combination
     vi: tổ hợp
+    tr: kombinasyon
   forms:
     en: [combinations, k-subset]
     vi: [các tổ hợp]
@@ -82,6 +90,7 @@
   term:
     en: multiset
     vi: đa tập
+    tr: çoklu küme
   forms:
     en: [multisets, selection with repetition]
     vi: [tổ hợp lặp]
@@ -92,6 +101,7 @@
   term:
     en: multinomial coefficient
     vi: hệ số đa thức
+    tr: multinom katsayısı
   forms:
     en: [multinomial coefficients]
   home: D1/02-permutations-combinations/04-multinomial-coefficients
@@ -102,12 +112,14 @@
   term:
     en: hockey stick identity
     vi: đẳng thức gậy khúc côn cầu
+    tr: hokey sopası özdeşliği
   home: D1/03-binomial/02-identities-by-counting
   prerequisites: [binomial-coefficient, combination, sum-rule]
 - id: vandermonde-identity
   term:
     en: Vandermonde's identity
     vi: đẳng thức Vandermonde
+    tr: Vandermonde özdeşliği
   forms:
     en: [Vandermonde identity]
   home: D1/03-binomial/02-identities-by-counting
@@ -117,6 +129,7 @@
   term:
     en: central binomial coefficient
     vi: hệ số nhị thức trung tâm
+    tr: merkezî binom katsayısı
   forms:
     en: [central binomial coefficients]
   home: D1/03-binomial/04-central-binomial
@@ -126,6 +139,7 @@
   term:
     en: lattice path
     vi: đường đi trên lưới
+    tr: kafes yolu
   forms:
     en: [lattice paths]
   home: D1/03-binomial/05-lattice-paths
@@ -134,12 +148,14 @@
   term:
     en: reflection principle
     vi: nguyên lý phản xạ
+    tr: yansıma ilkesi
   home: D1/03-binomial/05-lattice-paths
   prerequisites: [lattice-path, bijective-proof]
 - id: ballot-problem
   term:
     en: ballot problem
     vi: bài toán lá phiếu
+    tr: oy sayımı problemi
   home: D1/03-binomial/05-lattice-paths
   prerequisites: [lattice-path, reflection-principle]
 # Chapter 4 The pigeonhole principle
@@ -147,12 +163,14 @@
   term:
     en: ceiling
     vi: phần nguyên trên
+    tr: tavan
   home: D1/04-pigeonhole/02-general-form
   prerequisites: [integer]
 - id: general-pigeonhole
   term:
     en: general pigeonhole principle
     vi: nguyên lý chuồng bồ câu tổng quát
+    tr: genelleştirilmiş güvercin yuvası ilkesi
   home: D1/04-pigeonhole/02-general-form
   prerequisites: [pigeonhole-principle, ceiling]
   mathlib: Finset.exists_le_card_fiber_of_mul_le_card_of_maps_to
@@ -160,6 +178,7 @@
   term:
     en: Dirichlet's approximation theorem
     vi: định lý xấp xỉ Dirichlet
+    tr: Dirichlet yaklaşım teoremi
   home: D1/04-pigeonhole/04-dirichlet-approximation
   prerequisites: [pigeonhole-principle, irrational-number]
   mathlib: Real.exists_int_int_abs_mul_sub_le
@@ -167,12 +186,14 @@
   term:
     en: Erdős-Szekeres theorem
     vi: định lý Erdős-Szekeres
+    tr: Erdős-Szekeres teoremi
   home: D1/04-pigeonhole/05-erdos-szekeres
   prerequisites: [sequence, pigeonhole-principle]
 - id: longest-increasing-subsequence
   term:
     en: longest increasing subsequence
     vi: dãy con tăng dài nhất
+    tr: en uzun artan alt dizi
   forms:
     en: [longest increasing subsequences]
   home: D1/04-pigeonhole/05-erdos-szekeres
@@ -181,6 +202,7 @@
   term:
     en: infinite pigeonhole principle
     vi: nguyên lý chuồng bồ câu vô hạn
+    tr: sonsuz güvercin yuvası ilkesi
   home: D1/04-pigeonhole/06-infinite-pigeonhole
   prerequisites: [pigeonhole-principle, infinite-set, finite-set]
   mathlib: Finite.exists_infinite_fiber
@@ -189,6 +211,7 @@
   term:
     en: principle of inclusion and exclusion
     vi: nguyên lý bao hàm và loại trừ
+    tr: içerme ve dışlama ilkesi
   forms:
     en: [inclusion and exclusion, inclusion-exclusion]
     vi: [bao hàm và loại trừ]
@@ -199,6 +222,7 @@
   term:
     en: derangement
     vi: hoán vị không điểm cố định
+    tr: düzensiz sıralama
   forms:
     en: [derangements]
     vi: [các hoán vị không điểm cố định]
@@ -209,6 +233,7 @@
   term:
     en: surjection number
     vi: số toàn ánh
+    tr: örten fonksiyon sayısı
   forms:
     en: [surjection numbers]
   home: D1/05-inclusion-exclusion/04-surjections
@@ -218,6 +243,7 @@
   term:
     en: linear recurrence
     vi: hệ thức truy hồi tuyến tính
+    tr: doğrusal indirgeme bağıntısı
   forms:
     en: [linear recurrences, linear recurrence with constant coefficients]
     vi: [các hệ thức truy hồi tuyến tính]
@@ -228,6 +254,7 @@
   term:
     en: characteristic polynomial of a recurrence
     vi: đa thức đặc trưng của hệ thức truy hồi
+    tr: indirgeme bağıntısının karakteristik polinomu
   home: D1/06-recurrence-relations/02-distinct-roots
   prerequisites: [linear-recurrence]
   mathlib: LinearRecurrence.charPoly
@@ -235,6 +262,7 @@
   term:
     en: golden ratio
     vi: tỉ số vàng
+    tr: altın oran
   home: D1/06-recurrence-relations/05-binet
   prerequisites: [fibonacci-number, linear-recurrence]
   mathlib: Real.goldenRatio
@@ -243,6 +271,7 @@
   term:
     en: formal power series
     vi: chuỗi lũy thừa hình thức
+    tr: formal kuvvet serisi
   forms:
     en: [formal power series, formal series]
     vi: [các chuỗi lũy thừa hình thức]
@@ -253,15 +282,18 @@
   term:
     en: ordinary generating function
     vi: hàm sinh thường
+    tr: sıradan üreteç fonksiyon
   forms:
     en: [ordinary generating functions, generating function, generating functions]
     vi: [các hàm sinh thường, hàm sinh]
+    tr: [üreteç fonksiyon]
   home: D1/07-generating-functions/01-formal-power-series
   prerequisites: [formal-power-series, sequence]
 - id: catalan-number
   term:
     en: Catalan number
     vi: số Catalan
+    tr: Catalan sayısı
   forms:
     en: [Catalan numbers]
     vi: [các số Catalan]
@@ -272,6 +304,7 @@
   term:
     en: integer partition
     vi: phân hoạch số nguyên
+    tr: tam sayı bölüntüsü
   forms:
     en: [integer partitions, partition of an integer]
     vi: [các phân hoạch số nguyên]
@@ -282,6 +315,7 @@
   term:
     en: exponential generating function
     vi: hàm sinh mũ
+    tr: üstel üreteç fonksiyon
   forms:
     en: [exponential generating functions]
     vi: [các hàm sinh mũ]
@@ -292,6 +326,7 @@
   term:
     en: Stirling number of the second kind
     vi: số Stirling loại hai
+    tr: ikinci tür Stirling sayısı
   forms:
     en: [Stirling numbers of the second kind]
     vi: [các số Stirling loại hai]
@@ -302,6 +337,7 @@
   term:
     en: Bell number
     vi: số Bell
+    tr: Bell sayısı
   forms:
     en: [Bell numbers]
     vi: [các số Bell]
@@ -312,6 +348,7 @@
   term:
     en: cycle decomposition
     vi: phân tích chu trình
+    tr: devir ayrışımı
   forms:
     en: [cycle decompositions]
     vi: [các phân tích chu trình]
@@ -322,6 +359,7 @@
   term:
     en: Stirling number of the first kind
     vi: số Stirling loại một
+    tr: birinci tür Stirling sayısı
   forms:
     en: [Stirling numbers of the first kind]
     vi: [các số Stirling loại một]
@@ -332,6 +370,7 @@
   term:
     en: rising factorial
     vi: giai thừa tăng
+    tr: artan faktöriyel
   forms:
     en: [rising factorials]
     vi: [các giai thừa tăng]
@@ -342,6 +381,7 @@
   term:
     en: conjugate partition
     vi: phân hoạch liên hợp
+    tr: eşlenik bölüntü
   forms:
     en: [conjugate partitions]
     vi: [các phân hoạch liên hợp]
@@ -352,6 +392,7 @@
   term:
     en: multigraph
     vi: đa đồ thị
+    tr: çoklu çizge
   forms:
     en: [multigraphs]
   home: D1/09-graphs/01-graphs-as-models
@@ -360,8 +401,10 @@
   term:
     en: simple graph
     vi: đồ thị đơn
+    tr: basit çizge
   forms:
     en: [simple graphs, graph, graphs]
+    tr: [çizge]
   home: D1/09-graphs/02-simple-graphs
   prerequisites: [set, subset]
   mathlib: SimpleGraph
@@ -369,6 +412,7 @@
   term:
     en: vertex
     vi: đỉnh
+    tr: köşe
   forms:
     en: [vertices]
   home: D1/09-graphs/02-simple-graphs
@@ -377,6 +421,7 @@
   term:
     en: edge
     vi: cạnh
+    tr: ayrıt
   forms:
     en: [edges]
   home: D1/09-graphs/02-simple-graphs
@@ -386,6 +431,7 @@
   term:
     en: adjacent
     vi: kề nhau
+    tr: komşu
   forms:
     en: [adjacent vertices]
   home: D1/09-graphs/02-simple-graphs
@@ -395,6 +441,7 @@
   term:
     en: neighbourhood
     vi: lân cận
+    tr: komşuluk
   forms:
     en: [neighbourhoods]
   home: D1/09-graphs/02-simple-graphs
@@ -404,6 +451,7 @@
   term:
     en: degree
     vi: bậc
+    tr: derece
   forms:
     en: [degrees]
   home: D1/09-graphs/02-simple-graphs
@@ -413,6 +461,7 @@
   term:
     en: degree sequence
     vi: dãy bậc
+    tr: derece dizisi
   forms:
     en: [degree sequences]
   home: D1/09-graphs/02-simple-graphs
@@ -421,8 +470,10 @@
   term:
     en: regular graph
     vi: đồ thị chính quy
+    tr: düzenli çizge
   forms:
     en: [regular, regular graphs]
+    tr: [düzenli]
   home: D1/09-graphs/02-simple-graphs
   prerequisites: [vertex-degree]
   mathlib: SimpleGraph.IsRegularOfDegree
@@ -430,6 +481,7 @@
   term:
     en: complete graph
     vi: đồ thị đầy đủ
+    tr: tam çizge
   forms:
     en: [complete graphs]
   home: D1/09-graphs/04-special-graphs
@@ -439,6 +491,7 @@
   term:
     en: path graph
     vi: đồ thị đường đi
+    tr: yol çizgesi
   forms:
     en: [path]
   home: D1/09-graphs/04-special-graphs
@@ -448,6 +501,7 @@
   term:
     en: cycle graph
     vi: đồ thị chu trình
+    tr: döngü çizgesi
   forms:
     en: [cycle]
   home: D1/09-graphs/04-special-graphs
@@ -457,14 +511,17 @@
   term:
     en: bipartite graph
     vi: đồ thị hai phía
+    tr: iki parçalı çizge
   forms:
     en: [bipartite, bipartite graphs]
+    tr: [iki parçalı]
   home: D1/09-graphs/04-special-graphs
   prerequisites: [simple-graph]
 - id: complete-bipartite-graph
   term:
     en: complete bipartite graph
     vi: đồ thị hai phía đầy đủ
+    tr: tam iki parçalı çizge
   forms:
     en: [complete bipartite graphs]
   home: D1/09-graphs/04-special-graphs
@@ -474,6 +531,7 @@
   term:
     en: hypercube
     vi: đồ thị siêu lập phương
+    tr: hiperküp
   forms:
     en: [hypercubes]
   home: D1/09-graphs/04-special-graphs
@@ -482,12 +540,14 @@
   term:
     en: Petersen graph
     vi: đồ thị Petersen
+    tr: Petersen çizgesi
   home: D1/09-graphs/04-special-graphs
   prerequisites: [simple-graph, subset]
 - id: subgraph
   term:
     en: subgraph
     vi: đồ thị con
+    tr: alt çizge
   forms:
     en: [subgraphs]
   home: D1/09-graphs/05-subgraphs-complements
@@ -497,8 +557,10 @@
   term:
     en: induced subgraph
     vi: đồ thị con cảm sinh
+    tr: üretilmiş alt çizge
   forms:
     en: [induced, induced subgraphs]
+    tr: [üretilmiş]
   home: D1/09-graphs/05-subgraphs-complements
   prerequisites: [subgraph]
   mathlib: SimpleGraph.induce
@@ -506,16 +568,20 @@
   term:
     en: complement of a graph
     vi: đồ thị bù
+    tr: çizgenin tümleyeni
   forms:
     en: [complement]
+    tr: [tümleyen]
   home: D1/09-graphs/05-subgraphs-complements
   prerequisites: [simple-graph]
 - id: graph-isomorphism
   term:
     en: graph isomorphism
     vi: đẳng cấu đồ thị
+    tr: çizge izomorfizması
   forms:
     en: [isomorphism, isomorphic, isomorphisms]
+    tr: [izomorfizma, izomorf]
   home: D1/09-graphs/06-isomorphism
   prerequisites: [simple-graph, bijective]
   mathlib: SimpleGraph.Iso
@@ -523,14 +589,17 @@
   term:
     en: graph invariant
     vi: bất biến đồ thị
+    tr: çizge değişmezi
   forms:
     en: [invariant, invariants]
+    tr: [değişmez]
   home: D1/09-graphs/06-isomorphism
   prerequisites: [graph-isomorphism]
 - id: adjacency-list
   term:
     en: adjacency list
     vi: danh sách kề
+    tr: komşuluk listesi
   forms:
     en: [adjacency lists]
   home: D1/09-graphs/07-adjacency
@@ -540,8 +609,10 @@
   term:
     en: walk
     vi: hành trình
+    tr: yürüyüş
   forms:
     en: [walks, closed walk, closed walks]
+    tr: [kapalı yürüyüş]
   home: D1/10-connectivity/01-walks-trails-paths
   prerequisites: [simple-graph, adjacent-vertices]
   mathlib: SimpleGraph.Walk
@@ -549,6 +620,7 @@
   term:
     en: trail
     vi: đường đi không lặp cạnh
+    tr: patika
   forms:
     en: [trails]
   home: D1/10-connectivity/01-walks-trails-paths
@@ -558,6 +630,7 @@
   term:
     en: path
     vi: đường đi
+    tr: yol
   forms:
     en: [paths]
   home: D1/10-connectivity/01-walks-trails-paths
@@ -567,6 +640,7 @@
   term:
     en: cycle
     vi: chu trình
+    tr: döngü
   forms:
     en: [cycles]
   home: D1/10-connectivity/01-walks-trails-paths
@@ -576,8 +650,10 @@
   term:
     en: connected
     vi: liên thông
+    tr: bağlantılı
   forms:
     en: [connected graph, connected graphs]
+    tr: [bağlantılı çizge]
   home: D1/10-connectivity/02-connected-components
   prerequisites: [walk]
   mathlib: SimpleGraph.Connected
@@ -585,8 +661,10 @@
   term:
     en: connected component
     vi: thành phần liên thông
+    tr: bağlantılı bileşen
   forms:
     en: [connected components, component, components]
+    tr: [bileşen]
   home: D1/10-connectivity/02-connected-components
   prerequisites: [connected-graph, equivalence-class]
   mathlib: SimpleGraph.ConnectedComponent
@@ -594,6 +672,7 @@
   term:
     en: distance
     vi: khoảng cách
+    tr: uzaklık
   forms:
     en: [distances]
   home: D1/10-connectivity/03-breadth-first-search
@@ -603,18 +682,21 @@
   term:
     en: breadth-first search
     vi: tìm kiếm theo chiều rộng
+    tr: genişlik öncelikli arama
   home: D1/10-connectivity/03-breadth-first-search
   prerequisites: [graph-distance, adjacency-list]
 - id: depth-first-search
   term:
     en: depth-first search
     vi: tìm kiếm theo chiều sâu
+    tr: derinlik öncelikli arama
   home: D1/10-connectivity/04-depth-first-search
   prerequisites: [adjacency-list]
 - id: bridge
   term:
     en: bridge
     vi: cầu
+    tr: köprü
   forms:
     en: [bridges]
   home: D1/10-connectivity/04-depth-first-search
@@ -624,6 +706,7 @@
   term:
     en: Eulerian trail
     vi: đường đi Euler
+    tr: Euler patikası
   forms:
     en: [Eulerian trails]
   home: D1/10-connectivity/05-eulerian-trails
@@ -633,6 +716,7 @@
   term:
     en: Eulerian circuit
     vi: chu trình Euler
+    tr: Euler devresi
   forms:
     en: [Eulerian circuits]
   home: D1/10-connectivity/05-eulerian-trails
@@ -641,6 +725,7 @@
   term:
     en: Hamiltonian cycle
     vi: chu trình Hamilton
+    tr: Hamilton döngüsü
   forms:
     en: [Hamiltonian cycles]
   home: D1/10-connectivity/06-hamiltonian-cycles
@@ -651,6 +736,7 @@
   term:
     en: tree
     vi: cây
+    tr: ağaç
   forms:
     en: [trees]
   home: D1/11-trees/01-trees-forests
@@ -660,8 +746,10 @@
   term:
     en: forest
     vi: rừng
+    tr: orman
   forms:
     en: [forests, acyclic graph]
+    tr: [döngüsüz çizge]
   home: D1/11-trees/01-trees-forests
   prerequisites: [graph-cycle]
   mathlib: SimpleGraph.IsAcyclic
@@ -669,6 +757,7 @@
   term:
     en: leaf
     vi: lá
+    tr: yaprak
   forms:
     en: [leaves]
   home: D1/11-trees/02-leaves
@@ -677,6 +766,7 @@
   term:
     en: spanning tree
     vi: cây khung
+    tr: kapsayan ağaç
   forms:
     en: [spanning trees]
   home: D1/11-trees/03-spanning-trees
@@ -685,6 +775,7 @@
   term:
     en: minimum spanning tree
     vi: cây khung nhỏ nhất
+    tr: en küçük kapsayan ağaç
   forms:
     en: [minimum spanning trees]
   home: D1/11-trees/04-minimum-spanning-trees
@@ -693,6 +784,7 @@
   term:
     en: rooted tree
     vi: cây có gốc
+    tr: köklü ağaç
   forms:
     en: [rooted trees]
   home: D1/11-trees/05-rooted-trees
@@ -701,6 +793,7 @@
   term:
     en: Prüfer code
     vi: mã Prüfer
+    tr: Prüfer kodu
   forms:
     en: [Prüfer codes]
   home: D1/11-trees/06-cayley-formula
@@ -710,6 +803,7 @@
   term:
     en: matching
     vi: cặp ghép
+    tr: eşleme
   forms:
     en: [matchings]
   home: D1/12-matchings/01-matchings-covers
@@ -719,6 +813,7 @@
   term:
     en: perfect matching
     vi: cặp ghép hoàn hảo
+    tr: mükemmel eşleme
   forms:
     en: [perfect matchings]
   home: D1/12-matchings/01-matchings-covers
@@ -728,6 +823,7 @@
   term:
     en: vertex cover
     vi: phủ đỉnh
+    tr: köşe örtüsü
   forms:
     en: [vertex covers]
   home: D1/12-matchings/01-matchings-covers
@@ -737,6 +833,7 @@
   term:
     en: augmenting path
     vi: đường tăng
+    tr: artırıcı yol
   forms:
     en: [augmenting paths]
   home: D1/12-matchings/04-augmenting-paths
@@ -745,6 +842,7 @@
   term:
     en: stable matching
     vi: cặp ghép ổn định
+    tr: kararlı eşleme
   forms:
     en: [stable matchings]
   home: D1/12-matchings/05-stable-matchings
@@ -754,9 +852,11 @@
   term:
     en: coloring
     vi: tô màu
+    tr: boyama
   forms:
     en: [colorings, proper coloring, proper colorings, k-coloring, k-colorings, k-colorable]
     vi: [cách tô màu, các cách tô màu]
+    tr: [uygun boyama]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, adjacent-vertices, function]
   mathlib: SimpleGraph.Coloring
@@ -764,6 +864,7 @@
   term:
     en: chromatic number
     vi: sắc số
+    tr: kromatik sayı
   forms:
     en: [chromatic numbers]
   home: D1/13-colorings-planar/01-vertex-colorings
@@ -773,8 +874,10 @@
   term:
     en: clique
     vi: clique
+    tr: klik
   forms:
     en: [cliques, clique number]
+    tr: [klik sayısı]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, complete-graph, subset]
   mathlib: SimpleGraph.IsClique
@@ -782,8 +885,10 @@
   term:
     en: independent set
     vi: tập độc lập
+    tr: bağımsız küme
   forms:
     en: [independent sets, independence number]
+    tr: [bağımsızlık sayısı]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, adjacent-vertices, subset]
   mathlib: SimpleGraph.IsIndepSet
@@ -791,6 +896,7 @@
   term:
     en: greedy coloring
     vi: tô màu tham lam
+    tr: açgözlü boyama
   forms:
     en: [greedy colorings, greedy algorithm]
   home: D1/13-colorings-planar/02-greedy-coloring
@@ -799,6 +905,7 @@
   term:
     en: plane graph
     vi: đồ thị phẳng đã vẽ
+    tr: düzlem çizgesi
   forms:
     en: [plane graphs, drawing, drawings]
   home: D1/13-colorings-planar/05-plane-graphs
@@ -807,14 +914,17 @@
   term:
     en: planar graph
     vi: đồ thị phẳng
+    tr: düzlemsel çizge
   forms:
     en: [planar graphs, planar]
+    tr: [düzlemsel]
   home: D1/13-colorings-planar/05-plane-graphs
   prerequisites: [plane-graph]
 - id: face-of-plane-graph
   term:
     en: face
     vi: mặt
+    tr: yüz
   forms:
     en: [faces]
   home: D1/13-colorings-planar/05-plane-graphs
@@ -823,6 +933,7 @@
   term:
     en: Kempe chain
     vi: xích Kempe
+    tr: Kempe zinciri
   forms:
     en: [Kempe chains]
   home: D1/13-colorings-planar/07-five-colors
@@ -831,6 +942,7 @@
   term:
     en: edge coloring
     vi: tô màu cạnh
+    tr: ayrıt boyama
   forms:
     en: [edge colorings, proper edge coloring]
     vi: [cách tô màu cạnh, các cách tô màu cạnh]
@@ -841,6 +953,7 @@
   term:
     en: chromatic index
     vi: chỉ số sắc
+    tr: kromatik indeks
   home: D1/13-colorings-planar/08-edge-colorings
   prerequisites: [edge-coloring]
 # Chapter 14 A little Ramsey theory
@@ -848,6 +961,7 @@
   term:
     en: monochromatic
     vi: đơn sắc
+    tr: tek renkli
   forms:
     en: [monochromatic set, monochromatic triangle, monochromatic triangles]
   home: D1/14-ramsey/01-party-problem
@@ -856,16 +970,20 @@
   term:
     en: Ramsey number
     vi: số Ramsey
+    tr: Ramsey sayısı
   forms:
     en: [Ramsey numbers, Ramsey's theorem]
+    tr: [Ramsey teoremi]
   home: D1/14-ramsey/02-ramsey-numbers
   prerequisites: [monochromatic, clique, independent-set]
 - id: sum-free-set
   term:
     en: sum-free set
     vi: tập không chứa tổng
+    tr: toplamsız küme
   forms:
     en: [sum-free, sum-free sets]
+    tr: [toplamsız]
   home: D1/14-ramsey/05-schur
   prerequisites: [subset]
 # Chapter 15 Discrete probability
@@ -873,6 +991,7 @@
   term:
     en: finite probability space
     vi: không gian xác suất hữu hạn
+    tr: sonlu olasılık uzayı
   forms:
     en: [finite probability spaces]
   home: D1/15-probability/01-finite-spaces
@@ -881,6 +1000,7 @@
   term:
     en: event
     vi: biến cố
+    tr: olay
   forms:
     en: [events]
   home: D1/15-probability/01-finite-spaces
@@ -889,6 +1009,7 @@
   term:
     en: conditional probability
     vi: xác suất có điều kiện
+    tr: koşullu olasılık
   forms:
     en: [conditional probabilities]
   home: D1/15-probability/02-conditional-finite
@@ -897,14 +1018,17 @@
   term:
     en: independent
     vi: độc lập
+    tr: bağımsız
   forms:
     en: [independent events, independence]
+    tr: [bağımsızlık]
   home: D1/15-probability/03-independence-finite
   prerequisites: [event-finite]
 - id: random-variable-finite
   term:
     en: random variable
     vi: biến ngẫu nhiên
+    tr: rastgele değişken
   forms:
     en: [random variables]
   home: D1/15-probability/04-expectation-finite
@@ -913,6 +1037,7 @@
   term:
     en: indicator variable
     vi: biến chỉ thị
+    tr: gösterge değişkeni
   forms:
     en: [indicator variables, indicator]
   home: D1/15-probability/04-expectation-finite
@@ -921,6 +1046,7 @@
   term:
     en: expectation
     vi: kỳ vọng
+    tr: beklenen değer
   forms:
     en: [expectations, mean, expected value]
   home: D1/15-probability/04-expectation-finite
@@ -929,6 +1055,7 @@
   term:
     en: variance
     vi: phương sai
+    tr: varyans
   forms:
     en: [variances]
   home: D1/15-probability/05-variance-chebyshev
@@ -937,12 +1064,14 @@
   term:
     en: probabilistic method
     vi: phương pháp xác suất
+    tr: olasılıksal yöntem
   home: D1/15-probability/07-probabilistic-method
   prerequisites: [expectation-finite]
 - id: graph-cut
   term:
     en: cut
     vi: lát cắt
+    tr: kesim
   forms:
     en: [cuts]
   home: D1/15-probability/07-probabilistic-method
@@ -952,6 +1081,7 @@
   term:
     en: running time
     vi: thời gian chạy
+    tr: çalışma süresi
   forms:
     en: [running times]
   home: D1/16-asymptotics/01-measuring-cost
@@ -960,6 +1090,7 @@
   term:
     en: loop invariant
     vi: bất biến vòng lặp
+    tr: döngü değişmezi
   forms:
     en: [loop invariants]
   home: D1/16-asymptotics/01-measuring-cost
@@ -968,6 +1099,7 @@
   term:
     en: big O
     vi: O lớn
+    tr: büyük O
   home: D1/16-asymptotics/02-big-o
   prerequisites: [sequence]
   mathlib: Asymptotics.IsBigO
@@ -975,12 +1107,14 @@
   term:
     en: big Omega
     vi: Omega lớn
+    tr: büyük Omega
   home: D1/16-asymptotics/02-big-o
   prerequisites: [big-o-notation]
 - id: big-theta-notation
   term:
     en: big Theta
     vi: Theta lớn
+    tr: büyük Teta
   home: D1/16-asymptotics/02-big-o
   prerequisites: [big-o-notation, big-omega-notation]
   mathlib: Asymptotics.IsTheta
@@ -988,6 +1122,7 @@
   term:
     en: decision tree
     vi: cây quyết định
+    tr: karar ağacı
   forms:
     en: [decision trees]
   home: D1/16-asymptotics/07-what-lies-beyond
@@ -996,6 +1131,7 @@
   term:
     en: state graph
     vi: đồ thị trạng thái
+    tr: durum çizgesi
   forms:
     en: [state graphs]
   home: D11/02-invariants/01-ivt-what-stays
@@ -1004,6 +1140,7 @@
   term:
     en: invariant of a process
     vi: bất biến của quá trình
+    tr: sürecin değişmezi
   forms:
     en: [invariants of a process]
   home: D11/02-invariants/01-ivt-what-stays
@@ -1013,6 +1150,7 @@
   term:
     en: weighted set
     vi: tập có trọng
+    tr: ağırlıklı küme
   forms:
     en: [weighted sets]
     vi: [các tập có trọng]
@@ -1022,6 +1160,7 @@
   term:
     en: signed set
     vi: tập có dấu
+    tr: işaretli küme
   forms:
     en: [signed sets]
     vi: [các tập có dấu]
@@ -1031,6 +1170,7 @@
   term:
     en: involution
     vi: phép đối hợp
+    tr: involüsyon
   forms:
     en: [involutions]
     vi: [các phép đối hợp]
@@ -1041,6 +1181,7 @@
   term:
     en: sign-reversing involution
     vi: phép đối hợp đổi dấu
+    tr: işaret değiştiren involüsyon
   forms:
     en: [sign-reversing involutions]
     vi: [các phép đối hợp đổi dấu]
@@ -1051,12 +1192,14 @@
   term:
     en: involution principle
     vi: nguyên lý đối hợp
+    tr: involüsyon ilkesi
   home: D2/01-involutions/05-invol-garsia-milne
   prerequisites: [sign-reversing-involution, bijective]
 - id: dyck-path
   term:
     en: Dyck path
     vi: đường Dyck
+    tr: Dyck yolu
   forms:
     en: [Dyck paths]
     vi: [các đường Dyck]
@@ -1067,6 +1210,7 @@
   term:
     en: plane tree
     vi: cây phẳng
+    tr: düzlem ağacı
   forms:
     en: [plane trees]
     vi: [các cây phẳng]
@@ -1076,6 +1220,7 @@
   term:
     en: noncrossing partition
     vi: phân hoạch không cắt nhau
+    tr: kesişmeyen bölüntü
   forms:
     en: [noncrossing partitions]
     vi: [các phân hoạch không cắt nhau]
@@ -1085,12 +1230,14 @@
   term:
     en: cycle lemma
     vi: bổ đề vòng
+    tr: devir lemması
   home: D2/01-involutions/06-invol-catalan
   prerequisites: [word, catalan-number]
 - id: monovariant
   term:
     en: monovariant
     vi: đơn biến
+    tr: monovaryant
   forms:
     en: [monovariants]
   home: D11/03-monovariants/01-mono-one-way
@@ -1100,6 +1247,7 @@
   term:
     en: path matrix
     vi: ma trận đường đi
+    tr: yol matrisi
   forms:
     en: [path matrices]
     vi: [các ma trận đường đi]
@@ -1109,6 +1257,7 @@
   term:
     en: path family
     vi: họ đường đi
+    tr: yol ailesi
   forms:
     en: [path families]
     vi: [các họ đường đi]
@@ -1118,15 +1267,18 @@
   term:
     en: nonintersecting path family
     vi: họ đường đi không giao nhau
+    tr: kesişmeyen yol ailesi
   forms:
     en: [nonintersecting, nonintersecting path families]
     vi: [không giao nhau, các họ đường đi không giao nhau]
+    tr: [kesişmeyen]
   home: D2/02-lgv/02-lgv-lemma
   prerequisites: [path-family]
 - id: lgv-lemma
   term:
     en: Lindström-Gessel-Viennot lemma
     vi: bổ đề Lindström-Gessel-Viennot
+    tr: Lindström-Gessel-Viennot lemması
   home: D2/02-lgv/02-lgv-lemma
   prerequisites: [nonintersecting-path-family, determinant, sign-reversing-involution]
   mathlib: Matrix.det_apply
@@ -1134,6 +1286,7 @@
   term:
     en: plane partition
     vi: phân hoạch phẳng
+    tr: düzlem bölüntüsü
   forms:
     en: [plane partitions]
     vi: [các phân hoạch phẳng]
@@ -1143,6 +1296,7 @@
   term:
     en: lozenge tiling
     vi: lát hình thoi
+    tr: eşkenar dörtgen döşemesi
   forms:
     en: [lozenge tilings]
     vi: [các cách lát hình thoi]
@@ -1152,6 +1306,7 @@
   term:
     en: Hankel determinant
     vi: định thức Hankel
+    tr: Hankel determinantı
   forms:
     en: [Hankel determinants]
     vi: [các định thức Hankel]
@@ -1161,6 +1316,7 @@
   term:
     en: semistandard tableau
     vi: bảng Young nửa chuẩn
+    tr: yarı standart tablo
   forms:
     en: [semistandard tableaux]
     vi: [các bảng Young nửa chuẩn]
@@ -1171,6 +1327,7 @@
   term:
     en: extremal principle
     vi: nguyên lý cực hạn
+    tr: ekstremal ilke
   home: D11/04-extremal/01-xtr-largest
   prerequisites: [well-ordering-principle, least-element]
   mathlib: Finset.exists_max_image
@@ -1179,6 +1336,7 @@
   term:
     en: tiling
     vi: cách lát
+    tr: döşeme
   forms:
     en: [tilings, tiling of a board, tilings of a board]
     vi: [các cách lát]
@@ -1188,6 +1346,7 @@
   term:
     en: colouring argument
     vi: lập luận tô màu
+    tr: boyama argümanı
   forms:
     en: [colouring arguments]
     vi: [các lập luận tô màu]
@@ -1197,6 +1356,7 @@
   term:
     en: polyomino
     vi: polyomino
+    tr: poliomino
   forms:
     en: [polyominoes]
     vi: [các polyomino]
@@ -1207,6 +1367,7 @@
   term:
     en: permutation statistic
     vi: thống kê hoán vị
+    tr: permütasyon istatistiği
   forms:
     en: [permutation statistics]
     vi: [các thống kê hoán vị]
@@ -1216,15 +1377,18 @@
   term:
     en: inversion of a permutation
     vi: nghịch thế của hoán vị
+    tr: permütasyonun inversiyonu
   forms:
     en: [inversion, inversions]
     vi: [nghịch thế, các nghịch thế]
+    tr: [inversiyon]
   home: D2/03-permutation-statistics/02-pst-inversions
   prerequisites: [permutation, permutation-statistic]
 - id: lehmer-code
   term:
     en: Lehmer code
     vi: mã Lehmer
+    tr: Lehmer kodu
   forms:
     en: [Lehmer codes]
     vi: [các mã Lehmer]
@@ -1234,15 +1398,18 @@
   term:
     en: descent of a permutation
     vi: điểm giảm của hoán vị
+    tr: permütasyonun inişi
   forms:
     en: [descent, descents]
     vi: [điểm giảm, các điểm giảm]
+    tr: [iniş]
   home: D2/03-permutation-statistics/03-pst-major-index
   prerequisites: [permutation, permutation-statistic]
 - id: major-index
   term:
     en: major index
     vi: chỉ số chính
+    tr: majör indeks
   forms:
     en: [major indices]
     vi: [các chỉ số chính]
@@ -1252,15 +1419,18 @@
   term:
     en: Mahonian statistic
     vi: thống kê Mahon
+    tr: Mahonian istatistik
   forms:
     en: [Mahonian, Mahonian statistics]
     vi: [Mahon, các thống kê Mahon]
+    tr: [Mahonian]
   home: D2/03-permutation-statistics/03-pst-major-index
   prerequisites: [inversion-of-permutation, major-index]
 - id: eulerian-number
   term:
     en: Eulerian number
     vi: số Euler của hoán vị
+    tr: Euleryen sayı
   forms:
     en: [Eulerian numbers]
     vi: [các số Euler của hoán vị]
@@ -1270,6 +1440,7 @@
   term:
     en: excedance
     vi: điểm vượt
+    tr: aşım
   forms:
     en: [excedances]
     vi: [các điểm vượt]
@@ -1279,27 +1450,33 @@
   term:
     en: fundamental bijection
     vi: song ánh cơ bản
+    tr: temel eşleme
   forms:
     en: [fundamental transformation]
     vi: [phép biến đổi cơ bản]
+    tr: [temel dönüşüm]
   home: D2/03-permutation-statistics/05-pst-fundamental-bijection
   prerequisites: [cycle-decomposition, descent-of-permutation, excedance]
 - id: pattern-avoidance
   term:
     en: pattern avoidance
     vi: tránh mẫu
+    tr: örüntüden kaçınma
   forms:
     en: [avoids, avoid]
     vi: [tránh]
+    tr: [kaçınır]
   home: D2/03-permutation-statistics/06-pst-patterns
   prerequisites: [permutation, catalan-number]
 - id: stack-sortable-permutation
   term:
     en: stack-sortable permutation
     vi: hoán vị sắp được bằng ngăn xếp
+    tr: yığınla sıralanabilir permütasyon
   forms:
     en: [stack-sortable, stack-sortable permutations]
     vi: [sắp được bằng ngăn xếp, các hoán vị sắp được bằng ngăn xếp]
+    tr: [yığınla sıralanabilir]
   home: D2/03-permutation-statistics/06-pst-patterns
   prerequisites: [pattern-avoidance]
 # D3 Graph Theory, Chapter 1: Connectivity: blocks, ear decompositions and Menger's theorem.
@@ -1307,24 +1484,29 @@
   term:
     en: separating set
     vi: tập tách
+    tr: ayırıcı küme
   forms:
     en: [separating sets, separator, separators, vertex cut]
     vi: [các tập tách]
+    tr: [ayırıcı, köşe kesimi]
   home: D3/01-graph-connectivity/01-kcon-separators
   prerequisites: [connected-graph, induced-subgraph]
 - id: vertex-connectivity
   term:
     en: connectivity
     vi: độ liên thông
+    tr: bağlantılılık
   forms:
     en: [vertex connectivity]
     vi: [độ liên thông đỉnh]
+    tr: [köşe bağlantılılığı]
   home: D3/01-graph-connectivity/01-kcon-separators
   prerequisites: [separating-set]
 - id: edge-connectivity
   term:
     en: edge connectivity
     vi: độ liên thông cạnh
+    tr: ayrıt bağlantılılığı
   forms:
     en: [edge connectivities]
     vi: [các độ liên thông cạnh]
@@ -1334,18 +1516,22 @@
   term:
     en: k-connected graph
     vi: đồ thị k-liên thông
+    tr: k-bağlantılı çizge
   forms:
     en: [k-connected graphs, k-connected, 2-connected, 3-connected]
     vi: [k-liên thông, 2-liên thông, 3-liên thông]
+    tr: [k-bağlantılı]
   home: D3/01-graph-connectivity/01-kcon-separators
   prerequisites: [vertex-connectivity]
 - id: k-edge-connected-graph
   term:
     en: k-edge-connected graph
     vi: đồ thị k-liên thông cạnh
+    tr: k-ayrıt-bağlantılı çizge
   forms:
     en: [k-edge-connected graphs, k-edge-connected, 2-edge-connected]
     vi: [k-liên thông cạnh, 2-liên thông cạnh]
+    tr: [k-ayrıt-bağlantılı]
   home: D3/01-graph-connectivity/01-kcon-separators
   prerequisites: [edge-connectivity]
   mathlib: SimpleGraph.IsEdgeConnected
@@ -1353,15 +1539,18 @@
   term:
     en: cut vertex
     vi: đỉnh cắt
+    tr: kesim köşesi
   forms:
     en: [cut vertices, articulation point]
     vi: [các đỉnh cắt, điểm khớp]
+    tr: [eklem noktası]
   home: D3/01-graph-connectivity/02-kcon-blocks
   prerequisites: [connected-component, bridge]
 - id: graph-block
   term:
     en: block
     vi: khối
+    tr: blok
   forms:
     en: [blocks, block of a graph]
     vi: [các khối, khối của đồ thị]
@@ -1371,51 +1560,62 @@
   term:
     en: block-cutvertex tree
     vi: cây khối - đỉnh cắt
+    tr: blok-kesim köşesi ağacı
   forms:
     en: [block-cutvertex graph, block tree]
     vi: [đồ thị khối - đỉnh cắt]
+    tr: [blok ağacı]
   home: D3/01-graph-connectivity/02-kcon-blocks
   prerequisites: [graph-block, tree]
 - id: ear-decomposition
   term:
     en: ear decomposition
     vi: phân tích tai
+    tr: kulak ayrışımı
   forms:
     en: [ear decompositions, ear, ears, open ear, closed ear]
     vi: [các phân tích tai, tai]
+    tr: [kulak, açık kulak, kapalı kulak]
   home: D3/01-graph-connectivity/03-kcon-ears
   prerequisites: [k-connected-graph, graph-path, graph-cycle]
 - id: edge-contraction
   term:
     en: contraction
     vi: phép co cạnh
+    tr: daraltma
   forms:
     en: [edge contraction, contractions]
     vi: [co cạnh]
+    tr: [ayrıt daraltma]
   home: D3/01-graph-connectivity/04-kcon-three-connected
   prerequisites: [simple-graph]
 - id: wheel-graph
   term:
     en: wheel
     vi: bánh xe
+    tr: tekerlek
   forms:
     en: [wheels, wheel graph]
     vi: [đồ thị bánh xe]
+    tr: [tekerlek çizgesi]
   home: D3/01-graph-connectivity/04-kcon-three-connected
   prerequisites: [cycle-graph]
 - id: internally-disjoint-paths
   term:
     en: internally disjoint paths
     vi: các đường đi rời trong
+    tr: iç ayrık yollar
   forms:
     en: [internally disjoint]
     vi: [rời trong]
+    tr: [iç ayrık]
   home: D3/01-graph-connectivity/05-kcon-menger
   prerequisites: [graph-path]
 - id: directed-graph
   term:
     en: directed graph
     vi: đồ thị có hướng
+    tr: yönlü çizge
   forms:
     en: [directed graphs, digraph, digraphs]
     vi: [các đồ thị có hướng]
@@ -1426,6 +1626,7 @@
   term:
     en: out-degree
     vi: bậc ra
+    tr: çıkış derecesi
   forms:
     en: [out-degrees]
     vi: [các bậc ra]
@@ -1435,6 +1636,7 @@
   term:
     en: in-degree
     vi: bậc vào
+    tr: giriş derecesi
   forms:
     en: [in-degrees]
     vi: [các bậc vào]
@@ -1444,6 +1646,7 @@
   term:
     en: residual graph
     vi: đồ thị thặng dư
+    tr: artık çizge
   forms:
     en: [residual graphs]
     vi: [các đồ thị thặng dư]
@@ -1454,6 +1657,7 @@
   term:
     en: q-analogue
     vi: q-tương tự
+    tr: q-analog
   forms:
     en: [q-analogues]
     vi: [các q-tương tự]
@@ -1463,6 +1667,7 @@
   term:
     en: q-integer
     vi: q-số nguyên
+    tr: q-tam sayı
   forms:
     en: [q-integers]
     vi: [các q-số nguyên]
@@ -1472,6 +1677,7 @@
   term:
     en: q-factorial
     vi: q-giai thừa
+    tr: q-faktöriyel
   forms:
     en: [q-factorials]
     vi: [các q-giai thừa]
@@ -1481,6 +1687,7 @@
   term:
     en: Gaussian binomial coefficient
     vi: hệ số nhị thức Gauss
+    tr: Gauss binom katsayısı
   forms:
     en: [Gaussian binomial coefficients, Gaussian binomial, Gaussian binomials, Gaussian coefficient, Gaussian coefficients]
     vi: [các hệ số nhị thức Gauss, nhị thức Gauss]
@@ -1490,6 +1697,7 @@
   term:
     en: q-binomial theorem
     vi: định lý q-nhị thức
+    tr: q-binom teoremi
   forms:
     en: [q-binomial theorems]
     vi: [các định lý q-nhị thức]
@@ -1499,6 +1707,7 @@
   term:
     en: q-multinomial coefficient
     vi: hệ số q-đa thức
+    tr: q-multinom katsayısı
   forms:
     en: [q-multinomial coefficients, q-multinomial]
     vi: [các hệ số q-đa thức]
@@ -1509,6 +1718,7 @@
   term:
     en: q-Pochhammer symbol
     vi: ký hiệu q-Pochhammer
+    tr: q-Pochhammer sembolü
   forms:
     en: [q-Pochhammer symbols, q-shifted factorial, q-shifted factorials]
     vi: [các ký hiệu q-Pochhammer, giai thừa q-dịch chuyển]
@@ -1518,6 +1728,7 @@
   term:
     en: Durfee square
     vi: hình vuông Durfee
+    tr: Durfee karesi
   forms:
     en: [Durfee squares]
     vi: [các hình vuông Durfee]
@@ -1527,15 +1738,18 @@
   term:
     en: pentagonal number
     vi: số ngũ giác
+    tr: beşgen sayı
   forms:
     en: [pentagonal numbers, generalized pentagonal number, generalized pentagonal numbers]
     vi: [các số ngũ giác, số ngũ giác mở rộng]
+    tr: [genelleştirilmiş beşgen sayı]
   home: D2/05-partition-identities/03-ptid-pentagonal
   prerequisites: [integer]
 - id: pentagonal-number-theorem
   term:
     en: pentagonal number theorem
     vi: định lý số ngũ giác
+    tr: beşgen sayı teoremi
   forms:
     en: [Euler's pentagonal number theorem, pentagonal theorem]
     vi: [định lý số ngũ giác Euler]
@@ -1546,6 +1760,7 @@
   term:
     en: Franklin's involution
     vi: phép đối hợp Franklin
+    tr: Franklin involüsyonu
   forms:
     en: [Franklin involution]
     vi: [đối hợp Franklin]
@@ -1555,6 +1770,7 @@
   term:
     en: Jacobi triple product
     vi: tích ba Jacobi
+    tr: Jacobi üçlü çarpımı
   forms:
     en: [Jacobi triple product identity, triple product identity, triple product]
     vi: [đẳng thức tích ba Jacobi]
@@ -1564,6 +1780,7 @@
   term:
     en: Rogers-Ramanujan identities
     vi: các đẳng thức Rogers-Ramanujan
+    tr: Rogers-Ramanujan özdeşlikleri
   forms:
     en: [Rogers-Ramanujan identity]
     vi: [đẳng thức Rogers-Ramanujan]
@@ -1574,6 +1791,7 @@
   term:
     en: quasipolynomial
     vi: tựa đa thức
+    tr: yarı polinom
   forms:
     en: [quasipolynomials]
     vi: [các tựa đa thức]
@@ -1583,6 +1801,7 @@
   term:
     en: transfer matrix
     vi: ma trận chuyển
+    tr: transfer matrisi
   forms:
     en: [transfer matrices]
     vi: [các ma trận chuyển]
@@ -1592,12 +1811,14 @@
   term:
     en: transfer matrix method
     vi: phương pháp ma trận chuyển
+    tr: transfer matrisi yöntemi
   home: D2/06-transfer-matrix/03-tfm-method
   prerequisites: [transfer-matrix, ordinary-generating-function, determinant]
 - id: domino-tiling
   term:
     en: domino tiling
     vi: phép lát domino
+    tr: domino döşemesi
   forms:
     en: [domino tilings]
     vi: [các phép lát domino]
@@ -1607,6 +1828,7 @@
   term:
     en: finite automaton
     vi: ôtômat hữu hạn
+    tr: sonlu otomat
   forms:
     en: [finite automata]
     vi: [các ôtômat hữu hạn]
@@ -1616,6 +1838,7 @@
   term:
     en: regular language
     vi: ngôn ngữ chính quy
+    tr: düzenli dil
   forms:
     en: [regular languages]
     vi: [các ngôn ngữ chính quy]
@@ -1625,6 +1848,7 @@
   term:
     en: correlation polynomial
     vi: đa thức tương quan
+    tr: korelasyon polinomu
   forms:
     en: [correlation polynomials]
     vi: [các đa thức tương quan]
@@ -1634,6 +1858,7 @@
   term:
     en: combinatorial class
     vi: lớp tổ hợp
+    tr: kombinatoryal sınıf
   forms:
     en: [combinatorial classes]
     vi: [các lớp tổ hợp]
@@ -1643,6 +1868,7 @@
   term:
     en: admissible construction
     vi: phép dựng chấp nhận được
+    tr: kabul edilebilir yapı
   forms:
     en: [admissible constructions]
     vi: [các phép dựng chấp nhận được]
@@ -1652,12 +1878,14 @@
   term:
     en: sequence construction
     vi: phép dựng dãy
+    tr: dizi yapısı
   home: D2/07-symbolic-method/02-smb-sequence
   prerequisites: [combinatorial-class, sequence]
 - id: composition-of-integer
   term:
     en: composition of an integer
     vi: hợp thành của một số nguyên
+    tr: tam sayının bileşimi
   forms:
     en: [compositions of an integer, compositions of integers]
     vi: [các hợp thành của một số nguyên]
@@ -1667,24 +1895,28 @@
   term:
     en: multiset construction
     vi: phép dựng đa tập
+    tr: çoklu küme yapısı
   home: D2/07-symbolic-method/03-smb-multiset
   prerequisites: [combinatorial-class, multiset-selection]
 - id: powerset-construction
   term:
     en: powerset construction
     vi: phép dựng tập con
+    tr: kuvvet kümesi yapısı
   home: D2/07-symbolic-method/03-smb-multiset
   prerequisites: [combinatorial-class, subset]
 - id: cycle-construction
   term:
     en: cycle construction
     vi: phép dựng vòng
+    tr: devir yapısı
   home: D2/07-symbolic-method/03-smb-multiset
   prerequisites: [sequence-construction]
 - id: motzkin-number
   term:
     en: Motzkin number
     vi: số Motzkin
+    tr: Motzkin sayısı
   forms:
     en: [Motzkin numbers]
     vi: [các số Motzkin]
@@ -1694,15 +1926,18 @@
   term:
     en: large Schröder number
     vi: số Schröder lớn
+    tr: büyük Schröder sayısı
   forms:
     en: [large Schröder numbers, Schröder number, Schröder numbers]
     vi: [các số Schröder lớn, số Schröder]
+    tr: [Schröder sayısı]
   home: D2/07-symbolic-method/04-smb-recursive
   prerequisites: [lattice-path]
 - id: bivariate-generating-function
   term:
     en: bivariate generating function
     vi: hàm sinh hai biến
+    tr: iki değişkenli üreteç fonksiyon
   forms:
     en: [bivariate generating functions]
     vi: [các hàm sinh hai biến]
@@ -1712,6 +1947,7 @@
   term:
     en: Narayana number
     vi: số Narayana
+    tr: Narayana sayısı
   forms:
     en: [Narayana numbers]
     vi: [các số Narayana]
@@ -1721,6 +1957,7 @@
   term:
     en: unlabelled rooted tree
     vi: cây có gốc không gán nhãn
+    tr: etiketsiz köklü ağaç
   forms:
     en: [unlabelled rooted trees]
     vi: [các cây có gốc không gán nhãn]
@@ -1730,6 +1967,7 @@
   term:
     en: labelled class
     vi: lớp gán nhãn
+    tr: etiketli sınıf
   forms:
     en: [labelled classes]
     vi: [các lớp gán nhãn]
@@ -1739,6 +1977,7 @@
   term:
     en: labelled product
     vi: tích gán nhãn
+    tr: etiketli çarpım
   forms:
     en: [labelled products]
     vi: [các tích gán nhãn]
@@ -1748,6 +1987,7 @@
   term:
     en: set construction
     vi: phép dựng tập hợp
+    tr: küme yapısı
   forms:
     en: [set constructions]
     vi: [các phép dựng tập hợp]
@@ -1757,6 +1997,7 @@
   term:
     en: labelled cycle construction
     vi: phép dựng chu trình gán nhãn
+    tr: etiketli devir yapısı
   forms:
     en: [labelled cycle constructions]
     vi: [các phép dựng chu trình gán nhãn]
@@ -1766,6 +2007,7 @@
   term:
     en: exponential formula
     vi: công thức mũ
+    tr: üstel formül
   forms:
     en: [exponential formulas]
     vi: [các công thức mũ]
@@ -1775,6 +2017,7 @@
   term:
     en: connected labelled graph
     vi: đồ thị gán nhãn liên thông
+    tr: bağlantılı etiketli çizge
   forms:
     en: [connected labelled graphs]
     vi: [các đồ thị gán nhãn liên thông]
@@ -1784,6 +2027,7 @@
   term:
     en: functional graph
     vi: đồ thị hàm
+    tr: fonksiyon çizgesi
   forms:
     en: [functional graphs]
     vi: [các đồ thị hàm]
@@ -1793,6 +2037,7 @@
   term:
     en: alternating permutation
     vi: hoán vị luân phiên
+    tr: alterne permütasyon
   forms:
     en: [alternating permutations]
     vi: [các hoán vị luân phiên]
@@ -1802,6 +2047,7 @@
   term:
     en: Euler zigzag number
     vi: số zigzag Euler
+    tr: Euler zikzak sayısı
   forms:
     en: [Euler zigzag numbers]
     vi: [các số zigzag Euler]
@@ -1812,6 +2058,7 @@
   term:
     en: chain
     vi: xích
+    tr: zincir
   forms:
     en: [chains, chain in a poset]
     vi: [các xích]
@@ -1821,6 +2068,7 @@
   term:
     en: antichain
     vi: phản xích
+    tr: antizincir
   forms:
     en: [antichains]
     vi: [các phản xích]
@@ -1830,6 +2078,7 @@
   term:
     en: interval
     vi: đoạn
+    tr: aralık
   forms:
     en: [intervals, interval of a poset]
     vi: [các đoạn]
@@ -1839,24 +2088,29 @@
   term:
     en: locally finite poset
     vi: tập sắp thứ tự hữu hạn địa phương
+    tr: yerel sonlu kısmi sıralı küme
   forms:
     en: [locally finite, locally finite posets]
     vi: [hữu hạn địa phương]
+    tr: [yerel sonlu]
   home: D2/09-mobius-inversion/01-mob-posets
   prerequisites: [poset-interval]
 - id: graded-poset
   term:
     en: graded poset
     vi: tập sắp thứ tự phân bậc
+    tr: dereceli kısmi sıralı küme
   forms:
     en: [graded, graded posets, rank function]
     vi: [phân bậc]
+    tr: [dereceli, rank fonksiyonu]
   home: D2/09-mobius-inversion/01-mob-posets
   prerequisites: [poset-chain, hasse-diagram]
 - id: lattice-order
   term:
     en: lattice
     vi: dàn
+    tr: kafes
   forms:
     en: [lattices]
     vi: [các dàn]
@@ -1866,6 +2120,7 @@
   term:
     en: Boolean lattice
     vi: dàn Boole
+    tr: Boole kafesi
   forms:
     en: [Boolean lattices]
     vi: [các dàn Boole]
@@ -1875,6 +2130,7 @@
   term:
     en: divisor lattice
     vi: dàn ước
+    tr: bölen kafesi
   forms:
     en: [divisor lattices]
     vi: [các dàn ước]
@@ -1884,6 +2140,7 @@
   term:
     en: partition lattice
     vi: dàn phân hoạch
+    tr: bölüntü kafesi
   forms:
     en: [partition lattices]
     vi: [các dàn phân hoạch]
@@ -1893,6 +2150,7 @@
   term:
     en: incidence algebra
     vi: đại số liên thuộc
+    tr: geliş cebiri
   forms:
     en: [incidence algebras]
     vi: [các đại số liên thuộc]
@@ -1902,15 +2160,18 @@
   term:
     en: zeta function of a poset
     vi: hàm zeta của tập sắp thứ tự
+    tr: kısmi sıralı kümenin zeta fonksiyonu
   forms:
     en: [zeta function]
     vi: [hàm zeta]
+    tr: [zeta fonksiyonu]
   home: D2/09-mobius-inversion/03-mob-incidence-algebra
   prerequisites: [incidence-algebra]
 - id: mobius-function-poset
   term:
     en: Möbius function of a poset
     vi: hàm Möbius của tập sắp thứ tự
+    tr: kısmi sıralı kümenin Möbius fonksiyonu
   forms:
     en: [Möbius function of the poset, Möbius functions of posets]
     vi: [hàm Möbius của một tập sắp thứ tự]
@@ -1920,6 +2181,7 @@
   term:
     en: Möbius inversion on a poset
     vi: nghịch đảo Möbius trên tập sắp thứ tự
+    tr: kısmi sıralı kümede Möbius ters çevirmesi
   forms:
     en: [Möbius inversion on posets]
     vi: [nghịch đảo Möbius trên một tập sắp thứ tự]
@@ -1929,15 +2191,18 @@
   term:
     en: primitive necklace
     vi: vòng cổ nguyên thủy
+    tr: ilkel kolye
   forms:
     en: [primitive necklaces, primitive]
     vi: [các vòng cổ nguyên thủy]
+    tr: [ilkel]
   home: D2/09-mobius-inversion/06-mob-hall
   prerequisites: [word]
 - id: lyndon-word
   term:
     en: Lyndon word
     vi: từ Lyndon
+    tr: Lyndon kelimesi
   forms:
     en: [Lyndon words]
     vi: [các từ Lyndon]
@@ -1947,6 +2212,7 @@
   term:
     en: permutation group
     vi: nhóm hoán vị
+    tr: permütasyon grubu
   forms:
     en: [permutation groups]
     vi: [các nhóm hoán vị]
@@ -1956,6 +2222,7 @@
   term:
     en: necklace
     vi: vòng cổ
+    tr: kolye
   forms:
     en: [necklaces]
     vi: [các vòng cổ]
@@ -1965,6 +2232,7 @@
   term:
     en: bracelet
     vi: vòng tay
+    tr: bilezik
   forms:
     en: [bracelets]
     vi: [các vòng tay]
@@ -1974,6 +2242,7 @@
   term:
     en: cycle index
     vi: chỉ số chu trình
+    tr: devir indeksi
   forms:
     en: [cycle indices]
     vi: [các chỉ số chu trình]
@@ -1983,15 +2252,18 @@
   term:
     en: pattern inventory
     vi: bảng kê mẫu
+    tr: örüntü envanteri
   forms:
     en: [pattern inventories, inventory]
     vi: [bảng kê]
+    tr: [envanter]
   home: D2/10-polya/04-pol-polya
   prerequisites: [cycle-index]
 - id: polya-enumeration-theorem
   term:
     en: Pólya enumeration theorem
     vi: định lý đếm Pólya
+    tr: Pólya sayma teoremi
   forms:
     en: [Pólya's theorem]
     vi: [định lý Pólya]
@@ -2001,15 +2273,18 @@
   term:
     en: exponential growth rate
     vi: tốc độ tăng mũ
+    tr: üstel büyüme hızı
   forms:
     en: [growth rate, growth rates, exponential growth rates]
     vi: [tốc độ tăng]
+    tr: [büyüme hızı]
   home: D2/11-coefficient-asymptotics/01-acf-exponential-growth
   prerequisites: [big-o-notation]
 - id: dominant-singularity
   term:
     en: dominant singularity
     vi: điểm kỳ dị trội
+    tr: baskın tekillik
   forms:
     en: [dominant singularities]
     vi: [các điểm kỳ dị trội]
@@ -2019,6 +2294,7 @@
   term:
     en: saddle point bound
     vi: chặn điểm yên ngựa
+    tr: eyer noktası sınırı
   forms:
     en: [saddle point bounds]
     vi: [các chặn điểm yên ngựa]
@@ -2028,6 +2304,7 @@
   term:
     en: saddle point method
     vi: phương pháp điểm yên ngựa
+    tr: eyer noktası yöntemi
   forms:
     en: [saddle point methods]
     vi: [các phương pháp điểm yên ngựa]
@@ -2037,12 +2314,14 @@
   term:
     en: singularity analysis
     vi: giải tích kỳ dị
+    tr: tekillik analizi
   home: D2/11-coefficient-asymptotics/06-acf-singularity
   prerequisites: [dominant-singularity]
 - id: transfer-theorem
   term:
     en: transfer theorem
     vi: định lý chuyển
+    tr: transfer teoremi
   forms:
     en: [transfer theorems]
     vi: [các định lý chuyển]
@@ -2052,6 +2331,7 @@
   term:
     en: compositional inverse
     vi: nghịch đảo hợp
+    tr: bileşke tersi
   forms:
     en: [compositional inverses]
     vi: [các nghịch đảo hợp]
@@ -2061,15 +2341,18 @@
   term:
     en: Lagrange inversion formula
     vi: công thức nghịch đảo Lagrange
+    tr: Lagrange ters çevirme formülü
   forms:
     en: [Lagrange inversion]
     vi: [nghịch đảo Lagrange]
+    tr: [Lagrange ters çevirmesi]
   home: D2/12-lagrange-inversion/02-lgi-formula
   prerequisites: [compositional-inverse, formal-power-series]
 - id: lukasiewicz-word
   term:
     en: Łukasiewicz word
     vi: từ Łukasiewicz
+    tr: Łukasiewicz kelimesi
   forms:
     en: [Łukasiewicz words]
     vi: [các từ Łukasiewicz]
@@ -2079,6 +2362,7 @@
   term:
     en: Fuss-Catalan number
     vi: số Fuss-Catalan
+    tr: Fuss-Catalan sayısı
   forms:
     en: [Fuss-Catalan numbers]
     vi: [các số Fuss-Catalan]
@@ -2088,6 +2372,7 @@
   term:
     en: rooted labelled tree
     vi: cây có gốc được gán nhãn
+    tr: köklü etiketli ağaç
   forms:
     en: [rooted labelled trees]
     vi: [các cây có gốc được gán nhãn]
@@ -2097,6 +2382,7 @@
   term:
     en: Lagrange-Bürmann formula
     vi: công thức Lagrange-Bürmann
+    tr: Lagrange-Bürmann formülü
   forms:
     en: [Bürmann formula]
     vi: [công thức Bürmann]
@@ -2106,12 +2392,14 @@
   term:
     en: Lambert W function
     vi: hàm W Lambert
+    tr: Lambert W fonksiyonu
   home: D2/12-lagrange-inversion/05-lgi-burmann
   prerequisites: [lagrange-inversion, rooted-labelled-tree]
 - id: galton-watson-tree
   term:
     en: Galton-Watson tree
     vi: cây Galton-Watson
+    tr: Galton-Watson ağacı
   forms:
     en: [Galton-Watson trees]
     vi: [các cây Galton-Watson]
@@ -2121,6 +2409,7 @@
   term:
     en: maximum matching
     vi: cặp ghép cực đại
+    tr: en büyük eşleme
   forms:
     en: [maximum matchings]
     vi: [các cặp ghép cực đại]
@@ -2130,12 +2419,14 @@
   term:
     en: matching number
     vi: số cặp ghép
+    tr: eşleme sayısı
   home: D3/02-general-matchings/01-gmat-odd-components
   prerequisites: [maximum-matching]
 - id: odd-component
   term:
     en: odd component
     vi: thành phần lẻ
+    tr: tek bileşen
   forms:
     en: [odd components]
     vi: [các thành phần lẻ]
@@ -2145,18 +2436,21 @@
   term:
     en: deficiency
     vi: độ thiếu hụt
+    tr: eksiklik
   home: D3/02-general-matchings/01-gmat-odd-components
   prerequisites: [odd-component]
 - id: tutte-berge-formula
   term:
     en: Tutte-Berge formula
     vi: công thức Tutte-Berge
+    tr: Tutte-Berge formülü
   home: D3/02-general-matchings/03-gmat-tutte-berge
   prerequisites: [deficiency-of-graph, matching-number]
 - id: barrier-of-graph
   term:
     en: barrier
     vi: rào chắn
+    tr: engel
   forms:
     en: [barriers]
     vi: [các rào chắn]
@@ -2166,24 +2460,29 @@
   term:
     en: factor-critical
     vi: tới hạn nhân tử
+    tr: faktör-kritik
   forms:
     en: [factor-critical graph, factor-critical graphs]
     vi: [đồ thị tới hạn nhân tử]
+    tr: [faktör-kritik çizge]
   home: D3/02-general-matchings/04-gmat-factor-critical
   prerequisites: [perfect-matching]
 - id: odd-ear-decomposition
   term:
     en: odd ear decomposition
     vi: phân tích tai lẻ
+    tr: tek kulak ayrışımı
   forms:
     en: [odd ear decompositions, odd ear, odd ears]
     vi: [các phân tích tai lẻ, tai lẻ]
+    tr: [tek kulak]
   home: D3/02-general-matchings/04-gmat-factor-critical
   prerequisites: [ear-decomposition, factor-critical-graph]
 - id: gallai-edmonds-decomposition
   term:
     en: Gallai-Edmonds decomposition
     vi: phân tích Gallai-Edmonds
+    tr: Gallai-Edmonds ayrışımı
   forms:
     en: [Gallai-Edmonds sets]
     vi: [các tập Gallai-Edmonds]
@@ -2193,15 +2492,18 @@
   term:
     en: alternating tree
     vi: cây xen kẽ
+    tr: alterne ağaç
   forms:
     en: [alternating trees, alternating forest, alternating forests]
     vi: [các cây xen kẽ, rừng xen kẽ]
+    tr: [alterne orman]
   home: D3/02-general-matchings/06-gmat-blossom
   prerequisites: [tree, augmenting-path]
 - id: blossom
   term:
     en: blossom
     vi: bông hoa
+    tr: çiçek
   forms:
     en: [blossoms]
     vi: [các bông hoa]
@@ -2211,6 +2513,7 @@
   term:
     en: edge cover
     vi: phủ cạnh
+    tr: ayrıt örtüsü
   forms:
     en: [edge covers]
     vi: [các phủ cạnh]
@@ -2220,6 +2523,7 @@
   term:
     en: factor
     vi: nhân tử
+    tr: faktör
   forms:
     en: [factors]
     vi: [các nhân tử]
@@ -2229,6 +2533,7 @@
   term:
     en: k-factor
     vi: k-nhân tử
+    tr: k-faktör
   forms:
     en: [k-factors, 1-factor, 1-factors, 2-factor, 2-factors]
     vi: [các k-nhân tử, 1-nhân tử, 2-nhân tử]
@@ -2238,24 +2543,29 @@
   term:
     en: 1-factorization
     vi: phân tích 1-nhân tử
+    tr: 1-faktörizasyon
   forms:
     en: [1-factorizations, 1-factorable]
     vi: [các phân tích 1-nhân tử]
+    tr: [1-faktörize edilebilir]
   home: D3/03-factors/01-fctr-factors
   prerequisites: [k-factor, perfect-matching]
 - id: two-factorization
   term:
     en: 2-factorization
     vi: phân tích 2-nhân tử
+    tr: 2-faktörizasyon
   forms:
     en: [2-factorizations, 2-factorable]
     vi: [các phân tích 2-nhân tử]
+    tr: [2-faktörize edilebilir]
   home: D3/03-factors/01-fctr-factors
   prerequisites: [k-factor]
 - id: hamiltonian-decomposition
   term:
     en: Hamiltonian decomposition
     vi: phân tích Hamilton
+    tr: Hamilton ayrışımı
   forms:
     en: [Hamiltonian decompositions]
     vi: [các phân tích Hamilton]
@@ -2265,15 +2575,18 @@
   term:
     en: claw-free graph
     vi: đồ thị không chứa vuốt
+    tr: pençesiz çizge
   forms:
     en: [claw-free graphs, claw-free]
     vi: [không chứa vuốt]
+    tr: [pençesiz]
   home: D3/03-factors/04-fctr-claw-free
   prerequisites: [induced-subgraph]
 - id: f-factor
   term:
     en: f-factor
     vi: f-nhân tử
+    tr: f-faktör
   forms:
     en: [f-factors]
     vi: [các f-nhân tử]
@@ -2284,6 +2597,7 @@
   term:
     en: Hamiltonian path
     vi: đường đi Hamilton
+    tr: Hamilton yolu
   forms:
     en: [Hamiltonian paths]
     vi: [các đường đi Hamilton]
@@ -2293,6 +2607,7 @@
   term:
     en: Hamiltonian graph
     vi: đồ thị Hamilton
+    tr: Hamilton çizgesi
   forms:
     en: [Hamiltonian graphs, Hamiltonian]
     vi: [các đồ thị Hamilton]
@@ -2303,33 +2618,40 @@
   term:
     en: traceable graph
     vi: đồ thị có đường đi Hamilton
+    tr: izlenebilir çizge
   forms:
     en: [traceable graphs, traceable]
     vi: [có đường đi Hamilton]
+    tr: [izlenebilir]
   home: D3/04-hamiltonicity/01-ham-ore
   prerequisites: [hamiltonian-path]
 - id: hamiltonian-closure
   term:
     en: closure of a graph
     vi: bao đóng của đồ thị
+    tr: çizgenin kapanışı
   forms:
     en: [closure, Bondy-Chvátal closure, closures]
     vi: [bao đóng]
+    tr: [kapanış]
   home: D3/04-hamiltonicity/02-ham-closure
   prerequisites: [vertex-degree, hamiltonian-graph]
 - id: graph-toughness
   term:
     en: toughness
     vi: độ bền của đồ thị
+    tr: dayanıklılık
   forms:
     en: [tough, t-tough, 1-tough]
     vi: [độ bền]
+    tr: [dayanıklı, t-dayanıklı]
   home: D3/04-hamiltonicity/04-ham-toughness
   prerequisites: [connected-component, k-connected-graph]
 - id: grinberg-formula
   term:
     en: Grinberg's formula
     vi: công thức Grinberg
+    tr: Grinberg formülü
   forms:
     en: [Grinberg formula]
     vi: [công thức Grinberg]
@@ -2340,15 +2662,18 @@
   term:
     en: degenerate graph
     vi: đồ thị suy biến
+    tr: dejenere çizge
   forms:
     en: [k-degenerate, d-degenerate, degeneracy, degenerate]
     vi: [k-suy biến, độ suy biến]
+    tr: [dejenere, dejenerelik]
   home: D3/05-vertex-coloring/01-vcol-degeneracy
   prerequisites: [vertex-degree, induced-subgraph]
 - id: coloring-number
   term:
     en: coloring number
     vi: số tô màu
+    tr: boyama sayısı
   forms:
     en: [coloring numbers]
     vi: [các số tô màu]
@@ -2358,6 +2683,7 @@
   term:
     en: interval graph
     vi: đồ thị khoảng
+    tr: aralık çizgesi
   forms:
     en: [interval graphs]
     vi: [các đồ thị khoảng]
@@ -2367,6 +2693,7 @@
   term:
     en: girth
     vi: chu vi vòng
+    tr: çevre
   forms:
     en: [girths]
     vi: [chu vi vòng nhỏ nhất]
@@ -2377,6 +2704,7 @@
   term:
     en: Mycielski graph
     vi: đồ thị Mycielski
+    tr: Mycielski çizgesi
   forms:
     en: [Mycielski graphs, Mycielskian]
     vi: [các đồ thị Mycielski]
@@ -2386,21 +2714,25 @@
   term:
     en: Grötzsch graph
     vi: đồ thị Grötzsch
+    tr: Grötzsch çizgesi
   home: D3/05-vertex-coloring/03-vcol-mycielski
   prerequisites: [mycielskian]
 - id: critical-graph
   term:
     en: critical graph
     vi: đồ thị tới hạn
+    tr: kritik çizge
   forms:
     en: [critical graphs, k-critical, 4-critical, critical]
     vi: [các đồ thị tới hạn, k-tới hạn]
+    tr: [kritik]
   home: D3/05-vertex-coloring/05-vcol-critical
   prerequisites: [chromatic-number, subgraph]
 - id: chromatic-polynomial
   term:
     en: chromatic polynomial
     vi: đa thức sắc độ
+    tr: kromatik polinom
   forms:
     en: [chromatic polynomials]
     vi: [các đa thức sắc độ]
@@ -2410,33 +2742,40 @@
   term:
     en: perfect graph
     vi: đồ thị hoàn hảo
+    tr: mükemmel çizge
   forms:
     en: [perfect graphs, perfect]
     vi: [các đồ thị hoàn hảo]
+    tr: [mükemmel]
   home: D3/05-vertex-coloring/07-vcol-perfect
   prerequisites: [chromatic-number, clique, induced-subgraph]
 - id: chordal-graph
   term:
     en: chordal graph
     vi: đồ thị dây cung
+    tr: kirişli çizge
   forms:
     en: [chordal graphs, chordal]
     vi: [các đồ thị dây cung]
+    tr: [kirişli]
   home: D3/05-vertex-coloring/07-vcol-perfect
   prerequisites: [graph-cycle, induced-subgraph]
 - id: simplicial-vertex
   term:
     en: simplicial vertex
     vi: đỉnh đơn hình
+    tr: simpleksel köşe
   forms:
     en: [simplicial vertices, simplicial]
     vi: [các đỉnh đơn hình]
+    tr: [simpleksel]
   home: D3/05-vertex-coloring/07-vcol-perfect
   prerequisites: [clique]
 - id: perfect-elimination-order
   term:
     en: perfect elimination order
     vi: thứ tự khử hoàn hảo
+    tr: mükemmel eleme sıralaması
   forms:
     en: [perfect elimination orders]
     vi: [các thứ tự khử hoàn hảo]
@@ -2448,6 +2787,7 @@
   term:
     en: line graph
     vi: đồ thị đường
+    tr: ayrıt çizgesi
   forms:
     en: [line graphs]
     vi: [các đồ thị đường]
@@ -2457,6 +2797,7 @@
   term:
     en: class one
     vi: lớp một
+    tr: birinci sınıf
   forms:
     en: [class 1, class one graph, class one graphs]
     vi: [đồ thị lớp một]
@@ -2466,6 +2807,7 @@
   term:
     en: class two
     vi: lớp hai
+    tr: ikinci sınıf
   forms:
     en: [class 2, class two graph, class two graphs]
     vi: [đồ thị lớp hai]
@@ -2475,24 +2817,29 @@
   term:
     en: overfull graph
     vi: đồ thị quá đầy
+    tr: aşırı dolu çizge
   forms:
     en: [overfull graphs, overfull]
     vi: [các đồ thị quá đầy, quá đầy]
+    tr: [aşırı dolu]
   home: D3/06-edge-coloring/04-ecol-classes
   prerequisites: [matching, chromatic-index]
 - id: vizing-fan
   term:
     en: Vizing fan
     vi: quạt Vizing
+    tr: Vizing yelpazesi
   forms:
     en: [Vizing fans, fan, fans]
     vi: [các quạt Vizing, quạt]
+    tr: [yelpaze]
   home: D3/06-edge-coloring/03-ecol-vizing
   prerequisites: [edge-coloring]
 - id: snark
   term:
     en: snark
     vi: snark
+    tr: snark
   forms:
     en: [snarks]
     vi: [các snark]
@@ -2502,6 +2849,7 @@
   term:
     en: Tait coloring
     vi: tô màu Tait
+    tr: Tait boyaması
   forms:
     en: [Tait colorings]
     vi: [các cách tô màu Tait]
@@ -2512,6 +2860,7 @@
   term:
     en: list assignment
     vi: phép gán danh sách
+    tr: liste ataması
   forms:
     en: [list assignments]
     vi: [các phép gán danh sách]
@@ -2521,6 +2870,7 @@
   term:
     en: list coloring
     vi: tô màu theo danh sách
+    tr: liste boyaması
   forms:
     en: [list colorings, L-coloring, L-colorings]
     vi: [các cách tô màu theo danh sách]
@@ -2530,15 +2880,18 @@
   term:
     en: k-choosable graph
     vi: đồ thị k-chọn được
+    tr: k-seçilebilir çizge
   forms:
     en: [k-choosable graphs, k-choosable, 2-choosable, 3-choosable, 4-choosable, 5-choosable]
     vi: [k-chọn được, 2-chọn được, 3-chọn được, 4-chọn được, 5-chọn được]
+    tr: [k-seçilebilir]
   home: D3/07-list-coloring/01-lcol-lists
   prerequisites: [list-coloring]
 - id: choice-number
   term:
     en: choice number
     vi: số chọn
+    tr: seçim sayısı
   forms:
     en: [choice numbers]
     vi: [các số chọn]
@@ -2548,6 +2901,7 @@
   term:
     en: near-triangulation
     vi: gần tam giác phân
+    tr: yakın üçgenleme
   forms:
     en: [near-triangulations]
     vi: [các gần tam giác phân]
@@ -2557,6 +2911,7 @@
   term:
     en: orientation
     vi: định hướng
+    tr: yönlendirme
   forms:
     en: [orientations]
     vi: [các định hướng]
@@ -2566,24 +2921,29 @@
   term:
     en: kernel of a directed graph
     vi: nhân của đồ thị có hướng
+    tr: yönlü çizgenin çekirdeği
   forms:
     en: [kernel, kernels]
     vi: [nhân]
+    tr: [çekirdek]
   home: D3/07-list-coloring/06-lcol-galvin
   prerequisites: [directed-graph, independent-set]
 - id: kernel-perfect-digraph
   term:
     en: kernel-perfect directed graph
     vi: đồ thị có hướng hoàn hảo nhân
+    tr: çekirdek-mükemmel yönlü çizge
   forms:
     en: [kernel-perfect directed graphs, kernel-perfect]
     vi: [hoàn hảo nhân]
+    tr: [çekirdek-mükemmel]
   home: D3/07-list-coloring/06-lcol-galvin
   prerequisites: [digraph-kernel, induced-subgraph]
 - id: list-chromatic-index
   term:
     en: list chromatic index
     vi: chỉ số sắc số danh sách
+    tr: liste kromatik indeksi
   forms:
     en: [list chromatic indices]
     vi: [các chỉ số sắc số danh sách]
@@ -2594,15 +2954,18 @@
   term:
     en: extremal number
     vi: số cực trị
+    tr: ekstremal sayı
   forms:
     en: [extremal numbers, Turán number]
     vi: [các số cực trị, số Turán]
+    tr: [Turán sayısı]
   home: D3/08-turan/01-tur-mantel
   prerequisites: [subgraph, graph-isomorphism]
 - id: turan-graph
   term:
     en: Turán graph
     vi: đồ thị Turán
+    tr: Turán çizgesi
   forms:
     en: [Turán graphs]
     vi: [các đồ thị Turán]
@@ -2612,6 +2975,7 @@
   term:
     en: complete multipartite graph
     vi: đồ thị đa phần đầy đủ
+    tr: tam çok parçalı çizge
   forms:
     en: [complete multipartite graphs, complete r-partite graph, complete r-partite graphs]
     vi: [các đồ thị đa phần đầy đủ, đồ thị r-phần đầy đủ]
@@ -2621,15 +2985,18 @@
   term:
     en: Zykov symmetrization
     vi: phép đối xứng hóa Zykov
+    tr: Zykov simetrileştirmesi
   forms:
     en: [symmetrization]
     vi: [đối xứng hóa]
+    tr: [simetrileştirme]
   home: D3/08-turan/02-tur-turan
   prerequisites: [clique, vertex-degree]
 - id: caro-wei-bound
   term:
     en: Caro-Wei bound
     vi: chặn Caro-Wei
+    tr: Caro-Wei sınırı
   forms:
     en: [Caro-Wei theorem]
     vi: [định lý Caro-Wei]
@@ -2639,6 +3006,7 @@
   term:
     en: polarity graph
     vi: đồ thị cực
+    tr: kutupluluk çizgesi
   forms:
     en: [polarity graphs]
     vi: [các đồ thị cực]
@@ -2648,6 +3016,7 @@
   term:
     en: Turán density
     vi: mật độ Turán
+    tr: Turán yoğunluğu
   forms:
     en: [Turán densities]
     vi: [các mật độ Turán]
@@ -2658,6 +3027,7 @@
   term:
     en: combinatorial game
     vi: trò chơi tổ hợp
+    tr: kombinatoryal oyun
   forms:
     en: [combinatorial games]
     vi: [các trò chơi tổ hợp]
@@ -2667,12 +3037,14 @@
   term:
     en: normal play
     vi: luật chơi thông thường
+    tr: normal oyun
   home: D11/12-games/01-cgt-positions
   prerequisites: [combinatorial-game]
 - id: impartial-game
   term:
     en: impartial game
     vi: trò chơi vô tư
+    tr: tarafsız oyun
   forms:
     en: [impartial games]
     vi: [các trò chơi vô tư]
@@ -2682,6 +3054,7 @@
   term:
     en: P-position
     vi: thế P
+    tr: P-konumu
   forms:
     en: [P-positions]
     vi: [các thế P]
@@ -2691,6 +3064,7 @@
   term:
     en: N-position
     vi: thế N
+    tr: N-konumu
   forms:
     en: [N-positions]
     vi: [các thế N]
@@ -2700,15 +3074,18 @@
   term:
     en: pairing strategy
     vi: chiến lược ghép cặp
+    tr: eşleştirme stratejisi
   forms:
     en: [pairing strategies, mirror strategy, mirror strategies]
     vi: [các chiến lược ghép cặp, chiến lược đối xứng]
+    tr: [ayna stratejisi]
   home: D11/12-games/02-cgt-pairing
   prerequisites: [combinatorial-game]
 - id: strategy-stealing
   term:
     en: strategy stealing
     vi: đánh cắp chiến lược
+    tr: strateji çalma
   forms:
     en: [strategy-stealing argument, strategy-stealing arguments]
     vi: [lập luận đánh cắp chiến lược]
@@ -2718,12 +3095,14 @@
   term:
     en: Nim
     vi: trò chơi Nim
+    tr: Nim
   home: D11/12-games/04-cgt-nim
   prerequisites: [impartial-game]
 - id: nim-sum
   term:
     en: nim-sum
     vi: tổng Nim
+    tr: Nim toplamı
   forms:
     en: [nim-sums]
     vi: [các tổng Nim]
@@ -2733,6 +3112,7 @@
   term:
     en: sum of games
     vi: tổng các trò chơi
+    tr: oyunların toplamı
   forms:
     en: [sums of games, sum of two games]
     vi: [tổng hai trò chơi]
@@ -2742,12 +3122,14 @@
   term:
     en: mex
     vi: mex
+    tr: mex
   home: D11/12-games/05-cgt-sprague-grundy
   prerequisites: [well-ordering-principle]
 - id: grundy-value
   term:
     en: Grundy value
     vi: giá trị Grundy
+    tr: Grundy değeri
   forms:
     en: [Grundy values]
     vi: [các giá trị Grundy]
@@ -2758,6 +3140,7 @@
   term:
     en: directed acyclic graph
     vi: đồ thị có hướng không chu trình
+    tr: yönlü döngüsüz çizge
   forms:
     en: [directed acyclic graphs, acyclic directed graph, DAG]
     vi: [các đồ thị có hướng không chu trình, DAG]
@@ -2767,6 +3150,7 @@
   term:
     en: topological order
     vi: thứ tự tô pô
+    tr: topolojik sıra
   forms:
     en: [topological orders, topological sort, topological sorting]
     vi: [các thứ tự tô pô, sắp xếp tô pô]
@@ -2776,6 +3160,7 @@
   term:
     en: strongly connected
     vi: liên thông mạnh
+    tr: güçlü bağlantılı
   forms:
     en: [strongly connected directed graph, strongly connected directed graphs, strong directed graph]
     vi: [đồ thị có hướng liên thông mạnh]
@@ -2785,15 +3170,18 @@
   term:
     en: strong component
     vi: thành phần liên thông mạnh
+    tr: güçlü bileşen
   forms:
     en: [strong components, strongly connected component, strongly connected components]
     vi: [các thành phần liên thông mạnh]
+    tr: [güçlü bağlantılı bileşen]
   home: D3/09-directed-graphs/02-dig-strong
   prerequisites: [strongly-connected-digraph]
 - id: condensation-of-digraph
   term:
     en: condensation
     vi: đồ thị co
+    tr: yoğunlaştırma
   forms:
     en: [condensations, condensation of a directed graph]
     vi: [đồ thị co của đồ thị có hướng]
@@ -2803,6 +3191,7 @@
   term:
     en: strong orientation
     vi: định hướng mạnh
+    tr: güçlü yönlendirme
   forms:
     en: [strong orientations]
     vi: [các định hướng mạnh]
@@ -2812,6 +3201,7 @@
   term:
     en: tournament
     vi: giải đấu
+    tr: turnuva
   forms:
     en: [tournaments]
     vi: [các giải đấu]
@@ -2821,6 +3211,7 @@
   term:
     en: transitive tournament
     vi: giải đấu bắc cầu
+    tr: geçişli turnuva
   forms:
     en: [transitive tournaments]
     vi: [các giải đấu bắc cầu]
@@ -2830,6 +3221,7 @@
   term:
     en: king
     vi: vua
+    tr: kral
   forms:
     en: [kings, king of a tournament]
     vi: [các vua, vua của giải đấu]
@@ -2839,6 +3231,7 @@
   term:
     en: score sequence
     vi: dãy điểm
+    tr: puan dizisi
   forms:
     en: [score sequences]
     vi: [các dãy điểm]
@@ -2848,6 +3241,7 @@
   term:
     en: Eulerian directed graph
     vi: đồ thị có hướng Euler
+    tr: Euler yönlü çizgesi
   forms:
     en: [Eulerian directed graphs, Eulerian digraph]
     vi: [các đồ thị có hướng Euler]
@@ -2857,6 +3251,7 @@
   term:
     en: de Bruijn graph
     vi: đồ thị de Bruijn
+    tr: de Bruijn çizgesi
   forms:
     en: [de Bruijn graphs]
     vi: [các đồ thị de Bruijn]
@@ -2866,6 +3261,7 @@
   term:
     en: de Bruijn sequence
     vi: dãy de Bruijn
+    tr: de Bruijn dizisi
   forms:
     en: [de Bruijn sequences]
     vi: [các dãy de Bruijn]
@@ -2875,6 +3271,7 @@
   term:
     en: semi-kernel
     vi: nửa nhân
+    tr: yarı çekirdek
   forms:
     en: [semi-kernels]
     vi: [các nửa nhân]
@@ -2886,12 +3283,14 @@
   term:
     en: word RAM
     vi: máy RAM theo từ
+    tr: kelime RAM
   home: D12/01-ram-amortized/01-amz-ram
   prerequisites: [running-time]
 - id: loop-variant
   term:
     en: loop variant
     vi: biến thiên vòng lặp
+    tr: döngü varyantı
   forms:
     en: [loop variants, variant, variants]
     vi: [các biến thiên vòng lặp]
@@ -2901,6 +3300,7 @@
   term:
     en: worst-case cost
     vi: chi phí trong trường hợp xấu nhất
+    tr: en kötü durum maliyeti
   forms:
     en: [cost in the worst case]
   home: D12/01-ram-amortized/03-amz-analysis
@@ -2909,6 +3309,7 @@
   term:
     en: average-case cost
     vi: chi phí trung bình
+    tr: ortalama durum maliyeti
   forms:
     en: [cost on average, average cost]
   home: D12/01-ram-amortized/03-amz-analysis
@@ -2917,6 +3318,7 @@
   term:
     en: amortized cost
     vi: chi phí khấu hao
+    tr: amortize maliyet
   forms:
     en: [amortized costs]
     vi: [các chi phí khấu hao]
@@ -2926,12 +3328,14 @@
   term:
     en: aggregate analysis
     vi: phân tích gộp
+    tr: toplu analiz
   home: D12/01-ram-amortized/04-amz-aggregate
   prerequisites: [amortized-cost]
 - id: dynamic-array
   term:
     en: dynamic array
     vi: mảng động
+    tr: dinamik dizi
   forms:
     en: [dynamic arrays]
     vi: [các mảng động]
@@ -2941,12 +3345,14 @@
   term:
     en: accounting method
     vi: phương pháp kế toán
+    tr: muhasebe yöntemi
   home: D12/01-ram-amortized/05-amz-accounting
   prerequisites: [amortized-cost]
 - id: potential-method
   term:
     en: potential method
     vi: phương pháp thế năng
+    tr: potansiyel yöntemi
   home: D12/01-ram-amortized/06-amz-potential
   prerequisites: [amortized-cost]
 # Chapter 2 Sorting and selection
@@ -2954,6 +3360,7 @@
   term:
     en: stable sort
     vi: sắp xếp ổn định
+    tr: kararlı sıralama
   forms:
     en: [stable sorts, stable sorting]
     vi: [thuật toán sắp xếp ổn định]
@@ -2963,15 +3370,18 @@
   term:
     en: in-place algorithm
     vi: thuật toán tại chỗ
+    tr: yerinde algoritma
   forms:
     en: [in-place algorithms, in place]
     vi: [các thuật toán tại chỗ]
+    tr: [yerinde]
   home: D12/02-sorting-selection/01-srt-problem
   prerequisites: [running-time, big-o-notation]
 - id: sequence-inversion
   term:
     en: inversion of a sequence
     vi: nghịch thế của dãy
+    tr: dizinin inversiyonu
   forms:
     en: [inversions of a sequence]
     vi: [các nghịch thế của dãy]
@@ -2981,15 +3391,18 @@
   term:
     en: binary heap
     vi: đống nhị phân
+    tr: ikili yığın
   forms:
     en: [binary heaps, heap, heaps]
     vi: [đống, các đống nhị phân]
+    tr: [yığın]
   home: D12/02-sorting-selection/02-srt-heapsort
   prerequisites: [rooted-tree, total-order]
 - id: heapsort
   term:
     en: heapsort
     vi: sắp xếp vun đống
+    tr: yığın sıralaması
   forms:
     en: [heap sort]
     vi: [thuật toán sắp xếp vun đống]
@@ -2999,6 +3412,7 @@
   term:
     en: quicksort
     vi: sắp xếp nhanh
+    tr: hızlı sıralama
   forms:
     en: [quick sort]
     vi: [thuật toán sắp xếp nhanh]
@@ -3008,6 +3422,7 @@
   term:
     en: randomized algorithm
     vi: thuật toán ngẫu nhiên hóa
+    tr: rastgele algoritma
   forms:
     en: [randomized algorithms]
     vi: [các thuật toán ngẫu nhiên hóa]
@@ -3017,6 +3432,7 @@
   term:
     en: counting sort
     vi: sắp xếp đếm
+    tr: sayarak sıralama
   forms:
     en: [sorting by counting]
     vi: [thuật toán sắp xếp đếm]
@@ -3026,6 +3442,7 @@
   term:
     en: radix sort
     vi: sắp xếp theo cơ số
+    tr: taban sıralaması
   forms:
     en: [radix sorting]
     vi: [thuật toán sắp xếp theo cơ số]
@@ -3035,6 +3452,7 @@
   term:
     en: bucket sort
     vi: sắp xếp theo thùng
+    tr: kova sıralaması
   forms:
     en: [bucket sorting]
     vi: [thuật toán sắp xếp theo thùng]
@@ -3044,6 +3462,7 @@
   term:
     en: order statistic
     vi: thống kê thứ tự
+    tr: sıra istatistiği
   forms:
     en: [order statistics]
     vi: [các thống kê thứ tự]
@@ -3053,6 +3472,7 @@
   term:
     en: median of medians
     vi: trung vị của các trung vị
+    tr: medyanların medyanı
   forms:
     en: [medians of medians]
     vi: [phương pháp trung vị của các trung vị]
@@ -3063,6 +3483,7 @@
   term:
     en: recursion tree
     vi: cây đệ quy
+    tr: özyineleme ağacı
   forms:
     en: [recursion trees]
     vi: [các cây đệ quy]
@@ -3072,6 +3493,7 @@
   term:
     en: closest pair problem
     vi: bài toán cặp điểm gần nhất
+    tr: en yakın nokta çifti problemi
   forms:
     en: [closest pair of points]
     vi: [cặp điểm gần nhất]
@@ -3081,6 +3503,7 @@
   term:
     en: Akra-Bazzi theorem
     vi: định lý Akra-Bazzi
+    tr: Akra-Bazzi teoremi
   forms:
     en: [Akra-Bazzi method]
     vi: [phương pháp Akra-Bazzi]
@@ -3090,6 +3513,7 @@
   term:
     en: Karatsuba algorithm
     vi: thuật toán Karatsuba
+    tr: Karatsuba algoritması
   forms:
     en: [Karatsuba multiplication]
     vi: [phép nhân Karatsuba]
@@ -3099,6 +3523,7 @@
   term:
     en: point-value representation
     vi: biểu diễn bằng giá trị tại các điểm
+    tr: nokta-değer gösterimi
   forms:
     en: [point-value representations, point-value form]
     vi: [dạng giá trị tại các điểm]
@@ -3108,6 +3533,7 @@
   term:
     en: fast Fourier transform
     vi: biến đổi Fourier nhanh
+    tr: hızlı Fourier dönüşümü
   forms:
     en: [FFT, fast Fourier transforms]
     vi: [thuật toán FFT]
@@ -3118,24 +3544,29 @@
   term:
     en: spectrum of a graph
     vi: phổ của đồ thị
+    tr: çizgenin spektrumu
   forms:
     en: [spectrum, spectra of graphs]
     vi: [phổ]
+    tr: [spektrum]
   home: D3/10-graphs-and-matrices/01-gmx-matrices
   prerequisites: [adjacency-matrix, eigenvalue, symmetric-matrix]
 - id: cospectral-graphs
   term:
     en: cospectral graphs
     vi: đồ thị đồng phổ
+    tr: eşspektrumlu çizgeler
   forms:
     en: [cospectral, cospectral graph]
     vi: [đồng phổ]
+    tr: [eşspektrumlu]
   home: D3/10-graphs-and-matrices/01-gmx-matrices
   prerequisites: [graph-spectrum]
 - id: cauchy-binet-formula
   term:
     en: Cauchy-Binet formula
     vi: công thức Cauchy-Binet
+    tr: Cauchy-Binet formülü
   forms:
     en: [Cauchy-Binet]
     vi: [Cauchy-Binet]
@@ -3145,6 +3576,7 @@
   term:
     en: matrix-tree theorem
     vi: định lý ma trận-cây
+    tr: matris-ağaç teoremi
   forms:
     en: [matrix-tree theorems]
     vi: [định lý cây-ma trận]
@@ -3154,6 +3586,7 @@
   term:
     en: number of spanning trees
     vi: số cây khung
+    tr: kapsayan ağaç sayısı
   forms:
     en: [tree number]
     vi: [số các cây khung]
@@ -3163,6 +3596,7 @@
   term:
     en: arborescence
     vi: cây có hướng về gốc
+    tr: köklü yönlü ağaç
   forms:
     en: [arborescences]
     vi: [các cây có hướng về gốc]
@@ -3172,6 +3606,7 @@
   term:
     en: BEST theorem
     vi: định lý BEST
+    tr: BEST teoremi
   forms:
     en: [BEST]
     vi: [BEST]
@@ -3181,6 +3616,7 @@
   term:
     en: Tutte matrix
     vi: ma trận Tutte
+    tr: Tutte matrisi
   forms:
     en: [Tutte matrices]
     vi: [các ma trận Tutte]
@@ -3190,6 +3626,7 @@
   term:
     en: Schwartz-Zippel lemma
     vi: bổ đề Schwartz-Zippel
+    tr: Schwartz-Zippel lemması
   forms:
     en: [Schwartz-Zippel]
     vi: [Schwartz-Zippel]
@@ -3199,15 +3636,18 @@
   term:
     en: interlacing
     vi: tính đan xen
+    tr: iç içe geçme
   forms:
     en: [interlace, interlaces, eigenvalue interlacing]
     vi: [đan xen]
+    tr: [iç içe geçer]
   home: D3/10-graphs-and-matrices/05-gmx-eigenvalues
   prerequisites: [graph-spectrum, rayleigh-quotient]
 - id: ratio-bound
   term:
     en: ratio bound
     vi: cận tỉ số
+    tr: oran sınırı
   forms:
     en: [ratio bounds]
     vi: [các cận tỉ số]
@@ -3217,6 +3657,7 @@
   term:
     en: algebraic connectivity
     vi: độ liên thông đại số
+    tr: cebirsel bağlantılılık
   forms:
     en: [algebraic connectivities]
     vi: [liên thông đại số]
@@ -3226,6 +3667,7 @@
   term:
     en: Fiedler vector
     vi: vectơ Fiedler
+    tr: Fiedler vektörü
   forms:
     en: [Fiedler vectors]
     vi: [các vectơ Fiedler]
@@ -3236,9 +3678,11 @@
   term:
     en: strongly regular graph
     vi: đồ thị chính quy mạnh
+    tr: güçlü düzenli çizge
   forms:
     en: [strongly regular graphs, strongly regular]
     vi: [chính quy mạnh]
+    tr: [güçlü düzenli]
   home: D3/11-strongly-regular/01-srg-definition
   prerequisites: [regular-graph, adjacent-vertices]
   mathlib: SimpleGraph.IsSRGWith
@@ -3246,6 +3690,7 @@
   term:
     en: rook's graph
     vi: đồ thị quân xe
+    tr: kale çizgesi
   forms:
     en: [rook's graphs]
     vi: [các đồ thị quân xe]
@@ -3255,6 +3700,7 @@
   term:
     en: triangular graph
     vi: đồ thị tam giác
+    tr: üçgensel çizge
   forms:
     en: [triangular graphs]
     vi: [các đồ thị tam giác]
@@ -3264,6 +3710,7 @@
   term:
     en: conference graph
     vi: đồ thị hội nghị
+    tr: konferans çizgesi
   forms:
     en: [conference graphs]
     vi: [các đồ thị hội nghị]
@@ -3273,6 +3720,7 @@
   term:
     en: Paley graph
     vi: đồ thị Paley
+    tr: Paley çizgesi
   forms:
     en: [Paley graphs]
     vi: [các đồ thị Paley]
@@ -3282,6 +3730,7 @@
   term:
     en: Moore graph
     vi: đồ thị Moore
+    tr: Moore çizgesi
   forms:
     en: [Moore graphs]
     vi: [các đồ thị Moore]
@@ -3291,21 +3740,25 @@
   term:
     en: Hoffman-Singleton graph
     vi: đồ thị Hoffman-Singleton
+    tr: Hoffman-Singleton çizgesi
   home: D3/11-strongly-regular/05-srg-moore
   prerequisites: [moore-graph]
 - id: windmill-graph
   term:
     en: windmill graph
     vi: đồ thị cối xay gió
+    tr: yel değirmeni çizgesi
   forms:
     en: [windmill graphs, windmill, windmills]
     vi: [cối xay gió]
+    tr: [yel değirmeni]
   home: D3/11-strongly-regular/06-srg-friendship
   prerequisites: [complete-graph]
 - id: friendship-graph
   term:
     en: friendship graph
     vi: đồ thị tình bạn
+    tr: dostluk çizgesi
   forms:
     en: [friendship graphs]
     vi: [các đồ thị tình bạn]
@@ -3316,6 +3769,7 @@
   term:
     en: abstract data type
     vi: kiểu dữ liệu trừu tượng
+    tr: soyut veri tipi
   forms:
     en: [abstract data types, ADT]
     vi: [các kiểu dữ liệu trừu tượng]
@@ -3325,6 +3779,7 @@
   term:
     en: dictionary
     vi: từ điển
+    tr: sözlük
   forms:
     en: [dictionaries]
     vi: [cấu trúc từ điển]
@@ -3334,6 +3789,7 @@
   term:
     en: priority queue
     vi: hàng đợi ưu tiên
+    tr: öncelik kuyruğu
   forms:
     en: [priority queues]
     vi: [các hàng đợi ưu tiên]
@@ -3343,6 +3799,7 @@
   term:
     en: binomial heap
     vi: đống nhị thức
+    tr: binom yığını
   forms:
     en: [binomial heaps, binomial queue]
     vi: [các đống nhị thức]
@@ -3352,15 +3809,18 @@
   term:
     en: binary search tree
     vi: cây tìm kiếm nhị phân
+    tr: ikili arama ağacı
   forms:
     en: [binary search trees, search tree, search trees]
     vi: [các cây tìm kiếm nhị phân, cây tìm kiếm]
+    tr: [arama ağacı]
   home: D12/04-data-structures/03-dst-bst
   prerequisites: [rooted-tree, total-order, dictionary-structure]
 - id: tree-rotation
   term:
     en: tree rotation
     vi: phép quay cây
+    tr: ağaç döndürme
   forms:
     en: [tree rotations, rotation of a search tree]
     vi: [các phép quay cây]
@@ -3370,6 +3830,7 @@
   term:
     en: AVL tree
     vi: cây AVL
+    tr: AVL ağacı
   forms:
     en: [AVL trees]
     vi: [các cây AVL]
@@ -3379,6 +3840,7 @@
   term:
     en: red-black tree
     vi: cây đỏ đen
+    tr: kırmızı-siyah ağaç
   forms:
     en: [red-black trees]
     vi: [các cây đỏ đen]
@@ -3388,6 +3850,7 @@
   term:
     en: B-tree
     vi: cây B
+    tr: B-ağacı
   forms:
     en: [B-trees]
     vi: [các cây B]
@@ -3397,6 +3860,7 @@
   term:
     en: hash function
     vi: hàm băm
+    tr: özet fonksiyonu
   forms:
     en: [hash functions]
     vi: [các hàm băm]
@@ -3406,15 +3870,18 @@
   term:
     en: hash table
     vi: bảng băm
+    tr: özet tablosu
   forms:
     en: [hash tables, hashing]
     vi: [các bảng băm]
+    tr: [özetleme]
   home: D12/04-data-structures/06-dst-chaining
   prerequisites: [hash-function, dictionary-structure, array]
 - id: load-factor
   term:
     en: load factor
     vi: hệ số tải
+    tr: doluluk oranı
   forms:
     en: [load factors]
     vi: [các hệ số tải]
@@ -3424,15 +3891,18 @@
   term:
     en: universal hashing
     vi: băm phổ quát
+    tr: evrensel özetleme
   forms:
     en: [universal family, universal families, universal hash function]
     vi: [họ băm phổ quát]
+    tr: [evrensel aile]
   home: D12/04-data-structures/06-dst-chaining
   prerequisites: [hash-function, probability-space, prime-number]
 - id: open-addressing
   term:
     en: open addressing
     vi: địa chỉ mở
+    tr: açık adresleme
   forms:
     en: [open-addressing table]
     vi: [phương pháp địa chỉ mở]
@@ -3443,35 +3913,42 @@
   term:
     en: disjoint-set structure
     vi: cấu trúc các tập rời nhau
+    tr: ayrık küme yapısı
   forms:
     en: [disjoint-set structures, union-find, union-find structure]
     vi: [cấu trúc hợp và tìm]
+    tr: [birleştir-bul]
   home: D12/05-union-find/01-dsu-problem
   prerequisites: [partition, rooted-tree, amortized-cost]
 - id: union-by-rank
   term:
     en: union by rank
     vi: hợp theo hạng
+    tr: ranka göre birleştirme
   home: D12/05-union-find/02-dsu-rank
   prerequisites: [disjoint-set-structure]
 - id: path-compression
   term:
     en: path compression
     vi: nén đường đi
+    tr: yol sıkıştırma
   home: D12/05-union-find/03-dsu-log-star
   prerequisites: [disjoint-set-structure, union-by-rank]
 - id: iterated-logarithm
   term:
     en: iterated logarithm
     vi: lôgarit lặp
+    tr: yinelenen logaritma
   forms:
     en: [iterated logarithms, log star]
+    tr: [log yıldız]
   home: D12/05-union-find/03-dsu-log-star
   prerequisites: [logarithm, function-iterate]
 - id: ackermann-function
   term:
     en: Ackermann's function
     vi: hàm Ackermann
+    tr: Ackermann fonksiyonu
   forms:
     en: [Ackermann function]
   home: D12/05-union-find/04-dsu-ackermann
@@ -3480,6 +3957,7 @@
   term:
     en: inverse Ackermann function
     vi: hàm Ackermann ngược
+    tr: ters Ackermann fonksiyonu
   home: D12/05-union-find/04-dsu-ackermann
   prerequisites: [ackermann-function]
 # Chapter 6 Graph algorithms: strong components, topological order and shortest paths
@@ -3487,15 +3965,18 @@
   term:
     en: classification of arcs
     vi: phân loại cung
+    tr: yayların sınıflandırması
   forms:
     en: [tree arc, back arc, forward arc, cross arc]
     vi: [cung cây, cung ngược, cung xuôi, cung chéo]
+    tr: [ağaç yayı, geri yay, ileri yay, çapraz yay]
   home: D12/06-graph-algorithms/02-gra-dfs
   prerequisites: [depth-first-search, directed-graph]
 - id: topological-sort
   term:
     en: topological sort
     vi: thuật toán sắp xếp tô pô
+    tr: topolojik sıralama
   forms:
     en: [topological sorting algorithm]
   home: D12/06-graph-algorithms/03-gra-topological
@@ -3504,6 +3985,7 @@
   term:
     en: Kosaraju-Sharir algorithm
     vi: thuật toán Kosaraju-Sharir
+    tr: Kosaraju-Sharir algoritması
   forms:
     en: [algorithm of Kosaraju and Sharir]
   home: D12/06-graph-algorithms/04-gra-strong
@@ -3512,15 +3994,18 @@
   term:
     en: shortest-path weight
     vi: trọng số đường đi ngắn nhất
+    tr: en kısa yol ağırlığı
   forms:
     en: [shortest-path weights, shortest path, shortest paths]
     vi: [đường đi ngắn nhất]
+    tr: [en kısa yol]
   home: D12/06-graph-algorithms/05-gra-bellman-ford
   prerequisites: [directed-graph, walk]
 - id: negative-cycle
   term:
     en: negative cycle
     vi: chu trình âm
+    tr: negatif döngü
   forms:
     en: [negative cycles, cycle of negative weight]
     vi: [các chu trình âm]
@@ -3530,6 +4015,7 @@
   term:
     en: relaxation
     vi: phép nới lỏng
+    tr: gevşetme
   forms:
     en: [relax, relaxes, relaxed]
     vi: [nới lỏng]
@@ -3539,6 +4025,7 @@
   term:
     en: Bellman-Ford algorithm
     vi: thuật toán Bellman-Ford
+    tr: Bellman-Ford algoritması
   forms:
     en: [algorithm of Bellman and Ford]
   home: D12/06-graph-algorithms/05-gra-bellman-ford
@@ -3547,30 +4034,36 @@
   term:
     en: Floyd-Warshall algorithm
     vi: thuật toán Floyd-Warshall
+    tr: Floyd-Warshall algoritması
   home: D12/06-graph-algorithms/06-gra-all-pairs
   prerequisites: [shortest-path-weight, negative-cycle]
 - id: graph-transitive-closure
   term:
     en: transitive closure of a graph
     vi: bao đóng bắc cầu của đồ thị
+    tr: çizgenin geçişli kapanışı
   forms:
     en: [transitive closure]
     vi: [bao đóng bắc cầu]
+    tr: [geçişli kapanış]
   home: D12/06-graph-algorithms/06-gra-all-pairs
   prerequisites: [directed-graph, walk]
 - id: johnson-reweighting
   term:
     en: Johnson's reweighting
     vi: phép đổi trọng số của Johnson
+    tr: "Johnson'ın yeniden ağırlıklandırması"
   forms:
     en: [Johnson's algorithm, reweighting]
     vi: [thuật toán Johnson]
+    tr: [yeniden ağırlıklandırma, Johnson algoritması]
   home: D12/06-graph-algorithms/06-gra-all-pairs
   prerequisites: [bellman-ford-algorithm]
 - id: difference-constraints
   term:
     en: system of difference constraints
     vi: hệ ràng buộc hiệu
+    tr: fark kısıtları sistemi
   forms:
     en: [systems of difference constraints, difference constraints, difference constraint]
     vi: [ràng buộc hiệu]
@@ -3581,15 +4074,18 @@
   term:
     en: greedy algorithm
     vi: thuật toán tham lam
+    tr: açgözlü algoritma
   forms:
     en: [greedy algorithms, greedy rule, greedy]
     vi: [các thuật toán tham lam, quy tắc tham lam]
+    tr: [açgözlü]
   home: D12/07-greedy/01-grd-greedy
   prerequisites: []
 - id: interval-scheduling
   term:
     en: interval scheduling
     vi: bài toán lập lịch khoảng
+    tr: aralık çizelgeleme
   forms:
     en: [interval scheduling problem]
     vi: [lập lịch khoảng]
@@ -3599,6 +4095,7 @@
   term:
     en: exchange argument
     vi: lập luận trao đổi
+    tr: değiştirme argümanı
   forms:
     en: [exchange arguments]
     vi: [các lập luận trao đổi]
@@ -3608,6 +4105,7 @@
   term:
     en: prefix code
     vi: mã tiền tố
+    tr: önek kodu
   forms:
     en: [prefix codes, prefix-free code]
     vi: [các mã tiền tố]
@@ -3617,6 +4115,7 @@
   term:
     en: Kraft inequality
     vi: bất đẳng thức Kraft
+    tr: Kraft eşitsizliği
   forms:
     en: [inequality of Kraft]
   home: D12/07-greedy/03-grd-huffman
@@ -3625,15 +4124,18 @@
   term:
     en: Huffman code
     vi: mã Huffman
+    tr: Huffman kodu
   forms:
     en: [Huffman codes, Huffman coding, Huffman's algorithm]
     vi: [các mã Huffman, thuật toán Huffman]
+    tr: [Huffman algoritması]
   home: D12/07-greedy/03-grd-huffman
   prerequisites: [prefix-code, greedy-algorithm, priority-queue]
 - id: matroid
   term:
     en: matroid
     vi: matroid
+    tr: matroid
   forms:
     en: [matroids, independence system]
     vi: [các matroid]
@@ -3643,6 +4145,7 @@
   term:
     en: graphic matroid
     vi: matroid đồ thị
+    tr: çizgesel matroid
   forms:
     en: [graphic matroids, cycle matroid]
     vi: [các matroid đồ thị]
@@ -3652,9 +4155,11 @@
   term:
     en: base of a matroid
     vi: cơ sở của matroid
+    tr: matroidin tabanı
   forms:
     en: [bases of a matroid, matroid base, rank of a matroid]
     vi: [cơ sở matroid]
+    tr: [matroidin rankı]
   home: D12/07-greedy/05-grd-matroids
   prerequisites: [matroid]
 # Chapter 8 Dynamic programming
@@ -3662,6 +4167,7 @@
   term:
     en: dynamic programming
     vi: quy hoạch động
+    tr: dinamik programlama
   forms:
     en: [dynamic program, dynamic programs]
     vi: [thuật toán quy hoạch động]
@@ -3671,6 +4177,7 @@
   term:
     en: memoization
     vi: ghi nhớ kết quả
+    tr: not alma
   forms:
     en: [memoize, memoized]
     vi: [kỹ thuật ghi nhớ]
@@ -3680,6 +4187,7 @@
   term:
     en: subproblem graph
     vi: đồ thị bài toán con
+    tr: alt problem çizgesi
   forms:
     en: [subproblem graphs, graph of subproblems]
     vi: [các đồ thị bài toán con]
@@ -3689,6 +4197,7 @@
   term:
     en: optimal substructure
     vi: cấu trúc con tối ưu
+    tr: optimal alt yapı
   forms:
     en: [principle of optimality]
     vi: [nguyên lý tối ưu]
@@ -3698,6 +4207,7 @@
   term:
     en: longest common subsequence
     vi: dãy con chung dài nhất
+    tr: en uzun ortak alt dizi
   forms:
     en: [longest common subsequences, LCS]
     vi: [các dãy con chung dài nhất]
@@ -3707,15 +4217,18 @@
   term:
     en: sequence alignment
     vi: gióng hàng chuỗi
+    tr: dizi hizalama
   forms:
     en: [sequence alignments, alignment, alignments]
     vi: [các gióng hàng chuỗi]
+    tr: [hizalama]
   home: D12/08-dynamic-programming/03-dyp-sequences
   prerequisites: [word]
 - id: knapsack-problem
   term:
     en: knapsack problem
     vi: bài toán cái túi
+    tr: sırt çantası problemi
   forms:
     en: [0-1 knapsack, knapsack]
     vi: [bài toán xếp ba lô]
@@ -3725,6 +4238,7 @@
   term:
     en: subset sum problem
     vi: bài toán tổng tập con
+    tr: alt küme toplamı problemi
   forms:
     en: [subset sum]
     vi: [tổng tập con]
@@ -3734,15 +4248,18 @@
   term:
     en: pseudo-polynomial time
     vi: thời gian giả đa thức
+    tr: sözde polinom zaman
   forms:
     en: [pseudo-polynomial, pseudo-polynomial algorithm]
     vi: [giả đa thức]
+    tr: [sözde polinom]
   home: D12/08-dynamic-programming/04-dyp-knapsack
   prerequisites: [running-time, knapsack-problem]
 - id: matrix-chain-order
   term:
     en: matrix chain order
     vi: thứ tự nhân dãy ma trận
+    tr: matris zinciri sırası
   forms:
     en: [matrix chain multiplication, matrix chain]
     vi: [bài toán nhân dãy ma trận]
@@ -3752,6 +4269,7 @@
   term:
     en: optimal binary search tree
     vi: cây tìm kiếm nhị phân tối ưu
+    tr: optimal ikili arama ağacı
   forms:
     en: [optimal binary search trees, optimum binary search tree]
     vi: [các cây tìm kiếm nhị phân tối ưu]
@@ -3761,6 +4279,7 @@
   term:
     en: travelling salesman problem
     vi: bài toán người du lịch
+    tr: gezgin satıcı problemi
   forms:
     en: [traveling salesman problem, TSP, travelling salesman]
     vi: [bài toán người bán hàng]
@@ -3771,6 +4290,7 @@
   term:
     en: flow network
     vi: mạng luồng
+    tr: akış ağı
   forms:
     en: [flow networks, network with capacities]
     vi: [các mạng luồng]
@@ -3780,6 +4300,7 @@
   term:
     en: flow
     vi: luồng
+    tr: akış
   forms:
     en: [flows, network flow, network flows]
     vi: [luồng trên mạng]
@@ -3789,6 +4310,7 @@
   term:
     en: value of a flow
     vi: giá trị của luồng
+    tr: akışın değeri
   forms:
     en: [value of the flow, flow value]
     vi: [giá trị luồng]
@@ -3798,6 +4320,7 @@
   term:
     en: s-t cut
     vi: lát cắt s-t
+    tr: s-t kesimi
   forms:
     en: [s-t cuts, capacity of a cut]
     vi: [các lát cắt s-t]
@@ -3807,6 +4330,7 @@
   term:
     en: residual network
     vi: mạng thặng dư
+    tr: artık ağ
   forms:
     en: [residual networks, residual capacity, augmenting path of a flow]
     vi: [các mạng thặng dư]
@@ -3816,6 +4340,7 @@
   term:
     en: Ford-Fulkerson method
     vi: phương pháp Ford-Fulkerson
+    tr: Ford-Fulkerson yöntemi
   forms:
     en: [Ford-Fulkerson algorithm]
     vi: [thuật toán Ford-Fulkerson]
@@ -3825,6 +4350,7 @@
   term:
     en: max-flow min-cut theorem
     vi: định lý luồng cực đại lát cắt cực tiểu
+    tr: en büyük akış en küçük kesim teoremi
   forms:
     en: [max-flow min-cut]
     vi: [định lý luồng cực đại, lát cắt cực tiểu]
@@ -3834,6 +4360,7 @@
   term:
     en: integrality theorem
     vi: định lý tính nguyên
+    tr: tam değerlilik teoremi
   forms:
     en: [integrality theorem for flows]
     vi: [định lý tính nguyên của luồng]
@@ -3843,6 +4370,7 @@
   term:
     en: Edmonds-Karp algorithm
     vi: thuật toán Edmonds-Karp
+    tr: Edmonds-Karp algoritması
   forms:
     en: [Edmonds-Karp]
     vi: [Edmonds-Karp]
@@ -3852,9 +4380,11 @@
   term:
     en: circulation with demands
     vi: lưu thông có nhu cầu
+    tr: talepli dolaşım
   forms:
     en: [circulations with demands, circulation]
     vi: [lưu thông]
+    tr: [dolaşım]
   home: D12/09-network-flows/07-flw-applications
   prerequisites: [network-flow]
 # Chapter 10 String algorithms
@@ -3862,15 +4392,18 @@
   term:
     en: string matching
     vi: so khớp xâu
+    tr: dizgi eşleme
   forms:
     en: [pattern matching, string-matching problem]
     vi: [bài toán so khớp xâu, so khớp mẫu]
+    tr: [örüntü eşleme]
   home: D12/10-strings/01-str-naive
   prerequisites: [letter-string, running-time]
 - id: string-fingerprint
   term:
     en: fingerprint
     vi: dấu vân tay
+    tr: parmak izi
   forms:
     en: [fingerprints, rolling fingerprint]
     vi: [dấu vân tay của xâu]
@@ -3880,6 +4413,7 @@
   term:
     en: Rabin-Karp algorithm
     vi: thuật toán Rabin-Karp
+    tr: Rabin-Karp algoritması
   forms:
     en: [algorithm of Karp and Rabin, Karp-Rabin algorithm]
     vi: [thuật toán Karp-Rabin]
@@ -3889,6 +4423,7 @@
   term:
     en: border
     vi: biên
+    tr: kenarlık
   forms:
     en: [borders, border of a word]
     vi: [biên của từ, các biên]
@@ -3898,6 +4433,7 @@
   term:
     en: prefix function
     vi: hàm tiền tố
+    tr: önek fonksiyonu
   forms:
     en: [failure function, failure links]
     vi: [hàm thất bại]
@@ -3907,6 +4443,7 @@
   term:
     en: Knuth-Morris-Pratt algorithm
     vi: thuật toán Knuth-Morris-Pratt
+    tr: Knuth-Morris-Pratt algoritması
   forms:
     en: [KMP, KMP algorithm]
     vi: [thuật toán KMP]
@@ -3916,15 +4453,18 @@
   term:
     en: period of a word
     vi: chu kỳ của từ
+    tr: kelimenin periyodu
   forms:
     en: [period, periods, periods of a word]
     vi: [chu kỳ]
+    tr: [periyot]
   home: D12/10-strings/05-str-periods
   prerequisites: [word, string-border]
 - id: fine-wilf-theorem
   term:
     en: theorem of Fine and Wilf
     vi: định lý Fine-Wilf
+    tr: Fine ve Wilf teoremi
   forms:
     en: [Fine-Wilf theorem, periodicity lemma]
     vi: [bổ đề tuần hoàn]
@@ -3934,6 +4474,7 @@
   term:
     en: suffix array
     vi: mảng hậu tố
+    tr: sonek dizisi
   forms:
     en: [suffix arrays]
     vi: [các mảng hậu tố]
@@ -3943,6 +4484,7 @@
   term:
     en: lcp array
     vi: mảng tiền tố chung dài nhất
+    tr: lcp dizisi
   forms:
     en: [LCP array, longest common prefix array]
     vi: [mảng LCP]
@@ -3952,6 +4494,7 @@
   term:
     en: suffix tree
     vi: cây hậu tố
+    tr: sonek ağacı
   forms:
     en: [suffix trees]
     vi: [các cây hậu tố]
@@ -3962,6 +4505,7 @@
   term:
     en: decision problem
     vi: bài toán quyết định
+    tr: karar problemi
   forms:
     en: [decision problems]
     vi: [các bài toán quyết định]
@@ -3971,6 +4515,7 @@
   term:
     en: encoding
     vi: mã hóa
+    tr: kodlama
   forms:
     en: [encodings]
     vi: [các cách mã hóa]
@@ -3980,6 +4525,7 @@
   term:
     en: Turing machine
     vi: máy Turing
+    tr: Turing makinesi
   forms:
     en: [Turing machines]
     vi: [các máy Turing]
@@ -3989,6 +4535,7 @@
   term:
     en: polynomial time
     vi: thời gian đa thức
+    tr: polinom zaman
   forms:
     en: [polynomial-time]
     vi: [trong thời gian đa thức]
@@ -3998,6 +4545,7 @@
   term:
     en: class P
     vi: lớp P
+    tr: P sınıfı
   forms:
     en: [complexity class P]
     vi: [lớp độ phức tạp P]
@@ -4007,6 +4555,7 @@
   term:
     en: verifier
     vi: bộ kiểm chứng
+    tr: doğrulayıcı
   forms:
     en: [verifiers]
     vi: [các bộ kiểm chứng]
@@ -4016,6 +4565,7 @@
   term:
     en: class NP
     vi: lớp NP
+    tr: NP sınıfı
   forms:
     en: [complexity class NP]
     vi: [lớp độ phức tạp NP]
@@ -4025,6 +4575,7 @@
   term:
     en: polynomial-time reduction
     vi: phép quy dẫn thời gian đa thức
+    tr: polinom zamanlı indirgeme
   forms:
     en: [polynomial-time reductions]
     vi: [các phép quy dẫn thời gian đa thức]
@@ -4034,24 +4585,29 @@
   term:
     en: NP-hard
     vi: NP-khó
+    tr: NP-zor
   forms:
     en: [NP-hardness]
     vi: [tính NP-khó]
+    tr: [NP-zorluk]
   home: D12/11-np-reductions/05-npc-complete
   prerequisites: [polynomial-time-reduction, complexity-class-np]
 - id: np-complete
   term:
     en: NP-complete
     vi: NP-đầy đủ
+    tr: NP-tam
   forms:
     en: [NP-completeness]
     vi: [tính NP-đầy đủ]
+    tr: [NP-tamlık]
   home: D12/11-np-reductions/05-npc-complete
   prerequisites: [np-hard]
 - id: complexity-class-conp
   term:
     en: class coNP
     vi: lớp coNP
+    tr: coNP sınıfı
   forms:
     en: [complexity class coNP]
     vi: [lớp độ phức tạp coNP]
@@ -4061,6 +4617,7 @@
   term:
     en: P versus NP problem
     vi: bài toán P và NP
+    tr: P-NP problemi
   forms:
     en: [P versus NP question]
     vi: [câu hỏi P và NP]
@@ -4071,12 +4628,14 @@
   term:
     en: CNF-SAT
     vi: bài toán CNF-SAT
+    tr: CNF-SAT
   home: D12/12-cook-levin/01-ckl-sat
   prerequisites: [decision-problem, complexity-class-np]
 - id: computation-tableau
   term:
     en: tableau
     vi: bảng cấu hình
+    tr: tablo
   forms:
     en: [tableaux]
     vi: [các bảng cấu hình]
@@ -4086,6 +4645,7 @@
   term:
     en: window
     vi: cửa sổ
+    tr: pencere
   forms:
     en: [windows]
     vi: [các cửa sổ]
@@ -4095,18 +4655,21 @@
   term:
     en: Cook-Levin theorem
     vi: định lý Cook-Levin
+    tr: Cook-Levin teoremi
   home: D12/12-cook-levin/02-ckl-cook-levin
   prerequisites: [cnf-sat, computation-tableau, np-complete]
 - id: three-sat
   term:
     en: 3-SAT
     vi: bài toán 3-SAT
+    tr: 3-SAT
   home: D12/12-cook-levin/03-ckl-three-sat
   prerequisites: [cnf-sat]
 - id: gadget
   term:
     en: gadget
     vi: khối ghép
+    tr: düzenek
   forms:
     en: [gadgets]
     vi: [các khối ghép]
@@ -4116,54 +4679,65 @@
   term:
     en: colouring problem
     vi: bài toán tô màu
+    tr: boyama problemi
   home: D12/12-cook-levin/05-ckl-colouring
   prerequisites: [coloring, decision-problem]
 - id: partition-problem
   term:
     en: partition problem
     vi: bài toán phân hoạch
+    tr: parçalama problemi
   home: D12/12-cook-levin/07-ckl-subset-sum
   prerequisites: [subset-sum-problem]
 - id: plane-dual-graph
   term:
     en: dual graph
     vi: đồ thị đối ngẫu
+    tr: dual çizge
   forms:
     en: [dual, duals, dual graphs]
     vi: [đối ngẫu]
+    tr: [dual]
   home: D3/12-kuratowski/01-kur-plane-graphs
   prerequisites: [plane-graph, face-of-plane-graph, multigraph]
 - id: plane-triangulation
   term:
     en: plane triangulation
     vi: tam giác phân phẳng
+    tr: düzlem üçgenlemesi
   forms:
     en: [plane triangulations, triangulation, triangulations]
     vi: [các tam giác phân phẳng, tam giác phân]
+    tr: [üçgenleme]
   home: D3/12-kuratowski/01-kur-plane-graphs
   prerequisites: [plane-graph, face-of-plane-graph]
 - id: maximal-planar-graph
   term:
     en: maximal planar graph
     vi: đồ thị phẳng cực đại
+    tr: maksimal düzlemsel çizge
   forms:
     en: [maximal planar graphs, maximal planar]
     vi: [các đồ thị phẳng cực đại]
+    tr: [maksimal düzlemsel]
   home: D3/12-kuratowski/01-kur-plane-graphs
   prerequisites: [planar-graph]
 - id: graph-subdivision
   term:
     en: subdivision
     vi: phép chia nhỏ
+    tr: altbölüntü
   forms:
     en: [subdivisions, branch vertex, branch vertices]
     vi: [đồ thị chia nhỏ, đỉnh nhánh]
+    tr: [dal köşesi]
   home: D3/12-kuratowski/02-kur-minors
   prerequisites: [graph-path, simple-graph]
 - id: topological-minor
   term:
     en: topological minor
     vi: minor tô pô
+    tr: topolojik minör
   forms:
     en: [topological minors]
     vi: [các minor tô pô]
@@ -4173,24 +4747,29 @@
   term:
     en: minor
     vi: minor của đồ thị
+    tr: minör
   forms:
     en: [minors, branch set, branch sets]
     vi: [các minor, tập nhánh]
+    tr: [dal kümesi]
   home: D3/12-kuratowski/02-kur-minors
   prerequisites: [edge-contraction, subgraph]
 - id: minor-closed-family
   term:
     en: minor-closed
     vi: đóng với minor
+    tr: minör-kapalı
   forms:
     en: [minor-closed family, minor-closed families, minor-closed class]
     vi: [họ đóng với minor]
+    tr: [minör-kapalı aile]
   home: D3/12-kuratowski/02-kur-minors
   prerequisites: [graph-minor]
 - id: convex-drawing
   term:
     en: convex drawing
     vi: cách vẽ lồi
+    tr: dışbükey çizim
   forms:
     en: [convex drawings]
     vi: [các cách vẽ lồi]
@@ -4200,6 +4779,7 @@
   term:
     en: planarity test
     vi: kiểm tra tính phẳng
+    tr: düzlemsellik testi
   forms:
     en: [planarity tests, planarity testing]
     vi: [thuật toán kiểm tra tính phẳng]
@@ -4209,33 +4789,40 @@
   term:
     en: fragment
     vi: mảnh
+    tr: parçacık
   forms:
     en: [fragments, attachment, attachments]
     vi: [các mảnh, điểm gắn]
+    tr: [bağlanma noktası]
   home: D3/12-kuratowski/05-kur-planarity-test
   prerequisites: [subgraph, connected-graph]
 - id: discharging-method
   term:
     en: discharging
     vi: phương pháp phóng điện
+    tr: yük boşaltma
   forms:
     en: [discharging method]
     vi: [phóng điện]
+    tr: [yük boşaltma yöntemi]
   home: D3/12-kuratowski/06-kur-four-color
   prerequisites: [plane-triangulation]
 - id: reducible-configuration
   term:
     en: reducible configuration
     vi: cấu hình khả quy
+    tr: indirgenebilir konfigürasyon
   forms:
     en: [reducible configurations, configuration, configurations]
     vi: [các cấu hình khả quy, cấu hình]
+    tr: [konfigürasyon]
   home: D3/12-kuratowski/06-kur-four-color
   prerequisites: [plane-triangulation, coloring]
 - id: unavoidable-set
   term:
     en: unavoidable set
     vi: tập không tránh được
+    tr: kaçınılmaz küme
   forms:
     en: [unavoidable sets]
     vi: [các tập không tránh được]
@@ -4245,15 +4832,18 @@
   term:
     en: rotation system
     vi: hệ quay
+    tr: döndürme sistemi
   forms:
     en: [rotation systems, face walk, face walks]
     vi: [các hệ quay, đường đi mặt]
+    tr: [yüz yürüyüşü]
   home: D3/12-kuratowski/07-kur-heawood
   prerequisites: [simple-graph]
 - id: graph-genus
   term:
     en: genus
     vi: giống
+    tr: cins
   forms:
     en: [genera, genus of a graph]
     vi: [giống của đồ thị]
@@ -4263,6 +4853,7 @@
   term:
     en: Heawood number
     vi: số Heawood
+    tr: Heawood sayısı
   forms:
     en: [Heawood numbers]
     vi: [các số Heawood]

@@ -8,6 +8,7 @@
   term:
     en: complete residue system
     vi: hệ thặng dư đầy đủ
+    tr: tam kalan sistemi
   forms:
     en: [complete residue systems]
   home: T1/01-integers-mod-n/01-zn-residues
@@ -16,6 +17,7 @@
   term:
     en: zero divisor modulo n
     vi: ước của không modulo n
+    tr: sıfır bölen
   forms:
     en: [zero divisor, zero divisors]
     vi: [ước của không]
@@ -25,9 +27,11 @@
   term:
     en: unit modulo n
     vi: phần tử khả nghịch modulo n
+    tr: birimsel eleman
   forms:
     en: [units modulo n, unit, units]
     vi: [phần tử khả nghịch]
+    tr: [birimsel]
   home: T1/01-integers-mod-n/02-zn-units
   prerequisites: [residue-class, modular-inverse]
   mathlib: ZMod.unitOfCoprime
@@ -35,6 +39,7 @@
   term:
     en: reduced residue system
     vi: hệ thặng dư thu gọn
+    tr: indirgenmiş kalan sistemi
   forms:
     en: [reduced residue systems]
   home: T1/01-integers-mod-n/02-zn-units
@@ -43,6 +48,7 @@
   term:
     en: linear congruence
     vi: phương trình đồng dư bậc nhất
+    tr: doğrusal denklik
   forms:
     en: [linear congruences]
   home: T1/01-integers-mod-n/03-zn-linear
@@ -51,6 +57,7 @@
   term:
     en: polynomial congruence
     vi: phương trình đồng dư đa thức
+    tr: polinom denkliği
   forms:
     en: [polynomial congruences]
   home: T1/01-integers-mod-n/05-zn-lagrange
@@ -59,6 +66,7 @@
   term:
     en: "Lagrange's theorem on polynomial congruences"
     vi: định lý Lagrange về phương trình đồng dư đa thức
+    tr: polinom denklikleri için Lagrange teoremi
   home: T1/01-integers-mod-n/05-zn-lagrange
   prerequisites: [polynomial-congruence, prime, euclid-lemma, polynomial-long-division]
   mathlib: Polynomial.card_roots'
@@ -66,6 +74,7 @@
   term:
     en: "Wilson's theorem"
     vi: định lý Wilson
+    tr: Wilson teoremi
   home: T1/01-integers-mod-n/05-zn-lagrange
   prerequisites: [unit-mod-n, lagrange-root-bound, factorial]
   mathlib: ZMod.wilsons_lemma
@@ -73,8 +82,10 @@
   term:
     en: Hensel lifting
     vi: nâng nghiệm Hensel
+    tr: Hensel yükseltmesi
   forms:
     en: ["Hensel's lemma"]
+    tr: [Hensel lemması]
   home: T1/01-integers-mod-n/06-zn-hensel
   prerequisites: [polynomial-congruence, unit-mod-n, chinese-remainder-theorem]
   mathlib: Polynomial.hensels_lemma
@@ -82,14 +93,17 @@
   term:
     en: modular exponentiation
     vi: lũy thừa môđun
+    tr: modüler üs alma
   forms:
     en: [repeated squaring]
+    tr: [ardışık kare alma]
   home: T1/01-integers-mod-n/07-zn-computing
   prerequisites: [congruence, base-representation]
 - id: multiplicative-order
   term:
     en: multiplicative order
     vi: cấp nhân
+    tr: çarpımsal mertebe
   forms:
     en: [order modulo n, orders modulo n]
     vi: [cấp modulo n]
@@ -100,6 +114,7 @@
   term:
     en: primitive root
     vi: căn nguyên thủy
+    tr: ilkel kök
   forms:
     en: [primitive roots, primitive root modulo n]
     vi: [căn nguyên thủy modulo n]
@@ -110,43 +125,53 @@
   term:
     en: index
     vi: chỉ số
+    tr: indeks
   forms:
     en: [indices, discrete logarithm, discrete logarithms]
     vi: [lôgarit rời rạc]
+    tr: [ayrık logaritma]
   home: T1/02-primitive-roots/05-ord-indices
   prerequisites: [primitive-root]
 - id: power-residue
   term:
     en: k-th power residue
     vi: thặng dư lũy thừa bậc k
+    tr: k. kuvvet kalanı
   forms:
     en: [power residue, power residues, k-th power residues]
     vi: [thặng dư lũy thừa]
+    tr: [kuvvet kalanı]
   home: T1/02-primitive-roots/05-ord-indices
   prerequisites: [primitive-root, discrete-logarithm]
 - id: baby-step-giant-step
   term:
     en: baby-step giant-step method
     vi: phương pháp bước nhỏ bước lớn
+    tr: bebek adım-dev adım yöntemi
   forms:
     en: [baby-step giant-step]
+    tr: [bebek adım-dev adım]
   home: T1/02-primitive-roots/05-ord-indices
   prerequisites: [discrete-logarithm, modular-exponentiation]
 - id: diffie-hellman
   term:
     en: Diffie-Hellman key exchange
     vi: trao đổi khóa Diffie-Hellman
+    tr: Diffie-Hellman anahtar değişimi
   forms:
     en: [Diffie-Hellman]
+    tr: [Diffie-Hellman]
   home: T1/02-primitive-roots/05-ord-indices
   prerequisites: [primitive-root, discrete-logarithm, modular-exponentiation]
 - id: carmichael-function
   term:
     en: Carmichael function
     vi: hàm Carmichael
+    tr: Carmichael fonksiyonu
   forms:
     en: ["Carmichael's function", universal exponent]
     vi: [số mũ phổ dụng]
+    tr: [evrensel üs]
   home: T1/02-primitive-roots/06-ord-carmichael
   prerequisites: [multiplicative-order, least-common-multiple, chinese-remainder-theorem]
   mathlib: Monoid.exponent
@@ -154,6 +179,7 @@
   term:
     en: decimal period
     vi: chu kỳ thập phân
+    tr: ondalık periyot
   forms:
     en: [decimal periods]
   home: T1/02-primitive-roots/07-ord-decimals
@@ -162,17 +188,21 @@
   term:
     en: "Artin's conjecture"
     vi: giả thuyết Artin
+    tr: Artin sanısı
   forms:
     en: ["Artin's conjecture on primitive roots"]
+    tr: [ilkel kökler üzerine Artin sanısı]
   home: T1/02-primitive-roots/07-ord-decimals
   prerequisites: [primitive-root, prime]
 - id: quadratic-residue
   term:
     en: quadratic residue
     vi: thặng dư bậc hai
+    tr: karesel kalan
   forms:
     en: [quadratic residues, residue modulo p, residues modulo p]
     vi: [số chính phương modulo p]
+    tr: [mod p kalan]
   home: T1/03-quadratic-residues/01-qres-squares
   prerequisites: [congruence, prime, unit-mod-n]
   mathlib: IsSquare
@@ -180,14 +210,17 @@
   term:
     en: quadratic nonresidue
     vi: phi thặng dư bậc hai
+    tr: karesel kalan olmayan
   forms:
     en: [quadratic nonresidues, nonresidue, nonresidues]
+    tr: [kalan olmayan]
   home: T1/03-quadratic-residues/01-qres-squares
   prerequisites: [quadratic-residue]
 - id: legendre-symbol
   term:
     en: Legendre symbol
     vi: ký hiệu Legendre
+    tr: Legendre sembolü
   forms:
     en: [Legendre symbols]
   home: T1/03-quadratic-residues/02-qres-euler
@@ -197,6 +230,7 @@
   term:
     en: "Euler's criterion"
     vi: tiêu chuẩn Euler
+    tr: Euler ölçütü
   home: T1/03-quadratic-residues/02-qres-euler
   prerequisites: [legendre-symbol, fermat-little-theorem, lagrange-root-bound]
   mathlib: ZMod.euler_criterion
@@ -204,6 +238,7 @@
   term:
     en: "Gauss's lemma"
     vi: bổ đề Gauss
+    tr: Gauss lemması
   forms:
     en: ["Gauss's lemma on quadratic residues"]
   home: T1/03-quadratic-residues/03-qres-minus-one-two
@@ -213,16 +248,20 @@
   term:
     en: Tonelli-Shanks algorithm
     vi: thuật toán Tonelli-Shanks
+    tr: Tonelli-Shanks algoritması
   forms:
     en: [Tonelli-Shanks method, the method of Tonelli and Shanks]
+    tr: [Tonelli-Shanks yöntemi]
   home: T1/03-quadratic-residues/04-qres-roots
   prerequisites: [quadratic-residue, multiplicative-order, modular-exponentiation]
 - id: quadratic-reciprocity
   term:
     en: law of quadratic reciprocity
     vi: luật thuận nghịch bậc hai
+    tr: karesel karşılıklılık yasası
   forms:
     en: [quadratic reciprocity, reciprocity law, the law of reciprocity]
+    tr: [karesel karşılıklılık, karşılıklılık yasası]
   home: T1/04-reciprocity/01-rcp-statement
   prerequisites: [legendre-symbol, euler-criterion]
   mathlib: legendreSym.quadratic_reciprocity
@@ -230,6 +269,7 @@
   term:
     en: "Eisenstein's lemma"
     vi: bổ đề Eisenstein
+    tr: Eisenstein lemması
   home: T1/04-reciprocity/02-rcp-eisenstein
   prerequisites: [gauss-lemma-residues]
   mathlib: ZMod.eisenstein_lemma
@@ -237,8 +277,10 @@
   term:
     en: Gauss sum
     vi: tổng Gauss
+    tr: Gauss toplamı
   forms:
     en: [Gauss sums, quadratic Gauss sum, quadratic Gauss sums]
+    tr: [karesel Gauss toplamı]
   home: T1/04-reciprocity/04-rcp-gauss-sums
   prerequisites: [legendre-symbol]
   mathlib: gaussSum
@@ -246,6 +288,7 @@
   term:
     en: Jacobi symbol
     vi: ký hiệu Jacobi
+    tr: Jacobi sembolü
   forms:
     en: [Jacobi symbols]
   home: T1/04-reciprocity/06-rcp-jacobi
@@ -257,6 +300,7 @@
   term:
     en: arithmetic function
     vi: hàm số học
+    tr: aritmetik fonksiyon
   forms:
     en: [arithmetic functions]
   home: T1/05-arithmetic-functions/01-arf-functions
@@ -266,8 +310,10 @@
   term:
     en: divisor function
     vi: hàm số ước
+    tr: bölen fonksiyonu
   forms:
     en: [number of divisors]
+    tr: [bölen sayısı]
   home: T1/05-arithmetic-functions/01-arf-functions
   prerequisites: [arithmetic-function, divides]
   mathlib: ArithmeticFunction.sigma
@@ -275,8 +321,10 @@
   term:
     en: sum-of-divisors function
     vi: hàm tổng các ước
+    tr: bölenler toplamı fonksiyonu
   forms:
     en: [sum of divisors, sum of the divisors]
+    tr: [bölenlerin toplamı]
   home: T1/05-arithmetic-functions/01-arf-functions
   prerequisites: [arithmetic-function, divides]
   mathlib: ArithmeticFunction.sigma
@@ -284,6 +332,7 @@
   term:
     en: Möbius function
     vi: hàm Möbius
+    tr: Möbius fonksiyonu
   home: T1/05-arithmetic-functions/01-arf-functions
   prerequisites: [arithmetic-function, prime-factorization]
   mathlib: ArithmeticFunction.moebius
@@ -291,6 +340,7 @@
   term:
     en: Liouville function
     vi: hàm Liouville
+    tr: Liouville fonksiyonu
   forms:
     en: ["Liouville's function"]
   home: T1/05-arithmetic-functions/01-arf-functions
@@ -299,6 +349,7 @@
   term:
     en: von Mangoldt function
     vi: hàm von Mangoldt
+    tr: von Mangoldt fonksiyonu
   forms:
     en: ["von Mangoldt's function"]
   home: T1/05-arithmetic-functions/01-arf-functions
@@ -308,6 +359,7 @@
   term:
     en: multiplicative function
     vi: hàm nhân tính
+    tr: çarpımsal fonksiyon
   forms:
     en: [multiplicative functions]
   home: T1/05-arithmetic-functions/02-arf-multiplicative
@@ -317,6 +369,7 @@
   term:
     en: completely multiplicative function
     vi: hàm nhân tính hoàn toàn
+    tr: tam çarpımsal fonksiyon
   forms:
     en: [completely multiplicative functions]
   home: T1/05-arithmetic-functions/02-arf-multiplicative
@@ -325,6 +378,7 @@
   term:
     en: perfect number
     vi: số hoàn hảo
+    tr: mükemmel sayı
   forms:
     en: [perfect numbers]
   home: T1/05-arithmetic-functions/03-arf-perfect
@@ -334,6 +388,7 @@
   term:
     en: Mersenne number
     vi: số Mersenne
+    tr: Mersenne sayısı
   forms:
     en: [Mersenne numbers]
   home: T1/05-arithmetic-functions/03-arf-perfect
@@ -343,6 +398,7 @@
   term:
     en: Mersenne prime
     vi: số nguyên tố Mersenne
+    tr: Mersenne asalı
   forms:
     en: [Mersenne primes]
   home: T1/05-arithmetic-functions/03-arf-perfect
@@ -351,8 +407,10 @@
   term:
     en: Dirichlet convolution
     vi: tích chập Dirichlet
+    tr: Dirichlet evrişimi
   forms:
     en: [Dirichlet product, Dirichlet products]
+    tr: [Dirichlet çarpımı]
   home: T1/05-arithmetic-functions/04-arf-convolution
   prerequisites: [arithmetic-function]
   mathlib: ArithmeticFunction
@@ -360,8 +418,10 @@
   term:
     en: Möbius inversion formula
     vi: công thức nghịch đảo Möbius
+    tr: Möbius ters çevirme formülü
   forms:
     en: [Möbius inversion]
+    tr: [Möbius ters çevirme]
   home: T1/05-arithmetic-functions/05-arf-mobius
   prerequisites: [mobius-function, dirichlet-convolution]
   mathlib: ArithmeticFunction.sum_eq_iff_sum_mul_moebius_eq
@@ -369,8 +429,10 @@
   term:
     en: hyperbola method
     vi: phương pháp hyperbol
+    tr: hiperbol yöntemi
   forms:
     en: ["Dirichlet's hyperbola method"]
+    tr: [Dirichlet hiperbol yöntemi]
   home: T1/05-arithmetic-functions/06-arf-averages
   prerequisites: [divisor-count-function]
 # T1 Elementary Number Theory, Chapter 6
@@ -378,6 +440,7 @@
   term:
     en: sum of two squares
     vi: tổng hai bình phương
+    tr: iki kare toplamı
   forms:
     en: [sums of two squares]
   home: T1/06-sums-of-squares/01-sqs-two-primes
@@ -386,14 +449,17 @@
   term:
     en: Thue's lemma
     vi: bổ đề Thue
+    tr: Thue lemması
   home: T1/06-sums-of-squares/01-sqs-two-primes
   prerequisites: [pigeonhole-principle, congruence]
 - id: two-square-theorem
   term:
     en: two-square theorem
     vi: định lý hai bình phương
+    tr: iki kare teoremi
   forms:
     en: ["Fermat's two-square theorem"]
+    tr: ["Fermat'nın iki kare teoremi"]
   home: T1/06-sums-of-squares/01-sqs-two-primes
   prerequisites: [sum-of-two-squares, thue-lemma, quadratic-residue]
   mathlib: Nat.Prime.sq_add_sq
@@ -401,12 +467,14 @@
   term:
     en: Brahmagupta-Fibonacci identity
     vi: đẳng thức Brahmagupta-Fibonacci
+    tr: Brahmagupta-Fibonacci özdeşliği
   home: T1/06-sums-of-squares/03-sqs-two-all
   prerequisites: [sum-of-two-squares]
 - id: gaussian-integer
   term:
     en: Gaussian integer
     vi: số nguyên Gauss
+    tr: Gauss tam sayısı
   forms:
     en: [Gaussian integers]
   home: T1/06-sums-of-squares/04-sqs-gaussian
@@ -416,6 +484,7 @@
   term:
     en: norm of a Gaussian integer
     vi: chuẩn của số nguyên Gauss
+    tr: Gauss tam sayısının normu
   home: T1/06-sums-of-squares/04-sqs-gaussian
   prerequisites: [gaussian-integer]
   mathlib: Zsqrtd.norm
@@ -423,6 +492,7 @@
   term:
     en: Gaussian prime
     vi: số nguyên tố Gauss
+    tr: Gauss asalı
   forms:
     en: [Gaussian primes]
   home: T1/06-sums-of-squares/04-sqs-gaussian
@@ -431,8 +501,10 @@
   term:
     en: four-square theorem
     vi: định lý bốn bình phương
+    tr: dört kare teoremi
   forms:
     en: ["Lagrange's four-square theorem"]
+    tr: ["Lagrange'ın dört kare teoremi"]
   home: T1/06-sums-of-squares/05-sqs-four
   prerequisites: [prime]
   mathlib: Nat.sum_four_squares
@@ -440,12 +512,14 @@
   term:
     en: three-square theorem
     vi: định lý ba bình phương
+    tr: üç kare teoremi
   home: T1/06-sums-of-squares/06-sqs-three-waring
   prerequisites: [four-square-theorem]
 - id: waring-problem
   term:
     en: Waring's problem
     vi: bài toán Waring
+    tr: Waring problemi
   home: T1/06-sums-of-squares/06-sqs-three-waring
   prerequisites: [four-square-theorem]
 
@@ -454,9 +528,11 @@
   term:
     en: continued fraction
     vi: liên phân số
+    tr: sürekli kesir
   forms:
     en: [continued fractions, simple continued fraction]
     vi: [liên phân số đơn]
+    tr: [basit sürekli kesir]
   home: T1/07-continued-fractions/01-cfr-finite
   prerequisites: [rational-number, euclidean-algorithm]
   mathlib: GenContFract
@@ -464,6 +540,7 @@
   term:
     en: partial quotient
     vi: thương riêng
+    tr: kısmi bölüm
   forms:
     en: [partial quotients]
   home: T1/07-continued-fractions/01-cfr-finite
@@ -472,6 +549,7 @@
   term:
     en: convergent
     vi: phân số hội tụ
+    tr: yakınsayan
   forms:
     en: [convergents]
   home: T1/07-continued-fractions/02-cfr-convergents
@@ -481,6 +559,7 @@
   term:
     en: best approximation
     vi: xấp xỉ tốt nhất
+    tr: en iyi yaklaşım
   forms:
     en: [best approximations]
   home: T1/07-continued-fractions/04-cfr-best
@@ -489,12 +568,14 @@
   term:
     en: Hurwitz's theorem
     vi: định lý Hurwitz
+    tr: Hurwitz teoremi
   home: T1/07-continued-fractions/04-cfr-best
   prerequisites: [cf-convergent, irrational-number]
 - id: quadratic-irrational
   term:
     en: quadratic irrational
     vi: số vô tỉ bậc hai
+    tr: karesel irrasyonel
   forms:
     en: [quadratic irrationals]
   home: T1/07-continued-fractions/05-cfr-periodic
@@ -503,8 +584,10 @@
   term:
     en: periodic continued fraction
     vi: liên phân số tuần hoàn
+    tr: periyodik sürekli kesir
   forms:
     en: [periodic continued fractions, periodic expansion, purely periodic]
+    tr: [periyodik açılım, saf periyodik]
   home: T1/07-continued-fractions/05-cfr-periodic
   prerequisites: [continued-fraction, quadratic-irrational]
 # T1 Elementary Number Theory, Chapter 8
@@ -512,6 +595,7 @@
   term:
     en: Pell's equation
     vi: phương trình Pell
+    tr: Pell denklemi
   forms:
     en: [Pell equation, Pell equations]
   home: T1/08-pell/01-pell-history
@@ -521,6 +605,7 @@
   term:
     en: fundamental solution
     vi: nghiệm cơ bản
+    tr: esas çözüm
   forms:
     en: [fundamental solutions]
   home: T1/08-pell/04-pell-all
@@ -530,14 +615,17 @@
   term:
     en: chakravala method
     vi: phương pháp chakravala
+    tr: chakravala yöntemi
   forms:
     en: [chakravala]
+    tr: [chakravala]
   home: T1/08-pell/05-pell-chakravala
   prerequisites: [pell-equation, cf-convergent]
 - id: negative-pell-equation
   term:
     en: negative Pell equation
     vi: phương trình Pell âm
+    tr: negatif Pell denklemi
   forms:
     en: [negative Pell equations]
   home: T1/08-pell/06-pell-general
@@ -548,6 +636,7 @@
   term:
     en: Diophantine equation
     vi: phương trình Diophantus
+    tr: Diofant denklemi
   forms:
     en: [Diophantine equations]
   home: T1/09-diophantine/01-dio-methods
@@ -556,8 +645,10 @@
   term:
     en: primitive Pythagorean triple
     vi: bộ ba Pythagore nguyên thủy
+    tr: ilkel Pisagor üçlüsü
   forms:
     en: [primitive Pythagorean triples, primitive triple, primitive triples]
+    tr: [ilkel üçlü]
   home: T1/09-diophantine/02-dio-pythagoras
   prerequisites: [pythagorean-triple, coprime]
   mathlib: PythagoreanTriple.IsPrimitiveClassified
@@ -565,14 +656,17 @@
   term:
     en: infinite descent
     vi: phương pháp xuống thang vô hạn
+    tr: sonsuz iniş
   forms:
     en: [method of infinite descent, descent]
+    tr: [sonsuz iniş yöntemi, iniş]
   home: T1/09-diophantine/03-dio-descent
   prerequisites: [well-ordering-principle, diophantine-equation]
 - id: congruent-number
   term:
     en: congruent number
     vi: số đồng dư
+    tr: kongrüent sayı
   forms:
     en: [congruent numbers]
   home: T1/09-diophantine/03-dio-descent
@@ -581,6 +675,7 @@
   term:
     en: rational point
     vi: điểm hữu tỉ
+    tr: rasyonel nokta
   forms:
     en: [rational points]
   home: T1/09-diophantine/04-dio-conics
@@ -589,6 +684,7 @@
   term:
     en: Fermat's last theorem
     vi: định lý lớn Fermat
+    tr: "Fermat'nın son teoremi"
   forms:
     en: [Fermat's Last Theorem]
   home: T1/09-diophantine/06-dio-flt
@@ -599,6 +695,7 @@
   term:
     en: prime-counting function
     vi: hàm đếm số nguyên tố
+    tr: asal sayma fonksiyonu
   home: T1/10-chebyshev-bertrand/01-cheb-counting
   prerequisites: [prime]
   mathlib: Nat.primeCounting
@@ -606,17 +703,21 @@
   term:
     en: Chebyshev functions
     vi: các hàm Chebyshev
+    tr: Chebyshev fonksiyonları
   forms:
     en: [Chebyshev function, Chebyshev's function, Chebyshev's functions]
+    tr: [Chebyshev fonksiyonu]
   home: T1/10-chebyshev-bertrand/01-cheb-counting
   prerequisites: [prime, von-mangoldt-function]
 - id: p-adic-valuation
   term:
     en: p-adic valuation
     vi: định giá p-adic
+    tr: p-adik değerleme
   forms:
     en: [$p$-adic valuation, valuation]
     vi: [định giá $p$-adic]
+    tr: [değerleme]
   home: T1/10-chebyshev-bertrand/02-cheb-legendre-formula
   prerequisites: [prime, fundamental-theorem-of-arithmetic]
   mathlib: padicValNat
@@ -624,6 +725,7 @@
   term:
     en: Legendre formula
     vi: công thức Legendre
+    tr: Legendre formülü
   forms:
     en: [Legendre's formula]
   home: T1/10-chebyshev-bertrand/02-cheb-legendre-formula
@@ -633,6 +735,7 @@
   term:
     en: Kummer's theorem
     vi: định lý Kummer
+    tr: Kummer teoremi
   home: T1/10-chebyshev-bertrand/02-cheb-legendre-formula
   prerequisites: [legendre-formula, binomial-coefficient]
   mathlib: Nat.Prime.multiplicity_choose
@@ -640,6 +743,7 @@
   term:
     en: primorial
     vi: giai thừa nguyên tố
+    tr: primoryel
   home: T1/10-chebyshev-bertrand/04-cheb-bounds
   prerequisites: [prime]
   mathlib: primorial
@@ -647,12 +751,14 @@
   term:
     en: prime number theorem
     vi: định lý số nguyên tố
+    tr: asal sayı teoremi
   home: T1/10-chebyshev-bertrand/04-cheb-bounds
   prerequisites: [prime-counting-function, natural-logarithm]
 - id: bertrand-postulate
   term:
     en: Bertrand's postulate
     vi: định đề Bertrand
+    tr: Bertrand postulatı
   home: T1/10-chebyshev-bertrand/05-cheb-bertrand
   prerequisites: [prime, binomial-coefficient]
   mathlib: Nat.exists_prime_lt_and_le_two_mul
@@ -660,6 +766,7 @@
   term:
     en: cyclotomic polynomial
     vi: đa thức chia đường tròn
+    tr: siklotomik polinom
   forms:
     en: [cyclotomic polynomials]
   home: T1/10-chebyshev-bertrand/07-cheb-progressions
@@ -669,8 +776,10 @@
   term:
     en: Dirichlet's theorem
     vi: định lý Dirichlet
+    tr: Dirichlet teoremi
   forms:
     en: [Dirichlet's theorem on primes in progressions]
+    tr: [aritmetik dizilerdeki asallar için Dirichlet teoremi]
   home: T1/10-chebyshev-bertrand/07-cheb-progressions
   prerequisites: [prime, congruence]
   mathlib: Nat.setOf_prime_and_eq_mod_infinite
@@ -678,8 +787,10 @@
   term:
     en: pseudoprime
     vi: số giả nguyên tố
+    tr: sahte asal
   forms:
     en: [pseudoprimes, Fermat pseudoprime]
+    tr: [Fermat sahte asalı]
   home: T1/11-primality-factoring/02-prt-fermat
   prerequisites: [fermat-little-theorem, prime]
   mathlib: Nat.FermatPsp
@@ -687,6 +798,7 @@
   term:
     en: Carmichael number
     vi: số Carmichael
+    tr: Carmichael sayısı
   forms:
     en: [Carmichael numbers]
   home: T1/11-primality-factoring/02-prt-fermat
@@ -695,34 +807,41 @@
   term:
     en: Korselt's criterion
     vi: tiêu chuẩn Korselt
+    tr: Korselt ölçütü
   home: T1/11-primality-factoring/02-prt-fermat
   prerequisites: [carmichael-number, chinese-remainder-theorem]
 - id: solovay-strassen-test
   term:
     en: Solovay-Strassen test
     vi: phép thử Solovay-Strassen
+    tr: Solovay-Strassen testi
   home: T1/11-primality-factoring/03-prt-solovay
   prerequisites: [jacobi-symbol, euler-criterion]
 - id: strong-pseudoprime
   term:
     en: strong pseudoprime
     vi: số giả nguyên tố mạnh
+    tr: güçlü sahte asal
   forms:
     en: [strong pseudoprimes, strong liar, strong liars]
+    tr: [güçlü yalancı]
   home: T1/11-primality-factoring/04-prt-miller-rabin
   prerequisites: [pseudoprime]
 - id: miller-rabin-test
   term:
     en: Miller-Rabin test
     vi: phép thử Miller-Rabin
+    tr: Miller-Rabin testi
   home: T1/11-primality-factoring/04-prt-miller-rabin
   prerequisites: [strong-pseudoprime, modular-exponentiation]
 - id: lucas-primality-test
   term:
     en: Lucas's test
     vi: phép thử Lucas
+    tr: Lucas testi
   forms:
     en: [Lucas primality test]
+    tr: [Lucas asallık testi]
   home: T1/11-primality-factoring/05-prt-proofs
   prerequisites: [primitive-root, multiplicative-order]
   mathlib: lucas_primality
@@ -730,6 +849,7 @@
   term:
     en: Fermat number
     vi: số Fermat
+    tr: Fermat sayısı
   forms:
     en: [Fermat numbers]
   home: T1/11-primality-factoring/05-prt-proofs
@@ -739,6 +859,7 @@
   term:
     en: Lucas-Lehmer test
     vi: phép thử Lucas-Lehmer
+    tr: Lucas-Lehmer testi
   home: T1/11-primality-factoring/05-prt-proofs
   prerequisites: [mersenne-number, multiplicative-order]
   mathlib: LucasLehmer.lucas_lehmer_sufficiency
@@ -746,36 +867,44 @@
   term:
     en: Fermat's method
     vi: phương pháp Fermat
+    tr: Fermat yöntemi
   forms:
     en: [Fermat factorization]
+    tr: [Fermat çarpanlara ayırma yöntemi]
   home: T1/11-primality-factoring/06-prt-factoring
   prerequisites: [prime-factorization, difference-of-squares]
 - id: smooth-number
   term:
     en: smooth
     vi: trơn
+    tr: pürüzsüz
   forms:
     en: [smooth number, smooth numbers, B-smooth]
+    tr: [pürüzsüz sayı, B-pürüzsüz]
   home: T1/11-primality-factoring/06-prt-factoring
   prerequisites: [prime-factorization]
 - id: pollard-p-minus-one
   term:
     en: Pollard's p - 1 method
     vi: phương pháp p - 1 của Pollard
+    tr: Pollard p - 1 yöntemi
   home: T1/11-primality-factoring/06-prt-factoring
   prerequisites: [smooth-number, greatest-common-divisor, fermat-little-theorem]
 - id: pollard-rho
   term:
     en: Pollard's rho method
     vi: phương pháp rho của Pollard
+    tr: Pollard rho yöntemi
   home: T1/11-primality-factoring/06-prt-factoring
   prerequisites: [greatest-common-divisor]
 - id: lifting-the-exponent
   term:
     en: lifting the exponent lemma
     vi: bổ đề nâng lũy thừa
+    tr: üs yükseltme lemması
   forms:
     en: [lifting the exponent, LTE]
+    tr: [üs yükseltme, LTE]
   home: T1/12-olympiad-methods/02-oly-lte
   prerequisites: [p-adic-valuation, prime]
   mathlib: Int.emultiplicity_pow_sub_pow
@@ -783,6 +912,7 @@
   term:
     en: Vieta jumping
     vi: bước nhảy Vi-ét
+    tr: Vieta atlaması
   forms:
     en: [Vieta jump, Vieta jumps]
   home: T1/12-olympiad-methods/03-oly-vieta
@@ -791,23 +921,29 @@
   term:
     en: Markov triple
     vi: bộ ba Markov
+    tr: Markov üçlüsü
   forms:
     en: [Markov triples, Markov number, Markov numbers]
+    tr: [Markov sayısı]
   home: T1/12-olympiad-methods/03-oly-vieta
   prerequisites: [vieta-jumping]
 - id: primitive-prime-divisor
   term:
     en: primitive prime divisor
     vi: ước nguyên tố nguyên thủy
+    tr: ilkel asal bölen
   forms:
     en: [primitive prime divisors, primitive prime factor, primitive prime factors]
+    tr: [ilkel asal çarpan]
   home: T1/12-olympiad-methods/04-oly-zsigmondy
   prerequisites: [multiplicative-order, prime]
 - id: zsigmondy-theorem
   term:
     en: Zsigmondy's theorem
     vi: định lý Zsigmondy
+    tr: Zsigmondy teoremi
   forms:
     en: [Bang-Zsigmondy theorem]
+    tr: [Bang-Zsigmondy teoremi]
   home: T1/12-olympiad-methods/04-oly-zsigmondy
   prerequisites: [primitive-prime-divisor, cyclotomic-polynomial]

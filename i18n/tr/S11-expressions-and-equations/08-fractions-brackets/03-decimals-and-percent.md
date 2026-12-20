@@ -32,12 +32,12 @@ Ondalık sayılardan her zaman kurtulmanız gerekmez. $0.5x = 3$ denkleminde do�
 
 ## Yüzdeler
 
-“Yüzde” sözcüğü “her yüz için” anlamına gelir. Böylece bir $x$ sayısının $20\%$'si $\frac{20}{100} \cdot x = 0.2x$ olur. Yüzde içeren bir denklem, kesirler ya da ondalık sayılar içeren bir denklemdir.
+“Yüzde” sözcüğü “her yüz için” anlamına gelir. Böylece bir $x$ sayısının $\%20$'si $\frac{20}{100} \cdot x = 0.2x$ olur. Yüzde içeren bir denklem, kesirler ya da ondalık sayılar içeren bir denklemdir.
 
-Bir palto indirimde $20\%$ daha ucuzdur ve indirimli fiyatı 64 avrodur. Eski fiyatı neydi? @fig:fra-percent, eski fiyat $x$'i her biri $20\%$ olan beş parçalı bir şerit olarak gösteriyor. İndirim bir parçayı götürür ve kalan dört parça 64 avrodur.
+Bir palto indirimde $\%20$ daha ucuzdur ve indirimli fiyatı 64 avrodur. Eski fiyatı neydi? @fig:fra-percent, eski fiyat $x$'i her biri $\%20$ olan beş parçalı bir şerit olarak gösteriyor. İndirim bir parçayı götürür ve kalan dört parça 64 avrodur.
 
 ::: figure fig:fra-percent {fig=s11-fra-percent width=0.75}
-Eski fiyat $x$, $20\%$'lik beş parçaya bölünmüştür. İndirim bir parçayı götürür. Kalan dört parça $x$'in $80\%$'idir ve 64 avro tutar. Böylece bir parça 16 avrodur ve $x = 80$ olur.
+Eski fiyat $x$, $\%20$'lik beş parçaya bölünmüştür. İndirim bir parçayı götürür. Kalan dört parça $x$'in $\%80$'idir ve 64 avro tutar. Böylece bir parça 16 avrodur ve $x = 80$ olur.
 :::
 
 ::: example ex:fra-sale (İndirimdeki bir fiyat)
@@ -47,17 +47,17 @@ $$
 \begin{aligned} 0.8x &= 64 && \text{denklem} \\ 8x &= 640 && \text{şununla çarpın: } 10 \\ x &= 80 && \text{şuna bölün: } 8 \end{aligned}
 $$
 
-Kontrol: 80'in $20\%$'si 16'dır ve $80 - 16 = 64$.
+Kontrol: 80'in $\%20$'si 16'dır ve $80 - 16 = 64$.
 :::
 
-Bir fiyat da artabilir. Bir dükkân, $x$ olan bir fiyata $15\%$ vergi ekliyor ve yeni fiyat 46 avro oluyor. Yeni fiyat $x + 0.15x = 1.15x$ olur. $1.15x = 46$ denkleminde her terimi 100 ile çarpın: $115x = 4600$, buradan $x = 40$ bulunur. Kontrol: 40'ın $15\%$'i 6'dır ve $40 + 6 = 46$.
+Bir fiyat da artabilir. Bir dükkân, $x$ olan bir fiyata $\%15$ vergi ekliyor ve yeni fiyat 46 avro oluyor. Yeni fiyat $x + 0.15x = 1.15x$ olur. $1.15x = 46$ denkleminde her terimi 100 ile çarpın: $115x = 4600$, buradan $x = 40$ bulunur. Kontrol: 40'ın $\%15$'i 6'dır ve $40 + 6 = 46$.
 
 ::: pitfall pit:fra-percent-of-what (Hangi sayının yüzdesi)
-İndirimdeki $20\%$, eski fiyatın bir parçasıdır, indirimli fiyatın değil. Bazı öğrenciler 64'ün $20\%$'sini 64'e ekleyip $64 + 12.8 = 76.8$ bulur. Kontrol: $76.8$ sayısının $20\%$'si $15.36$'dır ve $76.8 - 15.36 = 61.44$ olur, 64 değil. Denklemi eski fiyat için seçtiğiniz harfle yazın. Yüzde, bu harfin bir parçasıdır.
+İndirimdeki $\%20$, eski fiyatın bir parçasıdır, indirimli fiyatın değil. Bazı öğrenciler 64'ün $\%20$'sini 64'e ekleyip $64 + 12.8 = 76.8$ bulur. Kontrol: $76.8$ sayısının $\%20$'si $15.36$'dır ve $76.8 - 15.36 = 61.44$ olur, 64 değil. Denklemi eski fiyat için seçtiğiniz harfle yazın. Yüzde, bu harfin bir parçasıdır.
 :::
 
 ::: check chk:fra-decimal
 1. $0.6x - 0.2 = 1$ denklemini çözün.
-2. Bir sayının $40\%$'ı 26'dır. Sayıyı bulun.
-3. Bir kira $25\%$ artarak 750 avro oluyor. Önceki kira neydi?
+2. Bir sayının $\%40$'ı 26'dır. Sayıyı bulun.
+3. Bir kira $\%25$ artarak 750 avro oluyor. Önceki kira neydi?
 :::

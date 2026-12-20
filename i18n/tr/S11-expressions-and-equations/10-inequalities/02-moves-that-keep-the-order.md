@@ -20,7 +20,7 @@ $3$ eklemek $2$'yi $5$'e, $5$'i de $8$'e taşır. İki sayı da aynı yönde ayn
 $-1$ ile çarpmak $2$'yi $-2$'ye, $5$'i de $-5$'e gönderir. Sayı doğrusu $0$'a göre yansıtılır. $5$ sayısı $2$'nin sağındaydı, görüntüsü $-5$ ise $-2$'nin solundadır.
 :::
 
-@fig:ine-moves-table, $2 < 5$ ile başlar ve yedi hamle yapar. İşaretin yön değiştirdiği satırlar gölgelidir. Bunlar tam olarak negatif bir sayıyla çarptığınız ya da böldüğünüz satırlardır.
+@fig:ine-moves-table, $2 < 5$ ile başlar ve yedi hamle yapar. İşaretin yön değiştirdiği satırlar boyalıdır. Bunlar tam olarak negatif bir sayıyla çarptığınız ya da böldüğünüz satırlardır.
 
 ::: figure fig:ine-moves-table {fig=s11-ine-moves-table width=0.7}
 $2 < 5$ eşitsizliğinin iki tarafına uygulanan yedi hamle. Toplama, çıkarma ve pozitif bir sayıyla çarpma ya da bölme işareti korur. Negatif bir sayıyla çarpma ya da bölme ise işaretin yönünü değiştirir.

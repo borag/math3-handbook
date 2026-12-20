@@ -9,7 +9,7 @@ reviewed_by: "Bora Gonul"
 A makinesi $2(x + 3)$, B makinesi de $2x + 6$ hesaplar. İlk deneme, daha fazla girdi denemektir. @fig:sam-machine-table, açılıştaki üç makineyi tek bir [[table-of-values|değer tablosu]] içinde bir araya getirir.
 
 ::: figure fig:sam-machine-table {fig=s11-sam-machine-table width=0.75}
-Yedi girdi için $2(x + 3)$, $2x + 6$ ve $2x + 3$ ifadelerinin değerleri. Gölgeli iki satır her sütunda uyuşur. Son satır her sütunda onlardan farklıdır.
+Yedi girdi için $2(x + 3)$, $2x + 6$ ve $2x + 3$ ifadelerinin değerleri. Boyalı iki satır her sütunda uyuşur. Son satır her sütunda onlardan farklıdır.
 :::
 
 A ve B'nin satırları yedi girdinin hepsi için uyuşur. Bu güçlü bir kanıttır ama bir ispat değildir, çünkü sayılar hiçbir tablonun alamayacağı kadar çoktur. Bunun gerekçesi [[distributive-law|dağılma özelliği]]dir. A makinesi $x + 3$ ifadesinin iki kopyasını oluşturur. @fig:sam-tiles, bu iki kopyayı cebir karolarıyla gösterir, sonra aynı karoları türlerine göre ayırır.

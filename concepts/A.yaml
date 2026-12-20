@@ -8,6 +8,7 @@
   term:
     en: vector
     vi: vectơ
+    tr: vektör
   forms:
     en: [vectors]
   home: A1/01-vectors/01-arrows-and-lists
@@ -18,12 +19,14 @@
   term:
     en: zero vector
     vi: vectơ không
+    tr: sıfır vektörü
   home: A1/01-vectors/02-sums-and-multiples
   prerequisites: [vector]
 - id: scalar-multiple
   term:
     en: scalar multiple
     vi: bội vô hướng
+    tr: skaler kat
   forms:
     en: [scalar multiples]
   home: A1/01-vectors/02-sums-and-multiples
@@ -32,6 +35,7 @@
   term:
     en: linear combination
     vi: tổ hợp tuyến tính
+    tr: doğrusal bileşim
   forms:
     en: [linear combinations]
   home: A1/01-vectors/03-linear-combinations
@@ -40,6 +44,7 @@
   term:
     en: span
     vi: bao tuyến tính
+    tr: germe
   forms:
     en: [spans]
   home: A1/01-vectors/03-linear-combinations
@@ -49,6 +54,7 @@
   term:
     en: dot product
     vi: tích vô hướng
+    tr: iç çarpım
   forms:
     en: [dot products]
   home: A1/01-vectors/04-dot-length-angle
@@ -59,6 +65,7 @@
   term:
     en: length
     vi: độ dài
+    tr: uzunluk
   forms:
     en: [lengths]
   home: A1/01-vectors/04-dot-length-angle
@@ -68,6 +75,7 @@
   term:
     en: unit vector
     vi: vectơ đơn vị
+    tr: birim vektör
   forms:
     en: [unit vectors]
   home: A1/01-vectors/04-dot-length-angle
@@ -76,6 +84,7 @@
   term:
     en: angle
     vi: góc
+    tr: açı
   forms:
     en: [angles]
   home: A1/01-vectors/04-dot-length-angle
@@ -86,12 +95,14 @@
   term:
     en: orthogonal
     vi: trực giao
+    tr: ortogonal
   home: A1/01-vectors/04-dot-length-angle
   prerequisites: [dot-product]
 - id: line
   term:
     en: line
     vi: đường thẳng
+    tr: doğru
   forms:
     en: [lines]
   home: A1/01-vectors/05-lines-and-planes
@@ -101,6 +112,7 @@
   term:
     en: plane
     vi: mặt phẳng
+    tr: düzlem
   forms:
     en: [planes]
   home: A1/01-vectors/05-lines-and-planes
@@ -109,6 +121,7 @@
   term:
     en: normal vector
     vi: vectơ pháp tuyến
+    tr: normal vektör
   forms:
     en: [normal vectors]
   home: A1/01-vectors/05-lines-and-planes
@@ -117,6 +130,7 @@
   term:
     en: cross product
     vi: tích có hướng
+    tr: vektörel çarpım
   forms:
     en: [cross products]
   home: A1/01-vectors/06-cross-product
@@ -126,6 +140,7 @@
   term:
     en: triple product
     vi: tích hỗn tạp
+    tr: karma çarpım
   forms:
     en: [triple products]
   home: A1/01-vectors/06-cross-product
@@ -134,6 +149,7 @@
   term:
     en: linear system
     vi: hệ phương trình tuyến tính
+    tr: doğrusal denklem sistemi
   forms:
     en: [linear systems]
   home: A1/02-systems/01-two-pictures
@@ -142,24 +158,28 @@
   term:
     en: homogeneous
     vi: thuần nhất
+    tr: homojen
   home: A1/02-systems/01-two-pictures
   prerequisites: [linear-system, zero-vector]
 - id: row-picture
   term:
     en: row picture
     vi: hình ảnh theo hàng
+    tr: satır resmi
   home: A1/02-systems/01-two-pictures
   prerequisites: [linear-system, line, plane]
 - id: column-picture
   term:
     en: column picture
     vi: hình ảnh theo cột
+    tr: sütun resmi
   home: A1/02-systems/01-two-pictures
   prerequisites: [linear-system, linear-combination]
 - id: coefficient-matrix
   term:
     en: coefficient matrix
     vi: ma trận hệ số
+    tr: katsayılar matrisi
   forms:
     en: [coefficient matrices]
   home: A1/02-systems/01-two-pictures
@@ -168,6 +188,7 @@
   term:
     en: matrix-vector product
     vi: tích ma trận với vectơ
+    tr: matris-vektör çarpımı
   forms:
     en: [matrix-vector products]
   home: A1/02-systems/01-two-pictures
@@ -177,6 +198,7 @@
   term:
     en: augmented matrix
     vi: ma trận mở rộng
+    tr: genişletilmiş matris
   forms:
     en: [augmented matrices]
   home: A1/02-systems/02-elimination
@@ -185,6 +207,7 @@
   term:
     en: row operation
     vi: phép biến đổi hàng
+    tr: satır işlemi
   forms:
     en: [row operations]
   home: A1/02-systems/02-elimination
@@ -194,6 +217,7 @@
   term:
     en: row-equivalent
     vi: tương đương hàng
+    tr: satırca denk
   home: A1/02-systems/02-elimination
   prerequisites: [row-operation]
   mathlib: Matrix.RowEquivalent
@@ -201,18 +225,21 @@
   term:
     en: elimination
     vi: phép khử
+    tr: yok etme
   home: A1/02-systems/02-elimination
   prerequisites: [row-operation]
 - id: back-substitution
   term:
     en: back substitution
     vi: thế ngược
+    tr: geriye doğru yerine koyma
   home: A1/02-systems/02-elimination
   prerequisites: [linear-system]
 - id: echelon-form
   term:
     en: echelon form
     vi: dạng bậc thang
+    tr: basamak biçimi
   forms:
     en: [echelon forms]
   home: A1/02-systems/03-row-reduction
@@ -222,6 +249,7 @@
   term:
     en: pivot
     vi: phần tử trụ
+    tr: pivot
   forms:
     en: [pivots]
   home: A1/02-systems/03-row-reduction
@@ -231,6 +259,7 @@
   term:
     en: reduced echelon form
     vi: dạng bậc thang rút gọn
+    tr: indirgenmiş basamak biçimi
   forms:
     en: [reduced echelon forms]
   home: A1/02-systems/03-row-reduction
@@ -241,6 +270,7 @@
   term:
     en: row reduction
     vi: rút gọn hàng
+    tr: satır indirgeme
   home: A1/02-systems/03-row-reduction
   prerequisites: [reduced-echelon-form, row-operation, gaussian-elimination]
   lean: Math3.A1.rref
@@ -248,6 +278,7 @@
   term:
     en: pivot variable
     vi: biến trụ
+    tr: pivot değişken
   forms:
     en: [pivot variables]
   home: A1/02-systems/03-row-reduction
@@ -256,6 +287,7 @@
   term:
     en: free variable
     vi: biến tự do
+    tr: serbest değişken
   forms:
     en: [free variables]
   home: A1/02-systems/03-row-reduction
@@ -264,6 +296,7 @@
   term:
     en: special solution
     vi: nghiệm đặc biệt
+    tr: temel çözüm
   forms:
     en: [special solutions]
   home: A1/02-systems/03-row-reduction
@@ -272,6 +305,7 @@
   term:
     en: rank
     vi: hạng
+    tr: rank
   forms:
     en: [ranks]
   home: A1/02-systems/03-row-reduction
@@ -282,12 +316,14 @@
   term:
     en: consistent
     vi: tương thích
+    tr: tutarlı
   home: A1/02-systems/04-general-solution
   prerequisites: [linear-system, solution-set]
 - id: particular-solution
   term:
     en: particular solution
     vi: nghiệm riêng
+    tr: özel çözüm
   forms:
     en: [particular solutions]
   home: A1/02-systems/04-general-solution
@@ -296,6 +332,7 @@
   term:
     en: general solution
     vi: nghiệm tổng quát
+    tr: genel çözüm
   forms:
     en: [general solutions]
   home: A1/02-systems/04-general-solution
@@ -304,12 +341,14 @@
   term:
     en: trivial solution
     vi: nghiệm tầm thường
+    tr: aşikâr çözüm
   home: A1/02-systems/05-homogeneous
   prerequisites: [homogeneous-system]
 - id: flop
   term:
     en: flop
     vi: flop
+    tr: flop
   forms:
     en: [flops]
   home: A1/02-systems/07-cost
@@ -318,6 +357,7 @@
   term:
     en: round-off error
     vi: sai số làm tròn
+    tr: yuvarlama hatası
   forms:
     en: [round-off errors]
   home: A1/02-systems/07-cost
@@ -326,6 +366,7 @@
   term:
     en: partial pivoting
     vi: chọn trụ một phần
+    tr: kısmi pivotlama
   home: A1/02-systems/07-cost
   prerequisites: [pivot, round-off-error]
 # Concepts of later A1 chapters that Chapter 1 refers to forward; their chapters set the homes.
@@ -333,8 +374,10 @@
   term:
     en: linear independence
     vi: độc lập tuyến tính
+    tr: doğrusal bağımsızlık
   forms:
     en: [linearly independent, linearly dependent, linear dependence]
+    tr: [doğrusal bağımsız, doğrusal bağımlı, doğrusal bağımlılık]
   home: A1/05-dimension/01-independence
   prerequisites: [linear-combination, vector-space]
   lean: Math3.A1.LinIndep
@@ -344,6 +387,7 @@
   term:
     en: linear map
     vi: ánh xạ tuyến tính
+    tr: doğrusal dönüşüm
   forms:
     en: [linear maps, linear transformation, linear transformations]
   home: A1/06-linear-maps/01-maps-and-examples
@@ -354,6 +398,7 @@
   term:
     en: kernel
     vi: hạt nhân
+    tr: çekirdek
   forms:
     en: [kernels]
   home: A1/06-linear-maps/02-kernel-and-image
@@ -364,6 +409,7 @@
   term:
     en: image
     vi: ảnh
+    tr: görüntü
   forms:
     en: [images]
   home: A1/06-linear-maps/02-kernel-and-image
@@ -374,6 +420,7 @@
   term:
     en: rank of a linear map
     vi: hạng của ánh xạ tuyến tính
+    tr: doğrusal dönüşümün rankı
   forms:
     en: [rank of the map, ranks of linear maps]
   home: A1/06-linear-maps/03-rank-nullity
@@ -383,6 +430,7 @@
   term:
     en: nullity
     vi: số khuyết
+    tr: sıfırlık
   home: A1/06-linear-maps/03-rank-nullity
   prerequisites: [kernel, dimension]
   lean: Math3.A1.nullity
@@ -390,6 +438,7 @@
   term:
     en: matrix of a linear map
     vi: ma trận của ánh xạ tuyến tính
+    tr: doğrusal dönüşümün matrisi
   forms:
     en: [matrix of the map, matrices of linear maps]
   home: A1/06-linear-maps/04-matrix-of-a-map
@@ -400,6 +449,7 @@
   term:
     en: change of basis matrix
     vi: ma trận chuyển cơ sở
+    tr: taban değiştirme matrisi
   forms:
     en: [change of basis matrices]
   home: A1/06-linear-maps/05-change-of-basis
@@ -410,8 +460,10 @@
   term:
     en: similar
     vi: đồng dạng
+    tr: benzer
   forms:
     en: [similar matrices, similarity]
+    tr: [benzer matrisler, benzerlik]
   home: A1/06-linear-maps/05-change-of-basis
   prerequisites: [inverse-matrix, change-of-basis-matrix]
   lean: Math3.A1.Similar
@@ -419,8 +471,10 @@
   term:
     en: isomorphism
     vi: đẳng cấu
+    tr: izomorfizma
   forms:
     en: [isomorphisms, isomorphic]
+    tr: [izomorf]
   home: A1/06-linear-maps/06-isomorphisms
   prerequisites: [linear-map, dimension]
   lean: Math3.A1.IsIsomorphism
@@ -429,6 +483,7 @@
   term:
     en: homogeneous coordinates
     vi: tọa độ thuần nhất
+    tr: homojen koordinatlar
   home: A1/06-linear-maps/07-graphics
   prerequisites: [linear-map, matrix]
   lean: Math3.A1.homog
@@ -436,6 +491,7 @@
   term:
     en: parallelepiped
     vi: hình hộp
+    tr: paralelyüz
   forms:
     en: [parallelepipeds]
   home: A1/07-determinants/01-volume
@@ -446,6 +502,7 @@
   term:
     en: determinant
     vi: định thức
+    tr: determinant
   forms:
     en: [determinants]
   home: A1/07-determinants/02-three-rules
@@ -456,8 +513,10 @@
   term:
     en: sign of a permutation
     vi: dấu
+    tr: permütasyonun işareti
   forms:
     en: [sign, signs]
+    tr: [işaret]
   home: A1/07-determinants/04-permutations
   prerequisites: [permutation-matrix, determinant]
   lean: Math3.A1.permSign
@@ -466,6 +525,7 @@
   term:
     en: minor
     vi: định thức con
+    tr: minör
   forms:
     en: [minors]
   home: A1/07-determinants/05-cofactors
@@ -475,6 +535,7 @@
   term:
     en: cofactor
     vi: phần bù đại số
+    tr: kofaktör
   forms:
     en: [cofactors]
   home: A1/07-determinants/05-cofactors
@@ -484,6 +545,7 @@
   term:
     en: adjugate
     vi: ma trận phụ hợp
+    tr: ek matris
   forms:
     en: [adjugates]
   home: A1/07-determinants/07-cramer
@@ -494,6 +556,7 @@
   term:
     en: matrix
     vi: ma trận
+    tr: matris
   forms:
     en: [matrices]
   home: A1/03-matrices/01-matrices-as-maps
@@ -504,6 +567,7 @@
   term:
     en: matrix product
     vi: tích ma trận
+    tr: matris çarpımı
   forms:
     en: [matrix products, product of matrices]
   home: A1/03-matrices/02-product
@@ -513,6 +577,7 @@
   term:
     en: identity matrix
     vi: ma trận đơn vị
+    tr: birim matris
   forms:
     en: [identity matrices]
   home: A1/03-matrices/02-product
@@ -522,8 +587,10 @@
   term:
     en: inverse
     vi: nghịch đảo
+    tr: ters
   forms:
     en: [inverses, inverse matrix, invertible]
+    tr: [ters matris, tersinir]
   home: A1/03-matrices/03-inverses
   prerequisites: [matrix-product, identity-matrix]
   lean: Math3.A1.IsInverse
@@ -531,6 +598,7 @@
   term:
     en: elementary matrix
     vi: ma trận sơ cấp
+    tr: elemanter matris
   forms:
     en: [elementary matrices]
   home: A1/03-matrices/04-elementary-matrices
@@ -540,6 +608,7 @@
   term:
     en: transpose
     vi: chuyển vị
+    tr: devrik
   forms:
     en: [transposes]
   home: A1/03-matrices/05-transpose
@@ -549,8 +618,10 @@
   term:
     en: symmetric
     vi: đối xứng
+    tr: simetrik
   forms:
     en: [symmetric matrix, symmetric matrices]
+    tr: [simetrik matris]
   home: A1/03-matrices/05-transpose
   prerequisites: [transpose]
   mathlib: Matrix.IsSymm
@@ -558,6 +629,7 @@
   term:
     en: LU factorization
     vi: phân tích LU
+    tr: LU ayrışımı
   forms:
     en: [LU factorizations]
   home: A1/03-matrices/07-lu
@@ -567,6 +639,7 @@
   term:
     en: permutation matrix
     vi: ma trận hoán vị
+    tr: permütasyon matrisi
   forms:
     en: [permutation matrices]
   home: A1/03-matrices/07-lu
@@ -576,6 +649,7 @@
   term:
     en: adjacency matrix
     vi: ma trận kề
+    tr: komşuluk matrisi
   forms:
     en: [adjacency matrices]
   home: A1/03-matrices/08-walks
@@ -585,6 +659,7 @@
   term:
     en: vector space
     vi: không gian vectơ
+    tr: vektör uzayı
   forms:
     en: [vector spaces]
   home: A1/04-spaces/01-axioms
@@ -595,6 +670,7 @@
   term:
     en: subspace
     vi: không gian con
+    tr: alt uzay
   forms:
     en: [subspaces]
   home: A1/04-spaces/03-subspaces
@@ -605,6 +681,7 @@
   term:
     en: column space
     vi: không gian cột
+    tr: sütun uzayı
   forms:
     en: [column spaces]
   home: A1/04-spaces/05-column-and-null-space
@@ -615,6 +692,7 @@
   term:
     en: null space
     vi: không gian null
+    tr: sıfır uzayı
   forms:
     en: [null spaces]
   home: A1/04-spaces/05-column-and-null-space
@@ -625,8 +703,10 @@
   term:
     en: sum of two subspaces
     vi: tổng của hai không gian con
+    tr: iki alt uzayın toplamı
   forms:
     en: [sum of subspaces, sums of subspaces]
+    tr: [alt uzayların toplamı]
   home: A1/04-spaces/06-subspace-sums
   prerequisites: [subspace]
   lean: Math3.A1.subspaceSum
@@ -635,6 +715,7 @@
   term:
     en: direct sum
     vi: tổng trực tiếp
+    tr: direkt toplam
   forms:
     en: [direct sums]
   home: A1/04-spaces/06-subspace-sums
@@ -645,6 +726,7 @@
   term:
     en: field
     vi: trường
+    tr: cisim
   forms:
     en: [fields]
   home: A1/04-spaces/07-other-fields
@@ -655,6 +737,7 @@
   term:
     en: basis
     vi: cơ sở
+    tr: taban
   forms:
     en: [bases]
   home: A1/05-dimension/03-bases
@@ -665,6 +748,7 @@
   term:
     en: standard basis
     vi: cơ sở chính tắc
+    tr: standart taban
   forms:
     en: [standard bases]
   home: A1/05-dimension/03-bases
@@ -675,8 +759,10 @@
   term:
     en: finite-dimensional
     vi: hữu hạn chiều
+    tr: sonlu boyutlu
   forms:
     en: [finite-dimensional space, finite-dimensional spaces, infinite-dimensional]
+    tr: [sonsuz boyutlu]
   home: A1/05-dimension/03-bases
   prerequisites: [span, vector-space]
   lean: Math3.A1.IsFiniteDim
@@ -685,6 +771,7 @@
   term:
     en: dimension
     vi: số chiều
+    tr: boyut
   forms:
     en: [dimensions]
   home: A1/05-dimension/04-dimension-of-a-space
@@ -695,6 +782,7 @@
   term:
     en: coordinate vector
     vi: vectơ tọa độ
+    tr: koordinat vektörü
   forms:
     en: [coordinate vectors, coordinates]
   home: A1/05-dimension/05-coordinate-vectors
@@ -705,6 +793,7 @@
   term:
     en: row space
     vi: không gian hàng
+    tr: satır uzayı
   forms:
     en: [row spaces]
   home: A1/05-dimension/06-four-subspaces
@@ -715,6 +804,7 @@
   term:
     en: left null space
     vi: không gian null trái
+    tr: sol sıfır uzayı
   forms:
     en: [left null spaces]
   home: A1/05-dimension/06-four-subspaces
@@ -725,8 +815,10 @@
   term:
     en: spectral decomposition
     vi: phân tích phổ
+    tr: spektral ayrışım
   forms:
     en: [spectral decompositions, spectral theorem]
+    tr: [spektral teorem]
   home: A1/12-symmetric/02-spectral-theorem
   prerequisites: [symmetric-matrix, orthogonal]
   mathlib: Matrix.IsHermitian.spectral_theorem
@@ -734,6 +826,7 @@
   term:
     en: quadratic form
     vi: dạng toàn phương
+    tr: kuadratik form
   forms:
     en: [quadratic forms]
   home: A1/12-symmetric/03-principal-axes
@@ -743,6 +836,7 @@
   term:
     en: principal axes
     vi: trục chính
+    tr: esas eksenler
   forms:
     en: [principal axis]
   home: A1/12-symmetric/03-principal-axes
@@ -752,6 +846,7 @@
   term:
     en: positive definite
     vi: xác định dương
+    tr: pozitif tanımlı
   forms:
     en: [positive definite matrix, positive definite matrices]
   home: A1/12-symmetric/04-positive-definite
@@ -761,6 +856,7 @@
   term:
     en: positive semidefinite
     vi: nửa xác định dương
+    tr: pozitif yarı tanımlı
   forms:
     en: [positive semidefinite matrix, positive semidefinite matrices]
   home: A1/12-symmetric/04-positive-definite
@@ -770,8 +866,10 @@
   term:
     en: Cholesky factorization
     vi: phân tích Cholesky
+    tr: Cholesky ayrışımı
   forms:
     en: [Cholesky factorizations, Cholesky factor]
+    tr: [Cholesky çarpanı]
   home: A1/12-symmetric/05-cholesky
   prerequisites: [positive-definite, lu-factorization, pivot]
   mathlib: LDL.lower_conj_diag
@@ -779,6 +877,7 @@
   term:
     en: Rayleigh quotient
     vi: thương Rayleigh
+    tr: Rayleigh bölümü
   forms:
     en: [Rayleigh quotients]
   home: A1/12-symmetric/06-rayleigh
@@ -788,6 +887,7 @@
   term:
     en: inner product
     vi: tích trong
+    tr: iç çarpım
   forms:
     en: [inner products]
   home: A1/10-orthogonality/01-inner-products
@@ -796,6 +896,7 @@
   term:
     en: inner product space
     vi: không gian tích trong
+    tr: iç çarpım uzayı
   forms:
     en: [inner product spaces]
   home: A1/10-orthogonality/01-inner-products
@@ -804,6 +905,7 @@
   term:
     en: orthogonal set
     vi: tập trực giao
+    tr: ortogonal küme
   forms:
     en: [orthogonal sets]
   home: A1/10-orthogonality/02-orthonormal-bases
@@ -812,6 +914,7 @@
   term:
     en: orthonormal
     vi: trực chuẩn
+    tr: ortonormal
   forms:
     en: [orthonormal list, orthonormal lists]
   home: A1/10-orthogonality/02-orthonormal-bases
@@ -820,6 +923,7 @@
   term:
     en: orthonormal basis
     vi: cơ sở trực chuẩn
+    tr: ortonormal taban
   forms:
     en: [orthonormal bases]
   home: A1/10-orthogonality/02-orthonormal-bases
@@ -828,6 +932,7 @@
   term:
     en: orthogonal complement
     vi: phần bù trực giao
+    tr: ortogonal tümleyen
   forms:
     en: [orthogonal complements]
   home: A1/10-orthogonality/03-complements
@@ -836,6 +941,7 @@
   term:
     en: orthogonal projection
     vi: phép chiếu trực giao
+    tr: ortogonal izdüşüm
   forms:
     en: [orthogonal projections]
   home: A1/10-orthogonality/04-projections
@@ -844,6 +950,7 @@
   term:
     en: projection matrix
     vi: ma trận chiếu
+    tr: izdüşüm matrisi
   forms:
     en: [projection matrices]
   home: A1/10-orthogonality/04-projections
@@ -852,6 +959,7 @@
   term:
     en: Gram-Schmidt process
     vi: quá trình Gram-Schmidt
+    tr: Gram-Schmidt yöntemi
   forms:
     en: [Gram-Schmidt]
   home: A1/10-orthogonality/05-gram-schmidt
@@ -860,6 +968,7 @@
   term:
     en: QR factorization
     vi: phân tích QR
+    tr: QR ayrışımı
   forms:
     en: [QR factorizations]
   home: A1/10-orthogonality/05-gram-schmidt
@@ -868,6 +977,7 @@
   term:
     en: orthogonal matrix
     vi: ma trận trực giao
+    tr: ortogonal matris
   forms:
     en: [orthogonal matrices]
   home: A1/10-orthogonality/06-orthogonal-matrices
@@ -876,6 +986,7 @@
   term:
     en: Householder reflection
     vi: phép phản xạ Householder
+    tr: Householder yansıması
   forms:
     en: [Householder reflections]
   home: A1/10-orthogonality/07-householder
@@ -884,6 +995,7 @@
   term:
     en: eigenvector
     vi: vectơ riêng
+    tr: özvektör
   forms:
     en: [eigenvectors]
   home: A1/08-eigenvalues/01-eigenvectors
@@ -894,6 +1006,7 @@
   term:
     en: eigenvalue
     vi: trị riêng
+    tr: özdeğer
   forms:
     en: [eigenvalues]
   home: A1/08-eigenvalues/01-eigenvectors
@@ -904,6 +1017,7 @@
   term:
     en: characteristic polynomial
     vi: đa thức đặc trưng
+    tr: karakteristik polinom
   forms:
     en: [characteristic polynomials]
   home: A1/08-eigenvalues/02-characteristic-polynomial
@@ -914,6 +1028,7 @@
   term:
     en: trace
     vi: vết
+    tr: iz
   forms:
     en: [traces]
   home: A1/08-eigenvalues/02-characteristic-polynomial
@@ -924,6 +1039,7 @@
   term:
     en: eigenspace
     vi: không gian riêng
+    tr: özuzay
   forms:
     en: [eigenspaces]
   home: A1/08-eigenvalues/03-eigenspaces
@@ -934,8 +1050,10 @@
   term:
     en: diagonalizable
     vi: chéo hóa được
+    tr: köşegenleştirilebilir
   forms:
     en: [diagonalizable matrix, diagonalizable matrices, diagonalize, diagonalization]
+    tr: [köşegenleştirmek, köşegenleştirme]
   home: A1/08-eigenvalues/04-diagonalization
   prerequisites: [eigenvector, basis, inverse-matrix]
   lean: Math3.A1.Diagonalizable
@@ -943,6 +1061,7 @@
   term:
     en: algebraic multiplicity
     vi: bội đại số
+    tr: cebirsel katlılık
   forms:
     en: [algebraic multiplicities]
   home: A1/08-eigenvalues/05-multiplicities
@@ -952,6 +1071,7 @@
   term:
     en: geometric multiplicity
     vi: bội hình học
+    tr: geometrik katlılık
   forms:
     en: [geometric multiplicities]
   home: A1/08-eigenvalues/05-multiplicities
@@ -961,6 +1081,7 @@
   term:
     en: residual
     vi: phần dư
+    tr: artık
   forms:
     en: [residuals, residual vector]
   home: A1/11-least-squares/01-inconsistent-systems
@@ -969,14 +1090,17 @@
   term:
     en: least squares solution
     vi: nghiệm bình phương tối thiểu
+    tr: en küçük kareler çözümü
   forms:
     en: [least squares solutions, least squares, method of least squares]
+    tr: [en küçük kareler yöntemi]
   home: A1/11-least-squares/01-inconsistent-systems
   prerequisites: [residual, column-space]
 - id: normal-equations
   term:
     en: normal equations
     vi: hệ phương trình chuẩn
+    tr: normal denklemler
   forms:
     en: [normal equation]
   home: A1/11-least-squares/02-normal-equations
@@ -985,6 +1109,7 @@
   term:
     en: regression line
     vi: đường hồi quy
+    tr: regresyon doğrusu
   forms:
     en: [regression lines, line of least squares]
   home: A1/11-least-squares/03-fitting
@@ -993,6 +1118,7 @@
   term:
     en: Fourier coefficient
     vi: hệ số Fourier
+    tr: Fourier katsayısı
   forms:
     en: [Fourier coefficients]
   home: A1/11-least-squares/05-approximation
@@ -1001,6 +1127,7 @@
   term:
     en: singular value
     vi: giá trị kỳ dị
+    tr: tekil değer
   forms:
     en: [singular values]
   home: A1/13-svd/01-circle-to-ellipse
@@ -1009,22 +1136,27 @@
   term:
     en: singular vector
     vi: vectơ kỳ dị
+    tr: tekil vektör
   forms:
     en: [singular vectors, left singular vector, left singular vectors, right singular vector, right singular vectors]
+    tr: [sol tekil vektör, sağ tekil vektör]
   home: A1/13-svd/02-decomposition
   prerequisites: [singular-value, eigenvector]
 - id: svd
   term:
     en: singular value decomposition
     vi: phân tích giá trị kỳ dị
+    tr: tekil değer ayrışımı
   forms:
     en: [singular value decompositions, SVD, reduced singular value decomposition]
+    tr: [indirgenmiş tekil değer ayrışımı]
   home: A1/13-svd/02-decomposition
   prerequisites: [singular-value, singular-vectors, orthogonal-matrix]
 - id: spectral-norm
   term:
     en: spectral norm
     vi: chuẩn phổ
+    tr: spektral norm
   forms:
     en: [spectral norms]
   home: A1/13-svd/04-norms
@@ -1033,6 +1165,7 @@
   term:
     en: Frobenius norm
     vi: chuẩn Frobenius
+    tr: Frobenius normu
   forms:
     en: [Frobenius norms]
   home: A1/13-svd/04-norms
@@ -1042,6 +1175,7 @@
   term:
     en: condition number
     vi: số điều kiện
+    tr: koşul sayısı
   forms:
     en: [condition numbers]
   home: A1/13-svd/04-norms
@@ -1050,16 +1184,20 @@
   term:
     en: pseudoinverse
     vi: giả nghịch đảo
+    tr: sözde ters
   forms:
     en: [pseudoinverses, Moore-Penrose inverse]
+    tr: [Moore-Penrose tersi]
   home: A1/13-svd/05-pseudoinverse
   prerequisites: [svd, orthogonal-projection]
 - id: stochastic-matrix
   term:
     en: stochastic matrix
     vi: ma trận ngẫu nhiên
+    tr: stokastik matris
   forms:
     en: [stochastic matrices, Markov matrix, Markov matrices]
+    tr: [Markov matrisi]
   home: A1/09-markov-graphs-odes/01-markov-chains
   prerequisites: [matrix, vector]
   mathlib: Matrix.colStochastic
@@ -1067,6 +1205,7 @@
   term:
     en: Markov chain
     vi: xích Markov
+    tr: Markov zinciri
   forms:
     en: [Markov chains]
   home: A1/09-markov-graphs-odes/01-markov-chains
@@ -1075,6 +1214,7 @@
   term:
     en: steady state
     vi: trạng thái dừng
+    tr: durağan durum
   forms:
     en: [steady states]
   home: A1/09-markov-graphs-odes/01-markov-chains
@@ -1083,19 +1223,23 @@
   term:
     en: regular chain
     vi: xích chính quy
+    tr: düzenli zincir
   forms:
     en: [regular chains, regular stochastic matrix]
+    tr: [düzenli stokastik matris]
   home: A1/09-markov-graphs-odes/01-markov-chains
   prerequisites: [markov-chain]
 - id: pagerank
   term:
     en: PageRank
+    tr: PageRank
   home: A1/09-markov-graphs-odes/02-pagerank
   prerequisites: [steady-state, adjacency-matrix]
 - id: incidence-matrix
   term:
     en: incidence matrix
     vi: ma trận liên thuộc
+    tr: geliş matrisi
   forms:
     en: [incidence matrices]
   home: A1/09-markov-graphs-odes/03-laplacian
@@ -1105,8 +1249,10 @@
   term:
     en: Laplacian matrix
     vi: ma trận Laplace
+    tr: Laplace matrisi
   forms:
     en: [Laplacian matrices, Laplacian, graph Laplacian]
+    tr: [Laplasyen, çizge Laplasyeni]
   home: A1/09-markov-graphs-odes/03-laplacian
   prerequisites: [incidence-matrix, adjacency-matrix, null-space]
   mathlib: SimpleGraph.lapMatrix
@@ -1114,6 +1260,7 @@
   term:
     en: matrix exponential
     vi: hàm mũ ma trận
+    tr: matris üsteli
   forms:
     en: [exponential of a matrix, matrix exponentials]
   home: A1/09-markov-graphs-odes/05-matrix-exponential
@@ -1123,14 +1270,17 @@
   term:
     en: stable
     vi: ổn định
+    tr: kararlı
   forms:
     en: [stability, stable system]
+    tr: [kararlılık]
   home: A1/09-markov-graphs-odes/06-stability
   prerequisites: [eigenvalue, matrix-exponential]
 - id: data-matrix
   term:
     en: data matrix
     vi: ma trận dữ liệu
+    tr: veri matrisi
   forms:
     en: [data matrices]
   home: A1/14-data-pca/01-data-matrix
@@ -1139,52 +1289,64 @@
   term:
     en: centred data
     vi: dữ liệu đã quy tâm
+    tr: merkezlenmiş veri
   forms:
     en: [centred data matrix, centring]
+    tr: [merkezleme]
   home: A1/14-data-pca/01-data-matrix
   prerequisites: [data-matrix]
 - id: sample-covariance
   term:
     en: sample covariance matrix
     vi: ma trận hiệp phương sai mẫu
+    tr: örneklem kovaryans matrisi
   forms:
     en: [covariance matrix, covariance matrices, sample covariance]
+    tr: [kovaryans matrisi, örneklem kovaryansı]
   home: A1/14-data-pca/02-covariance
   prerequisites: [centred-data, transpose, positive-semidefinite]
 - id: total-variance
   term:
     en: total variance
     vi: phương sai toàn phần
+    tr: toplam varyans
   home: A1/14-data-pca/02-covariance
   prerequisites: [sample-covariance, trace]
 - id: principal-direction
   term:
     en: principal direction
     vi: hướng chính
+    tr: temel doğrultu
   forms:
     en: [principal directions, principal component, principal components]
+    tr: [temel bileşen]
   home: A1/14-data-pca/03-principal-components
   prerequisites: [sample-covariance, eigenvector, rayleigh-quotient]
 - id: principal-score
   term:
     en: score
     vi: điểm thành phần chính
+    tr: skor
   forms:
     en: [scores, principal component score]
+    tr: [temel bileşen skoru]
   home: A1/14-data-pca/03-principal-components
   prerequisites: [principal-direction]
 - id: explained-variance
   term:
     en: explained variance
     vi: phương sai giải thích được
+    tr: açıklanan varyans
   forms:
     en: [share of the variance]
+    tr: [varyansın payı]
   home: A1/14-data-pca/03-principal-components
   prerequisites: [principal-direction]
 - id: direct-sum-family
   term:
     en: direct sum of subspaces
     vi: tổng trực tiếp của các không gian con
+    tr: alt uzayların direkt toplamı
   forms:
     en: [direct sums of subspaces]
   home: A2/04-invariant-subspaces/01-inv-direct-sums
@@ -1194,6 +1356,7 @@
   term:
     en: external direct sum
     vi: tổng trực tiếp ngoài
+    tr: dış direkt toplam
   forms:
     en: [external direct sums]
   home: A2/04-invariant-subspaces/01-inv-direct-sums
@@ -1202,8 +1365,10 @@
   term:
     en: complement
     vi: phần bù
+    tr: tümleyen
   forms:
     en: [complements, complementary subspace, complementary subspaces]
+    tr: [tümleyen alt uzay]
   home: A2/04-invariant-subspaces/02-inv-projections
   prerequisites: [direct-sum, basis]
   mathlib: Submodule.exists_isCompl
@@ -1211,6 +1376,7 @@
   term:
     en: projection
     vi: phép chiếu
+    tr: izdüşüm
   forms:
     en: [projections]
   home: A2/04-invariant-subspaces/02-inv-projections
@@ -1220,6 +1386,7 @@
   term:
     en: invariant subspace
     vi: không gian con bất biến
+    tr: değişmez alt uzay
   forms:
     en: [invariant subspaces]
   home: A2/04-invariant-subspaces/03-inv-invariant
@@ -1229,6 +1396,7 @@
   term:
     en: restriction
     vi: thu hẹp
+    tr: kısıtlama
   forms:
     en: [restrictions]
   home: A2/04-invariant-subspaces/03-inv-invariant
@@ -1237,6 +1405,7 @@
   term:
     en: quotient operator
     vi: toán tử thương
+    tr: bölüm operatörü
   forms:
     en: [quotient operators]
   home: A2/04-invariant-subspaces/04-inv-block-triangular
@@ -1245,6 +1414,7 @@
   term:
     en: flag
     vi: cờ
+    tr: bayrak
   forms:
     en: [flags]
   home: A2/04-invariant-subspaces/05-inv-triangularization
@@ -1253,6 +1423,7 @@
   term:
     en: triangularizable
     vi: tam giác hóa được
+    tr: üçgenleştirilebilir
   forms:
     en: [triangularizable operator, triangularizable matrix]
   home: A2/04-invariant-subspaces/05-inv-triangularization
@@ -1261,6 +1432,7 @@
   term:
     en: characteristic
     vi: đặc số
+    tr: karakteristik
   home: A2/01-vector-spaces/01-fld-fields
   prerequisites: [field, prime]
   mathlib: CharP
@@ -1268,6 +1440,7 @@
   term:
     en: prime field
     vi: trường nguyên tố
+    tr: asal cisim
   forms:
     en: [prime fields]
   home: A2/01-vector-spaces/01-fld-fields
@@ -1276,8 +1449,10 @@
   term:
     en: independent family
     vi: họ độc lập tuyến tính
+    tr: bağımsız aile
   forms:
     en: [independent families, linearly independent family]
+    tr: [doğrusal bağımsız aile]
   home: A2/01-vector-spaces/03-fld-families
   prerequisites: [linear-independence, indexed-family]
   mathlib: LinearIndependent
@@ -1285,6 +1460,7 @@
   term:
     en: chain
     vi: xích
+    tr: zincir
   forms:
     en: [chains]
   home: A2/01-vector-spaces/04-fld-zorn
@@ -1294,6 +1470,7 @@
   term:
     en: Zorn's lemma
     vi: bổ đề Zorn
+    tr: Zorn lemması
   home: A2/01-vector-spaces/04-fld-zorn
   prerequisites: [chain-in-order, upper-bound, maximal-element]
   mathlib: zorn_subset
@@ -1301,6 +1478,7 @@
   term:
     en: Hamel basis
     vi: cơ sở Hamel
+    tr: Hamel tabanı
   forms:
     en: [Hamel bases]
   home: A2/01-vector-spaces/04-fld-zorn
@@ -1310,6 +1488,7 @@
   term:
     en: infinite-dimensional
     vi: vô hạn chiều
+    tr: sonsuz boyutlu
   home: A2/01-vector-spaces/05-fld-dimension
   prerequisites: [dimension, cardinality]
   mathlib: Module.rank
@@ -1317,6 +1496,7 @@
   term:
     en: space of linear maps
     vi: không gian các ánh xạ tuyến tính
+    tr: doğrusal dönüşümler uzayı
   forms:
     en: [spaces of linear maps]
   home: A2/01-vector-spaces/06-fld-hom
@@ -1326,6 +1506,7 @@
   term:
     en: restriction of scalars
     vi: thu hẹp vô hướng
+    tr: skalerlerin kısıtlanması
   home: A2/01-vector-spaces/07-fld-change-of-field
   prerequisites: [vector-space, field]
   mathlib: Module.compHom
@@ -1333,6 +1514,7 @@
   term:
     en: degree of the extension
     vi: bậc của mở rộng
+    tr: genişlemenin derecesi
   forms:
     en: [degree of an extension, degree of a field extension]
   home: A2/01-vector-spaces/07-fld-change-of-field
@@ -1344,9 +1526,11 @@
   term:
     en: Hermitian inner product
     vi: tích trong Hermite
+    tr: Hermitsel iç çarpım
   forms:
     en: [Hermitian inner products, complex inner product space, complex inner product spaces, complex inner product]
     vi: [không gian tích trong phức]
+    tr: [karmaşık iç çarpım, karmaşık iç çarpım uzayı]
   home: A2/08-complex-inner-products/01-cip-hermitian
   prerequisites: [inner-product, complex-conjugate, modulus]
   mathlib: InnerProductSpace
@@ -1354,6 +1538,7 @@
   term:
     en: conjugate transpose
     vi: chuyển vị liên hợp
+    tr: eşlenik devrik
   forms:
     en: [conjugate transposes]
   home: A2/08-complex-inner-products/01-cip-hermitian
@@ -1363,9 +1548,11 @@
   term:
     en: Riesz representation
     vi: biểu diễn Riesz
+    tr: Riesz temsili
   forms:
     en: [Riesz vector, Riesz vectors, Riesz representation theorem]
     vi: [vectơ Riesz]
+    tr: [Riesz vektörü, Riesz temsil teoremi]
   home: A2/08-complex-inner-products/03-cip-riesz
   prerequisites: [hermitian-inner-product, orthonormal-basis]
   mathlib: InnerProductSpace.toDual
@@ -1373,6 +1560,7 @@
   term:
     en: adjoint
     vi: toán tử liên hợp
+    tr: eşlenik operatör
   forms:
     en: [adjoints, adjoint operator, adjoint map]
   home: A2/08-complex-inner-products/04-cip-adjoint
@@ -1382,9 +1570,11 @@
   term:
     en: unitary operator
     vi: toán tử unita
+    tr: üniter operatör
   forms:
     en: [unitary operators, unitary matrix, unitary matrices, unitary]
     vi: [ma trận unita]
+    tr: [üniter matris, üniter]
   home: A2/08-complex-inner-products/05-cip-unitary
   prerequisites: [adjoint-operator, orthogonal-matrix]
   mathlib: Matrix.unitaryGroup
@@ -1392,9 +1582,11 @@
   term:
     en: self-adjoint
     vi: tự liên hợp
+    tr: öz-eşlenik
   forms:
     en: [self-adjoint operator, self-adjoint operators, Hermitian matrix, Hermitian matrices]
     vi: [ma trận Hermite]
+    tr: [Hermitsel matris]
   home: A2/08-complex-inner-products/06-cip-self-adjoint
   prerequisites: [adjoint-operator, symmetric-matrix]
   mathlib: IsSelfAdjoint
@@ -1402,6 +1594,7 @@
   term:
     en: discrete Fourier transform
     vi: biến đổi Fourier rời rạc
+    tr: ayrık Fourier dönüşümü
   forms:
     en: [discrete Fourier transforms, DFT]
   home: A2/08-complex-inner-products/07-cip-fourier
@@ -1410,8 +1603,10 @@
   term:
     en: bilinear map
     vi: ánh xạ song tuyến tính
+    tr: çift doğrusal dönüşüm
   forms:
     en: [bilinear maps, bilinear]
+    tr: [çift doğrusal]
   home: A2/11-tensor-products/01-tp-problem
   prerequisites: [linear-map, vector-space]
   mathlib: LinearMap.mk₂
@@ -1419,6 +1614,7 @@
   term:
     en: tensor product
     vi: tích tensor
+    tr: tensör çarpımı
   forms:
     en: [tensor products]
   home: A2/11-tensor-products/02-tp-construction
@@ -1428,6 +1624,7 @@
   term:
     en: pure tensor
     vi: tensor thuần
+    tr: saf tensör
   forms:
     en: [pure tensors]
   home: A2/11-tensor-products/02-tp-construction
@@ -1437,6 +1634,7 @@
   term:
     en: tensor rank
     vi: hạng tensor
+    tr: tensör rankı
   forms:
     en: [rank of a tensor]
   home: A2/11-tensor-products/03-tp-bases
@@ -1445,12 +1643,14 @@
   term:
     en: exponent of matrix multiplication
     vi: số mũ của phép nhân ma trận
+    tr: matris çarpımının üssü
   home: A2/11-tensor-products/07-tp-rank
   prerequisites: [tensor-rank, matrix-product]
 - id: kronecker-product
   term:
     en: Kronecker product
     vi: tích Kronecker
+    tr: Kronecker çarpımı
   forms:
     en: [Kronecker products]
   home: A2/11-tensor-products/04-tp-kronecker
@@ -1460,6 +1660,7 @@
   term:
     en: tensor contraction
     vi: phép co tensor
+    tr: tensör daralması
   forms:
     en: [tensor contractions]
   home: A2/11-tensor-products/05-tp-hom
@@ -1469,6 +1670,7 @@
   term:
     en: complexification
     vi: phức hóa
+    tr: karmaşıklaştırma
   forms:
     en: [complexifications]
   home: A2/11-tensor-products/06-tp-extension
@@ -1478,6 +1680,7 @@
   term:
     en: coset
     vi: lớp kề
+    tr: yan küme
   forms:
     en: [cosets]
   home: A2/02-quotients/01-quo-cosets
@@ -1486,6 +1689,7 @@
   term:
     en: quotient space
     vi: không gian thương
+    tr: bölüm uzayı
   forms:
     en: [quotient spaces]
   home: A2/02-quotients/02-quo-quotient-space
@@ -1495,6 +1699,7 @@
   term:
     en: quotient map
     vi: ánh xạ thương
+    tr: bölüm dönüşümü
   forms:
     en: [quotient maps]
   home: A2/02-quotients/02-quo-quotient-space
@@ -1504,12 +1709,14 @@
   term:
     en: codimension
     vi: đối chiều
+    tr: eş boyut
   home: A2/02-quotients/05-quo-codimension
   prerequisites: [quotient-space, dimension]
 - id: exact-sequence
   term:
     en: exact sequence
     vi: dãy khớp
+    tr: tam dizi
   forms:
     en: [exact sequences]
   home: A2/02-quotients/06-quo-exact-sequences
@@ -1519,6 +1726,7 @@
   term:
     en: short exact sequence
     vi: dãy khớp ngắn
+    tr: kısa tam dizi
   forms:
     en: [short exact sequences]
   home: A2/02-quotients/06-quo-exact-sequences
@@ -1528,17 +1736,21 @@
   term:
     en: Schur form
     vi: dạng Schur
+    tr: Schur biçimi
   forms:
     en: [Schur forms, Schur decomposition, Schur triangular form]
+    tr: [Schur ayrışımı, Schur üçgen biçimi]
   home: A2/09-spectral/01-spec-schur
   prerequisites: [unitary-operator, triangularizable, flag]
 - id: normal-operator
   term:
     en: normal operator
     vi: toán tử chuẩn tắc
+    tr: normal operatör
   forms:
     en: [normal operators, normal, normal matrix, normal matrices]
     vi: [ma trận chuẩn tắc]
+    tr: [normal matris]
   home: A2/09-spectral/02-spec-normal
   prerequisites: [adjoint-operator, self-adjoint-operator, unitary-operator]
   mathlib: IsStarNormal
@@ -1547,6 +1759,7 @@
   term:
     en: positive operator
     vi: toán tử dương
+    tr: pozitif operatör
   forms:
     en: [positive operators, positive]
   home: A2/09-spectral/06-spec-positive
@@ -1556,8 +1769,10 @@
   term:
     en: square root of an operator
     vi: căn bậc hai của toán tử
+    tr: operatörün karekökü
   forms:
     en: [square root, square roots, positive square root]
+    tr: [pozitif karekök]
   home: A2/09-spectral/06-spec-positive
   prerequisites: [positive-operator, spectral-decomposition]
   mathlib: CFC.sqrt
@@ -1565,16 +1780,20 @@
   term:
     en: polar decomposition
     vi: phân tích cực
+    tr: kutupsal ayrışım
   forms:
     en: [polar decompositions, polar factor, polar factors]
+    tr: [kutupsal çarpan]
   home: A2/09-spectral/07-spec-polar-svd
   prerequisites: [unitary-operator, operator-square-root, svd]
 - id: multilinear-map
   term:
     en: multilinear map
     vi: ánh xạ đa tuyến tính
+    tr: çok doğrusal dönüşüm
   forms:
     en: [multilinear maps, k-linear map, multilinear form]
+    tr: [k-doğrusal dönüşüm, çok doğrusal form]
   home: A2/12-exterior-algebra/01-wedge-multilinear
   prerequisites: [bilinear-map]
   mathlib: MultilinearMap
@@ -1582,6 +1801,7 @@
   term:
     en: alternating map
     vi: ánh xạ thay phiên
+    tr: alterne dönüşüm
   forms:
     en: [alternating maps, alternating]
   home: A2/12-exterior-algebra/01-wedge-multilinear
@@ -1591,6 +1811,7 @@
   term:
     en: exterior power
     vi: lũy thừa ngoài
+    tr: dış kuvvet
   forms:
     en: [exterior powers]
   home: A2/12-exterior-algebra/02-wedge-powers
@@ -1600,6 +1821,7 @@
   term:
     en: exterior product
     vi: tích ngoài
+    tr: dış çarpım
   home: A2/12-exterior-algebra/04-wedge-algebra
   prerequisites: [exterior-power]
   mathlib: ExteriorAlgebra.ιMulti
@@ -1607,6 +1829,7 @@
   term:
     en: exterior algebra
     vi: đại số ngoài
+    tr: dış cebir
   home: A2/12-exterior-algebra/04-wedge-algebra
   prerequisites: [exterior-product]
   mathlib: ExteriorAlgebra
@@ -1614,20 +1837,24 @@
   term:
     en: decomposable k-vector
     vi: k-vectơ khả phân
+    tr: ayrışabilir k-vektör
   forms:
     en: [decomposable]
+    tr: [ayrışabilir]
   home: A2/12-exterior-algebra/05-wedge-plucker
   prerequisites: [exterior-power]
 - id: plucker-coordinates
   term:
     en: Plücker coordinates
     vi: tọa độ Plücker
+    tr: Plücker koordinatları
   home: A2/12-exterior-algebra/05-wedge-plucker
   prerequisites: [exterior-power, subspace, determinant]
 - id: hodge-star
   term:
     en: Hodge star
     vi: toán tử sao Hodge
+    tr: Hodge yıldızı
   home: A2/12-exterior-algebra/06-wedge-volume
   prerequisites: [exterior-power, inner-product, orthonormal-basis]
   mathlib: exteriorPower.hodgeStar
@@ -1635,6 +1862,7 @@
   term:
     en: symmetric power
     vi: lũy thừa đối xứng
+    tr: simetrik kuvvet
   forms:
     en: [symmetric powers]
   home: A2/12-exterior-algebra/07-wedge-symmetric
@@ -1644,6 +1872,7 @@
   term:
     en: irreducible polynomial
     vi: đa thức bất khả quy
+    tr: indirgenemez polinom
   forms:
     en: [irreducible polynomials, irreducible]
   home: A2/05-polynomials-of-operators/01-minp-polynomials
@@ -1653,8 +1882,10 @@
   term:
     en: polynomial of the operator
     vi: đa thức của toán tử
+    tr: operatörün polinomu
   forms:
     en: [polynomial of an operator, polynomials of operators, polynomial of a matrix]
+    tr: [matrisin polinomu]
   home: A2/05-polynomials-of-operators/02-minp-evaluation
   prerequisites: [polynomial, linear-map, matrix-product]
   mathlib: Polynomial.aeval
@@ -1662,6 +1893,7 @@
   term:
     en: minimal polynomial
     vi: đa thức tối tiểu
+    tr: minimal polinom
   forms:
     en: [minimal polynomials]
   home: A2/05-polynomials-of-operators/03-minp-minimal-polynomial
@@ -1671,8 +1903,10 @@
   term:
     en: nilpotent operator
     vi: toán tử lũy linh
+    tr: nilpotent operatör
   forms:
     en: [nilpotent operators, nilpotent, nilpotent matrix, nilpotent matrices]
+    tr: [nilpotent matris]
   home: A2/05-polynomials-of-operators/03-minp-minimal-polynomial
   prerequisites: [linear-map, minimal-polynomial]
   mathlib: IsNilpotent
@@ -1680,6 +1914,7 @@
   term:
     en: semisimple operator
     vi: toán tử nửa đơn
+    tr: yarı basit operatör
   forms:
     en: [semisimple operators, semisimple]
   home: A2/05-polynomials-of-operators/07-minp-jordan-chevalley
@@ -1689,6 +1924,7 @@
   term:
     en: Jordan-Chevalley decomposition
     vi: phân tích Jordan-Chevalley
+    tr: Jordan-Chevalley ayrışımı
   forms:
     en: [Jordan-Chevalley decompositions]
   home: A2/05-polynomials-of-operators/07-minp-jordan-chevalley
@@ -1698,6 +1934,7 @@
   term:
     en: linear functional
     vi: phiếm hàm tuyến tính
+    tr: doğrusal fonksiyonel
   forms:
     en: [linear functionals]
   home: A2/03-duality/01-dual-functionals
@@ -1707,6 +1944,7 @@
   term:
     en: dual space
     vi: không gian đối ngẫu
+    tr: dual uzay
   forms:
     en: [dual spaces]
   home: A2/03-duality/01-dual-functionals
@@ -1716,6 +1954,7 @@
   term:
     en: dual basis
     vi: cơ sở đối ngẫu
+    tr: dual taban
   forms:
     en: [dual bases]
   home: A2/03-duality/02-dual-basis
@@ -1725,6 +1964,7 @@
   term:
     en: double dual
     vi: không gian song đối ngẫu
+    tr: ikinci dual
   forms:
     en: [double duals]
   home: A2/03-duality/03-dual-double-dual
@@ -1734,6 +1974,7 @@
   term:
     en: annihilator
     vi: linh hóa tử
+    tr: sıfırlayan
   forms:
     en: [annihilators]
   home: A2/03-duality/04-dual-annihilators
@@ -1743,6 +1984,7 @@
   term:
     en: dual map
     vi: ánh xạ đối ngẫu
+    tr: dual dönüşüm
   forms:
     en: [dual maps]
   home: A2/03-duality/05-dual-map
@@ -1752,6 +1994,7 @@
   term:
     en: Lagrange basis
     vi: cơ sở Lagrange
+    tr: Lagrange tabanı
   forms:
     en: [Lagrange bases]
   home: A2/03-duality/07-dual-interpolation
@@ -1762,9 +2005,11 @@
   term:
     en: bilinear form
     vi: dạng song tuyến tính
+    tr: çift doğrusal form
   forms:
     en: [bilinear forms, matrix of the form, matrix of a bilinear form]
     vi: [ma trận của dạng]
+    tr: [formun matrisi]
   home: A2/10-forms/01-form-bilinear
   prerequisites: [vector-space, field, basis]
   mathlib: LinearMap.BilinForm
@@ -1772,6 +2017,7 @@
   term:
     en: congruent matrices
     vi: ma trận tương đẳng
+    tr: kongrüent matrisler
   forms:
     en: [congruent matrix]
   home: A2/10-forms/01-form-bilinear
@@ -1780,9 +2026,11 @@
   term:
     en: nondegenerate form
     vi: dạng không suy biến
+    tr: dejenere olmayan form
   forms:
     en: [nondegenerate forms, nondegenerate, radical, radical of a form]
     vi: [căn]
+    tr: [dejenere olmayan, radikal, formun radikali]
   home: A2/10-forms/01-form-bilinear
   prerequisites: [bilinear-form]
   mathlib: LinearMap.BilinForm.Nondegenerate
@@ -1791,6 +2039,7 @@
   term:
     en: quadratic form over a field
     vi: dạng toàn phương trên một trường
+    tr: cisim üzerinde kuadratik form
   forms:
     en: [quadratic forms over a field]
   home: A2/10-forms/03-form-quadratic
@@ -1800,14 +2049,17 @@
   term:
     en: signature
     vi: ký số
+    tr: imza
   forms:
     en: [signatures, signature of a quadratic form, law of inertia]
+    tr: [eylemsizlik yasası]
   home: A2/10-forms/04-form-inertia
   prerequisites: [quadratic-form-field, symmetric-matrix]
 - id: alternating-form
   term:
     en: alternating form
     vi: dạng thay phiên
+    tr: alterne form
   forms:
     en: [alternating forms]
   home: A2/10-forms/06-form-alternating
@@ -1817,6 +2069,7 @@
   term:
     en: symplectic basis
     vi: cơ sở symplectic
+    tr: simplektik taban
   forms:
     en: [symplectic bases]
   home: A2/10-forms/06-form-alternating
@@ -1825,6 +2078,7 @@
   term:
     en: Hermitian form
     vi: dạng Hermite
+    tr: Hermitsel form
   forms:
     en: [Hermitian forms]
   home: A2/10-forms/07-form-hermitian
@@ -1833,6 +2087,7 @@
   term:
     en: generalized eigenvector
     vi: vectơ riêng suy rộng
+    tr: genelleştirilmiş özvektör
   forms:
     en: [generalized eigenvectors]
   home: A2/06-jordan-form/01-jor-generalized
@@ -1842,6 +2097,7 @@
   term:
     en: generalized eigenspace
     vi: không gian riêng suy rộng
+    tr: genelleştirilmiş özuzay
   forms:
     en: [generalized eigenspaces]
   home: A2/06-jordan-form/01-jor-generalized
@@ -1851,6 +2107,7 @@
   term:
     en: dot diagram
     vi: biểu đồ điểm
+    tr: nokta diyagramı
   forms:
     en: [dot diagrams]
   home: A2/06-jordan-form/03-jor-nilpotent
@@ -1860,15 +2117,18 @@
   term:
     en: Jordan chain
     vi: xích Jordan
+    tr: Jordan zinciri
   forms:
     en: [Jordan chains, chain basis, chain bases]
     vi: [cơ sở xích]
+    tr: [zincir bazı]
   home: A2/06-jordan-form/03-jor-nilpotent
   prerequisites: [nilpotent-operator, eigenvector, basis]
 - id: jordan-block
   term:
     en: Jordan block
     vi: khối Jordan
+    tr: Jordan bloğu
   forms:
     en: [Jordan blocks]
   home: A2/06-jordan-form/04-jor-existence
@@ -1877,24 +2137,29 @@
   term:
     en: Jordan form
     vi: dạng Jordan
+    tr: Jordan biçimi
   forms:
     en: [Jordan forms, Jordan matrix, Jordan matrices, Jordan basis, Jordan normal form]
     vi: [ma trận Jordan]
+    tr: [Jordan matrisi, Jordan bazı, Jordan normal biçimi]
   home: A2/06-jordan-form/04-jor-existence
   prerequisites: [jordan-block, generalized-eigenspace, similar-matrices, direct-sum]
 - id: real-jordan-form
   term:
     en: real Jordan form
     vi: dạng Jordan thực
+    tr: gerçek Jordan biçimi
   forms:
     en: [real Jordan forms, real Jordan block, real Jordan blocks]
     vi: [khối Jordan thực]
+    tr: [gerçek Jordan bloğu]
   home: A2/06-jordan-form/07-jor-functions
   prerequisites: [jordan-form, complexification]
 - id: symmetry
   term:
     en: symmetry
     vi: phép đối xứng
+    tr: simetri
   forms:
     en: [symmetries]
   home: A3/01-symmetries/01-grp-symmetries
@@ -1903,14 +2168,17 @@
   term:
     en: binary operation
     vi: phép toán hai ngôi
+    tr: ikili işlem
   forms:
     en: [binary operations, operation]
+    tr: [işlem]
   home: A3/01-symmetries/02-grp-axioms
   prerequisites: [function, cartesian-product]
 - id: group
   term:
     en: group
     vi: nhóm
+    tr: grup
   forms:
     en: [groups]
   home: A3/01-symmetries/02-grp-axioms
@@ -1920,8 +2188,10 @@
   term:
     en: abelian group
     vi: nhóm abel
+    tr: değişmeli grup
   forms:
     en: [abelian groups, abelian]
+    tr: [değişmeli]
   home: A3/01-symmetries/02-grp-axioms
   prerequisites: [group]
   mathlib: CommGroup
@@ -1929,8 +2199,10 @@
   term:
     en: order of a group
     vi: cấp của nhóm
+    tr: grubun mertebesi
   forms:
     en: [order, orders of groups]
+    tr: [mertebe]
   home: A3/01-symmetries/02-grp-axioms
   prerequisites: [group, cardinality]
   mathlib: Nat.card
@@ -1938,6 +2210,7 @@
   term:
     en: Cayley table
     vi: bảng Cayley
+    tr: Cayley tablosu
   forms:
     en: [Cayley tables]
   home: A3/01-symmetries/02-grp-axioms
@@ -1946,6 +2219,7 @@
   term:
     en: group of units
     vi: nhóm các phần tử khả nghịch modulo n
+    tr: birimler grubu
   forms:
     en: [groups of units]
     vi: [nhóm các phần tử khả nghịch]
@@ -1956,6 +2230,7 @@
   term:
     en: general linear group
     vi: nhóm tuyến tính tổng quát
+    tr: genel doğrusal grup
   forms:
     en: [general linear groups]
   home: A3/01-symmetries/03-grp-examples
@@ -1965,6 +2240,7 @@
   term:
     en: Klein four-group
     vi: nhóm bốn Klein
+    tr: Klein dörtlü grubu
   forms:
     en: [four-group]
   home: A3/01-symmetries/03-grp-examples
@@ -1974,6 +2250,7 @@
   term:
     en: dihedral group
     vi: nhóm nhị diện
+    tr: dihedral grup
   forms:
     en: [dihedral groups]
   home: A3/01-symmetries/04-grp-dihedral
@@ -1983,6 +2260,7 @@
   term:
     en: symmetric group
     vi: nhóm đối xứng
+    tr: simetrik grup
   forms:
     en: [symmetric groups]
   home: A3/01-symmetries/05-grp-permutations
@@ -1992,9 +2270,11 @@
   term:
     en: order of an element
     vi: cấp của phần tử
+    tr: elemanın mertebesi
   forms:
     en: [order, orders of elements]
     vi: [cấp]
+    tr: [mertebe]
   home: A3/01-symmetries/06-grp-order
   prerequisites: [group]
   mathlib: orderOf
@@ -2002,9 +2282,11 @@
   term:
     en: isomorphism of groups
     vi: đẳng cấu nhóm
+    tr: grup izomorfizması
   forms:
     en: [isomorphism, isomorphisms, isomorphic]
     vi: [đẳng cấu]
+    tr: [izomorfizma, izomorf]
   home: A3/01-symmetries/07-grp-isomorphic
   prerequisites: [group, bijective]
   mathlib: MulEquiv
@@ -2012,6 +2294,7 @@
   term:
     en: subgroup
     vi: nhóm con
+    tr: alt grup
   forms:
     en: [subgroups]
   home: A3/02-subgroups-cosets/01-cos-subgroups
@@ -2021,6 +2304,7 @@
   term:
     en: subgroup generated by a set
     vi: nhóm con sinh bởi một tập
+    tr: üretilen alt grup
   forms:
     en: [subgroup generated by, generated subgroup, generated subgroups]
     vi: [nhóm con sinh bởi]
@@ -2031,9 +2315,11 @@
   term:
     en: cyclic group
     vi: nhóm cyclic
+    tr: devirli grup
   forms:
     en: [cyclic groups, cyclic subgroup, cyclic subgroups, cyclic]
     vi: [nhóm con cyclic]
+    tr: [devirli alt grup, devirli]
   home: A3/02-subgroups-cosets/02-cos-cyclic
   prerequisites: [subgroup-generated, order-of-element]
   mathlib: IsCyclic
@@ -2041,6 +2327,7 @@
   term:
     en: Cayley graph
     vi: đồ thị Cayley
+    tr: Cayley çizgesi
   forms:
     en: [Cayley graphs]
   home: A3/02-subgroups-cosets/03-cos-cayley-graphs
@@ -2049,6 +2336,7 @@
   term:
     en: quaternion group
     vi: nhóm quaternion
+    tr: kuaterniyon grubu
   forms:
     en: [quaternion groups]
   home: A3/02-subgroups-cosets/03-cos-cayley-graphs
@@ -2058,9 +2346,11 @@
   term:
     en: coset of a subgroup
     vi: lớp kề của nhóm con
+    tr: alt grubun yan kümesi
   forms:
     en: [left coset, left cosets, right coset, right cosets]
     vi: [lớp kề trái, lớp kề phải]
+    tr: [sol yan küme, sağ yan küme]
   home: A3/02-subgroups-cosets/04-cos-cosets
   prerequisites: [subgroup, equivalence-relation]
   mathlib: QuotientGroup.leftRel
@@ -2068,9 +2358,11 @@
   term:
     en: index of a subgroup
     vi: chỉ số của nhóm con
+    tr: alt grubun indeksi
   forms:
     en: [index, indices]
     vi: [chỉ số]
+    tr: [indeks]
   home: A3/02-subgroups-cosets/04-cos-cosets
   prerequisites: [subgroup-coset]
   mathlib: Subgroup.index
@@ -2078,6 +2370,7 @@
   term:
     en: lattice of subgroups
     vi: dàn các nhóm con
+    tr: alt grup kafesi
   forms:
     en: [subgroup lattice, lattices of subgroups]
   home: A3/02-subgroups-cosets/07-cos-lattice
@@ -2086,8 +2379,10 @@
   term:
     en: homomorphism
     vi: đồng cấu
+    tr: homomorfizma
   forms:
     en: [homomorphisms, group homomorphism, group homomorphisms]
+    tr: [grup homomorfizması]
   home: A3/03-homomorphisms-quotients/01-hom-homomorphisms
   prerequisites: [group]
   mathlib: MonoidHom
@@ -2095,9 +2390,11 @@
   term:
     en: kernel of a homomorphism
     vi: hạt nhân của đồng cấu
+    tr: homomorfizmanın çekirdeği
   forms:
     en: [kernel, kernels]
     vi: [hạt nhân]
+    tr: [çekirdek]
   home: A3/03-homomorphisms-quotients/01-hom-homomorphisms
   prerequisites: [group-homomorphism]
   mathlib: MonoidHom.ker
@@ -2105,8 +2402,10 @@
   term:
     en: automorphism
     vi: tự đẳng cấu
+    tr: otomorfizma
   forms:
     en: [automorphisms, automorphism group]
+    tr: [otomorfizma grubu]
   home: A3/03-homomorphisms-quotients/02-hom-automorphisms
   prerequisites: [group-isomorphism]
   mathlib: MulAut
@@ -2114,6 +2413,7 @@
   term:
     en: inner automorphism
     vi: tự đẳng cấu trong
+    tr: iç otomorfizma
   forms:
     en: [inner automorphisms]
   home: A3/03-homomorphisms-quotients/02-hom-automorphisms
@@ -2123,9 +2423,11 @@
   term:
     en: conjugate
     vi: liên hợp
+    tr: eşlenik
   forms:
     en: [conjugates, conjugation, conjugate elements, Conjugation]
     vi: [phép liên hợp]
+    tr: [eşlenik elemanlar, eşleme]
   home: A3/03-homomorphisms-quotients/02-hom-automorphisms
   prerequisites: [group]
   mathlib: IsConj
@@ -2133,9 +2435,11 @@
   term:
     en: center
     vi: tâm của nhóm
+    tr: merkez
   forms:
     en: [centers, center of a group]
     vi: [tâm]
+    tr: [grubun merkezi]
   home: A3/03-homomorphisms-quotients/02-hom-automorphisms
   prerequisites: [subgroup]
   mathlib: Subgroup.center
@@ -2143,6 +2447,7 @@
   term:
     en: normal subgroup
     vi: nhóm con chuẩn tắc
+    tr: normal alt grup
   forms:
     en: [normal subgroups]
   home: A3/03-homomorphisms-quotients/03-hom-normal
@@ -2152,6 +2457,7 @@
   term:
     en: quotient group
     vi: nhóm thương
+    tr: bölüm grubu
   forms:
     en: [quotient groups]
   home: A3/03-homomorphisms-quotients/04-hom-quotients
@@ -2161,6 +2467,7 @@
   term:
     en: commutator
     vi: hoán tử
+    tr: komütatör
   forms:
     en: [commutators]
   home: A3/03-homomorphisms-quotients/07-hom-abelianization
@@ -2170,6 +2477,7 @@
   term:
     en: commutator subgroup
     vi: nhóm con hoán tử
+    tr: komütatör alt grubu
   forms:
     en: [commutator subgroups]
   home: A3/03-homomorphisms-quotients/07-hom-abelianization
@@ -2179,6 +2487,7 @@
   term:
     en: abelianization
     vi: abel hóa
+    tr: değişmelileştirme
   forms:
     en: [abelianizations]
   home: A3/03-homomorphisms-quotients/07-hom-abelianization
@@ -2188,9 +2497,11 @@
   term:
     en: group action
     vi: tác động nhóm
+    tr: grup etkisi
   forms:
     en: [action, actions, group actions]
     vi: [tác động]
+    tr: [etki]
   home: A3/04-group-actions/01-act-actions
   prerequisites: [group, symmetric-group]
   mathlib: MulAction
@@ -2198,9 +2509,11 @@
   term:
     en: faithful action
     vi: tác động trung thành
+    tr: sadık etki
   forms:
     en: [faithful, faithful actions]
     vi: [trung thành]
+    tr: [sadık]
   home: A3/04-group-actions/01-act-actions
   prerequisites: [group-action, group-kernel]
   mathlib: FaithfulSMul
@@ -2208,6 +2521,7 @@
   term:
     en: orbit
     vi: quỹ đạo
+    tr: yörünge
   forms:
     en: [orbits]
   home: A3/04-group-actions/02-act-orbits
@@ -2217,6 +2531,7 @@
   term:
     en: stabilizer
     vi: nhóm con ổn định
+    tr: sabitleyen
   forms:
     en: [stabilizers]
   home: A3/04-group-actions/02-act-orbits
@@ -2226,6 +2541,7 @@
   term:
     en: fixed-point set
     vi: tập điểm bất động
+    tr: sabit noktalar kümesi
   forms:
     en: [fixed-point sets]
   home: A3/04-group-actions/02-act-orbits
@@ -2235,9 +2551,11 @@
   term:
     en: transitive action
     vi: tác động bắc cầu
+    tr: geçişli etki
   forms:
     en: [transitive, transitive actions, transitively]
     vi: [bắc cầu]
+    tr: [geçişli]
   home: A3/04-group-actions/02-act-orbits
   prerequisites: [orbit]
   mathlib: MulAction.IsPretransitive
@@ -2245,6 +2563,7 @@
   term:
     en: conjugacy class
     vi: lớp liên hợp
+    tr: eşlenik sınıfı
   forms:
     en: [conjugacy classes]
   home: A3/04-group-actions/05-act-class-equation
@@ -2254,6 +2573,7 @@
   term:
     en: centralizer
     vi: tâm hóa tử
+    tr: merkezleyen
   forms:
     en: [centralizers]
   home: A3/04-group-actions/05-act-class-equation
@@ -2263,6 +2583,7 @@
   term:
     en: normalizer
     vi: chuẩn hóa tử
+    tr: normalleyen
   forms:
     en: [normalizers]
   home: A3/04-group-actions/05-act-class-equation
@@ -2272,6 +2593,7 @@
   term:
     en: class equation
     vi: phương trình lớp
+    tr: sınıf denklemi
   forms:
     en: [class equations]
   home: A3/04-group-actions/05-act-class-equation
@@ -2281,6 +2603,7 @@
   term:
     en: p-group
     vi: p-nhóm
+    tr: p-grubu
   forms:
     en: [p-groups]
   home: A3/04-group-actions/05-act-class-equation
@@ -2290,8 +2613,10 @@
   term:
     en: Burnside's lemma
     vi: bổ đề Burnside
+    tr: Burnside lemması
   forms:
     en: [orbit-counting theorem, Cauchy-Frobenius lemma]
+    tr: [yörünge sayma teoremi, Cauchy-Frobenius lemması]
   home: A3/04-group-actions/06-act-counting
   prerequisites: [orbit, fixed-point-set, stabilizer]
   mathlib: MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group
@@ -2299,8 +2624,10 @@
   term:
     en: Sylow p-subgroup
     vi: p-nhóm con Sylow
+    tr: Sylow p-alt grubu
   forms:
     en: [Sylow subgroup, Sylow subgroups, Sylow p-subgroups]
+    tr: [Sylow alt grubu]
   home: A3/05-sylow/01-syl-question
   prerequisites: [p-group, subgroup, group-order]
   mathlib: Sylow
@@ -2308,22 +2635,27 @@
   term:
     en: number of Sylow p-subgroups
     vi: số p-nhóm con Sylow
+    tr: Sylow p-alt gruplarının sayısı
   home: A3/05-sylow/01-syl-question
   prerequisites: [sylow-subgroup]
 - id: unitriangular-group
   term:
     en: unitriangular group
     vi: nhóm tam giác đơn vị
+    tr: birim üçgensel grup
   forms:
     en: [unitriangular matrices, upper unitriangular matrices]
+    tr: [birim üst üçgensel matrisler]
   home: A3/05-sylow/04-syl-matrix
   prerequisites: [general-linear-group, sylow-subgroup]
 - id: permutation-cycle
   term:
     en: cycle
     vi: chu trình
+    tr: devir
   forms:
     en: [cycles, k-cycle, cycle of a permutation, cyclic permutation]
+    tr: [k-devir, devirli permütasyon]
   home: A3/06-symmetric-alternating/01-alt-cycles
   prerequisites: [symmetric-group]
   mathlib: Equiv.Perm.IsCycle
@@ -2331,6 +2663,7 @@
   term:
     en: cycle type
     vi: kiểu chu trình
+    tr: devir tipi
   forms:
     en: [cycle types]
   home: A3/06-symmetric-alternating/02-alt-conjugacy
@@ -2340,6 +2673,7 @@
   term:
     en: transposition
     vi: chuyển vị
+    tr: transpozisyon
   forms:
     en: [transpositions]
   home: A3/06-symmetric-alternating/03-alt-sign
@@ -2349,14 +2683,17 @@
   term:
     en: even permutation
     vi: hoán vị chẵn
+    tr: çift permütasyon
   forms:
     en: [even permutations, odd permutation, odd permutations]
+    tr: [tek permütasyon]
   home: A3/06-symmetric-alternating/03-alt-sign
   prerequisites: [permutation-sign, transposition]
 - id: alternating-group
   term:
     en: alternating group
     vi: nhóm thay phiên
+    tr: alterne grup
   forms:
     en: [alternating groups]
   home: A3/06-symmetric-alternating/03-alt-sign
@@ -2366,9 +2703,11 @@
   term:
     en: simple group
     vi: nhóm đơn
+    tr: basit grup
   forms:
     en: [simple groups, simple]
     vi: [đơn]
+    tr: [basit]
   home: A3/06-symmetric-alternating/06-alt-simplicity
   prerequisites: [normal-subgroup]
   mathlib: IsSimpleGroup
@@ -2376,6 +2715,7 @@
   term:
     en: stabilizer chain
     vi: chuỗi ổn định hóa
+    tr: sabitleyen zinciri
   forms:
     en: [stabilizer chains, base and strong generating set]
   home: A3/06-symmetric-alternating/07-alt-schreier-sims
@@ -2384,8 +2724,10 @@
   term:
     en: direct product
     vi: tích trực tiếp
+    tr: direkt çarpım
   forms:
     en: [direct products, external direct product, external direct products, direct product of groups]
+    tr: [dış direkt çarpım]
   home: A3/07-products/01-sdp-external
   prerequisites: [group]
   mathlib: Prod.instGroup
@@ -2393,6 +2735,7 @@
   term:
     en: internal direct product
     vi: tích trực tiếp trong
+    tr: iç direkt çarpım
   forms:
     en: [internal direct products]
   home: A3/07-products/02-sdp-internal
@@ -2401,6 +2744,7 @@
   term:
     en: semidirect product
     vi: tích nửa trực tiếp
+    tr: yarı direkt çarpım
   forms:
     en: [semidirect products]
   home: A3/07-products/03-sdp-semidirect
@@ -2410,6 +2754,7 @@
   term:
     en: complement
     vi: phần bù
+    tr: tümleyen
   forms:
     en: [complements, complement of a normal subgroup]
   home: A3/07-products/03-sdp-semidirect
@@ -2419,6 +2764,7 @@
   term:
     en: extension
     vi: mở rộng
+    tr: genişleme
   forms:
     en: [extensions, extension of groups]
   home: A3/07-products/05-sdp-extensions
@@ -2427,6 +2773,7 @@
   term:
     en: split extension
     vi: mở rộng chẻ ra
+    tr: parçalanan genişleme
   forms:
     en: [split extensions]
   home: A3/07-products/05-sdp-extensions
@@ -2435,6 +2782,7 @@
   term:
     en: wreath product
     vi: tích vòng hoa
+    tr: çelenk çarpım
   forms:
     en: [wreath products]
   home: A3/07-products/06-sdp-wreath
@@ -2443,16 +2791,20 @@
   term:
     en: hyperoctahedral group
     vi: nhóm siêu bát diện
+    tr: hiperoktahedral grup
   forms:
     en: [hyperoctahedral groups, group of signed permutations]
+    tr: [işaretli permütasyonlar grubu]
   home: A3/07-products/06-sdp-wreath
   prerequisites: [wreath-product]
 - id: finitely-generated-group
   term:
     en: finitely generated
     vi: hữu hạn sinh
+    tr: sonlu üreteçli
   forms:
     en: [finitely generated group, finitely generated abelian group, finitely generated abelian groups]
+    tr: [sonlu üreteçli grup]
   home: A3/08-abelian-groups/01-fab-additive
   prerequisites: [abelian-group, subgroup-generated]
   mathlib: AddGroup.FG
@@ -2460,8 +2812,10 @@
   term:
     en: torsion subgroup
     vi: nhóm con xoắn
+    tr: burulma alt grubu
   forms:
     en: [torsion subgroups, torsion element, torsion elements, torsion-free]
+    tr: [burulma elemanı, burulmasız]
   home: A3/08-abelian-groups/01-fab-additive
   prerequisites: [abelian-group, order-of-element]
   mathlib: CommGroup.torsion
@@ -2469,6 +2823,7 @@
   term:
     en: free abelian group
     vi: nhóm abel tự do
+    tr: serbest Abel grubu
   forms:
     en: [free abelian groups, basis of a free abelian group]
   home: A3/08-abelian-groups/02-fab-free
@@ -2478,6 +2833,7 @@
   term:
     en: rank
     vi: hạng
+    tr: rank
   forms:
     en: [rank of a free abelian group, rank of an abelian group]
   home: A3/08-abelian-groups/02-fab-free
@@ -2487,14 +2843,17 @@
   term:
     en: Smith form
     vi: dạng Smith
+    tr: Smith biçimi
   forms:
     en: [Smith form over the integers, Smith normal form of an integer matrix]
+    tr: [Smith normal biçimi]
   home: A3/08-abelian-groups/03-fab-smith
   prerequisites: [elementary-matrix, determinant, greatest-common-divisor]
 - id: abelian-invariant-factors
   term:
     en: invariant factors
     vi: các nhân tử bất biến
+    tr: değişmez çarpanlar
   forms:
     en: [invariant factor, invariant factors of an abelian group]
   home: A3/08-abelian-groups/04-fab-structure
@@ -2503,6 +2862,7 @@
   term:
     en: elementary divisors
     vi: các ước sơ cấp
+    tr: elemanter bölenler
   forms:
     en: [elementary divisor, elementary divisors of an abelian group]
   home: A3/08-abelian-groups/05-fab-elementary-divisors
@@ -2511,6 +2871,7 @@
   term:
     en: exponent
     vi: số mũ của nhóm
+    tr: üs
   forms:
     en: [exponent of a group]
   home: A3/08-abelian-groups/06-fab-applications
@@ -2520,6 +2881,7 @@
   term:
     en: subnormal series
     vi: dãy á chuẩn tắc
+    tr: alt normal seri
   forms:
     en: [subnormal series]
   home: A3/09-composition-series/01-jh-series
@@ -2528,6 +2890,7 @@
   term:
     en: composition series
     vi: dãy hợp thành
+    tr: bileşim serisi
   forms:
     en: [composition series]
   home: A3/09-composition-series/01-jh-series
@@ -2537,6 +2900,7 @@
   term:
     en: composition factor
     vi: nhân tử hợp thành
+    tr: bileşim çarpanı
   forms:
     en: [composition factors]
     vi: [các nhân tử hợp thành]
@@ -2546,27 +2910,33 @@
   term:
     en: equivalent series
     vi: dãy tương đương
+    tr: denk seriler
   forms:
     en: [equivalent]
     vi: [tương đương]
+    tr: [denk]
   home: A3/09-composition-series/02-jh-theorem
   prerequisites: [subnormal-series, group-isomorphism]
 - id: series-refinement
   term:
     en: refinement of a series
     vi: làm mịn của một dãy
+    tr: serinin inceltmesi
   forms:
     en: [refinement, refinements]
     vi: [làm mịn]
+    tr: [inceltme]
   home: A3/09-composition-series/03-jh-refinement
   prerequisites: [subnormal-series]
 - id: solvable-group
   term:
     en: solvable group
     vi: nhóm giải được
+    tr: çözülebilir grup
   forms:
     en: [solvable, solvable groups]
     vi: [giải được]
+    tr: [çözülebilir]
   home: A3/10-solvable-nilpotent/01-solv-solvable
   prerequisites: [subnormal-series, abelian-group, quotient-group]
   mathlib: IsSolvable
@@ -2574,6 +2944,7 @@
   term:
     en: derived series
     vi: dãy dẫn xuất
+    tr: türetilmiş seri
   home: A3/10-solvable-nilpotent/01-solv-solvable
   prerequisites: [commutator-subgroup]
   mathlib: derivedSeries
@@ -2581,6 +2952,7 @@
   term:
     en: nilpotent group
     vi: nhóm lũy linh
+    tr: nilpotent grup
   forms:
     en: [nilpotent, nilpotent groups]
     vi: [lũy linh]
@@ -2591,6 +2963,7 @@
   term:
     en: lower central series
     vi: dãy tâm dưới
+    tr: alt merkezî seri
   home: A3/10-solvable-nilpotent/04-solv-nilpotent
   prerequisites: [commutator, nilpotent-group]
   mathlib: lowerCentralSeries
@@ -2598,6 +2971,7 @@
   term:
     en: upper central series
     vi: dãy tâm trên
+    tr: üst merkezî seri
   home: A3/10-solvable-nilpotent/04-solv-nilpotent
   prerequisites: [center-of-group, nilpotent-group]
   mathlib: upperCentralSeries
@@ -2605,8 +2979,10 @@
   term:
     en: nilpotency class
     vi: lớp lũy linh
+    tr: nilpotentlik sınıfı
   forms:
     en: [class]
+    tr: [sınıf]
   home: A3/10-solvable-nilpotent/04-solv-nilpotent
   prerequisites: [nilpotent-group, lower-central-series]
   mathlib: Group.nilpotencyClass
@@ -2614,8 +2990,10 @@
   term:
     en: reduced word
     vi: từ rút gọn
+    tr: indirgenmiş kelime
   forms:
     en: [reduced words, reduced, reduced form]
+    tr: [indirgenmiş biçim]
   home: A3/11-free-groups/01-pres-words
   prerequisites: [word, group]
   mathlib: FreeGroup.reduce
@@ -2623,6 +3001,7 @@
   term:
     en: free group
     vi: nhóm tự do
+    tr: serbest grup
   forms:
     en: [free groups, free]
   home: A3/11-free-groups/02-pres-free-group
@@ -2632,6 +3011,7 @@
   term:
     en: normal closure
     vi: bao đóng chuẩn tắc
+    tr: normal kapanış
   forms:
     en: [normal closures]
   home: A3/11-free-groups/03-pres-presentations
@@ -2641,6 +3021,7 @@
   term:
     en: presentation
     vi: phép trình bày nhóm
+    tr: sunum
   forms:
     en: [presentations, group presentation, group presentations, presented group]
   home: A3/11-free-groups/03-pres-presentations
@@ -2650,22 +3031,27 @@
   term:
     en: relator
     vi: từ quan hệ
+    tr: bağıntı sözcüğü
   forms:
     en: [relators, relation, relations]
+    tr: [bağıntı]
   home: A3/11-free-groups/03-pres-presentations
   prerequisites: [free-group]
 - id: coset-enumeration
   term:
     en: coset enumeration
     vi: liệt kê lớp kề
+    tr: yan küme sayımı
   forms:
     en: [Todd-Coxeter method, coset table, coset tables]
+    tr: [Todd-Coxeter yöntemi, yan küme tablosu]
   home: A3/11-free-groups/04-pres-todd-coxeter
   prerequisites: [group-presentation, coset, group-action]
 - id: order-profile
   term:
     en: order profile
     vi: phân bố cấp
+    tr: mertebe profili
   forms:
     en: [order profiles]
   home: A3/12-small-groups/01-cls-tools
@@ -2674,6 +3060,7 @@
   term:
     en: dicyclic group
     vi: nhóm dicyclic
+    tr: disiklik grup
   forms:
     en: [dicyclic groups]
   home: A3/12-small-groups/05-cls-order-twelve
@@ -2682,14 +3069,17 @@
   term:
     en: module of the operator
     vi: môđun của toán tử
+    tr: operatörün modülü
   forms:
     en: [module of an operator, modules of operators, module of a matrix]
+    tr: [matrisin modülü]
   home: A2/07-rational-form/01-rcf-module
   prerequisites: [polynomial-of-operator, invariant-subspace]
 - id: cyclic-subspace
   term:
     en: cyclic subspace
     vi: không gian con xyclic
+    tr: devirli alt uzay
   forms:
     en: [cyclic subspaces]
   home: A2/07-rational-form/02-rcf-cyclic
@@ -2698,6 +3088,7 @@
   term:
     en: companion matrix
     vi: ma trận đồng hành
+    tr: eşlik matrisi
   forms:
     en: [companion matrices]
   home: A2/07-rational-form/02-rcf-cyclic
@@ -2706,14 +3097,17 @@
   term:
     en: Smith form
     vi: dạng Smith
+    tr: Smith biçimi
   forms:
     en: [Smith forms, Smith normal form]
+    tr: [Smith normal biçimi]
   home: A2/07-rational-form/03-rcf-smith
   prerequisites: [polynomial-gcd, elementary-matrix, minor, row-operation]
 - id: invariant-factors
   term:
     en: invariant factors
     vi: các nhân tử bất biến
+    tr: değişmez çarpanlar
   forms:
     en: [invariant factor]
   home: A2/07-rational-form/04-rcf-invariant-factors
@@ -2722,14 +3116,17 @@
   term:
     en: rational canonical form
     vi: dạng chính tắc hữu tỉ
+    tr: rasyonel kanonik biçim
   forms:
     en: [rational canonical forms, rational form, Frobenius normal form]
+    tr: [rasyonel biçim, Frobenius normal biçimi]
   home: A2/07-rational-form/05-rcf-rational-form
   prerequisites: [invariant-factors, companion-matrix, similar-matrices, direct-sum-family]
 - id: elementary-divisors
   term:
     en: elementary divisors
     vi: các ước sơ cấp
+    tr: elemanter bölenler
   forms:
     en: [elementary divisor]
   home: A2/07-rational-form/06-rcf-elementary-divisors
@@ -2738,6 +3135,7 @@
   term:
     en: spectral radius
     vi: bán kính phổ
+    tr: spektral yarıçap
   forms:
     en: [spectral radii]
   home: A2/13-matrix-analysis/02-man-spectral-radius
@@ -2747,6 +3145,7 @@
   term:
     en: Gershgorin disc
     vi: đĩa Gershgorin
+    tr: Gershgorin diski
   forms:
     en: [Gershgorin discs]
   home: A2/13-matrix-analysis/04-man-gershgorin
@@ -2755,6 +3154,7 @@
   term:
     en: irreducible matrix
     vi: ma trận bất khả quy
+    tr: indirgenemez matris
   forms:
     en: [irreducible matrices]
   home: A2/13-matrix-analysis/06-man-perron-frobenius
@@ -2763,6 +3163,7 @@
   term:
     en: primitive matrix
     vi: ma trận nguyên thủy
+    tr: ilkel matris
   forms:
     en: [primitive matrices]
   home: A2/13-matrix-analysis/06-man-perron-frobenius
@@ -2771,28 +3172,34 @@
   term:
     en: Perron root
     vi: nghiệm Perron
+    tr: Perron kökü
   home: A2/13-matrix-analysis/06-man-perron-frobenius
   prerequisites: [irreducible-matrix, spectral-radius]
 - id: machine-epsilon
   term:
     en: machine epsilon
     vi: epsilon máy
+    tr: makine epsilonu
   home: A2/14-numerical-linear-algebra/01-nla-floating-point
   prerequisites: [floating-point-number]
 - id: backward-stability
   term:
     en: backward stable
     vi: ổn định ngược
+    tr: geriye doğru kararlı
   forms:
     en: [backward stability, backward stable algorithm]
+    tr: [geriye doğru kararlılık]
   home: A2/14-numerical-linear-algebra/02-nla-stability
   prerequisites: [machine-epsilon, condition-number]
 - id: hessenberg-matrix
   term:
     en: Hessenberg matrix
     vi: ma trận Hessenberg
+    tr: Hessenberg matrisi
   forms:
     en: [Hessenberg matrices, upper Hessenberg matrix]
+    tr: [üst Hessenberg matrisi]
   home: A2/14-numerical-linear-algebra/03-nla-qr-algorithm
   prerequisites: [matrix]
   mathlib: Matrix.IsUpperHessenberg
@@ -2800,6 +3207,7 @@
   term:
     en: Krylov subspace
     vi: không gian con Krylov
+    tr: Krylov alt uzayı
   forms:
     en: [Krylov subspaces]
   home: A2/14-numerical-linear-algebra/04-nla-krylov
@@ -2808,6 +3216,7 @@
   term:
     en: conjugate gradient method
     vi: phương pháp gradient liên hợp
+    tr: eşlenik gradyan yöntemi
   forms:
     en: [conjugate gradients]
   home: A2/14-numerical-linear-algebra/04-nla-krylov
@@ -2818,6 +3227,7 @@
   term:
     en: ring
     vi: vành
+    tr: halka
   forms:
     en: [rings, ring with identity]
     vi: [vành có đơn vị]
@@ -2828,6 +3238,7 @@
   term:
     en: commutative ring
     vi: vành giao hoán
+    tr: değişmeli halka
   forms:
     en: [commutative rings]
   home: A4/01-rings-ideals/01-rng-rings
@@ -2837,9 +3248,11 @@
   term:
     en: unit of a ring
     vi: phần tử khả nghịch của vành
+    tr: tersinir eleman
   forms:
     en: [units of a ring, unit, units, invertible element]
     vi: [phần tử khả nghịch]
+    tr: [birim]
   home: A4/01-rings-ideals/03-rng-units
   prerequisites: [ring, group-of-units]
   mathlib: IsUnit
@@ -2847,6 +3260,7 @@
   term:
     en: zero divisor
     vi: ước của không
+    tr: sıfır bölen
   forms:
     en: [zero divisors]
   home: A4/01-rings-ideals/03-rng-units
@@ -2855,6 +3269,7 @@
   term:
     en: nilpotent element
     vi: phần tử lũy linh
+    tr: nilpotent eleman
   forms:
     en: [nilpotent elements, nilpotents]
   home: A4/01-rings-ideals/03-rng-units
@@ -2864,8 +3279,10 @@
   term:
     en: idempotent element
     vi: phần tử lũy đẳng
+    tr: idempotent eleman
   forms:
     en: [idempotent elements, idempotent, idempotents]
+    tr: [idempotent]
   home: A4/01-rings-ideals/03-rng-units
   prerequisites: [ring]
   mathlib: IsIdempotentElem
@@ -2873,9 +3290,11 @@
   term:
     en: division ring
     vi: vành chia
+    tr: bölme halkası
   forms:
     en: [division rings, skew field]
     vi: [thể]
+    tr: [çarpık cisim]
   home: A4/01-rings-ideals/03-rng-units
   prerequisites: [ring-unit, field]
   mathlib: DivisionRing
@@ -2883,6 +3302,7 @@
   term:
     en: subring
     vi: vành con
+    tr: alt halka
   forms:
     en: [subrings]
   home: A4/01-rings-ideals/04-rng-subrings
@@ -2892,6 +3312,7 @@
   term:
     en: ring homomorphism
     vi: đồng cấu vành
+    tr: halka homomorfizması
   forms:
     en: [ring homomorphisms, homomorphism of rings]
   home: A4/01-rings-ideals/05-rng-homomorphisms
@@ -2901,6 +3322,7 @@
   term:
     en: ring isomorphism
     vi: đẳng cấu vành
+    tr: halka izomorfizması
   forms:
     en: [ring isomorphisms, isomorphic rings]
   home: A4/01-rings-ideals/05-rng-homomorphisms
@@ -2910,6 +3332,7 @@
   term:
     en: kernel of a ring homomorphism
     vi: hạt nhân của đồng cấu vành
+    tr: halka homomorfizmasının çekirdeği
   home: A4/01-rings-ideals/05-rng-homomorphisms
   prerequisites: [ring-homomorphism, group-kernel]
   mathlib: RingHom.ker
@@ -2917,9 +3340,11 @@
   term:
     en: ideal
     vi: iđêan
+    tr: ideal
   forms:
     en: [ideals, two-sided ideal, left ideal, right ideal]
     vi: [iđêan hai phía]
+    tr: [iki yanlı ideal, sol ideal, sağ ideal]
   home: A4/01-rings-ideals/06-rng-ideals
   prerequisites: [ring, subgroup]
   mathlib: Ideal
@@ -2927,6 +3352,7 @@
   term:
     en: ideal generated by
     vi: iđêan sinh bởi
+    tr: üretilen ideal
   forms:
     en: [generated ideal, generated ideals]
   home: A4/01-rings-ideals/06-rng-ideals
@@ -2936,6 +3362,7 @@
   term:
     en: principal ideal
     vi: iđêan chính
+    tr: esas ideal
   forms:
     en: [principal ideals]
   home: A4/01-rings-ideals/06-rng-ideals
@@ -2946,6 +3373,7 @@
   term:
     en: quotient ring
     vi: vành thương
+    tr: bölüm halkası
   forms:
     en: [quotient rings]
   home: A4/02-quotient-rings/01-rquo-quotients
@@ -2955,6 +3383,7 @@
   term:
     en: prime ideal
     vi: iđêan nguyên tố
+    tr: asal ideal
   forms:
     en: [prime ideals]
   home: A4/02-quotient-rings/04-rquo-prime-maximal
@@ -2964,6 +3393,7 @@
   term:
     en: maximal ideal
     vi: iđêan tối đại
+    tr: maksimal ideal
   forms:
     en: [maximal ideals]
   home: A4/02-quotient-rings/04-rquo-prime-maximal
@@ -2973,6 +3403,7 @@
   term:
     en: adjoined root
     vi: nghiệm ghép thêm
+    tr: eklenen kök
   forms:
     en: [adjoined roots]
   home: A4/02-quotient-rings/06-rquo-adjoin
@@ -2983,6 +3414,7 @@
   term:
     en: integral domain
     vi: miền nguyên
+    tr: tamlık bölgesi
   forms:
     en: [integral domains]
   home: A4/03-domains-fractions/01-idom-domains
@@ -2992,6 +3424,7 @@
   term:
     en: quadratic integer ring
     vi: vành số nguyên bậc hai
+    tr: kuadratik tam sayılar halkası
   forms:
     en: [quadratic integer rings]
   home: A4/03-domains-fractions/02-idom-quadratic
@@ -3001,6 +3434,7 @@
   term:
     en: norm
     vi: chuẩn
+    tr: norm
   forms:
     en: [norms]
   home: A4/03-domains-fractions/02-idom-quadratic
@@ -3010,6 +3444,7 @@
   term:
     en: Frobenius map
     vi: ánh xạ Frobenius
+    tr: Frobenius dönüşümü
   forms:
     en: [Frobenius maps]
   home: A4/03-domains-fractions/04-idom-frobenius
@@ -3019,6 +3454,7 @@
   term:
     en: field of fractions
     vi: trường các thương
+    tr: kesirler cismi
   forms:
     en: [fields of fractions]
   home: A4/03-domains-fractions/05-idom-fractions
@@ -3028,6 +3464,7 @@
   term:
     en: multiplicative set
     vi: tập nhân
+    tr: çarpımsal küme
   forms:
     en: [multiplicative sets]
   home: A4/03-domains-fractions/07-idom-localization
@@ -3037,6 +3474,7 @@
   term:
     en: ring of fractions
     vi: vành các thương
+    tr: kesirler halkası
   forms:
     en: [rings of fractions]
   home: A4/03-domains-fractions/07-idom-localization
@@ -3047,9 +3485,11 @@
   term:
     en: associates
     vi: phần tử liên kết
+    tr: ilişkili elemanlar
   forms:
     en: [associate, associate elements, associated]
     vi: [liên kết]
+    tr: [ilişkili]
   home: A4/04-factorization-domains/01-ufd-divisibility
   prerequisites: [ring-unit, integral-domain]
   mathlib: Associated
@@ -3057,6 +3497,7 @@
   term:
     en: greatest common divisor in a domain
     vi: ước chung lớn nhất trong một miền
+    tr: en büyük ortak bölen
   forms:
     en: [gcd in a domain, greatest common divisor, gcd]
     vi: [ước chung lớn nhất]
@@ -3067,6 +3508,7 @@
   term:
     en: irreducible element
     vi: phần tử bất khả quy
+    tr: indirgenemez eleman
   forms:
     en: [irreducible elements]
   home: A4/04-factorization-domains/02-ufd-irreducible
@@ -3076,6 +3518,7 @@
   term:
     en: prime element
     vi: phần tử nguyên tố
+    tr: asal eleman
   forms:
     en: [prime elements]
   home: A4/04-factorization-domains/02-ufd-irreducible
@@ -3085,9 +3528,11 @@
   term:
     en: Euclidean domain
     vi: miền Euclid
+    tr: Öklid bölgesi
   forms:
     en: [Euclidean domains, Euclidean function]
     vi: [hàm Euclid]
+    tr: [Öklid fonksiyonu]
   home: A4/04-factorization-domains/03-ufd-euclidean
   prerequisites: [integral-domain, euclidean-algorithm]
   mathlib: EuclideanDomain
@@ -3095,6 +3540,7 @@
   term:
     en: principal ideal domain
     vi: miền iđêan chính
+    tr: esas ideal bölgesi
   forms:
     en: [principal ideal domains, PID, PIDs]
   home: A4/04-factorization-domains/04-ufd-pid
@@ -3104,6 +3550,7 @@
   term:
     en: unique factorization domain
     vi: miền phân tích duy nhất
+    tr: tek türlü çarpanlama bölgesi
   forms:
     en: [unique factorization domains, UFD, UFDs]
   home: A4/04-factorization-domains/05-ufd-ufd
@@ -3114,6 +3561,7 @@
   term:
     en: polynomial ring
     vi: vành đa thức
+    tr: polinom halkası
   forms:
     en: [polynomial rings, ring of polynomials]
   home: A4/05-polynomial-rings/01-pring-polynomials
@@ -3123,6 +3571,7 @@
   term:
     en: polynomial ring in several variables
     vi: vành đa thức nhiều biến
+    tr: çok değişkenli polinom halkası
   forms:
     en: [polynomial rings in several variables, multivariate polynomial ring]
   home: A4/05-polynomial-rings/03-pring-several
@@ -3132,9 +3581,11 @@
   term:
     en: content of a polynomial
     vi: nội dung của đa thức
+    tr: polinomun içeriği
   forms:
     en: [content]
     vi: [nội dung]
+    tr: [içerik]
   home: A4/05-polynomial-rings/04-pring-content
   prerequisites: [polynomial-ring, ring-gcd, unique-factorization-domain]
   mathlib: Polynomial.content
@@ -3142,6 +3593,7 @@
   term:
     en: primitive polynomial
     vi: đa thức nguyên bản
+    tr: ilkel polinom
   forms:
     en: [primitive polynomials, primitive]
   home: A4/05-polynomial-rings/04-pring-content
@@ -3151,6 +3603,7 @@
   term:
     en: "Gauss's lemma for polynomials"
     vi: bổ đề Gauss về đa thức
+    tr: polinomlar için Gauss lemması
   home: A4/05-polynomial-rings/05-pring-gauss-lemma
   prerequisites: [primitive-polynomial, prime-ideal]
   mathlib: Polynomial.IsPrimitive.mul
@@ -3159,6 +3612,7 @@
   term:
     en: reduction modulo p
     vi: rút gọn modulo p
+    tr: mod p indirgeme
   forms:
     en: [reduction modulo $p$, reductions modulo p]
     vi: [rút gọn modulo $p$]
@@ -3169,9 +3623,11 @@
   term:
     en: Eisenstein's criterion
     vi: tiêu chuẩn Eisenstein
+    tr: Eisenstein ölçütü
   forms:
     en: [Eisenstein criterion, Eisenstein polynomial, Eisenstein polynomials]
     vi: [đa thức Eisenstein]
+    tr: [Eisenstein polinomu]
   home: A4/06-irreducibility/03-irrt-eisenstein
   prerequisites: [reduction-mod-p, gauss-lemma, prime]
   mathlib: Polynomial.IsEisensteinAt
@@ -3179,9 +3635,11 @@
   term:
     en: number of irreducible polynomials
     vi: số đa thức bất khả quy
+    tr: indirgenemez polinomların sayısı
   forms:
     en: [Gauss's formula, numbers of irreducible polynomials]
     vi: [công thức Gauss]
+    tr: [Gauss formülü]
   home: A4/06-irreducibility/04-irrt-finite-fields
   prerequisites: [irreducible-polynomial, frobenius-map, prime-field]
   mathlib: GaloisField
@@ -3190,6 +3648,7 @@
   term:
     en: coprime ideals
     vi: các iđêan nguyên tố cùng nhau
+    tr: aralarında asal idealler
   forms:
     en: [coprime ideal, comaximal ideals, pairwise coprime ideals]
   home: A4/07-chinese-remainder-rings/01-rcrt-coprime
@@ -3199,9 +3658,11 @@
   term:
     en: product of rings
     vi: tích của các vành
+    tr: halkaların çarpımı
   forms:
     en: [products of rings, product ring, product rings]
     vi: [vành tích]
+    tr: [çarpım halkası]
   home: A4/07-chinese-remainder-rings/03-rcrt-products
   prerequisites: [ring, direct-product]
   mathlib: Prod.instRing
@@ -3209,6 +3670,7 @@
   term:
     en: Chinese remainder theorem for rings
     vi: định lý phần dư Trung Hoa cho vành
+    tr: halkalar için Çin kalan teoremi
   home: A4/07-chinese-remainder-rings/02-rcrt-theorem
   prerequisites: [coprime-ideals, product-ring, quotient-ring, chinese-remainder-theorem]
   mathlib: Ideal.quotientInfRingEquivPiQuotient
@@ -3217,6 +3679,7 @@
   term:
     en: module
     vi: môđun
+    tr: modül
   forms:
     en: [modules]
   home: A4/08-modules/01-modh-modules
@@ -3226,6 +3689,7 @@
   term:
     en: module homomorphism
     vi: đồng cấu môđun
+    tr: modül homomorfizması
   forms:
     en: [module homomorphisms]
   home: A4/08-modules/01-modh-modules
@@ -3235,6 +3699,7 @@
   term:
     en: submodule
     vi: môđun con
+    tr: alt modül
   forms:
     en: [submodules]
   home: A4/08-modules/02-modh-submodules
@@ -3244,6 +3709,7 @@
   term:
     en: cyclic module
     vi: môđun cyclic
+    tr: devirli modül
   forms:
     en: [cyclic modules]
   home: A4/08-modules/02-modh-submodules
@@ -3252,6 +3718,7 @@
   term:
     en: quotient module
     vi: môđun thương
+    tr: bölüm modülü
   forms:
     en: [quotient modules]
   home: A4/08-modules/02-modh-submodules
@@ -3260,6 +3727,7 @@
   term:
     en: direct sum of modules
     vi: tổng trực tiếp của các môđun
+    tr: modüllerin direkt toplamı
   forms:
     en: [direct sums of modules]
   home: A4/08-modules/04-modh-direct-sums
@@ -3269,6 +3737,7 @@
   term:
     en: free module
     vi: môđun tự do
+    tr: serbest modül
   forms:
     en: [free modules]
   home: A4/08-modules/05-modh-free
@@ -3278,6 +3747,7 @@
   term:
     en: rank of a free module
     vi: hạng của môđun tự do
+    tr: serbest modülün rankı
   home: A4/08-modules/05-modh-free
   prerequisites: [free-module, maximal-ideal]
   mathlib: Module.rank
@@ -3285,6 +3755,7 @@
   term:
     en: split exact sequence
     vi: dãy khớp chẻ ra
+    tr: parçalanan tam dizi
   forms:
     en: [split exact sequences]
   home: A4/08-modules/06-modh-exact
@@ -3293,6 +3764,7 @@
   term:
     en: torsion element of a module
     vi: phần tử xoắn của môđun
+    tr: modülün burulma elemanı
   forms:
     en: [torsion elements of a module]
   home: A4/08-modules/07-modh-torsion
@@ -3301,6 +3773,7 @@
   term:
     en: torsion module
     vi: môđun xoắn
+    tr: burulma modülü
   forms:
     en: [torsion modules]
   home: A4/08-modules/07-modh-torsion
@@ -3310,6 +3783,7 @@
   term:
     en: presentation matrix
     vi: ma trận biểu diễn
+    tr: sunum matrisi
   forms:
     en: [presentation matrices]
   home: A4/08-modules/08-modh-presentations
@@ -3319,6 +3793,7 @@
   term:
     en: Smith normal form over a PID
     vi: dạng chuẩn Smith trên miền iđêan chính
+    tr: esas ideal bölgesi üzerinde Smith normal biçimi
   forms:
     en: [Smith normal forms over a PID]
   home: A4/09-pid-modules/03-snf-smith
@@ -3328,6 +3803,7 @@
   term:
     en: stacked bases
     vi: các cơ sở xếp chồng
+    tr: uyumlu tabanlar
   forms:
     en: [stacked basis]
   home: A4/09-pid-modules/04-snf-stacked
@@ -3337,6 +3813,7 @@
   term:
     en: structure theorem for finitely generated modules
     vi: định lý cấu trúc của môđun hữu hạn sinh
+    tr: sonlu üreteçli modüller için yapı teoremi
   home: A4/09-pid-modules/05-snf-invariant
   prerequisites: [smith-normal-form, module-presentation, torsion-element]
   mathlib: Module.equiv_free_prod_directSum
@@ -3344,6 +3821,7 @@
   term:
     en: invariant factors of a module
     vi: các nhân tử bất biến của môđun
+    tr: modülün değişmez çarpanları
   forms:
     en: [invariant factor of a module]
   home: A4/09-pid-modules/05-snf-invariant
@@ -3352,6 +3830,7 @@
   term:
     en: elementary divisors of a module
     vi: các ước sơ cấp của môđun
+    tr: modülün elemanter bölenleri
   forms:
     en: [elementary divisor of a module]
   home: A4/09-pid-modules/06-snf-elementary
@@ -3361,6 +3840,7 @@
   term:
     en: presentation of an operator
     vi: biểu diễn của một toán tử
+    tr: operatörün sunumu
   forms:
     en: [presentations of an operator]
   home: A4/10-canonical-forms/02-canf-presentation
@@ -3369,6 +3849,7 @@
   term:
     en: similarity invariants
     vi: các bất biến đồng dạng
+    tr: benzerlik değişmezleri
   home: A4/10-canonical-forms/04-canf-similarity
   prerequisites: [invariant-factors, similar-matrices]
 # A4 Rings, Chapter 11: Noetherian rings and Hilbert's basis theorem.
@@ -3377,15 +3858,18 @@
   term:
     en: ascending chain condition
     vi: điều kiện dây chuyền tăng
+    tr: artan zincir koşulu
   forms:
     en: [chain condition, ascending chain]
     vi: [điều kiện dây chuyền]
+    tr: [zincir koşulu]
   home: A4/11-noetherian-rings/01-noeth-acc
   prerequisites: [submodule, ideal]
 - id: noetherian-module
   term:
     en: Noetherian module
     vi: môđun Noether
+    tr: Noether modülü
   forms:
     en: [Noetherian modules]
   home: A4/11-noetherian-rings/01-noeth-acc
@@ -3395,9 +3879,11 @@
   term:
     en: Noetherian ring
     vi: vành Noether
+    tr: Noether halkası
   forms:
     en: [Noetherian rings, Noetherian domain]
     vi: [miền Noether]
+    tr: [Noether bölgesi]
   home: A4/11-noetherian-rings/01-noeth-acc
   prerequisites: [ascending-chain-condition, generated-ideal]
   mathlib: IsNoetherianRing
@@ -3405,6 +3891,7 @@
   term:
     en: "Hilbert's basis theorem"
     vi: định lý cơ sở Hilbert
+    tr: Hilbert taban teoremi
   forms:
     en: [basis theorem]
   home: A4/11-noetherian-rings/03-noeth-hilbert
@@ -3414,6 +3901,7 @@
   term:
     en: monomial ideal
     vi: iđêan đơn thức
+    tr: tek terimli ideal
   forms:
     en: [monomial ideals]
   home: A4/11-noetherian-rings/04-noeth-dickson
@@ -3422,6 +3910,7 @@
   term:
     en: affine variety
     vi: đa tạp affine
+    tr: afin varyete
   forms:
     en: [affine varieties]
   home: A4/11-noetherian-rings/05-noeth-varieties
@@ -3430,9 +3919,11 @@
   term:
     en: primary ideal
     vi: iđêan nguyên sơ
+    tr: primer ideal
   forms:
     en: [primary ideals, primary decomposition]
     vi: [phân tích nguyên sơ]
+    tr: [primer ayrışım]
   home: A4/11-noetherian-rings/07-noeth-primary
   prerequisites: [prime-ideal, quotient-ring]
   mathlib: Ideal.IsPrimary
@@ -3440,6 +3931,7 @@
   term:
     en: Artinian ring
     vi: vành Artin
+    tr: Artin halkası
   forms:
     en: [Artinian rings]
   home: A4/11-noetherian-rings/08-noeth-artinian
@@ -3450,6 +3942,7 @@
   term:
     en: subfield
     vi: trường con
+    tr: alt cisim
   forms:
     en: [subfields]
   home: A5/01-field-extensions/02-fext-extensions
@@ -3459,6 +3952,7 @@
   term:
     en: field extension
     vi: mở rộng trường
+    tr: cisim genişlemesi
   forms:
     en: [field extensions, extension of fields]
     vi: [mở rộng]
@@ -3469,6 +3963,7 @@
   term:
     en: finite extension
     vi: mở rộng hữu hạn
+    tr: sonlu genişleme
   forms:
     en: [finite extensions]
   home: A5/01-field-extensions/02-fext-extensions
@@ -3478,6 +3973,7 @@
   term:
     en: intermediate field
     vi: trường trung gian
+    tr: ara cisim
   forms:
     en: [intermediate fields]
   home: A5/01-field-extensions/02-fext-extensions
@@ -3487,12 +3983,14 @@
   term:
     en: lattice of intermediate fields
     vi: dàn các trường trung gian
+    tr: ara cisimler kafesi
   home: A5/01-field-extensions/02-fext-extensions
   prerequisites: [intermediate-field]
 - id: simple-extension
   term:
     en: simple extension
     vi: mở rộng đơn
+    tr: basit genişleme
   forms:
     en: [simple extensions]
   home: A5/01-field-extensions/03-fext-adjoin
@@ -3502,9 +4000,11 @@
   term:
     en: algebraic element
     vi: phần tử đại số
+    tr: cebirsel eleman
   forms:
     en: [algebraic, algebraic elements]
     vi: [đại số]
+    tr: [cebirsel]
   home: A5/01-field-extensions/04-fext-algebraic
   prerequisites: [field-extension, polynomial-ring]
   mathlib: IsAlgebraic
@@ -3512,9 +4012,11 @@
   term:
     en: transcendental element
     vi: phần tử siêu việt
+    tr: aşkın eleman
   forms:
     en: [transcendental, transcendental elements]
     vi: [siêu việt]
+    tr: [aşkın]
   home: A5/01-field-extensions/04-fext-algebraic
   prerequisites: [algebraic-element]
   mathlib: Transcendental
@@ -3522,6 +4024,7 @@
   term:
     en: minimal polynomial of an element
     vi: đa thức tối tiểu của một phần tử
+    tr: bir elemanın minimal polinomu
   home: A5/01-field-extensions/04-fext-algebraic
   prerequisites: [algebraic-element, irreducible-polynomial, minimal-polynomial]
   mathlib: minpoly
@@ -3529,6 +4032,7 @@
   term:
     en: degree of an algebraic element
     vi: bậc của một phần tử đại số
+    tr: cebirsel elemanın derecesi
   home: A5/01-field-extensions/04-fext-algebraic
   prerequisites: [element-minimal-polynomial, extension-degree]
   mathlib: IntermediateField.adjoin.finrank
@@ -3536,6 +4040,7 @@
   term:
     en: field norm
     vi: chuẩn của mở rộng
+    tr: cisim normu
   forms:
     en: [norm from L to K]
   home: A5/01-field-extensions/05-fext-compute
@@ -3545,6 +4050,7 @@
   term:
     en: field trace
     vi: vết của mở rộng
+    tr: cisim izi
   home: A5/01-field-extensions/05-fext-compute
   prerequisites: [finite-extension, trace, linear-map]
   mathlib: Algebra.trace
@@ -3552,6 +4058,7 @@
   term:
     en: compositum
     vi: trường hợp thành
+    tr: bileşik cisim
   forms:
     en: [composite field]
   home: A5/01-field-extensions/06-fext-tower
@@ -3561,8 +4068,10 @@
   term:
     en: splits
     vi: tách được hoàn toàn
+    tr: parçalanmak
   forms:
     en: [split polynomial, split]
+    tr: [parçalanır, parçalanan polinom]
   home: A5/02-splitting-fields/01-splf-roots
   prerequisites: [field-extension, polynomial-ring]
   mathlib: Polynomial.Splits
@@ -3570,6 +4079,7 @@
   term:
     en: splitting field
     vi: trường phân rã
+    tr: parçalanma cismi
   forms:
     en: [splitting fields]
   home: A5/02-splitting-fields/03-splf-splitting
@@ -3579,6 +4089,7 @@
   term:
     en: algebraic extension
     vi: mở rộng đại số
+    tr: cebirsel genişleme
   forms:
     en: [algebraic extensions]
   home: A5/02-splitting-fields/03-splf-splitting
@@ -3588,9 +4099,11 @@
   term:
     en: automorphism of an extension
     vi: tự đẳng cấu của mở rộng
+    tr: genişlemenin otomorfizması
   forms:
     en: [K-automorphism, K-automorphisms, automorphisms of an extension]
     vi: [K-tự đẳng cấu]
+    tr: [K-otomorfizma]
   home: A5/02-splitting-fields/06-splf-automorphisms
   prerequisites: [field-extension, automorphism]
   mathlib: AlgEquiv
@@ -3598,6 +4111,7 @@
   term:
     en: symmetric polynomial
     vi: đa thức đối xứng
+    tr: simetrik polinom
   forms:
     en: [symmetric polynomials]
   home: A5/02-splitting-fields/07-splf-symmetric
@@ -3607,6 +4121,7 @@
   term:
     en: elementary symmetric polynomial
     vi: đa thức đối xứng sơ cấp
+    tr: temel simetrik polinom
   forms:
     en: [elementary symmetric polynomials]
   home: A5/02-splitting-fields/07-splf-symmetric
@@ -3616,6 +4131,7 @@
   term:
     en: power sum
     vi: tổng lũy thừa
+    tr: kuvvet toplamı
   forms:
     en: [power sums]
   home: A5/02-splitting-fields/07-splf-symmetric
@@ -3625,6 +4141,7 @@
   term:
     en: Newton's identities
     vi: hằng đẳng thức Newton
+    tr: Newton özdeşlikleri
   forms:
     en: [Newton identities]
   home: A5/02-splitting-fields/07-splf-symmetric
@@ -3634,6 +4151,7 @@
   term:
     en: resultant
     vi: kết thức
+    tr: resültant
   forms:
     en: [resultants]
   home: A5/02-splitting-fields/07-splf-symmetric
@@ -3644,6 +4162,7 @@
   term:
     en: constructible number
     vi: số dựng được
+    tr: çizilebilir sayı
   forms:
     en: [constructible numbers]
   home: A5/03-ruler-compass/01-rcc-rules
@@ -3652,6 +4171,7 @@
   term:
     en: tower of quadratic extensions
     vi: tháp mở rộng bậc hai
+    tr: ikinci dereceden genişlemeler kulesi
   forms:
     en: [towers of quadratic extensions]
   home: A5/03-ruler-compass/02-rcc-field
@@ -3660,6 +4180,7 @@
   term:
     en: Fermat prime
     vi: số nguyên tố Fermat
+    tr: Fermat asalı
   forms:
     en: [Fermat primes]
   home: A5/03-ruler-compass/06-rcc-polygons
@@ -3669,9 +4190,11 @@
   term:
     en: left module
     vi: môđun trái
+    tr: sol modül
   forms:
     en: [left modules, left R-module, left R-modules]
     vi: [môđun trái trên R]
+    tr: [sol R-modül]
   home: A6/01-modules-over-rings/02-lmod-left
   prerequisites: [ring, module]
   mathlib: Module
@@ -3679,8 +4202,10 @@
   term:
     en: group algebra
     vi: đại số nhóm
+    tr: grup cebiri
   forms:
     en: [group algebras, group ring, group rings]
+    tr: [grup halkası]
   home: A6/01-modules-over-rings/02-lmod-left
   prerequisites: [group, vector-space, ring]
   mathlib: MonoidAlgebra
@@ -3688,20 +4213,24 @@
   term:
     en: Weyl algebra
     vi: đại số Weyl
+    tr: Weyl cebiri
   home: A6/01-modules-over-rings/02-lmod-left
   prerequisites: [ring, polynomial-ring, derivative]
 - id: right-module
   term:
     en: right module
     vi: môđun phải
+    tr: sağ modül
   forms:
     en: [right modules, right R-module, right R-modules]
+    tr: [sağ R-modül]
   home: A6/01-modules-over-rings/03-lmod-right
   prerequisites: [left-module]
 - id: opposite-ring
   term:
     en: opposite ring
     vi: vành đối
+    tr: karşıt halka
   forms:
     en: [opposite rings]
   home: A6/01-modules-over-rings/03-lmod-right
@@ -3711,6 +4240,7 @@
   term:
     en: bimodule
     vi: song môđun
+    tr: çift modül
   forms:
     en: [bimodules]
   home: A6/01-modules-over-rings/03-lmod-right
@@ -3719,6 +4249,7 @@
   term:
     en: endomorphism ring
     vi: vành tự đồng cấu
+    tr: endomorfizma halkası
   forms:
     en: [endomorphism rings, ring of endomorphisms]
   home: A6/01-modules-over-rings/05-lmod-endomorphisms
@@ -3728,6 +4259,7 @@
   term:
     en: quiver
     vi: quiver
+    tr: sadak
   forms:
     en: [quivers]
   home: A6/01-modules-over-rings/06-lmod-quivers
@@ -3737,6 +4269,7 @@
   term:
     en: representation of a quiver
     vi: biểu diễn của quiver
+    tr: sadak temsili
   forms:
     en: [representations of a quiver, quiver representation, quiver representations]
   home: A6/01-modules-over-rings/06-lmod-quivers
@@ -3745,6 +4278,7 @@
   term:
     en: path algebra
     vi: đại số đường đi
+    tr: yol cebiri
   forms:
     en: [path algebras]
   home: A6/01-modules-over-rings/06-lmod-quivers
@@ -3753,6 +4287,7 @@
   term:
     en: invariant basis number
     vi: số cơ sở bất biến
+    tr: değişmez taban sayısı
   home: A6/01-modules-over-rings/07-lmod-free
   prerequisites: [free-module, basis]
   mathlib: InvariantBasisNumber
@@ -3761,6 +4296,7 @@
   term:
     en: formal derivative
     vi: đạo hàm hình thức
+    tr: formal türev
   forms:
     en: [formal derivatives]
   home: A5/04-separability-normality/01-sepn-derivative
@@ -3770,6 +4306,7 @@
   term:
     en: multiple root
     vi: nghiệm bội
+    tr: katlı kök
   forms:
     en: [multiple roots, repeated root, repeated roots]
   home: A5/04-separability-normality/01-sepn-derivative
@@ -3779,6 +4316,7 @@
   term:
     en: separable polynomial
     vi: đa thức tách được
+    tr: ayrılabilir polinom
   forms:
     en: [separable polynomials]
   home: A5/04-separability-normality/02-sepn-separable
@@ -3788,6 +4326,7 @@
   term:
     en: inseparable polynomial
     vi: đa thức không tách được
+    tr: ayrılamaz polinom
   forms:
     en: [inseparable polynomials]
   home: A5/04-separability-normality/02-sepn-separable
@@ -3796,6 +4335,7 @@
   term:
     en: separable element
     vi: phần tử tách được
+    tr: ayrılabilir eleman
   forms:
     en: [separable elements]
   home: A5/04-separability-normality/02-sepn-separable
@@ -3805,6 +4345,7 @@
   term:
     en: separable extension
     vi: mở rộng tách được
+    tr: ayrılabilir genişleme
   forms:
     en: [separable extensions]
   home: A5/04-separability-normality/02-sepn-separable
@@ -3814,6 +4355,7 @@
   term:
     en: perfect field
     vi: trường hoàn chỉnh
+    tr: mükemmel cisim
   forms:
     en: [perfect fields]
   home: A5/04-separability-normality/03-sepn-perfect
@@ -3823,6 +4365,7 @@
   term:
     en: normal extension
     vi: mở rộng chuẩn tắc
+    tr: normal genişleme
   forms:
     en: [normal extensions]
   home: A5/04-separability-normality/04-sepn-normal
@@ -3832,6 +4375,7 @@
   term:
     en: normal closure of an extension
     vi: bao đóng chuẩn tắc của một mở rộng
+    tr: genişlemenin normal kapanışı
   forms:
     en: [normal closures of extensions]
   home: A5/04-separability-normality/04-sepn-normal
@@ -3841,6 +4385,7 @@
   term:
     en: separable degree
     vi: bậc tách được
+    tr: ayrılabilir derece
   forms:
     en: [separable degrees]
   home: A5/04-separability-normality/05-sepn-embeddings
@@ -3850,6 +4395,7 @@
   term:
     en: primitive element
     vi: phần tử nguyên thủy
+    tr: ilkel eleman
   forms:
     en: [primitive elements]
   home: A5/04-separability-normality/06-sepn-primitive
@@ -3858,6 +4404,7 @@
   term:
     en: primitive element theorem
     vi: định lý phần tử nguyên thủy
+    tr: ilkel eleman teoremi
   home: A5/04-separability-normality/06-sepn-primitive
   prerequisites: [primitive-element, separable-extension]
   mathlib: Field.exists_primitive_element
@@ -3865,6 +4412,7 @@
   term:
     en: five lemma
     vi: bổ đề năm
+    tr: beş lemması
   home: A6/02-exact-sequences/02-exsq-five
   prerequisites: [exact-sequence, module-homomorphism]
   mathlib: CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono
@@ -3872,6 +4420,7 @@
   term:
     en: snake lemma
     vi: bổ đề con rắn
+    tr: yılan lemması
   home: A6/02-exact-sequences/03-exsq-snake
   prerequisites: [short-exact-sequence, quotient-module]
   mathlib: CategoryTheory.ShortComplex.SnakeInput
@@ -3879,6 +4428,7 @@
   term:
     en: connecting homomorphism
     vi: đồng cấu nối
+    tr: bağlantı homomorfizması
   forms:
     en: [connecting homomorphisms]
   home: A6/02-exact-sequences/03-exsq-snake
@@ -3888,6 +4438,7 @@
   term:
     en: extension of modules
     vi: mở rộng môđun
+    tr: modül genişlemesi
   forms:
     en: [extensions of modules]
   home: A6/02-exact-sequences/05-exsq-extensions
@@ -3896,12 +4447,14 @@
   term:
     en: index of a map
     vi: chỉ số của ánh xạ
+    tr: dönüşümün indeksi
   home: A6/02-exact-sequences/06-exsq-index
   prerequisites: [kernel, module-homomorphism]
 - id: chain-complex
   term:
     en: chain complex
     vi: phức xích
+    tr: zincir kompleksi
   forms:
     en: [chain complexes]
   home: A6/02-exact-sequences/07-exsq-homology
@@ -3911,6 +4464,7 @@
   term:
     en: homology of a complex
     vi: đồng điều của phức
+    tr: kompleksin homolojisi
   home: A6/02-exact-sequences/07-exsq-homology
   prerequisites: [chain-complex, quotient-module]
   mathlib: HomologicalComplex.homology
@@ -3919,9 +4473,11 @@
   term:
     en: finite field
     vi: trường hữu hạn
+    tr: sonlu cisim
   forms:
     en: [finite fields, Galois field, Galois fields]
     vi: [trường Galois]
+    tr: [Galois cismi]
   home: A5/05-finite-fields/01-ffld-order
   prerequisites: [field, characteristic, extension-degree]
   mathlib: GaloisField
@@ -3929,6 +4485,7 @@
   term:
     en: generator of the multiplicative group
     vi: phần tử sinh của nhóm nhân
+    tr: çarpımsal grubun üreteci
   forms:
     en: [generators of the multiplicative group]
   home: A5/05-finite-fields/03-ffld-cyclic
@@ -3937,6 +4494,7 @@
   term:
     en: discrete logarithm in a finite field
     vi: lôgarit rời rạc trong trường hữu hạn
+    tr: sonlu cisimde ayrık logaritma
   forms:
     en: [discrete logarithms in a finite field]
   home: A5/05-finite-fields/03-ffld-cyclic
@@ -3945,6 +4503,7 @@
   term:
     en: Frobenius automorphism
     vi: tự đẳng cấu Frobenius
+    tr: Frobenius otomorfizması
   forms:
     en: [Frobenius automorphisms]
   home: A5/05-finite-fields/05-ffld-frobenius
@@ -3954,6 +4513,7 @@
   term:
     en: linear feedback shift register
     vi: thanh ghi dịch phản hồi tuyến tính
+    tr: doğrusal geri beslemeli kaydırma yazmacı
   forms:
     en: [linear feedback shift registers]
   home: A5/05-finite-fields/07-ffld-lfsr
@@ -3962,8 +4522,10 @@
   term:
     en: projective module
     vi: môđun xạ ảnh
+    tr: projektif modül
   forms:
     en: [projective modules, projective]
+    tr: [projektif]
   home: A6/03-projective-modules/02-proj-lifting
   prerequisites: [free-module, split-exact-sequence]
   mathlib: Module.Projective
@@ -3971,22 +4533,27 @@
   term:
     en: stably free module
     vi: môđun tự do ổn định
+    tr: kararlı serbest modül
   forms:
     en: [stably free modules, stably free]
+    tr: [kararlı serbest]
   home: A6/03-projective-modules/06-proj-stably-free
   prerequisites: [projective-module, free-module]
 - id: projective-resolution
   term:
     en: projective resolution
     vi: giải thức xạ ảnh
+    tr: projektif çözülüm
   forms:
     en: [projective resolutions, free resolution, free resolutions]
+    tr: [serbest çözülüm]
   home: A6/03-projective-modules/07-proj-resolutions
   prerequisites: [projective-module, exact-sequence, chain-complex]
 - id: koszul-complex
   term:
     en: Koszul complex
     vi: phức Koszul
+    tr: Koszul kompleksi
   home: A6/03-projective-modules/07-proj-resolutions
   prerequisites: [chain-complex, exterior-power, projective-resolution]
 
@@ -3995,6 +4562,7 @@
   term:
     en: Galois group
     vi: nhóm Galois
+    tr: Galois grubu
   forms:
     en: [Galois groups]
   home: A5/06-galois-fundamental-theorem/01-ftgt-group
@@ -4004,6 +4572,7 @@
   term:
     en: Galois group of a polynomial
     vi: nhóm Galois của một đa thức
+    tr: polinomun Galois grubu
   home: A5/06-galois-fundamental-theorem/01-ftgt-group
   prerequisites: [galois-group, splitting-field, separable-polynomial]
   mathlib: Polynomial.Gal
@@ -4011,6 +4580,7 @@
   term:
     en: fixed field
     vi: trường cố định
+    tr: sabit cisim
   forms:
     en: [fixed fields]
   home: A5/06-galois-fundamental-theorem/02-ftgt-fixed
@@ -4020,12 +4590,14 @@
   term:
     en: character of a group
     vi: đặc trưng của một nhóm
+    tr: grubun karakteri
   home: A5/06-galois-fundamental-theorem/02-ftgt-fixed
   prerequisites: [group-homomorphism, field]
 - id: independence-of-characters
   term:
     en: independence of characters
     vi: tính độc lập của các đặc trưng
+    tr: karakterlerin bağımsızlığı
   home: A5/06-galois-fundamental-theorem/02-ftgt-fixed
   prerequisites: [character-of-group, linear-independence]
   mathlib: linearIndependent_monoidHom
@@ -4033,6 +4605,7 @@
   term:
     en: Galois extension
     vi: mở rộng Galois
+    tr: Galois genişlemesi
   forms:
     en: [Galois extensions]
   home: A5/06-galois-fundamental-theorem/03-ftgt-galois
@@ -4042,8 +4615,10 @@
   term:
     en: Galois correspondence
     vi: tương ứng Galois
+    tr: Galois eşlemesi
   forms:
     en: [fundamental theorem of Galois theory]
+    tr: [Galois teorisinin temel teoremi]
   home: A5/06-galois-fundamental-theorem/04-ftgt-fundamental
   prerequisites: [galois-extension, fixed-field, subgroup-lattice, normal-subgroup]
   mathlib: IsGalois.intermediateFieldEquivSubgroup
@@ -4052,6 +4627,7 @@
   term:
     en: Cardano's formula
     vi: công thức Cardano
+    tr: Cardano formülü
   forms:
     en: [Cardano formula]
   home: A5/08-radicals/01-kumm-radicals
@@ -4060,6 +4636,7 @@
   term:
     en: radical tower
     vi: tháp căn
+    tr: kök kulesi
   forms:
     en: [radical towers]
   home: A5/08-radicals/01-kumm-radicals
@@ -4068,6 +4645,7 @@
   term:
     en: radical extension
     vi: mở rộng căn
+    tr: kök genişlemesi
   forms:
     en: [radical extensions]
   home: A5/08-radicals/01-kumm-radicals
@@ -4076,8 +4654,10 @@
   term:
     en: solvable by radicals
     vi: giải được bằng căn thức
+    tr: köklerle çözülebilir
   forms:
     en: [solvability by radicals]
+    tr: [köklerle çözülebilirlik]
   home: A5/08-radicals/01-kumm-radicals
   prerequisites: [radical-extension, splitting-field]
   mathlib: solvableByRad
@@ -4085,6 +4665,7 @@
   term:
     en: Kummer extension
     vi: mở rộng Kummer
+    tr: Kummer genişlemesi
   forms:
     en: [Kummer extensions]
   home: A5/08-radicals/02-kumm-pure
@@ -4094,6 +4675,7 @@
   term:
     en: Lagrange resolvent
     vi: giải thức Lagrange
+    tr: Lagrange rezolventi
   forms:
     en: [Lagrange resolvents]
   home: A5/08-radicals/03-kumm-cyclic
@@ -4102,8 +4684,10 @@
   term:
     en: Hilbert's Theorem 90
     vi: Định lý 90 của Hilbert
+    tr: Hilbert 90 teoremi
   forms:
     en: [Hilbert 90, Satz 90]
+    tr: [Hilbert 90]
   home: A5/08-radicals/04-kumm-hilbert90
   prerequisites: [field-norm, field-trace, galois-group, independence-of-characters]
   mathlib: groupCohomology.isMulCoboundary₁_of_isMulCocycle₁_of_aut_to_units
@@ -4111,6 +4695,7 @@
   term:
     en: Artin-Schreier extension
     vi: mở rộng Artin-Schreier
+    tr: Artin-Schreier genişlemesi
   forms:
     en: [Artin-Schreier extensions]
   home: A5/08-radicals/04-kumm-hilbert90
@@ -4119,6 +4704,7 @@
   term:
     en: Galois's criterion
     vi: tiêu chuẩn Galois
+    tr: Galois ölçütü
   forms:
     en: [Galois criterion]
   home: A5/08-radicals/05-kumm-criterion
@@ -4128,23 +4714,28 @@
   term:
     en: Hermite normal form
     vi: dạng chuẩn Hermite
+    tr: Hermite normal biçimi
   home: A6/04-pid-modules-at-work/03-pidm-hermite
   prerequisites: [smith-normal-form]
 - id: critical-group
   term:
     en: critical group
     vi: nhóm tới hạn
+    tr: kritik grup
   forms:
     en: [sandpile group]
+    tr: [kum yığını grubu]
   home: A6/04-pid-modules-at-work/04-pidm-critical
   prerequisites: [graph-laplacian, smith-normal-form]
 - id: chip-firing
   term:
     en: chip firing
     vi: bắn chip
+    tr: çip ateşleme
   forms:
     en: [fire]
     vi: [bắn]
+    tr: [ateşlemek]
   home: A6/04-pid-modules-at-work/04-pidm-critical
   prerequisites: [graph-laplacian]
 # A5 Galois Theory, Chapter 7: Cyclotomic extensions.
@@ -4152,6 +4743,7 @@
   term:
     en: cyclotomic field
     vi: trường chia đường tròn
+    tr: siklotomik cisim
   forms:
     en: [cyclotomic fields]
   home: A5/07-cyclotomic/01-cycl-roots
@@ -4161,6 +4753,7 @@
   term:
     en: cyclotomic polynomial
     vi: đa thức chia đường tròn
+    tr: siklotomik polinom
   forms:
     en: [cyclotomic polynomials]
   home: A5/07-cyclotomic/02-cycl-polynomials
@@ -4170,6 +4763,7 @@
   term:
     en: Gauss period
     vi: chu kỳ Gauss
+    tr: Gauss periyodu
   forms:
     en: [Gauss periods]
   home: A5/07-cyclotomic/05-cycl-periods
@@ -4178,6 +4772,7 @@
   term:
     en: abelian extension
     vi: mở rộng abel
+    tr: Abel genişlemesi
   forms:
     en: [abelian extensions]
   home: A5/07-cyclotomic/06-cycl-quadratic
@@ -4186,12 +4781,14 @@
   term:
     en: Kronecker-Weber theorem
     vi: định lý Kronecker-Weber
+    tr: Kronecker-Weber teoremi
   home: A5/07-cyclotomic/06-cycl-quadratic
   prerequisites: [abelian-extension, cyclotomic-field]
 - id: polynomial-discriminant
   term:
     en: discriminant of a polynomial
     vi: biệt thức của đa thức
+    tr: polinomun diskriminantı
   forms:
     en: [discriminants of polynomials, polynomial discriminant]
   home: A5/10-computing-galois-groups/01-cgal-discriminant
@@ -4201,6 +4798,7 @@
   term:
     en: resolvent cubic
     vi: giải thức bậc ba
+    tr: kübik rezolvent
   forms:
     en: [resolvent cubics, cubic resolvent]
   home: A5/10-computing-galois-groups/03-cgal-quartics
@@ -4209,22 +4807,27 @@
   term:
     en: resolvent polynomial
     vi: giải thức của đa thức
+    tr: rezolvent polinomu
   forms:
     en: [resolvent polynomials, resolvent]
+    tr: [rezolvent]
   home: A5/10-computing-galois-groups/06-cgal-resolvents
   prerequisites: [resolvent-cubic, stabilizer, galois-group-of-polynomial]
 - id: dedekind-reduction-theorem
   term:
     en: Dedekind's theorem on reduction modulo p
     vi: định lý Dedekind về rút gọn modulo p
+    tr: "Dedekind'in mod p indirgeme teoremi"
   forms:
     en: [Dedekind's theorem]
+    tr: [Dedekind teoremi]
   home: A5/10-computing-galois-groups/04-cgal-reduction
   prerequisites: [galois-group-of-polynomial, finite-field, frobenius-automorphism, cycle-type]
 - id: chebotarev-density-theorem
   term:
     en: Chebotarev's density theorem
     vi: định lý mật độ Chebotarev
+    tr: Chebotarev yoğunluk teoremi
   forms:
     en: [Chebotarev density theorem]
   home: A5/10-computing-galois-groups/05-cgal-chebotarev
@@ -4233,6 +4836,7 @@
   term:
     en: inverse Galois problem
     vi: bài toán Galois ngược
+    tr: ters Galois problemi
   home: A5/10-computing-galois-groups/07-cgal-inverse
   prerequisites: [galois-group, galois-extension]
 # A5 Galois Theory, Chapter 9: The quintic and the Abel-Ruffini theorem.
@@ -4240,6 +4844,7 @@
   term:
     en: general polynomial
     vi: đa thức tổng quát
+    tr: genel polinom
   forms:
     en: [general polynomials]
   home: A5/09-quintic/01-quin-general
@@ -4248,12 +4853,14 @@
   term:
     en: Abel-Ruffini theorem
     vi: định lý Abel-Ruffini
+    tr: Abel-Ruffini teoremi
   home: A5/09-quintic/02-quin-abel-ruffini
   prerequisites: [general-polynomial, galois-criterion, solvable-group]
 - id: transitive-subgroup
   term:
     en: transitive subgroup
     vi: nhóm con bắc cầu
+    tr: geçişli alt grup
   forms:
     en: [transitive subgroups]
   home: A5/09-quintic/05-quin-solvable
@@ -4262,6 +4869,7 @@
   term:
     en: Bring's form
     vi: dạng Bring
+    tr: Bring biçimi
   forms:
     en: [Bring form]
   home: A5/09-quintic/06-quin-beyond
@@ -4270,6 +4878,7 @@
   term:
     en: balanced map
     vi: ánh xạ cân bằng
+    tr: dengeli dönüşüm
   forms:
     en: [balanced maps]
   home: A6/05-tensor-modules/01-tnsm-balanced
@@ -4278,6 +4887,7 @@
   term:
     en: tensor product of modules
     vi: tích tensor của các môđun
+    tr: modüllerin tensör çarpımı
   home: A6/05-tensor-modules/02-tnsm-construction
   prerequisites: [balanced-map, free-abelian-group, tensor-product]
   mathlib: TensorProduct
@@ -4285,9 +4895,11 @@
   term:
     en: extension of scalars
     vi: mở rộng vô hướng
+    tr: skalerlerin genişletilmesi
   forms:
     en: [base change]
     vi: [đổi vành cơ sở]
+    tr: [baz değişimi]
   home: A6/05-tensor-modules/05-tnsm-scalars
   prerequisites: [tensor-product-modules]
   mathlib: LinearMap.baseChange
@@ -4295,9 +4907,11 @@
   term:
     en: algebra over a ring
     vi: đại số trên một vành
+    tr: halka üzerinde cebir
   forms:
     en: [$R$-algebra, algebras over a ring]
     vi: [$R$-đại số]
+    tr: [R-cebiri]
   home: A6/05-tensor-modules/06-tnsm-algebras
   prerequisites: [ring, left-module]
   mathlib: Algebra
@@ -4305,6 +4919,7 @@
   term:
     en: tensor product of algebras
     vi: tích tensor của các đại số
+    tr: cebirlerin tensör çarpımı
   home: A6/05-tensor-modules/06-tnsm-algebras
   prerequisites: [algebra-over-ring, tensor-product-modules]
   mathlib: Algebra.TensorProduct

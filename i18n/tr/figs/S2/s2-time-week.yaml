@@ -1,0 +1,12 @@
+# The labels of figs/S2/s2-time-week.py in Turkish.
+'Mon': 'Pzt'
+'Tue': 'Sal'
+'Wed': 'Çar'
+'Thu': 'Per'
+'Fri': 'Cum'
+'Sat': 'Cmt'
+'Sun': 'Paz'
+'$7$ days': '$7$ gün'
+'$3$ days': '$3$ gün'
+'today': 'bugün'
+'birthday': 'doğum günü'
