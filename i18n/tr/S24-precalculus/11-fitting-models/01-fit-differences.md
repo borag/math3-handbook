@@ -82,7 +82,7 @@ $k = 2$ için önerme, @thm:fit-quadratic teoremindeki gibi $2ah^2$ verir.
 
 ## Farklar sabitlenmediğinde
 
-Bazı tablolar hiçbir zaman sabit fark vermez. Yıllık yüzde 10 faizle 1000 avroluk birikim 1000, 1100, 1210, 1331 değerlerini ve 100, 110, 121 farklarını, sonra da 10, 11 farklarını verir. Her satır, üstündeki satırın onda biridir, bu yüzden hiçbir satır sabit olmaz. Bunun yerine ne yapılacağını @sec:fit-ratios gösterir.
+Bazı tablolar hiçbir zaman sabit fark vermez. Yıllık $\%10$ faizle 1000 avroluk birikim 1000, 1100, 1210, 1331 değerlerini ve 100, 110, 121 farklarını, sonra da 10, 11 farklarını verir. Her satır, üstündeki satırın onda biridir, bu yüzden hiçbir satır sabit olmaz. Bunun yerine ne yapılacağını @sec:fit-ratios gösterir.
 
 ::: pitfall pit:fit-equal-steps (Farklar eşit adım ister)
 $x = 0, 1, 2, 4, 8$ ve $y = 1, 3, 5, 9, 17$ olan tablonun birinci farkları $2, 2, 4, 8$'dir. Bunlar sabit değildir, ama her nokta $y = 2x + 1$ doğrusu üzerindedir. $x$'in adımları $1, 1, 2, 4$'tür. Adımlar farklı olduğunda bunun yerine $\frac{y_{i+1} - y_i}{x_{i+1} - x_i}$ eğimlerini karşılaştırın. Burada hepsi 2'dir.

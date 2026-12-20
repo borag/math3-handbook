@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Kuaterniyon grubu $Q_8$'de merkez $Z = \{1, -1\}$'dir ve her komütatör $Z$ içinde yer alır (@sec:hom-abelianization). Bu yüzden
 $$ Q_8 \supseteq \{1, -1\} \supseteq \{1\} $$
-zincirinin çarpanları, çözülebilir bir grupta olduğu gibi değişmelidir, ama zincirde bundan fazlası vardır. Her katman merkezîdir: bir katmandaki bir eleman, bir alttaki katmanın bir elemanına kadar, her elemanla değişir. $x$'i soldan ya da sağdan $i$ ile çarpmak bir işarete kadar aynı sonucu verir ve işaret $Z$ içindedir. Böyle bir zinciri olan gruplar değişmeliye yakındır. @fig:solv-central-q8 içindeki resim $Q_8$ için zinciri gösterir.
+zincirinin çarpanları, çözülebilir bir grupta olduğu gibi değişmelidir, ama zincirde bundan fazlası vardır. Her katman merkezîdir: bir katmandaki bir eleman, bir alttaki katmanın bir elemanına kadar, her elemanla değişir. $x$'i soldan ya da sağdan $i$ ile çarpmak bir işaret farkıyla aynı sonucu verir ve işaret $Z$ içindedir. Böyle bir zinciri olan gruplar değişmeliye yakındır. @fig:solv-central-q8 içindeki resim $Q_8$ için zinciri gösterir.
 
 ::: figure fig:solv-central-q8 {fig=a3-solv-central-q8 width=0.85}
 $Q_8$'in merkezî serisi. İçteki disk, aynı zamanda komütatör alt grubu da olan $Z = \{1, -1\}$ merkezidir. Dıştaki halka $\pm i, \pm j, \pm k$ olmak üzere altı elemanı içerir. $Q_8/Z$ bölümü Klein grubudur ve iki katman da merkezîdir.

@@ -47,7 +47,7 @@ $R$ bir tamlık bölgesi olsun. $a, b \in R$ ve $b \neq 0$ olmak üzere $a/b$ s�
 $R$ bir tamlık bölgesi olsun.
 
 1. $\operatorname{Frac} R$, sıfırı $0/1$ ve birim elemanı $1/1$ olan bir cisimdir.
-2. $\iota : R \to \operatorname{Frac} R$, $\iota(a) = a/1$ dönüşümü bire bir bir halka homomorfizmasıdır.
+2. $\iota : R \to \operatorname{Frac} R$, $\iota(a) = a/1$ dönüşümü birebir bir halka homomorfizmasıdır.
 3. $\operatorname{Frac} R$'nin her elemanı, $R$ içindeki bazı $a$ ve $b \neq 0$ için $\iota(a)\iota(b)^{-1}$ biçimindedir.
 :::
 

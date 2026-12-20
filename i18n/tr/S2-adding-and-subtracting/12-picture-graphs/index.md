@@ -26,7 +26,7 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-Çetele çizgilerini beşerli gruplar hâlinde çizebilirsiniz (@sec:see-at-once). İki sırayı bire bir eşleştirerek hangisinde daha fazla şey olduğunu görebilirsiniz (@sec:match-one-to-one). İkişer ritmik sayabilirsiniz (@sec:skip-count). Bir farkı ileriye doğru sayarak bulabilirsiniz (@sec:count-up-to-subtract).
+Çetele çizgilerini beşerli gruplar hâlinde çizebilirsiniz (@sec:see-at-once). İki sırayı birebir eşleştirerek hangisinde daha fazla şey olduğunu görebilirsiniz (@sec:match-one-to-one). İkişer ritmik sayabilirsiniz (@sec:skip-count). Bir farkı ileriye doğru sayarak bulabilirsiniz (@sec:count-up-to-subtract).
 
 ::: note {for=parents}
 Bu bölüm veriye ilk adımdır: çocuk bir soru sorar, cevapları toplar, düzene koyar ve sonra okur. Şekil grafiği, sayma pullarından oluşan sıralar gibidir, bu yüzden önceki bölümlerdeki saymayı ve karşılaştırmayı kullanır. Sık görülen üç hata vardır. Çocuk farklı boyutlarda ya da aralıklı resimler çizer, bu yüzden uzun bir satır daha az şey gösterebilir. Çocuk bir resmin 2'yi gösterebileceğini unutur ve her resmi 1 sayar. Üçüncüsü, soru “kaç tane fazla” diye sorduğunda çocuk toplama yapar. Nasıl yardım edebilirsiniz: evde küçük sorular sorun, örneğin “Ailemiz en çok hangi gevreği seviyor?” ve birlikte kâğıt üzerinde bir çetele tablosu yapın.

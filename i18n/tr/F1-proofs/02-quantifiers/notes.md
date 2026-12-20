@@ -16,7 +16,7 @@ $\varepsilon$ ve $N$ ile verilen limit tanımı, on dokuzuncu yüzyıl analizcil
 
 ## Buradan nereye
 
-Bölüm 3, niceleyicili önermeleri bu bölümün yöntemleriyle ispatlar: “her” için keyfî bir nesne, “vardır” için bir tanık ve “her”e karşı bir karşı örnek. Bölüm 4, doğruluk kümelerini kümelere dönüştürür ve ailelerin birleşimleri ile kesişimleri için yasaları yer değiştirme kuralından gelir. Bölüm 5 ve 6, bire bir ve örten fonksiyonları ve bağıntıları, her biri iki niceleyiciyle tanımlar. N1 Bölüm 2, limitleri üç niceleyiciyle tanımlar ve ispatları @sec:nested-quantifiers kısmındaki oyunun kazanma kurallarıdır. Bir mantık dersi, niceleyicili formülleri kendi başlarına birer nesne olarak inceler; örneğin [@enderton2001, Bölüm 2].
+Bölüm 3, niceleyicili önermeleri bu bölümün yöntemleriyle ispatlar: “her” için keyfî bir nesne, “vardır” için bir tanık ve “her”e karşı bir karşı örnek. Bölüm 4, doğruluk kümelerini kümelere dönüştürür ve ailelerin birleşimleri ile kesişimleri için yasaları yer değiştirme kuralından gelir. Bölüm 5 ve 6, birebir ve örten fonksiyonları ve bağıntıları, her biri iki niceleyiciyle tanımlar. N1 Bölüm 2, limitleri üç niceleyiciyle tanımlar ve ispatları @sec:nested-quantifiers kısmındaki oyunun kazanma kurallarıdır. Bir mantık dersi, niceleyicili formülleri kendi başlarına birer nesne olarak inceler; örneğin [@enderton2001, Bölüm 2].
 
 ## Başka kitaplar
 

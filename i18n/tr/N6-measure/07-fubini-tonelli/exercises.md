@@ -70,7 +70,7 @@ $(a, b]^2$ karesinin $\mu_F \otimes \mu_G$ ölçüsünü, köşegenle ikiye ayr�
 :::
 
 ::: exercise exr:fub-normal {level=3}
-Bir $b \ge 2$ tabanı sabitleyin. $x \in [0, 1)$ sayısının $b$ tabanındaki rakamlarının, $m$ altında $\{0, \dots, b - 1\}$ üzerinde bağımsız ve düzgün olduğunu gösterin. Sonra hemen her $x$ için, $j$ rakamlık her $w$ bloğunun ilk $n$ basamak arasında görünme sıklığının $b^{-j}$ değerine yakınsadığını gösterin. Basamakları $j$ modülündeki kalanlarına göre $j$ sınıfa ayırın; böylece aynı sınıftaki bloklar çakışmaz.
+Bir $b \ge 2$ tabanı sabitleyin. $x \in [0, 1)$ sayısının $b$ tabanındaki basamaklarının, $m$ altında $\{0, \dots, b - 1\}$ üzerinde bağımsız ve düzgün olduğunu gösterin. Sonra hemen her $x$ için, $j$ basamaklık her $w$ bloğunun ilk $n$ basamak arasında görünme sıklığının $b^{-j}$ değerine yakınsadığını gösterin. Basamakları $j$ modülündeki kalanlarına göre $j$ sınıfa ayırın; böylece aynı sınıftaki bloklar çakışmaz.
 :::
 
 ::: exercise exr:fub-fubini-1907 {level=4 source=fubini1907}
@@ -85,7 +85,7 @@ Tonelli'nin makalesi [@tonelli1909], $f \ge 0$ olan bir fonksiyon için hiçbir 
 :::
 
 ::: exercise exr:fub-compute {level=2 compute=true}
-@alg:fub-digits algoritmasının paketiyle, her biri $b = 30$ rakamdan oluşan $U_0, \dots, U_3$ için $10\,000$ örnek üretin ve $X_i = -\ln(1 - U_i)$ alın.
+@alg:fub-digits algoritmasının paketiyle, her biri $b = 30$ basamaktan oluşan $U_0, \dots, U_3$ için $10\,000$ örnek üretin ve $X_i = -\ln(1 - U_i)$ alın.
 
 1. Her $X_i$'nin ortalamasını ve $X_0 X_1$'in ortalamasını bulun. Bunlar kaç olmalı?
 2. @fig:fub-strong-law içindeki resimde olduğu gibi $X_0$'ın birikimli ortalamalarını çizin.

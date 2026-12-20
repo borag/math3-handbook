@@ -60,7 +60,7 @@ $p \in \Lambda$ ve $n \ge 0$ için $K_n(p) = Df^n(f^{-n}(p))\, C^u$ olsun. $f^{-
 
 $v \in E^u_p$ olsun. Her $n$ için $Df^{-n}(p) v$ vektörü $C^u$ içindedir ve (U)'nun $n$ kez uygulanması $\lvert v_1 \rvert \ge \mu^n \lvert (Df^{-n}(p) v)_1 \rvert$ verir. $C^u$ içinde norm birinci koordinattır, bu yüzden
 $$ \lVert Df^{-n}(p) v \rVert \le \mu^{-n} \lVert v \rVert \qquad (v \in E^u_p , \ n \ge 0) . $$ {#eq:hors-cone-bound}
-$E^u_p$ iki bağımsız vektör içerseydi, @eq:hors-cone-bound eşitsizliği ve doğrusallık her $w \in \mathbb{R}^2$ için, özellikle $e_2 = (0, 1)$ için $Df^{-n}(p) w \to 0$ verirdi. Ama $e_2 \in C^s$ ve (S) gereğince $\lVert Df^{-n}(p) e_2 \rVert \ge \mu^n$. Demek ki $E^u_p$ bir doğrudur. $Df(p) K_n(p) = K_{n+1}(f(p))$ ve $Df(p)$ bire bir örten olduğundan $Df(p) E^u_p = E^u_{f(p)}$.
+$E^u_p$ iki bağımsız vektör içerseydi, @eq:hors-cone-bound eşitsizliği ve doğrusallık her $w \in \mathbb{R}^2$ için, özellikle $e_2 = (0, 1)$ için $Df^{-n}(p) w \to 0$ verirdi. Ama $e_2 \in C^s$ ve (S) gereğince $\lVert Df^{-n}(p) e_2 \rVert \ge \mu^n$. Demek ki $E^u_p$ bir doğrudur. $Df(p) K_n(p) = K_{n+1}(f(p))$ ve $Df(p)$ birebir örten olduğundan $Df(p) E^u_p = E^u_{f(p)}$.
 
 Aynı akıl yürütme $f^{-1}$, (S) ve $C^s$ ile, $Df(p) E^s_p = E^s_{f(p)}$ olan ve $v \in E^s_p$ için $\lVert Df^n(p) v \rVert \le \mu^{-n} \lVert v \rVert$ sağlayan bir $E^s_p \subset C^s$ doğrusu verir (@exr:hors-cones). İki doğru farklıdır, çünkü ikisinde de olan bir vektör $Df^{-n}(p)$ altında hem küçülür hem büyürdü. Böylece $\mathbb{R}^2 = E^s_p \oplus E^u_p$.
 :::

@@ -30,7 +30,7 @@ Toplamı $n$ olan $k_1, \dots, k_m \ge 0$ verilsin. $a_1, \dots, a_m$ harfleriyl
 ::: proof
 Çarpma ilkesini kullanırız. Bir kelime, önce $a_1$'i taşıyan $k_1$ yerin kümesiyle, sonra kalan $n - k_1$ yer arasında $a_2$'yi taşıyan $k_2$ yerin kümesiyle belirlenir ve böyle sürer. $i$. adım, boş kalan $n - k_1 - \cdots - k_{i-1}$ yer arasından $k_i$ yer seçer ve seçenek sayısı önceki adımlara bağlı değildir. Böylece sayı şudur:
 $$ \binom{n}{k_1} \binom{n - k_1}{k_2} \binom{n - k_1 - k_2}{k_3} \cdots \binom{k_m}{k_m} . $$
-Her çarpanı $\frac{(n - k_1 - \cdots - k_{i-1})!}{k_i! \, (n - k_1 - \cdots - k_i)!}$ biçiminde yazın. $i$. çarpanın paydası $i + 1$. çarpanın payını sadeleştirir ve son paydada $0! = 1$ vardır. Geriye $n! / (k_1! \cdots k_m!)$ kalır. Kutular için nesneleri $1, \dots, n$ diye numaralayın ve $j$. nesne $i$. kutuya giriyorsa $j$. harfi $a_i$ olan kelimeyi yazın. Bu, yerleştirmelerle kelimeler arasında bire bir eşlemedir.
+Her çarpanı $\frac{(n - k_1 - \cdots - k_{i-1})!}{k_i! \, (n - k_1 - \cdots - k_i)!}$ biçiminde yazın. $i$. çarpanın paydası $i + 1$. çarpanın payını sadeleştirir ve son paydada $0! = 1$ vardır. Geriye $n! / (k_1! \cdots k_m!)$ kalır. Kutular için nesneleri $1, \dots, n$ diye numaralayın ve $j$. nesne $i$. kutuya giriyorsa $j$. harfi $a_i$ olan kelimeyi yazın. Bu, yerleştirmelerle kelimeler arasında birebir eşlemedir.
 :::
 
 ::: lean thm:multinomial-count

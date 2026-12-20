@@ -35,7 +35,7 @@ Sıralı karede iki açık aralık. Solda: $p_1 < q_1$ iken $p$ ile $q$ arasınd
 :::
 
 ::: example ex:tsp-omega-one ($\omega_1$'in altındaki ordinaller)
-$\omega_1$ ilk sayılamaz ordinal olsun ve sayılabilir ordinallerin $[0, \omega_1)$ kümesine sıralama topolojisini verin. Bir $\beta + 1$ ardılı izole bir noktadır: $\{\beta + 1\} = (\beta, \beta + 2)$ açıktır. $0$ ordinali de izole bir noktadır, çünkü $\{0\} = [0, 1)$. Bir $\lambda$ limit ordinali izole bir nokta değildir. $\lambda$'yı içeren her açık küme, $\beta < \lambda$ olmak üzere bir $(\beta, \lambda]$ aralığı içerir, dolayısıyla sonsuz sayıda daha küçük ordinal içerir. Bu yüzden limit ordinaller $[0, \omega_1)$'in yığılma noktalarıdır. Bu uzay Bölüm 5 ve 6'da yeniden karşımıza çıkacak.
+$\omega_1$ ilk sayılamaz ordinal olsun ve sayılabilir ordinallerin $[0, \omega_1)$ kümesine sıralama topolojisini verin. Bir $\beta + 1$ ardılı yalıtılmış bir noktadır: $\{\beta + 1\} = (\beta, \beta + 2)$ açıktır. $0$ ordinali de yalıtılmış bir noktadır, çünkü $\{0\} = [0, 1)$. Bir $\lambda$ limit ordinali yalıtılmış bir nokta değildir. $\lambda$'yı içeren her açık küme, $\beta < \lambda$ olmak üzere bir $(\beta, \lambda]$ aralığı içerir, dolayısıyla sonsuz sayıda daha küçük ordinal içerir. Bu yüzden limit ordinaller $[0, \omega_1)$'in yığılma noktalarıdır. Bu uzay Bölüm 5 ve 6'da yeniden karşımıza çıkacak.
 :::
 
 ::: check chk:tsp-subbases

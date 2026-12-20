@@ -37,7 +37,7 @@ Her $n \geq 1$ için $\tau(n) < 2\sqrt{n}$ olduğunu ispatlayın. Sonra her $p$ 
 ::: exercise exr:arf-even-perfect-digits {level=3}
 $n$ bir çift mükemmel sayı olsun.
 
-1. $n$'nin son rakamının 6 ya da 8 olduğunu ispatlayın.
+1. $n$'nin son basamağının 6 ya da 8 olduğunu ispatlayın.
 2. $n \neq 6$ için $n \equiv 1 \pmod 9$ olduğunu ispatlayın. $p$'nin tek olduğunu ve $2^6 \equiv 1 \pmod 9$ olduğunu kullanın.
 :::
 

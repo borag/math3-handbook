@@ -14,7 +14,7 @@ Ama $\sin 126.87^\circ$ da $0.8$'dir. $53.13^\circ + 360^\circ k$ ve $126.87^\ci
 $y = \sin x$ fonksiyonunun grafiği ve $y = \frac12$ doğrusu. Doğru dalgayı sonsuz sayıda noktada keser. Bunlardan yalnızca biri, $-\frac{\pi}{2}$ ile $\frac{\pi}{2}$ arasındaki aralığın üzerinde renkli çizilen kısımdadır: $x = \frac{\pi}{6}$ olan nokta.
 :::
 
-Bu bölümde hesap makinesinin hangi cevabı seçtiğini ve nedenini göreceğiz. S17'de yaptığımız gibi, bir fonksiyonun tanım kümesini daraltarak onu bire bir yaparız ve sonra tersini alırız. Bu, üç yeni fonksiyon verir: arksinüs, arkkosinüs ve arktanjant. Bu fonksiyonlar sinüsün, kosinüsün ya da tanjantın bir değerini yeniden bir açıya çevirir.
+Bu bölümde hesap makinesinin hangi cevabı seçtiğini ve nedenini göreceğiz. S17'de yaptığımız gibi, bir fonksiyonun tanım kümesini daraltarak onu birebir yaparız ve sonra tersini alırız. Bu, üç yeni fonksiyon verir: arksinüs, arkkosinüs ve arktanjant. Bu fonksiyonlar sinüsün, kosinüsün ya da tanjantın bir değerini yeniden bir açıya çevirir.
 
 ::: note {for=teachers}
 Kısım 1, arksinüsü S17'deki kısıtlamayla tanımlar ve esas değeri tanıtır. Kısım 2, aynısını kosinüs ve tanjant için yapar. Kısım 3, $\arcsin x + \arccos x = \frac{\pi}{2}$ eşitliğini ispatlar ve $\cos(\arcsin x)$ gibi bileşkelerin değerini bir dik üçgenle bulur. Kısım 4, Bölüm 9'daki formülle arktanjantları toplar ve $\pi$ için Machin formülüyle biter. Kitap $\arcsin x$ yazar ve $\sin^{-1}$ gösterimini yalnızca hesap makinesi tuşlarındaki bir etiket olarak anar; bu hata hakkındaki nota ön bölümde bakın. $\arcsin(\sin x) = x$ kuralı $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ dışında geçerli değildir ve öğrenciler bunu $x = \frac{5\pi}{6}$ ile denemelidir.

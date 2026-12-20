@@ -48,7 +48,7 @@ Demek ki hiçbir doğal sayı $S$'de değildir ve $S$ boştur. Bu, teoremin kar�
 ::: lean thm:well-ordering
 :::
 
-Teoremin adı sıralama kuramından gelir: boş olmayan her alt kümesinin bir en küçük elemanı varsa bir sıralamaya iyi sıralama denir. $\mathbb{N}$ üzerindeki $\leq$ sıralamasının bir iyi sıralama olduğunu söyleyen ilkeye **iyi sıralama ilkesi** (well-ordering principle) denir.
+Teoremin adı sıralama teorisinden gelir: boş olmayan her alt kümesinin bir en küçük elemanı varsa bir sıralamaya iyi sıralama denir. $\mathbb{N}$ üzerindeki $\leq$ sıralamasının bir iyi sıralama olduğunu söyleyen ilkeye **iyi sıralama ilkesi** (well-ordering principle) denir.
 
 ## İyi sıralama tümevarımı verir
 

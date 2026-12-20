@@ -78,7 +78,7 @@ $u$ ve $w$, $S^2$ birim küresinin noktaları olsun ve $\theta = d(u, w)$ bunlar
 :::
 
 ::: exercise exr:ms-isometry-practice {level=2}
-1. Bir kümenin kendi üzerine her bire bir örten fonksiyonunun ayrık metrik için bir izometri olduğunu gösterin.
+1. Bir kümenin kendi üzerine her birebir örten fonksiyonunun ayrık metrik için bir izometri olduğunu gösterin.
 2. Sonlu bir metrik uzayın kendi içine her izometrik gömmesinin örten olduğunu gösterin.
 3. $\{0, 1\}^n$ üzerinde yerlerin sırasını değiştiren (permütasyon uygulayan) dönüşümlerin ve sabit bir yer kümesindeki bitleri ters çeviren dönüşümlerin Hamming uzaklığı için izometri olduğunu gösterin. Bu dönüşümlerden ve bileşkelerinden doğan, $\{0, 1\}^2$ üzerindeki 8 izometriyi bulun.
 :::
@@ -110,7 +110,7 @@ $\Omega$, her $x_k$ değeri 0 ya da 1 olan $x = (x_1, x_2, \dots)$ dizilerinin k
 
 1. $d$'nin $\Omega$ üzerinde bir ultrametrik olduğunu ve $d(x, y) \le \tfrac12$ olduğunu ispatlayın.
 2. $\overline{B}(x, 2^{-m})$ kapalı yuvarının, ilk $m$ terimde $x$ ile aynı olan dizilerin kümesi olduğunu gösterin. Bunun $2^{-m-1}$ yarıçaplı iki ayrık kapalı yuvarın birleşimi olduğunu gösterin ve yuvarları @fig:ms-p-adic-tree içindeki gibi bir ikili ağaç olarak çizin.
-3. $f(x) = \sum_k 2x_k / 3^k$ olsun. $d(x, y) = 2^{-m}$ olduğunda $3^{-m} \le |f(x) - f(y)| \le 3^{1-m}$ olduğunu gösterin. $f$'nin bire bir olduğunu çıkarın.
+3. $f(x) = \sum_k 2x_k / 3^k$ olsun. $d(x, y) = 2^{-m}$ olduğunda $3^{-m} \le |f(x) - f(y)| \le 3^{1-m}$ olduğunu gösterin. $f$'nin birebir olduğunu çıkarın.
 4. $\ell^\infty$'un $\Omega$ üzerindeki alt uzay metriğinin ayrık metrik olduğunu gösterin.
 :::
 
@@ -126,7 +126,7 @@ $s$ ve $t$ dizgileri için $L(s, t)$, bir en uzun ortak alt dizinin uzunluğu ol
 ::: exercise exr:ms-hamming-perfect {level=3}
 $\{0, 1\}^7$ içindeki $x = x_1 x_2 \dots x_7$ kelimesi için şu üç biti hesaplayın:
 $$ s_1 = x_1 + x_3 + x_5 + x_7 , \quad s_2 = x_2 + x_3 + x_6 + x_7 , \quad s_3 = x_4 + x_5 + x_6 + x_7 , $$
-her biri 2 modülünde alınır. $i$ yeri $s_j$ içinde ancak ve ancak $i$'nin ikili gösteriminde $2^{j-1}$ değerli basamaktaki rakam 1 ise yer alır. $C$, $s_1 = s_2 = s_3 = 0$ olan kelimelerin kümesi olsun.
+her biri 2 modülünde alınır. $i$ yeri $s_j$ içinde ancak ve ancak $i$'nin ikili gösteriminde $2^{j-1}$ değerli basamaktaki basamak 1 ise yer alır. $C$, $s_1 = s_2 = s_3 = 0$ olan kelimelerin kümesi olsun.
 
 1. $C$'nin 16 kelimesi olduğunu gösterin: $x_3$, $x_5$, $x_6$ ve $x_7$ bitleri serbestçe seçilebilir ve diğerlerini belirler.
 2. $\oplus$ @exr:ms-hamming-practice alıştırmasındaki gibi olmak üzere, $c, c' \in C$ için $c \oplus c'$ kelimesinin $C$ içinde olduğunu gösterin. $C$'nin en küçük uzaklığının, sıfırdan farklı bir kod kelimesindeki 1'lerin en küçük sayısı olduğunu çıkarın.

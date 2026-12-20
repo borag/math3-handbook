@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir bölgede bir şehir ve onun banliyöleri var. Her yıl şehir halkının %10'u banliyölere taşınıyor, banliyö halkının %20'si de şehre taşınıyor. Diğerleri yerinde kalıyor. $c_k$ ve $s_k$, $k$ yılında nüfusun şehirdeki ve banliyölerdeki payları ise
+Bir bölgede bir şehir ve onun banliyöleri var. Her yıl şehir halkının $\%10$'u banliyölere taşınıyor, banliyö halkının $\%20$'si de şehre taşınıyor. Diğerleri yerinde kalıyor. $c_k$ ve $s_k$, $k$ yılında nüfusun şehirdeki ve banliyölerdeki payları ise
 $$ \begin{bmatrix} c_{k+1} \\ s_{k+1} \end{bmatrix} = \begin{bmatrix} 0.9 & 0.2 \\ 0.1 & 0.8 \end{bmatrix} \begin{bmatrix} c_k \\ s_k \end{bmatrix} . $$ {#eq:mk-city}
-Matrisin 1. sütunu şehir halkının nereye gittiğini söyler: %90'ı kalır, %10'u dışarı taşınır. 2. sütun aynısını banliyöler için söyler. Herkesin şehirde olduğu duruma, yani $(c_0, s_0) = (1, 0)$ durumuna başlayın. O zaman paylar $(0.9, 0.1)$, $(0.83, 0.17)$, $(0.781, 0.219)$ olur ve $(\tfrac23, \tfrac13)$ değerine yaklaşır. Neden bu sayılar ve her başlangıçtan bu sayılara mı varılır? Bu kısım soruyu matrisin özdeğerleriyle yanıtlıyor.
+Matrisin 1. sütunu şehir halkının nereye gittiğini söyler: $\%90$'ı kalır, $\%10$'u dışarı taşınır. 2. sütun aynısını banliyöler için söyler. Herkesin şehirde olduğu duruma, yani $(c_0, s_0) = (1, 0)$ durumuna başlayın. O zaman paylar $(0.9, 0.1)$, $(0.83, 0.17)$, $(0.781, 0.219)$ olur ve $(\tfrac23, \tfrac13)$ değerine yaklaşır. Neden bu sayılar ve her başlangıçtan bu sayılara mı varılır? Bu kısım soruyu matrisin özdeğerleriyle yanıtlıyor.
 
 ## Stokastik matrisler
 
@@ -38,7 +38,7 @@ $P\mathbf{x}$ vektörünün elemanları, en az 0 olan sayıların çarpımların
 ::: example ex:mk-city (Şehir ve banliyöler)
 @eq:mk-city içindeki $P$ matrisinin izi 1.7, determinantı $0.72 - 0.02 = 0.7$'dir. Karakteristik polinomu $\lambda^2 - 1.7\lambda + 0.7 = (\lambda - 1)(\lambda - 0.7)$ olur. $\lambda = 1$ için $P - I = \begin{bmatrix} -0.1 & 0.2 \\ 0.1 & -0.2 \end{bmatrix}$ matrisinin sıfır uzayını $(2, 1)$ gerer, $\lambda = 0.7$ için $P - 0.7I$ matrisinin sıfır uzayını $(1, -1)$ gerer. Başlangıç vektöründen şunu buluruz:
 $$ \begin{bmatrix} 1 \\ 0 \end{bmatrix} = \frac13 \begin{bmatrix} 2 \\ 1 \end{bmatrix} + \frac13 \begin{bmatrix} 1 \\ -1 \end{bmatrix}, \qquad \text{yani} \qquad \mathbf{x}_k = \begin{bmatrix} 2/3 \\ 1/3 \end{bmatrix} + \frac{0.7^k}{3} \begin{bmatrix} 1 \\ -1 \end{bmatrix} $$
-Son eşitlik @eq:eig-recurrence ile gelir. İkinci terim her yıl 0.7 çarpanıyla küçülür. 10 yıl sonra $0.028 \cdot (1, -1)/3$ olur ve şehir nüfusun %67.6'sını barındırır. $(\tfrac23, \tfrac13)$ limiti başlangıca bağlı değildir: her olasılık vektörü, $\tfrac13(2, 1)$ ile $(1, -1)$'in bir katının toplamıdır, çünkü $(1, -1)$ vektörünün elemanlarının toplamı 0'dır.
+Son eşitlik @eq:eig-recurrence ile gelir. İkinci terim her yıl 0.7 çarpanıyla küçülür. 10 yıl sonra $0.028 \cdot (1, -1)/3$ olur ve şehir nüfusun $\%67.6$'sını barındırır. $(\tfrac23, \tfrac13)$ limiti başlangıca bağlı değildir: her olasılık vektörü, $\tfrac13(2, 1)$ ile $(1, -1)$'in bir katının toplamıdır, çünkü $(1, -1)$ vektörünün elemanlarının toplamı 0'dır.
 :::
 
 ## 1 özdeğeri
@@ -76,7 +76,7 @@ $$ P = \begin{bmatrix} 0.7 & 0.3 & 0.3 \\ 0.2 & 0.6 & 0.2 \\ 0.1 & 0.1 & 0.5 \en
 :::
 
 ::: figure fig:markov-convergence {fig=a1-markov-convergence width=0.6}
-$\mathbb{R}^3$ içindeki olasılık vektörleri, köşeleri $(1, 0, 0)$, $(0, 1, 0)$ ve $(0, 0, 1)$ olan bir üçgeni doldurur; burada düz çizilmiştir. Her köşeden başlayarak hava zincirinin $\mathbf{x}_k = P^k\mathbf{x}_0$ durumları, durağan durum $\mathbf{q} = (\tfrac12, \tfrac13, \tfrac16)$ noktasına doğru bir doğru üzerinde ilerler ve her adım kalan yolun %60'ını alır.
+$\mathbb{R}^3$ içindeki olasılık vektörleri, köşeleri $(1, 0, 0)$, $(0, 1, 0)$ ve $(0, 0, 1)$ olan bir üçgeni doldurur; burada düz çizilmiştir. Her köşeden başlayarak hava zincirinin $\mathbf{x}_k = P^k\mathbf{x}_0$ durumları, durağan durum $\mathbf{q} = (\tfrac12, \tfrac13, \tfrac16)$ noktasına doğru bir doğru üzerinde ilerler ve her adım kalan yolun $\%60$'ını alır.
 :::
 
 ## Yakınsama

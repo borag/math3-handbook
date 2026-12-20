@@ -52,7 +52,7 @@ Demek ki mertebe sözcüğünün iki kullanımı uyuşur: $g$'nin mertebesi, $\l
 5. $n \ge 3$ için $D_n$ devirli değildir, çünkü değişmeli değildir. $V_4$ de devirli değildir, bunu $U(8)$ için yapılan akıl yürütme gösterir.
 :::
 
-Mertebesi $n$ olan her devirli grup $\mathbb{Z}/n$ ile izomorftur. $G = \langle g \rangle$ grubunun mertebesi $n$ ise $k \mapsto g^k$ dönüşümü, @prop:grp-order-divides gereğince $\mathbb{Z}/n$'den $G$'ye bir bire bir örten fonksiyondur ve @prop:grp-exponent-laws gereğince toplamları çarpımlara çevirir. Aynı biçimde sonsuz devirli bir grup $\mathbb{Z}$ ile izomorftur. Bu yüzden izomorfizmaya kadar her mertebe için bir devirli grup vardır.
+Mertebesi $n$ olan her devirli grup $\mathbb{Z}/n$ ile izomorftur. $G = \langle g \rangle$ grubunun mertebesi $n$ ise $k \mapsto g^k$ dönüşümü, @prop:grp-order-divides gereğince $\mathbb{Z}/n$'den $G$'ye bir birebir örten fonksiyondur ve @prop:grp-exponent-laws gereğince toplamları çarpımlara çevirir. Aynı biçimde sonsuz devirli bir grup $\mathbb{Z}$ ile izomorftur. Bu yüzden izomorfizma farkıyla her mertebe için bir devirli grup vardır.
 
 ## Devirli bir grubun alt grupları
 

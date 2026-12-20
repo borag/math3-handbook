@@ -86,7 +86,7 @@ Görüntüler, aynı argümanla birleşimleri korur: $f(S \cup S') = f(S) \cup f
 $\mathbb{R}$ üzerinde $f(x) = x^2$, $S = \{-1\}$ ve $S' = \{1\}$ olsun. O zaman $S \cap S' = \varnothing$ olur, dolayısıyla $f(S \cap S') = \varnothing$ olur. Ama $f(S) = f(S') = \{1\}$ olur, dolayısıyla $f(S) \cap f(S') = \{1\}$ olur.
 :::
 
-Sorun, değerleri aynı olan iki elemandan çıkar. Genel olarak yalnızca bir kapsama geçerlidir: $f(S \cap S') \subseteq f(S) \cap f(S')$. Eşitliğin bütün kümeler için ancak ve ancak $f$, @sec:injective-surjective kısmındaki anlamda bire bir ise geçerli olduğu @exr:fun-image-intersection alıştırmasında gösteriliyor.
+Sorun, değerleri aynı olan iki elemandan çıkar. Genel olarak yalnızca bir kapsama geçerlidir: $f(S \cap S') \subseteq f(S) \cap f(S')$. Eşitliğin bütün kümeler için ancak ve ancak $f$, @sec:injective-surjective kısmındaki anlamda birebir ise geçerli olduğu @exr:fun-image-intersection alıştırmasında gösteriliyor.
 
 ## Gidip gelmek
 

@@ -47,7 +47,7 @@ example (α β : Type) : Nonempty (α ↪ β) ∨ Nonempty (β ↪ α) :=
   Function.Embedding.total α β
 ```
 
-`WellOrderingRel`, her tip üzerinde bir iyi sıralamadır, dolayısıyla ilk örnek @thm:cho-well-ordering teoremidir. İkinci örnek @thm:cho-equivalence içindeki madde 4'tür: `α ↪ β`, `α`'dan `β`'ya olan bire bir fonksiyonların tipidir.
+`WellOrderingRel`, her tip üzerinde bir iyi sıralamadır, dolayısıyla ilk örnek @thm:cho-well-ordering teoremidir. İkinci örnek @thm:cho-equivalence içindeki madde 4'tür: `α ↪ β`, `α`'dan `β`'ya olan birebir fonksiyonların tipidir.
 
 ## Doğrusal genişlemeler ve sayılabilir birleşimler
 

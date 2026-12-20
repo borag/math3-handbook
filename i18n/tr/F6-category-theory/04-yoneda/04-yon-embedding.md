@@ -17,11 +17,11 @@ $\mathcal{C}$ küçük olsun. $\mathsf{y}(X) = \operatorname{Hom}(-, X)$ ve $\ma
 :::
 
 ::: theorem thm:yon-embedding (Yoneda gömmesi tam sadıktır)
-$\mathcal{C}$ küçük olsun. $\mathsf{y}$ funktörü tam sadıktır: her $X$ ve $X'$ nesnesi için $h \mapsto \operatorname{Hom}(-, h)$ fonksiyonu, $\operatorname{Hom}(X, X')$ kümesinden $\operatorname{Nat}(\operatorname{Hom}(-, X), \operatorname{Hom}(-, X'))$ kümesine bire bir örten bir fonksiyondur.
+$\mathcal{C}$ küçük olsun. $\mathsf{y}$ funktörü tam sadıktır: her $X$ ve $X'$ nesnesi için $h \mapsto \operatorname{Hom}(-, h)$ fonksiyonu, $\operatorname{Hom}(X, X')$ kümesinden $\operatorname{Nat}(\operatorname{Hom}(-, X), \operatorname{Hom}(-, X'))$ kümesine birebir örten bir fonksiyondur.
 :::
 
 ::: proof
-@cor:yon-hom gereğince, $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ biçimindeki her doğal dönüşüm, tek bir $h \colon X \to X'$ için $\operatorname{Hom}(-, h)$'dir. Bu, fonksiyonun örten ve bire bir olduğunu söyler.
+@cor:yon-hom gereğince, $\operatorname{Hom}(-, X) \Rightarrow \operatorname{Hom}(-, X')$ biçimindeki her doğal dönüşüm, tek bir $h \colon X \to X'$ için $\operatorname{Hom}(-, h)$'dir. Bu, fonksiyonun örten ve birebir olduğunu söyler.
 :::
 
 Demek ki $\mathcal{C}$, $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ kategorisinin, bir $\operatorname{Hom}(-, X)$ ile izomorf olan ön demetlerden, yani temsil edilebilir ön demetlerden oluşan tam alt kategorisine denktir. Bu, @thm:eqv-criterion gereğince çıkar, çünkü $\mathsf{y}$ tam sadıktır ve böyle her ön demet, görüntüsündeki bir nesneye izomorftur. Bir grubun bir permütasyon grubu olması gibi, küçük bir kategori de denklik farkıyla $\mathsf{Set}$'e giden funktörlerin bir kategorisinin tam alt kategorisidir.
@@ -51,12 +51,12 @@ Yani bir nesne, izomorfizma farkıyla, kendisine giden morfizmalar ve bunların 
 @sec:yon-cayley kısmındaki iki kategori için teorem, iki gömmeyi geri verir.
 
 ::: example ex:yon-embedding (Gruplar, kısmi sıralı kümeler ve çizgeler için gömme)
-1. *Gruplar.* $\mathcal{C} = \mathsf{B}G$ olsun. O zaman $\mathsf{y}(\ast)$, kendi üzerinde sağdan çarpmayla etki eden $G$'dir ve $\mathsf{y}(\ast) \Rightarrow \mathsf{y}(\ast)$ doğal dönüşümleri, $\sigma(h g) = \sigma(h) g$ koşulunu sağlayan $\sigma \colon G \to G$ fonksiyonlarıdır. @thm:yon-embedding gereğince bunlar, her $g$ için bir tane olmak üzere $\mathsf{y}(g) = \lambda_g$ fonksiyonlarıdır ve $\mathsf{y}$ bileşkeleri korur, dolayısıyla $g \mapsto \lambda_g$ bunların üzerine bir izomorfizmadır. Bu, @thm:yon-cayley teoremidir. Her $\lambda_g$, $G$'nin bire bir örten bir fonksiyonudur, dolayısıyla $G$, $S_G$'nin bir alt grubuna izomorftur. Bu da Cayley teoremidir.
+1. *Gruplar.* $\mathcal{C} = \mathsf{B}G$ olsun. O zaman $\mathsf{y}(\ast)$, kendi üzerinde sağdan çarpmayla etki eden $G$'dir ve $\mathsf{y}(\ast) \Rightarrow \mathsf{y}(\ast)$ doğal dönüşümleri, $\sigma(h g) = \sigma(h) g$ koşulunu sağlayan $\sigma \colon G \to G$ fonksiyonlarıdır. @thm:yon-embedding gereğince bunlar, her $g$ için bir tane olmak üzere $\mathsf{y}(g) = \lambda_g$ fonksiyonlarıdır ve $\mathsf{y}$ bileşkeleri korur, dolayısıyla $g \mapsto \lambda_g$ bunların üzerine bir izomorfizmadır. Bu, @thm:yon-cayley teoremidir. Her $\lambda_g$, $G$'nin birebir örten bir fonksiyonudur, dolayısıyla $G$, $S_G$'nin bir alt grubuna izomorftur. Bu da Cayley teoremidir.
 2. *Kısmi sıralı kümeler.* $\mathcal{C}$, bir $P$ kısmi sıralı kümesinin kategorisi olsun. O zaman $\mathsf{y}(x)(y)$, $y \le x$ iken bir elemanlıdır, aksi hâlde elemansızdır. Yani $\mathsf{y}(x)$, @ex:yon-lemma örneğindeki gibi bir ön demet olarak yazılmış $\mathord{\downarrow} x$ aşağı kümesidir. Böyle iki ön demet arasında en çok bir doğal dönüşüm vardır ve ancak ve ancak birinci aşağı küme ikincinin içinde ise bir tane vardır. Böylece @thm:yon-embedding, ancak ve ancak $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$ ise $x \le x'$ olduğunu söyler. Bu, @prop:yon-down-sets önermesidir.
 3. *Çizgeler.* Paralel çift üzerinde $\mathsf{y}(0)$ tek bir köşedir, $\mathsf{y}(1)$ ise iki farklı ucu olan tek bir ayrıttır. $\mathsf{y}(0)$'dan $\mathsf{y}(1)$'e iki çizge morfizması vardır ve bunlar köşeyi ayrıtın kaynağına ya da hedefine gönderir. Bunlar $\mathsf{y}(u)$ ve $\mathsf{y}(v)$'dir.
 :::
 
-`TestEmbeddingIsFullyFaithful` testi, üç sonlu kategorinin bütün nesneleri için $\mathsf{y}(x) \Rightarrow \mathsf{y}(x')$ doğal dönüşümlerini sayar: paralel çift, $12$'nin bölenleri ve $\mathsf{B}S_3$. Her sayı $\operatorname{Hom}(x, x')$ kümesinin büyüklüğüdür. `TestCayley` testi madde 1'i $S_3$ için kontrol eder: altı dönüşüm vardır, $g$'nin dönüşümü $g$ ile soldan çarpmadır ve $g \mapsto \lambda_g$, bire bir bir $S_3 \to S_6$ homomorfizmasıdır.
+`TestEmbeddingIsFullyFaithful` testi, üç sonlu kategorinin bütün nesneleri için $\mathsf{y}(x) \Rightarrow \mathsf{y}(x')$ doğal dönüşümlerini sayar: paralel çift, $12$'nin bölenleri ve $\mathsf{B}S_3$. Her sayı $\operatorname{Hom}(x, x')$ kümesinin büyüklüğüdür. `TestCayley` testi madde 1'i $S_3$ için kontrol eder: altı dönüşüm vardır, $g$'nin dönüşümü $g$ ile soldan çarpmadır ve $g \mapsto \lambda_g$, birebir bir $S_3 \to S_6$ homomorfizmasıdır.
 
 ## Büyük kategoriler
 
@@ -65,5 +65,5 @@ $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ funktör kategorisi için $\mathcal{
 ::: check chk:yon-embedding
 1. $\mathcal{C}$, $0 < 1 < 2$ sıralamasının $\mathsf{3}$ kategorisi olsun. $\mathsf{y}(1)$ ön demetini üç küme ve iki fonksiyon olarak yazın.
 2. $G = \mathbb{Z}/3$ olsun. $\mathsf{y}(1)$'i $G$'den kendisine bir fonksiyon olarak yazın ve her sağdan çarpmayla değiştiğini kontrol edin.
-3. $M$ bir monoid olsun. $\mathsf{B}M$ için @thm:yon-embedding teoremini kullanarak $M$'nin, bileşke ile, $M \to M$ fonksiyonlarından oluşan bir monoide izomorf olduğunu gösterin. Bu fonksiyonların bire bir örten olması gerekir mi?
+3. $M$ bir monoid olsun. $\mathsf{B}M$ için @thm:yon-embedding teoremini kullanarak $M$'nin, bileşke ile, $M \to M$ fonksiyonlarından oluşan bir monoide izomorf olduğunu gösterin. Bu fonksiyonların birebir örten olması gerekir mi?
 :::

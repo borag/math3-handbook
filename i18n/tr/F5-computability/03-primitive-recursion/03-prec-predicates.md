@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-“$x$ asal mı?” gibi bir test, $0$ ve $1$ değerlerini alan bir fonksiyondur. Bölüm 1, gösterge fonksiyonu hesaplanabilir olan bir kümeye karar verilebilir demişti (@def:rgm-decidable). Bu kısım hangi testlerin ilkel özyinelemeli olduğunu sorar ve sayılar teorisinin olağan testlerinin, sınırlı bir arama biçimiyle birlikte, ilkel özyinelemeli olduğunu bulur.
+“$x$ asal mı?” gibi bir test, $0$ ve $1$ değerlerini alan bir fonksiyondur. Bölüm 1, gösterge fonksiyonu hesaplanabilir olan bir kümeye karar verilebilir demişti (@def:rgm-decidable). Bu kısım hangi testlerin ilkel özyinelemeli olduğunu sorar ve sayı teorisinin olağan testlerinin, sınırlı bir arama biçimiyle birlikte, ilkel özyinelemeli olduğunu bulur.
 
 ::: definition def:prec-bounded-minimization (İlkel özyinelemeli yüklem, sınırlı minimizasyon)
 $\chi_P(x) = 1$ ($P(x)$ sağlandığında) ve $\chi_P(x) = 0$ (aksi hâlde) olmak üzere, gösterge fonksiyonu $\chi_P$ ilkel özyinelemeli olan $P \subseteq \mathbb{N}^k$ yüklemine **ilkel özyinelemeli yüklem** (primitive recursive predicate) denir.

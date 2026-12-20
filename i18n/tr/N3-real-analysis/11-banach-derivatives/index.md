@@ -14,7 +14,7 @@ $f(x, y) = (x^2 - y^2, 2xy)$ dönüşümü $a = (1, 0.5)$ yakınında. (a) $a$ �
 
 Sonsuz boyutlu bir uzayda doğrusal bir dönüşümün sürekli olması gerekmez. Bu yüzden tanım, sınırlı bir doğrusal dönüşüm ister. Bu koşulla kalkülüsün kuralları geçerli olur: zincir kuralı, çarpım kuralı ve bir ortalama değer eşitsizliği. Eşitlikli ortalama değer teoremi $\mathbb{R}^2$'ye giden dönüşümler için geçersizdir ve bütün ispatlarda eşitsizlik onun yerini alır.
 
-Ana sonuç, Banach uzaylarında ters fonksiyon teoremidir. Bir noktadaki türevi sınırlı bir tersi olan bir $C^1$ dönüşüm, o noktanın yakınında bire bir örtendir ve tersi yine $C^1$'dir. İspat, $f(x) = y$ denklemini Bölüm 8'deki büzülme ilkesiyle çözer. Kapalı fonksiyon teoremi bunun ardından gelir. Onunla birlikte, bir polinomun katsayıları hareket ettiğinde basit bir kökünün pürüzsüz biçimde hareket ettiği de görülür. Bölüm Newton yöntemiyle sona erer. Bu yöntem Banach uzaylarında da karesel yakınsar. Bir program, $-u'' = e^u$, $u(0) = u(1) = 0$ sınır değer problemini bir ızgara üzerinde çözer ve iki çözümünü bulur.
+Ana sonuç, Banach uzaylarında ters fonksiyon teoremidir. Bir noktadaki türevi sınırlı bir tersi olan bir $C^1$ dönüşüm, o noktanın yakınında birebir örtendir ve tersi yine $C^1$'dir. İspat, $f(x) = y$ denklemini Bölüm 8'deki büzülme ilkesiyle çözer. Kapalı fonksiyon teoremi bunun ardından gelir. Onunla birlikte, bir polinomun katsayıları hareket ettiğinde basit bir kökünün pürüzsüz biçimde hareket ettiği de görülür. Bölüm Newton yöntemiyle sona erer. Bu yöntem Banach uzaylarında da karesel yakınsar. Bir program, $-u'' = e^u$, $u(0) = u(1) = 0$ sınır değer problemini bir ızgara üzerinde çözer ve iki çözümünü bulur.
 
 ## Hedefler
 

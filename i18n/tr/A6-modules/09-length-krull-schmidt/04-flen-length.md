@@ -28,14 +28,14 @@ $M$ ve $N$ sonlu uzunluklu olsun.
 
 1. $\ell(M \oplus N) = \ell(M) + \ell(N)$.
 2. $N \subseteq M$ ve $\ell(N) = \ell(M)$ ise $N = M$.
-3. $M$'nin bir endomorfizması $f$ için şu üç koşul denktir: $f$ bire birdir, $f$ örtendir ve $f$ bir izomorfizmadır.
+3. $M$'nin bir endomorfizması $f$ için şu üç koşul denktir: $f$ birebirdir, $f$ örtendir ve $f$ bir izomorfizmadır.
 :::
 
 ::: proof
-Madde 1, $0 \to M \to M \oplus N \to N \to 0$ için @eq:flen-additive eşitliğidir. 2. maddede $\ell(M/N) = 0$ olduğundan $M/N = 0$. 3. madde için $0 \to \ker f \to M \to f(M) \to 0$ dizisi $\ell(M) = \ell(\ker f) + \ell(f(M))$ verir. $f$ bire bir ise $\ell(f(M)) = \ell(M)$ olur ve 2. madde gereğince $f(M) = M$. $f$ örten ise $\ell(\ker f) = 0$ olur, yani $\ker f = 0$.
+Madde 1, $0 \to M \to M \oplus N \to N \to 0$ için @eq:flen-additive eşitliğidir. 2. maddede $\ell(M/N) = 0$ olduğundan $M/N = 0$. 3. madde için $0 \to \ker f \to M \to f(M) \to 0$ dizisi $\ell(M) = \ell(\ker f) + \ell(f(M))$ verir. $f$ birebir ise $\ell(f(M)) = \ell(M)$ olur ve 2. madde gereğince $f(M) = M$. $f$ örten ise $\ell(\ker f) = 0$ olur, yani $\ker f = 0$.
 :::
 
-Madde 3, $\mathbb{Z}$ için bozulur: 2 ile çarpma bire birdir ama örten değildir. $\mathbb{Z}(p^\infty)$ içinde $p$ ile çarpma, grup bölünebilir olduğundan örtendir ama bire bir değildir.
+Madde 3, $\mathbb{Z}$ için bozulur: 2 ile çarpma birebirdir ama örten değildir. $\mathbb{Z}(p^\infty)$ içinde $p$ ile çarpma, grup bölünebilir olduğundan örtendir ama birebir değildir.
 
 ## Esas ideal bölgesi üzerinde devirli modüller
 
@@ -48,7 +48,7 @@ $R$ bir esas ideal bölgesi olsun ve $a = p_1 p_2 \cdots p_t$ olsun; burada $p_i
 :::
 
 ::: proof
-$R/(p)$'nın alt modülleri, $I \supseteq (p)$ olan idealler için $I/(p)$'dir. $(p)$ maksimal olduğundan (@prop:ufd-pid-irreducible-maximal) $R/(p)$ basittir. 1. madde için $t$ üzerinden tümevarım kullanın. $t = 0$ ise $R/(a) = 0$. Aksi hâlde $a = p_1 b$ olur ve $p_1$ ile çarpma $R/(b)$'yi $(p_1)/(a)$ üzerine götürür. $R$ bir tamlık bölgesi olduğundan bu dönüşüm bire birdir. Böylece
+$R/(p)$'nın alt modülleri, $I \supseteq (p)$ olan idealler için $I/(p)$'dir. $(p)$ maksimal olduğundan (@prop:ufd-pid-irreducible-maximal) $R/(p)$ basittir. 1. madde için $t$ üzerinden tümevarım kullanın. $t = 0$ ise $R/(a) = 0$. Aksi hâlde $a = p_1 b$ olur ve $p_1$ ile çarpma $R/(b)$'yi $(p_1)/(a)$ üzerine götürür. $R$ bir tamlık bölgesi olduğundan bu dönüşüm birebirdir. Böylece
 $$ 0 \to R/(b) \xrightarrow{p_1} R/(a) \to R/(p_1) \to 0 $$
 tamdır ve @thm:flen-length-additive 1. maddeyi verir. 2. madde, $\mathbb{Z}$ ve $k[x]$ için 1. maddedir. 3. madde için $G$ sonlu olduğundan sonlu uzunluklu olur. Basit bir $\mathbb{Z}$-modülü sıfırdan farklı her elemanıyla üretilir; bu yüzden $n \neq 0$ olmak üzere $\mathbb{Z}/n$ biçimindedir, çünkü $\mathbb{Z}$ basit değildir. 1. madde gereğince $n$ asaldır. Bir bileşim serisinin çarpanlarının mertebeleri Lagrange teoremi gereğince çarpıldığında $|G|$ verir, dolayısıyla $\Omega(|G|)$ tane çarpan vardır.
 :::

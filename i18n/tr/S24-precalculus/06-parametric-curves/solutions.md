@@ -140,13 +140,13 @@ yani iki vektör paraleldir ve hız vektörü doğrultusundaki doğru üst nokta
 :::
 
 ::: hint exr:pmc-cardioid
-Yuvarlanan tekerleğin merkezi $C = (2\cos t, 2\sin t)$'dir. İki tekerlekte birbirine değmiş yayların uzunlukları eşittir. $CP$ yarıçapı başlangıçta $(-1, 0)$ doğrultusundadır.
+Yuvarlanan tekerleğin merkezi $C = (2\cos t, 2\sin t)$'dir. İki tekerlekte birbirine değmiş yayların uzunlukları eşittir. $CP$ yarıçapı başlangıçta $(-1, 0)$ yönündedir.
 :::
 
 ::: solution exr:pmc-cardioid
-Temas noktası artık $Q = (\cos t, \sin t)$'dir. Yuvarlanan tekerlekte $Q$'dan $P$'ye giden yayın uzunluğu $t$'dir. Tekerlek kaymadığı için bu, sabit tekerlekte $(1, 0)$'dan $Q$'ya giden yayın uzunluğuna eşittir. $CQ$ yarıçapının doğrultusu $(-\cos t, -\sin t)$'dir, yani açısı $t + \pi$'dir. $CP$ yarıçapı ise $t$ yayı kadar ileridedir, yani açısı $2t + \pi$'dir. Başlangıçta $CP$ yarıçapının açısı $\pi$ idi, bu yüzden yuvarlanan tekerlek $2t$ kadar dönmüştür. Buradan $P = C + (\cos(2t + \pi), \sin(2t + \pi)) = (2\cos t - \cos 2t, 2\sin t - \sin 2t)$ bulunur.
+Temas noktası artık $Q = (\cos t, \sin t)$'dir. Yuvarlanan tekerlekte $Q$'dan $P$'ye giden yayın uzunluğu $t$'dir. Tekerlek kaymadığı için bu, sabit tekerlekte $(1, 0)$'dan $Q$'ya giden yayın uzunluğuna eşittir. $CQ$ yarıçapının yönü $(-\cos t, -\sin t)$'dir, yani açısı $t + \pi$'dir. $CP$ yarıçapı ise $t$ yayı kadar ileridedir, yani açısı $2t + \pi$'dir. Başlangıçta $CP$ yarıçapının açısı $\pi$ idi, bu yüzden yuvarlanan tekerlek $2t$ kadar dönmüştür. Buradan $P = C + (\cos(2t + \pi), \sin(2t + \pi)) = (2\cos t - \cos 2t, 2\sin t - \sin 2t)$ bulunur.
 
 $\cos 2t = 2\cos^2 t - 1$ ve $\sin 2t = 2\sin t\cos t$ ile,
 $$ x - 1 = 2\cos t - 2\cos^2 t = 2(1 - \cos t)\cos t, \qquad y = 2\sin t - 2\sin t\cos t = 2(1 - \cos t)\sin t. $$
-Yani $P - (1, 0) = 2(1 - \cos t)(\cos t, \sin t)$. $2(1 - \cos t) \ge 0$ olduğu için $(1, 0)$'dan $P$'ye uzaklık $2(1 - \cos t)$'dir ve $t \ne 2\pi k$ için $(1, 0)$'dan $P$'ye giden ışının doğrultusu $(\cos t, \sin t)$'dir, yani $x$ ekseniyle $t$ açısı yapar. Eğri bir kardiyoiddir ve Bölüm 7 ona yeniden değinir.
+Yani $P - (1, 0) = 2(1 - \cos t)(\cos t, \sin t)$. $2(1 - \cos t) \ge 0$ olduğu için $(1, 0)$'dan $P$'ye uzaklık $2(1 - \cos t)$'dir ve $t \ne 2\pi k$ için $(1, 0)$'dan $P$'ye giden ışının yönü $(\cos t, \sin t)$'dir, yani $x$ ekseniyle $t$ açısı yapar. Eğri bir kardioittir ve Bölüm 7 ona yeniden değinir.
 :::

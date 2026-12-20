@@ -35,7 +35,7 @@ Cantor'un yönteminin $x_1 = 0.2$, $x_2 = 0.5$, $x_3 = 0.35$, $x_4 = 0.39$ liste
 
 İspat, tamlığı @prop:reals-nested-intervals aracılığıyla kullanır ve buna ihtiyaç duyar. Aynı kurulum $\mathbb{Q}$ içinde, bütün rasyonel sayıların bir listesiyle işletilirse, ortak rasyonel noktası olmayan iç içe aralıklar verir. Bu bir çelişki değildir. Yalnızca $\mathbb{Q}$ içindeki iç içe aralıkların kesişiminin boş olabileceğini bir kez daha gösterir.
 
-F1, Bölüm 10, 0 ve 1'lerden oluşan dizilerin kümesinin sayılamaz olduğunu köşegen yöntemiyle ispatlar. Aynı fikir ondalık gösterimler için de işler. $[0, 1]$ içindeki sayılardan oluşan bir listeden, $n$. ondalık basamağı $x_n$ sayısının $n$. ondalık basamağından farklı olan bir sayı kurun. 0 ve 9 rakamlarından kaçının, böylece @sec:nested-intervals kısmındaki $0.999\dots = 1$ sorunu ortaya çıkmaz. @exr:reals-diagonal ayrıntıları soruyor.
+F1, Bölüm 10, 0 ve 1'lerden oluşan dizilerin kümesinin sayılamaz olduğunu köşegen yöntemiyle ispatlar. Aynı fikir ondalık gösterimler için de işler. $[0, 1]$ içindeki sayılardan oluşan bir listeden, $n$. ondalık basamağı $x_n$ sayısının $n$. ondalık basamağından farklı olan bir sayı kurun. 0 ve 9 basamaklarından kaçının, böylece @sec:nested-intervals kısmındaki $0.999\dots = 1$ sorunu ortaya çıkmaz. @exr:reals-diagonal ayrıntıları soruyor.
 
 $\mathbb{Q}$ sayılabilir, $\mathbb{R}$ sayılamaz olduğundan irrasyonel sayılar sayılamazdır. Bunlar bir dizi oluştursaydı, iki listeden sırayla terim alarak onu $\mathbb{Q}$ listesiyle birleştirebilirdik. Bu, $\mathbb{R}$'nin tamamını sıralardı. Yani sayma anlamında hemen her gerçek sayı irrasyoneldir, her aralık rasyonel sayılar içerse bile.
 

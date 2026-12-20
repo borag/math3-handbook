@@ -83,7 +83,7 @@ Her durumda karşı model öncülleri sağlar ve sonuca $0$ değerini verir, bu 
 ::: solution exr:psc-maximal-is-assignment
 1. @lem:psc-truth-lemma gereğince, ancak ve ancak $\overline{v}(\varphi) = 1$ ise $\varphi \in \Gamma$ olur; bu da ancak ve ancak $\varphi \in \Gamma_v$ ise geçerlidir.
 2. $v(p) \neq u(p)$ olsun, örneğin $v(p) = 1$ ve $u(p) = 0$. O zaman $p \in \Gamma_v$ ve $p \notin \Gamma_u$.
-3. @def:psc-maximal-consistent tanımından sonra gösterildiği gibi her $\Gamma_v$ maksimal tutarlıdır. Dönüşüm 2. maddeyle bire bir, 1. maddeyle örtendir.
+3. @def:psc-maximal-consistent tanımından sonra gösterildiği gibi her $\Gamma_v$ maksimal tutarlıdır. Dönüşüm 2. maddeyle birebir, 1. maddeyle örtendir.
 :::
 
 ::: solution exr:psc-infinite-path

@@ -9,12 +9,12 @@ reviewed_by: ""
 İki normlu uzay ne zaman aynıdır? İki doğal cevap vardır. Adlar doğrusal bir biçimde değiştirildikten sonra uzayların açık kümeleri ve yakınsak dizileri aynı olabilir ya da uzaklıkları da aynı olabilir.
 
 ::: definition def:bsp-isomorphism (Normlu uzayların izomorfizması)
-Şu koşulu sağlayan $0 < a \le b$ sabitleri bulunan doğrusal ve bire bir örten bir $T \colon X \to Y$ dönüşümüne **normlu uzayların izomorfizması** (isomorphism of normed spaces) denir:
+Şu koşulu sağlayan $0 < a \le b$ sabitleri bulunan doğrusal ve birebir örten bir $T \colon X \to Y$ dönüşümüne **normlu uzayların izomorfizması** (isomorphism of normed spaces) denir:
 $$ a \lVert x \rVert \le \lVert T x \rVert \le b \lVert x \rVert \quad \text{şu elemanların her biri için: } x \in X . $$
 Böyle bir $T$ varsa $X$ ve $Y$ izomorftur. $T$ normu koruyorsa, yani $\lVert T x \rVert = \lVert x \rVert$ ise, $T$ bir izometrik izomorfizmadır ve uzaylar izometriktir.
 :::
 
-@thm:nsp-bounded-continuous gereğince sağdaki eşitsizlik $T$'nin sürekli olduğunu, soldaki eşitsizlik ise $T^{-1}$'in $\lVert T^{-1} \rVert \le 1/a$ ile sürekli olduğunu söyler. Yani izomorfizma, iki yönde de sürekli olan doğrusal ve bire bir örten bir dönüşümdür. Sonlu boyutlu bir uzayda herhangi iki norm denktir (@prop:nsp-norms-equivalent), bu yüzden $n$ boyutlu iki normlu uzay arasındaki doğrusal ve bire bir örten her dönüşüm bir izomorfizmadır (@cor:nsp-finite-dim). İzomorfizma tamlığı, ayrılabilirliği ve bir Schauder tabanına sahip olma özelliğini korur. İzometrik izomorfizma birim yuvarın biçimini de korur, örneğin kesin dışbükeyliği.
+@thm:nsp-bounded-continuous gereğince sağdaki eşitsizlik $T$'nin sürekli olduğunu, soldaki eşitsizlik ise $T^{-1}$'in $\lVert T^{-1} \rVert \le 1/a$ ile sürekli olduğunu söyler. Yani izomorfizma, iki yönde de sürekli olan doğrusal ve birebir örten bir dönüşümdür. Sonlu boyutlu bir uzayda herhangi iki norm denktir (@prop:nsp-norms-equivalent), bu yüzden $n$ boyutlu iki normlu uzay arasındaki doğrusal ve birebir örten her dönüşüm bir izomorfizmadır (@cor:nsp-finite-dim). İzomorfizma tamlığı, ayrılabilirliği ve bir Schauder tabanına sahip olma özelliğini korur. İzometrik izomorfizma birim yuvarın biçimini de korur, örneğin kesin dışbükeyliği.
 
 ## $c$ ve $c_0$ uzayları
 

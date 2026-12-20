@@ -25,7 +25,7 @@ D12'deki makinenin (@def:npc-turing-machine) şeridinde $0, 1, 2, \dots$ hücrel
 
 ## İki simge
 
-Bir makine herhangi bir sonlu alfabe kullanabilir ve büyük bir alfabe adım ve durum kazandırır. Ama iki simge yeter. $2^\ell \ge |\Gamma|$ olan bir $\ell \ge 1$ ve bire bir olan, $c(\sqcup) = \sqcup^\ell$ koşulunu sağlayan bir $c \colon \Gamma \to \{ \sqcup, 1 \}^\ell$ kodu seçin. Bir şeridin kodu, her hücreyi simgesinin kodunu tutan $\ell$ hücrelik bir blokla değiştirir.
+Bir makine herhangi bir sonlu alfabe kullanabilir ve büyük bir alfabe adım ve durum kazandırır. Ama iki simge yeter. $2^\ell \ge |\Gamma|$ olan bir $\ell \ge 1$ ve birebir olan, $c(\sqcup) = \sqcup^\ell$ koşulunu sağlayan bir $c \colon \Gamma \to \{ \sqcup, 1 \}^\ell$ kodu seçin. Bir şeridin kodu, her hücreyi simgesinin kodunu tutan $\ell$ hücrelik bir blokla değiştirir.
 
 ::: proposition prop:turm-two-symbols (İki simge yeter)
 Şerit alfabesi $\Gamma$ olan her Turing makinesi $M$ için, şerit alfabesi $\{ \sqcup, 1 \}$ olan ve şu özelliği taşıyan bir $M_2$ makinesi vardır. Her $w$ kelimesinin kodunda $M_2$ ancak ve ancak $M$ makinesi $w$ üzerinde duruyorsa durur ve durduğunda şeritte $M$ makinesinin son şeridinin kodu bulunur. $M$, $t$ adımdan sonra duruyorsa $M_2$ en çok $(3\ell + 2)t + \ell$ adımdan sonra durur.

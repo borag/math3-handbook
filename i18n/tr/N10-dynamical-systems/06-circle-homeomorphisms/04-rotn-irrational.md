@@ -23,11 +23,11 @@ $f$, dönme sayısı irrasyonel bir $\rho$ sayısı olan bir çember homeomorfiz
 
 1. Derecesi $1$ olan, yükseltmesi azalmayan ve $h \circ f = R_\rho \circ h$ koşulunu sağlayan sürekli bir $h \colon \mathbb{S} \to \mathbb{S}$ dönüşümü vardır. Yani $f$, $R_\rho$ dönmesine yarı eşleniktir.
 2. $f$'nin bir yörüngesi yoğunsa $h$ bir homeomorfizmadır ve $f$, $R_\rho$ ile eşleniktir.
-3. $\Omega = \omega(x)$ kümesi her $x \in \mathbb{S}$ için aynıdır. Ya bütün çemberdir ya da izole noktası ve içi olmayan kapalı bir kümedir, yani bir Cantor kümesidir.
+3. $\Omega = \omega(x)$ kümesi her $x \in \mathbb{S}$ için aynıdır. Ya bütün çemberdir ya da yalıtılmış noktası ve içi olmayan kapalı bir kümedir, yani bir Cantor kümesidir.
 :::
 
 ::: proof
-1. $\rho(F) = \rho$ olan bir $F$ yükseltmesi ve bir $x \in \mathbb{R}$ noktası seçin. $A = \{ F^n(x) + m : n, m \in \mathbb{Z} \}$ ve $B = \{ n\rho + m : n, m \in \mathbb{Z} \}$ olsun. @prop:rotn-order gereğince $H(F^n(x) + m) = n\rho + m$ kuralı, $A$ kümesinden $B$ kümesine iyi tanımlı, artan, bire bir ve örten bir dönüşümdür. $R_\rho$ altında $0$ noktasının yörüngesi @thm:orb-irrational-rotation gereğince yoğun olduğu için $B$, $\mathbb{R}$ içinde yoğundur. $H$'yi $\mathbb{R}$'ye şöyle genişletin:
+1. $\rho(F) = \rho$ olan bir $F$ yükseltmesi ve bir $x \in \mathbb{R}$ noktası seçin. $A = \{ F^n(x) + m : n, m \in \mathbb{Z} \}$ ve $B = \{ n\rho + m : n, m \in \mathbb{Z} \}$ olsun. @prop:rotn-order gereğince $H(F^n(x) + m) = n\rho + m$ kuralı, $A$ kümesinden $B$ kümesine iyi tanımlı, artan, birebir ve örten bir dönüşümdür. $R_\rho$ altında $0$ noktasının yörüngesi @thm:orb-irrational-rotation gereğince yoğun olduğu için $B$, $\mathbb{R}$ içinde yoğundur. $H$'yi $\mathbb{R}$'ye şöyle genişletin:
 $$ H(y) = \sup \{ H(a) : a \in A, \ a \le y \} . $$
 O zaman $H$ azalmayandır ve $A + 1 = A$ olduğundan $H(y + 1) = H(y) + 1$ olur. $H$'nin bir $y$ noktasında $H(y^-) < H(y^+)$ olacak biçimde sıçradığını varsayın. Bu iki değer arasındaki açık aralık $B$'nin sonsuz sayıda noktasını içerir, dolayısıyla $b = H(a) \ne H(y)$ olan bir nokta içerir. $a < y$ ise $b \le H(y^-)$, $a > y$ ise $b \ge H(y^+)$ olur. İkisi de yanlıştır. Yani $H$ süreklidir. $F(A) = A$ ve $a \in A$ için $H(F(a)) = H(a) + \rho$ olduğundan
 $$ H(F(y)) = \sup \{ H(F(a)) : a \in A, \ F(a) \le F(y) \} = \sup \{ H(a) : a \le y \} + \rho = H(y) + \rho . $$

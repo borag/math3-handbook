@@ -10,7 +10,7 @@ Bir yüzeyin birçok parametrizasyonu vardır. Birim kürenin üst yarısı, @ex
 
 ## Parametreleri değiştirmek
 
-$\mathbf{r}$, $D$ üzerinde bir regüler yüzey yaması olsun ve $D \subseteq U$ olan bir açık küme $U$ üzerinde tanımlı olsun. $\tilde{U}$ bir açık küme olsun ve $\boldsymbol{\phi} \colon \tilde{U} \to U$ bir difeomorfizma (@def:diffeomorphism) olsun, yani tersi de $C^1$ sınıfından olan, $C^1$ sınıfından bir bire bir örten dönüşüm. $\boldsymbol{\phi}(s, t) = (u(s, t), v(s, t))$ yazarız. $\tilde{D} \subseteq \tilde{U}$, $\boldsymbol{\phi}(\tilde{D}) = D$ olan bir bölge olsun. O zaman
+$\mathbf{r}$, $D$ üzerinde bir regüler yüzey yaması olsun ve $D \subseteq U$ olan bir açık küme $U$ üzerinde tanımlı olsun. $\tilde{U}$ bir açık küme olsun ve $\boldsymbol{\phi} \colon \tilde{U} \to U$ bir difeomorfizma (@def:diffeomorphism) olsun, yani tersi de $C^1$ sınıfından olan, $C^1$ sınıfından bir birebir örten dönüşüm. $\boldsymbol{\phi}(s, t) = (u(s, t), v(s, t))$ yazarız. $\tilde{D} \subseteq \tilde{U}$, $\boldsymbol{\phi}(\tilde{D}) = D$ olan bir bölge olsun. O zaman
 $$ \tilde{\mathbf{r}} = \mathbf{r} \circ \boldsymbol{\phi} , \qquad \tilde{\mathbf{r}}(s, t) = \mathbf{r}\big( u(s, t), \ v(s, t) \big) , $$
 $\tilde{D}$ üzerinde, aynı $S$ görüntüsüne sahip bir parametrize yüzeydir. Ona $\mathbf{r}$'nin bir [yeniden parametrizasyon]{.idx}u deriz.
 
@@ -69,7 +69,7 @@ $\tilde{\mathbf{r}}(s, t) = \mathbf{r}(t, s)$ olsun; böylece $\boldsymbol{\phi}
 
 ## Kötü noktaları olan iki yama
 
-Teoremler açık bir küme üzerinde bir difeomorfizma ister ve yarım kürenin iki yaması bu biçimde ilişkili değildir. Küresel yamadan grafiğe giden $(\varphi, \theta) \mapsto (\sin\varphi \cos\theta, \sin\varphi \sin\theta)$ parametre değişimi, yarıçapı $\sin\varphi$ olan kutupsal koordinatlardır. $\varphi = 0$ kenarında bire bir değildir ve determinantı $\sin\varphi \cos\varphi$, $\varphi = 0$ ve $\varphi = \pi/2$ kenarlarında 0'dır. Bölüm 11'deki değişken değiştirme teoremi, içeriği sıfır olan bir küme üzerinde böyle kötü noktalara izin verir ve yukarıdaki iki teorem de aynı ispatla izin verir. Burada grafik yamasının ikinci bir sorunu da vardır.
+Teoremler açık bir küme üzerinde bir difeomorfizma ister ve yarım kürenin iki yaması bu biçimde ilişkili değildir. Küresel yamadan grafiğe giden $(\varphi, \theta) \mapsto (\sin\varphi \cos\theta, \sin\varphi \sin\theta)$ parametre değişimi, yarıçapı $\sin\varphi$ olan kutupsal koordinatlardır. $\varphi = 0$ kenarında birebir değildir ve determinantı $\sin\varphi \cos\varphi$, $\varphi = 0$ ve $\varphi = \pi/2$ kenarlarında 0'dır. Bölüm 11'deki değişken değiştirme teoremi, içeriği sıfır olan bir küme üzerinde böyle kötü noktalara izin verir ve yukarıdaki iki teorem de aynı ispatla izin verir. Burada grafik yamasının ikinci bir sorunu da vardır.
 
 ::: example ex:surf-hemisphere-graph (Grafik olarak yarım küre)
 $a$ yarıçaplı kürenin üst yarısı, $a$ yarıçaplı daire üzerinde $f(x, y) = \sqrt{a^2 - x^2 - y^2}$ fonksiyonunun grafiğidir. O zaman $f_x = -x/f$ ve $f_y = -y/f$ olur, dolayısıyla
@@ -81,7 +81,7 @@ $b \to a$ iken bu, @prop:sphere-area gereğince yarım kürenin alanı olan $2\p
 
 ## Bir yüzeyin teğet düzlemi
 
-Şimdi @sec:surf-normal kısmındaki bir argümanı tamamlayabiliriz. $\mathbf{p}$, bir $S$ yüzeyinin pürüzsüz bir noktası olsun. $\mathbf{r}$ ve $\tilde{\mathbf{r}}$, her biri tanım kümesinde bire bir olan ve $S$'nin $\mathbf{p}$'ye yakın bütün noktalarını örten iki regüler yama olsun. $\mathbf{p}$'nin yakınında $\boldsymbol{\phi} = \mathbf{r}^{-1} \circ \tilde{\mathbf{r}}$ dönüşümü, bir yamanın parametrelerini ötekinin parametrelerine çevirir. Bölüm 8'deki ters fonksiyon teoremi (@thm:inverse-function), $\boldsymbol{\phi}$'nin $\mathbf{p}$'nin parametreleri çevresindeki açık kümeler arasında bir difeomorfizma olduğunu gösterir. Ayrıntıları vermiyoruz. O zaman @lem:surf-normal-reparametrization, $\mathbf{p}$ noktasındaki iki normalin birbirinin katı olduğunu gösterir. Böylece iki yama $\mathbf{p}$ noktasında aynı teğet düzlemi ve aynı $\pm \mathbf{n}$ birim normal çiftini verir.
+Şimdi @sec:surf-normal kısmındaki bir argümanı tamamlayabiliriz. $\mathbf{p}$, bir $S$ yüzeyinin pürüzsüz bir noktası olsun. $\mathbf{r}$ ve $\tilde{\mathbf{r}}$, her biri tanım kümesinde birebir olan ve $S$'nin $\mathbf{p}$'ye yakın bütün noktalarını örten iki regüler yama olsun. $\mathbf{p}$'nin yakınında $\boldsymbol{\phi} = \mathbf{r}^{-1} \circ \tilde{\mathbf{r}}$ dönüşümü, bir yamanın parametrelerini ötekinin parametrelerine çevirir. Bölüm 8'deki ters fonksiyon teoremi (@thm:inverse-function), $\boldsymbol{\phi}$'nin $\mathbf{p}$'nin parametreleri çevresindeki açık kümeler arasında bir difeomorfizma olduğunu gösterir. Ayrıntıları vermiyoruz. O zaman @lem:surf-normal-reparametrization, $\mathbf{p}$ noktasındaki iki normalin birbirinin katı olduğunu gösterir. Böylece iki yama $\mathbf{p}$ noktasında aynı teğet düzlemi ve aynı $\pm \mathbf{n}$ birim normal çiftini verir.
 
 ::: check chk:surf-reparametrization
 1. $\mathbf{r}$, birim daire üzerinde $(x, y, x^2 + y^2)$ grafik yaması olsun ve $[0, 1] \times [0, 2\pi]$ üzerinde $\tilde{\mathbf{r}}(r, \theta) = \mathbf{r}(r\cos\theta, r\sin\theta)$ olsun. $\tilde{\mathbf{r}}_r \times \tilde{\mathbf{r}}_\theta$ vektörünü hesaplayın ve @lem:surf-normal-reparametrization lemmasını $\det D\boldsymbol{\phi} = r$ ile kontrol edin.

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $L$'nin $K$ üzerindeki bir otomorfizması, $L$'den kendisine giden bir dönüşümdür. $L$'den, bütün eşlenikleri içeren büyük bir cisme giden dönüşümleri saymak ve sonra bunlardan hangilerinin $L$'ye düştüğünü sormak daha kolaydır. Bu kısım bu sayımı yapar ve ayrılabilirliği ile normalliği bu sayımdan okur.
 
-$L/K$ bir genişleme ve $M$, $K$'yi içeren bir cisim olsun. $L$'nin $M$ içine bir K-gömmesi, her $c \in K$ için $\sigma(c) = c$ olan bir cisim homomorfizması $\sigma \colon L \to M$'dir. Her cisim homomorfizması gibi bu da bire birdir (@prop:fext-hom-injective). Bu kısım boyunca $L/K$ sonludur ve $M$, $L$'nin her $\alpha$ elemanının $K$ üzerindeki minimal polinomu $m_\alpha$'nın parçalandığı bir $K$ genişlemesidir. $L/K$'nin bir normal kapanışı işe yarar, $K = \mathbb{Q}$ için $\mathbb{C}$ de yarar.
+$L/K$ bir genişleme ve $M$, $K$'yi içeren bir cisim olsun. $L$'nin $M$ içine bir K-gömmesi, her $c \in K$ için $\sigma(c) = c$ olan bir cisim homomorfizması $\sigma \colon L \to M$'dir. Her cisim homomorfizması gibi bu da birebirdir (@prop:fext-hom-injective). Bu kısım boyunca $L/K$ sonludur ve $M$, $L$'nin her $\alpha$ elemanının $K$ üzerindeki minimal polinomu $m_\alpha$'nın parçalandığı bir $K$ genişlemesidir. $L/K$'nin bir normal kapanışı işe yarar, $K = \mathbb{Q}$ için $\mathbb{C}$ de yarar.
 
 @ex:splf-cbrt2-embeddings örneğinde $\mathbb{Q}(\sqrt[3]{2})$'nin $\mathbb{C}$ içine üç gömmesi bulunmuştu, $x^3 - 2$'nin her kökü için bir tane. @fig:sepn-embeddings içindeki resim bunları gösterir.
 

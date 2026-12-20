@@ -75,4 +75,4 @@ Her $x > 0$ için $\log_2 x < x$ olduğunu ispatlayın. Önce, $x$ sayısının 
 1. Bir arkadaşınız şöyle diyor: “Logaritma bir kuvvettir.” Bu doğru mu? $\log_2 8 = 3$ örneğiyle kuvvet ile üs arasındaki farkı açıklayın.
 2. Bir hesap makinesinde neden $\log$ için ve $\ln$ için bir düğme var da her taban için bir düğme yok? 7 tabanı için düğme olmadan $\log_7 100$ değerini bulmak için ne yapardınız?
 3. Depremler, ses düzeyi ve suyun asitliği, onluk logaritma ölçekleriyle ölçülür. Bu ölçeklerden birini bulun ve ölçekte 1'lik bir adımın ne anlama geldiğini açıklayın.
-4. Proje: $q \le 60$ olan ve $3^q$ ile $2^p$ sayılarının birbirine yakın olduğu $(p, q)$ ikililerini sıralayın. Hangi $\frac{p}{q}$ kesirleri $\log_2 3$ sayısına en çok yaklaşır? Müziğin neden 12 nota kullandığını ve bazı müzik kuramlarının oktavı neden 53 adıma böldüğünü açıklayın.
+4. Proje: $q \le 60$ olan ve $3^q$ ile $2^p$ sayılarının birbirine yakın olduğu $(p, q)$ ikililerini sıralayın. Hangi $\frac{p}{q}$ kesirleri $\log_2 3$ sayısına en çok yaklaşır? Müziğin neden 12 nota kullandığını ve bazı müzik teorilerinin oktavı neden 53 adıma böldüğünü açıklayın.

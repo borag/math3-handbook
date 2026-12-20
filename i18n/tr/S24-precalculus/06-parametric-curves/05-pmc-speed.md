@@ -74,7 +74,7 @@ Saniyede 20 metre hızla $30^\circ$, $45^\circ$, $60^\circ$ ve $75^\circ$ açıl
 
 ## Yuvarlanan tekerlek
 
-Şimdi bölüm girişindeki son soruya gelelim. Yarıçapı $r$ olan bir tekerlek $t$ süresinde $t$ açısı kadar dönsün. Böylece merkezi $(rt, r)$ sağa doğru $r$ hızıyla hareket eder. Jantın bir noktası @thm:pmc-cycloid teoremindeki sikloid üzerinde hareket eder.
+Şimdi bölüm girişindeki son soruya gelelim. Yarıçapı $r$ olan bir tekerlek $t$ süresinde $t$ açısı kadar dönsün. Böylece merkezi $(rt, r)$ sağa doğru $r$ hızıyla hareket eder. Jantın bir noktası @thm:pmc-cycloid teoremindeki sikloit üzerinde hareket eder.
 
 ::: theorem thm:pmc-wheel (Yuvarlanan bir tekerleğin bir noktasının hız vektörü)
 $x = r(t - \sin t)$, $y = r(1 - \cos t)$ noktasının hız vektörü

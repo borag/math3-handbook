@@ -49,14 +49,14 @@ $$ -K = \frac{\lVert dN(\mathbf{x}_u) \rVert^2}{\lVert \mathbf{x}_u \rVert^2} = 
 Bu, @eq:msf-curvature eşitliğidir.
 :::
 
-Yani yüzeyin düzlemsel noktaları $g'$ fonksiyonunun sıfırlarıdır. $(f, z)$ verisi için hiç sıfır yoktur ve $\boldsymbol{\sigma}$ ile $z \mapsto z$ bire bir olduğundan Gauss dönüşümü de bire birdir.
+Yani yüzeyin düzlemsel noktaları $g'$ fonksiyonunun sıfırlarıdır. $(f, z)$ verisi için hiç sıfır yoktur ve $\boldsymbol{\sigma}$ ile $z \mapsto z$ birebir olduğundan Gauss dönüşümü de birebirdir.
 
 ## Enneper yüzeyinin toplam eğriliği
 
 ::: proposition prop:msf-enneper-total (Enneper yüzeyinin toplam eğriliği)
 $D_R$, @ex:msf-enneper-data örneğindeki haritada $u^2 + v^2 \le R^2$ dairesi olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_{D_R} K \, dA = -\frac{4\pi R^2}{1 + R^2} , $$
-ve bu değer $R \to \infty$ iken $-4\pi$'ye yakınsar. Gauss dönüşümü $D_R$'yi, alanı $4\pi R^2/(1 + R^2)$ olan bir küresel kalotun üzerine bire bir gönderir, yüzeyin tamamını ise kuzey kutbu çıkarılmış küreye gönderir.
+ve bu değer $R \to \infty$ iken $-4\pi$'ye yakınsar. Gauss dönüşümü $D_R$'yi, alanı $4\pi R^2/(1 + R^2)$ olan bir küresel kalotun üzerine birebir gönderir, yüzeyin tamamını ise kuzey kutbu çıkarılmış küreye gönderir.
 :::
 
 ::: proof
@@ -73,6 +73,6 @@ Solda: @ex:msf-enneper-data örneğindeki haritada $r \le 1.2$ için Enneper yü
 
 ::: check chk:msf-gauss-map
 1. @ex:msf-enneper-data örneğindeki haritada Enneper yüzeyinin orijinindeki $K$ değerini bulun.
-2. Helikoidin Gauss dönüşümü neden bire bir olmaz?
+2. Helikoidin Gauss dönüşümü neden birebir olmaz?
 3. Hangi $R$ için Enneper yüzeyinin $D_R$ dairesinin toplam eğriliği $-2\pi$ olur?
 :::

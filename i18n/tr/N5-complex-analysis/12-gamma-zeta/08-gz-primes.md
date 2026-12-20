@@ -37,7 +37,7 @@ $x \to \infty$ iken şu bağıntı geçerlidir:
 $$ \pi(x) \sim \frac{x}{\ln x} , \quad \text{yani,} \quad \lim_{x \to \infty} \frac{\pi(x) \ln x}{x} = 1 . $$
 :::
 
-Hadamard [@hadamard1896] ve de la Vallée Poussin [@vallee1896] bunu 1896'da birbirinden bağımsız olarak ispatladı. Her iki ispat da @thm:gz-no-zeros-line sonucuna, $\operatorname{Re} s = 1$ doğrusu yakınında $\zeta$ için bazı sınırlara ve $\zeta'(s)/\zeta(s)$ fonksiyonunun bir kontur integraline dayanır. Analitik sayılar kuramı cildi eksiksiz bir ispat verir. $x = 10^6$ için $\pi(x) = 78498$ ve $x / \ln x \approx 72382$ olur, yani oran $1.08$'dir. Oran $1$'e yavaş yakınsar.
+Hadamard [@hadamard1896] ve de la Vallée Poussin [@vallee1896] bunu 1896'da birbirinden bağımsız olarak ispatladı. Her iki ispat da @thm:gz-no-zeros-line sonucuna, $\operatorname{Re} s = 1$ doğrusu yakınında $\zeta$ için bazı sınırlara ve $\zeta'(s)/\zeta(s)$ fonksiyonunun bir kontur integraline dayanır. Analitik sayı teorisi cildi eksiksiz bir ispat verir. $x = 10^6$ için $\pi(x) = 78498$ ve $x / \ln x \approx 72382$ olur, yani oran $1.08$'dir. Oran $1$'e yavaş yakınsar.
 
 ## Riemann hipotezi
 

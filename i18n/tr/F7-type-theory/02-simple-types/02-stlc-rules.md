@@ -41,7 +41,7 @@ Burada ${\to}\mathrm{I}$ kuralında $x$, $\operatorname{dom}(\Gamma)$ içinde de
 
 $\Gamma \vdash M : A$ yargısı F2'deki $\vdash$ işaretini kullanır; orada $\Gamma \vdash \varphi$, $\varphi$'nin $\Gamma$'dan türetilebildiğini söyler. Bu eşleşme bir söz oyunu değildir. Bir tipleme türetiminden terimler silinirse kurallar, F2'nin koşullu önerme kurallarına dönüşür: var bir varsayımdır, ${\to}\mathrm{I}$, $\to$ için giriş kuralıdır, ${\to}\mathrm{E}$ ise modus ponens'tir. Kuralların adları buradan gelir ve Bölüm 3 bu eşleşmeyi anlatır.
 
-${\to}\mathrm{I}$ kuralındaki $x \notin \operatorname{dom}(\Gamma)$ koşulu hiçbir şeye mal olmaz, çünkü terimler α-denkliğe kadar alınır: $\lambda x{:}A.M$ teriminin bağlı değişkeni, kural uygulanmadan önce $\operatorname{dom}(\Gamma)$ dışındaki bir değişkene yeniden adlandırılabilir. Böylece $x : o \vdash \lambda x{:}o \to o.x : (o \to o) \to o \to o$ yargısı, $\lambda x'{:}o \to o.x'$ için olan yargı olarak türetilir.
+${\to}\mathrm{I}$ kuralındaki $x \notin \operatorname{dom}(\Gamma)$ koşulu hiçbir şeye mal olmaz, çünkü terimler α-denklik farkıyla alınır: $\lambda x{:}A.M$ teriminin bağlı değişkeni, kural uygulanmadan önce $\operatorname{dom}(\Gamma)$ dışındaki bir değişkene yeniden adlandırılabilir. Böylece $x : o \vdash \lambda x{:}o \to o.x : (o \to o) \to o \to o$ yargısı, $\lambda x'{:}o \to o.x'$ için olan yargı olarak türetilir.
 
 @fig:stlc-rules üç kuralı gösterir. Her kuralda çizginin altında tek bir terim biçimi bulunur, bu yüzden $\Gamma \vdash M : A$ türetiminin son kuralı $M$'nin biçimiyle belirlenir. Kurallar sözdizimi yönlüdür. F4'ün denetleyicisini bir algoritma yapan şey budur: $M$'nin tipini bulmak için $M$'ye uyan tek kuralı uygulayın ve $M$'nin parçalarının tiplerini aynı biçimde bulun.
 

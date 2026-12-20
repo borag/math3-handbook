@@ -36,7 +36,7 @@ Yeni payda $bd$, @prop:nq-int-rules önermesinin 3. maddesi gereğince 0 değild
 1. @eq:nq-rat-ops içindeki toplama ve çarpma iyi tanımlıdır.
 2. $0 = \frac01$ ve $1 = \frac11$ ile, @prop:nq-int-rules önermesinin 1, 2 ve 3. kuralları $\mathbb{Q}$ içinde geçerlidir.
 3. $x \neq 0$ olan her $x \in \mathbb{Q}$ elemanının, $x \cdot x^{-1} = 1$ olacak şekilde bir tersi $x^{-1}$ vardır: $x = \frac{a}{b}$ ise $a \neq 0$ ve $x^{-1} = \frac{b}{a}$ olur.
-4. $\mathbb{Z} \to \mathbb{Q}$, $a \mapsto \frac{a}{1}$ dönüşümü bire birdir ve toplamları ile çarpımları korur.
+4. $\mathbb{Z} \to \mathbb{Q}$, $a \mapsto \frac{a}{1}$ dönüşümü birebirdir ve toplamları ile çarpımları korur.
 :::
 
 ::: proof
@@ -72,15 +72,15 @@ $x = \frac{a}{b}$ ve $b > 0$ olsun, $g = \gcd(a, b)$ olsun. O zaman $b' > 0$ ve 
 
 ## Ondalık açılımlar
 
-Uzun bölme bir kesri ondalık gösterim olarak yazar. $\frac17$ için 10'u 7'ye bölün: rakam 1, kalan 3. 30'u 7'ye bölün: rakam 4, kalan 2. Devam edin, kalanlar $1, 3, 2, 6, 4, 5$ olur ve sonra yeniden 1 gelir. Buradan sonra bölme kendini tekrarlar, bu yüzden
+Uzun bölme bir kesri ondalık gösterim olarak yazar. $\frac17$ için 10'u 7'ye bölün: basamak 1, kalan 3. 30'u 7'ye bölün: basamak 4, kalan 2. Devam edin, kalanlar $1, 3, 2, 6, 4, 5$ olur ve sonra yeniden 1 gelir. Buradan sonra bölme kendini tekrarlar, bu yüzden
 $$ \frac17 = 0.142857142857\ldots = 0.\overline{142857} , $$
-olur. Burada üstteki çizgi tekrar eden rakam bloğunu gösterir. @fig:decimal-expansion kalanları bir döngü olarak çizer.
+olur. Burada üstteki çizgi tekrar eden basamak bloğunu gösterir. @fig:decimal-expansion kalanları bir döngü olarak çizer.
 
 ::: figure fig:decimal-expansion {fig=f1-decimal-expansion width=0.42}
-1'in 7'ye uzun bölmesi. Her daire bir $r$ kalanıdır. $r$'den çıkan ok $10r \operatorname{div} 7$ rakamını taşır ve bir sonraki $10r \bmod 7$ kalanına götürür. Altı adım sonra 1 kalanı geri gelir, bu yüzden 142857 rakamları sonsuza kadar tekrar eder.
+1'in 7'ye uzun bölmesi. Her daire bir $r$ kalanıdır. $r$'den çıkan ok $10r \operatorname{div} 7$ basamağını taşır ve bir sonraki $10r \bmod 7$ kalanına götürür. Altı adım sonra 1 kalanı geri gelir, bu yüzden 142857 basamakları sonsuza kadar tekrar eder.
 :::
 
-Her adımda $r$ kalanı $10r \operatorname{div} q$ rakamını ve bir sonraki $10r \bmod q$ kalanını verir. Yani kalan, kendinden sonraki bütün rakamları belirler. Örneklerdeki Go fonksiyonu uzun bölme yapar ve bir kalan geri geldiğinde durur:
+Her adımda $r$ kalanı $10r \operatorname{div} q$ basamağını ve bir sonraki $10r \bmod q$ kalanını verir. Yani kalan, kendinden sonraki bütün basamakları belirler. Örneklerdeki Go fonksiyonu uzun bölme yapar ve bir kalan geri geldiğinde durur:
 
 ```go file=examples/F1/decimals/decimals.go region=expand
 // Expand gives the digits of p/q after the point, for 0 <= p < q, split into
@@ -101,17 +101,17 @@ func Expand(p, q int) (head, block string) {
 }
 ```
 
-Bu fonksiyonun testi, örneğin $\frac{1}{12} = 0.08\overline{3}$, $\frac{5}{22} = 0.2\overline{27}$ olduğunu ve $\frac{1}{17}$ için 16 rakamlık bir blok bulunduğunu kontrol eder.
+Bu fonksiyonun testi, örneğin $\frac{1}{12} = 0.08\overline{3}$, $\frac{5}{22} = 0.2\overline{27}$ olduğunu ve $\frac{1}{17}$ için 16 basamaklık bir blok bulunduğunu kontrol eder.
 
 ::: proposition prop:nq-decimal-repeats (Kesirlerin ondalık gösterimleri tekrar eder)
-$0 \leq p < q$ olan $p, q$ tam sayıları olsun. $\frac{p}{q}$ kesrinin uzun bölmeyle bulunan ondalık açılımı tekrar eder: en çok $q$ rakamdan sonra, en çok $q - 1$ rakamlık bir blok sonsuza kadar tekrar eder. Açılım duruyorsa blok $0$'dır.
+$0 \leq p < q$ olan $p, q$ tam sayıları olsun. $\frac{p}{q}$ kesrinin uzun bölmeyle bulunan ondalık açılımı tekrar eder: en çok $q$ basamaktan sonra, en çok $q - 1$ basamaklık bir blok sonsuza kadar tekrar eder. Açılım duruyorsa blok $0$'dır.
 :::
 
 ::: proof
-Bölmenin $r_0 = p, r_1, r_2, \dots$ kalanları, $q$ elemanlı bir küme olan $\{0, 1, \dots, q - 1\}$ içinde yer alır. Güvercin yuvası ilkesi (@cor:card-pigeonhole) gereğince $q + 1$ tane $r_0, \dots, r_q$ kalanından ikisi eşittir, diyelim $i < j \leq q$ için $r_i = r_j$. Her kalan, kendinden sonraki bütün rakamları ve kalanları belirler, bu yüzden $i$. basamaktan itibaren rakamlar, $i$ ile $j - 1$ arasındaki basamakların oluşturduğu blokla tekrar eder. Bir kalan 0 ise sonraki bütün rakamlar 0'dır ve açılım durur. Hiçbir kalan 0 değilse kalanlar $\{1, \dots, q - 1\}$ içinde yer alır ve $q - 1$ yuvayla aynı akıl yürütme en çok $q - 1$ rakamlık bir blok verir.
+Bölmenin $r_0 = p, r_1, r_2, \dots$ kalanları, $q$ elemanlı bir küme olan $\{0, 1, \dots, q - 1\}$ içinde yer alır. Güvercin yuvası ilkesi (@cor:card-pigeonhole) gereğince $q + 1$ tane $r_0, \dots, r_q$ kalanından ikisi eşittir, diyelim $i < j \leq q$ için $r_i = r_j$. Her kalan, kendinden sonraki bütün basamakları ve kalanları belirler, bu yüzden $i$. basamaktan itibaren basamaklar, $i$ ile $j - 1$ arasındaki basamakların oluşturduğu blokla tekrar eder. Bir kalan 0 ise sonraki bütün basamaklar 0'dır ve açılım durur. Hiçbir kalan 0 değilse kalanlar $\{1, \dots, q - 1\}$ içinde yer alır ve $q - 1$ yuvayla aynı akıl yürütme en çok $q - 1$ basamaklık bir blok verir.
 :::
 
-Karşıtı da doğrudur: tekrar eden bir ondalık gösterim bir kesrin açılımıdır. Örneğin $x = 0.\overline{27}$ ise $100x - x = 27$ olur, yani $x = \frac{27}{99} = \frac{3}{11}$. @exr:nq-decimals-rational genel durumun ispatını ister. Sonsuz bir ondalık gösterimin bir sayı olarak ne anlama geldiği limitlerle ilgili bir sorudur ve N1 bunu yanıtlar. Burada açılımı, uzun bölmenin yazdığı rakamlar listesi olarak ele alıyoruz.
+Karşıtı da doğrudur: tekrar eden bir ondalık gösterim bir kesrin açılımıdır. Örneğin $x = 0.\overline{27}$ ise $100x - x = 27$ olur, yani $x = \frac{27}{99} = \frac{3}{11}$. @exr:nq-decimals-rational genel durumun ispatını ister. Sonsuz bir ondalık gösterimin bir sayı olarak ne anlama geldiği limitlerle ilgili bir sorudur ve N1 bunu yanıtlar. Burada açılımı, uzun bölmenin yazdığı basamaklar listesi olarak ele alıyoruz.
 
 ::: check chk:nq-rat
 1. $(2, -4) \sim (-1, 2)$ olduğunu gösterin ve bu rasyonel sayının en sade biçimini verin.

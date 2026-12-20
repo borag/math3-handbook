@@ -14,7 +14,7 @@ reviewed_by: ""
 
 A1, her matrisin $A = U \Sigma V^{\mathsf T}$ biçiminde bir tekil değer ayrışımı olduğunu ispatladı ve bundan rankı, normları ve daha düşük ranklı en iyi yaklaşımları okudu. Çarpanları tek taraflı Jacobi yöntemiyle hesapladı. Bu bölüm onları kütüphanelerin yaptığı gibi hesaplar ve hesaplanan sayıların ne anlama geldiğini sorar.
 
-Cevap, pertürbasyon kuramıyla başlar: matristeki bir $E$ değişimi her tekil değeri en çok $\lVert E \rVert_2$ kadar oynatır. Golub, Kahan ve Reinsch algoritması matrisi iki köşegenli biçime indirger, sonra $A^{\mathsf T} A$'yı hiç oluşturmayan bir QR yinelemesi çalıştırır. Bölümün ikinci yarısı tekil değer ayrışımını bir araç olarak kullanır. Sayısal rankı bulur, düşük ranklı yaklaşım yapar, kötü konulmuş problemleri düzenlileştirir ve tüm değişkenlerinde hata olan verilere model uydurur.
+Cevap, pertürbasyon teorisiyle başlar: matristeki bir $E$ değişimi her tekil değeri en çok $\lVert E \rVert_2$ kadar oynatır. Golub, Kahan ve Reinsch algoritması matrisi iki köşegenli biçime indirger, sonra $A^{\mathsf T} A$'yı hiç oluşturmayan bir QR yinelemesi çalıştırır. Bölümün ikinci yarısı tekil değer ayrışımını bir araç olarak kullanır. Sayısal rankı bulur, düşük ranklı yaklaşım yapar, kötü konulmuş problemleri düzenlileştirir ve tüm değişkenlerinde hata olan verilere model uydurur.
 
 Programlar `examples/C3/svd/` içindedir.
 

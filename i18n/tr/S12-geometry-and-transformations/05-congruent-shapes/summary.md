@@ -14,7 +14,7 @@ reviewed_by: ""
 - İkizkenar üçgende taban açıları eşittir. Eşit taban açıları eşit kenarlar verir.
 - Bir nokta, ancak ve ancak $A$'ya ve $B$'ye eşit uzaklıktaysa $AB$'nin orta dikmesi üzerindedir. Bu, Bölüm 3'teki çizimleri ve Bölüm 4'teki dönme merkezini açıklar.
 - Paralelkenarda karşılıklı kenarlar eşittir, karşılıklı açılar eşittir ve köşegenler birbirini ikiye böler.
-- Dikdörtgenin köşegenleri eşittir. Deltoitin köşegenleri dik açıyla kesişir ve biri ötekini ikiye böler. Eşkenar dörtgende her köşegen ötekinin orta dikmesidir. Karede bu bilgilerin hepsi vardır.
+- Dikdörtgenin köşegenleri eşittir. Deltoidin köşegenleri dik açıyla kesişir ve biri ötekini ikiye böler. Eşkenar dörtgende her köşegen ötekinin orta dikmesidir. Karede bu bilgilerin hepsi vardır.
 
 ## Semboller
 

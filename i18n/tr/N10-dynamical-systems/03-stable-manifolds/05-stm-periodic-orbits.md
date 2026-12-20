@@ -15,7 +15,7 @@ $\Gamma$, $x' = f(x)$ denkleminin $T$ periyotlu bir periyodik yörüngesi olsun.
 ::: theorem thm:stm-periodic-orbit (Bir periyodik yörüngenin manifoldları)
 Bu durumda $W^s_{\mathrm{loc}}(p)$, $p$ noktasının $P$ için yerel kararlı manifoldu olsun. Bu küme, $\Sigma$ içinde $n_s$ boyutlu bir $C^k$ dairedir.
 
-1. $\mathbb{R} \times W^s_{\mathrm{loc}}(p)$ kümesinden $\mathbb{R}^n$'ye giden $(t, x) \mapsto \varphi_t(x)$ dönüşümü $C^k$ sınıfındadır ve türevi bire birdir. Bu yüzden görüntüsü, her noktasının yakınında $n_s + 1$ boyutlu bir $C^k$ yüzeyidir. Bu yüzey $\Gamma$'yı içerir.
+1. $\mathbb{R} \times W^s_{\mathrm{loc}}(p)$ kümesinden $\mathbb{R}^n$'ye giden $(t, x) \mapsto \varphi_t(x)$ dönüşümü $C^k$ sınıfındadır ve türevi birebirdir. Bu yüzden görüntüsü, her noktasının yakınında $n_s + 1$ boyutlu bir $C^k$ yüzeyidir. Bu yüzey $\Gamma$'yı içerir.
 2. $\Gamma$'ya yakın bir nokta, ancak ve ancak çözümü $W^s_{\mathrm{loc}}(p)$ ile kesişiyorsa $W^s(\Gamma)$ içindedir.
 3. Her $x \in W^s(\Gamma)$ noktasının bir *asimptotik fazı* vardır: $t \to \infty$ iken $\lVert \varphi_t(x) - \varphi_t(y) \rVert$ değeri üstel hızla $0$'a yakınsayacak biçimde bir $y \in \Gamma$ vardır.
 
@@ -25,7 +25,7 @@ Aynısı $W^u(\Gamma)$ için $t \to -\infty$ ve $n_u + 1$ boyutuyla geçerlidir.
 ::: proof
 @prop:hgr-cycle-multipliers gereğince $DP(p)$ matrisinin özdeğerleri aşikâr olmayan çarpanlardır. Bu yüzden $p$, $P$ için hiperbolik bir sabit noktadır ve @thm:stm-smooth, $W^s_{\mathrm{loc}}(p) = W^s_{B_r}(p)$ dairesini verir.
 
-1. Dönüşüm @thm:dep-differentiable gereğince $C^k$ sınıfındadır. $(t, x)$ noktasındaki türevi, $v$ daireye teğet olmak üzere $(s, v)$ çiftini $s f(\varphi_t(x)) + D\varphi_t(x) v = D\varphi_t(x) \big( s f(x) + v \big)$ vektörüne gönderir, çünkü $D\varphi_t(x) f(x) = f(\varphi_t(x))$ olur. $D\varphi_t(x)$ matrisi tersinirdir ve $p$'ye yakın $x$ için $f(x)$ vektörü $\Sigma$'ya teğet değildir. Bu yüzden türev bire birdir. Görüntü $p$'nin yörüngesini, yani $\Gamma$'yı içerir.
+1. Dönüşüm @thm:dep-differentiable gereğince $C^k$ sınıfındadır. $(t, x)$ noktasındaki türevi, $v$ daireye teğet olmak üzere $(s, v)$ çiftini $s f(\varphi_t(x)) + D\varphi_t(x) v = D\varphi_t(x) \big( s f(x) + v \big)$ vektörüne gönderir, çünkü $D\varphi_t(x) f(x) = f(\varphi_t(x))$ olur. $D\varphi_t(x)$ matrisi tersinirdir ve $p$'ye yakın $x$ için $f(x)$ vektörü $\Sigma$'ya teğet değildir. Bu yüzden türev birebirdir. Görüntü $p$'nin yörüngesini, yani $\Gamma$'yı içerir.
 
 2. $x_0 \in W^s_{\mathrm{loc}}(p)$ olsun. O zaman $P^m(x_0) \to p$ olur ve $\Sigma$'nın iki kesişimi arasında çözüm, başlangıç değerine sürekli bağımlılık sayesinde (@thm:dep-continuous) $\Gamma$'nın $p$'den yine $p$'ye giden yayına yakın kalır. Dolayısıyla $\operatorname{dist}(\varphi_t(x_0), \Gamma) \to 0$ olur. Tersine, uzaklık $0$'a yakınsıyorsa çözüm bir zamandan sonra $\Gamma$ çevresindeki ince bir tüpte kalır. Orada her turda $\Sigma$'yı $p$ yakınında bir kez, $x_m = P^m(x_0)$ noktalarında keser. $\Gamma$'nın $p$ yakınında $\Sigma$ üzerindeki tek noktası $p$ olduğundan $x_m \to p$ olur. Büyük $m$ için bütün $x_m$ noktaları $B_r$ içindedir, yani $x_m \in W^s_{\mathrm{loc}}(p)$.
 

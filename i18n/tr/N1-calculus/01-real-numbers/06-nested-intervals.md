@@ -59,16 +59,16 @@ Aynı biçimde $t = \inf_m b_m$ sayısı her $I_n$ aralığındadır ve $s$, $\{
 
 ## Ondalık gösterim
 
-Ondalık gösterim, uzunlukları $10^{-k}$ olan iç içe aralıklar zinciridir. $x = \sqrt{2}$ alın. Tam kısmı 1'dir, yani $x \in [1, 2]$. İlk ondalık basamağı, $1 + d/10 \le x$ koşulunu sağlayan en büyük $d$ rakamıdır ve bu 4'tür, yani $x \in [1.4, 1.5]$. Sonraki rakam 1'dir, yani $x \in [1.41, 1.42]$ ve böyle devam eder.
+Ondalık gösterim, uzunlukları $10^{-k}$ olan iç içe aralıklar zinciridir. $x = \sqrt{2}$ alın. Tam kısmı 1'dir, yani $x \in [1, 2]$. İlk ondalık basamağı, $1 + d/10 \le x$ koşulunu sağlayan en büyük $d$ basamağıdır ve bu 4'tür, yani $x \in [1.4, 1.5]$. Sonraki basamak 1'dir, yani $x \in [1.41, 1.42]$ ve böyle devam eder.
 
 Genel olarak $x \ge 0$ için $D_k = \lfloor 10^k x \rfloor / 10^k$ olsun; bu, $x$ sayısının $k$ ondalık basamaktan sonra kesilmiş hâlidir. O zaman şu eşitsizlik geçerlidir:
 $$ D_k \le x < D_k + 10^{-k} , $$
-ve $[D_k, D_k + 10^{-k}]$ aralıkları iç içedir, çünkü $k + 1$ ondalık basamaktan sonra kesmek ilk $k$ basamağı korur. Uzunlukları 0'a küçülür, bu yüzden $x$ onların tek ortak noktasıdır. $k$. ondalık basamak $d_k = 10^k (D_k - D_{k-1})$ sayısıdır, 0 ile 9 arasında bir rakamdır ve $d_0 = \lfloor x \rfloor$ olmak üzere $x = d_0 . d_1 d_2 d_3 \dots$ yazarız.
+ve $[D_k, D_k + 10^{-k}]$ aralıkları iç içedir, çünkü $k + 1$ ondalık basamaktan sonra kesmek ilk $k$ basamağı korur. Uzunlukları 0'a küçülür, bu yüzden $x$ onların tek ortak noktasıdır. $k$. ondalık basamak $d_k = 10^k (D_k - D_{k-1})$ sayısıdır, 0 ile 9 arasında bir basamaktır ve $d_0 = \lfloor x \rfloor$ olmak üzere $x = d_0 . d_1 d_2 d_3 \dots$ yazarız.
 
-Tersine, her $d_0 . d_1 d_2 \dots$ rakam listesi bir gerçek sayının ondalık gösterimidir: $D_k = d_0 . d_1 \dots d_k$ olmak üzere $[D_k, D_k + 10^{-k}]$ aralıkları iç içedir, çünkü $D_{k+1} + 10^{-(k+1)} \le D_k + 10^{-k}$ olur ($d_{k+1}$ en çok 9'dur). Böylece @prop:reals-nested-intervals gereğince tek bir noktada kesişirler. İki liste aynı noktayı verebilir: $0.999\dots$ için aralıklar $[0.9, 1]$, $[0.99, 1]$, $[0.999, 1]$ ve böyle devam eder ve tek ortak noktaları 1'dir. Yani $0.999\dots = 1$ ve yukarıdaki kesme kuralı $1.000\dots$ gösterimini seçer.
+Tersine, her $d_0 . d_1 d_2 \dots$ basamak listesi bir gerçek sayının ondalık gösterimidir: $D_k = d_0 . d_1 \dots d_k$ olmak üzere $[D_k, D_k + 10^{-k}]$ aralıkları iç içedir, çünkü $D_{k+1} + 10^{-(k+1)} \le D_k + 10^{-k}$ olur ($d_{k+1}$ en çok 9'dur). Böylece @prop:reals-nested-intervals gereğince tek bir noktada kesişirler. İki liste aynı noktayı verebilir: $0.999\dots$ için aralıklar $[0.9, 1]$, $[0.99, 1]$, $[0.999, 1]$ ve böyle devam eder ve tek ortak noktaları 1'dir. Yani $0.999\dots = 1$ ve yukarıdaki kesme kuralı $1.000\dots$ gösterimini seçer.
 
 ::: example ex:reals-decimal-intervals (1/7 sayısının ondalık basamakları)
-$x = 1/7$ için ilk kesmeler $D_1 = 0.1$, $D_2 = 0.14$, $D_3 = 0.142$, $D_4 = 0.1428$ olur, çünkü $10^4/7 = 1428.57\dots$. Rakamlar 6 basamaklık bir periyotla tekrar eder: $1/7 = 0.142857\,142857\dots$. F1, Bölüm 11, her rasyonel sayının ondalık basamaklarının sonunda tekrar ettiğini gösterir. Dolayısıyla hiç tekrar etmeyen bir ondalık gösterim irrasyonel bir sayıdır. Her blokta bir 0 daha olan $0.101001000100001\dots$ bir örnektir.
+$x = 1/7$ için ilk kesmeler $D_1 = 0.1$, $D_2 = 0.14$, $D_3 = 0.142$, $D_4 = 0.1428$ olur, çünkü $10^4/7 = 1428.57\dots$. Basamaklar 6 basamaklık bir periyotla tekrar eder: $1/7 = 0.142857\,142857\dots$. F1, Bölüm 11, her rasyonel sayının ondalık basamaklarının sonunda tekrar ettiğini gösterir. Dolayısıyla hiç tekrar etmeyen bir ondalık gösterim irrasyonel bir sayıdır. Her blokta bir 0 daha olan $0.101001000100001\dots$ bir örnektir.
 :::
 
 ::: check chk:nested-intervals

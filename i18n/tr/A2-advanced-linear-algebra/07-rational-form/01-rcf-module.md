@@ -29,7 +29,7 @@ $A = \operatorname{diag}(2, 3)$ matrisi $\mathbb{Q}^2$ üzerinde olsun. O zaman 
 
 ## Sözlük
 
-Tek bir operatör için her kavramın, modüller dilinde bir adı vardır. $V_T$ modülünün bir [alt modül]{.idx}ü, her $p$ için ve $W$ içindeki her $w$ için $p \cdot w$ vektörü $W$ içinde olan bir $W$ alt uzayıdır. Bir [modül dönüşümü]{.idx} $S: V_T \to V'_{T'}$, $S(p \cdot v) = p \cdot S(v)$ koşulunu sağlayan bir doğrusal dönüşümdür. Modüllerin izomorfizması, bire bir ve örten bir modül dönüşümüdür.
+Tek bir operatör için her kavramın, modüller dilinde bir adı vardır. $V_T$ modülünün bir [alt modül]{.idx}ü, her $p$ için ve $W$ içindeki her $w$ için $p \cdot w$ vektörü $W$ içinde olan bir $W$ alt uzayıdır. Bir [modül dönüşümü]{.idx} $S: V_T \to V'_{T'}$, $S(p \cdot v) = p \cdot S(v)$ koşulunu sağlayan bir doğrusal dönüşümdür. Modüllerin izomorfizması, birebir ve örten bir modül dönüşümüdür.
 
 ::: proposition prop:rcf-dictionary (Sözlük)
 $T$, $V$ üzerinde ve $T'$, $V'$ üzerinde etki etsin; ikisi de $F$ üzerinde olsun.

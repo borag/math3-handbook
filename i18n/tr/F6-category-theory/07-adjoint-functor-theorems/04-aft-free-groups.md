@@ -22,7 +22,7 @@ Sınır iki yönden de keskindir. Sonlu ve boş olmayan bir küme üzerindeki se
 
 ## Genel teoremle serbest grup
 
-Bir çözüm kümesi bir küme olmalıdır. En çok $\kappa$ büyüklüğündeki gruplar bir öz sınıf oluşturur ama her biri, elemanları $|M| = \kappa$ olan sabit bir $M$ kümesinde bulunan bir gruba izomorftur. Bir grup yapısını taşımak için $K$ bir grup olsun ve $\beta \colon K \to A$, bir $A$ kümesi üzerine bir bire bir örten fonksiyon olsun. O zaman $a \cdot b = \beta(\beta^{-1}(a) \, \beta^{-1}(b))$ işlemi $A$'yı bir grup yapar ve $\beta$ bir izomorfizma olur.
+Bir çözüm kümesi bir küme olmalıdır. En çok $\kappa$ büyüklüğündeki gruplar bir öz sınıf oluşturur ama her biri, elemanları $|M| = \kappa$ olan sabit bir $M$ kümesinde bulunan bir gruba izomorftur. Bir grup yapısını taşımak için $K$ bir grup olsun ve $\beta \colon K \to A$, bir $A$ kümesi üzerine bir birebir örten fonksiyon olsun. O zaman $a \cdot b = \beta(\beta^{-1}(a) \, \beta^{-1}(b))$ işlemi $A$'yı bir grup yapar ve $\beta$ bir izomorfizma olur.
 
 ::: proposition prop:aft-free-group (Serbest gruplar vardır)
 $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktörünün bir sol eşleniği vardır.
@@ -31,12 +31,12 @@ $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktörünün bir sol eşleni�
 ::: proof
 @prop:lim-grp-creates gereğince $\mathsf{Grp}$ kategorisi tamdır ve $U$ limitleri korur. $S$ bir küme olsun, $\kappa = \max(|S|, \aleph_0)$ olsun ve $M$, $|M| = \kappa$ olan bir küme olsun. $\Sigma$, alttaki kümesi $M$'nin bir alt kümesi olan bir $H$ grubu ile bir $f \colon S \to H$ fonksiyonundan oluşan $(H, f)$ ikililerinin kümesi olsun. $A \subseteq M$ üzerindeki bir grup yapısı bir $A \times A \to A$ fonksiyonudur, bu yüzden $\Sigma$ bir kümedir.
 
-$g \colon S \to K$, bir $K$ grubuna giden bir fonksiyon olsun ve $K' = \langle g(S) \rangle$ olsun. @prop:aft-size-bound gereğince $|K'| \le \kappa$ olur, dolayısıyla $K'$ kümesinden $M$'nin bir $A$ alt kümesi üzerine bir $\beta$ bire bir örten fonksiyonu vardır. $K'$ içindeki grup yapısını $A$'ya taşıyın, sonuç $H$ olsun ve $f = \beta \circ g$ olsun. O zaman $(H, f) \in \Sigma$ olur ve $g = \varphi \circ f$ olur; burada $\varphi$, $\beta^{-1}$ ile $K' \to K$ içerme homomorfizmasının bileşkesidir. Demek ki $\Sigma$, $S$ noktasında bir çözüm kümesidir ve @thm:aft-general bir sol eşlenik verir.
+$g \colon S \to K$, bir $K$ grubuna giden bir fonksiyon olsun ve $K' = \langle g(S) \rangle$ olsun. @prop:aft-size-bound gereğince $|K'| \le \kappa$ olur, dolayısıyla $K'$ kümesinden $M$'nin bir $A$ alt kümesi üzerine bir $\beta$ birebir örten fonksiyonu vardır. $K'$ içindeki grup yapısını $A$'ya taşıyın, sonuç $H$ olsun ve $f = \beta \circ g$ olsun. O zaman $(H, f) \in \Sigma$ olur ve $g = \varphi \circ f$ olur; burada $\varphi$, $\beta^{-1}$ ile $K' \to K$ içerme homomorfizmasının bileşkesidir. Demek ki $\Sigma$, $S$ noktasında bir çözüm kümesidir ve @thm:aft-general bir sol eşlenik verir.
 :::
 
 @thm:aft-general teoreminin ispatı burada açık hâle getirilebilir. $P = \prod_{(H, f) \in \Sigma} H$ olsun ve $p \colon S \to P$, bileşenleri $f$ olan fonksiyon olsun. $F = \langle p(S) \rangle \subseteq P$ olsun. Bir $g \colon S \to K$ fonksiyonu için, ispattaki gibi $(H, f)$ ve $\varphi$ seçin. O zaman $\varphi \circ \pi_{(H, f)}$ homomorfizmasının $F$'ye kısıtlanışı, $p(s)$ elemanını $g(s)$ elemanına gönderen bir homomorfizmadır. $p(S)$ üzerinde aynı olan iki homomorfizma $F$ üzerinde de aynıdır. Böylece $(F, p)$, $S$'den $U$'ya bir evrensel oktur.
 
-$p$ fonksiyonu bire birdir. $s \ne t$ için $\Sigma$ içinde, $H \cong \mathbb{Z}/2$, $f(s) = 1$ ve $f(t) = 0$ olan bir $(H, f)$ ikilisi vardır. O zaman $p(s)$ ve $p(t)$ elemanlarının $(H, f)$ indisindeki bileşenleri farklıdır.
+$p$ fonksiyonu birebirdir. $s \ne t$ için $\Sigma$ içinde, $H \cong \mathbb{Z}/2$, $f(s) = 1$ ve $f(t) = 0$ olan bir $(H, f)$ ikilisi vardır. O zaman $p(s)$ ve $p(t)$ elemanlarının $(H, f)$ indisindeki bileşenleri farklıdır.
 
 İndirgenmiş kelimelerden oluşan $F(S)$ serbest grubu da $S$'den $U$'ya bir evrensel oktur (@thm:pres-universal). @thm:adj-unique gereğince, her $s$ harfini $p(s)$ elemanına gönderen izomorfizma ile $\langle p(S) \rangle$ grubuna izomorftur. İki inşa farklı şeyler gösterir. Kelimeler bir normal biçim verir ve kelime problemini çözer. Çarpım ise serbest bir grubun bir grup çarpımına gömüldüğünü ve $F(S)$ içindeki iki farklı elemanın, en çok $|S|$ eleman tarafından üretilen bir grupta farklı görüntülere sahip olduğunu gösterir.
 

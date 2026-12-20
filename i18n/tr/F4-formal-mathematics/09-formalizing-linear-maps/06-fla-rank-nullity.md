@@ -20,7 +20,7 @@ Kısım 9.5, yeni vektörlerin yerine onların gerdiği $C$ alt uzayını koydu.
 
 - Genişletme: $C$, çekirdeğin bir tümleyenidir ve $\dim \ker T + \dim C = \dim V$ olur.
 - Görüntüler görüntüyü gerer: $T$, $C$'yi $T$'nin görüntüsü üzerine götürür.
-- Görüntüler bağımsızdır: $T$, $C$ üzerinde bire birdir.
+- Görüntüler bağımsızdır: $T$, $C$ üzerinde birebirdir.
 
 Son iki parça, $T$'nin $C$'ye kısıtlanışının $C$'den görüntü üzerine bir eşleme olduğunu söyler. Yani $C$ ile görüntünün boyutu aynıdır ve teorem çıkar. @fig:fla-images-basis içindeki resim bunu Kısım 9.3'teki `T3` dönüşümü için gösterir. İspatın Lean'deki hâli aşağıdadır. Her adım için bir `have` vardır.
 
@@ -73,9 +73,9 @@ Adımları A1 ile karşılaştırarak okuyalım.
 
 *Görüntüler gerer.* `C.map T = LinearMap.range T` hedefi, `C`'nin `T` altındaki görüntüsünün `T`'nin görüntüsü olduğunu söyler. Bir kapsama `LinearMap.map_le_range` lemmasıdır. Öbür kapsama için bir `T v` değeri alırız. Çekirdek ve `C` birlikte `V`'yi gerdiği için `Submodule.mem_sup` lemması `v`'yi `k + c` olarak yazar. Burada `k` çekirdekte, `c` ise `C`'dedir. O zaman `T v = T k + T c = T c` olur. Bu, A1'deki $T\mathbf{v} = \sum a_i T\mathbf{k}_i + \sum b_j T\mathbf{v}_j = \sum b_j T\mathbf{v}_j$ hesabıdır.
 
-*Görüntüler bağımsızdır.* `T.domRestrict C` dönüşümü, tanım kümesi `C`'ye daraltılmış `T`'dir. Kısım 9.3, çekirdeği sıfır olan bir dönüşümün bire bir olduğunu gösterdi ve `LinearMap.ker_eq_bot'` çekirdek koşulunu elemanlarla ifade eder. O hâlde `C` içinde `T c = 0` olan bir `c` alalım. Bu durumda `c` hem çekirdekte hem `C`'dedir. İkisinin kesişimi `hC` ile `⊥` olduğundan `c = 0` olur. Bu A1'in argümanıdır: çekirdekte olan bir $\sum b_j \mathbf{v}_j$ bileşimi aynı zamanda $\mathbf{k}_i$ vektörlerinin bir bileşimidir ve bağımsızlık bütün $b_j = 0$ olmasını zorunlu kılar.
+*Görüntüler bağımsızdır.* `T.domRestrict C` dönüşümü, tanım kümesi `C`'ye daraltılmış `T`'dir. Kısım 9.3, çekirdeği sıfır olan bir dönüşümün birebir olduğunu gösterdi ve `LinearMap.ker_eq_bot'` çekirdek koşulunu elemanlarla ifade eder. O hâlde `C` içinde `T c = 0` olan bir `c` alalım. Bu durumda `c` hem çekirdekte hem `C`'dedir. İkisinin kesişimi `hC` ile `⊥` olduğundan `c = 0` olur. Bu A1'in argümanıdır: çekirdekte olan bir $\sum b_j \mathbf{v}_j$ bileşimi aynı zamanda $\mathbf{k}_i$ vektörlerinin bir bileşimidir ve bağımsızlık bütün $b_j = 0$ olmasını zorunlu kılar.
 
-*Sayım.* Bire bir bir dönüşüm tanım kümesinin boyutunu korur, bunu `LinearMap.finrank_range_of_inj` söyler. `T.domRestrict C` dönüşümünün görüntü kümesi `LinearMap.range_domRestrict` ile `C.map T`'dir ve `hspan` ile bu, `T`'nin görüntüsüdür. Son olarak `omega`, doğal sayılardan oluşan `hdim` ve `hCdim` denklemlerini birleştirir.
+*Sayım.* Birebir bir dönüşüm tanım kümesinin boyutunu korur, bunu `LinearMap.finrank_range_of_inj` söyler. `T.domRestrict C` dönüşümünün görüntü kümesi `LinearMap.range_domRestrict` ile `C.map T`'dir ve `hspan` ile bu, `T`'nin görüntüsüdür. Son olarak `omega`, doğal sayılardan oluşan `hdim` ve `hCdim` denklemlerini birleştirir.
 
 @fig:fla-proof-outline içindeki resim ispatın yapısını bir ağaç olarak gösterir. İspat yaklaşık yirmi satırdır, yani A1'deki ispatın uzunluğundadır. A1'in her satırı Lean'de bir ya da iki adım oldu ve tek bir bakış değişikliği yapıldı: vektör listesinin yerine bir alt uzay kullanıldı.
 
@@ -98,7 +98,7 @@ Adımları A1 ile karşılaştırarak okuyalım.
 A2, Bölüm 2 bir uzayın bir alt uzaya göre $V/U$ bölüm uzayını kurar ve onun hakkında iki olguyu ispatlar. Birincisi @thm:quo-dimension ile verilen $\dim V/U + \dim U = \dim V$ boyut formülüdür. İkincisi @thm:quo-first-isomorphism ile verilen birinci izomorfizma teoremidir: $V/\ker T$, $T$'nin görüntüsüne izomorftur. Bu iki olguyla rank-sıfırlık teoremi kısa bir hesaptır ve @fig:fla-quotient-proof içindeki resim onun fikrini gösterir.
 
 ::: figure fig:fla-quotient-proof {fig=f4-fla-quotient-proof width=1.0}
-Bölüm uzayıyla ispat. Solda: $\mathbf{v} + \ker T$ yan kümelerine, yani çekirdeğe paralel düzlemlere bölünmüş $V$. Ortada: her yan küme için bir nokta içeren $V \mathbin{/} \ker T$ bölüm uzayı. Sağda: $T$'nin görüntüsü. Bölüm dönüşümü her düzlemi bir noktaya götürür ve `LinearMap.quotKerEquivRange T`, bölüm uzayının noktalarını bire bir olarak görüntü üzerine götürür.
+Bölüm uzayıyla ispat. Solda: $\mathbf{v} + \ker T$ yan kümelerine, yani çekirdeğe paralel düzlemlere bölünmüş $V$. Ortada: her yan küme için bir nokta içeren $V \mathbin{/} \ker T$ bölüm uzayı. Sağda: $T$'nin görüntüsü. Bölüm dönüşümü her düzlemi bir noktaya götürür ve `LinearMap.quotKerEquivRange T`, bölüm uzayının noktalarını birebir olarak görüntü üzerine götürür.
 :::
 
 ```lean

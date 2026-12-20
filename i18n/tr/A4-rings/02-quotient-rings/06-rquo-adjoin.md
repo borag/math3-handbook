@@ -39,14 +39,14 @@ $f$ indirgenemez olmasın; örneğin $f = gh$ olsun ve $g$ ile $h$'nin dereceler
 $f \in F[x]$, derecesi $n$ olan indirgenemez bir polinom olsun. $K = F[x]/(f)$ olsun ve $\alpha = x + (f)$, $x$'in sınıfı olsun. O zaman:
 
 1. $K$ bir cisimdir;
-2. $F \to K$, $a \mapsto a + (f)$ dönüşümü bire bir bir halka homomorfizmasıdır, yani $K$, $F$'nin bir kopyasını içerir;
+2. $F \to K$, $a \mapsto a + (f)$ dönüşümü birebir bir halka homomorfizmasıdır, yani $K$, $F$'nin bir kopyasını içerir;
 3. $K$ içinde $f(\alpha) = 0$ olur;
 4. $1, \alpha, \dots, \alpha^{n-1}$ elemanları $K$'nin $F$ üzerinde bir tabanını oluşturur, dolayısıyla $[K : F] = n$ olur.
 :::
 
 ::: proof
 1. Bu, @prop:rquo-irreducible-maximal önermesidir.
-2. Dönüşüm, $F \to F[x]$ içerme dönüşümünün ardından bölüm dönüşümünün uygulanmasıdır, dolayısıyla bir halka homomorfizmasıdır. Tanım kümesi bir cisimdir ve $K$ sıfır halkası değildir, bu yüzden @prop:rng-hom-from-field gereğince bire birdir.
+2. Dönüşüm, $F \to F[x]$ içerme dönüşümünün ardından bölüm dönüşümünün uygulanmasıdır, dolayısıyla bir halka homomorfizmasıdır. Tanım kümesi bir cisimdir ve $K$ sıfır halkası değildir, bu yüzden @prop:rng-hom-from-field gereğince birebirdir.
 3. $\pi$ bölüm dönüşümü bir halka homomorfizmasıdır, dolayısıyla $f(\pi(x)) = \pi(f(x))$ olur. Yani $f(\alpha) = \overline{f} = \bar 0$.
 4. Bu, @prop:quo-polys-mod-p önermesidir: $1, x, \dots, x^{n-1}$ sınıfları $F[x]/(f)$'nin bir tabanını oluşturur.
 :::
@@ -86,7 +86,7 @@ $\mathbb{F}_4 = \mathbb{F}_2[x]/(x^2 + x + 1)$ cisminin tabloları; $\alpha$, $x
 ::: example ex:rquo-f8 (Sekiz elemanlı bir cisim)
 $\mathbb{F}_2$ üzerinde $x^3 + x + 1$ polinomu 0'da ve 1'de 1 değerini alır ve derecesi 3'tür, dolayısıyla indirgenemezdir. $\mathbb{F}_8 = \mathbb{F}_2[x]/(x^3 + x + 1)$ içinde kural $\alpha^3 = \alpha + 1$'dir. $\alpha$'nın kuvvetleri şunlardır:
 $$ 1, \ \alpha, \ \alpha^2, \ \alpha^3 = \alpha + 1, \ \alpha^4 = \alpha^2 + \alpha, \ \alpha^5 = \alpha^2 + \alpha + 1, \ \alpha^6 = \alpha^2 + 1, $$
-ayrıca $\alpha^7 = \alpha^3 + \alpha = 1$. Bu yedi kuvvet, sıfırdan farklı yedi elemandır. Yani $\mathbb{F}_8$'in birimler grubu, $\alpha$ tarafından üretilen 7 mertebeli devirli bir gruptur ve çarpımlar kolaydır: $i + j$ toplamı 7 modülünde alınarak $\alpha^i \alpha^j = \alpha^{i + j}$. Örneğin $(\alpha^2 + 1)^{-1} = \alpha^{-6} = \alpha$ olur ve gerçekten $\alpha(\alpha^2 + 1) = \alpha^3 + \alpha = 1$.
+ayrıca $\alpha^7 = \alpha^3 + \alpha = 1$. Bu yedi kuvvet, sıfırdan farklı yedi elemandır. Yani $\mathbb{F}_8$'in tersinir elemanlar grubu, $\alpha$ tarafından üretilen 7 mertebeli devirli bir gruptur ve çarpımlar kolaydır: $i + j$ toplamı 7 modülünde alınarak $\alpha^i \alpha^j = \alpha^{i + j}$. Örneğin $(\alpha^2 + 1)^{-1} = \alpha^{-6} = \alpha$ olur ve gerçekten $\alpha(\alpha^2 + 1) = \alpha^3 + \alpha = 1$.
 :::
 
 ::: example ex:rquo-f9 (Dokuz elemanlı bir cisim)

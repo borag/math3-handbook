@@ -30,7 +30,7 @@ Aksiyomlarını bir programın listeleyebildiği bir $T$ teorisi için de aynı 
 
 Geçerliliğe karar vermek için bir programın her cümlede evet ya da hayır cevabıyla durması gerekir. @prop:henk-listable önermesindeki program geçerli cümlelerde evet diyerek durur, ama öbürlerinde hiçbir cevap vermez. İkinci bir program, sonlu yapılar arasında bir karşı model arayabilir. Bu yapılar listelenebilir ve @alg:fol-eval ile denetlenebilir. Ama geçerli olmayan bazı cümleler her sonlu yapıda doğrudur. Şu cümleyi alın:
 $$ \sigma = \forall x \, \forall y \, (f(x) = f(y) \to x = y) \to \forall y \, \exists x \, (f(x) = y) . $$
-Sonlu bir yapıda, evrenden kendisine giden bire bir bir fonksiyon örtendir, bu yüzden $\sigma$ doğrudur. $f$'nin $n \mapsto n + 1$ dönüşümü olduğu $\mathbb{N}$ yapısında $\sigma$ yanlıştır, çünkü $0$ hiçbir değerin sonucu değildir. Demek ki $\sigma$ geçerli değildir, ama ne $\sigma$'nın bir türetimi ne de sonlu bir karşı model vardır. İki arama da $\sigma$ üzerinde sonsuza kadar çalışır.
+Sonlu bir yapıda, evrenden kendisine giden birebir bir fonksiyon örtendir, bu yüzden $\sigma$ doğrudur. $f$'nin $n \mapsto n + 1$ dönüşümü olduğu $\mathbb{N}$ yapısında $\sigma$ yanlıştır, çünkü $0$ hiçbir değerin sonucu değildir. Demek ki $\sigma$ geçerli değildir, ama ne $\sigma$'nın bir türetimi ne de sonlu bir karşı model vardır. İki arama da $\sigma$ üzerinde sonsuza kadar çalışır.
 
 Bu, iki aramanın bir kusuru değildir. Alonzo Church, birinci mertebeden cümlelerin geçerliliğine hiçbir programın karar veremediğini ispatladı [@church1936]. Alan Turing de bunu makineleriyle bağımsız olarak ispatladı [@turing1937]. Sonuç uygun sonlu diller için doğrudur ve onu burada ispatsız olarak ifade ediyoruz.
 

@@ -172,7 +172,7 @@ $f(x, y) = 1$ için $g$ boş fonksiyondur. Hesaplanabilir olan $f(x, y) = (x + 1
 :::
 
 ::: solution exr:rgm-lean
-Mathlib'in eşleme fonksiyonu Szudzik'inkidir: $a < b$ iken $\mathtt{pair}(a, b) = b^2 + a$, aksi hâlde $a^2 + a + b$. Yani `Nat.pair 3 5 = 25 + 3 = 28` ve `decide` bunu hesaplar. `Nat.unpair_pair`, ayırmanın eşlemeyi geri aldığını söyler, bu da bire birliği verir. `Nat.pair_unpair` her sayının bir ikili olduğunu söyler, bu da örtenliği verir. Dosya Mathlib'e karşı kontrol edilmiştir.
+Mathlib'in eşleme fonksiyonu Szudzik'inkidir: $a < b$ iken $\mathtt{pair}(a, b) = b^2 + a$, aksi hâlde $a^2 + a + b$. Yani `Nat.pair 3 5 = 25 + 3 = 28` ve `decide` bunu hesaplar. `Nat.unpair_pair`, ayırmanın eşlemeyi geri aldığını söyler, bu da birebirliği verir. `Nat.pair_unpair` her sayının bir ikili olduğunu söyler, bu da örtenliği verir. Dosya Mathlib'e karşı kontrol edilmiştir.
 
 ```lean
 import Mathlib

@@ -26,7 +26,7 @@ open Cardinal in
 example (a : Cardinal) : a < 2 ^ a := cantor a
 ```
 
-İlk örnek, @prop:crd-compare içindeki madde 2'nin yarısıdır: bire bir bir fonksiyon $|A| \le |B|$ verir. İkincisi Schröder-Bernstein teoremidir, @thm:schroeder-bernstein. Zıt yönlerde iki bire bir fonksiyon verilir ve sonuç bir bire bir örten fonksiyondur. Üçüncüsü, Cantor teoreminin @sec:crd-exponentiation içindeki $\kappa < 2^\kappa$ biçimidir. Mathlib seçim aksiyomunu baştan sona varsaydığı için Lean'de `Cardinal` üzerindeki sıralama doğrusaldır.
+İlk örnek, @prop:crd-compare içindeki madde 2'nin yarısıdır: birebir bir fonksiyon $|A| \le |B|$ verir. İkincisi Schröder-Bernstein teoremidir, @thm:schroeder-bernstein. Zıt yönlerde iki birebir fonksiyon verilir ve sonuç bir birebir örten fonksiyondur. Üçüncüsü, Cantor teoreminin @sec:crd-exponentiation içindeki $\kappa < 2^\kappa$ biçimidir. Mathlib seçim aksiyomunu baştan sona varsaydığı için Lean'de `Cardinal` üzerindeki sıralama doğrusaldır.
 
 ## Hartogs ve alefler
 
@@ -48,7 +48,7 @@ open Cardinal Ordinal in
 example (o : Ordinal) : (ℵ_ o).ord = ω_ o := ord_aleph o
 ```
 
-İlk örnek, @thm:crd-hartogs içindeki gibi, `α` içine bire bir gönderilemeyen bir ordinaldir. `Order.succ #α` terimi $|A|^+$ ardıl kardinalidir ve `.ord` onun başlangıç ordinalidir. `card_ord` lemması bu ordinalin büyüklüğünü yeniden $|A|^+$ yapar, `Order.lt_succ` ise $|A| < |A|^+$ olduğunu söyler. İspat, Mathlib'in seçimle kurduğu ardıl kardinali kullanır. @thm:crd-hartogs için verdiğimiz ispat ise seçim kullanmaz. Sonraki üç örnek @def:crd-aleph tanımı ile @prop:crd-alephs içindeki madde 1'dir ve ardıl durumunu da içerir. Sonuncusu, bizim tanımımızdaki gibi, $\aleph_o$ kardinalinin başlangıç ordinalinin $\omega_o$ olduğunu söyler.
+İlk örnek, @thm:crd-hartogs içindeki gibi, `α` içine birebir gönderilemeyen bir ordinaldir. `Order.succ #α` terimi $|A|^+$ ardıl kardinalidir ve `.ord` onun başlangıç ordinalidir. `card_ord` lemması bu ordinalin büyüklüğünü yeniden $|A|^+$ yapar, `Order.lt_succ` ise $|A| < |A|^+$ olduğunu söyler. İspat, Mathlib'in seçimle kurduğu ardıl kardinali kullanır. @thm:crd-hartogs için verdiğimiz ispat ise seçim kullanmaz. Sonraki üç örnek @def:crd-aleph tanımı ile @prop:crd-alephs içindeki madde 1'dir ve ardıl durumunu da içerir. Sonuncusu, bizim tanımımızdaki gibi, $\aleph_o$ kardinalinin başlangıç ordinalinin $\omega_o$ olduğunu söyler.
 
 ## Toplamlar ve çarpımlar
 

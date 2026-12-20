@@ -97,6 +97,6 @@ Fonksiyon grubun bütün elemanlarını alır, bu yüzden yalnızca küçük gru
 
 ::: check chk:act-counting
 1. 2 renkten 4 boncuklu kaç kolye vardır? Izgarayla karşılaştırın.
-2. 2'ye 2'lik bir ızgaranın hücrelerini 3 renkle, dönmeler dışında farklı olacak şekilde boyamanın kaç yolu vardır?
-3. Düzgün bir dörtyüzlünün dönmeleri onun 4 yüzünü permüte eder. Yüzleri 2 renkle, dönmeler dışında farklı olacak şekilde boyamanın kaç yolu vardır?
+2. 2'ye 2'lik bir ızgaranın hücrelerini 3 renkle, dönmeler farkıyla farklı olacak şekilde boyamanın kaç yolu vardır?
+3. Düzgün bir dörtyüzlünün dönmeleri onun 4 yüzünü permüte eder. Yüzleri 2 renkle, dönmeler farkıyla farklı olacak şekilde boyamanın kaç yolu vardır?
 :::

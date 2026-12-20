@@ -11,7 +11,7 @@ $\mathbf{N} = \mathbf{r}_u \times \mathbf{r}_v$ normal vektörünü ve uzunluğu
 
 1. $\mathbf{r}(u, v) = (u, \ v, \ 2u + 3v)$ düzlemi.
 2. $\mathbf{r}(u, v) = (u \cos v, \ u \sin v, \ u^2)$ paraboloidi.
-3. $\mathbf{r}(u, v) = (u \cos v, \ u \sin v, \ v)$ helikoiti.
+3. $\mathbf{r}(u, v) = (u \cos v, \ u \sin v, \ v)$ helikoidi.
 :::
 
 ::: exercise exr:surf-cone-area {level=1}
@@ -62,7 +62,7 @@ $S$, $z = 1 - x^2 - y^2$ paraboloidinin $z \ge 0$ olan kısmı olsun ve yukarı 
 :::
 
 ::: exercise exr:surf-helicoid-area {level=2}
-$0 \le u \le 1$ ve $0 \le v \le 2\pi$ için $\mathbf{r}(u, v) = (u \cos v, \ u \sin v, \ v)$ helikoitinin alanını hesaplayın. Şunu kullanabilirsiniz:
+$0 \le u \le 1$ ve $0 \le v \le 2\pi$ için $\mathbf{r}(u, v) = (u \cos v, \ u \sin v, \ v)$ helikoidinin alanını hesaplayın. Şunu kullanabilirsiniz:
 $$ \int \sqrt{1 + u^2} \, du = \tfrac{1}{2} \Big( u \sqrt{1 + u^2} + \ln \big( u + \sqrt{1 + u^2} \big) \Big) . $$
 :::
 

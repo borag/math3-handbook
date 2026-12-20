@@ -118,7 +118,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tree-kruskal-prim-compute
-1. Toplamlar, farklı sırayla toplandıkları için yaklaşık $10^{-15}$'lik yuvarlama hatalarına kadar uyuşur.
+1. Toplamlar, farklı sırayla toplandıkları için yaklaşık $10^{-15}$'lik yuvarlama hataları farkıyla uyuşur.
 2. Bir çalıştırmada ortalamalar $n = 50, 100, 200, 400$ için $1.223$, $1.219$, $1.211$ ve $1.208$ çıktı. Frieze, beklenen toplamın $\zeta(3) = 1 + 1/2^3 + 1/3^3 + \dots \approx 1.202$ değerine yaklaştığını ispatladı [@frieze1985].
 3. Rastgele gerçek ağırlıklar 1 olasılıkla farklıdır ve o zaman en küçük kapsayan ağaç tektir, bu yüzden iki fonksiyon da aynı ayrıtları verir. Ağırlıklar eşitse iki fonksiyon, aynı toplama sahip farklı ağaçlar verebilir.
 :::

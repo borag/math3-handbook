@@ -15,17 +15,17 @@ $f$ makinesi dakika cinsinden bir $t$ zamanını litre cinsinden $200 + 15t$ hac
 Her makine geriye doğru çalışamaz. “Girdinin karesini al” makinesi hem 3'ü hem $-3$'ü 9'a götürür. 9 çıktısına bakarak hangi girdinin girdiğini söyleyemeyiz. Bu bölümde hangi fonksiyonların geriye doğru çalışan bir makinesi olduğunu, yani ters fonksiyonu olduğunu tam olarak buluruz. Ters fonksiyonun formülünü buluruz ve grafiğinin, özgün grafiğin $y = x$ doğrusuna göre ayna görüntüsü olduğunu görürüz. Bir fonksiyonun tersi yoksa çoğu zaman tanım kümesini, geriye kalan parçanın tersi olacak biçimde kesebiliriz. Karekök, kareden bu yolla doğar.
 
 ::: note {for=teachers}
-Kısım 1 bire bir fonksiyonları tanımlar, yatay doğru testini ispatlar ve artan ile azalan fonksiyonların bire bir olduğunu gösterir. Kısım 2 tersi tanım kümesi ve görüntü kümesiyle birlikte tanımlar, iki sadeleştirme kuralını ispatlar ve $y = f(x)$ denklemini $x$ için çözerek formüller bulur. Kısım 3 $f$ ile $f^{-1}$ grafiklerinin $y = x$ doğrusuna göre birbirinin ayna görüntüsü olduğunu ispatlar; iki grafiğin nerede kesiştiğine dair yanılgı bir sınıf tartışmasına değer. Kısım 4 ikinci dereceden fonksiyonları tepe noktasının bir yanına kısıtlar; bu, karekökü ve benzerlerini verir. Kısım 5 bir tersin tersi ile bir bileşkenin tersi için kuralları ispatlar ve kendi tersi olan fonksiyonları inceler. $f^{-1}$ gösterimi hiçbir zaman $\frac1f$ anlamına gelmez; bunu sık sık tekrarlayın.
+Kısım 1 birebir fonksiyonları tanımlar, yatay doğru testini ispatlar ve artan ile azalan fonksiyonların birebir olduğunu gösterir. Kısım 2 tersi tanım kümesi ve görüntü kümesiyle birlikte tanımlar, iki sadeleştirme kuralını ispatlar ve $y = f(x)$ denklemini $x$ için çözerek formüller bulur. Kısım 3 $f$ ile $f^{-1}$ grafiklerinin $y = x$ doğrusuna göre birbirinin ayna görüntüsü olduğunu ispatlar; iki grafiğin nerede kesiştiğine dair yanılgı bir sınıf tartışmasına değer. Kısım 4 ikinci dereceden fonksiyonları tepe noktasının bir yanına kısıtlar; bu, karekökü ve benzerlerini verir. Kısım 5 bir tersin tersi ile bir bileşkenin tersi için kuralları ispatlar ve kendi tersi olan fonksiyonları inceler. $f^{-1}$ gösterimi hiçbir zaman $\frac1f$ anlamına gelmez; bunu sık sık tekrarlayın.
 :::
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-1. bir fonksiyonun bire bir olup olmadığına cebirle ve yatay doğru testiyle karar vermek;
+1. bir fonksiyonun birebir olup olmadığına cebirle ve yatay doğru testiyle karar vermek;
 2. bir fonksiyonun tersini tanım kümesi ve görüntü kümesiyle birlikte bulmak ve bileşkeyle kontrol etmek;
 3. $f$ fonksiyonunun grafiğinden $f^{-1}$ fonksiyonunun grafiğini $y = x$ doğrusuna göre yansıtarak çizmek;
-4. ikinci dereceden bir fonksiyon gibi bire bir olmayan bir fonksiyonu kısıtlamak ve kısıtlamanın tersini bulmak;
+4. ikinci dereceden bir fonksiyon gibi birebir olmayan bir fonksiyonu kısıtlamak ve kısıtlamanın tersini bulmak;
 5. $(f^{-1})^{-1} = f$ ve $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$ kurallarını kullanmak.
 
 ## Başlamadan önce

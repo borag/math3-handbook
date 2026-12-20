@@ -29,7 +29,7 @@ $X$ bir Banach uzayı ve $M$ kapalı bir alt uzayı olsun. O zaman bölüm normu
 İspat @thm:nsp-absolute-series testini kullanır. $X/M$ içinde $\sum \lVert \xi_k \rVert$ yakınsak olsun. İnfimumun tanımı gereğince her $\xi_k$ sınıfının $\lVert x_k \rVert < \lVert \xi_k \rVert + 2^{-k}$ olan bir $x_k$ elemanı vardır. O zaman $\sum x_k$ serisi $X$ içinde mutlak yakınsaktır, dolayısıyla bir $x$ toplamı vardır. $\pi$ doğrusal ve sınırlı olduğundan $\sum \xi_k = \pi x$ olur. Ayrıntılar için @exr:bsp-quotient-proof alıştırmasına bakın.
 
 ::: example ex:bsp-quotient-c01 (Fonksiyonlar, $0$'da sıfır olanlara göre)
-$X = C[0, 1]$ içinde $M = \{ f : f(0) = 0 \}$ olsun. $|f(0)| \le \lVert f \rVert_\infty$ olduğundan $M$ kapalıdır. $g \in M$ için $\lVert f - g \rVert_\infty \ge |f(0) - g(0)| = |f(0)|$ olur ve $g = f - f(0)$ için eşitlik sağlanır. Böylece $\lVert [f] \rVert = |f(0)|$ olur ve $[f] \mapsto f(0)$ dönüşümü, $X/M$ uzayından $\mathbb{R}$ üzerine normu koruyan doğrusal bir bire bir örten dönüşümdür.
+$X = C[0, 1]$ içinde $M = \{ f : f(0) = 0 \}$ olsun. $|f(0)| \le \lVert f \rVert_\infty$ olduğundan $M$ kapalıdır. $g \in M$ için $\lVert f - g \rVert_\infty \ge |f(0) - g(0)| = |f(0)|$ olur ve $g = f - f(0)$ için eşitlik sağlanır. Böylece $\lVert [f] \rVert = |f(0)|$ olur ve $[f] \mapsto f(0)$ dönüşümü, $X/M$ uzayından $\mathbb{R}$ üzerine normu koruyan doğrusal bir birebir örten dönüşümdür.
 :::
 
 $M$, $0$'dan geçen bir doğru ve $v$, $\mathbb{R}^n$ içinde bir vektör ise $[x]$ sınıfının bölüm normu, $t \mapsto \lVert x - t v \rVert_p$ dışbükey fonksiyonunun en küçük değeridir. $|t| \, \lVert v \rVert > 2 \lVert x \rVert$ ise $\lVert x - t v \rVert > \lVert x \rVert$ olur ve bu, $t = 0$ noktasındaki değerdir. Dolayısıyla en küçük değer, $T = 2 \lVert x \rVert / \lVert v \rVert$ olmak üzere $[-T, T]$ aralığındadır ve altın oran araması onu bulur.
@@ -72,7 +72,7 @@ $P^2 = P$ olan sınırlı doğrusal $P \colon X \to X$ dönüşümü sınırlı 
 
 $P f = f - f(0)$ dönüşümü, $C[0, 1]$ uzayından @ex:bsp-quotient-c01 örneğindeki $M$ alt uzayı üzerine sınırlı bir izdüşümdür ve çekirdeği sabitlerdir. Aynı biçimde $\mathbf{1} = (1, 1, \ldots)$ olmak üzere $P x = x - (\lim x_n) \mathbf{1}$ dönüşümü $c$ uzayını $c_0$ üzerine izdüşürür. Her iki durumda da $X/M$ uzayının boyutu $1$'dir ve genel örüntü budur.
 
-::: proposition prop:bsp-finite-codim (Sonlu eş boyut)
+::: proposition prop:bsp-finite-codim (Sonlu koboyut)
 $M$, $X$ Banach uzayının kapalı bir alt uzayı olsun ve $X/M$ uzayının boyutu sonlu bir $n$ sayısı olsun. O zaman $M$ tümlenmiştir.
 :::
 

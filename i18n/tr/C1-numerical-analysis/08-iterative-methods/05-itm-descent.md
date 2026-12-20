@@ -28,13 +28,13 @@ Simetrik $A$ için $\frac{1}{2} x^{\mathsf T} A x$ ifadesinin gradyanı $Ax$'tir
 
 $f$ fonksiyonunun seviye kümeleri, eksenleri $A$'nın özvektörleri doğrultusunda olan, $x^{*}$ çevresindeki elipsoitlerdir. $\lambda$ özdeğerine ait eksenin uzunluğu $\lambda^{-1/2}$ ile orantılıdır. Bu yüzden en uzun eksenin en kısa eksene oranı $\sqrt{\kappa}$'dır. Burada $\kappa = \lambda_n/\lambda_1$ koşul sayısıdır.
 
-Artığı $r$ olan bir $x$ noktasında olalım ve bir $p$ doğrultusunda yürüyelim. $\alpha \mapsto f(x + \alpha p)$ fonksiyonu bir paraboldür: $f(x) - \alpha p^{\mathsf T} r + \frac{1}{2} \alpha^{2} p^{\mathsf T} A p$. Minimumu, yani [kesin doğru araması]{.idx}, şu noktadadır:
+Artığı $r$ olan bir $x$ noktasında olalım ve bir $p$ yönünde yürüyelim. $\alpha \mapsto f(x + \alpha p)$ fonksiyonu bir paraboldür: $f(x) - \alpha p^{\mathsf T} r + \frac{1}{2} \alpha^{2} p^{\mathsf T} A p$. Minimumu, yani [kesin doğru araması]{.idx}, şu noktadadır:
 $$ \alpha = \frac{p^{\mathsf T} r}{p^{\mathsf T} A p} , $$ {#eq:itm-line-search}
-ve yeni artık $r - \alpha A p$, $p$'ye ortogonaldir. Bir doğrultu, ancak ve ancak $p^{\mathsf T} r \ne 0$ ise $f$ değerini düşürür.
+ve yeni artık $r - \alpha A p$, $p$'ye ortogonaldir. Bu yön, ancak ve ancak $p^{\mathsf T} r \ne 0$ ise $f$ değerini düşürür.
 
 ## En dik iniş
 
-Fonksiyon, artık olan negatif gradyan doğrultusunda en hızlı düşer. Bu, çok değişkenli analizdeki [[gradient-descent|en dik iniş yöntemidir]]. Adımı kesin olarak hesaplayabiliriz.
+Fonksiyon, artık olan negatif gradyan yönünde en hızlı düşer. Bu, çok değişkenli analizdeki [[gradient-descent|en dik iniş yöntemidir]]. Adımı kesin olarak hesaplayabiliriz.
 
 ::: definition def:itm-steepest-descent (Bir doğrusal sistem için en dik iniş)
 $A$ simetrik pozitif tanımlı olsun. $Ax = b$ için [en dik iniş]{.idx} yöntemi $x_0$ noktasından başlar ve $k = 0, 1, 2, \dots$ için şunları hesaplar:
@@ -57,7 +57,7 @@ for k := 1; k <= maxSteps && res[k-1] > tol; k++ {
 
 Örnek: $A = \operatorname{diag}(1, 2)$, $b = (1, 2)$ ve $x_0 = 0$ için artık $r_0 = (1, 2)$'dir. Buna göre $r_0^{\mathsf T} r_0 = 5$, $r_0^{\mathsf T} A r_0 = 9$ ve $x_1 = \frac{5}{9}(1, 2)$ olur. Cevap $(1, 1)$'dir, yani hata $(1, 1)$'den $(\frac{4}{9}, -\frac{1}{9})$'a düşmüştür.
 
-Karşı örnek: sabit bir $\tau$ ile $x_{k + 1} = x_k + \tau r_k$ yinelemesi de artık doğrultusunda yürür ama en dik iniş değildir. Bu, Richardson yinelemesidir ve $\tau > 2/\lambda_n$ olduğunda ıraksar. En dik iniş ise $f$ değerini hiçbir zaman büyütmez.
+Karşı örnek: sabit bir $\tau$ ile $x_{k + 1} = x_k + \tau r_k$ yinelemesi de artık yönünde yürür ama en dik iniş değildir. Bu, Richardson yinelemesidir ve $\tau > 2/\lambda_n$ olduğunda ıraksar. En dik iniş ise $f$ değerini hiçbir zaman büyütmez.
 
 ## Hız
 
@@ -91,7 +91,7 @@ Neden bu kadar yavaş? Kesin doğru araması yeni artığı eskisine ortogonal y
 En dik iniş her adımda $f$ değerini, dolayısıyla hatanın A-normunu küçültür. Artığı küçültmesi gerekmez. $A = \operatorname{diag}(1, 100)$ ve $e_0 = (1, 0.001)$ için ilk adım $\lVert e \rVert_A$ değerini 0.70 ile çarpar ama $\lVert r \rVert_2$ değerini yaklaşık 4.9 ile çarpar (@exr:itm-cg-monotone).
 :::
 
-Zikzakın çaresi daha iyi bir adım uzunluğu seçmek değil, daha iyi bir doğrultu seçmektir. İlk adımdan sonra, sonraki doğrultu önceki doğrultular boyunca elde edilen ilerlemeyi geri almamalıdır. Eşlenik doğrultular fikri budur.
+Zikzakın çaresi daha iyi bir adım uzunluğu seçmek değil, daha iyi bir yön seçmektir. İlk adımdan sonra, sonraki yön önceki yönler boyunca elde edilen ilerlemeyi geri almamalıdır. Eşlenik doğrultular fikri budur.
 
 ::: check chk:itm-descent
 1. $A = \operatorname{diag}(2, 4)$ ve $b = (2, 4)$ için $f$, $x^{*}$ ve $f(x^{*})$ değerlerini bulun.

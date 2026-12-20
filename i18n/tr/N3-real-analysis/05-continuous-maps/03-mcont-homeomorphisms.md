@@ -9,10 +9,10 @@ reviewed_by: ""
 Bir izometri bütün uzaklıkları korur, dolayısıyla metriğin tanımladığı her şeyi korur. Daha zayıf bir aynılık biçimi yalnızca açık kümeleri korur. Bu durumda iki uzayın yakınsak dizileri ve sürekli dönüşümleri aynıdır, ama uzaklıklar değişebilir.
 
 ::: definition def:mcont-homeomorphism (Homeomorfizma)
-$X$'ten $Y$'ye bir **homeomorfizma** (homeomorphism), hem kendisi hem de $f^{-1} \colon Y \to X$ ters dönüşümü sürekli olan bire bir örten bir $f \colon X \to Y$ dönüşümüdür. Birinden ötekine bir homeomorfizma varsa iki metrik uzaya homeomorf denir.
+$X$'ten $Y$'ye bir **homeomorfizma** (homeomorphism), hem kendisi hem de $f^{-1} \colon Y \to X$ ters dönüşümü sürekli olan birebir örten bir $f \colon X \to Y$ dönüşümüdür. Birinden ötekine bir homeomorfizma varsa iki metrik uzaya homeomorf denir.
 :::
 
-@thm:mcont-open-preimage gereğince, bire bir örten bir $f$ dönüşümü ancak ve ancak şu koşul sağlanıyorsa bir homeomorfizmadır: her $U \subseteq X$ için $U$ kümesi ancak ve ancak $f(U)$ kümesi $Y$'de açık ise $X$'te açıktır. Gerçekten, $f(U)$ kümesi $U$'nun $f^{-1}$ altındaki ters görüntüsüdür. Yani bir homeomorfizma $X$'in açık kümelerini $Y$'nin açık kümeleriyle eşleştirir. @prop:mcont-composition gereğince, bir homeomorfizmanın tersi ve iki homeomorfizmanın bileşkesi de homeomorfizmadır.
+@thm:mcont-open-preimage gereğince, birebir örten bir $f$ dönüşümü ancak ve ancak şu koşul sağlanıyorsa bir homeomorfizmadır: her $U \subseteq X$ için $U$ kümesi ancak ve ancak $f(U)$ kümesi $Y$'de açık ise $X$'te açıktır. Gerçekten, $f(U)$ kümesi $U$'nun $f^{-1}$ altındaki ters görüntüsüdür. Yani bir homeomorfizma $X$'in açık kümelerini $Y$'nin açık kümeleriyle eşleştirir. @prop:mcont-composition gereğince, bir homeomorfizmanın tersi ve iki homeomorfizmanın bileşkesi de homeomorfizmadır.
 
 $X$'ten $Y$ üzerine her izometri bir homeomorfizmadır. @cor:mcont-equivalent-metrics gereğince, bir küme üzerindeki $d$ ve $d'$ metrikleri ancak ve ancak $(X, d)$ uzayından $(X, d')$ uzayına birim dönüşüm bir homeomorfizma ise denktir.
 
@@ -28,10 +28,10 @@ $(-1, 1)$ üzerinde $h(x) = x/(1 - |x|)$ fonksiyonunun grafiği. Fonksiyon süre
 
 Örnek, bir homeomorfizmanın çok şeyi değiştirebildiğini gösterir. $(-1, 1)$ aralığı sınırlıdır, $\mathbb{R}$ değildir. $\mathbb{R}$ doğrusu tamdır, $(-1, 1)$ değildir: $1 - 1/n$ dizisi, $(-1, 1)$ içinde limiti olmayan bir Cauchy dizisidir ve $h$ altındaki görüntüsü $n - 1$ dizisidir, bu da bir Cauchy dizisi değildir.
 
-Bir aralık üzerindeki gerçek fonksiyon için N1, bir aralık üzerine sürekli bire bir örten fonksiyonun sürekli bir tersi olduğunu ispatlamıştı (@thm:continuous-inverse). Metrik uzaylarda bu doğru değildir.
+Bir aralık üzerindeki gerçek fonksiyon için N1, bir aralık üzerine sürekli birebir örten fonksiyonun sürekli bir tersi olduğunu ispatlamıştı (@thm:continuous-inverse). Metrik uzaylarda bu doğru değildir.
 
-::: example ex:mcont-circle-bijection (Homeomorfizma olmayan sürekli bire bir örten dönüşüm)
-$S$, $\mathbb{R}^2$ içindeki birim çember olsun ve $t \in [0, 2\pi)$ için $f(t) = (\cos t, \sin t)$ olsun. $f$ dönüşümü süreklidir ve $[0, 2\pi)$ aralığından $S$ üzerine bire bir örten bir dönüşümdür. Tersi $(1, 0) = f(0)$ noktasında sürekli değildir. $t_n = 2\pi - 1/n$ noktaları, @fig:mcont-circle-bijection içindeki resimde görüldüğü gibi, $f(t_n) \to f(0)$ koşulunu sağlar, oysa $t_n \to 2\pi$ olur, $t_n$ dizisi $0$'a yakınsamaz.
+::: example ex:mcont-circle-bijection (Homeomorfizma olmayan sürekli birebir örten dönüşüm)
+$S$, $\mathbb{R}^2$ içindeki birim çember olsun ve $t \in [0, 2\pi)$ için $f(t) = (\cos t, \sin t)$ olsun. $f$ dönüşümü süreklidir ve $[0, 2\pi)$ aralığından $S$ üzerine birebir örten bir dönüşümdür. Tersi $(1, 0) = f(0)$ noktasında sürekli değildir. $t_n = 2\pi - 1/n$ noktaları, @fig:mcont-circle-bijection içindeki resimde görüldüğü gibi, $f(t_n) \to f(0)$ koşulunu sağlar, oysa $t_n \to 2\pi$ olur, $t_n$ dizisi $0$'a yakınsamaz.
 :::
 
 ::: figure fig:mcont-circle-bijection {fig=n3-mcont-circle-bijection width=0.95}
@@ -53,7 +53,7 @@ $f \colon X \to Y$ bir homeomorfizma olsun. O zaman:
 
 1. bir $x_n$ dizisi ancak ve ancak $Y$'de $f(x_n)$ dizisi $f(x)$'e yakınsıyorsa $X$'te $x$'e yakınsar;
 2. bir $A$ kümesi ancak ve ancak $f(A)$ kümesi $Y$'de açık, kapalı ya da yoğun ise $X$'te sırasıyla açık, kapalı ya da yoğundur ve $f$, $A$'nın kapanışını $f(A)$'nın kapanışı üzerine götürür;
-3. bir $x$ noktası ancak ve ancak $f(x)$ noktası $Y$'de izole ise $X$'te izoledir;
+3. bir $x$ noktası ancak ve ancak $f(x)$ noktası $Y$'de yalıtılmış ise $X$'te yalıtılmıştır;
 4. $X$ ancak ve ancak $Y$ ayrılabilir ise ayrılabilirdir;
 5. $X$ ancak ve ancak $Y$ kompakt ise kompakttır.
 :::
@@ -61,12 +61,12 @@ $f \colon X \to Y$ bir homeomorfizma olsun. O zaman:
 ::: proof
 1. Bir yön $f$ için @prop:mcont-sequential önermesidir, öbür yön $f^{-1}$ için @prop:mcont-sequential önermesidir.
 2. Açık kümeler için bu, @def:mcont-homeomorphism tanımından sonraki açıklamadır ve kapalı kümeler açık kümelerin tümleyenleridir. $A$'nın kapanışı, $A$ içindeki dizilerin limitlerinin kümesidir (@thm:mtop-closure-limits), bu yüzden 1. madde $f(\overline{A}) = \overline{f(A)}$ eşitliğini verir. Bir kümenin yoğun olması, kapanışının bütün uzay olmasıdır ve $f$ örtendir.
-3. Bir $x$ noktası, $\{ x \}$ açık olduğunda izoledir.
+3. Bir $x$ noktası, $\{ x \}$ açık olduğunda yalıtılmıştır.
 4. $X$'in sayılabilir yoğun bir kümesi, 2. madde gereğince $Y$'nin sayılabilir yoğun bir kümesine gider, $f^{-1}$ de öbür yönde aynısını yapar.
 5. Bir uzay, ancak ve ancak dizisel kompakt ise kompakttır (@thm:cpt-sequential-equivalence). $X$ dizisel kompakt olsun ve $(y_n)$, $Y$'nin bir dizisi olsun. $(f^{-1}(y_n))$ dizisinin bir alt dizisi yakınsar ve 1. madde gereğince $(y_n)$ dizisinin aynı alt dizisi de yakınsar. Öbür yön, $f^{-1}$ ile aynı biçimde çıkar.
 :::
 
-Böylece $[0, 1]$ ve $(0, 1)$ homeomorf değildir, çünkü biri kompakttır, öbürü değildir. $S$ çemberi ile $[0, 2\pi)$ aralığı da aynı nedenle homeomorf değildir, dolayısıyla hiçbir dönüşüm @ex:mcont-circle-bijection örneğini düzeltemez. Başka çiftler başka özellikler ister. $[0, 1)$ ve $(0, 1)$ aralıklarının ikisi de ayrılabilirdir, kompakt değildir ve izole noktası yoktur. Homeomorf değildirler: $[0, 1)$ aralığından $0$ noktası çıkarılırsa bir aralık kalır, oysa $(0, 1)$ aralığından herhangi bir nokta çıkarılırsa iki parça kalır. Bölüm 6 “parça” sözcüğünü kesinleştirir ve @exr:mcont-circle-interval alıştırması bu fikri ara değer teoremiyle kullanır.
+Böylece $[0, 1]$ ve $(0, 1)$ homeomorf değildir, çünkü biri kompakttır, öbürü değildir. $S$ çemberi ile $[0, 2\pi)$ aralığı da aynı nedenle homeomorf değildir, dolayısıyla hiçbir dönüşüm @ex:mcont-circle-bijection örneğini düzeltemez. Başka çiftler başka özellikler ister. $[0, 1)$ ve $(0, 1)$ aralıklarının ikisi de ayrılabilirdir, kompakt değildir ve yalıtılmış noktası yoktur. Homeomorf değildirler: $[0, 1)$ aralığından $0$ noktası çıkarılırsa bir aralık kalır, oysa $(0, 1)$ aralığından herhangi bir nokta çıkarılırsa iki parça kalır. Bölüm 6 “parça” sözcüğünü kesinleştirir ve @exr:mcont-circle-interval alıştırması bu fikri ara değer teoremiyle kullanır.
 
 ::: check chk:mcont-homeomorphisms
 1. $(0, 1)$ aralığından $(1, \infty)$ üzerine bir homeomorfizma ve $\mathbb{R}$'den $(0, \infty)$ üzerine bir homeomorfizma bulun.

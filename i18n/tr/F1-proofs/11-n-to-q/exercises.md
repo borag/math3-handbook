@@ -38,7 +38,7 @@ Temsilcilerle hesaplayın ve her sonucu olağan bir tam sayı olarak veya en sad
 ::: exercise exr:nq-decimals-compute {level=1 compute=true}
 1. Uzun bölme ile $\frac{1}{13}$, $\frac37$ ve $\frac{1}{12}$ sayılarının ondalık açılımlarını bulun. Tekrar eden bloğu işaretleyin.
 2. $0.\overline{36}$ ve $0.1\overline{6}$ sayılarını en sade biçimde kesir olarak yazın.
-3. @sec:rationals içindeki `Expand` fonksiyonunu kullanarak, $\frac{1}{q}$ sayısının bloğunun, @prop:nq-decimal-repeats ile izin verilen en büyük uzunluk olan $q - 1$ rakamdan oluştuğu her $3 \leq q \leq 50$ sayısını bulun. Bu sayıların ortak noktası nedir?
+3. @sec:rationals içindeki `Expand` fonksiyonunu kullanarak, $\frac{1}{q}$ sayısının bloğunun, @prop:nq-decimal-repeats ile izin verilen en büyük uzunluk olan $q - 1$ basamaktan oluştuğu her $3 \leq q \leq 50$ sayısını bulun. Bu sayıların ortak noktası nedir?
 :::
 
 ::: exercise exr:nq-lean-add-assoc {level=1 lean=true}
@@ -103,7 +103,7 @@ theorem succ_mul (m n : MyNat) : mul (succ m) n = add (mul m n) n := by
 :::
 
 ::: exercise exr:nq-decimals-rational {level=3}
-1. $x = 0.\overline{b_1 b_2 \cdots b_l}$ olsun; bu, $l$ rakamlık bloğu ilk basamaktan itibaren tekrar eden bir ondalık gösterimdir. $B$, rakamları $b_1 b_2 \cdots b_l$ olan doğal sayı olsun. $x = \frac{B}{10^l - 1}$ olduğunu ispatlayın. @sec:rationals içindeki $0.\overline{27}$ örneğindeki gibi $(10^l - 1) x = B$ eşitliğini kullanabilirsiniz.
+1. $x = 0.\overline{b_1 b_2 \cdots b_l}$ olsun; bu, $l$ basamaklık bloğu ilk basamaktan itibaren tekrar eden bir ondalık gösterimdir. $B$, basamakları $b_1 b_2 \cdots b_l$ olan doğal sayı olsun. $x = \frac{B}{10^l - 1}$ olduğunu ispatlayın. @sec:rationals içindeki $0.\overline{27}$ örneğindeki gibi $(10^l - 1) x = B$ eşitliğini kullanabilirsiniz.
 2. Bunu, $k + 1$. basamaktan itibaren tekrar eden $0.a_1 \cdots a_k \overline{b_1 \cdots b_l}$ ondalık gösterimine genişletin.
 3. Bir gerçek sayının ancak ve ancak ondalık açılımı tekrar ediyorsa rasyonel olduğu sonucuna varın. 1. maddenin formülü $0.\overline{9}$ için ne verir?
 :::
@@ -140,7 +140,7 @@ theorem add_right_cancel' (m n k : MyNat) (h : add m k = add n k) : m = n := by
 $(P, z, s)$ ve $(P', z', s')$ iki Peano sistemi olsun.
 
 1. @thm:recursion-theorem teoremini kullanarak $\varphi(z) = z'$ ve $\varphi(s(n)) = s'(\varphi(n))$ olan bir $\varphi \colon P \to P'$ fonksiyonu elde edin.
-2. $\varphi$ fonksiyonunun bire bir örten olduğunu ispatlayın.
+2. $\varphi$ fonksiyonunun birebir örten olduğunu ispatlayın.
 3. $\varphi$ fonksiyonunun toplamları ve çarpımları koruduğunu ispatlayın: $\varphi(m + n) = \varphi(m) + \varphi(n)$ ve $\varphi(mn) = \varphi(m) \varphi(n)$; burada her sistemin aritmetiği @sec:nat-arithmetic içindeki gibidir.
 
 Demek ki herhangi iki Peano sistemi yalnızca elemanlarının adlarında ayrılır. Dedekind bunu 1888'de ispatladı.
@@ -150,8 +150,8 @@ Demek ki herhangi iki Peano sistemi yalnızca elemanlarının adlarında ayrıl�
 $F$ bir sıralı cisim olsun: $x \leq y$ ifadesinin $x + w \leq y + w$ verdiği, $0 \leq x$ ve $0 \leq y$ ifadelerinin $0 \leq xy$ verdiği bir tam sıralamaya sahip bir cisim.
 
 1. $F$ içinde $0 < 1$ olduğunu ispatlayın.
-2. $\iota \colon \mathbb{N} \to F$ fonksiyonunu özyinelemeyle, $\iota(0) = 0$ ve $\iota(s(n)) = \iota(n) + 1$ olacak şekilde tanımlayın. $\iota$ fonksiyonunun toplamları, çarpımları ve sıralamayı koruduğunu ve bire bir olduğunu ispatlayın.
-3. $\iota$ fonksiyonunu $\iota([(a, b)]) = \iota(a) - \iota(b)$ ile $\mathbb{Z}$ kümesine, sonra $\iota(\frac{a}{b}) = \iota(a) \, \iota(b)^{-1}$ ile $\mathbb{Q}$ kümesine genişletin. Her iki kuralın da iyi tanımlı olduğunu ve $\mathbb{Q} \to F$ dönüşümünün bire bir olduğunu, toplamları, çarpımları ve sıralamayı koruduğunu ispatlayın.
+2. $\iota \colon \mathbb{N} \to F$ fonksiyonunu özyinelemeyle, $\iota(0) = 0$ ve $\iota(s(n)) = \iota(n) + 1$ olacak şekilde tanımlayın. $\iota$ fonksiyonunun toplamları, çarpımları ve sıralamayı koruduğunu ve birebir olduğunu ispatlayın.
+3. $\iota$ fonksiyonunu $\iota([(a, b)]) = \iota(a) - \iota(b)$ ile $\mathbb{Z}$ kümesine, sonra $\iota(\frac{a}{b}) = \iota(a) \, \iota(b)^{-1}$ ile $\mathbb{Q}$ kümesine genişletin. Her iki kuralın da iyi tanımlı olduğunu ve $\mathbb{Q} \to F$ dönüşümünün birebir olduğunu, toplamları, çarpımları ve sıralamayı koruduğunu ispatlayın.
 
 Demek ki her sıralı cisim $\mathbb{Q}$ kümesinin bir kopyasını içerir. Özellikle $\mathbb{R}$ de içerir.
 :::

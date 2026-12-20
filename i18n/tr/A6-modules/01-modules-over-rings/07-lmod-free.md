@@ -78,7 +78,7 @@ $$
 (@eq:lmod-cuntz gereğince). Yani $R \cong R^2$ ve izomorfizma $r \mapsto (rs_1, rs_2)$, tersi $(r_1, r_2) \mapsto r_1t_1 + r_2t_2$ ile verilir. O zaman her $n \geq 1$ için $R^n = R^{n-1} \oplus R \cong R^{n-1} \oplus R^2 = R^{n+1}$ olur ve böylece bütün $m, n \geq 1$ için $R^m \cong R^n$ olur.
 :::
 
-@thm:lmod-ibn-division gereğince bu $R$ halkasının hiçbir bölme halkasına giden homomorfizması yoktur. Sonuç şunu söyler: $V$'nin bir tabanı, her biri bütünle bire bir eşleşen iki sonsuz yarıya bölünebilir. Halka bunu $R \cong R^2$ olarak görür. Sonlu $d$ boyutlu bir vektör uzayı için $\operatorname{End}_k(V) = M_d(k)$ olur ve $M_d(k)^m \cong M_d(k)^n$ eşitliği, $k$ üzerinde boyut sayımıyla $m = n$ olmasını gerektirir: $M_d(k)$-modüllerinin bir izomorfizması $k$-doğrusaldır ve iki tarafın boyutları $d^2m$ ve $d^2n$'dir. Aynı sayım $D$ üzerinde $M_d(D)$ için de çalışır.
+@thm:lmod-ibn-division gereğince bu $R$ halkasının hiçbir bölme halkasına giden homomorfizması yoktur. Sonuç şunu söyler: $V$'nin bir tabanı, her biri bütünle birebir eşleşen iki sonsuz yarıya bölünebilir. Halka bunu $R \cong R^2$ olarak görür. Sonlu $d$ boyutlu bir vektör uzayı için $\operatorname{End}_k(V) = M_d(k)$ olur ve $M_d(k)^m \cong M_d(k)^n$ eşitliği, $k$ üzerinde boyut sayımıyla $m = n$ olmasını gerektirir: $M_d(k)$-modüllerinin bir izomorfizması $k$-doğrusaldır ve iki tarafın boyutları $d^2m$ ve $d^2n$'dir. Aynı sayım $D$ üzerinde $M_d(D)$ için de çalışır.
 
 ::: pitfall pit:lmod-rank (Değişmez taban sayısı olmadan rank)
 Değişmez taban sayısı olmayan bir halka üzerinde bir serbest modülün iyi tanımlı bir rankı yoktur ve tek yanlı tersi olan bir kare matris tersinir olmak zorunda değildir: $t_1s_1 = 1$ iken $s_1t_1 \neq 1$.

@@ -9,8 +9,8 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:nq-peano
-1. Hayır. Başlangıç olan 1, adımın bir değeridir, çünkü $1 = 0 + 1$ olur. Bu yüzden 2. aksiyom sağlanmaz. Tümevarım aksiyomu da sağlanmaz: $\{1, 2, 3, \dots\}$ kümesi 1'i içerir ve adım altında kapalıdır ama $\mathbb{N}$'nin tamamı değildir. Adım bire bir olduğu için 1. aksiyom sağlanır.
-2. $n$'den $s(n)$'ye geçen adımda. $(s(n), y)$'ye eşit olan bir $(s(m), g(w))$ ikilisi için $s(m) = s(n)$ olur ve bire birlikten $m = n$ çıkar. O zaman $n$'deki değer tektir, dolayısıyla $w = x$ ve $g(w) = g(x)$ olur.
+1. Hayır. Başlangıç olan 1, adımın bir değeridir, çünkü $1 = 0 + 1$ olur. Bu yüzden 2. aksiyom sağlanmaz. Tümevarım aksiyomu da sağlanmaz: $\{1, 2, 3, \dots\}$ kümesi 1'i içerir ve adım altında kapalıdır ama $\mathbb{N}$'nin tamamı değildir. Adım birebir olduğu için 1. aksiyom sağlanır.
+2. $n$'den $s(n)$'ye geçen adımda. $(s(n), y)$'ye eşit olan bir $(s(m), g(w))$ ikilisi için $s(m) = s(n)$ olur ve birebirlikten $m = n$ çıkar. O zaman $n$'deki değer tektir, dolayısıyla $w = x$ ve $g(w) = g(x)$ olur.
 3. $f(n) = 5 + 3n$: $f(0) = 5$ ve $f(n + 1) = f(n) + 3$.
 :::
 
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:nq-rat
 1. $2 \cdot 2 = 4$ ve $(-4) \cdot (-1) = 4$ olduğundan $(2, -4) \sim (-1, 2)$ olur. En sade biçim $(-1, 2)$'dir, yani $-\frac12$ sayısı.
 2. $\frac12 + \frac13 = \frac{1 \cdot 3 + 2 \cdot 1}{2 \cdot 3} = \frac56$. $\frac23 \cdot \frac94 = \frac{18}{12} = \frac32$.
-3. Döngüyü 2 kalanından başlatın: rakamlar $2, 8, 5, 7, 1, 4$ olur, sonra 2 kalanı geri gelir. Yani $\frac27 = 0.\overline{285714}$.
+3. Döngüyü 2 kalanından başlatın: basamaklar $2, 8, 5, 7, 1, 4$ olur, sonra 2 kalanı geri gelir. Yani $\frac27 = 0.\overline{285714}$.
 :::
 
 ::: answer chk:nq-gap
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:nq-lean
-1. 1. aksiyom, yani ardıl dönüşümünün bire bir olduğunu söyleyen aksiyom: `succ n = succ m` eşitliğinden `n = m` sonucunu verir.
+1. 1. aksiyom, yani ardıl dönüşümünün birebir olduğunu söyleyen aksiyom: `succ n = succ m` eşitliğinden `n = m` sonucunu verir.
 2. Hedef `add (succ m) (succ k) = succ (add m (succ k))` biçimindedir. `add_succ` ile yeniden yazma sol tarafı `succ (add (succ m) k)` yapar, sonra `ih` hipotezi uygulanır.
 3. `2` yazdırır. $10/(-4)$ bölümü en sade biçimde $-5/2$'dir. Payda `ℕ` tipinde olduğu için işaret paya girer.
 :::
@@ -53,11 +53,11 @@ reviewed_by: ""
 ## Çözümler
 
 ::: solution exr:nq-peano-or-not
-1. Evet. $x \mapsto 2x$ adımı bire birdir ve $2x = 1$ denkleminin 2'nin kuvvetleri arasında çözümü yoktur. 1'i içeren ve ikiyle çarpmaya göre kapalı olan bir küme, $\mathbb{N}$ içinde $n$ üzerinden tümevarımla, her $n$ için $2^n$'yi içerir.
-2. Hayır. 2. aksiyom sağlanmaz, çünkü $0 = s(-1)$. Tümevarım aksiyomu da sağlanmaz: $\mathbb{N}$, 0'ı içerir ve $s$ altında kapalıdır ama $\mathbb{N} \neq \mathbb{Z}$. Adım bire birdir.
-3. Hayır. Adım bire birdir ve 0 bir değer değildir, çünkü $n + 2 \geq 2$. Tümevarım aksiyomu sağlanmaz: çift sayılar 0'ı içerir ve $s$ altında kapalıdır.
+1. Evet. $x \mapsto 2x$ adımı birebirdir ve $2x = 1$ denkleminin 2'nin kuvvetleri arasında çözümü yoktur. 1'i içeren ve ikiyle çarpmaya göre kapalı olan bir küme, $\mathbb{N}$ içinde $n$ üzerinden tümevarımla, her $n$ için $2^n$'yi içerir.
+2. Hayır. 2. aksiyom sağlanmaz, çünkü $0 = s(-1)$. Tümevarım aksiyomu da sağlanmaz: $\mathbb{N}$, 0'ı içerir ve $s$ altında kapalıdır ama $\mathbb{N} \neq \mathbb{Z}$. Adım birebirdir.
+3. Hayır. Adım birebirdir ve 0 bir değer değildir, çünkü $n + 2 \geq 2$. Tümevarım aksiyomu sağlanmaz: çift sayılar 0'ı içerir ve $s$ altında kapalıdır.
 4. Hayır. 2. aksiyom sağlanmaz, çünkü $s(0) = 0$. Diğer iki aksiyom sağlanır.
-5. Hayır. 2. aksiyom sağlanmaz, çünkü $s(0) = 1$, tümevarım aksiyomu da sağlanmaz, çünkü $\{1, 2, 3, \dots\}$ 1'i içerir ve $s$ altında kapalıdır. Adım bire birdir.
+5. Hayır. 2. aksiyom sağlanmaz, çünkü $s(0) = 1$, tümevarım aksiyomu da sağlanmaz, çünkü $\{1, 2, 3, \dots\}$ 1'i içerir ve $s$ altında kapalıdır. Adım birebirdir.
 :::
 
 ::: solution exr:nq-compute-recursion
@@ -158,7 +158,7 @@ theorem succ_mul (m n : MyNat) : mul (succ m) n = add (mul m n) n := by
 
 ::: hint exr:nq-decimals-rational
 1. Noktayı $l$ basamak kaydırmak $10^l x = B + x$ verir.
-2. $y = 10^k x - A$ olsun; burada $A$, $a_1 \cdots a_k$ rakamlarından oluşan sayıdır. O zaman $y$ ilk basamaktan itibaren tekrar eder, dolayısıyla $x = \frac{A + y}{10^k}$.
+2. $y = 10^k x - A$ olsun; burada $A$, $a_1 \cdots a_k$ basamaklarından oluşan sayıdır. O zaman $y$ ilk basamaktan itibaren tekrar eder, dolayısıyla $x = \frac{A + y}{10^k}$.
 3. Bir yön 2. maddedir, öbür yön ise @prop:nq-decimal-repeats önermesidir. Formül $0.\overline{9} = \frac{9}{9} = 1$ verir ve bu @chk:nq-reals ile uyuşur.
 :::
 
@@ -187,17 +187,17 @@ theorem add_right_cancel' (m n k : MyNat) (h : add m k = add n k) : m = n := by
     exact MyNat.succ.inj h
 ```
 
-Adımda `h`, `succ (add m j) = succ (add n j)` der ve `MyNat.succ.inj` `succ`'ı kaldırır. Lemma, ardılın bire bir olmasıdır; yani @def:peano-system içindeki 1. aksiyomdur.
+Adımda `h`, `succ (add m j) = succ (add n j)` der ve `MyNat.succ.inj` `succ`'ı kaldırır. Lemma, ardılın birebir olmasıdır; yani @def:peano-system içindeki 1. aksiyomdur.
 :::
 
 ::: hint exr:nq-peano-unique
 1. Teoremi $X = P'$, $a = z'$ ve $g = s'$ ile kullanın.
-2. Bire bir: $n$ üzerinde tümevarımla, her $m$ için $\varphi(m) = \varphi(n)$ eşitliğinin $m = n$ verdiğini ispatlayın. $m$ için @lem:nq-zero-or-successor lemmasını ve ikinci sistemin 1. ve 2. aksiyomlarını kullanın. Örten: $\varphi$'nin görüntüsü $z'$'yü içerir ve $s'$ altında kapalıdır.
+2. Birebir: $n$ üzerinde tümevarımla, her $m$ için $\varphi(m) = \varphi(n)$ eşitliğinin $m = n$ verdiğini ispatlayın. $m$ için @lem:nq-zero-or-successor lemmasını ve ikinci sistemin 1. ve 2. aksiyomlarını kullanın. Örten: $\varphi$'nin görüntüsü $z'$'yü içerir ve $s'$ altında kapalıdır.
 3. $n$ üzerinde tümevarım: $\varphi(m + s(n)) = s'(\varphi(m + n)) = s'(\varphi(m) + \varphi(n)) = \varphi(m) + s'(\varphi(n)) = \varphi(m) + \varphi(s(n))$. Çarpımlar için ispat, toplamlar kullanılarak aynı biçimde yürür.
 :::
 
 ::: hint exr:nq-ordered-field-contains-q
 1. $1 < 0$ ise $-1$ ekleyerek $0 < -1$ bulun; böylece $0 \leq (-1)(-1) = 1$ olur ve bu $1 < 0$ ile çelişir.
 2. Önce $\iota(m + n) = \iota(m) + \iota(n)$, sonra $\iota(mn) = \iota(m)\iota(n)$ ve $\iota(n) \geq 0$ olduğunu tümevarımla ispatlayın. $m < n$ ise $n = m + s(k)$ olur ve $\iota(n) = \iota(m) + \iota(k) + 1 > \iota(m)$.
-3. $a + d = b + c$ ise $\iota(a) + \iota(d) = \iota(b) + \iota(c)$ olur, dolayısıyla $\iota(a) - \iota(b) = \iota(c) - \iota(d)$. $b, d \neq 0$ olmak üzere $ad = bc$ ise $\mathbb{Z}$ üzerindeki bire birlikten $\iota(b), \iota(d) \neq 0$ olur ve $\iota(a)\iota(b)^{-1} = \iota(c)\iota(d)^{-1}$.
+3. $a + d = b + c$ ise $\iota(a) + \iota(d) = \iota(b) + \iota(c)$ olur, dolayısıyla $\iota(a) - \iota(b) = \iota(c) - \iota(d)$. $b, d \neq 0$ olmak üzere $ad = bc$ ise $\mathbb{Z}$ üzerindeki birebirlikten $\iota(b), \iota(d) \neq 0$ olur ve $\iota(a)\iota(b)^{-1} = \iota(c)\iota(d)^{-1}$.
 :::

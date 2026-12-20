@@ -9,7 +9,7 @@ reviewed_by: ""
 Şimdiye kadar önce bölge geldi, sınırı ardından geldi. Birçok problemde önce kapalı bir eğri gelir ve onun çevrelediği bölge hakkında soru sorarız. Bunun için eğrinin kendisini kesmemesi gerekir.
 
 ::: definition def:simple-closed-curve (Basit kapalı eğri)
-$\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ olan ve $[a, b)$ üzerinde bire bir olan bir $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ eğrisine **basit kapalı eğri** (simple closed curve) denir.
+$\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ olan ve $[a, b)$ üzerinde birebir olan bir $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ eğrisine **basit kapalı eğri** (simple closed curve) denir.
 :::
 
 Çember, dikdörtgenin sınırı ve dışbükey bir çokgenin sınırı basit kapalı eğrilerdir. Sekiz şekli kapalı bir eğridir ama basit değildir, çünkü merkezinden iki kez geçer.

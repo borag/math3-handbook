@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$a_n$ sayı dizisi, $|a_n - a|$ küçüldüğünde ve küçük kaldığında $a$'ya yakınsar. $X_n$ rastgele değişken dizisi, $\Omega$ üzerinde tanımlı fonksiyonlardan oluşan bir dizidir ve her $\omega$ sonucu için $X_n(\omega)$ sayı dizisini elde ederiz. Her $\omega$ için $X_n(\omega) \to X(\omega)$ olmasını isteyebiliriz. Yazı tura atmada bu istek fazladır. “Hep yazı” sonucu $\Omega$ içindedir ve bu sonuç için tura oranı her $n$ için 0'dır. Yani tura oranı her sonuçta $\frac12$'ye yakınsamaz. Çoğu sonuçta yakınsar ve bunu hangi anlamda söylediğimizi kesinleştirmemiz gerekir. Olasılık kuramı üç tür yakınsama kullanır ve bu kısım onları tanımlar.
+$a_n$ sayı dizisi, $|a_n - a|$ küçüldüğünde ve küçük kaldığında $a$'ya yakınsar. $X_n$ rastgele değişken dizisi, $\Omega$ üzerinde tanımlı fonksiyonlardan oluşan bir dizidir ve her $\omega$ sonucu için $X_n(\omega)$ sayı dizisini elde ederiz. Her $\omega$ için $X_n(\omega) \to X(\omega)$ olmasını isteyebiliriz. Yazı tura atmada bu istek fazladır. “Hep yazı” sonucu $\Omega$ içindedir ve bu sonuç için tura oranı her $n$ için 0'dır. Yani tura oranı her sonuçta $\frac12$'ye yakınsamaz. Çoğu sonuçta yakınsar ve bunu hangi anlamda söylediğimizi kesinleştirmemiz gerekir. Olasılık teorisi üç tür yakınsama kullanır ve bu kısım onları tanımlar.
 
 ## Olasılıkta yakınsama
 

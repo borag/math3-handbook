@@ -16,7 +16,7 @@ Karmaşık sayılar üzerinde teorem geçersizdir ve @exr:xtr-hesse ile gösteri
 
 ## Buradan nereye
 
-Bölüm 5'teki güvercin yuvası argümanları çoğu zaman ekstremal bir seçimle başlar. Bölüm 9'daki çizge problemleri de en uzun yolları ve derecesi en büyük köşeleri tekrar tekrar kullanır. D3 Çizge Kuramı kitabında en uzun yol, Hamilton döngüsü için ilk koşulları verir.
+Bölüm 5'teki güvercin yuvası argümanları çoğu zaman ekstremal bir seçimle başlar. Bölüm 9'daki çizge problemleri de en uzun yolları ve derecesi en büyük köşeleri tekrar tekrar kullanır. D3 Çizge Teorisi kitabında en uzun yol, Hamilton döngüsü için ilk koşulları verir.
 
 Hesaplamalı geometride en yakın nokta çifti $O(n \log n)$ zamanda bulunabilir. @exr:xtr-empty-circle ile gösterilen boş çember, her üçgeninin boş bir çemberi olduğu Delaunay üçgenlemesine giden ilk adımdır. Kısım 5'teki toplam uzunluğu en küçük olan eşleme bir atama problemidir. Doğrusal programlama ve Macar yöntemi onu polinom zamanda bulur. Kesişme giderme süreci ise yalnızca kesişmeyen bir eşleme verir.
 

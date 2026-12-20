@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ayrık bir tekil nokta yakınında holomorf bir fonksiyonun Laurent serisi vardır. Fonksiyonun bu noktanın çevresindeki küçük bir çember üzerindeki integrali, serinin yalnızca bir katsayısını, yani $1/(z - a)$ teriminin katsayısını korur. Bu sayı rezidüdür. Rezidü teoremi şunu söyler: kapalı bir eğri boyunca integral, içerideki rezidülerin toplamının $2\pi i$ katıdır ve her rezidü eğrinin indisiyle sayılır. Böylece bir integral, cebirle bulunan birkaç sayının toplamına dönüşür.
+Yalıtılmış bir tekil nokta yakınında holomorf bir fonksiyonun Laurent serisi vardır. Fonksiyonun bu noktanın çevresindeki küçük bir çember üzerindeki integrali, serinin yalnızca bir katsayısını, yani $1/(z - a)$ teriminin katsayısını korur. Bu sayı rezidüdür. Rezidü teoremi şunu söyler: kapalı bir eğri boyunca integral, içerideki rezidülerin toplamının $2\pi i$ katıdır ve her rezidü eğrinin indisiyle sayılır. Böylece bir integral, cebirle bulunan birkaç sayının toplamına dönüşür.
 
 Teorem, N1 yöntemlerinin ulaşamadığı gerçek integraller ve toplamlar için bir araçtır. @fig:res-opening ilk örneği gösteriyor. $1/(1 + x^4)$ fonksiyonunun gerçek doğru üzerindeki integrali büyük bir yarım çemberle kapatılır. Bu yarım çember dört kutuptan ikisini içine alır. Yarım çember üzerindeki integral $0$'a yakınsar ve iki rezidü $\pi/\sqrt2$ değerini verir.
 

@@ -20,7 +20,7 @@ Galois köklü ifadeleri gruplarla ilişkilendirdi. Bir $\sqrt[k]{a}$ kök alma 
 
 ## Formülü olmayan bir beşinci dereceden polinom
 
-$f(x) = x^5 - 4x + 2$ olsun. Akıl yürütmenin grup kuramı kısmını gösteririz ve cisim kuramından kullandığı iki olguyu ifade ederiz.
+$f(x) = x^5 - 4x + 2$ olsun. Akıl yürütmenin grup teorisi kısmını gösteririz ve cisim teorisinden kullandığı iki olguyu ifade ederiz.
 
 *Polinom indirgenemezdir.* Eisenstein ölçütünü kullanırız. $h$ tam sayı katsayılı bir polinom olsun ve $p$, $h$'nin baş katsayı dışındaki her katsayısını bölen bir asal olsun. $p$ baş katsayıyı bölmüyorsa ve $p^2$ sabit terimi bölmüyorsa $h$, $\mathbb{Q}$ üzerinde daha düşük dereceli polinomların çarpımına ayrılmaz. $f$ için $p = 2$ alın: 2, $-4$'ü ve $2$'yi böler, $4$ ise $2$'yi bölmez.
 

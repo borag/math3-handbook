@@ -63,11 +63,11 @@ $V_1, \dots, V_k$, $F$ üzerinde vektör uzayları olsun. Bunların **dış dire
 Bir vektör uzayının her kuralı eleman eleman geçerlidir, bu yüzden dış direkt toplam, sıfırı $(0, \dots, 0)$ olan bir vektör uzayıdır. $F^n$ uzayı, $F$'nin $n$ kopyasının dış direkt toplamıdır. $\mathcal{B}_j$, $V_j$'nin bir tabanı ise bir elemanı $\mathcal{B}_j$'den, bütün öteki elemanları $0$ olan listeler bir taban oluşturur. Dolayısıyla boyut $\dim V_1 + \dots + \dim V_k$ olur.
 
 ::: proposition prop:inv-internal-external (İç ve dış toplamlar)
-$V_1, \dots, V_k$, $V$'nin alt uzayları olsun. Dış direkt toplamdan $V$'ye giden $\sigma(v_1, \dots, v_k) = v_1 + \dots + v_k$ dönüşümü doğrusaldır ve görüntüsü $V_1 + \dots + V_k$'dir. Bu dönüşüm, ancak ve ancak $V_1 + \dots + V_k$ toplamı direkt olduğunda bire birdir.
+$V_1, \dots, V_k$, $V$'nin alt uzayları olsun. Dış direkt toplamdan $V$'ye giden $\sigma(v_1, \dots, v_k) = v_1 + \dots + v_k$ dönüşümü doğrusaldır ve görüntüsü $V_1 + \dots + V_k$'dir. Bu dönüşüm, ancak ve ancak $V_1 + \dots + V_k$ toplamı direkt olduğunda birebirdir.
 :::
 
 ::: proof
-$V$'deki toplama doğrusal olduğu için dönüşüm doğrusaldır. Görüntüsü, bütün $v_1 + \dots + v_k$ toplamlarının kümesidir. Çekirdeği, $v_1 + \dots + v_k = 0$ olan listelerin kümesidir. Bir doğrusal dönüşüm ancak ve ancak çekirdeği $\{0\}$ ise bire birdir ve çekirdek ancak ve ancak test 2 geçerliyse $\{0\}$'dır.
+$V$'deki toplama doğrusal olduğu için dönüşüm doğrusaldır. Görüntüsü, bütün $v_1 + \dots + v_k$ toplamlarının kümesidir. Çekirdeği, $v_1 + \dots + v_k = 0$ olan listelerin kümesidir. Bir doğrusal dönüşüm ancak ve ancak çekirdeği $\{0\}$ ise birebirdir ve çekirdek ancak ve ancak test 2 geçerliyse $\{0\}$'dır.
 :::
 
 Demek ki alt uzayların direkt toplamı, $\sigma$ dönüşümü aracılığıyla dış direkt toplamın bir kopyasıdır. İkisine de aynı $\oplus$ simgesinin verilmesinin nedeni budur. Kitabın geri kalanında hangisini kastettiğimizi bağlam söyler.

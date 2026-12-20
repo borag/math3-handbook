@@ -43,7 +43,7 @@ $\pi_N : G \to G/N$ bölüm dönüşümünün çekirdeği $N$'dir ve $N$, $K$'yi
 ## Bir bölüm grubunun alt grupları
 
 ::: theorem thm:hom-correspondence (Karşılık teoremi)
-$N$, $G$'nin normal bir alt grubu olsun ve bölüm dönüşümü $\pi : G \to G/N$ olsun. $H \mapsto H/N = \pi(H)$ dönüşümü, $N$'yi içeren $G$'nin $H$ alt gruplarından $G/N$'nin alt gruplarına bire bir örten bir fonksiyondur. Tersi, $G/N$'nin bir $\bar H$ alt grubunu $\pi^{-1}(\bar H)$'ye götürür. Bu karşılık içerme ilişkisini korur, indeksi korur, yani $[G : H] = [G/N : H/N]$ olur, ve $H$, ancak ve ancak $H/N$, $G/N$ içinde normalse $G$ içinde normaldir.
+$N$, $G$'nin normal bir alt grubu olsun ve bölüm dönüşümü $\pi : G \to G/N$ olsun. $H \mapsto H/N = \pi(H)$ dönüşümü, $N$'yi içeren $G$'nin $H$ alt gruplarından $G/N$'nin alt gruplarına birebir örten bir fonksiyondur. Tersi, $G/N$'nin bir $\bar H$ alt grubunu $\pi^{-1}(\bar H)$'ye götürür. Bu karşılık içerme ilişkisini korur, indeksi korur, yani $[G : H] = [G/N : H/N]$ olur, ve $H$, ancak ve ancak $H/N$, $G/N$ içinde normalse $G$ içinde normaldir.
 :::
 
 İspat @exr:hom-correspondence-proof alıştırmasındadır. Durumu @fig:hom-correspondence içindeki resim gösterir. $\mathbb{Z}/24$ içinde $N = \langle 4 \rangle$'in üstünde üç alt grup vardır: $\langle 4 \rangle$, $\langle 2 \rangle$ ve $\langle 1 \rangle$. $\mathbb{Z}/4$ bölüm grubunun da bir zincir oluşturan tam olarak üç alt grubu vardır. $\mathbb{Z}/24$ kafesinin geri kalanı bölüm grubunda görünmez.

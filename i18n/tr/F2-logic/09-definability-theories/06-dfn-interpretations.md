@@ -19,7 +19,7 @@ $\mathfrak{A}$ bir $\mathcal{L}$-yapısı ve $\mathfrak{B}$ bir $\mathcal{L}'$-y
 2. $D$ üzerinde bir denklik bağıntısı olan $E$'yi tanımlayan bir $\varepsilon(\bar{x}, \bar{y})$ formülü;
 3. $\mathcal{L}'$'nin argüman sayısı $k$ olan her $R$ bağıntı sembolü için, $D$ üzerindeki doğruluğu yalnızca $E$'nin sınıflarına bağlı olan bir $\varphi_R(\bar{x}_1, \dots, \bar{x}_k)$ formülü;
 
-bunlarla birlikte, her $\bar{a}_i \in D$ için ancak ve ancak $\mathfrak{B} \models R[h[\bar{a}_1], \dots, h[\bar{a}_k]]$ ise $\mathfrak{A} \models \varphi_R[\bar{a}_1, \dots, \bar{a}_k]$ olacak biçimde, $D / E$ kümesinden $B$ üzerine bire bir örten bir $h$ fonksiyonu. Burada $[\bar{a}]$, $\bar{a}$'nın sınıfıdır. Bu durumda $\mathfrak{B}$, $\mathfrak{A}$ içinde *yorumlanabilir*dir.
+bunlarla birlikte, her $\bar{a}_i \in D$ için ancak ve ancak $\mathfrak{B} \models R[h[\bar{a}_1], \dots, h[\bar{a}_k]]$ ise $\mathfrak{A} \models \varphi_R[\bar{a}_1, \dots, \bar{a}_k]$ olacak biçimde, $D / E$ kümesinden $B$ üzerine birebir örten bir $h$ fonksiyonu. Burada $[\bar{a}]$, $\bar{a}$'nın sınıfıdır. Bu durumda $\mathfrak{B}$, $\mathfrak{A}$ içinde *yorumlanabilir*dir.
 :::
 
 Formüller, $\mathfrak{A}$ içinde $\mathfrak{B}$'nin bir kopyasını kurar: evren $D / E$ bölümüdür ve bağıntılar $\varphi_R$ ile tanımlananlardır. $h$ dönüşümü, bu kopyanın $\mathfrak{B}$'ye izomorf olduğunu söyler.
@@ -33,7 +33,7 @@ Toplamanın grafiği $x_1 + y_1 + z_2 = x_2 + y_2 + z_1$ ile tanımlanır; bu, $
 $$
 x_1 y_1 + x_2 y_2 + z_2 = x_1 y_2 + x_2 y_1 + z_1 ,
 $$
-ile tanımlanır; bu, $(x_1 - x_2)(y_1 - y_2) = (x_1 y_1 + x_2 y_2) - (x_1 y_2 + x_2 y_1)$ eşitliğinden gelir. Sıralama $\exists w \, (\neg (w = w + w) \wedge x_1 + y_2 + w = x_2 + y_1)$ ile tanımlanır; bu, $x_1 - x_2 < y_1 - y_2$ demektir. $h[(a, b)] = a - b$ dönüşümü $D / E$ kümesinden $\mathbb{Z}$ üzerine bire bir örtendir ve geri kalanını F1 kontrol etti. @fig:dfn-interpretation sınıfları gösteriyor.
+ile tanımlanır; bu, $(x_1 - x_2)(y_1 - y_2) = (x_1 y_1 + x_2 y_2) - (x_1 y_2 + x_2 y_1)$ eşitliğinden gelir. Sıralama $\exists w \, (\neg (w = w + w) \wedge x_1 + y_2 + w = x_2 + y_1)$ ile tanımlanır; bu, $x_1 - x_2 < y_1 - y_2$ demektir. $h[(a, b)] = a - b$ dönüşümü $D / E$ kümesinden $\mathbb{Z}$ üzerine birebir örtendir ve geri kalanını F1 kontrol etti. @fig:dfn-interpretation sınıfları gösteriyor.
 :::
 
 ::: figure fig:dfn-interpretation {fig=f2-dfn-interpretation width=0.9}
@@ -69,7 +69,7 @@ $$
 :::
 
 ::: proof
-$\psi$ üzerinde tümevarım yaparız. $y_i = y_j$ için, $[\bar{a}_i]$ ve $[\bar{a}_j]$ sınıfları ancak ve ancak $\varepsilon$ sağlanıyorsa eşittir ve $h$ bire birdir. $R$ için bu, @def:dfn-interpretation içindeki $\varphi_R$ koşuludur. Bağlaçlar hemen çıkar. $\exists y \, \psi$ için: sol taraf, $\psi$'yi sağlayan bir $b \in B$ olduğunda doğrudur. $h$ örten olduğundan bir $\bar{a} \in D$ için $b = h[\bar{a}]$ olur ve tümevarımla bu, sağ taraftır. $\forall$ durumu aynıdır.
+$\psi$ üzerinde tümevarım yaparız. $y_i = y_j$ için, $[\bar{a}_i]$ ve $[\bar{a}_j]$ sınıfları ancak ve ancak $\varepsilon$ sağlanıyorsa eşittir ve $h$ birebirdir. $R$ için bu, @def:dfn-interpretation içindeki $\varphi_R$ koşuludur. Bağlaçlar hemen çıkar. $\exists y \, \psi$ için: sol taraf, $\psi$'yi sağlayan bir $b \in B$ olduğunda doğrudur. $h$ örten olduğundan bir $\bar{a} \in D$ için $b = h[\bar{a}]$ olur ve tümevarımla bu, sağ taraftır. $\forall$ durumu aynıdır.
 :::
 
 $\sigma \mapsto \sigma^*$ çevirisi, yorumun sonlu sayıdaki formüllerinden bir program tarafından hesaplanır. Bu yüzden $\operatorname{Th}(\mathfrak{A})$ için karar veren bir program, $\operatorname{Th}(\mathfrak{B})$ için karar veren bir program verir: $\sigma$'yı çevirin, sonra $\sigma^*$ hakkında karar verin. Ters yönde okursak: $\operatorname{Th}(\mathfrak{B})$ karar verilebilir değilse $\operatorname{Th}(\mathfrak{A})$ da karar verilebilir değildir. F5 bunu kesinleştirir ve biz onu bu biçimiyle kullanırız.

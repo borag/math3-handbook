@@ -14,7 +14,7 @@ S. Gershgorin disklerini 1931'de yayımladı [@gershgorin1931]. Kesin olarak kö
 
 ## Buradan nereye
 
-Bölüm 14, algoritmaları değerlendirmek için @sec:man-perturbation içindeki sınırları ve Lanczos yöntemini açıklamak için @cor:man-interlacing içindeki iç içe geçmeyi kullanır. N2'de ve fonksiyonel analizde, spektral yarıçap ile @prop:man-neumann içindeki Neumann serisi Banach uzaylarındaki sınırlı operatörler için de geçerlidir ve @thm:man-gelfand bir Banach cebirleri teoremine dönüşür. Büyük bir bağlantı matrisinin Perron vektörü, web sayfalarının PageRank'idir. Nüfus modellerinde bir Leslie matrisinin Perron kökü büyüme hızıdır. @sec:man-markov içindeki spektral aralık, genişletici çizgeler kuramının ve karışma sürelerinin başlangıcıdır [@levin2017]. @exr:man-huang alıştırması, kısa bir iç içe geçme akıl yürütmesinin ne kadar ileriye ulaşabildiğini gösterir.
+Bölüm 14, algoritmaları değerlendirmek için @sec:man-perturbation içindeki sınırları ve Lanczos yöntemini açıklamak için @cor:man-interlacing içindeki iç içe geçmeyi kullanır. N2'de ve fonksiyonel analizde, spektral yarıçap ile @prop:man-neumann içindeki Neumann serisi Banach uzaylarındaki sınırlı operatörler için de geçerlidir ve @thm:man-gelfand bir Banach cebirleri teoremine dönüşür. Büyük bir bağlantı matrisinin Perron vektörü, web sayfalarının PageRank'idir. Nüfus modellerinde bir Leslie matrisinin Perron kökü büyüme hızıdır. @sec:man-markov içindeki spektral aralık, genişletici çizgeler teorisinin ve karışma sürelerinin başlangıcıdır [@levin2017]. @exr:man-huang alıştırması, kısa bir iç içe geçme akıl yürütmesinin ne kadar ileriye ulaşabildiğini gösterir.
 
 ## Başka kitaplar
 

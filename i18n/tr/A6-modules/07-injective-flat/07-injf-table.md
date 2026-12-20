@@ -8,10 +8,10 @@ reviewed_by: ""
 
 ## Üç tür modül
 
-@fig:injf-dual-triangles, bu bölümün ve Bölüm 3'ün üç özelliğini yan yana koyuyor. Bir projektif modül, dönüşümleri örten dönüşümler boyunca kaldırır. Bir injektif modül, dönüşümleri bire bir dönüşümler boyunca genişletir. Bir düz modül ise tensörlemeden sonra bire bir dönüşümleri bire bir tutar. Her tür için $\operatorname{Hom}_R(P, -)$, $\operatorname{Hom}_R(-, E)$ ve $- \otimes_R N$ funktörlerinden biri tam olur.
+@fig:injf-dual-triangles, bu bölümün ve Bölüm 3'ün üç özelliğini yan yana koyuyor. Bir projektif modül, dönüşümleri örten dönüşümler boyunca kaldırır. Bir injektif modül, dönüşümleri birebir dönüşümler boyunca genişletir. Bir düz modül ise tensörlemeden sonra birebir dönüşümleri birebir tutar. Her tür için $\operatorname{Hom}_R(P, -)$, $\operatorname{Hom}_R(-, E)$ ve $- \otimes_R N$ funktörlerinden biri tam olur.
 
 ::: figure fig:injf-dual-triangles {fig=a6-injf-dual-triangles width=0.95}
-Bir modülün üç özelliği. (a) $P$ projektiftir: her $P \to C$ dönüşümü, her örten $B \to C$ dönüşümü boyunca kaldırılır. (b) $E$ injektiftir: her $A \to E$ dönüşümü, her bire bir $A \to B$ dönüşümü boyunca genişler. (c) $N$ düzdür: her bire bir $A \to B$ dönüşümü, $- \otimes N$ işleminden sonra da bire bir kalır.
+Bir modülün üç özelliği. (a) $P$ projektiftir: her $P \to C$ dönüşümü, her örten $B \to C$ dönüşümü boyunca kaldırılır. (b) $E$ injektiftir: her $A \to E$ dönüşümü, her birebir $A \to B$ dönüşümü boyunca genişler. (c) $N$ düzdür: her birebir $A \to B$ dönüşümü, $- \otimes N$ işleminden sonra da birebir kalır.
 :::
 
 Her projektif modül düzdür (@prop:injf-projective-flat). Değişmeli bir halka üzerinde $N$, ancak ve ancak $N^+$ injektif ise düzdür (@prop:injf-lambek). Bir esas ideal bölgesi üzerinde bu üç özelliği test etmek kolaydır. Sonlu üreteçli bir modül, ancak ve ancak serbest ise projektiftir (@thm:proj-pid-free). Bir modül, ancak ve ancak burulması yoksa düzdür (@thm:injf-flat-torsion-free), ancak ve ancak bölünebilir ise injektiftir (@thm:injf-pid-divisible). $\mathbb{Z}$ üzerinde her projektif modül serbesttir, çünkü serbest bir grubun alt grubudur ve serbest bir Abel grubunun alt grubu serbesttir [@rotman1995, Bölüm 10].

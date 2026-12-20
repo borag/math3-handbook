@@ -11,7 +11,7 @@ Kısım 9.1'deki at nalı elle kurulmuştu. Bu kısım, tek bir kuadratik formü
 ## Dönüşüm
 
 ::: definition def:hors-henon-map (Hénon dönüşümü)
-Gerçel $a$ ve $b \ne 0$ için **Hénon dönüşümü** (Hénon map) şudur:
+Gerçek $a$ ve $b \ne 0$ için **Hénon dönüşümü** (Hénon map) şudur:
 $$ H(x, y) = (1 - a x^2 + y, \ b x) , \qquad H^{-1}(x, y) = \Big( \frac{y}{b}, \ x - 1 + \frac{a y^2}{b^2} \Big) . $$ {#eq:hors-henon}
 :::
 
@@ -45,7 +45,7 @@ $s \in \Sigma_2^{\mathbb{Z}}$ seçin. $s_k = 0$ ise $\epsilon_k = -1$, $s_k = 1$
 $$ T_s(u)_k = \epsilon_k \sqrt{a - u_{k+1} + b u_{k-1}} . $$ {#eq:hors-contraction}
 $u \in X_s$ için kökün içindeki sayı $a - \beta R = m^2$ ile $a + \beta R = R^2$ arasındadır, dolayısıyla $T_s$, $X_s$'yi kendi içine gönderir. $\lvert \sqrt{A} - \sqrt{B} \rvert = \lvert A - B \rvert / (\sqrt{A} + \sqrt{B}) \le \lvert A - B \rvert / (2m)$ eşitsizliğinden $\lVert T_s(u) - T_s(u') \rVert \le \theta \lVert u - u' \rVert$ elde ederiz. @thm:cmap-banach gereğince $T_s$'nin $X_s$ içinde tek bir sabit noktası vardır.
 
-$T_s$'nin $X_s$ içindeki bir sabit noktası @eq:hors-henon-recurrence bağıntısını sağlar, yani işaretleri $s$ olan ve $Q$ içinde kalan bir yörüngedir. Tersine, işaretleri $s$ olan ve $Q$ içinde kalan bir yörünge @eq:hors-floor gereğince $X_s$ içindedir ve $T_s$'nin bir sabit noktasıdır. Demek ki $h$ bire bir örtendir. $F(z)$ noktasının kodu, $z$ noktasının kaydırılmış kodudur, dolayısıyla $h \circ F = \sigma \circ h$ olur. Her $u_k$, $z$'nin sürekli bir fonksiyonudur ve $\Lambda_F$ üzerinde sıfır olmaz. Bu yüzden her $h(z)_k$ yerel olarak sabittir ve $h$ süreklidir. $\Lambda_F = \bigcap_k F^{-k}(Q)$ kümesi kapalı ve sınırlıdır, yani kompakttır; dolayısıyla $h$ bir homeomorfizmadır.
+$T_s$'nin $X_s$ içindeki bir sabit noktası @eq:hors-henon-recurrence bağıntısını sağlar, yani işaretleri $s$ olan ve $Q$ içinde kalan bir yörüngedir. Tersine, işaretleri $s$ olan ve $Q$ içinde kalan bir yörünge @eq:hors-floor gereğince $X_s$ içindedir ve $T_s$'nin bir sabit noktasıdır. Demek ki $h$ birebir örtendir. $F(z)$ noktasının kodu, $z$ noktasının kaydırılmış kodudur, dolayısıyla $h \circ F = \sigma \circ h$ olur. Her $u_k$, $z$'nin sürekli bir fonksiyonudur ve $\Lambda_F$ üzerinde sıfır olmaz. Bu yüzden her $h(z)_k$ yerel olarak sabittir ve $h$ süreklidir. $\Lambda_F = \bigcap_k F^{-k}(Q)$ kümesi kapalı ve sınırlıdır, yani kompakttır; dolayısıyla $h$ bir homeomorfizmadır.
 
 Hiperbolikliği göstermek için @prop:hors-cones kullanın. Türevler şunlardır:
 $$ DF(u, w) = \begin{pmatrix} -2u & b \\ 1 & 0 \end{pmatrix} , \qquad DF^{-1}(u, w) = \begin{pmatrix} 0 & 1 \\ 1/b & 2w/b \end{pmatrix} . $$
@@ -74,7 +74,7 @@ $a = 5$, $b = 0.3$ için $F$ dönüşümünün koni testi. (a) $Q$ karesi, $\Lam
 
 $a = 5$ ve $b = 0.3$ için $0$ ve $1$ kodları, $u^2 + (1 - b) u - a = 0$ denkleminin kökleri olan $u = -2.61329$ ve $u = 1.91329$ sabit noktalarını verir. $01$ kodu, $u_0 = -1.80232$ ve $u_1 = 2.50232$ olan $2$ periyotlu yörüngeyi, $001$ kodu ise $(-2.65265, -1.22687, 2.69900)$ yörüngesini verir. Bütün artıklar $10^{-15}$'in altındadır. Program $2^n$ kodun hepsini tarayarak, her $n \le 12$ için $F^n(z) = z$ olan $2^n$ farklı nokta bulur; @prop:symb-two-sided önermesi de bunu öngörür.
 
-İkinci algoritma, $Q$'yu kutulara bölüp her kutuyu ileri ve geri izleyerek, bir toleransa kadar $\Lambda_F$ kümesinin kendisini bulur.
+İkinci algoritma, $Q$'yu kutulara bölüp her kutuyu ileri ve geri izleyerek, bir tolerans farkıyla $\Lambda_F$ kümesinin kendisini bulur.
 
 ::: algorithm alg:hors-henon (Hayatta kalan kutular)
 1. $Q$ kutusuyla başlayın.
@@ -95,7 +95,7 @@ $a$, @eq:hors-threshold koşulunu sağlasın ve $\varphi \colon \mathbb{R}^2 \to
 :::
 
 ::: proof
-$R'^2 = a + \beta R' + \varepsilon$ ve $m'^2 = a - \beta R' - \varepsilon$ olsun. Küçük $\varepsilon$ için hâlâ $\varepsilon < \lvert b \rvert$ ve $\theta' = (\beta + \varepsilon)/(2m') < 1$ olur, çünkü ikisi de $\varepsilon = 0$ iken sağlanır. $G$ bire birdir: $G(u, w)$ önce $u$'yu verir, sonra $b w + \varphi(u, w)$ değerini verir; bu değer, $\lvert \partial_w \varphi \rvert < \lvert b \rvert$ olduğundan $w$'ya göre kesin monotondur. $Q' = [-R', R']^2$ olsun ve $\Lambda_G$, yörüngeleri $Q'$ içinde kalan noktaların kümesi olsun. @thm:hors-henon ispatını şu $T_s$ ile tekrarlayın:
+$R'^2 = a + \beta R' + \varepsilon$ ve $m'^2 = a - \beta R' - \varepsilon$ olsun. Küçük $\varepsilon$ için hâlâ $\varepsilon < \lvert b \rvert$ ve $\theta' = (\beta + \varepsilon)/(2m') < 1$ olur, çünkü ikisi de $\varepsilon = 0$ iken sağlanır. $G$ birebirdir: $G(u, w)$ önce $u$'yu verir, sonra $b w + \varphi(u, w)$ değerini verir; bu değer, $\lvert \partial_w \varphi \rvert < \lvert b \rvert$ olduğundan $w$'ya göre kesin monotondur. $Q' = [-R', R']^2$ olsun ve $\Lambda_G$, yörüngeleri $Q'$ içinde kalan noktaların kümesi olsun. @thm:hors-henon ispatını şu $T_s$ ile tekrarlayın:
 $$ T_s(u)_k = \epsilon_k \sqrt{a - u_{k+1} + b u_{k-1} + \varphi(u_k, u_{k-1})} . $$
 Kökün içindeki sayı $[m'^2, R'^2]$ aralığındadır ve $\varphi$'nin türevleri üzerindeki sınır, değişimine en çok $\varepsilon \lVert u - u' \rVert$ ekler. Böylece $T_s$, $\theta'$ sabitiyle bir büzülme dönüşümüdür.
 :::

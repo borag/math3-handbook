@@ -73,7 +73,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tfm-multiples-of-three
-1. Yeni bir $a$ rakamı $v$ sayısını $2v + a$ sayısına çevirir, bu yüzden $\delta(r, a) = 2r + a \bmod 3$ olur. Başlangıç durumu 0'dır ve kabul eden tek durum da 0'dır.
+1. Yeni bir $a$ basamağı $v$ sayısını $2v + a$ sayısına çevirir, bu yüzden $\delta(r, a) = 2r + a \bmod 3$ olur. Başlangıç durumu 0'dır ve kabul eden tek durum da 0'dır.
 2. Matrisin satırları $(1, 1, 0)$, $(1, 0, 1)$ ve $(0, 1, 1)$'dir. Matris simetriktir, satır toplamları 2'dir, izi 2'dir ve determinantı $-2$'dir, bu yüzden özdeğerleri $2$, $1$ ve $-1$'dir. Dolayısıyla $(A^n)_{00} = 2^n/3 + c + d(-1)^n$ olur ve $n = 0, 1$ için $c = 1/2$ ve $d = 1/6$ bulunur. Bu, çift $n$ için $(2^n + 2)/3$, tek $n$ için $(2^n + 1)/3$ eder.
 :::
 

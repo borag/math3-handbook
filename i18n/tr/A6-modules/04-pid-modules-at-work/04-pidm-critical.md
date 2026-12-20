@@ -37,7 +37,7 @@ $G$, $n \geq 2$ köşeli bağlantılı bir çizge olsun.
 
 1. Her $q$ köşesi için $\mathbb{Z}^n / L\mathbb{Z}^n \cong \mathbb{Z} \oplus \mathbb{Z}^{n-1}/L_q\mathbb{Z}^{n-1}$.
 2. $L_q$ pozitif tanımlıdır, dolayısıyla $\det L_q > 0$.
-3. $K(G)$ sonludur, mertebesi $\det L_q$'dur ve $\mathbb{Z}^n / L\mathbb{Z}^n$'nin burulma alt modülüdür. Bu yüzden izomorfizmaya kadar $q$'ya bağlı değildir.
+3. $K(G)$ sonludur, mertebesi $\det L_q$'dur ve $\mathbb{Z}^n / L\mathbb{Z}^n$'nin burulma alt modülüdür. Bu yüzden izomorfizma farkıyla $q$'ya bağlı değildir.
 :::
 
 ::: proof

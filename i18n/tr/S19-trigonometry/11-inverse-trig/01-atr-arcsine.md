@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sinüs bire bir değildir: birçok açının sinüsü aynıdır. S17'deki yatay doğru testine (@thm:finv-horizontal-line) göre sinüsün $\mathbb{R}$ üzerinde tersi yoktur. S17'de $x^2$ için yaptığımızı (@prop:finv-quadratic) burada da yaparız: tanım kümesinin yalnızca fonksiyonun bire bir olduğu bir parçasını tutarız.
+Sinüs birebir değildir: birçok açının sinüsü aynıdır. S17'deki yatay doğru testine (@thm:finv-horizontal-line) göre sinüsün $\mathbb{R}$ üzerinde tersi yoktur. S17'de $x^2$ için yaptığımızı (@prop:finv-quadratic) burada da yaparız: tanım kümesinin yalnızca fonksiyonun birebir olduğu bir parçasını tutarız.
 
 ## Tanım kümesinin bir parçası
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın F1 İspatlar, N1 Analiz, N2 Çok Değişkenli Analiz, N3 Gerçel Analiz ve G1 Topoloji kitaplarından kullandığı becerileri denetler. Testte 15 soru var. Soruları kalemle çözün, bilgisayar kullanmayın. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n6-answers kısmındadır ve her cevap, o beceriyi öğreten kısmı belirtir.
+Bu test, bu kitabın F1 İspatlar, N1 Analiz, N2 Çok Değişkenli Analiz, N3 Gerçek Analiz ve G1 Topoloji kitaplarından kullandığı becerileri denetler. Testte 15 soru var. Soruları kalemle çözün, bilgisayar kullanmayın. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n6-answers kısmındadır ve her cevap, o beceriyi öğreten kısmı belirtir.
 
 12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, cevabının belirttiği kısmı, bu kitabın o beceriye ihtiyaç duyan bölümüne gelmeden önce okuyun. Soru 1 ile 8, Bölüm 1'den itibaren gerekir. Soru 9, Bölüm 3, 9 ve 10 için gerekir. Soru 10 ve 11, Bölüm 7 ve 11 için gerekir. Soru 12 ile 15, Bölüm 3, 8 ve 12 için gerekir.
 

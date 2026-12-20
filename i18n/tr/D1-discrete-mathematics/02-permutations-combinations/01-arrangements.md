@@ -11,10 +11,10 @@ Bir dizilim, bazı nesneleri bir sıraya dizer; aynı nesnelerin farklı bir dü
 ## Permütasyonlar ve azalan faktöriyeller
 
 ::: definition def:permutation (Permütasyon)
-$A$ sonlu bir küme olsun. $A$'dan $A$'ya bire bir örten bir fonksiyona $A$'nın bir **permütasyon**u (permutation) denir. $A = [n]$ için $\sigma$ permütasyonunu, $[n]$'nin her elemanını tam bir kez içeren $\sigma(1)\sigma(2)\cdots\sigma(n)$ kelimesi olarak yazarız. Daha genel olarak, $0 \le k \le \lvert A \rvert$ için $A$ üzerinde $k$ harfinin hepsi farklı olan $k$ uzunluğunda bir kelimeye $A$'nın bir $k$-[dizilim]{.idx}i denir.
+$A$ sonlu bir küme olsun. $A$'dan $A$'ya birebir örten bir fonksiyona $A$'nın bir **permütasyon**u (permutation) denir. $A = [n]$ için $\sigma$ permütasyonunu, $[n]$'nin her elemanını tam bir kez içeren $\sigma(1)\sigma(2)\cdots\sigma(n)$ kelimesi olarak yazarız. Daha genel olarak, $0 \le k \le \lvert A \rvert$ için $A$ üzerinde $k$ harfinin hepsi farklı olan $k$ uzunluğunda bir kelimeye $A$'nın bir $k$-[dizilim]{.idx}i denir.
 :::
 
-$[3]$ kümesinin permütasyonları 123, 132, 213, 231, 312 ve 321 kelimeleridir. Bunlar, $1, 2, 3$ yerine $a, b, c$ yazılmış @fig:permutations-tree içindeki yapraklardır. 121 kelimesi $[3]$ üzerinde 3 uzunluğunda bir kelimedir ama bir permütasyon değildir: 1 harfi iki kez, 3 harfi hiç geçmez. Bölüm 1'deki kelimelerle fonksiyonlar arasındaki bire bir eşleme sayesinde, bir $k$-dizilim $[k]$'den $A$'ya giden bire bir bir fonksiyonla aynı şeydir.
+$[3]$ kümesinin permütasyonları 123, 132, 213, 231, 312 ve 321 kelimeleridir. Bunlar, $1, 2, 3$ yerine $a, b, c$ yazılmış @fig:permutations-tree içindeki yapraklardır. 121 kelimesi $[3]$ üzerinde 3 uzunluğunda bir kelimedir ama bir permütasyon değildir: 1 harfi iki kez, 3 harfi hiç geçmez. Bölüm 1'deki kelimelerle fonksiyonlar arasındaki birebir eşleme sayesinde, bir $k$-dizilim $[k]$'den $A$'ya giden birebir bir fonksiyonla aynı şeydir.
 
 ::: definition def:falling-factorial (Azalan faktöriyel)
 $n$ ve $k \ge 0$ tam sayıları için **azalan faktöriyel** (falling factorial), $n$'den başlayıp 1'er azalan $k$ çarpanın şu çarpımıdır:
@@ -24,33 +24,33 @@ $k = 0$ için çarpım boştur ve $n^{\underline{0}} = 1$ olur.
 
 Örneğin $8^{\underline{3}} = 8 \cdot 7 \cdot 6 = 336$, $5^{\underline{5}} = 120$ ve $3^{\underline{5}} = 3 \cdot 2 \cdot 1 \cdot 0 \cdot (-1) = 0$ olur. Genel olarak $n^{\underline{n}} = n!$ olur ve $0 \le n < k$ iken $n^{\underline{k}} = 0$ olur, çünkü bu durumda çarpanlardan biri 0'dır. Üssün altına çizgi konan bu gösterim [@graham1994] kaynağından gelir. Başka kitaplar $(n)_k$ ya da $P(n, k)$ yazar.
 
-::: theorem thm:count-injections (Bire bir fonksiyonları saymak)
-$A$ ve $B$ sonlu kümeler olsun ve $\lvert A \rvert = k$, $\lvert B \rvert = n$ olsun. $A$'dan $B$'ye bire bir fonksiyonların sayısı $n^{\underline{k}}$'dir. Özel olarak $B$'nin $k$ uzunluğunda $n^{\underline{k}}$ dizilimi vardır.
+::: theorem thm:count-injections (Birebir fonksiyonları saymak)
+$A$ ve $B$ sonlu kümeler olsun ve $\lvert A \rvert = k$, $\lvert B \rvert = n$ olsun. $A$'dan $B$'ye birebir fonksiyonların sayısı $n^{\underline{k}}$'dir. Özel olarak $B$'nin $k$ uzunluğunda $n^{\underline{k}}$ dizilimi vardır.
 :::
 
 ::: proof
-$A$'nın elemanlarını $a_1, \dots, a_k$ diye sıralayın. @thm:count-functions ispatındaki gibi, bir $f$ fonksiyonu $(f(a_1), \dots, f(a_k))$ listesidir ve $f$ ancak ve ancak listenin bileşenlerinin hepsi farklıysa bire birdir. Bileşenleri soldan sağa seçin. $i - 1$ farklı bileşenden sonra $f(a_i)$ bileşeni, bu $i - 1$ eleman dışında $B$'nin herhangi bir elemanı olabilir. Önceki bileşenler ne olursa olsun, bunun $n - (i - 1)$ seçeneği vardır. $k \le n$ ise bu sayıların hepsi en az 1'dir ve çarpma ilkesi (@thm:product-rule) $n (n - 1) \cdots (n - k + 1) = n^{\underline{k}}$ liste verir. $k > n$ ise $n + 1$. adımın hiç seçeneği yoktur ve sayı 0'dır; bu da yine $n^{\underline{k}}$'dir.
+$A$'nın elemanlarını $a_1, \dots, a_k$ diye sıralayın. @thm:count-functions ispatındaki gibi, bir $f$ fonksiyonu $(f(a_1), \dots, f(a_k))$ listesidir ve $f$ ancak ve ancak listenin bileşenlerinin hepsi farklıysa birebirdir. Bileşenleri soldan sağa seçin. $i - 1$ farklı bileşenden sonra $f(a_i)$ bileşeni, bu $i - 1$ eleman dışında $B$'nin herhangi bir elemanı olabilir. Önceki bileşenler ne olursa olsun, bunun $n - (i - 1)$ seçeneği vardır. $k \le n$ ise bu sayıların hepsi en az 1'dir ve çarpma ilkesi (@thm:product-rule) $n (n - 1) \cdots (n - k + 1) = n^{\underline{k}}$ liste verir. $k > n$ ise $n + 1$. adımın hiç seçeneği yoktur ve sayı 0'dır; bu da yine $n^{\underline{k}}$'dir.
 :::
 
 ::: lean thm:count-injections
 :::
 
-$k > n$ durumu, daha büyük bir sonlu kümeden daha küçük bir sonlu kümeye bire bir fonksiyon olmadığını söyler. Bu, Bölüm 4'ün konusu olan güvercin yuvası ilkesidir; burada sıfıra eşit bir sayım olarak karşımıza çıkar.
+$k > n$ durumu, daha büyük bir sonlu kümeden daha küçük bir sonlu kümeye birebir fonksiyon olmadığını söyler. Bu, Bölüm 4'ün konusu olan güvercin yuvası ilkesidir; burada sıfıra eşit bir sayım olarak karşımıza çıkar.
 
 ::: theorem thm:count-permutations (Permütasyonları saymak)
 $n$ elemanlı sonlu bir kümenin tam $n!$ permütasyonu vardır.
 :::
 
 ::: proof
-$\lvert A \rvert = n$ olsun. $A$'dan $A$'ya bire bir örten bir fonksiyon bire birdir, bu yüzden @thm:count-injections gereğince bunların sayısı en çok $n^{\underline{n}} = n!$'dir. Tersine, $f \colon A \to A$ bire bir olsun. O zaman $f$, $A$'dan kendi görüntüsü $f(A)$ üzerine bire bir örten bir fonksiyondur, dolayısıyla @prop:cnt-same-size gereğince $\lvert f(A) \rvert = n$ olur. $f(A)$ ve $A \setminus f(A)$ kümeleri ayrıktır ve birleşimleri $A$'dır, bu yüzden toplama ilkesi $\lvert A \setminus f(A) \rvert = n - n = 0$ verir. Böylece $f(A) = A$ olur ve $f$ örtendir. Demek ki $A$'nın permütasyonları tam olarak $A$'dan $A$'ya bire bir fonksiyonlardır ve bunların sayısı $n!$'dir.
+$\lvert A \rvert = n$ olsun. $A$'dan $A$'ya birebir örten bir fonksiyon birebirdir, bu yüzden @thm:count-injections gereğince bunların sayısı en çok $n^{\underline{n}} = n!$'dir. Tersine, $f \colon A \to A$ birebir olsun. O zaman $f$, $A$'dan kendi görüntüsü $f(A)$ üzerine birebir örten bir fonksiyondur, dolayısıyla @prop:cnt-same-size gereğince $\lvert f(A) \rvert = n$ olur. $f(A)$ ve $A \setminus f(A)$ kümeleri ayrıktır ve birleşimleri $A$'dır, bu yüzden toplama ilkesi $\lvert A \setminus f(A) \rvert = n - n = 0$ verir. Böylece $f(A) = A$ olur ve $f$ örtendir. Demek ki $A$'nın permütasyonları tam olarak $A$'dan $A$'ya birebir fonksiyonlardır ve bunların sayısı $n!$'dir.
 :::
 
 ::: example ex:sel-podium (Podyumlar ve dizilişler)
-Açılıştaki podyum, {altın, gümüş, bronz} kümesinden 8 koşucuya giden bire bir bir fonksiyondur, dolayısıyla $8^{\underline{3}} = 336$ podyum vardır. Beraberlik yoksa koşucular çizgiyi $8! = 40\,320$ farklı sırayla geçebilir. Fotoğraf için 5 çocuğun dizilişi bu 5 çocuğun bir permütasyonudur, dolayısıyla $5! = 120$ diziliş vardır.
+Açılıştaki podyum, {altın, gümüş, bronz} kümesinden 8 koşucuya giden birebir bir fonksiyondur, dolayısıyla $8^{\underline{3}} = 336$ podyum vardır. Beraberlik yoksa koşucular çizgiyi $8! = 40\,320$ farklı sırayla geçebilir. Fotoğraf için 5 çocuğun dizilişi bu 5 çocuğun bir permütasyonudur, dolayısıyla $5! = 120$ diziliş vardır.
 :::
 
 ::: example ex:sel-distinct-letters (Farklı harfli kelimeler)
-MATHS kelimesinin 5 farklı harfi vardır, bu yüzden kendisi dahil $5! = 120$ anagramı vardır. 26 harf üzerinde üç harfi birbirinden farklı, 3 uzunluğunda kelimelerin sayısı $26^{\underline{3}} = 15\,600$'dür; bu, @ex:cnt-plates örneğindeki sayımın rakamsız hâlidir.
+MATHS kelimesinin 5 farklı harfi vardır, bu yüzden kendisi dahil $5! = 120$ anagramı vardır. 26 harf üzerinde üç harfi birbirinden farklı, 3 uzunluğunda kelimelerin sayısı $26^{\underline{3}} = 15\,600$'dür; bu, @ex:cnt-plates örneğindeki sayımın basamaksız hâlidir.
 :::
 
 $n!$ sayıları hızla büyür: $10! = 3\,628\,800$ ve $20!$ yaklaşık $2.4 \cdot 10^{18}$'dir. 20 nesnenin bütün sıralarını deneyen bir program, saniyede bir milyar sıra denese bile yaklaşık 77 yıl çalışır. Bir sayım, bütün durumlar üzerinde arama yapmanın mümkün olup olmadığını önceden söyler.

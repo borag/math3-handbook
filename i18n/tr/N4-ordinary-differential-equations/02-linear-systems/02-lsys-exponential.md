@@ -68,7 +68,7 @@ $\mathbf{x}' = A\mathbf{x}$ denkleminin $\mathbb{R}$ üzerindeki çözümleri, b
 :::
 
 ::: proof
-Dönüşüm doğrusaldır. @thm:lsys-exp-solution gereğince örtendir, çünkü $e^{(t - t_0)A}\mathbf{x}_0$ çözümünün $t_0$'daki değeri $\mathbf{x}_0$'dır. Bire birdir, çünkü $t_0$'da değeri $\mathbf{0}$ olan çözüm sıfır çözümdür.
+Dönüşüm doğrusaldır. @thm:lsys-exp-solution gereğince örtendir, çünkü $e^{(t - t_0)A}\mathbf{x}_0$ çözümünün $t_0$'daki değeri $\mathbf{x}_0$'dır. Birebirdir, çünkü $t_0$'da değeri $\mathbf{0}$ olan çözüm sıfır çözümdür.
 :::
 
 $e^{tA}$ matrisinin sütunları, $t = 0$ anında $\mathbf{e}_1, \dots, \mathbf{e}_n$ başlangıç değerlerine sahip çözümlerdir. Bunlar çözüm uzayının bir tabanını oluşturur ve $e^{tA}$, $X(0) = I$ koşuluyla $X' = AX$ matris denkleminin çözümüdür. Sütunları $n$ bağımsız çözüm olan başka her $X(t)$ matrisi, teoremin her sütuna uygulanmasıyla $X(t) = e^{tA}X(0)$ olur. Bölüm 5 böyle bir matrise temel matris der ve onu değişken katsayılı sistemler için kullanır.

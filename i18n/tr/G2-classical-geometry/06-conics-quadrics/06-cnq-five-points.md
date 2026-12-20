@@ -52,7 +52,7 @@ Derecesi en çok $1$ olan bir polinom, bir doğru üzerinde olmayan üç noktada
 $P_1, \dots, P_5$ düzlemin birbirinden farklı beş noktası olsun.
 
 1. Bu beş noktadan geçen bir konik vardır.
-2. Hiçbir dördü bir doğru üzerinde değilse, bu konik bir çarpana kadar tektir.
+2. Hiçbir dördü bir doğru üzerinde değilse, bu konik bir çarpan farkıyla tektir.
 3. Hiçbir üçü bir doğru üzerinde değilse, bu konik dejenere değildir. Üçü bir doğru üzerindeyse, onlardan geçen her konik dejeneredir.
 :::
 
@@ -81,7 +81,7 @@ $a = 11$ için çözüm $h = 10$ ve $d = -35$'tir. Demek ki konik $11 x^2 + 10 x
 Beşten bir eksik olan dört nokta, bir oranı serbest bırakır. Bu yüzden dört noktadan geçen konikler tek parametreli bir aile oluşturur.
 
 ::: definition def:cnq-pencil (Konik demeti)
-$q_1$ ve $q_2$ birbirinin katı olmayan konikler olsun. $(s, t) \ne (0, 0)$ olmak üzere, bir çarpana kadar alınan $s q_1 + t q_2$ polinomlarının ailesine $q_1$ ve $q_2$ ile gerilen **konik demeti** (pencil of conics) denir.
+$q_1$ ve $q_2$ birbirinin katı olmayan konikler olsun. $(s, t) \ne (0, 0)$ olmak üzere, bir çarpan farkıyla alınan $s q_1 + t q_2$ polinomlarının ailesine $q_1$ ve $q_2$ ile gerilen **konik demeti** (pencil of conics) denir.
 :::
 
 Demetin her üyesi, $q_1$ ve $q_2$'nin her ortak noktasından geçer.

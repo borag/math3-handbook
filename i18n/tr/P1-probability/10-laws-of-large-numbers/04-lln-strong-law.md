@@ -55,7 +55,7 @@ Bölüm 1'de olasılık aksiyomlarını, sıklık gibi davranan sayılar için k
 
 Aynı argüman her denemenin bir fonksiyonuna da uygulanır. $g$ sınırlı olsun ve $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun. O zaman hemen hemen kesin olarak $\frac1n \sum_{i \le n} g(X_i) \to \mathbb{E}[g(X_1)]$ olur. $g = \mathbf{1}_{(-\infty, x]}$ almak, Bölüm 3'teki ampirik dağılım fonksiyonunun her $x$ noktasında dağılım fonksiyonuna yakınsadığını gösterir.
 
-::: example ex:lln-bits (Rastgele bir sayının rakamları)
+::: example ex:lln-bits (Rastgele bir sayının basamakları)
 $U$, $[0, 1)$ üzerinde düzgün dağılsın ve $U = 0.B_1 B_2 B_3 \ldots$ biçiminde 2 tabanında yazılsın. $B_1, B_2, \ldots$ bitleri bağımsızdır ve her biri $\frac12$ olasılıkla 1'dir: bu, Bölüm 2'deki yazı tura atma modelidir (@thm:cp-coin-tossing). @cor:lln-frequency gereğince, olasılığı 0 olan bir olayın dışındaki her $U$ için ilk $n$ bit içindeki birlerin oranı $\frac12$'ye yakınsar. Yani $[0, 1)$ içindeki hemen her sayının 2 tabanındaki açılımında, limitte, birler sıfırlar kadar sıktır. Yine de $\frac13 = 0.010101\ldots$ bu özelliğe sahiptir, $\frac14 = 0.01000\ldots$ ise sahip değildir. Borel bu argümanı 1909'da bütün tabanlarda birden kullanarak hemen her sayının normal olduğunu gösterdi (@exr:lln-borel-normal).
 :::
 

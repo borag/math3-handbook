@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölüm iki sonsuz büyüklük buldu: $\mathbb{N}$'nin büyüklüğü ile $\mathbb{R}$ ve $\mathcal{P}(\mathbb{N})$'nin daha büyük olan büyüklüğü. Cantor teoremi, bunların üstünde giderek daha büyük büyüklükler verir. Bu bölümde iki soru açık kalıyor. İkisinin arasında bir büyüklük var mı? Ve herhangi iki küme hiç karşılaştırılabilir mi? İki soru da bu cildin dışına, küme kuramının aksiyomlarına çıkar. Bu kısım soruları ortaya koyar ve bilinenleri anlatır. İspatlar, küme kuramı cildi olan F3'e aittir.
+Bu bölüm iki sonsuz büyüklük buldu: $\mathbb{N}$'nin büyüklüğü ile $\mathbb{R}$ ve $\mathcal{P}(\mathbb{N})$'nin daha büyük olan büyüklüğü. Cantor teoremi, bunların üstünde giderek daha büyük büyüklükler verir. Bu bölümde iki soru açık kalıyor. İkisinin arasında bir büyüklük var mı? Ve herhangi iki küme hiç karşılaştırılabilir mi? İki soru da bu cildin dışına, küme teorisinin aksiyomlarına çıkar. Bu kısım soruları ortaya koyar ve bilinenleri anlatır. İspatlar, küme teorisi cildi olan F3'e aittir.
 
 ## Kardinal sayılar
 
@@ -18,7 +18,7 @@ Sonlu kümelerde $\lvert A \rvert$ sayısı büyüklüğü ölçer. Cantor sonsu
 Cantor'un tanımlayabildiği her sonsuz $\mathbb{R}$ alt kümesi ya sayılabilirdi ya da $\mathbb{R}$ ile eşgüçlüydü. Cantor 1878'de bunun her zaman böyle olduğunu sanı olarak ortaya attı [@cantor1878]. Bu, süreklilik hipotezidir: $\mathbb{N} \prec S \prec \mathbb{R}$ olacak biçimde bir $S$ kümesi yoktur. Cantor ömrünün geri kalanında bunu ispatlamaya çalıştı. David Hilbert 1900'de, yeni yüzyıl için hazırladığı 23 problemlik listenin başına bunu koydu. Kurt Gödel 1938'de, kümelerin olağan aksiyomlarının, yani seçim aksiyomlu Zermelo ve Fraenkel aksiyomlarının hipotezi çürütemeyeceğini gösterdi [@godel1938]. Paul Cohen 1963'te bu aksiyomların hipotezi ispatlayamayacağını da gösterdi [@cohen1963]. Demek ki süreklilik hipotezi olağan aksiyomlardan bağımsızdır. Cohen'in zorlama (forcing) adı verilen yöntemi, o tarihten beri pek çok başka önermenin de bağımsız olduğunu göstermiştir.
 :::
 
-Bağımsızlık, aksiyomlardan yapılan ispatlar hakkında bir önermedir. İspatın ne olduğunu Bölüm 1 ve Bölüm 3 anlatır. Bağımsızlık, aksiyomların bazı modellerinde, yani bütün aksiyomların geçerli olduğu küme dünyalarında, $\mathbb{N}$ ile $\mathbb{R}$ arasında bir küme bulunduğu, bazılarında bulunmadığı anlamına gelir. Küme kuramcıları hâlâ hangi yeni aksiyomların bu soruyu çözeceğini araştırır.
+Bağımsızlık, aksiyomlardan yapılan ispatlar hakkında bir önermedir. İspatın ne olduğunu Bölüm 1 ve Bölüm 3 anlatır. Bağımsızlık, aksiyomların bazı modellerinde, yani bütün aksiyomların geçerli olduğu küme dünyalarında, $\mathbb{N}$ ile $\mathbb{R}$ arasında bir küme bulunduğu, bazılarında bulunmadığı anlamına gelir. Küme teorisyenleri hâlâ hangi yeni aksiyomların bu soruyu çözeceğini araştırır.
 
 ## Seçim aksiyomu
 

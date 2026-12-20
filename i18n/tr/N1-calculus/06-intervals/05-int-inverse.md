@@ -12,20 +12,20 @@ Karekök kareyi geri alır: $x \ge 0$ için $\sqrt{x^2} = x$ ve $(\sqrt x)^2 = x
 $f : D \to \mathbb{R}$ olsun. Her $x, y \in D$ için $x < y$ iken $f(x) < f(y)$ oluyorsa $f$ fonksiyonuna $D$ üzerinde **kesin artan** (strictly increasing) denir; $x < y$ iken $f(x) > f(y)$ oluyorsa **kesin azalan** denir. Kesin artan ya da kesin azalan bir fonksiyona kesin monoton denir.
 :::
 
-Kesin monoton bir fonksiyon bire birdir: $x \ne y$ iken $f(x) \ne f(y)$ olur. Bu yüzden $f(D)$ görüntüsü üzerinde, $f(x) = v$ iken $f^{-1}(v) = x$ ile tanımlı bir $f^{-1}$ tersi vardır. Grafikte ters fonksiyon iki koordinatın yerini değiştirir: $f$ grafiğinin $(a, f(a))$ noktası, $f^{-1}$ grafiğinin $(f(a), a)$ noktasıdır. @fig:int-inverse bu yansımayı $y = x$ doğrusuna göre gösteriyor.
+Kesin monoton bir fonksiyon birebirdir: $x \ne y$ iken $f(x) \ne f(y)$ olur. Bu yüzden $f(D)$ görüntüsü üzerinde, $f(x) = v$ iken $f^{-1}(v) = x$ ile tanımlı bir $f^{-1}$ tersi vardır. Grafikte ters fonksiyon iki koordinatın yerini değiştirir: $f$ grafiğinin $(a, f(a))$ noktası, $f^{-1}$ grafiğinin $(f(a), a)$ noktasıdır. @fig:int-inverse bu yansımayı $y = x$ doğrusuna göre gösteriyor.
 
 ::: figure fig:int-inverse {fig=n1-monotone-inverse width=0.6}
 $[0, 1.5]$ üzerinde $f(x) = x^2$ fonksiyonu ve $[0, 2.25]$ üzerinde tersi $\sqrt x$. Ters fonksiyonun grafiği, $f$ grafiğinin kesikli $y = x$ doğrusuna göre yansımasıdır. $a = 1.2$ için $(a, f(a))$ noktası $(f(a), a)$ noktasına gider.
 :::
 
-Bir aralık üzerindeki sürekli fonksiyonlar için bunun karşıtı doğrudur: bire bir bir fonksiyon kesin monotondur. Süreklilik olmadan bu sonuç geçersizdir. $[0, 2]$ üzerinde $x \le 1$ için $f(x) = x$ ve $x > 1$ için $f(x) = 5 - x$ olan fonksiyon bire birdir, çünkü $(1, 2]$ üzerindeki değerler $[3, 4)$ içindedir; ama monoton değildir.
+Bir aralık üzerindeki sürekli fonksiyonlar için bunun karşıtı doğrudur: birebir bir fonksiyon kesin monotondur. Süreklilik olmadan bu sonuç geçersizdir. $[0, 2]$ üzerinde $x \le 1$ için $f(x) = x$ ve $x > 1$ için $f(x) = 5 - x$ olan fonksiyon birebirdir, çünkü $(1, 2]$ üzerindeki değerler $[3, 4)$ içindedir; ama monoton değildir.
 
-::: proposition prop:int-injective-monotone (Sürekli bire bir fonksiyonlar monotondur)
-$f$, bir $I$ aralığı üzerinde sürekli ve bire bir olsun. O zaman $f$, $I$ üzerinde kesin monotondur.
+::: proposition prop:int-injective-monotone (Sürekli birebir fonksiyonlar monotondur)
+$f$, bir $I$ aralığı üzerinde sürekli ve birebir olsun. O zaman $f$, $I$ üzerinde kesin monotondur.
 :::
 
 ::: proof
-Önce, $I$ içindeki herhangi üç $x < y < z$ noktası için $f(y)$ değerinin $f(x)$ ile $f(z)$ arasında kesin olarak bulunduğunu gösterelim. Bunun tersine, $f(y)$'nin ikisinden de büyük olduğunu varsayın. $\max(f(x), f(z)) < w < f(y)$ olacak şekilde bir $w$ alın. @thm:intermediate-value gereğince $f(s) = w$ olan bir $s \in (x, y)$ ve $f(t) = w$ olan bir $t \in (y, z)$ vardır. O zaman $s < t$ ve $f(s) = f(t)$ olur, bu da bire birlikle çelişir. $f(y)$ ikisinden de küçükse akıl yürütme aynıdır.
+Önce, $I$ içindeki herhangi üç $x < y < z$ noktası için $f(y)$ değerinin $f(x)$ ile $f(z)$ arasında kesin olarak bulunduğunu gösterelim. Bunun tersine, $f(y)$'nin ikisinden de büyük olduğunu varsayın. $\max(f(x), f(z)) < w < f(y)$ olacak şekilde bir $w$ alın. @thm:intermediate-value gereğince $f(s) = w$ olan bir $s \in (x, y)$ ve $f(t) = w$ olan bir $t \in (y, z)$ vardır. O zaman $s < t$ ve $f(s) = f(t)$ olur, bu da birebirlikle çelişir. $f(y)$ ikisinden de küçükse akıl yürütme aynıdır.
 
 Şimdi $I$ içinde $a < b$ noktalarını sabitleyin; o zaman $f(a) \ne f(b)$ olur. $f(a) > f(b)$ ise $f$ yerine $-f$ alın, böylece $f(a) < f(b)$ olsun. $x \in I$ için ilk adımı üç noktaya sıralarıyla uygularsak şunu buluruz: $x < a$ ise $f(x) < f(a)$; $a < x < b$ ise $f(a) < f(x)$; $x > b$ ise $f(x) > f(b) > f(a)$. Bunu $f(b) > f(a)$ ile birleştirirsek şu çıkar: $I$ içinde $x \ne a$ için, $x < a$ iken $f(x) < f(a)$ ve $x > a$ iken $f(x) > f(a)$ olur.
 
@@ -56,7 +56,7 @@ $v \in J$, $c = g(v)$ ve $\varepsilon > 0$ olsun. Önce $c$ noktasının $I$ ara
 Teorem, tanım kümesi olarak bir aralık ister. $D = [0, 1) \cup [2, 3]$ olsun ve $[0, 1)$ üzerinde $f(x) = x$, $[2, 3]$ üzerinde $f(x) = x - 1$ olsun. O zaman $f$, $D$ üzerinde sürekli ve kesin artandır ve görüntüsü $[0, 2]$ aralığıdır. Ters fonksiyon $v < 1$ değerini $v$'ye, $v \ge 1$ değerini $v + 1$'e gönderir. Bu yüzden $v = 1$ noktasında 1'e yakın değerlerden 2'ye sıçrar ve orada sürekli değildir.
 
 ::: pitfall pit:int-inverse-notation
-$f^{-1}$ ters fonksiyonu, çarpmaya göre ters olan $1/f$ ile aynı şey değildir. $\mathbb{R}$ üzerinde $f(x) = x^3$ için $f^{-1}(8) = 2$ olur, oysa $1/f(8) = 1/512$'dir. Ayrıca bire bir olmayan bir fonksiyonun, tanım kümesi küçültülene kadar tersi yoktur: $\mathbb{R}$ üzerinde $x^2$ fonksiyonu 4 değerini iki kez alır ve $\sqrt{\phantom{x}}$ yalnızca $[0, \infty)$ üzerinde $x^2$ fonksiyonunun tersidir.
+$f^{-1}$ ters fonksiyonu, çarpmaya göre ters olan $1/f$ ile aynı şey değildir. $\mathbb{R}$ üzerinde $f(x) = x^3$ için $f^{-1}(8) = 2$ olur, oysa $1/f(8) = 1/512$'dir. Ayrıca birebir olmayan bir fonksiyonun, tanım kümesi küçültülene kadar tersi yoktur: $\mathbb{R}$ üzerinde $x^2$ fonksiyonu 4 değerini iki kez alır ve $\sqrt{\phantom{x}}$ yalnızca $[0, \infty)$ üzerinde $x^2$ fonksiyonunun tersidir.
 :::
 
 ::: check chk:int-inverse

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, kitabın N2 Çok Değişkenli Analiz, N3 Reel Analiz, A1 Doğrusal Cebir ve A2 İleri Doğrusal Cebir kitaplarından kullandığı becerileri kontrol eder. 15 sorudan oluşur. Soruları kurşun kalem ve cep hesap makinesiyle, program kullanmadan çözün. Çoğu kişi yaklaşık 45 dakikaya ihtiyaç duyar. Cevaplar kitabın sonunda, @sec:c4-answers içindedir ve her cevap o beceriyi öğreten kısmı belirtir.
+Bu test, kitabın N2 Çok Değişkenli Analiz, N3 Gerçek Analiz, A1 Doğrusal Cebir ve A2 İleri Doğrusal Cebir kitaplarından kullandığı becerileri kontrol eder. 15 sorudan oluşur. Soruları kurşun kalem ve cep hesap makinesiyle, program kullanmadan çözün. Çoğu kişi yaklaşık 45 dakikaya ihtiyaç duyar. Cevaplar kitabın sonunda, @sec:c4-answers içindedir ve her cevap o beceriyi öğreten kısmı belirtir.
 
 12 ya da daha fazla doğrunuz varsa Bölüm 1 ile başlayın. Bir soruyu kaçırdıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabının belirttiği kısmı okuyun. Soru 4, 11, 12 ve 14 Bölüm 1'den, soru 5, 6, 7 ve 10 Bölüm 2'den itibaren gereklidir. Soru 1 ve 2, Bölüm 2, 3, 6 ve 8 için, soru 3 ise Bölüm 3 ve 4 için gereklidir. Soru 8 Bölüm 2 ve 6 için, soru 9 Bölüm 6 ve 10 için, soru 13 ve 15 ise Bölüm 5 ve 9 için gereklidir.
 

@@ -118,7 +118,7 @@ print(n, digits(s), digits(hi))
 
 Döngü $n = 42$'de durur. İki sayı ilk 51 ondalık basamakta uyuşur, dolayısıyla şunu buluruz:
 $$ e = 2.71828182845904523536028747135266249775724709369995\ldots $$
-Bu 50 ondalık basamak ispatlanmıştır. Madde 4 için: $10^{-50}$'den küçük bir hata, 50. basamaktan sonraki rakamlar $000\ldots$ ya da $999\ldots$'a yakınsa 50. basamağı belirlemez. $n = 41$ ile alt ve üst sınır 50. basamakta farklıdır. Bu yüzden iki sınırın rakamları paylaştığını kontrol etmeliyiz.
+Bu 50 ondalık basamak ispatlanmıştır. Madde 4 için: $10^{-50}$'den küçük bir hata, 50. basamaktan sonraki basamaklar $000\ldots$ ya da $999\ldots$'a yakınsa 50. basamağı belirlemez. $n = 41$ ile alt ve üst sınır 50. basamakta farklıdır. Bu yüzden iki sınırın basamakları paylaştığını kontrol etmeliyiz.
 :::
 
 ::: hint exr:tay-higher-test

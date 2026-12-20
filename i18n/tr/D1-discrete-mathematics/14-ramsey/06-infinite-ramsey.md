@@ -55,7 +55,7 @@ Teoremi burada ispatlamıyoruz. İspatı $k$ üzerinde bir tümevarım kullanır
 $1, \dots, 8$ sayılarının $R\,R\,B\,B\,R\,R\,B\,B$ boyamasında tek renkli 3 terimli dizi yoktur. Kırmızı sayılar $1, 2, 5, 6$'dır. Bir dizinin ilk iki terimi üçüncüyü belirler. Kırmızı sayı ikilileri $(1, 2) \to 3$, $(1, 5) \to 9$, $(1, 6) \to 11$, $(2, 5) \to 8$, $(2, 6) \to 10$ ve $(5, 6) \to 7$ verir ve $3, 7, 8, 9, 10, 11$ sayılarından hiçbiri kırmızı değildir. Mavi sayılar, kırmızı sayıların 2 fazlasıdır, bu yüzden onlarda da dizi yoktur. Böylece $W(2, 3) > 8$ olur. Aslında $W(2, 3) = 9$'dur (@exr:ram-vdw-9).
 :::
 
-Ramsey teoremi, Schur teoremi ve van der Waerden teoremi aynı biçimdedir. Her biri, sabit sayıda parçaya bölünen yeterince büyük bir yapıda, parçalardan birinin verilen bir örüntüyü içerdiğini söyler. Örüntü bir klik, $x + y = z$ denkleminin bir çözümü ya da bir dizidir. Ramsey kuramının konusu budur [@graham1990].
+Ramsey teoremi, Schur teoremi ve van der Waerden teoremi aynı biçimdedir. Her biri, sabit sayıda parçaya bölünen yeterince büyük bir yapıda, parçalardan birinin verilen bir örüntüyü içerdiğini söyler. Örüntü bir klik, $x + y = z$ denkleminin bir çözümü ya da bir dizidir. Ramsey teorisinin konusu budur [@graham1990].
 
 ::: check chk:ram-infinite
 1. @prop:ramsey-infinite-pairs ispatında $X_{i-1}$ kümesi neden yalnızca boş olmayan değil, sonsuz olmalıdır?

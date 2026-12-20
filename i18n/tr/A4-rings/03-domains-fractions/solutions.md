@@ -43,7 +43,7 @@ reviewed_by: ""
 
 ::: answer chk:idom-universal
 1. Evet. Çekirdekte $f \neq 0$ polinomu olsaydı $\pi$ onun kökü olurdu. Yani $\Phi$ vardır ve $(x^2 + 1)/(x - 3)$ ifadesini $(\pi^2 + 1)/(\pi - 3)$ ifadesine götürür.
-2. Dönüşüm bire bir değildir: $x - 2 \neq 0$ elemanını $0$'a götürür. Bir genişleme $1/(x - 2)$ ifadesini $0$'ın bir tersine götürmek zorunda kalırdı.
+2. Dönüşüm birebir değildir: $x - 2 \neq 0$ elemanını $0$'a götürür. Bir genişleme $1/(x - 2)$ ifadesini $0$'ın bir tersine götürmek zorunda kalırdı.
 3. @cor:idom-smallest-field ve @sec:idom-fractions içindeki hesaba göre, $r$ ve $s$ rasyonel olmak üzere $r + s\sqrt{-5}$ sayılarının oluşturduğu $\mathbb{Q}(\sqrt{-5})$ cismi.
 :::
 
@@ -98,7 +98,7 @@ ifadesidir ve $\pm 2dabce$ terimleri birbirini götürür. İki taraf eşittir.
 :::
 
 ::: solution exr:idom-frac-gaussian
-1. $\mathbb{Q}(i)$ kümesi $0$ ve $1$'i içerir; toplamlar, negatifler ve çarpımlar altında kapalıdır. $r + si \neq 0$ için $(r - si)/(r^2 + s^2)$ tersi $\mathbb{Q}(i)$ içindedir. Yani $\mathbb{C}$'nin bir alt cismidir. $m \geq 1$, $r$ ve $s$'nin ortak paydası olsun. O zaman $a$ ve $b$ tam sayı olmak üzere $r + si = (a + bi)/m$. $\mathbb{Z}[i] \to \mathbb{Q}(i)$ içerme dönüşümü bire birdir, bu yüzden $\Phi$ vardır ve bire birdir. $x/y$ ifadesini $x/y$ karmaşık sayısına götürür, bu yüzden örtendir.
+1. $\mathbb{Q}(i)$ kümesi $0$ ve $1$'i içerir; toplamlar, negatifler ve çarpımlar altında kapalıdır. $r + si \neq 0$ için $(r - si)/(r^2 + s^2)$ tersi $\mathbb{Q}(i)$ içindedir. Yani $\mathbb{C}$'nin bir alt cismidir. $m \geq 1$, $r$ ve $s$'nin ortak paydası olsun. O zaman $a$ ve $b$ tam sayı olmak üzere $r + si = (a + bi)/m$. $\mathbb{Z}[i] \to \mathbb{Q}(i)$ içerme dönüşümü birebirdir, bu yüzden $\Phi$ vardır ve birebirdir. $x/y$ ifadesini $x/y$ karmaşık sayısına götürür, bu yüzden örtendir.
 2. $\dfrac{3 + 4i}{1 - 2i} = \dfrac{(3 + 4i)(1 + 2i)}{5} = \dfrac{-5 + 10i}{5} = -1 + 2i$. Yani $1 - 2i$, $3 + 4i$'yi böler ve $3 + 4i = (1 - 2i)(-1 + 2i)$. Ayrıca $\dfrac{2 + i}{1 + i} = \dfrac32 - \dfrac12 i$ bir Gauss tam sayısı değildir, bu yüzden $1 + i$, $2 + i$'yi bölmez. Normlar da bunu gösterir: $2 \nmid 5$.
 :::
 
@@ -118,14 +118,14 @@ Karakteristik $2$ içinde her $h$ için $h(-x) = h(x)$'tir, ama $x \notin L$. Ya
 
 ::: solution exr:idom-universal-localization
 1. $\Phi$ varsa $\Phi(a/s)\varphi(s) = \Phi(a/s)\Phi(s/1) = \Phi(a/1) = \varphi(a)$, yani $\Phi(a/s) = \varphi(a)\varphi(s)^{-1}$. Bu teklik ispatıdır. Varlık için bu formülü tanım olarak kullanın. $a/s = b/t$ ise $at = bs$, yani $\varphi(a)\varphi(t) = \varphi(b)\varphi(s)$. Aynı değeri bulmak için $\varphi(s)^{-1}\varphi(t)^{-1}$ ile çarpın. $\Phi$'nin toplamları ve çarpımları koruduğunun ispatı, @thm:idom-universal ispatındaki hesaptır; yalnızca $\varphi(b)^{-1}$ yerine $\varphi(s)^{-1}$ gelir.
-2. $S = R \setminus \{0\}$ için $S^{-1}R = \operatorname{Frac} R$. $T$ bir cisimse ve $\varphi$ bire birse, $s \neq 0$ olan her $\varphi(s)$, $T$'nin sıfırdan farklı bir elemanıdır, yani tersinirdir.
+2. $S = R \setminus \{0\}$ için $S^{-1}R = \operatorname{Frac} R$. $T$ bir cisimse ve $\varphi$ birebirse, $s \neq 0$ olan her $\varphi(s)$, $T$'nin sıfırdan farklı bir elemanıdır, yani tersinirdir.
 3. $\mathbb{Z} \to \mathbb{Z}/5$ için tek homomorfizma $n \mapsto \bar n$'dir (@prop:rng-from-z). $\bar 2$'nin tersi $\bar 3$ olduğundan 1. madde tek bir homomorfizma verir: $m/2^k \mapsto \overline{m \cdot 3^k}$. Bir $\Phi : \mathbb{Z}[\tfrac12] \to \mathbb{Z}/4$ homomorfizması $\Phi(\tfrac12) \cdot \bar 2 = \bar 1$ verirdi. Ama her $y$ için $\bar 2 \cdot y$, $\bar 0$ ya da $\bar 2$'dir.
 :::
 
 ::: solution exr:idom-frobenius-onto
-1. @prop:idom-frobenius-hom gereğince $\operatorname{Fr}$ bire birdir. Sonlu bir kümeden kendisine giden bire bir dönüşümü örtendir. Yani $F$ içindeki her $y$, tek bir $x$ için $x^p$'dir. $\mathbb{F}_9$ içinde $\operatorname{Fr}(a + b\alpha) = a - b\alpha$, $a = 0$ ve $b = -1 = 2$ için $\alpha$'ya eşittir. Yani $\alpha$'nın küpkökü $2\alpha$'dır. Kontrol: $(2\alpha)^3 = 8\alpha^3 = 2 \cdot (-\alpha) = \alpha$.
+1. @prop:idom-frobenius-hom gereğince $\operatorname{Fr}$ birebirdir. Sonlu bir kümeden kendisine giden birebir dönüşümü örtendir. Yani $F$ içindeki her $y$, tek bir $x$ için $x^p$'dir. $\mathbb{F}_9$ içinde $\operatorname{Fr}(a + b\alpha) = a - b\alpha$, $a = 0$ ve $b = -1 = 2$ için $\alpha$'ya eşittir. Yani $\alpha$'nın küpkökü $2\alpha$'dır. Kontrol: $(2\alpha)^3 = 8\alpha^3 = 2 \cdot (-\alpha) = \alpha$.
 2. $f, g \in \mathbb{F}_p[x]$ ve $g \neq 0$ olmak üzere $x = (f/g)^p$ olsun. O zaman $f^p = xg^p$. Sol tarafın derecesi $p \deg f$'dir, yani $p$'nin katıdır. Sağ tarafın derecesi $1 + p\deg g$'dir ve $p$'ye bölününce kalan $1$'dir. Bu olamaz.
-3. $\operatorname{Fr}$, bir cisimden çıkan bir halka homomorfizmasıdır, bu yüzden bire birdir (@prop:rng-hom-from-field). 2. madde gereğince $x$, görüntüsünde değildir.
+3. $\operatorname{Fr}$, bir cisimden çıkan bir halka homomorfizmasıdır, bu yüzden birebirdir (@prop:rng-hom-from-field). 2. madde gereğince $x$, görüntüsünde değildir.
 :::
 
 ::: solution exr:idom-finite-ideals
@@ -137,7 +137,7 @@ Karakteristik $2$ içinde her $h$ için $h(-x) = h(x)$'tir, ama $x \notin L$. Ya
 ::: solution exr:idom-subrings-q
 1. @thm:bezout gereğince $ua + vb = 1$ olan $u$ ve $v$ tam sayıları vardır. O zaman $1/b = u \cdot (a/b) + v$ ve bu $A$ içindedir.
 2. $S$, $1$'i içerir ve $P$ içindeki asalların iki çarpımının çarpımı yine böyle bir çarpımdır. Yani $S$ bir çarpımsal kümedir ve $0 \notin S$. Her $p_j \in P$ olmak üzere $s = p_1 \cdots p_r$ ise $1/s = (1/p_1) \cdots (1/p_r) \in A$, yani $a/s \in A$. Tersine, $A$ içindeki $a/b$ en sade biçimde olsun ve $b > 0$ olsun. 1. madde gereğince $1/b \in A$. $b$'yi bölen her $p$ asalı için $1/p = (b/p) \cdot (1/b) \in A$, yani $p \in P$. Demek ki $b \in S$ ve $a/b \in S^{-1}\mathbb{Z}$.
-3. Her $P$ asal kümesi $S^{-1}\mathbb{Z}$ halkasını verir ve bu halkanın asal kümesi yine $P$'dir. Gerçekten de $1/q = a/s$ ve $s \in S$ ise $s = qa$, yani $q$ asalı $s$'yi böler ve @thm:euclid-lemma gereğince $q \in P$. Böylece $A \mapsto P$ bire bir örten bir karşılıktır. Boş küme $\mathbb{Z}$'yi, bütün asallar kümesi $\mathbb{Q}$'yu, $3$ dışındaki bütün asallar kümesi $\mathbb{Z}_{(3)}$'ü verir.
+3. Her $P$ asal kümesi $S^{-1}\mathbb{Z}$ halkasını verir ve bu halkanın asal kümesi yine $P$'dir. Gerçekten de $1/q = a/s$ ve $s \in S$ ise $s = qa$, yani $q$ asalı $s$'yi böler ve @thm:euclid-lemma gereğince $q \in P$. Böylece $A \mapsto P$ birebir örten bir karşılıktır. Boş küme $\mathbb{Z}$'yi, bütün asallar kümesi $\mathbb{Q}$'yu, $3$ dışındaki bütün asallar kümesi $\mathbb{Z}_{(3)}$'ü verir.
 :::
 
 ::: solution exr:idom-gauss-fermat
@@ -148,7 +148,7 @@ Karakteristik $2$ içinde her $h$ için $h(-x) = h(x)$'tir, ama $x \notin L$. Ya
 :::
 
 ::: solution exr:idom-pell
-1. Normu $1$ olan bir eleman, @prop:idom-units-norm gereğince tersinirdir ve $x^2 - dy^2 = 1$ eşitliği tam olarak $N(x + y\sqrt d) = 1$ demektir. @prop:idom-norm-multiplicative gereğince $N$, birimler grubundan $\{1, -1\}$'e bir homomorfizmadır. Çekirdeği, yani normu $1$ olan tersinir elemanlar, indeksi $1$ ya da $2$ olan bir alt gruptur.
+1. Normu $1$ olan bir eleman, @prop:idom-units-norm gereğince tersinirdir ve $x^2 - dy^2 = 1$ eşitliği tam olarak $N(x + y\sqrt d) = 1$ demektir. @prop:idom-norm-multiplicative gereğince $N$, tersinir elemanlar grubundan $\{1, -1\}$'e bir homomorfizmadır. Çekirdeği, yani normu $1$ olan tersinir elemanlar, indeksi $1$ ya da $2$ olan bir alt gruptur.
 2. $\pm u$, $\pm u^{-1}$ elemanlarından biri $1$'den büyüktür, yani $1$'den büyük tersinir elemanlar vardır. @prop:idom-sqrt2-units içindeki gibi, $a + b\sqrt d > 1$ olan bir tersinir elemanda $a, b \geq 1$'dir. Verilen bir tersinir elemanın altında bu tür yalnızca sonlu sayıda eleman vardır. Yani en küçük bir $\varepsilon > 1$ tersinir elemanı vardır. @prop:idom-sqrt2-units ispatının ikinci paragrafı $\pm \varepsilon^n$ tersinir elemanlarını verir.
 3. $1$'den büyük tersinir elemanlarda $a = \sqrt{db^2 \pm 1}$'dir, yani daha büyük $b$ daha büyük bir tersinir eleman verir. Bu yüzden $\varepsilon$'un $b$'si, $7b^2 + 1$ ya da $7b^2 - 1$'in kare olduğu en küçük $b \geq 1$ değeridir. $b = 1, 2$ için $8, 6, 29, 27$ bulunur ve hiçbiri kare değildir. $b = 3$ için $7 \cdot 9 + 1 = 64 = 8^2$. Yani $\varepsilon = 8 + 3\sqrt 7$ ve normu $1$'dir. $a^2 - 7b^2 \equiv a^2 \pmod 7$ ve $7$ modülünde kareler $0, 1, 2, 4$ olduğundan hiçbir elemanın normu $-1 \equiv 6$ değildir.
 4. $29718^2 = 883159524$ ve $61 \cdot 3805^2 = 61 \cdot 14478025 = 883159525$, yani $N(\varepsilon) = -1$. O zaman $N(\varepsilon^n) = (-1)^n$, dolayısıyla normu $1$ olan ve $1$'den büyük tersinir elemanlar $m \geq 1$ için $\varepsilon^{2m}$'dir. En küçüğü şudur:

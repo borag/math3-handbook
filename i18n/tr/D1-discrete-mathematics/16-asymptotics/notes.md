@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-P. Bachmann, $O$ sembolünü 1894'te sayılar kuramı üzerine yazdığı bir kitapta ortaya koydu. E. Landau bu sembolü o kadar yaygın kullandı ki sembol çoğu zaman Landau sembolü diye anılır. G. H. Hardy ve J. E. Littlewood, 1914'te $\Omega$ sembolünü daha zayıf bir anlamda, yani “$o$ değil” anlamında kullandı. D. E. Knuth, 1976'da bilgisayar biliminin bugün kullandığı $\Omega$ ve $\Theta$ anlamlarını önerdi [@knuth1976]. J. Hartmanis ve R. E. Stearns, bir hesabın maliyetini girdinin büyüklüğünün bir fonksiyonu olarak adım sayısıyla ölçtü [@hartmanis1965] ve bu, karmaşıklık kuramının standart ölçüsü oldu.
+P. Bachmann, $O$ sembolünü 1894'te sayı teorisi üzerine yazdığı bir kitapta ortaya koydu. E. Landau bu sembolü o kadar yaygın kullandı ki sembol çoğu zaman Landau sembolü diye anılır. G. H. Hardy ve J. E. Littlewood, 1914'te $\Omega$ sembolünü daha zayıf bir anlamda, yani “$o$ değil” anlamında kullandı. D. E. Knuth, 1976'da bilgisayar biliminin bugün kullandığı $\Omega$ ve $\Theta$ anlamlarını önerdi [@knuth1976]. J. Hartmanis ve R. E. Stearns, bir hesabın maliyetini girdinin büyüklüğünün bir fonksiyonu olarak adım sayısıyla ölçtü [@hartmanis1965] ve bu, karmaşıklık teorisinin standart ölçüsü oldu.
 
 Birleştirmeli sıralama, saklı programlı bir bilgisayar için yazılan ilk programlar arasındadır: J. von Neumann bunu 1945'te yazdı. İkili arama ve eklemeli sıralama, bilgisayarla sıralama üzerine yayımlanmış ilk tartışma olan, J. Mauchly'nin 1946 tarihli derslerinde yer alır. Knuth'un üçüncü cildi bu tarihi anlatır ve yöntemleri ayrıntılı biçimde çözümler [@knuth1998]. J. Bloch, 2006'da @pit:asy-mid-overflow içindeki hatanın yıllarca Java kütüphanesinde kaldığını bildirdi.
 

@@ -61,7 +61,7 @@ Bir sınıf 200 zar atıyor. Her atıştan sonra 6 gelen zarları ayırıyor ve 
 @ex:hlf-dice örneğindeki zar sayıları, yarı logaritmik bir grafikte ve gözle çizilmiş eğilim doğrusuyla. Doğru yaklaşık 3.7 atışta $\log 2$ düşer, bu yüzden zar sayısı her 3.7 atışta yarıya iner.
 :::
 
-Her zar $\frac16$ olasılıkla 6 gösterir, bu yüzden her atıştan sonra zarların $\frac56$ kadarının kalmasını bekleriz. Kuram $b = \frac56 \approx 0.833$ ve $H = \frac{\log 2}{\log 1.2} \approx 3.80$ atış verir. Bunlar ölçülen değerlere yakındır.
+Her zar $\frac16$ olasılıkla 6 gösterir, bu yüzden her atıştan sonra zarların $\frac56$ kadarının kalmasını bekleriz. Teori $b = \frac56 \approx 0.833$ ve $H = \frac{\log 2}{\log 1.2} \approx 3.80$ atış verir. Bunlar ölçülen değerlere yakındır.
 
 ::: remark rem:hlf-not-straight (Noktalar eğrildiğinde)
 Yarı logaritmik bir grafikte noktalar eğriliyorsa model üstel değildir. $Q = 10 + 5t$ doğrusal büyümesi, yarı logaritmik grafikte aşağı doğru eğilen bir eğri verir, çünkü 5'lik her adım daha küçük bir çarpanla çarpar. Bölüm 11 yatay ekseni de logaritmik bir ölçeğe koyar.

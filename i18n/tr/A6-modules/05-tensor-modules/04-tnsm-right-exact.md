@@ -14,7 +14,7 @@ Böylece @thm:tnsm-universal şu koşulu sağlayan bir $f \otimes g : M \otimes_
 $$ (f \otimes g)(m \otimes n) = f(m) \otimes g(n) . $$
 Saf tensörler üzerinde kontrol edersek $(f'f) \otimes (g'g) = (f' \otimes g')(f \otimes g)$ ve $\mathrm{id}_M \otimes \mathrm{id}_N = \mathrm{id}$ elde ederiz. Vektör uzayları için bu, @prop:tp-map-product ile verilen dönüşümdür. $f \otimes \mathrm{id}_N$ yerine $f \otimes 1$ yazarız.
 
-## Sıfıra dönüşen bire bir bir dönüşüm
+## Sıfıra dönüşen birebir bir dönüşüm
 
 Şu dizi tamdır:
 $$ 0 \to \mathbb{Z} \xrightarrow{\ 2\ } \mathbb{Z} \xrightarrow{\ \pi\ } \mathbb{Z}/2 \to 0 $$
@@ -25,7 +25,7 @@ $$ \mathbb{Z}/2 \xrightarrow{\ 0\ } \mathbb{Z}/2 \xrightarrow{\ \cong\ } \mathbb
 Ama başına $0 \to$ eklenince tam değildir (@fig:tnsm-not-left-exact). $2\mathbb{Z} \cong \mathbb{Z}$ farkıyla bu, @ex:tnsm-2z örneğidir.
 
 ::: figure fig:tnsm-not-left-exact {fig=a6-tnsm-not-left-exact width=0.9}
-Tensörleme bire bir bir dönüşümü bozabilir. (a) $\mathbb{Z}$ üzerinde $2$ ile çarpma bire birdir; içi boş tek sayılar görüntüsünde değildir. (b) Bunun $\mathbb{Z}/2$ ile tensör çarpımı, $\mathbb{Z} \otimes \mathbb{Z}/2 \cong \mathbb{Z}/2$ üzerindeki $2 \otimes \mathrm{id}$ dönüşümüdür. $1 \otimes 1$ elemanını $2 \otimes 1 = 1 \otimes 2 = 0$ elemanına gönderir, yani sıfır dönüşümdür.
+Tensörleme birebir bir dönüşümü bozabilir. (a) $\mathbb{Z}$ üzerinde $2$ ile çarpma birebirdir; içi boş tek sayılar görüntüsünde değildir. (b) Bunun $\mathbb{Z}/2$ ile tensör çarpımı, $\mathbb{Z} \otimes \mathbb{Z}/2 \cong \mathbb{Z}/2$ üzerindeki $2 \otimes \mathrm{id}$ dönüşümüdür. $1 \otimes 1$ elemanını $2 \otimes 1 = 1 \otimes 2 = 0$ elemanına gönderir, yani sıfır dönüşümdür.
 :::
 
 Demek ki tensörleme soldan tam değildir, ama sağdan tamdır.
@@ -49,10 +49,10 @@ $L \subseteq \ker(g \otimes 1)$, çünkü $(g \otimes 1)(f \otimes 1) = (gf) \ot
 
 $\ker(g \otimes 1) \subseteq L$. $g \otimes 1$, $\bar g(m \otimes n + L) = g(m) \otimes n$ ile tanımlanan bir $\bar g : (M \otimes_R N)/L \to M'' \otimes_R N$ dönüşümü indükler. $\bar g$ için bir sol ters $h$ kuracağız. $m'' \in M''$ için $g(m) = m''$ olacak şekilde bir $m$ seçin ve şunu tanımlayın:
 $$ \beta(m'', n) = m \otimes n + L . $$
-Bu, $m$'nin seçimine bağlı değildir: $g(m_1) = m''$ ise bir $m'$ için $m - m_1 = f(m')$ olur, dolayısıyla $(m - m_1) \otimes n \in L$ olur. $\beta$ dönüşümü dengelidir, çünkü $g(m + m_1) = g(m) + g(m_1)$, $g(mr) = g(m)r$ ve $mr \otimes n = m \otimes rn$. Böylece @thm:tnsm-universal, $h(g(m) \otimes n) = m \otimes n + L$ olan bir $h$ verir. O zaman $h\bar g$, $(M \otimes_R N)/L$ modülünü üreten $m \otimes n + L$ sınıflarını sabit bırakır, yani $h\bar g = \mathrm{id}$ olur. Demek ki $\bar g$ bire birdir ve $\ker(g \otimes 1) = L$ olur.
+Bu, $m$'nin seçimine bağlı değildir: $g(m_1) = m''$ ise bir $m'$ için $m - m_1 = f(m')$ olur, dolayısıyla $(m - m_1) \otimes n \in L$ olur. $\beta$ dönüşümü dengelidir, çünkü $g(m + m_1) = g(m) + g(m_1)$, $g(mr) = g(m)r$ ve $mr \otimes n = m \otimes rn$. Böylece @thm:tnsm-universal, $h(g(m) \otimes n) = m \otimes n + L$ olan bir $h$ verir. O zaman $h\bar g$, $(M \otimes_R N)/L$ modülünü üreten $m \otimes n + L$ sınıflarını sabit bırakır, yani $h\bar g = \mathrm{id}$ olur. Demek ki $\bar g$ birebirdir ve $\ker(g \otimes 1) = L$ olur.
 :::
 
-Böylece $M'' \otimes_R N$, $M \otimes_R N$ modülünün $M' \otimes_R N$ modülünün görüntüsüne göre bölüm modülüdür. Bölüm 7, $- \otimes_R N$ bire bir her dönüşümü bire bir bırakıyorsa, dolayısıyla her tam diziyi tam bırakıyorsa $N$ modülüne düz der. Yukarıdaki örneğe göre $\mathbb{Z}/2$, $\mathbb{Z}$ üzerinde düz değildir.
+Böylece $M'' \otimes_R N$, $M \otimes_R N$ modülünün $M' \otimes_R N$ modülünün görüntüsüne göre bölüm modülüdür. Bölüm 7, $- \otimes_R N$ birebir her dönüşümü birebir bırakıyorsa, dolayısıyla her tam diziyi tam bırakıyorsa $N$ modülüne düz der. Yukarıdaki örneğe göre $\mathbb{Z}/2$, $\mathbb{Z}$ üzerinde düz değildir.
 
 ## Direkt toplamlar
 

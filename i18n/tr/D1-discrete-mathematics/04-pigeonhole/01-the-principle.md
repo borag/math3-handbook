@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F1 Bölüm 10, $n + 1$ elemanlı bir kümeden $n$ elemanlı bir kümeye bire bir bir fonksiyon olmadığını ispatladı ve bundan güvercin yuvası ilkesini çıkardı: @cor:card-pigeonhole. İlkeyi şimdi nesneler ve kutular diliyle yeniden ifade ediyoruz ve yalnızca toplama ilkesini kullanan ikinci bir ispat veriyoruz.
+F1 Bölüm 10, $n + 1$ elemanlı bir kümeden $n$ elemanlı bir kümeye birebir bir fonksiyon olmadığını ispatladı ve bundan güvercin yuvası ilkesini çıkardı: @cor:card-pigeonhole. İlkeyi şimdi nesneler ve kutular diliyle yeniden ifade ediyoruz ve yalnızca toplama ilkesini kullanan ikinci bir ispat veriyoruz.
 
 ::: theorem thm:pigeonhole (Güvercin yuvası ilkesi)
 $A$ ve $B$, $\lvert A \rvert > \lvert B \rvert$ olan sonlu kümeler ve $f \colon A \to B$ bir fonksiyon olsun. O zaman $A$'nın $f(a) = f(a')$ olan iki $a \ne a'$ elemanı vardır. Sözle: $n$ kutuya $n$'den fazla nesne konursa, bir kutuya en az iki nesne düşer.
@@ -21,7 +21,7 @@ Her kutuda en çok bir nesne olsaydı toplam en çok $\lvert B \rvert$ olurdu ve
 ::: lean thm:pigeonhole
 :::
 
-$A_b$ kümeleri $f$'nin lifleridir ve $\lvert A \rvert = \sum_b \lvert A_b \rvert$ özdeşliği, bu bölümdeki ilkenin bütün biçimlerinin kaynağıdır. Karşıt ters biçimiyle teorem şunu söyler: sonlu kümeler arasında [[injective|bire bir]] bir $f \colon A \to B$ fonksiyonu $\lvert A \rvert \le \lvert B \rvert$ olmasını gerektirir. Mathlib bu teoremi `Fintype.exists_ne_map_eq_of_card_lt` olarak ifade eder.
+$A_b$ kümeleri $f$'nin lifleridir ve $\lvert A \rvert = \sum_b \lvert A_b \rvert$ özdeşliği, bu bölümdeki ilkenin bütün biçimlerinin kaynağıdır. Karşıt ters biçimiyle teorem şunu söyler: sonlu kümeler arasında [[injective|birebir]] bir $f \colon A \to B$ fonksiyonu $\lvert A \rvert \le \lvert B \rvert$ olmasını gerektirir. Mathlib bu teoremi `Fintype.exists_ne_map_eq_of_card_lt` olarak ifade eder.
 
 İlke bize bir kutuda iki nesne olduğunu söyler. Hangi kutu olduğunu söylemez ve bulmak için bakmaktan başka bir yol vermez. Gücü de sınırı da budur: varlığı yalnızca sayarak ispatlar, bu yüzden fonksiyon hakkında iki kümenin büyüklüklerinden başka hiçbir şey bilmediğimizde bile uygulanır.
 

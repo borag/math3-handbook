@@ -25,8 +25,8 @@ $F_1, F_2, F_3$ dağılım fonksiyonları olsun ve $p_1, p_2, p_3 \ge 0$ için $
 $X$ bir rastgele değişken ve $g \colon \mathbb{R} \to \mathbb{R}$ bir Borel fonksiyonu olsun.
 
 1. $\sigma(g(X)) \subseteq \sigma(X)$ olduğunu gösterin.
-2. $g$ bire bir ise ve $g^{-1}$, $g$'nin görüntü kümesi üzerinde Borel ise eşitliğin geçerli olduğunu gösterin.
-3. $\sigma(g(X)) = \sigma(X)$ olacak şekilde, bire bir olmayan bir Borel $g$ ve bir $X$ verin.
+2. $g$ birebir ise ve $g^{-1}$, $g$'nin görüntü kümesi üzerinde Borel ise eşitliğin geçerli olduğunu gösterin.
+3. $\sigma(g(X)) = \sigma(X)$ olacak şekilde, birebir olmayan bir Borel $g$ ve bir $X$ verin.
 :::
 
 ::: exercise exr:pspace-intervals {level=2}
@@ -70,7 +70,7 @@ $(\Omega, \mathcal{F}, \mathbb{P})$ tam olsun. $X$ bir rastgele değişken ve $Y
 :::
 
 ::: exercise exr:pspace-doob-dynkin-vector {level=3}
-@thm:pspace-doob-dynkin teoremini $\mathbb{R}^n$ değerli $Y$ için ispatlayın: $Y$'nin her koordinatı $\sigma(X)$-ölçülebilir ise, ölçülebilir bir $g \colon E \to \mathbb{R}^n$ ile $Y = g(X)$ olur. Sonra $X$ ve $Y$, $\sigma(Y) = \sigma(X)$ olan rastgele değişkenler olsun. Borel $g$ ve $h$ ile $Y = g(X)$ ve $X = h(Y)$ olduğunu gösterin. $g$'nin tüm $\mathbb{R}$ üzerinde bire bir olması gerekir mi?
+@thm:pspace-doob-dynkin teoremini $\mathbb{R}^n$ değerli $Y$ için ispatlayın: $Y$'nin her koordinatı $\sigma(X)$-ölçülebilir ise, ölçülebilir bir $g \colon E \to \mathbb{R}^n$ ile $Y = g(X)$ olur. Sonra $X$ ve $Y$, $\sigma(Y) = \sigma(X)$ olan rastgele değişkenler olsun. Borel $g$ ve $h$ ile $Y = g(X)$ ve $X = h(Y)$ olduğunu gösterin. $g$'nin tüm $\mathbb{R}$ üzerinde birebir olması gerekir mi?
 :::
 
 ::: exercise exr:pspace-decomposition-unique {level=3}
@@ -85,7 +85,7 @@ $\Omega = \{0, 1\}^{\mathbb{N}}$ olsun ve silindir kümelerinin ürettiği çarp
 
 1. Silindir kümelerinin boş kümeyle birlikte bir π-sistemi oluşturduğunu gösterin.
 2. $\mathbb{P}$ ve $\mathbb{Q}$, $\mathcal{C}$ üzerinde, tüm silindir kümelerinde uyuşan olasılıklar olsun. $\mathbb{P} = \mathbb{Q}$ olduğunu gösterin.
-3. $D \colon [0, 1) \to \Omega$ ikili basamaklara giden dönüşüm olsun. Bir $A \subseteq \Omega$ kümesinin ancak ve ancak $D^{-1}(A)$ bir Borel kümesi ise $\mathcal{C}$ içinde olduğunu gösterin. İpucu: $D$, $[0, 1)$ kümesinden, sonu hep birlerden oluşmayan dizilerin $\Omega'$ kümesine giden bir bire bir örten dönüşümdür ve $\Omega \setminus \Omega'$ sayılabilirdir.
+3. $D \colon [0, 1) \to \Omega$ ikili basamaklara giden dönüşüm olsun. Bir $A \subseteq \Omega$ kümesinin ancak ve ancak $D^{-1}(A)$ bir Borel kümesi ise $\mathcal{C}$ içinde olduğunu gösterin. İpucu: $D$, $[0, 1)$ kümesinden, sonu hep birlerden oluşmayan dizilerin $\Omega'$ kümesine giden bir birebir örten dönüşümdür ve $\Omega \setminus \Omega'$ sayılabilirdir.
 :::
 
 ::: exercise exr:pspace-flip-vitali {level=3}

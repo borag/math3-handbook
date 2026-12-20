@@ -18,7 +18,7 @@ $w$'nin devirlerinde bir aşım, yukarı çıkan bir $i \to w(i)$ adımıdır, b
 
 ## Temel eşleme
 
-@thm:cycle-decomposition-unique gereğince $w$, devirlerin sırası ve her devrin ilk elemanı dışında, ayrık devirlerin bir çarpımı olarak tek bir biçimde yazılır. Sırayı sabitleyin: her devri en büyük elemanı başta olacak biçimde yazın ve devirleri en büyük elemanlarının artan sırasına göre dizin. Bu, $w$'nin [standart biçim]{.idx}idir. Sonra parantezleri silin. $w$'yi geriye kalan kelimeye götüren $w \mapsto \hat{w}$ dönüşümüne Foata'nın **temel eşleme**si (fundamental bijection) denir [@foata1970].
+@thm:cycle-decomposition-unique gereğince $w$, devirlerin sırası ve her devrin ilk elemanı farkıyla, ayrık devirlerin bir çarpımı olarak tek bir biçimde yazılır. Sırayı sabitleyin: her devri en büyük elemanı başta olacak biçimde yazın ve devirleri en büyük elemanlarının artan sırasına göre dizin. Bu, $w$'nin [standart biçim]{.idx}idir. Sonra parantezleri silin. $w$'yi geriye kalan kelimeye götüren $w \mapsto \hat{w}$ dönüşümüne Foata'nın **temel eşleme**si (fundamental bijection) denir [@foata1970].
 
 $w = 3612574$ için devirler $1 \to 3 \to 1$, $5 \to 5$ ve $2 \to 6 \to 7 \to 4 \to 2$'dir. Standart biçim $(3 \; 1)(5)(7 \; 4 \; 2 \; 6)$ olur, dolayısıyla @fig:pst-fundamental içindeki resimdeki gibi $\hat{w} = 3157426$ bulunur.
 

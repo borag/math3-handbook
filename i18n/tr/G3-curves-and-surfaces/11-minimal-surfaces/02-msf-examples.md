@@ -92,10 +92,10 @@ bu, @eq:rsf-enneper eşitliğindeki dönüşümdür.
 
 Türevleri $\mathbf{x}_u = (1 - u^2 + v^2, \ 2uv, \ 2u)$ ve $\mathbf{x}_v = (2uv, \ 1 - v^2 + u^2, \ -2v)$ olur. Kısa bir hesap $E = G = (1 + u^2 + v^2)^2$ ve $F = 0$ verir, yani harita izotermaldir. İkinci türevler şunlardır:
 $$ \mathbf{x}_{uu} = (-2u, \ 2v, \ 2) , \qquad \mathbf{x}_{vv} = (2u, \ -2v, \ -2) = -\mathbf{x}_{uu} . $$
-Böylece $g = -e$ ve @eq:msf-mean gereğince $H = (e + g)/(2E) = 0$ bulunur. Enneper yüzeyi minimaldir ama @def:rsf-regular-surface anlamında regüler bir yüzey değildir. Dönüşüm $u^2 + v^2 < 3$ dairesinde bire birdir ve bu dairenin dışında kendini keser. Bire bir olan bir parça ve daha büyük bir parça @fig:msf-enneper içindeki resimdedir.
+Böylece $g = -e$ ve @eq:msf-mean gereğince $H = (e + g)/(2E) = 0$ bulunur. Enneper yüzeyi minimaldir ama @def:rsf-regular-surface anlamında regüler bir yüzey değildir. Dönüşüm $u^2 + v^2 < 3$ dairesinde birebirdir ve bu dairenin dışında kendini keser. Birebir olan bir parça ve daha büyük bir parça @fig:msf-enneper içindeki resimdedir.
 
 ::: figure fig:msf-enneper {fig=g3-msf-enneper width=1.0}
-Solda: bire bir olan $u^2 + v^2 \le 1.5^2$ için Enneper yüzeyi. Sağda: $u^2 + v^2 \le 2.4^2$ parçası. Burada yüzey, iki siyah eğri boyunca kendinden geçer.
+Solda: birebir olan $u^2 + v^2 \le 1.5^2$ için Enneper yüzeyi. Sağda: $u^2 + v^2 \le 2.4^2$ parçası. Burada yüzey, iki siyah eğri boyunca kendinden geçer.
 :::
 
 ::: check chk:msf-examples

@@ -16,11 +16,11 @@ Fisher 1925 tarihli kitabında varyans analizinde kareler toplamlarını ayırd�
 
 ## Buradan nereye
 
-Bölüm 11, genel biçimini bu bölümün ispatladığı $F$ testini bir ya da daha çok faktörlü tasarlanmış deneyler için kullandı ve grup ortalamalarını kontrastlarla karşılaştırdı. P7 Matematiksel İstatistik'te @prop:nlm-large-sample için büyük örneklem kuramı ispatlanır ve sandviç kestiricisi genelleştirilmiş doğrusal modeller ve kestirim denklemleri için yeniden karşımıza çıkar. P15 Yüksek Boyutlu İstatistik, $p$ sayısının $n$'ye yakın ya da ondan büyük olduğu regresyonu ele alır. Bu bölümün teoremleri orada geçerli değildir.
+Bölüm 11, genel biçimini bu bölümün ispatladığı $F$ testini bir ya da daha çok faktörlü tasarlanmış deneyler için kullandı ve grup ortalamalarını kontrastlarla karşılaştırdı. P7 Matematiksel İstatistik'te @prop:nlm-large-sample için büyük örneklem teorisi ispatlanır ve sandviç kestiricisi genelleştirilmiş doğrusal modeller ve kestirim denklemleri için yeniden karşımıza çıkar. P15 Yüksek Boyutlu İstatistik, $p$ sayısının $n$'ye yakın ya da ondan büyük olduğu regresyonu ele alır. Bu bölümün teoremleri orada geçerli değildir.
 
 ## Başka kitaplar
 
-Seber ve Lee (2003), doğrusal modeli kuadratik formlarla, doğrusal hipotez testleriyle ve eşzamanlı aralıklarla eksiksiz biçimde işler [@seber2003]. Rao (1973), Bölüm 4'te kestirilebilir fonksiyonları ve Gauss-Markov teoremini, daha düşük ranklı bir tasarıma izin veren genel bir çerçevede ele alır [@rao1973]. Lehmann ve Casella (1998), en küçük kareleri yansız kestirim kuramının içine yerleştirir [@lehmann1998]. Stewart'ın Gauss makalesi çevirisi (1995), teoremin özgün ispatını okumanızı sağlar [@gauss1995].
+Seber ve Lee (2003), doğrusal modeli kuadratik formlarla, doğrusal hipotez testleriyle ve eşzamanlı aralıklarla eksiksiz biçimde işler [@seber2003]. Rao (1973), Bölüm 4'te kestirilebilir fonksiyonları ve Gauss-Markov teoremini, daha düşük ranklı bir tasarıma izin veren genel bir çerçevede ele alır [@rao1973]. Lehmann ve Casella (1998), en küçük kareleri yansız kestirim teorisinin içine yerleştirir [@lehmann1998]. Stewart'ın Gauss makalesi çevirisi (1995), teoremin özgün ispatını okumanızı sağlar [@gauss1995].
 
 ## Lean
 

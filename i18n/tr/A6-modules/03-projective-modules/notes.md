@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Projektif modüller, bir adları olmadan önce sayılar teorisinde ortaya çıktı. Steinitz, 1911'de bir sayı cisminin tam sayılar halkası üzerindeki sonlu üreteçli modülleri inceledi [@steinitz1911]. Burulması olmayan her böyle modülün ideallerin bir direkt toplamı olduğunu ve $I \oplus J \cong R \oplus IJ$ olduğunu gösterdi. Bu, @thm:proj-steinitz teoremidir. Böylece ideal sınıfları, bu modüllerin serbest olmaktan ne kadar uzak olduğunu ölçer.
+Projektif modüller, bir adları olmadan önce sayı teorisinde ortaya çıktı. Steinitz, 1911'de bir sayı cisminin tam sayılar halkası üzerindeki sonlu üreteçli modülleri inceledi [@steinitz1911]. Burulması olmayan her böyle modülün ideallerin bir direkt toplamı olduğunu ve $I \oplus J \cong R \oplus IJ$ olduğunu gösterdi. Bu, @thm:proj-steinitz teoremidir. Böylece ideal sınıfları, bu modüllerin serbest olmaktan ne kadar uzak olduğunu ölçer.
 
 Serbest çözülümler daha da eskidir. Hilbert'in cebirsel formlar teorisi üzerine 1890 tarihli makalesi [@hilbert1890] taban teoremini ve syzygy teoremini ispatladı: bir polinom halkası üzerindeki bir modülün üreteçleri arasındaki bağıntıların kendi bağıntıları vardır ve $n$ değişken için zincir en çok $n$ adımda durur.
 
@@ -18,7 +18,7 @@ Serre 1955'te, $k[x_1, \dots, x_n]$ üzerindeki her sonlu üreteçli projektif m
 
 ## Buradan nereye
 
-Bölüm 6, $\operatorname{Hom}(P, -)$ funktörünün ancak ve ancak $P$ projektif ise tam dizileri tam bıraktığını gösterir. Bölüm 7, projektif modüllerin düz olduğunu gösterir: Bölüm 5'teki gibi onlarla tensör çarpımı almak bire bir dönüşümleri korur. Bölüm 12, @exr:proj-kaplansky alıştırmasının aracı olan Nakayama lemmasını herhangi bir halka üzerinde ispatlar. A7, @thm:proj-steinitz teoremini her Dedekind bölgesi için ispatlar; @sec:proj-ideal içindeki idealler bu bölgelerde yaşar. T2 bu teoremi tam sayılar halkaları için kullanır. A10, Ext ve Tor funktörlerini projektif çözülümlerle tanımlar, @thm:proj-syzygy teoremini ispatlar ve bir modülü, böyle bir çözülümün en kısa uzunluğuyla, yani projektif boyutuyla ölçer.
+Bölüm 6, $\operatorname{Hom}(P, -)$ funktörünün ancak ve ancak $P$ projektif ise tam dizileri tam bıraktığını gösterir. Bölüm 7, projektif modüllerin düz olduğunu gösterir: Bölüm 5'teki gibi onlarla tensör çarpımı almak birebir dönüşümleri korur. Bölüm 12, @exr:proj-kaplansky alıştırmasının aracı olan Nakayama lemmasını herhangi bir halka üzerinde ispatlar. A7, @thm:proj-steinitz teoremini her Dedekind bölgesi için ispatlar; @sec:proj-ideal içindeki idealler bu bölgelerde yaşar. T2 bu teoremi tam sayılar halkaları için kullanır. A10, Ext ve Tor funktörlerini projektif çözülümlerle tanımlar, @thm:proj-syzygy teoremini ispatlar ve bir modülü, böyle bir çözülümün en kısa uzunluğuyla, yani projektif boyutuyla ölçer.
 
 Mathlib'de [@mathlib2026] `Module.Projective R P`, projektif modüllerin sınıfıdır. Tanımı, $P$ üzerindeki serbest modülden $P$'ye giden dönüşümün bir kesitini ister; bu, tek bir dizi için @thm:proj-equivalent içindeki biçim 2'dir. `Module.projective_lifting_property` ise @def:proj-projective tanımındaki kaldırma özelliğini verir. `Module.Projective.of_free`, serbest modülleri projektif yapan örnektir. `Module.Projective.of_split`, bir projektif modülün direkt toplam teriminin projektif olduğunu söyler. `Module.Projective.iff_split` ise biçim 3'tür. Bir esas ideal bölgesi üzerinde `Module.free_of_finite_type_torsion_free'` örneği, burulmasız sonlu üreteçli bir modülü serbest yapar; bu, @thm:proj-pid-free teoremini kapsar.
 

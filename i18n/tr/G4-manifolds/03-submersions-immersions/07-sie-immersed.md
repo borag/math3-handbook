@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sekiz şekli ile yoğun doğru gömülü altmanifold değildir, ama bire bir daldırmaların görüntüleridir ve onlara tanım kümesinin yapısını verebiliriz. Bu kısım böyle alt kümeleri adlandırır ve topoloji alt uzay topolojisi olmadığında neyin ters gittiğini gösterir.
+Sekiz şekli ile yoğun doğru gömülü altmanifold değildir, ama birebir daldırmaların görüntüleridir ve onlara tanım kümesinin yapısını verebiliriz. Bu kısım böyle alt kümeleri adlandırır ve topoloji alt uzay topolojisi olmadığında neyin ters gittiğini gösterir.
 
 ## Tanım ve örnekler
 
@@ -14,9 +14,9 @@ Sekiz şekli ile yoğun doğru gömülü altmanifold değildir, ama bire bir dal
 Alt uzay topolojisi olması gerekmeyen bir topoloji ve bir pürüzsüz yapı ile donatılmış, $\iota \colon S \to M$ içerme dönüşümü bir pürüzsüz daldırma olan bir $S \subseteq M$ alt kümesine $M$'nin bir **daldırılmış altmanifold**u (immersed submanifold) denir.
 :::
 
-Her gömülü altmanifold bir daldırılmış altmanifolddur. $F \colon P \to M$ bire bir bir daldırma ise görüntüsü $F(P)$ bir daldırılmış altmanifolddur: $F(P)$'ye, $F \colon P \to F(P)$ bire bir örten dönüşümünü bir difeomorfizma yapan topolojiyi ve pürüzsüz yapıyı verin. O zaman $F(P)$'nin içerme dönüşümü $F \circ F^{-1}$ olur ve bir daldırmadır. Tersine, her daldırılmış altmanifold, bire bir $\iota$ daldırmasının görüntüsüdür. Yani daldırılmış altmanifoldlar, yapısı taşınmış olarak, bire bir daldırmaların görüntüleridir.
+Her gömülü altmanifold bir daldırılmış altmanifolddur. $F \colon P \to M$ birebir bir daldırma ise görüntüsü $F(P)$ bir daldırılmış altmanifolddur: $F(P)$'ye, $F \colon P \to F(P)$ birebir örten dönüşümünü bir difeomorfizma yapan topolojiyi ve pürüzsüz yapıyı verin. O zaman $F(P)$'nin içerme dönüşümü $F \circ F^{-1}$ olur ve bir daldırmadır. Tersine, her daldırılmış altmanifold, birebir $\iota$ daldırmasının görüntüsüdür. Yani daldırılmış altmanifoldlar, yapısı taşınmış olarak, birebir daldırmaların görüntüleridir.
 
-Yapı, alt küme tarafından belirlenmez. $E$, $(-\pi, \pi)$ üzerinde $\beta(t) = (\sin 2t, \sin t)$ dönüşümünün görüntüsü olan sekiz şekli olsun. $(-\pi, \pi)$ üzerinde $\tilde\beta(t) = \beta(t + \pi) = (\sin 2t, -\sin t)$ dönüşümü de görüntüsü $E$ olan bire bir bir daldırmadır. $\beta$ gibi, $t = 0$ anında orijinden geçer, ama öbür kol boyunca:
+Yapı, alt küme tarafından belirlenmez. $E$, $(-\pi, \pi)$ üzerinde $\beta(t) = (\sin 2t, \sin t)$ dönüşümünün görüntüsü olan sekiz şekli olsun. $(-\pi, \pi)$ üzerinde $\tilde\beta(t) = \beta(t + \pi) = (\sin 2t, -\sin t)$ dönüşümü de görüntüsü $E$ olan birebir bir daldırmadır. $\beta$ gibi, $t = 0$ anında orijinden geçer, ama öbür kol boyunca:
 $$ \beta'(0) = (2, 1) , \qquad \tilde\beta'(0) = (2, -1) . $$
 Böylece $E$'nin bir daldırılmış altmanifold olarak iki yapısı vardır: $E_\beta$ ve $E_{\tilde\beta}$. Bunların $T_{(0,0)}E$ teğet doğruları farklıdır. $E_\beta$'da orijin çevresindeki küçük bir yay, eğimi $1/2$ olan yaydır. $E_{\tilde\beta}$'da eğimi $-1/2$ olan yaydır. İkisi de alt uzay topolojisi değildir, çünkü @prop:sie-figure-eight gereğince iki dönüşümden hiçbiri, bu topolojiyle donatılmış $E$ üzerine bir homeomorfizma değildir.
 

@@ -21,13 +21,13 @@ Daha genel olarak, $A_1, \dots, A_k$ sonlu kümeler ise ve her $i \ne j$ için $
 :::
 
 ::: proof
-$m = \lvert A \rvert$ ve $n = \lvert B \rvert$ olsun ve $f \colon [m] \to A$ ile $g \colon [n] \to B$ bire bir örten fonksiyonlar olsun. $h \colon [m + n] \to A \cup B$ fonksiyonunu $i \le m$ için $h(i) = f(i)$ ve $i > m$ için $h(i) = g(i - m)$ olarak tanımlayın. Bu, @fig:sum-rule ile gösterilen sayımdır.
+$m = \lvert A \rvert$ ve $n = \lvert B \rvert$ olsun ve $f \colon [m] \to A$ ile $g \colon [n] \to B$ birebir örten fonksiyonlar olsun. $h \colon [m + n] \to A \cup B$ fonksiyonunu $i \le m$ için $h(i) = f(i)$ ve $i > m$ için $h(i) = g(i - m)$ olarak tanımlayın. Bu, @fig:sum-rule ile gösterilen sayımdır.
 
 $h$ fonksiyonu örtendir. $A$'nın bir elemanı, bir $i \le m$ için $f(i)$'dir, dolayısıyla $h(i)$'dir. $B$'nin bir elemanı, bir $j \le n$ için $g(j)$'dir, dolayısıyla $h(m + j)$'dir.
 
-$h$ fonksiyonu bire birdir. $h(i) = h(i')$ olsun. $i$ ve $i'$ ikisi de en çok $m$ ise $f(i) = f(i')$ olur ve $f$ bire bir olduğu için $i = i'$ bulunur. İkisi de $m$'den büyükse $g(i - m) = g(i' - m)$ olur ve yine $i = i'$ bulunur. $i \le m < i'$ ise $h(i)$ $A$'dadır, $h(i')$ ise $B$'dedir. $A \cap B = \varnothing$ olduğu için bunlar farklıdır. Bu durum olamaz.
+$h$ fonksiyonu birebirdir. $h(i) = h(i')$ olsun. $i$ ve $i'$ ikisi de en çok $m$ ise $f(i) = f(i')$ olur ve $f$ birebir olduğu için $i = i'$ bulunur. İkisi de $m$'den büyükse $g(i - m) = g(i' - m)$ olur ve yine $i = i'$ bulunur. $i \le m < i'$ ise $h(i)$ $A$'dadır, $h(i')$ ise $B$'dedir. $A \cap B = \varnothing$ olduğu için bunlar farklıdır. Bu durum olamaz.
 
-Demek ki $h$ bire bir örtendir ve $\lvert A \cup B \rvert = m + n$ olur. $k$ küme için $k$ üzerinden tümevarım kullanırız. $k = 1$ durumunda ispatlanacak bir şey yoktur. $k \ge 2$ için $A_1 \cup \dots \cup A_{k-1}$ kümesi $A_k$ ile ayrıktır, çünkü $A_k$, $i < k$ olan her $A_i$ ile ayrıktır. İki küme durumu ve $k - 1$ durumu $\lvert A_1 \cup \dots \cup A_k \rvert = (\lvert A_1 \rvert + \dots + \lvert A_{k-1} \rvert) + \lvert A_k \rvert$ sonucunu verir.
+Demek ki $h$ birebir örtendir ve $\lvert A \cup B \rvert = m + n$ olur. $k$ küme için $k$ üzerinden tümevarım kullanırız. $k = 1$ durumunda ispatlanacak bir şey yoktur. $k \ge 2$ için $A_1 \cup \dots \cup A_{k-1}$ kümesi $A_k$ ile ayrıktır, çünkü $A_k$, $i < k$ olan her $A_i$ ile ayrıktır. İki küme durumu ve $k - 1$ durumu $\lvert A_1 \cup \dots \cup A_k \rvert = (\lvert A_1 \rvert + \dots + \lvert A_{k-1} \rvert) + \lvert A_k \rvert$ sonucunu verir.
 :::
 
 ::: lean thm:sum-rule
@@ -39,8 +39,8 @@ Bu teoreme **toplama ilkesi** (sum rule) denir. Uygulamada şunu söyler: bir k�
 Birim karelerden oluşan $3 \times 3$ bir ızgarada her büyüklükte kaç kare bulabilirsiniz? Kareleri kenarlarına göre ayırın. Kenarı 1 olan 9 kare vardır. Kenarı 2 olan bir karenin sol alt köşesi 4 ızgara noktasından birindedir ve kenarı 3 olan 1 kare vardır. Hiçbir karenin iki farklı kenar uzunluğu yoktur, dolayısıyla durumlar ayrıktır ve toplama ilkesi $9 + 4 + 1 = 14$ kare verir.
 :::
 
-::: example ex:cnt-repdigits (Rakamları eşit olan sayılar)
-1000'den küçük kaç pozitif tam sayının bütün rakamları eşittir? Bunları rakam sayısına göre ayırın. Bir basamaklı olanlar 9 tanedir: $1, \dots, 9$. İki basamaklı olanlarda sayı, 1'den 9'a kadar bir $d$ rakamı için $11d$ biçimindedir, yani yine 9 tane vardır. Üç basamaklı olanlar $111d$ biçimindedir ve 9 tane daha vardır. Toplam $27$ eder.
+::: example ex:cnt-repdigits (Basamakları eşit olan sayılar)
+1000'den küçük kaç pozitif tam sayının bütün basamakları eşittir? Bunları basamak sayısına göre ayırın. Bir basamaklı olanlar 9 tanedir: $1, \dots, 9$. İki basamaklı olanlarda sayı, 1'den 9'a kadar bir $d$ basamağı için $11d$ biçimindedir, yani yine 9 tane vardır. Üç basamaklı olanlar $111d$ biçimindedir ve 9 tane daha vardır. Toplam $27$ eder.
 :::
 
 Bir küme ve onun bir alt kümesi, ilkenin ikinci bir biçimini verir. $B \subseteq A$ ise $A$, $B$ ile $A \setminus B$'nin ayrık birleşimidir.
@@ -53,7 +53,7 @@ $A$ sonlu bir küme ve $B \subseteq A$ olsun. O zaman $\lvert A \setminus B \rve
 $B$ ve $A \setminus B$ kümeleri ayrıktır ve birleşimleri $A$'dır. @thm:sum-rule gereğince $\lvert A \rvert = \lvert B \rvert + \lvert A \setminus B \rvert$ olur.
 :::
 
-İstediğiniz nesneler çok, diğerleri az olduğunda tümleyen işe yarar. $[100]$ içindeki tam sayılardan 5'in katları $5, 10, \dots, 100$ olup 20 sayıdır, dolayısıyla $[100]$ içindeki $100 - 20 = 80$ tam sayı 5'in katı değildir. Bir sonraki kısım, verilen bir rakamı içeren sayılar için tümleyeni kullanır.
+İstediğiniz nesneler çok, diğerleri az olduğunda tümleyen işe yarar. $[100]$ içindeki tam sayılardan 5'in katları $5, 10, \dots, 100$ olup 20 sayıdır, dolayısıyla $[100]$ içindeki $100 - 20 = 80$ tam sayı 5'in katı değildir. Bir sonraki kısım, verilen bir basamağı içeren sayılar için tümleyeni kullanır.
 
 ::: pitfall pit:cnt-overlap (Üst üste binen durumlar)
 Bir sınıfta 12 öğrenci Fransızca, 9 öğrenci İspanyolca öğreniyor. Sınıfta bir dil öğrenen 21 öğrenci olması gerekmez: ikisini birden öğrenen bir öğrenci iki sayımda da yer alır. Toplama ilkesi ayrık durumlar ister. Bölüm 5, üst üste binen kümeler için $\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$ kuralını ve onun çok kümeli biçimini verir.

@@ -12,7 +12,7 @@ reviewed_by: ""
 - Bir değişmez alt uzay, en çok $\lVert E \rVert$ bölü öbür özdeğerlere olan boşluk kadar döner. Bu dönme kanonik açılarla ölçülür (@def:ept-canonical-angles, @thm:ept-davis-kahan).
 - $\Lambda_\varepsilon(A)$ sözde spektrumu, $\lVert E \rVert < \varepsilon$ olan bütün $A + E$ matrislerinin özdeğerlerini içerir. Bu küme $\sigma_{\min}(z I - A) < \varepsilon$ koşuluyla verilir (@thm:ept-pseudospectra, @prop:ept-normal-pseudospectra, @alg:ept-pseudospectra-grid).
 - Değerler alanı dışbükeydir ve özdeğerleri içerir. $2 \times 2$ boyutlu bir matris için bir elips bölgesidir (@prop:ept-spectrum-in-field, @prop:ept-elliptical-range, @thm:ept-toeplitz-hausdorff, @alg:ept-field-boundary).
-- Sayısal apsis, $\lVert e^{tA} \rVert$ ifadesinin başlangıçtaki büyüme hızıdır. Kreiss sabiti $\sup_k \lVert A^k \rVert$ değerini alttan sınırlar, $e n$ çarpanına kadar da üstten sınırlar (@thm:ept-kreiss).
+- Sayısal apsis, $\lVert e^{tA} \rVert$ ifadesinin başlangıçtaki büyüme hızıdır. Kreiss sabiti $\sup_k \lVert A^k \rVert$ değerini alttan sınırlar, $e n$ çarpanı farkıyla da üstten sınırlar (@thm:ept-kreiss).
 
 ## Semboller
 

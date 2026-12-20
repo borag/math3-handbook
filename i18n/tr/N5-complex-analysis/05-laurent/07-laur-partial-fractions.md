@@ -34,7 +34,7 @@ $$ \frac{1}{(z - 1)^2 (z + 1)} = \frac{1/4}{z + 1} - \frac{1/4}{z - 1} + \frac{1
 $z = 0$ için iki taraf da $1$'dir.
 :::
 
-@fig:laur-partial-fractions, @ex:laur-partial-fractions örneğindeki fonksiyonu ve onun iki esas kısmını gerçek doğru üzerinde gösterir. Her kutbun yakınında fonksiyonla o kutuptaki esas kısım, sınırlı bir fark dışında aynı grafiğe sahiptir.
+@fig:laur-partial-fractions, @ex:laur-partial-fractions örneğindeki fonksiyonu ve onun iki esas kısmını gerçek doğru üzerinde gösterir. Her kutbun yakınında fonksiyonla o kutuptaki esas kısım, sınırlı bir farkla aynı grafiğe sahiptir.
 
 ::: figure fig:laur-partial-fractions {fig=n5-laur-partial-fractions width=0.6}
 $-3 \le x \le 3$ aralığında $f(x) = 1/((x - 1)^2 (x + 1))$ fonksiyonu (düz çizgi), $-1$ noktasındaki esas kısmı $\frac{1}{4(x + 1)}$ (kesik çizgi) ve $1$ noktasındaki esas kısmı $-\frac{1}{4(x - 1)} + \frac{1}{2(x - 1)^2}$ (noktalı çizgi). Fonksiyon, iki esas kısmın toplamıdır ve polinom kısmı $S$, $0$'dır.

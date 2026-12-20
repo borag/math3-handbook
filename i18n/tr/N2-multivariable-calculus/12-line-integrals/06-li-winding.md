@@ -99,7 +99,7 @@ Birinci madde, @thm:line-integral-reparametrization sonucudur. 2. madde için: $
 Bilgisayar, eğri üzerindeki bir nokta listesinden dolanım sayılarını bulur. Bunun için @sec:li-integrals içindeki @eq:li-polyline kuralını $\mathbf{A}_{\mathbf{p}}$ alanına uygular. Tahmin tam olarak bir tam sayı değildir ama hata küçüktür ve yuvarlama dolanım sayısını verir. 2000 noktalı limaçon için $\mathbf{p}_1$, $\mathbf{p}_2$ ve $\mathbf{p}_3$ noktalarında tahminler $2.000007$, $1.000002$ ve $0.000000$ olur (@exr:li-compute).
 
 ::: remark rem:li-wire (Uzayda deliği olan bir kümede bir alan)
-$z$ ekseni çıkarılmış $\mathbb{R}^3$ üzerinde $\mathbf{B}(x, y, z) = \frac{1}{x^2 + y^2}(-y, x, 0)$ alanı kapalıdır. Bunu $\mathbf{A}$ için yaptığımız hesap ve bileşenlerinin $z$'ye bağlı olmaması gösterir. $z$ ekseni etrafındaki bir çember boyunca eğrisel integrali $2\pi$'dir, dolayısıyla korunumlu değildir. Sabit bir çarpana kadar bu alan, elektrik akımı taşıyan uzun ve düz bir telin çevresindeki manyetik alandır. Ampère yasası, manyetik alanın kapalı bir eğri boyunca eğrisel integralinin, eğrinin içinden geçen akımla orantılı olduğunu söyler.
+$z$ ekseni çıkarılmış $\mathbb{R}^3$ üzerinde $\mathbf{B}(x, y, z) = \frac{1}{x^2 + y^2}(-y, x, 0)$ alanı kapalıdır. Bunu $\mathbf{A}$ için yaptığımız hesap ve bileşenlerinin $z$'ye bağlı olmaması gösterir. $z$ ekseni etrafındaki bir çember boyunca eğrisel integrali $2\pi$'dir, dolayısıyla korunumlu değildir. Sabit bir çarpan farkıyla bu alan, elektrik akımı taşıyan uzun ve düz bir telin çevresindeki manyetik alandır. Ampère yasası, manyetik alanın kapalı bir eğri boyunca eğrisel integralinin, eğrinin içinden geçen akımla orantılı olduğunu söyler.
 :::
 
 ::: pitfall pit:li-winding-on-curve

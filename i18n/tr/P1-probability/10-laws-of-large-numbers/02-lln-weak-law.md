@@ -46,7 +46,7 @@ Adil bir madenî paranın tura oranının, $n$ 2000'e kadar giden kırk koşusu.
 @thm:weak-law sınırı, “kaç denemeye ihtiyacım var?” sorusunu yanıtlar. Bir $\varepsilon$ hatası ve bir $\delta$ riski seçin. $\frac{\sigma^2}{n\varepsilon^2} \le \delta$ ise $\overline{X}_n$, en az $1 - \delta$ olasılıkla $\mu$'ye en çok $\varepsilon$ uzaklıktadır. Yani $n \ge \frac{\sigma^2}{\delta \varepsilon^2}$ deneme yeterlidir.
 
 ::: example ex:lln-poll (Çözümlü bir örnek: bir anket)
-Bir ankette rastgele seçilen $n$ kişiye bir planı destekleyip desteklemedikleri soruluyor. Toplumdaki destekçilerin oranı $p$ bilinmiyor. Örneklemdeki oranın, en az yüzde 95 olasılıkla $p$'den en çok 3 yüzde puan uzakta olması için $n$ ne kadar büyük olmalı?
+Bir ankette rastgele seçilen $n$ kişiye bir planı destekleyip desteklemedikleri soruluyor. Toplumdaki destekçilerin oranı $p$ bilinmiyor. Örneklemdeki oranın, en az $\%95$ olasılıkla $p$'den en çok 3 yüzde puan uzakta olması için $n$ ne kadar büyük olmalı?
 
 Her yanıt, başarı olasılığı $p$ olan bir Bernoulli denemesidir. $p$'yi bilmiyoruz ama her $p$ için $p(1-p) \le \frac14$ olur. $\varepsilon = 0.03$ ve $\delta = 0.05$ ile sınır şunu ister:
 $$ n \ge \frac{1}{4 \cdot 0.03^2 \cdot 0.05} = 5555.6 , $$

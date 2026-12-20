@@ -90,7 +90,7 @@ $m = 100000$ kopya ile paketin testi aşağıdaki uzaklıkları buldu. Simülasy
 Her uzaklık kendi sınırının altındadır, 4 ile 9 arasında bir çarpanla. $n = 5$'ten $n = 100$'e $n$ 20 kat artar ve uzaklıklar $4.1$ kat azalır, bu da $\sqrt{20} = 4.5$'e yakındır.
 
 ::: pitfall pit:clt-rule-of-thirty (Otuz kuralı)
-Yaygın bir kural, normal yaklaşımın $n \ge 30$ için iyi olduğunu söyler. Dağılımın merkezi için bu çoğu zaman doğrudur. Çarpık dağılımlarda kuyruklar için yanlıştır. 30 üstel değişkenin ortalaması için normal yaklaşım $\mathbb{P}(Z_{30} > 2.326) \approx 0.0100$ verir. Gerçek değer $0.0170$'tir ve alt kuyruk $\mathbb{P}(Z_{30} < -2.326)$ $0.0034$'tür. Bu büyüklükteki hatalar yüzde 1 düzeyindeki bir testte önemlidir. $n = 30$ için Berry-Esseen sınırı $0.21$'dir ve $0.01$ büyüklüğündeki olasılıklar hakkında hiçbir şey söylemez. Sınır mutlak hatayı denetler ve küçük bir olasılığın göreli hatası büyük olabilir.
+Yaygın bir kural, normal yaklaşımın $n \ge 30$ için iyi olduğunu söyler. Dağılımın merkezi için bu çoğu zaman doğrudur. Çarpık dağılımlarda kuyruklar için yanlıştır. 30 üstel değişkenin ortalaması için normal yaklaşım $\mathbb{P}(Z_{30} > 2.326) \approx 0.0100$ verir. Gerçek değer $0.0170$'tir ve alt kuyruk $\mathbb{P}(Z_{30} < -2.326)$ $0.0034$'tür. Bu büyüklükteki hatalar $\%1$ düzeyindeki bir testte önemlidir. $n = 30$ için Berry-Esseen sınırı $0.21$'dir ve $0.01$ büyüklüğündeki olasılıklar hakkında hiçbir şey söylemez. Sınır mutlak hatayı denetler ve küçük bir olasılığın göreli hatası büyük olabilir.
 :::
 
 ::: check chk:clt-berry-esseen

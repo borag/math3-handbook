@@ -874,7 +874,7 @@
   term:
     en: coupling
     vi: ghép cặp
-    tr: eşleme
+    tr: bağlaşım
   forms:
     en: [couplings]
   home: P1/12-markov/07-markov-convergence
@@ -2092,10 +2092,10 @@
   term:
     en: Wilcoxon signed-rank test
     vi: kiểm định hạng có dấu Wilcoxon
-    tr: Wilcoxon işaretli sıra testi
+    tr: Wilcoxon işaretli rank testi
   forms:
     en: [signed-rank test, signed-rank tests, signed-rank statistic]
-    tr: [işaretli sıra testi]
+    tr: [işaretli rank testi]
   home: P2/08-rank-permutation-tests/03-perm-signed-rank
   prerequisites: [rank-statistic, sign-test, probability-generating-function]
 - id: hodges-lehmann-estimator
@@ -2111,10 +2111,10 @@
   term:
     en: rank-sum test
     vi: kiểm định tổng hạng
-    tr: sıra toplamı testi
+    tr: rank toplamı testi
   forms:
     en: [Wilcoxon rank-sum test, Mann-Whitney test, Mann-Whitney U test, rank-sum tests]
-    tr: [Wilcoxon sıra toplamı testi, Mann-Whitney testi]
+    tr: [Wilcoxon rank toplamı testi, Mann-Whitney testi]
   home: P2/08-rank-permutation-tests/04-perm-rank-sum
   prerequisites: [rank-statistic, hypergeometric-distribution]
 - id: permutation-test
@@ -2139,7 +2139,7 @@
   term:
     en: Spearman rank correlation
     vi: hệ số tương quan hạng Spearman
-    tr: Spearman sıra korelasyonu
+    tr: Spearman rank korelasyonu
   forms:
     en: [Spearman's rho, Spearman correlation, rank correlation]
   home: P2/08-rank-permutation-tests/06-perm-kruskal

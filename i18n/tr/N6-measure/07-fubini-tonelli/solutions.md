@@ -45,8 +45,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fub-link-p1
-1. $U_3$, $r = 8 (2j + 1)$ olacak şekilde $d_r$ rakamlarını alır, yani $d_8, d_{24}, d_{40}, \dots$ rakamlarını.
-2. Rakamlar $d_1 = 1$, $d_2 = 0$, $d_3 = 1$, $d_4 = 1$, $d_5 = 0$, $d_6 = 1$ olur. $U_0$, $d_1, d_3 = 1, 1$ ile başlar ve $U_1$, $d_2, d_6 = 0, 1$ ile başlar.
+1. $U_3$, $r = 8 (2j + 1)$ olacak şekilde $d_r$ basamaklarını alır, yani $d_8, d_{24}, d_{40}, \dots$ basamaklarını.
+2. Basamaklar $d_1 = 1$, $d_2 = 0$, $d_3 = 1$, $d_4 = 1$, $d_5 = 0$, $d_6 = 1$ olur. $U_0$, $d_1, d_3 = 1, 1$ ile başlar ve $U_1$, $d_2, d_6 = 0, 1$ ile başlar.
 3. $\mathbb{E}[X] = 2$ olur. Ayrıca $\mathbb{P}(X > t)$ değeri $[0, 1)$ üzerinde $1$, $[1, 2)$ üzerinde $\frac23$, $[2, 3)$ üzerinde $\frac13$ ve sonrasında $0$ olur. İntegral $1 + \frac23 + \frac13 = 2$ olur.
 :::
 
@@ -155,9 +155,9 @@ $F = G = \mathbf{1}_{[0, \infty)}$ için $\mu = \nu = \delta_0$ olur. Sol taraf 
 :::
 
 ::: solution exr:fub-normal
-$d_k(x) = \lfloor b^k x \rfloor - b \lfloor b^{k-1} x \rfloor$ olsun. @thm:fub-binary-digits teoremindeki gibi, $\{d_1 = a_1, \dots, d_n = a_n\}$ kümesi $b^{-n}$ uzunluğunda bir aralıktır. Yani rakamlar bağımsızdır ve her biri $\{0, \dots, b - 1\}$ üzerinde düzgündür.
+$d_k(x) = \lfloor b^k x \rfloor - b \lfloor b^{k-1} x \rfloor$ olsun. @thm:fub-binary-digits teoremindeki gibi, $\{d_1 = a_1, \dots, d_n = a_n\}$ kümesi $b^{-n}$ uzunluğunda bir aralıktır. Yani basamaklar bağımsızdır ve her biri $\{0, \dots, b - 1\}$ üzerinde düzgündür.
 
-$j$ rakamlık bir $w$ bloğunu ve $r \in \{0, \dots, j - 1\}$ kalanını sabitleyin. $q = 0, 1, \dots$ için, $qj + r + 1$ basamağından başlayan $j$ rakam $w$ bloğunu yazıyorsa $Z_q = 1$, aksi hâlde $Z_q = 0$ olsun. $Z_q$ değişkenleri ayrık rakam kümeleri kullanır, bu yüzden bağımsızdır ve $\mathbb{P}(Z_q = 1) = b^{-j}$ olur. @thm:fub-strong-law gereğince hemen her $x$ için $\frac1Q \sum_{q < Q} Z_q \to b^{-j}$ olur. Kalanı $r$ olan $p \le n$ basamaklarının sayısı $\frac{n}{j} + O(1)$ olur. $j$ kalan üzerinden toplayın: $w$ bloğunun başladığı $p \le n$ basamaklarının sayısı, hemen her $x$ için $j \cdot \frac{n}{j} b^{-j} + o(n) = n b^{-j} + o(n)$ olur. Sayılabilir sayıda taban ve blok vardır ve sıfır ölçülü kümelerin sayılabilir birleşiminin ölçüsü de sıfırdır.
+$j$ basamaklık bir $w$ bloğunu ve $r \in \{0, \dots, j - 1\}$ kalanını sabitleyin. $q = 0, 1, \dots$ için, $qj + r + 1$ basamağından başlayan $j$ basamak $w$ bloğunu yazıyorsa $Z_q = 1$, aksi hâlde $Z_q = 0$ olsun. $Z_q$ değişkenleri ayrık basamak kümeleri kullanır, bu yüzden bağımsızdır ve $\mathbb{P}(Z_q = 1) = b^{-j}$ olur. @thm:fub-strong-law gereğince hemen her $x$ için $\frac1Q \sum_{q < Q} Z_q \to b^{-j}$ olur. Kalanı $r$ olan $p \le n$ basamaklarının sayısı $\frac{n}{j} + O(1)$ olur. $j$ kalan üzerinden toplayın: $w$ bloğunun başladığı $p \le n$ basamaklarının sayısı, hemen her $x$ için $j \cdot \frac{n}{j} b^{-j} + o(n) = n b^{-j} + o(n)$ olur. Sayılabilir sayıda taban ve blok vardır ve sıfır ölçülü kümelerin sayılabilir birleşiminin ölçüsü de sıfırdır.
 :::
 
 ::: solution exr:fub-fubini-1907
@@ -173,9 +173,9 @@ $$ \int f = \int_0^\infty \frac{x}{(1 + x^2)^2} \, dx = \Big[ -\frac{1}{2 (1 + x
 :::
 
 ::: solution exr:fub-compute
-@prop:omeas-quantile gereğince her $X_i$'nin dağılımı, ortalaması $1$ olan üstel dağılımdır. $X_0$ ve $X_1$ bağımsız olduğu için @thm:expectation-product-independent gereğince $\mathbb{E}[X_0 X_1] = 1$ olur. Standart sapmaları $1$ ve $\sqrt 3$ olduğundan, $10\,000$ örnekle ortalamalar $1$'den yaklaşık en çok $0.03$ ve $0.05$ uzakta olmalıdır. Bir çalıştırmada, her örnek için bir tohum olacak şekilde $s = 1, \dots, 10\,000$ tohumlarıyla `Digits(n, s)` rakamları ve $k = 4$, $b = 30$ ile `Split` kullanıldı.
+@prop:omeas-quantile gereğince her $X_i$'nin dağılımı, ortalaması $1$ olan üstel dağılımdır. $X_0$ ve $X_1$ bağımsız olduğu için @thm:expectation-product-independent gereğince $\mathbb{E}[X_0 X_1] = 1$ olur. Standart sapmaları $1$ ve $\sqrt 3$ olduğundan, $10\,000$ örnekle ortalamalar $1$'den yaklaşık en çok $0.03$ ve $0.05$ uzakta olmalıdır. Bir çalıştırmada, her örnek için bir tohum olacak şekilde $s = 1, \dots, 10\,000$ tohumlarıyla `Digits(n, s)` basamakları ve $k = 4$, $b = 30$ ile `Split` kullanıldı.
 
-Ortalamalar $1.004$, $1.018$, $1.020$ ve $0.985$ çıktı, $X_0 X_1$ için ise $1.020$ çıktı. $X_0$ için $10$, $100$, $1000$ ve $10\,000$ örnek sonrasındaki birikimli ortalamalar $2.12$, $1.14$, $1.000$ ve $1.004$ oldu. $b = 30$ rakamla $U_i \le 1 - 2^{-30}$ olur, bu yüzden $X_i \le 30 \ln 2 \approx 20.8$ her zaman sonludur.
+Ortalamalar $1.004$, $1.018$, $1.020$ ve $0.985$ çıktı, $X_0 X_1$ için ise $1.020$ çıktı. $X_0$ için $10$, $100$, $1000$ ve $10\,000$ örnek sonrasındaki birikimli ortalamalar $2.12$, $1.14$, $1.000$ ve $1.004$ oldu. $b = 30$ basamakla $U_i \le 1 - 2^{-30}$ olur, bu yüzden $X_i \le 30 \ln 2 \approx 20.8$ her zaman sonludur.
 :::
 
 ::: solution exr:fub-lean

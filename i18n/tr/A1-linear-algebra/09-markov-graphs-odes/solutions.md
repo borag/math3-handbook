@@ -49,7 +49,7 @@ reviewed_by: ""
 ::: solution exr:mk-steady-two
 1. Özdeğerler 1 ve $0.8 + 0.7 - 1 = 0.5$'tir. Durağan durum $-0.2q_1 + 0.3q_2 = 0$ denklemini sağlar, yani $\mathbf{q} = (0.6, 0.4)$.
 2. Özdeğerler 1 ve $0.25$'tir ve $-0.5q_1 + 0.25q_2 = 0$ denkleminden $\mathbf{q} = (\tfrac13, \tfrac23)$ çıkar.
-3. Özdeğerler 1 ve $0.6$'dır ve durağan durum $(1, 0)$'dır: 1. durum bütün kütlesini korur, 2. durum her adımda %40'ını ona kaptırır.
+3. Özdeğerler 1 ve $0.6$'dır ve durağan durum $(1, 0)$'dır: 1. durum bütün kütlesini korur, 2. durum her adımda $\%40$'ını ona kaptırır.
 
 Üç zincir de her başlangıçtan yakınsar, çünkü her durumda ikinci özdeğerin büyüklüğü 1'den küçüktür ve @eq:mk-expansion uygulanır. İlk ikisi düzenlidir. Üçüncüsü düzenli değildir, çünkü her kuvvetinde 2. satır, 1. sütun elemanı 0'dır. Yine de yakınsar.
 :::
@@ -79,7 +79,7 @@ $B$'nin 1. sütununun kendisiyle iç çarpımı 3, 2. sütunla iç çarpımı $-
 ::: solution exr:mk-population
 $P$'nin $j$ sütunu, $j$ şirketinin müşterilerinin nereye gittiğini listeler:
 $$ P = \begin{bmatrix} 0.8 & 0.1 & 0.1 \\ 0.1 & 0.8 & 0.4 \\ 0.1 & 0.1 & 0.5 \end{bmatrix} . $$
-$(P - I)\mathbf{q} = \mathbf{0}$ denkleminin ilk iki satırı $-0.2q_1 + 0.1q_2 + 0.1q_3 = 0$ ve $0.1q_1 - 0.2q_2 + 0.4q_3 = 0$ olur. İlki $q_2 + q_3 = 2q_1$ verir. $q_2 = 2q_1 - q_3$ değerini ikinciye koyun: $-3q_1 + 6q_3 = 0$, yani $q_3 = q_1/2$ ve $q_2 = 3q_1/2$. Toplam 1 olacak şekilde $\mathbf{q} = (\tfrac13, \tfrac12, \tfrac16)$ bulunur. $P$'nin bütün elemanları pozitiftir, bu yüzden @thm:perron-positive ile bugünkü paylar ne olursa olsun paylar $\mathbf{q}$'ya yaklaşır. Öbür özdeğerler $0.7$ ve $0.4$'tür, bu yüzden hata her yıl yaklaşık %30 küçülür.
+$(P - I)\mathbf{q} = \mathbf{0}$ denkleminin ilk iki satırı $-0.2q_1 + 0.1q_2 + 0.1q_3 = 0$ ve $0.1q_1 - 0.2q_2 + 0.4q_3 = 0$ olur. İlki $q_2 + q_3 = 2q_1$ verir. $q_2 = 2q_1 - q_3$ değerini ikinciye koyun: $-3q_1 + 6q_3 = 0$, yani $q_3 = q_1/2$ ve $q_2 = 3q_1/2$. Toplam 1 olacak şekilde $\mathbf{q} = (\tfrac13, \tfrac12, \tfrac16)$ bulunur. $P$'nin bütün elemanları pozitiftir, bu yüzden @thm:perron-positive ile bugünkü paylar ne olursa olsun paylar $\mathbf{q}$'ya yaklaşır. Öbür özdeğerler $0.7$ ve $0.4$'tür, bu yüzden hata her yıl yaklaşık $\%30$ küçülür.
 :::
 
 ::: solution exr:lap-path-cycle
@@ -147,5 +147,5 @@ ve $X(0) = I$ olur. Yani $X$'in $j$ sütunu, $\mathbf{x}(0) = \mathbf{e}_j$ ile 
 ::: hint exr:mk-random-surfer
 1. `math/rand/v2` gibi bir rastgele sayı üreteci kullanın. Payların hatası, $N$ adım için $1/\sqrt{N}$ gibi azalır, bu yüzden $10^6$ adım yaklaşık üç doğru basamak verir. Bu, kuvvet yönteminden çok daha azdır.
 2. $\alpha = 0.99$ ile gezgin, bir sıçramadan önce 5 ile 8 arasındaki sayfa grubunda uzun süre kalır. Kısa bir koşunun ziyaretleri nereden başladığına bağlıdır ve çok daha fazla adıma ihtiyacınız olur.
-3. $i$ sayfasına yapılan ziyaretleri sayın ve adım sayısına bölün. $N$ adım sonra beklenen pay, $\mathbf{x}_0, G\mathbf{x}_0, \dots, G^{N-1}\mathbf{x}_0$ vektörlerinin $i$ elemanının ortalamasıdır ve bu durumlar $\mathbf{r}$'ye yaklaşır. Tek bir uzun yürüyüşün payının da $r_i$'ye yaklaşması, Markov zincirleri için büyük sayılar yasasıdır ve olasılık kuramının bir sonucudur.
+3. $i$ sayfasına yapılan ziyaretleri sayın ve adım sayısına bölün. $N$ adım sonra beklenen pay, $\mathbf{x}_0, G\mathbf{x}_0, \dots, G^{N-1}\mathbf{x}_0$ vektörlerinin $i$ elemanının ortalamasıdır ve bu durumlar $\mathbf{r}$'ye yaklaşır. Tek bir uzun yürüyüşün payının da $r_i$'ye yaklaşması, Markov zincirleri için büyük sayılar yasasıdır ve olasılık teorisinin bir sonucudur.
 :::

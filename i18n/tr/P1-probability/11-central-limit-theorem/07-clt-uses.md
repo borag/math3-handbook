@@ -40,7 +40,7 @@ Bir havayolu, 300 koltuklu bir uçuş için 320 bilet satıyor. Her yolcu, diğe
 
 Yolcu sayısı $S$, ortalaması 288 ve standart sapması $\sqrt{320 \cdot 0.9 \cdot 0.1} = 5.367$ olan binom dağılımlıdır. Süreklilik düzeltmesiyle şu yaklaşım bulunur:
 $$ \mathbb{P}(S \ge 301) \approx 1 - \Phi\Big(\frac{300.5 - 288}{5.367}\Big) = 1 - \Phi(2.329) \approx 0.0099 . $$
-Kesin değer $0.0068$'dir. Mutlak hata küçüktür, $0.003$, ama bağıl hata yüzde 45'tir. $p = 0.9$ olan binom dağılımı sola çarpıktır, bu yüzden sağ kuyruğu normalinkinden incedir. Bir kuyruğun uzağında normal yaklaşım doğru büyüklük mertebesini verir, ama doğru basamakları vermez. Fazla bilet satışının riskiyle ilgili bir karar için kesin binom toplamını hesaplayın.
+Kesin değer $0.0068$'dir. Mutlak hata küçüktür, $0.003$, ama bağıl hata $\%45$'tir. $p = 0.9$ olan binom dağılımı sola çarpıktır, bu yüzden sağ kuyruğu normalinkinden incedir. Bir kuyruğun uzağında normal yaklaşım doğru büyüklük mertebesini verir, ama doğru basamakları vermez. Fazla bilet satışının riskiyle ilgili bir karar için kesin binom toplamını hesaplayın.
 :::
 
 ## Güven aralıkları
@@ -57,12 +57,12 @@ $\theta$ bilinmeyen bir sayı olsun ve $L$ ile $U$, verilerden hesaplanan, $L \l
 
 Varyansı sonlu olan bağımsız ve aynı dağılımlı veriler için şu aralığın asimptotik düzeyi $0.95$'tir:
 $$ \overline{X}_n \pm 1.96 \, \frac{s_n}{\sqrt n} $$ {#eq:clt-interval}
-$s_n$ yerine $\sigma$ yazılırsa bu, yukarıdaki hesaptır. $\sigma$'dan $s_n$'ye geçiş, $\frac{\sigma}{s_n}$ çarpanının rastgele olduğu, @prop:clt-affine önermesinin bir sürümüdür. Bu, P3 cildinin ispatladığı Slutsky teoremidir. Diğer düzeyler için $1.96$ yerine $\Phi(z) = 1 - \frac\alpha2$ olan $z$ sayısını koyun; yüzde 90 için $z = 1.645$, yüzde 99 için $z = 2.576$ gibi.
+$s_n$ yerine $\sigma$ yazılırsa bu, yukarıdaki hesaptır. $\sigma$'dan $s_n$'ye geçiş, $\frac{\sigma}{s_n}$ çarpanının rastgele olduğu, @prop:clt-affine önermesinin bir sürümüdür. Bu, P3 cildinin ispatladığı Slutsky teoremidir. Diğer düzeyler için $1.96$ yerine $\Phi(z) = 1 - \frac\alpha2$ olan $z$ sayısını koyun; $\%90$ için $z = 1.645$, $\%99$ için $z = 2.576$ gibi.
 
 Olasılık, tek bir aralıkla ilgili değil, yöntemle ilgilidir. Veriler gelmeden önce aralık rastgeledir ve $\mu$'yü $0.95$ olasılıkla içerir. Veriler geldikten sonra aralık sabittir ve $\mu$'yü ya içerir ya da içermez. @fig:clt-confidence-interval yöntemin 50 tekrarını gösteriyor.
 
 ::: figure fig:clt-confidence-interval {fig=p1-confidence-interval width=1}
-Adil bir zarın ortalaması için elli adet yüzde 95 güven aralığı. Her biri @eq:clt-interval ile 50 atıştan elde edilir. Dikey çizgi gerçek ortalama olan $3.5$'tir. Üç aralık (vurgu renginde 21, 28 ve 29. çalıştırmalar) onu kaçırır; beklenen sayı $2.5$'tir.
+Adil bir zarın ortalaması için elli adet $\%95$ güven aralığı. Her biri @eq:clt-interval ile 50 atıştan elde edilir. Dikey çizgi gerçek ortalama olan $3.5$'tir. Üç aralık (vurgu renginde 21, 28 ve 29. çalıştırmalar) onu kaçırır; beklenen sayı $2.5$'tir.
 :::
 
 `examples/P1/galton` içindeki Go fonksiyonu `Coverage`, yöntemi çok kez tekrarlar ve $\mu$'yü içeren aralıkları sayar.
@@ -88,13 +88,13 @@ return float64(hits) / float64(runs)
 Test, güçlü biçimde çarpık bir dağılım olan, ortalaması 1 olan üstel dağılımdan veriler çeker ve her $n$ için 10 000 aralık oluşturur. Kapsama oranı $n = 5$ için $0.813$, $n = 30$ için $0.919$ ve $n = 1000$ için $0.948$'dir. $0.95$ düzeyi yalnızca limitte geçerlidir ve çarpık bir dağılım için limite yavaş varılır.
 
 ::: example ex:clt-poll (Anket, üçüncü kez)
-@ex:lln-poll örneğindeki anket için örneklem oranı $\hat p$'nin standart sapması $\sqrt{p(1 - p)/n} \le \frac{1}{2\sqrt n}$'dir. $1.96 \cdot \frac{1}{2\sqrt n} \le 0.03$ olduğunda hata yaklaşık yüzde 95 olasılıkla en çok 3 yüzde puan olur; bu koşul şu demektir:
+@ex:lln-poll örneğindeki anket için örneklem oranı $\hat p$'nin standart sapması $\sqrt{p(1 - p)/n} \le \frac{1}{2\sqrt n}$'dir. $1.96 \cdot \frac{1}{2\sqrt n} \le 0.03$ olduğunda hata yaklaşık $\%95$ olasılıkla en çok 3 yüzde puan olur; bu koşul şu demektir:
 $$ n \ge \Big(\frac{1.96}{0.06}\Big)^2 = 1067.1 . $$
 Demek ki 1068 kişi yeter. Hoeffding eşitsizliğinden (@ex:lln-poll-hoeffding) 2050, Chebyshev eşitsizliğinden 5556 çıkıyordu. Gerçek anketlerin büyüklüğü budur. Bunun bedeli, güvencenin artık yaklaşık olmasıdır: bu bir eşitsizlik değil, bir limittir.
 :::
 
 ::: example ex:clt-monte-carlo (Monte Carlo için hata çubukları)
-$\pi$ için @alg:monte-carlo algoritmasında her $Y = 4 \cdot \mathbf{1}\{U^2 + V^2 \le 1\}$ örneğinin standart sapması $\sigma = 4\sqrt{\frac\pi4(1 - \frac\pi4)} \approx 1.642$'dir. Hatanın yaklaşık yüzde 95 olasılıkla en çok $0.01$ olması için $1.96 \cdot \frac{1.642}{\sqrt n} \le 0.01$ gerekir, yani $n \approx 103\,600$. $Y$'nin yalnızca $[0, 4]$ içinde olduğunu bilen Hoeffding eşitsizliği $295\,111$ nokta ister. Uygulamada $\sigma$ bilinmez ve program kestirimi ve $\pm 1.96$ standart hatayı bildirir. @sec:lln-monte-carlo kısmındaki tablonun son sütunu bu standart hatadır.
+$\pi$ için @alg:monte-carlo algoritmasında her $Y = 4 \cdot \mathbf{1}\{U^2 + V^2 \le 1\}$ örneğinin standart sapması $\sigma = 4\sqrt{\frac\pi4(1 - \frac\pi4)} \approx 1.642$'dir. Hatanın yaklaşık $\%95$ olasılıkla en çok $0.01$ olması için $1.96 \cdot \frac{1.642}{\sqrt n} \le 0.01$ gerekir, yani $n \approx 103\,600$. $Y$'nin yalnızca $[0, 4]$ içinde olduğunu bilen Hoeffding eşitsizliği $295\,111$ nokta ister. Uygulamada $\sigma$ bilinmez ve program kestirimi ve $\pm 1.96$ standart hatayı bildirir. @sec:lln-monte-carlo kısmındaki tablonun son sütunu bu standart hatadır.
 :::
 
 ::: pitfall pit:clt-approximate-coverage (Düzey yalnızca yaklaşıktır)
@@ -103,6 +103,6 @@ $\pi$ için @alg:monte-carlo algoritmasında her $Y = 4 \cdot \mathbf{1}\{U^2 + 
 
 ::: check chk:clt-uses
 1. Adil bir paranın 100 atışında en çok 40 tura gelme olasılığını süreklilik düzeltmesiyle ve düzeltmesiz yaklaşık olarak hesaplayın.
-2. 400 ölçümlük bir örneklemin ortalaması $12.3$ ve standart sapması $2.0$'dır. Gerçek ortalama için yüzde 95 güven aralığı verin.
-3. Hatanın yaklaşık yüzde 95 olasılıkla en çok 1 yüzde puan olması için bir anket kaç kişiye sormalıdır?
+2. 400 ölçümlük bir örneklemin ortalaması $12.3$ ve standart sapması $2.0$'dır. Gerçek ortalama için $\%95$ güven aralığı verin.
+3. Hatanın yaklaşık $\%95$ olasılıkla en çok 1 yüzde puan olması için bir anket kaç kişiye sormalıdır?
 :::

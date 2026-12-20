@@ -85,7 +85,7 @@ $L - K = \tfrac12 (B + C) - \tfrac12 (A + B) = \tfrac12 (C - A)$ ve $M - N = \tf
 
 ## Öklid teoremlerinin afin ispatları
 
-Bu kısımdaki önermeler yalnızca doğruları, orta noktaları ve paralel doğru parçalarının oranlarını kullanır ve afin bire bir örten dönüşümler bunları korur (@prop:afg-ratio-kept). @thm:afg-maps-basis gereğince, $\mathbb{R}^2$ içindeki her üçgen, bir eşkenar üçgenin bir afin bire bir örten dönüşüm altındaki görüntüsüdür. Dolayısıyla böyle bir önerme, @exr:afg-medians alıştırmasında olduğu gibi, eşkenar üçgen için doğruysa her üçgen için doğrudur. Yöntem yükseklikler için geçersizdir, çünkü yükseklikler açıları kullanır.
+Bu kısımdaki önermeler yalnızca doğruları, orta noktaları ve paralel doğru parçalarının oranlarını kullanır ve afin birebir örten dönüşümler bunları korur (@prop:afg-ratio-kept). @thm:afg-maps-basis gereğince, $\mathbb{R}^2$ içindeki her üçgen, bir eşkenar üçgenin bir afin birebir örten dönüşüm altındaki görüntüsüdür. Dolayısıyla böyle bir önerme, @exr:afg-medians alıştırmasında olduğu gibi, eşkenar üçgen için doğruysa her üçgen için doğrudur. Yöntem yükseklikler için geçersizdir, çünkü yükseklikler açıları kullanır.
 
 İskenderiyeli Menelaus teoremini yaklaşık $100$ yılında ispatladı [@heath1921], Giovanni Ceva kendi teoremini 1678'de [@ceva1678], Pierre Varignon ise kendi teoremini 1731'de ispatladı [@varignon1731].
 

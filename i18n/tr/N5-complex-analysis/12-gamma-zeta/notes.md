@@ -14,7 +14,7 @@ Riemann, 1859'da verilen bir sınırın altındaki asalların sayısı üzerine 
 
 ## Buradan nereye
 
-N1, Bölüm 12, Stirling formülü ve Euler sabitiyle birlikte $\Gamma$ fonksiyonunu gerçek doğru üzerinde inceler. Bu bölüm o çalışmayı karmaşık düzleme genişletir. Tam fonksiyonlar bölümü, @exr:gz-reflection-product içinde kullanılan sinüs çarpımını ve $\xi(s) = \frac12 s(s - 1) \Lambda(s)$ ifadesini $\zeta$ fonksiyonunun sıfırları üzerinden bir çarpım olarak yazan Hadamard çarpanlara ayırmasını ispatlar. Eliptik fonksiyonlar bölümü iki değişkenli teta fonksiyonlarını kullanır. Sayılar kuramı ciltlerinde T1, $\pi(x)$ için Chebyshev sınırlarını temel yöntemlerle verir ve T3, asal sayı teoremini @thm:gz-no-zeros-line sonucundan ispatlar. N8, @prop:gz-theta sonucunun dayandığı Poisson toplam formülünü ispatlar. G6, bir fonksiyon elemanının Riemann yüzeyini kurar; bu, @sec:gz-monodromy kısmındaki resimdir.
+N1, Bölüm 12, Stirling formülü ve Euler sabitiyle birlikte $\Gamma$ fonksiyonunu gerçek doğru üzerinde inceler. Bu bölüm o çalışmayı karmaşık düzleme genişletir. Tam fonksiyonlar bölümü, @exr:gz-reflection-product içinde kullanılan sinüs çarpımını ve $\xi(s) = \frac12 s(s - 1) \Lambda(s)$ ifadesini $\zeta$ fonksiyonunun sıfırları üzerinden bir çarpım olarak yazan Hadamard çarpanlara ayırmasını ispatlar. Eliptik fonksiyonlar bölümü iki değişkenli teta fonksiyonlarını kullanır. Sayı teorisi ciltlerinde T1, $\pi(x)$ için Chebyshev sınırlarını temel yöntemlerle verir ve T3, asal sayı teoremini @thm:gz-no-zeros-line sonucundan ispatlar. N8, @prop:gz-theta sonucunun dayandığı Poisson toplam formülünü ispatlar. G6, bir fonksiyon elemanının Riemann yüzeyini kurar; bu, @sec:gz-monodromy kısmındaki resimdir.
 
 ## Başka kitaplar
 

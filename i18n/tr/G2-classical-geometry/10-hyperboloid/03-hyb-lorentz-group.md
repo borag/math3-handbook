@@ -40,7 +40,7 @@ $x$, $\mathbf{H}^2$ içinde olsun ve $r = d(e_3, x)$ olsun. O zaman bir $\phi$ a
 Bütün $x$ ve $y$ için $d(f(x), f(y)) = d(x, y)$ olan bir $f : \mathbf{H}^2 \to \mathbf{H}^2$ dönüşümüne **hiperbolik izometri** (hyperbolic isometry) denir.
 :::
 
-$\cosh$ fonksiyonu $[0, \infty)$ üzerinde bire bir olduğundan, bir $f$ dönüşümü ancak ve ancak her nokta çiftinin formunu koruyorsa bir izometridir. $\mathrm{O}^+(2,1)$'in her matrisi bir izometri verir.
+$\cosh$ fonksiyonu $[0, \infty)$ üzerinde birebir olduğundan, bir $f$ dönüşümü ancak ve ancak her nokta çiftinin formunu koruyorsa bir izometridir. $\mathrm{O}^+(2,1)$'in her matrisi bir izometri verir.
 
 ::: definition def:hyb-reflection (Hiperbolik yansıma)
 $n$ bir birim normal olsun. $L_n$'ye göre **hiperbolik yansıma** (hyperbolic reflection) şu dönüşümdür:

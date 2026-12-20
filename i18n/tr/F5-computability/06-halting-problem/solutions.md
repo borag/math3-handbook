@@ -94,7 +94,7 @@ Atlama hedeflerini kaydırmak hiçbir $\#\mathrm{dec}(r, k)$ değerini azaltmaz,
 :::
 
 ::: solution exr:halt-turing1937
-Turing'in makineleri sonsuza dek rakam yazarak gerçek sayıları hesaplar, bu yüzden işe yarayan makineler dairesiz olanlardır; duran bir makine başarısız olmuştur. Dairesizliğe karar veren bir $\mathcal{D}$ makinesi olduğunu varsayar ve $N = 1, 2, \dots$ değerlerini tarayıp $R(N)$. dairesiz makinenin $R(N)$. rakamını yazan $\mathcal{H}$ makinesini kurar. Kendi numarasında $\mathcal{H}$, kendi rakamını yazmadan önce hesaplamak zorunda kalırdı ve onu hiç bulamaz. $D$ gibi, $\mathcal{H}$ de karar vericiye kendisini sorar; durmak ile sonsuza dek çalışmak yer değiştirmiştir.
+Turing'in makineleri sonsuza dek basamak yazarak gerçek sayıları hesaplar, bu yüzden işe yarayan makineler dairesiz olanlardır; duran bir makine başarısız olmuştur. Dairesizliğe karar veren bir $\mathcal{D}$ makinesi olduğunu varsayar ve $N = 1, 2, \dots$ değerlerini tarayıp $R(N)$. dairesiz makinenin $R(N)$. basamağını yazan $\mathcal{H}$ makinesini kurar. Kendi numarasında $\mathcal{H}$, kendi basamağını yazmadan önce hesaplamak zorunda kalırdı ve onu hiç bulamaz. $D$ gibi, $\mathcal{H}$ de karar vericiye kendisini sorar; durmak ile sonsuza dek çalışmak yer değiştirmiştir.
 :::
 
 ::: solution exr:halt-rado1962

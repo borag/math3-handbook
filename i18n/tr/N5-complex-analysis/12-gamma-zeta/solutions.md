@@ -95,7 +95,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:gz-beta
-1. Gerçek $a, b > 0$ için integrandlar pozitiftir, bu yüzden $\Gamma(a) \Gamma(b) = \iint s^{a - 1} t^{b - 1} e^{-s - t} \, ds \, dt$ integraline Fubini teoremi uygulanır. $(u, v) \mapsto (uv, u(1 - v))$ dönüşümü, $(0, \infty) \times (0, 1)$ kümesini $(0, \infty)^2$ üzerine bire bir örten biçimde götürür. Tersi $u = s + t$, $v = \frac{s}{s + t}$'dir ve Jacobi determinantı $-u$'dur. İntegrand $u^{a + b - 1} e^{-u} \, v^{a - 1} (1 - v)^{b - 1}$ olur ve integral ayrışır.
+1. Gerçek $a, b > 0$ için integrandlar pozitiftir, bu yüzden $\Gamma(a) \Gamma(b) = \iint s^{a - 1} t^{b - 1} e^{-s - t} \, ds \, dt$ integraline Fubini teoremi uygulanır. $(u, v) \mapsto (uv, u(1 - v))$ dönüşümü, $(0, \infty) \times (0, 1)$ kümesini $(0, \infty)^2$ üzerine birebir örten biçimde götürür. Tersi $u = s + t$, $v = \frac{s}{s + t}$'dir ve Jacobi determinantı $-u$'dur. İntegrand $u^{a + b - 1} e^{-u} \, v^{a - 1} (1 - v)^{b - 1}$ olur ve integral ayrışır.
 2. Sabit bir gerçek $b > 0$ için iki taraf da $\operatorname{Re} a > 0$ üzerinde $a$'ya göre holomorftur; bunu @prop:cif-integral-holomorphic ve @cor:gz-gamma-no-zeros verir. Gerçek $a$ için eşittirler, bu yüzden bütün $a$ için eşittirler. Sonra $a$'yı sabitleyip aynısını $b$ için yapın.
 3. $t = \sin^2 \theta$ koyun, $dt = 2 \sin \theta \cos \theta \, d\theta$ olur. $\sin^4$ için $a = \frac52$ ve $b = \frac12$'dir ve integral $\frac12 \cdot \frac{\Gamma(\frac52) \Gamma(\frac12)}{\Gamma(3)} = \frac{3\pi}{16}$ olur.
 :::

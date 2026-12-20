@@ -59,7 +59,7 @@ Teoremin 3. maddesi için, lemma gereğince $p \mid c^2 + 1 = (c + i)(c - i)$ ol
 Son olarak $\pi$ herhangi bir Gauss asalı ve $p$ onun altındaki asal olsun. O zaman $\pi$, $p$'nin listedeki çarpanlara ayrılışını böler. Bu çarpanlar asal olduğu için $\pi$, çarpanlardan birinin ilişkili elemanıdır. Listede aynı $p$ ile ve $N(\pi) = p$ olan iki asal $\pi$ ve $\bar\pi$'dir ve bunlar ilişkili elemanlar değildir.
 :::
 
-Cebirsel sayılar teorisinin dilinde, $2$ asalı $\mathbb{Z}[i]$ içinde *dallanır*, $p \equiv 3 \pmod 4$ olan bir asal *eylemsizdir*, $p \equiv 1 \pmod 4$ olan bir asal ise *ayrışır*. @fig:ufd-split-inert, $p < 50$ için üç türü gösterir. @fig:ufd-gaussian-primes ise normu en çok 400 olan bütün Gauss asallarını gösterir.
+Cebirsel sayı teorisinin dilinde, $2$ asalı $\mathbb{Z}[i]$ içinde *dallanır*, $p \equiv 3 \pmod 4$ olan bir asal *eylemsizdir*, $p \equiv 1 \pmod 4$ olan bir asal ise *ayrışır*. @fig:ufd-split-inert, $p < 50$ için üç türü gösterir. @fig:ufd-gaussian-primes ise normu en çok 400 olan bütün Gauss asallarını gösterir.
 
 ::: figure fig:ufd-split-inert {fig=a4-ufd-split-inert width=0.95}
 $p < 50$ asalları üç satırda. Üst satır: $-i(1 + i)^2$ olarak dallanan $p = 2$. Orta satır: $p \equiv 1 \pmod 4$ asalları; her biri, $a > b > 0$ olmak üzere $a + bi$ ve $a - bi$ çarpanlarının üzerindedir. Alt satır: asal kalan $p \equiv 3 \pmod 4$ asalları.
@@ -81,7 +81,7 @@ Bir kare 4 modülünde $0$ ya da $1$'dir, bu yüzden $a^2 + b^2 \not\equiv 3 \pm
 Ayrıca $p = c^2 + d^2$ ise $p = (c + di)(c - di)$, normu $p$ olan ve dolayısıyla asal olan elemanlara ikinci bir çarpanlara ayrılıştır. Tek türlü çarpanlamaya göre $c + di$, $\pi$'nin ya da $\bar\pi$'nin ilişkili elemanıdır. $\pm a \pm bi$ ve $\pm b \pm ai$ biçimindeki sekiz ilişkili elemanın hepsi $\{c^2, d^2\} = \{a^2, b^2\}$ verir.
 :::
 
-İspat bir algoritma verir. $c^2 \equiv -1 \pmod p$ olan bir $c$ bulun. O zaman $\gcd(p, c + i)$, $p$'nin normu $p$ olan bir çarpanıdır, çünkü $p$'nin bir $\pi$ çarpanı $c + i$ ya da $c - i$ sayısını böler ve ikinci durumda $\bar\pi$, $c + i$ sayısını böler. $p = 13$ ve $c = 5$ için Öklid algoritması $13 = 3(5 + i) + (-2 - 3i)$ ve $5 + i = (-1 + i)(-2 - 3i)$ verir. Böylece bir tersinir elemana kadar $\gcd(13, 5 + i) = 2 + 3i$ ve $13 = 2^2 + 3^2$ olur. @fig:ufd-two-squares, 100'ün altındaki her asal için sonucu gösterir.
+İspat bir algoritma verir. $c^2 \equiv -1 \pmod p$ olan bir $c$ bulun. O zaman $\gcd(p, c + i)$, $p$'nin normu $p$ olan bir çarpanıdır, çünkü $p$'nin bir $\pi$ çarpanı $c + i$ ya da $c - i$ sayısını böler ve ikinci durumda $\bar\pi$, $c + i$ sayısını böler. $p = 13$ ve $c = 5$ için Öklid algoritması $13 = 3(5 + i) + (-2 - 3i)$ ve $5 + i = (-1 + i)(-2 - 3i)$ verir. Böylece bir tersinir eleman farkıyla $\gcd(13, 5 + i) = 2 + 3i$ ve $13 = 2^2 + 3^2$ olur. @fig:ufd-two-squares, 100'ün altındaki her asal için sonucu gösterir.
 
 ```go file=examples/A4/gaussint/primes.go region=split
 x := SqrtMinusOne(p)                     // p divides x^2 + 1 = (x + i)(x - i)

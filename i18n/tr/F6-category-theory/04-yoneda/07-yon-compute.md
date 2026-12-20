@@ -74,7 +74,7 @@ for y := 0; y < C.Objects; y++ {
 }
 ```
 
-`TestYonedaRandom` testi, paralel çift üzerinde ön demet olarak $200$ rastgele çizge alır. $x = 0$ ve $x = 1$ için `Nats` ile $\operatorname{Hom}(-, x) \Rightarrow F$ biçimindeki bütün dönüşümleri listeler ve iki şeyi kontrol eder: bunlardan $|F(x)|$ tane vardır ve her biri, kendi $e = \alpha_x(1_x)$ değeri için $\alpha^e$ dönüşümüdür. Bu, lemmayı bilmeyen bir aramayla bulunan, lemmadaki bire bir örten fonksiyondur. `TestCountsOnTwo` testi $\mathsf{2}$ üzerindeki bir ön demet için sayıyı, `TestGraph` testi ise iki köşeli ve $0 \to 1$, $1 \to 0$, $1 \to 1$ ayrıtlı çizge için sayıyı kontrol eder.
+`TestYonedaRandom` testi, paralel çift üzerinde ön demet olarak $200$ rastgele çizge alır. $x = 0$ ve $x = 1$ için `Nats` ile $\operatorname{Hom}(-, x) \Rightarrow F$ biçimindeki bütün dönüşümleri listeler ve iki şeyi kontrol eder: bunlardan $|F(x)|$ tane vardır ve her biri, kendi $e = \alpha_x(1_x)$ değeri için $\alpha^e$ dönüşümüdür. Bu, lemmayı bilmeyen bir aramayla bulunan, lemmadaki birebir örten fonksiyondur. `TestCountsOnTwo` testi $\mathsf{2}$ üzerindeki bir ön demet için sayıyı, `TestGraph` testi ise iki köşeli ve $0 \to 1$, $1 \to 0$, $1 \to 1$ ayrıtlı çizge için sayıyı kontrol eder.
 
 ## Elemanlar kategorisi
 
@@ -124,7 +124,7 @@ for g := 0; g < m; g++ {
 }
 ```
 
-Sonuç bir `fincat.Cat` yapısıdır, bu yüzden kuralları Bölüm 1'deki `Check` ile kontrol edilir. `Terminal` fonksiyonu bu kategorinin son nesnelerini listeler. `Universal` fonksiyonu ise $F$ ön demetinin evrensel elemanlarını, her nesnede $\alpha^e$ dönüşümü bire bir örten olan $e$ elemanları olarak listeler. `TestElements` testi, @thm:yon-elements teoremini $200$ rastgele çizge ve iki temsil edilebilir çizge üzerinde kontrol eder: her biri için iki liste aynıdır. `TestActionGroupoid` testi @fig:yon-elements içindeki resmi kurar. $S_3$ grubunun üç nokta üzerindeki etkisi için her birinin tersi olan $18$ morfizma bulur ve hiç son nesne bulmaz. $S_3$ grubunun kendi üzerindeki etkisi için ise $36$ morfizma ve altı son nesne bulur.
+Sonuç bir `fincat.Cat` yapısıdır, bu yüzden kuralları Bölüm 1'deki `Check` ile kontrol edilir. `Terminal` fonksiyonu bu kategorinin son nesnelerini listeler. `Universal` fonksiyonu ise $F$ ön demetinin evrensel elemanlarını, her nesnede $\alpha^e$ dönüşümü birebir örten olan $e$ elemanları olarak listeler. `TestElements` testi, @thm:yon-elements teoremini $200$ rastgele çizge ve iki temsil edilebilir çizge üzerinde kontrol eder: her biri için iki liste aynıdır. `TestActionGroupoid` testi @fig:yon-elements içindeki resmi kurar. $S_3$ grubunun üç nokta üzerindeki etkisi için her birinin tersi olan $18$ morfizma bulur ve hiç son nesne bulmaz. $S_3$ grubunun kendi üzerindeki etkisi için ise $36$ morfizma ve altı son nesne bulur.
 
 ::: check chk:yon-compute
 1. `Elements`, paralel çift üzerinde $\operatorname{Hom}(-, 1)$ için kaç morfizma kurar?

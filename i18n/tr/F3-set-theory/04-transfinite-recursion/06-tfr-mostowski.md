@@ -29,7 +29,7 @@ Bir $A$ kümesi üzerindeki bir $R$ bağıntısı, her $x, y \in A$ için $\oper
 ## Çöküş
 
 ::: theorem thm:tfr-mostowski (Mostowski çöküşü)
-$R$, bir $A$ kümesi üzerinde iyi temelli ve genişlemeli bir bağıntı olsun. Şu koşulu sağlayan tek bir geçişken $T$ kümesi ve tek bir $\pi : A \to T$ bire bir örten fonksiyonu vardır:
+$R$, bir $A$ kümesi üzerinde iyi temelli ve genişlemeli bir bağıntı olsun. Şu koşulu sağlayan tek bir geçişken $T$ kümesi ve tek bir $\pi : A \to T$ birebir örten fonksiyonu vardır:
 $$ y \mathrel{R} x \iff \pi(y) \in \pi(x) \quad \text{şu değerlerin her biri için: } x, y \in A . $$
 Bu fonksiyon $\pi(x) = \{\pi(y) : y \mathrel{R} x\}$ özyinelemesiyle verilir.
 :::
@@ -52,13 +52,13 @@ $G(x, g) = \operatorname{ran} g$ alınırsa @thm:tfr-recursion-wf gereğince $A$
 
 *$y \mathrel{R} x$ ise $\pi(y) \in \pi(x)$*; bu, $\pi$'nin tanımından çıkar.
 
-İspatın geri kalanı $R$'nin genişlemeli olduğunu kullanır: $\pi$ bire birdir, $\pi(y) \in \pi(x)$ ise $y \mathrel{R} x$'tir ve $T$ ile $\pi$ tektir. Bunları @exr:tfr-mostowski-proof alıştırmasında @prop:tfr-well-founded-induction ile ispatlayacaksınız.
+İspatın geri kalanı $R$'nin genişlemeli olduğunu kullanır: $\pi$ birebirdir, $\pi(y) \in \pi(x)$ ise $y \mathrel{R} x$'tir ve $T$ ile $\pi$ tektir. Bunları @exr:tfr-mostowski-proof alıştırmasında @prop:tfr-well-founded-induction ile ispatlayacaksınız.
 :::
 
-Genişlemelilik olmadan da özyineleme $\pi$'yi tanımlar ve $T = \pi[A]$ yine geçişken bir kümedir. Ama $\pi$'nin bire bir olması gerekmez. @fig:tfr-non-extensional içindeki resim en küçük örneği gösterir.
+Genişlemelilik olmadan da özyineleme $\pi$'yi tanımlar ve $T = \pi[A]$ yine geçişken bir kümedir. Ama $\pi$'nin birebir olması gerekmez. @fig:tfr-non-extensional içindeki resim en küçük örneği gösterir.
 
 ::: figure fig:tfr-non-extensional {fig=f3-tfr-non-extensional width=0.62}
-Genişlemeli olmayan iyi temelli bir bağıntı. $a$ ve $b$ noktalarının öncülleri aynıdır: ikisinin de öncülü yoktur. Bu yüzden çöküş ikisini de $\emptyset$'e gönderir ve $c$'yi $\{\emptyset\}$'e gönderir. Çöküş bire bir değildir: $c$'nin iki öncülü vardır ama $\{\emptyset\}$'nin bir elemanı vardır.
+Genişlemeli olmayan iyi temelli bir bağıntı. $a$ ve $b$ noktalarının öncülleri aynıdır: ikisinin de öncülü yoktur. Bu yüzden çöküş ikisini de $\emptyset$'e gönderir ve $c$'yi $\{\emptyset\}$'e gönderir. Çöküş birebir değildir: $c$'nin iki öncülü vardır ama $\{\emptyset\}$'nin bir elemanı vardır.
 :::
 
 ::: example ex:tfr-collapse-well-order (Bir iyi sıralamanın çöküşü)
@@ -99,6 +99,6 @@ Teorem, bir küme üzerindeki iyi temelli ve genişlemeli her bağıntının, iz
 
 ::: check chk:tfr-mostowski
 1. $\{a, b, c\}$ üzerinde $a \mathrel{R} b$, $a \mathrel{R} c$ ve $b \mathrel{R} c$ ile verilen bağıntı genişlemeli midir? Çöküşünü hesaplayın.
-2. $\{a, b, c, d\}$ üzerinde $a \mathrel{R} b$, $b \mathrel{R} c$ ve $a \mathrel{R} d$ ile verilen bağıntının çöküşünü hesaplayın. Çöküş bire bir midir?
+2. $\{a, b, c, d\}$ üzerinde $a \mathrel{R} b$, $b \mathrel{R} c$ ve $a \mathrel{R} d$ ile verilen bağıntının çöküşünü hesaplayın. Çöküş birebir midir?
 3. $R$ genişlemeli olmasa bile bir çöküşün görüntüsü neden her zaman geçişken bir kümedir?
 :::

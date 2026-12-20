@@ -90,7 +90,7 @@ Laplace dağılımının yoğunluğu $\frac12 e^{-\lvert x \rvert}$'dir. Bu, ort
 $$ \varphi(t) = \frac12 \Big( \frac{1}{1 - it} + \frac{1}{1 + it} \Big) = \frac{1}{1 + t^2} . $$
 Bu integrallenebilirdir ve $\int \frac{dt}{1 + t^2} = \pi$'dir. @prop:chf-density gereğince her $x$ için
 $$ \frac12 e^{-\lvert x \rvert} = \frac{1}{2\pi} \int_{\mathbb{R}} \frac{e^{-itx}}{1 + t^2} \, dt , \qquad \text{yani} \qquad e^{-\lvert s \rvert} = \int_{\mathbb{R}} e^{its} \, \frac{1}{\pi (1 + t^2)} \, dt $$
-olur, burada $s = -x$'tir. Sağ taraf, standart Cauchy dağılımının $s$'deki karakteristik fonksiyonudur. Bu, @prop:chf-table içindeki tablonun son satırını ispatlar. İki dağılımın rolleri yer değiştirir: her yoğunluk, bir sabite kadar, ötekinin karakteristik fonksiyonudur.
+olur, burada $s = -x$'tir. Sağ taraf, standart Cauchy dağılımının $s$'deki karakteristik fonksiyonudur. Bu, @prop:chf-table içindeki tablonun son satırını ispatlar. İki dağılımın rolleri yer değiştirir: her yoğunluk, bir sabit farkıyla, ötekinin karakteristik fonksiyonudur.
 :::
 
 ## Atomlar

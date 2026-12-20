@@ -6,18 +6,18 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-## Düzenek olarak rakamlar
+## Düzenek olarak basamaklar
 
-Bölüm 8'deki [[subset-sum-problem|alt küme toplamı problemi]], $a_1, \dots, a_k$ pozitif tam sayılarının bazılarının toplamının $t$ olup olmadığını sorar. Bu problemin düzenekleri rakamlardır. 3-SAT'tan indirgeme sayıları 10 tabanında yazar: her değişken için bir rakam, her tümce için bir rakam kullanır. $\varphi$ formülünün değişkenleri $x_1, \dots, x_n$, tümceleri $C_1, \dots, C_m$ olsun.
+Bölüm 8'deki [[subset-sum-problem|alt küme toplamı problemi]], $a_1, \dots, a_k$ pozitif tam sayılarının bazılarının toplamının $t$ olup olmadığını sorar. Bu problemin düzenekleri basamaklardır. 3-SAT'tan indirgeme sayıları 10 tabanında yazar: her değişken için bir basamak, her tümce için bir basamak kullanır. $\varphi$ formülünün değişkenleri $x_1, \dots, x_n$, tümceleri $C_1, \dots, C_m$ olsun.
 
-1. Her $x_i$ değişkeni için iki sayı vardır: $x_i = 1$ için $y_i$, $x_i = 0$ için $z_i$. İkisinin de $x_i$ basamağında 1 rakamı vardır. Ayrıca $y_i$ sayısının, $x_i$ içeren her tümcenin basamağında 1 rakamı vardır. $z_i$ sayısının ise $\neg x_i$ içeren her tümcenin basamağında 1 rakamı vardır.
-2. Her $C_j$ tümcesi için iki aylak sayı vardır: $g_j$ ve $h_j$. Bunların $C_j$ basamağında 1 rakamı vardır.
-3. $t$ hedefinin her değişken basamağında 1, her tümce basamağında 3 rakamı vardır.
+1. Her $x_i$ değişkeni için iki sayı vardır: $x_i = 1$ için $y_i$, $x_i = 0$ için $z_i$. İkisinin de $x_i$ basamağında 1 vardır. Ayrıca $y_i$ sayısının, $x_i$ içeren her tümcenin basamağında 1 vardır. $z_i$ sayısının ise $\neg x_i$ içeren her tümcenin basamağında 1 vardır.
+2. Her $C_j$ tümcesi için iki aylak sayı vardır: $g_j$ ve $h_j$. Bunların $C_j$ basamağında 1 vardır.
+3. $t$ hedefinin her değişken basamağında 1, her tümce basamağında 3 vardır.
 
-Diğer bütün rakamlar 0'dır. Her basamakta en çok beş sayının rakamı 1'dir: bir değişken için iki sayı, bir tümce için üç literal ve iki aylak sayı. Bu yüzden bu sayıların hiçbir toplamında bir basamaktan sonrakine elde olmaz ve bir toplam ancak ve ancak her basamakta $t$'ye eşitse $t$'ye eşittir. @fig:ckl-subset-sum içindeki resim, çalışılan örneğin ilk iki tümcesi için sayıları gösterir.
+Diğer bütün basamaklar 0'dır. Her basamakta en çok beş sayının basamağı 1'dir: bir değişken için iki sayı, bir tümce için üç literal ve iki aylak sayı. Bu yüzden bu sayıların hiçbir toplamında bir basamaktan sonrakine elde olmaz ve bir toplam ancak ve ancak her basamakta $t$'ye eşitse $t$'ye eşittir. @fig:ckl-subset-sum içindeki resim, çalışılan örneğin ilk iki tümcesi için sayıları gösterir.
 
 ::: figure fig:ckl-subset-sum {fig=d12-ckl-subset-sum width=0.85}
-$C_1 = (x_1 \vee \neg x_2 \vee x_3)$ ve $C_2 = (\neg x_1 \vee x_2 \vee x_3)$ için sayılar; her değişken ve her tümce için bir rakam. $x_1 = x_2 = 1$ ve $x_3 = 0$ için vurgulanan satırlar, dört aylak sayıyla birlikte, 11133 hedefini verecek biçimde toplanır.
+$C_1 = (x_1 \vee \neg x_2 \vee x_3)$ ve $C_2 = (\neg x_1 \vee x_2 \vee x_3)$ için sayılar; her değişken ve her tümce için bir basamak. $x_1 = x_2 = 1$ ve $x_3 = 0$ için vurgulanan satırlar, dört aylak sayıyla birlikte, 11133 hedefini verecek biçimde toplanır.
 :::
 
 ::: theorem thm:ckl-subset-sum (Alt küme toplamı NP-tamdır)
@@ -27,9 +27,9 @@ $\varphi$ ancak ve ancak yukarıdaki sayıların bazılarının toplamı $t$ ise
 ::: proof
 SUBSET-SUM, Bölüm 11'e göre NP içindedir. Bir atama $\varphi$'yi sağlasın. $x_i = 1$ ise $y_i$'yi, $x_i = 0$ ise $z_i$'yi seçin. O zaman her değişken basamağının toplamı 1 olur. $C_j$ basamağının toplamı, $C_j$ içindeki doğru literallerin sayısına eşittir ve bu sayı 1, 2 ya da 3'tür. 3'e ulaşmak için $C_j$'nin aylak sayılarından 2, 1 ya da 0 tanesini ekleyin.
 
-Tersine, bu sayılardan oluşan bir küme $t$'ye toplansın. Elde olmadığı için her basamağın toplamı $t$'nin verdiği toplamdır. $x_i$ basamağının toplamı 1'dir, bu yüzden küme $y_i$ ile $z_i$'den tek birini içerir ve bu bir atama tanımlar. $C_j$ basamağının toplamı 3'tür ve aylak sayılar bunun en çok 2'sini verir. Dolayısıyla seçilen $y_i$ ya da $z_i$ sayılarından en az birinin $C_j$ basamağında 1 rakamı vardır. Bu da atamanın $C_j$'nin bir literalini doğru yaptığı anlamına gelir.
+Tersine, bu sayılardan oluşan bir küme $t$'ye toplansın. Elde olmadığı için her basamağın toplamı $t$'nin verdiği toplamdır. $x_i$ basamağının toplamı 1'dir, bu yüzden küme $y_i$ ile $z_i$'den tek birini içerir ve bu bir atama tanımlar. $C_j$ basamağının toplamı 3'tür ve aylak sayılar bunun en çok 2'sini verir. Dolayısıyla seçilen $y_i$ ya da $z_i$ sayılarından en az birinin $C_j$ basamağında 1 vardır. Bu da atamanın $C_j$'nin bir literalini doğru yaptığı anlamına gelir.
 
-Her biri $n + m$ rakamlı $2n + 2m$ sayı vardır. Bu yüzden örneğin $O((n + m)^2)$ rakamı vardır ve polinom zamanda yazılır.
+Her biri $n + m$ basamaklı $2n + 2m$ sayı vardır. Bu yüzden örneğin $O((n + m)^2)$ basamağı vardır ve polinom zamanda yazılır.
 :::
 
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-subset-sum
@@ -63,7 +63,7 @@ for j := range m {
 return nums, target
 ```
 
-Testler indirgemeyi, bütün alt kümeler üzerinde bir arama ile kontrol eder. Hedefin büyüklüğüne dikkat edin: $n + m$ rakamı vardır, yani $t \ge 10^{n+m-1}$. Bu örneklerde Bölüm 8'deki tablo, $O(kt)$ adımla, üstel zaman alır. Bu yüzden @thm:ckl-subset-sum, [[pseudo-polynomial-time|sözde polinom]] algoritmayla (@def:dyp-pseudo-polynomial) çelişmez. Zorluk, çok rakamlı sayılar ister. Sayılar birli tabanda yazılırsa ya da $k$'nin bir polinomuyla sınırlıysa tablo polinom zamanda çalışır. @fig:ckl-pseudo-polynomial içindeki resim iki tür sınırı karşılaştırır.
+Testler indirgemeyi, bütün alt kümeler üzerinde bir arama ile kontrol eder. Hedefin büyüklüğüne dikkat edin: $n + m$ basamağı vardır, yani $t \ge 10^{n+m-1}$. Bu örneklerde Bölüm 8'deki tablo, $O(kt)$ adımla, üstel zaman alır. Bu yüzden @thm:ckl-subset-sum, [[pseudo-polynomial-time|sözde polinom]] algoritmayla (@def:dyp-pseudo-polynomial) çelişmez. Zorluk, çok basamaklı sayılar ister. Sayılar birli tabanda yazılırsa ya da $k$'nin bir polinomuyla sınırlıysa tablo polinom zamanda çalışır. @fig:ckl-pseudo-polynomial içindeki resim iki tür sınırı karşılaştırır.
 
 ::: figure fig:ckl-pseudo-polynomial {fig=d12-ckl-pseudo-polynomial width=0.85}
 Her biri $b$ bitlik $n = 20$ sayı için alt küme toplamı tablosunun adımları ($n \cdot 2^b$), girdinin $n b$ büyüklüğü ve onun karesiyle birlikte, logaritmik ölçekte. $b$ yaklaşık $\log_2 n$ iken tablo hızlıdır, $b$ $n$ gibi büyüdüğünde yavaştır.

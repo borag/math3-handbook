@@ -28,8 +28,8 @@ Cildin beş kesimi vardır.
 
 1. Koşullanma ve yuvarlama (Bölüm 1 ve 2): normlar ve koşul sayıları ile doğrusal cebirin temel işlemlerinin kayan noktada hata analizi.
 2. Ayrışımlar (Bölüm 3 ile 5 arası): pivotlamalı LU ve Cholesky ile koşul kestirimi, QR ve en küçük kareler, ve tekil değer ayrışımının hesaplanması.
-3. Özdeğerler (Bölüm 6 ve 7): özdeğerlerin ve değişmez alt uzayların pertürbasyon kuramı ve kaydırmalı QR algoritması.
-4. Seyrek matrisler ve klasik yineleme (Bölüm 8 ve 9): sıfırları koruyan doğrudan yöntemler ve Young kuramıyla Jacobi, Gauss-Seidel ve SOR yöntemleri.
+3. Özdeğerler (Bölüm 6 ve 7): özdeğerlerin ve değişmez alt uzayların pertürbasyon teorisi ve kaydırmalı QR algoritması.
+4. Seyrek matrisler ve klasik yineleme (Bölüm 8 ve 9): sıfırları koruyan doğrudan yöntemler ve Young teorisiyle Jacobi, Gauss-Seidel ve SOR yöntemleri.
 5. Krylov alt uzay yöntemleri (Bölüm 10 ile 13 arası): Arnoldi ve Lanczos, GMRES, eşlenik gradyanlar ve ön koşullandırma.
 
 Cildin doruk noktası Bölüm 12'dedir. C1, eşlenik gradyanların enerji normundaki hatayı $k$ adımda en az $2\sigma^k$ çarpanı kadar küçülttüğünü ispatlamıştı; burada $\sigma = (\sqrt\kappa - 1)/(\sqrt\kappa + 1)$'dir. Bölüm 12, tam da bu sınırın arkasındaki problemi çözer: derecesi $k$ olan ve $p(0) = 1$ sağlayan tüm $p$ polinomları arasında, $0 < a$ olmak üzere $[a, b]$ aralığında hangisi en küçüktür? Cevap, ölçeklenmiş bir Chebyshev polinomudur ve C1'in sınırını en iyi sabitiyle verir. Bu sınırı belirleyen sayı, bu bölümdeki $\kappa = b/a$ koşul sayısıdır.

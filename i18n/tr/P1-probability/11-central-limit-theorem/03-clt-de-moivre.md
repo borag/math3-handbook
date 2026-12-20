@@ -108,5 +108,5 @@ $np$ ya da $nq$ küçükse, $n$ büyük olsa bile yaklaşım zayıftır. $n = 10
 ::: check chk:clt-de-moivre
 1. Adil bir parayla 100 atışta tam 50 tura gelme olasılığını yerel biçimle yaklaşık olarak hesaplayın.
 2. İspatın 3. adımındaki kalan hangi $p$ için $\frac{1}{\sqrt n}$ mertebesinde sıfırlanır ve neden?
-3. Bir Galton tahtasında 20 sıra var. Topların yaklaşık yüzde 95'i hangi iki göz arasına düşer?
+3. Bir Galton tahtasında 20 sıra var. Topların yaklaşık $\%95$'i hangi iki göz arasına düşer?
 :::

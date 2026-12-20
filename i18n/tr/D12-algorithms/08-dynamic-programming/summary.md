@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Dinamik programlama her alt problemi bir kez çözer ve yanıtını saklar. Bunu ya not alma ile yukarıdan aşağıya ya da bir tabloyla aşağıdan yukarıya yapar. Alt problemler ve bağımlılıkları döngüsüz bir çizge oluşturur. Maliyet, alt problemlerin her birinin işinin toplamıdır (@def:dyp-subproblem-graph, @prop:dyp-memo-cost).
+- Dinamik programlama her alt problemi bir kez çözer ve yanıtını saklar. Bunu ya bellekleme ile yukarıdan aşağıya ya da bir tabloyla aşağıdan yukarıya yapar. Alt problemler ve bağımlılıkları döngüsüz bir çizge oluşturur. Maliyet, alt problemlerin her birinin işinin toplamıdır (@def:dyp-subproblem-graph, @prop:dyp-memo-cost).
 - Bitiş zamanına göre sıralanmış ağırlıklı aralıklar $\mathrm{OPT}(j) = \max(\mathrm{OPT}(j-1), v_j + \mathrm{OPT}(p(j)))$ indirgeme bağıntısını verir. Bu bağıntı $O(n \log n)$ adımda çözülür (@prop:dyp-weighted-intervals, @alg:dyp-weighted-intervals).
 - En uzun artan alt dizi, düz tablosuyla $O(n^2)$ adım, en küçük sonların tablosuyla, yani sabır sıralamasının üst kartlarıyla $O(n \log n)$ adım alır (@alg:dyp-lis, @prop:dyp-lis-patience).
 - En uzun ortak alt dizi ve düzenleme uzaklığı, önek çiftleri üzerinde bir tabloyu $O(mn)$ adımda doldurur (@def:dyp-lcs, @thm:dyp-lcs, @alg:dyp-lcs, @def:dyp-edit-distance, @thm:dyp-edit-distance, @alg:dyp-edit-distance). Hirschberg yöntemi zamanı korur ve doğrusal bellek kullanır.

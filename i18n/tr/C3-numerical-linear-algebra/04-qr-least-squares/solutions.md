@@ -70,7 +70,7 @@ reviewed_by: ""
 
 ::: solution exr:qrl-pivot-hand
 1. $\lVert a_1 \rVert_2 = 1$ ve $\lVert a_2 \rVert_2 = 3$, bu yüzden önce $a_2$ gelir.
-2. $r_{11} = 3$ ve $q_1 = (2, 2, 1)/3$. Sonra $r_{12} = q_1^{\mathsf T} a_1 = \tfrac23$, $w = a_1 - \tfrac23 q_1 = (\tfrac59, -\tfrac49, -\tfrac29)$ ve $r_{22} = \lVert w \rVert_2 = \sqrt{45}/9 = \sqrt{5}/3 \approx 0.745$. Householder QR işaretler dışında aynı sayıları verir.
+2. $r_{11} = 3$ ve $q_1 = (2, 2, 1)/3$. Sonra $r_{12} = q_1^{\mathsf T} a_1 = \tfrac23$, $w = a_1 - \tfrac23 q_1 = (\tfrac59, -\tfrac49, -\tfrac29)$ ve $r_{22} = \lVert w \rVert_2 = \sqrt{45}/9 = \sqrt{5}/3 \approx 0.745$. Householder QR işaretler farkıyla aynı sayıları verir.
 3. $3 \ge 0.745$. Alan $\lVert a_1 \times a_2 \rVert_2 = \lVert (0, -1, 2) \rVert_2 = \sqrt{5}$'tir ve $r_{11} r_{22} = 3 \cdot \sqrt{5}/3 = \sqrt{5}$.
 :::
 

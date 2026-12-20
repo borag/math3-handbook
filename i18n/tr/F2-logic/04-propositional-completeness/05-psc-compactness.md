@@ -48,7 +48,7 @@ Kompaktlık, sonlu nesnelerden sonsuz nesnelere geçmemizi sağlar. Yöntemin ü
 2. $\Gamma$ kümesinin her sonlu alt kümesinin sağlanabilir olduğunu gösterin. Sonlu bir alt küme sonlu sayıda değişkenden söz eder. Dolayısıyla problemin sonlu bir parçasını anlatır ve bu parçayı sonlu durumla çözeriz.
 3. Kompaktlık, $\Gamma$ kümesini sağlayan bir atama verir ve sonsuz çözümü ondan okuruz.
 
-Bölüm 1'in değişkenleri $p_0, p_1, \dots$ değişkenleridir. Bir problemde sık sık iki ya da daha fazla indisli değişkenler çıkar. Örneğin $i$ ülkesi ve $c$ rengi için $p_{i, c}$ gibi. İndis çiftlerinin kümesinden $\mathbb{N}$ kümesine giden bir bire bir örten fonksiyon, F1, Bölüm 10'daki gibi, bu değişkenleri $p_0, p_1, \dots$ diye yeniden adlandırır. Bu yüzden çift indisleri serbestçe kullanırız.
+Bölüm 1'in değişkenleri $p_0, p_1, \dots$ değişkenleridir. Bir problemde sık sık iki ya da daha fazla indisli değişkenler çıkar. Örneğin $i$ ülkesi ve $c$ rengi için $p_{i, c}$ gibi. İndis çiftlerinin kümesinden $\mathbb{N}$ kümesine giden bir birebir örten fonksiyon, F1, Bölüm 10'daki gibi, bu değişkenleri $p_0, p_1, \dots$ diye yeniden adlandırır. Bu yüzden çift indisleri serbestçe kullanırız.
 
 ::: example ex:psc-order (Bir sıralamayı genişletmek)
 $X$ sayılabilir bir küme olsun ve $\leq$, $X$ üzerinde bir [[partial-order|kısmi sıralama]] (@def:partial-order) olsun. $X$ üzerinde bu sıralamayı içeren bir [[total-order|tam sıralama]] olduğunu gösteriyoruz. $X$ kümesinin her eleman çifti için bir $p_{x, y}$ değişkeni alın ve bunu “$x$, $y$'den önce gelir ya da ona eşittir” diye okuyun. $\Gamma$ kümesi, $X$ içindeki bütün $x$, $y$, $z$ için şunları içersin:

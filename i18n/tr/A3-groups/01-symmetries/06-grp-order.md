@@ -78,7 +78,7 @@ $\mathbb{Z}/12$ içinde $1$ elemanının mertebesi $12$'dir. Bu yüzden $1$'in $
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | mertebe | 1 | 12 | 6 | 4 | 3 | 12 | 2 | 12 | 3 | 4 | 6 | 12 |
 
-Mertebesi 12 olan elemanlar $1, 5, 7, 11$'dir, yani 12 modülündeki birimler. Görülen her mertebe 12'yi böler. $U(15)$ için @fig:grp-units-table içindeki resim her elemanı mertebesine göre renklendirir: $1$'in mertebesi $1$, $4, 11, 14$ elemanlarının mertebesi $2$, $2, 7, 8, 13$ elemanlarının mertebesi $4$'tür. Örneğin $2^2 = 4$, $2^3 = 8$ ve $2^4 = 16 = 1$.
+Mertebesi 12 olan elemanlar $1, 5, 7, 11$'dir, yani 12 modülündeki tersinir elemanlar. Görülen her mertebe 12'yi böler. $U(15)$ için @fig:grp-units-table içindeki resim her elemanı mertebesine göre renklendirir: $1$'in mertebesi $1$, $4, 11, 14$ elemanlarının mertebesi $2$, $2, 7, 8, 13$ elemanlarının mertebesi $4$'tür. Örneğin $2^2 = 4$, $2^3 = 8$ ve $2^4 = 16 = 1$.
 
 ## Bir permütasyonun mertebesi
 

@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tcpt-local
-1. Evet. $x \in [0, 1)$ noktasının, alt uzayda $[0, (x + 1)/2)$ açık kümesi vardır ve bu küme $[0, (x + 1)/2]$ kompakt kümesinin içindedir; $2$ noktası ise izoledir.
+1. Evet. $x \in [0, 1)$ noktasının, alt uzayda $[0, (x + 1)/2)$ açık kümesi vardır ve bu küme $[0, (x + 1)/2]$ kompakt kümesinin içindedir; $2$ noktası ise yalıtılmıştır.
 2. $\infty \mapsto 1$ ile $[0, 1]$'e homeomorftur; bu, @thm:tcpt-one-point teoreminin 3. maddesinden çıkar. Ayrıntıları @exr:tcpt-interval-circle alıştırması istiyor.
 3. $m$ ve $n$ sayılarının $\{ m \}$ ve $\{ n \}$ açık kümeleri vardır. Bir $n$ sayısının ve $\infty$ noktasının $\{ n \}$ ve $\mathbb{N}^* \setminus \{ n \}$ açık kümeleri vardır; ikincisi açıktır, çünkü $\{ n \}$ kapalı ve kompakttır.
 :::
@@ -61,7 +61,7 @@ $\mathbb{R}$ için $(-n, n)$ aralıkları. Açık disk için $0$ merkezli, yarı
 :::
 
 ::: solution exr:tcpt-interval-circle
-$(0, 1)$ uzayı yerel kompakt ve Hausdorff'tur. $t \mapsto (\cos 2\pi t, \sin 2\pi t)$ dönüşümü, $(0, 1)$'den $S^1 \setminus \{ (1, 0) \}$ üzerine bir homeomorfizmadır: sürekli bir bire bir örten dönüşümdür ve tersi süreklidir, çünkü değerleri $(0, 1)$ içinde olan bir argüman fonksiyonuyla verilir. Çember kompakt ve Hausdorff'tur, bu yüzden @thm:tcpt-one-point teoreminin 3. maddesi $(0, 1)^* \cong S^1$ sonucunu verir. Aynı biçimde, $[0, 1)$ aralığının birim dönüşümü $[0, 1] \setminus \{ 1 \}$ üzerine bir homeomorfizmadır, bu yüzden $[0, 1)^* \cong [0, 1]$.
+$(0, 1)$ uzayı yerel kompakt ve Hausdorff'tur. $t \mapsto (\cos 2\pi t, \sin 2\pi t)$ dönüşümü, $(0, 1)$'den $S^1 \setminus \{ (1, 0) \}$ üzerine bir homeomorfizmadır: sürekli bir birebir örten dönüşümdür ve tersi süreklidir, çünkü değerleri $(0, 1)$ içinde olan bir argüman fonksiyonuyla verilir. Çember kompakt ve Hausdorff'tur, bu yüzden @thm:tcpt-one-point teoreminin 3. maddesi $(0, 1)^* \cong S^1$ sonucunu verir. Aynı biçimde, $[0, 1)$ aralığının birim dönüşümü $[0, 1] \setminus \{ 1 \}$ üzerine bir homeomorfizmadır, bu yüzden $[0, 1)^* \cong [0, 1]$.
 :::
 
 ::: solution exr:tcpt-tube-proof
@@ -124,5 +124,5 @@ Makale, her açık örtünün sonlu bir alt örtüsü olması için bikompakt s�
 :::
 
 ::: solution exr:tcpt-alexandroff
-$X$ uzayı, $X^*$ metrik uzayının bir alt uzayıdır, bu yüzden metriklenebilirdir. Her $x \in X$ için $d(x, \infty) > 0$ olur, bu yüzden bir $K_n$ içindedir. $d(\cdot, \infty)$ sürekli olduğu için $K_n$ kümesi $X^*$ içinde kapalıdır ve bu yüzden kompakttır. Sayılamaz bir ayrık uzay yerel kompakt ve metriklenebilirdir. Onun tek nokta kompaktlaştırması kompakttır ve sayılamaz sayıda izole noktası vardır, bu yüzden ayrılabilir değildir; oysa kompakt bir metrik uzay ayrılabilirdir (@prop:cpt-separable). Bu yüzden metriklenebilir değildir.
+$X$ uzayı, $X^*$ metrik uzayının bir alt uzayıdır, bu yüzden metriklenebilirdir. Her $x \in X$ için $d(x, \infty) > 0$ olur, bu yüzden bir $K_n$ içindedir. $d(\cdot, \infty)$ sürekli olduğu için $K_n$ kümesi $X^*$ içinde kapalıdır ve bu yüzden kompakttır. Sayılamaz bir ayrık uzay yerel kompakt ve metriklenebilirdir. Onun tek nokta kompaktlaştırması kompakttır ve sayılamaz sayıda yalıtılmış noktası vardır, bu yüzden ayrılabilir değildir; oysa kompakt bir metrik uzay ayrılabilirdir (@prop:cpt-separable). Bu yüzden metriklenebilir değildir.
 :::

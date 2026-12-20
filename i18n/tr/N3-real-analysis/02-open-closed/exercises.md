@@ -108,7 +108,7 @@ $c_0$, 0'a yakınsayan gerçek sayı dizilerinin kümesi olsun.
 $C_0 = [0, 1]$ olsun ve $C_{n+1}$, $C_n$'nin her aralığının açık orta üçte biri çıkarılınca kalan küme olsun. Cantor kümesi $C = \bigcap_n C_n$'dir.
 
 1. $C$'nin kapalı olduğunu ve içinin boş olduğunu gösterin.
-2. $C$'nin izole noktası olmadığını gösterin.
+2. $C$'nin yalıtılmış noktası olmadığını gösterin.
 3. $C$'nin, her $a_k \in \{0, 2\}$ olmak üzere $\sum_{k \ge 1} a_k 3^{-k}$ sayılarının kümesi olduğunu gösterin ve $C$'nin sayılamaz olduğunu çıkarın.
 :::
 
@@ -121,7 +121,7 @@ $C_0 = [0, 1]$ olsun ve $C_{n+1}$, $C_n$'nin her aralığının açık orta üç
 :::
 
 ::: exercise exr:mtop-cantor-bendixson {level=4 source=cantor1884}
-Kapalı olan ve izole noktası olmayan bir $P$ kümesine mükemmel denir. $A \subseteq \mathbb{R}$ olsun; $x$ merkezli her yuvar $A$'nın sayılamaz çoklukta noktasını içeriyorsa $x$ noktasına $A$'nın bir yoğunlaşma noktası denir. $F$, $\mathbb{R}$'nin kapalı bir kümesi olsun ve $P$, $F$'nin yoğunlaşma noktalarının kümesi olsun.
+Kapalı olan ve yalıtılmış noktası olmayan bir $P$ kümesine mükemmel denir. $A \subseteq \mathbb{R}$ olsun; $x$ merkezli her yuvar $A$'nın sayılamaz çoklukta noktasını içeriyorsa $x$ noktasına $A$'nın bir yoğunlaşma noktası denir. $F$, $\mathbb{R}$'nin kapalı bir kümesi olsun ve $P$, $F$'nin yoğunlaşma noktalarının kümesi olsun.
 
 1. $F \setminus P$ kümesinin sayılabilir olduğunu gösterin. Bu kümenin her noktası, uçları rasyonel olan ve $F$ ile sayılabilir bir kümede kesişen bir aralıktadır.
 2. $P \subseteq F$ olduğunu ve $P$'nin mükemmel olduğunu gösterin.
@@ -132,6 +132,6 @@ Kapalı olan ve izole noktası olmayan bir $P$ kümesine mükemmel denir. $A \su
 $P$, @exr:mtop-cantor-bendixson içindeki gibi $\mathbb{R}$'nin boş olmayan mükemmel bir kümesi olsun.
 
 1. 0 ve 1'lerden oluşan her sonlu $s$ kelimesine, uzunluğu en çok $2^{-|s|}$ olan ve içi $P$ ile kesişen kapalı bir $I_s$ aralığı atayın. $I_{s0}$ ve $I_{s1}$ ayrık olsun ve $I_s$ içinde kalsın. Bunun yapılabileceğini gösterin.
-2. $\sigma \in \{0, 1\}^{\mathbb{N}}$ için $I_{\sigma_1 \dots \sigma_n}$ aralıklarının $P$'nin tek bir $f(\sigma)$ noktasında kesiştiğini ve $f$'nin bire bir olduğunu gösterin.
-3. Boş olmayan her mükemmel kümenin sayılamaz olduğunu ve $\mathbb{R}$'nin her sayılamaz kapalı kümesinin $\{0, 1\}^{\mathbb{N}}$ ile arasında bire bir örten bir fonksiyon bulunan bir küme içerdiğini çıkarın.
+2. $\sigma \in \{0, 1\}^{\mathbb{N}}$ için $I_{\sigma_1 \dots \sigma_n}$ aralıklarının $P$'nin tek bir $f(\sigma)$ noktasında kesiştiğini ve $f$'nin birebir olduğunu gösterin.
+3. Boş olmayan her mükemmel kümenin sayılamaz olduğunu ve $\mathbb{R}$'nin her sayılamaz kapalı kümesinin $\{0, 1\}^{\mathbb{N}}$ ile arasında birebir örten bir fonksiyon bulunan bir küme içerdiğini çıkarın.
 :::

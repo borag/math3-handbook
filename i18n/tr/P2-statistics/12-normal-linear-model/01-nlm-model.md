@@ -42,7 +42,7 @@ $s > 0$ için log-olabilirlik $\ell(\mathbf{b}, s) = -\frac{n}{2}\ln(2\pi s) - \
 
 $\boldsymbol{\beta}$'nın kestiricisi Bölüm 10'dakiyle aynıdır: normal hatalarda en küçük kareler, en çok olabilirliktir. $\sigma^2$'nin kestiricisi $s^2 = \frac{\operatorname{RSS}}{n - p}$ değil, $\hat{\sigma}^2 = \frac{\operatorname{RSS}}{n}$'dir. @prop:ols-rss-expectation gereğince $E\operatorname{RSS} = (n - p)\sigma^2$ olduğundan şu bulunur:
 $$ E\hat{\sigma}^2 = \frac{n - p}{n}\sigma^2 . $$
-Yanlılık $-\frac{p}{n}\sigma^2$'dir. Uyum, veriyi izlemek için $\mathbb{R}^n$'in $p$ doğrultusunu kullanır ve artıklar öbür $n - p$ doğrultuda yaşar, bu yüzden hatalardan daha küçüktürler.
+Yanlılık $-\frac{p}{n}\sigma^2$'dir. Uyum, veriyi izlemek için $\mathbb{R}^n$'in $p$ yönünü kullanır ve artıklar öbür $n - p$ yönde yaşar, bu yüzden hatalardan daha küçüktürler.
 
 ::: example ex:nlm-spring-mle (Yay örneği, en çok olabilirlikle)
 @ex:ols-spring içindeki yayda, $x = 1, \dots, 5$ yükleri ve $y = 2, 3, 5, 4, 6$ uzunlukları için en küçük kareler $\hat{\boldsymbol{\beta}} = (1.3, 0.9)$ ve $\operatorname{RSS} = 1.9$ verir. Böylece $\hat{\sigma}^2 = \frac{1.9}{5} = 0.38$ olurken $s^2 = \frac{1.9}{3} = 0.633$ olur. Log-olabilirliğin maksimumu $-2.5\,(\ln(2\pi \cdot 0.38) + 1) = -4.676$'dır. Beş nokta ve iki katsayı olduğunda, $\sigma^2$'nin en çok olabilirlik kestirimi yansız kestirimden $\%40$ daha küçüktür.

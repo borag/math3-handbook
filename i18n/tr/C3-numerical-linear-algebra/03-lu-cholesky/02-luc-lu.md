@@ -68,7 +68,7 @@ $\alpha x + y$ güncellemesi her eleman için bir çarpma ve bir toplama yapar, 
 
 Oranı $n$ ile büyüyen tek düzey 3. düzeydir. $A$, $B$ ve $C$ bir önbelleğe birlikte sığan $b$ mertebesinde bloklarsa, çarpım bellekten getirilen sayı başına $b/2$ flop yapar. $b$ onlar ya da yüzler mertebesindeyken işlemci tepe hızına yakın çalışır.
 
-Bloklu LU'nun ne kadarı 3. düzeydir? Paneller ve köşegen blokların üçgen çözümleri, bütün ayrışım boyunca her biri yaklaşık $\frac{1}{2} n^{2} b$ flop yapar ve panel 2. düzeydir. Geri kalan, yani $\frac{2}{3} n^{3}$ flop'un $O(n^{2} b)$ dışındaki hepsi, arka blokların güncellemesidir. Böylece 3. düzeyin dışında kalan oran yaklaşık $3b/(4n)$'dir ve $n = 1000$ ve $b = 64$ için yüzde 5'in altındadır (@exr:luc-blocked-cost). 3. düzey BLAS, bu amaçla 1990'da tanımlandı [@dongarra1990] ve LAPACK, LU, Cholesky ve QR ayrışımlarını bunların üzerine kurar.
+Bloklu LU'nun ne kadarı 3. düzeydir? Paneller ve köşegen blokların üçgen çözümleri, bütün ayrışım boyunca her biri yaklaşık $\frac{1}{2} n^{2} b$ flop yapar ve panel 2. düzeydir. Geri kalan, yani $\frac{2}{3} n^{3}$ flop'un $O(n^{2} b)$ dışındaki hepsi, arka blokların güncellemesidir. Böylece 3. düzeyin dışında kalan oran yaklaşık $3b/(4n)$'dir ve $n = 1000$ ve $b = 64$ için $\%5$'in altındadır (@exr:luc-blocked-cost). 3. düzey BLAS, bu amaçla 1990'da tanımlandı [@dongarra1990] ve LAPACK, LU, Cholesky ve QR ayrışımlarını bunların üzerine kurar.
 
 ::: check chk:luc-lu
 1. Satırları $(2, 1, 1)$, $(4, 3, 3)$ ve $(8, 7, 9)$ olan matris üzerinde @eq:luc-outer dış çarpım biçiminin bir adımını yapın. 2 mertebesindeki etkin blok nedir?

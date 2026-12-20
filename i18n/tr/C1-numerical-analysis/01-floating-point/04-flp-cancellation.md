@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$0 < x < 1$ için $f(x) = (1 - \cos x)/x^2$ fonksiyonu $1/2 - x^2/24$ ile $1/2$ arasında kalır. Çift duyarlıkta $x = 1.2 \cdot 10^{-8}$ noktasında gerçek $\cos x = 1 - 7.2 \cdot 10^{-17}$ değeri $1 - 2^{-53}$'e yuvarlanır ve $2^{-53}/x^2$ işlemi $0.77098821\ldots$ verir. Sonucun hiçbir rakamı doğru değildir. $x = 10^{-8}$ noktasında cevap $0$'dır. Her işlemin bağıl hatası en çok $u$ idi. Zarar tek bir çıkarmadan geldi.
+$0 < x < 1$ için $f(x) = (1 - \cos x)/x^2$ fonksiyonu $1/2 - x^2/24$ ile $1/2$ arasında kalır. Çift duyarlıkta $x = 1.2 \cdot 10^{-8}$ noktasında gerçek $\cos x = 1 - 7.2 \cdot 10^{-17}$ değeri $1 - 2^{-53}$'e yuvarlanır ve $2^{-53}/x^2$ işlemi $0.77098821\ldots$ verir. Sonucun hiçbir basamağı doğru değildir. $x = 10^{-8}$ noktasında cevap $0$'dır. Her işlemin bağıl hatası en çok $u$ idi. Zarar tek bir çıkarmadan geldi.
 
 ## Hata taşıyan sayıları çıkarmak
 
@@ -15,12 +15,12 @@ $$ \frac{\lvert (\hat{x} - \hat{y}) - (x - y) \rvert}{\lvert x - y \rvert} = \fr
 $(\lvert x \rvert + \lvert y \rvert)/\lvert x - y \rvert$ çarpanı, $x$ ve $y$ birbirine yakın olduğunda büyüktür. Çıkarma hiçbir hata yaratmaz ama $\hat{x}$ ve $\hat{y}$'nin mutlak hatalarını korurken sonuç küçülür.
 
 ::: definition def:flp-cancellation (Yıkıcı sadeleşme)
-Aynı işaretli iki yaklaşık sayının, yani $\hat{x}$ ve $\hat{y}$'nin, $\lvert x - y \rvert \ll \lvert x \rvert + \lvert y \rvert$ olacak biçimde çıkarılması, $\hat{x}$ ve $\hat{y}$'nin hataları $x - y$ ile karşılaştırıldığında büyükse **yıkıcı sadeleşme** (catastrophic cancellation) olur. O zaman $\hat{x}$ ve $\hat{y}$'nin baştaki rakamları aynıdır ve birbirini götürür. Geriye kalan rakamlar çoğunlukla eski hatalardır.
+Aynı işaretli iki yaklaşık sayının, yani $\hat{x}$ ve $\hat{y}$'nin, $\lvert x - y \rvert \ll \lvert x \rvert + \lvert y \rvert$ olacak biçimde çıkarılması, $\hat{x}$ ve $\hat{y}$'nin hataları $x - y$ ile karşılaştırıldığında büyükse **yıkıcı sadeleşme** (catastrophic cancellation) olur. O zaman $\hat{x}$ ve $\hat{y}$'nin baştaki basamakları aynıdır ve birbirini götürür. Geriye kalan basamaklar çoğunlukla eski hatalardır.
 :::
 
 Örnekte $\operatorname{fl}(\cos x)$ değerinin hatası $3.9 \cdot 10^{-17}$ ve $1 - \cos x \approx 7.2 \cdot 10^{-17}$ olduğundan @eq:flp-cancel, 1'e yakın bir bağıl hataya izin verir.
 
-Bir karşı örnek: $x$ ve $y$ hatasız olarak $F$'nin sayılarıysa $\varepsilon = 0$ olur ve @lem:flp-sterbenz gereğince, biri diğerinin en çok iki katıysa farkları kesindir. Bu zararsız sadeleşme hiçbir şey kaybettirmez. Ama $1.000001 - 1$ işlemi yaklaşık onuncu rakamda yanlıştır, çünkü $1.000001$ girdisi okunurken yuvarlanmıştı.
+Bir karşı örnek: $x$ ve $y$ hatasız olarak $F$'nin sayılarıysa $\varepsilon = 0$ olur ve @lem:flp-sterbenz gereğince, biri diğerinin en çok iki katıysa farkları kesindir. Bu zararsız sadeleşme hiçbir şey kaybettirmez. Ama $1.000001 - 1$ işlemi yaklaşık onuncu basamakta yanlıştır, çünkü $1.000001$ girdisi okunurken yuvarlanmıştı.
 
 ## Formülü yeniden yazmak
 
@@ -29,10 +29,10 @@ $$ \frac{1 - \cos x}{x^2} = \frac{2 \sin^2 (x/2)}{x^2} , $$ {#eq:flp-cos-stable}
 Sağ tarafta yalnızca çarpma ve bölme vardır. @fig:flp-cancellation içindeki resim iki formülü karşılaştırır.
 
 ::: figure fig:flp-cancellation {fig=c1-flp-cancellation width=0.9}
-Çift duyarlıkta $(1 - \cos x)/x^2$ (noktalar) ve $2 \sin^2(x/2)/x^2$ (vurgu) için hesaplanan değer. $x$ değerleri $10^{-8.3}$ ile $10^{-0.5}$ arasından alınmış 400 değerdir ve 10'un kuvvetleri ölçeği kullanılmıştır. İkinci formülün bağıl hatası her yerde $8u$'nun altındadır. Birinci formül $x = 10^{-4}$ noktasında rakamlarının yaklaşık yarısını kaybeder, $x = 1.2 \cdot 10^{-8}$ noktasında $0.77$ verir ve $\cos x$'in $1$'e yuvarlandığı yaklaşık $10^{-8}$'in altında $0$ verir.
+Çift duyarlıkta $(1 - \cos x)/x^2$ (noktalar) ve $2 \sin^2(x/2)/x^2$ (vurgu) için hesaplanan değer. $x$ değerleri $10^{-8.3}$ ile $10^{-0.5}$ arasından alınmış 400 değerdir ve 10'un kuvvetleri ölçeği kullanılmıştır. İkinci formülün bağıl hatası her yerde $8u$'nun altındadır. Birinci formül $x = 10^{-4}$ noktasında basamaklarının yaklaşık yarısını kaybeder, $x = 1.2 \cdot 10^{-8}$ noktasında $0.77$ verir ve $\cos x$'in $1$'e yuvarlandığı yaklaşık $10^{-8}$'in altında $0$ verir.
 :::
 
-Standart üç yeniden yazım daha vardır. Büyük $x$ için $\sqrt{x + 1} - \sqrt{x} = 1/(\sqrt{x + 1} + \sqrt{x})$ eşitliği geçerlidir. Küçük $x$ için Go, $e^{x} - 1$ değerini `math.Expm1(x)` ile, $\log(1 + x)$ değerini `math.Log1p(x)` ile tam bağıl doğrulukta hesaplar. $1 + x$ cinsinden hiçbir formül bunu yapamaz, çünkü $x$'in $1 + x$ içinde dışarıda kalan rakamları $\log$ çağrılmadan önce kaybolur.
+Standart üç yeniden yazım daha vardır. Büyük $x$ için $\sqrt{x + 1} - \sqrt{x} = 1/(\sqrt{x + 1} + \sqrt{x})$ eşitliği geçerlidir. Küçük $x$ için Go, $e^{x} - 1$ değerini `math.Expm1(x)` ile, $\log(1 + x)$ değerini `math.Log1p(x)` ile tam bağıl doğrulukta hesaplar. $1 + x$ cinsinden hiçbir formül bunu yapamaz, çünkü $x$'in $1 + x$ içinde dışarıda kalan basamakları $\log$ çağrılmadan önce kaybolur.
 
 ## Kök formülü
 
@@ -57,12 +57,12 @@ $$ \hat{x}_i = x_i (1 + \rho_i) , \qquad \lvert \rho_i \rvert \le \frac{\epsilon
 :::
 
 ::: proof
-Hesaplanan karekök $\sqrt{d (1 + \epsilon)} \, (1 + \delta_1) = \sqrt{d} \, (1 + \eta)$ biçimindedir. Burada $\sqrt{1 + \epsilon} = 1 + \epsilon/2 + O(\epsilon^2)$ olduğundan $\lvert \eta \rvert \le \epsilon_d/2 + u + O(u^2 + \epsilon_d^2)$'dir. $b$ ve $\operatorname{sign}(b) \sqrt{d}$ sayıları aynı işaretlidir, bu yüzden @eq:flp-q içindeki toplamın büyüklüğü $\lvert b \rvert + \sqrt{d}$'dir ve hesaplanan toplam, işareti dışında, şudur:
+Hesaplanan karekök $\sqrt{d (1 + \epsilon)} \, (1 + \delta_1) = \sqrt{d} \, (1 + \eta)$ biçimindedir. Burada $\sqrt{1 + \epsilon} = 1 + \epsilon/2 + O(\epsilon^2)$ olduğundan $\lvert \eta \rvert \le \epsilon_d/2 + u + O(u^2 + \epsilon_d^2)$'dir. $b$ ve $\operatorname{sign}(b) \sqrt{d}$ sayıları aynı işaretlidir, bu yüzden @eq:flp-q içindeki toplamın büyüklüğü $\lvert b \rvert + \sqrt{d}$'dir ve hesaplanan toplam, işareti farkıyla, şudur:
 $$ \bigl( \lvert b \rvert + \sqrt{d} (1 + \eta) \bigr)(1 + \delta_2) = \bigl( \lvert b \rvert + \sqrt{d} \bigr) \Bigl( 1 + \frac{\sqrt{d}}{\lvert b \rvert + \sqrt{d}} \, \eta \Bigr) (1 + \delta_2) $$
 Kesir en çok 1'dir. 2'ye bölme kesindir, bu yüzden $\hat{q} = q(1 + \rho)$ olur ve $\lvert \rho \rvert \le \epsilon_d/2 + 2u + O(u^2 + \epsilon_d^2)$'dir. Sonra $\hat{x}_1 = (q/a)(1 + \rho)(1 + \delta_3)$ ve $\hat{x}_2 = (c/q)(1 + \delta_4)/(1 + \rho)$ olur. İki bağıl hata da birinci mertebeye kadar en çok $\epsilon_d/2 + 3u$'dur.
 :::
 
-$ac \le 0$ olduğunda diskriminant iki negatif olmayan terimi toplar ve $\epsilon_d \le 2u + u^2$ olur. $0 < 4ac \le b^2/2$ olduğunda @eq:flp-cancel birinci mertebeye kadar $\epsilon_d \le 4u$ verir. Böylece köklerin bağıl hataları en çok yaklaşık $5u$'dur. Diskriminant yalnızca $b^2 \approx 4ac$ olduğunda sadeleşir. Bu durumda kökler çift katlı bir köke yakındır ve her yöntem rakam kaybeder (@sec:flp-conditioning). @fig:flp-quadratic içindeki resim, $x^2 + bx + 1$ için iki formülü gösterir.
+$ac \le 0$ olduğunda diskriminant iki negatif olmayan terimi toplar ve $\epsilon_d \le 2u + u^2$ olur. $0 < 4ac \le b^2/2$ olduğunda @eq:flp-cancel birinci mertebeye kadar $\epsilon_d \le 4u$ verir. Böylece köklerin bağıl hataları en çok yaklaşık $5u$'dur. Diskriminant yalnızca $b^2 \approx 4ac$ olduğunda sadeleşir. Bu durumda kökler çift katlı bir köke yakındır ve her yöntem basamak kaybeder (@sec:flp-conditioning). @fig:flp-quadratic içindeki resim, $x^2 + bx + 1$ için iki formülü gösterir.
 
 ::: figure fig:flp-quadratic {fig=c1-flp-quadratic width=0.9}
 Çift duyarlıkta $x^2 + bx + 1$ polinomunun küçük kökünün bağıl hatası. $b$, $10$ ile $10^{9}$ arasındadır ve iki eksen de 10'un kuvvetleriyle çizilmiştir. Okul formülünün (noktalar) hatası $b^2 u$ gibi büyür (kesikli doğru) ve $b = 10^{8}$ civarında 1'e ulaşır. Kararlı formül @eq:flp-q (vurgu) $2u$'nun altında kalır. $10^{-17}$'nin altındaki hatalar $10^{-17}$ düzeyinde çizilmiştir.

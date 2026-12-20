@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$g$, $n$ modülünde bir ilkel kök olduğunda her birimsel eleman $g$'nin bir kuvvetidir. Üs bu durumda logaritmanın görevini görür ve çarpımları toplamlara çevirir.
+$g$, $n$ modülünde bir ilkel kök olduğunda her tersinir eleman $g$'nin bir kuvvetidir. Üs bu durumda logaritmanın görevini görür ve çarpımları toplamlara çevirir.
 
 ::: definition def:ord-index (İndeks)
-$g$, $n$ modülünde bir ilkel kök ve $a$ bir birimsel eleman olsun. $0 \leq k < \varphi(n)$ ve $g^k \equiv a \pmod n$ koşullarını sağlayan tek $k$ sayısına $a$'nın $g$ tabanına göre **indeks**i (index) denir. Bunu $\operatorname{ind}_g(a)$ ile yazarız. Buna $a$'nın ayrık logaritması da denir.
+$g$, $n$ modülünde bir ilkel kök ve $a$ bir tersinir eleman olsun. $0 \leq k < \varphi(n)$ ve $g^k \equiv a \pmod n$ koşullarını sağlayan tek $k$ sayısına $a$'nın $g$ tabanına göre **indeks**i (index) denir. Bunu $\operatorname{ind}_g(a)$ ile yazarız. Buna $a$'nın ayrık logaritması da denir.
 :::
 
 ::: proposition prop:ord-index-rules (İndeks kuralları)
-$g$, $n$ modülünde bir ilkel kök, $a$ ve $b$ birimsel elemanlar olsun. O zaman ancak ve ancak $i \equiv j \pmod{\varphi(n)}$ ise $g^i \equiv g^j$ olur; ayrıca şunlar sağlanır:
+$g$, $n$ modülünde bir ilkel kök, $a$ ve $b$ tersinir elemanlar olsun. O zaman ancak ve ancak $i \equiv j \pmod{\varphi(n)}$ ise $g^i \equiv g^j$ olur; ayrıca şunlar sağlanır:
 $$
 \operatorname{ind}_g(ab) \equiv \operatorname{ind}_g(a) + \operatorname{ind}_g(b), \qquad \operatorname{ind}_g(a^m) \equiv m \operatorname{ind}_g(a) \pmod{\varphi(n)}.
 $$
@@ -42,11 +42,11 @@ Bunlar, üslerin $\varphi(n)$ modülünde alındığı logaritma kurallarıdır.
 Örnek genel bir örüntü gösterir. $x^k \equiv a$ denkliği, $\varphi(n)$ modülünde $ky \equiv \operatorname{ind}_g(a)$ doğrusal denkliğine dönüşür ve @thm:zn-linear-congruence bunu karara bağlar.
 
 ::: definition def:ord-power-residue (Kuvvet kalanı)
-$n \geq 2$ ve $k \geq 1$ olsun. $x^k \equiv a \pmod n$ denkliğinin bir çözümü varsa $a$ birimsel elemanına $n$ modülünde bir **k. kuvvet kalanı** (k-th power residue), yoksa bir $k$. kuvvet kalanı olmayan denir.
+$n \geq 2$ ve $k \geq 1$ olsun. $x^k \equiv a \pmod n$ denkliğinin bir çözümü varsa $a$ tersinir elemanına $n$ modülünde bir **k. kuvvet kalanı** (k-th power residue), yoksa bir $k$. kuvvet kalanı olmayan denir.
 :::
 
 ::: theorem thm:ord-power-residue (Kuvvet kalanları ve test)
-$n$'nin bir ilkel kökü olsun; $a$, $n$ modülünde bir birimsel eleman, $k \geq 1$ ve $d = \gcd(k, \varphi(n))$ olsun. O zaman ancak ve ancak
+$n$'nin bir ilkel kökü olsun; $a$, $n$ modülünde bir tersinir eleman, $k \geq 1$ ve $d = \gcd(k, \varphi(n))$ olsun. O zaman ancak ve ancak
 $$
 a^{\varphi(n)/d} \equiv 1 \pmod n,
 $$
@@ -54,10 +54,10 @@ ise $a$ bir $k$. kuvvet kalanıdır; bu durumda $x^k \equiv a$ denkliğinin $n$ 
 :::
 
 ::: proof
-$g$ bir ilkel kök ve $b = \operatorname{ind}_g(a)$ olsun. Her $x$ çözümü birimsel eleman olduğundan $x = g^y$ yazılır ve @prop:ord-index-rules gereğince $x^k \equiv a$ denkliği $ky \equiv b \pmod{\varphi(n)}$ demektir. @thm:zn-linear-congruence gereğince bu denkliğin ancak ve ancak $d \mid b$ ise çözümü vardır ve o zaman $\varphi(n)$ modülünde $d$ tane $y$ çözümü, dolayısıyla $d$ tane $x$ çözümü vardır. Şimdi $a^{\varphi(n)/d} = g^{b\varphi(n)/d}$ olur ve bu, ancak ve ancak $\varphi(n)$, $b\varphi(n)/d$ sayısını bölüyorsa, yani $d \mid b$ ise $\equiv 1$ olur. $d \mid b$ olan $b$ indeksleri $0, d, 2d, \dots$ sayılarıdır ve bunlardan $\varphi(n)/d$ tane vardır.
+$g$ bir ilkel kök ve $b = \operatorname{ind}_g(a)$ olsun. Her $x$ çözümü tersinir eleman olduğundan $x = g^y$ yazılır ve @prop:ord-index-rules gereğince $x^k \equiv a$ denkliği $ky \equiv b \pmod{\varphi(n)}$ demektir. @thm:zn-linear-congruence gereğince bu denkliğin ancak ve ancak $d \mid b$ ise çözümü vardır ve o zaman $\varphi(n)$ modülünde $d$ tane $y$ çözümü, dolayısıyla $d$ tane $x$ çözümü vardır. Şimdi $a^{\varphi(n)/d} = g^{b\varphi(n)/d}$ olur ve bu, ancak ve ancak $\varphi(n)$, $b\varphi(n)/d$ sayısını bölüyorsa, yani $d \mid b$ ise $\equiv 1$ olur. $d \mid b$ olan $b$ indeksleri $0, d, 2d, \dots$ sayılarıdır ve bunlardan $\varphi(n)/d$ tane vardır.
 :::
 
-$k = 2$ ve bir tek asal $p$ için $d = 2$ olur ve teorem, $a$'nın $p$ modülünde ancak ve ancak $a^{(p-1)/2} \equiv 1$ ise bir kare olduğunu söyler. Bu, Bölüm 3'ün başlangıç noktası olan Euler ölçütüdür. Birimsel elemanların tam yarısı karedir.
+$k = 2$ ve bir tek asal $p$ için $d = 2$ olur ve teorem, $a$'nın $p$ modülünde ancak ve ancak $a^{(p-1)/2} \equiv 1$ ise bir kare olduğunu söyler. Bu, Bölüm 3'ün başlangıç noktası olan Euler ölçütüdür. Tersinir elemanların tam yarısı karedir.
 
 ## İndeksleri hesaplamak: bebek adımlar ve dev adımlar
 
@@ -68,7 +68,7 @@ $$
 $m$ tane $g^j$ bebek adımını bir tabloda saklayın. Sonra dev adımları $h, hg^{-m}, hg^{-2m}, \dots$ hesaplayın ve biri tabloda bulunduğunda durun.
 
 ::: algorithm alg:ord-bsgs (Bebek adım-dev adım)
-1. girdi: $n$ modülünde mertebesi $N$ olan bir $g$ birimsel elemanı ve bir $h$ birimsel elemanı
+1. girdi: $n$ modülünde mertebesi $N$ olan bir $g$ tersinir elemanı ve bir $h$ tersinir elemanı
 2. $m$, $m^2 \geq N$ olan bir tam sayı olsun
 3. $j = 0, \dots, m - 1$ için $g^j \bmod n$ değerini $j$ ile birlikte bir tabloda saklayın
 4. $y = h$ ve $s = g^{-m} \bmod n$ olsun

@@ -16,7 +16,7 @@ Genişlik öncelikli arama, Moore'un labirentler üzerine 1957'de bir konuşma o
 
 ## Buradan nereye
 
-Bölüm 11, döngüsü olmayan bağlantılı çizgeleri, yani ağaçları inceler. Bu bölümdeki arama ağaçları bunlara örnektir. Bölüm 12, eşlemeleri bulmak için iki tür ayrıt arasında değişen yolları kullanır. Bölüm 13 çizgeleri boyar ve bir çizge ancak ve ancak iki parçalıysa iki renkle boyanabilir. A1'de komşuluk matrisinin kuvvetleri yürüyüşleri sayar, P1'de ise bir gezgin çizge üzerinde rastgele hareket eder. Ağırlıklı çizgelerde en kısa yollar, Dijkstra algoritmasında olduğu gibi, algoritmalar üzerine sonraki bir cilde aittir. NP-tamlık kuramı da öyledir.
+Bölüm 11, döngüsü olmayan bağlantılı çizgeleri, yani ağaçları inceler. Bu bölümdeki arama ağaçları bunlara örnektir. Bölüm 12, eşlemeleri bulmak için iki tür ayrıt arasında değişen yolları kullanır. Bölüm 13 çizgeleri boyar ve bir çizge ancak ve ancak iki parçalıysa iki renkle boyanabilir. A1'de komşuluk matrisinin kuvvetleri yürüyüşleri sayar, P1'de ise bir gezgin çizge üzerinde rastgele hareket eder. Ağırlıklı çizgelerde en kısa yollar, Dijkstra algoritmasında olduğu gibi, algoritmalar üzerine sonraki bir cilde aittir. NP-tamlık teorisi de öyledir.
 
 ## Başka kitaplar
 

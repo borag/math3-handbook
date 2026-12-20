@@ -14,7 +14,7 @@ Bu kitabın on dört bölümü, kısa başlıklarla, beş kesimde. Her kesim Kes
 
 ## Neden okumalı
 
-Modüller cebirin ortak dilidir. Bir grubun temsili, grup cebiri üzerinde bir modüldür. Bir halkanın ideali, halka üzerinde bir modüldür. Tam sayı katsayılı bir doğrusal denklem sistemi ise serbest $\mathbb{Z}$-modüller arasında bir dönüşümdür. Tam diziler ve yılan lemması, homolojik cebirin ve cebirsel topolojinin ilk adımlarıdır. Tensör çarpımı gerçek bir vektör uzayını karmaşık yapar, iki cismi çarpar ve A2'deki dış cebiri herhangi bir halka üzerinde kurar. Artin-Wedderburn teoremi sonlu grupların karakter teorisinin temelidir; kuaterniyon cebirleri ve Brauer grubu ise sayılar teorisine götürür. Bu fikirlerin her biri aynı zamanda küçük bir durumda elle yapabileceğiniz bir hesaptır ve kitap bunun nasıl yapıldığını gösterir.
+Modüller cebirin ortak dilidir. Bir grubun temsili, grup cebiri üzerinde bir modüldür. Bir halkanın ideali, halka üzerinde bir modüldür. Tam sayı katsayılı bir doğrusal denklem sistemi ise serbest $\mathbb{Z}$-modüller arasında bir dönüşümdür. Tam diziler ve yılan lemması, homolojik cebirin ve cebirsel topolojinin ilk adımlarıdır. Tensör çarpımı gerçek bir vektör uzayını karmaşık yapar, iki cismi çarpar ve A2'deki dış cebiri herhangi bir halka üzerinde kurar. Artin-Wedderburn teoremi sonlu grupların karakter teorisinin temelidir; kuaterniyon cebirleri ve Brauer grubu ise sayı teorisine götürür. Bu fikirlerin her biri aynı zamanda küçük bir durumda elle yapabileceğiniz bir hesaptır ve kitap bunun nasıl yapıldığını gösterir.
 
 Kitabı bitirdiğinizde şunları yapabilirsiniz:
 

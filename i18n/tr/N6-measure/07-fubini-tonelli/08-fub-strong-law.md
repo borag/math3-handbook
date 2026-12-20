@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-P1, büyük sayılar kuvvetli yasasını (@thm:strong-law) ifade etti ve onu yalnızca sınırlı dördüncü moment altında ispatladı. Artık tam ispat için gereken araçlar elimizde. @fig:fub-strong-law içindeki resim, yasanın @thm:fub-binary-digits teoremindeki rakamlar için ne söylediğini gösteriyor: hemen her $x$ için, ilk $n$ rakam içindeki birlerin payı $\frac12$'ye yakınsar.
+P1, büyük sayılar kuvvetli yasasını (@thm:strong-law) ifade etti ve onu yalnızca sınırlı dördüncü moment altında ispatladı. Artık tam ispat için gereken araçlar elimizde. @fig:fub-strong-law içindeki resim, yasanın @thm:fub-binary-digits teoremindeki basamaklar için ne söylediğini gösteriyor: hemen her $x$ için, ilk $n$ basamak içindeki birlerin payı $\frac12$'ye yakınsar.
 
 ::: figure fig:fub-strong-law {fig=n6-fub-strong-law width=0.95}
-Üç rastgele $x$ sayısının ikili rakamlarının $(d_1 + \cdots + d_n)/n$ birikimli ortalamaları; $n$, logaritmik ölçekte $1$ ile $4000$ arasındadır. Ortalamalar $\frac12$ değerine yerleşir. Kesikli eğriler $\frac12 \pm \frac{1}{\sqrt n}$ eğrileridir, yani ortalamanın iki standart sapması kadar uzağıdır.
+Üç rastgele $x$ sayısının ikili basamaklarının $(d_1 + \cdots + d_n)/n$ birikimli ortalamaları; $n$, logaritmik ölçekte $1$ ile $4000$ arasındadır. Ortalamalar $\frac12$ değerine yerleşir. Kesikli eğriler $\frac12 \pm \frac{1}{\sqrt n}$ eğrileridir, yani ortalamanın iki standart sapması kadar uzağıdır.
 :::
 
 ## Etemadi'nin ispatı {#sec:fub-strong-law-proof link=P1}
@@ -48,7 +48,7 @@ $n \to \infty$ iken $\frac{k_{n+1}}{k_n} \to \alpha$ olur, bu yüzden hemen heme
 
 ### Normal sayılar
 
-$x \in [0, 1)$ sayısının rakamları için teorem, hemen her $x$ için $\frac1n (d_1(x) + \cdots + d_n(x)) \to \frac12$ olduğunu söyler. Borel bunu 1909'da ispatladı [@borel1909]. Go testleri bunu $2^{20}$ rastgele rakamdan oluşan bir akış için kontrol eder; bu akışın ortalaması $\frac12$'den en çok $0.005$ uzaktadır. Aynı argüman rakam blokları için ve her taban için uygulandığında, hemen her sayının normal olduğunu gösterir: $b$ tabanında $j$ rakamlık her blok $b^{-j}$ sıklığıyla görünür (@exr:fub-normal).
+$x \in [0, 1)$ sayısının basamakları için teorem, hemen her $x$ için $\frac1n (d_1(x) + \cdots + d_n(x)) \to \frac12$ olduğunu söyler. Borel bunu 1909'da ispatladı [@borel1909]. Go testleri bunu $2^{20}$ rastgele basamaktan oluşan bir akış için kontrol eder; bu akışın ortalaması $\frac12$'den en çok $0.005$ uzaktadır. Aynı argüman basamak blokları için ve her taban için uygulandığında, hemen her sayının normal olduğunu gösterir: $b$ tabanında $j$ basamaklık her blok $b^{-j}$ sıklığıyla görünür (@exr:fub-normal).
 
 ::: check chk:fub-strong-law
 1. Adım 1'de $\mathbb{P}(X_i > i)$ ifadesini neden $\mathbb{P}(X_1 > i)$ ile değiştirebiliriz?

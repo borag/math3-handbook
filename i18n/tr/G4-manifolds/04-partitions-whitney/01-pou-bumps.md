@@ -32,7 +32,7 @@ $$ \frac{g^{(k)}(t)}{t} = s \, p_k(s) \, e^{-s} \longrightarrow 0 \qquad (t \to 
 
 İlk polinomlar $p_1(s) = s^2$ ve $p_2(s) = s^4 - 2s^3$'tür. Böylece $t > 0$ için $g'(t) = e^{-1/t}/t^2$ ve $g''(t) = (1 - 2t) e^{-1/t}/t^4$ olur. @fig:pou-bump (a) $g$, $g'$ ve $g''$ fonksiyonlarını çizer. Üçü de $0$'da eksenden o kadar yavaş ayrılır ki hiçbir türev köşeyi göremez.
 
-$g$ fonksiyonunun $0$'daki Taylor serisi $0$'dır ve $g$, $t > 0$ için $0$ değildir. Dolayısıyla $g$ pürüzsüzdür ama $0$'da analitik değildir. Bu bir kusur değildir. Bir aralık üzerinde analitik olan ve daha küçük bir açık aralıkta sıfır olan bir fonksiyon, bütün aralıkta sıfırdır. Yani analitik bir fonksiyon, bir noktanın yakınında $1$ ve başka bir noktanın yakınında $0$ olamaz. Bu yüzden tümsek fonksiyonları, analitik olmayan pürüzsüz fonksiyonlar olmak zorundadır. Pürüzsüz manifoldlar kuramının analitik fonksiyonları değil pürüzsüz fonksiyonları kullanmasının ana nedeni budur.
+$g$ fonksiyonunun $0$'daki Taylor serisi $0$'dır ve $g$, $t > 0$ için $0$ değildir. Dolayısıyla $g$ pürüzsüzdür ama $0$'da analitik değildir. Bu bir kusur değildir. Bir aralık üzerinde analitik olan ve daha küçük bir açık aralıkta sıfır olan bir fonksiyon, bütün aralıkta sıfırdır. Yani analitik bir fonksiyon, bir noktanın yakınında $1$ ve başka bir noktanın yakınında $0$ olamaz. Bu yüzden tümsek fonksiyonları, analitik olmayan pürüzsüz fonksiyonlar olmak zorundadır. Pürüzsüz manifoldlar teorisinin analitik fonksiyonları değil pürüzsüz fonksiyonları kullanmasının ana nedeni budur.
 
 ## Pürüzsüz bir basamak
 

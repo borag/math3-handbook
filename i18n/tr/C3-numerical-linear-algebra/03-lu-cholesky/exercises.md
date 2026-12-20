@@ -18,7 +18,7 @@ $A = \begin{pmatrix} 4 & 3 \\ 6 & 3 \end{pmatrix}$ olsun.
 $n = k b$ olsun ve @sec:luc-lu içindeki sağa bakan bloklu LU'nun flop sayısını baş mertebeye kadar sayın. Etkin bloğunun mertebesi $m$ olan adımı ele alın. Panelin $m$ satırı ve $b$ sütunu vardır, $U_{12}$ için yapılan çözümün $m - b$ sağ tarafı vardır ve güncelleme, iç boyutu $b$ olan bir çarpımdır.
 
 1. Panellerin toplamda yaklaşık $\frac{1}{2} n^{2} b$ flop tuttuğunu ve çözümlerin de yaklaşık aynı kadar tuttuğunu gösterin.
-2. Güncellemelerin, $n b^{2}$ mertebesindeki terimlere kadar, $\frac{2}{3} n^{3} - n^{2} b$ flop tuttuğunu gösterin.
+2. Güncellemelerin, $n b^{2}$ mertebesindeki terimler farkıyla, $\frac{2}{3} n^{3} - n^{2} b$ flop tuttuğunu gösterin.
 3. Yalnızca paneller 2. düzeyde çalışır. 3. düzeyin dışındaki flop oranının yaklaşık $3b/(4n)$ olduğunu gösterin ve bunu $n = 1000$ ve $b = 64$ için hesaplayın.
 :::
 

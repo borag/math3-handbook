@@ -16,7 +16,7 @@ $$ B_k'(x) = k \, B_{k - 1}(x) , \qquad \int_0^1 B_k(x) \, dx = 0 . $$
 $B_k = B_k(0)$ sayılarına **Bernoulli sayıları** (Bernoulli numbers) denir.
 :::
 
-Birinci koşul $B_k$'yi bir sabite kadar belirler, ikinci koşul da sabiti belirler. $B_0 = 1$'den başlayarak:
+Birinci koşul $B_k$'yi bir sabit farkıyla belirler, ikinci koşul da sabiti belirler. $B_0 = 1$'den başlayarak:
 $$ B_1(x) = x - \tfrac{1}{2} , \quad B_2(x) = x^{2} - x + \tfrac{1}{6} , \quad B_3(x) = x^{3} - \tfrac{3}{2} x^{2} + \tfrac{1}{2} x , \quad B_4(x) = x^{4} - 2x^{3} + x^{2} - \tfrac{1}{30} . $$
 @fig:qdr-bernoulli bunları çizer. Aşağıda üç özellik kullanılır.
 

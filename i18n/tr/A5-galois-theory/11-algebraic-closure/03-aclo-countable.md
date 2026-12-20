@@ -154,7 +154,7 @@ Hatanın büyüklüğü kolayca okunur. $q_n^d\,|L - p_n/q_n|$ sayısı yaklaş�
 
 ::: algorithm alg:aclo-liouville (Liouville sayısının kısmi toplamları ve hataları)
 1. $q \gets 10^{n!}$ ve $p \gets \sum_{k=1}^{n} 10^{n! - k!}$ olsun, böylece $p/q = \sum_{k=1}^{n} 10^{-k!}$ olur
-2. $p$, $q$ ve $d \cdot n! - (n+1)!$ üssünü döndürün. Bu üs, $q^d|L - p/q|$ sayısının 10 tabanında logaritmasıdır ve 2'den küçük bir çarpana kadar doğrudur
+2. $p$, $q$ ve $d \cdot n! - (n+1)!$ üssünü döndürün. Bu üs, $q^d|L - p/q|$ sayısının 10 tabanında logaritmasıdır ve 2'den küçük bir çarpan farkıyla doğrudur
 :::
 
 ```go file=examples/A5/transcend/transcend.go region=liouville

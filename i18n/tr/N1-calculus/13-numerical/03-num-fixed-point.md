@@ -89,7 +89,7 @@ Tabloda hata oranları $g'(p) \approx -0.635$ değerine yakınsar. $\lvert g'(p)
 6. $N$ sınırına ulaşıldığını bildirin
 :::
 
-@thm:contraction-fixed-point teoreminin 4. maddesine göre, döndürülen $x$ değeri yuvarlama hatası dışında sabit noktaya $B \le \tau$ kadar yakındır. Go sürümünde $g$ ve $L$ üzerindeki varsayımları çağıran taraf güvence eder.
+@thm:contraction-fixed-point teoreminin 4. maddesine göre, döndürülen $x$ değeri yuvarlama hatası farkıyla sabit noktaya $B \le \tau$ kadar yakındır. Go sürümünde $g$ ve $L$ üzerindeki varsayımları çağıran taraf güvence eder.
 
 ```go file=examples/N1/fixedpoint/fixedpoint.go region=iterate
 x = x0

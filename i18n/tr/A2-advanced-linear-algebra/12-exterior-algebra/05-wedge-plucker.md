@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $\mathbb{R}^3$ içinde 0'dan geçen bir düzlemin birçok tabanı vardır ve her $u, v$ tabanı bir $u \wedge v$ kama çarpımı verir. Bu kama çarpımları birbirinden yalnızca bir çarpanla ayrılır. Dolayısıyla düzlem $\Lambda^2 \mathbb{R}^3$ içinde bir doğru verir ve düzlemin yerine bu doğruyla hesap yapabilirsiniz. Bu kısım aynısını her boyuttan alt uzaylar için yapar.
 
-::: proposition prop:wedge-subspace (Bir alt uzay, bir çarpan dışında bir kama çarpımı verir)
+::: proposition prop:wedge-subspace (Bir alt uzay, bir çarpan farkıyla bir kama çarpımı verir)
 $U$, $V$'nin $u_1, \dots, u_k$ tabanlı bir alt uzayı olsun.
 
 1. $u_1', \dots, u_k'$, $U$'nun başka bir tabanı ve $u_j' = \sum_i c_{ij} u_i$ ise $u_1' \wedge \dots \wedge u_k' = \det C \; u_1 \wedge \dots \wedge u_k$ olur ve $\det C \ne 0$'dır.
@@ -32,9 +32,9 @@ Bir $\omega \in \Lambda^k V$ $k$-vektörü, bazı $v_1, \dots, v_k \in V$ vektö
 ::: lean def:wedge-decomposable
 :::
 
-@eq:wedge-coords gereğince Plücker koordinatları tabanın kama çarpımının katsayılarıdır ve @prop:wedge-subspace gereğince başka bir taban hepsini sıfırdan farklı aynı bir sayıyla çarpar. Dolayısıyla $U$'nun Plücker koordinatları ortak bir çarpan dışında bellidir ve hepsi birden 0 değildir. $k = 1$ için bunlar, $U$ doğrusunu geren bir vektörün koordinatlarıdır.
+@eq:wedge-coords gereğince Plücker koordinatları tabanın kama çarpımının katsayılarıdır ve @prop:wedge-subspace gereğince başka bir taban hepsini sıfırdan farklı aynı bir sayıyla çarpar. Dolayısıyla $U$'nun Plücker koordinatları ortak bir çarpan farkıyla bellidir ve hepsi birden 0 değildir. $k = 1$ için bunlar, $U$ doğrusunu geren bir vektörün koordinatlarıdır.
 
-Bir $W$ uzayında 0'dan geçen doğruların kümesi $\mathbb{P}(W)$ projektif uzayıdır. $W$'nin sıfırdan farklı bir vektörü gerdiği doğruyu verir ve iki vektör ancak ve ancak orantılı ise aynı doğruyu verir. $V$'nin $k$ boyutlu alt uzaylarının kümesini, yani Grassmann manifoldunu $\mathrm{Gr}(k, V)$ ile gösterelim. @prop:wedge-subspace önermesi şu dönüşümün iyi tanımlı ve bire bir olduğunu söyler:
+Bir $W$ uzayında 0'dan geçen doğruların kümesi $\mathbb{P}(W)$ projektif uzayıdır. $W$'nin sıfırdan farklı bir vektörü gerdiği doğruyu verir ve iki vektör ancak ve ancak orantılı ise aynı doğruyu verir. $V$'nin $k$ boyutlu alt uzaylarının kümesini, yani Grassmann manifoldunu $\mathrm{Gr}(k, V)$ ile gösterelim. @prop:wedge-subspace önermesi şu dönüşümün iyi tanımlı ve birebir olduğunu söyler:
 $$ \mathrm{Gr}(k, V) \to \mathbb{P}(\Lambda^k V), \qquad U \mapsto \text{şu elemandan geçen doğru: } u_1 \wedge \dots \wedge u_k , $$
 bu dönüşümün görüntüsü, sıfırdan farklı ayrışabilir $k$-vektörlerin doğrularının kümesidir. $k = 2$ için ayrışabilirliğin kuadratik denklemlerle bir testi vardır.
 

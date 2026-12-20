@@ -13,16 +13,16 @@ $$ \cdots \to M_{i-1} \xrightarrow{\ f_{i-1}\ } M_i \xrightarrow{\ f_i\ } M_{i+1
 dizisi, $\operatorname{im} f_{i-1} = \ker f_i$ olduğunda $M_i$ teriminde tamdır; her iç teriminde tam olduğunda da dizi [[exact-sequence|tamdır]]. Bu, A2'nin (@def:quo-exact-sequence) ve A4, Bölüm 8'in tanımıdır. Yalnızca çekirdekleri ve görüntüleri kullanır, bu yüzden her halka üzerinde kelimesi kelimesine geçerlidir. $M_i$ teriminde tamlığın iki yarısı vardır: $f_i f_{i-1} = 0$ görüntünün çekirdeğin içinde kaldığını söyler, öbür yarı ise $f_i$ ile sıfırlanan her elemanın $M_{i-1}$ teriminden geldiğini söyler.
 
 ::: example ex:exsq-two (İkiyle çarpma)
-$0 \to \mathbb{Z} \xrightarrow{\ 2\ } \mathbb{Z} \xrightarrow{\ \pi\ } \mathbb{Z}/2 \to 0$ dizisi tamdır. Burada $\pi$, $2$ modülüne indirgemedir. İlk $\mathbb{Z}$ teriminde: $2$ ile çarpma bire birdir. İkinci $\mathbb{Z}$ teriminde: ilk dönüşümün görüntüsü çift sayılardan oluşan $2\mathbb{Z}$'dir ve $0$'a indirgenen sayılar bunlardır. $\mathbb{Z}/2$ teriminde: $\pi$ örtendir. @fig:exsq-sequence elemanları izliyor.
+$0 \to \mathbb{Z} \xrightarrow{\ 2\ } \mathbb{Z} \xrightarrow{\ \pi\ } \mathbb{Z}/2 \to 0$ dizisi tamdır. Burada $\pi$, $2$ modülüne indirgemedir. İlk $\mathbb{Z}$ teriminde: $2$ ile çarpma birebirdir. İkinci $\mathbb{Z}$ teriminde: ilk dönüşümün görüntüsü çift sayılardan oluşan $2\mathbb{Z}$'dir ve $0$'a indirgenen sayılar bunlardır. $\mathbb{Z}/2$ teriminde: $\pi$ örtendir. @fig:exsq-sequence elemanları izliyor.
 :::
 
 ::: figure fig:exsq-sequence {fig=a6-exsq-sequence width=0.85}
 $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ dizisi, $-2$ ile $2$ arasındaki ve $-4$ ile $4$ arasındaki tam sayılar üzerinde. Her $n$, $2n$'ye iner ve her $m$, $2$ modülünde $m$'ye gider. Renkli çift sayılar ilk dönüşümün görüntüsü ve ikincinin çekirdeğidir.
 :::
 
-## Çekirdekler ve eş çekirdekler
+## Çekirdekler ve koçekirdekler
 
-$f: M \to N$ dönüşümünün çekirdeği, $f$'nin bire birlikten ne kadar uzak olduğunu ölçer. Eş çekirdek ise örtenlikten ne kadar uzak olduğunu ölçer: $\operatorname{coker} f = N / \operatorname{im} f$. İkisi de sol $R$-modüldür ve
+$f: M \to N$ dönüşümünün çekirdeği, $f$'nin birebirlikten ne kadar uzak olduğunu ölçer. Koçekirdek ise örtenlikten ne kadar uzak olduğunu ölçer: $\operatorname{coker} f = N / \operatorname{im} f$. İkisi de sol $R$-modüldür ve
 $$ 0 \to \ker f \to M \xrightarrow{\ f\ } N \to \operatorname{coker} f \to 0 $$ {#eq:exsq-four-term}
 dizisi tamdır. Solda içerme, sağda bölüm dönüşümü vardır. Böylece $f$, ancak ve ancak çekirdeği ve eş çekirdeği sıfırsa bir izomorfizmadır.
 

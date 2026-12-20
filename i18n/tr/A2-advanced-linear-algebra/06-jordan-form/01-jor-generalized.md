@@ -60,7 +60,7 @@ $\lambda$, $F$ içinde olsun ve $G = G_\lambda(T)$ olsun.
 ::: proof
 1. $G = \ker (T - \lambda)^n$, $T$'nin bir polinomunun çekirdeğidir, bu yüzden değişmezdir (@cor:minp-kernel-invariant).
 2. $(T - \lambda)^n$, $G$ üzerinde $0$'dır.
-3. $v$, $G$ içinde ve $(T - \mu) v = 0$ olsun. O zaman $(T - \lambda) v = (\mu - \lambda) v$ olur, yani $0 = (T - \lambda)^n v = (\mu - \lambda)^n v$. $\mu \neq \lambda$ olduğundan $v = 0$ çıkar. Böylece $T - \mu$, sonlu boyutlu değişmez alt uzay $G$ üzerinde bire bir olur ve bu yüzden $G$ üzerinde tersinirdir.
+3. $v$, $G$ içinde ve $(T - \mu) v = 0$ olsun. O zaman $(T - \lambda) v = (\mu - \lambda) v$ olur, yani $0 = (T - \lambda)^n v = (\mu - \lambda)^n v$. $\mu \neq \lambda$ olduğundan $v = 0$ çıkar. Böylece $T - \mu$, sonlu boyutlu değişmez alt uzay $G$ üzerinde birebir olur ve bu yüzden $G$ üzerinde tersinirdir.
 4. $\lambda$ bir özdeğerse özvektörleri $G$ içindedir. Tersine, $v \neq 0$ vektörü $G$ içinde olsun ve $k \geq 1$, $(T - \lambda)^k v = 0$ olan en küçük sayı olsun. O zaman $w = (T - \lambda)^{k-1} v \neq 0$ ve $(T - \lambda) w = 0$ olur, yani $w$ bir özvektördür.
 :::
 

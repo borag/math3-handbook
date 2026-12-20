@@ -60,9 +60,9 @@ $$ \tfrac{2}{3} \cdot \tfrac{2}{5} \Big( \big( 3^{5/2} - 2^{5/2} \big) - \big( 2
 :::
 
 ::: solution exr:surf-regular
-1. $\mathbf{r}_u = (1, 1, v)$ ve $\mathbf{r}_v = (1, -1, u)$ vektörleri $\mathbf{N} = (u + v, \ v - u, \ -2)$ verir ve bu vektör hiçbir zaman $\mathbf{0}$ olmaz. İlk iki koordinat $u + v$ ve $u - v$, $u$ ile $v$'yi belirler, bu yüzden dönüşüm bire birdir. Bu bir regüler yüzey yamasıdır.
-2. $\mathbf{N} = (\cos u, \sin u, 0) \ne \mathbf{0}$ olur ama dönüşüm tanım kümesinin içinde bire bir değildir: $\mathbf{r}(\pi/2, 1/2) = \mathbf{r}(5\pi/2, 1/2)$. Silindiri iki kez örter.
-3. $\mathbf{r}_u = (2u, 0, 0)$ ve $\mathbf{r}_v = (0, 1, 0)$ vektörleri $\mathbf{N} = (0, 0, 2u)$ verir ve bu vektör tanım kümesinin içindeki $u = 0$ doğru parçası üzerinde $\mathbf{0}$ olur. $\mathbf{r}(u, v) = \mathbf{r}(-u, v)$ olduğundan dönüşüm bire bir de değildir.
+1. $\mathbf{r}_u = (1, 1, v)$ ve $\mathbf{r}_v = (1, -1, u)$ vektörleri $\mathbf{N} = (u + v, \ v - u, \ -2)$ verir ve bu vektör hiçbir zaman $\mathbf{0}$ olmaz. İlk iki koordinat $u + v$ ve $u - v$, $u$ ile $v$'yi belirler, bu yüzden dönüşüm birebirdir. Bu bir regüler yüzey yamasıdır.
+2. $\mathbf{N} = (\cos u, \sin u, 0) \ne \mathbf{0}$ olur ama dönüşüm tanım kümesinin içinde birebir değildir: $\mathbf{r}(\pi/2, 1/2) = \mathbf{r}(5\pi/2, 1/2)$. Silindiri iki kez örter.
+3. $\mathbf{r}_u = (2u, 0, 0)$ ve $\mathbf{r}_v = (0, 1, 0)$ vektörleri $\mathbf{N} = (0, 0, 2u)$ verir ve bu vektör tanım kümesinin içindeki $u = 0$ doğru parçası üzerinde $\mathbf{0}$ olur. $\mathbf{r}(u, v) = \mathbf{r}(-u, v)$ olduğundan dönüşüm birebir de değildir.
 :::
 
 ::: solution exr:surf-torus-area

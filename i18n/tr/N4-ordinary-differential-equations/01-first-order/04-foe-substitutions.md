@@ -32,7 +32,7 @@ $$ y = t \sqrt{2 \ln t + 2C} . $$
 Çözüm $t > e^{-C}$ için vardır. $t$ azalarak $e^{-C}$'ye yaklaşırken çözüm $0$'a yakınsar, eğimi ise sonsuza ıraksar.
 :::
 
-$F(v) = v$ denkleminin kökleri, @eq:foe-homogeneous-v denkleminin $v = c$ sabit çözümlerini, yani @eq:foe-homogeneous denkleminin $y = ct$ çözümlerini verir. Bunlar, alanın ışının kendi doğrultusunu gösterdiği ışınlardır.
+$F(v) = v$ denkleminin kökleri, @eq:foe-homogeneous-v denkleminin $v = c$ sabit çözümlerini, yani @eq:foe-homogeneous denkleminin $y = ct$ çözümlerini verir. Bunlar, alanın ışının kendi yönünü gösterdiği ışınlardır.
 
 ## Bernoulli denklemleri
 

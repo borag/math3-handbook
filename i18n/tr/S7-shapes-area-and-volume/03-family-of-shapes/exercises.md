@@ -67,7 +67,7 @@ Biri 6 cm, biri 8 cm uzunluğunda, birbirini dik açıyla kesen ve birbirini iki
 :::
 
 ::: exercise exr:shp-kite-angles {level=3}
-ABCD deltoitinde AB, AD'ye ve CB, CD'ye eşittir. B köşesindeki açının D köşesindeki açıya eşit olduğunu gösterin.
+ABCD deltoidinde AB, AD'ye ve CB, CD'ye eşittir. B köşesindeki açının D köşesindeki açıya eşit olduğunu gösterin.
 :::
 
 ## Konuşalım

@@ -16,7 +16,7 @@ Normal doğrusal modelde $C$, rankı $q$ olan ve $1 \le q \le p$ koşulunu sağl
 
 Üç durum çoğu kullanımı kapsar. $\beta_j = 0$ hipotezinde $q = 1$ ve $C = \mathbf{e}_j^{\mathsf T}$ olur. Sabit terim dışındaki bütün katsayıların sıfır olduğu hipotezde $q = p - 1$ olur. $k$ grup ortalamasının eşit olduğu $\mu_1 = \mu_2 = \dots = \mu_k$ hipotezinde $q = k - 1$ kısıt vardır: $\mu_1 - \mu_i = 0$. $\mathbf{d} \ne \mathbf{0}$ için $C\boldsymbol{\beta} = \mathbf{d}$ hipotezi bu biçime indirgenir: $C\boldsymbol{\beta}_0 = \mathbf{d}$ olacak şekilde bir $\boldsymbol{\beta}_0$ seçin ve $\mathbf{Y}$ yerine $\mathbf{Y} - X\boldsymbol{\beta}_0$ alın.
 
-$H_0$ altında $X\boldsymbol{\beta}$ ortalaması, $X$'in $L$ sütun uzayının $L_0 = \{X\mathbf{b} : C\mathbf{b} = \mathbf{0}\}$ alt uzayında bulunur. $C$'nin sıfır uzayının boyutu $p - q$'dur ve $X$ bire bir olduğu için $\dim L_0 = p - q$ olur. İndirgenmiş model yine bir doğrusal modeldir. Tasarım matrisinin $p - q$ sütunu $L_0$'ı gerer. $\operatorname{RSS}_0$, bu modelin artık kareler toplamı olsun; yani $C\mathbf{b} = \mathbf{0}$ olan $\mathbf{b}$ vektörleri üzerinde $\lVert\mathbf{y} - X\mathbf{b}\rVert^2$'nin en küçük değeridir.
+$H_0$ altında $X\boldsymbol{\beta}$ ortalaması, $X$'in $L$ sütun uzayının $L_0 = \{X\mathbf{b} : C\mathbf{b} = \mathbf{0}\}$ alt uzayında bulunur. $C$'nin sıfır uzayının boyutu $p - q$'dur ve $X$ birebir olduğu için $\dim L_0 = p - q$ olur. İndirgenmiş model yine bir doğrusal modeldir. Tasarım matrisinin $p - q$ sütunu $L_0$'ı gerer. $\operatorname{RSS}_0$, bu modelin artık kareler toplamı olsun; yani $C\mathbf{b} = \mathbf{0}$ olan $\mathbf{b}$ vektörleri üzerinde $\lVert\mathbf{y} - X\mathbf{b}\rVert^2$'nin en küçük değeridir.
 
 ## Teorem
 

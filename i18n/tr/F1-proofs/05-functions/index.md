@@ -12,7 +12,7 @@ $-2$, $-1$, $0$, $1$ ve $2$ sayılarını alın ve her birinin karesini hesaplay
 $A = \{-2, -1, 0, 1, 2\}$ kümesinden $B = \{0, 1, 2, 3, 4\}$ kümesine kare alma kuralı. $A$'nın her elemanından tek bir ok çıkar. $B$'nin işaretli elemanları, yani 0, 1 ve 4, kuralın aldığı değerlerdir.
 :::
 
-Bu türden bir kural bir fonksiyondur. Okulda fonksiyonlarla, $f(x) = 2x + 1$ gibi formüller ve düzlemdeki grafikler olarak tanışmıştınız. Bu bölümde fonksiyon, her girdi için bir çıktı veren herhangi bir kuraldır. Girdiler ve çıktılar sayılar, noktalar, kümeler, kelimeler ya da başka nesneler olabilir. Fonksiyonları Bölüm 4'teki kümelerle tanımlarız. Böylece bir fonksiyon hakkındaki her ifade, ispatlayabileceğiniz bir küme ifadesine dönüşür. Sonra bir fonksiyon hakkında üç soru sorarız. Farklı girdiler her zaman farklı çıktılar verir mi? Her olası çıktı ortaya çıkar mı? Kuralı tersine işletebilir miyiz? Cevaplar bire bir, örten ve bire bir örten fonksiyonlara ve ters fonksiyonlara götürür. Bu fikirler sonraki her bölümde geri döner: Bölüm 10 sonsuz kümeleri saymak için bire bir örten fonksiyonları kullanır, doğrusal cebir ise toplamayı koruyan fonksiyonları inceler. Son kısım, Lean'in fonksiyonları nasıl yazdığını ve onlarla ilgili bir ispatı nasıl kontrol ettiğini gösterir.
+Bu türden bir kural bir fonksiyondur. Okulda fonksiyonlarla, $f(x) = 2x + 1$ gibi formüller ve düzlemdeki grafikler olarak tanışmıştınız. Bu bölümde fonksiyon, her girdi için bir çıktı veren herhangi bir kuraldır. Girdiler ve çıktılar sayılar, noktalar, kümeler, kelimeler ya da başka nesneler olabilir. Fonksiyonları Bölüm 4'teki kümelerle tanımlarız. Böylece bir fonksiyon hakkındaki her ifade, ispatlayabileceğiniz bir küme ifadesine dönüşür. Sonra bir fonksiyon hakkında üç soru sorarız. Farklı girdiler her zaman farklı çıktılar verir mi? Her olası çıktı ortaya çıkar mı? Kuralı tersine işletebilir miyiz? Cevaplar birebir, örten ve birebir örten fonksiyonlara ve ters fonksiyonlara götürür. Bu fikirler sonraki her bölümde geri döner: Bölüm 10 sonsuz kümeleri saymak için birebir örten fonksiyonları kullanır, doğrusal cebir ise toplamayı koruyan fonksiyonları inceler. Son kısım, Lean'in fonksiyonları nasıl yazdığını ve onlarla ilgili bir ispatı nasıl kontrol ettiğini gösterir.
 
 ## Hedefler
 
@@ -21,9 +21,9 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - verilen bir tanım kümesi ve değer kümesiyle bir kuralın fonksiyon olup olmadığını söylemek ve onu bir ok diyagramı ya da grafik olarak çizmek;
 - bir fonksiyon altında bir kümenin görüntüsünü ve bir kümenin ters görüntüsünü hesaplamak;
 - iki fonksiyonun bileşkesini almak ve $g \circ f$ ile $f \circ g$ ifadelerinin neden çoğunlukla farklı olduğunu açıklamak;
-- bir fonksiyonun bire bir, örten ya da bire bir örten olduğunu ispatlamak ve bunu bir karşı örnekle çürütmek;
-- bir fonksiyonun ancak ve ancak bire bir örten ise tersinin olduğunu ispatlamak ve tersi bulmak;
-- sol tersleri sağ terslerden ayırmak ve bunları bire bir ve örten fonksiyonlarla ilişkilendirmek;
+- bir fonksiyonun birebir, örten ya da birebir örten olduğunu ispatlamak ve bunu bir karşı örnekle çürütmek;
+- bir fonksiyonun ancak ve ancak birebir örten ise tersinin olduğunu ispatlamak ve tersi bulmak;
+- sol tersleri sağ terslerden ayırmak ve bunları birebir ve örten fonksiyonlarla ilişkilendirmek;
 - bir diziyi ve bir indisli aileyi fonksiyon olarak okumak ve iki sonlu küme arasındaki fonksiyonları saymak;
 - fonksiyonlarla ilgili kısa bir Lean ispatını okumak.
 

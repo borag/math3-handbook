@@ -45,7 +45,7 @@ $y^2 = x^3 + 1$ eğrisinin $\mathbb{C}$ üzerindeki bükümlerini bulun. Bunlard
 :::
 
 ::: exercise exr:cubc-node-param {level=2}
-@prop:cubc-node-cusp önermesinin 1. maddesini ispatlayın. $2 \neq 0$ olan bir cisim üzerinde $y^2 = x^3 + x^2$ eğrisinin $(0, 0)$ noktasında teğetleri $y = \pm x$ olan bir düğümü vardır ve başka tekil noktası yoktur. $t \mapsto (t^2 - 1, t^3 - t)$ dönüşümü, afin noktalarının üzerine örtendir ve $\pm 1$ değerlerinin ikisinin de $(0, 0)$ noktasına gitmesi dışında bire birdir.
+@prop:cubc-node-cusp önermesinin 1. maddesini ispatlayın. $2 \neq 0$ olan bir cisim üzerinde $y^2 = x^3 + x^2$ eğrisinin $(0, 0)$ noktasında teğetleri $y = \pm x$ olan bir düğümü vardır ve başka tekil noktası yoktur. $t \mapsto (t^2 - 1, t^3 - t)$ dönüşümü, afin noktalarının üzerine örtendir ve $\pm 1$ değerlerinin ikisinin de $(0, 0)$ noktasına gitmesi dışında birebirdir.
 :::
 
 ::: exercise exr:cubc-pq-count {level=2}
@@ -57,7 +57,7 @@ $P = (0, 0)$ noktası $y^2 + y = x^3 - x$ eğrisi üzerinde olsun. @ex:cubc-e4-m
 :::
 
 ::: exercise exr:cubc-chord-sequence {level=2 compute=true}
-`examples/T4/cubic` içindeki `Multiples` ile $y^2 = x^3 + 17$ eğrisi üzerindeki $P = (-2, 3)$ için $P, 2P, \ldots, 10P$ noktalarını hesaplayın. $x(nP)$ değerinin paydasının rakam sayısı ne kadar hızlı artıyor? Her payda bir tam kare midir?
+`examples/T4/cubic` içindeki `Multiples` ile $y^2 = x^3 + 17$ eğrisi üzerindeki $P = (-2, 3)$ için $P, 2P, \ldots, 10P$ noktalarını hesaplayın. $x(nP)$ değerinin paydasının basamak sayısı ne kadar hızlı artıyor? Her payda bir tam kare midir?
 :::
 
 ::: exercise exr:cubc-singular-test-proof {level=3}
@@ -77,7 +77,7 @@ $2 \neq 0$ olan herhangi bir cisim üzerinde, @sec:cubc-intersection kısmındak
 
 1. Hiçbir doğru $Q$ içinde bulunmaz.
 2. $\varphi(s, t)$ değeri $Q$ üzerindedir ve $(s, t) \neq (0, 0)$ için 0 değildir.
-3. $[s : t] \mapsto [\varphi(s, t)]$ dönüşümü, $\mathbb{P}^1(K)$ kümesinden $Q$ eğrisinin $K$ üzerindeki noktalarına giden bire bir örten bir dönüşümdür.
+3. $[s : t] \mapsto [\varphi(s, t)]$ dönüşümü, $\mathbb{P}^1(K)$ kümesinden $Q$ eğrisinin $K$ üzerindeki noktalarına giden birebir örten bir dönüşümdür.
 :::
 
 ::: exercise exr:cubc-nine-flexes {level=3}

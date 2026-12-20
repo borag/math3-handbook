@@ -16,7 +16,7 @@ C. Berge mükemmel çizgeleri tanıttı ve iki sanısını 1961'de ortaya koydu 
 
 ## Buradan nereye
 
-Bölüm 6 ayrıtları boyar, Bölüm 7 her köşeye kendi renk listesini verir, Bölüm 8 ise boyamaları ekstremal sayılara bağlar. Bölüm 10, $\chi(G)$ değerini komşuluk matrisinin özdeğerleriyle sınırlar, Bölüm 12 de dört renk teoremine ve yüzeyler üzerindeki boyamalara döner. D4 Olasılıksal Yöntem, $\mathcal{G}(n, p)$ rastgele çizgesini Kısım 5.4'ün çok ötesine taşır. D10 Yapısal Çizge Kuramı, mükemmel çizgeleri ve güçlü mükemmel çizge teoremini ele alır. Kromatik polinom, D13'ün incelediği bir matroidin Tutte polinomunun özel bir durumudur.
+Bölüm 6 ayrıtları boyar, Bölüm 7 her köşeye kendi renk listesini verir, Bölüm 8 ise boyamaları ekstremal sayılara bağlar. Bölüm 10, $\chi(G)$ değerini komşuluk matrisinin özdeğerleriyle sınırlar, Bölüm 12 de dört renk teoremine ve yüzeyler üzerindeki boyamalara döner. D4 Olasılıksal Yöntem, $\mathcal{G}(n, p)$ rastgele çizgesini Kısım 5.4'ün çok ötesine taşır. D10 Yapısal Çizge Teorisi, mükemmel çizgeleri ve güçlü mükemmel çizge teoremini ele alır. Kromatik polinom, D13'ün incelediği bir matroidin Tutte polinomunun özel bir durumudur.
 
 ## Başka kitaplar
 

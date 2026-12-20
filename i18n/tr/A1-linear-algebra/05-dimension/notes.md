@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Hermann Grassmann, 1844 tarihli kitabında herhangi bir sayıda boyuta sahip uzaylar için ilk kuramı kurdu [@grassmann1844]. Bir birim listesinden toplamlar ve katlar yoluyla nicelikler oluşturdu, bir niceliğin ne zaman başkalarından kurulabileceğini sordu ve bir nicelik sisteminin gereksindiği birimleri saydı. @thm:dimension-of-sum içindeki formül çoğu zaman onun adıyla anılır. Okurları kitabı zor buldu ve fikirleri, Bölüm 4'ün notlarında anlatıldığı gibi, yavaş yayıldı.
+Hermann Grassmann, 1844 tarihli kitabında herhangi bir sayıda boyuta sahip uzaylar için ilk teoriyi kurdu [@grassmann1844]. Bir birim listesinden toplamlar ve katlar yoluyla nicelikler oluşturdu, bir niceliğin ne zaman başkalarından kurulabileceğini sordu ve bir nicelik sisteminin gereksindiği birimleri saydı. @thm:dimension-of-sum içindeki formül çoğu zaman onun adıyla anılır. Okurları kitabı zor buldu ve fikirleri, Bölüm 4'ün notlarında anlatıldığı gibi, yavaş yayıldı.
 
 Değişim lemması, onu 1913'te ispatlayan Ernst Steinitz'in adını taşır [@steinitz1913]. Konusu doğrusal cebir değildi. Riemann, gerçek sayılardan oluşan koşullu yakınsak bir serinin terimlerinin, herhangi bir toplamı verecek bir sıraya konabileceğini göstermişti. Steinitz aynı soruyu $\mathbb{R}^n$ içindeki vektör serileri için sordu ve geren bir listenin vektörlerini, bağımsız bir listenin vektörleriyle birer birer değiştiren bir lemmaya ihtiyaç duydu. @sec:exchange kısmındaki, homojen bir doğrusal denklem sistemine dayanan ispat, çoğu modern kitabın ispatıdır.
 

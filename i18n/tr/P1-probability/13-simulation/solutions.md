@@ -41,17 +41,17 @@ reviewed_by: ""
 ::: answer chk:sim-monte-carlo
 1. Standart hata $2 / \sqrt{10^4} = 0.02$'dir ve aralık $3.2 \pm 1.96 \cdot 0.02 = [3.161, 3.239]$'dur. $0.01$'lik bir yarı genişlik için $n = (1.96 \cdot 2 / 0.01)^2 = 392^2 = 153664$ örnek gerekir.
 2. Çift ortalaması $A = \frac12 (\sqrt U + \sqrt{1 - U})$'dur. $\sqrt u$ fonksiyonu artandır, bu yüzden @prop:sim-antithetic gereğince $\rho \le 0$ ve $\operatorname{Var}(A) \le \frac{\sigma^2}{2}$ olur. Bu, iki bağımsız örnekteki varyanstır. Sayılarla, $\sigma^2 = \frac12 - \frac49 = \frac1{18}$ ve $\operatorname{Cov}(\sqrt U, \sqrt{1 - U}) = \frac\pi8 - \frac49 \approx -0.0517$, yani $\rho \approx -0.93$. Antitetik çift, iki bağımsız örnekten yaklaşık 14 kat daha iyidir.
-3. Yine yüzde 98. $1 - u$ kontrolü $u$'nun afin bir fonksiyonudur, bu yüzden $e^U$ ile korelasyonu aynı büyüklükte ve ters işaretlidir. @eq:sim-control içindeki $v(b^*) = \sigma^2 (1 - \rho^2)$ yalnızca $\rho^2$'ye bağlıdır. En iyi $b^*$ işaret değiştirir.
+3. Yine $\%98$. $1 - u$ kontrolü $u$'nun afin bir fonksiyonudur, bu yüzden $e^U$ ile korelasyonu aynı büyüklükte ve ters işaretlidir. @eq:sim-control içindeki $v(b^*) = \sigma^2 (1 - \rho^2)$ yalnızca $\rho^2$'ye bağlıdır. En iyi $b^*$ işaret değiştirir.
 :::
 
 ::: answer chk:sim-metropolis
 1. $i$'den $j$'ye: $\min(1, 0.04 / 0.1) = 0.4$. $j$'den $i$'ye: $\min(1, 0.1 / 0.04) = 1$.
 2. Algoritma $\pi$'yi yalnızca $\pi(j) / \pi(i)$ oranında kullanır ve sabit bu oranda sadeleşir.
-3. Her zaman değil. Yüksek bir kabul oranı genellikle küçük adımlar demektir ve küçük adımlı bir zincir uzayda yavaş dolaşır. @ex:sim-two-humps örneğindeki $w = 0.5$ zinciri önerilerinin yüzde 91.5'ini kabul eder ve en kötü ortalamaya sahiptir.
+3. Her zaman değil. Yüksek bir kabul oranı genellikle küçük adımlar demektir ve küçük adımlı bir zincir uzayda yavaş dolaşır. @ex:sim-two-humps örneğindeki $w = 0.5$ zinciri önerilerinin $\%91.5$'ini kabul eder ve en kötü ortalamaya sahiptir.
 :::
 
 ::: answer chk:sim-testing
-1. $E_i = 100$ ve $X^2 = (100 + 100 + 0 + 25 + 25 + 0) / 100 = 2.5$. $k - 1 = 5$ serbestlik derecesinde yüzde 95 noktası $11.07$'dir, bu yüzden test adil zarı reddetmez.
+1. $E_i = 100$ ve $X^2 = (100 + 100 + 0 + 25 + 25 + 0) / 100 = 2.5$. $k - 1 = 5$ serbestlik derecesinde $\%95$ noktası $11.07$'dir, bu yüzden test adil zarı reddetmez.
 2. $D_{400} > 1.36 / \sqrt{400} = 0.068$.
 3. Noktalar $x_{(k)} \approx 3 + 2 z_k$ koşulunu sağlar, burada $z_k$ normal kantillerdir. Böylece örnek, ortalaması 3 ve standart sapması 2 olan $3 + 2Z$ değişkeninden, yani $\mathcal N(3, 4)$ dağılımından alınmış bir örneğe benzer.
 :::
@@ -80,7 +80,7 @@ Yarı genişlik $1.96 \sqrt{p(1 - p)/n}$'dir. $p = 0.3$ ve $0.005$ yarı genişl
 ::: solution exr:sim-chi-squared-hand
 Beklenen sayılar $(500, 300, 200)$'dür ve
 $$ X^2 = \frac{40^2}{500} + \frac{20^2}{300} + \frac{20^2}{200} = 3.2 + 1.33 + 2 = 6.53 . $$
-$k - 1 = 2$ serbestlik derecesinde yüzde 95 noktası $5.99$'dur. Yani test, dağılımı $0.05$ düzeyinde reddeder.
+$k - 1 = 2$ serbestlik derecesinde $\%95$ noktası $5.99$'dur. Yani test, dağılımı $0.05$ düzeyinde reddeder.
 :::
 
 ::: solution exr:sim-alias-hand
@@ -166,7 +166,7 @@ Yavaş zincir yaklaşık 540 bağımsız örneğe, daha iyi zincir yaklaşık 80
 :::
 
 ::: solution exr:sim-box-muller-full
-$T(u_1, u_2) = (z_1, z_2)$ dönüşümü, $(0, 1)^2$'den, olasılığı 0 olan $\{z_2 = 0, z_1 \ge 0\}$ yarı doğrusu çıkarılmış düzleme bire bir örtendir. $r^2 = z_1^2 + z_2^2$ olsun. Tersinde $u_1 = e^{-r^2/2}$ ve $u_2 = \theta / (2\pi)$'dir; $\partial \theta / \partial z_1 = -z_2 / r^2$ ve $\partial \theta / \partial z_2 = z_1 / r^2$. Böylece şu eşitlik vardır:
+$T(u_1, u_2) = (z_1, z_2)$ dönüşümü, $(0, 1)^2$'den, olasılığı 0 olan $\{z_2 = 0, z_1 \ge 0\}$ yarı doğrusu çıkarılmış düzleme birebir örtendir. $r^2 = z_1^2 + z_2^2$ olsun. Tersinde $u_1 = e^{-r^2/2}$ ve $u_2 = \theta / (2\pi)$'dir; $\partial \theta / \partial z_1 = -z_2 / r^2$ ve $\partial \theta / \partial z_2 = z_1 / r^2$. Böylece şu eşitlik vardır:
 $$ \det \frac{\partial(u_1, u_2)}{\partial(z_1, z_2)} = \frac{1}{2\pi} \det \begin{pmatrix} -z_1 e^{-r^2/2} & -z_2 e^{-r^2/2} \\ -z_2 / r^2 & z_1 / r^2 \end{pmatrix} = -\frac{1}{2\pi} e^{-r^2/2} . $$
 $(U_1, U_2)$'nin yoğunluğu kare üzerinde 1'dir. @thm:jd-change-of-variables gereğince $(Z_1, Z_2)$'nin yoğunluğu $\frac{1}{2\pi} e^{-(z_1^2 + z_2^2)/2} = \varphi(z_1) \varphi(z_2)$'dir. Yani @thm:independence-product-density gereğince $Z_1$ ve $Z_2$ bağımsızdır ve standart normaldir.
 :::
@@ -180,7 +180,7 @@ $(U_1, U_2)$'nin yoğunluğu kare üzerinde 1'dir. @thm:jd-change-of-variables g
 ::: solution exr:sim-control-optimal
 Kestirici, ortalaması $\theta$ olan $h(X) - b(c(X) - \mathbb{E}[c(X)])$ ifadesini kullanır. @prop:jd-covariance-rules gereğince varyansı $v(b) = \sigma^2 - 2b \operatorname{Cov}(h, c) + b^2 \operatorname{Var}(c)$'dir. Bu, baş katsayısı pozitif olan $b$ cinsinden ikinci dereceden bir ifadedir ve $v'(b) = 0$ koşulu $b^* = \operatorname{Cov}(h, c) / \operatorname{Var}(c)$'de sağlanır. O zaman şu eşitlik vardır:
 $$ v(b^*) = \sigma^2 - \frac{\operatorname{Cov}(h, c)^2}{\operatorname{Var}(c)} = \sigma^2 \Big( 1 - \frac{\operatorname{Cov}(h, c)^2}{\sigma^2 \operatorname{Var}(c)} \Big) = \sigma^2 (1 - \rho_{hc}^2) . $$
-$h(u) = e^u$ ve $c(u) = u$ için: kısmi integralle $\mathbb{E}[U e^U] = 1$, yani $\operatorname{Cov}(e^U, U) = 1 - \frac{e - 1}{2} = \frac{3 - e}{2} \approx 0.14086$. $\operatorname{Var}(U) = \frac1{12}$ ile $b^* = 6(3 - e) \approx 1.690$. Ayrıca $\sigma^2 = \frac{e^2 - 1}{2} - (e - 1)^2 \approx 0.24204$. Böylece $\rho_{hc}^2 = 0.14086^2 / (0.24204 / 12) \approx 0.984$ ve kontrol varyansın yüzde 98.4'ünü ortadan kaldırır.
+$h(u) = e^u$ ve $c(u) = u$ için: kısmi integralle $\mathbb{E}[U e^U] = 1$, yani $\operatorname{Cov}(e^U, U) = 1 - \frac{e - 1}{2} = \frac{3 - e}{2} \approx 0.14086$. $\operatorname{Var}(U) = \frac1{12}$ ile $b^* = 6(3 - e) \approx 1.690$. Ayrıca $\sigma^2 = \frac{e^2 - 1}{2} - (e - 1)^2 \approx 0.24204$. Böylece $\rho_{hc}^2 = 0.14086^2 / (0.24204 / 12) \approx 0.984$ ve kontrol varyansın $\%98.4$'ünü ortadan kaldırır.
 :::
 
 ::: solution exr:sim-antithetic-monotone
@@ -201,7 +201,7 @@ $$ \pi(i) P(i, j) = \min\big( \pi(i) Q(i, j), \ \pi(j) Q(j, i) \big) , $$
 1. $\mathbb{E}\big[h(Y) f(Y) / g(Y)\big] = \int h(y) \frac{f(y)}{g(y)} g(y) \, dy = \int h f = \theta$. @thm:variance-of-sum gereğince şu eşitlik vardır:
 $$ \operatorname{Var}(\hat\theta) = \frac1n \Big( \int \frac{h^2 f^2}{g} - \theta^2 \Big) . $$
 2. $g = h f / \theta$ ile her terim $h f / g = \theta$ sabitidir ve varyans 0'dır. Bir program bu $g$'yi kullanamaz, çünkü $g$ bilinmeyen $\theta$ sayısını içerir.
-3. $f(y) / g(y) = \exp\big(-\frac{y^2}{2} + \frac{(y - 4)^2}{2}\big) = e^{8 - 4y}$. Bir terimin ikinci momenti $\mathbb{E}[\mathbf{1}_{Y > 4} e^{16 - 8Y}]$'dir. $W \sim \mathcal N(0, 1)$ olmak üzere $Y = 4 + W$ yazın. Bu, $e^{-16} \mathbb{E}[e^{-8W} \mathbf{1}_{W > 0}] = e^{-16} e^{32} (1 - \Phi(8))$'dir, çünkü $e^{-8w} \varphi(w) = e^{32} \varphi(w + 8)$. Yani bir terimin varyansı $e^{16}(1 - \Phi(8)) - p^2 \approx 4.52 \cdot 10^{-9}$ ve standart sapması $2.12 \, p$'dir. Yüzde 10'luk bir göreli yarı genişlik için $n = (1.96 \cdot 2.12 / 0.1)^2 \approx 1730$ örnek gerekir. Sade kestirici $n \approx 3.84 / (p \cdot 0.01) \approx 1.2 \cdot 10^7$ ister, yani yedi bin kat fazla. `TestImportanceTail` testi bununla uyuşur. $10^4$ örnekle önem örneklemesi, göreli standart hatası $0.022$ olan $3.206 \cdot 10^{-5}$ verir. $10^6$ örnekle sade Monte Carlo, göreli standart hatası $0.18$ olan $3.4 \cdot 10^{-5}$ verir.
+3. $f(y) / g(y) = \exp\big(-\frac{y^2}{2} + \frac{(y - 4)^2}{2}\big) = e^{8 - 4y}$. Bir terimin ikinci momenti $\mathbb{E}[\mathbf{1}_{Y > 4} e^{16 - 8Y}]$'dir. $W \sim \mathcal N(0, 1)$ olmak üzere $Y = 4 + W$ yazın. Bu, $e^{-16} \mathbb{E}[e^{-8W} \mathbf{1}_{W > 0}] = e^{-16} e^{32} (1 - \Phi(8))$'dir, çünkü $e^{-8w} \varphi(w) = e^{32} \varphi(w + 8)$. Yani bir terimin varyansı $e^{16}(1 - \Phi(8)) - p^2 \approx 4.52 \cdot 10^{-9}$ ve standart sapması $2.12 \, p$'dir. $\%10$'luk bir göreli yarı genişlik için $n = (1.96 \cdot 2.12 / 0.1)^2 \approx 1730$ örnek gerekir. Sade kestirici $n \approx 3.84 / (p \cdot 0.01) \approx 1.2 \cdot 10^7$ ister, yani yedi bin kat fazla. `TestImportanceTail` testi bununla uyuşur. $10^4$ örnekle önem örneklemesi, göreli standart hatası $0.022$ olan $3.206 \cdot 10^{-5}$ verir. $10^6$ örnekle sade Monte Carlo, göreli standart hatası $0.18$ olan $3.4 \cdot 10^{-5}$ verir.
 :::
 
 ::: solution exr:sim-alias-split

@@ -57,35 +57,35 @@ Sağ tarafta $x^k$'nin katsayısı $\binom{r}{k} + \binom{r}{k - 2^j}$, sol tara
 Madde 3, @fig:sierpinski-pascal içindeki resmin örüntüsüdür. $r < 2^j$ olduğundan $\binom{r}{k}$ terimi $k > r$ için 0'dır ve $\binom{r}{k - 2^j}$ terimi $k < 2^j$ için 0'dır. Böylece $2^j + r$. satırın sol ucunda $r$. satır, sağ ucunda $r$. satırın bir kopyası, aralarında da çift elemanlar vardır. Yani $2^j$ ile $2^{j+1} - 1$ arasındaki satırlar, en üstteki $2^j$ satırı, çift elemanlardan oluşan bir üçgenin iki yanında, yan yana iki kez tekrarlar.
 
 ::: corollary cor:bin-odd-entries (Bir satırın tek elemanları)
-$s(n)$, $n$ sayısının ikili yazılışındaki 1 rakamlarının sayısı olsun. Pascal üçgeninin $n$. satırında tek sayı olan tam olarak $2^{s(n)}$ eleman vardır.
+$s(n)$, $n$ sayısının ikili yazılışındaki 1 basamaklarının sayısı olsun. Pascal üçgeninin $n$. satırında tek sayı olan tam olarak $2^{s(n)}$ eleman vardır.
 :::
 
 ::: proof
-$n$ üzerinden güçlü tümevarımla. 0. satırın tek bir elemanı vardır, 1, ve $s(0) = 0$ olur. $n \ge 1$ için $2^j$, $2^j \le n$ olan en büyük 2 kuvveti olsun ve $0 \le r < 2^j$ ile $n = 2^j + r$ yazın. $n$ sayısının ikili yazılışı, bir 1 rakamını $r$ sayısının ikili yazılışının izlemesidir, bu yüzden $s(n) = s(r) + 1$ olur. @prop:pascal-mod-2 içindeki madde 3 ve ondan sonraki açıklama gereğince, $n$. satırın tek elemanları, $r$. satırın tek elemanları ile bunların $2^j$ kadar kaydırılmış kopyalarıdır ve bu iki küme kesişmez. Böylece $n$. satırdaki tek elemanların sayısı $r$. satırdakilerin iki katıdır, yani $2 \cdot 2^{s(r)} = 2^{s(n)}$ olur.
+$n$ üzerinden güçlü tümevarımla. 0. satırın tek bir elemanı vardır, 1, ve $s(0) = 0$ olur. $n \ge 1$ için $2^j$, $2^j \le n$ olan en büyük 2 kuvveti olsun ve $0 \le r < 2^j$ ile $n = 2^j + r$ yazın. $n$ sayısının ikili yazılışı, bir 1 basamağını $r$ sayısının ikili yazılışının izlemesidir, bu yüzden $s(n) = s(r) + 1$ olur. @prop:pascal-mod-2 içindeki madde 3 ve ondan sonraki açıklama gereğince, $n$. satırın tek elemanları, $r$. satırın tek elemanları ile bunların $2^j$ kadar kaydırılmış kopyalarıdır ve bu iki küme kesişmez. Böylece $n$. satırdaki tek elemanların sayısı $r$. satırdakilerin iki katıdır, yani $2 \cdot 2^{s(r)} = 2^{s(n)}$ olur.
 :::
 
 Örneğin ikili yazılışta $10 = 1010$ olur, bu yüzden 10. satırda tek sayı olan $2^2 = 4$ eleman vardır: $\binom{10}{0} = 1$, $\binom{10}{2} = 45$, $\binom{10}{8} = 45$ ve $\binom{10}{10} = 1$.
 
 ## Lucas teoremi
 
-Aynı fikir her asal için işe yarar ve her elemanı $p$ modülünde, $n$ ile $k$ sayılarının $p$ tabanındaki rakamlarından verir.
+Aynı fikir her asal için işe yarar ve her elemanı $p$ modülünde, $n$ ile $k$ sayılarının $p$ tabanındaki basamaklarından verir.
 
 ::: theorem thm:lucas (Lucas teoremi)
 $p$ bir asal olsun ve $n$ ile $k$ sayılarını $p$ tabanında yazın:
 $$ n = n_0 + n_1 p + \dots + n_r p^r , \qquad k = k_0 + k_1 p + \dots + k_r p^r , $$
-burada bütün $n_i, k_i$ rakamları $\{0, 1, \dots, p - 1\}$ kümesindedir. O zaman
+burada bütün $n_i, k_i$ basamakları $\{0, 1, \dots, p - 1\}$ kümesindedir. O zaman
 $$ \binom{n}{k} \equiv \binom{n_0}{k_0} \binom{n_1}{k_1} \cdots \binom{n_r}{k_r} \pmod{p} . $$
 :::
 
-Teoremi @exr:bin-lucas alıştırmasında, @prop:pascal-mod-2 içindeki madde 3'ü ispatladığımız gibi, @prop:bin-prime-row önermesinden ispatlıyoruz. $k_i > n_i$ olduğunda $\binom{n_i}{k_i}$ çarpanı 0'dır. Yani $p$, ancak ve ancak $k$ sayısının bir rakamı $n$ sayısının aynı basamaktaki rakamından büyükse $\binom{n}{k}$ sayısını böler. $p = 2$ için rakamlar 0 ve 1'dir ve $k_i = 1$ ile $n_i = 0$ olmadıkça her çarpan 1'dir. Dolayısıyla $\binom{n}{k}$, ancak ve ancak $k$ sayısının 1 rakamları $n$ sayısının 1 rakamı bulunan basamaklarda duruyorsa tektir ve böyle $2^{s(n)}$ tane $k$ vardır; bu, yine @cor:bin-odd-entries sonucudur.
+Teoremi @exr:bin-lucas alıştırmasında, @prop:pascal-mod-2 içindeki madde 3'ü ispatladığımız gibi, @prop:bin-prime-row önermesinden ispatlıyoruz. $k_i > n_i$ olduğunda $\binom{n_i}{k_i}$ çarpanı 0'dır. Yani $p$, ancak ve ancak $k$ sayısının bir basamağı $n$ sayısının aynı konumdaki basamağından büyükse $\binom{n}{k}$ sayısını böler. $p = 2$ için basamaklar 0 ve 1'dir ve $k_i = 1$ ile $n_i = 0$ olmadıkça her çarpan 1'dir. Dolayısıyla $\binom{n}{k}$, ancak ve ancak $k$ sayısının 1'leri $n$ sayısının 1 bulunan basamaklarında duruyorsa tektir ve böyle $2^{s(n)}$ tane $k$ vardır; bu, yine @cor:bin-odd-entries sonucudur.
 
 ::: example ex:bin-lucas (3 ve 5 modülünde iki eleman)
-3 tabanında $10 = 101_3$ ve $4 = 011_3$ olur. 4'ün ortadaki rakamı 1, 10'unki 0'dır, bu yüzden 3, $\binom{10}{4}$ sayısını böler; gerçekten de $\binom{10}{4} = 210 = 3 \cdot 70$ olur. 5 tabanında $47 = 142_5$ ve $12 = 022_5$ olur, bu yüzden
+3 tabanında $10 = 101_3$ ve $4 = 011_3$ olur. 4'ün ortadaki basamağı 1, 10'unki 0'dır, bu yüzden 3, $\binom{10}{4}$ sayısını böler; gerçekten de $\binom{10}{4} = 210 = 3 \cdot 70$ olur. 5 tabanında $47 = 142_5$ ve $12 = 022_5$ olur, bu yüzden
 $$ \binom{47}{12} \equiv \binom{1}{0}\binom{4}{2}\binom{2}{2} = 6 \equiv 1 \pmod{5} , $$
 ve $\binom{47}{12} = 52\,251\,400\,851$ sayısını hesaplamaya gerek kalmaz.
 :::
 
-Bir program teoremi rakam rakam uygular. $a, b < p$ için küçük $\binom{a}{b}$ katsayılarına $p$ modülünde ihtiyaç duyar ve bunları $p$ modülündeki üçgenin ilk $p$ satırından alır:
+Bir program teoremi basamak basamak uygular. $a, b < p$ için küçük $\binom{a}{b}$ katsayılarına $p$ modülünde ihtiyaç duyar ve bunları $p$ modülündeki üçgenin ilk $p$ satırından alır:
 
 ```go file=examples/D1/binomial/binomial.go region=lucas
 small := PascalMod(p-1, p) // C(a, b) mod p for digits a, b < p
@@ -101,7 +101,7 @@ for n > 0 || k > 0 {
 return r
 ```
 
-Döngü, $n$ sayısının $p$ tabanındaki her rakamı için bir kez çalışır, bu yüzden yaklaşık $\log_p n$ adım atar; üçgen ise $n$. satıra ulaşmak için yaklaşık $n^2/2$ toplama ister. Testler, $p = 2, 3, 5, 7$ ve 80'e kadar bütün satırlar için ikisini karşılaştırır ve 255'e kadar bütün satırlar için @cor:bin-odd-entries sonucunu kontrol eder. Paket ayrıca $p$ modülündeki üçgeni metin olarak çizer; bu, @exr:bin-pascal-image alıştırmasının programıdır.
+Döngü, $n$ sayısının $p$ tabanındaki her basamağı için bir kez çalışır, bu yüzden yaklaşık $\log_p n$ adım atar; üçgen ise $n$. satıra ulaşmak için yaklaşık $n^2/2$ toplama ister. Testler, $p = 2, 3, 5, 7$ ve 80'e kadar bütün satırlar için ikisini karşılaştırır ve 255'e kadar bütün satırlar için @cor:bin-odd-entries sonucunu kontrol eder. Paket ayrıca $p$ modülündeki üçgeni metin olarak çizer; bu, @exr:bin-pascal-image alıştırmasının programıdır.
 
 ::: check chk:bin-mod-p
 1. $\binom{100}{37}$ tek midir, çift midir? ($100 = 1100100$ ve $37 = 100101$ ikili yazılışlardır.)

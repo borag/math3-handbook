@@ -54,7 +54,7 @@ $\in$ ve $\subseteq$ sembolleri farklıdır ve bunları karıştırmak kümelerd
 
 ## Kümelerin eşitliği
 
-Bir küme yalnızca elemanlarıyla belirlenir, başka hiçbir şeyle değil. Bu, küme kuramının ilk kuralıdır ve biz onu eşitliğin anlamı olarak alırız. $A$ ve $B$ kümeleri aynı elemanlara sahipse, yani her $x$ için $x \in A \iff x \in B$ ise eşittir. Bu kural genişleme aksiyomudur. Bir kümenin yalnızca içerdiği nesnelere, yani açılımına bağlı olduğunu, onu betimleyen sözlere bağlı olmadığını söyler. Bu yüzden $\{x \in \mathbb{R} \mid x^2 - 5x + 6 = 0\}$ ve $\{2, 3\}$ aynı kümedir, ikisini farklı biçimlerde betimlemiş olsak da.
+Bir küme yalnızca elemanlarıyla belirlenir, başka hiçbir şeyle değil. Bu, küme teorisinin ilk kuralıdır ve biz onu eşitliğin anlamı olarak alırız. $A$ ve $B$ kümeleri aynı elemanlara sahipse, yani her $x$ için $x \in A \iff x \in B$ ise eşittir. Bu kural genişleme aksiyomudur. Bir kümenin yalnızca içerdiği nesnelere, yani açılımına bağlı olduğunu, onu betimleyen sözlere bağlı olmadığını söyler. Bu yüzden $\{x \in \mathbb{R} \mid x^2 - 5x + 6 = 0\}$ ve $\{2, 3\}$ aynı kümedir, ikisini farklı biçimlerde betimlemiş olsak da.
 
 ::: proposition prop:extensionality (İki kapsamayla eşitlik)
 $A$ ve $B$ kümeleri için ancak ve ancak $A \subseteq B$ ve $B \subseteq A$ ise $A = B$ olur.

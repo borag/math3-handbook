@@ -1,12 +1,12 @@
 ---
-title: Deformasyona kadar uzaylar
+title: Deformasyon farkıyla uzaylar
 source: content/G5-algebraic-topology/01-homotopy/01-htpy-examples.md
 source_hash: "974b24d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tırnaksız (sans serif) bir yazı tipinin büyük harflerini düzlemde doğru parçalarının ve yayların birleşimi olarak çizin. N3, bunlardan bazılarını kesim noktalarıyla homeomorfizmaya kadar birbirinden ayırdı (@ex:mcon-letters). Şimdi çizgilerin bükülmesine, uzamasına ve kısalmasına izin verin ama kesmeyi ve yapıştırmayı yasaklayın. O zaman T ve X bir noktaya büzülebilir, O ve B ise büzülemiyor gibi görünür. Hangi harfler bu anlamda birbirine benzer? Kısım 1.3 cevabı verir: üç sınıf vardır. Bölüm 2 bu üç sınıfın birbirinden farklı olduğunu ispatlar.
+Tırnaksız (sans serif) bir yazı tipinin büyük harflerini düzlemde doğru parçalarının ve yayların birleşimi olarak çizin. N3, bunlardan bazılarını kesim noktalarıyla homeomorfizma farkıyla birbirinden ayırdı (@ex:mcon-letters). Şimdi çizgilerin bükülmesine, uzamasına ve kısalmasına izin verin ama kesmeyi ve yapıştırmayı yasaklayın. O zaman T ve X bir noktaya büzülebilir, O ve B ise büzülemiyor gibi görünür. Hangi harfler bu anlamda birbirine benzer? Kısım 1.3 cevabı verir: üç sınıf vardır. Bölüm 2 bu üç sınıfın birbirinden farklı olduğunu ispatlar.
 
 “Benzer” sözünü kesinleştirmek için deformasyon yapan dönüşümlere ihtiyacımız var. Bu, G1, Kısım 12.4'teki homotopi kavramıdır; bu kısım onu hatırlatır. Önce, cildin üzerinde hesap yaptığı uzayları hatırlayalım.
 

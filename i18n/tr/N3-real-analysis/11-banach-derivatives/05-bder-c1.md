@@ -57,7 +57,7 @@ Bu durumda $f$, $a$ noktasında kesin türevlenebilirdir deriz.
 
 $x' = a$ alınırsa @eq:bder-strict, @eq:bder-frechet ifadesine dönüşür. Bu yüzden kesin türev bir Fréchet türevidir. Karşıtı geçersizdir. $f(0) = 0$ olan $f(x) = x^2 \sin(1/x)$ fonksiyonunda $|f(x)| \le x^2$ olduğundan $f'(0) = 0$'dır. $x_n = 1/(2\pi n)$ ve $x_n' = 1/(2\pi n + \pi/2)$ alalım. O zaman $f(x_n) = 0$ ve $f(x_n') = x_n'^2$ olur ve
 $$ \frac{f(x_n) - f(x_n')}{x_n - x_n'} = -\frac{x_n'^2}{x_n - x_n'} = -\frac{2\pi n}{(2\pi n + \pi/2)(\pi/2)} \to -\frac{2}{\pi} . $$
-$0$ yakınındaki kesen eğimleri $f'(0) = 0$'a yakınsamaz, dolayısıyla $f$, $0$ noktasında kesin türevlenebilir değildir. Kesin türev, bire birlik için önemlidir. $x + 2 x^2 \sin(1/x)$ fonksiyonunun $0$ noktasında türevi $1$'dir ama $0$ noktasını içeren hiçbir aralıkta bire bir değildir (@exr:bder-strict-needed).
+$0$ yakınındaki kesen eğimleri $f'(0) = 0$'a yakınsamaz, dolayısıyla $f$, $0$ noktasında kesin türevlenebilir değildir. Kesin türev, birebirlik için önemlidir. $x + 2 x^2 \sin(1/x)$ fonksiyonunun $0$ noktasında türevi $1$'dir ama $0$ noktasını içeren hiçbir aralıkta birebir değildir (@exr:bder-strict-needed).
 
 ::: proposition prop:bder-c1-strict ($C^1$ dönüşümler kesin türevlenebilirdir)
 $f \colon U \to Y$ bir $C^1$ dönüşüm olsun ve $a \in U$ olsun. O zaman $f$, $a$ noktasında kesin türevlenebilirdir ve kesin türevi $Df(a)$'dır. Üstelik her $\varepsilon > 0$ için şu koşulu sağlayan bir $\delta > 0$ vardır:

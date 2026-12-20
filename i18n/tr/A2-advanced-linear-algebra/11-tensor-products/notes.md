@@ -18,7 +18,7 @@ V. Strassen'in 1969 tarihli makalesi “Gaussian elimination is not optimal” b
 
 ## Buradan nereye
 
-Bölüm 12, dış cebiri $V \otimes \dots \otimes V$ tensör kuvvetlerinin içinde, @exr:tp-sym-alt alıştırmasındaki alterne tensörler olarak kurar ve determinantı, bir operatörün en üst dış kuvvet üzerindeki etkisi olarak verir. Bölüm 14, ızgaralardan doğan matrislerin Kronecker yapısını kullanır; @exr:tp-kronecker-eigen alıştırmasındaki Laplace matrisi bunun bir örneğidir. Halkalar üzerindeki modüllerin tensör çarpımları, yani tabanların bulunmayabildiği ve tensör çarpımının elemanları sıfıra götürebildiği durumlar, A4 ve A6'da ele alınır. @sec:tp-extension kısmındaki skalerlerin genişletilmesi, cebirsel geometrinin ve sayılar kuramının her yerde kullandığı baz değişiminin ilk örneğidir.
+Bölüm 12, dış cebiri $V \otimes \dots \otimes V$ tensör kuvvetlerinin içinde, @exr:tp-sym-alt alıştırmasındaki alterne tensörler olarak kurar ve determinantı, bir operatörün en üst dış kuvvet üzerindeki etkisi olarak verir. Bölüm 14, ızgaralardan doğan matrislerin Kronecker yapısını kullanır; @exr:tp-kronecker-eigen alıştırmasındaki Laplace matrisi bunun bir örneğidir. Halkalar üzerindeki modüllerin tensör çarpımları, yani tabanların bulunmayabildiği ve tensör çarpımının elemanları sıfıra götürebildiği durumlar, A4 ve A6'da ele alınır. @sec:tp-extension kısmındaki skalerlerin genişletilmesi, cebirsel geometrinin ve sayı teorisinin her yerde kullandığı baz değişiminin ilk örneğidir.
 
 ## Başka kitaplar
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Oranlar, $a : b$ işaretinden çok daha eskidir. Öklid *Elemanlar*'ı yaklaşık 2300 yıl önce Yunanca yazdı ve eserin V. Kitabı oranların eksiksiz bir kuramıdır. Üçüncü tanımı, oranın aynı türden iki büyüklük arasındaki büyüklük ilişkisi olduğunu söyler [@joyce1996v]. “Aynı türden” sözü @sec:order-and-units kısmındaki kuraldır: iki uzunluğu ya da iki kütleyi karşılaştırabilirsiniz ve onları tek bir birimle karşılaştırmanız gerekir. Öklid'in uzunluklar için sayıları yoktu, bu yüzden uzunlukların kendisini, birinin ötekinin içine kaç kez sığdığına bakarak karşılaştırdı.
+Oranlar, $a : b$ işaretinden çok daha eskidir. Öklid *Elemanlar*'ı yaklaşık 2300 yıl önce Yunanca yazdı ve eserin V. Kitabı oranların eksiksiz bir teorisidir. Üçüncü tanımı, oranın aynı türden iki büyüklük arasındaki büyüklük ilişkisi olduğunu söyler [@joyce1996v]. “Aynı türden” sözü @sec:order-and-units kısmındaki kuraldır: iki uzunluğu ya da iki kütleyi karşılaştırabilirsiniz ve onları tek bir birimle karşılaştırmanız gerekir. Öklid'in uzunluklar için sayıları yoktu, bu yüzden uzunlukların kendisini, birinin ötekinin içine kaç kez sığdığına bakarak karşılaştırdı.
 
 Pisalı Leonardo, bir başka adıyla Fibonacci, *Liber Abaci*'yi 1202'de yazdı. Kitap, İtalya'nın tüccarlarına 0'dan 9'a kadar olan rakamlarla hesap yapmayı öğretti ve problemlerinin çoğu oranlarla ilgilidir. Bir bölümün tamamı ortaklıklar hakkındadır: iki ya da daha fazla ortak bir ticarete para koyar ve kârı, her birinin koyduğu paranın oranında paylaşır [@sigler2002, Bölüm 10]. Bu, @sec:sharing-in-a-ratio kısmındaki yöntemdir.
 

@@ -1,5 +1,5 @@
 ---
-title: Özdeğerler için pertürbasyon kuramı
+title: Özdeğerler için pertürbasyon teorisi
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/index.md
 source_hash: "c18a24e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,7 +12,7 @@ reviewed_by: ""
 16 mertebeli $J$ Jordan bloğunun 0 özdeğeri (siyah) ve $J + E$ matrisinin 16 özdeğeri (renkli). Burada $E$ matrisinin tek elemanı $(16, 1)$ köşesindeki $10^{-16}$'dır. Özdeğerler $\lvert z \rvert = 0.1$ çemberi (kesikli) üzerindedir. Hesaplanan değerlerin modülü 12 basamağa kadar 0.1'dir.
 :::
 
-Hesaplanan bir özdeğer, yakın bir matrisin kesin özdeğeridir. Bu yüzden doğruluğu, pertürbasyon kuramının bir sorusudur. $A + E$ matrisinin özdeğerleri, $A$ matrisinin özdeğerlerinden en çok ne kadar uzakta olabilir?
+Hesaplanan bir özdeğer, yakın bir matrisin kesin özdeğeridir. Bu yüzden doğruluğu, pertürbasyon teorisinin bir sorusudur. $A + E$ matrisinin özdeğerleri, $A$ matrisinin özdeğerlerinden en çok ne kadar uzakta olabilir?
 
 Normal bir matris için cevap en çok $\lVert E \rVert_2$'dir. Diğer matrislerde cevap, matrisin normallikten ne kadar uzak olduğuna bağlıdır. Bunu özdeğerlerin koşul sayılarıyla, normallikten sapmayla ve sözde spektrumlarla ölçeriz. Hermitsel matrisler için özdeğerlerde ve değişmez alt uzaylarda keskin sınırlar elde edilir.
 

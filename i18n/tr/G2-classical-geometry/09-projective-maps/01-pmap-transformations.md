@@ -14,7 +14,7 @@ $A \colon V \to V$ tersinir bir doğrusal dönüşüm olsun. $f_A \colon \mathbf
 
 Dönüşüm iyi tanımlıdır. $[v] = [w]$ ise $\lambda \ne 0$ için $w = \lambda v$ olur, dolayısıyla $Aw = \lambda Av$ ve $[Aw] = [Av]$ bulunur. Ayrıca $v \ne 0$ için $Av \ne 0$ olduğundan $[Av]$ bir noktadır.
 
-Projektif dönüşüm doğruları doğrulara götürür, çünkü $A$, $2$ boyutlu bir alt uzayı $2$ boyutlu bir alt uzaya götürür. Geliş ilişkisini korur, çünkü $U \subseteq W$ ise $AU \subseteq AW$ olur. Tersi $f_{A^{-1}}$ olan bire bir örten bir dönüşümdür ve $f_A \circ f_B = f_{AB}$ sağlanır. Böylece genel doğrusal grup $\mathrm{GL}(V)$, @def:act-action anlamında, $A \cdot [v] = [Av]$ ile $\mathbf{P}(V)$ üzerinde etki eder.
+Projektif dönüşüm doğruları doğrulara götürür, çünkü $A$, $2$ boyutlu bir alt uzayı $2$ boyutlu bir alt uzaya götürür. Geliş ilişkisini korur, çünkü $U \subseteq W$ ise $AU \subseteq AW$ olur. Tersi $f_{A^{-1}}$ olan birebir örten bir dönüşümdür ve $f_A \circ f_B = f_{AB}$ sağlanır. Böylece genel doğrusal grup $\mathrm{GL}(V)$, @def:act-action anlamında, $A \cdot [v] = [Av]$ ile $\mathbf{P}(V)$ üzerinde etki eder.
 
 ::: example ex:pmap-chart-map (Bir haritada projektif dönüşüm)
 Aşağıdaki matris
@@ -52,7 +52,7 @@ olur ve bağımsızlık $c_u = c_{u + w} = c_w$ sonucunu verir. Yani bütün $c_
 **Projektif doğrusal grup** (projective linear group) $\mathrm{PGL}(V)$, $\mathrm{GL}(V)$'nin $\{\lambda I : \lambda \ne 0\}$ normal alt grubuna göre bölüm grubudur. $\mathrm{PGL}(F^{n+1})$ yerine $\mathrm{PGL}_{n+1}(F)$ yazarız.
 :::
 
-$A \mapsto f_A$ dönüşümü, $\mathrm{GL}(V)$'den $\mathbf{P}(V)$'nin projektif dönüşümlerinin grubuna giden örten bir homomorfizmadır. @prop:pmap-pgl-kernel gereğince çekirdeği skaler matrislerin grubudur. Birinci izomorfizma teoremi (@thm:hom-first-isomorphism) gereğince projektif dönüşümlerin grubu $\mathrm{PGL}(V)$'ye izomorftur. Bu yüzden $\mathrm{PGL}_3(F)$'nin bir elemanını, bir noktanın koordinatları gibi, sıfırdan farklı bir çarpana kadar tanımlı bir matris olarak ele alırız.
+$A \mapsto f_A$ dönüşümü, $\mathrm{GL}(V)$'den $\mathbf{P}(V)$'nin projektif dönüşümlerinin grubuna giden örten bir homomorfizmadır. @prop:pmap-pgl-kernel gereğince çekirdeği skaler matrislerin grubudur. Birinci izomorfizma teoremi (@thm:hom-first-isomorphism) gereğince projektif dönüşümlerin grubu $\mathrm{PGL}(V)$'ye izomorftur. Bu yüzden $\mathrm{PGL}_3(F)$'nin bir elemanını, bir noktanın koordinatları gibi, sıfırdan farklı bir çarpan farkıyla tanımlı bir matris olarak ele alırız.
 
 $\mathbb{F}_q$ sonlu cisminde $\mathrm{GL}_3(\mathbb{F}_q)$ grubunun $(q^3 - 1)(q^3 - q)(q^3 - q^2)$ elemanı vardır: ilk sütun sıfırdan farklı herhangi bir vektördür, ikinci sütun ilkinin katlarından kaçınır, üçüncü sütun da bunların gerdiği alt uzaydan kaçınır. Çekirdeğin $q - 1$ elemanı vardır, dolayısıyla
 $$|\mathrm{PGL}_3(\mathbb{F}_q)| = q^3(q^3 - 1)(q^2 - 1).$$
@@ -63,7 +63,7 @@ $q = 2$ için bu sayı $168$'dir; bu, Fano düzleminin simetri grubunun mertebes
 Projektif dönüşüm doğruları korur. Bu özelliği taşıyan dönüşümlere bir ad verelim.
 
 ::: definition def:pmap-collineation (Kolineasyon)
-Bir projektif düzlemin noktaları üzerinde, her doğruyu bir doğruya götüren bire bir örten dönüşüme o düzlemin bir **kolineasyon**u (collineation) denir.
+Bir projektif düzlemin noktaları üzerinde, her doğruyu bir doğruya götüren birebir örten dönüşüme o düzlemin bir **kolineasyon**u (collineation) denir.
 :::
 
 $\mathbf{P}^2(F)$'nin her projektif dönüşümü bir kolineasyondur. Bazı cisimlerde bunun tersi geçersizdir. $\mathbf{P}^2(\mathbb{C})$ üzerinde $[x : y : z] \mapsto [\bar{x} : \bar{y} : \bar{z}]$ dönüşümü bir kolineasyondur, çünkü $ax + by + cz = 0$ doğrusunun eşleniği $\bar{a}x + \bar{b}y + \bar{c}z = 0$ doğrusudur. Bu dönüşüm projektif değildir (@exr:pmap-conjugation). @sec:pmap-frames, $\mathbb{R}$ üzerinde tersinin doğru olduğunu gösterir.

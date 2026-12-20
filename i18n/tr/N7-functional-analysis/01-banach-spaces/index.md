@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - $\ell^p$, $c_0$, $C[0, 1]$ ve $L^p$ uzaylarında norm hesaplamak ve bu uzayları kapsama ilişkisiyle karşılaştırmak;
 - $\ell^p$ uzayının tam olduğunu ispatlamak ve bir normlu uzayın tamlamasını kurmak;
-- bir bölüm normunu hesaplamak ve eş boyutu sonlu olan kapalı bir alt uzay üzerine sınırlı bir izdüşüm bulmak;
+- bir bölüm normunu hesaplamak ve koboyutu sonlu olan kapalı bir alt uzay üzerine sınırlı bir izdüşüm bulmak;
 - bir uzayın kesin dışbükey ya da düzgün dışbükey olup olmadığına karar vermek ve kapalı dışbükey bir kümenin en yakın noktasını bulmak;
 - bir uzayın ayrılabilir olup olmadığına karar vermek ve sürekli bir fonksiyonu Faber-Schauder tabanında açmak;
 - iki normlu uzay arasında bir izomorfizma kurmak ve bir birim yuvarın uç noktalarını kullanarak iki uzayın izometrik olmadığını göstermek.
@@ -29,4 +29,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 N3'ten normlu uzayları ve Banach uzaylarını (@def:nsp-normed-space, @def:nsp-banach-space), mutlak yakınsak serilerle yapılan testi (@thm:nsp-absolute-series) ve sınırlı doğrusal dönüşümleri (@thm:nsp-bounded-continuous) bilmeniz gerekir. Sonlu boyuta ilişkin sonuçları (@cor:nsp-finite-dim, @thm:nsp-riesz-lemma), ayrılabilir uzayları (@def:mtop-separable) ve bir metrik uzayın tamlamasını (@thm:cmpl-completion-exists) de bilmeniz gerekir. N6'dan Hölder ve Minkowski eşitsizlikleriyle birlikte $L^p$ uzaylarını ve Riesz-Fischer teoremini (@thm:lsp-riesz-fischer) bilmeniz gerekir. A2'den $V/W$ bölüm uzayını (@def:quo-quotient-space) bilmeniz gerekir.
 
-Bu bölümdeki bütün uzayların skalerleri, N3 ve N6'daki gibi gerçeldir. Tanımların ve teoremlerin çoğu küçük değişikliklerle karmaşık skalerler için de geçerlidir.
+Bu bölümdeki bütün uzayların skalerleri, N3 ve N6'daki gibi gerçektir. Tanımların ve teoremlerin çoğu küçük değişikliklerle karmaşık skalerler için de geçerlidir.

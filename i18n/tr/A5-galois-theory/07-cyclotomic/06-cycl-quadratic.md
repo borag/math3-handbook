@@ -1,12 +1,12 @@
 ---
-title: İkinci dereceden cisimler ve Abel genişlemeleri
+title: Kuadratik cisimler ve Abel genişlemeleri
 source: content/A5-galois-theory/07-cyclotomic/06-cycl-quadratic.md
 source_hash: "9ce5eebf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$p = 5$, $7$, $13$ ve $17$ için uzunluğu $(p - 1)/2$ olan periyotlar, $5$, $-7$, $13$ ve $17$ sayılarının karekökünü verdi. Bu kısım örüntüyü her tek asal için ispatlar, sonra her ikinci dereceden cismi bir siklotomik cismin içine yerleştirir. Sonda ifade edilen Kronecker-Weber teoremi, $\mathbb{Q}$'nun her Abel genişlemesi için aynı şeyi söyler.
+$p = 5$, $7$, $13$ ve $17$ için uzunluğu $(p - 1)/2$ olan periyotlar, $5$, $-7$, $13$ ve $17$ sayılarının karekökünü verdi. Bu kısım örüntüyü her tek asal için ispatlar, sonra her kuadratik cismi bir siklotomik cismin içine yerleştirir. Sonda ifade edilen Kronecker-Weber teoremi, $\mathbb{Q}$'nun her Abel genişlemesi için aynı şeyi söyler.
 
 ## Q(ζ_p) cisminin ikinci dereceden alt cismi
 
@@ -31,15 +31,15 @@ $\zeta = e^{2\pi i/13}$ için on iki kök $\zeta^a$. $a = 1, 3, 4, 9, 10, 12$ ka
 :::
 
 ::: pitfall pit:cycl-sqrt-p (p'nin karekökü Q(ζ_p) içinde olmak zorunda değildir)
-$\mathbb{Q}(\zeta_7)$ cismi $\sqrt{-7}$ sayısını içerir ama $\sqrt 7$ sayısını içermez. Tek ikinci dereceden alt cismi $\mathbb{Q}(\sqrt{-7})$ cismidir ve $\sqrt 7 \notin \mathbb{Q}(\sqrt{-7})$ olur. $\mathbb{Q}(\sqrt 7)$ cismi $\mathbb{Q}(\zeta_{28})$ içinde bulunur, çünkü işaret farkı dışında $\sqrt 7 = -i\sqrt{-7}$ ve $i = \zeta_{28}^7$ olur.
+$\mathbb{Q}(\zeta_7)$ cismi $\sqrt{-7}$ sayısını içerir ama $\sqrt 7$ sayısını içermez. Tek ikinci dereceden alt cismi $\mathbb{Q}(\sqrt{-7})$ cismidir ve $\sqrt 7 \notin \mathbb{Q}(\sqrt{-7})$ olur. $\mathbb{Q}(\sqrt 7)$ cismi $\mathbb{Q}(\zeta_{28})$ içinde bulunur, çünkü işaret farkıyla $\sqrt 7 = -i\sqrt{-7}$ ve $i = \zeta_{28}^7$ olur.
 :::
 
-::: corollary cor:cycl-quadratic-cyclotomic (Her ikinci dereceden cisim siklotomiktir)
+::: corollary cor:cycl-quadratic-cyclotomic (Her kuadratik cisim siklotomiktir)
 $d \neq 0, 1$ karesiz bir tam sayı olsun. O zaman $\mathbb{Q}(\sqrt d) \subseteq \mathbb{Q}(\zeta_{4\lvert d\rvert})$ olur.
 :::
 
 ::: proof
-$\lvert d\rvert = 2^k p_1 \cdots p_r$ yazın; burada $k \in \{0, 1\}$ ve $p_j$ birbirinden farklı tek asallardır. O zaman $\sqrt d$, işaret farkı dışında, $i$, $\sqrt 2$ ve $\sqrt{p_j^*}$ sayılarından bazılarının çarpımıdır. Burada $i = \zeta_4$ olur, $\sqrt 2 = \zeta_8 + \zeta_8^{-1}$ yalnızca $k = 1$ iken kullanılır ve $\sqrt{p_j^*} \in \mathbb{Q}(\zeta_{p_j})$ olur. Bunların hepsi $\mathbb{Q}(\zeta_{4\lvert d\rvert})$ içinde bulunur, çünkü $4$, $p_j$ ve $k = 1$ iken $8$ sayıları $4\lvert d\rvert$ sayısını böler.
+$\lvert d\rvert = 2^k p_1 \cdots p_r$ yazın; burada $k \in \{0, 1\}$ ve $p_j$ birbirinden farklı tek asallardır. O zaman $\sqrt d$, işaret farkıyla, $i$, $\sqrt 2$ ve $\sqrt{p_j^*}$ sayılarından bazılarının çarpımıdır. Burada $i = \zeta_4$ olur, $\sqrt 2 = \zeta_8 + \zeta_8^{-1}$ yalnızca $k = 1$ iken kullanılır ve $\sqrt{p_j^*} \in \mathbb{Q}(\zeta_{p_j})$ olur. Bunların hepsi $\mathbb{Q}(\zeta_{4\lvert d\rvert})$ içinde bulunur, çünkü $4$, $p_j$ ve $k = 1$ iken $8$ sayıları $4\lvert d\rvert$ sayısını böler.
 :::
 
 ## Abel genişlemeleri
@@ -48,7 +48,7 @@ $\lvert d\rvert = 2^k p_1 \cdots p_r$ yazın; burada $k \in \{0, 1\}$ ve $p_j$ b
 Galois grubu $\operatorname{Gal}(L/K)$ değişmeli olan sonlu bir Galois genişlemesi $L/K$ için, bu genişlemeye **Abel genişlemesi** (abelian extension) denir.
 :::
 
-$\mathbb{Q}(\zeta_n)$ cisminin her alt cismi $E$, $\mathbb{Q}$ üzerinde bir Abel genişlemesidir. Grubu, @thm:ftgt-fundamental teoreminin 3. maddesi gereğince, değişmeli $(\mathbb{Z}/n\mathbb{Z})^\times$ grubunun bir bölümüdür. İkinci dereceden cisimler, $\mathbb{Q}(\cos(2\pi/7))$ ve $\mathbb{Q}(\zeta_{17})$ içindeki 4. dereceden $\mathbb{Q}(\xi_0)$ cismi örnektir. $x^3 - 2$ polinomunun parçalanma cismi değişmeli değildir: grubu $S_3$'tür (@prop:ftgt-s3). Bu yüzden hiçbir siklotomik cismin içinde bulunmaz.
+$\mathbb{Q}(\zeta_n)$ cisminin her alt cismi $E$, $\mathbb{Q}$ üzerinde bir Abel genişlemesidir. Grubu, @thm:ftgt-fundamental teoreminin 3. maddesi gereğince, değişmeli $(\mathbb{Z}/n\mathbb{Z})^\times$ grubunun bir bölümüdür. Kuadratik cisimler, $\mathbb{Q}(\cos(2\pi/7))$ ve $\mathbb{Q}(\zeta_{17})$ içindeki 4. dereceden $\mathbb{Q}(\xi_0)$ cismi örnektir. $x^3 - 2$ polinomunun parçalanma cismi değişmeli değildir: grubu $S_3$'tür (@prop:ftgt-s3). Bu yüzden hiçbir siklotomik cismin içinde bulunmaz.
 
 Karşıtı çok daha zordur. Kronecker bunu 1853'te ifade etti, Weber 1886'da eksikleri olan bir ispat yayımladı ve Hilbert ilk tam ispatı 1896'da verdi. Bir ispat için sayı cisimlerinin aritmetiği gerekir ve bu, bu cildin kapsamı dışındadır.
 

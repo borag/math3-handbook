@@ -44,7 +44,7 @@ $\theta = 0$ için kontrol edin: iki taraf da $1$'dir. $\theta = \pi/4$ için ko
 ::: example ex:moivre-cos20
 $x = \cos 20^\circ$ olsun. $\cos 60^\circ = \frac{1}{2}$ olduğundan, $\theta = 20^\circ$ için @eq:moivre-cos3 eşitliği $4x^3 - 3x = \frac{1}{2}$ verir. Yani şu denklemi elde ederiz:
 $$ 8x^3 - 6x - 1 = 0. $$
-$100^\circ$ ve $140^\circ$ açıları da $\cos 3\theta = \frac{1}{2}$ eşitliğini sağlar, çünkü $300^\circ$ ve $420^\circ$ sırasıyla $-60^\circ$ ve $60^\circ$ ile aynı doğrultuyu gösterir. Böylece bu üçüncü dereceden denklemin üç kökü $\cos 20^\circ$, $\cos 100^\circ$ ve $\cos 140^\circ$ olur (@fig:moivre-triple-angle). Bunlar üç farklı gerçek sayıdır.
+$100^\circ$ ve $140^\circ$ açıları da $\cos 3\theta = \frac{1}{2}$ eşitliğini sağlar, çünkü $300^\circ$ ve $420^\circ$ sırasıyla $-60^\circ$ ve $60^\circ$ ile aynı yönü gösterir. Böylece bu üçüncü dereceden denklemin üç kökü $\cos 20^\circ$, $\cos 100^\circ$ ve $\cos 140^\circ$ olur (@fig:moivre-triple-angle). Bunlar üç farklı gerçek sayıdır.
 :::
 
 ::: figure fig:moivre-triple-angle {fig=s23-moivre-triple-angle width=0.7}

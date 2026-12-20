@@ -47,7 +47,7 @@ $$ \sum_{x \in X} \deg(x) = \sum_{y \in Y} \deg(y) = \lvert E \rvert . $$
 :::
 
 ::: proof
-Her ayrıtın tek bir ucu $X$'tedir. Bu yüzden $x \in X$ ve $x \in e$ olan $(x, e)$ ikilileri ayrıtlarla bire bir eşlenir ve sayıları $\lvert E \rvert$'dir. Köşelere göre sayıldığında bu sayı, $X$'teki derecelerin toplamıdır. Aynısı $Y$ için de geçerlidir. $G$ çizgesi $k$-düzenliyse iki toplam $k \lvert X \rvert$ ve $k \lvert Y \rvert$ olur ve $k \ge 1$ olduğundan $k$'ye bölebiliriz.
+Her ayrıtın tek bir ucu $X$'tedir. Bu yüzden $x \in X$ ve $x \in e$ olan $(x, e)$ ikilileri ayrıtlarla birebir eşlenir ve sayıları $\lvert E \rvert$'dir. Köşelere göre sayıldığında bu sayı, $X$'teki derecelerin toplamıdır. Aynısı $Y$ için de geçerlidir. $G$ çizgesi $k$-düzenliyse iki toplam $k \lvert X \rvert$ ve $k \lvert Y \rvert$ olur ve $k \ge 1$ olduğundan $k$'ye bölebiliriz.
 :::
 
 ::: lean prop:graph-bipartite-sides

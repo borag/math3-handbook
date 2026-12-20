@@ -38,7 +38,7 @@ $A$, $m \times n$ boyutlu bir tam sayı matrisi olsun.
 $B = VA$ ise $A$ ile $B$'nin satırları aynı $\Lambda$'yı gerer, bu yüzden aynı Hermite normal biçimine sahiptirler. Tersine, $UA = H = U'B$ ise $B = U'^{-1}UA$ olur.
 :::
 
-Teorem, $\mathbb{Z}^n$'nin alt grupları için bir normal biçim verir, çünkü her alt grup sonlu sayıda vektörle gerilir (@thm:fab-subgroup-free). Sonlu iki vektör listesi, ancak ve ancak Hermite normal biçimlerinin sıfırdan farklı satırları aynıysa aynı alt grubu gerer. Smith normal biçimi bunu yapamaz: o, $\mathbb{Z}^n / \Lambda$ bölümünü izomorfizmaya kadar betimler ve birçok farklı alt grubun bölümleri izomorftur.
+Teorem, $\mathbb{Z}^n$'nin alt grupları için bir normal biçim verir, çünkü her alt grup sonlu sayıda vektörle gerilir (@thm:fab-subgroup-free). Sonlu iki vektör listesi, ancak ve ancak Hermite normal biçimlerinin sıfırdan farklı satırları aynıysa aynı alt grubu gerer. Smith normal biçimi bunu yapamaz: o, $\mathbb{Z}^n / \Lambda$ bölümünü izomorfizma farkıyla betimler ve birçok farklı alt grubun bölümleri izomorftur.
 
 ::: example ex:pidm-hermite-circulant (Dairesel matris)
 @ex:pidm-circulant içindeki dairesel matrisin satırlarını alın. Sütun 1'in en küçük elemanı $2$'dir ve satır 2'dedir. $R_1$ ile $R_2$'yi değiştirin, sonra $R_2 - 2R_1$ ve $R_3 - 3R_1$ işlemlerini yapın:
@@ -115,7 +115,7 @@ yani çözümler $x_0 + Rq_{r+1} + \dots + Rq_n$ kümesini oluşturur; burada $x
 :::
 
 ::: proof
-$Q$, $R$ üzerinde tersinir olduğundan $y \mapsto Qy$ dönüşümü $R^n$'nin kendisi üzerine bire bir örten bir dönüşümdür. $P$ tersinir olduğundan $Ax = b$ eşitliği ancak ve ancak $PAx = Pb$ ise geçerlidir. Yani $x = Qy$, ancak ve ancak $Dy = c$ ise $Ax = b$'yi çözer. $Dy = c$ sisteminin $i$ numaralı satırı, $i \leq r$ için $d_i y_i = c_i$ ve $i > r$ için $0 = c_i$ der. $R$ bir bölge olduğundan bu denklemlerin çözümü ancak ve ancak madde 1'in koşulları sağlanırsa vardır ve o zaman $i \leq r$ için $y_i = c_i / d_i$ olur, $y_{r+1}, \dots, y_n$ ise serbesttir. Bu, madde 2'dir. Madde 3 için $b = 0$ alın, yani $c = 0$: çözümler $y = (0, \dots, 0, t_{r+1}, \dots, t_n)$ olan $Qy$ vektörleridir, yani $\sum t_k q_k$ kombinasyonlarıdır. $q_k$'lar tersinir $Q$ matrisinin sütunları olduğundan doğrusal bağımsızdır.
+$Q$, $R$ üzerinde tersinir olduğundan $y \mapsto Qy$ dönüşümü $R^n$'nin kendisi üzerine birebir örten bir dönüşümdür. $P$ tersinir olduğundan $Ax = b$ eşitliği ancak ve ancak $PAx = Pb$ ise geçerlidir. Yani $x = Qy$, ancak ve ancak $Dy = c$ ise $Ax = b$'yi çözer. $Dy = c$ sisteminin $i$ numaralı satırı, $i \leq r$ için $d_i y_i = c_i$ ve $i > r$ için $0 = c_i$ der. $R$ bir bölge olduğundan bu denklemlerin çözümü ancak ve ancak madde 1'in koşulları sağlanırsa vardır ve o zaman $i \leq r$ için $y_i = c_i / d_i$ olur, $y_{r+1}, \dots, y_n$ ise serbesttir. Bu, madde 2'dir. Madde 3 için $b = 0$ alın, yani $c = 0$: çözümler $y = (0, \dots, 0, t_{r+1}, \dots, t_n)$ olan $Qy$ vektörleridir, yani $\sum t_k q_k$ kombinasyonlarıdır. $q_k$'lar tersinir $Q$ matrisinin sütunları olduğundan doğrusal bağımsızdır.
 :::
 
 $\det A \neq 0$ olan kare bir $A$ için teorem, A3'teki @exr:fab-smith-1861 testini verir.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Doğal denklemler, eğri sınıflarını $\kappa$ ve $\tau$ üzerindeki koşullarla tanımlamayı mümkün kılar. Bu kısım bunu dört sınıf için yapar. Bunlar bir küre üzerindeki eğriler, teğeti sabit bir doğrultuyla sabit açı yapan eğriler, asal normal doğrularını ikinci bir eğriyle paylaşan eğriler, ayrıca involütler ve evolütlerdir. Bu kısmın tamamında $\boldsymbol{\beta}$, $\kappa > 0$ olan birim hızlı bir eğridir. $\kappa$ ile $\tau$'nun türevini aldığımız yerlerde eğri $C^4$ sınıfındandır.
+Doğal denklemler, eğri sınıflarını $\kappa$ ve $\tau$ üzerindeki koşullarla tanımlamayı mümkün kılar. Bu kısım bunu dört sınıf için yapar. Bunlar bir küre üzerindeki eğriler, teğeti sabit bir yönle sabit açı yapan eğriler, asal normal doğrularını ikinci bir eğriyle paylaşan eğriler, ayrıca involütler ve evolütlerdir. Bu kısmın tamamında $\boldsymbol{\beta}$, $\kappa > 0$ olan birim hızlı bir eğridir. $\kappa$ ile $\tau$'nun türevini aldığımız yerlerde eğri $C^4$ sınıfındandır.
 
 ## Küre üzerindeki eğriler
 
@@ -45,7 +45,7 @@ Yarıçapı $2$ olan küre üzerinde Viviani eğrisi. $t = 1.2$ noktasından $\r
 ## Genel helisler
 
 ::: definition def:scv-generalized-helix (Genel helis)
-Her noktada $\mathbf{T} \cdot \mathbf{u} = c$ olacak şekilde bir $\mathbf{u}$ birim vektörü ve bir $c$ sabiti varsa eğriye **genel helis** (generalized helix) denir: teğet, sabit bir doğrultuyla sabit açı yapar.
+Her noktada $\mathbf{T} \cdot \mathbf{u} = c$ olacak şekilde bir $\mathbf{u}$ birim vektörü ve bir $c$ sabiti varsa eğriye **genel helis** (generalized helix) denir: teğet, sabit bir yönle sabit açı yapar.
 :::
 
 Ekseni $\mathbf{u}$ olan dairesel helis bir genel helistir. Bir başka örnek, ekseni $\mathbf{u}$ olan herhangi bir silindir üzerinde sarılan ve sabit açıyla yükselen eğridir. Lancret bu eğriler için testi 1802'de ifade etti; test 1806'da yayımlandı [@lancret1806].

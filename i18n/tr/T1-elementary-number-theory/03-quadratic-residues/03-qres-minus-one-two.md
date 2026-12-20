@@ -46,10 +46,10 @@ $k = 1, \dots, h$ için $r_k$, $ka$'nın kalanı olsun. $r_k < p/2$ ise $s_k = r
 $$
 a^h \cdot h! \equiv (-1)^{\mu} \cdot h! \pmod p.
 $$
-$h!$ birimsel elemanını sadeleştirince $a^h \equiv (-1)^{\mu}$ elde edilir; sonra Euler ölçütünü uygulayın.
+$h!$ tersinir elemanını sadeleştirince $a^h \equiv (-1)^{\mu}$ elde edilir; sonra Euler ölçütünü uygulayın.
 :::
 
-İspat, Fermat teoremindeki fikrin aynısıdır; orada $a, 2a, \dots, (p - 1)a$ katları, birimsel elemanların başka bir sıradaki listesidir. Burada katların yalnızca yarısı kullanılır ve işaretler korunur. @fig:qres-gauss-lemma içindeki resim $p = 13$ ve $a = 5$ durumunu gösterir: altı kalandan üçü $13/2$'nin üstündedir, bu yüzden $\left(\frac{5}{13}\right) = -1$ olur.
+İspat, Fermat teoremindeki fikrin aynısıdır; orada $a, 2a, \dots, (p - 1)a$ katları, tersinir elemanların başka bir sıradaki listesidir. Burada katların yalnızca yarısı kullanılır ve işaretler korunur. @fig:qres-gauss-lemma içindeki resim $p = 13$ ve $a = 5$ durumunu gösterir: altı kalandan üçü $13/2$'nin üstündedir, bu yüzden $\left(\frac{5}{13}\right) = -1$ olur.
 
 ::: figure fig:qres-gauss-lemma {fig=t1-qres-gauss-lemma width=0.95}
 $p = 13$ ve $a = 5$ için Gauss lemması. $1 \cdot 5, \dots, 6 \cdot 5$ sayılarının 13 modülündeki kalanları 5, 10, 2, 7, 12, 4'tür. Bunlardan üçü (turuncu) $p/2$'nin üstündedir, bu yüzden $\mu = 3$ ve $\left(\frac{5}{13}\right) = -1$ olur.

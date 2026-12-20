@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:scv-fundamental
-1. @cor:scv-helix-unique gereğince $\kappa = 2$ ve $\tau = 0$ olan eğriler, birim hızla dolaşılan $1/2$ yarıçaplı çemberlerdir. $\kappa = 1$ ve $\tau = -1$ olan eğriler, yön koruyan bir rijit hareket dışında, $r = 1/2$ ve $c = -1/2$ olan, sola dönen helislerdir.
+1. @cor:scv-helix-unique gereğince $\kappa = 2$ ve $\tau = 0$ olan eğriler, birim hızla dolaşılan $1/2$ yarıçaplı çemberlerdir. $\kappa = 1$ ve $\tau = -1$ olan eğriler, yön koruyan bir rijit hareket farkıyla, $r = 1/2$ ve $c = -1/2$ olan, sola dönen helislerdir.
 2. Bu, $F(F')^{\mathsf T} = FF^{\mathsf T}K^{\mathsf T} = -PK$ sonucunu verir. Onsuz sistem $P' = KP + PK^{\mathsf T}$ olur ve $I$ bunu yalnızca $K + K^{\mathsf T} = 0$ ise sağlar.
 3. Burulma $0$'da sıçrar, bu yüzden teorem $\mathbb{R}$ üzerinde uygulanamaz. Teoremi $(-\infty, 0]$ ve $[0, \infty)$ üzerinde, $0$'da aynı nokta ve aynı çatıyla uygulayın. $s \le 0$ için eğri bir birim çemberin üzerinde dolanır. $s \ge 0$ için eğri, $r = c = 1/2$ olan bir helis boyunca çemberin düzleminden ayrılır ve birleşim noktasında çembere teğettir. Eğri $0$'da $C^2$ sınıfındadır ama $C^3$ sınıfında değildir.
 :::

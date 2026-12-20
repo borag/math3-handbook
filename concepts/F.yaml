@@ -245,7 +245,7 @@
   term:
     en: injective
     vi: đơn ánh
-    tr: bire bir
+    tr: birebir
   forms:
     en: [injection, injections, one-to-one]
   home: F1/05-functions/04-injective-surjective
@@ -265,7 +265,7 @@
   term:
     en: bijective
     vi: song ánh
-    tr: bire bir örten
+    tr: birebir örten
   forms:
     en: [bijection, bijections, one-to-one correspondence]
   home: F1/05-functions/04-injective-surjective
@@ -5460,7 +5460,7 @@
   term:
     en: co-c.e. set
     vi: tập đối c.e.
-    tr: ko-hesaplanabilir sayılabilir küme
+    tr: kohesaplanabilir sayılabilir küme
   forms:
     en: [co-c.e. sets, co-c.e.]
     vi: [các tập đối c.e.]

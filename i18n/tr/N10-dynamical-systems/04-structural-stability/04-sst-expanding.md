@@ -18,7 +18,7 @@ $|d| \ge 2$ olan bir $d$ tam sayısı için $E_d(x) = dx \bmod 1$ yazın. Yükse
 
 Çember kompakttır, bu yüzden genişleyen bir dönüşüm için bir $\mu > 1$ ile $|f'| \ge \mu$ olur. Türevin sıfırı yoktur, bu yüzden işareti sabittir. $F' \ge \mu$ ise $d = F(x + 1) - F(x) \ge \mu > 1$ olur, yani $f$'nin derecesi en az $2$'dir. $F' \le -\mu$ ise derece en çok $-2$'dir. $E_d$ dönüşümü genişleyendir, türevi $f' = d$'dir. @fig:orb-lift içindeki $F(x) = 2x + 0.12 \sin 2\pi x$ yükseltmesi için $F' \ge 2 - 0.24\pi > 1.24$ olur, yani bu dönüşüm derecesi $2$ olan genişleyen bir dönüşümdür.
 
-Genişleyen bir dönüşüm bire bir değildir: her noktanın $|d|$ tane ters görüntüsü vardır. Her $x$'in, uzaklıkları uzatan bir yörüngesi vardır. $x$ ve $y$ yakınsa ve $f^n$, aralarındaki kısa yayı $n = 0, \ldots, k$ için kısa bir yaya gönderiyorsa, $f^k(x)$ ile $f^k(y)$ arasındaki yayın uzunluğu ilk uzunluğun en az $\mu^k$ katıdır. Yani yakın noktalar, aralarındaki uzaklık $1$ mertebesine gelene kadar üstel hızla birbirinden ayrılır.
+Genişleyen bir dönüşüm birebir değildir: her noktanın $|d|$ tane ters görüntüsü vardır. Her $x$'in, uzaklıkları uzatan bir yörüngesi vardır. $x$ ve $y$ yakınsa ve $f^n$, aralarındaki kısa yayı $n = 0, \ldots, k$ için kısa bir yaya gönderiyorsa, $f^k(x)$ ile $f^k(y)$ arasındaki yayın uzunluğu ilk uzunluğun en az $\mu^k$ katıdır. Yani yakın noktalar, aralarındaki uzaklık $1$ mertebesine gelene kadar üstel hızla birbirinden ayrılır.
 
 ## Eşleniklik
 

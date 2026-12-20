@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Küre ve simit birer yüzeydir, ama hiçbiri, N2'deki anlamda bire bir ve tersi sürekli olan tek bir yamanın görüntüsü değildir. İkisi de kompakttır, düzlemin bir açık kümesi ise kompakt değildir. Bu bölüm regüler yüzeyi, bu tür yamalarla örtülen bir küme olarak tanımlar; yamaların her biri kümeye bir noktanın yakınında uyar. @fig:rsf-opening içindeki resim bir simit üzerinde böyle bir haritayı gösterir. Bu tanımla küre, her grafik ve regüler bir değerin her seviye kümesi regüler yüzeydir; koni ise tepe noktasında regüler değildir.
+Küre ve simit birer yüzeydir, ama hiçbiri, N2'deki anlamda birebir ve tersi sürekli olan tek bir yamanın görüntüsü değildir. İkisi de kompakttır, düzlemin bir açık kümesi ise kompakt değildir. Bu bölüm regüler yüzeyi, bu tür yamalarla örtülen bir küme olarak tanımlar; yamaların her biri kümeye bir noktanın yakınında uyar. @fig:rsf-opening içindeki resim bir simit üzerinde böyle bir haritayı gösterir. Bu tanımla küre, her grafik ve regüler bir değerin her seviye kümesi regüler yüzeydir; koni ise tepe noktasında regüler değildir.
 
 ::: figure fig:rsf-opening {fig=g3-rsf-opening width=1.0}
 Simidin bir koordinat haritası. Parametrelerin $U$ dikdörtgeni (solda), simidin açık bir parçası olan $\mathbf{x}(U)$ üzerine (sağda) eşlenir. $U$'nun ızgara çizgileri koordinat eğrilerine dönüşür.

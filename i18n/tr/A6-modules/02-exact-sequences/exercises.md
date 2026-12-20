@@ -49,7 +49,7 @@ $A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ matrisinin $\mathbb{Z}^2$ üz
 ::: exercise exr:exsq-four-lemma {level=2}
 @thm:exsq-five içindeki diyagramı alın.
 
-1. Teoremdeki madde 1'in, $A_5$, $B_5$ ve $\varepsilon$ çıkarılınca da geçerli olduğunu gösterin: dört terimli satırlar tamsa, $\alpha$ örtense ve $\beta$ ile $\delta$ bire birse, $\gamma$ bire birdir.
+1. Teoremdeki madde 1'in, $A_5$, $B_5$ ve $\varepsilon$ çıkarılınca da geçerli olduğunu gösterin: dört terimli satırlar tamsa, $\alpha$ örtense ve $\beta$ ile $\delta$ birebirse, $\gamma$ birebirdir.
 2. Madde 2'nin ikiz sonucunu, ilk sütun çıkarılarak ifade edin.
 3. Üst satır $0 \to \mathbb{Z} \xrightarrow{1} \mathbb{Z} \to 0$, alt satır $\mathbb{Z} \xrightarrow{1} \mathbb{Z} \xrightarrow{0} \mathbb{Z} \xrightarrow{1} \mathbb{Z}$ ve $\beta = 1$ olsun. Değişmeli diyagramın $\gamma = 0$ olmasını gerektirdiğini gösterin. Madde 1'in hangi koşulu sağlanmaz?
 :::
@@ -72,11 +72,11 @@ example : Function.Exact (fun n : ℤ => 3 * n) (fun n : ℤ => (n : ZMod 3)) :=
 :::
 
 ::: exercise exr:exsq-five-onto {level=3}
-@thm:exsq-five içindeki madde 2'yi ispatlayın: $\beta$ ve $\delta$ örtense ve $\varepsilon$ bire birse, $\gamma$ örtendir. $u \in B_3$ ve $g_3(u) = \delta(v)$ ile başlayın ve kovalamanızın her adımını @fig:exsq-five-chase içindeki resmin bir kopyası üzerinde çizin.
+@thm:exsq-five içindeki madde 2'yi ispatlayın: $\beta$ ve $\delta$ örtense ve $\varepsilon$ birebirse, $\gamma$ örtendir. $u \in B_3$ ve $g_3(u) = \delta(v)$ ile başlayın ve kovalamanızın her adımını @fig:exsq-five-chase içindeki resmin bir kopyası üzerinde çizin.
 :::
 
 ::: exercise exr:exsq-snake-ends {level=3}
-@thm:exsq-snake ispatını tamamlayın. @eq:exsq-snake dizisinin $\ker b$ ve $\operatorname{coker} b$ terimlerinde tam olduğunu, $f$ bire bir olduğunda $\ker a \to \ker b$ dönüşümünün bire bir olduğunu ve $g'$ örten olduğunda $\operatorname{coker} b \to \operatorname{coker} c$ dönüşümünün örten olduğunu gösterin.
+@thm:exsq-snake ispatını tamamlayın. @eq:exsq-snake dizisinin $\ker b$ ve $\operatorname{coker} b$ terimlerinde tam olduğunu, $f$ birebir olduğunda $\ker a \to \ker b$ dönüşümünün birebir olduğunu ve $g'$ örten olduğunda $\operatorname{coker} b \to \operatorname{coker} c$ dönüşümünün örten olduğunu gösterin.
 :::
 
 ::: exercise exr:exsq-extensions-z4 {level=3}
@@ -86,7 +86,7 @@ $0 \to \mathbb{Z}/2 \to E \to \mathbb{Z}/4 \to 0$ genişlemelerini denkliğe kad
 ::: exercise exr:exsq-index-det {level=3}
 $A$, $\det A \neq 0$ olan $n \times n$ bir tam sayı matrisi olsun.
 
-1. $A$'nın $\mathbb{Z}^n$ üzerinde bire bir olduğunu ve $|\mathbb{Z}^n / A\mathbb{Z}^n| = |\det A|$ olduğunu gösterin. (İpucu: $PAQ = D$ Smith normal biçimini kullanın.)
+1. $A$'nın $\mathbb{Z}^n$ üzerinde birebir olduğunu ve $|\mathbb{Z}^n / A\mathbb{Z}^n| = |\det A|$ olduğunu gösterin. (İpucu: $PAQ = D$ Smith normal biçimini kullanın.)
 2. $i(A) = |\det A|$ olduğunu çıkarın.
 3. Böyle matrisler için $|\det AB| = |\det A| \, |\det B|$ olduğunu ispatlamak üzere @thm:exsq-index-product teoremini kullanın.
 :::

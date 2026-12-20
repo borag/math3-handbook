@@ -37,7 +37,7 @@ $\mathsf{CC}$'yi varsayın. $(A_n)_{n \in \omega}$ sayılabilir kümeler olsun. 
 :::
 
 ::: proof
-Boş kümeleri atabiliriz. Her $n$ için, $\omega$'dan $A_n$ üzerine örten fonksiyonların $E_n$ kümesi boş değildir, çünkü $A_n$ sayılabilirdir ve boş değildir. $\mathsf{CC}$ gereğince bir seçim fonksiyonu vardır ve bu fonksiyon her $n$ için bir $f_n \in E_n$ örten fonksiyonu verir. $(n, k) \mapsto f_n(k)$ dönüşümü, $\omega \times \omega$'dan birleşim üzerine bir örten fonksiyondur. Cantor çiftlemesinin tersiyle (@alg:crd-cantor-pairing) bileşkesi alınırsa, $\omega$'dan birleşim üzerine bir $s$ örten fonksiyonu elde edilir. O zaman $x \mapsto \min s^{-1}[\{x\}]$, başka hiçbir seçim gerekmeden birleşimden $\omega$'ya bire bir bir fonksiyondur.
+Boş kümeleri atabiliriz. Her $n$ için, $\omega$'dan $A_n$ üzerine örten fonksiyonların $E_n$ kümesi boş değildir, çünkü $A_n$ sayılabilirdir ve boş değildir. $\mathsf{CC}$ gereğince bir seçim fonksiyonu vardır ve bu fonksiyon her $n$ için bir $f_n \in E_n$ örten fonksiyonu verir. $(n, k) \mapsto f_n(k)$ dönüşümü, $\omega \times \omega$'dan birleşim üzerine bir örten fonksiyondur. Cantor çiftlemesinin tersiyle (@alg:crd-cantor-pairing) bileşkesi alınırsa, $\omega$'dan birleşim üzerine bir $s$ örten fonksiyonu elde edilir. O zaman $x \mapsto \min s^{-1}[\{x\}]$, başka hiçbir seçim gerekmeden birleşimden $\omega$'ya birebir bir fonksiyondur.
 :::
 
 ::: lean prop:cho-countable-union

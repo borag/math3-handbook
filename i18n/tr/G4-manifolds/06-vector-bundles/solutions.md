@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:vbd-normal
 1. $\mathbb{R}^3$ içindeki bir eğrinin normal demetinin rankı $3 - 1 = 2$'dir. $\mathbb{R}^4$ içindeki bir yüzeyin normal demetinin rankı $4 - 2 = 2$'dir.
-2. Çatı $p \mapsto (p, p)$'dir, yani $x^2 + y^2$ gradyanının $2$'ye bölünmüşü. Burada $E(p, tp) = (1 + t)p$, $\lvert t \rvert < 1$ için bire birdir ve $S^2$'de olduğu gibi her daha büyük $\varepsilon$ için bozulur. Yani en büyük $\varepsilon$, eğrilik yarıçapı olan $1$'dir.
+2. Çatı $p \mapsto (p, p)$'dir, yani $x^2 + y^2$ gradyanının $2$'ye bölünmüşü. Burada $E(p, tp) = (1 + t)p$, $\lvert t \rvert < 1$ için birebirdir ve $S^2$'de olduğu gibi her daha büyük $\varepsilon$ için bozulur. Yani en büyük $\varepsilon$, eğrilik yarıçapı olan $1$'dir.
 3. $\cos\tfrac{t + 2\pi}{2} = -\cos\tfrac{t}{2}$ ve $\sin\tfrac{t + 2\pi}{2} = -\sin\tfrac{t}{2}$, oysa $\cos t$ ve $\sin t$ değişmez. Böylece $\mathbf{n}$'nin her elemanı işaret değiştirir.
 :::
 
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:vbd-ts1-angle
-Dönüşüm pürüzsüzdür, her lif üzerinde doğrusaldır ve her lif üzerinde bire bir örtendir, çünkü $\partial_\theta|_p \ne 0$ vektörü $T_pS^1$ doğrusunu gerer. @lem:vbd-fibrewise-iso gereğince bu bir izomorfizmadır. Bu, $\partial_\theta$ çatısı için @thm:vbd-frame-trivial teoremindeki aşikârlaştırmadır. Tersi, $p = (x, y)$ için $(p, c) \mapsto (p, c(-y, x))$'tir ve $S^1 \times \mathbb{R}^2$ içine pürüzsüz bir dönüşümdür.
+Dönüşüm pürüzsüzdür, her lif üzerinde doğrusaldır ve her lif üzerinde birebir örtendir, çünkü $\partial_\theta|_p \ne 0$ vektörü $T_pS^1$ doğrusunu gerer. @lem:vbd-fibrewise-iso gereğince bu bir izomorfizmadır. Bu, $\partial_\theta$ çatısı için @thm:vbd-frame-trivial teoremindeki aşikârlaştırmadır. Tersi, $p = (x, y)$ için $(p, c) \mapsto (p, c(-y, x))$'tir ve $S^1 \times \mathbb{R}^2$ içine pürüzsüz bir dönüşümdür.
 :::
 
 ::: solution exr:vbd-mobius-not-cylinder
@@ -145,7 +145,7 @@ bu, $\cos\alpha = -\cos 2\theta$ ve $\sin\alpha = \sin 2\theta$ olan $\alpha$ a�
 :::
 
 ::: solution exr:vbd-steenrod
-Steenrod, I. Kesimde bir koordinat demetini; bir demet uzayı $B$, bir taban uzayı $X$, bir izdüşüm $p$, bir lif $Y$ ve $Y$'nin homeomorfizmalarından oluşan bir $G$ grubuyla tanımlar. Ayrıca $X$'in $V_j$ açık kümeleriyle bir örtüsü ve $\phi_j \colon V_j \times Y \to p^{-1}(V_j)$ koordinat fonksiyonları vardır. $x \in V_i \cap V_j$ üzerinde $g_{ji}(x) = \phi_{j, x}^{-1} \phi_{i, x}$ dönüşümü $G$'nin bir elemanıdır ve $x$'e sürekli bağlıdır. Bu koordinat dönüşümleri üçlü kesişimlerde $g_{kj}(x) g_{ji}(x) = g_{ki}(x)$ eşitliğini sağlar; bu, $\mathrm{GL}(k, \mathbb{R})$ yerine $G$ grubu ve indisler diğer sırada olmak üzere @eq:vbd-cocycle eşitliğidir. Varlık teoreminde demet uzayını, $V_j \times Y$ kümelerinin ayrık birleşiminden, aynı $x$ üzerindeki noktaları koordinat dönüşümleriyle yapıştırarak kurar; bu, @thm:vbd-cocycle teoreminin kurulumudur. II. Kesimde bir $S^n$ küresini, kesişimi $S^{n-1}$ ekvatorunu içeren iki kümeyle örter. Demet, $S^{n-1}$ ekvatoru üzerindeki tek bir koordinat dönüşümüyle belirlenir ve Steenrod bu türden bir $T \colon S^{n-1} \to G$ dönüşümüne onun karakteristik dönüşümü der. $n = 2$ ve $G = \mathrm{GL}(k, \mathbb{R})$ için bu, @def:vbd-clutching tanımındaki yapıştırma fonksiyonudur ve Steenrod, $S^n$ üzerindeki demetleri, $G$'nin bileşenlerinin etkisine kadar, karakteristik dönüşümlerin homotopi sınıflarıyla sınıflandırır.
+Steenrod, I. Kesimde bir koordinat demetini; bir demet uzayı $B$, bir taban uzayı $X$, bir izdüşüm $p$, bir lif $Y$ ve $Y$'nin homeomorfizmalarından oluşan bir $G$ grubuyla tanımlar. Ayrıca $X$'in $V_j$ açık kümeleriyle bir örtüsü ve $\phi_j \colon V_j \times Y \to p^{-1}(V_j)$ koordinat fonksiyonları vardır. $x \in V_i \cap V_j$ üzerinde $g_{ji}(x) = \phi_{j, x}^{-1} \phi_{i, x}$ dönüşümü $G$'nin bir elemanıdır ve $x$'e sürekli bağlıdır. Bu koordinat dönüşümleri üçlü kesişimlerde $g_{kj}(x) g_{ji}(x) = g_{ki}(x)$ eşitliğini sağlar; bu, $\mathrm{GL}(k, \mathbb{R})$ yerine $G$ grubu ve indisler diğer sırada olmak üzere @eq:vbd-cocycle eşitliğidir. Varlık teoreminde demet uzayını, $V_j \times Y$ kümelerinin ayrık birleşiminden, aynı $x$ üzerindeki noktaları koordinat dönüşümleriyle yapıştırarak kurar; bu, @thm:vbd-cocycle teoreminin kurulumudur. II. Kesimde bir $S^n$ küresini, kesişimi $S^{n-1}$ ekvatorunu içeren iki kümeyle örter. Demet, $S^{n-1}$ ekvatoru üzerindeki tek bir koordinat dönüşümüyle belirlenir ve Steenrod bu türden bir $T \colon S^{n-1} \to G$ dönüşümüne onun karakteristik dönüşümü der. $n = 2$ ve $G = \mathrm{GL}(k, \mathbb{R})$ için bu, @def:vbd-clutching tanımındaki yapıştırma fonksiyonudur ve Steenrod, $S^n$ üzerindeki demetleri, $G$'nin bileşenlerinin etkisi farkıyla, karakteristik dönüşümlerin homotopi sınıflarıyla sınıflandırır.
 :::
 
 ::: solution exr:vbd-milnorstasheff

@@ -22,7 +22,7 @@ reviewed_by: ""
 | $\theta(x)$ | Chebyshev fonksiyonu, p ≤ x olan p asalları üzerinden log p toplamı | @sec:cheb-counting |
 | $\psi(x)$ | Chebyshev fonksiyonu, n ≤ x olan n sayıları üzerinden Lambda(n) toplamı | @sec:cheb-counting |
 | $v_p(n)$ | sıfırdan farklı bir n tam sayısının p-adik değerlemesi, p^k'nin n'yi böldüğü en büyük k | @sec:cheb-legendre-formula |
-| $s_p(n)$ | n'nin p tabanındaki rakamlarının toplamı | @sec:cheb-legendre-formula |
+| $s_p(n)$ | n'nin p tabanındaki basamaklarının toplamı | @sec:cheb-legendre-formula |
 | $n\#$ | primoryel, p ≤ n olan p asallarının çarpımı | @sec:cheb-bounds |
 | $\Phi_n(x)$ | n. siklotomik polinom, ilkel n. dereceden birim kökler zeta üzerinden x - zeta çarpımı | @sec:cheb-progressions |
 | $\operatorname{li}(x)$ | logaritmik integral, 2'den x'e 1/log t'nin integrali | @sec:cheb-bounds |

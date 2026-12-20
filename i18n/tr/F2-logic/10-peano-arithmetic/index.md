@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F1, herhangi iki Peano sisteminin izomorf olduğunu ispatladı. Bu yüzden Peano aksiyomları doğal sayıları izomorfizmaya kadar betimler. Bölüm 8, $(\mathbb{N}, 0, S, +, \cdot, <)$ yapısındaki her doğru cümleyi sağlayan ama ona izomorf olmayan bir yapı buldu. İki sonuç da doğrudur. Fark tümevarım aksiyomundadır. F1'de tümevarım aksiyomu sayıların bütün alt kümelerinden söz eder. Birinci mertebeden bir cümle yalnızca elemanlardan söz edebilir. Bu yüzden birinci mertebeden bir teori tümevarımı yalnızca formüllerin tanımladığı kümeler için ifade edebilir.
+F1, herhangi iki Peano sisteminin izomorf olduğunu ispatladı. Bu yüzden Peano aksiyomları doğal sayıları izomorfizma farkıyla betimler. Bölüm 8, $(\mathbb{N}, 0, S, +, \cdot, <)$ yapısındaki her doğru cümleyi sağlayan ama ona izomorf olmayan bir yapı buldu. İki sonuç da doğrudur. Fark tümevarım aksiyomundadır. F1'de tümevarım aksiyomu sayıların bütün alt kümelerinden söz eder. Birinci mertebeden bir cümle yalnızca elemanlardan söz edebilir. Bu yüzden birinci mertebeden bir teori tümevarımı yalnızca formüllerin tanımladığı kümeler için ifade edebilir.
 
 Bu bölüm birinci mertebeden Peano aksiyomlarını yazar ve bu aksiyomların neyi ispatladığını, neyi açık bıraktığını inceler. Bu aksiyomların, bütün sayı terimlerinin üstünde bir elemanı olan bir modeline *standart olmayan model* denir. Bu modelin elemanları $\mathbb{N}$'nin bir kopyasıyla başlar, geri kalan elemanlar ise bloklar hâlinde gelir ve her blok $\mathbb{Z}$ gibi sıralanır. Model sayılabilir olduğunda bloklar $\mathbb{Q}$ gibi sıralanır. @fig:pa-opening bu sıralamayı gösteriyor.
 

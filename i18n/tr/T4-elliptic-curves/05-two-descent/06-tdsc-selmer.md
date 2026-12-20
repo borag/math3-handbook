@@ -39,7 +39,7 @@ ve $|S^{(2)}(E/\mathbb{Q})|$, Ш$[2]$ grubunun mertebesinin $2^{r + 2}$ katıdı
 :::
 
 ::: proof
-$\delta$ dönüşümünün görüntüsü, yukarıda gösterildiği gibi $S^{(2)}(E/\mathbb{Q})$ içindedir. @thm:tdsc-descent-hom gereğince $\delta$ dönüşümünün çekirdeği $2E(\mathbb{Q})$ olur, dolayısıyla $\delta$, $E(\mathbb{Q})/2E(\mathbb{Q})$ üzerinde bire bir bir dönüşüm doğurur. Ш$[2]$ üzerine bölüm dönüşümü örtendir ve çekirdeği @def:tdsc-sha gereğince $\delta(E(\mathbb{Q}))$ olur. Böylece dizi tamdır.
+$\delta$ dönüşümünün görüntüsü, yukarıda gösterildiği gibi $S^{(2)}(E/\mathbb{Q})$ içindedir. @thm:tdsc-descent-hom gereğince $\delta$ dönüşümünün çekirdeği $2E(\mathbb{Q})$ olur, dolayısıyla $\delta$, $E(\mathbb{Q})/2E(\mathbb{Q})$ üzerinde birebir bir dönüşüm doğurur. Ш$[2]$ üzerine bölüm dönüşümü örtendir ve çekirdeği @def:tdsc-sha gereğince $\delta(E(\mathbb{Q}))$ olur. Böylece dizi tamdır.
 
 Sayım, $|S^{(2)}(E/\mathbb{Q})|$ değerinin $|E(\mathbb{Q})/2E(\mathbb{Q})|$ ile Ш$[2]$ mertebesinin çarpımı olduğunu gösterir ve @thm:tdsc-rank-formula gereğince $|E(\mathbb{Q})/2E(\mathbb{Q})| = 2^{r+2}$ olur. $S^{(2)}(E/\mathbb{Q})$ içindeki bir ikili, ancak ve ancak $\delta(E(\mathbb{Q}))$ içinde ise Ш$[2]$ grubunun birim elemanına gider. @prop:tdsc-covering-point gereğince bu, ancak ve ancak örtüsünün rasyonel noktası varsa olur.
 :::

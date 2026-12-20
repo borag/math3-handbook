@@ -92,9 +92,9 @@ $$ M[x := N][y := L] = M[y := L][x := N[y := L]]. $$ {#eq:ulc-substitution-lemma
 :::
 
 ::: proof
-Önce iki olgu gelir, her biri $M$'nin boyutu üzerinde tümevarımla ispatlanır. $x \notin \operatorname{FV}(M)$ ise $M[x := N] = M$ olur. $M =_\alpha M'$ ise $M[x := N] =_\alpha M'[x := N]$ olur. Böylece yerine koyma, α'ya kadar olan terimler üzerinde iyi tanımlıdır (@exr:ulc-substitution-alpha).
+Önce iki olgu gelir, her biri $M$'nin boyutu üzerinde tümevarımla ispatlanır. $x \notin \operatorname{FV}(M)$ ise $M[x := N] = M$ olur. $M =_\alpha M'$ ise $M[x := N] =_\alpha M'[x := N]$ olur. Böylece yerine koyma, α farkıyla olan terimler üzerinde iyi tanımlıdır (@exr:ulc-substitution-alpha).
 
-İkinci olguya göre, $M$ yerine α-denk bir terim alındığında iki taraf da yalnızca α'ya kadar değişir. Bu yüzden @sec:ulc-terms kısmındaki anlaşmayla $M$'nin bağlı değişkenlerini $x$ ve $y$'den farklı ve $N$ ya da $L$ içinde serbest olmayan değişkenler olarak alabiliriz. Böyle bir bağlı $z$ değişkeni için, $x$ ya da $y$'ye eşit bir $u$ için ve $z$'nin serbest olmadığı her $Q$ terimi için şu eşitlik geçerlidir:
+İkinci olguya göre, $M$ yerine α-denk bir terim alındığında iki taraf da yalnızca α farkıyla değişir. Bu yüzden @sec:ulc-terms kısmındaki anlaşmayla $M$'nin bağlı değişkenlerini $x$ ve $y$'den farklı ve $N$ ya da $L$ içinde serbest olmayan değişkenler olarak alabiliriz. Böyle bir bağlı $z$ değişkeni için, $x$ ya da $y$'ye eşit bir $u$ için ve $z$'nin serbest olmadığı her $Q$ terimi için şu eşitlik geçerlidir:
 $$ (\lambda z.P)[u := Q] = \lambda z.(P[u := Q]), $$ {#eq:ulc-under-lambda}
 $u \in \operatorname{FV}(P)$ ise bu, @def:ulc-substitution tanımının 4. maddesinden gelir. $u \notin \operatorname{FV}(P)$ ise 3. maddeden ve birinci olgudan gelir. Yani $M$'nin bir $\lambda$'sında 5. maddeye gerek yoktur.
 

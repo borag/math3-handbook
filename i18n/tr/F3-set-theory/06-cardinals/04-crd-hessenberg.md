@@ -34,7 +34,7 @@ Sıralama önce kabukları karşılaştırır ve bir kabuğun içinde sözlük s
 :::
 
 ::: proof
-1. $(\alpha, \beta) \mapsto (\max(\alpha, \beta), \alpha, \beta)$ dönüşümü bire birdir ve kanonik sıralamayı $\theta \times \theta \times \theta$ üzerindeki sözlük sıralamasına taşır. Bu sıralama, @prop:wo-lex-product iki kez kullanılarak bir iyi sıralamadır. Bir iyi sıralamanın alt kümesi iyi sıralıdır.
+1. $(\alpha, \beta) \mapsto (\max(\alpha, \beta), \alpha, \beta)$ dönüşümü birebirdir ve kanonik sıralamayı $\theta \times \theta \times \theta$ üzerindeki sözlük sıralamasına taşır. Bu sıralama, @prop:wo-lex-product iki kez kullanılarak bir iyi sıralamadır. Bir iyi sıralamanın alt kümesi iyi sıralıdır.
 2. Bir $(\alpha, \alpha')$ öncülü için $\max(\alpha, \alpha') \le \delta$ olur, yani $\alpha \le \delta$ ve $\alpha' \le \delta$.
 3. $(\alpha, \alpha') \lhd (\beta, \gamma)$ ve $\beta, \gamma < \theta$ ise $\max(\alpha, \alpha') \le \max(\beta, \gamma) < \theta$ olur, yani $(\alpha, \alpha') \in \theta \times \theta$.
 :::
@@ -87,7 +87,7 @@ Her $\alpha$ ordinali için $\omega_\alpha \times \omega_\alpha$ üzerindeki kan
 
 $\delta < \omega_\alpha$ ve $\omega_\alpha$ sonsuz bir limit ordinal olduğundan $\delta + 1 < \omega_\alpha$ olur. $\mu = |\delta + 1|$ olsun. $\omega_\alpha$ başlangıç ordinali olduğundan $\mu < \aleph_\alpha$ olur. $\mu$ sonlu ise $\mu \cdot \mu$ sonludur. $\mu$ sonsuz ise @prop:crd-alephs gereğince bir $\xi < \alpha$ için $\mu = \aleph_\xi$ olur ve tümevarım hipotezine göre $\mu \cdot \mu = \mu$ olur. Her iki durumda da $|(\delta + 1) \times (\delta + 1)| < \aleph_\alpha$ olur. Oysa bu küme $\aleph_\alpha$ öncül içerir ve bu yanlıştır. Demek ki $\theta = \omega_\alpha$.
 
-Sıra tipinin $\omega_\alpha$ olması, $\omega_\alpha \times \omega_\alpha$ kümesinden $\omega_\alpha$ üzerine bir bire bir örten dönüşüm verir, yani $\aleph_\alpha \cdot \aleph_\alpha = \aleph_\alpha$. Her sonsuz kardinal bir $\aleph_\alpha$'dır.
+Sıra tipinin $\omega_\alpha$ olması, $\omega_\alpha \times \omega_\alpha$ kümesinden $\omega_\alpha$ üzerine bir birebir örten dönüşüm verir, yani $\aleph_\alpha \cdot \aleph_\alpha = \aleph_\alpha$. Her sonsuz kardinal bir $\aleph_\alpha$'dır.
 :::
 
 ::: lean thm:crd-hessenberg

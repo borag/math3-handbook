@@ -16,7 +16,7 @@ L. Collatz ve U. Sinogowitz, @fig:gmx-cospectral içindeki eşspektrumlu çifti 
 
 ## Buradan nereye
 
-Bölüm 11, güçlü düzenli bir çizgenin üç özdeğerini, @exr:gmx-three-eigenvalues içindeki gibi kullanarak dostluk teoremini ispatlar. D22 Spektral Çizge Kuramı ve Genişleticiler, Cheeger eşitsizliğini ispatlar ve genişleticiler kurar. D2, Bölüm 2, yol ailelerini başka bir determinantla, Lindström-Gessel-Viennot lemmasıyla sayar. A2, Perron ve Frobenius teoremini bütün negatif olmayan matrisler için ispatlar ve Pfaffian'ları alterne formlarla ele alır. D12 Algoritmalar, @alg:gmx-tutte-test içindeki test gibi rastgele algoritmalara geri döner.
+Bölüm 11, güçlü düzenli bir çizgenin üç özdeğerini, @exr:gmx-three-eigenvalues içindeki gibi kullanarak dostluk teoremini ispatlar. D22 Spektral Çizge Teorisi ve Genişleticiler, Cheeger eşitsizliğini ispatlar ve genişleticiler kurar. D2, Bölüm 2, yol ailelerini başka bir determinantla, Lindström-Gessel-Viennot lemmasıyla sayar. A2, Perron ve Frobenius teoremini bütün negatif olmayan matrisler için ispatlar ve Pfaffian'ları alterne formlarla ele alır. D12 Algoritmalar, @alg:gmx-tutte-test içindeki test gibi rastgele algoritmalara geri döner.
 
 ## Başka kitaplar
 

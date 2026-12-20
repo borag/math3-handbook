@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N3, tam metrik uzaylar için Baire kategori teoremini ispatladı. Tamlık bir metriğin özelliğidir ve bir topolojik uzayın uyumlu birçok metriği vardır. Bu bölüm iki soru soruyor: hangi uzayların tam bir uyumlu metriği vardır ve hangi topolojik uzaylarda Baire teoreminin sonucu geçerlidir. Cevaplar bizi Polonya uzaylarına, yani betimleyici küme kuramının uzaylarına götürür. Bunların modeli, bütün doğal sayı dizilerinin uzayıdır. Bu uzay, her noktasının sonsuz bir dal olduğu bir ağaçtır (@fig:cplt-opening).
+N3, tam metrik uzaylar için Baire kategori teoremini ispatladı. Tamlık bir metriğin özelliğidir ve bir topolojik uzayın uyumlu birçok metriği vardır. Bu bölüm iki soru soruyor: hangi uzayların tam bir uyumlu metriği vardır ve hangi topolojik uzaylarda Baire teoreminin sonucu geçerlidir. Cevaplar bizi Polonya uzaylarına, yani betimleyici küme teorisinin uzaylarına götürür. Bunların modeli, bütün doğal sayı dizilerinin uzayıdır. Bu uzay, her noktasının sonsuz bir dal olduğu bir ağaçtır (@fig:cplt-opening).
 
 ::: figure fig:cplt-opening {fig=g1-cplt-opening width=0.9}
 Doğal sayıların sonlu dizilerinin ağacı. Her $s$ düğümünün $s0, s1, s2, \dots$ çocukları vardır ve resim bunlardan yalnızca bazılarını gösterir. Kökten başlayan sonsuz bir yol, örneğin kalın çizilen $1, 0, 2, \dots$ yolu, $\mathbb{N}^{\mathbb{N}}$ uzayının bir $x$ noktasıdır. Yolları $s = (1, 0)$ düğümünden geçen noktalar bir $N_s$ açık kümesi oluşturur.

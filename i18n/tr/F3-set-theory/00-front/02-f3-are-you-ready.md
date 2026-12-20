@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın F1 İspatlar kitabından kullandığı becerileri yoklar. 15 soru içerir. Soruları kalemle ve bilgisayar kullanmadan çözün. Çoğu kişi için yaklaşık 40 dakika yeter. Cevaplar kitabın sonunda, @sec:f3-answers içinde yer alır ve her cevap, becerinin öğretildiği F1 kısmını belirtir. Sorularda F1 gösterimi kullanılır: $A$'dan $B$'ye bire bir bir fonksiyon olduğunda $A \preceq B$, bire bir örten bir fonksiyon olduğunda $A \approx B$ yazılır.
+Bu test, bu kitabın F1 İspatlar kitabından kullandığı becerileri yoklar. 15 soru içerir. Soruları kalemle ve bilgisayar kullanmadan çözün. Çoğu kişi için yaklaşık 40 dakika yeter. Cevaplar kitabın sonunda, @sec:f3-answers içinde yer alır ve her cevap, becerinin öğretildiği F1 kısmını belirtir. Sorularda F1 gösterimi kullanılır: $A$'dan $B$'ye birebir bir fonksiyon olduğunda $A \preceq B$, birebir örten bir fonksiyon olduğunda $A \approx B$ yazılır.
 
 12 ya da daha fazla soruyu doğru yaparsanız Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o beceriyi gerektiren bölümüne gelmeden önce cevabın belirttiği kısmı okuyun. 1 ile 6 arasındaki sorulara Bölüm 1'den itibaren ihtiyaç vardır. 7 ile 9 arasındaki sorulara ve 14. soruya Bölüm 2 ile 5 arası için, 10 ile 13 arasındaki sorulara Bölüm 6 ile 8 arası için ihtiyaç vardır. 15. soruya yalnızca bölümlerin sonundaki Lean kısımları için ihtiyaç vardır.
 
@@ -17,7 +17,7 @@ Bu test, bu kitabın F1 İspatlar kitabından kullandığı becerileri yoklar. 1
 
 ## Fonksiyonlar
 
-3. $f, g \colon \mathbb{N} \to \mathbb{N}$ olsun; $f(n) = 2n$, çift $n$ için $g(n) = n/2$ ve tek $n$ için $g(n) = (n - 1)/2$ olsun. $f$ ve $g$ fonksiyonlarından hangileri bire birdir, hangileri örtendir? $g \circ f$ ve $f \circ g$ fonksiyonlarını bulun. Sonra iki bire bir fonksiyonun bileşkesinin bire bir olduğunu ispatlayın.
+3. $f, g \colon \mathbb{N} \to \mathbb{N}$ olsun; $f(n) = 2n$, çift $n$ için $g(n) = n/2$ ve tek $n$ için $g(n) = (n - 1)/2$ olsun. $f$ ve $g$ fonksiyonlarından hangileri birebirdir, hangileri örtendir? $g \circ f$ ve $f \circ g$ fonksiyonlarını bulun. Sonra iki birebir fonksiyonun bileşkesinin birebir olduğunu ispatlayın.
 4. $f \colon \mathbb{Z} \to \mathbb{N}$ olsun ve $f(n) = |n|$ olsun. $f$ için iki farklı sağ ters bulun. $f$'nin neden sol tersi yoktur? F1, sonsuz kümeler arasındaki her örten fonksiyon için bir sağ ters veren bir aksiyomu adlandırır. Bu aksiyom hangisidir?
 
 ## Bağıntılar
@@ -40,7 +40,7 @@ Bu test, bu kitabın F1 İspatlar kitabından kullandığı becerileri yoklar. 1
 
 ## Doğal sayılar
 
-14. $P = \{1, 2, 4, 8, \dots\}$, 2'nin kuvvetlerinin kümesi olsun; $z = 1$ ve $s(x) = 2x$ olsun. $(P, z, s)$ bir Peano sistemi midir? Özyineleme teoremine göre, $g(0) = 1$ ve $g(n + 1) = 2g(n)$ koşullarını sağlayan tek bir $g \colon \mathbb{N} \to P$ fonksiyonu vardır. $g$ nedir ve bire bir örten midir?
+14. $P = \{1, 2, 4, 8, \dots\}$, 2'nin kuvvetlerinin kümesi olsun; $z = 1$ ve $s(x) = 2x$ olsun. $(P, z, s)$ bir Peano sistemi midir? Özyineleme teoremine göre, $g(0) = 1$ ve $g(n + 1) = 2g(n)$ koşullarını sağlayan tek bir $g \colon \mathbb{N} \to P$ fonksiyonu vardır. $g$ nedir ve birebir örten midir?
 
 ## Lean
 

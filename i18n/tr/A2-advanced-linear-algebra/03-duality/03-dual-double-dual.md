@@ -20,8 +20,8 @@ dönüşümüne $V$'nin değerlendirme dönüşümü denir.
 
 $V^{*}$ işlemleri $(\varphi + \psi)(v) = \varphi(v) + \psi(v)$ ve $(c\varphi)(v) = c\,\varphi(v)$ ile tanımlandığından her $\operatorname{ev}_v$, $\varphi$'ye göre doğrusaldır. Yani $\operatorname{ev}_v$, $V^{**}$ içindedir. Her $\varphi$ doğrusal olduğundan $E$ dönüşümü $v$'ye göre doğrusaldır: $\operatorname{ev}_{u + v}(\varphi) = \varphi(u) + \varphi(v)$ ve katlar için de aynısı geçerlidir.
 
-::: proposition prop:dual-evaluation-injective (Değerlendirme dönüşümü bire birdir)
-Boyutu ne olursa olsun her $V$ vektör uzayı için $E \colon V \to V^{**}$ değerlendirme dönüşümü bire birdir. Aynı şey şöyle de söylenir: her $v \neq 0$ için $\varphi(v) \neq 0$ olan bir $\varphi$ fonksiyoneli vardır.
+::: proposition prop:dual-evaluation-injective (Değerlendirme dönüşümü birebirdir)
+Boyutu ne olursa olsun her $V$ vektör uzayı için $E \colon V \to V^{**}$ değerlendirme dönüşümü birebirdir. Aynı şey şöyle de söylenir: her $v \neq 0$ için $\varphi(v) \neq 0$ olan bir $\varphi$ fonksiyoneli vardır.
 :::
 
 ::: proof
@@ -35,7 +35,7 @@ $V$ sonlu boyutluysa $E \colon V \to V^{**}$ değerlendirme dönüşümü bir iz
 :::
 
 ::: proof
-@thm:dual-basis iki kez uygulanırsa $\dim V^{**} = \dim V^{*} = \dim V$ olur. @prop:dual-evaluation-injective gereğince $E$ bire birdir, yani çekirdeği 0'dır. Rank-sıfırlık teoremiyle görüntüsünün boyutu $\dim V$ olur, dolayısıyla $E$ örtendir.
+@thm:dual-basis iki kez uygulanırsa $\dim V^{**} = \dim V^{*} = \dim V$ olur. @prop:dual-evaluation-injective gereğince $E$ birebirdir, yani çekirdeği 0'dır. Rank-sıfırlık teoremiyle görüntüsünün boyutu $\dim V$ olur, dolayısıyla $E$ örtendir.
 :::
 
 ::: lean thm:dual-double-dual

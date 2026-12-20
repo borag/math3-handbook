@@ -26,14 +26,14 @@ $f = u + iv$, bir $U$ açık kümesi üzerinde holomorf olsun. O zaman $u$ ve $v
 @thm:cif-analytic gereğince $f$'nin her mertebeden türevi vardır, bu yüzden $u$ ve $v$, $C^\infty$ sınıfındandır. Sonra @cor:hol-harmonic-parts bunların harmonik olduğunu gösterir. $-if = v - iu$ fonksiyonu holomorftur, bu yüzden $-u$, $v$'nin harmonik eşleniğidir.
 :::
 
-Bir bölge üzerindeki harmonik eşlenik, eklenen bir sabite kadar tektir. $v_1$ ve $v_2$, $u$'nun harmonik eşlenikleri ise $(u + iv_1) - (u + iv_2) = i(v_1 - v_2)$ fonksiyonu, gerçek kısmı $0$ olan holomorf bir fonksiyondur, bu yüzden @prop:hol-modulus-constant gereğince sabittir.
+Bir bölge üzerindeki harmonik eşlenik, eklenen bir sabit farkıyla tektir. $v_1$ ve $v_2$, $u$'nun harmonik eşlenikleri ise $(u + iv_1) - (u + iv_2) = i(v_1 - v_2)$ fonksiyonu, gerçek kısmı $0$ olan holomorf bir fonksiyondur, bu yüzden @prop:hol-modulus-constant gereğince sabittir.
 
 Holomorf bir fonksiyonun gerçek ve sanal kısımları dik açıyla kesişir. Cauchy-Riemann denklemleri $\nabla u \cdot \nabla v = u_x v_x + u_y v_y = -u_x u_y + u_y u_x = 0$ verir. Yani $f' \ne 0$ olan yerlerde $u$'nun seviye eğrileri, $v$'nin seviye eğrilerini dik açıyla keser.
 
 ## Basit bağlantılı bölgelerde varlık
 
 ::: theorem thm:harm-conjugate-exists (Harmonik eşleniğin varlığı)
-$U$ basit bağlantılı bir bölge ve $u$, $U$ üzerinde harmonik olsun. O zaman $u$'nun $U$ üzerinde bir harmonik eşleniği vardır. Yani $U$ üzerinde holomorf bir $f$ fonksiyonu için $u = \operatorname{Re} f$ olur ve $f$, eklenen bir sanal sabite kadar tektir.
+$U$ basit bağlantılı bir bölge ve $u$, $U$ üzerinde harmonik olsun. O zaman $u$'nun $U$ üzerinde bir harmonik eşleniği vardır. Yani $U$ üzerinde holomorf bir $f$ fonksiyonu için $u = \operatorname{Re} f$ olur ve $f$, eklenen bir sanal sabit farkıyla tektir.
 :::
 
 ::: proof

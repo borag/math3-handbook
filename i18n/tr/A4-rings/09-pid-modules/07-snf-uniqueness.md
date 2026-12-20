@@ -9,13 +9,13 @@ reviewed_by: ""
 Bir modülün birçok sunumu vardır ve bunların Smith normal biçimleri farklıdır. $(2)$ ve $\operatorname{diag}(1, 2)$ matrislerinin ikisi de $\mathbb{Z}/2$ modülünü sunar. Bu yüzden, bir matrisin tek bir Smith normal biçimi olduğunu söyleyen @prop:snf-minors, bir modülün değişmez çarpanlarının iyi tanımlı olduğunu göstermez. Modülün kendisine ait değişmezlere ihtiyacımız var. Rank burulma alt modülünden, elemanter bölenler ise $R/(p)$ cisimleri üzerinde boyut saymaktan gelir.
 
 ::: theorem thm:snf-uniqueness (Değişmezlerin tekliği)
-$M$, bir $R$ esas ideal bölgesi üzerinde sonlu üreteçli bir modül olsun. @thm:snf-structure içindeki $s$ rankı ve $d_1, \dots, d_t$ değişmez çarpanları, her biri bir tersinir elemana kadar, $M$ tarafından belirlenir. @thm:snf-elementary içindeki elemanter bölenler, tersinir elemanlara ve sıralarına kadar, $M$ tarafından belirlenir. Bu yüzden iki sonlu üreteçli $R$-modülü, ancak ve ancak rankları ve değişmez çarpanları aynıysa izomorftur.
+$M$, bir $R$ esas ideal bölgesi üzerinde sonlu üreteçli bir modül olsun. @thm:snf-structure içindeki $s$ rankı ve $d_1, \dots, d_t$ değişmez çarpanları, her biri bir tersinir eleman farkıyla, $M$ tarafından belirlenir. @thm:snf-elementary içindeki elemanter bölenler, tersinir eleman ve sıra farkıyla, $M$ tarafından belirlenir. Bu yüzden iki sonlu üreteçli $R$-modülü, ancak ve ancak rankları ve değişmez çarpanları aynıysa izomorftur.
 :::
 
 ::: proof
 $T = R/(d_1) \oplus \dots \oplus R/(d_t)$ olmak üzere $N = R^s \oplus T$ olsun ve $M \cong N$ olsun.
 
-Rank. $N$'nin bir $(v, x)$ elemanı, ancak ve ancak $v = 0$ ise bir burulma elemanıdır. Gerçekten, $r \neq 0$ için $r(v, x) = 0$ ise $R^s$ içinde $rv = 0$ olur ve $R$ bir tamlık bölgesi olduğundan $v = 0$ bulunur. Tersine, $d_t$ her $x \in T$ elemanını sıfırlar ve $d_t \neq 0$'dır. Demek ki $N_{\mathrm{tors}} = 0 \oplus T$ ve $N / N_{\mathrm{tors}} \cong R^s$. Bir izomorfizma burulma elemanlarını burulma elemanlarına götürür, bu yüzden $M_{\mathrm{tors}} \cong T$ ve $M / M_{\mathrm{tors}} \cong R^s$. @thm:modh-rank gereğince $s$, $M$ tarafından belirlenir ve $T$ izomorfizmaya kadar belirlenir.
+Rank. $N$'nin bir $(v, x)$ elemanı, ancak ve ancak $v = 0$ ise bir burulma elemanıdır. Gerçekten, $r \neq 0$ için $r(v, x) = 0$ ise $R^s$ içinde $rv = 0$ olur ve $R$ bir tamlık bölgesi olduğundan $v = 0$ bulunur. Tersine, $d_t$ her $x \in T$ elemanını sıfırlar ve $d_t \neq 0$'dır. Demek ki $N_{\mathrm{tors}} = 0 \oplus T$ ve $N / N_{\mathrm{tors}} \cong R^s$. Bir izomorfizma burulma elemanlarını burulma elemanlarına götürür, bu yüzden $M_{\mathrm{tors}} \cong T$ ve $M / M_{\mathrm{tors}} \cong R^s$. @thm:modh-rank gereğince $s$, $M$ tarafından belirlenir ve $T$ izomorfizma farkıyla belirlenir.
 
 Elemanter bölenler. @prop:snf-crt-split gereğince $T = R/(q_1) \oplus \dots \oplus R/(q_l)$ yazalım, burada $q_j$ asal kuvvetlerdir. Bir indirgenemez $p$ ve bir $k \geq 1$ tam sayısı seçelim ve şunu tanımlayalım:
 $$ V_k(T) = p^{k-1}T / p^k T . $$

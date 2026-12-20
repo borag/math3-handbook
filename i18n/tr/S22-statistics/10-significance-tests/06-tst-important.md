@@ -29,7 +29,7 @@ Tersi de olur. Küçük bir çalışma, standart hata büyük olduğu için anla
 Bir araştırmacının 20 yiyeceği baş ağrısıyla ilişki açısından test ettiğini ve hiçbirinin gerçekte bir ilişkisi olmadığını düşünün. Her testin düzeyi 0.05'tir. En az bir testin anlamlı çıkma olasılığı nedir?
 
 ::: proposition prop:tst-many (Çok sayıda test)
-Her biri $\alpha$ olasılıkla I. tip hata yapan $k$ bağımsız test yapılsın ve her sıfır hipotezi doğru olsun. O zaman en az bir testin anlamlı sonuç verme olasılığı $1 - (1 - \alpha)^k$'dır.
+Her biri $\alpha$ olasılıkla birinci tür hata yapan $k$ bağımsız test yapılsın ve her sıfır hipotezi doğru olsun. O zaman en az bir testin anlamlı sonuç verme olasılığı $1 - (1 - \alpha)^k$'dır.
 :::
 
 ::: proof

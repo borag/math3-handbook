@@ -25,7 +25,7 @@ Lean'deki her fonksiyonun `α → β` biçiminde bir tipi olduğu için, @def:fu
 
 Bileşke `∘` simgesidir ve sıra @def:composition tanımındakiyle aynıdır: `(g ∘ f) x`, `g (f x)` demektir. Birim fonksiyon `id`'dir.
 
-## Mathlib'de bire bir ve örten
+## Mathlib'de birebir ve örten
 
 Mathlib, @sec:injective-surjective kısmındaki özellikleri neredeyse sözcüğü sözcüğüne tanımlar. Sadeleştirilmiş biçimde tanımlar şöyledir:
 
@@ -42,7 +42,7 @@ def Function.Bijective (f : α → β) : Prop :=
 
 `Prop` tipi, önermelerin tipidir. Bu yüzden `Function.Injective f`, `f` hakkında bir önermedir ve bunun ispatı “her `a₁` ve `a₂` için `f a₁ = f a₂` ise `a₁ = a₂`” önermesinin ispatıdır. `∀`, `∃`, `→` ve `∧` simgeleri, Bölüm 1 ve 2'deki “her”, “vardır”, “gerektirir” ve “ve” ifadeleridir.
 
-İşte `double` fonksiyonunun bire bir olduğunun ispatı:
+İşte `double` fonksiyonunun birebir olduğunun ispatı:
 
 ```lean
 example : Function.Injective double := by
@@ -51,9 +51,9 @@ example : Function.Injective double := by
   omega
 ```
 
-`by` sözcüğü taktiklerle bir ispat başlatır. Her taktik bir adımdır ve Lean her adımdan önce ve sonra hedefi gösterir. `intro a b h` taktiği, @sec:injective-surjective kısmındaki bire birlik ispatlarının her birinin ilk satırıdır: “$\operatorname{double}(a) = \operatorname{double}(b)$ olacak biçimde $a$ ve $b$ doğal sayıları olsun”. `h` hipotezi `double a = double b` der. `have` satırı onu, `double`'ın anlamı olan `2 * a = 2 * b` biçiminde yeniden yazar. Sonra `omega` taktiği ispatı bitirir. Bu taktik, tam sayılarda ve doğal sayılarda doğrusal denklemler ve eşitsizlikler için bir karar yöntemidir ve $2a = 2b$ eşitliğinin $a = b$ sonucunu zorunlu kıldığını bulur.
+`by` sözcüğü taktiklerle bir ispat başlatır. Her taktik bir adımdır ve Lean her adımdan önce ve sonra hedefi gösterir. `intro a b h` taktiği, @sec:injective-surjective kısmındaki birebirlik ispatlarının her birinin ilk satırıdır: “$\operatorname{double}(a) = \operatorname{double}(b)$ olacak biçimde $a$ ve $b$ doğal sayıları olsun”. `h` hipotezi `double a = double b` der. `have` satırı onu, `double`'ın anlamı olan `2 * a = 2 * b` biçiminde yeniden yazar. Sonra `omega` taktiği ispatı bitirir. Bu taktik, tam sayılarda ve doğal sayılarda doğrusal denklemler ve eşitsizlikler için bir karar yöntemidir ve $2a = 2b$ eşitliğinin $a = b$ sonucunu zorunlu kıldığını bulur.
 
-## Bire bir fonksiyonların bileşkesi
+## Birebir fonksiyonların bileşkesi
 
 Şimdi @prop:comp-injective önermesini Lean'de ispatlayalım. Önerme, herhangi üç tip `α`, `β`, `γ` ve herhangi `f : α → β` ile `g : β → γ` fonksiyonları içindir:
 
@@ -80,10 +80,10 @@ Kitaptaki ispat ileriye doğru ilerledi: $g(f(a)) = g(f(b))$ eşitliğinden $f(a
 
 Bir `S : Set α` kümesi için Mathlib görüntüyü `f '' S` diye, `T : Set β` kümesinin ters görüntüsünü `f ⁻¹' T` diye yazar. Tırnak işaretleri bu simgeleri, bir fonksiyonun bir elemana uygulanması olan `f x` ifadesinden ayırır. “$a \in f^{-1}(T)$ ifadesi $f(a) \in T$ demektir” kuralı tanım gereği geçerlidir ve Mathlib ona `Set.mem_preimage` der.
 
-Sol ters, `∀ x, g (f x) = x` diyen `Function.LeftInverse g f` önermesidir. @prop:left-inverse-injective önermesinin ilk kısmı `Function.LeftInverse.injective` lemmasıdır. @thm:bijective-iff-inverse teoremi `Function.bijective_iff_has_inverse` sonucudur. Mathlib, @sec:inverse-functions kısmındaki gibi, bire bir bir fonksiyonun bir sol tersini de kurar. Bu yapı `Function.invFun`'dır ve elemanları seçmek için seçim aksiyomunu kullanır.
+Sol ters, `∀ x, g (f x) = x` diyen `Function.LeftInverse g f` önermesidir. @prop:left-inverse-injective önermesinin ilk kısmı `Function.LeftInverse.injective` lemmasıdır. @thm:bijective-iff-inverse teoremi `Function.bijective_iff_has_inverse` sonucudur. Mathlib, @sec:inverse-functions kısmındaki gibi, birebir bir fonksiyonun bir sol tersini de kurar. Bu yapı `Function.invFun`'dır ve elemanları seçmek için seçim aksiyomunu kullanır.
 
 ::: check chk:fun-lean
 1. `fun n : ℕ => n + 1` fonksiyonunun tipi nedir? `#eval (fun n : ℕ => n + 1) 4` ne yazdırır?
-2. “$\mathbb{N}$'den $\mathbb{N}$'ye $n \mapsto n + 1$ fonksiyonu bire birdir” önermesini `Function.Injective` ile Lean'de yazın.
-3. `a = b` hedefinden başlarsanız, bire bir fonksiyonların bileşkesinin ispatında `apply hf` sonrasındaki hedef nedir?
+2. “$\mathbb{N}$'den $\mathbb{N}$'ye $n \mapsto n + 1$ fonksiyonu birebirdir” önermesini `Function.Injective` ile Lean'de yazın.
+3. `a = b` hedefinden başlarsanız, birebir fonksiyonların bileşkesinin ispatında `apply hf` sonrasındaki hedef nedir?
 :::

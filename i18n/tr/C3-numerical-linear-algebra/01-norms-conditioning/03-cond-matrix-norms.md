@@ -38,7 +38,7 @@ Karşı örnek: en büyük modül $\lVert A \rVert_{\max} = \max_{i,j} |a_{ij}|$
 
 ## Normları karşılaştırmak
 
-Sonlu boyutlu bir uzaydaki bütün normlar denktir (@def:equivalent-norms) ve matrisler için sabitler basittir. @thm:norm-sigma gereğince $\lVert A \rVert_2 = \sigma_1$ ve $\lVert A \rVert_F^2 = \sigma_1^2 + \dots + \sigma_r^2$ olur, burada $r$ rankdır. Böylece
+Sonlu boyutlu bir uzaydaki bütün normlar denktir (@def:equivalent-norms) ve matrisler için sabitler basittir. @thm:norm-sigma gereğince $\lVert A \rVert_2 = \sigma_1$ ve $\lVert A \rVert_F^2 = \sigma_1^2 + \dots + \sigma_r^2$ olur, burada $r$ ranktır. Böylece
 $$ \lVert A \rVert_2 \le \lVert A \rVert_F \le \sqrt r \, \lVert A \rVert_2 . $$ {#eq:cond-two-frobenius}
 2-norm için tekil değerler gerekir. 1 ve $\infty$ normları ise elemanlar üzerinden tek bir geçişe mal olur. Sıradaki sonuç, pahalı normu ucuz normlarla sınırlar.
 

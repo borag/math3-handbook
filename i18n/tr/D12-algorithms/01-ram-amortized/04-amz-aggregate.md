@@ -44,7 +44,7 @@ Girdi: bir sayacın $b_0, b_1, \dots, b_{k-1}$ bitleri; $b_0$ en düşük bittir
 ::: proof
 $i - 1$'den $i$'ye geçen artırma $0, 1, \dots, t$ bitlerini çevirir; burada $t$, $i - 1$'in sondaki birlerinin sayısıdır. Bu birler sıfır olur, böylece $i$ tam olarak $t$ sıfırla biter. Demek ki artırma $j$ bitini ancak ve ancak $2^j$, $i$'yi bölüyorsa çevirir. $1, \dots, n$ arasında $2^j$'nin $\lfloor n/2^j \rfloor$ katı vardır, bu yüzden toplam $\sum_{j \geq 0} \lfloor n/2^j \rfloor$ olur.
 
-$n = \sum_t d_t 2^t$ yazın; $d_t$ ikili rakamlardır. O zaman $\lfloor n/2^j \rfloor = \sum_{t \geq j} d_t 2^{t-j}$ olur. $j$ üzerindeki toplamda $d_t$ rakamının çarpanı $2^t + 2^{t-1} + \dots + 1 = 2^{t+1} - 1$ olur. Böylece toplam $\sum_t d_t (2^{t+1} - 1) = 2n - s(n)$ olur. $n \geq 1$ için $s(n) \geq 1$ olduğundan toplam $2n$'den azdır.
+$n = \sum_t d_t 2^t$ yazın; $d_t$ ikili basamaklardır. O zaman $\lfloor n/2^j \rfloor = \sum_{t \geq j} d_t 2^{t-j}$ olur. $j$ üzerindeki toplamda $d_t$ basamağının çarpanı $2^t + 2^{t-1} + \dots + 1 = 2^{t+1} - 1$ olur. Böylece toplam $\sum_t d_t (2^{t+1} - 1) = 2n - s(n)$ olur. $n \geq 1$ için $s(n) \geq 1$ olduğundan toplam $2n$'den azdır.
 :::
 
 Go'daki `Increment` metodu @alg:amz-counter algoritmasını izler. Bitleri bir dilimde, en düşük bit önce gelecek biçimde tutar:

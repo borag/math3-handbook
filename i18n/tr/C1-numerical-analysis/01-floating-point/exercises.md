@@ -10,7 +10,7 @@ reviewed_by: ""
 IEEE tek duyarlık için $\beta = 2$, $p = 24$, $e_{\min} = -126$ ve $e_{\max} = 127$ değerleri geçerlidir.
 
 1. $\varepsilon_{\mathrm{mach}}$, $u$, en büyük sayıyı, en küçük normal sayıyı ve en küçük alt normal sayıyı 2'nin kuvvetleri olarak ve ondalık olarak bulun.
-2. Bu biçim işaret, üs ve $d_0$'dan sonraki rakamlar için kaç bit ister?
+2. Bu biçim işaret, üs ve $d_0$'dan sonraki basamaklar için kaç bit ister?
 3. Bu biçimdeki bir sayı yaklaşık kaç doğru ondalık basamağı korur?
 :::
 
@@ -21,7 +21,7 @@ IEEE tek duyarlık için $\beta = 2$, $p = 24$, $e_{\min} = -126$ ve $e_{\max} =
 :::
 
 ::: exercise exr:flp-tenth {level=1}
-1. $0.1$ sayısının ikili açılımını bulun. Hangi rakam bloğu tekrar eder?
+1. $0.1$ sayısının ikili açılımını bulun. Hangi basamak bloğu tekrar eder?
 2. Onu 53 anlamlı ikili basamağa yuvarlayın ve $\operatorname{fl}(0.1) = (1.1001\,1001 \ldots 1001\,1010)_2 \cdot 2^{-4}$ olduğunu gösterin. Go'da bu sayı `0x1.999999999999ap-4` diye yazılır.
 3. $\operatorname{fl}(0.1)$, $0.1$'den büyük mü, küçük mü? Bağıl hatası $5.55 \cdot 10^{-17}$'dir. Bunu $u$ birimiyle ifade edin.
 :::
@@ -45,7 +45,7 @@ IEEE tek duyarlık için $\beta = 2$, $p = 24$, $e_{\min} = -126$ ve $e_{\max} =
 ::: exercise exr:flp-sterbenz-fails {level=2}
 1. @ex:flp-toy içindeki $F(2, 3, -1, 2)$ sisteminde, farkı sistemde olmayan iki sayı $x > y > 0$ bulun. Bunların $y/2 \le x \le 2y$ koşulunu sağlamadığını kontrol edin.
 2. @lem:flp-sterbenz lemmasındaki koşulun $y/2 \le x \le 3y$ olacak biçimde gevşetilemeyeceğini gösterin: $F(2, 3, -1, 2)$ içinde $2y < x \le 3y$ olan ve farkı sistemde bulunmayan sayılar bulun.
-3. @lem:flp-sterbenz ispatının her $\beta$ tabanında işlediğini kontrol edin. Sonra $p = 3$ olan ondalık sistemde, farkı üçten fazla rakam gerektiren $x > 2y > 0$ sayıları bulun.
+3. @lem:flp-sterbenz ispatının her $\beta$ tabanında işlediğini kontrol edin. Sonra $p = 3$ olan ondalık sistemde, farkı üçten fazla basamak gerektiren $x > 2y > 0$ sayıları bulun.
 :::
 
 ::: exercise exr:flp-rewrite {level=2}

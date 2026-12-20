@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-## Çekirdekleri ve eş çekirdeklerini saymak
+## Çekirdekleri ve koçekirdeklerini saymak
 
 Sonlu boyutlu uzayların $f: V \to W$ doğrusal dönüşümü için $\dim \ker f - \dim \operatorname{coker} f = \dim V - \dim W$ olur (A2, @cor:quo-alternating-sum). Değişmeli grupların bir homomorfizması için boyutların anlamı yoktur. Ama çekirdeğin ve eş çekirdeğinin mertebeleri, sonlu olduklarında anlamlıdır ve bunların oranı sol tarafın yerini alır.
 
@@ -39,7 +39,7 @@ Aynı ispat, mertebelerin çarpımları yerine boyutların toplamlarıyla, A2'de
 ## Bir bileşkenin indeksi
 
 ::: theorem thm:exsq-index-product (İndeks çarpımsaldır)
-$f: L \to M$ ve $g: M \to N$, çekirdekleri ve eş çekirdekleri sonlu olan modül homomorfizmaları olsun. O zaman $gf$ dönüşümünün çekirdeği ve eş çekirdeği sonludur ve $i(gf) = i(g) \, i(f)$ olur.
+$f: L \to M$ ve $g: M \to N$, çekirdekleri ve koçekirdekleri sonlu olan modül homomorfizmaları olsun. O zaman $gf$ dönüşümünün çekirdeği ve eş çekirdeği sonludur ve $i(gf) = i(g) \, i(f)$ olur.
 :::
 
 ::: proof
@@ -49,9 +49,9 @@ $0 \to L \to L \oplus M \to M \to 0$ ve $0 \to M \to M \oplus N \to N \to 0$ sat
 $$ \beta: L \oplus M \to M \oplus N, \qquad \beta(x, y) = (f(x) + y, \; g(y)). $$
 İki kare de değişmelidir: $\beta(x, 0) = (f(x), 0)$ ve $\beta(x, y)$ değerinin ikinci koordinatı $g(y)$'dir. Satırlar tamdır, bu yüzden @thm:exsq-snake şu tam diziyi verir:
 $$ 0 \to \ker f \to \ker \beta \to \ker g \to \operatorname{coker} f \to \operatorname{coker} \beta \to \operatorname{coker} g \to 0. $$
-Soldaki $0$, $L \to L \oplus M$ bire bir olduğu için, sağdaki $0$ ise $M \oplus N \to N$ örten olduğu için vardır.
+Soldaki $0$, $L \to L \oplus M$ birebir olduğu için, sağdaki $0$ ise $M \oplus N \to N$ örten olduğu için vardır.
 
-Şimdi ortadaki terimleri belirleyelim. $\beta(x, y) = 0$ ise $y = -f(x)$ ve $g(f(x)) = 0$ olur. Bu yüzden $x \mapsto (x, -f(x))$ bir $\ker gf \to \ker \beta$ izomorfizmasıdır. Eş çekirdeği için $\psi: M \oplus N \to N$, $\psi(y, z) = z - g(y)$ olsun. Bu dönüşüm örtendir ve $\psi(\beta(x, y)) = g(y) - gf(x) - g(y) = -gf(x)$ olur. Bu yüzden $\psi$, $\operatorname{im} \beta$ modülünü $\operatorname{im} gf$ içine gönderir ve örten bir $\operatorname{coker} \beta \to \operatorname{coker} gf$ dönüşümü doğurur. Bu dönüşüm bire birdir: $z - g(y) = gf(x)$ ise $(y, z) = \beta(-x, y + f(x))$ olur. Böylece $\operatorname{coker} \beta \cong \operatorname{coker} gf$ olur ve @eq:exsq-six-term tamdır.
+Şimdi ortadaki terimleri belirleyelim. $\beta(x, y) = 0$ ise $y = -f(x)$ ve $g(f(x)) = 0$ olur. Bu yüzden $x \mapsto (x, -f(x))$ bir $\ker gf \to \ker \beta$ izomorfizmasıdır. Eş çekirdeği için $\psi: M \oplus N \to N$, $\psi(y, z) = z - g(y)$ olsun. Bu dönüşüm örtendir ve $\psi(\beta(x, y)) = g(y) - gf(x) - g(y) = -gf(x)$ olur. Bu yüzden $\psi$, $\operatorname{im} \beta$ modülünü $\operatorname{im} gf$ içine gönderir ve örten bir $\operatorname{coker} \beta \to \operatorname{coker} gf$ dönüşümü doğurur. Bu dönüşüm birebirdir: $z - g(y) = gf(x)$ ise $(y, z) = \beta(-x, y + f(x))$ olur. Böylece $\operatorname{coker} \beta \cong \operatorname{coker} gf$ olur ve @eq:exsq-six-term tamdır.
 
 @eq:exsq-six-term içinde $\ker gf$ modülü, sonlu $\ker f$ ve $\ker g$ modüllerinin arasında yer alır, bu yüzden sonludur. $\operatorname{coker} gf$ de sonludur. @lem:exsq-alternating-product gereğince şu eşitlik geçerlidir:
 $$ |\ker f| \, |\ker g| \, |\operatorname{coker} gf| = |\ker gf| \, |\operatorname{coker} f| \, |\operatorname{coker} g|. $$

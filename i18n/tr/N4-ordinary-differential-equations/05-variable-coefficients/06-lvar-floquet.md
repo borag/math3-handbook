@@ -68,7 +68,7 @@ $P(t)$ çarpanı sınırlıdır ve tersi de sınırlıdır; dolayısıyla çöz�
 Monodromi matrisinin her $\rho$ özdeğerine periyodik sistemin bir **Floquet çarpanı** (Floquet multiplier) denir. $e^{\mu T} = \rho$ olan bir $\mu$ karmaşık sayısına $\rho$'ya ait bir **Floquet üssü** (Floquet exponent) denir.
 :::
 
-Üsler yalnızca $2\pi i/T$'nin katlarına kadar belirlidir, ama gerçek kısımları $\frac1T \ln |\rho|$ belirlidir. $e^{TB} = M$ olduğundan @thm:lvar-floquet teoremindeki $B$ matrisinin özdeğerleri üslerdir. @eq:lvar-det-m gereğince çarpanların çarpımı $\exp \int_0^T \operatorname{tr} A$ olur; üslerin toplamı ise $2\pi i/T$'nin bir katına kadar $\frac1T \int_0^T \operatorname{tr} A$ olur.
+Üsler yalnızca $2\pi i/T$'nin katları farkıyla belirlidir, ama gerçek kısımları $\frac1T \ln |\rho|$ belirlidir. $e^{TB} = M$ olduğundan @thm:lvar-floquet teoremindeki $B$ matrisinin özdeğerleri üslerdir. @eq:lvar-det-m gereğince çarpanların çarpımı $\exp \int_0^T \operatorname{tr} A$ olur; üslerin toplamı ise $2\pi i/T$'nin bir katı farkıyla $\frac1T \int_0^T \operatorname{tr} A$ olur.
 
 ::: proposition prop:lvar-floquet-solution (Floquet çözümleri)
 $\rho = e^{\mu T}$, özvektörü $\mathbf{v}$ olan bir çarpan olsun. $\mathbf{x}(t) = \Phi(t)\mathbf{v}$ çözümü $\mathbf{x}(t + T) = \rho \, \mathbf{x}(t)$ eşitliğini sağlar ve

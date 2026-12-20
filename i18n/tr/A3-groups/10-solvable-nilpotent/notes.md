@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Çözülebilir sözcüğü denklemler kuramından gelir. Galois, bir denklemin köklerle çözülmesini, köklerinin permütasyonlarından oluşan bir grubun bir özelliğine bağladı. Bu özelliğe sahip gruplara daha sonra çözülebilir denildi. A5 cildi bu hikâyeyi anlatır.
+Çözülebilir sözcüğü denklemler teorisinden gelir. Galois, bir denklemin köklerle çözülmesini, köklerinin permütasyonlarından oluşan bir grubun bir özelliğine bağladı. Bu özelliğe sahip gruplara daha sonra çözülebilir denildi. A5 cildi bu hikâyeyi anlatır.
 
 [William Burnside]{.idx}, 1904'te mertebesi $p^a q^b$ olan her grubun çözülebilir olduğunu ispatladı [@burnside1904]. İspatında grup temsillerini ve bunların karakterlerini kullanır. Özel durumlar daha önce ispatlanmıştı: 1897'de Burnside'ın kendisi, 1898'de Camille Jordan ve 1902'de [Ferdinand Georg Frobenius]{.idx} bunları göstermişti.
 

@@ -55,7 +55,7 @@ $G$, $\mathbb{C}$ içinde ayrık bir alt grup olsun. $G$ grubunun $\{ 0 \}$, $\o
 :::
 
 ::: exercise exr:ell-rectangle {level=3}
-$\omega_1 > 0$ ve $\operatorname{Im} \omega_2 > 0$ olan $\omega_2 \in i\mathbb{R}$ için $R$, köşeleri $0$, $\frac{\omega_1}{2}$, $\frac{\omega_1 + \omega_2}{2}$, $\frac{\omega_2}{2}$ olan açık dikdörtgen olsun. $\wp$ fonksiyonunun $R$ kümesini alt yarı düzlemin üzerine bire bir ve örten biçimde gönderdiğini gösterin. $\wp(\bar z) = \overline{\wp(z)}$, $\wp(-z) = \wp(z)$ eşitliklerini ve $\wp$ fonksiyonunun mertebesini kullanın. @alg:conf-schwarz-christoffel içindeki bir dikdörtgeni yarı düzleme gönderen dönüşümle karşılaştırın.
+$\omega_1 > 0$ ve $\operatorname{Im} \omega_2 > 0$ olan $\omega_2 \in i\mathbb{R}$ için $R$, köşeleri $0$, $\frac{\omega_1}{2}$, $\frac{\omega_1 + \omega_2}{2}$, $\frac{\omega_2}{2}$ olan açık dikdörtgen olsun. $\wp$ fonksiyonunun $R$ kümesini alt yarı düzlemin üzerine birebir ve örten biçimde gönderdiğini gösterin. $\wp(\bar z) = \overline{\wp(z)}$, $\wp(-z) = \wp(z)$ eşitliklerini ve $\wp$ fonksiyonunun mertebesini kullanın. @alg:conf-schwarz-christoffel içindeki bir dikdörtgeni yarı düzleme gönderen dönüşümle karşılaştırın.
 :::
 
 ::: exercise exr:ell-group-law {level=4 source=mckeanmoll1997}

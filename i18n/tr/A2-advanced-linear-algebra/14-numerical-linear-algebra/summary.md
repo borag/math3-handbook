@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Kayan noktalı sayılarla yapılan her gerçek işlem, en çok $u = \varepsilon_{\mathrm{mach}} / 2$ bağıl hata dışında kesindir (@def:nla-machine-epsilon, @eq:nla-model). Bu türden $n$ çarpanın çarpımı $\gamma_n = nu / (1 - nu)$ sabitini verir (@lem:nla-gamma) ve bir iç çarpımın hatası $\gamma_n \sum \lvert x_i y_i \rvert$ olur (@prop:nla-dot).
+- Kayan noktalı sayılarla yapılan her gerçek işlem, en çok $u = \varepsilon_{\mathrm{mach}} / 2$ bağıl hata farkıyla kesindir (@def:nla-machine-epsilon, @eq:nla-model). Bu türden $n$ çarpanın çarpımı $\gamma_n = nu / (1 - nu)$ sabitini verir (@lem:nla-gamma) ve bir iç çarpımın hatası $\gamma_n \sum \lvert x_i y_i \rvert$ olur (@prop:nla-dot).
 - Bir algoritmanın cevabı, gerçek verilere bağıl olarak küçük bir uzaklıktaki veriler için kesin cevap ise algoritma geriye doğru kararlıdır (@def:nla-backward-stable). O zaman ileri hata en çok yaklaşık $\kappa$ çarpı geri hata kadardır (@eq:nla-rule).
 - Householder QR geriye doğru kararlıdır (@prop:nla-householder-stable). Kısmi pivotlamalı yok etme, uygulamada küçük olan $\rho_n \le 2^{n - 1}$ büyüme çarpanı payıyla geriye doğru kararlıdır (@prop:nla-growth).
 - Her kare matris, bir üst Hessenberg matrisine ortogonal olarak benzerdir (@thm:nla-hessenberg) ve kaydırmalı bir QR adımı bu biçimi ve özdeğerleri korur (@thm:nla-qr-step).

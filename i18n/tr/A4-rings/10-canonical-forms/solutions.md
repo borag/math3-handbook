@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:canf-presentation
 1. $xI - A = \begin{pmatrix} x - 1 & -1 \\ 0 & x - 1 \end{pmatrix}$. $-1$ elemanı tersinirdir ve determinant $(x - 1)^2$'dir, bu yüzden Smith normal biçimi $\operatorname{diag}(1, (x - 1)^2)$'dir.
 2. $K$ alt modülüne göre $x e_1 \equiv Ae_1 = 2e_1$, dolayısıyla $x^2 e_1 \equiv 4 e_1$ ve $x e_2 \equiv 3 e_2$. Böylece $x^2 e_1 + x e_2 \equiv (4, 3)$.
-3. Köşegen elemanların çarpımı, $\det(xI - A) = \chi_A$ polinomunun bir birimle çarpımıdır. $\chi_A$, $n$ dereceli monik bir polinom olduğundan $0$ değildir.
+3. Köşegen elemanların çarpımı, $\det(xI - A) = \chi_A$ polinomunun tersinir bir elemanla çarpımıdır. $\chi_A$, $n$ dereceli monik bir polinom olduğundan $0$ değildir.
 :::
 
 ::: answer chk:canf-rational
@@ -126,7 +126,7 @@ Büyüklüklerin toplamı $16 = 2^4$'tür. Tersinir sınıflar $I$, $J_2(1)$ ve 
 
 ::: solution exr:canf-presentation-dimension
 1. @thm:canf-presentation ispatı, her $f$'in $K$ alt modülüne göre sabit bir sütuna denk olduğunu gösterir. Böylece $e_1, \dots, e_n$'nin sınıfları $F[x]^n / K$'yı $F$ üzerinde gerer.
-2. $K \subseteq \ker \varepsilon$ olduğundan $\varepsilon$, doğrusal bir $\bar\varepsilon: F[x]^n / K \to V_A$ dönüşümü belirler; $\varepsilon$ örten olduğu için bu dönüşüm de örtendir. Kaynağın boyutu en çok $n$'dir, hedefin boyutu $n$'dir. Böylece $\bar\varepsilon$ bire bir örtendir ve $\ker \varepsilon = K$.
+2. $K \subseteq \ker \varepsilon$ olduğundan $\varepsilon$, doğrusal bir $\bar\varepsilon: F[x]^n / K \to V_A$ dönüşümü belirler; $\varepsilon$ örten olduğu için bu dönüşüm de örtendir. Kaynağın boyutu en çok $n$'dir, hedefin boyutu $n$'dir. Böylece $\bar\varepsilon$ birebir örtendir ve $\ker \varepsilon = K$.
 3. $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ Smith normal biçimiyle $F[x]^n / K \cong \bigoplus F[x]/(d_i)$ olur ve boyutu $\sum \deg d_i = \deg \det(xI - A) = n$'dir.
 :::
 

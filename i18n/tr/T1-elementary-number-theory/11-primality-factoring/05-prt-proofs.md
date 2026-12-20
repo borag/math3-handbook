@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadarki testler bir sayının bileşik olduğunu ispatlar. $n$ sayısının asal olduğunu ispatlamak için mertebesi $n - 1$ olan bir birimsel eleman bulmak yeter, çünkü o zaman $1, \dots, n - 1$ sayılarının hepsi birimsel elemandır. Bölüm 2'deki mertebeler, $n - 1$ sayısının çarpanları bilindiğinde bunu kontrol eder.
+Şimdiye kadarki testler bir sayının bileşik olduğunu ispatlar. $n$ sayısının asal olduğunu ispatlamak için mertebesi $n - 1$ olan bir tersinir eleman bulmak yeter, çünkü o zaman $1, \dots, n - 1$ sayılarının hepsi tersinir elemandır. Bölüm 2'deki mertebeler, $n - 1$ sayısının çarpanları bilindiğinde bunu kontrol eder.
 
 ## Lucas ve Pocklington
 
@@ -15,7 +15,7 @@ $n \geq 2$ olsun ve $a$, $a^{n-1} \equiv 1 \pmod n$ koşulunu ve $n - 1$ sayıs�
 :::
 
 ::: proof
-İlk denklik $a$ sayısını bir birimsel eleman yapar. @prop:ord-divides gereğince mertebesi $n - 1$ sayısını böler ama $(n - 1)/q$ sayılarının hiçbirini bölmez, dolayısıyla @prop:ord-test önermesindeki gibi mertebe $n - 1$'dir. Mertebe, @prop:euler-theorem gereğince $\varphi(n)$ sayısını da böler, bu yüzden $n - 1 \leq \varphi(n)$ olur. O zaman $1 \leq k \leq n - 1$ olan her $k$ sayısı $n$ ile aralarında asaldır ve $n$ asaldır.
+İlk denklik $a$ sayısını bir tersinir eleman yapar. @prop:ord-divides gereğince mertebesi $n - 1$ sayısını böler ama $(n - 1)/q$ sayılarının hiçbirini bölmez, dolayısıyla @prop:ord-test önermesindeki gibi mertebe $n - 1$'dir. Mertebe, @prop:euler-theorem gereğince $\varphi(n)$ sayısını da böler, bu yüzden $n - 1 \leq \varphi(n)$ olur. O zaman $1 \leq k \leq n - 1$ olan her $k$ sayısı $n$ ile aralarında asaldır ve $n$ asaldır.
 :::
 
 Bu, Lucas'ın 1876'da verdiği **Lucas testi**dir (Lucas's test) [@lucas1878]. Testte $n - 1$ sayısının asal çarpanları gerekir. Bu çarpanlar, $k \cdot 2^m + 1$ gibi onlara sahip olacak biçimde kurulmuş sayılar için bilinir. Kısmi bir çarpanlara ayırma yeterlidir.
@@ -93,7 +93,7 @@ Lucas-Lehmer testi. Solda: 127 kalandan oluşan bir çember üzerine çizilmiş,
 Robinson'ın 1952'de bir bilgisayarla $M_{521}$ sayısını bulmasından beri, @fig:prt-record-primes içindeki resmin gösterdiği gibi rekor asalların çoğu bu testle bulunan Mersenne asalları olmuştur. Büyük İnternet Mersenne Asalı Araması (GIMPS) testi 1996'dan beri çalıştırmaktadır. Ekim 2024'te Luke Durant, 41 024 320 basamaklı $M_{136279841}$ sayısını buldu [@gimps].
 
 ::: figure fig:prt-record-primes {fig=t1-prt-record-primes width=0.85}
-Bilinen en büyük asalın rakam sayısı, 1952'den 2024'e kadar, logaritmik ölçekte. Biri dışında bütün rekorlar Mersenne asallarıdır; istisna, 1989'daki $391\,581 \cdot 2^{216193} - 1$ sayısıdır. Kasım 1996'daki $M_{1398269}$ ile başlayan, GIMPS'in bulduğu rekorlar ikinci renktedir.
+Bilinen en büyük asalın basamak sayısı, 1952'den 2024'e kadar, logaritmik ölçekte. Biri dışında bütün rekorlar Mersenne asallarıdır; istisna, 1989'daki $391\,581 \cdot 2^{216193} - 1$ sayısıdır. Kasım 1996'daki $M_{1398269}$ ile başlayan, GIMPS'in bulduğu rekorlar ikinci renktedir.
 :::
 
 ## Polinom zamanda asallık

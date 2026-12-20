@@ -143,7 +143,7 @@ Burada çarpım kuralı (@thm:det-product) uygulanır. Birinci çarpanın son s�
 
 ::: solution exr:talg-clifford1878
 1. Bir $e_i$ üreteci $e_{123}$'ün öteki iki çarpanından geçer, bu yüzden $e_i w = w e_i$ ve $w$ merkezîdir. @eq:talg-blade eşitliğinden $w^2 = (-1)^3(-1)^3 = 1$. Sonra $u_\pm^2 = (1 \pm 2w + 1)/4 = u_\pm$, $u_+ + u_- = 1$ ve $u_+ u_- = (1 - w^2)/4 = 0$.
-2. $i^2 = e_{23}^2 = -1$, $j^2 = e_{13}^2 = -1$ ve $k^2 = -1$. Ayrıca $ij = e_2 e_3 e_3 e_1 = -e_2 e_1 = e_{12} = k$, bu yüzden $ijk = k^2 = -1$. Bu kurallar @eq:rng-hamilton-rules eşitliğini verir. Yani $a + bi + cj + dk \mapsto a + be_{23} + ce_3e_1 + de_{12}$ bir $\mathbb{H} \to C^0$ homomorfizmasıdır. $1, e_{23}, e_{13}, e_{12}$, $C^0$'ın tabanı olduğundan bu dönüşüm bire bir ve örtendir.
+2. $i^2 = e_{23}^2 = -1$, $j^2 = e_{13}^2 = -1$ ve $k^2 = -1$. Ayrıca $ij = e_2 e_3 e_3 e_1 = -e_2 e_1 = e_{12} = k$, bu yüzden $ijk = k^2 = -1$. Bu kurallar @eq:rng-hamilton-rules eşitliğini verir. Yani $a + bi + cj + dk \mapsto a + be_{23} + ce_3e_1 + de_{12}$ bir $\mathbb{H} \to C^0$ homomorfizmasıdır. $1, e_{23}, e_{13}, e_{12}$, $C^0$'ın tabanı olduğundan bu dönüşüm birebir ve örtendir.
 3. $u_\pm$, $u_+ + u_- = 1$ olan merkezî idempotentler olduğundan dönüşüm bir cebir izomorfizmasıdır. Tek bıçaklar, çift bıçakların $w$ ile çarpımının $\pm$ katlarıdır ve $wu_\pm = \pm u_\pm$, bu yüzden $x \mapsto xu_\pm$, $C^0$'ı $Cu_\pm$ üzerine götürür. Boyutlar en çok $4$'tür ve toplamları $8$'dir, bu yüzden $C^0 \cong Cu_\pm$ ve $C \cong \mathbb{H} \times \mathbb{H}$.
 :::
 

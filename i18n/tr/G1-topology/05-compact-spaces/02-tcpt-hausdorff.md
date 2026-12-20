@@ -62,18 +62,18 @@ $\mathcal{V}$, birleşimi $f(K)$'yi içeren $Y$'nin açık kümelerinden oluşan
 
 Demek ki kompakt bir uzaydan $\mathbb{R}$'ye giden sürekli bir dönüşüm sınırlıdır ve @thm:mcont-extreme-value teoremindeki gibi bir en büyük ve bir en küçük değeri vardır. Görüntüsü $\mathbb{R}$'nin kompakt bir alt kümesidir, dolayısıyla kapalı ve sınırlıdır. Bu üç teorem, N3'ün metrik uzaylar için @thm:mcont-compact-bijection olarak ispatladığı sonucu verir.
 
-::: theorem thm:tcpt-homeomorphism (Kompakt bir uzaydan bire bir örten dönüşümler)
-$X$ kompakt, $Y$ bir Hausdorff uzayı ve $f \colon X \to Y$ sürekli olsun. O zaman $f$ bir kapalı dönüşümdür. $f$ bire bir örten ise homeomorfizmadır.
+::: theorem thm:tcpt-homeomorphism (Kompakt bir uzaydan birebir örten dönüşümler)
+$X$ kompakt, $Y$ bir Hausdorff uzayı ve $f \colon X \to Y$ sürekli olsun. O zaman $f$ bir kapalı dönüşümdür. $f$ birebir örten ise homeomorfizmadır.
 :::
 
 ::: proof
-$F \subseteq X$ kapalı olsun. O zaman @thm:tcpt-closed-subset gereğince $F$ kompakttır, @thm:tcpt-image gereğince $f(F)$ kompakttır ve @thm:tcpt-compact-closed gereğince kapalıdır. $f$ bire bir örten ise ters dönüşüm $g$, her kapalı $F$ için $g^{-1}(F) = f(F)$ eşitliğini sağlar. Yani $g$ süreklidir ve $f$ bir homeomorfizmadır.
+$F \subseteq X$ kapalı olsun. O zaman @thm:tcpt-closed-subset gereğince $F$ kompakttır, @thm:tcpt-image gereğince $f(F)$ kompakttır ve @thm:tcpt-compact-closed gereğince kapalıdır. $f$ birebir örten ise ters dönüşüm $g$, her kapalı $F$ için $g^{-1}(F) = f(F)$ eşitliğini sağlar. Yani $g$ süreklidir ve $f$ bir homeomorfizmadır.
 :::
 
-Bu teorem, iki uzayın homeomorf olduğunu ispatlamanın yaygın bir yoludur. Örneğin $t \mapsto (\cos 2\pi t, \sin 2\pi t)$ ile verilen $[0, 1] \to S^1$ dönüşümü $0$ ile $1$'i aynı noktaya götürür ve $[0, 1]/\{0, 1\}$ bölümünden $S^1$ üzerine sürekli bir bire bir örten dönüşüm verir. Bölüm, $[0, 1]$'in sürekli görüntüsü olarak kompakttır ve $S^1$ bir Hausdorff uzayıdır, bu yüzden ikisi homeomorftur. Her iki koşul da önemlidir. Ayrık topolojili $[0, 1]$ aralığından olağan topolojili $[0, 1]$ aralığına giden birim dönüşüm, bir Hausdorff uzayı üzerine sürekli bir bire bir örten dönüşümdür. Bu dönüşüm homeomorfizma değildir, çünkü ayrık uzay kompakt değildir.
+Bu teorem, iki uzayın homeomorf olduğunu ispatlamanın yaygın bir yoludur. Örneğin $t \mapsto (\cos 2\pi t, \sin 2\pi t)$ ile verilen $[0, 1] \to S^1$ dönüşümü $0$ ile $1$'i aynı noktaya götürür ve $[0, 1]/\{0, 1\}$ bölümünden $S^1$ üzerine sürekli bir birebir örten dönüşüm verir. Bölüm, $[0, 1]$'in sürekli görüntüsü olarak kompakttır ve $S^1$ bir Hausdorff uzayıdır, bu yüzden ikisi homeomorftur. Her iki koşul da önemlidir. Ayrık topolojili $[0, 1]$ aralığından olağan topolojili $[0, 1]$ aralığına giden birim dönüşüm, bir Hausdorff uzayı üzerine sürekli bir birebir örten dönüşümdür. Bu dönüşüm homeomorfizma değildir, çünkü ayrık uzay kompakt değildir.
 
 ::: check chk:tcpt-hausdorff
 1. Şu uzaylardan hangileri Hausdorff uzayıdır: $\mathbb{Q}$, Sierpiński uzayı, sayılabilir tümleyenler topolojisiyle $\mathbb{R}$?
 2. İki orijinli $L$ doğrusunda $K = q([-1, 1] \times \{ 1 \})$ kümesinin kompakt olduğunu ve $0_2$ noktasının kapanışında yer aldığını gösterin. Yani $K$ kapalı değildir.
-3. $[0, 1)$ aralığından $S^1$ üzerine sürekli bir bire bir örten dönüşüm bulun. Burada @thm:tcpt-homeomorphism neden uygulanamaz?
+3. $[0, 1)$ aralığından $S^1$ üzerine sürekli bir birebir örten dönüşüm bulun. Burada @thm:tcpt-homeomorphism neden uygulanamaz?
 :::

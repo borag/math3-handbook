@@ -25,7 +25,7 @@ $L/K$ Galois olsun ve $\mathcal{E}$, $E/K$ sonlu Galois olan ara cisimler $E$'ni
 
 2. Bu, @prop:ftgt-compositum önermesinin 2. maddesidir.
 
-3. $E$'yi bir $f \in K[x]$ polinomunun parçalanma cismi olarak yazın. O zaman $\sigma$, $f$'nin $L$ içindeki köklerini permüte eder, dolayısıyla $\sigma(E) \subseteq E$. Sonlu boyutlu $E$ uzayından kendisine giden bire bir $K$-doğrusal dönüşüm örtendir.
+3. $E$'yi bir $f \in K[x]$ polinomunun parçalanma cismi olarak yazın. O zaman $\sigma$, $f$'nin $L$ içindeki köklerini permüte eder, dolayısıyla $\sigma(E) \subseteq E$. Sonlu boyutlu $E$ uzayından kendisine giden birebir $K$-doğrusal dönüşüm örtendir.
 :::
 
 Madde 3 gereğince kısıtlama, her $E \in \mathcal{E}$ için bir $\operatorname{Gal}(L/K) \to \operatorname{Gal}(E/K)$ homomorfizması verir. $\mathcal{E}$'yi kapsamayla sıralayın. Madde 2 gereğince bu bir yönlendirilmiş kümedir ve $E \subseteq E'$ için kısıtlama $\operatorname{Gal}(E'/K) \to \operatorname{Gal}(E/K)$ dönüşümlerini verir.

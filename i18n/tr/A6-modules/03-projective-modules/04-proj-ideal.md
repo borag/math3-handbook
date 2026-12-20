@@ -37,7 +37,7 @@ $R = \mathbb{Z}[\sqrt{-5}]$ ve $I = (2, 1 + \sqrt{-5})$ olsun.
 
 2. $I$'nın herhangi iki elemanı $x, y$ için $y \cdot x - x \cdot y = 0$ olur. Bu, $R$ içinde $y$ ve $-x$ katsayılı bir bağıntıdır. Bu yüzden $I$'nın iki farklı elemanı aynı tabanda bulunamaz ve $I$'nın bir tabanı en çok bir elemanlıdır. $I \neq 0$ olduğundan taban tek bir $\alpha$ elemanından oluşurdu. O zaman $I = R\alpha$ esas olurdu, oysa esas değildir.
 
-3. $(r, s) \in \ker \psi$ olsun, yani $2r = -(1 + \sqrt{-5})s$. $(r, s) \mapsto s$ dönüşümü $\ker \psi$ üzerinde bire birdir, çünkü $R$ bir bölge olduğundan $r$, $s$ ile belirlenir. Görüntüsü, $(1 + \sqrt{-5})s \in 2R$ olan $s$ elemanlarının kümesidir. $s = a + b\sqrt{-5}$ için $(1 + \sqrt{-5})s = (a - 5b) + (a + b)\sqrt{-5}$ çarpımı ancak ve ancak $a + b$ ve $a - 5b = (a + b) - 6b$ çiftse, yani @eq:proj-ideal gereğince $s \in I$ ise $2R$ içindedir. Böylece $\ker \psi \cong I$ ve madde 1 gereğince $R^2 \cong I \oplus I$ olur.
+3. $(r, s) \in \ker \psi$ olsun, yani $2r = -(1 + \sqrt{-5})s$. $(r, s) \mapsto s$ dönüşümü $\ker \psi$ üzerinde birebirdir, çünkü $R$ bir bölge olduğundan $r$, $s$ ile belirlenir. Görüntüsü, $(1 + \sqrt{-5})s \in 2R$ olan $s$ elemanlarının kümesidir. $s = a + b\sqrt{-5}$ için $(1 + \sqrt{-5})s = (a - 5b) + (a + b)\sqrt{-5}$ çarpımı ancak ve ancak $a + b$ ve $a - 5b = (a + b) - 6b$ çiftse, yani @eq:proj-ideal gereğince $s \in I$ ise $2R$ içindedir. Böylece $\ker \psi \cong I$ ve madde 1 gereğince $R^2 \cong I \oplus I$ olur.
 :::
 
 Madde 2'nin ispatı, değişmeli bir bölgenin sıfırdan farklı her ideali için çalışır: böyle bir ideal ancak ve ancak esas ise serbesttir. Yani bir bölgenin esas olmayan idealleri hiçbir zaman serbest değildir ve teorem, bazılarının yine de projektif olduğunu gösterir.

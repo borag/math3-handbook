@@ -37,15 +37,15 @@ Kontravaryant kuvvet kümesi funktörü $\mathcal{P} \colon \mathsf{Set}^{\mathr
 :::
 
 ::: proof
-Her $\alpha_X$ bire bir örtendir. Tersi, bir $S$ alt kümesini, $S$ üzerinde $1$ ve $S$ dışında $0$ olan gösterge fonksiyonuna gönderir. Doğallık için $f \colon Y \to X$ ve $\chi \colon X \to \{0, 1\}$ alın. O zaman
+Her $\alpha_X$ birebir örtendir. Tersi, bir $S$ alt kümesini, $S$ üzerinde $1$ ve $S$ dışında $0$ olan gösterge fonksiyonuna gönderir. Doğallık için $f \colon Y \to X$ ve $\chi \colon X \to \{0, 1\}$ alın. O zaman
 $$ \alpha_Y(\chi \circ f) = (\chi \circ f)^{-1}(1) = f^{-1}(\chi^{-1}(1)) = \mathcal{P}(f)(\alpha_X(\chi)) . $$
 Böylece $f$'nin karesi değişmelidir ve $\alpha$ bir doğal izomorfizmadır (@def:fnt-natural-iso).
 :::
 
-@fig:yon-representable içindeki resim bu bire bir örten fonksiyonu üç elemanlı bir küme için çizer. Aynı ispat uzaylar için de işler, tek bir değişiklikle: iki noktalı kümeye, ancak ve ancak $\chi^{-1}(1)$ açık ise $\chi$'nin sürekli olduğu bir topoloji gerekir. Açık kümeleri $\varnothing$, $\{1\}$ ve $S$ olan Sierpiński uzayı $S = \{0, 1\}$ (G1, @ex:tsp-five) bu uzaydır.
+@fig:yon-representable içindeki resim bu birebir örten fonksiyonu üç elemanlı bir küme için çizer. Aynı ispat uzaylar için de işler, tek bir değişiklikle: iki noktalı kümeye, ancak ve ancak $\chi^{-1}(1)$ açık ise $\chi$'nin sürekli olduğu bir topoloji gerekir. Açık kümeleri $\varnothing$, $\{1\}$ ve $S$ olan Sierpiński uzayı $S = \{0, 1\}$ (G1, @ex:tsp-five) bu uzaydır.
 
 ::: figure fig:yon-representable {fig=f6-yon-representable width=0.85}
-$X = \{1, 2, 3\}$ için @prop:yon-power-set önermesindeki bire bir örten fonksiyon. Solda: $X$'in sekiz alt kümesi, kapsamaya göre sıralı. Sağda: her biri $\chi(1)\chi(2)\chi(3)$ kelimesi olarak yazılmış sekiz $\chi \colon X \to \{0, 1\}$ fonksiyonu, $\chi^{-1}(1)$ alt kümesinin yerinde. Program, $\chi \mapsto \chi^{-1}(1)$ fonksiyonunun bire bir örten olduğunu ve doğal olduğunu kontrol eder: en çok üç elemanlı kümeler arasındaki bütün $f$ fonksiyonları için $(\chi \circ f)^{-1}(1) = f^{-1}(\chi^{-1}(1))$.
+$X = \{1, 2, 3\}$ için @prop:yon-power-set önermesindeki birebir örten fonksiyon. Solda: $X$'in sekiz alt kümesi, kapsamaya göre sıralı. Sağda: her biri $\chi(1)\chi(2)\chi(3)$ kelimesi olarak yazılmış sekiz $\chi \colon X \to \{0, 1\}$ fonksiyonu, $\chi^{-1}(1)$ alt kümesinin yerinde. Program, $\chi \mapsto \chi^{-1}(1)$ fonksiyonunun birebir örten olduğunu ve doğal olduğunu kontrol eder: en çok üç elemanlı kümeler arasındaki bütün $f$ fonksiyonları için $(\chi \circ f)^{-1}(1) = f^{-1}(\chi^{-1}(1))$.
 :::
 
 ::: proposition prop:yon-sierpinski (Açık kümeler, Sierpiński uzayına giden fonksiyonlardır)
@@ -53,7 +53,7 @@ $\mathsf{Top}$ üzerindeki açık kümelerin $\mathcal{T}$ ön demeti, Sierpińs
 :::
 
 ::: proof
-$\chi \colon X \to S$ herhangi bir fonksiyon olsun. $\varnothing$ ve $S$ açık kümelerinin ters görüntüleri $\varnothing$ ve $X$'tir ve bunlar açıktır. Dolayısıyla ancak ve ancak $\chi^{-1}(1)$ açık ise $\chi$ süreklidir. Bu yüzden $\chi \mapsto \chi^{-1}(1)$, $X \to S$ sürekli dönüşümlerinden $X$'in açık kümelerine bire bir örten bir fonksiyondur ve tersi, $U$'nun gösterge fonksiyonudur. Doğallık, @prop:yon-power-set ispatındaki hesaptır.
+$\chi \colon X \to S$ herhangi bir fonksiyon olsun. $\varnothing$ ve $S$ açık kümelerinin ters görüntüleri $\varnothing$ ve $X$'tir ve bunlar açıktır. Dolayısıyla ancak ve ancak $\chi^{-1}(1)$ açık ise $\chi$ süreklidir. Bu yüzden $\chi \mapsto \chi^{-1}(1)$, $X \to S$ sürekli dönüşümlerinden $X$'in açık kümelerine birebir örten bir fonksiyondur ve tersi, $U$'nun gösterge fonksiyonudur. Doğallık, @prop:yon-power-set ispatındaki hesaptır.
 :::
 
 @fig:yon-sierpinski içindeki resim, üç noktalı bir uzayı ve onun bir açık kümesini $S$'ye giden bir fonksiyon olarak gösterir.
@@ -65,7 +65,7 @@ Solda: açık kümeleri $\varnothing$, $\{a\}$, $\{a, b\}$ ve $X$ olan $X = \{a,
 Temsil edilebilir funktörler kovaryant funktörler arasında da ön demetler arasındaki kadar yaygındır. Sonraki örnekte madde 1, 2 ve 3 kovaryant funktörlerdir, madde 4 ise bir ön demettir.
 
 ::: example ex:yon-representable (Temsil edilebilir funktörler)
-1. *Gruplar.* Unutkan funktör $U \colon \mathsf{Grp} \to \mathsf{Set}$, $\mathbb{Z}$ ile temsil edilir. $\operatorname{Hom}(\mathbb{Z}, G) \to U(G)$, $\varphi \mapsto \varphi(1)$ fonksiyonu bire bir örtendir, çünkü bir $\varphi$ homomorfizması $\varphi(1)$ ile belirlenir ve her $g \in G$, $n \mapsto g^n$ homomorfizmasını verir. Bu fonksiyon doğaldır, çünkü her $\psi \colon G \to G'$ homomorfizması için $\psi(\varphi(1)) = (\psi \circ \varphi)(1)$ olur.
+1. *Gruplar.* Unutkan funktör $U \colon \mathsf{Grp} \to \mathsf{Set}$, $\mathbb{Z}$ ile temsil edilir. $\operatorname{Hom}(\mathbb{Z}, G) \to U(G)$, $\varphi \mapsto \varphi(1)$ fonksiyonu birebir örtendir, çünkü bir $\varphi$ homomorfizması $\varphi(1)$ ile belirlenir ve her $g \in G$, $n \mapsto g^n$ homomorfizmasını verir. Bu fonksiyon doğaldır, çünkü her $\psi \colon G \to G'$ homomorfizması için $\psi(\varphi(1)) = (\psi \circ \varphi)(1)$ olur.
 2. *Halkalar.* Unutkan funktör $\mathsf{CRing} \to \mathsf{Set}$, $\varphi \mapsto \varphi(x)$ ile $\mathbb{Z}[x]$ tarafından temsil edilir. Bir $R$ değişmeli halkası için tek bir $\mathbb{Z} \to R$ homomorfizması vardır ve A4, @prop:pring-universal bunu her $r \in R$ için $x \mapsto r$ olan bir homomorfizmaya tek bir biçimde genişletir.
 3. *Uzaylar.* Unutkan funktör $\mathsf{Top} \to \mathsf{Set}$, $f \mapsto f(\ast)$ ile tek noktalı $\{\ast\}$ uzayı tarafından temsil edilir. Tek noktalı bir uzaydan çıkan her fonksiyon süreklidir.
 4. *Doğrusal formlar.* Dual uzay, $\mathsf{Vect}_K$ üzerinde bir küme ön demeti olarak $\operatorname{Hom}(-, K)$'dir, çünkü $V$ üzerindeki bir doğrusal form, bir $V \to K$ doğrusal dönüşümüdür. Dolayısıyla onu $K$ temsil eder ve $\alpha$ birimdir.
@@ -74,11 +74,11 @@ Temsil edilebilir funktörler kovaryant funktörler arasında da ön demetler ar
 Sonraki örnek, iki değişkenli bir polinom halkasının bölümünü gerektirir. $\mathbb{Z}[x, x^{-1}]$, $\mathbb{Z}[x, y]/(xy - 1)$ halkası olsun. Bu halkada $y$'nin sınıfı, $x$'in sınıfının tersidir.
 
 ::: proposition prop:yon-ring-units (Tersinir elemanlar temsil edilebilirdir)
-Bir $R$ halkasını tersinir elemanlarının $R^{\times}$ kümesine (A4, @def:rng-unit) ve bir homomorfizmayı onun kısıtlamasına gönderen $\mathsf{CRing} \to \mathsf{Set}$ funktörü, $\mathbb{Z}[x, x^{-1}]$ ile temsil edilir. Bire bir örten fonksiyon, $\varphi$'yi $\varphi(x)$'e gönderir.
+Bir $R$ halkasını tersinir elemanlarının $R^{\times}$ kümesine (A4, @def:rng-unit) ve bir homomorfizmayı onun kısıtlamasına gönderen $\mathsf{CRing} \to \mathsf{Set}$ funktörü, $\mathbb{Z}[x, x^{-1}]$ ile temsil edilir. Birebir örten fonksiyon, $\varphi$'yi $\varphi(x)$'e gönderir.
 :::
 
 ::: proof
-Bir homomorfizma $1$'i korur, dolayısıyla tersi $b$ olan bir $a$ tersinir elemanını, tersi $\varphi(b)$ olan bir $\varphi(a)$ tersinir elemanına gönderir. Yani funktör iyi tanımlıdır. A4, @prop:rquo-universal gereğince bir $\mathbb{Z}[x, y]/(xy - 1) \to R$ homomorfizması, çekirdeği $xy - 1$'i içeren bir $\Phi \colon \mathbb{Z}[x, y] \to R$ homomorfizmasıyla aynı şeydir. A4, @prop:pring-universal önce $\mathbb{Z}[x]$'e, sonra $\mathbb{Z}[x][y]$'ye uygulanırsa böyle bir $\Phi$, $R$ içinde $ab = 1$ olan bir $(a, b) = (\Phi(x), \Phi(y))$ ikilisiyle aynı şeydir. Bir tersinir elemanın tek bir tersi vardır, dolayısıyla bu ikililer $R$'nin $a$ tersinir elemanlarıyla eşleşir. Bire bir örten fonksiyon doğaldır, çünkü bir $R \to R'$ homomorfizması $a$ üzerine iki tarafta da aynı biçimde etki eder.
+Bir homomorfizma $1$'i korur, dolayısıyla tersi $b$ olan bir $a$ tersinir elemanını, tersi $\varphi(b)$ olan bir $\varphi(a)$ tersinir elemanına gönderir. Yani funktör iyi tanımlıdır. A4, @prop:rquo-universal gereğince bir $\mathbb{Z}[x, y]/(xy - 1) \to R$ homomorfizması, çekirdeği $xy - 1$'i içeren bir $\Phi \colon \mathbb{Z}[x, y] \to R$ homomorfizmasıyla aynı şeydir. A4, @prop:pring-universal önce $\mathbb{Z}[x]$'e, sonra $\mathbb{Z}[x][y]$'ye uygulanırsa böyle bir $\Phi$, $R$ içinde $ab = 1$ olan bir $(a, b) = (\Phi(x), \Phi(y))$ ikilisiyle aynı şeydir. Bir tersinir elemanın tek bir tersi vardır, dolayısıyla bu ikililer $R$'nin $a$ tersinir elemanlarıyla eşleşir. Birebir örten fonksiyon doğaldır, çünkü bir $R \to R'$ homomorfizması $a$ üzerine iki tarafta da aynı biçimde etki eder.
 :::
 
 Her örnekte temsil, tek bir elemanla belirlenir. $\mathcal{P}$ için bu, birim fonksiyonun görüntüsü olan $\{0, 1\}$ içindeki $\{1\}$ alt kümesidir. Gruplar üzerindeki $U$ için $1 \in \mathbb{Z}$, tersinir elemanlar için ise $x$'tir. Sonraki kısımdaki Yoneda lemması bunun hep böyle olduğunu gösterir.
@@ -86,5 +86,5 @@ Her örnekte temsil, tek bir elemanla belirlenir. $\mathcal{P}$ için bu, birim 
 ::: check chk:yon-representable
 1. $\mathsf{Set}$ üzerindeki $X \mapsto \mathcal{P}(X) \times \mathcal{P}(X)$ ön demetinin dört elemanlı bir küme tarafından temsil edildiğini gösterin.
 2. Paralel çift üzerindeki bir ön demetin çizgesinde, $\operatorname{Hom}(-, 0)$ ve $\operatorname{Hom}(-, 1)$ için köşeler ve ayrıtlar nelerdir?
-3. @prop:yon-power-set önermesindeki bire bir örten fonksiyonda $\{0, 1\}$'in birim fonksiyonuna hangi alt küme karşılık gelir? @prop:yon-sierpinski önermesindeki bire bir örten fonksiyonda $S$'nin birim fonksiyonuna hangi açık küme karşılık gelir?
+3. @prop:yon-power-set önermesindeki birebir örten fonksiyonda $\{0, 1\}$'in birim fonksiyonuna hangi alt küme karşılık gelir? @prop:yon-sierpinski önermesindeki birebir örten fonksiyonda $S$'nin birim fonksiyonuna hangi açık küme karşılık gelir?
 :::

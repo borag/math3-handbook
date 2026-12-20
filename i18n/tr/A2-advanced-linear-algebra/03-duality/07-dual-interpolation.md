@@ -13,13 +13,13 @@ Bu kısımda dualiteyi iki somut iş için kullanırız. Birincisi, bir doğrusa
 N2, $\mathbb{R}^n$'nin orijininden geçen bir [[hyperplane>|hiperdüzlem]]i, $a \neq 0$ olmak üzere tek bir $a \cdot x = 0$ denkleminin çözümlerinin kümesi olarak tanımlar. Bu bölümün diliyle bu küme, sıfırdan farklı bir fonksiyonelin çekirdeğidir. Bu betimleme her vektör uzayında işe yarar.
 
 ::: proposition prop:dual-hyperplane (Hiperdüzlemler fonksiyonellerin çekirdekleridir)
-$H$, $V$'nin bir alt uzayı olsun. O zaman $H$, ancak ve ancak eş boyutu 1 ise sıfırdan farklı bir fonksiyonelin çekirdeğidir. Sıfırdan farklı iki fonksiyonelin çekirdekleri, ancak ve ancak her biri ötekinin sıfırdan farklı bir katıysa aynıdır.
+$H$, $V$'nin bir alt uzayı olsun. O zaman $H$, ancak ve ancak koboyutu 1 ise sıfırdan farklı bir fonksiyonelin çekirdeğidir. Sıfırdan farklı iki fonksiyonelin çekirdekleri, ancak ve ancak her biri ötekinin sıfırdan farklı bir katıysa aynıdır.
 :::
 
 ::: proof
-$\varphi \neq 0$ ise @sec:dual-functionals kısmında gösterildiği gibi $V / \ker \varphi \cong F$ olur, dolayısıyla $\ker \varphi$'nin eş boyutu 1'dir. Tersine, $V/H$'nin boyutu 1 ise bir $\lambda \colon V/H \to F$ izomorfizması seçin. $q \colon V \to V/H$ bölüm dönüşümüyle $\varphi = \lambda \circ q$ fonksiyoneli sıfırdan farklıdır ve çekirdeği $H$'dir.
+$\varphi \neq 0$ ise @sec:dual-functionals kısmında gösterildiği gibi $V / \ker \varphi \cong F$ olur, dolayısıyla $\ker \varphi$'nin koboyutu 1'dir. Tersine, $V/H$'nin boyutu 1 ise bir $\lambda \colon V/H \to F$ izomorfizması seçin. $q \colon V \to V/H$ bölüm dönüşümüyle $\varphi = \lambda \circ q$ fonksiyoneli sıfırdan farklıdır ve çekirdeği $H$'dir.
 
-$\varphi$ ve $\psi$, çekirdekleri aynı $H$ olan, sıfırdan farklı iki fonksiyonel olsun ve $\varphi(v) \neq 0$ olacak biçimde bir $v$ seçin. O zaman $v \notin H$ olur ve $H$'nin eş boyutu 1 olduğundan $V = H + Fv$ olur. $\psi - \frac{\psi(v)}{\varphi(v)} \varphi$ fonksiyoneli $H$ üzerinde ve $v$'de sıfırdır, dolayısıyla sıfırdır. Burada $\psi(v) \neq 0$'dır, çünkü $v \notin \ker \psi$.
+$\varphi$ ve $\psi$, çekirdekleri aynı $H$ olan, sıfırdan farklı iki fonksiyonel olsun ve $\varphi(v) \neq 0$ olacak biçimde bir $v$ seçin. O zaman $v \notin H$ olur ve $H$'nin koboyutu 1 olduğundan $V = H + Fv$ olur. $\psi - \frac{\psi(v)}{\varphi(v)} \varphi$ fonksiyoneli $H$ üzerinde ve $v$'de sıfırdır, dolayısıyla sıfırdır. Burada $\psi(v) \neq 0$'dır, çünkü $v \notin \ker \psi$.
 :::
 
 ::: lean prop:dual-hyperplane

@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:tsp-subbases
 1. $(a, \infty)$ ışınlarının sonlu bir kesişimi yine böyle bir ışın ya da $\mathbb{R}$ olur. $(a_i, \infty)$ ışınlarının birleşimi, $a = \inf a_i$ olmak üzere $(a, \infty)$ ışını ya da $\mathbb{R}$ olur. Böylece açık kümeler $\varnothing$, $\mathbb{R}$ ve $(a, \infty)$ ışınlarıdır. Kapalı ışınlar için $[a, \infty) \cap (-\infty, a] = \{a\}$ olur, dolayısıyla her nokta açıktır ve topoloji ayrıktır.
-2. Evet. Tümleyeni, $0$ ile ardıl ordinallerin kümesidir. Bunların her biri izole bir noktadır, bu yüzden tümleyen açık kümelerin birleşimidir.
+2. Evet. Tümleyeni, $0$ ile ardıl ordinallerin kümesidir. Bunların her biri yalıtılmış bir noktadır, bu yüzden tümleyen açık kümelerin birleşimidir.
 3. $(1/2, 1)$ noktasına yakınsar. Hiçbir $(1/2, t)$ noktası $(1/2, 1)$'in üstünde değildir, bu yüzden $(1/2, 1)$'i içeren her açık küme, $(1/2, 1)$'den $q_1 > 1/2$ olan bir $q$'ya kadar olan noktaları içerir. $1/2 + 1/n < q_1$ olduğunda $(1/2 + 1/n, 0)$ noktası bunların arasında yer alır.
 :::
 

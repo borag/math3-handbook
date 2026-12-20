@@ -33,7 +33,7 @@ reviewed_by: ""
 ::: answer chk:cng-quadrilaterals
 1. $CD = 7$ ve $\angle C = 65^\circ$, @thm:cng-parallelogram ile.
 2. Köşegenler birbirini ikiye böler, bu yüzden yarılar 5, 5, 3 ve 3'tür.
-3. Her eşkenar dörtgen bir deltoittir, çünkü dört kenarı eşittir. Her deltoit eşkenar dörtgen değildir: $AB = AD = 2$ ve $CB = CD = 3$ olan bir deltoitin kenarları birbirine eşit değildir.
+3. Her eşkenar dörtgen bir deltoittir, çünkü dört kenarı eşittir. Her deltoit eşkenar dörtgen değildir: $AB = AD = 2$ ve $CB = CD = 3$ olan bir deltoidin kenarları birbirine eşit değildir.
 :::
 
 ::: solution exr:cng-name-parts

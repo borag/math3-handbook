@@ -22,7 +22,7 @@ $$ u(z) - g(\theta_0) = \frac{1}{2\pi} \int_{\theta - \pi}^{\theta + \pi} P_r(\t
 İntegrali bölün. $|t - \theta| < \delta$ olan yerde $|t - \theta_0| < 2\delta$ olur. $P_r > 0$ ve ortalaması $1$ olduğu için bu kısmın mutlak değeri en çok $\varepsilon$'dur. Geri kalan yerde $|g(t) - g(\theta_0)| \le 2M$ olur ve bu kısım en çok $2M \max_{\delta \le |s| \le \pi} P_r(s)$ kadardır. @prop:harm-kernel-properties önermesinin 3. maddesi gereğince, $r$, $1$'e yakınken bu değer $\varepsilon$'dan küçüktür. Böylece diskte $e^{i\theta_0}$'a yakın her $z$ için $|u(z) - g(\theta_0)| < 2\varepsilon$ olur. $g$'nin çember üzerindeki sürekliliğiyle birlikte bu, $u$'nun $e^{i\theta_0}$'da sürekli olduğunu gösterir.
 :::
 
-İspat, çekirdeğin yalnızca üç özelliğini kullanır. Ortalaması $1$ olan ve kütlesini $0$ civarında toplayan pozitif fonksiyonlardan oluşan bir aileye yaklaşık birim denir. N8, Fourier serileri kuramında başka yaklaşık birimlerle karşılaşır.
+İspat, çekirdeğin yalnızca üç özelliğini kullanır. Ortalaması $1$ olan ve kütlesini $0$ civarında toplayan pozitif fonksiyonlardan oluşan bir aileye yaklaşık birim denir. N8, Fourier serileri teorisinde başka yaklaşık birimlerle karşılaşır.
 
 ## Sıçramalı sınır değerleri
 

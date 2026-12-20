@@ -15,7 +15,7 @@ $x \mapsto x^2$ fonksiyonunun görüntü kümesinin h.s. olduğunu gösterin. So
 :::
 
 ::: exercise exr:cenum-injective {level=1}
-Her sonsuz h.s. kümenin, bire bir bir tam hesaplanabilir fonksiyonun görüntü kümesi olduğunu gösterin. Hangi h.s. kümeler böyle değildir?
+Her sonsuz h.s. kümenin, birebir bir tam hesaplanabilir fonksiyonun görüntü kümesi olduğunu gösterin. Hangi h.s. kümeler böyle değildir?
 :::
 
 ::: exercise exr:cenum-dlo {level=1}

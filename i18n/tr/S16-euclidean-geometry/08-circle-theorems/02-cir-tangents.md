@@ -80,7 +80,7 @@ $P$, merkezi $O$ olan bir çemberin dışında bir nokta olsun ve $P$'den çizil
 (c) $PO$ doğrusu, $AB$ kirişinin orta dikmesidir.
 :::
 
-@fig:cir-equal-tangents iki teğeti ve bunların yarıçaplarla oluşturduğu deltoiti gösteriyor.
+@fig:cir-equal-tangents iki teğeti ve bunların yarıçaplarla oluşturduğu deltoidi gösteriyor.
 
 ::: figure fig:cir-equal-tangents {fig=s16-cir-equal-tangents width=0.6}
 $P$'den çizilen teğetler çembere $A$ ve $B$'de değer. $OAP$ ve $OBP$ dik üçgenleri eştir, bu yüzden $PA = PB$ olur ve $OAPB$ bir deltoittir.

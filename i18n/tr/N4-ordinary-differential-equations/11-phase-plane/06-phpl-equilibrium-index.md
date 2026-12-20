@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ayrık bir denge noktasının etrafındaki küçük bir çemberin, yarıçapa bağlı olmayan bir indisi vardır. Bu sayı denge noktasına aittir. Doğrusal türdeki denge noktaları için bu sayı $+1$ ya da $-1$'dir ve büyük bir eğrinin indisi, içindeki denge noktalarının indislerinin toplamıdır. Kapalı bir yörüngenin indisinin $1$ olması ile birlikte bu, kapalı yörüngeleri dışlayan bir test verir.
+Yalıtılmış bir denge noktasının etrafındaki küçük bir çemberin, yarıçapa bağlı olmayan bir indisi vardır. Bu sayı denge noktasına aittir. Doğrusal türdeki denge noktaları için bu sayı $+1$ ya da $-1$'dir ve büyük bir eğrinin indisi, içindeki denge noktalarının indislerinin toplamıdır. Kapalı bir yörüngenin indisinin $1$ olması ile birlikte bu, kapalı yörüngeleri dışlayan bir test verir.
 
 ::: definition def:phpl-index-equilibrium (Bir denge noktasının indisi)
 $\mathbf{p}$, $\mathbf{f}$ için bir denge noktası olsun. $r_0 > 0$ öyle olsun ki $\mathbf{p}$ merkezli, yarıçapı $r_0$ olan kapalı daire $W$ içinde kalsın ve başka bir denge noktası içermesin. $\mathbf{p}$ **denge noktasının indisi** (index of an equilibrium) $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$ ile tanımlanır. Burada $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ ve $0 < r \le r_0$'dır.
@@ -15,11 +15,11 @@ $\mathbf{p}$, $\mathbf{f}$ için bir denge noktası olsun. $r_0 > 0$ öyle olsun
 @thm:phpl-index-homotopy teoreminin 1. maddesi gereğince, $H(s, \lambda) = \gamma_{r + \lambda(r' - r)}(s)$ alınırsa indis $r$'ye bağlı değildir. Aynı tanım, $\mathbf{f}(\mathbf{p}) \ne \mathbf{0}$ olan bir $\mathbf{p}$ noktasında, @cor:phpl-index-disc gereğince $0$ verir.
 
 ::: proposition prop:phpl-index-types (Basit bir denge noktasının indisi)
-$\mathbf{p}$ bir denge noktası olsun ve $A = D\mathbf{f}(\mathbf{p})$ için $\det A \ne 0$ olsun. O zaman $\mathbf{p}$ ayrıktır ve $I_{\mathbf{f}}(\mathbf{p}) = \operatorname{sign} \det A$'dır. Yani bir eyerin indisi $-1$'dir; doğrusal sistemin düğümü, odağı ya da merkezi ise $+1$ indisine sahiptir.
+$\mathbf{p}$ bir denge noktası olsun ve $A = D\mathbf{f}(\mathbf{p})$ için $\det A \ne 0$ olsun. O zaman $\mathbf{p}$ yalıtılmıştır ve $I_{\mathbf{f}}(\mathbf{p}) = \operatorname{sign} \det A$'dır. Yani bir eyerin indisi $-1$'dir; doğrusal sistemin düğümü, odağı ya da merkezi ise $+1$ indisine sahiptir.
 :::
 
 ::: proof
-$m = \min \{ \lVert A\mathbf{u} \rVert : \lVert \mathbf{u} \rVert = 1 \}$ olsun; bu sayı pozitiftir. $\mathbf{f}(\mathbf{p} + \mathbf{u}) = A\mathbf{u} + o(\lVert \mathbf{u} \rVert)$ olduğundan, $0 < \lVert \mathbf{u} \rVert \le r$ için $\lVert \mathbf{f}(\mathbf{p} + \mathbf{u}) - A\mathbf{u} \rVert < m \lVert \mathbf{u} \rVert \le \lVert A\mathbf{u} \rVert$ olacak şekilde bir $r > 0$ vardır. O zaman orada $\mathbf{f}(\mathbf{p} + \mathbf{u}) \ne \mathbf{0}$ olur, yani $\mathbf{p}$ ayrıktır. @lem:phpl-dog, $\mathbf{f}(\gamma_r(s))$ ve $A(\gamma_r(s) - \mathbf{p})$ eğrilerine uygulandığında, $\mathbf{p}$'nin indisinin, $A\mathbf{u}$ doğrusal alanı için $\mathbf{u}(\varphi) = (\cos\varphi, \sin\varphi)$ birim çemberinin indisi olduğunu verir.
+$m = \min \{ \lVert A\mathbf{u} \rVert : \lVert \mathbf{u} \rVert = 1 \}$ olsun; bu sayı pozitiftir. $\mathbf{f}(\mathbf{p} + \mathbf{u}) = A\mathbf{u} + o(\lVert \mathbf{u} \rVert)$ olduğundan, $0 < \lVert \mathbf{u} \rVert \le r$ için $\lVert \mathbf{f}(\mathbf{p} + \mathbf{u}) - A\mathbf{u} \rVert < m \lVert \mathbf{u} \rVert \le \lVert A\mathbf{u} \rVert$ olacak şekilde bir $r > 0$ vardır. O zaman orada $\mathbf{f}(\mathbf{p} + \mathbf{u}) \ne \mathbf{0}$ olur, yani $\mathbf{p}$ yalıtılmıştır. @lem:phpl-dog, $\mathbf{f}(\gamma_r(s))$ ve $A(\gamma_r(s) - \mathbf{p})$ eğrilerine uygulandığında, $\mathbf{p}$'nin indisinin, $A\mathbf{u}$ doğrusal alanı için $\mathbf{u}(\varphi) = (\cos\varphi, \sin\varphi)$ birim çemberinin indisi olduğunu verir.
 
 Bu alan için @eq:phpl-index-integral geçerlidir. $F + iG = A\mathbf{u}$ ile $F G' - G F' = \det(A\mathbf{u}, A\mathbf{u}') = \det A \cdot \det(\mathbf{u}, \mathbf{u}') = \det A$ olur, çünkü $\mathbf{u}' = (-\sin\varphi, \cos\varphi)$'dir. Böylece şu eşitlik elde edilir:
 $$ I = \frac{\det A}{2\pi} \int_0^{2\pi} \frac{d\varphi}{\lVert A\mathbf{u}(\varphi) \rVert^2} . $$
@@ -49,7 +49,7 @@ $$ \oint_\gamma \omega - \sum_{j=1}^k \oint_{\partial D_j} \omega = \iint_D 0 \,
 Burada bütün eğriler saat yönünün tersine dolanılır. $2\pi$'ye bölün ve @eq:phpl-index-integral denklemini kullanın.
 :::
 
-Sonuç, yalnızca Green teoremi yüzünden $\mathbf{f}$'nin $C^2$ sınıfından olmasını ister. Sonuç, ayrık sıfırları olan sürekli alanlar için de geçerlidir; ispatı yalnızca @thm:phpl-index-homotopy teoremini kullanır ama elimizdekinden daha fazla düzlem topolojisi gerektirir.
+Sonuç, yalnızca Green teoremi yüzünden $\mathbf{f}$'nin $C^2$ sınıfından olmasını ister. Sonuç, yalıtılmış sıfırları olan sürekli alanlar için de geçerlidir; ispatı yalnızca @thm:phpl-index-homotopy teoremini kullanır ama elimizdekinden daha fazla düzlem topolojisi gerektirir.
 
 ::: example ex:phpl-index-sum (Bir çemberin içinde üç denge noktası)
 Sönümlü Duffing sistemi @eq:phpl-duffing, indisi $-1$ olan $(0, 0)$ eyerine ve indisi $+1$ olan $(\pm 1, 0)$ odaklarına sahiptir. @thm:phpl-index-sum teoremine göre, orijin merkezli yarıçapı $2$ olan çemberin indisi $1 + 1 - 1 = 1$'dir ve `Index` fonksiyonu $256$ nokta ile bunun için $1$ döndürür. Öte yandan büyük $(x, y)$ için $\mathbf{f}$, $(y, -x^3)$ gibi davranır ve büyük bir çember üzerinde bu alan bir kez döner; bu da sonuçla uyumludur. @fig:phpl-index-sum alanı büyük çember üzerinde ve üç küçük çember üzerinde gösteriyor.

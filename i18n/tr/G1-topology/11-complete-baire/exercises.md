@@ -28,7 +28,7 @@ $\mathbb{R}$ içinde $U = (0, 1)$ olsun. @thm:cplt-open-subset ile verilen $\rho
 :::
 
 ::: exercise exr:cplt-closed-polish {level=2}
-Bir Polonya uzayının kapalı bir alt kümesinin ve açık bir alt kümesinin Polonya uzayı olduğunu gösterin. İzole noktası olmayan boş olmayan bir Polonya uzayının sayılamaz olduğunu gösterin.
+Bir Polonya uzayının kapalı bir alt kümesinin ve açık bir alt kümesinin Polonya uzayı olduğunu gösterin. Yalıtılmış noktası olmayan boş olmayan bir Polonya uzayının sayılamaz olduğunu gösterin.
 :::
 
 ::: exercise exr:cplt-product-polish {level=2}

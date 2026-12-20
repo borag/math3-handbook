@@ -92,7 +92,7 @@ $\kappa$ düzenli, sayılamaz bir kardinal ve $S \subseteq \kappa$ durağan olma
 :::
 
 ::: exercise exr:club-ulam {level=3}
-$\lambda$ sonsuz bir kardinal olsun. $\lambda^+$ üzerinde, elemanlarının en çok $\lambda$ elemanlı her ailesinin kesişimini içeren esas olmayan bir ultrafiltre bulunmadığını ispatlayın. @thm:club-ulam teoreminin ispatını izleyin ve $\beta < \lambda^+$ için $f_\beta : \beta \to \lambda$ bire bir fonksiyonlarını kullanın.
+$\lambda$ sonsuz bir kardinal olsun. $\lambda^+$ üzerinde, elemanlarının en çok $\lambda$ elemanlı her ailesinin kesişimini içeren esas olmayan bir ultrafiltre bulunmadığını ispatlayın. @thm:club-ulam teoreminin ispatını izleyin ve $\beta < \lambda^+$ için $f_\beta : \beta \to \lambda$ birebir fonksiyonlarını kullanın.
 :::
 
 ::: exercise exr:club-tarski {level=4 source=tarski1930}

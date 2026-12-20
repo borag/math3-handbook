@@ -1709,7 +1709,7 @@
   term:
     en: codimension
     vi: đối chiều
-    tr: eş boyut
+    tr: koboyut
   home: A2/02-quotients/05-quo-codimension
   prerequisites: [quotient-space, dimension]
 - id: exact-sequence
@@ -2219,7 +2219,7 @@
   term:
     en: group of units
     vi: nhóm các phần tử khả nghịch
-    tr: birimler grubu
+    tr: tersinir elemanlar grubu
   forms:
     en: [groups of units]
     vi: [nhóm các phần tử khả nghịch modulo n]
@@ -3252,7 +3252,7 @@
   forms:
     en: [units of a ring, unit, units, invertible element]
     vi: [phần tử khả nghịch]
-    tr: [birim]
+    tr: [tersinir elemanlar]
   home: A4/01-rings-ideals/03-rng-units
   prerequisites: [ring, group-of-units]
   mathlib: IsUnit

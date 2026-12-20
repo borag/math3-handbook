@@ -55,7 +55,7 @@ Fonksiyonların çarpımı için @eq:bder-bilinear, $D(fg) = (Df) g + f (Dg)$ ç
 
 ## Bir operatörün tersi
 
-$A \in L(X, Y)$ operatörü, bire bir örten ise ve tersi sınırlı ise tersinirdir. Tersinir operatörlerin kümesini $\operatorname{GL}(X, Y)$ ile gösterelim. $X = Y = \mathbb{R}$ için bunlar $a \ne 0$ sayılarıdır ve $a \mapsto 1/a$ dönüşümünün türevi $h \mapsto -h/a^2$ olur. Aynı formül operatörler için de geçerlidir, çarpanlar iki yanda yer alır.
+$A \in L(X, Y)$ operatörü, birebir örten ise ve tersi sınırlı ise tersinirdir. Tersinir operatörlerin kümesini $\operatorname{GL}(X, Y)$ ile gösterelim. $X = Y = \mathbb{R}$ için bunlar $a \ne 0$ sayılarıdır ve $a \mapsto 1/a$ dönüşümünün türevi $h \mapsto -h/a^2$ olur. Aynı formül operatörler için de geçerlidir, çarpanlar iki yanda yer alır.
 
 ::: proposition prop:bder-inverse-operators (Ters operatörler)
 $X$ ve $Y$ Banach uzayları olsun, $A \in \operatorname{GL}(X, Y)$ olsun ve $\beta = \lVert A^{-1} \rVert$ olsun.

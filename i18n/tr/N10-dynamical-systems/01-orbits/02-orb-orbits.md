@@ -14,7 +14,7 @@ Bir noktanın yörüngesi, her adım için bir tane olmak üzere, onun durumlar�
 $f \colon X \to X$ bir dönüşüm ve $x \in X$ olsun. $O^+(x) = \{ f^n(x) : n \ge 0 \}$ kümesine $x$'in **ileri yörünge**si (forward orbit) denir. $f$ bir homeomorfizma ise $O^-(x) = \{ f^{-n}(x) : n \ge 0 \}$ kümesine $x$'in **geri yörünge**si (backward orbit) denir ve $x$'in yörüngesi $O(x) = O^+(x) \cup O^-(x)$ olur.
 :::
 
-$x_n = f^n(x)$ dizisine de $x$'in $f$ altındaki yörüngesi deriz ve onu, @fig:orb-opening içindeki gibi, $(n, x_n)$ noktalarından oluşan bir zaman serisi olarak çizeriz. Küme sırayı unutur, dizi sırayı korur. $f$ bire bir değilse bir noktanın birçok ters görüntüsü olabilir ya da hiç olmayabilir ve geri yörünge yoktur. O zaman iki ileri yörünge birleşebilir: çadır dönüşümü için $T(\frac14) = T(\frac34) = \frac12$.
+$x_n = f^n(x)$ dizisine de $x$'in $f$ altındaki yörüngesi deriz ve onu, @fig:orb-opening içindeki gibi, $(n, x_n)$ noktalarından oluşan bir zaman serisi olarak çizeriz. Küme sırayı unutur, dizi sırayı korur. $f$ birebir değilse bir noktanın birçok ters görüntüsü olabilir ya da hiç olmayabilir ve geri yörünge yoktur. O zaman iki ileri yörünge birleşebilir: çadır dönüşümü için $T(\frac14) = T(\frac34) = \frac12$.
 
 Bir homeomorfizmanın yörüngeleri bir akışın yörüngeleri gibi davranır (@def:exu-orbit). İkisi kesişirse eşittirler, çünkü $f^m(x) = f^n(y)$ eşitliği $y = f^{m - n}(x)$ verir. Böylece yörüngeler $X$'i ayrık parçalara böler.
 

@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: exercise exr:artw-q-m2q {level=1}
 $R = \mathbb{Q} \times M_2(\mathbb{Q})$ olsun.
 
-1. İzomorfizmaya kadar basit $R$-modüllerini ve her birinin endomorfizma halkasını bulun.
+1. İzomorfizma farkıyla basit $R$-modüllerini ve her birinin endomorfizma halkasını bulun.
 2. ${}_R R$ modülünü basit modüllerin direkt toplamı olarak yazın ve $\mathbb{Q}$ üzerindeki boyutu kontrol edin.
 :::
 
@@ -66,7 +66,7 @@ $R \cong R_1 \times \dots \times R_r$ olsun ve her $R_i$ basit olsun. $R$'nin he
 :::
 
 ::: exercise exr:artw-dim8 {level=3}
-1. İzomorfizmaya kadar $8$ boyutlu yarı basit $\mathbb{C}$-cebirlerini sıralayın.
+1. İzomorfizma farkıyla $8$ boyutlu yarı basit $\mathbb{C}$-cebirlerini sıralayın.
 2. $M_2(\mathbb{C})^2$ halkasının hiçbir $G$ grubu için $\mathbb{C}[G]$ olmadığını gösterin. Diğer ikisinden hangisi, $G$ değişmeli bir grup olmak üzere, $\mathbb{C}[G]$ biçimindedir?
 :::
 

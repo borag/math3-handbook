@@ -78,7 +78,7 @@ func Inverses(a, p, k int) []int {
 
 ## Limitler ne kadar büyüktür
 
-@fig:igal-tree içindeki ağaçta bir yol, $x_k = b_1 + 2b_2 + \dots + 2^{k-1}b_k$ olan bir $b_1, b_2, \dots$ ikili rakam dizisidir. Her rakam dizisi bir yol verir. Dolayısıyla $\mathbb{Z}_2$, bütün 0-1 dizilerinin kümesiyle bire bir ve örten bir dönüşümle eşlenir. Cantor'un köşegen yöntemiyle (@thm:cantor-diagonal) $\mathbb{Z}_2$ sayılamazdır. Tam sayılar, rakamları ya hep sıfırla ya da hep birle biten yollardır.
+@fig:igal-tree içindeki ağaçta bir yol, $x_k = b_1 + 2b_2 + \dots + 2^{k-1}b_k$ olan bir $b_1, b_2, \dots$ ikili basamak dizisidir. Her basamak dizisi bir yol verir. Dolayısıyla $\mathbb{Z}_2$, bütün 0-1 dizilerinin kümesiyle birebir ve örten bir dönüşümle eşlenir. Cantor'un köşegen yöntemiyle (@thm:cantor-diagonal) $\mathbb{Z}_2$ sayılamazdır. Tam sayılar, basamakları ya hep sıfırla ya da hep birle biten yollardır.
 
 ::: proposition prop:igal-zhat-product (Çarpım olarak profinit tam sayılar)
 $(a_n)_n \in \widehat{\mathbb{Z}}$ elemanını, bütün $\ell$ asalları üzerinden $\big((a_{\ell^k})_{k \geq 1}\big)_{\ell}$ ailesine gönderen dönüşüm, şu halka izomorfizmasıdır:
@@ -87,7 +87,7 @@ $$ \widehat{\mathbb{Z}} \to \prod_{\ell \text{ asal}} \mathbb{Z}_\ell . $$
 :::
 
 ::: proof
-İşlemler düzey düzey etki ettiği için dönüşüm bir halka homomorfizmasıdır. Dönüşüm bire birdir: bütün asal kuvvetleri için $a_{\ell^k} = 0$ ise $n = \ell_1^{k_1}\cdots\ell_r^{k_r}$ yazın. Uyumluluk, her $\ell_i^{k_i}$ modülünde $a_n \equiv 0$ verir. Dolayısıyla Çin kalan teoremi (@cor:rcrt-f1) gereğince $a_n = 0$ olur.
+İşlemler düzey düzey etki ettiği için dönüşüm bir halka homomorfizmasıdır. Dönüşüm birebirdir: bütün asal kuvvetleri için $a_{\ell^k} = 0$ ise $n = \ell_1^{k_1}\cdots\ell_r^{k_r}$ yazın. Uyumluluk, her $\ell_i^{k_i}$ modülünde $a_n \equiv 0$ verir. Dolayısıyla Çin kalan teoremi (@cor:rcrt-f1) gereğince $a_n = 0$ olur.
 
 Dönüşüm örtendir. Her $\ell$ için $x^{(\ell)} \in \mathbb{Z}_\ell$ verilsin. $n$ sayısını tam bölen her $\ell^{k}$ asal kuvveti için $a_n \equiv x^{(\ell)}_{k} \pmod{\ell^{k}}$ olacak şekilde $a_n$ sınıfını alın. $m \mid n$ ise $a_n \bmod m$ sınıfı, $a_m$ sınıfını tanımlayan koşulları sağlar. Böylece aile uyumludur ve verilen aileye gönderilir. Son iddia, sayılamaz çarpan $\mathbb{Z}_2$ sayesinde çıkar.
 :::

@@ -79,7 +79,7 @@ $F \colon S^n \to S^n$ pürüzsüz bir dönüşüm olsun.
 ::: exercise exr:drc-derham1931 {level=4 source=derham1931}
 De Rham'ın tezi, kapalı bir manifold hakkında iki önerme ispatlar [@derham1931]. Birincisi, bütün çevrimler üzerindeki integralleri $0$ olan bir kapalı form tamdır. İkincisi, $k$ boyutlu çevrimlerin bir tabanı üzerinde verilen sayılar için, integralleri bu sayılar olan bir kapalı $k$-form vardır.
 
-1. İki önermenin, @eq:drc-de-rham-map ile verilen de Rham dönüşümünün bire bir ve örten olduğunu söylediğini gösterin.
+1. İki önermenin, @eq:drc-de-rham-map ile verilen de Rham dönüşümünün birebir ve örten olduğunu söylediğini gösterin.
 2. $T^2$ üzerinde, $a$ üzerinde integrali $c_1$ ve $b$ üzerinde integrali $c_2$ olan bir kapalı $1$-form bulun. Birinci önermeyi @prop:drc-torus ile kontrol edin.
 3. $S^2$ üzerinde her kapalı eğri bir sınırdır. İki önerme, $S^2$ üzerindeki kapalı $1$-formlar hakkında ne söyler? Bunu Mayer-Vietoris ile doğrudan ispatlayın.
 :::

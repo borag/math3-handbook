@@ -20,7 +20,7 @@ Cayley dönüşümü $\mathbb{H}$'yi $\mathbb{D}$'nin üzerine, $\mathbb{R} \cup
 :::
 
 ::: proof
-$|C(z)| = \frac{|z - i|}{|z + i|}$ sayısı, ancak ve ancak $z$, $i$'ye $-i$'den daha yakın ise, yani $\operatorname{Im} z > 0$ ise $1$'den küçüktür. Ancak ve ancak $z$ gerçek ise $1$'e eşittir. $C$, $\hat{\mathbb{C}}$'nin bire bir örten bir dönüşümüdür ve $C^{-1}$ aynı hesapla $\mathbb{D}$'yi $\mathbb{H}$'nin içine taşır. Bu yüzden $C$, $\mathbb{H}$'yi $\mathbb{D}$'nin üzerine taşır.
+$|C(z)| = \frac{|z - i|}{|z + i|}$ sayısı, ancak ve ancak $z$, $i$'ye $-i$'den daha yakın ise, yani $\operatorname{Im} z > 0$ ise $1$'den küçüktür. Ancak ve ancak $z$ gerçek ise $1$'e eşittir. $C$, $\hat{\mathbb{C}}$'nin birebir örten bir dönüşümüdür ve $C^{-1}$ aynı hesapla $\mathbb{D}$'yi $\mathbb{H}$'nin içine taşır. Bu yüzden $C$, $\mathbb{H}$'yi $\mathbb{D}$'nin üzerine taşır.
 :::
 
 @fig:conf-cayley, $\mathbb{H}$ içindeki bir ızgaranın görüntüsünü gösteriyor. $\operatorname{Im} z = t$ yatay doğruları, $\mathbb{D}$ içinde birim çembere $1 = C(\infty)$ noktasında değen çemberlere gider. Düşey doğrular, birim çemberi dik açıyla kesen yaylara gider, çünkü bunlar $\mathbb{R}$'yi dik açıyla kesen doğruların parçalarıdır.
@@ -43,7 +43,7 @@ $$ \varphi_a'(0) = 1 - |a|^2 , \qquad \varphi_a'(a) = \frac{1}{1 - |a|^2} . $$ {
 :::
 
 ::: proof
-@eq:conf-phi-identity gereğince, $|z| < 1$ iken $|\varphi_a(z)| < 1$ ve $|z| = 1$ iken $|\varphi_a(z)| = 1$'dir. Bir hesap $\varphi_{-a}(\varphi_a(z)) = z$ olduğunu gösterir. Yani $\varphi_{-a}$, $\varphi_a$'nın tersidir ve aynı nedenle $\mathbb{D}$'yi $\mathbb{D}$'nin içine taşır. Böylece $\varphi_a$, $\mathbb{D}$'nin bire bir örten bir dönüşümüdür. @eq:conf-mobius-derivative gereğince $\varphi_a'(z) = \frac{1 - |a|^2}{(1 - \bar a z)^2}$'dir. Bu, @eq:conf-phi-derivative eşitliğini verir ve hiçbir zaman $0$ olmaz.
+@eq:conf-phi-identity gereğince, $|z| < 1$ iken $|\varphi_a(z)| < 1$ ve $|z| = 1$ iken $|\varphi_a(z)| = 1$'dir. Bir hesap $\varphi_{-a}(\varphi_a(z)) = z$ olduğunu gösterir. Yani $\varphi_{-a}$, $\varphi_a$'nın tersidir ve aynı nedenle $\mathbb{D}$'yi $\mathbb{D}$'nin içine taşır. Böylece $\varphi_a$, $\mathbb{D}$'nin birebir örten bir dönüşümüdür. @eq:conf-mobius-derivative gereğince $\varphi_a'(z) = \frac{1 - |a|^2}{(1 - \bar a z)^2}$'dir. Bu, @eq:conf-phi-derivative eşitliğini verir ve hiçbir zaman $0$ olmaz.
 :::
 
 ::: definition def:conf-disc-automorphism (Diskin otomorfizmaları)
@@ -69,7 +69,7 @@ $a, b, c, d$ gerçek ve $ad - bc = 1$ olsun. O zaman $T(z) = \frac{az + b}{cz + 
 @eq:conf-im gereğince $T$, $\mathbb{H}$'yi $\mathbb{H}$'nin içine taşır. Tersi de öyledir, çünkü tersinin gerçek matrisi $\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$'dir ve determinantı $1$'dir. Tersine, $F$, $\mathbb{H}$'nin bir otomorfizması olsun. O zaman $C \circ F \circ C^{-1}$, $\mathbb{D}$'nin bir otomorfizmasıdır. Dolayısıyla @thm:conf-disc-automorphisms gereğince bir Möbius dönüşümüdür ve $F$ de bir Möbius dönüşümüdür. $F$, $\mathbb{H}$'yi $\mathbb{H}$'nin üzerine taşır, bu yüzden süreklilikle $\mathbb{R} \cup \{\infty\}$ sınırını kendi üzerine taşır. Bu durumda $F$, $0, 1, \infty$ noktalarını $\mathbb{R} \cup \{\infty\}$ içindeki üç noktaya gönderir ve @alg:conf-three-points matrisi gerçektir. @eq:conf-im gereğince, $F(i) \in \mathbb{H}$ olduğundan determinantı $\delta$ pozitiftir ve matris $\sqrt\delta$'ya bölününce determinantı $1$ olur. Son iddia, @thm:conf-mobius-group teoreminin 3. maddesidir.
 :::
 
-Demek ki $\mathbb{H}$'nin otomorfizmaları, $M$ ile $-M$ özdeş sayılarak, determinantı $1$ olan gerçek $2 \times 2$ matrislere karşılık gelir. $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ matrisli $S(z) = -\frac{1}{z}$ dönüşümünün ve $z \mapsto z + 1$ ötelemesinin matrisleri tam sayılıdır. Determinantı $1$ olan tam sayılı matrislerle verilen dönüşümler, sayılar teorisinin modüler dönüşümleridir.
+Demek ki $\mathbb{H}$'nin otomorfizmaları, $M$ ile $-M$ özdeş sayılarak, determinantı $1$ olan gerçek $2 \times 2$ matrislere karşılık gelir. $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ matrisli $S(z) = -\frac{1}{z}$ dönüşümünün ve $z \mapsto z + 1$ ötelemesinin matrisleri tam sayılıdır. Determinantı $1$ olan tam sayılı matrislerle verilen dönüşümler, sayı teorisinin modüler dönüşümleridir.
 
 ::: check chk:conf-disc
 1. $\frac12$'yi $-\frac{i}{2}$'ye gönderen bir $\mathbb{D}$ otomorfizması bulun.

@@ -42,7 +42,7 @@ Kitap sıfırdan başlamaz. Örneklerinin çoğu zaten bildiğiniz teoremlerdir;
 - A4 Halkalar'dan: idealler ve bölüm halkaları üzerine Bölüm 1 ve 2, kesirler cisimleri üzerine Bölüm 3, polinom halkaları üzerine Bölüm 5 ve modüller, serbest modüller ve parçalanan tam diziler üzerine Bölüm 8.
 - A2 İleri Doğrusal Cebir'den: bölüm uzayları ve tam diziler üzerine Bölüm 2, dual uzay, dual dönüşüm ve ikinci dual üzerine Bölüm 3 ve tensör çarpımı üzerine Bölüm 11.
 - G1 Topoloji'den: uzaylar, sürekli dönüşümler, alt uzaylar, çarpımlar ve bölüm uzayları üzerine Bölüm 1 ile 3 arası ve kompakt uzaylar üzerine Bölüm 5. Ultrafiltreler, Tychonoff teoremi ve Stone-Čech kompaktlaştırması üzerine Bölüm 8 ve 9 ile üstel yasa üzerine Bölüm 12 de gerekir.
-- F3 Küme Teorisi'nden: sınıflar ve bütün kümelerin bir kümesinin olmadığı olgusu üzerine Bölüm 1 ile kardinaller, Zorn lemması, ultrafiltreler ve Lean'de evrenler üzerine Bölüm 6, 7, 9 ve 11.
+- F3 Kümeler Teorisi'nden: sınıflar ve bütün kümelerin bir kümesinin olmadığı olgusu üzerine Bölüm 1 ile kardinaller, Zorn lemması, ultrafiltreler ve Lean'de evrenler üzerine Bölüm 6, 7, 9 ve 11.
 
 Önce @sec:f6-are-you-ready içindeki testi çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten A2, A3, A4, G1 ya da F3 kısmını belirtir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 

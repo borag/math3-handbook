@@ -85,7 +85,7 @@ $\sigma$, $[n]$'nin bir düzensiz sıralaması ve $i = \sigma(n)$ olsun. O zaman
 
 $\sigma(i) = n$ ise $\sigma$, $i$ ile $n$'nin yerini değiştirir ve geri kalan $n - 2$ elemanın bir düzensiz sıralamasıdır. Bu elemanların her düzensiz sıralaması böyle bir $\sigma$ verir, bu yüzden bu durumda $D_{n-2}$ tane $\sigma$ vardır.
 
-$\sigma(i) \ne n$ ise $k = \sigma^{-1}(n)$ olsun, yani $k \ne i$ ve $k \ne n$. $\tau$'yu $[n-1]$ üzerinde $\tau(k) = i$ ve $j \ne k$ için $\tau(j) = \sigma(j)$ olarak tanımlayın. O zaman $\tau$, $[n-1]$'den kendisine bire bir örten bir fonksiyondur: $\sigma$'nın $[n-1]$ üzerindeki $n$ değeri, $\sigma$'nın yalnızca $n$'de aldığı $i$ değeriyle değiştirilmiştir. $\tau(k) = i \ne k$ olduğu için sabit noktası yoktur. Tersine, $[n-1]$'in bir $\tau$ düzensiz sıralamasından $\sigma$'yı geri elde ederiz: $k = \tau^{-1}(i)$ alın ve $\sigma(k) = n$, $\sigma(n) = i$, diğer yerlerde $\sigma(j) = \tau(j)$ koyun. O zaman $\sigma(i) = \tau(i) \ne n$ olur. Bu yüzden bu durumda $D_{n-1}$ tane $\sigma$ vardır.
+$\sigma(i) \ne n$ ise $k = \sigma^{-1}(n)$ olsun, yani $k \ne i$ ve $k \ne n$. $\tau$'yu $[n-1]$ üzerinde $\tau(k) = i$ ve $j \ne k$ için $\tau(j) = \sigma(j)$ olarak tanımlayın. O zaman $\tau$, $[n-1]$'den kendisine birebir örten bir fonksiyondur: $\sigma$'nın $[n-1]$ üzerindeki $n$ değeri, $\sigma$'nın yalnızca $n$'de aldığı $i$ değeriyle değiştirilmiştir. $\tau(k) = i \ne k$ olduğu için sabit noktası yoktur. Tersine, $[n-1]$'in bir $\tau$ düzensiz sıralamasından $\sigma$'yı geri elde ederiz: $k = \tau^{-1}(i)$ alın ve $\sigma(k) = n$, $\sigma(n) = i$, diğer yerlerde $\sigma(j) = \tau(j)$ koyun. O zaman $\sigma(i) = \tau(i) \ne n$ olur. Bu yüzden bu durumda $D_{n-1}$ tane $\sigma$ vardır.
 
 $i$ için $n - 1$ seçenek üzerinden toplamak $D_n = (n - 1)(D_{n-1} + D_{n-2})$ verir. Örneğin $D_5 = 4 (9 + 2) = 44$.
 :::
@@ -97,8 +97,8 @@ $i$ için $n - 1$ seçenek üzerinden toplamak $D_n = (n - 1)(D_{n-1} + D_{n-2})
 :::
 
 ::: solution exr:ie-digit-strings
-1. @ex:ie-digits örneğindeki gibi, $A_i$ $i$ rakamını içermeyen dizgiler olmak üzere: $10^6 - 3 \cdot 9^6 + 3 \cdot 8^6 - 7^6 = 1\,000\,000 - 1\,594\,323 + 786\,432 - 117\,649 = 74\,460$.
-2. Üç rakamın hiçbirini içermeyen dizgiler diğer 7 rakamı kullanır, bu yüzden bunlardan en az birini içeren $10^6 - 7^6 = 882\,351$ dizgi vardır.
+1. @ex:ie-digits örneğindeki gibi, $A_i$ $i$ basamağını içermeyen dizgiler olmak üzere: $10^6 - 3 \cdot 9^6 + 3 \cdot 8^6 - 7^6 = 1\,000\,000 - 1\,594\,323 + 786\,432 - 117\,649 = 74\,460$.
+2. Üç basamağın hiçbirini içermeyen dizgiler diğer 7 basamağı kullanır, bu yüzden bunlardan en az birini içeren $10^6 - 7^6 = 882\,351$ dizgi vardır.
 :::
 
 ::: solution exr:ie-surjection-small

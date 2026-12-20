@@ -117,7 +117,7 @@ $2\pi i h$'ye bölün ve integral alın. $h \to 0$ iken integrand, $\gamma^*$ ü
 :::
 
 ::: solution exr:cint-trapezoid-compute
-1. $|T_N| = 2\pi/(2^N - 1)$ hataları $N = 5$, $10$, $20$ ve $40$ için yaklaşık $0.2027$, $6.142 \cdot 10^{-3}$, $5.992 \cdot 10^{-6}$ ve $5.715 \cdot 10^{-12}$'dir. Program bu değerleri $10^{-16}$ çevresindeki yuvarlama hatalarına kadar verir.
+1. $|T_N| = 2\pi/(2^N - 1)$ hataları $N = 5$, $10$, $20$ ve $40$ için yaklaşık $0.2027$, $6.142 \cdot 10^{-3}$, $5.992 \cdot 10^{-6}$ ve $5.715 \cdot 10^{-12}$'dir. Program bu değerleri $10^{-16}$ çevresindeki yuvarlama hataları farkıyla verir.
 2. Toplam $\frac{1}{N} \sum_k e^{z_k} z_k^{-k}$'dir ve $\omega$'nın kuvvetlerinin toplamı, $N$'nin $m - k$'yi böldüğü $z^m/m!$ terimlerini korur. Böylece $\frac{1}{2\pi i} T_N = \sum_{j \ge 0} \frac{1}{(k + jN)!}$ olur ve hata en çok yaklaşık $1/32! \approx 3.8 \cdot 10^{-36}$'dır. Program $1/k!$ değerini son basamağa kadar verir.
 3. Şimdi $a_m = -1.1^{-m - 1}$'dir ve @eq:cint-trapezoid-error hatayı $2\pi/(1.1^N - 1)$ verir; yaklaşık $10.3$, $3.94$, $1.10$ ve $0.142$. $q = r/\rho = 1/1.1$ oranı $1$'e yakındır, çünkü $1.1$'deki kutup çembere yakındır.
 :::

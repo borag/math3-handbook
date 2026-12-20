@@ -34,7 +34,7 @@ example : AkraBazziRecurrence.GrowsPolynomially (fun x => x) :=
   AkraBazziRecurrence.growsPolynomially_id
 ```
 
-İlk örnek @thm:dac-akra-bazzi teoremidir. `asympBound g a b n` sınırı, integralin yerine bir toplam içeren $n^p + n^p \sum_{u < n} g(u)/u^{p+1}$ ifadesidir ve `p a b` üstür. İkinci örnek, @ex:dac-third-recurrence içindeki indirgeme bağıntısı için $p = 1$ bulur. Kütüphane, $p \mapsto \sum_i a_i b_i^p$ fonksiyonunun bire bir olduğunu ispatlar ve `sumCoeffsExp_p_eq_one` toplamın `p a b` noktasında 1 olduğunu söyler. Bu yüzden toplamın $p = 1$ noktasında 1 olduğunu göstermek yeterlidir. Son örnek, @def:dac-polynomial-growth anlamında birim fonksiyonun polinom büyümeye sahip olduğunu söyler.
+İlk örnek @thm:dac-akra-bazzi teoremidir. `asympBound g a b n` sınırı, integralin yerine bir toplam içeren $n^p + n^p \sum_{u < n} g(u)/u^{p+1}$ ifadesidir ve `p a b` üstür. İkinci örnek, @ex:dac-third-recurrence içindeki indirgeme bağıntısı için $p = 1$ bulur. Kütüphane, $p \mapsto \sum_i a_i b_i^p$ fonksiyonunun birebir olduğunu ispatlar ve `sumCoeffsExp_p_eq_one` toplamın `p a b` noktasında 1 olduğunu söyler. Bu yüzden toplamın $p = 1$ noktasında 1 olduğunu göstermek yeterlidir. Son örnek, @def:dac-polynomial-growth anlamında birim fonksiyonun polinom büyümeye sahip olduğunu söyler.
 
 ## Birim kökler, dönüşümler ve interpolasyon
 

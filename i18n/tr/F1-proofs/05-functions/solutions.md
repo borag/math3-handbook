@@ -28,8 +28,8 @@ reviewed_by: ""
 
 ::: answer chk:fun-inj-surj
 1. İkisi de. $x^3 = x'^3$ ise $x$ ve $x'$ aynı sayının gerçek küpkökleridir, yani $x = x'$. $y \in \mathbb{R}$ için $x = \sqrt[3]{y}$ küpkökü $x^3 = y$ verir.
-2. Bire bir, çünkü $n + 1 = n' + 1$ ise $n = n'$. Örten değil, çünkü $n + 1 \geq 1$ olduğundan $0$ bir değer değildir.
-3. Bire bir olan yok, çünkü üç elemandan ikisi aynı değeri almak zorundadır. Örten olan bir fonksiyon $1 \mapsto a$, $2 \mapsto b$, $3 \mapsto b$'dir.
+2. Birebir, çünkü $n + 1 = n' + 1$ ise $n = n'$. Örten değil, çünkü $n + 1 \geq 1$ olduğundan $0$ bir değer değildir.
+3. Birebir olan yok, çünkü üç elemandan ikisi aynı değeri almak zorundadır. Örten olan bir fonksiyon $1 \mapsto a$, $2 \mapsto b$, $3 \mapsto b$'dir.
 :::
 
 ::: answer chk:fun-inverses
@@ -39,8 +39,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fun-sequences
-1. $0, 0, 2, 6, 12$. Bire bir değil, çünkü $c_0 = c_1 = 0$.
-2. $3^2 = 9$ fonksiyon vardır, bunların $3 \cdot 2 = 6$ tanesi bire birdir. Hiçbiri örten değildir, çünkü iki değer üç elemanı kapsayamaz.
+1. $0, 0, 2, 6, 12$. Birebir değil, çünkü $c_0 = c_1 = 0$.
+2. $3^2 = 9$ fonksiyon vardır, bunların $3 \cdot 2 = 6$ tanesi birebirdir. Hiçbiri örten değildir, çünkü iki değer üç elemanı kapsayamaz.
 3. $\{2, 3\}$.
 :::
 
@@ -74,25 +74,25 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fun-decide-injective
-1. Bire bir örten. $5 - 4x = 5 - 4x'$ ise $x = x'$. $y \in \mathbb{R}$ için $x = \tfrac{5 - y}{4}$ sayısı $f(x) = y$ verir.
-2. Bire bir örten. $n + 7 = n' + 7$ ise $n = n'$ ve her $m \in \mathbb{Z}$ için $g(m - 7) = m$.
-3. Bire bir, çünkü $3n = 3n'$ ise $n = n'$. Örten değil: $3n = 1$ denkleminin $\mathbb{N}$ içinde çözümü yok.
+1. Birebir örten. $5 - 4x = 5 - 4x'$ ise $x = x'$. $y \in \mathbb{R}$ için $x = \tfrac{5 - y}{4}$ sayısı $f(x) = y$ verir.
+2. Birebir örten. $n + 7 = n' + 7$ ise $n = n'$ ve her $m \in \mathbb{Z}$ için $g(m - 7) = m$.
+3. Birebir, çünkü $3n = 3n'$ ise $n = n'$. Örten değil: $3n = 1$ denkleminin $\mathbb{N}$ içinde çözümü yok.
 4. İkisi de değil. $k(0) = k(-4) = 0$. $k(x) = (x + 2)^2 - 4 \geq -4$ olduğundan $-5$ bir değer değildir.
-5. Örten, çünkü $y \in [0, 1)$ için $m(y) = y$. Bire bir değil, çünkü $m(0) = m(1) = 0$.
-6. Örten, çünkü $s(n, 0) = n$. Bire bir değil, çünkü $s(0, 1) = s(1, 0) = 1$.
+5. Örten, çünkü $y \in [0, 1)$ için $m(y) = y$. Birebir değil, çünkü $m(0) = m(1) = 0$.
+6. Örten, çünkü $s(n, 0) = n$. Birebir değil, çünkü $s(0, 1) = s(1, 0) = 1$.
 :::
 
 ::: solution exr:fun-count-maps
 1. $aaa$, $aab$, $aba$, $abb$, $baa$, $bab$, $bba$ ve $bbb$ listelerinin sekizi, @prop:fun-count-functions önermesinin öngördüğü gibi: $2^3 = 8$.
-2. $aaa$ ve $bbb$ dışındakilerin hepsi, yani altısı örtendir. Hiçbiri bire bir değildir, çünkü üç eleman, iki elemanlı bir kümede üç farklı değer alamaz.
-3. $3^2 = 9$ fonksiyon vardır ve bunların $3 \cdot 2 = 6$ tanesi bire birdir.
-4. $4 \cdot 3 \cdot 2 \cdot 1 = 24$. Dört elemanlı bir kümenin kendisine her bire bir fonksiyonu bire bir örtendir.
+2. $aaa$ ve $bbb$ dışındakilerin hepsi, yani altısı örtendir. Hiçbiri birebir değildir, çünkü üç eleman, iki elemanlı bir kümede üç farklı değer alamaz.
+3. $3^2 = 9$ fonksiyon vardır ve bunların $3 \cdot 2 = 6$ tanesi birebirdir.
+4. $4 \cdot 3 \cdot 2 \cdot 1 = 24$. Dört elemanlı bir kümenin kendisine her birebir fonksiyonu birebir örtendir.
 :::
 
 ::: solution exr:fun-image-intersection
 1. $b \in B$ için: $b \in f(S \cup S')$, $S$ içinde ya da $S'$ içinde bir $s$ için $b = f(s)$ demektir. Bu, $S$ içindeki bir $s$ için $b = f(s)$ ya da $S'$ içindeki bir $s$ için $b = f(s)$ demektir, yani $b \in f(S) \cup f(S')$.
 2. $b \in f(S \cap S')$ olsun, yani $s \in S$ ve $s \in S'$ olmak üzere $b = f(s)$. O zaman $b \in f(S)$ ve $b \in f(S')$.
-3. $f$ bire bir olsun ve $b \in f(S) \cap f(S')$ olsun. O zaman $s \in S$ ve $s' \in S'$ için $b = f(s) = f(s')$. Bire birlik $s = s'$ verir, yani $s \in S \cap S'$ ve $b \in f(S \cap S')$. Madde 2 ile birlikte iki küme eşittir. Tersine, eşitliğin bütün alt kümeler için geçerli olduğunu varsayalım ve $f(a) = f(a')$ olsun. $S = \{a\}$ ve $S' = \{a'\}$ alın. O zaman $f(S) \cap f(S') = \{f(a)\}$ boş değildir, yani $f(S \cap S')$ boş değildir, yani $S \cap S' \neq \varnothing$. Dolayısıyla $a = a'$.
+3. $f$ birebir olsun ve $b \in f(S) \cap f(S')$ olsun. O zaman $s \in S$ ve $s' \in S'$ için $b = f(s) = f(s')$. Birebirlik $s = s'$ verir, yani $s \in S \cap S'$ ve $b \in f(S \cap S')$. Madde 2 ile birlikte iki küme eşittir. Tersine, eşitliğin bütün alt kümeler için geçerli olduğunu varsayalım ve $f(a) = f(a')$ olsun. $S = \{a\}$ ve $S' = \{a'\}$ alın. O zaman $f(S) \cap f(S') = \{f(a)\}$ boş değildir, yani $f(S \cap S')$ boş değildir, yani $S \cap S' \neq \varnothing$. Dolayısıyla $a = a'$.
 :::
 
 ::: solution exr:fun-preimage-operations
@@ -103,12 +103,12 @@ $a \in A$ için: $a \in f^{-1}(\bigcup_{i} T_i)$, bir $i$ için $f(a) \in T_i$ d
 1. $\tfrac{x + 1}{x - 1} = 1$ ise $x + 1 = x - 1$, yani $1 = -1$ olur ve bu yanlıştır. Demek ki her $x \in A$ için $f(x) \in A$.
 2. Pay ve paydayı $x - 1$ ile çarpın:
 $$ f(f(x)) = \frac{\frac{x + 1}{x - 1} + 1}{\frac{x + 1}{x - 1} - 1} = \frac{(x + 1) + (x - 1)}{(x + 1) - (x - 1)} = \frac{2x}{2} = x . $$
-3. Madde 2, $f \circ f = \operatorname{id}_A$ olduğunu söyler. Yani $f$ kendisinin tersidir ve @thm:bijective-iff-inverse gereğince $f$ bire bir örtendir, $f^{-1} = f$.
+3. Madde 2, $f \circ f = \operatorname{id}_A$ olduğunu söyler. Yani $f$ kendisinin tersidir ve @thm:bijective-iff-inverse gereğince $f$ birebir örtendir, $f^{-1} = f$.
 :::
 
 ::: solution exr:fun-image-preimage-equal
 1. $f$ örten ve $T \subseteq B$ olsun. @prop:fun-image-preimage gereğince $f(f^{-1}(T)) \subseteq T$. Tersine, $b \in T$ olsun. O zaman bir $a \in A$ için $b = f(a)$ ve $f(a) \in T$ olduğundan $a \in f^{-1}(T)$, yani $b \in f(f^{-1}(T))$. Eşitlik her $T$ için geçerliyse $T = B$ alın: o zaman $B = f(f^{-1}(B)) = f(A)$, yani $f$ örtendir.
-2. $f$ bire bir ve $S \subseteq A$ olsun. @prop:fun-image-preimage gereğince $S \subseteq f^{-1}(f(S))$. Tersine, $a \in f^{-1}(f(S))$ olsun. O zaman $f(a) \in f(S)$, yani bir $s \in S$ için $f(a) = f(s)$ ve bire birlik $a = s \in S$ verir. Eşitlik her $S$ için geçerliyse $f(a) = f(a')$ olsun ve $S = \{a\}$ alın. O zaman $a' \in f^{-1}(f(\{a\})) = \{a\}$, yani $a' = a$.
+2. $f$ birebir ve $S \subseteq A$ olsun. @prop:fun-image-preimage gereğince $S \subseteq f^{-1}(f(S))$. Tersine, $a \in f^{-1}(f(S))$ olsun. O zaman $f(a) \in f(S)$, yani bir $s \in S$ için $f(a) = f(s)$ ve birebirlik $a = s \in S$ verir. Eşitlik her $S$ için geçerliyse $f(a) = f(a')$ olsun ve $S = \{a\}$ alın. O zaman $a' \in f^{-1}(f(\{a\})) = \{a\}$, yani $a' = a$.
 :::
 
 ::: solution exr:fun-lean-surjective-comp
@@ -145,9 +145,9 @@ example {α β γ : Type} (f : α → β) (g : β → γ)
 :::
 
 ::: hint exr:fun-finite-inj-surj
-1. $f$ bire bir ise $f(A)$, $A$'nın, $A$ kadar elemanı olan bir alt kümesidir. $f$ bire bir değilse iki eleman aynı değeri paylaşır ve $f(A)$'nın $A$'dan daha az elemanı vardır.
+1. $f$ birebir ise $f(A)$, $A$'nın, $A$ kadar elemanı olan bir alt kümesidir. $f$ birebir değilse iki eleman aynı değeri paylaşır ve $f(A)$'nın $A$'dan daha az elemanı vardır.
 2. $n \mapsto n + 1$ ve $n \mapsto \lfloor n/2 \rfloor$ fonksiyonlarını deneyin.
-3. Madde 1 gereğince $f$ bire bir örtendir, bileşkeleri de öyledir. $A$'nın yalnızca sonlu sayıda bire bir örten fonksiyonu vardır, yani $i < j$ olan iki bileşke $f^{i}$ ve $f^{j}$ eşittir. İki tarafı $i$ kez $f^{-1}$ ile bileştirin.
+3. Madde 1 gereğince $f$ birebir örtendir, bileşkeleri de öyledir. $A$'nın yalnızca sonlu sayıda birebir örten fonksiyonu vardır, yani $i < j$ olan iki bileşke $f^{i}$ ve $f^{j}$ eşittir. İki tarafı $i$ kez $f^{-1}$ ile bileştirin.
 :::
 
 ::: hint exr:fun-lean-left-inverse

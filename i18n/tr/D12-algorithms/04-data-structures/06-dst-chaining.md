@@ -63,7 +63,7 @@ olsun. $p(p - 1)$ tane $h_{a,b}$ fonksiyonundan oluşan aile evrenseldir.
 :::
 
 ::: proof
-$U$ içinde $x \ne y$ seçin ve $r = (ax + b) \bmod p$ ile $s = (ay + b) \bmod p$ olsun. O zaman $r - s \equiv a(x - y) \pmod p$ olur ve $p$ ne $a$'yı ne de $x - y$'yi böler. $p$ asal olduğundan çarpımlarını da bölmez, bu yüzden $r \ne s$'dir. $(a, b) \mapsto (r, s)$ dönüşümü, $p(p - 1)$ tane $(a, b)$ çiftinden $r \ne s$ olan $p(p - 1)$ tane $(r, s)$ çiftine bir bire bir eşlemedir. Tersi $a = (r - s)(x - y)^{-1} \bmod p$ ve $b = (r - ax) \bmod p$'dir ve bu, $x - y$'nin $p$ asalı modülündeki tersini kullanır. Bu yüzden rastgele $(a, b)$ için $(r, s)$ çifti, $r \ne s$ olan çiftler üzerinde düzgündür.
+$U$ içinde $x \ne y$ seçin ve $r = (ax + b) \bmod p$ ile $s = (ay + b) \bmod p$ olsun. O zaman $r - s \equiv a(x - y) \pmod p$ olur ve $p$ ne $a$'yı ne de $x - y$'yi böler. $p$ asal olduğundan çarpımlarını da bölmez, bu yüzden $r \ne s$'dir. $(a, b) \mapsto (r, s)$ dönüşümü, $p(p - 1)$ tane $(a, b)$ çiftinden $r \ne s$ olan $p(p - 1)$ tane $(r, s)$ çiftine bir birebir eşlemedir. Tersi $a = (r - s)(x - y)^{-1} \bmod p$ ve $b = (r - ax) \bmod p$'dir ve bu, $x - y$'nin $p$ asalı modülündeki tersini kullanır. Bu yüzden rastgele $(a, b)$ için $(r, s)$ çifti, $r \ne s$ olan çiftler üzerinde düzgündür.
 
 Anahtarlar ancak ve ancak $r \equiv s \pmod m$ ise çakışır. Sabit bir $r$ için $\{0, \dots, p - 1\}$ içinde $s \equiv r \pmod m$ olan $s \ne r$ değerlerinin sayısı en çok $\lceil p/m \rceil - 1 \le (p + m - 1)/m - 1 = (p - 1)/m$'dir. Her $r$ ile $p - 1$ tane $s$ değeri gelir ve hepsi eşit olasılıklıdır, bu yüzden çakışma olasılığı en çok $((p - 1)/m)/(p - 1) = 1/m$'dir.
 :::

@@ -41,7 +41,7 @@ $c > 1/4$ gerçek olsun. $0$'ın yörüngesinin en çok $2/(c - \frac14) + 1$ ad
 :::
 
 ::: exercise exr:jul-cardioid-third {level=2}
-Ana kardiyoidin sınırı üzerinde, çeken sabit noktanın çarpanının $e^{2\pi i/3}$ olduğu $c$ noktasını bulun. Bunu tavşan $c = -0.1226 + 0.7449i$ ile ve @sec:jul-basins kısmında $\alpha$ noktasının çarpanının $0.333176$ tur olan argümanıyla karşılaştırın.
+Ana kardioidin sınırı üzerinde, çeken sabit noktanın çarpanının $e^{2\pi i/3}$ olduğu $c$ noktasını bulun. Bunu tavşan $c = -0.1226 + 0.7449i$ ile ve @sec:jul-basins kısmında $\alpha$ noktasının çarpanının $0.333176$ tur olan argümanıyla karşılaştırın.
 :::
 
 ::: exercise exr:jul-misiurewicz {level=2}

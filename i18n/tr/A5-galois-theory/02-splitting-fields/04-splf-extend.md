@@ -17,13 +17,13 @@ $f \mapsto f^\sigma$ dönüşümü, $\sigma$'yı genişleten ve $x$'i $x$'e göt
 ::: theorem thm:splf-extension (Bir izomorfizmayı basit genişlemeye genişletmek)
 $\sigma \colon K \to K'$ bir cisim izomorfizması olsun. $\alpha$, $K$ üzerinde cebirsel olsun ve minimal polinomu $m$ olsun. $\alpha'$ da $K'$ cisminin bir genişlemesinde $m^\sigma$ polinomunun bir kökü olsun. O zaman her $c \in K$ için $\tau(c) = \sigma(c)$ ve $\tau(\alpha) = \alpha'$ koşullarını sağlayan tek bir
 $$ \tau \colon K(\alpha) \to K'(\alpha') $$
-izomorfizması vardır. Ayrıca $M$, $K'$ cisminin bir genişlemesi olsun. $K$ üzerinde $\sigma$ ile uyuşan $K(\alpha) \to M$ homomorfizmaları, $m^\sigma$ polinomunun $M$ içindeki farklı kökleriyle bire bir karşılık gelir. Dolayısıyla bunlardan en çok $\deg m = [K(\alpha) : K]$ tane vardır.
+izomorfizması vardır. Ayrıca $M$, $K'$ cisminin bir genişlemesi olsun. $K$ üzerinde $\sigma$ ile uyuşan $K(\alpha) \to M$ homomorfizmaları, $m^\sigma$ polinomunun $M$ içindeki farklı kökleriyle birebir karşılık gelir. Dolayısıyla bunlardan en çok $\deg m = [K(\alpha) : K]$ tane vardır.
 :::
 
 ::: proof
 $m^\sigma$ polinomu moniktir, indirgenemezdir ve $\alpha'$ onun bir köküdür. Bu yüzden $\alpha'$ elemanının $K'$ üzerindeki minimal polinomudur (@prop:fext-minpoly-unique). Şimdi üç izomorfizmayı bileştirin:
 $$ K(\alpha) \longrightarrow K[x]/(m) \longrightarrow K'[x]/(m^\sigma) \longrightarrow K'(\alpha') . $$
-Birincisi $f + (m) \mapsto f(\alpha)$ dönüşümünün tersidir. Üçüncüsü $g + (m^\sigma) \mapsto g(\alpha')$ dönüşümüdür (@thm:fext-simple-structure). Ortadaki $f + (m) \mapsto f^\sigma + (m^\sigma)$ dönüşümüdür. İyi tanımlıdır ve bire bir örtendir, çünkü $f \mapsto f^\sigma$ bir halka izomorfizmasıdır ve $(m)$ idealini $(m^\sigma)$ idealinin üzerine götürür. Bileşke $\tau$, $c \in K$ elemanını $\sigma(c)$ elemanına, $\alpha$ elemanını $\alpha'$ elemanına götürür.
+Birincisi $f + (m) \mapsto f(\alpha)$ dönüşümünün tersidir. Üçüncüsü $g + (m^\sigma) \mapsto g(\alpha')$ dönüşümüdür (@thm:fext-simple-structure). Ortadaki $f + (m) \mapsto f^\sigma + (m^\sigma)$ dönüşümüdür. İyi tanımlıdır ve birebir örtendir, çünkü $f \mapsto f^\sigma$ bir halka izomorfizmasıdır ve $(m)$ idealini $(m^\sigma)$ idealinin üzerine götürür. Bileşke $\tau$, $c \in K$ elemanını $\sigma(c)$ elemanına, $\alpha$ elemanını $\alpha'$ elemanına götürür.
 
 $K(\alpha)$ cisminin her elemanı, $c_i \in K$ olmak üzere $\sum_{i<n} c_i\alpha^i$ biçimindedir. $K$ üzerinde $\sigma$ ile uyuşan bir $\rho$ homomorfizması bu elemanı $\sum \sigma(c_i)\rho(\alpha)^i$ elemanına götürür. Dolayısıyla $\rho(\alpha)$ değeri $\rho$'yu belirler ve bu, $\tau$'nun tek olduğunu ispatlar. Bu değer $m^\sigma$ polinomunun bir köküdür, çünkü $0 = \rho(m(\alpha)) = m^\sigma(\rho(\alpha))$. Tersine, $m^\sigma$ polinomunun $M$ içindeki her $\alpha'$ kökü, teoremin ilk kısmı gereğince böyle bir homomorfizma verir. Böylece homomorfizmalar, $m^\sigma$ polinomunun $M$ içindeki farklı kökleriyle karşılık gelir ve en çok $\deg m^\sigma = \deg m$ kök vardır.
 :::

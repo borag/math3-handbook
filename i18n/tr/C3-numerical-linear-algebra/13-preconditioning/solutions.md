@@ -58,7 +58,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pcd-scaling-2x2
-$A$ matrisinin özdeğerleri $(101 \pm \sqrt{9805})/2$'dir, yani 100.0101 ve 0.9899. Dolayısıyla $\kappa(A) \approx 101.03$. Ölçeklenmiş matrisin köşegeni birdir, köşegen dışı elemanı $1/10$'dur ve özdeğerleri 1.1 ile 0.9'dur, yani $\kappa = 11/9$. $q = 2$ ile teorem yalnızca $\kappa(E A E) \ge 0.611$ verir ve bu, $\kappa \ge 1$'den daha azını söyler. Aslında $2 \times 2$ bir matris için eşit köşegen elemanları en iyisidir. $2 \times 2$ bir simetrik pozitif tanımlı matris için $\kappa + 1/\kappa + 2 = \operatorname{tr}^{2} / \det$ olur, bu yüzden $\kappa$, $\operatorname{tr}^{2} / \det$ ile birlikte büyür. $E A E$ matrisinin determinantı $e_1^{2} e_2^{2}$ çarpanına kadar sabittir ve $a_{11} e_1^{2} + a_{22} e_2^{2}$ izi, çarpım sabitken iki terim eşit olduğunda en küçüktür.
+$A$ matrisinin özdeğerleri $(101 \pm \sqrt{9805})/2$'dir, yani 100.0101 ve 0.9899. Dolayısıyla $\kappa(A) \approx 101.03$. Ölçeklenmiş matrisin köşegeni birdir, köşegen dışı elemanı $1/10$'dur ve özdeğerleri 1.1 ile 0.9'dur, yani $\kappa = 11/9$. $q = 2$ ile teorem yalnızca $\kappa(E A E) \ge 0.611$ verir ve bu, $\kappa \ge 1$'den daha azını söyler. Aslında $2 \times 2$ bir matris için eşit köşegen elemanları en iyisidir. $2 \times 2$ bir simetrik pozitif tanımlı matris için $\kappa + 1/\kappa + 2 = \operatorname{tr}^{2} / \det$ olur, bu yüzden $\kappa$, $\operatorname{tr}^{2} / \det$ ile birlikte büyür. $E A E$ matrisinin determinantı $e_1^{2} e_2^{2}$ çarpanı farkıyla sabittir ve $a_{11} e_1^{2} + a_{22} e_2^{2}$ izi, çarpım sabitken iki terim eşit olduğunda en küçüktür.
 :::
 
 ::: solution exr:pcd-ic0-tridiagonal

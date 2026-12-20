@@ -61,7 +61,7 @@ $R = \mathbb{Z}/6$ olsun.
 ::: exercise exr:injf-local-groups {level=2}
 $p$ bir asal sayı olsun.
 
-1. $\lambda: \mathbb{Q} \to \mathbb{Q}_{(p)}$ dönüşümü bire bir ve örten olduğu anlamında $\mathbb{Q}_{(p)} = \mathbb{Q}$ olduğunu ve her $q \neq p$ asal sayısı için $\mathbb{Z}(q^\infty)_{(p)} = 0$ olduğunu gösterin.
+1. $\lambda: \mathbb{Q} \to \mathbb{Q}_{(p)}$ dönüşümü birebir ve örten olduğu anlamında $\mathbb{Q}_{(p)} = \mathbb{Q}$ olduğunu ve her $q \neq p$ asal sayısı için $\mathbb{Z}(q^\infty)_{(p)} = 0$ olduğunu gösterin.
 2. $(\mathbb{Q}/\mathbb{Z})_{(p)} \cong \mathbb{Z}(p^\infty)$ olduğunu gösterin.
 3. @prop:injf-localization-exact önermesini kullanarak $\mathbb{Q}/(\mathbb{Z}_{(p)}) \cong \mathbb{Z}(p^\infty)$ olduğunu gösterin. Burada $\mathbb{Z}_{(p)}$, $\mathbb{Q}$'nün bir alt grubudur.
 :::

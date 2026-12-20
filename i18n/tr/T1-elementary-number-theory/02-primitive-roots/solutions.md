@@ -16,8 +16,8 @@ reviewed_by: ""
 
 ::: answer chk:ord-counting
 1. 20'nin bölenleri 1, 2, 4, 5, 10 ve 20'dir ve $1 + 1 + 2 + 4 + 4 + 8 = 20$.
-2. $\varphi(5) = 4$ birimsel elemanın mertebesi 5, $\varphi(6) = 2$ birimsel elemanın mertebesi 6'dır. 7, 30'u bölmediği için hiçbirinin mertebesi 7 değildir.
-3. 15 modülünde mertebesi 2 olan birimsel elemanlar 4, 11 ve 14'tür. Bunlar üç tanedir ve $\varphi(2) = 1$'den fazladır, çünkü 15 asal değildir.
+2. $\varphi(5) = 4$ tersinir elemanın mertebesi 5, $\varphi(6) = 2$ tersinir elemanın mertebesi 6'dır. 7, 30'u bölmediği için hiçbirinin mertebesi 7 değildir.
+3. 15 modülünde mertebesi 2 olan tersinir elemanlar 4, 11 ve 14'tür. Bunlar üç tanedir ve $\varphi(2) = 1$'den fazladır, çünkü 15 asal değildir.
 :::
 
 ::: answer chk:ord-primitive-p
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:ord-indices
 1. $\operatorname{ind}_2(10) = 10$ ve $\operatorname{ind}_2(12) = 6$. Şimdi $120 \equiv 3 \pmod{13}$ ve $\operatorname{ind}_2(3) = 4 \equiv 10 + 6 \pmod{12}$.
-2. Burada $\gcd(3, 12) = 3$, bu yüzden bir birimsel eleman ancak ve ancak indeksi 3'ün katıysa bir küptür. Yani 2 (indeksi 1) bir küp değildir, 5 (indeksi 9) ve 8 (indeksi 3) ise küptür: $7^3 \equiv 5$ ve $2^3 = 8$.
+2. Burada $\gcd(3, 12) = 3$, bu yüzden bir tersinir eleman ancak ve ancak indeksi 3'ün katıysa bir küptür. Yani 2 (indeksi 1) bir küp değildir, 5 (indeksi 9) ve 8 (indeksi 3) ise küptür: $7^3 \equiv 5$ ve $2^3 = 8$.
 3. Anahtar $19^3 \bmod 23$'tür. $19^2 = 361 \equiv 16$ ve $16 \cdot 19 = 304 \equiv 5$, bu yüzden anahtar 5'tir.
 :::
 
@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ord-small-periods
-Periyotlar 6, 6 ve 16'dır, çünkü $\operatorname{ord}_7(10) = 6$, $\operatorname{ord}_{13}(10) = 6$ ve $\operatorname{ord}_{17}(10) = 16$. $k/7$ kesirlerinin ondalık açılımları $0.142857\ldots$, $0.285714\ldots$, $0.428571\ldots$, $0.571428\ldots$, $0.714285\ldots$ ve $0.857142\ldots$'dir. $1/7$'yi $10^j$ ile çarpmak rakamlarını $j$ basamak sola kaydırır ve $10^j/7$'nin kesir kısmı $r = 10^j \bmod 7$ olmak üzere $r/7$'dir. 10, 7 modülünde bir ilkel kök olduğu için $r$, $1, \dots, 6$ değerlerini alır, bu yüzden her $k/7$, $1/7$'nin bloğunun bir kaymasıdır.
+Periyotlar 6, 6 ve 16'dır, çünkü $\operatorname{ord}_7(10) = 6$, $\operatorname{ord}_{13}(10) = 6$ ve $\operatorname{ord}_{17}(10) = 16$. $k/7$ kesirlerinin ondalık açılımları $0.142857\ldots$, $0.285714\ldots$, $0.428571\ldots$, $0.571428\ldots$, $0.714285\ldots$ ve $0.857142\ldots$'dir. $1/7$'yi $10^j$ ile çarpmak basamaklarını $j$ basamak sola kaydırır ve $10^j/7$'nin kesir kısmı $r = 10^j \bmod 7$ olmak üzere $r/7$'dir. 10, 7 modülünde bir ilkel kök olduğu için $r$, $1, \dots, 6$ değerlerini alır, bu yüzden her $k/7$, $1/7$'nin bloğunun bir kaymasıdır.
 :::
 
 ::: solution exr:ord-index-solve
@@ -77,7 +77,7 @@ $(n - 1)^2 \equiv (-1)^2 = 1$ ve $n \geq 3$ için $-1 \not\equiv 1$, bu yüzden 
 :::
 
 ::: solution exr:ord-fifth-powers
-Burada $\varphi(11) = 10$. $k = 5$ için $d = 5$ ve $3^{10/5} = 9 \not\equiv 1$, bu yüzden çözüm yoktur. $k = 3$ için $d = 1$, bu yüzden tek bir çözüm vardır. $3 \cdot 7 = 21 \equiv 1 \pmod{10}$ olduğu için $x = 3^7$ bir çözümdür: $(3^7)^3 = 3^{21} = (3^{10})^2 \cdot 3 \equiv 3$. $3^5 = 243 \equiv 1$ olduğu için $x \equiv 3^7 \equiv 9$ ve $9^3 = 729 \equiv 3$. Birimsel elemanların beşinci kuvvetleri $10/5 = 2$ sınıf oluşturur: 1 ve 10.
+Burada $\varphi(11) = 10$. $k = 5$ için $d = 5$ ve $3^{10/5} = 9 \not\equiv 1$, bu yüzden çözüm yoktur. $k = 3$ için $d = 1$, bu yüzden tek bir çözüm vardır. $3 \cdot 7 = 21 \equiv 1 \pmod{10}$ olduğu için $x = 3^7$ bir çözümdür: $(3^7)^3 = 3^{21} = (3^{10})^2 \cdot 3 \equiv 3$. $3^5 = 243 \equiv 1$ olduğu için $x \equiv 3^7 \equiv 9$ ve $9^3 = 729 \equiv 3$. Tersinir elemanların beşinci kuvvetleri $10/5 = 2$ sınıf oluşturur: 1 ve 10.
 :::
 
 ::: solution exr:ord-fermat-primes
@@ -93,17 +93,17 @@ $\varphi(q) = 2p$, bu yüzden her mertebe 1, 2, $p$ ya da $2p$'dir. Mertebe 1 is
 :::
 
 ::: solution exr:ord-power-sums
-$g$ bir ilkel kök olsun. $1, \dots, p - 1$ birimsel elemanları $g^0, \dots, g^{p-2}$ sayılarıdır, bu yüzden toplam $r = g^k$ olmak üzere $\sum_{i=0}^{p-2} r^i$'dir. $(p - 1) \mid k$ ise $r \equiv 1$ ve toplam $p - 1 \equiv -1$'dir. Aksi hâlde $r \not\equiv 1$ ve $(r - 1) \sum_{i=0}^{p-2} r^i = r^{p-1} - 1 \equiv 0$. $r - 1$ bir birimsel eleman olduğu için toplam $\equiv 0$'dır.
+$g$ bir ilkel kök olsun. $1, \dots, p - 1$ tersinir elemanları $g^0, \dots, g^{p-2}$ sayılarıdır, bu yüzden toplam $r = g^k$ olmak üzere $\sum_{i=0}^{p-2} r^i$'dir. $(p - 1) \mid k$ ise $r \equiv 1$ ve toplam $p - 1 \equiv -1$'dir. Aksi hâlde $r \not\equiv 1$ ve $(r - 1) \sum_{i=0}^{p-2} r^i = r^{p-1} - 1 \equiv 0$. $r - 1$ bir tersinir eleman olduğu için toplam $\equiv 0$'dır.
 :::
 
 ::: solution exr:ord-universal-exponent
-1. Her mertebe $\varphi(n)$'yi böler, bu yüzden en küçük ortak katları da böler. $n \geq 3$ için $-1$ birimsel elemanının mertebesi 2'dir, bu yüzden $2 \mid \lambda_C(n)$.
+1. Her mertebe $\varphi(n)$'yi böler, bu yüzden en küçük ortak katları da böler. $n \geq 3$ için $-1$ tersinir elemanının mertebesi 2'dir, bu yüzden $2 \mid \lambda_C(n)$.
 2. @prop:ord-carmichael-formula gereğince $\lambda_C(n)$, $n$'nin $q$ asal kuvvet çarpanları üzerinden $\lambda_C(q)$ değerlerinin en küçük ortak katıdır. Yani ancak ve ancak her $\lambda_C(q) \leq 2$ ise $\lambda_C(n) \leq 2$ olur. Tek asal kuvvetleri arasında yalnızca $q = 3$ için $\lambda_C(q) = p^{k-1}(p - 1) \leq 2$ olur, 2'nin kuvvetleri arasında da yalnızca 2, 4 ve 8 için olur. Yani ancak ve ancak $n \mid 24$ ise $\lambda_C(n) \leq 2$ olur ve 24'ün $n \geq 3$ olan bölenleri için $\lambda_C(n) = 2$.
 :::
 
 ::: solution exr:ord-midy
-1. $0 < a < n$ için $a/n$'nin rakamları ancak ve ancak $(10^j - 1)a/n$ bir tam sayıysa ilk rakamdan itibaren $j$ periyoduyla tekrar eder. $\gcd(a, n) = 1$ olduğu için bu, @prop:ord-decimal-period önermesindeki gibi $n \mid 10^j - 1$ demektir. $a/n$'ye bir tam sayı eklemek noktadan sonraki rakamlarını değiştirmez. Yani periyot $\operatorname{ord}_n(10)$'dur. $1/49$ için 42, $1/77$ için $\operatorname{lcm}(6, 2) = 6$'dır.
-2. $(10^k)^2 \equiv 1$ ve $10^k \not\equiv 1$, bu yüzden @thm:zn-lagrange gereğince $10^k \equiv -1$. $10^k = pt - 1$ yazın. O zaman $10^k/p$'nin kesir kısmı $1 - 1/p$'dir. Blok, yarıları $H$ ve $L$ olmak üzere $H \cdot 10^k + L$ olsun. $10^k/p$'nin noktadan sonraki rakamları, $1/p$'nin rakamlarının $k$ basamak kaydırılmışıdır, bu yüzden kesir kısmı $(L \cdot 10^k + H)/(10^{2k} - 1)$'dir. Şimdi $1/p = (H \cdot 10^k + L)/(10^{2k} - 1)$ ve $1/p$ ile $10^k/p$'nin kesir kısmının toplamı 1'dir. Yani $(H + L)(10^k + 1) = 10^{2k} - 1$ ve $H + L = 10^k - 1$.
+1. $0 < a < n$ için $a/n$'nin basamakları ancak ve ancak $(10^j - 1)a/n$ bir tam sayıysa ilk basamaktan itibaren $j$ periyoduyla tekrar eder. $\gcd(a, n) = 1$ olduğu için bu, @prop:ord-decimal-period önermesindeki gibi $n \mid 10^j - 1$ demektir. $a/n$'ye bir tam sayı eklemek noktadan sonraki basamaklarını değiştirmez. Yani periyot $\operatorname{ord}_n(10)$'dur. $1/49$ için 42, $1/77$ için $\operatorname{lcm}(6, 2) = 6$'dır.
+2. $(10^k)^2 \equiv 1$ ve $10^k \not\equiv 1$, bu yüzden @thm:zn-lagrange gereğince $10^k \equiv -1$. $10^k = pt - 1$ yazın. O zaman $10^k/p$'nin kesir kısmı $1 - 1/p$'dir. Blok, yarıları $H$ ve $L$ olmak üzere $H \cdot 10^k + L$ olsun. $10^k/p$'nin noktadan sonraki basamakları, $1/p$'nin basamaklarının $k$ basamak kaydırılmışıdır, bu yüzden kesir kısmı $(L \cdot 10^k + H)/(10^{2k} - 1)$'dir. Şimdi $1/p = (H \cdot 10^k + L)/(10^{2k} - 1)$ ve $1/p$ ile $10^k/p$'nin kesir kısmının toplamı 1'dir. Yani $(H + L)(10^k + 1) = 10^{2k} - 1$ ve $H + L = 10^k - 1$.
 :::
 
 ::: hint exr:ord-hooley
@@ -112,7 +112,7 @@ $g$ bir ilkel kök olsun. $1, \dots, p - 1$ birimsel elemanları $g^0, \dots, g^
 
 ::: hint exr:ord-heath-brown
 1. 2, 3 ve 5 asaldır ve hiçbiri $-1$ ya da bir kare değildir. Sanı en çok iki asal için geçersizdir, bu yüzden üçünden biri için geçerlidir.
-2. $k = 2$ ile @thm:ord-power-residue gereğince bir birimsel eleman ancak ve ancak indeksi çiftse bir karedir. $\operatorname{ind}(a)$ ve $\operatorname{ind}(b)$ tekse, $\operatorname{ind}(ab) \equiv \operatorname{ind}(a) + \operatorname{ind}(b)$ çift olan $p - 1$ modülünde çifttir. Bir kare ilkel kök değildir, bu yüzden $a$ ve $b$ ilkel kökse $ab$ değildir.
+2. $k = 2$ ile @thm:ord-power-residue gereğince bir tersinir eleman ancak ve ancak indeksi çiftse bir karedir. $\operatorname{ind}(a)$ ve $\operatorname{ind}(b)$ tekse, $\operatorname{ind}(ab) \equiv \operatorname{ind}(a) + \operatorname{ind}(b)$ çift olan $p - 1$ modülünde çifttir. Bir kare ilkel kök değildir, bu yüzden $a$ ve $b$ ilkel kökse $ab$ değildir.
 :::
 
 ::: hint exr:ord-diffie-hellman-paper

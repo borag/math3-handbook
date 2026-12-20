@@ -12,7 +12,7 @@ F1, matematiği kümeler, fonksiyonlar ve denklik bağıntıları üzerine kurdu
 8'den küçük çift sayılar kümesi üç biçimde çizilmiş. Solda: `ℕ` tipinin bir bölgesi. Ortada: her sayıyı doğru ya da yanlış olan `Even x` önermesine gönderen yüklem. Sağda: terimleri, bir sayı ile bu sayının `s` içinde olduğunun ispatından oluşan çiftler olan `↥s` alt tipi.
 :::
 
-Kısım 8.1 kümeleri yüklemler olarak tanımlar ve F1'deki özdeşlikleri yeniden ispatlar. Kısım 8.2 görüntüleri ve ters görüntüleri ele alır. Kısım 8.3 bire bir, örten ve bire bir örten dönüşümleri ve bir dönüşümü tersiyle birlikte tutan `Equiv` yapısını ele alır. Kısım 8.4 sonlu kümeleri, sonlu tipleri ve güvercin yuvası ilkesini ele alır. Kısım 8.5 bir kümeyi tipe dönüştürür. Kısım 8.6 bölüm tiplerini, $n$ modülünde tam sayıları ve rasyonel sayıları kurar. Kısım 8.7 iki genişleme ilkesini, yani fonksiyonlar ve önermeler için olanları açıklar ve ilkinin Lean'de bir teorem olduğunu gösterir.
+Kısım 8.1 kümeleri yüklemler olarak tanımlar ve F1'deki özdeşlikleri yeniden ispatlar. Kısım 8.2 görüntüleri ve ters görüntüleri ele alır. Kısım 8.3 birebir, örten ve birebir örten dönüşümleri ve bir dönüşümü tersiyle birlikte tutan `Equiv` yapısını ele alır. Kısım 8.4 sonlu kümeleri, sonlu tipleri ve güvercin yuvası ilkesini ele alır. Kısım 8.5 bir kümeyi tipe dönüştürür. Kısım 8.6 bölüm tiplerini, $n$ modülünde tam sayıları ve rasyonel sayıları kurar. Kısım 8.7 iki genişleme ilkesini, yani fonksiyonlar ve önermeler için olanları açıklar ve ilkinin Lean'de bir teorem olduğunu gösterir.
 
 ## Hedefler
 
@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - Lean'de kümeleri okumak ve yazmak, küme özdeşliklerini `ext`, `rintro` ve `simp` ile ispatlamak;
 - görüntüler ve ters görüntüler hakkındaki gerçekleri `⟨x, hx, rfl⟩` kalıbıyla ispatlamak;
-- bir dönüşümün bire bir ya da örten olduğunu ispatlamak ve tersiyle birlikte bir `Equiv` kurmak;
+- bir dönüşümün birebir ya da örten olduğunu ispatlamak ve tersiyle birlikte bir `Equiv` kurmak;
 - bir eşlemenin neden yalnızca seçim aksiyomuyla bir `Equiv` verdiğini açıklamak;
 - `Finset` ile hesap yapmak, toplamları tümevarımla ispatlamak ve güvercin yuvası ilkesini kullanmak;
 - bir kümeyi, çevreleyen tipe zorlamasıyla birlikte tip olarak kullanmak;

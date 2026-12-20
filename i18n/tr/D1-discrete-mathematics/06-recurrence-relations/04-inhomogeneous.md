@@ -27,7 +27,7 @@ Tek bir $(u_n)$ çözümüne özel çözüm denir. Yani çözümler şunlardır:
 $$ a_n = u_n + h_n , $$
 burada $(h_n)$, homojen kısmın Kısım 2 ve 3'te anlatılan çözümlerini dolaşır. Başlangıç değerleri $h_n$ içindeki sabitleri en sonda, özel çözüm bulunduktan sonra belirler.
 
-Bir özel çözümü nasıl buluruz? $f(n)$'nin bir polinom çarpı bir kuvvet olduğu yaygın durumda, neyi denememiz gerektiğini Kısım 3'teki kuram söyler.
+Bir özel çözümü nasıl buluruz? $f(n)$'nin bir polinom çarpı bir kuvvet olduğu yaygın durumda, neyi denememiz gerektiğini Kısım 3'teki teori söyler.
 
 ::: proposition prop:rec-particular (Bir özel çözüm)
 $Q$, $d$. dereceden bir polinom ve $s \ne 0$ olmak üzere fazladan terim $f(n) = Q(n) s^n$ olsun. $m$, $s$'nin $p$ karakteristik polinomunun bir kökü olarak katlılığı olsun; $p(s) \ne 0$ ise $m = 0$ olsun. O zaman indirgeme bağıntısının, $q$ derecesi en çok $d$ olan bir polinom olmak üzere $u_n = n^m q(n) s^n$ biçiminde bir özel çözümü vardır.

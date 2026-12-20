@@ -20,7 +20,7 @@ $$ \bar f \, \bar g = \overline{fg} = 0 . $$
 $(R/(p))[x]$ halkası @prop:pring-degree gereğince bir tamlık bölgesidir, bu yüzden $\bar f = 0$ ya da $\bar g = 0$ olur. Yani $p$, $f$'nin bütün katsayılarını ya da $g$'nin bütün katsayılarını böler. Bu, $f$ ve $g$'nin ilkel olduğu varsayımıyla çelişir.
 :::
 
-Bu ifadeye, sayılar teorisindeki karesel kalanlar üzerine Gauss lemmasından ayırt etmek için **polinomlar için Gauss lemması** (Gauss's lemma for polynomials) denir. İspat, $R$ içindeki bölünebilirlik sorusunu, bir tamlık bölgesi üzerindeki polinom halkasında sıfır bölen olmaması olgusuna çevirir. @fig:pring-mod-p içindeki resim, ilkel olmayan iki polinom için bu adımı gösteriyor.
+Bu ifadeye, sayı teorisindeki karesel kalanlar üzerine Gauss lemmasından ayırt etmek için **polinomlar için Gauss lemması** (Gauss's lemma for polynomials) denir. İspat, $R$ içindeki bölünebilirlik sorusunu, bir tamlık bölgesi üzerindeki polinom halkasında sıfır bölen olmaması olgusuna çevirir. @fig:pring-mod-p içindeki resim, ilkel olmayan iki polinom için bu adımı gösteriyor.
 
 ::: figure fig:pring-mod-p {fig=a4-pring-mod-p width=0.9}
 İçeriği $6$ olan $(4x + 6)(3x + 3) = 12x^2 + 30x + 18$ çarpımı, onu bölen iki asalın modülünde okunmuş. Solda: $2$ modülünde birinci çarpan $0$, ikinci çarpan $x + 1$ olur. Sağda: $3$ modülünde birinci çarpan $x$, ikinci çarpan $0$ olur. Çarpımın bütün katsayılarını bölen her asal, çarpanlardan birinin bütün katsayılarını böler.

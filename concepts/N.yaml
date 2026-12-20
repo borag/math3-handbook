@@ -2724,7 +2724,7 @@
   term:
     en: isolated point
     vi: điểm cô lập
-    tr: izole nokta
+    tr: yalıtılmış nokta
   forms:
     en: [isolated points]
     vi: [các điểm cô lập]
@@ -4237,7 +4237,7 @@
   term:
     en: isolated singularity
     vi: điểm bất thường cô lập
-    tr: ayrık tekil nokta
+    tr: yalıtılmış tekil nokta
   forms:
     en: [isolated singularities, singularity, singularities]
     vi: [các điểm bất thường cô lập]
@@ -8699,11 +8699,11 @@
   term:
     en: main cardioid
     vi: đường tim chính
-    tr: ana kardiyoid
+    tr: ana kardioit
   forms:
     en: [main cardioids]
     vi: [các đường tim chính]
-    tr: [ana kardiyoidler]
+    tr: [ana kardioitler]
   home: N10/13-julia-sets/05-jul-mandelbrot
   prerequisites: [mandelbrot-set, cardioid, attracting-fixed-point]
   mathlib: none

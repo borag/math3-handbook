@@ -119,7 +119,7 @@ reviewed_by: ""
 
 ::: solution exr:rcrt-needs-coprime
 1. $r$, $(1, 0)$'a gidiyorsa $1 - r \in I$ ve $r \in J$, bu yüzden $1 = (1 - r) + r \in I + J$. Tersine, $I + J = R$ ise dönüşüm @thm:rcrt-crt gereğince örtendir.
-2. $\gcd(m, n) = 1$ ise bu, @cor:rcrt-f1 sonucudur. $\gcd(m, n) = d > 1$ ise $\operatorname{lcm}(m, n) = mn/d < mn$, $(0, 0)$'a gider ama $\mathbb{Z}/mn$ içinde $0$ değildir. Bu yüzden dönüşüm bire bir değildir ve iki tarafın da $mn$ elemanı olduğu için örten de değildir.
+2. $\gcd(m, n) = 1$ ise bu, @cor:rcrt-f1 sonucudur. $\gcd(m, n) = d > 1$ ise $\operatorname{lcm}(m, n) = mn/d < mn$, $(0, 0)$'a gider ama $\mathbb{Z}/mn$ içinde $0$ değildir. Bu yüzden dönüşüm birebir değildir ve iki tarafın da $mn$ elemanı olduğu için örten de değildir.
 3. Görüntüsü $(1, 0)$ olan bir eleman, $x$'in $2$ modülünde $1$ olan bir $xg$ katı olurdu. Bu katın sabit terimi $0$'dır, oysa $2$ modülünde $1$ olan bir polinomun sabit terimi tektir.
 :::
 

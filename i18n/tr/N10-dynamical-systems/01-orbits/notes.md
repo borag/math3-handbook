@@ -18,7 +18,7 @@ Robert Devaney'nin ders kitabı [@devaney2003] ilk kez 1986'da yayımlandı. Do�
 
 ## Buradan nereye
 
-Bölüm 2, bir dönüşümü sabit bir noktada doğrusallaştırır. Modülü $1$ olan özdeğeri bulunmayan bir sabit noktaya hiperbolik denir ve bu noktanın yakınında dönüşüm, doğrusal kısmına eşleniktir. Bölüm 3, böyle bir noktanın kararlı ve kararsız manifoldlarını verir. Bölüm 4, hangi dönüşümlerin pertürbasyon altında eşleniklik sınıfını koruduğunu sorar. @ex:orb-logistic-two-cycle örneğindeki $4 + 2\mu - \mu^2$ çarpanı $\mu = 1 + \sqrt6$ değerinde $-1$'i geçer ve Bölüm 7, orada doğan $2^n$ periyotlu çevrimleri izler. @sec:orb-circle kısmındaki yükseltmeler ve derece, Bölüm 6'nın dönme sayısına götürür. İkiye katlama dönüşümünün ikili rakamları Bölüm 8'in sembolik dinamiğine, yoğun yörüngesi ve yoğun periyodik noktaları ise Bölüm 10'daki kaosa götürür.
+Bölüm 2, bir dönüşümü sabit bir noktada doğrusallaştırır. Modülü $1$ olan özdeğeri bulunmayan bir sabit noktaya hiperbolik denir ve bu noktanın yakınında dönüşüm, doğrusal kısmına eşleniktir. Bölüm 3, böyle bir noktanın kararlı ve kararsız manifoldlarını verir. Bölüm 4, hangi dönüşümlerin pertürbasyon altında eşleniklik sınıfını koruduğunu sorar. @ex:orb-logistic-two-cycle örneğindeki $4 + 2\mu - \mu^2$ çarpanı $\mu = 1 + \sqrt6$ değerinde $-1$'i geçer ve Bölüm 7, orada doğan $2^n$ periyotlu çevrimleri izler. @sec:orb-circle kısmındaki yükseltmeler ve derece, Bölüm 6'nın dönme sayısına götürür. İkiye katlama dönüşümünün ikili basamakları Bölüm 8'in sembolik dinamiğine, yoğun yörüngesi ve yoğun periyodik noktaları ise Bölüm 10'daki kaosa götürür.
 
 ## Başka kitaplar
 

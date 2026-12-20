@@ -54,7 +54,7 @@ Burada $g''(0) = u_{xx}(\mathbf{a})$ ve $|g''''| \le M$ olduğundan, $h^2$'ye b�
 Demek ki harmonik bir fonksiyon için merkezdeki değer, dört komşunun ortalamasından en çok $M h^4 / 24$ kadar farklıdır. Harmonik fonksiyonlar, her noktada ve her küçük ölçekte komşularının ortalamasına yakın olan fonksiyonlardır. Denge durumları olarak kullanılmalarının nedeni budur: çevresindeki ortalamadan farklı olan bir sıcaklık akardı.
 
 ::: example ex:hder-stencil-numbers (Formül sayılarla)
-Harmonik olan $u = e^x \cos y$ fonksiyonunu ve $\mathbf{a} = \mathbf{0}$ noktasını alın. $h = 0.1$ için @prop:hder-five-point içindeki oran $0.0016667$, $h = 0.05$ için $0.00041667$ olur. $h$'yi yarıya indirmek hatayı 4'e böler, tıpkı $M h^2 / 6$ sınırının öngördüğü gibi. Gerçekten de $e^h + e^{-h} - 2 = h^2 + h^4/12 + \dots$ ve $2\cos h - 2 = -h^2 + h^4/12 - \dots$ olduğundan oran, $h^4$ mertebesindeki terimlere kadar $h^2/6$'dır.
+Harmonik olan $u = e^x \cos y$ fonksiyonunu ve $\mathbf{a} = \mathbf{0}$ noktasını alın. $h = 0.1$ için @prop:hder-five-point içindeki oran $0.0016667$, $h = 0.05$ için $0.00041667$ olur. $h$'yi yarıya indirmek hatayı 4'e böler, tıpkı $M h^2 / 6$ sınırının öngördüğü gibi. Gerçekten de $e^h + e^{-h} - 2 = h^2 + h^4/12 + \dots$ ve $2\cos h - 2 = -h^2 + h^4/12 - \dots$ olduğundan oran, $h^4$ mertebesindeki terimler farkıyla $h^2/6$'dır.
 :::
 
 ## İçeride maksimum yok

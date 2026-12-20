@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Yöntem
 
-A2 cildi [[conjugate-gradient|eşlenik gradyan yöntemini]] tanıttı (@eq:nla-cg). Yöntem $x_0 = 0$, $r_0 = p_0 = b$ ile başlar ve A-ortogonal olan $p_k$ doğrultuları boyunca ilerler: $j \ne k$ için $p_j^{\mathsf T} A p_k = 0$. Her adım, $p_k$ boyunca yapılan bir doğru araması @eq:itm-line-search adımıdır ve yeni doğrultu, yeni artık ile eski doğrultunun bir katının toplamıdır. Bir fonksiyon olarak verilen $A$ operatörü için Go kodu:
+A2 cildi [[conjugate-gradient|eşlenik gradyan yöntemini]] tanıttı (@eq:nla-cg). Yöntem $x_0 = 0$, $r_0 = p_0 = b$ ile başlar ve A-ortogonal olan $p_k$ yönleri boyunca ilerler: $j \ne k$ için $p_j^{\mathsf T} A p_k = 0$. Her adım, $p_k$ boyunca yapılan bir doğru araması @eq:itm-line-search adımıdır ve yeni yön, yeni artık ile eski yönün bir katının toplamıdır. Bir fonksiyon olarak verilen $A$ operatörü için Go kodu:
 
 ```go file=examples/C1/iterative/iterative.go region=cg
 for k := 1; k <= maxSteps && res[k-1] > tol; k++ {
@@ -106,7 +106,7 @@ Kayan noktalı aritmetikte artıklar birkaç adım sonra ortogonalliklerini yiti
 :::
 
 ::: pitfall pit:itm-cg-stopping
-Kuramın denetlediği A-norm hatası, çalışma sırasında elde değildir. Kod, $\lVert r_k \rVert_2 / \lVert b \rVert_2$ küçük olduğunda durur. $\lVert e_k \rVert_2 \le \lVert A^{-1} \rVert_2 \lVert r_k \rVert_2$ olduğundan küçük bir artık, $\kappa$ kat kadar büyük bir bağıl hata verebilir. A-norm hatası düşerken artık da bazı adımlarda yükselebilir.
+Teorinin denetlediği A-norm hatası, çalışma sırasında elde değildir. Kod, $\lVert r_k \rVert_2 / \lVert b \rVert_2$ küçük olduğunda durur. $\lVert e_k \rVert_2 \le \lVert A^{-1} \rVert_2 \lVert r_k \rVert_2$ olduğundan küçük bir artık, $\kappa$ kat kadar büyük bir bağıl hata verebilir. A-norm hatası düşerken artık da bazı adımlarda yükselebilir.
 :::
 
 ::: check chk:itm-cg

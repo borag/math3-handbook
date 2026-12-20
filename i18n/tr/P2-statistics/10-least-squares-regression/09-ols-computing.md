@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ formülü bir program önerir: $X^{\mathsf T}X$ matrisini kurun ve normal denklemleri çözün. Bazı veri kümeleri için bu yol, hiçbir uyarı vermeden tek bir doğru rakamı bile olmayan sayılar döndürür. Bu kısım bunun nedenini gösterir ve uyumu, istatistik programlarının yaptığı gibi, bunun yerine Householder QR ile hesaplar.
+$\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ formülü bir program önerir: $X^{\mathsf T}X$ matrisini kurun ve normal denklemleri çözün. Bazı veri kümeleri için bu yol, hiçbir uyarı vermeden tek bir doğru basamağı bile olmayan sayılar döndürür. Bu kısım bunun nedenini gösterir ve uyumu, istatistik programlarının yaptığı gibi, bunun yerine Householder QR ile hesaplar.
 
 ## Aynı kestirime giden iki yol
 
@@ -17,7 +17,7 @@ $$ \kappa(X^{\mathsf T}X) = \kappa(X)^2 . $$
 Normal denklemler, daha başlamadan kaybedilen basamak sayısını iki katına çıkarır. QR yolu $X$ ile çalışır ve küçük artıklı bir uyum için hatası $\kappa(X)$ ile belirlenir.
 
 ::: example ex:ols-ill-conditioned (Kısa bir aralıkta polinom)
-$x_i = 10 + \frac{i}{29}$, $i = 0, \dots, 29$ olan 30 noktayı, $1, x, x^2, x^3, x^4$ sütunlarını, hepsi 1'e eşit katsayıları ve gürültüsüz $\mathbf{y} = X\boldsymbol{\beta}$ değerini alın. Sütunlar neredeyse paraleldir, çünkü $[10, 11]$ aralığında $x^4$, daha düşük kuvvetlerin bir bileşiminden pek farklı değildir. Burada $\kappa(X) = 3.0 \cdot 10^{10}$ ve $\kappa(X^{\mathsf T}X) = 3.1 \cdot 10^{19}$ olur. Bu sayı, makine duyarlığının tersi olan $4.5 \cdot 10^{15}$ değerinden büyüktür. Paketin `TestIllConditioned` testi problemi iki yolla da çözer. Householder QR, $\hat{\boldsymbol{\beta}}$ değerini $9.6 \cdot 10^{-7}$ göreli hatayla döndürür. Normal denklemler, göreli hatası 45 olan bir vektör döndürür: tek bir rakam bile doğru değildir. 5. derece için $\kappa(X^{\mathsf T}X) = 4.3 \cdot 10^{21}$ olur ve Cholesky yöntemi durur, çünkü hesaplanan $X^{\mathsf T}X$ pozitif tanımlı değildir.
+$x_i = 10 + \frac{i}{29}$, $i = 0, \dots, 29$ olan 30 noktayı, $1, x, x^2, x^3, x^4$ sütunlarını, hepsi 1'e eşit katsayıları ve gürültüsüz $\mathbf{y} = X\boldsymbol{\beta}$ değerini alın. Sütunlar neredeyse paraleldir, çünkü $[10, 11]$ aralığında $x^4$, daha düşük kuvvetlerin bir bileşiminden pek farklı değildir. Burada $\kappa(X) = 3.0 \cdot 10^{10}$ ve $\kappa(X^{\mathsf T}X) = 3.1 \cdot 10^{19}$ olur. Bu sayı, makine duyarlığının tersi olan $4.5 \cdot 10^{15}$ değerinden büyüktür. Paketin `TestIllConditioned` testi problemi iki yolla da çözer. Householder QR, $\hat{\boldsymbol{\beta}}$ değerini $9.6 \cdot 10^{-7}$ göreli hatayla döndürür. Normal denklemler, göreli hatası 45 olan bir vektör döndürür: tek bir basamak bile doğru değildir. 5. derece için $\kappa(X^{\mathsf T}X) = 4.3 \cdot 10^{21}$ olur ve Cholesky yöntemi durur, çünkü hesaplanan $X^{\mathsf T}X$ pozitif tanımlı değildir.
 :::
 
 Koşul sayıları dereceyle birlikte hızla büyür: 2 ile 5 arasındaki dereceler için $\kappa(X)$ sırasıyla $1.6 \cdot 10^5$, $6.8 \cdot 10^7$, $3.0 \cdot 10^{10}$ ve $1.3 \cdot 10^{13}$ olur. Bunun büyük kısmı kendi yarattığımız bir sorundur. Kuvvetleri kurmadan önce $x$ yerine $t = \frac{x - \bar x}{s_x}$ alın. O zaman 4. dereceden tasarımın $\kappa$ değeri $14.7$ olur. Uyum değerleri aynı kalır, çünkü sütunlar aynı uzayı gerer.
@@ -36,7 +36,7 @@ Girdi: $n \ge p$ olan $n \times p$ boyutlu bir $X$ matrisi ve $\mathbf{y} \in \m
 5. $R$'nin üstteki $p \times p$ bloğuyla $R\hat{\boldsymbol{\beta}} = \mathbf{c}$ üçgensel sistemini geriye doğru yerine koyma ile çözün.
 :::
 
-$\alpha$'nın işareti $a_1$'in işaretinin tersidir, böylece $a_1 - \alpha$ aynı işaretli iki sayının toplamı olur ve hiçbir rakam sadeleşmez. Program problemi çözmek için $Q_1$'i kurmaz. $\mathbf{v}$ vektörlerini saklar ve yansımaları $\mathbf{y}$'ye uygular. `HouseholderQR` içindeki 3. adım şöyledir:
+$\alpha$'nın işareti $a_1$'in işaretinin tersidir, böylece $a_1 - \alpha$ aynı işaretli iki sayının toplamı olur ve hiçbir basamak sadeleşmez. Program problemi çözmek için $Q_1$'i kurmaz. $\mathbf{v}$ vektörlerini saklar ve yansımaları $\mathbf{y}$'ye uygular. `HouseholderQR` içindeki 3. adım şöyledir:
 
 ```go file=examples/P2/regress/regress.go region=householder
 norm := colNorm(R, k, k) // the length of the column below row k

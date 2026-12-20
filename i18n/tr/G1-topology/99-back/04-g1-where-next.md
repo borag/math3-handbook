@@ -22,7 +22,7 @@ N6, bir uzayın Borel kümeleri üzerinde ölçüler kurar. Bunlar, açık küme
 
 ## F6 Kategori Teorisi ve F9 Zorlama
 
-F6, Kesim I'deki yapıları limitler ve kolimitler olarak okur: çarpımlar ve alt uzaylar limittir; bölümler ve yapıştırma ise kolimittir. Bölüm 12'deki üstel yasa bir eşlenikliğe, Bölüm 9'daki Stone-Čech kompaktlaştırması ise bir yansımaya dönüşür. F9 Zorlama, yoğun kümelerle kesişen filtrelerle, yani Bölüm 8 ve 11'in diliyle, küme kuramının yeni modellerini kurar. F9 için ayrıca F2 Mantık gerekir.
+F6, Kesim I'deki yapıları limitler ve kolimitler olarak okur: çarpımlar ve alt uzaylar limittir; bölümler ve yapıştırma ise kolimittir. Bölüm 12'deki üstel yasa bir eşlenikliğe, Bölüm 9'daki Stone-Čech kompaktlaştırması ise bir yansımaya dönüşür. F9 Zorlama, yoğun kümelerle kesişen filtrelerle, yani Bölüm 8 ve 11'in diliyle, küme teorisinin yeni modellerini kurar. F9 için ayrıca F2 Mantık gerekir.
 
 ## Diğer ciltler
 

@@ -27,13 +27,13 @@ A1, Bölüm 6 yedi kısımdan oluşur. Bu bölüm, ilk dört kısmın ve altınc
 | @prop:composition-linear | doğrusal dönüşümlerin bileşkesi doğrusaldır | 9.2 |
 | @def:kernel, @def:image | sıfıra giden vektörler, değerler | 9.3 |
 | @prop:kernel-image-subspaces | çekirdek ve görüntü alt uzaydır | 9.3 |
-| @prop:kernel-injective | ancak ve ancak çekirdek sıfır ise bire bir | 9.3 |
+| @prop:kernel-injective | ancak ve ancak çekirdek sıfır ise birebir | 9.3 |
 | @thm:matrix-of-map | $K^n$'den $K^m$'ye giden her doğrusal dönüşüm bir matristir | 9.4 |
 | @thm:composition-matrix | bileşkenin matrisi çarpımdır | 9.4 |
 | @def:rank-of-map, @def:nullity | görüntünün ve çekirdeğin boyutları | 9.5 |
 | @thm:rank-nullity-maps | $\dim V = \dim \ker T + \dim \operatorname{im} T$ | 9.6 |
 | @cor:dimension-bounds | boyutlar için sınırlar | @exr:fla-dimension-bounds |
-| @cor:injective-iff-surjective | bire bir olmak örten olmakla aynıdır | 9.7 |
+| @cor:injective-iff-surjective | birebir olmak örten olmakla aynıdır | 9.7 |
 | @thm:isomorphic-iff-dimension | ancak ve ancak boyutlar eşit ise izomorf | 9.7 |
 
 Sıra, ispatlardan gelir. Bir önerme ancak ispatının kullandığı önermelerden sonra ispatlanabilir. Bu yüzden her önermeden, ispatının kullandığı her önermeye bir ok çizeriz. Oklar, döngüsü olmayan yönlü bir çizge oluşturur ve @fig:fla-opening içindeki resim onu gösterir. Oklara uyan her sıra dosyanın sırası olabilir. Bölüm A1'in sırasını alır ve tek bir değişiklik yapar: Kısım 6.3'ün sonuçları Kısım 6.4'ün matrislerinden sonra gelir, çünkü bu sonuçlar rank-sıfırlık teoremine ihtiyaç duyar, başka hiçbir şeye ihtiyaç duymaz.

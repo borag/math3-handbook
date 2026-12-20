@@ -17,7 +17,7 @@ $\varphi : R \to S$, değişmeli halkalar arasında bir homomorfizma ve $M$ bir 
 $$ \mathrm{id}_S \otimes f : S \otimes_R M \to S \otimes_R N, \qquad s \otimes m \mapsto s \otimes f(m) . $$
 :::
 
-$\mathrm{id}_S \otimes f$ dönüşümü $S$-doğrusaldır, çünkü $s's \otimes m$ elemanını $s's \otimes f(m)$ elemanına gönderir. $m \mapsto 1 \otimes m$ dönüşümünün bire bir olması gerekmez: sonlu bir değişmeli grup $M$ için @prop:tnsm-q-torsion, $\mathbb{Q} \otimes_{\mathbb{Z}} M = 0$ verir.
+$\mathrm{id}_S \otimes f$ dönüşümü $S$-doğrusaldır, çünkü $s's \otimes m$ elemanını $s's \otimes f(m)$ elemanına gönderir. $m \mapsto 1 \otimes m$ dönüşümünün birebir olması gerekmez: sonlu bir değişmeli grup $M$ için @prop:tnsm-q-torsion, $\mathbb{Q} \otimes_{\mathbb{Z}} M = 0$ verir.
 
 ## Serbest modüller ve matrisler
 
@@ -32,7 +32,7 @@ Yani $f$'nin baz değişiminin matrisi $\varphi(A) = [\varphi(a_{ij})]$ olur: ba
 ::: example ex:tnsm-base-change-matrix ($p$ modülünde bir tam sayı matrisi)
 $\mathbb{Z}$ üzerinde $A = \begin{bmatrix} 2 & 1 \\ 1 & 3 \end{bmatrix}$ olsun. Smith normal biçimi $\operatorname{diag}(1, 5)$'tir, bu yüzden eş çekirdeği $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/5$ olur. $\det A = 5$ olduğundan, $A$'nın $\mathbb{Q}$'ye ya da $p \neq 5$ için $\mathbb{F}_p$'ye baz değişimi tersinirdir. $\mathbb{F}_5$ üzerinde çekirdek $(1, 3)$ ile gerilir, çünkü $2 + 3$ ve $1 + 9$ sayıları $5$ modülünde $0$'dır.
 
-Baz değişimi eş çekirdekleri korur (@thm:tnsm-right-exact): @prop:tnsm-cyclic-groups ile $\varphi(A)$'nın eş çekirdeği $\mathbb{F}_p \otimes \mathbb{Z}/5 \cong \mathbb{Z}/\gcd(p, 5)$ olur. Bu, $p = 5$ için $\mathbb{F}_5$, diğer durumlarda $0$'dır. Baz değişimi çekirdekleri korumaz: $A$, $\mathbb{Z}$ üzerinde bire birdir ama $\mathbb{F}_5$ üzerinde değildir.
+Baz değişimi koçekirdekleri korur (@thm:tnsm-right-exact): @prop:tnsm-cyclic-groups ile $\varphi(A)$'nın eş çekirdeği $\mathbb{F}_p \otimes \mathbb{Z}/5 \cong \mathbb{Z}/\gcd(p, 5)$ olur. Bu, $p = 5$ için $\mathbb{F}_5$, diğer durumlarda $0$'dır. Baz değişimi çekirdekleri korumaz: $A$, $\mathbb{Z}$ üzerinde birebirdir ama $\mathbb{F}_5$ üzerinde değildir.
 :::
 
 ## Karmaşıklaştırma

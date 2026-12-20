@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki doğal sayının toplamı, iki ayrık kümenin elemanlarını birlikte sayar. Çarpım ise ikilileri sayar. Aynı tanımlar herhangi iki kardinal için de işe yarar. Bu kısım tanımları verir, yasalarını ispatlar ve açık bir bire bir örten fonksiyonla $\aleph_0 + \aleph_0 = \aleph_0 \cdot \aleph_0 = \aleph_0$ olduğunu gösterir.
+İki doğal sayının toplamı, iki ayrık kümenin elemanlarını birlikte sayar. Çarpım ise ikilileri sayar. Aynı tanımlar herhangi iki kardinal için de işe yarar. Bu kısım tanımları verir, yasalarını ispatlar ve açık bir birebir örten fonksiyonla $\aleph_0 + \aleph_0 = \aleph_0 \cdot \aleph_0 = \aleph_0$ olduğunu gösterir.
 
 ## Tanımlar
 
@@ -42,7 +42,7 @@ Her iki kümenin de seçim aksiyomu kullanılmadan iyi sıralaması vardır. $(\
 Bu bölümde kardinaller arasındaki $+$ ve $\cdot$, @def:crd-sum ve @def:crd-product işlemleridir. $\kappa^\lambda$ ise @def:crd-power kuvvetidir. Bölüm 5'teki ordinal işlemler aynı kümeler üzerinde farklı sonuçlar verir. Ordinal olarak $\omega + 1 \ne 1 + \omega$ iken, kardinal olarak $\aleph_0 + 1 = 1 + \aleph_0 = \aleph_0$ olur. Bir formülde ordinal işlemler varsa metin bunu söyler.
 :::
 
-Tanımlar, kullandığımız kümelere bağlı değildir. $A \approx \kappa$ ve $B \approx \lambda$ ise ve $A$ ile $B$ ayrıksa, her parça üzerindeki bir bire bir örten fonksiyon $A \cup B \approx (\kappa \times \{0\}) \cup (\lambda \times \{1\})$ verir. Yani $|A \cup B| = \kappa + \lambda$. Aynı biçimde $|A \times B| = \kappa \cdot \lambda$.
+Tanımlar, kullandığımız kümelere bağlı değildir. $A \approx \kappa$ ve $B \approx \lambda$ ise ve $A$ ile $B$ ayrıksa, her parça üzerindeki bir birebir örten fonksiyon $A \cup B \approx (\kappa \times \{0\}) \cup (\lambda \times \{1\})$ verir. Yani $|A \cup B| = \kappa + \lambda$. Aynı biçimde $|A \times B| = \kappa \cdot \lambda$.
 
 Sonlu kardinallerde işlemler doğal sayıların işlemleridir. İspat $n$ üzerinden tümevarımladır: $m + 0 = m$ ve büyüklüğü $m + n$ olan bir kümeye bir eleman daha eklemek büyüklüğü $m + n + 1$ olan bir küme verir. Çarpım toplamdan çıkar, çünkü $m \times (n + 1)$ kümesi $m \times n$ ile $m \times \{n\}$ kümelerinin ayrık birleşimidir.
 
@@ -59,10 +59,10 @@ Her $\kappa$, $\lambda$ ve $\mu$ kardinali için:
 :::
 
 ::: proof
-Her madde, tanımlardaki kümeler arasında bir bire bir örten ya da bire bir fonksiyon verir.
+Her madde, tanımlardaki kümeler arasında bir birebir örten ya da birebir fonksiyon verir.
 
-1. $(x, 0) \mapsto (x, 1)$, $(y, 1) \mapsto (y, 0)$ dönüşümü iki ayrık birleşim arasında bir bire bir örten fonksiyondur. $(x, y) \mapsto (y, x)$ dönüşümü $\kappa \times \lambda$ kümesinden $\lambda \times \kappa$ kümesine bir bire bir örten fonksiyondur.
-2. Her iki toplam da $\kappa$, $\lambda$ ve $\mu$'nün üç ayrık kopyasının birleşiminin büyüklüğüdür. Her iki çarpım da üçlüler kümesinin büyüklüğüdür, çünkü $((x, y), z) \mapsto (x, (y, z))$ bire bir örten bir fonksiyondur.
+1. $(x, 0) \mapsto (x, 1)$, $(y, 1) \mapsto (y, 0)$ dönüşümü iki ayrık birleşim arasında bir birebir örten fonksiyondur. $(x, y) \mapsto (y, x)$ dönüşümü $\kappa \times \lambda$ kümesinden $\lambda \times \kappa$ kümesine bir birebir örten fonksiyondur.
+2. Her iki toplam da $\kappa$, $\lambda$ ve $\mu$'nün üç ayrık kopyasının birleşiminin büyüklüğüdür. Her iki çarpım da üçlüler kümesinin büyüklüğüdür, çünkü $((x, y), z) \mapsto (x, (y, z))$ birebir örten bir fonksiyondur.
 3. Ayrık $B$ ve $C$ için $\kappa \times (B \cup C)$ kümesi, $\kappa \times B$ ile $\kappa \times C$ kümelerinin ayrık birleşimidir.
 4. Boş küme hiçbir şey eklemez, $\kappa \times 1 = \kappa \times \{0\}$ kümesi $\kappa$'nın bir kopyasıdır ve $\kappa \times \emptyset = \emptyset$.
 5. Burada $\kappa \subseteq \kappa'$ ve $\lambda \subseteq \lambda'$ olduğundan, $\kappa$ ve $\lambda$ için kümelerin her biri $\kappa'$ ve $\lambda'$ için kümenin bir alt kümesidir. @prop:crd-compare içindeki madde 2 ispatı bitirir.
@@ -75,7 +75,7 @@ Doğal sayıların iki yasası bozulur. Sadeleştirme yoktur: $1 + \aleph_0 = 2 
 
 ## Sayılabilir toplamlar ve çarpımlar
 
-Çift ve tek sayılar, birleşimi $\omega$ olan, $\omega$'nın iki ayrık kopyasıdır. Yani $\aleph_0 + \aleph_0 = \aleph_0$. Çarpım için $\omega \times \omega$ kümesinden $\omega$ kümesine bir bire bir örten fonksiyon gerekir. F1, $\mathbb{N} \times \mathbb{N}$ kümesini köşegenlerle saydı. Aşağıdaki algoritma bu sayımı bir formül olarak verir.
+Çift ve tek sayılar, birleşimi $\omega$ olan, $\omega$'nın iki ayrık kopyasıdır. Yani $\aleph_0 + \aleph_0 = \aleph_0$. Çarpım için $\omega \times \omega$ kümesinden $\omega$ kümesine bir birebir örten fonksiyon gerekir. F1, $\mathbb{N} \times \mathbb{N}$ kümesini köşegenlerle saydı. Aşağıdaki algoritma bu sayımı bir formül olarak verir.
 
 ::: algorithm alg:crd-cantor-pairing (Cantor'un eşleme fonksiyonu)
 1. girdi: $(x, y)$ doğal sayı ikilisi
@@ -83,7 +83,7 @@ Doğal sayıların iki yasası bozulur. Sadeleştirme yoktur: $1 + \aleph_0 = 2 
 3. $d(d + 1)/2 + y$ değerini döndürün
 :::
 
-$0, 1, \dots, d - 1$ köşegenlerinde $1 + 2 + \dots + d = d(d + 1)/2$ ikili vardır. $d$ köşegeninde $(x, y)$ ikilisi, ikinci koordinatı daha küçük olan $(d, 0), (d - 1, 1), \dots$ biçimindeki $y$ ikilinin ardından gelir. Böylece satır 3, $(x, y)$ ikilisinin @fig:crd-pairing içindeki listedeki yerini verir ve bu dönüşüm $\omega \times \omega$ kümesinden $\omega$ kümesine bir bire bir örten fonksiyondur. `examples/F3/pairing` paketi bunu hesaplar ve tersi $d$'yi $8z + 1$'in karekökünden bulur:
+$0, 1, \dots, d - 1$ köşegenlerinde $1 + 2 + \dots + d = d(d + 1)/2$ ikili vardır. $d$ köşegeninde $(x, y)$ ikilisi, ikinci koordinatı daha küçük olan $(d, 0), (d - 1, 1), \dots$ biçimindeki $y$ ikilinin ardından gelir. Böylece satır 3, $(x, y)$ ikilisinin @fig:crd-pairing içindeki listedeki yerini verir ve bu dönüşüm $\omega \times \omega$ kümesinden $\omega$ kümesine bir birebir örten fonksiyondur. `examples/F3/pairing` paketi bunu hesaplar ve tersi $d$'yi $8z + 1$'in karekökünden bulur:
 
 ```go file=examples/F3/pairing/pairing.go region=cantor
 d := x + y           // the diagonal of the pair

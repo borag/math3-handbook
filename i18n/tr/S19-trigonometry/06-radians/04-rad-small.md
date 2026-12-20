@@ -66,7 +66,7 @@ $0 \le x \le 1.2$ için $\sin x$, $x$ ve $\tan x$ grafikleri. $y = x$ doğrusu i
 
 Radyan cinsinden küçük bir $x$ açısı için **küçük açı yaklaşımı**nı kullanabiliriz:
 $$ \sin x \approx x, \qquad \tan x \approx x, \qquad \cos x \approx 1 - \frac{x^2}{2} . $$
-$x = 0.1$ için $\sin x \approx x$ yaklaşımının hatası $x$'in yüzde 0.2'sinden azdır. $x = 0.01$ için bu hata yüzde 0.002'den azdır. Tablo, $x - \sin x$ hatasının $\frac{x^3}{6}$ değerine yakın olduğunu düşündürür. Bu doğrudur ve N1 bunu ispatlar.
+$x = 0.1$ için $\sin x \approx x$ yaklaşımının hatası $x$'in $\%0.2$'sinden azdır. $x = 0.01$ için bu hata $\%0.002$'den azdır. Tablo, $x - \sin x$ hatasının $\frac{x^3}{6}$ değerine yakın olduğunu düşündürür. Bu doğrudur ve N1 bunu ispatlar.
 
 ::: example ex:rad-moon (Ay'ın büyüklüğü)
 Ay'ın çapı 3474 km, Dünya'ya uzaklığı yaklaşık 384 400 km'dir. Dünya'dan bakınca çap, yarıçapı 384 400 km olan bir çemberin neredeyse bir yayıdır. Öyleyse Ay, $\theta \approx \frac{3474}{384\,400} \approx 0.00904$ açısını kaplar. Bu yaklaşık $0.52^\circ$ eder. Güneş de hemen hemen aynı açıyı kaplar. Bu yüzden Ay, bir tutulmada Güneş'i örtebilir.
@@ -79,7 +79,7 @@ Bir baş parmak yaklaşık 2 cm genişliğindedir. Kol uzunluğunda, gözden yak
 Bu örnekler radyanın neden doğal birim olduğunu gösterir. Radyan cinsinden, küçük $x$ için $\frac{\sin x}{x}$ değeri 1'e yakındır. Derece cinsinden $\sin 1^\circ \approx 0.017452$ değeri $\frac{\pi}{180} \approx 0.017453$ değerine yakındır ama 1'e yakın değildir. N1'de bu olgu, $y = \sin x$ grafiğinin orijinde eğiminin 1 olduğu önermesine dönüşür, ama yalnızca $x$ radyan cinsindeyse.
 
 ::: pitfall pit:rad-small-large (Büyük açılar için yaklaşım)
-$\sin x \approx x$ kuralı yalnızca radyan cinsinden küçük açılar için geçerlidir. $x = 1$ için kural 1 verir ama $\sin 1 \approx 0.841$'dir ve hata yaklaşık yüzde 16'dır. $x = 3$ için kural 3 verir, oysa sinüs bu değeri hiçbir zaman almaz.
+$\sin x \approx x$ kuralı yalnızca radyan cinsinden küçük açılar için geçerlidir. $x = 1$ için kural 1 verir ama $\sin 1 \approx 0.841$'dir ve hata yaklaşık $\%16$'dır. $x = 3$ için kural 3 verir, oysa sinüs bu değeri hiçbir zaman almaz.
 :::
 
 ::: check chk:rad-small

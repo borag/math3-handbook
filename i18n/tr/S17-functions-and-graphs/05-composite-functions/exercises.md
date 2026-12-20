@@ -150,13 +150,13 @@ $x > 0$ için $f(x) = \frac12\left(x + \frac2x\right)$ olsun.
 :::
 
 ::: exercise exr:fcomp-dedekind {level=4 source=miller2026fn}
-Richard Dedekind 1888'de bir fonksiyonu bir kümenin bir kümeye dönüşümü olarak tanımladı ve dönüşümlerin bileşkesini ve bire bir dönüşümleri ortaya koydu. Farklı girdiler farklı çıktılar veriyorsa dönüşüme bire bir denir. $S$, $N$ elemanlı sonlu bir küme ve $f$, $S$ kümesinden $S$ kümesine bir fonksiyon olsun.
+Richard Dedekind 1888'de bir fonksiyonu bir kümenin bir kümeye dönüşümü olarak tanımladı ve dönüşümlerin bileşkesini ve birebir dönüşümleri ortaya koydu. Farklı girdiler farklı çıktılar veriyorsa dönüşüme birebir denir. $S$, $N$ elemanlı sonlu bir küme ve $f$, $S$ kümesinden $S$ kümesine bir fonksiyon olsun.
 
 (a) $x$, $S$ kümesinde olsun. $x, f(x), f^2(x), \dots, f^N(x)$ listesinde bir tekrar olduğunu gösterin: $0 \le i < j \le N$ olan bazı $i$ ve $j$ için $f^i(x) = f^j(x)$.
 
-(b) $f$ bire bir olsun. Bir $k \ge 1$ için $f^k(x) = x$ olduğunu gösterin.
+(b) $f$ birebir olsun. Bir $k \ge 1$ için $f^k(x) = x$ olduğunu gösterin.
 
-(c) $f$ bire bir olsun. $S$ üzerinde $f^m = \mathrm{id}$ olan bir $m \ge 1$ bulunduğunu gösterin.
+(c) $f$ birebir olsun. $S$ üzerinde $f^m = \mathrm{id}$ olan bir $m \ge 1$ bulunduğunu gösterin.
 
 (d) $\{1, 2, 3\}$ kümesinden kendisine, hiçbir $k \ge 1$ için $f^k$ yinelemesi birim fonksiyon olmayan bir fonksiyon örneği verin.
 :::

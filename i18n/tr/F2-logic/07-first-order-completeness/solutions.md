@@ -69,7 +69,7 @@ Sol kısım: $\chi$ cümlesinden, $y$ terimiyle ${\forall}\mathrm{E}$, $\neg (\e
 :::
 
 ::: solution exr:henk-numerals
-Kapalı terimler $n \geq 0$ için $S^n(0)$ terimleridir. $m \neq n$ ise $\nvdash S^m(0) = S^n(0)$, çünkü bu eşitlik $\mathbb{N}$ içinde yanlıştır. Bu yüzden her sınıfta bir terim vardır ve $[S^n(0)] \mapsto n$ bire bir örtendir. Bu dönüşüm $0^{\mathfrak{A}}$ elemanını $0$'a, $S^{\mathfrak{A}}([S^n(0)]) = [S^{n + 1}(0)]$ elemanını $n + 1$'e gönderir, yani bir izomorfizmadır. $\forall x \, \neg (S(x) = 0)$ cümlesi $\mathbb{N}$ içinde doğrudur. $\{S(S(0)) = 0\}$ teorisinin terim modelinde $[S(0)]$ elemanı için $S^{\mathfrak{A}}([S(0)]) = [S(S(0))] = [0]$ olur, bu yüzden cümle yanlıştır.
+Kapalı terimler $n \geq 0$ için $S^n(0)$ terimleridir. $m \neq n$ ise $\nvdash S^m(0) = S^n(0)$, çünkü bu eşitlik $\mathbb{N}$ içinde yanlıştır. Bu yüzden her sınıfta bir terim vardır ve $[S^n(0)] \mapsto n$ birebir örtendir. Bu dönüşüm $0^{\mathfrak{A}}$ elemanını $0$'a, $S^{\mathfrak{A}}([S^n(0)]) = [S^{n + 1}(0)]$ elemanını $n + 1$'e gönderir, yani bir izomorfizmadır. $\forall x \, \neg (S(x) = 0)$ cümlesi $\mathbb{N}$ içinde doğrudur. $\{S(S(0)) = 0\}$ teorisinin terim modelinde $[S(0)]$ elemanı için $S^{\mathfrak{A}}([S(0)]) = [S(S(0))] = [0]$ olur, bu yüzden cümle yanlıştır.
 :::
 
 ::: solution exr:henk-witness-semantic

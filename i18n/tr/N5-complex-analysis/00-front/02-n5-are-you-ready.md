@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın N1 Analiz, N2 Çok Değişkenli Analiz ve N3 Gerçel Analiz kitaplarından kullandığı becerileri yoklar. 15 soru içerir. Kalemle ve bilgisayarsız çözün. Çoğu kişi yaklaşık 45 dakikada bitirir. Cevaplar kitabın sonunda, @sec:n5-answers içinde yer alır ve her cevap, o beceriyi öğreten N1, N2 ya da N3 kısmını adıyla verir.
+Bu test, bu kitabın N1 Analiz, N2 Çok Değişkenli Analiz ve N3 Gerçek Analiz kitaplarından kullandığı becerileri yoklar. 15 soru içerir. Kalemle ve bilgisayarsız çözün. Çoğu kişi yaklaşık 45 dakikada bitirir. Cevaplar kitabın sonunda, @sec:n5-answers içinde yer alır ve her cevap, o beceriyi öğreten N1, N2 ya da N3 kısmını adıyla verir.
 
 En az 12 soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitapta o beceriye ihtiyaç duyan bölüme gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 8 ile 10 arası, 12 ve 13 Bölüm 1'den itibaren gereklidir. Soru 1 ile 3 arası, 6 ve 7 Bölüm 2 ve 4 için gereklidir. Soru 14 ve 15 Bölüm 3 için gereklidir. Soru 4 ve 5 Bölüm 6 ve 12 için, Soru 11 ise Bölüm 10 için gereklidir.
 

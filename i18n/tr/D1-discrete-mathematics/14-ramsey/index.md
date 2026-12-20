@@ -1,5 +1,5 @@
 ---
-title: Biraz Ramsey kuramı
+title: Biraz Ramsey teorisi
 source: content/D1-discrete-mathematics/14-ramsey/index.md
 source_hash: "b22896b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -14,7 +14,7 @@ Parti problemi. (a) $K_6$ çizgesinin ayrıtlarının kırmızı ve mavi ile boy
 
 Bu, F. P. Ramsey'nin 1930 tarihli bir teoreminin ilk durumudur. Yeterince büyük bir yapıda tam düzensizlik olanaksızdır: yapının bir parçası düzenlidir. Bu bölümdeki ispatlar bir aracı tekrar tekrar kullanır: Bölüm 4'teki güvercin yuvası ilkesi. Bir köşenin çok sayıda ayrıtı vardır, bu yüzden bunların birçoğu aynı renktedir ve bu ayrıtların uç köşelerinden oluşan kümenin içine bakarız.
 
-Kısım 1 parti problemini çözer. Kısım 2, $s$ karşılıklı arkadaşı ya da $t$ karşılıklı yabancısı olan en küçük parti büyüklüğü olan $R(s, t)$ Ramsey sayısını tanımlar. Bu sayıların var olduğunu ve $R(s, t) \le \binom{s + t - 2}{s - 1}$ olduğunu ispatlar. Kısım 3 ikiden fazla rengi ele alır. Kısım 4, P. Erdős'ün bir alt sınırını ispatlar: $R(k, k) > 2^{k/2}$. İspatı boyamaları sayar ve herhangi bir iyi boyamayı tarif etmeden çoğunun iyi olduğunu gösterir. Kısım 5 kuramı sayılara uygular: $1, \dots, N$ tam sayılarını birkaç renkle boyarsanız ve $N$ büyükse, bazı $x$, $y$ ve $x + y$ aynı renkte olur. Kısım 6 sonsuz bir kümenin ikililerini boyar ve bütün ikilileri tek renkte olan sonsuz bir küme bulur.
+Kısım 1 parti problemini çözer. Kısım 2, $s$ karşılıklı arkadaşı ya da $t$ karşılıklı yabancısı olan en küçük parti büyüklüğü olan $R(s, t)$ Ramsey sayısını tanımlar. Bu sayıların var olduğunu ve $R(s, t) \le \binom{s + t - 2}{s - 1}$ olduğunu ispatlar. Kısım 3 ikiden fazla rengi ele alır. Kısım 4, P. Erdős'ün bir alt sınırını ispatlar: $R(k, k) > 2^{k/2}$. İspatı boyamaları sayar ve herhangi bir iyi boyamayı tarif etmeden çoğunun iyi olduğunu gösterir. Kısım 5 teoriyi sayılara uygular: $1, \dots, N$ tam sayılarını birkaç renkle boyarsanız ve $N$ büyükse, bazı $x$, $y$ ve $x + y$ aynı renkte olur. Kısım 6 sonsuz bir kümenin ikililerini boyar ve bütün ikilileri tek renkte olan sonsuz bir küme bulur.
 
 Kesin Ramsey sayılarını hesaplamak zordur. $R(5, 5)$ sayısını kimse bilmez: 43 ile 46 arasındadır. Bu bölümün sınırları basittir ve aralarındaki açıklık geniştir. Bu açıklığın incelenmesi çağdaş kombinatoriğin büyük bir bölümünü oluşturur.
 

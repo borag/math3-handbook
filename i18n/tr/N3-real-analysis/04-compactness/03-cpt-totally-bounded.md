@@ -74,7 +74,7 @@ $$ N(A, \varepsilon) \le |S| \le N(A, \varepsilon/2) . $$ {#eq:cpt-greedy-bound}
 ::: proof
 Her $p_i$ noktası ya $S$'ye eklenir ya da $S$'de zaten bulunan bir $s$ için $d(p_i, s) < \varepsilon$ olduğundan eklenmez. Her iki durumda da $S$'nin bir noktasına $\varepsilon$'dan küçük uzaklıktadır. Bir nokta eklendiğinde, $S$'nin önceki her noktasından en az $\varepsilon$ uzaktadır. Bu, ilk iki iddiayı ispatlar. @eq:cpt-greedy-bound içindeki sol eşitsizlik de $N(A, \varepsilon)$ tanımından çıkar.
 
-Sağ eşitsizlik için, $T \subseteq A$, $A$'nın $N(A, \varepsilon/2)$ noktalı bir $(\varepsilon/2)$-ağı olsun. Her $s \in S$ noktası, bir $t \in T$ için bir $B(t, \varepsilon/2)$ yuvarında yer alır. $S$'nin iki farklı noktası aynı yuvarda yer alamaz, çünkü aralarındaki uzaklık $\varepsilon$'dan küçük olurdu. Bu yüzden her $s$ için böyle bir $t$ seçmek $S$'den $T$'ye bire bir bir dönüşüm verir ve $|S| \le |T|$ olur.
+Sağ eşitsizlik için, $T \subseteq A$, $A$'nın $N(A, \varepsilon/2)$ noktalı bir $(\varepsilon/2)$-ağı olsun. Her $s \in S$ noktası, bir $t \in T$ için bir $B(t, \varepsilon/2)$ yuvarında yer alır. $S$'nin iki farklı noktası aynı yuvarda yer alamaz, çünkü aralarındaki uzaklık $\varepsilon$'dan küçük olurdu. Bu yüzden her $s$ için böyle bir $t$ seçmek $S$'den $T$'ye birebir bir dönüşüm verir ve $|S| \le |T|$ olur.
 :::
 
 Bu bölümün Go paketi, herhangi bir uzaklık fonksiyonuyla herhangi bir türdeki noktalar için çalışır. Bir noktanın tutulup tutulmayacağına karar veren döngü gövdesi şudur:

@@ -18,7 +18,7 @@ R. L. Brooks teoremini 1941'de Cambridge'de öğrenciyken ispatladı [@brooks194
 
 ## Buradan nereye
 
-D3 Çizge Kuramı, Brooks teoremini, Vizing teoremini ve Kuratowski teoremini ispatlar. Ayrıca başka yüzeyler üzerine çizilen çizgelerin boyamalarını inceler. Orada dört rengin yerini Heawood sınırı alır. Bölüm 15'teki olasılıksal yöntem, en kısa döngüsü uzun olan ve aynı zamanda kromatik sayısı büyük olan çizgeler verir. Bu, P. Erdős'ün 1959'dan kalma bir sonucudur ve Mycielski'nin yapısının ötesine geçer. C2 Algoritmalar, kromatik sayının hesaplanmasının neden zor olduğu sorusuna döner. Bir çizgenin 3 renkle boyanıp boyanamayacağına karar vermek NP-tamdır. Düzlemsellik testi ise çizgenin büyüklüğüyle orantılı bir sürede yapılır.
+D3 Çizge Teorisi, Brooks teoremini, Vizing teoremini ve Kuratowski teoremini ispatlar. Ayrıca başka yüzeyler üzerine çizilen çizgelerin boyamalarını inceler. Orada dört rengin yerini Heawood sınırı alır. Bölüm 15'teki olasılıksal yöntem, en kısa döngüsü uzun olan ve aynı zamanda kromatik sayısı büyük olan çizgeler verir. Bu, P. Erdős'ün 1959'dan kalma bir sonucudur ve Mycielski'nin yapısının ötesine geçer. C2 Algoritmalar, kromatik sayının hesaplanmasının neden zor olduğu sorusuna döner. Bir çizgenin 3 renkle boyanıp boyanamayacağına karar vermek NP-tamdır. Düzlemsellik testi ise çizgenin büyüklüğüyle orantılı bir sürede yapılır.
 
 ## Başka kitaplar
 

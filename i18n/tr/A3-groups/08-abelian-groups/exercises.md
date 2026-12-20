@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:fab-order-36 {level=1}
-Mertebesi 36 olan değişmeli grupları izomorfizmaya kadar sıralayın. Her birini elemanter bölenleriyle ve değişmez çarpanlarıyla verin.
+Mertebesi 36 olan değişmeli grupları izomorfizma farkıyla sıralayın. Her birini elemanter bölenleriyle ve değişmez çarpanlarıyla verin.
 :::
 
 ::: exercise exr:fab-which-iso {level=1}

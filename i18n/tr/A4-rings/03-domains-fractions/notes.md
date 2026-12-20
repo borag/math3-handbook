@@ -12,7 +12,7 @@ Bir $p$ asalı modülünde $(a + b)^p \equiv a^p + b^p$ kuralı eskidir. Gauss, 
 
 $a + b\sqrt d$ elemanının normu daha da eskidir. Brahmagupta, @exr:idom-norm-mult içindeki özdeşliği yedinci yüzyılda biliyordu ve $x^2 - dy^2 = \pm 1$ denkleminin eski çözümlerinden yeni çözümler üretmek için kullanıyordu. Fermat, 1657'de $d = 61$ durumunu bir meydan okuma olarak ortaya koydu. Lagrange ise bir çözümün her zaman var olduğunun yayımlanmış ilk ispatını verdi [@lenstra2002]. Bu bölümün diliyle bunlar, $\mathbb{Z}[\sqrt d]$ halkasının tersinir elemanları hakkında sorulardır.
 
-$\mathbb{Z}[\sqrt{-5}]$ gibi cebirsel tam sayı halkaları on dokuzuncu yüzyılda sayılar teorisinden doğdu. Kummer, bazılarında tek türlü çarpanlamanın bozulduğunu buldu ve bunu ideal sayılarla onardı. Dedekind ideal sayıların yerine idealleri koydu [@kleiner1998]. Açılıştaki $6 = 2 \cdot 3 = (1 + \sqrt{-5})(1 - \sqrt{-5})$ örneği, bu durumun alışılmış ilk örneğidir.
+$\mathbb{Z}[\sqrt{-5}]$ gibi cebirsel tam sayı halkaları on dokuzuncu yüzyılda sayı teorisinden doğdu. Kummer, bazılarında tek türlü çarpanlamanın bozulduğunu buldu ve bunu ideal sayılarla onardı. Dedekind ideal sayıların yerine idealleri koydu [@kleiner1998]. Açılıştaki $6 = 2 \cdot 3 = (1 + \sqrt{-5})(1 - \sqrt{-5})$ örneği, bu durumun alışılmış ilk örneğidir.
 
 Steinitz, 1910'da cisimlerin ilk soyut teorisini yazdı [@steinitz1910]. Karakteristik ile asal cisim kavramlarını tanımladı ve her cismin ya $\mathbb{Q}$'yu ya da bir $\mathbb{F}_p$'yi içerdiğini gösterdi.
 

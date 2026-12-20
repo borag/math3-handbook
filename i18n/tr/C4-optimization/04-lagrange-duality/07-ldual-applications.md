@@ -157,5 +157,5 @@ Ortalaması $4.5$ olan bir zarın yüzleri üzerinde en büyük entropili dağı
 Bir dağılımı en az maliyetle bir başkasının üzerine taşıyan optimal taşıma, duali yararlı olan üçüncü bir problemdir. Dualinde her yer için bir fiyat vardır ve bu dual, Bölüm 5'teki türden bir doğrusal programdır.
 
 ::: check chk:ldual-applications
-Gerçel doğru üzerindeki $a_1 = 0$ ve $a_2 = 2$ noktalarının etiketleri $-1$ ve $+1$'dir. @eq:ldual-svm-dual dualini çözün ve $w^*$, $\beta^*$ ile şeridin genişliğini bulun.
+Gerçek doğru üzerindeki $a_1 = 0$ ve $a_2 = 2$ noktalarının etiketleri $-1$ ve $+1$'dir. @eq:ldual-svm-dual dualini çözün ve $w^*$, $\beta^*$ ile şeridin genişliğini bulun.
 :::

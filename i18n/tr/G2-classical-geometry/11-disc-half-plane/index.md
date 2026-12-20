@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 10'daki hiperboloit hiperbolik düzlemi taşır, ama üç boyutlu bir uzayda yaşar ve onun kâğıt üzerindeki bir çizimi açılarını bozar. Hiperboloiti $(0, 0, -1)$ noktasından $x_3 = 0$ düzlemine izdüşürün. Görüntü açık birim disktir ve orada açılar doğru kalır. Doğrular, sınırı dik açıyla kesen çember yaylarına dönüşür ve @fig:pdh-opening içindeki resmin bütün karoları eştir.
+Bölüm 10'daki hiperboloit hiperbolik düzlemi taşır, ama üç boyutlu bir uzayda yaşar ve onun kâğıt üzerindeki bir çizimi açılarını bozar. Hiperboloidi $(0, 0, -1)$ noktasından $x_3 = 0$ düzlemine izdüşürün. Görüntü açık birim disktir ve orada açılar doğru kalır. Doğrular, sınırı dik açıyla kesen çember yaylarına dönüşür ve @fig:pdh-opening içindeki resmin bütün karoları eştir.
 
 ::: figure fig:pdh-opening {fig=g2-pdh-opening width=0.62}
 Poincaré diskinin $\{7, 3\}$ düzgün döşemesi: her köşede üç tane olmak üzere, merkezdeki karodan beş yansıma uzağa kadar eş yedigenler. Her kenar, birim çemberi dik açıyla kesen bir çember üzerindedir. Karolar kenara yakın yerlerde daha küçük görünür, ama her birinin alanı $\pi / 3$'tür.

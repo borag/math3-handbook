@@ -73,7 +73,7 @@ Mathlib'de `Continuous f`, `f`'nin sürekli olduğunu söyler ve `LipschitzWith 
 Bir $f \colon X \to Y$ dönüşümü, $X$'in her kapalı $F$ kümesi için $f(F)$ kümesi $Y$'de kapalı ise kapalıdır.
 
 1. Kompakt bir uzaydan bir metrik uzaya giden sürekli bir dönüşümün kapalı olduğunu gösterin.
-2. Kapalı ve sürekli bir bire bir örten dönüşümün homeomorfizma olduğunu gösterin. Buradan @thm:mcont-compact-bijection teoremini yeniden çıkarın.
+2. Kapalı ve sürekli bir birebir örten dönüşümün homeomorfizma olduğunu gösterin. Buradan @thm:mcont-compact-bijection teoremini yeniden çıkarın.
 3. @ex:mcont-circle-bijection örneğindeki $f$ dönüşümünün, $[0, 2\pi)$ içindeki $[\pi, 2\pi)$ kapalı kümesini kullanarak kapalı olmadığını gösterin.
 4. $\mathbb{R}^2$ uzayından $\mathbb{R}$ uzayına giden $(x, y) \mapsto x$ izdüşümünün, $xy = 1$ hiperbolünü kullanarak kapalı olmadığını gösterin. $K$ kompakt olduğunda bu izdüşümün $\mathbb{R} \times K$ üzerindeki kısıtlamasının kapalı olduğunu gösterin.
 :::
@@ -126,7 +126,7 @@ Hilbert 1891'de $[0, 1]$ aralığından $Q = [0, 1]^2$ karesi üzerine sürekli 
 2. $h_n$ dizisinin sürekli bir $h \colon [0, 1] \to Q$ dönüşümüne düzgün yakınsadığını ve $h(I_{n,k}) \subseteq Q_{n,k}$ olduğunu çıkarın.
 3. $h$'nin örten olduğunu gösterin. @thm:mcont-compact-image teoremini kullanın ve $h([0, 1])$ kümesinin kapalı olduğunu ve her $Q_{n,k}$ karesiyle kesiştiğini gösterin.
 4. $|s - t| \le 4^{-n}$ olduğunda $d_2(h(s), h(t)) \le \sqrt 5 \cdot 2^{-n}$ olduğunu gösterin. Buradan $h$'nin $\tfrac12$ üssüyle Hölder sürekli olduğunu çıkarın.
-5. @thm:mcont-compact-bijection teoremini ve @exr:mcont-circle-interval alıştırmasının yöntemini kullanarak $h$'nin bire bir olmadığını gösterin.
+5. @thm:mcont-compact-bijection teoremini ve @exr:mcont-circle-interval alıştırmasının yöntemini kullanarak $h$'nin birebir olmadığını gösterin.
 :::
 
 ::: exercise exr:mcont-modulus-compute {level=2 compute=true}

@@ -133,7 +133,7 @@ Bonnet'nin, verilen bir yüzeye bükülebilen yüzeyler üzerine incelemesinin i
 
 1. Bir disk üzerinde $E = G = 1$, $F = 0$, $f = g = 0$ ve $e = e(u, v)$ olsun. @eq:egr-gauss denkleminin geçerli olduğunu ve @eq:egr-codazzi denkleminin ancak ve ancak $e$ yalnızca $u$'ya bağlıysa geçerli olduğunu gösterin.
 2. $e = c$, $c \ne 0$ sabiti olsun. @eq:egr-frame-system sistemini yazın. $\mathbf{x}_v$ vektörünün sabit bir birim vektör olduğunu ve $\mathbf{x}_u$ vektörünün $\mathbf{x}_{uuu} = -c^2\mathbf{x}_u$ denklemini sağladığını gösterin. Yüzeyin $1/\lvert c \rvert$ yarıçaplı bir silindirin parçası olduğunu çıkarın.
-3. $e = e(u)$ olsun. Yüzeyin, $\mathbf{b}$ birim vektörüne ortogonal bir düzlemdeki, birim hızlı ve eğriliği $\lvert e(u) \rvert$ olan bir $\boldsymbol{\gamma}$ düzlem eğrisi üzerindeki $\boldsymbol{\gamma}(u) + v\mathbf{b}$ silindiri olduğunu gösterin. $e(u) = u$ için eğri bir klotoiddir; eğriliği uzunluğuyla orantılı olarak artar.
+3. $e = e(u)$ olsun. Yüzeyin, $\mathbf{b}$ birim vektörüne ortogonal bir düzlemdeki, birim hızlı ve eğriliği $\lvert e(u) \rvert$ olan bir $\boldsymbol{\gamma}$ düzlem eğrisi üzerindeki $\boldsymbol{\gamma}(u) + v\mathbf{b}$ silindiri olduğunu gösterin. $e(u) = u$ için eğri bir klotoittir; eğriliği uzunluğuyla orantılı olarak artar.
 :::
 
 ::: exercise exr:egr-brioschi-compute {level=2 compute=true}

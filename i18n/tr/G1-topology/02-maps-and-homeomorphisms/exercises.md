@@ -23,7 +23,7 @@ $\mathbb{R}$ üzerinde sonlu tümleyenler, sayılabilir tümleyenler, olağan ve
 :::
 
 ::: exercise exr:tmap-sierpinski {level=1}
-$S$, @ex:tmap-sierpinski içindeki Sierpiński uzayı olsun. Bir $f \colon X \to S$ dönüşümünün, ancak ve ancak $f^{-1}(1)$ açık ise sürekli olduğunu gösterin. Buradan, $U \mapsto$ ($U$ üzerinde $1$, $U$ dışında $0$ olan dönüşüm) eşlemesinin $X$'in açık kümelerinden $X \to S$ sürekli dönüşümleri üzerine bir bire bir örten dönüşüm olduğunu çıkarın.
+$S$, @ex:tmap-sierpinski içindeki Sierpiński uzayı olsun. Bir $f \colon X \to S$ dönüşümünün, ancak ve ancak $f^{-1}(1)$ açık ise sürekli olduğunu gösterin. Buradan, $U \mapsto$ ($U$ üzerinde $1$, $U$ dışında $0$ olan dönüşüm) eşlemesinin $X$'in açık kümelerinden $X \to S$ sürekli dönüşümleri üzerine bir birebir örten dönüşüm olduğunu çıkarın.
 :::
 
 ::: exercise exr:tmap-pasting-proof {level=2}
@@ -80,7 +80,7 @@ $\mathbb{R}$'nin bir alt kümesinin, ancak ve ancak bir aralık ise bağlantıl�
 :::
 
 ::: exercise exr:tmap-embedding-criterion {level=3}
-$f \colon X \to Y$ bire bir ve sürekli olsun.
+$f \colon X \to Y$ birebir ve sürekli olsun.
 
 1. $f$ açık ya da kapalı ise bir gömme olduğunu gösterin.
 2. $r \colon Y \to X$, $r \circ f = \mathrm{id}_X$ koşulunu sağlayan sürekli bir dönüşüm olsun. $f$'nin bir gömme olduğunu ve genel olarak açık olmadığını gösterin.

@@ -71,7 +71,7 @@ Burada $\theta$, $2\pi$'nin katı değildir ve $\sin(n\theta/2) = \sin\pi = 0$ o
 ::: lean cor:moivre-full-turn
 :::
 
-Resimde $n$ ok toplamda bir tam dönüş yapar. Bu yüzden oklar $n$ kenarlı düzgün bir çokgen olarak kapanır ve $0$'a geri döner (@fig:moivre-closed-polygon). Bu aynı zamanda kuvvetler hakkında bir ifadedir: düzgün bir çokgenin doğrultularındaki $n$ eşit kuvvet dengededir.
+Resimde $n$ ok toplamda bir tam dönüş yapar. Bu yüzden oklar $n$ kenarlı düzgün bir çokgen olarak kapanır ve $0$'a geri döner (@fig:moivre-closed-polygon). Bu aynı zamanda kuvvetler hakkında bir ifadedir: düzgün bir çokgenin yönlerindeki $n$ eşit kuvvet dengededir.
 
 ::: figure fig:moivre-closed-polygon {fig=s23-moivre-closed-polygon width=0.8}
 $\theta = 2\pi/n$ için $1, z, \dots, z^{n - 1}$ okları uç uca eklendiğinde düzgün bir çokgen olarak kapanır, bu yüzden toplamları $0$'dır. (a) $n = 5$. (b) $n = 8$.

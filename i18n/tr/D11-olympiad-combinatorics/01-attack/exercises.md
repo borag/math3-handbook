@@ -15,10 +15,10 @@ Smith'ler üç çifti davet ediyor ve Bay Smith dışındaki yedi kişi yedi far
 :::
 
 ::: exercise exr:atk-complement-digits {level=1}
-Bir kod, 0000 ile 9999 arasında 4 ondalık rakamdan oluşan bir dizgidir.
+Bir kod, 0000 ile 9999 arasında 4 ondalık basamaktan oluşan bir dizgidir.
 
-1. Kaç kod en az bir 7 rakamı içerir?
-2. Kaç kod en az iki eşit rakam içerir?
+1. Kaç kod en az bir 7 basamağı içerir?
+2. Kaç kod en az iki eşit basamak içerir?
 3. Kaç kod hem bir 3 hem de bir 7 içerir? (3 içermeyen kodları, 7 içermeyen kodları ve ikisini de içermeyen kodları sayın.)
 :::
 
@@ -29,7 +29,7 @@ Bir kod, 0000 ile 9999 arasında 4 ondalık rakamdan oluşan bir dizgidir.
 ::: exercise exr:atk-josephus-binary {level=2}
 $n$ sayısını 2 tabanında yazın.
 
-1. $J(n)$ değerinin, $n$'nin 1 olan ilk ikili rakamını sona taşıyarak bulunduğunu gösterin. Örneğin $n = 10 = (1010)_2$ için $(0101)_2 = 5$ bulunur.
+1. $J(n)$ değerinin, $n$'nin 1 olan ilk ikili basamağını sona taşıyarak bulunduğunu gösterin. Örneğin $n = 10 = (1010)_2$ için $(0101)_2 = 5$ bulunur.
 2. $J(n) \le n$ olduğunu ve $J(n) = n$ eşitliğinin ancak ve ancak bir $k \ge 1$ için $n = 2^k - 1$ ise sağlandığını gösterin.
 3. $n = 100$ ile başlayın ve $J$ işlemini defalarca uygulayın. İşlem nerede durur ve neden her zaman $2^k - 1$ biçimindeki bir tam sayıda durur?
 :::

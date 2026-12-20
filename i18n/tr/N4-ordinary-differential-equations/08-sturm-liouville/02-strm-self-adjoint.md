@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gerçek bir simetrik matrisin özdeğerleri gerçektir ve özvektörleri ortogonaldir; bunu @thm:spectral-real teoremi verir. $L y = -(p y')' + q y$ operatörü, @eq:strm-conditions koşullarıyla birlikte, $w$ ağırlığını içeren bir iç çarpım için aynı anlamda simetriktir. Bu kısım, özdeğerlerinin gerçek olduğunu, farklı özdeğerlere ait özfonksiyonların ortogonal olduğunu ve her özdeğerin bir çarpana kadar yalnızca bir özfonksiyonu bulunduğunu ispatlar.
+Gerçek bir simetrik matrisin özdeğerleri gerçektir ve özvektörleri ortogonaldir; bunu @thm:spectral-real teoremi verir. $L y = -(p y')' + q y$ operatörü, @eq:strm-conditions koşullarıyla birlikte, $w$ ağırlığını içeren bir iç çarpım için aynı anlamda simetriktir. Bu kısım, özdeğerlerinin gerçek olduğunu, farklı özdeğerlere ait özfonksiyonların ortogonal olduğunu ve her özdeğerin bir çarpan farkıyla yalnızca bir özfonksiyonu bulunduğunu ispatlar.
 
 ## Ağırlıklı iç çarpım
 
@@ -69,7 +69,7 @@ $y$ ve $z$, $\lambda$ için özfonksiyonlar olsun. İkisi de ikinci mertebeden a
 
 İspat yalnızca bir ucu kullanır. İki ucu birbirine bağlayan $y(a) = y(b)$, $p(a) y'(a) = p(b) y'(b)$ periyodik koşulları için bozulur. Bu koşullar da $L$'yi simetrik yapar, çünkü $p(a) = p(b)$ olduğunda @eq:strm-green eşitliğinin sınır terimi $p(b) W(b) - p(a) W(a) = 0$ olur. Bu yüzden @thm:strm-real-orthogonal onlar için de geçerlidir, ama özdeğerlerin basit olması gerekmez: @prop:bvp-dirichlet-eigen gereğince $[0, 2\pi]$ üzerinde $-y'' = \lambda y$ için periyodik problemin $\lambda = n^2$ özdeğeri için $\cos nt$ ve $\sin nt$ olmak üzere iki özfonksiyonu vardır. Ayrıntıları @exr:strm-periodic ister.
 
-Normalleştirilmiş özfonksiyonlar $\varphi_k = y_k / \| y_k \|_w$ fonksiyonlarıdır. Bunlar $\langle \cdot , \cdot \rangle_w$ için ortonormal bir küme oluşturur, gerçektir ve işarete kadar belirlidir. İki soru kalıyor. Özdeğerler var mıdır ve kaç tanedir? Sonlu boyutlu bir uzaydaki bir vektör özvektörlerin ortonormal tabanında açıldığı gibi, her fonksiyon da $\varphi_k$ cinsinden açılabilir mi? @sec:strm-pruefer ve @sec:strm-oscillation ilk soruyu Prüfer açısıyla, @sec:strm-expansion ise ikinci soruyu Green fonksiyonuyla yanıtlar.
+Normalleştirilmiş özfonksiyonlar $\varphi_k = y_k / \| y_k \|_w$ fonksiyonlarıdır. Bunlar $\langle \cdot , \cdot \rangle_w$ için ortonormal bir küme oluşturur, gerçektir ve işaret farkıyla belirlidir. İki soru kalıyor. Özdeğerler var mıdır ve kaç tanedir? Sonlu boyutlu bir uzaydaki bir vektör özvektörlerin ortonormal tabanında açıldığı gibi, her fonksiyon da $\varphi_k$ cinsinden açılabilir mi? @sec:strm-pruefer ve @sec:strm-oscillation ilk soruyu Prüfer açısıyla, @sec:strm-expansion ise ikinci soruyu Green fonksiyonuyla yanıtlar.
 
 ::: check chk:strm-self-adjoint
 1. $w = 1 + t^2$ için $[-1, 1]$ üzerinde $\langle 1, t \rangle_w = 0$ olduğunu gösterin.

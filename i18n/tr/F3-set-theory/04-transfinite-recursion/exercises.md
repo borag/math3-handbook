@@ -102,9 +102,9 @@ Bu sınıf fonksiyonlarından hangileri normaldir? Normal olmayan her biri için
 ::: exercise exr:tfr-mostowski-proof {level=3}
 @thm:tfr-mostowski teoreminin ispatını tamamlayın. $R$, $A$ üzerinde iyi temelli ve genişlemeli olsun; $\pi$ ve $T$ ispattaki gibi olsun.
 
-1. $\pi$'nin bire bir olduğunu ispatlayın. Her $y \in A$ için $\pi(x) = \pi(y)$ olmasının $x = y$ olmasını gerektirdiği $x$'lerin kümesi üzerinde @prop:tfr-well-founded-induction önermesini kullanın.
+1. $\pi$'nin birebir olduğunu ispatlayın. Her $y \in A$ için $\pi(x) = \pi(y)$ olmasının $x = y$ olmasını gerektirdiği $x$'lerin kümesi üzerinde @prop:tfr-well-founded-induction önermesini kullanın.
 2. $\pi(y) \in \pi(x)$ olmasının $y \mathrel{R} x$ olmasını gerektirdiğini ispatlayın.
-3. $T'$ geçişken bir küme ve $\sigma : A \to T'$, $y \mathrel{R} x \iff \sigma(y) \in \sigma(x)$ koşulunu sağlayan bir bire bir örten fonksiyon olsun. Her $x$ için $\sigma(x) = \{\sigma(y) : y \mathrel{R} x\}$ olduğunu ispatlayın. $\sigma = \pi$ ve $T' = T$ sonucuna varın.
+3. $T'$ geçişken bir küme ve $\sigma : A \to T'$, $y \mathrel{R} x \iff \sigma(y) \in \sigma(x)$ koşulunu sağlayan bir birebir örten fonksiyon olsun. Her $x$ için $\sigma(x) = \{\sigma(y) : y \mathrel{R} x\}$ olduğunu ispatlayın. $\sigma = \pi$ ve $T' = T$ sonucuna varın.
 :::
 
 ::: exercise exr:tfr-collapse-omega {level=3}
@@ -118,8 +118,8 @@ Bu alıştırma Hartogs teoremini seçim aksiyomunu kullanmadan ispatlar. $X$ bi
 
 1. $Y \subseteq X$ ve $<$, $Y$ üzerinde bir iyi sıralama olmak üzere $(Y, <)$ ikililerinin, $\mathcal{P}(X) \times \mathcal{P}(X \times X)$ kümesinden ayırma ile bir $W(X)$ kümesi oluşturduğunu gösterin.
 2. $W(X)$'teki her ikiliyi, Mostowski çöküşünün görüntüsü olan sıra tipine gönderin (@ex:tfr-collapse-well-order). Sıra tiplerinin, değiştirme ile bir $h(X)$ kümesi oluşturduğunu gösterin.
-3. $h(X)$'in, $\alpha \to X$ biçiminde bire bir bir fonksiyonun bulunduğu $\alpha$ ordinallerinin kümesi olduğunu, $h(X)$'in bir ordinal olduğunu ve $h(X) \to X$ biçiminde bire bir fonksiyon bulunmadığını gösterin.
-4. Herhangi iki $A$ ve $B$ kümesi için $A \to B$ biçiminde ya da $B \to A$ biçiminde bire bir bir fonksiyon bulunduğunu varsayın. Her kümenin iyi sıralanabileceğini ispatlayın.
+3. $h(X)$'in, $\alpha \to X$ biçiminde birebir bir fonksiyonun bulunduğu $\alpha$ ordinallerinin kümesi olduğunu, $h(X)$'in bir ordinal olduğunu ve $h(X) \to X$ biçiminde birebir fonksiyon bulunmadığını gösterin.
+4. Herhangi iki $A$ ve $B$ kümesi için $A \to B$ biçiminde ya da $B \to A$ biçiminde birebir bir fonksiyon bulunduğunu varsayın. Her kümenin iyi sıralanabileceğini ispatlayın.
 5. Notlardaki Hartogs'un 1915 tarihli makalesinin özetini okuyun. Hangi aksiyom sisteminde çalıştı ve sonucu kümelerin karşılaştırılabilirliği ile seçim aksiyomu hakkında ne gösterdi?
 :::
 
@@ -129,7 +129,7 @@ Gerçek sayıların kapalı bir $P$ kümesi için türev kümesi $P'$, $P$'nin y
 1. $P = \{0\} \cup \{1/n : n \ge 1\}$ için $P'$ ve $P''$ kümelerini hesaplayın. $P = \{0\} \cup \{1/m + 1/n : m, n \ge 1\}$ kümesinin kapalı olduğunu gösterin ve $P'$, $P''$ ile $P'''$ kümelerini hesaplayın.
 2. Her $P^{(\alpha)}$ kümesinin kapalı olduğunu ve $\alpha \le \beta$ için $P^{(\beta)} \subseteq P^{(\alpha)}$ olduğunu ispatlayın.
 3. $P^{(\alpha + 1)} = P^{(\alpha)}$ ise her $\beta \ge \alpha$ için $P^{(\beta)} = P^{(\alpha)}$ olduğunu ispatlayın.
-4. $P^{(\alpha + 1)} = P^{(\alpha)}$ olacak biçimde sayılabilir bir $\alpha$ ordinalinin bulunduğunu ispatlayın. $P^{(\alpha + 1)} \ne P^{(\alpha)}$ olan her $\alpha$'yı, uçları rasyonel olan ve $P^{(\alpha)}$ ile tek bir noktada kesişen bir aralığa gönderin ve bu dönüşümün bire bir olduğunu gösterin.
+4. $P^{(\alpha + 1)} = P^{(\alpha)}$ olacak biçimde sayılabilir bir $\alpha$ ordinalinin bulunduğunu ispatlayın. $P^{(\alpha + 1)} \ne P^{(\alpha)}$ olan her $\alpha$'yı, uçları rasyonel olan ve $P^{(\alpha)}$ ile tek bir noktada kesişen bir aralığa gönderin ve bu dönüşümün birebir olduğunu gösterin.
 5. Cantor'un nokta kümeleri üzerine makalelerine ilişkin notları okuyun. Cantor türev kümeleri indekslemek için hangi sayıları kullandı ve yineleme kapalı kümeler hakkında hangi teoreme götürdü?
 :::
 

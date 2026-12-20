@@ -150,7 +150,7 @@ ve aynı yolla $\mathbb{P}(\lvert Z \rvert < \varepsilon) = 2\varepsilon \cdot \
 ::: solution exr:cexp-doob1953
 1. Doob, bir Borel cismine göre koşullu beklenen değeri @eq:cexp-defining tanımlayıcı özelliğiyle tanımlar ve varlığı Radon-Nikodym teoremiyle ispatlar. Bu, N6, @def:radn-conditional tanımıdır.
 2. Geniş anlamda koşullu beklenen değer, sabitlerin ve koşullayıcı değişkenlerin kapalı doğrusal germesi üzerine ortogonal izdüşümdür. Genelde, bütün $L^2(\mathcal{G})$ üzerine izdüşüm alan @thm:cexp-l2-projection teoreminden daha kötü bir tahmindir. Bir Gauss vektörü için @prop:cexp-gaussian içindeki 1. madde $\mathbb{E}[X \mid Y]$ ifadesinin $Y$'ye göre afin olduğunu gösterir; yani doğrusal germenin içindedir ve iki izdüşüm aynıdır.
-3. Doob, varlığı, @thm:cexp-regular-exists içindeki gibi bir koşullu dağılım fonksiyonunun rasyonel değerleri üzerinden ispatlar. Monoton limitler diğer değerleri doldurur ve istisnai sıfır ölçülü küme sayılabilir bir birleşimdir. Doob sonucu ayrıca, doğrunun bir Borel kümesiyle ölçülebilir ve tersi ölçülebilir bir bire bir örten eşlemesi olan bir uzaydaki değerlere de genişletir.
+3. Doob, varlığı, @thm:cexp-regular-exists içindeki gibi bir koşullu dağılım fonksiyonunun rasyonel değerleri üzerinden ispatlar. Monoton limitler diğer değerleri doldurur ve istisnai sıfır ölçülü küme sayılabilir bir birleşimdir. Doob sonucu ayrıca, doğrunun bir Borel kümesiyle ölçülebilir ve tersi ölçülebilir bir birebir örten eşlemesi olan bir uzaydaki değerlere de genişletir.
 :::
 
 ::: solution exr:cexp-binned

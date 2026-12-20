@@ -31,10 +31,10 @@ Hall teoreminin topolojide bir anlamı vardır. $\{u : s < u < t\}$ açık aral�
 
 ## İlkel kelimeler ve Lyndon kelimeleri
 
-$0 < 1 < \dots < k - 1$ olacak biçimde $k$ harfli bir alfabe seçin. Bölüm 7'deki gibi, $w_1 w_2 \cdots w_n$ kelimesinin bir döndürmesi $w_{j+1} \cdots w_n w_1 \cdots w_j$ kelimesidir ve kolye, kelimelerin döndürmeye göre bir sınıfıdır.
+$0 < 1 < \dots < k - 1$ olacak biçimde $k$ harfli bir alfabe seçin. Bölüm 7'deki gibi, $w_1 w_2 \cdots w_n$ kelimesinin bir döndürmesi $w_{j+1} \cdots w_n w_1 \cdots w_j$ kelimesidir ve kolye, kelimelerin döndürme farkıyla bir sınıfıdır.
 
 ::: definition def:mob-lyndon (İlkel kelimeler ve Lyndon kelimeleri)
-$n \ge 1$ uzunluklu bir $w$ kelimesi, daha kısa bir $u$ kelimesinin $m \ge 2$ için $u^m = u u \cdots u$ kuvveti değilse ilkeldir. Bir ilkel kelimenin döndürmeye göre sınıfına **ilkel kolye** (primitive necklace) denir. Sözlük sırasında kendi diğer döndürmelerinin her birinden küçük olan ilkel kelimeye **Lyndon kelimesi** (Lyndon word) denir.
+$n \ge 1$ uzunluklu bir $w$ kelimesi, daha kısa bir $u$ kelimesinin $m \ge 2$ için $u^m = u u \cdots u$ kuvveti değilse ilkeldir. Bir ilkel kelimenin döndürme farkıyla sınıfına **ilkel kolye** (primitive necklace) denir. Sözlük sırasında kendi diğer döndürmelerinin her birinden küçük olan ilkel kelimeye **Lyndon kelimesi** (Lyndon word) denir.
 :::
 
 $0001$, $0011$ ve $0111$ kelimeleri Lyndon kelimeleridir. $0101 = (01)^2$ kelimesi ilkel değildir. $0010$ ilkeldir ama Lyndon kelimesi değildir, çünkü $0001$ döndürmesi ondan küçüktür. @fig:mob-lyndon içindeki resim, 4 uzunluklu ikili kolyeleri gösterir.
@@ -105,7 +105,7 @@ for i < n {
 
 ## İndirgenemez polinomlar
 
-Aynı sayım cebirde de karşımıza çıkar. $\mathbb{F}_p$ üzerindeki bir polinomun baş katsayısı 1 ise polinom monik, derecesi en az 1 ise ve daha küçük dereceli iki polinomun çarpımı değilse indirgenemezdir. Cebirden şu bilgiyi alırız: her monik polinom, çarpanların sırası dışında tek türlü olarak monik indirgenemez polinomların çarpımıdır.
+Aynı sayım cebirde de karşımıza çıkar. $\mathbb{F}_p$ üzerindeki bir polinomun baş katsayısı 1 ise polinom monik, derecesi en az 1 ise ve daha küçük dereceli iki polinomun çarpımı değilse indirgenemezdir. Cebirden şu bilgiyi alırız: her monik polinom, çarpanların sırası farkıyla tek türlü olarak monik indirgenemez polinomların çarpımıdır.
 
 ::: corollary cor:mob-irreducible-count (İndirgenemez polinomlar)
 $I_n$, $\mathbb{F}_p$ üzerinde $n$ dereceli monik indirgenemez polinomların sayısı olsun. O zaman şu eşitlikler vardır:

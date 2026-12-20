@@ -23,7 +23,7 @@ Son kısım, yerel doğrusallık fikrini bir algoritmaya çevirir. Newton yönte
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir dönüşümün bir nokta yakınında tersinir olup olmadığına Jacobi determinantıyla karar vermek ve yerel tersin türevini hesaplamak;
-- bir dönüşümün tanım kümesinin her noktası yakınında tersinir olduğu hâlde neden bire bir olmayabileceğini açıklamak;
+- bir dönüşümün tanım kümesinin her noktası yakınında tersinir olduğu hâlde neden birebir olmayabileceğini açıklamak;
 - denklemleri çözmek ve bir yaklaşımın hatasını sınırlamak için $\mathbb{R}^n$ uzayında büzülme ilkesini kullanmak;
 - ters fonksiyon teoremini büzülmeyle ispatlamak ve kapalı fonksiyon teoremini ondan türetmek;
 - bir denklemin ya da bir sistemin hangi değişkenleri geri kalanların fonksiyonları olarak tanımladığına karar vermek ve bu kapalı fonksiyonların türevlerini hesaplamak;

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümün resimleri birkaç formülle çizilir: bir üçlüye göre evirtim, iki noktadan geçen doğru ve uzaklık. examples/G2/disc paketi bunları Go ile içerir; hiperboloit için Bölüm 10'daki examples/G2/hyper paketini kullanır. Paketin testleri, hiperboloitin, diskin ve yarı düzlemin aynı uzaklıkları verdiğini test eder.
+Bu bölümün resimleri birkaç formülle çizilir: bir üçlüye göre evirtim, iki noktadan geçen doğru ve uzaklık. examples/G2/disc paketi bunları Go ile içerir; hiperboloit için Bölüm 10'daki examples/G2/hyper paketini kullanır. Paketin testleri, hiperboloidin, diskin ve yarı düzlemin aynı uzaklıkları verdiğini test eder.
 
 ## Bir üçlüye göre evirtim
 
@@ -43,7 +43,7 @@ Value fonksiyonu sol taraftaki $A|z|^2 + \overline{B} z + B \overline{z} + C$ if
 
 $\mathbb{D}$'nin bir doğrusunun üçlüsü $(A, B, A)$ biçimindedir ve $z$ noktası ancak ve ancak şu eşitlik sağlanırsa bu doğru üzerindedir:
 $$A (1 + |z|^2) + 2 \operatorname{Re} B \operatorname{Re} z + 2 \operatorname{Im} B \operatorname{Im} z = 0.$$
-Bu, $(A, \operatorname{Re} B, \operatorname{Im} B)$ vektörünün $\lambda(z) = (1 + |z|^2, 2 \operatorname{Re} z, 2 \operatorname{Im} z)$ yükseltmesine standart iç çarpıma göre dik olduğunu söyler. Bu yüzden $z$ ve $w$ noktalarından geçen doğru bir vektörel çarpımdan gelir. $1 - |z|^2$ çarpanı ve koordinatların sırası dışında, yükseltme hiperboloitin $\sigma^{-1}(z)$ noktasıdır ve vektörel çarpım @prop:hyb-unique-line önermesindeki $n$ normalidir.
+Bu, $(A, \operatorname{Re} B, \operatorname{Im} B)$ vektörünün $\lambda(z) = (1 + |z|^2, 2 \operatorname{Re} z, 2 \operatorname{Im} z)$ yükseltmesine standart iç çarpıma göre dik olduğunu söyler. Bu yüzden $z$ ve $w$ noktalarından geçen doğru bir vektörel çarpımdan gelir. $1 - |z|^2$ çarpanı ve koordinatların sırası farkıyla, yükseltme hiperboloidin $\sigma^{-1}(z)$ noktasıdır ve vektörel çarpım @prop:hyb-unique-line önermesindeki $n$ normalidir.
 
 ::: algorithm alg:pdh-geodesic (Diskte iki noktadan geçen doğru)
 1. $\mathbb{D}$'nin farklı $z$ ve $w$ noktaları verilince $c = \lambda(z) \times \lambda(w)$ vektörünü hesaplayın

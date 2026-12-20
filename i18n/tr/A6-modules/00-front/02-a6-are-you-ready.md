@@ -20,10 +20,10 @@ Bu test, bu kitabın A4 Halkalar, A2 İleri Doğrusal Cebir ve A3 Gruplar kitapl
 ## Modüller
 
 5. $\mathbb{Z}/n$ $\mathbb{Z}$-modülünün $n \ge 2$ için serbest olmadığını ve $\mathbb{Q}$'nun bir $\mathbb{Z}$-modülü olarak sonlu üreteçli olmadığını gösterin. Sonra $\mathbb{Z}^3$ içinde $(1, 2, 3)$, $(4, 5, 6)$ ve $(7, 8, 9)$ ile üretilen alt modülün rankını bulun.
-6. $f: \mathbb{Z}^2 \to \mathbb{Z}$, $f(x, y) = 4x + 6y$ olsun. $f$'nin çekirdeğini ve görüntüsünü bulun ve $\mathbb{Z}^2/\ker f$ modülünü izomorfizmaya kadar adlandırın.
+6. $f: \mathbb{Z}^2 \to \mathbb{Z}$, $f(x, y) = 4x + 6y$ olsun. $f$'nin çekirdeğini ve görüntüsünü bulun ve $\mathbb{Z}^2/\ker f$ modülünü izomorfizma farkıyla adlandırın.
 7. $i: \mathbb{Z}/2 \to \mathbb{Z}/4$, $1$'i $2$'ye götürsün ve $p: \mathbb{Z}/4 \to \mathbb{Z}/2$, 2 modülünde indirgeme olsun. $0 \to \mathbb{Z}/2 \xrightarrow{i} \mathbb{Z}/4 \xrightarrow{p} \mathbb{Z}/2 \to 0$ dizisinin tam olduğunu ve parçalanmadığını gösterin.
 8. $\begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$ tam sayı matrisinin Smith normal biçimini bulun ve bunu, $N$ sütunlarla üretilmek üzere, $\mathbb{Z}^2/N$ değişmeli grubunu adlandırmak için kullanın.
-9. 72 mertebeli değişmeli grupları izomorfizmaya kadar, değişmez çarpanlar biçiminde sıralayın.
+9. 72 mertebeli değişmeli grupları izomorfizma farkıyla, değişmez çarpanlar biçiminde sıralayın.
 
 ## Matrisler
 

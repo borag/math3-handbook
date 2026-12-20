@@ -137,7 +137,7 @@ reviewed_by: ""
 ::: solution exr:zfc-successors-differ
 1. $n = 0$ için $s_0 = \emptyset$ kümesinin hiç elemanı yoktur. İddianın her $k \le n$ için doğru olduğunu varsayın. O zaman $s_{n+1} = \{s_0, \dots, s_{n-1}\} \cup \{s_n\} = \{s_0, \dots, s_n\}$. Her $k < n$ için $s_n \ne s_k$ ise $n + 1$ elemanı vardır ve bu doğrudur, çünkü $s_k$'nin $k$, $s_n$'nin $n$ elemanı vardır.
 2. $m \ne n$ ise $s_m$ ve $s_n$ kümelerinin eleman sayıları farklıdır.
-3. Bir tümevarımsal küme her $s_n$'yi içerir ve bunların hepsi farklıdır, dolayısıyla $\mathbb{N}$ ile arasında bire bir örten eşleme bulunan bir alt kümesi vardır.
+3. Bir tümevarımsal küme her $s_n$'yi içerir ve bunların hepsi farklıdır, dolayısıyla $\mathbb{N}$ ile arasında birebir örten eşleme bulunan bir alt kümesi vardır.
 :::
 
 ::: solution exr:zfc-hf-finite

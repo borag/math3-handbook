@@ -14,7 +14,7 @@ Arşimet, Parabolün Kareleştirilmesi adlı eserinde bir parabol parçasının 
 
 Britanya'nın $\%4$'lük Konsolide Borcu ilk kez 1927'de çıkarıldı ve geri ödeme tarihi yoktu [@hmtreasury2014]. Hükûmet 2014'te, bu borcu 1 Şubat 2015'te geri ödeyeceğini duyurdu [@hmtreasury2014]. 5 Temmuz 2015'te son dört vadesiz tahvili de geri ödedi ve böylece hiç vadesiz tahvili kalmadı [@dmo2015].
 
-R. F. Kahn, yurt içi yatırım ve işsizlik üzerine makalesini Haziran 1931'de Economic Journal'da yayımladı [@kahn1931]. Keynes, 1936 tarihli Genel Teori adlı kitabındaki Bölüm 10'u, çarpan kavramını iktisat kuramına ilk kez bu makalenin getirdiğini söyleyerek açar [@keynes1936, Bölüm 10].
+R. F. Kahn, yurt içi yatırım ve işsizlik üzerine makalesini Haziran 1931'de Economic Journal'da yayımladı [@kahn1931]. Keynes, 1936 tarihli Genel Teori adlı kitabındaki Bölüm 10'u, çarpan kavramını iktisat teorisine ilk kez bu makalenin getirdiğini söyleyerek açar [@keynes1936, Bölüm 10].
 
 Ücretsiz OpenStax metni [@abramson2021, Kısım 11.4], sonsuz geometrik serilerle ilgili birçok çözümlü örnek içerir.
 

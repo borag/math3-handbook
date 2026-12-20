@@ -16,8 +16,8 @@ Kenji okula giden iki yolu 12 gün boyunca, her gün iki yolu da süre tutarak k
 ::: exercise exr:perm-rank-sum-small {level=1}
 İki örneklem $x = (1.8, 3.1, 2.4)$ ve $y = (2.9, 4.0, 3.6, 5.2)$ olsun.
 
-1. 7 değeri birlikte sıralayın. $y$ örnekleminin $W$ sıra toplamını ve $x_i < y_j$ olan çiftlerin $U$ sayısını bulun ve @prop:perm-u-pairs önermesini doğrulayın.
-2. $x$ örnekleminin $W_x$ sıra toplamını bulun. 7 sıra arasından toplamı en çok $W_x$ olan 3 sıralık alt kümeleri listeleyin ve “$y$ daha büyük olma eğiliminde” için kesin tek yönlü p-değerini bulun.
+1. 7 değeri birlikte sıralayın. $y$ örnekleminin $W$ rank toplamını ve $x_i < y_j$ olan çiftlerin $U$ sayısını bulun ve @prop:perm-u-pairs önermesini doğrulayın.
+2. $x$ örnekleminin $W_x$ rank toplamını bulun. 7 rank arasından toplamı en çok $W_x$ olan 3 ranklık alt kümeleri listeleyin ve “$y$ daha büyük olma eğiliminde” için kesin tek yönlü p-değerini bulun.
 :::
 
 ::: exercise exr:perm-spearman-five {level=1}
@@ -30,7 +30,7 @@ Beş öğrenci ders çalışma saatlerini, $x = (2, 3, 5, 6, 8)$, ve notlarını
 ::: exercise exr:perm-signed-rank-four {level=2}
 1. $n = 4$ için 16 işaret örüntüsünü listeleyin ve $W^+$'nın $0, 1, \dots, 10$ üzerindeki sıfır dağılımının $\frac{1}{16}(1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1)$ olduğunu gösterin.
 2. @prop:perm-signed-rank-moments önermesindeki ortalamayı ve varyansı bu dağılım üzerinde doğrulayın.
-3. $n = 4$ ile 0.05 düzeyindeki hiçbir iki yönlü işaretli sıra testinin hiçbir zaman reddetmediğini gösterin. Reddedebilen bir testin var olduğu en küçük $n$ kaçtır?
+3. $n = 4$ ile 0.05 düzeyindeki hiçbir iki yönlü işaretli rank testinin hiçbir zaman reddetmediğini gösterin. Reddedebilen bir testin var olduğu en küçük $n$ kaçtır?
 :::
 
 ::: exercise exr:perm-rank-moments {level=2}
@@ -38,33 +38,33 @@ $(R_1, \dots, R_N)$, @thm:perm-ranks-uniform teoremindeki gibi $1, \dots, N$'nin
 
 1. $E R_i = \frac{N+1}{2}$ ve $\operatorname{Var} R_i = \frac{N^2 - 1}{12}$ olduğunu gösterin.
 2. $\sum_i R_i = \frac{N(N+1)}{2}$ eşitliğini kullanarak $i \ne j$ için $\operatorname{Cov}(R_i, R_j) = -\frac{N+1}{12}$ olduğunu gösterin.
-3. @prop:perm-rank-sum-moments önermesindeki $W$ sıra toplamının ortalamasını ve varyansını çıkarın.
+3. @prop:perm-rank-sum-moments önermesindeki $W$ rank toplamının ortalamasını ve varyansını çıkarın.
 :::
 
 ::: exercise exr:perm-hodges-lehmann {level=2}
 Beş eşli fark $1.1, -0.4, 2.3, 0.7, 1.5$ olsun.
 
 1. 15 Walsh ortalamasını listeleyin ve Hodges-Lehmann kestirimini bulun. Onu ortalama ve ortancayla karşılaştırın.
-2. $W^+$'yı ve $\theta = 0$ hipotezinin $\theta > 0$ karşısında işaretli sıra testinin kesin tek yönlü p-değerini bulun.
+2. $W^+$'yı ve $\theta = 0$ hipotezinin $\theta > 0$ karşısında işaretli rank testinin kesin tek yönlü p-değerini bulun.
 :::
 
 ::: exercise exr:perm-median-interval {level=2}
 1. $n = 15$ için $[X_{(4)}, X_{(12)}]$ aralığının ortanca için $0.965$ güvenli bir güven aralığı olduğunu ve $[X_{(5)}, X_{(11)}]$ aralığının güveninin $0.882$ olduğunu gösterin.
-2. @ex:perm-darwin örneğindeki Darwin farkları için birinci aralığı bulun ve işaretli sıra testinin aralığıyla karşılaştırın.
+2. @ex:perm-darwin örneğindeki Darwin farkları için birinci aralığı bulun ve işaretli rank testinin aralığıyla karşılaştırın.
 :::
 
 ::: exercise exr:perm-two-sample-three {level=2}
 3'er değerlik iki örneklem $x = (12, 15, 19)$ ve $y = (8, 10, 11)$ olsun.
 
 1. $\bar x - \bar y$ için tek yönlü ve iki yönlü permütasyon p-değerlerini bulun.
-2. Sıra toplamı testinin burada aynı p-değerlerini verdiğini gösterin. 20 bölünüşe dayanan hiçbir iki yönlü testin neden 0.1'in altında bir p-değerine ulaşamayacağını açıklayın.
+2. Rank toplamı testinin burada aynı p-değerlerini verdiğini gösterin. 20 bölünüşe dayanan hiçbir iki yönlü testin neden 0.1'in altında bir p-değerine ulaşamayacağını açıklayın.
 :::
 
 ::: exercise exr:perm-kw-two-groups {level=2}
-@def:perm-kruskal-wallis tanımında büyüklükleri $m$ ve $n$, $N = m + n$ olan $k = 2$ grup alın. İkinci grubun sıra toplamı $W$ olsun.
+@def:perm-kruskal-wallis tanımında büyüklükleri $m$ ve $n$, $N = m + n$ olan $k = 2$ grup alın. İkinci grubun rank toplamı $W$ olsun.
 
 1. $n_1 (\bar R_1 - \frac{N+1}{2}) + n_2 (\bar R_2 - \frac{N+1}{2}) = 0$ olduğunu gösterin.
-2. @prop:perm-rank-sum-moments önermesindeki momentlerle $H = \frac{(W - E W)^2}{\operatorname{Var} W}$ olduğunu çıkarın. Demek ki iki grup için Kruskal-Wallis testi, normal yaklaşımlı iki yönlü sıra toplamı testidir.
+2. @prop:perm-rank-sum-moments önermesindeki momentlerle $H = \frac{(W - E W)^2}{\operatorname{Var} W}$ olduğunu çıkarın. Demek ki iki grup için Kruskal-Wallis testi, normal yaklaşımlı iki yönlü rank toplamı testidir.
 :::
 
 ::: exercise exr:perm-ks-small {level=2}
@@ -83,7 +83,7 @@ Beş eşli fark $1.1, -0.4, 2.3, 0.7, 1.5$ olsun.
 ::: exercise exr:perm-spearman-null {level=3}
 $X$ ve $Y$ sürekli dağılımlı ve bağımsız olsun ve $(X_i, Y_i)$ b.a.d. kopyalar olsun.
 
-1. $\rho_s = \frac{12}{n(n^2 - 1)} \sum_i \bigl(R_i - \frac{n+1}{2}\bigr)\bigl(S_i - \frac{n+1}{2}\bigr)$ olduğunu ve bağımsızlık altında $S$ sıralarının düzgün ve $R$ sıralarından bağımsız olduğunu gösterin.
+1. $\rho_s = \frac{12}{n(n^2 - 1)} \sum_i \bigl(R_i - \frac{n+1}{2}\bigr)\bigl(S_i - \frac{n+1}{2}\bigr)$ olduğunu ve bağımsızlık altında $S$ ranklarının düzgün ve $R$ ranklarından bağımsız olduğunu gösterin.
 2. @exr:perm-rank-moments alıştırmasını kullanarak $E \rho_s = 0$ ve $\operatorname{Var} \rho_s = \frac{1}{n - 1}$ olduğunu gösterin.
 3. $n = 10$ olan @ex:perm-curved örneğinin verisi için $\rho_s \sqrt{n - 1}$ değerini normal kantille ve $0.0068$ permütasyon p-değeriyle karşılaştırın.
 :::
@@ -105,11 +105,11 @@ $n = 9$ ile iki yönlü işaret testinin düzeyleri $0.039$ ve $0.180$'dir (@pit
 :::
 
 ::: exercise exr:perm-wilcoxon1945 {level=4 source=wilcoxon1945}
-Wilcoxon sıra toplamı testini aynı $n$ büyüklüğündeki iki örneklem için verdi ve sıfır dağılımını sayarak buldu [@wilcoxon1945].
+Wilcoxon rank toplamı testini aynı $n$ büyüklüğündeki iki örneklem için verdi ve sıfır dağılımını sayarak buldu [@wilcoxon1945].
 
-1. Örneklemlerden birinin sıra toplamının sıfır dağılımının $\frac{n(2n+1)}{2}$ etrafında simetrik olduğunu gösterin.
-2. $n = 5$ için 10 sıra arasından toplamı en çok 17 ve en çok 19 olan 5 sıralık alt kümeleri sayın. Tek yönlü p-değerlerini bulun.
-3. Wilcoxon eşit değerlere sıralarının ortalamasını verdi. Ortalama sıraların bütün sıraların $\frac{N(N+1)}{2}$ toplamını koruduğunu ve tek bir değerin sırasının varyansını azalttığını gösterin.
+1. Örneklemlerden birinin rank toplamının sıfır dağılımının $\frac{n(2n+1)}{2}$ etrafında simetrik olduğunu gösterin.
+2. $n = 5$ için 10 rank arasından toplamı en çok 17 ve en çok 19 olan 5 ranklık alt kümeleri sayın. Tek yönlü p-değerlerini bulun.
+3. Wilcoxon eşit değerlere ranklarının ortalamasını verdi. Ortalama rankların bütün rankların $\frac{N(N+1)}{2}$ toplamını koruduğunu ve tek bir değerin rankının varyansını azalttığını gösterin.
 :::
 
 ::: exercise exr:perm-mann-whitney {level=4 source=mann1947}

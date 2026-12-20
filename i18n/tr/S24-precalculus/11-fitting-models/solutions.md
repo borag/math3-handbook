@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:fit-ratios
 1. Oranların hepsi 3'tür, bu yüzden $y = 5 \cdot 3^x$.
 2. 2'lik adımlar için oranların hepsi $\frac14$'tür, bu yüzden $b = \left(\frac14\right)^{1/2} = \frac12$ ve $y = 80 \cdot \left(\frac12\right)^x$.
-3. $a = 10^{0.3} \approx 2.0$ ve $b = 10^{0.05} \approx 1.122$, bu yüzden $y \approx 2 \cdot 1.122^x$. Her birimde büyüme yaklaşık yüzde 12'dir ve ikiye katlanma süresi $\frac{\log 2}{0.05} \approx 6.0$ birimdir.
+3. $a = 10^{0.3} \approx 2.0$ ve $b = 10^{0.05} \approx 1.122$, bu yüzden $y \approx 2 \cdot 1.122^x$. Her birimde büyüme yaklaşık $\%12$'dir ve ikiye katlanma süresi $\frac{\log 2}{0.05} \approx 6.0$ birimdir.
 4. Kahve 0'a değil, oda sıcaklığı olan 20'ye yakınsar. Yalnızca $T - 20$ fazlalığı sabit bir çarpanla küçülür.
 :::
 
@@ -32,14 +32,14 @@ reviewed_by: ""
 ::: answer chk:fit-laws
 1. @prop:fit-one-point gereğince $V = 113 \cdot 2^3 = 904$ cm³.
 2. (a) Doğrusal. (b) Üstel. (c) Sinüs modeli. (d) Oda sıcaklığında düzleşen $R + (T_0 - R)\,b^t$ modeli.
-3. $1.04^{1/12} \approx 1.0033$, ayda yaklaşık yüzde $0.33$.
+3. $1.04^{1/12} \approx 1.0033$, ayda yaklaşık $\%0.33$.
 4. $D = \frac{25 + 5}{2} = 15$ ve $A = \frac{25 - 5}{2} = 10$.
 :::
 
 ::: answer chk:fit-residuals
 1. Model 3, 5 ve 7 verir, bu yüzden artıklar $0.4$, $-0.2$ ve $0.3$'tür.
 2. Artıkların bir örüntüsü var: uçlarda pozitif, ortada negatif, yani bir U. İkinci dereceden bir modeli ya da yarı logaritmik bir çizimi deneyin.
-3. $10^{-0.02} \approx 0.955$, bu yüzden ölçülen değer modelin yaklaşık yüzde $4.5$ altındadır.
+3. $10^{-0.02} \approx 0.955$, bu yüzden ölçülen değer modelin yaklaşık $\%4.5$ altındadır.
 4. @prop:fit-mean-best gereğince $c$, $\frac{2 + 5 + 8 + 9}{4} = 6$ ortalamasıdır. En küçük değer $16 + 1 + 4 + 9 = 30$'dur.
 :::
 
@@ -62,7 +62,7 @@ Oranlar $0.841$, $0.841$, $0.842$ ve $0.840$'tır; hepsi 2 gün için yaklaşık
 :::
 
 ::: solution exr:fit-semilog-read
-Doğru $\log y = 1.2 + 0.08x$'tir. @thm:fit-semilog gereğince $a = 10^{1.2} \approx 15.8$ ve $b = 10^{0.08} \approx 1.202$. Böylece $y \approx 15.8 \cdot 1.202^x$, yani her adımda yaklaşık yüzde 20 büyüme. İkiye katlanma süresi $\frac{\log 2}{0.08} \approx 3.76$'dır.
+Doğru $\log y = 1.2 + 0.08x$'tir. @thm:fit-semilog gereğince $a = 10^{1.2} \approx 15.8$ ve $b = 10^{0.08} \approx 1.202$. Böylece $y \approx 15.8 \cdot 1.202^x$, yani her adımda yaklaşık $\%20$ büyüme. İkiye katlanma süresi $\frac{\log 2}{0.08} \approx 3.76$'dır.
 :::
 
 ::: solution exr:fit-power-table
@@ -88,7 +88,7 @@ Sol grubun ortalamalar noktası $(2, 5.033)$, sağ grubunki $(5, 10.967)$'dir. B
 :::
 
 ::: solution exr:fit-salary
-$n$ yıl sonra A işi $30\,000 + 1500n$, B işi $30\,000 \cdot 1.04^n$ öder. 11 yıl sonra 46 500 ve yaklaşık 46 184, 12 yıl sonra 48 000 ve yaklaşık 48 031 öderler. Yani B işi ilk kez 12. yılda daha çok öder. A işindeki artış her zaman 1500'dür, B işindeki artış ise büyüyen bir maaşın yüzde 4'üdür. 37 500'den sonra bu artış 1500'den büyüktür ve büyümeye devam eder, bu yüzden B, A'yı geçmek zorundadır.
+$n$ yıl sonra A işi $30\,000 + 1500n$, B işi $30\,000 \cdot 1.04^n$ öder. 11 yıl sonra 46 500 ve yaklaşık 46 184, 12 yıl sonra 48 000 ve yaklaşık 48 031 öderler. Yani B işi ilk kez 12. yılda daha çok öder. A işindeki artış her zaman 1500'dür, B işindeki artış ise büyüyen bir maaşın $\%4$'üdür. 37 500'den sonra bu artış 1500'den büyüktür ve büyümeye devam eder, bu yüzden B, A'yı geçmek zorundadır.
 :::
 
 ::: hint exr:fit-room

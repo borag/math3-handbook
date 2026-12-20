@@ -70,7 +70,7 @@ Bu alıştırma, Pasch aksiyomunun I1, I2, I3 ve B1, B2, B3 aksiyomlarından ç�
 :::
 
 ::: exercise exr:hax-affine-search {level=3 compute=true}
-$0, 1, \dots, 8$ noktaları üzerinde mertebesi $3$ olan bütün afin düzlemleri bulan bir program yazın ve izomorfizmaya kadar kaç tane olduğuna karar verin. Sonra aynısını mertebe $4$ için yapın. Aramayı kısaltmak için @prop:hax-finite-affine-counts önermesindeki sayımları kullanın ve arama başlamadan önce olabildiğince çok doğruyu sabitleyin.
+$0, 1, \dots, 8$ noktaları üzerinde mertebesi $3$ olan bütün afin düzlemleri bulan bir program yazın ve izomorfizma farkıyla kaç tane olduğuna karar verin. Sonra aynısını mertebe $4$ için yapın. Aramayı kısaltmak için @prop:hax-finite-affine-counts önermesindeki sayımları kullanın ve arama başlamadan önce olabildiğince çok doğruyu sabitleyin.
 :::
 
 ::: exercise exr:hax-pasch-interior {level=4 source=pasch1882}
@@ -93,4 +93,4 @@ Hilbert, $t$ değişkeninin fonksiyonlarından oluşan bir $\Omega(t)$ sıralı 
 
 - Hilbert KAK kuralını aksiyom yaptı, Öklid ise bir üçgeni hareket ettirerek ispatladı. Şekilleri hareket ettirmeye dair bir aksiyom ne söylemek zorunda olurdu? Cevabınızı Bölüm 2'deki izometrilerle karşılaştırın.
 - 1882'den önce kimse Pasch aksiyomundan kuşku duymadı, ama aksiyom Öklid'in listesinde yoktu. Herkesin kullandığı bir önerme, aksiyom listesinden neden kaybolabilir?
-- Proje: Fano düzleminin yedi noktasının, doğruları doğrulara taşıyan bütün bire bir örten fonksiyonlarını, akıllıca bir sırayla elle ya da bir programla listeleyin. Kaç tane vardır ve bunların kaçı verilen bir noktayı sabit bırakır?
+- Proje: Fano düzleminin yedi noktasının, doğruları doğrulara taşıyan bütün birebir örten fonksiyonlarını, akıllıca bir sırayla elle ya da bir programla listeleyin. Kaç tane vardır ve bunların kaçı verilen bir noktayı sabit bırakır?

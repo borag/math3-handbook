@@ -73,7 +73,7 @@ $\arctan(1/m) = \sum_{k \ge 0} (-1)^k / \bigl((2k + 1) m^{2k+1}\bigr)$ olduğund
 :::
 
 ::: proposition prop:ps-machin-correct (Basamaklar doğrudur)
-@alg:machin bir $D$ tam sayısı döndürürse $D = \lfloor 10^n \pi \rfloor$ olur, yani $D$, 3 rakamı ile onu izleyen, $\pi$'nin ilk $n$ ondalık basamağından oluşur.
+@alg:machin bir $D$ tam sayısı döndürürse $D = \lfloor 10^n \pi \rfloor$ olur, yani $D$, 3 basamağı ile onu izleyen, $\pi$'nin ilk $n$ ondalık basamağından oluşur.
 :::
 
 ::: proof

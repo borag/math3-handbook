@@ -72,7 +72,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:strm-rayleigh-parabola
-1. $\int_0^1 (1 - 2t)^2 \, dt = \frac13$ ve $\int_0^1 t^2 (1 - t)^2 \, dt = \frac{1}{30}$, dolayısıyla $R = 10$ olur. Bu, $\pi^2 = 9.8696$ değerinin yaklaşık yüzde $1.3$ üzerindedir.
+1. $\int_0^1 (1 - 2t)^2 \, dt = \frac13$ ve $\int_0^1 t^2 (1 - t)^2 \, dt = \frac{1}{30}$, dolayısıyla $R = 10$ olur. Bu, $\pi^2 = 9.8696$ değerinin yaklaşık $\%1.3$ üzerindedir.
 2. @chk:strm-rayleigh sorusunun cevabındaki gibi $R = 12$'dir.
 3. $y = t - t^3$ için $\int_0^1 (1 - 3t^2)^2 \, dt = \frac45$ ve $\int_0^1 (t - t^3)^2 \, dt = \frac{8}{105}$, dolayısıyla $R = 10.5$ olur. @thm:strm-rayleigh teoreminin 2. maddesinin ispatındaki gibi Parseval özdeşliğine göre $R[y] - \lambda_1$, $\lambda_k - \lambda_1$ farklarının $c_k^2 / \sum_j c_j^2$ ağırlıklarıyla alınan ağırlıklı ortalamasıdır. $t (1 - t)$ fonksiyonu $\frac12$'ye göre simetriktir, bu yüzden çift modlar $\sin 2j\pi t$ için katsayıları $0$'dır. $1 + t$ çarpanı simetriyi bozar ve $\sin 2\pi t$ için bir katsayı verir. Bu modun farkı $\lambda_2 - \lambda_1 = 3\pi^2$ büyüktür.
 :::
@@ -185,7 +185,7 @@ $$ F' = -Q_1 u^2 + p_1 u'^2 + Q_2 u^2 - p_2 \Big( \frac{2 u u' v'}{v} - \frac{u^
 
 ::: solution exr:strm-liouville-paper
 1. Onun denklemi $g \frac{\partial u}{\partial t} = \frac{\partial}{\partial x}\big( k \frac{\partial u}{\partial x} \big) - l u$ biçimindedir ve $x$'te $\frac{\partial u}{\partial x} - h u = 0$, $X$'te $\frac{\partial u}{\partial x} + H u = 0$ koşulları vardır. $V$ fonksiyonları, aynı (B) koşullarıyla onun (A) denklemini, $\frac{d}{dx}\big( k \frac{dV}{dx} \big) + (g r - l) V = 0$ denklemini çözer. Dolayısıyla $p = k$, $q = l$, $w = g$ ve $\lambda = r$'dir.
-2. $x$'te koşul $k V' = h k \, V$'dir, dolayısıyla $\cot\alpha = h k$ olur ve $0 \le h < \infty$ için $\alpha \in (0, \frac{\pi}{2}]$, $h = \infty$ için $\alpha = 0$'dır. $X$'te $k V' = -H k \, V$'dir, dolayısıyla $\cot\beta = -H k$ olur ve $\beta \in [\frac{\pi}{2}, \pi)$, $H = \infty$ için $\beta = \pi$'dir. Bunlar @exr:strm-lower-bound alıştırmasındaki açılardır ve onun özdeşliği $r \int g V^2 \ge \int l V^2$ verir. $l \ge 0$ her yerde $0$ değilse sağ taraf pozitiftir, çünkü $V$ fonksiyonunun yalnızca izole sıfırları vardır.
+2. $x$'te koşul $k V' = h k \, V$'dir, dolayısıyla $\cot\alpha = h k$ olur ve $0 \le h < \infty$ için $\alpha \in (0, \frac{\pi}{2}]$, $h = \infty$ için $\alpha = 0$'dır. $X$'te $k V' = -H k \, V$'dir, dolayısıyla $\cot\beta = -H k$ olur ve $\beta \in [\frac{\pi}{2}, \pi)$, $H = \infty$ için $\beta = \pi$'dir. Bunlar @exr:strm-lower-bound alıştırmasındaki açılardır ve onun özdeşliği $r \int g V^2 \ge \int l V^2$ verir. $l \ge 0$ her yerde $0$ değilse sağ taraf pozitiftir, çünkü $V$ fonksiyonunun yalnızca yalıtılmış sıfırları vardır.
 3. Eşit olmayan kökler, (C) içindeki fonksiyonun her kökte işaret değiştirdiği anlamına gelir. Bu bölümde bu, her düzeyin bir kez geçildiğini söyleyen @prop:strm-pruefer-monotone önermesindeki $\theta(b, \lambda)$ fonksiyonunun kesin artışıdır ve her özdeğerin tek bir özfonksiyonu olduğunu söyleyen @prop:strm-simple ile birlikte düşünülür.
 4. $u(x, t) = \sum_n A_n e^{-r_n t} V_n(x)$ ve $A_n = \int_x^X g f V_n \, dx / \int_x^X g V_n^2 \, dx$, yani $g$ ağırlığıyla ağırlıklı iç çarpım için katsayılar.
 :::

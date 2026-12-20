@@ -19,7 +19,7 @@ Kartezyen biçimde yazın ve eğriyi adlandırın: (a) $r = 5$; (b) $\theta = \f
 :::
 
 ::: exercise exr:plr-table {level=1}
-$r = 2 + 2\sin\theta$ için $\theta = 0, \frac{\pi}{4}, \frac{\pi}{2}, \dots, \frac{7\pi}{4}$ değerlerinden bir tablo yapın ve eğriyi çizin. Bu hangi kardiyoiddir ve hangi açı kadar döndürülmüştür?
+$r = 2 + 2\sin\theta$ için $\theta = 0, \frac{\pi}{4}, \frac{\pi}{2}, \dots, \frac{7\pi}{4}$ değerlerinden bir tablo yapın ve eğriyi çizin. Bu hangi kardioittir ve hangi açı kadar döndürülmüştür?
 :::
 
 ::: exercise exr:plr-petals {level=1}
@@ -43,7 +43,7 @@ Her konik kesit için $e$ ve $p$ değerlerini bulun, konik kesiti adlandırın v
 :::
 
 ::: exercise exr:plr-cardioid-chord {level=2}
-$r = a(1 + \cos\theta)$ kardiyoidinin kutuptan geçen her kirişinin uzunluğunun $2a$ olduğunu ispatlayın.
+$r = a(1 + \cos\theta)$ kardioidinin kutuptan geçen her kirişinin uzunluğunun $2a$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:plr-mercury {level=2}
@@ -55,7 +55,7 @@ $a > 0$, $F_1 = (-a, 0)$ ve $F_2 = (a, 0)$ olsun. $PF_1 \cdot PF_2 = a^2$ koşul
 :::
 
 ::: exercise exr:plr-cardioid-area {level=3}
-$r = 1 + \cos\theta$ kardiyoidi için @sec:plr-roses kısmındaki $S_N$ dilim toplamının her $N \ge 3$ için $\frac{3\pi}{2}$ olduğunu gösterin. $r = a(1 + \cos\theta)$ kardiyoidinin alanı kaçtır?
+$r = 1 + \cos\theta$ kardioidi için @sec:plr-roses kısmındaki $S_N$ dilim toplamının her $N \ge 3$ için $\frac{3\pi}{2}$ olduğunu gösterin. $r = a(1 + \cos\theta)$ kardioidinin alanı kaçtır?
 :::
 
 ::: exercise exr:plr-rose-cartesian {level=3}

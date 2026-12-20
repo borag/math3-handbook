@@ -17,7 +17,7 @@ Her sonsuz $\kappa$ kardinali için $\kappa < \kappa^{\operatorname{cf} \kappa}$
 :::
 
 ::: proof
-$\theta = \operatorname{cf} \kappa$ olsun ve $f : \theta \to \kappa$ kofinal olsun. $\kappa$ ordinali bir limittir, bu yüzden her $\beta < \kappa$ bir $f(\xi)$'nin altında kalır ve $\kappa = \bigcup_{\xi < \theta} f(\xi)$ olur. Her $\beta < \kappa$ elemanını $(\xi, \beta)$ ikilisine gönderin. Burada $\xi$, $\beta < f(\xi)$ olan en küçük indistir. Bu, $\kappa$'dan $f(\xi)$ kümelerinin ayrık birleşimine bire bir bir dönüşümdür. Böylece
+$\theta = \operatorname{cf} \kappa$ olsun ve $f : \theta \to \kappa$ kofinal olsun. $\kappa$ ordinali bir limittir, bu yüzden her $\beta < \kappa$ bir $f(\xi)$'nin altında kalır ve $\kappa = \bigcup_{\xi < \theta} f(\xi)$ olur. Her $\beta < \kappa$ elemanını $(\xi, \beta)$ ikilisine gönderin. Burada $\xi$, $\beta < f(\xi)$ olan en küçük indistir. Bu, $\kappa$'dan $f(\xi)$ kümelerinin ayrık birleşimine birebir bir dönüşümdür. Böylece
 $$\kappa \le \sum_{\xi < \theta} |f(\xi)| < \prod_{\xi < \theta} \kappa = \kappa^\theta.$$
 Kesin eşitsizlik König teoremidir, çünkü her $\xi$ için $|f(\xi)| < \kappa$ olur.
 :::

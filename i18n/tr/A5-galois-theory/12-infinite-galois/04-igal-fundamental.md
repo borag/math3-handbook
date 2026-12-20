@@ -14,7 +14,7 @@ Sonlu bir Galois genişlemesi için @thm:ftgt-fundamental, bütün alt grupları
 $L/K$ bir Galois genişlemesi olsun, $L$ sayılabilir olsun ve $G = \operatorname{Gal}(L/K)$, Krull topolojisiyle birlikte alınsın.
 
 1. $G$'nin her $H$ alt grubu için $\operatorname{Gal}(L/L^H) = \overline{H}$ olur.
-2. $F \mapsto \operatorname{Gal}(L/F)$ ve $H \mapsto L^H$ dönüşümleri, $L/K$ genişlemesinin ara cisimleri ile $G$'nin kapalı alt grupları arasında birbirinin tersi olan bire bir örten dönüşümlerdir. Bu dönüşümler kapsamayı tersine çevirir.
+2. $F \mapsto \operatorname{Gal}(L/F)$ ve $H \mapsto L^H$ dönüşümleri, $L/K$ genişlemesinin ara cisimleri ile $G$'nin kapalı alt grupları arasında birbirinin tersi olan birebir örten dönüşümlerdir. Bu dönüşümler kapsamayı tersine çevirir.
 3. $F/K$, ancak ve ancak $\operatorname{Gal}(L/F)$ açık ise sonludur; bu durumda $[G : \operatorname{Gal}(L/F)] = [F : K]$ olur.
 4. $F/K$, ancak ve ancak $\operatorname{Gal}(L/F)$, $G$ içinde normal ise Galois'dır; bu durumda kısıtlama $G/\operatorname{Gal}(L/F) \cong \operatorname{Gal}(F/K)$ izomorfizmasını verir.
 :::

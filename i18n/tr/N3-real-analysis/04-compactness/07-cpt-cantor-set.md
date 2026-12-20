@@ -22,16 +22,16 @@ Cantor kümesinin ilk beş aşaması $C_0, \dots, C_4$. Her aşama, bir önceki 
 
 Aralıkların uç noktaları hiçbir zaman çıkarılmaz, bu yüzden $0$, $1$, $\tfrac13$, $\tfrac23$, $\tfrac19$, $\tfrac29$ ve diğer uç noktalar $C$ içinde yer alır. Kümede başka birçok nokta da vardır. Onları görmek için sayıları 3 tabanında yazarız.
 
-## Üçlü rakamlar
+## Üçlü basamaklar
 
 Her $x \in [0, 1]$ sayısı şu biçimde yazılabilir:
 $$ x = \sum_{k \ge 1} a_k 3^{-k} = 0.a_1 a_2 a_3 \dots_3 , \qquad a_k \in \{0, 1, 2\} , $$
-bunun için ondalık rakamlar yöntemi 10 yerine 3 ile uygulanır. Bazı sayıların bu türden iki yazılışı vardır, örneğin $\tfrac13 = 0.1000\dots_3 = 0.0222\dots_3$. $0$ ve $2$ rakamlarından oluşan sonlu bir $w = a_1 \dots a_n$ kelimesi için $s_w = \sum_{k=1}^n a_k 3^{-k}$ olsun ve aralık şöyle tanımlansın:
+bunun için ondalık basamaklar yöntemi 10 yerine 3 ile uygulanır. Bazı sayıların bu türden iki yazılışı vardır, örneğin $\tfrac13 = 0.1000\dots_3 = 0.0222\dots_3$. $0$ ve $2$ basamaklarından oluşan sonlu bir $w = a_1 \dots a_n$ kelimesi için $s_w = \sum_{k=1}^n a_k 3^{-k}$ olsun ve aralık şöyle tanımlansın:
 $$ I_w = [s_w, \, s_w + 3^{-n}] . $$
 Boş kelime için $I_w = [0, 1]$ olur. $I_{w0}$ aralığı, $I_w$'nin sol üçte biridir. $I_{w2}$ ise sağ üçte biridir.
 
-::: proposition prop:cpt-cantor-digits (Cantor kümesi ve rakamları)
-1. Her $n$ için $C_n$ kümesi, $0$ ve $2$ rakamlarından oluşan ve uzunluğu $n$ olan $w$ kelimeleri için $2^n$ tane $I_w$ aralığının birleşimidir ve bu aralıklar ayrıktır.
+::: proposition prop:cpt-cantor-digits (Cantor kümesi ve basamakları)
+1. Her $n$ için $C_n$ kümesi, $0$ ve $2$ basamaklarından oluşan ve uzunluğu $n$ olan $w$ kelimeleri için $2^n$ tane $I_w$ aralığının birleşimidir ve bu aralıklar ayrıktır.
 2. Bir $x$ sayısı, ancak ve ancak her $a_k \in \{0, 2\}$ olmak üzere $x = \sum_k a_k 3^{-k}$ ise $C$ içindedir. $x \in C$ için bu basamak dizisi tektir.
 :::
 
@@ -40,23 +40,23 @@ Birinci madde için $n$ üzerinden tümevarım kullanırız. $n = 0$ için, boş
 $$ s_{w'} - s_w \ge 2 \cdot 3^{-j} - \sum_{k = j+1}^{n} 2 \cdot 3^{-k} = 3^{-j} + 3^{-n} > 3^{-n} , $$
 yani $I_w$ ve $I_{w'}$ aralıkları kesişmez.
 
-İkinci madde için, her $a_k \in \{0, 2\}$ olmak üzere $x = \sum_k a_k 3^{-k}$ olsun. Her $n$ için $\sum_{k > n} a_k 3^{-k}$ kuyruğu $0$ ile $3^{-n}$ arasındadır, dolayısıyla $x$, $I_{a_1 \dots a_n} \subseteq C_n$ içinde yer alır. Böylece $x \in C$ olur. Tersine, $x \in C$ olsun. 1. madde gereğince, her $n$ için $x$, uzunluğu $n$ olan bir $w_n$ kelimesiyle adlandırılan, $C_n$'nin tek bir $I_{w_n}$ aralığında yer alır. $I_{w_{n+1}}$ aralığı, $w_{n+1}$'in ilk $n$ harfinin adlandırdığı $C_n$ aralığının içindedir, dolayısıyla o kelime $w_n$'dir. Böylece $w_n$ kelimeleri birbirini uzatır ve tek bir $(a_k)$ dizisinin ilk $n$ harfidir. $x$ ve $s_{w_n}$ ikisi de $I_{w_n}$ içinde olduğundan $|x - s_{w_n}| \le 3^{-n}$ elde ederiz ve böylece $x = \sum_k a_k 3^{-k}$ olur. $0$ ve $2$ rakamlarından oluşan iki farklı dizi bir $j$'inci yerde ilk kez farklılaşır ve o zaman $C_j$'nin iki ayrık aralığını adlandırır. Bu yüzden farklı sayılar verirler.
+İkinci madde için, her $a_k \in \{0, 2\}$ olmak üzere $x = \sum_k a_k 3^{-k}$ olsun. Her $n$ için $\sum_{k > n} a_k 3^{-k}$ kuyruğu $0$ ile $3^{-n}$ arasındadır, dolayısıyla $x$, $I_{a_1 \dots a_n} \subseteq C_n$ içinde yer alır. Böylece $x \in C$ olur. Tersine, $x \in C$ olsun. 1. madde gereğince, her $n$ için $x$, uzunluğu $n$ olan bir $w_n$ kelimesiyle adlandırılan, $C_n$'nin tek bir $I_{w_n}$ aralığında yer alır. $I_{w_{n+1}}$ aralığı, $w_{n+1}$'in ilk $n$ harfinin adlandırdığı $C_n$ aralığının içindedir, dolayısıyla o kelime $w_n$'dir. Böylece $w_n$ kelimeleri birbirini uzatır ve tek bir $(a_k)$ dizisinin ilk $n$ harfidir. $x$ ve $s_{w_n}$ ikisi de $I_{w_n}$ içinde olduğundan $|x - s_{w_n}| \le 3^{-n}$ elde ederiz ve böylece $x = \sum_k a_k 3^{-k}$ olur. $0$ ve $2$ basamaklarından oluşan iki farklı dizi bir $j$'inci yerde ilk kez farklılaşır ve o zaman $C_j$'nin iki ayrık aralığını adlandırır. Bu yüzden farklı sayılar verirler.
 :::
 
-Demek ki $C$'nin noktaları, üçlü rakamları arasında $1$ bulunmayan sayılardır. Burada $\tfrac13$ gibi bir uç nokta için $0.0222\dots_3$ yazılışını alırız. Örneğin $\tfrac{1}{10} = 0.\overline{0022}_3$ olur ($0022$ bloğu tekrarlanır), dolayısıyla $\tfrac{1}{10} \in C$ olur. $\tfrac12 = 0.111\dots_3$ sayısının yalnızca bu yazılışı vardır ve ilk orta üçte birin içinde yer aldığı için $C$ içinde değildir. @fig:cpt-cantor-tree rakamları bir ağaç olarak gösterir: $C$'nin her noktası, kökten başlayan sonsuz bir yoldur.
+Demek ki $C$'nin noktaları, üçlü basamakları arasında $1$ bulunmayan sayılardır. Burada $\tfrac13$ gibi bir uç nokta için $0.0222\dots_3$ yazılışını alırız. Örneğin $\tfrac{1}{10} = 0.\overline{0022}_3$ olur ($0022$ bloğu tekrarlanır), dolayısıyla $\tfrac{1}{10} \in C$ olur. $\tfrac12 = 0.111\dots_3$ sayısının yalnızca bu yazılışı vardır ve ilk orta üçte birin içinde yer aldığı için $C$ içinde değildir. @fig:cpt-cantor-tree basamakları bir ağaç olarak gösterir: $C$'nin her noktası, kökten başlayan sonsuz bir yoldur.
 
 ::: figure fig:cpt-cantor-tree {fig=n3-cpt-cantor-tree width=0.55}
-Cantor kümesinin ilk aşamalarının aralıkları bir ağaç olarak. Her $I_w$ aralığının iki çocuğu vardır: sol üçte biri $I_{w0}$ ve sağ üçte biri $I_{w2}$. Kenarlar yeni basamağı taşır. Cantor kümesinin bir noktası, ağaçta aşağı doğru sonsuz bir yoldur ve rakamları yol üzerindeki etiketlerdir.
+Cantor kümesinin ilk aşamalarının aralıkları bir ağaç olarak. Her $I_w$ aralığının iki çocuğu vardır: sol üçte biri $I_{w0}$ ve sağ üçte biri $I_{w2}$. Kenarlar yeni basamağı taşır. Cantor kümesinin bir noktası, ağaçta aşağı doğru sonsuz bir yoldur ve basamakları yol üzerindeki etiketlerdir.
 :::
 
-İkinci madde, $0$ ve $1$'lerden oluşan dizilerin $\{0, 1\}^{\mathbb{N}}$ kümesinden $C$ üzerine bire bir örten bir $\varphi$ dönüşümü verir:
+İkinci madde, $0$ ve $1$'lerden oluşan dizilerin $\{0, 1\}^{\mathbb{N}}$ kümesinden $C$ üzerine birebir örten bir $\varphi$ dönüşümü verir:
 $$ \varphi(\sigma) = \sum_{k \ge 1} 2 \sigma_k 3^{-k} . $$ {#eq:cpt-cantor-map}
-$\sigma$ ve $\tau$ ilk $n$ teriminde aynıysa, $\varphi(\sigma)$ ve $\varphi(\tau)$, $C_n$'nin aynı aralığında yer alır ve $|\varphi(\sigma) - \varphi(\tau)| \le 3^{-n}$ olur. İlk kez $n$'inci yerde farklılaşırlarsa, iki nokta bir aralığın $I_{w0}$ ve $I_{w2}$ üçte birlerinde yer alır ve aralarındaki uzaklık en az $3^{-n}$ olur. Böylece $C$'nin noktalarından oluşan bir dizi, ancak ve ancak rakam dizileri giderek daha uzun baş kelimelerde aynı kalıyorsa yakınsar. Bu, @ex:cpt-products örneğindeki kompakt $\{0, 1\}^{\mathbb{N}}$ uzayındaki yakınsamadır.
+$\sigma$ ve $\tau$ ilk $n$ teriminde aynıysa, $\varphi(\sigma)$ ve $\varphi(\tau)$, $C_n$'nin aynı aralığında yer alır ve $|\varphi(\sigma) - \varphi(\tau)| \le 3^{-n}$ olur. İlk kez $n$'inci yerde farklılaşırlarsa, iki nokta bir aralığın $I_{w0}$ ve $I_{w2}$ üçte birlerinde yer alır ve aralarındaki uzaklık en az $3^{-n}$ olur. Böylece $C$'nin noktalarından oluşan bir dizi, ancak ve ancak basamak dizileri giderek daha uzun baş kelimelerde aynı kalıyorsa yakınsar. Bu, @ex:cpt-products örneğindeki kompakt $\{0, 1\}^{\mathbb{N}}$ uzayındaki yakınsamadır.
 
 ## Cantor kümesinin özellikleri
 
 ::: theorem thm:cpt-cantor-set (Cantor kümesi)
-Cantor kümesi $C$ kompakttır, izole noktası yoktur, pozitif uzunlukta hiçbir aralık içermez ve sayılamazdır.
+Cantor kümesi $C$ kompakttır, yalıtılmış noktası yoktur, pozitif uzunlukta hiçbir aralık içermez ve sayılamazdır.
 :::
 
 ::: proof
@@ -64,12 +64,12 @@ Her $C_n$, kapalı aralıkların sonlu birleşimidir, dolayısıyla kapalıdır.
 
 $J$, $C$ içinde pozitif uzunlukta bir aralık olsun. Her $n$ için $J$, $C_n$ içinde yer alır. $J$, $C_n$'nin iki aralığıyla birden kesişemez, çünkü o zaman bu aralıkların arasındaki, $C_n$ içinde olmayan boşluğu içerirdi. Dolayısıyla $J$, $C_n$'nin tek bir aralığı içinde yer alır ve uzunluğu en çok $3^{-n}$ olur. Bu her $n$ için geçerlidir ve $J$'nin pozitif uzunluğuyla çelişir.
 
-$x \in C$ olsun ve rakamları $a_k \in \{0, 2\}$ olsun. Her $k$ için $x_k$, $k$'inci yer dışında $x$ ile aynı rakamlara sahip olan sayı olsun; $k$'inci yerde $0$ ile $2$ yer değiştirir. O zaman @prop:cpt-cantor-digits gereğince $x_k \in C$ olur, $x_k \ne x$ ve $|x_k - x| = 2 \cdot 3^{-k}$ olur. Böylece $x$ merkezli her yuvar, $C$'nin $x$'ten farklı noktalarını içerir ve $x$, $C$'nin bir izole noktası değildir.
+$x \in C$ olsun ve basamakları $a_k \in \{0, 2\}$ olsun. Her $k$ için $x_k$, $k$'inci yer dışında $x$ ile aynı basamaklara sahip olan sayı olsun; $k$'inci yerde $0$ ile $2$ yer değiştirir. O zaman @prop:cpt-cantor-digits gereğince $x_k \in C$ olur, $x_k \ne x$ ve $|x_k - x| = 2 \cdot 3^{-k}$ olur. Böylece $x$ merkezli her yuvar, $C$'nin $x$'ten farklı noktalarını içerir ve $x$, $C$'nin bir yalıtılmış noktası değildir.
 
-$C$ kümesi, tam $\mathbb{R}$ uzayında kapalıdır, bu yüzden @thm:cmpl-closed-subspace gereğince tamdır. Boş değildir ve izole noktası yoktur. @sec:cmpl-nested kısmındaki akıl yürütme gereğince hiçbir dizi $C$'nin bütün noktalarını sıralayamaz. Dolayısıyla $C$ sayılamazdır.
+$C$ kümesi, tam $\mathbb{R}$ uzayında kapalıdır, bu yüzden @thm:cmpl-closed-subspace gereğince tamdır. Boş değildir ve yalıtılmış noktası yoktur. @sec:cmpl-nested kısmındaki akıl yürütme gereğince hiçbir dizi $C$'nin bütün noktalarını sıralayamaz. Dolayısıyla $C$ sayılamazdır.
 :::
 
-İzole noktası olmayan kapalı bir kümeye [mükemmel küme]{.idx} denir, yani Cantor kümesi kompakt bir mükemmel kümedir. Hiçbir aralık içermediği için içi boştur (@def:mtop-interior). @exr:cpt-cantor-uncountable, $C$'nin sayılamaz olduğunun ikinci bir ispatını rakamlar ve köşegen yöntemiyle verir.
+Yalıtılmış noktası olmayan kapalı bir kümeye [mükemmel küme]{.idx} denir, yani Cantor kümesi kompakt bir mükemmel kümedir. Hiçbir aralık içermediği için içi boştur (@def:mtop-interior). @exr:cpt-cantor-uncountable, $C$'nin sayılamaz olduğunun ikinci bir ispatını basamaklar ve köşegen yöntemiyle verir.
 
 $C$ kümesi bir bakımdan küçük, başka bir bakımdan büyüktür. $C_n$'nin $2^n$ aralığının toplam uzunluğu $(2/3)^n$'dir ve bu $0$'a yakınsar. Yani $C$, toplam uzunluğu istediğimiz kadar küçük olan sonlu aralık birleşimlerinin içinde yer alır ve Bölüm 13, $C$'nin sıfır ölçülü olduğunu söyler. Öte yandan, $a_k \in \{0, 2\}$ basamaklı $\sum_k a_k 3^{-k}$ sayısını $\sum_k (a_k / 2) 2^{-k}$ sayısına gönderen dönüşüm, $C$'yi $[0, 1]$ üzerine gönderir, çünkü $[0, 1]$'in her sayısının ikili bir yazılışı vardır. Böylece $C$'nin en az $[0, 1]$ kadar noktası vardır. Bölüm 12, bu dönüşümü $[0, 1]$ üzerinde sürekli ve artan bir fonksiyona genişletir: Cantor fonksiyonu.
 

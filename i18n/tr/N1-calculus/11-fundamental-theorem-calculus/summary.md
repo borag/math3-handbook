@@ -12,7 +12,7 @@ reviewed_by: ""
 - Bir aralıkta $f$'nin bir ters türevi, $G' = f$ olan bir $G$ fonksiyonudur (@def:antiderivative). Her sürekli fonksiyonun bir ters türevi vardır ve bir aralıktaki iki ters türev bir sabit kadar farklıdır (@prop:antiderivatives-differ-by-constant).
 - İkinci biçim: $G$, $[a, b]$ üzerinde türevlenebilirse ve $G'$ integrallenebilirse $\int_a^b G' = [G]_a^b = G(b) - G(a)$ olur (@thm:ftc-second). İspat, bir bölüntünün her parçasında ortalama değer teoremini kullanır. $G$'nin kapalı aralığın tamamında türevlenebilir olduğunu kontrol edin.
 - Kısmi integrasyon: $\int_a^b f g' = [fg]_a^b - \int_a^b f' g$ (@thm:integration-by-parts). Bir resimde iki alan bir dikdörtgeni doldurur.
-- Değişken değiştirme: sürekli türevli bir $g$ ve sürekli bir $f$ için $\int_a^b f(g(x)) \, g'(x) \, dx = \int_{g(a)}^{g(b)} f(u) \, du$ olur (@thm:substitution). $g$ fonksiyonunun bire bir olması gerekmez.
+- Değişken değiştirme: sürekli türevli bir $g$ ve sürekli bir $f$ için $\int_a^b f(g(x)) \, g'(x) \, dx = \int_{g(a)}^{g(b)} f(u) \, du$ olur (@thm:substitution). $g$ fonksiyonunun birebir olması gerekmez.
 - $\ell(x) = \int_1^x dt/t$ fonksiyonu $\ell(ab) = \ell(a) + \ell(b)$ eşitliğini sağlar, artandır ve $(0, \infty)$ aralığını $\mathbb{R}$ üzerine eşler (@prop:ftc-log-properties). Alt ve üst toplamlar $0.69289 < \ell(2) < 0.69340$ sonucunu verir. Bölüm 16, $\ell = \ln$ olduğunu gösterir.
 
 ## Semboller

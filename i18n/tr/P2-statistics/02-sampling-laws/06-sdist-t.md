@@ -24,7 +24,7 @@ $$ f_k(t) = \frac{\Gamma\big(\frac{k + 1}{2}\big)}{\sqrt{k\pi} \, \Gamma\big(\fr
 :::
 
 ::: proof
-$(Z, V)$ ikilisinin $\mathbb{R} \times (0, \infty)$ üzerindeki ortak yoğunluğu $\varphi(z) g_k(v)$'dir. Burada $g_k$, @eq:sdist-chi-squared-density içindeki $\chi^2(k)$ yoğunluğudur. Değişkenleri $t = \frac{z}{\sqrt{v/k}}$ ve $w = v$ olacak biçimde değiştirin. $z = t\sqrt{w/k}$, $v = w$ ters dönüşümü, $\mathbb{R} \times (0, \infty)$ üzerinde bire bir örtendir ve Jacobi determinantı $\sqrt{w/k}$'dir. @thm:jd-change-of-variables gereğince $(T, W)$ ikilisinin yoğunluğu $\varphi(t\sqrt{w/k}) \, g_k(w) \sqrt{w/k}$'dir. $w$ üzerinden integral alın:
+$(Z, V)$ ikilisinin $\mathbb{R} \times (0, \infty)$ üzerindeki ortak yoğunluğu $\varphi(z) g_k(v)$'dir. Burada $g_k$, @eq:sdist-chi-squared-density içindeki $\chi^2(k)$ yoğunluğudur. Değişkenleri $t = \frac{z}{\sqrt{v/k}}$ ve $w = v$ olacak biçimde değiştirin. $z = t\sqrt{w/k}$, $v = w$ ters dönüşümü, $\mathbb{R} \times (0, \infty)$ üzerinde birebir örtendir ve Jacobi determinantı $\sqrt{w/k}$'dir. @thm:jd-change-of-variables gereğince $(T, W)$ ikilisinin yoğunluğu $\varphi(t\sqrt{w/k}) \, g_k(w) \sqrt{w/k}$'dir. $w$ üzerinden integral alın:
 $$ f_k(t) = \frac{1}{\sqrt{2\pi k} \, 2^{k/2} \, \Gamma(k/2)} \int_0^\infty w^{\frac{k+1}{2} - 1} \exp\Big(-\frac{w}{2}\Big(1 + \frac{t^2}{k}\Big)\Big) \, dw . $$
 $a = \frac{k+1}{2}$ ve $c = \frac12(1 + \frac{t^2}{k})$ ile $\int_0^\infty w^{a-1}e^{-cw} \, dw = \Gamma(a)c^{-a}$ gama integrali, $\Gamma(\frac{k+1}{2}) \, 2^{(k+1)/2} (1 + \frac{t^2}{k})^{-(k+1)/2}$ değerini verir. 2'nin kuvvetlerinden $\frac{\sqrt 2}{\sqrt{2\pi k}} = \frac{1}{\sqrt{k\pi}}$ kalır; bu da @eq:sdist-t-density eşitliğini verir.
 :::

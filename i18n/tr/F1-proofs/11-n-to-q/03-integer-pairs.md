@@ -53,7 +53,7 @@ $0 = [(0, 0)]$ ve $1 = [(1, 0)]$ olsun. Her $x, y, w$ tam sayısı için:
 2. $xy = yx$, $(xy)w = x(yw)$, $x \cdot 1 = x$ ve $x(y + w) = xy + xw$;
 3. $0 \neq 1$ ve $xy = 0$ ise $x = 0$ veya $y = 0$;
 4. $\leq$ bir tam sıralamadır; $x \leq y$ ise $x + w \leq y + w$; ve $0 \leq x$ ile $0 \leq y$ ise $0 \leq xy$;
-5. $\mathbb{N} \to \mathbb{Z}$, $m \mapsto [(m, 0)]$ dönüşümü bire birdir ve toplamları, çarpımları ve sıralamayı korur.
+5. $\mathbb{N} \to \mathbb{Z}$, $m \mapsto [(m, 0)]$ dönüşümü birebirdir ve toplamları, çarpımları ve sıralamayı korur.
 :::
 
 ::: proof

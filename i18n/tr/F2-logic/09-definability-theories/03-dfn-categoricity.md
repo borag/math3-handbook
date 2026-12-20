@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sonsuz bir modeli olan bir teorinin her sonsuz büyüklükte modeli vardır (@cor:lsk-no-fixed-size), bu yüzden böyle bir teori tek bir sonsuz yapıyı izomorfizmaya kadar tanımlayamaz. Yine de tek bir büyüklükteki modelleri izomorfizmaya kadar tanımlayabilir. Bu kısım, bu daha zayıf özelliğin bir teoriyi tam yapmaya yettiğini gösterir.
+Sonsuz bir modeli olan bir teorinin her sonsuz büyüklükte modeli vardır (@cor:lsk-no-fixed-size), bu yüzden böyle bir teori tek bir sonsuz yapıyı izomorfizma farkıyla tanımlayamaz. Yine de tek bir büyüklükteki modelleri izomorfizma farkıyla tanımlayabilir. Bu kısım, bu daha zayıf özelliğin bir teoriyi tam yapmaya yettiğini gösterir.
 
 ## Yoğun doğrusal sıralamalar
 
@@ -25,7 +25,7 @@ Rasyonel sayılar $(\mathbb{Q}, <)$ ve gerçek sayılar $(\mathbb{R}, <)$ birer 
 
 ## Cantor teoremi
 
-Bir sonraki teoremin ispatı, sonlu parçalardan bir izomorfizma kurar. $(A, <)$'dan $(B, <)$'ye bir *sonlu kısmi izomorfizma*, sonlu bir $D \subseteq A$ kümesinden $B$'ye giden ve her $a, a' \in D$ için $a < a'$ iken $p(a) < p(a')$ olan bir $p$ dönüşümüdür. Böyle bir $p$ bire birdir, çünkü doğrusal bir sıralamada $a \neq a'$ ise $a < a'$ ya da $a' < a$ olur.
+Bir sonraki teoremin ispatı, sonlu parçalardan bir izomorfizma kurar. $(A, <)$'dan $(B, <)$'ye bir *sonlu kısmi izomorfizma*, sonlu bir $D \subseteq A$ kümesinden $B$'ye giden ve her $a, a' \in D$ için $a < a'$ iken $p(a) < p(a')$ olan bir $p$ dönüşümüdür. Böyle bir $p$ birebirdir, çünkü doğrusal bir sıralamada $a \neq a'$ ise $a < a'$ ya da $a' < a$ olur.
 
 ::: lemma lem:dfn-extension (İleri geri yönteminin bir adımı)
 $(A, <)$ ve $(B, <)$ birer $\mathrm{DLO}$ modeli, $p$ de $A$'dan $B$'ye bir sonlu kısmi izomorfizma olsun. Her $a \in A$ için $p \cup \{(a, b)\}$ bir sonlu kısmi izomorfizma olacak biçimde bir $b \in B$ vardır. Her $b \in B$ için $p \cup \{(a, b)\}$ bir sonlu kısmi izomorfizma olacak biçimde bir $a \in A$ vardır.
@@ -45,7 +45,7 @@ $(A, <)$ ve $(B, <)$ sayılabilir modeller olsun. Bunlar sonsuzdur, bu yüzden $
 - *İleri.* $2n + 1$. adımda $a$, $A$'nın listesinde $p_{2n}$'nin tanım kümesinde olmayan ilk eleman olsun. @lem:dfn-extension ile $p_{2n + 1} = p_{2n} \cup \{(a, b)\}$ bir sonlu kısmi izomorfizma olacak biçimde bir $b$ seçin.
 - *Geri.* $2n + 2$. adımda $b$, $B$'nin listesinde $p_{2n + 1}$'in görüntü kümesinde olmayan ilk eleman olsun. $p_{2n + 2} = p_{2n + 1} \cup \{(a, b)\}$ bir sonlu kısmi izomorfizma olacak biçimde bir $a$ seçin.
 
-$p$, bütün $p_k$'lerin birleşimi olsun. $p_k$'ler birbirini genişlettiği için $p$ bir dönüşümdür. Tanım kümesinin herhangi iki noktası bir $p_k$'nin tanım kümesinde bulunduğu için $p$ sıralamayı korur. Her ileri adım listedeki ilk eksik elemanı aldığı için $a_0, \dots, a_n$, $2n + 1$. adıma kadar tanım kümesine girer. Böylece tanım kümesi $A$'dır ve geri adımlar sayesinde görüntü kümesi $B$'dir. Yani $p$, $A$'dan $B$'ye sıralamayı koruyan bir bire bir örten dönüşümdür. Tersi de sıralamayı korur: $p(a) < p(a')$ ise $a' < a$ ve $a' = a$ olamaz. Dolayısıyla $p$ bir izomorfizmadır.
+$p$, bütün $p_k$'lerin birleşimi olsun. $p_k$'ler birbirini genişlettiği için $p$ bir dönüşümdür. Tanım kümesinin herhangi iki noktası bir $p_k$'nin tanım kümesinde bulunduğu için $p$ sıralamayı korur. Her ileri adım listedeki ilk eksik elemanı aldığı için $a_0, \dots, a_n$, $2n + 1$. adıma kadar tanım kümesine girer. Böylece tanım kümesi $A$'dır ve geri adımlar sayesinde görüntü kümesi $B$'dir. Yani $p$, $A$'dan $B$'ye sıralamayı koruyan bir birebir örten dönüşümdür. Tersi de sıralamayı korur: $p(a) < p(a')$ ise $a' < a$ ve $a' = a$ olamaz. Dolayısıyla $p$ bir izomorfizmadır.
 :::
 
 ::: lean thm:dfn-cantor
@@ -60,7 +60,7 @@ $p$, bütün $p_k$'lerin birleşimi olsun. $p_k$'ler birbirini genişlettiği i�
 ## Kategorik teoriler
 
 ::: definition def:dfn-categorical (Kategorik teori)
-$K$ sonsuz bir küme olsun. Bir $T$ teorisinin, evreni $K$ ile bire bir eşlenebilen bir modeli varsa ve bu türden herhangi iki model izomorfsa, $T$ teorisine $K$'nin büyüklüğünde **kategorik teori** (categorical theory) denir. Bu durum $K = \mathbb{N}$ için geçerliyse teoriye *sayılabilir kategorik* denir.
+$K$ sonsuz bir küme olsun. Bir $T$ teorisinin, evreni $K$ ile birebir eşlenebilen bir modeli varsa ve bu türden herhangi iki model izomorfsa, $T$ teorisine $K$'nin büyüklüğünde **kategorik teori** (categorical theory) denir. Bu durum $K = \mathbb{N}$ için geçerliyse teoriye *sayılabilir kategorik* denir.
 :::
 
 ::: lean def:dfn-categorical
@@ -73,7 +73,7 @@ $\mathcal{L}$ sayılabilir olsun. $T$, $\mathcal{L}$ dilinde bir modeli olan, so
 :::
 
 ::: proof
-$T$'nin tam olmadığını varsayalım. O zaman $T \not\models \sigma$ ve $T \not\models \neg \sigma$ olan bir $\sigma$ cümlesi vardır. Yani $T \cup \{\neg \sigma\}$ ve $T \cup \{\sigma\}$ teorilerinin ikisinin de modeli vardır ve $T$'nin sonlu modeli olmadığı için bu modeller sonsuzdur. @cor:lsk-no-fixed-size gereğince bu iki teorinin her birinin evreni $K$ ile bire bir eşlenebilen bir modeli vardır. İki model de $T$'nin modelidir, bu yüzden izomorftur. Ama biri $\sigma$'yı sağlar, diğeri sağlamaz. Bu da @thm:fol-isomorphism-invariance ile çelişir.
+$T$'nin tam olmadığını varsayalım. O zaman $T \not\models \sigma$ ve $T \not\models \neg \sigma$ olan bir $\sigma$ cümlesi vardır. Yani $T \cup \{\neg \sigma\}$ ve $T \cup \{\sigma\}$ teorilerinin ikisinin de modeli vardır ve $T$'nin sonlu modeli olmadığı için bu modeller sonsuzdur. @cor:lsk-no-fixed-size gereğince bu iki teorinin her birinin evreni $K$ ile birebir eşlenebilen bir modeli vardır. İki model de $T$'nin modelidir, bu yüzden izomorftur. Ama biri $\sigma$'yı sağlar, diğeri sağlamaz. Bu da @thm:fol-isomorphism-invariance ile çelişir.
 :::
 
 ::: lean thm:dfn-vaught
@@ -97,7 +97,7 @@ Yani $(\mathbb{Q}, <)$'da doğru olan $\{<\}$ cümleleri, tam da altı aksiyomda
 Aynı test cisimler için de geçerlidir. Cebirsel kısmı ispatsız veririz. Bu kısım, cisim teorisindeki aşkın tabanlara ihtiyaç duyar ve bunları cebir ciltleri işler.
 
 ::: proposition prop:dfn-acf-complete (ACF tamdır)
-$p$, $0$ ya da bir asal sayı olsun. Karakteristiği $p$ olan ve evreni sayılamaz bir kümeyle bire bir eşlenebilen cebirsel olarak kapalı herhangi iki cisim izomorftur. Dolayısıyla $\mathrm{ACF}_p$ her sayılamaz büyüklükte kategoriktir ve $\mathrm{ACF}_p$ tamdır.
+$p$, $0$ ya da bir asal sayı olsun. Karakteristiği $p$ olan ve evreni sayılamaz bir kümeyle birebir eşlenebilen cebirsel olarak kapalı herhangi iki cisim izomorftur. Dolayısıyla $\mathrm{ACF}_p$ her sayılamaz büyüklükte kategoriktir ve $\mathrm{ACF}_p$ tamdır.
 :::
 
 ::: proof

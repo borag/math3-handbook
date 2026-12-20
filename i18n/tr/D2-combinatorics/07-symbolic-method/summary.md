@@ -23,4 +23,4 @@ reviewed_by: ""
 | $\operatorname{SEQ}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu dizilerin SEQ(B) sınıfı | @sec:smb-sequence |
 | $\operatorname{MSET}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu çoklu kümelerin MSET(B) sınıfı | @sec:smb-multiset |
 | $\operatorname{PSET}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu kümelerin PSET(B) sınıfı | @sec:smb-multiset |
-| $\operatorname{CYC}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan dönmeye göre belirlenen boş olmayan dizilerin CYC(B) sınıfı | @sec:smb-multiset |
+| $\operatorname{CYC}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan dönme farkıyla belirlenen boş olmayan dizilerin CYC(B) sınıfı | @sec:smb-multiset |

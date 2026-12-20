@@ -71,7 +71,7 @@ Uzunluğu 1 olan bir merdiven, üst ucu $y$ ekseninde ve alt ucu $x$ ekseninde k
 :::
 
 ::: exercise exr:pmc-tangent-top {level=3}
-Sikloid üzerindeki bir noktanın hız vektörünün, yuvarlanan tekerleğin en üst noktasına doğru olduğunu ispatlayın: $P(t)$ noktasından hız vektörü doğrultusunda geçen doğru $(rt, 2r)$ noktasından geçer.
+Sikloit üzerindeki bir noktanın hız vektörünün, yuvarlanan tekerleğin en üst noktasına doğru olduğunu ispatlayın: $P(t)$ noktasından hız vektörü doğrultusunda geçen doğru $(rt, 2r)$ noktasından geçer.
 :::
 
 ::: exercise exr:pmc-cardioid {level=4}

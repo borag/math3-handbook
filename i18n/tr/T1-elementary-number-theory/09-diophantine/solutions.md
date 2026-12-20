@@ -111,7 +111,7 @@ $(x, y, z)$, $(0, 0, 0)$'dan farklı bir çözüm olsun. O zaman $z \neq 0$'dır
 :::
 
 ::: solution exr:dio-cube-plus-one
-Denklemi $x^3 = y^2 + 1$ diye yazın. $y$ tekse $x$ çifttir ve $8 \mid x^3$, ama $y^2 + 1 \equiv 2 \pmod 4$. Demek ki $y$ çifttir. $\mathbb{Z}[i]$ içinde $(y + i)(y - i) = x^3$. Bir ortak bölen $2i = -i(1 + i)^2$'yi böler. $1 + i$, $y + i$'yi bölseydi 2, tek olan $y^2 + 1$ normunu bölerdi. Bu yüzden çarpanlar aralarında asaldır ve $y + i$ bir birimle bir küpün çarpımıdır. $\pm 1$, $\pm i$ tersinir elemanları küptür, yani $y + i = (a + bi)^3$. $i$'nin katsayısı $b(3a^2 - b^2) = 1$ verir. $b = 1$ ise $3a^2 = 2$ olur, imkânsız. $b = -1$ ise $a = 0$ olur, yani $y = a^3 - 3ab^2 = 0$ ve $x = 1$.
+Denklemi $x^3 = y^2 + 1$ diye yazın. $y$ tekse $x$ çifttir ve $8 \mid x^3$, ama $y^2 + 1 \equiv 2 \pmod 4$. Demek ki $y$ çifttir. $\mathbb{Z}[i]$ içinde $(y + i)(y - i) = x^3$. Bir ortak bölen $2i = -i(1 + i)^2$'yi böler. $1 + i$, $y + i$'yi bölseydi 2, tek olan $y^2 + 1$ normunu bölerdi. Bu yüzden çarpanlar aralarında asaldır ve $y + i$ tersinir bir elemanla bir küpün çarpımıdır. $\pm 1$, $\pm i$ tersinir elemanları küptür, yani $y + i = (a + bi)^3$. $i$'nin katsayısı $b(3a^2 - b^2) = 1$ verir. $b = 1$ ise $3a^2 = 2$ olur, imkânsız. $b = -1$ ise $a = 0$ olur, yani $y = a^3 - 3ab^2 = 0$ ve $x = 1$.
 :::
 
 ::: solution exr:dio-berggren
@@ -122,7 +122,7 @@ Denklemi $x^3 = y^2 + 1$ diye yazın. $y$ tekse $x$ çifttir ve $8 \mid x^3$, am
 :::
 
 ::: solution exr:dio-sqrt-minus-two
-Bölme @sec:dio-cubic kısmında yapıldı: $N(\rho) \leq \frac34 N(\beta) < N(\beta)$. Böylece Öklid algoritması sona erer ve sıfırdan farklı son kalan $\delta$, $\delta = \mu\alpha + \nu\beta$ olan bir en büyük ortak bölendir. Bir $\pi$ asalı $\alpha\beta$'yı bölüp $\alpha$'yı bölmüyorsa, bir birim farkıyla $1 = \mu\alpha + \nu\pi$ olur ve $\pi$, $\beta = \mu\alpha\beta + \nu\pi\beta$'yı böler. Tek türlü çarpanlara ayırma, $\mathbb{Z}$'de olduğu gibi norm üzerinden tümevarımla çıkar. Son olarak $\alpha\beta = \gamma^3$ ve $\alpha$, $\beta$ aralarında asal ise, $\gamma$'nın her asalı $\alpha$ ve $\beta$'dan yalnızca birini böler, bu yüzden $\alpha$ içindeki her asalın üssü 3'ün katıdır. Dolayısıyla bir $\kappa$ için $\alpha = \pm \kappa^3$ ve $\pm 1 = (\pm 1)^3$.
+Bölme @sec:dio-cubic kısmında yapıldı: $N(\rho) \leq \frac34 N(\beta) < N(\beta)$. Böylece Öklid algoritması sona erer ve sıfırdan farklı son kalan $\delta$, $\delta = \mu\alpha + \nu\beta$ olan bir en büyük ortak bölendir. Bir $\pi$ asalı $\alpha\beta$'yı bölüp $\alpha$'yı bölmüyorsa, tersinir bir eleman farkıyla $1 = \mu\alpha + \nu\pi$ olur ve $\pi$, $\beta = \mu\alpha\beta + \nu\pi\beta$'yı böler. Tek türlü çarpanlara ayırma, $\mathbb{Z}$'de olduğu gibi norm üzerinden tümevarımla çıkar. Son olarak $\alpha\beta = \gamma^3$ ve $\alpha$, $\beta$ aralarında asal ise, $\gamma$'nın her asalı $\alpha$ ve $\beta$'dan yalnızca birini böler, bu yüzden $\alpha$ içindeki her asalın üssü 3'ün katıdır. Dolayısıyla bir $\kappa$ için $\alpha = \pm \kappa^3$ ve $\pm 1 = (\pm 1)^3$.
 :::
 
 ::: solution exr:dio-catalan

@@ -13,12 +13,12 @@ Yüzey üzerindeki bir eğri iki nedenle bükülür. Eğri, bir enlem çemberini
 Bu bölümde $\mathbf{N}$ yüzeyin normalidir. Bu yüzden bir eğrinin asal normaline $\mathbf{n}$ diyoruz, yani Bölüm 1'deki Frenet çatısında $\mathbf{N}$ denen vektöre. $\boldsymbol{\alpha}$, $S$ üzerinde yay uzunluğu ile parametrelenmiş bir eğri olsun. $\boldsymbol{\alpha}(0) = \mathbf{p}$ ve birim teğet $\mathbf{T} = \boldsymbol{\alpha}'(0)$ olsun. Eğrinin [[curvature|eğriliği]] olan $\kappa$ sıfırdan farklı olduğu yerde $\boldsymbol{\alpha}'' = \kappa\,\mathbf{n}$ olur.
 
 ::: definition def:gmap-normal-curvature (Normal eğrilik)
-İvmenin yüzeyin normali doğrultusundaki bileşenine, $\boldsymbol{\alpha}$ eğrisinin $\mathbf{p}$ noktasındaki **normal eğrilik** (normal curvature) denir:
+İvmenin yüzeyin normali yönündeki bileşenine, $\boldsymbol{\alpha}$ eğrisinin $\mathbf{p}$ noktasındaki **normal eğrilik** (normal curvature) denir:
 $$ k_n = \langle \boldsymbol{\alpha}''(0), \mathbf{N}(\mathbf{p}) \rangle = \kappa \cos\theta , $$ {#eq:gmap-kn}
 Burada $\theta$, $\mathbf{n}$ ile $\mathbf{N}(\mathbf{p})$ arasındaki açıdır. $\kappa = 0$ olduğunda $k_n = 0$ olur.
 :::
 
-Normal eğrilik, eğrinin $\mathbf{T}$ doğrultusunda yandan görülen eğriliğidir: ivmesi $\mathbf{N}$ doğrusu üzerine izdüşürülür. $\boldsymbol{\alpha}''$ vektörünün kalan kısmı teğet düzlemde yer alır ve Bölüm 8 onu geodezik eğrilik olarak inceler. $\mathbf{N}$ gibi $k_n$ sayısı da yönlendirmeyle birlikte işaret değiştirir.
+Normal eğrilik, eğrinin $\mathbf{T}$ doğrultusunda yandan görülen eğriliğidir: ivmesi $\mathbf{N}$ doğrusu üzerine izdüşürülür. $\boldsymbol{\alpha}''$ vektörünün kalan kısmı teğet düzlemde yer alır ve Bölüm 8 onu jeodezik eğrilik olarak inceler. $\mathbf{N}$ gibi $k_n$ sayısı da yönlendirmeyle birlikte işaret değiştirir.
 
 ## Meusnier teoremi
 
@@ -55,7 +55,7 @@ $\mathbf{p}$ yakınında, $\mathbf{T}$ doğrultusundaki normal düzlem $S$ yüze
 ::: proof
 @prop:gmap-height içindeki koordinatları kullanın: $S$, $\mathbf{p} = \mathbf{0}$ yakınında $h$ fonksiyonunun grafiğidir ve $\mathbf{T} = (\cos\phi, \sin\phi, 0)$ yazılır. Normal düzlem, $(t\cos\phi, t\sin\phi, z)$ noktalarının kümesidir. Grafiğin bir noktası ancak ve ancak $0$ yakınındaki bir $t$ için şu biçimdeyse bu düzlemdedir:
 $$ \boldsymbol{\beta}(t) = \big( t\cos\phi, \ t\sin\phi, \ h(t\cos\phi, t\sin\phi) \big) , $$
-Ayrıca $\boldsymbol{\beta}$ regüler bir eğridir. $t = 0$ noktasında $\boldsymbol{\beta}'(0) = \mathbf{T}$ birim vektördür ve @eq:gmap-height gereğince $\boldsymbol{\beta}''(0) = (0, 0, II_{\mathbf{p}}(\mathbf{T}))$ olur. Dolayısıyla $\boldsymbol{\beta}''(0) \times \boldsymbol{\beta}'(0)$ vektörünün uzunluğu $\lvert II_{\mathbf{p}}(\mathbf{T}) \rvert$'dir ve bu, $t = 0$ noktasındaki eğriliktir (@thm:scv-any-parameter). İvme, $II_{\mathbf{p}}(\mathbf{T})$'nin işaretine göre $+\mathbf{N}$ ya da $-\mathbf{N}$ doğrultusunu gösterir.
+Ayrıca $\boldsymbol{\beta}$ regüler bir eğridir. $t = 0$ noktasında $\boldsymbol{\beta}'(0) = \mathbf{T}$ birim vektördür ve @eq:gmap-height gereğince $\boldsymbol{\beta}''(0) = (0, 0, II_{\mathbf{p}}(\mathbf{T}))$ olur. Dolayısıyla $\boldsymbol{\beta}''(0) \times \boldsymbol{\beta}'(0)$ vektörünün uzunluğu $\lvert II_{\mathbf{p}}(\mathbf{T}) \rvert$'dir ve bu, $t = 0$ noktasındaki eğriliktir (@thm:scv-any-parameter). İvme, $II_{\mathbf{p}}(\mathbf{T})$'nin işaretine göre $+\mathbf{N}$ ya da $-\mathbf{N}$ yönünü gösterir.
 :::
 
 @fig:gmap-normal-sections içindeki resim, $z = (x^2 - y^2)/2$ eyerinin orijindeki normal kesitlerini gösterir. Orada $II(\cos\phi, \sin\phi, 0) = \cos^2\phi - \sin^2\phi = \cos 2\phi$ olur. Bu yüzden kesitler $\lvert\phi\rvert < 45^\circ$ için yukarı doğru bükülür, $45^\circ$'de ikinci mertebeye kadar düzdür ve bunun ötesinde aşağı doğru bükülür.

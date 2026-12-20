@@ -18,7 +18,7 @@ P. Hein, Hex oyununu 1942'de icat etti ve Aralık 1942'den başlayarak Danimarka
 
 Bu bölümdeki bütün oyunlar tarafsızdır: iki oyuncunun da hamleleri aynıdır. Satranç ya da Go gibi taraflı bir oyunda oyuncuların hamleleri farklıdır. J. H. Conway 1970'lerde taraflı oyunlar için bir teori kurdu. Bu teoride her oyunun bir değeri vardır. Bu değer bir sayı olabilir, bu bölümdeki değerler gibi bir nimber olabilir ya da bunların hiçbiri olmayabilir. Bu teori [@berlekamp2001] kaynağının konusudur.
 
-C21, Oyun Kuramı, başka türden oyunları inceler: oyuncuların aynı anda ve gizli bilgiyle seçim yaptığı oyunlar. Onun varlık teoremleri Brouwer'in sabit nokta teoremini kullanır. Bu, Gale'in Hex ile ilişkilendirdiği teoremdir.
+C21, Oyun Teorisi, başka türden oyunları inceler: oyuncuların aynı anda ve gizli bilgiyle seçim yaptığı oyunlar. Onun varlık teoremleri Brouwer'in sabit nokta teoremini kullanır. Bu, Gale'in Hex ile ilişkilendirdiği teoremdir.
 
 Bu, D11'in son bölümüdür. Önceki bölümlerin yöntemleri burada geri döner. P-konumları, Bölüm 2'deki gibi bir değişmez küme oluşturur. Oyunların bittiğini gösteren ispatlar, Bölüm 3'teki gibi monovaryantlardır. Kazanma stratejisi ise Bölüm 11'deki gibi bir yapıdır.
 

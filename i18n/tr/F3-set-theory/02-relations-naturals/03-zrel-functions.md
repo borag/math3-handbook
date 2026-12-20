@@ -23,7 +23,7 @@ Sıralı ikililer kümesi olarak bir fonksiyon. Solda: $f(1) = x$, $f(2) = y$ ve
 
 $f$ kümesi $A$ tanım kümesini belirler ama $B$ değer kümesini belirlemez: yukarıdaki fonksiyon aynı zamanda $\{1, 2, 3\}$'ten $\{x, y, z\}$'ye bir fonksiyondur. Değer kümesi önem taşıdığında, örneğin $f$'nin örten olduğunu söylerken, onu fonksiyonla birlikte adlandırırız: “$f \colon A \to B$ örtendir” gibi.
 
-$f$ ve $g$ fonksiyonları, küme olarak eşitse eşittir. Genişleme aksiyomu gereğince bu, tanım kümeleri aynı olduğunda ve bu kümedeki her $x$ için $f(x) = g(x)$ olduğunda gerçekleşir. Kısım 2.2'deki $g \circ f$ bileşkesi, bir bire bir örten fonksiyonun tersi ve $f \restriction C$ kısıtlaması, $f$ ve $g$ fonksiyon olduğunda F1'deki değerlerle birlikte fonksiyondur.
+$f$ ve $g$ fonksiyonları, küme olarak eşitse eşittir. Genişleme aksiyomu gereğince bu, tanım kümeleri aynı olduğunda ve bu kümedeki her $x$ için $f(x) = g(x)$ olduğunda gerçekleşir. Kısım 2.2'deki $g \circ f$ bileşkesi, bir birebir örten fonksiyonun tersi ve $f \restriction C$ kısıtlaması, $f$ ve $g$ fonksiyon olduğunda F1'deki değerlerle birlikte fonksiyondur.
 
 ## Bütün fonksiyonların kümesi
 
@@ -46,7 +46,7 @@ Tekliği genişleme aksiyomu verir.
 3. $A \ne \emptyset$ için $A$'dan $\emptyset$'ye fonksiyon yoktur, çünkü $A$'nın bir elemanının değeri yoktur. Yani $\emptyset^A = \emptyset$.
 :::
 
-$B^A$ gösterimi F1'deki sayımla uyuşur: $A$'nın $m$, $B$'nin $n$ elemanı varsa $B^A$'nın $n^m$ elemanı vardır. Kısım 2.4'teki doğal sayılarla $2 = \{0, 1\}$ olduğundan, $2^A$ kümesi $A$'dan $\{0, 1\}$'e fonksiyonların kümesidir. Böyle bir fonksiyon, $\{x \in A : f(x) = 1\}$ alt kümesinin gösterge fonksiyonudur. Bu da F1'in alt kümeleri saymak için kullandığı, $2^A$ ile $\mathcal{P}(A)$ arasındaki bire bir örten fonksiyonu verir.
+$B^A$ gösterimi F1'deki sayımla uyuşur: $A$'nın $m$, $B$'nin $n$ elemanı varsa $B^A$'nın $n^m$ elemanı vardır. Kısım 2.4'teki doğal sayılarla $2 = \{0, 1\}$ olduğundan, $2^A$ kümesi $A$'dan $\{0, 1\}$'e fonksiyonların kümesidir. Böyle bir fonksiyon, $\{x \in A : f(x) = 1\}$ alt kümesinin gösterge fonksiyonudur. Bu da F1'in alt kümeleri saymak için kullandığı, $2^A$ ile $\mathcal{P}(A)$ arasındaki birebir örten fonksiyonu verir.
 
 ## Aileler, birleşimler ve çarpımlar
 
@@ -54,7 +54,7 @@ F1'deki bir $(A_i)_{i \in I}$ indisli ailesi artık tanım kümesi $I$ olan bir 
 $$ \bigcup_{i \in I} A_i = \textstyle\bigcup \{A_i : i \in I\} , $$
 ve bu, birleşim aksiyomu gereğince bir kümedir. Çarpımı, her $A_i$'den bir eleman seçen fonksiyonların kümesidir:
 $$ \prod_{i \in I} A_i = \{f \in (\textstyle\bigcup_{i \in I} A_i)^I : f(i) \in A_i \text{ şu değerlerin her biri için: } i \in I\} . $$
-Bu, @prop:zrel-functions-set ve ayırma aksiyomu gereğince bir kümedir. $I = \{0, 1\}$ için çarpım, $f(0) \in A_0$ ve $f(1) \in A_1$ olan $f$ fonksiyonlarının kümesidir ve $f \mapsto (f(0), f(1))$ dönüşümü $A_0 \times A_1$ üzerine bire bir örten bir fonksiyondur. Yani iki çarpım bu bire bir örten fonksiyon aracılığıyla örtüşür. Bir $(a_0, a_1, \dots)$ dizisi, tanım kümesi $\omega$ olan bir fonksiyondur. Uzunluğu $n$ olan bir liste ise tanım kümesi $n = \{0, \dots, n - 1\}$ olan bir fonksiyondur.
+Bu, @prop:zrel-functions-set ve ayırma aksiyomu gereğince bir kümedir. $I = \{0, 1\}$ için çarpım, $f(0) \in A_0$ ve $f(1) \in A_1$ olan $f$ fonksiyonlarının kümesidir ve $f \mapsto (f(0), f(1))$ dönüşümü $A_0 \times A_1$ üzerine birebir örten bir fonksiyondur. Yani iki çarpım bu birebir örten fonksiyon aracılığıyla örtüşür. Bir $(a_0, a_1, \dots)$ dizisi, tanım kümesi $\omega$ olan bir fonksiyondur. Uzunluğu $n$ olan bir liste ise tanım kümesi $n = \{0, \dots, n - 1\}$ olan bir fonksiyondur.
 
 Boş olmayan kümelerin çarpımı boş değil midir? Sonlu sayıda küme için evet: her kümeden birer birer bir eleman seçin, aksiyomlar fonksiyonu verir. Sonsuz bir aile için çarpımın bir elemanı, her $A_i$'den hiçbir kural olmadan bir eleman seçen bir fonksiyondur ve ZF böyle bir fonksiyonun var olduğunu her zaman ispatlayamaz. Seçim aksiyomu (@def:zfc-choice) var olduğunu söyler.
 

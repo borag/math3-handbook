@@ -10,7 +10,7 @@ Uzayda, simetri ekseni olan cisimler silindirik koordinatlarda basittir. Yuvarla
 
 ## Silindirik koordinatlar
 
-$\mathbf{C}(r, \theta, z) = (r\cos\theta, \, r\sin\theta, \, z)$ silindirik dönüşümünün Jacobi determinantı $r$'dir (@eq:chain-cylindrical). @thm:polar-integral ispatı, fazladan bir $z$ değişkeniyle değişmeden işler. $E$, $r \ge 0$ olan $(r, \theta, z)$ noktalarından oluşan kompakt ve Jordan ölçülebilir bir $D$ kümesinin $\mathbf{C}$ altındaki görüntüsü ise ve $\mathbf{C}$, $D$'nin içi üzerinde bire bir ise şu eşitlik geçerlidir:
+$\mathbf{C}(r, \theta, z) = (r\cos\theta, \, r\sin\theta, \, z)$ silindirik dönüşümünün Jacobi determinantı $r$'dir (@eq:chain-cylindrical). @thm:polar-integral ispatı, fazladan bir $z$ değişkeniyle değişmeden işler. $E$, $r \ge 0$ olan $(r, \theta, z)$ noktalarından oluşan kompakt ve Jordan ölçülebilir bir $D$ kümesinin $\mathbf{C}$ altındaki görüntüsü ise ve $\mathbf{C}$, $D$'nin içi üzerinde birebir ise şu eşitlik geçerlidir:
 $$ \iiint_E f \, dV = \iiint_D f(r\cos\theta, \, r\sin\theta, \, z) \, r \, dr \, d\theta \, dz . $$ {#eq:cov-cylindrical}
 @fig:cov-cylindrical-element, kenarları $\Delta r$, $r \, \Delta\theta$ ve $\Delta z$ olan küçük silindirik kutuyu gösteriyor.
 
@@ -32,7 +32,7 @@ $$ \iiint_E f \, dV = \int_{\theta_1}^{\theta_2} \int_{\varphi_1}^{\varphi_2} \i
 :::
 
 ::: proof
-$\mathbf{S}$ dönüşümü $\mathbb{R}^3$ üzerinde $C^1$ sınıfındandır ve Jacobi determinantı $\rho^2 \sin\varphi$'dir (@prop:chain-spherical-determinant). $D$'nin bir iç noktasında $\rho > 0$ ve $0 < \varphi < \pi$ olduğundan determinant pozitiftir. Dönüşüm orada bire birdir: $\rho$ orijine uzaklıktır, $\varphi$ pozitif $z$ ekseninden ölçülen açıdır ve $(0, \pi)$ içindedir. $\theta$ açısı, noktanın $(x, y)$ düzlemindeki gölgesiyle, $2\pi$'nin bir katı farkıyla belirlenir; bu gölge orijin değildir. Böylece @cor:cov-boundary uygulanır ve $D$ kutusu üzerinde Fubini teoremi (@cor:mult-iterated) ardışık integrali verir.
+$\mathbf{S}$ dönüşümü $\mathbb{R}^3$ üzerinde $C^1$ sınıfındandır ve Jacobi determinantı $\rho^2 \sin\varphi$'dir (@prop:chain-spherical-determinant). $D$'nin bir iç noktasında $\rho > 0$ ve $0 < \varphi < \pi$ olduğundan determinant pozitiftir. Dönüşüm orada birebirdir: $\rho$ orijine uzaklıktır, $\varphi$ pozitif $z$ ekseninden ölçülen açıdır ve $(0, \pi)$ içindedir. $\theta$ açısı, noktanın $(x, y)$ düzlemindeki gölgesiyle, $2\pi$'nin bir katı farkıyla belirlenir; bu gölge orijin değildir. Böylece @cor:cov-boundary uygulanır ve $D$ kutusu üzerinde Fubini teoremi (@cor:mult-iterated) ardışık integrali verir.
 :::
 
 Aynı ispat, $\rho$, $(\varphi, \theta)$'nın iki sürekli fonksiyonu arasında değiştiğinde de işler. @fig:cov-spherical-element çarpanı gösteriyor: Bölüm 5'te açıklandığı gibi, küçük bir küresel kutunun kenarları $\Delta\rho$, bir meridyen boyunca $\rho \, \Delta\varphi$ ve bir enlem çemberi boyunca $\rho\sin\varphi \, \Delta\theta$'dir.

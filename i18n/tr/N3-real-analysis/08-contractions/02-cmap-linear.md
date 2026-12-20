@@ -15,7 +15,7 @@ $$ x_n = y + Ty + T^2 y + \cdots + T^{n-1} y . $$
 Yani çözüm, $\sum_k T^k y$ serisinin toplamıdır. Sıradaki önerme, operatörlerin serisini Banach uzayı $L(V)$ içinde toplar ve $I - T$'nin tersini bulur. Burada $I$, $V$'nin özdeşlik dönüşümüdür.
 
 ::: proposition prop:cmap-neumann (Neumann serisi)
-$V$ bir Banach uzayı olsun ve $T \in L(V)$ için $\sum_{k \ge 0} \lVert T^k \rVert < \infty$ olsun. Bu koşul $\lVert T \rVert < 1$ iken sağlanır. O zaman $I - T$, $V$'nin bire bir örten bir dönüşümüdür, tersi sınırlıdır ve şu eşitlik geçerlidir:
+$V$ bir Banach uzayı olsun ve $T \in L(V)$ için $\sum_{k \ge 0} \lVert T^k \rVert < \infty$ olsun. Bu koşul $\lVert T \rVert < 1$ iken sağlanır. O zaman $I - T$, $V$'nin birebir örten bir dönüşümüdür, tersi sınırlıdır ve şu eşitlik geçerlidir:
 $$ (I - T)^{-1} = \sum_{k = 0}^\infty T^k \quad \text{şu uzayda: } L(V) . $$
 $\lVert T \rVert < 1$ ise $\lVert (I - T)^{-1} \rVert \le 1/(1 - \lVert T \rVert)$ olur.
 :::
@@ -25,7 +25,7 @@ $\lVert T \rVert < 1$ ise @thm:nsp-bounded-continuous gereğince $\lVert T^k \rV
 
 $S_n = \sum_{k=0}^{n} T^k$ olsun. Toplam teleskopiktir:
 $$ (I - T) S_n = S_n (I - T) = I - T^{n+1} . $$
-Yakınsak bir serinin terimleri $0$'a yakınsar, bu yüzden $\lVert T^{n+1} \rVert \to 0$ olur. Sabit $I - T$ operatörüyle çarpma, $L(V)$'nin sınırlı bir doğrusal dönüşümüdür. Dolayısıyla sürekli olur ve $(I - T) S_n \to (I - T) S$ elde edilir. Limitte $(I - T) S = S (I - T) = I$ olur. Yani $I - T$ bire bir örtendir ve tersi $S$'dir.
+Yakınsak bir serinin terimleri $0$'a yakınsar, bu yüzden $\lVert T^{n+1} \rVert \to 0$ olur. Sabit $I - T$ operatörüyle çarpma, $L(V)$'nin sınırlı bir doğrusal dönüşümüdür. Dolayısıyla sürekli olur ve $(I - T) S_n \to (I - T) S$ elde edilir. Limitte $(I - T) S = S (I - T) = I$ olur. Yani $I - T$ birebir örtendir ve tersi $S$'dir.
 :::
 
 $\sum_k T^k$ serisine $T$'nin **Neumann serisi** (Neumann series) denir. Bu seri, $t$ sayısının yerine bir operatör konmuş $1/(1 - t) = \sum t^k$ geometrik serisidir. Kısmi toplamları yukarıdaki yinelemelerdir, bu yüzden @prop:cmap-a-posteriori onlar için bir hata sınırı verir. $\sum \lVert T^k \rVert < \infty$ koşulu $\lVert T \rVert < 1$ koşulundan daha zayıftır. @sec:cmap-integral-equations bu koşulu, kuvvetleri hızla küçülen ama kendisi küçük olmayan operatörler için kullanır.

@@ -55,7 +55,7 @@ $0 \mapsto i \mapsto -1 + i \mapsto -i \mapsto -1 + i$, çünkü $(-1 + i)^2 = -
 :::
 
 ::: solution exr:jul-fixed-chebyshev
-$z^2 - z - 2 = (z - 2)(z + 1)$. Çarpanlar $f'(2) = 4$ ve $f'(-1) = -2$'dir. İkisinin modülü de $1$'den büyüktür, dolayısıyla iki nokta da iter ve @prop:jul-repelling gereğince $J_{-2}$ içindedir. $2 = 2\cos 0$ ve $-1 = 2\cos(2\pi/3)$. Açı olarak $t = 0$ ve $t = 2\pi/3$, işaret farkı dışında $t \mapsto 2t$ ile sabit kalır.
+$z^2 - z - 2 = (z - 2)(z + 1)$. Çarpanlar $f'(2) = 4$ ve $f'(-1) = -2$'dir. İkisinin modülü de $1$'den büyüktür, dolayısıyla iki nokta da iter ve @prop:jul-repelling gereğince $J_{-2}$ içindedir. $2 = 2\cos 0$ ve $-1 = 2\cos(2\pi/3)$. Açı olarak $t = 0$ ve $t = 2\pi/3$, işaret farkıyla $t \mapsto 2t$ ile sabit kalır.
 :::
 
 ::: solution exr:jul-conjugacy
@@ -69,7 +69,7 @@ $z^2 - z - 2 = (z - 2)(z + 1)$. Çarpanlar $f'(2) = 4$ ve $f'(-1) = -2$'dir. İk
 1. İki taraf da $z^4 + 2cz^2 - z + c^2 + c$'ye eşittir.
 2. $c = -1$: $z^2 + z = 0$, çevrim $0, -1$. $c = 0$: $z^2 + z + 1 = 0$, çevrim $e^{2\pi i/3}, e^{4\pi i/3}$.
 3. İki çarpanın ortak kökü, farkları olan $2z + 1$'in de köküdür. Dolayısıyla $z = -\frac12$ ve $c = z - z^2 = -3/4$. Orada ikinci çarpan $(z + \frac12)^2$'dir ve $-\frac12$ sabit noktasının çarpanı $2 \cdot (-\frac12) = -1$'dir.
-4. $c = -2$ için ikinci çarpan $z^2 + z - 1$'dir ve kökleri $(-1 \pm \sqrt5)/2$, yaklaşık $0.618$ ve $-1.618$'dir. İkisi de, @thm:jul-chebyshev teoreminin gerektirdiği gibi, $[-2, 2]$ içindedir. Açılarla ifade edilirse bunlar $2\cos(2\pi/5)$ ve $2\cos(4\pi/5)$'tir ve işaret farkı dışında $t \mapsto 2t$ ile yer değiştirir.
+4. $c = -2$ için ikinci çarpan $z^2 + z - 1$'dir ve kökleri $(-1 \pm \sqrt5)/2$, yaklaşık $0.618$ ve $-1.618$'dir. İkisi de, @thm:jul-chebyshev teoreminin gerektirdiği gibi, $[-2, 2]$ içindedir. Açılarla ifade edilirse bunlar $2\cos(2\pi/5)$ ve $2\cos(4\pi/5)$'tir ve işaret farkıyla $t \mapsto 2t$ ile yer değiştirir.
 :::
 
 ::: solution exr:jul-disc-boundary
@@ -81,7 +81,7 @@ $z^2 - z - 2 = (z - 2)(z + 1)$. Çarpanlar $f'(2) = 4$ ve $f'(-1) = -2$'dir. İk
 :::
 
 ::: solution exr:jul-cardioid-third
-$\lambda = e^{2\pi i/3}$ ile $c = \lambda/2 - \lambda^2/4 = -\frac18 + \frac{3\sqrt3}{8} i = -0.1250 + 0.6495 i$. Tavşan bu noktanın üstünde, oradaki kardiyoide bağlı $M$ parçasındadır (@fig:jul-mandelbrot). Sabit noktası $\alpha$ kararlılığını yitirmiştir ama çarpanı hâlâ bir turun $0.333176$ kadarı döner, bu da $\frac13$'e yakındır. Bu, $K_c$'nin $\alpha$'da buluşan ve $f$'nin yerlerini değiştirdiği üç parçasına uyar.
+$\lambda = e^{2\pi i/3}$ ile $c = \lambda/2 - \lambda^2/4 = -\frac18 + \frac{3\sqrt3}{8} i = -0.1250 + 0.6495 i$. Tavşan bu noktanın üstünde, oradaki kardioide bağlı $M$ parçasındadır (@fig:jul-mandelbrot). Sabit noktası $\alpha$ kararlılığını yitirmiştir ama çarpanı hâlâ bir turun $0.333176$ kadarı döner, bu da $\frac13$'e yakındır. Bu, $K_c$'nin $\alpha$'da buluşan ve $f$'nin yerlerini değiştirdiği üç parçasına uyar.
 :::
 
 ::: solution exr:jul-misiurewicz
@@ -120,7 +120,7 @@ $n_{\max}$ adımla testi geçen bir hücre, @pit:jul-slow içindeki gibi daha ç
 :::
 
 ::: solution exr:jul-two-methods-compute
-Kaçış zamanı, her hücreyi test ettiği için ızgaranın bütün sınır hücrelerine ulaşır ama $J_c$ yakınındaki bir hücreyi, onun bir noktasını taşıyan bir hücreden ayıramaz. Ters yineleme her noktayı yuvarlama hatasına kadar tam olarak $J_c$ üzerine koyar ama sınır hücrelerindeki payı nokta sayısıyla yavaş büyür, @fig:jul-inverse resmini çizen programın kontrol ettiği gibi. Hem $c = -1$ hem de tavşan için, $K_c$ parçalarının buluştuğu dar yerlere en son ulaşır: iki ya da üç parçanın değdiği $\alpha$ sabit noktası ve onun ters görüntüleri. $c = -1$ için bu $\alpha = (1 - \sqrt5)/2$'dir.
+Kaçış zamanı, her hücreyi test ettiği için ızgaranın bütün sınır hücrelerine ulaşır ama $J_c$ yakınındaki bir hücreyi, onun bir noktasını taşıyan bir hücreden ayıramaz. Ters yineleme her noktayı yuvarlama hatası farkıyla tam olarak $J_c$ üzerine koyar ama sınır hücrelerindeki payı nokta sayısıyla yavaş büyür, @fig:jul-inverse resmini çizen programın kontrol ettiği gibi. Hem $c = -1$ hem de tavşan için, $K_c$ parçalarının buluştuğu dar yerlere en son ulaşır: iki ya da üç parçanın değdiği $\alpha$ sabit noktası ve onun ters görüntüleri. $c = -1$ için bu $\alpha = (1 - \sqrt5)/2$'dir.
 :::
 
 ::: solution exr:jul-lean
@@ -157,7 +157,7 @@ Yörünge $0, -2, 2, 2, \ldots$'dir. İki adımdan sonra sabit noktada durur ve 
 ::: solution exr:jul-dense-cycles
 1. $h_n(z) = 0$ demek $f^n(z) = g_1(z)$ demektir, $h_n(z) = 1$ demek ise $f^n(z) = g_2(z)$ demektir.
 2. $h_n$ fonksiyonları $U$ üzerinde holomorftur ve $0$ ile $1$ değerlerini almaz, dolayısıyla normal bir aile oluşturur. $f^n = g_1 + (g_2 - g_1) h_n$ ve $g_2 - g_1$ hiç $0$ olmadığından, $f^n$ dizisinin bir alt dizisi bir fonksiyona ya da $\infty$'a yerel düzgün yakınsar. Dolayısıyla $U \subseteq F_c$ olur ve bu, $U \cap J_c \ne \emptyset$ ile ve @prop:jul-fatou ile çelişir.
-3. Demek ki bir $z \in U$ ve $n \ge 1$ için $f^n(z) = g_i(z)$ olur ve o zaman $f^{n+1}(z) = f(g_i(z)) = z$. $J_c$ ile kesişen her açık küme, $J_c$ ile kesişen ve $c$'yi içermeyen daha küçük bir daire içerir, çünkü $J_c$'nin izole noktası yoktur (olgu 1). Dolayısıyla periyodik noktalar $J_c$'nin her noktasına istenildiği kadar yaklaşır. Çeken çevrimler için @rem:jul-one-cycle gereğince, nötr çevrimler için de Fatou'nun ek bir argümanı gereğince [@milnor2006] yalnızca sonlu sayıda çevrim iten değildir. Dolayısıyla iten çevrimler de yoğundur.
+3. Demek ki bir $z \in U$ ve $n \ge 1$ için $f^n(z) = g_i(z)$ olur ve o zaman $f^{n+1}(z) = f(g_i(z)) = z$. $J_c$ ile kesişen her açık küme, $J_c$ ile kesişen ve $c$'yi içermeyen daha küçük bir daire içerir, çünkü $J_c$'nin yalıtılmış noktası yoktur (olgu 1). Dolayısıyla periyodik noktalar $J_c$'nin her noktasına istenildiği kadar yaklaşır. Çeken çevrimler için @rem:jul-one-cycle gereğince, nötr çevrimler için de Fatou'nun ek bir argümanı gereğince [@milnor2006] yalnızca sonlu sayıda çevrim iten değildir. Dolayısıyla iten çevrimler de yoğundur.
 :::
 
 ::: solution exr:jul-full

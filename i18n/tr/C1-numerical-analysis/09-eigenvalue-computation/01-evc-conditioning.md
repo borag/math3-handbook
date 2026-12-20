@@ -27,7 +27,7 @@ $$ \lambda'(0) = \frac{y^{*} E x}{y^{*} x} , \qquad \lvert \lambda(t) - \lambda 
 :::
 
 ::: proof
-$p(t, z) = \det(A + tE - zI)$ karakteristik polinomu $t$ ve $z$ değişkenlerinin bir polinomudur. $\lambda$ basit bir kök olduğundan $(0, \lambda)$ noktasında $\partial p / \partial z \ne 0$ olur. Kapalı fonksiyon teoremine göre $p(t, \lambda(t)) = 0$ ve $\lambda(0) = \lambda$ koşullarını sağlayan pürüzsüz bir $\lambda(t)$ vardır. $A + tE - \lambda(t) I$ matrisinin ranki $t = 0$ yakınında $n - 1$'dir. Bu yüzden ek matrisinin bir sütunu, ölçeklendirmeden sonra $x(0) = x$ olan pürüzsüz bir $x(t)$ özvektörüdür. $(A + tE) x(t) = \lambda(t) x(t)$ eşitliğinin $t = 0$ noktasında türevini alalım:
+$p(t, z) = \det(A + tE - zI)$ karakteristik polinomu $t$ ve $z$ değişkenlerinin bir polinomudur. $\lambda$ basit bir kök olduğundan $(0, \lambda)$ noktasında $\partial p / \partial z \ne 0$ olur. Kapalı fonksiyon teoremine göre $p(t, \lambda(t)) = 0$ ve $\lambda(0) = \lambda$ koşullarını sağlayan pürüzsüz bir $\lambda(t)$ vardır. $A + tE - \lambda(t) I$ matrisinin rankı $t = 0$ yakınında $n - 1$'dir. Bu yüzden ek matrisinin bir sütunu, ölçeklendirmeden sonra $x(0) = x$ olan pürüzsüz bir $x(t)$ özvektörüdür. $(A + tE) x(t) = \lambda(t) x(t)$ eşitliğinin $t = 0$ noktasında türevini alalım:
 $$ E x + A x'(0) = \lambda'(0) x + \lambda x'(0) . $$
 Soldan $y^{*}$ ile çarpalım. $y^{*} A x'(0)$ ve $\lambda y^{*} x'(0)$ terimleri eşittir, bu yüzden $y^{*} E x = \lambda'(0) \, y^{*} x$ olur. Son olarak $\lvert y^{*} E x \rvert \le \lVert y \rVert_2 \lVert E \rVert_2 \lVert x \rVert_2$ olur ve Taylor formülü sınırı verir.
 :::

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Çizge kuramı, Euler'in Königsberg köprüleri üzerine yazdığı makaleyle başlar. Euler bu makaleyi 1736'da sunmuş, makale 1741'de yayımlanmıştır [@euler1741]. Euler bir çizge çizmedi. Kara parçalarına harflerle ad verdi ve her yürüyüşü bir kelime olarak yazdı. [@biggs1986], makaleyi İngilizce olarak ve daha pek çok erken dönem metniyle birlikte yeniden basar. İlk iki yüz yılın tarihini okumak için en iyi yer burasıdır.
+Çizge teorisi, Euler'in Königsberg köprüleri üzerine yazdığı makaleyle başlar. Euler bu makaleyi 1736'da sunmuş, makale 1741'de yayımlanmıştır [@euler1741]. Euler bir çizge çizmedi. Kara parçalarına harflerle ad verdi ve her yürüyüşü bir kelime olarak yazdı. [@biggs1986], makaleyi İngilizce olarak ve daha pek çok erken dönem metniyle birlikte yeniden basar. İlk iki yüz yılın tarihini okumak için en iyi yer burasıdır.
 
 “Çizge” sözcüğü kimyadan gelir. Sylvester, 1878'de kimyacıların atomları harflerle, bağları çizgilerle gösteren formüllerini cebirin değişmezleriyle karşılaştırdı ve böyle bir çizime çizge dedi [@sylvester1878]. Petersen çizgesi, Kempe'nin 1886 tarihli bir makalesinde yer alır. Petersen onu 1898'de, ayrıtları üç mükemmel eşlemeye bölünemeyen bir kübik çizge örneği olarak kullandı. Bunu Bölüm 12 açıklar. Çizgeler üzerine yazılan ilk kitap, 1936'da Kőnig tarafından yazıldı.
 
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 ## Buradan nereye
 
-Bölüm 10 yürüyüşleri, yolları ve bağlantılı çizgeleri inceler ve köprüler için Euler teoremini ispatlar. Bölüm 11, en az ayrıtla bağlantılı olan çizgeler olan ağaçları inceler ve ucuz ağlar bulmak için @alg:graph-type içindeki çizge tipini kullanır. Bölüm 12, iki parçalı çizgelerdeki eşlemeleri, yani @sec:graphs-as-models içindeki iş problemini inceler. Bölüm 13, sınav problemindeki gibi bir çizgenin köşelerini boyar ve çizgeleri düzlemde çizer. Bölüm 14, 6 köşeli her çizgenin kendisinde ya da tümleyeninde bir üçgen bulunduğunu ve çok daha fazlasını ispatlar. A1, yürüyüşleri saymak için komşuluk matrisini kullanır ve P1, bir gezginin bir çizge üzerinde rastgele hareket etmesini sağlar. D3 Çizge Kuramı bütün bu konuları daha ileri götürür.
+Bölüm 10 yürüyüşleri, yolları ve bağlantılı çizgeleri inceler ve köprüler için Euler teoremini ispatlar. Bölüm 11, en az ayrıtla bağlantılı olan çizgeler olan ağaçları inceler ve ucuz ağlar bulmak için @alg:graph-type içindeki çizge tipini kullanır. Bölüm 12, iki parçalı çizgelerdeki eşlemeleri, yani @sec:graphs-as-models içindeki iş problemini inceler. Bölüm 13, sınav problemindeki gibi bir çizgenin köşelerini boyar ve çizgeleri düzlemde çizer. Bölüm 14, 6 köşeli her çizgenin kendisinde ya da tümleyeninde bir üçgen bulunduğunu ve çok daha fazlasını ispatlar. A1, yürüyüşleri saymak için komşuluk matrisini kullanır ve P1, bir gezginin bir çizge üzerinde rastgele hareket etmesini sağlar. D3 Çizge Teorisi bütün bu konuları daha ileri götürür.
 
 ## Başka kitaplar
 

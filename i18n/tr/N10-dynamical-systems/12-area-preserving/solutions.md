@@ -89,7 +89,7 @@ $\theta_0 = \pi + u$, $\theta_1 = \pi - u$ ve $\theta_{k+2} = \theta_k$ alın. @
 
 ::: solution exr:apm-ellipse-two
 1. $x$ noktasından çıkan periyodu $2$ olan bir kiriş $Ax$ normali boyunca $y = x + \tau Ax$ noktasına gider ve $y$'de de normal olmalıdır; yani $Ay = Ax + \tau A^2 x$, $Ax$'e paraleldir. Bu durumda $A^2 x = (x_1/a^4, x_2/b^4)$, $Ax = (x_1/a^2, x_2/b^2)$'ye paraleldir. Bu, $x_1 x_2 (a^{-2} b^{-4} - a^{-4} b^{-2}) = 0$ demektir; $a \ne b$ olduğundan $x_1 x_2 = 0$ olur ve $x$ bir eksen üzerindedir. İki eksen de uçlarında elipse diktir.
-2. Elips yarıçapı $a$ olan dairenin içindedir, bu yüzden uzunluğu $2a$ olan uzun eksen çaptır. $u$ doğrultusundaki genişlik $2\sqrt{a^2 u_1^2 + b^2 u_2^2} \ge 2b$ olduğundan kısa eksen en dar kiriştir. @fig:apm-billiard-phase içindeki resimde kısa eksen eliptik, uzun eksen hiperboliktir.
+2. Elips yarıçapı $a$ olan dairenin içindedir, bu yüzden uzunluğu $2a$ olan uzun eksen çaptır. $u$ yönündeki genişlik $2\sqrt{a^2 u_1^2 + b^2 u_2^2} \ge 2b$ olduğundan kısa eksen en dar kiriştir. @fig:apm-billiard-phase içindeki resimde kısa eksen eliptik, uzun eksen hiperboliktir.
 :::
 
 ::: solution exr:apm-ellipse-compute
@@ -120,7 +120,7 @@ theorem standard_jacobian_det (K θ : ℝ) :
 :::
 
 ::: solution exr:apm-recurrence-flow
-1. @thm:apm-recurrence teoreminin ispatı yalnızca $f$'nin bire bir olduğunu ve Jordan ölçülebilir kümelerin içeriğini koruduğunu kullanır; bu, $\mathbb{R}^n$ içinde @thm:change-of-variables gereğince doğrudur.
+1. @thm:apm-recurrence teoreminin ispatı yalnızca $f$'nin birebir olduğunu ve Jordan ölçülebilir kümelerin içeriğini koruduğunu kullanır; bu, $\mathbb{R}^n$ içinde @thm:change-of-variables gereğince doğrudur.
 2. @thm:dep-liouville gereğince birim zaman dönüşümü $\varphi_1$ hacmi korur. $E$, $D$ içinde yörüngeleri $\varphi_1$ altında $\varepsilon$ içinde hiç geri dönmeyen noktaların kümesi olsun. $E$'nin çapı $\varepsilon$'dan küçük her kompakt Jordan ölçülebilir $U$ alt kümesi için 1. madde gereğince $v(U) = 0$ olur. Dolayısıyla her $\varepsilon$ için $E$'nin iç içeriği $0$'dır.
 :::
 

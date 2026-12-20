@@ -36,7 +36,7 @@ $\mathbf{x}' = -\nabla V(\mathbf{x})$, $W$ üzerinde bir gradyan sistemi olsun.
 3. $\mathbf{x}(t)$, $K$ kompakt kümesinde kalsın. @thm:lyap-lasalle ispatındaki gibi, $V(\mathbf{x}(t))$ bir $L$ limitine azalır, $\omega(\boldsymbol{\xi})$ üzerinde $V = L$ olur ve $\omega(\boldsymbol{\xi})$ değişmez olduğundan (@lem:lyap-limit-set) $\omega(\boldsymbol{\xi})$'nin her noktasında $\dot V = 0$ olur. @eq:lyap-gradient-vdot gereğince orada $\nabla V = \mathbf{0}$ olur.
 :::
 
-Bir $\mathbf{p}$ denge noktasındaki doğrusallaştırma $A = -D^2 V(\mathbf{p})$'dir, yani $V$'nin [[hessian-matrix|Hesse matrisi]]nin eksilisidir. Bu matris simetriktir (@prop:hessian-symmetric), bu yüzden özdeğerleri gerçeldir. Dolayısıyla bir gradyan sisteminde, Hesse matrisinin tersinir olduğu bir denge noktasının yakınında spiral ve merkez bulunmaz. Hesse matrisi pozitif tanımlı olduğunda $\mathbf{p}$ kesin bir yerel minimumdur (@thm:second-derivative-test-rn) ve $A$'nın tüm özdeğerleri negatiftir.
+Bir $\mathbf{p}$ denge noktasındaki doğrusallaştırma $A = -D^2 V(\mathbf{p})$'dir, yani $V$'nin [[hessian-matrix|Hesse matrisi]]nin eksilisidir. Bu matris simetriktir (@prop:hessian-symmetric), bu yüzden özdeğerleri gerçektir. Dolayısıyla bir gradyan sisteminde, Hesse matrisinin tersinir olduğu bir denge noktasının yakınında spiral ve merkez bulunmaz. Hesse matrisi pozitif tanımlı olduğunda $\mathbf{p}$ kesin bir yerel minimumdur (@thm:second-derivative-test-rn) ve $A$'nın tüm özdeğerleri negatiftir.
 
 ::: example ex:lyap-gradient-two-wells (İki kuyu)
 $\mathbb{R}^2$ üzerinde $V = x_1^4 - 2 x_1^2 + x_2^2$ alın. Gradyan sistemi şudur:
@@ -79,7 +79,7 @@ $\mathbf{x}' = J \nabla H(\mathbf{x})$, $W$ üzerinde bir Hamilton sistemi olsun
 $\mathbf{p}$'nin asimptotik kararlı olduğunu, $B_\eta$ içinden başlayan her çözümün $\mathbf{p}$'ye yakınsadığını varsayalım. $\boldsymbol{\xi} \in B_\eta$ için $H(\boldsymbol{\xi}) = H(\varphi_t(\boldsymbol{\xi})) \to H(\mathbf{p})$ olur, yani $H(\boldsymbol{\xi}) = H(\mathbf{p})$ olur. $\mathbf{p}$'ye yakın $\boldsymbol{\xi} \ne \mathbf{p}$ için bu, kesin ekstremumla çelişir.
 :::
 
-Önerme, doğrusallaştırmadan daha fazlasını söyler. Bir denge noktasında doğrusallaştırma $A = J \, D^2 H(\mathbf{p})$'dir. $m = 1$ için izi $0$'dır, bu yüzden özdeğerleri $\pm \lambda$ biçimindedir ve $\lambda$ gerçel ya da saf sanaldır. Hesse matrisi tanımlı olduğunda özdeğerler saf sanaldır ve doğrusallaştırma karar vermez (Kısım 10.1). $J \nabla H$'nin diverjansı da $0$'dır, bu yüzden @thm:dep-liouville gereğince her zaman-$t$ dönüşümünün türevinin determinantı $1$'dir: akış alanı korur.
+Önerme, doğrusallaştırmadan daha fazlasını söyler. Bir denge noktasında doğrusallaştırma $A = J \, D^2 H(\mathbf{p})$'dir. $m = 1$ için izi $0$'dır, bu yüzden özdeğerleri $\pm \lambda$ biçimindedir ve $\lambda$ gerçek ya da saf sanaldır. Hesse matrisi tanımlı olduğunda özdeğerler saf sanaldır ve doğrusallaştırma karar vermez (Kısım 10.1). $J \nabla H$'nin diverjansı da $0$'dır, bu yüzden @thm:dep-liouville gereğince her zaman-$t$ dönüşümünün türevinin determinantı $1$'dir: akış alanı korur.
 
 ::: example ex:lyap-double-well (Çift kuyudaki parçacık)
 $H = \frac12 x_2^2 + \frac14 x_1^4 - \frac12 x_1^2$ alın. Hamilton sistemi şudur:

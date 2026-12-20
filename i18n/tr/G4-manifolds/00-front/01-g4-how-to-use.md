@@ -14,7 +14,7 @@ Bu kitabın on iki bölümü, kısa başlıklarla ve kesimlere göre renklendiri
 
 ## Neden okumalı
 
-Modern matematiğin ve fiziğin uzaylarının çoğu manifolddur. Bir katı cismin konumları $SO(3)$ grubunu, bir çift sarkacın konumları da bir simidi oluşturur. Mekanik bir sistemin durumları, konum uzayının kotanjant demetini oluşturur. Genel görelilikte uzay ve zaman 4 boyutlu bir manifold oluşturur ve parçacık fiziğinin ayar kuramları Lie gruplarının ve demetlerin üzerine kurulur. Robotikte bir kolun duruşları bir manifold oluşturur ve bir yol planlayıcı onun haritalarında çalışır. İstatistikte ve makine öğrenmesinde veri çoğu zaman büyük boyutlu bir uzayda, küçük boyutlu bir manifoldun yakınında yer alır. Matematikte bu kitap, G8 Riemann Geometrisi, G9 Diferansiyel Topoloji, G12 Lie Grupları ve mekanik ile fizik ciltlerinin temelidir.
+Modern matematiğin ve fiziğin uzaylarının çoğu manifolddur. Bir katı cismin konumları $SO(3)$ grubunu, bir çift sarkacın konumları da bir simidi oluşturur. Mekanik bir sistemin durumları, konum uzayının kotanjant demetini oluşturur. Genel görelilikte uzay ve zaman 4 boyutlu bir manifold oluşturur ve parçacık fiziğinin ayar teorileri Lie gruplarının ve demetlerin üzerine kurulur. Robotikte bir kolun duruşları bir manifold oluşturur ve bir yol planlayıcı onun haritalarında çalışır. İstatistikte ve makine öğrenmesinde veri çoğu zaman büyük boyutlu bir uzayda, küçük boyutlu bir manifoldun yakınında yer alır. Matematikte bu kitap, G8 Riemann Geometrisi, G9 Diferansiyel Topoloji, G12 Lie Grupları ve mekanik ile fizik ciltlerinin temelidir.
 
 N2, küp zincirleri ve uzaydaki yüzeyler için Stokes teoremini ispatladı ve Poincaré lemmasını ifade etti. G1, topolojik manifoldları ve birimin ayrışımlarını tanımladı. Bu kitap, sınırı olan her kompakt yönlendirilmiş manifold için Stokes teoremini ispatlar (Bölüm 9) ve Poincaré lemmasını bir homotopi operatörüyle ispatlar (Bölüm 10). Ayrıca Sard ve Whitney teoremlerini (Bölüm 4) ve Frobenius teoremini (Bölüm 11) ispatlar. Kürelerin ve simitlerin de Rham kohomolojisini hesaplar ve bunun bir difeomorfizma altında değişmediğini gösterir (Bölüm 10).
 
@@ -22,7 +22,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 - bir atlastan pürüzsüz bir manifold kurmak ve $S^n$, $T^n$, $\mathbb{R}P^n$, Grassmann manifoldlarının, $SO(3)$ grubunun ve kapalı yuvarın, sınırı olan ya da olmayan birer manifold olduğunu göstermek;
 - haritalarda teğet uzayları ve diferansiyelleri hesaplamak, eğrilerin hızları, türetmeler ve koordinatlar arasında geçiş yapmak;
-- $O(n)$ ya da $SO(3)$ gibi bir seviye kümesinin bir altmanifold olduğunu göstermek için rank teoremini ve regüler değerleri kullanmak, bir gömmeyi bire bir daldırmadan ayırt etmek;
+- $O(n)$ ya da $SO(3)$ gibi bir seviye kümesinin bir altmanifold olduğunu göstermek için rank teoremini ve regüler değerleri kullanmak, bir gömmeyi birebir daldırmadan ayırt etmek;
 - yerel nesneleri birimin ayrışımlarıyla yapıştırmak, Sard teoremini ispatlamak ve $n$ boyutlu kompakt bir manifoldu $\mathbb{R}^{2n+1}$ içine gömmek;
 - bir vektör alanının akışını bulmak, Lie parantezlerini ve Lie türevlerini hesaplamak ve bunlarla iki akışın değişmeli olup olmadığını test etmek;
 - vektör demetleriyle, teğet ve normal demetlerle ve Riemann metrikleriyle çalışmak;

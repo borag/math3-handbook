@@ -20,9 +20,9 @@ Bulgar solitere oyunu ilk kez 1980'de Rus dergisi Kvant'ta çıktı. Adını H. 
 
 Bölüm 4'teki ekstremal ilke, tersten okunan bir monovaryant argümanıdır. Bir nicelik düşmeyi bırakana kadar süreci çalıştırmak yerine, niceliğin zaten en küçük olduğu bir durumu alırız ve bir hamlenin onu daha da düşüreceğini gösteririz. Bölüm 4'teki ispatların çoğu iki yoldan da anlatılabilir. Bölüm 12'deki oyunlar, bir oyunun bittiğini ispatlamak için monovaryantları kullanır. Kimin kazandığını söyleyebilmek için bu ilk adımdır.
 
-Bilgisayar bilimlerinde bir döngünün bittiğini ispatlayan monovaryanta döngü varyantı ya da sıralama fonksiyonu denir. Bir programın durduğunu ispatlamak, program doğrulamanın büyük bir parçasıdır. Kısım 4'teki sözlük sırası, iç içe döngüleri olan programlar için standart araçtır. Sabit uzunluklu listeler, küme kuramındaki ordinal sayılara giden ilk adımdır. Ordinaller, hiçbir doğal sayı listesinin işe yaramadığı durumlarda bile bazı süreçlerin durduğunu ispatlar.
+Bilgisayar bilimlerinde bir döngünün bittiğini ispatlayan monovaryanta döngü varyantı ya da sıralama fonksiyonu denir. Bir programın durduğunu ispatlamak, program doğrulamanın büyük bir parçasıdır. Kısım 4'teki sözlük sırası, iç içe döngüleri olan programlar için standart araçtır. Sabit uzunluklu listeler, küme teorisindeki ordinal sayılara giden ilk adımdır. Ordinaller, hiçbir doğal sayı listesinin işe yaramadığı durumlarda bile bazı süreçlerin durduğunu ispatlar.
 
-Fizikte bir sistemin yalnızca düşürebildiği nicelik bir enerji ya da bir entropidir ve Kısım 3'teki potansiyeller bu sözcüğü ödünç alır. Çizge kuramı aynı fikri çip ateşlemede kullanır. Orada çipler bir çizgenin ayrıtları boyunca hareket eder ve köşeler üzerindeki bir ağırlık, ateşlemenin durduğunu ispatlar.
+Fizikte bir sistemin yalnızca düşürebildiği nicelik bir enerji ya da bir entropidir ve Kısım 3'teki potansiyeller bu sözcüğü ödünç alır. Çizge teorisi aynı fikri çip ateşlemede kullanır. Orada çipler bir çizgenin ayrıtları boyunca hareket eder ve köşeler üzerindeki bir ağırlık, ateşlemenin durduğunu ispatlar.
 
 ## Başka kitaplar
 

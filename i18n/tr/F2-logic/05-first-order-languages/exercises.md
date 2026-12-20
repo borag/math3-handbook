@@ -68,7 +68,7 @@ Her özellik için bir cümle yazın.
 2. $\{<\}$ dilinde: $<$, en küçük elemanı olan ve en büyük elemanı olmayan bir katı tam sıralamadır.
 3. $\{0, 1, +, \cdot\}$ dilinde: her elemanın bir karekökü vardır; ve $0$ dışındaki her elemanın tam iki karekökü vardır.
 4. $\{E\}$ dilinde: tek bir çıkan ayrıtı olan bir köşe vardır.
-5. $\{c, f, R\}$ dilinde: $f$ bire bir örtendir.
+5. $\{c, f, R\}$ dilinde: $f$ birebir örtendir.
 
 Madde 3'teki cümlelerden hangileri $\mathbb{Z}_5$ içinde doğrudur?
 :::
@@ -125,11 +125,11 @@ Birbirinden farklı $x_1, \dots, x_n$ değişkenleri için *eşzamanlı yerine k
 :::
 
 ::: exercise exr:fol-homomorphism-positive {level=3}
-$h \colon A \to B$, @def:fol-isomorphism tanımının 1. ve 2. maddelerini, 3. maddesinin ise yalnızca bir yönünü sağlayan bire bir örten bir fonksiyon olsun: $(a_1, \dots, a_n) \in R^{\mathfrak{A}}$ ise $(h(a_1), \dots, h(a_n)) \in R^{\mathfrak{B}}$.
+$h \colon A \to B$, @def:fol-isomorphism tanımının 1. ve 2. maddelerini, 3. maddesinin ise yalnızca bir yönünü sağlayan birebir örten bir fonksiyon olsun: $(a_1, \dots, a_n) \in R^{\mathfrak{A}}$ ise $(h(a_1), \dots, h(a_n)) \in R^{\mathfrak{B}}$.
 
 1. $\varphi$, $\bot$ dışındaki atomik formüllerden yalnızca $\wedge$, $\vee$, $\forall$ ve $\exists$ ile kurulmuş olsun. $\mathfrak{A} \models \varphi[s]$ ise $\mathfrak{B} \models \varphi[h \circ s]$ olduğunu ispatlayın.
 2. Böyle bir $h$ ve $\neg$ içeren, $\mathfrak{A}$ içinde doğru, $\mathfrak{B}$ içinde yanlış olan bir formül örneği verin.
-3. Madde 1'in ispatı $h$'nin örten olduğunu nerede kullanıyor? $h$'nin bire bir olduğunu kullanıyor mu?
+3. Madde 1'in ispatı $h$'nin örten olduğunu nerede kullanıyor? $h$'nin birebir olduğunu kullanıyor mu?
 :::
 
 ::: exercise exr:fol-prenex-forms {level=3}
@@ -159,7 +159,7 @@ $\theta$ niceleyicisiz olmak üzere $\forall x_1 \cdots \forall x_n \, \theta$ b
 ::: exercise exr:fol-tarski-sequences {level=4 source=tarski1971}
 Bu alıştırma sağlama tanımını atamalar yerine dizilerle yazar. Kaynaktaki makalede sağlama tanımını okuyun ve onu @def:fol-satisfaction ile karşılaştırın. $\mathfrak{A}$ bir yapı olsun ve bir $\mathbb{N} \to A$ fonksiyonuna *dizi* diyelim; böylece $(a_0, a_1, a_2, \dots)$ dizisi $v_i$ değişkenine $a_i$ değerini atar.
 
-1. $s \mapsto (s(v_0), s(v_1), \dots)$ eşlemesinin atamalardan dizilere bire bir örten bir fonksiyon olduğunu gösterin.
+1. $s \mapsto (s(v_0), s(v_1), \dots)$ eşlemesinin atamalardan dizilere birebir örten bir fonksiyon olduğunu gösterin.
 2. @def:fol-satisfaction tanımının 6. ve 7. maddelerini diziler için yazın: kendisinden yalnızca $i$. yerde farklı olabilen her dizi $\varphi$'yi sağlıyorsa, bir dizi $\forall v_i \, \varphi$'yi sağlar.
 3. Bir cümlenin ya bütün diziler tarafından ya da hiçbir dizi tarafından sağlandığını gösterin.
 4. Doğruluğun neden yalnızca cümleler üzerinde bir özyinelemeyle tanımlanamayacağını açıklayın: hangi madde, cümle olmayan bir formülün doğruluğunu gerektirir?

@@ -7,10 +7,10 @@ reviewed_by: ""
 ---
 
 - Çift doğrusal dönüşüm, diğer argüman sabitken her argümanında doğrusaldır (@def:tp-bilinear). Taban vektörü ikililerindeki değerleriyle belirlenir ve bu değerler serbestçe seçilebilir (@prop:tp-bilinear-basis).
-- $V \otimes W$ tensör çarpımı ve $(v, w) \mapsto v \otimes w$ çift doğrusal dönüşümü, $V \times W$ üzerindeki her çift doğrusal dönüşümü $V \otimes W$ üzerinde tek bir doğrusal dönüşüme çevirir (@def:tp-tensor-product). Serbest bir uzayın bölüm uzayı olarak vardır ve tek bir izomorfizmaya kadar tektir (@thm:tp-universal).
+- $V \otimes W$ tensör çarpımı ve $(v, w) \mapsto v \otimes w$ çift doğrusal dönüşümü, $V \times W$ üzerindeki her çift doğrusal dönüşümü $V \otimes W$ üzerinde tek bir doğrusal dönüşüme çevirir (@def:tp-tensor-product). Serbest bir uzayın bölüm uzayı olarak vardır ve tek bir izomorfizma farkıyla tektir (@thm:tp-universal).
 - $v \otimes w$ saf tensörleri $V \otimes W$ uzayını gerer (@prop:tp-sum-of-pure), ama çoğu tensör saf değildir (@pit:tp-not-pure).
 - $e_i$ ve $f_j$ birer taban ise $e_i \otimes f_j$ de bir taban oluşturur ve $\dim(V \otimes W) = \dim V \dim W$ olur (@thm:tp-basis). $F^m \otimes F^n$ içindeki bir tensör $m \times n$ boyutlu bir matristir ve tensör rankı bu matrisin rankıdır (@def:tp-tensor-rank, @prop:tp-rank-matrix).
-- Tensör çarpımı, doğal izomorfizmalara kadar değişmelidir, birleşmelidir, birimi $F$'dir ve direkt toplamlar üzerine dağılır (@thm:tp-isomorphisms).
+- Tensör çarpımı, doğal izomorfizmalar farkıyla değişmelidir, birleşmelidir, birimi $F$'dir ve direkt toplamlar üzerine dağılır (@thm:tp-isomorphisms).
 - Üç çarpanlı tensörlerde rankı hesaplamak zordur, rank cisme bağlıdır ve bir limitte sıçrayabilir (@eq:tp-w-tensor).
 - $S \otimes T$ dönüşümünün matrisi (@prop:tp-map-product), $A \otimes B$ Kronecker çarpımıdır (@def:tp-kronecker, @thm:tp-kronecker-matrix). Çarpımları, tersi, izi, özdeğerleri ve determinantı çarpanlardan gelir (@prop:tp-kronecker-rules, @prop:tp-kronecker-eigen, @prop:tp-kronecker-det).
 - $\operatorname{vec}(AXB) = (B^{\mathsf T} \otimes A)\operatorname{vec} X$ vec özdeşliği matris denklemlerini doğrusal denklem sistemlerine çevirir (@prop:tp-vec) ve bir Kronecker matrisiyle hızlı çarpım sağlar (@alg:tp-vec-trick). $AX + XB = C$ Sylvester denkleminin, $A$ ile $-B$ matrislerinin ortak özdeğeri yoksa tek bir çözümü vardır (@cor:tp-sylvester).

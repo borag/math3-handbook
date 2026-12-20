@@ -107,7 +107,7 @@ $n$ uzunluğundaki bir Motzkin yolu, $(1, 1)$, $(1, -1)$ ve $(1, 0)$ adımlarıy
 $n \ge 0$ olsun. $n$'nin hiçbir parçası 3'e bölünmeyen bölüntülerinin sayısının, hiçbir parçası üç ya da daha fazla kez geçmeyen bölüntülerinin sayısına eşit olduğunu gösterin.
 
 1. Bunu üreteç fonksiyonlarla, $1 + x^k + x^{2k} = \frac{1 - x^{3k}}{1 - x^k}$ eşitliğinden ispatlayın.
-2. Bunu Glaisher'in ispatı tarzında bir bire bir eşlemeyle ispatlayın.
+2. Bunu Glaisher'in ispatı tarzında bir birebir eşlemeyle ispatlayın.
 3. $n = 6$ için her iki türden bölüntüleri listeleyin.
 :::
 
@@ -142,7 +142,7 @@ $B_n$, $[n]$ kümesinin boş olmayan bloklara bölüntülerinin sayısı olsun, 
 :::
 
 ::: exercise exr:gf-pentagonal {level=4 source=franklin1881}
-Bu alıştırma, Euler'in beşgen sayı teoremini F. Franklin'in bire bir eşlemesiyle ispatlar [@franklin1881]:
+Bu alıştırma, Euler'in beşgen sayı teoremini F. Franklin'in birebir eşlemesiyle ispatlar [@franklin1881]:
 $$ \prod_{k \ge 1} (1 - x^k) = 1 + \sum_{j \ge 1} (-1)^j \bigl( x^{j(3j-1)/2} + x^{j(3j+1)/2} \bigr) = 1 - x - x^2 + x^5 + x^7 - x^{12} - x^{15} + \dots . $$
 
 1. Soldaki $x^n$ katsayısının $q_e(n) - q_o(n)$ olduğunu gösterin; burada $q_e(n)$ ve $q_o(n)$, $n$'nin sırasıyla çift ve tek sayıda farklı parçalı bölüntülerini sayar.

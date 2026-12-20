@@ -44,7 +44,7 @@ Temsillerin bir $(f_1, f_2)$ izomorfizması $A$'yı $f_2 A f_1^{-1}$ ile değiş
 $A_2$ sadağı ve onun üç ayrışmaz temsili $S_1 = (k \to 0)$, $P_1 = (k \to k)$ ve $S_2 = (0 \to k)$. Aşağıda, rankı $2$ olan $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} : k^3 \to k^2$ matrisi, $P_1 \oplus P_1 \oplus S_1$ olarak ayrılmıştır.
 :::
 
-Kopya sayıları yalnızca $r$'ye ve boyutlara bağlıdır, bu yüzden ayrışım sıraya kadar tektir. Bölüm 9, sonlu uzunluklu her modül için böyle bir teklik ispatlar.
+Kopya sayıları yalnızca $r$'ye ve boyutlara bağlıdır, bu yüzden ayrışım sıra farkıyla tektir. Bölüm 9, sonlu uzunluklu her modül için böyle bir teklik ispatlar.
 
 Döngü sadağının sonsuz çoklukta ayrışmaz temsili vardır: cebirsel olarak kapalı bir cisim üzerinde bunlar, Bölüm 4'e göre $J_n(\lambda)$ Jordan bloklarıdır. Kronecker sadağında liste daha da uzundur ve Kronecker bunu 1890'da matris çiftleri için buldu. @exr:lmod-kronecker, $(1, 1)$ boyut vektörünü ele alır. Gabriel 1972'de, bağlantılı bir sadağın ancak ve ancak altındaki çizge A, D ya da E türünde bir Dynkin diyagramı ise yalnızca sonlu çoklukta ayrışmaz temsili olduğunu gösterdi [@gabriel1972].
 

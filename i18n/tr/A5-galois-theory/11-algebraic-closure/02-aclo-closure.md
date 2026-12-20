@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\overline{\mathbb{Q}}$ cismini $\mathbb{C}$ içinde bulduk. $\mathbb{F}_p$ ya da $\mathbb{F}_p(t)$ gibi bir cisim bilinen hiçbir cebirsel kapalı cismin içinde yer almaz, bu yüzden bir tane inşa etmemiz gerekir. Bu kısım, onu her polinom için bir değişken içeren bir polinom halkasından inşa eder, sonra sonucun izomorfizmaya kadar tek olduğunu gösterir.
+$\overline{\mathbb{Q}}$ cismini $\mathbb{C}$ içinde bulduk. $\mathbb{F}_p$ ya da $\mathbb{F}_p(t)$ gibi bir cisim bilinen hiçbir cebirsel kapalı cismin içinde yer almaz, bu yüzden bir tane inşa etmemiz gerekir. Bu kısım, onu her polinom için bir değişken içeren bir polinom halkasından inşa eder, sonra sonucun izomorfizma farkıyla tek olduğunu gösterir.
 
 ## Cebirsel kapanışlar
 
@@ -31,7 +31,7 @@ $I \neq R$ olduğunu iddia ediyoruz. $1 \in I$ olduğunu varsayalım. O zaman ba
 $$ 1 = g_1 f_1(x_{f_1}) + \dots + g_n f_n(x_{f_n}) $$
 olur. $g_i$ yalnızca sonlu sayıda değişken kullanır. @thm:splf-existence gereğince, içinde her $f_i$ polinomunun bir $\alpha_i$ kökü bulunan sonlu bir $F/K$ genişlemesi vardır. $x_{f_i}$ yerine $\alpha_i$, diğer her değişken yerine 0 koyun. Bu bir $R \to F$ halka homomorfizmasıdır. Her $f_i(x_{f_i})$ elemanını $f_i(\alpha_i) = 0$ elemanına gönderir, bu yüzden sağ tarafı 0'a, sol tarafı 1'e gönderir. Bu imkânsızdır, dolayısıyla $I \neq R$.
 
-@prop:rquo-maximal-exists gereğince $I$, $R$'nin bir $\mathfrak{m}$ maksimal idealinin içinde yer alır. $E_1 = R/\mathfrak{m}$ olsun. Bu bir cisimdir ve bir cisim homomorfizması bire bir olduğundan $K \to E_1$ dönüşümü bire birdir. Yani $E_1$, $K$'nin bir genişlemesidir. Her $f \in S$ için, $f(x_f) \in \mathfrak{m}$ olduğundan $x_f$'nin sınıfı $\bar x_f$, $f(\bar x_f) = 0$ eşitliğini sağlar. Böylece her $f \in S$'nin $E_1$ içinde bir kökü vardır. $E_1$ cismi $K$ üzerinde cebirsel olan $\bar x_f$ elemanlarıyla üretilir, bu yüzden @thm:fext-algebraic-subfield gereğince $E_1$, $K$ üzerinde cebirseldir.
+@prop:rquo-maximal-exists gereğince $I$, $R$'nin bir $\mathfrak{m}$ maksimal idealinin içinde yer alır. $E_1 = R/\mathfrak{m}$ olsun. Bu bir cisimdir ve bir cisim homomorfizması birebir olduğundan $K \to E_1$ dönüşümü birebirdir. Yani $E_1$, $K$'nin bir genişlemesidir. Her $f \in S$ için, $f(x_f) \in \mathfrak{m}$ olduğundan $x_f$'nin sınıfı $\bar x_f$, $f(\bar x_f) = 0$ eşitliğini sağlar. Böylece her $f \in S$'nin $E_1$ içinde bir kökü vardır. $E_1$ cismi $K$ üzerinde cebirsel olan $\bar x_f$ elemanlarıyla üretilir, bu yüzden @thm:fext-algebraic-subfield gereğince $E_1$, $K$ üzerinde cebirseldir.
 
 **Adım 2: tekrar.** Adım 1'i $E_1$'e uygulayıp $E_2$'yi, sonra $E_2$'ye uygulayıp $E_3$'ü elde edin ve böyle sürdürün. Bu, $K \subseteq E_1 \subseteq E_2 \subseteq \cdots$ zincirini verir. Bu zincirde $E_n$ üzerinde derecesi en az 1 olan her polinomun $E_{n+1}$ içinde bir kökü vardır. $E$, zincirin birleşimi olsun. Herhangi iki eleman tek bir $E_n$ içinde yer aldığından $E$ bir cisimdir.
 
@@ -68,12 +68,12 @@ $L/K$ cebirsel bir genişleme, $C$ cebirsel kapalı bir cisim ve $\sigma \colon 
 
 $M \neq L$ olsun ve $\alpha \in L \setminus M$ alın. Bu eleman $M$ üzerinde cebirseldir; minimal polinomu $m$ olsun. $m$'nin katsayılarına Bölüm 2'deki gibi $\rho$ uygulanarak elde edilen $m^\rho$ polinomunun, $C$ cebirsel kapalı olduğundan $C$ içinde bir $\beta$ kökü vardır. @thm:splf-extension gereğince $\rho$, $\alpha \mapsto \beta$ olan bir $M(\alpha) \to C$ homomorfizmasına genişler. Bu, $(M, \rho)$'nun maksimallığıyla çelişir. Demek ki $M = L$ ve $\tau = \rho$.
 
-2. $\tau(L)$ imgesi $L$'ye izomorf bir cisimdir, dolayısıyla cebirsel kapalıdır. $c \in C$ olsun. Bu eleman $\sigma(K) \subseteq \tau(L)$ üzerinde cebirseldir, bu yüzden $\tau(L)$ üzerindeki minimal polinomunun derecesi @thm:aclo-closed-equiv gereğince 1'dir. Yani $c \in \tau(L)$ ve $\tau$ örtendir. Bir cisim homomorfizması bire bir olduğundan $\tau$ bir izomorfizmadır.
+2. $\tau(L)$ imgesi $L$'ye izomorf bir cisimdir, dolayısıyla cebirsel kapalıdır. $c \in C$ olsun. Bu eleman $\sigma(K) \subseteq \tau(L)$ üzerinde cebirseldir, bu yüzden $\tau(L)$ üzerindeki minimal polinomunun derecesi @thm:aclo-closed-equiv gereğince 1'dir. Yani $c \in \tau(L)$ ve $\tau$ örtendir. Bir cisim homomorfizması birebir olduğundan $\tau$ bir izomorfizmadır.
 
 Son ifade için $C = L'$ alın ve $\sigma$, $K \to L'$ içerme dönüşümü olsun. $L'$, $K$ üzerinde cebirseldir, dolayısıyla 2. madde uygulanır.
 :::
 
-Teoremdeki izomorfizma tek değildir. $K = \mathbb{R}$ ve $L = L' = \mathbb{C}$ alın. Hem birim dönüşüm hem de karmaşık eşlenik alma $\mathbb{R}$ üzerinde izomorfizmadır. $K = \mathbb{Q}$ için $\overline{\mathbb{Q}}$'nun $\mathbb{Q}$ üzerinde sayılamaz sayıda otomorfizması vardır (@exr:aclo-galois-qbar). Bu yüzden “bir” cebirsel kapanış deriz ve $\overline{K}$ onu yalnızca sabitlemediğimiz bir izomorfizmaya kadar adlandırır.
+Teoremdeki izomorfizma tek değildir. $K = \mathbb{R}$ ve $L = L' = \mathbb{C}$ alın. Hem birim dönüşüm hem de karmaşık eşlenik alma $\mathbb{R}$ üzerinde izomorfizmadır. $K = \mathbb{Q}$ için $\overline{\mathbb{Q}}$'nun $\mathbb{Q}$ üzerinde sayılamaz sayıda otomorfizması vardır (@exr:aclo-galois-qbar). Bu yüzden “bir” cebirsel kapanış deriz ve $\overline{K}$ onu yalnızca sabitlemediğimiz bir izomorfizma farkıyla adlandırır.
 
 Teoremin 1. maddesinin kendine özgü bir kullanımı da vardır. $K$'nin her cebirsel genişlemesi $K$ üzerinde $\overline{K}$ içine gömülür. Böylece $K$'nin bütün cebirsel genişlemelerine tek bir cismin alt cisimleri gibi bakabiliriz. $K = \mathbb{Q}$ için her sayı cismi $\overline{\mathbb{Q}}$ içine, dolayısıyla $\mathbb{C}$ içine gömülür.
 

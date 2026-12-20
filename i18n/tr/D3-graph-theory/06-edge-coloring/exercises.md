@@ -17,7 +17,7 @@ $C_n$ döngü çizgesinin, $K_{1,n}$ yıldızının, $K_{2,3}$'ün, prizmanın v
 :::
 
 ::: exercise exr:ecol-k33 {level=1 compute=true}
-$K_{3,3}$ çizgesinin tarafları $\{a_1, a_2, a_3\}$ ve $\{b_1, b_2, b_3\}$ olsun. $1, 2, 3$ renkleriyle yapılan bir ayrıt boyama $c$ için $c(a_i b_j)$ değerini $3 \times 3$ bir tablonun $i$. satırına ve $j$. sütununa yazın. Bunun, bu ayrıt boyamalar ile 3. mertebeden Latin kareler arasında bire bir örten bir eşleme verdiğini gösterin ve bunları sayın. Sayımı `Proper` kullanan kısa bir programla kontrol edin.
+$K_{3,3}$ çizgesinin tarafları $\{a_1, a_2, a_3\}$ ve $\{b_1, b_2, b_3\}$ olsun. $1, 2, 3$ renkleriyle yapılan bir ayrıt boyama $c$ için $c(a_i b_j)$ değerini $3 \times 3$ bir tablonun $i$. satırına ve $j$. sütununa yazın. Bunun, bu ayrıt boyamalar ile 3. mertebeden Latin kareler arasında birebir örten bir eşleme verdiğini gösterin ve bunları sayın. Sayımı `Proper` kullanan kısa bir programla kontrol edin.
 :::
 
 ::: exercise exr:ecol-complete {level=2}

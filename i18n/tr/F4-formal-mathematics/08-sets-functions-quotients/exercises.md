@@ -41,7 +41,7 @@ Her satırın ne yazdıracağını tahmin edin. Sonra çalıştırın ve karşı
 :::
 
 ::: exercise exr:sfq-comp-injective {level=2 lean=true}
-F1'deki @prop:comp-surjective önermesini Lean'de ispatlayın: örten fonksiyonların bileşkesi örtendir. Sonra `g ∘ f` bire bir olduğunda `f`'nin bire bir olduğunu ispatlayın ve `g ∘ f`'nin bire bir, `g`'nin ise bire bir olmadığı bir örneği sözle verin.
+F1'deki @prop:comp-surjective önermesini Lean'de ispatlayın: örten fonksiyonların bileşkesi örtendir. Sonra `g ∘ f` birebir olduğunda `f`'nin birebir olduğunu ispatlayın ve `g ∘ f`'nin birebir, `g`'nin ise birebir olmadığı bir örneği sözle verin.
 :::
 
 ::: exercise exr:sfq-bool-equiv {level=2 lean=true}

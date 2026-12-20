@@ -16,4 +16,4 @@ Eski bir Mısır problem parşömeni olan Rhind papirüsü, aritmetik dizileri d
 
 Bölüm 3, @prop:ari-pairs içindeki çiftlerle bir aritmetik dizinin terimlerini toplar. Bölüm 4, her adımda aynı çarpanın bulunduğu dizileri, Bölüm 7 ise $a_{n+1} = a_n + d$ gibi, bir önceki terimden bir kuralla verilen dizileri inceler. Bölüm 8, tümevarımla bütün $n$ için geçerli olan bilgileri ispatlar. @prop:ari-nth ispatı bu tür bir akıl yürütmenin ilk örneğidir.
 
-S21 Sayma ve Olasılık kitabında, bir birimlik hata, listeleri ve sıralamaları saydığınızda yeniden karşınıza çıkar. Kalanları aynı olan sayılar, sonraki sayılar kuramı ciltlerinin incelediği kalanların aritmetiğine götürür. Gelfand ve Shen [@gelfand1993] ile Rusczyk ve Crawford [@rusczyk2008], aritmetik diziler üzerine daha fazla problem verir.
+S21 Sayma ve Olasılık kitabında, bir birimlik hata, listeleri ve sıralamaları saydığınızda yeniden karşınıza çıkar. Kalanları aynı olan sayılar, sonraki sayı teorisi ciltlerinin incelediği kalanların aritmetiğine götürür. Gelfand ve Shen [@gelfand1993] ile Rusczyk ve Crawford [@rusczyk2008], aritmetik diziler üzerine daha fazla problem verir.

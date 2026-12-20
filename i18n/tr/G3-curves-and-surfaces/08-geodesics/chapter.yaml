@@ -1,4 +1,4 @@
-title: "Geodezikler"
+title: "Jeodezikler"
 budget: 32
 concepts: [covariant-derivative, parallel-vector-field, parallel-transport, geodesic-curvature, surface-geodesic, geodesic-equations, clairaut-relation, exponential-map, normal-neighbourhood, geodesic-polar-coordinates, gauss-lemma-surfaces, geodesic-circle, energy-of-curve, first-variation, intrinsic-distance, jacobi-equation, flat-surface]
 figures: [g3-geo-opening, g3-geo-transport-latitude, g3-geo-clairaut, g3-geo-gauss-lemma, g3-geo-circumference, g3-geo-shooting]

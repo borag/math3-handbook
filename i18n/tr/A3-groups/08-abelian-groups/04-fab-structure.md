@@ -44,7 +44,7 @@ $s$ sayısı ve $d_1, \dots, d_t$ sayıları $G$ tarafından belirlenir.
 ::: proof
 Varlık. Üreteçleri ve bir $A$ bağıntı matrisini seçin, böylece $G \cong \mathbb{Z}^n / R(A)$ olsun. @thm:fab-smith ve @lem:fab-change-presentation gereğince, $A$'nın Smith biçimi $D$ için $G \cong \mathbb{Z}^n / R(D)$ olur. @eq:fab-quotient denklemi çarpımı verir. $d_i = 1$ olan çarpanları atın ve $\mathbb{Z}$ çarpanlarını, yani hem $d_i = 0$ olanları hem de son $n - r$ tanesini bir araya toplayın. Kalan $d_i \geq 2$ sayıları hâlâ sırayla birbirini böler.
 
-Teklik. Çarpımda burulma alt grubu $\{0\} \times \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$'dir, çünkü bir elemanın mertebesi, ancak ve ancak $\mathbb{Z}^s$ içindeki koordinatı $0$ ise sonludur. Bir izomorfizma burulma elemanlarını burulma elemanlarına gönderir. Bu yüzden $T(G)$, izomorfizmaya kadar $G$ tarafından belirlenir ve $G / T(G) \cong \mathbb{Z}^s$ de öyledir. @thm:fab-rank-invariant gereğince $s$ belirlidir. Sonlu $T(G) \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ grubu, bir sonraki kısımdaki @thm:fab-uniqueness ile $d_i$ sayılarını belirler.
+Teklik. Çarpımda burulma alt grubu $\{0\} \times \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$'dir, çünkü bir elemanın mertebesi, ancak ve ancak $\mathbb{Z}^s$ içindeki koordinatı $0$ ise sonludur. Bir izomorfizma burulma elemanlarını burulma elemanlarına gönderir. Bu yüzden $T(G)$, izomorfizma farkıyla $G$ tarafından belirlenir ve $G / T(G) \cong \mathbb{Z}^s$ de öyledir. @thm:fab-rank-invariant gereğince $s$ belirlidir. Sonlu $T(G) \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ grubu, bir sonraki kısımdaki @thm:fab-uniqueness ile $d_i$ sayılarını belirler.
 :::
 
 ::: definition def:fab-invariant-factors (Değişmez çarpanlar)

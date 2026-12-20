@@ -19,7 +19,7 @@ $F \colon M \to N$, manifoldlar arasında pürüzsüz bir dönüşüm ve $p \in 
 $M$'nin boyutu $m$, $N$'nin boyutu $n$ olsun. $dF_p$, boyutu $m$ olan bir uzaydan boyutu $n$ olan bir uzaya gittiği için rankı en çok $\min(m, n)$'dir. En büyük rankın iki durumunun adları vardır.
 
 ::: definition def:sie-immersion (Daldırma)
-Pürüzsüz bir $F \colon M \to N$ dönüşümü, her $p \in M$ noktasında $dF_p$ bire bir ise, yani her $p$ için $\operatorname{rank}_p F = \dim M$ ise bu dönüşüme **daldırma** (immersion) denir.
+Pürüzsüz bir $F \colon M \to N$ dönüşümü, her $p \in M$ noktasında $dF_p$ birebir ise, yani her $p$ için $\operatorname{rank}_p F = \dim M$ ise bu dönüşüme **daldırma** (immersion) denir.
 :::
 
 ::: definition def:sie-submersion (Batırma)
@@ -60,10 +60,10 @@ Dik duran @eq:sie-upright-torus simidi üzerinde yükseklik. (a) Yüksekliğin s
 ::: example ex:sie-figure-eight (Sekiz şekli bir daldırmadır)
 $-\pi < t < \pi$ için $\beta(t) = (\sin 2t, \sin t)$ olsun. Bu, @fig:sie-opening (a) eğrisidir. Hızı $\beta'(t) = (2\cos 2t, \cos t)$'dir. $\cos t = 0$ ise $\cos 2t = 2\cos^2 t - 1 = -1$ olur, yani hız hiçbir yerde sıfır olmaz ve $\beta$ bir daldırmadır. $s = \cos^2 t$ ile hızın büyüklüğünün karesi $4(2s - 1)^2 + s$'dir. Bu, $s = 15/32$ iken en küçüktür ve değeri $31/64$'tür. Yani hızın büyüklüğü en az $\sqrt{31}/8 \approx 0.696$'dır.
 
-Dönüşüm aynı zamanda bire birdir. $\sin t_1 = \sin t_2$ ve $\sin 2t_1 = \sin 2t_2$ ise $\sin t_1 \cos t_1 = \sin t_2 \cos t_2$ olur. $\sin t_1 \ne 0$ iken bu, $\cos t_1 = \cos t_2$ verir, dolayısıyla $t_1 = t_2$ olur. $\sin t_1 = 0$ iken her iki $t_i$ de $\{ 0 \}$ kümesindedir, çünkü $(-\pi, \pi)$ içinde $\sin$'in tek sıfırı budur.
+Dönüşüm aynı zamanda birebirdir. $\sin t_1 = \sin t_2$ ve $\sin 2t_1 = \sin 2t_2$ ise $\sin t_1 \cos t_1 = \sin t_2 \cos t_2$ olur. $\sin t_1 \ne 0$ iken bu, $\cos t_1 = \cos t_2$ verir, dolayısıyla $t_1 = t_2$ olur. $\sin t_1 = 0$ iken her iki $t_i$ de $\{ 0 \}$ kümesindedir, çünkü $(-\pi, \pi)$ içinde $\sin$'in tek sıfırı budur.
 :::
 
-Aralığın uçları $\beta(0) = (0, 0)$ noktasına yaklaşır, çünkü $t \to \pm\pi$ iken $\beta(t) \to (0, 0)$'dır. Böylece $\beta$ bire bir olduğu hâlde görüntü, kendini kesen kapalı bir eğridir. @sec:sie-embeddings kısmında bunun $\beta$'yı görüntüsünün kötü bir modeli yaptığı gösterilecek.
+Aralığın uçları $\beta(0) = (0, 0)$ noktasına yaklaşır, çünkü $t \to \pm\pi$ iken $\beta(t) \to (0, 0)$'dır. Böylece $\beta$ birebir olduğu hâlde görüntü, kendini kesen kapalı bir eğridir. @sec:sie-embeddings kısmında bunun $\beta$'yı görüntüsünün kötü bir modeli yaptığı gösterilecek.
 
 ## Bir nokta yakınında rank
 

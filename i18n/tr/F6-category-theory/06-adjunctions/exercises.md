@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:adj-free-abelian-counit {level=1}
-$F \colon \mathsf{Set} \to \mathsf{Ab}$ funktörü $S$ kümesini $\mathbb{Z}^{(S)}$ grubuna göndersin; $F$, unutkan funktör $U$'nun sol eşleniğidir. $S = \{a, b\}$ için birimi açıklayın. $A = \mathbb{Z}/3$ için $\varepsilon_A \colon \mathbb{Z}^{(U(A))} \to A$ kobirimini açıklayın, $2 e_1 + e_2$ üzerinde hesaplayın ve onun örten olduğunu ama bire bir olmadığını gösterin.
+$F \colon \mathsf{Set} \to \mathsf{Ab}$ funktörü $S$ kümesini $\mathbb{Z}^{(S)}$ grubuna göndersin; $F$, unutkan funktör $U$'nun sol eşleniğidir. $S = \{a, b\}$ için birimi açıklayın. $A = \mathbb{Z}/3$ için $\varepsilon_A \colon \mathbb{Z}^{(U(A))} \to A$ kobirimini açıklayın, $2 e_1 + e_2$ üzerinde hesaplayın ve onun örten olduğunu ama birebir olmadığını gösterin.
 :::
 
 ::: exercise exr:adj-coproduct-count {level=1}
@@ -23,7 +23,7 @@ $D_4$, mertebesi $8$ olan dihedral grup olsun; $r$ mertebesi $4$ olan dönme, $s
 :::
 
 ::: exercise exr:adj-group-ring {level=2}
-$G$ bir grup, $R$ bir halka olsun. Bir $h \colon \mathbb{Z}[G] \to R$ halka homomorfizmasının $g \mapsto h(e_g)$ ile $G$'den $R^{\times}$'e bir grup homomorfizmasına kısıtlandığını ve $G \to R^{\times}$ biçimindeki her grup homomorfizmasının tek bir $h$'den geldiğini gösterin. Bu bire bir örten fonksiyonun doğal olduğunu, dolayısıyla $\mathbb{Z}[-] \dashv (-)^{\times}$ olduğunu gösterin. Birimi ve kobirimi açıklayın.
+$G$ bir grup, $R$ bir halka olsun. Bir $h \colon \mathbb{Z}[G] \to R$ halka homomorfizmasının $g \mapsto h(e_g)$ ile $G$'den $R^{\times}$'e bir grup homomorfizmasına kısıtlandığını ve $G \to R^{\times}$ biçimindeki her grup homomorfizmasının tek bir $h$'den geldiğini gösterin. Bu birebir örten fonksiyonun doğal olduğunu, dolayısıyla $\mathbb{Z}[-] \dashv (-)^{\times}$ olduğunu gösterin. Birimi ve kobirimi açıklayın.
 :::
 
 ::: exercise exr:adj-pi0 {level=2}
@@ -35,7 +35,7 @@ $X$ yerel yol bağlantılı bir uzay olsun ve $\pi_0(X)$ onun yol bileşenlerini
 :::
 
 ::: exercise exr:adj-fractions {level=2}
-$\mathsf{Dom}_1$, bire bir halka homomorfizmalarıyla tamlık bölgelerinin kategorisi olsun; $\mathsf{Field}$ ise cisimlerin kategorisi, yani $\mathsf{Dom}_1$'in bir tam alt kategorisi olsun. A4, @thm:idom-universal teoremini kullanarak [[field-of-fractions|kesirler cisminin]], $a \mapsto a/1$ birimiyle, içerme funktörünün sol eşleniği olduğunu gösterin. $\mathsf{Field}$, $\mathsf{Dom}_1$ içinde yansıtıcı mıdır? $\operatorname{Frac}$ funktörünün bir $\mathbb{Z} \to \mathbb{Z}[i]$ morfizmasına ne yaptığını açıklayın.
+$\mathsf{Dom}_1$, birebir halka homomorfizmalarıyla tamlık bölgelerinin kategorisi olsun; $\mathsf{Field}$ ise cisimlerin kategorisi, yani $\mathsf{Dom}_1$'in bir tam alt kategorisi olsun. A4, @thm:idom-universal teoremini kullanarak [[field-of-fractions|kesirler cisminin]], $a \mapsto a/1$ birimiyle, içerme funktörünün sol eşleniği olduğunu gösterin. $\mathsf{Field}$, $\mathsf{Dom}_1$ içinde yansıtıcı mıdır? $\operatorname{Frac}$ funktörünün bir $\mathbb{Z} \to \mathbb{Z}[i]$ morfizmasına ne yaptığını açıklayın.
 :::
 
 ::: exercise exr:adj-ring-forgetful {level=2}
@@ -43,7 +43,7 @@ $\mathsf{Ring} \to \mathsf{Set}$ unutkan funktörünün sağ eşleniği olmadı�
 :::
 
 ::: exercise exr:adj-mono {level=2}
-$G \colon \mathcal{D} \to \mathcal{C}$ için $F \dashv G$ olsun. @eq:adj-natural eşitliğinden doğrudan, $G$'nin monomorfizmaları monomorfizmalara gönderdiğini gösterin. $\mathsf{Grp}$'deki her monomorfizmanın bire bir bir fonksiyon olduğu sonucunu çıkarın. Monomorfizmaları korumayan bir sol eşlenik örneği verin.
+$G \colon \mathcal{D} \to \mathcal{C}$ için $F \dashv G$ olsun. @eq:adj-natural eşitliğinden doğrudan, $G$'nin monomorfizmaları monomorfizmalara gönderdiğini gösterin. $\mathsf{Grp}$'deki her monomorfizmanın birebir bir fonksiyon olduğu sonucunu çıkarın. Monomorfizmaları korumayan bir sol eşlenik örneği verin.
 :::
 
 ::: exercise exr:adj-two-origins {level=2}
@@ -100,7 +100,7 @@ $f \colon \{0, 1, 2, 3\} \to \{0, 1, 2\}$, tablosu $(0, 0, 1, 2)$ olan fonksiyon
 :::
 
 ::: exercise exr:adj-lean-triangle {level=2 lean=true}
-Mathlib'de `adj : F ⊣ G` eşlenikliği, `unit` ve `counit` alanlarına sahip bir yapıdır ve `right_triangle_components` alanı ikinci üçgen özdeşliğini her nesnede ifade eder. Hom-kümeleri arasındaki bire bir örten fonksiyon `adj.homEquiv X Y` ile verilir ve `Adjunction.homEquiv_unit`, @eq:adj-transpose eşitliğini ifade eder. İkinci üçgen özdeşliğini ispatlayın, sonra $\varepsilon_Y$ kobiriminin devriğinin $G(Y)$'nin birim morfizması olduğunu ispatlayın:
+Mathlib'de `adj : F ⊣ G` eşlenikliği, `unit` ve `counit` alanlarına sahip bir yapıdır ve `right_triangle_components` alanı ikinci üçgen özdeşliğini her nesnede ifade eder. Hom-kümeleri arasındaki birebir örten fonksiyon `adj.homEquiv X Y` ile verilir ve `Adjunction.homEquiv_unit`, @eq:adj-transpose eşitliğini ifade eder. İkinci üçgen özdeşliğini ispatlayın, sonra $\varepsilon_Y$ kobiriminin devriğinin $G(Y)$'nin birim morfizması olduğunu ispatlayın:
 
 ```lean
 import Mathlib.CategoryTheory.Adjunction.Basic

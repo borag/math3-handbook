@@ -15,7 +15,7 @@ $g$, düzlemi kendi üzerine götüren ve uzaklıkları koruyan bir dönüşüm 
 :::
 
 ::: proof
-$P$ herhangi bir nokta ve $P' = g(P)$ olsun. O zaman $|P' - A| = |g(P) - g(A)| = |P - A|$ olur ve aynısı $B$ ile $C$ için de geçerlidir. $P' \neq P$ olduğunu varsayalım. $P$ noktasına ve $P'$ noktasına eşit uzaklıktaki noktalar bir doğru oluşturur: bu doğru $PP'$ doğru parçasının orta dikmesidir. O hâlde $A$, $B$ ve $C$ bu doğru üzerindedir, bu ise yanlıştır. Demek ki her $P$ için $P' = P$ olur. İkinci iddia için, $g$ ve $h$ uzaklıkları koruyan bire bir örten fonksiyonlar olsun ve $A$, $B$, $C$ noktalarında aynı değerleri alsın. O zaman $h^{-1}g$ uzaklıkları korur ve üç noktayı sabit bırakır, bu yüzden $h^{-1}g = e$ ve $g = h$ olur.
+$P$ herhangi bir nokta ve $P' = g(P)$ olsun. O zaman $|P' - A| = |g(P) - g(A)| = |P - A|$ olur ve aynısı $B$ ile $C$ için de geçerlidir. $P' \neq P$ olduğunu varsayalım. $P$ noktasına ve $P'$ noktasına eşit uzaklıktaki noktalar bir doğru oluşturur: bu doğru $PP'$ doğru parçasının orta dikmesidir. O hâlde $A$, $B$ ve $C$ bu doğru üzerindedir, bu ise yanlıştır. Demek ki her $P$ için $P' = P$ olur. İkinci iddia için, $g$ ve $h$ uzaklıkları koruyan birebir örten fonksiyonlar olsun ve $A$, $B$, $C$ noktalarında aynı değerleri alsın. O zaman $h^{-1}g$ uzaklıkları korur ve üç noktayı sabit bırakır, bu yüzden $h^{-1}g = e$ ve $g = h$ olur.
 :::
 
 ## Dönme ve yansıma

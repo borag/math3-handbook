@@ -65,7 +65,7 @@ Hangi diziler sabit bir çarpanla büyür? Kuralı yazın.
 
 ## Yüzdeler çarpan olarak
 
-Bir adımda $\%p$ büyüme, niceliğin $\frac{p}{100}$ katını kendisine ekler. Yeni değer $Q \cdot \left(1 + \frac{p}{100}\right)$ olur. Bu sayı S9'daki [[multiplier|değişim çarpanıdır]] ve büyüme çarpanıdır. Yüzde 3'lük büyümenin çarpanı $1.03$, $\%50$'lik büyümenin çarpanı $1.5$'tir.
+Bir adımda $\%p$ büyüme, niceliğin $\frac{p}{100}$ katını kendisine ekler. Yeni değer $Q \cdot \left(1 + \frac{p}{100}\right)$ olur. Bu sayı S9'daki [[multiplier|değişim çarpanıdır]] ve büyüme çarpanıdır. $\%3$'lük büyümenin çarpanı $1.03$, $\%50$'lik büyümenin çarpanı $1.5$'tir.
 
 ::: example ex:dbl-town
 Bir kasabanın nüfusu 20 000 kişidir ve her yıl $\%3$ artıyor. $n$ yıl sonraki nüfusu yazın ve $n = 10$ için hesaplayın.

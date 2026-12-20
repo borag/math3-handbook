@@ -11,7 +11,7 @@ Doğrusal olmayan bir dönüşüm, uzayın farklı kısımlarını farklı mikta
 ## Difeomorfizmalar
 
 ::: definition def:diffeomorphism (Difeomorfizma)
-$U$ ve $V$, $\mathbb{R}^n$ içinde açık kümeler olsun. $U$ üzerinde $C^1$ sınıfından olan ve ters dönüşümü $\boldsymbol{\Phi}^{-1}$ de $V$ üzerinde $C^1$ sınıfından olan bir $\boldsymbol{\Phi} \colon U \to V$ bire bir örten dönüşümüne $U$'dan $V$'nin üzerine bir **difeomorfizma** (diffeomorphism) denir.
+$U$ ve $V$, $\mathbb{R}^n$ içinde açık kümeler olsun. $U$ üzerinde $C^1$ sınıfından olan ve ters dönüşümü $\boldsymbol{\Phi}^{-1}$ de $V$ üzerinde $C^1$ sınıfından olan bir $\boldsymbol{\Phi} \colon U \to V$ birebir örten dönüşümüne $U$'dan $V$'nin üzerine bir **difeomorfizma** (diffeomorphism) denir.
 :::
 
 ::: definition def:jacobian-determinant (Jacobi determinantı)
@@ -20,10 +20,10 @@ $$ \frac{\partial(x, y)}{\partial(u, v)} = \det \begin{bmatrix} \partial x / \pa
 üç değişkende de aynı biçimde yazılır.
 :::
 
-Bir difeomorfizmanın Jacobi determinantı hiçbir zaman 0 değildir. Gerçekten, $\boldsymbol{\Phi}^{-1}(\boldsymbol{\Phi}(\mathbf{u})) = \mathbf{u}$ olduğundan zincir kuralı (@thm:chain-rule-rn) $J_{\boldsymbol{\Phi}^{-1}}(\boldsymbol{\Phi}(\mathbf{u})) \, J_{\boldsymbol{\Phi}}(\mathbf{u}) = I$ verir ve iki çarpanın determinantlarının çarpımı 1'dir. Tersine, Bölüm 8'deki ters fonksiyon teoremi (@thm:inverse-function) difeomorfizmaların nasıl bulunacağını gösterir. $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$, $C^1$ sınıfından ve bire bir olsun, Jacobi determinantı da hiçbir zaman 0 olmasın. O zaman $V = \boldsymbol{\Phi}(U)$ açıktır ve $\boldsymbol{\Phi}$, $U$'dan $V$'ye bir difeomorfizmadır.
+Bir difeomorfizmanın Jacobi determinantı hiçbir zaman 0 değildir. Gerçekten, $\boldsymbol{\Phi}^{-1}(\boldsymbol{\Phi}(\mathbf{u})) = \mathbf{u}$ olduğundan zincir kuralı (@thm:chain-rule-rn) $J_{\boldsymbol{\Phi}^{-1}}(\boldsymbol{\Phi}(\mathbf{u})) \, J_{\boldsymbol{\Phi}}(\mathbf{u}) = I$ verir ve iki çarpanın determinantlarının çarpımı 1'dir. Tersine, Bölüm 8'deki ters fonksiyon teoremi (@thm:inverse-function) difeomorfizmaların nasıl bulunacağını gösterir. $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$, $C^1$ sınıfından ve birebir olsun, Jacobi determinantı da hiçbir zaman 0 olmasın. O zaman $V = \boldsymbol{\Phi}(U)$ açıktır ve $\boldsymbol{\Phi}$, $U$'dan $V$'ye bir difeomorfizmadır.
 
 ::: example ex:cov-polar-diffeomorphism (Kutupsal koordinatlar)
-@def:polar-map içindeki $\mathbf{P}(r, \theta) = (r\cos\theta, r\sin\theta)$ kutupsal dönüşümü $C^1$ sınıfındandır ve Jacobi determinantı $r$'dir (@eq:chain-polar-jacobian). $U = (0, \infty) \times (-\pi, \pi)$ açık şeridinde bire birdir ve orada $r > 0$ olur. Yani $\mathbf{P}$, $U$'dan, düzlemden $\{ (x, 0) : x \le 0 \}$ yarı doğrusu çıkarılarak elde edilen kümenin üzerine bir difeomorfizmadır. Daha büyük $[0, \infty) \times [-\pi, \pi]$ kümesinde bire bir değildir: $r = 0$ olan bütün noktalar orijine gider ve $\theta = \pm\pi$ aynı noktaları verir.
+@def:polar-map içindeki $\mathbf{P}(r, \theta) = (r\cos\theta, r\sin\theta)$ kutupsal dönüşümü $C^1$ sınıfındandır ve Jacobi determinantı $r$'dir (@eq:chain-polar-jacobian). $U = (0, \infty) \times (-\pi, \pi)$ açık şeridinde birebirdir ve orada $r > 0$ olur. Yani $\mathbf{P}$, $U$'dan, düzlemden $\{ (x, 0) : x \le 0 \}$ yarı doğrusu çıkarılarak elde edilen kümenin üzerine bir difeomorfizmadır. Daha büyük $[0, \infty) \times [-\pi, \pi]$ kümesinde birebir değildir: $r = 0$ olan bütün noktalar orijine gider ve $\theta = \pm\pi$ aynı noktaları verir.
 :::
 
 ## Teorem
@@ -86,7 +86,7 @@ Yukarıdaki ispat, yalnızca taslağını verdiğimiz bir nokta dışında tamd�
 Kutupsal koordinatlar $[0, R] \times [0, 2\pi]$ dikdörtgenini yarıçapı $R$ olan daireye götürür, ama bu dönüşüm bir difeomorfizma değildir: $r = 0$ kenarının tamamı orijine gider ve $\theta = 0$ ile $\theta = 2\pi$ kenarları aynı doğru parçasına gider. Bu kötü noktalar dikdörtgenin kenarında, içeriği sıfır olan bir kümede yer alır ve zarar vermez.
 
 ::: corollary cor:cov-boundary (Kötü kenarlı değişken değiştirme)
-$U \subseteq \mathbb{R}^n$ açık, $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ $C^1$ sınıfından ve $D \subseteq U$ kompakt ve Jordan ölçülebilir olsun. $\boldsymbol{\Phi}$'nin $D$'nin içi üzerinde bire bir olduğunu ve orada $\det J_{\boldsymbol{\Phi}} \ne 0$ olduğunu varsayalım. O zaman $\boldsymbol{\Phi}(D)$ Jordan ölçülebilirdir ve $\boldsymbol{\Phi}(D)$ üzerinde sürekli her $f$ için @eq:cov-formula geçerlidir.
+$U \subseteq \mathbb{R}^n$ açık, $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ $C^1$ sınıfından ve $D \subseteq U$ kompakt ve Jordan ölçülebilir olsun. $\boldsymbol{\Phi}$'nin $D$'nin içi üzerinde birebir olduğunu ve orada $\det J_{\boldsymbol{\Phi}} \ne 0$ olduğunu varsayalım. O zaman $\boldsymbol{\Phi}(D)$ Jordan ölçülebilirdir ve $\boldsymbol{\Phi}(D)$ üzerinde sürekli her $f$ için @eq:cov-formula geçerlidir.
 :::
 
 ::: proof
@@ -111,7 +111,7 @@ $$ \iint_E xy \, dA = \int_1^2 \int_1^2 \frac{u}{2v} \, du \, dv = \frac32 \cdot
 :::
 
 ::: pitfall pit:cov-covering-twice
-Dönüşüm, en azından $D$'nin içinde bire bir olmalıdır. Kutupsal dönüşüm $[0, 1] \times [0, 4\pi]$ kümesini birim daireye götürür ama daireyi iki kez örter ve bu dikdörtgen üzerinde $\iint r \, dr \, d\theta = 2\pi$ değeri dairenin alanının iki katıdır. Mutlak değer de önemlidir. Mutlak değer olmasa, $(u, v) \mapsto (v, u)$ gibi yönlendirmeyi ters çeviren bir dönüşüm negatif alanlar verirdi.
+Dönüşüm, en azından $D$'nin içinde birebir olmalıdır. Kutupsal dönüşüm $[0, 1] \times [0, 4\pi]$ kümesini birim daireye götürür ama daireyi iki kez örter ve bu dikdörtgen üzerinde $\iint r \, dr \, d\theta = 2\pi$ değeri dairenin alanının iki katıdır. Mutlak değer de önemlidir. Mutlak değer olmasa, $(u, v) \mapsto (v, u)$ gibi yönlendirmeyi ters çeviren bir dönüşüm negatif alanlar verirdi.
 :::
 
 ::: check chk:cov-theorem

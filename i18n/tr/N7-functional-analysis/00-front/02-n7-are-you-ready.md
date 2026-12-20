@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın N6 Ölçü ve A2 İleri Doğrusal Cebir kitaplarından, ayrıca bunların kapanışındaki N3 Gerçel Analiz ve G1 Topoloji kitaplarından kullandığı becerileri kontrol eder. Testte 15 soru var. Kalemle çözün, bilgisayar kullanmayın. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n7-answers içinde yer alır ve her cevap, o beceriyi öğreten N6, A2, A1, N3 ya da G1 kısmını belirtir.
+Bu test, bu kitabın N6 Ölçü ve A2 İleri Doğrusal Cebir kitaplarından, ayrıca bunların kapanışındaki N3 Gerçek Analiz ve G1 Topoloji kitaplarından kullandığı becerileri kontrol eder. Testte 15 soru var. Kalemle çözün, bilgisayar kullanmayın. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n7-answers içinde yer alır ve her cevap, o beceriyi öğreten N6, A2, A1, N3 ya da G1 kısmını belirtir.
 
 12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabının belirttiği kısmı okuyun. 1 ile 3 arasındaki sorular Bölüm 1'den itibaren, 4. soru Bölüm 2'den itibaren gerekir. 5, 9, 10 ve 11. sorular Bölüm 3 ve 4 için, 13. soru Bölüm 5 için gerekir. 14 ve 15. sorular Bölüm 7 için, 6, 7, 8 ve 12. sorular Bölüm 8 ile 10 arası için gerekir.
 
@@ -25,7 +25,7 @@ Bu test, bu kitabın N6 Ölçü ve A2 İleri Doğrusal Cebir kitaplarından, ayr
 8. Satırları $(2, 1, 0)$, $(1, 2, 1)$ ve $(0, 1, 2)$ olan matrisin özdeğerlerini bulun. $x_2 = 0$ olan her sıfırdan farklı vektörde Rayleigh bölümünün $2$ olduğunu gösterin. Bu olgudan ortadaki özdeğeri bulmak için Courant ve Fischer teoremini kullanın.
 9. $e_1, e_2, e_3$, $\mathbb{R}^3$'ün standart tabanı olsun. $\mathbb{R}^3$'ün ikinci dualinin bir tabanını verin ve bunun dual tabanla nasıl ilişkili olduğunu söyleyin.
 
-## Gerçel analiz
+## Gerçek analiz
 
 10. Sup normlu $C[0, 1]$ üzerinde $(Tf)(x) = \int_0^1 xy f(y) \, dy$ olsun. $T$'nin normunu ve normun elde edildiği bir fonksiyonu bulun.
 11. $A$, her elemanı $1/4$ olan $2 \times 2$ matris olsun. Öklid normuna göre $\|A\| = 1/2$ olduğunu ve $A^2 = A/2$ olduğunu gösterin. $(I - A)^{-1}$ için Neumann serisinin toplamını bulun ve $\|(I - A)^{-1}\|$ değerini $1/(1 - \|A\|)$ sınırıyla karşılaştırın.

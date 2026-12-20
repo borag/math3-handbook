@@ -14,7 +14,7 @@ Guido Fubini bunu 1907'de, yedi sayfalık kısa bir notta her integrallenebilir 
 
 Wacław Sierpiński, @sec:fub-counterexamples kısmındaki kümesini 1920'de kurdu [@sierpinski1920]. Süreklilik hipotezi altında bu küme, ölçülebilir kesitlerin ve sonlu ardışık integrallerin bir kümeyi düzlemde ölçülebilir yapmadığını gösterir. Süreklilik hipotezi olmadan, küme teorisinin olağan aksiyomları böyle bir kümenin var olup olmadığına karar vermez.
 
-Émile Borel 1909'da hemen her sayının normal olduğunu ispatladı [@borel1909] ve böylece bağımsız denemelerin sonsuz dizilerinin incelenmesini başlattı. @thm:fub-binary-digits teoremindeki rakamlar, Lebesgue ölçüsüyle $[0, 1)$ üzerinde bu tür denemeler için bir model verir. Kolmogorov'un 1933 tarihli kitabı [@kolmogorov1933], sonsuz dizilerin uzayları üzerindeki olasılıkları, sonlu boyutlu dağılımlarından kurdu. Nasrollah Etemadi, @thm:fub-strong-law için kısa ispatı 1981'de verdi [@etemadi1981]. Bu ispat yalnızca ikişerli bağımsızlığı gerektirir ve Mathlib onu izler.
+Émile Borel 1909'da hemen her sayının normal olduğunu ispatladı [@borel1909] ve böylece bağımsız denemelerin sonsuz dizilerinin incelenmesini başlattı. @thm:fub-binary-digits teoremindeki basamaklar, Lebesgue ölçüsüyle $[0, 1)$ üzerinde bu tür denemeler için bir model verir. Kolmogorov'un 1933 tarihli kitabı [@kolmogorov1933], sonsuz dizilerin uzayları üzerindeki olasılıkları, sonlu boyutlu dağılımlarından kurdu. Nasrollah Etemadi, @thm:fub-strong-law için kısa ispatı 1981'de verdi [@etemadi1981]. Bu ispat yalnızca ikişerli bağımsızlığı gerektirir ve Mathlib onu izler.
 
 ## Buradan nereye
 

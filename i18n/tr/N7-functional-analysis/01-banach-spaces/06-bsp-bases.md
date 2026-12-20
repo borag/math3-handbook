@@ -17,7 +17,7 @@ Bir metrik uzayın sayılabilir yoğun bir alt kümesi varsa bu uzay [[separable
 N3'te $\ell^\infty$ uzayının ayrılabilir olmadığı ispatlandı (@thm:mtop-linf-not-separable). Sıfır ve birlerden oluşan iki farklı dizi birbirinden $1$ uzaklıktadır ve bu tür diziler sayılamaz çoklukta vardır. @fig:bsp-nonseparable içindeki resim bunlardan sekizini ilk üç terimleriyle gösteriyor.
 
 ::: figure fig:bsp-nonseparable {fig=n7-bsp-nonseparable width=0.45}
-Sekiz köşesi olan $[0, 1]^3$ küpü. Köşeler $0$ ya da $1$ olan üç rakamla etiketlenmiştir. Bir köşe, sıfır ve birlerden oluşan bir dizinin ilk üç terimini verir. Maks normunda herhangi iki köşe arasındaki uzaklık $1$'dir. Bu hem bir ayrıt boyunca hem de $000$'dan $111$'e giden kesikli köşegen boyunca doğrudur.
+Sekiz köşesi olan $[0, 1]^3$ küpü. Köşeler $0$ ya da $1$ olan üç basamakla etiketlenmiştir. Bir köşe, sıfır ve birlerden oluşan bir dizinin ilk üç terimini verir. Maks normunda herhangi iki köşe arasındaki uzaklık $1$'dir. Bu hem bir ayrıt boyunca hem de $000$'dan $111$'e giden kesikli köşegen boyunca doğrudur.
 :::
 
 ::: proposition prop:bsp-ellinfty-nonseparable (Ayrılabilir olmayan iki uzay)
@@ -31,7 +31,7 @@ $\ell^\infty$ durumu @thm:mtop-linf-not-separable teoremidir. $L^\infty[0, 1]$ i
 ## Schauder tabanları
 
 ::: definition def:bsp-schauder-basis (Schauder tabanı)
-Bir $X$ Banach uzayındaki bir $(e_n)_{n \ge 1}$ dizisi için her $x \in X$ elemanının, $a_n$ sayıları gerçel ve serisi normda yakınsak olan tek bir $x = \sum_{n = 1}^\infty a_n e_n$ açılımı varsa bu diziye **Schauder tabanı** (Schauder basis) denir.
+Bir $X$ Banach uzayındaki bir $(e_n)_{n \ge 1}$ dizisi için her $x \in X$ elemanının, $a_n$ sayıları gerçek ve serisi normda yakınsak olan tek bir $x = \sum_{n = 1}^\infty a_n e_n$ açılımı varsa bu diziye **Schauder tabanı** (Schauder basis) denir.
 :::
 
 Seri mutlak yakınsak olmak zorunda olmadığından terimlerin sırası önemlidir. $e_n$ birim vektörleri, $p < \infty$ için $\ell^p$ uzayının ve $c_0$ uzayının bir Schauder tabanıdır. $\sum_{n \le N} x_n e_n$ kısmi toplamı ile $x$ arasındaki fark, $x$'in $0$'a yakınsayan kuyruğudur. Katsayılar tektir, çünkü normda yakınsayan bir $\sum a_n e_n$ toplamının $k$-inci terimi $a_k$'dir. $\ell^\infty$ içinde birim vektörler bir taban değildir: onların her sonlu bileşimi $\mathbf{1} = (1, 1, \ldots)$ vektöründen en az $1$ uzaktadır.

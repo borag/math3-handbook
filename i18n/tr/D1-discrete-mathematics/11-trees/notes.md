@@ -14,7 +14,7 @@ En küçük kapsayan ağaç için ilk algoritma, güney Moravya için bir elektr
 
 ## Buradan nereye
 
-Bölüm 12, iki tür ayrıt arasında dönüşümlü giden yollarla eşlemeleri bulur ve araması ağaçlar büyütür. Bölüm 13 çizgeleri boyar ve bir ağaç için yalnızca iki renk yeter. Bu bölümdeki köklü ağaçlar, algoritmalara ayrılmış sonraki bir ciltteki ikili arama ağaçları ve yığınlardır. En küçük kapsayan ağaç orada en kısa yollar ve akışlarla birlikte yeniden karşımıza çıkar. Matris-ağaç teoremi, çizgeleri matrislerinin özdeğerleri üzerinden inceleyen cebirsel çizge kuramına aittir. Rastgele ağaçlar ve izomorfizmaya göre ağaç sayısı, analitik kombinatoriğin konularıdır.
+Bölüm 12, iki tür ayrıt arasında dönüşümlü giden yollarla eşlemeleri bulur ve araması ağaçlar büyütür. Bölüm 13 çizgeleri boyar ve bir ağaç için yalnızca iki renk yeter. Bu bölümdeki köklü ağaçlar, algoritmalara ayrılmış sonraki bir ciltteki ikili arama ağaçları ve yığınlardır. En küçük kapsayan ağaç orada en kısa yollar ve akışlarla birlikte yeniden karşımıza çıkar. Matris-ağaç teoremi, çizgeleri matrislerinin özdeğerleri üzerinden inceleyen cebirsel çizge teorisine aittir. Rastgele ağaçlar ve izomorfizma farkıyla ağaç sayısı, analitik kombinatoriğin konularıdır.
 
 ## Başka kitaplar
 

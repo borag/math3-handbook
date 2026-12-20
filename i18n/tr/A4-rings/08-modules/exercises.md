@@ -69,12 +69,12 @@ $M = \mathbb{Z}^2 / \mathbb{Z}(2, 4)$ olsun.
 :::
 
 ::: exercise exr:modh-cokernel {level=2}
-Şu matrislerle verilen $\mathbb{Z}^2 \to \mathbb{Z}^2$ dönüşümlerinin çekirdeklerini, görüntülerini ve eş çekirdeklerini bulun:
+Şu matrislerle verilen $\mathbb{Z}^2 \to \mathbb{Z}^2$ dönüşümlerinin çekirdeklerini, görüntülerini ve koçekirdeklerini bulun:
 $$ A = \begin{pmatrix} 2 & 4 \\ 1 & 2 \end{pmatrix} \quad\text{ve}\quad B = \begin{pmatrix} 2 & 0 \\ 0 & 4 \end{pmatrix} . $$
 :::
 
 ::: exercise exr:modh-isomorphism-proof {level=3}
-1. Modüller için birinci izomorfizma teoremini tanımlardan ispatlayın, A3'e başvurmayın: $\bar\varphi$'nin iyi tanımlı, bir homomorfizma, bire bir ve görüntüsü üzerine örten olduğunu gösterin.
+1. Modüller için birinci izomorfizma teoremini tanımlardan ispatlayın, A3'e başvurmayın: $\bar\varphi$'nin iyi tanımlı, bir homomorfizma, birebir ve görüntüsü üzerine örten olduğunu gösterin.
 2. İkinci izomorfizma teoremini kullanarak $(4\mathbb{Z} + 6\mathbb{Z})/6\mathbb{Z} \cong \mathbb{Z}/3$ olduğunu gösterin.
 3. $N \subseteq L \subseteq M$ alt modüller olsun. $N$, $M$'nin bir direkt toplam terimi ise $N$'nin $L$'nin de bir direkt toplam terimi olduğunu gösterin. Karşıtı doğru mudur?
 :::

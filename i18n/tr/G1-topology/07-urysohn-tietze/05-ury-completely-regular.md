@@ -46,7 +46,7 @@ Tam regüler uzayların hiç fonksiyon kullanmayan bir betimlemesi vardır. $J$ 
 Bir $X$ uzayı, ancak ve ancak bir $J$ kümesi için bir $[0, 1]^J$ küpünün bir alt uzayına homeomorfsa tam regülerdir.
 :::
 
-Zor yön için $J$, bütün sürekli $f \colon X \to [0, 1]$ fonksiyonlarının kümesi olsun ve $X$'i $[0, 1]^J$'ye $e(x) = (f(x))_{f \in J}$ ile gönderin. Her koordinat sürekli olduğu için $e$ dönüşümü @thm:spq-product-universal gereğince süreklidir. Tam regülerlik, $e$'yi bire bir ve bir gömme yapar. Ayrıntıları @exr:ury-cube-proof alıştırması istiyor.
+Zor yön için $J$, bütün sürekli $f \colon X \to [0, 1]$ fonksiyonlarının kümesi olsun ve $X$'i $[0, 1]^J$'ye $e(x) = (f(x))_{f \in J}$ ile gönderin. Her koordinat sürekli olduğu için $e$ dönüşümü @thm:spq-product-universal gereğince süreklidir. Tam regülerlik, $e$'yi birebir ve bir gömme yapar. Ayrıntıları @exr:ury-cube-proof alıştırması istiyor.
 
 Bölüm 9, $[0, 1]^J$'nin kompakt olduğunu ispatlar. O zaman teorem, tam regüler uzayların kompakt Hausdorff uzaylarının alt uzayları olduğunu söyler. Bölüm 10, aynı dönüşümü sayılabilir bir fonksiyon ailesiyle ve bir metrik uzay olan Hilbert küpü $[0, 1]^{\mathbb{N}}$ ile kullanır. Urysohn metriklenebilirlik teoreminin fikri budur.
 

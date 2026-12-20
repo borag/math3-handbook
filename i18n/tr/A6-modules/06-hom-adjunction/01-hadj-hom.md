@@ -54,7 +54,7 @@ $(M_i)_{i \in I}$ ve $(N_j)_{j \in J}$ sol $R$-modüllerinin aileleri olsun; $M$
 :::
 
 ::: proof
-1. $\bigoplus_i M_i$'nin her elemanı sonlu bir $\sum_i \iota_i(m_i)$ toplamıdır, dolayısıyla $f$, $f\iota_i$ dönüşümleriyle belirlenir. Tersine, $f_i: M_i \to N$ dönüşümleri için $f\bigl((m_i)_i\bigr) = \sum_i f_i(m_i)$ dönüşümü sonlu bir toplamdır, $R$-doğrusaldır ve $f\iota_i = f_i$ sağlanır. Bu bire bir ve örten dönüşüm toplamsaldır.
+1. $\bigoplus_i M_i$'nin her elemanı sonlu bir $\sum_i \iota_i(m_i)$ toplamıdır, dolayısıyla $f$, $f\iota_i$ dönüşümleriyle belirlenir. Tersine, $f_i: M_i \to N$ dönüşümleri için $f\bigl((m_i)_i\bigr) = \sum_i f_i(m_i)$ dönüşümü sonlu bir toplamdır, $R$-doğrusaldır ve $f\iota_i = f_i$ sağlanır. Bu birebir ve örten dönüşüm toplamsaldır.
 
 2. Çarpıma giden bir $f$ dönüşümü, koordinatları $\pi_j f$ ile belirlenir. Tersine, $f_j: M \to N_j$ dönüşümleri için $m \mapsto (f_j(m))_j$ dönüşümü $R$-doğrusaldır ve koordinatları $f_j$'dir.
 

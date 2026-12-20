@@ -15,8 +15,8 @@ Bu test, bu kitabın A3 Gruplar, A2 İleri Doğrusal Cebir ve F1 İspatlar kitap
 1. $\varphi : \mathbb{Z} \to \mathbb{Z}/12$ dönüşümü $n$'yi $4n$'nin sınıfına götürür. $\varphi$ dönüşümünün toplama altında bir grup homomorfizması olduğunu gösterin. Çekirdeğini ve görüntüsünü bulun.
 2. $\mathbb{Z}/12$ içinde $N = \{0, 4, 8\}$ olsun. $N$ alt grubunun yan kümelerini sıralayın. $(\mathbb{Z}/12)/N$ bölüm grubu hangi gruptur?
 3. Birinci izomorfizma teoremini kullanarak $\mathrm{GL}_2(\mathbb{R})/\mathrm{SL}_2(\mathbb{R})$ grubunun, sıfırdan farklı gerçek sayıların çarpma altındaki grubuna izomorf olduğunu gösterin.
-4. $U(15)$ birimler grubunun elemanlarını sıralayın ve her elemanın mertebesini bulun.
-5. 72 mertebeli değişmeli grupları, izomorfizmaya kadar, değişmez çarpanlar biçiminde sıralayın.
+4. $U(15)$ tersinir elemanlar grubunun elemanlarını sıralayın ve her elemanın mertebesini bulun.
+5. 72 mertebeli değişmeli grupları, izomorfizma farkıyla, değişmez çarpanlar biçiminde sıralayın.
 6. $A = \begin{bmatrix} 2 & 4 \\ 6 & 8 \end{bmatrix}$ tam sayı matrisinin Smith biçimini bulun. $\mathbb{Z}^2$ grubunun, $A$ matrisinin sütunlarının ürettiği alt gruba göre bölümü hangi gruptur?
 
 ## Doğrusal cebir

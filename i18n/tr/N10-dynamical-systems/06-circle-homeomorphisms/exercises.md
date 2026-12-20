@@ -48,8 +48,8 @@ $F_{\omega, K}$, $0 \le K \le 1$ için @eq:rotn-arnold ile verilen Arnold ailesi
 $k = K/2\pi$ ve $\omega = \frac12 + \delta$ olsun, $F = F_{\omega, K}$ da @eq:rotn-arnold ile verilen Arnold dönüşümü olsun.
 
 1. $a = 2\pi x$ ile $F^2(x) - x - 1 = 2\delta + k \sin a - k \sin(a + 2\pi\delta + 2\pi k \sin a)$ olduğunu gösterin.
-2. $\delta$ ve $k$ cinsinden ikinci mertebeye kadar seriye açın ve üçüncü mertebeden terimlere kadar $F^2(x) - x - 1 = 2\delta - 2\pi k \delta \cos a - \pi k^2 \sin 2a$ olduğunu gösterin.
-3. @eq:rotn-locked ifadesinden, $\frac12$ basamağının genişliğinin $K$'nin üçüncü mertebeden terimlerine kadar $K^2/4\pi$ olduğunu çıkarın. Bunu, @alg:rotn-tongue ile $K = \frac12$ için bulunan $0.0195$ genişliğiyle karşılaştırın.
+2. $\delta$ ve $k$ cinsinden ikinci mertebeye kadar seriye açın ve üçüncü mertebeden terimler farkıyla $F^2(x) - x - 1 = 2\delta - 2\pi k \delta \cos a - \pi k^2 \sin 2a$ olduğunu gösterin.
+3. @eq:rotn-locked ifadesinden, $\frac12$ basamağının genişliğinin $K$'nin üçüncü mertebeden terimleri farkıyla $K^2/4\pi$ olduğunu çıkarın. Bunu, @alg:rotn-tongue ile $K = \frac12$ için bulunan $0.0195$ genişliğiyle karşılaştırın.
 :::
 
 ::: exercise exr:rotn-composition {level=2}
@@ -126,7 +126,7 @@ $f$, dönme sayısı $\rho$ irrasyonel olan bir çember homeomorfizması olsun v
 1. $f(E) = E$ olduğunu ve $E$'nin sayılabilir sayıda gezgin aralığın birleşimi olduğunu gösterin.
 2. $x \in \mathbb{S}$ ve $y \in \Omega$ olsun. $y \in \omega(x)$ olduğunu gösterin. (İpucu: $h$, $y$ çevresindeki hiçbir açık $U$ yayı üzerinde sabit değildir, bu yüzden $h(U)$ bir açık yay içerir ve $h(x)$'in $R_\rho$ altındaki ileri yörüngesi yoğundur.)
 3. $\omega(x) \subseteq \Omega$ olduğunu gösterin. Böylece her $x$ için $\omega(x) = \Omega$ olur.
-4. $\Omega$'nın kapalı olduğunu, izole noktası bulunmadığını ve ya bütün çember olduğunu ya da içinin boş olduğunu gösterin.
+4. $\Omega$'nın kapalı olduğunu, yalıtılmış noktası bulunmadığını ve ya bütün çember olduğunu ya da içinin boş olduğunu gösterin.
 :::
 
 ::: exercise exr:rotn-denjoy-source {level=4 source=denjoy1932}

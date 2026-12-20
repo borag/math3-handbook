@@ -31,8 +31,8 @@ Her sayı için şunlara karar verin: bir dizinin kodu mu, bir sembol dizgisinin
 @def:inc-godel-number tanımını değiştirin ve $a_i + 1$ yerine $a_i$ üssünü kullanın.
 
 1. $(1)$ ve $(1, 0)$ dizilerinin bu durumda aynı koda sahip olduğunu gösterin.
-2. Yeni kodun, bütün girdileri en az $1$ olan dizilerde ve dolayısıyla sembol dizgilerinde hâlâ bire bir olduğunu gösterin.
-3. Son girdisi $0$ olmayan dizilerde bire bir olduğunu gösterin. Türetimlerin kodları hâlâ türetimleri belirler mi?
+2. Yeni kodun, bütün girdileri en az $1$ olan dizilerde ve dolayısıyla sembol dizgilerinde hâlâ birebir olduğunu gösterin.
+3. Son girdisi $0$ olmayan dizilerde birebir olduğunu gösterin. Türetimlerin kodları hâlâ türetimleri belirler mi?
 :::
 
 ::: exercise exr:inc-find-beta {level=2}

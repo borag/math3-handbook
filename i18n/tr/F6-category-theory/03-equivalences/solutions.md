@@ -9,21 +9,21 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:eqv-opening
-1. $2$'den $3$'e bir morfizma, $K$ içinde $6$ elemanı olan bir $3 \times 2$ matristir, dolayısıyla $q^6$ tane vardır. Bir $K^2 \to K^3$ doğrusal dönüşümü, iki standart vektörün görüntüleriyle belirlenir. Bunların her biri $q^3$ vektörden biridir, dolayısıyla bu da $q^6$ eder. Bu, @prop:fnt-mat-vect ile verilen bire bir örten fonksiyondur.
+1. $2$'den $3$'e bir morfizma, $K$ içinde $6$ elemanı olan bir $3 \times 2$ matristir, dolayısıyla $q^6$ tane vardır. Bir $K^2 \to K^3$ doğrusal dönüşümü, iki standart vektörün görüntüleriyle belirlenir. Bunların her biri $q^3$ vektörden biridir, dolayısıyla bu da $q^6$ eder. Bu, @prop:fnt-mat-vect ile verilen birebir örten fonksiyondur.
 2. Örneğin $\mathbb{R}^3$, derecesi $3$'ten küçük polinomlar ve $3$ elemanlı bir kümeden $\mathbb{R}$'ye giden fonksiyonlar.
 3. $3$ ve $-3$ nesneleri.
 :::
 
 ::: answer chk:eqv-isomorphism
 1. Evet: birim funktör kendi tersidir. Evet: $G$, $F$'nin tersi ve $G'$, $F'$'nün tersi ise $G \circ G'$, $F' \circ F$'nin tersidir.
-2. Evet. $x \mapsto 1 - x$ dönüşümü bire bir örtendir ve ancak ve ancak $Q$ içinde $1 - x \le 1 - y$ ise $P$ içinde $x \le y$ olur. Dolayısıyla bir sıra izomorfizmasıdır.
-3. Nesneler üzerinde bire bir örten değildir. Hiçbir değişmeli grup $S_3$'e eşit değildir, dolayısıyla $S_3$ görüntüde yer almaz ve @prop:eqv-iso-bijective sağlanmaz.
+2. Evet. $x \mapsto 1 - x$ dönüşümü birebir örtendir ve ancak ve ancak $Q$ içinde $1 - x \le 1 - y$ ise $P$ içinde $x \le y$ olur. Dolayısıyla bir sıra izomorfizmasıdır.
+3. Nesneler üzerinde birebir örten değildir. Hiçbir değişmeli grup $S_3$'e eşit değildir, dolayısıyla $S_3$ görüntüde yer almaz ve @prop:eqv-iso-bijective sağlanmaz.
 :::
 
 ::: answer chk:eqv-equivalence
 1. Sınıflar $\{0\}$ ve her $n \ge 1$ için $\{n, -n\}$'dir. Dolayısıyla $P/{\sim}$, $(\mathbb{N}, \le)$'nin bir kopyası olan $0 < 1 < 2 < \dots$ zinciridir. $5$'in sınıfında $G$, $5$ ya da $-5$'tir.
 2. Türev $1$'i $0$'a ve $t$'yi $1$'e gönderir. Bu yüzden $G(T)$'nin sütunları $(0, 0)$ ve $(1, 0)$'dır ve $G(T)$, satırları $(0, 1)$ ve $(0, 0)$ olan matristir.
-3. $(F, G, \eta, \varepsilon)$, $\mathcal{C}$'den bir $\mathcal{D}$ grupoitine giden bir denklik ve $f \colon X \to X'$, $\mathcal{C}$'nin bir morfizması olsun. O zaman $F(f)$ bir izomorfizmadır, dolayısıyla @prop:fnt-preserves-iso gereğince $G(F(f))$ de öyledir. Doğallıktan $f = \eta_{X'}^{-1} \circ G(F(f)) \circ \eta_X$ elde edilir, bu da izomorfizmaların bir bileşkesidir.
+3. $(F, G, \eta, \varepsilon)$, $\mathcal{C}$'den bir $\mathcal{D}$ grupoidine giden bir denklik ve $f \colon X \to X'$, $\mathcal{C}$'nin bir morfizması olsun. O zaman $F(f)$ bir izomorfizmadır, dolayısıyla @prop:fnt-preserves-iso gereğince $G(F(f))$ de öyledir. Doğallıktan $f = \eta_{X'}^{-1} \circ G(F(f)) \circ \eta_X$ elde edilir, bu da izomorfizmaların bir bileşkesidir.
 :::
 
 ::: answer chk:eqv-criterion
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:eqv-duality
-1. Bire bir bir doğrusal dönüşümün duali örtendir ve sıfır uzayının duali sıfır uzayıdır. @prop:eqv-preserves diliyle, bir düal denklik monomorfizmaları ve epimorfizmaları birbiriyle değiştirir.
+1. Birebir bir doğrusal dönüşümün duali örtendir ve sıfır uzayının duali sıfır uzayıdır. @prop:eqv-preserves diliyle, bir düal denklik monomorfizmaları ve epimorfizmaları birbiriyle değiştirir.
 2. $\mathcal{P}(\{1, 2\}) \to \mathcal{P}(\{1, 2, 3\})$ homomorfizmaları, $\{1, 2, 3\} \to \{1, 2\}$ dönüşümlerinin ters görüntüleridir, dolayısıyla $2^3 = 8$ tanedir. Öbür yönde $3^2 = 9$ tane vardır.
 3. $2$ elemanlı Boole cebiri, tek elemanlı bir kümenin $\mathcal{P}$'sidir. $0 = 1$ olan $1$ elemanlı cebir $\mathcal{P}(\varnothing)$'dir.
 :::
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:eqv-exponent-two
-$\mathbb{F}_2$ üzerinde bir vektör uzayı için $0 \cdot a = 0$ ve $1 \cdot a = a$ gerekir, dolayısıyla skaler çarpma grup tarafından belirlenir. Bu çarpma aksiyomları sağlar: kontrol edilecek tek aksiyom $(1 + 1) a = a + a = 0 = 0 \cdot a$'dır ve $a + a = 0$ olduğundan sağlanır. Yani bu gruplardan $\mathbb{F}_2$ üzerindeki uzaylara geçiş, nesneler üzerinde bire bir örtendir ve unutkan dönüşüm tersidir. Bir $f$ homomorfizması $f(0 \cdot a) = 0$ ve $f(1 \cdot a) = f(a)$ sağlar, dolayısıyla doğrusaldır. Bir doğrusal dönüşüm de bir homomorfizmadır. Hom-kümeleri eşittir ve @prop:eqv-iso-bijective izomorfizmayı verir.
+$\mathbb{F}_2$ üzerinde bir vektör uzayı için $0 \cdot a = 0$ ve $1 \cdot a = a$ gerekir, dolayısıyla skaler çarpma grup tarafından belirlenir. Bu çarpma aksiyomları sağlar: kontrol edilecek tek aksiyom $(1 + 1) a = a + a = 0 = 0 \cdot a$'dır ve $a + a = 0$ olduğundan sağlanır. Yani bu gruplardan $\mathbb{F}_2$ üzerindeki uzaylara geçiş, nesneler üzerinde birebir örtendir ve unutkan dönüşüm tersidir. Bir $f$ homomorfizması $f(0 \cdot a) = 0$ ve $f(1 \cdot a) = f(a)$ sağlar, dolayısıyla doğrusaldır. Bir doğrusal dönüşüm de bir homomorfizmadır. Hom-kümeleri eşittir ve @prop:eqv-iso-bijective izomorfizmayı verir.
 :::
 
 ::: solution exr:eqv-two-one
@@ -69,23 +69,23 @@ $\mathrm{Mat}_K$ içinde $0$ nesnesinin tek bir $0 \to m$ morfizması (boş $m \
 :::
 
 ::: solution exr:eqv-group-categories
-Bir $\varphi \colon G \to H$ izomorfizması, kategorilerin izomorfizması olan bir $\mathsf{B}G \to \mathsf{B}H$ funktörünü verir, dolayısıyla kategoriler denktir. Tersine, iki kategorinin de tek nesnesi vardır, dolayısıyla iskeletseldirler ve aralarındaki bir denklik @exr:eqv-skeletons-iso gereğince kategorilerin izomorfizmasıdır. Bir $\mathsf{B}G \to \mathsf{B}H$ izomorfizması, çarpımları ve birimi koruyan bir $G \to H$ bire bir örten dönüşümüdür, yani bir grup izomorfizmasıdır.
+Bir $\varphi \colon G \to H$ izomorfizması, kategorilerin izomorfizması olan bir $\mathsf{B}G \to \mathsf{B}H$ funktörünü verir, dolayısıyla kategoriler denktir. Tersine, iki kategorinin de tek nesnesi vardır, dolayısıyla iskeletseldirler ve aralarındaki bir denklik @exr:eqv-skeletons-iso gereğince kategorilerin izomorfizmasıdır. Bir $\mathsf{B}G \to \mathsf{B}H$ izomorfizması, çarpımları ve birimi koruyan bir $G \to H$ birebir örten dönüşümüdür, yani bir grup izomorfizmasıdır.
 :::
 
 ::: solution exr:eqv-opposite-equivalence
 1. $(F, G, \eta, \varepsilon)$ bir denklik olsun. $F^{\mathrm{op}}$ ve $G^{\mathrm{op}}$ funktörleri nesneler ve morfizmalar üzerinde $F$ ve $G$ ile aynı şeyi yapar. $\mathcal{C}$'nin $\eta_X^{-1} \colon G(F(X)) \to X$ bileşenleri, $\mathcal{C}^{\mathrm{op}}$'un $X \to G(F(X))$ morfizmalarıdır ve doğallık kareleri, $\eta$'nın karelerinin tersten okunuşudur. Böylece $\eta^{-1}$, $1 \Rightarrow G^{\mathrm{op}} \circ F^{\mathrm{op}}$ doğal izomorfizmasını verir ve aynı biçimde $\varepsilon^{-1}$ öbürünü verir.
-2. $n \mapsto -n$ dönüşümü bire bir örtendir ve ancak ve ancak $-n \le -m$ ise $m \le n$ olur, dolayısıyla $(\mathbb{Z}, \le) \to (\mathbb{Z}, \le)^{\mathrm{op}}$ bir izomorfizmadır.
+2. $n \mapsto -n$ dönüşümü birebir örtendir ve ancak ve ancak $-n \le -m$ ise $m \le n$ olur, dolayısıyla $(\mathbb{Z}, \le) \to (\mathbb{Z}, \le)^{\mathrm{op}}$ bir izomorfizmadır.
 3. $(\mathbb{N}, \le)$ içinde, her $n$ için $0 \le n$ olduğundan $0$ nesnesi başlangıç nesnesidir. Karşıt kısmi sıralı kümede bir başlangıç nesnesi, $\mathbb{N}$'nin en büyük elemanı olurdu ve böyle bir eleman yoktur. @prop:eqv-preserves gereğince bir denklik başlangıç nesnelerini korur, dolayısıyla iki kısmi sıralı küme denk değildir.
 :::
 
 ::: solution exr:eqv-polynomials
 1. $P_n$ uzayının $1, t, \dots, t^{n-1}$ tabanı vardır, dolayısıyla boyutu $n$'dir. Böylece $P_n$ uzayları ikişer ikişer izomorf değildir ve $n$ boyutlu her sonlu boyutlu uzay $P_n$'ye izomorftur. Tam alt kategori bir iskelettir.
-2. $n$'yi $P_n$'ye ve bir $m \times n$ matrisi $A$'yı, seçilen tabanlarda matrisi $A$ olan $P_n \to P_m$ doğrusal dönüşümüne gönderin. Bir bileşkenin matrisi çarpım olduğundan bu bir funktördür. Nesneler üzerinde bire bir örten ve tam sadıktır, dolayısıyla @prop:eqv-iso-bijective gereğince kategorilerin izomorfizmasıdır ve böylece bir denkliktir.
+2. $n$'yi $P_n$'ye ve bir $m \times n$ matrisi $A$'yı, seçilen tabanlarda matrisi $A$ olan $P_n \to P_m$ doğrusal dönüşümüne gönderin. Bir bileşkenin matrisi çarpım olduğundan bu bir funktördür. Nesneler üzerinde birebir örten ve tam sadıktır, dolayısıyla @prop:eqv-iso-bijective gereğince kategorilerin izomorfizmasıdır ve böylece bir denkliktir.
 3. Türev $1, t, t^2$'yi $0, 1, 2t$'ye gönderir. Matrisinin sütunları $(0, 0, 0)$, $(1, 0, 0)$ ve $(0, 2, 0)$'dır, dolayısıyla satırları $(0, 1, 0)$, $(0, 0, 2)$ ve $(0, 0, 0)$'dır.
 :::
 
 ::: solution exr:eqv-bijections-skeleton
-$\mathcal{B}$'nin, $n \ge 0$ için $[n] = \{1, \dots, n\}$ kümeleri üzerindeki tam alt kategorisi bir iskelettir, çünkü iki sonlu küme $\mathcal{B}$ içinde ancak ve ancak aynı sayıda elemanı varsa izomorftur. $m \ne n$ için $[m] \to [n]$ bire bir örten dönüşümü yoktur ve $[n] \to [n]$ bire bir örten dönüşümleri $S_n$'yi oluşturur. Dolayısıyla bu iskelet, $[n]$ için $n$ nesnesi olan $\mathcal{S}$'dir ve @thm:eqv-skeleton, $\mathcal{B} \simeq \mathcal{S}$ verir. @ex:eqv-bijections, $n$ elemanlı kümeler kısmıdır: orada $\mathcal{B}_n \simeq \mathsf{B}S_n$.
+$\mathcal{B}$'nin, $n \ge 0$ için $[n] = \{1, \dots, n\}$ kümeleri üzerindeki tam alt kategorisi bir iskelettir, çünkü iki sonlu küme $\mathcal{B}$ içinde ancak ve ancak aynı sayıda elemanı varsa izomorftur. $m \ne n$ için $[m] \to [n]$ birebir örten dönüşümü yoktur ve $[n] \to [n]$ birebir örten dönüşümleri $S_n$'yi oluşturur. Dolayısıyla bu iskelet, $[n]$ için $n$ nesnesi olan $\mathcal{S}$'dir ve @thm:eqv-skeleton, $\mathcal{B} \simeq \mathcal{S}$ verir. @ex:eqv-bijections, $n$ elemanlı kümeler kısmıdır: orada $\mathcal{B}_n \simeq \mathsf{B}S_n$.
 :::
 
 ::: solution exr:eqv-pointed
@@ -95,12 +95,12 @@ $\mathcal{B}$'nin, $n \ge 0$ için $[n] = \{1, \dots, n\}$ kümeleri üzerindeki
 :::
 
 ::: solution exr:eqv-character-compute
-1. $A$'nın bir $\chi$ karakteri, $2\chi(1, 0) = 0$ sağlayan $\chi(1, 0)$ ve $4\chi(0, 1) = 0$ sağlayan $\chi(0, 1)$ ile belirlenir. Dolayısıyla $\mathbb{Z}$ modülünde $\chi(1, 0) \in \{0, \tfrac12\}$ ve $\chi(0, 1) \in \{0, \tfrac14, \tfrac12, \tfrac34\}$ olur ve böyle her ikili bir karakter verir. $8$ karakter vardır: $k \in \{0, 1\}$ ve $l \in \{0, 1, 2, 3\}$ için $\mathbb{Z}$ modülünde $\chi(1, 0) = k/2$ ve $\chi(0, 1) = l/4$. $\chi \mapsto (k \bmod 2, l \bmod 4)$ dönüşümü toplamsal ve bire bir örtendir, dolayısıyla bir $\widehat{A} \to \mathbb{Z}/2 \times \mathbb{Z}/4$ izomorfizmasıdır.
-2. $\chi(1) = \tfrac{k}{4}$ olan bir $\chi$ karakteri, $(\chi \circ i)(1) = \chi(2) = \tfrac{k}{2}$ olan $\chi \circ i$'ye gider. Dolayısıyla $\widehat{i}$, $\chi(1) = \tfrac14$ olan karakteri, $1$'de değeri $\tfrac12$ olan $\mathbb{Z}/2$ karakterine gönderir ve $\widehat{i}$ örtendir. $i$ dönüşümü bire birdir, çünkü $\mathbb{Z}/4$ içinde $2x = 0$ eşitliği yalnızca $\mathbb{Z}/2$ içindeki $x = 0$ için sağlanır.
+1. $A$'nın bir $\chi$ karakteri, $2\chi(1, 0) = 0$ sağlayan $\chi(1, 0)$ ve $4\chi(0, 1) = 0$ sağlayan $\chi(0, 1)$ ile belirlenir. Dolayısıyla $\mathbb{Z}$ modülünde $\chi(1, 0) \in \{0, \tfrac12\}$ ve $\chi(0, 1) \in \{0, \tfrac14, \tfrac12, \tfrac34\}$ olur ve böyle her ikili bir karakter verir. $8$ karakter vardır: $k \in \{0, 1\}$ ve $l \in \{0, 1, 2, 3\}$ için $\mathbb{Z}$ modülünde $\chi(1, 0) = k/2$ ve $\chi(0, 1) = l/4$. $\chi \mapsto (k \bmod 2, l \bmod 4)$ dönüşümü toplamsal ve birebir örtendir, dolayısıyla bir $\widehat{A} \to \mathbb{Z}/2 \times \mathbb{Z}/4$ izomorfizmasıdır.
+2. $\chi(1) = \tfrac{k}{4}$ olan bir $\chi$ karakteri, $(\chi \circ i)(1) = \chi(2) = \tfrac{k}{2}$ olan $\chi \circ i$'ye gider. Dolayısıyla $\widehat{i}$, $\chi(1) = \tfrac14$ olan karakteri, $1$'de değeri $\tfrac12$ olan $\mathbb{Z}/2$ karakterine gönderir ve $\widehat{i}$ örtendir. $i$ dönüşümü birebirdir, çünkü $\mathbb{Z}/4$ içinde $2x = 0$ eşitliği yalnızca $\mathbb{Z}/2$ içindeki $x = 0$ için sağlanır.
 :::
 
 ::: solution exr:eqv-skeletons-iso
-1. Bu, @thm:eqv-skeleton ispatının son paragrafıdır. $F \colon \mathcal{S} \to \mathcal{S}'$, iskeletsel kategoriler arasında bir denklik olsun. $\mathcal{S}'$'nün her nesnesi bir $F(X)$'e izomorftur, dolayısıyla ona eşittir. $F(X) = F(X')$ ise @lem:eqv-reflect gereğince $X \cong X'$ olur, dolayısıyla $X = X'$. Yani $F$ nesneler üzerinde bire bir örtendir ve tam sadıktır ve @prop:eqv-iso-bijective uygulanır.
+1. Bu, @thm:eqv-skeleton ispatının son paragrafıdır. $F \colon \mathcal{S} \to \mathcal{S}'$, iskeletsel kategoriler arasında bir denklik olsun. $\mathcal{S}'$'nün her nesnesi bir $F(X)$'e izomorftur, dolayısıyla ona eşittir. $F(X) = F(X')$ ise @lem:eqv-reflect gereğince $X \cong X'$ olur, dolayısıyla $X = X'$. Yani $F$ nesneler üzerinde birebir örtendir ve tam sadıktır ve @prop:eqv-iso-bijective uygulanır.
 2. @thm:eqv-skeleton gereğince $\mathcal{S} \simeq \mathcal{C}$ ve $\mathcal{T} \simeq \mathcal{D}$. $\mathcal{C} \simeq \mathcal{D}$ ise @prop:eqv-inverse ve @prop:eqv-compose gereğince $\mathcal{S} \simeq \mathcal{T}$ olur ve madde 1 bunu bir izomorfizma yapar. Tersine, bir $\mathcal{S} \cong \mathcal{T}$ izomorfizması bir denkliktir ve bileşke $\mathcal{C} \simeq \mathcal{S} \simeq \mathcal{T} \simeq \mathcal{D}$ verir.
 :::
 
@@ -111,21 +111,21 @@ Her çarpan bir izomorfizmadır, ikincisi @prop:fnt-preserves-iso gereğince. $g
 :::
 
 ::: solution exr:eqv-boolean-atoms
-1. Her $x_i \in \{0, 1\}$ olmak üzere $b = 2^{x_1} 3^{x_2} 5^{x_3}$ yazın ve $b$'yi, $p \mid b$ olan $p$ asallarının kümesine gönderin. Bu, $B$'den $\mathcal{P}(\{2, 3, 5\})$'e bire bir örten bir dönüşümdür. $\gcd$'yi $\cap$'ya, $\operatorname{lcm}$'yi $\cup$'ya, $30/b$'yi tümleyene, $1$'i $\varnothing$'ye ve $30$'u $\{2, 3, 5\}$'e gönderir. Dolayısıyla $\mathcal{P}(\{2, 3, 5\})$ aksiyomları sağladığı için $B$ de sağlar. Atomlar $2$, $3$ ve $5$'tir ve $X = \{2, 3, 5\}$.
+1. Her $x_i \in \{0, 1\}$ olmak üzere $b = 2^{x_1} 3^{x_2} 5^{x_3}$ yazın ve $b$'yi, $p \mid b$ olan $p$ asallarının kümesine gönderin. Bu, $B$'den $\mathcal{P}(\{2, 3, 5\})$'e birebir örten bir dönüşümdür. $\gcd$'yi $\cap$'ya, $\operatorname{lcm}$'yi $\cup$'ya, $30/b$'yi tümleyene, $1$'i $\varnothing$'ye ve $30$'u $\{2, 3, 5\}$'e gönderir. Dolayısıyla $\mathcal{P}(\{2, 3, 5\})$ aksiyomları sağladığı için $B$ de sağlar. Atomlar $2$, $3$ ve $5$'tir ve $X = \{2, 3, 5\}$.
 2. @thm:eqv-boolean gereğince sonlu bir $B$ Boole cebiri, $2^{|A|}$ elemanı olan atomlar kümesi $A$ için $\mathcal{P}(A)$'ya izomorftur. $12$'nin bölenleri $6$ elemandır ve $6$ ikinin kuvveti değildir.
 3. $6$'nın bölenlerinin atomları $2$ ve $3$'tür, $30$'un bölenlerinin atomları ise $2$, $3$ ve $5$'tir. $h$ homomorfizması $2$ atomunu, altında $2$ atomu bulunan $2$'ye ve $3$ atomunu, altında $3$ ve $5$ atomları bulunan $15$'e gönderir. Dolayısıyla $f(2) = 2$ ve $f(3) = f(5) = 3$ olan $f \colon \{2, 3, 5\} \to \{2, 3\}$ dönüşümü için $h = f^{-1}$.
 :::
 
 ::: solution exr:eqv-groupoid-connected
 1. Seçilen $X_c$ nesneleri üzerindeki tam alt kategori $\mathcal{S}$, $\mathcal{G}$'nin bir iskeletidir. Seçilen iki farklı nesne izomorf değildir ve bir grupoitte her morfizma bir izomorfizmadır, dolayısıyla aralarında morfizma yoktur. $X_c \to X_c$ morfizmaları $G_c$'nin elemanlarıdır. Yani $\mathcal{S}$, alıştırmadaki kategoridir ve @thm:eqv-skeleton, $\mathcal{G} \simeq \mathcal{S}$ verir.
-2. @exr:eqv-skeletons-iso gereğince iki grupoit ancak ve ancak bu iskeletler izomorf ise denktir. İskeletlerin bir izomorfizması, @exr:eqv-group-categories alıştırmasındaki gibi, her $c$ için bir $G_c \to G'_{c'}$ izomorfizmasıyla birlikte sınıfların bir $c \mapsto c'$ bire bir örten dönüşümüdür.
+2. @exr:eqv-skeletons-iso gereğince iki grupoit ancak ve ancak bu iskeletler izomorf ise denktir. İskeletlerin bir izomorfizması, @exr:eqv-group-categories alıştırmasındaki gibi, her $c$ için bir $G_c \to G'_{c'}$ izomorfizmasıyla birlikte sınıfların bir $c \mapsto c'$ birebir örten dönüşümüdür.
 :::
 
 ::: solution exr:eqv-stone
 1. $x + x = (x + x)^2 = x + x + x + x$, dolayısıyla $x + x = 0$. Sonra $x + y = (x + y)^2 = x + xy + yx + y$, dolayısıyla $xy + yx = 0$ ve $xy = -yx = yx$.
 2. $\wedge$ işlemi birleşmeli ve değişmelidir, hesapla $\vee$ da öyledir. Dağılma: $x^2 = x$ kullanarak $x(y + z + yz) = xy + xz + xyz = xy + xz + (xy)(xz)$. Aynı biçimde $\vee$, $\wedge$ üzerine dağılır. Ayrıca $x \vee 0 = x$, $x \wedge 1 = x$, $x \wedge x' = x + x^2 = 0$ ve $x \vee x' = x + 1 + x + x + x^2 = 1$.
 3. Toplam, bir kuvvet kümesinde simetrik farktır, dolayısıyla halka yasaları her $\mathcal{P}(X)$ içinde geçerlidir ve @thm:eqv-boolean gereğince her sonlu Boole cebirinde de geçerlidir. Sonsuz bir cebir için her yasa, sonlu sayıda eleman içerir ve bunlar sonlu bir Boole cebiri üretir: elemanları, üreteçlerin ve tümleyenlerinin kesişimlerinin birleşimleridir. Yasa orada geçerlidir. Ayrıca $x^2 = x \wedge x = x$ ve $1$ çarpımın birimidir.
-4. Bir halkadan başlayınca, $x(1 + x) = 0$ olduğundan $(x \wedge y') \vee (x' \wedge y)$, $x(1 + y) + (1 + x)y + x(1 + y)(1 + x)y = x + y$ olur. Bir cebirden başlayınca, yeni toplamla hesaplanan $x + y + xy$, bir kuvvet kümesinde görüldüğü gibi $x \vee y$'dir. Dolayısıyla geçişler birbirinin tersidir. $\wedge$, $\vee$, tümleyeni, $0$'ı ve $1$'i koruyan bir dönüşüm, bunlardan kurulan halka işlemlerini korur ve tersi de aynı biçimde geçerlidir. Yani iki kategorinin, bu bire bir örten fonksiyon farkıyla, nesneleri ve morfizmaları aynıdır ve @prop:eqv-iso-bijective gereğince izomorftur. $\mathcal{P}(X)$ içinde toplam, $(S \setminus T) \cup (T \setminus S)$ simetrik farkıdır.
+4. Bir halkadan başlayınca, $x(1 + x) = 0$ olduğundan $(x \wedge y') \vee (x' \wedge y)$, $x(1 + y) + (1 + x)y + x(1 + y)(1 + x)y = x + y$ olur. Bir cebirden başlayınca, yeni toplamla hesaplanan $x + y + xy$, bir kuvvet kümesinde görüldüğü gibi $x \vee y$'dir. Dolayısıyla geçişler birbirinin tersidir. $\wedge$, $\vee$, tümleyeni, $0$'ı ve $1$'i koruyan bir dönüşüm, bunlardan kurulan halka işlemlerini korur ve tersi de aynı biçimde geçerlidir. Yani iki kategorinin, bu birebir örten fonksiyon farkıyla, nesneleri ve morfizmaları aynıdır ve @prop:eqv-iso-bijective gereğince izomorftur. $\mathcal{P}(X)$ içinde toplam, $(S \setminus T) \cup (T \setminus S)$ simetrik farkıdır.
 :::
 
 ::: solution exr:eqv-morita
@@ -137,7 +137,7 @@ Her çarpan bir izomorfizmadır, ikincisi @prop:fnt-preserves-iso gereğince. $g
 
 ::: solution exr:eqv-finset-count
 1. $m$ elemanlı bir kümeden $n$ elemanlı bir kümeye $n^m$ dönüşüm vardır, $0^0 = 1$ olmak üzere. $0 \le m, n \le 4$ üzerindeki toplam, hedef $n = 0, 1, 2, 3, 4$ için $1 + 5 + 31 + 121 + 341 = 499$'dur.
-2. İzomorfizmalar, bir kümeden kendine bire bir örten dönüşümlerdir: $0! + 1! + 2! + 3! + 4! = 1 + 1 + 2 + 6 + 24 = 34$.
+2. İzomorfizmalar, bir kümeden kendine birebir örten dönüşümlerdir: $0! + 1! + 2! + 3! + 4! = 1 + 1 + 2 + 6 + 24 = 34$.
 3. `Classes` $5$ sınıf bulur, her nesne için bir tane, ve `Skeleton` her nesneyi ve her morfizmayı korur. İki farklı $\{0, \dots, n - 1\}$ kümesinin büyüklükleri farklıdır ve izomorf değildir, dolayısıyla `FinSets(4)` iskeletseldir ve kendi iskeletidir.
 :::
 

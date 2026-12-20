@@ -1,5 +1,5 @@
 ---
-title: "Bire bir fonksiyonlar"
+title: "Birebir fonksiyonlar"
 source: content/S17-functions-and-graphs/06-inverse/01-finv-one-to-one.md
 source_hash: "0c12b949"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -10,26 +10,26 @@ Bir makine, her çıktı yalnızca tek bir girdiden geliyorsa tersine çalışab
 
 ## Farklı girdiler, farklı çıktılar
 
-::: definition def:finv-one-to-one (Bire bir)
-Farklı girdiler farklı çıktılar veriyorsa $f$ fonksiyonu bire birdir: $f$'nin tanım kümesindeki her $x_1$ ve $x_2$ için $x_1 \ne x_2$ ise $f(x_1) \ne f(x_2)$.
+::: definition def:finv-one-to-one (Birebir)
+Farklı girdiler farklı çıktılar veriyorsa $f$ fonksiyonu birebirdir: $f$'nin tanım kümesindeki her $x_1$ ve $x_2$ için $x_1 \ne x_2$ ise $f(x_1) \ne f(x_2)$.
 :::
 
-Bir **bire bir fonksiyon** aynı değeri iki kez almaz. Tanımdaki koşulun denk bir biçimi vardır ve çoğu zaman kullanması daha kolaydır: $f(x_1) = f(x_2)$ ise $x_1 = x_2$. İki biçim aynı şeyi söyler. İkinci biçim, F1'in diliyle birincinin karşıt tersidir.
+Bir **birebir fonksiyon** aynı değeri iki kez almaz. Tanımdaki koşulun denk bir biçimi vardır ve çoğu zaman kullanması daha kolaydır: $f(x_1) = f(x_2)$ ise $x_1 = x_2$. İki biçim aynı şeyi söyler. İkinci biçim, F1'in diliyle birincinin karşıt tersidir.
 
-$f$'nin bire bir olduğunu ispatlamak için $f(x_1) = f(x_2)$ eşitliğinden başlarız ve $x_1 = x_2$ olduğunu gösteririz. $f$'nin bire bir olmadığını ispatlamak için tek bir örnek yeter: aynı çıktıyı veren iki farklı girdi.
+$f$'nin birebir olduğunu ispatlamak için $f(x_1) = f(x_2)$ eşitliğinden başlarız ve $x_1 = x_2$ olduğunu gösteririz. $f$'nin birebir olmadığını ispatlamak için tek bir örnek yeter: aynı çıktıyı veren iki farklı girdi.
 
 ::: example ex:finv-test (Cebirle üç sınama)
-(a) $f(x) = 2x + 3$ bire birdir. $2x_1 + 3 = 2x_2 + 3$ olsun. 3'ü çıkarın ve 2'ye bölün: $x_1 = x_2$.
+(a) $f(x) = 2x + 3$ birebirdir. $2x_1 + 3 = 2x_2 + 3$ olsun. 3'ü çıkarın ve 2'ye bölün: $x_1 = x_2$.
 
-(b) $g(x) = x^2$ bire bir değildir, çünkü $g(-3) = 9 = g(3)$ ve $-3 \ne 3$.
+(b) $g(x) = x^2$ birebir değildir, çünkü $g(-3) = 9 = g(3)$ ve $-3 \ne 3$.
 
-(c) $x \ne 1$ olmak üzere $h(x) = \frac{1}{x - 1}$ bire birdir. $\frac{1}{x_1 - 1} = \frac{1}{x_2 - 1}$ olsun. İki taraf da 0 değildir, bu yüzden çarpmaya göre terslerini alabiliriz: $x_1 - 1 = x_2 - 1$ ve $x_1 = x_2$.
+(c) $x \ne 1$ olmak üzere $h(x) = \frac{1}{x - 1}$ birebirdir. $\frac{1}{x_1 - 1} = \frac{1}{x_2 - 1}$ olsun. İki taraf da 0 değildir, bu yüzden çarpmaya göre terslerini alabiliriz: $x_1 - 1 = x_2 - 1$ ve $x_1 = x_2$.
 :::
 
 Küp fonksiyonu için bir çarpanlara ayırma gerekir.
 
-::: proposition prop:finv-cube (Küp fonksiyonu bire birdir)
-Tanım kümesi $\mathbb{R}$ olan $x \mapsto x^3$ fonksiyonu bire birdir.
+::: proposition prop:finv-cube (Küp fonksiyonu birebirdir)
+Tanım kümesi $\mathbb{R}$ olan $x \mapsto x^3$ fonksiyonu birebirdir.
 :::
 
 ::: proof
@@ -43,19 +43,19 @@ Bu, iki karenin toplamıdır. Bu yüzden yalnızca $x_2 = 0$ ve $x_1 + \frac{x_2
 Grafikte bir $c$ çıktısı bir yüksekliktir. Çıktısı $c$ olan girdiler, grafiğin $y = c$ yatay doğrusuyla kesiştiği noktaların birinci koordinatlarıdır. Bundan cetvelle yapılan bir test çıkar.
 
 ::: theorem thm:finv-horizontal-line (Yatay doğru testi)
-Bir $f$ fonksiyonu, ancak ve ancak her yatay doğru $f$'nin grafiğiyle en çok bir noktada kesişirse bire birdir.
+Bir $f$ fonksiyonu, ancak ve ancak her yatay doğru $f$'nin grafiğiyle en çok bir noktada kesişirse birebirdir.
 :::
 
 ::: proof
-$f$ bire bir olsun ve $y = c$ doğrusu grafikle $(x_1, c)$ ve $(x_2, c)$ noktalarında kesişsin. O zaman $f(x_1) = c = f(x_2)$ olur, dolayısıyla $x_1 = x_2$ ve iki nokta aynıdır.
+$f$ birebir olsun ve $y = c$ doğrusu grafikle $(x_1, c)$ ve $(x_2, c)$ noktalarında kesişsin. O zaman $f(x_1) = c = f(x_2)$ olur, dolayısıyla $x_1 = x_2$ ve iki nokta aynıdır.
 
 Tersine, her yatay doğru grafikle en çok bir noktada kesişsin ve $f(x_1) = f(x_2) = c$ olsun. $(x_1, c)$ ve $(x_2, c)$ noktaları grafik üzerinde ve $y = c$ doğrusu üzerindedir. Bu yüzden aynı noktadır ve $x_1 = x_2$ olur.
 :::
 
-@thm:dom-vertical-line teoremindeki düşey doğru testi, bir eğrinin bir fonksiyonun grafiği olup olmadığına karar verir. Yatay doğru testi ise bir fonksiyonun bire bir olup olmadığına karar verir. @fig:finv-hline her iki durumu gösteriyor. Her yatay doğru $y = x^3$ grafiğiyle yalnızca bir kez kesişir. $y = 4$ doğrusu $y = x^2$ parabolüyle $x = -2$ ve $x = 2$ noktalarında iki kez kesişir.
+@thm:dom-vertical-line teoremindeki düşey doğru testi, bir eğrinin bir fonksiyonun grafiği olup olmadığına karar verir. Yatay doğru testi ise bir fonksiyonun birebir olup olmadığına karar verir. @fig:finv-hline her iki durumu gösteriyor. Her yatay doğru $y = x^3$ grafiğiyle yalnızca bir kez kesişir. $y = 4$ doğrusu $y = x^2$ parabolüyle $x = -2$ ve $x = 2$ noktalarında iki kez kesişir.
 
 ::: figure fig:finv-hline {fig=s17-finv-hline width=1}
-(a) Her yatay doğru $y = x^3$ grafiğiyle bir kez kesişir, bu yüzden küp fonksiyonu bire birdir. (b) $y = 4$ doğrusu $y = x^2$ grafiğiyle $(-2, 4)$ ve $(2, 4)$ noktalarında kesişir, bu yüzden kare fonksiyonu bire bir değildir.
+(a) Her yatay doğru $y = x^3$ grafiğiyle bir kez kesişir, bu yüzden küp fonksiyonu birebirdir. (b) $y = 4$ doğrusu $y = x^2$ grafiğiyle $(-2, 4)$ ve $(2, 4)$ noktalarında kesişir, bu yüzden kare fonksiyonu birebir değildir.
 :::
 
 ## Artan ve azalan fonksiyonlar
@@ -78,8 +78,8 @@ $0 \le x_1 < x_2$ olsun. O zaman $x_2^2 - x_1^2 = (x_2 - x_1)(x_2 + x_1)$ olur. 
 $x_1 < x_2 \le 0$ olsun. O zaman $-x_1 > -x_2 \ge 0$ olur ve ilk paragraf $(-x_2)^2 < (-x_1)^2$ verir, yani $x_2^2 < x_1^2$.
 :::
 
-::: proposition prop:finv-monotone (Artan fonksiyonlar bire birdir)
-Tanım kümesi üzerinde artan bir fonksiyon bire birdir. Tanım kümesi üzerinde azalan bir fonksiyon da bire birdir.
+::: proposition prop:finv-monotone (Artan fonksiyonlar birebirdir)
+Tanım kümesi üzerinde artan bir fonksiyon birebirdir. Tanım kümesi üzerinde azalan bir fonksiyon da birebirdir.
 :::
 
 ::: proof
@@ -87,17 +87,17 @@ $f$ artan olsun ve $x_1 \ne x_2$ tanım kümesinde olsun. Bunlardan biri daha k�
 :::
 
 ::: example ex:finv-sum-increasing (Artan fonksiyonların toplamı)
-$f(x) = x^3 + x$ fonksiyonunun bire bir olduğunu gösterin.
+$f(x) = x^3 + x$ fonksiyonunun birebir olduğunu gösterin.
 
-$x_1 < x_2$ olsun. @prop:finv-cube ispatındaki gibi $x_2^3 - x_1^3 = (x_2 - x_1)(x_1^2 + x_1 x_2 + x_2^2)$ olur. Birinci çarpan pozitiftir. İkinci çarpan da pozitiftir, çünkü yalnızca $x_1 = x_2 = 0$ iken 0 olur. Bu yüzden $x_1^3 < x_2^3$ olur ve küp fonksiyonu artandır. Ayrıca $x_1 < x_2$'dir. İki eşitsizliği toplayın: $x_1^3 + x_1 < x_2^3 + x_2$. Demek ki $f$ artandır ve @prop:finv-monotone gereğince bire birdir.
+$x_1 < x_2$ olsun. @prop:finv-cube ispatındaki gibi $x_2^3 - x_1^3 = (x_2 - x_1)(x_1^2 + x_1 x_2 + x_2^2)$ olur. Birinci çarpan pozitiftir. İkinci çarpan da pozitiftir, çünkü yalnızca $x_1 = x_2 = 0$ iken 0 olur. Bu yüzden $x_1^3 < x_2^3$ olur ve küp fonksiyonu artandır. Ayrıca $x_1 < x_2$'dir. İki eşitsizliği toplayın: $x_1^3 + x_1 < x_2^3 + x_2$. Demek ki $f$ artandır ve @prop:finv-monotone gereğince birebirdir.
 :::
 
-::: pitfall pit:finv-monotone-converse (Bire bir ama artan değil)
-@prop:finv-monotone önermesinin karşıtı yanlıştır. $x \ne 0$ olmak üzere $h(x) = \frac1x$ fonksiyonu, @ex:finv-test içindeki aynı gerekçeyle bire birdir. $(-\infty, 0)$ üzerinde ve $(0, \infty)$ üzerinde azalandır. Ama bütün tanım kümesi üzerinde azalan değildir: $-1 < 1$ ve $h(-1) = -1 < 1 = h(1)$. Artan da değildir, çünkü $1 < 2$ ve $h(1) > h(2)$.
+::: pitfall pit:finv-monotone-converse (Birebir ama artan değil)
+@prop:finv-monotone önermesinin karşıtı yanlıştır. $x \ne 0$ olmak üzere $h(x) = \frac1x$ fonksiyonu, @ex:finv-test içindeki aynı gerekçeyle birebirdir. $(-\infty, 0)$ üzerinde ve $(0, \infty)$ üzerinde azalandır. Ama bütün tanım kümesi üzerinde azalan değildir: $-1 < 1$ ve $h(-1) = -1 < 1 = h(1)$. Artan da değildir, çünkü $1 < 2$ ve $h(1) > h(2)$.
 :::
 
 ::: check chk:finv-one-to-one
-1. Bu fonksiyonlardan hangileri bire birdir? Bir ispat ya da aynı çıktıyı veren iki girdi verin: $5 - 3x$, $x^2 - 2x$, $\frac{2}{x + 4}$ ve $|x - 1|$.
-2. $a \ne 0$ olmak üzere $y = ax^2 + bx + c$ parabolünün $\mathbb{R}$ üzerinde neden hiçbir zaman bire bir olmadığını yatay doğru testiyle açıklayın.
+1. Bu fonksiyonlardan hangileri birebirdir? Bir ispat ya da aynı çıktıyı veren iki girdi verin: $5 - 3x$, $x^2 - 2x$, $\frac{2}{x + 4}$ ve $|x - 1|$.
+2. $a \ne 0$ olmak üzere $y = ax^2 + bx + c$ parabolünün $\mathbb{R}$ üzerinde neden hiçbir zaman birebir olmadığını yatay doğru testiyle açıklayın.
 3. $f(x) = (x - 2)^2$ fonksiyonunun $[2, \infty)$ üzerinde artan olduğunu gösterin.
 :::

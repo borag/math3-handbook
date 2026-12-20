@@ -29,7 +29,7 @@ Sonlu bir $A$ kümesinin $n$ elemanı varsa $\mathcal{P}(A)$'nın $2^n$ elemanı
 :::
 
 ::: proof
-$A = \{a_1, a_2, \dots, a_n\}$ yazalım ve bütün $a_i$ farklı olsun. $A$'nın bir $S$ alt kümesini seçmek için $n$ soruyu yanıtlarız: $a_1$, $S$'de mi? $a_2$, $S$'de mi? Böyle $a_n$'ye kadar devam eder. Her sorunun iki yanıtı vardır: evet ya da hayır. Bu yüzden $2 \cdot 2 \cdots 2 = 2^n$ yanıt listesi vardır. Her yanıt listesi bir alt küme verir: yanıtı evet olan $a_i$'lerin kümesi. İki farklı liste farklı alt kümeler verir, çünkü bir $a_i$ için yanıtları farklıdır ve bu durumda $a_i$ alt kümelerden birindedir, ötekinde değildir. Her alt küme bir listeden gelir: kendi yanıtlarının listesinden. Böylece alt kümeler listelerle bire bir eşleşir ve $2^n$ tanedir.
+$A = \{a_1, a_2, \dots, a_n\}$ yazalım ve bütün $a_i$ farklı olsun. $A$'nın bir $S$ alt kümesini seçmek için $n$ soruyu yanıtlarız: $a_1$, $S$'de mi? $a_2$, $S$'de mi? Böyle $a_n$'ye kadar devam eder. Her sorunun iki yanıtı vardır: evet ya da hayır. Bu yüzden $2 \cdot 2 \cdots 2 = 2^n$ yanıt listesi vardır. Her yanıt listesi bir alt küme verir: yanıtı evet olan $a_i$'lerin kümesi. İki farklı liste farklı alt kümeler verir, çünkü bir $a_i$ için yanıtları farklıdır ve bu durumda $a_i$ alt kümelerden birindedir, ötekinde değildir. Her alt küme bir listeden gelir: kendi yanıtlarının listesinden. Böylece alt kümeler listelerle birebir eşleşir ve $2^n$ tanedir.
 :::
 
 ::: lean prop:sets-power-set-size

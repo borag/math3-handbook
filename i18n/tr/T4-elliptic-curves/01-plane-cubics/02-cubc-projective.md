@@ -10,7 +10,7 @@ $y^2 = x^3 - 2$ eğrisi üzerinde $x = 3$ doğrusunun üçüncü noktasını bul
 
 ## Orijinden geçen doğrular
 
-A1, bir $(x, y)$ noktasını bir çarpana kadar $(x, y, 1)$ homojen koordinatlarıyla tanımladı (@def:homogeneous-coordinates). Yeni fikir, $K^3$ uzayının orijininden geçen bütün doğruları nokta olarak almaktır. Buna $z = 0$ düzlemindeki doğrular da dahildir.
+A1, bir $(x, y)$ noktasını bir çarpan farkıyla $(x, y, 1)$ homojen koordinatlarıyla tanımladı (@def:homogeneous-coordinates). Yeni fikir, $K^3$ uzayının orijininden geçen bütün doğruları nokta olarak almaktır. Buna $z = 0$ düzlemindeki doğrular da dahildir.
 
 ::: definition def:cubc-projective-plane (Projektif düzlem)
 $K$ bir cisim olsun. $K^3$ uzayının 1 boyutlu alt uzaylarından oluşan $\mathbb{P}^2(K)$ kümesine $K$ üzerindeki projektif düzlem denir; bu, **cisim üzerinde projektif düzlem** (projective plane over a field) kavramıdır. Sıfırdan farklı bir $p = (x, y, z)$ vektörünün gerdiği alt uzay $[p] = [x : y : z]$ diye yazılır ve $x$, $y$, $z$ onun homojen koordinatlarıdır. $\mathbb{P}^2(K)$ içindeki bir doğru, $K^3$ uzayının 2 boyutlu bir alt uzayında bulunan noktaların kümesidir. Yani bir $(a, b, c) \neq (0, 0, 0)$ için $aX + bY + cZ = 0$ koşulunu sağlayan $[x : y : z]$ noktalarının kümesidir.
@@ -22,7 +22,7 @@ Birbirinden farklı iki $[p]$ ve $[q]$ noktası 2 boyutlu bir alt uzay gerer. Bu
 
 ## Afin düzlem ve sonsuzdaki doğru
 
-$z \neq 0$ olan bir $[x : y : z]$ noktası $[x/z : y/z : 1]$ noktasına eşittir. Bu yüzden $(x, y) \mapsto [x : y : 1]$ dönüşümü, $K^2$ kümesinden $z \neq 0$ olan noktalara, yani afin haritaya giden bire bir örten bir dönüşümdür; afin haritayı $K^2$ ile özdeşleriz. Diğer noktalar $Z = 0$ doğrusunu, yani sonsuzdaki doğruyu oluşturur. Bu doğrunun $[x : y : 0]$ noktaları sonsuzdaki noktalardır (@fig:cubc-chart).
+$z \neq 0$ olan bir $[x : y : z]$ noktası $[x/z : y/z : 1]$ noktasına eşittir. Bu yüzden $(x, y) \mapsto [x : y : 1]$ dönüşümü, $K^2$ kümesinden $z \neq 0$ olan noktalara, yani afin haritaya giden birebir örten bir dönüşümdür; afin haritayı $K^2$ ile özdeşleriz. Diğer noktalar $Z = 0$ doğrusunu, yani sonsuzdaki doğruyu oluşturur. Bu doğrunun $[x : y : 0]$ noktaları sonsuzdaki noktalardır (@fig:cubc-chart).
 
 ::: figure fig:cubc-chart {fig=t4-cubc-chart width=0.8}
 $\mathbb{R}^3$ uzayının $y = 0$ düzlemiyle kesiti. Orijinden geçen her doğru projektif düzlemin bir noktasıdır. Yatay olmayan bir doğru $z = 1$ haritasını bir noktada keser; örneğin $[1 : 0 : 2] = (1/2, 0)$ ve $[-3 : 0 : 2] = (-3/2, 0)$. Yatay $z = 0$ doğrusu haritayı hiçbir yerde kesmez: o, sonsuzdaki $[1 : 0 : 0]$ noktasıdır. Birim çember her doğruyu zıt iki noktada keser.
@@ -51,7 +51,7 @@ $\mathbb{P}^2(\mathbb{F}_2)$ düzleminin yedi noktası ve yedi doğrusu. Altı d
 ## Homojen polinomlar ve eğriler
 
 ::: definition def:cubc-projective-curve (Projektif düzlem eğrisi)
-$K[X, Y, Z]$ içinde $d$ dereceli bir **homojen polinom** (homogeneous polynomial), $i + j + k = d$ olan $cX^iY^jZ^k$ tek terimlilerinin sıfırdan farklı bir toplamıdır. $K$ üzerinde $d \geq 1$ dereceli bir $C$ **projektif düzlem eğrisi** (projective plane curve), $d$ dereceli bir $F$ homojen polinomuyla, $K$ içindeki sıfırdan farklı bir çarpana kadar verilir. $K$'yi içeren bir $L$ cismi için $C$'nin $L$ üzerindeki noktaları, $F(x, y, z) = 0$ olan $[x : y : z] \in \mathbb{P}^2(L)$ noktalarından oluşan $C(L)$ kümesidir. Derecesi 1 olan bir eğriye doğru, derecesi 2 olan bir eğriye konik, derecesi 3 olan bir eğriye **düzlem kübiği** (plane cubic) denir.
+$K[X, Y, Z]$ içinde $d$ dereceli bir **homojen polinom** (homogeneous polynomial), $i + j + k = d$ olan $cX^iY^jZ^k$ tek terimlilerinin sıfırdan farklı bir toplamıdır. $K$ üzerinde $d \geq 1$ dereceli bir $C$ **projektif düzlem eğrisi** (projective plane curve), $d$ dereceli bir $F$ homojen polinomuyla, $K$ içindeki sıfırdan farklı bir çarpan farkıyla verilir. $K$'yi içeren bir $L$ cismi için $C$'nin $L$ üzerindeki noktaları, $F(x, y, z) = 0$ olan $[x : y : z] \in \mathbb{P}^2(L)$ noktalarından oluşan $C(L)$ kümesidir. Derecesi 1 olan bir eğriye doğru, derecesi 2 olan bir eğriye konik, derecesi 3 olan bir eğriye **düzlem kübiği** (plane cubic) denir.
 :::
 
 $F(\lambda x, \lambda y, \lambda z) = \lambda^d F(x, y, z)$ olduğundan $F(x, y, z) = 0$ koşulu koordinatların seçimine bağlı değildir. Bunu $C : F = 0$ diye yazarız.

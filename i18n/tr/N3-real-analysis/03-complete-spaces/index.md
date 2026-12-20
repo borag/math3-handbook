@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $B(X)$, $C[a, b]$, $\ell^2$ ve $\ell^\infty$ uzaylarının tam olduğunu, $L^1$ uzaklığıyla $C[a, b]$ uzayının tam olmadığını ispatlamak;
 - bir nokta bulmak için tam bir uzayda iç içe kapalı kümeleri kullanmak;
 - bir metrik uzayın tamlamasını Cauchy dizilerinin sınıflarından kurmak ve düzgün sürekli dönüşümleri ona genişletmek;
-- $p$-adik sayılarda bir karekökün rakamlarını hesaplamak.
+- $p$-adik sayılarda bir karekökün basamaklarını hesaplamak.
 
 ## Ön koşullar
 

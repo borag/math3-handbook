@@ -53,8 +53,8 @@ Altı arkadaşın her biri adını bir karta yazıyor, sonra her biri rastgele b
 :::
 
 ::: exercise exr:ie-digit-strings {level=2}
-1. 6 ondalık rakamdan oluşan kaç dizgi 1, 2 ve 3 rakamlarının her birini en az bir kez içerir?
-2. Kaç dizgi 1, 2 ve 3 rakamlarından en az birini içerir?
+1. 6 ondalık basamaktan oluşan kaç dizgi 1, 2 ve 3 basamaklarının her birini en az bir kez içerir?
+2. Kaç dizgi 1, 2 ve 3 basamaklarından en az birini içerir?
 :::
 
 ::: exercise exr:ie-surjection-small {level=2}

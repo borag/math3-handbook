@@ -45,8 +45,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cmpl-reals-padics
-1. $|182 - 57|_5 = |125|_5 = 5^{-3}$. $\xi$ kökü $57$ ile ilk üç rakamda, yani $2, 1, 2$ rakamlarında uyuşur ve sonraki rakamı $1$'dir. Bu yüzden $\xi - 57 = 5^3 + \cdots$ ve $|\xi - 57|_5 = 5^{-3}$ olur.
-2. $2, 2, 2, \dots$ rakamları $s_n = 3^n - 1 \to -1$ verir. $1, 0, 1, 0, \dots$ rakamları $\sum_k 9^k$ verir. Bu, $|9|_3 < 1$ olan bir geometrik seridir ve toplamı $1/(1 - 9) = -\tfrac18$'dir.
+1. $|182 - 57|_5 = |125|_5 = 5^{-3}$. $\xi$ kökü $57$ ile ilk üç basamakta, yani $2, 1, 2$ basamaklarında uyuşur ve sonraki basamağı $1$'dir. Bu yüzden $\xi - 57 = 5^3 + \cdots$ ve $|\xi - 57|_5 = 5^{-3}$ olur.
+2. $2, 2, 2, \dots$ basamakları $s_n = 3^n - 1 \to -1$ verir. $1, 0, 1, 0, \dots$ basamakları $\sum_k 9^k$ verir. Bu, $|9|_3 < 1$ olan bir geometrik seridir ve toplamı $1/(1 - 9) = -\tfrac18$'dir.
 3. $x_1 = 3$: $c = 2$ ve $2x \equiv 1$, bu yüzden $t = -2 \equiv 3$ ve $x_2 = 18$ olur. Sonra $18^2 + 1 = 325 = 25 \cdot 13$, $2 \cdot 18 \equiv 1$, $t = -13 \equiv 2$ ve $x_3 = 68$ bulunur. Gerçekten $68 = 125 - 57$.
 :::
 
@@ -71,7 +71,7 @@ reviewed_by: ""
 
 ::: solution exr:cmpl-open-interval
 1. $1/n$ dizisi, $(0, 1)$ içinde limiti olmayan bir Cauchy dizisidir, çünkü $\mathbb{R}$ içindeki limiti $0$ dışarıdadır.
-2. $\varphi$ fonksiyonu artandır, bu yüzden bire birdir ve $d'$, @ex:ms-metric-from-injection içindeki gibi bir metriktir. $\varphi$, $\mathbb{R}$ üzerine bire bir örtendir ve $((0, 1), d')$ uzayından $\mathbb{R}$ üzerine bir izometridir. $(x_n)$ dizisi $d'$ için bir Cauchy dizisiyse, $(\varphi(x_n))$ dizisi $\mathbb{R}$ içinde bir $y$ limitine sahip bir Cauchy dizisidir ve $d'$ için $x_n \to \varphi^{-1}(y)$ olur.
+2. $\varphi$ fonksiyonu artandır, bu yüzden birebirdir ve $d'$, @ex:ms-metric-from-injection içindeki gibi bir metriktir. $\varphi$, $\mathbb{R}$ üzerine birebir örtendir ve $((0, 1), d')$ uzayından $\mathbb{R}$ üzerine bir izometridir. $(x_n)$ dizisi $d'$ için bir Cauchy dizisiyse, $(\varphi(x_n))$ dizisi $\mathbb{R}$ içinde bir $y$ limitine sahip bir Cauchy dizisidir ve $d'$ için $x_n \to \varphi^{-1}(y)$ olur.
 3. Olağan metrikte $(0, 1)$ içinde $x_n \to x$ olsun. $\varphi$ sürekli olduğundan $\varphi(x_n) \to \varphi(x)$ olur, bu yüzden $d'$ için $x_n \to x$ bulunur. Tersine, $\varphi(x_n) \to \varphi(x)$ ise ters fonksiyon $\varphi^{-1}(y) = \tfrac12 + \tfrac1\pi \arctan y$ sürekli olduğundan $x_n = \varphi^{-1}(\varphi(x_n)) \to x$ olur. İki metriğin yakınsak dizileri aynıdır, bu yüzden @prop:mtop-equivalent-same-open gereğince denktirler.
 :::
 
@@ -90,7 +90,7 @@ $(x^{(n)})$, $\ell^1$ içinde bir Cauchy dizisi olsun. $|x^{(n)}_k - x^{(m)}_k| 
 :::
 
 ::: solution exr:cmpl-cauchy-metric-dependence
-1. $n \mapsto 1/n$ dönüşümü bire birdir, bu yüzden $d$ bir metriktir. $n$ merkezli ve $\tfrac1n - \tfrac{1}{n+1}$ yarıçaplı yuvar $\{n\}$'dir. Yani her küme açık yuvarların birleşimidir ve her küme açıktır.
+1. $n \mapsto 1/n$ dönüşümü birebirdir, bu yüzden $d$ bir metriktir. $n$ merkezli ve $\tfrac1n - \tfrac{1}{n+1}$ yarıçaplı yuvar $\{n\}$'dir. Yani her küme açık yuvarların birleşimidir ve her küme açıktır.
 2. $m, n \ge N$ için $d(m, n) = |1/m - 1/n| < 1/N$ olur, bu yüzden $(n)$ bir Cauchy dizisidir. Bir $k$ limiti için $|1/n - 1/k| \to 0$ gerekirdi, ama bu $1/k > 0$ sayısına yakınsar. Ayrık metrik, @ex:cmpl-cauchy-examples örneğinin 2. maddesi gereğince $\mathbb{N}$'yi tam yapar.
 3. $n \mapsto 1/n$ dönüşümü, $(\mathbb{N}, d)$ uzayından $\{ 1/n \}$ kümesi üzerine bir izometrik gömmedir ve bu küme, tam $\{0\} \cup \{ 1/n \}$ uzayında yoğundur. Yani bu uzay, tek yeni noktası $0$ olan bir tamlamadır.
 :::
@@ -113,9 +113,9 @@ example : CompleteSpace (Set.Icc (0 : ℝ) 1) :=
 :::
 
 ::: solution exr:cmpl-hensel-compute
-1. $2$ ile başlayan kök, en düşük rakam önce olmak üzere $2, 1, 2, 1, 3, 4, 2, 3, 0, 3, 2, 2, 0, 4, 1, 3, 2, 4, 0, 4$ rakamlarına sahiptir. Öbür kökün rakamları $3, 3, 2, 3, 1, 0, 2, 1, 4, 1, 2, 2, 4, 0, 3, 1, 2, 0, 4, 0$'dır.
-2. İlk rakamların toplamı $5$ eder, bu $0$ bırakır ve $1$ elde verir. Sonraki her yerde iki rakam ve eldenin toplamı $5$ eder; $1 + 3 + 1$ ve $2 + 2 + 1$ bunu gösterir. Yani toplam $5^{20}$ modülünde $0$'dır ve $\xi + (-\xi)$ için böyle olması gerekir.
-3. $x_1 = 3$ için 7 tabanındaki rakamlar $3, 1, 2, 6, 1, 2, 1, 2, 4, 6, 6, 2, 1, 1, 0$'dır. $x_1 = 4$ için $4, 5, 4, 0, 5, 4, 5, 4, 2, 0, 0, 4, 5, 5, 6$'dır.
+1. $2$ ile başlayan kök, en düşük basamak önce olmak üzere $2, 1, 2, 1, 3, 4, 2, 3, 0, 3, 2, 2, 0, 4, 1, 3, 2, 4, 0, 4$ basamaklarına sahiptir. Öbür kökün basamakları $3, 3, 2, 3, 1, 0, 2, 1, 4, 1, 2, 2, 4, 0, 3, 1, 2, 0, 4, 0$'dır.
+2. İlk basamakların toplamı $5$ eder, bu $0$ bırakır ve $1$ elde verir. Sonraki her yerde iki basamak ve eldenin toplamı $5$ eder; $1 + 3 + 1$ ve $2 + 2 + 1$ bunu gösterir. Yani toplam $5^{20}$ modülünde $0$'dır ve $\xi + (-\xi)$ için böyle olması gerekir.
+3. $x_1 = 3$ için 7 tabanındaki basamaklar $3, 1, 2, 6, 1, 2, 1, 2, 4, 6, 6, 2, 1, 1, 0$'dır. $x_1 = 4$ için $4, 5, 4, 0, 5, 4, 5, 4, 2, 0, 0, 4, 5, 5, 6$'dır.
 :::
 
 ::: solution exr:cmpl-completion-details
@@ -131,7 +131,7 @@ $(x_n)$ bir Cauchy dizisi olsun ve $F_n$, $T_n = \{ x_m : m \ge n \}$ kümesinin
 
 ::: solution exr:cmpl-squares-qp
 1. $\mathbb{Q}_3$ içinde $\xi^2 = -1$ olsun. O zaman $|\xi|_3^2 = 1$, yani $|\xi|_3 = 1$ olur. $|q - \xi|_3 < \tfrac13$ olacak biçimde bir rasyonel $q$ seçin. O zaman $|q|_3 = 1$ olur, yani $3 \nmid a$ ve $3 \nmid b$ olmak üzere $q = a/b$ yazılır ve $|q^2 + 1|_3 = |(q - \xi)(q + \xi)|_3 < \tfrac13$ olur. $xb \equiv a \pmod 3$ olan bir $x$ tam sayısı seçin. O zaman $3$, $a^2 + b^2$'yi ve dolayısıyla $x^2 + 1$'i böler. Ama $x^2 \equiv 0$ ya da $1$ (mod $3$) olur, yani $x^2 + 1 \equiv 1$ ya da $2$ bulunur. Bu bir çelişkidir.
-2. $6 \equiv 1 = 1^2 \pmod 5$ ve $5 \nmid 2$ olduğundan @prop:cmpl-hensel-five içindeki yükseltme işler. $x_1 = 1$ ile $x_2 = 16$ ve $x_3 = 16$ bulunur, yani ilk rakamlar $1, 3, 0$'dır.
+2. $6 \equiv 1 = 1^2 \pmod 5$ ve $5 \nmid 2$ olduğundan @prop:cmpl-hensel-five içindeki yükseltme işler. $x_1 = 1$ ile $x_2 = 16$ ve $x_3 = 16$ bulunur, yani ilk basamaklar $1, 3, 0$'dır.
 3. $\eta^2 = -1$ olsun. O zaman $(\eta - \xi)(\eta + \xi) = \eta^2 - \xi^2 = 0$ olur ve $\mathbb{Q}_5$ bir cisimdir, bu yüzden $\eta = \xi$ ya da $\eta = -\xi$ olur. $\xi \ne 0$ ve $2 \xi \ne 0$ olduğundan iki kök farklıdır.
 4. $1 - p \equiv 1 = 1^2 \pmod p$ ve $p \nmid 2$ olur. @prop:cmpl-hensel-five içindeki gibi, $t$ değerini $c + 2x t \equiv 0 \pmod p$ koşulundan seçerek yükseltmek, $\mathbb{Q}_p$ içinde $x^2 = 1 - p$ denkleminin bir $\eta$ kökünü verir. Sıralı bir cisimde her kare en az $0$'dır. Ayrıca $1 > 0$ olduğundan her pozitif tam sayı pozitiftir ve $1 - p = -(p - 1) < 0$ olur. Yani $\mathbb{Q}_p$ üzerinde onu sıralı cisim yapan bir sıralama yoktur.
 :::
@@ -144,8 +144,8 @@ $(x_n)$ bir Cauchy dizisi olsun ve $F_n$, $T_n = \{ x_m : m \ge n \}$ kümesinin
 :::
 
 ::: solution exr:cmpl-completion-examples
-1. $\mathbb{Z}_2$ kümesi, kapalı bir yuvar olarak $\mathbb{Q}_2$ içinde kapalıdır, bu yüzden tamdır. Her $\xi$ elemanı, $|q|_2 \le 1$ olan, yani paydaları $b$ tek olan rasyonellerin limitidir. Böyle $q = a/b$ ve her $k$ için $xb \equiv a \pmod{2^k}$ olan bir $x$ tam sayısı vardır ve $|q - x|_2 \le 2^{-k}$ olur. Yani $\mathbb{Z}$, $\mathbb{Z}_2$ içinde yoğundur ve $\mathbb{Z}_2$, $\mathbb{Z}$'nin tamlamasıdır. Rakamlara gelince, $\xi$'ye $2^{-k}$ içinde yaklaşan tam sayılar $2^k$ modülünde tek bir sınıf oluşturur ve $c_0, \dots, c_{k-1}$ rakamları, bu sınıfın negatif olmayan en küçük üyesinin ikili rakamlarıdır. Bunlar farklı $k$ değerleri için uyuşur, bu yüzden toplamı $\xi$ olan tek bir seri tanımlarlar. İki farklı rakam serisi ilk kez bir $k$ yerinde ayrılır, bu yüzden toplamları mutlak değeri $2^{-k}$ olan bir elemanla farklıdır.
-2. $3 \cdot 11 = 33 \equiv 1 \pmod{32}$ ve $3 \cdot 43 = 129 \equiv 1 \pmod{128}$. Rakamlar $1, 1, 0, 1, 0, 1, 0, 1, \dots$ olur ve gerçekten $1 + 2 + 2^3 + 2^5 + \cdots = 1 + 2/(1 - 4) = \tfrac13$. Payda $3$ tektir, bu yüzden $|\tfrac13|_2 = 1$.
+1. $\mathbb{Z}_2$ kümesi, kapalı bir yuvar olarak $\mathbb{Q}_2$ içinde kapalıdır, bu yüzden tamdır. Her $\xi$ elemanı, $|q|_2 \le 1$ olan, yani paydaları $b$ tek olan rasyonellerin limitidir. Böyle $q = a/b$ ve her $k$ için $xb \equiv a \pmod{2^k}$ olan bir $x$ tam sayısı vardır ve $|q - x|_2 \le 2^{-k}$ olur. Yani $\mathbb{Z}$, $\mathbb{Z}_2$ içinde yoğundur ve $\mathbb{Z}_2$, $\mathbb{Z}$'nin tamlamasıdır. Basamaklara gelince, $\xi$'ye $2^{-k}$ içinde yaklaşan tam sayılar $2^k$ modülünde tek bir sınıf oluşturur ve $c_0, \dots, c_{k-1}$ basamakları, bu sınıfın negatif olmayan en küçük üyesinin ikili basamaklarıdır. Bunlar farklı $k$ değerleri için uyuşur, bu yüzden toplamı $\xi$ olan tek bir seri tanımlarlar. İki farklı basamak serisi ilk kez bir $k$ yerinde ayrılır, bu yüzden toplamları mutlak değeri $2^{-k}$ olan bir elemanla farklıdır.
+2. $3 \cdot 11 = 33 \equiv 1 \pmod{32}$ ve $3 \cdot 43 = 129 \equiv 1 \pmod{128}$. Basamaklar $1, 1, 0, 1, 0, 1, 0, 1, \dots$ olur ve gerçekten $1 + 2 + 2^3 + 2^5 + \cdots = 1 + 2/(1 - 4) = \tfrac13$. Payda $3$ tektir, bu yüzden $|\tfrac13|_2 = 1$.
 3. $\mathbb{Q} \cap [0, 1]$, tam $[0, 1]$ uzayında yoğundur. Gerçek katsayılı bir polinom, $[0, 1]$ üzerinde rasyonel katsayılı polinomların düzgün limitidir, çünkü $|\sum (a_k - q_k) x^k| \le \sum |a_k - q_k|$ olur. @thm:weierstrass-approximation ile birlikte, rasyonel katsayılı polinomlar tam $C[0, 1]$ uzayında yoğundur.
 :::
 
@@ -159,5 +159,5 @@ $(x_n)$ bir Cauchy dizisi olsun ve $F_n$, $T_n = \{ x_m : m \ge n \}$ kümesinin
 1. Bir polinomun $x$ noktasındaki açılımıyla, tam sayı katsayılı bir $Q$ polinomu için $P(x + h) = P(x) + h P'(x) + h^2 Q(x, h)$ olur. $h = t p^k$ için son terim $p^{2k}$ ile bölünür ve $2k \ge k + 1$.
 2. $P(x_k) = p^k c$ ve $x_k \equiv x_1 \pmod p$ olsun, yani $P'(x_k) \equiv P'(x_1) \not\equiv 0 \pmod p$. $c + t P'(x_k) \equiv 0 \pmod p$ olacak biçimde $t$ seçin ve $x_{k+1} = x_k + t p^k$ alın. Madde 1 gereğince $P(x_{k+1}) \equiv p^k (c + t P'(x_k)) \equiv 0 \pmod{p^{k+1}}$ olur. Dizi @prop:cmpl-geometric-steps gereğince bir Cauchy dizisidir ve $P(\xi)$, $0$'a yakınsayan $P(x_k)$ değerlerinin limitidir.
 3. $\eta \equiv x_1 \pmod p$ olan, $\mathbb{Z}_p$ içindeki başka bir kök olsun ve $\eta \ne \xi$ varsayın. $|R|_p \le 1$ olmak üzere $P(\eta) - P(\xi) = (\eta - \xi)\big(P'(\xi) + (\eta - \xi) R\big)$ yazın. Sol taraf $0$'dır. $|P'(\xi)|_p = 1$ ve $|\eta - \xi|_p < 1$ olduğundan ikinci çarpanın mutlak değeri $1$'dir. Yani $\eta - \xi = 0$ olur ve bu bir çelişkidir.
-4. Fermat'nın küçük teoremi gereğince her $x_1 \in \{1, \dots, p - 1\}$, $p$ modülünde $x^{p-1} - 1$'in köküdür ve $P'(x_1) = (p - 1) x_1^{p-2} \not\equiv 0$ olur. Yani her biri $\mathbb{Z}_p$ içinde bir köke yükselir ve ilk rakamları farklı olduğundan $p - 1$ kök birbirinden farklıdır.
+4. Fermat'nın küçük teoremi gereğince her $x_1 \in \{1, \dots, p - 1\}$, $p$ modülünde $x^{p-1} - 1$'in köküdür ve $P'(x_1) = (p - 1) x_1^{p-2} \not\equiv 0$ olur. Yani her biri $\mathbb{Z}_p$ içinde bir köke yükselir ve ilk basamakları farklı olduğundan $p - 1$ kök birbirinden farklıdır.
 :::

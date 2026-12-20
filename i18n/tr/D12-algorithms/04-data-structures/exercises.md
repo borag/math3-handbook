@@ -23,7 +23,7 @@ Bir arama ağacının her düğümü ebeveynine bir bağ tutsun. Successor($x$) 
 :::
 
 ::: exercise exr:dst-catalan {level=2}
-$1, \dots, n$ anahtarları üzerindeki ikili arama ağaçlarının, $n$ düğümlü ikili ağaçlarla bire bir karşılık geldiğini gösterin. @prop:tree-binary-count sonucundan bunların sayısının $C_n = \frac{1}{n+1}\binom{2n}{n}$ olduğunu çıkarın. $n = 3$ için beş ağacı sıralayın ve her birini veren ekleme sıralarının sayısını bulun.
+$1, \dots, n$ anahtarları üzerindeki ikili arama ağaçlarının, $n$ düğümlü ikili ağaçlarla birebir karşılık geldiğini gösterin. @prop:tree-binary-count sonucundan bunların sayısının $C_n = \frac{1}{n+1}\binom{2n}{n}$ olduğunu çıkarın. $n = 3$ için beş ağacı sıralayın ve her birini veren ekleme sıralarının sayısını bulun.
 :::
 
 ::: exercise exr:dst-d-ary {level=2}

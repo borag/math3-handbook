@@ -49,22 +49,22 @@ Demek ki hiçbir kare $4j + 2$ veya $4j + 3$ biçiminde değildir. Örneğin $4 
 
 Durum sayısı sonluysa her birini kontrol edebilirsiniz. Her durumun bir nesne ya da küçük bir nesne grubu olduğu ve her birini hesapla kontrol ettiğimiz, durumlara ayırarak yapılan ispata **tüketme yoluyla ispat** (proof by exhaustion) denir.
 
-::: example ex:pf-last-digit (Bir karenin son rakamı)
-İddia: hiçbir tam sayının karesi 2, 3, 7 veya 8 rakamıyla bitmez.
+::: example ex:pf-last-digit (Bir karenin son basamağı)
+İddia: hiçbir tam sayının karesi 2, 3, 7 veya 8 basamağıyla bitmez.
 
-$n = 10a + b$ yazın. Burada $b$, $n$'nin son rakamıdır ($n \ge 0$ için). O zaman
+$n = 10a + b$ yazın. Burada $b$, $n$'nin son basamağıdır ($n \ge 0$ için). O zaman
 $$ n^2 = 100a^2 + 20ab + b^2 = 10(10a^2 + 2ab) + b^2 , $$
-yani $n^2$ ile $b^2$ aynı son rakama sahiptir. $b$ için on durum vardır:
+yani $n^2$ ile $b^2$ aynı son basamağa sahiptir. $b$ için on durum vardır:
 
 | $b$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $b^2$ | 0 | 1 | 4 | 9 | 16 | 25 | 36 | 49 | 64 | 81 |
-| son rakam | 0 | 1 | 4 | 9 | 6 | 5 | 6 | 9 | 4 | 1 |
+| son basamak | 0 | 1 | 4 | 9 | 6 | 5 | 6 | 9 | 4 | 1 |
 
-Son rakamlar 0, 1, 4, 5, 6 ve 9'dur. Bunların hiçbiri 2, 3, 7 veya 8 değildir. Negatif bir $n$ için $n^2 = (-n)^2$ ve $-n > 0$ olur, bu yüzden önerme bütün tam sayılar için geçerlidir.
+Son basamaklar 0, 1, 4, 5, 6 ve 9'dur. Bunların hiçbiri 2, 3, 7 veya 8 değildir. Negatif bir $n$ için $n^2 = (-n)^2$ ve $-n > 0$ olur, bu yüzden önerme bütün tam sayılar için geçerlidir.
 :::
 
-İspatın on durumu vardır ve hepsi kontrol edilmiştir. Bu bir ispattır; açılıştaki kontrollerden farklıdır: burada durumlar bütün tam sayıları kapsar, çünkü her tam sayının son rakamı bu on rakamdan biridir. Bir bilgisayar, milyonlarca durumu olan bir tüketme yoluyla ispatı yapabilir. O zaman zor kısım, durumların bütün olasılıkları kapsadığını gösteren akıl yürütmedir.
+İspatın on durumu vardır ve hepsi kontrol edilmiştir. Bu bir ispattır; açılıştaki kontrollerden farklıdır: burada durumlar bütün tam sayıları kapsar, çünkü her tam sayının son basamağı bu on basamaktan biridir. Bir bilgisayar, milyonlarca durumu olan bir tüketme yoluyla ispatı yapabilir. O zaman zor kısım, durumların bütün olasılıkları kapsadığını gösteren akıl yürütmedir.
 
 ::: pitfall pit:pf-missing-case (Eksik kalan bir durum)
 “$x$ bir gerçek sayı olsun. $x > 0$ ise ... . $x < 0$ ise ... .” Bu ispat $x = 0$ durumunu unutuyor. Durumlara başlamadan önce, yukarıda @prop:even-or-odd ile yaptığımız gibi, bunların bütün olasılıkları neden kapsadığını yazın. Unuttuğunuz durum çoğu zaman önermenin doğru olmadığı durumdur.

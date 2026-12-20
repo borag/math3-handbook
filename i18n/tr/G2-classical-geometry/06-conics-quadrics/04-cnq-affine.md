@@ -8,10 +8,10 @@ reviewed_by: ""
 
 Bir afin dönüşüm düzlemi bir yönde uzatabilir. Bu yüzden bir çemberi istenen biçimdeki bir elipse çevirir ve Öklid normal biçimlerindeki $a$, $b$, $p$ sayıları anlamını yitirir. Geriye imza kalır; bu, Sylvester'in eylemsizlik yasasından gelir. Gerçek bir simetrik matrisin [[signature|imzasının]], ona kongrüent bir köşegen matristeki pozitif ve negatif elemanların sayıları olan $(n_+, n_-)$ ikilisi olduğunu hatırlayın (@def:form-signature).
 
-“$q$ bir çarpana kadar” ifadesindeki $\lambda$ çarpanı negatif olabilir ve $q \mapsto -q$ her iki imzada da $n_+$ ile $n_-$'nin yerini değiştirir. Bu yüzden normalleştiririz: $q$'nun işaretini, $A$ için $n_+ \ge n_-$ olacak şekilde seçeriz. $A$'da $n_+ = n_-$ ise $\hat A$ için de $n_+ \ge n_-$ olacak şekilde seçeriz. Bu işaret seçimiyle elde edilen iki imza, $q$'nun imza çiftini oluşturur. @eq:cnq-change ve @thm:form-sylvester gereğince, koordinatların afin değişimi bu çifti değiştirmez.
+“$q$ bir çarpan farkıyla” ifadesindeki $\lambda$ çarpanı negatif olabilir ve $q \mapsto -q$ her iki imzada da $n_+$ ile $n_-$'nin yerini değiştirir. Bu yüzden normalleştiririz: $q$'nun işaretini, $A$ için $n_+ \ge n_-$ olacak şekilde seçeriz. $A$'da $n_+ = n_-$ ise $\hat A$ için de $n_+ \ge n_-$ olacak şekilde seçeriz. Bu işaret seçimiyle elde edilen iki imza, $q$'nun imza çiftini oluşturur. @eq:cnq-change ve @thm:form-sylvester gereğince, koordinatların afin değişimi bu çifti değiştirmez.
 
 ::: theorem thm:cnq-affine-classification (Konikler için afin sınıflandırma)
-Her konik için, onu sıfırdan farklı bir çarpana kadar tablodaki dokuz konikten tek birine götüren bir afin dönüşüm vardır. İki konik ancak ve ancak imza çiftleri aynıysa aynı koniğe götürülür.
+Her konik için, onu sıfırdan farklı bir çarpan farkıyla tablodaki dokuz konikten tek birine götüren bir afin dönüşüm vardır. İki konik ancak ve ancak imza çiftleri aynıysa aynı koniğe götürülür.
 
 | Normal biçim | Ad | $A$'nın imzası | $\hat A$'nın imzası |
 | --- | --- | --- | --- |

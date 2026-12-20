@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gerçel sayılar üzerinde $d$ dereceli bir polinomun en çok $d$ kökü vardır. Bir asal modülünde de aynı sınır geçerlidir ve bu basit olgunun güçlü sonuçları vardır. Bileşik bir sayı modülünde ise sınır geçersizdir.
+Gerçek sayılar üzerinde $d$ dereceli bir polinomun en çok $d$ kökü vardır. Bir asal modülünde de aynı sınır geçerlidir ve bu basit olgunun güçlü sonuçları vardır. Bileşik bir sayı modülünde ise sınır geçersizdir.
 
 ::: definition def:zn-polynomial-congruence (Polinom denkliği)
 $n \geq 2$ olsun ve $f(x) = c_d x^d + \dots + c_1 x + c_0$ tam sayı katsayılı olsun. $f(x) \equiv 0 \pmod n$ biçimindeki bir denkliğe **polinom denkliği** (polynomial congruence) denir. Bu denkliğin $n$ modülündeki kökleri, $\mathbb{Z}/n\mathbb{Z}$'nin $f(x) = 0$ koşulunu sağlayan $x$ sınıflarıdır. $f$'nin $n$ modülündeki derecesi, $n \nmid c_k$ koşulunu sağlayan en büyük $k$ sayısıdır.
@@ -52,13 +52,13 @@ Bir $n \geq 2$ tam sayısı ancak ve ancak $(n - 1)! \equiv -1 \pmod n$ ise asal
 :::
 
 ::: proof
-Asal $n$ için teorem, yukarıdaki gibi @prop:zn-fermat-factor önermesinden çıkar. İkinci bir ispat şudur; @fig:zn-wilson-pairs içindeki resim onu $p = 13$ için gösterir. $p$ modülündeki her birimsel elemanı tersiyle eşleyin. Bir birimsel eleman $a^2 \equiv 1$ olduğunda, yani $p \mid (a - 1)(a + 1)$ olduğunda kendi kendisinin tersidir; bu yalnızca $a \equiv 1$ ve $a \equiv -1$ için olur. Diğer birimsel elemanlar, çarpımı 1 olan çiftlere ayrılır. Dolayısıyla $1, \dots, p - 1$ birimsel elemanlarının hepsinin çarpımı $1 \cdot (-1) = -1$'dir.
+Asal $n$ için teorem, yukarıdaki gibi @prop:zn-fermat-factor önermesinden çıkar. İkinci bir ispat şudur; @fig:zn-wilson-pairs içindeki resim onu $p = 13$ için gösterir. $p$ modülündeki her tersinir elemanı tersiyle eşleyin. Bir tersinir eleman $a^2 \equiv 1$ olduğunda, yani $p \mid (a - 1)(a + 1)$ olduğunda kendi kendisinin tersidir; bu yalnızca $a \equiv 1$ ve $a \equiv -1$ için olur. Diğer tersinir elemanlar, çarpımı 1 olan çiftlere ayrılır. Dolayısıyla $1, \dots, p - 1$ tersinir elemanlarının hepsinin çarpımı $1 \cdot (-1) = -1$'dir.
 
 Karşıtı için $n$ bileşik olsun: $1 < a < n$ olmak üzere $n = ab$. O zaman $a \leq n - 1$ olur, bu yüzden $a$, $(n - 1)!$ sayısını böler. $(n - 1)! \equiv -1 \pmod n$ olsaydı $a$, $(n - 1)! + 1$ sayısını da bölerdi ve böylece $a \mid 1$ olurdu. Bu yanlıştır, dolayısıyla $(n - 1)! \not\equiv -1$ olur.
 :::
 
 ::: figure fig:zn-wilson-pairs {fig=t1-zn-wilson-pairs width=0.45}
-13 modülündeki birimsel elemanlar bir saat üzerinde; birbirinin tersi olan her ikili bir kirişle birleştirilmiştir: $2 \cdot 7$, $3 \cdot 9$, $4 \cdot 10$, $5 \cdot 8$ ve $6 \cdot 11$ çarpımları 13 modülünde $1$'dir. Yalnızca 1 ve 12 (turuncu halkalar) kendi kendilerinin tersidir. Böylece $12! \equiv 1 \cdot 12 \equiv -1 \pmod{13}$ olur.
+13 modülündeki tersinir elemanlar bir saat üzerinde; birbirinin tersi olan her ikili bir kirişle birleştirilmiştir: $2 \cdot 7$, $3 \cdot 9$, $4 \cdot 10$, $5 \cdot 8$ ve $6 \cdot 11$ çarpımları 13 modülünde $1$'dir. Yalnızca 1 ve 12 (turuncu halkalar) kendi kendilerinin tersidir. Böylece $12! \equiv 1 \cdot 12 \equiv -1 \pmod{13}$ olur.
 :::
 
 Wilson teoremi bir asallık testidir, ama yavaş bir testtir. $(n - 1)!$ sayısını $n$ modülünde hesaplamak $n - 2$ çarpma gerektirir; bu, deneme bölmesinin gerektirdiğinden çok daha fazladır. Bölüm 11, yüz basamaklı bir tam sayı üzerinde her deneme için yaklaşık bin çarpma gerektiren testler verir.

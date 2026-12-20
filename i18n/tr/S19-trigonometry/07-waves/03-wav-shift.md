@@ -16,7 +16,7 @@ $$ f(x) = A\sin\big(B(x - h)\big) + D $$
 $y = D$ doğrusu onun **orta çizgi**sidir ve $h$ sayısı $f$ fonksiyonunun bir **faz kayması**dır.
 :::
 
-Sinüzoitin grafiği, @thm:tr-combined gereğince, $y = A\sin Bx$ grafiğinin $h$ kadar sağa ve $D$ kadar yukarı ötelenmiş hâlidir. $h < 0$ ise öteleme sola, $D < 0$ ise aşağı doğrudur. Ötelemeler dalganın biçimini değiştirmez, bu yüzden periyodu ve genliği de değiştirmez.
+Sinüzoidin grafiği, @thm:tr-combined gereğince, $y = A\sin Bx$ grafiğinin $h$ kadar sağa ve $D$ kadar yukarı ötelenmiş hâlidir. $h < 0$ ise öteleme sola, $D < 0$ ise aşağı doğrudur. Ötelemeler dalganın biçimini değiştirmez, bu yüzden periyodu ve genliği de değiştirmez.
 
 ::: theorem thm:wav-sinusoid (Bir sinüzoidin parçaları)
 $A \ne 0$ ve $B > 0$ olmak üzere $f(x) = A\sin\big(B(x - h)\big) + D$ olsun. O zaman:

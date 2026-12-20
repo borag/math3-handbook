@@ -85,7 +85,7 @@ $\operatorname{soc}(\mathbb{Z}/36) = (6) = (18) \oplus (12)$, bileşenlerinin me
 :::
 
 ::: solution exr:ssm-f2-dim3
-Yarı basit bir modül, $p$ indirgenemez olmak üzere $\mathbb{F}_2[x]/(p)$ modüllerinin toplamıdır ve toplam terimleri izomorfizmaya kadar tektir (@thm:flen-krull-schmidt). Derecesi en çok $3$ olan indirgenemez $p$ polinomları $x$, $x + 1$, $x^2 + x + 1$, $x^3 + x + 1$ ve $x^3 + x^2 + 1$'dir. Derece örüntüleri $1 + 1 + 1$, $1 + 2$ ve $3$ olmak üzere $3$ tanedir ve bunlar toplam $4 + 2 + 2 = 8$ polinom seçimi verir:
+Yarı basit bir modül, $p$ indirgenemez olmak üzere $\mathbb{F}_2[x]/(p)$ modüllerinin toplamıdır ve toplam terimleri izomorfizma farkıyla tektir (@thm:flen-krull-schmidt). Derecesi en çok $3$ olan indirgenemez $p$ polinomları $x$, $x + 1$, $x^2 + x + 1$, $x^3 + x + 1$ ve $x^3 + x^2 + 1$'dir. Derece örüntüleri $1 + 1 + 1$, $1 + 2$ ve $3$ olmak üzere $3$ tanedir ve bunlar toplam $4 + 2 + 2 = 8$ polinom seçimi verir:
 
 1. üç tane birinci derece: $\operatorname{diag}(0,0,0)$, $\operatorname{diag}(0,0,1)$, $\operatorname{diag}(0,1,1)$, $\operatorname{diag}(1,1,1)$;
 2. bir tane birinci, bir tane ikinci derece: $C$, $x^2 + x + 1$'in eşlik matrisi olmak üzere $\operatorname{diag}(0, C)$ ve $\operatorname{diag}(1, C)$;
@@ -119,7 +119,7 @@ $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$ ve benzeri olduğundan $M 
 :::
 
 ::: solution exr:ssm-socle-essential
-$N \neq 0$ alt modülü sonlu uzunluklu olduğundan, $N$'nin $0$'dan farklı en kısa uzunluklu bir alt modülü basittir. Bu alt modül $N \cap \operatorname{soc}(M)$ içinde yer alır. $f$ kaide üzerinde bire bir ve $\ker f \neq 0$ ise $\ker f$, kaide ile $0$'dan farklı bir alt modülde kesişir ve bu bir çelişkidir. $\mathbb{Z}$-modülü $\mathbb{Z}$'nin kaidesi $0$'dır, çünkü her $n\mathbb{Z} \neq 0$ alt grubu $2n\mathbb{Z}$'yi içerir.
+$N \neq 0$ alt modülü sonlu uzunluklu olduğundan, $N$'nin $0$'dan farklı en kısa uzunluklu bir alt modülü basittir. Bu alt modül $N \cap \operatorname{soc}(M)$ içinde yer alır. $f$ kaide üzerinde birebir ve $\ker f \neq 0$ ise $\ker f$, kaide ile $0$'dan farklı bir alt modülde kesişir ve bu bir çelişkidir. $\mathbb{Z}$-modülü $\mathbb{Z}$'nin kaidesi $0$'dır, çünkü her $n\mathbb{Z} \neq 0$ alt grubu $2n\mathbb{Z}$'yi içerir.
 :::
 
 ::: solution exr:ssm-tensor-split

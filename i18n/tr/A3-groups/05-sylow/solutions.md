@@ -30,7 +30,7 @@ reviewed_by: ""
 
 ::: answer chk:syl-matrix
 1. $(49 - 1)(49 - 7) = 48 \cdot 42 = 2016 = 7 \cdot 288$. Sylow 7-alt gruplarının mertebesi 7'dir ve $U_2(\mathbb{F}_7)$ bunlardan biridir.
-2. $b \mapsto \begin{bmatrix} 1 & b \\ 0 & 1 \end{bmatrix}$ dönüşümü $\mathbb{Z}/p$ kümesinden $U_2(\mathbb{F}_p)$ kümesine bire bir örten bir fonksiyondur ve $b$ ile $b'$ için matrislerin çarpımı $b + b'$ için matristir. Yani bir izomorfizmadır.
+2. $b \mapsto \begin{bmatrix} 1 & b \\ 0 & 1 \end{bmatrix}$ dönüşümü $\mathbb{Z}/p$ kümesinden $U_2(\mathbb{F}_p)$ kümesine birebir örten bir fonksiyondur ve $b$ ile $b'$ için matrislerin çarpımı $b + b'$ için matristir. Yani bir izomorfizmadır.
 3. $2^{4 \cdot 3/2} = 2^6 = 64$. Gerçekten $|\mathrm{GL}_4(\mathbb{F}_2)| = 15 \cdot 14 \cdot 12 \cdot 8 = 20160 = 64 \cdot 315$.
 :::
 

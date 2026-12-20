@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-7 modülünde her birim 3'ün bir kuvvetidir:
+7 modülünde her tersinir eleman 3'ün bir kuvvetidir:
 $$ 3^1 = 3, \quad 3^2 = 2, \quad 3^3 = 6, \quad 3^4 = 4, \quad 3^5 = 5, \quad 3^6 = 1 \pmod 7 . $$
-Demek ki $U(7)$, mertebesi 6 olan bir devirli gruptur. 8 modülünde her $u$ birimi için $u^2 = 1$ olur, çünkü $1^2 = 1$, $3^2 = 9$, $5^2 = 25$ ve $7^2 = 49$ sayılarının hepsi 8 modülünde $1$'e denktir. Demek ki $U(8)$ devirli değildir ve $U(8) \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ olur. Bu kısım her $U(n)$ grubunun yapısını bulur. Ana araç, bir elemanın en büyük mertebesidir.
+Demek ki $U(7)$, mertebesi 6 olan bir devirli gruptur. 8 modülünde her $u$ tersinir elemanı için $u^2 = 1$ olur, çünkü $1^2 = 1$, $3^2 = 9$, $5^2 = 25$ ve $7^2 = 49$ sayılarının hepsi 8 modülünde $1$'e denktir. Demek ki $U(8)$ devirli değildir ve $U(8) \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ olur. Bu kısım her $U(n)$ grubunun yapısını bulur. Ana araç, bir elemanın en büyük mertebesidir.
 
 ## Üs
 
@@ -28,7 +28,7 @@ $G = \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ yazalım. Her $d_i$, $d_
 
 @exr:fab-exponent-element yapı teoremini kullanmayan ikinci bir ispat verir.
 
-## Bir cisimdeki sonlu birim grupları
+## Bir cisimdeki tersinir elemanların sonlu grupları
 
 Bir $p$ asalı için $U(p)$ grupları, $\mathbb{Z}/p$ cisminin sıfırdan farklı elemanlarının çarpma altındaki grubudur. Bir $F$ cismi üzerindeki polinomlar hakkında bir olgu kullanırız: katsayıları $F$'de olan ve derecesi $e \geq 1$ olan bir polinomun $F$'de en çok $e$ kökü vardır.
 
@@ -42,13 +42,13 @@ $H$ değişmeli bir gruptur. Üssü $e$ olsun. Her $h \in H$ için $h^e = 1$ olu
 
 $U(p)$'nin bir üretecine $p$ modülünde bir *ilkel kök* denir. İspat bir ilkel kökün var olduğunu gösterir ama onu bulmaz. Uygulamada sırayla $2, 3, \dots$ denenir: ancak ve ancak $p - 1$'i bölen her $q$ asalı için $a^{(p-1)/q} \neq 1$ ise $a$ bir ilkel köktür. $p = 7$ için asallar $2$ ve $3$'tür; $3^3 = 6$ ve $3^2 = 2$ olduğundan $3$ bir ilkel köktür, başta gördüğümüz gibi. $2$ ilkel kök değildir, çünkü $2^3 = 1$.
 
-## Birimler grupları
+## Tersinir elemanlar grupları
 
 @cor:sdp-units-crt gereğince, $n = 2^a p_1^{a_1} \cdots p_k^{a_k}$ ve $p_i$'ler birbirinden farklı tek asallar ise
 $$ U(n) \cong U(2^a) \times U(p_1^{a_1}) \times \dots \times U(p_k^{a_k}) . $$
 Bu yüzden asal kuvvetler için $U(p^k)$'yi bulmak yeterlidir. $U(p^k)$ grubunun $\varphi(p^k) = p^{k-1}(p - 1)$ elemanı vardır (@def:euler-phi).
 
-::: proposition prop:fab-units-structure (Bir asal kuvveti modülünde birimler grupları)
+::: proposition prop:fab-units-structure (Bir asal kuvveti modülünde tersinir elemanlar grupları)
 1. $p$ bir tek asal ve $k \geq 1$ ise $U(p^k)$, mertebesi $p^{k-1}(p - 1)$ olan bir devirli gruptur.
 2. $U(2)$ aşikârdır ve $U(4) \cong \mathbb{Z}/2$ olur. $k \geq 3$ için
    $$ U(2^k) = \langle -1 \rangle \times \langle 5 \rangle \cong \mathbb{Z}/2 \times \mathbb{Z}/2^{k-2} . $$
@@ -72,7 +72,7 @@ $p$ tek olduğu için $p$, $\binom{p}{2} = p(p-1)/2$'yi böler, bu yüzden üç�
 
 $g$, $p$ modülünde bir ilkel kök olsun ve $m$, $g$'nin $U(p^k)$'daki mertebesi olsun. $g^m \equiv 1 \pmod{p^k}$ ise $p$ modülünde de aynı olur, bu yüzden $p - 1$, $m$'yi böler. @prop:grp-order-of-power gereğince $h = g^{m/(p-1)}$ elemanının $U(p^k)$'daki mertebesi $p - 1$'dir. $h$ ve $1 + p$ elemanlarının mertebeleri olan $p - 1$ ve $p^{k-1}$ aralarında asaldır ve $U(p^k)$ değişmelidir, bu yüzden $h(1 + p)$ elemanının mertebesi $p^{k-1}(p - 1)$ olur (@prop:sdp-order-lcm). Bu sayı $|U(p^k)|$'dır, dolayısıyla $U(p^k)$ devirlidir.
 
-2. madde. $U(2) = \{1\}$ ve $U(4) = \{1, 3\}$. $k \geq 3$ için @exr:fab-units-two, $5$'in $2^k$ modülünde mertebesinin $2^{k-2}$ olduğunu gösterir. $5$'in her kuvveti 4 modülünde $1$'e denktir ve $2^k$ modülündeki kalanlardan 4 modülünde $1$'e denk olan tam olarak $2^{k-2}$ tane vardır. Demek ki $\langle 5 \rangle$ bu kalanların kümesidir. $-1$ birimi 4 modülünde $3$'e denktir, bu yüzden $\langle -1 \rangle \cap \langle 5 \rangle = \{1\}$ olur. İki alt grubun $2 \cdot 2^{k-2} = 2^{k-1} = |U(2^k)|$ çarpımı vardır ve $U(2^k)$ değişmelidir. @thm:sdp-internal-direct gereğince $U(2^k)$ bunların iç direkt çarpımıdır.
+2. madde. $U(2) = \{1\}$ ve $U(4) = \{1, 3\}$. $k \geq 3$ için @exr:fab-units-two, $5$'in $2^k$ modülünde mertebesinin $2^{k-2}$ olduğunu gösterir. $5$'in her kuvveti 4 modülünde $1$'e denktir ve $2^k$ modülündeki kalanlardan 4 modülünde $1$'e denk olan tam olarak $2^{k-2}$ tane vardır. Demek ki $\langle 5 \rangle$ bu kalanların kümesidir. $-1$ tersinir elemanı 4 modülünde $3$'e denktir, bu yüzden $\langle -1 \rangle \cap \langle 5 \rangle = \{1\}$ olur. İki alt grubun $2 \cdot 2^{k-2} = 2^{k-1} = |U(2^k)|$ çarpımı vardır ve $U(2^k)$ değişmelidir. @thm:sdp-internal-direct gereğince $U(2^k)$ bunların iç direkt çarpımıdır.
 :::
 
 ::: corollary cor:fab-units-cyclic ($U(n)$ ne zaman devirlidir?)
@@ -89,7 +89,7 @@ Bu $n$ değerleri için grup, @prop:fab-units-structure gereğince devirlidir, �
 $n \leq 60$ sayıları. $U(n)$ devirli olduğunda, yani $n$; $1$, $2$, $4$, $p^k$ ya da bir $p$ tek asalı için $2p^k$ olduğunda, $n$'nin hücresi gölgelidir.
 :::
 
-::: example ex:fab-units (Birimler grupları)
+::: example ex:fab-units (Tersinir elemanlar grupları)
 1. $U(72) \cong U(8) \times U(9) \cong (\mathbb{Z}/2 \times \mathbb{Z}/2) \times \mathbb{Z}/6$. Elemanter bölenler $2, 2, 2, 3$, değişmez çarpanlar $2, 2, 6$ ve üs $6$'dır. Demek ki 72 ile aralarında asal her $u$ için $u^6 \equiv 1 \pmod{72}$ olur ve bu, Euler teoremi $u^{24} \equiv 1$'den daha keskindir.
 2. $U(100) \cong U(4) \times U(25) \cong \mathbb{Z}/2 \times \mathbb{Z}/20$ ve üs 20'dir. Demek ki 10 ile aralarında asal her $u$ için $u^{20} \equiv 1 \pmod{100}$ olur ve $u^{20}$'nin son iki basamağı $01$'dir.
 3. $U(54) \cong U(2) \times U(27)$, mertebesi 18 olan bir devirli gruptur. $5$'in bu grubu ürettiği kontrol edilebilir.

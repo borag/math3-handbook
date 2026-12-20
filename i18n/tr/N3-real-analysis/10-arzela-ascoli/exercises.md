@@ -109,7 +109,7 @@ $1 \le p < \infty$ olsun.
 ::: exercise exr:asc-no-inverse {level=3}
 @fig:asc-integral-operator içindeki gibi, $T$, $C[0, 1]$ üzerinde $k(x, y) = \min(x, y) - xy$ çekirdekli integral operatörü olsun.
 
-1. $u = Tf$ fonksiyonunun iki kez türevlenebilir olduğunu, $-u'' = f$ ve $u(0) = u(1) = 0$ sağladığını gösterin. Buradan $T$'nin bire bir olduğunu çıkarın.
+1. $u = Tf$ fonksiyonunun iki kez türevlenebilir olduğunu, $-u'' = f$ ve $u(0) = u(1) = 0$ sağladığını gösterin. Buradan $T$'nin birebir olduğunu çıkarın.
 2. $f_n(x) = \sin(n \pi x)$ için $T f_n$'yi hesaplayın.
 3. $g = Tf$ olsun. $\lVert g_n - g \rVert_\infty \to 0$ iken $\lVert (f + f_n) - f \rVert_\infty = 1$ olacak şekilde $g_n = T(f + f_n)$ fonksiyonlarını bulun. $T$'nin görüntü kümesi üzerinde $Tf = g$ denklemini çözen hiçbir sınırlı $g \mapsto f$ dönüşümünün olmadığını açıklayın.
 :::

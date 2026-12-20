@@ -72,7 +72,7 @@ Her önerme yukarıdaki modellerin bazılarında doğru, bazılarında yanlışt
 
 Yani geliş aksiyomları paralellik sorusunu açık bırakır. Öklid düzlemi, karşıt noktaları özdeşleştirilmiş Bölüm 7'deki küre ve Bölüm 11'deki disk, I1, I2 ve I3 aksiyomlarını sağlar; bunlarda sırasıyla tek bir paralel, hiç paralel ve çok sayıda paralel vardır.
 
-İki model, yalnızca noktalarının adlarında farklıysa izomorftur. Geliş geometrilerinin bir izomorfizması, nokta kümeleri arasında, her doğruyu bir doğruya götüren ve tersi de aynısını yapan bire bir örten bir fonksiyondur. Üç noktalı her geliş geometrisi üç noktalı modelle izomorftur; @exr:hax-seven-points alıştırmasında Fano düzlemine benzeyen her geometrinin noktaları ve doğruları sayılır.
+İki model, yalnızca noktalarının adlarında farklıysa izomorftur. Geliş geometrilerinin bir izomorfizması, nokta kümeleri arasında, her doğruyu bir doğruya götüren ve tersi de aynısını yapan birebir örten bir fonksiyondur. Üç noktalı her geliş geometrisi üç noktalı modelle izomorftur; @exr:hax-seven-points alıştırmasında Fano düzlemine benzeyen her geometrinin noktaları ve doğruları sayılır.
 
 ::: check chk:hax-incidence
 1. Noktalar $1, 2, 3, 4$ ve doğrular $\{ 1, 2, 3 \}$, $\{ 1, 4 \}$, $\{ 2, 4 \}$, $\{ 3, 4 \}$ olsun. Bu bir geliş geometrisi midir? Paralel doğruları var mıdır?

@@ -60,10 +60,10 @@ $N$, $G$'nin bir $H$ tümleyeni olan normal alt grubu olsun ve $\varphi_h(n) = h
 :::
 
 ::: proof
-Dönüşüm, $g = nh$ yazılışının tekliği sayesinde bir bire bir örten dönüşümdür. @eq:sdp-move gereğince bir homomorfizmadır: $(n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), h_1 h_2)$ çarpımı $n_1 h_1 n_2 h_1^{-1} h_1 h_2 = (n_1 h_1)(n_2 h_2)$ elemanına gider.
+Dönüşüm, $g = nh$ yazılışının tekliği sayesinde bir birebir örten dönüşümdür. @eq:sdp-move gereğince bir homomorfizmadır: $(n_1, h_1)(n_2, h_2) = (n_1 \varphi_{h_1}(n_2), h_1 h_2)$ çarpımı $n_1 h_1 n_2 h_1^{-1} h_1 h_2 = (n_1 h_1)(n_2 h_2)$ elemanına gider.
 :::
 
-Demek ki bir $N$ normal alt grubu ve bir $H$ tümleyeni olan bir grup, izomorfizmaya kadar $N$'den, $H$'den ve $H$'nin $N$ üzerindeki etkisinden bilinir. Direkt çarpım, her $\varphi_h$'nin birim dönüşüm olduğu, yani $H$'nin de normal olduğu durumdur (@exr:sdp-projection).
+Demek ki bir $N$ normal alt grubu ve bir $H$ tümleyeni olan bir grup, izomorfizma farkıyla $N$'den, $H$'den ve $H$'nin $N$ üzerindeki etkisinden bilinir. Direkt çarpım, her $\varphi_h$'nin birim dönüşüm olduğu, yani $H$'nin de normal olduğu durumdur (@exr:sdp-projection).
 
 ## Yarı direkt çarpımda hesap
 

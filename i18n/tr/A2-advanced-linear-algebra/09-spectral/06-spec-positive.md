@@ -40,7 +40,7 @@ Teklik için, $T$'nin herhangi bir pozitif karekökü $R$ olsun ve spektral ayr�
 ::: lean thm:spec-square-root
 :::
 
-İspat yöntemi verir: spektral ayrışımı bulun ve özdeğerlerin karekökünü alın. $R^*R$ pozitif operatörü ancak ve ancak $R$ bire bir ise pozitif tanımlıdır, çünkü $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2$ olur.
+İspat yöntemi verir: spektral ayrışımı bulun ve özdeğerlerin karekökünü alın. $R^*R$ pozitif operatörü ancak ve ancak $R$ birebir ise pozitif tanımlıdır, çünkü $\langle v, R^*Rv \rangle = \lVert Rv \rVert^2$ olur.
 
 ::: example ex:spec-square-root (Mertebesi 2 olan bir matrisin karekökleri)
 $P = \begin{pmatrix} 5 & 4 \\ 4 & 5 \end{pmatrix}$ olsun. Özdeğerleri $(1, 1)$ üzerinde 9 ve $(1, -1)$ üzerinde 1'dir. Dolayısıyla $P = 9P_1 + P_2$ olur; burada $P_1 = \frac12\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ ve $P_2 = \frac12\begin{pmatrix} 1 & -1 \\ -1 & 1 \end{pmatrix}$ alınır. Böylece

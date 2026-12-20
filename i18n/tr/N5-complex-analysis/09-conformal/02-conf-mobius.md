@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısımdaki dönüşümler, iki doğrusal polinomun oranıdır. Bunlar [[extended-complex-plane]] $\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$ üzerinde tanımlıdır ve her biri $\hat{\mathbb{C}}$'yi kendi üzerine götüren bire bir örten bir fonksiyondur.
+Bu kısımdaki dönüşümler, iki doğrusal polinomun oranıdır. Bunlar [[extended-complex-plane]] $\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$ üzerinde tanımlıdır ve her biri $\hat{\mathbb{C}}$'yi kendi üzerine götüren birebir örten bir fonksiyondur.
 
 ::: definition def:conf-mobius (Möbius dönüşümü)
 $a, b, c, d \in \mathbb{C}$ olsun ve $ad - bc \ne 0$ olsun. Bu katsayılarla verilen **Möbius dönüşümü** (Möbius transformation), şu eşitlikle tanımlanan $T \colon \hat{\mathbb{C}} \to \hat{\mathbb{C}}$ fonksiyonudur:
@@ -28,10 +28,10 @@ Bu yüzden $M \binom{z}{1}$ vektörü $T_M(z)$ noktasını, $M \binom{1}{0} = \b
 $M$ ve $N$, $2 \times 2$ tersinir karmaşık matrisler olsun.
 
 1. $T_M \circ T_N = T_{MN}$ ve $T_I$ özdeşlik dönüşümüdür.
-2. $T_M$, $\hat{\mathbb{C}}$'nin bire bir örten bir dönüşümüdür ve tersi $T_{M^{-1}}$'dir. $\frac{az + b}{cz + d}$ dönüşümünün tersi $\frac{dw - b}{-cw + a}$'dır.
+2. $T_M$, $\hat{\mathbb{C}}$'nin birebir örten bir dönüşümüdür ve tersi $T_{M^{-1}}$'dir. $\frac{az + b}{cz + d}$ dönüşümünün tersi $\frac{dw - b}{-cw + a}$'dır.
 3. $T_M = T_N$ eşitliği ancak ve ancak sıfırdan farklı bir $\lambda$ sayısı için $N = \lambda M$ ise sağlanır.
 
-Demek ki Möbius dönüşümleri bileşke ve ters alma altında kapalıdır. Her birinin determinantı $1$ olan bir matrisi vardır ve bu matris işaretine kadar tektir.
+Demek ki Möbius dönüşümleri bileşke ve ters alma altında kapalıdır. Her birinin determinantı $1$ olan bir matrisi vardır ve bu matris işareti farkıyla tektir.
 :::
 
 ::: proof

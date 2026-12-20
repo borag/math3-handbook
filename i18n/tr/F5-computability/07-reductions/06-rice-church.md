@@ -14,7 +14,7 @@ $M$, hücreleri $0, 1, 2, \dots$ olan ve $0$ hücresinde sola hareketi kafayı o
 
 $w = a_0 \cdots a_{n - 1}$ girdisi için $\sigma_w$ cümlesi $(\alpha \wedge \iota \wedge \rho) \to \eta$ biçimindedir ve dört parçadan kurulur.
 
-1. $\alpha$, $S$'nin bire bir olduğunu ve hiçbir zaman $0$ olmadığını söyler:
+1. $\alpha$, $S$'nin birebir olduğunu ve hiçbir zaman $0$ olmadığını söyler:
 $$ \forall x \, \forall y \, (S(x) = S(y) \to x = y) \wedge \forall x \, \neg (S(x) = 0). $$
 2. $\iota$ başlangıcı anlatır: $\mathsf{Q}_{q_0}(0, 0)$, $j < n$ için $\mathsf{C}_{a_j}(0, \bar{j})$ formülleri ve
 $$ \forall y \, (\neg (y = \bar{0}) \wedge \cdots \wedge \neg (y = \overline{n - 1}) \to \mathsf{C}_{\sqcup}(0, y)). $$

@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:prt-miller-rabin
 1. $1104 = 2^4 \cdot 69$ ve zincir $967, 259, 781, 1, 1$ biçimindedir. $781^2 \equiv 1$ ve $781 \not\equiv \pm 1$ olduğundan $\gcd(780, 1105) = 65$ ile $\gcd(782, 1105) = 17$ has çarpanlardır.
-2. $8 = 2^3 \cdot 1$. Bir yalancıda $a \equiv 1$, ya da $a \equiv -1$, ya da $a^2 \equiv -1$, ya da $a^4 \equiv -1 \pmod 9$ olur. 9 modülünde birimsel elemanların kareleri 1, 4 ve 7'dir, dördüncü kuvvetleri de 1, 4 ve 7'dir, yani hiçbiri $8$ değildir. Yalancılar 1 ve 8'dir.
+2. $8 = 2^3 \cdot 1$. Bir yalancıda $a \equiv 1$, ya da $a \equiv -1$, ya da $a^2 \equiv -1$, ya da $a^4 \equiv -1 \pmod 9$ olur. 9 modülünde tersinir elemanların kareleri 1, 4 ve 7'dir, dördüncü kuvvetleri de 1, 4 ve 7'dir, yani hiçbiri $8$ değildir. Yalancılar 1 ve 8'dir.
 3. $t \geq 64$ için $4^{-t} \leq 2^{-128}$.
 :::
 
@@ -97,7 +97,7 @@ Burada $(M + 1)/2 = 2^{p-1}$. Yani $X$ içinde $s_{p-2} = \omega^{2^{p-2}} + \ba
 :::
 
 ::: solution exr:prt-order-factor
-$\lambda_C(n) \mid k$ olduğundan $a^{2^s t} = a^k \equiv 1$. @lem:prt-half ispatının ikinci kısmı, $n - 1$ yerine $k$ konarak işler: $\lambda_C(n)$ çifttir, bu yüzden $s \geq 1$ ve $b = -1$ için $b^t \equiv -1$ olur. Yani birimsel elemanların en çok yarısında $a^t \equiv 1$ olur ya da zincirde $-1$'e rastlanır. Öbürlerinde, ilk 1'den önceki $x$ teriminde $x^2 \equiv 1$, $x \not\equiv \pm 1$ olur ve $\gcd(x - 1, n)$ bir asal çarpandır. @ex:pc-rsa-small örneğindeki anahtar için $k = 17 \cdot 2753 - 1 = 46\,800 = 2^4 \cdot 2925$. 2 tabanı $1514, 3232, 1$ verir ve başarısız olur. 3 tabanı $2256, 794, 1$ verir ve $\gcd(793, 3233) = 61$ bulunur.
+$\lambda_C(n) \mid k$ olduğundan $a^{2^s t} = a^k \equiv 1$. @lem:prt-half ispatının ikinci kısmı, $n - 1$ yerine $k$ konarak işler: $\lambda_C(n)$ çifttir, bu yüzden $s \geq 1$ ve $b = -1$ için $b^t \equiv -1$ olur. Yani tersinir elemanların en çok yarısında $a^t \equiv 1$ olur ya da zincirde $-1$'e rastlanır. Öbürlerinde, ilk 1'den önceki $x$ teriminde $x^2 \equiv 1$, $x \not\equiv \pm 1$ olur ve $\gcd(x - 1, n)$ bir asal çarpandır. @ex:pc-rsa-small örneğindeki anahtar için $k = 17 \cdot 2753 - 1 = 46\,800 = 2^4 \cdot 2925$. 2 tabanı $1514, 3232, 1$ verir ve başarısız olur. 3 tabanı $2256, 794, 1$ verir ve $\gcd(793, 3233) = 61$ bulunur.
 :::
 
 ::: solution exr:prt-miller-source
@@ -113,7 +113,7 @@ $\gcd(a, n) = 1$ için ancak ve ancak polinomlar olarak $n$ modülünde $(x + a)
 :::
 
 ::: solution exr:prt-carmichael-source
-Çok bölenli bir $L$ seçerler ve $p - 1 \mid L$ olan çok sayıda $p$ asalı bulurlar. Bu asalların $L$ modülündeki kalanları, $L$ modülündeki birimsel elemanların grubunda yer alır ve bir sayma argümanı, bu tür farklı asalların çok sayıda çarpımının $\equiv 1 \pmod L$ olduğunu gösterir. Böyle her $n$ çarpımında, her asalı için $p - 1 \mid L \mid n - 1$ olur, bu yüzden Korselt ölçütüne göre bir Carmichael sayısıdır [@alford1994].
+Çok bölenli bir $L$ seçerler ve $p - 1 \mid L$ olan çok sayıda $p$ asalı bulurlar. Bu asalların $L$ modülündeki kalanları, $L$ modülündeki tersinir elemanların grubunda yer alır ve bir sayma argümanı, bu tür farklı asalların çok sayıda çarpımının $\equiv 1 \pmod L$ olduğunu gösterir. Böyle her $n$ çarpımında, her asalı için $p - 1 \mid L \mid n - 1$ olur, bu yüzden Korselt ölçütüne göre bir Carmichael sayısıdır [@alford1994].
 :::
 
 ::: solution exr:prt-rsa250-source

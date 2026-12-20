@@ -18,8 +18,8 @@ $X$'in her $F$ kapalı kümesi için $f(F)$, $Y$'de kapalı olduğunda bir $f \c
 
 Görüntüler birleşimleri korur: $f(\bigcup_i U_i) = \bigcup_i f(U_i)$. Bu yüzden $X$'in bir tabanındaki her $B$ için $f(B)$ açıksa $f$ açıktır. Görüntüler kesişimleri ya da tümleyenleri korumaz; ters görüntülerde iki kavram örtüştüğü hâlde açık ve kapalı dönüşümlerin farklı olmasının nedeni budur.
 
-::: proposition prop:tmap-open-bijection (Açık bire bir örten dönüşümler)
-Sürekli bir bire bir örten $f \colon X \to Y$ dönüşümü için şunlar denktir: $f$ bir homeomorfizmadır; $f$ açıktır; $f$ kapalıdır.
+::: proposition prop:tmap-open-bijection (Açık birebir örten dönüşümler)
+Sürekli bir birebir örten $f \colon X \to Y$ dönüşümü için şunlar denktir: $f$ bir homeomorfizmadır; $f$ açıktır; $f$ kapalıdır.
 :::
 
 ::: proof

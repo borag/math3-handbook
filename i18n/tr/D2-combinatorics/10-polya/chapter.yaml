@@ -1,4 +1,4 @@
-title: "Simetriye göre saymak: Burnside lemması ve Pólya teoremi"
+title: "Simetri farkıyla saymak: Burnside lemması ve Pólya teoremi"
 budget: 26
 concepts: [permutation-group, necklace, bracelet, cycle-index, pattern-inventory, polya-enumeration-theorem]
 figures: [d2-pol-opening, d2-pol-necklace-orbits, d2-pol-fixed-points, d2-pol-bracelets, d2-pol-cube-rotations, d2-pol-inventory, d2-pol-graphs-4, d2-pol-graph-counts, d2-pol-alkanes]

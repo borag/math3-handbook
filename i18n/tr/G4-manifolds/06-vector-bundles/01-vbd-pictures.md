@@ -26,7 +26,7 @@ $E_1$ açık Möbius şerididir. Bu, G1'in şeridinin (@fig:spq-mobius) yüksekl
 
 Her noktanın yakınında $E_1$ bir çarpımdır. Bir $t_0$ açısı sabitleyin ve $J$, $t_0 < t < t_0 + 2\pi$ için $(\cos t, \sin t)$ noktalarının yayı olsun. Bu, bir noktası çıkarılmış çemberdir. $J$ üzerindeki her $[t, v]$ sınıfının, açısı $(t_0, t_0 + 2\pi)$ aralığında olan tek bir temsilcisi vardır. Dolayısıyla
 $$ \Phi_J[t, v] = \big( (\cos t, \sin t), \, v \big) , \qquad t_0 < t < t_0 + 2\pi , $$ {#eq:vbd-mobius-chart}
-dönüşümü, $\pi^{-1}(J)$ kümesinden $J \times \mathbb{R}$ kümesine bir bire bir örten dönüşümdür. @eq:vbd-mobius-operations gereğince her lifte doğrusaldır. Bir homeomorfizmadır, çünkü bölüm dönüşümü $(t_0, t_0 + 2\pi) \times \mathbb{R}$ şeridi üzerinde açıktır. $J$ üzerinde şerit, silindir gibi, $J \times \mathbb{R}$ çarpımıdır.
+dönüşümü, $\pi^{-1}(J)$ kümesinden $J \times \mathbb{R}$ kümesine bir birebir örten dönüşümdür. @eq:vbd-mobius-operations gereğince her lifte doğrusaldır. Bir homeomorfizmadır, çünkü bölüm dönüşümü $(t_0, t_0 + 2\pi) \times \mathbb{R}$ şeridi üzerinde açıktır. $J$ üzerinde şerit, silindir gibi, $J \times \mathbb{R}$ çarpımıdır.
 
 ## Kesitler
 

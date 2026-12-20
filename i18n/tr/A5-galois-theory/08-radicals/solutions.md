@@ -86,7 +86,7 @@ Yani $\sigma^2 \neq 1$ olur ve $\sigma$ elemanının mertebesi 4'tür. Grup devi
 ::: solution exr:kumm-x6-minus-2
 $\alpha = \sqrt[6]{2}$ gerçek olsun ve $\zeta = \zeta_6 = (1 + i\sqrt 3)/2$ alın. Parçalanma cismi $L = \mathbb{Q}(\alpha, \zeta)$ olur. Eisenstein ölçütü gereğince $[\mathbb{Q}(\alpha) : \mathbb{Q}] = 6$ olur. $\mathbb{Q}(\alpha) \subseteq \mathbb{R}$ ve $\zeta$ gerçek olmadığından $[L : \mathbb{Q}(\alpha)] = 2$ ve $[L : \mathbb{Q}] = 12$ olur.
 
-$x^5 - 2$ durumunda olduğu gibi, her $\sigma$ için $a \in (\mathbb{Z}/6)^\times = \{1, 5\}$ ile $\sigma(\zeta) = \zeta^a$ ve $\sigma(\alpha) = \zeta^b\alpha$ olur; sonra $\sigma(\zeta^k\alpha) = \zeta^{ak + b}\alpha$ bulunur. Gruptan $k \mapsto ak + b$ dönüşümlerine giden dönüşüm bire birdir. İki tarafın da $2 \cdot 6 = 12$ elemanı vardır, dolayısıyla bu dönüşüm örtendir. Bölümleri değişmeli olan bir zincir $G \supset T \supset 1$ zinciridir; burada $T$, $k \mapsto k + b$ ötelemelerinin devirli grubudur, sabit cismi $\mathbb{Q}(\zeta)$ olur ve $G/T \cong (\mathbb{Z}/6)^\times$ bölümünün mertebesi 2'dir. `TestDerivedSeries` testi, $k \mapsto ak + b$ dönüşümlerinin 12. mertebeden bir grup oluşturduğunu denetler.
+$x^5 - 2$ durumunda olduğu gibi, her $\sigma$ için $a \in (\mathbb{Z}/6)^\times = \{1, 5\}$ ile $\sigma(\zeta) = \zeta^a$ ve $\sigma(\alpha) = \zeta^b\alpha$ olur; sonra $\sigma(\zeta^k\alpha) = \zeta^{ak + b}\alpha$ bulunur. Gruptan $k \mapsto ak + b$ dönüşümlerine giden dönüşüm birebirdir. İki tarafın da $2 \cdot 6 = 12$ elemanı vardır, dolayısıyla bu dönüşüm örtendir. Bölümleri değişmeli olan bir zincir $G \supset T \supset 1$ zinciridir; burada $T$, $k \mapsto k + b$ ötelemelerinin devirli grubudur, sabit cismi $\mathbb{Q}(\zeta)$ olur ve $G/T \cong (\mathbb{Z}/6)^\times$ bölümünün mertebesi 2'dir. `TestDerivedSeries` testi, $k \mapsto ak + b$ dönüşümlerinin 12. mertebeden bir grup oluşturduğunu denetler.
 :::
 
 ::: solution exr:kumm-x7-minus-3
@@ -119,7 +119,7 @@ Her $c \in \mathbb{F}_p$ için $c^p - c = 0 \neq a$ olduğundan polinomun $\math
 :::
 
 ::: solution exr:kumm-compute-formulas
-Kübikler `Cubic(1, -2, 5)` ve `Cubic(-3, 0, 7)`, dördüncü dereceden polinomlar `Ferrari(1, 1, 1, 1)` ve `Ferrari(0, 5, 0, 4)` olur. `TestAgainstNewton` testi bu dördünü çalıştırır ve her listenin, sıraya kadar, $10^{-7}$ duyarlıkla `NewtonRoots` ile uyuştuğunu denetler. $x^4 + 5x^2 + 4 = (x^2 + 1)(x^2 + 4)$ polinomunun kökleri $\pm i$ ve $\pm 2i$ olur. İlk dördüncü dereceden polinom için $x^5 - 1 = (x - 1)(x^4 + x^3 + x^2 + x + 1)$ olduğundan kökleri $k = 1, 2, 3, 4$ için $e^{2\pi ik/5}$ olur. `TestFifthRoots` testi, `Ferrari` fonksiyonunun verdiği köklerin beşinci kuvvetinin 1 olduğunu ve köklerin 1 olmadığını denetler.
+Kübikler `Cubic(1, -2, 5)` ve `Cubic(-3, 0, 7)`, dördüncü dereceden polinomlar `Ferrari(1, 1, 1, 1)` ve `Ferrari(0, 5, 0, 4)` olur. `TestAgainstNewton` testi bu dördünü çalıştırır ve her listenin, sıra farkıyla, $10^{-7}$ duyarlıkla `NewtonRoots` ile uyuştuğunu denetler. $x^4 + 5x^2 + 4 = (x^2 + 1)(x^2 + 4)$ polinomunun kökleri $\pm i$ ve $\pm 2i$ olur. İlk dördüncü dereceden polinom için $x^5 - 1 = (x - 1)(x^4 + x^3 + x^2 + x + 1)$ olduğundan kökleri $k = 1, 2, 3, 4$ için $e^{2\pi ik/5}$ olur. `TestFifthRoots` testi, `Ferrari` fonksiyonunun verdiği köklerin beşinci kuvvetinin 1 olduğunu ve köklerin 1 olmadığını denetler.
 :::
 
 ::: solution exr:kumm-lean-x5-minus-2

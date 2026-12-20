@@ -26,7 +26,7 @@ Kısım 12.8, $\mathbb{C}$'nin bir açık kümesi üzerindeki holomorf fonksiyon
 
 ## N16 Ergodik Teori
 
-Kısım 7.5 kompakt bir metrik uzayın her sürekli dönüşümü için değişmez bir olasılık ölçüsü buldu, Kısım 4.7 ise Banach limitlerini kurdu. N16 bir ölçüyü koruyan sistemleri inceler. Bir Hilbert uzayında ortalama ergodik teoremi ve noktasal ergodik teoremi ispatlar. Dönüm noktası, aritmetik dizilere ilişkin Szemerédi teoremidir. N10 Dinamik Sistemler ve P3 Olasılık Kuramı da gerekir.
+Kısım 7.5 kompakt bir metrik uzayın her sürekli dönüşümü için değişmez bir olasılık ölçüsü buldu, Kısım 4.7 ise Banach limitlerini kurdu. N16 bir ölçüyü koruyan sistemleri inceler. Bir Hilbert uzayında ortalama ergodik teoremi ve noktasal ergodik teoremi ispatlar. Dönüm noktası, aritmetik dizilere ilişkin Szemerédi teoremidir. N10 Dinamik Sistemler ve P3 Olasılık Teorisi da gerekir.
 
 ## N20 Geometrik Ölçü Teorisi
 

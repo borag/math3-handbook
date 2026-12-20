@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Fermat'nın son teoremi, $n \ge 3$ olduğunda $a^n + b^n = c^n$ denkleminin pozitif tam sayılarda çözümü olmadığını söyler. Andrew Wiles teoremi 1995'te ispatladı. İspatın bir adımını Richard Taylor ile birlikte tamamladı [@wiles1995; @taylorwiles1995]. İspat, yirminci yüzyıl sayılar teorisinin büyük bir bölümünü kullanır. Biçimsel ispatı, bu bölümün en büyük projesidir.
+Fermat'nın son teoremi, $n \ge 3$ olduğunda $a^n + b^n = c^n$ denkleminin pozitif tam sayılarda çözümü olmadığını söyler. Andrew Wiles teoremi 1995'te ispatladı. İspatın bir adımını Richard Taylor ile birlikte tamamladı [@wiles1995; @taylorwiles1995]. İspat, yirminci yüzyıl sayı teorisinin büyük bir bölümünü kullanır. Biçimsel ispatı, bu bölümün en büyük projesidir.
 
 ## Plan
 
@@ -26,7 +26,7 @@ Proje, planının ihtiyaç duyduğu teorinin büyük bölümünü kurdu: adeller
 
 Eylül 2026'da farklı bir biçimsel ispat ortaya çıktı. Anthropic şirketinin bir yapay zekâ modeli, Fermat'nın son teoreminin tam bir ispatını Lean'de on bir günde üretmişti [@buzzard2026b]. Bu ispat, Darmon, Diamond ve Taylor'ın 1995'te anlattığı biçimiyle Wiles'ın ve Taylor ile Wiles'ın daha eski yolunu izler. 13 milyondan fazla satırı vardır ve derlenmesi Mathlib'inkinin neredeyse yirmi katı sürer. Buzzard onu derledi ve kontrol etti.
 
-Bu ispat FLT projesini sona erdirmez. Projenin, bir ispatın karşılamadığı iki amacı hâlâ vardır. Biri, modern sayılar teorisinin ana nesnelerini başkalarının kullanabileceği bir biçimde Mathlib'e eklemektir. Öbürü, insanların modern ispatı düğüm düğüm inceleyebileceği bir belgedir. Kimsenin okumadığı 13 milyon satırlık bir ispat kontrol edilmiştir ama açıklamaz. Projenin blueprint'i insanlar için yazılmıştır.
+Bu ispat FLT projesini sona erdirmez. Projenin, bir ispatın karşılamadığı iki amacı hâlâ vardır. Biri, modern sayı teorisinin ana nesnelerini başkalarının kullanabileceği bir biçimde Mathlib'e eklemektir. Öbürü, insanların modern ispatı düğüm düğüm inceleyebileceği bir belgedir. Kimsenin okumadığı 13 milyon satırlık bir ispat kontrol edilmiştir ama açıklamaz. Projenin blueprint'i insanlar için yazılmıştır.
 
 ::: check chk:blue-flt
 1. Plan neden yalnızca $p \ge 5$ asal üslerine ihtiyaç duyar?

@@ -102,9 +102,9 @@ Whitney, iki değişmeli grubun tensör çarpımını @def:tnsm-tensor-product t
 :::
 
 ::: exercise exr:tnsm-lam1999 {level=4 source=lam1999}
-@sec:tnsm-right-exact kısmındaki örnek, $\mathbb{Z}/2$'nin düz olmadığını gösterir: onunla tensör çarpımı almak bire bir dönüşümleri bire bir bırakmaz. Bu alıştırma $\mathbb{Q}$'nün $\mathbb{Z}$ üzerinde düz olduğunu gösterir.
+@sec:tnsm-right-exact kısmındaki örnek, $\mathbb{Z}/2$'nin düz olmadığını gösterir: onunla tensör çarpımı almak birebir dönüşümleri birebir bırakmaz. Bu alıştırma $\mathbb{Q}$'nün $\mathbb{Z}$ üzerinde düz olduğunu gösterir.
 
 1. $\mathbb{Q} \otimes N$ içindeki her elemanın, bir $n \geq 1$ ve $y \in N$ için $\frac1n \otimes y$ biçiminde olduğunu gösterin.
 2. Ancak ve ancak bir $k \geq 1$ için $ky = 0$ ise $\mathbb{Q} \otimes N$ içinde $\frac1n \otimes y = 0$ olduğunu gösterin. Bir yön için @prop:tnsm-q-torsion önermesini kullanın; öbür yön için, $\mathbb{Q}$'nün $\mathbb{Z}$'den kurulması gibi $y/n$ kesirlerinden oluşan $N_{\mathbb{Q}}$ grubunu ve bir $\mathbb{Q} \times N \to N_{\mathbb{Q}}$ dengeli dönüşümünü kurun.
-3. $f : M \to N$ değişmeli gruplar arasında bire bir bir homomorfizma olsun. $1 \otimes f : \mathbb{Q} \otimes M \to \mathbb{Q} \otimes N$ dönüşümünün bire bir olduğunu gösterin.
+3. $f : M \to N$ değişmeli gruplar arasında birebir bir homomorfizma olsun. $1 \otimes f : \mathbb{Q} \otimes M \to \mathbb{Q} \otimes N$ dönüşümünün birebir olduğunu gösterin.
 :::

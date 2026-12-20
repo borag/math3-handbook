@@ -20,7 +20,7 @@ James A. Garfield, ispatını 1876'da, Kongre üyesiyken *New England Journal of
 
 Bölüm 8 teoremi bir çemberin kirişleri ve teğetleri için kullanır. Bölüm 10, bu bölümdeki alan ispatlarına sağlam bir temel vererek geri döner. Bölüm 12, analitik ispatlar için @eq:pyt-distance uzaklık formülünü kullanır. Bu formülle, iki doğrunun dik olma koşulu eğimlerine ilişkin bir koşula dönüşür.
 
-S19'da @thm:pyt-acute-obtuse içindeki formüller, her üçgen için geçerli olan ve $\cos 90^\circ = 0$ durumu olarak Pisagor bağıntısını içeren $c^2 = a^2 + b^2 - 2ab\cos C$ kosinüs teoremine dönüşür. S23'te, herhangi bir boyutlu uzayda $(x_1, x_2, \ldots, x_n)$ vektörünün uzunluğu, @prop:pyt-box izlenerek $\sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$ ile tanımlanır. Sayılar kuramında, $n \ge 3$ için $x^n + y^n = z^n$ denkleminin doğal sayı çözümleri sorusu Fermat'nın son teoremiydi. Andrew Wiles 1994'te çözüm olmadığını ispatladı [@wiles1995].
+S19'da @thm:pyt-acute-obtuse içindeki formüller, her üçgen için geçerli olan ve $\cos 90^\circ = 0$ durumu olarak Pisagor bağıntısını içeren $c^2 = a^2 + b^2 - 2ab\cos C$ kosinüs teoremine dönüşür. S23'te, herhangi bir boyutlu uzayda $(x_1, x_2, \ldots, x_n)$ vektörünün uzunluğu, @prop:pyt-box izlenerek $\sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$ ile tanımlanır. Sayı teorisinde, $n \ge 3$ için $x^n + y^n = z^n$ denkleminin doğal sayı çözümleri sorusu Fermat'nın son teoremiydi. Andrew Wiles 1994'te çözüm olmadığını ispatladı [@wiles1995].
 
 ## Başka kitaplar
 

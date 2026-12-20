@@ -26,7 +26,7 @@ Bu problem, $y' = f(x, y)$ denkleminin $x_0$'ı içeren bir $I$ aralığında ta
 :::
 
 ::: example ex:ode-antiderivative (Sağ tarafında y olmayan bir denklem)
-$g$, bir $I$ aralığında sürekli olsun ve $x_0 \in I$ olsun. $y' = g(x)$, $y(x_0) = y_0$ probleminin $I$ üzerindeki çözümü, @thm:ftc-first gereğince $y(x) = y_0 + \int_{x_0}^x g(t)\,dt$ fonksiyonudur. $I$ üzerinde başka çözümü yoktur: $z$ ikinci bir çözümse $(y - z)' = 0$ olur, bu yüzden @prop:zero-derivative-constant gereğince $y - z$ sabittir ve sabit $y(x_0) - z(x_0) = 0$'dır. Demek ki bir diferansiyel denklem, integralin daha geniş bir biçimidir ve onun kuramı integralin kuramını içermelidir.
+$g$, bir $I$ aralığında sürekli olsun ve $x_0 \in I$ olsun. $y' = g(x)$, $y(x_0) = y_0$ probleminin $I$ üzerindeki çözümü, @thm:ftc-first gereğince $y(x) = y_0 + \int_{x_0}^x g(t)\,dt$ fonksiyonudur. $I$ üzerinde başka çözümü yoktur: $z$ ikinci bir çözümse $(y - z)' = 0$ olur, bu yüzden @prop:zero-derivative-constant gereğince $y - z$ sabittir ve sabit $y(x_0) - z(x_0) = 0$'dır. Demek ki bir diferansiyel denklem, integralin daha geniş bir biçimidir ve onun teorisi integralin teorisini içermelidir.
 :::
 
 ## Yön alanları

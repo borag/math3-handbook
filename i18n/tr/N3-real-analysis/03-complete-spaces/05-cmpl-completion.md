@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{Q}$ uzayı tam değildir, ama tam olan $\mathbb{R}$ uzayının içinde yer alır ve her gerçek sayı rasyonel sayıların bir limitidir. Bu kısım, her metrik uzayın aynı biçimde tam bir uzayın içinde yer aldığını ve daha büyük uzayın bir izometriye kadar tek olduğunu gösterir.
+$\mathbb{Q}$ uzayı tam değildir, ama tam olan $\mathbb{R}$ uzayının içinde yer alır ve her gerçek sayı rasyonel sayıların bir limitidir. Bu kısım, her metrik uzayın aynı biçimde tam bir uzayın içinde yer aldığını ve daha büyük uzayın bir izometri farkıyla tek olduğunu gösterir.
 
 ::: definition def:cmpl-completion (Tamlama)
 Tam bir $\widehat{X}$ metrik uzayı ile, görüntüsü $\iota(X)$ $\widehat{X}$ içinde yoğun olan bir $\iota \colon X \to \widehat{X}$ izometrik gömmesinin oluşturduğu çifte bir $X$ metrik uzayının bir **tamlama**sı (completion) denir.
@@ -68,7 +68,7 @@ Madde 2, sonraki kısmın genişleme teoreminden çıkar ve onu orada ispatları
 4. $C[0, 1]$'in $L^1$ uzaklığıyla tamlaması yeni bir uzaydır. Bölüm 13, bu uzayın noktalarını integrallenebilir fonksiyon sınıflarıyla özdeşleştirir.
 :::
 
-Kuruluş, $\widehat{X}$'i dizi sınıflarının bir kümesi olarak verir. Bu, boşlukları doldurulmuş bir uzay resminden çok uzaktır. Teoremin 2. maddesi, önemli olanın yalnızca bu resim olduğunu gösterir: herhangi iki tamlama, $X$'in kopyalarını sabit bırakan bir izometriye kadar aynıdır. Uygulamada bir tamlama, örneklerdeki gibi, $X$'in yoğun bir alt küme olarak yer aldığı tam bir uzay bularak bulunur. Kuruluş ise yalnızca, bir tamlamanın var olduğunu bilmek için gereklidir.
+Kuruluş, $\widehat{X}$'i dizi sınıflarının bir kümesi olarak verir. Bu, boşlukları doldurulmuş bir uzay resminden çok uzaktır. Teoremin 2. maddesi, önemli olanın yalnızca bu resim olduğunu gösterir: herhangi iki tamlama, $X$'in kopyalarını sabit bırakan bir izometri farkıyla aynıdır. Uygulamada bir tamlama, örneklerdeki gibi, $X$'in yoğun bir alt küme olarak yer aldığı tam bir uzay bularak bulunur. Kuruluş ise yalnızca, bir tamlamanın var olduğunu bilmek için gereklidir.
 
 ::: check chk:cmpl-completion
 1. $\mathbb{Q} \cap [0, 1]$ kümesinin ve olağan uzaklıkla $\{ 2^{-n} : n \ge 0 \}$ kümesinin bir tamlamasını bulun.

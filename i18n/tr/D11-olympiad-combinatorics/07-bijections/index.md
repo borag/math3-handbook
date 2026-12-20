@@ -1,5 +1,5 @@
 ---
-title: Bire bir eşlemeler ve kombinatoryal özdeşlikler
+title: Birebir eşlemeler ve kombinatoryal özdeşlikler
 source: content/D11-olympiad-combinatorics/07-bijections/index.md
 source_hash: "289e1188"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,9 +12,9 @@ reviewed_by: ""
 Üç biçimde tek bir nesne. Solda: köşeleri 0'dan 5'e numaralı bir altıgenin üçgenlemesi ve üçgenlerin dual ağacı, kökü tabandaki üçgendedir. Ortada: dört düğümlü aynı ikili ağaç. Sağda: $w(T) = U \, w(L) \, D \, w(R)$ kuralıyla elde edilen Dyck yolu $UUDUDDUD$.
 :::
 
-Bire bir eşleme, iki kümenin aynı büyüklükte olduğunu ispatlar ve çoğu zaman nedenini de açıklar. Bir olimpiyat probleminde eşleme nadiren verilir. Onu sizin bulmanız gerekir ve aramanın birkaç standart hamlesi vardır. Bir nesneyi doğal bir yerden kesin, örneğin bir yolun ilk dönüş noktasından. Onu döndürün ve tek iyi döndürmeyi seçin. Ters işaretli nesneleri eşleştirin, böylece ikililer birbirini götürsün. Ya da çok nesneyi tek nesneye gönderin ve her birine kaç nesne gittiğini sayın.
+Birebir eşleme, iki kümenin aynı büyüklükte olduğunu ispatlar ve çoğu zaman nedenini de açıklar. Bir olimpiyat probleminde eşleme nadiren verilir. Onu sizin bulmanız gerekir ve aramanın birkaç standart hamlesi vardır. Bir nesneyi doğal bir yerden kesin, örneğin bir yolun ilk dönüş noktasından. Onu döndürün ve tek iyi döndürmeyi seçin. Ters işaretli nesneleri eşleştirin, böylece ikililer birbirini götürsün. Ya da çok nesneyi tek nesneye gönderin ve her birine kaç nesne gittiğini sayın.
 
-Kısım 1, eşleme yoluyla ispatı hatırlatır ve IMO 2008'deki lambaları $2^{k-n}$'ye 1 olan bir dönüşümle çözer. Kısım 2, Catalan ailelerini doğrudan birbirine bağlar ve bir dizinin iyi döndürmelerini sayan devir lemmasını ispatlar. Kısım 3, alterne toplamları involüsyonlarla sayılara çevirir ve düzensiz sıralamalar hakkında iki ispat verir. Kısım 4, bölüntüler üzerine Glaisher teoremini ve Euler'in beşgen sayı teoreminin Franklin ispatını verir. Kısım 5, bire bir olmayan dönüşümleri kullanır: IMO 1989'daki permütasyonlar için bir birebir fonksiyon ve IMO 1995'teki alt kümeler için bir kaydırma.
+Kısım 1, eşleme yoluyla ispatı hatırlatır ve IMO 2008'deki lambaları $2^{k-n}$'ye 1 olan bir dönüşümle çözer. Kısım 2, Catalan ailelerini doğrudan birbirine bağlar ve bir dizinin iyi döndürmelerini sayan devir lemmasını ispatlar. Kısım 3, alterne toplamları involüsyonlarla sayılara çevirir ve düzensiz sıralamalar hakkında iki ispat verir. Kısım 4, bölüntüler üzerine Glaisher teoremini ve Euler'in beşgen sayı teoreminin Franklin ispatını verir. Kısım 5, birebir olmayan dönüşümleri kullanır: IMO 1989'daki permütasyonlar için bir birebir fonksiyon ve IMO 1995'teki alt kümeler için bir kaydırma.
 
 ## Hedefler
 

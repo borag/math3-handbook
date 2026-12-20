@@ -36,7 +36,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 ## Bu kitap kimler için
 
-Kitap, F2 Mantık'ı bitirmiş üçüncü sınıf üniversite öğrencileri içindir. Ayrıca hesaplama teorisini tam ispatlarla, çok sayıda resimle ve çalıştırılacak programlarla öğrenmek isteyen, kendi kendine öğrenen yetişkinler içindir. Bir bilgisayarın neleri yapamayacağını bilmek isteyen programcılar kitapta daha kısa bir yol izleyebilir (aşağıdaki “Okuma yolları” kısmına bakın). D14 Hesaplama Karmaşıklığı, F13 İspat Kuramı ve F21 Algoritmik Rastgelelik bu kitaptan başlar; F15 Modern Matematik Tarihi bu kitabı kullanır.
+Kitap, F2 Mantık'ı bitirmiş üçüncü sınıf üniversite öğrencileri içindir. Ayrıca hesaplama teorisini tam ispatlarla, çok sayıda resimle ve çalıştırılacak programlarla öğrenmek isteyen, kendi kendine öğrenen yetişkinler içindir. Bir bilgisayarın neleri yapamayacağını bilmek isteyen programcılar kitapta daha kısa bir yol izleyebilir (aşağıdaki “Okuma yolları” kısmına bakın). D14 Hesaplama Karmaşıklığı, F13 İspat Teorisi ve F21 Algoritmik Rastgelelik bu kitaptan başlar; F15 Modern Matematik Tarihi bu kitabı kullanır.
 
 F1 İspatlar'dan tümevarımı, özyinelemeli tanımları, sayılabilir kümeleri ve köşegen yöntemini bilmeniz gerekir. F2'den önermeler ve birinci mertebeden mantığı, tamlık teoremini, Peano aritmetiğini ve Robinson aritmetiğini, sınırlı formülleri, Gödel numaralarını, $\beta$ fonksiyonunu ve eksiklik teoremlerinin ifadelerini bilmeniz gerekir. Önce @sec:f5-are-you-ready testini çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten F1 ya da F2 kısmının adını verir, böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
 
@@ -77,7 +77,7 @@ Kesim II, yani Bölüm 6 ile 8 arası, karar verilemezlikle ilgilidir. Bölüm 6
 
 Kesim III, yani Bölüm 9 ile 11 arası, mantık ve çözülemez problemlerin hiyerarşisiyle ilgilidir. Bölüm 9 Gödel'in eksiklik teoremlerini durma probleminden ispatlar ve bunlarla birlikte F2'nin ispatsız verdiği teoremleri ispatlar. Bölüm 10 kümeleri onları tanımlayan niceleyicilere ve onlara karar veren kâhinlere göre sıralar. Bölüm 11 çözülemezlik derecelerini inceler ve Post problemini öncelik yöntemiyle çözer.
 
-Kesim IV, yani Bölüm 12 ile 14 arası, kuramı uygular. Bölüm 12 bir dizgideki bilgiyi en kısa tanımıyla ölçer. Bölüm 13 Hilbert'in onuncu probleminin algoritmasının olmadığını ispatlar; bu, kitabın dönüm noktasıdır. Bölüm 14 bir hesaplamanın adımlarını sayar ve P ve NP sınıflarına ve Cook-Levin teoremine giden köprüyü kurar.
+Kesim IV, yani Bölüm 12 ile 14 arası, teorisi uygular. Bölüm 12 bir dizgideki bilgiyi en kısa tanımıyla ölçer. Bölüm 13 Hilbert'in onuncu probleminin algoritmasının olmadığını ispatlar; bu, kitabın dönüm noktasıdır. Bölüm 14 bir hesaplamanın adımlarını sayar ve P ve NP sınıflarına ve Cook-Levin teoremine giden köprüyü kurar.
 
 ## Okuma yolları
 
@@ -91,4 +91,4 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1, 2, 4, 6, 7 ve 8 çekirdektir ve ço
 - F21 Algoritmik Rastgelelik'e: çekirdek, sonra Bölüm 10 ve 12.
 - Bir dönemlik ders: Bölüm 1, 2, 4 ve 6 ile 9 arası.
 
-Başlığında “Bağlantı” sözcüğü olan bazı kısımlar bir bölümü bitirir. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar. Bu kitaplar sonlu otomatlar için D2 Kombinatorik, tipli terimler için F4 Biçimsel Matematik ve ordinaller için F3 Kümeler Kuramı'dır. Diğerleri Pell denklemi için T1 Temel Sayılar Teorisi ve P ile NP sınıfları için D12 Algoritmalar'dır. Bunları atlayabilirsiniz ve sonraki hiçbir bölüm onlara ihtiyaç duymaz.
+Başlığında “Bağlantı” sözcüğü olan bazı kısımlar bir bölümü bitirir. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar. Bu kitaplar sonlu otomatlar için D2 Kombinatorik, tipli terimler için F4 Biçimsel Matematik ve ordinaller için F3 Kümeler Teorisi'dir. Diğerleri Pell denklemi için T1 Temel Sayı Teorisi ve P ile NP sınıfları için D12 Algoritmalar'dır. Bunları atlayabilirsiniz ve sonraki hiçbir bölüm onlara ihtiyaç duymaz.

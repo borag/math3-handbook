@@ -1,5 +1,5 @@
 # The labels of figs/F1/f1-peano-chain.py in Turkish.
 'a Peano system': 'bir Peano sistemi'
-'s(0) = s(3): s is not injective': 's(0) = s(3): s bire bir değil'
+'s(0) = s(3): s is not injective': 's(0) = s(3): s birebir değil'
 '0 = s(2): 0 is a successor': '0 = s(2): 0 bir ardıl'
 'an extra chain: induction fails': 'fazladan zincir: tümevarım bozulur'

@@ -115,7 +115,7 @@ $H \supseteq N$ bir alt grup olsun. O zaman $\pi(H)$ bir alt gruptur, çünkü b
 
 Dönüşümler birbirinin tersidir. $\pi$ örten olduğundan $\pi(\pi^{-1}(\bar H)) = \bar H$. Ters sırada, $\pi^{-1}(\pi(H))$, $H$ içindeki bir $h$ için $aN = hN$ olan $a$ elemanlarının kümesidir; bu $HN = H$'dir, çünkü $N \subseteq H$. İki dönüşüm de tanımları gereğince içermeyi korur.
 
-İndeks için $aH$ yan kümesini, $G/N$ içindeki $H/N$'nin $\pi(a)\pi(H)$ yan kümesine gönderin. Ancak ve ancak $a^{-1}b \in H$ ise $aH = bH$ olur ve $H = \pi^{-1}(\pi(H))$ olduğundan, ancak ve ancak $\pi(a^{-1}b) \in \pi(H)$ ise $a^{-1}b \in H$ olur. Yani dönüşüm iyi tanımlı ve bire birdir; $\pi$ örten olduğundan dönüşüm de örtendir.
+İndeks için $aH$ yan kümesini, $G/N$ içindeki $H/N$'nin $\pi(a)\pi(H)$ yan kümesine gönderin. Ancak ve ancak $a^{-1}b \in H$ ise $aH = bH$ olur ve $H = \pi^{-1}(\pi(H))$ olduğundan, ancak ve ancak $\pi(a^{-1}b) \in \pi(H)$ ise $a^{-1}b \in H$ olur. Yani dönüşüm iyi tanımlı ve birebirdir; $\pi$ örten olduğundan dönüşüm de örtendir.
 
 Normallik için: $H$ normalse $\pi(g)\pi(h)\pi(g)^{-1} = \pi(ghg^{-1}) \in \pi(H)$. Tersine, $\pi(H)$ normalse $\pi(ghg^{-1}) \in \pi(H)$, yani $ghg^{-1} \in \pi^{-1}(\pi(H)) = H$.
 :::
@@ -129,7 +129,7 @@ $g \mapsto c_g$ dönüşümü $G$'den $\operatorname{Inn}(G)$ üzerine bir homom
 :::
 
 ::: solution exr:hom-aut-cyclic-proof
-Her $\mu_k$ bir homomorfizmadır, çünkü $k(a + b) = ka + kb$. $k$, tersi $l$ olan bir birimse $\mu_l$, $\mu_k$'nin tersidir, bu yüzden $\mu_k$ bir otomorfizmadır. Ayrıca $\mu_k \mu_l = \mu_{kl}$, bu yüzden $k \mapsto \mu_k$, $U(n)$'den $\operatorname{Aut}(\mathbb{Z}/n)$'ye bir homomorfizmadır. Bire birdir, çünkü $\mu_k(1) = k$. Örtendir: $\varphi$ bir otomorfizma ve $k = \varphi(1)$ olsun. O zaman @prop:hom-basic uyarınca $\varphi(a) = \varphi(a \cdot 1) = ak$, yani $\varphi = \mu_k$. $\varphi$ örten olduğundan $k$, $\mathbb{Z}/n$'yi üretir, bu yüzden @cor:cos-generators uyarınca $\gcd(k, n) = 1$ ve $k$ bir birimdir.
+Her $\mu_k$ bir homomorfizmadır, çünkü $k(a + b) = ka + kb$. $k$, tersi $l$ olan tersinir bir elemansa $\mu_l$, $\mu_k$'nin tersidir, bu yüzden $\mu_k$ bir otomorfizmadır. Ayrıca $\mu_k \mu_l = \mu_{kl}$, bu yüzden $k \mapsto \mu_k$, $U(n)$'den $\operatorname{Aut}(\mathbb{Z}/n)$'ye bir homomorfizmadır. Birebirdir, çünkü $\mu_k(1) = k$. Örtendir: $\varphi$ bir otomorfizma ve $k = \varphi(1)$ olsun. O zaman @prop:hom-basic uyarınca $\varphi(a) = \varphi(a \cdot 1) = ak$, yani $\varphi = \mu_k$. $\varphi$ örten olduğundan $k$, $\mathbb{Z}/n$'yi üretir, bu yüzden @cor:cos-generators uyarınca $\gcd(k, n) = 1$ ve $k$ tersinir bir elemandır.
 :::
 
 ::: solution exr:hom-no-onto-q8-z4

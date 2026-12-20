@@ -48,7 +48,7 @@ Yukarıdaki diyagramda sağ karenin bir geri çekme olduğunu varsayın. O zaman
 :::
 
 ::: figure fig:lim-pasting {fig=f6-lim-pasting width=0.85}
-Yapıştırma lemması. Solda: yan yana iki kare, her biri bir geri çekme, köşe işaretleri $A$ ve $B$'dedir. Sağda: dış dikdörtgen, o da bir geri çekmedir. Program, en çok dört elemanlı kümeler arasında $300$ rastgele $d \colon D \to E$, $e \colon E \to F$ ve $z \colon C \to F$ fonksiyonu alır. $B = E \times_F C$ ve $A = D \times_E B$ kümelerini ikililer kümesi olarak oluşturur ve $(p, (q, r)) \mapsto (p, r)$ fonksiyonunun $A$'dan $D \times_F C$'ye bire bir örten olduğunu kontrol eder. Aynı veriler üzerinde öbür yarıyı da kontrol eder: dikdörtgen ve sağ kare geri çekme ise sol kare de bir geri çekmedir.
+Yapıştırma lemması. Solda: yan yana iki kare, her biri bir geri çekme, köşe işaretleri $A$ ve $B$'dedir. Sağda: dış dikdörtgen, o da bir geri çekmedir. Program, en çok dört elemanlı kümeler arasında $300$ rastgele $d \colon D \to E$, $e \colon E \to F$ ve $z \colon C \to F$ fonksiyonu alır. $B = E \times_F C$ ve $A = D \times_E B$ kümelerini ikililer kümesi olarak oluşturur ve $(p, (q, r)) \mapsto (p, r)$ fonksiyonunun $A$'dan $D \times_F C$'ye birebir örten olduğunu kontrol eder. Aynı veriler üzerinde öbür yarıyı da kontrol eder: dikdörtgen ve sağ kare geri çekme ise sol kare de bir geri çekmedir.
 :::
 
 Lemma, sağ karenin bir geri çekme olmasını ister. $C = E = F$ bir nokta olsun, $B$ iki nokta olsun ve $b$ ile $y$ olabilecek tek fonksiyonlar olsun. $A = D$ bir nokta olsun, $x$ birim fonksiyon olsun ve $a$, $B$'ye giden iki fonksiyondan biri olsun. Dış dikdörtgen bir geri çekmedir, çünkü $D \times_F C$ bir noktadır. Sol kare geri çekme değildir, çünkü $D \times_E B$ iki noktalıdır.

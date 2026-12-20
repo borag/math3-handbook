@@ -41,7 +41,7 @@ $T \colon F[x] \to F$ doğrusal dönüşümü, $a_k = T(x^k)$ sayılarıyla beli
 
 ## Hom(V, W) uzayının boyutu
 
-Sonlu boyutta A1'in matrisleri $\operatorname{Hom}(V, W)$ uzayına koordinatlar verir. $V$'nin bir $v_1, \dots, v_n$ tabanını ve $W$'nin bir $w_1, \dots, w_m$ tabanını sabitleyin. $T$'nin matrisinin $j$ sütununda $Tv_j$ vektörünün koordinatları bulunur. $T$'den matrisine giden dönüşüm doğrusaldır, çünkü $(S + T)v_j$ vektörünün koordinatları koordinatların toplamlarıdır. @thm:fld-free-on-basis gereğince bu dönüşüm bire bir ve örtendir, çünkü sütunlar istenildiği gibi seçilebilir. Demek ki bu, $\operatorname{Hom}(V, W)$ uzayından $F^{m \times n}$ uzayına bir izomorfizmadır.
+Sonlu boyutta A1'in matrisleri $\operatorname{Hom}(V, W)$ uzayına koordinatlar verir. $V$'nin bir $v_1, \dots, v_n$ tabanını ve $W$'nin bir $w_1, \dots, w_m$ tabanını sabitleyin. $T$'nin matrisinin $j$ sütununda $Tv_j$ vektörünün koordinatları bulunur. $T$'den matrisine giden dönüşüm doğrusaldır, çünkü $(S + T)v_j$ vektörünün koordinatları koordinatların toplamlarıdır. @thm:fld-free-on-basis gereğince bu dönüşüm birebir ve örtendir, çünkü sütunlar istenildiği gibi seçilebilir. Demek ki bu, $\operatorname{Hom}(V, W)$ uzayından $F^{m \times n}$ uzayına bir izomorfizmadır.
 
 ::: proposition prop:fld-dim-hom (Doğrusal dönüşümler uzayının boyutu)
 $V$ ve $W$ sonlu boyutluysa $\dim \operatorname{Hom}(V, W) = \dim V \cdot \dim W$ olur. Bir taban, $1 \le i \le m$ ve $1 \le j \le n$ için $E_{ij} v_j = w_i$ ve $k \neq j$ için $E_{ij} v_k = 0$ olan $E_{ij}$ dönüşümleriyle verilir.

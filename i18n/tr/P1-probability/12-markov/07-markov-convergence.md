@@ -31,16 +31,16 @@ $$ d_{TV}(\mu, \nu) = \mu(B^*) - \nu(B^*) = \frac12 \sum_{i \in S} |\mu(i) - \nu
 
 Go paketinin `TV` fonksiyonu @eq:markov-tv ifadesini hesaplar. Hava durumu zincirinde, güneşli ve yağmurlu durumdan bir adım sonraki dağılımlar $(0.7, 0.2, 0.1)$ ve $(0.2, 0.3, 0.5)$'tir. Aralarındaki uzaklık $\frac12 (0.5 + 0.1 + 0.4) = 0.5$ olur ve “güneşli” olayıyla elde edilir.
 
-## Eşleme
+## Bağlaşım
 
-::: definition def:coupling (Eşleme)
-$S$ üzerindeki iki $\mu$ ve $\nu$ dağılımının bir **eşleme**si (coupling), aynı olasılık uzayında tanımlı, $X \sim \mu$ ve $Y \sim \nu$ olan bir $(X, Y)$ rastgele değişken çiftidir.
+::: definition def:coupling (Bağlaşım)
+$S$ üzerindeki iki $\mu$ ve $\nu$ dağılımının bir **bağlaşım**ı (coupling), aynı olasılık uzayında tanımlı, $X \sim \mu$ ve $Y \sim \nu$ olan bir $(X, Y)$ rastgele değişken çiftidir.
 :::
 
-Her dağılım çiftinin bir eşlemesi vardır: $X$ ve $Y$'yi bağımsız alın. Başka eşlemeler $X$ ile $Y$'yi mümkün olduğunca sık eşit yapar.
+Her dağılım çiftinin bir bağlaşımı vardır: $X$ ve $Y$'yi bağımsız alın. Başka bağlaşımlar $X$ ile $Y$'yi mümkün olduğunca sık eşit yapar.
 
-::: lemma lem:coupling-inequality (Eşleme eşitsizliği)
-$(X, Y)$, $\mu$ ve $\nu$ dağılımlarının bir eşlemesi ise $d_{TV}(\mu, \nu) \le \mathbb{P}(X \ne Y)$ olur.
+::: lemma lem:coupling-inequality (Bağlaşım eşitsizliği)
+$(X, Y)$, $\mu$ ve $\nu$ dağılımlarının bir bağlaşımı ise $d_{TV}(\mu, \nu) \le \mathbb{P}(X \ne Y)$ olur.
 :::
 
 ::: proof
@@ -73,19 +73,19 @@ $$ d_{TV}(\mu P^n, \pi) \le (1 - \varepsilon)^t \le \frac{1}{1 - \varepsilon} \b
 bu da $C = \frac{1}{1 - \varepsilon}$ ve $\alpha = (1 - \varepsilon)^{1/m}$ ile iddianın kendisidir. Lemmadaki $m$ ve $\varepsilon$ sabitleri çift zincirinin her başlangıcı için geçerlidir, bu yüzden $C$ ve $\alpha$, $\mu$'ya bağlı değildir. $\mu$, $i$ noktasındaki nokta kütlesi ise $|P^n(i, j) - \pi(j)| \le d_{TV}(\mu P^n, \pi) \to 0$ olur.
 :::
 
-İspat yakınsamadan fazlasını verir: herhangi iki başlangıç için $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ olur. @exr:markov-coupling-glue alıştırması, bu eşitsizliği eşleme eşitsizliğinden elde etmeye yarayan eşlemeyi kurar: $T$ zamanına kadar $Y$'yi, ondan sonra $X$'i izleyen bir zincir yine $\nu$'dan başlayan bir zincirdir ve $X_n$'den yalnızca $T > n$ olduğunda farklıdır.
+İspat yakınsamadan fazlasını verir: herhangi iki başlangıç için $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ olur. @exr:markov-coupling-glue alıştırması, bu eşitsizliği bağlaşım eşitsizliğinden elde etmeye yarayan bağlaşımı kurar: $T$ zamanına kadar $Y$'yi, ondan sonra $X$'i izleyen bir zincir yine $\nu$'dan başlayan bir zincirdir ve $X_n$'den yalnızca $T > n$ olduğunda farklıdır.
 
 Go paketinin `CouplingTime` fonksiyonu iki kopyayı buluşana kadar çalıştırır.
 
-::: example ex:markov-coupling-weather (İki hava durumu zincirini eşlemek)
-Hava durumu zincirinin bir kopyasını güneşliden, bir kopyasını yağmurludan başlatın. @fig:coupling içindeki resim, 6 anında buluşan bir çalıştırmayı ve $x \ne y$ olan 6 çift üzerindeki çift zincirinden hesaplanan kesin kuyruk olasılığı $\mathbb{P}(T > n)$'yi gösterir. Ortalama buluşma zamanı $\mathbb{E}[T] = 3.572$ ve $\mathbb{P}(T > 5) = 0.1886$'dır. $n$ adım sonra iki dağılım arasındaki uzaklık $n = 1$'de $0.5$, $n = 2$'de $0.24$ ve $n = 5$'te $0.0256$'dır; bu, $\mathbb{P}(T > 5)$'in çok altındadır. Bağımsız kopyalar kötü bir eşlemedir: yalnızca rastlantıyla buluşurlar. Daha iyi bir eşleme sınırı keskinleştirir.
+::: example ex:markov-coupling-weather (İki hava durumu zincirinin bağlaşımı)
+Hava durumu zincirinin bir kopyasını güneşliden, bir kopyasını yağmurludan başlatın. @fig:coupling içindeki resim, 6 anında buluşan bir çalıştırmayı ve $x \ne y$ olan 6 çift üzerindeki çift zincirinden hesaplanan kesin kuyruk olasılığı $\mathbb{P}(T > n)$'yi gösterir. Ortalama buluşma zamanı $\mathbb{E}[T] = 3.572$ ve $\mathbb{P}(T > 5) = 0.1886$'dır. $n$ adım sonra iki dağılım arasındaki uzaklık $n = 1$'de $0.5$, $n = 2$'de $0.24$ ve $n = 5$'te $0.0256$'dır; bu, $\mathbb{P}(T > 5)$'in çok altındadır. Bağımsız kopyalar kötü bir bağlaşımdır: yalnızca rastlantıyla buluşurlar. Daha iyi bir bağlaşım sınırı keskinleştirir.
 :::
 
 ::: figure fig:coupling {fig=p1-coupling width=1}
-(a) Hava durumu zincirinin güneşliden ve yağmurludan başlayan iki kopyası (S, C, R: güneşli, bulutlu, yağmurlu). İlk kez aynı durumu paylaşana kadar, $T = 6$'ya kadar bağımsız hareket ederler, sonrasında birlikte hareket ederler. (b) Logaritmik ölçekte, buluşma zamanının $\mathbb{P}(T > n)$ kuyruğu (noktalar) ve güneşliden ve yağmurludan $n$ adım sonraki dağılımlar arasındaki $d_n$ uzaklığı (daireler). Eşleme eşitsizliği her daireyi kendi noktasının altına koyar. Uzaklık $n = 1$, 2 ve 6'da $0.5$, $0.24$ ve $0.0121$'dir.
+(a) Hava durumu zincirinin güneşliden ve yağmurludan başlayan iki kopyası (S, C, R: güneşli, bulutlu, yağmurlu). İlk kez aynı durumu paylaşana kadar, $T = 6$'ya kadar bağımsız hareket ederler, sonrasında birlikte hareket ederler. (b) Logaritmik ölçekte, buluşma zamanının $\mathbb{P}(T > n)$ kuyruğu (noktalar) ve güneşliden ve yağmurludan $n$ adım sonraki dağılımlar arasındaki $d_n$ uzaklığı (daireler). Bağlaşım eşitsizliği her daireyi kendi noktasının altına koyar. Uzaklık $n = 1$, 2 ve 6'da $0.5$, $0.24$ ve $0.0121$'dir.
 :::
 
-@fig:convergence-tv içindeki resim, hava durumu zinciri ve Ehrenfest zinciri için durağan dağılıma uzaklığı gösterir. Güneşliden başlayan hava durumu zincirinde uzaklık $n = 5$'te $0.01196$, $n = 10$'da $2.837 \cdot 10^{-4}$ ve $n = 20$'de $1.597 \cdot 10^{-7}$'dir. Bu değerler her adımda yaklaşık $\lambda_2 = 0.4732$ çarpanıyla, yani Kısım 2'deki ikinci özdeğerle azalır. Eşleme ispatı bir $\alpha < 1$ hızı verir, özdeğerler ise en iyi hızı verir.
+@fig:convergence-tv içindeki resim, hava durumu zinciri ve Ehrenfest zinciri için durağan dağılıma uzaklığı gösterir. Güneşliden başlayan hava durumu zincirinde uzaklık $n = 5$'te $0.01196$, $n = 10$'da $2.837 \cdot 10^{-4}$ ve $n = 20$'de $1.597 \cdot 10^{-7}$'dir. Bu değerler her adımda yaklaşık $\lambda_2 = 0.4732$ çarpanıyla, yani Kısım 2'deki ikinci özdeğerle azalır. Bağlaşım ispatı bir $\alpha < 1$ hızı verir, özdeğerler ise en iyi hızı verir.
 
 ::: figure fig:convergence-tv {fig=p1-convergence-tv width=1}
 Logaritmik ölçekte $d_{TV}(\mu P^n, \pi)$ uzaklığı. (a) Hava durumu zincirinin her bir durumundan başlayan hâli ve kesikli $\lambda_2^n$ doğrusu, $\lambda_2 = 0.4732$. Güneşliden başlayınca uzaklık $n = 5$'te $0.01196$, $n = 20$'de $1.597 \cdot 10^{-7}$'dir. (b) 0 durumundan başlayan, 3 toplu Ehrenfest zinciri (daireler) periyodu 2 olan bir zincirdir ve uzaklığı $n \ge 2$ için $\frac12$'de kalır. Tembel zincir $\frac12 (P + I)$ (noktalar) aperiyodiktir ve uzaklığı $\left(\frac23\right)^n$ gibi azalır; $n = 5$'te $\frac{8}{81}$'dir.
@@ -93,7 +93,7 @@ Logaritmik ölçekte $d_{TV}(\mu P^n, \pi)$ uzaklığı. (a) Hava durumu zinciri
 
 Periyodik Ehrenfest zinciri, teoremin neden aperiyodiklik istediğini gösterir. 0'dan başlayınca her çift zamanda zincir $\{0, 2\}$ kümesindedir. Bu kümenin durağan olasılığı $\frac18 + \frac38 = \frac12$'dir, bu yüzden uzaklık en az $\frac12$'dir. 0'dan ve 1'den başlayan iki kopya hiç buluşmaz: durumlarından biri hep tek, öbürü hep çifttir. Tembel zincir $\frac12$ olasılıkla yerinde kalır, kopyalar buluşabilir ve uzaklık 0'a gider.
 
-Uzaklığı küçültmek için kaç adım gerekir? Karışma zamanı, tüm $\mu$ başlangıçları için $d_{TV}(\mu P^n, \pi) \le \frac14$ olan ilk $n$'dir. Bu, David Levin, Yuval Peres ve Elizabeth Wilmer'in kitabında [@levin2017] anlatılan, Markov zincirlerinin modern kuramının ana sorusudur. Ünlü bir yanıt şudur: 52 kartlık bir desteyi karıştırmak için desteyi ikiye bölüp iç içe geçirerek yaklaşık 7 kez karıştırmak yeter.
+Uzaklığı küçültmek için kaç adım gerekir? Karışma zamanı, tüm $\mu$ başlangıçları için $d_{TV}(\mu P^n, \pi) \le \frac14$ olan ilk $n$'dir. Bu, David Levin, Yuval Peres ve Elizabeth Wilmer'in kitabında [@levin2017] anlatılan, Markov zincirlerinin modern teorisinin ana sorusudur. Ünlü bir yanıt şudur: 52 kartlık bir desteyi karıştırmak için desteyi ikiye bölüp iç içe geçirerek yaklaşık 7 kez karıştırmak yeter.
 
 ::: pitfall pit:markov-convergence-path
 Teorem dağılımlarla ilgilidir, yollarla değil. $X_n$'nin dağılımı $\pi$'ye yakınsar, ama zincirin kendisi hareket etmeyi sürdürür: hava durumu sonsuza kadar değişmeye devam eder ve $X_n$'nin bir limiti yoktur. Yakınsayan şey her durumun olasılığıdır. Ayrıca teoremin hızı zincire bağlıdır. İki durum grubu arasında nadiren geçiş yapan bir zincir, indirgenemez ve aperiyodik olsa bile yavaş karışır.

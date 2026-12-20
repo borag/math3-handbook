@@ -41,7 +41,7 @@ Yay için $X^{\mathsf T}X = \begin{pmatrix} 5 & 15 \\ 15 & 55 \end{pmatrix}$ mat
 ::: proposition prop:nlm-scheffe-shadows (Scheffé aralıkları)
 Normal doğrusal modelde, $1 - \alpha$ olasılıkla her $\mathbf{a} \in \mathbb{R}^p$ için şu sağlanır:
 $$ \big|\mathbf{a}^{\mathsf T}\hat{\boldsymbol{\beta}} - \mathbf{a}^{\mathsf T}\boldsymbol{\beta}\big| \le \sqrt{p\,F_{p, n-p, \alpha}}\;s\sqrt{\mathbf{a}^{\mathsf T}G\mathbf{a}} . $$ {#eq:nlm-scheffe}
-$\{\mathbf{a}^{\mathsf T}\mathbf{b} : \mathbf{b} \in E_\alpha\}$ aralığı, elipsoidin $\mathbf{a}$ doğrultusundaki gölgesidir ve @eq:nlm-scheffe aralığıdır.
+$\{\mathbf{a}^{\mathsf T}\mathbf{b} : \mathbf{b} \in E_\alpha\}$ aralığı, elipsoidin $\mathbf{a}$ yönündeki gölgesidir ve @eq:nlm-scheffe aralığıdır.
 :::
 
 ::: proof

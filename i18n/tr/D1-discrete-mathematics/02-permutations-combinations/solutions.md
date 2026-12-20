@@ -9,13 +9,13 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:sel-arrangements
-1. {başkan, sekreter} kümesinden 10 üyeye bire bir bir fonksiyon: $10^{\underline{2}} = 10 \cdot 9 = 90$ yol.
+1. {başkan, sekreter} kümesinden 10 üyeye birebir bir fonksiyon: $10^{\underline{2}} = 10 \cdot 9 = 90$ yol.
 2. $6^{\underline{3}} = 6 \cdot 5 \cdot 4 = 120$, 6 nesneden 3'ünün dizilimleri. Ayrıca $7!/4! = 7 \cdot 6 \cdot 5 = 210 = 7^{\underline{3}}$, 7 nesneden 3'ünün dizilimleri.
 3. Son artış 1. yerdeki $1 < 4$ artışıdır. 1'den büyük son eleman 4. yerdeki 2'dir. Yer değiştirme 2431 verir, kuyruğun ters çevrilmesi 2134 verir.
 :::
 
 ::: answer chk:sel-selections
-1. $\binom{8}{3} = \frac{8 \cdot 7 \cdot 6}{6} = 56$ ve $\binom{8}{5} = 56$ da aynıdır: tümleyen, 3 elemanlı alt kümelerden $[8]$'in 5 elemanlı alt kümelerine bire bir örten bir fonksiyondur.
+1. $\binom{8}{3} = \frac{8 \cdot 7 \cdot 6}{6} = 56$ ve $\binom{8}{5} = 56$ da aynıdır: tümleyen, 3 elemanlı alt kümelerden $[8]$'in 5 elemanlı alt kümelerine birebir örten bir fonksiyondur.
 2. Bir pizza, 9 malzemenin 3 elemanlı bir alt kümesidir, bu yüzden $\binom{9}{3} = 84$ pizza vardır.
 3. $\binom{6}{3} = 20$.
 :::
@@ -114,7 +114,7 @@ $c_i = a_i + i - 1$ olsun. $a_{i+1} \ge a_i$ olduğundan $c_{i+1} = a_{i+1} + i 
 
 ::: solution exr:sel-rooks
 1. Her satırda tek bir kale bulunur ve $i$. satırın kalesi $\sigma(i)$ sütunundadır, burada $\sigma$, $[8]$'in bir permütasyonudur. Dolayısıyla $8! = 40\,320$ yol vardır.
-2. Birinci yol: $k$ satırı $\binom{n}{k}$ yolla, $k$ sütunu $\binom{n}{k}$ yolla seçin, sonra seçilen satırlardan seçilen sütunlara bire bir örten bir fonksiyonu $k!$ yolla seçin. İkinci yol: $k$ satırı seçin, sonra en üst satırdan başlayarak, seçilen satırlardan $n$ sütuna bire bir bir fonksiyonu $n^{\underline{k}}$ yolla seçin. İkisi aynı sonucu verir, çünkü @thm:count-combinations gereğince $\binom{n}{k} k! = n^{\underline{k}}$ olur. Örneğin $4 \times 4$ bir tahtada 3 kale $16 \cdot 6 = 4 \cdot 24 = 96$ yolla yerleştirilir.
+2. Birinci yol: $k$ satırı $\binom{n}{k}$ yolla, $k$ sütunu $\binom{n}{k}$ yolla seçin, sonra seçilen satırlardan seçilen sütunlara birebir örten bir fonksiyonu $k!$ yolla seçin. İkinci yol: $k$ satırı seçin, sonra en üst satırdan başlayarak, seçilen satırlardan $n$ sütuna birebir bir fonksiyonu $n^{\underline{k}}$ yolla seçin. İkisi aynı sonucu verir, çünkü @thm:count-combinations gereğince $\binom{n}{k} k! = n^{\underline{k}}$ olur. Örneğin $4 \times 4$ bir tahtada 3 kale $16 \cdot 6 = 4 \cdot 24 = 96$ yolla yerleştirilir.
 :::
 
 ::: solution exr:sel-lex-rank

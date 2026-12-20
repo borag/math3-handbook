@@ -33,7 +33,7 @@ $\mathbb{R}$ üzerinde $x^2 + y^2 = z^2$ çemberi bir koniktir, dolayısıyla pr
 $z = 1$ haritasında çember bir elipstir. Başka haritalar başka eğriler gösterir. $xz = y^2$ koniği, $z = 1$ haritasında $x = y^2$ parabolüdür, $y = 1$ haritasında ise $xz = 1$ hiperbolüdür. Genel olarak bir konik, bir haritanın sonsuzdaki doğrusunu $0$, $1$ ya da $2$ noktada kesiyorsa o haritada sırasıyla bir elips, bir parabol ya da bir hiperbol olur. Parabolü ve hiperbolü bir çemberin görüntüleri olarak @exr:pmap-affine-types alıştırmasında bulacaksınız.
 
 ::: proposition prop:pmap-conic-parametrization (Rasyonel parametrizasyon)
-$[s:t] \mapsto [s^2 : st : t^2]$ dönüşümü, $\mathbf{P}^1(F)$'den $xz = y^2$ koniğine bire bir örten bir dönüşümdür. Dolayısıyla $\mathbb{F}_q$ üzerindeki bir koniğin tam $q + 1$ noktası vardır.
+$[s:t] \mapsto [s^2 : st : t^2]$ dönüşümü, $\mathbf{P}^1(F)$'den $xz = y^2$ koniğine birebir örten bir dönüşümdür. Dolayısıyla $\mathbb{F}_q$ üzerindeki bir koniğin tam $q + 1$ noktası vardır.
 :::
 
 ::: proof

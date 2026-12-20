@@ -16,7 +16,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $M \mathrel{=_\alpha} N$ | α-denklik, bağlı değişkenlerin adlarına kadar eşitlik | @sec:lcalc-terms |
+| $M \mathrel{=_\alpha} N$ | α-denklik, bağlı değişkenlerin adları farkıyla eşitlik | @sec:lcalc-terms |
 | $M \to_\beta N$ | β-indirgemenin bir adımı | @sec:lcalc-beta |
 | $M \twoheadrightarrow_\beta N$ | sıfır ya da daha çok adımda β-indirgeme | @sec:lcalc-beta |
 | $M \mathrel{=_\beta} N$ | β-çevrim, β-indirgemeyi içeren en küçük denklik bağıntısı | @sec:lcalc-beta |

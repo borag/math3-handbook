@@ -14,7 +14,7 @@ Gino Fano 1892'de projektif geometri için aksiyomlar yazdı ve bunları modelle
 
 ## Buradan nereye
 
-Bölüm 9, $\mathbf{P}^2(F)$ düzleminin doğruları doğrulara gönderen dönüşümlerini ve bu dönüşümlerin koruduğu çapraz oranı inceler. examples/G2/projective paketini bu dönüşümlerle ve konikler için Pascal teoremiyle genişletir. Bölüm 7, $\mathbb{RP}^2$'yi antipodal noktaları yapıştırılmış küre olarak yeniden ele alır ve ona bir uzaklık verir; sonuç eliptik düzlemdir. Bölüm 12, hiperbolik düzlemin Klein modelini $\mathbb{RP}^2$ içindeki bir koniğin içinde kurar. Doğrular kirişlerdir ve uzaklık, Bölüm 9'daki çapraz orandan elde edilir. Sonlu düzlemler tasarımlara ve kodlara götürür. @exr:rpp-incidence-matrix ile verilen geliş matrisi bu kuramın başlangıcıdır.
+Bölüm 9, $\mathbf{P}^2(F)$ düzleminin doğruları doğrulara gönderen dönüşümlerini ve bu dönüşümlerin koruduğu çapraz oranı inceler. examples/G2/projective paketini bu dönüşümlerle ve konikler için Pascal teoremiyle genişletir. Bölüm 7, $\mathbb{RP}^2$'yi antipodal noktaları yapıştırılmış küre olarak yeniden ele alır ve ona bir uzaklık verir; sonuç eliptik düzlemdir. Bölüm 12, hiperbolik düzlemin Klein modelini $\mathbb{RP}^2$ içindeki bir koniğin içinde kurar. Doğrular kirişlerdir ve uzaklık, Bölüm 9'daki çapraz orandan elde edilir. Sonlu düzlemler tasarımlara ve kodlara götürür. @exr:rpp-incidence-matrix ile verilen geliş matrisi bu teorinin başlangıcıdır.
 
 ## Başka kitaplar
 

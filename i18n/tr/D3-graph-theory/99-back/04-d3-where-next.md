@@ -14,11 +14,11 @@ Artık bir çizgenin yüksek bağlantılı olduğunu ya da mükemmel eşlemesi b
 
 ## D7 Ekstremal Kombinatorik
 
-Turán teoremi ve Bölüm 8'deki Erdős ve Stone teoremi, ekstremal çizge kuramının ilk sonuçlarıdır. D7 düzenlilik lemması, Zarankiewicz problemleri ve hiperçizgeler için ekstremal problemlerle devam eder ve önce D4'ü gerektirir. D7'den sonra D17 Ramsey Kuramı ve D18 Rastgele Çizgeler daha da ileri gider. D10 Yapısal Çizge Kuramı, Bölüm 12'deki minörleri Robertson ve Seymour'un çizge minör teoremine götürür ve G5'i de gerektirir.
+Turán teoremi ve Bölüm 8'deki Erdős ve Stone teoremi, ekstremal çizge teorisinin ilk sonuçlarıdır. D7 düzenlilik lemması, Zarankiewicz problemleri ve hiperçizgeler için ekstremal problemlerle devam eder ve önce D4'ü gerektirir. D7'den sonra D17 Ramsey Teorisi ve D18 Rastgele Çizgeler daha da ileri gider. D10 Yapısal Çizge Teorisi, Bölüm 12'deki minörleri Robertson ve Seymour'un çizge minör teoremine götürür ve G5'i de gerektirir.
 
 ## D12 Algoritmalar
 
-Kitap, çiçeklerle bir en büyük eşleme buldu ve düzlemselliği polinom zamanda test etti, ama bir çizgeyi üç renkle boyamak için hızlı bir yöntem bulamadı. D12 bunun nedenini açıklar: algoritmaların genel yöntemlerini, veri yapılarını, ağlardaki akışları ve 3-boyamanın zor bir problem olduğu NP-tamlık kuramını verir.
+Kitap, çiçeklerle bir en büyük eşleme buldu ve düzlemselliği polinom zamanda test etti, ama bir çizgeyi üç renkle boyamak için hızlı bir yöntem bulamadı. D12 bunun nedenini açıklar: algoritmaların genel yöntemlerini, veri yapılarını, ağlardaki akışları ve 3-boyamanın zor bir problem olduğu NP-tamlık teorisini verir.
 
 ## D13 Kısmi Sıralamalar, Kafesler ve Matroidler
 
@@ -30,4 +30,4 @@ Kőnig, Menger ve Tutte teoremleri, kılık değiştirmiş doğrusal programlama
 
 ## Daha sonra
 
-Bölüm 10 ve 11'deki spektral yöntemler D22 Spektral Çizge Kuramı ve Genişleticiler ile sürer. Çizgeler üzerindeki rastgele yürüyüşler P14 Karışma Süreleri'ne götürür. @sec:kur-heawood kısmındaki yüzeyler G5 Cebirsel Topoloji'nin konusudur.
+Bölüm 10 ve 11'deki spektral yöntemler D22 Spektral Çizge Teorisi ve Genişleticiler ile sürer. Çizgeler üzerindeki rastgele yürüyüşler P14 Karışma Süreleri'ne götürür. @sec:kur-heawood kısmındaki yüzeyler G5 Cebirsel Topoloji'nin konusudur.

@@ -22,7 +22,7 @@ $30!$ kaç tane 2 çarpanı içerir? 30'a kadar olan sayılar arasında 2'nin 15
 $m \leq 30$ olan her sayı, $v_2(m)$ kareden oluşan bir yığın taşır. Satırlar $15$, $7$, $3$ ve $1$ kare içerir. Bunlar $2$, $4$, $8$ ve $16$'nın katlarının sayılarıdır, bu yüzden $v_2(30!) = 26$ olur.
 :::
 
-$p$ bir asal ve $n \geq 0$ bir tam sayı olsun. $s_p(n)$, $n$'nin $p$ tabanındaki rakamlarının toplamı olsun (@prop:base-representation-unique). Örneğin $30 = 11110_2$ olduğundan $s_2(30) = 4$ olur.
+$p$ bir asal ve $n \geq 0$ bir tam sayı olsun. $s_p(n)$, $n$'nin $p$ tabanındaki basamaklarının toplamı olsun (@prop:base-representation-unique). Örneğin $30 = 11110_2$ olduğundan $s_2(30) = 4$ olur.
 
 ::: theorem thm:cheb-legendre-formula (Legendre formülü)
 $p$ bir asal ve $n \geq 1$ olsun. O zaman
@@ -34,7 +34,7 @@ $$
 ::: proof
 $1 \leq m \leq n$, $k \geq 1$ ve $p^k \mid m$ koşullarını sağlayan $(m, k)$ ikililerini sayalım. Sabit bir $m$ için bunlardan $v_p(m)$ tane vardır, bu yüzden ikililerin sayısı $\sum_{m \leq n} v_p(m) = v_p(n!)$ olur. Sabit bir $k$ için bunlardan $\lfloor n/p^k \rfloor$ tane vardır, $n$'ye kadar olan $p^k$'nin her katı için bir tane. Bu, birinci eşitliği ispatlar. Toplam sonludur, çünkü $p^k > n$ için terimler sıfır olur.
 
-İkinci eşitlik için $n = \sum_{i=0}^{r} a_i p^i$ yazalım, burada rakamlar $0 \leq a_i < p$ koşulunu sağlar. O zaman $\lfloor n/p^k \rfloor = \sum_{i \geq k} a_i p^{i - k}$ olur, çünkü $k$ konumunun altındaki rakamların toplamı $p^k$'den küçüktür. $k \geq 1$ üzerinden toplarsak şunu buluruz:
+İkinci eşitlik için $n = \sum_{i=0}^{r} a_i p^i$ yazalım, burada basamaklar $0 \leq a_i < p$ koşulunu sağlar. O zaman $\lfloor n/p^k \rfloor = \sum_{i \geq k} a_i p^{i - k}$ olur, çünkü $k$ konumunun altındaki basamakların toplamı $p^k$'den küçüktür. $k \geq 1$ üzerinden toplarsak şunu buluruz:
 $$
 \sum_{k \geq 1} \left\lfloor \frac{n}{p^k} \right\rfloor = \sum_{i=1}^{r} a_i (p^{i-1} + \cdots + p + 1) = \sum_{i=0}^{r} a_i \frac{p^i - 1}{p - 1} = \frac{n - s_p(n)}{p - 1} .
 $$
@@ -61,7 +61,7 @@ Bir binom katsayısındaki $p$ üssü, çıkarma yoluyla bulunur. $\binom{m + n}
 $$
 v_p \binom{m + n}{m} = \frac{s_p(m) + s_p(n) - s_p(m + n)}{p - 1} .
 $$
-$m$ ve $n$ sayılarını $p$ tabanında okuldaki yöntemle toplayın. Bir konumda rakamların toplamı en az $p$ ise o konumda toplamın $p$ eksiği kalır ve sonraki konuma 1 elde olarak aktarılır. Yani her elde, toplam rakam toplamını $p - 1$ azaltır. Bu, bir sonraki önermeyi ispatlar.
+$m$ ve $n$ sayılarını $p$ tabanında okuldaki yöntemle toplayın. Bir konumda basamakların toplamı en az $p$ ise o konumda toplamın $p$ eksiği kalır ve sonraki konuma 1 elde olarak aktarılır. Yani her elde, toplam basamak toplamını $p - 1$ azaltır. Bu, bir sonraki önermeyi ispatlar.
 
 ::: proposition prop:cheb-kummer (Kummer teoremi)
 $p$ bir asal ve $m, n \geq 0$ olsun. O zaman $v_p \binom{m + n}{m}$, $m$ ve $n$ sayılarının $p$ tabanında toplanmasındaki elde sayısıdır.
@@ -69,10 +69,10 @@ $p$ bir asal ve $m, n \geq 0$ olsun. O zaman $v_p \binom{m + n}{m}$, $m$ ve $n$ 
 
 Bu, Kummer'in 1852 tarihli karşılıklılık yasaları makalesinden gelen **Kummer teoremi**dir (Kummer's theorem) [@kummer1852]. Örneğin $\binom{30}{10}$ için: 2 tabanında $10 = 01010_2$ ve $20 = 10100_2$ elde olmadan toplanır, bu yüzden $\binom{30}{10}$ tek sayıdır. Öte yandan 3 tabanında $10 + 10 = 20$ işlemi $101_3 + 101_3 = 202_3$ olur ve elde yoktur, bu yüzden $3 \nmid \binom{20}{10}$ olur.
 
-Bir $\binom{n}{k}$ binom katsayısı, $k$ ve $n - k$ sayıları 2 tabanında elde olmadan toplanıyorsa tektir. Bu, $k$'nin her 1 ikili rakamı $n$'nin 1 olan bir konumunda bulunduğunda olur. @fig:cheb-kummer içindeki resim sonucu gösteriyor: 2 modülünde Pascal üçgeni, üçgenlerden oluşan bir üçgendir.
+Bir $\binom{n}{k}$ binom katsayısı, $k$ ve $n - k$ sayıları 2 tabanında elde olmadan toplanıyorsa tektir. Bu, $k$'nin 1 olan her ikili basamağı $n$'nin 1 olan bir konumunda bulunduğunda olur. @fig:cheb-kummer içindeki resim sonucu gösteriyor: 2 modülünde Pascal üçgeni, üçgenlerden oluşan bir üçgendir.
 
 ::: figure fig:cheb-kummer {fig=t1-cheb-kummer width=0.7}
-Pascal üçgeninin $n = 0, \dots, 31$ satırları; tek elemanlar doldurulmuştur. Kummer teoremi gereğince $\binom{n}{k}$, ancak ve ancak $k$'nin ikili rakamları $n$'ninkilerin arasında ise tektir.
+Pascal üçgeninin $n = 0, \dots, 31$ satırları; tek elemanlar doldurulmuştur. Kummer teoremi gereğince $\binom{n}{k}$, ancak ve ancak $k$'nin ikili basamakları $n$'ninkilerin arasında ise tektir.
 :::
 
 ::: check chk:cheb-legendre-formula

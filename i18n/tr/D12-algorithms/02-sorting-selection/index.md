@@ -12,9 +12,9 @@ Rastgele seçilmiş $n$ sayıdan oluşan bir listeyi dört kez sıralayın: ekle
 Dört sıralama yönteminin, her $n$ uzunluğu için 50 rastgele liste üzerindeki ortalama karşılaştırma sayısı, logaritmik ölçeklerle. Eklemeli sıralama eğimi 2 olan $n^2/4$ doğrusunu izler. Birleştirmeli sıralama, yığın sıralaması ve hızlı sıralama, kesikli çizilen $n \log_2 n$ doğrusuna yakın, eğimi 1 olan doğruları izler.
 :::
 
-D1, birleştirmeli sıralamanın $O(n \log n)$ karşılaştırma yaptığını ve yalnızca anahtarları karşılaştıran hiçbir yöntemin en kötü durumda bundan az karşılaştırma yapamayacağını ispatladı. Bu bölüm bu iki sonuçtan devam eder. İki yöntemin daha $O(n \log n)$ adımda sıraladığını ispatlar. Yığın sıralaması ikinci bir diziye ihtiyaç duymaz, hızlı sıralama ise ortalamada ve uygulamada hızlıdır. Bölüm, alt sınırın ortalamada da geçerli olduğunu ispatlar ve anahtarlar küçük tam sayılar olduğunda bu sınırın nasıl aşılacağını gösterir. Son kısım sıralamadan seçmeye döner: $n$ anahtarın $k$. en küçüğünü, örneğin medyanı, anahtarları sıralamadan bulun. Rastgele bir pivot bunu beklenen değerde $O(n)$ karşılaştırmayla yapar. Medyanların medyanı ise bunu en kötü durumda $O(n)$ karşılaştırmayla yapar.
+D1, birleştirmeli sıralamanın $O(n \log n)$ karşılaştırma yaptığını ve yalnızca anahtarları karşılaştıran hiçbir yöntemin en kötü durumda bundan az karşılaştırma yapamayacağını ispatladı. Bu bölüm bu iki sonuçtan devam eder. İki yöntemin daha $O(n \log n)$ adımda sıraladığını ispatlar. Yığın sıralaması ikinci bir diziye ihtiyaç duymaz, hızlı sıralama ise ortalamada ve uygulamada hızlıdır. Bölüm, alt sınırın ortalamada da geçerli olduğunu ispatlar ve anahtarlar küçük tam sayılar olduğunda bu sınırın nasıl aşılacağını gösterir. Son kısım sıralamadan seçmeye döner: $n$ anahtarın $k$. en küçüğünü, örneğin ortancayı, anahtarları sıralamadan bulun. Rastgele bir pivot bunu beklenen değerde $O(n)$ karşılaştırmayla yapar. Ortancaların ortancası ise bunu en kötü durumda $O(n)$ karşılaştırmayla yapar.
 
-Bölüm, Bölüm 1'deki maliyet türlerinin her birini kullanır. Yığın sıralaması ve medyanların medyanı en kötü durumda çözümlenir. Eklemeli sıralama ve karar ağaçları, rastgele girdiler üzerinden ortalamada çözümlenir. Hızlı sıralama ve hızlı seçme, kendi rastgele seçimleri üzerinden beklenen değerde çözümlenir.
+Bölüm, Bölüm 1'deki maliyet türlerinin her birini kullanır. Yığın sıralaması ve ortancaların ortancası en kötü durumda çözümlenir. Eklemeli sıralama ve karar ağaçları, rastgele girdiler üzerinden ortalamada çözümlenir. Hızlı sıralama ve hızlı seçme, kendi rastgele seçimleri üzerinden beklenen değerde çözümlenir.
 
 ## Hedefler
 
@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir diziyi bir pivot çevresinde bölmek, hızlı sıralamanın doğruluğunu ispatlamak ve beklenen karşılaştırma sayısını hesaplamak;
 - bir karşılaştırma sıralamasının ortalamada en az $\log_2 n!$ karşılaştırma yaptığını ve $n$ anahtarlı iki listeyi birleştirmenin $2n - 1$ karşılaştırma gerektirdiğini ispatlamak;
 - tam sayıları sayarak sıralama ve taban sıralaması ile doğrusal zamanda, gerçek sayıları ise kova sıralaması ile ortalamada sıralamak;
-- en küçüğü ve en büyüğü birlikte $\lceil 3n/2 \rceil - 2$ karşılaştırmayla, $k$. en küçük anahtarı ise rastgele pivotlarla ya da medyanların medyanı ile doğrusal zamanda bulmak.
+- en küçüğü ve en büyüğü birlikte $\lceil 3n/2 \rceil - 2$ karşılaştırmayla, $k$. en küçük anahtarı ise rastgele pivotlarla ya da ortancaların ortancası ile doğrusal zamanda bulmak.
 
 ## Ön koşullar
 

@@ -12,7 +12,7 @@ H. Grassmann *Ausdehnungslehre* adlı eserini 1844'te yayımladı [@grassmann184
 
 J. Plücker 1865'te uzaydaki doğruları altı koordinatla betimledi [@plucker1865]. Öğrencisi F. Klein, @ex:wedge-klein örneğindeki kuadriği inceledi. Cauchy-Binet formülü daha eskidir: J. Binet ve A.-L. Cauchy onu 1812'de sundular.
 
-É. Cartan 1899 dolaylarında diferansiyel formlar hesabını Grassmann'ın çarpımı üzerine kurdu ve $k$. dereceden formlar, alterne $k$-doğrusal formlardan oluşan alanlar oldu. W. V. D. Hodge yıldızı 1930'larda harmonik integraller kuramında tanıttı. @def:wedge-exterior-power içindeki gibi evrensel özellikle verilen cebirsel tanımı Bourbaki 1940'larda yerleştirdi.
+É. Cartan 1899 dolaylarında diferansiyel formlar hesabını Grassmann'ın çarpımı üzerine kurdu ve $k$. dereceden formlar, alterne $k$-doğrusal formlardan oluşan alanlar oldu. W. V. D. Hodge yıldızı 1930'larda harmonik integraller teorisinde tanıttı. @def:wedge-exterior-power içindeki gibi evrensel özellikle verilen cebirsel tanımı Bourbaki 1940'larda yerleştirdi.
 
 ## Buradan nereye
 

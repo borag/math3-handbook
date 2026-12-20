@@ -17,7 +17,7 @@ $$ \mu_j(\theta) = E_\theta X_1^j \quad \text{ve} \quad \hat m_j = \frac1n \sum_
 $\mu(\theta) = (\mu_1(\theta), \dots, \mu_k(\theta))$ dönüşümü modelin moment dönüşümüdür.
 
 ::: definition def:pest-method-of-moments (Momentler yöntemi)
-$\mu$ moment dönüşümünün $\Theta$ üzerinde bire bir olduğunu ve görüntüsünün $U \subseteq \mathbb{R}^k$ olduğunu varsayın. $\hat m = (\hat m_1, \dots, \hat m_k)$ vektörü $U$ içinde olduğunda, **momentler yöntemi** (method of moments) kestiricisi, $\mu(\hat\theta) = \hat m$ koşulunu sağlayan tek $\hat\theta \in \Theta$ değeridir, yani $\hat\theta = \mu^{-1}(\hat m)$. $\hat m$, $U$ dışında kaldığında kestirici $\Theta$ içinde önceden belirlenmiş bir değer alır.
+$\mu$ moment dönüşümünün $\Theta$ üzerinde birebir olduğunu ve görüntüsünün $U \subseteq \mathbb{R}^k$ olduğunu varsayın. $\hat m = (\hat m_1, \dots, \hat m_k)$ vektörü $U$ içinde olduğunda, **momentler yöntemi** (method of moments) kestiricisi, $\mu(\hat\theta) = \hat m$ koşulunu sağlayan tek $\hat\theta \in \Theta$ değeridir, yani $\hat\theta = \mu^{-1}(\hat m)$. $\hat m$, $U$ dışında kaldığında kestirici $\Theta$ içinde önceden belirlenmiş bir değer alır.
 :::
 
 $\mu_2, \dots, \mu_k$ yerine ortalamayı ve varyans gibi merkezî momentleri de eşleştirebiliriz. Bunlar aynı bilgiyi taşır, çünkü $E X^2 = \operatorname{Var} X + (E X)^2$ ve benzeri eşitlikler vardır; cevaplar da aynı çıkar. $\operatorname{Var}_\theta X$ ile eşleşen örneklem varyansı o zaman, $n$ böleniyle, $\hat\sigma_n^2 = \hat m_2 - \hat m_1^2$ olur.
@@ -46,7 +46,7 @@ Gama modelinin moment dönüşümü. (a) Parametre düzleminde sabit $\alpha$ ş
 Momentler yöntemi hafif koşullar altında tutarlıdır. Örneklem momentleri büyük sayılar yasasıyla yakınsar ve moment dönüşümünün tersi bu yakınsamayı aktarır.
 
 ::: theorem thm:pest-moments-consistent (Momentler yöntemi tutarlıdır)
-Her $\theta$ için $E_\theta |X_1|^k < \infty$ olsun, $\mu$ moment dönüşümü $\Theta$'dan $\mathbb{R}^k$ içindeki bir $U$ açık kümesi üzerine bire bir olsun ve tersi $\mu^{-1} : U \to \Theta$ sürekli olsun. O zaman momentler yöntemi kestiricisi $\hat\theta_n$, $\theta$ için güçlü tutarlıdır.
+Her $\theta$ için $E_\theta |X_1|^k < \infty$ olsun, $\mu$ moment dönüşümü $\Theta$'dan $\mathbb{R}^k$ içindeki bir $U$ açık kümesi üzerine birebir olsun ve tersi $\mu^{-1} : U \to \Theta$ sürekli olsun. O zaman momentler yöntemi kestiricisi $\hat\theta_n$, $\theta$ için güçlü tutarlıdır.
 :::
 
 ::: proof
@@ -63,7 +63,7 @@ Teorem hatanın büyüklüğü hakkında bir şey söylemez. Düzgün modelde he
 $(0, \theta)$ üzerinde düzgün modelde Ana 0.2, 0.3 ve 2.0 değerlerini gözlüyor. Momentler yöntemi $\hat\theta = 2\bar X_3 = 2 \cdot \frac{2.5}{3} \approx 1.67$ verir. Ama gözlemlerden biri 2.0'dır, bu yüzden kesinlikle $\theta \ge 2$'dir. Bu kestirim, model altında olanaksızdır. Yöntem ortalamaları eşleştirir ve dağılımın desteğini yok sayar. Bir kestirimin parametrenin olası bir değeri olduğunu ve veriyle tutarlı olduğunu her zaman kontrol edin.
 :::
 
-Yöntem ayrıca moment dönüşümünün bire bir olmasını ister. $\Theta = (0, 1) \times \mathbb{R}^2$ olan Tom'un karışımı için dönüşüm bire bir değildir, çünkü etiketler yer değiştirebilir.
+Yöntem ayrıca moment dönüşümünün birebir olmasını ister. $\Theta = (0, 1) \times \mathbb{R}^2$ olan Tom'un karışımı için dönüşüm birebir değildir, çünkü etiketler yer değiştirebilir.
 
 ::: check chk:pest-moments
 1. $E_p X = \frac1p$ olan geometrik modelde, $P_p(X = k) = (1 - p)^{k-1} p$, $k = 1, 2, \dots$, $p$ için momentler yöntemi kestiricisini bulun.

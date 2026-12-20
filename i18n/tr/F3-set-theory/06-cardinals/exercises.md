@@ -39,18 +39,18 @@ $\kappa$ sonsuz bir kardinal sayı olsun. @prop:crd-max yerine $\kappa \cdot \ka
 :::
 
 ::: exercise exr:crd-aleph-zero-n {level=2}
-Her $n \ge 1$ doğal sayısı için $\aleph_0^n = \aleph_0$ olduğunu, $n$ üzerinde tümevarımla, Cantor'un eşleme fonksiyonunu kullanarak ve @thm:crd-hessenberg kullanmadan ispatlayın. $\omega \times \omega \times \omega$ kümesinden $\omega$ kümesine açık bir bire bir örten fonksiyon verin.
+Her $n \ge 1$ doğal sayısı için $\aleph_0^n = \aleph_0$ olduğunu, $n$ üzerinde tümevarımla, Cantor'un eşleme fonksiyonunu kullanarak ve @thm:crd-hessenberg kullanmadan ispatlayın. $\omega \times \omega \times \omega$ kümesinden $\omega$ kümesine açık bir birebir örten fonksiyon verin.
 :::
 
 ::: exercise exr:crd-plane {level=2}
 $|\mathbb{R} \times \mathbb{R}| = |\mathbb{R}|$ olduğunu iki yolla ispatlayın.
 
 1. @prop:crd-continuum ve @prop:crd-power-laws içindeki yasaları kullanarak.
-2. $\mathcal{P}(\omega) \times \mathcal{P}(\omega)$ kümesinden $\mathcal{P}(\omega)$ kümesine açık bir bire bir örten fonksiyonla.
+2. $\mathcal{P}(\omega) \times \mathcal{P}(\omega)$ kümesinden $\mathcal{P}(\omega)$ kümesine açık bir birebir örten fonksiyonla.
 :::
 
 ::: exercise exr:crd-power-laws {level=2}
-1. @prop:crd-power-laws içindeki madde 3'ün bire bir örten fonksiyonunu açıkça yazın ve bire bir örten olduğunu ispatlayın.
+1. @prop:crd-power-laws içindeki madde 3'ün birebir örten fonksiyonunu açıkça yazın ve birebir örten olduğunu ispatlayın.
 2. Madde 4'ün $\kappa = \lambda = \kappa' = 0$ ve $\lambda' = 1$ için bozulduğunu gösterin.
 3. Sonlu kardinal sayılarla $(\kappa^\lambda)^\mu$ ile $\kappa^{(\lambda^\mu)}$ değerlerinin farklı olabileceğini gösterin.
 :::
@@ -64,7 +64,7 @@ $|\mathbb{R} \times \mathbb{R}| = |\mathbb{R}|$ olduğunu iki yolla ispatlayın.
 :::
 
 ::: exercise exr:crd-hartogs-bound {level=3}
-$A$ bir küme olsun. Seçim aksiyomunu kullanmadan, $h(A)$ kümesinden $\mathcal{P}(\mathcal{P}(A \times A))$ kümesine bir bire bir fonksiyon verin. İpucu: $\alpha$'yı, tipi $\alpha$ olan $R \subseteq A \times A$ iyi sıralamalarının kümesine gönderin.
+$A$ bir küme olsun. Seçim aksiyomunu kullanmadan, $h(A)$ kümesinden $\mathcal{P}(\mathcal{P}(A \times A))$ kümesine bir birebir fonksiyon verin. İpucu: $\alpha$'yı, tipi $\alpha$ olan $R \subseteq A \times A$ iyi sıralamalarının kümesine gönderin.
 :::
 
 ::: exercise exr:crd-omega-one-square {level=3}
@@ -98,7 +98,7 @@ Hessenberg'in *Grundbegriffe der Mengenlehre* [@hessenberg1906] adlı eserinin, 
 :::
 
 ::: exercise exr:crd-hartogs-paper {level=4 source=hartogs1915}
-Hartogs'un 1915 tarihli makalesini [@hartogs1915] okuyun. Hartogs'un ne von Neumann ordinalleri ne de değiştirme aksiyomu vardı. Verilen bir kümenin içine bire bir gönderilemeyen iyi sıralı bir kümeyi nasıl kuruyor? Sonra onun ikinci sonucunu ispatlayın: herhangi iki küme $\preceq$ ile karşılaştırılabiliyorsa her kümenin bir iyi sıralaması vardır. @thm:crd-hartogs kullanın.
+Hartogs'un 1915 tarihli makalesini [@hartogs1915] okuyun. Hartogs'un ne von Neumann ordinalleri ne de değiştirme aksiyomu vardı. Verilen bir kümenin içine birebir gönderilemeyen iyi sıralı bir kümeyi nasıl kuruyor? Sonra onun ikinci sonucunu ispatlayın: herhangi iki küme $\preceq$ ile karşılaştırılabiliyorsa her kümenin bir iyi sıralaması vardır. @thm:crd-hartogs kullanın.
 :::
 
 ::: exercise exr:crd-cantor-1878 {level=4 source=cantor1878}

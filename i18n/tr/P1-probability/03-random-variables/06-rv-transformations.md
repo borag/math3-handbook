@@ -64,7 +64,7 @@ ayrıca $y \notin J$ için $f_Y(y) = 0$ olur.
 :::
 
 ::: proof
-$g'$, $I$ aralığında sürekli ve hiçbir yerde 0 olmadığından, ara değer teoremi gereğince (N1, Bölüm 5) tek bir işarete sahiptir. Dolayısıyla $g$ kesin monotondur ve [[injective|bire birdir]], $J$ açık bir aralıktır ve $h$'nin sürekli türevi $h'(y) = 1 / g'(h(y))$ olur (N1, Bölüm 7).
+$g'$, $I$ aralığında sürekli ve hiçbir yerde 0 olmadığından, ara değer teoremi gereğince (N1, Bölüm 5) tek bir işarete sahiptir. Dolayısıyla $g$ kesin monotondur ve [[injective|birebirdir]], $J$ açık bir aralıktır ve $h$'nin sürekli türevi $h'(y) = 1 / g'(h(y))$ olur (N1, Bölüm 7).
 
 $g$ artan olsun; $y \in J$ ve bir $c \in I$ noktasını sabitleyin. O zaman $\{Y \le y\} = \{X \le h(y)\}$ olur, dolayısıyla $x = h(s)$ değişken değiştirmesiyle (N1, Bölüm 12) şu bulunur:
 $$ F_Y(y) = \mathbb{P}(X \le c) + \int_c^{h(y)} f_X(x) \, dx = \mathbb{P}(X \le c) + \int_{g(c)}^{y} f_X(h(s)) \, h'(s) \, ds , $$
@@ -92,7 +92,7 @@ $$ p_Y(y) = \sum_{k \,:\, g(x_k) = y} p_X(x_k) . $$
 Örneğin $X$, $\{-2, -1, 0, 1, 2\}$ üzerinde düzgün ise $X^2$ için $p(0) = \frac15$, $p(1) = \frac25$ ve $p(4) = \frac25$ olur. $X$'in aynı görüntüye sahip değerleri olasılıklarını birleştirir.
 
 ::: pitfall pit:rv-transform-branches (Gerilmeyi ya da ikinci kolu atlamak)
-Yukarıdaki $Y = X^2$ için sık görülen yanlış cevap $f_Y(y) = f_X(\sqrt y) = \frac12$ cevabıdır. Bu cevap iki şeyi dışarıda bırakır. $\lvert h'(y) \rvert = \frac{1}{2\sqrt{y}}$ çarpanı eksiktir ve $x = -\sqrt{y}$ kolu da eksiktir. @thm:density-transform yalnızca bire bir olan bir $g$ için geçerlidir. Başka her $g$ için $F_Y$'ye dönün ya da tanım kümesini $g$'nin monoton olduğu parçalara bölün ve sonuçları toplayın.
+Yukarıdaki $Y = X^2$ için sık görülen yanlış cevap $f_Y(y) = f_X(\sqrt y) = \frac12$ cevabıdır. Bu cevap iki şeyi dışarıda bırakır. $\lvert h'(y) \rvert = \frac{1}{2\sqrt{y}}$ çarpanı eksiktir ve $x = -\sqrt{y}$ kolu da eksiktir. @thm:density-transform yalnızca birebir olan bir $g$ için geçerlidir. Başka her $g$ için $F_Y$'ye dönün ya da tanım kümesini $g$'nin monoton olduğu parçalara bölün ve sonuçları toplayın.
 :::
 
 ::: check chk:rv-transformations

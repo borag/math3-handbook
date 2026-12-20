@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadarki örnekleyiciler bağımsız örnekler üretir. Pek çok dağılım için bu çok zordur. Örnekler arasında, bir gazdaki bin atomun konumlarının dağılımı ve veri verildiğinde bir modelin parametrelerinin dağılımı sayılabilir. Bunların her birinin, bir program tarafından bir sabite kadar hesaplanabilen bir yoğunluğu vardır. Uzayın boyutu yüksektir ve reddetme için iyi bir zarfı kimse bilmez. 1953'te Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller ve Edward Teller, ilk bilgisayarlardan birinde bu engeli aşmanın bir yolunu buldu [@metropolis1953]. Bağımsızlıktan vazgeçin. Durağan dağılımı hedef dağılım olan bir Markov zinciri kurun ve onu çalıştırın. Gerisini Bölüm 12'nin ergodik teoremi yapar.
+Şimdiye kadarki örnekleyiciler bağımsız örnekler üretir. Pek çok dağılım için bu çok zordur. Örnekler arasında, bir gazdaki bin atomun konumlarının dağılımı ve veri verildiğinde bir modelin parametrelerinin dağılımı sayılabilir. Bunların her birinin, bir program tarafından bir sabit farkıyla hesaplanabilen bir yoğunluğu vardır. Uzayın boyutu yüksektir ve reddetme için iyi bir zarfı kimse bilmez. 1953'te Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller ve Edward Teller, ilk bilgisayarlardan birinde bu engeli aşmanın bir yolunu buldu [@metropolis1953]. Bağımsızlıktan vazgeçin. Durağan dağılımı hedef dağılım olan bir Markov zinciri kurun ve onu çalıştırın. Gerisini Bölüm 12'nin ergodik teoremi yapar.
 
 ## Bir zinciri simüle etmek
 
@@ -21,7 +21,7 @@ Soru, verilen bir durağan dağılıma sahip bir zincirin nasıl kurulacağıdı
 $S$ sonlu bir küme, $\pi$ da her $i$ için $\pi(i) > 0$ olan, $S$ üzerinde bir dağılım olsun. $Q$, $S$ üzerinde simetrik bir geçiş matrisi olsun: $Q(i, j) = Q(j, i)$. $Q$'ya öneri denir. Rastgele bir komşuya adım atmak gibi basit bir hareket biçimidir ve $\pi$ hakkında hiçbir şey bilmez.
 
 ::: algorithm alg:metropolis (Metropolis algoritması)
-Girdi: bir sabit çarpana kadar bilinen, $S$ üzerinde bir $\pi$ dağılımı, simetrik bir $Q$ önerisi, bir $x_0$ başlangıcı ve $n$ adım sayısı. Çıktı: bir $x_0, x_1, \dots, x_n$ yolu.
+Girdi: bir sabit çarpan farkıyla bilinen, $S$ üzerinde bir $\pi$ dağılımı, simetrik bir $Q$ önerisi, bir $x_0$ başlangıcı ve $n$ adım sayısı. Çıktı: bir $x_0, x_1, \dots, x_n$ yolu.
 
 1. $t = 1, 2, \dots, n$ için:
 2. | $i = x_{t-1}$ olsun. $Q(i, \cdot)$ satırından bir $j$ önerisi çekin.
@@ -63,7 +63,7 @@ $f(x) \propto e^{-(x - 2)^2/2} + e^{-(x + 2)^2/2}$ olsun; bu, $\mathcal N(-2, 1)
 | $2.5$ | $0.649$ | $0.010$ | $5.009$ | $0.502$ |
 | $20$ | $0.155$ | $-0.004$ | $4.993$ | $0.499$ |
 
-$w = 0.5$ ile önerilerin neredeyse hepsi kabul edilir ama zincir yavaş ilerler. Yüzlerce adım boyunca tek bir tümsekte kalır ve uzun çalıştırma zamanının yüzde 53'ünü sağ tarafta geçirir. $0.145$ ortalaması, $2 \cdot 10^5$ örnek için 0'dan uzaktır. $w = 20$ ile önerilerin çoğu kuyruklarda çok uzağa düşer ve reddedilir, zincir de zamanının yüzde 85'inde yerinde durur. Ortadaki $w = 2.5$ adımı tümsekler arasında sık sık geçer ve $0.010$ ortalaması 0'a yakındır.
+$w = 0.5$ ile önerilerin neredeyse hepsi kabul edilir ama zincir yavaş ilerler. Yüzlerce adım boyunca tek bir tümsekte kalır ve uzun çalıştırma zamanının $\%53$'ünü sağ tarafta geçirir. $0.145$ ortalaması, $2 \cdot 10^5$ örnek için 0'dan uzaktır. $w = 20$ ile önerilerin çoğu kuyruklarda çok uzağa düşer ve reddedilir, zincir de zamanının $\%85$'inde yerinde durur. Ortadaki $w = 2.5$ adımı tümsekler arasında sık sık geçer ve $0.010$ ortalaması 0'a yakındır.
 :::
 
 @fig:metropolis-trace iki yolu ve uzun bir çalıştırmanın histogramını gösteriyor.
@@ -87,5 +87,5 @@ Bir zincir durulmuş gibi görünüp yine de yanlış olabilir. @ex:sim-two-hump
 ::: check chk:sim-metropolis
 1. $\pi(i) = 0.1$ ve $\pi(j) = 0.04$ olan @alg:metropolis algoritmasında, $i$'den $j$'ye önerilen bir hareketin kabul edilme olasılığı nedir? $j$'den $i$'ye yapılan hareketin olasılığı nedir?
 2. Metropolis algoritması neden $\pi$'nin sabitine ihtiyaç duymaz?
-3. Bir zincir önerilerinin yüzde 99'unu kabul ediyor. Bu iyi midir?
+3. Bir zincir önerilerinin $\%99$'unu kabul ediyor. Bu iyi midir?
 :::

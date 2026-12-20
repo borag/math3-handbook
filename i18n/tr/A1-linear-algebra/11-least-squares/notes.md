@@ -14,7 +14,7 @@ En bilinen kullanım erken geldi. Giuseppe Piazzi cüce gezegen Ceres'i 1 Ocak 1
 
 Fourier serileri, Joseph Fourier'nin on dokuzuncu yüzyılın ilk on yıllarında ısı üzerine çalışmasından gelir. @sec:approximation kısmındaki ayrık biçim, integraller yerine örnekler üzerinde toplamlarla, bilgisayarların kullandığı biçimdir. Hızlı Fourier dönüşümü, $N$ örneğin bütün katsayılarını $N^2$ işlem yerine yaklaşık $N\log_2 N$ işlemle hesaplar.
 
-Sayısal yön çok daha sonra geldi. Peter Läuchli matrisini 1961'de, normal denklemlerde doğruluk kaybını göstermek için verdi. Gene Golub 1965'te en küçük kareler problemlerinin Householder yansımalarıyla nasıl çözüleceğini gösterdi ve bu yöntem, hata analiziyle birlikte standart yöntem oldu [@bjorck1996]. Yalnızca $\mathbf{b}$'deki bir değişiklik için @prop:lsq-sensitivity içindeki sınır, kuramın basit kısmıdır. $A$'daki değişiklikleri ve $\kappa(A)^2\tan\theta$ terimini içeren tam kuram [@higham2002, Bölüm 20] içindedir.
+Sayısal yön çok daha sonra geldi. Peter Läuchli matrisini 1961'de, normal denklemlerde doğruluk kaybını göstermek için verdi. Gene Golub 1965'te en küçük kareler problemlerinin Householder yansımalarıyla nasıl çözüleceğini gösterdi ve bu yöntem, hata analiziyle birlikte standart yöntem oldu [@bjorck1996]. Yalnızca $\mathbf{b}$'deki bir değişiklik için @prop:lsq-sensitivity içindeki sınır, teorinin basit kısmıdır. $A$'daki değişiklikleri ve $\kappa(A)^2\tan\theta$ terimini içeren tam teori [@higham2002, Bölüm 20] içindedir.
 
 ## Buradan nereye
 

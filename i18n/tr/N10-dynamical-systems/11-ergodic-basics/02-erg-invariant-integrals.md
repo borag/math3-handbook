@@ -39,7 +39,7 @@ $L(x) = 4x(1 - x)$ dönüşümünün bir değişmez integralidir. $J(x) = \frac1
 :::
 
 ::: proof
-$h(y) = \sin^2(\pi y/2)$ olsun. Bu, $[0, 1]$ aralığının artan bir bire bir örten dönüşümüdür ve @prop:orb-tent-logistic gereğince $L \circ h = h \circ T$ olur. $x = h(y)$ için $dx = \pi \sin(\pi y/2) \cos(\pi y/2) \, dy = \pi \sqrt{x(1 - x)} \, dy$ bulunur. Böylece her $\psi \in C[0, 1]$ için şu eşitlik vardır:
+$h(y) = \sin^2(\pi y/2)$ olsun. Bu, $[0, 1]$ aralığının artan bir birebir örten dönüşümüdür ve @prop:orb-tent-logistic gereğince $L \circ h = h \circ T$ olur. $x = h(y)$ için $dx = \pi \sin(\pi y/2) \cos(\pi y/2) \, dy = \pi \sqrt{x(1 - x)} \, dy$ bulunur. Böylece her $\psi \in C[0, 1]$ için şu eşitlik vardır:
 $$ \int_0^1 \frac{\psi(x)}{\pi \sqrt{x(1 - x)}} \, dx = \int_0^1 \psi\bigl(h(y)\bigr) \, dy , $$ {#eq:erg-change}
 Ayrıca has olmayan integral yakınsar. $\psi = 1$ ile $J(1) = 1$ elde ederiz, ayrıca $J$ doğrusal ve pozitiftir. $\psi = \varphi \circ L$ ile $J(\varphi \circ L) = \int_0^1 \varphi(h(T y)) \, dy$ bulunur. $\int_0^1 dy$ integralinin $T$ altında değişmezliği gereğince bu, $\int_0^1 \varphi(h(y)) \, dy = J(\varphi)$ eder. $J(x) = \frac12$ değeri, $\rho$ yoğunluğunun $x \mapsto 1 - x$ simetrisinden çıkar. Kosinüs için $2 h(y) = 1 - \cos \pi y$ olduğundan @eq:erg-change şunu verir: $\int_0^1 \cos(\pi - \pi \cos \pi y) \, dy = -\frac1\pi \int_0^\pi \cos(\pi \cos t) \, dt = -J_0(\pi)$.
 :::

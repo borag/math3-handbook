@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:expf-properties
 1. @prop:expf-left önermesinden $3^{-n} < \frac{1}{2n}$ elde edilir, bu yüzden $n = 500$ işe yarar. $3^7 = 2187 > 1000$ olduğu için $n = 7$ zaten işe yarar.
-2. $5^x$ ifadesinin her değeri pozitiftir, bu yüzden $-2$ bir değer değildir. @thm:expf-range gereğince 2 değerini alır ve $5^x$ bire bir olduğu için yalnızca bir kez alır.
+2. $5^x$ ifadesinin her değeri pozitiftir, bu yüzden $-2$ bir değer değildir. @thm:expf-range gereğince 2 değerini alır ve $5^x$ birebir olduğu için yalnızca bir kez alır.
 3. $3^2 = 9 < 20 < 27 = 3^3$ olduğundan çözüm $[2, 3]$ aralığındadır. $3^{2.5} \approx 15.6 < 20$ olduğundan çözüm $[2.5, 3]$ aralığındadır.
 4. $0.8 < 1$ olduğu için azalandır. Eğri sağda $x$ eksenine yaklaşır.
 :::

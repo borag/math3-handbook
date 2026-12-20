@@ -98,7 +98,7 @@ Alt kümeyi $a < b < c$ olarak yazın. $a$, $b - 1$ ve $c - 2$ sayılarına bak�
 :::
 
 ::: solution exr:cmb-gaps
-$a < b < c$, ardışık iki sayı içermeyen bir alt küme olsun, yani $b \ge a + 2$ ve $c \ge b + 2$. O zaman $a < b - 1 < c - 2$, 1 ile 8 arasında üç farklı sayıdır. Tersine, 1 ile 8 arasında $x < y < z$ üç sayısı için $x$, $y + 1$, $z + 2$ sayıları uygun türden bir alt küme oluşturur. Bu eşleştirme bire birdir, bu yüzden cevap $\binom{8}{3} = 56$'dır.
+$a < b < c$, ardışık iki sayı içermeyen bir alt küme olsun, yani $b \ge a + 2$ ve $c \ge b + 2$. O zaman $a < b - 1 < c - 2$, 1 ile 8 arasında üç farklı sayıdır. Tersine, 1 ile 8 arasında $x < y < z$ üç sayısı için $x$, $y + 1$, $z + 2$ sayıları uygun türden bir alt küme oluşturur. Bu eşleştirme birebirdir, bu yüzden cevap $\binom{8}{3} = 56$'dır.
 :::
 
 ::: hint exr:cmb-boys-girls

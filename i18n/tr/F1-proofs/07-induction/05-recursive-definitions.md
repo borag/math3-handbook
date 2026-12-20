@@ -34,7 +34,7 @@ $n$ üzerinde tümevarımla. Başlangıç adımı $a_0 = b_0$ bir varsayımdır.
 ::: lean prop:recursion-unique
 :::
 
-Birinci soru, yani varlık, bir ispat gerektirmiyor gibi görünür: $a_0$'ı hesaplayın, sonra $a_1$'i, sonra $a_2$'yi ve böyle sürdürün. Ama özen isteyen kısım “sürdürmek”tir. Çünkü $\mathbb{N}$ üzerinde bir fonksiyon ikililerden oluşan bir kümedir (@def:function) ve tek bir kümenin bütün ikilileri bir arada tuttuğunu göstermemiz gerekir. Bölüm 11 bu kümeyi küme kuramının aksiyomlarından kurar. O zamana kadar özyinelemeli tanımları serbestçe kullanırız ve her birinin en çok bir dizi verdiğini biliriz.
+Birinci soru, yani varlık, bir ispat gerektirmiyor gibi görünür: $a_0$'ı hesaplayın, sonra $a_1$'i, sonra $a_2$'yi ve böyle sürdürün. Ama özen isteyen kısım “sürdürmek”tir. Çünkü $\mathbb{N}$ üzerinde bir fonksiyon ikililerden oluşan bir kümedir (@def:function) ve tek bir kümenin bütün ikilileri bir arada tuttuğunu göstermemiz gerekir. Bölüm 11 bu kümeyi küme teorisinin aksiyomlarından kurar. O zamana kadar özyinelemeli tanımları serbestçe kullanırız ve her birinin en çok bir dizi verdiğini biliriz.
 
 ## Toplamlar, çarpımlar ve kuvvetler
 

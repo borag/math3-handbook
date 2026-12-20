@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi parçaları birleştiriyoruz. Basit bir bölgenin sınırı boyunca geodezik eğrilik, teğetin çatıya göre dönmesi ile $a u' + b v'$ teriminin toplamıdır (@eq:lgb-kappa-g). Dönme, $2\pi$ eksi dış açılar kadar toplanır (@thm:lgb-turning-tangents-patch) ve Green teoremi $a\,du + b\,dv$ integralini Gauss eğriliğinin integraline çevirir (@eq:lgb-frame-curvature).
+Şimdi parçaları birleştiriyoruz. Basit bir bölgenin sınırı boyunca jeodezik eğrilik, teğetin çatıya göre dönmesi ile $a u' + b v'$ teriminin toplamıdır (@eq:lgb-kappa-g). Dönme, $2\pi$ eksi dış açılar kadar toplanır (@thm:lgb-turning-tangents-patch) ve Green teoremi $a\,du + b\,dv$ integralini Gauss eğriliğinin integraline çevirir (@eq:lgb-frame-curvature).
 
 ## Teorem
 
 ::: theorem thm:lgb-gauss-bonnet (Yerel Gauss-Bonnet teoremi)
-$R$, yönlendirilmiş bir $S$ yüzeyinin basit bir bölgesi olsun. $\boldsymbol{\alpha}$ da onun pozitif yönlendirilmiş sınırı olsun; kenarları $[s_{i-1}, s_i]$ üzerindeki $\boldsymbol{\alpha}_i$ eğrileri, geodezik eğriliği $\kappa_g$, dış açıları $\theta_1, \dots, \theta_k$ olsun. O zaman
+$R$, yönlendirilmiş bir $S$ yüzeyinin basit bir bölgesi olsun. $\boldsymbol{\alpha}$ da onun pozitif yönlendirilmiş sınırı olsun; kenarları $[s_{i-1}, s_i]$ üzerindeki $\boldsymbol{\alpha}_i$ eğrileri, jeodezik eğriliği $\kappa_g$, dış açıları $\theta_1, \dots, \theta_k$ olsun. O zaman
 $$ \sum_{i=1}^{k} \int_{s_{i-1}}^{s_i} \kappa_g(s)\,ds + \iint_R K\,dA + \sum_{i=1}^{k} \theta_i = 2\pi . $$ {#eq:lgb-gauss-bonnet}
 :::
 
@@ -25,7 +25,7 @@ $$ \sum_{i=1}^{k} \int_{s_{i-1}}^{s_i} \kappa_g\,ds = \sum_{i=1}^{k} \big( \varp
 @thm:lgb-turning-tangents-patch ise sağdaki ilk toplamın yerine $2\pi - \sum \theta_i$ koyar.
 :::
 
-@eq:lgb-gauss-bonnet ile verilen önermeye **yerel Gauss-Bonnet teoremi** (local Gauss-Bonnet theorem) denir. Üç teriminin her biri yalnızca birinci temel forma bağlıdır: geodezik eğrilik (Bölüm 8), Gauss eğriliği (Theorema Egregium) ve açılar. Bu yüzden teorem içseldir ve bir yüzey parçası esnetilmeden bükülse de değişmeden geçerlidir. Köşesi olmayan pürüzsüz bir sınır için teorem şöyle yazılır:
+@eq:lgb-gauss-bonnet ile verilen önermeye **yerel Gauss-Bonnet teoremi** (local Gauss-Bonnet theorem) denir. Üç teriminin her biri yalnızca birinci temel forma bağlıdır: jeodezik eğrilik (Bölüm 8), Gauss eğriliği (Theorema Egregium) ve açılar. Bu yüzden teorem içseldir ve bir yüzey parçası esnetilmeden bükülse de değişmeden geçerlidir. Köşesi olmayan pürüzsüz bir sınır için teorem şöyle yazılır:
 $$ \oint \kappa_g\,ds + \iint_R K\,dA = 2\pi . $$
 Düzlemde $K = 0$ ve $\kappa_g$ işaretli eğriliktir. Teorem, $C^2$ sınıfından eğriler için köşeli dönen teğetler teoremidir (@thm:gpc-hopf-piecewise). Bir yüzeyde, bölgede $K > 0$ ise bölgenin sınırı düzlemdekinden daha az döner, $K < 0$ ise daha çok döner. Aradaki farkı bölgedeki Gauss eğriliği tamamlar.
 
@@ -37,7 +37,7 @@ Düzlemde $K = 0$ ve $\kappa_g$ işaretli eğriliktir. Teorem, $C^2$ sınıfınd
 $R$, dışa bakan normalli birim küre $S^2$'nin üst yarısı $z \ge 0$ olsun. $\mathbf{x}(u, v) = (2u, \ 2v, \ 1 - u^2 - v^2)/(1 + u^2 + v^2)$, @prop:rsf-stereographic içindeki güney kutbundan alınan harita olsun. O zaman $R$, birim daire $D$ için $\mathbf{x}(D)$ basit bölgesidir. Sınırı boyunca, yani yukarıdan bakıldığında saat yönünün tersine dolanılan ekvator boyunca:
 
 1. teğetin $\mathbf{e}_1$'e göre açısı $2\pi$ kadar döner ve $\oint a\,du + b\,dv = -2\pi$ olur;
-2. geodezik eğrilik $0$'dır ve $\iint_R K\,dA = 2\pi$ olur.
+2. jeodezik eğrilik $0$'dır ve $\iint_R K\,dA = 2\pi$ olur.
 
 Böylece @eq:lgb-gauss-bonnet içindeki üç terim $0$, $2\pi$ ve $0$'dır.
 :::
@@ -47,10 +47,10 @@ $\mathbf{x}(0, 0) = (0, 0, 1)$ noktasında harita normali $(0, 0, 1)$'dir, yani 
 
 @eq:lgb-isothermal eşitliğinden önceki açıklamaya göre $a\,du + b\,dv = -(\log\lambda)_v\,du + (\log\lambda)_u\,dv$ olur. Birim çember üzerinde, $u = \cos t$, $v = \sin t$ ile bu, $\log\lambda$'nın dışa doğru yarıçap boyunca türevinin $dt$ ile çarpımıdır. $\log\lambda = \log 2 - \log(1 + r^2)$ olduğundan bu türev $r = 1$ için $-2r/(1 + r^2) = -1$'dir. Böylece $\oint a\,du + b\,dv = -2\pi$.
 
-@eq:lgb-kappa-g gereğince $\kappa_g$'nin integrali $2\pi - 2\pi = 0$'dır. Ekvator bir büyük çemberdir, dolayısıyla geodeziktir. Gerçekten de $z = 0$ düzlemine göre simetri $R$'yi alt yarıya götürür ve ekvatoru korur, bu yüzden her noktada $\kappa_g = 0$'dır. Birim kürede $K = 1$'dir ve $\iint_R K\,dA$, yarım kürenin alanı olan $2\pi$'dir.
+@eq:lgb-kappa-g gereğince $\kappa_g$'nin integrali $2\pi - 2\pi = 0$'dır. Ekvator bir büyük çemberdir, dolayısıyla jeodeziktir. Gerçekten de $z = 0$ düzlemine göre simetri $R$'yi alt yarıya götürür ve ekvatoru korur, bu yüzden her noktada $\kappa_g = 0$'dır. Birim kürede $K = 1$'dir ve $\iint_R K\,dA$, yarım kürenin alanı olan $2\pi$'dir.
 :::
 
-Aynı hesap her $z \ge \sin v_0$ kalotu için de işler. Sınırının geodezik eğriliği @ex:lgb-latitude içindeki sabit $\tan v_0$, uzunluğu $2\pi\cos v_0$'dır. Böylece $\oint \kappa_g\,ds = 2\pi\sin v_0$ olur ve kalotun alanı $2\pi(1 - \sin v_0)$'dır. Toplam $2\pi$'dir. @exr:lgb-latitude-region alıştırması ayrıntıları istiyor. @fig:lgb-opening içindeki resim üç köşeli bir bölgeyi gösteriyor ve bir sonraki kısım bu tür bölgeleri ele alır.
+Aynı hesap her $z \ge \sin v_0$ kalotu için de işler. Sınırının jeodezik eğriliği @ex:lgb-latitude içindeki sabit $\tan v_0$, uzunluğu $2\pi\cos v_0$'dır. Böylece $\oint \kappa_g\,ds = 2\pi\sin v_0$ olur ve kalotun alanı $2\pi(1 - \sin v_0)$'dır. Toplam $2\pi$'dir. @exr:lgb-latitude-region alıştırması ayrıntıları istiyor. @fig:lgb-opening içindeki resim üç köşeli bir bölgeyi gösteriyor ve bir sonraki kısım bu tür bölgeleri ele alır.
 
 ::: check chk:lgb-theorem
 1. Birim kürenin basit bir bölgesinin pürüzsüz bir sınırı var ve $\oint \kappa_g\,ds = \pi$. Alanı kaçtır?

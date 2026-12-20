@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:omeas-lebesgue
 1. Aralıklar en çok uç noktalarda kesişir ve sonlu bir kümenin ölçüsü $0$'dır. Bu yüzden ölçü $\sum_n 1/n^2 = \pi^2/6$'dır, tıpkı ayrık $(n, n + \frac1{n^2}]$ aralıklarında olduğu gibi.
-2. Sayılamazdır: $0$ ve $9$ rakamlarından oluşan rakam dizileri farklı sayılar verir ve bu tür dizilerin sayısı $0$ ve $1$ dizilerinin sayısı kadardır. $k$. adımda küme, uzunluğu $10^{-k}$ olan $2^k$ aralığın içinde kalır ve toplam uzunluk $0.2^k$'dır. Bu yüzden ölçüsü $0$'dır.
+2. Sayılamazdır: $0$ ve $9$ basamaklarından oluşan basamak dizileri farklı sayılar verir ve bu tür dizilerin sayısı $0$ ve $1$ dizilerinin sayısı kadardır. $k$. adımda küme, uzunluğu $10^{-k}$ olan $2^k$ aralığın içinde kalır ve toplam uzunluk $0.2^k$'dır. Bu yüzden ölçüsü $0$'dır.
 3. $I_k \cap (-\infty, a]$ parçaları yarı açık $(c, a]$ aralıklarıdır. Bunların birleşiminin dış ölçüsünü uzunluklar toplamıyla sınırlamak için bu tür aralıklarda $m^*(I) = \ell(I)$ olması gerekir.
 :::
 

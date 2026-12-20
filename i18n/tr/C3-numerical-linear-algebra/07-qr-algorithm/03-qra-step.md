@@ -49,10 +49,10 @@ $Q$ ve $V$ ortogonal olsun. $H = Q^{\mathsf T} A Q$ ve $G = V^{\mathsf T} A V$ �
 ::: proof
 $q_1 = Q e_1$ olsun ve $K = [q_1, A q_1, \dots, A^{n - 1} q_1]$ Krylov matrisi olsun. $A Q = Q H$ eşitliğinden $A^{j} q_1 = Q H^{j} e_1$ buluruz, dolayısıyla $K_H = [e_1, H e_1, \dots, H^{n - 1} e_1]$ için $K = Q K_H$ olur. $H$ Hessenberg olduğundan $H^{j} e_1$ vektörü $j + 1$ numaralı satırın altında sıfırdır. $j + 1$ numaralı elemanı $h_{21} h_{32} \cdots h_{j + 1, j}$ değeridir. Yani $K_H$ üst üçgendir ve $H$ indirgenmemiş olduğundan tersinirdir.
 
-Aynı biçimde, $V e_1 = q_1$ olduğundan üst üçgen bir $K_G$ için $K = V K_G$ olur. $K$ tersinir olduğundan $K_G$ de tersinirdir. Şimdi $K = Q K_H = V K_G$, tek bir tersinir matrisin iki QR ayrışımıdır. Ayrışım işaretler dışında tektir, dolayısıyla $D$ köşegen ve $D^{2} = I$ olmak üzere $V = Q D$ olur. O zaman $G = V^{\mathsf T} A V = D Q^{\mathsf T} A Q D = D H D$ ve $g_{ij} = d_i d_j h_{ij}$ bulunur.
+Aynı biçimde, $V e_1 = q_1$ olduğundan üst üçgen bir $K_G$ için $K = V K_G$ olur. $K$ tersinir olduğundan $K_G$ de tersinirdir. Şimdi $K = Q K_H = V K_G$, tek bir tersinir matrisin iki QR ayrışımıdır. Ayrışım işaretler farkıyla tektir, dolayısıyla $D$ köşegen ve $D^{2} = I$ olmak üzere $V = Q D$ olur. O zaman $G = V^{\mathsf T} A V = D Q^{\mathsf T} A Q D = D H D$ ve $g_{ij} = d_i d_j h_{ij}$ bulunur.
 :::
 
-Adımın tamamını $Q$'nun ilk sütununun belirlediğini söyleyen sonuca **kapalı Q teoremi** (implicit Q theorem) denir. $H$ matrisini Hessenberg biçimine döndüren ve ilk sütunu $Q e_1$ olan her ortogonal benzerlik, işaretler dışında $H'$ matrisini verir.
+Adımın tamamını $Q$'nun ilk sütununun belirlediğini söyleyen sonuca **kapalı Q teoremi** (implicit Q theorem) denir. $H$ matrisini Hessenberg biçimine döndüren ve ilk sütunu $Q e_1$ olan her ortogonal benzerlik, işaretler farkıyla $H'$ matrisini verir.
 
 @eq:qra-step adımında $Q e_1 = G_1 e_1$ olur, çünkü $G_2, \dots, G_{n - 1}$ dönmeleri ilk koordinata dokunmaz. $G_1$ dönmesini, $H - s I$ matrisinin ilk sütunu olan $(h_{11} - s, h_{21}, 0, \dots, 0)^{\mathsf T}$ belirler. Kapalı adım şöyle ilerler.
 
@@ -60,7 +60,7 @@ Adımın tamamını $Q$'nun ilk sütununun belirlediğini söyleyen sonuca **kap
 2. $k = 2, \dots, n - 1$ için, $(k + 1, k - 1)$ konumundaki tümseği $(k, k - 1)$ elemanına göre sıfırlayan $G_k$ dönmesini bulun ve $G_k^{\mathsf T} (\cdot) G_k$ çarpımını oluşturun. Tümsek $(k + 2, k)$ konumuna kayar.
 3. $G_{n - 1}$ dönmesinden sonra tümsek matrisin ucundan düşer ve matris Hessenberg olur.
 
-Kaydırma yalnızca $G_1$ içinden girer. $H - s I$ matrisi hiç oluşturulmaz, bu yüzden büyük bir kaydırma $H$ matrisinin küçük elemanlarındaki doğruluktan ödün verdirmez. $H'$ indirgenmemiş olduğu sürece, kapalı Q teoremi $H'$ matrisini işaretler dışında verir. İndirgenmemiş değilse matris bölünmüştür; istediğimiz de budur. @sec:qra-francis kısmında aynı fikir iki kaydırmayla kullanılır.
+Kaydırma yalnızca $G_1$ içinden girer. $H - s I$ matrisi hiç oluşturulmaz, bu yüzden büyük bir kaydırma $H$ matrisinin küçük elemanlarındaki doğruluktan ödün verdirmez. $H'$ indirgenmemiş olduğu sürece, kapalı Q teoremi $H'$ matrisini işaretler farkıyla verir. İndirgenmemiş değilse matris bölünmüştür; istediğimiz de budur. @sec:qra-francis kısmında aynı fikir iki kaydırmayla kullanılır.
 
 ::: check chk:qra-step
 1. Mertebesi 1000 olan bir Hessenberg matrisi üzerinde bir QR adımı, $Z$ güncellenerek ve güncellenmeden kaç flop tutar?

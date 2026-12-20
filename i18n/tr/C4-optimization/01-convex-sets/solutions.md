@@ -82,8 +82,8 @@ reviewed_by: ""
 
 ::: solution exr:cvxs-psd-not-polyhedral
 1. Matrisin özdeğerlerinin toplamı $a + c$, çarpımı $ac - b^2$'dir. İkisi de, ancak ve ancak iki özdeğer de $\ge 0$ ise $\ge 0$ olur. $ac \ge b^2$ ise $a$ ve $c$ zıt işaretli olamaz, bu yüzden $a + c \ge 0$ eşitsizliği ancak ve ancak $a, c \ge 0$ ise geçerlidir. Her $v$ için $\{ M : v^{\mathsf T} M v \ge 0 \}$ kümesi $\mathbb{R}^3$ içinde 0'dan geçen kapalı bir yarı uzaydır, çünkü $v^{\mathsf T} M v = a v_1^2 + 2 b v_1 v_2 + c v_2^2$ ifadesi $(a, b, c)$'de doğrusaldır. $\mathbb{S}^2_+$ bu yarı uzayların kesişimidir, bu yüzden kapalı bir dışbükey konidir.
-2. Düzlemin üzerinde bir $u$ sayısı için $a = 1 + u$ ve $c = 1 - u$ olur ve $ac - b^2 = 1 - u^2 - b^2$ çıkar. Böylece $ac \ge b^2$ koşulu $u^2 + b^2 \le 1$ olur ve bundan $|u| \le 1$ çıkar, yani $a, c \ge 0$ sağlanır. $(u, b) \mapsto (1 + u, b, 1 - u)$ dönüşümü afin ve bire birdir.
-3. $\mathbb{S}^2_+ = \{ z : Gz \le 0 \}$ olsaydı, dilim $\{ z : Gz \le 0 , \ a + c \le 2 , \ -a - c \le -2 \}$ çokyüzlüsü olurdu ve @prop:cvxs-extreme-active gereğince sonlu sayıda uç noktası bulunurdu. Ama bire bir bir afin dönüşüm uç noktaları uç noktalara götürür ve $u^2 + b^2 = 1$ çemberinin her noktası, Öklid normunun kesin dışbükeyliği gereğince, dairenin bir uç noktasıdır. Yani dilimin sonsuz sayıda uç noktası vardır. Bu bir çelişkidir.
+2. Düzlemin üzerinde bir $u$ sayısı için $a = 1 + u$ ve $c = 1 - u$ olur ve $ac - b^2 = 1 - u^2 - b^2$ çıkar. Böylece $ac \ge b^2$ koşulu $u^2 + b^2 \le 1$ olur ve bundan $|u| \le 1$ çıkar, yani $a, c \ge 0$ sağlanır. $(u, b) \mapsto (1 + u, b, 1 - u)$ dönüşümü afin ve birebirdir.
+3. $\mathbb{S}^2_+ = \{ z : Gz \le 0 \}$ olsaydı, dilim $\{ z : Gz \le 0 , \ a + c \le 2 , \ -a - c \le -2 \}$ çokyüzlüsü olurdu ve @prop:cvxs-extreme-active gereğince sonlu sayıda uç noktası bulunurdu. Ama birebir bir afin dönüşüm uç noktaları uç noktalara götürür ve $u^2 + b^2 = 1$ çemberinin her noktası, Öklid normunun kesin dışbükeyliği gereğince, dairenin bir uç noktasıdır. Yani dilimin sonsuz sayıda uç noktası vardır. Bu bir çelişkidir.
 :::
 
 ::: solution exr:cvxs-caratheodory-boundary

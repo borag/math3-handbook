@@ -21,7 +21,7 @@ Karar verilebilir bir indis kümesi aşikârdır. Daha kesin söylersek, $A$ bir
 ::: proof
 $u$, hiçbir yerde tanımlı olmayan fonksiyonun bir indisi olsun; örneğin $\mathrm{dec}(0, 1)$ programının numarası olan $u = 22$. Önce $u \notin A$ olduğunu varsayalım. $A \neq \emptyset$ olduğundan bir $a \in A$ vardır. $P_c$, $(x, y)$ girdisinde önce $\Phi(x, x)$'i çalıştıran, sonra $\Phi(a, y)$'yi döndüren iki girdili program olsun ve $h(x) = s^1_1(c, x)$ alalım. Her $y$ için şu geçerlidir:
 $$ \varphi_{h(x)}(y) \simeq \begin{cases} \varphi_a(y) & \text{eğer } x \in K, \\ \text{tanımsız} & \text{eğer } x \notin K. \end{cases} $$
-Böylece $x \in K$ ise $\varphi_{h(x)} = \varphi_a$, $x \notin K$ ise $\varphi_{h(x)} = \varphi_u$ olur. $A$ bir indis kümesi, $a \in A$ ve $u \notin A$ olduğundan $x \in K \iff h(x) \in A$ elde ederiz. $h$ fonksiyonu, $g$ gibi, tam, hesaplanabilir ve bire bir olduğundan $K \le_1 A$ olur.
+Böylece $x \in K$ ise $\varphi_{h(x)} = \varphi_a$, $x \notin K$ ise $\varphi_{h(x)} = \varphi_u$ olur. $A$ bir indis kümesi, $a \in A$ ve $u \notin A$ olduğundan $x \in K \iff h(x) \in A$ elde ederiz. $h$ fonksiyonu, $g$ gibi, tam, hesaplanabilir ve birebir olduğundan $K \le_1 A$ olur.
 
 $u \in A$ ise $u \notin \mathbb{N} \setminus A$ olur. Tümleyen de bir indis kümesidir ve $A \neq \mathbb{N}$ olduğundan boş değildir. İlk durumu ona uygularsak $K \le_1 \mathbb{N} \setminus A$ buluruz.
 

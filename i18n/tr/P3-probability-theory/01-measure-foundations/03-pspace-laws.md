@@ -67,7 +67,7 @@ Dağılım, olasılık uzayını unutur. $X$ hakkında kendi başına sorduğumu
 Her dağılım için bir model vardır. $\mu$, $(E, \mathcal{E})$ üzerinde bir olasılıksa $\Omega = E$, $\mathcal{F} = \mathcal{E}$, $\mathbb{P} = \mu$ ve $X(\omega) = \omega$ alın. O zaman $X$, dağılımı $\mu$ olan bir rastgele elemandır ve bu, P1, @prop:rv-canonical içindeki kanonik modeldir. Bir atış dizisinin kanonik modeli, @sec:pspace-three-models içindeki çarpım modelidir ve Bölüm 12, Markov zincirlerini kanonik modelleri içinde kurar.
 
 ::: pitfall pit:pspace-measurable-target (Hedefin σ-cebiri önemlidir)
-Bir rastgele eleman, hedefin verilen bir σ-cebirine göre ölçülebilirdir. Hedef $\{0, 1\}^{\mathbb{N}}$'nin bütün alt kümeleri olay olsaydı, $D$ basamak dönüşümü bir rastgele eleman olmazdı. $[0, 1)$'in, P1, Kısım 1.8 içindeki Vitali kümesi gibi, Borel olmayan bir $V$ alt kümesini alın. $D$ bire birdir, dolayısıyla $D^{-1}(D(V)) = V$ olur ve $D(V)$ kümesinin ters görüntüsü bir olay değildir. Hedefte daha büyük bir σ-cebir ölçülebilirliği zorlaştırır, daha küçük bir σ-cebir kolaylaştırır. Bu yüzden hedefin hangi σ-cebire sahip olduğunu her zaman söyleyin.
+Bir rastgele eleman, hedefin verilen bir σ-cebirine göre ölçülebilirdir. Hedef $\{0, 1\}^{\mathbb{N}}$'nin bütün alt kümeleri olay olsaydı, $D$ basamak dönüşümü bir rastgele eleman olmazdı. $[0, 1)$'in, P1, Kısım 1.8 içindeki Vitali kümesi gibi, Borel olmayan bir $V$ alt kümesini alın. $D$ birebirdir, dolayısıyla $D^{-1}(D(V)) = V$ olur ve $D(V)$ kümesinin ters görüntüsü bir olay değildir. Hedefte daha büyük bir σ-cebir ölçülebilirliği zorlaştırır, daha küçük bir σ-cebir kolaylaştırır. Bu yüzden hedefin hangi σ-cebire sahip olduğunu her zaman söyleyin.
 :::
 
 ::: check chk:pspace-laws

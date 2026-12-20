@@ -66,7 +66,7 @@ Her $S$ bloğu, $S \times S$ içindeki bütün ikilileri katar. Bağıntının t
 :::
 
 ::: proof
-@thm:equivalence-partition gereğince bir kümenin denklik bağıntıları, bölüntüleriyle bire bir karşılık gelir. @ex:rel-partitions-small örneğinde görüldüğü gibi üç elemanlı bir kümenin beş bölüntüsü vardır.
+@thm:equivalence-partition gereğince bir kümenin denklik bağıntıları, bölüntüleriyle birebir karşılık gelir. @ex:rel-partitions-small örneğinde görüldüğü gibi üç elemanlı bir kümenin beş bölüntüsü vardır.
 :::
 
 $n$ elemanlı bir kümenin bölüntülerinin sayısı $B_n$ Bell sayısıdır. İlk değerler $B_1 = 1$, $B_2 = 2$, $B_3 = 5$, $B_4 = 15$ ve $B_5 = 52$'dir. @exr:rel-five-equivalences alıştırması sizden $B_4 = 15$ olduğunu kontrol etmenizi ister.

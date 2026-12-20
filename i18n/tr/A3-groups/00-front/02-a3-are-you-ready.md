@@ -12,14 +12,14 @@ Bu test, bu kitabın F1 İspatlar ve A1 Doğrusal Cebir kitaplarından kullandı
 
 ## Fonksiyonlar ve bağıntılar
 
-1. $\mathbb{R}$ üzerinde $f(x) = 2x + 1$ ve $g(x) = x^2$ olsun. $f \circ g$ ve $g \circ f$ bileşkelerini hesaplayın. Eşit midirler? $f$'nin bire bir örten olduğunu gösterin ve tersini bulun.
-2. İki bire bir fonksiyonun bileşkesinin bire bir olduğunu ispatlayın.
+1. $\mathbb{R}$ üzerinde $f(x) = 2x + 1$ ve $g(x) = x^2$ olsun. $f \circ g$ ve $g \circ f$ bileşkelerini hesaplayın. Eşit midirler? $f$'nin birebir örten olduğunu gösterin ve tersini bulun.
+2. İki birebir fonksiyonun bileşkesinin birebir olduğunu ispatlayın.
 3. $\mathbb{R}$ üzerinde, $x - y$ bir tam sayı olduğunda $x \sim y$ olsun. $\sim$ bağıntısının bir denklik bağıntısı olduğunu ispatlayın. Her denklik sınıfının $[0, 1)$ aralığında tek bir elemanı olduğunu gösterin.
 4. $[a] \mapsto [2a]$ kuralı $\mathbb{Z}_6$'dan $\mathbb{Z}_6$'ya iyi tanımlı bir fonksiyon mudur? $[a] \mapsto [a]$ kuralı $\mathbb{Z}_6$'dan $\mathbb{Z}_4$'e iyi tanımlı bir fonksiyon mudur? Her cevap için bir gerekçe verin.
 
 ## Tümevarım ve sayma
 
-5. $n$ elemanlı bir kümeden $n$ elemanlı bir kümeye tam $n!$ tane bire bir örten fonksiyon olduğunu $n$ üzerinde tümevarımla ispatlayın.
+5. $n$ elemanlı bir kümeden $n$ elemanlı bir kümeye tam $n!$ tane birebir örten fonksiyon olduğunu $n$ üzerinde tümevarımla ispatlayın.
 6. $p$ bir asal sayı ve $0 < k < p$ olsun. $p$'nin $\binom{p}{k}$ binom katsayısını böldüğünü ispatlayın. Sonra $\binom{6}{3}$ sayısını 3 modülünde hesaplayın.
 
 ## Tam sayılar

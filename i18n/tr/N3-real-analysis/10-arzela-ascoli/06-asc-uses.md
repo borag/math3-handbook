@@ -12,7 +12,7 @@ Bu kısım Arzelà-Ascoli teoremini üç başka yerde uygular. $c_0$ dizi uzayı
 
 Bir dizi uzayı, kompakt bir küme üzerindeki sürekli fonksiyonların uzayı olabilir. Şu kümeyi alın:
 $$ K = \{ 0 \} \cup \{ 1/n : n \ge 1 \} , $$
-bu, $\mathbb{R}$'nin kompakt bir alt kümesidir. Bir $x \in c_0$ dizisine, $K$ üzerinde $f_x(1/n) = x_n$ ve $f_x(0) = 0$ olan $f_x$ fonksiyonunu karşılık getirin. $f_x$ fonksiyonu $1/n$ izole noktalarında süreklidir ve $x_n \to 0$ olduğu için $0$'da da süreklidir. Tersine, $f(0) = 0$ olan her $f \in C(K)$, $c_0$ içindeki $x_n = f(1/n)$ dizisinden gelir. $x \mapsto f_x$ dönüşümü doğrusaldır ve sup normunu korur. Böylece $c_0$, $C(K)$ içinde kapalı olan $\{ f \in C(K) : f(0) = 0 \}$ alt uzayıyla özdeşleşir.
+bu, $\mathbb{R}$'nin kompakt bir alt kümesidir. Bir $x \in c_0$ dizisine, $K$ üzerinde $f_x(1/n) = x_n$ ve $f_x(0) = 0$ olan $f_x$ fonksiyonunu karşılık getirin. $f_x$ fonksiyonu $1/n$ yalıtılmış noktalarında süreklidir ve $x_n \to 0$ olduğu için $0$'da da süreklidir. Tersine, $f(0) = 0$ olan her $f \in C(K)$, $c_0$ içindeki $x_n = f(1/n)$ dizisinden gelir. $x \mapsto f_x$ dönüşümü doğrusaldır ve sup normunu korur. Böylece $c_0$, $C(K)$ içinde kapalı olan $\{ f \in C(K) : f(0) = 0 \}$ alt uzayıyla özdeşleşir.
 
 ::: proposition prop:asc-c0-compact ($c_0$'ın kompakt kümeleri)
 Bir $A \subseteq c_0$ kümesi, ancak ve ancak sınırlı ise ve kuyrukları düzgün olarak küçük ise göreli kompakttır; yani her $\varepsilon > 0$ için, bütün $n > N$ ve bütün $x \in A$ için $|x_n| < \varepsilon$ olacak biçimde bir $N$ vardır.

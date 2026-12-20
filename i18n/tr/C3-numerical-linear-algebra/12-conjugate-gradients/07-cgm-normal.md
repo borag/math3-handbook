@@ -60,7 +60,7 @@ $A$ tam sütun rankına sahip olsun ve iki süreç de $k$. adımdan önce durmas
 :::
 
 ::: proof
-CGLS için bu, @eq:cgm-ls-pythagoras eşitliğidir. LSQR için $v_1$, $A^{\mathsf T} b$'nin bir katıdır ve @eq:cgm-gkl eşitliği $A^{\mathsf T} A v_j = \mu_{j + 1} \nu_{j + 1} v_{j + 1} + (\mu_j^{2} + \nu_{j + 1}^{2}) v_j + \mu_j \nu_j v_{j - 1}$ verir. Bu, üç terimli bir indirgeme bağıntısıdır. Dolayısıyla $v_j$ vektörleri, $A^{\mathsf T} A$ matrisinin $A^{\mathsf T} b$'den başlayan Lanczos vektörleridir ve $V_k$, $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$ uzayını gerer. LSQR, $\lVert b - A x \rVert$ değerini aynı uzay üzerinde en küçük yapar. Bu değeri en küçük yapan vektör tektir, çünkü $x \mapsto A x$ bire birdir ve artık normunun karesi $A x$'in kesin dışbükey bir fonksiyonudur.
+CGLS için bu, @eq:cgm-ls-pythagoras eşitliğidir. LSQR için $v_1$, $A^{\mathsf T} b$'nin bir katıdır ve @eq:cgm-gkl eşitliği $A^{\mathsf T} A v_j = \mu_{j + 1} \nu_{j + 1} v_{j + 1} + (\mu_j^{2} + \nu_{j + 1}^{2}) v_j + \mu_j \nu_j v_{j - 1}$ verir. Bu, üç terimli bir indirgeme bağıntısıdır. Dolayısıyla $v_j$ vektörleri, $A^{\mathsf T} A$ matrisinin $A^{\mathsf T} b$'den başlayan Lanczos vektörleridir ve $V_k$, $\mathcal{K}_k(A^{\mathsf T} A, A^{\mathsf T} b)$ uzayını gerer. LSQR, $\lVert b - A x \rVert$ değerini aynı uzay üzerinde en küçük yapar. Bu değeri en küçük yapan vektör tektir, çünkü $x \mapsto A x$ birebirdir ve artık normunun karesi $A x$'in kesin dışbükey bir fonksiyonudur.
 :::
 
 Dönmeler her adımda yalnızca birkaç sayı ister.
@@ -113,7 +113,7 @@ for k := 0; k < maxIter; k++ {
 }
 ```
 
-Kayan noktalı aritmetikte yöntemler birbirinden ayrılır. @fig:cgm-lsqr, $\kappa(A) = 1000$ olan $100 \times 50$ boyutlu bir problemi LSQR ile, CGLS ile ve oluşturulmuş $A^{\mathsf T} A$ matrisi üzerinde CG ile çözer. Üçü, 60. adıma kadar yüzde 6 içinde uyuşur. Hata $10^{-6}$'nın altına LSQR için 259. adımda, CGLS için 300. adımda, $A^{\mathsf T} A$ oluşturulduğunda ise 314. adımda iner. 400. adımda hatalar $8.6 \cdot 10^{-14}$, $2.7 \cdot 10^{-12}$ ve $1.8 \cdot 10^{-11}$'dir. $A^{\mathsf T} A$ matrisini oluşturmak, $A$ cinsinden problemde bulunmayan yuvarlama hataları getirir. Ortogonal adımlara sahip LSQR ise en az kaybeder.
+Kayan noktalı aritmetikte yöntemler birbirinden ayrılır. @fig:cgm-lsqr, $\kappa(A) = 1000$ olan $100 \times 50$ boyutlu bir problemi LSQR ile, CGLS ile ve oluşturulmuş $A^{\mathsf T} A$ matrisi üzerinde CG ile çözer. Üçü, 60. adıma kadar $\%6$ içinde uyuşur. Hata $10^{-6}$'nın altına LSQR için 259. adımda, CGLS için 300. adımda, $A^{\mathsf T} A$ oluşturulduğunda ise 314. adımda iner. 400. adımda hatalar $8.6 \cdot 10^{-14}$, $2.7 \cdot 10^{-12}$ ve $1.8 \cdot 10^{-11}$'dir. $A^{\mathsf T} A$ matrisini oluşturmak, $A$ cinsinden problemde bulunmayan yuvarlama hataları getirir. Ortogonal adımlara sahip LSQR ise en az kaybeder.
 
 ::: figure fig:cgm-lsqr {fig=c3-cgm-lsqr width=0.85}
 Tekil değerleri $10^{-3j/49}$ olan $100 \times 50$ boyutlu bir matris için LSQR'nin, CGLS'nin (kesikli çizgi) ve oluşturulmuş $A^{\mathsf T} A$ üzerinde CG'nin bağıl hatası $\lVert x_k - x_{\mathrm{LS}} \rVert / \lVert x_{\mathrm{LS}} \rVert$. Eğriler 60. adıma kadar uyuşur, sonra ayrılır.

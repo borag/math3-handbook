@@ -79,7 +79,7 @@ $\mathrm{R}{\wedge}$ ile biten bir türetimin öncülleri şunlardır: bir aksiy
 :::
 
 ::: solution exr:cutel-cut-formula
-Terim, fonksiyonu $\lambda x{:}p \to p.x$ bir değişken olmayan bir uygulamadır. Bu yüzden çeviri önce fonksiyonun tipini ispatlar ve onu kesmeyle ekler. Kesme formülü bu tiptir: $(p \to p) \to p \to p$. Türetimde $13$ kural vardır. Kesmenin kaldırılması $(\lambda x{:}p \to p.x)(\lambda y{:}p.y) \to_\beta \lambda y{:}p.y$ adımına karşılık gelir. Program `cut on (p → p) → p → p: premises of 5 and 7 rules, 13 steps, 2 rules after` çıktısını verir ve kesmesiz türetimin terimi $\lambda x_1{:}p.x_1$ olur; bu, değişkenin adına kadar indirgenmiş terimdir.
+Terim, fonksiyonu $\lambda x{:}p \to p.x$ bir değişken olmayan bir uygulamadır. Bu yüzden çeviri önce fonksiyonun tipini ispatlar ve onu kesmeyle ekler. Kesme formülü bu tiptir: $(p \to p) \to p \to p$. Türetimde $13$ kural vardır. Kesmenin kaldırılması $(\lambda x{:}p \to p.x)(\lambda y{:}p.y) \to_\beta \lambda y{:}p.y$ adımına karşılık gelir. Program `cut on (p → p) → p → p: premises of 5 and 7 rules, 13 steps, 2 rules after` çıktısını verir ve kesmesiz türetimin terimi $\lambda x_1{:}p.x_1$ olur; bu, değişkenin adı farkıyla indirgenmiş terimdir.
 :::
 
 ::: solution exr:cutel-translate
@@ -95,7 +95,7 @@ R→   ⇒ (q → r) → p ∧ q → r
 rules 6, cuts 0
 ```
 
-ve $\lambda x_1{:}q \to r.\lambda x_2{:}p \wedge q.x_1\,(\operatorname{snd} x_2)$ terimini geri okur; bu, değişken adlarına kadar aynı terimdir.
+ve $\lambda x_1{:}q \to r.\lambda x_2{:}p \wedge q.x_1\,(\operatorname{snd} x_2)$ terimini geri okur; bu, değişken adları farkıyla aynı terimdir.
 :::
 
 ::: solution exr:cutel-eliminate-hand

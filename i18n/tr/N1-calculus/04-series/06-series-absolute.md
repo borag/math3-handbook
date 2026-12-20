@@ -51,10 +51,10 @@ $$ \Bigl(1 - \frac12\Bigr) - \frac14 + \Bigl(\frac13 - \frac16\Bigr) - \frac18 +
 Bu, alterne harmonik serinin yarısıdır. Daha kesin söylersek, yeni serinin $3k$ terimden sonraki kısmi toplamı $\tfrac12 s_{2k}$ değerine eşittir; burada $s_{2k}$ eski serinin bir kısmi toplamıdır. Bunun nedeni, $k$'inci üç terimlik grubun $\frac{1}{2k - 1} - \frac{1}{2(2k - 1)} - \frac{1}{4k} = \frac12\bigl(\frac{1}{2k - 1} - \frac{1}{2k}\bigr)$ olmasıdır. $3k + 1$ ve $3k + 2$ terimden sonraki kısmi toplamlar bundan, 0'a yakınsayan terimler kadar farklıdır. Böylece yeni seri $\tfrac12 \ln 2 \approx 0.347$ değerine yakınsar; bu, eski serinin toplamının yarısıdır.
 
 ::: definition def:rearrangement (Yeniden düzenleme)
-$\sigma : \{1, 2, 3, \dots\} \to \{1, 2, 3, \dots\}$ bire bir örten bir fonksiyon olsun. $\sum_{n=1}^\infty a_{\sigma(n)}$ serisine, $\sum_{n=1}^\infty a_n$ serisinin bir **yeniden düzenleme**si (rearrangement) denir.
+$\sigma : \{1, 2, 3, \dots\} \to \{1, 2, 3, \dots\}$ birebir örten bir fonksiyon olsun. $\sum_{n=1}^\infty a_{\sigma(n)}$ serisine, $\sum_{n=1}^\infty a_n$ serisinin bir **yeniden düzenleme**si (rearrangement) denir.
 :::
 
-$\sigma$'nın bire bir örten olması, her $a_k$ teriminin yeni seride $n = \sigma^{-1}(k)$ yerinde bir kez ve yalnızca bir kez göründüğünü söyler. Yukarıdaki seri için $\sigma$, $1, 2, 4, 3, 6, 8, 5, 10, 12, \dots$ indislerini sıralar.
+$\sigma$'nın birebir örten olması, her $a_k$ teriminin yeni seride $n = \sigma^{-1}(k)$ yerinde bir kez ve yalnızca bir kez göründüğünü söyler. Yukarıdaki seri için $\sigma$, $1, 2, 4, 3, 6, 8, 5, 10, 12, \dots$ indislerini sıralar.
 
 Mutlak yakınsak seriler için sıra önemli değildir.
 

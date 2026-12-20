@@ -52,7 +52,7 @@ Adil bir madenî para için Ana $2/3$ olasılıkla kazanır. İlk atmak büyük 
 Modelde iki sonuç olması gerekmez. Tekrar tekrar atılan bir zarı, rastgele yazılan harfleri ya da her birinin iyileşme şansı aynı olan bir deneydeki hastaları düşünün. Bunların her biri, sonuçların sonsuz dizilerinin kümesi üzerinde aynı biçimde kurulan bağımsız denemeler dizisidir. Bundan sonra böyle modelleri kullanırız ve varlığı N6'dan alırız.
 
 ::: example ex:cp-first-double-six (İlk çift altı)
-İki zarı tekrar tekrar atın. Çift altının olasılığı her atışta $1/36$'dır ve atışlar bağımsızdır. İlk $n$ atışta hiç çift altı gelmemesinin olasılığı $(35/36)^n$'dir. Bu olasılık ilk kez $n = 25$ için $1/2$'nin altına iner: $(35/36)^{24} \approx 0.509$ ve $(35/36)^{25} \approx 0.494$. Yani 25 atış, çift altı için yarıdan iyi bir şans verir. Pascal'ın çağındaki bir kumarbazın sorduğu bu soru, olasılık kuramının doğmasına yardım etti.
+İki zarı tekrar tekrar atın. Çift altının olasılığı her atışta $1/36$'dır ve atışlar bağımsızdır. İlk $n$ atışta hiç çift altı gelmemesinin olasılığı $(35/36)^n$'dir. Bu olasılık ilk kez $n = 25$ için $1/2$'nin altına iner: $(35/36)^{24} \approx 0.509$ ve $(35/36)^{25} \approx 0.494$. Yani 25 atış, çift altı için yarıdan iyi bir şans verir. Pascal'ın çağındaki bir kumarbazın sorduğu bu soru, olasılık teorisinin doğmasına yardım etti.
 :::
 
 ::: pitfall

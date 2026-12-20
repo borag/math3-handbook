@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:hadj-left-exact
 1. $\operatorname{Hom}(\mathbb{Z}/3, \mathbb{Z}) = 0$ ve $\operatorname{Hom}(\mathbb{Z}/3, \mathbb{Z}/3) \cong \mathbb{Z}/3$. Sonuç $0 \to 0 \to 0 \to \mathbb{Z}/3 \to 0$ olur. Tamlık $\mathbb{Z}/3$'te bozulur, çünkü $0 \to \mathbb{Z}/3$ dönüşümü örten değildir.
-2. $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Q}) = 0$ ve $\operatorname{Hom}(\mathbb{Z}, \mathbb{Q}) \cong \mathbb{Q}$. Sonuç $0 \to 0 \to \mathbb{Q} \xrightarrow{2} \mathbb{Q}$ olur ve 2 ile çarpma bire bir ve örtendir. Yani dizi, sonunda $\to 0$ olsa bile tamdır. Bölüm 7 bunu açıklar: $\mathbb{Q}$ injektiftir.
+2. $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Q}) = 0$ ve $\operatorname{Hom}(\mathbb{Z}, \mathbb{Q}) \cong \mathbb{Q}$. Sonuç $0 \to 0 \to \mathbb{Q} \xrightarrow{2} \mathbb{Q}$ olur ve 2 ile çarpma birebir ve örtendir. Yani dizi, sonunda $\to 0$ olsa bile tamdır. Bölüm 7 bunu açıklar: $\mathbb{Q}$ injektiftir.
 3. $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Z}) = 0$, ama $x \mapsto 2x$ sıfırdan farklı bir $\mathbb{Z}/2 \to \mathbb{Z}/4$ dönüşümüdür.
 :::
 
@@ -48,7 +48,7 @@ reviewed_by: ""
 
 ::: answer chk:hadj-functors
 1. @prop:hadj-left-adjoint önermesinin 4. maddesini $(S, R)$-çift modül $M = S$ için uygulayın.
-2. İspat, $v$'yi bulmak için $P = X$ iken $u^*$'ın örten olduğunu, $P = Y$ iken $u^*$'ın bire bir olduğunu kullanır.
+2. İspat, $v$'yi bulmak için $P = X$ iken $u^*$'ın örten olduğunu, $P = Y$ iken $u^*$'ın birebir olduğunu kullanır.
 3. $\mathbb{Z}/4 \xrightarrow{6} \mathbb{Z}/4 \to \mathbb{Z}/4 \otimes \mathbb{Z}/6 \to 0$ dizisi tamdır ve $\mathbb{Z}/4 \otimes \mathbb{Z} \cong \mathbb{Z}/4$. 6 ile çarpmanın görüntüsü $\{0, 2\}$'dir, bu yüzden $\mathbb{Z}/4 \otimes \mathbb{Z}/6 \cong \mathbb{Z}/2$.
 :::
 
@@ -135,6 +135,6 @@ example (R M N P : Type*) [CommRing R] [AddCommGroup M] [AddCommGroup N] [AddCom
 :::
 
 ::: solution exr:hadj-kan1958
-1. Kuralı $v = f: X \to P$ dönüşümüne ve $1_X$'e uygulayın: $\beta_P(f) = \beta_P(f 1_X) = f\beta_X(1_X) = fu$. Böylece $\beta_P = u^*$ her $P$ için bire bir ve örtendir ve @prop:hadj-left-adjoint önermesinin 2. maddesi gereğince $u$ bir izomorfizmadır.
+1. Kuralı $v = f: X \to P$ dönüşümüne ve $1_X$'e uygulayın: $\beta_P(f) = \beta_P(f 1_X) = f\beta_X(1_X) = fu$. Böylece $\beta_P = u^*$ her $P$ için birebir ve örtendir ve @prop:hadj-left-adjoint önermesinin 2. maddesi gereğince $u$ bir izomorfizmadır.
 2. $\beta_P = \Phi^{-1}\alpha_P: \operatorname{Hom}_S(T, P) \to \operatorname{Hom}_S(M \otimes_R N, P)$ olsun. @thm:hadj-adjunction teoreminin 3. maddesini $u = 1$ ile uygularsak $\Phi(vf) = v_*\Phi(f)$ olur, bu yüzden $\Phi^{-1}(v_*g) = v\Phi^{-1}(g)$. O zaman $\beta_{P'}(vf) = \Phi^{-1}(v_*\alpha_P(f)) = v\beta_P(f)$ olur ve 1. madde bir $M \otimes_R N \to T$ izomorfizması verir.
 :::

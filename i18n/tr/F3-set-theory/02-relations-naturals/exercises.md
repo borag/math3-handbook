@@ -104,9 +104,9 @@ Kuratowski'nin 1921 tarihli makalesi [@kuratowski1921], bir $M$ kümesi üzerind
 :::
 
 ::: exercise exr:zrel-dedekind-chains {level=4 source=dedekind1888}
-Dedekind [@dedekind1888], bir $\varphi \colon S \to S$ dönüşümüyle çalışır. $\varphi[K] \subseteq K$ ise $K \subseteq S$ parçasına zincir denir. Bir $A$ parçasının $A_0$ zinciri, $A$'yı içeren bütün zincirlerin kesişimidir. Şu koşul sağlanıyorsa bir $N$ kümesine *Dedekind sistemi* deriz: bire bir bir $\varphi \colon N \to N$ dönüşümü ve bir $e \in N \setminus \varphi[N]$ elemanı vardır ve $N$, $\{e\}$ kümesinin zinciridir. Dedekind'in terimi *einfach unendlich*'tir.
+Dedekind [@dedekind1888], bir $\varphi \colon S \to S$ dönüşümüyle çalışır. $\varphi[K] \subseteq K$ ise $K \subseteq S$ parçasına zincir denir. Bir $A$ parçasının $A_0$ zinciri, $A$'yı içeren bütün zincirlerin kesişimidir. Şu koşul sağlanıyorsa bir $N$ kümesine *Dedekind sistemi* deriz: birebir bir $\varphi \colon N \to N$ dönüşümü ve bir $e \in N \setminus \varphi[N]$ elemanı vardır ve $N$, $\{e\}$ kümesinin zinciridir. Dedekind'in terimi *einfach unendlich*'tir.
 
 1. $\omega$ kümesinin, $s$ dönüşümü ve $e = 0$ ile bir Dedekind sistemi olduğunu gösterin. $\{0\}$ kümesinin zincirini @def:zrel-omega ile karşılaştırın.
-2. $\varphi[S] \ne S$ olan bire bir bir $\varphi \colon S \to S$ dönüşümü varsa $S$'ye Dedekind sonsuz deyin. Şunu gösterin: $S$ ancak ve ancak bir Dedekind sistemi olan bir alt kümesi varsa Dedekind sonsuzdur.
+2. $\varphi[S] \ne S$ olan birebir bir $\varphi \colon S \to S$ dönüşümü varsa $S$'ye Dedekind sonsuz deyin. Şunu gösterin: $S$ ancak ve ancak bir Dedekind sistemi olan bir alt kümesi varsa Dedekind sonsuzdur.
 3. Sonsuz bir kümenin var olduğunu göstermek için Dedekind, düşüncesinin nesnesi olabilecek her şeyin bütününü kullanır. ZF bu argümanı neden kullanamaz? Onun yerini hangi aksiyom alır?
 :::

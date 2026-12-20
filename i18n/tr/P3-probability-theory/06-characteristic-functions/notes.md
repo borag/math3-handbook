@@ -14,7 +14,7 @@ Paul Lévy, 1925 tarihli kitabında karakteristik fonksiyonları genel bir araç
 
 ## Buradan nereye
 
-Bölüm 7, farklı dağılımlı bağımsız terimler için Lindeberg merkezî limit teoremini @cor:chf-second-order içindeki sınırla ispatlar ve Gauss vektörlerini $e^{i \langle t, m \rangle - \langle t, C t \rangle / 2}$ karakteristik fonksiyonları üzerinden inceler. Ayrıca, karakteristik fonksiyonlar için bir düzleştirme eşitsizliği gerektiren Berry-Esseen sınırını ispatlar. N8 cildindeki Fourier dönüşümü, $t$'nin işaretine ve $2\pi$ çarpanına kadar, bir yoğunluğun karakteristik fonksiyonudur ve @prop:chf-density onun ters çevirme teoremidir. N5 cildi, bu bölümün yalnızca sanal eksen üzerinde ihtiyaç duyduğu karmaşık değişkenli üstel fonksiyonu işler.
+Bölüm 7, farklı dağılımlı bağımsız terimler için Lindeberg merkezî limit teoremini @cor:chf-second-order içindeki sınırla ispatlar ve Gauss vektörlerini $e^{i \langle t, m \rangle - \langle t, C t \rangle / 2}$ karakteristik fonksiyonları üzerinden inceler. Ayrıca, karakteristik fonksiyonlar için bir düzleştirme eşitsizliği gerektiren Berry-Esseen sınırını ispatlar. N8 cildindeki Fourier dönüşümü, $t$'nin işareti ve $2\pi$ çarpanı farkıyla, bir yoğunluğun karakteristik fonksiyonudur ve @prop:chf-density onun ters çevirme teoremidir. N5 cildi, bu bölümün yalnızca sanal eksen üzerinde ihtiyaç duyduğu karmaşık değişkenli üstel fonksiyonu işler.
 
 ## Başka kitaplar
 

@@ -37,7 +37,7 @@ Solda: her tarafta bir β-adımı eşkenar dörtgeni kapatmaz, çünkü dıştak
 
 ::: theorem thm:lcalc-unique-normal-form (Konfluentliğin sonuçları)
 1. $M =_\beta N$ ise $M$ ve $N$'nin ortak bir indirgenmişi vardır: bir $P$ için $M \twoheadrightarrow_\beta P$ ve $N \twoheadrightarrow_\beta P$.
-2. Bir terimin, α-denkliğe kadar, en çok bir β-normal biçimi vardır.
+2. Bir terimin, α-denklik farkıyla, en çok bir β-normal biçimi vardır.
 3. $M =_\beta N$ ise ve $N$ β-normal biçimdeyse $M \twoheadrightarrow_\beta N$ olur.
 4. Birbirinden farklı iki β-normal biçim birbirine β-çevrilemez.
 :::

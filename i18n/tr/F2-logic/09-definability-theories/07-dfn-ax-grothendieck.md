@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, $\mathbb{C}$ üzerindeki polinomlar hakkında bir teoremi ispatlamak için $\mathrm{ACF}_p$ teorisinin tamlığını ve kompaktlığı kullanır. Bir $f \colon \mathbb{C}^n \to \mathbb{C}^n$ *polinom dönüşümü*, her $f_i$ karmaşık katsayılı ve $n$ değişkenli bir polinom olmak üzere $f = (f_1, \dots, f_n)$ biçiminde bir dönüşümdür. $\mathbb{C}$ üzerindeki $x \mapsto x^2$ dönüşümü örtendir ama bire bir değildir. Teorem, öbür yönün her zaman geçerli olduğunu söyler.
+Bu kısım, $\mathbb{C}$ üzerindeki polinomlar hakkında bir teoremi ispatlamak için $\mathrm{ACF}_p$ teorisinin tamlığını ve kompaktlığı kullanır. Bir $f \colon \mathbb{C}^n \to \mathbb{C}^n$ *polinom dönüşümü*, her $f_i$ karmaşık katsayılı ve $n$ değişkenli bir polinom olmak üzere $f = (f_1, \dots, f_n)$ biçiminde bir dönüşümdür. $\mathbb{C}$ üzerindeki $x \mapsto x^2$ dönüşümü örtendir ama birebir değildir. Teorem, öbür yönün her zaman geçerli olduğunu söyler.
 
 ::: proposition prop:dfn-ax-grothendieck (Ax-Grothendieck)
-Bire bir olan her $f \colon \mathbb{C}^n \to \mathbb{C}^n$ polinom dönüşümü örtendir.
+Birebir olan her $f \colon \mathbb{C}^n \to \mathbb{C}^n$ polinom dönüşümü örtendir.
 :::
 
 ::: lean prop:dfn-ax-grothendieck
@@ -27,16 +27,16 @@ $f$'nin katsayıları $\mathcal{L}_{\mathrm{ring}}$ dilinin sembolleri değildir
 $$
 \forall \bar{c} \, \Big( \forall \bar{x} \, \forall \bar{y} \, \big( \textstyle\bigwedge_{i} f_i(\bar{x}) = f_i(\bar{y}) \to \bigwedge_{i} x_i = y_i \big) \to \forall \bar{z} \, \exists \bar{x} \, \textstyle\bigwedge_{i} f_i(\bar{x}) = z_i \Big) ,
 $$
-burada $\bar{c}$ bütün $c_{i,j}$ değişkenlerini sıralar ve her tümel evetleme $i = 1, \dots, n$ üzerinden alınır. Bir $K$ cismi, ancak ve ancak derecesi en çok $d$ olan ve bire bir olan her $K^n \to K^n$ polinom dönüşümü örten ise $\sigma_{n,d}$ cümlesini sağlar. Bu yüzden @prop:dfn-ax-grothendieck, her $n$ ve $d$ için $\mathbb{C} \models \sigma_{n,d}$ olduğunu söyler.
+burada $\bar{c}$ bütün $c_{i,j}$ değişkenlerini sıralar ve her tümel evetleme $i = 1, \dots, n$ üzerinden alınır. Bir $K$ cismi, ancak ve ancak derecesi en çok $d$ olan ve birebir olan her $K^n \to K^n$ polinom dönüşümü örten ise $\sigma_{n,d}$ cümlesini sağlar. Bu yüzden @prop:dfn-ax-grothendieck, her $n$ ve $d$ için $\mathbb{C} \models \sigma_{n,d}$ olduğunu söyler.
 
 ## Sonlu cisimler ve birleşimleri
 
 ::: lemma lem:dfn-ax-finite
-$L$ sonlu bir cisim olsun. Bire bir her $L^n \to L^n$ polinom dönüşümü örtendir. Yani her $n$ ve $d$ için $L \models \sigma_{n,d}$.
+$L$ sonlu bir cisim olsun. Birebir her $L^n \to L^n$ polinom dönüşümü örtendir. Yani her $n$ ve $d$ için $L \models \sigma_{n,d}$.
 :::
 
 ::: proof
-$L^n$ kümesi sonludur ve sonlu bir kümeden kendisine giden bire bir bir dönüşüm örtendir.
+$L^n$ kümesi sonludur ve sonlu bir kümeden kendisine giden birebir bir dönüşüm örtendir.
 :::
 
 $p$ bir asal sayı olsun ve $K_p$, $\mathbb{F}_p$ cisminin bir cebirsel kapanışı olsun. Cebirden bir olgu alıyoruz: $K_p$'nin her sonlu alt kümesi, $K_p$'nin sonlu bir alt cisminde bulunur. $K_p$'nin her elemanı, katsayıları $\mathbb{F}_p$'de olan bir polinomun köküdür ve böyle sonlu sayıda kök, $\mathbb{F}_p$ üzerinde sonlu boyutlu bir cisim üretir; bu da sonlu bir cisimdir.
@@ -46,7 +46,7 @@ Her $p$ asalı için, her $n$ ve $d$ değerinde $K_p \models \sigma_{n,d}$. Yani
 :::
 
 ::: proof
-$f \colon K_p^n \to K_p^n$ bire bir bir polinom dönüşümü olsun ve $\bar{b} \in K_p^n$ alalım. $L$, $f$'nin katsayılarını ve $\bar{b}$'nin koordinatlarını içeren, $K_p$'nin sonlu bir alt cismi olsun. $L$'nin elemanlarının toplamları ve çarpımları $L$'de kalır, bu yüzden $f$, $L^n$'yi $L^n$'ye gönderir ve kısıtlama bire birdir. @lem:dfn-ax-finite gereğince bu kısıtlama örtendir, dolayısıyla bir $\bar{a} \in L^n$ için $\bar{b} = f(\bar{a})$ olur. Bu, $K_p \models \sigma_{n,d}$ olduğunu ispatlar.
+$f \colon K_p^n \to K_p^n$ birebir bir polinom dönüşümü olsun ve $\bar{b} \in K_p^n$ alalım. $L$, $f$'nin katsayılarını ve $\bar{b}$'nin koordinatlarını içeren, $K_p$'nin sonlu bir alt cismi olsun. $L$'nin elemanlarının toplamları ve çarpımları $L$'de kalır, bu yüzden $f$, $L^n$'yi $L^n$'ye gönderir ve kısıtlama birebirdir. @lem:dfn-ax-finite gereğince bu kısıtlama örtendir, dolayısıyla bir $\bar{a} \in L^n$ için $\bar{b} = f(\bar{a})$ olur. Bu, $K_p \models \sigma_{n,d}$ olduğunu ispatlar.
 
 $K_p$ cismi $\mathrm{ACF}_p$ teorisinin bir modelidir ve @prop:dfn-acf-complete gereğince $\mathrm{ACF}_p$ tamdır. Bu yüzden $\neg \sigma_{n,d} \notin \mathrm{ACF}_p$ olur, dolayısıyla $\sigma_{n,d} \in \mathrm{ACF}_p$.
 :::
@@ -76,13 +76,13 @@ $\mathrm{ACF}_0$ tamdır ve $\mathbb{C}$ onun bir modelidir, bu yüzden (1) ve (
 :::
 
 ::: proof (@prop:dfn-ax-grothendieck ispatı)
-$f$, derecesi en çok $d$ olan bire bir bir polinom dönüşümü olsun. @lem:dfn-ax-closure gereğince her $p$ asalı için $\mathrm{ACF}_p \models \sigma_{n,d}$. @lem:dfn-lefschetz gereğince $\mathbb{C} \models \sigma_{n,d}$. $\bar{c}$ değişkenlerine $f$'nin katsayılarını verin: koşullu önermenin hipotezi sağlanır, dolayısıyla $f$ örtendir.
+$f$, derecesi en çok $d$ olan birebir bir polinom dönüşümü olsun. @lem:dfn-ax-closure gereğince her $p$ asalı için $\mathrm{ACF}_p \models \sigma_{n,d}$. @lem:dfn-lefschetz gereğince $\mathbb{C} \models \sigma_{n,d}$. $\bar{c}$ değişkenlerine $f$'nin katsayılarını verin: koşullu önermenin hipotezi sağlanır, dolayısıyla $f$ örtendir.
 :::
 
 İspat, her noktanın bir ters görüntüsü olduğunu gösterir ama ters görüntüyü bulmak için bir yöntem vermez. Teorem, karakteristiği $0$ olan her cebirsel olarak kapalı cisimde aynı ispatla geçerlidir, çünkü @lem:dfn-lefschetz, $\mathbb{C}$ yerine $\mathrm{ACF}_0$'ın herhangi bir modeli alınarak da geçerlidir. Cebirsel olarak kapalı olmayan cisimlerde teorem geçersizdir (@chk:dfn-ax-grothendieck).
 
 ::: check chk:dfn-ax-grothendieck
-1. $x \mapsto x^3$ dönüşümünün $\mathbb{Q}$'dan $\mathbb{Q}$'ya bire bir ama örten olmayan bir dönüşüm olduğunu gösterin. İspatın hangi adımı $\mathbb{Q}$ için başarısız olur?
+1. $x \mapsto x^3$ dönüşümünün $\mathbb{Q}$'dan $\mathbb{Q}$'ya birebir ama örten olmayan bir dönüşüm olduğunu gösterin. İspatın hangi adımı $\mathbb{Q}$ için başarısız olur?
 2. $\sigma_{1,2}$ cümlesini açık olarak yazın.
 3. İspatın hangi adımında kompaktlık kullanılır?
 :::

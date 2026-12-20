@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $c = 0$ ve $c = -2$ için $J_c$'yi tam olarak bulmak ve üzerindeki dönüşümü ikiye katlama dönüşümüyle ve lojistik dönüşümle ilişkilendirmek;
 - $z^2 + c$ dönüşümünün sabit noktalarını ve periyodu $2$ olan noktalarını çarpanlarıyla birlikte bulmak ve iten periyodik noktaların $J_c$ içinde olduğunu göstermek;
 - kaçış hızını tanımlamak ve $c = 0$ ile $c = -2$ için tam olarak bulmak;
-- $M$'nin $2$ yarıçaplı dairenin içinde olduğunu ispatlamak, ana kardiyoidi ve periyot $2$ dairesini bulmak ve $M \cap \mathbb{R} = [-2, \frac14]$ olduğunu ispatlamak;
+- $M$'nin $2$ yarıçaplı dairenin içinde olduğunu ispatlamak, ana kardioidi ve periyot $2$ dairesini bulmak ve $M \cap \mathbb{R} = [-2, \frac14]$ olduğunu ispatlamak;
 - $|c| \ge 3$ için $K_c$'nin bir Cantor kümesi olduğunu ve üzerinde $z^2 + c$ dönüşümünün kaydırma dönüşümüne eşlenik olduğunu ispatlamak.
 
 ## Ön koşullar

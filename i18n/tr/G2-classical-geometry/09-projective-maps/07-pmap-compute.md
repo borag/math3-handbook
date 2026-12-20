@@ -10,7 +10,7 @@ Bölüm 8'deki examples/G2/projective paketi, $\mathbb{F}_p$ üzerinde birleşti
 
 ## Dört noktanın dönüşümü
 
-@thm:pmap-frame teoreminin ispatı şu adımları verir. Bir projektif dönüşümün matrisi yalnızca bir çarpana kadar belirlidir, bu yüzden program bölme işlemleri yerine determinantları kullanabilir.
+@thm:pmap-frame teoreminin ispatı şu adımları verir. Bir projektif dönüşümün matrisi yalnızca bir çarpan farkıyla belirlidir, bu yüzden program bölme işlemleri yerine determinantları kullanabilir.
 
 ::: algorithm alg:pmap-four-points (Dört noktanın projektif dönüşümü)
 1. $q_0, q_1, q_2, q_3$ çatısı verilince $d = |q_0\, q_1\, q_2|$ değerini, $a$, $b$, $c$ değerlerini de aynı determinantta $q_3$'ü sırasıyla $q_0$, $q_1$ ya da $q_2$'nin yerine koyarak hesaplayın

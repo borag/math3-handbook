@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:finv-test {level=1}
-Hangi fonksiyonlar bire birdir? Bir ispat verin ya da çıktısı aynı olan iki girdi bulun.
+Hangi fonksiyonlar birebirdir? Bir ispat verin ya da çıktısı aynı olan iki girdi bulun.
 
 (a) $4 - 7x$ (b) $x^2 + 1$ (c) $x^3 - x$ (d) $\frac{1}{x + 2}$ (e) $|x|$ (f) $\sqrt x$
 :::
@@ -152,7 +152,7 @@ $x \ge 0$ için $f(x) = \sqrt x$ ve bütün gerçek $x$ için $g(x) = x^2$ olsun
 
 (c) (a) ile (b) şıklarının @prop:finv-check ile neden çelişmediğini açıklayın. $f^{-1}$ fonksiyonu, $g$ fonksiyonunun hangi kısıtlamasıdır?
 
-(d) Genel olarak ispatlayın: $f$ fonksiyonunun tanım kümesindeki her $x$ için $g(f(x)) = x$ ise $f$ bire birdir.
+(d) Genel olarak ispatlayın: $f$ fonksiyonunun tanım kümesindeki her $x$ için $g(f(x)) = x$ ise $f$ birebirdir.
 :::
 
 ::: exercise exr:finv-cubic {level=3}
@@ -160,15 +160,15 @@ $f(x) = x^3 + 3x^2 + 3x + 5$ olsun.
 
 (a) Uygun $p$ ve $q$ sayılarıyla $f(x) = (x + p)^3 + q$ yazın.
 
-(b) $f$ fonksiyonunun bire bir olduğunu gösterin ve $f^{-1}$ fonksiyonunu bulun.
+(b) $f$ fonksiyonunun birebir olduğunu gösterin ve $f^{-1}$ fonksiyonunu bulun.
 
 (c) $f^{-1}(12)$ ve $f^{-1}(4)$ değerlerini bulun.
 :::
 
 ::: exercise exr:finv-herschel {level=4 source=miller2026trig}
-1813'te John Herschel, ters fonksiyon için $-1$ üssünü kullanmaya başladı. Bu alıştırma, bu işaretin Bölüm 5'teki yinelemelere neden uyduğunu gösterir. $f$, tanım kümesi $A$ ve görüntü kümesi $A$ olan bire bir bir fonksiyon olsun. $n \ge 1$ için $f^{-n} = (f^{-1})^n$ olsun, yani $f^{-1}$ fonksiyonunun $n$. yinelemesi.
+1813'te John Herschel, ters fonksiyon için $-1$ üssünü kullanmaya başladı. Bu alıştırma, bu işaretin Bölüm 5'teki yinelemelere neden uyduğunu gösterir. $f$, tanım kümesi $A$ ve görüntü kümesi $A$ olan birebir bir fonksiyon olsun. $n \ge 1$ için $f^{-n} = (f^{-1})^n$ olsun, yani $f^{-1}$ fonksiyonunun $n$. yinelemesi.
 
-(a) Her $n \ge 1$ için $f^n$ fonksiyonunun bire bir olduğunu ve $(f^n)^{-1} = f^{-n}$ olduğunu ispatlayın.
+(a) Her $n \ge 1$ için $f^n$ fonksiyonunun birebir olduğunu ve $(f^n)^{-1} = f^{-n}$ olduğunu ispatlayın.
 
 (b) $m \ge n \ge 1$ için $f^m \circ f^{-n} = f^{m - n}$ olduğunu ispatlayın.
 
@@ -180,6 +180,6 @@ $f(x) = x^3 + 3x^2 + 3x + 5$ olsun.
 ## Konuşalım
 
 1. Günlük hayattan geri alınabilen ve geri alınamayan süreçlere örnekler verin. Farkı yaratan nedir?
-2. Bire bir bir fonksiyonun tersinin olması için neden hem tanım kümesine hem de görüntü kümesine ihtiyaç vardır? Görüntü kümesini unutursak ne yanlış olur?
+2. Birebir bir fonksiyonun tersinin olması için neden hem tanım kümesine hem de görüntü kümesine ihtiyaç vardır? Görüntü kümesini unutursak ne yanlış olur?
 3. Düşey doğru testi ile yatay doğru testi birbirine benziyor. $y = x$ doğrusuna göre yansıma aracılığıyla bu iki test nasıl ilişkilidir?
 4. Tersini elde etmek için bir fonksiyonu kısıtladığınızda bir seçim yaparsınız. Karekök için bu seçimi kim yapar? Başka bir seçim de yararlı olabilir mi?

@@ -51,7 +51,7 @@ Bir $v$ ataması için $\Gamma_v$, $\overline{v}(\varphi) = 1$ olan $\varphi$ fo
 
 1. $\Gamma$ maksimal tutarlı ve $v$, @sec:psc-completeness kısmındaki atama olsun. $\Gamma = \Gamma_v$ olduğunu gösterin.
 2. $v \neq u$ ise $\Gamma_v \neq \Gamma_u$ olduğunu gösterin.
-3. $v \mapsto \Gamma_v$ eşlemesinin, atamalardan maksimal tutarlı kümelere bire bir örten bir fonksiyon olduğu sonucuna varın.
+3. $v \mapsto \Gamma_v$ eşlemesinin, atamalardan maksimal tutarlı kümelere birebir örten bir fonksiyon olduğu sonucuna varın.
 :::
 
 ::: exercise exr:psc-infinite-path {level=2}

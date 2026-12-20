@@ -21,7 +21,7 @@ $$ \mathbb{Z}/d \cong \mathbb{Z}/p_1^{a_1} \times \dots \times \mathbb{Z}/p_k^{a
 ::: corollary cor:fab-elementary (Asal kuvvet çarpanları)
 Her sonlu değişmeli grup, mertebeleri asal kuvvet olan devirli grupların bir çarpımına izomorftur:
 $$ G \cong \mathbb{Z}/p_1^{a_1} \times \dots \times \mathbb{Z}/p_k^{a_k} , $$
-burada $p_i$ asallarının farklı olması gerekmez. $p_i^{a_i}$ asal kuvvetlerinin listesi, sıra dışında, $G$ tarafından belirlenir.
+burada $p_i$ asallarının farklı olması gerekmez. $p_i^{a_i}$ asal kuvvetlerinin listesi, sıra farkıyla, $G$ tarafından belirlenir.
 :::
 
 ::: proof
@@ -88,7 +88,7 @@ Bir çarpımda $(g_1, \dots, g_l)$ elemanı ancak ve ancak her $g_i$, $p^j$ ile 
 Bir $n$ pozitif tam sayısının *bölüntüsü*, $n$'yi $a_1 \geq a_2 \geq \dots \geq a_k$ olan pozitif tam sayıların $a_1 + \dots + a_k$ toplamı olarak yazmanın bir yoludur. $n$'nin bölüntü sayısına $p(n)$ diyelim. Örneğin $p(4) = 5$: $4$, $3 + 1$, $2 + 2$, $2 + 1 + 1$ ve $1 + 1 + 1 + 1$.
 
 ::: proposition prop:fab-count-p-power (Mertebesi $p^n$ olan değişmeli gruplar)
-$p$ bir asal olsun. Mertebesi $p^n$ olan değişmeli gruplar, izomorfizmaya kadar, $n$'nin bölüntülerine karşılık gelir: $a_1 + \dots + a_k$ bölüntüsü $\mathbb{Z}/p^{a_1} \times \dots \times \mathbb{Z}/p^{a_k}$ grubunu verir. Dolayısıyla bu tür $p(n)$ grup vardır. $n = p_1^{e_1} \cdots p_r^{e_r}$ ve $p_i$ farklı asallar ise mertebesi $n$ olan değişmeli grupların sayısı $p(e_1) \cdots p(e_r)$ olur.
+$p$ bir asal olsun. Mertebesi $p^n$ olan değişmeli gruplar, izomorfizma farkıyla, $n$'nin bölüntülerine karşılık gelir: $a_1 + \dots + a_k$ bölüntüsü $\mathbb{Z}/p^{a_1} \times \dots \times \mathbb{Z}/p^{a_k}$ grubunu verir. Dolayısıyla bu tür $p(n)$ grup vardır. $n = p_1^{e_1} \cdots p_r^{e_r}$ ve $p_i$ farklı asallar ise mertebesi $n$ olan değişmeli grupların sayısı $p(e_1) \cdots p(e_r)$ olur.
 :::
 
 ::: proof

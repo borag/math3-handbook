@@ -16,7 +16,7 @@ Hızlı ikiye katlamanın arkasındaki $F_{2k} = F_k(2F_{k+1} - F_k)$ ve $F_{2k+
 
 ## Buradan nereye
 
-Bölüm 7 doğrusal indirgeme bağıntılarını üreteç fonksiyonlar ve basit kesirlerle yeniden çözer, Kısım 6'daki doğrusal olmayan Catalan kuralını da çözer. Bölüm 16, $T(n) = aT(n/b) + f(n)$ böl ve yönet kuralını bütün $n$'ler için ele alır. Kısım 2 ve 3'teki teoremleri A1 Doğrusal Cebir açıklar: orada $k$. mertebeden homojen bir kuralın çözümleri $k$ boyutlu bir vektör uzayı oluşturur. $(a_n, \dots, a_{n+k-1})$ penceresinden bir sonrakine geçiş bir matristir ve bu matrisin özdeğerleri karakteristik polinomun kökleridir. N1 Bölüm 17'deki doğrusal diferansiyel denklemler de aynı örüntüyü izler; orada $r^n$ yerine $e^{rx}$, iki katlı bir kök için de $x e^{rx}$ vardır. Sayılar kuramında Fibonacci ve Lucas sayıları asallık testleri verir ve @exr:rec-pisano alıştırmasındaki periyotlar açık problemlere götürür.
+Bölüm 7 doğrusal indirgeme bağıntılarını üreteç fonksiyonlar ve basit kesirlerle yeniden çözer, Kısım 6'daki doğrusal olmayan Catalan kuralını da çözer. Bölüm 16, $T(n) = aT(n/b) + f(n)$ böl ve yönet kuralını bütün $n$'ler için ele alır. Kısım 2 ve 3'teki teoremleri A1 Doğrusal Cebir açıklar: orada $k$. mertebeden homojen bir kuralın çözümleri $k$ boyutlu bir vektör uzayı oluşturur. $(a_n, \dots, a_{n+k-1})$ penceresinden bir sonrakine geçiş bir matristir ve bu matrisin özdeğerleri karakteristik polinomun kökleridir. N1 Bölüm 17'deki doğrusal diferansiyel denklemler de aynı örüntüyü izler; orada $r^n$ yerine $e^{rx}$, iki katlı bir kök için de $x e^{rx}$ vardır. Sayı teorisinde Fibonacci ve Lucas sayıları asallık testleri verir ve @exr:rec-pisano alıştırmasındaki periyotlar açık problemlere götürür.
 
 ## Başka kitaplar
 

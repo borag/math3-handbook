@@ -79,7 +79,7 @@ $E = \mathbb{Q}(x + y, xy)$ olsun. $x$ ve $y$ elemanları $T^2 - (x + y)T + xy \
 :::
 
 ::: solution exr:aclo-cone
-$R = \mathbb{Q}[x, y]$ yazın. $R[z]/(z^2 - x^2 - y^2)$ bölümü $1, z$ tabanlı serbest bir $R$-modüldür, bu yüzden $R$ bu bölüme bire bir olarak gömülür ve $x$ ile $y$, $F$ içinde bağımsızdır. $F$ cismi $z^2 = x^2 + y^2$ olan $\mathbb{Q}(x, y)(z)$'dir ve $\mathbb{Q}(x, y)$ üzerinde cebirseldir. Demek ki $\operatorname{trdeg}_{\mathbb{Q}} F = 2$.
+$R = \mathbb{Q}[x, y]$ yazın. $R[z]/(z^2 - x^2 - y^2)$ bölümü $1, z$ tabanlı serbest bir $R$-modüldür, bu yüzden $R$ bu bölüme birebir olarak gömülür ve $x$ ile $y$, $F$ içinde bağımsızdır. $F$ cismi $z^2 = x^2 + y^2$ olan $\mathbb{Q}(x, y)(z)$'dir ve $\mathbb{Q}(x, y)$ üzerinde cebirseldir. Demek ki $\operatorname{trdeg}_{\mathbb{Q}} F = 2$.
 
 $F$ içinde $z \neq 0$. $u = x/z$ ve $v = y/z$ olsun; $u^2 + v^2 = 1$ ve $F = \mathbb{Q}(z, u, v)$. $v^2 = 1 - u^2$ olduğundan $F$, $\mathbb{Q}(z, u)$ üzerinde cebirseldir, bu yüzden $\{z, u\}$ bir aşkınlık tabanıdır ve $u$, $K = \mathbb{Q}(z)$ üzerinde aşkındır. Böylece $K(u, v)$, çemberin $K$ üzerindeki fonksiyon cismidir. @prop:aclo-circle gereğince $K(u, v) = K(t)$ olur ve
 $$ t = \frac{v}{1 + u} = \frac{y/z}{1 + x/z} = \frac{y}{z + x} . $$
@@ -143,7 +143,7 @@ $w = t + 1/t$ ile $a = t^2 + t^{-2} = w^2 - 2$ ve $b = t^3 + t^{-3} = w^3 - 3w =
 :::
 
 ::: solution exr:aclo-liouville-1844
-$x = \sum_k a_k 10^{-k!}$ olsun ve $p_n/q_n$, $n$'ye kadar olan kısmi toplam olsun; $q_n = 10^{n!}$. Kalan pozitiftir ve en çok $2\sum_{k > n} 10^{-k!} < 4 \cdot 10^{-(n+1)!} = 4/q_n^{n+1}$ kadardır. $q_n \geq 10$ olduğundan bu, $1/q_n^n$'den küçüktür ve @ex:aclo-liouville-constant içindeki ispat uygulanır. $x$'in ondalık açılımında $k!$ basamağında $a_k$ rakamı vardır, başka yerde 0 vardır ve hiç 9 yoktur; bu yüzden farklı diziler farklı sayılar verir. $\{1, 2\}$ içindeki diziler sayılamaz bir küme oluşturur, bu yüzden sayılamaz sayıda Liouville sayısı vardır.
+$x = \sum_k a_k 10^{-k!}$ olsun ve $p_n/q_n$, $n$'ye kadar olan kısmi toplam olsun; $q_n = 10^{n!}$. Kalan pozitiftir ve en çok $2\sum_{k > n} 10^{-k!} < 4 \cdot 10^{-(n+1)!} = 4/q_n^{n+1}$ kadardır. $q_n \geq 10$ olduğundan bu, $1/q_n^n$'den küçüktür ve @ex:aclo-liouville-constant içindeki ispat uygulanır. $x$'in ondalık açılımında $k!$ basamağında $a_k$ vardır, başka yerde 0 vardır ve hiç 9 yoktur; bu yüzden farklı diziler farklı sayılar verir. $\{1, 2\}$ içindeki diziler sayılamaz bir küme oluşturur, bu yüzden sayılamaz sayıda Liouville sayısı vardır.
 
 Yoğunluk için $x$ bir Liouville sayısı ve $r = a/b$ bir rasyonel sayı olsun, $b \geq 1$. $m$ verildiğinde $0 < |x - p/q| < 1/q^n$ olan bir $p/q$ alın; burada $n$, $2^{n - m} \geq b^m$ olacak kadar büyüktür. O zaman $x + r - (pb + aq)/(qb) = x - p/q$ olur ve $q^{n-m} \geq 2^{n-m} \geq b^m$ olduğundan $1/q^n \leq 1/(qb)^m$. Demek ki $x + r$ bir Liouville sayısıdır. $x + r$, $r \in \mathbb{Q}$ sayıları $\mathbb{R}$ içinde yoğundur.
 :::

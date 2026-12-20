@@ -56,7 +56,7 @@ Bir ikizkenar üçgende eşit olan iki açının her biri üçüncü açının i
 :::
 
 ::: exercise exr:wor-discount-2 {level=2}
-Yüzde 25 indirimden sonra bir çift ayakkabının fiyatı 36 avro oluyor. İndirimsiz fiyatı iki yolla bulun: 4 eşit parçadan oluşan bir şerit modeliyle ve bir denklemle.
+$\%25$ indirimden sonra bir çift ayakkabının fiyatı 36 avro oluyor. İndirimsiz fiyatı iki yolla bulun: 4 eşit parçadan oluşan bir şerit modeliyle ve bir denklemle.
 :::
 
 ::: exercise exr:wor-puzzle-share {level=2}
@@ -96,7 +96,7 @@ Max, evinden 120 km uzaktaki bir göle 60 km/sa hızla bisikletle gidiyor ve ayn
 :::
 
 ::: exercise exr:wor-up-down {level=3}
-Bir dükkân bir bisikletin fiyatını yüzde 10 artırıyor. Bir ay sonra yeni fiyatı yüzde 10 azaltıyor.
+Bir dükkân bir bisikletin fiyatını $\%10$ artırıyor. Bir ay sonra yeni fiyatı $\%10$ azaltıyor.
 
 1. Bisikletin fiyatı şimdi eski fiyatıyla aynı mı? Son fiyatı, eski fiyat $p$ ile karşılaştırın.
 2. İki değişiklikten sonra bisikletin fiyatı 198 avro. Eski fiyatı neydi?

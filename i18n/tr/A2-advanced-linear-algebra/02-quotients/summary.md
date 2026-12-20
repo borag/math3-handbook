@@ -12,7 +12,7 @@ reviewed_by: ""
 - $F^n/W$ içinde her yan kümenin tek bir normal biçimi vardır. Bu biçim, $W$'nin indirgenmiş basamak biçimindeki tabanına göre indirgeme yapılarak bulunur (@alg:quo-normal-form).
 - $W$ üzerinde sıfır olan bir doğrusal dönüşüm, $V/W$ üzerinden tek bir biçimde çarpanlara ayrılır (@thm:quo-universal). Birinci izomorfizma teoremi: $V/\ker T \cong \operatorname{im} T$. Bu teorem rank-sıfırlık teoremini yeniden verir.
 - İkinci izomorfizma teoremi: $U/(U \cap W) \cong (U + W)/W$. Üçüncüsü: $U \subseteq W$ için $(V/U)/(W/U) \cong V/W$. $V/U$'nun alt uzayları, $V$'nin $U$'yu içeren alt uzaylarıyla eşleşir.
-- $W$'nin eş boyutu $\dim V/W$'dir. Sonsuz boyutta bile sonlu olabilir. Bir $p$ polinomunun katlarının $F[x]$ içindeki eş boyutu $\deg p$'dir ve kalan, normal biçimdir.
+- $W$'nin koboyutu $\dim V/W$'dir. Sonsuz boyutta bile sonlu olabilir. Bir $p$ polinomunun katlarının $F[x]$ içindeki koboyutu $\deg p$'dir ve kalan, normal biçimdir.
 - Bir dönüşüm dizisinde her görüntü bir sonraki çekirdeğe eşitse diziye tam dizi denir. Vektör uzaylarının her $0 \to U \to V \to W \to 0$ kısa tam dizisi parçalanır, dolayısıyla $\dim V = \dim U + \dim W$ olur. Değişmeli gruplar için bu durum geçerli olmayabilir.
 
 ## Semboller
@@ -20,4 +20,4 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $V/W$ | bir vektör uzayının bir alt uzaya göre bölüm uzayı | @sec:quo-quotient-space |
-| $\operatorname{codim} W$ | bir alt uzayın eş boyutu | @sec:quo-codimension |
+| $\operatorname{codim} W$ | bir alt uzayın koboyutu | @sec:quo-codimension |

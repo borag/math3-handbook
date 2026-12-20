@@ -21,7 +21,7 @@ $R$ değişmeli bir halka olsun. $1 \in S$ olan ve $S$'deki her $s$ ve $t$ için
 2. $R$ bir tamlık bölgesi olduğunda $R \setminus \{0\}$ kümesi. Bu, tamlık bölgesinin tanımının ta kendisidir.
 3. Bir $P$ asal idealinin tümleyeni $R \setminus P$. $P \neq R$ olduğundan $1$'i içerir. $s, t \notin P$ ise asal idealin tanımına göre $st \notin P$.
 4. Bir $p$ asalı için, $p$'nin bölmediği tam sayılar. Bu, bir önceki örneğin $P = p\mathbb{Z}$ durumudur.
-5. Birimler grubu $R^{\times}$.
+5. Tersinir elemanlar grubu $R^{\times}$.
 :::
 
 ## S⁻¹R halkası

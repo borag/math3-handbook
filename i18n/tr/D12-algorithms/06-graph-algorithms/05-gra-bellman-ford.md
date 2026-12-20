@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi her $(u, v)$ yayının, negatif de olabilen bir gerçel sayı olan bir $w(u, v)$ ağırlığı var. Negatif ağırlık bir kazançtır: bir güzergâhta geri ödeme ya da başladığından daha fazla parayla biten bir döviz işlemi. Bir yürüyüşün ağırlığı, yaylarının ağırlıklarının toplamıdır.
+Şimdi her $(u, v)$ yayının, negatif de olabilen bir gerçek sayı olan bir $w(u, v)$ ağırlığı var. Negatif ağırlık bir kazançtır: bir güzergâhta geri ödeme ya da başladığından daha fazla parayla biten bir döviz işlemi. Bir yürüyüşün ağırlığı, yaylarının ağırlıklarının toplamıdır.
 
 ::: definition def:gra-shortest-weight (En kısa yol ağırlığı)
 Ağırlıklı bir yönlü çizgede **en kısa yol ağırlığı** (shortest-path weight) $\delta(u, v)$, $u$'dan $v$'ye giden yürüyüşlerin ağırlıklarının infimumudur. $v$ köşesine $u$'dan ulaşılamıyorsa $\infty$, istenildiği kadar küçük ağırlıklı yürüyüşler varsa $-\infty$ olur. Ağırlığı negatif olan bir döngüye **negatif döngü** (negative cycle) denir. $u$'dan $v$'ye giden ve ağırlığı $\delta(u, v)$ olan bir yürüyüşe en kısa yol denir.

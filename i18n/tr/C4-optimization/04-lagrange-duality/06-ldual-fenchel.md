@@ -21,7 +21,7 @@ O zaman $d^* \le p^*$ olur. $p^*$ sonluysa $d^* = p^*$ olur ve supremuma ulaşı
 $$ f(x) + f^*(A^{\mathsf T} y) \ge \langle A^{\mathsf T} y, x \rangle = \langle y, Ax \rangle , \qquad g(Ax) + g^*(-y) \ge -\langle y, Ax \rangle . $$
 İki eşitsizliği toplayın. O zaman bütün $x$ ve $y$ için $f(x) + g(Ax) \ge -f^*(A^{\mathsf T} y) - g^*(-y)$ olur.
 
-*Güçlü dualite.* İçteki $Ax$ noktasına ayrı bir ad verin: $Ax - z = 0$ kısıtıyla $(x, z)$ üzerinden $f(x) + g(z)$ fonksiyonunu minimize edin. Bu problemin değeri $p^*$'dır. Amaç fonksiyonu dışbükey ve gerçel değerlidir; tek kısıtları, $(A, -I)$ satırları bağımsız olan denklemlerdir. Eşitsizlik yoktur ve $(0, 0)$ noktası olurludur, bu yüzden @thm:ldual-strong-duality uygulanır. Lagrange fonksiyonu $f(x) + g(z) + \langle \nu, Ax - z \rangle$ ifadesidir ve infimum iki parçaya ayrılır:
+*Güçlü dualite.* İçteki $Ax$ noktasına ayrı bir ad verin: $Ax - z = 0$ kısıtıyla $(x, z)$ üzerinden $f(x) + g(z)$ fonksiyonunu minimize edin. Bu problemin değeri $p^*$'dır. Amaç fonksiyonu dışbükey ve gerçek değerlidir; tek kısıtları, $(A, -I)$ satırları bağımsız olan denklemlerdir. Eşitsizlik yoktur ve $(0, 0)$ noktası olurludur, bu yüzden @thm:ldual-strong-duality uygulanır. Lagrange fonksiyonu $f(x) + g(z) + \langle \nu, Ax - z \rangle$ ifadesidir ve infimum iki parçaya ayrılır:
 $$ \inf_x \big( f(x) + \langle A^{\mathsf T} \nu, x \rangle \big) = -f^*(-A^{\mathsf T} \nu) , \qquad \inf_z \big( g(z) - \langle \nu, z \rangle \big) = -g^*(\nu) . $$
 Böylece $q(\nu) = -f^*(-A^{\mathsf T} \nu) - g^*(\nu)$ olur. Bu, $y = -\nu$ için @eq:ldual-fenchel içindeki fonksiyondur. Teorem $d^* = p^*$ eşitliğini ve bir dual optimal $\nu^*$ verir.
 :::

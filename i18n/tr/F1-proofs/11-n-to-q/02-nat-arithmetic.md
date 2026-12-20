@@ -60,7 +60,7 @@ Her $k, m, n \in \mathbb{N}$ için:
 :::
 
 ::: proof
-1. $k$ üzerinden tümevarımla. $k = 0$ için iddia, @lem:nq-add-left lemmasının 1. maddesi gereğince $m = n$ demektir. İddianın $k$ için doğru olduğunu varsayalım ve $s(k) + m = s(k) + n$ olsun. @lem:nq-add-left gereğince $s(k + m) = s(k + n)$. $s$ bire bir olduğundan $k + m = k + n$ olur ve tümevarım hipotezi $m = n$ verir.
+1. $k$ üzerinden tümevarımla. $k = 0$ için iddia, @lem:nq-add-left lemmasının 1. maddesi gereğince $m = n$ demektir. İddianın $k$ için doğru olduğunu varsayalım ve $s(k) + m = s(k) + n$ olsun. @lem:nq-add-left gereğince $s(k + m) = s(k + n)$. $s$ birebir olduğundan $k + m = k + n$ olur ve tümevarım hipotezi $m = n$ verir.
 
 2. $n \neq 0$ olduğunu varsayalım. @lem:nq-zero-or-successor gereğince bir $j$ için $n = s(j)$ olur. O zaman 0 bir ardıl olmadığından $m + n = s(m + j) \neq 0$ olur. Demek ki $n = 0$ ve sonra $m = m + 0 = 0$.
 :::

@@ -70,8 +70,8 @@ $f \colon A \to B$ bir fonksiyon olsun ve $A$ üzerinde $a \sim a'$, $f(a) = f(a
 
 1. $\sim$ bağıntısının bir denklik bağıntısı olduğunu ispatlayın.
 2. $a$'nın sınıfının $f^{-1}(\{f(a)\})$ ters görüntüsü olduğunu ispatlayın.
-3. $\bar f([a]) = f(a)$ kuralının bir $\bar f \colon A/{\sim} \to B$ fonksiyonu tanımladığını ve $\bar f$'nin bire bir olduğunu ispatlayın.
-4. $\bar f$'nin $A/{\sim}$ kümesinden $f(A)$ görüntü kümesine bire bir örten bir fonksiyon olduğu sonucunu çıkarın.
+3. $\bar f([a]) = f(a)$ kuralının bir $\bar f \colon A/{\sim} \to B$ fonksiyonu tanımladığını ve $\bar f$'nin birebir olduğunu ispatlayın.
+4. $\bar f$'nin $A/{\sim}$ kümesinden $f(A)$ görüntü kümesine birebir örten bir fonksiyon olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:rel-intersection-union {level=2}

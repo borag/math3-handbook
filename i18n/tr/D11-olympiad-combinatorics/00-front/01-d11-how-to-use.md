@@ -22,7 +22,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 - bir konumun ulaşılamaz olduğunu gösteren bir değişmez bulmak ve bir sürecin durduğunu gösteren bir monovaryant bulmak;
 - bir ekstremal nesne seçip ondan hareketle argüman kurmak ve sonsuz iniş yürütmek;
 - bir güvercin yuvası argümanının yuvalarını ve bir iki yoldan saymanın iki yolunu seçmek;
-- bir özdeşliği bir bire bir eşleme ya da bir involüsyonla ispatlamak;
+- bir özdeşliği bir birebir eşleme ya da bir involüsyonla ispatlamak;
 - bir tahtayı, bir döşeme ya da bir hamle dizisi olanaksız olacak biçimde boyamak;
 - bir problemi çizge olarak modellemek ve dereceleri, yolları, eşlemeleri ve Ramsey argümanlarını kullanmak;
 - dışbükey örtülerle, dönen doğrularla, kafes noktalarıyla ve üçgenlemelerle argüman kurmak;
@@ -74,11 +74,11 @@ Kitap F1 ve D1'in gösterimini kullanır. $\{1, 2, \dots, n\}$ kümesi $[n]$'dir
 
 ## Dört kesim
 
-Kesim I (Bölüm 1 ile 4 arası) düşünme yollarını verir: bir probleme nasıl başlanır, değişmezler, monovaryantlar ve ekstremal ilke. Kesim II (Bölüm 5 ile 7 arası) sayma argümanlarını verir: tam gücüyle güvercin yuvası ilkesi, geliş matrisleriyle iki yoldan sayma ve bire bir eşlemeler. Kesim III (Bölüm 8 ile 10 arası) bu fikirleri üç tür yapıya uygular: tahtalar ve boyamaları, çizgeler ve düzlemdeki sonlu nokta kümeleri. Kesim IV (Bölüm 11 ve 12) kurmak ve oynamakla ilgilidir: bir sınırın keskin olduğunu gösteren yapılar ve kitabın ana sonucu olan Sprague-Grundy teoremiyle oyunlar.
+Kesim I (Bölüm 1 ile 4 arası) düşünme yollarını verir: bir probleme nasıl başlanır, değişmezler, monovaryantlar ve ekstremal ilke. Kesim II (Bölüm 5 ile 7 arası) sayma argümanlarını verir: tam gücüyle güvercin yuvası ilkesi, geliş matrisleriyle iki yoldan sayma ve birebir eşlemeler. Kesim III (Bölüm 8 ile 10 arası) bu fikirleri üç tür yapıya uygular: tahtalar ve boyamaları, çizgeler ve düzlemdeki sonlu nokta kümeleri. Kesim IV (Bölüm 11 ve 12) kurmak ve oynamakla ilgilidir: bir sınırın keskin olduğunu gösteren yapılar ve kitabın ana sonucu olan Sprague-Grundy teoremiyle oyunlar.
 
 ## Okuma yolları
 
-- Başarılı bir lise öğrencisi. F1'in şu bölümlerini okuyun: Bölüm 1 ile 3 arası (mantık ve ispat), Bölüm 7 (tümevarım), Bölüm 8 ve 9 (tam sayılar ve denklikler) ve Bölüm 10 (güvercin yuvası ilkesiyle birlikte sonlu ve sayılabilir kümeler). Sonra D1'in şu bölümlerini okuyun: Bölüm 1 ile 6 arası (sayma, binom katsayıları, güvercin yuvası ilkesi, içerme ve dışlama, indirgeme bağıntıları) ve Bölüm 9 ile 15 arası (çizgeler, ağaçlar, eşlemeler, boyamalar, Ramsey kuramı ve sonlu olasılık). Sonra bu kitabı sırayla okuyun. Bu bölümlerin hiçbiri analiz ya da doğrusal cebir gerektirmez.
+- Başarılı bir lise öğrencisi. F1'in şu bölümlerini okuyun: Bölüm 1 ile 3 arası (mantık ve ispat), Bölüm 7 (tümevarım), Bölüm 8 ve 9 (tam sayılar ve denklikler) ve Bölüm 10 (güvercin yuvası ilkesiyle birlikte sonlu ve sayılabilir kümeler). Sonra D1'in şu bölümlerini okuyun: Bölüm 1 ile 6 arası (sayma, binom katsayıları, güvercin yuvası ilkesi, içerme ve dışlama, indirgeme bağıntıları) ve Bölüm 9 ile 15 arası (çizgeler, ağaçlar, eşlemeler, boyamalar, Ramsey teorisi ve sonlu olasılık). Sonra bu kitabı sırayla okuyun. Bu bölümlerin hiçbiri analiz ya da doğrusal cebir gerektirmez.
 - D1'i bitirmiş bir öğrenci. Bu kitabı sırayla okuyun. Bölüm 1'i hızlı okuyabilirsiniz ama alıştırmalarını yapın.
 - Bir haftalık bir eğitim kampı. Bölüm 2, 3, 4, 8 ve 12'yi her gün bir tane olacak biçimde okuyun ve iki ve üç yıldızlı alıştırmaları problem kâğıdı olarak kullanın.
-- Bu kitaptan sonra. T1 Temel Sayılar Teorisi olimpiyatların sayılar teorisini, G24 Olimpiyat Geometrisi de geometrisini verir. D2 Kombinatorik ve D3 Çizge Kuramı, Kesim II ve III'ü ikinci yıl düzeyinde sürdürür; D4 Olasılıksal Yöntem ise Bölüm 6'nın sayma argümanlarını sürdürür.
+- Bu kitaptan sonra. T1 Temel Sayı Teorisi olimpiyatların sayı teorisini, G24 Olimpiyat Geometrisi de geometrisini verir. D2 Kombinatorik ve D3 Çizge Teorisi, Kesim II ve III'ü ikinci yıl düzeyinde sürdürür; D4 Olasılıksal Yöntem ise Bölüm 6'nın sayma argümanlarını sürdürür.

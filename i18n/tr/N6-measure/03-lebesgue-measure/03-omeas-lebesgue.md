@@ -57,7 +57,7 @@ $E \in \mathcal{L}$, $x \in \mathbb{R}$ ve $r \ne 0$ ise $E + x$ ve $rE$ kümele
 :::
 
 ::: proof
-$\phi(y) = ry + x$ olsun. Bu, $\mathbb{R}$'nin bire bir örten bir dönüşümüdür ve @eq:omeas-translate gereğince her $S$ kümesi için $m^*(\phi(S)) = |r| \, m^*(S)$ olur. $F$ bir test kümesi olsun. O zaman $S = \phi^{-1}(F)$ için $F = \phi(S)$ olur ve $\phi$, $S \cap E$'yi $F \cap \phi(E)$ üzerine, $S \setminus E$'yi $F \setminus \phi(E)$ üzerine götürür. Dolayısıyla şu eşitlik geçerlidir:
+$\phi(y) = ry + x$ olsun. Bu, $\mathbb{R}$'nin birebir örten bir dönüşümüdür ve @eq:omeas-translate gereğince her $S$ kümesi için $m^*(\phi(S)) = |r| \, m^*(S)$ olur. $F$ bir test kümesi olsun. O zaman $S = \phi^{-1}(F)$ için $F = \phi(S)$ olur ve $\phi$, $S \cap E$'yi $F \cap \phi(E)$ üzerine, $S \setminus E$'yi $F \setminus \phi(E)$ üzerine götürür. Dolayısıyla şu eşitlik geçerlidir:
 $$ m^*(F \cap \phi(E)) + m^*(F \setminus \phi(E)) = |r| \big( m^*(S \cap E) + m^*(S \setminus E) \big) = |r| \, m^*(S) = m^*(F). $$
 Demek ki $\phi(E)$ testi geçer.
 :::
@@ -90,6 +90,6 @@ Gerçekten de her Lebesgue ölçülebilir küme, bir Borel kümesinden, ölçüs
 
 ::: check chk:omeas-lebesgue
 1. $m\big(\bigcup_{n \ge 1} [n, n + \frac{1}{n^2}]\big)$ değerini bulun.
-2. $[0, 1]$ içinde, ondalık açılımında yalnızca $0$ ve $9$ rakamları kullanılan sayıların kümesi sayılabilir mi? Ölçüsü nedir?
+2. $[0, 1]$ içinde, ondalık açılımında yalnızca $0$ ve $9$ basamakları kullanılan sayıların kümesi sayılabilir mi? Ölçüsü nedir?
 3. @lem:omeas-half-line ispatında, açık olmayan aralıklar için neden @thm:omeas-interval gerekir?
 :::

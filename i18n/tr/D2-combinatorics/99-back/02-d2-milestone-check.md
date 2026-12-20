@@ -30,7 +30,7 @@ Bu kontrol kitabın dönüm noktasını sınar: bir kuvvet serisinin tersini Lag
 
 10. Bölenlerin sıralamasında $\mu(1, 12)$ ve $\mu(1, 30)$ değerlerini, $\Pi_4$ bölüntü kafesinde de $\mu(\hat{0}, \hat{1})$ değerini bulun. Sonra Möbius ters çevirmesini kullanarak iki harfle yazılan, uzunluğu 6 olan Lyndon kelimelerini sayın.
 11. 2 renkte 6 boncuklu kolyeleri sayın; bir çevirmeyle birbirinden elde edilen iki kolye aynı sayılır. Sonra yansımaya da izin verilen bilezikleri sayın.
-12. $S_4$ grubunun 6 köşe çiftine etkisinin devir indeksini yazın. Bunu kullanarak izomorfizmaya göre 4 köşeli çizgelerin sayısını ve yine izomorfizmaya göre 4 köşeli ve 3 ayrıtlı çizgelerin sayısını bulun.
+12. $S_4$ grubunun 6 köşe çiftine etkisinin devir indeksini yazın. Bunu kullanarak izomorfizma farkıyla 4 köşeli çizgelerin sayısını ve yine izomorfizma farkıyla 4 köşeli ve 3 ayrıtlı çizgelerin sayısını bulun.
 
 ## Asimptotik ve ters çevirme
 

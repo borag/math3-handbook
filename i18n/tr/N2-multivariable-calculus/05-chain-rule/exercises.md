@@ -103,11 +103,11 @@ $U = \mathbb{R}^2 \setminus \{(0, y) : y \ge 0\}$, yani bir yarı doğrusu çık
 :::
 
 ::: exercise exr:chain-hadamard {level=4 source=hadamard1906}
-Her noktada tersinir Jacobi matrisi olan bir dönüşümün bire bir olması gerekmez. Hadamard, böyle bir dönüşümü bire bir ve örten yapan bir koşul buldu.
+Her noktada tersinir Jacobi matrisi olan bir dönüşümün birebir olması gerekmez. Hadamard, böyle bir dönüşümü birebir ve örten yapan bir koşul buldu.
 
-1. $\mathbf{F}(x, y) = (e^x \cos y, \ e^x \sin y)$ olsun. Her $(x, y)$ için $\det J_{\mathbf{F}}(x, y) = e^{2x} > 0$ olduğunu ve $\mathbf{F}$'nin bire bir olmadığını gösterin.
-2. $\mathbf{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ türevlenebilir olsun ve her $\mathbf{x}$ için $\lVert D\mathbf{F}(\mathbf{x}) - I \rVert \le \tfrac12$ olsun. @cor:chain-convex-lipschitz sonucunu $\mathbf{G}(\mathbf{x}) = \mathbf{F}(\mathbf{x}) - \mathbf{x}$ fonksiyonuna uygulayın ve $\lVert \mathbf{F}(\mathbf{x}) - \mathbf{F}(\mathbf{y}) \rVert \ge \tfrac12 \lVert \mathbf{x} - \mathbf{y} \rVert$ olduğunu ispatlayın. $\mathbf{F}$'nin bire bir olduğunu çıkarın.
-3. Hadamard teoremi şöyle der: $\mathbf{F} \colon \mathbb{R}^n \to \mathbb{R}^n$, $C^1$ sınıfındaysa, her $\mathbf{x}$ için $J_{\mathbf{F}}(\mathbf{x})$ tersinirse ve her $\mathbf{x}$ için $\lVert J_{\mathbf{F}}(\mathbf{x})^{-1} \rVert \le M$ ise $\mathbf{F}$, $\mathbb{R}^n$'den $\mathbb{R}^n$'ye bire bir ve örten bir dönüşümdür. 1. maddedeki dönüşümün bu sınırı sağlamadığını gösterin.
+1. $\mathbf{F}(x, y) = (e^x \cos y, \ e^x \sin y)$ olsun. Her $(x, y)$ için $\det J_{\mathbf{F}}(x, y) = e^{2x} > 0$ olduğunu ve $\mathbf{F}$'nin birebir olmadığını gösterin.
+2. $\mathbf{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ türevlenebilir olsun ve her $\mathbf{x}$ için $\lVert D\mathbf{F}(\mathbf{x}) - I \rVert \le \tfrac12$ olsun. @cor:chain-convex-lipschitz sonucunu $\mathbf{G}(\mathbf{x}) = \mathbf{F}(\mathbf{x}) - \mathbf{x}$ fonksiyonuna uygulayın ve $\lVert \mathbf{F}(\mathbf{x}) - \mathbf{F}(\mathbf{y}) \rVert \ge \tfrac12 \lVert \mathbf{x} - \mathbf{y} \rVert$ olduğunu ispatlayın. $\mathbf{F}$'nin birebir olduğunu çıkarın.
+3. Hadamard teoremi şöyle der: $\mathbf{F} \colon \mathbb{R}^n \to \mathbb{R}^n$, $C^1$ sınıfındaysa, her $\mathbf{x}$ için $J_{\mathbf{F}}(\mathbf{x})$ tersinirse ve her $\mathbf{x}$ için $\lVert J_{\mathbf{F}}(\mathbf{x})^{-1} \rVert \le M$ ise $\mathbf{F}$, $\mathbb{R}^n$'den $\mathbb{R}^n$'ye birebir ve örten bir dönüşümdür. 1. maddedeki dönüşümün bu sınırı sağlamadığını gösterin.
 4. Hadamard teoremini $n = 1$ için ispatlayın.
 :::
 

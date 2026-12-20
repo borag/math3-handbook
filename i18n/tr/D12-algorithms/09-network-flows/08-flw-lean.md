@@ -77,7 +77,7 @@ example : IsFlow ex exFlow := by
 
 ## Mathlib'de Hall teoremi
 
-Mathlib, Hall teoremini iki biçimde ispatlar. Birincisi, `t : ι → Finset α` sonlu kümeler ailesi içindir. `#s ≤ #(s.biUnion t)` koşulu, her `s` alt ailesinin en az `#s` elemanı kapsadığını söyler ve her `x` için `f x ∈ t x` olan bire bir bir `f` fonksiyonu, farklı temsilcilerden oluşan bir sistemdir. İkinci biçim, iki parçalı bir `SimpleGraph` içindir ve bir mükemmel eşleme verir.
+Mathlib, Hall teoremini iki biçimde ispatlar. Birincisi, `t : ι → Finset α` sonlu kümeler ailesi içindir. `#s ≤ #(s.biUnion t)` koşulu, her `s` alt ailesinin en az `#s` elemanı kapsadığını söyler ve her `x` için `f x ∈ t x` olan birebir bir `f` fonksiyonu, farklı temsilcilerden oluşan bir sistemdir. İkinci biçim, iki parçalı bir `SimpleGraph` içindir ve bir mükemmel eşleme verir.
 
 ```lean
 example {ι α : Type*} [DecidableEq α] (t : ι → Finset α) :

@@ -14,7 +14,7 @@ Bilinmeyen sayılarla ilgili en eski problemler sözcüklerle yazılmıştır. R
 Biliyor musunuz? Ahmes, problemlerin yazarı olmadığını yazdı. Onları yaklaşık MÖ 2000 yılına ait bir eserden kopyaladı [@oconnor1997]. Yani papirüsteki problemler yaklaşık 4000 yıllıktır. 24. problemi @ex:wri-rhind içindeki bir şerit modeliyle çözebilirsiniz.
 :::
 
-Çift ve tek sayılarla ilgili bilgiler de çok eskidir. Öklid yaklaşık MÖ 325 ile MÖ 265 arasında İskenderiye'de yaşadı [@oconnor1999c]. *Elemanlar* adlı eserinin 7'den 9'a kadar olan kitapları sayılar teorisi üzerinedir [@oconnor1999c]. 9. kitaptaki 22. önerme, tek sayıların sayısı çift olduğunda toplamlarının da çift olduğunu söyler [@joyce1996b]. İki tek sayı için bu durum @prop:wri-odd-sum ile gösterilir.
+Çift ve tek sayılarla ilgili bilgiler de çok eskidir. Öklid yaklaşık MÖ 325 ile MÖ 265 arasında İskenderiye'de yaşadı [@oconnor1999c]. *Elemanlar* adlı eserinin 7'den 9'a kadar olan kitapları sayı teorisi üzerinedir [@oconnor1999c]. 9. kitaptaki 22. önerme, tek sayıların sayısı çift olduğunda toplamlarının da çift olduğunu söyler [@joyce1996b]. İki tek sayı için bu durum @prop:wri-odd-sum ile gösterilir.
 
 ## Buradan nereye
 

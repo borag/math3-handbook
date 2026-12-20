@@ -86,7 +86,7 @@ $S$, her noktada $K > 0$ olan kompakt, bağlantılı ve yönlendirilmiş bir yü
 
 1. Gauss dönüşümünün her noktada yerel difeomorfizma olduğunu gösterin.
 2. $\mathbf{N}(S)$ kümesinin $S^2$ içinde hem açık hem kapalı olduğunu gösterin ve $\mathbf{N}(S) = S^2$ olduğunu çıkarın.
-3. $S$'yi, her birinde $\mathbf{N}$'nin bire bir olduğu sonlu sayıda parçaya kesin. $\iint_S K\,dA \ge 4\pi$ olduğunu çıkarın.
+3. $S$'yi, her birinde $\mathbf{N}$'nin birebir olduğu sonlu sayıda parçaya kesin. $\iint_S K\,dA \ge 4\pi$ olduğunu çıkarın.
 4. $z = x^2 + y^2$ paraboloidinin her noktada $K > 0$ olduğunu ve toplam eğriliğinin $2\pi$ olduğunu gösterin. İspatın hangi adımı bu yüzey için bozulur?
 :::
 
@@ -129,7 +129,7 @@ Meyer, Desbrun, Schröder ve Barr [@meyer2003], kotanjant formülünü bir köş
 
 1. Düzenli ağlar için @sec:gcv-discrete içindeki tabloyu yeniden üretin ve simidin hangi çemberinde $K$ hatasının en büyük olduğunu bulun.
 2. Köşegenlerinin yönü değişen ağlarda, dört üçgenli köşelerde ve sekiz üçgenli köşelerde $K$'deki en büyük hatayı bulun.
-3. Köşegenlerinin yönü değişen ağlarda $D_i/A_i$ yerine $(D_i + D_j)/(A_i + A_j)$ kullanın. Burada $j$, $u$ doğrultusundaki sonraki köşedir. $n = 32$, $64$, $128$ için en büyük hatayı bulun ve sonucu açıklayın.
+3. Köşegenlerinin yönü değişen ağlarda $D_i/A_i$ yerine $(D_i + D_j)/(A_i + A_j)$ kullanın. Burada $j$, $u$ yönündeki sonraki köşedir. $n = 32$, $64$, $128$ için en büyük hatayı bulun ve sonucu açıklayın.
 :::
 
 ::: exercise exr:gcv-lean {level=2 lean=true}

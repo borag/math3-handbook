@@ -12,7 +12,7 @@ Artık bir cisim genişlemesinde hesap yapabilir ve genişlemenin derecesini bul
 
 Bölüm 11, maksimal ideal kullanarak bir cebirsel kapanış kurdu ve aşkınlık derecelerini saydı. A7 genel olarak değişmeli halkaları inceler: asal idealleri ve spektrumu, lokalizasyonu ve cisimlerin cebirsel genişlemelerini genelleştiren tam genişlemeleri (integral extensions). Hilbert'in sıfır yeri teoremini (Nullstellensatz) ispatlar ve bir halkanın boyutunu inceler. Bir çeşit üzerindeki polinom fonksiyonları halkası için bu boyut, aşkınlık derecesidir. Bu kitabın yanında A6 Modüller kitabı da gerekir.
 
-## T2 Cebirsel Sayılar Teorisi
+## T2 Cebirsel Sayı Teorisi
 
 Bir sayı cismi $\mathbb{Q}$'nun sonlu bir genişlemesidir, bu yüzden Bölüm 1, 6 ve 7 onun ilk dilidir. T2, bir sayı cisminin tam sayılar halkasını, bu halkadaki ideallerin çarpanlarına ayrılmasını ve $\mathbb{Z}$'nin bir asalının bir Galois genişlemesinde nasıl parçalandığını inceler. Bölüm 10'daki Dedekind teoremi, bir asalın Frobenius elemanının o asalın nasıl parçalandığını söylediği önermesine dönüşür. T2'ye bu kitaptan A7 üzerinden ulaşılır ve T1 ile N5 de gerekir.
 

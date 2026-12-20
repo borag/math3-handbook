@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rsf-numeric
-1. Test, ızgara noktaları arasında bir şey söylemez. $a$ fonksiyonu aralarındaki bir noktada $0$ olabilir. Test ayrıca haritanın bire bir olup olmadığı hakkında da bir şey söylemez. Bir ispat için $a$'nın türevleri üzerinde bir sınır ya da elle bir hesap gerekir.
+1. Test, ızgara noktaları arasında bir şey söylemez. $a$ fonksiyonu aralarındaki bir noktada $0$ olabilir. Test ayrıca haritanın birebir olup olmadığı hakkında da bir şey söylemez. Bir ispat için $a$'nın türevleri üzerinde bir sınır ya da elle bir hesap gerekir.
 2. Veriler $25.8/n^2$ hatasını verir, örneğin $6.46 \cdot 10^{-4} \cdot 200^2 = 25.8$. Bu hata $n > 5100$ için, yani yaklaşık $2n^2 \approx 5 \cdot 10^7$ hücre için $10^{-6}$'nın altındadır. Bu boyutta toplamdaki yuvarlama hataları da önem kazanmaya başlar.
 :::
 
@@ -66,7 +66,7 @@ $(1, 1)$ noktasında $f(1, 1) = -2$, $f_x = 3x^2 - 3y^2 = 0$ ve $f_y = -6xy = -6
 :::
 
 ::: solution exr:rsf-cylinder
-1. $\mathbf{x}_u \times \mathbf{x}_v = (-\sin u, \cos u, 0) \times (0, 0, 1) = (\cos u, \sin u, 0) \ne \mathbf{0}$. $(\cos u, \sin u)$ noktası $u \in (0, 2\pi)$'yi belirler, dolayısıyla $\mathbf{x}$ bire birdir. Görüntüsü, $C$'den $\{ (1, 0, z) \}$ doğrusunun çıkarılmasıyla elde edilir ve doğru kapalı olduğundan bu küme $C$ içinde açıktır. Tersi, @sec:rsf-definition içindeki $\theta$ açı fonksiyonuyla $(\theta(x, y), z)$'dir ve süreklidir. $\mathbf{y}$ haritası aynıdır, yalnız kesik $\{ (-1, 0, z) \}$ doğrusu boyuncadır. İki görüntü $C$'yi örter.
+1. $\mathbf{x}_u \times \mathbf{x}_v = (-\sin u, \cos u, 0) \times (0, 0, 1) = (\cos u, \sin u, 0) \ne \mathbf{0}$. $(\cos u, \sin u)$ noktası $u \in (0, 2\pi)$'yi belirler, dolayısıyla $\mathbf{x}$ birebirdir. Görüntüsü, $C$'den $\{ (1, 0, z) \}$ doğrusunun çıkarılmasıyla elde edilir ve doğru kapalı olduğundan bu küme $C$ içinde açıktır. Tersi, @sec:rsf-definition içindeki $\theta$ açı fonksiyonuyla $(\theta(x, y), z)$'dir ve süreklidir. $\mathbf{y}$ haritası aynıdır, yalnız kesik $\{ (-1, 0, z) \}$ doğrusu boyuncadır. İki görüntü $C$'yi örter.
 2. Ortak kısım, $C$'den iki doğrunun da çıkarılmasıyla elde edilir. $u \in (0, \pi)$ için $\mathbf{h}(u, v) = (u, v)$ ve $u \in (\pi, 2\pi)$ için $\mathbf{h}(u, v) = (u - 2\pi, v)$. İki parçada da $D\mathbf{h} = I$ ve determinantı $1$'dir.
 3. $\mathbf{N}_{\mathbf{x}} = (\cos u, \sin u, 0) = (x, y, 0)$ ve bu, @chk:rsf-orientation içindeki $F = x^2 + y^2$ için $\nabla F/\lVert \nabla F \rVert$ normalidir. Ortak kısım yol bağlantılı olmasa da $\{ \mathbf{x}, \mathbf{y} \}$ atlası @thm:rsf-orientable-atlas içindeki özelliğe sahiptir.
 :::
@@ -78,7 +78,7 @@ $(1, 1)$ noktasında $f(1, 1) = -2$, $f_x = 3x^2 - 3y^2 = 0$ ve $f_y = -6xy = -6
 :::
 
 ::: solution exr:rsf-saddle-ruled
-1. Her $s$ için $(a + sd_1)(b + sd_2) = ab + sd_3$ olması, $d_1d_2 = 0$ ve $d_3 = ad_2 + bd_1$ demektir. Bir çarpana kadar çözümler $(1, 0, b)$ ve $(0, 1, a)$'dır. Yani her noktadan tam iki doğru geçer.
+1. Her $s$ için $(a + sd_1)(b + sd_2) = ab + sd_3$ olması, $d_1d_2 = 0$ ve $d_3 = ad_2 + bd_1$ demektir. Bir çarpan farkıyla çözümler $(1, 0, b)$ ve $(0, 1, a)$'dır. Yani her noktadan tam iki doğru geçer.
 2. $\mathbf{x}(t, v) = (t, 0, 0) + v\,(0, 1, t) = (t, v, tv)$. Burada $\boldsymbol{\alpha}' \times \mathbf{w} = (0, -t, 1)$ ve $\mathbf{w}' \times \mathbf{w} = (-1, 0, 0)$, dolayısıyla @eq:rsf-ruled-normal ifadesi $(-v, -t, 1) \ne \mathbf{0}$ olur. İkinci aile $(0, t, 0) + v\,(1, 0, t) = (v, t, tv)$'dir ve $\boldsymbol{\alpha}' \times \mathbf{w} + v\,\mathbf{w}' \times \mathbf{w} = (t, v, -1) \ne \mathbf{0}$.
 :::
 
@@ -149,7 +149,7 @@ $h(\mathbf{p}) = \mathbf{p} \cdot \mathbf{w}$ fonksiyonu kompakt $S$ kümesi üz
 ::: solution exr:rsf-gauss-tangent
 Madde 3, $A$'dan yüzeyin yakın noktalarına giden doğrular tek bir düzleme, yani teğet düzleme yaklaştığında, yüzeyin $A$ noktasında sürekli eğriliği olduğunu söyler. Gauss bunun sağlanmadığı noktaları, “örneğin bir koninin tepesinde olduğu gibi”, dışarıda bırakır ve yöntemlerinin orada belirsiz çözümler verdiğini not eder. @prop:rsf-cone, koninin tepe noktasında regüler olmadığını ispatlar ve orada $\nabla F = \mathbf{0}$ olur, yani onun $P$, $Q$, $R$ değerlerinin hepsi sıfırdır.
 
-Madde 4, normali $X$, $Y$, $Z$ doğrultman kosinüsleriyle alır ve yüzey üzerindeki her doğrultu için $X\,dx + Y\,dy + Z\,dz = 0$ bulur. Bu, $T_{\mathbf{p}}S = \mathbf{N}^\perp$ demektir. Birinci yolu bir $W = 0$ denklemidir. $dW = P\,dx + Q\,dy + R\,dz$ için normal $\pm(P, Q, R)/\sqrt{P^2 + Q^2 + R^2}$'dir. Bu, @thm:rsf-level-set ve @cor:rsf-level-tangent ile verilen durumdur. İkinci yolu $x$, $y$, $z$'yi $p$ ve $q$'nun fonksiyonları olarak verir ve $dx = a\,dp + a'\,dq$ ve benzeri yazılır. Normal $(bc' - cb', \ ca' - ac', \ ab' - ba') = \mathbf{x}_p \times \mathbf{x}_q$ ile orantılıdır, @eq:rsf-unit-normal içindeki gibi. Üçüncü yolu, @thm:rsf-graph içindeki gibi $dz = t\,dx + u\,dy$ olan bir $z(x, y)$ grafiğidir ve normal $\pm(-t, -u, 1)/\sqrt{1 + t^2 + u^2}$'dir. Bu, birinci yolun $W = z - z(x, y)$ ile, ikinci yolun da $p = x$ ve $q = y$ ile özel bir hâlidir. İkisi de $(-t, -u, 1)$ vektörünü verir. Gauss dönüşümün bire bir olmasını istemez, oysa @def:rsf-regular-surface bunu ister.
+Madde 4, normali $X$, $Y$, $Z$ doğrultman kosinüsleriyle alır ve yüzey üzerindeki her doğrultu için $X\,dx + Y\,dy + Z\,dz = 0$ bulur. Bu, $T_{\mathbf{p}}S = \mathbf{N}^\perp$ demektir. Birinci yolu bir $W = 0$ denklemidir. $dW = P\,dx + Q\,dy + R\,dz$ için normal $\pm(P, Q, R)/\sqrt{P^2 + Q^2 + R^2}$'dir. Bu, @thm:rsf-level-set ve @cor:rsf-level-tangent ile verilen durumdur. İkinci yolu $x$, $y$, $z$'yi $p$ ve $q$'nun fonksiyonları olarak verir ve $dx = a\,dp + a'\,dq$ ve benzeri yazılır. Normal $(bc' - cb', \ ca' - ac', \ ab' - ba') = \mathbf{x}_p \times \mathbf{x}_q$ ile orantılıdır, @eq:rsf-unit-normal içindeki gibi. Üçüncü yolu, @thm:rsf-graph içindeki gibi $dz = t\,dx + u\,dy$ olan bir $z(x, y)$ grafiğidir ve normal $\pm(-t, -u, 1)/\sqrt{1 + t^2 + u^2}$'dir. Bu, birinci yolun $W = z - z(x, y)$ ile, ikinci yolun da $p = x$ ve $q = y$ ile özel bir hâlidir. İkisi de $(-t, -u, 1)$ vektörünü verir. Gauss dönüşümün birebir olmasını istemez, oysa @def:rsf-regular-surface bunu ister.
 :::
 
 ::: solution exr:rsf-gauss-orientation

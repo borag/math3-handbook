@@ -23,7 +23,7 @@ $X$ kümesinin $2$, $Y$ kümesinin $3$ elemanı olsun. $\mathsf{Set}$ kategorisi
 :::
 
 ::: exercise exr:lim-mono-kernel-pair {level=2}
-$f \colon X \to Y$ bir morfizma olsun. $f$'nin ancak ve ancak iki kenarı $1_X$, $1_X$ ve diğer iki kenarı $f$, $f$ olan kare bir geri çekme karesi ise bir monomorfizma olduğunu gösterin. $f$ bire bir değilken, $\mathsf{Set}$ kategorisinde $f$'nin kendisi boyunca geri çekmesini betimleyin.
+$f \colon X \to Y$ bir morfizma olsun. $f$'nin ancak ve ancak iki kenarı $1_X$, $1_X$ ve diğer iki kenarı $f$, $f$ olan kare bir geri çekme karesi ise bir monomorfizma olduğunu gösterin. $f$ birebir değilken, $\mathsf{Set}$ kategorisinde $f$'nin kendisi boyunca geri çekmesini betimleyin.
 :::
 
 ::: exercise exr:lim-cring-coproduct {level=2}
@@ -35,7 +35,7 @@ $\mathbb{N} = \{0, 1, 2, \dots\}$ kümesini bölünebilirlikle sıralayın. Bu k
 :::
 
 ::: exercise exr:lim-grp-coproduct {level=2}
-$U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktör olsun ve $\iota_1, \iota_2 \colon \mathbb{Z} \to \mathbb{Z} \ast \mathbb{Z}$ bir koçarpımın içermeleri olsun. $U(\iota_1)$ ve $U(\iota_2)$ ile verilen $U(\mathbb{Z}) \sqcup U(\mathbb{Z}) \to U(\mathbb{Z} \ast \mathbb{Z})$ fonksiyonunun ne bire bir ne de örten olduğunu gösterin. Demek ki $U$ ikili koçarpımları korumaz.
+$U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktör olsun ve $\iota_1, \iota_2 \colon \mathbb{Z} \to \mathbb{Z} \ast \mathbb{Z}$ bir koçarpımın içermeleri olsun. $U(\iota_1)$ ve $U(\iota_2)$ ile verilen $U(\mathbb{Z}) \sqcup U(\mathbb{Z}) \to U(\mathbb{Z} \ast \mathbb{Z})$ fonksiyonunun ne birebir ne de örten olduğunu gösterin. Demek ki $U$ ikili koçarpımları korumaz.
 :::
 
 ::: exercise exr:lim-wedge-pushout {level=2}
@@ -47,7 +47,7 @@ $X$ ve $Y$, sırasıyla $x_0$ ve $y_0$ noktalı uzaylar olsun. $X \sqcup Y$ üze
 :::
 
 ::: exercise exr:lim-hom-colimits {level=3}
-$\mathcal{C}$ yerel olarak küçük bir kategori, $X$ bir nesne ve $(S, s)$, $D \colon J \to \mathcal{C}$ diyagramının bir kolimiti olsun. $h \mapsto (h \circ s_i)_i$ fonksiyonunun $\operatorname{Hom}(S, X)$ kümesinden $\lim_i \operatorname{Hom}(D(i), X)$ kümesine bire bir örten bir fonksiyon olduğunu ispatlayın. Buradan $\operatorname{Hom}(-, X) \colon \mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$ funktörünün $\mathcal{C}$ içindeki kolimitleri $\mathsf{Set}$ içindeki limitlere gönderdiğini çıkarın. Bu, grupların bir koeşitleyicisi için ne söylüyor?
+$\mathcal{C}$ yerel olarak küçük bir kategori, $X$ bir nesne ve $(S, s)$, $D \colon J \to \mathcal{C}$ diyagramının bir kolimiti olsun. $h \mapsto (h \circ s_i)_i$ fonksiyonunun $\operatorname{Hom}(S, X)$ kümesinden $\lim_i \operatorname{Hom}(D(i), X)$ kümesine birebir örten bir fonksiyon olduğunu ispatlayın. Buradan $\operatorname{Hom}(-, X) \colon \mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$ funktörünün $\mathcal{C}$ içindeki kolimitleri $\mathsf{Set}$ içindeki limitlere gönderdiğini çıkarın. Bu, grupların bir koeşitleyicisi için ne söylüyor?
 :::
 
 ::: exercise exr:lim-pushout-pasting {level=3}
@@ -70,10 +70,10 @@ $\mathbb{F}_4$, $4$ elemanlı cisim olsun. Cisimler kategorisinde $\mathbb{F}_4$
 Kan limitleri, $T$ nesnesini sabit $\Delta T$ funktörüne gönderen $\Delta \colon \mathcal{C} \to [J, \mathcal{C}]$ köşegen funktörü aracılığıyla tanımladı.
 
 1. $\Delta$'nın bir funktör olduğunu ve $D$ üzerinde tepe nesnesi $T$ olan konilerin $\Delta T \Rightarrow D$ doğal dönüşümleri olduğunu gösterin.
-2. $J$ biçimindeki her $D$ diyagramının bir limiti olduğunu varsayın. $D \mapsto \lim D$ atamasının bir $[J, \mathcal{C}] \to \mathcal{C}$ funktörüne genişlediğini ve $\operatorname{Hom}(T, \lim D) \cong \operatorname{Hom}(\Delta T, D)$ bire bir örten fonksiyonunun hem $T$'de hem $D$'de doğal olduğunu gösterin.
+2. $J$ biçimindeki her $D$ diyagramının bir limiti olduğunu varsayın. $D \mapsto \lim D$ atamasının bir $[J, \mathcal{C}] \to \mathcal{C}$ funktörüne genişlediğini ve $\operatorname{Hom}(T, \lim D) \cong \operatorname{Hom}(\Delta T, D)$ birebir örten fonksiyonunun hem $T$'de hem $D$'de doğal olduğunu gösterin.
 3. Madde 2'deki funktörü, $\mathcal{C} = \mathsf{Set}$ için, $J$ iki nesneli ayrık kategori olduğunda ve $J$ paralel çift olduğunda betimleyin.
 
-Bölüm 6 bu bire bir örten fonksiyona bir eşleniklik der: limit funktörü $\Delta$'nın sağ eşleniğidir.
+Bölüm 6 bu birebir örten fonksiyona bir eşleniklik der: limit funktörü $\Delta$'nın sağ eşleniğidir.
 :::
 
 ::: exercise exr:lim-compactly-generated {level=4 source=riehl2016}

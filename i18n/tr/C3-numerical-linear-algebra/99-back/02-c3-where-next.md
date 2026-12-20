@@ -14,7 +14,7 @@ Bölüm 8, 9, 12 ve 13'ün model problemi, kare bir ızgara üzerindeki ayrık L
 
 ## C5 Veri Analizi
 
-Bir veri tablosu bir matristir ve C5'in yöntemleri, bu kitabın ayrışımlarının ona uygulanmasıdır. En küçük kareler regresyonu Bölüm 4'tür. Temel bileşen analizi, Bölüm 5'teki kesik tekil değer ayrışımıdır ve temeli Eckart ile Young'ın teoremidir. Ridge regresyonu, Bölüm 5'teki Tikhonov düzenlileştirmesidir. Spektral kümeleme, bir çizge Laplasyeninin özvektörlerini kullanır ve bunları Bölüm 10'daki Lanczos yöntemi bulur. C5 için bu kitabın yanında P2 İstatistik, C4 Optimizasyon ve D3 Çizge Kuramı da gerekir.
+Bir veri tablosu bir matristir ve C5'in yöntemleri, bu kitabın ayrışımlarının ona uygulanmasıdır. En küçük kareler regresyonu Bölüm 4'tür. Temel bileşen analizi, Bölüm 5'teki kesik tekil değer ayrışımıdır ve temeli Eckart ile Young'ın teoremidir. Ridge regresyonu, Bölüm 5'teki Tikhonov düzenlileştirmesidir. Spektral kümeleme, bir çizge Laplasyeninin özvektörlerini kullanır ve bunları Bölüm 10'daki Lanczos yöntemi bulur. C5 için bu kitabın yanında P2 İstatistik, C4 Optimizasyon ve D3 Çizge Teorisi de gerekir.
 
 ## C6 Sinyal İşleme
 
@@ -26,4 +26,4 @@ Bölüm 5, A2, Kısım 14.5'teki rastgele tekil değer ayrışımını ifade ede
 
 ## Bu kitabın yanında
 
-C4 Optimizasyon aynı yılın kitabıdır. C4'teki Newton yöntemi ve iç nokta yöntemleri her adımda bir doğrusal denklem sistemi çözer, çoğu kez pozitif tanımlı bir sistemi ya da bir eyer noktası sistemini. Bunun için Bölüm 3, 12 ve 13'ün yöntemlerini kullanırlar. Eşlenik gradyan yönteminin sınırı ve C4'teki Nesterov yönteminin hızı, koşul sayısı $\kappa$'ya aynı biçimde bağlıdır. İkisinde de adım sayısı $\kappa$ gibi değil, $\sqrt{\kappa}$ gibi büyür. D3 Çizge Kuramı, Bölüm 8'in seyrek bir matrisin deseninden çizdiği çizgeler gibi çizgeleri inceler. Çizgeler ve matrisler üzerine olan bölümü, model problemin matrisinin yakın bir akrabası olan çizge Laplasyeninin özdeğerlerini sınırlar.
+C4 Optimizasyon aynı yılın kitabıdır. C4'teki Newton yöntemi ve iç nokta yöntemleri her adımda bir doğrusal denklem sistemi çözer, çoğu kez pozitif tanımlı bir sistemi ya da bir eyer noktası sistemini. Bunun için Bölüm 3, 12 ve 13'ün yöntemlerini kullanırlar. Eşlenik gradyan yönteminin sınırı ve C4'teki Nesterov yönteminin hızı, koşul sayısı $\kappa$'ya aynı biçimde bağlıdır. İkisinde de adım sayısı $\kappa$ gibi değil, $\sqrt{\kappa}$ gibi büyür. D3 Çizge Teorisi, Bölüm 8'in seyrek bir matrisin deseninden çizdiği çizgeler gibi çizgeleri inceler. Çizgeler ve matrisler üzerine olan bölümü, model problemin matrisinin yakın bir akrabası olan çizge Laplasyeninin özdeğerlerini sınırlar.

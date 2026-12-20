@@ -26,7 +26,7 @@ Bu, $P$'nin dokuz elemanı için sürekli katsayılı doğrusal bir sistemdir ve
 
 ## Teorem
 
-::: theorem thm:scv-fundamental (Eğrilerin yerel kuramının temel teoremi)
+::: theorem thm:scv-fundamental (Eğrilerin yerel teorisinin temel teoremi)
 $I$ bir aralık olsun, $\kappa : I \to \mathbb{R}$, $C^1$ sınıfından ve $\kappa > 0$ olsun, $\tau : I \to \mathbb{R}$ sürekli olsun.
 
 1. Eğriliği $\kappa$ ve burulması $\tau$ olan, $C^3$ sınıfında bir birim hızlı $\boldsymbol{\beta} : I \to \mathbb{R}^3$ eğrisi vardır.
@@ -51,7 +51,7 @@ Teorem, $\kappa > 0$ olan bir uzay eğrisinin biçiminin iki fonksiyonla belirle
 ## Sabit eğrilik ve burulma
 
 ::: corollary cor:scv-helix-unique (Eğriliği ve burulması sabit olan eğriler)
-$\kappa > 0$ ve $\tau$ sabit olsun. Eğriliği $\kappa$ ve burulması $\tau$ olan her birim hızlı eğri, bir yön koruyan rijit harekete kadar şu helistir:
+$\kappa > 0$ ve $\tau$ sabit olsun. Eğriliği $\kappa$ ve burulması $\tau$ olan her birim hızlı eğri, bir yön koruyan rijit hareket farkıyla şu helistir:
 $$ \boldsymbol{\beta}(s) = \big(r\cos(s/w), \, r\sin(s/w), \, cs/w\big) , \qquad r = \frac{\kappa}{\kappa^2 + \tau^2} , \quad c = \frac{\tau}{\kappa^2 + \tau^2} , \quad w = \sqrt{r^2 + c^2} . $$
 $\tau = 0$ için bu, yarıçapı $1/\kappa$ olan bir çemberdir.
 :::

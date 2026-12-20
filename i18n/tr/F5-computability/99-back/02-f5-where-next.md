@@ -12,13 +12,13 @@ Artık yazmaç makineleri, Turing makineleri ve λ-hesabı için programlar yaza
 
 Bölüm 14 bir hesaplamanın adımlarını saydı ve Cook-Levin teoremini Church teoreminin sınırlı bir biçimi olarak okudu. D14, hangi problemlerin sınırlı zamanla ya da sınırlı alanla çözülebileceğini sorar. Zaman sınıflarının hiyerarşisini Bölüm 6'daki köşegen yöntemiyle kurar, alanı, polinom hiyerarşisini ve rastgele sınıfları inceler. PCP teoremiyle biter. Bu teorem, yaklaşık cevapların neden çoğu zaman kesin cevaplar kadar zor bulunduğunu söyler. Bu kitabın yanında D4 ve D12'yi de gerektirir.
 
-## F13 İspat Kuramı
+## F13 İspat Teorisi
 
 Bölüm 9 Peano aritmetiğinin kendi tutarlılığını ispatlayamayacağını ispatladı, Bölüm 10 da PA'nın tam fonksiyonlar hakkında Robinson aritmetiğinden daha çok önermeyi ispatladığını gösterdi. F13, bir teorinin gücünü, iyi sıralı olduğunu ispatlayabildiği ordinallerle ve tam olduğunu ispatlayabildiği fonksiyonlarla ölçer. Gentzen'in PA'nın tutarlılığı üzerine teoremini ispatlar. Ayrıca F3 ve F7'yi de gerektirir.
 
 ## F21 Algoritmik Rastgelelik
 
-Bölüm 12 Kolmogorov karmaşıklığını ve Chaitin'in $\Omega$ sayısını tanımladı ve $\Omega$'nın rastgele olduğunu belirtti. F21, rastgele sonsuz dizileri üç yolla tanımlar: sıkıştırmayla, testlerle ve bahisle. Üçünün örtüştüğünü ispatlar ve rastgeleliği Bölüm 11'deki derecelerle ilişkilendirir. P3 Olasılık Kuramı'nı de gerektirir.
+Bölüm 12 Kolmogorov karmaşıklığını ve Chaitin'in $\Omega$ sayısını tanımladı ve $\Omega$'nın rastgele olduğunu belirtti. F21, rastgele sonsuz dizileri üç yolla tanımlar: sıkıştırmayla, testlerle ve bahisle. Üçünün örtüştüğünü ispatlar ve rastgeleliği Bölüm 11'deki derecelerle ilişkilendirir. P3 Olasılık Teorisi'ni de gerektirir.
 
 ## F15 Modern Matematik Tarihi
 

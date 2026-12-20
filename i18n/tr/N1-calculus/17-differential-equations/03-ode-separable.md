@@ -21,7 +21,7 @@ $1/h$ fonksiyonu $J_0$ üzerinde süreklidir ve sıfırı yoktur. Bu yüzden ara
 
 $y$ bir çözümse zincir kuralına göre $(H \circ y)' = y'/h(y) = g = G'$ olur. $H \circ y$ ve $G$ fonksiyonlarının türevleri aynıdır ve $x_0$'da değerleri 0'dır. Bu yüzden @prop:zero-derivative-constant gereğince $I_0$ üzerinde eşittirler. Tersine, $I_0$ üzerinde $H(y(x)) = G(x)$ olsun. O zaman $y = H^{-1} \circ G$ olur. @thm:inverse-derivative gereğince $H^{-1}$ türevlenebilirdir ve türevi $1/H'(H^{-1}(s)) = h(H^{-1}(s))$ olur. Zincir kuralına göre $y' = h(y)\, g$ ve $y(x_0) = H^{-1}(0) = y_0$ bulunur.
 
-$G$ sürekli ve $G(x_0) = 0$ olduğundan, ayrıca $H(J_0)$ kümesi 0 etrafında bir açık aralık olduğundan, $x_0$ etrafındaki bir açık aralıkta her $x$ için $G(x) \in H(J_0)$ olur ve orada $y = H^{-1} \circ G$ bir çözümdür. Her $I_0$ aralığında çözüm $H^{-1} \circ G$ olmak zorundadır, çünkü $H$ bire birdir.
+$G$ sürekli ve $G(x_0) = 0$ olduğundan, ayrıca $H(J_0)$ kümesi 0 etrafında bir açık aralık olduğundan, $x_0$ etrafındaki bir açık aralıkta her $x$ için $G(x) \in H(J_0)$ olur ve orada $y = H^{-1} \circ G$ bir çözümdür. Her $I_0$ aralığında çözüm $H^{-1} \circ G$ olmak zorundadır, çünkü $H$ birebirdir.
 :::
 
 ::: lean prop:ode-separable

@@ -39,7 +39,7 @@ $B$ sonluysa ve $b \neq 0$ ise $b$'nin altında bir atom vardır: $b$'nin altın
 ## Sonlu cebirlerin temsili
 
 ::: definition def:bool-homomorphism (Boole cebirlerinin homomorfizması)
-$h(a \vee b) = h(a) \vee h(b)$, $h(a \wedge b) = h(a) \wedge h(b)$, $h(a') = h(a)'$, $h(0) = 0$ ve $h(1) = 1$ koşullarını sağlayan bir $h \colon B \to C$ fonksiyonuna **Boole cebirlerinin homomorfizması** (homomorphism of Boolean algebras) denir. İzomorfizma, bire bir örten olan bir homomorfizmadır.
+$h(a \vee b) = h(a) \vee h(b)$, $h(a \wedge b) = h(a) \wedge h(b)$, $h(a') = h(a)'$, $h(0) = 0$ ve $h(1) = 1$ koşullarını sağlayan bir $h \colon B \to C$ fonksiyonuna **Boole cebirlerinin homomorfizması** (homomorphism of Boolean algebras) denir. İzomorfizma, birebir örten olan bir homomorfizmadır.
 :::
 
 ::: lean def:bool-homomorphism
@@ -54,7 +54,7 @@ $B$ sonlu bir Boole cebiri ve $A = \operatorname{At}(B)$ olsun. $h(b) = \{a \in 
 ::: proof
 Her $a$ atomu için ancak ve ancak $a \leq b$ ve $a \leq c$ ise $a \leq b \wedge c$ olur, dolayısıyla $h(b \wedge c) = h(b) \cap h(c)$ olur. @lem:bool-atom-split gereğince $h(b') = A \setminus h(b)$ olur. Yani $h$ bir homomorfizmadır.
 
-Her $b$ elemanının, $h(b)$ içindeki atomların birleşimi $c$ olduğunu gösterelim. $h(b)$ içindeki her atom $b$'nin altındadır, dolayısıyla $c \leq b$ olur. $b \wedge c' \neq 0$ ise $b \wedge c'$ altında bir $a$ atomu vardır. O zaman $a \leq b$ olur, yani $a \in h(b)$ ve $a \leq c$ olur; ayrıca $a \leq c'$ olur. Bu, @lem:bool-atom-split ile çelişir. Demek ki $b \wedge c' = 0$ olur ve $b = b \wedge (c \vee c') = b \wedge c$ olur, yani $b \leq c$. Dolayısıyla $b = c$ olur ve $h(b) = h(b_1)$ eşitliği $b = b_1$ verir: $h$ bire birdir.
+Her $b$ elemanının, $h(b)$ içindeki atomların birleşimi $c$ olduğunu gösterelim. $h(b)$ içindeki her atom $b$'nin altındadır, dolayısıyla $c \leq b$ olur. $b \wedge c' \neq 0$ ise $b \wedge c'$ altında bir $a$ atomu vardır. O zaman $a \leq b$ olur, yani $a \in h(b)$ ve $a \leq c$ olur; ayrıca $a \leq c'$ olur. Bu, @lem:bool-atom-split ile çelişir. Demek ki $b \wedge c' = 0$ olur ve $b = b \wedge (c \vee c') = b \wedge c$ olur, yani $b \leq c$. Dolayısıyla $b = c$ olur ve $h(b) = h(b_1)$ eşitliği $b = b_1$ verir: $h$ birebirdir.
 
 Her $S \subseteq A$ için $b$, $S$'nin birleşimi olsun. $S$'nin her atomu $b$'nin altındadır. $S$ içinde olmayan bir $a$ atomu $b$'nin altında olsaydı, dağılma özelliğine göre $a = a \wedge b$, $s \in S$ için $a \wedge s$ elemanlarının birleşimi olurdu ve bunların her biri @lem:bool-atom-split gereğince 0 olurdu; bu bir çelişkidir. Demek ki $h(b) = S$ olur ve $h$ örtendir.
 :::

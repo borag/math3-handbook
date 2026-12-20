@@ -115,7 +115,7 @@ Mertebesi 3 olan bir nokta ancak ve ancak $k$ bir kare ise vardır. Burada $\psi
 ::: solution exr:tors-filtration-proof
 (a) $s = t^3 + ats^2 + bs^3$ eşitliğinin türevini alın: $s' = 3t^2 + as^2 + 2atss' + 3bs^2s'$. Yani eğim $s' = (3t^2 + as^2)/(1 - 2ats - 3bs^2)$ olur. $t_1 = t_2 = t$ ve $s_1 = s_2 = s$ için $V = 3t^2 + as^2$ ve $U = 1 - 2ats - 3bs^2$.
 
-(b) $P \in E(p^k)$ için $v(t(P)) \geq k$, yani $t(P) \in p^k\mathbb{Z}_{(p)}$. Teoremin 2. maddesine göre $P \mapsto t(P) + p^{5k}\mathbb{Z}_{(p)}$ dönüşümü bir homomorfizmadır. Çekirdeği $v(t(P)) \geq 5k$ olan $P$ noktalarının kümesidir, yani $E(p^{5k})$. Dolayısıyla $E(p^k)/E(p^{5k})$ üzerinde bire bir bir homomorfizma doğurur.
+(b) $P \in E(p^k)$ için $v(t(P)) \geq k$, yani $t(P) \in p^k\mathbb{Z}_{(p)}$. Teoremin 2. maddesine göre $P \mapsto t(P) + p^{5k}\mathbb{Z}_{(p)}$ dönüşümü bir homomorfizmadır. Çekirdeği $v(t(P)) \geq 5k$ olan $P$ noktalarının kümesidir, yani $E(p^{5k})$. Dolayısıyla $E(p^k)/E(p^{5k})$ üzerinde birebir bir homomorfizma doğurur.
 
 (c) $k + 1 \leq 5k$ olduğundan, (b)'deki dönüşümün ardından $p^k\mathbb{Z}_{(p)}/p^{k+1}\mathbb{Z}_{(p)}$ üzerine izdüşüm uygulayın. Çekirdek $E(p^{k+1})$'dir. $\mathbb{Z}_{(p)}/p\mathbb{Z}_{(p)} \cong \mathbb{Z}/p\mathbb{Z}$ olduğundan hedef, $r \mapsto r/p^k \bmod p$ ile $\mathbb{Z}/p\mathbb{Z}$'ye izomorftur.
 :::
@@ -143,7 +143,7 @@ Tek $m = 2k + 1 \geq 5$. $k$ çiftse iki çarpım $f^2q_{k+2}q_k^3$ ve $q_{k-1}q
 :::
 
 ::: solution exr:tors-lutz
-(a) @lem:tors-denominators lemması $v(x^3) = 3v(x)$, $v(a), v(b) \geq 0$, toplamın $v$ değeri için kuralı ve $v(y) \in \mathbb{Z}$ olduğunu kullanır. Bunların hepsi $a, b \in \mathbb{Z}_p$ için $\mathbb{Q}_p$ içinde geçerlidir. @thm:tors-filtration teoreminin ispatında Adım 1 bu kuralları ve bir $U$ birimine bölmenin değerlemeleri koruduğunu kullanır. Adım 2 bir cisim üzerindeki kübiğin köklerinin toplamını ve herhangi bir cisimde geçerli olan @exr:glaw-collinear-sum alıştırmasını kullanır. Adım 3 aynı kuralları kullanır. Adım 4, $n$ tam sayıları için $v_p(n)$ değerini kullanır ve bu $\mathbb{Q}_p$ içinde aynıdır. Yani her adım $E(\mathbb{Q}_p)$ noktaları için geçerlidir.
+(a) @lem:tors-denominators lemması $v(x^3) = 3v(x)$, $v(a), v(b) \geq 0$, toplamın $v$ değeri için kuralı ve $v(y) \in \mathbb{Z}$ olduğunu kullanır. Bunların hepsi $a, b \in \mathbb{Z}_p$ için $\mathbb{Q}_p$ içinde geçerlidir. @thm:tors-filtration teoreminin ispatında Adım 1 bu kuralları ve bir $U$ tersinir elemanına bölmenin değerlemeleri koruduğunu kullanır. Adım 2 bir cisim üzerindeki kübiğin köklerinin toplamını ve herhangi bir cisimde geçerli olan @exr:glaw-collinear-sum alıştırmasını kullanır. Adım 3 aynı kuralları kullanır. Adım 4, $n$ tam sayıları için $v_p(n)$ değerini kullanır ve bu $\mathbb{Q}_p$ içinde aynıdır. Yani her adım $E(\mathbb{Q}_p)$ noktaları için geçerlidir.
 
 (b) $v_p(x) < 0$ olan sonlu mertebeli bir nokta lemmaya göre $E(p)$ içindedir ve bu, teoremin 3. maddesiyle çelişir. Yani $v_p(x) \geq 0$ ve sonra $v_p(y) \geq 0$.
 

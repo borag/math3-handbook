@@ -42,7 +42,7 @@ $\mathbb{R}$'den $\mathbb{R}$'ye sürekli fonksiyonların $C(\mathbb{R})$ kümes
 :::
 
 ::: proof
-$\mathbb{Q}$ üzerinde aynı değerleri alan iki sürekli fonksiyon her yerde aynı değeri alır. Her $x$ gerçek sayısı, $q_n$ rasyonel sayılarından oluşan bir dizinin limitidir ve $f(x) = \lim f(q_n) = \lim g(q_n) = g(x)$ olur. Böylece $f \mapsto f \restriction \mathbb{Q}$ dönüşümü, $C(\mathbb{R})$'den ${}^{\mathbb{Q}}\mathbb{R}$'ye bir bire bir fonksiyondur ve
+$\mathbb{Q}$ üzerinde aynı değerleri alan iki sürekli fonksiyon her yerde aynı değeri alır. Her $x$ gerçek sayısı, $q_n$ rasyonel sayılarından oluşan bir dizinin limitidir ve $f(x) = \lim f(q_n) = \lim g(q_n) = g(x)$ olur. Böylece $f \mapsto f \restriction \mathbb{Q}$ dönüşümü, $C(\mathbb{R})$'den ${}^{\mathbb{Q}}\mathbb{R}$'ye bir birebir fonksiyondur ve
 
 $$
 |C(\mathbb{R})| \le \mathfrak{c}^{\aleph_0} = (2^{\aleph_0})^{\aleph_0} = 2^{\aleph_0 \cdot \aleph_0} = \mathfrak{c}.
@@ -63,7 +63,7 @@ olur (@prop:crd-power-laws ve @thm:crd-hessenberg gereğince).
 Demek ki $C(\mathbb{R})$ kümesi $\beth_1$ basamağında, $\mathbb{R}^{\mathbb{R}}$ kümesi $\beth_2$ basamağında yer alır. $\mathbb{R}$'den $\mathbb{R}$'ye fonksiyonların çoğu, büyüklük anlamında, sürekli değildir: sürekli olanlar, daha küçük olan $\mathfrak{c} < 2^{\mathfrak{c}}$ kardinalinin bir kümesini oluşturur.
 
 ::: example ex:crd-open-sets ($\mathbb{R}$'nin açık kümeleri)
-$\mathbb{R}$'nin her $U$ açık kümesi, uçları rasyonel olan ve $U$ içinde kalan $(p, q)$ açık aralıklarının birleşimidir. Dolayısıyla $U$, $\{(p, q) \in \mathbb{Q}^2 : (p, q) \subseteq U\}$ kümesiyle belirlenir. Bu, açık kümelerden büyüklüğü $2^{\aleph_0} = \mathfrak{c}$ olan $\mathcal{P}(\mathbb{Q}^2)$ kümesine bir bire bir fonksiyon verir. $x \in \mathbb{R}$ için $(x, \infty)$ açık kümelerinin hepsi birbirinden farklıdır, bu yüzden tam olarak $\mathfrak{c}$ tane açık küme vardır. Bunların tümleyenleri, $\mathfrak{c}$ tane kapalı küme olduğunu gösterir.
+$\mathbb{R}$'nin her $U$ açık kümesi, uçları rasyonel olan ve $U$ içinde kalan $(p, q)$ açık aralıklarının birleşimidir. Dolayısıyla $U$, $\{(p, q) \in \mathbb{Q}^2 : (p, q) \subseteq U\}$ kümesiyle belirlenir. Bu, açık kümelerden büyüklüğü $2^{\aleph_0} = \mathfrak{c}$ olan $\mathcal{P}(\mathbb{Q}^2)$ kümesine bir birebir fonksiyon verir. $x \in \mathbb{R}$ için $(x, \infty)$ açık kümelerinin hepsi birbirinden farklıdır, bu yüzden tam olarak $\mathfrak{c}$ tane açık küme vardır. Bunların tümleyenleri, $\mathfrak{c}$ tane kapalı küme olduğunu gösterir.
 :::
 
 $\mathbb{R}$'nin $2^{\mathfrak{c}}$ tane alt kümesi vardır, bu yüzden $\mathbb{R}$'nin alt kümelerinin çoğu ne açıktır ne de kapalıdır. Aynı sayım, $\mathbb{R}$'nin yalnızca $\mathfrak{c}$ tane sayılabilir alt kümesi olduğunu gösterir: her biri bir dizinin görüntü kümesidir ve $\mathfrak{c}^{\aleph_0} = \mathfrak{c}$ tane dizi vardır.

@@ -114,7 +114,7 @@ $\mathbb{C}$ kümesinin böyle bir sıralaması olduğunu varsayın. $i \neq 0$ 
 :::
 
 ::: solution exr:reals-interval-uncountable
-$f(t) = a + (b - a)t$ dönüşümü $[0, 1]$ aralığından $[a, b]$ aralığına bire bir örten bir fonksiyondur ve tersi $x \mapsto (x - a)/(b - a)$'dır. $x_1, x_2, \dots$ listesi $[a, b]$ aralığını sıralasaydı, $f^{-1}(x_1), f^{-1}(x_2), \dots$ listesi $[0, 1]$ aralığını sıralardı ve @thm:reals-uncountable buna izin vermez. $y_1, y_2, \dots$ listesi $(a, b)$ aralığını sıralasaydı, $a, b, y_1, y_2, \dots$ listesi $[a, b]$ aralığını sıralardı. Bu yüzden iki aralık da sayılamazdır.
+$f(t) = a + (b - a)t$ dönüşümü $[0, 1]$ aralığından $[a, b]$ aralığına birebir örten bir fonksiyondur ve tersi $x \mapsto (x - a)/(b - a)$'dır. $x_1, x_2, \dots$ listesi $[a, b]$ aralığını sıralasaydı, $f^{-1}(x_1), f^{-1}(x_2), \dots$ listesi $[0, 1]$ aralığını sıralardı ve @thm:reals-uncountable buna izin vermez. $y_1, y_2, \dots$ listesi $(a, b)$ aralığını sıralasaydı, $a, b, y_1, y_2, \dots$ listesi $[a, b]$ aralığını sıralardı. Bu yüzden iki aralık da sayılamazdır.
 :::
 
 ::: solution exr:reals-sqrt-digits
@@ -136,7 +136,7 @@ Madde 1 için $rp$ çarpımının baş katsayısı, $r$ ile $p$'nin baş katsay�
 :::
 
 ::: hint exr:reals-diagonal
-$y$ sayısının rakamları 4 ve 5'tir, bu yüzden @sec:nested-intervals kısmındaki kesme kuralı $y$ için tam da bu rakamları verir. Kesme kuralı her sayı için tek bir gösterim verir. $y = x_n$ olsaydı iki gösterim eşit olurdu ama $n$. basamakta farklıdırlar. Koşul olmasaydı, $y = 0.1999\dots$ ve $x_n = 0.2000\dots$ iki farklı rakam listesi olan tek bir sayı olabilirdi.
+$y$ sayısının basamakları 4 ve 5'tir, bu yüzden @sec:nested-intervals kısmındaki kesme kuralı $y$ için tam da bu basamakları verir. Kesme kuralı her sayı için tek bir gösterim verir. $y = x_n$ olsaydı iki gösterim eşit olurdu ama $n$. basamakta farklıdırlar. Koşul olmasaydı, $y = 0.1999\dots$ ve $x_n = 0.2000\dots$ iki farklı basamak listesi olan tek bir sayı olabilirdi.
 :::
 
 ::: hint exr:reals-unique-outline

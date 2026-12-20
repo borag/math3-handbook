@@ -51,8 +51,8 @@ $F[x, y]$ içinde $I = (x^3, x^2 y, y^4, x y^3) + (x^2 y^2)$ olsun.
 $M$ bir Noether modülü ve $\varphi : M \to M$ örten bir homomorfizma olsun.
 
 1. $\ker \varphi \subseteq \ker \varphi^2 \subseteq \ker \varphi^3 \subseteq \cdots$ olduğunu ve zincirin bir $\ker \varphi^n$ teriminde durduğunu gösterin.
-2. $\varphi(m) = 0$ olsun. $m = \varphi^n(m')$ yazın ve $m = 0$ olduğunu gösterin. Yani $\varphi$ bire birdir.
-3. $\mathbb{Z}$-modülü $\mathbb{Z}[\tfrac12]/\mathbb{Z}$'nin kendisine giden, bire bir olmayan örten bir homomorfizmasını bulun. Hangi varsayım bozulur?
+2. $\varphi(m) = 0$ olsun. $m = \varphi^n(m')$ yazın ve $m = 0$ olduğunu gösterin. Yani $\varphi$ birebirdir.
+3. $\mathbb{Z}$-modülü $\mathbb{Z}[\tfrac12]/\mathbb{Z}$'nin kendisine giden, birebir olmayan örten bir homomorfizmasını bulun. Hangi varsayım bozulur?
 :::
 
 ::: exercise exr:noeth-z-x-squared {level=2}

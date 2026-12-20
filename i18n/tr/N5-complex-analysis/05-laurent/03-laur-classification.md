@@ -1,5 +1,5 @@
 ---
-title: Ayrık tekil noktalar
+title: Yalıtılmış tekil noktalar
 source: content/N5-complex-analysis/05-laurent/03-laur-classification.md
 source_hash: "572a44f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -10,32 +10,32 @@ $\sin z / z$, $1/z^2$ ya da $e^{1/z}$ gibi bir fonksiyon $0$ yakınında holomor
 
 ## Üç tür
 
-::: definition def:laur-isolated (Ayrık tekil nokta)
-$f$, $r > 0$ olmak üzere $D'(a, r) = \{ 0 < |z - a| < r \}$ delinmiş diski üzerinde holomorf olsun. O zaman $a$ noktasına $f$'nin bir **ayrık tekil nokta**sı (isolated singularity) denir. Fonksiyon $a$'da tanımlı olabilir ya da olmayabilir ve oradaki değerin önemi yoktur.
+::: definition def:laur-isolated (Yalıtılmış tekil nokta)
+$f$, $r > 0$ olmak üzere $D'(a, r) = \{ 0 < |z - a| < r \}$ delinmiş diski üzerinde holomorf olsun. O zaman $a$ noktasına $f$'nin bir **yalıtılmış tekil nokta**sı (isolated singularity) denir. Fonksiyon $a$'da tanımlı olabilir ya da olmayabilir ve oradaki değerin önemi yoktur.
 :::
 
 $A(a; 0, r)$ halkasıyla @thm:laur-laurent gereğince fonksiyonun bir Laurent serisi vardır:
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (0 < |z - a| < r) . $$ {#eq:laur-punctured}
 
 ::: definition def:laur-principal-part (Esas kısım)
-@eq:laur-punctured serisinin negatif kısmı olan $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ toplamına $f$'nin $a$ ayrık tekil noktasındaki **esas kısım**ı (principal part) denir.
+@eq:laur-punctured serisinin negatif kısmı olan $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ toplamına $f$'nin $a$ yalıtılmış tekil noktasındaki **esas kısım**ı (principal part) denir.
 :::
 
 @def:laur-laurent-series sonrasındaki tartışmada $r = 0$ alınırsa, @eq:laur-punctured serisinin negatif kısmının $|z - a| > 0$ için yakınsadığı görülür. Yani esas kısım $P(z)$, $\mathbb{C} \setminus \{a\}$ üzerinde holomorftur ve $f - P$, $D'(a, r)$ üzerinde bir kuvvet serisinin toplamıdır. $a$'da $c_0$ değeri verilirse $f - P$ fonksiyonu bütün $D(a, r)$ diski üzerinde holomorf olur. $f$'nin $a$'daki bütün kötü davranışı esas kısımda toplanır ve aşağıdaki üç tür yalnızca bu kısımda birbirinden ayrılır.
 
 ::: definition def:laur-removable (Kaldırılabilir tekil nokta)
-$f$'nin $a$ ayrık tekil noktası, $D(a, r)$ üzerinde holomorf olan ve $D'(a, r)$ üzerinde $g = f$ koşulunu sağlayan bir $g$ fonksiyonu varsa bu noktaya bir **kaldırılabilir tekil nokta** (removable singularity) denir.
+$f$'nin $a$ yalıtılmış tekil noktası, $D(a, r)$ üzerinde holomorf olan ve $D'(a, r)$ üzerinde $g = f$ koşulunu sağlayan bir $g$ fonksiyonu varsa bu noktaya bir **kaldırılabilir tekil nokta** (removable singularity) denir.
 :::
 
 ::: definition def:laur-pole (Kutup)
-$f$'nin $a$ ayrık tekil noktası, $f$'nin $a$'daki esas kısmında sıfırdan farklı en az bir ve yalnızca sonlu sayıda terim varsa bu noktaya bir **kutup** (pole) denir.
+$f$'nin $a$ yalıtılmış tekil noktası, $f$'nin $a$'daki esas kısmında sıfırdan farklı en az bir ve yalnızca sonlu sayıda terim varsa bu noktaya bir **kutup** (pole) denir.
 :::
 
 ::: definition def:laur-essential (Esaslı tekil nokta)
-$f$'nin $a$ ayrık tekil noktası, $f$'nin $a$'daki esas kısmında sıfırdan farklı sonsuz sayıda terim varsa bu noktaya bir **esaslı tekil nokta** (essential singularity) denir.
+$f$'nin $a$ yalıtılmış tekil noktası, $f$'nin $a$'daki esas kısmında sıfırdan farklı sonsuz sayıda terim varsa bu noktaya bir **esaslı tekil nokta** (essential singularity) denir.
 :::
 
-Bir tekil nokta, ancak ve ancak esas kısmı $0$ ise kaldırılabilirdir. Esas kısım $0$ ise $g(a) = c_0$ olmak üzere $g = f - P$ genişlemedir. Bir $g$ genişlemesi varsa, $g$'nin $a$ çevresindeki Taylor serisi $D'(a, r)$ üzerinde $f$'ye yakınsar. Bu yüzden @prop:laur-uniqueness gereğince bu seri Laurent serisidir ve negatif kuvvet içermez. Böylece her ayrık tekil nokta üç türden yalnızca birine aittir.
+Bir tekil nokta, ancak ve ancak esas kısmı $0$ ise kaldırılabilirdir. Esas kısım $0$ ise $g(a) = c_0$ olmak üzere $g = f - P$ genişlemedir. Bir $g$ genişlemesi varsa, $g$'nin $a$ çevresindeki Taylor serisi $D'(a, r)$ üzerinde $f$'ye yakınsar. Bu yüzden @prop:laur-uniqueness gereğince bu seri Laurent serisidir ve negatif kuvvet içermez. Böylece her yalıtılmış tekil nokta üç türden yalnızca birine aittir.
 
 ::: example ex:laur-types ($0$'da üç tür)
 1. $z \neq 0$ için sinüs serisi $\frac{\sin z}{z} = 1 - \frac{z^2}{3!} + \frac{z^4}{5!} - \cdots$ verir. Esas kısım $0$'dır, bu yüzden $0$ bir kaldırılabilir tekil noktadır. Genişlemenin $0$'daki değeri $1$'dir.
@@ -54,7 +54,7 @@ $-12 \le x \le 12$ için $\sin x / x$ grafiği. Fonksiyon $0$'da tanımlı deği
 Bir Laurent serisi hesaplamadan bir tekil noktanın kaldırılabilir olduğunu nasıl görebiliriz? $f$'nin noktanın yakınında sınırlı olması yeter.
 
 ::: theorem thm:laur-riemann-removable (Kaldırılabilir tekil noktalar üzerine Riemann teoremi)
-$a$, $f$'nin bir ayrık tekil noktası olsun. Bir $s > 0$ için $0 < |z - a| < s$ olduğunda $|f(z)| \le M$ olduğunu varsayın. O zaman $a$, $f$'nin bir kaldırılabilir tekil noktasıdır. Daha genel olarak, $z \to a$ iken $(z - a) f(z) \to 0$ olduğunda da sonuç geçerlidir.
+$a$, $f$'nin bir yalıtılmış tekil noktası olsun. Bir $s > 0$ için $0 < |z - a| < s$ olduğunda $|f(z)| \le M$ olduğunu varsayın. O zaman $a$, $f$'nin bir kaldırılabilir tekil noktasıdır. Daha genel olarak, $z \to a$ iken $(z - a) f(z) \to 0$ olduğunda da sonuç geçerlidir.
 :::
 
 ::: proof

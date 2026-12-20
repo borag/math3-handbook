@@ -48,7 +48,7 @@ $M$, sınırı olmayan, kompakt, yönlendirilmiş ve $n$ boyutlu bir manifold ol
 İkisi de @eq:stk-stokes eşitliğidir: birinci durumda $\partial M$ boştur, ikinci durumda $d\eta = 0$'dır.
 :::
 
-$S^2$'nin alan formu $\omega$ kapalıdır (@prop:dfm-area-form-closed) ve $\int_{S^2} \omega = 4\pi$'dir (@prop:stk-sphere-area). Dolayısıyla $\omega$ tam değildir. Bölüm 8 bunu vaat etmişti. Aynı biçimde @eq:stk-angle-integral, $S^1$ üzerindeki $d\theta$'nın tam olmadığının ikinci bir ispatını verir. $T^2$ üzerindeki $d\theta \wedge d\varphi$ de tam değildir, çünkü integrali $4\pi^2$'dir. Sınırı olmayan, kompakt ve yönlendirilmiş bir manifold üzerinde bir $n$-formun integrali, formun yalnızca bir tam forma kadar belirlenen sınıfına bağlıdır. Bölüm 10 bunu de Rham kohomolojisi hakkında bir ifadeye dönüştürür.
+$S^2$'nin alan formu $\omega$ kapalıdır (@prop:dfm-area-form-closed) ve $\int_{S^2} \omega = 4\pi$'dir (@prop:stk-sphere-area). Dolayısıyla $\omega$ tam değildir. Bölüm 8 bunu vaat etmişti. Aynı biçimde @eq:stk-angle-integral, $S^1$ üzerindeki $d\theta$'nın tam olmadığının ikinci bir ispatını verir. $T^2$ üzerindeki $d\theta \wedge d\varphi$ de tam değildir, çünkü integrali $4\pi^2$'dir. Sınırı olmayan, kompakt ve yönlendirilmiş bir manifold üzerinde bir $n$-formun integrali, formun yalnızca bir tam form farkıyla belirlenen sınıfına bağlıdır. Bölüm 10 bunu de Rham kohomolojisi hakkında bir ifadeye dönüştürür.
 
 ::: proposition prop:stk-no-retraction (Sınıra retraksiyon yoktur)
 $M$, sınırı boş olmayan, kompakt ve yönlendirilebilir bir manifold olsun. Her $p \in \partial M$ için $r(p) = p$ olan hiçbir $r \colon M \to \partial M$ pürüzsüz dönüşümü yoktur.

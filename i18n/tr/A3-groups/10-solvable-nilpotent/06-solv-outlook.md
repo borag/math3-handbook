@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir grubun mertebesi, grubun çözülebilir olup olmadığını çoğu zaman belirler. Mertebesi $p^n$ olan gruplar nilpotenttir, mertebesi $pq$ ve $p^2 q$ olan gruplar ise çözülebilirdir (@cor:solv-pq). Çözülebilir olmayan en küçük grup, mertebesi $60 = 2^2 \cdot 3 \cdot 5$ olan $A_5$'tir ve mertebesinin üç asal çarpanı vardır. Bu örüntüyü iki teorem açıklar. Bu teoremleri kaynaklarıyla birlikte veriyoruz ama ispatlamıyoruz: iki ispat da grup temsilleri kuramını ya da çok daha fazlasını gerektirir.
+Bir grubun mertebesi, grubun çözülebilir olup olmadığını çoğu zaman belirler. Mertebesi $p^n$ olan gruplar nilpotenttir, mertebesi $pq$ ve $p^2 q$ olan gruplar ise çözülebilirdir (@cor:solv-pq). Çözülebilir olmayan en küçük grup, mertebesi $60 = 2^2 \cdot 3 \cdot 5$ olan $A_5$'tir ve mertebesinin üç asal çarpanı vardır. Bu örüntüyü iki teorem açıklar. Bu teoremleri kaynaklarıyla birlikte veriyoruz ama ispatlamıyoruz: iki ispat da grup temsilleri teorisini ya da çok daha fazlasını gerektirir.
 
 ## Çözülebilir bir basit grup
 

@@ -16,7 +16,7 @@ Hilbert, 1900'de Paris'te verdiği konuşmada yeni yüzyıl için 23 problem sı
 
 ## Buradan nereye
 
-Bu bölüm, $x \mapsto b^x$ eşlemesini sıralama kuralı ve üs kurallarıyla birlikte bütün gerçek sayılar üzerinde bir fonksiyon yapar. Bölüm 4 onun grafiğini çizer ve onu bir fonksiyon olarak inceler. Sıralama kuralı, fonksiyonun bire bir olduğunu söyler. Bu yüzden bir tersi vardır: Bölüm 7'deki logaritma. Bölüm 6'da en önemli tabanla, $e$ sayısıyla tanışacaksınız.
+Bu bölüm, $x \mapsto b^x$ eşlemesini sıralama kuralı ve üs kurallarıyla birlikte bütün gerçek sayılar üzerinde bir fonksiyon yapar. Bölüm 4 onun grafiğini çizer ve onu bir fonksiyon olarak inceler. Sıralama kuralı, fonksiyonun birebir olduğunu söyler. Bu yüzden bir tersi vardır: Bölüm 7'deki logaritma. Bölüm 6'da en önemli tabanla, $e$ sayısıyla tanışacaksınız.
 
 N1 Analiz, aynı fonksiyona başka bir yoldan gider. $e^x$ fonksiyonunu bir seriyle, doğal logaritmayı onun tersi olarak tanımlar, sonra $b^x = e^{x \ln b}$ yazar. Orada gerçek sayıların tamlığı bir aksiyomdur ve Kısım 2'deki sıkıştırma, $b^x$ fonksiyonunun sürekli olduğu önermesine dönüşür.
 

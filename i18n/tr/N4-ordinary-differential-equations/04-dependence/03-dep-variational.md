@@ -73,7 +73,7 @@ Varyasyonel denklem, $A(t)$ matrisinde $\mathbf{x}(t)$ çözümüne ihtiyaç duy
 $$ \mathbf{x}' = \mathbf{f}(t, \mathbf{x}) , \qquad X' = D_{\mathbf{x}} \mathbf{f}(t, \mathbf{x}) X , \qquad \mathbf{x}(t_0) = \boldsymbol{\xi} , \quad X(t_0) = I . $$
 @fig:dep-variational için yazılan program bunu yapar ve sonucu $\varepsilon = 10^{-6}$ ile $\big( \varphi_t(\boldsymbol{\xi} + \varepsilon \mathbf{e}_j) - \varphi_t(\boldsymbol{\xi} - \varepsilon \mathbf{e}_j) \big) / (2\varepsilon)$ fark bölümleriyle kontrol eder. İkisi $10^{-5}$ duyarlıkla uyuşur. Varyasyonel denklem, bir fark bölümünün hatası olmadan matrisin tamamını tek bir çalıştırmayla verir.
 
-Tek bir $\mathbf{h}$ doğrultusu için $\mathbf{v}(t_0) = \mathbf{h}$ ile $\mathbf{v}' = A(t) \mathbf{v}$ sistemini çözmek yeterlidir. Bu, toplam $2n$ bilinmeyenli bir sistemdir. Çözümün $\mathbf{h}$ doğrultusundaki türevini verir.
+Tek bir $\mathbf{h}$ yönü için $\mathbf{v}(t_0) = \mathbf{h}$ ile $\mathbf{v}' = A(t) \mathbf{v}$ sistemini çözmek yeterlidir. Bu, toplam $2n$ bilinmeyenli bir sistemdir. Çözümün $\mathbf{h}$ yönündeki türevini verir.
 
 ::: check chk:dep-variational
 1. $x' = x^2$ denkleminin $x(t) = 1/(1 - t)$ çözümü boyunca varyasyonel denklemini yazın ve çözün.

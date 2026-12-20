@@ -14,7 +14,7 @@ reviewed_by: ""
 - $ax + by = c$ denkleminin ancak ve ancak $\gcd(a, b) \mid c$ ise tam sayı çözümleri vardır (@prop:div-linear-solvable).
 - Aralarında asal tam sayıların en büyük ortak böleni 1'dir (@def:coprime). $a \mid bc$ ve $\gcd(a, b) = 1$ ise $a \mid c$ olur (@lem:div-coprime-divides).
 - Her ortak kat, en küçük ortak katın bir katıdır (@prop:div-lcm-divides) ve $a, b > 0$ için $\gcd(a, b) \operatorname{lcm}(a, b) = ab$ olur (@prop:gcd-times-lcm).
-- $b \geq 2$ tabanı için her $n \geq 1$ sayısının tek bir taban gösterimi vardır: $n = (d_k \dots d_0)_b$ (@prop:base-representation-unique). Ardışık bölme rakamları sağdan başlayarak bulur, Horner kuralı ise rakamları sayıya dönüştürür.
+- $b \geq 2$ tabanı için her $n \geq 1$ sayısının tek bir taban gösterimi vardır: $n = (d_k \dots d_0)_b$ (@prop:base-representation-unique). Ardışık bölme basamakları sağdan başlayarak bulur, Horner kuralı ise basamakları sayıya dönüştürür.
 
 ## Semboller
 
@@ -26,4 +26,4 @@ reviewed_by: ""
 | $a \bmod b$ | $a$'nın $b$'ye bölümünden kalan | @sec:division-algorithm |
 | $\gcd(a, b)$ | $a$ ile $b$'nin en büyük ortak böleni | @sec:gcd |
 | $\operatorname{lcm}(a, b)$ | $a$ ile $b$'nin en küçük ortak katı | @sec:bezout |
-| $(d_k \dots d_0)_b$ | $b$ tabanında $d_k, \dots, d_0$ rakamlarına sahip sayı | @sec:base-representation |
+| $(d_k \dots d_0)_b$ | $b$ tabanında $d_k, \dots, d_0$ basamaklarına sahip sayı | @sec:base-representation |

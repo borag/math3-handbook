@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ps-uniform-interval
-1. $\frac13 + \frac14 = \frac{7}{12}$. İlk rakam $[0.1, 0.2)$, $[0.3, 0.4)$, $[0.5, 0.6)$, $[0.7, 0.8)$ ve $[0.9, 1)$ aralıklarında tektir, bu yüzden olasılık $5 \cdot 0.1 = 0.5$'tir.
+1. $\frac13 + \frac14 = \frac{7}{12}$. İlk basamak $[0.1, 0.2)$, $[0.3, 0.4)$, $[0.5, 0.6)$, $[0.7, 0.8)$ ve $[0.9, 1)$ aralıklarında tektir, bu yüzden olasılık $5 \cdot 0.1 = 0.5$'tir.
 2. $[3, 3.5]$ aralığının olasılığı $\frac{0.5}{4} = \frac18$'dir ve 5 noktasının olasılığı 0'dır. Toplam $\frac18$'dir.
 3. $\frac{2\ell}{\pi d} = \frac{2}{\pi} \approx 0.637$, bu da $\frac12$'den büyüktür.
 :::
@@ -162,7 +162,7 @@ Lean ifadesi `A n` kümelerinin ölçülebilir, yani olay olmasını istemez. Ma
 ::: hint exr:ps-countable-null
 1. Aralıkların toplam uzunluğu en çok $\sum_k \varepsilon 2^{-k} = \varepsilon$'dur.
 2. $n$ adımdan sonra uzunluğu $3^{-n}$ olan $2^n$ kapalı aralık kalır. Bunların birleşimine $K_n$ deyin. Her $K_n$ aralıkların sonlu bir birleşimidir, bu yüzden bir Borel kümesidir ve $K = \bigcap_n K_n$'dir. Yukarıdan sürekliliği kullanın.
-3. Noktaları 3 tabanında yazın. $K$'nin noktaları, 3 tabanındaki açılımı yalnızca 0 ve 2 rakamlarını kullananlardır. @sec:ps-beyond-finite içindeki yazı tura dizileriyle karşılaştırın.
+3. Noktaları 3 tabanında yazın. $K$'nin noktaları, 3 tabanındaki açılımı yalnızca 0 ve 2 basamaklarını kullananlardır. @sec:ps-beyond-finite içindeki yazı tura dizileriyle karşılaştırın.
 :::
 
 ::: hint exr:ps-atoms-countable

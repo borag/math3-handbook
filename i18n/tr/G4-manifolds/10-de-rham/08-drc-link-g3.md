@@ -26,7 +26,7 @@ Madde 1 doğrusal cebirdir ve her sonlu kompleks için geçerlidir. Madde 2, ifa
 
 ## Gauss-Bonnet, bir sınıfa dair ifade olarak {#sec:drc-link-g3-class link=G3}
 
-$S$, Riemann metriği verilmiş kompakt, bağlantılı ve yönlendirilmiş bir yüzey olsun ve $dA$ alan formu olsun. $K \, dA$ formu bir $2$-formdur, dolayısıyla kapalıdır. İspatsız ifade ettiğimiz @thm:drc-top-cohomology teoreminin madde 1'indeki bire birlik gereğince, sınıfı integraliyle belirlenir. $S = T^2$ için bunu @prop:drc-torus ispatlar. $\mu$, $\int_S \mu = 1$ olan herhangi bir $2$-form olsun. O zaman Gauss-Bonnet teoremi (@thm:ggb-gauss-bonnet) şunu söyler:
+$S$, Riemann metriği verilmiş kompakt, bağlantılı ve yönlendirilmiş bir yüzey olsun ve $dA$ alan formu olsun. $K \, dA$ formu bir $2$-formdur, dolayısıyla kapalıdır. İspatsız ifade ettiğimiz @thm:drc-top-cohomology teoreminin madde 1'indeki birebirlik gereğince, sınıfı integraliyle belirlenir. $S = T^2$ için bunu @prop:drc-torus ispatlar. $\mu$, $\int_S \mu = 1$ olan herhangi bir $2$-form olsun. O zaman Gauss-Bonnet teoremi (@thm:ggb-gauss-bonnet) şunu söyler:
 $$ [K \, dA] = 2\pi\chi(S) \, [\mu] \quad \text{şu uzayda: } H^2(S) . $$ {#eq:drc-gauss-bonnet-class}
 Metriği değiştirin. O zaman $K$ ve $dA$ değişir ama sınıf değişmez, çünkü integral hâlâ $2\pi\chi(S)$'dir. Bölüm 9 daha fazlasını gösterdi: yerel olarak, bir çatının bağlantı formu $\theta$ için $K \, dA = -d\theta$ olur (@eq:stk-connection-curvature). Yani $K \, dA$, çatısı olan her kümede tamdır ve sınıfı, $S$'nin tamamında bir çatı bulunmasının önündeki bir engeldir. $K \, dA / 2\pi$ sınıfı, teğet demetin Euler sınıfıdır ve integrali $\chi(S)$'dir. G9 bu tür sınıfları, bir bağlantının eğriliğinden başlayarak bütün vektör demetleri için kurar.
 

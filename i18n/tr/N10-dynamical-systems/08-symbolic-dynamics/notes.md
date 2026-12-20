@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Hadamard, 1898'de negatif eğrilikli yüzeylerin geodeziklerini inceledi [@hadamard1898]. Böyle bir yüzeyi parçalara ayırdı ve bir geodeziği, geçtiği parçaların listesiyle betimledi. Farklı geodeziklerin listeleri farklıdır ve olası listeler, komşu semboller üzerine konan kurallarla betimlenebilir. Bu, bir dinamik sistemin dizilerle ilk kodlanışıdır.
+Hadamard, 1898'de negatif eğrilikli yüzeylerin jeodeziklerini inceledi [@hadamard1898]. Böyle bir yüzeyi parçalara ayırdı ve bir geodeziği, geçtiği parçaların listesiyle betimledi. Farklı jeodeziklerin listeleri farklıdır ve olası listeler, komşu semboller üzerine konan kurallarla betimlenebilir. Bu, bir dinamik sistemin dizilerle ilk kodlanışıdır.
 
 Morse ve Hedlund yöntemi bir çalışma alanı hâline getirdi ve ona adını verdi [@morse1938]. 1938 tarihli makaleleri, sembol dizilerini kendi başlarına inceler: tekrarlayan diziler, Morse dizisi ve bir dizinin içerdiği $n$ uzunluğundaki blokların sayısı. Hedlund'un 1969 tarihli makalesi [@hedlund1969], $\Sigma_N$ üzerinde kaydırmayla değişmeli olan sürekli dönüşümleri betimler. Bunların her biri bir kayan blok kodudur ve görüntünün her sembolünü, sınırlı bir sembol penceresinden hesaplar. Parry, sonlu tipte bir alt kaydırma üzerinde en büyük entropili ölçüyü buldu. Bu ölçü bugün onun adıyla anılır [@parry1964].
 

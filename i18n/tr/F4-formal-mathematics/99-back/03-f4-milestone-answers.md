@@ -69,7 +69,7 @@ Bunlar @sec:f4-milestone-check kontrolünün cevaplarıdır. Lean cevapları kit
       omega
     ```
 
-    Demek ki çekirdek sıfır değildir ve $\mathbb{R}^3$'ten $\mathbb{R}^2$'ye hiçbir doğrusal dönüşüm bire bir değildir. (@sec:fla-rank-nullity ve @sec:fla-corollaries.)
+    Demek ki çekirdek sıfır değildir ve $\mathbb{R}^3$'ten $\mathbb{R}^2$'ye hiçbir doğrusal dönüşüm birebir değildir. (@sec:fla-rank-nullity ve @sec:fla-corollaries.)
 
 ## Büyük projeler
 

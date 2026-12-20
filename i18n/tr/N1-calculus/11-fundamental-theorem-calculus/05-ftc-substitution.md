@@ -28,7 +28,7 @@ burada son adım, @eq:ri-additivity-any-order biçimindeki toplamsallıktır.
 ::: lean thm:substitution
 :::
 
-Teorem, $g$ fonksiyonunun artan, hatta bire bir olmasını gerektirmez. $g$ yükselip geri dönerse, sağdaki integral $g$'nin iki kez kapladığı kısımda zıt işaretlerle iki kez alınır ve bu katkılar birbirini götürür. Yön kuralıyla birlikte $g(b) < g(a)$ durumuna da izin verilir.
+Teorem, $g$ fonksiyonunun artan, hatta birebir olmasını gerektirmez. $g$ yükselip geri dönerse, sağdaki integral $g$'nin iki kez kapladığı kısımda zıt işaretlerle iki kez alınır ve bu katkılar birbirini götürür. Yön kuralıyla birlikte $g(b) < g(a)$ durumuna da izin verilir.
 
 ## Resim
 

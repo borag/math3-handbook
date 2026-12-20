@@ -13,7 +13,7 @@ Bir yarı basit halkanın sonlu sayıda basit modülü vardır (@cor:ssm-ring-fi
 ::: theorem thm:artw-artin-wedderburn (Artin-Wedderburn teoremi)
 $R$ bir yarı basit halka olsun. O zaman
 $$ R \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r) $$ {#eq:artw-product}
-eşitliği, $D_1, \dots, D_r$ bölme halkaları ve $n_i \geq 1$ tam sayıları için sağlanır. Burada $r$, izomorfizmaya kadar basit sol $R$-modüllerin sayısıdır ve $(n_i, D_i)$ ikilileri sıralamaya ve $D_i$'lerin izomorfizmasına kadar tektir. Tersine, böyle her çarpım bir yarı basit halkadır.
+eşitliği, $D_1, \dots, D_r$ bölme halkaları ve $n_i \geq 1$ tam sayıları için sağlanır. Burada $r$, izomorfizma farkıyla basit sol $R$-modüllerin sayısıdır ve $(n_i, D_i)$ ikilileri sıralama ve $D_i$'lerin izomorfizması farkıyla tektir. Tersine, böyle her çarpım bir yarı basit halkadır.
 :::
 
 Buna **Artin-Wedderburn teoremi** (Artin-Wedderburn theorem) denir. @fig:artw-blocks içindeki resimde $R$'nin bir elemanı blok köşegen bir matristir ve $i$-inci bloğun elemanları $D_i$'dedir.
@@ -23,7 +23,7 @@ $M_2(D_1) \times D_2 \times M_3(D_3)$ halkası, blok köşegen $6 \times 6$ matr
 :::
 
 ::: proof
-$S_1, \dots, S_r$, izomorfizmaya kadar basit sol $R$-modülleri olsun. @cor:ssm-ring-finite gereğince ${}_R R$, basit sol ideallerin sonlu bir direkt toplamıdır ve her $S_i$ bu toplamda görünür. Toplam terimlerini türe göre gruplayın: bütün $n_i \geq 1$ olmak üzere ${}_R R \cong S_1^{n_1} \oplus \dots \oplus S_r^{n_r}$. $E_i = \operatorname{End}_R(S_i)$ olsun. @thm:ssm-schur gereğince bu bir bölme halkasıdır. @thm:lmod-end-of-r ve @thm:ssm-end-isotypic gereğince
+$S_1, \dots, S_r$, izomorfizma farkıyla basit sol $R$-modülleri olsun. @cor:ssm-ring-finite gereğince ${}_R R$, basit sol ideallerin sonlu bir direkt toplamıdır ve her $S_i$ bu toplamda görünür. Toplam terimlerini türe göre gruplayın: bütün $n_i \geq 1$ olmak üzere ${}_R R \cong S_1^{n_1} \oplus \dots \oplus S_r^{n_r}$. $E_i = \operatorname{End}_R(S_i)$ olsun. @thm:ssm-schur gereğince bu bir bölme halkasıdır. @thm:lmod-end-of-r ve @thm:ssm-end-isotypic gereğince
 $$ R^{\mathrm{op}} \cong \operatorname{End}_R({}_R R) \cong M_{n_1}(E_1) \times \dots \times M_{n_r}(E_r) . $$
 Karşıt halkaları alın ve @thm:artw-wedderburn ispatındaki gibi her çarpanda devrik alın. Bu, $D_i = E_i^{\mathrm{op}}$ ile @eq:artw-product eşitliğini verir. Ters yön @prop:ssm-matrix-ring ile gelir.
 
@@ -58,5 +58,5 @@ $\mathbb{R}$ üzerinde daha çok olanak vardır. Frobenius'un bir teoremine gör
 ::: check chk:artw-artin-wedderburn
 1. $\mathbb{C} \times M_3(\mathbb{C}) \times M_3(\mathbb{C})$ halkasının basit modüllerini, $\mathbb{C}$ üzerindeki boyutlarıyla birlikte sıralayın.
 2. Yarı basit bir $\mathbb{C}$-cebirinin boyutu $5$'tir. Bu cebir ne olabilir?
-3. İzomorfizmaya kadar tek bir basit modülü olan yarı basit halkalar hangileridir?
+3. İzomorfizma farkıyla tek bir basit modülü olan yarı basit halkalar hangileridir?
 :::

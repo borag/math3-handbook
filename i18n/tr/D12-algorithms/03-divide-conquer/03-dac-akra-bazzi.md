@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 2'deki medyanların medyanı (@alg:srt-select), yaklaşık $n/5$ anahtar üzerinde bir çağrı ve en çok yaklaşık $7n/10$ anahtar üzerinde bir çağrı yapar. Maliyeti, yuvarlamayı saymazsak $T(n) = T(n/5) + T(7n/10) + n$ eşitliğini sağlar. İki parçanın büyüklükleri farklıdır, bu yüzden ana teorem uygulanamaz. Özyineleme ağacının düzeylerinde artık tek büyüklükte düğümler yoktur ve yapraklar farklı derinliklerde bulunur. M. Akra ve L. Bazzi 1998'de bu tür bütün indirgeme bağıntıları için tek bir formül buldu [@akra1998].
+Bölüm 2'deki ortancaların ortancası (@alg:srt-select), yaklaşık $n/5$ anahtar üzerinde bir çağrı ve en çok yaklaşık $7n/10$ anahtar üzerinde bir çağrı yapar. Maliyeti, yuvarlamayı saymazsak $T(n) = T(n/5) + T(7n/10) + n$ eşitliğini sağlar. İki parçanın büyüklükleri farklıdır, bu yüzden ana teorem uygulanamaz. Özyineleme ağacının düzeylerinde artık tek büyüklükte düğümler yoktur ve yapraklar farklı derinliklerde bulunur. M. Akra ve L. Bazzi 1998'de bu tür bütün indirgeme bağıntıları için tek bir formül buldu [@akra1998].
 
 ## İndirgeme bağıntıları
 

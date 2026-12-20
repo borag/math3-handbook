@@ -14,12 +14,12 @@ $$ V_0 \xrightarrow{f_1} V_1 \xrightarrow{f_2} V_2 \to \cdots \xrightarrow{f_n} 
 dizisi için, 1'den $n - 1$'e kadar her $i$ için $\operatorname{im} f_i = \ker f_{i+1}$ ise bu diziye **tam dizi** (exact sequence) denir. $0 \to U \xrightarrow{f} V \xrightarrow{g} W \to 0$ biçimindeki bir tam diziye **kısa tam dizi** (short exact sequence) denir.
 :::
 
-Kısa bir tam dizide etiketsiz dönüşümler sıfır dönüşümüdür. $U$ noktasındaki tamlık $\ker f = 0$ olduğunu söyler, yani $f$ bire birdir. $W$ noktasındaki tamlık $\operatorname{im} g = W$ olduğunu söyler, yani $g$ örtendir. $V$ noktasındaki tamlık $\operatorname{im} f = \ker g$ olduğunu söyler. Böylece $V$, $U$'nun bir kopyası olan $f(U)$'yu içerir ve @thm:quo-first-isomorphism gereğince $V/f(U)$ bölüm uzayı $W$'nin bir kopyasıdır.
+Kısa bir tam dizide etiketsiz dönüşümler sıfır dönüşümüdür. $U$ noktasındaki tamlık $\ker f = 0$ olduğunu söyler, yani $f$ birebirdir. $W$ noktasındaki tamlık $\operatorname{im} g = W$ olduğunu söyler, yani $g$ örtendir. $V$ noktasındaki tamlık $\operatorname{im} f = \ker g$ olduğunu söyler. Böylece $V$, $U$'nun bir kopyası olan $f(U)$'yu içerir ve @thm:quo-first-isomorphism gereğince $V/f(U)$ bölüm uzayı $W$'nin bir kopyasıdır.
 
 ::: example ex:quo-ses-quotient (Bölüm dizisi)
 $V$'nin her $W$ alt uzayı için, $W$'nin $i$ içerme dönüşümü ve $q$ bölüm dönüşümü şu kısa tam diziyi verir:
 $$ 0 \to W \xrightarrow{i} V \xrightarrow{q} V/W \to 0 . $$
-Her kısa tam dizi, $U \cong f(U)$ ve $W \cong V/f(U)$ izomorfizmalarına kadar bu diziye benzer.
+Her kısa tam dizi, $U \cong f(U)$ ve $W \cong V/f(U)$ izomorfizmaları farkıyla bu diziye benzer.
 :::
 
 ::: example ex:quo-ses-derivative (Türev alma)
@@ -46,7 +46,7 @@ $0 \to U \to V \to W \to 0$ tam ve $V$ sonlu boyutlu ise $\dim V = \dim U + \dim
 :::
 
 ::: proof
-@prop:quo-split gereğince $V = f(U) \oplus s(W)$ olur. $f$ ve $s$ bire bir olduğundan boyutlar toplanır (@thm:dimension-of-sum).
+@prop:quo-split gereğince $V = f(U) \oplus s(W)$ olur. $f$ ve $s$ birebir olduğundan boyutlar toplanır (@thm:dimension-of-sum).
 :::
 
 @fig:quo-exact-bars içindeki resim, sonucu 2, 5 ve 3 uzunluğunda çubuklarla gösterir. Sonlu boyutlu uzaylardan oluşan daha uzun bir $0 \to V_1 \to \cdots \to V_n \to 0$ tam dizisi için kural $\sum_i (-1)^i \dim V_i = 0$ olur (@exr:quo-alternating-proof). Rank-sıfırlık teoremi, $0 \to \ker T \to V \to \operatorname{im} T \to 0$ durumudur.

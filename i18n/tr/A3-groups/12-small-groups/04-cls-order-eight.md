@@ -42,7 +42,7 @@ $N$ normal olduğundan $y x y^{-1}$ elemanı $N$ içindedir ve 4. mertebedendir,
 
 @lem:cos-index-two-squares uyarınca $y^2 \in N$. $y^2$ elemanı $y$ ile değişir, bu yüzden $y y^2 y^{-1} = y^2$. Ama $y$ ile eşleme $N$'nin her elemanını tersine götürür, bu yüzden $y^2 = y^{-2}$ ve $y^4 = e$ olur. $N$ içinde kendi tersine eşit olan elemanlar $e$ ve $x^2$'dir. Böylece iki durum vardır.
 
-1. *$y^2 = e$.* $x^4 = e$, $y^2 = e$ ve $y x = x^{-1} y$ kuralları, $x^m y^n$ biçimindeki herhangi iki elemanın çarpımını $x^{m'} y^{n'}$ biçiminde verir. $D_4$'ün $r$ ve $s$ elemanları da aynı üç kuralı sağlar (@prop:pres-dihedral). Bu yüzden $x^m y^n \mapsto r^m s^n$ dönüşümü çarpımları korur ve bire bir örtendir, yani $G \cong D_4$.
+1. *$y^2 = e$.* $x^4 = e$, $y^2 = e$ ve $y x = x^{-1} y$ kuralları, $x^m y^n$ biçimindeki herhangi iki elemanın çarpımını $x^{m'} y^{n'}$ biçiminde verir. $D_4$'ün $r$ ve $s$ elemanları da aynı üç kuralı sağlar (@prop:pres-dihedral). Bu yüzden $x^m y^n \mapsto r^m s^n$ dönüşümü çarpımları korur ve birebir örtendir, yani $G \cong D_4$.
 2. *$y^2 = x^2$.* Kurallar şimdi $x^4 = e$, $y^2 = x^2$ ve $y x = x^{-1} y$'dir. $Q_8$'de $i$ ve $j$ elemanları bunları sağlar: $i^4 = 1$, $j^2 = -1 = i^2$ ve $j i = -k = i^{-1} j$, çünkü $i^{-1} j = -ij = -k$. 1. durumdaki gibi $x^m y^n \mapsto i^m j^n$ bir izomorfizmadır ve $G \cong Q_8$.
 :::
 

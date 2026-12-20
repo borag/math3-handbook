@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Aritmetiğin temel teoremi (@thm:fundamental-theorem-arithmetic) iki kısımdan oluşur: $n \geq 2$ olan her tam sayı asalların çarpımıdır ve bu çarpım sıraya kadar tektir. Bir tamlık bölgesinde “sıraya kadar”, “sıraya ve ilişkili elemanlara kadar” olur, çünkü $6 = 2 \cdot 3 = (-2)(-3)$.
+Aritmetiğin temel teoremi (@thm:fundamental-theorem-arithmetic) iki kısımdan oluşur: $n \geq 2$ olan her tam sayı asalların çarpımıdır ve bu çarpım sıra farkıyla tektir. Bir tamlık bölgesinde “sıra farkıyla”, “sıra ve ilişkili eleman farkıyla” olur, çünkü $6 = 2 \cdot 3 = (-2)(-3)$.
 
 ## Tanım
 
@@ -21,7 +21,7 @@ $\mathbb{Z}$, F1 gereğince bir UFD'dir ve $F[x]$, @prop:minp-unique-factorizati
 
 Bir UFD'de ilişkili çarpanları toplayın. @ex:ufd-associates içindeki gibi, ilişkili elemanların her sınıfından bir indirgenemez eleman seçin. O zaman sıfırdan farklı her $a$ için
 $$ a = u \, p_1^{e_1} p_2^{e_2} \cdots p_k^{e_k} $$
-yazılır. Burada $u$ bir tersinir elemandır, $p_j$ seçilmiş farklı indirgenemez elemanlardır ve $e_j \geq 1$ üslerdir. Bu biçim, çarpanların sırasına kadar tektir.
+yazılır. Burada $u$ bir tersinir elemandır, $p_j$ seçilmiş farklı indirgenemez elemanlardır ve $e_j \geq 1$ üslerdir. Bu biçim, çarpanların sırası farkıyla tektir.
 
 ## İndirgenemez elemanlar asaldır
 

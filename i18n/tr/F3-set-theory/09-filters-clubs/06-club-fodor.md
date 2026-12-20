@@ -15,7 +15,7 @@ $S \subseteq \kappa$ olsun. $\alpha > 0$ olan her $\alpha \in S$ için $f(\alpha
 ::: lean def:club-regressive
 :::
 
-Örneğin $\omega_1$ altındaki limit ordinaller üzerinde, $\omega \cdot \beta + \omega$ ordinalini $\beta$'ya, diğer her limiti $0$'a gönderen dönüşüm regresiftir. $\omega$ üzerinde, pozitif sayılarda $n \mapsto n - 1$ dönüşümü regresiftir ve bire birdir. Sonraki teorem şunu söyler: düzenli sayılamaz bir kardinalin durağan bir alt kümesi üzerinde hiçbir regresif fonksiyon bire bir değildir, hatta çok daha fazlası doğrudur.
+Örneğin $\omega_1$ altındaki limit ordinaller üzerinde, $\omega \cdot \beta + \omega$ ordinalini $\beta$'ya, diğer her limiti $0$'a gönderen dönüşüm regresiftir. $\omega$ üzerinde, pozitif sayılarda $n \mapsto n - 1$ dönüşümü regresiftir ve birebirdir. Sonraki teorem şunu söyler: düzenli sayılamaz bir kardinalin durağan bir alt kümesi üzerinde hiçbir regresif fonksiyon birebir değildir, hatta çok daha fazlası doğrudur.
 
 ::: theorem thm:club-fodor (Fodor lemması)
 $\kappa$ düzenli sayılamaz bir kardinal, $S \subseteq \kappa$ durağan bir küme ve $f : S \to \kappa$ regresif bir fonksiyon olsun. O zaman $\{\alpha \in S : f(\alpha) = \gamma\}$ kümesi durağan olacak şekilde bir $\gamma < \kappa$ vardır.
@@ -35,7 +35,7 @@ Bu teoreme **Fodor lemması** (Fodor's lemma) ya da *bastırma lemması* deriz.
 *$\omega_1$ üzerindeki sonuçlar.* Durağan bir küme sınırsızdır (@exr:club-stationary-unbounded) ve $\omega_1$'in sınırsız bir alt kümesi sayılamazdır. Bu yüzden Fodor lemması şu önermeleri verir.
 
 1. $f$, sıfırdan farklı sayılabilir limit ordinaller üzerinde regresif bir fonksiyon ise, $f$ bir $\gamma$ değerini sayılamaz bir küme üzerinde alır.
-2. $\omega_1$'in durağan bir alt kümesi üzerindeki hiçbir regresif fonksiyon bire bir değildir.
+2. $\omega_1$'in durağan bir alt kümesi üzerindeki hiçbir regresif fonksiyon birebir değildir.
 3. $S \subseteq \omega_1$ durağan olsun ve her $S_\gamma \subseteq \{\alpha : \alpha > \gamma\}$ olmak üzere $S = \bigcup_{\gamma < \omega_1} S_\gamma$ olsun. O zaman bir $S_\gamma$ durağandır. $\alpha \in S$ için $f(\alpha)$, $\alpha \in S_\gamma$ olacak şekildeki en küçük $\gamma$ olsun ve teoremi $f$'ye uygulayın.
 
 Örneğin sıfırdan farklı her sayılabilir limit $\alpha$ için $f(\alpha) < \alpha$ olacak şekilde bir ordinal seçin. Nasıl seçerseniz seçin, sayılamaz çoklukta $\alpha$ aynı $f(\alpha)$ değerini alır. Bunu sayılabilir durumla karşılaştırın: her $n > 0$ kendi $n - 1$ değerini alabilir.

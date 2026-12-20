@@ -12,7 +12,7 @@ Bradley Efron, bootstrap yöntemini 1979'da “Bootstrap methods: another look a
 
 Jackknife daha eskidir. Quenouille, yanlılığın bir gözlemi dışarıda bırakarak kestirimini getirdi ve 1956'da bunu $\frac{1}{n^2}$ mertebesindeki yanlılığı da ortadan kaldıracak biçimde genişletti [@quenouille1956]. Tukey 1958'de aynı hesapların bir standart hatayı da kestirdiğini gördü ve yöntemi, birçok iş için kaba ama elverişli bir araç anlamına gelen jackknife diye adlandırdı [@efron2016, Kısım 10.6].
 
-Kuram hızla ardından geldi. 1981'de Bickel ve Freedman, bootstrap'in t-istatistikleri, ampirik ve kantil süreçleri ve von Mises fonksiyonelleri gibi birçok istatistik için asimptotik olarak geçerli olduğunu ispatladı ve karşı örnekler verdi [@bickel1981]. @thm:boot-mean-consistent onların en basit sonucudur, @thm:boot-max-fails ise aynı türden bir karşı örnektir.
+Teori hızla ardından geldi. 1981'de Bickel ve Freedman, bootstrap'in t-istatistikleri, ampirik ve kantil süreçleri ve von Mises fonksiyonelleri gibi birçok istatistik için asimptotik olarak geçerli olduğunu ispatladı ve karşı örnekler verdi [@bickel1981]. @thm:boot-mean-consistent onların en basit sonucudur, @thm:boot-max-fails ise aynı türden bir karşı örnektir.
 
 ## Buradan nereye
 

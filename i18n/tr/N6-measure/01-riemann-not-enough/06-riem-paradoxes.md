@@ -24,7 +24,7 @@ ikincisi de aynı biçimde elde edilir. Grup dört parçaya kesilip iki parças�
 
 ## Paradoksal kümeler
 
-Aynı örüntü, bir grubun etki ettiği her kümede görülebilir. $X$ bir küme, $G$ de $X$ üzerinde bire bir örten fonksiyonlardan oluşan bir grup olsun. Yani $G$, her elemanının tersini ve herhangi ikisinin bileşkesini içeren bir bire bir örten fonksiyonlar kümesidir.
+Aynı örüntü, bir grubun etki ettiği her kümede görülebilir. $X$ bir küme, $G$ de $X$ üzerinde birebir örten fonksiyonlardan oluşan bir grup olsun. Yani $G$, her elemanının tersini ve herhangi ikisinin bileşkesini içeren bir birebir örten fonksiyonlar kümesidir.
 
 ::: definition def:riem-paradoxical (Paradoksal ayrışım)
 Aşağıdaki eşitliği sağlayan ayrık $A_1, \dots, A_n, B_1, \dots, B_k \subseteq E$ kümeleri ve $g_1, \dots, g_n, h_1, \dots, h_k \in G$ dönüşümleri varsa, $E \subseteq X$ kümesinin $G$ altında bir **paradoksal ayrışım**ı (paradoxical decomposition) vardır:

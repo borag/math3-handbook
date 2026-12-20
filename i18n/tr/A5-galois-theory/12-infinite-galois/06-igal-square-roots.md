@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Son örnek, kapalı alt grupların tüm alt gruplardan ne kadar farklı olabileceğini gösterir. $\mathbb{Q}$ cismine tüm asalların karekökleri eklenir. Galois grubu, sayılabilir sonsuz çoklukta $\mathbb{Z}/2$ kopyasının çarpımıdır. Bu grubun indeksi 2 olan yalnızca sayılabilir çoklukta kapalı alt grubu vardır, her ikinci dereceden cisim için bir tane. Ama indeksi 2 olan alt gruplar toplamda sayılamaz çokluktadır.
+Son örnek, kapalı alt grupların tüm alt gruplardan ne kadar farklı olabileceğini gösterir. $\mathbb{Q}$ cismine tüm asalların karekökleri eklenir. Galois grubu, sayılabilir sonsuz çoklukta $\mathbb{Z}/2$ kopyasının çarpımıdır. Bu grubun indeksi 2 olan yalnızca sayılabilir çoklukta kapalı alt grubu vardır, her kuadratik cisim için bir tane. Ama indeksi 2 olan alt gruplar toplamda sayılamaz çokluktadır.
 
 ## İşaretler grubu
 

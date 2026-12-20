@@ -32,7 +32,7 @@ $I_i$ modülünde $r_i e_i$ dışındaki her terim $0$'dır ve $r_i e_i \equiv r
 
 Bütün işi $e_i$ elemanları yapar. $I = I_1 \cdots I_k$ modülündeki sınıfları, $R/I$ içinde şunları sağlar:
 $$ e_i^2 = e_i, \qquad e_i e_j = 0 \text{ şu durumda: } i \neq j, \qquad e_1 + e_2 + \dots + e_k = 1 $$ {#eq:rcrt-idempotents}
-Her eşitlik, @eq:rcrt-ei gereğince her $I_j$ modülünde geçerlidir. $\varphi$, $R/I$ üzerinde bire bir bir dönüşüm doğurduğu için eşitlik $I$ modülünde de geçerlidir. Demek ki $e_i$ elemanları, $R/I$ içinde idempotent elemanlardır (@def:rng-idempotent). $\mathbb{Z}/15$ içinde bunlar, @fig:rcrt-opening içindeki $10$ ve $6$ sayılarıdır.
+Her eşitlik, @eq:rcrt-ei gereğince her $I_j$ modülünde geçerlidir. $\varphi$, $R/I$ üzerinde birebir bir dönüşüm doğurduğu için eşitlik $I$ modülünde de geçerlidir. Demek ki $e_i$ elemanları, $R/I$ içinde idempotent elemanlardır (@def:rng-idempotent). $\mathbb{Z}/15$ içinde bunlar, @fig:rcrt-opening içindeki $10$ ve $6$ sayılarıdır.
 
 İzomorfizma onların görüntülerini sabitlediği için $e_i$ elemanları $I$ modülünde tektir. $R$ içindeki $a_i$ ve $e_i$ elemanları tek değildir ama her seçim işe yarar.
 
@@ -114,7 +114,7 @@ $I + J = R$ koşulu olmadan dönüşüm örten olmayabilir. @fig:rcrt-not-coprim
 Aralarında asal olmayan $I = J = 2\mathbb{Z}$ idealleri için $\mathbb{Z}/4 \to \mathbb{Z}/2 \times \mathbb{Z}/2$, $k \mapsto (k \bmod 2, k \bmod 2)$ dönüşümü. $0$ ve $2$ sınıfları $(0, 0)$'a, $1$ ve $3$ sınıfları $(1, 1)$'e gider. $(0, 1)$ ve $(1, 0)$ hücrelerine hiçbir şey gelmez.
 :::
 
-Dönüşüm ne bire birdir ne de örten. Başka hiçbir dönüşüm de yardım etmez: iki halka izomorf değildir. $\mathbb{Z}/2 \times \mathbb{Z}/2$ içinde her $y$ elemanı için $y + y = 0$ olur, oysa $\mathbb{Z}/4$ içinde $1$ elemanı için $1 + 1 = 2 \neq 0$. @exr:rcrt-needs-coprime, $R/(I \cap J) \to R/I \times R/J$ dönüşümünün yalnızca $I + J = R$ ise örten olduğunu gösterir.
+Dönüşüm ne birebirdir ne de örten. Başka hiçbir dönüşüm de yardım etmez: iki halka izomorf değildir. $\mathbb{Z}/2 \times \mathbb{Z}/2$ içinde her $y$ elemanı için $y + y = 0$ olur, oysa $\mathbb{Z}/4$ içinde $1$ elemanı için $1 + 1 = 2 \neq 0$. @exr:rcrt-needs-coprime, $R/(I \cap J) \to R/I \times R/J$ dönüşümünün yalnızca $I + J = R$ ise örten olduğunu gösterir.
 
 ::: pitfall pit:rcrt-same-order (Eşit büyüklük yetmez)
 $\mathbb{Z}/4$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2$ halkalarının her birinde dört eleman vardır ve izomorf değildirler. Teorem aralarında asal idealler ister. Tam sayılar için $\mathbb{Z}/mn \cong \mathbb{Z}/m \times \mathbb{Z}/n$ ancak ve ancak $\gcd(m, n) = 1$ ise geçerlidir. Aksi hâlde toplamsal gruplar bile farklıdır, çünkü $\mathbb{Z}/mn$ devirlidir ve $\mathbb{Z}/m \times \mathbb{Z}/n$ devirli değildir.

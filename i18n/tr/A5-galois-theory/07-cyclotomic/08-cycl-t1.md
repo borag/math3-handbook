@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## T1'de Gauss toplamları ve karşılıklılık {#sec:cycl-link-t1 link=T1}
 
-Bu kısım bölümü sayılar teorisi cildine bağlar ve kitabın geri kalanı ona bağlı değildir. T1, Bölüm 4, [[quadratic-reciprocity|karesel karşılıklılık yasasını]] (@thm:rcp-reciprocity) bir [[gauss-sum|Gauss toplamı]] (@def:rcp-gauss-sum) ile ispatlar. Bu bölümden bakıldığında, bu ispat $\mathbb{Q}(\zeta_p)$ cisminde yapılan bir hesaptır.
+Bu kısım bölümü sayı teorisi cildine bağlar ve kitabın geri kalanı ona bağlı değildir. T1, Bölüm 4, [[quadratic-reciprocity|karesel karşılıklılık yasasını]] (@thm:rcp-reciprocity) bir [[gauss-sum|Gauss toplamı]] (@def:rcp-gauss-sum) ile ispatlar. Bu bölümden bakıldığında, bu ispat $\mathbb{Q}(\zeta_p)$ cisminde yapılan bir hesaptır.
 
 Tek bir $p$ asalı için T1'deki [[legendre-symbol|Legendre sembolü]] $\left(\frac{a}{p}\right)$, @sec:cycl-quadratic kısmındaki $\chi$ homomorfizmasıdır. Dolayısıyla $g = \sum_a \left(\frac{a}{p}\right)\zeta_p^a$ Gauss toplamı, @prop:cycl-quadratic-subfield önermesindeki $\tau = \eta_0 - \eta_1$ sayısıdır. T1, $g^2 = \left(\frac{-1}{p}\right)p$ eşitliğini (@thm:rcp-gauss-sum-square) $x^p - 1$ modülünde polinomlarla ispatlar. Burada aynı özdeşlik, $\mathbb{Q}(\sqrt{p^*})$ cisminin $\mathbb{Q}(\zeta_p)$ cisminin ikinci dereceden alt cismi olduğunu söyler.
 

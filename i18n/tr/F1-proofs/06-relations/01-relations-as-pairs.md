@@ -62,7 +62,7 @@ $$ R^{-1} = \{(b, a) \in B \times A : (a, b) \in R\} . $$
 Yani $b \mathrel{R^{-1}} a$, $a \mathrel{R} b$ demektir. $\mathbb{R}$ üzerinde $<$ bağıntısının tersi $>$'dir. “$a$, $b$'yi böler” bağıntısının tersi “$b$, $a$'nın katıdır” bağıntısıdır. “$p$, $\ell$ dilini konuşur” bağıntısının tersi “$\ell$ dili $p$ tarafından konuşulur” bağıntısıdır. Yönlü çizgede her oku ters çevirirseniz $R^{-1}$'i, tabloda satırlarla sütunları değiştirirseniz yine $R^{-1}$'i elde edersiniz.
 :::
 
-Her bağıntının bir ters bağıntısı vardır ama bir fonksiyonun ters fonksiyonu yalnızca fonksiyon bire bir örten olduğunda vardır (@thm:bijective-iff-inverse). Bir fonksiyonun grafiğinin ters bağıntısı her zaman bir bağıntıdır ama çoğu zaman bir fonksiyonun grafiği değildir.
+Her bağıntının bir ters bağıntısı vardır ama bir fonksiyonun ters fonksiyonu yalnızca fonksiyon birebir örten olduğunda vardır (@thm:bijective-iff-inverse). Bir fonksiyonun grafiğinin ters bağıntısı her zaman bir bağıntıdır ama çoğu zaman bir fonksiyonun grafiği değildir.
 
 ::: check chk:rel-pairs
 1. $A = \{1, 2, 3\}$ olsun ve $a \mathrel{R} b$, $a < b$ anlamına gelsin. $R$'yi ikililerin kümesi olarak yazın. $A \times A$'nın kaç ikilisi vardır ve bunlardan kaçı $R$'dedir?

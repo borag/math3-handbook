@@ -56,7 +56,7 @@ reviewed_by: ""
 1. Sonuçlar $6^3 = 216$ üçlüdür. Bunların $6 \cdot 5 \cdot 4 = 120$ tanesinde üç farklı sayı çıkar, bu yüzden olasılık $5/9$'dur.
 2. Sonuçlar $\binom{52}{5}$ eldir. 4 astan 2'sini ve öteki 48 karttan 3'ünü seçin: $\binom{4}{2} \binom{48}{3} / \binom{52}{5} = 103\,776 / 2\,598\,960 \approx 0.040$.
 3. Sonuçlar $3^6 = 729$ kelimedir. @thm:multinomial-count gereğince $6!/(2!\,2!\,2!) = 90$ kelime her harfi iki kez kullanır, bu yüzden olasılık $90/729 = 10/81$'dir.
-4. 1 ve 2 değerlerini değiş tokuş etmek, 1'in 2'den önce geldiği permütasyonlarla 2'nin 1'den önce geldiği permütasyonlar arasında bir bire bir eşlemedir. Bu yüzden olasılık $1/2$'dir.
+4. 1 ve 2 değerlerini değiş tokuş etmek, 1'in 2'den önce geldiği permütasyonlarla 2'nin 1'den önce geldiği permütasyonlar arasında bir birebir eşlemedir. Bu yüzden olasılık $1/2$'dir.
 :::
 
 ::: solution exr:dp-dice-events

@@ -118,7 +118,7 @@ $K$, $1 + 1 \neq 0$ olan bir cisim olsun ve $L/K$, derecesi 2 olan bir genişlem
 ::: exercise exr:fext-kronecker {level=4 source=kronecker1887}
 Kronecker, indirgenemez bir $m$ polinomunun köküyle, bu kök $K[x]/(m)$ içinde $x$'in sınıfıymış gibi hesap yaptı ve kökün hangi karmaşık sayı olduğunu hiç seçmedi. $L_0 = \mathbb{Q}[x]/(x^3 - 2)$ olsun ve $t$, $x$'in sınıfı olsun.
 
-1. $t \mapsto \sqrt[3]{2}$, $t \mapsto \omega\sqrt[3]{2}$ ve $t \mapsto \omega^2\sqrt[3]{2}$ atamalarının $L_0 \to \mathbb{C}$ yönünde üç bire bir homomorfizma tanımladığını ve başka böyle bir homomorfizma olmadığını gösterin.
+1. $t \mapsto \sqrt[3]{2}$, $t \mapsto \omega\sqrt[3]{2}$ ve $t \mapsto \omega^2\sqrt[3]{2}$ atamalarının $L_0 \to \mathbb{C}$ yönünde üç birebir homomorfizma tanımladığını ve başka böyle bir homomorfizma olmadığını gösterin.
 2. Buradan, $\mathbb{Q}(\omega^k\sqrt[3]{2})$ biçimindeki üç cismin, yalnızca biri $\mathbb{R}$ içinde olduğu hâlde, izomorf olduğunu çıkarın.
 3. $x^2 + x + 1$ polinomunun $L_0$ içinde kökü olmadığını yalnızca dereceleri kullanarak gösterin. Kronecker'in, $x^3 - 2$ polinomunun bütün köklerini içeren bir cisme ulaşma yolu, $x^2 + x + 1$ polinomunun bir kökünü $L_0$ cismine aynı biçimde eklemektir. Sonucun $\mathbb{Q}$ üzerinde derecesinin 6 olduğunu gösterin.
 :::

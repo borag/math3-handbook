@@ -94,7 +94,7 @@ Diyet probleminde iki aşamalı yöntem. Birinci aşama orijinden $(0, 2)$'ye, $
 
 Şimdi Bölüm 1'deki bütçeyi diyet problemine dördüncü satır olarak ekleyin: $3x_1 + 2x_2 + s_4 = 6$. Birinci aşama üç pivottan sonra $w^* = 1$ ile biter ve çarpanları şunu verir:
 $$ u = (-1, -1, 0, 1) , \qquad A^{\mathsf T} u = (0, 0, 1, 1, 0, 1) \ge 0 , \qquad \langle b, u \rangle = -4 - 3 + 6 = -1 . $$
-Bunlar, satır işaretleri dışında, @sec:cvxs-farkas kısmındaki sertifikanın çarpanlarıdır. Bir kez daha şunu söylerler: ilk iki gereksinim $3x_1 + 2x_2 \ge 7$ olmasını zorlar, oysa bütçe en çok $6$'ya izin verir. `TestBudgetInfeasible` testi sertifikayı kontrol eder.
+Bunlar, satır işaretleri farkıyla, @sec:cvxs-farkas kısmındaki sertifikanın çarpanlarıdır. Bir kez daha şunu söylerler: ilk iki gereksinim $3x_1 + 2x_2 \ge 7$ olmasını zorlar, oysa bütçe en çok $6$'ya izin verir. `TestBudgetInfeasible` testi sertifikayı kontrol eder.
 
 ::: corollary cor:lpsx-three-outcomes (Her doğrusal program karara bağlanır)
 Bland kuralıyla iki aşamalı yöntem, @eq:lpsx-standard biçimindeki her problemde sonlu sayıda pivottan sonra durur. Üç yoldan tek biriyle biter: $P$'nin boş olduğunu gösteren bir sertifikayla, $P$ içinde maliyetin $-\infty$'a ıraksadığı bir ışınla ya da optimal bir temel olurlu çözümle.

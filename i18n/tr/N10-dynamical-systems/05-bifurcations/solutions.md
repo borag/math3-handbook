@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bif-neimark-sacker
-1. Dönüşüm $2\pi/5$ kadar döndürür ve yarıçapı $1 + \mu$ ile çarpar. $\mu < 0$ için bütün yörüngeler $0$'a yakınsar, $\mu > 0$ için sonsuza ıraksar, $\mu = 0$ için $0$ merkezli her çember değişmezdir. $\mu \ne 0$ için izole bir değişmez eğri yoktur: kübik katsayı $d = 0$'dır ve @thm:bif-neimark-sacker uygulanamaz.
+1. Dönüşüm $2\pi/5$ kadar döndürür ve yarıçapı $1 + \mu$ ile çarpar. $\mu < 0$ için bütün yörüngeler $0$'a yakınsar, $\mu > 0$ için sonsuza ıraksar, $\mu = 0$ için $0$ merkezli her çember değişmezdir. $\mu \ne 0$ için yalıtılmış bir değişmez eğri yoktur: kübik katsayı $d = 0$'dır ve @thm:bif-neimark-sacker uygulanamaz.
 2. $\lambda_0 = i$ için $\lambda_0^4 = 1$ olur, bu yüzden @eq:bif-strong-resonance koşulu $k = 4$ için sağlanmaz.
 3. $1 - 4(\mu - 1)$ diskriminantı $\mu > \frac54$ için negatiftir. $\mu = 2.1$'de modül $\sqrt{\mu - 1} = \sqrt{1.1} = 1.0488$'dir.
 :::
@@ -159,7 +159,7 @@ $d < 0$ ve küçük $\beta > 0$ olmak üzere kesilmiş normal biçim $r \mapsto 
 :::
 
 ::: solution exr:bif-continuation
-1. Sabit noktalar $\mu - x^2 = x$ denklemini sağlar, yani $\mu = x^2 + x$. Bir katlanma, $\mu$ doğrultusunda bir dönüm noktasıdır: $d\mu/dx = 2x + 1 = 0$ denklemi $x = -\frac12$, $\mu = -\frac14$'te sağlanır. Çarpan $-2x$'tir ve $x = \frac12$, $\mu = \frac34$'te $-1$ olur: bir flip.
+1. Sabit noktalar $\mu - x^2 = x$ denklemini sağlar, yani $\mu = x^2 + x$. Bir katlanma, $\mu$ yönünde bir dönüm noktasıdır: $d\mu/dx = 2x + 1 = 0$ denklemi $x = -\frac12$, $\mu = -\frac14$'te sağlanır. Çarpan $-2x$'tir ve $x = \frac12$, $\mu = \frac34$'te $-1$ olur: bir flip.
 2. $(0, 0)$'dan $0.02$ adımla artan $\mu$ yönünde başlatılınca program $\mu = 0.75$, $x = 0.5$'te $10^{-8}$ hassasiyetle bir flip bildirir. Hesaplanan her nokta $10^{-10}$ hassasiyetle $\mu = x^2 + x$ üzerindedir. Öbür yönde $\mu = -0.25$, $x = -0.5$'te bir katlanma bildirir. `TestQuadraticFamily` testi bu değerleri kontrol eder.
 3. $\mu = 1$'de sabit noktalar $x = \frac12 (-1 \pm \sqrt5)$, yani $0.618$ ve $-1.618$'dir ve çarpanları $-1.236$ ve $3.236$'dır. İkisi de iter. Dal, $x = -1.618$'e ancak katlanmayı geçtikten sonra ulaşır.
 :::

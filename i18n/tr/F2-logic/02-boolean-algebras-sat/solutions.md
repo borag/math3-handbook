@@ -126,7 +126,7 @@ $[\varphi] \neq 0$ olsun, yani bir $v$, $\varphi$'yi sağlasın ve $p$, $\varphi
 ::: solution exr:bool-stone-ideals
 1. $aa = a$ olan bir halkada $a \vee b = a \oplus b \oplus ab$ olur ve $b \leq a$, $b = ab$ demektir. Dolayısıyla bir ideal, $a, b \in I$ için $a \vee b$'yi, $b \leq a \in I$ için $b = ba$'yı içerir. Tersine, üç özelliği taşıyan bir küme $ab \leq a$'yı, $a \oplus b \leq a \vee b$'yi ve $-a = a$'yı içerir.
 2. Tümleyen almak $\leq$ ilişkisini tersine çevirir ve $\vee$ ile $\wedge$'yı değiştirir (@prop:bool-laws), dolayısıyla $I$'nın üç özelliği $\{a' : a \in I\}$ için bir filtrenin üç özelliği olur ve ancak ve ancak filtre öz ise $I \neq B$ olur. Eşleme $\subseteq$ ilişkisini korur, dolayısıyla maksimal öz idealler maksimal öz filtrelerle eşleşir.
-3. $a$'yı, $a$'yı içermeyen maksimal ideallerin kümesine götüren eşleme, maksimal ideallerin kümesinin kuvvet kümesine bire bir bir homomorfizmadır.
+3. $a$'yı, $a$'yı içermeyen maksimal ideallerin kümesine götüren eşleme, maksimal ideallerin kümesinin kuvvet kümesine birebir bir homomorfizmadır.
 :::
 
 ::: solution exr:bool-shannon

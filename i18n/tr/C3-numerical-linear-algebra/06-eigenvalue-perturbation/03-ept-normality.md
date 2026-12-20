@@ -20,7 +20,7 @@ Normal bir matris için $V$ üniter olabilir ve $A + E$ matrisinin her özdeğer
 Satırları $(1, 1, 0)$, $(0, 2, 1)$ ve $(0, 0, 3)$ olan $A$ matrisi, $\kappa(V) = 3.78$ ve özdeğerleri (siyah). Gri noktalar, $\lVert E \rVert = 0.1$ olan 200 rastgele karmaşık $E$ için $A + E$ matrisinin özdeğerleridir. Bunlar, yarıçapı $0.378$ olan Bauer-Fike dairelerinin (kesikli) içindedir. Renkli çemberler, bir $E_0$ için $V^{-1} (A + E_0) V$ matrisinin Gershgorin daireleridir. Yarıçapları $0.066$, $0.164$ ve $0.205$ olup her biri $A + E_0$ matrisinin bir özdeğerini içerir.
 :::
 
-Gershgorin teoremini (@thm:man-gershgorin) $V^{-1} (A + E) V = \Lambda + V^{-1} E V$ matrisine uygulamak, merkezleri $\lambda_i$ değerlerinin yakınında olan daireler verir. Bu daireler ayrık olduğunda her biri tek bir özdeğer içerir, dolayısıyla özdeğerler bire bir eşleştirilebilir (@exr:ept-gershgorin).
+Gershgorin teoremini (@thm:man-gershgorin) $V^{-1} (A + E) V = \Lambda + V^{-1} E V$ matrisine uygulamak, merkezleri $\lambda_i$ değerlerinin yakınında olan daireler verir. Bu daireler ayrık olduğunda her biri tek bir özdeğer içerir, dolayısıyla özdeğerler birebir eşleştirilebilir (@exr:ept-gershgorin).
 
 ## Normallikten sapma
 

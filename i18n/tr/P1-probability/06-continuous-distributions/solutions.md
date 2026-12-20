@@ -104,7 +104,7 @@ $$ sx - \frac{(x - \mu)^2}{2\sigma^2} = -\frac{(x - \mu - s\sigma^2)^2}{2\sigma^
 ::: solution exr:cl-normalcdf-compute
 1. Paketin `TestErrorTable` testi, `go test -v` ile @sec:cl-normal kısmındaki tabloyu yazdırır. Ayrıca $n = 8$'den itibaren $n$'nin her ikiye katlanmasının hatayı 12 ile 20 arasında bir çarpanla böldüğünü kontrol eder.
 2. Hatanın $10^{-10}$'un altında kaldığı en küçük çift $n$, 138'dir. Sınır ancak $n = 358$'den itibaren $10^{-10}$'un altındadır. $(358/138)^4 \approx 45$ oranı, sınırın hatayı ne kadar fazla tahmin ettiğini gösterir; $n = 64$ için $9.6 \cdot 10^{-8}$ ile $2.1 \cdot 10^{-9}$ karşılaştırması da bunu gösterir.
-3. $x = 5$ için `1 - Phi(5, 64)` değeri $2.86685 \cdot 10^{-7}$, `PhiErf(-5)` değeri $2.86652 \cdot 10^{-7}$ verir. Simpson kuralının küçük hatası kuyruğa göre büyüktür. $x = 10$ için `1 - Phi(10, 64)` değeri $2.2 \cdot 10^{-16}$ verir, gerçek değer ise $7.62 \cdot 10^{-24}$'tür. 1'in yakınında bir `float64` yaklaşık $10^{-16}$ aralığına sahiptir, bu yüzden fark kuyruğun bütün rakamlarını kaybeder.
+3. $x = 5$ için `1 - Phi(5, 64)` değeri $2.86685 \cdot 10^{-7}$, `PhiErf(-5)` değeri $2.86652 \cdot 10^{-7}$ verir. Simpson kuralının küçük hatası kuyruğa göre büyüktür. $x = 10$ için `1 - Phi(10, 64)` değeri $2.2 \cdot 10^{-16}$ verir, gerçek değer ise $7.62 \cdot 10^{-24}$'tür. 1'in yakınında bir `float64` yaklaşık $10^{-16}$ aralığına sahiptir, bu yüzden fark kuyruğun bütün basamaklarını kaybeder.
 :::
 
 ::: solution exr:cl-lean-normal-integrates

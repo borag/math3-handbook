@@ -16,7 +16,7 @@ Albert Girard genel kuralı 1629'da, Invention nouvelle en l'algèbre adlı kıs
 
 ## Buradan nereye
 
-@exr:vieta-cubic, 3. dereceden bir denklem için formülleri gösterir. $n$. derece için katsayılar, işaret hariç, köklerin birer, ikişer, $n$'ye kadar birlikte alınan çarpımlarının toplamlarıdır. S23, karmaşık sayıları ekler. Karmaşık sayılarla her ikinci dereceden denklemin, $D < 0$ olduğunda da, iki kökü vardır ve Vieta formülleri $D \ge 0$ koşulu olmadan geçerlidir. Yüksek cebir, köklerin her simetrik polinomunun katsayıların bir polinomu olduğunu ispatlar.
+@exr:vieta-cubic, 3. dereceden bir denklem için formülleri gösterir. $n$. derece için katsayılar, işaret farkıyla, köklerin birer, ikişer, $n$'ye kadar birlikte alınan çarpımlarının toplamlarıdır. S23, karmaşık sayıları ekler. Karmaşık sayılarla her ikinci dereceden denklemin, $D < 0$ olduğunda da, iki kökü vardır ve Vieta formülleri $D \ge 0$ koşulu olmadan geçerlidir. Yüksek cebir, köklerin her simetrik polinomunun katsayıların bir polinomu olduğunu ispatlar.
 
 Bölüm 12, $x + y = 5$, $xy = 6$ gibi sistemleri çözmek için @prop:vieta-converse önermesini kullanır (@sec:sys-symmetric) ve teğet doğruları bulmak için çift katlı kökten yararlanır (@sec:sys-tangent).
 

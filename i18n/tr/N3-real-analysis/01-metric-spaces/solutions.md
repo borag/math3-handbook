@@ -55,7 +55,7 @@ Böylece $d_E(\mathtt{abc}, \mathtt{ca}) = 3$.
 :::
 
 ::: answer chk:ms-isometries
-1. Hayır: $|2x - 2y| = 2|x - y|$. İkinci dönüşüm de bir izometrik gömme değildir, çünkü bire bir değildir: $0$ ve $2\pi$ aynı görüntüye sahiptir.
+1. Hayır: $|2x - 2y| = 2|x - y|$. İkinci dönüşüm de bir izometrik gömme değildir, çünkü birebir değildir: $0$ ve $2\pi$ aynı görüntüye sahiptir.
 2. Çarpanlardaki uzaklıklar $a = 3$ ve $b = d_H(\mathtt{000}, \mathtt{110}) = 2$'dir. Böylece $d_1 = 5$, $d_2 = \sqrt{13}$ ve $d_\infty = 3$.
 3. @eq:ms-plane-comparison gereğince $d_2 \le d_1$, bu yüzden $c = 1$ işe yarar. @lem:ms-cauchy-schwarz-sums gereğince $|s| + |t| \le \sqrt 2 \sqrt{s^2 + t^2}$, bu yüzden $C = \sqrt 2$ işe yarar. $(0, 0)$ ve $(1, 1)$ noktaları için $d_1 = 2 = \sqrt 2 \, d_2$, bu yüzden daha küçük bir $C$ işe yaramaz.
 :::
@@ -63,11 +63,11 @@ Böylece $d_E(\mathtt{abc}, \mathtt{ca}) = 3$.
 ## Alıştırmalar
 
 ::: solution exr:ms-axioms-practice
-1. $x \mapsto x^3$ bire bir olduğu için @ex:ms-metric-from-injection gereğince bir metriktir.
+1. $x \mapsto x^3$ birebir olduğu için @ex:ms-metric-from-injection gereğince bir metriktir.
 2. Metrik değildir: $1 \ne \tfrac12$ olduğu hâlde $d(1, \tfrac12) = 0$. Simetri de sağlanmaz: $d(1, 0) = 1$ ve $d(0, 1) = 2$.
 3. Bir metriktir. Pozitiflik ve simetri doğrudan görülür. Üçgen eşitsizliği için, $a, b \ge 0$ olduğunda $\sqrt{a + b} \le \sqrt a + \sqrt b$ olur, çünkü sağ tarafın karesi $a + b + 2\sqrt{ab}$'dir. Böylece $\sqrt{|x - z|} \le \sqrt{|x - y| + |y - z|} \le \sqrt{|x - y|} + \sqrt{|y - z|}$.
 4. Metrik değildir: iki farklı nokta için $d((0, 0), (0, 1)) = 0$.
-5. $|\log(x/y)| = |\log x - \log y|$ ve $\log$ bire bir olduğu için @ex:ms-metric-from-injection gereğince bir metriktir.
+5. $|\log(x/y)| = |\log x - \log y|$ ve $\log$ birebir olduğu için @ex:ms-metric-from-injection gereğince bir metriktir.
 :::
 
 ::: solution exr:ms-sequence-distances
@@ -132,8 +132,8 @@ Değerlere $D$ için $(\pm 1, 0)$, $E$ için $\pm(1/\sqrt2, 1/\sqrt2)$ ve $(\pm 
 :::
 
 ::: solution exr:ms-isometry-practice
-1. Bire bir örten bir $f$ için $f(x) = f(y)$ ancak ve ancak $x = y$ olduğunda sağlanır, bu yüzden ayrık metrik için $d(f(x), f(y)) = d(x, y)$ olur ve $f$ örtendir.
-2. Bir izometrik gömme bire birdir ve sonlu bir kümenin kendi içine bire bir dönüşümü örtendir.
+1. Birebir örten bir $f$ için $f(x) = f(y)$ ancak ve ancak $x = y$ olduğunda sağlanır, bu yüzden ayrık metrik için $d(f(x), f(y)) = d(x, y)$ olur ve $f$ örtendir.
+2. Bir izometrik gömme birebirdir ve sonlu bir kümenin kendi içine birebir dönüşümü örtendir.
 3. Yerlerin bir permütasyonu, $u$ ile $v$'nin farklı yerlerini görüntülerinin farklı yerlerine taşır, bu yüzden sayılarını korur. Sabit bir yer kümesinde bitleri ters çevirmek iki kelimeyi de aynı yerlerde değiştirir, bu yüzden kelimelerin uyuştuğu yerleri korur. $n = 2$ için 2 permütasyon ve 4 yer kümesi vardır ve 8 bileşke farklı dönüşümlerdir. Bunlar köşeleri $\mathtt{00}$, $\mathtt{10}$, $\mathtt{11}$ ve $\mathtt{01}$ olan karenin 8 simetrisidir.
 :::
 
@@ -185,9 +185,9 @@ example (n : ℕ) (x : Fin n → Bool) : hammingDist x x = 0 :=
 ::: solution exr:ms-hamming-perfect
 1. $x_1$ yalnızca $s_1$ içinde, $x_2$ yalnızca $s_2$ içinde ve $x_4$ yalnızca $s_3$ içinde görünür, bu yüzden denklemler onları $x_3$, $x_5$, $x_6$ ve $x_7$'den belirler.
 2. $c \oplus c'$ için her $s_j$, $c$ ve $c'$ için olanların 2 modülünde toplamıdır. @exr:ms-hamming-practice alıştırmasından, $d_H(c, c')$, $c \oplus c'$ içindeki 1'lerin sayısıdır ve $d_H(c, \mathtt{0000000})$, $c$ içindeki 1'lerin sayısıdır.
-3. Yalnızca $i$ yerindeki bir 1, $s_1 + 2s_2 + 4s_3 = i \ne 0$ verir. $i \ne j$ yerlerindeki iki 1, $i$ ve $j$'nin 2 modülünde toplanmış ikili rakamlarını verir ve bu sıfır değildir. $\mathtt{1110000}$ kelimesi $C$ içindedir.
+3. Yalnızca $i$ yerindeki bir 1, $s_1 + 2s_2 + 4s_3 = i \ne 0$ verir. $i \ne j$ yerlerindeki iki 1, $i$ ve $j$'nin 2 modülünde toplanmış ikili basamaklarını verir ve bu sıfır değildir. $\mathtt{1110000}$ kelimesi $C$ içindedir.
 4. $16 \cdot (1 + 7) = 2^7$ ve ayrık 16 $S_c$ kümesinin birlikte 128 kelimesi vardır.
-5. $i$ yerindeki biti ters çevirmek, $(s_1, s_2, s_3)$'e $i$'nin ikili rakamlarını ekler. $\mathtt{1111010}$ için $(s_1, s_2, s_3) = (0, 1, 0)$, bu yüzden $i = 2$ ve kod kelimesi $\mathtt{1011010}$'dır.
+5. $i$ yerindeki biti ters çevirmek, $(s_1, s_2, s_3)$'e $i$'nin ikili basamaklarını ekler. $\mathtt{1111010}$ için $(s_1, s_2, s_3) = (0, 1, 0)$, bu yüzden $i = 2$ ve kod kelimesi $\mathtt{1011010}$'dır.
 :::
 
 ::: hint exr:ms-kuratowski
@@ -200,7 +200,7 @@ example (n : ℕ) (x : Fin n → Bool) : hammingDist x x = 0 :=
 
 ::: hint exr:ms-ostrowski
 1. $\lVert 1 \rVert^2 = \lVert 1 \rVert \ne 0$ ifadesi $\lVert 1 \rVert = 1$ verir ve $\lVert -1 \rVert^2 = \lVert 1 \rVert$. Sonra üçgen eşitsizliği ile $\lVert n \rVert \le n \lVert 1 \rVert$ ve $\lVert a/b \rVert = \lVert a \rVert / \lVert b \rVert$.
-2. $m^k = \sum_{i=0}^{L} a_i n^i$ yazın; burada rakamlar $0 \le a_i < n$ ve $n^L \le m^k$, bu yüzden $L \le k \log m / \log n$. Sonra $\lVert m \rVert^k \le \sum_i \lVert a_i \rVert \lVert n \rVert^i \le (L + 1)\, n \max(1, \lVert n \rVert)^L$. $(1 + k \log m / \log n)\, n$'nin $k$'inci dereceden kökü 1'e yakınsar.
+2. $m^k = \sum_{i=0}^{L} a_i n^i$ yazın; burada basamaklar $0 \le a_i < n$ ve $n^L \le m^k$, bu yüzden $L \le k \log m / \log n$. Sonra $\lVert m \rVert^k \le \sum_i \lVert a_i \rVert \lVert n \rVert^i \le (L + 1)\, n \max(1, \lVert n \rVert)^L$. $(1 + k \log m / \log n)\, n$'nin $k$'inci dereceden kökü 1'e yakınsar.
 3. $m = n_0$ ile madde 2, $1 < \lVert n_0 \rVert \le \max(1, \lVert n \rVert)^{\log n_0 / \log n}$ verir, bu yüzden $\lVert n \rVert > 1$. Sonra madde 2, $\lVert m \rVert^{1/\log m} \le \lVert n \rVert^{1/\log n}$ verir ve $m$ ile $n$'nin yerlerini değiştirmek eşitliği verir. Ortak değere $\alpha > 0$ için $e^\alpha$ deyin, bu yüzden $\lVert n \rVert = n^\alpha$. Sonra $2^\alpha = \lVert 1 + 1 \rVert \le 2$.
 4. $\lVert x + y \rVert^k \le \sum_{i=0}^{k} \lVert \tbinom{k}{i} \rVert \lVert x \rVert^i \lVert y \rVert^{k-i} \le (k + 1) \max(\lVert x \rVert, \lVert y \rVert)^k$; $k$'inci dereceden kök alın ve $k \to \infty$ yapın. $\lVert n \rVert < 1$ olan tam sayılar toplamlar altında ve tam sayılarla çarpımlar altında kapalıdır ve sıfırdan farklı bir tam sayı içerirler, çünkü aksi hâlde mutlak değer aşikârdır. Bu yüzden bunlar, en küçük pozitif elemanları $p$'nin katlarıdır. $1 < a, b < p$ için $p = ab$ olsaydı $\lVert a \rVert = \lVert b \rVert = 1$ ve $\lVert p \rVert = 1$ olurdu, bu yanlıştır; bu yüzden $p$ asaldır. $p \nmid m$ için $n = p^k m$ yazın: o zaman $\lVert m \rVert = 1$ ve $\lVert n \rVert = \lVert p \rVert^k = |n|_p^\alpha$.
 :::

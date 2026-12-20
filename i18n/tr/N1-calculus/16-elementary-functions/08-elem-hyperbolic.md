@@ -26,7 +26,7 @@ Bütün gerçek $x$ ve $y$ için:
 1. $\sinh' = \cosh$ ve $\cosh' = \sinh$.
 2. $\cosh^2 x - \sinh^2 x = 1$.
 3. $\sinh(x + y) = \sinh x \cosh y + \cosh x \sinh y$ ve $\cosh(x + y) = \cosh x \cosh y + \sinh x \sinh y$.
-4. $\cosh x \ge 1$ ve $\sinh$, $\mathbb{R}$'yi $\mathbb{R}$'ye gönderen kesin artan bir bire bir örten fonksiyondur.
+4. $\cosh x \ge 1$ ve $\sinh$, $\mathbb{R}$'yi $\mathbb{R}$'ye gönderen kesin artan bir birebir örten fonksiyondur.
 :::
 
 ::: proof

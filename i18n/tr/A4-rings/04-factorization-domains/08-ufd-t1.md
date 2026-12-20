@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## T1'de iki kare toplamları {#sec:ufd-t1-link link=T1}
 
-Bu kısım bölümü sayılar teorisi cildine bağlar ve kitabın geri kalanı ona bağlı değildir. T1, Bölüm 6, iki kare teoremini iki kez ispatlar. İlk ispatı (@thm:sqs-two-squares-prime) Thue lemmasını ve güvercin yuvası ilkesini kullanır ve $\mathbb{Z}$'nin dışına hiç çıkmaz. İkinci ispatı [[gaussian-integer|Gauss tam sayıları]] ile sayılar olarak çalışır: kalanlı bölme yapar, Öklid algoritmasını çalıştırır ve [[gaussian-prime|Gauss asallarının]] Öklid lemmasını elle ispatlar. Sonra Gauss asallarını sıralar (@thm:sqs-gaussian-primes).
+Bu kısım bölümü sayı teorisi cildine bağlar ve kitabın geri kalanı ona bağlı değildir. T1, Bölüm 6, iki kare teoremini iki kez ispatlar. İlk ispatı (@thm:sqs-two-squares-prime) Thue lemmasını ve güvercin yuvası ilkesini kullanır ve $\mathbb{Z}$'nin dışına hiç çıkmaz. İkinci ispatı [[gaussian-integer|Gauss tam sayıları]] ile sayılar olarak çalışır: kalanlı bölme yapar, Öklid algoritmasını çalıştırır ve [[gaussian-prime|Gauss asallarının]] Öklid lemmasını elle ispatlar. Sonra Gauss asallarını sıralar (@thm:sqs-gaussian-primes).
 
 T1'de bir Gauss asalı, bölenleri yalnızca tersinir elemanlar ve ilişkili elemanlar olan, sıfırdan farklı ve tersinir olmayan bir sayıdır. Yani @def:ufd-irreducible dilinde bir indirgenemez elemandır. T1, tek türlü çarpanlamaya geçmeden önce bu sayılar için Öklid lemmasını ispatlamak zorundadır. Burada aynı adım genel bir teoremdir: bir PID'de her indirgenemez eleman asaldır (@prop:ufd-pid-irreducible-maximal) ve Öklid algoritmasına yalnızca $\mathbb{Z}[i]$'nin bir PID olduğunu göstermek için ihtiyaç vardır.
 

@@ -49,6 +49,6 @@ $f \colon X \to Y$ dönüşümü için şu önermeler denktir.
 
 ::: check chk:tmap-continuity
 1. $X = \{ a, b \}$ kümesinin açık kümeleri $\varnothing$, $\{ a \}$ ve $X$ olsun. $X \to \mathbb{R}$ dönüşümlerinden hangileri süreklidir?
-2. Sonlu tümleyenler topolojisiyle $\mathbb{R}$'den kendisine giden her bire bir dönüşümün sürekli olduğunu gösterin.
+2. Sonlu tümleyenler topolojisiyle $\mathbb{R}$'den kendisine giden her birebir dönüşümün sürekli olduğunu gösterin.
 3. $f \colon X \to Y$ dönüşümünün, ancak ve ancak $f(x)$'in her $V$ komşuluğu için $f^{-1}(V)$ kümesi $x$'in bir komşuluğu ise $x$ noktasında sürekli olduğunu gösterin.
 :::

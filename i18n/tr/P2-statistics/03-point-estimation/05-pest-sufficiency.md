@@ -26,7 +26,7 @@ Tanımın ne verdiğini görmenin bir yolu şudur. Minh'in yalnızca $T = s$ de�
 $$ P_\theta(X' = x) = \sum_s P_\theta(T = s) \, P(X = x \mid T = s) = P_\theta(X = x) . $$
 $X$'ten hesaplanan her kestirici, $X'$'den hesaplandığında da aynı dağılıma sahiptir. Yani $\theta$ hakkındaki çıkarım için değerli hiçbir şey kaybolmamıştır. @sec:pest-rao-blackwell kısmında bunu kestiricileri iyileştiren bir yönteme dönüştüreceğiz.
 
-Verinin tamamı olan $X$, $T = X$ alınarak her zaman yeterlidir. Asıl ilgi, $n$ değer yerine bir toplam gibi veriyi küçülten istatistiklerdedir. $T$ yeterliyse ve başka bir $T'$ istatistiği için $T = \phi(T')$ ise, $T'$ de yeterlidir. Özellikle yeterli bir istatistiğin bire bir bir fonksiyonu da yeterlidir: $\bar X_n$, $\sum_i X_i$ kadar iyidir.
+Verinin tamamı olan $X$, $T = X$ alınarak her zaman yeterlidir. Asıl ilgi, $n$ değer yerine bir toplam gibi veriyi küçülten istatistiklerdedir. $T$ yeterliyse ve başka bir $T'$ istatistiği için $T = \phi(T')$ ise, $T'$ de yeterlidir. Özellikle yeterli bir istatistiğin birebir bir fonksiyonu da yeterlidir: $\bar X_n$, $\sum_i X_i$ kadar iyidir.
 
 ::: example ex:pest-poisson-sufficient
 $X_1, \dots, X_n$ bağımsız ve dağılımları $\operatorname{Poisson}(\lambda)$ olsun, $T = X_1 + \dots + X_n$ alalım. @thm:jd-poisson-sum gereğince $T$'nin dağılımı $\operatorname{Poisson}(n\lambda)$'dır. $x_1 + \dots + x_n = s$ için,
@@ -62,7 +62,7 @@ Bir örneklemin ortak kütle ya da yoğunluk fonksiyonunu bir çarpım olarak ya
 1. Bernoulli: $\prod_i p^{x_i} (1 - p)^{1 - x_i} = p^s (1 - p)^{n - s}$, burada $s = \sum_i x_i$. Yani $T = \sum_i X_i$ yeterlidir ve $h = 1$'dir.
 2. İki parametresi de bilinmeyen normal dağılım:
 $$ \prod_i \frac{1}{\sqrt{2\pi}\sigma} e^{-(x_i - \mu)^2/(2\sigma^2)} = (2\pi\sigma^2)^{-n/2} \exp\Big( -\frac{\sum_i x_i^2 - 2\mu \sum_i x_i + n\mu^2}{2\sigma^2} \Big) . $$
-Bu, veriye yalnızca $(\sum_i x_i, \sum_i x_i^2)$ üzerinden bağlıdır ve bu ikili yeterlidir. $(\bar X_n, S_n^2)$ ikilisi onun bire bir bir fonksiyonudur, dolayısıyla o da yeterlidir.
+Bu, veriye yalnızca $(\sum_i x_i, \sum_i x_i^2)$ üzerinden bağlıdır ve bu ikili yeterlidir. $(\bar X_n, S_n^2)$ ikilisi onun birebir bir fonksiyonudur, dolayısıyla o da yeterlidir.
 3. $(0, \theta)$ üzerinde düzgün dağılım: $\prod_i \theta^{-1} 1\{0 < x_i < \theta\} = \theta^{-n} \, 1\{\max_i x_i < \theta\} \cdot 1\{\min_i x_i > 0\}$. İlk iki çarpan $x$'e yalnızca maksimum üzerinden bağlıdır, bu yüzden $M_n$ yeterlidir. $\{\max_i x_i < \theta\}$ olayının [[indicator-variable|gösterge değişkeni]], $\theta$'nın her gözlemi aşması gerektiği bilgisini taşır.
 4. Üstel dağılım: $x_i > 0$ için $\prod_i \lambda e^{-\lambda x_i} = \lambda^n e^{-\lambda \sum_i x_i}$, yani $\sum_i X_i$ yeterlidir.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ramsey kuramı yalnızca çizgelerle ilgili değildir. 1916'da I. Schur, $x^m + y^m = z^m$ denklemini bir $p$ asalı modülünde inceledi [@schur1916]. Bu çalışmanın sırasında pozitif tam sayılarda $x + y = z$ denklemi hakkında bir önerme ispatladı. O zaman Ramsey teoremi bilinmiyordu ama bugün bu teorem kısa bir ispat verir.
+Ramsey teorisi yalnızca çizgelerle ilgili değildir. 1916'da I. Schur, $x^m + y^m = z^m$ denklemini bir $p$ asalı modülünde inceledi [@schur1916]. Bu çalışmanın sırasında pozitif tam sayılarda $x + y = z$ denklemi hakkında bir önerme ispatladı. O zaman Ramsey teoremi bilinmiyordu ama bugün bu teorem kısa bir ispat verir.
 
 ## Toplamsız kümeler
 

@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fld-plane-design
-1. Bir doğru, $v \neq 0$ olmak üzere $p + \operatorname{span}(v)$ biçimindedir. $t \mapsto p + tv$ dönüşümü bire birdir, çünkü $tv = sv$ eşitliği $(t - s)v = 0$ ve $t = s$ verir. Yani doğrunun $q$ noktası vardır.
+1. Bir doğru, $v \neq 0$ olmak üzere $p + \operatorname{span}(v)$ biçimindedir. $t \mapsto p + tv$ dönüşümü birebirdir, çünkü $tv = sv$ eşitliği $(t - s)v = 0$ ve $t = s$ verir. Yani doğrunun $q$ noktası vardır.
 2. $P$ noktasından geçen bir doğru $P + \operatorname{span}(v)$ biçimindedir, çünkü $P$'yi içeren bir $p + \operatorname{span}(v)$ doğrusu $P + \operatorname{span}(v)$'ye eşittir. Yani $P$'den geçen doğrular, orijinden geçen $q + 1$ doğruyla eşleşir.
 3. $q = 3$ için $\binom{9}{2} = 36$ nokta ikilisi vardır. Her biri $\binom{3}{2} = 3$ ikili içeren 12 doğru vardır, yani $12 \cdot 3 = 36$; her ikili tek bir doğru üzerinde olduğunda böyle olmalıdır.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$1 \le m \le 12$ olmak üzere $m/12$ kesirlerinden hangileri zaten en sade biçimdedir? $\gcd(m, 12) = 1$ olanlar: payları 1, 5, 7 ve 11 olan kesirler. Böyle $m$'lerin sayısı sayılar kuramının temel bir fonksiyonudur ve içerme ve dışlama onun için bir formül verir.
+$1 \le m \le 12$ olmak üzere $m/12$ kesirlerinden hangileri zaten en sade biçimdedir? $\gcd(m, 12) = 1$ olanlar: payları 1, 5, 7 ve 11 olan kesirler. Böyle $m$'lerin sayısı sayı teorisinin temel bir fonksiyonudur ve içerme ve dışlama onun için bir formül verir.
 
 ## Fonksiyon
 

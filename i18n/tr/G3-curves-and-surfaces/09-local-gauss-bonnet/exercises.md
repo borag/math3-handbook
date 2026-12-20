@@ -7,9 +7,9 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:lgb-three-right-angles {level=1}
-1. Birim küre üzerinde üç dik açılı bir geodezik üçgen bulun ve onun için @thm:lgb-girard teoremini kontrol edin.
-2. $r$ yarıçaplı küre üzerinde üç dik açılı her geodezik üçgenin alanının $\pi r^2/2$, yani kürenin sekizde biri olduğunu gösterin.
-3. Düzlemde ya da $K \le 0$ olan bir yüzeyde üç dik açılı bir geodezik üçgen olabilir mi?
+1. Birim küre üzerinde üç dik açılı bir jeodezik üçgen bulun ve onun için @thm:lgb-girard teoremini kontrol edin.
+2. $r$ yarıçaplı küre üzerinde üç dik açılı her jeodezik üçgenin alanının $\pi r^2/2$, yani kürenin sekizde biri olduğunu gösterin.
+3. Düzlemde ya da $K \le 0$ olan bir yüzeyde üç dik açılı bir jeodezik üçgen olabilir mi?
 :::
 
 ::: exercise exr:lgb-disc {level=1}
@@ -28,9 +28,9 @@ $r$ yarıçaplı küre üzerinde $C_\rho$, kuzey kutbuna küre boyunca $\rho$ uz
 :::
 
 ::: exercise exr:lgb-spherical-area {level=2}
-1. $(1, 1, 1)/\sqrt3$, $(1, -1, -1)/\sqrt3$, $(-1, 1, -1)/\sqrt3$ ve $(-1, -1, 1)/\sqrt3$ noktaları bir düzgün dörtyüzlünün köşeleridir. Bu noktaların çiftlerinden geçen büyük çemberler birim küreyi dört eş geodezik üçgene böler. @thm:lgb-girard teoremini kullanarak bu üçgenlerin açılarını bulun.
+1. $(1, 1, 1)/\sqrt3$, $(1, -1, -1)/\sqrt3$, $(-1, 1, -1)/\sqrt3$ ve $(-1, -1, 1)/\sqrt3$ noktaları bir düzgün dörtyüzlünün köşeleridir. Bu noktaların çiftlerinden geçen büyük çemberler birim küreyi dört eş jeodezik üçgene böler. @thm:lgb-girard teoremini kullanarak bu üçgenlerin açılarını bulun.
 2. @thm:lgb-girard teoreminin ispatındaki gibi, iki kenarın teğetlerinden bir köşedeki açıyı bularak 1. maddenin sonucunu kontrol edin.
-3. Bir küpün komşu köşe çiftlerinden geçen büyük çemberler birim küreyi altı eş geodezik dörtgene böler. @thm:lgb-angle-sum teoremini kullanarak bunların açılarını bulun ve sonucu küpün bir köşesinde kontrol edin.
+3. Bir küpün komşu köşe çiftlerinden geçen büyük çemberler birim küreyi altı eş jeodezik dörtgene böler. @thm:lgb-angle-sum teoremini kullanarak bunların açılarını bulun ve sonucu küpün bir köşesinde kontrol edin.
 :::
 
 ::: exercise exr:lgb-pseudosphere-triangle {level=2}
@@ -45,7 +45,7 @@ Bu alıştırma, yarı düzlemde $A = (0, 1.5)$, $B = (0, 4)$ ve $C = (1.5, 2.5)
 $-\pi/2 < v_0 < \pi/2$ olsun ve dış normalli birim küre üzerinde @ex:lgb-latitude örneğindeki haritayı ve sonuçları kullanın.
 
 1. Doğuya doğru dolanılan $v = v_0$ enleminin, $z \ge \sin v_0$ kalotunun pozitif yönlendirilmiş sınırı olduğunu gösterin. Kalot için @thm:lgb-gauss-bonnet teoremini kontrol edin.
-2. Enlemi batıya doğru dolanın. Geodezik eğriliğinin $-\tan v_0$ olduğunu gösterin ve $z \le \sin v_0$ kalotu için @thm:lgb-gauss-bonnet teoremini kontrol edin.
+2. Enlemi batıya doğru dolanın. Jeodezik eğriliğinin $-\tan v_0$ olduğunu gösterin ve $z \le \sin v_0$ kalotu için @thm:lgb-gauss-bonnet teoremini kontrol edin.
 3. $z \ge \sin v_0$ kalotu, haritanın kaçırdığı kuzey kutbunu içerir. Kalotun basit bölge olduğu bir harita söyleyin.
 :::
 
@@ -64,7 +64,7 @@ $-\pi/2 < v_0 < \pi/2$ olsun ve dış normalli birim küre üzerinde @ex:lgb-lat
 ::: exercise exr:lgb-cylinder-geodesics {level=3}
 $\mathbf{x}(u, v) = (\cos u, \sin u, v)$ silindirinde $\boldsymbol{\gamma}_1(t) = \mathbf{x}(0, t)$ ve $c > 0$ için $\boldsymbol{\gamma}_2(t) = \mathbf{x}(t, ct)$ olsun.
 
-1. $\boldsymbol{\gamma}_1$ ve $\boldsymbol{\gamma}_2$'nin $\mathbf{x}(0, 0)$ noktasından geçen ve $\mathbf{x}(0, 2\pi c)$ noktasında yeniden buluşan geodezikler olduğunu gösterin ve aralarındaki açıları bu iki noktada bulun.
+1. $\boldsymbol{\gamma}_1$ ve $\boldsymbol{\gamma}_2$'nin $\mathbf{x}(0, 0)$ noktasından geçen ve $\mathbf{x}(0, 2\pi c)$ noktasında yeniden buluşan jeodezikler olduğunu gösterin ve aralarındaki açıları bu iki noktada bulun.
 2. Bu noktalar arasındaki iki yayın bir basit bölgeyi sınırladığını varsayın. @thm:lgb-gauss-bonnet teoremi ne söylerdi? Bunun yanlış olduğunu gösterin.
 3. @prop:lgb-no-digon ile neden bir çelişki olmadığını açıklayın.
 :::
@@ -88,14 +88,14 @@ Gauss, 1827 tarihli Disquisitiones adlı eserinin 20. maddesinde [@gauss1827], e
 
 1. @thm:gcv-area-ratio gereğince onun integral eğriliğinin $\iint K\,dA$ olduğunu gösterin.
 2. Onun teoremini @thm:lgb-angle-sum teoreminin terimleriyle ifade edin.
-3. Gauss, 26. ile 29. maddelerde küçük bir geodezik üçgeni, kenarları aynı olan düzlem üçgenle karşılaştırır; @thm:lgb-legendre teoreminde olduğu gibi. $r$ yarıçaplı küre üzerinde, kenar uzunlukları yaklaşık $\ell$ olan bir üçgenin açı fazlalığının $\ell^2/r^2$ mertebesinde olduğunu gösterin ve $6371$ km yarıçaplı bir küre üzerinde üç kenarı $100$ km olan bir üçgenin açı fazlalığını bulun.
+3. Gauss, 26. ile 29. maddelerde küçük bir jeodezik üçgeni, kenarları aynı olan düzlem üçgenle karşılaştırır; @thm:lgb-legendre teoreminde olduğu gibi. $r$ yarıçaplı küre üzerinde, kenar uzunlukları yaklaşık $\ell$ olan bir üçgenin açı fazlalığının $\ell^2/r^2$ mertebesinde olduğunu gösterin ve $6371$ km yarıçaplı bir küre üzerinde üç kenarı $100$ km olan bir üçgenin açı fazlalığını bulun.
 :::
 
 ::: exercise exr:lgb-bonnet1848 {level=4 source=bonnet1848}
-Bonnet, 1848 tarihli makalesinde [@bonnet1848] bir yüzey üzerindeki eğrinin geodezik eğriliğini tanımlar. Geometrisi bir daire gibi olan, köşesiz kapalı bir eğriyle sınırlanmış bir yüzey parçası alın. Bonnet, sınır boyunca geodezik eğriliğin integrali ile parçanın integral eğriliğinin toplamının $2\pi$ olduğunu ispatlar.
+Bonnet, 1848 tarihli makalesinde [@bonnet1848] bir yüzey üzerindeki eğrinin jeodezik eğriliğini tanımlar. Geometrisi bir daire gibi olan, köşesiz kapalı bir eğriyle sınırlanmış bir yüzey parçası alın. Bonnet, sınır boyunca jeodezik eğriliğin integrali ile parçanın integral eğriliğinin toplamının $2\pi$ olduğunu ispatlar.
 
 1. Bunun, pürüzsüz sınırlı bir basit bölge için @thm:lgb-gauss-bonnet teoremi olduğunu gösterin.
-2. Üçgenin köşeleri bir haritadaki küçük çember yaylarıyla yuvarlatılır ve yaylar köşelere doğru küçültülürse, geodezik üçgen için teoremin (@thm:lgb-angle-sum) Bonnet'nin ifadesinden çıktığını gösterin.
+2. Üçgenin köşeleri bir haritadaki küçük çember yaylarıyla yuvarlatılır ve yaylar köşelere doğru küçültülürse, jeodezik üçgen için teoremin (@thm:lgb-angle-sum) Bonnet'nin ifadesinden çıktığını gösterin.
 3. Bonnet'nin ifadesinin neden parçanın geometrisine ilişkin koşula ihtiyaç duyduğunu, @exr:lgb-annulus alıştırmasındaki küre kuşağı örneğiyle açıklayın.
 :::
 

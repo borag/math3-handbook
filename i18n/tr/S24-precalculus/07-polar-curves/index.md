@@ -15,7 +15,7 @@ Sabit bir hızla içeri doğru ilerlerken $O$ merkezi çevresinde dönen bir olu
 :::
 
 ::: note {for=teachers}
-@sec:plr-coordinates, dönüşümleri S23'teki argüman ile yapar. @sec:plr-negative-radius negatif yarıçapa izin verir ve bir noktanın, adlarından biri denklemi sağlıyorsa eğri üzerinde olduğu kuralını koyar. @sec:plr-roses bir gülün yapraklarını sayar ve alanlarını daire dilimi toplamlarından bulur. @sec:plr-conics bir koniğin odağını kutba yerleştirir. Sık yapılan hatalar, negatif bir yarıçapı $\theta$ doğrultusundaki ışın üzerine işaretlemek ve her bölgede $\theta = \arctan\frac{y}{x}$ almaktır.
+@sec:plr-coordinates, dönüşümleri S23'teki argüman ile yapar. @sec:plr-negative-radius negatif yarıçapa izin verir ve bir noktanın, adlarından biri denklemi sağlıyorsa eğri üzerinde olduğu kuralını koyar. @sec:plr-roses bir gülün yapraklarını sayar ve alanlarını daire dilimi toplamlarından bulur. @sec:plr-conics bir koniğin odağını kutba yerleştirir. Sık yapılan hatalar, negatif bir yarıçapı $\theta$ yönündeki ışın üzerine işaretlemek ve her bölgede $\theta = \arctan\frac{y}{x}$ almaktır.
 :::
 
 ## Hedefler
@@ -25,10 +25,10 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 1. kutupsal ve Kartezyen koordinatlar arasında dönüşüm yapmak ve kutupsal koordinatlarla verilen iki nokta arasındaki uzaklığı bulmak;
 2. bir noktanın negatif yarıçaplı olanlar dahil bütün kutupsal adlarını sıralamak ve bir noktanın bir kutupsal eğri üzerinde olup olmadığına karar vermek;
 3. çember ve doğru denklemlerini kutupsal biçimde ve tersine yazmak, bir kutupsal eğriyi kutup çevresinde döndürmek;
-4. sarmalları, kardiyoidleri, limaçonları ve gülleri bir tablodan ve simetrilerinden çizmek ve bir gülün yapraklarını saymak;
+4. sarmalları, kardioitleri, limaçonları ve gülleri bir tablodan ve simetrilerinden çizmek ve bir gülün yapraklarını saymak;
 5. bir yaprağın alanını ince daire dilimlerinin toplamlarından hesaplamak;
 6. odağı kutupta olan bir koniği $r = \frac{ep}{1 - e\cos\theta}$ biçiminde yazmak, türünü ve tepe noktalarını okumak ve yörüngelere uygulamak.
 
 ## Başlamadan önce
 
-S12'den [[distance-formula|uzaklık formülü]] ile [[equation-of-circle|çemberin denklemi]] gerekir. S19'dan [[radian|radyan]], [[unit-circle|birim çember]], [[trigonometric-function|bir gerçek sayının sinüsü ve kosinüsü]], [[pythagorean-identity|Pisagor özdeşliği]], [[addition-formulas|toplam formülleri]], [[double-angle-formulas|iki kat açı formülleri]] ve [[law-of-cosines|kosinüs teoremi]] gerekir. Ayrıca belli bir uzaklıkta ve açıdaki bir noktanın koordinatlarına ilişkin @prop:uci-point ile bir daire diliminin alanına ilişkin @prop:rad-arc-sector gerekir. S23'ten bir karmaşık sayının [[modulus|modülü]], [[argument|argümanı]] ve [[polar-form|kutupsal biçimi]], iç çarpım testi @cor:dot-perpendicular ve kosinüs toplamlarına ilişkin @thm:moivre-cos-sum gerekir. Bu kitaptan @sec:pmc-motion kısmındaki [[parametric-curve|parametrik eğriler]] ile @exr:pmc-cardioid alıştırmasındaki kardiyoid, @sec:con-ellipse ve @sec:con-hyperbola kısımlarındaki elips ve hiperbol, @sec:fdx-eccentricity kısmındaki odak, doğrultman ve dış merkezlik gerekir.
+S12'den [[distance-formula|uzaklık formülü]] ile [[equation-of-circle|çemberin denklemi]] gerekir. S19'dan [[radian|radyan]], [[unit-circle|birim çember]], [[trigonometric-function|bir gerçek sayının sinüsü ve kosinüsü]], [[pythagorean-identity|Pisagor özdeşliği]], [[addition-formulas|toplam formülleri]], [[double-angle-formulas|iki kat açı formülleri]] ve [[law-of-cosines|kosinüs teoremi]] gerekir. Ayrıca belli bir uzaklıkta ve açıdaki bir noktanın koordinatlarına ilişkin @prop:uci-point ile bir daire diliminin alanına ilişkin @prop:rad-arc-sector gerekir. S23'ten bir karmaşık sayının [[modulus|modülü]], [[argument|argümanı]] ve [[polar-form|kutupsal biçimi]], iç çarpım testi @cor:dot-perpendicular ve kosinüs toplamlarına ilişkin @thm:moivre-cos-sum gerekir. Bu kitaptan @sec:pmc-motion kısmındaki [[parametric-curve|parametrik eğriler]] ile @exr:pmc-cardioid alıştırmasındaki kardioit, @sec:con-ellipse ve @sec:con-hyperbola kısımlarındaki elips ve hiperbol, @sec:fdx-eccentricity kısmındaki odak, doğrultman ve dış merkezlik gerekir.

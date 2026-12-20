@@ -76,7 +76,7 @@ Normlar $\ell^1$ üzerinde denk olsaydı aynı Cauchy dizilerine ve aynı limitl
 
 ::: solution exr:bsp-c1-norm
 1. $N$ iki yarı normun toplamıdır, dolayısıyla üçgen eşitsizliğini ve $N(\lambda f) = |\lambda| N(f)$ eşitliğini sağlar. Ortalama değer teoremi gereğince $|f(x) - f(0)| \le \lVert f' \rVert_\infty$, dolayısıyla $\lVert f \rVert_\infty \le N(f)$. Yani $N(f) = 0$ ise $f = 0$ olur ve $\lVert f \rVert_{C^1} \le 2 N(f)$. Ayrıca $|f(0)| \le \lVert f \rVert_\infty$ olduğundan $N(f) \le \lVert f \rVert_{C^1}$.
-2. $\Phi f = (f(0), f')$ dönüşümü doğrusaldır ve $N$'nin tanımı gereğince normu korur. Dolayısıyla bire birdir. $(a, g)$ için $f(x) = a + \int_0^x g(t) \, dt$ fonksiyonu, analizin temel teoremi gereğince $C^1[0, 1]$ içindedir ve $\Phi f = (a, g)$ olur. Yani $\Phi$ bir izometrik izomorfizmadır. $\mathbb{R} \times C[0, 1]$ içindeki bir Cauchy dizisi her bileşende bir Cauchy dizisidir, dolayısıyla bu uzay tamdır. O zaman $C^1[0, 1]$, $N$ için ve dolayısıyla denk olan $\lVert \cdot \rVert_{C^1}$ normu için tamdır.
+2. $\Phi f = (f(0), f')$ dönüşümü doğrusaldır ve $N$'nin tanımı gereğince normu korur. Dolayısıyla birebirdir. $(a, g)$ için $f(x) = a + \int_0^x g(t) \, dt$ fonksiyonu, analizin temel teoremi gereğince $C^1[0, 1]$ içindedir ve $\Phi f = (a, g)$ olur. Yani $\Phi$ bir izometrik izomorfizmadır. $\mathbb{R} \times C[0, 1]$ içindeki bir Cauchy dizisi her bileşende bir Cauchy dizisidir, dolayısıyla bu uzay tamdır. O zaman $C^1[0, 1]$, $N$ için ve dolayısıyla denk olan $\lVert \cdot \rVert_{C^1}$ normu için tamdır.
 :::
 
 ::: solution exr:bsp-basis-c
@@ -123,7 +123,7 @@ $(1, 0)$ noktasının $(t, t)$ noktasına uzaklığı $|1 - t| + |t| \ge |(1 - t
 
 ::: solution exr:bsp-banach-1922
 1. $F(0) = F(0 + 0) = 2 F(0)$, dolayısıyla $F(0) = 0$ ve $F(-x) = -F(x)$. Tümevarımla $n \ge 0$ tam sayıları için $F(n x) = n F(x)$. $q \ge 1$ için $F(x) = F(q \cdot x/q) = q F(x/q)$. Yani bütün $p$ tam sayıları ve $q \ge 1$ için $F(\frac{p}{q} x) = \frac{p}{q} F(x)$.
-2. Gerçel $\lambda$ için $r_n \to \lambda$ olacak biçimde rasyonel sayılar alın. O zaman $r_n x \to \lambda x$ ve $F(\lambda x) = \lim F(r_n x) = \lim r_n F(x) = \lambda F(x)$.
+2. Gerçek $\lambda$ için $r_n \to \lambda$ olacak biçimde rasyonel sayılar alın. O zaman $r_n x \to \lambda x$ ve $F(\lambda x) = \lim F(r_n x) = \lim r_n F(x) = \lambda F(x)$.
 3. $\lVert x \rVert \le 1/n$ ise $\lVert n x \rVert \le 1$ ve $\lVert F(x) \rVert = \lVert F(n x) \rVert / n \le B/n$. Yani $x_k \to 0$ iken $F(x_k) \to 0$. O zaman $y \to x$ iken $\lVert F(y) - F(x) \rVert = \lVert F(y - x) \rVert \to 0$, dolayısıyla $F$ süreklidir ve 2. madde gereğince doğrusaldır.
 :::
 

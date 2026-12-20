@@ -51,17 +51,17 @@ $d(0)$ ile $d(15)$ arasındaki kümeler ağaç olarak. Bir düğümün çocuklar
 :::
 
 ::: theorem thm:zfc-ackermann (Ackermann kodlaması)
-$d$ dönüşümü, $\mathbb{N}$'den $\mathrm{HF}$'nin üzerine bire bir örten bir fonksiyondur. Tersi $c$, her $x \in \mathrm{HF}$ için
+$d$ dönüşümü, $\mathbb{N}$'den $\mathrm{HF}$'nin üzerine birebir örten bir fonksiyondur. Tersi $c$, her $x \in \mathrm{HF}$ için
 $$ c(x) = \sum_{y \in x} 2^{c(y)} $$
 eşitliğini sağlar. Kalıtsal sonlu $x$ ve $y$ için, $y \in x$ ancak ve ancak $c(x)$'in $c(y)$. biti 1 ise doğrudur ve bu durumda $c(y) < c(x)$ olur. $H_n$ kümesi $\{d(i) : i < t(n)\}$'dir.
 :::
 
 ::: proof
-*$d$ bire birdir.* $k$ üzerinde güçlü tümevarımla gösteririz: $\max(m, n) = k$ ve $d(m) = d(n)$ ise $m = n$. $i \in B(m)$ olsun. O zaman $d(i) \in d(m) = d(n)$, dolayısıyla bir $j \in B(n)$ için $d(i) = d(j)$. $i$ ve $j$ ikisi de $k$'den küçüktür, bu yüzden tümevarım hipotezinden $i = j$. Demek ki $B(m) \subseteq B(n)$. Aynı biçimde $B(n) \subseteq B(m)$. Böylece $m$ ve $n$'nin ikilik açılımı aynıdır ve $m = n$.
+*$d$ birebirdir.* $k$ üzerinde güçlü tümevarımla gösteririz: $\max(m, n) = k$ ve $d(m) = d(n)$ ise $m = n$. $i \in B(m)$ olsun. O zaman $d(i) \in d(m) = d(n)$, dolayısıyla bir $j \in B(n)$ için $d(i) = d(j)$. $i$ ve $j$ ikisi de $k$'den küçüktür, bu yüzden tümevarım hipotezinden $i = j$. Demek ki $B(m) \subseteq B(n)$. Aynı biçimde $B(n) \subseteq B(m)$. Böylece $m$ ve $n$'nin ikilik açılımı aynıdır ve $m = n$.
 
 *$d$'nin görüntüsü.* $k$ üzerinde tümevarımla $H_k = \{d(i) : i < t(k)\}$ olduğunu gösteririz. $k = 0$ için iki taraf da boştur. İddianın $k$ için doğru olduğunu varsayın. $n < t(k + 1) = 2^{t(k)}$ olsun. O zaman $B(n) \subseteq \{0, \dots, t(k) - 1\}$, dolayısıyla hipotezden $d(n) \subseteq H_k$ ve $d(n) \in H_{k+1}$. Tersine $x \in H_{k+1}$ olsun, yani $x \subseteq H_k$. Her $y \in x$ için bir $i_y < t(k)$ ile $y = d(i_y)$ vardır ve $d$ bir fonksiyon olduğundan farklı $y$'ler için $i_y$ sayıları farklıdır. $n = \sum_{y \in x} 2^{i_y}$ olsun. O zaman $n < 2^{t(k)}$, $B(n) = \{i_y : y \in x\}$ ve $d(n) = x$.
 
-Böylece $t(k) \to \infty$ olduğundan $d$, $\mathbb{N}$'yi $\mathrm{HF}$'nin üzerine gönderir ve $d$ bire bir örtendir. Tersi $c$ olsun. $x = d(n)$ için $B(n)$ kümesi $\{c(y) : y \in x\}$'tir. Bu, $c(x)$ formülünü ve elemanlık kuralını verir. $y \in x$ ise $c(y) < 2^{c(y)} \le c(x)$.
+Böylece $t(k) \to \infty$ olduğundan $d$, $\mathbb{N}$'yi $\mathrm{HF}$'nin üzerine gönderir ve $d$ birebir örtendir. Tersi $c$ olsun. $x = d(n)$ için $B(n)$ kümesi $\{c(y) : y \in x\}$'tir. Bu, $c(x)$ formülünü ve elemanlık kuralını verir. $y \in x$ ise $c(y) < 2^{c(y)} \le c(x)$.
 :::
 
 Elemanlık kuralı $\mathrm{HF}$'i aritmetiğe dönüştürür. $y \in x$ bağıntısı “$c(x)$'in $c(y)$. biti 1'dir” olur ve bir bilgisayar bunu tek bir kaydırmayla test eder. Ackermann bu kodlamayı 1937'de, küme teorisinin tutarlılığı üzerine bir makalede getirdi [@ackermann1937].

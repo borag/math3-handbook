@@ -14,7 +14,7 @@ St Petersburg oyunu bu bakış açısının sınırlarını gösterdi. Daniel Be
 
 @thm:chebyshev-inequality ile verilen eşitsizlik ilk kez Irénée-Jules Bienaymé'nin 1853 tarihli bir makalesinde görünür [@bienayme1853]. Pafnuty Chebyshev onu 1867'de yeniden buldu ve bağımsız değişkenler için bir büyük sayılar yasasını ispatlamakta kullandı [@chebyshev1867]. @thm:markov-inequality ile verilen daha basit eşitsizlik, bu tür sınırlar ve kullanımları üzerinde uzun yıllar çalışan öğrencisi Andrei Markov'un adını taşır [@markov1906]. Johan Jensen 1906'da dışbükey fonksiyonlar için eşitsizliği sonlu ortalamalar durumunda ispatladı [@jensen1906].
 
-@sec:exp-general kısmındaki genel tanım, Henri Lebesgue'in 1902'de kurduğu integralden gelir [@lebesgue1902]. Andrey Kolmogorov 1933'te beklenen değeri bu integral olarak tanımladı ve bununla ortalamalar hakkındaki her teorem, integral kuramının bir teoremi oldu [@kolmogorov1933].
+@sec:exp-general kısmındaki genel tanım, Henri Lebesgue'in 1902'de kurduğu integralden gelir [@lebesgue1902]. Andrey Kolmogorov 1933'te beklenen değeri bu integral olarak tanımladı ve bununla ortalamalar hakkındaki her teorem, integral teorisinin bir teoremi oldu [@kolmogorov1933].
 
 ## Buradan nereye
 

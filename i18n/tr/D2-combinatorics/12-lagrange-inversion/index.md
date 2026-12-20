@@ -11,7 +11,7 @@ $$ [x^n] \, T = \frac{1}{n} [w^{n-1}] \, e^{n w} = \frac{n^{n-1}}{n!} , $$
 ve her ağacın kök için $n$ seçeneği vardır, bu da yine $n^{n-2}$ verir.
 
 ::: figure fig:lgi-opening {fig=d2-lgi-opening width=1.0}
-$1, 2, 3, 4$ köşeleri üzerindeki 16 ağaç. 12 yol birinci renkle, 4 yıldız ikinci renkle boyanmıştır. Bir yol, dört köşenin, ters çevirme dışında bir sıralamasıdır, bu yüzden $4!/2 = 12$ yol vardır. Bir yıldız ise merkeziyle belirlenir.
+$1, 2, 3, 4$ köşeleri üzerindeki 16 ağaç. 12 yol birinci renkle, 4 yıldız ikinci renkle boyanmıştır. Bir yol, dört köşenin, ters çevirme farkıyla bir sıralamasıdır, bu yüzden $4!/2 = 12$ yol vardır. Bir yıldız ise merkeziyle belirlenir.
 :::
 
 Birçok ağaç sınıfının $T = x \, \phi(T)$ biçiminde bir denklemi vardır. Bir ağaç, bir kök ile alt ağaçlardan oluşan bir dizi ya da kümeden oluşur ve $\phi$, bir düğümün kaç alt ağacı olabileceğini kaydeder. Bölüm 7'deki düzlem ağaçlarında $\phi(w) = 1/(1 - w)$, üçlü ağaçlarda $\phi(w) = (1 + w)^3$, köklü etiketli ağaçlarda $\phi(w) = e^w$ olur. Lagrange formülü bu denklemlerin hepsini birden çözer. Seriler için ters problemi de çözer: $y = f(x)$ verildiğinde $x$'i $y$ cinsinden bir seri olarak bulun.

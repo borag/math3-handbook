@@ -80,7 +80,7 @@ Bu, $k \to \infty$ iken $\mu(G_{m,k}) \to 1$ olmasıyla çelişir.
 $$ \mu(S \setminus K) \le \sum_m \mu(S \setminus G_{m,k_m}) < \sum_m \varepsilon 2^{-m} = \varepsilon . $$
 :::
 
-Tek elemanlı bir aile göreli kompakttır, dolayısıyla ikinci madde kendi başına bir sonuç verir: bir Polonya uzayı üzerindeki her dağılım sıkıdır. $\mathbb{R}$ üzerindeki bir dağılım için bu açıktır; ama $C[0, 1]$ üzerindeki bir dağılım için bu, rastgele bir sürekli fonksiyonun, $\varepsilon$ olasılığı dışında, kompakt bir fonksiyon kümesinde olduğunu söyler. Arzelà ve Ascoli teoremi (@thm:asc-arzela-ascoli) gereğince böyle bir küme eş sürekli fonksiyonlardan oluşur. P4 bunu, zamanda ve uzayda ölçeklenmiş rastgele yürüyüşlerin dağılımda Brown hareketine yakınsadığını ispatlamak için kullanır.
+Tek elemanlı bir aile göreli kompakttır, dolayısıyla ikinci madde kendi başına bir sonuç verir: bir Polonya uzayı üzerindeki her dağılım sıkıdır. $\mathbb{R}$ üzerindeki bir dağılım için bu açıktır; ama $C[0, 1]$ üzerindeki bir dağılım için bu, rastgele bir sürekli fonksiyonun, $\varepsilon$ olasılığı farkıyla, kompakt bir fonksiyon kümesinde olduğunu söyler. Arzelà ve Ascoli teoremi (@thm:asc-arzela-ascoli) gereğince böyle bir küme eş sürekli fonksiyonlardan oluşur. P4 bunu, zamanda ve uzayda ölçeklenmiş rastgele yürüyüşlerin dağılımda Brown hareketine yakınsadığını ispatlamak için kullanır.
 
 ::: pitfall pit:wconv-relatively-compact (Limit aileden çıkabilir)
 $N(0, 1/n)$ normal dağılımları sıkı bir aile oluşturur ve normal dağılım olmayan $\delta_0$'a zayıf yakınsar. Göreli kompaktlık $\Pi$ dışındaki limitlere izin verir. Bir aile ancak limitleri de içeriyorsa kompakttır; Adım 1 gereğince kompakt bir metrik uzay üzerindeki bütün dağılımların ailesi böyledir.

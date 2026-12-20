@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$N \rtimes_\varphi H$ yarı direkt çarpımı $\varphi$ etkisine bağlıdır ve farklı etkiler aynı grubu verebilir. $N = \mathbb{Z}/7$ ve $H = \mathbb{Z}/3$ alın. Bir etki, $a$ birimiyle çarpma olan $\varphi_1 = \mu_a$ ile belirlenir ve $\mu_a^3 = \mu_{a^3} = \mu_1$ koşulunu sağlamalıdır. Yani $a^3 \equiv 1 \pmod 7$ olur ve bu $a = 1$, $2$ ya da $4$ verir. $a = 1$ birimi, $\mathbb{Z}/7 \times \mathbb{Z}/3 \cong \mathbb{Z}/21$ direkt çarpımını verir. 2 ve 4 birimleri, mertebesi 21 olan ve değişmeli olmayan iki grup verir. Bu kısım, bu ikisinin izomorf olduğunu gösterir ve mertebesi $pq$ olan grupları sınıflandırır.
+$N \rtimes_\varphi H$ yarı direkt çarpımı $\varphi$ etkisine bağlıdır ve farklı etkiler aynı grubu verebilir. $N = \mathbb{Z}/7$ ve $H = \mathbb{Z}/3$ alın. Bir etki, $a$ tersinir elemanıyla çarpma olan $\varphi_1 = \mu_a$ ile belirlenir ve $\mu_a^3 = \mu_{a^3} = \mu_1$ koşulunu sağlamalıdır. Yani $a^3 \equiv 1 \pmod 7$ olur ve bu $a = 1$, $2$ ya da $4$ verir. $a = 1$ tersinir elemanı, $\mathbb{Z}/7 \times \mathbb{Z}/3 \cong \mathbb{Z}/21$ direkt çarpımını verir. 2 ve 4 tersinir elemanları, mertebesi 21 olan ve değişmeli olmayan iki grup verir. Bu kısım, bu ikisinin izomorf olduğunu gösterir ve mertebesi $pq$ olan grupları sınıflandırır.
 
 ## Bükmeyi değiştirmek
 
@@ -17,7 +17,7 @@ O zaman $F(n, h) = (\beta(n), \alpha(h))$, $N \rtimes_\varphi H$ grubundan $N \r
 :::
 
 ::: proof
-$\alpha$ ve $\beta$ bire bir örten olduğu için $F$ de bire bir örtendir. İki eleman için,
+$\alpha$ ve $\beta$ birebir örten olduğu için $F$ de birebir örtendir. İki eleman için,
 $$ F\big((n_1, h_1)(n_2, h_2)\big) = F(n_1 \varphi_{h_1}(n_2), h_1 h_2) = (\beta(n_1) \, \beta(\varphi_{h_1}(n_2)), \ \alpha(h_1) \alpha(h_2)) . $$
 $N \rtimes_\psi H$ içinde,
 $$ F(n_1, h_1) F(n_2, h_2) = (\beta(n_1) \, \psi_{\alpha(h_1)}(\beta(n_2)), \ \alpha(h_1) \alpha(h_2)) . $$
@@ -26,14 +26,14 @@ $$ F(n_1, h_1) F(n_2, h_2) = (\beta(n_1) \, \psi_{\alpha(h_1)}(\beta(n_2)), \ \a
 
 En çok kullanılan iki durum vardır. $\beta$ birim fonksiyon ise $\psi = \varphi \circ \alpha^{-1}$ olur: $H$'nin elemanlarını yeniden adlandırırız. $\alpha$ birim fonksiyon ise her $\psi_h$, $\varphi_h$'nin $\operatorname{Aut}(N)$ içinde $\beta$ ile eşleniğidir: $N$'nin elemanlarını yeniden adlandırırız.
 
-$H = \mathbb{Z}/m$ olsun. Bir $\varphi \colon \mathbb{Z}/m \to \operatorname{Aut}(N)$ homomorfizması, $a^m = \mathrm{id}$ sağlayan $a = \varphi_1$ otomorfizmasıyla belirlenir ve o zaman $\varphi_h = a^h$ olur. $\psi_1 = a^k$ olsun, $\gcd(k, m) = 1$ olsun ve $l$, $k$'nin $m$ modülündeki tersi olsun. $\mathbb{Z}/m$'nin $\alpha(h) = lh$ otomorfizması $\psi_{\alpha(1)} = a^{kl} = a = \varphi_1$ verir. Yani @eq:sdp-twist, $\beta = \mathrm{id}$ ile sağlanır. Sözle: $\operatorname{Aut}(N)$'nin aynı devirli alt grubunun $a$ ve $a^k$ üreteçleri izomorf çarpımlar verir. $\mathbb{Z}/7 \rtimes \mathbb{Z}/3$ için $4 = 2^2$ ve $\gcd(2, 3) = 1$ olduğundan 2 ve 4 birimleri aynı grubu verir.
+$H = \mathbb{Z}/m$ olsun. Bir $\varphi \colon \mathbb{Z}/m \to \operatorname{Aut}(N)$ homomorfizması, $a^m = \mathrm{id}$ sağlayan $a = \varphi_1$ otomorfizmasıyla belirlenir ve o zaman $\varphi_h = a^h$ olur. $\psi_1 = a^k$ olsun, $\gcd(k, m) = 1$ olsun ve $l$, $k$'nin $m$ modülündeki tersi olsun. $\mathbb{Z}/m$'nin $\alpha(h) = lh$ otomorfizması $\psi_{\alpha(1)} = a^{kl} = a = \varphi_1$ verir. Yani @eq:sdp-twist, $\beta = \mathrm{id}$ ile sağlanır. Sözle: $\operatorname{Aut}(N)$'nin aynı devirli alt grubunun $a$ ve $a^k$ üreteçleri izomorf çarpımlar verir. $\mathbb{Z}/7 \rtimes \mathbb{Z}/3$ için $4 = 2^2$ ve $\gcd(2, 3) = 1$ olduğundan 2 ve 4 tersinir elemanları aynı grubu verir.
 
 ## Mertebesi pq olan gruplar
 
 Bölüm 5, $p < q$ asal sayıları ve $p \nmid q - 1$ için mertebesi $pq$ olan her grubun devirli olduğunu ispatladı (@prop:syl-order-pq-cyclic). Yarı direkt çarpımlar öbür durumu çözer.
 
 ::: proposition prop:sdp-order-pq (Mertebesi pq olan gruplar)
-$p < q$ asal sayılar olsun ve $p \mid q - 1$ olsun. İzomorfizmaya kadar mertebesi $pq$ olan tam olarak iki grup vardır: devirli grup $\mathbb{Z}/pq$ ve $U(q)$ içinde mertebesi $p$ olan herhangi bir $b$ için $\varphi_1 = \mu_b$ ile tanımlı, değişmeli olmayan $\mathbb{Z}/q \rtimes_\varphi \mathbb{Z}/p$ grubu.
+$p < q$ asal sayılar olsun ve $p \mid q - 1$ olsun. İzomorfizma farkıyla mertebesi $pq$ olan tam olarak iki grup vardır: devirli grup $\mathbb{Z}/pq$ ve $U(q)$ içinde mertebesi $p$ olan herhangi bir $b$ için $\varphi_1 = \mu_b$ ile tanımlı, değişmeli olmayan $\mathbb{Z}/q \rtimes_\varphi \mathbb{Z}/p$ grubu.
 :::
 
 ::: proof

@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:pa-two-kinds
-1. $\mathbb{N}$ üzerinde ardıl fonksiyonu bire birdir ve $\infty$'u kendisine gönderir. Bu yüzden bire birdir ve $0$ bir değer değildir. Tümevarım aksiyomu sağlanmaz: $\mathbb{N}$, $0$'ı içerir ve $s$ altında kapalıdır ama $\infty$'u içermez.
+1. $\mathbb{N}$ üzerinde ardıl fonksiyonu birebirdir ve $\infty$'u kendisine gönderir. Bu yüzden birebirdir ve $0$ bir değer değildir. Tümevarım aksiyomu sağlanmaz: $\mathbb{N}$, $0$'ı içerir ve $s$ altında kapalıdır ama $\infty$'u içermez.
 2. Cümle $\bigl( (0 = 0 \vee \exists y \, (0 = S(y))) \wedge \forall x \, (\varphi(x) \to \varphi(S(x))) \bigr) \to \forall x \, \varphi(x)$ cümlesidir. Sonucu doğru olduğu için $\mathfrak{N}$ içinde doğrudur: her $n$, $0$'dır ya da $m + 1$ biçimindedir.
 3. $\bar{b}$ parametreleriyle $\mathrm{I}_\varphi$ cümlesi $\forall \bar{y}$ ile başlar ve $\mathfrak{N}$ içinde doğrudur. Bu yüzden her $\bar{b}$ seçimi için $\mathfrak{M}$ içinde de geçerlidir. $\varphi(x, \bar{b})$, $A$ kümesini tanımlasaydı $0$'da geçerli olurdu ve $x$'ten $S(x)$'e geçerdi. Böylece $\mathrm{I}_\varphi$ onun $c$'de de geçerli olmasını sağlardı.
 :::
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:pa-independent
 1. $35 = 2^5 + 2 + 1 = 2^{2^2 + 1} + 2 + 1$. Yani $\beta_2(35) = 3^{3^3 + 1} + 3 + 1 = 3^{28} + 4 = 22\,876\,792\,454\,965$.
-2. $2 = 2^1$ olduğu için $3$ olur ve $g_1 = 2$ bulunur. $3$ tabanında $2$ bir rakamdır, bu yüzden $g_2 = 1$ ve $g_3 = 0$ olur.
+2. $2 = 2^1$ olduğu için $3$ olur ve $g_1 = 2$ bulunur. $3$ tabanında $2$ tek basamaklıdır, bu yüzden $g_2 = 1$ ve $g_3 = 0$ olur.
 3. @cor:henk-strong-completeness gereğince $\mathsf{PA}$ bu cümleyi gerektirmez ($\mathsf{PA} \not\models$). Yani $\mathsf{PA}$'nın bir modeli onun değillemesini sağlar. Bu modelde, bir elemandan başlayan Goodstein dizisi hiçbir zaman $0$'a ulaşmaz.
 :::
 

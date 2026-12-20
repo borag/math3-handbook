@@ -109,7 +109,7 @@ Bir kümenin alt kümeleri, içerme ile sıralandığında, sınırları kesişi
 
 ## Cisimler
 
-Cebirdeki kategorilerin hepsinin limitleri yoktur. Morfizmaları halka homomorfizmaları olan cisimler kategorisini düşünün. Cisimlerin bir $f \colon K \to K'$ halka homomorfizması bire birdir, çünkü çekirdeği $K$'nin $1$'i içermeyen bir idealidir, yani $\{0\}$'dır. Dolayısıyla $f$, $K$'nin [[prime-field|asal cismini]] $K'$'nin asal cismine gönderir ve $K$ ile $K'$ aynı karakteristiğe sahiptir.
+Cebirdeki kategorilerin hepsinin limitleri yoktur. Morfizmaları halka homomorfizmaları olan cisimler kategorisini düşünün. Cisimlerin bir $f \colon K \to K'$ halka homomorfizması birebirdir, çünkü çekirdeği $K$'nin $1$'i içermeyen bir idealidir, yani $\{0\}$'dır. Dolayısıyla $f$, $K$'nin [[prime-field|asal cismini]] $K'$'nin asal cismine gönderir ve $K$ ile $K'$ aynı karakteristiğe sahiptir.
 
 ::: proposition prop:lim-fields (Cisimlerin az limiti vardır)
 Cisimler kategorisinde $\mathbb{F}_2$ ile $\mathbb{F}_3$'ün çarpımı yoktur, $\mathbb{F}_2$ ile $\mathbb{F}_3$'ün koçarpımı yoktur, başlangıç nesnesi yoktur ve son nesne yoktur.

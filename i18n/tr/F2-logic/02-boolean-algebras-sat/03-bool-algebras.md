@@ -27,7 +27,7 @@ Bunlar, E. V. Huntington'ın 1904'te verdiği postulatlara yakındır [@huntingt
 ## Örnekler
 
 1. Boş olmayan bir $X$ kümesinin kuvvet kümesi $\mathcal{P}(X)$. İşlemler $\cup$, $\cap$ ve $A' = X \setminus A$ tümleyenidir, $0 = \varnothing$ ve $1 = X$ alınır. Aksiyomlar F1 içindeki küme yasalarıdır.
-2. $a \vee b = \max(a, b)$, $a \wedge b = \min(a, b)$ ve $a' = 1 - a$ ile $\mathbf{2} = \{0, 1\}$ kümesi. Bu, bir elemanlı $X$ kümesi için $\mathcal{P}(X)$ ile aynıdır; $\varnothing$'yi 0'a ve $X$'i 1'e gönderen bire bir örten eşleme bunu gösterir.
+2. $a \vee b = \max(a, b)$, $a \wedge b = \min(a, b)$ ve $a' = 1 - a$ ile $\mathbf{2} = \{0, 1\}$ kümesi. Bu, bir elemanlı $X$ kümesi için $\mathcal{P}(X)$ ile aynıdır; $\varnothing$'yi 0'a ve $X$'i 1'e gönderen birebir örten eşleme bunu gösterir.
 3. $A$ ya da $\mathbb{N} \setminus A$ sonlu olan $A \subseteq \mathbb{N}$ alt kümeleri, işlemler $\mathcal{P}(\mathbb{N})$ içindeki gibi. Bu tür kümelerin birleşimi, kesişimi ve tümleyeni yine bu türdendir (@exr:bool-finite-cofinite).
 4. Denklik sınıflarına ayrılmış formüller; bu örneği şimdi kuruyoruz.
 

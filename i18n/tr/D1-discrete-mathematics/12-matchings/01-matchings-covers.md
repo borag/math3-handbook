@@ -25,7 +25,7 @@ Bir $G$ çizgesinde bir $M$ eşlemesi, $G$'nin her köşesini örtüyorsa **mük
 $n$ köşeli bir çizgenin mükemmel eşlemesinin $n/2$ ayrıtı vardır, bu yüzden $n$ çift olmalıdır. Tarafları $X$ ve $Y$ olan bir iki parçalı çizgede çoğu zaman daha azını isteriz: $X$'i örten bir eşleme. Bu eşlemenin $\lvert X \rvert$ ayrıtı vardır ve $\lvert X \rvert = \lvert Y \rvert$ olduğunda mükemmeldir.
 
 ::: example ex:match-count-perfect (Mükemmel eşlemeleri saymak)
-$K_{n,n}$ tam iki parçalı çizgesinin $n!$ mükemmel eşlemesi vardır: $x_1$'in eşi $n$ yolla, sonra $x_2$'nin eşi $n - 1$ yolla seçilebilir ve böyle devam eder. $K_{n,n}$'nin bir mükemmel eşlemesi, $X$'ten $Y$'ye bir bire bir örten fonksiyonla aynı şeydir. $K_{2n}$ tam çizgesinin
+$K_{n,n}$ tam iki parçalı çizgesinin $n!$ mükemmel eşlemesi vardır: $x_1$'in eşi $n$ yolla, sonra $x_2$'nin eşi $n - 1$ yolla seçilebilir ve böyle devam eder. $K_{n,n}$'nin bir mükemmel eşlemesi, $X$'ten $Y$'ye bir birebir örten fonksiyonla aynı şeydir. $K_{2n}$ tam çizgesinin
 $$ (2n - 1)(2n - 3) \cdots 3 \cdot 1 = \frac{(2n)!}{2^n \, n!} $$
 mükemmel eşlemesi vardır: en küçük köşenin eşi için $2n - 1$ seçenek vardır ve geri kalanı $K_{2n-2}$'nin bir mükemmel eşlemesidir. $K_4$ için 3 tane vardır; bunlar dört kişiyi iki çifte ayırmanın üç yoludur.
 :::

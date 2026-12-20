@@ -73,11 +73,11 @@ $A$, $C(K)$'nin noktaları ayıran bir alt cebiri olsun. $A$'nın bütün fonksi
 :::
 
 ::: exercise exr:sw-injective {level=3}
-$K$ kompakt bir metrik uzay olsun ve $g \colon K \to \mathbb{R}^n$ sürekli ve bire bir olsun; bileşenleri $g_1, \dots, g_n$ olsun.
+$K$ kompakt bir metrik uzay olsun ve $g \colon K \to \mathbb{R}^n$ sürekli ve birebir olsun; bileşenleri $g_1, \dots, g_n$ olsun.
 
 1. $g_1, \dots, g_n$ cinsinden polinomların $C(K)$ içinde yoğun olduğunu gösterin.
 2. $g(K)$ kümesinin kompakt olduğunu ve her $f \in C(K)$ fonksiyonunun $F \in C(g(K))$ için $F \circ g$ biçiminde olduğunu gösterin. 1. maddeyi @cor:sw-several-variables sonucundan çıkarın.
-3. $g_1$ bire bir ise her $f \in C(K)$ fonksiyonunun yalnızca $g_1$ fonksiyonu cinsinden yazılan polinomların düzgün limiti olduğunu gösterin. Birim çember üzerinde böyle bir fonksiyon bulun ya da böylesinin olmadığını gösterin.
+3. $g_1$ birebir ise her $f \in C(K)$ fonksiyonunun yalnızca $g_1$ fonksiyonu cinsinden yazılan polinomların düzgün limiti olduğunu gösterin. Birim çember üzerinde böyle bir fonksiyon bulun ya da böylesinin olmadığını gösterin.
 :::
 
 ::: exercise exr:sw-products {level=3}
@@ -98,7 +98,7 @@ $f \in C[a, b]$ ve $n \ge 0$ olsun.
 :::
 
 ::: exercise exr:sw-muntz {level=4 source=muntz1914}
-$0 < \lambda_1 < \lambda_2 < \dots$ ve $\lambda_k \to \infty$ olsun. Müntz teoremi, $1, x^{\lambda_1}, x^{\lambda_2}, \dots$ fonksiyonlarının gerdiği alt uzayın ancak ve ancak $\sum_k 1/\lambda_k = \infty$ ise $C[0, 1]$ içinde yoğun olduğunu söyler. Bu alıştırma koşulun yeterli olduğunu ispatlar. Gram determinantları kuramından şu formülü kabul edin. Hiçbir $\lambda_k$'ya eşit olmayan $m \ge 0$ için $x^m$'nin, $x^{\lambda_1}, \dots, x^{\lambda_n}$ fonksiyonlarının gerdiği alt uzaya $\big( \int_0^1 h^2 \big)^{1/2}$ normundaki uzaklığı $D_n$ şöyledir:
+$0 < \lambda_1 < \lambda_2 < \dots$ ve $\lambda_k \to \infty$ olsun. Müntz teoremi, $1, x^{\lambda_1}, x^{\lambda_2}, \dots$ fonksiyonlarının gerdiği alt uzayın ancak ve ancak $\sum_k 1/\lambda_k = \infty$ ise $C[0, 1]$ içinde yoğun olduğunu söyler. Bu alıştırma koşulun yeterli olduğunu ispatlar. Gram determinantları teorisinden şu formülü kabul edin. Hiçbir $\lambda_k$'ya eşit olmayan $m \ge 0$ için $x^m$'nin, $x^{\lambda_1}, \dots, x^{\lambda_n}$ fonksiyonlarının gerdiği alt uzaya $\big( \int_0^1 h^2 \big)^{1/2}$ normundaki uzaklığı $D_n$ şöyledir:
 $$ D_n = \frac{1}{\sqrt{2m + 1}} \prod_{k=1}^{n} \frac{|\lambda_k - m|}{\lambda_k + m + 1} . $$
 
 1. $\sum_k 1/\lambda_k = \infty$ olduğunda $D_n \to 0$ olduğunu gösterin. $\ln(1 - u) \le -u$ eşitsizliğini kullanın.

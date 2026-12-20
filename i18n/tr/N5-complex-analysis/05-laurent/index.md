@@ -1,5 +1,5 @@
 ---
-title: Laurent serisi ve ayrık tekil noktalar
+title: Laurent serisi ve yalıtılmış tekil noktalar
 source: content/N5-complex-analysis/05-laurent/index.md
 source_hash: "db707a40"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -14,14 +14,14 @@ $f(z) = 1/(z(z - 1))$ fonksiyonunun $z - c$ kuvvetlerinin toplamı olduğu üç 
 
 Böyle bir seri bir Laurent serisidir. İlk kısım, bir halka üzerinde holomorf olan her fonksiyonun bir Laurent serisinin toplamı olduğunu ve katsayıların çemberler üzerindeki integrallerle verildiğini gösterir. İkinci kısım, bilinen kuvvet serilerinden Laurent serilerini hesaplar. $z/(e^z - 1)$ fonksiyonunun katsayıları olarak Bernoulli sayılarını bulur.
 
-Bir fonksiyonun tanımlı olmadığı ama küçük bir delinmiş disk üzerinde holomorf olduğu noktaya ayrık tekil nokta denir. Delinmiş disk üzerindeki Laurent serisi bu noktaları üç türe ayırır. Kaldırılabilir tekil noktada fonksiyon, holomorf bir fonksiyona genişler. Kutupta fonksiyon, $1/(z - a)$'nın bir kuvveti gibi $\infty$'a gider. Esaslı tekil noktada fonksiyonun değerleri her karmaşık sayıya yaklaşır. $\infty$ noktası da aynı şemaya uyar. Bunun bir sonucu olarak, bütün Riemann küresi üzerinde meromorf olan bir fonksiyon rasyonel bir fonksiyondur ve ispat onun kısmi kesirlerini verir.
+Bir fonksiyonun tanımlı olmadığı ama küçük bir delinmiş disk üzerinde holomorf olduğu noktaya yalıtılmış tekil nokta denir. Delinmiş disk üzerindeki Laurent serisi bu noktaları üç türe ayırır. Kaldırılabilir tekil noktada fonksiyon, holomorf bir fonksiyona genişler. Kutupta fonksiyon, $1/(z - a)$'nın bir kuvveti gibi $\infty$'a gider. Esaslı tekil noktada fonksiyonun değerleri her karmaşık sayıya yaklaşır. $\infty$ noktası da aynı şemaya uyar. Bunun bir sonucu olarak, bütün Riemann küresi üzerinde meromorf olan bir fonksiyon rasyonel bir fonksiyondur ve ispat onun kısmi kesirlerini verir.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir fonksiyonun holomorf olduğu her halka üzerinde Laurent serisini bulmak ve katsayılarını integraller olarak bulmak;
-- bir ayrık tekil noktanın kaldırılabilir mi, kutup mu, esaslı mı olduğuna karar vermek ve bir kutbun mertebesini bulmak;
+- bir yalıtılmış tekil noktanın kaldırılabilir mi, kutup mu, esaslı mı olduğuna karar vermek ve bir kutbun mertebesini bulmak;
 - bir fonksiyonun tekil nokta yakınındaki davranışını bulmak için Riemann teoremini ve Casorati-Weierstrass teoremini kullanmak;
 - bir fonksiyonun $\infty$ noktasındaki tekilliğini bulmak ve bir rasyonel fonksiyonu bir polinom ile esas kısımlarının toplamı olarak yazmak;
 - yamuk kuralıyla, bir çember üzerindeki değerlerden Laurent katsayılarını hesaplamak.

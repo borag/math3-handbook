@@ -25,7 +25,7 @@ Her durumda izomorfizma tektir; madde 2 ya da madde 3'teki durumda $b$ ya da $a$
 ::: proof
 $f$ şu küme olsun:
 $$ f = \{(a, b) \in A \times B : A_a \cong B_b\} . $$ {#eq:wo-matching}
-*Adım 1: $f$ bire bir bir fonksiyondur.* $(a, b)$ ve $(a, b')$ ikilileri $f$ içindeyse $B_b \cong A_a \cong B_{b'}$ olur, dolayısıyla @prop:wo-segments-distinct gereğince $b = b'$ olur. Aynı biçimde $f$ içindeki $(a, b)$ ve $(a', b)$ ikilileri $a = a'$ verir. $D \subseteq A$, $f$'nin tanım kümesi ve $R \subseteq B$ görüntü kümesi olsun.
+*Adım 1: $f$ birebir bir fonksiyondur.* $(a, b)$ ve $(a, b')$ ikilileri $f$ içindeyse $B_b \cong A_a \cong B_{b'}$ olur, dolayısıyla @prop:wo-segments-distinct gereğince $b = b'$ olur. Aynı biçimde $f$ içindeki $(a, b)$ ve $(a', b)$ ikilileri $a = a'$ verir. $D \subseteq A$, $f$'nin tanım kümesi ve $R \subseteq B$ görüntü kümesi olsun.
 
 *Adım 2: $f$ artandır.* $(a, b) \in f$ ve $a' < a$ olsun. $g : A_a \to B_b$ izomorfizma olsun. $g$, $A_a$'nın $A_{a'}$ dilimini $B_b$'nin $g(a')$ altındaki dilimine örten biçimde götürür, yani $A_{a'} \cong B_{g(a')}$ olur. Demek ki $a' \in D$ ve $f(a') = g(a') < b = f(a)$. Bu iki şeyi gösterir: $D$, $A$'nın bir başlangıç dilimidir ve $f$ artandır. $A$ ile $B$'nin rolleri değiştirilerek yapılan aynı akıl yürütme, $R$'nin $B$'nin bir başlangıç dilimi olduğunu gösterir. Böylece $f$, $D$'yi $R$ üzerine götüren bir izomorfizmadır.
 

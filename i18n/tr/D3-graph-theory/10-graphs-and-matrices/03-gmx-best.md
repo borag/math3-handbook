@@ -67,10 +67,10 @@ $1, 2, 3$ üzerinde, her iki köşe arasında iki yay bulunan tam yönlü çizge
 
 ## de Bruijn dizilerini saymak
 
-@def:dig-de-bruijn-graph içindeki $B(k, n)$ de Bruijn çizgesinin bir Euler devresi bir de Bruijn dizisi verir ve her dizi tek bir devreden gelir. Bu yüzden de Bruijn dizilerinin sayısı, kaydırmalar dışında, $\operatorname{ec}(B(k, n))$'dir.
+@def:dig-de-bruijn-graph içindeki $B(k, n)$ de Bruijn çizgesinin bir Euler devresi bir de Bruijn dizisi verir ve her dizi tek bir devreden gelir. Bu yüzden de Bruijn dizilerinin sayısı, kaydırmalar farkıyla, $\operatorname{ec}(B(k, n))$'dir.
 
 ::: proposition prop:gmx-de-bruijn-count (de Bruijn dizilerinin sayısı)
-$k \ge 2$ ve $n \ge 2$ için, $k$ ve $n$ değerlerine ait de Bruijn dizileri kaydırmalar dışında tam olarak $(k!)^{k^{n-1}}/k^n$ tanedir.
+$k \ge 2$ ve $n \ge 2$ için, $k$ ve $n$ değerlerine ait de Bruijn dizileri kaydırmalar farkıyla tam olarak $(k!)^{k^{n-1}}/k^n$ tanedir.
 :::
 
 ::: proof

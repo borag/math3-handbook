@@ -61,7 +61,7 @@ reviewed_by: ""
 ::: solution exr:itm-laplacian-n3
 1. $A_1 = 16 \operatorname{tridiag}(-1, 2, -1)$. Özdeğerleri $64 \sin^{2}(\pi/8) \approx 9.37$, $64 \sin^{2}(\pi/4) = 32$ ve $64 \sin^{2}(3\pi/8) \approx 54.6$'dır.
 2. $v = (\frac{\sqrt{2}}{2}, 1, \frac{\sqrt{2}}{2})$ ile: birinci satır $32 \cdot \frac{\sqrt{2}}{2} - 16 = 16\sqrt{2} - 16 \approx 6.63$ verir, ikinci satır $-16\sqrt{2} + 32 \approx 9.37$ verir. İkisi de $v$'nin elemanının $9.37$ katıdır ve üçüncü satır yine birinci satırdır.
-3. $\kappa_2 = 54.6 / 9.37 \approx 5.83$, bu da $\cot^{2}(\pi/8) = (1 + \sqrt{2})^{2} \approx 5.828$'dir. $4/(\pi^{2} h^{2}) = 64/\pi^{2} \approx 6.5$ kestirimi bu kaba $h$ için yüzde 11 büyüktür.
+3. $\kappa_2 = 54.6 / 9.37 \approx 5.83$, bu da $\cot^{2}(\pi/8) = (1 + \sqrt{2})^{2} \approx 5.828$'dir. $4/(\pi^{2} h^{2}) = 64/\pi^{2} \approx 6.5$ kestirimi bu kaba $h$ için $\%11$ büyüktür.
 :::
 
 ::: solution exr:itm-cg-step

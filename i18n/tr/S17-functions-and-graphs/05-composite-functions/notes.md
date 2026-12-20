@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Leonhard Euler, $f(x)$ gösterimini ilk kez 1734'te kullandı [@miller2026fn]. Richard Dedekind, 1888 tarihli bir çalışmasında fonksiyonu, bir kümenin başka bir kümeye dönüşümü olarak tanımladı. Orada dönüşümlerin bileşkesini, birim dönüşümü ve bire bir dönüşümleri tanıttı [@miller2026fn]. @exr:fcomp-dedekind onun fikirlerini kullanır.
+Leonhard Euler, $f(x)$ gösterimini ilk kez 1734'te kullandı [@miller2026fn]. Richard Dedekind, 1888 tarihli bir çalışmasında fonksiyonu, bir kümenin başka bir kümeye dönüşümü olarak tanımladı. Orada dönüşümlerin bileşkesini, birim dönüşümü ve birebir dönüşümleri tanıttı [@miller2026fn]. @exr:fcomp-dedekind onun fikirlerini kullanır.
 
 G. H. Hardy, 1908 tarihli A Course of Pure Mathematics adlı kitabında “bileşke fonksiyon” adını, “fonksiyonun fonksiyonu” adıyla birlikte kullandı. Fransızca “fonction composée” adını izledi [@miller2026c].
 

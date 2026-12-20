@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ## Buradan nereye
 
-Halkalar cildinde, bu bölümdeki $U(n)$ grupları $\mathbb{Z}/n$ halkalarının birimler grubudur. Klasik geometri cildi, dönme grubu $\mathrm{SO}(3)$'ün sonlu alt gruplarını Platon cisimleriyle bulur. Devirli ve dihedral gruplardan başka bunlar dörtyüzlü, küp ve yirmiyüzlünün dönme gruplarıdır ve ilki @fig:cls-tetrahedron-a4 içindeki $A_4$'tür. Lean kütüphanesi Mathlib, dihedral grupları `DihedralGroup` olarak, disiklik grupları $\mathrm{Dic}_n$ ise `QuaternionGroup` olarak tanımlar. $Q_8$ bunun $n = 2$ durumudur.
+Halkalar cildinde, bu bölümdeki $U(n)$ grupları $\mathbb{Z}/n$ halkalarının tersinir elemanlar grubudur. Klasik geometri cildi, dönme grubu $\mathrm{SO}(3)$'ün sonlu alt gruplarını Platon cisimleriyle bulur. Devirli ve dihedral gruplardan başka bunlar dörtyüzlü, küp ve yirmiyüzlünün dönme gruplarıdır ve ilki @fig:cls-tetrahedron-a4 içindeki $A_4$'tür. Lean kütüphanesi Mathlib, dihedral grupları `DihedralGroup` olarak, disiklik grupları $\mathrm{Dic}_n$ ise `QuaternionGroup` olarak tanımlar. $Q_8$ bunun $n = 2$ durumudur.
 
 ## Başka kitaplar
 

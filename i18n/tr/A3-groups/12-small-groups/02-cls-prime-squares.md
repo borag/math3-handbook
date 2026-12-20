@@ -15,7 +15,7 @@ $p$ bir asal olsun. Mertebesi $p$ olan her grup $\mathbb{Z}/p$ ile izomorftur. M
 :::
 
 ::: proof
-$|G| = p$ olsun. @cor:cos-prime-order gereğince $G$ devirlidir. $g$, $G$'yi üretsin. $\mathbb{Z}/p \to G$, $k \mapsto g^k$ dönüşümü $g^p = e$ olduğu için iyi tanımlıdır, üs kuralları gereğince bir homomorfizmadır ve örtendir. İki kümenin de $p$ elemanı vardır, bu yüzden dönüşüm bire bir örtendir. Lagrange teoremi gereğince $e$ dışındaki her elemanın mertebesi $p$'dir.
+$|G| = p$ olsun. @cor:cos-prime-order gereğince $G$ devirlidir. $g$, $G$'yi üretsin. $\mathbb{Z}/p \to G$, $k \mapsto g^k$ dönüşümü $g^p = e$ olduğu için iyi tanımlıdır, üs kuralları gereğince bir homomorfizmadır ve örtendir. İki kümenin de $p$ elemanı vardır, bu yüzden dönüşüm birebir örtendir. Lagrange teoremi gereğince $e$ dışındaki her elemanın mertebesi $p$'dir.
 :::
 
 Böylece 2, 3, 5, 7, 11 ve 13 mertebelerinin her biri bir grup verir. Asal mertebeli bir grubun $\{e\}$ ve kendisi dışında alt grubu yoktur, çünkü bir alt grubun mertebesi $p$'yi böler.

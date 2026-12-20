@@ -69,7 +69,7 @@ $F \colon SO(3) \to S^2$, $F(A) = A\mathbf{e}_3$ olsun; bu, kuzey kutbunun gör�
 ## Difeomorfizmalar
 
 ::: definition def:tgt-diffeomorphism (Difeomorfizma)
-Bire bir örten olan ve tersi $F^{-1} \colon N \to M$ pürüzsüz olan pürüzsüz bir $F \colon M \to N$ dönüşümüne **manifoldların difeomorfizması** (diffeomorphism of manifolds) denir. Aralarında bir difeomorfizma bulunan iki manifolda **difeomorf** (diffeomorphic) denir.
+Birebir örten olan ve tersi $F^{-1} \colon N \to M$ pürüzsüz olan pürüzsüz bir $F \colon M \to N$ dönüşümüne **manifoldların difeomorfizması** (diffeomorphism of manifolds) denir. Aralarında bir difeomorfizma bulunan iki manifolda **difeomorf** (diffeomorphic) denir.
 :::
 
 Birim haritalarıyla $\mathbb{R}^n$'nin açık kümeleri için bu, N2'nin [[diffeomorphism|difeomorfizması]]dır. Difeomorf manifoldlar kalkülüs açısından aynıdır. Bir difeomorfizma bir homeomorfizmadır ve @prop:tgt-composition iki difeomorfizmanın bileşkesinin ve bir difeomorfizmanın tersinin difeomorfizma olduğunu gösterir. Her pürüzsüz $\varphi \colon U \to \varphi(U)$ haritası, @prop:tgt-composition gereğince bir difeomorfizmadır.
@@ -83,7 +83,7 @@ $F \colon \mathbb{R}_\psi \to \mathbb{R}$, $F(t) = t^3$ dönüşümü bir difeom
 :::
 
 ::: proof
-$F$ dönüşümü, tersi $F^{-1}(t) = t^{1/3}$ olan bire bir örten bir dönüşümdür. $\psi$ ve $\mathrm{id}$ haritalarında yerel temsilcisi $\mathrm{id} \circ F \circ \psi^{-1}(s) = (s^{1/3})^3 = s$ olur. $F^{-1}$'in $\mathrm{id}$ ve $\psi$ haritalarındaki yerel temsilcisi $\psi \circ F^{-1}(t) = (t^{1/3})^3 = t$ olur. İkisi de $\mathbb{R}$'nin birim dönüşümüdür ve bu pürüzsüzdür.
+$F$ dönüşümü, tersi $F^{-1}(t) = t^{1/3}$ olan birebir örten bir dönüşümdür. $\psi$ ve $\mathrm{id}$ haritalarında yerel temsilcisi $\mathrm{id} \circ F \circ \psi^{-1}(s) = (s^{1/3})^3 = s$ olur. $F^{-1}$'in $\mathrm{id}$ ve $\psi$ haritalarındaki yerel temsilcisi $\psi \circ F^{-1}(t) = (t^{1/3})^3 = t$ olur. İkisi de $\mathbb{R}$'nin birim dönüşümüdür ve bu pürüzsüzdür.
 :::
 
 $F$'nin $\mathbb{R}$ kümesinin birim dönüşümü olmadığına dikkat edin. $\mathbb{R}_\psi \to \mathbb{R}$ birim dönüşümünün yerel temsilcisi $s \mapsto s^{1/3}$'tür ve bu, $0$'da pürüzsüz değildir. Yani birim dönüşüm bir homeomorfizmadır ama bir difeomorfizma değildir; $t \mapsto t^3$ dönüşümü ise bir difeomorfizmadır. İki atlas farklıdır ama manifoldların özellikleri aynıdır.

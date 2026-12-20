@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tgt-inverse
-1. Jacobi determinantı $e^{2x} > 0$ olur, dolayısıyla @thm:tgt-inverse-function gereğince $F$, $\mathbb{R}^2$'nin her noktasında yerel difeomorfizmadır. $F(x, y + 2\pi) = F(x, y)$ olduğundan $F$ bire bir değildir. Bu yüzden görüntüsü olan $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ üzerine bir difeomorfizma değildir.
+1. Jacobi determinantı $e^{2x} > 0$ olur, dolayısıyla @thm:tgt-inverse-function gereğince $F$, $\mathbb{R}^2$'nin her noktasında yerel difeomorfizmadır. $F(x, y + 2\pi) = F(x, y)$ olduğundan $F$ birebir değildir. Bu yüzden görüntüsü olan $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ üzerine bir difeomorfizma değildir.
 2. Kaynakta bir açı haritasında ve hedefte uygun bir açı haritasında dönüşüm $\theta \mapsto 2\theta$ olur ve türevi $2 \ne 0$ eder. Dolayısıyla yerel difeomorfizmadır. Her $e^{i\alpha}$ noktasının $e^{i\alpha/2}$ ve $-e^{i\alpha/2}$ olmak üzere iki ters görüntüsü vardır.
 3. Bir homeomorfizmanın hiçbir noktada türevi olmayabilir, dolayısıyla zincir kuralı onun hakkında bir şey söylemez. Homeomorfizmalar için ilgili önerme Brouwer'in boyut değişmezliğidir [@brouwer1911b] ve ispatı cebirsel topoloji gerektirir.
 :::
@@ -95,7 +95,7 @@ $(-\pi/2, \pi/2)$ üzerinde açı haritası, $x > 0$ olan noktalar üzerine $\th
 :::
 
 ::: solution exr:tgt-circle-bundle
-1. $\mathbf{p} = (\cos\theta, \sin\theta)$ için bir $\mathbf{v}$ vektörü, ancak ve ancak $\mathbf{v} = t(-\sin\theta, \cos\theta)$ ise $\mathbf{p}$'ye ortogonaldir ve bu durumda $t = -p^2 v^1 + p^1 v^2$ olur. Dolayısıyla $\chi$, $\theta(W) \times \mathbb{R}$ üzerine bir bire bir örten dönüşümdür ve tersi $(\theta, t) \mapsto \big( (\cos\theta, \sin\theta), \, t(-\sin\theta, \cos\theta) \big)$ olur. Bu ters, $\mathbb{R}^4$'e giden pürüzsüz bir dönüşümdür. Bir açı fonksiyonu, $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ içinde $W$ üzerindeki açık koni üzerinde pürüzsüzdür, dolayısıyla $\chi$, $\mathbb{R}^4$'ün bir açık kümesindeki pürüzsüz bir dönüşümün kısıtlamasıdır. Böylece her $\chi$ bir homeomorfizmadır, haritalar $E$'yi örter ve $E$, $\mathbb{R}^4$'ün bir alt kümesi olarak Hausdorff ve ikinci sayılabilirdir. @lem:smf-ambient-charts gereğince bu haritalardan herhangi ikisi pürüzsüz uyumludur.
+1. $\mathbf{p} = (\cos\theta, \sin\theta)$ için bir $\mathbf{v}$ vektörü, ancak ve ancak $\mathbf{v} = t(-\sin\theta, \cos\theta)$ ise $\mathbf{p}$'ye ortogonaldir ve bu durumda $t = -p^2 v^1 + p^1 v^2$ olur. Dolayısıyla $\chi$, $\theta(W) \times \mathbb{R}$ üzerine bir birebir örten dönüşümdür ve tersi $(\theta, t) \mapsto \big( (\cos\theta, \sin\theta), \, t(-\sin\theta, \cos\theta) \big)$ olur. Bu ters, $\mathbb{R}^4$'e giden pürüzsüz bir dönüşümdür. Bir açı fonksiyonu, $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ içinde $W$ üzerindeki açık koni üzerinde pürüzsüzdür, dolayısıyla $\chi$, $\mathbb{R}^4$'ün bir açık kümesindeki pürüzsüz bir dönüşümün kısıtlamasıdır. Böylece her $\chi$ bir homeomorfizmadır, haritalar $E$'yi örter ve $E$, $\mathbb{R}^4$'ün bir alt kümesi olarak Hausdorff ve ikinci sayılabilirdir. @lem:smf-ambient-charts gereğince bu haritalardan herhangi ikisi pürüzsüz uyumludur.
 2. Açı haritasının doğal haritasında $TS^1$'in bir noktası $(\theta, a)$ olur; bu, $a \, \partial/\partial\theta$ vektörüdür. Birinci dönüşüm altındaki görüntüsü $\big( \mathbf{p}, a(-\sin\theta, \cos\theta) \big)$ olur ve $\chi$ haritası bu noktaya $(\theta, a)$ değerini verir. Dolayısıyla yerel temsilci birim dönüşümdür ve dönüşüm bir difeomorfizmadır. İkinci dönüşümün açı haritasında ve $\chi$ içindeki temsilcisi $(\theta, t) \mapsto (\theta, t)$ olur, dolayısıyla o da bir difeomorfizmadır.
 :::
 
@@ -125,7 +125,7 @@ $$ g_i(\mathbf{x}) = \int_0^1 \frac{\partial f}{\partial x^i}\big( \mathbf{a} + 
 
 ::: solution exr:tgt-curve-classes
 1. $\psi$, $p$ noktasında ikinci bir harita ve $\tau = \psi \circ \varphi^{-1}$, $\varphi(p)$ yakınında olsun. $\mathbb{R}^n$'de zincir kuralı gereğince $(\psi \circ \gamma)'(0) = D\tau\big( \varphi(p) \big) (\varphi \circ \gamma)'(0)$ olur ve $\sigma$ için de aynısı geçerlidir. Dolayısıyla $\varphi$ haritasında eşit olan türevler, $\psi$ haritasında da eşittir.
-2. @prop:tgt-velocity-derivation gereğince $\gamma'(0)$'ın $\partial/\partial x^i|_p$ tabanındaki bileşenleri $(\varphi \circ \gamma)'(0)$'ın bileşenleridir. Dolayısıyla denk eğrilerin hız vektörü aynıdır ve dönüşüm iyi tanımlıdır. Aynı nedenle bire birdir. $v = \sum_i v^i \, \partial/\partial x^i|_p$ için, küçük $\lvert t \rvert$ değerlerinde $\gamma(t) = \varphi^{-1}\big( \varphi(p) + t\mathbf{v} \big)$ eğrisinin hız vektörü $v$ olur. Dolayısıyla dönüşüm örtendir.
+2. @prop:tgt-velocity-derivation gereğince $\gamma'(0)$'ın $\partial/\partial x^i|_p$ tabanındaki bileşenleri $(\varphi \circ \gamma)'(0)$'ın bileşenleridir. Dolayısıyla denk eğrilerin hız vektörü aynıdır ve dönüşüm iyi tanımlıdır. Aynı nedenle birebirdir. $v = \sum_i v^i \, \partial/\partial x^i|_p$ için, küçük $\lvert t \rvert$ değerlerinde $\gamma(t) = \varphi^{-1}\big( \varphi(p) + t\mathbf{v} \big)$ eğrisinin hız vektörü $v$ olur. Dolayısıyla dönüşüm örtendir.
 3. $\varphi$ haritasında toplam, küçük $\lvert t \rvert$ için $t \mapsto \varphi^{-1}\big( \varphi(\gamma(t)) + \varphi(\sigma(t)) - \varphi(p) \big)$ eğrisinin sınıfıdır. Haritadaki türevi iki türevin toplamıdır.
 :::
 
@@ -142,7 +142,7 @@ Dolayısıyla $F(\operatorname{Int} M) \subseteq \operatorname{Int} N$ olur ve $
 :::
 
 ::: solution exr:tgt-sphere-bundle
-1. @prop:tgt-level-set gereğince $d\iota_p$ bire birdir ve görüntüsü $\mathbf{p}^\perp$ olur. Dolayısıyla $\Phi$, $T_pS^2$ lifini $E$'nin $(\mathbf{p}, \mathbf{v})$ elemanlarının kümesi üzerine bire bir gönderir ve $\Phi$ bire bir örten bir dönüşümdür.
+1. @prop:tgt-level-set gereğince $d\iota_p$ birebirdir ve görüntüsü $\mathbf{p}^\perp$ olur. Dolayısıyla $\Phi$, $T_pS^2$ lifini $E$'nin $(\mathbf{p}, \mathbf{v})$ elemanlarının kümesi üzerine birebir gönderir ve $\Phi$ birebir örten bir dönüşümdür.
 2. $\varphi_N$'nin $E$'ye taşınan doğal haritasının tersi $(\mathbf{u}, \mathbf{w}) \mapsto \big( \varphi_N^{-1}(\mathbf{u}), \, D\varphi_N^{-1}(\mathbf{u}) \mathbf{w} \big)$ olur ve bu ters, $\mathbb{R}^6$'ya giden pürüzsüz bir dönüşümdür. $\varphi_N$ haritası, $z < 1$ üzerinde pürüzsüz olan $\Phi_N(x, y, z) = (x, y)/(1 - z)$ dönüşümünün kısıtlamasıdır. $\Phi_N \circ \varphi_N^{-1} = \mathrm{id}$ olduğundan $\mathbf{w} = D\Phi_N(\mathbf{p}) \mathbf{v}$ olur. Dolayısıyla taşınan harita, $\{ z < 1 \} \times \mathbb{R}^3$ üzerinde pürüzsüz olan $(\mathbf{p}, \mathbf{v}) \mapsto \big( \Phi_N(\mathbf{p}), D\Phi_N(\mathbf{p})\mathbf{v} \big)$ dönüşümünün kısıtlamasıdır. $\varphi_S$ haritası için $z$ yerine $-z$ yazılır.
 3. Geçiş dönüşümü, @eq:smf-inversion gereğince $s = \lVert \mathbf{u} \rVert^2$ olmak üzere $\tau(\mathbf{u}) = \mathbf{u}/s$ olur. Kısmi türevleri $\partial(u^i/s)/\partial u^j = \delta_{ij}/s - 2u^i u^j/s^2$ olur. Dolayısıyla @eq:tgt-bundle-transition şöyle yazılır:
 $$ (\mathbf{u}, \mathbf{v}) \mapsto \Big( \frac{\mathbf{u}}{s}, \ \frac{1}{s}\Big( \mathbf{v} - \frac{2(\mathbf{u} \cdot \mathbf{v})}{s} \mathbf{u} \Big) \Big) , \qquad \mathbf{u} \ne \mathbf{0} . $$

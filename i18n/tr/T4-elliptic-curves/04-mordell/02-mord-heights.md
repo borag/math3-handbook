@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yükseklik, bir sayıyı yazmak için kaç rakam gerektiğini ölçer. Rasyonel sayılar için ölçü, payın ve paydanın büyük olanıdır.
+Yükseklik, bir sayıyı yazmak için kaç basamak gerektiğini ölçer. Rasyonel sayılar için ölçü, payın ve paydanın büyük olanıdır.
 
 ::: definition def:mord-height (Rasyonel sayının yüksekliği)
 Bir $x \neq 0$ rasyonel sayısını $q > 0$ olmak üzere en sade biçimde $p/q$ olarak yazın ve $0 = 0/1$ yazın. $x$'in yüksekliği şudur:
@@ -39,7 +39,7 @@ $E$, bir Weierstrass denklemiyle verilen $\mathbb{Q}$ üzerinde bir eliptik eğr
 $$ h(P) = h(x(P)) = \log H(x(P)) \quad \text{şu koşulda: } P \neq O , \qquad h(O) = 0 . $$
 :::
 
-Naif yükseklik, izomorfizma farkı dışında yalnızca eğriye değil, denkleme de bağlıdır. @sec:mord-height-lemmas kısmı, izin verilebilir bir değişken dönüşümünün onu sınırlı bir miktar kaydırdığını gösterir. Her noktada $h(P) \geq 0$ olur.
+Naif yükseklik, izomorfizma farkıyla yalnızca eğriye değil, denkleme de bağlıdır. @sec:mord-height-lemmas kısmı, izin verilebilir bir değişken dönüşümünün onu sınırlı bir miktar kaydırdığını gösterir. Her noktada $h(P) \geq 0$ olur.
 
 @sec:mord-statement kısmındaki planın ilk özelliği @prop:mord-finite-height önermesinden çıkar. Her $x$ en çok iki $(x, y)$ noktası verir, çünkü $y$ kuadratik bir denklemin çözümüdür. Dolayısıyla her $B$ için $h(P) \leq B$ olan noktalar kümesi sonludur ve en çok $2(2e^B + 1)e^B + 1$ elemanı vardır.
 

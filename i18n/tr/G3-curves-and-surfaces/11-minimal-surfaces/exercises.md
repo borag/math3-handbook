@@ -10,7 +10,7 @@ reviewed_by: ""
 $c \ne 0$ olmak üzere $\mathbf{x}(u, v) = (v\cos u, \ v\sin u, \ cu)$, helikoidin regle haritası olsun.
 
 1. $E = v^2 + c^2$, $F = 0$ ve $G = 1$ olduğunu gösterin.
-2. Birim normali bulun ve ortak bir işarete kadar $e = g = 0$ ve $f = c/\sqrt{v^2 + c^2}$ olduğunu gösterin.
+2. Birim normali bulun ve ortak bir işaret farkıyla $e = g = 0$ ve $f = c/\sqrt{v^2 + c^2}$ olduğunu gösterin.
 3. $H = 0$ ve $K = -c^2/(v^2 + c^2)^2$ olduğunu gösterin. $\lvert K \rvert$ nerede en büyüktür?
 :::
 

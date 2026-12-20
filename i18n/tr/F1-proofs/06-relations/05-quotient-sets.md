@@ -82,7 +82,7 @@ $\sim$, @def:int-pair tanımındaki bağıntı olsun.
 
 1. Her sınıf, $m \in \mathbb{N}$ için $(m, 0)$ ya da $(0, m)$ biçiminde tek bir ikili içerir; burada $(0, 0)$ bir kez sayılır.
 2. $[(a, b)] + [(c, d)] = [(a + c, b + d)]$ kuralı iyi tanımlıdır.
-3. $\mathbb{N} \to (\mathbb{N} \times \mathbb{N})/{\sim}$, $m \mapsto [(m, 0)]$ dönüşümü bire birdir ve toplamayı korur: $[(m, 0)] + [(k, 0)] = [(m + k, 0)]$.
+3. $\mathbb{N} \to (\mathbb{N} \times \mathbb{N})/{\sim}$, $m \mapsto [(m, 0)]$ dönüşümü birebirdir ve toplamayı korur: $[(m, 0)] + [(k, 0)] = [(m + k, 0)]$.
 :::
 
 ::: proof

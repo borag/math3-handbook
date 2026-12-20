@@ -14,7 +14,7 @@ Bu kitabın on dört bölümü, beş kesimde. Bir kesimden başka bir kesime gid
 
 ## Neden okumalı
 
-A1 gerçek sayı listeleriyle ve matrislerle çalıştı. Uzayları $\mathbb{R}^n$ içindeydi ve ispatları çoğu zaman bir taban kullandı. Bu kitap herhangi bir cisim üzerindeki vektör uzaylarıyla ve bunlar arasındaki dönüşümlerle çalışır, tabanı da ancak işe yaradığında kullanır. Bu cisimler arasında kodlama kuramının ve kriptografinin sonlu cisimleri, kesin hesabın rasyonel sayıları, kuantum mekaniğinin ve sinyal işlemenin karmaşık sayıları vardır.
+A1 gerçek sayı listeleriyle ve matrislerle çalıştı. Uzayları $\mathbb{R}^n$ içindeydi ve ispatları çoğu zaman bir taban kullandı. Bu kitap herhangi bir cisim üzerindeki vektör uzaylarıyla ve bunlar arasındaki dönüşümlerle çalışır, tabanı da ancak işe yaradığında kullanır. Bu cisimler arasında kodlama teorisinin ve kriptografinin sonlu cisimleri, kesin hesabın rasyonel sayıları, kuantum mekaniğinin ve sinyal işlemenin karmaşık sayıları vardır.
 
 Kitabı bitirdiğinizde şunları yapabileceksiniz:
 

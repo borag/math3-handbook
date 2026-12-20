@@ -38,7 +38,7 @@ Bu fonksiyonla bunlar $r = -\partial_1 h(\theta, \theta')$ ve $r' = \partial_2 h
 $h$, $\partial_1 \partial_2 h < 0$ olan $(x, x')$ ikililerinin bir açık kümesinde $C^2$ sınıfından olsun. $F(x, y) = (x', y')$ dönüşümü şu eşitliklerle tanımlansın:
 $$ y = -\partial_1 h(x, x') , \qquad y' = \partial_2 h(x, x') . $$ {#eq:apm-generating}
 
-1. $\det DF = 1$ olur, yani $F$ bire bir olduğu yerde alanı korur ve $\partial x'/\partial y = -1/\partial_1\partial_2 h > 0$ olur.
+1. $\det DF = 1$ olur, yani $F$ birebir olduğu yerde alanı korur ve $\partial x'/\partial y = -1/\partial_1\partial_2 h > 0$ olur.
 2. Her $k$ için $y_k = -\partial_1 h(x_k, x_{k+1})$ olan bir $(x_k, y_k)$ dizisi, ancak ve ancak şu koşul sağlanıyorsa $F$'nin bir yörüngesidir:
 $$ \partial_2 h(x_{k-1}, x_k) + \partial_1 h(x_k, x_{k+1}) = 0 \quad \text{şu değerlerin her biri için: } k . $$ {#eq:apm-euler-lagrange}
 :::

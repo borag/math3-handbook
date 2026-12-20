@@ -16,7 +16,7 @@ $\mathbb{Q}$ kümesini içeren bir $\mathbb{R}$ kümesi istiyoruz. Bu kümenin t
 2. $\mathbb{R}$ bir sıralı cisim olmalı: sıralama tam olmalı, toplamayla ve pozitif sayılarla çarpmayla uyumlu olmalı;
 3. $\mathbb{R}$ tam olmalı: $\mathbb{R}$ içindeki üstten sınırlı her boş olmayan alt kümenin $\mathbb{R}$ içinde bir en küçük üst sınırı olmalı.
 
-Rasyonel sayılar 1. ve 2. özelliğe sahiptir, 3. özelliğe sahip değildir. $\mathbb{R}$ içinde @sec:gaps-in-q kısmındaki $A$ kümesinin bir $b$ en küçük üst sınırı vardır ve N1, $b^2 = 2$ olduğunu ispatlar. Böylece $\sqrt2$ bir gerçek sayı olarak vardır. N1 ayrıca bu üç özelliğin $\mathbb{R}$ kümesini belirlediğini söyler (@prop:reals-unique-field): iki tam sıralı cisim, işlemleri ve sıralamayı koruyan bire bir örten bir dönüşüm farkıyla aynıdır.
+Rasyonel sayılar 1. ve 2. özelliğe sahiptir, 3. özelliğe sahip değildir. $\mathbb{R}$ içinde @sec:gaps-in-q kısmındaki $A$ kümesinin bir $b$ en küçük üst sınırı vardır ve N1, $b^2 = 2$ olduğunu ispatlar. Böylece $\sqrt2$ bir gerçek sayı olarak vardır. N1 ayrıca bu üç özelliğin $\mathbb{R}$ kümesini belirlediğini söyler (@prop:reals-unique-field): iki tam sıralı cisim, işlemleri ve sıralamayı koruyan birebir örten bir dönüşüm farkıyla aynıdır.
 
 ## ℝ kümesini kurmanın iki yolu
 
@@ -26,7 +26,7 @@ Dedekind kesimi (@def:reals-dedekind-cut), rasyonel sayılardan oluşan, boş ol
 
 Rasyonel sayılardan oluşan bir Cauchy dizisi, terimleri birbirine yaklaşan bir dizidir. @fig:rationals-gap içindeki iki zincir de böyledir. Böyle iki dizinin farkı 0'a giderse bu diziler denktir ve bir gerçek sayı bir denklik sınıfıdır. Yani gerçek sayılar bir bölüm kümesidir. Bu küme, bu bölümde $\mathbb{Z}$ ve $\mathbb{Q}$ kümelerinin kurulduğu yöntemle kurulur.
 
-Sonsuz ondalık gösterimler okul düzeyine yakın üçüncü bir modeldir. Uzun bölme her rasyonel sayıya bir ondalık açılım verir ve sonsuz bir ondalık gösterim, ilk $n$ rakamının yaklaştığı gerçek sayıyı adlandırır. Burada da bir denklik devreye girer: $0.4999\ldots$ ve $0.5000\ldots$ aynı gerçek sayıyı adlandırır, çünkü her $n$ için farkları $10^{-n}$ değerinden küçüktür.
+Sonsuz ondalık gösterimler okul düzeyine yakın üçüncü bir modeldir. Uzun bölme her rasyonel sayıya bir ondalık açılım verir ve sonsuz bir ondalık gösterim, ilk $n$ basamağının yaklaştığı gerçek sayıyı adlandırır. Burada da bir denklik devreye girer: $0.4999\ldots$ ve $0.5000\ldots$ aynı gerçek sayıyı adlandırır, çünkü her $n$ için farkları $10^{-n}$ değerinden küçüktür.
 
 ## Her adımın bedeli
 

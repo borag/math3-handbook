@@ -17,7 +17,7 @@ Her $t_0 \in J$ için $E_{t_0} \colon S \to \mathbb{R}^n$, $\mathbf{x} \mapsto \
 :::
 
 ::: proof
-$E_{t_0}$ dönüşümü doğrusaldır, çünkü bir toplamın $t_0$ noktasındaki değeri, değerlerin toplamıdır. @thm:lvar-global gereğince her $\boldsymbol{\xi} \in \mathbb{R}^n$ için $J$ üzerinde $\mathbf{x}(t_0) = \boldsymbol{\xi}$ olan bir çözüm vardır, bu yüzden $E_{t_0}$ örtendir. $E_{t_0}\mathbf{x} = \mathbf{0}$ ise $\mathbf{x}$ ve sıfır fonksiyonu, $t_0$ noktasında aynı değeri alan iki çözümdür ve @thm:lvar-global içindeki teklik $\mathbf{x} = \mathbf{0}$ sonucunu verir. Yani $E_{t_0}$ bire birdir.
+$E_{t_0}$ dönüşümü doğrusaldır, çünkü bir toplamın $t_0$ noktasındaki değeri, değerlerin toplamıdır. @thm:lvar-global gereğince her $\boldsymbol{\xi} \in \mathbb{R}^n$ için $J$ üzerinde $\mathbf{x}(t_0) = \boldsymbol{\xi}$ olan bir çözüm vardır, bu yüzden $E_{t_0}$ örtendir. $E_{t_0}\mathbf{x} = \mathbf{0}$ ise $\mathbf{x}$ ve sıfır fonksiyonu, $t_0$ noktasında aynı değeri alan iki çözümdür ve @thm:lvar-global içindeki teklik $\mathbf{x} = \mathbf{0}$ sonucunu verir. Yani $E_{t_0}$ birebirdir.
 :::
 
 Bir izomorfizma, bağımsız vektörleri bağımsız vektörlere götürür ve geri getirir. Bu yüzden $\mathbf{x}_1, \dots, \mathbf{x}_n$ çözümleri için şunlar denktir: $J$ üzerinde fonksiyon olarak doğrusal bağımsızdırlar; tek bir $t_0$ noktasındaki değerleri bağımsızdır; $J$ içindeki her noktadaki değerleri bağımsızdır. Aynı sistemin çözümleri olmayan fonksiyonlar için bu bozulur. $(1, t)$ ve $(t, t^2)$ fonksiyonları fonksiyon olarak bağımsızdır, ama her $t$ için ikinci değer, birinci değerin $t$ katıdır.

@@ -25,7 +25,7 @@ Solda: $f, g \colon X \to Y$ fonksiyonlarının $e \colon E \to X$ eşitleyicisi
 Bir eşitleyici her zaman bir monomorfizmadır (@def:cat-mono-epi). $u, u' \colon T \to E$ için $e \circ u = e \circ u'$ olsun. Hem $u$ hem $u'$, $h = e \circ u$ morfizmasının $e$ üzerinden çarpanlara ayrılışıdır ve böyle bir ayrılış tektir. Demek ki $u = u'$. Aynı biçimde bir koeşitleyici bir epimorfizmadır.
 
 ::: example ex:lim-equalizers (Üç kategoride eşitleyiciler)
-1. *Kümeler.* $E = \{x \in X : f(x) = g(x)\}$ olsun ve $e$ içerme fonksiyonu olsun. O zaman $f \circ e = g \circ e$ olur. $f \circ h = g \circ h$ ise her $h(t)$, $E$ içinde yer alır. Böylece $u(t) = h(t)$, $e \circ u = h$ olan bir $T \to E$ fonksiyonudur ve $e$ bire bir olduğu için tek olan odur.
+1. *Kümeler.* $E = \{x \in X : f(x) = g(x)\}$ olsun ve $e$ içerme fonksiyonu olsun. O zaman $f \circ e = g \circ e$ olur. $f \circ h = g \circ h$ ise her $h(t)$, $E$ içinde yer alır. Böylece $u(t) = h(t)$, $e \circ u = h$ olan bir $T \to E$ fonksiyonudur ve $e$ birebir olduğu için tek olan odur.
 2. *Gruplar.* $f, g \colon G \to H$ homomorfizmaları için aynı $E$ kümesi bir alt gruptur: $x, y \in E$ için $f(xy^{-1}) = f(x) f(y)^{-1} = g(x) g(y)^{-1} = g(x y^{-1})$. $h$ bir homomorfizma olduğu için kümeler arasındaki $u$ fonksiyonu da bir homomorfizmadır. Böylece $E$ alt grubu, $\mathsf{Grp}$ içinde bir eşitleyicidir. Aynısı $\mathsf{Ab}$, $\mathsf{Ring}$ ve $\mathsf{Vect}_K$ için de geçerlidir.
 3. *Uzaylar.* $f, g \colon X \to Y$ sürekli dönüşümleri için $E$'ye [[subspace-topology|alt uzay topolojisi]] verin. $E$'ye giden bir fonksiyon, ancak ve ancak içerme ile bileşkesi sürekli ise süreklidir (G1, @thm:spq-subspace-universal). Demek ki $u$ süreklidir ve $E$, $\mathsf{Top}$ içinde bir eşitleyicidir.
 :::

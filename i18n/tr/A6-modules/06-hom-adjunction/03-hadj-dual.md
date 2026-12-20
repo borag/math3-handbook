@@ -40,7 +40,7 @@ Bu, @def:dual-evaluation-map tanımındaki dönüşümdür. Sonlu boyutlu bir ve
 1. $\mathrm{ev}_M(rm)(\varphi) = \varphi(rm) = r\varphi(m)$. $\psi \in N^*$ için
 $$ f^{**}(\mathrm{ev}_M(m))(\psi) = \mathrm{ev}_M(m)(\psi f) = \psi(f(m)) = \mathrm{ev}_N(f(m))(\psi) . $$
 
-2. $M = R^n$ için $\mathrm{ev}(e_i)(e_j^*) = \delta_{ij}$ olur. Bu yüzden $\mathrm{ev}$, $e_i$ tabanını $e_j^*$'lerin dual tabanına gönderir ve bir izomorfizmadır. Şimdi $M$ sonlu üreteçli ve projektif olsun ve $F = M \oplus Q \cong R^n$ olsun (@thm:proj-equivalent). İçerme dönüşümleri ve izdüşümler için 1. madde gereğince, $F^{**} \cong M^{**} \oplus Q^{**}$ altında $\mathrm{ev}_F$, $\mathrm{ev}_M \oplus \mathrm{ev}_Q$ dönüşümüdür (@prop:hadj-sums-products). Bir $u \oplus v$ dönüşümü bire bir ve örten ise $u$ ve $v$ de öyledir. Yani $\mathrm{ev}_M$ bir izomorfizmadır.
+2. $M = R^n$ için $\mathrm{ev}(e_i)(e_j^*) = \delta_{ij}$ olur. Bu yüzden $\mathrm{ev}$, $e_i$ tabanını $e_j^*$'lerin dual tabanına gönderir ve bir izomorfizmadır. Şimdi $M$ sonlu üreteçli ve projektif olsun ve $F = M \oplus Q \cong R^n$ olsun (@thm:proj-equivalent). İçerme dönüşümleri ve izdüşümler için 1. madde gereğince, $F^{**} \cong M^{**} \oplus Q^{**}$ altında $\mathrm{ev}_F$, $\mathrm{ev}_M \oplus \mathrm{ev}_Q$ dönüşümüdür (@prop:hadj-sums-products). Bir $u \oplus v$ dönüşümü birebir ve örten ise $u$ ve $v$ de öyledir. Yani $\mathrm{ev}_M$ bir izomorfizmadır.
 
 3. $T$ sonlu olmak üzere $A = \mathbb{Z}^r \oplus T$ yazın (@cor:snf-abelian-groups). 2. maddedeki gibi $\mathrm{ev}_A = \mathrm{ev}_{\mathbb{Z}^r} \oplus \mathrm{ev}_T$. İlk dönüşüm bir izomorfizmadır ve $T^* = 0$ olduğundan $T^{**} = 0$ olur. Yani $\mathrm{ev}_A$ örtendir ve çekirdeği $T$'dir.
 :::

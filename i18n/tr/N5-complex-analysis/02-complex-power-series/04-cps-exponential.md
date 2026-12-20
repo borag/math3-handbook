@@ -66,7 +66,7 @@ Her $z$ için $e^{z + 2\pi i} = e^z$ olur. Ayrıca ancak ve ancak bir $k$ tam sa
 :::
 
 ::: proposition prop:cps-exp-strip (Temel şerit)
-$S = \{ z : -\pi < \operatorname{Im} z \le \pi \}$ olsun. Üstel fonksiyon $S$'yi bire bir olarak $\mathbb{C} \setminus \{0\}$ üzerine dönüştürür. Açık $-\pi < \operatorname{Im} z < \pi$ şeridini, $(-\infty, 0]$ ışını çıkarılmış düzlem üzerine dönüştürür.
+$S = \{ z : -\pi < \operatorname{Im} z \le \pi \}$ olsun. Üstel fonksiyon $S$'yi birebir olarak $\mathbb{C} \setminus \{0\}$ üzerine dönüştürür. Açık $-\pi < \operatorname{Im} z < \pi$ şeridini, $(-\infty, 0]$ ışını çıkarılmış düzlem üzerine dönüştürür.
 :::
 
 ::: proof
@@ -76,7 +76,7 @@ $S = \{ z : -\pi < \operatorname{Im} z \le \pi \}$ olsun. Üstel fonksiyon $S$'y
 @fig:cps-exp-strip şeridi ve görüntüsünü gösteriyor. Şeritteki bir $a < \operatorname{Re} z < b$ dikdörtgeni, $e^a < |w| < e^b$ halkasına gider.
 
 ::: figure fig:cps-exp-strip {fig=n5-cps-exp-strip width=0.75}
-(a) $-\pi < \operatorname{Im} z \le \pi$ şeridi ve içindeki $-1 < \operatorname{Re} z < 1$ dikdörtgeni. (b) Üstel fonksiyon şeridi bire bir olarak $0$ çıkarılmış düzlem üzerine, dikdörtgeni de $0.368 < |w| < 2.718$ halkası üzerine dönüştürür. Gerçek eksen pozitif gerçek eksene, üst kenar $\operatorname{Im} z = \pi$ ise negatif gerçek eksene gider.
+(a) $-\pi < \operatorname{Im} z \le \pi$ şeridi ve içindeki $-1 < \operatorname{Re} z < 1$ dikdörtgeni. (b) Üstel fonksiyon şeridi birebir olarak $0$ çıkarılmış düzlem üzerine, dikdörtgeni de $0.368 < |w| < 2.718$ halkası üzerine dönüştürür. Gerçek eksen pozitif gerçek eksene, üst kenar $\operatorname{Im} z = \pi$ ise negatif gerçek eksene gider.
 :::
 
 ## Üstelin hesaplanması

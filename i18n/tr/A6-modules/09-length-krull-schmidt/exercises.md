@@ -58,8 +58,8 @@ $$ \ell(N + K) + \ell(N \cap K) = \ell(N) + \ell(K) . $$
 :::
 
 ::: exercise exr:flen-noetherian-onto {level=3}
-1. $M$ Noether modülü ve $f : M \to M$ örten olsun. $f$'nin bire bir olduğunu gösterin. $\ker f^k$ zincirini kullanın.
-2. $M$ Artin modülü ve $f : M \to M$ bire bir olsun. $f$'nin örten olduğunu gösterin. $f^k(M)$ zincirini kullanın.
+1. $M$ Noether modülü ve $f : M \to M$ örten olsun. $f$'nin birebir olduğunu gösterin. $\ker f^k$ zincirini kullanın.
+2. $M$ Artin modülü ve $f : M \to M$ birebir olsun. $f$'nin örten olduğunu gösterin. $f^k(M)$ zincirini kullanın.
 3. İki varsayımın birbiriyle değiştirilemeyeceğini gösteren örnekler verin.
 :::
 
@@ -75,11 +75,11 @@ $R \neq 0$ bir halka olsun.
 :::
 
 ::: exercise exr:flen-length-two {level=3}
-$p$ bir asal olsun. İki bileşim çarpanı da $\mathbb{Z}/p$ olan, uzunluğu $2$ olan bütün $\mathbb{Z}$-modüllerini izomorfizmaya kadar bulun. Bunlardan hangileri ayrışmazdır? Aynı soruyu iki çarpanı da $k[x]/(x)$ olan $k[x]$-modülleri için yanıtlayın.
+$p$ bir asal olsun. İki bileşim çarpanı da $\mathbb{Z}/p$ olan, uzunluğu $2$ olan bütün $\mathbb{Z}$-modüllerini izomorfizma farkıyla bulun. Bunlardan hangileri ayrışmazdır? Aynı soruyu iki çarpanı da $k[x]/(x)$ olan $k[x]$-modülleri için yanıtlayın.
 :::
 
 ::: exercise exr:flen-remak1911 {level=4 source=remak1911}
-Remak, sonlu bir grubun direkt çarpım olarak ayrışmaz çarpanlarının izomorfizmaya kadar tek olduğunu ispatladı [@remak1911]. Krull aynı sonucu, sonlu uzunluklu modüller olan, operatörlü ve zincir koşullu değişmeli gruplar için ispatladı [@krull1925].
+Remak, sonlu bir grubun direkt çarpım olarak ayrışmaz çarpanlarının izomorfizma farkıyla tek olduğunu ispatladı [@remak1911]. Krull aynı sonucu, sonlu uzunluklu modüller olan, operatörlü ve zincir koşullu değişmeli gruplar için ispatladı [@krull1925].
 
 1. $\mathbb{Z}/4 \oplus \mathbb{Z}/2$ grubunun, mertebesi $4$ olan ayrışmaz bir alt grup ile mertebesi $2$ olan bir alt grubun direkt toplamı olarak tam olarak dört biçimde yazılabildiğini gösterin.
 2. İlk maddedeki mertebesi $2$ olan toplam terimlerinin hepsinin aynı alt grup olmadığını ama hepsinin izomorf olduğunu gösterin.

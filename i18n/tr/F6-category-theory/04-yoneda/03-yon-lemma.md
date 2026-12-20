@@ -17,7 +17,7 @@ $\mathcal{C}$ yerel olarak küçük bir kategori, $F$ bu kategori üzerinde bir 
 
 1. Aşağıdaki
 $$ \theta \colon \operatorname{Nat}(\operatorname{Hom}(-, X), F) \to F(X) , \qquad \alpha \mapsto \alpha_X(1_X) , $$
-fonksiyonu bire bir örtendir. Tersi, $x \in F(X)$ elemanını, $f \colon Y \to X$ için $\alpha^x_Y(f) = F(f)(x)$ bileşenlerine sahip $\alpha^x$ dönüşümüne gönderir.
+fonksiyonu birebir örtendir. Tersi, $x \in F(X)$ elemanını, $f \colon Y \to X$ için $\alpha^x_Y(f) = F(f)(x)$ bileşenlerine sahip $\alpha^x$ dönüşümüne gönderir.
 2. $\mathcal{C}$ küçük olsun. O zaman $\theta$, $X$'te ve $F$'de doğaldır. $h \colon X' \to X$ için ve bir $\beta \colon F \Rightarrow G$ ön demet morfizması için
 $$ \theta(\alpha \circ \operatorname{Hom}(-, h)) = F(h)(\theta(\alpha)) , \qquad \theta(\beta \circ \alpha) = \beta_X(\theta(\alpha)) . $$
 :::
@@ -33,7 +33,7 @@ $$ F(g)(\alpha^x_Y(f)) = F(g)(F(f)(x)) = F(f \circ g)(x) = \alpha^x_{Y'}(f \circ
 2. *$\theta(\alpha^x) = x$.* Tanıma göre $\theta(\alpha^x) = \alpha^x_X(1_X) = F(1_X)(x) = x$.
 3. *Her $\alpha$, $x = \theta(\alpha)$ için $\alpha^x$'tir.* $\alpha$ doğal olsun ve $f \colon Y \to X$ olsun. $\alpha$'nın $f$ için karesi, her $h \in \operatorname{Hom}(X, X)$ için $\alpha_Y(h \circ f) = F(f)(\alpha_X(h))$ olduğunu söyler. $h = 1_X$ alın:
 $$ \alpha_Y(f) = F(f)(\alpha_X(1_X)) = F(f)(\theta(\alpha)) = \alpha^{\theta(\alpha)}_Y(f) . $$
-4. *$\theta$ bire bir örtendir.* Adım 2 ve 3, $x \mapsto \alpha^x$ fonksiyonunun $\theta$'nın hem sağ hem sol tersi olduğunu söyler.
+4. *$\theta$ birebir örtendir.* Adım 2 ve 3, $x \mapsto \alpha^x$ fonksiyonunun $\theta$'nın hem sağ hem sol tersi olduğunu söyler.
 5. *Doğallık.* $h \colon X' \to X$ için $\alpha \circ \operatorname{Hom}(-, h)$ dönüşümü $1_{X'}$'yi $\alpha_{X'}(h)$'ye gönderir. Adım 3'e göre bu $F(h)(\theta(\alpha))$'dır. $\beta \colon F \Rightarrow G$ için $\beta \circ \alpha$ dönüşümü $1_X$'i $\beta_X(\alpha_X(1_X)) = \beta_X(\theta(\alpha))$'ya gönderir.
 :::
 
@@ -75,7 +75,7 @@ $\mathcal{C}$ yerel olarak küçük bir kategori olsun. Her $\alpha \colon \oper
 $\mathcal{C}$ hakkındaki her önermenin, $\mathcal{C}^{\mathrm{op}}$ hakkında bir düal önermesi vardır (@thm:cat-duality). Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü, $\mathcal{C}^{\mathrm{op}}$ üzerinde bir ön demettir ve $\operatorname{Hom}_{\mathcal{C}^{\mathrm{op}}}(-, A) = \operatorname{Hom}_{\mathcal{C}}(A, -)$. Böylece lemmanın ikinci bir biçimi vardır.
 
 ::: corollary cor:yon-covariant (Kovaryant Yoneda lemması)
-$\mathcal{C}$ yerel olarak küçük bir kategori, $G \colon \mathcal{C} \to \mathsf{Set}$ bir funktör ve $A$ bir nesne olsun. $\alpha \mapsto \alpha_A(1_A)$ fonksiyonu, $\operatorname{Nat}(\operatorname{Hom}(A, -), G)$ kümesinden $G(A)$ kümesine bire bir örten bir fonksiyondur. Tersi, $a \in G(A)$ elemanını, $f \colon A \to Y$ için $f \mapsto G(f)(a)$ bileşenlerine sahip dönüşüme gönderir.
+$\mathcal{C}$ yerel olarak küçük bir kategori, $G \colon \mathcal{C} \to \mathsf{Set}$ bir funktör ve $A$ bir nesne olsun. $\alpha \mapsto \alpha_A(1_A)$ fonksiyonu, $\operatorname{Nat}(\operatorname{Hom}(A, -), G)$ kümesinden $G(A)$ kümesine birebir örten bir fonksiyondur. Tersi, $a \in G(A)$ elemanını, $f \colon A \to Y$ için $f \mapsto G(f)(a)$ bileşenlerine sahip dönüşüme gönderir.
 :::
 
 ::: proof

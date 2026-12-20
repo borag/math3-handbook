@@ -24,7 +24,7 @@ Her üreteç $2$'nin katıdır, bu yüzden $P^2 \subseteq (2)$. Ayrıca $(2 + 2\
 
 Böylece $6$'nın iki çarpanlara ayrılışı, aynı dört ideal çarpanın iki farklı gruplanışıdır:
 $$ (6) = (2)(3) = P^2 \cdot QQ' = (PQ)(PQ') = (1 + \sqrt{-5})(1 - \sqrt{-5}) . $$
-$P$, $Q$ ve $Q'$ idealleri maksimaldir ve bölüm halkaları $\mathbb{F}_2$, $\mathbb{F}_3$ ve $\mathbb{F}_3$'tür. $2$, $3$ ve $1 \pm \sqrt{-5}$ elemanları indirgenemezdir ama asal değildir, çünkü üreteci olmayan iki idealin çarpımıdırlar. Dedekind, her cebirsel tam sayılar halkasında sıfırdan farklı her idealin asal ideallerin çarpımı olarak tek bir biçimde yazıldığını ispatladı. T2 Cebirsel Sayılar Teorisi bu teoremi ispatlar.
+$P$, $Q$ ve $Q'$ idealleri maksimaldir ve bölüm halkaları $\mathbb{F}_2$, $\mathbb{F}_3$ ve $\mathbb{F}_3$'tür. $2$, $3$ ve $1 \pm \sqrt{-5}$ elemanları indirgenemezdir ama asal değildir, çünkü üreteci olmayan iki idealin çarpımıdırlar. Dedekind, her cebirsel tam sayılar halkasında sıfırdan farklı her idealin asal ideallerin çarpımı olarak tek bir biçimde yazıldığını ispatladı. T2 Cebirsel Sayı Teorisi bu teoremi ispatlar.
 
 ## Fazla küçük bir halka
 

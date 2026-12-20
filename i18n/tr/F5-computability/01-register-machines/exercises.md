@@ -97,5 +97,5 @@ Shepherdson ve Sturgis, “Computability of recursive functions” [@shepherdson
 :::
 
 ::: exercise exr:rgm-lean {level=2 lean=true}
-Mathlib ikilileri `Nat.pair` ve `Nat.unpair` ile kodlar. Lean'de `Nat.unpair (Nat.pair 3 5) = (3, 5)` eşitliğini `Nat.unpair_pair` lemmasıyla ve `Nat.pair 3 5 = 28` eşitliğini `decide` ile ispatlayın. Sonra `Nat.pair` fonksiyonunun bire bir örten olduğunu `Nat.unpair_pair` ve `Nat.pair_unpair` lemmalarından ispatlayın.
+Mathlib ikilileri `Nat.pair` ve `Nat.unpair` ile kodlar. Lean'de `Nat.unpair (Nat.pair 3 5) = (3, 5)` eşitliğini `Nat.unpair_pair` lemmasıyla ve `Nat.pair 3 5 = 28` eşitliğini `decide` ile ispatlayın. Sonra `Nat.pair` fonksiyonunun birebir örten olduğunu `Nat.unpair_pair` ve `Nat.pair_unpair` lemmalarından ispatlayın.
 :::

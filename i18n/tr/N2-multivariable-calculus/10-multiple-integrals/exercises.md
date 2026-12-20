@@ -109,7 +109,7 @@ Bu alıştırma, Beukers, Calabi ve Kolk'un izinden, $\sum_{n=1}^\infty \frac{1}
 1. $0 < a < 1$ olsun. $\frac{1}{1 - xy}$ ifadesini geometrik seri olarak açın ve $\iint_{[0,a]^2} \frac{dA}{1 - xy} = \sum_{n=1}^\infty \frac{a^{2n}}{n^2}$ olduğunu ispatlayın. $a \to 1$ alarak $\iint_{[0,1]^2} \frac{dA}{1 - xy} = \sum_{n \ge 1} \frac{1}{n^2}$ eşitliğini has olmayan integral olarak elde edin.
 2. Aynı yolla $\iint_{[0,1]^2} \frac{dA}{1 - x^2 y^2} = \sum_{k \ge 0} \frac{1}{(2k + 1)^2}$ olduğunu gösterin.
 3. $\sum_{n \ge 1} \frac{1}{n^2} = \frac43 \sum_{k \ge 0} \frac{1}{(2k + 1)^2}$ olduğunu gösterin.
-4. $T$, $u > 0$, $v > 0$, $u + v < \pi/2$ ile verilen açık üçgen olsun. $\Phi(u, v) = \big( \frac{\sin u}{\cos v}, \frac{\sin v}{\cos u} \big)$ dönüşümünün $T$'yi $(0, 1)^2$ açık karesi üzerine bire bir örten biçimde gönderdiğini ve görüntü noktası $(x, y)$ için Jacobi determinantının $1 - x^2 y^2$ olduğunu gösterin. $\iint_{[0,1]^2} \frac{dA}{1 - x^2 y^2}$ integralinin $T$'nin alanı, yani $\pi^2/8$ olduğu sonucuna varın.
+4. $T$, $u > 0$, $v > 0$, $u + v < \pi/2$ ile verilen açık üçgen olsun. $\Phi(u, v) = \big( \frac{\sin u}{\cos v}, \frac{\sin v}{\cos u} \big)$ dönüşümünün $T$'yi $(0, 1)^2$ açık karesi üzerine birebir örten biçimde gönderdiğini ve görüntü noktası $(x, y)$ için Jacobi determinantının $1 - x^2 y^2$ olduğunu gösterin. $\iint_{[0,1]^2} \frac{dA}{1 - x^2 y^2}$ integralinin $T$'nin alanı, yani $\pi^2/8$ olduğu sonucuna varın.
 5. $\sum_{n \ge 1} \frac{1}{n^2} = \frac{\pi^2}{6}$ olduğu sonucuna varın.
 :::
 

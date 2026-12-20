@@ -41,7 +41,7 @@ $n = 4$ durumundaki eşleştirme, kalanların yerine üslerin paritelerinin geç
 $M$, hiçbirinin 26'dan büyük bir asal böleni olmayan 1985 farklı pozitif tam sayıdan oluşan bir küme olsun. O zaman $M$'nin, çarpımı bir tam sayının dördüncü kuvveti olan dört farklı elemanı vardır [@imo1985].
 :::
 
-26'ya kadar olan asallar $2, 3, 5, 7, 11, 13, 17, 19, 23$'tür, yani dokuz asaldır. Bu yüzden $M$'nin her elemanı, $e_1, \dots, e_9$ doğal sayıları için $2^{e_1} 3^{e_2} \cdots 23^{e_9}$ biçimindedir. Bir elemanın parite vektörü, $e_1, \dots, e_9$ sayılarının paritelerinin listesidir; 0 ya da 1 olan dokuz rakamlık bir listedir. $2^9 = 512$ parite vektörü vardır. Parite vektörü aynı olan iki sayının çarpımının üsleri çifttir ve bu çarpım bir karedir.
+26'ya kadar olan asallar $2, 3, 5, 7, 11, 13, 17, 19, 23$'tür, yani dokuz asaldır. Bu yüzden $M$'nin her elemanı, $e_1, \dots, e_9$ doğal sayıları için $2^{e_1} 3^{e_2} \cdots 23^{e_9}$ biçimindedir. Bir elemanın parite vektörü, $e_1, \dots, e_9$ sayılarının paritelerinin listesidir; 0 ya da 1 olan dokuz basamaklık bir listedir. $2^9 = 512$ parite vektörü vardır. Parite vektörü aynı olan iki sayının çarpımının üsleri çifttir ve bu çarpım bir karedir.
 
 ::: proof
 $M$'nin herhangi 513 elemanı arasında ikisinin parite vektörü aynıdır ve çarpımları bir karedir. Böyle bir ikili alın ve kenara koyun. En az 513 eleman kaldığı sürece bunu tekrarlayın. $k$. ikiliden önce $1985 - 2(k - 1)$ elemanımız vardır ve bu sayı $k \le 737$ için en az 513'tür. Böylece 737 ayrık ikili elde ederiz ve $i$. ikilinin çarpımı, bir pozitif tam sayı olan $c_i$ için $c_i^2$ olur.

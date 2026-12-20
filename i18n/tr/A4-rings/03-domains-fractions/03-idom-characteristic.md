@@ -48,7 +48,7 @@ $R$, $n = \operatorname{char} R > 0$ olan bir tamlık bölgesi olsun. $R$ içind
 Teorem, $\mathbb{Z}/6$'nın gösterdiği gibi, sıfır bölenleri olan halkalar için geçerli değildir. Karşıtı da geçerli değildir: $\mathbb{Z}/5 \times \mathbb{Z}/5$ halkasının karakteristiği $5$ asalıdır ama $(1, 0)(0, 1) = (0, 0)$.
 
 ::: pitfall pit:idom-char-not-size (Karakteristik elemanları saymaz)
-Karakteristiği $p$ olan bir tamlık bölgesinin sonlu olması gerekmez, $\mathbb{F}_p[x]$ bunu gösterir. Sonlu bir halkanın karakteristiği ise pozitiftir: sonsuz $\mathbb{Z}$ halkasından sonlu bir halkaya giden $\chi$ dönüşümü bire bir olamaz.
+Karakteristiği $p$ olan bir tamlık bölgesinin sonlu olması gerekmez, $\mathbb{F}_p[x]$ bunu gösterir. Sonlu bir halkanın karakteristiği ise pozitiftir: sonsuz $\mathbb{Z}$ halkasından sonlu bir halkaya giden $\chi$ dönüşümü birebir olamaz.
 :::
 
 ## Asal cisim

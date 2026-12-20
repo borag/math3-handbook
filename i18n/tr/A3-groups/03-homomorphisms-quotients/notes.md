@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Normal alt gruplar, grubun tanımından önce ortaya çıktı. Galois, denklemlerin köklerle çözümü üzerine çalışırken bugün normal dediğimiz alt grupların önemini ilk gören kişiydi.
 
-Bölüm grubu daha uzun sürdü. Hölder'in 1889 tarihli makalesi [@holder1889], bölüm grubunun açık bir kavram olarak ilk göründüğü yerdir. Hölder bir denklemin grubundaki normal alt gruplardan oluşan bir zinciri inceledi ve böyle bir zincirin bölümlerinin sıra farkı dışında tek olduğunu ispatladı. Bu teorem bugün Jordan-Hölder teoremi diye anılır ve Bölüm 9'un konusudur.
+Bölüm grubu daha uzun sürdü. Hölder'in 1889 tarihli makalesi [@holder1889], bölüm grubunun açık bir kavram olarak ilk göründüğü yerdir. Hölder bir denklemin grubundaki normal alt gruplardan oluşan bir zinciri inceledi ve böyle bir zincirin bölümlerinin sıra farkıyla tek olduğunu ispatladı. Bu teorem bugün Jordan-Hölder teoremi diye anılır ve Bölüm 9'un konusudur.
 
 Emmy Noether, 1927'de izomorfizma teoremlerine modüller için genel biçimlerini verdi [@noether1927]. İspatları yalnızca çekirdekleri, görüntüleri ve bölümlerden çıkan dönüşümleri kullanır. Bu yüzden aynı üç teorem gruplar, vektör uzayları, halkalar ve modüller için de geçerlidir. @exr:hom-noether-operators alıştırması onun kurduğu çerçeveyi izler. Üç yıl sonra van der Waerden'in *Moderne Algebra* adlı ders kitabı cebirin bu işleniş biçimini yaydı. Kitaplar ilkinden sonraki teoremlerin numaralandırılması konusunda hemfikir değildir ve bazıları ikinci teoreme elmas teoremi der.
 

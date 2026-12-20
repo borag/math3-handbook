@@ -10,7 +10,7 @@ A1, normali $v$ olan [[householder-reflection|Householder yansıması]] $H = I -
 
 ## İşaret ve ölçekleme
 
-$v = x - \alpha e_1$ vektörünün ilk elemanı $x_1 - \alpha$'dır. $\alpha$, $x_1$ ile aynı işaretteyse ve $x$, $e_1$ doğrultusuna yakınsa bu fark sadeleşir. Bu yüzden $\alpha = -\operatorname{sign}(x_1) \lVert x \rVert_2$ alınır ve $v_1 = x_1 - \alpha$ aynı işaretli iki sayının toplamı olur. @fig:qrl-reflection iki seçimi gösteriyor.
+$v = x - \alpha e_1$ vektörünün ilk elemanı $x_1 - \alpha$'dır. $\alpha$, $x_1$ ile aynı işaretteyse ve $x$, $e_1$ yönüne yakınsa bu fark sadeleşir. Bu yüzden $\alpha = -\operatorname{sign}(x_1) \lVert x \rVert_2$ alınır ve $v_1 = x_1 - \alpha$ aynı işaretli iki sayının toplamı olur. @fig:qrl-reflection iki seçimi gösteriyor.
 
 ::: figure fig:qrl-reflection {fig=c3-qrl-reflection width=0.9}
 $x = (3, 1)$'i birinci eksene gönderen iki yansıma. $+\lVert x \rVert e_1$ için ayna (gri), $x - \lVert x \rVert e_1 = (3 - \sqrt{10}, 1)$ normaline sahiptir ve bu normalin ilk elemanı birbirine çok yakın iki sayının farkıdır. $-\lVert x \rVert e_1$ için ayna (renkli), $x + \lVert x \rVert e_1 = (3 + \sqrt{10}, 1)$ normaline sahiptir ve bu bir toplamla oluşur. Kesikli çizgiler aynalardır. Yarıçapı $\lVert x \rVert = \sqrt{10}$ olan yay, $x$'i iki görüntüsüne bağlar.

@@ -45,7 +45,7 @@ $f \colon \mathbb{N} \to \mathbb{N}$ tam özyinelemeli ve kesin olarak artan ols
 :::
 
 ::: proof
-1. $(y, x) \mapsto |f(x) - y|$ fonksiyonu tam özyinelemelidir ve $f^{-1}$ onun minimizasyonudur. Kesin artan bir $f$ bire birdir. Bu yüzden $f^{-1}(y)$, varsa $f(x) = y$ olan tek $x$'tir, yoksa tanımsızdır.
+1. $(y, x) \mapsto |f(x) - y|$ fonksiyonu tam özyinelemelidir ve $f^{-1}$ onun minimizasyonudur. Kesin artan bir $f$ birebirdir. Bu yüzden $f^{-1}(y)$, varsa $f(x) = y$ olan tek $x$'tir, yoksa tanımsızdır.
 2. Kesin artan bir $f$, $x$ üzerinde tümevarımla $f(x) \ge x$ sağlar. Yani $x = y$ için $f(x) \ge y$ olur ve $g(y) = \mu x \, [\, f(x) \ge y \,]$ araması bir $x \le y$ değerinde durur. O zaman $y$, ancak ve ancak $f(g(y)) = y$ ise $f$'nin görüntü kümesindedir, çünkü $x < g(y)$ için $f(x) < y$ ve $x > g(y)$ için $f(x) > f(g(y))$ olur. Arama $y$ ile sınırlıdır. İlkel özyinelemeli bir $f$ için bu arama @def:prec-bounded-minimization içindeki sınırlı minimizasyondur ve test ilkel özyinelemelidir.
 :::
 

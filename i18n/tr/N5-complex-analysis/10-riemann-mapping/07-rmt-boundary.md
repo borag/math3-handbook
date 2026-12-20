@@ -38,7 +38,7 @@ Koebe fonksiyonu $\mathbb{D}$ üzerinde yalınkattır, $k(0) = 0$ ve $k'(0) = 1$
 ::: proof
 $z \in \mathbb{D}$ için şu eşitlik geçerlidir:
 $$ k(z) = \frac14 \left( \left( \frac{1 + z}{1 - z} \right)^2 - 1 \right). $$
-$z \mapsto \frac{1 + z}{1 - z}$ Möbius dönüşümü, $\mathbb{D}$'yi sağ yarı düzlem $\{ \operatorname{Re} w > 0 \}$ üzerine bire bir örten biçimde gönderir. $w \mapsto w^2$ dönüşümü sağ yarı düzlemi $\mathbb{C} \setminus (-\infty, 0]$ üzerine bire bir örten biçimde gönderir. Son adım olan $v \mapsto \frac14 (v - 1)$, $\mathbb{C} \setminus (-\infty, 0]$ kümesini $\mathbb{C} \setminus (-\infty, -\frac14]$ üzerine gönderir. Bire bir dönüşümlerin bileşkesi bire birdir. Kuvvet serisi $k(0) = 0$ ve $k'(0) = 1$ verir.
+$z \mapsto \frac{1 + z}{1 - z}$ Möbius dönüşümü, $\mathbb{D}$'yi sağ yarı düzlem $\{ \operatorname{Re} w > 0 \}$ üzerine birebir örten biçimde gönderir. $w \mapsto w^2$ dönüşümü sağ yarı düzlemi $\mathbb{C} \setminus (-\infty, 0]$ üzerine birebir örten biçimde gönderir. Son adım olan $v \mapsto \frac14 (v - 1)$, $\mathbb{C} \setminus (-\infty, 0]$ kümesini $\mathbb{C} \setminus (-\infty, -\frac14]$ üzerine gönderir. Birebir dönüşümlerin bileşkesi birebirdir. Kuvvet serisi $k(0) = 0$ ve $k'(0) = 1$ verir.
 :::
 
 @fig:rmt-koebe-function içindeki resim, çemberlerin ve yarıçapların görüntüsünü gösteriyor. Sınıra yakın çemberler yarığın etrafında katlanır ve $0$'dan $-1$'e giden yarıçap, yarığın $-\frac14$ ucunda biter.

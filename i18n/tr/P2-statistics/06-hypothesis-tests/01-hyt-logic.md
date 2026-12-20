@@ -34,7 +34,7 @@ Paylar $\binom84 = 70$ üzerinden 1, 16, 36, 16 ve 1'dir. $H_0$'ı yalnızca $T 
 
 ## İki hata
 
-Bir test iki şekilde yanılabilir. $H_0$ doğruyken onu reddedebilir; S22 buna I. tip hata demişti. $H_1$ doğruyken $H_0$'ı reddetmeyebilir; S22 buna II. tip hata demişti. Jerzy Neyman ve Egon Pearson 1933'te bu iki hatayı birinci ve ikinci tür hatalar olarak adlandırdı [@neyman1933]. @fig:hyt-opening, ikisinin olasılığını iki yoğunluğun altındaki alanlar olarak gösteriyor.
+Bir test iki şekilde yanılabilir. $H_0$ doğruyken onu reddedebilir; S22 buna birinci tür hata demişti. $H_1$ doğruyken $H_0$'ı reddetmeyebilir; S22 buna ikinci tür hata demişti. Jerzy Neyman ve Egon Pearson 1933'te bu iki hatayı birinci ve ikinci tür hatalar olarak adlandırdı [@neyman1933]. @fig:hyt-opening, ikisinin olasılığını iki yoğunluğun altındaki alanlar olarak gösteriyor.
 
 ::: definition def:hyt-size (Büyüklük ve düzey)
 $R$ ret bölgeli bir testin **büyüklüğü** (size), birinci tür hatanın en büyük olasılığıdır:

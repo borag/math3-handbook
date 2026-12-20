@@ -10,7 +10,7 @@ reviewed_by: ""
 
 William Sealy Gosset (1876-1937), 1899'da Dublin'deki Guinness bira fabrikasında kimyager olarak işe girdi [@oconnor2003go]. Fabrikada, bira üretiminin kalite kontrolü için küçük örneklemlerden sonuç çıkarmak zorundaydı [@oconnor2003go]. Gosset, $t$ dağılımının biçimini kısmen matematikle, kısmen de rastgele sayılarla yaptığı deneylerle buldu. Bu, simülasyonun erken bir kullanımıdır [@oconnor2003go]. Dağılımı 1908'de “Student” adıyla yayımladı [@student1908].
 
-Jerzy Neyman (1894-1981), güven aralıkları kuramını 1934 ile 1938 arasında Londra'da ortaya koydu [@oconnor2003ne]. 1937 tarihli makalesi [@neyman1937] kuramı bütün ayrıntılarıyla anlatır. Neyman'ın örnekleme üzerine daha önceki makalesi [@neyman1934], rastgele örneklemleri yargıyla seçilen örneklemlerle karşılaştırdı.
+Jerzy Neyman (1894-1981), güven aralıkları teorisini 1934 ile 1938 arasında Londra'da ortaya koydu [@oconnor2003ne]. 1937 tarihli makalesi [@neyman1937] teoriyi bütün ayrıntılarıyla anlatır. Neyman'ın örnekleme üzerine daha önceki makalesi [@neyman1934], rastgele örneklemleri yargıyla seçilen örneklemlerle karşılaştırdı.
 
 ## Buradan nereye
 

@@ -115,7 +115,7 @@ $A$, $k \times k \times k$ ızgaranın 7 noktalı matrisi olsun; $k = 2^{p} - 1$
 `examples/C3/sparse` paketini ya da kendi programınızı kullanın.
 
 1. $k = 10, 30, 50, 100$ için $k \times k$ ızgarada bölümdeki dört sıralamada $\operatorname{nnz}(L)$ ve $W$ değerlerini hesaplayın.
-2. $k = 50$ ve $100$ üzerinde $\operatorname{nnz}(L) \approx c k^{\alpha}$ eğrisini uydurun ve $\alpha$ değerini kuramla karşılaştırın.
+2. $k = 50$ ve $100$ üzerinde $\operatorname{nnz}(L) \approx c k^{\alpha}$ eğrisini uydurun ve $\alpha$ değerini teoriyle karşılaştırın.
 3. Hangi $k$ için hangi sıralama en iyidir? Cevap iş için değişir mi?
 :::
 

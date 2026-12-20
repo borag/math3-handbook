@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Doğru üzerinde iki tam sayı, farkları küçük olduğunda yakındır. Sayılar kuramında sıkça başka bir kavram kullanılır: iki tam sayı, farkları sabit bir $p$ asalının yüksek bir kuvvetine bölündüğünde yakındır. 10 tabanında 1984 ve 3984 sayıları son üç basamağında aynıdır, çünkü $10^3$ farklarını böler. 10'un yerine bir asal alınınca bu fikir, rasyonel sayılar üzerinde daha önceki hiçbirine benzemeyen bir metrik verir.
+Doğru üzerinde iki tam sayı, farkları küçük olduğunda yakındır. Sayı teorisinde sıkça başka bir kavram kullanılır: iki tam sayı, farkları sabit bir $p$ asalının yüksek bir kuvvetine bölündüğünde yakındır. 10 tabanında 1984 ve 3984 sayıları son üç basamağında aynıdır, çünkü $10^3$ farklarını böler. 10'un yerine bir asal alınınca bu fikir, rasyonel sayılar üzerinde daha önceki hiçbirine benzemeyen bir metrik verir.
 
 ## p-adik değerleme ve mutlak değer
 

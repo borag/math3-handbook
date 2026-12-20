@@ -26,11 +26,11 @@ $\Lambda$ için iki eliptik fonksiyonun kutupları aynıysa ve bu kutuplardaki e
 Farkları eliptiktir ve her kutupta esas kısımlar birbirini götürür, bu yüzden farkın yalnızca kaldırılabilir tekil noktaları vardır (@thm:laur-riemann-removable). @thm:ell-liouville-constant gereğince fark sabittir.
 :::
 
-Demek ki bir eliptik fonksiyon, toplamsal bir sabite kadar, kutupları ve bunların esas kısımlarıyla belirlenir. Sonraki teoremler hangi kutupların mümkün olduğunu söyler.
+Demek ki bir eliptik fonksiyon, toplamsal bir sabit farkıyla, kutupları ve bunların esas kısımlarıyla belirlenir. Sonraki teoremler hangi kutupların mümkün olduğunu söyler.
 
 ## Rezidüler toplamı sıfırdır
 
-$f$ eliptik olsun. Kutupları ayrıktır (@def:laur-meromorphic), bu yüzden kapalı $\bar P_a$ paralelkenarı bunlardan yalnızca sonlu sayıda içerir. $a$'yı, hiçbir kutup $P_a$'nın sınırı üzerinde olmayacak biçimde seçebiliriz. Gerçekten de $\bar P_0$ içindeki kutuplar, $\omega_1$'e paralel sonlu sayıda doğru ve $\omega_2$'ye paralel sonlu sayıda doğru üzerindedir ve küçük bir $a$ kayması sınırı bunların hepsinden uzaklaştırır. O zaman $\partial P_a$; $a$, $a + \omega_1$, $a + \omega_1 + \omega_2$, $a + \omega_2$ noktalarından geçen kapalı çokgendir ve $\operatorname{Im}(\omega_2 / \omega_1) > 0$ ise saat yönünün tersine dolaşılır. Bundan sonra bu yönlendirmeyi varsayarız; aksi hâlde $\omega_1$ ile $\omega_2$'nin yerini değiştirin. @fig:ell-parallelogram-contour içindeki resim konturu gösteriyor.
+$f$ eliptik olsun. Kutupları yalıtılmıştır (@def:laur-meromorphic), bu yüzden kapalı $\bar P_a$ paralelkenarı bunlardan yalnızca sonlu sayıda içerir. $a$'yı, hiçbir kutup $P_a$'nın sınırı üzerinde olmayacak biçimde seçebiliriz. Gerçekten de $\bar P_0$ içindeki kutuplar, $\omega_1$'e paralel sonlu sayıda doğru ve $\omega_2$'ye paralel sonlu sayıda doğru üzerindedir ve küçük bir $a$ kayması sınırı bunların hepsinden uzaklaştırır. O zaman $\partial P_a$; $a$, $a + \omega_1$, $a + \omega_1 + \omega_2$, $a + \omega_2$ noktalarından geçen kapalı çokgendir ve $\operatorname{Im}(\omega_2 / \omega_1) > 0$ ise saat yönünün tersine dolaşılır. Bundan sonra bu yönlendirmeyi varsayarız; aksi hâlde $\omega_1$ ile $\omega_2$'nin yerini değiştirin. @fig:ell-parallelogram-contour içindeki resim konturu gösteriyor.
 
 ::: figure fig:ell-parallelogram-contour {fig=n5-ell-parallelogram-contour width=0.55}
 $P_a$'nın saat yönünün tersine dolaşılan sınırı ve içindeki üç kutup. $\omega_2$ kadar öteleme alt kenarı üst kenara götürür ve sınır üst kenarı ters yönde dolaşır. $\omega_1$ kadar öteleme sol ve sağ kenar için aynısını yapar.

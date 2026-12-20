@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir metrik uzayın bir kümesinin açık mı, kapalı mı, ikisi birden mi yoksa hiçbiri mi olduğuna yuvarlarla ya da dizilerle karar vermek;
 - bir metrik uzayda limitleri ispatlamak ve $\ell^\infty$ içindeki yakınsaklığı her koordinatın yakınsaklığıyla karşılaştırmak;
-- bir kümenin yığılma noktalarını, izole noktalarını, içini, kapanışını ve sınırını bulmak;
+- bir kümenin yığılma noktalarını, yalıtılmış noktalarını, içini, kapanışını ve sınırını bulmak;
 - bir kümenin yoğun olduğunu ispatlamak ve bir uzayın ayrılabilir olup olmadığına karar vermek;
 - iki metriğin denk olup olmadığına karar vermek ve bir metriğin kurallarını bilgisayarda test etmek;
 - bir alt uzayın açık ve kapalı kümelerini bulmak.

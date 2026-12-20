@@ -72,14 +72,14 @@ $\forall X.(X \to \mathrm{Bool}) \to \mathrm{List}\,X \to \mathrm{List}\,X$ tipi
 ::: exercise exr:sysf-wadler1989 {level=4 source=wadler1989b}
 $\vdash m : \forall X.\forall Y.(X \to Y) \to \mathrm{List}\,X \to \mathrm{List}\,Y$ olsun, $f : B \to C$ kapalı olsun ve $l = [b_1, \dots, b_n]_B$ olsun. Şunu gösterin:
 $$ m\,[B]\,[C]\,f\,l\,[\mathrm{List}\,C]\,(\mathrm{cons}\,[C])\,(\mathrm{nil}\,[C]) =_\beta \mathrm{map}\,[B]\,[C]\,f\,(m\,[B]\,[B]\,(\lambda x{:}B.x)\,l). $$
-Yani $\mathrm{map}$ tipindeki bir terim, yeniden kurma dışında, birim fonksiyonla ne yaptığıyla belirlenir. @thm:sysf-abstraction teoremini, $X$ yerine $B$ üzerindeki β-eşitliği ve $Y$ yerine $f$'nin grafiği alınarak kullanın.
+Yani $\mathrm{map}$ tipindeki bir terim, yeniden kurma farkıyla, birim fonksiyonla ne yaptığıyla belirlenir. @thm:sysf-abstraction teoremini, $X$ yerine $B$ üzerindeki β-eşitliği ve $Y$ yerine $f$'nin grafiği alınarak kullanın.
 :::
 
 ::: exercise exr:sysf-reynolds1984 {level=4 source=reynolds1984}
 $D$, en az iki elemanlı bir küme olsun ve $S$ kümeleri için $F(S) = (S \to D) \to D$ olsun. Burada $S \to D$, tüm fonksiyonların kümesidir. $g \colon S \to S'$ için $F(g)(\varphi) = \lambda q.\varphi(q \circ g)$ olsun.
 
 1. $F$'nin $\mathsf{Set}$'ten $\mathsf{Set}$'e bir funktör olduğunu gösterin.
-2. Bir $F$-cebiri, bir $\mathrm{in} \colon F(T) \to T$ fonksiyonu olan bir $T$ kümesidir. Her $(S, a)$ cebiri için $h \circ \mathrm{in} = a \circ F(h)$ koşulunu sağlayan tek bir $h \colon T \to S$ varsa bu cebire başlangıç cebiri denir. O zaman $\mathrm{in}$'in bire bir örten olduğunu gösterin.
-3. Cantor teoremiyle, herhangi bir $S$ kümesi için $F(S)$'ten $S$'ye bir bire bir fonksiyon olmadığını gösterin.
+2. Bir $F$-cebiri, bir $\mathrm{in} \colon F(T) \to T$ fonksiyonu olan bir $T$ kümesidir. Her $(S, a)$ cebiri için $h \circ \mathrm{in} = a \circ F(h)$ koşulunu sağlayan tek bir $h \colon T \to S$ varsa bu cebire başlangıç cebiri denir. O zaman $\mathrm{in}$'in birebir örten olduğunu gösterin.
+3. Cantor teoremiyle, herhangi bir $S$ kümesi için $F(S)$'ten $S$'ye bir birebir fonksiyon olmadığını gösterin.
 4. Model @thm:sysf-reynolds teoremindeki gibi olsun ve $D$, $\mathrm{Bool}$ tipinin kümesi olsun. İspatın zor adımı, $\forall X.(F(X) \to X) \to X$ tipinin kümesinden bir başlangıç $F$-cebiri kurar. Bu adımı verilmiş kabul edin ve ispatı bitirin.
 :::

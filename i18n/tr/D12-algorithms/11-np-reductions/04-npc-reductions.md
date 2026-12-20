@@ -21,7 +21,7 @@ Böyle bir fonksiyon varsa $A \le_p B$ yazılır.
 @fig:npc-reduction tanımı çizer. $f$'nin bir indirgeme olduğunu ispatlamak için üç şey gösterilmelidir: $f$ polinom zaman alır, evet örneği evet örneğine gider ve hayır örneği hayır örneğine gider. Sonuncusu çoğu zaman karşıt tersi biçiminde gösterilir: $f(x) \in B$ ise $x \in A$ olur. İndirgemenin $x \in A$ olup olmadığını bilmesi gerekmez. İndirgeme yalnızca $f(x)$'i kurar.
 
 ::: figure fig:npc-reduction {fig=d12-npc-reduction width=0.85}
-$A$'dan $B$'ye bir $f$ indirgemesi. $A$'nın her evet örneğini $B$'nin bir evet örneğine (gölgeli) ve her hayır örneğini bir hayır örneğine gönderir. Bire bir ya da örten olması gerekmez.
+$A$'dan $B$'ye bir $f$ indirgemesi. $A$'nın her evet örneğini $B$'nin bir evet örneğine (gölgeli) ve her hayır örneğini bir hayır örneğine gönderir. Birebir ya da örten olması gerekmez.
 :::
 
 $A \le_p B$, $A$'nın bir polinom farkıyla $B$'den daha zor olmadığını söyler. Aşağıdaki iki kural bunu kesinleştirir.

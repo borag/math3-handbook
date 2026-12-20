@@ -17,13 +17,13 @@ Bir $\varphi$ formülünün **niceleyici derecesi** (quantifier rank), Bölüm 5
 Yani ancak ve ancak her $n$ için $\mathfrak{A} \equiv_n \mathfrak{B}$ ise $\mathfrak{A} \equiv \mathfrak{B}$ olur. $\forall x \, \forall y \, (x < y \to \exists z \, (x < z \wedge z < y))$ cümlesinin derecesi $3$'tür. $(\exists x \, P(x) \wedge \exists y \, \neg P(y))$ cümlesinin derecesi $1$'dir, çünkü niceleyicileri iç içe değil, yan yanadır.
 
 ::: lemma lem:dfn-finitely-many (Her derecede sonlu sayıda formül)
-$\mathcal{L}$ sonlu ve yalnızca bağıntı sembollerinden oluşan bir dil olsun, $k, n \geq 0$ olsun. Mantıksal denkliğe kadar, serbest değişkenleri $x_1, \dots, x_k$ arasında olan ve derecesi en çok $n$ olan formüller sonlu sayıdadır.
+$\mathcal{L}$ sonlu ve yalnızca bağıntı sembollerinden oluşan bir dil olsun, $k, n \geq 0$ olsun. Mantıksal denklik farkıyla, serbest değişkenleri $x_1, \dots, x_k$ arasında olan ve derecesi en çok $n$ olan formüller sonlu sayıdadır.
 :::
 
 ::: proof
-$n$ üzerinde tümevarımla. $n = 0$ için $x_1, \dots, x_k$ değişkenlerinde atomik formüller sonlu sayıdadır, çünkü $\mathcal{L}$ sonludur ve her terim bir değişkendir. Bunların sayısı $m$ olsun. Niceleyicisiz bir formül bu atomik formüllerin önerme bileşimidir ve doğruluk değeri yalnızca $m$ atomun doğruluk değerlerine bağlıdır. Bu yüzden @thm:bool-normal-form ispatındaki argümanla, denkliğe kadar en çok $2^{2^m}$ böyle formül vardır.
+$n$ üzerinde tümevarımla. $n = 0$ için $x_1, \dots, x_k$ değişkenlerinde atomik formüller sonlu sayıdadır, çünkü $\mathcal{L}$ sonludur ve her terim bir değişkendir. Bunların sayısı $m$ olsun. Niceleyicisiz bir formül bu atomik formüllerin önerme bileşimidir ve doğruluk değeri yalnızca $m$ atomun doğruluk değerlerine bağlıdır. Bu yüzden @thm:bool-normal-form ispatındaki argümanla, denklik farkıyla en çok $2^{2^m}$ böyle formül vardır.
 
-$n + 1$ için, derecesi en çok $n + 1$ olan bir formül; atomik formüllerin ve derecesi en çok $n$ olan $\psi$ için $\exists y \, \psi$ ile $\forall y \, \psi$ formüllerinin önerme bileşimidir. @prop:fol-renaming gereğince $y = x_{k + 1}$ alabiliriz. Tümevarım gereğince, $x_1, \dots, x_{k + 1}$ değişkenlerinde böyle $\psi$ formülleri denkliğe kadar sonlu sayıdadır. Dolayısıyla $\exists x_{k + 1} \, \psi$ ve $\forall x_{k + 1} \, \psi$ formülleri de sonlu sayıdadır. Bunların önerme bileşimleri de denkliğe kadar yine sonlu sayıdadır.
+$n + 1$ için, derecesi en çok $n + 1$ olan bir formül; atomik formüllerin ve derecesi en çok $n$ olan $\psi$ için $\exists y \, \psi$ ile $\forall y \, \psi$ formüllerinin önerme bileşimidir. @prop:fol-renaming gereğince $y = x_{k + 1}$ alabiliriz. Tümevarım gereğince, $x_1, \dots, x_{k + 1}$ değişkenlerinde böyle $\psi$ formülleri denklik farkıyla sonlu sayıdadır. Dolayısıyla $\exists x_{k + 1} \, \psi$ ve $\forall x_{k + 1} \, \psi$ formülleri de sonlu sayıdadır. Bunların önerme bileşimleri de denklik farkıyla yine sonlu sayıdadır.
 :::
 
 ## Oyun

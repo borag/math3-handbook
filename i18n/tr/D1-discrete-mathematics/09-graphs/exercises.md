@@ -100,7 +100,7 @@ $d \ge 1$ olsun.
 :::
 
 ::: exercise exr:graph-unlabelled-four {level=3}
-1. İzomorfizmaya göre 4 köşeli 11 çizgeyi, ayrıt sayısına göre sıralayarak çizin.
+1. İzomorfizma farkıyla 4 köşeli 11 çizgeyi, ayrıt sayısına göre sıralayarak çizin.
 2. Her çizgeyi tümleyeniyle eşleyin. Hangileri kendi tümleyenine izomorftur?
 3. 11 çizgenin her biri için, $\{1, 2, 3, 4\}$ üzerinde kendi sınıfındaki etiketli çizgeleri sayın ve sayıların toplamının $2^6$ ettiğini kontrol edin.
 :::

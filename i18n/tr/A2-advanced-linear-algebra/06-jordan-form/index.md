@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir operatörün genelleştirilmiş özuzaylarını bulmak ve $V$'yi bunlara ayırmak;
 - bir nilpotent operatör için zincirlerden oluşan bir taban bulmak ve kuvvetlerinin ranklarından nokta diyagramını çizmek;
-- karakteristik polinomu parçalanan her operatörün bir Jordan biçimi olduğunu ve bu biçimin blokların sırası dışında tek olduğunu ispatlamak;
+- karakteristik polinomu parçalanan her operatörün bir Jordan biçimi olduğunu ve bu biçimin blokların sırası farkıyla tek olduğunu ispatlamak;
 - $A - \lambda I$ kuvvetlerinin ranklarına bakarak iki matrisin benzer olup olmadığına karar vermek;
 - Jordan biçiminin neden kayan noktalı hesapla değil de kesin hesapla bulunduğunu açıklamak;
 - bir matrisin kuvvetlerini ve üstelini Jordan biçiminden hesaplamak ve her $A$ için $x' = A x$ sisteminin kararlılığına karar vermek;
@@ -32,4 +32,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-A1'den şunları kullanırız: [[eigenvalue|özdeğerler]], [[eigenspace|özuzaylar]], [[algebraic-multiplicity|cebirsel]] ve [[geometric-multiplicity|geometrik katlılıklar]], bir matrisin [[rank-of-matrix|ranki]], [[similar-matrices|benzer matrisler]], [[matrix-exponential|matris üsteli]] ve $x' = Ax$ [[stable|kararlı]] sistemleri. D1'den bir tam sayının bölüntülerini ve eşlenik bölüntüyü kullanırız, ancak Kısım 6.5 gereken bilgileri hatırlatır. Bölüm 4'ten [[invariant-subspace|değişmez alt uzayları]] ve direkt toplamları kullanırız. Bölüm 5'ten [[minimal-polynomial|minimal polinomu]], [[nilpotent-operator|nilpotent operatörleri]], primer ayrışımı ve [[jordan-chevalley-decomposition|Jordan-Chevalley ayrışımını]] kullanırız.
+A1'den şunları kullanırız: [[eigenvalue|özdeğerler]], [[eigenspace|özuzaylar]], [[algebraic-multiplicity|cebirsel]] ve [[geometric-multiplicity|geometrik katlılıklar]], bir matrisin [[rank-of-matrix|rankı]], [[similar-matrices|benzer matrisler]], [[matrix-exponential|matris üsteli]] ve $x' = Ax$ [[stable|kararlı]] sistemleri. D1'den bir tam sayının bölüntülerini ve eşlenik bölüntüyü kullanırız, ancak Kısım 6.5 gereken bilgileri hatırlatır. Bölüm 4'ten [[invariant-subspace|değişmez alt uzayları]] ve direkt toplamları kullanırız. Bölüm 5'ten [[minimal-polynomial|minimal polinomu]], [[nilpotent-operator|nilpotent operatörleri]], primer ayrışımı ve [[jordan-chevalley-decomposition|Jordan-Chevalley ayrışımını]] kullanırız.

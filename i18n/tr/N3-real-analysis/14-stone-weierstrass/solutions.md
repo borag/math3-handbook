@@ -16,7 +16,7 @@ $$ P_1(x) = \frac34 \Big( \frac16 - \frac1{20} + \frac x6 - \frac{x^2}6 \Big) = 
 :::
 
 ::: answer chk:sw-algebras
-1. $x^3$ fonksiyonu bire bir olduğundan $x^3$ cinsinden polinomlar noktaları ayırır. Sabitler olmadan hepsi $0$'da sıfır olur.
+1. $x^3$ fonksiyonu birebir olduğundan $x^3$ cinsinden polinomlar noktaları ayırır. Sabitler olmadan hepsi $0$'da sıfır olur.
 2. Evet, toplamlar, katlar ve çarpımlar $f(0) = f(1)$ koşulunu korur. Bu cebir $0$ ile $1$'i ayırmaz. Diğer bütün nokta çiftlerini ayırır.
 3. $g = h = k = x$, $x_1 = 1$ ve $x_2 = 2$ için: $u = x^2 - x$ ve $u(2) = 2$, ayrıca $v = x^2 - 2x$. $c_1 = 0$ ve $c_2 = 1$ ile $f = \frac12 (x^2 - x)$ buluruz ve $f(1) = 0$, $f(2) = 1$ olur.
 :::
@@ -28,14 +28,14 @@ $$ P_1(x) = \frac34 \Big( \frac16 - \frac1{20} + \frac x6 - \frac{x^2}6 \Big) = 
 :::
 
 ::: answer chk:sw-theorem
-1. $e^x$ fonksiyonu bire bir ve pozitiftir. Bu yüzden onun ürettiği cebir noktaları ayırır, hiçbir noktada sıfır olmaz ve $C[0, 1]$ içinde yoğundur. $[0, \pi]$ üzerinde $\sin \frac\pi4 = \sin \frac{3\pi}4$ olduğundan $\sin x$'in ürettiği cebir bu noktaları ayırmaz ve yoğun değildir.
+1. $e^x$ fonksiyonu birebir ve pozitiftir. Bu yüzden onun ürettiği cebir noktaları ayırır, hiçbir noktada sıfır olmaz ve $C[0, 1]$ içinde yoğundur. $[0, \pi]$ üzerinde $\sin \frac\pi4 = \sin \frac{3\pi}4$ olduğundan $\sin x$'in ürettiği cebir bu noktaları ayırmaz ve yoğun değildir.
 2. Çember $\mathbb{R}^2$ içinde kapalı ve sınırlıdır, dolayısıyla kompakttır (@thm:cpt-heine-borel). $x$ ve $y$ cinsinden polinomlar $1$'i içerir ve koordinatlar noktaları ayırır.
 3. Bütün elemanları $0$'da sıfır olur. Kapanışı, @exr:sw-vanishing-point gereğince $\{ f \in C[0, 1] : f(0) = 0 \}$ kümesidir.
 :::
 
 ::: answer chk:sw-complex
 1. $\cos^3 \theta = \frac18 (e^{i\theta} + e^{-i\theta})^3 = \frac34 \cos\theta + \frac14 \cos 3\theta$.
-2. Evet, çünkü $\cos j\theta \cos k\theta = \frac12 \big( \cos (j + k)\theta + \cos (j - k)\theta \big)$. $[0, \pi]$ üzerinde $\cos\theta$ bire bir olduğundan cebir orada noktaları ayırır. $[0, 2\pi]$ üzerinde her eleman $\theta$ ve $2\pi - \theta$ noktalarında aynı değeri alır.
+2. Evet, çünkü $\cos j\theta \cos k\theta = \frac12 \big( \cos (j + k)\theta + \cos (j - k)\theta \big)$. $[0, \pi]$ üzerinde $\cos\theta$ birebir olduğundan cebir orada noktaları ayırır. $[0, 2\pi]$ üzerinde her eleman $\theta$ ve $2\pi - \theta$ noktalarında aynı değeri alır.
 3. $P_n \to f$ düzgün ise $f(\theta + 2\pi) - f(\theta) = \lim_n \big( P_n(\theta + 2\pi) - P_n(\theta) \big) = 0$.
 :::
 
@@ -55,8 +55,8 @@ $$ P_1(x) = \frac34 \Big( \frac16 - \frac1{20} + \frac x6 - \frac{x^2}6 \Big) = 
 
 ::: solution exr:sw-separate
 1. $1$'i içeren bir cebir, dolayısıyla hiçbir noktada sıfır olmaz. $-\frac12$ ile $\frac12$'yi ayırmaz.
-2. $[0, \pi]$ üzerinde cebir $\frac\pi4$ ile $\frac{3\pi}4$'ü ayırmaz. $[-\frac\pi2, \frac\pi2]$ üzerinde $\sin x$ bire bir olduğundan cebir noktaları ayırır. Her iki cebir de $1$'i içerir.
-3. Bir cebir. $x - \frac12$ fonksiyonu bire bir olduğundan noktaları ayırır. Bütün elemanları $\frac12$'de sıfır olur.
+2. $[0, \pi]$ üzerinde cebir $\frac\pi4$ ile $\frac{3\pi}4$'ü ayırmaz. $[-\frac\pi2, \frac\pi2]$ üzerinde $\sin x$ birebir olduğundan cebir noktaları ayırır. Her iki cebir de $1$'i içerir.
+3. Bir cebir. $x - \frac12$ fonksiyonu birebir olduğundan noktaları ayırır. Bütün elemanları $\frac12$'de sıfır olur.
 4. $1$'i içeren bir cebir. $(x, 0)$ ile $(x, 1)$'i ayırmaz.
 :::
 
@@ -103,7 +103,7 @@ $\frac12$'deki değeri $0.455$'tir ve $1$'den çok uzaktır: $Q_1$ çekirdeği g
 
 ::: solution exr:sw-cosines
 1. Bu, $0 \le \theta \le \pi$ için @def:sw-chebyshev-polynomial tanımıdır.
-2. Birinci yol: toplamlar, @chk:sw-complex içindeki 2. madde gereğince bir cebir oluşturur, $1$'i içerir ve $\cos\theta$, $[0, \pi]$ üzerinde bire birdir. İkinci yol: $[-1, 1]$ üzerinde sürekli olan $F(x) = f(\arccos x)$ olsun. $\lVert F - p \rVert < \varepsilon$ olan bir $p$ polinomu seçin ve onu $p = \sum a_k T_k$ biçiminde yazın; $T_k$'nin derecesi $k$ olduğu için bu mümkündür. O zaman $\sum a_k \cos k\theta = p(\cos\theta)$ olur ve $|f(\theta) - p(\cos\theta)| = |F(\cos\theta) - p(\cos\theta)| < \varepsilon$.
+2. Birinci yol: toplamlar, @chk:sw-complex içindeki 2. madde gereğince bir cebir oluşturur, $1$'i içerir ve $\cos\theta$, $[0, \pi]$ üzerinde birebirdir. İkinci yol: $[-1, 1]$ üzerinde sürekli olan $F(x) = f(\arccos x)$ olsun. $\lVert F - p \rVert < \varepsilon$ olan bir $p$ polinomu seçin ve onu $p = \sum a_k T_k$ biçiminde yazın; $T_k$'nin derecesi $k$ olduğu için bu mümkündür. O zaman $\sum a_k \cos k\theta = p(\cos\theta)$ olur ve $|f(\theta) - p(\cos\theta)| = |F(\cos\theta) - p(\cos\theta)| < \varepsilon$.
 3. Hayır. Bu toplamların hepsi $0$'da ve $\pi$'de sıfır olur.
 :::
 
@@ -120,7 +120,7 @@ $q_n(0)$ sayıları $|0| = 0$'a yakınsar. Bu yüzden $r_n = q_n - q_n(0)$ hâl�
 ::: solution exr:sw-injective
 1. $g_1, \dots, g_n$ cinsinden polinomlar $1$'i içeren bir cebir oluşturur. $x \ne y$ ise $g(x) \ne g(y)$ olur, bu yüzden bir $g_j$, $x$'i $y$'den ayırır. @thm:sw-stone-weierstrass teoremini uygulayın.
 2. $g(K)$, @thm:mcont-compact-image gereğince kompakttır. $K$ içindeki kapalı bir $C$ kümesi için $g(C)$ kompakttır, dolayısıyla kapalıdır. Böylece $g^{-1} \colon g(K) \to K$ süreklidir ve $F = f \circ g^{-1}$ süreklidir. $g(K)$ üzerinde $|F - P| < \varepsilon$ olan bir $P$ polinomu, $K$ üzerinde $|f - P \circ g| < \varepsilon$ verir.
-3. İlk iddia, $n = 1$ için 1. maddedir. $S$ çemberi üzerinde sürekli ve bire bir bir $h \colon S \to \mathbb{R}$ yoktur. Çember, $[0, 2\pi]$'nin görüntüsü olarak bağlantılıdır, dolayısıyla @thm:mcon-image ve @thm:mcon-intervals gereğince $h(S)$, $m < M$ olan kompakt bir $[m, M]$ aralığıdır. $m < c < M$ olacak şekilde $c = h(s)$ alın. $S \setminus \{s\}$ kümesi, açık bir aralığın görüntüsü olarak bağlantılıdır, ama görüntüsü $[m, M] \setminus \{c\}$ bağlantılı değildir.
+3. İlk iddia, $n = 1$ için 1. maddedir. $S$ çemberi üzerinde sürekli ve birebir bir $h \colon S \to \mathbb{R}$ yoktur. Çember, $[0, 2\pi]$'nin görüntüsü olarak bağlantılıdır, dolayısıyla @thm:mcon-image ve @thm:mcon-intervals gereğince $h(S)$, $m < M$ olan kompakt bir $[m, M]$ aralığıdır. $m < c < M$ olacak şekilde $c = h(s)$ alın. $S \setminus \{s\}$ kümesi, açık bir aralığın görüntüsü olarak bağlantılıdır, ama görüntüsü $[m, M] \setminus \{c\}$ bağlantılı değildir.
 :::
 
 ::: solution exr:sw-products
@@ -142,7 +142,7 @@ $q_n(0)$ sayıları $|0| = 0$'a yakınsar. Bu yüzden $r_n = q_n - q_n(0)$ hâl�
 
 ::: solution exr:sw-c0
 1. $p(x) e^{-jx^2} \cdot q(x) e^{-kx^2} = p(x) q(x) e^{-(j + k)x^2}$ ve her polinom $p$ ile $k \ge 1$ için $x \to \pm\infty$ iken $p(x) e^{-kx^2} \to 0$.
-2. $-\pi < \theta < \pi$ için $x = \tan(\theta/2)$ ile $\phi(x) = (\cos\theta, \sin\theta)$. $\{ (\cos\theta, \sin\theta) : |\theta| \le \pi - \delta \}$ yayında, sürekli ve bire bir örten $\theta \mapsto (\cos\theta, \sin\theta)$ dönüşümünün tersi, @sec:sw-complex içindeki akıl yürütmeyle süreklidir. Böylece $F(\cos\theta, \sin\theta) = f(\tan(\theta/2))$ orada süreklidir. $s_0$ yakınında $\theta$ açısı $\pm\pi$'ye yakındır, bu yüzden $|\tan(\theta/2)|$ büyüktür ve $|F|$ küçüktür. Böylece $F$, $s_0$'da $F(s_0) = 0$ ile süreklidir.
+2. $-\pi < \theta < \pi$ için $x = \tan(\theta/2)$ ile $\phi(x) = (\cos\theta, \sin\theta)$. $\{ (\cos\theta, \sin\theta) : |\theta| \le \pi - \delta \}$ yayında, sürekli ve birebir örten $\theta \mapsto (\cos\theta, \sin\theta)$ dönüşümünün tersi, @sec:sw-complex içindeki akıl yürütmeyle süreklidir. Böylece $F(\cos\theta, \sin\theta) = f(\tan(\theta/2))$ orada süreklidir. $s_0$ yakınında $\theta$ açısı $\pm\pi$'ye yakındır, bu yüzden $|\tan(\theta/2)|$ büyüktür ve $|F|$ küçüktür. Böylece $F$, $s_0$'da $F(s_0) = 0$ ile süreklidir.
 3. $f \in A$ için $F$ fonksiyonları $C(S)$ içinde bir $B$ cebiri oluşturur ve hepsi $s_0$'da sıfır olur. $e^{-x^2}$ fonksiyonu pozitiftir, bu yüzden $B$ başka hiçbir noktada sıfır olmaz ve $s_0$'ı diğer noktalardan ayırır. $|x| \ne |y|$ olan $\phi(x) \ne \phi(y)$ noktaları $e^{-x^2}$ ile, $x$ ile $-x$ ise $x e^{-x^2}$ ile ayrılır. @exr:sw-vanishing-point gereğince $B$'nin kapanışı $\{ F : F(s_0) = 0 \}$ kümesidir. $f \in C_0(\mathbb{R})$ ve $G \in B$ için $\sup_{\mathbb{R}} |f - G \circ \phi| \le \lVert F - G \rVert_\infty$.
 :::
 

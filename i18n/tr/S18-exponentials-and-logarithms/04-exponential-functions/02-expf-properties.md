@@ -15,7 +15,7 @@ $b > 1$ ve $f(x) = b^x$ olsun. O zaman şunlar doğrudur:
 
 1. her $x$ gerçek sayısı için $f(x) > 0$ olur;
 2. $f$ [[increasing-function|artan]] bir fonksiyondur: $x < y$ ise $b^x < b^y$ olur;
-3. $f$ [[one-to-one-function|bire bir]] bir fonksiyondur: $b^x = b^y$ ise $x = y$ olur;
+3. $f$ [[one-to-one-function|birebir]] bir fonksiyondur: $b^x = b^y$ ise $x = y$ olur;
 4. $f(0) = 1$, $x > 0$ için $f(x) > 1$ ve $x < 0$ için $0 < f(x) < 1$ olur.
 :::
 
@@ -23,7 +23,7 @@ $b > 1$ ve $f(x) = b^x$ olsun. O zaman şunlar doğrudur:
 Teoremin 1. maddesi @sec:rexp-bases kısmındaki son ifadedir. 2. madde, gerçek üsler için sıralama kuralıdır (@prop:rexp-order-real). 3. madde için $x \ne y$ olsun, örneğin $x < y$ olsun. O zaman 2. maddeye göre $b^x < b^y$ olur, dolayısıyla $b^x \ne b^y$ olur. 4. madde için $b^0 = 1$ olur ve 2. madde $b^x$ ile $b^0$'ı karşılaştırır.
 :::
 
-Artan bir fonksiyon bire birdir, S17'deki gibi (@prop:finv-monotone). Bu yüzden her yatay doğru grafikle en fazla bir kez kesişir. @fig:expf-hline, $c > 0$ olan bir $y = c$ doğrusunun grafikle tek bir kez kesiştiğini, $c \le 0$ olan bir doğrunun ise hiç kesişmediğini gösterir. Sonraki iki sonuç bunu ispatlar.
+Artan bir fonksiyon birebirdir, S17'deki gibi (@prop:finv-monotone). Bu yüzden her yatay doğru grafikle en fazla bir kez kesişir. @fig:expf-hline, $c > 0$ olan bir $y = c$ doğrusunun grafikle tek bir kez kesiştiğini, $c \le 0$ olan bir doğrunun ise hiç kesişmediğini gösterir. Sonraki iki sonuç bunu ispatlar.
 
 ::: figure fig:expf-hline {fig=s18-expf-hline width=0.7}
 Yatay doğrular ve $y = 2^x$ grafiği. $y = \frac{1}{2}$, $y = 3$ ve $y = 6$ doğruları grafikle tek bir kez kesişir. $y = -1$ doğrusu grafikle kesişmez.
@@ -63,7 +63,7 @@ $b > 0$ ve $b \ne 1$ olsun. Her $c > 0$ sayısı için $b^x = c$ olacak biçimde
 :::
 
 ::: proof
-Fonksiyon bire bir olduğu için böyle bir $x$ en fazla bir tanedir. $b > 1$ için bir tane olduğunu gösteririz. $0 < b < 1$ için sonucu $\frac{1}{b}$ tabanına ve $-x$ üssüne uygulayın.
+Fonksiyon birebir olduğu için böyle bir $x$ en fazla bir tanedir. $b > 1$ için bir tane olduğunu gösteririz. $0 < b < 1$ için sonucu $\frac{1}{b}$ tabanına ve $-x$ üssüne uygulayın.
 
 @prop:expf-left gereği $b^m \le c \le b^n$ olacak şekilde $m < n$ tam sayıları vardır. Şimdi üs aralığını tekrar tekrar ikiye böleriz. $r_0 = m$ ve $s_0 = n$ ile başlayın. $r_k$ ve $s_k$ bilindiğinde $u$ onların orta noktası olsun. $b^u \le c$ ise $r_{k+1} = u$ ve $s_{k+1} = s_k$ alın, değilse $r_{k+1} = r_k$ ve $s_{k+1} = u$ alın. Her aşamada $b^{r_k} \le c \le b^{s_k}$ olur ve üs aralığının genişliği $\frac{n - m}{2^k}$ olur.
 
@@ -80,7 +80,7 @@ $2^x = 5$ için @thm:expf-range ispatı. (a) $y = 5$ yatay doğrusu, eğriyle 2 
 
 ## 0 ile 1 arasındaki tabanlar
 
-$0 < b < 1$ için $b^x = \left(\frac{1}{b}\right)^{-x}$ fonksiyonu, tabanı 1'den büyük olan bir üstel fonksiyonun $y$ eksenine göre yansımasıdır (@def:rexp-small-base). Bu yüzden [[decreasing-function|azalan]] bir fonksiyondur, bire birdir ve görüntü kümesi yine bütün pozitif sayıların kümesidir. Yatay asimptotu olan $x$ ekseni sağ uçtadır.
+$0 < b < 1$ için $b^x = \left(\frac{1}{b}\right)^{-x}$ fonksiyonu, tabanı 1'den büyük olan bir üstel fonksiyonun $y$ eksenine göre yansımasıdır (@def:rexp-small-base). Bu yüzden [[decreasing-function|azalan]] bir fonksiyondur, birebirdir ve görüntü kümesi yine bütün pozitif sayıların kümesidir. Yatay asimptotu olan $x$ ekseni sağ uçtadır.
 
 ::: proposition prop:expf-summary (Özellikler tablosu)
 $b > 0$ ve $b \ne 1$ olsun ve $f(x) = b^x$ olsun.

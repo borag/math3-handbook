@@ -16,7 +16,7 @@ Francis Galton, 1886'da ebeveynlerin ve çocukların boylarında ortalamaya dön
 
 ## Buradan nereye
 
-Simpson paradoksu, karıştırıcı değişkenin en basit durumudur. @ex:mis-standard örneğindeki eşit ağırlıklar yöntemi, yaşları farklı olan ülkelerin ölüm oranlarını karşılaştıran standartlaştırmanın başlangıcıdır. Sonraki dersler karıştırıcı değişkeni, çok değişkenli regresyonla ve nedensel çıkarım kuramıyla ele alır. Kısım 4'teki birleşim sınırı herhangi olaylar için geçerlidir ve olasılık kuramı onu her yerde kullanır. Genetik verileri gibi büyük veri kümeleri, çok sayıda test için daha iyi düzeltmeler kullanır. Bu düzeltmeler, herhangi bir yanlış keşfin olasılığı yerine yanlış keşiflerin payını denetler.
+Simpson paradoksu, karıştırıcı değişkenin en basit durumudur. @ex:mis-standard örneğindeki eşit ağırlıklar yöntemi, yaşları farklı olan ülkelerin ölüm oranlarını karşılaştıran standartlaştırmanın başlangıcıdır. Sonraki dersler karıştırıcı değişkeni, çok değişkenli regresyonla ve nedensel çıkarım teorisiyle ele alır. Kısım 4'teki birleşim sınırı herhangi olaylar için geçerlidir ve olasılık teorisi onu her yerde kullanır. Genetik verileri gibi büyük veri kümeleri, çok sayıda test için daha iyi düzeltmeler kullanır. Bu düzeltmeler, herhangi bir yanlış keşfin olasılığı yerine yanlış keşiflerin payını denetler.
 
 ## Başka kitaplar
 

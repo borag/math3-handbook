@@ -148,11 +148,11 @@ Khinchin'in zayıf yasası: $X_1, X_2, \ldots$ bağımsız ve aynı dağılıml�
 :::
 
 ::: exercise exr:lln-borel-normal {level=4 source=borel1909}
-Bir $x \in [0, 1)$ sayısında, $b$ tabanındaki açılımda $k$ rakamlık her blok $b^{-k}$ limit sıklığına sahipse $x$ sayısına $b$ tabanında normal denir. 1909'da Émile Borel, hemen hemen her sayının her tabanda normal olduğunu ispatladı [@borel1909].
+Bir $x \in [0, 1)$ sayısında, $b$ tabanındaki açılımda $k$ basamaklık her blok $b^{-k}$ limit sıklığına sahipse $x$ sayısına $b$ tabanında normal denir. 1909'da Émile Borel, hemen hemen her sayının her tabanda normal olduğunu ispatladı [@borel1909].
 
-1. $U$, $[0, 1)$ üzerinde düzgün olsun ve 10 tabanındaki rakamları $D_1, D_2, \ldots$ olsun. @thm:cp-coin-tossing teoremindeki gibi, rakamların bağımsız ve aynı dağılımlı ve $\{0, \ldots, 9\}$ üzerinde düzgün olduğunu gösterin.
-2. @cor:lln-frequency sonucunu kullanarak her rakamın hemen hemen kesin $\frac{1}{10}$ limit sıklığına sahip olduğunu gösterin.
-3. $k$ rakamlık bir blok için “blok $i$ numaralı yerde başlar” olayları bağımsız değildir. $i$ yerlerini $i \bmod k$ değerine göre $k$ sınıfa ayırın ve güçlü yasayı her sınıfta uygulayın.
+1. $U$, $[0, 1)$ üzerinde düzgün olsun ve 10 tabanındaki basamakları $D_1, D_2, \ldots$ olsun. @thm:cp-coin-tossing teoremindeki gibi, basamakların bağımsız ve aynı dağılımlı ve $\{0, \ldots, 9\}$ üzerinde düzgün olduğunu gösterin.
+2. @cor:lln-frequency sonucunu kullanarak her basamağın hemen hemen kesin $\frac{1}{10}$ limit sıklığına sahip olduğunu gösterin.
+3. $k$ basamaklık bir blok için “blok $i$ numaralı yerde başlar” olayları bağımsız değildir. $i$ yerlerini $i \bmod k$ değerine göre $k$ sınıfa ayırın ve güçlü yasayı her sınıfta uygulayın.
 4. Sayılabilir çoklukta taban, blok ve uzunluk vardır. @thm:union-bound ile hemen hemen her sayının her tabanda normal olduğu sonucuna varın. 10 tabanında normal olmayan bir sayı söyleyin.
 :::
 

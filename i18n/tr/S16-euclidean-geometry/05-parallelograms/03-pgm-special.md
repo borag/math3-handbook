@@ -63,7 +63,7 @@ Aşağıdaki her ifade bir test gibi görünür ve her biri yanlıştır. @fig:p
 
 1. “Köşegenleri eşit olan bir dörtgen dikdörtgendir.” Dikdörtgen olmayan bir ikizkenar yamuğun köşegenleri eşittir.
 2. “Bir çift kenarı paralel, öbür çift kenarı eşit olan bir dörtgen paralelkenardır.” Aynı ikizkenar yamukta $AB \parallel DC$ ve $AD = BC$ vardır.
-3. “Köşegenleri dik olan bir dörtgen eşkenar dörtgendir.” Kenarları 2, 2, 4 ve 4 olan bir deltoitin köşegenleri diktir.
+3. “Köşegenleri dik olan bir dörtgen eşkenar dörtgendir.” Kenarları 2, 2, 4 ve 4 olan bir deltoidin köşegenleri diktir.
 4. “Bir köşegeni iki açıyı ikiye bölen bir dörtgen eşkenar dörtgendir.” Aynı deltoitte, eşit kenarlar arasındaki köşelerden geçen köşegen, iki uçtaki açıları da ikiye böler.
 
 @thm:pgm-rectangle-rhombus içindeki doğru testler bir paralelkenarla başlar. Birini kullanmadan önce dörtgenin paralelkenar olduğunu ispatlayın.

@@ -45,7 +45,7 @@ $ABCD$ paralelkenarında $AB = 6$ cm, $BC = 4$ cm ve $\angle A = 110^\circ$ olsu
 
 ::: exercise exr:cng-diagonal-numbers {level=1}
 1. $ABCD$ dikdörtgeninin köşegenleri $M$ noktasında kesişiyor ve $AC = 10$ cm. $BD$, $AM$ ve $BM$ uzunluklarını bulun.
-2. $ABCD$ deltoitinde $AB = AD$ ve $CB = CD$. Köşegenler $M$ noktasında kesişiyor ve $BD = 8$ cm. $BM$ uzunluğunu ve $AMB$ açısını bulun.
+2. $ABCD$ deltoidinde $AB = AD$ ve $CB = CD$. Köşegenler $M$ noktasında kesişiyor ve $BD = 8$ cm. $BM$ uzunluğunu ve $AMB$ açısını bulun.
 :::
 
 ::: exercise exr:cng-true-false {level=1}
@@ -62,7 +62,7 @@ $AB$ ve $CD$ doğru parçaları $M$ noktasında kesişiyor ve $M$ her birinin or
 :::
 
 ::: exercise exr:cng-kite-angles {level=2}
-$ABCD$ deltoitinde $AB = AD$ ve $CB = CD$ olsun. $\angle B = \angle D$ olduğunu ve $AC$ köşegeninin $A$ ve $C$ köşelerindeki açıları ikiye böldüğünü ispatlayın.
+$ABCD$ deltoidinde $AB = AD$ ve $CB = CD$ olsun. $\angle B = \angle D$ olduğunu ve $AC$ köşegeninin $A$ ve $C$ köşelerindeki açıları ikiye böldüğünü ispatlayın.
 :::
 
 ::: exercise exr:cng-equilateral {level=2}

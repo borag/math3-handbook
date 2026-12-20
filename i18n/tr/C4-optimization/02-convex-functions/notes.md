@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-J. Jensen, 1906'da dışbükey fonksiyonları başlı başına bir konu hâline getirdi. Tanımın orta nokta biçimini ve adını taşıyan eşitsizliği verdi [@jensen1906]. W. Fenchel, dışbükey bir fonksiyonun eşleniğini afin fonksiyonların supremumu olarak tanımladı ve eşleniğin eşleniğinin fonksiyonu geri verdiğini ispatladı [@fenchel1949]. Mekaniğin Legendre dönüşümü, bunun pürüzsüz ve kesin dışbükey fonksiyonlar için özel durumudur. J. Moreau ve R. Rockafellar, 1960'larda alt diferansiyellerin hesabını kurdu. Moreau'nun derleme makalesi [@moreau1965] Bölüm 10'daki proksimal dönüşümü de verir. Rockafellar'ın kitabı [@rockafellar1970] bu bölüm için standart kaynaktır. J. Hiriart-Urruty ve C. Lemaréchal'in kitabı [@hiriarturruty1993] aynı kuramı algoritmaları gözeterek işler. Y. Lucet, ayrık Legendre dönüşümünü doğrusal zamanda verdi [@lucet1997].
+J. Jensen, 1906'da dışbükey fonksiyonları başlı başına bir konu hâline getirdi. Tanımın orta nokta biçimini ve adını taşıyan eşitsizliği verdi [@jensen1906]. W. Fenchel, dışbükey bir fonksiyonun eşleniğini afin fonksiyonların supremumu olarak tanımladı ve eşleniğin eşleniğinin fonksiyonu geri verdiğini ispatladı [@fenchel1949]. Mekaniğin Legendre dönüşümü, bunun pürüzsüz ve kesin dışbükey fonksiyonlar için özel durumudur. J. Moreau ve R. Rockafellar, 1960'larda alt diferansiyellerin hesabını kurdu. Moreau'nun derleme makalesi [@moreau1965] Bölüm 10'daki proksimal dönüşümü de verir. Rockafellar'ın kitabı [@rockafellar1970] bu bölüm için standart kaynaktır. J. Hiriart-Urruty ve C. Lemaréchal'in kitabı [@hiriarturruty1993] aynı teoriyi algoritmaları gözeterek işler. Y. Lucet, ayrık Legendre dönüşümünü doğrusal zamanda verdi [@lucet1997].
 
 ## Buradan nereye
 

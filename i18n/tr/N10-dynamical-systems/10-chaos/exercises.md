@@ -70,7 +70,7 @@ $[0, 1]$ aralığının açık orta yarısını silin, $[0, \frac14]$ ve $[\frac
 ::: exercise exr:chao-henon-basics {level=2}
 $H$, @eq:chao-henon ile verilen ve $b \ne 0$ olan Hénon dönüşümü olsun.
 
-1. $H$ dönüşümünün, tersi $(x, y) \mapsto (y/b, \, x - 1 + a y^2/b^2)$ olan, düzlemin bire bir örten bir dönüşümü olduğunu gösterin.
+1. $H$ dönüşümünün, tersi $(x, y) \mapsto (y/b, \, x - 1 + a y^2/b^2)$ olan, düzlemin birebir örten bir dönüşümü olduğunu gösterin.
 2. Her yerde $\det DH = -b$ olduğunu gösterin ve üsleri olan her yörünge için $\lambda_1 + \lambda_2 = \log |b|$ sonucunu çıkarın.
 3. $a = 1.4$ ve $b = 0.3$ için $H$ dönüşümünün sabit noktalarını bulun.
 :::
@@ -110,7 +110,7 @@ $D$, çember üzerindeki ikiye katlama dönüşümü olsun.
 ::: exercise exr:chao-entropy-factor {level=3}
 1. Çadır dönüşümünün $T \circ T = T \circ D$ eşitliğini sağladığını gösterin; böylece $T$, çemberi $[0, 1]$ üzerine gönderen bir dönüşüm olarak $D$'den $T$'ye bir yarı eşleniklik olur.
 2. @thm:chao-entropy-conjugacy ile $h(T) \le \log 2$ olduğunu gösterin.
-3. İkili rakamların, iki sembollü tam kaydırmadan $D$ üzerine bir yarı eşleniklik verdiğini gösterin. Bu bir eşleniklik midir?
+3. İkili basamakların, iki sembollü tam kaydırmadan $D$ üzerine bir yarı eşleniklik verdiğini gösterin. Bu bir eşleniklik midir?
 :::
 
 ::: exercise exr:chao-akm {level=4 source=adler1965}

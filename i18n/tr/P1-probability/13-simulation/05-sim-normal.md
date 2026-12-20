@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Normal dağılım, simülasyonda en çok kullanılan dağılımdır. Merkezî limit teoremi onu hata çubuklarına yerleştirir. Gürültü, fiyat ve ölçüm modelleri de onu doğrudan kullanır. Kantil fonksiyonunun bir formülü yoktur ve @sec:sim-rejection kısmında kabul oranı yüzde 76 olan bir örnekleyici verildi. George Box ve Mervin Muller 1958'de, iki düzgün sayıdan iki normal sayı üreten ve hiç reddetme gerektirmeyen kesin bir yöntem buldu [@box1958]. Bölüm 7'de bu yöntemi kutupsal koordinatların bir sonucu olarak görmüştük (@ex:jd-polar-normal). Bu kısım yöntemi bir simülasyon teoremi olarak ifade eder, sinüs ve kosinüs gerektirmeyen bir sürümünü verir ve diğer normal dağılımları bunun üzerine kurar.
+Normal dağılım, simülasyonda en çok kullanılan dağılımdır. Merkezî limit teoremi onu hata çubuklarına yerleştirir. Gürültü, fiyat ve ölçüm modelleri de onu doğrudan kullanır. Kantil fonksiyonunun bir formülü yoktur ve @sec:sim-rejection kısmında kabul oranı $\%76$ olan bir örnekleyici verildi. George Box ve Mervin Muller 1958'de, iki düzgün sayıdan iki normal sayı üreten ve hiç reddetme gerektirmeyen kesin bir yöntem buldu [@box1958]. Bölüm 7'de bu yöntemi kutupsal koordinatların bir sonucu olarak görmüştük (@ex:jd-polar-normal). Bu kısım yöntemi bir simülasyon teoremi olarak ifade eder, sinüs ve kosinüs gerektirmeyen bir sürümünü verir ve diğer normal dağılımları bunun üzerine kurar.
 
 ## Box-Muller dönüşümü
 

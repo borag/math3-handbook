@@ -12,7 +12,7 @@ A2, Bölüm 2, vektör uzaylarının [[exact-sequence|tam dizilerini]] tanımlar
 $$ \cdots \to M_{i-1} \xrightarrow{\ f_{i-1}\ } M_i \xrightarrow{\ f_i\ } M_{i+1} \to \cdots $$
 Bu dizi, $\operatorname{im} f_{i-1} = \ker f_i$ ise $M_i$ noktasında tamdır. Her iç modülde tam ise dizi tamdır. [[short-exact-sequence|Kısa tam dizi]], şu biçimde bir tam dizidir:
 $$ 0 \to N \xrightarrow{\ f\ } M \xrightarrow{\ g\ } P \to 0 . $$
-$N$ noktasındaki tamlık $f$'nin bire bir olduğunu, $P$ noktasındaki tamlık $g$'nin örten olduğunu, $M$ noktasındaki tamlık da $\operatorname{im} f = \ker g$ olduğunu söyler. Demek ki $N$, $M$'nin bir alt modülünün kopyasıdır ve birinci izomorfizma teoremi gereğince $P \cong M/f(N)$ olur.
+$N$ noktasındaki tamlık $f$'nin birebir olduğunu, $P$ noktasındaki tamlık $g$'nin örten olduğunu, $M$ noktasındaki tamlık da $\operatorname{im} f = \ker g$ olduğunu söyler. Demek ki $N$, $M$'nin bir alt modülünün kopyasıdır ve birinci izomorfizma teoremi gereğince $P \cong M/f(N)$ olur.
 
 ::: example ex:modh-exact (Kısa tam diziler)
 1. $M$'nin bir $N$ alt modülü için, içerme dönüşümü ve bölüm dönüşümü $0 \to N \to M \to M/N \to 0$ dizisini verir.
@@ -45,7 +45,7 @@ $R$-modüllerinin bir $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ kısa 
 ::: proof
 3'ten 1 ve 2 çıkar. $s(p) = h(0, p)$ alın, böylece $gs(p) = p$ olur. $p_1(n, p) = n$ olmak üzere $r = p_1 h^{-1}$ alın. O zaman $rf(n) = p_1 h^{-1} h(n, 0) = n$ olur.
 
-1'den 3 çıkar. $h(n, p) = f(n) + s(p)$ alın. Bu bir homomorfizmadır, $h(n, 0) = f(n)$ olur ve $gf = 0$ olduğundan $g h(n, p) = gf(n) + gs(p) = 0 + p = p$ olur. Bire birdir: $f(n) + s(p) = 0$ ise $g$ uygulayınca $p = 0$ bulunur, sonra $f(n) = 0$ olduğundan $n = 0$ olur. Örtendir: $m \in M$ için $p = g(m)$ alın. O zaman $g(m - s(p)) = p - p = 0$ olur. $M$ noktasındaki tamlık gereğince bir $n$ için $m - s(p) = f(n)$ olur ve $m = h(n, p)$ bulunur.
+1'den 3 çıkar. $h(n, p) = f(n) + s(p)$ alın. Bu bir homomorfizmadır, $h(n, 0) = f(n)$ olur ve $gf = 0$ olduğundan $g h(n, p) = gf(n) + gs(p) = 0 + p = p$ olur. Birebirdir: $f(n) + s(p) = 0$ ise $g$ uygulayınca $p = 0$ bulunur, sonra $f(n) = 0$ olduğundan $n = 0$ olur. Örtendir: $m \in M$ için $p = g(m)$ alın. O zaman $g(m - s(p)) = p - p = 0$ olur. $M$ noktasındaki tamlık gereğince bir $n$ için $m - s(p) = f(n)$ olur ve $m = h(n, p)$ bulunur.
 
 2'den 3'ün çıkması @exr:modh-splitting-lemma alıştırmasıdır. Bu alıştırma $h^{-1}(m) = (r(m), g(m))$ dönüşümünü kurar.
 :::

@@ -40,7 +40,7 @@ $\mathbb{R}^3$'ün bir dönmesi, $A^{\mathsf T} A = I$ ve $\det A = 1$ koşullar
 
 ## Dördünün ortak yanı
 
-Her durumda uzayı örten koordinat dönüşümleri bulduk ve her dönüşüm, uzayın bir parçasından $\mathbb{R}^2$ ya da $\mathbb{R}^3$'ün bir açık kümesi üzerine bire bir bir dönüşümdür. İki dönüşümün örtüştüğü yerde bir noktanın iki koordinat kümesi vardır ve bir kümeden ötekine geçiş, $\mathbb{R}^n$'nin açık kümeleri arasında bir dönüşümdür. Küre ve simit üzerinde bu geçişler pürüzsüzdür; bu, N2 ile kontrol edilebilir. $\mathbb{R}P^2$ üzerinde $(x/z, y/z)$'den $(y/x, z/x)$'e geçiş $s \ne 0$ üzerinde $(s, t) \mapsto (t/s, 1/s)$ dönüşümüdür ve o da pürüzsüzdür.
+Her durumda uzayı örten koordinat dönüşümleri bulduk ve her dönüşüm, uzayın bir parçasından $\mathbb{R}^2$ ya da $\mathbb{R}^3$'ün bir açık kümesi üzerine birebir bir dönüşümdür. İki dönüşümün örtüştüğü yerde bir noktanın iki koordinat kümesi vardır ve bir kümeden ötekine geçiş, $\mathbb{R}^n$'nin açık kümeleri arasında bir dönüşümdür. Küre ve simit üzerinde bu geçişler pürüzsüzdür; bu, N2 ile kontrol edilebilir. $\mathbb{R}P^2$ üzerinde $(x/z, y/z)$'den $(y/x, z/x)$'e geçiş $s \ne 0$ üzerinde $(s, t) \mapsto (t/s, 1/s)$ dönüşümüdür ve o da pürüzsüzdür.
 
 Bu bölümün fikri, bu pürüzsüz koordinat değişimlerini tanım yapmaktır. Pürüzsüz manifold, koordinat değişimleri pürüzsüz olan bir koordinat dönüşümleri ailesiyle donatılmış bir uzaydır. Herhangi bir $\mathbb{R}^N$ içinde yer alması gerekmez. Bu, $\mathbb{R}P^2$ ve $SO(3)$ için, daha sonra da fizikten ve grup teorisinden gelen uzaylar için önemlidir. G3, $\mathbb{R}^3$ içindeki yüzeylerle çalıştı; orada yüzeyin çevresindeki uzay işin büyük kısmını yapıyordu. Bundan sonra bütün işi haritalar yapar.
 

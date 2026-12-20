@@ -23,7 +23,7 @@ $U_1, \ldots, U_{50}$, $[0, 1]$ üzerinde bağımsız ve düzgün olsun ve $\ove
 :::
 
 ::: exercise exr:clt-dice-sum {level=2}
-100 hilesiz zar atın. Toplamın en çok 330 olma olasılığını süreklilik düzeltmesiyle yaklaşık olarak hesaplayın. Kesin değer $0.12695$'tir. Sonra toplamın yaklaşık yüzde 1 olasılıkla aştığı $c$ sayısını bulun.
+100 hilesiz zar atın. Toplamın en çok 330 olma olasılığını süreklilik düzeltmesiyle yaklaşık olarak hesaplayın. Kesin değer $0.12695$'tir. Sonra toplamın yaklaşık $\%1$ olasılıkla aştığı $c$ sayısını bulun.
 :::
 
 ::: exercise exr:clt-uniform-twelve {level=2}
@@ -38,12 +38,12 @@ $U_1, \ldots, U_{12}$, $[0, 1]$ üzerinde bağımsız ve düzgün olsun ve $W = 
 $\int_0^1 e^x \, dx = e - 1$ değerini $n$ düzgün nokta ile Monte Carlo yöntemiyle kestirin.
 
 1. $U$, $[0, 1]$ üzerinde düzgün olsun. $e^U$'nun varyansını hesaplayın.
-2. Merkezî limit teoremine göre, hatanın yaklaşık yüzde 95 olasılıkla en çok $0.001$ olması için kaç nokta gerekir?
+2. Merkezî limit teoremine göre, hatanın yaklaşık $\%95$ olasılıkla en çok $0.001$ olması için kaç nokta gerekir?
 3. $1 \le e^U \le e$ için Hoeffding eşitsizliği (@thm:hoeffding) kaç nokta ister?
 :::
 
 ::: exercise exr:clt-poll-small-p {level=2}
-Bir anket, solak insanların oranı $p$'yi kestiriyor. Oranın en çok $0.1$ olduğu biliniyor. Hatanın en çok 3 yüzde puan olması için anketin yaklaşık yüzde 95 olasılıkla kaç kişiye sorulması gerekir? $p$ hakkında hiçbir şey varsaymayan @ex:clt-poll ile karşılaştırın.
+Bir anket, solak insanların oranı $p$'yi kestiriyor. Oranın en çok $0.1$ olduğu biliniyor. Hatanın en çok 3 yüzde puan olması için anketin yaklaşık $\%95$ olasılıkla kaç kişiye sorulması gerekir? $p$ hakkında hiçbir şey varsaymayan @ex:clt-poll ile karşılaştırın.
 :::
 
 ::: exercise exr:clt-sample-sd {level=2}
@@ -131,7 +131,7 @@ $X_1, X_2, \ldots$ bağımsız olsun; ortalamaları $\mu_k$, varyansları $\sigm
 ## Konuşalım
 
 - Yetişkinlerin boylarının neden normal dağılıma yakın olduğunu ama gelirlerinin olmadığını bir arkadaşınıza açıklayın. Teoremin hangi koşulları biri için sağlanır, öbürü için sağlanmaz?
-- Bir arkadaşınızla tartışın: bir haberde, 1000 kişilik bir anketin “3 puanlık bir hata payı” olduğu söyleniyor. Bu ne anlama gelir, ne anlama gelmez? Yüzde 95 olasılığını kim seçti?
+- Bir arkadaşınızla tartışın: bir haberde, 1000 kişilik bir anketin “3 puanlık bir hata payı” olduğu söyleniyor. Bu ne anlama gelir, ne anlama gelmez? $\%95$ olasılığını kim seçti?
 - Bir tahta, çivi ve küçük bilyelerle bir Galton tahtası yapın ya da bir tanesini simüle edin. Olasılık bilmeyen birine, formül kullanmadan, yığının neden çan biçiminde olduğunu açıklayın.
 - “Normal dağılım için 30 gözlem yeter” kuralı birçok derste geçer. Bu kuralın kötü biçimde bozulduğu bir dağılım bulun ve bozulmayı çarpıklıkla açıklayın.
 - Bir Monte Carlo kestiriminin üç hata çubuğunu karşılaştırın: Chebyshev, Hoeffding ve merkezî limit teoremi. Hangisini bildirirdiniz ve neden?

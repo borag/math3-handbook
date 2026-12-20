@@ -56,7 +56,7 @@ $(0.1, 0.2)$ noktasında fonksiyonun değeri $1.083141$, polinomun değeri $1.08
 $|x|, |y| \le 1$ karesi üzerinde $f(x, y) = e^x \cos y$ fonksiyonunun grafiği (düz çizgi) ve onun orijindeki ikinci mertebeden Taylor polinomunun, $1 + x + \tfrac12 (x^2 - y^2)$ polinomunun, grafiği (kesik çizgi). İki yüzey orijinde ikinci mertebeden temas eder ve köşelerde birbirinden uzaklaşır.
 :::
 
-$\nabla f(\mathbf{a}) = \mathbf{0}$ olan bir noktanın yakınında grafiğin biçimini kuadratik terim belirler. Orada $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ farkı, daha küçük mertebeden bir hataya kadar $\tfrac12 \mathbf{h}^{\mathsf T} H_f(\mathbf{a}) \mathbf{h}$ değerine eşittir. Kuadratik form her $\mathbf{h} \ne \mathbf{0}$ için pozitifse grafik bir çanağa benzer; negatifse bir kubbeye benzer; iki işareti de alıyorsa bir eyere benzer. @fig:hder-hessian-shapes içindeki resim üç biçimi gösterir. Bölüm 7 bu resmi ikinci türev testine dönüştürür.
+$\nabla f(\mathbf{a}) = \mathbf{0}$ olan bir noktanın yakınında grafiğin biçimini kuadratik terim belirler. Orada $f(\mathbf{a} + \mathbf{h}) - f(\mathbf{a})$ farkı, daha küçük mertebeden bir hata farkıyla $\tfrac12 \mathbf{h}^{\mathsf T} H_f(\mathbf{a}) \mathbf{h}$ değerine eşittir. Kuadratik form her $\mathbf{h} \ne \mathbf{0}$ için pozitifse grafik bir çanağa benzer; negatifse bir kubbeye benzer; iki işareti de alıyorsa bir eyere benzer. @fig:hder-hessian-shapes içindeki resim üç biçimi gösterir. Bölüm 7 bu resmi ikinci türev testine dönüştürür.
 
 ::: check chk:hder-taylor
 1. $f(x, y) = \sin(x + 2y)$ fonksiyonunun orijindeki ikinci mertebeden Taylor polinomunu bulun.

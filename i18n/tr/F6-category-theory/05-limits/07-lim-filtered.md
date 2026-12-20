@@ -69,7 +69,7 @@ $\frac{1}{n!} \mathbb{Z}$ grup zinciri ve birleşimi $\mathbb{Q}$. Dört satır,
 
 1. *Rasyonel sayılar.* $\frac{1}{n!} \mathbb{Z}$ grupları bir zincir oluşturur, çünkü $\frac{1}{n!} = \frac{n+1}{(n+1)!}$. $q \ge 1$ olan her $p/q$ kesri $\frac{1}{q!} \mathbb{Z}$ içindedir, çünkü $q$, $q!$'i böler. Böylece zincirin $\mathsf{Set}$ içindeki kolimiti $\mathbb{Q}$'dur. Bu, aynı zamanda $\mathsf{Ab}$ içindeki kolimittir. Birleşimin iki elemanı zincirin tek bir grubunda bulunur, bu yüzden toplamları orada tanımlıdır ve homomorfizmalardan oluşan bir kokoni birleşim üzerinde bir homomorfizma verir.
 2. *Prüfer grubu.* Bir $p$ asalını sabitleyin ve $D(n) = \mathbb{Z}/p^n$ olsun; homomorfizmalar $\mathbb{Z}/p^n \to \mathbb{Z}/p^{n+1}$, $x \mapsto p x$ olsun. $x \mapsto x / p^n$ homomorfizmaları $\mathbb{Z}/p^n$ grubunu $\mathbb{Q}/\mathbb{Z}$ grubunun $\frac{1}{p^n} \mathbb{Z} / \mathbb{Z}$ alt grubuyla özdeşleştirir. Bu homomorfizmalarla $x \mapsto p x$ homomorfizması içerme olur, çünkü $x / p^n = p x / p^{n+1}$. Yani kolimit, Prüfer grubu olan $\mathbb{Z}[1/p] / \mathbb{Z}$ birleşimidir. Bu grup sonsuzdur ve her elemanının mertebesi $p$'nin bir kuvvetidir.
-3. *Filizler.* $a$, bir $X$ uzayının bir noktası olsun. Kısıtlamalarla birlikte $U \mapsto C(U, \mathbb{R})$ kuralı, $a$'nın açık komşuluklarından oluşan kısmi sıralı kümenin karşıtı üzerinde bir diyagramdır. @prop:lim-filtered-set gereğince kolimiti, $a$ noktasındaki filizlerin kümesidir: iki fonksiyon, $a$'nın daha küçük bir komşuluğunda çakışıyorsa aynı filize sahiptir. Burada kısıtlama fonksiyonları bire bir değildir, bu yüzden kolimit bir birleşim değildir. Bölüm 12 bu kolimite sap der.
+3. *Filizler.* $a$, bir $X$ uzayının bir noktası olsun. Kısıtlamalarla birlikte $U \mapsto C(U, \mathbb{R})$ kuralı, $a$'nın açık komşuluklarından oluşan kısmi sıralı kümenin karşıtı üzerinde bir diyagramdır. @prop:lim-filtered-set gereğince kolimiti, $a$ noktasındaki filizlerin kümesidir: iki fonksiyon, $a$'nın daha küçük bir komşuluğunda çakışıyorsa aynı filize sahiptir. Burada kısıtlama fonksiyonları birebir değildir, bu yüzden kolimit bir birleşim değildir. Bölüm 12 bu kolimite sap der.
 
 ## Filtreli kolimitler sonlu limitlerle yer değiştirir
 
@@ -77,7 +77,7 @@ $D \colon J \times K \to \mathsf{Set}$ bir funktör olsun. $D(u, 1_k)$ yerine $D
 $$ \varphi \colon \operatorname{colim}_j \lim_k D(j, k) \to \lim_k \operatorname{colim}_j D(j, k) . $$
 
 ::: theorem thm:lim-filtered-commute (Filtreli kolimitler sonlu limitlerle yer değiştirir)
-$J$ küçük ve filtreli, $K$ sonlu olsun ve $D \colon J \times K \to \mathsf{Set}$ bir funktör olsun. O zaman $\varphi$ fonksiyonu bire bir örtendir.
+$J$ küçük ve filtreli, $K$ sonlu olsun ve $D \colon J \times K \to \mathsf{Set}$ bir funktör olsun. O zaman $\varphi$ fonksiyonu birebir örtendir.
 :::
 
 ::: proof
@@ -89,7 +89,7 @@ $w_e$ morfizmaları $J$ içinde sonlu bir diyagram oluşturur. @lem:lim-finite-c
 $$ D(j^\ast, e)(z_k) = D(b, k')(D(j, e)(y_k)) = D(b, k')(y_{k'}) = z_{k'} , $$
 olur ve $z = (z_k)$, $D(j^\ast, -)$'nin uyumlu bir ailesidir. Görüntüsü $\varphi([j^\ast, z]) = ([j^\ast, z_k])_k = (c_k)$'dir.
 
-*Bire bir.* $[j, x]$ ve $[j', x']$ aynı görüntüye sahip olsun. Koşul 2 gereğince ikisini de tek bir nesneye taşıyabiliriz, yani $j = j'$ olsun. Her $k$ nesnesi için $C(k)$ içinde $[j, x_k] = [j, x'_k]$ olur, dolayısıyla $D(w_k, k)(x_k) = D(w_k, k)(x'_k)$ olan bir $w_k \colon j \to m_k$ vardır. @lem:lim-finite-cocone gereğince $w_k$'lerin sonlu diyagramının bir kokonisi ve her $w_k$'den geçen bir $b \colon j \to m$ morfizması vardır. O zaman bütün $k$ için $D(b, k)(x_k) = D(b, k)(x'_k)$ olur. Yani $x$'in ve $x'$'nin $\lim_k D(m, k)$ içindeki görüntüleri eşittir ve $[j, x] = [j, x']$ olur.
+*Birebir.* $[j, x]$ ve $[j', x']$ aynı görüntüye sahip olsun. Koşul 2 gereğince ikisini de tek bir nesneye taşıyabiliriz, yani $j = j'$ olsun. Her $k$ nesnesi için $C(k)$ içinde $[j, x_k] = [j, x'_k]$ olur, dolayısıyla $D(w_k, k)(x_k) = D(w_k, k)(x'_k)$ olan bir $w_k \colon j \to m_k$ vardır. @lem:lim-finite-cocone gereğince $w_k$'lerin sonlu diyagramının bir kokonisi ve her $w_k$'den geçen bir $b \colon j \to m$ morfizması vardır. O zaman bütün $k$ için $D(b, k)(x_k) = D(b, k)(x'_k)$ olur. Yani $x$'in ve $x'$'nin $\lim_k D(m, k)$ içindeki görüntüleri eşittir ve $[j, x] = [j, x']$ olur.
 :::
 
 İki varsayım da gereklidir. İki örnek bunu gösterir, üçüncüsü teoremin iş başında olduğunu gösterir.
@@ -104,6 +104,6 @@ Teorem, rasyonel sayılar örneğini açıklar. Bir $G$ grubunun grup işlemi bi
 
 ::: check chk:lim-filtered
 1. $a \le c$ ve $b \le c$ olan $\{a, b, c\}$ kısmi sıralı kümesi filtreli bir kategori midir? $a$ ile $b$ arasında hiçbir bağıntı olmayan $\{a, b\}$ kısmi sıralı kümesi filtreli midir?
-2. $D \colon \mathbb{N} \to \mathsf{Ab}$, her $n$'yi $\mathbb{Z}$'ye, her $n \to n + 1$ morfizmasını da $2$ ile çarpmaya göndersin. Kolimitte $(n, x)$ sınıfının $(n + 1, 2x)$ sınıfına eşit olduğunu ve $[(n, x)] \mapsto x / 2^n$ fonksiyonunun kolimitten $\mathbb{Z}[1/2]$'ye bire bir örten bir fonksiyon olduğunu gösterin.
+2. $D \colon \mathbb{N} \to \mathsf{Ab}$, her $n$'yi $\mathbb{Z}$'ye, her $n \to n + 1$ morfizmasını da $2$ ile çarpmaya göndersin. Kolimitte $(n, x)$ sınıfının $(n + 1, 2x)$ sınıfına eşit olduğunu ve $[(n, x)] \mapsto x / 2^n$ fonksiyonunun kolimitten $\mathbb{Z}[1/2]$'ye birebir örten bir fonksiyon olduğunu gösterin.
 3. $\operatorname{colim}_n \mathbb{Z}/2^n$ Prüfer grubunda, $\mathbb{Z}/8$ içindeki $3$'ün sınıfının mertebesini bulun.
 :::

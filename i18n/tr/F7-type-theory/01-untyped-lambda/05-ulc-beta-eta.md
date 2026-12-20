@@ -23,7 +23,7 @@ $(\lambda x.M) N$ biçimindeki bir terime β-redeksi denir ve bu redeksin indirg
 
 $M \to_\beta N$ ise $N$, $M$'nin bir adımlık indirgenmiş terimidir. $M \twoheadrightarrow_\beta N$ ise $N$, $M$'nin bir indirgenmiş terimidir.
 
-η kuralı, bir fonksiyonun değerleriyle belirlendiğini söyler: $\lambda x.M x$ her $N$'yi, $M$'nin yaptığı gibi $M N$'ye gönderir. $x \notin \operatorname{FV}(M)$ koşulu önemlidir: $\lambda x.x x$ bir η-redeksi değildir, çünkü o zaman $M$, $x$ olurdu ve $\lambda x$'i kaldırmak bağlı $x$'i serbest bırakırdı. İndislerde η-redeksi, $0$ indisi $M$'de serbest olmayan $\lambda.M\,0$'dır ve bu redeksin indirgenmiş hâli $\mathrm{shift}^{-1}_0(M)$'dir. Lean'in [[definitional-equality|tanımsal eşitlik]]i (@def:typ-definitional-equality) bir `fun`'ı argümanına uygular, bu da β'dır. Lean'in çekirdeği terimleri η'ya kadar da kontrol eder. Bu yüzden `rfl` aşağıdaki iki denklemin ikisini de ispatlar.
+η kuralı, bir fonksiyonun değerleriyle belirlendiğini söyler: $\lambda x.M x$ her $N$'yi, $M$'nin yaptığı gibi $M N$'ye gönderir. $x \notin \operatorname{FV}(M)$ koşulu önemlidir: $\lambda x.x x$ bir η-redeksi değildir, çünkü o zaman $M$, $x$ olurdu ve $\lambda x$'i kaldırmak bağlı $x$'i serbest bırakırdı. İndislerde η-redeksi, $0$ indisi $M$'de serbest olmayan $\lambda.M\,0$'dır ve bu redeksin indirgenmiş hâli $\mathrm{shift}^{-1}_0(M)$'dir. Lean'in [[definitional-equality|tanımsal eşitlik]]i (@def:typ-definitional-equality) bir `fun`'ı argümanına uygular, bu da β'dır. Lean'in çekirdeği terimleri η farkıyla da kontrol eder. Bu yüzden `rfl` aşağıdaki iki denklemin ikisini de ispatlar.
 
 ```lean
 example (f : Nat → Nat) : (fun x => f x) = f := rfl
@@ -74,7 +74,7 @@ Bir terimin indirgeme çizgesi, terimin ulaştığı terimlerin kümesidir ve ar
 λx.xx ->
 ```
 
-İlk terimin üç adımı vardır: kökte η, içeride β ve içteki $\lambda y.f y$ üzerinde η. Üçü de α'ya kadar aynı terimi verir ve paket bu terimi bir kez yazdırır. Aynısı ikinci terim için de geçerlidir, orada iki adım da $\lambda y.y$ verir. Üçüncü terimin dıştaki $\lambda$'nın içinde bir η-adımı vardır. Son terimin hiç adımı yoktur, çünkü $\lambda x.x x$ bir η-redeksi değildir.
+İlk terimin üç adımı vardır: kökte η, içeride β ve içteki $\lambda y.f y$ üzerinde η. Üçü de α farkıyla aynı terimi verir ve paket bu terimi bir kez yazdırır. Aynısı ikinci terim için de geçerlidir, orada iki adım da $\lambda y.y$ verir. Üçüncü terimin dıştaki $\lambda$'nın içinde bir η-adımı vardır. Son terimin hiç adımı yoktur, çünkü $\lambda x.x x$ bir η-redeksi değildir.
 
 ## Normal biçimler ve normalleşme
 

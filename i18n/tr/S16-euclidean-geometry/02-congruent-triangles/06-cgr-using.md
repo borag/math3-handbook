@@ -19,7 +19,7 @@ Artık üç kuralımız var: KAK, AKA ve KKK. Sonraki bölümlerdeki ispatların
 İki üçgenin ortak kenarı kendisine eşittir. Bu basit olgu, @cor:cgr-isosceles-half içinde olduğu gibi, birçok ispatta üç çiftten birini verir. Sonraki iki örnek @fig:cgr-examples içindeki şekilleri kullanır.
 
 ::: figure fig:cgr-examples {fig=s16-cgr-examples width=0.83}
-(a) $AB = AD$ ve $CB = CD$ olan bir $ABCD$ deltoiti ve köşegeni $AC$. (b) $AB = AC$ olan bir $ABC$ üçgeni, $AB$ üzerinde $D$ ve $AC$ üzerinde $E$ noktaları ($AD = AE$) ve $BE$ ile $CD$ doğru parçaları.
+(a) $AB = AD$ ve $CB = CD$ olan bir $ABCD$ deltoidi ve köşegeni $AC$. (b) $AB = AC$ olan bir $ABC$ üçgeni, $AB$ üzerinde $D$ ve $AC$ üzerinde $E$ noktaları ($AD = AE$) ve $BE$ ile $CD$ doğru parçaları.
 :::
 
 ::: example ex:cgr-kite

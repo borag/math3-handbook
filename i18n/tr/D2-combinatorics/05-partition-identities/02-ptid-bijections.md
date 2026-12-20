@@ -26,14 +26,14 @@ Yani her $n$ için, $n$'nin hiçbir parçası $k$ ya da daha çok kez geçmeyen 
 Pay olan $(q^k; q^k)_\infty$, $k$'nin katları $m$ üzerinden $1 - q^m$ çarpanlarının çarpımıdır. Bunlar $(q; q)_\infty$ içindeki $k \mid j$ olan çarpanları sadeleştirir ve $k \nmid j$ olan çarpanlar kalır. Solda her çarpan $(1 - q^{kj})/(1 - q^j) = 1 + q^j + \dots + q^{(k-1)j}$ olur ve $j$ parçasının $0, 1, \dots, k - 1$ kez geçmesine izin verir. Sağda parçalar $k$'ye bölünmeyen sayılardır ve sayıları üzerinde bir sınır yoktur.
 :::
 
-Glaisher dönüşümü, bir parçanın kopya sayısını $k$ tabanında yazar. Her pozitif $b$ tam sayısı, $k \nmid a$ olan tek bir $a$ ve tek bir $i \ge 0$ için $a k^i$ biçimindedir: bölüm tam sayı olduğu sürece $b$'yi $k$'ye bölün. Her $c \ge 0$ sayısının, $0 \le c_i < k$ rakamlarıyla, tek bir $c = c_0 + c_1 k + c_2 k^2 + \dots$ açılımı vardır.
+Glaisher dönüşümü, bir parçanın kopya sayısını $k$ tabanında yazar. Her pozitif $b$ tam sayısı, $k \nmid a$ olan tek bir $a$ ve tek bir $i \ge 0$ için $a k^i$ biçimindedir: bölüm tam sayı olduğu sürece $b$'yi $k$'ye bölün. Her $c \ge 0$ sayısının, $0 \le c_i < k$ basamaklarıyla, tek bir $c = c_0 + c_1 k + c_2 k^2 + \dots$ açılımı vardır.
 
 ::: theorem thm:ptid-glaisher (Glaisher eşlemesi)
-$k \ge 2$ olsun. $\lambda$, $n$'nin $k$'ye bölünen parçası olmayan bir bölüntüsü olsun ve $a$ parçası $0 \le c_i < k$ rakamlarıyla $c = c_0 + c_1 k + c_2 k^2 + \dots$ kez geçsin. Bu $c$ parçayı, her $i$ için $c_i$ tane $a k^i$ parçasıyla değiştirin. Bu, $n$'nin $k$'ye bölünen parçası olmayan bölüntülerinden $n$'nin hiçbir parçası $k$ ya da daha çok kez geçmeyen bölüntülerine bir $G_k$ eşlemesi verir.
+$k \ge 2$ olsun. $\lambda$, $n$'nin $k$'ye bölünen parçası olmayan bir bölüntüsü olsun ve $a$ parçası $0 \le c_i < k$ basamaklarıyla $c = c_0 + c_1 k + c_2 k^2 + \dots$ kez geçsin. Bu $c$ parçayı, her $i$ için $c_i$ tane $a k^i$ parçasıyla değiştirin. Bu, $n$'nin $k$'ye bölünen parçası olmayan bölüntülerinden $n$'nin hiçbir parçası $k$ ya da daha çok kez geçmeyen bölüntülerine bir $G_k$ eşlemesi verir.
 :::
 
 ::: proof
-Parçaların toplamı değişmez, çünkü $\sum_i c_i \, a k^i = a c$. Görüntünün bir $b$ parçası, $b = a k^i$ ve $k \nmid a$ olacak biçimde $a$ ve $i$'yi belirler. Dolayısıyla $b$ görüntüde tam olarak $c_i$ kez geçer ve $c_i < k$ olur. Ters dönüşüm için, bir $\mu$ bölüntüsünün $k \nmid a$ olan her $b = a k^i$ parçasını $k^i$ tane $a$ parçasıyla değiştirin. $a k^i$ parçası $\mu$ içinde $c_i < k$ kez geçiyorsa, $a$ sonuçta $c = \sum_i c_i k^i$ kez geçer ve $c$'nin $k$ tabanındaki rakamları $c_i$'dir. Böylece iki dönüşüm birbirini geri alır.
+Parçaların toplamı değişmez, çünkü $\sum_i c_i \, a k^i = a c$. Görüntünün bir $b$ parçası, $b = a k^i$ ve $k \nmid a$ olacak biçimde $a$ ve $i$'yi belirler. Dolayısıyla $b$ görüntüde tam olarak $c_i$ kez geçer ve $c_i < k$ olur. Ters dönüşüm için, bir $\mu$ bölüntüsünün $k \nmid a$ olan her $b = a k^i$ parçasını $k^i$ tane $a$ parçasıyla değiştirin. $a k^i$ parçası $\mu$ içinde $c_i < k$ kez geçiyorsa, $a$ sonuçta $c = \sum_i c_i k^i$ kez geçer ve $c$'nin $k$ tabanındaki basamakları $c_i$'dir. Böylece iki dönüşüm birbirini geri alır.
 :::
 
 @fig:ptid-glaisher, 25'in $5 + 5 + 3 + 3 + 3 + 1 + 1 + 1 + 1 + 1 + 1$ bölüntüsü üzerinde $G_2$'yi gösteriyor. 5 parçası $2 = 2^1$ kez, 3 parçası $3 = 2^0 + 2^1$ kez ve 1 parçası $6 = 2^1 + 2^2$ kez geçer. Görüntü $10 + 6 + 4 + 3 + 2$ olur.

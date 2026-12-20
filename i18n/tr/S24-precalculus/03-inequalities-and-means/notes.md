@@ -16,7 +16,7 @@ Augustin-Louis Cauchy, 1821 tarihli *Cours d'analyse* adlı kitabında ortalamal
 
 ## Buradan nereye
 
-Bölüm 4, @ex:ieq-sum-cases örneğindeki iki uzaklığın toplamından başlar: iki sabit noktaya uzaklıkları toplamı sabit olan düzlem noktaları bir elips oluşturur. Bölüm 8, $|a_n - L|$ uzaklığı istediğimiz kadar küçülüyorsa bir dizinin bir limite yakınsadığını söyler ve onun ispatları üçgen eşitsizliğiyle yapılan tahminlerdir. Bölüm 9 bir kesenin eğimini sınırlar, Bölüm 10 ise dikdörtgenlerin iki toplamı arasında kalan bir alanı sınırlar. N1 Analiz'de @ex:ieq-bound-square örneğindeki tahmin limit tanımına dönüşür; en büyük kutu ve en ucuz konserve kutusu ikinci kez, bu kez eğimlerle bulunur. $n$ sayı için ortalamalar eşitsizliği, @exr:ieq-two-products alıştırmasındaki eşitsizlik ve onların akrabaları, eşitsizlikler kuramı denen koca bir alanın başlangıcıdır.
+Bölüm 4, @ex:ieq-sum-cases örneğindeki iki uzaklığın toplamından başlar: iki sabit noktaya uzaklıkları toplamı sabit olan düzlem noktaları bir elips oluşturur. Bölüm 8, $|a_n - L|$ uzaklığı istediğimiz kadar küçülüyorsa bir dizinin bir limite yakınsadığını söyler ve onun ispatları üçgen eşitsizliğiyle yapılan tahminlerdir. Bölüm 9 bir kesenin eğimini sınırlar, Bölüm 10 ise dikdörtgenlerin iki toplamı arasında kalan bir alanı sınırlar. N1 Analiz'de @ex:ieq-bound-square örneğindeki tahmin limit tanımına dönüşür; en büyük kutu ve en ucuz konserve kutusu ikinci kez, bu kez eğimlerle bulunur. $n$ sayı için ortalamalar eşitsizliği, @exr:ieq-two-products alıştırmasındaki eşitsizlik ve onların akrabaları, eşitsizlikler teorisi denen koca bir alanın başlangıcıdır.
 
 ## Başka kitaplar
 

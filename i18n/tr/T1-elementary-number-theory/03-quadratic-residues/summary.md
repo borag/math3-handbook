@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bir tek asal $p$ modülünde bir $a$ birimsel elemanı, $x^2 \equiv a$ denkliğinin çözümü varsa karesel kalan, yoksa kalan olmayandır. Birimsel elemanların tam olarak yarısı kalandır (@prop:qres-half): bir ilkel kökün çift kuvvetleri.
+- Bir tek asal $p$ modülünde bir $a$ tersinir elemanı, $x^2 \equiv a$ denkliğinin çözümü varsa karesel kalan, yoksa kalan olmayandır. Tersinir elemanların tam olarak yarısı kalandır (@prop:qres-half): bir ilkel kökün çift kuvvetleri.
 - Legendre sembolü $\left(\frac{a}{p}\right)$, $1$, $-1$ ya da $0$'dır. Euler ölçütü $\left(\frac{a}{p}\right) \equiv a^{(p-1)/2} \pmod p$ verir (@thm:qres-euler-criterion); bu yüzden sembol yaklaşık $\log_2 p$ çarpmaya mal olur (@alg:qres-legendre) ve $\left(\frac{ab}{p}\right) = \left(\frac{a}{p}\right)\left(\frac{b}{p}\right)$ olur (@prop:qres-multiplicative).
 - $-1$ ancak ve ancak $p \equiv 1 \pmod 4$ ise, 2 ise ancak ve ancak $p \equiv \pm 1 \pmod 8$ ise kalandır (@thm:qres-supplements). Gauss lemması sembolü, katların bir sayımından $(-1)^{\mu}$ olarak verir (@thm:qres-gauss-lemma). Sonsuz sayıda $p \equiv 1 \pmod 4$ asalı vardır (@prop:qres-primes-4k1).
 - $p \equiv 3 \pmod 4$ için $a^{(p+1)/4}$, $a$'nın bir kareköküdür. Tonelli-Shanks algoritması, bir kalan olmayan verildiğinde, her tek asal modülünde karekökleri yaklaşık $(\log_2 p)^2$ çarpmayla bulur (@thm:qres-tonelli-shanks).

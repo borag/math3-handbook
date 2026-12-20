@@ -50,7 +50,7 @@ $F = x^2 + y^2 + z^2$ için @prop:rsf-level-orientable içindeki alan $\mathbf{N
 
 $\mathbf{r}$, @eq:surf-mobius dönüşümü olsun. Bu dönüşüm bütün gerçek $u$ için ve $|v| < \tfrac{1}{2}$ için tanımlıdır. $M$ de onun görüntüsü, yani kenarı olmayan açık [[mobius-band|Möbius şeridi]] olsun. @fig:rsf-orientation içindeki resim onu küreyle karşılaştırır. Dönüşüm $\mathbf{r}(u + 2\pi, v) = \mathbf{r}(u, -v)$ koşulunu sağlar. Kısıtlamaları
 $$ \mathbf{x} = \mathbf{r}\big|_{(0, 2\pi) \times (-\frac12, \frac12)} , \qquad \mathbf{y} = \mathbf{r}\big|_{(-\pi, \pi) \times (-\frac12, \frac12)} $$
-bire bir ve regülerdir, ayrıca $M$'nin haritalarıdır. Birlikte $M$'yi örterler.
+birebir ve regülerdir, ayrıca $M$'nin haritalarıdır. Birlikte $M$'yi örterler.
 
 $\mathbf{x}(U) \cap \mathbf{y}(V)$ ortak kısmı iki parçadan oluşur. $0 < u < \pi$ olan parçada parametre değişimi birim dönüşümdür ve determinantı $+1$'dir. $\mathbf{x}$ haritasında $\pi < u < 2\pi$ olan parçada, bir $\mathbf{r}(u, v)$ noktası $\mathbf{y}$ haritasında $\mathbf{r}(u - 2\pi, -v)$'dir. Yani değişim $(u, v) \mapsto (u - 2\pi, -v)$ olur ve determinantı $-1$'dir. Haritalardan birinde $v$'nin işaretini değiştirirsek iki determinant yer değiştirir ve sorun kalır. Bu, @prop:mobius-not-orientable önermesinin merkez çember boyunca bulduğu @eq:rsf-change-normal işaretidir. O önerme $M$ üzerinde hiçbir birim normal alan olmadığını gösterir, dolayısıyla @thm:rsf-orientable-atlas gereğince $M$'nin hiçbir atlası bundan daha iyisini yapamaz.
 

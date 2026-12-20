@@ -20,7 +20,7 @@ Böylece $13|24$, $[4]$'ün iki bloklu $\{\{1, 3\}, \{2, 4\}\}$ bölüntüsüdü
 $n, k \ge 0$ tam sayılar olsun. $[n]$'nin $k$ bloklu bölüntülerinin sayısına **ikinci tür Stirling sayısı** (Stirling number of the second kind) denir ve bu sayı $S(n, k)$ ile gösterilir.
 :::
 
-İki küme arasındaki bire bir eşleme, birinin bölüntülerini blok blok ötekinin bölüntülerine taşır. Bu yüzden $n$ elemanlı her kümenin $k$ bloklu $S(n, k)$ bölüntüsü vardır. Bazı değerler tanımdan hemen çıkar:
+İki küme arasındaki birebir eşleme, birinin bölüntülerini blok blok ötekinin bölüntülerine taşır. Bu yüzden $n$ elemanlı her kümenin $k$ bloklu $S(n, k)$ bölüntüsü vardır. Bazı değerler tanımdan hemen çıkar:
 
 - $S(0, 0) = 1$ ve $n \ge 1$ için $S(n, 0) = 0$, çünkü boş olmayan bir küme için en az bir blok gerekir;
 - $k > n$ için $S(n, k) = 0$, çünkü her blokta en az bir eleman vardır;
@@ -72,7 +72,7 @@ $$ x^n = \sum_{k=0}^{n} S(n, k) \, x^{\underline{k}} . $$ {#eq:ptn-powers}
 :::
 
 ::: proof
-Önce $x = m$ pozitif bir tam sayı olsun ve $f \colon [n] \to [m]$ fonksiyonlarını iki yoldan sayın. @thm:count-functions gereğince bunların sayısı $m^n$'dir. Şimdi onları görüntülerinin $k$ büyüklüğüne göre sınıflayın. Böyle bir $f$, $[n]$'nin $k$ bloklu bir bölüntüsünü, yani boş olmayan $f^{-1}(y)$ kümelerini verir. Ayrıca blok kümesinden $[m]$'ye bire bir bir fonksiyon verir; bu fonksiyon her bloğu $f$'nin o blokta aldığı ortak değere gönderir. Tersine, $k$ bloklu bir bölüntü ve bloklarından $[m]$'ye bire bir bir fonksiyon, görüntüsü $k$ büyüklüğünde tek bir fonksiyon verir. Çarpma ilkesi ve @thm:count-injections gereğince böyle $S(n, k) \, m^{\underline{k}}$ fonksiyon vardır ve toplama ilkesi $x = m$ için @eq:ptn-powers eşitliğini verir.
+Önce $x = m$ pozitif bir tam sayı olsun ve $f \colon [n] \to [m]$ fonksiyonlarını iki yoldan sayın. @thm:count-functions gereğince bunların sayısı $m^n$'dir. Şimdi onları görüntülerinin $k$ büyüklüğüne göre sınıflayın. Böyle bir $f$, $[n]$'nin $k$ bloklu bir bölüntüsünü, yani boş olmayan $f^{-1}(y)$ kümelerini verir. Ayrıca blok kümesinden $[m]$'ye birebir bir fonksiyon verir; bu fonksiyon her bloğu $f$'nin o blokta aldığı ortak değere gönderir. Tersine, $k$ bloklu bir bölüntü ve bloklarından $[m]$'ye birebir bir fonksiyon, görüntüsü $k$ büyüklüğünde tek bir fonksiyon verir. Çarpma ilkesi ve @thm:count-injections gereğince böyle $S(n, k) \, m^{\underline{k}}$ fonksiyon vardır ve toplama ilkesi $x = m$ için @eq:ptn-powers eşitliğini verir.
 
 @eq:ptn-powers eşitliğinin iki tarafı da $x$'te polinomdur. Farkları, kökleri bütün pozitif tam sayılar olan, yani sonsuz kökü bulunan bir polinomdur. Sıfırdan farklı bir polinomun kök sayısı en çok derecesi kadardır, bu yüzden fark sıfır polinomudur.
 :::

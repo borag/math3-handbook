@@ -149,7 +149,7 @@ Roman, alt uzayların birleşimlerini her büyüklükteki cisim üzerinde ele al
 ::: exercise exr:fibonacci-space {level=4 compute=true source=hefferon2020}
 $W$, $a_{k+2} = a_{k+1} + a_k$ olan dizilerin alt uzayı olsun.
 
-1. $W$'nin bir dizisinin $a_0$ ve $a_1$ ile belirlendiğini ve $\mathbf{a} \mapsto (a_0, a_1)$ dönüşümünün, $W$ ile $\mathbb{R}^2$ arasında toplamları ve katları koruyan bire bir bir eşleme olduğunu gösterin.
+1. $W$'nin bir dizisinin $a_0$ ve $a_1$ ile belirlendiğini ve $\mathbf{a} \mapsto (a_0, a_1)$ dönüşümünün, $W$ ile $\mathbb{R}^2$ arasında toplamları ve katları koruyan birebir bir eşleme olduğunu gösterin.
 2. $(1, r, r^2, \dots)$ dizisinin $W$ içinde olduğu iki $r$ sayısını bulun ve Fibonacci dizisini bu iki dizinin bir bileşimi olarak yazın. Bu, $\varphi = (1 + \sqrt5)/2$ ve $\psi = (1 - \sqrt5)/2$ için $F_k = (\varphi^k - \psi^k)/\sqrt5$ Binet formülünü verir.
 3. $F_k$'yi kuralla tam sayı aritmetiğinde ve Binet formülüyle `float64` içinde hesaplayan bir program yazın. Formülün yuvarlanmış değerinin $F_k$'den farklı olduğu ilk $k$ değerini bulun ve nedenini açıklayın.
 4. Formülü kullanarak $F_{k+1}/F_k$ oranının $\varphi$'ye yaklaştığını gösterin.

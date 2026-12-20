@@ -61,7 +61,7 @@ Mathlib'in 270 000 teoreminin hepsini, her seferinde tam bir birleştirmeyle tek
 `add_le_add_left` lemmasının sonucunun `a + c ≤ b + c` hedefiyle birleştirilmesi. Lemmanın `?b`, `?c` ve `?a` bilinmeyenleri, hedefin `a`, `b` ve `c` değerlerini alır. Lemmanın hipotezi yeni hedef olan `a ≤ b` olur ve `h` hipotezi onu kapatır.
 :::
 
-Bu adımlar, `exact?` taktiğinin neyi yapıp neyi yapamayacağını açıklar. Sonucu, bilinmeyenlerin değerleri dışında hedefin kendisi olan bir lemma bulur. Aynı ağırlıktaki iki lemmayı bir araya getirmez, hedefi yeniden yazmaz ve bölmez. Bu yüzden iki adım gerektiren bir hedefte başarısız olur:
+Bu adımlar, `exact?` taktiğinin neyi yapıp neyi yapamayacağını açıklar. Sonucu, bilinmeyenlerin değerleri farkıyla hedefin kendisi olan bir lemma bulur. Aynı ağırlıktaki iki lemmayı bir araya getirmez, hedefi yeniden yazmaz ve bölmez. Bu yüzden iki adım gerektiren bir hedefte başarısız olur:
 
 ```text
 example (a b : ℕ) (h : a < b) : a ^ 2 + 1 < b ^ 2 + 1 := by exact?

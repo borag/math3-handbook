@@ -47,7 +47,7 @@ $k \geq 1$, $6k + 1$, $12k + 1$ ve $18k + 1$ sayılarının üçü de asal olaca
 :::
 
 ::: exercise exr:prt-order-factor {level=3}
-$n = pq$ olsun, burada $p \neq q$ tek asallardır. $k$, $\lambda_C(n)$ sayısının bir katı olsun, örneğin bir RSA anahtarı için $ed - 1$. $t$ tek olmak üzere $k = 2^s t$ yazın. Bir birimsel eleman $a$ için $a^t, a^{2t}, \dots, a^{2^s t}$ zincirinin 1'de bittiğini gösterin. Ayrıca birimsel elemanların en az yarısı için ilk 1'den önceki terimin, $\pm 1$ dışında 1'in bir karekökü olduğunu gösterin. Gizli $d$ sayısının $n$'nin çarpanlarını ortaya çıkardığı sonucuna varın ve bunu @ex:pc-rsa-small örneğindeki anahtar için deneyin.
+$n = pq$ olsun, burada $p \neq q$ tek asallardır. $k$, $\lambda_C(n)$ sayısının bir katı olsun, örneğin bir RSA anahtarı için $ed - 1$. $t$ tek olmak üzere $k = 2^s t$ yazın. Bir tersinir eleman $a$ için $a^t, a^{2t}, \dots, a^{2^s t}$ zincirinin 1'de bittiğini gösterin. Ayrıca tersinir elemanların en az yarısı için ilk 1'den önceki terimin, $\pm 1$ dışında 1'in bir karekökü olduğunu gösterin. Gizli $d$ sayısının $n$'nin çarpanlarını ortaya çıkardığı sonucuna varın ve bunu @ex:pc-rsa-small örneğindeki anahtar için deneyin.
 :::
 
 ::: exercise exr:prt-miller-source {level=4 source=miller1976}

@@ -41,19 +41,19 @@ $A = \begin{bmatrix} 1 & 0 & 1 \\ 0 & 1 & 1 \\ 1 & 1 & 2 \end{bmatrix}$ dönüş
 4. $V \to W$ sıfır dönüşümü için çekirdek $V$, görüntü $\{\mathbf{0}\}$'dır. Birim dönüşüm için çekirdek $\{\mathbf{0}\}$, görüntü $V$'dir.
 :::
 
-## Bire bir ve örten dönüşümler
+## Birebir ve örten dönüşümler
 
-Bir $T \colon V \to W$ dönüşümü farklı vektörleri farklı görüntülere gönderiyorsa [bire bir]{.idx} (injective) olarak adlandırılır: $T\mathbf{u} = T\mathbf{v}$ yalnızca $\mathbf{u} = \mathbf{v}$ olduğunda olur. $W$'nin her vektörü bir görüntüyse, yani $\operatorname{im} T = W$ ise dönüşüm [örten]{.idx} (surjective) olarak adlandırılır. İkisi birden olan dönüşüme [bire bir örten]{.idx} (bijective) denir. Bu sözcükler her [[function>|fonksiyon]] için anlamlıdır. Doğrusal dönüşümlerde ilkine çekirdek karar verir.
+Bir $T \colon V \to W$ dönüşümü farklı vektörleri farklı görüntülere gönderiyorsa [birebir]{.idx} (injective) olarak adlandırılır: $T\mathbf{u} = T\mathbf{v}$ yalnızca $\mathbf{u} = \mathbf{v}$ olduğunda olur. $W$'nin her vektörü bir görüntüyse, yani $\operatorname{im} T = W$ ise dönüşüm [örten]{.idx} (surjective) olarak adlandırılır. İkisi birden olan dönüşüme [birebir örten]{.idx} (bijective) denir. Bu sözcükler her [[function>|fonksiyon]] için anlamlıdır. Doğrusal dönüşümlerde ilkine çekirdek karar verir.
 
-::: proposition prop:kernel-injective (Bire bir dönüşümler)
-Bir $T$ doğrusal dönüşümü ancak ve ancak $\ker T = \{\mathbf{0}\}$ ise bire birdir.
+::: proposition prop:kernel-injective (Birebir dönüşümler)
+Bir $T$ doğrusal dönüşümü ancak ve ancak $\ker T = \{\mathbf{0}\}$ ise birebirdir.
 :::
 
 ::: proof
-$T$ bire bir olsun ve $T\mathbf{v} = \mathbf{0}$ olsun. Ayrıca $T\mathbf{0} = \mathbf{0}$ olduğundan bire birlik $\mathbf{v} = \mathbf{0}$ verir. Yani çekirdek $\{\mathbf{0}\}$'dır. Tersine, $\ker T = \{\mathbf{0}\}$ ve $T\mathbf{u} = T\mathbf{v}$ olsun. O zaman $T(\mathbf{u} - \mathbf{v}) = T\mathbf{u} - T\mathbf{v} = \mathbf{0}$ olur. Yani $\mathbf{u} - \mathbf{v}$ çekirdektedir ve $\mathbf{u} = \mathbf{v}$ olur.
+$T$ birebir olsun ve $T\mathbf{v} = \mathbf{0}$ olsun. Ayrıca $T\mathbf{0} = \mathbf{0}$ olduğundan birebirlik $\mathbf{v} = \mathbf{0}$ verir. Yani çekirdek $\{\mathbf{0}\}$'dır. Tersine, $\ker T = \{\mathbf{0}\}$ ve $T\mathbf{u} = T\mathbf{v}$ olsun. O zaman $T(\mathbf{u} - \mathbf{v}) = T\mathbf{u} - T\mathbf{v} = \mathbf{0}$ olur. Yani $\mathbf{u} - \mathbf{v}$ çekirdektedir ve $\mathbf{u} = \mathbf{v}$ olur.
 :::
 
-Genel bir fonksiyonda bire birlik her nokta çiftini sorgular. Doğrusal bir dönüşümde yalnızca $\mathbf{0}$'a giden noktalara bakmak yeter. $\mathcal{P}_n$ üzerindeki türev bire bir değildir, çünkü $D1 = D0 = 0$. $J \colon \mathcal{P}_n \to \mathcal{P}_{n+1}$ integrali bire birdir: $Jp = 0$ ise $p = DJp = 0$ olur. Örten değildir, çünkü her $Jp$ değeri için $(Jp)(0) = 0$ olur ve $1$ sabit polinomu bir değer değildir.
+Genel bir fonksiyonda birebirlik her nokta çiftini sorgular. Doğrusal bir dönüşümde yalnızca $\mathbf{0}$'a giden noktalara bakmak yeter. $\mathcal{P}_n$ üzerindeki türev birebir değildir, çünkü $D1 = D0 = 0$. $J \colon \mathcal{P}_n \to \mathcal{P}_{n+1}$ integrali birebirdir: $Jp = 0$ ise $p = DJp = 0$ olur. Örten değildir, çünkü her $Jp$ değeri için $(Jp)(0) = 0$ olur ve $1$ sabit polinomu bir değer değildir.
 
 ## $T\mathbf{v} = \mathbf{w}$ denkleminin çözümleri
 
@@ -94,6 +94,6 @@ Bu kitabın Lean kütüphanesi çekirdeği ve görüntüyü küme olarak tanıml
 
 ::: check chk:kernel-and-image
 1. $\mathbb{R}^3$'ten $\mathbb{R}^2$'ye giden $(x, y, z) \mapsto (x - y, y - z)$ dönüşümünün çekirdeğini ve görüntüsünü bulun.
-2. $\mathcal{P}_2$'den $\mathbb{R}^2$'ye giden $p \mapsto (p(0), p(1))$ dönüşümü bire bir midir? Örten midir?
+2. $\mathcal{P}_2$'den $\mathbb{R}^2$'ye giden $p \mapsto (p(0), p(1))$ dönüşümü birebir midir? Örten midir?
 3. Bir çözümü ve $0$ noktasındaki değerlendirmenin çekirdeğini kullanarak $\mathcal{P}_2$ içinde $p(0) = 2$ olan bütün $p$ polinomlarını bulun.
 :::

@@ -34,14 +34,14 @@ reviewed_by: ""
 
 ::: answer chk:srt-linear
 1. 0, 1, 2 ve 3 anahtarlarının sayıları 2, 1, 3 ve 1'dir. 3. satırdan sonra $c_0, \dots, c_4 = 0, 2, 3, 6, 7$. Çıktı $0, 0, 1, 2, 2, 2, 3$'tür.
-2. Son rakam üzerindeki geçişten sonra: $40, 12, 42, 47, 17$. İlk rakam üzerindeki geçişten sonra: $12, 17, 40, 42, 47$.
-3. 12 ile 11'i alın. İlk geçiş $11, 12$ verir. İki anahtarın da ilk rakamı 1'dir ve kararlı olmayan bir ikinci geçiş $12, 11$ döndürebilir.
+2. Son basamak üzerindeki geçişten sonra: $40, 12, 42, 47, 17$. İlk basamak üzerindeki geçişten sonra: $12, 17, 40, 42, 47$.
+3. 12 ile 11'i alın. İlk geçiş $11, 12$ verir. İki anahtarın da ilk basamağı 1'dir ve kararlı olmayan bir ikinci geçiş $12, 11$ döndürebilir.
 :::
 
 ::: answer chk:srt-selection
 1. $3 : 8$, sonra $1 : 9$, $1 : 3$ ve $9 : 8$, sonra $4 : 7$, $4 : 1$ ve $7 : 9$ karşılaştırmalarını yapar. En küçük 1, en büyük 9'dur ve $7 = \lceil 18/2 \rceil - 2$ karşılaştırma yapılmıştır.
 2. Pivot 3 ile dizi $1, 2, 3, 5, 4$ olur ve $m = 3 > k$ olduğundan arama $1, 2$ ile sürer. Pivot 2 ile $m = 2 = k$ olur ve cevap 2'dir. $4 + 1 = 5$ karşılaştırma yapılır.
-3. 5 grup vardır ve bunların 3'ünün medyanı $x$'ten büyük değildir. Bunların her birinde $x$'ten büyük olmayan 3 anahtar vardır, yani $x$ dâhil 9 anahtar. İspat kısa grupları kapsamak için iki grubu dışarıda bırakır ve yalnızca 3 verir.
+3. 5 grup vardır ve bunların 3'ünün ortancası $x$'ten büyük değildir. Bunların her birinde $x$'ten büyük olmayan 3 anahtar vardır, yani $x$ dâhil 9 anahtar. İspat kısa grupları kapsamak için iki grubu dışarıda bırakır ve yalnızca 3 verir.
 :::
 
 ## Alıştırmalar
@@ -55,7 +55,7 @@ Kurma $25, 14, 21, 7, 9, 18, 3, 6, 2$ verir ve 14 karşılaştırma yapar. Çık
 :::
 
 ::: solution exr:srt-count-inversions
-İnversiyonlar $(4, 2)$, $(4, 1)$, $(7, 2)$, $(7, 1)$, $(7, 5)$, $(2, 1)$, $(9, 1)$ ve $(9, 5)$'tir, yani 8. Eklemeli sıralama 2'yi 4 ve 7'nin önüne, 1'i dört anahtarın önüne, 5'i 7 ve 9'un önüne kaydırır, yani $2 + 4 + 2 = 8$ kaydırma yapar. Bir $\pi$ permütasyonu için, $i < j$ ve $\pi(i) > \pi(j)$ olan $(i, j)$ çifti, ancak ve ancak $(\pi(j), \pi(i))$ çifti $\pi^{-1}$'in bir inversiyonu ise inversiyondur. Bu bir bire bir eşlemedir.
+İnversiyonlar $(4, 2)$, $(4, 1)$, $(7, 2)$, $(7, 1)$, $(7, 5)$, $(2, 1)$, $(9, 1)$ ve $(9, 5)$'tir, yani 8. Eklemeli sıralama 2'yi 4 ve 7'nin önüne, 1'i dört anahtarın önüne, 5'i 7 ve 9'un önüne kaydırır, yani $2 + 4 + 2 = 8$ kaydırma yapar. Bir $\pi$ permütasyonu için, $i < j$ ve $\pi(i) > \pi(j)$ olan $(i, j)$ çifti, ancak ve ancak $(\pi(j), \pi(i))$ çifti $\pi^{-1}$'in bir inversiyonu ise inversiyondur. Bu bir birebir eşlemedir.
 :::
 
 ::: solution exr:srt-stability

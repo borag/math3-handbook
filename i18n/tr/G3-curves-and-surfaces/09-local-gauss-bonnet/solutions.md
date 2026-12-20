@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:lgb-simple-regions
 1. Her köşede teğet sağa dik açı kadar döner, bu yüzden her dış açı $-\pi/2$'dir. Kenarlar düzdür, bu yüzden @eq:lgb-turning eşitliğinin sol tarafı $4 \cdot (-\pi/2) = -2\pi$ olur. Saat yönündeki bir eğrinin dönme indeksi $-1$'dir.
 2. Ekvator, kuzey ve güney yarım küreyi sınırlar. Her birinde bir kutup vardır ve harita iki kutbu da kaçırır. Bu yüzden hiçbir yarım küre, haritanın tanım kümesindeki bir bölgenin görüntüsü değildir.
-3. $\theta_i = \pi - \iota_i$ olduğundan dış açılar $\frac{\pi}{2}$, $\frac{\pi}{2}$ ve $\frac{2\pi}{3}$'tür. Toplamları $\frac{5\pi}{3}$'tür. Geriye kalan $\frac{\pi}{3}$'ü kenarlar, geodezik eğrilikleri ve bölgenin eğriliği ile tamamlamalıdır.
+3. $\theta_i = \pi - \iota_i$ olduğundan dış açılar $\frac{\pi}{2}$, $\frac{\pi}{2}$ ve $\frac{2\pi}{3}$'tür. Toplamları $\frac{5\pi}{3}$'tür. Geriye kalan $\frac{\pi}{3}$'ü kenarlar, jeodezik eğrilikleri ve bölgenin eğriliği ile tamamlamalıdır.
 :::
 
 ::: answer chk:lgb-theorem
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:lgb-holonomy
 1. $z \ge \frac12$ kalotu $v_0 = \pi/6$ enleminin kuzeyinde yer alır ve alanı $2\pi(1 - \frac12) = \pi$'dir. Böylece holonomi açısı $\pi$ olur: vektör ters dönmüş olarak geri gelir.
-2. Silindirde $K = 0$'dır ve çember boyunca bir paralel alan, geodezik olan çemberle sabit bir açı korur. Bu yüzden vektör dönmez. Çember basit bir bölgeyi sınırlamadığı için @thm:lgb-holonomy uygulanmaz. Yine de burada sonuç $0$'dır.
+2. Silindirde $K = 0$'dır ve çember boyunca bir paralel alan, jeodezik olan çemberle sabit bir açı korur. Bu yüzden vektör dönmez. Çember basit bir bölgeyi sınırlamadığı için @thm:lgb-holonomy uygulanmaz. Yine de burada sonuç $0$'dır.
 3. $23.93/\lvert\sin v_0\rvert = 47.86$ ifadesinden $\lvert\sin v_0\rvert = \frac12$ bulunur, yani kuzey ve güney $30^\circ$ enlemlerinde.
 :::
 
@@ -71,7 +71,7 @@ reviewed_by: ""
 
 ::: solution exr:lgb-pseudosphere-triangle
 1. $A$ ve $C$ noktalarına eşit uzaklıkta bir $(c, 0)$ merkezi $c^2 + 2.25 = (1.5 - c)^2 + 6.25$ denklemini sağlar, bu yüzden $c = 25/12$ ve $R_1^2 = 949/144$, $R_1 \approx 2.5672$. $B$ ve $C$ için $c^2 + 16 = (1.5 - c)^2 + 6.25$ denkleminden $c = -5/2$ ve $R_2^2 = 89/4$, $R_2 \approx 4.7170$ bulunur.
-2. Bir yarım çemberin teğeti yarıçapına diktir. $A$ noktasında yarıçap $(-\frac{25}{12}, \frac32)$'dir, bu yüzden $AC$'nin teğeti $(\frac32, \frac{25}{12})$ doğrultusundadır ve $AB$'nin yukarı doğrultusuyla yaptığı açının tanjantı $\frac{3/2}{25/12} = \frac{18}{25}$'tir: $35.75^\circ$. $B$ noktasında yarıçap $(\frac52, 4)$'tür ve $BC$'nin teğeti $(4, -\frac52)$ doğrultusundadır; aşağı doğrultuyla açının tanjantı $\frac85$'tir: $57.99^\circ$. $C$ noktasında çemberler arasındaki açı, $(-\frac{7}{12}, \frac52)$ ve $(4, \frac52)$ yarıçapları arasındaki açıdır; kosinüsü $94/\sqrt{84461} \approx 0.3234$'tür: $71.13^\circ$. Toplam $164.88^\circ$'dir.
+2. Bir yarım çemberin teğeti yarıçapına diktir. $A$ noktasında yarıçap $(-\frac{25}{12}, \frac32)$'dir, bu yüzden $AC$'nin teğeti $(\frac32, \frac{25}{12})$ yönündedir ve $AB$'nin yukarı yönüyle yaptığı açının tanjantı $\frac{3/2}{25/12} = \frac{18}{25}$'tir: $35.75^\circ$. $B$ noktasında yarıçap $(\frac52, 4)$'tür ve $BC$'nin teğeti $(4, -\frac52)$ yönündedir; aşağı yönle açının tanjantı $\frac85$'tir: $57.99^\circ$. $C$ noktasında çemberler arasındaki açı, $(-\frac{7}{12}, \frac52)$ ve $(4, \frac52)$ yarıçapları arasındaki açıdır; kosinüsü $94/\sqrt{84461} \approx 0.3234$'tür: $71.13^\circ$. Toplam $164.88^\circ$'dir.
 3. Altta $v_1(u) = \sqrt{R_1^2 - (u - \frac{25}{12})^2}$, üstte $v_2(u) = \sqrt{R_2^2 - (u + \frac52)^2}$ alınırsa iç integral $1/v_1 - 1/v_2$ olur ve
 $$ A = \arcsin\frac{25}{\sqrt{949}} - \arcsin\frac{7}{\sqrt{949}} - \arcsin\frac{8}{\sqrt{89}} + \arcsin\frac{5}{\sqrt{89}} \approx 0.26394 . $$
 O zaman $\pi - A \approx 2.87765$ olur, bu da $164.88^\circ$'dir.
@@ -79,7 +79,7 @@ O zaman $\pi - A \approx 2.87765$ olur, bu da $164.88^\circ$'dir.
 
 ::: solution exr:lgb-latitude-region
 1. Normal $\mathbf{x}$'tir, teğet $\mathbf{e}_1$'dir (doğu) ve $\mathbf{N} \times \mathbf{e}_1 = \mathbf{e}_2$ kuzeyi, yani kalotun içini gösterir. Böylece kalot solda kalır. Sınırda $\kappa_g = \tan v_0$ ve uzunluk $2\pi\cos v_0$'dır, bu yüzden $\oint \kappa_g\,ds = 2\pi\sin v_0$ olur. Kalotta $K = 1$ ve alan $2\pi(1 - \sin v_0)$'dır. Toplam $2\pi$'dir.
-2. Ters çevrilmiş eğri $\boldsymbol{\beta}(s) = \boldsymbol{\alpha}(-s)$ için $\boldsymbol{\beta}' = -\boldsymbol{\alpha}'$ ve $\boldsymbol{\beta}'' = \boldsymbol{\alpha}''$ olur, bu yüzden geodezik eğriliği $\boldsymbol{\beta}'' \cdot (\mathbf{N} \times \boldsymbol{\beta}')$ ifadesi $-\tan v_0$'dır. Güney kalotu onun solunda kalır ve alanı $2\pi(1 + \sin v_0)$'dır. Toplam $-2\pi\sin v_0 + 2\pi(1 + \sin v_0) = 2\pi$'dir.
+2. Ters çevrilmiş eğri $\boldsymbol{\beta}(s) = \boldsymbol{\alpha}(-s)$ için $\boldsymbol{\beta}' = -\boldsymbol{\alpha}'$ ve $\boldsymbol{\beta}'' = \boldsymbol{\alpha}''$ olur, bu yüzden jeodezik eğriliği $\boldsymbol{\beta}'' \cdot (\mathbf{N} \times \boldsymbol{\beta}')$ ifadesi $-\tan v_0$'dır. Güney kalotu onun solunda kalır ve alanı $2\pi(1 + \sin v_0)$'dır. Toplam $-2\pi\sin v_0 + 2\pi(1 + \sin v_0) = 2\pi$'dir.
 3. Güney kutbundan alınan stereografik harita (@prop:rsf-stereographic); bu haritada kalot orijin etrafında bir dairedir. Güney kalotu için kuzey kutbundan alınan harita kullanılır.
 :::
 
@@ -94,7 +94,7 @@ O zaman $\pi - A \approx 2.87765$ olur, bu da $164.88^\circ$'dir.
 :::
 
 ::: solution exr:lgb-cylinder-geodesics
-İpucu. Harita düzlemden gelen bir yerel izometridir, bu yüzden $u = 0$ ve $v = cu$ doğrularının görüntüleri geodeziktir. $t = 2\pi$ anında helis $\mathbf{x}(2\pi, 2\pi c) = \mathbf{x}(0, 2\pi c)$ noktasındadır. İki noktada da aralarındaki açı, $(0, 1)$ ile $(1, c)$ arasındaki açıdır, yani $\arctan(1/c)$. İki yayla sınırlanan basit bir bölgede $K = 0$, $\kappa_g = 0$ olur ve iki köşe bulunur, bu yüzden @thm:lgb-gauss-bonnet $\theta_1 + \theta_2 = 2\pi$ verirdi. Ama her dış açı $\pi$'den küçüktür. İki yayın oluşturduğu kapalı eğri silindiri bir kez dolanır ve iki tarafı da kompakt bir bölge değildir, bu yüzden böyle basit bir bölge yoktur ve @prop:lgb-no-digon bir şey söylemez.
+İpucu. Harita düzlemden gelen bir yerel izometridir, bu yüzden $u = 0$ ve $v = cu$ doğrularının görüntüleri jeodeziktir. $t = 2\pi$ anında helis $\mathbf{x}(2\pi, 2\pi c) = \mathbf{x}(0, 2\pi c)$ noktasındadır. İki noktada da aralarındaki açı, $(0, 1)$ ile $(1, c)$ arasındaki açıdır, yani $\arctan(1/c)$. İki yayla sınırlanan basit bir bölgede $K = 0$, $\kappa_g = 0$ olur ve iki köşe bulunur, bu yüzden @thm:lgb-gauss-bonnet $\theta_1 + \theta_2 = 2\pi$ verirdi. Ama her dış açı $\pi$'den küçüktür. İki yayın oluşturduğu kapalı eğri silindiri bir kez dolanır ve iki tarafı da kompakt bir bölge değildir, bu yüzden böyle basit bir bölge yoktur ve @prop:lgb-no-digon bir şey söylemez.
 :::
 
 ::: solution exr:lgb-annulus
@@ -106,11 +106,11 @@ O zaman $\pi - A \approx 2.87765$ olur, bu da $164.88^\circ$'dir.
 :::
 
 ::: solution exr:lgb-gauss1827
-Kaynak: [@gauss1827] içindeki 20. ve 26. ile 29. maddeler. 1. @thm:gcv-area-ratio gereğince küçük bir bölgenin $\mathbf{N}$ altındaki görüntüsünün işaretli alanı, bölgenin alanının yaklaşık $K$ katıdır ve ince bir bölüntü üzerinde toplamak $\iint K\,dA$ verir. 2. $n = 3$ için @thm:lgb-angle-sum, açı toplamı eksi $\pi$ değerinin $\iint_T K\,dA$ olduğunu söyler; en kısa çizgiler geodezik olduğundan bu, Gauss'un ifadesidir. 3. Kürede fazlalık, alanın $r^2$'ye oranıdır ve kenarları yaklaşık $\ell$ olan bir üçgenin alanı $\ell^2$ mertebesindedir. Kenarları $100$ km olan bir eşkenar üçgenin alanı $\frac{\sqrt3}{4}\,100^2 \approx 4330$ km$^2$'dir, bu yüzden fazlalık $4330/6371^2 \approx 1.067 \cdot 10^{-4}$, yaklaşık $22''$'dir.
+Kaynak: [@gauss1827] içindeki 20. ve 26. ile 29. maddeler. 1. @thm:gcv-area-ratio gereğince küçük bir bölgenin $\mathbf{N}$ altındaki görüntüsünün işaretli alanı, bölgenin alanının yaklaşık $K$ katıdır ve ince bir bölüntü üzerinde toplamak $\iint K\,dA$ verir. 2. $n = 3$ için @thm:lgb-angle-sum, açı toplamı eksi $\pi$ değerinin $\iint_T K\,dA$ olduğunu söyler; en kısa çizgiler jeodezik olduğundan bu, Gauss'un ifadesidir. 3. Kürede fazlalık, alanın $r^2$'ye oranıdır ve kenarları yaklaşık $\ell$ olan bir üçgenin alanı $\ell^2$ mertebesindedir. Kenarları $100$ km olan bir eşkenar üçgenin alanı $\frac{\sqrt3}{4}\,100^2 \approx 4330$ km$^2$'dir, bu yüzden fazlalık $4330/6371^2 \approx 1.067 \cdot 10^{-4}$, yaklaşık $22''$'dir.
 :::
 
 ::: solution exr:lgb-bonnet1848
-Kaynak: [@bonnet1848]. 1. Bir dairenin geometrisine ve pürüzsüz bir sınıra sahip bir parça, köşesiz basit bir bölgedir ve integral eğrilik $\iint K\,dA$'dır. 2. $\theta$ dış açılı bir köşede, köşeyi teğetin $\theta$ kadar döndüğü küçük bir yayla değiştirin. Yay, $\oint \kappa_g\,ds$ değerine yaklaşık $\theta$ ekler ve alandaki değişim $0$'a yakınsar. Limitte Bonnet'nin formülü köşeli @eq:lgb-gauss-bonnet olur ve bir geodezik üçgen için @thm:lgb-angle-sum verir. 3. @exr:lgb-annulus alıştırmasındaki kuşak için toplam $2\pi$ değil, $0$'dır.
+Kaynak: [@bonnet1848]. 1. Bir dairenin geometrisine ve pürüzsüz bir sınıra sahip bir parça, köşesiz basit bir bölgedir ve integral eğrilik $\iint K\,dA$'dır. 2. $\theta$ dış açılı bir köşede, köşeyi teğetin $\theta$ kadar döndüğü küçük bir yayla değiştirin. Yay, $\oint \kappa_g\,ds$ değerine yaklaşık $\theta$ ekler ve alandaki değişim $0$'a yakınsar. Limitte Bonnet'nin formülü köşeli @eq:lgb-gauss-bonnet olur ve bir jeodezik üçgen için @thm:lgb-angle-sum verir. 3. @exr:lgb-annulus alıştırmasındaki kuşak için toplam $2\pi$ değil, $0$'dır.
 :::
 
 ::: solution exr:lgb-foucault1851

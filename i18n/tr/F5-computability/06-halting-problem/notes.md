@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Turing evrensel makineyi 1936'da kurdu. Aynı makalede, bir makinenin sonsuz sayıda rakam yazdırıp yazdırmadığına hiçbir makinenin karar veremediğini ispatladı ve bundan Entscheidungsproblem'in çözümü olmadığı sonucunu çıkardı [@turing1937]. Church aynı sonuca birkaç ay önce ulaşmıştı [@church1936]. Kleene, kısmi özyinelemeli fonksiyonların indislerini ve s-m-n teoremini 1938'de, ordinaller için gösterimler üzerine bir makalede ortaya koydu [@kleene1938]. Radó meşgul kunduz fonksiyonlarını 1962'de tanımladı ve bunların her hesaplanabilir fonksiyondan daha hızlı büyüdüğünü ispatladı [@rado1962]. Collatz problemi 1930'lara uzanır ve Lagarias bu problem hakkında bilinenleri derledi [@lagarias1985].
+Turing evrensel makineyi 1936'da kurdu. Aynı makalede, bir makinenin sonsuz sayıda basamak yazdırıp yazdırmadığına hiçbir makinenin karar veremediğini ispatladı ve bundan Entscheidungsproblem'in çözümü olmadığı sonucunu çıkardı [@turing1937]. Church aynı sonuca birkaç ay önce ulaşmıştı [@church1936]. Kleene, kısmi özyinelemeli fonksiyonların indislerini ve s-m-n teoremini 1938'de, ordinaller için gösterimler üzerine bir makalede ortaya koydu [@kleene1938]. Radó meşgul kunduz fonksiyonlarını 1962'de tanımladı ve bunların her hesaplanabilir fonksiyondan daha hızlı büyüdüğünü ispatladı [@rado1962]. Collatz problemi 1930'lara uzanır ve Lagarias bu problem hakkında bilinenleri derledi [@lagarias1985].
 
 ## Buradan nereye
 

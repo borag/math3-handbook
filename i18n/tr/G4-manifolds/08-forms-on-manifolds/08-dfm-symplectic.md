@@ -46,7 +46,7 @@ $\omega^n$ formu, $T^*M$'nin Liouville hacim formudur ve hiçbir noktada $0$ de�
 
 ## Hamilton vektör alanları
 
-Her $p$ noktasında, $T_pM$'den $T_p^*M$'ye giden $v \mapsto i_v \omega$ dönüşümü doğrusal ve bire birdir ve iki uzayın boyutu aynıdır. Bu yüzden bir izomorfizmadır ve her kovektör tek bir $v$ vektörü için $i_v \omega$ biçimindedir.
+Her $p$ noktasında, $T_pM$'den $T_p^*M$'ye giden $v \mapsto i_v \omega$ dönüşümü doğrusal ve birebirdir ve iki uzayın boyutu aynıdır. Bu yüzden bir izomorfizmadır ve her kovektör tek bir $v$ vektörü için $i_v \omega$ biçimindedir.
 
 ::: definition def:dfm-hamiltonian-field (Hamilton vektör alanı)
 $(M, \omega)$ bir simplektik manifold ve $H$, $M$ üzerinde pürüzsüz bir fonksiyon olsun. Şu koşulu sağlayan $X_H$ vektör alanına $H$'nin **Hamilton vektör alanı** (Hamiltonian vector field) denir:

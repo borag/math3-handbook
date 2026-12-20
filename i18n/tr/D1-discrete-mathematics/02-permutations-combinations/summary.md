@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Sonlu bir kümenin permütasyonu, kümeden kendisine giden bire bir örten bir fonksiyondur (@def:permutation) ve $n$ elemanlı bir kümenin $n!$ tane permütasyonu vardır (@thm:count-permutations). $k$ elemanlı bir kümeden $n$ elemanlı bir kümeye giden bire bir fonksiyonların ya da $n$ elemandan $k$ tanesinin dizilimlerinin sayısı $n^{\underline{k}} = n (n-1) \cdots (n-k+1)$ olur (@def:falling-factorial, @thm:count-injections).
+- Sonlu bir kümenin permütasyonu, kümeden kendisine giden birebir örten bir fonksiyondur (@def:permutation) ve $n$ elemanlı bir kümenin $n!$ tane permütasyonu vardır (@thm:count-permutations). $k$ elemanlı bir kümeden $n$ elemanlı bir kümeye giden birebir fonksiyonların ya da $n$ elemandan $k$ tanesinin dizilimlerinin sayısı $n^{\underline{k}} = n (n-1) \cdots (n-k+1)$ olur (@def:falling-factorial, @thm:count-injections).
 - Bir program permütasyonları sözlük sırasıyla listeler: son artışı bulun, ondan büyük son elemanla yer değiştirin, kuyruğu ters çevirin (@alg:next-permutation).
 - $n$ elemanlı bir kümenin $k$ elemanlı bir alt kümesi bir $k$-kombinasyondur (@def:combination) ve bunların sayısı $\binom{n}{k} = n^{\underline{k}}/k! = n!/(k!(n-k)!)$ olur (@thm:count-combinations). İspat, (dizilim, harflerinin kümesi) ikililerini iki yoldan sayar. $(m, n)$ noktasına giden kafes yollarının sayısı $\binom{m+n}{m}$ olur.
 - Tekrarlı seçimler çoklu kümelerdir (@def:multiset-selection). Yıldızlar ve çubuklar yöntemi, $n$ eleman üzerindeki $k$-çoklu kümeleri ve $x_1 + \dots + x_n = k$ denkleminin negatif olmayan çözümlerini $\binom{n+k-1}{k}$ olarak sayar (@thm:stars-and-bars). Pozitif çözümlerin sayısı $\binom{k-1}{n-1}$ olur.

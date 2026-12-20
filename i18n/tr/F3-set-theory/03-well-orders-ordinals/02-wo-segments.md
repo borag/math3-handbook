@@ -11,13 +11,13 @@ reviewed_by: ""
 ## Sıra izomorfizmaları
 
 ::: definition def:wo-isomorphism (Sıra izomorfizması)
-$(A, <_A)$ ve $(B, <_B)$ kesin doğrusal sıralamalar olsun. $x <_A y$ iken $f(x) <_B f(y)$ oluyorsa $f : A \to B$ dönüşümüne *artan* denir. Artan ve bire bir örten bir $f : A \to B$ dönüşümüne **sıra izomorfizması** (order isomorphism) denir. Böyle bir dönüşüm varsa $A$ ve $B$ *izomorftur* ve $A \cong B$ yazarız.
+$(A, <_A)$ ve $(B, <_B)$ kesin doğrusal sıralamalar olsun. $x <_A y$ iken $f(x) <_B f(y)$ oluyorsa $f : A \to B$ dönüşümüne *artan* denir. Artan ve birebir örten bir $f : A \to B$ dönüşümüne **sıra izomorfizması** (order isomorphism) denir. Böyle bir dönüşüm varsa $A$ ve $B$ *izomorftur* ve $A \cong B$ yazarız.
 :::
 
 ::: lean def:wo-isomorphism
 :::
 
-Doğrusal sıralamalar arasındaki artan bir dönüşüm bire birdir: $x \ne y$ ise $x < y$ ya da $y < x$ olur, dolayısıyla $f(x) \ne f(y)$ olur. Dönüşüm sıralamayı da yansıtır: $f(x) < f(y)$ ise $x < y$ olur, çünkü $x = y$ ve $y < x$ durumları sırasıyla $f(x) = f(y)$ ve $f(y) < f(x)$ sonuçlarını verirdi. Yani bir sıra izomorfizmasının tersi de bir sıra izomorfizmasıdır. Özdeşlik dönüşümü bir sıra izomorfizmasıdır ve iki sıra izomorfizmasının bileşkesi de öyledir. Bu yüzden $\cong$, doğrusal sıralamalar üzerinde bir denklik bağıntısı gibi davranır.
+Doğrusal sıralamalar arasındaki artan bir dönüşüm birebirdir: $x \ne y$ ise $x < y$ ya da $y < x$ olur, dolayısıyla $f(x) \ne f(y)$ olur. Dönüşüm sıralamayı da yansıtır: $f(x) < f(y)$ ise $x < y$ olur, çünkü $x = y$ ve $y < x$ durumları sırasıyla $f(x) = f(y)$ ve $f(y) < f(x)$ sonuçlarını verirdi. Yani bir sıra izomorfizmasının tersi de bir sıra izomorfizmasıdır. Özdeşlik dönüşümü bir sıra izomorfizmasıdır ve iki sıra izomorfizmasının bileşkesi de öyledir. Bu yüzden $\cong$, doğrusal sıralamalar üzerinde bir denklik bağıntısı gibi davranır.
 
 ::: example ex:wo-isomorphisms (İzomorf olan ve olmayan sıralamalar)
 1. $\mathbb{N}$ sıralaması ile $\mathbb{Q}$'nun bir alt kümesi olan $\{1 - 2^{-n} : n \in \mathbb{N}\}$ sıralaması, $n \mapsto 1 - 2^{-n}$ dönüşümüyle izomorftur. Resimlerde $\mathbb{N}$'yi bu biçimde çizeriz.
@@ -25,7 +25,7 @@ Doğrusal sıralamalar arasındaki artan bir dönüşüm bire birdir: $x \ne y$ 
 3. @ex:wo-first-examples içindeki $\mathbb{N}$ ve $\mathbb{N} \cup \{\infty\}$ sıralamaları eşgüçlüdür ama izomorf değildir. İkincisinin bir en büyük elemanı vardır, birincisinin yoktur. Bir izomorfizma ise bir en büyük elemanı bir en büyük elemana götürür.
 :::
 
-Madde 3, bir sıra izomorfizmasının bire bir örten bir dönüşümden daha fazlasını istediğini gösterir. Eşgüçlü kümeler (@def:equinumerous) farklı biçimlerde iyi sıralamalar taşıyabilir. @sec:wo-countable, sayılabilir bir kümenin bunlardan çok sayıda taşıdığını gösterir.
+Madde 3, bir sıra izomorfizmasının birebir örten bir dönüşümden daha fazlasını istediğini gösterir. Eşgüçlü kümeler (@def:equinumerous) farklı biçimlerde iyi sıralamalar taşıyabilir. @sec:wo-countable, sayılabilir bir kümenin bunlardan çok sayıda taşıdığını gösterir.
 
 ## Başlangıç dilimleri
 

@@ -118,7 +118,7 @@ example (m n : ℕ) : ((m + n : ℕ) : ℝ) = m + n := Nat.cast_add m n
 @Nat.cast_add : ∀ {R : Type u_1} [inst : AddMonoidWithOne R] (m n : ℕ), ↑(m + n) = ↑m + ↑n
 ```
 
-Çarpma, kuvvetler, sıralama ve öbür zorlamalar için de böyle lemmalar vardır. Bunların adını nadiren yazarsınız. `push_cast` taktiği hepsini kullanarak zorlamaları içeriye, değişkenlere doğru iter. `norm_cast` taktiği onları dışarıya taşır ve mümkünse hedefi kapatır. `exact_mod_cast h` ise zorlamalar dışında `h` ile aynı olan bir hedefi kapatır.
+Çarpma, kuvvetler, sıralama ve öbür zorlamalar için de böyle lemmalar vardır. Bunların adını nadiren yazarsınız. `push_cast` taktiği hepsini kullanarak zorlamaları içeriye, değişkenlere doğru iter. `norm_cast` taktiği onları dışarıya taşır ve mümkünse hedefi kapatır. `exact_mod_cast h` ise zorlamalar farkıyla `h` ile aynı olan bir hedefi kapatır.
 
 ```lean
 example (m n : ℕ) : ((m + n : ℕ) : ℝ) = m + n := by push_cast; ring
@@ -126,7 +126,7 @@ example (a b : ℕ) : ((a * b : ℕ) : ℝ) = (a : ℝ) * b := by norm_cast
 example (m n : ℕ) (h : (m : ℝ) < n) : m < n := by exact_mod_cast h
 ```
 
-Üçüncü örnek yaygın durumdur: `ℝ` içinde ispatlanan bir olgu `ℕ`'ye geri getirilir. Bir doğal sayının zorlaması sıralamayı korur ve bire birdir, bu yüzden `exact_mod_cast` onu iki taraftan da kaldırabilir.
+Üçüncü örnek yaygın durumdur: `ℝ` içinde ispatlanan bir olgu `ℕ`'ye geri getirilir. Bir doğal sayının zorlaması sıralamayı korur ve birebirdir, bu yüzden `exact_mod_cast` onu iki taraftan da kaldırabilir.
 
 ## Çıkarma
 

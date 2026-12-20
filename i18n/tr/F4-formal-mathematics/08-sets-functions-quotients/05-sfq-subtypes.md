@@ -48,7 +48,7 @@ fun s x => ↑x + 1 : (s : Set ℕ) → ↑s → ℕ
 
 ## Bir küme üzerinde fonksiyonlar
 
-F1 bir fonksiyonu sık sık tanım kümesinin bir parçasıyla sınırlar. Kare alma `ℝ` üzerinde bire bir değildir, ama negatif olmayan gerçek sayılar üzerinde bire birdir. Lean'de bunu söylemenin iki yolu vardır. Birinci yol, alt tip üzerinde bir fonksiyon tanımlar. Değerleri yine alt tipin içinde kalmalıdır, bu yüzden her değer bir ispat taşır:
+F1 bir fonksiyonu sık sık tanım kümesinin bir parçasıyla sınırlar. Kare alma `ℝ` üzerinde birebir değildir, ama negatif olmayan gerçek sayılar üzerinde birebirdir. Lean'de bunu söylemenin iki yolu vardır. Birinci yol, alt tip üzerinde bir fonksiyon tanımlar. Değerleri yine alt tipin içinde kalmalıdır, bu yüzden her değer bir ispat taşır:
 
 ```lean
 def F4.sq : F4.nonneg → F4.nonneg := fun x => ⟨(x : ℝ) ^ 2, by
@@ -64,9 +64,9 @@ example : Function.Injective F4.sq := by
   nlinarith [sq_nonneg ((x : ℝ) - y), sq_nonneg ((x : ℝ) + y)]
 ```
 
-`show` satırı, `(x : ℝ) ^ 2 ∈ F4.nonneg` üyeliğini `positivity` taktiğinin ispatladığı bir eşitsizliğe açar. Bire birlik ispatında `h`, ikililer arasında bir eşitliktir. `congrArg Subtype.val h` terimi onu değerler arasında bir eşitliğe çevirir ve `Subtype.ext`, `x = y` hedefini aynı biçimde `(x : ℝ) = y` hedefine indirger. Üyelik ispatları, ispat ilgisizliği sayesinde eşitlikte rol oynamaz.
+`show` satırı, `(x : ℝ) ^ 2 ∈ F4.nonneg` üyeliğini `positivity` taktiğinin ispatladığı bir eşitsizliğe açar. Birebirlik ispatında `h`, ikililer arasında bir eşitliktir. `congrArg Subtype.val h` terimi onu değerler arasında bir eşitliğe çevirir ve `Subtype.ext`, `x = y` hedefini aynı biçimde `(x : ℝ) = y` hedefine indirger. Üyelik ispatları, ispat ilgisizliği sayesinde eşitlikte rol oynamaz.
 
-İkinci yol fonksiyonu `ℝ` üzerinde tutar ve bire birliği küme üzerinde `Set.InjOn` ile söyler:
+İkinci yol fonksiyonu `ℝ` üzerinde tutar ve birebirliği küme üzerinde `Set.InjOn` ile söyler:
 
 ```lean
 example : Set.InjOn (fun x : ℝ => x ^ 2) {x | 0 ≤ x} := by
@@ -82,7 +82,7 @@ example : ¬ Function.Injective (fun x : ℝ => x ^ 2) := by
   norm_num at this
 ```
 
-İkinci yol çoğu zaman daha kolaydır, çünkü hiçbir değer için ispat gerekmez. Mathlib onu analiz önermeleri için kullanır: `Set.InjOn f s`, `Set.MapsTo f s t` ve `Set.SurjOn f s t`. Sonucun bir tip olması gerektiğinde, örneğin bir `Equiv` için, birinci yol gereklidir. Bire bir bir dönüşüm, tipe çevrilmiş bir küme olan görüntü kümesi üzerine bir paketli eşleme verir:
+İkinci yol çoğu zaman daha kolaydır, çünkü hiçbir değer için ispat gerekmez. Mathlib onu analiz önermeleri için kullanır: `Set.InjOn f s`, `Set.MapsTo f s t` ve `Set.SurjOn f s t`. Sonucun bir tip olması gerektiğinde, örneğin bir `Equiv` için, birinci yol gereklidir. Birebir bir dönüşüm, tipe çevrilmiş bir küme olan görüntü kümesi üzerine bir paketli eşleme verir:
 
 ```lean
 #check Equiv.ofInjective (fun n : ℕ => 2 * n) (fun a b h => by simpa using h)

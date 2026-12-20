@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Karl Pearson momentler yöntemini 1894'te, bir sıklık eğrisinin iki normal bileşene ayrılması üzerine yazdığı bir makalede ortaya koydu [@pearson1894]. Verileri, Napoli Körfezi'nden toplanan yengeçlerin ölçümleriydi. Beş momenti eşleştirdi, problemi dokuzuncu dereceden bir denkleme indirdi, kabul edilebilir iki çözüm buldu ve ikisi arasında altıncı momentle seçim yaptı. Améndola, Faugère ve Sturmfels bu hesabı yeniden ele alır [@amendola2016].
 
-R. A. Fisher bu bölümün dilini 1922'de, kuramsal istatistiğin temelleri üzerine yazdığı uzun bir makalede kurdu [@fisher1922]. Kestirimin üç ölçütünü adlandırdı: tutarlılık, etkinlik ve yeterlilik. Onun tutarlılığı bizimkinden farklıdır (@pit:pest-fisher-consistency).
+R. A. Fisher bu bölümün dilini 1922'de, teorik istatistiğin temelleri üzerine yazdığı uzun bir makalede kurdu [@fisher1922]. Kestirimin üç ölçütünü adlandırdı: tutarlılık, etkinlik ve yeterlilik. Onun tutarlılığı bizimkinden farklıdır (@pit:pest-fisher-consistency).
 
 Rao-Blackwell teoremi, C. R. Rao'nun 1945 tarihli ve David Blackwell'in 1947 tarihli makalelerinde ortaya çıktı [@rao2008; @blackwell1947]. 1950'de Erich Lehmann ve Henry Scheffé tam istatistikleri tanıttı, adlarını taşıyan teoremi ispatladı ve daha önceki sonuca Rao-Blackwell teoremi adını verdi [@lehmann1950; @rao2008].
 

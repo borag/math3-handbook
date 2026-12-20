@@ -10,11 +10,11 @@ Bu kısım, herhangi bir $n$ modülünde $a x^2 + b x + c \equiv 0$ denkliğini 
 
 ## Tam kareye tamamlama
 
-$p$ bir tek asal ve $p \nmid a$ olsun. Denkliği $4a$ birimsel elemanıyla çarpın:
+$p$ bir tek asal ve $p \nmid a$ olsun. Denkliği $4a$ tersinir elemanıyla çarpın:
 $$
 4a(a x^2 + b x + c) = (2 a x + b)^2 - (b^2 - 4ac).
 $$
-Böylece, $D = b^2 - 4ac$ diskriminantı olmak üzere, $a x^2 + b x + c \equiv 0 \pmod p$ ancak ve ancak $y = 2ax + b$ sayısı $y^2 \equiv D$ koşulunu sağlıyorsa gerçekleşir. $2a$ bir birimsel eleman olduğundan her $y$ tek bir $x$ verir. Dolayısıyla çözüm sayısı $1 + \left(\frac{D}{p}\right)$'dir; bu, gerçek katsayılı ikinci dereceden denklemlerde çözüm sayısının $D$'nin işaretine bağlı olmasına benzer.
+Böylece, $D = b^2 - 4ac$ diskriminantı olmak üzere, $a x^2 + b x + c \equiv 0 \pmod p$ ancak ve ancak $y = 2ax + b$ sayısı $y^2 \equiv D$ koşulunu sağlıyorsa gerçekleşir. $2a$ bir tersinir eleman olduğundan her $y$ tek bir $x$ verir. Dolayısıyla çözüm sayısı $1 + \left(\frac{D}{p}\right)$'dir; bu, gerçek katsayılı ikinci dereceden denklemlerde çözüm sayısının $D$'nin işaretine bağlı olmasına benzer.
 
 Örneğin $x^2 + x + 1 \equiv 0 \pmod 7$ denkliğinde $D = -3 \equiv 4 = 2^2$ olur. O zaman $2x + 1 \equiv \pm 2$ olur, yani $x \equiv 4$ ya da $x \equiv 2$. Gerçekten de $4^2 + 4 + 1 = 21$ ve $2^2 + 2 + 1 = 7$. $3x^2 + 5x + 1 \equiv 0 \pmod 7$ denkliğinde $D = 13 \equiv -1$ olur. Bu, 7 modülünde bir kalan olmayandır, bu yüzden denkliğin çözümü yoktur.
 
@@ -47,10 +47,10 @@ y^2 = x^2 + 2^k x + 2^{2k-2} \equiv d + 2^k (m + x) \pmod{2^{k+1}},
 $$
 çünkü $2k - 2 \geq k + 1$. Burada $m + x$ çifttir, bu yüzden $y^2 \equiv d \pmod{2^{k+1}}$ olur.
 
-Çözümleri saymak için şuna dikkat edin: $d \equiv 1 \pmod 8$ koşulunu sağlayan tek $d$ sayıları, $2^k$ modülündeki $2^{k-1}$ birimsel elemanın $2^{k-3}$ tanesidir ve her biri bir karedir. $y^2 \equiv d$ ise $x^2 \equiv d$ denkliğinin çözümleri, $u^2 \equiv 1$ olan $x = y u$ sayılarıdır. Yani bütün karelerin kök sayısı aynıdır ve bu sayı $2^{k-1}/2^{k-3} = 4$'tür.
+Çözümleri saymak için şuna dikkat edin: $d \equiv 1 \pmod 8$ koşulunu sağlayan tek $d$ sayıları, $2^k$ modülündeki $2^{k-1}$ tersinir elemanın $2^{k-3}$ tanesidir ve her biri bir karedir. $y^2 \equiv d$ ise $x^2 \equiv d$ denkliğinin çözümleri, $u^2 \equiv 1$ olan $x = y u$ sayılarıdır. Yani bütün karelerin kök sayısı aynıdır ve bu sayı $2^{k-1}/2^{k-3} = 4$'tür.
 :::
 
-$k \geq 3$ için $2^k$ modülünde 1'in dört karekökü $\pm 1$ ve $\pm 1 + 2^{k-1}$'dir. Bu, @prop:ord-two-power ile uyumludur: birimsel elemanlar $\pm 5^j$ biçimindedir ve kareler $5^{2j}$ sayılarıdır. @fig:qres-mod-2k içindeki resim $2^5 = 32$ durumunu gösterir.
+$k \geq 3$ için $2^k$ modülünde 1'in dört karekökü $\pm 1$ ve $\pm 1 + 2^{k-1}$'dir. Bu, @prop:ord-two-power ile uyumludur: tersinir elemanlar $\pm 5^j$ biçimindedir ve kareler $5^{2j}$ sayılarıdır. @fig:qres-mod-2k içindeki resim $2^5 = 32$ durumunu gösterir.
 
 ::: figure fig:qres-mod-2k {fig=t1-qres-mod-2k width=0.95}
 32 modülünde tek sayıların kareleri. On altı okun hepsi 1, 9, 17 ya da 25'te biter. Bunlar $\equiv 1 \pmod 8$ olan sınıflardır ve her biri dört ok alır.
@@ -61,7 +61,7 @@ $k \geq 3$ için $2^k$ modülünde 1'in dört karekökü $\pm 1$ ve $\pm 1 + 2^{
 Çin kalan teoremi asal kuvvetleri birleştirir.
 
 ::: proposition prop:qres-mod-n-count (n modülünde karekökler)
-$n = 2^e p_1^{e_1} \cdots p_r^{e_r}$ olsun. Burada $p_1, \dots, p_r$ farklı tek asallardır ve $e_i \geq 1$'dir. $d$, $n$ modülünde bir birimsel eleman olsun. $x^2 \equiv d \pmod n$ denkliğinin çözüm sayısı şudur:
+$n = 2^e p_1^{e_1} \cdots p_r^{e_r}$ olsun. Burada $p_1, \dots, p_r$ farklı tek asallardır ve $e_i \geq 1$'dir. $d$, $n$ modülünde bir tersinir eleman olsun. $x^2 \equiv d \pmod n$ denkliğinin çözüm sayısı şudur:
 $$
 N_2 \cdot \prod_{i=1}^{r} \Bigl( 1 + \left(\frac{d}{p_i}\right) \Bigr),
 $$

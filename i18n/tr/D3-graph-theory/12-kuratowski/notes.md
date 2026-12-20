@@ -16,7 +16,7 @@ Dört renk problemi 1852'ye uzanır. A. B. Kempe 1879'da bir ispat yayımladı [
 
 ## Buradan nereye
 
-Düzlemsel çizgeler, iki dışlanan minörü olan minör-kapalı bir aile oluşturur. N. Robertson ve P. Seymour, her minör-kapalı ailenin dışlanan minörlerinin sonlu bir listesi olduğunu ispatladı [@robertson2004]. Örneğin, verilen bir yüzeyin üzerine çizilebilen çizgelerin böyle bir listesi vardır. Ancak simit için liste uzundur ve tam olarak bilinmez. D10 Yapısal Çizge Kuramı, minörleri ve bu teoremi ele alır.
+Düzlemsel çizgeler, iki dışlanan minörü olan minör-kapalı bir aile oluşturur. N. Robertson ve P. Seymour, her minör-kapalı ailenin dışlanan minörlerinin sonlu bir listesi olduğunu ispatladı [@robertson2004]. Örneğin, verilen bir yüzeyin üzerine çizilebilen çizgelerin böyle bir listesi vardır. Ancak simit için liste uzundur ve tam olarak bilinmez. D10 Yapısal Çizge Teorisi, minörleri ve bu teoremi ele alır.
 
 Kısım 7 döndürme sistemlerini kullandı ve yüzeyleri topolojiden ispatsız aldı. G rafı yüzeyleri tanımlar, G5 Cebirsel Topoloji ise sınıflandırmalarını ispatlar: kapalı her yönlendirilebilir yüzey, $g$ kulplu bir küredir. F1, Bölüm 12 ve F4, ispatların Lean'de nasıl kontrol edildiğini gösterir. Kısım 8'in ortamı budur.
 

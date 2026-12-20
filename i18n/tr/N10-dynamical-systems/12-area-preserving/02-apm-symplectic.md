@@ -28,7 +28,7 @@ $M = \begin{pmatrix} 0 & 1 \\ -1 & 1 \end{pmatrix}$, $\begin{pmatrix} 1 & 1 \\ 0
 Gerçek $2m \times 2m$ bir $M$ matrisi için $M^{\mathsf T} J M = J$ ise, yani her $\mathbf{u}$ ve $\mathbf{w}$ için $\omega(M\mathbf{u}, M\mathbf{w}) = \omega(\mathbf{u}, \mathbf{w})$ ise $M$'ye **simplektik matris** (symplectic matrix) denir.
 :::
 
-Simplektik matrisler A2'deki [simplektik grup]{.idx}u oluşturur: $M$ ve $N$ matrisleri $\omega$'yı koruyorsa $MN$ ve $M^{-1}$ de korur. @thm:form-symplectic-basis gereğince, dejenere olmayan her alterne formun, matrisinin $J$ olduğu bir tabanı vardır. Bu yüzden koşul, taban değişimine kadar $\omega$ seçimine bağlı değildir. @lem:apm-flow-omega, bir Hamilton akışının türevlerinin simplektik olduğunu söyler.
+Simplektik matrisler A2'deki [simplektik grup]{.idx}u oluşturur: $M$ ve $N$ matrisleri $\omega$'yı koruyorsa $MN$ ve $M^{-1}$ de korur. @thm:form-symplectic-basis gereğince, dejenere olmayan her alterne formun, matrisinin $J$ olduğu bir tabanı vardır. Bu yüzden koşul, taban değişimi farkıyla $\omega$ seçimine bağlı değildir. @lem:apm-flow-omega, bir Hamilton akışının türevlerinin simplektik olduğunu söyler.
 
 Düzlemde koşul determinanttır. $2 \times 2$ bir $M$ matrisi için $M^{\mathsf T} J M$ matrisi çarpık simetriktir ve satır $1$, sütun $2$ konumundaki elemanı $\omega(M\mathbf{e}_1, M\mathbf{e}_2) = \det M$'dir. Böylece $M^{\mathsf T} J M = (\det M) J$ olur ve $M$ ancak ve ancak $\det M = 1$ ise simplektiktir. Düzlemin bir dönüşümü, ancak ve ancak türevi her noktada simplektik ise alanı korur. $2m \ge 4$ boyutunda koşul, $\det M = 1$ koşulundan daha güçlüdür: @eq:apm-omega içindeki $m$ işaretli alanın toplamının korunduğunu söyler.
 

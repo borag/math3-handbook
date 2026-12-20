@@ -18,21 +18,21 @@ O zaman $G$, $F$'nin ters denkliğidir. Böyle veriler varsa $\mathcal{C}$ ve $\
 
 Yani $\mathcal{C}$'nin her $X$ nesnesi için bir $\eta_X \colon X \to G(F(X))$ izomorfizması vardır ve her $f \colon X \to X'$ morfizması için $G(F(f)) \circ \eta_X = \eta_{X'} \circ f$ karesi değişmelidir. Aynı biçimde, $\mathcal{D}$'nin her $Y$ nesnesi için $\varepsilon_Y \colon F(G(Y)) \to Y$ bir izomorfizmadır ve $Y$'ye göre doğaldır. Kategorilerin izomorfizması, $\eta$ ve $\varepsilon$'un birim olduğu bir denkliktir.
 
-İlk örneği grupoitler verir. $n \ge 0$ için $\mathcal{B}_n$, nesneleri $n$ elemanlı kümeler ve morfizmaları bire bir örten fonksiyonlar olan kategori olsun. Bu bir grupoittir (@ex:cat-groupoids). $[n] = \{1, \dots, n\}$ olsun ve $\mathsf{B}S_n$, simetrik grubun tek $\ast$ nesneli kategorisi olsun. @fig:eqv-equivalence $n = 2$ durumunu gösteriyor.
+İlk örneği grupoitler verir. $n \ge 0$ için $\mathcal{B}_n$, nesneleri $n$ elemanlı kümeler ve morfizmaları birebir örten fonksiyonlar olan kategori olsun. Bu bir grupoittir (@ex:cat-groupoids). $[n] = \{1, \dots, n\}$ olsun ve $\mathsf{B}S_n$, simetrik grubun tek $\ast$ nesneli kategorisi olsun. @fig:eqv-equivalence $n = 2$ durumunu gösteriyor.
 
 ::: example ex:eqv-bijections ($n$ elemanlı kümeler ve simetrik grup)
-$\mathcal{B}_n$ ve $\mathsf{B}S_n$ kategorileri denktir. $F \colon \mathsf{B}S_n \to \mathcal{B}_n$ funktörü $\ast$'ı $[n]$'ye, bir $\sigma$ permütasyonunu da kendisine göndersin. Öbür yön için $n$ elemanlı her $X$ kümesine, $\varphi_{[n]} = 1_{[n]}$ olacak biçimde, $X$'in bir numaralandırması olan bir $\varphi_X \colon X \to [n]$ bire bir örten fonksiyonu seçin. $G(X) = \ast$ ve $f \colon X \to Y$ için $G(f) = \varphi_Y \circ f \circ \varphi_X^{-1}$ olsun. O zaman $G$ birimleri ve bileşkeleri korur, çünkü ortadaki $\varphi_Y^{-1} \circ \varphi_Y$ çarpanları sadeleşir.
+$\mathcal{B}_n$ ve $\mathsf{B}S_n$ kategorileri denktir. $F \colon \mathsf{B}S_n \to \mathcal{B}_n$ funktörü $\ast$'ı $[n]$'ye, bir $\sigma$ permütasyonunu da kendisine göndersin. Öbür yön için $n$ elemanlı her $X$ kümesine, $\varphi_{[n]} = 1_{[n]}$ olacak biçimde, $X$'in bir numaralandırması olan bir $\varphi_X \colon X \to [n]$ birebir örten fonksiyonu seçin. $G(X) = \ast$ ve $f \colon X \to Y$ için $G(f) = \varphi_Y \circ f \circ \varphi_X^{-1}$ olsun. O zaman $G$ birimleri ve bileşkeleri korur, çünkü ortadaki $\varphi_Y^{-1} \circ \varphi_Y$ çarpanları sadeleşir.
 
 Burada $G \circ F = 1$ olur, çünkü $\varphi_{[n]}$ birim fonksiyondur, yani $\eta$ birimdir. Sonra $F(G(X)) = [n]$ olur. $\varepsilon_X = \varphi_X^{-1} \colon [n] \to X$ olsun. $f \colon X \to Y$ için şu eşitlik geçerlidir:
 $$ \varepsilon_Y \circ F(G(f)) = \varphi_Y^{-1} \circ \varphi_Y \circ f \circ \varphi_X^{-1} = f \circ \varepsilon_X , $$
-dolayısıyla $\varepsilon$ doğaldır ve her bileşeni bire bir örtendir.
+dolayısıyla $\varepsilon$ doğaldır ve her bileşeni birebir örtendir.
 :::
 
 ::: figure fig:eqv-equivalence {fig=f6-eqv-equivalence width=0.85}
-$\mathsf{B}S_2$ ile iki elemanlı kümelerin denkliği, $\{1, 2\}$, $\{1, 3\}$ ve $\{2, 3\}$ kümeleri üzerinde. Solda: $s$ yer değiştirmesiyle tek $\ast$ nesnesi. Sağda: üç küme ve aralarındaki bazı bire bir örten fonksiyonlar. Kesikli ok, $s$'yi $\{1, 2\}$'nin $F(s)$ yer değiştirmesine gönderen $F$'dir. Gri oklar $\varepsilon_X$ bileşenleridir. Program, üç küme arasındaki $18$ bire bir örten fonksiyonun hepsini kurar, $G$'nin bir funktör olduğunu ve $\varepsilon$'un her doğallık karesinin değişmeli olduğunu kontrol eder.
+$\mathsf{B}S_2$ ile iki elemanlı kümelerin denkliği, $\{1, 2\}$, $\{1, 3\}$ ve $\{2, 3\}$ kümeleri üzerinde. Solda: $s$ yer değiştirmesiyle tek $\ast$ nesnesi. Sağda: üç küme ve aralarındaki bazı birebir örten fonksiyonlar. Kesikli ok, $s$'yi $\{1, 2\}$'nin $F(s)$ yer değiştirmesine gönderen $F$'dir. Gri oklar $\varepsilon_X$ bileşenleridir. Program, üç küme arasındaki $18$ birebir örten fonksiyonun hepsini kurar, $G$'nin bir funktör olduğunu ve $\varepsilon$'un her doğallık karesinin değişmeli olduğunu kontrol eder.
 :::
 
-$n \ge 1$ olduğunda $F$ kategorilerin izomorfizması değildir, çünkü $\mathcal{B}_n$'nin çok sayıda nesnesi vardır. Aynı ispat, bütün nesneleri izomorf olan boş olmayan bir grupoitin, nesnelerinden birinin otomorfizma grubuyla denklik farkıyla belirlendiğini gösterir (@exr:eqv-groupoid-connected).
+$n \ge 1$ olduğunda $F$ kategorilerin izomorfizması değildir, çünkü $\mathcal{B}_n$'nin çok sayıda nesnesi vardır. Aynı ispat, bütün nesneleri izomorf olan boş olmayan bir grupoidin, nesnelerinden birinin otomorfizma grubuyla denklik farkıyla belirlendiğini gösterir (@exr:eqv-groupoid-connected).
 
 ## Matrisler ve uzaylar
 
@@ -85,5 +85,5 @@ Böylece $\simeq$ yansımalı, simetrik ve geçişkendir. Önerme ayrıca şunu 
 ::: check chk:eqv-equivalence
 1. @ex:eqv-preorder içinde $P$, $|x| \le |y|$ olduğunda $x \le y$ olan tam sayılar olsun. $P/{\sim}$ nedir? $G$'nin $5$'in sınıfındaki iki olası seçimi nedir?
 2. @thm:eqv-mat-vect ispatında $V$, $\mathbb{R}$ üzerinde dereceleri $2$'den küçük polinomlar olsun, tabanı $(1, t)$ olsun ve $T$, $V \to V$ türevi olsun. $G(T)$ nedir?
-3. Bir grupoite denk olan bir kategorinin grupoit olduğunu gösterin.
+3. Bir grupoide denk olan bir kategorinin grupoit olduğunu gösterin.
 :::

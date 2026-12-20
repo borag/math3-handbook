@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $f \ge 0$ için Tonelli teoremiyle, integrallenebilir $f$ için Fubini teoremiyle integral sırasını değiştirmek;
 - iki ardışık integralin farklı çıktığı örnekler vermek ve hangi koşulun sağlanmadığını söylemek;
 - katmanlı pasta formülünü ve evrişimi kullanmak;
-- tek bir düzgün sayının ikili rakamlarından bağımsız rastgele değişkenler kurmak ve büyük sayılar güçlü yasasını ispatlamak.
+- tek bir düzgün sayının ikili basamaklarından bağımsız rastgele değişkenler kurmak ve büyük sayılar güçlü yasasını ispatlamak.
 
 ## Ön koşullar
 

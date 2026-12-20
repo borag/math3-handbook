@@ -30,7 +30,7 @@ Bu önermeye **Zorn lemması** (Zorn's lemma) diyoruz. A2, Bölüm 1 onu bir aks
 ::: proof
 $P$'nin maksimal elemanı olmadığını varsayın. $C$ bir zincir olsun ve $u$, $C$'nin bir üst sınırı olsun. $u$ maksimal olmadığı için $u < v$ olan bir $v$ vardır ve $v$, $C$'nin kesin bir üst sınırıdır: her $c \in C$ için $c < v$. Böylece her $C$ zinciri için, $C$'nin kesin üst sınırlarından oluşan $U(C)$ kümesi boş değildir.
 
-$g$, $P$'nin boş olmayan alt kümeleri için bir seçim fonksiyonu olsun. $\{x_\beta : \beta < \alpha\}$ bir zincir olduğu sürece, sonlu ötesi özyineleme ile $x_\alpha = g(U(\{x_\beta : \beta < \alpha\}))$ tanımlayalım. $\alpha$ üzerinde tümevarımla bu küme her zaman bir zincirdir: her $x_\alpha$, öncekilerin kesin bir üst sınırıdır, yani $\beta < \gamma$ için $x_\beta < x_\gamma$. Böylece özyineleme hiç durmaz ve $\alpha \mapsto x_\alpha$ bire birdir. Bu fonksiyonun $h(P)$ Hartogs sayısına kısıtlaması, $h(P)$'den $P$'ye bire bir bir fonksiyondur ve bu, @thm:crd-hartogs ile çelişir.
+$g$, $P$'nin boş olmayan alt kümeleri için bir seçim fonksiyonu olsun. $\{x_\beta : \beta < \alpha\}$ bir zincir olduğu sürece, sonlu ötesi özyineleme ile $x_\alpha = g(U(\{x_\beta : \beta < \alpha\}))$ tanımlayalım. $\alpha$ üzerinde tümevarımla bu küme her zaman bir zincirdir: her $x_\alpha$, öncekilerin kesin bir üst sınırıdır, yani $\beta < \gamma$ için $x_\beta < x_\gamma$. Böylece özyineleme hiç durmaz ve $\alpha \mapsto x_\alpha$ birebirdir. Bu fonksiyonun $h(P)$ Hartogs sayısına kısıtlaması, $h(P)$'den $P$'ye birebir bir fonksiyondur ve bu, @thm:crd-hartogs ile çelişir.
 :::
 
 ::: lean thm:cho-zorn

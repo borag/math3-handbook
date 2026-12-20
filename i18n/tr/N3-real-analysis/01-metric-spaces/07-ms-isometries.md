@@ -14,7 +14,7 @@ $$ d_Y(f(x), f(x')) = d_X(x, x') \quad \text{şu değerlerin her biri için: } x
 $Y$ üzerine örten bir izometrik gömmeye **izometri** (isometry) denir. $X$'ten $Y$ üzerine bir izometri varsa iki uzaya **izometrik** (isometric) uzaylar denir.
 :::
 
-Bir izometrik gömme bire birdir: $f(x) = f(x')$ ise $d_X(x, x') = 0$ olur, yani $x = x'$. Bu yüzden bir izometri bire bir örtendir ve tersi $Y$'den $X$ üzerine bir izometridir. İki izometrik gömmenin bileşkesi bir izometrik gömmedir. Bir metrik uzayın yalnızca metrik cinsinden ifade edilen her özelliği, örneğin sınırlı olmak ya da bir kümenin çapı, iki izometrik uzay için aynıdır.
+Bir izometrik gömme birebirdir: $f(x) = f(x')$ ise $d_X(x, x') = 0$ olur, yani $x = x'$. Bu yüzden bir izometri birebir örtendir ve tersi $Y$'den $X$ üzerine bir izometridir. İki izometrik gömmenin bileşkesi bir izometrik gömmedir. Bir metrik uzayın yalnızca metrik cinsinden ifade edilen her özelliği, örneğin sınırlı olmak ya da bir kümenin çapı, iki izometrik uzay için aynıdır.
 
 Bir $f \colon X \to Y$ izometrik gömmesi, $X$'i $Y$'nin $f(X)$ alt uzayının izometrik bir kopyası yapar. Bu yüzden yeni görünen bir uzay çoğu zaman, izometri farkıyla, bilinen bir uzayın alt uzayıdır. @exr:ms-kuratowski gereğince her metrik uzay, sınırlı fonksiyonların $B(X)$ uzayının bir alt uzayına izometriktir.
 

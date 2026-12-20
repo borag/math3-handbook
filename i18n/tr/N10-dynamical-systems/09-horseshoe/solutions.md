@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hors-properties
-1. $[p, q] = (x_p, y_q) = (0, \frac{2}{27})$ ve $[q, p] = (\frac{1}{27}, 0)$ olur. $3$ tabanında $\frac{1}{27} = 0.001$ ve $\frac{2}{27} = 0.002$ sayıları yalnızca $0$ ve $2$ rakamlarını kullanır, bu yüzden $C$ içinde yer alırlar ve her iki nokta da $C \times C = \Lambda$ içinde yer alır. Ayrıca $\lVert p - q \rVert = \frac{2}{27} < \frac13$ olur.
+1. $[p, q] = (x_p, y_q) = (0, \frac{2}{27})$ ve $[q, p] = (\frac{1}{27}, 0)$ olur. $3$ tabanında $\frac{1}{27} = 0.001$ ve $\frac{2}{27} = 0.002$ sayıları yalnızca $0$ ve $2$ basamaklarını kullanır, bu yüzden $C$ içinde yer alırlar ve her iki nokta da $C \times C = \Lambda$ içinde yer alır. Ayrıca $\lVert p - q \rVert = \frac{2}{27} < \frac13$ olur.
 2. $s_0, \ldots, s_5$ sembolleri $x$'in $C_6$ kümesinin uzunluğu $3^{-6}$ olan hangi aralığında olduğunu, $s_{-1}, \ldots, s_{-5}$ sembolleri de $y$'nin $C_5$ kümesinin uzunluğu $3^{-5}$ olan hangi aralığında olduğunu belirler. Böylece $\lVert p - q \rVert \le 3^{-5}$ olur. $f^6(p)$ ve $f^6(q)$ noktaları, birinci koordinatları en az $\frac13$ farklı olan $V_0$ ve $V_1$ şeritlerinde bulunur.
 3. $c < 1$ olan her $c$ olur; çünkü $d(s, t) \le c < 1$ ise $h$ birim dönüşüm olmak üzere zaten $d(h(s), h(t)) < 1$ olur.
 :::

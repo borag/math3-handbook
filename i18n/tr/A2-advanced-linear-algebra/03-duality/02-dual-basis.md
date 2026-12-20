@@ -95,7 +95,7 @@ $f$, bütün $X$ ve $Y$ matrisleri için $f(XY) = f(YX)$ olan, $F^{n \times n}$ 
 $i \neq j$ olsun. O zaman $E_{ij} = E_{ii} E_{ij}$, ama $E_{ij} E_{ii} = 0$, dolayısıyla $f(E_{ij}) = f(E_{ij} E_{ii}) = f(0) = 0$. Sonra, $E_{ij} E_{ji} = E_{ii}$ ve $E_{ji} E_{ij} = E_{jj}$, yani $f(E_{ii}) = f(E_{jj})$. Bu ortak değere $c$ deyin. O zaman $f(X) = \sum_{i, j} f(E_{ij}) x_{ij} = c \sum_i x_{ii} = c \operatorname{tr} X$.
 :::
 
-İz için $\operatorname{tr}(XY) = \operatorname{tr}(YX)$ geçerlidir, bu yüzden önerme, bu kuralı sağlayan tek fonksiyonelin, bir çarpana kadar, iz olduğunu söyler. İzin bu kadar sık karşımıza çıkmasının bir nedeni budur: iz kaçınılmazdır.
+İz için $\operatorname{tr}(XY) = \operatorname{tr}(YX)$ geçerlidir, bu yüzden önerme, bu kuralı sağlayan tek fonksiyonelin, bir çarpan farkıyla, iz olduğunu söyler. İzin bu kadar sık karşımıza çıkmasının bir nedeni budur: iz kaçınılmazdır.
 
 ## Sonsuz boyut
 

@@ -55,7 +55,7 @@ $B = (-\infty, x]$ için $y \mapsto \kappa(y, B)$ fonksiyonu, $N$ dışında, $q
 Teklik için her rasyonel $q$ ile hemen hemen kesin olarak $\kappa(Y, (-\infty, q]) = \kappa'(Y, (-\infty, q])$ olur. Dolayısıyla $\kappa(y, \cdot)$ ve $\kappa'(y, \cdot)$ dağılımlarının dağılım fonksiyonları, $\mathbb{P}_Y$ için sıfır ölçülü bir kümenin dışında bütün rasyonellerde eşittir. Sağdan sürekli oldukları için her yerde eşittirler ve dağılımlar aynıdır.
 :::
 
-Aynı ispat, küçük değişikliklerle $\mathbb{R}^d$ değerli $X$ için de çalışır. Ayrıca, $\mathbb{R}$'nin bir Borel alt kümesiyle, ölçülebilir ve tersi ölçülebilir bir bire bir örten eşlemesi olan her uzayda, örneğin tam ayrılabilir bir metrik uzayda da çalışır. $Y$ yerine $\mathcal{G}$ üzerine koşullamak, $Y(\omega) = \omega$ olmak üzere $(E, \mathcal{E}) = (\Omega, \mathcal{G})$ durumudur.
+Aynı ispat, küçük değişikliklerle $\mathbb{R}^d$ değerli $X$ için de çalışır. Ayrıca, $\mathbb{R}$'nin bir Borel alt kümesiyle, ölçülebilir ve tersi ölçülebilir bir birebir örten eşlemesi olan her uzayda, örneğin tam ayrılabilir bir metrik uzayda da çalışır. $Y$ yerine $\mathcal{G}$ üzerine koşullamak, $Y(\omega) = \omega$ olmak üzere $(E, \mathcal{E}) = (\Omega, \mathcal{G})$ durumudur.
 
 ## Ayrıştırma
 
@@ -79,7 +79,7 @@ Böylece $X$'in yoğunluğu $2(1 + t)^{-3}$'tür ve @fig:cexp-kernel içinde çi
 
 ## Borel ve Kolmogorov paradoksu yeniden
 
-Düzenli koşullu dağılım ancak $\mathbb{P}_Y$ için sıfır ölçülü bir kümeye kadar belirlidir. Bu yüzden $\mathbb{P}(Y = y_0) = 0$ ise onun $y_0$'daki değeri belirli değildir ve “$Y = y_0$ verildiğinde” bir dağılımın kendi başına anlamı yoktur. Süreklilik bir değer seçer.
+Düzenli koşullu dağılım ancak $\mathbb{P}_Y$ için sıfır ölçülü bir küme farkıyla belirlidir. Bu yüzden $\mathbb{P}(Y = y_0) = 0$ ise onun $y_0$'daki değeri belirli değildir ve “$Y = y_0$ verildiğinde” bir dağılımın kendi başına anlamı yoktur. Süreklilik bir değer seçer.
 
 ::: proposition prop:cexp-borel-kolmogorov (Sıfır olasılıklı bir olay verildiğinde dağılım)
 $\kappa$, $X$'in bir gerçek $Y$ değişkeni verildiğinde bir düzenli koşullu dağılımı olsun ve her $\varepsilon > 0$ için $\mathbb{P}(\lvert Y - y_0 \rvert < \varepsilon) > 0$ olsun.

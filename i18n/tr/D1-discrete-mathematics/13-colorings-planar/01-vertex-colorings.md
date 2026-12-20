@@ -53,7 +53,7 @@ $$ \chi(G) \ge \omega(G) \qquad \text{ve} \qquad \chi(G) \ge \frac{n}{\alpha(G)}
 :::
 
 ::: proof
-$c$, $k = \chi(G)$ renkli bir boyama olsun. Bir $S$ kliğinin köşeleri ikişer ikişer farklı renktedir, bu yüzden $c$ fonksiyonu $S$ üzerinde bire birdir ve $\lvert S \rvert \le k$ olur. Bu, en büyük bir klik için de geçerlidir, yani $\omega(G) \le k$. İkinci sınır için, $k$ renk sınıfı bağımsız kümelerdir, bu yüzden her birinde en çok $\alpha(G)$ köşe vardır. Bunlar köşe kümesini bölüntülediği için $n \le k \, \alpha(G)$ olur.
+$c$, $k = \chi(G)$ renkli bir boyama olsun. Bir $S$ kliğinin köşeleri ikişer ikişer farklı renktedir, bu yüzden $c$ fonksiyonu $S$ üzerinde birebirdir ve $\lvert S \rvert \le k$ olur. Bu, en büyük bir klik için de geçerlidir, yani $\omega(G) \le k$. İkinci sınır için, $k$ renk sınıfı bağımsız kümelerdir, bu yüzden her birinde en çok $\alpha(G)$ köşe vardır. Bunlar köşe kümesini bölüntülediği için $n \le k \, \alpha(G)$ olur.
 :::
 
 ::: lean prop:col-lower-bounds

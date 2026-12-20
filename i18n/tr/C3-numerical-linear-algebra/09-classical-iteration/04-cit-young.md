@@ -1,5 +1,5 @@
 ---
-title: Young'ın SOR kuramı
+title: Young'ın SOR teorisi
 source: content/C3-numerical-linear-algebra/09-classical-iteration/04-cit-young.md
 source_hash: "b7ddbc1c"
 translator: agent:tr-claude-sonnet-5-5-2026-12

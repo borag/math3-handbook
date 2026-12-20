@@ -21,7 +21,7 @@ Bu kümelerden hangilerinin olağan metriklerle kompakt olduğuna karar verin.
 :::
 
 ::: exercise exr:cpt-ternary-quarter {level=1}
-1. $\tfrac14$ ve $\tfrac34$ sayılarının üçlü tabandaki rakamlarını bulun ve her iki sayının da Cantor kümesinde olduğunu çıkarın.
+1. $\tfrac14$ ve $\tfrac34$ sayılarının üçlü tabandaki basamaklarını bulun ve her iki sayının da Cantor kümesinde olduğunu çıkarın.
 2. $C_n$ aşamalarının aralıklarının uç noktalarının $C$ içindeki $k/3^n$ sayıları olduğunu gösterin. $\tfrac14$ sayısının bu aralıkların hiçbirinin uç noktası olmadığını gösterin.
 :::
 
@@ -41,7 +41,7 @@ $X$ bir metrik uzay olsun.
 :::
 
 ::: exercise exr:cpt-cantor-uncountable {level=2}
-1. @eq:cpt-cantor-map içindeki $\varphi$ bire bir örten dönüşümünü ve @thm:cantor-diagonal teoremini kullanarak Cantor kümesinin sayılamaz olduğunun ikinci bir ispatını verin.
+1. @eq:cpt-cantor-map içindeki $\varphi$ birebir örten dönüşümünü ve @thm:cantor-diagonal teoremini kullanarak Cantor kümesinin sayılamaz olduğunun ikinci bir ispatını verin.
 2. Bütün $C_n$ aşamalarının aralıklarının uç noktalarından oluşan kümenin sayılabilir olduğunu gösterin. $C$ içindeki noktaların çoğunun böyle uç noktalar olmadığını çıkarın.
 :::
 
@@ -55,8 +55,8 @@ $B$, $\ell^1$ uzayının kapalı birim yuvarı olsun.
 
 ::: exercise exr:cpt-discrete {level=2}
 1. Ayrık metrikli bir metrik uzayın ancak ve ancak sonlu ise kompakt olduğunu gösterin.
-2. $K$, bir metrik uzayın, her noktası $K$'nin bir izole noktası olan kompakt bir kümesi olsun. $K$ kümesinin sonlu olduğunu gösterin.
-3. Sonsuz bir kompakt metrik uzayın izole olmayan bir noktası olduğunu gösterin.
+2. $K$, bir metrik uzayın, her noktası $K$'nin bir yalıtılmış noktası olan kompakt bir kümesi olsun. $K$ kümesinin sonlu olduğunu gösterin.
+3. Sonsuz bir kompakt metrik uzayın yalıtılmış olmayan bir noktası olduğunu gösterin.
 :::
 
 ::: exercise exr:cpt-compact-lean {level=2 lean=true}
@@ -99,7 +99,7 @@ $N(s)$, $C$ Cantor kümesini örten, uzunluğu $s$ olan aralıkların en küçü
 :::
 
 ::: exercise exr:cpt-cantor-sum {level=3}
-1. Her $z \in [0, 1]$ sayısının bazı $x, y \in C$ için $(x + y)/2$ biçiminde olduğunu gösterin. $z$ sayısını 3 tabanında yazın ve $0$, $1$ ya da $2$ rakamlarının her birini, $0$ ya da $2$ olan iki basamağın toplamının yarısı olarak yazın.
+1. Her $z \in [0, 1]$ sayısının bazı $x, y \in C$ için $(x + y)/2$ biçiminde olduğunu gösterin. $z$ sayısını 3 tabanında yazın ve $0$, $1$ ya da $2$ basamaklarının her birini, $0$ ya da $2$ olan iki basamağın toplamının yarısı olarak yazın.
 2. $C + C = \{ x + y : x, y \in C \}$ kümesinin $[0, 2]$ aralığı olduğunu çıkarın.
 3. $C - C = \{ x - y : x, y \in C \}$ kümesinin $[-1, 1]$ aralığı olduğunu gösterin. $y \in C$ için $1 - y \in C$ olduğunu kullanın.
 :::
@@ -125,5 +125,5 @@ $K$ boş olmayan kompakt bir metrik uzay olsun. $C$ içinde $x_k \to x$ iken $K$
 ::: exercise exr:cpt-box-count {level=2 compute=true}
 1. $C_m$ kümesinin $2^m$ aralığının sol uç noktalarını $3^m$ paydalı tam sayılar olarak listeleyen bir program yazın. $m = 10$ ve $n = 0, \dots, 10$ için, bir sol uç nokta içeren $[j 3^{-n}, (j + 1) 3^{-n})$ kutularını sayın ve sayının $2^n$ olduğunu kontrol edin.
 2. $m = 14$ için, $n = 4, \dots, 20$ olmak üzere, bir sol uç nokta içeren $2^{-n}$ kenarlı kutuları sayın. $(n \log 2, \log N_n)$ noktalarına bir doğru uydurun ve eğimini $\log 2 / \log 3$ ile karşılaştırın.
-3. 2. maddeyi, @exr:cpt-box-dimension alıştırmasındaki $D$ kümesi için, sol uç noktaları 4 tabanında 0 ve 3 rakamlarıyla yazarak tekrarlayın.
+3. 2. maddeyi, @exr:cpt-box-dimension alıştırmasındaki $D$ kümesi için, sol uç noktaları 4 tabanında 0 ve 3 basamaklarıyla yazarak tekrarlayın.
 :::

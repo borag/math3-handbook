@@ -14,11 +14,11 @@ reviewed_by: ""
 - $[a, b]$ üzerinde sürekli bir fonksiyon sınırlıdır (@lem:int-bounded) ve bir maksimumu ile bir minimumu vardır (@thm:extreme-value). Görüntüsü $[m, M]$ aralığıdır (@cor:int-image-closed). Teorem açık ya da sınırlı olmayan aralıklarda ve süreksiz fonksiyonlar için geçerli değildir.
 - Tek bir $\delta$, $D$'nin bütün noktaları için aynı anda işe yarıyorsa $f$'ye $D$ üzerinde düzgün sürekli denir (@def:uniformly-continuous). $x_n - y_n \to 0$ ve $|f(x_n) - f(y_n)| \ge \varepsilon$ olan iki dizi, düzgün sürekliliğin bozulduğunu gösterir (@prop:int-not-uniform).
 - Heine-Cantor: $[a, b]$ üzerinde sürekli bir fonksiyon düzgün süreklidir (@thm:heine-cantor).
-- Bir aralık üzerinde sürekli ve bire bir bir fonksiyon kesin monotondur (@prop:int-injective-monotone). Bir aralık üzerinde sürekli ve kesin monoton bir fonksiyonun tersi süreklidir (@thm:continuous-inverse). Böylece $\sqrt[n]{x}$ süreklidir.
+- Bir aralık üzerinde sürekli ve birebir bir fonksiyon kesin monotondur (@prop:int-injective-monotone). Bir aralık üzerinde sürekli ve kesin monoton bir fonksiyonun tersi süreklidir (@thm:continuous-inverse). Böylece $\sqrt[n]{x}$ süreklidir.
 
 ## Semboller
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $f^{-1}$ | bire bir bir $f$ fonksiyonunun tersi | @sec:int-inverse |
+| $f^{-1}$ | birebir bir $f$ fonksiyonunun tersi | @sec:int-inverse |
 | $\sqrt[n]{x}$ | $x \ge 0$ için $x$'in $n$. dereceden kökü, $x^n$'in tersi | @sec:int-inverse |

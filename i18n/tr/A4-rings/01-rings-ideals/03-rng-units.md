@@ -24,9 +24,9 @@ Her $R$ halkası için, tersinir elemanların $R^{\times}$ kümesi, $R$'nin çar
 $1 \cdot 1 = 1$ olduğundan $1$ birim elemanı tersinirdir. $a$ ve $b$ tersinir ise $(ab)(b^{-1}a^{-1}) = a(bb^{-1})a^{-1} = aa^{-1} = 1$ olur ve aynı biçimde $(b^{-1}a^{-1})(ab) = 1$ bulunur. Yani $ab$ tersinirdir. Çarpma $R$'de birleşmelidir, dolayısıyla $R^{\times}$'de de birleşmelidir. Son olarak, tersinir bir elemanın tersi $a^{-1}$ de tersinirdir ve tersi $a$'dır.
 :::
 
-$R^{\times}$ grubuna $R$'nin birimler grubu deriz. $R$ değişmeli ise bu grup değişmelidir.
+$R^{\times}$ grubuna $R$'nin tersinir elemanlar grubu deriz. $R$ değişmeli ise bu grup değişmelidir.
 
-::: example ex:rng-unit-groups (Birimler grupları)
+::: example ex:rng-unit-groups (Tersinir elemanlar grupları)
 1. $\mathbb{Z}^{\times} = \{1, -1\}$, çünkü $a$ ve $b$ tam sayılarıyla $ab = 1$ olması $|a| = |b| = 1$ gerektirir.
 2. Bir $F$ cismi için $F^{\times} = F \setminus \{0\}$ olur. Yani $\mathbb{Q}^{\times}$, $\mathbb{R}^{\times}$ ve $\mathbb{C}^{\times}$, A3'teki gruplardır.
 3. $n \geq 2$ için $(\mathbb{Z}/n)^{\times}$, A3'teki $U(n)$ grubudur (@def:grp-units-mod-n): $n$ ile aralarında asal sayıların sınıfları. @prop:grp-units-group gereğince mertebesi $\varphi(n)$'dir.
@@ -147,4 +147,4 @@ Her sonlu $\mathbb{F}_p$ cismi değişmelidir, her sonlu bölme halkası da öyl
 
 ## Sayı teorisinde n modülünde tam sayılar {#sec:rng-units-link link=T1}
 
-Sayı teorisi cildi $\mathbb{Z}/n$ halkasıyla erken, ilk bölümünde karşılaşır (@def:zn-ring). @prop:rng-zn-unit-or-zero-divisor ikiliğini iki parçada ispatlar: [[unit-mod-n|$n$ modülünde birimsel elemanlar]], $n$ ile aralarında asal olan sınıflardır (@prop:zn-unit-iff-coprime) ve [[zero-divisor-mod-n|$n$ modülünde sıfır bölenler]], sıfırdan farklı öbür sınıflardır (@prop:zn-zero-divisor-gcd). Bu cilt sonra birimler grubunu Fermat ve Euler teoremleri için kullanır. Burada aynı olgular, halkalardaki genel bir örüntünün ilk örneğidir.
+Sayı teorisi cildi $\mathbb{Z}/n$ halkasıyla erken, ilk bölümünde karşılaşır (@def:zn-ring). @prop:rng-zn-unit-or-zero-divisor ikiliğini iki parçada ispatlar: [[unit-mod-n|$n$ modülünde tersinir elemanlar]], $n$ ile aralarında asal olan sınıflardır (@prop:zn-unit-iff-coprime) ve [[zero-divisor-mod-n|$n$ modülünde sıfır bölenler]], sıfırdan farklı öbür sınıflardır (@prop:zn-zero-divisor-gcd). Bu cilt sonra tersinir elemanlar grubunu Fermat ve Euler teoremleri için kullanır. Burada aynı olgular, halkalardaki genel bir örüntünün ilk örneğidir.

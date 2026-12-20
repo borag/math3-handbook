@@ -16,7 +16,7 @@ Harold Coxeter diskin döşemelerini çizdi, Maurits Escher de dört Circle Limi
 
 ## Buradan nereye
 
-Bölüm 12, doğruların kiriş olduğu Klein modelini kurar ve düzlemin üç geometrisini Klein programına yerleştirir. N5, Möbius dönüşümlerini Riemann küresinin holomorf bire bir örten dönüşümleri olarak inceler, @prop:pdh-distance-disc önermesindeki uzaklık için Schwarz-Pick lemmasını ispatlar ve Kısım 11.6'daki modüler grubu kullanır. G3 yarı düzlemi, sabit $-1$ eğrilikli $(dx^2 + dy^2)/y^2$ metriğine sahip yüzey olarak bulur; G25 ise süreksiz etki eden izometri gruplarını ve bunların verdiği yüzeyleri inceler.
+Bölüm 12, doğruların kiriş olduğu Klein modelini kurar ve düzlemin üç geometrisini Klein programına yerleştirir. N5, Möbius dönüşümlerini Riemann küresinin holomorf birebir örten dönüşümleri olarak inceler, @prop:pdh-distance-disc önermesindeki uzaklık için Schwarz-Pick lemmasını ispatlar ve Kısım 11.6'daki modüler grubu kullanır. G3 yarı düzlemi, sabit $-1$ eğrilikli $(dx^2 + dy^2)/y^2$ metriğine sahip yüzey olarak bulur; G25 ise süreksiz etki eden izometri gruplarını ve bunların verdiği yüzeyleri inceler.
 
 ## Başka kitaplar
 

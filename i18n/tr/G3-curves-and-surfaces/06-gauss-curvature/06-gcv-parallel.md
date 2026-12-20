@@ -41,13 +41,13 @@ Yarı eksenleri $2$ ve $1.4$ olan bir elips (kalın), içe doğru normali boyunc
 Kompakt bir yüzey için küçük uzaklıklardaki paralel yüzeyler regülerdir ve kendilerini kesmez.
 
 ::: lemma lem:gcv-tube (Küçük paralel yüzeyler)
-$S$ kompakt ve yönlendirilmiş bir yüzey olsun. $\lvert s \rvert < \varepsilon$ için $S$ üzerinde $1 - 2Hs + Ks^2 > 0$ olacak ve $(\mathbf{p}, s) \mapsto \mathbf{p} + s\,\mathbf{N}(\mathbf{p})$ dönüşümü $S \times (-\varepsilon, \varepsilon)$ üzerinde bire bir olacak şekilde bir $\varepsilon > 0$ vardır.
+$S$ kompakt ve yönlendirilmiş bir yüzey olsun. $\lvert s \rvert < \varepsilon$ için $S$ üzerinde $1 - 2Hs + Ks^2 > 0$ olacak ve $(\mathbf{p}, s) \mapsto \mathbf{p} + s\,\mathbf{N}(\mathbf{p})$ dönüşümü $S \times (-\varepsilon, \varepsilon)$ üzerinde birebir olacak şekilde bir $\varepsilon > 0$ vardır.
 :::
 
 ::: proof
 Asli eğrilikler @prop:gcv-principal-from-kh gereğince süreklidir, bu yüzden $S$ üzerinde bir $k$ sayısıyla sınırlıdır. $\lvert s \rvert < 1/(2k)$ için $1 - sk_i$ çarpanlarının ikisi de pozitiftir.
 
-Hiçbir $\varepsilon$ için dönüşümün bire bir olmadığını varsayalım. O zaman her $n$ için $\lvert s_n \rvert, \lvert \sigma_n \rvert < 1/n$ olan ve aynı görüntüye sahip $(\mathbf{p}_n, s_n) \ne (\mathbf{q}_n, \sigma_n)$ ikilileri vardır. @thm:bolzano-weierstrass-rn gereğince $\mathbf{p}_n \to \mathbf{p}$ ve $\mathbf{q}_n \to \mathbf{q}$ olduğunu varsayabiliriz. $\lVert \mathbf{p}_n - \mathbf{q}_n \rVert \le \lvert s_n \rvert + \lvert \sigma_n \rvert$ olduğundan $\mathbf{p} = \mathbf{q}$ olur. $\mathbf{x}$, $\mathbf{p} = \mathbf{x}(u_0, v_0)$ civarında bir harita olsun. $\mathbf{G}(u, v, s) = \mathbf{x}(u, v) + s\,\mathbf{N}(u, v)$ dönüşümünün $(u_0, v_0, 0)$ noktasındaki Jacobi matrisinin sütunları $\mathbf{x}_u$, $\mathbf{x}_v$, $\mathbf{N}$'dir ve bunlar bağımsızdır. @thm:inverse-function gereğince $\mathbf{G}$, $(u_0, v_0, 0)$ yakınında bire birdir. Büyük $n$ için iki ikili de bu komşuluğun içinde kalır. Bu bir çelişkidir.
+Hiçbir $\varepsilon$ için dönüşümün birebir olmadığını varsayalım. O zaman her $n$ için $\lvert s_n \rvert, \lvert \sigma_n \rvert < 1/n$ olan ve aynı görüntüye sahip $(\mathbf{p}_n, s_n) \ne (\mathbf{q}_n, \sigma_n)$ ikilileri vardır. @thm:bolzano-weierstrass-rn gereğince $\mathbf{p}_n \to \mathbf{p}$ ve $\mathbf{q}_n \to \mathbf{q}$ olduğunu varsayabiliriz. $\lVert \mathbf{p}_n - \mathbf{q}_n \rVert \le \lvert s_n \rvert + \lvert \sigma_n \rvert$ olduğundan $\mathbf{p} = \mathbf{q}$ olur. $\mathbf{x}$, $\mathbf{p} = \mathbf{x}(u_0, v_0)$ civarında bir harita olsun. $\mathbf{G}(u, v, s) = \mathbf{x}(u, v) + s\,\mathbf{N}(u, v)$ dönüşümünün $(u_0, v_0, 0)$ noktasındaki Jacobi matrisinin sütunları $\mathbf{x}_u$, $\mathbf{x}_v$, $\mathbf{N}$'dir ve bunlar bağımsızdır. @thm:inverse-function gereğince $\mathbf{G}$, $(u_0, v_0, 0)$ yakınında birebirdir. Büyük $n$ için iki ikili de bu komşuluğun içinde kalır. Bu bir çelişkidir.
 :::
 
 ::: theorem thm:gcv-steiner (Steiner formülü)
@@ -60,7 +60,7 @@ $$ V(t) = t\,A(S) - t^2\iint_S H\,dA + \frac{t^3}{3} \iint_S K\,dA . $$ {#eq:gcv
 ::: proof
 $S$'yi haritalarda $\mathbf{x}(Q)$ parçalarına bölün. Her parçada, pozitif çarpanlı @eq:gcv-parallel-area şunu verir:
 $$ A(\mathbf{x}^t(Q)) = \iint_Q \big( 1 - 2Ht + Kt^2 \big)\, \lVert \mathbf{x}_u \times \mathbf{x}_v \rVert \, du\,dv . $$
-Parçalar üzerinden toplayın. Hacim için, lemmadaki $\mathbf{G}$ dönüşümü $Q \times [0, t]$ üzerinde bire birdir. Jacobi matrisinin determinantı, $\langle \mathbf{x}^s_u \times \mathbf{x}^s_v, \mathbf{N} \rangle = (1 - 2Hs + Ks^2)\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert > 0$ karma çarpımıdır. @thm:change-of-variables gereğince $\mathbf{G}(Q \times [0, t])$'nin hacmi, bunun $Q \times [0, t]$ üzerindeki integralidir. Önce $s$ üzerinden integral alın, sonra parçalar üzerinden toplayın.
+Parçalar üzerinden toplayın. Hacim için, lemmadaki $\mathbf{G}$ dönüşümü $Q \times [0, t]$ üzerinde birebirdir. Jacobi matrisinin determinantı, $\langle \mathbf{x}^s_u \times \mathbf{x}^s_v, \mathbf{N} \rangle = (1 - 2Hs + Ks^2)\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert > 0$ karma çarpımıdır. @thm:change-of-variables gereğince $\mathbf{G}(Q \times [0, t])$'nin hacmi, bunun $Q \times [0, t]$ üzerindeki integralidir. Önce $s$ üzerinden integral alın, sonra parçalar üzerinden toplayın.
 :::
 
 Bu polinomlara **Steiner formülü** (Steiner's formula) denir. Dışa doğru normali olan $r$ yarıçaplı küre için $\iint H\,dA = -4\pi r$ ve $\iint K\,dA = 4\pi$ olur ve @eq:gcv-steiner-area, $4\pi r^2 + 8\pi rt + 4\pi t^2 = 4\pi(r + t)^2$ sonucunu verir. @eq:gmap-torus içindeki simit için, @eq:gcv-torus gereğince $H\,dA = -\frac12(A + 2R\cos v)\,du\,dv$ olur, dolayısıyla $\iint H\,dA = -2\pi^2 A$ bulunur. $\iint K\,dA = 0$ ile birlikte bu, $A(S^t) = 4\pi^2 A(R + t)$ verir. Bu, tüp yarıçapı $R + t$ olan simidin alanıdır.

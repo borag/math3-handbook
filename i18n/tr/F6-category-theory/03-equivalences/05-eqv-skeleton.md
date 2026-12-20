@@ -18,7 +18,7 @@ Yani bir iskelet, $\mathcal{C}$'nin izomorf nesnelerinin her sınıfından tek b
 
 ::: example ex:eqv-skeletons (İskeletler)
 1. *Kümeler.* $n \ge 0$ için $\{0, 1, \dots, n - 1\}$ kümeleri üzerindeki $\mathsf{FinSet}$'in tam alt kategorisi bir iskelettir. İki sonlu küme, ancak ve ancak aynı sayıda elemana sahip olduklarında izomorftur.
-2. *Uzaylar.* $K^n$ uzayları üzerindeki $\mathsf{FinVect}_K$'nin tam alt kategorisi, boyuta göre bir iskelettir. @thm:eqv-mat-vect içindeki $M$ funktörü, $\mathrm{Mat}_K$'nin nesnelerinden bu kategoriye bire bir örten bir fonksiyondur ve tam sadıktır. Bu yüzden bu iskelet, @prop:eqv-iso-bijective gereğince $\mathrm{Mat}_K$'ye izomorftur.
+2. *Uzaylar.* $K^n$ uzayları üzerindeki $\mathsf{FinVect}_K$'nin tam alt kategorisi, boyuta göre bir iskelettir. @thm:eqv-mat-vect içindeki $M$ funktörü, $\mathrm{Mat}_K$'nin nesnelerinden bu kategoriye birebir örten bir fonksiyondur ve tam sadıktır. Bu yüzden bu iskelet, @prop:eqv-iso-bijective gereğince $\mathrm{Mat}_K$'ye izomorftur.
 3. *Sıralamalar.* Bir kısmi sıralama, @prop:cat-poset-iso gereğince iskeletseldir. Bir $P$ ön sıralaması için, sınıfların bir temsilciler kümesi, $P$'nin sıralamasıyla birlikte bir iskelettir ve @ex:eqv-preorder içindeki $P/{\sim}$ kısmi sıralı kümesine izomorftur.
 4. *Grupoitler.* $\mathcal{B}_n$'nin tek $[n]$ kümesi üzerindeki tam alt kategorisi, $\mathcal{B}_n$'nin bir iskeletidir. Bu, $\mathsf{B}S_n$ kategorisidir.
 :::
@@ -34,7 +34,7 @@ Nesnelerin izomorfluğu, @prop:cat-iso-compose gereğince bir denklik bağıntı
 
 $\mathcal{S}$ herhangi bir iskelet olsun. $\mathcal{S}$ bir tam alt kategori olduğundan, $I$ içerme funktörü tam sadıktır ve $\mathcal{C}$'nin her nesnesi $\mathcal{S}$'nin bir nesnesine izomorftur. @thm:eqv-criterion gereğince $I$ bir denkliktir.
 
-$\mathcal{S}'$, içerme funktörü $I'$ olan ikinci bir iskelet olsun. @prop:eqv-inverse ve @prop:eqv-compose gereğince, $I$ ile $I'$'nün bir ters denkliğinin bileşkesi olan bir $F \colon \mathcal{S} \to \mathcal{S}'$ denkliği vardır. @thm:eqv-criterion gereğince $F$ tam sadıktır ve $\mathcal{S}'$'nün her nesnesi bir $F(X)$'e izomorftur. $\mathcal{S}'$ iskeletsel olduğundan bu nesne $F(X)$'e eşittir. Yani $F$ nesneler üzerinde örtendir. $F(X) = F(X')$ ise @lem:eqv-reflect gereğince $X \cong X'$ olur. $\mathcal{S}$ iskeletsel olduğundan $X = X'$ bulunur. Yani $F$ nesneler üzerinde bire bir örtendir ve @prop:eqv-iso-bijective gereğince bir izomorfizmadır.
+$\mathcal{S}'$, içerme funktörü $I'$ olan ikinci bir iskelet olsun. @prop:eqv-inverse ve @prop:eqv-compose gereğince, $I$ ile $I'$'nün bir ters denkliğinin bileşkesi olan bir $F \colon \mathcal{S} \to \mathcal{S}'$ denkliği vardır. @thm:eqv-criterion gereğince $F$ tam sadıktır ve $\mathcal{S}'$'nün her nesnesi bir $F(X)$'e izomorftur. $\mathcal{S}'$ iskeletsel olduğundan bu nesne $F(X)$'e eşittir. Yani $F$ nesneler üzerinde örtendir. $F(X) = F(X')$ ise @lem:eqv-reflect gereğince $X \cong X'$ olur. $\mathcal{S}$ iskeletsel olduğundan $X = X'$ bulunur. Yani $F$ nesneler üzerinde birebir örtendir ve @prop:eqv-iso-bijective gereğince bir izomorfizmadır.
 :::
 
 Aynı sav genel bir olguyu ispatlar: iki iskeletsel kategori arasındaki bir denklik bir izomorfizmadır. O zaman @exr:eqv-skeletons-iso, iki kategorinin ancak ve ancak iskeletleri izomorf olduğunda denk olduğunu gösterir. Yani denklik farkıyla bir kategori bir iskeletiyle belirlenir ve bir iskelet de izomorfizma farkıyla belirlenir. @fig:eqv-skeleton sonlu kümelerin bir iskeletini gösteriyor.

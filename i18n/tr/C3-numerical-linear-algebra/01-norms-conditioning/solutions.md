@@ -145,7 +145,7 @@ reviewed_by: ""
 ::: solution exr:cond-componentwise-sharp
 1. $|D_1| \le I$ ve $|D_2| \le I$, bu yüzden $|\Delta A| \le \varepsilon |D_1| \, |A| \, |D_2| \le \varepsilon |A|$.
 2. $(A + \Delta A)(x + \Delta x) = b$ ifadesinden, @lem:man-near-invertible ile $\Delta x = -(A + \Delta A)^{-1} \Delta A \, x = -A^{-1} \Delta A \, x + O(\varepsilon^2)$ bulunur. $-A^{-1} \Delta A \, x$ vektörünün $i$ numaralı elemanı $\varepsilon \sum_j \xi_{ij} \operatorname{sign} \xi_{ij} \sum_k |a_{jk}| \operatorname{sign} x_k \, x_k = \varepsilon \sum_j |\xi_{ij}| \sum_k |a_{jk}| \, |x_k|$ olur.
-3. $\lVert \Delta x \rVert_\infty \ge |\Delta x_i| = \varepsilon \lVert\, |A^{-1}| \, |A| \, |x| \,\rVert_\infty - O(\varepsilon^2)$. $\lVert x \rVert_\infty$ ile bölün. Böylece @eq:cond-componentwise-bound, $\Delta b$'den gelen 2 çarpanına kadar keskindir.
+3. $\lVert \Delta x \rVert_\infty \ge |\Delta x_i| = \varepsilon \lVert\, |A^{-1}| \, |A| \, |x| \,\rVert_\infty - O(\varepsilon^2)$. $\lVert x \rVert_\infty$ ile bölün. Böylece @eq:cond-componentwise-bound, $\Delta b$'den gelen 2 çarpanı farkıyla keskindir.
 :::
 
 ::: solution exr:cond-dual-unique

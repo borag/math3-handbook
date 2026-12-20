@@ -81,6 +81,6 @@ Her durumda $\angle TAB = \angle ACB$ olur.
 
 ::: check chk:cir-cyclic
 1. $ABCD$ kirişler dörtgeninde $\angle A = 75^\circ$ ve $\angle B = 110^\circ$ olsun. $\angle C$ ve $\angle D$ açılarını bulun.
-2. $ABCD$ deltoitinde $AB = AD$, $CB = CD$ olsun ve $B$ ile $D$'deki açılar dik olsun. Bu deltoit bir kirişler dörtgeni midir?
+2. $ABCD$ deltoidinde $AB = AD$, $CB = CD$ olsun ve $B$ ile $D$'deki açılar dik olsun. Bu deltoit bir kirişler dörtgeni midir?
 3. $A$ noktasındaki teğet, $AB$ kirişi ile $40^\circ$'lik bir açı yapıyor. Kirişin bu açıya göre öbür tarafındaki ve aynı tarafındaki, $AB$ üzerindeki çevre açıları bulun.
 :::

@@ -79,7 +79,7 @@ z puanlarının ortalaması 0'dır, bu yüzden standart sapmaları $\frac{1}{n} 
 :::
 
 ::: solution exr:zsc-rank-check
-(a) 18 puan 75'ten küçüktür, bu yüzden sırası 90'dır. 50'den yalnızca 41 küçüktür, bu yüzden sırası 5'tir. (b) z puanları 1.5 ve $-1$'dir. Tahminler $100\,\Phi(1.5) = 93.3$ ve $100\,\Phi(-1) = 15.9$'dur. (c) 50 için tahmin daha kötüdür. 50, 50 ve 51 puanları birbirine yakındır, bu yüzden sıra 50'de 5'ten 52'de 20'ye sıçrar. 20 değerlik bir listede her değer sırayı 5 değiştirir ve eşit değerler sıranın sıçramasına yol açar.
+(a) 18 puan 75'ten küçüktür, bu yüzden sırası 90'dır. 50'den yalnızca 41 küçüktür, bu yüzden sırası 5'tir. (b) z puanları 1.5 ve $-1$'dir. Tahminler $100\,\Phi(1.5) = 93.3$ ve $100\,\Phi(-1) = 15.9$'dur. (c) 50 için tahmin daha kötüdür. 50, 50 ve 51 puanları birbirine yakındır, bu yüzden rank 50'de 5'ten 52'de 20'ye sıçrar. 20 değerlik bir listede her değer sırası 5 değiştirir ve eşit değerler sırasın sıçramasına yol açar.
 :::
 
 ::: solution exr:zsc-quartile-test

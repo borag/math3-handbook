@@ -10,7 +10,7 @@ reviewed_by: ""
 $\mathbf{f}(x, y) = (e^x \cos y, \ e^x \sin y)$ olsun. Bu, $z \mapsto e^z$ karmaşık üstel fonksiyonunun gerçek koordinatlarla yazılışıdır.
 
 1. $D\mathbf{f}(x, y)$ matrisini hesaplayın ve $\det D\mathbf{f}(x, y) = e^{2x}$ olduğunu gösterin. Böylece $\mathbf{f}$, düzlemin her noktasında bir yerel difeomorfizmadır.
-2. $\mathbf{f}$ dönüşümünün $\mathbb{R}^2$ üzerinde bire bir olmadığını gösterin.
+2. $\mathbf{f}$ dönüşümünün $\mathbb{R}^2$ üzerinde birebir olmadığını gösterin.
 3. $\mathbf{g}$, $\mathbf{f}(0, \pi/2) = (0, 1)$ noktasının yakınında $\mathbf{f}$ dönüşümünün $\mathbf{g}(0, 1) = (0, \pi/2)$ olacak şekilde yerel tersi olsun. $D\mathbf{g}(0, 1)$ matrisini bulun.
 :::
 
@@ -59,7 +59,7 @@ $x \ne 0$ için $f(x) = x + 2x^2 \sin(1/x)$ ve $f(0) = 0$ olsun.
 
 1. $f$ fonksiyonunun $\mathbb{R}$ üzerinde türevlenebilir olduğunu ve $f'(0) = 1$ olduğunu gösterin.
 2. Her pozitif $k$ tam sayısı için $f'(1/(2\pi k)) = -1$ ve $f'(1/((2k + 1)\pi)) = 3$ olduğunu gösterin.
-3. $f$ fonksiyonunun hiçbir $(-\delta, \delta)$ aralığında bire bir olmadığını gösterin. @thm:inverse-function teoreminin hangi varsayımı sağlanmaz?
+3. $f$ fonksiyonunun hiçbir $(-\delta, \delta)$ aralığında birebir olmadığını gösterin. @thm:inverse-function teoreminin hangi varsayımı sağlanmaz?
 :::
 
 ::: exercise exr:inv-polar-inverse {level=2}
@@ -79,15 +79,15 @@ $x^2 + y^2 + z^2 = 3$ ve $x^2 - y^2 + z = 1$ yüzeyleri, $(1, 1, 1)$ noktasında
 :::
 
 ::: exercise exr:inv-one-variable {level=2}
-$f \colon \mathbb{R} \to \mathbb{R}$, $C^1$ sınıfından olsun ve her $x$ için $f'(x) \ne 0$ olsun. $f$ fonksiyonunun bire bir olduğunu, $f(\mathbb{R})$ kümesinin açık bir $J$ aralığı olduğunu ve $f$ fonksiyonunun $\mathbb{R}$ kümesinden $J$ üzerine bir difeomorfizma olduğunu gösterin. @exr:inv-exp-map ile karşılaştırın: bu akıl yürütme düzlemde neden bozulur?
+$f \colon \mathbb{R} \to \mathbb{R}$, $C^1$ sınıfından olsun ve her $x$ için $f'(x) \ne 0$ olsun. $f$ fonksiyonunun birebir olduğunu, $f(\mathbb{R})$ kümesinin açık bir $J$ aralığı olduğunu ve $f$ fonksiyonunun $\mathbb{R}$ kümesinden $J$ üzerine bir difeomorfizma olduğunu gösterin. @exr:inv-exp-map ile karşılaştırın: bu akıl yürütme düzlemde neden bozulur?
 :::
 
 ::: exercise exr:inv-cusp {level=2}
 $\mathbf{f}(x, y) = (x, \ y^3 + xy)$ olsun.
 
 1. $\det D\mathbf{f} = 0$ olan kümeyi bulun ve çizimini yapın.
-2. $t > 0$ için görüntüsü $(-t^2, 0)$ olan üç nokta bulun. $\mathbf{f}$ dönüşümünün orijin çevresindeki hiçbir dairede bire bir olmadığı sonucunu çıkarın.
-3. $\mathbf{f}$ dönüşümünün $x > 0$ yarı düzleminde bire bir olduğunu gösterin.
+2. $t > 0$ için görüntüsü $(-t^2, 0)$ olan üç nokta bulun. $\mathbf{f}$ dönüşümünün orijin çevresindeki hiçbir dairede birebir olmadığı sonucunu çıkarın.
+3. $\mathbf{f}$ dönüşümünün $x > 0$ yarı düzleminde birebir olduğunu gösterin.
 :::
 
 ::: exercise exr:inv-perturbation {level=2}
@@ -107,7 +107,7 @@ $$ x^2 + y^2 + z^2 = 6, \qquad x + y + z = 4, \qquad x = z^3 . $$
 :::
 
 ::: exercise exr:inv-from-implicit {level=3}
-@sec:inv-implicit kısmında kapalı fonksiyon teoremi ters fonksiyon teoreminden türetildi. Tersini ispatlayın: @thm:inverse-function teoremini @thm:implicit-function teoreminden türetin. $\mathbf{f} \colon U \to \mathbb{R}^n$, $C^1$ sınıfından olsun ve $D\mathbf{f}(\mathbf{a})$ tersinir olsun. Kapalı fonksiyon teoremini $\mathbb{R}^n \times U$ üzerinde $\mathbf{F}(\mathbf{y}, \mathbf{x}) = \mathbf{f}(\mathbf{x}) - \mathbf{y}$ dönüşümüne uygulayın ve $\mathbf{x}$ için çözün. Ters fonksiyon teoreminin $V$ ve $W$ açık kümelerini oluşturun ve $\mathbf{f}$ dönüşümünün $V$ kümesini $W$ üzerine bire bir gönderdiğini ve tersinin $C^1$ sınıfından olduğunu gösterin.
+@sec:inv-implicit kısmında kapalı fonksiyon teoremi ters fonksiyon teoreminden türetildi. Tersini ispatlayın: @thm:inverse-function teoremini @thm:implicit-function teoreminden türetin. $\mathbf{f} \colon U \to \mathbb{R}^n$, $C^1$ sınıfından olsun ve $D\mathbf{f}(\mathbf{a})$ tersinir olsun. Kapalı fonksiyon teoremini $\mathbb{R}^n \times U$ üzerinde $\mathbf{F}(\mathbf{y}, \mathbf{x}) = \mathbf{f}(\mathbf{x}) - \mathbf{y}$ dönüşümüne uygulayın ve $\mathbf{x}$ için çözün. Ters fonksiyon teoreminin $V$ ve $W$ açık kümelerini oluşturun ve $\mathbf{f}$ dönüşümünün $V$ kümesini $W$ üzerine birebir gönderdiğini ve tersinin $C^1$ sınıfından olduğunu gösterin.
 :::
 
 ::: exercise exr:inv-system-near {level=3}
@@ -122,7 +122,7 @@ sistemi $\mathbb{R}^4$ uzayının orijininde sağlanır.
 ::: exercise exr:inv-global-lipschitz {level=3}
 $\mathbf{g} \colon \mathbb{R}^n \to \mathbb{R}^n$ dönüşümü $L < 1$ olmak üzere $\lVert \mathbf{g}(\mathbf{x}) - \mathbf{g}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ koşulunu sağlasın ve $\mathbf{f}(\mathbf{x}) = \mathbf{x} + \mathbf{g}(\mathbf{x})$ olsun.
 
-1. $\mathbf{f}$ dönüşümünün $\mathbb{R}^n$ kümesinden $\mathbb{R}^n$ kümesi üzerine bir bire bir örten dönüşüm olduğunu ve tersinin $\lVert \mathbf{f}^{-1}(\mathbf{y}) - \mathbf{f}^{-1}(\mathbf{y}') \rVert \le \lVert \mathbf{y} - \mathbf{y}' \rVert/(1 - L)$ koşulunu sağladığını gösterin.
+1. $\mathbf{f}$ dönüşümünün $\mathbb{R}^n$ kümesinden $\mathbb{R}^n$ kümesi üzerine bir birebir örten dönüşüm olduğunu ve tersinin $\lVert \mathbf{f}^{-1}(\mathbf{y}) - \mathbf{f}^{-1}(\mathbf{y}') \rVert \le \lVert \mathbf{y} - \mathbf{y}' \rVert/(1 - L)$ koşulunu sağladığını gösterin.
 2. $\mathbf{g}$ ayrıca $C^1$ sınıfından olsun. $\lVert D\mathbf{g}(\mathbf{x}) \rVert \le L$ olduğunu gösterin ve $\mathbf{f}$ dönüşümünün $\mathbb{R}^n$ kümesinden $\mathbb{R}^n$ kümesi üzerine bir difeomorfizma olduğu sonucunu çıkarın.
 :::
 

@@ -30,7 +30,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tnsm-right-exact
-1. @prop:tnsm-unit ve @prop:tnsm-cyclic-groups gereğince dizi $\mathbb{Z}/3 \xrightarrow{3} \mathbb{Z}/3 \to \mathbb{Z}/3 \to 0$ olur. $\mathbb{Z}/3$ üzerinde $3$ ile çarpma sıfır dönüşümdür ve ikinci dönüşüm bir izomorfizmadır. Dizi tamdır, ama başına $0 \to$ eklenirse ilk terimde tamlık bozulur, çünkü sıfır dönüşüm bire bir değildir.
+1. @prop:tnsm-unit ve @prop:tnsm-cyclic-groups gereğince dizi $\mathbb{Z}/3 \xrightarrow{3} \mathbb{Z}/3 \to \mathbb{Z}/3 \to 0$ olur. $\mathbb{Z}/3$ üzerinde $3$ ile çarpma sıfır dönüşümdür ve ikinci dönüşüm bir izomorfizmadır. Dizi tamdır, ama başına $0 \to$ eklenirse ilk terimde tamlık bozulur, çünkü sıfır dönüşüm birebir değildir.
 2. Dizi $\mathbb{Z}/2 \xrightarrow{3} \mathbb{Z}/2 \to \mathbb{Z}/3 \otimes \mathbb{Z}/2 = 0 \to 0$ olur. $\mathbb{Z}/2$ üzerinde $3$ ile çarpma birim dönüşümdür, dolayısıyla $0 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \to 0 \to 0$ tamdır.
 3. $(1, 2) \otimes (3, 1) = 3\, e_1 \otimes f_1 + e_1 \otimes f_2 + 6\, e_2 \otimes f_1 + 2\, e_2 \otimes f_2$.
 4. $\mathbb{Z} \otimes \mathbb{Z}/6 \oplus \mathbb{Z}/3 \otimes \mathbb{Z}/6 \cong \mathbb{Z}/6 \oplus \mathbb{Z}/3$.
@@ -145,5 +145,5 @@ $h(ww') = h(w)h(w')$ eşitliğinin iki tarafı da çift doğrusaldır, dolayıs�
 ::: solution exr:tnsm-lam1999
 1. $\sum_i q_i \otimes y_i$ ifadesini, ortak paydayla $q_i = c_i/n$ olarak yazın. O zaman $q_i \otimes y_i = \frac1n \otimes c_iy_i$ olur ve toplam $\frac1n \otimes \sum_i c_i y_i$ olur.
 2. $ky = 0$ ise $\frac1n \otimes y = \frac{k}{kn} \otimes y = \frac{1}{kn} \otimes ky = 0$ olur, tıpkı @prop:tnsm-q-torsion içindeki gibi. Tersine, $N_{\mathbb{Q}}$, $n \geq 1$ için $y/n$ çiftleri olsun; bir $k \geq 1$ için $k(n'y - ny') = 0$ ise $y/n = y'/n'$ olsun ve $y/n + y'/n' = (n'y + ny')/(nn')$ olsun. Kontroller kesirlerdekiyle aynıdır, yalnızca fazladan $k$ çarpanı vardır. $(c/e, y) \mapsto cy/e$ dönüşümü iyi tanımlıdır ve her değişkende toplamsaldır, ayrıca $(\frac1n, y)$ çiftini $y/n$ değerine gönderir. Yani $\frac1n \otimes y = 0$ ise $y/n = 0/1$ olur, yani bir $k \geq 1$ için $ky = 0$.
-3. 1. madde gereğince $\mathbb{Q} \otimes M$ içindeki bir eleman $\frac1n \otimes m$ biçimindedir. $(1 \otimes f)(\frac1n \otimes m) = \frac1n \otimes f(m) = 0$ ise 2. madde gereğince bir $k \geq 1$ için $k f(m) = f(km) = 0$ olur. $f$ bire bir olduğundan $km = 0$ olur ve 2. madde $\frac1n \otimes m = 0$ verir.
+3. 1. madde gereğince $\mathbb{Q} \otimes M$ içindeki bir eleman $\frac1n \otimes m$ biçimindedir. $(1 \otimes f)(\frac1n \otimes m) = \frac1n \otimes f(m) = 0$ ise 2. madde gereğince bir $k \geq 1$ için $k f(m) = f(km) = 0$ olur. $f$ birebir olduğundan $km = 0$ olur ve 2. madde $\frac1n \otimes m = 0$ verir.
 :::

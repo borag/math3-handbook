@@ -31,8 +31,8 @@ reviewed_by: ""
 
 ::: answer chk:cgt-nim
 1. $5 \oplus 6 = 101 \oplus 110 = 011 = 3$. $12 \oplus 10 = 1100 \oplus 1010 = 0110 = 6$. $1 \oplus 2 \oplus 3 = 0$.
-2. $3 \oplus 4 \oplus 5 = 2 \ne 0$, bu yüzden bu bir N-konumudur. Yalnızca 3 taşlı yığının 2'li basamağında 1 rakamı vardır, bu yüzden tek kazandıran hamle onu $3 \oplus 2 = 1$'e indirir.
-3. $s$'nin baştaki rakamının üstünde $a_i$ ve $a_i \oplus s$ sayıları aynıdır. Baştaki rakamın basamağında $a_i$'nin rakamı 1, $a_i \oplus s$'nin rakamı 0'dır. İki sayının ilk farklı olduğu basamak hangisinin büyük olduğuna karar verir.
+2. $3 \oplus 4 \oplus 5 = 2 \ne 0$, bu yüzden bu bir N-konumudur. Yalnızca 3 taşlı yığının 2'li basamağında 1 vardır, bu yüzden tek kazandıran hamle onu $3 \oplus 2 = 1$'e indirir.
+3. $s$'nin baştaki basamağının üstünde $a_i$ ve $a_i \oplus s$ sayıları aynıdır. Baştaki 1'in basamağında $a_i$'nin basamağı 1, $a_i \oplus s$'nin basamağı 0'dır. İki sayının ilk farklı olduğu basamak hangisinin büyük olduğuna karar verir.
 4. Nim toplamı $a \oplus b \oplus (a \oplus b) = 0$'dır, bu yüzden konum @thm:cgt-bouton gereğince bir P-konumudur.
 :::
 
@@ -67,7 +67,7 @@ $$ 0, 0, 1, 1, 0, 2, 1, 0, 0, 1, 1, 0, 2, 1 . $$
 :::
 
 ::: solution exr:cgt-nim-small
-$3 \oplus 5 \oplus 6 = 011 \oplus 101 \oplus 110 = 000$, bu yüzden 3, 5 ve 6 taşlı yığınlar bir P-konumu oluşturur. 2, 5 ve 6 taşlı yığınlar için Nim toplamı $010 \oplus 101 \oplus 110 = 001 = 1$'dir. Yalnızca 5 taşlı yığının 1'li basamağında 1 rakamı vardır, bu yüzden tek kazandıran hamle ondan 1 taş alır ve 2, 4 ve 6 bırakır.
+$3 \oplus 5 \oplus 6 = 011 \oplus 101 \oplus 110 = 000$, bu yüzden 3, 5 ve 6 taşlı yığınlar bir P-konumu oluşturur. 2, 5 ve 6 taşlı yığınlar için Nim toplamı $010 \oplus 101 \oplus 110 = 001 = 1$'dir. Yalnızca 5 taşlı yığının 1'li basamağında 1 vardır, bu yüzden tek kazandıran hamle ondan 1 taş alır ve 2, 4 ve 6 bırakır.
 :::
 
 ::: solution exr:cgt-mex-small
@@ -101,7 +101,7 @@ $n$ tekse birinci oyuncu ortadaki lobutu devirir. $n$ çiftse ortadaki iki lobut
 :::
 
 ::: solution exr:cgt-nim-sum-props
-1. $a_i$ ve $b_i$, $a$ ile $b$'nin $2^i$ basamağındaki rakamları olsun. O zaman $a_i + b_i = (a_i \oplus b_i) + 2 a_i b_i$ olur, bunu dört rakam ikilisi için kontrol edin. $2^i$ ile çarpın ve bütün basamaklar üzerinden toplayın.
+1. $a_i$ ve $b_i$, $a$ ile $b$'nin $2^i$ basamağındaki değerleri olsun. O zaman $a_i + b_i = (a_i \oplus b_i) + 2 a_i b_i$ olur, bunu dört basamak ikilisi için kontrol edin. $2^i$ ile çarpın ve bütün basamaklar üzerinden toplayın.
 2. $d \ge 0$ olduğu için $a \oplus b \le a + b$. Fark $2d$ çifttir.
 3. $a \oplus b \oplus c = 0$ ise $c = a \oplus b \le a + b$. Aynı şekilde $a \le b + c$ ve $b \le a + c$.
 :::

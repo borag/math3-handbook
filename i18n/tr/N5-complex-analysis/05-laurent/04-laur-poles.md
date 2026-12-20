@@ -15,7 +15,7 @@ $f$ fonksiyonunun $a$ noktasında bir kutbu olsun. @eq:laur-punctured içinde $c
 :::
 
 ::: theorem thm:laur-pole-order (Kutuplar ve mertebeleri)
-$a$ noktası, $D'(a, r)$ üzerinde holomorf olan $f$ fonksiyonunun bir ayrık tekil noktası olsun ve $m \ge 1$ olsun.
+$a$ noktası, $D'(a, r)$ üzerinde holomorf olan $f$ fonksiyonunun bir yalıtılmış tekil noktası olsun ve $m \ge 1$ olsun.
 
 1. $a$ noktası, ancak ve ancak $D(a, r)$ üzerinde holomorf ve $g(a) \ne 0$ olan bir $g$ fonksiyonu için $D'(a, r)$ üzerinde $f(z) = g(z)/(z - a)^m$ ise mertebesi $m$ olan bir kutuptur.
 2. $a$ noktası, ancak ve ancak $z \to a$ iken $|f(z)| \to \infty$ ise bir kutuptur.
@@ -68,7 +68,7 @@ $U$ açık bir küme olsun. $U$ içinde yığılma noktası olmayan bir $P \subs
 $P$ kümesinin $U$ içinde yığılma noktası olmadığından $U \setminus P$ kümesi açıktır. Her holomorf fonksiyon, $P$ boş olmak üzere meromorftur. @eq:laur-quotient gereğince, $g$ ve $h$ fonksiyonları bir $U$ bölgesi üzerinde holomorfsa ve $h$ özdeş olarak $0$ değilse, kaldırılabilir tekil noktalarını çıkardıktan sonra $g/h$ fonksiyonu $U$ üzerinde meromorftur. Kutupları, $h$ fonksiyonunun sıfırları arasındadır ve bunların @prop:cif-zeros-isolated gereğince $U$ içinde yığılma noktası yoktur. Rasyonel fonksiyonlar, $\tan z = \sin z/\cos z$ ve $\cot z$, $\mathbb{C}$ üzerinde meromorftur. Meromorf fonksiyonların toplamları, çarpımları ve türevleri, kaldırılabilir tekil noktaları çıkardıktan sonra meromorftur.
 
 ::: pitfall pit:laur-meromorphic-limit (Kutuplar yığılmamalıdır)
-$1/\sin(1/z)$ fonksiyonunun $1/(k\pi)$ noktalarında kutupları vardır ve bu noktalar $0$'a yakınsar. Fonksiyon $\mathbb{C} \setminus \{0\}$ üzerinde meromorftur ama $\mathbb{C}$ üzerinde değildir. $0$ noktası hiç de ayrık bir tekil nokta değildir, bu yüzden üç türden hiçbiri ona uygulanmaz.
+$1/\sin(1/z)$ fonksiyonunun $1/(k\pi)$ noktalarında kutupları vardır ve bu noktalar $0$'a yakınsar. Fonksiyon $\mathbb{C} \setminus \{0\}$ üzerinde meromorftur ama $\mathbb{C}$ üzerinde değildir. $0$ noktası hiç de yalıtılmış bir tekil nokta değildir, bu yüzden üç türden hiçbiri ona uygulanmaz.
 :::
 
 ::: check chk:laur-poles

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bir $G$ grubunun bir $X$ kümesi üzerindeki etkisi, $e \cdot x = x$ ve $g \cdot (h \cdot x) = (gh) \cdot x$ koşullarını sağlayan bir $g \cdot x$ kuralıdır (@def:act-action). Bir etki, bir $G \to S_X$ homomorfizmasıyla aynı şeydir ve bu homomorfizma bire bir olduğunda etki sadıktır.
+- Bir $G$ grubunun bir $X$ kümesi üzerindeki etkisi, $e \cdot x = x$ ve $g \cdot (h \cdot x) = (gh) \cdot x$ koşullarını sağlayan bir $g \cdot x$ kuralıdır (@def:act-action). Bir etki, bir $G \to S_X$ homomorfizmasıyla aynı şeydir ve bu homomorfizma birebir olduğunda etki sadıktır.
 - $G \cdot x$ yörüngeleri $X$ kümesinin bir bölüntüsünü oluşturur. $G_x$ sabitleyeni bir alt gruptur ve $G_{g \cdot x} = g G_x g^{-1}$ olur. Tek yörüngeli bir etki geçişlidir.
 - Yörünge-sabitleyen teoremi: $|G \cdot x| = [G : G_x]$, dolayısıyla $|G| = |G \cdot x| \cdot |G_x|$ olur (@thm:act-orbit-stabilizer). Küpün $6 \cdot 4 = 24$ dönmesi vardır ve bu dönmeler dört köşegen üzerinde $S_4$ olarak etki eder.
 - Cayley teoremi: mertebesi $n$ olan her grup, kendi üzerindeki soldan çarpma etkisi aracılığıyla $S_n$ grubunun bir alt grubudur. İndeksi $n$ olan bir alt grubun yan kümeleri üzerindeki etki, $S_n$ grubuna bir homomorfizma verir. Bu yüzden indeksi $|G|$ sayısını bölen en küçük asal olan bir alt grup normaldir.

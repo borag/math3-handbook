@@ -92,7 +92,7 @@ $E = e^{-t^2}$ olsun, böylece $E^{(n)} = (-1)^n e^{-t^2} H_n$ olur.
 
 1. Türev alın: $E^{(n+1)} = (-1)^n e^{-t^2} (H_n' - 2t H_n)$, yani $H_{n+1} = (-1)^{n+1} e^{t^2} E^{(n+1)} = 2t H_n - H_n'$. $H_0 = 1$ olduğundan tümevarım, $H_n$'nin baş katsayısı $2^n$ olan $n$-inci dereceden bir polinom olduğunu gösterir: $2t H_n$ terimi dereceyi artırır ve baş katsayıyı ikiye katlar, $H_n'$ ise daha düşük derecelidir.
 2. Leibniz kuralıyla $E^{(n+1)} = \frac{d^n}{dt^n} (-2t E) = -2t E^{(n)} - 2n E^{(n-1)}$ olur. $(-1)^{n+1} e^{t^2}$ ile çarpınca $H_{n+1} = 2t H_n - 2n H_{n-1}$ bulunur. Madde 1 ile karşılaştırınca $H_n' = 2n H_{n-1}$ olur.
-3. Madde 1'deki eşitliğin türevini alın: $H_{n+1}' = 2 H_n + 2t H_n' - H_n''$. Madde 2 gereğince $H_{n+1}' = 2(n + 1) H_n$ olur. Böylece $H_n'' - 2t H_n' + 2n H_n = 0$ bulunur. @eq:frob-hermite denkleminin $\mu = n$ için polinom çözümü bir çarpana kadar tektir ve baş katsayılar uyuşur.
+3. Madde 1'deki eşitliğin türevini alın: $H_{n+1}' = 2 H_n + 2t H_n' - H_n''$. Madde 2 gereğince $H_{n+1}' = 2(n + 1) H_n$ olur. Böylece $H_n'' - 2t H_n' + 2n H_n = 0$ bulunur. @eq:frob-hermite denkleminin $\mu = n$ için polinom çözümü bir çarpan farkıyla tektir ve baş katsayılar uyuşur.
 :::
 
 ::: solution exr:frob-irregular

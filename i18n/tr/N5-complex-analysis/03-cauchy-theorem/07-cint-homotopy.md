@@ -90,7 +90,7 @@ $$ \big( f e^{-G} \big)' = f' e^{-G} - f G' e^{-G} = \big( f' - f \cdot \tfrac{f
 Bir bölgede türevi $0$ olan fonksiyon sabittir (@thm:hol-zero-derivative), bu yüzden $c \ne 0$ için $f e^{-G} = c$ olur. Üstel fonksiyon $0$ dışındaki her değeri alır (Bölüm 2), dolayısıyla bir $b$ için $c = e^b$ olur. O zaman $g = G + b$ için $e^g = f$ olur. $h = e^{g/m}$ alalım. O zaman $h^m = e^{g} = f$ olur.
 :::
 
-$f$'nin bir $g$ logaritması, eklenen bir $2\pi i k$ sabitine kadar tektir, çünkü bir bölgede $e^{g_1 - g_2} = 1$ olması $g_1 - g_2$'nin $2\pi i \mathbb{Z}$ değerli sürekli bir fonksiyon olmasını gerektirir (@prop:mcon-constant). $\mathbb{C} \setminus \{0\}$ üzerinde $z$ fonksiyonunun logaritması yoktur (@prop:cps-no-global-log). Bu da $\mathbb{C} \setminus \{0\}$'ın basit bağlantılı olmadığının bir başka ispatıdır.
+$f$'nin bir $g$ logaritması, eklenen bir $2\pi i k$ sabiti farkıyla tektir, çünkü bir bölgede $e^{g_1 - g_2} = 1$ olması $g_1 - g_2$'nin $2\pi i \mathbb{Z}$ değerli sürekli bir fonksiyon olmasını gerektirir (@prop:mcon-constant). $\mathbb{C} \setminus \{0\}$ üzerinde $z$ fonksiyonunun logaritması yoktur (@prop:cps-no-global-log). Bu da $\mathbb{C} \setminus \{0\}$'ın basit bağlantılı olmadığının bir başka ispatıdır.
 
 Topolojide kapalı eğrilerin homotopi sınıflarına temel grubun elemanları denir ve bir bölge, ancak ve ancak bu grubun tek bir elemanı varsa basit bağlantılıdır. Bölüm 10, düzlemin bir bölgesi için basit bağlantılı olmanın her holomorf fonksiyonun bir ilkeli olması anlamına geldiğini gösterir. Bu aynı zamanda hiçbir kapalı eğrinin, bölgenin dışındaki bir noktaya göre sıfırdan farklı bir indisinin olmaması demektir.
 

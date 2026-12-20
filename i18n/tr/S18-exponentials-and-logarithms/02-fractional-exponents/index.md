@@ -32,4 +32,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-S12, Bölüm 7'den küpkökü (@def:sqr-cube-root) bilmeniz gerekir. S15, Bölüm 1'den tam sayı üslü kuvvetleri ve kurallarını (@thm:exp-laws-integers) bilmeniz gerekir. S15, Bölüm 2'den karekökü, kurallarını (@prop:surd-product ve @prop:surd-quotient) ve en sade kök biçimini bilmeniz gerekir. S17, Bölüm 6'dan bire bir fonksiyon fikrini bilmeniz gerekir.
+S12, Bölüm 7'den küpkökü (@def:sqr-cube-root) bilmeniz gerekir. S15, Bölüm 1'den tam sayı üslü kuvvetleri ve kurallarını (@thm:exp-laws-integers) bilmeniz gerekir. S15, Bölüm 2'den karekökü, kurallarını (@prop:surd-product ve @prop:surd-quotient) ve en sade kök biçimini bilmeniz gerekir. S17, Bölüm 6'dan birebir fonksiyon fikrini bilmeniz gerekir.

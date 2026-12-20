@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir homeomorfizmanın tersi vardır. Bir homotopi denkliğinin ise homotopiye kadar bir tersi vardır. Katı bir halkanın bir çembere benzemesi bu anlamdadır.
+Bir homeomorfizmanın tersi vardır. Bir homotopi denkliğinin ise homotopi farkıyla bir tersi vardır. Katı bir halkanın bir çembere benzemesi bu anlamdadır.
 
 ## Homotopi denklikleri
 
@@ -18,7 +18,7 @@ Bir homeomorfizma, tersi homotopi tersi olmak üzere bir homotopi denkliğidir. 
 $$ (g g')(f' f) = g (g' f') f \simeq g \, \mathrm{id}_Y \, f = g f \simeq \mathrm{id}_X , $$
 ve aynı biçimde $(f' f)(g g') \simeq \mathrm{id}_Z$ olur.
 
-$X \simeq X'$ ve $Y \simeq Y'$ ise, homotopi denklikleriyle bileşke, @prop:htpy-composition gereğince $[X, Y]$ kümesinden $[X', Y']$ kümesine bire bir örten bir dönüşüm verir. Yani dönüşümlerin homotopi sınıflarından kurulan her değişmez, homotopi tipinin de bir değişmezidir. Bölüm 2'deki temel grup bu yolla kurulur.
+$X \simeq X'$ ve $Y \simeq Y'$ ise, homotopi denklikleriyle bileşke, @prop:htpy-composition gereğince $[X, Y]$ kümesinden $[X', Y']$ kümesine birebir örten bir dönüşüm verir. Yani dönüşümlerin homotopi sınıflarından kurulan her değişmez, homotopi tipinin de bir değişmezidir. Bölüm 2'deki temel grup bu yolla kurulur.
 
 ::: definition def:htpy-contractible (Büzülebilir uzay)
 Bir noktanın homotopi tipine sahip olan $X$ uzayına **büzülebilir uzay** (contractible space) denir.
@@ -49,7 +49,7 @@ $n = 1$ için önerme, $\mathbb{R} \setminus \{ 0 \}$ uzayının $S^0 = \{ -1, 1
 ## Möbius şeridi ve dolu simit
 
 ::: example ex:htpy-mobius (Möbius şeridi)
-Möbius şeridi $M$, her $y$ için $(0, y)$ noktası $(1, -y)$ noktasına yapıştırılmış $[0, 1] \times [-1, 1]$ karesi olsun. Ortadaki $y = 0$ doğru parçası, $M$'nin bir $C$ alt uzayı olur. $(s, y) \mapsto (\cos 2 \pi s, \sin 2 \pi s)$ dönüşümü yapıştırmaya uyar, bu yüzden $M \to S^1$ dönüşümünü verir (@thm:spq-quotient-universal). Bunun $C$'ye kısıtlaması, kompakt bir uzaydan Hausdorff bir uzaya giden sürekli bir bire bir örten bir dönüşümdür, dolayısıyla @thm:tcpt-homeomorphism gereğince $C \cong S^1$ olur. Kare üzerinde şu homotopiyi tanımlayın:
+Möbius şeridi $M$, her $y$ için $(0, y)$ noktası $(1, -y)$ noktasına yapıştırılmış $[0, 1] \times [-1, 1]$ karesi olsun. Ortadaki $y = 0$ doğru parçası, $M$'nin bir $C$ alt uzayı olur. $(s, y) \mapsto (\cos 2 \pi s, \sin 2 \pi s)$ dönüşümü yapıştırmaya uyar, bu yüzden $M \to S^1$ dönüşümünü verir (@thm:spq-quotient-universal). Bunun $C$'ye kısıtlaması, kompakt bir uzaydan Hausdorff bir uzaya giden sürekli bir birebir örten bir dönüşümdür, dolayısıyla @thm:tcpt-homeomorphism gereğince $C \cong S^1$ olur. Kare üzerinde şu homotopiyi tanımlayın:
 $$ J((s, y), t) = (s, (1 - t) y) . $$
 Bu homotopi yapıştırmaya uyar: $J((0, y), t) = (0, (1 - t) y)$ noktası $(1, -(1 - t) y) = J((1, -y), t)$ noktasına yapıştırılmıştır. Böylece @cor:htpy-quotient-homotopy gereğince $M$ üzerinde bir $H$ homotopisi verir. Şimdi $H_0 = \mathrm{id}_M$ olur, $H_1$ dönüşümü $M$'yi $C$ üzerine gönderir ve her $H_t$, $C$'nin noktalarını sabit tutar. $i \colon C \to M$ içerme dönüşümü ve $r = H_1 \colon M \to C$ ile $r i = \mathrm{id}_C$ ve $i r = H_1 \simeq \mathrm{id}_M$ elde ederiz. Yani $M \simeq C \cong S^1$ olur (@fig:htpy-mobius).
 :::

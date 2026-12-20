@@ -51,7 +51,7 @@ $n \ne 0$ olsun. $n^{\perp}$ düzlemi $\mathbf{H}^2$ ile ancak ve ancak $n$ uzay
 $n^{\perp}$ düzlemi $\mathbf{H}^2$'nin bir $x$ noktasını içeriyorsa $n$, $x^{\perp}$ içinde yer alır ve @lem:hyb-complement gereğince $n$ uzay benzeridir. Tersine, $n$ uzay benzeri olsun. $n^{\perp}$ düzleminin bir ortogonal tabanı (@thm:form-orthogonal-basis), $n$ ile birlikte $\mathbb{R}^3$'ün bir ortogonal tabanıdır. Sylvester yasası gereğince bu tabanda $\langle v, v \rangle < 0$ olan bir $v$ vektörü vardır ve $v \ne n$ olur. $v$'nin bir katı, $\mathbf{H}^2$'nin $n^{\perp}$ içindeki bir noktasıdır.
 :::
 
-Bundan sonra normal derken $\langle n, n \rangle = 1$ olan bir birim normali kastederiz. Birim normal işarete kadar belirlidir ve normali $n$ olan doğruyu $L_n$ ile gösteririz (@fig:hyb-lines).
+Bundan sonra normal derken $\langle n, n \rangle = 1$ olan bir birim normali kastederiz. Birim normal işaret farkıyla belirlidir ve normali $n$ olan doğruyu $L_n$ ile gösteririz (@fig:hyb-lines).
 
 ::: figure fig:hyb-lines {fig=g2-hyb-lines width=0.72}
 Normali $m = (\cosh 0.6, 0, \sinh 0.6)$ olan düzlem, kanadı $p = (\sinh 0.6, 0, \cosh 0.6)$ noktasından geçen bir hiperbolik doğru boyunca keser. Normal ışık konisinin dışındadır. Öklid anlamında düzleme dik değildir.

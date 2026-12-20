@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sıralar, sıfır dağılımları bütün veriler için bir kez tablolanabilen testler verir. Bir permütasyon testi ise değerlerin kendilerini tutar ve sıfır dağılımını eldeki veriden hesaplar. Her istatistik kullanılabilir ve düzey yine kesindir. Bu kısım bunu ispatlar, sonra permütasyonlardan alınan rastgele bir örneklemin de düzeyi kesin tuttuğunu gösterir.
+Ranklar, sıfır dağılımları bütün veriler için bir kez tablolanabilen testler verir. Bir permütasyon testi ise değerlerin kendilerini tutar ve sıfır dağılımını eldeki veriden hesaplar. Her istatistik kullanılabilir ve düzey yine kesindir. Bu kısım bunu ispatlar, sonra permütasyonlardan alınan rastgele bir örneklemin de düzeyi kesin tuttuğunu gösterir.
 
 ## Kesin test
 
@@ -21,7 +21,7 @@ $\alpha$ düzeyindeki **permütasyon testi** (permutation test), $p(z) \le \alph
 $T$ yalnızca hangi değerlerin hangi gruba düştüğüne bağlıysa, $\binom{N}{m}$ bölünüşün her biri $m! \, n!$ permütasyondan doğar ve $p(z)$ bölünüşlerin bir oranıdır. p-değeri, $T$'nin permütasyon dağılımının (@def:perm-permutation-distribution) gözlenen değerdeki üst kuyruğudur. Düzey bir sayma olgusuna dayanır.
 
 ::: lemma lem:perm-count (İnce bir üst kuyrukta az değer bulunur)
-$t_1, \dots, t_M$ gerçel sayılar, $q_k = \frac1M \#\{j : t_j \ge t_k\}$ ve $\alpha \in (0, 1)$ olsun. O zaman $\#\{k : q_k \le \alpha\} \le \alpha M$ olur.
+$t_1, \dots, t_M$ gerçek sayılar, $q_k = \frac1M \#\{j : t_j \ge t_k\}$ ve $\alpha \in (0, 1)$ olsun. O zaman $\#\{k : q_k \le \alpha\} \le \alpha M$ olur.
 :::
 
 ::: proof
@@ -44,7 +44,7 @@ $T$ değerleri arasında eşitliklere izin verilir ve ispata verinin hiçbir mod
 Sara 8 fasulye bitkisi yetiştiriyor ve gübre verilecek 4 tanesini rastgele seçiyor. Üç hafta sonra bitki boyları santimetre cinsinden, gübre verilen bitkiler için 31, 32, 30, 28, diğerleri için 24, 22, 25, 29'dur (boylar simülasyonla üretildi, tohum 7). Ortalamaların farkı $30.25 - 25 = 5.25$'tir. @fig:perm-opening içindeki resim 8 boyun 4'er değerlik iki gruba 70 bölünüşünün hepsini listeliyor. Bunlardan ikisi 5.25 ya da daha büyük bir fark verir: gözlenen bölünüş ve 28 ile 29'un yerini değiştiren, 5.75 veren bölünüş. Tek yönlü p-değeri $\frac{2}{70} = 0.029$, $|\bar x - \bar y|$ ile iki yönlü p-değeri ise $\frac{4}{70} = 0.057$'dir.
 :::
 
-@ex:perm-bus-rank-sum örneğindeki otobüs beklemeleri için $T = |\bar X - \bar Y| = 0.949$'dur. $\binom{27}{12} = 17\,383\,860$ bölünüş vardır. Bölünüşleri birinci grubun toplamına göre, toplamın yüzde birlik birimleriyle indislenen bir tabloyla sayan bir program, $T \ge 0.949$ olan 1 295 982 bölünüş bulur. Kesin p-değeri 0.075'tir; sıra toplamı testinin 0.041'inden büyüktür. Ortalamaların farkı az sayıdaki uzun beklemeye ağırlık verir ve bunların gruplardaki yeri bir rastlantı meselesidir. Bölüm 9 bunun yerine @ex:boot-two-sample örneğindeki studentlaştırılmış farkı permüte etti ve 0.050 buldu; demek ki istatistiğin seçimi önemlidir ve bu seçim veri görülmeden önce yapılmalıdır.
+@ex:perm-bus-rank-sum örneğindeki otobüs beklemeleri için $T = |\bar X - \bar Y| = 0.949$'dur. $\binom{27}{12} = 17\,383\,860$ bölünüş vardır. Bölünüşleri birinci grubun toplamına göre, toplamın yüzde birlik birimleriyle indislenen bir tabloyla sayan bir program, $T \ge 0.949$ olan 1 295 982 bölünüş bulur. Kesin p-değeri 0.075'tir; rank toplamı testinin 0.041'inden büyüktür. Ortalamaların farkı az sayıdaki uzun beklemeye ağırlık verir ve bunların gruplardaki yeri bir rastlantı meselesidir. Bölüm 9 bunun yerine @ex:boot-two-sample örneğindeki studentlaştırılmış farkı permüte etti ve 0.050 buldu; demek ki istatistiğin seçimi önemlidir ve bu seçim veri görülmeden önce yapılmalıdır.
 
 ## Monte Carlo testi
 
@@ -77,7 +77,7 @@ $Z$, $H_0$ altında değiştirilebilirse ve $\Pi_1, \dots, \Pi_B$, $Z$'den bağ�
 :::
 
 ::: proof
-$\Sigma$, geri kalanlardan bağımsız başka bir düzgün permütasyon olsun. $(\sigma, \pi_1, \dots, \pi_B) \mapsto (\sigma, \sigma \circ \pi_1, \dots, \sigma \circ \pi_B)$ dönüşümü, permütasyonların $(B+1)$'lileri kümesinden kendisine bire bir ve örten bir dönüşümdür. Bu yüzden $\Sigma, \Sigma \circ \Pi_1, \dots, \Sigma \circ \Pi_B$ bağımsız ve düzgündür. $Z$ verildiğinde $T(Z \circ \Sigma), T(Z \circ \Sigma \circ \Pi_1), \dots, T(Z \circ \Sigma \circ \Pi_B)$ değerleri bu durumda b.a.d., dolayısıyla değiştirilebilirdir. @thm:perm-exact-level ispatındaki gibi $(Z \circ \Sigma, \Pi_1, \dots, \Pi_B)$, $(Z, \Pi_1, \dots, \Pi_B)$ ile aynı ortak dağılıma sahiptir. Böylece $T_0 = T(Z), T_1, \dots, T_B$ değiştirilebilirdir.
+$\Sigma$, geri kalanlardan bağımsız başka bir düzgün permütasyon olsun. $(\sigma, \pi_1, \dots, \pi_B) \mapsto (\sigma, \sigma \circ \pi_1, \dots, \sigma \circ \pi_B)$ dönüşümü, permütasyonların $(B+1)$'lileri kümesinden kendisine birebir ve örten bir dönüşümdür. Bu yüzden $\Sigma, \Sigma \circ \Pi_1, \dots, \Sigma \circ \Pi_B$ bağımsız ve düzgündür. $Z$ verildiğinde $T(Z \circ \Sigma), T(Z \circ \Sigma \circ \Pi_1), \dots, T(Z \circ \Sigma \circ \Pi_B)$ değerleri bu durumda b.a.d., dolayısıyla değiştirilebilirdir. @thm:perm-exact-level ispatındaki gibi $(Z \circ \Sigma, \Pi_1, \dots, \Pi_B)$, $(Z, \Pi_1, \dots, \Pi_B)$ ile aynı ortak dağılıma sahiptir. Böylece $T_0 = T(Z), T_1, \dots, T_B$ değiştirilebilirdir.
 
 Şimdi $k$ 0'dan $B$'ye kadar olmak üzere $\hat p = \frac{1}{B+1} \#\{k : T_k \ge T_0\}$ olur. $T_0$ yerine $T_k$ ile aynı oranı $q_k$ ile gösterin. Değiştirilebilirlikten her $k$ için $P(q_0 \le \alpha) = P(q_k \le \alpha)$ olur; dolayısıyla şu bulunur:
 $$ P(\hat p \le \alpha) = \frac{1}{B+1} E \, \#\{k : q_k \le \alpha\} \le \alpha $$

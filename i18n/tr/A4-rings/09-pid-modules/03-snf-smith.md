@@ -61,7 +61,7 @@ Bézout adımı tek yeni araçtır. Bir Öklid bölgesinde ona gerek yoktur: Ök
 
 ## Minörlerin en büyük ortak bölenleri
 
-Bir matrisin *$k \times k$ minörü*, $k$ satırı ve $k$ sütununu tutarak elde ettiğimiz matrisin determinantıdır. $\Delta_k(A)$, $A$'nın bütün $k \times k$ minörlerinin bir en büyük ortak böleni olsun. Hepsi $0$ ise $\Delta_k(A) = 0$ olsun. Bir tersinir çarpana kadar tanımlıdır. $a$ ile $b$ ilişkili elemanlar olduğunda $a \sim b$ yazarız.
+Bir matrisin *$k \times k$ minörü*, $k$ satırı ve $k$ sütununu tutarak elde ettiğimiz matrisin determinantıdır. $\Delta_k(A)$, $A$'nın bütün $k \times k$ minörlerinin bir en büyük ortak böleni olsun. Hepsi $0$ ise $\Delta_k(A) = 0$ olsun. Bir tersinir çarpan farkıyla tanımlıdır. $a$ ile $b$ ilişkili elemanlar olduğunda $a \sim b$ yazarız.
 
 ::: proposition prop:snf-minors (Minörlerden Smith normal biçimi)
 $A$, $R$ üzerinde $n \times k$ boyutlu bir matris olsun.
@@ -69,16 +69,16 @@ $A$, $R$ üzerinde $n \times k$ boyutlu bir matris olsun.
 1. $P$ ve $Q$ tersinir ise her $j$ için $\Delta_j(PAQ) \sim \Delta_j(A)$ olur.
 2. $A$, $d_1, \dots, d_r \neq 0$ olan Smith normal biçimindeki $D = \operatorname{diag}(d_1, \dots, d_r, 0, \dots, 0)$ matrisine denk ise $j \leq r$ için $d_1 d_2 \cdots d_j \sim \Delta_j(A)$ olur ve $j > r$ için $\Delta_j(A) = 0$ olur.
 
-Yani $r$ rankı ve $d_1, \dots, d_r$ köşegen elemanları, tersinir elemanlara kadar $A$ tarafından belirlenir.
+Yani $r$ rankı ve $d_1, \dots, d_r$ köşegen elemanları, tersinir elemanlar farkıyla $A$ tarafından belirlenir.
 :::
 
 ::: proof
-1. madde. $PA$'nın her satırı, $A$'nın satırlarının $R$ içindeki katsayılarla bir bileşimidir. $PA$'nın bir $j \times j$ minörünü alın ve satırlarının her birini böyle bir bileşim olarak yazın. Determinant her satırda doğrusaldır, dolayısıyla minör, satırları $A$'nın seçilen $j$ sütuna kısıtlanmış satırları olan determinantların bir bileşimidir. Bunların her biri, bir satır tekrar ettiğinde $0$'dır, aksi hâlde işarete kadar $A$'nın bir $j \times j$ minörüdür. Yani $\Delta_j(A)$, $PA$'nın her $j \times j$ minörünü böler ve $\Delta_j(A) \mid \Delta_j(PA)$ olur. $A = P^{-1}(PA)$ olduğu için ayrıca $\Delta_j(PA) \mid \Delta_j(A)$ olur ve ikisi ilişkilidir. Aynı argüman sütunlarla $\Delta_j(AQ) \sim \Delta_j(A)$ verir.
+1. madde. $PA$'nın her satırı, $A$'nın satırlarının $R$ içindeki katsayılarla bir bileşimidir. $PA$'nın bir $j \times j$ minörünü alın ve satırlarının her birini böyle bir bileşim olarak yazın. Determinant her satırda doğrusaldır, dolayısıyla minör, satırları $A$'nın seçilen $j$ sütuna kısıtlanmış satırları olan determinantların bir bileşimidir. Bunların her biri, bir satır tekrar ettiğinde $0$'dır, aksi hâlde işaret farkıyla $A$'nın bir $j \times j$ minörüdür. Yani $\Delta_j(A)$, $PA$'nın her $j \times j$ minörünü böler ve $\Delta_j(A) \mid \Delta_j(PA)$ olur. $A = P^{-1}(PA)$ olduğu için ayrıca $\Delta_j(PA) \mid \Delta_j(A)$ olur ve ikisi ilişkilidir. Aynı argüman sütunlarla $\Delta_j(AQ) \sim \Delta_j(A)$ verir.
 
 2. madde. 1. madde gereğince $\Delta_j(A) \sim \Delta_j(D)$ olur. $D$'nin bir $j \times j$ minörü, satırları ve sütunları aynı $i_1 < \dots < i_j$ indisleri değilse $0$'dır ve bu indisler olduğunda $d_{i_1} \cdots d_{i_j}$ olur. $j > r$ için böyle bir çarpım bir sıfır eleman içerir. $j \leq r$ için, her $l$ için $d_l \mid d_{i_l}$ olduğundan böyle her çarpım, kendisi de bir minör olan $d_1 \cdots d_j$'nin katıdır. Yani $\Delta_j(D) \sim d_1 \cdots d_j$ olur. O zaman $r$, $\Delta_j(A) \neq 0$ olan en büyük $j$'dir, $d_1 \sim \Delta_1(A)$ olur ve $R$ bir bölge olduğu için $2 \leq j \leq r$ için $d_j \sim \Delta_j(A)/\Delta_{j-1}(A)$ olur.
 :::
 
-Dolayısıyla bir matrisin Smith normal biçimi tersinir elemanlara kadar tektir. $d_i$'leri $\mathbb{Z}$ üzerinde pozitif ya da $F[x]$ üzerinde monik yaptığımızda tamamen tektir. $d_1, \dots, d_r$'ye *$A$ matrisinin değişmez çarpanları* deriz. @fig:snf-minors, @fig:snf-opening matrisi için hesabı gösteriyor. Minörler biçimi hiç satır işlemi yapmadan verir ama bir matrisin çok sayıda minörü vardır, bu yüzden bu bir yöntemden çok bir kontroldür.
+Dolayısıyla bir matrisin Smith normal biçimi tersinir elemanlar farkıyla tektir. $d_i$'leri $\mathbb{Z}$ üzerinde pozitif ya da $F[x]$ üzerinde monik yaptığımızda tamamen tektir. $d_1, \dots, d_r$'ye *$A$ matrisinin değişmez çarpanları* deriz. @fig:snf-minors, @fig:snf-opening matrisi için hesabı gösteriyor. Minörler biçimi hiç satır işlemi yapmadan verir ama bir matrisin çok sayıda minörü vardır, bu yüzden bu bir yöntemden çok bir kontroldür.
 
 ::: figure fig:snf-minors {fig=a4-snf-minors width=0.95}
 @fig:snf-opening içindeki $A$ matrisinin Smith normal biçiminin minörlerinden bulunması. Solda: en büyük ortak böleni $\Delta_1 = 1$ olan dokuz eleman. Ortada: en büyük ortak böleni $\Delta_2 = 2$ olan dokuz $2 \times 2$ minör. Sağda: determinant $-24$, yani $\Delta_3 = 24$. Aşağıda: $d_1 = 1$, $d_2 = 2/1 = 2$ ve $d_3 = 24/2 = 12$ oranları.

@@ -63,7 +63,7 @@ $L_n$ bir doğru olsun. Uçları $L_n$ üzerinde olmayan bir doğru parçasını
 :::
 
 ::: exercise exr:hyb-lobachevsky-unit {level=4 source=lobachevsky1840}
-$\Pi$'nin $(0, \infty)$ aralığından $(0, \pi / 2)$ aralığına giden azalan bir bire bir örten fonksiyon olduğunu ve $\tan(\Pi(d_1 + d_2) / 2) = \tan(\Pi(d_1) / 2) \tan(\Pi(d_2) / 2)$ olduğunu gösterin. Lobaçevski $\tan(\Pi(x) / 2) = a^{-x}$ yazdı. Uzunluk birimi bizim birimlerimizin $k$ katı olduğunda $a$'yı bulun.
+$\Pi$'nin $(0, \infty)$ aralığından $(0, \pi / 2)$ aralığına giden azalan bir birebir örten fonksiyon olduğunu ve $\tan(\Pi(d_1 + d_2) / 2) = \tan(\Pi(d_1) / 2) \tan(\Pi(d_2) / 2)$ olduğunu gösterin. Lobaçevski $\tan(\Pi(x) / 2) = a^{-x}$ yazdı. Uzunluk birimi bizim birimlerimizin $k$ katı olduğunda $a$'yı bulun.
 :::
 
 ::: exercise exr:hyb-circle-length {level=4 source=bolyai1832}

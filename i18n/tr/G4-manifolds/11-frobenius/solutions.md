@@ -89,7 +89,7 @@ $\mathcal{D}$ içindeki $X$, $Y$ için @eq:dfm-invariant-formula, $d\theta^a(X, 
 :::
 
 ::: solution exr:frb-leaf-space
-1. $\alpha = a/b$ en sade biçimde olsun. $h(u, v) = bv - au$ fonksiyonu $2\pi$ modülünde tanımlıdır ve yapraklar üzerinde sabittir. $a$ ile $b$ ortak çarpan içermediğinden her seviye kümesi tek bir kapalı eğridir, yani tek bir yapraktır. İndüklenen $T^2/\mathcal{D} \to S^1$ dönüşümü sürekli bir bire bir örten dönüşümdür. $h$ bir batırma olduğundan açık bir dönüşümdür. Dolayısıyla bir homeomorfizmadır.
+1. $\alpha = a/b$ en sade biçimde olsun. $h(u, v) = bv - au$ fonksiyonu $2\pi$ modülünde tanımlıdır ve yapraklar üzerinde sabittir. $a$ ile $b$ ortak çarpan içermediğinden her seviye kümesi tek bir kapalı eğridir, yani tek bir yapraktır. İndüklenen $T^2/\mathcal{D} \to S^1$ dönüşümü sürekli bir birebir örten dönüşümdür. $h$ bir batırma olduğundan açık bir dönüşümdür. Dolayısıyla bir homeomorfizmadır.
 2. $U \subseteq T^2/\mathcal{D}$ açık ve boş olmayan bir küme olsun. Ters görüntüsü açık, boş olmayan ve yaprakların birleşimidir. Tümleyeni $C$ kapalıdır ve yaprakların birleşimidir. $C$ boş olmasaydı bir yaprak içerirdi, bu yaprak yoğun olduğundan $C = T^2$ ve $U$ boş olurdu. Yani $C = \emptyset$ ve $U$ bütün uzaydır.
 3. Böyle bir fonksiyon süreklidir ve yoğun bir yaprak üzerinde sabittir, bu yüzden sabittir.
 :::
@@ -107,7 +107,7 @@ $\mathcal{D}$ içindeki $X$, $Y$ için @eq:dfm-invariant-formula, $d\theta^a(X, 
 :::
 
 ::: solution exr:frb-reeb1952
-1. $c$ sabitli yaprak, açık dairenin $(x, y) \mapsto \big( x, y, 1/(1 - r^2) + c \bmod 1 \big)$ dönüşümü altındaki görüntüsüdür. Bu dönüşüm bire bir bir daldırmadır, çünkü bir grafiğin ardından gelen $\mathbb{R} \to S^1$ örtüsüdür ve bu örtü grafik üzerinde bire birdir. Herhangi bir ışın boyunca $r \to 1$ iken yükseklik, $1$ modülünde her değeri sonsuz kez alır, bu yüzden sınır simidinin her noktası yaprağın noktalarının limitidir.
+1. $c$ sabitli yaprak, açık dairenin $(x, y) \mapsto \big( x, y, 1/(1 - r^2) + c \bmod 1 \big)$ dönüşümü altındaki görüntüsüdür. Bu dönüşüm birebir bir daldırmadır, çünkü bir grafiğin ardından gelen $\mathbb{R} \to S^1$ örtüsüdür ve bu örtü grafik üzerinde birebirdir. Herhangi bir ışın boyunca $r \to 1$ iken yükseklik, $1$ modülünde her değeri sonsuz kez alır, bu yüzden sınır simidinin her noktası yaprağın noktalarının limitidir.
 2. $(x_0, 0, 0)$ noktasından geçen yaprakta $c = -1/(1 - x_0^2)$. Yaprak bir sonraki kez $1/(1 - x_1^2) = 1/(1 - x_0^2) + 1$ olan yayı keser, yani $x_1 = 1/\sqrt{2 - x_0^2}$. $(1 - x_0^2)^2 > 0$ olduğundan $x_1 > x_0$ ve dönüşler $1$'e artarak yaklaşır: yaprak simide doğru spiral çizer.
 3. Simidin temel grubu $\mathbb{Z}^2$'dir ve sonsuzdur, bu yüzden teorem uygulanmaz. Gerçekten de yakındaki yapraklar düzlemlerdir ve kompakt değildir.
 :::
@@ -120,7 +120,7 @@ $\mathcal{D}$ içindeki $X$, $Y$ için @eq:dfm-invariant-formula, $d\theta^a(X, 
 
 ::: solution exr:frb-compute-surface
 1. Her parçada $200$ adımla iki sıra, $0.25$ adımlı ızgarada $e^{ab}$ ile yaklaşık $10^{-11}$ içinde uyuşur. Adım sayısı iki katına çıktığında hata, yuvarlama baskın olana kadar, dördüncü mertebeden bir yöntemde olduğu gibi yaklaşık $16$ kat düşer.
-2. `SolveXY` $0$, `SolveYX` $ab$ verir; yuvarlama hatası dışında bu değerler kesindir, çünkü eğimler zamanın düşük dereceli polinomlarıdır. Fark $-ab$ ve $0$ noktasındaki kusur $1$'dir.
+2. `SolveXY` $0$, `SolveYX` $ab$ verir; yuvarlama hatası farkıyla bu değerler kesindir, çünkü eğimler zamanın düşük dereceli polinomlarıdır. Fark $-ab$ ve $0$ noktasındaki kusur $1$'dir.
 3. Önce $x$ boyunca $u(a, 0) = u_0 e^a$ ve sonra $u(a, b) = u_0 e^a + ab$. Önce $y$ boyunca $u(0, b) = u_0$ ve sonra $u(a, b) = u_0 e^a$. Fark $ab$'dir. Kusur $x - 1$'dir ve $0$'da $-1$'dir, bu yüzden fark, $-ab$ çarpı kusurdur.
 :::
 

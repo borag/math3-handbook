@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Augustin-Louis Cauchy, 1821 tarihli Cours d'analyse adlı kitabında sürekli fonksiyonlardan oluşan yakınsak bir serinin toplamının sürekli olduğunu ileri sürdü [@bradley2009]. Niels Henrik Abel 1826'da, Fourier'nin çalışmasındaki bir sinüs serisinin toplamı sıçradığı için bu serinin bir karşı örnek olduğunu belirtti. Bradley ve Sandifer, çeviriye yazdıkları notlarda teoremi ve bu itirazı ele alır [@bradley2009]. Eksik olan varsayım düzgün yakınsaklıktır. Karl Weierstrass bunu inceledi ve 1856'dan başlayarak Berlin'deki derslerinde standart bir araç hâline getirdi [@oconnor1998w]; M-testi onun adını taşır.
 
-Ulisse Dini, @prop:fs-dini ile verilen teoremi, gerçek değişkenli fonksiyonlar kuramının temellerine dair 1878 tarihli kitabında ispatladı [@oconnor2000u].
+Ulisse Dini, @prop:fs-dini ile verilen teoremi, gerçek değişkenli fonksiyonlar teorisinin temellerine dair 1878 tarihli kitabında ispatladı [@oconnor2000u].
 
 Weierstrass, türevi olmayan sürekli fonksiyonunu 1872'de Berlin Akademisi'ne sundu. Paul du Bois-Reymond onu 1875'te yayımladı [@duboisreymond1875]. Weierstrass, $b$'nin tek tam sayı olmasını ve $ab > 1 + 3\pi/2$ olmasını gerektiriyordu; G. H. Hardy 1916'da $0 < a < 1$ ve $ab \ge 1$ koşullarının yeterli olduğunu ispatladı [@hardy1916]. Teiji Takagi, @sec:fs-nowhere-differentiable içindeki daha basit fonksiyonu 1903'te yayımladı ve fonksiyon sonraki yıllarda birkaç kez yeniden bulundu; Allaart ve Kawamura onun tarihçesini ve özelliklerini derler [@allaart2012].
 

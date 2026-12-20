@@ -51,10 +51,10 @@ Açık bir $I$ aralığında monoton bir fonksiyonun en fazla sayılabilir çokl
 ::: proof
 $f$ artan olsun; azalan bir $f$ için $-f$ kullanın. @prop:cont-monotone-one-sided gereğince her $a$ süreksizliği bir sıçramadır, bu yüzden $J_a = (f(a^-), f(a^+))$ açık aralığı boş değildir. @thm:reals-rationals-dense ile $J_a$ içinde bir $r(a)$ rasyonel sayısı seçebiliriz. $a < b$ olan iki süreksizlik için $a < c < b$ olan bir $c$ noktası alın; o zaman
 $$ f(a^+) \le f(c) \le f(b^-) , $$
-yani $J_a$ içindeki her nokta $J_b$ içindeki her noktadan küçüktür. Aralıklar ayrıktır ve bu yüzden $r(a) \ne r(b)$ olur. $a \mapsto r(a)$ fonksiyonu, süreksizlikler kümesinden $\mathbb{Q}$'ya bire birdir. Rasyonel sayılar sayılabilirdir (F1, Bölüm 10) ve bu yüzden süreksizlikler kümesi sayılabilirdir.
+yani $J_a$ içindeki her nokta $J_b$ içindeki her noktadan küçüktür. Aralıklar ayrıktır ve bu yüzden $r(a) \ne r(b)$ olur. $a \mapsto r(a)$ fonksiyonu, süreksizlikler kümesinden $\mathbb{Q}$'ya birebirdir. Rasyonel sayılar sayılabilirdir (F1, Bölüm 10) ve bu yüzden süreksizlikler kümesi sayılabilirdir.
 :::
 
-İspat süreksizliklerin bir listesini vermez, yalnızca $\mathbb{Q}$ kümesine bire bir bir fonksiyon verir. @exr:cont-monotone-jumps, büyük sıçramaları sayan ikinci bir ispat verir.
+İspat süreksizliklerin bir listesini vermez, yalnızca $\mathbb{Q}$ kümesine birebir bir fonksiyon verir. @exr:cont-monotone-jumps, büyük sıçramaları sayan ikinci bir ispat verir.
 
 ::: pitfall pit:cont-jump-needs-both-limits
 $a$ noktasında süreksiz olan bir fonksiyonun orada her zaman bir sıçraması yoktur. “Sıçrama” sözcüğü için iki tek yönlü limitin de var olması gerekir. 0 noktasında hangi değeri alırsa alsın $\sin(1/x)$ fonksiyonunun 0 noktasında sıçraması yoktur, $1/x$ fonksiyonunun da yoktur. Monoton fonksiyonlarla ilgili önerme tam da bu durumları dışladığı için yararlıdır.

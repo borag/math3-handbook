@@ -55,7 +55,7 @@ $$
 $\phi$ tabanında logaritma alın: $h < \log_\phi(n + 2) + \log_\phi \sqrt5 - 3$. Burada $\log_\phi x = \log_2 x / \log_2 \phi$ ve $1/\log_2 \phi = 1.44042\ldots$, ayrıca $\log_\phi \sqrt5 - 3 = -1.32772\ldots$. Bu da sınırı verir.
 :::
 
-Sınır gerçeğe yakındır: @fig:dst-avl-fibonacci içindeki ağaçların yüksekliği $h$ ve düğüm sayısı $F_{h+3} - 1$'dir. Yani bir AVL ağacı mükemmel bir ağaçtan yaklaşık yüzde 44 daha yüksek olabilir, ama daha fazla değil. Search, Min ve Successor işlemleri $O(\log n)$ adım tutar.
+Sınır gerçeğe yakındır: @fig:dst-avl-fibonacci içindeki ağaçların yüksekliği $h$ ve düğüm sayısı $F_{h+3} - 1$'dir. Yani bir AVL ağacı mükemmel bir ağaçtan yaklaşık $\%44$ daha yüksek olabilir, ama daha fazla değil. Search, Min ve Successor işlemleri $O(\log n)$ adım tutar.
 
 ## Ekleme
 

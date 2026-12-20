@@ -41,7 +41,7 @@ Ters silme algoritması ayrıtları en ağırdan başlayarak alır ve kalan çiz
 :::
 
 ::: exercise exr:grd-ternary-huffman {level=3}
-Üçlü bir kod $0, 1, 2$ rakamlarını kullanır. Sıklığı 0 olan harfler eklenerek $n$ tek yapıldıktan sonra, optimal bir üçlü önek kodunun her iç düğümün üç çocuğu olduğu dolu bir ağaca sahip olduğunu gösterin. @alg:grd-huffman algoritmasını her seferinde üç ağacı birleştirecek biçimde genişletin ve @thm:grd-huffman teoreminin izinden giderek onun optimal olduğunu ispatlayın. $n = 4$ için fazladan harf olmadan ne bozulur?
+Üçlü bir kod $0, 1, 2$ basamaklarını kullanır. Sıklığı 0 olan harfler eklenerek $n$ tek yapıldıktan sonra, optimal bir üçlü önek kodunun her iç düğümün üç çocuğu olduğu dolu bir ağaca sahip olduğunu gösterin. @alg:grd-huffman algoritmasını her seferinde üç ağacı birleştirecek biçimde genişletin ve @thm:grd-huffman teoreminin izinden giderek onun optimal olduğunu ispatlayın. $n = 4$ için fazladan harf olmadan ne bozulur?
 :::
 
 ::: exercise exr:grd-any-weights {level=3}
@@ -62,7 +62,7 @@ $n = 2^k$ için, @alg:grd-boruvka algoritmasının tam $k$ evreye ihtiyaç duydu
 :::
 
 ::: exercise exr:grd-huffman-paper {level=4 source=huffman1952}
-Huffman [@huffman1952] iletileri olasılık sırasına göre yazar ve optimal bir kodun koşullarını bir kurallar listesi olarak verir. Bu kuralları okuyun ve her kuralı @lem:grd-siblings ya da @thm:grd-huffman içindeki bir adımla eşleştirin. Sonra onun $D$ rakamlı kodları ele alışını izleyin ve bunu @exr:grd-ternary-huffman alıştırmasındaki durumda kontrol edin.
+Huffman [@huffman1952] iletileri olasılık sırasına göre yazar ve optimal bir kodun koşullarını bir kurallar listesi olarak verir. Bu kuralları okuyun ve her kuralı @lem:grd-siblings ya da @thm:grd-huffman içindeki bir adımla eşleştirin. Sonra onun $D$ basamaklı kodları ele alışını izleyin ve bunu @exr:grd-ternary-huffman alıştırmasındaki durumda kontrol edin.
 :::
 
 ::: exercise exr:grd-edmonds-paper {level=4 source=edmonds1971}

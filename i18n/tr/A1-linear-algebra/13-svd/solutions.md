@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:svd-picture
-1. $10 \cdot 257 = 2570$ sayı, $128^2 = 16384$'ün yaklaşık %15.7'si.
+1. $10 \cdot 257 = 2570$ sayı, $128^2 = 16384$'ün yaklaşık $\%15.7$'si.
 2. Resim tamamen siyah değilse rank 1'dir. O zaman $A_1 = A$ olur ve hata 0'dır.
 3. Bütün elemanlar pozitif ve birbirine yakın büyüklüktedir, bu yüzden $A$, bütün elemanları ortalama gri değere eşit olan rankı bir matrise yakındır. $\mathbf{x} = \mathbf{y} = (1, \dots, 1)/\sqrt{128}$ için $\sigma_1 \ge \mathbf{y}^{\mathsf T}A\mathbf{x}$ olur ve bu, ortalamanın 128 katıdır. $\lVert A \rVert_F$ ise elemanların karesel ortalamasının 128 katıdır. Elemanlar az değiştiğinde ikisi birbirine yakındır.
 :::

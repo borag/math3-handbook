@@ -44,7 +44,7 @@ Küçük bir sözcük kümesi bir ispatın mantığını taşır. Her birini ken
 | o zaman, yani, dolayısıyla, bu yüzden | önceki söylenenlerin bir sonucunu belirtmek | Dolayısıyla $p \mid 1$. |
 | çünkü, ... gereğince | bir adımın gerekçesini vermek | @thm:strong-induction gereğince ... |
 | vardır, seçelim | bir varlık önermesini kullanmak | $n = 2k + 1$ olan bir $k$ seçelim. |
-| göstermek yeterlidir | hedefi daha güçlü bir hedefle değiştirmek | $f$'nin bire bir olduğunu göstermek yeterlidir. |
+| göstermek yeterlidir | hedefi daha güçlü bir hedefle değiştirmek | $f$'nin birebir olduğunu göstermek yeterlidir. |
 | bu, ... ile çelişir | çelişkiyle ispatı bitirmek | Bu, $b$'nin seçimiyle çelişir. |
 
 Bir adımın kolay olduğunu okuyucuya söyleyen sözcüklerden kaçının. Bir adım kolaysa okuyucu onu böyle bir sözcük olmadan görür. Zorsa sözcük yardımcı olmaz ve adımı zor bulan okuyucu kendini kaybolmuş hisseder. Her cümleye “elimizde var” ile başlamaktan da kaçının: bu, olgunun varsayıldığını, ispatlandığını veya ispatlanmak üzere olduğunu gizler.

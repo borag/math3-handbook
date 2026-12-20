@@ -16,7 +16,7 @@ Kaplansky, hangi değişmeli halkaların her matrisin köşegen biçime indirgen
 
 ## Buradan nereye
 
-Bölüm 10, yapı teoremini $R = F[x]$ halkasına ve $xI - A$ ile sunulan $V_A$ modülüne uygular. Değişmez çarpanlar rasyonel kanonik biçimi verir, elemanter bölenler ise A2'deki Jordan biçimini verir. Bölüm 11, esas idealleri sonlu üreteçli ideallerle değiştirir. Orada sonlu üreteçli modüllerin alt modülleri hâlâ sonlu üreteçlidir ama serbest olmak zorunda değildir. A6 Modüller, idealleri esas olmak zorunda olmayan Dedekind bölgeleri üzerindeki modülleri inceler ve orada yapı teoremi yeni bir biçim alır. T2 Cebirsel Sayılar Teorisi, sayı cisimlerindeki kafesler için, örneğin tam sayılar halkası içindeki bir ideal için, uyumlu tabanları kullanır.
+Bölüm 10, yapı teoremini $R = F[x]$ halkasına ve $xI - A$ ile sunulan $V_A$ modülüne uygular. Değişmez çarpanlar rasyonel kanonik biçimi verir, elemanter bölenler ise A2'deki Jordan biçimini verir. Bölüm 11, esas idealleri sonlu üreteçli ideallerle değiştirir. Orada sonlu üreteçli modüllerin alt modülleri hâlâ sonlu üreteçlidir ama serbest olmak zorunda değildir. A6 Modüller, idealleri esas olmak zorunda olmayan Dedekind bölgeleri üzerindeki modülleri inceler ve orada yapı teoremi yeni bir biçim alır. T2 Cebirsel Sayı Teorisi, sayı cisimlerindeki kafesler için, örneğin tam sayılar halkası içindeki bir ideal için, uyumlu tabanları kullanır.
 
 ## Başka kitaplar
 

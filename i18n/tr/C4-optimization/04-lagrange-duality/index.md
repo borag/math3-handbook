@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bölüm 3 şu problemle bitmişti:
 $$ \text{minimize edin: } x^2 + 1 \quad \text{kısıtlar:} \quad (x - 2)(x - 4) \le 0 , $$ {#eq:ldual-running}
-ve bu problemin olurlu kümesi $[2, 4]$ aralığıdır. Minimum, $x^* = 2$ noktasında $p^* = 5$'tir. İşte $5$ sayısını olurlu küme üzerinde hiç arama yapmadan bulmanın ikinci bir yolu. Kısıt için bir $\lambda \ge 0$ fiyatı sabitleyin ve $x^2 + 1 + \lambda (x - 2)(x - 4)$ ifadesini bütün gerçel $x$ üzerinde minimize edin. Her olurlu $x$ için eklenen terim en çok $0$'dır, bu yüzden bulunan minimum $p^*$ için bir alt sınırdır. $\lambda = 1$ için fonksiyon $2x^2 - 6x + 9$ olur ve minimumu $x = \frac32$ noktasında $\frac92$'dir. Demek ki $\frac32$ noktası olurlu olmadığı hâlde $p^* \ge 4.5$ olur.
+ve bu problemin olurlu kümesi $[2, 4]$ aralığıdır. Minimum, $x^* = 2$ noktasında $p^* = 5$'tir. İşte $5$ sayısını olurlu küme üzerinde hiç arama yapmadan bulmanın ikinci bir yolu. Kısıt için bir $\lambda \ge 0$ fiyatı sabitleyin ve $x^2 + 1 + \lambda (x - 2)(x - 4)$ ifadesini bütün gerçek $x$ üzerinde minimize edin. Her olurlu $x$ için eklenen terim en çok $0$'dır, bu yüzden bulunan minimum $p^*$ için bir alt sınırdır. $\lambda = 1$ için fonksiyon $2x^2 - 6x + 9$ olur ve minimumu $x = \frac32$ noktasında $\frac92$'dir. Demek ki $\frac32$ noktası olurlu olmadığı hâlde $p^* \ge 4.5$ olur.
 
 Her fiyat bir sınır verir ve en iyi sınır en iyi fiyattan gelir. $x$ üzerindeki minimum şudur:
 $$ q(\lambda) = \frac{1 + 9\lambda - \lambda^2}{1 + \lambda} , $$

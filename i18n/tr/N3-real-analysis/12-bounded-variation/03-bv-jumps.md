@@ -68,7 +68,7 @@ $Tc = c$ olan tek bir $c \in F$ vardır. Bu fonksiyonun özellikleri şunlardır
 
 1. $c$ fonksiyonu artan ve süreklidir; $c(0) = 0$ ve $c(1) = 1$'dir.
 2. Her $n$ için $[0, 1] \setminus C_n$ kümesinin her aralığında sabittir.
-3. $a_k \in \{0, 2\}$ rakamlarıyla $x = \sum_{k \ge 1} a_k 3^{-k}$ için $c(x) = \sum_{k \ge 1} (a_k / 2) \, 2^{-k}$ olur. Yani $c$, Cantor kümesini $[0, 1]$ üzerine götürür.
+3. $a_k \in \{0, 2\}$ basamaklarıyla $x = \sum_{k \ge 1} a_k 3^{-k}$ için $c(x) = \sum_{k \ge 1} (a_k / 2) \, 2^{-k}$ olur. Yani $c$, Cantor kümesini $[0, 1]$ üzerine götürür.
 :::
 
 ::: proof
@@ -76,9 +76,9 @@ $g, h \in F$ için @eq:bv-cantor-equation içindeki her durum $|Tg(x) - Th(x)| \
 
 Madde 2 için $[0, 1] \setminus C_1 = (\frac13, \frac23)$ olur ve orada $c = \frac12$'dir. @eq:cpt-cantor-step gereğince $[0, 1] \setminus C_{n+1}$ kümesinin $(\frac13, \frac23)$ dışındaki her aralığı, $[0, 1] \setminus C_n$ kümesinin bir $I$ aralığı için $\frac13 I$ ya da $\frac23 + \frac13 I$ biçimindedir. $\frac13 I$ üzerinde $c(x) = \frac12 c(3x)$ ve $3x \in I$ olur; bu, tümevarım varsayımı gereğince sabittir. Aynısı $\frac23 + \frac13 I$ üzerinde de geçerlidir.
 
-Madde 3 için $x = \sum a_k 3^{-k}$ olsun, rakamlar $\{0, 2\}$ içinde olsun ve $x_m = \sum_{k \ge 1} a_{m+k} 3^{-k}$, rakamları $m$ basamak kaydırılmış sayı olsun. $a_1 = 0$ ise $x \le \frac13$ ve $c(x) = \frac12 c(x_1)$ olur. $a_1 = 2$ ise $x \ge \frac23$ ve $c(x) = \frac12 + \frac12 c(x_1)$ olur. Her iki durumda da $c(x) = \frac{a_1}{2} \cdot \frac12 + \frac12 c(x_1)$ olur ve $m$ adım sonunda şu eşitlik çıkar:
+Madde 3 için $x = \sum a_k 3^{-k}$ olsun, basamaklar $\{0, 2\}$ içinde olsun ve $x_m = \sum_{k \ge 1} a_{m+k} 3^{-k}$, basamakları $m$ basamak kaydırılmış sayı olsun. $a_1 = 0$ ise $x \le \frac13$ ve $c(x) = \frac12 c(x_1)$ olur. $a_1 = 2$ ise $x \ge \frac23$ ve $c(x) = \frac12 + \frac12 c(x_1)$ olur. Her iki durumda da $c(x) = \frac{a_1}{2} \cdot \frac12 + \frac12 c(x_1)$ olur ve $m$ adım sonunda şu eşitlik çıkar:
 $$ c(x) = \sum_{k = 1}^{m} \frac{a_k}{2} \, 2^{-k} + 2^{-m} c(x_m) . $$
-$0 \le c(x_m) \le 1$ olduğundan son terim $0$'a yakınsar. $[0, 1]$ içindeki her sayının $\sum b_k 2^{-k}$ biçiminde bir ikilik yazılışı vardır ve $a_k = 2 b_k$ rakamları, $c(x) = \sum b_k 2^{-k}$ olan bir Cantor kümesi noktası verir.
+$0 \le c(x_m) \le 1$ olduğundan son terim $0$'a yakınsar. $[0, 1]$ içindeki her sayının $\sum b_k 2^{-k}$ biçiminde bir ikilik yazılışı vardır ve $a_k = 2 b_k$ basamakları, $c(x) = \sum b_k 2^{-k}$ olan bir Cantor kümesi noktası verir.
 :::
 
 $c$ fonksiyonuna **Cantor fonksiyonu** (Cantor function) denir (@fig:bv-cantor-function). $0$'dan $1$'e artar, bu yüzden $V_0^1(c) = 1$ olur; hiç sıçraması yoktur, bu yüzden sıçrama fonksiyonu $0$'dır. Türevi çıkarılan her aralıkta $0$'dır ve çıkarılan aralıkların toplam uzunluğu $\sum_{n \ge 0} 2^n / 3^{n+1} = 1$ eder. Yani hiçbir aralık içermeyen ve uzunluğu $0$ olan bir kümenin dışında $c' = 0$ olur, ama $c$ sabit değildir. Analizin temel teoremindeki $c(x) = \int_0^x c'(t) \, dt$ formülü $c$ için bozulur. Bölüm 13, “uzunluğu $0$” sözlerini kesin hâle getirir.

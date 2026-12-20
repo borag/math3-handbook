@@ -38,7 +38,7 @@ dönüşümü bir izomorfizmadır. $G$'nin her elemanı, $h \in H$ ve $k \in K$ 
 ::: proof
 $f$ dönüşümü bir homomorfizmadır. @lem:sdp-commute gereğince $k_1$'i $h_2$'nin yanından geçirebiliriz:
 $$ f(h_1, k_1) f(h_2, k_2) = h_1 k_1 h_2 k_2 = h_1 h_2 k_1 k_2 = f(h_1 h_2, k_1 k_2) . $$
-$HK = G$ olduğu için dönüşüm örtendir. Çekirdeği, $hk = e$ olan ikililerin kümesidir, yani $h = k^{-1}$. Böyle bir eleman $H \cap K = \{e\}$ içinde yer alır, dolayısıyla $h = k = e$ olur ve $f$ bire birdir. Bire bir örten bir homomorfizma bir izomorfizmadır. Çarpanların tekliği, $f$'nin bire bir olmasıdır.
+$HK = G$ olduğu için dönüşüm örtendir. Çekirdeği, $hk = e$ olan ikililerin kümesidir, yani $h = k^{-1}$. Böyle bir eleman $H \cap K = \{e\}$ içinde yer alır, dolayısıyla $h = k = e$ olur ve $f$ birebirdir. Birebir örten bir homomorfizma bir izomorfizmadır. Çarpanların tekliği, $f$'nin birebir olmasıdır.
 :::
 
 Sonlu gruplarda üçüncü koşulun yerine bir sayım koyabiliriz. $H$ ve $K$ normal ve $H \cap K = \{e\}$ ise, çarpım formülü (@prop:cos-product-formula) gereğince $|HK| = |H| \cdot |K|$ olur. Yani ancak ve ancak $|H| \cdot |K| = |G|$ ise $HK = G$ olur.

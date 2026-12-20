@@ -20,7 +20,7 @@ Bu bölümdeki kişilerin zaman çizgisi. Elealı Zenon MÖ 490 dolaylarında do
 
 ## Başka kitaplar
 
-Abbott, analiz kitabına bu bölümün sorularıyla başlar ve bir serinin toplamını burada olduğu gibi kısmi toplamlarıyla tanımlar [@abbott2015]. Knopp'un klasik kitabı, çok sayıda test ve örnekle sonsuz serilerin tam bir kuramını verir [@knopp1990]. Havil, harmonik serinin ve $0.5772$ sabitinin hikâyesini anlatır [@havil2003].
+Abbott, analiz kitabına bu bölümün sorularıyla başlar ve bir serinin toplamını burada olduğu gibi kısmi toplamlarıyla tanımlar [@abbott2015]. Knopp'un klasik kitabı, çok sayıda test ve örnekle sonsuz serilerin tam bir teorisini verir [@knopp1990]. Havil, harmonik serinin ve $0.5772$ sabitinin hikâyesini anlatır [@havil2003].
 
 ## Buradan nereye
 

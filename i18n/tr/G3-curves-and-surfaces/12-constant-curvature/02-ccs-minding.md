@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yerel bir izometri, Theorema Egregium (@thm:egr-theorema-egregium) gereğince Gauss eğriliğini korur. Bunun karşıtı genelde yanlıştır (@prop:egr-same-k-not-isometric), ama eğrilik sabit olduğunda doğrudur. Ferdinand Minding bunu 1839'da ispatladı [@minding1839] ve bu sonuca **Minding teoremi** (Minding's theorem) denir. Teoremi geodezik kutupsal koordinatlarla ispatlayacağız.
+Yerel bir izometri, Theorema Egregium (@thm:egr-theorema-egregium) gereğince Gauss eğriliğini korur. Bunun karşıtı genelde yanlıştır (@prop:egr-same-k-not-isometric), ama eğrilik sabit olduğunda doğrudur. Ferdinand Minding bunu 1839'da ispatladı [@minding1839] ve bu sonuca **Minding teoremi** (Minding's theorem) denir. Teoremi jeodezik kutupsal koordinatlarla ispatlayacağız.
 
 ## Kutupsal koordinatlarda metrik
 
-$p \in S$ olsun ve $\varepsilon > 0$ o kadar küçük olsun ki $\exp_p$, $T_pS$ içindeki $\varepsilon$ yarıçaplı açık $B_\varepsilon$ dairesini $S$'nin açık bir kümesi üzerine difeomorfizma olarak taşısın (@thm:geo-exp-diffeo). $T_pS$ için bir $\mathbf{e}_1, \mathbf{e}_2$ ortonormal tabanı, @def:geo-polar-coordinates tanımındaki geodezik kutupsal koordinatları verir:
+$p \in S$ olsun ve $\varepsilon > 0$ o kadar küçük olsun ki $\exp_p$, $T_pS$ içindeki $\varepsilon$ yarıçaplı açık $B_\varepsilon$ dairesini $S$'nin açık bir kümesi üzerine difeomorfizma olarak taşısın (@thm:geo-exp-diffeo). $T_pS$ için bir $\mathbf{e}_1, \mathbf{e}_2$ ortonormal tabanı, @def:geo-polar-coordinates tanımındaki jeodezik kutupsal koordinatları verir:
 $$ \mathbf{x}(\rho, \theta) = \exp_p(\rho\cos\theta\,\mathbf{e}_1 + \rho\sin\theta\,\mathbf{e}_2) , \qquad 0 < \rho < \varepsilon . $$
 Bu koordinatlarda $E = 1$ ve $F = 0$ olur ve @thm:geo-jacobi-polar gereğince $g = \sqrt{G}$ fonksiyonu şunu sağlar:
 $$ g_{\rho\rho} + K g = 0 , \qquad g \to 0 \ \text{ ve } \ g_\rho \to 1 \ \text{ olur, şu limitte: } \rho \to 0 . $$ {#eq:ccs-jacobi}
@@ -34,7 +34,7 @@ $\mathbf{e}_1, \mathbf{e}_2$, $T_pS$'nin bir ortonormal tabanı olsun ve $\bar{\
 
 $\bar S = S$ ve $\bar p = p$ alın. O zaman $L$, $T_pS$'nin herhangi bir dönmesi olabilir ve teorem, $p$'nin bir komşuluğunu $p$ etrafında döndüren bir izometri verir. $\bar p \ne p$ alırsanız teorem, $S$'nin küçük bir parçasını başka herhangi bir noktaya taşır. Yani sabit eğrilikli bir yüzeyde küçük bir şekil, uzunluklarında ve açılarında hiçbir değişiklik olmadan hareket edebilir ve dönebilir. Hermann von Helmholtz bu özelliğe *serbest hareketlilik* adını verdi. Üçgenlerin eşliğinin bu yüzeylerde düzlemdeki gibi işlemesinin nedeni budur. Karşıtı da doğrudur. Bağlantılı bir yüzeyin herhangi iki noktasının izometrik komşulukları varsa, Theorema Egregium gereğince $K$ herhangi iki noktada aynı değere sahiptir, yani $K$ sabittir.
 
-Teorem yereldir. Silindir ve düzlemin $K = 0$ değeri vardır, ama silindir kapalı geodezikler içerir, düzlem içermez. Bu yüzden izometrik değildirler. Teorem küçük parçaların izometrilerini verir ve sonraki örnek bunlardan bazılarını yazar.
+Teorem yereldir. Silindir ve düzlemin $K = 0$ değeri vardır, ama silindir kapalı jeodezikler içerir, düzlem içermez. Bu yüzden izometrik değildirler. Teorem küçük parçaların izometrilerini verir ve sonraki örnek bunlardan bazılarını yazar.
 
 ::: example ex:ccs-spindle (İğler ve şişkinlikler kürenin parçalarıdır)
 @sec:ccs-revolution kısmındaki iğ ve şişkinliğin $E = 1$, $F = 0$ ve $G = C^2\cos^2 s$ olan @eq:ccs-chart haritası vardır. $\boldsymbol{\sigma}(s, \lambda) = (\cos s\cos\lambda, \ \cos s\sin\lambda, \ \sin s)$, enlemi $s$ ve boylamı $\lambda$ olan birim küre olsun; bunda $E = 1$, $F = 0$ ve $G = \cos^2 s$ olur. $(s, \theta) \mapsto \boldsymbol{\sigma}(s, C\theta)$ dönüşümünde $d\lambda = C\,d\theta$ olduğundan, kürenin $ds^2 + \cos^2 s\,d\lambda^2$ metriğini $ds^2 + C^2\cos^2 s\,d\theta^2$ metriğine taşır. Bu yüzden dönel yüzeyden küreye giden ve $\mathbf{x}(s, \theta)$ noktasını $\boldsymbol{\sigma}(s, C\theta)$ noktasına gönderen dönüşüm, uzunluğu $2\pi$'den küçük bir aralıktaki $\theta$ için yerel bir izometridir. $C < 1$ olan bir iğ, açısı $2\pi C$ olan bir küresel ikigendir ve iki kenarı birleşecek biçimde bükülmüştür. $C > 1$ olan bir şişkinlik, $\lvert \sin s \rvert \le 1/C$ şeridinin, uzunluğu $2\pi C$ olan bir boylam aralığı üzerindeki parçasından gelir ve bu parça küreyi birden çok kez dolanır.
@@ -43,7 +43,7 @@ Teorem yereldir. Silindir ve düzlemin $K = 0$ değeri vardır, ama silindir kap
 Aynı fikir, düzlemin bir daire diliminden koniyi verir. @exr:ccs-minding-explicit ise $K = -1$ olan yüzeyleri, sonraki kısımdaki hiperbolik düzlemin parçaları olarak yazar.
 
 ::: check chk:ccs-minding
-1. Birim kürenin kuzey kutbundaki geodezik kutupsal koordinatlarda metriğini yazın ve @eq:ccs-polar-metric ile kontrol edin.
+1. Birim kürenin kuzey kutbundaki jeodezik kutupsal koordinatlarda metriğini yazın ve @eq:ccs-polar-metric ile kontrol edin.
 2. Yarıçapı $2$ olan kürenin hiçbir parçasının, birim kürenin bir parçası üzerine izometrisi neden yoktur?
-3. $S$ için $K = -1$ olsun. Küçük $\rho$ için $p$ etrafındaki $\rho$ yarıçaplı geodezik çemberin uzunluğu nedir?
+3. $S$ için $K = -1$ olsun. Küçük $\rho$ için $p$ etrafındaki $\rho$ yarıçaplı jeodezik çemberin uzunluğu nedir?
 :::

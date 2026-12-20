@@ -39,7 +39,7 @@ Köşeleri $v_0, v_1, v_2$ olan, $i < j$ için $v_i$'den $v_j$'ye giden $e_{ij}$
 
 *1 derecesi.* $x = a e_{01} + b e_{02} + c e_{12}$ olsun. O zaman $d_1(x) = -(a + b) v_0 + (a - c) v_1 + (b + c) v_2$ olur ve bu, ancak ve ancak $c = a$ ve $b = -a$ ise $0$'dır. Yani $\ker d_1 = \mathbb{Z} z$ olur. Çemberde $\operatorname{im} d_2 = 0$ ve $H_1 = \mathbb{Z} z \cong \mathbb{Z}$ olur. Üçgende $d_2(f) = z$ olduğundan $H_1 = 0$ olur.
 
-*2 derecesi.* Üçgende $d_2$ bire birdir, bu yüzden $H_2 = \ker d_2 = 0$ olur.
+*2 derecesi.* Üçgende $d_2$ birebirdir, bu yüzden $H_2 = \ker d_2 = 0$ olur.
 :::
 
 Çemberin $H_1$ grubunun üreteci, çemberin çevresini dolaşan ilmektir. Üçgeni doldurmak ilmeği bir sınır yapar ve sınıf yok olur. Homoloji delikleri böyle sayar ve G5 Cebirsel Topoloji bunun üzerine kurulur.
@@ -109,11 +109,11 @@ Bir $X$ kompleksi için $\bar X_k = X_k / \operatorname{im} d_{k+1}$ ve $Z_{k-1}
 
 Şimdi yılan lemmasını, satırları
 $$ \bar A_k \to \bar B_k \to \bar C_k \to 0 \quad \text{ve} \quad 0 \to Z_{k-1} A \to Z_{k-1} B \to Z_{k-1} C $$
-olan ve dikey dönüşümleri $\bar d_k$ olan diyagrama uygulayın. $f$ ve $g$ zincir dönüşümleri olduğu için kareler değişmelidir. Üst satır tamdır. $g_k$ örten olduğundan $\bar C_k$'ye giden dönüşüm örtendir. $g(b) \in \operatorname{im} d_{k+1}$ ise, yani $g(b) = d(g(b'))$ ise, $g(b - d b') = 0$ olur. Bu yüzden $b - d b' = f(a)$ olur ve $b$'nin sınıfı, $a$'nın sınıfının görüntüsüdür. Alt satır tamdır. $f$ bire birdir ve $b \in Z_{k-1} B$ için $g(b) = 0$ ise $b = f(a)$ olur ve $f(da) = d f(a) = 0$ olduğundan $da = 0$ ve $a \in Z_{k-1} A$ olur.
+olan ve dikey dönüşümleri $\bar d_k$ olan diyagrama uygulayın. $f$ ve $g$ zincir dönüşümleri olduğu için kareler değişmelidir. Üst satır tamdır. $g_k$ örten olduğundan $\bar C_k$'ye giden dönüşüm örtendir. $g(b) \in \operatorname{im} d_{k+1}$ ise, yani $g(b) = d(g(b'))$ ise, $g(b - d b') = 0$ olur. Bu yüzden $b - d b' = f(a)$ olur ve $b$'nin sınıfı, $a$'nın sınıfının görüntüsüdür. Alt satır tamdır. $f$ birebirdir ve $b \in Z_{k-1} B$ için $g(b) = 0$ ise $b = f(a)$ olur ve $f(da) = d f(a) = 0$ olduğundan $da = 0$ ve $a \in Z_{k-1} A$ olur.
 
 @thm:exsq-snake gereğince şu dizi tamdır:
 $$ H_k(A) \to H_k(B) \to H_k(C) \xrightarrow{\delta} H_{k-1}(A) \to H_{k-1}(B) \to H_{k-1}(C) $$
-Çekirdekler arasındaki ve eş çekirdekler arasındaki dönüşümler, $f$ ve $g$ tarafından doğurulan dönüşümlerdir. $k$ ve $k + 1$ için diziler üç terimde örtüşür ve birlikte @eq:exsq-long-exact dizisinin her yerinde tamlığı verir.
+Çekirdekler arasındaki ve koçekirdekler arasındaki dönüşümler, $f$ ve $g$ tarafından doğurulan dönüşümlerdir. $k$ ve $k + 1$ için diziler üç terimde örtüşür ve birlikte @eq:exsq-long-exact dizisinin her yerinde tamlığı verir.
 :::
 
 @sec:exsq-snake kısmındaki dört adım $\delta$'yı doğrudan verir. Bir $[z] \in H_k(C)$ sınıfı için $z$'yi bir $y \in B_k$ elemanına kaldırın, $d$ uygulayın ve $f(x) = d y$ olan $x \in A_{k-1}$ elemanını bulun. O zaman $\delta[z] = [x]$ olur. Uzun tam dizi, homolojinin ana aracıdır. @exr:exsq-mod-two onu $2$ modülünde homoloji hesaplamak için kullanır ve A10, Ext ve Tor için onun sürümlerini ispatlar.

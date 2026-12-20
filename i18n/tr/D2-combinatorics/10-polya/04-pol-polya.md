@@ -57,7 +57,7 @@ $$ b^4 + b^3 w + 2 b^2 w^2 + b w^3 + w^4 , $$
 ve @fig:pol-inventory içindeki resim 6 sınıfı terimleriyle birlikte gösterir.
 
 ::: figure fig:pol-inventory {fig=d2-pol-inventory width=0.95}
-İki renkle boyanmış bir karenin köşelerinin, dönme ve yansımaya göre 6 boyaması, örüntü envanterinin terimlerinin altında. İki siyah köşeli iki boyama renklidir: birinde siyah köşeler komşu, ötekinde karşılıklıdır, bu yüzden $b^2 w^2$'nin katsayısı 2'dir.
+İki renkle boyanmış bir karenin köşelerinin, dönme ve yansıma farkıyla 6 boyaması, örüntü envanterinin terimlerinin altında. İki siyah köşeli iki boyama renklidir: birinde siyah köşeler komşu, ötekinde karşılıklıdır, bu yüzden $b^2 w^2$'nin katsayısı 2'dir.
 :::
 
 $r$, $s$ ve $t$ olmak üzere üç renkle boyanmış bir küpün yüzlerinde, her renkten iki yüzü olan kaç sınıf vardır? @eq:pol-cube içinde $p_j = r^j + s^j + t^j$ yazın ve $r^2 s^2 t^2$'nin katsayısını terim terim bulun.

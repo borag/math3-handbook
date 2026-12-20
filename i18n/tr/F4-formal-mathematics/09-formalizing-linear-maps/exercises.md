@@ -55,7 +55,7 @@ Kısım 9.2'deki `toLinearMap` dönüşümünün `LinMap.id` öğesini `LinearMa
 :::
 
 ::: exercise exr:fla-dimension-bounds {level=3 lean=true}
-@cor:dimension-bounds sonucunun iki yarısını da Kısım 9.6'daki rank-sıfırlık teoreminden, Mathlib'in bire bir ve örten dönüşümler hakkındaki lemmalarını kullanmadan ispatlayın: `T` bire bir ise `finrank K V ≤ finrank K W`; `T` örten ise `finrank K W ≤ finrank K V`.
+@cor:dimension-bounds sonucunun iki yarısını da Kısım 9.6'daki rank-sıfırlık teoreminden, Mathlib'in birebir ve örten dönüşümler hakkındaki lemmalarını kullanmadan ispatlayın: `T` birebir ise `finrank K V ≤ finrank K W`; `T` örten ise `finrank K W ≤ finrank K V`.
 :::
 
 ::: exercise exr:fla-map-from-basis {level=3 lean=true}
@@ -71,7 +71,7 @@ Bir `A : Matrix (Fin m) (Fin n) K` matrisi için `A.rank + finrank K (LinearMap.
 :::
 
 ::: exercise exr:fla-inverse-linear {level=3 lean=true}
-@prop:inverse-linear önermesini `LinMap` için ispatlayın: `T : LinMap K V W` ve `h : Function.Bijective T` için `toFun := Function.surjInv h.2` ile `inverse T h : LinMap K W V` dönüşümünü kurun. İki yasayı da `h.1` bire birliğini uygulayarak ispatlayın.
+@prop:inverse-linear önermesini `LinMap` için ispatlayın: `T : LinMap K V W` ve `h : Function.Bijective T` için `toFun := Function.surjInv h.2` ile `inverse T h : LinMap K W V` dönüşümünü kurun. İki yasayı da `h.1` birebirliğini uygulayarak ispatlayın.
 :::
 
 ::: exercise exr:fla-change-of-basis {level=4 source=axler2024 lean=true}

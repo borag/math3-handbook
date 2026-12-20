@@ -79,7 +79,7 @@ $U$, $F_0 \subseteq F_1 \subseteq \dots$ zincirinin birleşimi olsun. Bir filtre
 ## Stone temsil teoremi
 
 ::: theorem thm:bool-stone (Stone temsil teoremi)
-$B$, her öz filtresi bir ultrafiltrenin içinde yer alan bir Boole cebiri olsun, örneğin sayılabilir bir cebir. $X = \operatorname{Ult}(B)$ ve $s(a) = \{U \in X : a \in U\}$ olsun. O zaman $s$, $B$'den $\mathcal{P}(X)$'e giden bire bir bir homomorfizmadır. Yani $B$, $X$'in alt kümelerinden oluşan $s(B)$ Boole cebirine izomorftur.
+$B$, her öz filtresi bir ultrafiltrenin içinde yer alan bir Boole cebiri olsun, örneğin sayılabilir bir cebir. $X = \operatorname{Ult}(B)$ ve $s(a) = \{U \in X : a \in U\}$ olsun. O zaman $s$, $B$'den $\mathcal{P}(X)$'e giden birebir bir homomorfizmadır. Yani $B$, $X$'in alt kümelerinden oluşan $s(B)$ Boole cebirine izomorftur.
 :::
 
 ::: proof

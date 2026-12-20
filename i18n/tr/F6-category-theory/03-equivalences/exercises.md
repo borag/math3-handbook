@@ -41,7 +41,7 @@ $K$ bir cisim olsun ve $n \ge 0$ için $P_n$, $K$ üzerinde derecesi $n$'den kü
 :::
 
 ::: exercise exr:eqv-bijections-skeleton {level=2}
-$\mathcal{B}$, sonlu kümelerin ve aralarındaki bire bir örten fonksiyonların grupoiti olsun. $\mathcal{S}$, nesneleri $0, 1, 2, \dots$ olan, $\mathcal{S}(n, n) = S_n$ olan ($S_n$, $\{1, \dots, n\}$ üzerindeki simetrik grup, $S_0$ ise aşikâr grup) ve farklı nesneler arasında morfizması olmayan kategori olsun. $\mathcal{B} \simeq \mathcal{S}$ olduğunu gösterin. Bunun @ex:eqv-bijections ile ilişkisi nedir?
+$\mathcal{B}$, sonlu kümelerin ve aralarındaki birebir örten fonksiyonların grupoidi olsun. $\mathcal{S}$, nesneleri $0, 1, 2, \dots$ olan, $\mathcal{S}(n, n) = S_n$ olan ($S_n$, $\{1, \dots, n\}$ üzerindeki simetrik grup, $S_0$ ise aşikâr grup) ve farklı nesneler arasında morfizması olmayan kategori olsun. $\mathcal{B} \simeq \mathcal{S}$ olduğunu gösterin. Bunun @ex:eqv-bijections ile ilişkisi nedir?
 :::
 
 ::: exercise exr:eqv-pointed {level=2}
@@ -56,7 +56,7 @@ Noktalı küme, seçilmiş bir $x_0$ elemanı olan bir $X$ kümesidir ve bir $(X
 @prop:eqv-finite-abelian içindeki karakterleri kullanın.
 
 1. $A = \mathbb{Z}/2 \times \mathbb{Z}/4$ grubunun karakterlerini, $(1, 0)$ ve $(0, 1)$ üzerindeki değerleriyle listeleyin. $\widehat{A} \cong A$ olduğunu gösterin.
-2. $i \colon \mathbb{Z}/2 \to \mathbb{Z}/4$, $x \mapsto 2x$ olsun. $\widehat{i} \colon \widehat{\mathbb{Z}/4} \to \widehat{\mathbb{Z}/2}$ dönüşümünü hesaplayın. $i$'nin bire bir, $\widehat{i}$'nin örten olduğunu gösterin.
+2. $i \colon \mathbb{Z}/2 \to \mathbb{Z}/4$, $x \mapsto 2x$ olsun. $\widehat{i} \colon \widehat{\mathbb{Z}/4} \to \widehat{\mathbb{Z}/2}$ dönüşümünü hesaplayın. $i$'nin birebir, $\widehat{i}$'nin örten olduğunu gösterin.
 :::
 
 ::: exercise exr:eqv-skeletons-iso {level=3}
@@ -78,7 +78,7 @@ $F \colon \mathcal{C} \to \mathcal{D}$ bir funktör olsun; $G$ ve $G'$ ikisi de 
 $\mathcal{G}$ bir grupoit olsun. İzomorf nesnelerin her $c$ sınıfı için sınıfın içinden bir $X_c$ nesnesi seçin ve $G_c$, $X_c$'nin otomorfizmalarının grubu olsun.
 
 1. $\mathcal{G}$'nin, her $c$ sınıfı için bir nesnesi olan, $c$'den $c$'ye morfizmaları $G_c$'nin elemanları olan ve farklı nesneler arasında morfizması olmayan kategoriye denk olduğunu gösterin.
-2. Buradan, iki grupoitin ancak ve ancak sınıfları arasında izomorf grupları eşleştiren bire bir örten bir fonksiyon varsa denk olduğunu çıkarın.
+2. Buradan, iki grupoidin ancak ve ancak sınıfları arasında izomorf grupları eşleştiren birebir örten bir fonksiyon varsa denk olduğunu çıkarın.
 :::
 
 ::: exercise exr:eqv-stone {level=4 source=stone1936}
@@ -108,7 +108,7 @@ $R$ bir halka, $n \ge 1$ ve $S = M_n(R)$, $R$ üzerinde $n \times n$ matrislerin
 :::
 
 ::: exercise exr:eqv-lean-faithful {level=2 lean=true}
-Mathlib'de `F : C ⥤ D` funktörü, bir `F.Faithful` örneği varsa sadıktır ve o zaman `F.map_injective`, `F.map`'in her hom-kümesinde bire bir olduğunu söyler. `F` ile `G`'nin bileşkesi `F ⋙ G` ile yazılır. İki sadık funktörün bileşkesinin sadık olduğunu ispatlayın:
+Mathlib'de `F : C ⥤ D` funktörü, bir `F.Faithful` örneği varsa sadıktır ve o zaman `F.map_injective`, `F.map`'in her hom-kümesinde birebir olduğunu söyler. `F` ile `G`'nin bileşkesi `F ⋙ G` ile yazılır. İki sadık funktörün bileşkesinin sadık olduğunu ispatlayın:
 
 ```lean
 import Mathlib.CategoryTheory.Equivalence
@@ -128,4 +128,4 @@ Mathlib bunu `Functor.Faithful.comp` olarak içerir. `C ≌ D` ile yazılan `Equ
 - Denkliğin tanımı $G \circ F = 1$ değil, $G \circ F \cong 1$ ister. Funktörlerin eşitliklerinin neden çok güçlü olduğunu, $\mathsf{FinSet}$ ve iskeletini örnek alarak tartışın.
 - Bir iskeletin her türden bir nesnesi vardır ve izomorfizma farkıyla tektir. Matematikçiler yine de neden $\mathsf{FinVect}_K$'yi $\mathrm{Mat}_K$'ye, $\mathsf{FinSet}$'i de iskeletine tercih eder?
 - “Bir uzay, üzerindeki fonksiyonlarla bilinir” savını tartışın. @sec:eqv-duality içindeki düalitelerden hangileri bunu destekler?
-- Küçük bir proje: `equiv` paketiyle, en çok dört elemanlı sonlu kümelerin ve aralarındaki bire bir örten fonksiyonların grupoitini kurun. İskeletini hesaplayın ve otomorfizma gruplarını @exr:eqv-groupoid-connected ile karşılaştırın.
+- Küçük bir proje: `equiv` paketiyle, en çok dört elemanlı sonlu kümelerin ve aralarındaki birebir örten fonksiyonların grupoidini kurun. İskeletini hesaplayın ve otomorfizma gruplarını @exr:eqv-groupoid-connected ile karşılaştırın.

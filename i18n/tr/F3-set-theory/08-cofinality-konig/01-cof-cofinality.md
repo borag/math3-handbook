@@ -64,7 +64,7 @@ $\alpha$ bir ordinal olsun.
 :::
 
 ::: proof
-1. $\theta = \operatorname{cf} \alpha$ olsun ve $f : \theta \to \alpha$ kesin artan ve kofinal olsun. $g : |\theta| \to \theta$ bir bire bir örten fonksiyon olsun. $f \circ g$ dönüşümü $f$ ile aynı görüntü kümesine sahiptir, bu yüzden $\alpha$'da kofinaldir ve @lem:cof-any-map gereğince $\theta \le |\theta|$ olur. Böylece $\theta = |\theta|$ olur ve $\theta$ bir kardinaldir.
+1. $\theta = \operatorname{cf} \alpha$ olsun ve $f : \theta \to \alpha$ kesin artan ve kofinal olsun. $g : |\theta| \to \theta$ bir birebir örten fonksiyon olsun. $f \circ g$ dönüşümü $f$ ile aynı görüntü kümesine sahiptir, bu yüzden $\alpha$'da kofinaldir ve @lem:cof-any-map gereğince $\theta \le |\theta|$ olur. Böylece $\theta = |\theta|$ olur ve $\theta$ bir kardinaldir.
 2. Bu, @exr:cof-cof-cof alıştırmasıdır.
 3. Bir $\alpha$ limitinin sonlu ve boş olmayan bir alt kümesinin bir en büyük elemanı $\gamma$ vardır ve $\gamma + 1 < \alpha$ onun üstündedir. Bu yüzden $\alpha$'nın kofinal bir alt kümesi sonsuzdur.
 :::

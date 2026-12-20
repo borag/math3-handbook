@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$1/(1 + x^2)$ gerçek fonksiyonu bütün doğru üzerinde pürüzsüzdür, ama 0 etrafındaki Taylor serisi yalnızca $|x| < 1$ için yakınsar. Gerçek doğru üzerinde hiçbir şey bunu açıklamaz. Karmaşık düzlemde nedeni açıktır: fonksiyonun $i$ ve $-i$ noktalarında kutupları vardır ve bu noktalar 0'a 1 uzaklıktadır. Bu kitap, türevi olan karmaşık değişkenli fonksiyonları inceler. Bu tek koşul, gerçek fonksiyonlarda verdiğinden çok daha fazlasını verir. Tek bir karmaşık türevi olan bir fonksiyonun her mertebeden türevi vardır ve fonksiyon kendi Taylor serisinin toplamıdır. Bir çemberin içindeki değerleri, çember üzerindeki değerlerinden bulunur. Kapalı eğriler boyunca integraller, ayrık noktalardaki birkaç sayıdan hesaplanabilir. Bu integraller, N1 Analiz'in ulaşamadığı gerçek integralleri ve serilerin toplamlarını verir. @fig:n5-chapter-graph içindeki resim kitabın dört kesimini ve bu kesimlerin birbirine nasıl bağlı olduğunu gösteriyor.
+$1/(1 + x^2)$ gerçek fonksiyonu bütün doğru üzerinde pürüzsüzdür, ama 0 etrafındaki Taylor serisi yalnızca $|x| < 1$ için yakınsar. Gerçek doğru üzerinde hiçbir şey bunu açıklamaz. Karmaşık düzlemde nedeni açıktır: fonksiyonun $i$ ve $-i$ noktalarında kutupları vardır ve bu noktalar 0'a 1 uzaklıktadır. Bu kitap, türevi olan karmaşık değişkenli fonksiyonları inceler. Bu tek koşul, gerçek fonksiyonlarda verdiğinden çok daha fazlasını verir. Tek bir karmaşık türevi olan bir fonksiyonun her mertebeden türevi vardır ve fonksiyon kendi Taylor serisinin toplamıdır. Bir çemberin içindeki değerleri, çember üzerindeki değerlerinden bulunur. Kapalı eğriler boyunca integraller, yalıtılmış noktalardaki birkaç sayıdan hesaplanabilir. Bu integraller, N1 Analiz'in ulaşamadığı gerçek integralleri ve serilerin toplamlarını verir. @fig:n5-chapter-graph içindeki resim kitabın dört kesimini ve bu kesimlerin birbirine nasıl bağlı olduğunu gösteriyor.
 
 ::: figure fig:n5-chapter-graph {fig=n5-front-chapter-graph width=0.85}
 Bu kitabın dört kesimdeki on üç bölümü. Bir kesimden başka bir kesime giden ok, ikinci kesimin bir bölümünün birinci kesimin bir bölümünü kullandığını söyler. İki okluk bir zincirden çıkan ok çizilmemiştir. Bu yüzden her kesim, kendinden önceki bütün kesimleri de kullanır.
@@ -14,13 +14,13 @@ Bu kitabın dört kesimdeki on üç bölümü. Bir kesimden başka bir kesime gi
 
 ## Neden okumalı
 
-Karmaşık analiz, matematiğin geri kalanı ve fizik için bir araçtır. Rezidü teoremi $\int_0^\infty \frac{\sin x}{x} \, dx$ gibi integralleri ve $\sum_{n \ge 1} 1/n^2$ gibi toplamları hesaplar. Argüman ilkesi bir eğrinin içindeki sıfırları sayar ve mühendisler bunu bir sistemin kararlı olup olmadığına karar vermek için kullanır. Harmonik fonksiyonlar holomorf fonksiyonların gerçek kısımlarıdır, bu yüzden düzlemdeki durağan sıcaklıklar ve potansiyeller karmaşık fonksiyonlardan gelir. Konform dönüşümler bu problemleri bir bölgeden başka bir bölgeye taşır. Sayılar kuramındaki gama fonksiyonu ve zeta fonksiyonu karmaşık düzlemde yaşar, üçüncü dereceden eğrileri parametrelendiren eliptik fonksiyonlar da öyle.
+Karmaşık analiz, matematiğin geri kalanı ve fizik için bir araçtır. Rezidü teoremi $\int_0^\infty \frac{\sin x}{x} \, dx$ gibi integralleri ve $\sum_{n \ge 1} 1/n^2$ gibi toplamları hesaplar. Argüman ilkesi bir eğrinin içindeki sıfırları sayar ve mühendisler bunu bir sistemin kararlı olup olmadığına karar vermek için kullanır. Harmonik fonksiyonlar holomorf fonksiyonların gerçek kısımlarıdır, bu yüzden düzlemdeki durağan sıcaklıklar ve potansiyeller karmaşık fonksiyonlardan gelir. Konform dönüşümler bu problemleri bir bölgeden başka bir bölgeye taşır. Sayı teorisindeki gama fonksiyonu ve zeta fonksiyonu karmaşık düzlemde yaşar, üçüncü dereceden eğrileri parametrelendiren eliptik fonksiyonlar da öyle.
 
 Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 - karmaşık sayılar, kuvvet serileri, üstel fonksiyon, logaritma ve karmaşık kuvvetlerle hesap yapmak ve bir bölge üzerinde logaritmanın bir dalını seçmek;
 - eğriler boyunca integral almak, Cauchy teoremini ve Cauchy integral formülünü sonuçlarıyla birlikte ispatlamak: Liouville teoremi, özdeşlik teoremi ve maksimum modül ilkesi;
-- bir fonksiyonu Laurent serisine açmak, ayrık tekil noktalarını sınıflandırmak ve rezidüleri hesaplamak;
+- bir fonksiyonu Laurent serisine açmak, yalıtılmış tekil noktalarını sınıflandırmak ve rezidüleri hesaplamak;
 - rezidü teoremiyle gerçek integralleri ve serilerin toplamlarını hesaplamak, argüman ilkesi ve Rouché teoremiyle sıfırları saymak;
 - Poisson integraliyle diskte Dirichlet problemini çözmek ve onu konform dönüşümlerle başka bölgelere taşımak;
 - Möbius dönüşümleri ve Schwarz lemmasıyla çalışmak ve kitabın dönüm noktası olan Riemann dönüşüm teoremini ispatlamak;
@@ -29,7 +29,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 ## Bu kitap kimler için
 
-Kitap, N3 Gerçel Analiz'i ve N2 Çok Değişkenli Analiz'i bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı karmaşık analizi isteyen yetişkinler için de yazılmıştır. N8 Fourier Analizi, G6 Riemann Yüzeyleri, T3 Analitik Sayılar Kuramı ve T4 Eliptik Eğriler bu kitaptan başlar.
+Kitap, N3 Gerçek Analiz'i ve N2 Çok Değişkenli Analiz'i bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı karmaşık analizi isteyen yetişkinler için de yazılmıştır. N8 Fourier Analizi, G6 Riemann Yüzeyleri, T3 Analitik Sayı Teorisi ve T4 Eliptik Eğriler bu kitaptan başlar.
 
 N3'ün tamamına ihtiyacınız var: metrik uzaylar, kompakt ve bağlantılı kümeler, düzgün yakınsaklık ve Arzelà-Ascoli teoremi. N2'den Jacobi matrisini (Bölüm 4), Laplace operatörünü ve harmonik fonksiyonları (Bölüm 6), eğrisel integralleri ve dolanım sayısını (Bölüm 12) ve Green teoremini (Bölüm 13) bilmeniz gerekir. N1'den serileri ve kuvvet serilerini (Bölüm 4 ve 15), has olmayan integralleri ve gama fonksiyonunu (Bölüm 12) ve temel fonksiyonları (Bölüm 16) bilmeniz gerekir. Karmaşık sayıları önceden bilmeniz gerekmez: Bölüm 1 onları gerçek sayı ikililerinden kurar. Önce @sec:n5-are-you-ready içindeki testi çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten N1, N2 ya da N3 kısmını adıyla verir, böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
 
@@ -61,7 +61,7 @@ Bir karmaşık sayı $x$ ve $y$ gerçek olmak üzere $z = x + iy$ biçimindedir 
 
 ## Dört kesim
 
-Kesim I, Bölüm 1 ile 4, temeli verir. Karmaşık sayıları kurar, karmaşık türevi tanımlar ve kuvvet serilerinin holomorf olduğunu gösterir. Sonra eğriler boyunca integral alır ve Cauchy teoremini ve Cauchy integral formülünü ispatlar. Sonraki her bölüm Kesim I'i kullanır. Kesim II, Bölüm 5 ile 7, ayrık tekil noktaları inceler. Fonksiyonları Laurent serilerine açar, rezidü teoremini ispatlar ve onu gerçek integralleri hesaplamak, serileri toplamak ve sıfırları saymak için kullanır. Kesim III, Bölüm 8 ile 10, holomorf dönüşümlerin geometrisini inceler. Diskte Dirichlet problemini çözer, Möbius dönüşümlerini ve başka konform dönüşümleri inceler ve normal ailelerle Riemann dönüşüm teoremini ispatlar. Kesim IV, Bölüm 11 ile 13, bütün düzlem üzerindeki fonksiyonları inceler: sonsuz çarpım olarak tam fonksiyonlar, analitik devam, gama ve zeta fonksiyonları ve eliptik fonksiyonlar.
+Kesim I, Bölüm 1 ile 4, temeli verir. Karmaşık sayıları kurar, karmaşık türevi tanımlar ve kuvvet serilerinin holomorf olduğunu gösterir. Sonra eğriler boyunca integral alır ve Cauchy teoremini ve Cauchy integral formülünü ispatlar. Sonraki her bölüm Kesim I'i kullanır. Kesim II, Bölüm 5 ile 7, yalıtılmış tekil noktaları inceler. Fonksiyonları Laurent serilerine açar, rezidü teoremini ispatlar ve onu gerçek integralleri hesaplamak, serileri toplamak ve sıfırları saymak için kullanır. Kesim III, Bölüm 8 ile 10, holomorf dönüşümlerin geometrisini inceler. Diskte Dirichlet problemini çözer, Möbius dönüşümlerini ve başka konform dönüşümleri inceler ve normal ailelerle Riemann dönüşüm teoremini ispatlar. Kesim IV, Bölüm 11 ile 13, bütün düzlem üzerindeki fonksiyonları inceler: sonsuz çarpım olarak tam fonksiyonlar, analitik devam, gama ve zeta fonksiyonları ve eliptik fonksiyonlar.
 
 ## Okuma yolları
 
@@ -69,6 +69,6 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1 ile 6 çekirdektir ve her yol onlarl
 
 - Riemann dönüşüm teoremine: çekirdek, sonra Bölüm 7, 9 ve 10. Kısım 9.9 ayrıca Bölüm 8'i kullanır ve onu atlayabilirsiniz.
 - Fizik ve mühendislik için: çekirdek, sonra Bölüm 8 ve 9.
-- T3 Analitik Sayılar Kuramı ve T4 Eliptik Eğriler'e: çekirdek, sonra Bölüm 11, 12 ve 13. Bölüm 12 ayrıca Kısım 8.6'yı, Bölüm 13 ise Kısım 9.1 ve 9.2'yi kullanır.
+- T3 Analitik Sayı Teorisi ve T4 Eliptik Eğriler'e: çekirdek, sonra Bölüm 11, 12 ve 13. Bölüm 12 ayrıca Kısım 8.6'yı, Bölüm 13 ise Kısım 9.1 ve 9.2'yi kullanır.
 - G6 Riemann Yüzeyleri'ne: çekirdek, sonra Bölüm 9 ile 13. Bölüm 12 ayrıca Kısım 8.6'yı kullanır.
 - Bir dönemlik ders: Bölüm 1 ile 7, 9 ve 10.

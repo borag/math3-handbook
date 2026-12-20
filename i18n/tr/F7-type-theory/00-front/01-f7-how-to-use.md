@@ -92,4 +92,4 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1, 2, 3, 5, 7 ve 8 çekirdektir ve ço
 - Programcılar için: çekirdek, sonra Bölüm 9.
 - Bir dönemlik ders: Bölüm 1 ile 3 arası, 5, 7 ile 10 arası ve 12.
 
-Bazı kısımlar bir bölümü bitirir ve başlıklarında “Bağlantı” sözcüğü bulunur. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar. Bu kitaplar şunlardır: tipsiz λ-hesabını bir hesaplama modeli olarak ele alan F5 Hesaplanabilirlik, Kartezyen kapalı kategoriler, doğal dönüşümler ve kategorilerin denkliği için F6 Kategori Teorisi, evrenler ve erişilemez kardinaller için F3 Kümeler Kuramı. Bunları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.
+Bazı kısımlar bir bölümü bitirir ve başlıklarında “Bağlantı” sözcüğü bulunur. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar. Bu kitaplar şunlardır: tipsiz λ-hesabını bir hesaplama modeli olarak ele alan F5 Hesaplanabilirlik, Kartezyen kapalı kategoriler, doğal dönüşümler ve kategorilerin denkliği için F6 Kategori Teorisi, evrenler ve erişilemez kardinaller için F3 Kümeler Teorisi. Bunları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.

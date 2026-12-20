@@ -6,20 +6,20 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın N3 Gerçel Analiz ve F3 Kümeler Kuramı kitaplarından kullandığı becerileri kontrol eder. 15 sorusu vardır. Soruları kalemle, bilgisayarsız çözün. Çoğu kişinin yaklaşık 50 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:g1-answers içindedir ve her cevap, o beceriyi öğreten N3 ya da F3 kısmının adını verir. Sorularda $\mathbb{R}$ ve $\mathbb{R}^2$ olağan metrikleriyle alınır.
+Bu test, bu kitabın N3 Gerçek Analiz ve F3 Kümeler Teorisi kitaplarından kullandığı becerileri kontrol eder. 15 sorusu vardır. Soruları kalemle, bilgisayarsız çözün. Çoğu kişinin yaklaşık 50 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:g1-answers içindedir ve her cevap, o beceriyi öğreten N3 ya da F3 kısmının adını verir. Sorularda $\mathbb{R}$ ve $\mathbb{R}^2$ olağan metrikleriyle alınır.
 
 12 ya da daha fazla doğru cevabınız varsa Bölüm 1'den başlayın. Bir soruyu yanlış yaptıysanız, cevabının adını verdiği kısmı, bu kitapta o soruya ihtiyaç duyan bölüme gelmeden önce okuyun. Soru 1 ile 6 arası Bölüm 1'den itibaren gerekir. Soru 7 ile 10 arası Bölüm 4 ve 5 için, soru 11 ve 12 Bölüm 11 için gerekir. Soru 13 ile 15 arası Bölüm 5, 6, 8 ve 9 için gerekir.
 
 ## Açık ve kapalı kümeler
 
 1. $[0, 1)$, $(0, 1)$, $\mathbb{Z}$, $\mathbb{Q}$ ve $\{1/n : n \ge 1\} \cup \{0\}$ kümelerinden hangileri $\mathbb{R}$ içinde açıktır, hangileri kapalıdır? Sonra bir metrik uzayda açık kümelerin birleşiminin açık olduğunu ve iki açık kümenin kesişiminin açık olduğunu ispatlayın.
-2. $\mathbb{R}^2$ içinde $A = \{(x, y) : x^2 + y^2 < 1\} \cup \{(2, 0)\}$ olsun. $A$'nın kapanışını, içini ve sınırını bulun. $A$'nın hangi noktası izole noktadır?
+2. $\mathbb{R}^2$ içinde $A = \{(x, y) : x^2 + y^2 < 1\} \cup \{(2, 0)\}$ olsun. $A$'nın kapanışını, içini ve sınırını bulun. $A$'nın hangi noktası yalıtılmış noktadır?
 3. Bir metrik uzayın bir $F$ alt kümesinin, ancak ve ancak $F$'nin noktalarından oluşan her yakınsak dizinin limiti $F$ içinde ise kapalı olduğunu ispatlayın.
 4. $\mathbb{R}$'nin $[0, 2]$ alt uzayında $[0, 1)$ kümesi açık mıdır? $\mathbb{R}$ içinde açık mıdır? Bir $X$ metrik uzayının bir $Y$ alt uzayının açık kümelerinin $X$'in açık kümelerinden nasıl elde edildiğini söyleyin.
 
 ## Süreklilik
 
-5. Metrik uzaylar arasındaki bir $f \colon X \to Y$ dönüşümünün, ancak ve ancak $Y$'nin her açık $V$ kümesi için $f^{-1}(V)$ kümesi $X$ içinde açık ise sürekli olduğunu ispatlayın. Sonra $g(t) = (\cos t, \sin t)$ ile verilen $g \colon [0, 2\pi) \to \mathbb{R}^2$ dönüşümünü alın. $g$'nin birim çember üzerine sürekli bir bire bir örten dönüşüm olduğunu ve tersinin $(1, 0)$ noktasında sürekli olmadığını gösterin.
+5. Metrik uzaylar arasındaki bir $f \colon X \to Y$ dönüşümünün, ancak ve ancak $Y$'nin her açık $V$ kümesi için $f^{-1}(V)$ kümesi $X$ içinde açık ise sürekli olduğunu ispatlayın. Sonra $g(t) = (\cos t, \sin t)$ ile verilen $g \colon [0, 2\pi) \to \mathbb{R}^2$ dönüşümünü alın. $g$'nin birim çember üzerine sürekli bir birebir örten dönüşüm olduğunu ve tersinin $(1, 0)$ noktasında sürekli olmadığını gösterin.
 6. $\mathbb{R}^2$ üzerinde $d_1(p, q) = |p_1 - q_1| + |p_2 - q_2|$ ve $d_\infty(p, q) = \max(|p_1 - q_1|, |p_2 - q_2|)$ olsun. $d_\infty \le d_1 \le 2 d_\infty$ olduğunu ispatlayın ve buradan iki metriğin açık kümelerinin aynı olduğu sonucunu çıkarın.
 
 ## Kompaktlık ve bağlantılılık

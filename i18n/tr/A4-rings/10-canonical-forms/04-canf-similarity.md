@@ -19,19 +19,19 @@ $A$ ve $B$, bir $F$ cismi üzerinde $n \times n$ matrisler olsun. Şunlar denkti
 :::
 
 ::: proof
-1 ve 2. $\varphi: V_B \to V_A$ bir dönüşüm olsun ve $S$, standart tabanlardaki matrisi olsun, yani $\varphi(v) = Sv$. $\varphi$ dönüşümü ancak ve ancak $F$-doğrusal ise ve her $v$ için $\varphi(Bv) = A\varphi(v)$, yani $SB = AS$ ise bir $F[x]$-modül homomorfizmasıdır. Dönüşüm ancak ve ancak $S$ tersinir ise bire bir ve örtendir. Demek ki bir $V_B \to V_A$ izomorfizması, $B = S^{-1}AS$ olacak biçimde tersinir bir $S$ ile aynı şeydir.
+1 ve 2. $\varphi: V_B \to V_A$ bir dönüşüm olsun ve $S$, standart tabanlardaki matrisi olsun, yani $\varphi(v) = Sv$. $\varphi$ dönüşümü ancak ve ancak $F$-doğrusal ise ve her $v$ için $\varphi(Bv) = A\varphi(v)$, yani $SB = AS$ ise bir $F[x]$-modül homomorfizmasıdır. Dönüşüm ancak ve ancak $S$ tersinir ise birebir ve örtendir. Demek ki bir $V_B \to V_A$ izomorfizması, $B = S^{-1}AS$ olacak biçimde tersinir bir $S$ ile aynı şeydir.
 
 2 ve 5. @thm:canf-rational gereğince, $V_A$ modülünün modül olarak değişmez çarpanları, $A$'nın değişmez çarpanlarıdır. Aynısı $B$ için de geçerlidir. @thm:snf-uniqueness gereğince, sonlu üreteçli iki burulma modülü ancak ve ancak değişmez çarpanları aynı ise izomorftur.
 
 3, 4 ve 5. Denk matrisler, @prop:snf-minors gereğince aynı Smith normal biçimine sahiptir. Aynı $D$ Smith normal biçimine sahip matrislerin ikisi de $D$'ye denktir, dolayısıyla birbirlerine de denktir. $xI - A$ matrisinin Smith normal biçimi, $n - s$ tane birle birlikte $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ olur. Bu yüzden değişmez çarpanlar ve $n$ boyutu tarafından belirlenir.
 :::
 
-$A$'nın $d_1, \dots, d_s$ değişmez çarpanlarına **benzerlik değişmezleri** (similarity invariants) diyoruz. Teorem, bunların benzerlik için tam bir değişmez listesi oluşturduğunu söyler. İki matris ancak ve ancak listeleri aynı ise benzerdir. Ayrıca derecesi en az $1$ olan ve $\deg d_1 + \dots + \deg d_s = n$ koşulunu sağlayan monik polinomların her $d_1 \mid \dots \mid d_s$ listesi, $C(d_1) \oplus \dots \oplus C(d_s)$ matrisinin listesi olarak ortaya çıkar. Böylece $F$ üzerindeki $n \times n$ matrislerin benzerlik sınıfları, bu tür listelerle bire bir karşılık gelir.
+$A$'nın $d_1, \dots, d_s$ değişmez çarpanlarına **benzerlik değişmezleri** (similarity invariants) diyoruz. Teorem, bunların benzerlik için tam bir değişmez listesi oluşturduğunu söyler. İki matris ancak ve ancak listeleri aynı ise benzerdir. Ayrıca derecesi en az $1$ olan ve $\deg d_1 + \dots + \deg d_s = n$ koşulunu sağlayan monik polinomların her $d_1 \mid \dots \mid d_s$ listesi, $C(d_1) \oplus \dots \oplus C(d_s)$ matrisinin listesi olarak ortaya çıkar. Böylece $F$ üzerindeki $n \times n$ matrislerin benzerlik sınıfları, bu tür listelerle birebir karşılık gelir.
 
 Karakteristik polinom ve minimal polinom yeterli değildir. Bunlar $d_1 \cdots d_s$ ve $d_s$'dir (@sec:canf-cayley-hamilton) ve farklı listeler ikisini de paylaşabilir.
 
 ::: example ex:canf-similar-pair (Aynı polinomlar, ama benzer değil)
-$N_1 = J_2(0) \oplus J_2(0)$ ve $N_2 = J_2(0) \oplus J_1(0) \oplus J_1(0)$ olsun, boyutları $4$'tür. İkisi için de $\chi = x^4$ ve $m = x^2$ olur. $xI - J_2(0) = \begin{pmatrix} x & -1 \\ 0 & x \end{pmatrix}$ bloğunun elemanlarından biri $-1$ birimidir ve determinantı $x^2$'dir, bu yüzden $\operatorname{diag}(1, x^2)$ matrisine denktir. Böylece Smith normal biçimleri şunlardır:
+$N_1 = J_2(0) \oplus J_2(0)$ ve $N_2 = J_2(0) \oplus J_1(0) \oplus J_1(0)$ olsun, boyutları $4$'tür. İkisi için de $\chi = x^4$ ve $m = x^2$ olur. $xI - J_2(0) = \begin{pmatrix} x & -1 \\ 0 & x \end{pmatrix}$ bloğunun elemanlarından biri $-1$ tersinir elemanıdır ve determinantı $x^2$'dir, bu yüzden $\operatorname{diag}(1, x^2)$ matrisine denktir. Böylece Smith normal biçimleri şunlardır:
 $$ xI - N_1 \approx \operatorname{diag}(1, 1, x^2, x^2), \qquad xI - N_2 \approx \operatorname{diag}(1, x, x, x^2) . $$
 $x^2, x^2$ ve $x, x, x^2$ değişmez çarpanları farklıdır, bu yüzden $N_1$ ve $N_2$ benzer değildir. Rankları da bunu gösterir: $N_1$'in rankı $2$, $N_2$'nin rankı $1$'dir. @fig:canf-similar-pair içindeki resim iki matrisi gösteriyor.
 :::

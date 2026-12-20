@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir bölüntünün bir resmi vardır: @def:integer-partition içindeki Ferrers diyagramı. Hücrelerini satırlar boyunca zayıf biçimde, sütunlar boyunca kesin biçimde artan sayılarla doldurursanız bir tablo elde edersiniz. Bu dolgular, D6'daki simetrik fonksiyonlar kuramının ana nesneleridir. Bu kısımda onları yollarla sayıyoruz.
+Bir bölüntünün bir resmi vardır: @def:integer-partition içindeki Ferrers diyagramı. Hücrelerini satırlar boyunca zayıf biçimde, sütunlar boyunca kesin biçimde artan sayılarla doldurursanız bir tablo elde edersiniz. Bu dolgular, D6'daki simetrik fonksiyonlar teorisinin ana nesneleridir. Bu kısımda onları yollarla sayıyoruz.
 
 ## Tablolar
 
@@ -46,7 +46,7 @@ $$ \det \begin{pmatrix} \binom{6}{3} & \binom{4}{3} & \binom{2}{3} \\ \binom{7}{
 
 ## Bakış: Schur fonksiyonları
 
-$x_1, \dots, x_n$ değişkenleri için, $h$ yüksekliğindeki E adımına $x_h$ ağırlığını verin. O zaman bir $T$ tablosunun ağırlığı $x^T = \prod_{\text{hücreler}} x_{T(i,j)}$ olur ve ağırlıklı yol matrisinin elemanları $h_{\lambda_j - j + i}(x_1, \dots, x_n)$ olur. Burada $h_m$, derecesi $m$ olan bütün tek terimlilerin toplamıdır, yani $m$ tane E adımı olan bütün yolların ağırlığıdır. O zaman @thm:lgv-lemma, Jacobi-Trudi özdeşliğini verir: $\lambda$ biçimli bütün tablolar üzerinden $x^T$ toplamı $\det(h_{\lambda_i - i + j})$ değerine eşittir. Bu toplam $s_\lambda$ Schur fonksiyonudur. D6'da Bölüm 1 ve 4 bu fonksiyonların kuramını kurar ve özdeşliğin bu ispatı Gessel ile Viennot'nun ispatıdır [@gessel1985].
+$x_1, \dots, x_n$ değişkenleri için, $h$ yüksekliğindeki E adımına $x_h$ ağırlığını verin. O zaman bir $T$ tablosunun ağırlığı $x^T = \prod_{\text{hücreler}} x_{T(i,j)}$ olur ve ağırlıklı yol matrisinin elemanları $h_{\lambda_j - j + i}(x_1, \dots, x_n)$ olur. Burada $h_m$, derecesi $m$ olan bütün tek terimlilerin toplamıdır, yani $m$ tane E adımı olan bütün yolların ağırlığıdır. O zaman @thm:lgv-lemma, Jacobi-Trudi özdeşliğini verir: $\lambda$ biçimli bütün tablolar üzerinden $x^T$ toplamı $\det(h_{\lambda_i - i + j})$ değerine eşittir. Bu toplam $s_\lambda$ Schur fonksiyonudur. D6'da Bölüm 1 ve 4 bu fonksiyonların teorisini kurar ve özdeşliğin bu ispatı Gessel ile Viennot'nun ispatıdır [@gessel1985].
 
 ::: check chk:lgv-tableaux
 1. Elemanları en çok 3 olan $(2, 1)$ biçimli yarı standart tabloları listeleyin. $n = 3$ için $n(n^2 - 1)/3$ ile karşılaştırın.

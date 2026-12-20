@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gerçek doğruda üstel fonksiyon bire birdir ve tersi [[natural-logarithm|doğal logaritma]] olan $\ln$ fonksiyonudur (@def:log). Karmaşık üstel fonksiyon, @thm:cps-exp-periodic gereğince bire bir değildir, bu yüzden $e^w = z$ denkleminin birçok çözümü vardır. $z \ne 0$ için $z = |z| e^{i\theta}$ yazın; burada $\theta$, $z$'nin bir argümanıdır. O zaman
+Gerçek doğruda üstel fonksiyon birebirdir ve tersi [[natural-logarithm|doğal logaritma]] olan $\ln$ fonksiyonudur (@def:log). Karmaşık üstel fonksiyon, @thm:cps-exp-periodic gereğince birebir değildir, bu yüzden $e^w = z$ denkleminin birçok çözümü vardır. $z \ne 0$ için $z = |z| e^{i\theta}$ yazın; burada $\theta$, $z$'nin bir argümanıdır. O zaman
 $$ e^w = z \iff w = \ln |z| + i(\theta + 2\pi k) \text{ şu tam sayılardan biri için: } k . $$ {#eq:cps-all-logs}
 Gerçekten de $e^w = z$, $e^{\operatorname{Re} w} = |z|$ demektir ve $\operatorname{Im} w$, $z$'nin bir argümanıdır. Bu sayılar $z$'nin logaritmalarıdır. Bir düşey doğru üzerinde, birbirinden $2\pi$ uzaklıkta dururlar. $0$ sayısının logaritması yoktur. Bir fonksiyon elde etmek için her $z$ için bir logaritma seçmeliyiz ve seçimin sürekli olmasını isteriz.
 

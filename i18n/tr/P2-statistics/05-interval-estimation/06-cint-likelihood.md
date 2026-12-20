@@ -30,7 +30,7 @@ Böylece $\Lambda_n = 2(\ell_n(\hat\theta_n) - \ell_n(\theta_0)) = Y_n \cdot Z_n
 $2(\ell_n(\hat\theta_n) - \ell_n(\theta_0))$ istatistiği, Bölüm 6'daki olabilirlik oranı istatistiğidir. Oradaki Wilks teoremi, birkaç parametre için limit dağılımını verir.
 
 ::: example ex:cint-poisson-likelihood (Kenji'nin arabaları)
-Kenji, penceresinin önünden geçen arabaları bir dakikalık on dönemde sayıyor ve toplam 12 araba buluyor. Poisson modelinde bir sabite kadar $\ell(\lambda) = 12 \ln\lambda - 10\lambda$ olur ve $\hat\lambda = 1.2$'dir. Olabilirlik aralığı şu eşitsizliği çözer:
+Kenji, penceresinin önünden geçen arabaları bir dakikalık on dönemde sayıyor ve toplam 12 araba buluyor. Poisson modelinde bir sabit farkıyla $\ell(\lambda) = 12 \ln\lambda - 10\lambda$ olur ve $\hat\lambda = 1.2$'dir. Olabilirlik aralığı şu eşitsizliği çözer:
 $$ 12 \ln\frac{\lambda}{1.2} - 10(\lambda - 1.2) \ge -1.92 , $$
 ikiye bölme yöntemi bunun çözümü olarak $[0.643, 2.013]$ aralığını verir. Wald aralığı $1.2 \pm 1.96 \sqrt{0.12} = [0.521, 1.879]$ olur ve 1.2 etrafında simetriktir. Olabilirlik aralığı, log-olabilirlik gibi sağda daha uzundur (@fig:cint-likelihood). Bir Poisson ortalaması için Clopper-Pearson aralığı gibi kurulan kesin aralık $[0.620, 2.096]$'dır ve olabilirlik aralığı ona daha yakındır.
 :::

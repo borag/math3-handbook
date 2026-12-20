@@ -76,7 +76,7 @@ Bu alıştırma @thm:pol-polya teoremini ikinci bir yolla ispatlar. Toplamı $n 
 :::
 
 ::: exercise exr:pol-cube-colours {level=3}
-1. Bir küpün yüzlerinin 3 renkle ve 4 renkle boyamalarını dönmelere göre sayın.
+1. Bir küpün yüzlerinin 3 renkle ve 4 renkle boyamalarını dönme farkıyla sayın.
 2. $k$ renkle boyama sayısının $(k^6 + 3 k^4 + 12 k^3 + 8 k^2)/24$ olduğunu ve formülün her $k$ için tam sayı verdiğini gösterin.
 3. Her yüze bir tane olmak üzere 6 farklı renkle yüzlerin boyamalarını @thm:pol-polya teoremiyle ve doğrudan bir akıl yürütmeyle sayın.
 4. 4 köşesi siyah, 4 köşesi beyaz olan köşe boyamalarını sayın ve bunları betimleyin.

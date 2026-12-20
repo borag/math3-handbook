@@ -15,7 +15,7 @@ Demek ki çözümler, $\boldsymbol{\varphi}_{\mathbf{y}}(\mathbf{x}) = \mathbf{x
 ::: theorem thm:inverse-function (Ters fonksiyon teoremi)
 $U \subseteq \mathbb{R}^n$ açık olsun, $\mathbf{f} \colon U \to \mathbb{R}^n$ dönüşümü $C^1$ sınıfından olsun $\mathbf{a} \in U$ olsun ve $D\mathbf{f}(\mathbf{a})$ tersinir olsun. O zaman $\mathbf{a} \in V$ olan açık bir $V \subseteq U$ kümesi ve $\mathbf{f}(\mathbf{a}) \in W$ olan açık bir $W$ kümesi vardır ve şunlar sağlanır:
 
-1. $\mathbf{f}$ dönüşümü $V$ kümesini $W$ kümesi üzerine bire bir gönderir;
+1. $\mathbf{f}$ dönüşümü $V$ kümesini $W$ kümesi üzerine birebir gönderir;
 2. $\mathbf{f}$ dönüşümünün $V$ üzerindeki tersi olan $\mathbf{g} \colon W \to V$ dönüşümü $C^1$ sınıfındandır ve
 $$ D\mathbf{g}(\mathbf{y}) = D\mathbf{f}\big(\mathbf{g}(\mathbf{y})\big)^{-1} \quad \text{şu değerlerin her biri için: } \mathbf{y} \in W . $$ {#eq:inv-ift-derivative}
 
@@ -46,7 +46,7 @@ $\mathbf{x} = \mathbf{g}(\mathbf{y})$ ve $\mathbf{x}' = \mathbf{g}(\mathbf{y}')$
 
 *Adım 4: ters türevlenebilirdir.* Önce, $\bar B$ içindeki her $\mathbf{x}$ için $D\mathbf{f}(\mathbf{x})$ tersinirdir. Gerçekten, $D\mathbf{f}(\mathbf{x})\mathbf{h} = \mathbf{0}$ ise $\mathbf{h} = A^{-1}\big(A - D\mathbf{f}(\mathbf{x})\big)\mathbf{h}$ olur ve @eq:inv-ift-ball gereğince $\lVert \mathbf{h} \rVert \le \tfrac12 \lVert \mathbf{h} \rVert$ bulunur, yani $\mathbf{h} = \mathbf{0}$ olur. @thm:invertible-matrix gereğince matris tersinirdir.
 
-Şimdi $W$ içinde bir $\mathbf{y}$ sabitleyelim, $\mathbf{x} = \mathbf{g}(\mathbf{y})$ ve $M = D\mathbf{f}(\mathbf{x})$ olsun. $\mathbf{y} + \mathbf{k}$ noktası $W$ içinde olan $\mathbf{k} \ne \mathbf{0}$ için $\mathbf{h} = \mathbf{g}(\mathbf{y} + \mathbf{k}) - \mathbf{x}$ olsun. $\mathbf{g}$ bire bir olduğu için $\mathbf{h} \ne \mathbf{0}$ olur ve $\mathbf{f}(\mathbf{x} + \mathbf{h}) = \mathbf{y} + \mathbf{k}$ sağlanır. $\mathbf{f}$, $\mathbf{x}$ noktasında türevlenebilir olduğundan
+Şimdi $W$ içinde bir $\mathbf{y}$ sabitleyelim, $\mathbf{x} = \mathbf{g}(\mathbf{y})$ ve $M = D\mathbf{f}(\mathbf{x})$ olsun. $\mathbf{y} + \mathbf{k}$ noktası $W$ içinde olan $\mathbf{k} \ne \mathbf{0}$ için $\mathbf{h} = \mathbf{g}(\mathbf{y} + \mathbf{k}) - \mathbf{x}$ olsun. $\mathbf{g}$ birebir olduğu için $\mathbf{h} \ne \mathbf{0}$ olur ve $\mathbf{f}(\mathbf{x} + \mathbf{h}) = \mathbf{y} + \mathbf{k}$ sağlanır. $\mathbf{f}$, $\mathbf{x}$ noktasında türevlenebilir olduğundan
 $$ \mathbf{k} = \mathbf{f}(\mathbf{x} + \mathbf{h}) - \mathbf{f}(\mathbf{x}) = M\mathbf{h} + \lVert \mathbf{h} \rVert \, \boldsymbol{\varepsilon}(\mathbf{h}) , $$
 burada $\mathbf{h} \to \mathbf{0}$ iken $\boldsymbol{\varepsilon}(\mathbf{h}) \to \mathbf{0}$ olur (@def:total-derivative). $M^{-1}$ ile çarpalım:
 $$ \mathbf{g}(\mathbf{y} + \mathbf{k}) - \mathbf{g}(\mathbf{y}) - M^{-1}\mathbf{k} = \mathbf{h} - M^{-1}\mathbf{k} = -\lVert \mathbf{h} \rVert \, M^{-1}\boldsymbol{\varepsilon}(\mathbf{h}) . $$
@@ -59,7 +59,7 @@ $\mathbf{k} \to \mathbf{0}$ iken Adım 3 gereğince $\mathbf{h} \to \mathbf{0}$ 
 
 İspat, teoremin söylediğinden fazlasını verir. @eq:inv-ift-ball eşitsizliğindeki $r$ sayısı cinsinden $W$ için bir büyüklük verir. Ayrıca $\mathbf{g}(\mathbf{y})$ değerini hesaplamak için bir yöntem verir: $\boldsymbol{\varphi}_{\mathbf{y}}$ dönüşümünü $\mathbf{a}$ noktasından başlayarak yineleyin; her adım hatayı en az yarıya indirir. Yöntem bütün adımlarda tek bir $A^{-1}$ matrisini kullanır. @sec:inv-newton kısmındaki Newton yöntemi matrisi her adımda günceller ve çok daha hızlı yakınsar.
 
-$\mathbf{f}$ dönüşümünün $C^1$ sınıfından olması koşulu gereklidir. @exr:inv-not-c1 alıştırmasında tek değişkenli bir fonksiyon her yerde türevlenebilir ve $f'(0) = 1$ olur, ama $0$ çevresindeki hiçbir aralıkta bire bir değildir. Türevi $0$ noktasında sürekli değildir, bu yüzden Adım 1 bozulur.
+$\mathbf{f}$ dönüşümünün $C^1$ sınıfından olması koşulu gereklidir. @exr:inv-not-c1 alıştırmasında tek değişkenli bir fonksiyon her yerde türevlenebilir ve $f'(0) = 1$ olur, ama $0$ çevresindeki hiçbir aralıkta birebir değildir. Türevi $0$ noktasında sürekli değildir, bu yüzden Adım 1 bozulur.
 
 ::: remark rem:inv-ck (Daha pürüzsüz dönüşümlerin tersleri de daha pürüzsüzdür)
 $\mathbf{f}$ bir $k \ge 1$ için $C^k$ sınıfındansa, yerel ters $\mathbf{g}$ de $C^k$ sınıfındandır. $k = 1$ için bu, teoremdir. $k - 1 \ge 1$ için doğru olduğunu varsayalım ve $\mathbf{f}$, $C^k$ sınıfından olsun. O zaman $\mathbf{g}$, $C^{k-1}$ sınıfındandır. @eq:inv-ift-derivative gereğince $D\mathbf{g}$, üç dönüşümün bileşkesidir. Birincisi $C^{k-1}$ sınıfından olan $\mathbf{g}$'dir. İkincisi, elemanları $C^{k-1}$ sınıfından olan $\mathbf{x} \mapsto D\mathbf{f}(\mathbf{x})$ dönüşümüdür. Üçüncüsü, elemanları $M$'nin elemanlarına göre polinomların oranları olan ve $\det M \ne 0$ olan yerde $C^\infty$ sınıfından olan $M \mapsto M^{-1}$ ters alma dönüşümüdür. @prop:hder-ck-rules gereğince $D\mathbf{g}$ matrisinin elemanları $C^{k-1}$ sınıfındandır, dolayısıyla $\mathbf{g}$, $C^k$ sınıfındandır (@def:class-ck-rn). Aynı akıl yürütme $k = \infty$ için de geçerlidir.

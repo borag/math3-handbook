@@ -79,7 +79,7 @@ $$ \lVert \varphi_s(\boldsymbol{\eta}) - \varphi_t(\boldsymbol{\xi}) \rVert \le 
 $\boldsymbol{\eta}$, $\boldsymbol{\xi}$'ye yakınken birinci terim küçüktür. $s \mapsto \varphi_s(\boldsymbol{\xi})$ çözümü sürekli olduğundan, $s$, $t$'ye yakınken ikinci terim küçüktür.
 :::
 
-Özellikle her $\varphi_t$ zaman-$t$ dönüşümü, $W_t = \{ \boldsymbol{\xi} : t \in J(\boldsymbol{\xi}) \}$ açık kümesi üzerinde tanımlıdır ve orada süreklidir. @thm:exu-flow gereğince bu dönüşüm $W_t$'yi bire bir olarak $W_{-t}$ üzerine gönderir; tersi, yine sürekli olan $\varphi_{-t}$'dir. Yani her zaman-$t$ dönüşümü açık kümeler arasında bir homeomorfizmadır. $x' = x^2$ için $t > 0$ iken $W_t = (-\infty, 1/t)$ açıktır; önerme de bunu söyler.
+Özellikle her $\varphi_t$ zaman-$t$ dönüşümü, $W_t = \{ \boldsymbol{\xi} : t \in J(\boldsymbol{\xi}) \}$ açık kümesi üzerinde tanımlıdır ve orada süreklidir. @thm:exu-flow gereğince bu dönüşüm $W_t$'yi birebir olarak $W_{-t}$ üzerine gönderir; tersi, yine sürekli olan $\varphi_{-t}$'dir. Yani her zaman-$t$ dönüşümü açık kümeler arasında bir homeomorfizmadır. $x' = x^2$ için $t > 0$ iken $W_t = (-\infty, 1/t)$ açıktır; önerme de bunu söyler.
 
 Süreklilik zamanın her kompakt aralığında geçerlidir ama sabitler aralığa bağlıdır. $x' = x$ için akış $\varphi_t(\xi) = \xi e^t$ olur ve $d$ uzaklığındaki iki başlangıç, $t$ anında $d e^t$ uzaklığındadır. $\delta = \varepsilon e^{-T}$ sayısı uzaklığı $T$ anına kadar $\varepsilon$'un altında tutar ama hiçbir $\delta$ bütün $T$ için işe yaramaz. Süreklilik sabit bir zaman hakkında bir ifadedir ve @sec:dep-sensitive uzun zamanlara döner.
 

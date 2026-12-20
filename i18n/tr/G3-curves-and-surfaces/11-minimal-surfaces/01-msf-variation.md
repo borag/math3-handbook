@@ -58,7 +58,7 @@ Burada $C'$ bir sabittir. $t$'ye bölün ve $t \to 0$ için limite geçin.
 Orijin merkezli $r$ yarıçaplı kürede dış normali $N = \mathbf{x}/r$ ve $\varphi = 1$ alın. O zaman $N_u = \mathbf{x}_u / r$ olur, dolayısıyla $e = -E/r$, $f = -F/r$, $g = -G/r$ ve $H = -1/r$ bulunur. $\mathbf{x}^t = (1 + t/r)\mathbf{x}$ varyasyonu, yarıçapı $r + t$ olan küredir. Formül $A'(0) = -2 \cdot (-1/r) \cdot 4\pi r^2 = 8\pi r$ verir. Bu da $4\pi(r + t)^2$ ifadesinin $t = 0$'daki türevidir.
 :::
 
-@eq:msf-first-variation eşitliğindeki işaretin bir anlamı vardır. $H$ işareti $N$ ile birlikte değiştiği için $HN$ vektörü $N$'nin seçimine bağlı değildir. $HN$ doğrultusundaki bir itme alanı küçültür. @ex:msf-sphere-variation örneğindeki kürede $HN = -\mathbf{x}/r^2$ merkeze doğru bakar.
+@eq:msf-first-variation eşitliğindeki işaretin bir anlamı vardır. $H$ işareti $N$ ile birlikte değiştiği için $HN$ vektörü $N$'nin seçimine bağlı değildir. $HN$ yönündeki bir itme alanı küçültür. @ex:msf-sphere-variation örneğindeki kürede $HN = -\mathbf{x}/r^2$ merkeze doğru bakar.
 
 ## Minimal yüzeyler
 

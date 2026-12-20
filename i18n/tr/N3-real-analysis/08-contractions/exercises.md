@@ -123,9 +123,9 @@ $F$, $L$ sabitli $f_1, \dots, f_m$ yinelenen fonksiyon sisteminin çekicisi olsu
 ::: exercise exr:cmap-cantor-ifs {level=3}
 $\mathbb{R}$ üzerinde $f_1(x) = x/3$ ve $f_2(x) = x/3 + \tfrac23$ olsun ve $C$, aşamaları $C_n$ olan Cantor kümesi olsun.
 
-1. @prop:cpt-cantor-digits içindeki üçlü tabanlı rakamları kullanarak $f_1(C) \cup f_2(C) = C$ olduğunu gösterin. $C$ kümesinin bu sistemin çekicisi olduğunu çıkarın.
+1. @prop:cpt-cantor-digits içindeki üçlü tabanlı basamakları kullanarak $f_1(C) \cup f_2(C) = C$ olduğunu gösterin. $C$ kümesinin bu sistemin çekicisi olduğunu çıkarın.
 2. $H^n([0, 1]) = C_n$ olduğunu gösterin ve @thm:cmap-hutchinson teoremini @ex:cmap-hausdorff-cantor ile karşılaştırın.
-3. $x/4$, $x/4 + \tfrac34$ sisteminin çekicisini, noktalarının $4$ tabanındaki rakamlarıyla tanımlayın ve @exr:cpt-box-dimension içindeki $D$ kümesiyle karşılaştırın.
+3. $x/4$, $x/4 + \tfrac34$ sisteminin çekicisini, noktalarının $4$ tabanındaki basamaklarıyla tanımlayın ve @exr:cpt-box-dimension içindeki $D$ kümesiyle karşılaştırın.
 :::
 
 ::: exercise exr:cmap-edelstein-iterates {level=3}

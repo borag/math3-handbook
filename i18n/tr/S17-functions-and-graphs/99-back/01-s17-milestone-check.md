@@ -15,7 +15,7 @@ Bu kontrol, kitabın son testidir. 15 sorusu vardır ve her bölümden en az bir
 3. Her fonksiyon çift fonksiyon mu, tek fonksiyon mu, yoksa hiçbiri mi? (a) $x^4 - 3x^2$ (b) $\frac{x}{x^2 + 1}$ (c) $(x + 1)^2$. (c) fonksiyonunu bir çift fonksiyon ile bir tek fonksiyonun toplamı olarak yazın.
 4. $|2x - 3| = x + 3$ denklemini çözün. $y = |x - 1| + |x + 2|$ grafiğinin kabaca çizimini yapın ve en küçük değerini bulun.
 5. $f(x) = x^2 + 1$ ve $g(x) = \sqrt{x - 1}$ olsun. $f(g(x))$ ve $g(f(x))$ ifadelerini tanım kümeleriyle birlikte bulun. $f$ ve $g$ birbirinin ters fonksiyonu mudur?
-6. $f(x) = \frac{2x + 1}{x - 3}$ fonksiyonunun bire bir olduğunu gösterin ve tersini bulun. $f$ ve tersinin tanım kümesini ve görüntü kümesini verin.
+6. $f(x) = \frac{2x + 1}{x - 3}$ fonksiyonunun birebir olduğunu gösterin ve tersini bulun. $f$ ve tersinin tanım kümesini ve görüntü kümesini verin.
 7. $2x^3 - 3x^2 + 4x - 5$ polinomunu $x^2 + 1$ polinomuna bölün ve sonucu bir polinom artı bir basit kesir olarak yazın. $x^3 - 4x + 2$ polinomunu $x - 2$ polinomuna bölmek için Horner yöntemini kullanın.
 8. $x - 2$ ifadesinin $x^3 + kx^2 - x + 6$ polinomunun bir çarpanı olması için $k$ sayısını bulun. Sonra bu polinomun bütün köklerini bulun.
 9. $2x^3 - x^2 - 7x + 6$ polinomunun bütün rasyonel köklerini bulun ve çarpanlarına ayırın. $x^3 - 3x - 1$ polinomunun rasyonel kökü olmadığını gösterin.

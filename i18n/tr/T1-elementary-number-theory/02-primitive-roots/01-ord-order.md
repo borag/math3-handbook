@@ -1,18 +1,18 @@
 ---
-title: Birimsel bir elemanın mertebesi
+title: Tersinir bir elemanın mertebesi
 source: content/T1-elementary-number-theory/02-primitive-roots/01-ord-order.md
 source_hash: "f3ef0093"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Euler teoremi, her birimsel elemanı 1'e götüren bir üs verir. Tek tek birimsel elemanlar için çoğu zaman daha küçük bir üs de aynı işi görür. 11 modülünde $\varphi(11) = 10$ olduğu hâlde $3^5 \equiv 1$ olur. 12 modülünde ise her $a$ birimsel elemanı için $a^2 \equiv 1$ olur.
+Euler teoremi, her tersinir elemanı 1'e götüren bir üs verir. Tek tek tersinir elemanlar için çoğu zaman daha küçük bir üs de aynı işi görür. 11 modülünde $\varphi(11) = 10$ olduğu hâlde $3^5 \equiv 1$ olur. 12 modülünde ise her $a$ tersinir elemanı için $a^2 \equiv 1$ olur.
 
 ::: definition def:ord-order (n modülünde mertebe)
 $n \geq 2$ ve $\gcd(a, n) = 1$ olsun. $a^k \equiv 1 \pmod n$ koşulunu sağlayan en küçük $k \geq 1$ tam sayısına $a$'nın $n$ modülündeki **çarpımsal mertebe**si (multiplicative order) denir. Bunu $\operatorname{ord}_n(a)$ ile yazarız ve çoğu zaman kısaca $a$'nın mertebesi deriz.
 :::
 
-Mertebe vardır, çünkü @prop:euler-theorem gereğince $a^{\varphi(n)} \equiv 1$ olur, yani $k \geq 1$ olan bir üs işe yarar. Yalnızca birimsel elemanların mertebesi vardır: $k \geq 1$ için $a^k \equiv 1$ ise $a \cdot a^{k-1} \equiv 1$ olur, dolayısıyla $a$ birimsel elemandır. 11 modülündeki mertebeler şunlardır:
+Mertebe vardır, çünkü @prop:euler-theorem gereğince $a^{\varphi(n)} \equiv 1$ olur, yani $k \geq 1$ olan bir üs işe yarar. Yalnızca tersinir elemanların mertebesi vardır: $k \geq 1$ için $a^k \equiv 1$ ise $a \cdot a^{k-1} \equiv 1$ olur, dolayısıyla $a$ tersinir elemandır. 11 modülündeki mertebeler şunlardır:
 
 $$
 \begin{array}{c|cccccccccc} a & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\ \hline \operatorname{ord}_{11}(a) & 1 & 10 & 5 & 5 & 5 & 10 & 10 & 10 & 5 & 2 \end{array}
@@ -28,15 +28,15 @@ $\gcd(a, n) = 1$ ve $d = \operatorname{ord}_n(a)$ olsun. O zaman ancak ve ancak 
 $m$'yi $d$'ye bölün: $0 \leq r < d$ olmak üzere $m = qd + r$. O zaman $a^m = (a^d)^q a^r \equiv a^r$ olur. $a^m \equiv 1$ ise $a^r \equiv 1$ olur ve $d$, 1 veren en küçük pozitif üs olduğundan $r = 0$ çıkar. Yani $d \mid m$. Tersine, $m = qd$ ise $a^m = (a^d)^q \equiv 1$ olur. İkinci iddia için $i \geq j$ alın ve $a^i \equiv a^j$ denkliğini $a^j$'nin tersiyle çarpın: bu denklik ancak ve ancak $a^{i-j} \equiv 1$ ise, yani $d \mid i - j$ ise sağlanır. Euler teoremi ve birinci iddia $d \mid \varphi(n)$ sonucunu verir.
 :::
 
-Demek ki $1, a, a^2, \dots, a^{d-1}$ kuvvetleri $d$ farklı birimsel elemandır ve bunlardan sonra liste $d$ periyoduyla tekrar eder. Birimsel elemanların saatinde $a$'nın kuvvetleri, @fig:ord-opening içindeki resimde olduğu gibi, $d$ uzunluğunda kapalı bir devir oluşturur. Önerme büyük kuvvetleri de kolaylaştırır. 11 modülünde $5 \mid 1000$ olduğundan $3^{1000} \equiv 1$ olur.
+Demek ki $1, a, a^2, \dots, a^{d-1}$ kuvvetleri $d$ farklı tersinir elemandır ve bunlardan sonra liste $d$ periyoduyla tekrar eder. Tersinir elemanların saatinde $a$'nın kuvvetleri, @fig:ord-opening içindeki resimde olduğu gibi, $d$ uzunluğunda kapalı bir devir oluşturur. Önerme büyük kuvvetleri de kolaylaştırır. 11 modülünde $5 \mid 1000$ olduğundan $3^{1000} \equiv 1$ olur.
 
 @fig:ord-orders-table içindeki resim, 20'ye kadar bütün modüller için mertebeleri gösterir. Bazı satırlarda $\varphi(n)$'ye eşit bir mertebe görünür, 8, 12, 15, 16 ve 20 satırlarında ise görünmez. Bu örüntüyü @sec:ord-which-n kısmı açıklar.
 
 ::: figure fig:ord-orders-table {fig=t1-ord-orders-table width=0.95}
-$n = 2, \dots, 20$ için $n$ modülündeki mertebeler. $n$ satırı ile $a$ sütununun kesiştiği hücre $\operatorname{ord}_n(a)$ değerini taşır. $a$ birimsel eleman değilse hücrede bir nokta vardır. Mavi hücrelerin mertebesi $\varphi(n)$'dir. 8, 12, 15, 16 ve 20 satırlarında (turuncu) mavi hücre yoktur.
+$n = 2, \dots, 20$ için $n$ modülündeki mertebeler. $n$ satırı ile $a$ sütununun kesiştiği hücre $\operatorname{ord}_n(a)$ değerini taşır. $a$ tersinir eleman değilse hücrede bir nokta vardır. Mavi hücrelerin mertebesi $\varphi(n)$'dir. 8, 12, 15, 16 ve 20 satırlarında (turuncu) mavi hücre yoktur.
 :::
 
-$a$'nın bir kuvvetini aldığımızda mertebe nasıl değişir? $d$ mertebeli bir birimsel elemanın kuvvetinin mertebesi $d$'yi böler. Tam değer bir en büyük ortak bölene bağlıdır.
+$a$'nın bir kuvvetini aldığımızda mertebe nasıl değişir? $d$ mertebeli bir tersinir elemanın kuvvetinin mertebesi $d$'yi böler. Tam değer bir en büyük ortak bölene bağlıdır.
 
 ::: proposition prop:ord-order-of-power (Bir kuvvetin mertebesi)
 $\gcd(a, n) = 1$, $d = \operatorname{ord}_n(a)$ ve $k \geq 1$ olsun. O zaman

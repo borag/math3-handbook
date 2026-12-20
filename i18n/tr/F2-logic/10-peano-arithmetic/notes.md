@@ -12,7 +12,7 @@ R. Dedekind 1888'de doğal sayıları tümevarım özelliğiyle karakterize etti
 
 ## Buradan nereye
 
-Bölüm 11, formülleri ve ispatları sayılarla kodlar. Her hesaplanabilir fonksiyonun $\mathfrak{N}$ içinde bir $\Sigma_1$ formülüyle tanımlandığını belirtir ve @sec:pa-proves içindeki, $\mathsf{Q}$'nun her doğru $\Sigma_1$ cümlesini ispatladığı olgusunu kullanır. Bunlardan yola çıkarak Gödel'in eksiklik teoremlerini ifade eder. Bu teoremler, $\mathsf{PA}$'nın karara bağlayamadığı cümleler verir. F3, Küme Teorisi, $\varepsilon_0$'ın altındaki ordinalleri kurar ve @thm:pa-goodstein içindeki madde 1'i bunlarla ispatlar. F5, Hesaplanabilirlik, @sec:pa-independent içindeki hesaplanabilir fonksiyonları tanımlar. F8, Model Teorisi, $\mathsf{PA}$'nın modellerini daha ayrıntılı inceler. F13, İspat Teorisi, $\mathsf{PA}$'nın gücünü $\varepsilon_0$ ordinaliyle ölçer. Bu da Goodstein dizileri üzerindeki sonuçları açıklar.
+Bölüm 11, formülleri ve ispatları sayılarla kodlar. Her hesaplanabilir fonksiyonun $\mathfrak{N}$ içinde bir $\Sigma_1$ formülüyle tanımlandığını belirtir ve @sec:pa-proves içindeki, $\mathsf{Q}$'nun her doğru $\Sigma_1$ cümlesini ispatladığı olgusunu kullanır. Bunlardan yola çıkarak Gödel'in eksiklik teoremlerini ifade eder. Bu teoremler, $\mathsf{PA}$'nın karara bağlayamadığı cümleler verir. F3, Kümeler Teorisi, $\varepsilon_0$'ın altındaki ordinalleri kurar ve @thm:pa-goodstein içindeki madde 1'i bunlarla ispatlar. F5, Hesaplanabilirlik, @sec:pa-independent içindeki hesaplanabilir fonksiyonları tanımlar. F8, Model Teorisi, $\mathsf{PA}$'nın modellerini daha ayrıntılı inceler. F13, İspat Teorisi, $\mathsf{PA}$'nın gücünü $\varepsilon_0$ ordinaliyle ölçer. Bu da Goodstein dizileri üzerindeki sonuçları açıklar.
 
 ## Başka kitaplar
 

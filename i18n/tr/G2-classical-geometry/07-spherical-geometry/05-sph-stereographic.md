@@ -15,7 +15,7 @@ $$s(x) = \frac{(x_1, x_2)}{1 - x_3}.$$
 
 Doğrunun $N + t(x - N)$ noktasının üçüncü koordinatı $t = 1/(1 - x_3)$ için $0$ olur ve bu, formülü verir. $r^2 = u^2 + v^2$ olsun. Ters dönüşüm şudur:
 $$s^{-1}(u, v) = \frac{(2u, \, 2v, \, r^2 - 1)}{r^2 + 1}.$$
-Bunu kontrol etmek için sağdaki vektörün uzunluğunun $1$ olduğuna bakın, çünkü $4r^2 + (r^2 - 1)^2 = (r^2 + 1)^2$'dir. Bu vektörün üçüncü koordinatından $1 - x_3 = 2/(r^2 + 1)$ çıkar, bu yüzden $s$ onu $(u, v)$ noktasına götürür. Demek ki $s$, $S^2 \setminus \{ N \}$ kümesinden düzleme bire bir ve örten bir dönüşümdür. Ekvatoru sabit tutar ve güney yarım küreyi birim dairenin içine götürür. @fig:sph-stereographic içindeki resim dönüşümü gösterir.
+Bunu kontrol etmek için sağdaki vektörün uzunluğunun $1$ olduğuna bakın, çünkü $4r^2 + (r^2 - 1)^2 = (r^2 + 1)^2$'dir. Bu vektörün üçüncü koordinatından $1 - x_3 = 2/(r^2 + 1)$ çıkar, bu yüzden $s$ onu $(u, v)$ noktasına götürür. Demek ki $s$, $S^2 \setminus \{ N \}$ kümesinden düzleme birebir ve örten bir dönüşümdür. Ekvatoru sabit tutar ve güney yarım küreyi birim dairenin içine götürür. @fig:sph-stereographic içindeki resim dönüşümü gösterir.
 
 ::: figure fig:sph-stereographic {fig=g2-sph-stereographic width=1}
 (a) $N$ noktasından geçen bir kesit: $N$'den $x$'e çizilen doğru $x_3 = 0$ düzlemiyle $s(x)$ noktasında kesişir. (b) $N$'den geçen $C_1$ çemberi bir doğruya, $C_2$ çemberi bir çembere gider. Resmi çizen program iki görüntüyü de kontrol eder.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$p$ modülünde birimsel elemanların yarısı kalandır, ama hangi yarısı? @fig:qres-runs içindeki resim 101 modülündeki kalanları bir çubuk kod olarak gösterir. Rastgele görünürler ve sayılar teorisinin büyük bir kısmı bunu kesin hâle getirmeye çalışır. Bu kısım iki kesin sayımı ve bir sınırı temel araçlarla ispatlar.
+$p$ modülünde tersinir elemanların yarısı kalandır, ama hangi yarısı? @fig:qres-runs içindeki resim 101 modülündeki kalanları bir çubuk kod olarak gösterir. Rastgele görünürler ve sayı teorisinin büyük bir kısmı bunu kesin hâle getirmeye çalışır. Bu kısım iki kesin sayımı ve bir sınırı temel araçlarla ispatlar.
 
 ::: figure fig:qres-runs {fig=t1-qres-runs width=0.95}
 101 modülündeki kalanlar: 1'den 100'e kadar karesel kalan olan her $a$ için bir çubuk vardır. $-1$, 101 modülünde bir kalan olduğu için örüntü simetriktir. Ardışık kalanların en uzun dizisi $19, \dots, 25$'tir.
@@ -22,7 +22,7 @@ $$
 :::
 
 ::: proof
-Her $x$ için, $p$ modülünde $y^2 \equiv x^2 + a$ koşulunu sağlayan $y$'lerin sayısı $1 + \left(\frac{x^2 + a}{p}\right)$'dir. Bu yüzden $y^2 - x^2 \equiv a$ koşulunu sağlayan $(x, y)$ ikililerinin $N$ sayısı, $S$ toplam olmak üzere $p + S$'dir. İkilileri başka bir yolla sayalım. $u = y - x$ ve $v = y + x$ alalım. 2 bir birimsel eleman olduğundan $(x, y)$ ve $(u, v)$ ikilileri bire bir karşılık gelir ve koşul $uv \equiv a$ olur. $p - 1$ birimsel elemanın her biri, yani her $u$, tek bir $v$ verir; $u = 0$ ise hiç $v$ vermez. Böylece $N = p - 1$ ve $S = -1$ bulunur.
+Her $x$ için, $p$ modülünde $y^2 \equiv x^2 + a$ koşulunu sağlayan $y$'lerin sayısı $1 + \left(\frac{x^2 + a}{p}\right)$'dir. Bu yüzden $y^2 - x^2 \equiv a$ koşulunu sağlayan $(x, y)$ ikililerinin $N$ sayısı, $S$ toplam olmak üzere $p + S$'dir. İkilileri başka bir yolla sayalım. $u = y - x$ ve $v = y + x$ alalım. 2 bir tersinir eleman olduğundan $(x, y)$ ve $(u, v)$ ikilileri birebir karşılık gelir ve koşul $uv \equiv a$ olur. $p - 1$ tersinir elemanın her biri, yani her $u$, tek bir $v$ verir; $u = 0$ ise hiç $v$ vermez. Böylece $N = p - 1$ ve $S = -1$ bulunur.
 :::
 
 $\pm 1$ değerli (en çok ikisi sıfır olan) $p$ terimin bu toplamı olabildiğince küçüktür. Yani $x^2 + a$ değerlerinin neredeyse tam olarak yarısı kalan, yarısı kalan olmayandır. @exr:qres-consecutive alıştırması ardışık kalanlardan oluşan $a, a + 1$ ikililerini saymak için bu toplamı kullanır. Bunların sayısı $(p - 4 - \left(\frac{-1}{p}\right))/4$'tür; bu, $p = 101$ için @fig:qres-runs içindeki resimde olduğu gibi 24 eder.
@@ -41,7 +41,7 @@ $$
 burada @prop:qres-quadratic-sum önermesi $a$ yerine $-a$ ile kullanıldı.
 :::
 
-$p = 13$ ve $a = 1$ için $13 - 1 = 12$ nokta vardır ve bunlar @fig:qres-circle-points içindeki resimde gösterilmiştir. $p = 7$ için $7 + 1 = 8$ nokta vardır. Gerçel $x^2 + y^2 = 1$ çemberinin sonsuz sayıda noktası vardır, ama $p$ modülündeki nokta sayısı, bir doğrunun nokta sayısı olan $p$'ye yakındır.
+$p = 13$ ve $a = 1$ için $13 - 1 = 12$ nokta vardır ve bunlar @fig:qres-circle-points içindeki resimde gösterilmiştir. $p = 7$ için $7 + 1 = 8$ nokta vardır. Gerçek $x^2 + y^2 = 1$ çemberinin sonsuz sayıda noktası vardır, ama $p$ modülündeki nokta sayısı, bir doğrunun nokta sayısı olan $p$'ye yakındır.
 
 ::: figure fig:qres-circle-points {fig=t1-qres-circle-points width=0.6}
 169 ikili $(x, y)$ arasında $x^2 + y^2 \equiv 1 \pmod{13}$ denkliğinin on iki çözümü. Örüntü, $x \mapsto -x$, $y \mapsto -y$ dönüşümleri ve $x$ ile $y$'nin yer değiştirmesi altında simetriktir.

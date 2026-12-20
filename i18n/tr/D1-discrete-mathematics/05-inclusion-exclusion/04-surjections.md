@@ -6,17 +6,17 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1 bir $n$ elemanlı kümeden bir $k$ elemanlı kümeye giden bütün fonksiyonları, Bölüm 2 de bunların bire bir olanlarını saydı. [[surjective|Örten]] fonksiyonlar, yani hedef kümenin tamamını değer olarak alan fonksiyonlar açık kalmıştı: on iki katlı yol tablosunda onların hücresi bu bölümü gösteriyordu. İçerme ve dışlama bu hücreyi doldurur.
+Bölüm 1 bir $n$ elemanlı kümeden bir $k$ elemanlı kümeye giden bütün fonksiyonları, Bölüm 2 de bunların birebir olanlarını saydı. [[surjective|Örten]] fonksiyonlar, yani hedef kümenin tamamını değer olarak alan fonksiyonlar açık kalmıştı: on iki katlı yol tablosunda onların hücresi bu bölümü gösteriyordu. İçerme ve dışlama bu hücreyi doldurur.
 
 ## Örten fonksiyon sayıları
 
-Bir $X$ kümesinden bir $Y$ kümesine giden örten fonksiyonların sayısı yalnızca $\lvert X \rvert$ ve $\lvert Y \rvert$ sayılarına bağlıdır: bire bir örten $X \to [n]$ ve $Y \to [k]$ fonksiyonları, her örten $X \to Y$ fonksiyonunu örten bir $[n] \to [k]$ fonksiyonuna, bu fonksiyonu da geri ona dönüştürür. Bu yüzden $[n]$ kümesinden $[k]$ kümesine giden örten fonksiyonları saymak yeterlidir.
+Bir $X$ kümesinden bir $Y$ kümesine giden örten fonksiyonların sayısı yalnızca $\lvert X \rvert$ ve $\lvert Y \rvert$ sayılarına bağlıdır: birebir örten $X \to [n]$ ve $Y \to [k]$ fonksiyonları, her örten $X \to Y$ fonksiyonunu örten bir $[n] \to [k]$ fonksiyonuna, bu fonksiyonu da geri ona dönüştürür. Bu yüzden $[n]$ kümesinden $[k]$ kümesine giden örten fonksiyonları saymak yeterlidir.
 
 ::: definition def:surjection-count (Örten fonksiyon sayısı)
 $n, k \ge 0$ tam sayıları için **örten fonksiyon sayısı** (surjection number) $\operatorname{Sur}(n, k)$, $[n]$ kümesinden $[k]$ kümesine giden örten fonksiyonların sayısıdır.
 :::
 
-$[3]$ kümesinden $[2]$ kümesine giden bir fonksiyon sabit olmadıkça örtendir, bu yüzden $\operatorname{Sur}(3, 2) = 2^3 - 2 = 6$ olur. $n < k$ ise $[n]$ üzerinde tanımlı bir fonksiyon en çok $n$ değer alır, bu yüzden $\operatorname{Sur}(n, k) = 0$ olur. $[n]$ kümesinden $[n]$ kümesine giden örten bir fonksiyon bire bir örtendir, bu yüzden $\operatorname{Sur}(n, n) = n!$ olur. Ayrıca boş fonksiyon sayesinde $\operatorname{Sur}(0, 0) = 1$, $n \ge 1$ için ise $\operatorname{Sur}(n, 0) = 0$ olur.
+$[3]$ kümesinden $[2]$ kümesine giden bir fonksiyon sabit olmadıkça örtendir, bu yüzden $\operatorname{Sur}(3, 2) = 2^3 - 2 = 6$ olur. $n < k$ ise $[n]$ üzerinde tanımlı bir fonksiyon en çok $n$ değer alır, bu yüzden $\operatorname{Sur}(n, k) = 0$ olur. $[n]$ kümesinden $[n]$ kümesine giden örten bir fonksiyon birebir örtendir, bu yüzden $\operatorname{Sur}(n, n) = n!$ olur. Ayrıca boş fonksiyon sayesinde $\operatorname{Sur}(0, 0) = 1$, $n \ge 1$ için ise $\operatorname{Sur}(n, 0) = 0$ olur.
 
 ::: theorem thm:surjection-count (Örten fonksiyonları saymak)
 $n, k \ge 0$ tam sayıları için
@@ -59,7 +59,7 @@ $$ S(n, k) = \frac{1}{k!} \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n . $$
 :::
 
 ::: proof
-Her örten $f$ fonksiyonunu $[n]$ kümesinin $\{ f^{-1}(1), \dots, f^{-1}(k) \}$ bölüntüsüne gönderin. Boş olmayan $k$ bloğa her bölüntü tam $k!$ örten fonksiyondan gelir: $k$ bloğa $1, \dots, k$ adlarını vermenin her yolu için bir tane (bloklar kümesinden $[k]$ kümesine bire bir örten bir fonksiyon, @thm:count-permutations). Bölme kuralı (@prop:sel-division-rule) $\operatorname{Sur}(n, k) = k! \, S(n, k)$ verir. Sonra @eq:ie-surjections eşitliğini kullanın.
+Her örten $f$ fonksiyonunu $[n]$ kümesinin $\{ f^{-1}(1), \dots, f^{-1}(k) \}$ bölüntüsüne gönderin. Boş olmayan $k$ bloğa her bölüntü tam $k!$ örten fonksiyondan gelir: $k$ bloğa $1, \dots, k$ adlarını vermenin her yolu için bir tane (bloklar kümesinden $[k]$ kümesine birebir örten bir fonksiyon, @thm:count-permutations). Bölme kuralı (@prop:sel-division-rule) $\operatorname{Sur}(n, k) = k! \, S(n, k)$ verir. Sonra @eq:ie-surjections eşitliğini kullanın.
 :::
 
 $n = 4$, $k = 3$ durumunu @fig:ie-surjections içindeki resim gösterir: her biri $3! = 6$ yolla adlandırılan altı bölüntü 36 örten fonksiyonu verir.

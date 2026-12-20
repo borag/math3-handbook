@@ -39,7 +39,7 @@ $a \geq 2$ olsun. $a^{n-1} \equiv 1 \pmod n$ olan bileşik bir $n$ sayısına $a
 $10^2 \leq x \leq 10^6$ için $x$'e kadar olan asalların, 2 tabanına göre sahte asalların ve Carmichael sayılarının sayısı, logaritmik ölçeklerle. $10^6$'ya kadar bu sayılar 78 498, 245 ve 43'tür. 2 tabanına göre ilk sahte asal 341'dir ve $10^4$'ün altında bunlardan 22 tane vardır.
 :::
 
-$n$ bir $b$ birimsel elemanı için testi geçemiyorsa, birimsel elemanların en az yarısı için de geçemez. Gerçekten, $a$ bir yalancı ise, yani $a^{n-1} \equiv 1$ ise, $(ab)^{n-1} \equiv b^{n-1} \not\equiv 1$ olur. Böylece $a \mapsto ab$ yalancıları öbür birimsel elemanlara bire bir gönderir ve en çok $\varphi(n)/2$ yalancı vardır. O zaman @alg:prt-fermat algoritmasının her turu yanlış cevap olasılığını yarıya indirirdi. Sorun şudur: bazı bileşik sayılarda böyle bir $b$ yoktur.
+$n$ bir $b$ tersinir elemanı için testi geçemiyorsa, tersinir elemanların en az yarısı için de geçemez. Gerçekten, $a$ bir yalancı ise, yani $a^{n-1} \equiv 1$ ise, $(ab)^{n-1} \equiv b^{n-1} \not\equiv 1$ olur. Böylece $a \mapsto ab$ yalancıları öbür tersinir elemanlara birebir gönderir ve en çok $\varphi(n)/2$ yalancı vardır. O zaman @alg:prt-fermat algoritmasının her turu yanlış cevap olasılığını yarıya indirirdi. Sorun şudur: bazı bileşik sayılarda böyle bir $b$ yoktur.
 
 ## Carmichael sayıları
 

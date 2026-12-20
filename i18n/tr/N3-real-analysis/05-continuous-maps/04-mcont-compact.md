@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kapalı ve sınırlı bir aralıkta N1, sürekli fonksiyonlar için üç teorem ispatladı: uç değer teoremi, Heine-Cantor teoremi ve sürekli bir bire bir örten fonksiyonun tersinin sürekliliği. Her ispatta yakınsak bir alt dizi alındı. Bölüm 4, bunun işe yaradığı kümelerin tam da kompakt kümeler olduğunu gösterdi. Bu yüzden üç teoremin üçü de kompakt metrik uzaylarda geçerlidir. Bu kısım birincisini ve üçüncüsünü ispatlar, ikincisi @sec:mcont-uniform kısmında ispatlanır.
+Kapalı ve sınırlı bir aralıkta N1, sürekli fonksiyonlar için üç teorem ispatladı: uç değer teoremi, Heine-Cantor teoremi ve sürekli bir birebir örten fonksiyonun tersinin sürekliliği. Her ispatta yakınsak bir alt dizi alındı. Bölüm 4, bunun işe yaradığı kümelerin tam da kompakt kümeler olduğunu gösterdi. Bu yüzden üç teoremin üçü de kompakt metrik uzaylarda geçerlidir. Bu kısım birincisini ve üçüncüsünü ispatlar, ikincisi @sec:mcont-uniform kısmında ispatlanır.
 
 ::: theorem thm:mcont-compact-image (Kompakt kümelerin sürekli görüntüleri)
 $f \colon X \to Y$ sürekli olsun ve $K \subseteq X$ kompakt olsun. O zaman $f(K)$ kompakttır.
@@ -55,10 +55,10 @@ Madde 3, iki kapalı küme için geçersizdir. $\mathbb{R}^2$'de $x$ ekseni ve $
 
 ## Ters dönüşümler
 
-@ex:mcont-circle-bijection örneğindeki dönüşüm, tersi sürekli olmayan sürekli bir bire bir örten dönüşümdür. Tanım kümesi olan $[0, 2\pi)$ kompakt değildir ve sorun buradan kaynaklanır.
+@ex:mcont-circle-bijection örneğindeki dönüşüm, tersi sürekli olmayan sürekli bir birebir örten dönüşümdür. Tanım kümesi olan $[0, 2\pi)$ kompakt değildir ve sorun buradan kaynaklanır.
 
-::: theorem thm:mcont-compact-bijection (Kompakt uzaylardan sürekli bire bir örten dönüşümler)
-$K$ kompakt bir metrik uzay ve $f \colon K \to Y$, bir $Y$ metrik uzayı üzerine sürekli bir bire bir örten dönüşüm olsun. O zaman $f$ bir homeomorfizmadır.
+::: theorem thm:mcont-compact-bijection (Kompakt uzaylardan sürekli birebir örten dönüşümler)
+$K$ kompakt bir metrik uzay ve $f \colon K \to Y$, bir $Y$ metrik uzayı üzerine sürekli bir birebir örten dönüşüm olsun. O zaman $f$ bir homeomorfizmadır.
 :::
 
 ::: proof

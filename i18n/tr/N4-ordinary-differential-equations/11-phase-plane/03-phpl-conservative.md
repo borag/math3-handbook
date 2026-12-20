@@ -68,7 +68,7 @@ Genliği $a$ olan sarkacın $T(a)$ periyodu, @eq:phpl-pendulum-period ile hesapl
 :::
 
 ::: pitfall pit:phpl-isochronous (Sarkaç kusursuz bir saat değildir)
-$x'' = -x$ doğrusal denkleminin periyodu her genlik için $2\pi$'dir ve aynısını sarkaç için söylemek cazip gelir. $\pi/3$ genliği için, yani $60$ derecede, periyot $6.743$ olur ve $2\pi$'den yüzde $7$ fazladır. Sarkaçlı bir saat, ancak genliği sabit kalırsa zamanı doğru tutar.
+$x'' = -x$ doğrusal denkleminin periyodu her genlik için $2\pi$'dir ve aynısını sarkaç için söylemek cazip gelir. $\pi/3$ genliği için, yani $60$ derecede, periyot $6.743$ olur ve $2\pi$'den $\%7$ fazladır. Sarkaçlı bir saat, ancak genliği sabit kalırsa zamanı doğru tutar.
 :::
 
 ::: example ex:phpl-double-well (İki kuyulu bir potansiyel)

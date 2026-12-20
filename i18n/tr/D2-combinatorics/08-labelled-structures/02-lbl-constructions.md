@@ -29,7 +29,7 @@ $$ c_n = \sum_{k=0}^{n} \binom{n}{k} a_k b_{n-k} . $$ {#eq:lbl-product}
 Bir etiketli çarpım, ilk parçasının etiket kümesi olarak $S$'yi, iki parçasının indirgemeleri olarak da $\alpha$ ile $\beta$'yı belirler. Bu yüzden farklı $(\alpha, \beta, S)$ üçlüleri farklı çarpımlar verir. $\lvert \alpha \rvert = k$ ve $\lvert \beta \rvert = n - k$ için $S$'nin $\binom{n}{k}$ seçimi vardır ve bu, @eq:lbl-product eşitliğini verir. @prop:gf-binomial-convolution gereğince $c_n$ dizisinin üstel üreteç fonksiyonu $A(x) B(x)$'tir.
 :::
 
-Çarpım izomorfizmaya göre birleşmeli olmalıdır. $k$ nesnenin çarpımı etiketleri sabit bir sırayla $k$ kümeye paylaştırır ve $k$ sınıfın çarpımının serisi $A_1(x) \cdots A_k(x)$'tir. Kavanozların sınıfı $\mathcal{U}$ ile çarpım, üzerinde hiçbir yapı olmayan bir etiket kümesi ekler. Örneğin bir permütasyon, bir etiket kümesi üzerindeki bir düzensiz sıralama ile sabit noktalardan oluşan bir kavanozdur, yani $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. Bu, D1'in düzensiz sıralamalar için kullandığı $1/(1 - x) = D(x) \exp x$ denklemidir.
+Çarpım izomorfizma farkıyla birleşmeli olmalıdır. $k$ nesnenin çarpımı etiketleri sabit bir sırayla $k$ kümeye paylaştırır ve $k$ sınıfın çarpımının serisi $A_1(x) \cdots A_k(x)$'tir. Kavanozların sınıfı $\mathcal{U}$ ile çarpım, üzerinde hiçbir yapı olmayan bir etiket kümesi ekler. Örneğin bir permütasyon, bir etiket kümesi üzerindeki bir düzensiz sıralama ile sabit noktalardan oluşan bir kavanozdur, yani $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. Bu, D1'in düzensiz sıralamalar için kullandığı $1/(1 - x) = D(x) \exp x$ denklemidir.
 
 ## Diziler
 
@@ -47,7 +47,7 @@ $\operatorname{SEQ}_k(\mathcal{A})$ sınıfının nesnelerinin bir birinci parç
 $\mathcal{A}$, $a_0 = 0$ olan bir etiketli sınıf olsun ve $k \ge 0$ olsun. $\operatorname{SEQ}_k(\mathcal{A})$ sınıfının bir $(\gamma_1, \dots, \gamma_k)$ nesnesinin parçaları $\gamma_1, \dots, \gamma_k$'dır.
 
 1. $\operatorname{SET}_k(\mathcal{A})$ sınıfı, bu nesnelerin parçalarının $\{\gamma_1, \dots, \gamma_k\}$ kümelerinden oluşur. Bu sınıfların $k \ge 0$ üzerinden toplamı olan $\operatorname{SET}(\mathcal{A})$ sınıfına **küme yapısı** (set construction) denir.
-2. $k \ge 1$ için $\operatorname{CYC}_k(\mathcal{A})$ sınıfı, döndürmeye göre alınan $\operatorname{SEQ}_k(\mathcal{A})$ nesnelerinden oluşur; yani $(\gamma_1, \dots, \gamma_k)$ ile $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ aynı devri verir. Bu sınıfların $k \ge 1$ üzerinden toplamı olan $\operatorname{CYC}(\mathcal{A})$ sınıfına **etiketli devir yapısı** (labelled cycle construction) denir.
+2. $k \ge 1$ için $\operatorname{CYC}_k(\mathcal{A})$ sınıfı, döndürme farkıyla alınan $\operatorname{SEQ}_k(\mathcal{A})$ nesnelerinden oluşur; yani $(\gamma_1, \dots, \gamma_k)$ ile $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ aynı devri verir. Bu sınıfların $k \ge 1$ üzerinden toplamı olan $\operatorname{CYC}(\mathcal{A})$ sınıfına **etiketli devir yapısı** (labelled cycle construction) denir.
 :::
 
 Bir etiketli nesnenin parçalarının etiket kümeleri kesişmez ve $a_0 = 0$ olduğu için her biri boş değildir. Bu yüzden parçalar $k$ farklı nesnedir. Sonraki teoremin dayandığı olgu budur ve bu olgu, iki parçanın eşit olabildiği etiketsiz nesnelerde geçersizdir.

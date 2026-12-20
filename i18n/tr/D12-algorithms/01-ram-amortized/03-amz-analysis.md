@@ -30,7 +30,7 @@ $x$, listedeki $n$ sayıdan biri olsun ve $\{1, \dots, n\}$ üzerinde düzgün d
 
 ## Küçük o ve küçük omega
 
-D1, $f(n)/g(n) \to 0$ olduğunda $g$'nin $f$'den daha hızlı büyüdüğünü söylemişti. Bunu $f(n) = o(g(n))$ diye yazarız. $g(n) = o(f(n))$ olduğunda da $f(n) = \omega(g(n))$ yazarız. Böylece @prop:growth-hierarchy gereğince $n = o(n \log n)$, $\log n = o(\sqrt{n})$ ve $n^2 = \omega(n \log n)$ olur. $f(n) = o(g(n))$ ise $f(n) = O(g(n))$ olur ama $f(n)$, $\Omega(g(n))$ değildir. Küçük o büyümeleri karşılaştırır, büyük O ise onları bir sabite kadar sınırlar.
+D1, $f(n)/g(n) \to 0$ olduğunda $g$'nin $f$'den daha hızlı büyüdüğünü söylemişti. Bunu $f(n) = o(g(n))$ diye yazarız. $g(n) = o(f(n))$ olduğunda da $f(n) = \omega(g(n))$ yazarız. Böylece @prop:growth-hierarchy gereğince $n = o(n \log n)$, $\log n = o(\sqrt{n})$ ve $n^2 = \omega(n \log n)$ olur. $f(n) = o(g(n))$ ise $f(n) = O(g(n))$ olur ama $f(n)$, $\Omega(g(n))$ değildir. Küçük o büyümeleri karşılaştırır, büyük O ise onları bir sabit farkıyla sınırlar.
 
 ## Toplamlar ve integraller
 

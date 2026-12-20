@@ -12,7 +12,7 @@ $$ f((1 - t) x + t y) \le (1 - t) f(x) + t f(y) \qquad \text{şu değerlerin her
 
 ## Genişletilmiş doğruda değerler
 
-Bir optimizasyon probleminde sık sık kısıtlar vardır: dışbükey bir $C$ kümesinin $x$ noktaları üzerinde $f(x)$ değerini minimize edin. Böyle bir problemi, tüm $\mathbb{R}^n$ üzerinde tanımlı tek bir fonksiyon olarak yazmak yararlıdır. Bunun için $+\infty$ değerine izin veririz. Kurallar şunlardır: gerçel $a$ için $a + \infty = \infty$, $t > 0$ için $t \cdot \infty = \infty$ ve $0 \cdot \infty = 0$.
+Bir optimizasyon probleminde sık sık kısıtlar vardır: dışbükey bir $C$ kümesinin $x$ noktaları üzerinde $f(x)$ değerini minimize edin. Böyle bir problemi, tüm $\mathbb{R}^n$ üzerinde tanımlı tek bir fonksiyon olarak yazmak yararlıdır. Bunun için $+\infty$ değerine izin veririz. Kurallar şunlardır: gerçek $a$ için $a + \infty = \infty$, $t > 0$ için $t \cdot \infty = \infty$ ve $0 \cdot \infty = 0$.
 
 ::: definition def:cvxf-extended (Genişletilmiş değerli dışbükey fonksiyon)
 $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ fonksiyonu, @eq:cvxf-convex bütün $x, y \in \mathbb{R}^n$ için geçerliyse dışbükeydir. Tanım kümesi $\operatorname{dom} f = \{ x : f(x) < \infty \}$ kümesidir. Tanım kümesi boş değilse fonksiyona has denir.

@@ -12,13 +12,13 @@ reviewed_by: ""
 Bir kombin için seçimlerin ağacı: üç gömlek, sonra iki pantolon. Kökten bir yaprağa giden her yol bir kombindir. Her gömleğin dal sayısı aynıdır, bu yüzden altı yaprak üç eşit grup oluşturur.
 :::
 
-Bu bölüm bu resmi, güvenebileceğiniz kurallara dönüştürür. Sayma bir bire bir eşlemeyle başlar: bir kümenin 12 elemanı olduğunu söylemek, elemanlarını 1'den 12'ye kadar olan sayılarla eşlemektir. Bu tek fikirden, ortak elemanı olmayan kümeler için toplama ilkesi ve art arda yapılan seçimler için çarpma ilkesi çıkar. Bunlarla fonksiyonları, alt kümeleri ve kelimeleri sayarsınız; cildin geri kalanı bu nesneleri tekrar tekrar sayar. Son iki kısım, bu kesimin her bölümünde kullanacağınız iki ispat yöntemini verir. Birincisi, sayımı zor bir kümeden kolay bir kümeye taşıyan bir bire bir eşlemedir. İkincisi, bir kümeyi iki yoldan sayıp iki cevabı eşitleyen iki yoldan saymadır. Sondaki el sıkışma sayımı, Bölüm 9'dan önce çizgeler hakkındaki ilk teoremdir.
+Bu bölüm bu resmi, güvenebileceğiniz kurallara dönüştürür. Sayma bir birebir eşlemeyle başlar: bir kümenin 12 elemanı olduğunu söylemek, elemanlarını 1'den 12'ye kadar olan sayılarla eşlemektir. Bu tek fikirden, ortak elemanı olmayan kümeler için toplama ilkesi ve art arda yapılan seçimler için çarpma ilkesi çıkar. Bunlarla fonksiyonları, alt kümeleri ve kelimeleri sayarsınız; cildin geri kalanı bu nesneleri tekrar tekrar sayar. Son iki kısım, bu kesimin her bölümünde kullanacağınız iki ispat yöntemini verir. Birincisi, sayımı zor bir kümeden kolay bir kümeye taşıyan bir birebir eşlemedir. İkincisi, bir kümeyi iki yoldan sayıp iki cevabı eşitleyen iki yoldan saymadır. Sondaki el sıkışma sayımı, Bölüm 9'dan önce çizgeler hakkındaki ilk teoremdir.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- bir kümeyi $\{1, \dots, n\}$ ile bire bir eşleyerek saymak ve ardışık sayıları sayarken yapılan bir fazla ya da bir eksik hatasından kaçınmak;
+- bir kümeyi $\{1, \dots, n\}$ ile birebir eşleyerek saymak ve ardışık sayıları sayarken yapılan bir fazla ya da bir eksik hatasından kaçınmak;
 - bir sayımı durumlara bölmek ve durumları toplama ilkesiyle toplamak;
 - seçim listelerini çarpma ilkesiyle saymak ve her adımdaki seçim sayısının önceki seçimlere bağlı olmadığını kontrol etmek;
 - iki sonlu küme arasındaki fonksiyonları, bir kümenin alt kümelerini ve bir alfabe üzerindeki kelimeleri saymak ve bunları bir programla listelemek;
@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-F1 Bölüm 4'teki kümeleri bilmeniz gerekir: birleşimler, [[disjoint|ayrık]] kümeler, [[cartesian-product|Kartezyen çarpım]] ve [[power-set|kuvvet kümesi]]. F1 Bölüm 5'ten [[function|fonksiyonlar]], özellikle [[bijective|bire bir örten]] fonksiyonlar ve tersleri, ayrıca $\{1, \dots, n\}$ üzerinde fonksiyon olarak [[sequence|diziler]] gerekir. F1 Bölüm 6'dan $A \times B$'nin alt kümeleri olarak [[relation|bağıntılar]] gerekir. Ayrıca, F1 Bölüm 7'nin ayrıntılı işlediği $n$ üzerinden tümevarımla ispatı bilmeniz gerekir. Bu bölümde analiz kullanılmaz.
+F1 Bölüm 4'teki kümeleri bilmeniz gerekir: birleşimler, [[disjoint|ayrık]] kümeler, [[cartesian-product|Kartezyen çarpım]] ve [[power-set|kuvvet kümesi]]. F1 Bölüm 5'ten [[function|fonksiyonlar]], özellikle [[bijective|birebir örten]] fonksiyonlar ve tersleri, ayrıca $\{1, \dots, n\}$ üzerinde fonksiyon olarak [[sequence|diziler]] gerekir. F1 Bölüm 6'dan $A \times B$'nin alt kümeleri olarak [[relation|bağıntılar]] gerekir. Ayrıca, F1 Bölüm 7'nin ayrıntılı işlediği $n$ üzerinden tümevarımla ispatı bilmeniz gerekir. Bu bölümde analiz kullanılmaz.

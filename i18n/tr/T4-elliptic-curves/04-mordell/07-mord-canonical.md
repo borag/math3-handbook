@@ -19,7 +19,7 @@ $E$, bir Weierstrass modelinin naif yüksekliği $h$ olan, $\mathbb{Q}$ üzerind
 $$ \hat{h}(P) = \lim_{n \to \infty} \frac{h(2^nP)}{4^n} . $$
 :::
 
-Buna Néron-Tate yüksekliği de denir. İki model, birbirinden sınırlı bir miktarla farklı naif yükseklikler verir ve $4^n$'ye bölmek bu farkı yok eder. Bu yüzden $\hat{h}$, $\mathbb{Q}$ üzerindeki izomorfizma farkı dışında yalnızca eğriye bağlıdır.
+Buna Néron-Tate yüksekliği de denir. İki model, birbirinden sınırlı bir miktarla farklı naif yükseklikler verir ve $4^n$'ye bölmek bu farkı yok eder. Bu yüzden $\hat{h}$, $\mathbb{Q}$ üzerindeki izomorfizma farkıyla yalnızca eğriye bağlıdır.
 
 ::: proposition prop:mord-canonical-quadratic (Kanonik yükseklik bir kuadratik formdur)
 $E$, $\mathbb{Q}$ üzerinde bir eliptik eğri olsun ve $c_E$, @eq:mord-double-error içindeki gibi olsun.

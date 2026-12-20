@@ -30,12 +30,12 @@ reviewed_by: ""
 :::
 
 ::: answer chk:quo-codimension
-1. $p \mapsto (p(0), p'(0))$ ile $\mathbb{R}^2$'ye giden dönüşüm doğrusaldır ve örtendir; $1 \mapsto (1, 0)$ ve $x \mapsto (0, 1)$. Çekirdeği bu alt uzaydır, bu yüzden eş boyut 2'dir.
+1. $p \mapsto (p(0), p'(0))$ ile $\mathbb{R}^2$'ye giden dönüşüm doğrusaldır ve örtendir; $1 \mapsto (1, 0)$ ve $x \mapsto (0, 1)$. Çekirdeği bu alt uzaydır, bu yüzden koboyut 2'dir.
 2. $x^4 + x + 1 = (x^2 + 1)(x^2 - 1) + x + 2$. Kalan $x + 2$'dir, bu yüzden yan küme $2 \cdot (1 + (x^2 + 1)) + 1 \cdot (x + (x^2 + 1))$ ile verilir.
 :::
 
 ::: answer chk:quo-exact-sequences
-1. Evet. İlk dönüşüm bire birdir, ikincisi örtendir ve $(x, y) \mapsto x - y$ dönüşümünün çekirdeği $x = y$ doğrusudur, bu da ilk dönüşümün görüntüsüdür.
+1. Evet. İlk dönüşüm birebirdir, ikincisi örtendir ve $(x, y) \mapsto x - y$ dönüşümünün çekirdeği $x = y$ doğrusudur, bu da ilk dönüşümün görüntüsüdür.
 2. $s(t) = (t, 0)$ ve $s(t) = (0, -t)$. İkisi de $g(s(t)) = t$ verir.
 :::
 
@@ -77,10 +77,10 @@ reviewed_by: ""
 :::
 
 ::: solution exr:quo-hamming
-1. $H$'nin 1, 2 ve 4. sütunları $e_1$, $e_2$, $e_3$'tür (düşük basamaktan başlayan ikilik rakamlar), bu yüzden $H$'nin rankı 3'tür. O zaman $\dim C = 7 - 3 = 4$ ve $C$'nin $2^4 = 16$ kod kelimesi vardır.
+1. $H$'nin 1, 2 ve 4. sütunları $e_1$, $e_2$, $e_3$'tür (düşük basamaktan başlayan ikilik basamaklar), bu yüzden $H$'nin rankı 3'tür. O zaman $\dim C = 7 - 3 = 4$ ve $C$'nin $2^4 = 16$ kod kelimesi vardır.
 2. $H \colon \mathbb{F}_2^7 \to \mathbb{F}_2^3$ örtendir ve çekirdeği $C$'dir, bu yüzden $\bar{H}$ bir $\mathbb{F}_2^7 / C \cong \mathbb{F}_2^3$ izomorfizmasıdır. $Hx$ değeri $x + C$ yan kümesini adlandırır ve iki vektör ancak ve ancak $Hx = Hy$ ise aynı yan kümededir.
-3. 0 vektörünün sendromu 0'dır ve $e_j$'nin sendromu, $j$'nin ikilik rakamları olan $j$. sütundur. Bu 8 sendromun hepsi farklıdır ve 8 yan küme vardır, bu yüzden her yan küme 8 vektörden tek birini içerir.
-4. $c$ gönderilip $c + e_j$ alınırsa sendrom $H(c + e_j) = He_j$'dir, yani $j$'nin ikilik rakamlarıdır. Demek ki sendrom hatanın konumudur ve $e_j$ eklemek hatayı düzeltir.
+3. 0 vektörünün sendromu 0'dır ve $e_j$'nin sendromu, $j$'nin ikilik basamakları olan $j$. sütundur. Bu 8 sendromun hepsi farklıdır ve 8 yan küme vardır, bu yüzden her yan küme 8 vektörden tek birini içerir.
+4. $c$ gönderilip $c + e_j$ alınırsa sendrom $H(c + e_j) = He_j$'dir, yani $j$'nin ikilik basamaklarıdır. Demek ki sendrom hatanın konumudur ve $e_j$ eklemek hatayı düzeltir.
 :::
 
 ::: solution exr:quo-second-iso-example
@@ -106,7 +106,7 @@ Farklı $\ell_1, \dots, \ell_m$ asalları için $\sum_{k=1}^m c_k a_{\ell_k}$ if
 :::
 
 ::: solution exr:quo-correspondence-count
-@thm:quo-correspondence gereğince $W \mapsto W/U$, $W \supseteq U$ olan alt uzaylardan $\mathbb{F}_q^n / U$'nun alt uzaylarına bire bir örten bir dönüşümdür. @thm:quo-dimension gereğince $\dim W/U = m - k$ ve $\mathbb{F}_q^n/U \cong \mathbb{F}_q^{n-k}$. $q = 2$, $n = 4$, $k = 1$, $m = 2$ için $\mathbb{F}_2^3$'ün doğrularını sayarız: $(2^3 - 1)/(2 - 1) = 7$ tane $\mathbb{F}_2^4$ düzlemi verilen bir doğruyu içerir.
+@thm:quo-correspondence gereğince $W \mapsto W/U$, $W \supseteq U$ olan alt uzaylardan $\mathbb{F}_q^n / U$'nun alt uzaylarına birebir örten bir dönüşümdür. @thm:quo-dimension gereğince $\dim W/U = m - k$ ve $\mathbb{F}_q^n/U \cong \mathbb{F}_q^{n-k}$. $q = 2$, $n = 4$, $k = 1$, $m = 2$ için $\mathbb{F}_2^3$'ün doğrularını sayarız: $(2^3 - 1)/(2 - 1) = 7$ tane $\mathbb{F}_2^4$ düzlemi verilen bir doğruyu içerir.
 :::
 
 ::: solution exr:quo-cardinal-dimension

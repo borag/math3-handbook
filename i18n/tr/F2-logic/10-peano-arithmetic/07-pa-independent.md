@@ -23,7 +23,7 @@ $266$'dan başlayan Goodstein dizisinin sonraki terimi $3^{81} + 83$'tür ve $39
 :::
 
 ::: example ex:pa-goodstein-3 (Kısa Goodstein dizileri)
-$3 = 2 + 1$ sayısından başlayalım: yükseltme $3 + 1$ verir, yani $g_1 = 3$ olur ve bu sayı 3 tabanında $3$, yani tabanın kendisidir. Yükseltme $4$ verir, yani $g_2 = 3$ olur ve bu da 4 tabanında bir rakamdır. Bundan sonra taban artık önemli değildir ve $g_3 = 2$, $g_4 = 1$, $g_5 = 0$ olur. $2$'den başlayan dizi $2, 2, 1, 0$, $1$'den başlayan dizi $1, 0$'dır.
+$3 = 2 + 1$ sayısından başlayalım: yükseltme $3 + 1$ verir, yani $g_1 = 3$ olur ve bu sayı 3 tabanında $3$, yani tabanın kendisidir. Yükseltme $4$ verir, yani $g_2 = 3$ olur ve bu da 4 tabanında tek basamaklıdır. Bundan sonra taban artık önemli değildir ve $g_3 = 2$, $g_4 = 1$, $g_5 = 0$ olur. $2$'den başlayan dizi $2, 2, 1, 0$, $1$'den başlayan dizi $1, 0$'dır.
 
 $4 = 2^2$ sayısından başlayan dizi $4, 26, 41, 60, 83, 109, 139, 173, 211$ ile başlar. Örneğin $26 = 2 \cdot 3^2 + 2 \cdot 3 + 2$ sayısı $2 \cdot 4^2 + 2 \cdot 4 + 2 = 42$ olur ve $42 - 1 = 41$ bulunur.
 :::

@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:ury-partitions
 1. Fonksiyonun $0$ olmadığı küme $(0, \pi)$'dir, dolayısıyla destek $[0, \pi]$'dir.
 2. $W_1, \dots, W_n$ kümeleri $X$'i örter, dolayısıyla bir $x$ noktası bir $W_i$ içinde yer alır. Orada $\psi_i(x) = 1$ ve diğer terimler en az $0$'dır.
-3. Bölüm dönüşümü $\mathbb{R}$'nin her kopyasında bire birdir ve açıktır, dolayısıyla her kopyayı bir açık kümeye homeomorf olarak gönderir ve bu iki küme iki orijinli doğruyu örter.
+3. Bölüm dönüşümü $\mathbb{R}$'nin her kopyasında birebirdir ve açıktır, dolayısıyla her kopyayı bir açık kümeye homeomorf olarak gönderir ve bu iki küme iki orijinli doğruyu örter.
 :::
 
 ::: answer chk:ury-completely-regular
@@ -108,14 +108,14 @@ example {X : Type*} [TopologicalSpace X] [NormalSpace X] {s t : Set X}
 
 ::: solution exr:ury-manifold-proof
 1. $U_i$ üzerinde $g_i = \varphi_i h_i$ ve $X \setminus \operatorname{supp} \varphi_i$ üzerinde $g_i = 0$ olsun. Kesişimde $\varphi_i = 0$ olduğundan iki kural uyuşur. İki küme açıktır ve $\operatorname{supp} \varphi_i \subseteq U_i$ olduğundan $X$'i örter. Her kural kendi kümesi üzerinde süreklidir, dolayısıyla $g_i$, @thm:tmap-pasting gereğince süreklidir.
-2. $F(x) = F(y)$ olsun. $\sum_i \varphi_i(x) = 1$ olduğundan bir $\varphi_i(x) > 0$ vardır ve o zaman $\varphi_i(y) = \varphi_i(x) > 0$. Dolayısıyla $x$ ve $y$, $\operatorname{supp} \varphi_i \subseteq U_i$ içinde yer alır ve $\varphi_i(x) h_i(x) = \varphi_i(y) h_i(y)$ eşitliği $h_i(x) = h_i(y)$ verir. $h_i$ haritası bire birdir, dolayısıyla $x = y$.
-3. $F$ dönüşümü, kompakt $X$ uzayından görüntüsüne, yani bir Hausdorff uzayına giden sürekli bir bire bir örten dönüşümdür. @thm:tcpt-homeomorphism gereğince görüntüsüne bir homeomorfizmadır, dolayısıyla bir gömmedir.
+2. $F(x) = F(y)$ olsun. $\sum_i \varphi_i(x) = 1$ olduğundan bir $\varphi_i(x) > 0$ vardır ve o zaman $\varphi_i(y) = \varphi_i(x) > 0$. Dolayısıyla $x$ ve $y$, $\operatorname{supp} \varphi_i \subseteq U_i$ içinde yer alır ve $\varphi_i(x) h_i(x) = \varphi_i(y) h_i(y)$ eşitliği $h_i(x) = h_i(y)$ verir. $h_i$ haritası birebirdir, dolayısıyla $x = y$.
+3. $F$ dönüşümü, kompakt $X$ uzayından görüntüsüne, yani bir Hausdorff uzayına giden sürekli bir birebir örten dönüşümdür. @thm:tcpt-homeomorphism gereğince görüntüsüne bir homeomorfizmadır, dolayısıyla bir gömmedir.
 :::
 
 ::: solution exr:ury-cube-proof
 1. $[0, 1]$ aralığı bir metrik uzaydır, dolayısıyla @thm:sax-metric-normal gereğince normaldir ve @prop:ury-hierarchy gereğince tam regülerdir. $[0, 1]^J$ çarpımı ve her alt uzayı, önermenin 3. maddesi gereğince tam regülerdir. Bunlardan birine homeomorf olan bir uzay da tam regülerdir.
 2. $x \ne y$ olsun. $\{ y \}$ kümesi kapalıdır, dolayısıyla $f(x) = 0$ ve $f(y) = 1$ olan bir $f \in J$ vardır. O zaman $e(x)$ ve $e(y)$, $f$ koordinatında farklıdır.
-3. $p_f(e(y)) = f(y) < 1$ olan bir $y \in X$ alın. $U$ dışında $f = 1$ olduğundan $y \in U$. Dolayısıyla $e(U)$, $e(X) \cap p_f^{-1}([0, 1))$ kümesini içerir; bu küme $e(X)$ içinde açıktır ve $e(x)$'i içerir. Böylece $e(U)$, $e(X)$ içinde açıktır. $e$ dönüşümü sürekli, bire bir ve görüntüsüne açıktır, dolayısıyla bir gömmedir.
+3. $p_f(e(y)) = f(y) < 1$ olan bir $y \in X$ alın. $U$ dışında $f = 1$ olduğundan $y \in U$. Dolayısıyla $e(U)$, $e(X) \cap p_f^{-1}([0, 1))$ kümesini içerir; bu küme $e(X)$ içinde açıktır ve $e(x)$'i içerir. Böylece $e(U)$, $e(X)$ içinde açıktır. $e$ dönüşümü sürekli, birebir ve görüntüsüne açıktır, dolayısıyla bir gömmedir.
 :::
 
 ::: solution exr:ury-moore-cr

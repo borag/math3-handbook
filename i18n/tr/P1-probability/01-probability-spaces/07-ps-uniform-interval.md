@@ -31,7 +31,7 @@ $0 \le c \le d \le 1$ olan her $c, d$ için $\mathbb{P}([c, d]) = d - c$ koşulu
 ::: lean thm:uniform-interval-exists
 :::
 
-Bu teoremi burada ispatlamıyoruz. İspat, ölçü kuramının araçlarını gerektirir ve N6 analiz dersi onu tam olarak verir. İspat, bir kümenin uzunluğunu sayılabilir çoklukta aralıkla yapılan örtülerden kurar ve bu uzunluğun Borel kümeleri üzerinde sayılabilir toplamsal olduğunu gösterir. Fikir 1902'de Henri Lebesgue'e dayanır [@lebesgue1902]. Bu ciltte teoremi, birçok olasılık kitabının ilk bölümlerinde yaptığı gibi bir olgu olarak kullanırız [@billingsley1995; @grimmett2020].
+Bu teoremi burada ispatlamıyoruz. İspat, ölçü teorisinin araçlarını gerektirir ve N6 analiz dersi onu tam olarak verir. İspat, bir kümenin uzunluğunu sayılabilir çoklukta aralıkla yapılan örtülerden kurar ve bu uzunluğun Borel kümeleri üzerinde sayılabilir toplamsal olduğunu gösterir. Fikir 1902'de Henri Lebesgue'e dayanır [@lebesgue1902]. Bu ciltte teoremi, birçok olasılık kitabının ilk bölümlerinde yaptığı gibi bir olgu olarak kullanırız [@billingsley1995; @grimmett2020].
 
 Aynısı $a < b$ olan her $[a, b]$ aralığı için de geçerlidir: $[a, b]$ üzerindeki düzgün olasılık, $[c, d] \subseteq [a, b]$ aralığına $(d - c)/(b - a)$ olasılığını verir. Düzlemde, birim kare üzerindeki düzgün olasılık her dikdörtgene alanını verir ve bu, @sec:ps-beyond-finite kısmındaki dart modelidir.
 
@@ -57,10 +57,10 @@ $\mathbb{P}$, $[0, 1]$ üzerindeki düzgün olasılık olsun.
 
 Üçüncü madde ilk bakışta şaşırtıcıdır. Rasyonel sayılar $[0, 1]$ içinde her yerdedir: her aralık, ne kadar kısa olursa olsun, birini içerir. Yine de düzgün seçilen bir nokta $0$ olasılıkla rasyoneldir. İrrasyonel sayıların olasılığı $1$'dir.
 
-::: example ex:ps-decimal-digits (Ondalık rakamlar)
-$[0, 1)$ aralığında düzgün seçilen bir $\omega$ noktasını ondalık olarak yazın: $\omega = 0.d_1 d_2 d_3 \ldots$. “$d_1 = 7$” olayı $[0.7, 0.8)$ aralığıdır ve olasılığı $0.1$'dir. “$d_1 = 7$ ve $d_2 = 3$” olayı $[0.73, 0.74)$ aralığıdır ve olasılığı $0.01$'dir. Genel olarak, verilen $n$ rakamlık her bloğun olasılığı $10^{-n}$'dir. Yani rakamlar, on yüzlü adil bir zarın atışları gibi davranır.
+::: example ex:ps-decimal-digits (Ondalık basamaklar)
+$[0, 1)$ aralığında düzgün seçilen bir $\omega$ noktasını ondalık olarak yazın: $\omega = 0.d_1 d_2 d_3 \ldots$. “$d_1 = 7$” olayı $[0.7, 0.8)$ aralığıdır ve olasılığı $0.1$'dir. “$d_1 = 7$ ve $d_2 = 3$” olayı $[0.73, 0.74)$ aralığıdır ve olasılığı $0.01$'dir. Genel olarak, verilen $n$ basamaklık her bloğun olasılığı $10^{-n}$'dir. Yani basamaklar, on yüzlü adil bir zarın atışları gibi davranır.
 
-Şimdi $F_n$, “ilk $n$ rakamın arasında 7 yok” olayı olsun. Bu olay, uzunlukları $10^{-n}$ olan $9^n$ ayrık aralığın birleşimidir, bu yüzden $\mathbb{P}(F_n) = (9/10)^n$. $F_n$ olayları, “bütün rakamların arasında 7 yok” olayına doğru azalır. Yukarıdan süreklilikle bu olayın olasılığı $\lim (9/10)^n = 0$'dır. Yani düzgün seçilen bir noktanın ondalık gösteriminde $1$ olasılıkla bir 7 vardır.
+Şimdi $F_n$, “ilk $n$ basamağın arasında 7 yok” olayı olsun. Bu olay, uzunlukları $10^{-n}$ olan $9^n$ ayrık aralığın birleşimidir, bu yüzden $\mathbb{P}(F_n) = (9/10)^n$. $F_n$ olayları, “bütün basamakların arasında 7 yok” olayına doğru azalır. Yukarıdan süreklilikle bu olayın olasılığı $\lim (9/10)^n = 0$'dır. Yani düzgün seçilen bir noktanın ondalık gösteriminde $1$ olasılıkla bir 7 vardır.
 :::
 
 Örnek olmayan bir durum: $\mathbb{R}$'nin tamamı üzerinde düzgün bir olasılık yoktur. $\mathbb{P}$'nin, $\mathbb{R}$'nin Borel kümeleri üzerinde bir olasılık olduğunu ve $n \in \mathbb{Z}$ için bütün $[n, n + 1)$ aralıklarına aynı $c$ olasılığını verdiğini varsayın. Sayılabilir çoklukta olan bu aralıklar ayrıktır ve birleşimleri $\mathbb{R}$'dir, bu yüzden $1 = \sum_{n \in \mathbb{Z}} c$ olur. Bu toplam $0$ ya da $\infty$'dur. Bu, @sec:ps-discrete kısmında $\mathbb{N}$ için yaptığımız akıl yürütmenin bir tekrarıdır.
@@ -123,7 +123,7 @@ Kestirimler $\pi = 3.14159\ldots$ değerine yaklaşır ama yavaş yaklaşır. Bi
 :::
 
 ::: check chk:ps-uniform-interval
-1. $[0, 1]$ aralığında düzgün seçilen bir nokta için $[0, \frac13] \cup (\frac12, \frac34)$ kümesinin olasılığını ve ilk ondalık rakamı tek olan noktalar kümesinin olasılığını bulun.
+1. $[0, 1]$ aralığında düzgün seçilen bir nokta için $[0, \frac13] \cup (\frac12, \frac34)$ kümesinin olasılığını ve ilk ondalık basamağı tek olan noktalar kümesinin olasılığını bulun.
 2. Bir nokta $[2, 6]$ aralığında düzgün seçiliyor. Noktanın $[3, 3.5] \cup \{5\}$ kümesinde olma olasılığını bulun.
 3. $\ell = d$ olan Buffon modelinde kesme şansı nedir? $\frac12$'den büyük mü, küçük mü?
 :::

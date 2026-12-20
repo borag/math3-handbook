@@ -86,16 +86,16 @@ func IsPrime(n uint64) bool {
 
 ## Testin ne sıklıkla yanıldığı
 
-@sec:prt-fermat kısmındaki argüman, bir birimsel elemanın dürüst olduğu bilindiğinde yalancıları sınırlar. Güçlü yalancılar için dürüst bir birimsel eleman her zaman vardır.
+@sec:prt-fermat kısmındaki argüman, bir tersinir elemanın dürüst olduğu bilindiğinde yalancıları sınırlar. Güçlü yalancılar için dürüst bir tersinir eleman her zaman vardır.
 
 ::: lemma lem:prt-half (Tabanların yarısı bir bileşik sayıyı ele verir)
-$n$ tek ve bileşik olsun. O zaman $n$ modülündeki birimsel elemanların en çok $\varphi(n)/2$ tanesi güçlü yalancıdır. $n = p^e$ ve $e \geq 2$ ise bunların en çok $p - 1$ tanesi güçlü yalancıdır ve $p - 1 \leq (n - 1)/4$ olur.
+$n$ tek ve bileşik olsun. O zaman $n$ modülündeki tersinir elemanların en çok $\varphi(n)/2$ tanesi güçlü yalancıdır. $n = p^e$ ve $e \geq 2$ ise bunların en çok $p - 1$ tanesi güçlü yalancıdır ve $p - 1 \leq (n - 1)/4$ olur.
 :::
 
 ::: proof
 $n = p^e$ ve $e \geq 2$ olsun. Bir güçlü yalancı $a$ için $a^{n-1} \equiv 1$ olur. $a \equiv g^i$ yazın; burada $g$, $p^e$ modülünde bir ilkel köktür (@thm:ord-which-n) ve mertebesi $\varphi = p^{e-1}(p - 1)$'dir. O zaman ancak ve ancak $\varphi \mid i(n - 1)$ ise $a^{n-1} \equiv 1$ olur. Bu da $0 \leq i < \varphi$ aralığındaki $\gcd(n - 1, \varphi)$ tane $i$ değeri için geçerlidir. $p \nmid n - 1$ olduğundan bu sayı $\gcd(n - 1, p - 1) \leq p - 1$'dir. Ayrıca $4(p - 1) \leq (p - 1)(p + 1) \leq n - 1$ olur.
 
-Aksi durumda $n = n_1 n_2$ yazılır; burada $n_1, n_2 \geq 3$ aralarında asaldır. $(-1)^d = -1$ olduğundan, bir $j < s$ için $b^{2^j d} \equiv -1$ olan bir $b$ birimsel elemanı vardır; $j$'yi olabildiğince büyük seçin ve $m = 2^j d$ olsun. Her güçlü yalancı $a$ için $a^m \equiv \pm 1$ olur: ya $a^d \equiv 1$ olur ya da $r \leq j$ için $a^{2^r d} \equiv -1$ olur ve bu durumda $a^m$, $-1$'in bir kuvvetidir. @thm:zn-crt-map gereğince $c \equiv b \pmod{n_1}$ ve $c \equiv 1 \pmod{n_2}$ olan bir $c$ vardır. O zaman $c^m \equiv -1 \pmod{n_1}$ ve $c^m \equiv 1 \pmod{n_2}$ olur, yani $c^m \not\equiv \pm 1 \pmod n$. $a^m \equiv \pm 1$ ise $(ac)^m \equiv \pm c^m \not\equiv \pm 1$ olur. Böylece $a \mapsto ac$, $a^m \equiv \pm 1$ olan birimsel elemanları bu özelliği taşımayan birimsel elemanlara bire bir olarak gönderir ve birimsel elemanların en çok yarısı bu özelliğe sahiptir.
+Aksi durumda $n = n_1 n_2$ yazılır; burada $n_1, n_2 \geq 3$ aralarında asaldır. $(-1)^d = -1$ olduğundan, bir $j < s$ için $b^{2^j d} \equiv -1$ olan bir $b$ tersinir elemanı vardır; $j$'yi olabildiğince büyük seçin ve $m = 2^j d$ olsun. Her güçlü yalancı $a$ için $a^m \equiv \pm 1$ olur: ya $a^d \equiv 1$ olur ya da $r \leq j$ için $a^{2^r d} \equiv -1$ olur ve bu durumda $a^m$, $-1$'in bir kuvvetidir. @thm:zn-crt-map gereğince $c \equiv b \pmod{n_1}$ ve $c \equiv 1 \pmod{n_2}$ olan bir $c$ vardır. O zaman $c^m \equiv -1 \pmod{n_1}$ ve $c^m \equiv 1 \pmod{n_2}$ olur, yani $c^m \not\equiv \pm 1 \pmod n$. $a^m \equiv \pm 1$ ise $(ac)^m \equiv \pm c^m \not\equiv \pm 1$ olur. Böylece $a \mapsto ac$, $a^m \equiv \pm 1$ olan tersinir elemanları bu özelliği taşımayan tersinir elemanlara birebir olarak gönderir ve tersinir elemanların en çok yarısı bu özelliğe sahiptir.
 :::
 
 Gerçek daha iyidir. Rabin ve Monier 1980'de birbirinden bağımsız olarak sınırın dörtte bir olduğunu ispatladılar [@rabin1980; @monier1980]. İspat, $n$'nin her asal kuvveti modülünde $x^{2^r d} \equiv -1$ denkliğinin çözümlerini ilkel kökler yardımıyla sayar ve [@crandall2005] içinde yer alır.

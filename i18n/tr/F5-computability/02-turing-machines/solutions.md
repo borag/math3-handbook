@@ -123,7 +123,7 @@ Böylece makine yalnızca $\sqcup$ ve $1$ kullanır ve @eq:turm-registers yerine
 ::: solution exr:turm-turing1937
 1. $b, c, e, f$ durumları ve $b$ başlangıcıyla satırlar $b, \sqcup \mapsto 0, \mathrm{R}, c$; $c, \sqcup \mapsto \sqcup, \mathrm{R}, e$; $e, \sqcup \mapsto 1, \mathrm{R}, f$; $f, \sqcup \mapsto \sqcup, \mathrm{R}, b$'dir. Turing'in tablosu hareketsiz ya da birden çok hareketli bir satıra izin verir. Burada her satır bir kez yazar ve bir kez hareket eder. Diyagram bir köşegendir: $t$. satırda kafa $t$ numaralı hücrededir ve onun solundaki $0, 2, 4, \dots$ hücreleri $0, 1, 0, \dots$ tutar.
 2. F-kareleri sonucu tutar ve o hiç silinmez. E-kareleri, makinenin çalışırken sildiği ve yeniden yazdığı işaretleri tutar, tıpkı Copy'nin $X$ ve $Y$ ile yaptığı gibi. @alg:turm-multitape algoritmasındaki izler aynı fikri kullanır, yalnızca işaretler simgelerin arasında değil yanında durur.
-3. $1^n$ girdisinden $n$. rakamı hesaplayan bir $M$ makinesi, dairesiz bir makine verir. Sırayla $n = 1, 2, 3, \dots$ için bir çalışma alanına $1^n$ yazar ve $M$'yi çalıştırır. Rakamı bir sonraki F-karesine kopyalar ve çalışma alanını siler. Her rakam sonlu sayıda adımdan sonra yazılır, bu yüzden sonsuz sayıda rakam yazılır. Tersine, dairesiz bir makineden ve $1^n$'den, makineyi $n$ rakam yazana kadar çalıştırın, ki dairesiz olduğu için bu gerçekleşir, ve $n$. rakamı çıktı olarak verin. Turing'in makineleri bir F-karesine yazılmış rakamı hiç silmediğinden, yazılan $n$. rakam sayının $n$. rakamıdır.
+3. $1^n$ girdisinden $n$. basamağı hesaplayan bir $M$ makinesi, dairesiz bir makine verir. Sırayla $n = 1, 2, 3, \dots$ için bir çalışma alanına $1^n$ yazar ve $M$'yi çalıştırır. Basamağı bir sonraki F-karesine kopyalar ve çalışma alanını siler. Her basamak sonlu sayıda adımdan sonra yazılır, bu yüzden sonsuz sayıda basamak yazılır. Tersine, dairesiz bir makineden ve $1^n$'den, makineyi $n$ basamak yazana kadar çalıştırın, ki dairesiz olduğu için bu gerçekleşir, ve $n$. basamağı çıktı olarak verin. Turing'in makineleri bir F-karesine yazılmış basamağı hiç silmediğinden, yazılan $n$. basamak sayının $n$. basamağıdır.
 :::
 
 ::: solution exr:turm-minsky1961
@@ -138,7 +138,7 @@ Böylece makine yalnızca $\sqcup$ ve $1$ kullanır ve @eq:turm-registers yerine
 :::
 
 ::: solution exr:turm-lean
-`Turing.Tape Γ`, kafanın altındaki `head` simgesine ve ondan dışarı doğru giden, `Turing.ListBlank Γ` türünde `left` ve `right` adlı iki listeye sahip bir yapıdır. Her biri bir liste ve ardından sonsuza dek boşluklardır. Boşluk, `Γ` içindeki varsayılan elemandır, `[Inhabited Γ]` hipotezinin nedeni budur. Yani bir Mathlib şeridi, $u\,q\,v$ kelimeleri gibi, bir kaydırmaya kadar bizim şeridimizdir: kafa her zaman orijindedir ve bir hareket listeleri kaydırır. `Turing.Tape.move_left_right`, sola ve sonra sağa bir hareketin şeridi geri verdiğini, simp lemması olan `Turing.Tape.move_right_left` ise tersini söyler.
+`Turing.Tape Γ`, kafanın altındaki `head` simgesine ve ondan dışarı doğru giden, `Turing.ListBlank Γ` türünde `left` ve `right` adlı iki listeye sahip bir yapıdır. Her biri bir liste ve ardından sonsuza dek boşluklardır. Boşluk, `Γ` içindeki varsayılan elemandır, `[Inhabited Γ]` hipotezinin nedeni budur. Yani bir Mathlib şeridi, $u\,q\,v$ kelimeleri gibi, bir kaydırma farkıyla bizim şeridimizdir: kafa her zaman orijindedir ve bir hareket listeleri kaydırır. `Turing.Tape.move_left_right`, sola ve sonra sağa bir hareketin şeridi geri verdiğini, simp lemması olan `Turing.Tape.move_right_left` ise tersini söyler.
 
 ```lean
 import Mathlib

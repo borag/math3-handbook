@@ -29,7 +29,7 @@ reviewed_by: ""
 
 ::: answer chk:cat-isomorphisms
 1. $(\mathbb{Z}/6, \cdot)$ içindeki tersinir elemanlar: $1$ ve $5$, çünkü $5 \cdot 5 = 25 = 1$.
-2. $\mathsf{Set}$ içinde evet: ters fonksiyonu $x \mapsto \sqrt[3]{x}$ olan bire bir örten bir fonksiyondur. $\mathsf{Top}$ içinde evet: küpkök sürekli olduğundan dönüşüm bir homeomorfizmadır. $\mathsf{Vect}_{\mathbb{R}}$ içinde soru ortaya çıkmaz: dönüşüm doğrusal değildir, dolayısıyla bir morfizma değildir.
+2. $\mathsf{Set}$ içinde evet: ters fonksiyonu $x \mapsto \sqrt[3]{x}$ olan birebir örten bir fonksiyondur. $\mathsf{Top}$ içinde evet: küpkök sürekli olduğundan dönüşüm bir homeomorfizmadır. $\mathsf{Vect}_{\mathbb{R}}$ içinde soru ortaya çıkmaz: dönüşüm doğrusal değildir, dolayısıyla bir morfizma değildir.
 3. $f(n) = n + 1$ ve $g(n) = \max(n - 1, 0)$ olsun. O zaman $g \circ f = 1_{\mathbb{N}}$ olur, ama $(f \circ g)(0) = 1$.
 :::
 
@@ -80,7 +80,7 @@ $g = g \circ 1_Y = g \circ (f \circ h) = (g \circ f) \circ h = 1_X \circ h = h$.
 :::
 
 ::: solution exr:cat-mono-ring
-$m \colon A \to B$ bire bir ise ve $m \circ g = m \circ h$ ise, her $w$ için $g(w) = h(w)$ olur, yani $g = h$. Tersine, $m$ bir monomorfizma olsun ve $A$ içinde $a \neq a'$ olsun. Polinom halkasının evrensel özelliğine (A4, @prop:pring-universal) göre $g(t) = a$ ve $h(t) = a'$ olan $g, h \colon \mathbb{Z}[t] \to A$ halka homomorfizmaları vardır ve $g \neq h$. $m(a) = m(a')$ olsaydı, $m \circ g$ ve $m \circ h$, $t$'yi aynı elemana gönderen $\mathbb{Z}[t] \to B$ halka homomorfizmaları olurdu. Aynı özelliğin teklik kısmına göre bunlar eşittir ve $m$ bir monomorfizma olduğundan $g = h$ olur, bu yanlıştır. Demek ki $m(a) \neq m(a')$. İspat, $\mathbb{Z}[t]$ üzerinden çıkan bir halka homomorfizmasının $t$'nin görüntüsüyle belirlendiğini ve her görüntünün ortaya çıkabileceğini kullanır. Bu, $A$ değişmeli olmadığında da geçerlidir, çünkü tam sayılar her elemanla değişir.
+$m \colon A \to B$ birebir ise ve $m \circ g = m \circ h$ ise, her $w$ için $g(w) = h(w)$ olur, yani $g = h$. Tersine, $m$ bir monomorfizma olsun ve $A$ içinde $a \neq a'$ olsun. Polinom halkasının evrensel özelliğine (A4, @prop:pring-universal) göre $g(t) = a$ ve $h(t) = a'$ olan $g, h \colon \mathbb{Z}[t] \to A$ halka homomorfizmaları vardır ve $g \neq h$. $m(a) = m(a')$ olsaydı, $m \circ g$ ve $m \circ h$, $t$'yi aynı elemana gönderen $\mathbb{Z}[t] \to B$ halka homomorfizmaları olurdu. Aynı özelliğin teklik kısmına göre bunlar eşittir ve $m$ bir monomorfizma olduğundan $g = h$ olur, bu yanlıştır. Demek ki $m(a) \neq m(a')$. İspat, $\mathbb{Z}[t]$ üzerinden çıkan bir halka homomorfizmasının $t$'nin görüntüsüyle belirlendiğini ve her görüntünün ortaya çıkabileceğini kullanır. Bu, $A$ değişmeli olmadığında da geçerlidir, çünkü tam sayılar her elemanla değişir.
 :::
 
 ::: solution exr:cat-epi-set
@@ -93,12 +93,12 @@ $e \colon X \to Y$ örten ise ve $g \circ e = h \circ e$ ise, her $y$ bir $x$ i�
 
 ::: solution exr:cat-split-ab
 1. $e \colon V \to W$ örten ve doğrusal olsun. $W$'nin bir tabanını $(w_j)$ ve $e(v_j) = w_j$ olan $v_j$ vektörlerini seçin. $s(w_j) = v_j$ olan doğrusal dönüşüm $s$, $e \circ s = 1_W$ koşulunu sağlar, çünkü iki taraf bir taban üzerinde örtüşür.
-2. İçerme dönüşümü bire birdir, bu yüzden bir monomorfizmadır. Bir retraksiyon, $r(1) = 1$ olan bir $r \colon \mathbb{Q} \to \mathbb{Z}$ homomorfizması olurdu. Ama $r(1) = 2^k r(1/2^k)$ her $k$ için $2^k$'ye bölünür, yani $r(1) = 0$.
+2. İçerme dönüşümü birebirdir, bu yüzden bir monomorfizmadır. Bir retraksiyon, $r(1) = 1$ olan bir $r \colon \mathbb{Q} \to \mathbb{Z}$ homomorfizması olurdu. Ama $r(1) = 2^k r(1/2^k)$ her $k$ için $2^k$'ye bölünür, yani $r(1) = 0$.
 3. $\mathbb{Z} \to \mathbb{Z}/2$ bölüm dönüşümü. Bir kesit, $s(1) \neq 0$ olan bir $s \colon \mathbb{Z}/2 \to \mathbb{Z}$ homomorfizması olurdu, ama $2s(1) = s(0) = 0$ olduğundan $s(1) = 0$ olur.
 :::
 
 ::: solution exr:cat-fields-initial
-Bir halka homomorfizması $\mathbb{Z} \to R$, $1$'i $1$'e göndermek zorundadır, bu yüzden $n$'yi $n \cdot 1$'e gönderir ve bu dönüşüm bir halka homomorfizmasıdır. Demek ki tek bir tane vardır ve $\mathbb{Z}$, $\mathsf{Ring}$ içinde başlangıç nesnesidir. Bir $F$ cisminin cisimler kategorisinde başlangıç nesnesi olduğunu varsayalım. O zaman $F \to \mathbb{Q}$ ve $F \to \mathbb{F}_2$ homomorfizmaları vardır. Cisim homomorfizması bire birdir ve $p \cdot 1 = 0$ eşitliği ancak ve ancak hedefte geçerli ise kaynakta geçerlidir. Bu yüzden $F$'nin karakteristiği hem $0$ hem $2$ olurdu, bu imkânsızdır. Karakteristiği $p$ olan cisimlerde asal cisim $\mathbb{F}_p$ başlangıç nesnesidir: her böyle cisim onun bir kopyasını içerir ve $\mathbb{F}_p$'den çıkan bir homomorfizma $1 \mapsto 1$ ile belirlenir.
+Bir halka homomorfizması $\mathbb{Z} \to R$, $1$'i $1$'e göndermek zorundadır, bu yüzden $n$'yi $n \cdot 1$'e gönderir ve bu dönüşüm bir halka homomorfizmasıdır. Demek ki tek bir tane vardır ve $\mathbb{Z}$, $\mathsf{Ring}$ içinde başlangıç nesnesidir. Bir $F$ cisminin cisimler kategorisinde başlangıç nesnesi olduğunu varsayalım. O zaman $F \to \mathbb{Q}$ ve $F \to \mathbb{F}_2$ homomorfizmaları vardır. Cisim homomorfizması birebirdir ve $p \cdot 1 = 0$ eşitliği ancak ve ancak hedefte geçerli ise kaynakta geçerlidir. Bu yüzden $F$'nin karakteristiği hem $0$ hem $2$ olurdu, bu imkânsızdır. Karakteristiği $p$ olan cisimlerde asal cisim $\mathbb{F}_p$ başlangıç nesnesidir: her böyle cisim onun bir kopyasını içerir ve $\mathbb{F}_p$'den çıkan bir homomorfizma $1 \mapsto 1$ ile belirlenir.
 :::
 
 ::: solution exr:cat-monoids-three
@@ -127,9 +127,9 @@ example {C : Type*} [Category C] {X Y Z : C} (f : X ⟶ Y) [IsIso f] (g h : Z �
 :::
 
 ::: solution exr:cat-mono-divisible
-1. $\mathsf{Grp}$ içinde: $m$ bire bir ise sadeleşir, tıpkı $\mathsf{Set}$ içinde olduğu gibi. $m(x) = m(x')$ ise, $g, h \colon \mathbb{Z} \to X$ homomorfizmalarını $g(n) = x^n$ ve $h(n) = x'^n$ olarak alın. O zaman $m \circ g$ ve $m \circ h$ ikisi de $n$'yi $m(x)^n$'e gönderir, yani eşittirler ve $g = h$ olur, dolayısıyla $x = g(1) = h(1) = x'$. $\mathsf{Top}$ içinde: tek noktalı $T$ uzayını ve değerleri $x$ ile $x'$ olan sabit $g$, $h$ dönüşümlerini kullanın, bunlar süreklidir; $m \circ g = m \circ h$ ise $g = h$ ve $x = x'$ olur.
+1. $\mathsf{Grp}$ içinde: $m$ birebir ise sadeleşir, tıpkı $\mathsf{Set}$ içinde olduğu gibi. $m(x) = m(x')$ ise, $g, h \colon \mathbb{Z} \to X$ homomorfizmalarını $g(n) = x^n$ ve $h(n) = x'^n$ olarak alın. O zaman $m \circ g$ ve $m \circ h$ ikisi de $n$'yi $m(x)^n$'e gönderir, yani eşittirler ve $g = h$ olur, dolayısıyla $x = g(1) = h(1) = x'$. $\mathsf{Top}$ içinde: tek noktalı $T$ uzayını ve değerleri $x$ ile $x'$ olan sabit $g$, $h$ dönüşümlerini kullanın, bunlar süreklidir; $m \circ g = m \circ h$ ise $g = h$ ve $x = x'$ olur.
 2. $q \in \mathbb{Q}$ ve $n \ge 1$ için, $x = q/n$ için $nx = q$ olur. $q/n$'nin sınıfı $\mathbb{Q}/\mathbb{Z}$ içinde aynısını yapar. $\varphi \colon D \to E$ ve $d = \varphi(y)$ ise, $nx = y$ olan bir $x$ seçin; o zaman $n\varphi(x) = d$.
-3. $D$ bölünebilir olsun ve $\pi \circ g = \pi \circ h$ olan $g, h \colon D \to \mathbb{Q}$ verilsin. O zaman $g - h$, değerleri $\mathbb{Z}$ içinde olan bir $D \to \mathbb{Q}$ homomorfizmasıdır. Görüntüsü $\mathbb{Z}$'nin bölünebilir bir alt grubudur. Sıfırdan farklı bir $k \in \mathbb{Z}$, hiçbir tam sayı $x$ için $2|k| \cdot x$ değildir, bu yüzden $\mathbb{Z}$'nin tek bölünebilir alt grubu $0$'dır. Dolayısıyla $g = h$. $\pi$ bire bir değildir, çünkü $\pi(1) = \pi(0)$. Madde 1 burada bozulur, çünkü $\mathbb{Z}$ test nesnesi bölünebilir değildir, yani kategoride yer almaz.
+3. $D$ bölünebilir olsun ve $\pi \circ g = \pi \circ h$ olan $g, h \colon D \to \mathbb{Q}$ verilsin. O zaman $g - h$, değerleri $\mathbb{Z}$ içinde olan bir $D \to \mathbb{Q}$ homomorfizmasıdır. Görüntüsü $\mathbb{Z}$'nin bölünebilir bir alt grubudur. Sıfırdan farklı bir $k \in \mathbb{Z}$, hiçbir tam sayı $x$ için $2|k| \cdot x$ değildir, bu yüzden $\mathbb{Z}$'nin tek bölünebilir alt grubu $0$'dır. Dolayısıyla $g = h$. $\pi$ birebir değildir, çünkü $\pi(1) = \pi(0)$. Madde 1 burada bozulur, çünkü $\mathbb{Z}$ test nesnesi bölünebilir değildir, yani kategoride yer almaz.
 :::
 
 ::: solution exr:cat-epi-dense
@@ -141,12 +141,12 @@ $Z$ Hausdorff'tur. $Z$'nin, $Y$'nin farklı $y \neq y'$ noktalarından gelen iki
 :::
 
 ::: solution exr:cat-localization
-Dönüşüm bire birdir, çünkü kesirler cisminde $a/1 = 0$ yalnızca $a = 0$ olduğunda geçerlidir. Bu yüzden @exr:cat-mono-ring yöntemiyle bir monomorfizmadır; bu yöntem $\mathsf{CRing}$ içinde $\mathbb{Z}[t]$ test halkasıyla işler. $f, g \colon S^{-1}R \to T$, $R$'nin görüntüsü üzerinde örtüşsün. $s \in S$ için $f(s/1) f(1/s) = 1$, yani $f(s/1)$ tersinirdir ve tersi $f(1/s)$'dir; $g$ için de aynı şekilde. $f(s/1) = g(s/1)$ ve terslerin tekliği nedeniyle $f(1/s) = g(1/s)$. O zaman $f(a/s) = f(a/1) f(1/s) = g(a/1) g(1/s) = g(a/s)$. Demek ki dönüşüm bir epimorfizmadır. Ancak ve ancak örten ise, yani her $1/s$ $R$ içinde ise, yani $S$'nin her elemanı $R$'nin bir birimi ise bir izomorfizmadır.
+Dönüşüm birebirdir, çünkü kesirler cisminde $a/1 = 0$ yalnızca $a = 0$ olduğunda geçerlidir. Bu yüzden @exr:cat-mono-ring yöntemiyle bir monomorfizmadır; bu yöntem $\mathsf{CRing}$ içinde $\mathbb{Z}[t]$ test halkasıyla işler. $f, g \colon S^{-1}R \to T$, $R$'nin görüntüsü üzerinde örtüşsün. $s \in S$ için $f(s/1) f(1/s) = 1$, yani $f(s/1)$ tersinirdir ve tersi $f(1/s)$'dir; $g$ için de aynı şekilde. $f(s/1) = g(s/1)$ ve terslerin tekliği nedeniyle $f(1/s) = g(1/s)$. O zaman $f(a/s) = f(a/1) f(1/s) = g(a/1) g(1/s) = g(a/s)$. Demek ki dönüşüm bir epimorfizmadır. Ancak ve ancak örten ise, yani her $1/s$ $R$ içinde ise, yani $S$'nin her elemanı $R$'nin bir birimi ise bir izomorfizmadır.
 :::
 
 ::: solution exr:cat-slice-iso
-1. $f$'nin $\mathsf{Set}/X$ içinde bir tersi $g$ varsa, $g$ bir ters fonksiyondur, yani $f$ bire bir örtendir. Tersine, $f$, $q \circ f = p$ olan bire bir örten bir fonksiyon olsun ve $g = f^{-1}$ alın. O zaman $p \circ g = q \circ f \circ g = q$, yani $g$, $q$'dan $p$'ye bir $\mathsf{Set}/X$ morfizmasıdır ve $f$'nin tersidir.
-2. $p$'den $q$'ya bir morfizma, her $x$ için $p^{-1}(x)$'i $q^{-1}(x)$ içine gönderir. Dolayısıyla $q \circ f = p$ olan bire bir örten bir fonksiyon, her lifin bire bir örten bir kısıtlamasını verir. Tersine, her $x$ için $p^{-1}(x) \to q^{-1}(x)$ bire bir örten fonksiyonları birleşerek $q \circ f = p$ olan bire bir örten bir $f \colon A \to B$ verir.
+1. $f$'nin $\mathsf{Set}/X$ içinde bir tersi $g$ varsa, $g$ bir ters fonksiyondur, yani $f$ birebir örtendir. Tersine, $f$, $q \circ f = p$ olan birebir örten bir fonksiyon olsun ve $g = f^{-1}$ alın. O zaman $p \circ g = q \circ f \circ g = q$, yani $g$, $q$'dan $p$'ye bir $\mathsf{Set}/X$ morfizmasıdır ve $f$'nin tersidir.
+2. $p$'den $q$'ya bir morfizma, her $x$ için $p^{-1}(x)$'i $q^{-1}(x)$ içine gönderir. Dolayısıyla $q \circ f = p$ olan birebir örten bir fonksiyon, her lifin birebir örten bir kısıtlamasını verir. Tersine, her $x$ için $p^{-1}(x) \to q^{-1}(x)$ birebir örten fonksiyonları birleşerek $q \circ f = p$ olan birebir örten bir $f \colon A \to B$ verir.
 3. Madde 2'ye göre bir sınıf, iki lifin $(n_0, n_1)$ büyüklükleriyle belirlenir, $n_0 + n_1 \le 3$. Böyle $1 + 2 + 3 + 4 = 10$ çift vardır.
 :::
 

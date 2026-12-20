@@ -58,7 +58,7 @@ $(0, \theta)$ üzerindeki düzgün dağılımdan beş çekiliş için $\theta$'n
 
 ## Parametrenin fonksiyonları
 
-Çoğu zaman parametrenin bir fonksiyonunu isteriz: örneğin bir Poisson modelinde hiç olay olmama olasılığı $e^{-\lambda}$ ya da varyans yerine standart sapma $\sigma$. MLE bunları ek bir bedel ödemeden halleder. Bire bir olmayan bir $g$ dönüşümü için, bir $\gamma$ değerinin türetilmiş olabilirliğini $L^*(\gamma) = \sup\{ L_n(\theta) : g(\theta) = \gamma \}$ olarak tanımlayın ve $L^*$'ı maksimum yapan değere $\gamma = g(\theta)$ için bir MLE deyin.
+Çoğu zaman parametrenin bir fonksiyonunu isteriz: örneğin bir Poisson modelinde hiç olay olmama olasılığı $e^{-\lambda}$ ya da varyans yerine standart sapma $\sigma$. MLE bunları ek bir bedel ödemeden halleder. Birebir olmayan bir $g$ dönüşümü için, bir $\gamma$ değerinin türetilmiş olabilirliğini $L^*(\gamma) = \sup\{ L_n(\theta) : g(\theta) = \gamma \}$ olarak tanımlayın ve $L^*$'ı maksimum yapan değere $\gamma = g(\theta)$ için bir MLE deyin.
 
 ::: proposition prop:mle-invariance (Değişmezlik)
 $\hat\theta$, $\theta$ için bir MLE ise, $\Theta$ üzerindeki her $g$ fonksiyonu için $g(\hat\theta)$, $g(\theta)$ için bir MLE'dir.
@@ -81,7 +81,7 @@ yani $\hat\eta$ altında $T$'nin ortalaması $T$'nin örneklem ortalamasına eş
 :::
 
 ::: proof
-Bir sabite kadar $\ell_n(\eta) = \eta \sum_i T(x_i) - n A(\eta)$ olur. @prop:pest-expfam-moments ile $A''(\eta) = \operatorname{Var}_\eta T \ge 0$, dolayısıyla $\ell_n'' = -nA'' \le 0$ ve $\ell_n$ içbükeydir. Açık bir aralıkta türevlenebilir içbükey bir fonksiyon, maksimum değerini $\hat\eta$'da ancak ve ancak türevi orada 0 ise alır ve $\ell_n'(\eta) = \sum_i T(x_i) - nA'(\eta)$. Yine @prop:pest-expfam-moments ile $A'(\eta) = E_\eta T$.
+Bir sabit farkıyla $\ell_n(\eta) = \eta \sum_i T(x_i) - n A(\eta)$ olur. @prop:pest-expfam-moments ile $A''(\eta) = \operatorname{Var}_\eta T \ge 0$, dolayısıyla $\ell_n'' = -nA'' \le 0$ ve $\ell_n$ içbükeydir. Açık bir aralıkta türevlenebilir içbükey bir fonksiyon, maksimum değerini $\hat\eta$'da ancak ve ancak türevi orada 0 ise alır ve $\ell_n'(\eta) = \sum_i T(x_i) - nA'(\eta)$. Yine @prop:pest-expfam-moments ile $A'(\eta) = E_\eta T$.
 :::
 
 $E_{\hat\eta} T = \bar T$ denklemi, $T$ istatistiği için [[method-of-moments|momentler yöntemi]]nin denklemidir. Yani bir üstel ailede MLE ile $T$'ye dayanan moment kestiricisi aynıdır. Poisson dağılımı için $T(x) = x$ ve denklem $\lambda = \bar x$ olur. Denklemin çözümü olmayabilir; bunu sıradaki tuzak gösterir.

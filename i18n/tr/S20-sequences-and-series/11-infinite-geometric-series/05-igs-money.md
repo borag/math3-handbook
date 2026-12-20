@@ -63,7 +63,7 @@ Turlar $X, cX, c^2X, \dots$ olup oranı $c$ olan bir geometrik seridir. @thm:igs
 $X = 100\,000$ ve $c = 0.8$ için harcama turları, binlik olarak. (a) Her tur bir sütundur ve bir önceki sütunun 0.8 katıdır. (b) Sütunlar üst üste yığılmış. On turdan sonra yaklaşık 446 000'e ulaşırlar ve bütün yığın 500 000'e yaklaşır.
 :::
 
-$c = 0.8$ için çarpan $\frac{1}{0.2} = 5$'tir ve yol toplam 500 000'lik bir harcamayı başlatır. $c = 0.5$ için çarpan yalnızca 2'dir. Keynes 1936'da çarpanın iktisat kuramına ilk kez R. F. Kahn tarafından getirildiğini yazdı [@keynes1936, Bölüm 10]. Bu, Kahn'ın 1931 tarihli bir makalesindedir [@kahn1931]. Keynes'in gösteriminde $1 - \frac1k$ harcanan kesirdir, yani burada $c$'dir [@keynes1936, Bölüm 10]. Model basittir: gerçek bir kasabada insanlar tasarruf da eder, vergi öder ve dışarıdan mal alır, bu yüzden her tur daha küçüktür ve turlar zaman alır.
+$c = 0.8$ için çarpan $\frac{1}{0.2} = 5$'tir ve yol toplam 500 000'lik bir harcamayı başlatır. $c = 0.5$ için çarpan yalnızca 2'dir. Keynes 1936'da çarpanın iktisat teorisine ilk kez R. F. Kahn tarafından getirildiğini yazdı [@keynes1936, Bölüm 10]. Bu, Kahn'ın 1931 tarihli bir makalesindedir [@kahn1931]. Keynes'in gösteriminde $1 - \frac1k$ harcanan kesirdir, yani burada $c$'dir [@keynes1936, Bölüm 10]. Model basittir: gerçek bir kasabada insanlar tasarruf da eder, vergi öder ve dışarıdan mal alır, bu yüzden her tur daha küçüktür ve turlar zaman alır.
 
 ## Geriye ve ileriye bakış
 

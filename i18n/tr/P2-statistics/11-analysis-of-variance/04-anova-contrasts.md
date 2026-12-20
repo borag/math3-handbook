@@ -87,7 +87,7 @@ Burada $F^*$, $Y_{ij} - \mu_i$ verisinin $F$ istatistiğidir. Bu veri, bütün e
 @fig:anova-scheffe ispatı üç grup için çiziyor. İspat ayrıca şunu da gösterir: $F$ testi $H_0$'ı ancak ve ancak bir kontrastın Scheffé aralığı 0'ı içermiyorsa reddeder.
 
 ::: figure fig:anova-scheffe {fig=p2-anova-scheffe width=0.6}
-$k = 3$ grup için Scheffé sınırı. Kontrastlar bir düzlem oluşturur ve her $\frac{\hat\psi_c - \psi_c}{\sigma\sqrt{\sum_i c_i^2/n_i}}$ istatistiği, tek bir $\mathbf{w}$ vektörünün $c$ doğrultusu üzerindeki izdüşümüdür. Bütün izdüşümler en çok $\lVert\mathbf{w}\rVert$ kadardır ve $\lVert\mathbf{w}\rVert^2$, $\chi^2(2)$ dağılımına sahiptir. Yarıçapı $\sqrt{\chi^2_{2,0.05}} = 2.45$ olan daire bütün doğrultuları aynı anda sınırlar.
+$k = 3$ grup için Scheffé sınırı. Kontrastlar bir düzlem oluşturur ve her $\frac{\hat\psi_c - \psi_c}{\sigma\sqrt{\sum_i c_i^2/n_i}}$ istatistiği, tek bir $\mathbf{w}$ vektörünün $c$ yönü üzerindeki izdüşümüdür. Bütün izdüşümler en çok $\lVert\mathbf{w}\rVert$ kadardır ve $\lVert\mathbf{w}\rVert^2$, $\chi^2(2)$ dağılımına sahiptir. Yarıçapı $\sqrt{\chi^2_{2,0.05}} = 2.45$ olan daire bütün yönleri aynı anda sınırlar.
 :::
 
 ::: example ex:anova-lan-pairs (Lan'ın altı farkı)

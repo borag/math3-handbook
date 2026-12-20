@@ -81,7 +81,7 @@ $c$ Cantor fonksiyonu olsun ve $m_k = \int_0^1 x^k \, dc$ olsun.
 @alg:bv-rs-sum içindeki `stieltjes` programını kullanın ya da kendi programınızı yazın.
 
 1. @ex:bv-mixed-distribution içindeki $F$ dağılım fonksiyonu için $[-1, 2]$ üzerinde, $n = 300, 3000, 30000$ eşit parça ve $\theta = 0, \frac12, 1$ için $t_i = x_{i-1} + \theta (x_i - x_{i-1})$ etiketleriyle $\int x \, dF$ toplamlarını hesaplayın. Hatanın $h = 3/n$ olmak üzere $(\theta - \frac34) h$ olduğunu gösterin.
-2. Cantor fonksiyonunu rakamlarından hesaplayın (@prop:bv-cantor-function içindeki 3. madde) ve @exr:bv-cantor-integrals içindeki $m_1$ ve $m_2$ için $n = 3^4, 3^6, 3^8$ eşit parça ile toplamları hesaplayın. Hangi etiketler $m_1$'i tam olarak verir?
+2. Cantor fonksiyonunu basamaklarından hesaplayın (@prop:bv-cantor-function içindeki 3. madde) ve @exr:bv-cantor-integrals içindeki $m_1$ ve $m_2$ için $n = 3^4, 3^6, 3^8$ eşit parça ile toplamları hesaplayın. Hangi etiketler $m_1$'i tam olarak verir?
 3. $N = 10, 100, 1000$ için $\gamma = 0.5772156649$ alarak $H_N - \ln N - \gamma$ değerini hesaplayın ve @ex:bv-harmonic içindeki $1/N$ sınırıyla karşılaştırın.
 :::
 

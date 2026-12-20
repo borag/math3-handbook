@@ -66,7 +66,7 @@ $$ Q = \begin{bmatrix} 1 & 1 \\ -1 & 0 \end{bmatrix}, \qquad Q^{-1} A Q = \begin
 
 :::
 
-Listedeki adım, $T$'nin $k, \dots, n$ satırlarını ve sütunlarını değiştirir. $P$, $I$'dan yalnızca bir sütunda farklı olduğu için $\hat{P}^{-1} T \hat{P}$ çarpımı bir ters gerektirmez. Her adım $Q^{-1} A Q = T$ eşitliğini korur ve $P^{-1} C P e_1 = P^{-1} C v = \lambda e_1$ olduğundan yeni $k$. sütun, yuvarlama hatası dışında $\lambda e_k$'dir.
+Listedeki adım, $T$'nin $k, \dots, n$ satırlarını ve sütunlarını değiştirir. $P$, $I$'dan yalnızca bir sütunda farklı olduğu için $\hat{P}^{-1} T \hat{P}$ çarpımı bir ters gerektirmez. Her adım $Q^{-1} A Q = T$ eşitliğini korur ve $P^{-1} C P e_1 = P^{-1} C v = \lambda e_1$ olduğundan yeni $k$. sütun, yuvarlama hatası farkıyla $\lambda e_k$'dir.
 
 ```go file=examples/A2/proj/triangular.go region=deflate
 // b is the lower right block of t, and b v = lambda v.

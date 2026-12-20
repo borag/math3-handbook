@@ -15,7 +15,7 @@ $[0, 1)$ üzerinde $f_n(x) = x^n$ olsun. $(f_n)$ dizisi, noktasal topolojiyle $C
 :::
 
 ::: exercise exr:fsp-homotopy-plane {level=1}
-$f, g \colon S^1 \to \mathbb{R}^2$ için $f(\cos s, \sin s) = (\cos s, \sin s)$ ve $g(\cos s, \sin s) = (2 + \cos s, \sin s)$ olsun. $f$'den $g$'ye bir homotopi yazın. Her $H_t$ dönüşümü bire bir midir?
+$f, g \colon S^1 \to \mathbb{R}^2$ için $f(\cos s, \sin s) = (\cos s, \sin s)$ ve $g(\cos s, \sin s) = (2 + \cos s, \sin s)$ olsun. $f$'den $g$'ye bir homotopi yazın. Her $H_t$ dönüşümü birebir midir?
 :::
 
 ::: exercise exr:fsp-pointwise-product {level=2}

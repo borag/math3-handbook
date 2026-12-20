@@ -50,7 +50,7 @@ $2^k - 1$ asal ise $k$ asaldır.
 $1 < a < k$ olmak üzere $k = ab$ olsun. $x - 1$, $x^b - 1$'i böldüğü için $2^a - 1$ sayısı $(2^a)^b - 1 = 2^k - 1$'i böler. Ayrıca $1 < 2^a - 1 < 2^k - 1$ olduğundan $2^k - 1$ bileşiktir.
 :::
 
-Tersi yanlıştır: $2^{11} - 1 = 2047 = 23 \cdot 89$. Böylece çift mükemmel sayılar, Mersenne asallarıyla bire bir karşılık gelir. @fig:arf-perfect-history içindeki resim ilk sekizini listeliyor.
+Tersi yanlıştır: $2^{11} - 1 = 2047 = 23 \cdot 89$. Böylece çift mükemmel sayılar, Mersenne asallarıyla birebir karşılık gelir. @fig:arf-perfect-history içindeki resim ilk sekizini listeliyor.
 
 ::: figure fig:arf-perfect-history {fig=t1-arf-perfect-history width=0.95}
 İlk sekiz Mersenne asalı $2^p - 1$ ve onların mükemmel sayıları $2^{p-1}(2^p - 1)$. İlk dört mükemmel sayı antik çağda biliniyordu. Son sütun, GIMPS listesine göre [@gimps] her Mersenne asalının bulunduğu yılı verir.

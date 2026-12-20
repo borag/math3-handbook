@@ -38,7 +38,7 @@ $$ e^{-ta} M(t) = \Big(\frac{p}{a}\Big)^{a} \Big(\frac{1-p}{1-a}\Big)^{1-a} = e^
 Böylece $n$ denemedeki başarı sayısı $S_n$ için $\mathbb{P}(S_n \ge na) \le e^{-n D(a \,\|\, p)}$ olur. Adil bir para ve $a = 0.6$ için $D(0.6 \,\|\, 0.5) = 0.6 \ln 1.2 + 0.4 \ln 0.8 \approx 0.0201$. Dolayısıyla $\mathbb{P}(S_{100} \ge 60) \le e^{-2.01} \approx 0.13$ ve $\mathbb{P}(S_{1000} \ge 600) \le e^{-20.1} \approx 1.8 \cdot 10^{-9}$.
 :::
 
-$D(a \,\|\, p)$ sayısı, tura olasılığı $a$ olan paranın, tura olasılığı $p$ olan paraya göre göreli entropisidir. İstatistikte ve bilgi kuramında yeniden karşımıza çıkar. @fig:lln-chernoff sınırları kesin kuyruk olasılığıyla karşılaştırır. Logaritmik ölçekte kesin kuyruk ve Chernoff sınırı neredeyse paralel doğrulardır: aynı üstel hızla azalırlar ve sınır yalnızca $\sqrt n$ gibi büyüyen bir çarpanla farklıdır.
+$D(a \,\|\, p)$ sayısı, tura olasılığı $a$ olan paranın, tura olasılığı $p$ olan paraya göre göreli entropisidir. İstatistikte ve bilgi teorisinde yeniden karşımıza çıkar. @fig:lln-chernoff sınırları kesin kuyruk olasılığıyla karşılaştırır. Logaritmik ölçekte kesin kuyruk ve Chernoff sınırı neredeyse paralel doğrulardır: aynı üstel hızla azalırlar ve sınır yalnızca $\sqrt n$ gibi büyüyen bir çarpanla farklıdır.
 
 ::: figure fig:lln-chernoff {fig=p1-chebyshev-vs-chernoff width=1}
 Adil bir paranın $n$ atışı için $\mathbb{P}(S_n \ge 0.6\,n)$ olasılığı, logaritmik ölçekte, $n$ 10'dan 1000'e giderken. Kesin değer (vurgulu noktalar), Chernoff sınırı $e^{-n D(0.6 \| 0.5)}$ (düz çizgi), Hoeffding sınırı $e^{-0.02\,n}$ (kesikli çizgi) ve Chebyshev sınırı $\frac{25}{n}$ (gri). İlk üçü neredeyse aynı üstel hızla düşer ve iki sınır neredeyse çakışır. Chebyshev sınırı $\frac1n$ gibi düşer.

@@ -48,7 +48,7 @@ Uzunluğu $m$ olan bir [Motzkin yolu]{.idx}, $U$, $D$ adımlarını ve $H = (1, 
 
 Şimdi $k - 1$ yüksekliğinde biten her $D$ adımına $\lambda_k$ ağırlığını, $k$ yüksekliğindeki her $H$ adımına $b_k$ ağırlığını verin. $\mu_m$, uzunluğu $m$ olan Motzkin yollarının ağırlıkları toplamı olsun. Aynı çadır ailesi tek kesişmeyen ailedir ve $P_i$ çadırının $D$ adımları $i - 1, \dots, 0$ yüksekliklerinde biter. Bu yüzden şu eşitlik vardır:
 $$ \det(\mu_{i+j})_{i,j=0}^{n-1} = \prod_{i=1}^{n-1} \lambda_1 \lambda_2 \cdots \lambda_i = \lambda_1^{n-1} \lambda_2^{n-2} \cdots \lambda_{n-1} . $$ {#eq:lgv-weighted-hankel}
-$b_k$ ağırlıkları görünmez. Viennot [@viennot1985], bu ağırlıklı yolları [ortogonal polinomlar]{.idx}ın kombinatoryal bir kuramı için kullandı. Bu kuramda $\mu_m$ bir ölçünün momentleridir, $\lambda_k$ ve $b_k$ ise polinomlarının üç terimli indirgeme bağıntısındaki sayılardır.
+$b_k$ ağırlıkları görünmez. Viennot [@viennot1985], bu ağırlıklı yolları [ortogonal polinomlar]{.idx}ın kombinatoryal bir teorisi için kullandı. Bu teoride $\mu_m$ bir ölçünün momentleridir, $\lambda_k$ ve $b_k$ ise polinomlarının üç terimli indirgeme bağıntısındaki sayılardır.
 
 ## Determinantların neyi belirlediği
 

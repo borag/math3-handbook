@@ -9,7 +9,7 @@ reviewed_by: ""
 Mertebesi 8 olan kaç grup vardır? Beşini zaten biliyorsunuz: saat $\mathbb{Z}/8$, çarpımlar $\mathbb{Z}/4 \times \mathbb{Z}/2$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/2$, bir karenin simetrileri $D_4$ ve kuaterniyon grubu $Q_8$. Bu bölüm başka grup olmadığını ispatlar. Aynı işi 15'e kadar her mertebe için yapar. Sonuç, @fig:cls-all-groups içindeki listedir: her grup için bir kutu olmak üzere 28 grup.
 
 ::: figure fig:cls-all-groups {fig=a3-cls-opening width=0.95}
-Mertebesi $n \leq 15$ olan gruplar, izomorfizmaya kadar, her grup için bir kutu. Mavi kutular değişmeli gruplardır, turuncu kutular değişmeli olmayan gruplardır. Asal mertebe tek bir grup verir; 8 ve 12 mertebeleri beşer grup verir.
+Mertebesi $n \leq 15$ olan gruplar, izomorfizma farkıyla, her grup için bir kutu. Mavi kutular değişmeli gruplardır, turuncu kutular değişmeli olmayan gruplardır. Asal mertebe tek bir grup verir; 8 ve 12 mertebeleri beşer grup verir.
 :::
 
 Araçlar önceki bölümlerdeki araçlardır: Lagrange teoremi, Cauchy teoremi, Sylow teoremleri, yarı direkt çarpımlar, sonlu değişmeli grupların yapı teoremi ve sunumlar. Her mertebe için iki adım gerekir. Önce, bu mertebedeki her grubun kısa bir listedeki gruplardan biri olduğunu gösteririz. Sonra listedeki grupların birbirine izomorf olmadığını gösteririz. İkinci adım için 15'e kadar tek bir değişmez yeter: her mertebeden elemanların sayısı. Sonunda daha büyük mertebelere bakarız. Orada grup sayısı hızla artar ve bu değişmez yetersiz kalır.

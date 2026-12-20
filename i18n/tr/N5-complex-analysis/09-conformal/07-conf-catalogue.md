@@ -10,7 +10,7 @@ Möbius dönüşümleri diskleri ve yarı düzlemleri disklere ve yarı düzleml
 
 ## Kuvvetler ve daire dilimleri
 
-$0 < \theta \le 2\pi$ olsun ve $\Sigma_\theta = \{ z \ne 0 : 0 < \arg z < \theta \}$, açısı $\theta$ olan açık daire dilimi olsun. Burada $\arg z$, $(0, 2\pi)$ aralığında alınır. $\alpha \theta \le 2\pi$ olan $\alpha > 0$ için, [[complex-power|karmaşık kuvvet]] (@def:cps-power) fonksiyonunun bir dalı olan $z^\alpha = |z|^\alpha e^{i \alpha \arg z}$ kuvveti, $\Sigma_\theta$ kümesini $\Sigma_{\alpha\theta}$ kümesinin üzerine götürür. Bu kuvvet burada bire birdir, çünkü $z$'nin modülü ve argümanı, $z^\alpha$'nın modülü ve argümanı ile belirlenir. Türevi $\alpha z^{\alpha - 1}$ de hiç sıfır olmaz. Böylece $z \mapsto z^{\pi/\theta}$ dönüşümü $\Sigma_\theta$ kümesini $\mathbb{H}$ üzerine konform olarak götürür. Örneğin $z^2$ birinci bölgeyi $\mathbb{H}$ üzerine götürür ve esas karekök $\mathbb{C} \setminus (-\infty, 0]$ kümesini sağ yarı düzlem üzerine götürür.
+$0 < \theta \le 2\pi$ olsun ve $\Sigma_\theta = \{ z \ne 0 : 0 < \arg z < \theta \}$, açısı $\theta$ olan açık daire dilimi olsun. Burada $\arg z$, $(0, 2\pi)$ aralığında alınır. $\alpha \theta \le 2\pi$ olan $\alpha > 0$ için, [[complex-power|karmaşık kuvvet]] (@def:cps-power) fonksiyonunun bir dalı olan $z^\alpha = |z|^\alpha e^{i \alpha \arg z}$ kuvveti, $\Sigma_\theta$ kümesini $\Sigma_{\alpha\theta}$ kümesinin üzerine götürür. Bu kuvvet burada birebirdir, çünkü $z$'nin modülü ve argümanı, $z^\alpha$'nın modülü ve argümanı ile belirlenir. Türevi $\alpha z^{\alpha - 1}$ de hiç sıfır olmaz. Böylece $z \mapsto z^{\pi/\theta}$ dönüşümü $\Sigma_\theta$ kümesini $\mathbb{H}$ üzerine konform olarak götürür. Örneğin $z^2$ birinci bölgeyi $\mathbb{H}$ üzerine götürür ve esas karekök $\mathbb{C} \setminus (-\infty, 0]$ kümesini sağ yarı düzlem üzerine götürür.
 
 ## Üstel fonksiyon ve şeritler
 
@@ -39,7 +39,7 @@ $J(z) = z + \frac1z$ **Joukowski dönüşümü** (Joukowski map) şu özellikler
 
 ::: proof
 1. $J(z) - J(w) = (z - w) \big( 1 - \frac{1}{zw} \big)$.
-2. Birinci madde gereğince $J$, $|z| > 1$ üzerinde ve $0 < |z| < 1$ üzerinde bire birdir, çünkü orada $z \ne w$ için $zw = 1$ olamaz. Türevi $1 - \frac{1}{z^2}$ yalnızca $\pm 1$ noktalarında sıfır olur. $w \in \mathbb{C}$ olsun. $J(z) = w$ çözümleri, çarpımı $1$ olan $z^2 - wz + 1 = 0$ denkleminin kökleridir. Bir $e^{it}$ kökü birim çember üzerindeyse $w = 2 \cos t \in [-2, 2]$ olur. Demek ki $w \notin [-2, 2]$ için bir kök çemberin dışında, bir kök içindedir.
+2. Birinci madde gereğince $J$, $|z| > 1$ üzerinde ve $0 < |z| < 1$ üzerinde birebirdir, çünkü orada $z \ne w$ için $zw = 1$ olamaz. Türevi $1 - \frac{1}{z^2}$ yalnızca $\pm 1$ noktalarında sıfır olur. $w \in \mathbb{C}$ olsun. $J(z) = w$ çözümleri, çarpımı $1$ olan $z^2 - wz + 1 = 0$ denkleminin kökleridir. Bir $e^{it}$ kökü birim çember üzerindeyse $w = 2 \cos t \in [-2, 2]$ olur. Demek ki $w \notin [-2, 2]$ için bir kök çemberin dışında, bir kök içindedir.
 3. $z = r e^{it}$ için $J(z) = (r + \frac1r) \cos t + i (r - \frac1r) \sin t$ olur. Bu yarı eksenlere sahip bir elipsin odakları $\pm c$ olur ve $c^2 = (r + \frac1r)^2 - (r - \frac1r)^2 = 4$ eder.
 4. $r < 1$ ve $-\pi < t < 0$ için hem $r - \frac1r$ hem $\sin t$ negatiftir, dolayısıyla $\operatorname{Im} J(z) > 0$ olur. 2. madde gereğince $\mathbb{H}$ kümesinin her noktasının $\mathbb{D}$ içinde tek bir ters görüntüsü vardır ve bu işaret kuralına göre o nokta alt yarıdadır.
 :::

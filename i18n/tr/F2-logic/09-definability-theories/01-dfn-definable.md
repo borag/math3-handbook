@@ -73,7 +73,7 @@ $\varphi(x_1, \dots, x_n, y_1, \dots, y_m)$ ve $b_1, \dots, b_m \in B$, $X$'i ta
 :::
 
 ::: example ex:dfn-n-in-z (Tam sayılar içinde doğal sayılar)
-$(\mathbb{Z}, +)$ içinde $\pi(x) = -x$ dönüşümü bire bir örtendir ve $\pi(x + y) = -x - y = \pi(x) + \pi(y)$ olur. Yani $\pi$ bir otomorfizmadır. $\pi$, $1 \in \mathbb{N}$ elemanını $-1 \notin \mathbb{N}$ elemanına gönderir. @thm:dfn-automorphism gereğince $\mathbb{N}$, $(\mathbb{Z}, +)$ içinde parametresiz tanımlanabilir değildir. @fig:dfn-automorphism dönüşümü gösteriyor. Aynı şekilde $(\mathbb{Z}, +)$ içinde $0$ dışında hiçbir eleman tanımlanabilir değildir.
+$(\mathbb{Z}, +)$ içinde $\pi(x) = -x$ dönüşümü birebir örtendir ve $\pi(x + y) = -x - y = \pi(x) + \pi(y)$ olur. Yani $\pi$ bir otomorfizmadır. $\pi$, $1 \in \mathbb{N}$ elemanını $-1 \notin \mathbb{N}$ elemanına gönderir. @thm:dfn-automorphism gereğince $\mathbb{N}$, $(\mathbb{Z}, +)$ içinde parametresiz tanımlanabilir değildir. @fig:dfn-automorphism dönüşümü gösteriyor. Aynı şekilde $(\mathbb{Z}, +)$ içinde $0$ dışında hiçbir eleman tanımlanabilir değildir.
 :::
 
 ::: figure fig:dfn-automorphism {fig=f2-dfn-automorphism width=0.9}

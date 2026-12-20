@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:htpy-equivalence
-1. @prop:htpy-composition gereğince bir $f \colon X \to Y$ homotopi denkliği, $[x] \mapsto [f(x)]$ ile verilen bir $[\{ * \}, X] \to [\{ * \}, Y]$ bire bir örten dönüşümü verir. $[\{ * \}, \{ 1 \}]$ kümesinin $1$ elemanı, $[\{ * \}, \mathbb{R} \setminus \{ 0 \}]$ kümesinin ise her yarım doğru için bir tane olmak üzere $2$ elemanı vardır.
+1. @prop:htpy-composition gereğince bir $f \colon X \to Y$ homotopi denkliği, $[x] \mapsto [f(x)]$ ile verilen bir $[\{ * \}, X] \to [\{ * \}, Y]$ birebir örten dönüşümü verir. $[\{ * \}, \{ 1 \}]$ kümesinin $1$ elemanı, $[\{ * \}, \mathbb{R} \setminus \{ 0 \}]$ kümesinin ise her yarım doğru için bir tane olmak üzere $2$ elemanı vardır.
 2. 1 rakamı büzülebilirdir. 0, 6 ve 9 rakamları çemberin homotopi tipine sahiptir. 8 rakamı sekiz şeklinin homotopi tipine sahiptir.
 3. @prop:htpy-punctured-space önermesindeki $H(x, t) = (1 - t) x + t x / |x|$ radyal homotopisi dairesel halkayı kendi içinde tutar, çünkü $|H(x, t)| = (1 - t)|x| + t$ değeri $1$ ile $|x|$ arasındadır. Yani bu homotopi birim çember üzerine bir deformasyon retraksiyonudur ve @lem:htpy-deformation-equivalence lemması uygulanır.
 :::
@@ -71,7 +71,7 @@ $[0, 1] \times [-1, 1]$ karesinde $M \setminus C$ kümesi $U = \{ (s, y) : y \ne
 $$ J((s, y), t) = \Big(s, \frac{y}{|y|} \big((1 - t) |y| + t\big)\Big) . $$
 $J$ her noktayı kendi dikey doğru parçası boyunca $y = 1$ ya da $y = -1$ doğrusuna taşır ve $|y| = 1$ olan noktaları sabit tutar. İkinci koordinat $y$'nin tek fonksiyonudur, bu yüzden $J((0, y), t)$ noktası $J((1, -y), t)$ noktasına yapıştırılmıştır. @cor:htpy-quotient-homotopy gereğince $J$, $M \setminus C$'nin, $y = \pm 1$ iki kenarının görüntüsü olan $E$ üzerine bir deformasyon retraksiyonunu verir.
 
-Yapıştırma $(0, 1)$ noktasını $(1, -1)$ noktasına, $(0, -1)$ noktasını da $(1, 1)$ noktasına bağlar, bu yüzden iki kenar tek bir çember oluşturur. $w(u) = (\cos 2 \pi u, \sin 2 \pi u)$ olmak üzere $(s, 1)$ noktasını $w(s/2)$ noktasına, $(s, -1)$ noktasını $w((s + 1)/2)$ noktasına gönderin. Bu dönüşüm yapıştırmaya uyar, bu yüzden @thm:spq-quotient-universal ve yukarıdaki argümanın kapalı kümeler için olan biçimi gereğince sürekli bir $E \to S^1$ bire bir örten dönüşümü verir. $E$ kompakttır ve $S^1$ Hausdorff'tur, yani @thm:tcpt-homeomorphism gereğince $E \cong S^1$.
+Yapıştırma $(0, 1)$ noktasını $(1, -1)$ noktasına, $(0, -1)$ noktasını da $(1, 1)$ noktasına bağlar, bu yüzden iki kenar tek bir çember oluşturur. $w(u) = (\cos 2 \pi u, \sin 2 \pi u)$ olmak üzere $(s, 1)$ noktasını $w(s/2)$ noktasına, $(s, -1)$ noktasını $w((s + 1)/2)$ noktasına gönderin. Bu dönüşüm yapıştırmaya uyar, bu yüzden @thm:spq-quotient-universal ve yukarıdaki argümanın kapalı kümeler için olan biçimi gereğince sürekli bir $E \to S^1$ birebir örten dönüşümü verir. $E$ kompakttır ve $S^1$ Hausdorff'tur, yani @thm:tcpt-homeomorphism gereğince $E \cong S^1$.
 :::
 
 ::: solution exr:htpy-lean-contractible
@@ -111,7 +111,7 @@ $\Phi((\cos \theta, \sin \theta), (u, v)) = ((2 + u) \cos \theta, (2 + u) \sin \
 ::: solution exr:htpy-projective-minus-point
 $q \colon D^2 \to \mathbb{R}P^2$ bölüm dönüşümü ve $U = D^2 \setminus \{ 0 \}$ olsun. $U$ kümesi $D^2$ içinde açıktır ve sınıfların birleşimidir, bu yüzden @ex:htpy-punctured-torus örneğindeki gibi, $q$'nun $U$'ya kısıtlaması, $\mathbb{R}P^2$'den $0$'ın sınıfı çıkarılınca kalan uzay üzerine bir bölüm dönüşümüdür. $U$ üzerindeki $J(x, t) = (1 - t) x + t x / |x|$ homotopisi $S^1$'in her noktasını sabit tutar, bu yüzden $q \circ J$ her $\{ x, -x \}$ sınıfı üzerinde sabittir. @cor:htpy-quotient-homotopy gereğince bu, $q(U)$ üzerinde bir homotopi verir ve bu homotopi $q(S^1)$ üzerine bir deformasyon retraksiyonudur.
 
-$q(S^1)$ görüntüsü, $z$ ile $-z$ noktaları yapıştırılmış $S^1$ çemberidir. $S^1$ çemberi $D^2$ içinde kapalıdır ve sınıfların birleşimidir, bu yüzden aynı şekilde $q$'nun $S^1$'e kısıtlaması $q(S^1)$ üzerine bir bölüm dönüşümüdür. $S^1$'den kendisine giden $z \mapsto z^2$ dönüşümü örtendir ve iki noktada ancak ve ancak bu noktalar böyle bir çift ise aynı değeri alır. @thm:spq-quotient-universal gereğince bu dönüşüm, $q(S^1)$'den $S^1$ üzerine sürekli bir bire bir örten dönüşüm verir. $q(S^1)$ kompakttır ve $S^1$ Hausdorff'tur, yani bu bir homeomorfizmadır (@thm:tcpt-homeomorphism).
+$q(S^1)$ görüntüsü, $z$ ile $-z$ noktaları yapıştırılmış $S^1$ çemberidir. $S^1$ çemberi $D^2$ içinde kapalıdır ve sınıfların birleşimidir, bu yüzden aynı şekilde $q$'nun $S^1$'e kısıtlaması $q(S^1)$ üzerine bir bölüm dönüşümüdür. $S^1$'den kendisine giden $z \mapsto z^2$ dönüşümü örtendir ve iki noktada ancak ve ancak bu noktalar böyle bir çift ise aynı değeri alır. @thm:spq-quotient-universal gereğince bu dönüşüm, $q(S^1)$'den $S^1$ üzerine sürekli bir birebir örten dönüşüm verir. $q(S^1)$ kompakttır ve $S^1$ Hausdorff'tur, yani bu bir homeomorfizmadır (@thm:tcpt-homeomorphism).
 :::
 
 ::: solution exr:htpy-cone-cylinder
@@ -160,7 +160,7 @@ $x_0 \in [0, 1]$ olsun. @sec:htpy-retraction kısmında $P$'yi büzen homotopini
 :::
 
 ::: solution exr:htpy-triangle-boundary-core
-Noktalar $0$, $1$, $2$ köşeleri ve $01$, $02$, $12$ ayrıtlarıdır. Bir köşe, bir ayrıtın ucu olduğunda o ayrıtın altındadır. Hasse diyagramı, köşeler altta ve ayrıtlar üstte olmak üzere $0$, $01$, $1$, $12$, $2$, $02$ noktalarından geçip yeniden $0$'a dönen altı ayrıtlı bir döngüdür. Her köşe iki ayrıtın altındadır ve bu ayrıtların en küçük elemanı yoktur. Her ayrıt da iki köşenin üstündedir ve bu köşelerin en büyük elemanı yoktur. Yani vuruş noktası yoktur ve $X$, $6$ noktalı bir minimal sonlu uzaydır. Dolayısıyla çekirdeğin tanımı gereğince $X$ kendi çekirdeğidir. Bir homeomorfizma bire bir örten olduğundan $X$, dört noktalı çembere homeomorf değildir ve @thm:htpy-stong gereğince iki uzayın homotopi tipleri farklıdır. $4$ köşesi ve $4$ ayrıtı olan karenin sınırının yüz uzayı da aynı şekilde $8$ noktalı bir döngüdür ve vuruş noktası yoktur.
+Noktalar $0$, $1$, $2$ köşeleri ve $01$, $02$, $12$ ayrıtlarıdır. Bir köşe, bir ayrıtın ucu olduğunda o ayrıtın altındadır. Hasse diyagramı, köşeler altta ve ayrıtlar üstte olmak üzere $0$, $01$, $1$, $12$, $2$, $02$ noktalarından geçip yeniden $0$'a dönen altı ayrıtlı bir döngüdür. Her köşe iki ayrıtın altındadır ve bu ayrıtların en küçük elemanı yoktur. Her ayrıt da iki köşenin üstündedir ve bu köşelerin en büyük elemanı yoktur. Yani vuruş noktası yoktur ve $X$, $6$ noktalı bir minimal sonlu uzaydır. Dolayısıyla çekirdeğin tanımı gereğince $X$ kendi çekirdeğidir. Bir homeomorfizma birebir örten olduğundan $X$, dört noktalı çembere homeomorf değildir ve @thm:htpy-stong gereğince iki uzayın homotopi tipleri farklıdır. $4$ köşesi ve $4$ ayrıtı olan karenin sınırının yüz uzayı da aynı şekilde $8$ noktalı bir döngüdür ve vuruş noktası yoktur.
 :::
 
 ::: solution exr:htpy-stong

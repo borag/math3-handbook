@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Abraham de Moivre (1667-1754), Londra'da yaşayan Fransız bir matematikçiydi. 13 Kasım 1733 tarihli Latince bir broşürde, bir paranın çok sayıda atışı için binom dağılımının, bugün normal eğri dediğimiz bir eğriye yakın olduğunu gösterdi [@oconnor2004m]. Bu, normal eğrinin bir yaklaşım olarak ilk kullanımıdır. Sonucu, olasılık üzerine yazdığı kitabın sonraki basımlarında İngilizce olarak yayımladı [@demoivre1756]. Bu bölümün diliyle söylersek, $n$ atışta gelen turaların $X$ sayısının, $n$ büyük olduğunda normal biçimli bir dağılıma sahip olduğunu buldu.
 
-Pierre-Simon Laplace (1749-1827), 1812'de Théorie analytique des probabilités adlı kitabını yazdı [@laplace1812; @oconnor1999la]. Çok sayıda küçük gözlem hatasının toplamlarını inceledi ve normal biçimi bu toplamlarda da buldu. Teoremin kesin koşulları daha sonra geldi. Fischer bu tarihi Laplace'tan modern olasılık kuramına kadar anlatır [@fischer2011].
+Pierre-Simon Laplace (1749-1827), 1812'de Théorie analytique des probabilités adlı kitabını yazdı [@laplace1812; @oconnor1999la]. Çok sayıda küçük gözlem hatasının toplamlarını inceledi ve normal biçimi bu toplamlarda da buldu. Teoremin kesin koşulları daha sonra geldi. Fischer bu tarihi Laplace'tan modern olasılık teorisine kadar anlatır [@fischer2011].
 
 1908'de Student takma adıyla yazan William Gosset, normal bir evrenden alınan küçük örneklemler için bir istatistiğin kesin örnekleme dağılımını buldu [@student1908]. Hikâyenin bu kısmını Bölüm 9 anlatır.
 

@@ -90,7 +90,7 @@ $t \in L$, $K$ üzerinde aşkın olsun. O zaman $K[t] \cong K[x]$ olur ve $K(t)$
 :::
 
 ::: proof
-$\operatorname{ev}_t$ dönüşümünün çekirdeği $(0)$'dır, bu yüzden $\operatorname{ev}_t$, $K[x]$'ten $K[t]$'ye bir izomorfizmadır. $g \neq 0$ için $g(t) \neq 0$ olur, bu yüzden $f/g \mapsto f(t)/g(t)$ dönüşümü $K(x)$ üzerinde tanımlıdır. İyi tanımlıdır: $f/g = f'/g'$ ise $fg' = f'g$ olur, yani $f(t)g'(t) = f'(t)g(t)$. Bu, bir cisim homomorfizmasıdır, bu yüzden @prop:fext-hom-injective gereğince bire birdir. Görüntüsü, @prop:fext-adjoin-quotients gereğince $K(t)$'dir.
+$\operatorname{ev}_t$ dönüşümünün çekirdeği $(0)$'dır, bu yüzden $\operatorname{ev}_t$, $K[x]$'ten $K[t]$'ye bir izomorfizmadır. $g \neq 0$ için $g(t) \neq 0$ olur, bu yüzden $f/g \mapsto f(t)/g(t)$ dönüşümü $K(x)$ üzerinde tanımlıdır. İyi tanımlıdır: $f/g = f'/g'$ ise $fg' = f'g$ olur, yani $f(t)g'(t) = f'(t)g(t)$. Bu, bir cisim homomorfizmasıdır, bu yüzden @prop:fext-hom-injective gereğince birebirdir. Görüntüsü, @prop:fext-adjoin-quotients gereğince $K(t)$'dir.
 :::
 
 Hermite 1873'te $e$ sayısının $\mathbb{Q}$ üzerinde aşkın olduğunu ispatladı [@hermite1873]. Lindemann da 1882'de aynısını $\pi$ için ispatladı [@lindemann1882]. Bu ispatlar analiz kullanır ve bu bölümün kapsamının dışındadır. Bölüm 11, $\sum_{k \geq 1} 10^{-k!}$ sayısının aşkın olduğunu ve cebirsel sayılar sayılabilir bir küme oluşturduğu anlamında gerçek sayıların hemen hemen hepsinin aşkın olduğunu ispatlar.

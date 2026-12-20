@@ -35,12 +35,12 @@ Geriye doğru çalışma yalnızca oyunlar için değildir: Kısım 1, cevap lis
 ## Tümleyeni sayın
 
 ::: example ex:atk-strings (Yan yana iki 1 içeren dizgiler)
-Her biri 0 ya da 1 olan $n$ rakamlı dizgilerden kaç tanesinde bir yerde yan yana iki 1 bulunur?
+Her biri 0 ya da 1 olan $n$ basamaklı dizgilerden kaç tanesinde bir yerde yan yana iki 1 bulunur?
 :::
 
 Bir dizgi 11 bloğunu bir kez, iki kez, 111'deki gibi üst üste binerek ve daha birçok biçimde içerebilir. Bu dizgileri doğrudan saymak için onları 11 bloğunun ilk yerine göre ayırmamız gerekir ve sayım dağınıklaşır. Bloğu içermeyen dizgiler daha basittir ve istediğimizin [[complement|tümleyeni]] tam olarak bu dizgilerdir. Toplam $2^n$ dizgi vardır, bu yüzden cevap $2^n - a_n$'dir. Burada $a_n$, yan yana iki 1 içermeyen $n$ uzunluğundaki dizgilerin sayısıdır.
 
-$a_n$'i saymak için son rakama bakın. $n \ge 3$ uzunluğunda iyi bir dizgi 0 ile ya da 01 ile biter. 0 ile bitiyorsa 0'ı silmek $n - 1$ uzunluğunda herhangi bir iyi dizgi verir. 01 ile bitiyorsa 01'i silmek $n - 2$ uzunluğunda herhangi bir iyi dizgi verir. Böylece
+$a_n$'i saymak için son basamağa bakın. $n \ge 3$ uzunluğunda iyi bir dizgi 0 ile ya da 01 ile biter. 0 ile bitiyorsa 0'ı silmek $n - 1$ uzunluğunda herhangi bir iyi dizgi verir. 01 ile bitiyorsa 01'i silmek $n - 2$ uzunluğunda herhangi bir iyi dizgi verir. Böylece
 $$ a_n = a_{n-1} + a_{n-2} , \qquad a_1 = 2 , \quad a_2 = 3 , $$
 olur, çünkü 0 ve 1 iyidir, 00, 01 ve 10 da iyidir. Bunlar kaydırılmış [[fibonacci-number|Fibonacci sayılarıdır]]: $F_1 = F_2 = 1$ olmak üzere $a_n = F_{n+2}$. Sorunun cevabı $2^n - F_{n+2}$'dir. $n = 10$ için $1024 - 144 = 880$ olur.
 

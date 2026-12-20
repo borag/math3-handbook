@@ -30,7 +30,7 @@ $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\parti
 :::
 
 ::: proof
-@eq:tlie-pullback-tensor gereğince $F^*h$ tensör alanı pürüzsüz ve simetriktir. $T_pM$ içinde $v \ne 0$ için $dF_p$ bire bir olduğundan $dF_p(v) \ne 0$ olur, dolayısıyla $(F^*h)_p(v, v) = h(dF_p v, dF_p v) > 0$ olur. $\iota$ içerme dönüşümü için $d\iota_p$, $v \in T_pM$ vektörünü $\mathbb{R}^N$'nin bir vektörü olarak kendisine gönderir (@prop:sie-tangent-subspace). Haritada $\partial/\partial u^i$ vektörü, $D\psi$'nin $\partial\psi/\partial u^i$ sütununa gider. Bu da @eq:tlie-induced-components eşitliğini verir.
+@eq:tlie-pullback-tensor gereğince $F^*h$ tensör alanı pürüzsüz ve simetriktir. $T_pM$ içinde $v \ne 0$ için $dF_p$ birebir olduğundan $dF_p(v) \ne 0$ olur, dolayısıyla $(F^*h)_p(v, v) = h(dF_p v, dF_p v) > 0$ olur. $\iota$ içerme dönüşümü için $d\iota_p$, $v \in T_pM$ vektörünü $\mathbb{R}^N$'nin bir vektörü olarak kendisine gönderir (@prop:sie-tangent-subspace). Haritada $\partial/\partial u^i$ vektörü, $D\psi$'nin $\partial\psi/\partial u^i$ sütununa gider. Bu da @eq:tlie-induced-components eşitliğini verir.
 :::
 
 Altmanifoldun $\iota^*\bar{g}$ metriğine **indüklenmiş metrik** (induced metric) denir. $S^n$ küresinin $\mathbb{R}^{n + 1}$'den indüklenen metriğine **yuvarlak metrik** (round metric) denir. $(\theta, \varphi)$ boylam ve enlem koordinatlarında, @eq:tlie-induced-components gereğince $\cos^2\varphi \, d\theta^2 + d\varphi^2$ olur. Bu, G3'teki @eq:ffm-sphere eşitliğidir. Stereografik haritada ise basit bir biçimi vardır.

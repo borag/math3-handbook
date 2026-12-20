@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Yunanlılar @sec:rationals-not-enough kısmında anlatılan boşluğu biliyordu. Pisagorcular, bir karenin kenarının ve köşegeninin ortak bir ölçüsü olmadığını buldu. İÖ dördüncü yüzyılda Eudoksos, böyle çiftler için de işleyen bir uzunluk oranları kuramı kurdu. Öklid'in *Elemanlar*'ın V. kitabında verdiği eşit oranlar tanımı, iki oranı onların altındaki ve üstündeki bütün kesirlerle karşılaştırır. Bu tanım kesim fikrine yakındır. Arşimet özelliği Arşimet'ten eskidir: Arşimet onu kendinden önceki geometricilere atfeder ve Öklid onu V. kitabın 4. tanımı olarak verir.
+Yunanlılar @sec:rationals-not-enough kısmında anlatılan boşluğu biliyordu. Pisagorcular, bir karenin kenarının ve köşegeninin ortak bir ölçüsü olmadığını buldu. İÖ dördüncü yüzyılda Eudoksos, böyle çiftler için de işleyen bir uzunluk oranları teorisi kurdu. Öklid'in *Elemanlar*'ın V. kitabında verdiği eşit oranlar tanımı, iki oranı onların altındaki ve üstündeki bütün kesirlerle karşılaştırır. Bu tanım kesim fikrine yakındır. Arşimet özelliği Arşimet'ten eskidir: Arşimet onu kendinden önceki geometricilere atfeder ve Öklid onu V. kitabın 4. tanımı olarak verir.
 
 İki bin yıl boyunca matematikçiler gerçek sayıları bir tanım olmadan kullandı. Simon Stevin 1585'te ondalık gösterimleri yazdı ve her uzunluğu bir sayı olarak ele aldı. On yedinci ve on sekizinci yüzyıllarda analiz, doğruyu verilmiş kabul etti. Augustin-Louis Cauchy 1821'de analizi limitlere dayandırdı, ama terimleri birbirine yaklaşan bir dizinin limiti olduğunu ispatsız kabul etti. Bernard Bolzano 1817'de sınırlı bir kümenin bir en küçük üst sınırı olduğunu ispatladı, ama onun ispatı da göstermek istediğini baştan kabul ediyordu. Bu girişimlerin tarihi [@oconnor2005a] içinde anlatılır.
 
@@ -16,7 +16,7 @@ Tanımlar aynı yıl içinde geldi. 1872'de Richard Dedekind kesimlerini yayıml
 
 ## Buradan nereye
 
-Bölüm 2, bir limitin her ispatında mutlak değeri ve Arşimet özelliğini kullanır: $\lvert a_n - L \rvert$ uzaklığı her $\varepsilon > 0$ sayısından küçük olmalıdır. Bölüm 3, tamlığı dizilere ilişkin teoremlere dönüştürür. Sınırlı ve artan bir dizi supremumuna yakınsar, sınırlı bir dizinin yakınsak bir alt dizisi vardır ve terimleri birbirine yaklaşan bir dizi yakınsar. Bölüm 6, tamlığı ara değer teoremi için yeniden kullanır. Bu teoremin ispatı @alg:reals-bisection-sqrt gibi bir ikiye bölmedir. Tamlık ayrıca $[a, b]$ üzerinde sürekli bir fonksiyonun maksimumu olduğunu söyleyen teorem için de kullanılır. Sonraki ciltlerde $\mathbb{Q}$'nun Cauchy dizileriyle tamlaması, herhangi bir metrik uzayın tamlamasına dönüşür ve kesim, sıralama kuramının bir aracı olur.
+Bölüm 2, bir limitin her ispatında mutlak değeri ve Arşimet özelliğini kullanır: $\lvert a_n - L \rvert$ uzaklığı her $\varepsilon > 0$ sayısından küçük olmalıdır. Bölüm 3, tamlığı dizilere ilişkin teoremlere dönüştürür. Sınırlı ve artan bir dizi supremumuna yakınsar, sınırlı bir dizinin yakınsak bir alt dizisi vardır ve terimleri birbirine yaklaşan bir dizi yakınsar. Bölüm 6, tamlığı ara değer teoremi için yeniden kullanır. Bu teoremin ispatı @alg:reals-bisection-sqrt gibi bir ikiye bölmedir. Tamlık ayrıca $[a, b]$ üzerinde sürekli bir fonksiyonun maksimumu olduğunu söyleyen teorem için de kullanılır. Sonraki ciltlerde $\mathbb{Q}$'nun Cauchy dizileriyle tamlaması, herhangi bir metrik uzayın tamlamasına dönüşür ve kesim, sıralama teorisinin bir aracı olur.
 
 ## Başka kitaplar
 

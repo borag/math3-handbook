@@ -110,7 +110,7 @@ F4.Sol.FibersStatement.{u_1, u_2, u_3} (K : Type u_1) (V : Type u_2) (W : Type u
 :::
 
 ::: solution exr:fla-read-statement
-@cor:injective-iff-surjective önermesinin ikinci yarısını, yani operatör durumunu biçimselleştirmeye çalışır. `[FiniteDimensional K V]` hipotezi eksiktir. Bütün dizilerin `ℕ → K` uzayında `fun f n => if n = 0 then 0 else f (n - 1)` sağa kaydırması doğrusaldır ve bire birdir. Örten değildir, çünkü her değerin `n = 0` noktasındaki elemanı `0`'dır. A1 bu örneği sonuçtan sonra verir.
+@cor:injective-iff-surjective önermesinin ikinci yarısını, yani operatör durumunu biçimselleştirmeye çalışır. `[FiniteDimensional K V]` hipotezi eksiktir. Bütün dizilerin `ℕ → K` uzayında `fun f n => if n = 0 then 0 else f (n - 1)` sağa kaydırması doğrusaldır ve birebirdir. Örten değildir, çünkü her değerin `n = 0` noktasındaki elemanı `0`'dır. A1 bu örneği sonuçtan sonra verir.
 :::
 
 ::: solution exr:fla-eval-matrix
@@ -292,7 +292,7 @@ theorem le_of_surjective [FiniteDimensional K V] (T : V →ₗ[K] W)
   omega
 ```
 
-Bire bir bir dönüşümde çekirdek `⊥`'dır ve boyutu $0$'dır, bu yüzden $\dim V = \dim \operatorname{im} T \le \dim W$ olur. Örten bir dönüşümde görüntü `⊤`'dır ve boyutu $\dim W$'dir, bu yüzden $\dim V = \dim \ker T + \dim W$ olur. İkinci yarı `W`'nin sonlu boyutlu olmasını gerektirmez: eşitlikten çıkar.
+Birebir bir dönüşümde çekirdek `⊥`'dır ve boyutu $0$'dır, bu yüzden $\dim V = \dim \operatorname{im} T \le \dim W$ olur. Örten bir dönüşümde görüntü `⊤`'dır ve boyutu $\dim W$'dir, bu yüzden $\dim V = \dim \ker T + \dim W$ olur. İkinci yarı `W`'nin sonlu boyutlu olmasını gerektirmez: eşitlikten çıkar.
 :::
 
 ::: solution exr:fla-map-from-basis
@@ -394,5 +394,5 @@ theorem invertible_matrix {n : ℕ} (A : Matrix (Fin n) (Fin n) K) :
 end F4.Sol
 ```
 
-Kısım 9.7, @thm:isomorphic-iff-dimension teoremini elle ispatlar. Mathlib onu, güçlü rank koşulunu sağlayan halkalar üzerinde sonlu rankli serbest modüller için `FiniteDimensional.nonempty_linearEquiv_iff_finrank_eq` olarak hazır verir. @thm:invertible-matrix teoreminin bire bir ve örten dönüşümlerle ilgili kısmı, bölme halkaları için `LinearMap.injective_iff_surjective_of_finrank_eq_finrank` lemmasıdır ve `rfl` ispatı eşit boyutları verir, çünkü iki taraf da `finrank K (Fin n → K)` ifadesidir. Mathlib bir matrisin tersinirliğini `IsUnit A` olarak yazar. A1 teoreminin öbür önermeleri `Matrix.mulVec_injective_iff_isUnit` ve `Matrix.isUnit_iff_isUnit_det` ile gelir; determinant ise A1'de ancak Bölüm 7'de gelir. Mathlib bu olguların çoğunu yalnızca cisimler için değil değişmeli halkalar için de yazar ve `Fin n` yerine herhangi bir sonlu indeks tipi kullanır.
+Kısım 9.7, @thm:isomorphic-iff-dimension teoremini elle ispatlar. Mathlib onu, güçlü rank koşulunu sağlayan halkalar üzerinde sonlu ranklı serbest modüller için `FiniteDimensional.nonempty_linearEquiv_iff_finrank_eq` olarak hazır verir. @thm:invertible-matrix teoreminin birebir ve örten dönüşümlerle ilgili kısmı, bölme halkaları için `LinearMap.injective_iff_surjective_of_finrank_eq_finrank` lemmasıdır ve `rfl` ispatı eşit boyutları verir, çünkü iki taraf da `finrank K (Fin n → K)` ifadesidir. Mathlib bir matrisin tersinirliğini `IsUnit A` olarak yazar. A1 teoreminin öbür önermeleri `Matrix.mulVec_injective_iff_isUnit` ve `Matrix.isUnit_iff_isUnit_det` ile gelir; determinant ise A1'de ancak Bölüm 7'de gelir. Mathlib bu olguların çoğunu yalnızca cisimler için değil değişmeli halkalar için de yazar ve `Fin n` yerine herhangi bir sonlu indeks tipi kullanır.
 :::

@@ -46,7 +46,7 @@ $V \neq \{0\}$ sonlu boyutlu bir uzay olmak üzere, $V$ üzerindeki her nilpoten
 :::
 
 ::: proof
-$n = \dim V$ üzerinden tümevarım kullanırız. $N = 0$ ise her taban, zincirlerinin uzunluğu $1$ olan bir zincir tabanıdır. Bu, $n = 1$ durumunu da kapsar. $N \neq 0$ olsun. Nilpotent bir operatör bire bir değildir, bu yüzden $W = N(V)$ uzayının boyutu $n$'den küçüktür. $W$, $N$ altında değişmezdir ve $N|_W$ nilpotenttir. $W = \{0\}$ olsaydı $N = 0$ olurdu, bu yüzden $W \neq \{0\}$ olur. Tümevarım gereğince $W$'nin, uzunlukları $k_1, \dots, k_s$ olan ve $w_1, \dots, w_s$ tarafından üretilen zincirlerden oluşan bir zincir tabanı vardır.
+$n = \dim V$ üzerinden tümevarım kullanırız. $N = 0$ ise her taban, zincirlerinin uzunluğu $1$ olan bir zincir tabanıdır. Bu, $n = 1$ durumunu da kapsar. $N \neq 0$ olsun. Nilpotent bir operatör birebir değildir, bu yüzden $W = N(V)$ uzayının boyutu $n$'den küçüktür. $W$, $N$ altında değişmezdir ve $N|_W$ nilpotenttir. $W = \{0\}$ olsaydı $N = 0$ olurdu, bu yüzden $W \neq \{0\}$ olur. Tümevarım gereğince $W$'nin, uzunlukları $k_1, \dots, k_s$ olan ve $w_1, \dots, w_s$ tarafından üretilen zincirlerden oluşan bir zincir tabanı vardır.
 
 Her $w_i$, $N(V)$ içindedir, yani bir $u_i$ için $w_i = N u_i$ olur. $u_i$'nin zinciri, $w_i$'nin zincirinin sonuna $u_i$ eklenmiş hâlidir ve uzunluğu $k_i + 1$'dir. İlk vektörü $N^{k_i} u_i = N^{k_i - 1} w_i$, $\ker N$ içindedir. Bu $s$ ilk vektör $W$'nin tabanının bir parçasıdır, bu yüzden bağımsızdır. Bunları $z_1, \dots, z_t$ vektörleriyle $\ker N$'nin bir tabanına tamamlayalım. Her $z_l$ uzunluğu $1$ olan bir zincirdir.
 

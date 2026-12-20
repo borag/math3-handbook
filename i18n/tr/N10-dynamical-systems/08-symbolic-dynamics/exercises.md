@@ -11,7 +11,7 @@ $\Sigma_2$ içinde $s = \overline{01}$, $t = \overline{0}$ ve $r = 0\overline{1}
 
 1. @eq:symb-metric ile $d(s, t)$, $d(t, r)$ ve $d(s, r)$ değerlerini hesaplayın ve üç nokta için üçgen eşitsizliğini kontrol edin.
 2. $r \in [s_0 \ldots s_{n-1}]$ olacak şekilde en büyük $n$ sayısını bulun ve $d(s, r)$ değerini @prop:symb-cylinders içindeki sınırlarla karşılaştırın.
-3. $\beta \colon \Sigma_4 \to \Sigma_2$ dönüşümü her $j$ sembolünü iki ikili rakamıyla yazsın, yani $\beta(2\,0\,3\ldots) = 10\,00\,11\ldots$ olsun. $\beta$ dönüşümünün bir homeomorfizma olduğunu gösterin.
+3. $\beta \colon \Sigma_4 \to \Sigma_2$ dönüşümü her $j$ sembolünü iki ikili basamağıyla yazsın, yani $\beta(2\,0\,3\ldots) = 10\,00\,11\ldots$ olsun. $\beta$ dönüşümünün bir homeomorfizma olduğunu gösterin.
 :::
 
 ::: exercise exr:symb-period-three {level=1}
@@ -129,7 +129,7 @@ $f(x) = 4.1\, x (1 - x)$ olsun. Burada $\mu < 2 + \sqrt5$ olduğundan @thm:symb-
 :::
 
 ::: exercise exr:symb-morse-source {level=4 source=morse1938}
-“Symbolic dynamics” makalesinde [@morse1938] Morse ve Hedlund, negatif eğrilikli bir yüzeyin geodeziklerini sembol dizileriyle kodlar, sonra bu dizileri kendi başlarına inceler.
+“Symbolic dynamics” makalesinde [@morse1938] Morse ve Hedlund, negatif eğrilikli bir yüzeyin jeodeziklerini sembol dizileriyle kodlar, sonra bu dizileri kendi başlarına inceler.
 
 1. Bir geodeziğin nasıl bir sembol dizisine dönüştürüldüğünü ve kaydırmanın yerini neyin aldığını bulun.
 2. Onların tekrarlayan dizi tanımını ve $0110\,1001\,1001\,0110\ldots$ biçimindeki Morse dizisine ilişkin tartışmalarını bulun. Bu dizinin yörünge kapanışının $\Sigma_2$ kümesinin tamamı olmadığını gösterin.

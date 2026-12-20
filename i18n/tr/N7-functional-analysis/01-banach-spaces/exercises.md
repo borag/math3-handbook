@@ -76,7 +76,7 @@ $\lVert \cdot \rVert_1$ normlu düzlemde, $(1, 1)$ noktasından geçen doğrunun
 :::
 
 ::: exercise exr:bsp-banach-1922 {level=4 source=banach1922}
-Banach'ın tezi [@banach1922], gerçel bir vektör uzayının kurallarını, bir normu ve tamlığı aksiyom olarak alır. Sonra toplamsal ve sürekli işlemleri inceler. $X$ ve $Y$ normlu uzaylar olsun ve $F \colon X \to Y$ için bütün $x, y$ değerlerinde $F(x + y) = F(x) + F(y)$ olsun.
+Banach'ın tezi [@banach1922], gerçek bir vektör uzayının kurallarını, bir normu ve tamlığı aksiyom olarak alır. Sonra toplamsal ve sürekli işlemleri inceler. $X$ ve $Y$ normlu uzaylar olsun ve $F \colon X \to Y$ için bütün $x, y$ değerlerinde $F(x + y) = F(x) + F(y)$ olsun.
 
 1. Her rasyonel $r$ sayısı için $F(r x) = r F(x)$ olduğunu gösterin.
 2. $F$ sürekli ise $F$'nin doğrusal olduğunu gösterin.
@@ -96,5 +96,5 @@ Clarkson [@clarkson1936] düzgün dışbükey uzayları tanımladı ve $1 < p < 
 :::
 
 ::: exercise exr:bsp-lean {level=2 lean=true}
-Lean'de Mathlib ile `p : ℝ≥0∞` ve `[Fact (1 ≤ p)]` olsun. @thm:bsp-ellp-complete teoremindeki gerçel diziler durumu olan `CompleteSpace (lp (fun _ : ℕ => ℝ) p)` önermesini ispatlayın.
+Lean'de Mathlib ile `p : ℝ≥0∞` ve `[Fact (1 ≤ p)]` olsun. @thm:bsp-ellp-complete teoremindeki gerçek diziler durumu olan `CompleteSpace (lp (fun _ : ℕ => ℝ) p)` önermesini ispatlayın.
 :::

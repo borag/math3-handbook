@@ -17,14 +17,14 @@ $D_4$ bir karenin köşeleri üzerinde etki ediyor. 1 numaralı köşenin sabitl
 ::: theorem thm:act-orbit-stabilizer (Yörünge-sabitleyen teoremi)
 Bir $G$ grubu bir $X$ kümesi üzerinde etki etsin ve $x \in X$ olsun. O zaman
 $$ g G_x \mapsto g \cdot x $$
-dönüşümü, $G_x$ sabitleyeninin sol yan kümelerinin kümesinden $G \cdot x$ yörüngesine giden, iyi tanımlı bir bire bir örten fonksiyondur. Yani $|G \cdot x| = [G : G_x]$ olur ve $G$ sonluysa
+dönüşümü, $G_x$ sabitleyeninin sol yan kümelerinin kümesinden $G \cdot x$ yörüngesine giden, iyi tanımlı bir birebir örten fonksiyondur. Yani $|G \cdot x| = [G : G_x]$ olur ve $G$ sonluysa
 $$ |G| = |G \cdot x| \cdot |G_x| . $$ {#eq:act-orbit-stabilizer}
 :::
 
 ::: proof
 $g, h \in G$ için
 $$ g \cdot x = h \cdot x \iff (h^{-1}g) \cdot x = x \iff h^{-1}g \in G_x \iff gG_x = hG_x . $$
-Sağdan sola okunduğunda bu, dönüşümün iyi tanımlı olduğunu söyler: aynı yan kümenin iki adı aynı noktayı verir. Soldan sağa okunduğunda ise dönüşümün bire bir olduğunu söyler. Yörüngenin tanımı gereğince dönüşüm örtendir. Böylece yörüngenin nokta sayısı, $G_x$'in sol yan kümelerinin sayısına, yani $[G : G_x]$ indeksine eşittir (@def:cos-index). $G$ sonluysa Lagrange teoremi (@thm:cos-lagrange) $|G| = [G : G_x] \cdot |G_x|$ eşitliğini verir.
+Sağdan sola okunduğunda bu, dönüşümün iyi tanımlı olduğunu söyler: aynı yan kümenin iki adı aynı noktayı verir. Soldan sağa okunduğunda ise dönüşümün birebir olduğunu söyler. Yörüngenin tanımı gereğince dönüşüm örtendir. Böylece yörüngenin nokta sayısı, $G_x$'in sol yan kümelerinin sayısına, yani $[G : G_x]$ indeksine eşittir (@def:cos-index). $G$ sonluysa Lagrange teoremi (@thm:cos-lagrange) $|G| = [G : G_x] \cdot |G_x|$ eşitliğini verir.
 :::
 
 ::: corollary cor:act-orbit-divides (Yörünge büyüklükleri mertebeyi böler)

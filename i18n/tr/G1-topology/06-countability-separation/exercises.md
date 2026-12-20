@@ -74,7 +74,7 @@ $X$ bir Lindelöf uzayı ve $K$ kompakt bir uzay olsun. $X \times K$ uzayının 
 :::
 
 ::: exercise exr:sax-jones {level=4 source=jones1937}
-Jones lemmasını ayrılabilir ve normal uzaylar için ifade etti. İfadeyi onun makalesinden okuyun. $2^{\aleph_1} > 2^{\aleph_0}$ olduğunu varsayın; bu, küme kuramının aksiyomlarının karara bağlamadığı bir önermedir. O zaman ayrılabilir normal bir uzayın her kapalı ayrık alt kümesinin sayılabilir olduğunu gösterin. @thm:sax-jones ispatının hangi adımı $D$'nin kapalı olmasını kullanır?
+Jones lemmasını ayrılabilir ve normal uzaylar için ifade etti. İfadeyi onun makalesinden okuyun. $2^{\aleph_1} > 2^{\aleph_0}$ olduğunu varsayın; bu, küme teorisinin aksiyomlarının karara bağlamadığı bir önermedir. O zaman ayrılabilir normal bir uzayın her kapalı ayrık alt kümesinin sayılabilir olduğunu gösterin. @thm:sax-jones ispatının hangi adımı $D$'nin kapalı olmasını kullanır?
 :::
 
 ::: exercise exr:sax-sorgenfrey {level=4 source=sorgenfrey1947}

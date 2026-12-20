@@ -10,7 +10,7 @@ reviewed_by: ""
 - Bir friz grubunun ötelemeleri tek doğrultudadır ve bunlardan yedi tane vardır (@def:wpg-frieze-group, @thm:wpg-seven-friezes).
 - Her düzlem kafesinin, en kısa vektörlerini veren bir indirgenmiş tabanı vardır (@def:wpg-lattice, @def:wpg-reduced-basis, @prop:wpg-reduced-basis). Beş kafes tipi vardır (@thm:wpg-five-lattices, @def:wpg-lattice-type). Bir kafesi koruyan dönmenin mertebesi $1$, $2$, $3$, $4$ ya da $6$'dır (@thm:wpg-crystallographic).
 - Bir duvar kâğıdı grubunun ötelemeleri iki doğrultudadır (@def:wpg-wallpaper-group). Nokta grubu on gruptan biridir ve kafesin tipini belirler (@thm:wpg-ten-point-groups). Bir simorfik grup, $T \rtimes G_0$ yarı direkt çarpımıdır (@def:wpg-symmorphic, @prop:wpg-symmorphic-split).
-- Afin denkliğe kadar tam olarak on yedi duvar kâğıdı grubu vardır (@lem:wpg-reflection-lattice, @thm:wpg-seventeen). Bunlardan dördü simorfik değildir: pg, pmg, pgg ve p4g.
+- Afin denklik farkıyla tam olarak on yedi duvar kâğıdı grubu vardır (@lem:wpg-reflection-lattice, @thm:wpg-seventeen). Bunlardan dördü simorfik değildir: pg, pmg, pgg ve p4g.
 - Bir soru şeması, bir desenin grubunu adlandırır (@fig:wpg-flowchart). Bir temel bölgenin alanı, bir hücrenin alanının $\lvert G_0 \rvert$'a bölünmesiyle bulunur (@def:wpg-fundamental-domain, @prop:wpg-domain-area). Her grubun orbifold imzasının bedeli $2$'dir (@def:wpg-orbifold-signature, @thm:wpg-cost).
 - Bir program bir tabanı indirger (@alg:wpg-lattice-reduce) ve bir grubu üreteçlerinden adlandırır (@alg:wpg-identify).
 

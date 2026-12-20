@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:sie-rank
 1. Jacobi matrisi $\operatorname{diag}(2x, 1)$'dir. Rankı $x \ne 0$ olan yerlerde $2$, $x = 0$ doğrusu üzerinde $1$'dir. Böylece $F$'nin batırma olduğu noktaların kümesi $\{ x \ne 0 \}$ açık kümesidir.
 2. Hız $(-\sin t, \cos t, 1)$ hiçbir zaman sıfır olmaz, bu yüzden helis bir daldırmadır. $x^2 + y^2$ fonksiyonunun diferansiyelinin matrisi $(2x, 2y, 0)$'dır ve bu matris $z$ ekseni üzerinde sıfırdır. Bu nedenle dönüşüm bir batırma değildir, ama $z$ ekseninin tümleyeni üzerinde bir batırmadır.
-3. Bir daldırma, boyutu $3$ olan bir uzaydan boyutu $2$ olan bir uzaya giden bire bir bir doğrusal dönüşüm $T_pS^3 \to \mathbb{R}^2$ ister. Böyle bir dönüşüm yoktur.
+3. Bir daldırma, boyutu $3$ olan bir uzaydan boyutu $2$ olan bir uzaya giden birebir bir doğrusal dönüşüm $T_pS^3 \to \mathbb{R}^2$ ister. Böyle bir dönüşüm yoktur.
 :::
 
 ::: answer chk:sie-rank-theorem
@@ -22,8 +22,8 @@ reviewed_by: ""
 
 ::: answer chk:sie-embeddings
 1. Hayır. Dönüşüm $t = 0$'da pürüzsüz değildir, çünkü $|t|$ orada türevlenebilir değildir.
-2. Bu bire bir bir daldırmadır ve görüntü üzerindeki tersi, $(1, 0)$ çıkarılmış çember üzerinde sürekli olan, $(0, 2\pi)$ içindeki açıdır. Dolayısıyla bir pürüzsüz gömmedir. Has değildir: kompakt çemberin ters görüntüsü $(0, 2\pi)$'dir ve bu kompakt değildir.
-3. O zaman $\gamma(t + 2) = \gamma(t)$ olur, bu yüzden $\gamma$ bire bir değildir. Görüntüsü kapalı bir eğridir; $\mathbb{R}/2\mathbb{Z}$ çemberinin $[t] \mapsto \gamma(t)$ gömmesinin görüntüsüdür ve yoğun değildir.
+2. Bu birebir bir daldırmadır ve görüntü üzerindeki tersi, $(1, 0)$ çıkarılmış çember üzerinde sürekli olan, $(0, 2\pi)$ içindeki açıdır. Dolayısıyla bir pürüzsüz gömmedir. Has değildir: kompakt çemberin ters görüntüsü $(0, 2\pi)$'dir ve bu kompakt değildir.
+3. O zaman $\gamma(t + 2) = \gamma(t)$ olur, bu yüzden $\gamma$ birebir değildir. Görüntüsü kapalı bir eğridir; $\mathbb{R}/2\mathbb{Z}$ çemberinin $[t] \mapsto \gamma(t)$ gömmesinin görüntüsüdür ve yoğun değildir.
 :::
 
 ::: answer chk:sie-submanifolds
@@ -78,17 +78,17 @@ $ad - bc$ fonksiyonunun gradyanı $(d, -c, -b, a)$'dır. Yalnızca sıfır matri
 ::: solution exr:sie-curve-immersion
 $c'(t) = (3t^2 - 1, 2t)$ hızı yalnızca $t = 0$ ve $3t^2 = 1$ ise sıfır olur ve bu imkânsızdır. Dolayısıyla $c$ her aralıkta bir daldırmadır. $s \ne t$ için $c(s) = c(t)$ ise $s^2 = t^2$ olduğundan $s = -t$ olur ve $t^3 - t = -(t^3 - t)$ ifadesi $t^3 = t$ verir, yani $\{s, t\} = \{1, -1\}$. Tek çift nokta $c(1) = c(-1) = (0, 1)$'dir.
 
-- $\mathbb{R}$ üzerinde $c$, bire bir olmayan bir daldırmadır.
-- $(-1, \infty)$ üzerinde $c$, bire bir bir daldırmadır. $t \to -1$ iken $c(t)$ noktası $c(1)$'e yakınsar, bu yüzden @prop:sie-figure-eight içindeki gibi $(1/2, 3/2)$'nin görüntüsü, görüntü içinde açık değildir ve $c$ bir gömme değildir.
-- $(-1, 1)$ üzerinde $c$ bir pürüzsüz gömmedir. $[-1, 1]/(-1 \sim 1)$ çemberinin, kompakt görüntüsü üzerine bir homeomorfizma olan sürekli ve bire bir bir dönüşümüne genişler ve $c$, bunun bir noktası çıkarılmış çembere kısıtlamasıdır.
+- $\mathbb{R}$ üzerinde $c$, birebir olmayan bir daldırmadır.
+- $(-1, \infty)$ üzerinde $c$, birebir bir daldırmadır. $t \to -1$ iken $c(t)$ noktası $c(1)$'e yakınsar, bu yüzden @prop:sie-figure-eight içindeki gibi $(1/2, 3/2)$'nin görüntüsü, görüntü içinde açık değildir ve $c$ bir gömme değildir.
+- $(-1, 1)$ üzerinde $c$ bir pürüzsüz gömmedir. $[-1, 1]/(-1 \sim 1)$ çemberinin, kompakt görüntüsü üzerine bir homeomorfizma olan sürekli ve birebir bir dönüşümüne genişler ve $c$, bunun bir noktası çıkarılmış çembere kısıtlamasıdır.
 
-$(t^3, t^2)$ dönüşümü bire bir ve görüntüsü üzerine bir homeomorfizmadır; tersi $(x, y) \mapsto x^{1/3}$'tür. Hızı $(3t^2, 2t)$, $0$'da sıfırdır, bu yüzden daldırma değildir ve pürüzsüz gömme de değildir.
+$(t^3, t^2)$ dönüşümü birebir ve görüntüsü üzerine bir homeomorfizmadır; tersi $(x, y) \mapsto x^{1/3}$'tür. Hızı $(3t^2, 2t)$, $0$'da sıfırdır, bu yüzden daldırma değildir ve pürüzsüz gömme de değildir.
 :::
 
 ::: solution exr:sie-eight-not-submanifold
 $E$'nin boyutu $k$ olan bir gömülü altmanifold olduğunu varsayın. Ayrık değildir, bu yüzden $k \ge 1$. $\beta$ ve $\tilde\beta$ eğrileri $\mathbb{R}^2$ içine pürüzsüzdür, değerleri $E$ içindedir ve $t = 0$'da orijinden $(2, 1)$ ve $(2, -1)$ hızlarıyla geçer. @prop:sie-tangent-subspace gereğince ikisi de $T_{(0,0)}E$ içindedir, bu yüzden $k = 2$. O zaman $E$, $\mathbb{R}^2$ içinde açık olurdu. Ama $\sin^2 2t = 4\sin^2 t \cos^2 t$ olduğundan $E$'nin her noktası $x^2 = 4y^2(1 - y^2)$ denklemini sağlar ve sıfırdan farklı bir polinom açık bir dairede sıfır olamaz. Dolayısıyla $E$ gömülü bir altmanifold değildir.
 
-$E \setminus \{(0, 0)\}$ kümesi $(-\pi, 0) \cup (0, \pi)$'nin görüntüsüdür ve iki parça onun $\{ y < 0 \}$ ve $\{ y > 0 \}$ açık kümeleridir. $(0, \pi)$ üzerinde $\beta$, $[0, \pi]/(0 \sim \pi)$ çemberinin, kompakt görüntüsü üzerine bir homeomorfizma olan sürekli ve bire bir bir dönüşümüne genişler. Dolayısıyla $\beta$, $(0, \pi)$'nin orijini çıkarılmış ilmek üzerine bir homeomorfizmasıdır. Aynısı $(-\pi, 0)$ için de geçerlidir. Böylece $\beta$'nın $(-\pi, 0) \cup (0, \pi)$'ye kısıtlaması bir pürüzsüz gömmedir ve görüntüsü $E \setminus \{(0, 0)\}$, boyutu $1$ olan gömülü bir altmanifolddur.
+$E \setminus \{(0, 0)\}$ kümesi $(-\pi, 0) \cup (0, \pi)$'nin görüntüsüdür ve iki parça onun $\{ y < 0 \}$ ve $\{ y > 0 \}$ açık kümeleridir. $(0, \pi)$ üzerinde $\beta$, $[0, \pi]/(0 \sim \pi)$ çemberinin, kompakt görüntüsü üzerine bir homeomorfizma olan sürekli ve birebir bir dönüşümüne genişler. Dolayısıyla $\beta$, $(0, \pi)$'nin orijini çıkarılmış ilmek üzerine bir homeomorfizmasıdır. Aynısı $(-\pi, 0)$ için de geçerlidir. Böylece $\beta$'nın $(-\pi, 0) \cup (0, \pi)$'ye kısıtlaması bir pürüzsüz gömmedir ve görüntüsü $E \setminus \{(0, 0)\}$, boyutu $1$ olan gömülü bir altmanifolddur.
 :::
 
 ::: solution exr:sie-tangent-on
@@ -108,7 +108,7 @@ $(u_1, u_2) = (1, 2)$ olan $p = (1, 2, 2)$ noktasında $\varphi$'nin koordinat v
 ::: solution exr:sie-cone
 1. $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ açık kümesinde $g = x^2 + y^2 - z^2$ fonksiyonunun kritik noktası yoktur, bu yüzden $C \setminus \{\mathbf{0}\} = g^{-1}(0) \cap (\mathbb{R}^3 \setminus \{\mathbf{0}\})$ bu açık kümenin gömülü bir altmanifoldudur ve açık kümenin dilim haritaları $\mathbb{R}^3$'ün dilim haritalarıdır.
 2. İzdüşüm süreklidir ve sürekli tersi $(x, y) \mapsto (x, y, \sqrt{x^2 + y^2})$'dir.
-3. $C_+$'nın gömülü bir altmanifold olduğunu varsayın. $C_+ \setminus \{\mathbf{0}\}$, 1. maddedeki yüzeyin açık bir alt kümesi olduğundan boyutu $2$'dir. $P = T_{\mathbf{0}} C_+$ olsun ve $P$'nin $p$ izdüşümünün bire bir olduğu bir koordinat düzlemi seçin. O zaman $d(p \circ \iota)_{\mathbf{0}}$ bir izomorfizmadır. Ters fonksiyon teoremi gereğince $p$, $C_+$ içinde $\mathbf{0}$'ın bir komşuluğunu düzlemin açık bir kümesi üzerine difeomorfik olarak gönderir ve $C_+$, $\mathbf{0}$ yakınında bu küme üzerinde pürüzsüz bir fonksiyonun grafiğidir. $(x, y)$-düzlemi üzerinde fonksiyon $\sqrt{x^2 + y^2}$'dir ve $\mathbf{0}$'da türevlenebilir değildir. $(x, z)$-düzlemi üzerinde bu imkânsızdır, çünkü $C_+$'nın $(0, t, t)$ ve $(0, -t, t)$ noktaları aynı $(0, t)$ noktasının üzerindedir. $(y, z)$-düzlemi için de durum aynıdır. Dolayısıyla $C_+$ gömülü bir altmanifold değildir.
+3. $C_+$'nın gömülü bir altmanifold olduğunu varsayın. $C_+ \setminus \{\mathbf{0}\}$, 1. maddedeki yüzeyin açık bir alt kümesi olduğundan boyutu $2$'dir. $P = T_{\mathbf{0}} C_+$ olsun ve $P$'nin $p$ izdüşümünün birebir olduğu bir koordinat düzlemi seçin. O zaman $d(p \circ \iota)_{\mathbf{0}}$ bir izomorfizmadır. Ters fonksiyon teoremi gereğince $p$, $C_+$ içinde $\mathbf{0}$'ın bir komşuluğunu düzlemin açık bir kümesi üzerine difeomorfik olarak gönderir ve $C_+$, $\mathbf{0}$ yakınında bu küme üzerinde pürüzsüz bir fonksiyonun grafiğidir. $(x, y)$-düzlemi üzerinde fonksiyon $\sqrt{x^2 + y^2}$'dir ve $\mathbf{0}$'da türevlenebilir değildir. $(x, z)$-düzlemi üzerinde bu imkânsızdır, çünkü $C_+$'nın $(0, t, t)$ ve $(0, -t, t)$ noktaları aynı $(0, t)$ noktasının üzerindedir. $(y, z)$-düzlemi için de durum aynıdır. Dolayısıyla $C_+$ gömülü bir altmanifold değildir.
 :::
 
 ::: solution exr:sie-hopf-fibre
@@ -122,7 +122,7 @@ Jacobi matrisi $\begin{pmatrix} 1 & 1 \\ 2(x + y) & 2(x + y) \end{pmatrix}$'dir.
 :::
 
 ::: solution exr:sie-level-set-chart
-$\{ z > 0 \}$ üzerinde $u = x$, $v = y$, $s = x^2 + y^2 + z^2 - 1$ denklemlerinin, $1 + s - u^2 - v^2 > 0$ olduğunda tek çözümü $z = \sqrt{1 + s - u^2 - v^2}$'dir. Dolayısıyla $\varphi$, yarı uzaydan $\{ 1 + s > u^2 + v^2 \}$ açık kümesine bire bir örten bir dönüşümdür ve pürüzsüz tersi şudur:
+$\{ z > 0 \}$ üzerinde $u = x$, $v = y$, $s = x^2 + y^2 + z^2 - 1$ denklemlerinin, $1 + s - u^2 - v^2 > 0$ olduğunda tek çözümü $z = \sqrt{1 + s - u^2 - v^2}$'dir. Dolayısıyla $\varphi$, yarı uzaydan $\{ 1 + s > u^2 + v^2 \}$ açık kümesine birebir örten bir dönüşümdür ve pürüzsüz tersi şudur:
 $$ \varphi^{-1}(u, v, s) = \big( u, v, \sqrt{1 + s - u^2 - v^2} \big) . $$
 Bir nokta ancak ve ancak $s = 0$ ise $S^2$ içindedir, bu yüzden $\varphi$, dilim koordinatı sonda olan bir dilim haritasıdır. Onun $\hat\varphi(x, y, z) = (x, y)$ haritası, üst yarı kürenin daireye izdüşümüdür. $z = \sqrt{1 - x^2 - y^2}$ için @prop:sie-graph içindeki grafik haritası, açık dairenin üzerindeki silindirde tanımlı $(x, y, z - \sqrt{1 - x^2 - y^2})$ olan farklı bir dilim haritasıdır, ama aynı $\hat\varphi$ haritasını verir.
 :::
@@ -144,7 +144,7 @@ $n = 1$ için, $(z_1, z_2)$ koordinatlarıyla, $\{ z_2 \ne 0 \}$ üzerindeki har
 :::
 
 ::: solution exr:sie-compact-no-submersion
-Her $dF_p$, aynı boyutlu uzaylar arasında bire bir bir doğrusal dönüşümdür, bu yüzden bir izomorfizmadır ve $F$ hem bir batırma hem bir yerel difeomorfizmadır. @prop:sie-open-map gereğince $F$ örtendir ve $N$ kompakttır. Her noktanın, $F$'nin bire bir olduğu bir komşuluğu vardır, bu yüzden her lif ayrıktır. Lif aynı zamanda kompakt $M$ içinde kapalıdır, dolayısıyla kompakt ve sonludur. $\mathbb{R}^2$ düzlemi ve $S^1 \times \mathbb{R}$ silindiri bağlantılıdır ve kompakt değildir, bu yüzden $S^2$ ya da $T^2$'den böyle bir dönüşüm almazlar.
+Her $dF_p$, aynı boyutlu uzaylar arasında birebir bir doğrusal dönüşümdür, bu yüzden bir izomorfizmadır ve $F$ hem bir batırma hem bir yerel difeomorfizmadır. @prop:sie-open-map gereğince $F$ örtendir ve $N$ kompakttır. Her noktanın, $F$'nin birebir olduğu bir komşuluğu vardır, bu yüzden her lif ayrıktır. Lif aynı zamanda kompakt $M$ içinde kapalıdır, dolayısıyla kompakt ve sonludur. $\mathbb{R}^2$ düzlemi ve $S^1 \times \mathbb{R}$ silindiri bağlantılıdır ve kompakt değildir, bu yüzden $S^2$ ya da $T^2$'den böyle bir dönüşüm almazlar.
 :::
 
 ::: solution exr:sie-hopf

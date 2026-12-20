@@ -33,7 +33,7 @@ $S^1$ için $\alpha_\pi$ açı haritasının ($(-\pi, \pi)$ üzerinde $\theta \m
 ::: exercise exr:smf-rp1 {level=2}
 $Q[x : y] = \big( (x^2 - y^2), \ 2xy \big)/(x^2 + y^2)$ olsun.
 
-1. $Q$'nun $\mathbb{R}P^1$'den $S^1$ üzerine iyi tanımlı bir bire bir örten dönüşüm olduğunu gösterin. $x + iy = re^{i\theta}$ yazın ve $Q$'yu $\theta \mapsto 2\theta$ olarak betimleyin.
+1. $Q$'nun $\mathbb{R}P^1$'den $S^1$ üzerine iyi tanımlı bir birebir örten dönüşüm olduğunu gösterin. $x + iy = re^{i\theta}$ yazın ve $Q$'yu $\theta \mapsto 2\theta$ olarak betimleyin.
 2. $\varphi_1[x : y] = y/x$ ve $\varphi_2[x : y] = x/y$ afin haritalar olsun. $\sigma_-(x, y) = y/(1 + x)$ ve $\sigma_+(x, y) = y/(1 - x)$ de $S^1$'in $(-1, 0)$ ve $(1, 0)$ noktalarından alınan stereografik haritaları olsun. $\sigma_- \circ Q \circ \varphi_1^{-1}(s) = s$ ve $\sigma_+ \circ Q \circ \varphi_2^{-1}(s) = s$ olduğunu gösterin.
 3. $Q$'nun $\mathbb{R}P^1$'in pürüzsüz yapısını $S^1$'in pürüzsüz yapısına taşıdığı sonucuna varın.
 :::
@@ -42,7 +42,7 @@ $Q[x : y] = \big( (x^2 - y^2), \ 2xy \big)/(x^2 + y^2)$ olsun.
 $T = \mathbb{R}^2/\mathbb{Z}^2$ olsun ve bölüm dönüşümü $q$ olsun. Bir $\mathbf{a} \in \mathbb{R}^2$ noktası için $W_{\mathbf{a}}$, merkezi $\mathbf{a}$ olan ve kenarı $1$ olan açık kare olsun. $\chi_{\mathbf{a}}$ da $q|_{W_{\mathbf{a}}}$ dönüşümünün tersi, yani $q(W_{\mathbf{a}})$ kümesinden $W_{\mathbf{a}}$ kümesine giden dönüşüm olsun.
 
 1. $\chi_{\mathbf{a}}$ haritalarının $T$ için bir pürüzsüz atlas oluşturduğunu gösterin. Bu atlasın geçiş dönüşümleri, tanım kümelerinin her parçasında $\mathbb{Z}^2$ vektörleriyle ötelemelerdir.
-2. $E(q(s, t)) = (e^{2\pi i s}, e^{2\pi i t})$ dönüşümünün $T$'den $S^1 \times S^1$ üzerine bire bir örten olduğunu ve bu haritaları açı haritalarının çarpımlarıyla uyumlu haritalara taşıdığını gösterin. Demek ki $T$ ve $S^1 \times S^1$ aynı pürüzsüz manifolddur.
+2. $E(q(s, t)) = (e^{2\pi i s}, e^{2\pi i t})$ dönüşümünün $T$'den $S^1 \times S^1$ üzerine birebir örten olduğunu ve bu haritaları açı haritalarının çarpımlarıyla uyumlu haritalara taşıdığını gösterin. Demek ki $T$ ve $S^1 \times S^1$ aynı pürüzsüz manifolddur.
 :::
 
 ::: exercise exr:smf-hemisphere {level=2}
@@ -54,7 +54,7 @@ $V$ gerçek bir vektör uzayı, $A, B$ de onun has alt uzayları olsun. $A \cup 
 :::
 
 ::: exercise exr:smf-gr-dual {level=2}
-$\mathbb{R}^3$ içinde $0$'dan geçen bir $S$ düzlemi için $D(S) = S^\perp$ olsun. $D$'nin $\mathrm{Gr}(2, \mathbb{R}^3)$'ten $\mathbb{R}P^2$ üzerine bire bir örten olduğunu gösterin. $P$'nin $xy$-düzlemi, $Q$'nun $z$-ekseni olduğu ayrışımdan gelen $z = ax + by$ düzlemlerinin haritasını kullanın. $D$'yi $\varphi_3$ afin haritasında ifade edin ve $D$'nin pürüzsüz olduğunu, tersinin de pürüzsüz olduğunu gösterin.
+$\mathbb{R}^3$ içinde $0$'dan geçen bir $S$ düzlemi için $D(S) = S^\perp$ olsun. $D$'nin $\mathrm{Gr}(2, \mathbb{R}^3)$'ten $\mathbb{R}P^2$ üzerine birebir örten olduğunu gösterin. $P$'nin $xy$-düzlemi, $Q$'nun $z$-ekseni olduğu ayrışımdan gelen $z = ax + by$ düzlemlerinin haritasını kullanın. $D$'yi $\varphi_3$ afin haritasında ifade edin ve $D$'nin pürüzsüz olduğunu, tersinin de pürüzsüz olduğunu gösterin.
 :::
 
 ::: exercise exr:smf-chart-lemma-conditions {level=3}

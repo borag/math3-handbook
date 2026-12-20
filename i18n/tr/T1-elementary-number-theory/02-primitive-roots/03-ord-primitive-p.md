@@ -6,23 +6,23 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kuvvetleri bütün birimsel elemanları veren birimsel eleman en yararlı türdür. Bu kısım her asalın böyle bir elemanı olduğunu gösterir ve bir tane bulmak için hızlı bir test ile bir program verir.
+Kuvvetleri bütün tersinir elemanları veren tersinir eleman en yararlı türdür. Bu kısım her asalın böyle bir elemanı olduğunu gösterir ve bir tane bulmak için hızlı bir test ile bir program verir.
 
 ::: definition def:ord-primitive-root (İlkel kök)
 $n \geq 2$ olsun. $\gcd(g, n) = 1$ olan bir $g$ tam sayısı için $\operatorname{ord}_n(g) = \varphi(n)$ ise $g$'ye $n$ modülünde bir **ilkel kök** (primitive root) denir.
 :::
 
-$g$, $n$ modülünde bir ilkel kök ise $1, g, \dots, g^{\varphi(n)-1}$ biçimindeki $\varphi(n)$ kuvvet, @prop:ord-divides gereğince birbirinden farklı birimsel elemanlardır. Yalnızca $\varphi(n)$ tane birimsel eleman olduğu için her birimsel eleman $g$'nin bir kuvvetidir. 11 modülünde 2 bir ilkel köktür, 3 ise değildir.
+$g$, $n$ modülünde bir ilkel kök ise $1, g, \dots, g^{\varphi(n)-1}$ biçimindeki $\varphi(n)$ kuvvet, @prop:ord-divides gereğince birbirinden farklı tersinir elemanlardır. Yalnızca $\varphi(n)$ tane tersinir eleman olduğu için her tersinir eleman $g$'nin bir kuvvetidir. 11 modülünde 2 bir ilkel köktür, 3 ise değildir.
 
 ::: theorem thm:ord-primitive-p (Bir asal modülünde ilkel kökler)
 Her $p$ asalının bir ilkel kökü vardır. $p$ modülünde $1, \dots, p - 1$ arasında tam $\varphi(p - 1)$ tane ilkel kök vardır. $g$ bunlardan biriyse diğerleri, $1 \leq k < p - 1$ ve $\gcd(k, p - 1) = 1$ olan $g^k$ kuvvetleridir.
 :::
 
 ::: proof
-@prop:ord-count-of-order-d içinde $d = p - 1$ alın: mertebesi $p - 1$ olan $\varphi(p - 1) \geq 1$ birimsel eleman vardır. Her birimsel eleman, $0 \leq k < p - 1$ olmak üzere bir $g^k$ kuvvetidir ve @prop:ord-order-of-power gereğince mertebesi ancak ve ancak $\gcd(k, p - 1) = 1$ ise $p - 1$'dir.
+@prop:ord-count-of-order-d içinde $d = p - 1$ alın: mertebesi $p - 1$ olan $\varphi(p - 1) \geq 1$ tersinir eleman vardır. Her tersinir eleman, $0 \leq k < p - 1$ olmak üzere bir $g^k$ kuvvetidir ve @prop:ord-order-of-power gereğince mertebesi ancak ve ancak $\gcd(k, p - 1) = 1$ ise $p - 1$'dir.
 :::
 
-11 modülünde $\varphi(10) = 4$ ilkel kök vardır: $2$, $2^3 = 8$, $2^7 \equiv 7$ ve $2^9 \equiv 6$. 13 modülünde de $\varphi(12) = 4$ tane vardır: 2, 6, 7 ve 11. İspat bize bir tanesini nasıl bulacağımızı söylemez. Onları sayar ve bu sayı, ilkel köklerin sık bulunduğunu gösterir. Bütün birimsel elemanlar içindeki payları $\varphi(p - 1)/(p - 1)$'dir; $p - 1$'in asal çarpanları yalnızca 2 ve 3 ise bu pay en az dörtte birdir.
+11 modülünde $\varphi(10) = 4$ ilkel kök vardır: $2$, $2^3 = 8$, $2^7 \equiv 7$ ve $2^9 \equiv 6$. 13 modülünde de $\varphi(12) = 4$ tane vardır: 2, 6, 7 ve 11. İspat bize bir tanesini nasıl bulacağımızı söylemez. Onları sayar ve bu sayı, ilkel köklerin sık bulunduğunu gösterir. Bütün tersinir elemanlar içindeki payları $\varphi(p - 1)/(p - 1)$'dir; $p - 1$'in asal çarpanları yalnızca 2 ve 3 ise bu pay en az dörtte birdir.
 
 ## İlkel kökler için bir test
 
@@ -48,10 +48,10 @@ Test, $\varphi(n)$'nin asal çarpanlarını gerektirir. Yüzlerce basamaklı bir
 
 ## İki algoritma
 
-Aynı fikir, herhangi bir birimsel elemanın mertebesini hesaplar. $k = \varphi(n)$ ile başlayın. $\varphi(n)$'nin her $q$ asalı için, $q \mid k$ ve $a^{k/q} \equiv 1$ olduğu sürece $k$'yi $q$'ya bölün.
+Aynı fikir, herhangi bir tersinir elemanın mertebesini hesaplar. $k = \varphi(n)$ ile başlayın. $\varphi(n)$'nin her $q$ asalı için, $q \mid k$ ve $a^{k/q} \equiv 1$ olduğu sürece $k$'yi $q$'ya bölün.
 
 ::: algorithm alg:ord-order (phi(n)'nin asal çarpanlarından mertebe)
-1. girdi: $n \geq 2$, bir $a$ birimsel elemanı ve $\varphi(n)$'yi bölen $q_1, \dots, q_r$ asalları
+1. girdi: $n \geq 2$, bir $a$ tersinir elemanı ve $\varphi(n)$'yi bölen $q_1, \dots, q_r$ asalları
 2. $k = \varphi(n)$ olsun
 3. $i = 1, \dots, r$ için
 4. | $q_i \mid k$ ve $a^{k/q_i} \equiv 1 \pmod n$ olduğu sürece

@@ -65,7 +65,7 @@ $\alpha \in \mathbb{R}$ olsun ve @eq:smf-torus ile verilen $T^2$ simiti üzerind
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 
 1. $\alpha = a/b$ ise ($a$ ve $b > 0$ tam sayılar), her $t$ için $\gamma(t + 2\pi b) = \gamma(t)$ olur ve $\gamma$'nın görüntüsü kapalı bir eğridir.
-2. $\alpha$ irrasyonel ise $\gamma$ bire birdir ve görüntüsü $T^2$ içinde yoğundur.
+2. $\alpha$ irrasyonel ise $\gamma$ birebirdir ve görüntüsü $T^2$ içinde yoğundur.
 :::
 
 ::: proof

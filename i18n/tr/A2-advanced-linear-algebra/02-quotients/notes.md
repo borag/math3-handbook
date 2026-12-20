@@ -18,4 +18,4 @@ Bölüm 3, bölüm uzaylarını dualite için kullanır: $W$'nin sıfırlayanı 
 
 ## Başka kitaplar
 
-[@roman2008, Bölüm 3], vektör uzayları için izomorfizma teoremlerini her boyutta, eş boyutla ve @exr:quo-cardinal-dimension ile verilen kardinal biçimle ispatlar. [@halmos1958, Bölüm 1], bölüm uzayları ve onların boyutu hakkında kısa kısımlar içerir. [@axler2024, Bölüm 3], bölüm uzaylarını Kısım 3E'de ele alır ve birinci izomorfizma teoremini ve boyut formülünü verir.
+[@roman2008, Bölüm 3], vektör uzayları için izomorfizma teoremlerini her boyutta, koboyutla ve @exr:quo-cardinal-dimension ile verilen kardinal biçimle ispatlar. [@halmos1958, Bölüm 1], bölüm uzayları ve onların boyutu hakkında kısa kısımlar içerir. [@axler2024, Bölüm 3], bölüm uzaylarını Kısım 3E'de ele alır ve birinci izomorfizma teoremini ve boyut formülünü verir.

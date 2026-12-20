@@ -45,7 +45,7 @@ $a$ ile çarparız: $\int_a^{ab} du/u = \int_1^b ds/s = \ell(b)$. Böylece $\ell
 ::: lean prop:ftc-log-properties
 :::
 
-Madde 3'ün ikinci bir ispatı türevleri kullanır. $h(x) = \ell(a x) - \ell(x)$ fonksiyonunun $(0, \infty)$ üzerindeki türevi, zincir kuralıyla $a \cdot \frac{1}{ax} - \frac1x = 0$ olur. Böylece $h$ sabittir (@prop:zero-derivative-constant) ve $h(x) = h(1) = \ell(a)$ olur. @exr:ftc-log-characterization bu fikri kullanarak önermedeki kuralların $\ell$ fonksiyonunu bir çarpana kadar belirlediğini gösterir.
+Madde 3'ün ikinci bir ispatı türevleri kullanır. $h(x) = \ell(a x) - \ell(x)$ fonksiyonunun $(0, \infty)$ üzerindeki türevi, zincir kuralıyla $a \cdot \frac{1}{ax} - \frac1x = 0$ olur. Böylece $h$ sabittir (@prop:zero-derivative-constant) ve $h(x) = h(1) = \ell(a)$ olur. @exr:ftc-log-characterization bu fikri kullanarak önermedeki kuralların $\ell$ fonksiyonunu bir çarpan farkıyla belirlediğini gösterir.
 
 Madde 2 ve 5'e göre $\ell$, $(0, \infty)$ aralığını $\mathbb{R}$ üzerine eşleyen kesin artan bir fonksiyondur. Bu yüzden $\ell(e) = 1$ olan tek bir $e$ sayısı vardır. $\ell(2) \le 1$ ve $\ell(4) = 2\ell(2) \ge 1$ olduğundan $e$ sayısı $[2, 4]$ aralığındadır. Bölüm 16, üstel fonksiyonu serisiyle, doğal logaritma $\ln$ fonksiyonunu da onun tersi olarak tanımlar. Sonra $\ln = \ell$ olduğunu ve $e = \exp(1) \approx 2.71828$ olduğunu ispatlar. O zamana kadar yalnızca bu kısmın ispatladığı özellikleri kullanırız.
 

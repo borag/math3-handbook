@@ -118,7 +118,7 @@ $T(0) = \frac{b}{d}$, $T(\infty) = \frac{a}{c}$ ve $T(1) = \frac{a + b}{c + d}$ 
 ::: solution exr:conf-sine-rectangle
 1. $\sin(x + iy) = \sin x \cosh y + i \cos x \sinh y$ olur ve $v \ge 0$ için $(\frac{u}{\cosh y})^2 + (\frac{v}{\sinh y})^2 = 1$ olur. Odaklar $\pm \sqrt{\cosh^2 y - \sinh^2 y} = \pm 1$ noktalarıdır.
 2. $0 < y < 1$ için bu yarım elipslerin birleşimi: yarı eksenleri $\cosh 1 = 1.543$ ve $\sinh 1 = 1.175$ olan elipsin iç kısmının üst yarısı.
-3. @prop:conf-joukowski gereğince $|z| = r$, $1 < r < 2$ çemberleri, yarı eksenleri $\frac52$ ve $\frac32$ olan elipsin $[-2, 2]$ dışındaki iç kısmını doldurur ve $J$ orada bire birdir.
+3. @prop:conf-joukowski gereğince $|z| = r$, $1 < r < 2$ çemberleri, yarı eksenleri $\frac52$ ve $\frac32$ olan elipsin $[-2, 2]$ dışındaki iç kısmını doldurur ve $J$ orada birebirdir.
 :::
 
 ::: solution exr:conf-harmonic-measure
@@ -162,7 +162,7 @@ $T(0) = \frac{b}{d}$, $T(\infty) = \frac{a}{c}$ ve $T(1) = \frac{a + b}{c + d}$ 
 :::
 
 ::: solution exr:conf-three-points-compute
-1. Matris bir çarpana kadar $\begin{pmatrix} -i & i \\ 1 & 1 \end{pmatrix}$ olur, yani $S(z) = -i \frac{z - 1}{z + 1}$ ve $S(1) = 0$, $S(i) = 1$, $S(-1) = \infty$ olur.
+1. Matris bir çarpan farkıyla $\begin{pmatrix} -i & i \\ 1 & 1 \end{pmatrix}$ olur, yani $S(z) = -i \frac{z - 1}{z + 1}$ ve $S(1) = 0$, $S(i) = 1$, $S(-1) = \infty$ olur.
 2. $S(-i) = -1$ gerçektir, bu yüzden $-i$ çember üzerindedir. $S(2) = -\frac{i}{3}$ ve $S(\frac{1 + i}{2}) = \frac{2 + i}{5}$ gerçek değildir.
 3. İki çapraz oran, büyüklüklerinin yaklaşık $10^{-15}$ katı kadar bir farkla birbirine uyar; bu, birkaç çarpım ve bölümün yuvarlama hatasıdır.
 :::

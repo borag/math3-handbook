@@ -80,7 +80,7 @@ $$ x_{n+1}^2 - c = \frac{1}{4} \Bigl( x_n^2 + 2c + \frac{c^2}{x_n^2} \Bigr) - c 
 Demek ki $n \ge 2$ için $x_n^2 \ge c$. O zaman $c/x_n \le x_n$ olur ve bu iki sayının ortalaması olan $x_{n+1}$, $x_n$'den büyük değildir. Dizi $n = 2$'den itibaren azalır ve 0 ile alttan sınırlıdır, bu yüzden @thm:monotone-convergence gereğince bir $L$ limiti vardır. $x_n^2 \ge c$ eşitsizliğinden $L^2 \ge c$ çıkar, yani $L > 0$. Limitlerin cebiri, $2 x_n x_{n+1} = x_n^2 + c$ eşitliğine uygulanınca $2L^2 = L^2 + c$ verir. Böylece $L^2 = c$ ve $L = \sqrt{c}$ olur. @eq:cpl-heron-error için $2 x_n (x_{n+1} - \sqrt{c}) = x_n^2 + c - 2 x_n \sqrt{c} = (x_n - \sqrt{c})^2$.
 :::
 
-@eq:cpl-heron-error gereğince hatanın her adımda, $1/(2x_n) \approx 0.35$ çarpanı dışında, karesi alınır. Uygulamada doğru basamak sayısı her adımda iki katına çıkar. $c = 2$ ve $x_1 = 2$ için:
+@eq:cpl-heron-error gereğince hatanın her adımda, $1/(2x_n) \approx 0.35$ çarpanı farkıyla, karesi alınır. Uygulamada doğru basamak sayısı her adımda iki katına çıkar. $c = 2$ ve $x_1 = 2$ için:
 
 | $n$ | $x_n$ | Ondalık olarak $x_n$ | $x_n^2 - 2$ |
 | --- | --- | --- | --- |

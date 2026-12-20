@@ -26,9 +26,9 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir sayı listesinin bir çizgenin derece dizisi olup olmadığına Havel-Hakimi algoritmasıyla karar vermek ve böyle bir çizge kurmak;
 - tam çizgeleri, yolları, döngüleri, tam iki parçalı çizgeleri, hiperküpleri ve Petersen çizgesini adlandırmak, çizmek ve ayrıtlarını saymak;
 - bir alt çizgeyi üretilmiş bir alt çizgeden ayırt etmek ve bir çizgenin tümleyenini bulmak;
-- iki çizgenin izomorf olduğunu bire bir örten bir fonksiyonla, olmadığını ise bir değişmezle ispatlamak;
+- iki çizgenin izomorf olduğunu birebir örten bir fonksiyonla, olmadığını ise bir değişmezle ispatlamak;
 - bir çizgeyi komşuluk listeleri ya da 0 ve 1'lerden oluşan bir matris olarak saklamak ve bir programla bir metin dosyasından çizge okumak.
 
 ## Ön koşullar
 
-Bölüm 1'e ihtiyacınız var: el sıkışma sayımı (@prop:handshake-count) ve [[double-counting|iki yoldan sayma]]. Bölüm 2'den, $n$ elemanlı bir kümenin 2 elemanlı alt kümelerinin sayısı olarak $\binom{n}{2}$ binom katsayısına ihtiyacınız var. F1'den [[relation|bağıntılar]] ve [[symmetric-relation|simetrik bağıntılar]] (F1 Bölüm 6), [[bijective|bire bir örten]] fonksiyonlar (F1 Bölüm 5), [[equivalence-relation|denklik bağıntıları]] (F1 Bölüm 6) ve [[pigeonhole-principle|güvercin yuvası ilkesi]] (F1 Bölüm 10) gerekir. Son kısımda matris çarpımları üzerine A1'e bir bağlantı vardır; onu atlayabilirsiniz.
+Bölüm 1'e ihtiyacınız var: el sıkışma sayımı (@prop:handshake-count) ve [[double-counting|iki yoldan sayma]]. Bölüm 2'den, $n$ elemanlı bir kümenin 2 elemanlı alt kümelerinin sayısı olarak $\binom{n}{2}$ binom katsayısına ihtiyacınız var. F1'den [[relation|bağıntılar]] ve [[symmetric-relation|simetrik bağıntılar]] (F1 Bölüm 6), [[bijective|birebir örten]] fonksiyonlar (F1 Bölüm 5), [[equivalence-relation|denklik bağıntıları]] (F1 Bölüm 6) ve [[pigeonhole-principle|güvercin yuvası ilkesi]] (F1 Bölüm 10) gerekir. Son kısımda matris çarpımları üzerine A1'e bir bağlantı vardır; onu atlayabilirsiniz.

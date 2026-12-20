@@ -146,7 +146,7 @@ $p$'nin monik bölenleri $1$ ve $p$'nin baş katsayısına bölünmüş hâlidir
 :::
 
 ::: proposition prop:minp-unique-factorization (Tek türlü çarpanlara ayırma)
-$F$ üzerinde derecesi en az $1$ olan her monik $a$ polinomu, monik indirgenemez polinomların bir $a = p_1 p_2 \cdots p_k$ çarpımıdır. Çarpanlar, sıraları dışında tektir.
+$F$ üzerinde derecesi en az $1$ olan her monik $a$ polinomu, monik indirgenemez polinomların bir $a = p_1 p_2 \cdots p_k$ çarpımıdır. Çarpanlar, sıraları farkıyla tektir.
 :::
 
 ::: proof

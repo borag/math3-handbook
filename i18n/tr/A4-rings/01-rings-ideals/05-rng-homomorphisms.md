@@ -58,7 +58,7 @@ $R = \mathbb{Z}/n$ için bu homomorfizma $n$ modülünde indirgemedir. $R = M_2(
 $\varphi : R \to S$ bir halka homomorfizması olsun. $\ker \varphi = \{a \in R : \varphi(a) = 0\}$ kümesine $\varphi$ **halka homomorfizmasının çekirdeği** (kernel of a ring homomorphism) denir. $\varphi$'nin görüntüsü ise $\operatorname{im} \varphi = \{\varphi(a) : a \in R\}$ kümesidir.
 :::
 
-Çekirdek, $\varphi$'nin toplamsal gruplar arasındaki bir homomorfizma olarak çekirdeğidir (@def:hom-kernel). Bu yüzden @prop:hom-injective-kernel gereğince $\varphi$ ancak ve ancak $\ker \varphi = \{0\}$ ise bire birdir. Görüntü, $S$'nin bir alt halkasıdır: $\varphi(1) = 1$'i içerir ve $\varphi(a) - \varphi(b) = \varphi(a - b)$ ile $\varphi(a)\varphi(b) = \varphi(ab)$ de içinde yer alır.
+Çekirdek, $\varphi$'nin toplamsal gruplar arasındaki bir homomorfizma olarak çekirdeğidir (@def:hom-kernel). Bu yüzden @prop:hom-injective-kernel gereğince $\varphi$ ancak ve ancak $\ker \varphi = \{0\}$ ise birebirdir. Görüntü, $S$'nin bir alt halkasıdır: $\varphi(1) = 1$'i içerir ve $\varphi(a) - \varphi(b) = \varphi(a - b)$ ile $\varphi(a)\varphi(b) = \varphi(ab)$ de içinde yer alır.
 
 Çekirdek, $S$ sıfır halkası olmadıkça bir alt halka değildir. $1$'i ancak $\varphi(1) = 0$ ise, yani $S$'de $1 = 0$ ise içerir. Ama çekirdeğin daha güçlü bir kapalılık özelliği vardır ve bir sonraki kısım bunu tanım olarak alır.
 
@@ -72,7 +72,7 @@ $\varphi : R \to S$ bir halka homomorfizması olsun. $\ker \varphi = \{a \in R :
 ## İzomorfizmalar
 
 ::: definition def:rng-isomorphism (Halka izomorfizması)
-Bire bir örten olan bir halka homomorfizmasına **halka izomorfizması** (ring isomorphism) denir. $R \to S$ biçiminde bir halka izomorfizması varsa $R$ ve $S$ halkalarına izomorf halkalar denir ve $R \cong S$ yazarız.
+Birebir örten olan bir halka homomorfizmasına **halka izomorfizması** (ring isomorphism) denir. $R \to S$ biçiminde bir halka izomorfizması varsa $R$ ve $S$ halkalarına izomorf halkalar denir ve $R \cong S$ yazarız.
 :::
 
 Bir $\varphi$ halka izomorfizmasının ters dönüşümü de bir halka izomorfizmasıdır. Gerçekten, $x = \varphi(a)$ ve $y = \varphi(b)$ için $\varphi(ab) = xy$ olur, dolayısıyla $\varphi^{-1}(xy) = ab = \varphi^{-1}(x)\varphi^{-1}(y)$ elde edilir. Toplamlar için de aynıdır. İzomorf halkaların yapısı aynıdır: tersinir elemanlarının, sıfır bölenlerinin ve nilpotent elemanlarının sayıları aynıdır; bir sonraki kısım anlamında idealleri de aynıdır.
@@ -80,7 +80,7 @@ Bir $\varphi$ halka izomorfizmasının ters dönüşümü de bir halka izomorfiz
 ::: example ex:rng-isomorphisms (İzomorf halkalar)
 1. @sec:rng-examples içindeki $\mathcal{P}(S) \to (\mathbb{Z}/2)^S$, $A \mapsto \chi_A$ dönüşümü bir halka izomorfizmasıdır.
 2. $a + bi \mapsto \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ dönüşümü, $\mathbb{C}$'den $M_2(\mathbb{R})$'nin bir alt halkası üzerine bir halka izomorfizmasıdır. Bu tür iki matrisin çarpımı, karmaşık sayıların çarpımının matrisidir.
-3. $\mathbb{Z}/6 \to \mathbb{Z}/2 \times \mathbb{Z}/3$, $a \mapsto (a \bmod 2, a \bmod 3)$ dönüşümü bir halka homomorfizmasıdır. Bire birdir, çünkü hem $2$'ye hem $3$'e bölünen bir sayı $6$'ya bölünür. İki halkanın da altı elemanı vardır, dolayısıyla dönüşüm bire bir örtendir ve $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ olur.
+3. $\mathbb{Z}/6 \to \mathbb{Z}/2 \times \mathbb{Z}/3$, $a \mapsto (a \bmod 2, a \bmod 3)$ dönüşümü bir halka homomorfizmasıdır. Birebirdir, çünkü hem $2$'ye hem $3$'e bölünen bir sayı $6$'ya bölünür. İki halkanın da altı elemanı vardır, dolayısıyla dönüşüm birebir örtendir ve $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ olur.
 4. $\mathbb{Z}/4$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2$ izomorf değildir. İkisinin de dört elemanı vardır, ama $\mathbb{Z}/4$'te sıfırdan farklı nilpotent eleman $2$ vardır, $\mathbb{Z}/2 \times \mathbb{Z}/2$'de ise her eleman $a^2 = a$ koşulunu sağlar.
 :::
 

@@ -48,7 +48,7 @@ Bunun nedeni gözlemlerin bağımsız olmasıdır. Seri numarası ve yakalama mo
 Bir modelde aynı dağılımı veren iki parametre değeri olabilir. O zaman ne kadar veri toplansa da bu ikisi ayırt edilemez.
 
 ::: definition def:pest-identifiable (Tanımlanabilir model)
-$\{P_\theta : \theta \in \Theta\}$ modeli, $\theta \mapsto P_\theta$ dönüşümü bire bir olduğunda **tanımlanabilir** (identifiable) modeldir: $\theta \ne \theta'$ ise $P_\theta \ne P_{\theta'}$ olur, yani bir $B$ olayı için $P_\theta(X \in B) \ne P_{\theta'}(X \in B)$ olur.
+$\{P_\theta : \theta \in \Theta\}$ modeli, $\theta \mapsto P_\theta$ dönüşümü birebir olduğunda **tanımlanabilir** (identifiable) modeldir: $\theta \ne \theta'$ ise $P_\theta \ne P_{\theta'}$ olur, yani bir $B$ olayı için $P_\theta(X \in B) \ne P_{\theta'}(X \in B)$ olur.
 :::
 
 @ex:pest-models-list içindeki altı modelin hepsi tanımlanabilir. Normal model için $\mathcal{N}(\mu, \sigma^2)$ dağılımının ortalaması $\mu$, varyansı $\sigma^2$'dir. Bu yüzden iki farklı çift, momentleri farklı iki dağılım verir. Yakalama modeli için $K$'nin ortalaması $\frac{nM}{N}$, $N$ ile değişir.

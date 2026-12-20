@@ -25,7 +25,7 @@ Bir transversalın bir noktası yakınında akış, hepsi $L$'yi aynı yönde ke
 ::: lemma lem:pbt-flow-box (Akış kutusu)
 $L = \{ \mathbf{p} + s \mathbf{v} : a < s < b \}$ bir transversal olsun ve $a < s_0 < b$ olsun. Yeterince küçük her $\delta > 0$ için $\Psi(s, u) = \varphi_u(\mathbf{p} + s \mathbf{v})$ dönüşümü, $R = (s_0 - \delta, s_0 + \delta) \times (-\delta, \delta)$ dikdörtgeninden $\mathbf{q}_0 = \mathbf{p} + s_0 \mathbf{v}$ noktasının açık bir $U$ komşuluğuna giden $C^1$ sınıfından bir difeomorfizmadır. $R$'nin $u = 0$ doğru parçasını $L$ içine, $u > 0$ yarısını ise $L$'nin artı tarafına gönderir. $R$'nin düşey doğrularını, $u$ arttıkça izlenen yörünge parçalarına gönderir. Ayrıca:
 
-1. Bir çözümün $L$ ile karşılaştığı zamanlar ayrıktır: böyle her zamanın, başka hiçbirini içermeyen bir komşuluğu vardır.
+1. Bir çözümün $L$ ile karşılaştığı zamanlar yalıtılmıştır: böyle her zamanın, başka hiçbirini içermeyen bir komşuluğu vardır.
 2. $t_k \to \infty$ olan zamanlar için $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}_0$ ise, $\varphi_{t_k'}(\boldsymbol{\xi}) \in L$ ve $\varphi_{t_k'}(\boldsymbol{\xi}) \to \mathbf{q}_0$ olacak biçimde $t_k' \to \infty$ zamanları vardır.
 :::
 
@@ -81,7 +81,7 @@ $L$ bir transversal olsun.
 ::: proof
 1. Periyodik çözüm $L$ ile karşılaşsın. Kesişim zamanları, $T$ periyodu kadar kaydırmaya göre değişmez bir küme oluşturur. @lem:pbt-flow-box gereğince bu küme ayrık noktalardan oluşur, bu yüzden bir periyot bunlardan sonlu sayıda içerir ve kesişim noktaları $T$ periyoduyla tekrarlanır. @thm:pbt-monotone gereğince kesişim noktaları dizisi ya monotondur ya da sabittir. Tekrarlanan monoton bir dizi sabittir.
 
-2. $\mathbf{y}_1 \ne \mathbf{y}_2$, $\omega(\boldsymbol{\xi}) \cap L$ kümesinin noktaları olsun. @lem:pbt-flow-box gereğince çözüm, $\mathbf{y}_1$ yakınında ve $\mathbf{y}_2$ yakınında, keyfi olarak geç zamanlarda $L$ ile karşılaşır. Kesişim zamanları ayrıktır, bu yüzden $t_k \to \infty$ olan artan bir $t_1 < t_2 < \cdots$ dizisi oluştururlar. @thm:pbt-monotone gereğince kesişim noktalarının $s_k$ parametreleri monotondur, dolayısıyla $[a, b]$ içinde yakınsar ve her alt dizinin limiti aynıdır. Ama kesişim noktalarının bir alt dizisi $\mathbf{y}_1$'e, bir diğeri $\mathbf{y}_2$'ye yakınsar. Bu bir çelişkidir.
+2. $\mathbf{y}_1 \ne \mathbf{y}_2$, $\omega(\boldsymbol{\xi}) \cap L$ kümesinin noktaları olsun. @lem:pbt-flow-box gereğince çözüm, $\mathbf{y}_1$ yakınında ve $\mathbf{y}_2$ yakınında, keyfi olarak geç zamanlarda $L$ ile karşılaşır. Kesişim zamanları yalıtılmıştır, bu yüzden $t_k \to \infty$ olan artan bir $t_1 < t_2 < \cdots$ dizisi oluştururlar. @thm:pbt-monotone gereğince kesişim noktalarının $s_k$ parametreleri monotondur, dolayısıyla $[a, b]$ içinde yakınsar ve her alt dizinin limiti aynıdır. Ama kesişim noktalarının bir alt dizisi $\mathbf{y}_1$'e, bir diğeri $\mathbf{y}_2$'ye yakınsar. Bu bir çelişkidir.
 :::
 
 ::: check chk:pbt-transversals

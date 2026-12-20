@@ -27,7 +27,7 @@ Dolayısıyla $p$ modülünde $p \nmid f'(a)$ koşulunu sağlayan her $a$ kökü
 ::: proof
 $f(a) = c p^j$ yazın ve $h = t p^j$ alın. $2j \geq j + 1$ olduğundan $p^{j+1}$, $h^2$'yi böler ve yukarıdaki formül şunu verir:
 $$ f(a + t p^j) \equiv p^j (c + t f'(a)) \pmod{p^{j+1}} . $$
-Bu ifade ancak ve ancak $c + t f'(a) \equiv 0 \pmod p$ ise 0'dır. $f'(a)$, $p$ modülünde bir birimsel eleman olduğundan @thm:zn-linear-congruence gereğince $p$ modülünde tek bir $t$ vardır; bu, teoremin ifadesindeki $t$'dir. Yeni $a + t p^j$ kökü için $f'(a + t p^j) \equiv f'(a) \not\equiv 0 \pmod p$ olur, bu yüzden adım $j = 1$'den $j = k - 1$'e kadar tekrarlanabilir. $p$ modülünde $a$'ya denk olan, $p^k$ modülündeki bir kök, $j < k$ olan her $p^j$ modülünde bir köke indirgenir; bu yüzden bu kök, adımların ürettiği köktür.
+Bu ifade ancak ve ancak $c + t f'(a) \equiv 0 \pmod p$ ise 0'dır. $f'(a)$, $p$ modülünde bir tersinir eleman olduğundan @thm:zn-linear-congruence gereğince $p$ modülünde tek bir $t$ vardır; bu, teoremin ifadesindeki $t$'dir. Yeni $a + t p^j$ kökü için $f'(a + t p^j) \equiv f'(a) \not\equiv 0 \pmod p$ olur, bu yüzden adım $j = 1$'den $j = k - 1$'e kadar tekrarlanabilir. $p$ modülünde $a$'ya denk olan, $p^k$ modülündeki bir kök, $j < k$ olan her $p^j$ modülünde bir köke indirgenir; bu yüzden bu kök, adımların ürettiği köktür.
 :::
 
 Bu adıma **Hensel yükseltmesi** (Hensel lifting) denir. $p \nmid f'(a)$ koşulunu sağlayan bir $a$ kökü, $p$ modülünde basit bir köktür. Teorem, basit bir kökün $p$'nin her kuvveti modülünde tek bir köke yükseldiğini söyler. Teoremin $p$-adik sayılar için olan biçimine Hensel lemması denir.

@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir yolun şekli, onun üzerinde ne kadar hızlı gittiğimize bağlı değildir. Bir eğrinin hız vektörü ise bu hıza bağlıdır. Bu kısımda ikisini birbirinden ayırırız: parametreyi hız 1 olacak biçimde değiştiririz ve parametre eğri boyunca alınan uzaklık olur.
 
 ::: definition def:reparametrization (Yeniden parametrizasyon)
-$\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$, $C^1$ sınıfından bir eğri olsun. $\varphi \colon J \to I$ de iki aralık arasında $C^1$ sınıfından bire bir örten bir fonksiyon olsun ve her $u \in J$ için $\varphi'(u) \ne 0$ olsun. $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi \colon J \to \mathbb{R}^n$ eğrisine $\boldsymbol{\gamma}$ eğrisinin bir **yeniden parametrizasyon**u (reparametrization) denir. Bu yeniden parametrizasyon $\varphi' > 0$ ise yönü korur, $\varphi' < 0$ ise yönü tersine çevirir.
+$\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$, $C^1$ sınıfından bir eğri olsun. $\varphi \colon J \to I$ de iki aralık arasında $C^1$ sınıfından birebir örten bir fonksiyon olsun ve her $u \in J$ için $\varphi'(u) \ne 0$ olsun. $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi \colon J \to \mathbb{R}^n$ eğrisine $\boldsymbol{\gamma}$ eğrisinin bir **yeniden parametrizasyon**u (reparametrization) denir. Bu yeniden parametrizasyon $\varphi' > 0$ ise yönü korur, $\varphi' < 0$ ise yönü tersine çevirir.
 :::
 
 İki eğrinin izi aynıdır. Zincir kuralına göre $\boldsymbol{\delta}$ eğrisinin hız vektörü $\boldsymbol{\delta}'(u) = \varphi'(u) \, \boldsymbol{\gamma}'(\varphi(u))$ olur; bu, $\boldsymbol{\gamma}$ eğrisinin aynı noktadaki hız vektörünün bir katıdır. Bu yüzden teğet doğrusu değişmez ve regüler bir eğrinin yeniden parametrizasyonu da regülerdir. $\varphi'$ sürekli olduğundan ve hiçbir yerde 0 olmadığından, ara değer teoremine göre $J$ üzerinde işareti değişmez.
@@ -37,13 +37,13 @@ $C^1$ sınıfından bir $\boldsymbol{\beta}$ eğrisi için her $s$ değerinde $\
 $[0, L]$ üzerinde birim hızlı bir eğride, $s_0$ ile $s_1$ arasındaki parçanın uzunluğu $\int_{s_0}^{s_1} 1 \, ds = s_1 - s_0$ olur. Bu durumda parametre, bir yol boyunca dikilmiş kilometre taşları gibi, eğri boyunca alınan uzaklıktır.
 
 ::: theorem thm:arc-length-parametrization (Yay uzunluğuyla yeniden parametrizasyon)
-$\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$, uzunluğu $L$ olan regüler bir eğri ve $s$ onun yay uzunluğu fonksiyonu olsun. O zaman $s$, $[a, b]$ aralığından $[0, L]$ aralığına bire bir örten bir fonksiyondur, $t = s^{-1}$ tersi $C^1$ sınıfındandır ve
+$\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$, uzunluğu $L$ olan regüler bir eğri ve $s$ onun yay uzunluğu fonksiyonu olsun. O zaman $s$, $[a, b]$ aralığından $[0, L]$ aralığına birebir örten bir fonksiyondur, $t = s^{-1}$ tersi $C^1$ sınıfındandır ve
 $$ \boldsymbol{\beta}(\sigma) = \boldsymbol{\gamma}(t(\sigma)) , \qquad 0 \le \sigma \le L , $$
 yeniden parametrizasyonu birim hızlıdır.
 :::
 
 ::: proof
-$s$ fonksiyonu süreklidir ve $s' > 0$ olduğundan artandır, dolayısıyla $[a, b]$ aralığından $[0, L]$ aralığına bire bir örtendir. Ters fonksiyonun türevi üzerine teorem (@thm:inverse-derivative) gereğince $t$ tersi türevlenebilirdir ve türevi şudur:
+$s$ fonksiyonu süreklidir ve $s' > 0$ olduğundan artandır, dolayısıyla $[a, b]$ aralığından $[0, L]$ aralığına birebir örtendir. Ters fonksiyonun türevi üzerine teorem (@thm:inverse-derivative) gereğince $t$ tersi türevlenebilirdir ve türevi şudur:
 $$ t'(\sigma) = \frac{1}{s'(t(\sigma))} = \frac{1}{\lVert \boldsymbol{\gamma}'(t(\sigma)) \rVert} , $$
 bu da sürekli fonksiyonların bileşkesi olarak süreklidir. Yani $t$ fonksiyonu $C^1$ sınıfındandır ve $t' > 0$ olur; dolayısıyla $\boldsymbol{\beta}$ yönü koruyan bir yeniden parametrizasyondur. Zincir kuralına göre şu eşitlik geçerlidir:
 $$ \lVert \boldsymbol{\beta}'(\sigma) \rVert = \lVert \boldsymbol{\gamma}'(t(\sigma)) \rVert \, t'(\sigma) = 1 . $$

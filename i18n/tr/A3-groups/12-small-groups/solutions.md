@@ -80,7 +80,7 @@ $G$ içinde çarpım $(a, i)(c, j) = (a + 2^i c, \ i + j)$'dir.
 
 1. $U(7)$ içinde $2^3 = 8 = 1$ ve $2 \neq 1$, yani $2$'nin mertebesi 3'tür ve $j \mapsto (x \mapsto 2^j x)$ dönüşümü $\mathbb{Z}/3$'ten $\operatorname{Aut}(\mathbb{Z}/7)$'ye bir homomorfizmadır. $(0, 1)(1, 0) = (2, 1)$ ve $(1, 0)(0, 1) = (1, 1)$ olduğundan $G$ değişmeli değildir.
 2. $k = 2^j$ olsun. O zaman $(a, j)^3 = ((1 + k + k^2) a, \ 3j) = ((1 + k + k^2) a, 0)$. $j \neq 0$ ise $k \neq 1$ ve $\mathbb{Z}/7$ içinde $(k - 1)(1 + k + k^2) = k^3 - 1 = 0$, yani $1 + k + k^2 = 0$ ve $(a, j)$'nin mertebesi 3'tür. $a \neq 0$ olan altı $(a, 0)$ elemanının mertebesi 7'dir. Profil $1{:}1 \ 3{:}14 \ 7{:}6$'dır.
-3. $G'$ içinde çarpım $(a, i)(c, j) = (a + 4^i c, \ i + j)$'dir. $f(a, j) = (a, 2j)$ olsun. O zaman $f(a, i) f(c, j) = (a + 2^{2i} c, \ 2i + 2j) = f(a + 4^i c, \ i + j)$, yani $f$ bir homomorfizmadır. $2$, 3 modülünde tersinir olduğundan $f$ bire bir örtendir. Yani $G' \cong G$.
+3. $G'$ içinde çarpım $(a, i)(c, j) = (a + 4^i c, \ i + j)$'dir. $f(a, j) = (a, 2j)$ olsun. O zaman $f(a, i) f(c, j) = (a + 2^{2i} c, \ 2i + 2j) = f(a + 4^i c, \ i + j)$, yani $f$ bir homomorfizmadır. $2$, 3 modülünde tersinir olduğundan $f$ birebir örtendir. Yani $G' \cong G$.
 :::
 
 ::: solution exr:cls-tell-twelve
@@ -105,7 +105,7 @@ Mertebesi 2 olan tek eleman $t$ olsun. Her $g$ için $g t g^{-1}$ elemanının m
 ::: solution exr:cls-pq-choice
 @prop:fab-field-cyclic gereğince $U(q)$ mertebesi $q - 1$ olan devirli bir gruptur, bu yüzden mertebesi $p$ olan tek bir alt grubu vardır (@thm:cos-cyclic-subgroups). Bu alt grup $\langle b \rangle$'dir ve $c$'yi içerir, yani $1 \leq j < p$ için $c = b^j$. $G_b$ ve $G_c$ iki grup olsun. $f : G_c \to G_b$ dönüşümünü $f(a, s) = (a, j s)$ ile tanımlayın. $G_c$ içinde $(a, s)(a', t) = (a + c^s a', \ s + t)$. O zaman
 $$ f(a, s) f(a', t) = (a + b^{j s} a', \ j s + j t) = (a + c^s a', \ j (s + t)) = f((a, s)(a', t)) . $$
-Yani $f$ bir homomorfizmadır. $j$, $p$ modülünde tersinir olduğundan bire bir örtendir.
+Yani $f$ bir homomorfizmadır. $j$, $p$ modülünde tersinir olduğundan birebir örtendir.
 :::
 
 ::: solution exr:cls-abelian-p-cubed

@@ -18,10 +18,10 @@ Her $\alpha \in \mathbb{Z}[i]$ elemanına bir **Gauss tam sayısı** (Gaussian i
 $\alpha = a + bi$ sayısının normu $N(\alpha) = \alpha \bar\alpha = a^2 + b^2$'dir. Burada $\bar\alpha = a - bi$'dir.
 :::
 
-Yani $N(\alpha) = |\alpha|^2$ sayısı, $\alpha$ **Gauss tam sayısının normu**dur (norm of a Gaussian integer). Bu sayı negatif olmayan bir tam sayıdır, yalnızca $\alpha = 0$ için sıfırdır ve $N(\alpha \beta) = N(\alpha) N(\beta)$ olur; bu da yine @prop:sqs-brahmagupta özdeşliğidir. $\beta \mid \alpha$ ise $\mathbb{Z}$'de $N(\beta) \mid N(\alpha)$ olur. 1'in bölenlerine birim denir. Bir birimin normu 1'i böler, bu yüzden birimler $\pm 1$ ve $\pm i$'dir. İki Gauss tam sayısından biri diğerinin bir birimle çarpımıysa bunlar ilişkili elemanlardır.
+Yani $N(\alpha) = |\alpha|^2$ sayısı, $\alpha$ **Gauss tam sayısının normu**dur (norm of a Gaussian integer). Bu sayı negatif olmayan bir tam sayıdır, yalnızca $\alpha = 0$ için sıfırdır ve $N(\alpha \beta) = N(\alpha) N(\beta)$ olur; bu da yine @prop:sqs-brahmagupta özdeşliğidir. $\beta \mid \alpha$ ise $\mathbb{Z}$'de $N(\beta) \mid N(\alpha)$ olur. 1'in bölenlerine tersinir eleman denir. Bir tersinir elemanın normu 1'i böler, bu yüzden tersinir elemanlar $\pm 1$ ve $\pm i$'dir. İki Gauss tam sayısından biri diğerinin tersinir bir elemanla çarpımıysa bunlar ilişkili elemanlardır.
 
 ::: definition def:sqs-gaussian-prime (Gauss asalı)
-Bir $\pi$ Gauss tam sayısı 0 değilse, birim değilse ve her böleni ya bir birim ya da $\pi$'nin bir ilişkili elemanı ise $\pi$'ye asal denir.
+Bir $\pi$ Gauss tam sayısı 0 değilse, tersinir değilse ve her böleni ya tersinir bir eleman ya da $\pi$'nin bir ilişkili elemanı ise $\pi$'ye asal denir.
 :::
 
 Böyle bir $\pi$ sayısına **Gauss asalı** (Gaussian prime) denir. $N(\pi)$, $\mathbb{Z}$'nin bir asalıysa $\pi$ bir Gauss asalıdır. Çünkü bir bölenin normu 1 ya da $N(\pi)$'dir ve normu $N(\pi)$ olan bir $\beta$ böleni, $N(\kappa) = 1$ olacak biçimde $\pi = \kappa \beta$ verir. Böylece $1 + i$, $2 + i$ ve $3 + 2i$ Gauss asalıdır, $5 = (2 + i)(2 - i)$ ise değildir.
@@ -55,12 +55,12 @@ $\mathbb{Z}$'de olduğu gibi, tekrarlanan bölme Öklid algoritmasını verir. K
 5. $\alpha$'yı döndürün
 :::
 
-Sonuç $\gamma$, $\alpha$ ile $\beta$'nın bir en büyük ortak böleniydir: ikisini de böler ve her ortak bölen onu böler. Bir birim çarpan dışında tektir. Adımları geriye doğru izlemek, F1'deki Bézout özdeşliğinde olduğu gibi, $\mu, \nu \in \mathbb{Z}[i]$ olmak üzere $\gamma = \mu \alpha + \nu \beta$ yazmayı sağlar. Bundan sonra F1'deki ispatlar kelimesi kelimesine buraya taşınır. Bir $\pi$ Gauss asalı $\alpha \beta$'yı bölüyor ve $\alpha$'yı bölmüyorsa $\gcd(\pi, \alpha) = 1$ olur, yani $1 = \mu \pi + \nu \alpha$ olur ve $\pi$, $\beta = \mu \pi \beta + \nu \alpha \beta$ sayısını böler. Bu, $\mathbb{Z}[i]$'de Öklid lemmasıdır. Sıfırdan farklı ve birim olmayan her eleman, norm üzerinde tümevarımla, Gauss asallarının bir çarpımıdır. Öklid lemması gereğince bu çarpım, sıra ve birimler dışında tektir. Yani $\mathbb{Z}[i]$'de tek türlü çarpanlara ayırma vardır.
+Sonuç $\gamma$, $\alpha$ ile $\beta$'nın bir en büyük ortak böleniydir: ikisini de böler ve her ortak bölen onu böler. Tersinir bir çarpan farkıyla tektir. Adımları geriye doğru izlemek, F1'deki Bézout özdeşliğinde olduğu gibi, $\mu, \nu \in \mathbb{Z}[i]$ olmak üzere $\gamma = \mu \alpha + \nu \beta$ yazmayı sağlar. Bundan sonra F1'deki ispatlar kelimesi kelimesine buraya taşınır. Bir $\pi$ Gauss asalı $\alpha \beta$'yı bölüyor ve $\alpha$'yı bölmüyorsa $\gcd(\pi, \alpha) = 1$ olur, yani $1 = \mu \pi + \nu \alpha$ olur ve $\pi$, $\beta = \mu \pi \beta + \nu \alpha \beta$ sayısını böler. Bu, $\mathbb{Z}[i]$'de Öklid lemmasıdır. Sıfırdan farklı ve tersinir olmayan her eleman, norm üzerinde tümevarımla, Gauss asallarının bir çarpımıdır. Öklid lemması gereğince bu çarpım, sıra ve tersinir elemanlar farkıyla tektir. Yani $\mathbb{Z}[i]$'de tek türlü çarpanlara ayırma vardır.
 
 ## Gauss asalları
 
 ::: theorem thm:sqs-gaussian-primes (Gauss asalları)
-Birim çarpanlar dışında Gauss asalları şunlardır:
+Tersinir çarpanlar farkıyla Gauss asalları şunlardır:
 
 - normu 2 olan $1 + i$;
 - $\mathbb{Z}$'nin $q \equiv 3 \pmod 4$ olan $q$ asalları, normu $q^2$;
@@ -72,10 +72,10 @@ $\pi$ bir Gauss asalı olsun. $\pi$, $\pi \bar\pi = N(\pi)$ sayısını böler. 
 
 $N(\pi) = p$ ise $\pi = a + bi$ ve $a^2 + b^2 = p$ olur. Bu durumda ya $p = 2$ olur ve $\pi$, $1 + i$'nin ilişkili elemanıdır ya da $p \equiv 1 \pmod 4$ olur. $N(\pi) = p^2$ ise $N(\kappa) = 1$ olacak biçimde $p = \kappa \pi$ olur, yani $p$'nin kendisi bir Gauss asalıdır. Bu, $p = 2$ ve $p \equiv 1 \pmod 4$ için geçersizdir, çünkü $p = (a + bi)(a - bi)$ ve çarpanların normu $p$'dir. Dolayısıyla $p \equiv 3 \pmod 4$ olur.
 
-Tersine, listedeki asal normlu her sayı bir Gauss asalıdır. $q \equiv 3 \pmod 4$ olan bir $q$ asalı da öyledir: birim olmayan ve ilişkili eleman da olmayan bir $\beta$ çarpanının normu $q$ olurdu, ama $q$ iki karenin toplamı değildir. Son olarak, bir $\varepsilon$ birimi için $a - bi = \varepsilon (a + bi)$ ise dört birimi denemek $a = 0$, $b = 0$ ya da $a = \pm b$ verir; $a^2 + b^2$ bir tek asal olduğundan bu imkânsızdır.
+Tersine, listedeki asal normlu her sayı bir Gauss asalıdır. $q \equiv 3 \pmod 4$ olan bir $q$ asalı da öyledir: tersinir olmayan ve ilişkili eleman da olmayan bir $\beta$ çarpanının normu $q$ olurdu, ama $q$ iki karenin toplamı değildir. Son olarak, bir $\varepsilon$ tersinir elemanı için $a - bi = \varepsilon (a + bi)$ ise dört tersinir elemanı denemek $a = 0$, $b = 0$ ya da $a = \pm b$ verir; $a^2 + b^2$ bir tek asal olduğundan bu imkânsızdır.
 :::
 
-@fig:sqs-gaussian-plane içindeki resim, normu 400'ün altında olan Gauss asallarını gösterir. Birimlerle çarpma ve eşlenik alma asalları asallara götürdüğü için resim, karenin simetrileri altında değişmez.
+@fig:sqs-gaussian-plane içindeki resim, normu 400'ün altında olan Gauss asallarını gösterir. Tersinir elemanlarla çarpma ve eşlenik alma asalları asallara götürdüğü için resim, karenin simetrileri altında değişmez.
 
 ::: figure fig:sqs-gaussian-plane {fig=t1-sqs-gaussian-plane width=0.7}
 $a^2 + b^2 < 400$ olan 316 Gauss asalı $a + bi$. Eksenler üzerinde (turuncu) 19'a kadar $q \equiv 3 \pmod 4$ asalları ve onların ilişkili elemanları durur. Diğerlerinin normu asaldır: 2 ya da $p \equiv 1 \pmod 4$ olan bir $p$.
@@ -85,7 +85,7 @@ $a^2 + b^2 < 400$ olan 316 Gauss asalı $a + bi$. Eksenler üzerinde (turuncu) 1
 $$
 x + yi = \varepsilon \, (1 + i)^c \prod_j \pi_j^{u_j} \bar\pi_j^{\,e_j - u_j} \prod_k q_k^{f_k / 2} ,
 $$
-çünkü normların çarpımı $n$ olmalıdır. Her $q_k$ normu $q_k^2$ olan bir Gauss asalıdır, bu yüzden bütün $f_k$'ler çift olmalıdır. Tersine, $\varepsilon$ biriminin ve $0 \leq u_j \leq e_j$ değerlerinin her seçimi bir nokta verir ve tek türlü çarpanlara ayırma sayesinde farklı seçimler farklı noktalar verir. Böylece bütün $f_k$ çiftse $r_2(n) = 4 \prod (e_j + 1)$, değilse 0 olur.
+çünkü normların çarpımı $n$ olmalıdır. Her $q_k$ normu $q_k^2$ olan bir Gauss asalıdır, bu yüzden bütün $f_k$'ler çift olmalıdır. Tersine, $\varepsilon$ tersinir elemanının ve $0 \leq u_j \leq e_j$ değerlerinin her seçimi bir nokta verir ve tek türlü çarpanlara ayırma sayesinde farklı seçimler farklı noktalar verir. Böylece bütün $f_k$ çiftse $r_2(n) = 4 \prod (e_j + 1)$, değilse 0 olur.
 
 ## x ve y'yi hızlı bulmak
 

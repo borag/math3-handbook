@@ -45,7 +45,7 @@ $c > 0$ için $K_c = \{ (x, y) \in \mathbb{R}^2 : |y| \le c x \}$ olsun.
 $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ simetrik matrisini $(a, b, c) \in \mathbb{R}^3$ noktasıyla özdeşleştirin.
 
 1. Matrisin ancak ve ancak $a \ge 0$, $c \ge 0$ ve $ac \ge b^2$ ise pozitif yarı tanımlı olduğunu ve bu noktaların oluşturduğu $\mathbb{S}^2_+$ kümesinin kapalı bir dışbükey koni olduğunu gösterin.
-2. $\mathbb{S}^2_+$ kümesinin $a + c = 2$ düzlemiyle kesitinin, $u^2 + b^2 \le 1$ olan $(1 + u, b, 1 - u)$ noktalarının kümesi, yani bir dairenin bire bir bir afin dönüşüm altındaki görüntüsü olduğunu gösterin.
+2. $\mathbb{S}^2_+$ kümesinin $a + c = 2$ düzlemiyle kesitinin, $u^2 + b^2 \le 1$ olan $(1 + u, b, 1 - u)$ noktalarının kümesi, yani bir dairenin birebir bir afin dönüşüm altındaki görüntüsü olduğunu gösterin.
 3. Çokyüzlü bir koni $\{ z : Gz \le 0 \}$ düzlemle bir çokyüzlüde kesişir. @prop:cvxs-extreme-active sonucunu kullanarak $\mathbb{S}^2_+$ kümesinin çokyüzlü bir koni olmadığını gösterin.
 :::
 
@@ -67,7 +67,7 @@ sistemlerinden tek birinin çözümü vardır. $\{ Ax + s : x \ge 0 , \ s \ge 0 
 :::
 
 ::: exercise exr:cvxs-farkas-1902 {level=4 source=farkas1902}
-Farkas'ın 1902 tarihli basit eşitsizlikler kuramı üzerine makalesini okuyun. Farkas lemmayı şu biçimde ifade eder: “$a_i^{\mathsf T} x \ge 0$, $i = 1, \dots, m$ eşitsizliklerinin her çözümü $c^{\mathsf T} x \ge 0$ koşulunu sağlıyorsa, $\lambda_i \ge 0$ olmak üzere $c = \sum_i \lambda_i a_i$ olur”.
+Farkas'ın 1902 tarihli basit eşitsizlikler teorisi üzerine makalesini okuyun. Farkas lemmayı şu biçimde ifade eder: “$a_i^{\mathsf T} x \ge 0$, $i = 1, \dots, m$ eşitsizliklerinin her çözümü $c^{\mathsf T} x \ge 0$ koşulunu sağlıyorsa, $\lambda_i \ge 0$ olmak üzere $c = \sum_i \lambda_i a_i$ olur”.
 
 1. Bu biçimin @thm:cvxs-farkas teoremine denk olduğunu gösterin.
 2. Farkas'ın ispatını özetleyin ve ispatın limit mi kullandığını yoksa yalnızca sıralı bir cismin cebirini mi kullandığını söyleyin. Onu @sec:cvxs-farkas kısmındaki ispatla karşılaştırın.
@@ -91,7 +91,7 @@ $$ A = \begin{bmatrix} 1 & -1 & 0 & 2 \\ 2 & 1 & -1 & 0 \\ 0 & 1 & 1 & -1 \end{b
 :::
 
 ::: exercise exr:cvxs-lean-inter {level=2 lean=true}
-Mathlib, gerçel bir vektör uzayındaki dışbükey bir `s` kümesi için `Convex ℝ s` yazar ve `Convex.inter`, iki dışbükey kümenin kesişiminin dışbükey olduğunu söyler. Bunu ve yarı uzaylarla ilgili `convex_halfSpace_ge` ile `convex_halfSpace_le` olgularını kullanarak $x \ge 0$, $y \ge 0$, $x + y \le 1$ üçgeninin dışbükey olduğunu ispatlayın. Önce üçgeni üç yarı düzlemin kesişimi olarak yazın.
+Mathlib, gerçek bir vektör uzayındaki dışbükey bir `s` kümesi için `Convex ℝ s` yazar ve `Convex.inter`, iki dışbükey kümenin kesişiminin dışbükey olduğunu söyler. Bunu ve yarı uzaylarla ilgili `convex_halfSpace_ge` ile `convex_halfSpace_le` olgularını kullanarak $x \ge 0$, $y \ge 0$, $x + y \le 1$ üçgeninin dışbükey olduğunu ispatlayın. Önce üçgeni üç yarı düzlemin kesişimi olarak yazın.
 
 ```lean
 import Mathlib

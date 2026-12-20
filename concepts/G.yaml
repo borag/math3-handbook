@@ -3417,7 +3417,7 @@
   term:
     en: geodesic curvature
     vi: độ cong trắc địa
-    tr: geodezik eğrilik
+    tr: jeodezik eğrilik
   forms:
     en: []
     vi: []
@@ -3427,7 +3427,7 @@
   term:
     en: geodesic
     vi: đường trắc địa
-    tr: geodezik
+    tr: jeodezik
   forms:
     en: [geodesics]
     vi: [trắc địa]
@@ -3437,7 +3437,7 @@
   term:
     en: geodesic equations
     vi: phương trình đường trắc địa
-    tr: geodezik denklemleri
+    tr: jeodezik denklemleri
   forms:
     en: [equations of geodesics]
     vi: []
@@ -3471,14 +3471,14 @@
   forms:
     en: [normal neighbourhoods, radial geodesic, radial geodesics]
     vi: [đường trắc địa xuyên tâm]
-    tr: [radyal geodezik, radyal geodezikler]
+    tr: [radyal jeodezik, radyal jeodezikler]
   home: G3/08-geodesics/05-geo-exponential
   prerequisites: [exponential-map]
 - id: geodesic-polar-coordinates
   term:
     en: geodesic polar coordinates
     vi: tọa độ cực trắc địa
-    tr: geodezik kutupsal koordinatlar
+    tr: jeodezik kutupsal koordinatlar
   forms:
     en: []
     vi: []
@@ -3498,7 +3498,7 @@
   term:
     en: geodesic circle
     vi: đường tròn trắc địa
-    tr: geodezik çember
+    tr: jeodezik çember
   forms:
     en: [geodesic circles, geodesic disc]
     vi: [đĩa trắc địa]
@@ -3599,11 +3599,11 @@
   term:
     en: geodesic triangle
     vi: tam giác trắc địa
-    tr: geodezik üçgen
+    tr: jeodezik üçgen
   forms:
     en: [geodesic triangles, geodesic polygon]
     vi: [đa giác trắc địa]
-    tr: [geodezik çokgen]
+    tr: [jeodezik çokgen]
   home: G3/09-local-gauss-bonnet/04-lgb-triangles
   prerequisites: [curvilinear-polygon]
 - id: holonomy-angle

@@ -12,7 +12,7 @@ Bir pürüzsüz dönüşüm birçok biçimde difeomorfizma olmaktan çıkabilir.
 (a) $-\pi < t < \pi$ için $\beta(t) = (\sin 2t, \sin t)$ sekiz şekli. Aralığın iki ucu da $\beta(0)$ noktasına yaklaşır. (b) $0 \le t \le 10$ için, karşılıklı kenarları yapıştırılmış birim kare içinde çizilen simit üzerindeki $t \mapsto (t, \sqrt{2}\,t)$ doğrusu. (c) $S^3$'ün $\mathbb{R}^3$'e stereografik izdüşümünden sonra Hopf dönüşümü $S^3 \to S^2$'nin altı lifi; birim çember ve dikey eksen de iki lif daha oluşturur.
 :::
 
-Bu bölüm pürüzsüz dönüşümleri diferansiyellerinin rankına göre sınıflandırır. Bir daldırmanın diferansiyeli her noktada bire birdir, bir batırmanınki ise örtendir. Rank teoremi, sabit ranklı bir dönüşümün uygun haritalarda doğrusal bir izdüşüme benzediğini söyler. Ondan altmanifoldları bulmanın iki yolu çıkar: gömmelerin görüntüleri olarak ve regüler değerlerin seviye kümeleri olarak. İkinci yol, hiçbir harita yazmadan kürelerin, ortogonal grupların ve özel doğrusal grupların manifold olduğunu gösterir. Bölüm, (b) panelindeki doğru gibi daldırılmış altmanifoldlarla ve onların pürüzsüz dönüşümler arasındaki yeriyle biter.
+Bu bölüm pürüzsüz dönüşümleri diferansiyellerinin rankına göre sınıflandırır. Bir daldırmanın diferansiyeli her noktada birebirdir, bir batırmanınki ise örtendir. Rank teoremi, sabit ranklı bir dönüşümün uygun haritalarda doğrusal bir izdüşüme benzediğini söyler. Ondan altmanifoldları bulmanın iki yolu çıkar: gömmelerin görüntüleri olarak ve regüler değerlerin seviye kümeleri olarak. İkinci yol, hiçbir harita yazmadan kürelerin, ortogonal grupların ve özel doğrusal grupların manifold olduğunu gösterir. Bölüm, (b) panelindeki doğru gibi daldırılmış altmanifoldlarla ve onların pürüzsüz dönüşümler arasındaki yeriyle biter.
 
 ## Hedefler
 
@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir pürüzsüz dönüşümün rankını haritalarda hesaplamak ve kritik noktalarını bulmak;
 - rank teoremini ifade etmek ve daldırmaların ile batırmaların yerel biçimlerini yazmak;
-- bire bir bir daldırmanın gömme olup olmadığına, has olma ya da kompaktlıkla karar vermek;
+- birebir bir daldırmanın gömme olup olmadığına, has olma ya da kompaktlıkla karar vermek;
 - bir alt kümenin gömülü altmanifold olduğunu dilim haritalarıyla, grafiklerle ya da regüler seviye kümeleriyle göstermek;
 - $O(n)$, $SO(3)$, $SL(n, \mathbb{R})$ ve $O(2, 1)$ gruplarının boyutunu ve teğet uzaylarını hesaplamak;
 - batırmaların yerel kesitlerini kullanmak ve Hopf dönüşümünün lifleri çember olan bir batırma olduğunu göstermek;

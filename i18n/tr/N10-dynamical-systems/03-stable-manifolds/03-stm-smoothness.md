@@ -14,7 +14,7 @@ reviewed_by: ""
 
 $W^u_{B_r}(p)$ kümesine $p$'nin *yerel kararsız manifoldu* $W^u_{\mathrm{loc}}(p)$ denir ve $W^s_{\mathrm{loc}}(p) = W^s_{B_r}(p)$ kümesi onun yerel kararlı manifoldudur. @thm:stm-unstable-manifold gereğince $W^u_{\mathrm{loc}}(p)$ içindeki geri yörüngeler $p$'ye yakınsar, bu yüzden @prop:stm-global uygulanır ve
 $$ W^u(p) = \bigcup_{k \ge 0} f^k\big( W^u_{\mathrm{loc}}(p) \big) , \qquad W^s(p) = \bigcup_{k \ge 0} f^{-k}\big( W^s_{\mathrm{loc}}(p) \big) . $$ {#eq:stm-global-manifolds}
-Her $f^k(W^u_{\mathrm{loc}}(p))$, boyutu $E^u$'nun boyutuna eşit bir $C^k$ dairedir ve her biri bir öncekini içerir. Birleşim, N4'teki gibi, $p$'nin *kararsız manifoldu*dur. Bu manifold, $E^u$'nun, türevi bire bir olan pürüzsüz bir dönüşüm altındaki bire bir görüntüsüdür; ama kendine istendiği kadar yakın bir biçimde geri dönebilir, bu yüzden kapalı bir alt küme ya da bir grafik olmak zorunda değildir.
+Her $f^k(W^u_{\mathrm{loc}}(p))$, boyutu $E^u$'nun boyutuna eşit bir $C^k$ dairedir ve her biri bir öncekini içerir. Birleşim, N4'teki gibi, $p$'nin *kararsız manifoldu*dur. Bu manifold, $E^u$'nun, türevi birebir olan pürüzsüz bir dönüşüm altındaki birebir görüntüsüdür; ama kendine istendiği kadar yakın bir biçimde geri dönebilir, bu yüzden kapalı bir alt küme ya da bir grafik olmak zorunda değildir.
 
 ## Lif büzülmeleri
 

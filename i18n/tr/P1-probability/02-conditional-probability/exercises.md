@@ -38,7 +38,7 @@ $A$ ve $B$ olaylarının $\mathbb{P}(A) = 0.3$, $\mathbb{P}(B) = 0.5$ ve $\mathb
 :::
 
 ::: exercise exr:cp-test-bayes {level=2}
-Nadir görülen bir hastalık 1000 kişiden 5'ini etkiliyor. Bir test, hastalığı olan kişilerin yüzde 98'inde hastalığı buluyor ve hastalığı olmayan kişilerin yüzde 3'ü için yanlış alarm veriyor.
+Nadir görülen bir hastalık 1000 kişiden 5'ini etkiliyor. Bir test, hastalığı olan kişilerin $\%98$'inde hastalığı buluyor ve hastalığı olmayan kişilerin $\%3$'ü için yanlış alarm veriyor.
 
 1. Testi pozitif çıkan bir kişinin hastalığa sahip olma olasılığını bulun. Bu sayılar için @fig:cp-bayes-tree içindeki ağacı çizin.
 2. Kişi aynı türden ikinci bir test yaptırıyor ve o da pozitif çıkıyor. Kişinin sağlık durumu verildiğinde iki sonucun bağımsız olduğunu varsayın. Kişinin şimdi hastalığa sahip olma olasılığını bulun.
@@ -151,7 +151,7 @@ $$P_n(r) = \frac{r}{n} \sum_{i=r+1}^{n} \frac{1}{i - 1}.$$
 
 ## Konuşalım
 
-- Bir doktor hastasına şöyle diyor: “Test yüzde 95 doğrudur, bu yüzden yüzde 95 olasılıkla hastalığınız var.” Hastaya, @fig:cp-natural-frequencies içindeki gibi sayımlarla, doktorun neyi karıştırdığını açıklayın.
+- Bir doktor hastasına şöyle diyor: “Test $\%95$ doğrudur, bu yüzden $\%95$ olasılıkla hastalığınız var.” Hastaya, @fig:cp-natural-frequencies içindeki gibi sayımlarla, doktorun neyi karıştırdığını açıklayın.
 - Bağımsızlık dünya hakkında bir olgu mudur, yoksa bir modelin özelliği midir? İnsanların sık sık bağımsız saydığı, günlük hayattan iki olayı tartışın ve gerçekten bağımsız olup olmadıklarını söyleyin.
 - @sec:cp-two-children içinde cevap, olguyu nasıl öğrendiğinize bağlıdır. Bilgiyi edinme biçiminin cevabı değiştirdiği başka bir bilmece bulun.
 - Borel ile Cantelli'nin ikinci lemması, bir maymunun 1 olasılıkla her kitabı yazacağını söyler. Bu sonuç gerçek maymunlar ya da gerçek kitaplar hakkında neden yararlı bir şey söylemez?

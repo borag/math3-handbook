@@ -17,7 +17,7 @@ $G$ bir grup olsun. Bir $F \colon \mathsf{B}G \to \mathsf{Set}$ funktörü, $G$'
 :::
 
 ::: proof
-Bir funktörün yasaları $F(1) = 1_X$ ve $F(gh) = F(g) \circ F(h)$ eşitlikleridir. Bunlar $x$ üzerine uygulandığında $1 \cdot x = x$ ve $(gh) \cdot x = g \cdot (h \cdot x)$ olur. Bunlar bir etkinin iki aksiyomudur. Her $F(g)$ bire bir örtendir ve tersi $F(g^{-1})$'dir. Bunu @prop:fnt-preserves-iso verir.
+Bir funktörün yasaları $F(1) = 1_X$ ve $F(gh) = F(g) \circ F(h)$ eşitlikleridir. Bunlar $x$ üzerine uygulandığında $1 \cdot x = x$ ve $(gh) \cdot x = g \cdot (h \cdot x)$ olur. Bunlar bir etkinin iki aksiyomudur. Her $F(g)$ birebir örtendir ve tersi $F(g^{-1})$'dir. Bunu @prop:fnt-preserves-iso verir.
 :::
 
 @fig:fnt-action, $S_3$'ün $\{1, 2, 3\}$ üzerindeki etkisini bu biçimde çiziyor. Funktör tek nesneyi üç noktalı kümeye, her elemanı da kendisi olan permütasyona gönderir.
@@ -31,7 +31,7 @@ Aynı okuma başka hedeflerle de işler.
 ::: example ex:fnt-actions (Bir gruptan çıkan funktörler)
 1. Bir $\mathsf{B}G \to \mathsf{Vect}_K$ funktörü, bir $V$ uzayı ve her $g$ için $V$'nin bir doğrusal izomorfizması olan $\rho(g)$'yi verir. Burada $\rho(gh) = \rho(g)\rho(h)$ olur. Bu, $G$'nin doğrusal bir temsilidir, yani bir $G \to \mathrm{GL}(V)$ homomorfizmasıdır. $V = K^n$ için bu bir $G \to \mathrm{GL}_n(K)$ homomorfizmasıdır.
 2. Bir $\mathsf{B}G \to \mathsf{Top}$ funktörü, $G$'nin bir uzay üzerindeki homeomorfizmalarla etkisidir. $\mathbb{Z}$'nin $\mathbb{R}$ üzerinde ötelemelerle etki etmesi buna örnektir.
-3. Bir $\mathsf{B}\mathbb{Z} \to \mathsf{Set}$ funktörü, $F(1)$ bire bir örten fonksiyonuyla belirlenir, çünkü $F(n) = F(1)^n$ olur. Yani bu, bir kümeden ve onun bir bire bir örten fonksiyonundan oluşur. Bir $\mathsf{B}(\mathbb{N}, +) \to \mathsf{Set}$ funktörü ise bir küme ve onun kendisine giden tek bir dönüşümüdür. Bu dönüşümün bire bir örten olması gerekmez.
+3. Bir $\mathsf{B}\mathbb{Z} \to \mathsf{Set}$ funktörü, $F(1)$ birebir örten fonksiyonuyla belirlenir, çünkü $F(n) = F(1)^n$ olur. Yani bu, bir kümeden ve onun bir birebir örten fonksiyonundan oluşur. Bir $\mathsf{B}(\mathbb{N}, +) \to \mathsf{Set}$ funktörü ise bir küme ve onun kendisine giden tek bir dönüşümüdür. Bu dönüşümün birebir örten olması gerekmez.
 4. Bir $\mathsf{B}G \to \mathsf{B}H$ funktörü, @ex:fnt-functors örneğinin madde 4'üne göre bir $G \to H$ homomorfizmasıdır. Bir $\mathsf{B}G \to \mathsf{Grp}$ funktörü, $G$'nin bir $N$ grubu üzerindeki otomorfizmalarla etkisidir. Bu, bir $N \rtimes G$ yarı direkt çarpımının verisidir.
 :::
 

@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cos-converse
-1. Birim eleman ile 4 numaralı köşeden ve karşısındaki yüzün merkezinden geçen eksen etrafında 120 ve 240 derecelik dönmeler. Dönmenin yönü dışında bunlar $e$, $(1\ 2\ 3)$ ve $(1\ 3\ 2)$ verir.
+1. Birim eleman ile 4 numaralı köşeden ve karşısındaki yüzün merkezinden geçen eksen etrafında 120 ve 240 derecelik dönmeler. Dönmenin yönü farkıyla bunlar $e$, $(1\ 2\ 3)$ ve $(1\ 3\ 2)$ verir.
 2. Evet: $\{e\}$, $\langle s \rangle$, $\langle r \rangle$ ve $D_4$'ün mertebeleri 1, 2, 4 ve 8'dir.
 3. $6$, $5$ ve $30$ ve kule kuralının dediği gibi $30 = 6 \cdot 5$.
 :::

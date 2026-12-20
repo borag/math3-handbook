@@ -14,7 +14,7 @@ Açılıştaki otelin her doğal sayı için bir odası var. Hangi misafir küme
 $A \approx \mathbb{N}$ ise $A$ kümesine **sayılabilir sonsuz** (countably infinite) denir. Sonlu veya sayılabilir sonsuz olan bir kümeye **sayılabilir küme** (countable set) denir.
 :::
 
-Bir $f \colon \mathbb{N} \to A$ bire bir örten fonksiyonu, $A$'nın elemanlarının her birinin bir ve yalnızca bir kez göründüğü bir $f(0), f(1), f(2), \dots$ listesidir. Yani sayılabilir sonsuz küme, elemanları bir dizi olarak listelenebilen kümedir. @ex:card-even-numbers ve @ex:card-integers örneklerinde görüldüğü gibi çift sayılar ve tam sayılar sayılabilir sonsuzdur. Bazı kitaplar “sayılabilir” sözcüğünü yalnızca sayılabilir sonsuz kümeler için kullanır, bazıları da “denumerable” der. Bu kitapta sayılabilir kümeler sonlu kümeleri de içerir.
+Bir $f \colon \mathbb{N} \to A$ birebir örten fonksiyonu, $A$'nın elemanlarının her birinin bir ve yalnızca bir kez göründüğü bir $f(0), f(1), f(2), \dots$ listesidir. Yani sayılabilir sonsuz küme, elemanları bir dizi olarak listelenebilen kümedir. @ex:card-even-numbers ve @ex:card-integers örneklerinde görüldüğü gibi çift sayılar ve tam sayılar sayılabilir sonsuzdur. Bazı kitaplar “sayılabilir” sözcüğünü yalnızca sayılabilir sonsuz kümeler için kullanır, bazıları da “denumerable” der. Bu kitapta sayılabilir kümeler sonlu kümeleri de içerir.
 
 İlk olgu, $\mathbb{N}$'nin kendisinden daha küçük büyüklükte sonsuz alt kümesi olmadığıdır.
 
@@ -25,9 +25,9 @@ $\mathbb{N}$'nin her sonsuz $S$ alt kümesi sayılabilir sonsuzdur. Dolayısıyl
 ::: proof
 $S$'nin elemanlarını artan sırayla listeleriz. İyi sıralama ilkesine (@thm:well-ordering) göre $\mathbb{N}$'nin boş olmayan her alt kümesinin bir en küçük elemanı vardır. $s \colon \mathbb{N} \to S$ fonksiyonunu özyinelemeyle tanımlayalım:
 $$ s(0) = \min S, \qquad s(k + 1) = \min \{x \in S \mid x > s(k)\} . $$
-İkinci formüldeki küme boş değildir: aksi hâlde $S \subseteq \{0, 1, \dots, s(k)\}$ olurdu ve @prop:card-subset-finite gereğince $S$ sonlu olurdu. Demek ki $s$ tanımlıdır ve her $k$ için $s(k) < s(k + 1)$ olur. Dolayısıyla $s$ kesin artandır, bu yüzden bire birdir. Tümevarımla her $k$ için $s(k) \geq k$ olur.
+İkinci formüldeki küme boş değildir: aksi hâlde $S \subseteq \{0, 1, \dots, s(k)\}$ olurdu ve @prop:card-subset-finite gereğince $S$ sonlu olurdu. Demek ki $s$ tanımlıdır ve her $k$ için $s(k) < s(k + 1)$ olur. Dolayısıyla $s$ kesin artandır, bu yüzden birebirdir. Tümevarımla her $k$ için $s(k) \geq k$ olur.
 
-$s$'nin örten olduğunu ispatlamak için $x \in S$ alalım. $s(x) \geq x$ olduğundan $s(k) \geq x$ olan bir en küçük $k$ vardır. $k = 0$ ise $s(0) = \min S \leq x$ olur, yani $s(0) = x$. $k > 0$ ise $k$'nin seçiminden $s(k - 1) < x$ olur, bu yüzden $x$, en küçük elemanı $s(k)$ olan $\{y \in S \mid y > s(k - 1)\}$ kümesindedir. Dolayısıyla $s(k) \leq x$ ve böylece $s(k) = x$ olur. Demek ki $s$ bire bir örtendir ve $S \approx \mathbb{N}$ olur.
+$s$'nin örten olduğunu ispatlamak için $x \in S$ alalım. $s(x) \geq x$ olduğundan $s(k) \geq x$ olan bir en küçük $k$ vardır. $k = 0$ ise $s(0) = \min S \leq x$ olur, yani $s(0) = x$. $k > 0$ ise $k$'nin seçiminden $s(k - 1) < x$ olur, bu yüzden $x$, en küçük elemanı $s(k)$ olan $\{y \in S \mid y > s(k - 1)\}$ kümesindedir. Dolayısıyla $s(k) \leq x$ ve böylece $s(k) = x$ olur. Demek ki $s$ birebir örtendir ve $S \approx \mathbb{N}$ olur.
 :::
 
 ::: lean lem:card-subset-nat
@@ -35,24 +35,24 @@ $s$'nin örten olduğunu ispatlamak için $x \in S$ alalım. $s(x) \geq x$ oldu�
 
 ## Sayılabilir kümeler için üç test
 
-Bir kümenin sayılabilir olduğunu ispatlamak için bire bir örten bir fonksiyona gerek yoktur. $\mathbb{N}$'ye giden bire bir bir fonksiyon yeter, elemanların tekrar edebildiği bir liste de yeter.
+Bir kümenin sayılabilir olduğunu ispatlamak için birebir örten bir fonksiyona gerek yoktur. $\mathbb{N}$'ye giden birebir bir fonksiyon yeter, elemanların tekrar edebildiği bir liste de yeter.
 
 ::: proposition prop:countable-iff-injection (Sayılabilirin üç biçimi)
 Bir $A$ kümesi için aşağıdakiler denktir.
 
 1. $A$ sayılabilirdir.
-2. Bire bir bir $f \colon A \to \mathbb{N}$ fonksiyonu vardır.
+2. Birebir bir $f \colon A \to \mathbb{N}$ fonksiyonu vardır.
 3. $A$ boştur veya örten bir $g \colon \mathbb{N} \to A$ fonksiyonu vardır.
 :::
 
 ::: proof
-(1)'den (2) çıkar. $A$ sayılabilir sonsuz ise bir $A \to \mathbb{N}$ bire bir örten fonksiyonu bire birdir. $A$ sonlu ise bir $u \colon A \to \{1, \dots, n\}$ bire bir örten fonksiyonu alalım. $\mathbb{N}$'ye giden bir fonksiyon olarak bu fonksiyon bire birdir.
+(1)'den (2) çıkar. $A$ sayılabilir sonsuz ise bir $A \to \mathbb{N}$ birebir örten fonksiyonu birebirdir. $A$ sonlu ise bir $u \colon A \to \{1, \dots, n\}$ birebir örten fonksiyonu alalım. $\mathbb{N}$'ye giden bir fonksiyon olarak bu fonksiyon birebirdir.
 
-(2)'den (1) çıkar. $f$, $A$'dan görüntüsü $f(A)$'ya, yani $\mathbb{N}$'nin bir alt kümesine giden bire bir örten bir fonksiyondur. @lem:card-subset-nat gereğince $f(A)$ sonludur veya $f(A) \approx \mathbb{N}$ olur. İlk durumda $A$ sonludur, ikinci durumda @prop:card-equinumerous-equivalence gereğince $A \approx \mathbb{N}$ olur.
+(2)'den (1) çıkar. $f$, $A$'dan görüntüsü $f(A)$'ya, yani $\mathbb{N}$'nin bir alt kümesine giden birebir örten bir fonksiyondur. @lem:card-subset-nat gereğince $f(A)$ sonludur veya $f(A) \approx \mathbb{N}$ olur. İlk durumda $A$ sonludur, ikinci durumda @prop:card-equinumerous-equivalence gereğince $A \approx \mathbb{N}$ olur.
 
-(1)'den (3) çıkar. $A$ sayılabilir sonsuz ise bir $\mathbb{N} \to A$ bire bir örten fonksiyonu örtendir. $A$ sonlu ve boş olmayan bir küme olsun ve $n \geq 1$ olmak üzere bir $h \colon \{1, \dots, n\} \to A$ bire bir örten fonksiyonu olsun. $1 \leq k \leq n$ için $g(k) = h(k)$, $k = 0$ ve $k > n$ için $g(k) = h(1)$ tanımlayalım. O zaman $g$, $h$'nin her değerini alır, yani örtendir.
+(1)'den (3) çıkar. $A$ sayılabilir sonsuz ise bir $\mathbb{N} \to A$ birebir örten fonksiyonu örtendir. $A$ sonlu ve boş olmayan bir küme olsun ve $n \geq 1$ olmak üzere bir $h \colon \{1, \dots, n\} \to A$ birebir örten fonksiyonu olsun. $1 \leq k \leq n$ için $g(k) = h(k)$, $k = 0$ ve $k > n$ için $g(k) = h(1)$ tanımlayalım. O zaman $g$, $h$'nin her değerini alır, yani örtendir.
 
-(3)'ten (2) çıkar. $A$ boş ise boş fonksiyon bire birdir. Değilse $g \colon \mathbb{N} \to A$ örten olsun. $a \in A$ için $g^{-1}(\{a\})$, $\mathbb{N}$'nin boş olmayan bir alt kümesidir, dolayısıyla @thm:well-ordering gereğince bir en küçük elemanı vardır. $f(a)$ bu en küçük eleman olsun. O zaman her $a \in A$ için $g(f(a)) = a$ olur. Yani $g$, $f$'nin bir sol tersidir ve @prop:left-inverse-injective gereğince $f$ bire birdir.
+(3)'ten (2) çıkar. $A$ boş ise boş fonksiyon birebirdir. Değilse $g \colon \mathbb{N} \to A$ örten olsun. $a \in A$ için $g^{-1}(\{a\})$, $\mathbb{N}$'nin boş olmayan bir alt kümesidir, dolayısıyla @thm:well-ordering gereğince bir en küçük elemanı vardır. $f(a)$ bu en küçük eleman olsun. O zaman her $a \in A$ için $g(f(a)) = a$ olur. Yani $g$, $f$'nin bir sol tersidir ve @prop:left-inverse-injective gereğince $f$ birebirdir.
 :::
 
 (3) biçimi liste biçimidir: $g(0), g(1), g(2), \dots$, $A$'nın elemanlarının her birinin en az bir kez göründüğü bir listedir. İspatın son adımı tekrarları kaldırır: her elemanı listedeki ilk yerinde tutar. “İlk yer” seçimi bir kuraldır, bu yüzden ispat seçim aksiyomuna ihtiyaç duymaz.
@@ -62,7 +62,7 @@ Sayılabilir bir kümenin her alt kümesi sayılabilirdir.
 :::
 
 ::: proof
-$S \subseteq A$ olsun ve $f \colon A \to \mathbb{N}$ bire bir olsun. O zaman $f$'nin $S$ ile kısıtlanışı bire birdir, dolayısıyla @prop:countable-iff-injection gereğince $S$ sayılabilirdir.
+$S \subseteq A$ olsun ve $f \colon A \to \mathbb{N}$ birebir olsun. O zaman $f$'nin $S$ ile kısıtlanışı birebirdir, dolayısıyla @prop:countable-iff-injection gereğince $S$ sayılabilirdir.
 :::
 
 ::: corollary cor:card-image-countable (Sayılabilir kümelerin görüntüleri)
@@ -84,7 +84,7 @@ Cantor eşlemesi. $(m, n)$ ikilisi koordinatları $m$ ve $n$ olan noktada durur 
 :::
 
 ::: proposition prop:card-pairing (Cantor eşlemesi)
-$\pi(m, n) = T(m + n) + n$ ile verilen $\pi \colon \mathbb{N} \times \mathbb{N} \to \mathbb{N}$ fonksiyonu bire bir örtendir. Dolayısıyla $\mathbb{N} \times \mathbb{N}$ sayılabilir sonsuzdur.
+$\pi(m, n) = T(m + n) + n$ ile verilen $\pi \colon \mathbb{N} \times \mathbb{N} \to \mathbb{N}$ fonksiyonu birebir örtendir. Dolayısıyla $\mathbb{N} \times \mathbb{N}$ sayılabilir sonsuzdur.
 :::
 
 ::: proof
@@ -92,7 +92,7 @@ $d \in \mathbb{N}$ için $B_d$, $T(d) \leq p < T(d + 1)$ koşulunu sağlayan $p$
 
 $m + n = d$ ise $0 \leq n \leq d$ olur, dolayısıyla $\pi(m, n) = T(d) + n$ sayısı $B_d$ içindedir.
 
-Bire bir: $\pi(m, n) = \pi(m', n') = p$ olsun. O zaman $p$ hem $B_{m + n}$ hem de $B_{m' + n'}$ içindedir, yani $m + n = m' + n' = d$. O zaman $n = p - T(d) = n'$ ve $m = d - n = m'$ olur.
+Birebir: $\pi(m, n) = \pi(m', n') = p$ olsun. O zaman $p$ hem $B_{m + n}$ hem de $B_{m' + n'}$ içindedir, yani $m + n = m' + n' = d$. O zaman $n = p - T(d) = n'$ ve $m = d - n = m'$ olur.
 
 Örten: $p \in \mathbb{N}$ olsun ve $B_d$ onun bloğu olsun. $n = p - T(d)$ diyelim, bu sayı $\{0, \dots, d\}$ içindedir. $m = d - n \geq 0$ olsun. O zaman $\pi(m, n) = T(d) + n = p$ olur.
 :::
@@ -137,7 +137,7 @@ $\mathbb{Q}$ kümesi sayılabilir sonsuzdur.
 :::
 
 ::: proof
-$P = \{1, 2, 3, \dots\}$ olsun. $q(a, b) = a / b$ ile verilen $q \colon \mathbb{Z} \times P \to \mathbb{Q}$ fonksiyonu örtendir, çünkü her rasyonel sayı bir tam sayının bir pozitif tam sayıya oranıdır. $\mathbb{Z} \times P$ kümesi sayılabilir sonsuzdur: @ex:card-integers içindeki $z \colon \mathbb{N} \to \mathbb{Z}$ bire bir örten fonksiyonu ile $(m, n) \mapsto (z(m), n + 1)$ fonksiyonu $\mathbb{N} \times \mathbb{N}$'den $\mathbb{Z} \times P$'ye bire bir örten bir fonksiyondur ve @prop:card-pairing gereğince $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ olur. Dolayısıyla @cor:card-image-countable gereğince $\mathbb{Q}$ sayılabilirdir. $\mathbb{N} \subseteq \mathbb{Q}$ olduğundan @prop:card-nat-infinite gereğince sonsuzdur. Sayılabilir ve sonsuz olan bir küme sayılabilir sonsuzdur.
+$P = \{1, 2, 3, \dots\}$ olsun. $q(a, b) = a / b$ ile verilen $q \colon \mathbb{Z} \times P \to \mathbb{Q}$ fonksiyonu örtendir, çünkü her rasyonel sayı bir tam sayının bir pozitif tam sayıya oranıdır. $\mathbb{Z} \times P$ kümesi sayılabilir sonsuzdur: @ex:card-integers içindeki $z \colon \mathbb{N} \to \mathbb{Z}$ birebir örten fonksiyonu ile $(m, n) \mapsto (z(m), n + 1)$ fonksiyonu $\mathbb{N} \times \mathbb{N}$'den $\mathbb{Z} \times P$'ye birebir örten bir fonksiyondur ve @prop:card-pairing gereğince $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ olur. Dolayısıyla @cor:card-image-countable gereğince $\mathbb{Q}$ sayılabilirdir. $\mathbb{N} \subseteq \mathbb{Q}$ olduğundan @prop:card-nat-infinite gereğince sonsuzdur. Sayılabilir ve sonsuz olan bir küme sayılabilir sonsuzdur.
 :::
 
 İspat her rasyonel sayıyı birçok kez listeler, çünkü $\frac12 = \frac24 = \frac36$ ve tekrarları @prop:countable-iff-injection kaldırır. @fig:rationals-grid aynı işi pozitif rasyonel sayılar için elle yapar. $a/b$ kesrini $a$ sütununa ve $b$ satırına yazar, köşegenler boyunca yürür ve en sade biçimde olmayan her kesri atlar. Liste şöyle başlar:
@@ -170,7 +170,7 @@ Her rasyonel görünür. $\frac ab$, $a, b \geq 1$ olmak üzere en sade biçimde
 Her rasyonel bir kez görünür. Bir sol çocuk olan $\frac{a}{a + b}$ 1'den küçüktür, bir sağ çocuk olan $\frac{a + b}{b}$ 1'den büyüktür ve kök 1'e eşittir. Dolayısıyla $\frac11$ yalnızca kökte görünür, 1'den küçük bir kesir yalnızca sol çocuk olarak, 1'den büyük bir kesir yalnızca sağ çocuk olarak görünür. Bir kesrin ağaçta iki yerde göründüğünü varsayalım ve bunlardan, $a + b$ en küçük olan $\frac ab$'yi alalım. Bu $\frac11$ değildir. $a < b$ diyelim. O zaman her iki yer de sol çocuktur ve ebeveynlerinin ikisi de $\frac{a}{b - a}$ taşır. İki ebeveyn farklı yerlerdir, çünkü bir yerin tek bir sol çocuğu vardır. Demek ki $\frac{a}{b - a}$ iki kez görünür ve toplamı daha küçük olan $b$'dir. Bu, $\frac ab$'nin seçimiyle çelişir. $a > b$ durumu sağ çocuklarla aynıdır.
 :::
 
-Ağacı düzey düzey okuyun: $\frac11, \frac12, \frac21, \frac13, \frac32, \frac23, \frac31, \frac14, \frac43, \frac35, \dots$ Bu, $\mathbb{N}$'den pozitif rasyonel sayılara giden bire bir örten bir fonksiyondur. Bunu hesaplamak için bir liste tutun. Kökle başlayın ve listedeki her kesir için sırayla iki çocuğunu listenin sonuna ekleyin.
+Ağacı düzey düzey okuyun: $\frac11, \frac12, \frac21, \frac13, \frac32, \frac23, \frac31, \frac14, \frac43, \frac35, \dots$ Bu, $\mathbb{N}$'den pozitif rasyonel sayılara giden birebir örten bir fonksiyondur. Bunu hesaplamak için bir liste tutun. Kökle başlayın ve listedeki her kesir için sırayla iki çocuğunu listenin sonuna ekleyin.
 
 ::: algorithm alg:calkin-wilf (Calkin-Wilf listesinin ilk n pozitif rasyonel sayısı)
 1. liste $\frac11$ olsun ve $i = 0$ olsun

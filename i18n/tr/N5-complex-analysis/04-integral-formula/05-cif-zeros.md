@@ -26,11 +26,11 @@ $a$ yakınında $f(z) = \sum_{n \ge m} a_n (z - a)^n = (z - a)^m \sum_{k \ge 0} 
 
 Örneğin $\sin z$, $0$ noktasında basit bir sıfıra sahiptir, çünkü $\sin' 0 = 1$'dir. $1 - \cos z = z^2/2 - z^4/24 + \dots$ ise mertebesi $2$ olan bir sıfıra sahiptir. $z^3 \sin z$ fonksiyonunun $0$ noktasında mertebesi $4$ olan bir sıfırı vardır, çünkü çarpımlarda mertebeler toplanır.
 
-## Ayrık sıfırlar
+## Yalıtılmış sıfırlar
 
 @prop:cif-factor içindeki yerel olgu, bir bölge üzerinde bütünsel bir olguya dönüşür.
 
-::: proposition prop:cif-zeros-isolated (Sıfırlar ayrıktır)
+::: proposition prop:cif-zeros-isolated (Sıfırlar yalıtılmıştır)
 $U$ bir bölge olsun ve $f$, $U$ üzerinde holomorf olsun ve özdeş olarak $0$ olmasın. O zaman $f$'nin her sıfırının mertebesi sonludur ve $f$'nin sıfırlarının kümesinin $U$ içinde yığılma noktası yoktur.
 :::
 

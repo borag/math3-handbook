@@ -18,7 +18,7 @@ Adı konmuş beş problem Uluslararası Matematik Olimpiyatı'ndan gelir. 2014't
 
 D12, Algoritmalar, Bölüm 7'de açgözlü algoritmaları inceler ve bunların doğruluğunu değiştirme argümanlarıyla ispatlar. Bu, @exr:cons-coins-best içindeki yöntemdir. Kitap ayrıca bir algoritmanın harcadığı zamanı sınırlamak için araçlar verir. Bu bölüm, @prop:cons-boxes içinde bu konuyu bilerek görmezden geldi.
 
-D3, Çizge Kuramı, Bölüm 9'da yönlü çizgeleri inceler ve Bölüm 10'da matris-ağaç teoremini ispatlar. Bu teoremin yönlü çizgeler için bir biçimi, $D_k$ gibi bir çizgenin Euler devrelerini sayar. Bu da @exr:cons-de-bruijn-count içindeki sayıyı verir.
+D3, Çizge Teorisi, Bölüm 9'da yönlü çizgeleri inceler ve Bölüm 10'da matris-ağaç teoremini ispatlar. Bu teoremin yönlü çizgeler için bir biçimi, $D_k$ gibi bir çizgenin Euler devrelerini sayar. Bu da @exr:cons-de-bruijn-count içindeki sayıyı verir.
 
 Sonraki bölüm oyunlara döner. Kazanma stratejisi de bir yapıdır, @prop:cons-stones içinde olduğu gibi: bir oyuncu, öbür oyuncunun her hamlesine bir karşılık kurar.
 

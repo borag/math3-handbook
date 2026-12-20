@@ -55,7 +55,7 @@ Davul, yarıçapı $a$ olan bir daire üzerine gerilmiş ve kenarından sabitlen
 $$ \Delta w = w_{rr} + \frac{1}{r} w_r + \frac{1}{r^2} w_{\theta\theta} $$
 kutupsal koordinatlarda Laplace operatörüdür ve $r = a$ için $w = 0$ olur. Tek bir $\omega$ frekansına sahip, bir $n \ge 0$ tam sayısı için $w = R(r) \cos(n\theta) \cos(\omega t)$ biçiminde titreşimler arıyoruz. O zaman dalga denklemi şuna dönüşür:
 $$ R'' + \frac{1}{r} R' + \Big( \frac{\omega^2}{c^2} - \frac{n^2}{r^2} \Big) R = 0 . $$
-$x = \omega r / c$ ile bu, $n$ mertebeli Bessel denklemidir. Çözümün merkezde sınırlı olması gerekir, bu da $Y_n$ fonksiyonunu dışarıda bırakır. Bu yüzden bir çarpana kadar $R(r) = J_n(\omega r/c)$ olur. Kenar koşulu $J_n(\omega a/c) = 0$ yalnızca şu frekanslara izin verir:
+$x = \omega r / c$ ile bu, $n$ mertebeli Bessel denklemidir. Çözümün merkezde sınırlı olması gerekir, bu da $Y_n$ fonksiyonunu dışarıda bırakır. Bu yüzden bir çarpan farkıyla $R(r) = J_n(\omega r/c)$ olur. Kenar koşulu $J_n(\omega a/c) = 0$ yalnızca şu frekanslara izin verir:
 $$ \omega_{n,k} = \frac{c}{a} \, j_{n,k} , \qquad n \ge 0 , \quad k \ge 1 . $$
 Bir telde frekanslar, en düşük frekansın $1, 2, 3, \dots$ katıdır ve sesin belirli bir perdesi vardır. Davulda ise en düşük frekansın $j_{n,k}/j_{0,1}$ katıdır, yani $1$, $1.593$, $2.136$, $2.295$, $2.653$, $2.917$ ve böyle devam eder. Bunlar tam sayı değildir. Bir davulun sesinin bir telden farklı olmasının nedeni budur. Zarın durgun kaldığı düğüm çizgileri, $l < k$ olmak üzere $r = a \, j_{n,l}/j_{n,k}$ çemberleri ve $\cos(n\theta) = 0$ olan $2n$ ışındır. @fig:frob-opening modlardan üçünü gösteriyor.
 

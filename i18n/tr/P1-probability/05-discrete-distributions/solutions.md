@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:dl-rare-events
 1. Dört sayfa uzunluğu 4 olan bir aralıktır, bu yüzden hata sayısı $\operatorname{Poisson}(2)$ dağılımına sahiptir. Hiç hata olmama olasılığı $e^{-2} \approx 0.135$, beklenen değer 2'dir.
-2. $[0, 1]$ ve $[1, 2]$ aralıkları, sondaki bir dilim dışında, ayrık dilim kümeleri kullanır. $[0, 2]$ ve $[1, 3]$ aralıkları ise $[1, 2]$ aralığının dilimlerini paylaşır. $[1, 2]$ içinde çok sayıda olay olursa iki sayım da büyük olur. Örneğin iki sayımın da 0 olma olasılığı limitte $e^{-3\lambda}$'dır, ama iki olasılığın çarpımı $e^{-4\lambda}$'dır.
+2. $[0, 1]$ ve $[1, 2]$ aralıkları, sondaki bir dilim farkıyla, ayrık dilim kümeleri kullanır. $[0, 2]$ ve $[1, 3]$ aralıkları ise $[1, 2]$ aralığının dilimlerini paylaşır. $[1, 2]$ içinde çok sayıda olay olursa iki sayım da büyük olur. Örneğin iki sayımın da 0 olma olasılığı limitte $e^{-3\lambda}$'dır, ama iki olasılığın çarpımı $e^{-4\lambda}$'dır.
 3. $200 \big(1 - e^{-0.61}(1 + 0.61)\big) \approx 25.0$. Veride böyle $22 + 3 + 1 = 26$ birlik-yılı vardır.
 :::
 

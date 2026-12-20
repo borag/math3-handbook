@@ -35,7 +35,7 @@ Köşesi olmayan tek ikili ağaç boş ağaçtır. $n \ge 1$ köşeli bir ikili 
 ::: lean prop:tree-binary-count
 :::
 
-İlk değerler $1, 1, 2, 5, 14, 42$'dir. Formülü doğrudan bir bire bir eşleme açıklar. Boş ağacı boş kelimeye, sol alt ağacı $L$ ve sağ alt ağacı $R$ olan bir ağacı $U \, w(L) \, D \, w(R)$ kelimesine götürün. $n$ köşeli bir ağaç, $n$ tane $U$ ve $n$ tane $D$ harfinden oluşan bir kelime verir ve bu kelimenin hiçbir önekinde $D$ sayısı $U$ sayısından fazla değildir. Bunlar @cor:bin-paths-below sonucundaki yollardır ve sayıları $\frac{1}{n+1}\binom{2n}{n}$'dir. Ayrıntılar için @exr:tree-dyck alıştırmasına bakın.
+İlk değerler $1, 1, 2, 5, 14, 42$'dir. Formülü doğrudan bir birebir eşleme açıklar. Boş ağacı boş kelimeye, sol alt ağacı $L$ ve sağ alt ağacı $R$ olan bir ağacı $U \, w(L) \, D \, w(R)$ kelimesine götürün. $n$ köşeli bir ağaç, $n$ tane $U$ ve $n$ tane $D$ harfinden oluşan bir kelime verir ve bu kelimenin hiçbir önekinde $D$ sayısı $U$ sayısından fazla değildir. Bunlar @cor:bin-paths-below sonucundaki yollardır ve sayıları $\frac{1}{n+1}\binom{2n}{n}$'dir. Ayrıntılar için @exr:tree-dyck alıştırmasına bakın.
 
 ## Yükseklik ve büyüklük
 

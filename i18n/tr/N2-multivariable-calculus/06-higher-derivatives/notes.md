@@ -10,9 +10,9 @@ reviewed_by: ""
 
 Euler ve Clairaut, 1740 civarında eğri aileleri ve diferansiyel formlar üzerine çalışmalarında $f_{xy} = f_{yx}$ eşitliğini kullandılar. Onların ve sonraki birçok kişinin akıl yürütmeleri, @thm:schwarz teoreminin zor kısmı olan iki limitin yer değiştirmesini kendiliğinden doğru kabul etti. Hermann Amandus Schwarz 1873'te açık bir varsayımla, yani bir karışık kısmi türevin sürekliliğiyle bir ispat verdi [@schwarz1873]. Giuseppe Peano'nun birçok eklemeyle yayına hazırladığı 1884 tarihli Genocchi analizinde Peano, @ex:hder-peano-counterexample türünden bir örnekle bir varsayımın gerekli olduğunu gösterdi [@genocchi1884].
 
-Laplace, 1780'lerde kütle çekim potansiyeli için $\Delta u = 0$ denklemini kullandı. Gauss, 1840 tarihli bir makalede bu tür potansiyellerin kuramını kurdu [@gauss1840]. Kütlelerden arınmış bir bölgede potansiyelin her kürenin üzerindeki değerlerinin ortalaması olduğunu ve orada ne maksimumu ne de minimumu bulunduğunu ispatladı. Bunlar, @exr:hder-mean-value-property alıştırmasındaki ortalama değer özelliği ve @exr:hder-maximum-principle alıştırmasındaki maksimum ilkesidir. “Harmonik fonksiyon” adı daha sonra, on dokuzuncu yüzyılda ortaya çıktı.
+Laplace, 1780'lerde kütle çekim potansiyeli için $\Delta u = 0$ denklemini kullandı. Gauss, 1840 tarihli bir makalede bu tür potansiyellerin teorisini kurdu [@gauss1840]. Kütlelerden arınmış bir bölgede potansiyelin her kürenin üzerindeki değerlerinin ortalaması olduğunu ve orada ne maksimumu ne de minimumu bulunduğunu ispatladı. Bunlar, @exr:hder-mean-value-property alıştırmasındaki ortalama değer özelliği ve @exr:hder-maximum-principle alıştırmasındaki maksimum ilkesidir. “Harmonik fonksiyon” adı daha sonra, on dokuzuncu yüzyılda ortaya çıktı.
 
-Çoklu indislerle yazım, yirminci yüzyılda kısmi diferansiyel denklemler kuramıyla birlikte yaygınlaştı. Bu yazım, $n$ değişkenli Taylor formülünü, $k$ yerine $\alpha$ konmuş tek değişkenli formüle dönüştürür.
+Çoklu indislerle yazım, yirminci yüzyılda kısmi diferansiyel denklemler teorisiyle birlikte yaygınlaştı. Bu yazım, $n$ değişkenli Taylor formülünü, $k$ yerine $\alpha$ konmuş tek değişkenli formüle dönüştürür.
 
 ## Buradan nereye
 

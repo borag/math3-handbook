@@ -12,9 +12,9 @@ $100 \times 100$ noktalı bir ızgara üzerindeki 5 noktalı ayrık Laplasyenin 
 $10 \times 10$ ızgaranın doğal sıradaki 5 noktalı matrisi, $n = 100$. (a) Matrisin 460 sıfır olmayan elemanı vardır, her biri bir nokta ile gösterilir. (b) Cholesky çarpanı $L$'nin alt üçgeninde 1009 sıfır olmayan eleman vardır. Bunlar $A$'nın alt üçgenindeki 280 eleman (siyah) ve bandı dolduran 729 yeni elemandır (renkli).
 :::
 
-C1, dolgu kavramını tanımladı ve bir bilinmeyeni yok etmenin, onun komşularını matrisin çizgesinde birleştirdiğini gösterdi. Burada bunu bir kurama ve programlara dönüştürüyoruz. Dolgu yolu teoremi, hiçbir sayı hesaplanmadan önce çarpanın sıfır olmayan elemanlarını verir. Yok etme ağacı her satırın desenini, her sütunun sayısını ve paralel işin sırasını verir. Sonra dört sıralamayı karşılaştırırız: bant sıralaması, ters Cuthill-McKee, en küçük derece ve iç içe bölme. Izgarada iç içe bölme, bir sabit çarpan dışında, herhangi bir sıralamanın verebileceği en az işi verir.
+C1, dolgu kavramını tanımladı ve bir bilinmeyeni yok etmenin, onun komşularını matrisin çizgesinde birleştirdiğini gösterdi. Burada bunu bir teoriye ve programlara dönüştürüyoruz. Dolgu yolu teoremi, hiçbir sayı hesaplanmadan önce çarpanın sıfır olmayan elemanlarını verir. Yok etme ağacı her satırın desenini, her sütunun sayısını ve paralel işin sırasını verir. Sonra dört sıralamayı karşılaştırırız: bant sıralaması, ters Cuthill-McKee, en küçük derece ve iç içe bölme. Izgarada iç içe bölme, bir sabit çarpan farkıyla, herhangi bir sıralamanın verebileceği en az işi verir.
 
-Kuram, Cholesky'nin pivotlamaya ihtiyaç duymadığı ve sıralamanın önceden seçilebildiği simetrik pozitif tanımlı matrisler içindir. Programlar `examples/C3/sparse/` içindedir.
+Teori, Cholesky'nin pivotlamaya ihtiyaç duymadığı ve sıralamanın önceden seçilebildiği simetrik pozitif tanımlı matrisler içindir. Programlar `examples/C3/sparse/` içindedir.
 
 ## Hedefler
 

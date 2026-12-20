@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lvar-floquet
-1. $n = 1$ için $M = \Phi(2\pi) = \exp \int_0^{2\pi} (1 + \cos t) \, dt = e^{2\pi} \approx 535.5$. Tek çarpan budur ve üs, $i$'nin katlarına kadar, $1$'dir.
+1. $n = 1$ için $M = \Phi(2\pi) = \exp \int_0^{2\pi} (1 + \cos t) \, dt = e^{2\pi} \approx 535.5$. Tek çarpan budur ve üs, $i$'nin katları farkıyla, $1$'dir.
 2. Hayır: $3$ çarpanı, $\lVert \mathbf{x}(kT) \rVert = 3^k \lVert \mathbf{x}(0) \rVert$ olan bir çözüm verir. Evet: @prop:lvar-floquet-solution önermesindeki $\frac12$ çarpanına ait Floquet çözümü $e^{\mu t}\mathbf{p}(t)$ biçimindedir ve $\operatorname{Re} \mu = -\frac{\ln 2}{T} < 0$ olduğundan $\mathbf{0}$'a yakınsar.
 3. Başlangıç zamanı $s$ ile monodromi matrisi $\Phi(s, 0) M \Phi(s, 0)^{-1}$ olur ve benzer matrislerin izi aynıdır.
 :::

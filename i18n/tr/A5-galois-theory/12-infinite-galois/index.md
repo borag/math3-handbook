@@ -16,7 +16,7 @@ $\overline{\mathbb{F}}_p$ cisminin 24'ün bölenleri olan $n$ için $\mathbb{F}_
 
 Bölüm önce $\overline{\mathbb{F}}_p$ cismini kurar ve otomorfizmalarını bulur. Sonra ters limitleri ve profinit grupları tanımlar; $\widehat{\mathbb{Z}}$ ve $p$-adik tam sayılar $\mathbb{Z}_p$ bunların ilk örnekleridir. Sonlu olsun olmasın her Galois genişlemesinin bir profinit Galois grubu vardır. Bu grup üzerindeki Krull topolojisi, hangi alt grupların cisimlere karşılık geldiğini belirler. Krull'un temel teoremi kapalı alt grupları ara cisimlerle eşler.
 
-$\mathbb{Q}$ üzerinde iki aile teoremi iş başında gösterir. $p$ kuvveti mertebeli birim kökler $\mathbb{Z}_p^\times$ grubunu, bütün birim kökler ise $\widehat{\mathbb{Z}}^\times$ grubunu verir. Bütün asalların karekökleri, sayılabilir sonsuz çoklukta $\mathbb{Z}/2$ kopyasının çarpımını verir. Bu grubun indeksi 2 olan sayılamaz çoklukta alt grubu vardır, ama yalnızca sayılabilir çoklukta ikinci dereceden cisim vardır. Son kısım, sayı teorisi kitaplarının incelediği mutlak Galois grubu $G_K$'yi adlandırır.
+$\mathbb{Q}$ üzerinde iki aile teoremi iş başında gösterir. $p$ kuvveti mertebeli birim kökler $\mathbb{Z}_p^\times$ grubunu, bütün birim kökler ise $\widehat{\mathbb{Z}}^\times$ grubunu verir. Bütün asalların karekökleri, sayılabilir sonsuz çoklukta $\mathbb{Z}/2$ kopyasının çarpımını verir. Bu grubun indeksi 2 olan sayılamaz çoklukta alt grubu vardır, ama yalnızca sayılabilir çoklukta kuadratik cisim vardır. Son kısım, sayı teorisi kitaplarının incelediği mutlak Galois grubu $G_K$'yi adlandırır.
 
 ## Hedefler
 

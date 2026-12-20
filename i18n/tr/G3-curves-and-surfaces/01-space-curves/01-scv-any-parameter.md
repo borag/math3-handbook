@@ -26,7 +26,7 @@ $$ \kappa = \frac{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVer
 ::: proof
 $\boldsymbol{\gamma}' = v\mathbf{T}$ olduğundan, çarpım kuralı ve @eq:scv-frenet-t şunu verir:
 $$ \boldsymbol{\gamma}'' = v'\mathbf{T} + v\mathbf{T}' = v'\mathbf{T} + v^2\kappa\mathbf{N} . $$
-Böylece $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = vv'\,\mathbf{T} \times \mathbf{T} + v^3\kappa\,\mathbf{T} \times \mathbf{N} = v^3\kappa\mathbf{B}$ olur, çünkü $\mathbf{T} \times \mathbf{T} = \mathbf{0}$. Bu vektör ancak ve ancak $\kappa = 0$ ise $\mathbf{0}$'dır. Aksi halde uzunluğu $v^3\kappa$, doğrultusu $\mathbf{B}$'dir. Bu, $\kappa$'yı, $\mathbf{B}$'yi ve $\mathbf{N} = \mathbf{B} \times \mathbf{T}$'yi verir, çünkü $\mathbf{T}, \mathbf{N}, \mathbf{B}$ pozitif yönlü bir ortonormal tabandır. Bir kez daha türev alır ve yine @eq:scv-frenet-t eşitliğini kullanırız:
+Böylece $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = vv'\,\mathbf{T} \times \mathbf{T} + v^3\kappa\,\mathbf{T} \times \mathbf{N} = v^3\kappa\mathbf{B}$ olur, çünkü $\mathbf{T} \times \mathbf{T} = \mathbf{0}$. Bu vektör ancak ve ancak $\kappa = 0$ ise $\mathbf{0}$'dır. Aksi halde uzunluğu $v^3\kappa$, yönü $\mathbf{B}$'dir. Bu, $\kappa$'yı, $\mathbf{B}$'yi ve $\mathbf{N} = \mathbf{B} \times \mathbf{T}$'yi verir, çünkü $\mathbf{T}, \mathbf{N}, \mathbf{B}$ pozitif yönlü bir ortonormal tabandır. Bir kez daha türev alır ve yine @eq:scv-frenet-t eşitliğini kullanırız:
 $$ \boldsymbol{\gamma}''' = (v'' - v^3\kappa^2)\mathbf{T} + \big(v v'\kappa + (v^2\kappa)'\big)\mathbf{N} + v^3\kappa\tau\,\mathbf{B} . $$
 Sütunları $\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}'''$ olan determinant, $(\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'') \cdot \boldsymbol{\gamma}'''$ karma çarpımıdır (@prop:triple-product). $\boldsymbol{\gamma}'''$'nün yalnızca $\mathbf{B}$ bileşeni katkı verir ve çarpım $v^3\kappa \cdot v^3\kappa\tau = v^6\kappa^2\tau$ olur. $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = v^6\kappa^2$ ile bölmek $\tau$'yu verir.
 :::
@@ -99,6 +99,6 @@ Bu yüzden bu bölümde çatıyla ilgili her teorem $\kappa > 0$ varsayar. $\kap
 
 ::: check chk:scv-any-parameter
 1. $(2\cos t, 2\sin t, t)$ helisinin $\kappa$ ve $\tau$ değerlerini @thm:scv-any-parameter ile bulun ve @ex:cur-helix-frenet ile karşılaştırın.
-2. Eğri iki kat hızla dolaşıldığında, $t \mapsto \boldsymbol{\gamma}(2t)$, $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}''$ neden doğrultusunu korur ama uzunluğunu korumaz?
+2. Eğri iki kat hızla dolaşıldığında, $t \mapsto \boldsymbol{\gamma}(2t)$, $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}''$ neden yönünü korur ama uzunluğunu korumaz?
 3. $(\cos t, \sin t, \cos 2t)$ eğrisi $x^2 + y^2 = 1$ silindiri üzerindedir. Burulmasını $t = \pi/4$ noktasında bulun.
 :::

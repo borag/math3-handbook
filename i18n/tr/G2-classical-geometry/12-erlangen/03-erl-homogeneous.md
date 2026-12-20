@@ -17,13 +17,13 @@ Demek ki bir Klein geometrisi, şekillerine bir ad verilmiş bir homojen uzaydı
 ::: theorem thm:erl-homogeneous (Homojen uzay bir yan kümeler kümesidir)
 $G$, $X$ üzerinde geçişli etki etsin, $x$, $X$ içinde olsun ve $H = G_x$ onun sabitleyeni olsun (@def:act-stabilizer).
 
-1. $\varphi : G / H \to X$, $\varphi(g H) = g \cdot x$ dönüşümü bire bir örtendir ve her $g$ ile $g'$ için $\varphi(g' \cdot g H) = g' \cdot \varphi(g H)$ olur.
+1. $\varphi : G / H \to X$, $\varphi(g H) = g \cdot x$ dönüşümü birebir örtendir ve her $g$ ile $g'$ için $\varphi(g' \cdot g H) = g' \cdot \varphi(g H)$ olur.
 2. $G$ içindeki her $g$ için $g \cdot x$ noktasının sabitleyeni $g H g^{-1}$'dir.
 3. $G$'nin her $K$ alt grubu için $G$'nin $G / K$ üzerindeki etkisi geçişlidir ve $K$ yan kümesinin sabitleyeni $K$'dir.
 :::
 
 ::: proof
-1. @thm:act-orbit-stabilizer gereğince $\varphi$ iyi tanımlıdır ve $x$'in yörüngesi üzerine bire bir örtendir; etki geçişli olduğundan bu yörünge $X$'tir. Ayrıca $\varphi(g' g H) = (g' g) \cdot x = g' \cdot (g \cdot x)$ olur.
+1. @thm:act-orbit-stabilizer gereğince $\varphi$ iyi tanımlıdır ve $x$'in yörüngesi üzerine birebir örtendir; etki geçişli olduğundan bu yörünge $X$'tir. Ayrıca $\varphi(g' g H) = (g' g) \cdot x = g' \cdot (g \cdot x)$ olur.
 2. Bir $k$ elemanı ancak ve ancak $g^{-1} k g$, $x$'i sabit tutuyorsa, yani $k$, $g H g^{-1}$ içindeyse $g \cdot x$'i sabit tutar.
 3. $g K$ yan kümesi $g \cdot K$'dir, bu yüzden $K$'nin yörüngesi $G / K$'nin tamamıdır. Ayrıca $g K = K$ ancak ve ancak $g$, $K$ içindeyse doğrudur.
 :::
@@ -36,7 +36,7 @@ Madde 2 gereğince bütün noktaların sabitleyenleri eşleniktir, bu yüzden te
 3. @lem:hyb-transitive gereğince, aynı $\operatorname{diag}(Q, 1)$ blok matrisleriyle $\mathbf{H}^2 = \mathrm{O}^+(2,1) / \mathrm{O}(2)$ olur.
 :::
 
-Üç sabitleyen de aynı $\mathrm{O}(2)$ grubudur ve taban noktasındaki doğrultular üzerinde aynı biçimde etki eder. Taban noktasının yakınındaki bir gözlemci, noktayı sabit tutan hareketlerle üç düzlemi birbirinden ayıramaz. Fark, noktayı yerinden oynatan hareketlerdedir: düzlemin ötelemeleri değişmelidir, ama kürenin iki eksen etrafındaki dönmeleri değişmeli değildir. @fig:erl-homogeneous içindeki resim sabitleyeni iş başında gösterir.
+Üç sabitleyen de aynı $\mathrm{O}(2)$ grubudur ve taban noktasındaki yönler üzerinde aynı biçimde etki eder. Taban noktasının yakınındaki bir gözlemci, noktayı sabit tutan hareketlerle üç düzlemi birbirinden ayıramaz. Fark, noktayı yerinden oynatan hareketlerdedir: düzlemin ötelemeleri değişmelidir, ama kürenin iki eksen etrafındaki dönmeleri değişmeli değildir. @fig:erl-homogeneous içindeki resim sabitleyeni iş başında gösterir.
 
 ::: figure fig:erl-homogeneous {fig=g2-erl-homogeneous width=1.0}
 $o$ taban noktasının $\mathrm{E}^2$ içinde, $S^2$ üzerinde ve $\mathbf{H}^2$ içinde (Klein modelinde çizilmiş) $\mathrm{O}(2)$ sabitleyeni. Bir $y$ noktasını $o$'ya $d(o, y) = 0.8$ uzaklıktaki noktaların çemberi boyunca hareket ettirir ve $o$'dan başka hiçbir noktayı sabit tutmaz.

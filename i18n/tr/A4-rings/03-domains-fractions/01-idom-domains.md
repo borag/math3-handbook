@@ -39,7 +39,7 @@ $R$, $1 \neq 0$ olan bir değişmeli halka olsun. O zaman $R$ ancak ve ancak $R$
 $R$ bir tamlık bölgesi olsun ve $c \neq 0$ için $ac = bc$ olsun. O zaman $(a - b)c = 0$ olur, dolayısıyla $a - b = 0$ ve $a = b$. Tersine, sadeleştirme geçerli olsun ve $a \neq 0$ için $ab = 0$ olsun. O zaman $ba = 0 \cdot a$ olur ve $a$'nın sadeleştirilmesi $b = 0$ verir.
 :::
 
-Başka bir deyişle $R$, ancak ve ancak her $c \neq 0$ için $R$'den $R$'ye giden $x \mapsto cx$ dönüşümü bire bir ise bir tamlık bölgesidir. @fig:idom-cancellation içindeki resim bu dönüşümü $c = 3$ için $\mathbb{Z}/6$ ve $\mathbb{Z}/7$ içinde gösterir.
+Başka bir deyişle $R$, ancak ve ancak her $c \neq 0$ için $R$'den $R$'ye giden $x \mapsto cx$ dönüşümü birebir ise bir tamlık bölgesidir. @fig:idom-cancellation içindeki resim bu dönüşümü $c = 3$ için $\mathbb{Z}/6$ ve $\mathbb{Z}/7$ içinde gösterir.
 
 ::: figure fig:idom-cancellation {fig=a4-idom-cancellation width=0.85}
 Üst satırdan alt satıra giden $x \mapsto 3x$ dönüşümü. Solda: $\mathbb{Z}/6$ içinde dönüşüm üçe birdir. $1$, $3$ ve $5$'ten çıkan oklar hep $3$'te biter, bu yüzden $3$ çarpanı sadeleştirilemez ve alttaki dört elemana ok gelmez. Sağda: $\mathbb{Z}/7$ içinde dönüşüm bir permütasyondur.
@@ -60,7 +60,7 @@ Her sonlu tamlık bölgesi bir cisimdir.
 :::
 
 ::: proof
-$R$ sonlu bir tamlık bölgesi olsun ve $R$ içinde $a \neq 0$ olsun. $R$'den $R$'ye giden $x \mapsto ax$ dönüşümü @prop:idom-cancellation gereğince bire birdir. Sonlu bir kümeden kendisine giden bire bir bir dönüşüm örtendir. Dolayısıyla $ax = 1$ olan bir $x$ vardır ve $R$ değişmeli olduğu için $xa = 1$ de olur. Böylece sıfırdan farklı her eleman tersinirdir ve $R$ bir cisimdir.
+$R$ sonlu bir tamlık bölgesi olsun ve $R$ içinde $a \neq 0$ olsun. $R$'den $R$'ye giden $x \mapsto ax$ dönüşümü @prop:idom-cancellation gereğince birebirdir. Sonlu bir kümeden kendisine giden birebir bir dönüşüm örtendir. Dolayısıyla $ax = 1$ olan bir $x$ vardır ve $R$ değişmeli olduğu için $xa = 1$ de olur. Böylece sıfırdan farklı her eleman tersinirdir ve $R$ bir cisimdir.
 :::
 
 Bu, Bölüm 1'deki @exr:rng-finite-domain alıştırmasıdır. İspat tersi bulmaz: yalnızca tersin var olduğunu gösterir. @fig:idom-cancellation içindeki $x \mapsto 3x$ dönüşümü $\mathbb{Z}/7$ içinde $x = 5$ için $1$'e ulaşır, yani $3^{-1} = 5$. “Sonlu” sözcüğü gereklidir: $\mathbb{Z}$ ve $F[x]$ cisim olmayan sonsuz tamlık bölgeleridir.

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 P1, bir sayım tablosunun [[chi-squared-statistic|ki-kare istatistiğini]] (@def:sim-chi-squared) bir simülasyonu kontrol etmek için kullandı ve Pearson'ın limit dağılımını ispatsız verdi. Bu kısım onu Wilks teoreminden türetir, sonra kestirilen parametreleri ve iki faktörlü tabloları ele alır.
 
-$n$ değer, $p_1, \ldots, p_k$ olasılıklarıyla birbirinden bağımsız olarak $k$ hücreye düşsün ve $O_i$, $i$ hücresinin sayımı olsun. Sayım vektörü multinom dağılıma sahiptir ve log-olabilirliği bir sabite kadar $\sum_i O_i \ln p_i$'dir. Kısıtsız en çok olabilirlik kestirimi $\hat p_i = \frac{O_i}{n}$'dir.
+$n$ değer, $p_1, \ldots, p_k$ olasılıklarıyla birbirinden bağımsız olarak $k$ hücreye düşsün ve $O_i$, $i$ hücresinin sayımı olsun. Sayım vektörü multinom dağılıma sahiptir ve log-olabilirliği bir sabit farkıyla $\sum_i O_i \ln p_i$'dir. Kısıtsız en çok olabilirlik kestirimi $\hat p_i = \frac{O_i}{n}$'dir.
 
 ## Sabit bir dağılım
 

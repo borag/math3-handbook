@@ -25,7 +25,7 @@ Gerçek $g_2$ ve $g_3$ için gerçek noktaları çizebiliriz. @fig:ell-cubic iç
 :::
 
 ::: proposition prop:ell-torus-curve (Tor bir eğridir)
-$E$, $\Lambda$ kafesinin $g_2, g_3$ değişmezlerine sahip eliptik eğrisi olsun. Şu dönüşüm $\mathbb{C}/\Lambda$ üzerinde iyi tanımlıdır ve $\mathbb{C}/\Lambda$ kümesinden $E$ üzerine bire bir örten bir dönüşümdür:
+$E$, $\Lambda$ kafesinin $g_2, g_3$ değişmezlerine sahip eliptik eğrisi olsun. Şu dönüşüm $\mathbb{C}/\Lambda$ üzerinde iyi tanımlıdır ve $\mathbb{C}/\Lambda$ kümesinden $E$ üzerine birebir örten bir dönüşümdür:
 $$ \Phi(z) = (\wp(z), \wp'(z)) \quad (z \notin \Lambda), \qquad \Phi(0) = O $$ {#eq:ell-phi}
 :::
 
@@ -34,7 +34,7 @@ Dönüşüm iyi tanımlıdır, çünkü $\wp$ ve $\wp'$ eliptiktir. Değerleri @
 
 Örten: $(x, y) \in E$ olsun. $\wp - x$ fonksiyonunun mertebesi $2$'dir, bu yüzden @thm:ell-zeros-poles gereğince bir $z$ sıfırı vardır. $\wp$ çift olduğundan $-z$ de bir sıfırdır. Şimdi $\wp'(z)^2 = 4x^3 - g_2 x - g_3 = y^2$, dolayısıyla $y = \wp'(z)$ ya da $y = -\wp'(z) = \wp'(-z)$ olur. Yani $(x, y) = \Phi(z)$ ya da $(x, y) = \Phi(-z)$.
 
-Bire bir: $O$'ya yalnızca kafes noktaları gider. $z, w \notin \Lambda$ için $\Phi(z) = \Phi(w)$ olsun. O zaman $z$ ve $w$, $\wp - \wp(z)$ fonksiyonunun sıfırlarıdır. Bu fonksiyonun mertebesi $2$'dir ve sıfırları $z$ ile $-z$'dir, dolayısıyla $w \equiv z$ ya da $w \equiv -z$ olur. İkinci durumda $\wp'(z) = \wp'(w) = \wp'(-z) = -\wp'(z)$ olur, yani $\wp'(z) = 0$ ve @prop:ell-distinct-roots gereğince $z$ bir yarım periyottur. O zaman $-z \equiv z$ olur ve yine $w \equiv z$ bulunur.
+Birebir: $O$'ya yalnızca kafes noktaları gider. $z, w \notin \Lambda$ için $\Phi(z) = \Phi(w)$ olsun. O zaman $z$ ve $w$, $\wp - \wp(z)$ fonksiyonunun sıfırlarıdır. Bu fonksiyonun mertebesi $2$'dir ve sıfırları $z$ ile $-z$'dir, dolayısıyla $w \equiv z$ ya da $w \equiv -z$ olur. İkinci durumda $\wp'(z) = \wp'(w) = \wp'(-z) = -\wp'(z)$ olur, yani $\wp'(z) = 0$ ve @prop:ell-distinct-roots gereğince $z$ bir yarım periyottur. O zaman $-z \equiv z$ olur ve yine $w \equiv z$ bulunur.
 :::
 
 $\omega_1 > 0$ ve $\omega_2 \in i\mathbb{R}$ olan dikdörtgen bir kafes için @fig:ell-wp-real içindeki resim, gerçek noktaların nereden geldiğini gösteriyor. Gerçek eksende $\wp$, $[e_1, \infty)$ içindeki değerleri alır ve $\Phi$, $\mathbb{R}/\mathbb{Z}\omega_1$ çemberini dal üzerine götürür. $\frac{\omega_2}{2} + \mathbb{R}$ doğrusu üzerinde $\wp$, $[e_3, e_2]$ içindeki değerleri alır ve $\Phi$ bu ikinci çemberi oval üzerine götürür. Böylece eğrinin iki gerçek parçası, @fig:ell-torus içindeki resimde görülen çemberlerden ikisidir.
@@ -78,7 +78,7 @@ Bazı durumlar dikkat ister. $P = Q$ ise doğru $P$ noktasındaki teğettir. $Q$
 $$ \Phi(z + w) = \Phi(z) + \Phi(w) . $$ {#eq:ell-group-law}
 Yani kiriş çizimi $E$'yi bir değişmeli grup yapar ve $\Phi$ bir grup izomorfizmasıdır. Birleşme özelliği, doğrudan cebirsel bir ispatın zor kısmıdır. Burada bu özellik, $\mathbb{C}$ içindeki birleşme özelliğinden gelir. @exr:ell-group-law alıştırması bir durum için cebirsel ispatı istiyor.
 
-Kiriş çiziminin formülleri yalnızca cisim işlemlerini kullanır. Bu yüzden bir $K$ cisminde $g_2$ ve $g_3$ için, koordinatları $K$ içinde olan $E$ noktaları bir alt grup oluşturur. $K = \mathbb{Q}$ için bu grup, sayılar kuramının büyük bir bölümünün konusudur. $y = 0$ olan noktalar $\Phi(\frac{\omega_1}{2})$, $\Phi(\frac{\omega_1 + \omega_2}{2})$, $\Phi(\frac{\omega_2}{2})$ olan üç noktadır ve grupta mertebeleri $2$'dir.
+Kiriş çiziminin formülleri yalnızca cisim işlemlerini kullanır. Bu yüzden bir $K$ cisminde $g_2$ ve $g_3$ için, koordinatları $K$ içinde olan $E$ noktaları bir alt grup oluşturur. $K = \mathbb{Q}$ için bu grup, sayı teorisinin büyük bir bölümünün konusudur. $y = 0$ olan noktalar $\Phi(\frac{\omega_1}{2})$, $\Phi(\frac{\omega_1 + \omega_2}{2})$, $\Phi(\frac{\omega_2}{2})$ olan üç noktadır ve grupta mertebeleri $2$'dir.
 
 ::: check chk:ell-curves
 @fig:ell-addition içindeki $y^2 = 4x^3 - 4x + 4$ eğrisi üzerinde: (a) $g_2^3 - 27 g_3^2 \ne 0$ olduğunu kontrol edin; (b) $P = (0, 2)$ ve $Q = (1, 2)$ noktalarını toplamak için kiriş çizimini kullanın; (c) koordinatları gerçek olan ve $P + P = O$ sağlayan $P \ne O$ noktalarını bulun.

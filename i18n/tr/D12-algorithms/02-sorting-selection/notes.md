@@ -12,7 +12,7 @@ J. W. J. Williams yığın sıralamasını 1964'te yayımladı [@williams1964]. 
 
 ## Buradan nereye
 
-Bölüm 3, medyanların medyanının indirgeme bağıntısını ve eşit olmayan parçalı başka indirgeme bağıntılarını çözer. Bölüm 4, bu bölümdeki yığını daha çok işlemi olan bir öncelik kuyruğu hâline getirir. Bölüm 8, sıralı girdi üzerinde çalışan dinamik programlamaları kullanır. Bölüm 10, bir dizginin soneklerini taban sıralamasıyla sıralar.
+Bölüm 3, ortancaların ortancasının indirgeme bağıntısını ve eşit olmayan parçalı başka indirgeme bağıntılarını çözer. Bölüm 4, bu bölümdeki yığını daha çok işlemi olan bir öncelik kuyruğu hâline getirir. Bölüm 8, sıralı girdi üzerinde çalışan dinamik programlamaları kullanır. Bölüm 10, bir dizginin soneklerini taban sıralamasıyla sıralar.
 
 ## Başka kitaplar
 

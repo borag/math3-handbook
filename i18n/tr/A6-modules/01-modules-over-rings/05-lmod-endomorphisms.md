@@ -58,7 +58,7 @@ $R^{\mathrm{op}} \to \operatorname{End}_R({}_R R)$, $a \mapsto \rho_a$ ($\rho_a(
 :::
 
 ::: proof
-Yukarıdaki paragraf dönüşümün örten olduğunu gösterir. $\rho_a(1) = a$ olduğundan dönüşüm bire birdir. Dönüşüm toplamsaldır ve $\rho_{a * b} = \rho_{ba} = \rho_a\rho_b$ olduğundan $R^{\mathrm{op}}$ halkasından giden bir halka homomorfizmasıdır.
+Yukarıdaki paragraf dönüşümün örten olduğunu gösterir. $\rho_a(1) = a$ olduğundan dönüşüm birebirdir. Dönüşüm toplamsaldır ve $\rho_{a * b} = \rho_{ba} = \rho_a\rho_b$ olduğundan $R^{\mathrm{op}}$ halkasından giden bir halka homomorfizmasıdır.
 :::
 
 ::: figure fig:lmod-endomorphism {fig=a6-lmod-endomorphism width=0.9}
@@ -86,7 +86,7 @@ $M$ bir sol $R$-modülü olsun.
 
 1. $e \in \operatorname{End}_R(M)$ idempotent ise $M = eM \oplus (1 - e)M$ olur ve $(1 - e)M = \ker e$'dir.
 2. $M = N \oplus K$ ise $K$ boyunca $N$ üzerine izdüşüm olan $e$, $\operatorname{End}_R(M)$ içinde $eM = N$ ve $\ker e = K$ olan bir idempotenttir.
-3. Bu iki yapı birbirinin tersidir. Yani $M = N \oplus K$ ayrışımları, $\operatorname{End}_R(M)$'nin idempotentleriyle bire bir karşılık gelir.
+3. Bu iki yapı birbirinin tersidir. Yani $M = N \oplus K$ ayrışımları, $\operatorname{End}_R(M)$'nin idempotentleriyle birebir karşılık gelir.
 :::
 
 ::: proof
@@ -106,7 +106,7 @@ $R = k$ üzerinde her alt uzay bir direkt toplam terimidir ve çok sayıda idemp
 2. $N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ nilpotent matrisinin $k[x]$-modülünün komütantı $\{aI + bN\}$'dir. İdempotentleri $(aI + bN)^2 = a^2I + 2abN = aI + bN$ koşulunu sağlar, dolayısıyla $a \in \{0, 1\}$ ve $b = 0$ olur. @sec:lmod-concrete içinde üç alt modülünden görüldüğü gibi, modülün $0$ ve kendisi dışında toplam terimi yoktur.
 :::
 
-Sıfır olmayan ve $0$ ile kendisi dışında direkt toplam terimi bulunmayan bir modüle ayrışmaz denir. Bölüm 9, sonlu uzunluklu her modülün ayrışmaz modüllerin direkt toplamı olduğunu ve toplam terimlerinin izomorfizmaya ve sıraya kadar tek olduğunu gösterir (Krull-Schmidt teoremi). İspatı @thm:lmod-summands-idempotents teoremine dayanır.
+Sıfır olmayan ve $0$ ile kendisi dışında direkt toplam terimi bulunmayan bir modüle ayrışmaz denir. Bölüm 9, sonlu uzunluklu her modülün ayrışmaz modüllerin direkt toplamı olduğunu ve toplam terimlerinin izomorfizma ve sıra farkıyla tek olduğunu gösterir (Krull-Schmidt teoremi). İspatı @thm:lmod-summands-idempotents teoremine dayanır.
 
 ## Komütant
 

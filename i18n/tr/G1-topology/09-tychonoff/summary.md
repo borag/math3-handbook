@@ -11,7 +11,7 @@ reviewed_by: ""
 - İspat seçim aksiyomunu iki kez kullanır: ultrafiltre lemmasında ve limitlerin seçiminde. Alexander'ın alt taban lemması ikinci bir ispat verir (@thm:tych-alexander) ve Kelley teoremi, Tychonoff teoreminin seçim aksiyomunu gerektirdiğini gösterir (@thm:tych-kelley).
 - $\{ 0, 1 \}^J$ Cantor küpleri kompakt Hausdorff uzaylarıdır ve $\{ 0, 1 \}^{\mathbb{N}}$, Cantor kümesine homeomorftur (@def:tych-cantor-cube, @thm:tych-cantor-cube). $[0, 1]^{\mathbb{N}}$ küpü Hilbert küpüne homeomorftur.
 - Bir çizgenin her sonlu alt çizgesinin bir $k$-boyaması varsa çizgenin de vardır (@thm:tych-de-bruijn-erdos). Önerme mantığının kompaktlık teoremi de aynı biçimde çıkar.
-- Her tam regüler $X$ uzayının, homeomorfizmaya kadar tek olan bir $\beta X$ Stone-Čech kompaktlaştırması vardır ve kompakt Hausdorff bir uzaya giden her dönüşüm $\beta X$ uzayına genişler (@def:tych-stone-cech, @thm:tych-stone-cech). $\beta \mathbb{N}$ uzayı, $\mathbb{N}$ üzerindeki ultrafiltrelerin uzayıdır (@thm:tych-beta-n).
+- Her tam regüler $X$ uzayının, homeomorfizma farkıyla tek olan bir $\beta X$ Stone-Čech kompaktlaştırması vardır ve kompakt Hausdorff bir uzaya giden her dönüşüm $\beta X$ uzayına genişler (@def:tych-stone-cech, @thm:tych-stone-cech). $\beta \mathbb{N}$ uzayı, $\mathbb{N}$ üzerindeki ultrafiltrelerin uzayıdır (@thm:tych-beta-n).
 
 ## Semboller
 

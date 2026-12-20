@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Girolamo Saccheri 1733'te dar açı durumunu inceledi ve onu çürüttüğüne inandı [@saccheri1733]. Nikolai Lobaçevski 1829'dan başlayarak çok sayıda paraleli olan bir geometri yayımladı; 1840 tarihli Almanca özeti @thm:hyb-angle-of-parallelism teoremindeki paralellik açısını verir [@lobachevsky1840]. János Bolyai aynı geometriyi buldu ve 1832'de babasının bir kitabına ek olarak bastırdı [@bolyai1832]. İkisinin de bir modeli yoktu, bu yüzden geometrinin çelişkisiz olduğunu hiçbiri gösteremedi.
 
-Felix Klein 1871'de diskin projektif modelini kurdu [@klein1871]. Bu model, geometrinin Öklid geometrisi kadar çelişkisiz olduğunu gösterir. Wilhelm Killing 1880'de hiperboloit üzerindeki noktalarla hesap yaptı [@killing1880]. Henri Poincaré 1881'de kuadratik formları incelemek için hiperboloiti ve Lorentz grubunu kullandı [@poincare1881]. Hermann Minkowski, 1908 tarihli konuşmasında formu fizikte yerine oturttu [@minkowski1909]. William Reynolds 1993'te öğrenciler için modelin kısa bir anlatımını yazdı [@reynolds1993]. İspatlarımız onun planını izler.
+Felix Klein 1871'de diskin projektif modelini kurdu [@klein1871]. Bu model, geometrinin Öklid geometrisi kadar çelişkisiz olduğunu gösterir. Wilhelm Killing 1880'de hiperboloit üzerindeki noktalarla hesap yaptı [@killing1880]. Henri Poincaré 1881'de kuadratik formları incelemek için hiperboloidi ve Lorentz grubunu kullandı [@poincare1881]. Hermann Minkowski, 1908 tarihli konuşmasında formu fizikte yerine oturttu [@minkowski1909]. William Reynolds 1993'te öğrenciler için modelin kısa bir anlatımını yazdı [@reynolds1993]. İspatlarımız onun planını izler.
 
 ## Buradan nereye
 

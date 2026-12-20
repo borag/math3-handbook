@@ -10,7 +10,7 @@ Bu kısım, bölümün açılışındaki sayılara geri döner. Bu sayıların k
 
 ## Kalıtsal yazım
 
-Bir $b \ge 2$ doğal sayısı sabitleyin. $n$ sayısını *kalıtsal $b$ tabanlı yazımla* yazmak için, önce onu $b$ tabanında $n = b^{e_1} \cdot d_1 + \dots + b^{e_k} \cdot d_k$ biçiminde yazın; burada $e_1 > \dots > e_k$ olur ve $d_i$ rakamları $0 < d_i < b$ koşulunu sağlar. Sonra her $e_i$ üssünü de aynı biçimde kalıtsal $b$ tabanlı yazımla yazın. Üsler $n$'den küçüktür, çünkü $e < b^e \le n$, bu yüzden süreç biter. Örneğin 2 tabanında,
+Bir $b \ge 2$ doğal sayısı sabitleyin. $n$ sayısını *kalıtsal $b$ tabanlı yazımla* yazmak için, önce onu $b$ tabanında $n = b^{e_1} \cdot d_1 + \dots + b^{e_k} \cdot d_k$ biçiminde yazın; burada $e_1 > \dots > e_k$ olur ve $d_i$ basamakları $0 < d_i < b$ koşulunu sağlar. Sonra her $e_i$ üssünü de aynı biçimde kalıtsal $b$ tabanlı yazımla yazın. Üsler $n$'den küçüktür, çünkü $e < b^e \le n$, bu yüzden süreç biter. Örneğin 2 tabanında,
 
 $$
 35 = 2^5 + 2 + 1 = 2^{2^2 + 1} + 2 + 1 .
@@ -42,8 +42,8 @@ $b \ge 2$ olsun.
 :::
 
 ::: proof
-1. $n$ üzerinde güçlü tümevarım kullanırız. $n$'nin $b$ tabanlı yazımı, @def:oar-normal-form anlamında $b$ tabanlı normal biçimidir ve @prop:oar-normal-compare ispatı her $b \ge 2$ tabanında işler. Bu yüzden ancak ve ancak $m$ ve $n$'nin yazımları o önermenin iki durumundan birini sağlıyorsa $m < n$ olur. Tümevarım hipotezi gereğince $o_b$ ve $B_b$, $n$'den küçük olan üslerin sırasını korur. Bu yüzden $m$ ve $n$'nin @eq:oar-bump biçimleri, $\omega$ tabanında ve $b + 1$ tabanında aynı durumu sağlar. Rakamları $b < b + 1 < \omega$ değerlerinin altında olduğu için bu biçimler normal biçimlerdir ve @prop:oar-normal-compare iddiayı verir.
-2. Madde 1 gereğince @eq:oar-bump içindeki $B_b(e_i)$ üsleri kesin azalır ve $d_i$ rakamları $b + 1$'in altındadır. Bu yüzden toplam, $B_b(n)$'nin $(b + 1)$ tabanlı normal biçimidir. $n$ üzerinde tümevarımla, her $B_b(e_i)$ üssünün yazımı, $e_i$'nin yazımında $b$ yerine $b + 1$ konularak elde edilir. Tabanları $\omega$ olarak okumak $o_{b + 1}(B_b(n)) = o_b(n)$ verir.
+1. $n$ üzerinde güçlü tümevarım kullanırız. $n$'nin $b$ tabanlı yazımı, @def:oar-normal-form anlamında $b$ tabanlı normal biçimidir ve @prop:oar-normal-compare ispatı her $b \ge 2$ tabanında işler. Bu yüzden ancak ve ancak $m$ ve $n$'nin yazımları o önermenin iki durumundan birini sağlıyorsa $m < n$ olur. Tümevarım hipotezi gereğince $o_b$ ve $B_b$, $n$'den küçük olan üslerin sırasını korur. Bu yüzden $m$ ve $n$'nin @eq:oar-bump biçimleri, $\omega$ tabanında ve $b + 1$ tabanında aynı durumu sağlar. Basamakları $b < b + 1 < \omega$ değerlerinin altında olduğu için bu biçimler normal biçimlerdir ve @prop:oar-normal-compare iddiayı verir.
+2. Madde 1 gereğince @eq:oar-bump içindeki $B_b(e_i)$ üsleri kesin azalır ve $d_i$ basamakları $b + 1$'in altındadır. Bu yüzden toplam, $B_b(n)$'nin $(b + 1)$ tabanlı normal biçimidir. $n$ üzerinde tümevarımla, her $B_b(e_i)$ üssünün yazımı, $e_i$'nin yazımında $b$ yerine $b + 1$ konularak elde edilir. Tabanları $\omega$ olarak okumak $o_{b + 1}(B_b(n)) = o_b(n)$ verir.
 :::
 
 ## Goodstein dizileri
@@ -59,7 +59,7 @@ Yani $k$. terim $k + 2$ tabanında yazılır, $k + 3$ tabanına artırılır ve 
 :::
 
 ::: example ex:oar-goodstein (İki dizi)
-1. $n = 3$ için: 2 tabanında $3 = 2 + 1$. Artırma $3 + 1 = 4$ verir, yani $g_1 = 3$. 3 tabanında $3 = 3^1$ olur ve bu $4$'e artırılır, yani $g_2 = 3$. 4 tabanında $3$ bir rakamdır ve dizi $3, 2, 1, 0$ diye devam eder. Böylece dizi $3, 3, 3, 2, 1, 0$ olur ve 5 adımda $0$'a ulaşır. Ordinaller $\omega + 1$, $\omega$, $3$, $2$, $1$, $0$'dır.
+1. $n = 3$ için: 2 tabanında $3 = 2 + 1$. Artırma $3 + 1 = 4$ verir, yani $g_1 = 3$. 3 tabanında $3 = 3^1$ olur ve bu $4$'e artırılır, yani $g_2 = 3$. 4 tabanında $3$ tek basamaklıdır ve dizi $3, 2, 1, 0$ diye devam eder. Böylece dizi $3, 3, 3, 2, 1, 0$ olur ve 5 adımda $0$'a ulaşır. Ordinaller $\omega + 1$, $\omega$, $3$, $2$, $1$, $0$'dır.
 2. $n = 4$ için: $4 = 2^2$ ve ordinali $\omega^\omega$'dır. Sonra $g_1 = 3^3 - 1 = 26 = 3^2 \cdot 2 + 3 \cdot 2 + 2$ olur ve ordinali $\omega^2 \cdot 2 + \omega \cdot 2 + 2$'dir. Sonraki terimler $41 = 4^2 \cdot 2 + 4 \cdot 2 + 1$, $60 = 5^2 \cdot 2 + 5 \cdot 2$, $83 = 6^2 \cdot 2 + 6 + 5$ ve $109 = 7^2 \cdot 2 + 7 + 4$'tür. Bunların ordinalleri $\omega^2 \cdot 2 + \omega \cdot 2 + 1$, $\omega^2 \cdot 2 + \omega \cdot 2$, $\omega^2 \cdot 2 + \omega + 5$ ve $\omega^2 \cdot 2 + \omega + 4$'tür ve her adımda düşer.
 :::
 
@@ -109,5 +109,5 @@ Goodstein teoreminin ifadesi yalnızca doğal sayılarla ilgilidir: her $n$ içi
 ::: check chk:oar-goodstein
 1. $100$ sayısını kalıtsal $3$ tabanlı yazımla yazın ve $o_3(100)$ ile $B_3(100)$ değerlerini verin.
 2. $2$'nin Goodstein dizisini, her terimin ordinaliyle birlikte hesaplayın.
-3. 4'ün dizisinde $g_3 = 60$ teriminin ordinali, bir limit olan $\omega^2 \cdot 2 + \omega \cdot 2$ ordinalidir. $g_4$ sayısının 6 tabanındaki yazımı nedir ve yazımın hangi rakamı $\omega$ teriminin yerini aldı?
+3. 4'ün dizisinde $g_3 = 60$ teriminin ordinali, bir limit olan $\omega^2 \cdot 2 + \omega \cdot 2$ ordinalidir. $g_4$ sayısının 6 tabanındaki yazımı nedir ve yazımın hangi basamağı $\omega$ teriminin yerini aldı?
 :::

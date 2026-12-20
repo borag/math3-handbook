@@ -39,7 +39,7 @@ $N$, $G$'nin $N \neq G$ olan bir normal alt grubu olsun. $G/N$ bölümü, ancak 
 :::
 
 ::: proof
-Karşılık teoremine (@thm:hom-correspondence) göre $M \mapsto M/N$, $G$'nin $N$'yi içeren normal alt gruplarından $G/N$'nin normal alt gruplarına bire bir örten bir fonksiyondur. $N$ ve $G$ alt grupları $\{N\}$ ve $G/N$'ye gider ve $N \neq G$ olduğundan $G/N \neq \{N\}$ olur. Bu yüzden $G/N$'nin bu ikisinden başka normal alt grubu olmaması, ancak ve ancak $G$'nin $N$ ile $G$ arasında kesin olarak yer alan bir normal alt grubunun olmamasıyla aynıdır.
+Karşılık teoremine (@thm:hom-correspondence) göre $M \mapsto M/N$, $G$'nin $N$'yi içeren normal alt gruplarından $G/N$'nin normal alt gruplarına birebir örten bir fonksiyondur. $N$ ve $G$ alt grupları $\{N\}$ ve $G/N$'ye gider ve $N \neq G$ olduğundan $G/N \neq \{N\}$ olur. Bu yüzden $G/N$'nin bu ikisinden başka normal alt grubu olmaması, ancak ve ancak $G$'nin $N$ ile $G$ arasında kesin olarak yer alan bir normal alt grubunun olmamasıyla aynıdır.
 :::
 
 Bu özelliği taşıyan $N \neq G$ normal alt grubu, $G$'nin bir maksimal normal alt grubudur. $\mathbb{Z}/12$ içinde maksimal normal alt gruplar, indeksi asal olan $\langle 2 \rangle$ ve $\langle 3 \rangle$ alt gruplarıdır.

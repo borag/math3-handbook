@@ -20,4 +20,4 @@ Bölüm 11, $H(x)$ ve $R(x)$ gibi serilerin katsayılarının büyümesini, Pól
 
 ## Başka kitaplar
 
-[@stanley1999, Bölüm 7] devir indeksini bir simetrik fonksiyon olarak ele alır ve Pólya teoremini bunun bir sonucu olarak verir. [@harary1973], izomorfizmaya göre çizgelerin, ağaçların ve yönlü çizgelerin sayıları için standart başvuru kaynağıdır ve çok sayıda tablo içerir. [@flajolet2009, Bölüm I] devir indeksini, bileşen sayısı sabit olan etiketsiz yapılar için kullanır.
+[@stanley1999, Bölüm 7] devir indeksini bir simetrik fonksiyon olarak ele alır ve Pólya teoremini bunun bir sonucu olarak verir. [@harary1973], izomorfizma farkıyla çizgelerin, ağaçların ve yönlü çizgelerin sayıları için standart başvuru kaynağıdır ve çok sayıda tablo içerir. [@flajolet2009, Bölüm I] devir indeksini, bileşen sayısı sabit olan etiketsiz yapılar için kullanır.

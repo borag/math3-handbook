@@ -15,15 +15,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:card-finite
-1. 2. durum. Orada $k \leq n + 1$ olan bir $k$ için $f(k) = n + 1$ olur. $k \neq n + 2$ ve $f$ bire bir olduğu için $f(n + 2) \neq f(k) = n + 1$.
-2. Güvercinler 13 kişi, yuvalar 12 aydır. 13 elemanlı bir kümeden 12 elemanlı bir kümeye giden bir fonksiyon bire bir değildir, bu yüzden iki kişi aynı ayı paylaşır.
-3. $\mathbb{N}$'den bu kümeye giden $n \mapsto n^2$ fonksiyonu bire birdir, çünkü $n, m \geq 0$ için $n^2 = m^2$ ise $n = m$ olur. @prop:card-nat-infinite gereğince küme sonsuzdur.
+1. 2. durum. Orada $k \leq n + 1$ olan bir $k$ için $f(k) = n + 1$ olur. $k \neq n + 2$ ve $f$ birebir olduğu için $f(n + 2) \neq f(k) = n + 1$.
+2. Güvercinler 13 kişi, yuvalar 12 aydır. 13 elemanlı bir kümeden 12 elemanlı bir kümeye giden bir fonksiyon birebir değildir, bu yüzden iki kişi aynı ayı paylaşır.
+3. $\mathbb{N}$'den bu kümeye giden $n \mapsto n^2$ fonksiyonu birebirdir, çünkü $n, m \geq 0$ için $n^2 = m^2$ ise $n = m$ olur. @prop:card-nat-infinite gereğince küme sonsuzdur.
 :::
 
 ::: answer chk:card-countable
 1. $\pi(2, 5) = T(7) + 5 = 28 + 5 = 33$. 20. yer için: $T(5) = 15 \leq 20 < 21 = T(6)$, yani $d = 5$, $n = 20 - 15 = 5$ ve $m = 0$. İkili $(0, 5)$'tir.
 2. $\frac57 \leftarrow \frac52 \leftarrow \frac32 \leftarrow \frac12 \leftarrow \frac11$. 1'den küçük bir kesir sol çocuktur, bu yüzden ebeveyni $\frac{a}{b - a}$'dır. 1'den büyük bir kesir sağ çocuktur ve ebeveyni $\frac{a - b}{b}$'dir.
-3. $n \mapsto 2n + 1$ fonksiyonu $\mathbb{N}$'den pozitif tek sayılara giden bir bire bir örten fonksiyondur. Başka bir gerekçe: bu küme $\mathbb{N}$'nin bir alt kümesidir (@cor:card-subset-countable).
+3. $n \mapsto 2n + 1$ fonksiyonu $\mathbb{N}$'den pozitif tek sayılara giden bir birebir örten fonksiyondur. Başka bir gerekçe: bu küme $\mathbb{N}$'nin bir alt kümesidir (@cor:card-subset-countable).
 :::
 
 ::: answer chk:card-unions
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:card-cantor
 1. $1 \notin f(1) = \varnothing$, yani $1 \in D$. Ayrıca $2 \in f(2)$, yani $2 \notin D$. Dolayısıyla $D = \{1\}$ olur ve bu ne $f(1)$ ne de $f(2)$'dir.
 2. Her $n$, $f(n) = \{0, \dots, n\}$ içinde yer alır, bu yüzden $D = \varnothing$ olur. Her $f(n)$ değeri 0'ı içerir, yani $\varnothing$ hiçbir değer değildir.
-3. $\mathbb{N}$'den $\mathbb{Q}$'ya giden $n \mapsto n$ içerme fonksiyonu bire birdir.
+3. $\mathbb{N}$'den $\mathbb{Q}$'ya giden $n \mapsto n$ içerme fonksiyonu birebirdir.
 :::
 
 ::: answer chk:card-sb
@@ -76,7 +76,7 @@ Her durumda iki fonksiyonu iki sırayla bileştirin ve birim fonksiyonu elde ett
 ::: solution exr:card-finite-or-not
 1. Sonlu; $31^2 = 961$ ve $32^2 = 1024$ olduğu için $0, 1, \dots, 31$ olmak üzere 32 elemanı vardır.
 2. Sayılabilir sonsuz. $\mathbb{N}$'nin bir alt kümesidir ve Öklid teoremiyle (@thm:infinitely-many-primes) sonsuzdur.
-3. Sayılabilir sonsuz. $\mathbb{Q}$'nun bir alt kümesidir ve $n \mapsto \frac{1}{n + 1}$, $\mathbb{N}$'den bu kümeye giden bire bir bir fonksiyondur.
+3. Sayılabilir sonsuz. $\mathbb{Q}$'nun bir alt kümesidir ve $n \mapsto \frac{1}{n + 1}$, $\mathbb{N}$'den bu kümeye giden birebir bir fonksiyondur.
 4. Sayılamaz. @exr:card-irrationals-uncountable alıştırmasına bakın.
 5. Sonlu; $2^{10} = 1024$ elemanı vardır.
 6. Sayılabilir sonsuz. Bir kelime harflerin sonlu bir listesidir, bu yüzden @prop:card-finite-sequences uygulanır ve a, aa, aaa ve böyle devam eden kelimeler kümenin sonsuz olduğunu gösterir.
@@ -114,27 +114,27 @@ example (f : Fin 10 → Fin 9) : ∃ x y, x ≠ y ∧ f x = f y :=
 
 ::: solution exr:card-finite-subsets
 1. $b(\{0, 2, 3\}) = 1 + 4 + 8 = 13$. Ayrıca $100 = 64 + 32 + 4 = 2^6 + 2^5 + 2^2$, yani $S = \{2, 5, 6\}$.
-2. Her doğal sayının 2'nin farklı kuvvetlerinin toplamı olarak 2 tabanında tek bir yazılışı vardır. Varlık $b$'nin örten olduğunu, teklik $b$'nin bire bir olduğunu verir. Ters fonksiyon $m$'yi, $m$'nin 2 tabanındaki 1 rakamlarının yerlerinden oluşan kümeye gönderir.
+2. Her doğal sayının 2'nin farklı kuvvetlerinin toplamı olarak 2 tabanında tek bir yazılışı vardır. Varlık $b$'nin örten olduğunu, teklik $b$'nin birebir olduğunu verir. Ters fonksiyon $m$'yi, $m$'nin 2 tabanındaki 1 basamaklarının yerlerinden oluşan kümeye gönderir.
 3. 2. madde gereğince $F$ kümesi sayılabilirdir. Sonsuz alt kümelerin $I$ kümesi de sayılabilir olsaydı, $\mathcal{P}(\mathbb{N}) = F \cup I$ kümesi @prop:card-union-two gereğince sayılabilir olurdu. Bu, @cor:card-power-nat-uncountable ile çelişir.
 :::
 
 ::: solution exr:card-interval-bijection
-1. $0 < x < 1$ için $\frac{x}{1 - x}$ değeri pozitiftir. $y > 0$ için $y = \frac{x}{1 - x}$ denklemi $x = \frac{y}{1 + y}$ verir ve bu $(0, 1)$ aralığındadır. Yani $y \mapsto \frac{y}{1 + y}$ tersidir ve fonksiyon @thm:bijective-iff-inverse gereğince bire bir örtendir.
+1. $0 < x < 1$ için $\frac{x}{1 - x}$ değeri pozitiftir. $y > 0$ için $y = \frac{x}{1 - x}$ denklemi $x = \frac{y}{1 + y}$ verir ve bu $(0, 1)$ aralığındadır. Yani $y \mapsto \frac{y}{1 + y}$ tersidir ve fonksiyon @thm:bijective-iff-inverse gereğince birebir örtendir.
 2. $0 < x < 1$ için $\frac1x > 1$. $(1, \infty)$'dan $(0, 1)$'e giden $y \mapsto \frac1y$ fonksiyonu onun tersidir, çünkü $\frac{1}{1/x} = x$.
 3. $x \mapsto e^x$, tersi $y \mapsto \ln y$.
-4. 1. madde $(0, 1) \approx (0, \infty)$ verir, 3. madde $\mathbb{R} \approx (0, \infty)$ verir. Simetri ve geçişkenlikle $(0, 1) \approx \mathbb{R}$. Açık bir bire bir örten fonksiyon $x \mapsto \ln \frac{x}{1 - x}$'tir.
+4. 1. madde $(0, 1) \approx (0, \infty)$ verir, 3. madde $\mathbb{R} \approx (0, \infty)$ verir. Simetri ve geçişkenlikle $(0, 1) \approx \mathbb{R}$. Açık bir birebir örten fonksiyon $x \mapsto \ln \frac{x}{1 - x}$'tir.
 :::
 
 ::: solution exr:card-union-finite
-1. $f \colon A \to \{1, \dots, m\}$ ve $g \colon B \to \{1, \dots, n\}$ bire bir örten fonksiyonlar olsun. $a \in A$ için $h(a) = f(a)$ ve $b \in B$ için $h(b) = m + g(b)$ olsun. $A$ ve $B$ ayrık olduğu için bu, $A \cup B$ üzerinde tek bir fonksiyon tanımlar. Tersi $k \leq m$ için $f^{-1}(k)$'yı, $k > m$ için $g^{-1}(k - m)$'yi verir.
+1. $f \colon A \to \{1, \dots, m\}$ ve $g \colon B \to \{1, \dots, n\}$ birebir örten fonksiyonlar olsun. $a \in A$ için $h(a) = f(a)$ ve $b \in B$ için $h(b) = m + g(b)$ olsun. $A$ ve $B$ ayrık olduğu için bu, $A \cup B$ üzerinde tek bir fonksiyon tanımlar. Tersi $k \leq m$ için $f^{-1}(k)$'yı, $k > m$ için $g^{-1}(k - m)$'yi verir.
 2. $A$ ve $B \setminus A$ ayrıktır ve birleşimleri $A \cup B$'dir. Ayrıca $B$, $A \cap B$ ile $B \setminus A$'nın ayrık birleşimidir. 1. maddeden $\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \setminus A \rvert$ ve $\lvert B \rvert = \lvert A \cap B \rvert + \lvert B \setminus A \rvert$. İkisini çıkarın.
 3. $\lvert B \rvert = 0$ ise $B = \varnothing$ ve $A \times B = \varnothing$ olur. Formülün $n$ elemanlı kümeler için geçerli olduğunu varsayalım ve $\lvert B \rvert = n + 1$ olsun. $b \in B$ seçin ve $B' = B \setminus \{b\}$ olsun. O zaman $A \times B$, $A \times B'$ ile $A \times \{b\}$'nin ayrık birleşimidir; bunların eleman sayıları $\lvert A \rvert n$ ve $\lvert A \rvert$'dır. 1. maddeden $\lvert A \times B \rvert = \lvert A \rvert (n + 1)$.
 :::
 
 ::: solution exr:card-equinumerous-power
-1. $S \subseteq A$ için $H(S) = h(S)$, $T \subseteq B$ için $K(T) = h^{-1}(T)$ olsun; burada $K(T)$, $T$'nin ters fonksiyon altındaki görüntüsüdür. O zaman $K(H(S)) = h^{-1}(h(S)) = S$, çünkü her $h(s)$ elemanı $s$'ye geri döner. Aynı şekilde $H(K(T)) = T$. Yani $H$ bire bir örtendir.
+1. $S \subseteq A$ için $H(S) = h(S)$, $T \subseteq B$ için $K(T) = h^{-1}(T)$ olsun; burada $K(T)$, $T$'nin ters fonksiyon altındaki görüntüsüdür. O zaman $K(H(S)) = h^{-1}(h(S)) = S$, çünkü her $h(s)$ elemanı $s$'ye geri döner. Aynı şekilde $H(K(T)) = T$. Yani $H$ birebir örtendir.
 2. $(b, b') \mapsto (h^{-1}(b), h^{-1}(b'))$ fonksiyonu onun tersidir.
-3. Bir $h \colon \mathbb{Q} \to \mathbb{N}$ bire bir örten fonksiyonu alın (@thm:rationals-countable). 1. madde $\mathcal{P}(\mathbb{Q}) \approx \mathcal{P}(\mathbb{N})$ verir. 2. madde $\mathbb{Q} \times \mathbb{Q} \approx \mathbb{N} \times \mathbb{N}$ verir ve @prop:card-pairing gereğince $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$.
+3. Bir $h \colon \mathbb{Q} \to \mathbb{N}$ birebir örten fonksiyonu alın (@thm:rationals-countable). 1. madde $\mathcal{P}(\mathbb{Q}) \approx \mathcal{P}(\mathbb{N})$ verir. 2. madde $\mathbb{Q} \times \mathbb{Q} \approx \mathbb{N} \times \mathbb{N}$ verir ve @prop:card-pairing gereğince $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$.
 :::
 
 ::: solution exr:card-calkin-wilf-compute
@@ -146,7 +146,7 @@ example (f : Fin 10 → Fin 9) : ∃ x y, x ≠ y ∧ f x = f y :=
 
 ::: solution exr:card-irrationals-uncountable
 1. $\mathbb{R} = \mathbb{Q} \cup (\mathbb{R} \setminus \mathbb{Q})$. İki parça da sayılabilir olsaydı $\mathbb{R}$, @prop:card-union-two gereğince sayılabilir olurdu; bu da @ex:card-reals-uncountable ile çelişir.
-2. $x \mapsto a + (b - a) x$ fonksiyonu $(0, 1)$'den $(a, b)$'ye giden bire bir örten bir fonksiyondur, bu yüzden $(a, b)$ sayılamazdır. İçindeki rasyonel sayılar sayılabilir bir küme oluşturur, bu yüzden 1. maddedeki yöntemle içindeki irrasyonel sayılar sayılamaz bir küme oluşturur.
+2. $x \mapsto a + (b - a) x$ fonksiyonu $(0, 1)$'den $(a, b)$'ye giden birebir örten bir fonksiyondur, bu yüzden $(a, b)$ sayılamazdır. İçindeki rasyonel sayılar sayılabilir bir küme oluşturur, bu yüzden 1. maddedeki yöntemle içindeki irrasyonel sayılar sayılamaz bir küme oluşturur.
 3. Her gerçek sayı cebirsel olsaydı $\mathbb{R}$ sayılabilir olurdu. Demek ki bazı gerçek sayılar aşkındır ve 1. maddedeki yöntemle aşkın sayılar hatta sayılamaz bir küme oluşturur.
 :::
 
@@ -170,22 +170,22 @@ Satırlar `diagonal` ispatındakilerdir; yalnızca `ℕ` yerine `α` yazılmış
 :::
 
 ::: hint exr:card-closed-open-interval
-1. $h(0) = \frac12$, $h(1) = \frac13$, $n \geq 2$ için $h(\frac1n) = \frac{1}{n + 2}$ ve diğer her $x$ için $h(x) = x$ olsun. $0, 1, \frac12, \frac13, \dots$ noktaları misafirlerin rolünü oynar ve her biri iki oda ileri gider. $h$'nin bire bir olduğunu ve $(0, 1)$'in her noktasının bir değer olduğunu kontrol edin.
+1. $h(0) = \frac12$, $h(1) = \frac13$, $n \geq 2$ için $h(\frac1n) = \frac{1}{n + 2}$ ve diğer her $x$ için $h(x) = x$ olsun. $0, 1, \frac12, \frac13, \dots$ noktaları misafirlerin rolünü oynar ve her biri iki oda ileri gider. $h$'nin birebir olduğunu ve $(0, 1)$'in her noktasının bir değer olduğunu kontrol edin.
 2. Aynı fikri $0 \mapsto \frac12$ ve $n \geq 2$ için $\frac1n \mapsto \frac{1}{n + 1}$ ile kullanın.
-3. $c_0, c_1, \dots$, $c_0 = a$ olacak biçimde seçilmiş, sayılabilir sonsuz bir alt kümenin elemanları olsun. ($a$ alt kümede değilse ekleyin.) $c_n$'yi $c_{n+1}$'e gönderin ve diğer bütün elemanları sabit tutun. Bu, $A$'dan $A \setminus \{a\}$'ya giden bire bir örten bir fonksiyondur.
+3. $c_0, c_1, \dots$, $c_0 = a$ olacak biçimde seçilmiş, sayılabilir sonsuz bir alt kümenin elemanları olsun. ($a$ alt kümede değilse ekleyin.) $c_n$'yi $c_{n+1}$'e gönderin ve diğer bütün elemanları sabit tutun. Bu, $A$'dan $A \setminus \{a\}$'ya giden birebir örten bir fonksiyondur.
 :::
 
 ::: hint exr:card-functions-uncountable
 1. $g(n) = f_n(n) + 1$ olsun. O zaman $g(n) \neq f_n(n)$, yani her $n$ için $g \neq f_n$.
-2. 0 ve 1'lerden oluşan bir dizi, değerleri 0 ve 1 olan bir $\mathbb{N} \to \mathbb{N}$ fonksiyonudur, bu yüzden içerme bire birdir. Sayılabilir bir kümenin alt kümesi sayılabilirdir.
+2. 0 ve 1'lerden oluşan bir dizi, değerleri 0 ve 1 olan bir $\mathbb{N} \to \mathbb{N}$ fonksiyonudur, bu yüzden içerme birebirdir. Sayılabilir bir kümenin alt kümesi sayılabilirdir.
 3. Kesin artan bir $f$ fonksiyonu, $\mathbb{N}$'nin sonsuz bir alt kümesi olan $f(\mathbb{N})$ değerler kümesiyle belirlenir. Her sonsuz alt küme, tek bir kesin artan fonksiyonun değerler kümesidir: elemanlarını artan sırayla listeleyin. @exr:card-finite-subsets gereğince sonsuz alt kümeler sayılamaz bir küme oluşturur.
 4. Böyle bir fonksiyon, 0 olmayan son değerine kadar olan değerlerinin sonlu listesiyle verilir, bu yüzden @prop:card-finite-sequences uygulanır.
 :::
 
 ::: hint exr:card-infinite-countable-subset
 1. $A \setminus \{a_0, \dots, a_n\}$ boş olsaydı $A = \{a_0, \dots, a_n\}$ sonlu olurdu. Her yeni eleman eskilerden kaçındığı için elemanlar farklıdır.
-2. $n \mapsto a_n$, $\mathbb{N}$'den $\{a_0, a_1, \dots\}$ kümesine giden bire bir örten bir fonksiyondur. 1. madde kuralsız sonsuz sayıda seçim yapar, bu yüzden seçim aksiyomunu, bağımlı seçim denen biçimiyle kullanır. Seçim olmadan, küme kuramının bazı modelleri sayılabilir sonsuz alt kümesi olmayan sonsuz kümeler içerir.
-3. $h(a_n) = a_{n+1}$ ve dizide olmayan her $x$ için $h(x) = x$ olsun. O zaman $h$, $A$'dan $A \setminus \{a_0\}$'a giden bire bir örten bir fonksiyondur.
+2. $n \mapsto a_n$, $\mathbb{N}$'den $\{a_0, a_1, \dots\}$ kümesine giden birebir örten bir fonksiyondur. 1. madde kuralsız sonsuz sayıda seçim yapar, bu yüzden seçim aksiyomunu, bağımlı seçim denen biçimiyle kullanır. Seçim olmadan, küme teorisinin bazı modelleri sayılabilir sonsuz alt kümesi olmayan sonsuz kümeler içerir.
+3. $h(a_n) = a_{n+1}$ ve dizide olmayan her $x$ için $h(x) = x$ olsun. O zaman $h$, $A$'dan $A \setminus \{a_0\}$'a giden birebir örten bir fonksiyondur.
 :::
 
 ::: hint exr:card-divisor-pigeonhole
@@ -208,7 +208,7 @@ Satırlar `diagonal` ispatındakilerdir; yalnızca `ℕ` yerine `α` yazılmış
 
 ::: hint exr:card-plane-line
 1. $x \mapsto (x, \frac12)$.
-2. $g(x, y) = g(x', y')$ ise tek yerlerdeki ve çift yerlerdeki rakamları karşılaştırın. $g(x, y)$'nin ondalık gösterimi yalnızca 9'larla bitmez, bu yüzden sayının bu özellikteki tek ondalık gösterimidir.
-3. $0.1919\dots = g(x, y)$ ise $y$'nin bütün rakamları 9'dur.
+2. $g(x, y) = g(x', y')$ ise tek yerlerdeki ve çift yerlerdeki basamakları karşılaştırın. $g(x, y)$'nin ondalık gösterimi yalnızca 9'larla bitmez, bu yüzden sayının bu özellikteki tek ondalık gösterimidir.
+3. $0.1919\dots = g(x, y)$ ise $y$'nin bütün basamakları 9'dur.
 4. @thm:schroeder-bernstein teoremini 1. ve 2. maddelerle kullanın. O zaman @exr:card-equinumerous-power alıştırmasının 2. maddesindeki gibi $\mathbb{R} \times \mathbb{R} \approx (0, 1) \times (0, 1)$.
 :::

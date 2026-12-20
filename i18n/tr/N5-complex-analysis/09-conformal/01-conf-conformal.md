@@ -38,24 +38,24 @@ $f'$ türevinin bir sıfırında açılar korunmaz. $f(z) - f(a)$ fonksiyonunun 
 
 ## Konform denklik
 
-Konform bir dönüşümün bire bir olması gerekmez: üstel fonksiyon $\mathbb{C}$ üzerinde konformdur ve $2\pi i$ periyodu vardır. İki bölgeyi karşılaştırmak için ayrıca bire bir örten olan bir dönüşüm isteriz.
+Konform bir dönüşümün birebir olması gerekmez: üstel fonksiyon $\mathbb{C}$ üzerinde konformdur ve $2\pi i$ periyodu vardır. İki bölgeyi karşılaştırmak için ayrıca birebir örten olan bir dönüşüm isteriz.
 
 ::: definition def:conf-equivalent (Konform denklik)
-$U$ ve $V$ iki bölge olsun. Her $z \in U$ için $f'(z) \ne 0$ olan, bire bir örten holomorf bir $f \colon U \to V$ dönüşümü varsa bu iki bölge **konform denk**tir (conformally equivalent). Böyle bir dönüşüm, $U$'nun $V$ üzerine bir konform dönüşümüdür. $U$'nun kendi üzerine bir konform dönüşümü, $U$'nun bir *otomorfizma*sıdır.
+$U$ ve $V$ iki bölge olsun. Her $z \in U$ için $f'(z) \ne 0$ olan, birebir örten holomorf bir $f \colon U \to V$ dönüşümü varsa bu iki bölge **konform denk**tir (conformally equivalent). Böyle bir dönüşüm, $U$'nun $V$ üzerine bir konform dönüşümüdür. $U$'nun kendi üzerine bir konform dönüşümü, $U$'nun bir *otomorfizma*sıdır.
 :::
 
-Bölüm 7, bire bir holomorf bir fonksiyonun türevinin sıfırının olmadığını ispatlar, bu yüzden $f' \ne 0$ koşulu diğerlerinden çıkar. Burada onu tanımda tutarız.
+Bölüm 7, birebir holomorf bir fonksiyonun türevinin sıfırının olmadığını ispatlar, bu yüzden $f' \ne 0$ koşulu diğerlerinden çıkar. Burada onu tanımda tutarız.
 
 ::: proposition prop:conf-inverse (Ters dönüşüm holomorftur)
 $f \colon U \to V$, $U$'nun $V$ üzerine bir konform dönüşümü olsun. O zaman $f^{-1} \colon V \to U$ holomorftur ve $(f^{-1})'(f(z)) = \frac{1}{f'(z)}$'dir. Bu yüzden konform denklik simetriktir ve konform dönüşümlerin bileşkeleri konform olduğundan geçişkendir.
 :::
 
 ::: proof
-$b = f(a)$ olsun. $f'$ türevi süreklidir (@cor:cif-smooth), bu yüzden $f$, $\mathbb{R}^2$'nin bir dönüşümü olarak $C^1$ sınıfındandır ve $Df(a)$, tersinir olan $f'(a) \ne 0$ ile çarpmadır. Ters fonksiyon teoremine (@thm:inverse-function) göre $f$'nin $b$ yakınında $C^1$ bir tersi vardır. $f$ bire bir olduğundan bu ters $f^{-1}$'dir. Onun $b$ noktasındaki türevi, $Df(a)$'nın tersidir, yani $\frac{1}{f'(a)}$ ile çarpmadır. Bir karmaşık sayı ile çarpma olan gerçek bir doğrusal dönüşüm Cauchy-Riemann denklemlerini sağlar, bu yüzden $f^{-1}$, $b$ noktasında karmaşık türevlenebilirdir ve türevi $\frac{1}{f'(a)}$'dir.
+$b = f(a)$ olsun. $f'$ türevi süreklidir (@cor:cif-smooth), bu yüzden $f$, $\mathbb{R}^2$'nin bir dönüşümü olarak $C^1$ sınıfındandır ve $Df(a)$, tersinir olan $f'(a) \ne 0$ ile çarpmadır. Ters fonksiyon teoremine (@thm:inverse-function) göre $f$'nin $b$ yakınında $C^1$ bir tersi vardır. $f$ birebir olduğundan bu ters $f^{-1}$'dir. Onun $b$ noktasındaki türevi, $Df(a)$'nın tersidir, yani $\frac{1}{f'(a)}$ ile çarpmadır. Bir karmaşık sayı ile çarpma olan gerçek bir doğrusal dönüşüm Cauchy-Riemann denklemlerini sağlar, bu yüzden $f^{-1}$, $b$ noktasında karmaşık türevlenebilirdir ve türevi $\frac{1}{f'(a)}$'dir.
 :::
 
 ::: example ex:conf-plane-disc (Düzlem ve disk)
-$\mathbb{C}$ düzlemi ile $\mathbb{D}$ birim diski konform denk değildir. Holomorf bir $f \colon \mathbb{C} \to \mathbb{D}$ dönüşümü sınırlı bir tam fonksiyondur, bu yüzden Liouville teoremine (@thm:cif-liouville) göre sabittir ve bire bir örten değildir. Yine de $z \mapsto \frac{z}{1 - |z|}$, $\mathbb{D}$'nin $\mathbb{C}$ üzerine bir homeomorfizmasıdır.
+$\mathbb{C}$ düzlemi ile $\mathbb{D}$ birim diski konform denk değildir. Holomorf bir $f \colon \mathbb{C} \to \mathbb{D}$ dönüşümü sınırlı bir tam fonksiyondur, bu yüzden Liouville teoremine (@thm:cif-liouville) göre sabittir ve birebir örten değildir. Yine de $z \mapsto \frac{z}{1 - |z|}$, $\mathbb{D}$'nin $\mathbb{C}$ üzerine bir homeomorfizmasıdır.
 :::
 
 Bu bölüm, yarı düzlemlerin, şeritlerin, dilimlerin, yarım disklerin ve çokgenlerin disk üzerine açıkça yazılabilen dönüşümlerini bulur. Bölüm 10, Riemann dönüşüm teoremini ispatlar: $\mathbb{C}$'den farklı her basit bağlantılı bölge $\mathbb{D}$'ye konform denktir.

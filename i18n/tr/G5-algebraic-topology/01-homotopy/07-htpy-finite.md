@@ -95,7 +95,7 @@ $f \le \mathrm{id}_X$ olsun. $f(x) = x$ olduğunu $U_x$'in nokta sayısı üzeri
 ::: proof
 Adım 1. $X$ ve $Y$ minimal olsun ve $f \colon X \to Y$ ile $g \colon Y \to X$, $g f \simeq \mathrm{id}_X$ ve $f g \simeq \mathrm{id}_Y$ olan dönüşümler olsun. @lem:htpy-finite-fence gereğince her $i$ için $h_{i-1}$ ve $h_i$ karşılaştırılabilir olacak biçimde $g f = h_0, h_1, \dots, h_n = \mathrm{id}_X$ dönüşümleri vardır.
 
-Adım 2. $h_{n-1}$ dönüşümü $\mathrm{id}_X$ ile karşılaştırılabilirdir, bu yüzden @lem:htpy-minimal-identity gereğince $h_{n-1} = \mathrm{id}_X$. Sonra $h_{n-2}$, $\mathrm{id}_X$ ile karşılaştırılabilirdir, yani $h_{n-2} = \mathrm{id}_X$. Çit boyunca aşağı inerek $g f = h_0 = \mathrm{id}_X$ buluruz. Aynı biçimde $f g = \mathrm{id}_Y$. Demek ki $f$, sürekli tersi $g$ olan sürekli bir bire bir örten dönüşümdür, yani bir homeomorfizmadır.
+Adım 2. $h_{n-1}$ dönüşümü $\mathrm{id}_X$ ile karşılaştırılabilirdir, bu yüzden @lem:htpy-minimal-identity gereğince $h_{n-1} = \mathrm{id}_X$. Sonra $h_{n-2}$, $\mathrm{id}_X$ ile karşılaştırılabilirdir, yani $h_{n-2} = \mathrm{id}_X$. Çit boyunca aşağı inerek $g f = h_0 = \mathrm{id}_X$ buluruz. Aynı biçimde $f g = \mathrm{id}_Y$. Demek ki $f$, sürekli tersi $g$ olan sürekli bir birebir örten dönüşümdür, yani bir homeomorfizmadır.
 
 Adım 3. $X_c$ ve $Y_c$, sonlu $T_0$ uzayları $X$ ve $Y$'nin çekirdekleri olsun. O zaman $X \simeq X_c$ ve $Y \simeq Y_c$. $X \simeq Y$ ise $X_c \simeq Y_c$ olur ve çekirdekler 2. adım gereğince homeomorftur. Tersine, $X_c \cong Y_c$ ise $X \simeq X_c \simeq Y_c \simeq Y$.
 :::

@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sst-morse-smale
-1. $\partial_x V = -2\pi \sin 2\pi x$ ve $\partial_y V = 0$, yani kritik noktalar $x = 0$ ve $x = \frac12$ çemberlerini oluşturur. Hesse matrisi $\operatorname{diag}(-4\pi^2 \cos 2\pi x, 0)$ tekildir, yani kritik noktalar dejeneredir. Ayrıca kritik noktalar izole de değildir.
+1. $\partial_x V = -2\pi \sin 2\pi x$ ve $\partial_y V = 0$, yani kritik noktalar $x = 0$ ve $x = \frac12$ çemberlerini oluşturur. Hesse matrisi $\operatorname{diag}(-4\pi^2 \cos 2\pi x, 0)$ tekildir, yani kritik noktalar dejeneredir. Ayrıca kritik noktalar yalıtılmış da değildir.
 2. Yörüngeler $\tan \pi y = k \tan \pi x$ eğrileridir ve $(\frac14, \frac14)$, $k = 1$ yani $y = x$ köşegenini verir. $0 < x < \frac12$ üzerinde $x' = 2\pi \sin 2\pi x > 0$ olduğundan yörünge, $t \to -\infty$ iken $(0, 0)$ maksimumundan başlar ve $(\frac12, \frac12)$ minimumunda biter.
 3. @def:sst-saddle-connection gereğince bir eyer bağlantısının her iki ucunda bir eyer vardır. Bir kaynaktan bir çukura giden yörünge, kaynağın açık kararsız kümesi ile çukurun açık çekim havzasında yer alır. Bunların kesişimi açıktır, bu yüzden yakın sistemlerde de böyle yörüngeler vardır ve bozulacak bir şey yoktur.
 :::
@@ -80,7 +80,7 @@ ardından yeniden $(1, 0)$ gelir. Yani asal periyot $10$'dur ve $G_5$'in $25$ no
 
 ::: solution exr:sst-pendulum-connection
 1. Bir çözüm boyunca $\varepsilon = 0$ için $\frac{d}{dt} E = y y' + \sin x \cdot x' = y(-\sin x) + y \sin x = 0$. $(\pm\pi, 0)$ eyerlerinde $E = 1$ olur ve $E = 1$, $y^2 = 2(1 + \cos x) = 4\cos^2(x/2)$ demektir. $-\pi < x < \pi$ üzerinde seviye kümesi, denge noktası içermeyen $y = \pm 2\cos(x/2)$ eğrilerinden oluşur, yani her biri bir yörüngedir. Üst eğri üzerinde $x' = y > 0$ olduğundan $x$, $-\pi$'den $\pi$'ye artar: yörünge $(-\pi, 0)$'dan $(\pi, 0)$'a gider. Alt eğri üzerinde geri döner. İkisi de eyer bağlantısıdır.
-2. $\frac{d}{dt} E = y(-\sin x - \varepsilon y) + y \sin x = -\varepsilon y^2$. Denge noktası olmayan bir yörünge boyunca $y$ yalnızca izole zamanlarda sıfır olur, çünkü bir aralıkta $y \equiv 0$ olması $\sin x = 0$ gerektirir. Böylece $E$ kesin olarak azalır. $(-\pi, 0)$'dan $(\pi, 0)$'a giden bir yörüngede iki uçta da $E \to 1$ olurdu, bu imkânsızdır; geri dönen yörünge için de aynısı geçerlidir.
+2. $\frac{d}{dt} E = y(-\sin x - \varepsilon y) + y \sin x = -\varepsilon y^2$. Denge noktası olmayan bir yörünge boyunca $y$ yalnızca yalıtılmış zamanlarda sıfır olur, çünkü bir aralıkta $y \equiv 0$ olması $\sin x = 0$ gerektirir. Böylece $E$ kesin olarak azalır. $(-\pi, 0)$'dan $(\pi, 0)$'a giden bir yörüngede iki uçta da $E \to 1$ olurdu, bu imkânsızdır; geri dönen yörünge için de aynısı geçerlidir.
 3. Hayır. Sönümlü alanlar, $[-\pi, \pi] \times [-2, 2]$ bölgesinde sönümsüz alana $d_1 \le 3\varepsilon$ kadar yakındır, eyer bağlantıları yoktur ve bir denklik eyer bağlantılarını eyer bağlantılarına götürür. $0$ noktasındaki merkez de, @prop:sst-center önermesindeki gibi bozulur.
 :::
 
@@ -89,7 +89,7 @@ ardından yeniden $(1, 0)$ gelir. Yani asal periyot $10$'dur ve $G_5$'in $25$ no
 2. Terimlerin sınırları $2^{-k-1}$'dir, bu yüzden seri Weierstrass testiyle düzgün yakınsar ve $u_1$ sürekli ve periyodiktir. O zaman
 $$ 2u_1(x) - u_1(2x) = \sum_{k \ge 0} 2^{-k} \sin(2^{k+1}\pi x) - \sum_{k \ge 0} 2^{-k-1} \sin(2^{k+2}\pi x) = \sin 2\pi x , $$
 çünkü ikinci toplam, birincinin $k = 0$ terimi çıkarılmış hâlidir. $P$ içindeki çözüm tektir, çünkü denklem $u \mapsto \frac12(\sin 2\pi x + u(2x))$ büzülmesinin sabit nokta denklemidir.
-3. $0.12 \cdot 0.665 = 0.080$, gerçek değer ise $0.0635$'tir. $\varepsilon = 0.12$ küçük değildir ve yüksek mertebeden terimler birinci mertebe değerini yaklaşık yüzde $20$ düşürür. $u_1$'in $k$ numaralı teriminin türevi her $k$ için $\pi$ büyüklüğündedir, yani türevlerin serisi ıraksar. @fig:sst-expanding içindeki $h - x$'in pürüzlülüğü budur.
+3. $0.12 \cdot 0.665 = 0.080$, gerçek değer ise $0.0635$'tir. $\varepsilon = 0.12$ küçük değildir ve yüksek mertebeden terimler birinci mertebe değerini yaklaşık $\%20$ düşürür. $u_1$'in $k$ numaralı teriminin türevi her $k$ için $\pi$ büyüklüğündedir, yani türevlerin serisi ıraksar. @fig:sst-expanding içindeki $h - x$'in pürüzlülüğü budur.
 :::
 
 ::: solution exr:sst-gradient-torus
@@ -129,8 +129,8 @@ $$ 2u_1(x) - u_1(2x) = \sum_{k \ge 0} 2^{-k} \sin(2^{k+1}\pi x) - \sum_{k \ge 0}
 
 ::: solution exr:sst-anosov
 1. Kapalı bir manifoldun bir $f$ difeomorfizması, her noktada teğet uzay $E^s_x \oplus E^u_x$ olarak sürekli biçimde ayrışıyorsa, ayrışım $Df$ altında değişmezse ve bir $\lambda < 1$ için $E^s$ üzerinde $\lVert Df^n v \rVert \le C\lambda^n \lVert v \rVert$, $E^u$ üzerinde $\lVert Df^{-n} v \rVert \le C\lambda^n \lVert v \rVert$ ise bir U-sistemidir. Bir akış için ayrışımın üçüncü bir toplam terimi vardır: alanın yönü. Kedi dönüşümü için $E^s_x$ ve $E^u_x$ her noktada $e_s$ ve $e_u$ boyunca geçen doğrulardır; $C = 1$ ve $\lambda = (3 - \sqrt5)/2$.
-2. Kesit eğrilikleri negatif olan kapalı bir Riemann manifoldunun geodezik akışının bir U-sistemi olduğunu ispatlar. Negatif eğrilik, bir geodeziğe ortogonal Jacobi alanlarının üstel olarak büyümesini ya da azalmasını sağlar ve bunlar kararlı ve kararsız yönleri verir.
-3. @thm:sst-cat-map ispatında pertürbasyonlar düzlemin $\mathbb{Z}^2$-periyodik dönüşümleridir; periyodiklik onları sınırlı yapar ve supremum normuyla tek bir Banach uzayına yerleştirir. Genel bir kapalı manifoldda doğrusal bir uzay üzerinden örtü yoktur. Anosov, üstel dönüşüm aracılığıyla yerel haritalarda yazılmış, yörüngeler boyunca sürekli kesitlerle çalışır ve manifoldun kompaktlığı, periyodikliğin verdiği düzgün sınırları sağlar. Ayrışımın sürekliliği ve düzgün $C$ ve $\lambda$ sabitleri, $A$'nın sabit özdoğrularının yerini alır. Ayrıca bu geodezik akışların ergodik olduğunu da ispatlar; bu, Hopf'un yüzeyler üzerindeki çalışmasını genişletir. Okur kesin ifadeleri monografiyle karşılaştırarak kontrol etmelidir.
+2. Kesit eğrilikleri negatif olan kapalı bir Riemann manifoldunun jeodezik akışının bir U-sistemi olduğunu ispatlar. Negatif eğrilik, bir geodeziğe ortogonal Jacobi alanlarının üstel olarak büyümesini ya da azalmasını sağlar ve bunlar kararlı ve kararsız yönleri verir.
+3. @thm:sst-cat-map ispatında pertürbasyonlar düzlemin $\mathbb{Z}^2$-periyodik dönüşümleridir; periyodiklik onları sınırlı yapar ve supremum normuyla tek bir Banach uzayına yerleştirir. Genel bir kapalı manifoldda doğrusal bir uzay üzerinden örtü yoktur. Anosov, üstel dönüşüm aracılığıyla yerel haritalarda yazılmış, yörüngeler boyunca sürekli kesitlerle çalışır ve manifoldun kompaktlığı, periyodikliğin verdiği düzgün sınırları sağlar. Ayrışımın sürekliliği ve düzgün $C$ ve $\lambda$ sabitleri, $A$'nın sabit özdoğrularının yerini alır. Ayrıca bu jeodezik akışların ergodik olduğunu da ispatlar; bu, Hopf'un yüzeyler üzerindeki çalışmasını genişletir. Okur kesin ifadeleri monografiyle karşılaştırarak kontrol etmelidir.
 :::
 
 ::: solution exr:sst-peixoto-paper

@@ -39,7 +39,7 @@ Her bölümün parçaları aynıdır.
 
 ## İspatlar
 
-Bu kitaptaki her önerme bir ispatla birlikte gelir. Saymadaki birçok ispat tek türdendir: aynı kümeyi iki yolla sayarız ve iki cevap eşit olmalıdır. Başka ispatlar bir kümenin nesnelerini başka bir kümenin nesneleriyle bire bir eşleştirir, böylece iki küme aynı büyüklükte olur. Bu türden iyi bir eşleştirme çoğu zaman zor bir sayımı kolay bir sayıma çevirir. Bazı ispatlar, S20'deki gibi $n$ üzerinden tümevarımı kullanır.
+Bu kitaptaki her önerme bir ispatla birlikte gelir. Saymadaki birçok ispat tek türdendir: aynı kümeyi iki yolla sayarız ve iki cevap eşit olmalıdır. Başka ispatlar bir kümenin nesnelerini başka bir kümenin nesneleriyle birebir eşleştirir, böylece iki küme aynı büyüklükte olur. Bu türden iyi bir eşleştirme çoğu zaman zor bir sayımı kolay bir sayıma çevirir. Bazı ispatlar, S20'deki gibi $n$ üzerinden tümevarımı kullanır.
 
 Olasılıkta küçük bir örnek yanıltabilir. 3 durum için yapılan bir sayım doğru görünebilir ama 4 durum için yanlış olabilir. Bu yüzden her formülü elle sıralayabileceğiniz bir durumda deneyin, ona ancak bir ispattan sonra güvenin.
 

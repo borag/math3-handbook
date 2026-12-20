@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:pest-models
 1. Veri, tura sayısı $X$'tir ve $\mathcal{X} = \{0, 1, \dots, 20\}$'dir. Model $\{\operatorname{Bin}(20, p) : p \in [0, 1]\}$'dir, yani $\theta = p$ ve $\Theta = [0, 1]$.
-2. Hayır: $\theta$ ve $-\theta$ aynı $\mathcal{N}(\theta^2, 1)$ dağılımını verir. $[0, \infty)$ üzerinde $\theta \mapsto \theta^2$ dönüşümü bire birdir, bu yüzden model tanımlanabilirdir.
+2. Hayır: $\theta$ ve $-\theta$ aynı $\mathcal{N}(\theta^2, 1)$ dağılımını verir. $[0, \infty)$ üzerinde $\theta \mapsto \theta^2$ dönüşümü birebirdir, bu yüzden model tanımlanabilirdir.
 3. $\frac{nM}{k} = \frac{600}{7} \approx 85.7$ bir tam sayı değildir, bu yüzden olasılık en büyük değerini tam kısım olan $N = 85$'te alır.
 :::
 

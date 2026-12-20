@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:ffld-f8-inverse
-$\alpha^2 + \alpha + 1 = \alpha^5$ olduğundan tersi $\alpha^2$'dir. $100 = 14 \cdot 7 + 2$ olduğundan $\alpha^{100} = \alpha^2$. Karekök için $b = \alpha^k$ ise $2k \equiv 1 \pmod 7$ gerekir, yani $k = 4$ ve $b = \alpha^4 = \alpha^2 + \alpha$. Kontrol: $(\alpha^2 + \alpha)^2 = \alpha^4 + \alpha^2 = \alpha$. Yalnızca bir karekök vardır, çünkü kare alma Frobenius dönüşümüdür ve bire birdir.
+$\alpha^2 + \alpha + 1 = \alpha^5$ olduğundan tersi $\alpha^2$'dir. $100 = 14 \cdot 7 + 2$ olduğundan $\alpha^{100} = \alpha^2$. Karekök için $b = \alpha^k$ ise $2k \equiv 1 \pmod 7$ gerekir, yani $k = 4$ ve $b = \alpha^4 = \alpha^2 + \alpha$. Kontrol: $(\alpha^2 + \alpha)^2 = \alpha^4 + \alpha^2 = \alpha$. Yalnızca bir karekök vardır, çünkü kare alma Frobenius dönüşümüdür ve birebirdir.
 :::
 
 ::: solution exr:ffld-f13-generator
@@ -135,5 +135,5 @@ $F$ indirgenemez olduğundan $\mathbb{F}_p[x]/(F)$ bir cisimdir ve ifadeler onun
 :::
 
 ::: solution exr:ffld-moore
-$K$ cismi $\mathbb{F}_p$'yi içerir ve sıfırdan farklı her eleman $g$'nin bir kuvvetidir, bu yüzden $K = \mathbb{F}_p(g)$. $g$'de değerlendirme $\mathbb{F}_p[x]/(m) \cong \mathbb{F}_p(g) = K$ verir ve $\deg m = n$. $g^{p^n} = g$ olduğundan $m$, $x^{p^n} - x$ polinomunu böler. $K'$ içinde @prop:ffld-roots-xq, $x^{p^n} - x = \prod_{b \in K'}(x - b)$ verir. $K'[x]$ içinde tek türlü çarpanlamayla, monik çarpan $m$, bazı $x - b$ çarpanlarının çarpımıdır, yani $K'$ içinde bir $b$ kökü vardır. O zaman $x \mapsto b$ bir $\mathbb{F}_p[x]/(m) \to K'$ halka dönüşümü tanımlar. Kaynağı bir cisim olduğu için bire birdir ve iki tarafın da $p^n$ elemanı vardır. Bu yüzden $K \cong \mathbb{F}_p[x]/(m) \cong K'$.
+$K$ cismi $\mathbb{F}_p$'yi içerir ve sıfırdan farklı her eleman $g$'nin bir kuvvetidir, bu yüzden $K = \mathbb{F}_p(g)$. $g$'de değerlendirme $\mathbb{F}_p[x]/(m) \cong \mathbb{F}_p(g) = K$ verir ve $\deg m = n$. $g^{p^n} = g$ olduğundan $m$, $x^{p^n} - x$ polinomunu böler. $K'$ içinde @prop:ffld-roots-xq, $x^{p^n} - x = \prod_{b \in K'}(x - b)$ verir. $K'[x]$ içinde tek türlü çarpanlamayla, monik çarpan $m$, bazı $x - b$ çarpanlarının çarpımıdır, yani $K'$ içinde bir $b$ kökü vardır. O zaman $x \mapsto b$ bir $\mathbb{F}_p[x]/(m) \to K'$ halka dönüşümü tanımlar. Kaynağı bir cisim olduğu için birebirdir ve iki tarafın da $p^n$ elemanı vardır. Bu yüzden $K \cong \mathbb{F}_p[x]/(m) \cong K'$.
 :::

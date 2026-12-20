@@ -24,7 +24,7 @@ Aşağıdaki iki durumdan biri ve yalnızca biri geçerlidir.
 ::: proof
 $y_1$, $y_2$; $L y = 0$ denkleminin $y_1(a) = 1$, $y_1'(a) = 0$ ve $y_2(a) = 0$, $y_2'(a) = 1$ koşullarını sağlayan çözümleri olsun. $y_p$ de $L y = g$ denkleminin $y_p(a) = y_p'(a) = 0$ koşullarını sağlayan çözümü olsun. @thm:lvar-global gereğince bunlar $[a, b]$ aralığının tamamında vardır. $L y = g$ denkleminin her çözümü, tek bir $(c_1, c_2)$ ikilisi için $y = y_p + c_1 y_1 + c_2 y_2$ biçimindedir; bu ikili $c_1 = y(a)$ ve $c_2 = y'(a)$'dır. $B_j$ formları doğrusal olduğundan, $y$'nin @eq:bvp-full problemini çözmesi için gerek ve yeter koşul şudur:
 $$ M \begin{pmatrix} c_1 \\ c_2 \end{pmatrix} = \begin{pmatrix} \gamma_1 - B_1 y_p \\ \gamma_2 - B_2 y_p \end{pmatrix} , \qquad M = \begin{pmatrix} B_1 y_1 & B_1 y_2 \\ B_2 y_1 & B_2 y_2 \end{pmatrix} . $$ {#eq:bvp-matrix}
-$g = 0$ için $y_p = 0$ olur. Bu yüzden homojen problemin çözümleri, $M c = 0$ olan $c_1 y_1 + c_2 y_2$ fonksiyonlarıdır ve $c \mapsto c_1 y_1 + c_2 y_2$ dönüşümü bire birdir.
+$g = 0$ için $y_p = 0$ olur. Bu yüzden homojen problemin çözümleri, $M c = 0$ olan $c_1 y_1 + c_2 y_2$ fonksiyonlarıdır ve $c \mapsto c_1 y_1 + c_2 y_2$ dönüşümü birebirdir.
 
 Homojen problemin yalnızca sıfır çözümü varsa, $M c = 0$ yalnızca $c = 0$ için sağlanır. Dolayısıyla $\det M \ne 0$ olur ve @eq:bvp-matrix sisteminin her sağ taraf için tek bir $c$ çözümü vardır. Bu birinci durumdur.
 

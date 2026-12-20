@@ -14,7 +14,7 @@ Bu kitabın on iki bölümü, kısa başlıklarla, kesimlerine göre renklendiri
 
 ## Neden okumalı
 
-Yeni bir nesne ailesi hakkında öğrendiğiniz ilk olgu çoğu zaman bir sayıdır ve bir sayımın iyi bir ispatı çoğu zaman nesneleri de açıklar. Aynı birkaç yöntem kafes yollarını, bir altıgenin döşemelerini, permütasyonları inversiyonlarına göre, sayıların bölüntülerini, bir örüntüden kaçınan kelimeleri, ağaçları ve çizgeleri ve simetriye göre boyamaları sayar. Algoritmaların analizi, istatistiksel fizik, kodlar kuramı ve temsil kuramı bu yöntemleri her gün kullanır. Kitap sizi D5 Kodlama Kuramı, D6 Cebirsel Kombinatorik ve D13 Kısmi Sıralı Kümeler, Kafesler ve Matroidler kitaplarına da hazırlar.
+Yeni bir nesne ailesi hakkında öğrendiğiniz ilk olgu çoğu zaman bir sayıdır ve bir sayımın iyi bir ispatı çoğu zaman nesneleri de açıklar. Aynı birkaç yöntem kafes yollarını, bir altıgenin döşemelerini, permütasyonları inversiyonlarına göre, sayıların bölüntülerini, bir örüntüden kaçınan kelimeleri, ağaçları ve çizgeleri ve simetri farkıyla boyamaları sayar. Algoritmaların analizi, istatistiksel fizik, kodlar teorisi ve temsil teorisi bu yöntemleri her gün kullanır. Kitap sizi D5 Kodlama Teorisi, D6 Cebirsel Kombinatorik ve D13 Kısmi Sıralı Kümeler, Kafesler ve Matroidler kitaplarına da hazırlar.
 
 Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
@@ -26,13 +26,13 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 - bir sayma problemini bir transfer matrisiyle ya da bir sonlu otomatla çözmek ve büyüme hızını en büyük özdeğerden okumak;
 - bir nesne sınıfını sembolik yöntemle, etiketsiz ve etiketli nesneler için, üreteç fonksiyonu için bir denkleme çevirmek ve üstel formülü kullanmak;
 - bir kısmi sıralamanın Möbius fonksiyonunu hesaplamak ve kümeler, bölenler, alt uzaylar ve küme bölüntüleri üzerinde Möbius ters çevirmesini kullanmak;
-- nesneleri simetriye göre Burnside lemması ve Pólya teoremiyle saymak;
+- nesneleri simetri farkıyla Burnside lemması ve Pólya teoremiyle saymak;
 - bir üreteç fonksiyonun katsayılarını kutuplarından, eyer noktası sınırıyla ve tekillik analizinin ilk kurallarıyla tahmin etmek;
 - bir kuvvet serisinin tersini Lagrange ters çevirme formülüyle bulmak ve bununla düzlem ağaçlarını, etiketli ağaçları ve ormanları ve dereceleri verilmiş ağaçları saymak.
 
 ## Bu kitap kimler için
 
-Kitap, D1 Ayrık Matematik ve A1 Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve bilgisayar biliminin ve cebirin kullandığı kombinatoriği isteyen yetişkinler için de yazılmıştır. D11 Olimpiyat Kombinatoriği kitabını bitirmiş olimpiyat öğrencileri, oradaki birçok hilenin arkasındaki kuramı burada bulur.
+Kitap, D1 Ayrık Matematik ve A1 Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve bilgisayar biliminin ve cebirin kullandığı kombinatoriği isteyen yetişkinler için de yazılmıştır. D11 Olimpiyat Kombinatoriği kitabını bitirmiş olimpiyat öğrencileri, oradaki birçok hilenin arkasındaki teoriyi burada bulur.
 
 D1'in Bölüm 1 ile 8 arası ve Bölüm 11 gerekir. Bu bölümler sayma ilkelerini, binom katsayılarını ve kafes yollarını, içerme ve dışlamayı, indirgeme bağıntılarını ve üreteç fonksiyonları öğretir. Catalan sayılarını, tam sayı ve küme bölüntülerini, Stirling sayılarını ve Cayley formülüyle ağaçları da öğretir. A1'in Bölüm 3, 4, 7 ve 8'i gerekir: matrisler ve kuvvetleri, vektör uzayları, bir permütasyonun işaretiyle determinantlar ve özdeğerler. Tümevarımla ispat ve kümeler, fonksiyonlar ve bağıntılar için F1 İspatlar gerekir. Bu kitap bu konuları yeniden öğretmez. Her bölüm, kullandığı D1 ve A1 sonuçlarını kaynağıyla hatırlatan kısa bir paragrafla başlar ve sonra devam eder.
 
@@ -52,7 +52,7 @@ Her bölümün kısımları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları araştırma makalelerinden ve klasik kitaplardan alınmıştır. Her alıştırmanın, kendi bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bazı kısımlar, “Bağlantı: N1” gibi başka bir kitabın işaretini taşır. Bu Bağlantı kısımları, N1 Analiz kitabındaki kalkülüsü ya da P1 Olasılık kitabındaki olasılığı kullanır; bu kitabın onlara ihtiyacı yoktur. Seriler karmaşık ya da gerçel bir değişkenin fonksiyonları olduğunda bir sonucun nereye vardığını gösterirler. Bölüm 11'de bunlardan üç tane vardır: yakınsaklık yarıçapı, eyer noktası ve tekillikler için. Bölüm 12'de rastgele ağaçlar üzerine bir tane vardır. Bir Bağlantı kısmını atlayabilirsiniz; işareti olmayan hiçbir kısım ona dayanmaz.
+Bazı kısımlar, “Bağlantı: N1” gibi başka bir kitabın işaretini taşır. Bu Bağlantı kısımları, N1 Analiz kitabındaki kalkülüsü ya da P1 Olasılık kitabındaki olasılığı kullanır; bu kitabın onlara ihtiyacı yoktur. Seriler karmaşık ya da gerçek bir değişkenin fonksiyonları olduğunda bir sonucun nereye vardığını gösterirler. Bölüm 11'de bunlardan üç tane vardır: yakınsaklık yarıçapı, eyer noktası ve tekillikler için. Bölüm 12'de rastgele ağaçlar üzerine bir tane vardır. Bir Bağlantı kısmını atlayabilirsiniz; işareti olmayan hiçbir kısım ona dayanmaz.
 
 Bu kitapta Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu, serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. F1, Bölüm 12 Lean okumayı öğretir.
 
@@ -68,11 +68,11 @@ Bir formülü $n$'nin birçok değeri için kontrol etmekte bilgisayar yararlıd
 
 Kitap D1'in gösterimini kullanır. Bir formal kuvvet serisinin değişkeni $x$'tir ve $[x^n] F(x)$, $F(x)$ içinde $x^n$'nin katsayısıdır. Bir sıradan üreteç fonksiyon $A(x) = \sum a_n x^n$, bir üstel üreteç fonksiyon da $\hat{A}(x) = \sum a_n x^n / n!$ biçimindedir. Sembolik yöntemde bir nesne sınıfı el yazısı bir harfle, üreteç fonksiyonu da aynı harfin italiğiyle gösterilir: $\mathcal{A}$ ve $A(x)$ gibi. $z$ harfi karmaşık bir değişkendir ve yalnızca Bölüm 11'de ve Bağlantı kısımlarında görünür. $q$ harfi, Bölüm 4 ve 5'teki q-analogların değişkenidir; $u$ da iki değişkenli bir üreteç fonksiyonda ikinci bir parametreyi işaretler.
 
-Bir permütasyon, tek satır gösteriminde bir $w = w_1 w_2 \cdots w_n$ kelimesidir; yani $w_i$, $i$'nin görüntüsüdür. Bölüm 8 ve 10, D1, Bölüm 8'deki devir gösterimini de kullanır. Bölüm 4, $[n]_q = 1 + q + \dots + q^{n-1}$ ifadesini, q-faktöriyeli ve Gauss binom katsayısını tanımlar. Bir kısmi sıralamanın Möbius fonksiyonu $\mu(s, t)$'dir ve Bölüm 9, sayılar kuramının $\mu(n)$ Möbius fonksiyonunun bölenlerin sıralamasında $\mu(1, n)$ olduğunu gösterir. “D1, Kısım 7.4” gibi bir gönderme, D1'in bir kısmını gösterir.
+Bir permütasyon, tek satır gösteriminde bir $w = w_1 w_2 \cdots w_n$ kelimesidir; yani $w_i$, $i$'nin görüntüsüdür. Bölüm 8 ve 10, D1, Bölüm 8'deki devir gösterimini de kullanır. Bölüm 4, $[n]_q = 1 + q + \dots + q^{n-1}$ ifadesini, q-faktöriyeli ve Gauss binom katsayısını tanımlar. Bir kısmi sıralamanın Möbius fonksiyonu $\mu(s, t)$'dir ve Bölüm 9, sayı teorisinin $\mu(n)$ Möbius fonksiyonunun bölenlerin sıralamasında $\mu(1, n)$ olduğunu gösterir. “D1, Kısım 7.4” gibi bir gönderme, D1'in bir kısmını gösterir.
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ve 2, eşleme yöntemlerini verir: eşlemeler, işaret değiştiren involüsyonlar ve involüsyon ilkesi ve kesişmeyen yolların bir determinantla sayılması. Kesim II, Bölüm 3 ile 5 arası, permütasyonlar ve kelimeler üzerindeki istatistikleri, bunların q-analoglarını ve Euler'in, Jacobi'nin ve Rogers ile Ramanujan'ın bölüntü özdeşliklerini inceler. Kesim III, Bölüm 6 ile 8 arası, üreteç fonksiyonları bir yöntem olarak kullanır: rasyonel fonksiyonlar ve transfer matrisleri, sonra etiketsiz ve etiketli nesneler için sembolik yöntem. Kesim IV, Bölüm 9 ve 10, sıra ve simetriyi ekler: Möbius fonksiyonlarıyla kısmi sıralamalar ve Burnside lemması ile Pólya teoremiyle simetriye göre sayma. Kesim V, Bölüm 11 ve 12, katsayıları tahmin eder ve kuvvet serilerinin tersini alır; ağaçların sayılmasıyla biter.
+Kesim I, Bölüm 1 ve 2, eşleme yöntemlerini verir: eşlemeler, işaret değiştiren involüsyonlar ve involüsyon ilkesi ve kesişmeyen yolların bir determinantla sayılması. Kesim II, Bölüm 3 ile 5 arası, permütasyonlar ve kelimeler üzerindeki istatistikleri, bunların q-analoglarını ve Euler'in, Jacobi'nin ve Rogers ile Ramanujan'ın bölüntü özdeşliklerini inceler. Kesim III, Bölüm 6 ile 8 arası, üreteç fonksiyonları bir yöntem olarak kullanır: rasyonel fonksiyonlar ve transfer matrisleri, sonra etiketsiz ve etiketli nesneler için sembolik yöntem. Kesim IV, Bölüm 9 ve 10, sıra ve simetriyi ekler: Möbius fonksiyonlarıyla kısmi sıralamalar ve Burnside lemması ile Pólya teoremiyle simetri farkıyla sayma. Kesim V, Bölüm 11 ve 12, katsayıları tahmin eder ve kuvvet serilerinin tersini alır; ağaçların sayılmasıyla biter.
 
 ## Okuma yolları
 

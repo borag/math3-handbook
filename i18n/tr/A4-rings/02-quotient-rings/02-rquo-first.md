@@ -31,7 +31,7 @@ dönüşümü bir halka izomorfizmasıdır.
 :::
 
 ::: proof
-Çekirdek, @thm:rng-kernel-ideal gereğince bir idealdir. Görüntü $\varphi(1) = 1$'i içerir ve farklar ile çarpımlar altında kapalıdır, çünkü $\varphi(a) - \varphi(b) = \varphi(a - b)$ ve $\varphi(a)\varphi(b) = \varphi(ab)$. Dolayısıyla @prop:rng-subring-test gereğince bir alt halkadır. $I = \ker\varphi$ ile @prop:rquo-universal gereğince $\bar\varphi$ bir halka homomorfizmasıdır ve $\varphi(R)$ üzerine örtendir. Bire birdir, çünkü $\bar\varphi(a + \ker\varphi) = 0$ demek $a \in \ker\varphi$ demektir, yani $a + \ker\varphi$ sıfır sınıfıdır. Bire bir örten bir halka homomorfizması bir [[ring-isomorphism|halka izomorfizmasıdır]].
+Çekirdek, @thm:rng-kernel-ideal gereğince bir idealdir. Görüntü $\varphi(1) = 1$'i içerir ve farklar ile çarpımlar altında kapalıdır, çünkü $\varphi(a) - \varphi(b) = \varphi(a - b)$ ve $\varphi(a)\varphi(b) = \varphi(ab)$. Dolayısıyla @prop:rng-subring-test gereğince bir alt halkadır. $I = \ker\varphi$ ile @prop:rquo-universal gereğince $\bar\varphi$ bir halka homomorfizmasıdır ve $\varphi(R)$ üzerine örtendir. Birebirdir, çünkü $\bar\varphi(a + \ker\varphi) = 0$ demek $a \in \ker\varphi$ demektir, yani $a + \ker\varphi$ sıfır sınıfıdır. Birebir örten bir halka homomorfizması bir [[ring-isomorphism|halka izomorfizmasıdır]].
 :::
 
 Bu, toplamsal gruplar için @thm:hom-first-isomorphism teoremidir ve çarpımlar için bir satır daha ekler. Bir $R/I$ bölüm halkasını belirlemek için $R$'den bilinen bir halkaya bir $\varphi$ homomorfizması bulun, görüntüsünü bulun ve çekirdeğinin tam olarak $I$ olduğunu gösterin. $I \subseteq \ker\varphi$ kapsaması çoğunlukla $I$'nın üreteçleri üzerinde bir kontroldür. Öbür kapsama bir gerekçe ister ve kalanlı bölme bunu çoğu zaman sağlar.

@@ -35,7 +35,7 @@ $p \neq 7$ bir tek asal olsun. Ancak ve ancak $p \equiv \pm 1, \pm 3, \pm 9 \pmo
 :::
 
 ::: exercise exr:rcp-jacobi-21 {level=2}
-21 modülünde $\left(\frac{a}{21}\right) = 1$ olan birimsel $a$ elemanlarını ve 21 modülünde kare olan birimsel elemanları ayrı ayrı sıralayın. Hangi birimsel elemanlar birinci listede olup ikinci listede yoktur?
+21 modülünde $\left(\frac{a}{21}\right) = 1$ olan tersinir $a$ elemanlarını ve 21 modülünde kare olan tersinir elemanları ayrı ayrı sıralayın. Hangi tersinir elemanlar birinci listede olup ikinci listede yoktur?
 :::
 
 ::: exercise exr:rcp-8k3 {level=2}
@@ -70,7 +70,7 @@ $m \geq 2$ olsun ve $q$, $F_m = 2^{2^m} + 1$ sayısının bir asal çarpanı ols
 :::
 
 ::: exercise exr:rcp-composite-test {level=3}
-$n > 1$ tek sayı olsun ve kare olmasın. $n$ modülünde $\left(\frac{a}{n}\right) = -1$ olan bir birimsel $a$ elemanı bulunduğunu gösterin. İpucu: $n$'nin asal çarpanlara ayrılışında üssü tek olan bir $p$ asalı vardır.
+$n > 1$ tek sayı olsun ve kare olmasın. $n$ modülünde $\left(\frac{a}{n}\right) = -1$ olan bir tersinir $a$ elemanı bulunduğunu gösterin. İpucu: $n$'nin asal çarpanlara ayrılışında üssü tek olan bir $p$ asalı vardır.
 :::
 
 ::: exercise exr:rcp-eisenstein-even {level=4 source=eisenstein1844}
@@ -82,11 +82,11 @@ Eisenstein'ın notu $u = 2, 4, \dots, p - 1$ çift sayılarını kullanır. $p$ 
 :::
 
 ::: exercise exr:rcp-rousseau {level=4 source=rousseau1991}
-Rousseau'nun ispatı, $pq$ modülünde birimsel elemanlardan oluşan iki kümeyi karşılaştırır; bu kümelerin her biri, her birimsel $x$ elemanı için $x$ ile $-x$'ten birini içerir. Çin kalan teoremi gereğince $pq$ modülünde bir birimsel eleman, $p$ ve $q$ modülünde birer birimsel elemandan oluşan bir çifttir.
+Rousseau'nun ispatı, $pq$ modülünde tersinir elemanlardan oluşan iki kümeyi karşılaştırır; bu kümelerin her biri, her tersinir $x$ elemanı için $x$ ile $-x$'ten birini içerir. Çin kalan teoremi gereğince $pq$ modülünde bir tersinir eleman, $p$ ve $q$ modülünde birer tersinir elemandan oluşan bir çifttir.
 
 1. $T$, $1 \leq a \leq p - 1$ ve $1 \leq b \leq (q - 1)/2$ olan $(a, b)$ ikilileri olsun. $T$'nin çarpımının $\left((-1)^{(q-1)/2}, (-1)^{\frac{p-1}{2} \cdot \frac{q+1}{2}}\right)$ olduğunu gösterin.
-2. $S$, $1 \leq x \leq (pq - 1)/2$ olan, $pq$ modülündeki birimsel $x$ elemanları olsun. $S$'nin çarpımının $p$ modülünde $(-1)^{(q-1)/2} \left(\frac{q}{p}\right)$ ile, $q$ modülünde $(-1)^{(p-1)/2} \left(\frac{p}{q}\right)$ ile denk olduğunu gösterin.
-3. $S$ ve $T$'nin çarpımları ortak bir işarete kadar aynıdır. Buradan karesel karşılıklılık yasasını çıkarın.
+2. $S$, $1 \leq x \leq (pq - 1)/2$ olan, $pq$ modülündeki tersinir $x$ elemanları olsun. $S$'nin çarpımının $p$ modülünde $(-1)^{(q-1)/2} \left(\frac{q}{p}\right)$ ile, $q$ modülünde $(-1)^{(p-1)/2} \left(\frac{p}{q}\right)$ ile denk olduğunu gösterin.
+3. $S$ ve $T$'nin çarpımları ortak bir işaret farkıyla aynıdır. Buradan karesel karşılıklılık yasasını çıkarın.
 :::
 
 ::: exercise exr:rcp-lemmermeyer {level=4 source=lemmermeyer2000}

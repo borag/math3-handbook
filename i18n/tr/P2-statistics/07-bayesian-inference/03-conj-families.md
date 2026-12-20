@@ -24,7 +24,7 @@ $\lambda \sim \operatorname{Gamma}(a, b)$ olsun; burada $a$ şekil, $b$ hız par
 :::
 
 ::: proof
-1. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i e^{-\lambda} \lambda^{x_i} \propto \lambda^{a+s-1}e^{-(b+n)\lambda}$; bu, bir sabit çarpan dışında şekli $a + s$ ve hızı $b + n$ olan gama yoğunluğudur.
+1. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i e^{-\lambda} \lambda^{x_i} \propto \lambda^{a+s-1}e^{-(b+n)\lambda}$; bu, bir sabit çarpan farkıyla şekli $a + s$ ve hızı $b + n$ olan gama yoğunluğudur.
 2. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i \lambda e^{-\lambda x_i} = \lambda^{a+n-1}e^{-(b+s)\lambda}$.
 :::
 

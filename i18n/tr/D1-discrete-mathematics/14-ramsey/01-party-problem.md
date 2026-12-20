@@ -53,7 +53,7 @@ $0, 1, 2, 3, 4$ köşelerini bir çember üzerine yerleştirin. $\{i, j\}$ ayrı
 
 Demek ki 6, parti probleminin önermesinin geçerli olduğu en küçük kişi sayısıdır. Kısım 2'nin diliyle bu, $R(3, 3) = 6$ demektir.
 
-@ex:ram-k5 içindeki boyama, köşelerin adları dışında, türünün tek örneğidir. Tek renkli üçgen içermeyen herhangi bir $K_5$ boyaması alın. Bir köşenin üç kırmızı ayrıtı olsaydı, @thm:r33 ispatı onun komşuları ve kendisi arasında tek renkli bir üçgen bulurdu. Bu yüzden her köşenin en çok iki kırmızı ve en çok iki mavi ayrıtı vardır. Köşenin dört ayrıtı olduğundan her renkten tam iki ayrıt vardır. O zaman kırmızı çizge 5 köşe üzerinde 2-düzenlidir, yani ayrık döngülerin birleşimidir. Her döngünün en az 3 köşesi vardır ve 5, her biri en az 3 olan iki ya da daha fazla sayının toplamı değildir. Bu yüzden kırmızı çizge uzunluğu 5 olan tek bir döngüdür, mavi çizge de öyledir.
+@ex:ram-k5 içindeki boyama, köşelerin adları farkıyla, türünün tek örneğidir. Tek renkli üçgen içermeyen herhangi bir $K_5$ boyaması alın. Bir köşenin üç kırmızı ayrıtı olsaydı, @thm:r33 ispatı onun komşuları ve kendisi arasında tek renkli bir üçgen bulurdu. Bu yüzden her köşenin en çok iki kırmızı ve en çok iki mavi ayrıtı vardır. Köşenin dört ayrıtı olduğundan her renkten tam iki ayrıt vardır. O zaman kırmızı çizge 5 köşe üzerinde 2-düzenlidir, yani ayrık döngülerin birleşimidir. Her döngünün en az 3 köşesi vardır ve 5, her biri en az 3 olan iki ya da daha fazla sayının toplamı değildir. Bu yüzden kırmızı çizge uzunluğu 5 olan tek bir döngüdür, mavi çizge de öyledir.
 
 ## Daha fazla üçgen
 

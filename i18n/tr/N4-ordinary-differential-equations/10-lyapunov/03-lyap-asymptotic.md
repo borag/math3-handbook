@@ -42,7 +42,7 @@ Asimptotik kararlı bir denge noktası, bir yuvarın noktalarını çeker. Onun 
 $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin asimptotik kararlı bir denge noktası olsun. $\mathbf{p}$ noktasının **çekim havzası** (basin of attraction), çözümü $\varphi_t(\boldsymbol{\xi})$ her $t \ge 0$ için var olan ve $t \to \infty$ iken $\mathbf{p}$'ye yakınsayan $\boldsymbol{\xi} \in W$ noktalarının $\mathcal{A}(\mathbf{p})$ kümesidir.
 :::
 
-@def:lyap-asymptotic gereğince havza $B_\eta$ yuvarını içerir. Havza değişmez bir kümedir (@def:exu-invariant), çünkü aynı yörüngedeki iki noktanın geleceği, zamanda bir kaymaya kadar aynıdır. Akışın sürekliliği gereğince havza aynı zamanda açıktır (@exr:lyap-basin-open). $\mathcal{A}(\mathbf{p}) = W$ olduğunda $\mathbf{p}$ noktasının global olarak asimptotik kararlı olduğunu söyleriz. @ex:lyap-cubic-pair içinde orijin global olarak asimptotik kararlıdır, çünkü $V$ bütün $\mathbb{R}^2$ üzerinde kesindir ve her $V \le c$ dairesi kompakttır. Sıradaki önerme bu argümanı genel olarak verir.
+@def:lyap-asymptotic gereğince havza $B_\eta$ yuvarını içerir. Havza değişmez bir kümedir (@def:exu-invariant), çünkü aynı yörüngedeki iki noktanın geleceği, zamanda bir kayma farkıyla aynıdır. Akışın sürekliliği gereğince havza aynı zamanda açıktır (@exr:lyap-basin-open). $\mathcal{A}(\mathbf{p}) = W$ olduğunda $\mathbf{p}$ noktasının global olarak asimptotik kararlı olduğunu söyleriz. @ex:lyap-cubic-pair içinde orijin global olarak asimptotik kararlıdır, çünkü $V$ bütün $\mathbb{R}^2$ üzerinde kesindir ve her $V \le c$ dairesi kompakttır. Sıradaki önerme bu argümanı genel olarak verir.
 
 ::: proposition prop:lyap-sublevel (Alt düzey kümeleri havzanın içindedir)
 $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin bir denge noktası, $V \colon U \to \mathbb{R}$ fonksiyonu $\mathbf{p}$ noktasında bir Lyapunov fonksiyonu ve $c > 0$ olsun. Şu kümenin kompakt olduğunu varsayın:
@@ -86,7 +86,7 @@ Havza bilinmediğinde bir program onu tahmin edebilir. Bir nokta ızgarası alı
 7. $\quad$ $\boldsymbol{\xi}$ noktasını çekilmeyen olarak işaretleyin
 :::
 
-$r$ yarıçapı, $B_r$ yuvarı @prop:lyap-sublevel içindeki bir $\Omega_c$ kümesi gibi çekildiği bilinen bir bölgede kalacak kadar küçük olmalıdır. O zaman çekilen olarak işaretlenen bir nokta, adımların hatası dışında gerçekten çekilir. Çekilmeyen olarak işaretlenen bir nokta yalnızca yavaş olabilir, bu yüzden havza tahmini küçük tarafta hata yapar. Bu ciltteki `lyapunov` Go paketi yöntemi `Basin` olarak içerir. Adım 3 ile 6 arasındaki döngü şudur.
+$r$ yarıçapı, $B_r$ yuvarı @prop:lyap-sublevel içindeki bir $\Omega_c$ kümesi gibi çekildiği bilinen bir bölgede kalacak kadar küçük olmalıdır. O zaman çekilen olarak işaretlenen bir nokta, adımların hatası farkıyla gerçekten çekilir. Çekilmeyen olarak işaretlenen bir nokta yalnızca yavaş olabilir, bu yüzden havza tahmini küçük tarafta hata yapar. Bu ciltteki `lyapunov` Go paketi yöntemi `Basin` olarak içerir. Adım 3 ile 6 arasındaki döngü şudur.
 
 ```go file=examples/N4/lyapunov/lyapunov.go region=lyap-basin
 for t := 0.0; t <= T; t += h {

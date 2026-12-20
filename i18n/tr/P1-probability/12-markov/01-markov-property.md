@@ -24,7 +24,7 @@ koşulu her $n \ge 0$ için ve $\mathbb{P}(X_0 = i_0, \dots, X_n = i) > 0$ olan 
 
 @eq:markov-property denklemi **Markov özelliği**dir. İki şey söyler. Bütün geçmiş verildiğinde bir sonraki durumun dağılımı yalnızca şimdiki $i$ durumuna bağlıdır. Bu dağılım her $n$ anında aynıdır: $P(i, \cdot)$ satırı $n$'ye bağlı değildir. Bu ikinci özelliğe sahip zincirlere zamana göre homojen denir. Bu kitapta her zincir zamana göre homojendir.
 
-Markov zinciri kavramı ölçü kuramından daha eskidir. Andrei Markov onu 1906'da büyük sayılar yasasının bazı bağımlı değişkenler için de geçerli olduğunu göstermek amacıyla ortaya koydu [@markov1906]. A1'de Markov zincirleriyle bir matrisin bir vektörle çarpımı olarak karşılaştınız. Bu bölüm onları rastgele diziler olarak kurar ve matrisler yerine toplamları kullanır. A1'i okuyan okur matris biçimini @sec:markov-n-step kısmının sonundaki bağlantı kısmında bulur.
+Markov zinciri kavramı ölçü teorisinden daha eskidir. Andrei Markov onu 1906'da büyük sayılar yasasının bazı bağımlı değişkenler için de geçerli olduğunu göstermek amacıyla ortaya koydu [@markov1906]. A1'de Markov zincirleriyle bir matrisin bir vektörle çarpımı olarak karşılaştınız. Bu bölüm onları rastgele diziler olarak kurar ve matrisler yerine toplamları kullanır. A1'i okuyan okur matris biçimini @sec:markov-n-step kısmının sonundaki bağlantı kısmında bulur.
 
 ## Yollar ve olasılıkları
 

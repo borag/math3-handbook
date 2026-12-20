@@ -6,16 +6,16 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir bilgisayar bir gerçek sayıyı sabit sayıda ikili rakamla saklar. N1, `float64` biçimini anlattı (@def:num-float): bir sayı, 53 ikili rakamlı bir $m$ tam sayısı için $\pm m \cdot 2^{E - 52}$ biçimindedir ve aralık içindeki bir $x$ gerçek sayısının saklanan değeri $\operatorname{fl}(x)$, bu biçimdeki en yakın sayıdır. Bu biçimden bir sayıya ihtiyacımız var.
+Bir bilgisayar bir gerçek sayıyı sabit sayıda ikili basamakla saklar. N1, `float64` biçimini anlattı (@def:num-float): bir sayı, 53 ikili basamaklı bir $m$ tam sayısı için $\pm m \cdot 2^{E - 52}$ biçimindedir ve aralık içindeki bir $x$ gerçek sayısının saklanan değeri $\operatorname{fl}(x)$, bu biçimdeki en yakın sayıdır. Bu biçimden bir sayıya ihtiyacımız var.
 
 ::: definition def:nla-machine-epsilon (Makine epsilonu) {lean="none: the rounding model is an assumption about the hardware; the proofs of backward stability are in C3"}
 Bir kayan noktalı biçimin **makine epsilonu** (machine epsilon) $\varepsilon_{\mathrm{mach}}$, 1'den bir sonraki daha büyük kayan noktalı sayıya olan uzaklıktır. Birim yuvarlama $u = \varepsilon_{\mathrm{mach}} / 2$ sayısıdır.
 :::
 
-`float64` biçiminde 1 ile 2 arasındaki ardışık sayılar arasındaki uzaklık $2^{-52}$'dir. Bu yüzden $\varepsilon_{\mathrm{mach}} = 2^{-52} \approx 2.2 \cdot 10^{-16}$ ve $u = 2^{-53}$ olur; bu, @prop:num-rounding önermesindeki sayıdır. Aralarında [@trefethenbau1997] de olmak üzere bazı kitaplar makine epsilonu adını $u$ için kullanır. @fig:nla-floating-line içindeki resim, üç ikili rakamlı bir oyuncak biçimi gösteriyor; orada boşluklar görülebilecek kadar büyüktür.
+`float64` biçiminde 1 ile 2 arasındaki ardışık sayılar arasındaki uzaklık $2^{-52}$'dir. Bu yüzden $\varepsilon_{\mathrm{mach}} = 2^{-52} \approx 2.2 \cdot 10^{-16}$ ve $u = 2^{-53}$ olur; bu, @prop:num-rounding önermesindeki sayıdır. Aralarında [@trefethenbau1997] de olmak üzere bazı kitaplar makine epsilonu adını $u$ için kullanır. @fig:nla-floating-line içindeki resim, üç ikili basamaklı bir oyuncak biçimi gösteriyor; orada boşluklar görülebilecek kadar büyüktür.
 
 ::: figure fig:nla-floating-line {fig=a2-nla-floating-line width=0.95}
-Üç ikili rakamlı bir oyuncak biçimin pozitif sayıları: $e = -2, \dots, 2$ için $(1.d_1 d_2)_2 \cdot 2^e$. Her $[2^e, 2^{e + 1})$ aralığında dört sayı vardır ve boşluk bir aralıktan sonrakine geçerken iki katına çıkar. 1'den sonraki boşluk $\varepsilon_{\mathrm{mach}} = 2^{-2}$'dir. Boşluğun sayıya oranı $\varepsilon_{\mathrm{mach}} / 2$ ile $\varepsilon_{\mathrm{mach}}$ arasında kalır.
+Üç ikili basamaklı bir oyuncak biçimin pozitif sayıları: $e = -2, \dots, 2$ için $(1.d_1 d_2)_2 \cdot 2^e$. Her $[2^e, 2^{e + 1})$ aralığında dört sayı vardır ve boşluk bir aralıktan sonrakine geçerken iki katına çıkar. 1'den sonraki boşluk $\varepsilon_{\mathrm{mach}} = 2^{-2}$'dir. Boşluğun sayıya oranı $\varepsilon_{\mathrm{mach}} / 2$ ile $\varepsilon_{\mathrm{mach}}$ arasında kalır.
 :::
 
 IEEE standardı her işlemin sonucunu bir kez yuvarlar (@rem:num-ieee). Bu yüzden tam olarak saklanan $x$ ve $y$ gerçek sayıları ve $\circ = +, -, \times, /$ işlemlerinin her biri için, sonuç aralık içinde kaldığı sürece şu geçerlidir:
@@ -50,7 +50,7 @@ $x_i y_i$ çarpımı bir kez yuvarlanır. Onu ilk içeren kısmi toplam, ondan s
 $Av$ ve $AB$ çarpımları iç çarpımlardan oluşur, bu yüzden aynı sınır her eleman için geçerlidir. Özellikle $\lvert \operatorname{fl}(Av) - Av \rvert \le \gamma_n \lvert A \rvert \lvert v \rvert$ olur. Burada $\lvert A \rvert$, elemanlarının mutlak değerlerinden oluşan matristir ve eşitsizlik eleman eleman geçerlidir.
 
 ::: check chk:nla-floating
-1. `float32` biçimi 24 ikili rakam saklar. Bu biçimin $\varepsilon_{\mathrm{mach}}$ ve $u$ değerlerini bulun.
+1. `float32` biçimi 24 ikili basamak saklar. Bu biçimin $\varepsilon_{\mathrm{mach}}$ ve $u$ değerlerini bulun.
 2. `float64` için $\gamma_3$ değerini iki basamakla bulun.
 3. `float64` biçiminde $x = (1, 1)$ ve $y = (1, -1 + 2^{-52})$ alın. @eq:nla-dot eşitliği $\hat{s}$ değerinin bağıl hatası hakkında ne söyler?
 :::

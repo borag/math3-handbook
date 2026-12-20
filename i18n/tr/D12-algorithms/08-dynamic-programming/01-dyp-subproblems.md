@@ -1,5 +1,5 @@
 ---
-title: Alt problemler ve not alma
+title: Alt problemler ve bellekleme
 source: content/D12-algorithms/08-dynamic-programming/01-dyp-subproblems.md
 source_hash: "41109753"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,9 +12,9 @@ $F_0 = 0$ ve $F_1 = 1$ olmak üzere $F_n = F_{n-1} + F_{n-2}$ özyinelemesi (@de
 
 Çağrılar tekrar eder. $F_n$ için yapılan çağrı $F_{n-2}$ için bir çağrı yapar, onun $F_{n-1}$ için yaptığı çağrı da bir tane daha yapar. Tekrarlanan her çağrı bütün işini yeniden yapar. Oysa yalnızca $n + 1$ farklı çağrı vardır, her $k \le n$ için bir tane.
 
-## Not alma
+## Bellekleme
 
-İlk çare özyinelemeyi korur ve bir tablo ekler. Bir çağrı, $F_k$'yi hesaplamadan önce tabloya bakar. $F_k$ tabloda varsa çağrı onu döndürür. Yoksa çağrı $F_k$'yi özyinelemeyle hesaplar ve saklar. Bu tekniğe **not alma** (memoization) denir: özyinelemeli bir fonksiyon her çağrının yanıtını saklar ve aynı argümanla yapılan sonraki çağrı yanıtı tabloda bulur. Go fonksiyonu `FibMemo` içinde tablo, her $k$'ye $F_k$'yi karşılık getiren bir sözlüktür (map).
+İlk çare özyinelemeyi korur ve bir tablo ekler. Bir çağrı, $F_k$'yi hesaplamadan önce tabloya bakar. $F_k$ tabloda varsa çağrı onu döndürür. Yoksa çağrı $F_k$'yi özyinelemeyle hesaplar ve saklar. Bu tekniğe **bellekleme** (memoization) denir: özyinelemeli bir fonksiyon her çağrının yanıtını saklar ve aynı argümanla yapılan sonraki çağrı yanıtı tabloda bulur. Go fonksiyonu `FibMemo` içinde tablo, her $k$'ye $F_k$'yi karşılık getiren bir sözlüktür (map).
 
 ```go file=examples/D12/dynprog/fib.go region=fib-memo
 var f func(k int) int
@@ -52,14 +52,14 @@ Bir indirgeme bağıntısının **alt problem çizgesi** (subproblem graph), her
 
 Fibonacci özyinelemesinin alt problem çizgesinin köşeleri $0, \dots, n$'dir ve her $k \ge 2$ için $k$'den $k - 1$'e ve $k - 2$'ye giden yayları vardır. @fig:dyp-opening bu çizgeyi $n = 6$ için çağrı ağacının yanında çizer. Ağaç çizgeyi açar: çizgenin kökünden başlayan her yol ağacın bir düğümü olur. Küçük bir çizgenin üstel sayıda yolu olabilir ve düz özyineleme her yolun bedelini öder.
 
-Çizge döngüsüz olmalıdır. Bir $P \to \dots \to P$ döngüsü, $P$'nin yanıtının kendisine bağlı olduğu anlamına gelirdi ve özyineleme durmazdı. Not alma, çizgeyi en üstteki problemden başlayan derinlik öncelikli aramanın sırasıyla gezer ve bir alt problem, kullandığı bütün alt problemlerden sonra biter. Aşağıdan doldurma, her alt problemin kullandığı alt problemlerden sonra geldiği bir sıra ister. Bu, ters çevrilmiş çizgenin bir topolojik sırasıdır (@def:gra-topological). Çoğu problemde sıra doğaldır: artan $k$, artan önekler ya da artan aralık uzunlukları.
+Çizge döngüsüz olmalıdır. Bir $P \to \dots \to P$ döngüsü, $P$'nin yanıtının kendisine bağlı olduğu anlamına gelirdi ve özyineleme durmazdı. Bellekleme, çizgeyi en üstteki problemden başlayan derinlik öncelikli aramanın sırasıyla gezer ve bir alt problem, kullandığı bütün alt problemlerden sonra biter. Aşağıdan doldurma, her alt problemin kullandığı alt problemlerden sonra geldiği bir sıra ister. Bu, ters çevrilmiş çizgenin bir topolojik sırasıdır (@def:gra-topological). Çoğu problemde sıra doğaldır: artan $k$, artan önekler ya da artan aralık uzunlukları.
 
 ::: proposition prop:dyp-memo-cost (Bir dinamik programın maliyeti)
-Bir indirgeme bağıntısının alt problem kümesi $V$ olsun ve her $P \in V$ için, $P$'nin kullandığı yanıtlar bilindikten sonra $P$'nin yanıtı $w(P)$ adımda bulunsun. Her tablo bakışı $O(1)$ adım alıyorsa, not alma ve topolojik sırayla aşağıdan doldurma ikisi de $O\bigl(\sum_{P \in V} (1 + w(P))\bigr)$ adım alır.
+Bir indirgeme bağıntısının alt problem kümesi $V$ olsun ve her $P \in V$ için, $P$'nin kullandığı yanıtlar bilindikten sonra $P$'nin yanıtı $w(P)$ adımda bulunsun. Her tablo bakışı $O(1)$ adım alıyorsa, bellekleme ve topolojik sırayla aşağıdan doldurma ikisi de $O\bigl(\sum_{P \in V} (1 + w(P))\bigr)$ adım alır.
 :::
 
 ::: proof
-Aşağıdan doldurma her $P$'yi bir kez ziyaret eder ve kullandığı yanıtlar zaten tabloda olduğundan her ziyaret $O(1 + w(P))$ adım alır. Not almada, $P$ için bir çağrı ya $P$'yi tabloda bulur ya da onu hesaplar. $P$'yi yalnızca bir kez hesaplar ve bunun maliyeti, yaptığı çağrılar dışında $O(1 + w(P))$ adımdır. Böyle her hesap en çok $w(P)$ çağrı yapar. Bu yüzden yanıtını tabloda bulan çağrıların sayısı en çok $\sum_P w(P)$'dir ve her biri $O(1)$ adıma mal olur.
+Aşağıdan doldurma her $P$'yi bir kez ziyaret eder ve kullandığı yanıtlar zaten tabloda olduğundan her ziyaret $O(1 + w(P))$ adım alır. Belleklemede, $P$ için bir çağrı ya $P$'yi tabloda bulur ya da onu hesaplar. $P$'yi yalnızca bir kez hesaplar ve bunun maliyeti, yaptığı çağrılar dışında $O(1 + w(P))$ adımdır. Böyle her hesap en çok $w(P)$ çağrı yapar. Bu yüzden yanıtını tabloda bulan çağrıların sayısı en çok $\sum_P w(P)$'dir ve her biri $O(1)$ adıma mal olur.
 :::
 
 Genellikle $w(P)$ yaklaşık olarak $P$'nin alt problem çizgesindeki çıkış derecesidir. O zaman yayların kümesi $A$ olmak üzere maliyet, bir çizge aramasında olduğu gibi $O(|V| + |A|)$ olur. Fibonacci için $|V| = n + 1$ ve $|A| = 2n - 2$ olduğundan maliyet $O(n)$'dir.

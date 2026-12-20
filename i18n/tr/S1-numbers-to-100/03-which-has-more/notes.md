@@ -24,4 +24,4 @@ Bölüm 5'te iki grubu bir araya getirirsiniz, Bölüm 6'da ise bir kısmını �
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Bire bir eşleştirme saymanın temelidir: son sayı sözcüğü kaç tane olduğunu söyler, çünkü her nesneye tek bir sözcük düşer [@gelman1978]. Karşılaştırmayı eşleştirerek ve sayarak adım adım kazandıran etkinlikler [@clements2014] ve [@vandewalle2019] içinde bulunur. Açılmış bir sıranın daha fazla olduğunu söyleyen çocuk dikkatsiz değildir: bu yaşta sıranın uzunluğu güçlü bir ipucudur. Çocuğun pulları eşleştirmesine, sonra da saymasına izin verin. Böylece iki yolun aynı sonucu verdiğini görür.
+Birebir eşleştirme saymanın temelidir: son sayı sözcüğü kaç tane olduğunu söyler, çünkü her nesneye tek bir sözcük düşer [@gelman1978]. Karşılaştırmayı eşleştirerek ve sayarak adım adım kazandıran etkinlikler [@clements2014] ve [@vandewalle2019] içinde bulunur. Açılmış bir sıranın daha fazla olduğunu söyleyen çocuk dikkatsiz değildir: bu yaşta sıranın uzunluğu güçlü bir ipucudur. Çocuğun pulları eşleştirmesine, sonra da saymasına izin verin. Böylece iki yolun aynı sonucu verdiğini görür.

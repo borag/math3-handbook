@@ -54,7 +54,7 @@ Lagrange teoremi gereğince mertebesi 4 olan bir grubun alt gruplarının merteb
 $V_4$'ün alt grup kafesi (solda) ve $\mathbb{Q}(\sqrt 2, \sqrt 3)$'ün ara cisimler kafesi (sağda). Her alt grup, sabit cisminin yüksekliğine gelecek biçimde çizilmiştir. Her cismin altında, gösterilen üretecin minimal polinomu vardır. Cisim kafesi, alt grup kafesinin baş aşağı çevrilmiş hâlidir.
 :::
 
-Önerme, Bölüm 1'deki @fig:fext-sqrt2-sqrt3-lattice içindeki resmin yalnızca gösterebildiğini ispatlar: $L$ içinde dördüncü bir ikinci dereceden cisim yoktur. $L$ içinde $\mathbb{Q}(\sqrt 5)$ ya da $\mathbb{Q}(\sqrt{10})$ gibi ikinci dereceden bir cisim olsaydı, mertebesi 2 olan dördüncü bir alt grup gerekirdi.
+Önerme, Bölüm 1'deki @fig:fext-sqrt2-sqrt3-lattice içindeki resmin yalnızca gösterebildiğini ispatlar: $L$ içinde dördüncü bir kuadratik cisim yoktur. $L$ içinde $\mathbb{Q}(\sqrt 5)$ ya da $\mathbb{Q}(\sqrt{10})$ gibi ikinci dereceden bir cisim olsaydı, mertebesi 2 olan dördüncü bir alt grup gerekirdi.
 
 ## 2'nin küpkökünün cismi
 

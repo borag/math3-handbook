@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Leibniz fonksiyon sözcüğünü 1673'te kullandı. Johann Bernoulli 1694'te bir fonksiyonu, bir değişkenden ve sabitlerden oluşan bir nicelik olarak adlandırdı [@oconnor2005fn]. Euler, 1748 tarihli Introductio in analysin infinitorum adlı eserinde bir fonksiyonu analitik bir ifade olarak tanımladı ve analizi bu bölümdeki temel fonksiyonlar üzerine kurdu [@euler1748]. Sinüsü ve kosinüsü, bir çemberdeki doğru parçalarının uzunlukları olarak değil, bir sayının fonksiyonları olarak ele aldı [@oconnor1998e]. Fourier ve Dirichlet daha sonra bu fikri formüllerden kurtardı. Kümelerle tanım ise yirminci yüzyılda geldi [@kleiner1989].
 
-Tam değer fonksiyonunun sayı kuramında uzun bir tarihi vardır. Gauss 1808'de $[x]$ yazdı, Legendre ise $E(x)$ yazdı. Kenneth Iverson 1962'de $\lfloor x \rfloor$ simgesini ve “floor” adını getirdi. Weierstrass 1841'den itibaren mutlak değer için $|x|$ çubuklarını kullandı [@miller2026fn; @cajori1928].
+Tam değer fonksiyonunun sayı teorisinde uzun bir tarihi vardır. Gauss 1808'de $[x]$ yazdı, Legendre ise $E(x)$ yazdı. Kenneth Iverson 1962'de $\lfloor x \rfloor$ simgesini ve “floor” adını getirdi. Weierstrass 1841'den itibaren mutlak değer için $|x|$ çubuklarını kullandı [@miller2026fn; @cajori1928].
 
 Pierre-François Verhulst 1838'de, nüfus arttıkça büyüme hızı düşen bir nüfusu inceledi. Denkleminin çözümü bir lojistik eğridir ve Verhulst onu sayım verileriyle karşılaştırdı [@verhulst1838].
 

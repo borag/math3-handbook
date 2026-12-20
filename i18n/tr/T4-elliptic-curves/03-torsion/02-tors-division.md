@@ -38,7 +38,7 @@ Madde 1, @eq:tors-recursion eşitliğinden $n$ üzerine tümevarımla çıkar; b
 
 ## Karmaşık sayılar üzerinde n-burulma
 
-$E[n]$'nin $\mathbb{C}$ üzerinde kaç noktası vardır? Bir $\Lambda$ kafesini ve onun $y^2 = 4x^3 - g_2x - g_3$ eğrisini alın. @prop:ell-torus-curve gereğince $\Phi$ dönüşümü $\mathbb{C}/\Lambda$'dan eğriye bire bir örten bir dönüşümdür ve @eq:ell-group-law gereğince bir grup izomorfizmasıdır.
+$E[n]$'nin $\mathbb{C}$ üzerinde kaç noktası vardır? Bir $\Lambda$ kafesini ve onun $y^2 = 4x^3 - g_2x - g_3$ eğrisini alın. @prop:ell-torus-curve gereğince $\Phi$ dönüşümü $\mathbb{C}/\Lambda$'dan eğriye birebir örten bir dönüşümdür ve @eq:ell-group-law gereğince bir grup izomorfizmasıdır.
 
 Böylece $E[n]$, $nz \in \Lambda$ olan $z$'lere (@fig:tors-division içindeki resmin sol yanı), yani $\tfrac1n\Lambda/\Lambda$'ya karşılık gelir. $\Lambda$'nın bir $\omega_1$, $\omega_2$ tabanıyla bunlar, $0 \leq i, j < n$ için $(i\omega_1 + j\omega_2)/n$ noktalarıdır. Dolayısıyla
 $$ E[n] \cong \mathbb{Z}/n\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z} , \qquad \#E[n] = n^2 . $$

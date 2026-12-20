@@ -63,7 +63,7 @@ $f^n(x) = x^{2^n}$ olur. $0$ ve $1$ noktaları sabittir, $-1$ ise sonunda sabitt
 :::
 
 ::: solution exr:orb-classify
-1. $\cos x - x$ fonksiyonunun türevi $-\sin x - 1 \le 0$ olup sıfırları izoledir; fonksiyon kesin azalır ve tek sıfırı $p = 0.739085$'tir. Sonra $\cos'(p) = -0.6736$ olur ve $p$ çeker; örümcek ağı içe doğru sarmallanır.
+1. $\cos x - x$ fonksiyonunun türevi $-\sin x - 1 \le 0$ olup sıfırları yalıtılmıştır; fonksiyon kesin azalır ve tek sıfırı $p = 0.739085$'tir. Sonra $\cos'(p) = -0.6736$ olur ve $p$ çeker; örümcek ağı içe doğru sarmallanır.
 2. $x^3 = x$ denkleminden $-1$, $0$ ve $1$ bulunur. $3x^2$ türevi $\pm 1$ noktalarında $3$'tür, yani iter; $0$ noktasında $0$'dır, yani çeker.
 3. $\frac12 x + \frac1x = x$ denkleminden $x = \sqrt2$ bulunur. $\frac12 - 1/x^2$ türevi orada $0$'dır, dolayısıyla $\sqrt2$ çeker. Bu, $x^2 - 2$ için Newton dönüşümüdür.
 :::
@@ -157,7 +157,7 @@ theorem zero_minimalPeriod :
 
 ::: solution exr:orb-conjugacy-keeps
 1. $f^{n_k}(x) \to q$ ise $g^{n_k}(h(x)) = h(f^{n_k}(x)) \to h(q)$ olur. Dolayısıyla $h(\omega(x)) \subseteq \omega(h(x))$. $h^{-1}$, $g$'den $f$'ye bir eşleniklik olduğundan aynı akıl yürütme $h^{-1}(\omega(h(x))) \subseteq \omega(x)$ verir.
-2. $U$, @def:orb-attracting-point içindeki gibi $p$'nin bir komşuluğu ve $V = h(U)$, $h(p)$'nin bir komşuluğu olsun. O zaman $g(V) = h(f(U)) \subseteq V$ olur ve $x \in U$ için $g^n(h(x)) = h(f^n(x)) \to h(p)$. İten bir $p$ için $y = h(x) \in V$ ve $y \ne h(p)$ olsun. O zaman $x \in U$, $x \ne p$ olur, dolayısıyla bir $n$ için $f^n(x) \notin U$ ve $h$ bire bir olduğundan $g^n(y) = h(f^n(x)) \notin h(U) = V$ olur. Karşıtlar $h^{-1}$'den çıkar.
+2. $U$, @def:orb-attracting-point içindeki gibi $p$'nin bir komşuluğu ve $V = h(U)$, $h(p)$'nin bir komşuluğu olsun. O zaman $g(V) = h(f(U)) \subseteq V$ olur ve $x \in U$ için $g^n(h(x)) = h(f^n(x)) \to h(p)$. İten bir $p$ için $y = h(x) \in V$ ve $y \ne h(p)$ olsun. O zaman $x \in U$, $x \ne p$ olur, dolayısıyla bir $n$ için $f^n(x) \notin U$ ve $h$ birebir olduğundan $g^n(y) = h(f^n(x)) \notin h(U) = V$ olur. Karşıtlar $h^{-1}$'den çıkar.
 3. Madde 1'deki içerme ispatı yalnızca $h$'nin sürekliliğini kullanır. $X$ kompakt ve $g^{n_k}(h(x)) \to r$ olsun. $f^{n_k}(x)$ dizisinin bir alt dizisi, $\omega(x)$ içindeki bir $q$ noktasına yakınsar ve süreklilikten $h(q) = r$ olur.
 :::
 

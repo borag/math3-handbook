@@ -15,7 +15,7 @@ Bölüm 1, düzleme $\infty$ noktasını ekledi ve [[riemann-sphere|Riemann kür
 ## Sonsuzdaki tekil noktalar
 
 ::: definition def:laur-infinity (Sonsuzdaki tekil nokta)
-$f$, bir $R \ge 0$ için $\{ |z| > R \}$ kümesinde holomorf olsun. O zaman $f$'nin $\infty$ noktasında bir ayrık tekil noktası vardır. $0 < |w| < 1/R$ için $g(w) = f(1/w)$ alın. $f$'nin $\infty$ noktasındaki tekil noktası, $g$'nin $0$ noktasındaki tekil noktası kaldırılabilir, mertebesi $m$ olan bir kutup ya da esaslı ise sırasıyla kaldırılabilir, mertebesi $m$ olan bir kutup ya da esaslı tekil noktadır.
+$f$, bir $R \ge 0$ için $\{ |z| > R \}$ kümesinde holomorf olsun. O zaman $f$'nin $\infty$ noktasında bir yalıtılmış tekil noktası vardır. $0 < |w| < 1/R$ için $g(w) = f(1/w)$ alın. $f$'nin $\infty$ noktasındaki tekil noktası, $g$'nin $0$ noktasındaki tekil noktası kaldırılabilir, mertebesi $m$ olan bir kutup ya da esaslı ise sırasıyla kaldırılabilir, mertebesi $m$ olan bir kutup ya da esaslı tekil noktadır.
 :::
 
 $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$, $|z| > R$ üzerinde Laurent serisi ise $g(w) = \sum_n c_n w^{-n}$ olur ve $g$'nin $0$ noktasındaki esas kısmı $n \ge 1$ olan terimlerden gelir. Yani iki kısmın rolleri değişir. $f$'nin $\infty$ noktasındaki esas kısmı $\sum_{n \ge 1} c_n z^n$ olup pozitif kuvvetli kısımdır. Her $n \ge 1$ için $c_n = 0$ ise $\infty$ kaldırılabilirdir. @thm:laur-riemann-removable gereğince bu, ancak ve ancak $f$ büyük $|z|$ için sınırlıysa olur. O zaman $z \to \infty$ iken $f(z) \to c_0$ olur ve $f(\infty) = c_0$ alırız.

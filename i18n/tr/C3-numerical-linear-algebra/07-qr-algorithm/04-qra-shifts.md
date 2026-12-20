@@ -41,7 +41,7 @@ Rayleigh kaydırmasıyla her adımdan sonra $h_{65}$'in büyüklüğü. Siyah: $
 Teorem yereldir. $\varepsilon$'un küçük, $\delta$'nın küçük olmaması gerekir ve yakınsamadan uzakta kaydırma hiçbir işe yaramayabilir.
 
 ::: proposition prop:qra-rayleigh-fails (Rayleigh kaydırması takılabilir)
-$H$ matrisinin satırları $(0, 1)$ ve $(1, 0)$ olsun. $s = h_{22} = 0$ Rayleigh kaydırmasıyla QR adımı, işaretler dışında $H' = H$ verir ($H' = D H D$, $D = \operatorname{diag}(\pm 1)$).
+$H$ matrisinin satırları $(0, 1)$ ve $(1, 0)$ olsun. $s = h_{22} = 0$ Rayleigh kaydırmasıyla QR adımı, işaretler farkıyla $H' = H$ verir ($H' = D H D$, $D = \operatorname{diag}(\pm 1)$).
 :::
 
 ::: proof

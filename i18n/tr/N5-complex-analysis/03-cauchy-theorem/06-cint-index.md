@@ -47,7 +47,7 @@ $$ |n(\gamma, a)| \le \frac{L(\gamma)}{2\pi (|a| - R)} \to 0 \qquad (|a| \to \in
 Bileşen üzerinde sabit olan ve $0$'a yakınsayan bir tam sayı $0$'dır.
 :::
 
-İspattaki $h$ fonksiyonu, $\log(\gamma(\alpha) - a)$ sabitine kadar, $\gamma(t) - a$ ifadesinin eğri boyunca sürekli değişen bir logaritmasıdır. Sanal kısmı açının sürekli bir seçimidir ve toplam değişimi indisin $2\pi$ katıdır. @fig:cint-index bir eğriyi ve tümleyeninin bileşenlerinin indislerini gösteriyor.
+İspattaki $h$ fonksiyonu, $\log(\gamma(\alpha) - a)$ sabiti farkıyla, $\gamma(t) - a$ ifadesinin eğri boyunca sürekli değişen bir logaritmasıdır. Sanal kısmı açının sürekli bir seçimidir ve toplam değişimi indisin $2\pi$ katıdır. @fig:cint-index bir eğriyi ve tümleyeninin bileşenlerinin indislerini gösteriyor.
 
 ::: figure fig:cint-index {fig=n5-cint-index width=0.5}
 $0 \le t \le 2\pi$ için $\gamma(t) = e^{2it} + 0.8 \, e^{it}$ eğrisi, $0$ etrafında iki kez döner. Tümleyeninin üç bileşeni vardır. İndis, $0$'ı içeren küçük iç ilmekte $2$, ilmekler arasındaki bölgede $1$, sınırsız bileşende $0$'dır. Gölge, indisle birlikte koyulaşır.

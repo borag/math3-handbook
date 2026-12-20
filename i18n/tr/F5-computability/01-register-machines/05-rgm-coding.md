@@ -12,7 +12,7 @@ Bir yazmaç tek bir doğal sayı tutar. Algoritmalar ise ikililer, listeler, diz
 
 F1, $\mathbb{N}^2$ kümesini
 $$ \pi(m, n) = T(m + n) + n, \qquad T(d) = \frac{d(d + 1)}{2}, $$ {#eq:rgm-pairing}
-eşleme fonksiyonuyla saymıştı ve $\pi \colon \mathbb{N}^2 \to \mathbb{N}$ dönüşümünün bire bir örten olduğunu ispatlamıştı (@prop:card-pairing). $m + n = d$ olan ikililer ızgaranın $d$. köşegenini oluşturur. Bu ikililer $T(d)$ ile $T(d) + d = T(d + 1) - 1$ arasındaki $d + 1$ sayıyı $(d, 0), (d - 1, 1), \dots, (0, d)$ sırasıyla alır. Yani ikililer sayılarının sırasına göre dizildiğinde @fig:rgm-pairing içindeki yürüyüşü oluşturur: $(m, n)$ ikilisinden sonraki ikili
+eşleme fonksiyonuyla saymıştı ve $\pi \colon \mathbb{N}^2 \to \mathbb{N}$ dönüşümünün birebir örten olduğunu ispatlamıştı (@prop:card-pairing). $m + n = d$ olan ikililer ızgaranın $d$. köşegenini oluşturur. Bu ikililer $T(d)$ ile $T(d) + d = T(d + 1) - 1$ arasındaki $d + 1$ sayıyı $(d, 0), (d - 1, 1), \dots, (0, d)$ sırasıyla alır. Yani ikililer sayılarının sırasına göre dizildiğinde @fig:rgm-pairing içindeki yürüyüşü oluşturur: $(m, n)$ ikilisinden sonraki ikili
 $$ \operatorname{next}(m, n) = \begin{cases} (m - 1, n + 1) & \text{eğer } m > 0, \\ (n + 1, 0) & \text{eğer } m = 0, \end{cases} $$
 ikilisidir ve $\pi(\operatorname{next}(m, n)) = \pi(m, n) + 1$ olur. Örneğin $\pi(2, 1) = T(3) + 1 = 7$ ve $\pi(3, 5) = T(8) + 5 = 41$ olur.
 
@@ -53,17 +53,17 @@ $R_0 > 0$ ise 2'den 4'e kadar olan komutlar $(m, n)$ ikilisinden $(m - 1, n + 1)
 
 $\pi$ için makro programın açılımı $96$ komut içerir ve $3, 4$ girdisinde $4389$ adım sonra $\pi(3, 4) = 32$ ile durur. UnpairFst, $7$ girdisinde $47$ adım sonra $2$ ile, UnpairSnd ise $56$ adım sonra $1$ ile durur, çünkü $7 = \pi(2, 1)$.
 
-Mathlib'in farklı bir eşlemesi vardır: `Nat.pair`. $\pi(3, 5) = 41$ iken `Nat.pair 3 5 = 28` olur. Bir programın hesapladığı ve tersi de bir programın hesapladığı her $\mathbb{N}^2 \to \mathbb{N}$ bire bir örten dönüşümü de aynı işi görür. Bu bölümün Lean alıştırması Mathlib'inkini kullanır.
+Mathlib'in farklı bir eşlemesi vardır: `Nat.pair`. $\pi(3, 5) = 41$ iken `Nat.pair 3 5 = 28` olur. Bir programın hesapladığı ve tersi de bir programın hesapladığı her $\mathbb{N}^2 \to \mathbb{N}$ birebir örten dönüşümü de aynı işi görür. Bu bölümün Lean alıştırması Mathlib'inkini kullanır.
 
 ## Sonlu diziler
 
-F2, $(a_1, \dots, a_k)$ dizisini $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$ sayısıyla kodlamıştı; burada $p_i$, $i$. asaldır (@def:inc-godel-number). Bu kod bire birdir ama çoğu sayı hiçbir dizinin kodu değildir: $0$ ile $200$ arasındaki sayılardan yalnızca $27$'si koddur. Bu bölüm dizileri eşleme fonksiyonuyla kodlar ve her sayı tek bir dizinin kodu olur.
+F2, $(a_1, \dots, a_k)$ dizisini $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$ sayısıyla kodlamıştı; burada $p_i$, $i$. asaldır (@def:inc-godel-number). Bu kod birebirdir ama çoğu sayı hiçbir dizinin kodu değildir: $0$ ile $200$ arasındaki sayılardan yalnızca $27$'si koddur. Bu bölüm dizileri eşleme fonksiyonuyla kodlar ve her sayı tek bir dizinin kodu olur.
 
 ::: theorem thm:rgm-sequence-coding (Dizi kodlaması)
 Doğal sayıların sonlu bir dizisinin kodunu
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
 ile tanımlayın.
-1. $\operatorname{code}$ dönüşümü, doğal sayıların sonlu dizileri kümesinden $\mathbb{N}$ üzerine bire bir örten bir dönüşümdür.
+1. $\operatorname{code}$ dönüşümü, doğal sayıların sonlu dizileri kümesinden $\mathbb{N}$ üzerine birebir örten bir dönüşümdür.
 2. Her $k$ için $(a_1, \dots, a_k) \mapsto \operatorname{code}(a_1, \dots, a_k)$ fonksiyonu hesaplanabilirdir.
 3. Kodu $z$ olan dizinin uzunluğu $\operatorname{lh}(z)$, $z$'nin hesaplanabilir bir fonksiyonudur. $i$. terimi olan $\operatorname{entry}(z, i)$ de öyledir; bu değer $i = 0$ ya da $i > \operatorname{lh}(z)$ olduğunda $0$ alınır.
 :::
@@ -84,19 +84,19 @@ $(1, 0, 2)$ dizisinin iki kodu. Üstte: F2'nin asal kuvvetlerle kodu, $2^{1 + 1}
 
 ## Dizgiler
 
-$\{ 1, 2, \dots, b \}$ alfabesi üzerindeki bir dizgi, harflerin sonlu bir dizisidir, bu yüzden @thm:rgm-sequence-coding gereğince bir kodu vardır. Daha kısa bir kod, dizgiyi $0, \dots, b - 1$ yerine $1, \dots, b$ rakamlarıyla $b$ tabanında bir sayı olarak yazar. Bu, *bire bir örten $b$ tabanıdır*:
+$\{ 1, 2, \dots, b \}$ alfabesi üzerindeki bir dizgi, harflerin sonlu bir dizisidir, bu yüzden @thm:rgm-sequence-coding gereğince bir kodu vardır. Daha kısa bir kod, dizgiyi $0, \dots, b - 1$ yerine $1, \dots, b$ basamaklarıyla $b$ tabanında bir sayı olarak yazar. Bu, *birebir örten $b$ tabanıdır*:
 $$ \operatorname{str}_b(c_1 c_2 \cdots c_k) = c_1 b^{k - 1} + c_2 b^{k - 2} + \dots + c_k, $$
-ve boş dizginin kodu $0$'dır. Örneğin $\operatorname{str}_2(121) = 4 + 4 + 1 = 9$ ve $\operatorname{str}_3(31) = 9 + 1 = 10$. Olağan $b$ tabanında olduğu gibi $0$ rakamına izin verilseydi $1$ ve $01$ dizgileri aynı kodu alırdı. Bu rakam olmadan kod bire bir örtendir.
+ve boş dizginin kodu $0$'dır. Örneğin $\operatorname{str}_2(121) = 4 + 4 + 1 = 9$ ve $\operatorname{str}_3(31) = 9 + 1 = 10$. Olağan $b$ tabanında olduğu gibi $0$ basamağına izin verilseydi $1$ ve $01$ dizgileri aynı kodu alırdı. Bu basamak olmadan kod birebir örtendir.
 
 ::: proposition prop:rgm-strings (Sayı olarak dizgiler)
 $b \ge 1$ olsun.
-1. $\operatorname{str}_b$ dönüşümü, $\{ 1, \dots, b \}$ üzerindeki dizgiler kümesinden $\mathbb{N}$ üzerine bire bir örten bir dönüşümdür.
+1. $\operatorname{str}_b$ dönüşümü, $\{ 1, \dots, b \}$ üzerindeki dizgiler kümesinden $\mathbb{N}$ üzerine birebir örten bir dönüşümdür.
 2. Kodu $z > 0$ olan dizginin son harfi $c = ((z - 1) \bmod b) + 1$'dir ve dizginin geri kalanının kodu $(z - c)/b$'dir. Sona $c$ harfini eklemek, $z$ kodunu $bz + c$ koduna götürür.
 3. $z$'nin bu fonksiyonları, dizginin uzunluğu ve iki dizginin art arda eklenmesinin kodu, kodların hesaplanabilir fonksiyonlarıdır.
 :::
 
 ::: proof
-1 ve 2. $z > 0$ için, kodu $z$ olan bir dizginin son harfi $c$, $c \equiv z \pmod b$ ve $1 \le c \le b$ koşullarını sağlar ve bunları yalnızca $c = ((z - 1) \bmod b) + 1$ sağlar. Geri kalanın kodu $(z - c)/b < z$'dir. @thm:rgm-sequence-coding teoremindeki gibi $z$ üzerinde güçlü tümevarım, her kod için tek bir dizgi verir. Sona $c$ eklemek, önceki rakamların değerini $b$ ile çarpar ve $c$ ekler.
+1 ve 2. $z > 0$ için, kodu $z$ olan bir dizginin son harfi $c$, $c \equiv z \pmod b$ ve $1 \le c \le b$ koşullarını sağlar ve bunları yalnızca $c = ((z - 1) \bmod b) + 1$ sağlar. Geri kalanın kodu $(z - c)/b < z$'dir. @thm:rgm-sequence-coding teoremindeki gibi $z$ üzerinde güçlü tümevarım, her kod için tek bir dizgi verir. Sona $c$ eklemek, önceki basamakların değerini $b$ ile çarpar ve $c$ ekler.
 3. 2. maddedeki fonksiyonlar $\bmod$, bölme, çıkarma, çarpma ve toplama kullanır. Bunlar @prop:rgm-div ve ondan önceki programlarla hesaplanabilirdir ve @prop:rgm-macro bunları bileştirir. Uzunluk, $0$'a ulaşmadan önce son harfin kaç kez silinebileceğini sayar. $u$ ve $v$ dizgilerinin art arda eklenmesinin kodu $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$'dir; bu bir çarpım, bir kuvvet ve bir toplamdır.
 :::
 

@@ -56,7 +56,7 @@ Bu kitapta Lean kodu içeren kutular yoktur. Kitaptaki teoremlerin birçoğu, se
 
 İspatlar bu kitabın yarısıdır, veriler öbür yarısıdır. Her ispatı elinizde kalemle okuyun. Bir ispatı okumadan önce birkaç dakika fikri kendiniz bulmaya çalışın. Okuduktan sonra kitabı kapatın ve ispatı kendi sözlerinizle yeniden yazın.
 
-Her yöntemi küçük veri kümelerinde elle deneyin. Üç ya da dört sayılık bir örneklem fikirlerin çoğunu gösterir: bütün yeniden örneklemlerini, bütün permütasyonlarını ve bütün sıralarını listeleyebilirsiniz. Sonra yöntemi büyük bir örneklemde bir programla çalıştırın ve yanıtı teoremle karşılaştırın. Bir simülasyon teoremi ispatlamaz, ama yanlış bir teoremi çabuk bulur.
+Her yöntemi küçük veri kümelerinde elle deneyin. Üç ya da dört sayılık bir örneklem fikirlerin çoğunu gösterir: bütün yeniden örneklemlerini, bütün permütasyonlarını ve bütün ranklarını listeleyebilirsiniz. Sonra yöntemi büyük bir örneklemde bir programla çalıştırın ve yanıtı teoremle karşılaştırın. Bir simülasyon teoremi ispatlamaz, ama yanlış bir teoremi çabuk bulur.
 
 Kitabın veri kümeleri iki türlüdür. Gosset'in uyku verileri ve at tekmesiyle ölen askerlerin sayıları gibi gerçek veriler, adı verilen kaynaktan kopyalanmıştır. Simülasyon verileri sabit bir tohumla bir programdan gelir, böylece onları yeniden üretebilirsiniz. Metin, her veri kümesinin hangi türden olduğunu söyler.
 

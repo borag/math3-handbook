@@ -105,7 +105,7 @@ example {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} {X Y : Ω → ℝ}
   exact h.covariance_eq_zero hX hY
 ```
 
-`MemLp X 2 μ`, $X$'in bir sıfır kümesi dışında ölçülebilir olduğunu ve $\mathbb{E}[X^2] < \infty$ olduğunu söyler: yani @prop:jd-covariance-rules önermesindeki sonlu ikinci moment.
+`MemLp X 2 μ`, $X$'in bir sıfır kümesi farkıyla ölçülebilir olduğunu ve $\mathbb{E}[X^2] < \infty$ olduğunu söyler: yani @prop:jd-covariance-rules önermesindeki sonlu ikinci moment.
 :::
 
 ::: solution exr:jd-bertrand-sim

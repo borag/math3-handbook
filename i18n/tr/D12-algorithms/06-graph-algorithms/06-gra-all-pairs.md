@@ -82,7 +82,7 @@ Aynı döngüler ulaşılabilirliği de yanıtlar. Aynı köşeler üzerinde ola
 Az yayı olan bir çizge için, yığınlı Dijkstra algoritmasını $n$ kez çalıştırmak $O(n m \log n)$ adım sürer. $m$, $n$'ye yakınsa bu $n^3$'ten çok daha azdır. Ama Dijkstra algoritması $w \ge 0$ ağırlıkları ister. **Johnson'ın yeniden ağırlıklandırması** (Johnson's reweighting) [@johnson1977], en kısa yolları değiştirmeden bütün ağırlıkları negatif olmayan hâle getirir.
 
 ::: proposition prop:gra-johnson (Yeniden ağırlıklandırma)
-$h$, köşelerden gerçel sayılara giden herhangi bir fonksiyon olsun ve $w_h(u, v) = w(u, v) + h(u) - h(v)$ yazın. O zaman $u$'dan $v$'ye giden her $p$ yürüyüşü için $w_h(p) = w(p) + h(u) - h(v)$ olur. Yani iki ağırlığın en kısa yolları ve negatif döngüleri aynıdır. Şimdi her köşeye ağırlığı 0 olan bir yay giden yeni bir $q$ köşesi ekleyin ve $h(v) = \delta(q, v)$ olsun. $G$ çizgesinde negatif döngü yoksa her yay için $w_h(u, v) \ge 0$ olur.
+$h$, köşelerden gerçek sayılara giden herhangi bir fonksiyon olsun ve $w_h(u, v) = w(u, v) + h(u) - h(v)$ yazın. O zaman $u$'dan $v$'ye giden her $p$ yürüyüşü için $w_h(p) = w(p) + h(u) - h(v)$ olur. Yani iki ağırlığın en kısa yolları ve negatif döngüleri aynıdır. Şimdi her köşeye ağırlığı 0 olan bir yay giden yeni bir $q$ köşesi ekleyin ve $h(v) = \delta(q, v)$ olsun. $G$ çizgesinde negatif döngü yoksa her yay için $w_h(u, v) \ge 0$ olur.
 :::
 
 ::: proof

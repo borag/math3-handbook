@@ -27,7 +27,7 @@ $n \ge 1$ olsun. $e^{z} = 3 z^n$ denkleminin birim diskte $n$ çözümü olduğu
 :::
 
 ::: exercise exr:argp-injective-entire {level=2}
-$f$, bire bir olan bir tam fonksiyon olsun.
+$f$, birebir olan bir tam fonksiyon olsun.
 
 1. @thm:argp-open-mapping teoremini kullanarak $f(1/z)$ fonksiyonunun $0$ noktasında esaslı tekil noktası olmadığını gösterin. İpucu: $\mathbb{D}$ ile $\{ |z| > 1 \}$ kümelerinin görüntülerini karşılaştırın ve @thm:laur-casorati-weierstrass teoremini kullanın.
 2. $f$ fonksiyonunun bir polinom olduğunu, @prop:argp-univalent-derivative önermesiyle de $f(z) = az + b$ ve $a \ne 0$ olduğunu çıkarın.

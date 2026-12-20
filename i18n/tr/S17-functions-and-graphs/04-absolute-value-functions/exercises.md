@@ -117,7 +117,7 @@ Her $x$ gerçek sayısı için $\lfloor x \rfloor + \left\lfloor x + \frac12 \ri
 :::
 
 ::: exercise exr:abs-gauss {level=4 source=miller2026fn}
-Tam değer fonksiyonunun sayılar kuramında uzun bir tarihi vardır. Gauss 1808'de bunun için $[x]$ köşeli parantezini kullandı. Iverson ise 1962'de $\lfloor x \rfloor$ işaretini ve İngilizcedeki “floor” (taban) adını getirdi. Bu alıştırma $100! = 1 \cdot 2 \cdot 3 \cdots 100$ içindeki 2 ve 5 çarpanlarını sayar.
+Tam değer fonksiyonunun sayı teorisinde uzun bir tarihi vardır. Gauss 1808'de bunun için $[x]$ köşeli parantezini kullandı. Iverson ise 1962'de $\lfloor x \rfloor$ işaretini ve İngilizcedeki “floor” (taban) adını getirdi. Bu alıştırma $100! = 1 \cdot 2 \cdot 3 \cdots 100$ içindeki 2 ve 5 çarpanlarını sayar.
 
 (a) $100!$ içindeki 2 çarpanlarının sayısının neden $\left\lfloor \frac{100}{2} \right\rfloor + \left\lfloor \frac{100}{4} \right\rfloor + \left\lfloor \frac{100}{8} \right\rfloor + \dots$ olduğunu açıklayın ve bu sayıyı hesaplayın.
 

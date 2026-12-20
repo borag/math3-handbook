@@ -103,7 +103,7 @@ $S_4$ grubunun bütün normal alt gruplarını bulun. $1, 3, 8, 6, 6$ sınıf b�
 Yirmiyüzlünün karşılıklı ayrıtlarının orta noktalarından geçen 15 eksen, birbirine dik 5 eksen üçlüsüne ayrılır. Bu olguyu verilmiş kabul edin. $I$, yirmiyüzlünün dönme grubu olsun.
 
 1. $I$ grubunun 5 üçlü üzerinde etki ettiğini ve bir köşe ekseni çevresinde $2\pi/5$ kadar dönmenin bunları bir 5-devir olarak permüte ettiğini gösterin.
-2. $I$ grubunun basit olmasını kullanarak, bu etkinin görüntüsü $A_5$ içinde olan, bire bir bir $I \to S_5$ homomorfizması verdiğini gösterin.
+2. $I$ grubunun basit olmasını kullanarak, bu etkinin görüntüsü $A_5$ içinde olan, birebir bir $I \to S_5$ homomorfizması verdiğini gösterin.
 3. $I \cong A_5$ sonucunu çıkarın.
 :::
 

@@ -132,7 +132,7 @@ example : (Polynomial.cyclotomic 12 ℚ).natDegree = 4 := by
 :::
 
 ::: solution exr:cycl-integer-galois
-$K = \mathbb{Q}(\zeta_n)$ cismi $x^n - 1$ polinomunun parçalanma cismidir, bu yüzden $\mathbb{Q}$ üzerinde Galois'dır (@thm:ftgt-galois-equiv). Bir $\sigma$ otomorfizması, $K$ içindeki $n$. dereceden birim kökler grubunu kendisine götürür ve bire birdir. Dolayısıyla $\sigma(\zeta)$, $\zeta$ ile aynı mertebeye sahiptir ve $\sigma$ ilkel $n$. dereceden kökleri permüte eder. Bu yüzden $\Phi_n = \prod (x - \zeta)$ polinomunun çarpanlarını permüte eder ve her katsayıyı sabit bırakır. @thm:ftgt-fundamental gereğince bütün grubun sabit cismi $\mathbb{Q}$'dur, yani $\Phi_n \in \mathbb{Q}[x]$.
+$K = \mathbb{Q}(\zeta_n)$ cismi $x^n - 1$ polinomunun parçalanma cismidir, bu yüzden $\mathbb{Q}$ üzerinde Galois'dır (@thm:ftgt-galois-equiv). Bir $\sigma$ otomorfizması, $K$ içindeki $n$. dereceden birim kökler grubunu kendisine götürür ve birebirdir. Dolayısıyla $\sigma(\zeta)$, $\zeta$ ile aynı mertebeye sahiptir ve $\sigma$ ilkel $n$. dereceden kökleri permüte eder. Bu yüzden $\Phi_n = \prod (x - \zeta)$ polinomunun çarpanlarını permüte eder ve her katsayıyı sabit bırakır. @thm:ftgt-fundamental gereğince bütün grubun sabit cismi $\mathbb{Q}$'dur, yani $\Phi_n \in \mathbb{Q}[x]$.
 
 Şimdi $x^n - 1 = \Phi_n g$ ve $g = \prod_{d \mid n, d < n} \Phi_d$, $\mathbb{Q}[x]$ içinde moniktir, ayrıca $x^n - 1$, $\mathbb{Z}[x]$ içinde ilkeldir. @prop:pring-irreducible-over-fraction-field gereğince bir $a \in \mathbb{Q}$ için $a\Phi_n \in \mathbb{Z}[x]$ ve $a^{-1}g \in \mathbb{Z}[x]$. Baş katsayıları $a$ ve $a^{-1}$ tam sayıdır, yani $a = \pm 1$ ve $\Phi_n \in \mathbb{Z}[x]$.
 :::

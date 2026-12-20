@@ -60,7 +60,7 @@ examples/F2/efgame içindeki `Winner`, `Rank` ve `Table` ile, $1 \leq m, k \leq 
 :::
 
 ::: exercise exr:dfn-embed-q {level=3}
-$(A, <)$ sayılabilir bir doğrusal sıralama olsun. Ancak ve ancak $h(a) < h(a')$ ise $a < a'$ olacak biçimde bire bir bir $h \colon A \to \mathbb{Q}$ dönüşümü bulunduğunu gösterin. İpucu: @thm:dfn-cantor ispatının yalnızca ileri adımlarını kullanın.
+$(A, <)$ sayılabilir bir doğrusal sıralama olsun. Ancak ve ancak $h(a) < h(a')$ ise $a < a'$ olacak biçimde birebir bir $h \colon A \to \mathbb{Q}$ dönüşümü bulunduğunu gösterin. İpucu: @thm:dfn-cantor ispatının yalnızca ileri adımlarını kullanın.
 :::
 
 ::: exercise exr:dfn-dlo-completions {level=3}
@@ -82,8 +82,8 @@ $T$, @exr:dfn-infinite-sets alıştırmasındaki teori olsun. $T$'nin niceleyici
 $p$ bir asal sayı olsun.
 
 1. $\mathrm{ACF}_2$ içinde doğru, $\mathbb{C}$ içinde yanlış olan bir cümle bulun. Demek ki @lem:dfn-lefschetz içinde “sonsuz sayıda asal” ifadesi “bir asal” ile değiştirilemez.
-2. $x \mapsto x^p$ dönüşümünün $K_p$'yi kendi içine götüren bire bir bir dönüşüm olduğunu gösterin. İpucu: karakteristik $p$ iken $(a - b)^p = a^p - b^p$. @lem:dfn-ax-closure sonucundan, $K_p$'nin her elemanının bir $p$-inci kökü olduğunu çıkarın.
-3. $\mathbb{F}_p(t)$, $t$ değişkenli ve katsayıları $\mathbb{F}_p$ içinde olan rasyonel fonksiyonların cismi olsun. $x \mapsto x^p$ dönüşümünün $\mathbb{F}_p(t)$ üzerinde bire bir olduğunu ve $t$'nin görüntüsünde olmadığını gösterin.
+2. $x \mapsto x^p$ dönüşümünün $K_p$'yi kendi içine götüren birebir bir dönüşüm olduğunu gösterin. İpucu: karakteristik $p$ iken $(a - b)^p = a^p - b^p$. @lem:dfn-ax-closure sonucundan, $K_p$'nin her elemanının bir $p$-inci kökü olduğunu çıkarın.
+3. $\mathbb{F}_p(t)$, $t$ değişkenli ve katsayıları $\mathbb{F}_p$ içinde olan rasyonel fonksiyonların cismi olsun. $x \mapsto x^p$ dönüşümünün $\mathbb{F}_p(t)$ üzerinde birebir olduğunu ve $t$'nin görüntüsünde olmadığını gösterin.
 :::
 
 ::: exercise exr:dfn-vaught {level=4 source=vaught1954}

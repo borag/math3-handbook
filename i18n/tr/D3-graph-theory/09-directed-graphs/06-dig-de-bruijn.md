@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir kapı kilidi, yazılan son dört rakam kod olduğunda açılır. Bütün $10^4$ kodu art arda yazan bir hırsızın $40\,000$ tuş vuruşuna ihtiyacı vardır. Her kodu ardışık dört rakam olarak içeren daha kısa bir dizi var mıdır? Cevap, yönlü çizgeler için Euler teoreminden gelir.
+Bir kapı kilidi, yazılan son dört basamak kod olduğunda açılır. Bütün $10^4$ kodu art arda yazan bir hırsızın $40\,000$ tuş vuruşuna ihtiyacı vardır. Her kodu ardışık dört basamak olarak içeren daha kısa bir dizi var mıdır? Cevap, yönlü çizgeler için Euler teoreminden gelir.
 
 ## Euler devreleri
 
@@ -65,7 +65,7 @@ Her $k \ge 2$ ve $n \ge 2$ için $k$ ve $n$ değerlerine ait bir de Bruijn dizis
 $B(k, n)$'nin altta yatan çizgesi bağlantılıdır: bir $x$ kelimesinden bir $y$ kelimesine, $y$'nin harflerini tek tek ekleyerek $n - 1$ adımda varırız. Her köşede $\deg^{+} = \deg^{-} = k$ olur. Bu yüzden @thm:dig-euler-directed gereğince $B(k, n)$'nin $N = k^n$ olmak üzere bir $e_1, e_2, \dots, e_N$ Euler devresi vardır. $x_i$, $e_i$ yayının kelimesinin son harfi olsun. $e_i$'nin başı $e_{i+1}$'in kuyruğudur, bu yüzden $e_{i+1}$'in kelimesi, $e_i$'nin kelimesinden ilk harfi atılıp ardından $x_{i+1}$ eklenmiş hâlidir. Tümevarımla, $e_i$'nin kelimesi $x_{i-n+1} \dots x_{i-1} x_i$ olur ve indisler $N$ modülünde alınır. Uzunluğu $n$ olan her kelime tek bir yayın kelimesidir, bu yüzden $x_1, \dots, x_N$ devirli dizisinde yalnızca bir kez görünür.
 :::
 
-N. G. de Bruijn bu dizileri 1946'da saydı [@debruijn1946]. $k = 2$ için, devirli kaydırmalar hariç, bunlardan $2^{2^{n-1} - n}$ tane vardır. Bölüm 10, yönlü bir çizgenin Euler devrelerini BEST teoremiyle sayar ve her $k$ için $(k!)^{k^{n-1}} / k^n$ sayısını bulur. `DeBruijn` fonksiyonu diziyi devreden okur:
+N. G. de Bruijn bu dizileri 1946'da saydı [@debruijn1946]. $k = 2$ için, devirli kaydırmalar farkıyla, bunlardan $2^{2^{n-1} - n}$ tane vardır. Bölüm 10, yönlü bir çizgenin Euler devrelerini BEST teoremiyle sayar ve her $k$ için $(k!)^{k^{n-1}} / k^n$ sayısını bulur. `DeBruijn` fonksiyonu diziyi devreden okur:
 
 ```go file=examples/D3/digraph/digraph.go region=debruijn
 circuit := EulerCircuit(DeBruijnGraph(k, n), 0)
@@ -75,7 +75,7 @@ for _, v := range circuit[1:] {
 }
 ```
 
-Kilit için, $k = 10$ ve $n = 4$ olan bir de Bruijn dizisi $10^4$ rakamdan oluşur. İlk üç rakamı sonuna tekrarlanarak yazılırsa, tüm kodları $10\,003$ tuş vuruşuyla dener. Hiçbir dizi bundan iyisini yapamaz, çünkü üçüncüden sonraki her tuş vuruşu en çok bir yeni kodu bitirir.
+Kilit için, $k = 10$ ve $n = 4$ olan bir de Bruijn dizisi $10^4$ basamaktan oluşur. İlk üç basamağı sonuna tekrarlanarak yazılırsa, tüm kodları $10\,003$ tuş vuruşuyla dener. Hiçbir dizi bundan iyisini yapamaz, çünkü üçüncüden sonraki her tuş vuruşu en çok bir yeni kodu bitirir.
 
 ::: figure fig:dig-de-bruijn {fig=d3-dig-de-bruijn width=0.62}
 $B(2, 3)$ de Bruijn çizgesi. Köşeleri uzunluğu 2 olan dört kelimedir. Sekiz yayı uzunluğu 3 olan kelimelerdir ve $00$ ile $11$ köşelerinde ilmekler vardır. Yaylar üzerindeki sayılar $00$'dan başlayan bir Euler devresi verir. Yayların son harfleri bu sırayla $0\,1\,0\,1\,1\,1\,0\,0$ de Bruijn dizisini verir ve `DeBruijn(2, 3)` bunu döndürür.

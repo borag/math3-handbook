@@ -87,7 +87,7 @@ Bir yamuk $(12 + 6) \times 5 \div 2 = 45\ \text{m}^2$, bir üçgen $8 \times 5 \
 :::
 
 ::: solution exr:cutm-kite
-4 cm'lik köşegen, deltoiti bu köşegeni taban alan iki üçgene ayırır. Öbür köşegen ona diktir, bu yüzden onun iki parçası yüksekliklerdir: 2 cm ve 3 cm. Alan $4 \times 2 \div 2 + 4 \times 3 \div 2 = 4 + 6 = 10\ \text{cm}^2$'dir ve $4 \times 5 \div 2 = 10$. Genel olarak köşegenlere $d$ ve $e$ deyin. $d$ köşegeni şekli tabanı $d$ olan iki üçgene ayırır. Bunların yükseklikleri $e$'nin iki parçasıdır, yani toplamları $e$'dir. Alan $d \times (\text{bir parça}) \div 2 + d \times (\text{öbür parça}) \div 2 = d \times e \div 2$'dir.
+4 cm'lik köşegen, deltoidi bu köşegeni taban alan iki üçgene ayırır. Öbür köşegen ona diktir, bu yüzden onun iki parçası yüksekliklerdir: 2 cm ve 3 cm. Alan $4 \times 2 \div 2 + 4 \times 3 \div 2 = 4 + 6 = 10\ \text{cm}^2$'dir ve $4 \times 5 \div 2 = 10$. Genel olarak köşegenlere $d$ ve $e$ deyin. $d$ köşegeni şekli tabanı $d$ olan iki üçgene ayırır. Bunların yükseklikleri $e$'nin iki parçasıdır, yani toplamları $e$'dir. Alan $d \times (\text{bir parça}) \div 2 + d \times (\text{öbür parça}) \div 2 = d \times e \div 2$'dir.
 :::
 
 ::: solution exr:cutm-halve

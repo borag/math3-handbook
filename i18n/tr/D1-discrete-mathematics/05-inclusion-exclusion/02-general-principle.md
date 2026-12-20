@@ -56,8 +56,8 @@ $$ \sum_{j=0}^{n} (-1)^j \binom{n}{j} a_j . $$
 @eq:ie-general içindeki terimleri $j = \lvert J \rvert$ değerine göre gruplayın. $j$ elemanlı $\binom{n}{j}$ tane $J$ kümesi vardır ve her birinin terimi $(-1)^j a_j$'dir.
 :::
 
-::: example ex:ie-digits (1, 2 ve 3 rakamlarını içeren dizgiler)
-5 ondalık rakamdan oluşan kaç dizgi 1, 2 ve 3 rakamlarının her birini en az bir kez içerir? $U$, $10^5$ dizginin hepsinin kümesi, $i = 1, 2, 3$ için $A_i$ de $i$ rakamını içermeyen dizgilerin kümesi olsun. $A_J$ içindeki bir dizgi yalnızca geri kalan $10 - \lvert J \rvert$ rakamı kullanır, bu yüzden $\lvert A_J \rvert = (10 - \lvert J \rvert)^5$ olur ve bu yalnızca $\lvert J \rvert$ sayısına bağlıdır. @cor:ie-symmetric gereğince cevap şudur:
+::: example ex:ie-digits (1, 2 ve 3 basamaklarını içeren dizgiler)
+5 ondalık basamaktan oluşan kaç dizgi 1, 2 ve 3 basamaklarının her birini en az bir kez içerir? $U$, $10^5$ dizginin hepsinin kümesi, $i = 1, 2, 3$ için $A_i$ de $i$ basamağını içermeyen dizgilerin kümesi olsun. $A_J$ içindeki bir dizgi yalnızca geri kalan $10 - \lvert J \rvert$ basamağı kullanır, bu yüzden $\lvert A_J \rvert = (10 - \lvert J \rvert)^5$ olur ve bu yalnızca $\lvert J \rvert$ sayısına bağlıdır. @cor:ie-symmetric gereğince cevap şudur:
 $$ 10^5 - 3 \cdot 9^5 + 3 \cdot 8^5 - 7^5 = 100\,000 - 177\,147 + 98\,304 - 16\,807 = 4350 . $$
 :::
 

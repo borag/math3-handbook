@@ -56,35 +56,35 @@ $\mathcal{P}_3$ üzerinde türevin $D^k$ kuvvetlerinin rankı ve sıfırlığı,
 Rank-sıfırlık teoremi pek çok dönüşümü, onlara bakmadan eler. $T$ dönüşümünün görüntüsü $W$ uzayının bir alt uzayıdır, dolayısıyla boyutu en fazla $\dim W$'dir. Çekirdek ancak ve ancak boyutu 0 ise $\{\mathbf{0}\}$'dır.
 
 ::: corollary cor:dimension-bounds (Boyut sınırları)
-$V$ ve $W$ sonlu boyutlu olsun ve $T \colon V \to W$ doğrusal olsun. $T$ bire bir ise $\dim V \le \dim W$ olur. $T$ örten ise $\dim V \ge \dim W$ olur.
+$V$ ve $W$ sonlu boyutlu olsun ve $T \colon V \to W$ doğrusal olsun. $T$ birebir ise $\dim V \le \dim W$ olur. $T$ örten ise $\dim V \ge \dim W$ olur.
 :::
 
 ::: proof
-$T$ bire bir ise çekirdek @prop:kernel-injective uyarınca $\{\mathbf{0}\}$'dır, dolayısıyla @prop:subspace-dimension uyarınca $\dim V = \dim \operatorname{im} T \le \dim W$ olur. $T$ örten ise görüntü $W$'dir, dolayısıyla $\dim V = \dim \ker T + \dim W \ge \dim W$ olur.
+$T$ birebir ise çekirdek @prop:kernel-injective uyarınca $\{\mathbf{0}\}$'dır, dolayısıyla @prop:subspace-dimension uyarınca $\dim V = \dim \operatorname{im} T \le \dim W$ olur. $T$ örten ise görüntü $W$'dir, dolayısıyla $\dim V = \dim \ker T + \dim W \ge \dim W$ olur.
 :::
 
 Yani bir doğrusal dönüşüm $\mathbb{R}^3$ uzayını kayıpsız biçimde $\mathbb{R}^2$ içine gönderemez ve $\mathbb{R}^2$ uzayından $\mathbb{R}^3$ uzayını dolduramaz. Matrisler için ilk ifade Bölüm 2'deki @cor:more-unknowns sonucudur: $n > m$ olan $m \times n$ bir matrisin çekirdeği $\{\mathbf{0}\}$'dan farklıdır, bu yüzden $A\mathbf{x} = \mathbf{0}$ denkleminin $\mathbf{0}$'dan farklı bir çözümü vardır. İkinci ifade, bilinmeyenlerden daha çok denklemi olan bir $A\mathbf{x} = \mathbf{b}$ sisteminin bazı $\mathbf{b}$ değerleri için çözümünün olmadığını söyler.
 
 İki boyut eşit olduğunda iki özellik birleşir.
 
-::: corollary cor:injective-iff-surjective (Bire bir olmak örten olmaktır)
-$V$ ve $W$ aynı sonlu $n$ boyutuna sahip olsun ve $T \colon V \to W$ doğrusal olsun. O zaman $T$ ancak ve ancak örten ise bire birdir. Özellikle bu, sonlu boyutlu bir uzay üzerindeki her operatör için geçerlidir.
+::: corollary cor:injective-iff-surjective (Birebir olmak örten olmaktır)
+$V$ ve $W$ aynı sonlu $n$ boyutuna sahip olsun ve $T \colon V \to W$ doğrusal olsun. O zaman $T$ ancak ve ancak örten ise birebirdir. Özellikle bu, sonlu boyutlu bir uzay üzerindeki her operatör için geçerlidir.
 :::
 
 ::: proof
-@prop:kernel-injective uyarınca $T$ ancak ve ancak $\dim \ker T = 0$ ise bire birdir. @eq:rank-nullity-maps uyarınca bu ancak ve ancak $\dim \operatorname{im} T = n$ ise gerçekleşir. $W$ uzayının $n = \dim W$ boyutlu bir alt uzayı, @prop:subspace-dimension uyarınca $W$'nin tamamıdır. Dolayısıyla bu ancak ve ancak $T$ örten ise gerçekleşir.
+@prop:kernel-injective uyarınca $T$ ancak ve ancak $\dim \ker T = 0$ ise birebirdir. @eq:rank-nullity-maps uyarınca bu ancak ve ancak $\dim \operatorname{im} T = n$ ise gerçekleşir. $W$ uzayının $n = \dim W$ boyutlu bir alt uzayı, @prop:subspace-dimension uyarınca $W$'nin tamamıdır. Dolayısıyla bu ancak ve ancak $T$ örten ise gerçekleşir.
 :::
 
 Bir kare matris için bu şunu söyler: $A\mathbf{x} = \mathbf{b}$ denkleminin her $\mathbf{b}$ için bir çözümü, ancak ve ancak $A\mathbf{x} = \mathbf{0}$ denkleminin tek çözümü $\mathbf{0}$ ise vardır. Bütün sağ taraflar için varlık ile teklik aynı özelliktir. @thm:invertible-matrix bunu tersinirliğin öbür biçimleriyle bir araya getirir.
 
 ::: example ex:interpolation-map (İnterpolasyon)
-$a_0, a_1, \dots, a_n$, birbirinden farklı $n + 1$ sayı olsun ve $E \colon \mathcal{P}_n \to \mathbb{R}^{n+1}$, $p$ polinomunu $(p(a_0), \dots, p(a_n))$ değerlerine göndersin. Her değer bir değerlendirmedir, bu yüzden $E$ doğrusaldır. $Ep = \mathbf{0}$ ise $p$ polinomunun $n + 1$ kökü vardır ve derecesi en fazla $n$ olan bir polinomun $n$'den fazla kökü varsa bu polinom sıfır polinomudur. Yani $E$ bire birdir. İki uzayın da boyutu $n + 1$'dir, dolayısıyla @cor:injective-iff-surjective uyarınca $E$ aynı zamanda örtendir. Böylece her $b_0, \dots, b_n$ değeri için, her $i$ için $p(a_i) = b_i$ olan, derecesi en fazla $n$ olan tek bir polinom vardır.
+$a_0, a_1, \dots, a_n$, birbirinden farklı $n + 1$ sayı olsun ve $E \colon \mathcal{P}_n \to \mathbb{R}^{n+1}$, $p$ polinomunu $(p(a_0), \dots, p(a_n))$ değerlerine göndersin. Her değer bir değerlendirmedir, bu yüzden $E$ doğrusaldır. $Ep = \mathbf{0}$ ise $p$ polinomunun $n + 1$ kökü vardır ve derecesi en fazla $n$ olan bir polinomun $n$'den fazla kökü varsa bu polinom sıfır polinomudur. Yani $E$ birebirdir. İki uzayın da boyutu $n + 1$'dir, dolayısıyla @cor:injective-iff-surjective uyarınca $E$ aynı zamanda örtendir. Böylece her $b_0, \dots, b_n$ değeri için, her $i$ için $p(a_i) = b_i$ olan, derecesi en fazla $n$ olan tek bir polinom vardır.
 :::
 
 Polinomu kurmadık. İspatı kolay olan teklik, varlığı bedavaya verdi. Bu örüntü sık görülür: sonlu boyutlu bir uzay üzerindeki bir operatör için, $T\mathbf{v} = \mathbf{0}$ eşitliğinin $\mathbf{v} = \mathbf{0}$ olmasını gerektirdiğinin ispatı, her $T\mathbf{v} = \mathbf{w}$ denkleminin bir çözümü olduğunu gösterir.
 
 ::: pitfall pit:infinite-dimension
-@cor:injective-iff-surjective sonlu boyut ister. Bütün dizilerin uzayında sağa kaydırma $R$ bire birdir ama örten değildir, çünkü hiçbir görüntü sıfırdan farklı bir elemanla başlamaz. Sola kaydırma $L$ örtendir ama bire bir değildir, çünkü $L(1, 0, 0, \dots) = \mathbf{0}$. Bütün polinomların $\mathcal{P}$ uzayında integral $J$ bire birdir ama örten değildir.
+@cor:injective-iff-surjective sonlu boyut ister. Bütün dizilerin uzayında sağa kaydırma $R$ birebirdir ama örten değildir, çünkü hiçbir görüntü sıfırdan farklı bir elemanla başlamaz. Sola kaydırma $L$ örtendir ama birebir değildir, çünkü $L(1, 0, 0, \dots) = \mathbf{0}$. Bütün polinomların $\mathcal{P}$ uzayında integral $J$ birebirdir ama örten değildir.
 :::
 
 ::: pitfall pit:rank-nullity-target
@@ -98,6 +98,6 @@ Bu kitabın Lean kütüphanesinde, Bölüm 2'deki matris için rank-sıfırlık 
 
 ::: check chk:rank-nullity
 1. $T \colon \mathbb{R}^5 \to \mathbb{R}^3$ doğrusal dönüşümü örtendir. Çekirdeğinin boyutu kaçtır?
-2. $\mathcal{P}_4$ uzayından $\mathbb{R}^{2 \times 2}$ uzayına giden bir doğrusal dönüşüm bire bir olabilir mi?
+2. $\mathcal{P}_4$ uzayından $\mathbb{R}^{2 \times 2}$ uzayına giden bir doğrusal dönüşüm birebir olabilir mi?
 3. $\mathcal{P}_3$ uzayından $\mathbb{R}$ uzayına giden $p \mapsto p(1)$ dönüşümünün rankını ve sıfırlığını bulun.
 :::

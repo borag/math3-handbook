@@ -83,7 +83,7 @@ $$ \Bigl\lvert \alpha - \frac{p}{q} \Bigr\rvert < \frac{1}{q^2} . $$
 Bu özelliğe sahip yalnızca sonlu sayıda $r_1, \dots, r_s$ rasyonel sayısı olduğunu varsayın. $\alpha$ irrasyonel olduğundan her $i$ için $\alpha \ne r_i$'dir, bu yüzden en küçük uzaklık $\delta = \min_i \lvert \alpha - r_i \rvert$ pozitiftir. (Hiç $r_i$ yoksa $\delta = 1$ alın.) $1/(n + 1) < \delta$ olacak şekilde bir $n$ seçin. @thm:dirichlet-approximation gereğince $\lvert \alpha - p/q \rvert \le 1/(q(n+1)) < 1/q^2$ olacak şekilde $p$ ve $1 \le q \le n$ vardır, yani $p/q$ bu özelliğe sahiptir. Ama $\lvert \alpha - p/q \rvert \le 1/(n + 1) < \delta$ olduğundan $p/q$ hiçbir $r_i$ değildir. Bu bir çelişkidir.
 :::
 
-$\alpha = a/b$ rasyonel sayısı için sonuç bozulur: @exr:pig-rational-dirichlet alıştırmasının gösterdiği gibi, eşitsizliği yalnızca sonlu sayıda kesir sağlar. Böylece bu sonuç irrasyonellik için bir test verir ve sayılar kuramı onu bu amaçla kullanır. Mathlib, @thm:dirichlet-approximation teoremini `Real.exists_int_int_abs_mul_sub_le` olarak ifade eder.
+$\alpha = a/b$ rasyonel sayısı için sonuç bozulur: @exr:pig-rational-dirichlet alıştırmasının gösterdiği gibi, eşitsizliği yalnızca sonlu sayıda kesir sağlar. Böylece bu sonuç irrasyonellik için bir test verir ve sayı teorisi onu bu amaçla kullanır. Mathlib, @thm:dirichlet-approximation teoremini `Real.exists_int_int_abs_mul_sub_le` olarak ifade eder.
 
 ::: check chk:pig-dirichlet
 1. $\alpha = \sqrt{2}$ ve $n = 5$ alın. $f_1, \dots, f_5$ sayılarını iki basamağa kadar hesaplayın ve ispattaki gibi $p$ ile $q$'yu bulun.

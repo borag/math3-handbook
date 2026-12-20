@@ -39,7 +39,7 @@ Her matris için $e^{tA}$'yı hesaplayın.
 :::
 
 ::: exercise exr:mk-population {level=2}
-Üç telefon şirketi bir pazarı paylaşıyor. Her yıl bir şirket, 1. ya da 2. şirketse müşterilerinin %80'ini, 3. şirketse %50'sini elinde tutuyor. 1. şirket müşterilerinin %10'unu diğerlerinin her birine kaybediyor. 2. şirket de %10'unu diğerlerinin her birine kaybediyor. 3. şirket %10'unu 1. şirkete, %40'ını 2. şirkete kaybediyor. Stokastik matrisi yazın, üç şirketin uzun vadeli paylarını bulun ve payların bugünkü paylara neden bağlı olmadığını açıklayın.
+Üç telefon şirketi bir pazarı paylaşıyor. Her yıl bir şirket, 1. ya da 2. şirketse müşterilerinin $\%80$'ini, 3. şirketse $\%50$'sini elinde tutuyor. 1. şirket müşterilerinin $\%10$'unu diğerlerinin her birine kaybediyor. 2. şirket de $\%10$'unu diğerlerinin her birine kaybediyor. 3. şirket $\%10$'unu 1. şirkete, $\%40$'ını 2. şirkete kaybediyor. Stokastik matrisi yazın, üç şirketin uzun vadeli paylarını bulun ve payların bugünkü paylara neden bağlı olmadığını açıklayın.
 :::
 
 ::: exercise exr:lap-path-cycle {level=2}

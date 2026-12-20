@@ -67,7 +67,7 @@ Bir koniğin altı farklı noktası, her sırayla alındığında $6!$ altıgen 
 :::
 
 ::: exercise exr:pmap-von-staudt {level=4 source=staudt1847}
-Von Staudt, gerçek doğrunun bir projektivitesini, harmonik dörtlüleri harmonik dörtlülere götüren bire bir örten bir dönüşüm olarak tanımladı. $f$, $\mathbf{P}^1(\mathbb{R})$'nin $f(\infty) = \infty$, $f(0) = 0$ ve $f(1) = 1$ olan böyle bir bire bir örten dönüşümü olsun. $f$'nin orta noktaları orta noktalara götürdüğünü göstermek için @ex:pmap-midpoint örneğini kullanın ve $f(x + y) = f(x) + f(y)$ eşitliğini çıkarın. $x > 0$ için $(x, -x; 1, x^2)$ harmonik dörtlüsünü kullanarak $f(x^2) = f(x)^2$ olduğunu gösterin. $f$'nin $\mathbb{R}$'deki sıralamayı koruduğu ve dolayısıyla $f$'nin özdeşlik dönüşümü olduğu sonucuna varın.
+Von Staudt, gerçek doğrunun bir projektivitesini, harmonik dörtlüleri harmonik dörtlülere götüren birebir örten bir dönüşüm olarak tanımladı. $f$, $\mathbf{P}^1(\mathbb{R})$'nin $f(\infty) = \infty$, $f(0) = 0$ ve $f(1) = 1$ olan böyle bir birebir örten dönüşümü olsun. $f$'nin orta noktaları orta noktalara götürdüğünü göstermek için @ex:pmap-midpoint örneğini kullanın ve $f(x + y) = f(x) + f(y)$ eşitliğini çıkarın. $x > 0$ için $(x, -x; 1, x^2)$ harmonik dörtlüsünü kullanarak $f(x^2) = f(x)^2$ olduğunu gösterin. $f$'nin $\mathbb{R}$'deki sıralamayı koruduğu ve dolayısıyla $f$'nin özdeşlik dönüşümü olduğu sonucuna varın.
 :::
 
 ::: exercise exr:pmap-poncelet-reciprocal {level=4 source=poncelet1822}

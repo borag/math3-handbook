@@ -12,7 +12,7 @@ reviewed_by: ""
 - Dizisel kompakt bir kümenin her açık örtüsünün bir Lebesgue sayısı vardır (@thm:cpt-lebesgue-number). Bununla, bir metrik uzayın bir kümesi ancak ve ancak dizisel kompakt ise kompakttır, yine ancak ve ancak tam ve tümüyle sınırlı ise kompakttır (@thm:cpt-sequential-equivalence). Tam bir uzayda kompakt kümeler, kapalı ve tümüyle sınırlı kümelerdir (@cor:cpt-closed-totally-bounded) ve her kompakt uzay ayrılabilirdir (@prop:cpt-separable).
 - $\mathbb{R}^m$ içindeki bir alt küme ancak ve ancak kapalı ve sınırlı ise kompakttır (@thm:cpt-heine-borel). İkiye bölmeyle ikinci bir ispat da vardır. $\ell^2$ içinde kapalı birim yuvar kapalı ve sınırlıdır ama kompakt değildir (@prop:cpt-l2-ball). Hilbert küpü ise kompakttır (@prop:cpt-hilbert-cube), çünkü kuyrukları tüm noktaları için aynı anda küçüktür.
 - Bir metrik uzay, ancak ve ancak sonlu kesişim özelliğini taşıyan her kapalı kümeler ailesinin kesişimi boş değilse kompakttır (@prop:cpt-fip). Bu nedenle iç içe geçmiş boş olmayan kompakt kümelerin ortak bir noktası vardır (@cor:cpt-nested-compact). İki kompakt uzayın çarpımı kompakttır (@prop:cpt-product-two). Köşegen yöntemi, @eq:cpt-product-metric metriğiyle kompakt uzayların sayılabilir çarpımının kompakt olduğunu gösterir (@thm:cpt-countable-product).
-- Cantor kümesi $C$, $[0, 1]$ aralığından açık orta üçte birleri tekrar tekrar çıkardığımızda geriye kalandır (@def:cpt-cantor-set). Noktaları, üçlü tabanda yalnızca 0 ve 2 rakamlarıyla yazılan sayılardır (@prop:cpt-cantor-digits). Kompakttır, izole noktası yoktur, hiçbir aralık içermez ve sayılamazdır (@thm:cpt-cantor-set). Kutu sayma boyutu $\log 2 / \log 3$'tür.
+- Cantor kümesi $C$, $[0, 1]$ aralığından açık orta üçte birleri tekrar tekrar çıkardığımızda geriye kalandır (@def:cpt-cantor-set). Noktaları, üçlü tabanda yalnızca 0 ve 2 basamaklarıyla yazılan sayılardır (@prop:cpt-cantor-digits). Kompakttır, yalıtılmış noktası yoktur, hiçbir aralık içermez ve sayılamazdır (@thm:cpt-cantor-set). Kutu sayma boyutu $\log 2 / \log 3$'tür.
 
 ## Semboller
 
@@ -20,4 +20,4 @@ reviewed_by: ""
 | --- | --- | --- |
 | $N(A, \varepsilon)$ | örtü sayısı, A'nın noktalarından oluşan bir ε-ağının en az nokta sayısı | @sec:cpt-totally-bounded |
 | $H$ | Hilbert küpü, ℓ^2'nin metriğiyle 0 ≤ x_n ≤ 1/n olan x dizileri | @sec:cpt-heine-borel |
-| $C$ | Cantor kümesi, [0, 1] içinde üçlü rakamları yalnızca 0 ve 2 olan noktalar | @sec:cpt-cantor-set |
+| $C$ | Cantor kümesi, [0, 1] içinde üçlü basamakları yalnızca 0 ve 2 olan noktalar | @sec:cpt-cantor-set |

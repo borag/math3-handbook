@@ -57,7 +57,7 @@ $g(t) = q(t)e^{\mu t}$ olsun, burada $q$ derecesi $d$ olan bir polinom ve $\mu$ 
 :::
 
 ::: proof
-$p(x + \mu) = s(x)x^m$ yazın, burada $s(0) \ne 0$. @lem:lsys-shift gereğince $s(D)D^m(t^m Q) = q$ olmasını isteriz. $V$, derecesi en çok $d$ olan polinomların uzayı olsun. $Q \mapsto D^m(t^m Q)$ dönüşümü $t^k$'yi $\frac{(k + m)!}{k!}t^k$'ya götürür, bu yüzden $V$'yi $V$ üzerine bire bir gönderir. $s(D)$ dönüşümü $t^k$'yi $s(0)t^k$ artı daha düşük dereceli terimlere götürür, yani $V$ üzerinde sıfırdan farklı $s(0)$ köşegenli üçgensel bir dönüşümdür ve o da tersinirdir. Bileşke $V$ üzerinde tersinirdir ve tek bir $Q$ vardır.
+$p(x + \mu) = s(x)x^m$ yazın, burada $s(0) \ne 0$. @lem:lsys-shift gereğince $s(D)D^m(t^m Q) = q$ olmasını isteriz. $V$, derecesi en çok $d$ olan polinomların uzayı olsun. $Q \mapsto D^m(t^m Q)$ dönüşümü $t^k$'yi $\frac{(k + m)!}{k!}t^k$'ya götürür, bu yüzden $V$'yi $V$ üzerine birebir gönderir. $s(D)$ dönüşümü $t^k$'yi $s(0)t^k$ artı daha düşük dereceli terimlere götürür, yani $V$ üzerinde sıfırdan farklı $s(0)$ köşegenli üçgensel bir dönüşümdür ve o da tersinirdir. Bileşke $V$ üzerinde tersinirdir ve tek bir $Q$ vardır.
 :::
 
 Sinüs ya da kosinüs biçimli bir kuvvet, bir üstel fonksiyonun gerçek kısmıdır: $\cos \omega t = \operatorname{Re} e^{i\omega t}$. Karmaşık çözümün gerçek kısmı da gerçek denklemi çözer. @ex:lsys-forced-spring bunu yay için yaptı.

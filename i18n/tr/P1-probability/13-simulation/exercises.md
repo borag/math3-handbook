@@ -26,7 +26,7 @@ $\{1, 2, 3, 4\}$ üzerindeki bir dağılımda $p(k) = k / 10$ olsun.
 :::
 
 ::: exercise exr:sim-sample-size {level=1}
-Bir simülasyon, $0.3$ civarındaki bir $p$ olasılığını kestiriyor. Yarı genişliği $0.005$ olan yüzde 95'lik bir güven aralığı için kaç örnek gerekir? Her $p$ için kaç örnek yeter? Yarı genişlik yarıya indiğinde bu sayı nasıl değişir?
+Bir simülasyon, $0.3$ civarındaki bir $p$ olasılığını kestiriyor. Yarı genişliği $0.005$ olan $\%95$'lik bir güven aralığı için kaç örnek gerekir? Her $p$ için kaç örnek yeter? Yarı genişlik yarıya indiğinde bu sayı nasıl değişir?
 :::
 
 ::: exercise exr:sim-chi-squared-hand {level=1}
@@ -98,7 +98,7 @@ example (F G : ℝ → ℝ) (hF : ∀ x, F x ≤ 1)
 :::
 
 ::: exercise exr:sim-control-optimal {level=3}
-@eq:sim-control eşitliğini ispatlayın. Sonra $U$, $(0, 1)$ üzerinde düzgün olmak üzere $h(u) = e^u$ ve $c(u) = u$ alın. $b^*$ ve $\rho_{hc}^2$'yi hesaplayın ve kontrol değişkeninin varyansın yüzde 98'ini ortadan kaldırdığı iddiasını kontrol edin.
+@eq:sim-control eşitliğini ispatlayın. Sonra $U$, $(0, 1)$ üzerinde düzgün olmak üzere $h(u) = e^u$ ve $c(u) = u$ alın. $b^*$ ve $\rho_{hc}^2$'yi hesaplayın ve kontrol değişkeninin varyansın $\%98$'ini ortadan kaldırdığı iddiasını kontrol edin.
 :::
 
 ::: exercise exr:sim-antithetic-monotone {level=3}
@@ -108,7 +108,7 @@ $h$ monoton ve $\mathbb{E}[h(U)^2] < \infty$ olsun. @prop:sim-antithetic önerme
 ::: exercise exr:sim-hastings {level=3}
 $\pi > 0$ sonlu bir küme üzerinde bir dağılım olsun ve $Q$, $Q(i, j) > 0$ olması ile $Q(j, i) > 0$ olması aynı anlama gelen bir geçiş matrisi olsun. $i$ durumundan $Q(i, j)$ olasılığıyla $j$'yi önerin ve şu olasılıkla kabul edin:
 $$ a(i, j) = \min\Big( 1, \frac{\pi(j) \, Q(j, i)}{\pi(i) \, Q(i, j)} \Big) . $$
-Zincirin $\pi$ ile ayrıntılı dengeyi sağladığını gösterin, böylece @prop:detailed-balance-stationary gereğince $\pi$ durağandır. Algoritmanın $\pi$'ye yalnızca bir sabite kadar ihtiyaç duyduğunu gösterin.
+Zincirin $\pi$ ile ayrıntılı dengeyi sağladığını gösterin, böylece @prop:detailed-balance-stationary gereğince $\pi$ durağandır. Algoritmanın $\pi$'ye yalnızca bir sabit farkıyla ihtiyaç duyduğunu gösterin.
 :::
 
 ::: exercise exr:sim-importance {level=3}
@@ -116,7 +116,7 @@ Zincirin $\pi$ ile ayrıntılı dengeyi sağladığını gösterin, böylece @pr
 
 1. $\hat\theta = \frac1n \sum_k h(Y_k) f(Y_k) / g(Y_k)$ ifadesinin $\theta = \mathbb{E}_f[h(X)]$ için yansız bir kestirici olduğunu gösterin ve varyansını bulun.
 2. $h \ge 0$ ve $\theta > 0$ için $g = h f / \theta$ seçiminin varyansı 0 yaptığını gösterin. Bir program bu $g$'yi neden kullanamaz?
-3. $Z \sim \mathcal N(0, 1)$ için $p = \mathbb{P}(Z > 4) \approx 3.167 \cdot 10^{-5}$ olsun. $g$, $\mathcal N(4, 1)$ yoğunluğu olmak üzere ağırlığın $f(y) / g(y) = e^{8 - 4y}$ olduğunu gösterin. Bir terimin varyansının $e^{16} (1 - \Phi(8)) - p^2$ olduğunu gösterin. Yüzde 10'luk göreli hata için gereken örnek sayısını sade kestiriciyle karşılaştırın.
+3. $Z \sim \mathcal N(0, 1)$ için $p = \mathbb{P}(Z > 4) \approx 3.167 \cdot 10^{-5}$ olsun. $g$, $\mathcal N(4, 1)$ yoğunluğu olmak üzere ağırlığın $f(y) / g(y) = e^{8 - 4y}$ olduğunu gösterin. Bir terimin varyansının $e^{16} (1 - \Phi(8)) - p^2$ olduğunu gösterin. $\%10$'luk göreli hata için gereken örnek sayısını sade kestiriciyle karşılaştırın.
 :::
 
 ::: exercise exr:sim-alias-split {level=3}

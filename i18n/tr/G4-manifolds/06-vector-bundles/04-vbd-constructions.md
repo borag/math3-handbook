@@ -40,10 +40,10 @@ bir vektör demeti izomorfizmasıdır. Yani $TS^2 \oplus \varepsilon^1$ aşikâr
 :::
 
 ::: proof
-Dönüşüm pürüzsüzdür ve her lifte doğrusaldır. $p$ üzerindeki lifte $T_pS^2 \oplus \mathbb{R}$ uzayını $\mathbb{R}^3$'e gönderir. Bire birdir: $v \perp p$ olmak üzere $v + cp = 0$ ise $c = \langle v + cp, p \rangle = 0$ ve $v = 0$ olur. İki uzayın da boyutu $3$'tür, bu yüzden dönüşüm bir izomorfizmadır ve ispatı @lem:vbd-fibrewise-iso tamamlar. İkinci iddia @thm:vbd-ts2-nontrivial teoremidir.
+Dönüşüm pürüzsüzdür ve her lifte doğrusaldır. $p$ üzerindeki lifte $T_pS^2 \oplus \mathbb{R}$ uzayını $\mathbb{R}^3$'e gönderir. Birebirdir: $v \perp p$ olmak üzere $v + cp = 0$ ise $c = \langle v + cp, p \rangle = 0$ ve $v = 0$ olur. İki uzayın da boyutu $3$'tür, bu yüzden dönüşüm bir izomorfizmadır ve ispatı @lem:vbd-fibrewise-iso tamamlar. İkinci iddia @thm:vbd-ts2-nontrivial teoremidir.
 :::
 
-@fig:vbd-whitney-sum izomorfizmayı birkaç noktada gösteriyor. Bir $m$ için $E \oplus \varepsilon^m$ aşikâr olan $E$ demetine kararlı biçimde aşikâr denir. Yani bir demetin rankı ve kararlı sınıfı, onu izomorfizmaya kadar belirlemez. Aynı dönüşüm, her $n$ için $TS^n \oplus \varepsilon^1$ demetinin aşikâr olduğunu gösterir (@exr:vbd-tsn-sum).
+@fig:vbd-whitney-sum izomorfizmayı birkaç noktada gösteriyor. Bir $m$ için $E \oplus \varepsilon^m$ aşikâr olan $E$ demetine kararlı biçimde aşikâr denir. Yani bir demetin rankı ve kararlı sınıfı, onu izomorfizma farkıyla belirlemez. Aynı dönüşüm, her $n$ için $TS^n \oplus \varepsilon^1$ demetinin aşikâr olduğunu gösterir (@exr:vbd-tsn-sum).
 
 ::: figure fig:vbd-whitney-sum {fig=g4-vbd-whitney-sum width=1.0}
 @eq:vbd-ts2-sum izomorfizması. (a) $S^2$'nin altı $p$ noktasında bir $v$ teğet vektörü (mavi) ve $\varepsilon^1$'in $cp$ normal vektörü (turuncu). (b) Bunların $v + cp$ toplamı, orijinden çizilmiş bir $\mathbb{R}^3$ vektörüdür. $\mathbb{R}^3$'ün her vektörü tek bir $(v, c)$ ikilisinden gelir.

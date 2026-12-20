@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:wpg-opening içindeki resme bakın. Küçük bir şekil bütün düzlemde tekrar ediyor. Deseni iki doğrultuda kaydırarak kendi üzerine getirebilirsiniz ve her siyah noktanın çevresinde dik açıyla da döndürebilirsiniz. Bazı doğrular ayna gibi davranır. Başka doğrular boyunca ise desen, önce yansıtıp sonra kaydırdığınızda kendi üzerine gider.
+@fig:wpg-opening içindeki resme bakın. Küçük bir şekil bütün düzlemde tekrar ediyor. Deseni iki yönde kaydırarak kendi üzerine getirebilirsiniz ve her siyah noktanın çevresinde dik açıyla da döndürebilirsiniz. Bazı doğrular ayna gibi davranır. Başka doğrular boyunca ise desen, önce yansıtıp sonra kaydırdığınızda kendi üzerine gider.
 
 ::: figure fig:wpg-opening {fig=g2-wpg-opening width=0.5}
 p4g grubuna sahip bir desen. Desen, her siyah noktanın çevresinde çeyrek dönüşle, her beyaz noktanın çevresinde yarım dönüşle kendi üzerine gider. Düz çizgiler aynadır. Kesikli çizgilerin her biri boyunca, bir yansıma ve ardından yarım adımlık bir kaydırma deseni kendi üzerine götürür. Hiçbir ayna siyah bir noktadan geçmez.

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Düzlemin izometrisi uzaklıkları korur (@def:ipl-isometry). Doğruları doğruların içine götürür (@lem:ipl-lines-to-lines) ve aynı doğru üzerinde olmayan üç noktanın görüntüleriyle belirlenir (@thm:ipl-three-point).
-- Bir doğruya göre yansıma, doğrunun iki tarafını birbiriyle değiştirir (@def:ipl-reflection). Her izometri en çok üç yansımanın çarpımıdır, bu yüzden bire bir örtendir (@thm:ipl-three-reflections). Kenarları eşit olan iki üçgeni birbirine götüren tek bir izometri vardır (@cor:ipl-triangles).
+- Bir doğruya göre yansıma, doğrunun iki tarafını birbiriyle değiştirir (@def:ipl-reflection). Her izometri en çok üç yansımanın çarpımıdır, bu yüzden birebir örtendir (@thm:ipl-three-reflections). Kenarları eşit olan iki üçgeni birbirine götüren tek bir izometri vardır (@cor:ipl-triangles).
 - Her izometri, $A$ matrisi $O(2)$ içinde olan bir $x \mapsto Ax + b$ dönüşümüdür (@thm:ipl-affine, @def:ipl-orthogonal-group). $O(2)$'nin elemanları $R_\theta$ dönme matrisleri ve $S_\varphi$ yansıma matrisleridir (@prop:ipl-o2). $E(2)$ Öklid grubu, $\mathbb{R}^2 \rtimes O(2)$ yarı direkt çarpımıdır (@def:ipl-euclidean-group, @prop:ipl-semidirect).
 - $\det A = 1$ ise izometri yön koruyandır, $\det A = -1$ ise yön değiştirendir (@def:ipl-direct). Çift sayıda yansımanın çarpımı yön koruyan, tek sayıda yansımanın çarpımı yön değiştiren bir izometridir (@cor:ipl-orientation).
 - İki yansıma bir öteleme ya da bir dönme verir (@prop:ipl-two-reflections). Her izometri özdeşlik dönüşümü, öteleme, dönme, yansıma ya da kayan yansımadır (@def:ipl-glide, @thm:ipl-chasles).

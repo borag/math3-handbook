@@ -46,7 +46,7 @@ Son olarak Tarski-Vaught testini uygularız (@thm:lsk-tarski-vaught). $a_1, \dot
 Büyük $B$ evreninin içinde @thm:lsk-downward ispatının aşamaları. $A_0$ aşaması verilen sayılabilir kümeyi tutar. Her ok, bir Skolem fonksiyonunun bir aşamanın elemanlarındaki değeridir ve bir sonraki aşamaya düşer. Aşamaların birleşimi $A$ sayılabilirdir ve Tarski-Vaught testini geçer.
 :::
 
-Aynı ispat her büyüklükteki dil için işler. O zaman $A_0$, $X$'in büyüklüğündedir ya da ondan küçüktür ve her aşama, bir formül ile bir sonlu demetten oluşan her ikili için en çok bir eleman ekler. Bu sınırı, F3, Kümeler Kuramı'nın ispatladığı sonsuz kardinal aritmetiği verir.
+Aynı ispat her büyüklükteki dil için işler. O zaman $A_0$, $X$'in büyüklüğündedir ya da ondan küçüktür ve her aşama, bir formül ile bir sonlu demetten oluşan her ikili için en çok bir eleman ekler. Bu sınırı, F3, Kümeler Teorisi'nin ispatladığı sonsuz kardinal aritmetiği verir.
 
 ::: remark rem:lsk-downward-general (Genel sınır)
 $\mathfrak{B}$ bir $\mathcal{L}$-yapısı ve $X \subseteq B$ olsun. O zaman $\mathfrak{B}$'nin, $X \subseteq A$ olacak biçimde bir $\mathfrak{A}$ elemanter alt yapısı vardır ve $A$, $X$, $\mathbb{N}$ ve $\mathcal{L}$'nin formüller kümesi arasından en büyüğünden daha büyük değildir. Sonsuz bir $X$ ve $X$'ten büyük olmayan bir dil için $|A| = |X|$ elde ederiz.
@@ -64,9 +64,9 @@ En küçük üst sınır özelliği $\mathfrak{A}$ içinde bozulur. $A$ sayılab
 
 ## Skolem paradoksu
 
-$T$, F3, Kümeler Kuramı'nın belirttiği biçimde $\{ \in \}$ dilindeki küme teorisi aksiyomları olsun ve $T$'nin tutarlı olduğunu varsayalım. @thm:henk-model-existence gereğince $T$'nin bir modeli vardır ve @thm:lsk-downward gereğince sayılabilir bir $\mathfrak{M}$ modeli vardır. Küme teorisinde $\mathbb{N}$'nin bütün alt kümelerinin kümesinin sayılamaz olduğu ispatlanır. Böylece $\mathfrak{M}$'nin “$x$ sayılamazdır” formülünü sağlayan bir $m$ elemanı vardır ama $M$'nin $e \in^{\mathfrak{M}} m$ olan $e$ elemanları yalnızca sayılabilir çokluktadır. Buna *Skolem paradoksu* denir.
+$T$, F3, Kümeler Teorisi'nin belirttiği biçimde $\{ \in \}$ dilindeki küme teorisi aksiyomları olsun ve $T$'nin tutarlı olduğunu varsayalım. @thm:henk-model-existence gereğince $T$'nin bir modeli vardır ve @thm:lsk-downward gereğince sayılabilir bir $\mathfrak{M}$ modeli vardır. Küme teorisinde $\mathbb{N}$'nin bütün alt kümelerinin kümesinin sayılamaz olduğu ispatlanır. Böylece $\mathfrak{M}$'nin “$x$ sayılamazdır” formülünü sağlayan bir $m$ elemanı vardır ama $M$'nin $e \in^{\mathfrak{M}} m$ olan $e$ elemanları yalnızca sayılabilir çokluktadır. Buna *Skolem paradoksu* denir.
 
-Bu bir çelişki değildir. “$x$ sayılamazdır” formülü, $M$'nin hiçbir elemanının, $\mathfrak{M}$'nin doğal sayılarından $x$'in üyelerine giden bire bir örten bir fonksiyon olmadığını söyler. Böyle bir fonksiyon $\mathfrak{M}$'nin dışında vardır ama $M$'nin bir elemanı değildir. Böylece $\mathfrak{M}$ içindeki “sayılabilir” ve “sayılamaz” sözcükleri, $\mathfrak{M}$'nin içerdiği fonksiyonlardan söz eder ve bunlar bütün fonksiyonlardan daha az olabilir.
+Bu bir çelişki değildir. “$x$ sayılamazdır” formülü, $M$'nin hiçbir elemanının, $\mathfrak{M}$'nin doğal sayılarından $x$'in üyelerine giden birebir örten bir fonksiyon olmadığını söyler. Böyle bir fonksiyon $\mathfrak{M}$'nin dışında vardır ama $M$'nin bir elemanı değildir. Böylece $\mathfrak{M}$ içindeki “sayılabilir” ve “sayılamaz” sözcükleri, $\mathfrak{M}$'nin içerdiği fonksiyonlardan söz eder ve bunlar bütün fonksiyonlardan daha az olabilir.
 
 ::: check chk:lsk-downward
 1. @thm:lsk-downward ispatında $a_1, \dots, a_n \in A$ elemanlarının hepsi neden tek bir $A_k$ aşamasında yer alır?

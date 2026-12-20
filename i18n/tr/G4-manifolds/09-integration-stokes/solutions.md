@@ -62,7 +62,7 @@ $c$ haritası $\int_0^{2\pi} \cos^2 t \, dt = \pi$ verir. İkinci harita pozitif
 :::
 
 ::: solution exr:stk-rp1
-Tek olan $n = 1$ için @prop:stk-projective yönlendirilebilirliği verir. İkinci yolda, $t \mapsto t + \pi$ dönüşümü $(\cos t, \sin t)$ noktasını negatifine götürür ve $(\cos 2t, \sin 2t)$ noktasını sabit bırakır, dolayısıyla dönüşüm iyi tanımlıdır. Bire bir ve örtendir. $\mathbb{R}P^1$ üzerindeki $t \in (\alpha, \alpha + \pi)$ haritasında ve $S^1$ üzerindeki bir açı haritasında $t \mapsto 2t$ olur, bu bir yerel difeomorfizmadır. Dolayısıyla $\mathbb{R}P^1$, yönlendirilebilir olan $S^1$'e difeomorftur.
+Tek olan $n = 1$ için @prop:stk-projective yönlendirilebilirliği verir. İkinci yolda, $t \mapsto t + \pi$ dönüşümü $(\cos t, \sin t)$ noktasını negatifine götürür ve $(\cos 2t, \sin 2t)$ noktasını sabit bırakır, dolayısıyla dönüşüm iyi tanımlıdır. Birebir ve örtendir. $\mathbb{R}P^1$ üzerindeki $t \in (\alpha, \alpha + \pi)$ haritasında ve $S^1$ üzerindeki bir açı haritasında $t \mapsto 2t$ olur, bu bir yerel difeomorfizmadır. Dolayısıyla $\mathbb{R}P^1$, yönlendirilebilir olan $S^1$'e difeomorftur.
 :::
 
 ::: solution exr:stk-preserving
@@ -71,7 +71,7 @@ $S^1$'in antipodal dönüşümü $\pi$ kadar dönmedir ve yönlendirmeyi korur. 
 
 ::: solution exr:stk-rp2-mobius
 1. $[p]$ noktası, $p = (x, y, z) \in S^2$ için ancak ve ancak $z^2 < 1/2$ ise $C$ içinde değildir, yani $p$ ve $-p$ noktaları $|z| < 1/\sqrt{2}$ kuşağında yer alır.
-2. $z(v) = \tanh(v)/\sqrt{2}$ ve $\Psi(t, v) = \big(\sqrt{1 - z^2} \cos\frac{t}{2}, \sqrt{1 - z^2} \sin\frac{t}{2}, z\big)$ olsun. O zaman $\Psi(t + 2\pi, -v) = -\Psi(t, v)$ olur, dolayısıyla $\pi \circ \Psi$ bir $E_1 \to \mathbb{R}P^2 \setminus C$ dönüşümü verir. Bu dönüşüm örtendir. $\mathbb{R}^2$'nin iki noktası ancak ve ancak $(t, v) \mapsto (t + 2\pi, -v)$ dönüşümünün bir kuvveti kadar farklıysa aynı görüntüye sahiptir, dolayısıyla dönüşüm bire birdir. $\Psi$ bu kuşağa bir daldırma ve $\pi$ bir yerel difeomorfizma olduğundan, dönüşüm bir yerel difeomorfizmadır.
+2. $z(v) = \tanh(v)/\sqrt{2}$ ve $\Psi(t, v) = \big(\sqrt{1 - z^2} \cos\frac{t}{2}, \sqrt{1 - z^2} \sin\frac{t}{2}, z\big)$ olsun. O zaman $\Psi(t + 2\pi, -v) = -\Psi(t, v)$ olur, dolayısıyla $\pi \circ \Psi$ bir $E_1 \to \mathbb{R}P^2 \setminus C$ dönüşümü verir. Bu dönüşüm örtendir. $\mathbb{R}^2$'nin iki noktası ancak ve ancak $(t, v) \mapsto (t + 2\pi, -v)$ dönüşümünün bir kuvveti kadar farklıysa aynı görüntüye sahiptir, dolayısıyla dönüşüm birebirdir. $\Psi$ bu kuşağa bir daldırma ve $\pi$ bir yerel difeomorfizma olduğundan, dönüşüm bir yerel difeomorfizmadır.
 3. Yönlendirilebilir bir manifoldun açık alt kümesi, kısıtlanmış yönlendirmeyle yönlendirilebilirdir. 2. madde ve @prop:stk-mobius gereğince $\mathbb{R}P^2 \setminus C$ yönlendirilebilir değildir, dolayısıyla $\mathbb{R}P^2$ de değildir.
 :::
 
@@ -116,7 +116,7 @@ $S^1$'in antipodal dönüşümü $\pi$ kadar dönmedir ve yönlendirmeyi korur. 
 
 ::: solution exr:stk-klein-cover
 1. Bir hesap $a b a^{-1} = b^{-1}$ verir, dolayısıyla grubun her elemanı $(t, v) \mapsto (t + 2\pi k, (-1)^k v + 2\pi l)$ biçimindedir ve Jacobi determinantı $(-1)^k$'dir. $(-1)^k$ değerine giden dönüşüm, $\{\pm 1\}$ üzerine bir homomorfizmadır. Çekirdeği, yani $k$ çift olan elemanlar, indeksi $2$ olan ve $a^2(t, v) = (t + 4\pi, v)$ ile $b$ tarafından üretilen alt gruptur.
-2. Çekirdek, $4\pi\mathbb{Z} \times 2\pi\mathbb{Z}$ kadar ötelemelerin grubudur, dolayısıyla bölüm bir simittir. Onun $[t, v]$ noktasını $([t, v]_K, o)$ noktasına gönderin; burada $o$, $\mathbb{R}^2$'nin standart yönlendirmesinin görüntüsüdür. Çekirdek bu yönlendirmeyi korur, dolayısıyla dönüşüm iyi tanımlıdır. $a$ elemanı yönlendirmeyi tersine çevirir, bu yüzden iki ters görüntü $[t, v]$ ve $[t + 2\pi, -v]$ iki farklı yönlendirmeye gider ve dönüşüm bire bir ve örtendir. Haritalarda, @ex:stk-projective-cover örneğindeki gibi birim dönüşümdür.
+2. Çekirdek, $4\pi\mathbb{Z} \times 2\pi\mathbb{Z}$ kadar ötelemelerin grubudur, dolayısıyla bölüm bir simittir. Onun $[t, v]$ noktasını $([t, v]_K, o)$ noktasına gönderin; burada $o$, $\mathbb{R}^2$'nin standart yönlendirmesinin görüntüsüdür. Çekirdek bu yönlendirmeyi korur, dolayısıyla dönüşüm iyi tanımlıdır. $a$ elemanı yönlendirmeyi tersine çevirir, bu yüzden iki ters görüntü $[t, v]$ ve $[t + 2\pi, -v]$ iki farklı yönlendirmeye gider ve dönüşüm birebir ve örtendir. Haritalarda, @ex:stk-projective-cover örneğindeki gibi birim dönüşümdür.
 3. Evet. $\widetilde{M}$'nin bir $U$ bileşeni olduğunu varsayın. Bağlantılı bir $V$ harita tanım kümesi üzerinde, $V^\pm$ kümelerinin her biri bağlantılıdır, dolayısıyla ya $U$ içinde yer alır ya da $U$'yu kaçırır. Bu yüzden $\pi^{-1}(p) \cap U$ noktalarının sayısı yerel olarak sabittir ve $M$ üzerinde sabittir. Sayı $2$ ise $U = \widetilde{M}$ olur. Sayı $1$ ise $p \mapsto$ $p$ üzerindeki $U$ noktasının yönlendirmesi, $M$'nin var olmayan sürekli bir yönlendirmesi olurdu.
 :::
 
@@ -139,7 +139,7 @@ $S^1$'in antipodal dönüşümü $\pi$ kadar dönmedir ve yönlendirmeyi korur. 
 :::
 
 ::: solution exr:stk-compute
-1. $\operatorname{div} \mathbf{F} = 3x^2$ ve $\iiint_{|x| \le 1} 3x^2 \, dV = \int_0^1 r^2 \cdot 4\pi r^2 \, dr = \frac{4\pi}{5}$'tir. `SphereIntegral` bu değeri yuvarlama hatasına kadar verir, `TestSphereExact` bunu kontrol eder.
+1. $\operatorname{div} \mathbf{F} = 3x^2$ ve $\iiint_{|x| \le 1} 3x^2 \, dV = \int_0^1 r^2 \cdot 4\pi r^2 \, dr = \frac{4\pi}{5}$'tir. `SphereIntegral` bu değeri yuvarlama hatası farkıyla verir, `TestSphereExact` bunu kontrol eder.
 2. Derecesi en çok $4$ olan $20$ rastgele alan için (tohum $1$), $12$ düğümlü $8$ panelle en büyük fark yaklaşık $1.5 \times 10^{-14}$'tür. Haritalardaki integrandlar pürüzsüzdür, bu yüzden Gauss-Legendre kuralının hatası düğüm sayısıyla hızla düşer.
 3. Açı haritası pozitiftir ve yüzey, haritada çıkarılan dairenin dışındadır. Dolayısıyla çemberdeki dışa doğru vektör daireye doğru bakar ve çember, @exr:stk-annulus alıştırmasının iç çemberi gibi saat yönünde gider. Bu yüzden kod, saat yönünün tersindeki integralin eksilisini alır. Delik üzerindeki ve tümleyeni üzerindeki iki tarafın toplamı $\int_T d\omega = 0$'dır.
 4. Hata, $2$ düğümlü $1$ panelle $-7.2$, $4$ düğümle $-1.8 \times 10^{-3}$ ve $6$ düğümle $-6.6 \times 10^{-8}$'dir. $6$ düğümlü $2$ panelden itibaren $-7.6 \times 10^{-9}$ civarında kalır (bağıl $3.4 \times 10^{-11}$); bu, `SO3Density` içindeki sonlu farkların hatasıdır. `TestSO3` yoğunluğu yalnızca bir noktada, hacmi ise $10^{-8}$ hassasiyetle kontrol eder.

@@ -52,7 +52,7 @@ Böylece $V$ üzerindeki izdüşümler, $V = U \oplus W$ olan $(U, W)$ ikilileri
 
 3. $(I - P)^2 = I - 2P + P^2 = I - P$. Sonra, $\ker P$ içindeki $v$ için $(I - P)v = v$ olur ve madde 2 gereğince $(I - P)v = v - Pv$ vektörü $\ker P$ içindedir. Bu yüzden $I - P$'nin görüntüsü $\ker P$'dir. Son olarak, $(I - P)v = 0$ ancak ve ancak $Pv = v$ ise geçerlidir ve bu da ancak ve ancak $v$, $\operatorname{im} P$ içindeyse geçerlidir.
 
-Madde 1 ve madde 2, bir ikiliden bir izdüşüm, bir izdüşümden bir ikili kurar. Her kuruluş diğerini geri alır, bu yüzden eşleşme bire birdir.
+Madde 1 ve madde 2, bir ikiliden bir izdüşüm, bir izdüşümden bir ikili kurar. Her kuruluş diğerini geri alır, bu yüzden eşleşme birebirdir.
 :::
 
 @fig:inv-projection-pair içindeki resim iki izdüşümü gösteriyor: $v = Pv + (I - P)v$, $v$'nin $U \oplus W$ boyunca ayrışımıdır.

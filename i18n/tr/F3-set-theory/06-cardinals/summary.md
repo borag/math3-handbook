@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Başlangıç ordinali, daha küçük bir ordinalle eşgüçlü olmayan bir ordinaldir ve kardinal sayı bir başlangıç ordinalidir (@def:crd-initial-ordinal, @def:crd-cardinal). İyi sıralaması olan bir $A$ kümesi için $|A|$, $A$ ile eşgüçlü olan en küçük ordinaldir ve ancak ve ancak $A \preceq B$ ise $|A| \le |B|$ olur (@prop:crd-compare).
-- Hartogs teoremi, her $A$ kümesi için $A$ içine bire bir gönderilemeyen en küçük $h(A)$ ordinalini verir ve seçim aksiyomunu kullanmaz (@thm:crd-hartogs). Ardıl kardinal $\kappa^+ = h(\kappa)$'dır.
+- Hartogs teoremi, her $A$ kümesi için $A$ içine birebir gönderilemeyen en küçük $h(A)$ ordinalini verir ve seçim aksiyomunu kullanmaz (@thm:crd-hartogs). Ardıl kardinal $\kappa^+ = h(\kappa)$'dır.
 - Alefler $\omega_0 = \omega$, $\omega_{\alpha + 1} = \omega_\alpha^+$ ve $\omega_\lambda = \sup_{\alpha < \lambda} \omega_\alpha$ ile tanımlanır (@def:crd-aleph). Her sonsuz kardinali sırayla ve birer kez listelerler (@prop:crd-alephs). $\omega_1$ ordinali, sayılabilir ordinallerin kümesidir.
 - Kardinallerin toplamı ve çarpımı, sırasıyla bir ayrık birleşimin ve bir çarpım kümesinin büyüklükleridir (@def:crd-sum, @def:crd-product). Bu işlemler değişmeli ve birleşmelidir, çarpma da toplama üzerine dağılır (@prop:crd-laws). Cantor'un eşleme fonksiyonu $\aleph_0 \cdot \aleph_0 = \aleph_0$ olduğunu gösterir (@alg:crd-cantor-pairing).
 - Kanonik sıralama, ordinal ikililerini kabuk kabuk sıralar (@def:crd-canonical-order, @prop:crd-canonical-order, @alg:crd-canonical-order). $\omega_\alpha \times \omega_\alpha$ üzerinde tipi $\omega_\alpha$'dır, bu yüzden her sonsuz $\kappa$ için $\kappa \cdot \kappa = \kappa$ olur (@thm:crd-hessenberg). Dolayısıyla biri sonsuz ve ikisi de sıfırdan farklı olduğunda $\kappa + \lambda = \kappa \cdot \lambda = \max(\kappa, \lambda)$ olur (@prop:crd-max).
@@ -24,7 +24,7 @@ reviewed_by: ""
 | $\lvert A \rvert$ | A kümesinin kardinali, A ile eşgüçlü olan en küçük ordinal | @sec:crd-cardinals |
 | $\omega_\alpha$ | indeksi alfa olan başlangıç ordinali, ordinal olarak alfa'ncı sonsuz kardinal | @sec:crd-hartogs |
 | $\aleph_\alpha$ | alef alfa, indeksi alfa olan sonsuz kardinal | @sec:crd-hartogs |
-| $h(A)$ | A'nın Hartogs sayısı, A içine bire bir gönderilemeyen en küçük ordinal | @sec:crd-hartogs |
+| $h(A)$ | A'nın Hartogs sayısı, A içine birebir gönderilemeyen en küçük ordinal | @sec:crd-hartogs |
 | $\kappa^{+}$ | kappa'nın ardıl kardinali, kappa'dan büyük en küçük kardinal | @sec:crd-hartogs |
 | $\mathfrak{c}$ | süreklilik kardinali, 2'nin alef sıfır kuvveti | @sec:crd-exponentiation |
 | $\beth_\alpha$ | bet alfa, indeksi alfa olan bet sayısı | @sec:crd-beth |

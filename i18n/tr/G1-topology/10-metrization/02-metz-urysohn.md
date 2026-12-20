@@ -13,7 +13,7 @@ $X$ bir $T_1$ uzayı olsun ve $f_1, f_2, \dots \colon X \to [0, 1]$ sürekli ols
 :::
 
 ::: proof
-Koordinatları sürekli olduğu için $F$, @thm:spq-product-universal gereğince süreklidir. $x \ne y$ olsun. $X$ bir $T_1$ uzayı olduğundan $W = X \setminus \{ y \}$ kümesi açıktır ve $x$'i içerir. Bu yüzden bir $f_n$ için $f_n(x) > 0 = f_n(y)$ olur ve $F(x) \ne F(y)$ bulunur. Yani $F$ bire birdir.
+Koordinatları sürekli olduğu için $F$, @thm:spq-product-universal gereğince süreklidir. $x \ne y$ olsun. $X$ bir $T_1$ uzayı olduğundan $W = X \setminus \{ y \}$ kümesi açıktır ve $x$'i içerir. Bu yüzden bir $f_n$ için $f_n(x) > 0 = f_n(y)$ olur ve $F(x) \ne F(y)$ bulunur. Yani $F$ birebirdir.
 
 Geriye, $F$'nin $X$'in her açık $W$ kümesini $F(X)$ alt uzayının açık bir kümesine götürdüğünü göstermek kalır. $x \in W$ olsun ve $f_n(x) > 0$ olacak, $W$'nin dışında da $f_n = 0$ olacak şekilde bir $n$ seçin. $V = \{ t : t_n > 0 \}$ kümesi küpte açıktır ve $F(x) \in V$ olur. $F(y) \in V$ ise $f_n(y) > 0$ olur, dolayısıyla $y \in W$ bulunur. Böylece $V \cap F(X)$, $F(X)$'in açık bir kümesidir ve $F(x) \in V \cap F(X) \subseteq F(W)$ sağlanır. $x$, $W$'nin herhangi bir noktası olduğundan $F(W)$ kümesi $F(X)$ içinde açıktır.
 :::

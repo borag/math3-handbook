@@ -115,13 +115,13 @@ Testler sonucu, $(1, z)$ verisi için @def:msf-enneper ile karşılaştırır. $
 @alg:msf-weierstrass algoritmasındaki $t$ açısı her $\phi_k$'yi $e^{it}$ ile çarpar. Bu, @eq:msf-isotropic eşitliğindeki her iki toplamı korur, dolayısıyla aynı $\lambda$ ile yeni bir minimal yüzey verir. $t = \pi/2$ olan yüzey [eşlenik yüzey]{.idx}dir ve bütün aileye **ilişkili aile** (associate family) denir. Bu aile yalnızca polinom verisi için değil, her minimal yüzey için vardır.
 
 ::: proposition prop:msf-associate-family (İlişkili aile)
-$\mathbf{x} \colon B \to \mathbb{R}^3$, açık bir $B$ dairesi üzerinde izotermal koordinatlı minimal bir harita olsun. O zaman $B$ üzerinde, @eq:msf-phi gösteriminde $\phi^* = i\phi$ olan, bir ötelemeye kadar tek olan minimal bir $\mathbf{x}^*$ haritası vardır. Her $t$ için
+$\mathbf{x} \colon B \to \mathbb{R}^3$, açık bir $B$ dairesi üzerinde izotermal koordinatlı minimal bir harita olsun. O zaman $B$ üzerinde, @eq:msf-phi gösteriminde $\phi^* = i\phi$ olan, bir öteleme farkıyla tek olan minimal bir $\mathbf{x}^*$ haritası vardır. Her $t$ için
 $$ \mathbf{x}_t = \cos t \, \mathbf{x} + \sin t \, \mathbf{x}^* $$
 dönüşümü minimaldir ve izotermaldir, $\mathbf{x}$ ile aynı $\lambda$'ya sahiptir ve aynı birim normal $N(u, v)$'ye sahiptir. Yani $\mathbf{x}(u, v) \mapsto \mathbf{x}_t(u, v)$ dönüşümleri yerel izometrilerdir.
 :::
 
 ::: proof
-@thm:msf-harmonic gereğince her $x_k$ koordinatı harmoniktir, dolayısıyla $B$ üzerindeki $(\partial_v x_k, -\partial_u x_k)$ alanı kapalıdır: $\partial_v \partial_v x_k = \partial_u(-\partial_u x_k)$. @thm:poincare-lemma gereğince bir sabite kadar tek olan, $\partial_u x^*_k = \partial_v x_k$ ve $\partial_v x^*_k = -\partial_u x_k$ koşullarını sağlayan bir $x^*_k$ potansiyeli vardır. O zaman
+@thm:msf-harmonic gereğince her $x_k$ koordinatı harmoniktir, dolayısıyla $B$ üzerindeki $(\partial_v x_k, -\partial_u x_k)$ alanı kapalıdır: $\partial_v \partial_v x_k = \partial_u(-\partial_u x_k)$. @thm:poincare-lemma gereğince bir sabit farkıyla tek olan, $\partial_u x^*_k = \partial_v x_k$ ve $\partial_v x^*_k = -\partial_u x_k$ koşullarını sağlayan bir $x^*_k$ potansiyeli vardır. O zaman
 $$ \phi^*_k = \partial_v x_k + i\,\partial_u x_k = i\big( \partial_u x_k - i\,\partial_v x_k \big) = i\phi_k , $$
 ve $\Delta x^*_k = \partial_u\partial_v x_k - \partial_v\partial_u x_k = 0$. $\mathbf{x}_t$ haritasının $\phi_t = (\cos t + i\sin t)\phi = e^{it}\phi$ değeri ve harmonik koordinatları vardır. @eq:msf-isotropic eşitliğindeki iki toplam $\phi_t$ ve $\phi$ için aynıdır, dolayısıyla $\mathbf{x}_t$ aynı $\lambda$ ile izotermaldir ve @thm:msf-harmonic gereğince minimaldir.
 

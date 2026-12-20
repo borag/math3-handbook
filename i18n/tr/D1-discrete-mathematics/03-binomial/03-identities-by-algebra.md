@@ -79,5 +79,5 @@ $n = 10, 40, 160$ için Pascal üçgeninin satırları eğri olarak. (a) $(k/n, 
 ::: check chk:bin-algebra
 1. $\sum_k \binom{7}{k}$, $\sum_k (-1)^k \binom{7}{k}$ ve $\sum_k k \binom{7}{k}$ değerlerini hesaplayın.
 2. $\binom{8}{0} - \binom{8}{1} + \binom{8}{2} - \binom{8}{3}$ değerini iki yolla hesaplayın.
-3. @eq:bin-expansion eşitliğinde $x = 10$ değeri $11^n$ sayısı hakkında ne söyler? $11^4$'ün rakamlarının 4. satır olduğunu kontrol edin ve $11^5$'in rakamlarının neden 5. satır olmadığını açıklayın.
+3. @eq:bin-expansion eşitliğinde $x = 10$ değeri $11^n$ sayısı hakkında ne söyler? $11^4$'ün basamaklarının 4. satır olduğunu kontrol edin ve $11^5$'in basamaklarının neden 5. satır olmadığını açıklayın.
 :::

@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:symb-distance
 1. $s = 0101\ldots$ ve $t$ tek yerlerde farklıdır, bu yüzden $d(s, t) = \frac12 + \frac18 + \cdots = \frac23$. $t$ ve $r$ dizileri her $i \ge 1$ yerinde farklıdır, bu yüzden $d(t, r) = 1$. $s$ ve $r$ dizileri çift $i \ge 2$ yerlerinde farklıdır, bu yüzden $d(s, r) = \frac14 + \frac1{16} + \cdots = \frac13$. $d(t, r) \le d(t, s) + d(s, r)$ üçgen eşitsizliği eşitlikle sağlanır, diğer ikisi kesindir.
 2. $r$ ve $s$, $0$ ve $1$ numaralı yerlerde aynıdır, $2$ numaralı yerde farklıdır, yani $n = 2$. $2$ numaralı yerdeki ilk fark $\frac14 \le d(s, r) \le \frac12$ verir ve $\frac13$ bu aralıktadır.
-3. $\beta$ dönüşümü bire bir örtendir ve tersi ikili rakamları ikişer ikişer okur. $s$ ve $t$ ilk $n$ sembolde aynıysa $\beta(s)$ ve $\beta(t)$ ilk $2n$ sembolde aynıdır. Tersine, $2n$ sembolde aynı olmak $n$ sembolde aynı olmayı verir. @prop:symb-cylinders gereğince hem $\beta$ hem $\beta^{-1}$ süreklidir.
+3. $\beta$ dönüşümü birebir örtendir ve tersi ikili basamakları ikişer ikişer okur. $s$ ve $t$ ilk $n$ sembolde aynıysa $\beta(s)$ ve $\beta(t)$ ilk $2n$ sembolde aynıdır. Tersine, $2n$ sembolde aynı olmak $n$ sembolde aynı olmayı verir. @prop:symb-cylinders gereğince hem $\beta$ hem $\beta^{-1}$ süreklidir.
 :::
 
 ::: solution exr:symb-period-three
@@ -90,7 +90,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:symb-tent-third
-1. $[0, 1]$ içindeki bir nokta, ancak ve ancak $I_0 \cup I_1$ içindeyse $T_3$ altında $[0, 1]$ içinde kalır. $I_0$ üzerinde dönüşüm $x \mapsto 3x$, $I_1$ üzerinde $x \mapsto 1 - (3x - 2)$ dönüşümüdür. İkisi de $x$ sayısının üçlü rakamlarını bir yer sola kaydırır ve ikincisi $0$ ile $2$ rakamlarını da değiştirir. Bu yüzden yörünge, ancak ve ancak hiçbir üçlü rakam $1$ değilse, yani $x \in C$ ise $[0, 1]$ içinde kalır.
+1. $[0, 1]$ içindeki bir nokta, ancak ve ancak $I_0 \cup I_1$ içindeyse $T_3$ altında $[0, 1]$ içinde kalır. $I_0$ üzerinde dönüşüm $x \mapsto 3x$, $I_1$ üzerinde $x \mapsto 1 - (3x - 2)$ dönüşümüdür. İkisi de $x$ sayısının üçlü basamaklarını bir yer sola kaydırır ve ikincisi $0$ ile $2$ basamaklarını da değiştirir. Bu yüzden yörünge, ancak ve ancak hiçbir üçlü basamak $1$ değilse, yani $x \in C$ ise $[0, 1]$ içinde kalır.
 2. $\frac13 \in I_0$, $T_3(\frac13) = 1 \in I_1$ ve $T_3(1) = 0$ sabit noktadır: güzergâh $01\overline{0}$ dizisidir. $\frac14 \in I_0$ ve $T_3(\frac14) = \frac34$, $I_1$ içinde bir sabit noktadır: güzergâhlar $0\overline{1}$ ve $\overline{1}$ dizileridir.
 3. @thm:symb-logistic ispatı $c = 3$ ile işler: ters kollar $y \mapsto y/3$ ve $y \mapsto 1 - y/3$ dönüşümleri $\frac13$ oranında büzülür, bu yüzden uzunluğu $n$ olan kelimelerin aralıklarının uzunluğu $3^{-n}$ olur. $\overline{01}$ noktası $x \in I_0$ ve $3 - 9x = x$ koşullarını sağlar, yani $x = \frac{3}{10}$ ve yörüngesi $\{ \frac{3}{10}, \frac{9}{10} \}$ kümesidir.
 :::
@@ -103,7 +103,7 @@ $$ M = \begin{bmatrix} 1 & 1 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 1 \\ 1 & 1 
 :::
 
 ::: solution exr:symb-invariants
-1. $\sigma^n(s) = s$ ise $\sigma^n(h(s)) = h(\sigma^n(s)) = h(s)$ ve aynısı $h^{-1}$ için de geçerlidir. Yani $h$, $\sigma^n = \mathrm{id}$ koşulunu sağlayan iki nokta kümesi arasında bire bir örtendir ve @thm:symb-trace teoremi $\operatorname{tr} A^n = \operatorname{tr} A'^n$ verir.
+1. $\sigma^n(s) = s$ ise $\sigma^n(h(s)) = h(\sigma^n(s)) = h(s)$ ve aynısı $h^{-1}$ için de geçerlidir. Yani $h$, $\sigma^n = \mathrm{id}$ koşulunu sağlayan iki nokta kümesi arasında birebir örtendir ve @thm:symb-trace teoremi $\operatorname{tr} A^n = \operatorname{tr} A'^n$ verir.
 2. Sabit nokta sayıları $2$, $1$ ve $1$, periyodu $2$ olan nokta sayıları $4$, $3$ ve $\operatorname{tr} B^2 = 1$ değerleridir. Bu yüzden üç kaydırma ikişer ikişer eşlenik değildir.
 3. $\operatorname{tr} (A^{\mathsf T})^n = \operatorname{tr} (A^n)^{\mathsf T} = \operatorname{tr} A^n$. İki yönlü bir $s$ dizisi, her $i$ için $A_{s_i s_{i+1}} = 1$ ise $\Sigma_A$ kümesindedir. $t = R(s)$ için bu, $(A^{\mathsf T})_{t_{i} t_{i+1}} = A_{s_{-i-1} s_{-i}} = 1$ biçiminde okunur, bu yüzden $R$, $\Sigma_A$ kümesini $\Sigma_{A^{\mathsf T}}$ üzerine gönderir ve $R^{-1} = R$. Son olarak $(R \sigma s)_i = s_{1-i} = (R s)_{i-1} = (\sigma^{-1} R s)_i$, yani $R \circ \sigma = \sigma^{-1} \circ R$.
 :::
@@ -167,7 +167,7 @@ ve $\operatorname{tr} A^n = \operatorname{tr} M^n = \lambda^n + \lambda^{-n}$, b
 :::
 
 ::: solution exr:symb-morse-source
-1. Morse ve Hedlund yüzeyi parçalara ayırır ve bir geodeziğin sırayla kestiği parçaları ya da kenarları kaydeder. Geodezik boyunca bir sonraki kesişime geçmek, dizinin kaydırılmasıdır.
+1. Morse ve Hedlund yüzeyi parçalara ayırır ve bir geodeziğin sırayla kestiği parçaları ya da kenarları kaydeder. Jeodezik boyunca bir sonraki kesişime geçmek, dizinin kaydırılmasıdır.
 2. Bir dizide görünen her blok sınırlı bir uzaklık içinde yeniden görünüyorsa diziye tekrarlayan dizi denir. Morse dizisi tekrarlayandır ve periyodik değildir. Yörünge kapanışı $\Sigma_2$ değildir: dizi $01$ ve $10$ bloklarından oluşur ve $000$ bloğunu içermez, bu yüzden $[000]$ açık kümesi yörünge kapanışına rastlamaz.
 3. Teorem, bir $n$ için uzunluğu $n$ olan en çok $n$ farklı bloğa sahip bir dizinin bir yerden itibaren periyodik olduğunu söyler. Yani bir yerden itibaren periyodik olmayan bir dizinin her $n$ için uzunluğu $n$ olan en az $n + 1$ bloğu vardır. İndirgenemez matrisli ve $\lambda > 1$ olan sonlu tipte bir alt kaydırmanın $W_n$ sayıları $\lambda^n$ gibi büyür; bu, $n + 1$'den çok daha hızlıdır.
 :::

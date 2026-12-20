@@ -24,7 +24,7 @@ $B_Q$ formu simetriktir. Koordinatlarda bir kuadratik form, 2. dereceden homojen
 ::: theorem thm:form-polarization (Polarizasyon)
 $F$ içinde $1 + 1 \neq 0$ olsun. $Q(v) = B(v, v)$ ile $B \mapsto Q$ dönüşümü ve
 $$ B(u, v) = \tfrac12\left(Q(u + v) - Q(u) - Q(v)\right) $$ {#eq:form-polarization}
-ile $Q \mapsto B$ dönüşümü, $V$ üzerindeki simetrik çift doğrusal formlarla kuadratik formlar arasında birbirinin tersi olan bire bir örten dönüşümlerdir.
+ile $Q \mapsto B$ dönüşümü, $V$ üzerindeki simetrik çift doğrusal formlarla kuadratik formlar arasında birbirinin tersi olan birebir örten dönüşümlerdir.
 :::
 
 ::: proof

@@ -21,7 +21,7 @@ $$
 a_\alpha = \begin{cases} f(A \setminus \{a_\beta : \beta < \alpha\}) & \text{bu küme boş değilse,} \\ A & \text{aksi hâlde.} \end{cases}
 $$
 
-Her $\alpha < h(A)$ için $a_\alpha \ne A$ olduğunu varsayın; burada $h(A)$, @thm:crd-hartogs içindeki Hartogs sayısıdır. O zaman $\alpha < h(A)$ olan her $a_\alpha$, $\beta < \alpha$ olan bütün $a_\beta$'lardan farklı olan, $A$'nın bir elemanıdır. Yani $\alpha \mapsto a_\alpha$, $h(A)$'dan $A$'ya bir bire bir dönüşümdür. Bu, @thm:crd-hartogs ile çelişir. Öyleyse $a_\theta = A$ olan en küçük bir $\theta$ vardır. O zaman $A = \{a_\beta : \beta < \theta\}$ olur ve $\beta \mapsto a_\beta$ dönüşümü $\theta$'dan $A$ üzerine bire bir örten bir fonksiyondur. $a_\beta < a_\gamma$ ancak ve ancak $\beta < \gamma$ olması ile verilen sıralama, $\theta$ sıralamasının bir kopyası olduğu için $A$ üzerinde bir iyi sıralamadır.
+Her $\alpha < h(A)$ için $a_\alpha \ne A$ olduğunu varsayın; burada $h(A)$, @thm:crd-hartogs içindeki Hartogs sayısıdır. O zaman $\alpha < h(A)$ olan her $a_\alpha$, $\beta < \alpha$ olan bütün $a_\beta$'lardan farklı olan, $A$'nın bir elemanıdır. Yani $\alpha \mapsto a_\alpha$, $h(A)$'dan $A$'ya bir birebir dönüşümdür. Bu, @thm:crd-hartogs ile çelişir. Öyleyse $a_\theta = A$ olan en küçük bir $\theta$ vardır. O zaman $A = \{a_\beta : \beta < \theta\}$ olur ve $\beta \mapsto a_\beta$ dönüşümü $\theta$'dan $A$ üzerine birebir örten bir fonksiyondur. $a_\beta < a_\gamma$ ancak ve ancak $\beta < \gamma$ olması ile verilen sıralama, $\theta$ sıralamasının bir kopyası olduğu için $A$ üzerinde bir iyi sıralamadır.
 :::
 
 ::: lean thm:cho-well-ordering
@@ -36,7 +36,7 @@ Her $\alpha < h(A)$ için $a_\alpha \ne A$ olduğunu varsayın; burada $h(A)$, @
 İspat bir iyi sıralamadan fazlasını verir. $\theta$ ordinali $A$ ile eşgüçlüdür, bu yüzden her kümenin @def:crd-cardinal anlamında bir $|A|$ kardinali vardır. Seçimle birlikte Bölüm 6 yalnızca verilmiş bir iyi sıralaması olan kümelere değil, bütün kümelere uygulanır.
 
 ::: corollary cor:cho-cardinal (Her kümenin bir kardinali vardır)
-Seçim aksiyomunu varsayın. O zaman her $A$ kümesi tek bir $|A|$ kardinaliyle eşgüçlüdür ve herhangi $A$ ve $B$ kümeleri için $|A| \le |B|$ eşitsizliği ancak ve ancak $A$'dan $B$'ye bire bir bir fonksiyon varsa sağlanır.
+Seçim aksiyomunu varsayın. O zaman her $A$ kümesi tek bir $|A|$ kardinaliyle eşgüçlüdür ve herhangi $A$ ve $B$ kümeleri için $|A| \le |B|$ eşitsizliği ancak ve ancak $A$'dan $B$'ye birebir bir fonksiyon varsa sağlanır.
 :::
 
 ::: proof

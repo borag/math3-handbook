@@ -135,7 +135,7 @@ Bir normal alt grup, $e$'yi içeren sınıfların birleşimidir, bu yüzden mert
 ::: solution exr:alt-icosahedron-a5
 1. Bir dönme ayrıtları ayrıtlara götürür, bu yüzden ayrıt eksenlerini ayrıt eksenlerine götürür ve dik açıları korur. Yani karşılıklı dik üç ayrıt ekseninden oluşan bir üçlüyü, böyle başka bir üçlüye götürür. $\rho$, bir köşe ekseni etrafında $2\pi/5$ dönme olsun. Yarım dönüş olmayan bir dönme, ekseni dışında hiçbir doğruyu kendine götürmez, bu yüzden $\rho$ her ayrıt eksenini oynatır ve 15 ayrıt ekseni üzerindeki yörüngeleri 5 büyüklüğündedir. $\rho$ bir üçlüyü sabit bıraksaydı, üç eksenini 5 büyüklüğünde yörüngelerle permüte ederdi ve bu imkânsızdır. Yani $\rho$ hiçbir üçlüyü sabit bırakmaz. $\rho^5 = e$ olduğundan 5 üçlüyü bir 5-devir olarak permüte eder.
 2. Bu etki bir $\varphi : I \to S_5$ homomorfizmasıdır. Çekirdeği $I$ içinde normaldir ve 1. maddeyle $I$ değildir. $I$ basit olduğundan çekirdek $\{e\}$'dir. $\operatorname{sgn} \circ \varphi$ homomorfizmasının çekirdeği indeksi en çok 2 olan normal bir alt gruptur ve $I$'nın indeksi 2 olan normal alt grubu yoktur, bu yüzden çekirdek $I$'dır. Yani görüntü $A_5$ içindedir.
-3. $\varphi$ bire birdir ve görüntüsü 60 elemanlıdır, bu yüzden görüntü $A_5$'in tamamıdır.
+3. $\varphi$ birebirdir ve görüntüsü 60 elemanlıdır, bu yüzden görüntü $A_5$'in tamamıdır.
 :::
 
 ::: solution exr:alt-fifteen-story

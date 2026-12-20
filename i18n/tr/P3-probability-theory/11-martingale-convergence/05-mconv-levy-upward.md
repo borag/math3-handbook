@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$U$, $[0, 1)$ üzerinde düzgün dağılımlı olsun. $\mathcal{D}_n$, $[j 2^{-n}, (j + 1) 2^{-n})$ biçimindeki $2^n$ ikili aralığın σ-cebiri olsun. Böylece $\mathcal{D}_n$, $U$'nun ilk $n$ ikili rakamını tutar. İntegrallenebilir bir $f$ için $\mathbb{E}[f(U) \mid \mathcal{D}_n]$ kestirimi, $f$'nin $U$'yu içeren $2^{-n}$ uzunluklu dyadik aralık üzerindeki ortalamasıdır. $f(u) = u^2$ ve $U = 0.7$ alın. Go fonksiyonu `DyadicMean` şu ortalamaları verir:
+$U$, $[0, 1)$ üzerinde düzgün dağılımlı olsun. $\mathcal{D}_n$, $[j 2^{-n}, (j + 1) 2^{-n})$ biçimindeki $2^n$ ikili aralığın σ-cebiri olsun. Böylece $\mathcal{D}_n$, $U$'nun ilk $n$ ikili basamağını tutar. İntegrallenebilir bir $f$ için $\mathbb{E}[f(U) \mid \mathcal{D}_n]$ kestirimi, $f$'nin $U$'yu içeren $2^{-n}$ uzunluklu dyadik aralık üzerindeki ortalamasıdır. $f(u) = u^2$ ve $U = 0.7$ alın. Go fonksiyonu `DyadicMean` şu ortalamaları verir:
 
 | $n$ | $0$ | $1$ | $2$ | $4$ | $8$ |
 |---|---|---|---|---|---|

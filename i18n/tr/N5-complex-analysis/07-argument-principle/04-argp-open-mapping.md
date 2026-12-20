@@ -20,7 +20,7 @@ $f$, $a$ yakınında holomorf olsun ve $f - f(a)$ fonksiyonunun $a$'da mertebesi
 ::: proof
 Madde 1. @prop:cif-factor gereğince $f(z) - f(a) = (z - a)^m g(z)$ olur; burada $g$ holomorftur ve $g(a) \ne 0$ olur. $\rho$'yu, $g$'nin $D(a, \rho)$ üzerinde sıfırı olmayacak ve $D(a, \rho)$ tanım kümesi içinde kalacak biçimde seçin. Disk basit bağlantılıdır, bu yüzden @cor:cint-log-simply-connected gereğince $D(a, \rho)$ üzerinde $h^m = g$ olan holomorf bir $h$ vardır ve $h(a) \ne 0$ olur. $\varphi(z) = (z - a) h(z)$ fonksiyonu için $\varphi^m = (z - a)^m g$, $\varphi(a) = 0$ ve $\varphi'(a) = h(a) \ne 0$ olur.
 
-Madde 2. $f - f(a)$ fonksiyonunun ve $m \ge 2$ için $f'$ fonksiyonunun sıfırları ayrıktır (@prop:cif-zeros-isolated). $m = 1$ için $f'(a) \ne 0$ olur. Bu yüzden öyle bir $\varepsilon > 0$ vardır ki $\bar D(a, \varepsilon)$ tanım kümesi içinde kalır, $0 < |z - a| \le \varepsilon$ için $f(z) \ne f(a)$ olur ve $0 < |z - a| \le \varepsilon$ için $f'(z) \ne 0$ olur. $\delta = \min_{|z - a| = \varepsilon} |f(z) - f(a)| > 0$ olsun. $|w - f(a)| < \delta$ için $F = f - f(a)$ ve $G = f - w$ fonksiyonlarını $C(a, \varepsilon)$ üzerinde karşılaştırın: $|F - G| = |w - f(a)| < \delta \le |F|$. @thm:argp-rouche gereğince $f - w$ fonksiyonunun $D(a, \varepsilon)$ içinde, mertebeleriyle sayılınca $m$ sıfırı vardır. $w \ne f(a)$ için bunların hiçbiri $a$ değildir, dolayısıyla her birinde $f' \ne 0$ olur ve her biri basit sıfırdır. Böylece $m$ farklı ters görüntü vardır.
+Madde 2. $f - f(a)$ fonksiyonunun ve $m \ge 2$ için $f'$ fonksiyonunun sıfırları yalıtılmıştır (@prop:cif-zeros-isolated). $m = 1$ için $f'(a) \ne 0$ olur. Bu yüzden öyle bir $\varepsilon > 0$ vardır ki $\bar D(a, \varepsilon)$ tanım kümesi içinde kalır, $0 < |z - a| \le \varepsilon$ için $f(z) \ne f(a)$ olur ve $0 < |z - a| \le \varepsilon$ için $f'(z) \ne 0$ olur. $\delta = \min_{|z - a| = \varepsilon} |f(z) - f(a)| > 0$ olsun. $|w - f(a)| < \delta$ için $F = f - f(a)$ ve $G = f - w$ fonksiyonlarını $C(a, \varepsilon)$ üzerinde karşılaştırın: $|F - G| = |w - f(a)| < \delta \le |F|$. @thm:argp-rouche gereğince $f - w$ fonksiyonunun $D(a, \varepsilon)$ içinde, mertebeleriyle sayılınca $m$ sıfırı vardır. $w \ne f(a)$ için bunların hiçbiri $a$ değildir, dolayısıyla her birinde $f' \ne 0$ olur ve her biri basit sıfırdır. Böylece $m$ farklı ters görüntü vardır.
 :::
 
 Demek ki $\zeta = \varphi(z)$ koordinatında dönüşüm $\zeta \mapsto f(a) + \zeta^m$ olur. @fig:argp-local-form, $w = z^3$ fonksiyonunu gösteriyor: $0$'daki $2\pi/3$ açılı üç daire diliminin her biri, bir yarıçapı çıkarılmış diske dönüşür ve $0$'dan farklı her $w_0$'ın her dilimde bir ters görüntüsü vardır.
@@ -50,7 +50,7 @@ Teorem, maksimum modül ilkesini yeniden verir (@thm:cif-maximum-modulus). $|f|$
 ## Yalınkat fonksiyonlar ve tersleri
 
 ::: definition def:argp-univalent (Yalınkat fonksiyon)
-Bir $U$ açık kümesi üzerinde **yalınkat fonksiyon** (univalent function), bire bir olan holomorf bir $f \colon U \to \mathbb{C}$ fonksiyonudur.
+Bir $U$ açık kümesi üzerinde **yalınkat fonksiyon** (univalent function), birebir olan holomorf bir $f \colon U \to \mathbb{C}$ fonksiyonudur.
 :::
 
 ::: proposition prop:argp-univalent-derivative (Yalınkat bir fonksiyonun türevi)
@@ -58,10 +58,10 @@ $f$, $U$ üzerinde yalınkat ise her $z \in U$ için $f'(z) \ne 0$ olur.
 :::
 
 ::: proof
-$a \in U$ olsun. $f$ bire bir olduğu için $a$ yakınında sabit değildir. $f'(a) = 0$ olsaydı, $f - f(a)$ fonksiyonunun $a$'da mertebesi $m \ge 2$ olan bir sıfırı olurdu ve @thm:argp-local-form gereğince $f(a)$'ya yakın, $f(a)$'dan farklı her değer $a$ yakınında $m$ kez alınırdı. Bu, bire birlikle çelişir.
+$a \in U$ olsun. $f$ birebir olduğu için $a$ yakınında sabit değildir. $f'(a) = 0$ olsaydı, $f - f(a)$ fonksiyonunun $a$'da mertebesi $m \ge 2$ olan bir sıfırı olurdu ve @thm:argp-local-form gereğince $f(a)$'ya yakın, $f(a)$'dan farklı her değer $a$ yakınında $m$ kez alınırdı. Bu, birebirlikle çelişir.
 :::
 
-$x^3$ gerçek fonksiyonu bire birdir ve $0$'da $(x^3)' = 0$ olur, bu yüzden önermenin gerçek sayılarda bir benzeri yoktur. Karşıtı geçerli değildir: $(e^z)' \ne 0$ olsa da $e^z$ yalnızca $|\operatorname{Im} z| < \pi$ şeridi gibi daha küçük kümelerde yalınkattır.
+$x^3$ gerçek fonksiyonu birebirdir ve $0$'da $(x^3)' = 0$ olur, bu yüzden önermenin gerçek sayılarda bir benzeri yoktur. Karşıtı geçerli değildir: $(e^z)' \ne 0$ olsa da $e^z$ yalnızca $|\operatorname{Im} z| < \pi$ şeridi gibi daha küçük kümelerde yalınkattır.
 
 ::: theorem thm:argp-inverse (Yalınkat bir fonksiyonun tersi)
 $f$, bir $U$ açık kümesi üzerinde yalınkat olsun. O zaman $V = f(U)$ açıktır ve $f^{-1} \colon V \to U$ ters fonksiyonu holomorftur; ayrıca
@@ -74,7 +74,7 @@ $$ \frac{g(w) - g(w_0)}{w - w_0} = \frac{z - z_0}{f(z) - f(z_0)} \to \frac{1}{f'
 çünkü @prop:argp-univalent-derivative gereğince $f'(z_0) \ne 0$ olur.
 :::
 
-N3'teki ters fonksiyon teoremi (@thm:bder-inverse-function) tersinir bir türev ister ve yerel bir ters verir. Burada $U$ üzerinde bire birlik, $f(U)$'nun tamamı üzerinde bir ters verir ve türev koşulu kendiliğinden gelir.
+N3'teki ters fonksiyon teoremi (@thm:bder-inverse-function) tersinir bir türev ister ve yerel bir ters verir. Burada $U$ üzerinde birebirlik, $f(U)$'nun tamamı üzerinde bir ters verir ve türev koşulu kendiliğinden gelir.
 
 ::: check chk:argp-open-mapping
 1. $f(z) = z^2$ fonksiyonunun $0$'ı içeren hiçbir disk üzerinde yalınkat olmadığını ve sağ yarı düzlemde yalınkat olduğunu gösterin.

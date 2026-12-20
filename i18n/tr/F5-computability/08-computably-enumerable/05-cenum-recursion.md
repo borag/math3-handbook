@@ -26,7 +26,7 @@ $f \circ d$ bileşkesi tam ve hesaplanabilirdir. $v$ onun bir indisi olsun. O za
 İspattaki üç program. $P_{d(x)}$ programı $y$ üzerinde önce $P_x$'i $x$ üzerinde, sonra onun çıktısı olan $P_z$ programını çalıştırır. $P_v$ programı $x$ girdisinde $f(d(x))$ çıktısını verir. $e = d(v)$ sabit noktası $y$ üzerinde $P_v$'yi $v$ üzerinde çalıştırır, bu $f(e)$ çıktısını verir, sonra $P_{f(e)}$ programını $y$ üzerinde çalıştırır.
 :::
 
-Sabit nokta tek değildir. Her $\operatorname{pad}^k(v)$ da $f \circ d$'nin bir indisidir (@prop:halt-padding), dolayısıyla her $d(\operatorname{pad}^k(v))$ bir sabit noktadır. $d$ fonksiyonu bire birdir (@exr:halt-smn-length) ve $v < \operatorname{pad}(v) < \cdots$ olduğundan $f$'nin sonsuz sayıda sabit noktası vardır.
+Sabit nokta tek değildir. Her $\operatorname{pad}^k(v)$ da $f \circ d$'nin bir indisidir (@prop:halt-padding), dolayısıyla her $d(\operatorname{pad}^k(v))$ bir sabit noktadır. $d$ fonksiyonu birebirdir (@exr:halt-smn-length) ve $v < \operatorname{pad}(v) < \cdots$ olduğundan $f$'nin sonsuz sayıda sabit noktası vardır.
 
 İspat, $f$'nin bir indisinden bir sabit nokta hesaplayan bir algoritmadır.
 

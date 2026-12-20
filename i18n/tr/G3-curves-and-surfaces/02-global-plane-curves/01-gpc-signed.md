@@ -46,7 +46,7 @@ $C^2$ sınıfından bir fonksiyonun $(t, f(t))$ grafiğinde $\kappa_s = f''/(1 +
 
 ## Açı fonksiyonları
 
-Bir düzlem eğrisinin birim teğeti, $S^1$ birim çemberinin bir noktasıdır. Bu yüzden her $s$ için $\mathbf{T}(s) = \mathbf{e}(\alpha)$ olacak şekilde bir $\alpha$ açısı vardır. Açı yalnızca $2\pi$'nin bir katına kadar belirlidir. Onu, $s$ ile sürekli değişecek biçimde seçmek istiyoruz.
+Bir düzlem eğrisinin birim teğeti, $S^1$ birim çemberinin bir noktasıdır. Bu yüzden her $s$ için $\mathbf{T}(s) = \mathbf{e}(\alpha)$ olacak şekilde bir $\alpha$ açısı vardır. Açı yalnızca $2\pi$'nin bir katı farkıyla belirlidir. Onu, $s$ ile sürekli değişecek biçimde seçmek istiyoruz.
 
 ::: definition def:gpc-angle-function (Açı fonksiyonu)
 $K \subseteq \mathbb{R}^m$ olsun ve $\boldsymbol{\varphi} : K \to S^1$ sürekli olsun. $\boldsymbol{\varphi}$'nin bir **açı fonksiyonu** (angle function), her $\mathbf{p} \in K$ için $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$ olan sürekli bir $\theta : K \to \mathbb{R}$ fonksiyonudur. Regüler bir düzlem eğrisinin açı fonksiyonu, onun birim teğetinin açı fonksiyonudur.

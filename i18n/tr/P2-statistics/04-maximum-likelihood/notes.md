@@ -16,11 +16,11 @@ Abraham Wald, 1949'da en çok olabilirlik kestiricisinin tutarlılığını gene
 
 ## Buradan nereye
 
-Bölüm 5, @sec:mle-standard-errors içindeki standart hataları güven aralıklarına dönüştürür. Bölüm 6, olabilirlik oranını test kurmak için kullanır ve profil aralığındaki 1.92 sayısını açıklar. Bölüm 7, olabilirliğe bir önsel dağılım ekler ve Bayes kestiricilerini elde eder. Bu, Fisher'ın geride bıraktığı yoldur. Bölüm 10, regresyon doğrularını en küçük kareler yöntemiyle uydurur; hatalar normal olduğunda bu yöntem en çok olabilirlik yöntemiyle aynıdır. P7, bu bölümün asimptotik kuramını yerel asimptotik normallikle birlikte genel olarak ele alır. P5, Kullback-Leibler ıraksamasını bilgi kuramının bir parçası olarak inceler.
+Bölüm 5, @sec:mle-standard-errors içindeki standart hataları güven aralıklarına dönüştürür. Bölüm 6, olabilirlik oranını test kurmak için kullanır ve profil aralığındaki 1.92 sayısını açıklar. Bölüm 7, olabilirliğe bir önsel dağılım ekler ve Bayes kestiricilerini elde eder. Bu, Fisher'ın geride bıraktığı yoldur. Bölüm 10, regresyon doğrularını en küçük kareler yöntemiyle uydurur; hatalar normal olduğunda bu yöntem en çok olabilirlik yöntemiyle aynıdır. P7, bu bölümün asimptotik teorisini yerel asimptotik normallikle birlikte genel olarak ele alır. P5, Kullback-Leibler ıraksamasını bilgi teorisinin bir parçası olarak inceler.
 
 ## Başka kitaplar
 
-Lehmann ve Casella (1998), bu bölümün kuramını çok parametreli sınırlar dahil, tam düzenlilik koşullarıyla verir [@lehmann1998]. Wasserman (2004) bunu iki kısa bölümde işler [@wasserman2004]. Van der Vaart (1998), M-kestiricilerle birlikte tutarlılığı ve asimptotik normalliği genel olarak ispatlar [@vandervaart1998]. Efron ve Hastie (2016), en çok olabilirliği modern hesaplamanın bağlamına yerleştirir [@efron2016]. Stigler'in yöntemin tarihi üzerine makalesi tek başına da güzel bir okumadır [@stigler2007].
+Lehmann ve Casella (1998), bu bölümün teorisini çok parametreli sınırlar dahil, tam düzenlilik koşullarıyla verir [@lehmann1998]. Wasserman (2004) bunu iki kısa bölümde işler [@wasserman2004]. Van der Vaart (1998), M-kestiricilerle birlikte tutarlılığı ve asimptotik normalliği genel olarak ispatlar [@vandervaart1998]. Efron ve Hastie (2016), en çok olabilirliği modern hesaplamanın bağlamına yerleştirir [@efron2016]. Stigler'in yöntemin tarihi üzerine makalesi tek başına da güzel bir okumadır [@stigler2007].
 
 ## Lean
 

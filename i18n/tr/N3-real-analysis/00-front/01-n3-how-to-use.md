@@ -14,7 +14,7 @@ Bu kitabın on dört bölümü, beş kesimde. Bir kesimden başka bir kesime gid
 
 ## Neden okumalı
 
-N1, gerçek sayılarla ve aralıklar üzerindeki gerçek fonksiyonlarla çalıştı. Bu kitap, bir uzaklığın verildiği her uzayda çalışır. Bu uzaylar arasında doğru ve düzlem, dizi uzayları, bir aralık üzerindeki sürekli fonksiyonlar, bir kodun kelimeleri ve sayılar kuramının p-adik sayıları vardır. O zaman aynı birkaç teorem, farklı görünen problemleri çözer. Bir sabit nokta teoremi, N1'deki $x_{n+1} = g(x_n)$ yinelemelerini, diferansiyel denklemlerin ve integral denklemlerinin çözümlerini ve yinelenen dönüşümlerin fraktal resimlerini verir. Bir kompaktlık teoremi, hangi fonksiyon ailelerinin düzgün yakınsak bir alt dizisi olduğunu söyler. Bir yoğunluk teoremi, hangi fonksiyon cebirlerinin her sürekli fonksiyona yaklaşabileceğini söyler.
+N1, gerçek sayılarla ve aralıklar üzerindeki gerçek fonksiyonlarla çalıştı. Bu kitap, bir uzaklığın verildiği her uzayda çalışır. Bu uzaylar arasında doğru ve düzlem, dizi uzayları, bir aralık üzerindeki sürekli fonksiyonlar, bir kodun kelimeleri ve sayı teorisinin p-adik sayıları vardır. O zaman aynı birkaç teorem, farklı görünen problemleri çözer. Bir sabit nokta teoremi, N1'deki $x_{n+1} = g(x_n)$ yinelemelerini, diferansiyel denklemlerin ve integral denklemlerinin çözümlerini ve yinelenen dönüşümlerin fraktal resimlerini verir. Bir kompaktlık teoremi, hangi fonksiyon ailelerinin düzgün yakınsak bir alt dizisi olduğunu söyler. Bir yoğunluk teoremi, hangi fonksiyon cebirlerinin her sürekli fonksiyona yaklaşabileceğini söyler.
 
 Kitabı bitirdiğinizde şunları yapabilirsiniz:
 

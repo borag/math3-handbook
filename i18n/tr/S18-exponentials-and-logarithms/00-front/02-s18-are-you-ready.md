@@ -20,7 +20,7 @@ Bu kitap S15'teki üsleri ve karekökleri, S17'deki fonksiyonları ve ters fonks
 8. 1000 tutarındaki bir para yılda $\%5$ faiz kazanıyor ve faiz her yılın sonunda paraya ekleniyor. 2 yıl sonra ne kadar para olur?
 9. $f(x) = 3x - 2$ olsun. $f(4)$ değerini bulun ve $f(x) = 10$ olacak şekilde $x$ sayısını bulun.
 10. $f(x) = 3x - 2$ fonksiyonunun tersini bulun ve cevabınızı kontrol edin.
-11. Tanım kümesi bütün gerçek sayılar olan $f(x) = x^2$ fonksiyonu bire bir midir? Nedenini söyleyin.
+11. Tanım kümesi bütün gerçek sayılar olan $f(x) = x^2$ fonksiyonu birebir midir? Nedenini söyleyin.
 12. $y = f(x)$ grafiği 2 birim sağa ve 1 birim yukarı öteleniyor. Yeni grafiğin denklemini yazın.
 13. Hangi doğru, $y = \dfrac{1}{x} + 3$ grafiğinin yatay asimptotudur?
 14. $5 - 2x < 11$ eşitsizliğini çözün.

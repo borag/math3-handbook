@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her doğal sayının 10 tabanında ve her $b \ge 2$ tabanında tek bir yazılışı vardır. Aynısı, $b \ge 2$ olan her ordinal taban için ordinallerde de geçerlidir. $\omega$ tabanında rakamlar doğal sayılardır ve bu yazılış Cantor normal biçimidir.
+Her doğal sayının 10 tabanında ve her $b \ge 2$ tabanında tek bir yazılışı vardır. Aynısı, $b \ge 2$ olan her ordinal taban için ordinallerde de geçerlidir. $\omega$ tabanında basamaklar doğal sayılardır ve bu yazılış Cantor normal biçimidir.
 
 ## Normal biçimler
 
@@ -17,7 +17,7 @@ $$
 \alpha = b^{\beta_1} \cdot \gamma_1 + b^{\beta_2} \cdot \gamma_2 + \dots + b^{\beta_k} \cdot \gamma_k
 $$ {#eq:oar-normal-form}
 
-Burada $k \ge 0$, üsler $\beta_1 > \beta_2 > \dots > \beta_k$ ve rakamlar $0 < \gamma_i < b$ olur. $k = 0$ için toplam boştur ve $\alpha = 0$ olur. $b = \omega$ için rakamlar $c_i > 0$ doğal sayılarıdır ve bu ifade $\alpha$'nın **Cantor normal biçimi** (Cantor normal form) olur:
+Burada $k \ge 0$, üsler $\beta_1 > \beta_2 > \dots > \beta_k$ ve basamaklar $0 < \gamma_i < b$ olur. $k = 0$ için toplam boştur ve $\alpha = 0$ olur. $b = \omega$ için basamaklar $c_i > 0$ doğal sayılarıdır ve bu ifade $\alpha$'nın **Cantor normal biçimi** (Cantor normal form) olur:
 
 $$
 \alpha = \omega^{\beta_1} \cdot c_1 + \dots + \omega^{\beta_k} \cdot c_k .
@@ -27,7 +27,7 @@ $$
 ::: lean def:oar-normal-form
 :::
 
-$b$ ve $\alpha$ doğal sayı olduğunda üsler de doğal sayıdır ve $b$ tabanında normal biçim, $0$ rakamları yazılmadan, $b$ tabanındaki olağan yazılıştır. Örneğin 2 tabanında $35 = 2^5 + 2^1 + 2^0$ olur.
+$b$ ve $\alpha$ doğal sayı olduğunda üsler de doğal sayıdır ve $b$ tabanında normal biçim, $0$ basamakları yazılmadan, $b$ tabanındaki olağan yazılıştır. Örneğin 2 tabanında $35 = 2^5 + 2^1 + 2^0$ olur.
 
 İlk lemma, bir normal biçimi baş terimiyle sınırlar.
 
@@ -73,7 +73,7 @@ Burada $\gamma_1 > 0$ olur, çünkü aksi hâlde $\alpha = \rho < b^{\beta_1}$ o
 ::: lean thm:oar-cantor-normal-form
 :::
 
-İlgili ordinallerle hesap yapabiliyorsanız ispat bir algoritmadır: $\alpha$'dan büyük olmayan en büyük $b^{\beta_1}$ kuvvetini alın, bölün ve kalanla aynısını yineleyin. 10 tabanındaki doğal sayılar için rakamları bulmanın olağan yolu budur.
+İlgili ordinallerle hesap yapabiliyorsanız ispat bir algoritmadır: $\alpha$'dan büyük olmayan en büyük $b^{\beta_1}$ kuvvetini alın, bölün ve kalanla aynısını yineleyin. 10 tabanındaki doğal sayılar için basamakları bulmanın olağan yolu budur.
 
 ::: example ex:oar-normal-forms (Normal biçimler)
 1. @sec:oar-multiplication gereğince $(\omega + 1) \cdot 2 = \omega \cdot 2 + 1 = \omega^1 \cdot 2 + \omega^0 \cdot 1$.

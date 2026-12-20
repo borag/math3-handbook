@@ -14,7 +14,7 @@ Sabit bir $b$ tabanı için her pozitif $x$ sayısının bir $\log_b x$ logaritm
 $b > 0$ ve $b \ne 1$ olsun. Tanım kümesi $x > 0$ olan bütün sayılardan oluşan $x \mapsto \log_b x$ fonksiyonuna $b$ tabanlı **logaritma fonksiyonu** denir.
 :::
 
-@thm:expf-shape gereğince $f(x) = b^x$ fonksiyonu bire birdir ve @thm:expf-range gereğince görüntü kümesi bütün pozitif sayıların kümesidir. Bu yüzden $f$'nin tanım kümesi bütün pozitif sayılar olan bir [[inverse-of-function|ters fonksiyonu]] $f^{-1}$ vardır (@def:finv-inverse). $y > 0$ için $f^{-1}(y)$, $b^x = y$ olan $x$ sayısıdır ve bu sayı $\log_b y$'dir. Demek ki logaritma fonksiyonu, üstel fonksiyonun tersidir.
+@thm:expf-shape gereğince $f(x) = b^x$ fonksiyonu birebirdir ve @thm:expf-range gereğince görüntü kümesi bütün pozitif sayıların kümesidir. Bu yüzden $f$'nin tanım kümesi bütün pozitif sayılar olan bir [[inverse-of-function|ters fonksiyonu]] $f^{-1}$ vardır (@def:finv-inverse). $y > 0$ için $f^{-1}(y)$, $b^x = y$ olan $x$ sayısıdır ve bu sayı $\log_b y$'dir. Demek ki logaritma fonksiyonu, üstel fonksiyonun tersidir.
 
 ::: theorem thm:logd-inverse (Logaritma, kuvvetin tersidir)
 $b > 0$ ve $b \ne 1$ olsun ve $f(x) = b^x$ olsun. O zaman her $x > 0$ için $f^{-1}(x) = \log_b x$ olur ve:

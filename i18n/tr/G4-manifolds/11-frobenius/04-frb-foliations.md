@@ -42,11 +42,11 @@ $F(x) = \lvert x \rvert$ fonksiyonu için $dF_p(v) = p \cdot v / \lvert p \rvert
 $\alpha \in \mathbb{R}$ olsun ve $\mathcal{D}$, $T^2$ üzerinde $X = \partial/\partial u + \alpha \, \partial/\partial v$ ile gerilen, yani $dv - \alpha \, du$ formunun çekirdeği olan distribüsyon olsun. Yaprakları @eq:vff-kronecker eğrilerinin görüntüleridir.
 
 1. $\alpha$ rasyonel ise her yaprak gömülü bir çemberdir.
-2. $\alpha$ irrasyonel ise her yaprak $T^2$ içinde yoğundur. Yaprak, $\mathbb{R}$'nin bire bir bir daldırmasının görüntüsüdür ve gömülü bir altmanifold değildir.
+2. $\alpha$ irrasyonel ise her yaprak $T^2$ içinde yoğundur. Yaprak, $\mathbb{R}$'nin birebir bir daldırmasının görüntüsüdür ve gömülü bir altmanifold değildir.
 :::
 
 ::: proof
-$X$'in maksimal bir integral eğrisi $\gamma$'nın görüntüsü $L$, bağlantılı bir integral manifoldudur. $S$, $L$ ile kesişen bağlantılı bir integral manifoldu olsun. $X$ alanı $S$'ye teğettir, yani $S$ üzerinde sıfırı olmayan bir alandır ve $S$ içindeki integral eğrileri $T^2$ üzerinde $X$'in integral eğrileridir. Bu yüzden $S$'nin $L$ üzerindeki noktalarının kümesi $S$ içinde açıktır ve tümleyeni de açıktır. $S$ bağlantılı olduğundan $S \subseteq L$ olur. Demek ki $L$ bir yapraktır. En sade biçimde $\alpha = a/b$ ise $\gamma$'nın periyodu $2\pi b$'dir ve $\mathbb{R}/2\pi b\mathbb{Z}$ çemberinin bire bir bir daldırmasını verir. Tanım kümesi kompakt olduğundan bu bir gömmedir. Geri kalanını @prop:vff-kronecker ve $t \mapsto 2\pi t$ ölçek değişiminden sonra @prop:sie-dense-line birlikte verir.
+$X$'in maksimal bir integral eğrisi $\gamma$'nın görüntüsü $L$, bağlantılı bir integral manifoldudur. $S$, $L$ ile kesişen bağlantılı bir integral manifoldu olsun. $X$ alanı $S$'ye teğettir, yani $S$ üzerinde sıfırı olmayan bir alandır ve $S$ içindeki integral eğrileri $T^2$ üzerinde $X$'in integral eğrileridir. Bu yüzden $S$'nin $L$ üzerindeki noktalarının kümesi $S$ içinde açıktır ve tümleyeni de açıktır. $S$ bağlantılı olduğundan $S \subseteq L$ olur. Demek ki $L$ bir yapraktır. En sade biçimde $\alpha = a/b$ ise $\gamma$'nın periyodu $2\pi b$'dir ve $\mathbb{R}/2\pi b\mathbb{Z}$ çemberinin birebir bir daldırmasını verir. Tanım kümesi kompakt olduğundan bu bir gömmedir. Geri kalanını @prop:vff-kronecker ve $t \mapsto 2\pi t$ ölçek değişiminden sonra @prop:sie-dense-line birlikte verir.
 :::
 
 İrrasyonel eğimde, $p$'den geçen yaprak $p$'nin yakınına sonsuz kez geri döner. $p$'deki düz bir harita onu sonsuz sayıda dilimde, yani sayılabilir bir kümede keser. @thm:frb-global-frobenius buna izin verir.

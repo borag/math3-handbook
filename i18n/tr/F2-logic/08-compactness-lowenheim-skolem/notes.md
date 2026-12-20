@@ -12,7 +12,7 @@ L. Löwenheim 1915'te, modeli olan birinci mertebeden bir cümlenin, evreni say�
 
 ## Buradan nereye
 
-Bölüm 9, bazı teorilerin tam olduğunu ispatlamak için kompaktlığı ve yukarı doğru teoremi kullanır ve formüllerin tanımladığı kümeleri inceler. Bölüm 10, aritmetiğin standart olmayan bir modelinin sıralamasına bakar. Bu sıralama, @prop:lsk-nonstandard-n önermesindeki gibi, $\mathbb{N}$'nin bir kopyasıyla başlar. F8, Model Teorisi, ilk araçları olarak elemanter alt yapıları, ultraçarpımları ve elemanter diyagramı alır. N3, Gerçel Analiz, gerçek sayılar cisminin bir ultrakuvvetinde sonsuz küçük sayılarla yapılan analize bir bakış sunar. F3, Kümeler Kuramı, Löwenheim-Skolem teoremlerinin genel biçimlerinin gerek duyduğu kardinal aritmetiğini ispatlar.
+Bölüm 9, bazı teorilerin tam olduğunu ispatlamak için kompaktlığı ve yukarı doğru teoremi kullanır ve formüllerin tanımladığı kümeleri inceler. Bölüm 10, aritmetiğin standart olmayan bir modelinin sıralamasına bakar. Bu sıralama, @prop:lsk-nonstandard-n önermesindeki gibi, $\mathbb{N}$'nin bir kopyasıyla başlar. F8, Model Teorisi, ilk araçları olarak elemanter alt yapıları, ultraçarpımları ve elemanter diyagramı alır. N3, Gerçek Analiz, gerçek sayılar cisminin bir ultrakuvvetinde sonsuz küçük sayılarla yapılan analize bir bakış sunar. F3, Kümeler Teorisi, Löwenheim-Skolem teoremlerinin genel biçimlerinin gerek duyduğu kardinal aritmetiğini ispatlar.
 
 ## Başka kitaplar
 

@@ -39,7 +39,7 @@ $P$, merkezi $0$ olan ve duali $P^*$ olan düzgün bir çokyüzlü olsun. $P$'ni
 :::
 
 ::: proof
-$P$'nin bir $g$ dönmesi yüzleri yüzlere taşır ve uzunlukları korur, bu yüzden bir yüzün merkezini görüntü yüzün merkezine taşır. $P^*$'nin köşelerini permüte eder ve dolayısıyla $g(P^*) = P^*$ olur. $P^*$'nin bir ayrıtı, $P$'nin bir $e$ ayrıtındaki iki yüzün merkezlerini birleştirir. $P$'ye dışarıdan, $P$'nin $(v, w)$ yönlü ayrıtı boyunca bakın ve soldaki yüze $f$ deyin. $(v, w) \mapsto$ ($e$'yi kesen, $f$'nin merkezinden yönlendirilmiş $P^*$ ayrıtı) dönüşümü, $P$'nin yönlü ayrıtlarından $P^*$'nin yönlü ayrıtlarına bire bir örten bir dönüşümdür. Bir dönme sağı ve solu korur, bu yüzden bu dönüşüm $G$ ile değişmelidir ve $G$, $P^*$'nin herhangi bir yönlü ayrıtını herhangi başka bir yönlü ayrıta taşır. Şimdi @prop:isp-order, $\operatorname{Rot}(P) = G = \operatorname{Rot}(P^*)$ sonucunu verir.
+$P$'nin bir $g$ dönmesi yüzleri yüzlere taşır ve uzunlukları korur, bu yüzden bir yüzün merkezini görüntü yüzün merkezine taşır. $P^*$'nin köşelerini permüte eder ve dolayısıyla $g(P^*) = P^*$ olur. $P^*$'nin bir ayrıtı, $P$'nin bir $e$ ayrıtındaki iki yüzün merkezlerini birleştirir. $P$'ye dışarıdan, $P$'nin $(v, w)$ yönlü ayrıtı boyunca bakın ve soldaki yüze $f$ deyin. $(v, w) \mapsto$ ($e$'yi kesen, $f$'nin merkezinden yönlendirilmiş $P^*$ ayrıtı) dönüşümü, $P$'nin yönlü ayrıtlarından $P^*$'nin yönlü ayrıtlarına birebir örten bir dönüşümdür. Bir dönme sağı ve solu korur, bu yüzden bu dönüşüm $G$ ile değişmelidir ve $G$, $P^*$'nin herhangi bir yönlü ayrıtını herhangi başka bir yönlü ayrıta taşır. Şimdi @prop:isp-order, $\operatorname{Rot}(P) = G = \operatorname{Rot}(P^*)$ sonucunu verir.
 :::
 
 ## Dörtyüzlü grubu
@@ -51,7 +51,7 @@ Dörtyüzlünün dönme grubunun $12$ elemanı vardır ve $A_4$'e izomorftur. Bu
 ::: proof
 $v_1 = (1, 1, 1)$, $v_2 = (1, -1, -1)$, $v_3 = (-1, 1, -1)$, $v_4 = (-1, -1, 1)$ olsun. @ex:isp-cyclic örneğindeki devirli matris $C$, $v_1$'i sabit bırakır ve $v_2 \mapsto v_3 \mapsto v_4 \mapsto v_2$ biçiminde taşır, yani $v_1$'deki üç ayrıtı döngüsel olarak birbirine taşır. $\operatorname{diag}(1, -1, -1)$, $\operatorname{diag}(-1, 1, -1)$ ve $\operatorname{diag}(-1, -1, 1)$ yarım dönüşleri $v_1$'i sırasıyla $v_2$, $v_3$ ve $v_4$'e taşır ve dört köşenin kümesini kendi üzerine taşır. @prop:isp-order sonrasındaki açıklamaya göre, bu dönmelerin ürettiği $\mathcal{T}$ grubu herhangi bir yönlü ayrıtı herhangi başka bir yönlü ayrıta taşır. Bu yüzden $|\mathcal{T}| = 2 \cdot 6 = 12$ olur ve $\mathcal{T}$ dönme grubunun tamamıdır.
 
-$\mathcal{T}$ grubu dört köşe üzerinde etki eder. Dört köşenin hepsini sabit bırakan bir dönme, doğrusal bağımsız üç vektörü sabit bırakır, dolayısıyla $I$'dır. Böylece bu etki bire bir bir $\mathcal{T} \to S_4$ homomorfizması verir ve görüntüsü mertebesi $12$ olan bir alt gruptur. @lem:cls-s4-twelve gereğince görüntü $A_4$'tür.
+$\mathcal{T}$ grubu dört köşe üzerinde etki eder. Dört köşenin hepsini sabit bırakan bir dönme, doğrusal bağımsız üç vektörü sabit bırakır, dolayısıyla $I$'dır. Böylece bu etki birebir bir $\mathcal{T} \to S_4$ homomorfizması verir ve görüntüsü mertebesi $12$ olan bir alt gruptur. @lem:cls-s4-twelve gereğince görüntü $A_4$'tür.
 :::
 
 @fig:isp-tetrahedron-axes içindeki resim eksenleri gösterir. $12$ dönme şunlardır: özdeşlik, bir köşeden ve karşısındaki yüzün merkezinden geçen dört doğru etrafında $\pm 2\pi/3$ dönmeleri ve üç yarım dönüş. Yarım dönüşlerin eksenleri, karşılıklı ayrıtların orta noktalarından geçen doğrulardır. Toplam $1 + 8 + 3 = 12$ eder. $A_4$ içinde bunlar özdeşlik, sekiz $3$-devir ve iki ayrık transpozisyonun üç çarpımıdır.
@@ -71,7 +71,7 @@ Küpün dönme grubunun $24$ elemanı vardır ve $S_4$'e izomorftur. Bu aynı za
 
 Küpün dört köşegeni vardır: bunlar $0$'dan ve önceki ispattaki $v_1$, $v_2$, $v_3$, $v_4$ noktalarından geçen doğrulardır. Küpün bir dönmesi bunları permüte eder ve bu, $\mathcal{O} \to S_4$ homomorfizmasını verir. $g$ bu homomorfizmanın çekirdeğinde olsun. O zaman $\varepsilon_i = \pm 1$ işaretleriyle $g v_i = \varepsilon_i v_i$ olur. $v_1 + v_2 + v_3 + v_4 = 0$ olduğundan $v_4 = -(v_1 + v_2 + v_3)$ olur. $g$'yi uygulayın:
 $$-\varepsilon_4 (v_1 + v_2 + v_3) = \varepsilon_4 v_4 = g v_4 = -(\varepsilon_1 v_1 + \varepsilon_2 v_2 + \varepsilon_3 v_3).$$
-$v_1, v_2, v_3$ vektörleri doğrusal bağımsızdır, bu yüzden dört işaretin hepsi eşittir ve $g = \pm I$ olur. $\det(-I) = -1$ olduğundan $g = I$ bulunur. Homomorfizma bire birdir ve $|\mathcal{O}| = 24 = |S_4|$ olduğundan bir izomorfizmadır.
+$v_1, v_2, v_3$ vektörleri doğrusal bağımsızdır, bu yüzden dört işaretin hepsi eşittir ve $g = \pm I$ olur. $\det(-I) = -1$ olduğundan $g = I$ bulunur. Homomorfizma birebirdir ve $|\mathcal{O}| = 24 = |S_4|$ olduğundan bir izomorfizmadır.
 :::
 
 $24$ dönme şunlardır: özdeşlik ve karşılıklı yüzlerin merkezlerinden geçen üç doğru etrafında $\pi/2$, $\pi$ ya da $3\pi/2$ ile yapılan $9$ dönme. Diğerleri, dört köşegen etrafında $\pm 2\pi/3$ ile yapılan $8$ dönme ve karşılıklı ayrıtların orta noktalarından geçen doğrular etrafındaki $6$ yarım dönüştür. @fig:isp-cube-diagonals içindeki resim bir çeyrek dönüşün köşegenleri nasıl taşıdığını gösterir. $S_4$ içinde çeyrek dönüş bir $4$-devirdir.

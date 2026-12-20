@@ -48,7 +48,7 @@ Görüntüsü $x^2 + y^2 + z^2 = a^2$ küresidir, çünkü $a^2 \sin^2\varphi (\
 Küresel koordinatlarda $a$ yarıçaplı küre. $\mathbf{r}(\varphi, \theta)$ noktasının pozitif $z$-ekseninden $\varphi$ açısı vardır ve pozitif $x$-ekseninden, $xy$-düzleminde ölçülen $\theta$ açısı vardır. Bu noktadan, $\varphi$'nin sabit olduğu bir enlem dairesi ve $\theta$'nın sabit olduğu bir meridyen geçer.
 :::
 
-Dönüşüm, dikdörtgenin kenarlarında bire bir değildir. $\varphi = 0$ kenarının tamamı $(0, 0, a)$ kuzey kutbuna gider, $\varphi = \pi$ kenarı güney kutbuna gider, $\theta = 0$ ve $\theta = 2\pi$ kenarlarının ikisi de aynı yarım çembere gider. Dikdörtgenin içinde dönüşüm bire birdir. Bu kenarların zararsız olduğunu @sec:surf-normal kısmında göreceğiz, çünkü alanları 0'dır.
+Dönüşüm, dikdörtgenin kenarlarında birebir değildir. $\varphi = 0$ kenarının tamamı $(0, 0, a)$ kuzey kutbuna gider, $\varphi = \pi$ kenarı güney kutbuna gider, $\theta = 0$ ve $\theta = 2\pi$ kenarlarının ikisi de aynı yarım çembere gider. Dikdörtgenin içinde dönüşüm birebirdir. Bu kenarların zararsız olduğunu @sec:surf-normal kısmında göreceğiz, çünkü alanları 0'dır.
 
 ::: example ex:surf-cylinder-cone (Bir silindir ve bir koni)
 Yarıçapı sabit bir $a$ olan silindirik koordinatlar, $0$ ile $h$ yükseklikleri arasındaki $x^2 + y^2 = a^2$ silindirini verir:
@@ -62,7 +62,7 @@ burada $s$ hem yüksekliktir hem de $z$-ekseninden uzaklıktır. $s = 0$ kenarı
 
 $xz$-düzleminde merkezi $(R, 0, 0)$ olan ve yarıçapı $a$ olan çemberi alın, burada $0 < a < R$. Bu çemberi $z$-ekseni etrafında döndürün. Taradığı yüzey bir **simit**tir (torus), yani bir halkanın yüzeyidir. Çemberin bir noktasının koordinatları $x = R + a \cos v$ ve $z = a \sin v$'dir. Bu noktayı $z$-ekseni etrafında $u$ açısı kadar döndürürsek şu noktaya gider:
 $$ \mathbf{r}(u, v) = \big( (R + a \cos v) \cos u, \ (R + a \cos v) \sin u, \ a \sin v \big) , \quad (u, v) \in [0, 2\pi] \times [0, 2\pi] . $$ {#eq:surf-torus}
-$v$ sabitken koordinat eğrileri, $z$-ekseni etrafında, yarıçapı $R + a \cos v$ olan yatay çemberlerdir. $u$ sabitken koordinat eğrileri, yarıçapı $a$ olan ilk çemberin kopyalarıdır. @fig:surf-torus ikisini de gösterir. Dönüşüm karenin içinde bire birdir. Sınırda ise karşılıklı kenarları yapıştırır: $\mathbf{r}(0, v) = \mathbf{r}(2\pi, v)$ ve $\mathbf{r}(u, 0) = \mathbf{r}(u, 2\pi)$.
+$v$ sabitken koordinat eğrileri, $z$-ekseni etrafında, yarıçapı $R + a \cos v$ olan yatay çemberlerdir. $u$ sabitken koordinat eğrileri, yarıçapı $a$ olan ilk çemberin kopyalarıdır. @fig:surf-torus ikisini de gösterir. Dönüşüm karenin içinde birebirdir. Sınırda ise karşılıklı kenarları yapıştırır: $\mathbf{r}(0, v) = \mathbf{r}(2\pi, v)$ ve $\mathbf{r}(u, 0) = \mathbf{r}(u, 2\pi)$.
 
 ::: figure fig:surf-torus {fig=n2-torus width=0.7}
 $R = 2$ ve $a = 0.7$ için @eq:surf-torus simidi. Renkli yatay çemberde $v = 0$'dır. Bu, yarıçapı $R + a$ olan dış ekvatordur. Renkli küçük çemberde $u = 0$'dır. Bu, $z$-ekseni etrafında döndürdüğümüz $a$ yarıçaplı çemberdir.

@@ -81,7 +81,7 @@ $G$ bir çizge olsun ve $d(v)$, $v$ köşesinin derecesi olsun. $G$ çizgesinin 
 :::
 
 ::: exercise exr:cons-line-graph {level=3}
-$D_{k+1}$ çizgesinde oklar yönünde giden ve her köşeyi bir kez ziyaret eden bir döngü, $D_{k+1}$ çizgesinin bir Hamilton döngüsüdür. $k$ sıfırla başlayan $k$. mertebeden de Bruijn dizilerinin, $D_{k+1}$ çizgesinin Hamilton döngüleriyle bire bir eşleştiğini gösterin. Burada bir döngünün ilk köşesi yoktur. $D_4$ çizgesinin kaç Hamilton döngüsü vardır?
+$D_{k+1}$ çizgesinde oklar yönünde giden ve her köşeyi bir kez ziyaret eden bir döngü, $D_{k+1}$ çizgesinin bir Hamilton döngüsüdür. $k$ sıfırla başlayan $k$. mertebeden de Bruijn dizilerinin, $D_{k+1}$ çizgesinin Hamilton döngüleriyle birebir eşleştiğini gösterin. Burada bir döngünün ilk köşesi yoktur. $D_4$ çizgesinin kaç Hamilton döngüsü vardır?
 :::
 
 ::: exercise exr:cons-prefer-one {level=3}

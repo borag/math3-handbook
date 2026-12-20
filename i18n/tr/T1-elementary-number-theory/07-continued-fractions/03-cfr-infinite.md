@@ -46,7 +46,7 @@ $$
 $n = 0, \dots, 12$ için $|\pi - p_n/q_n|$ hatası (turuncu) ve $1/q_n^2$ sınırı (mavi), logaritmik ölçekte. $n = 3$ iken sonraki kısmi bölüm $a_4 = 292$ olduğundan $q_4 \approx 292\, q_3$ olur ve $355/113$ yakınsayanı $1/q_3^2$ sınırından çok daha iyidir.
 :::
 
-Tersine, $a_0$, $a_1, a_2, \dots \geq 1$ olan her tam sayı dizisi, tek bir irrasyonel sayının açılımıdır. Dizinin çift ve tek sıralı yakınsayanları aynı bir $x$ sayısına iki yandan yaklaşır ve $x$'in açılımı $a_n$ değerlerini geri verir [@hardy2008, Bölüm 10]. Böylece sonsuz basit sürekli kesirlerle irrasyonel sayılar bire bir eşleşir.
+Tersine, $a_0$, $a_1, a_2, \dots \geq 1$ olan her tam sayı dizisi, tek bir irrasyonel sayının açılımıdır. Dizinin çift ve tek sıralı yakınsayanları aynı bir $x$ sayısına iki yandan yaklaşır ve $x$'in açılımı $a_n$ değerlerini geri verir [@hardy2008, Bölüm 10]. Böylece sonsuz basit sürekli kesirlerle irrasyonel sayılar birebir eşleşir.
 
 ## Altın oran
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Remak, 1911'de sonlu bir grubun ayrışmaz gruplardan oluşan bir direkt çarpıma ayrışımının izomorfizmaya kadar tek olduğunu ispatladı [@remak1911]. Krull, 1925'te sonucu iki zincir koşulunu da sağlayan operatörlü değişmeli gruplara genişletti. Bunlar, bu bölümün diliyle sonlu uzunluklu modüllerdir [@krull1925]. Schmidt, 1928'de değişmeli olması gerekmeyen operatörlü gruplar için bir ispat verdi [@schmidt1928]. Noether, 1921'de idealler için artan zincir koşulunu kullanmıştı [@noether1921] ve zincir koşulları teorinin çerçevesi oldu.
+Remak, 1911'de sonlu bir grubun ayrışmaz gruplardan oluşan bir direkt çarpıma ayrışımının izomorfizma farkıyla tek olduğunu ispatladı [@remak1911]. Krull, 1925'te sonucu iki zincir koşulunu da sağlayan operatörlü değişmeli gruplara genişletti. Bunlar, bu bölümün diliyle sonlu uzunluklu modüllerdir [@krull1925]. Schmidt, 1928'de değişmeli olması gerekmeyen operatörlü gruplar için bir ispat verdi [@schmidt1928]. Noether, 1921'de idealler için artan zincir koşulunu kullanmıştı [@noether1921] ve zincir koşulları teorinin çerçevesi oldu.
 
 Fitting, @thm:flen-fitting içindeki lemmayı 1933'te, grupların endomorfizma halkaları üzerine çalışırken ispatladı [@fitting1933]. Azumaya, 1950'de teklik ispatının yalnızca toplam terimlerinin endomorfizma halkalarının yerel olmasını gerektirdiğini gördü ve teoremi bu biçimde, her büyüklükteki direkt toplamlar için ispatladı [@azumaya1950].
 

@@ -41,8 +41,8 @@ $f_2 = 0$ ise $C$, $R$'den geçen üç doğrudan oluşur. Aksi halde $f_2$ polin
 ::: proposition prop:cubc-node-cusp (Düğüm ve sivri nokta)
 $K$, $2 \neq 0$ olan bir cisim olsun.
 
-1. $y^2 = x^3 + x^2$ eğrisinin $(0, 0)$ noktasında bir düğümü vardır; teğet doğruları $y = x$ ve $y = -x$'tir. Başka tekil noktası yoktur. $t \mapsto (t^2 - 1, t^3 - t)$ dönüşümü $K$'yi eğrinin $K$ üzerindeki afin noktalarının üzerine gönderir. $1$ ve $-1$ değerlerini $(0, 0)$ noktasına gönderir, $t$'nin öbür değerlerinde bire birdir.
-2. $y^2 = x^3$ eğrisinin $(0, 0)$ noktasında bir sivri noktası vardır; teğet doğrusu $y = 0$'dır. Başka tekil noktası yoktur. $t \mapsto (t^2, t^3)$ dönüşümü, $K$'den eğrinin $K$ üzerindeki afin noktalarına bire bir örten bir fonksiyondur.
+1. $y^2 = x^3 + x^2$ eğrisinin $(0, 0)$ noktasında bir düğümü vardır; teğet doğruları $y = x$ ve $y = -x$'tir. Başka tekil noktası yoktur. $t \mapsto (t^2 - 1, t^3 - t)$ dönüşümü $K$'yi eğrinin $K$ üzerindeki afin noktalarının üzerine gönderir. $1$ ve $-1$ değerlerini $(0, 0)$ noktasına gönderir, $t$'nin öbür değerlerinde birebirdir.
+2. $y^2 = x^3$ eğrisinin $(0, 0)$ noktasında bir sivri noktası vardır; teğet doğrusu $y = 0$'dır. Başka tekil noktası yoktur. $t \mapsto (t^2, t^3)$ dönüşümü, $K$'den eğrinin $K$ üzerindeki afin noktalarına birebir örten bir fonksiyondur.
 :::
 
 ::: proof

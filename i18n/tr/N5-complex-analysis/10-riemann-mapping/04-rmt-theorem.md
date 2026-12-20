@@ -16,7 +16,7 @@ $U \ne \mathbb{C}$ basit bağlantılı bir bölge olsun ve $a \in U$ olsun. O za
 
 @thm:rmt-riemann-mapping ile verilen teoreme **Riemann dönüşüm teoremi** (Riemann mapping theorem), $f$ dönüşümüne de $U$'nun taban noktası $a$ olan *Riemann dönüşümü* (Riemann map) denir. $f(a) = 0$ ve $f'(a) > 0$ koşulları dönüşümü normalleştirir. Bu koşullar olmazsa başka dönüşümler de vardır: $f$ böyle bir dönüşümse, diskin her $T$ otomorfizması için $T \circ f$ de bir dönüşümdür. $f'(a)$ sayısı, $U$'nun $a$ noktasından ne kadar büyük görüldüğünü ölçer. Bu sayının tersi $1/f'(a)$, $U$'nun $a$ noktasındaki *konform yarıçapı*dır (conformal radius): $D(a, R)$ diski için dönüşüm $(z - a)/R$'dir ve konform yarıçap $R$'dir.
 
-$U \ne \mathbb{C}$ varsayımı gereklidir. Bir $f \colon \mathbb{C} \to \mathbb{D}$ konform dönüşümü sınırlı bir tam fonksiyon olurdu. Liouville teoremi (@thm:cif-liouville) gereğince bu bir sabit olurdu ve sabit fonksiyon bire bir değildir.
+$U \ne \mathbb{C}$ varsayımı gereklidir. Bir $f \colon \mathbb{C} \to \mathbb{D}$ konform dönüşümü sınırlı bir tam fonksiyon olurdu. Liouville teoremi (@thm:cif-liouville) gereğince bu bir sabit olurdu ve sabit fonksiyon birebir değildir.
 
 ## Teklik
 

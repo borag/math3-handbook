@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:tmap-continuity
 1. Yalnızca sabit dönüşümler. $f(a) \ne f(b)$ ise, $f(b)$ çevresinde $f(a)$'yı içermeyen bir açık aralığın ters görüntüsü $\{ b \}$ olur ve bu açık değildir.
-2. Sonlu tümleyenler topolojisinde kapalı kümeler sonlu kümeler ve $\mathbb{R}$'dir. Bire bir bir dönüşüm altında her sonlu kümenin ters görüntüsü sonludur ve $\mathbb{R}$'nin ters görüntüsü $\mathbb{R}$'dir. Bu yüzden dönüşüm, @thm:tmap-equivalent-forms içindeki (2) gereğince süreklidir.
+2. Sonlu tümleyenler topolojisinde kapalı kümeler sonlu kümeler ve $\mathbb{R}$'dir. Birebir bir dönüşüm altında her sonlu kümenin ters görüntüsü sonludur ve $\mathbb{R}$'nin ters görüntüsü $\mathbb{R}$'dir. Bu yüzden dönüşüm, @thm:tmap-equivalent-forms içindeki (2) gereğince süreklidir.
 3. $f$, $x$ noktasında sürekliyse ve $V$, $f(x)$'in bir komşuluğuysa, $f^{-1}(V)$, $x$'in bir $U$ komşuluğunu içerir, dolayısıyla kendisi de bir komşuluktur. Tersine, $U = f^{-1}(V)$ alın; o zaman $f(U) \subseteq V$ olur.
 :::
 
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:tmap-homeomorphisms
 1. $t \mapsto t/(1 - t)$ dönüşümü; tersi $s \mapsto s/(1 + s)$'dir.
-2. Hayır. Birim dönüşüm sürekli bir bire bir örten dönüşümdür ama tersi sürekli değildir: $\{ 0 \}$, ayrık topolojide açıktır, olağan topolojide açık değildir.
+2. Hayır. Birim dönüşüm sürekli bir birebir örten dönüşümdür ama tersi sürekli değildir: $\{ 0 \}$, ayrık topolojide açıktır, olağan topolojide açık değildir.
 3. $f$ sürekli olduğundan, @exr:tmap-closure-image gereğince $f(\overline{A}) \subseteq \overline{f(A)}$ olur. Bunu $f^{-1}$ ve $f(A)$ için uygularsak $f^{-1}(\overline{f(A)}) \subseteq \overline{A}$ elde ederiz, dolayısıyla $\overline{f(A)} \subseteq f(\overline{A})$ olur.
 :::
 
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tmap-intervals
-1. Dönüşüm bire bir örtendir; kendisi ve tersi $s \mapsto (s - a)/(b - a)$ polinomdur, dolayısıyla süreklidir.
+1. Dönüşüm birebir örtendir; kendisi ve tersi $s \mapsto (s - a)/(b - a)$ polinomdur, dolayısıyla süreklidir.
 2. Tersi $s \mapsto s/(1 + s)$'dir ve iki dönüşüm de paydaları sıfır olmayan polinomların oranlarıdır.
 :::
 
@@ -60,7 +60,7 @@ $(\mathbb{R}, \mathcal{T})$'den $(\mathbb{R}, \mathcal{T}')$'ye birim dönüşü
 :::
 
 ::: solution exr:tmap-sierpinski
-$S$'nin açık kümeleri $\varnothing$, $\{ 1 \}$ ve $S$'dir; ters görüntüleri $\varnothing$, $f^{-1}(1)$ ve $X$'tir. Yani $f$, ancak ve ancak $f^{-1}(1)$ açıksa süreklidir. $X \to S$ dönüşümü, değerinin $1$ olduğu kümeyle belirlenir, bu yüzden $U \mapsto \chi_U$ dönüşümü açık kümelerden sürekli dönüşümler üzerine bire bir örten bir dönüşümdür.
+$S$'nin açık kümeleri $\varnothing$, $\{ 1 \}$ ve $S$'dir; ters görüntüleri $\varnothing$, $f^{-1}(1)$ ve $X$'tir. Yani $f$, ancak ve ancak $f^{-1}(1)$ açıksa süreklidir. $X \to S$ dönüşümü, değerinin $1$ olduğu kümeyle belirlenir, bu yüzden $U \mapsto \chi_U$ dönüşümü açık kümelerden sürekli dönüşümler üzerine birebir örten bir dönüşümdür.
 :::
 
 ::: solution exr:tmap-pasting-proof
@@ -123,7 +123,7 @@ example {X Y Z : Type*} [TopologicalSpace X] [TopologicalSpace Y] [TopologicalSp
 :::
 
 ::: solution exr:tmap-embedding-criterion
-1. $f$ açıksa ve $U$, $X$'te açıksa, $f(U)$, $Y$'de açıktır, dolayısıyla $f(U) = f(U) \cap f(X)$, $f(X)$'te açıktır. Yani $X \to f(X)$ bire bir örten dönüşümü açıktır ve @prop:tmap-open-bijection gereğince bir homeomorfizmadır. Kapalı durum aynıdır.
+1. $f$ açıksa ve $U$, $X$'te açıksa, $f(U)$, $Y$'de açıktır, dolayısıyla $f(U) = f(U) \cap f(X)$, $f(X)$'te açıktır. Yani $X \to f(X)$ birebir örten dönüşümü açıktır ve @prop:tmap-open-bijection gereğince bir homeomorfizmadır. Kapalı durum aynıdır.
 2. $X \to f(X)$ dönüşümünün tersi, $r$'nin $f(X)$ üzerine kısıtlamasıdır ve bu süreklidir. $\mathbb{R}$'nin $\mathbb{R}^2$'ye eksen olarak içerme dönüşümü, $r(x, y) = x$ ile, açık değildir, çünkü eksen açık değildir.
 :::
 

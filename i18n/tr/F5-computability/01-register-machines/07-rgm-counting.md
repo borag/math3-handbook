@@ -12,14 +12,14 @@ Program, sonlu bir komut listesidir ve bir komut en çok iki sayıyla verilir. B
 
 Her komuta bir numara verin:
 $$ \#\mathrm{halt} = 0, \qquad \#\mathrm{inc}(r) = 2r + 1, \qquad \#\mathrm{dec}(r, k) = 2\pi(r, k) + 2. $$
-Her sayı tek bir komutun numarasıdır: $0$ halt komutudur, $2r + 1$ biçimindeki tek sayı $\mathrm{inc}(r)$ komutudur, $c \ge 2$ olan çift sayı ise $\mathrm{dec}(\pi_1(\tfrac{c - 2}{2}), \pi_2(\tfrac{c - 2}{2}))$ komutudur, çünkü $\pi$ bire bir örtendir. $I_1, \dots, I_n$ programının numarası, @thm:rgm-sequence-coding teoremindeki $\operatorname{code}(\# I_1, \dots, \# I_n)$ kodudur.
+Her sayı tek bir komutun numarasıdır: $0$ halt komutudur, $2r + 1$ biçimindeki tek sayı $\mathrm{inc}(r)$ komutudur, $c \ge 2$ olan çift sayı ise $\mathrm{dec}(\pi_1(\tfrac{c - 2}{2}), \pi_2(\tfrac{c - 2}{2}))$ komutudur, çünkü $\pi$ birebir örtendir. $I_1, \dots, I_n$ programının numarası, @thm:rgm-sequence-coding teoremindeki $\operatorname{code}(\# I_1, \dots, \# I_n)$ kodudur.
 
 ::: proposition prop:rgm-numbering (Programların numaralandırılması)
 Her $e$ doğal sayısı tek bir programın numarasıdır ve bu program $P_e$ ile yazılır. $e \mapsto P_e$ ve $P \mapsto$ (numarası) dönüşümleri algoritmalarla verilir.
 :::
 
 ::: proof
-Programlardan sayılara giden dönüşüm iki bire bir örten fonksiyonun bileşkesidir: $\#$ ile komut listelerinden sayı listelerine, $\operatorname{code}$ ile sayı listelerinden sayılara. İkisi de @sec:rgm-coding kısmındaki algoritmalarla hesaplanır, tersleri de öyle.
+Programlardan sayılara giden dönüşüm iki birebir örten fonksiyonun bileşkesidir: $\#$ ile komut listelerinden sayı listelerine, $\operatorname{code}$ ile sayı listelerinden sayılara. İkisi de @sec:rgm-coding kısmındaki algoritmalarla hesaplanır, tersleri de öyle.
 :::
 
 $P_e$ programının hesapladığı $k$ argümanlı $\varphi^{(k)}_{P_e}$ kısmi fonksiyonunu $\varphi^{(k)}_e$ ile, $\varphi^{(1)}_e$ fonksiyonunu ise $\varphi_e$ ile gösteririz. $e$ sayısı $\varphi_e$ fonksiyonunun bir *indisidir*. İlk programlar kısadır. $P_0$ boş programdır, $P_1$ programı $\mathrm{halt}$ komutundan oluşur, $P_2$ ise $\mathrm{inc}(0)$ komutudur ve $1$ sabitini hesaplar. $P_{22}$, $\mathrm{dec}(0, 1)$ komutudur, yani Loop programıdır. $P_{24}$ ise $\mathrm{dec}(1, 0), \mathrm{inc}(0)$ programıdır ve $x$'in işaretini hesaplar: $x = 0$ için $0$, $x > 0$ için $1$. Paketin `ProgramOf` ve `ProgramCode` fonksiyonları bu iki dönüşümü hesaplar.

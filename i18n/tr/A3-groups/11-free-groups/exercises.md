@@ -88,7 +88,7 @@ $N = F_2'$, $F_2$ grubunun komütatör alt grubu olsun.
 $G_n = \langle a, b \mid a^2, b^3, (ab)^n \rangle$ olsun.
 
 1. $G_2 \cong S_3$, $G_3 \cong A_4$, $G_4 \cong S_4$ ve $G_5 \cong A_5$ olduğunu ve mertebelerinin 6, 12, 24 ve 60 olduğunu gösterin. Üst sınırlar için Todd-Coxeter yöntemini $\langle b \rangle$ üzerinde kullanın.
-2. Karmaşık düzlemde $\omega = e^{2\pi i/3}$, $\alpha(z) = 1 - z$ ve $\beta(z) = \omega z$ olsun. $a \mapsto \alpha$, $b \mapsto \beta$ atamasının $G_6$ grubundan $\mathbb{C}$ üzerindeki bire bir örten fonksiyonlar grubuna bir homomorfizma tanımladığını ve $G_6$ grubunun sonsuz olduğunu gösterin.
+2. Karmaşık düzlemde $\omega = e^{2\pi i/3}$, $\alpha(z) = 1 - z$ ve $\beta(z) = \omega z$ olsun. $a \mapsto \alpha$, $b \mapsto \beta$ atamasının $G_6$ grubundan $\mathbb{C}$ üzerindeki birebir örten fonksiyonlar grubuna bir homomorfizma tanımladığını ve $G_6$ grubunun sonsuz olduğunu gösterin.
 :::
 
 ::: exercise exr:pres-schreier-transversal {level=4 source=schreier1927}

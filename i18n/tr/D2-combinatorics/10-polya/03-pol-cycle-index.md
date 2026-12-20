@@ -61,7 +61,7 @@ Boş parantezlerden bir örüntü yazın: bir yeri olan $m_1$ parantez, sonra ik
 
 $n = 3$ için devir tipleri $(3, 0, 0)$, $(1, 1, 0)$ ve $(0, 0, 1)$'dir ve $z_m$ değerleri $6$, $2$ ve $3$'tür. Böylece şunlar elde edilir:
 $$ Z(S_3) = \tfrac{1}{6} \bigl( p_1^3 + 3 p_1 p_2 + 2 p_3 \bigr) , \qquad Z(S_4) = \tfrac{1}{24} \bigl( p_1^4 + 6 p_1^2 p_2 + 3 p_2^2 + 8 p_1 p_3 + 6 p_4 \bigr) . $$ {#eq:pol-s3-s4}
-Bütün $p_j = k$ alındığında $Z(S_n)$, $n$ yerin $k$ renkle, yerlerin her permütasyonuna göre boyamalarını sayar. Böyle bir boyama, her renkteki yer sayısıyla belirlenir, yani $k$ renkten alınmış $n$ büyüklüğünde bir çoklu kümedir. Böylece $Z(S_n)$'nin $p_j = k$ değeri $\binom{n + k - 1}{n}$ olur ve bu D1'deki bir sayımdır. @sec:pol-trees kısmında $Z(S_n)$ bir üreteç fonksiyon olarak yeniden ele alınır.
+Bütün $p_j = k$ alındığında $Z(S_n)$, $n$ yerin $k$ renkle, yerlerin permütasyonları farkıyla boyamalarını sayar. Böyle bir boyama, her renkteki yer sayısıyla belirlenir, yani $k$ renkten alınmış $n$ büyüklüğünde bir çoklu kümedir. Böylece $Z(S_n)$'nin $p_j = k$ değeri $\binom{n + k - 1}{n}$ olur ve bu D1'deki bir sayımdır. @sec:pol-trees kısmında $Z(S_n)$ bir üreteç fonksiyon olarak yeniden ele alınır.
 
 ## Bir küpün dönmeleri
 

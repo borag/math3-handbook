@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 1. Bir değişkenin dağılımı, hangi değerlerin ortaya çıktığını ve ne sıklıkla çıktığını söyler. Bir sıklık tablosu bunu, birbiriyle çakışmayan ve bütün değerleri kapsayan gruplar hâlinde verir.
-2. Bir tablonun bağıl sıklıklarının toplamı 1 ya da yüzde 100'dür.
+2. Bir tablonun bağıl sıklıklarının toplamı 1 ya da $\%100$'dür.
 3. Yoğunluk ölçeğinde bir sütunun yüksekliği, grubunun yüzdesinin grubun genişliğine bölünmesiyle bulunur. O zaman her sütunun alanı, grupların genişlikleri eşit olmadığında da, kendi grubunun yüzdesidir.
 4. Bir dağılımı betimlemek için merkezini, yayılımını, biçimini ve olağandışı değerlerini verin. Bir dağılım simetrik ya da çarpık, tek tepeli ya da iki tepeli olabilir.
 5. İki tepe çoğunlukla iki grup demektir. İki grubun birlikte histogramı, yoğunluk ölçeğinde iki histogramın ağırlıklı ortalamasıdır.

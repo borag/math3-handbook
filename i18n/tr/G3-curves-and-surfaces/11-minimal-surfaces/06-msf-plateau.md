@@ -21,7 +21,7 @@ $\mathbb{R}^3$ içinde verilen basit bir kapalı $\Gamma$ eğrisi için sınır�
 Bir düzlemdeki eğri için cevap, eğrinin içinde kalan düzlem bölgesidir. Uzay eğrileri için genel bir formül bilinmiyor. Douglas ve Radó problemi 1930 ve 1931'de şu biçimde çözdü [@douglas1931; @rado1930].
 
 ::: theorem thm:msf-douglas-rado (Douglas ve Radó)
-$\Gamma$, $\mathbb{R}^3$ içinde sonlu uzunlukta basit bir kapalı eğri olsun. Kapalı birim daireden $\mathbb{R}^3$'e giden ve birim çemberi $\Gamma$ üzerine bire bir gönderen sürekli bir $\mathbf{x}$ dönüşümü vardır. Koordinatları açık dairede harmoniktir ve orada $E = G$ ve $F = 0$ olur. Daireden giden ve sınırı $\Gamma$ olan bu türden bütün dönüşümler arasında en küçük alan bu dönüşümündür.
+$\Gamma$, $\mathbb{R}^3$ içinde sonlu uzunlukta basit bir kapalı eğri olsun. Kapalı birim daireden $\mathbb{R}^3$'e giden ve birim çemberi $\Gamma$ üzerine birebir gönderen sürekli bir $\mathbf{x}$ dönüşümü vardır. Koordinatları açık dairede harmoniktir ve orada $E = G$ ve $F = 0$ olur. Daireden giden ve sınırı $\Gamma$ olan bu türden bütün dönüşümler arasında en küçük alan bu dönüşümündür.
 :::
 
 Dönüşüm, açık dairenin $E = G = 0$ olan yalıtılmış noktalarında regüler olmayabilir. @eq:msf-laplace gereğince bu noktalar dışında bir minimal yüzeydir. Sonraki çalışmalar, en küçük alanlı bir çözümün dairenin içinde böyle noktalar taşımadığını gösterdi. Douglas'ın ispatı alan yerine $\frac12 \iint (\lVert \mathbf{x}_u \rVert^2 + \lVert \mathbf{x}_v \rVert^2) \, du \, dv$ enerjisini minimize eder ve @exr:msf-douglas-source alıştırması bunun nedenini açıklar.

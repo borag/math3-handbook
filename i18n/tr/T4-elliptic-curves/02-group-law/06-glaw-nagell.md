@@ -47,7 +47,7 @@ Kübik, $-4kx^3 + 3y^2z + z^3 = 0$ olur. Bu denklem $c = -4k$, $d = 3$ ve $m = 1
 ::: proposition prop:glaw-fermat-cubic (Weierstrass denklemi olarak Fermat kübiği)
 $k \in \mathbb{Q}$, $k \neq 0$ olsun. Şu dönüşümleri ele alalım:
 $$ (u, v) \mapsto (X, Y) = \left( \frac{12k}{u + v}, \frac{36k(u - v)}{u + v} \right) , \qquad (X, Y) \mapsto (u, v) = \left( \frac{36k + Y}{6X}, \frac{36k - Y}{6X} \right) $$
-Bunlar, $u^3 + v^3 = k$ eğrisinin rasyonel noktaları ile şu eğrinin $O$ dışındaki rasyonel noktaları arasında birbirinin tersi olan bire bir örten dönüşümlerdir:
+Bunlar, $u^3 + v^3 = k$ eğrisinin rasyonel noktaları ile şu eğrinin $O$ dışındaki rasyonel noktaları arasında birbirinin tersi olan birebir örten dönüşümlerdir:
 $$ Y^2 = X^3 - 432k^2 $$ {#eq:glaw-fermat-model}
 Kübiğin sonsuzdaki $[1 : -1 : 0]$ noktası $O$'ya karşılık gelir.
 :::

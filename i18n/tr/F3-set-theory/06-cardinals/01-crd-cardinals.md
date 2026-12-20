@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F1, Bölüm 10, kümelerin büyüklüklerini adlandırmadan karşılaştırır. Aralarında bir bire bir örten fonksiyon bulunan iki küme eşgüçlüdür (@def:equinumerous) ve $A$ kümesi $B$ içine bire bir gönderilebiliyorsa $A \preceq B$ yazılır (@def:card-at-most). Bu kısım, eşgüçlü ve iyi sıralanabilir kümelerin her sınıfından bir küme seçer. Bu küme bir ordinaldir ve sınıfın kardinali olarak adlandırılır.
+F1, Bölüm 10, kümelerin büyüklüklerini adlandırmadan karşılaştırır. Aralarında bir birebir örten fonksiyon bulunan iki küme eşgüçlüdür (@def:equinumerous) ve $A$ kümesi $B$ içine birebir gönderilebiliyorsa $A \preceq B$ yazılır (@def:card-at-most). Bu kısım, eşgüçlü ve iyi sıralanabilir kümelerin her sınıfından bir küme seçer. Bu küme bir ordinaldir ve sınıfın kardinali olarak adlandırılır.
 
 ## F1'de ispatlananlar
 
@@ -20,7 +20,7 @@ $A \approx B$ bağıntısı bir küme üzerinde bir bağıntı değildir, çünk
 
 ## Başlangıç ordinalleri
 
-Her sonsuz ordinal, kendinden büyük birçok ordinalle eşgüçlüdür. $\omega$'yı $0$'a ve her $n < \omega$ için $n$'yi $n + 1$'e gönderen fonksiyon, $\omega + 1$'den $\omega$'ya bire bir örten bir fonksiyondur. Aynı biçimde $\omega \cdot 2$ ve $\omega^2$ sayılabilirdir. İstediğimiz ordinaller, kendilerinden küçük hiçbir ordinalle eşgüçlü olmayanlardır.
+Her sonsuz ordinal, kendinden büyük birçok ordinalle eşgüçlüdür. $\omega$'yı $0$'a ve her $n < \omega$ için $n$'yi $n + 1$'e gönderen fonksiyon, $\omega + 1$'den $\omega$'ya birebir örten bir fonksiyondur. Aynı biçimde $\omega \cdot 2$ ve $\omega^2$ sayılabilirdir. İstediğimiz ordinaller, kendilerinden küçük hiçbir ordinalle eşgüçlü olmayanlardır.
 
 ::: definition def:crd-initial-ordinal (Başlangıç ordinali)
 Hiçbir $\alpha < \kappa$ ordinali $\kappa$ ile eşgüçlü değilse $\kappa$ ordinaline **başlangıç ordinali** (initial ordinal) denir.
@@ -29,14 +29,14 @@ Hiçbir $\alpha < \kappa$ ordinali $\kappa$ ile eşgüçlü değilse $\kappa$ or
 ::: lean def:crd-initial-ordinal
 :::
 
-Her $n$ doğal sayısı bir başlangıç ordinalidir, çünkü F1'deki güvercin yuvası ilkesine göre sonlu bir küme, kendi öz alt kümesiyle eşgüçlü değildir. $\omega$ ordinali bir başlangıç ordinalidir, çünkü her $n < \omega$ sonludur ve $\omega$ sonlu değildir. $\omega + 1$ ordinali, yukarıdaki bire bir örten fonksiyon nedeniyle başlangıç ordinali değildir.
+Her $n$ doğal sayısı bir başlangıç ordinalidir, çünkü F1'deki güvercin yuvası ilkesine göre sonlu bir küme, kendi öz alt kümesiyle eşgüçlü değildir. $\omega$ ordinali bir başlangıç ordinalidir, çünkü her $n < \omega$ sonludur ve $\omega$ sonlu değildir. $\omega + 1$ ordinali, yukarıdaki birebir örten fonksiyon nedeniyle başlangıç ordinali değildir.
 
 ::: proposition prop:crd-initial-limit (Sonsuz başlangıç ordinalleri limittir)
 Her sonsuz başlangıç ordinali bir limit ordinaldir.
 :::
 
 ::: proof
-$\alpha$ sonsuz bir ordinal olsun. O zaman $\omega \subseteq \alpha$ olur. $\alpha + 1$ üzerinde $f(\alpha) = 0$, her $n < \omega$ için $f(n) = n + 1$ ve $\omega \le \beta < \alpha$ için $f(\beta) = \beta$ ile tanımlanan $f$ fonksiyonu, $\alpha + 1$'den $\alpha$'ya bire bir örtendir. Demek ki ardıl $\alpha + 1$, kendinden küçük $\alpha$ ordinaliyle eşgüçlüdür ve başlangıç ordinali değildir. Sonsuz bir ordinal $0$ değildir, bu yüzden @prop:wo-three-kinds gereğince sonsuz bir başlangıç ordinali limittir.
+$\alpha$ sonsuz bir ordinal olsun. O zaman $\omega \subseteq \alpha$ olur. $\alpha + 1$ üzerinde $f(\alpha) = 0$, her $n < \omega$ için $f(n) = n + 1$ ve $\omega \le \beta < \alpha$ için $f(\beta) = \beta$ ile tanımlanan $f$ fonksiyonu, $\alpha + 1$'den $\alpha$'ya birebir örtendir. Demek ki ardıl $\alpha + 1$, kendinden küçük $\alpha$ ordinaliyle eşgüçlüdür ve başlangıç ordinali değildir. Sonsuz bir ordinal $0$ değildir, bu yüzden @prop:wo-three-kinds gereğince sonsuz bir başlangıç ordinali limittir.
 :::
 
 ::: lean prop:crd-initial-limit
@@ -51,7 +51,7 @@ $A$, iyi sıralaması olan bir küme olsun. O zaman $A$ ile eşgüçlü olan tek
 :::
 
 ::: proof
-$A$ üzerindeki bir iyi sıralamanın, @thm:wo-ordinal-type gereğince bir sıra tipi $\alpha$ vardır ve izomorfizma $A$'dan $\alpha$'ya bire bir örten bir fonksiyondur. Yani $A$ ile eşgüçlü ordinallerin sınıfı boş değildir ve ordinaller iyi sıralı olduğu için bir en küçük elemanı $\kappa$ vardır. $\beta < \kappa$ ordinali $\kappa$ ile eşgüçlü olsaydı $A$ ile de eşgüçlü olurdu ve bu, $\kappa$'nın seçimine aykırı olurdu. Dolayısıyla $\kappa$ bir başlangıç ordinalidir.
+$A$ üzerindeki bir iyi sıralamanın, @thm:wo-ordinal-type gereğince bir sıra tipi $\alpha$ vardır ve izomorfizma $A$'dan $\alpha$'ya birebir örten bir fonksiyondur. Yani $A$ ile eşgüçlü ordinallerin sınıfı boş değildir ve ordinaller iyi sıralı olduğu için bir en küçük elemanı $\kappa$ vardır. $\beta < \kappa$ ordinali $\kappa$ ile eşgüçlü olsaydı $A$ ile de eşgüçlü olurdu ve bu, $\kappa$'nın seçimine aykırı olurdu. Dolayısıyla $\kappa$ bir başlangıç ordinalidir.
 
 $A$ ile eşgüçlü iki başlangıç ordinali $\kappa < \kappa'$ olsun. O zaman $\kappa$ ile $\kappa'$ eşgüçlüdür ve $\kappa'$ başlangıç ordinali değildir. Bu yüzden yalnızca bir tane vardır.
 :::
@@ -81,7 +81,7 @@ $A$ ve $B$ iyi sıralaması olan kümeler olsun.
 ::: proof
 1. $A \approx B$ ise $|A|$ ve $|B|$, $A$ ile eşgüçlü başlangıç ordinalleridir ve @prop:crd-unique-initial gereğince eşittirler. $|A| = |B|$ ise $A \approx |A| = |B| \approx B$ olur.
 
-2. $|A| \le |B|$ ise $|A| \subseteq |B|$ olur ve $A \approx |A| \subseteq |B| \approx B$ bağıntısı $A$'dan $B$'ye bire bir bir fonksiyon verir. $A \preceq B$ olsun ve $|B| < |A|$ olduğunu varsayalım. O zaman $|B| \subseteq |A|$, yani $|B| \preceq |A|$ olur. Ayrıca $A \preceq B$ olduğundan $|A| \preceq |B|$ olur. @thm:schroeder-bernstein gereğince $|A|$, kendinden küçük $|B|$ ordinaliyle eşgüçlüdür ve başlangıç ordinali değildir. Bu yanlıştır, dolayısıyla $|A| \le |B|$ olur.
+2. $|A| \le |B|$ ise $|A| \subseteq |B|$ olur ve $A \approx |A| \subseteq |B| \approx B$ bağıntısı $A$'dan $B$'ye birebir bir fonksiyon verir. $A \preceq B$ olsun ve $|B| < |A|$ olduğunu varsayalım. O zaman $|B| \subseteq |A|$, yani $|B| \preceq |A|$ olur. Ayrıca $A \preceq B$ olduğundan $|A| \preceq |B|$ olur. @thm:schroeder-bernstein gereğince $|A|$, kendinden küçük $|B|$ ordinaliyle eşgüçlüdür ve başlangıç ordinali değildir. Bu yanlıştır, dolayısıyla $|A| \le |B|$ olur.
 
 3. @thm:wo-comparison gereğince her iki ordinal karşılaştırılabilir, yani $|A| \le |B|$ ya da $|B| \le |A|$ olur. İspatı madde 2 tamamlar.
 :::
@@ -98,5 +98,5 @@ $\omega + 1$ ordinali ile $|\omega + 1|$ kardinali farklı kümelerdir. $\omega 
 ::: check chk:crd-cardinals
 1. Şu ordinallerden hangileri kardinaldir: $7$, $\omega$, $\omega + 7$, $\omega \cdot 2$, $\omega^\omega$?
 2. $|\omega^2 + 3|$ ve $|\{0, 2, 4, 6\}|$ değerlerini verin.
-3. $\omega \cdot 2$'den $\omega$'ya bire bir örten bir fonksiyon yazın.
+3. $\omega \cdot 2$'den $\omega$'ya birebir örten bir fonksiyon yazın.
 :::

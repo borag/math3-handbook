@@ -35,7 +35,7 @@ Yapıştırma, birbirinden ayıramadığımız noktalar oluşturabilir. Doğrunu
 :::
 
 ::: proof
-Bir $U \subseteq X$ kümesi için, $U$ ile kesişen sınıfların birleşimi $U \cup s(U')$ kümesidir; burada $s$, $(x, 1)$ ile $(x, 2)$'nin yerini değiştirir ve $U'$, $U$'dan $x = 0$ olan noktaları çıkarılarak elde edilen kümedir. $U$ açıksa $U'$ ve $s(U')$ açıktır, dolayısıyla $q(U)$ açıktır ve $q$ bir açık dönüşümdür. $q$ dönüşümü $\mathbb{R} \times \{ 1 \}$ açık kümesi üzerinde bire birdir, bu yüzden bu kümeyi, $0_2$ dışındaki her noktayı içeren $q(\mathbb{R} \times \{ 1 \})$ açık kümesi üzerine homeomorf olarak gönderir. İkinci kopya ve $0_2$ için de aynısı geçerlidir.
+Bir $U \subseteq X$ kümesi için, $U$ ile kesişen sınıfların birleşimi $U \cup s(U')$ kümesidir; burada $s$, $(x, 1)$ ile $(x, 2)$'nin yerini değiştirir ve $U'$, $U$'dan $x = 0$ olan noktaları çıkarılarak elde edilen kümedir. $U$ açıksa $U'$ ve $s(U')$ açıktır, dolayısıyla $q(U)$ açıktır ve $q$ bir açık dönüşümdür. $q$ dönüşümü $\mathbb{R} \times \{ 1 \}$ açık kümesi üzerinde birebirdir, bu yüzden bu kümeyi, $0_2$ dışındaki her noktayı içeren $q(\mathbb{R} \times \{ 1 \})$ açık kümesi üzerine homeomorf olarak gönderir. İkinci kopya ve $0_2$ için de aynısı geçerlidir.
 
 $0_1$'in bir komşuluğu bir $q((-\varepsilon, \varepsilon) \times \{ 1 \})$ kümesi, $0_2$'nin bir komşuluğu da bir $q((-\delta, \delta) \times \{ 2 \})$ kümesi içerir. İkisi de küçük $x \ne 0$ için $q(x, 1) = q(x, 2)$ noktalarını içerir. Aynı nedenle $q(1/n, 1)$, bir $n$'den itibaren böyle her kümenin içindedir.
 :::

@@ -10,7 +10,7 @@ Bir eğri bir dönüşümdür, ama çoğu problemde bizi ilgilendiren, eğrinin 
 
 ## Yeniden parametrizasyon
 
-@def:reparametrization tanımını hatırlayın: $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ eğrisinin bir yeniden parametrizasyonu, $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi$ eğrisidir. Burada $\varphi \colon [c, d] \to [a, b]$, $C^1$ sınıfından bir bire bir örten dönüşümdür ve her $u$ için $\varphi'(u) \ne 0$ olur. $\varphi'$ sürekli olduğundan ve hiçbir yerde 0 olmadığından, $[c, d]$ üzerinde tek bir işareti vardır.
+@def:reparametrization tanımını hatırlayın: $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ eğrisinin bir yeniden parametrizasyonu, $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi$ eğrisidir. Burada $\varphi \colon [c, d] \to [a, b]$, $C^1$ sınıfından bir birebir örten dönüşümdür ve her $u$ için $\varphi'(u) \ne 0$ olur. $\varphi'$ sürekli olduğundan ve hiçbir yerde 0 olmadığından, $[c, d]$ üzerinde tek bir işareti vardır.
 
 - $\varphi' > 0$ ise $\varphi$ artandır, $\varphi(c) = a$ ve $\varphi(d) = b$ olur. $\varphi$ yönü korur deriz.
 - $\varphi' < 0$ ise $\varphi$ azalandır, $\varphi(c) = b$ ve $\varphi(d) = a$ olur. $\varphi$ yönü ters çevirir deriz.

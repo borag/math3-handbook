@@ -22,9 +22,9 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $n$ elemanlı bir kümenin $k$ elemanlı alt kümelerini saymak ve formülü çarpma ilkesinden ispatlamak;
 - tekrarlı seçimleri yıldızlar ve çubuklarla, $x_1 + \dots + x_m = k$ denkleminin negatif olmayan tam sayı çözümlerini saymak;
 - her harften verilen sayıda içeren kelimeleri multinom katsayılarıyla saymak;
-- hiçbir dizilimin bir dönmeyle sabit kalmadığı durumda dönmeye göre dizilimleri saymak ve aksi durumda bölmenin neden başarısız olduğunu görmek;
+- hiçbir dizilimin bir dönmeyle sabit kalmadığı durumda dönme farkıyla dizilimleri saymak ve aksi durumda bölmenin neden başarısız olduğunu görmek;
 - bir sayım problemini toplar ve kutular tablosunda yerine koymak, permütasyonları ve alt kümeleri bir programla listelemek.
 
 ## Ön koşullar
 
-Bölüm 1'i bilmeniz gerekir: [[sum-rule|toplama ilkesi]], [[product-rule|çarpma ilkesi]], [[word|kelimeler]], [[bijective-proof|eşleme yoluyla ispatlar]] ve [[double-counting|iki yoldan sayma]]. F1'den [[bijective|bire bir örten]] ve [[injective|bire bir]] fonksiyonları ve F1 Bölüm 7'deki $n!$ faktöriyelini, $0! = 1$ olacak şekilde bilmeniz gerekir. F1 Bölüm 7 ayrıca binom katsayılarını Pascal kuralıyla tanımlar. Bu bölüm onlarla yeniden sayımlar olarak karşılaşır ve Bölüm 3 iki bakış açısını karşılaştırır.
+Bölüm 1'i bilmeniz gerekir: [[sum-rule|toplama ilkesi]], [[product-rule|çarpma ilkesi]], [[word|kelimeler]], [[bijective-proof|eşleme yoluyla ispatlar]] ve [[double-counting|iki yoldan sayma]]. F1'den [[bijective|birebir örten]] ve [[injective|birebir]] fonksiyonları ve F1 Bölüm 7'deki $n!$ faktöriyelini, $0! = 1$ olacak şekilde bilmeniz gerekir. F1 Bölüm 7 ayrıca binom katsayılarını Pascal kuralıyla tanımlar. Bu bölüm onlarla yeniden sayımlar olarak karşılaşır ve Bölüm 3 iki bakış açısını karşılaştırır.

@@ -112,7 +112,7 @@ $\mathcal{B} = \mathcal{I}$ için bu, parçaları farklı olan bölüntülerin $
 ## Devirler
 
 ::: definition def:smb-cycle (Devir yapısı)
-$\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. $\mathcal{B}$'nin bir devri, dönmeye göre belirlenen, $k \ge 1$ olan bir $(\beta_1, \dots, \beta_k)$ dizisidir: $(\beta_1, \dots, \beta_k)$ ve $(\beta_{j+1}, \dots, \beta_k, \beta_1, \dots, \beta_j)$ dizileri aynı devri verir. Her devrin büyüklüğü dizisinin büyüklüğü olmak üzere, bu devirlerin $\operatorname{CYC}(\mathcal{B})$ sınıfına **devir yapısı** (cycle construction) denir.
+$\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. $\mathcal{B}$'nin bir devri, dönme farkıyla belirlenen, $k \ge 1$ olan bir $(\beta_1, \dots, \beta_k)$ dizisidir: $(\beta_1, \dots, \beta_k)$ ve $(\beta_{j+1}, \dots, \beta_k, \beta_1, \dots, \beta_j)$ dizileri aynı devri verir. Her devrin büyüklüğü dizisinin büyüklüğü olmak üzere, bu devirlerin $\operatorname{CYC}(\mathcal{B})$ sınıfına **devir yapısı** (cycle construction) denir.
 :::
 
 ::: theorem thm:smb-cycle (Devir yapısı)
@@ -130,7 +130,7 @@ $k$ üzerinden toplayın ve $k = dm$ koyun. Bu, $\sum_{d \ge 1} \frac{\varphi(d)
 
 İspatın ilk paragrafı, Bölüm 10'un her sonlu grup için ispatladığı [Burnside lemması]{.idx}nın bir durumudur. İkili [kolyeler]{.idx} için, yani $B(x) = 2x$ olan $\operatorname{CYC}(\mathcal{Z} + \mathcal{Z})$ için, @eq:smb-cycle içinde $x^n$'nin katsayısı şudur:
 $$ \frac{1}{n} \sum_{d \mid n} \varphi(d) \, 2^{n/d} , $$ {#eq:smb-necklaces}
-ve bu değer $n = 6$ için $(64 + 8 + 2 \cdot 4 + 2 \cdot 2)/6 = 14$'tür. Bölüm 10, kolyeleri dönmeye ve yansımaya göre ve çok renkli boncuklarla sayar.
+ve bu değer $n = 6$ için $(64 + 8 + 2 \cdot 4 + 2 \cdot 2)/6 = 14$'tür. Bölüm 10, kolyeleri dönme ve yansıma farkıyla ve çok renkli boncuklarla sayar.
 
 ::: check chk:smb-multiset
 1. $p(0), \dots, p(4)$ değerlerinden 5'in bölüntü sayısını bulmak için @alg:smb-polya-exp algoritmasını kullanın.

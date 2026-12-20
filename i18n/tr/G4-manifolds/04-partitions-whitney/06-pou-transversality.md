@@ -45,7 +45,7 @@ $x$ ekseni $Z$ ve $M_c$ parabolü: $y = x^2 - c$. (a) $c = 0.6$ için iki eğri,
 Bölüm 3, bir regüler değerin ters görüntüsünün bir altmanifold olduğunu ispatladı (@thm:sie-regular-level-set). Birinci örnek gereğince regüler değer, dönüşümün transversal olduğu bir noktadır. Teorem noktalardan altmanifoldlara genelleşir.
 
 ::: proposition prop:pou-transversality (Transversal dönüşümler altında ters görüntüler)
-$F \colon M \to N$ pürüzsüz olsun ve eş boyutu $k$ olan gömülü bir $Z \subseteq N$ altmanifolduna transversal olsun. O zaman $F^{-1}(Z)$, $M$'nin eş boyutu $k$ olan gömülü bir altmanifoldudur ya da boştur. Onun $p$ noktasındaki teğet uzayı $dF_p^{-1}\big( T_{F(p)}Z \big)$'dir.
+$F \colon M \to N$ pürüzsüz olsun ve koboyutu $k$ olan gömülü bir $Z \subseteq N$ altmanifolduna transversal olsun. O zaman $F^{-1}(Z)$, $M$'nin koboyutu $k$ olan gömülü bir altmanifoldudur ya da boştur. Onun $p$ noktasındaki teğet uzayı $dF_p^{-1}\big( T_{F(p)}Z \big)$'dir.
 :::
 
 ::: proof
@@ -53,7 +53,7 @@ $p \in F^{-1}(Z)$ ve $q = F(p)$ olsun. Bölüm 3'teki dilim haritalarına göre 
 $$ F^{-1}(Z) \cap F^{-1}(W) = (\Phi \circ F)^{-1}(\mathbf{0}) . $$
 $\mathbf{0}$'ın $\Phi \circ F$ için bir regüler değer olduğunu gösteriyoruz. Bu kümenin bir $p'$ noktasında, $q' = F(p')$ ile, zincir kuralı $d(\Phi \circ F)_{p'} = d\Phi_{q'} \circ dF_{p'}$ verir. $d\Phi_{q'}$ dönüşümü örtendir ve $T_{q'}Z$ üzerinde sıfırdır. @eq:pou-transverse gereğince şu eşitlik geçerlidir:
 $$ d\Phi_{q'}\big( dF_{p'}(T_{p'}M) \big) = d\Phi_{q'}\big( dF_{p'}(T_{p'}M) + T_{q'}Z \big) = d\Phi_{q'}(T_{q'}N) = \mathbb{R}^k . $$
-Böylece $F^{-1}(Z) \cap F^{-1}(W)$, @thm:sie-regular-level-set gereğince eş boyutu $k$ olan gömülü bir altmanifolddur ve teğet uzayı $\ker d(\Phi \circ F)_p = dF_p^{-1}(\ker d\Phi_q) = dF_p^{-1}(T_qZ)$'dir. Gömülü altmanifold olmak yerel bir özelliktir, bu yüzden $F^{-1}(Z)$ de böyledir.
+Böylece $F^{-1}(Z) \cap F^{-1}(W)$, @thm:sie-regular-level-set gereğince koboyutu $k$ olan gömülü bir altmanifolddur ve teğet uzayı $\ker d(\Phi \circ F)_p = dF_p^{-1}(\ker d\Phi_q) = dF_p^{-1}(T_qZ)$'dir. Gömülü altmanifold olmak yerel bir özelliktir, bu yüzden $F^{-1}(Z)$ de böyledir.
 :::
 
 Transversal olan iki $M, Z \subseteq N$ altmanifoldu, boyutu $\dim M + \dim Z - \dim N$ olan bir altmanifoldda kesişir. $\mathbb{R}^3$ içinde transversal olan iki yüzey eğrilerde kesişir ve düzlemde transversal olan iki eğri yalıtılmış noktalarda kesişir.

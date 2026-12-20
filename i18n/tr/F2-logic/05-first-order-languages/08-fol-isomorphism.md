@@ -49,7 +49,7 @@ yoğunluk cümlesini sağlar, alt yapısı $(\mathbb{Z}, <)$ ise sağlamaz: $0$ 
 ## İzomorfizmalar
 
 ::: definition def:fol-isomorphism (Yapıların izomorfizması)
-$\mathfrak{A}$ ve $\mathfrak{B}$ birer $\mathcal{L}$-yapısı olsun. Aşağıdakileri sağlayan bire bir örten bir $h \colon A \to B$ fonksiyonuna $\mathfrak{A}$'dan $\mathfrak{B}$'ye bir **izomorfizma** (isomorphism) denir:
+$\mathfrak{A}$ ve $\mathfrak{B}$ birer $\mathcal{L}$-yapısı olsun. Aşağıdakileri sağlayan birebir örten bir $h \colon A \to B$ fonksiyonuna $\mathfrak{A}$'dan $\mathfrak{B}$'ye bir **izomorfizma** (isomorphism) denir:
 
 1. her $c$ sabit sembolü için $h(c^{\mathfrak{A}}) = c^{\mathfrak{B}}$;
 2. her $n$-li $f$ fonksiyon sembolü ve bütün $a_1, \dots, a_n \in A$ için $h(f^{\mathfrak{A}}(a_1, \dots, a_n)) = f^{\mathfrak{B}}(h(a_1), \dots, h(a_n))$;
@@ -61,7 +61,7 @@ $\mathfrak{A}$'dan $\mathfrak{B}$'ye bir izomorfizma varsa bu yapılara *izomorf
 ::: lean def:fol-isomorphism
 :::
 
-Bir izomorfizma elemanları yeniden adlandırır ve dilin görebildiği her şeyi korur. Burada bire bir örten, @def:bijective tanımındaki anlamdadır. Bir izomorfizmanın tersi bir izomorfizmadır, iki izomorfizmanın bileşkesi de bir izomorfizmadır; bu yüzden $\cong$, bir dilin yapıları üzerinde bir denklik bağıntısıdır. $n \mapsto 2n$ fonksiyonu $(\mathbb{Z}, 0, +)$'dan çift tam sayıların alt yapısına bir izomorfizmadır; yani bir yapı kendisinin bir öz alt yapısına izomorf olabilir. @fig:fol-isomorphism içindeki resim iki çizge arasında bir izomorfizma gösterir.
+Bir izomorfizma elemanları yeniden adlandırır ve dilin görebildiği her şeyi korur. Burada birebir örten, @def:bijective tanımındaki anlamdadır. Bir izomorfizmanın tersi bir izomorfizmadır, iki izomorfizmanın bileşkesi de bir izomorfizmadır; bu yüzden $\cong$, bir dilin yapıları üzerinde bir denklik bağıntısıdır. $n \mapsto 2n$ fonksiyonu $(\mathbb{Z}, 0, +)$'dan çift tam sayıların alt yapısına bir izomorfizmadır; yani bir yapı kendisinin bir öz alt yapısına izomorf olabilir. @fig:fol-isomorphism içindeki resim iki çizge arasında bir izomorfizma gösterir.
 
 ::: figure fig:fol-isomorphism {fig=f2-fol-isomorphism width=0.95}
 $\{E\}$ dili için iki yapı ve aralarında bir $h$ izomorfizması. Soldaki, evreni $\{a, b, c, d\}$ olan $\mathfrak{G}$ çizgesidir; sağdakinin evreni $\{1, 2, 3, 4\}$'tür. $h$ fonksiyonu $a \mapsto 2$, $b \mapsto 3$, $c \mapsto 1$ ve $d \mapsto 4$ eşlemesini yapar; $\mathfrak{G}$'nin her ayrıtı sağda bir ayrıta gider ve sağdaki her ayrıt $\mathfrak{G}$'nin bir ayrıtından gelir.
@@ -78,7 +78,7 @@ $$
 ::: proof
 Önce, $t$ üzerinde tümevarımla, her $t$ terimi için $h(t^{\mathfrak{A}}[s]) = t^{\mathfrak{B}}[h \circ s]$ olur: bir değişken için iki taraf da $h(s(x))$'tir, bir sabit sembolü için madde 1'i, $f(t_1, \dots, t_n)$ için de madde 2'yi ve tümevarım hipotezini kullanın. Şimdi $\varphi$ üzerinde, bütün $s$ atamaları için aynı anda tümevarım kullanın.
 
-$R(t_1, \dots, t_n)$ için madde 3 ve terimlerle ilgili olgu iddiayı verir. $t_1 = t_2$ için: $h$ bire bir olduğundan $t_1^{\mathfrak{A}}[s] = t_2^{\mathfrak{A}}[s]$ ancak ve ancak $h(t_1^{\mathfrak{A}}[s]) = h(t_2^{\mathfrak{A}}[s])$ ise doğrudur, bu da $t_1^{\mathfrak{B}}[h \circ s] = t_2^{\mathfrak{B}}[h \circ s]$ demektir. Bağlaçlar tümevarım hipotezinden çıkar.
+$R(t_1, \dots, t_n)$ için madde 3 ve terimlerle ilgili olgu iddiayı verir. $t_1 = t_2$ için: $h$ birebir olduğundan $t_1^{\mathfrak{A}}[s] = t_2^{\mathfrak{A}}[s]$ ancak ve ancak $h(t_1^{\mathfrak{A}}[s]) = h(t_2^{\mathfrak{A}}[s])$ ise doğrudur, bu da $t_1^{\mathfrak{B}}[h \circ s] = t_2^{\mathfrak{B}}[h \circ s]$ demektir. Bağlaçlar tümevarım hipotezinden çıkar.
 
 $\forall x \, \psi$ için: $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$ olduğuna dikkat edin. Böylece $\mathfrak{A} \models \forall x \, \psi[s]$, her $a \in A$ için $\mathfrak{A} \models \psi[s(x \mid a)]$ demektir; tümevarım hipotezi gereğince bu, her $a \in A$ için $\mathfrak{B} \models \psi[(h \circ s)(x \mid h(a))]$ demektir. $h$ örten olduğundan $a$ bütün $A$ üzerinde değişirken $h(a)$ bütün $B$ üzerinde değişir; bu yüzden bu, her $b \in B$ için $\mathfrak{B} \models \psi[(h \circ s)(x \mid b)]$ demektir, bu da $\mathfrak{B} \models \forall x \, \psi[h \circ s]$'dir. $\exists x \, \psi$ durumu aynıdır.
 :::
@@ -86,7 +86,7 @@ $\forall x \, \psi$ için: $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$ ol
 ::: lean thm:fol-isomorphism-invariance
 :::
 
-İspat, $h$'nin her özelliğini bir yerde kullanır. Bağıntı maddesi bağıntı sembollerini, bire birlik $=$'yi, örtenlik de niceleyicileri halleder. examples/F2/fol içindeki testler teoremi, $\{0, 1, 2, 3\}$'ün bir bire bir örten fonksiyonuyla taşınmış $\mathfrak{A}$ yapısı üzerinde, bir formül listesi ve bütün atamalar için kontrol eder.
+İspat, $h$'nin her özelliğini bir yerde kullanır. Bağıntı maddesi bağıntı sembollerini, birebirlik $=$'yi, örtenlik de niceleyicileri halleder. examples/F2/fol içindeki testler teoremi, $\{0, 1, 2, 3\}$'ün bir birebir örten fonksiyonuyla taşınmış $\mathfrak{A}$ yapısı üzerinde, bir formül listesi ve bütün atamalar için kontrol eder.
 
 Teorem, iki yapının izomorf olmadığını göstermenin ana aracıdır: birinde doğru, ötekinde yanlış olan bir cümle bulun. @fig:fol-zq-orders içindeki resim sıralamalarla iki örnek gösterir.
 
@@ -94,7 +94,7 @@ Teorem, iki yapının izomorf olmadığını göstermenin ana aracıdır: birind
 Cümlelerle birbirinden ayrılan üç sıralama. $(\mathbb{N}, <)$'nin en küçük elemanı vardır, $(\mathbb{Z}, <)$'nin yoktur, bu yüzden $\exists x \, \forall y \, \neg (y < x)$ cümlesi onları ayırır. $(\mathbb{Z}, <)$'de $0$ ile $1$ arasında bir boşluk vardır, $(\mathbb{Q}, <)$'da ise her aralıkta bir nokta vardır, bu yüzden $\delta$ yoğunluk cümlesi onları ayırır.
 :::
 
-Demek ki $(\mathbb{N}, <)$, $(\mathbb{Z}, <)$ ve $(\mathbb{Q}, <)$ izomorf değildir, oysa F1, Bölüm 10 gereğince üç kümenin büyüklüğü aynıdır. Teoremin karşıtı yanlıştır. $(\mathbb{Q}, <)$ ve $(\mathbb{R}, <)$ sıralamaları izomorf değildir, çünkü $\mathbb{Q}$ sayılabilir, $\mathbb{R}$ ise sayılabilir değildir, bu yüzden aralarında hiç bire bir örten fonksiyon yoktur. Yine de, Bölüm 9'un ispatladığı gibi, aynı cümleleri sağlarlar. Birinci mertebeden cümleler izomorf olmayan bazı yapıları ayırt edebilir, ama hepsini değil.
+Demek ki $(\mathbb{N}, <)$, $(\mathbb{Z}, <)$ ve $(\mathbb{Q}, <)$ izomorf değildir, oysa F1, Bölüm 10 gereğince üç kümenin büyüklüğü aynıdır. Teoremin karşıtı yanlıştır. $(\mathbb{Q}, <)$ ve $(\mathbb{R}, <)$ sıralamaları izomorf değildir, çünkü $\mathbb{Q}$ sayılabilir, $\mathbb{R}$ ise sayılabilir değildir, bu yüzden aralarında hiç birebir örten fonksiyon yoktur. Yine de, Bölüm 9'un ispatladığı gibi, aynı cümleleri sağlarlar. Birinci mertebeden cümleler izomorf olmayan bazı yapıları ayırt edebilir, ama hepsini değil.
 
 $n$ eleman üzerinde $\{E\}$ için bir yapı, $2^{n^2}$ bağıntıdan biridir; elemanların bir permütasyonu iki bağıntıdan birini ötekine götürüyorsa bu iki bağıntı izomorf yapılar verir. Her permütasyonu deneyen bir program $n = 1, 2, 3$ için $2$, $10$ ve $104$ sınıf bulur; @exr:fol-relations-three alıştırmasında $104$ elle bulunur.
 

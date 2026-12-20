@@ -93,7 +93,7 @@ $\tau(n)/n^{1/3}$, $n$ içindeki $p^a$'lar üzerinden $(a + 1)/p^{a/3}$ çarpım
 ::: solution exr:arf-even-perfect-digits
 @thm:arf-euclid-euler ve @prop:arf-mersenne-prime-exponent gereğince $n = 2^{p-1}(2^p - 1)$ olur ve $p$ asaldır.
 
-1. $p = 2$ için 6 bulunur. $2^j$'nin son rakamları $2, 4, 8, 6$ olarak döner. $p \equiv 1 \pmod 4$ için $n$, $6 \cdot 1$ gibi biter. $p \equiv 3 \pmod 4$ için $4 \cdot 7 = 28$ gibi biter.
+1. $p = 2$ için 6 bulunur. $2^j$'nin son basamakları $2, 4, 8, 6$ olarak döner. $p \equiv 1 \pmod 4$ için $n$, $6 \cdot 1$ gibi biter. $p \equiv 3 \pmod 4$ için $4 \cdot 7 = 28$ gibi biter.
 2. $p = 3$ için $28 \equiv 1$ olur. $p \geq 5$ için $p \equiv 1$ ya da $5 \pmod 6$ olur ve $2^6 \equiv 1 \pmod 9$ olur. Böylece $n \equiv 1 \cdot 1$ ya da $n \equiv 16 \cdot 31 \equiv 7 \cdot 4 \equiv 1 \pmod 9$ bulunur.
 :::
 

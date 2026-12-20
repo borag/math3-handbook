@@ -83,8 +83,8 @@ Mathlib'de sonlu bir `α` tipinin bir permütasyonu `σ : Equiv.Perm α` ile gö
 :::
 
 ::: exercise exr:ptn-at-most {level=3}
-1. $n$ sayısının tam olarak $k$ parçalı bölüntüleri ile $n - k$ sayısının en çok $k$ parçalı bölüntüleri arasında bir bire bir eşleme verin.
-2. @eq:ptn-parts-series eşitliğini bu bire bir eşlemeden, @thm:conjugate-partition teoreminin 3. maddesinden ve @eq:gf-partitions-at-most eşitliğinden yeniden çıkarın.
+1. $n$ sayısının tam olarak $k$ parçalı bölüntüleri ile $n - k$ sayısının en çok $k$ parçalı bölüntüleri arasında bir birebir eşleme verin.
+2. @eq:ptn-parts-series eşitliğini bu birebir eşlemeden, @thm:conjugate-partition teoreminin 3. maddesinden ve @eq:gf-partitions-at-most eşitliğinden yeniden çıkarın.
 3. $n$ sayısının $k$ farklı parçalı bölüntülerinin sayısının, $n - \binom{k}{2}$ sayısının $k$ parçalı bölüntülerinin sayısına eşit olduğunu ispatlayın.
 :::
 

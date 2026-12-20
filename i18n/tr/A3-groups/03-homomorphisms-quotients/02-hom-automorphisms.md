@@ -18,18 +18,18 @@ Köşeleri 1'den 6'ya numaralanmış düzgün bir altıgen. $s$ yansımasının 
 $G$'den $G$'ye bir izomorfizmaya $G$ grubunun bir **otomorfizma**sı (automorphism) denir. $G$'nin otomorfizmaları bileşke altında bir grup oluşturur ve bu grup $\operatorname{Aut}(G)$ ile gösterilir.
 :::
 
-İki otomorfizmanın bileşkesi, @prop:hom-basic gereğince bire bir örten bir homomorfizmadır ve bir otomorfizmanın ters dönüşümü de yine bir homomorfizmadır. Dönüşümlerin bileşkesi birleşmelidir ve birim dönüşüm birim elemandır. Demek ki $\operatorname{Aut}(G)$ bir gruptur.
+İki otomorfizmanın bileşkesi, @prop:hom-basic gereğince birebir örten bir homomorfizmadır ve bir otomorfizmanın ters dönüşümü de yine bir homomorfizmadır. Dönüşümlerin bileşkesi birleşmelidir ve birim dönüşüm birim elemandır. Demek ki $\operatorname{Aut}(G)$ bir gruptur.
 
 Otomorfizma, elemanların Cayley tablosunu koruyan bir yeniden adlandırmasıdır. @prop:hom-basic önermesinin 3. maddesi otomorfizmaya ve tersine uygulanırsa, otomorfizma her elemanı aynı mertebeden bir elemana gönderir. Otomorfizma, üreteçler üzerindeki değerleriyle belirlenir, çünkü üreteçlerdeki bir kelimeyi, görüntülerindeki aynı kelimeye gönderir.
 
 ::: example ex:hom-automorphisms (Otomorfizma grupları)
 1. $\mathbb{Z}$'nin bir otomorfizması $1$ üretecini bir üretece, yani $1$'e ya da $-1$'e gönderir. $x \mapsto x$ ve $x \mapsto -x$ dönüşümlerinin ikisi de otomorfizmadır, bu yüzden $\operatorname{Aut}(\mathbb{Z})$'nin iki elemanı vardır.
 2. [[klein-four-group|Klein dörtlü grubu]] $V_4 = \{e, a, b, c\}$ içinde (@def:grp-klein-four) $\{a, b, c\}$'nin iki farklı elemanının çarpımı üçüncüsüdür. Bu yüzden $e$'yi sabit tutan $a$, $b$, $c$ permütasyonlarının her biri tabloyu korur ve $\operatorname{Aut}(V_4)$, $S_3$'ün bir kopyasıdır.
-3. $\mathbb{Z}/n$ içindeki $k$ için $\mu_k(a) = ka$ dönüşümü, $\mathbb{Z}/n$'den kendisine bir homomorfizmadır. Bu dönüşüm, ancak ve ancak $k$ bir birim ise otomorfizmadır. $n = 5$ için dört otomorfizma $\mu_1, \mu_2, \mu_3, \mu_4$'tür.
+3. $\mathbb{Z}/n$ içindeki $k$ için $\mu_k(a) = ka$ dönüşümü, $\mathbb{Z}/n$'den kendisine bir homomorfizmadır. Bu dönüşüm, ancak ve ancak $k$ tersinir bir eleman ise otomorfizmadır. $n = 5$ için dört otomorfizma $\mu_1, \mu_2, \mu_3, \mu_4$'tür.
 :::
 
 ::: proposition prop:hom-aut-cyclic (Devirli bir grubun otomorfizmaları)
-$k \mapsto \mu_k$ dönüşümü, $U(n)$ birimler grubundan (@def:grp-units-mod-n) $\operatorname{Aut}(\mathbb{Z}/n)$'ye bir izomorfizmadır.
+$k \mapsto \mu_k$ dönüşümü, $U(n)$ tersinir elemanlar grubundan (@def:grp-units-mod-n) $\operatorname{Aut}(\mathbb{Z}/n)$'ye bir izomorfizmadır.
 :::
 
 İspat @exr:hom-aut-cyclic-proof alıştırmasındadır. İspat iki olguyu kullanır: bir $\varphi$ otomorfizması $k = \varphi(1)$ ile belirlenir ve $\varphi(1)$ bir üreteç olmalıdır. @cor:cos-generators gereğince bu, $\gcd(k, n) = 1$ demektir. Demek ki $\operatorname{Aut}(\mathbb{Z}/n)$'nin $\varphi(n)$ elemanı vardır. Burada bu $\varphi$, Euler fonksiyonudur.
@@ -40,7 +40,7 @@ $k \mapsto \mu_k$ dönüşümü, $U(n)$ birimler grubundan (@def:grp-units-mod-n
 $g$, bir $G$ grubunun bir elemanı olsun. $g$ ile **eşleme** (conjugation), $c_g : G \to G$, $c_g(x) = gxg^{-1}$ dönüşümüdür. $G$ içindeki bir $g$ için $y = gxg^{-1}$ ise $x$ ve $y$ elemanlarına **eşlenik** (conjugate) denir.
 :::
 
-$g$ ile eşleme bir homomorfizmadır: $c_g(x)c_g(y) = gxg^{-1}gyg^{-1} = gxyg^{-1} = c_g(xy)$. Bu dönüşüm bire bir örtendir ve tersi $c_{g^{-1}}$'dir. Yani $c_g$ bir otomorfizmadır. Ayrıca
+$g$ ile eşleme bir homomorfizmadır: $c_g(x)c_g(y) = gxg^{-1}gyg^{-1} = gxyg^{-1} = c_g(xy)$. Bu dönüşüm birebir örtendir ve tersi $c_{g^{-1}}$'dir. Yani $c_g$ bir otomorfizmadır. Ayrıca
 $$ c_g(c_h(x)) = g(hxh^{-1})g^{-1} = (gh)x(gh)^{-1} = c_{gh}(x) . $$
 Demek ki $g \mapsto c_g$ dönüşümü $G$'den $\operatorname{Aut}(G)$'ye bir homomorfizmadır. $c_g$ biçimindeki bir otomorfizmaya **iç otomorfizma** (inner automorphism) denir ve iç otomorfizmalar, $g \mapsto c_g$ dönüşümünün görüntüsü olan $\operatorname{Inn}(G)$ alt grubunu oluşturur.
 

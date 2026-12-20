@@ -88,7 +88,7 @@ $n \geq 5$ için $S_n$'nin normal alt grupları yalnızca $\{e\}$, $A_n$ ve $S_n
 ::: proof
 $N$, $S_n$ içinde normal olsun. O zaman $N \cap A_n$, $A_n$ içinde normaldir, dolayısıyla $\{e\}$ ya da $A_n$'dir. $N \cap A_n = A_n$ ise $A_n \subseteq N$ olur ve $A_n$'in indeksi 2 olduğu için $N = A_n$ ya da $N = S_n$ olur.
 
-$N \cap A_n = \{e\}$ ise işaret $N$ üzerinde bire birdir, dolayısıyla $|N| \leq 2$ olur. $N = \{e, t\}$ olsun. O zaman $t$'nin sınıfı $\{t\}$'dir, yani $t$, $S_n$'nin merkezindedir. Ama $n \geq 3$ için $S_n$'nin merkezi aşikârdır. $\sigma \neq e$ ise $b = \sigma(a) \neq a$ olacak biçimde bir $a$ ve $a, b$'den farklı üçüncü bir $c$ noktası seçin. O zaman @eq:alt-relabel uyarınca $(b\ c)\sigma(b\ c)^{-1}$, $a$'yı $c$'ye gönderir, yani $\sigma$ değildir. Demek ki $N = \{e\}$.
+$N \cap A_n = \{e\}$ ise işaret $N$ üzerinde birebirdir, dolayısıyla $|N| \leq 2$ olur. $N = \{e, t\}$ olsun. O zaman $t$'nin sınıfı $\{t\}$'dir, yani $t$, $S_n$'nin merkezindedir. Ama $n \geq 3$ için $S_n$'nin merkezi aşikârdır. $\sigma \neq e$ ise $b = \sigma(a) \neq a$ olacak biçimde bir $a$ ve $a, b$'den farklı üçüncü bir $c$ noktası seçin. O zaman @eq:alt-relabel uyarınca $(b\ c)\sigma(b\ c)^{-1}$, $a$'yı $c$'ye gönderir, yani $\sigma$ değildir. Demek ki $N = \{e\}$.
 :::
 
 ::: check chk:alt-simplicity

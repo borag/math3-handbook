@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemde bir eğri boyunca bir vektör alanına, sabit olduğunda, yani türevi sıfır olduğunda paralel denir. Bir yüzeyde ise teğet alan, eğri boyunca teğet düzlemler birbirine uymadıkça uzayda sabit olamaz. Bir teğet alanın türevinin normal doğrultusunda bir parçası ve bir teğet parçası vardır. Normal parça yüzeyin uzayda bükülmesinden gelir. Yüzeydeki bir böcek yalnızca teğet parçayı görür. Bu parçanın içsel olduğunu gösteriyoruz ve bir teğet alanın ne zaman dönmediğini söylemek için onu kullanıyoruz.
+Düzlemde bir eğri boyunca bir vektör alanına, sabit olduğunda, yani türevi sıfır olduğunda paralel denir. Bir yüzeyde ise teğet alan, eğri boyunca teğet düzlemler birbirine uymadıkça uzayda sabit olamaz. Bir teğet alanın türevinin normal yönünde bir parçası ve bir teğet parçası vardır. Normal parça yüzeyin uzayda bükülmesinden gelir. Yüzeydeki bir böcek yalnızca teğet parçayı görür. Bu parçanın içsel olduğunu gösteriyoruz ve bir teğet alanın ne zaman dönmediğini söylemek için onu kullanıyoruz.
 
 Bu bölümde $S$ bir regüler yüzeydir ve parçalı pürüzsüz olduğunu söylemedikçe bütün eğriler ve alanlar pürüzsüzdür. Bir $\boldsymbol{\alpha} \colon I \to S$ eğrisi için, $\boldsymbol{\alpha}$ boyunca bir teğet alan, her $t$ için $\mathbf{w}(t) \in T_{\boldsymbol{\alpha}(t)}S$ olan pürüzsüz bir $\mathbf{w} \colon I \to \mathbb{R}^3$ dönüşümüdür. $\boldsymbol{\alpha}'$ hız vektörü bir örnektir.
 
@@ -58,7 +58,7 @@ $T_{\boldsymbol{\alpha}(t)}S$ üzerine izdüşüm doğrusaldır, bu yüzden ilk 
 $\boldsymbol{\alpha}$ boyunca bir $\mathbf{w}$ teğet alanı için her $t$'de $D\mathbf{w}/dt = \mathbf{0}$ ise $\mathbf{w}$'ye **paralel alan** (parallel field) denir; kısaca $\mathbf{w}$ paraleldir de deriz.
 :::
 
-Paralel bir alan yalnızca normal doğrultuda değişir, bu yüzden yüzeydeki bir böcek onu sabit görür. Bir düzlemde paralel alanlar sabit alanlardır. Kürenin ekvatorunun hız vektörü ekvator boyunca paraleldir. @eq:geo-covariant-chart gereğince, $\mathbf{w} = a\,\mathbf{x}_u + b\,\mathbf{x}_v$ alanı ancak ve ancak şu eşitlikler sağlanıyorsa paraleldir:
+Paralel bir alan yalnızca normal yönde değişir, bu yüzden yüzeydeki bir böcek onu sabit görür. Bir düzlemde paralel alanlar sabit alanlardır. Kürenin ekvatorunun hız vektörü ekvator boyunca paraleldir. @eq:geo-covariant-chart gereğince, $\mathbf{w} = a\,\mathbf{x}_u + b\,\mathbf{x}_v$ alanı ancak ve ancak şu eşitlikler sağlanıyorsa paraleldir:
 $$ \begin{aligned} a' &= -\Gamma^1_{11}\,a u' - \Gamma^1_{12}\,(a v' + b u') - \Gamma^1_{22}\,b v' , \\ b' &= -\Gamma^2_{11}\,a u' - \Gamma^2_{12}\,(a v' + b u') - \Gamma^2_{22}\,b v' . \end{aligned} $$ {#eq:geo-transport-system}
 Verilen bir eğri için bu, katsayıları $t$'nin pürüzsüz fonksiyonları olan, $(a, b)$ için bir doğrusal sistemdir.
 
@@ -79,7 +79,7 @@ $P_{\boldsymbol{\alpha}}$ paralel taşıması, $T_{\mathbf{p}}S$'den $T_{\mathbf
 :::
 
 ::: proof
-$\mathbf{v}$ ve $\mathbf{w}$ paralelse, @eq:geo-covariant-rules gereğince her $c$ sayısı için $c\mathbf{v} + \mathbf{w}$ de paraleldir. Teklikten dolayı bu, başlangıç değeri $c\mathbf{v}_0 + \mathbf{w}_0$ olan paralel alandır, yani $P_{\boldsymbol{\alpha}}$ doğrusaldır. @eq:geo-covariant-rules içindeki üçüncü kurala göre $\langle \mathbf{v}, \mathbf{w} \rangle' = 0$ olur, bu yüzden $\langle \mathbf{v}(t_1), \mathbf{w}(t_1) \rangle = \langle \mathbf{v}_0, \mathbf{w}_0 \rangle$ çıkar. İç çarpımları koruyan doğrusal bir dönüşüm bire birdir ve $T_{\mathbf{p}}S$ ile $T_{\mathbf{q}}S$ aynı boyuta sahiptir, bu yüzden $P_{\boldsymbol{\alpha}}$ örtendir.
+$\mathbf{v}$ ve $\mathbf{w}$ paralelse, @eq:geo-covariant-rules gereğince her $c$ sayısı için $c\mathbf{v} + \mathbf{w}$ de paraleldir. Teklikten dolayı bu, başlangıç değeri $c\mathbf{v}_0 + \mathbf{w}_0$ olan paralel alandır, yani $P_{\boldsymbol{\alpha}}$ doğrusaldır. @eq:geo-covariant-rules içindeki üçüncü kurala göre $\langle \mathbf{v}, \mathbf{w} \rangle' = 0$ olur, bu yüzden $\langle \mathbf{v}(t_1), \mathbf{w}(t_1) \rangle = \langle \mathbf{v}_0, \mathbf{w}_0 \rangle$ çıkar. İç çarpımları koruyan doğrusal bir dönüşüm birebirdir ve $T_{\mathbf{p}}S$ ile $T_{\mathbf{q}}S$ aynı boyuta sahiptir, bu yüzden $P_{\boldsymbol{\alpha}}$ örtendir.
 :::
 
 Yani paralel bir alan uzunluğunu korur ve iki paralel alan arasındaki açı da korunur. Bir düzlemde $\mathbf{p}$'den $\mathbf{q}$'ya giden her eğri boyunca taşıma birim dönüşümdür. Eğri bir yüzeyde taşıma eğriye bağlıdır ve kapalı bir eğri boyunca taşıma bir vektörü döndürebilir.
@@ -100,7 +100,7 @@ Açıyı bir koni açıklar. $C$, küreye çember boyunca değen koni olsun ve t
 Solda: birim kürenin bir vektörünün $v_0 = 0.6$ enlem çemberi boyunca paralel taşımayla taşınması, on iki noktada çizilmiş, ve küreye çember boyunca değen koni. Sondaki vektör baştakinden $2\pi\sin v_0$ açısı kadar farklıdır. Sağda: yarıçapı $\cot v_0$ ve açısı $2\pi\sin v_0$ olan bir dilim olarak düzleştirilmiş koni; paralel alan bunun üzerinde sabittir. Bilgisayar @eq:geo-transport-system sistemini @alg:geo-transport içindeki Runge-Kutta yöntemiyle çözdü ve @eq:geo-latitude-rotation eşitliğini $10^{-9}$ hassasiyetle kontrol etti.
 :::
 
-Çemberin üstündeki küre kalotunun alanı $2\pi(1 - \sin v_0)$'dır. $2\pi$'nin bir katına kadar, taşımanın $-2\pi\sin v_0$ açısı bu alana eşittir; bu alan, $K = 1$'in kalot üzerindeki integralidir. Bu bir rastlantı değildir. Bölüm 9, küçük bir bölgenin sınırı boyunca taşımanın bir vektörü döndürdüğü açının, $K$'nin bölge üzerindeki integrali olduğunu ispatlar.
+Çemberin üstündeki küre kalotunun alanı $2\pi(1 - \sin v_0)$'dır. $2\pi$'nin bir katı farkıyla, taşımanın $-2\pi\sin v_0$ açısı bu alana eşittir; bu alan, $K = 1$'in kalot üzerindeki integralidir. Bu bir rastlantı değildir. Bölüm 9, küçük bir bölgenin sınırı boyunca taşımanın bir vektörü döndürdüğü açının, $K$'nin bölge üzerindeki integrali olduğunu ispatlar.
 
 ::: check chk:geo-covariant
 1. $\mathbf{w}$, $xy$ düzleminde bir eğri boyunca bir teğet alan olsun. $D\mathbf{w}/dt = \mathbf{w}'$ olduğunu gösterin.

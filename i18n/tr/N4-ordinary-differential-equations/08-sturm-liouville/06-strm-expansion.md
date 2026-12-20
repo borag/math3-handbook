@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$n$ boyutlu bir simetrik matrisin özvektörlerden oluşan bir ortonormal tabanı vardır ve her vektör, bu tabanın doğrultularındaki bileşenlerinin toplamıdır. Düzgün bir Sturm-Liouville probleminde normalleştirilmiş $\varphi_1, \varphi_2, \dots$ özfonksiyonları, $\langle \cdot , \cdot \rangle_w$ için sonsuz bir ortonormal küme oluşturur. Bu kısım, bu kümenin tam olduğunu ispatlar: her sürekli fonksiyon, $\langle f, \varphi_k \rangle_w \varphi_k$ bileşenlerinin toplamıdır. Bu toplam ortalamada geçerlidir, $f$ yeterince pürüzsüzse düzgün olarak da geçerlidir. Araç, Bölüm 7'deki Green fonksiyonudur. Bu fonksiyon diferansiyel operatörü kompakt bir integral operatörüne dönüştürür. Bu kısımdaki bütün fonksiyonlar gerçek değerlidir.
+$n$ boyutlu bir simetrik matrisin özvektörlerden oluşan bir ortonormal tabanı vardır ve her vektör, bu tabanın yönlerindeki bileşenlerinin toplamıdır. Düzgün bir Sturm-Liouville probleminde normalleştirilmiş $\varphi_1, \varphi_2, \dots$ özfonksiyonları, $\langle \cdot , \cdot \rangle_w$ için sonsuz bir ortonormal küme oluşturur. Bu kısım, bu kümenin tam olduğunu ispatlar: her sürekli fonksiyon, $\langle f, \varphi_k \rangle_w \varphi_k$ bileşenlerinin toplamıdır. Bu toplam ortalamada geçerlidir, $f$ yeterince pürüzsüzse düzgün olarak da geçerlidir. Araç, Bölüm 7'deki Green fonksiyonudur. Bu fonksiyon diferansiyel operatörü kompakt bir integral operatörüne dönüştürür. Bu kısımdaki bütün fonksiyonlar gerçek değerlidir.
 
 ## Green operatörü
 

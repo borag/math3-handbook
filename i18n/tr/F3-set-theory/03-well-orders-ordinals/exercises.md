@@ -95,7 +95,7 @@ Bir doğrusal sıralamada iki eleman arasında üçüncü bir eleman varsa sıra
 :::
 
 ::: exercise exr:wo-real-countable {level=3}
-$W \subseteq \mathbb{R}$, $\mathbb{R}$'nin olağan sıralamasıyla iyi sıralanmış olsun. $W$'nin en büyük eleman olmayan her $x$ elemanı için $x'$, onun $W$ içindeki hemen sonraki elemanı olsun (@prop:wo-basic-facts). Seçim gerektirmeyen bir kuralla $x < q_x < x'$ olan bir $q_x$ rasyonel sayısı seçin. $x \mapsto q_x$ dönüşümünün bire bir olduğunu gösterin ve $W$'nin sayılabilir olduğu sonucuna varın. $\omega_1$'in $\mathbb{R}$'nin hiçbir alt kümesinin tipi olmadığını çıkarın.
+$W \subseteq \mathbb{R}$, $\mathbb{R}$'nin olağan sıralamasıyla iyi sıralanmış olsun. $W$'nin en büyük eleman olmayan her $x$ elemanı için $x'$, onun $W$ içindeki hemen sonraki elemanı olsun (@prop:wo-basic-facts). Seçim gerektirmeyen bir kuralla $x < q_x < x'$ olan bir $q_x$ rasyonel sayısı seçin. $x \mapsto q_x$ dönüşümünün birebir olduğunu gösterin ve $W$'nin sayılabilir olduğu sonucuna varın. $\omega_1$'in $\mathbb{R}$'nin hiçbir alt kümesinin tipi olmadığını çıkarın.
 :::
 
 ::: exercise exr:wo-order-preserving-type {level=3}

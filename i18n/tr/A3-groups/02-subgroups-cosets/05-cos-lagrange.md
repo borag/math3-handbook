@@ -46,11 +46,11 @@ Mertebesi $p$ asal sayısı olan bir $G$ grubu devirlidir ve $e$ dışındaki he
 $g \neq e$ olsun. $\langle g \rangle$ alt grubunun mertebesi $p$'yi böler ve 1 değildir, yani $p$'dir ve $\langle g \rangle = G$ olur. Mertebesi $p$ olan bir devirli grup, @sec:cos-cyclic kısmına göre $\mathbb{Z}/p$ ile izomorftur.
 :::
 
-Demek ki izomorfizmaya kadar mertebesi 2, 3, 5 ve 7 olan birer grup vardır. Cayley'nin bulduğu mertebesi 4 olan iki grup ve mertebesi 6 olan iki grupla birlikte (@exr:grp-cayley-1854) bu, mertebesi 8'den küçük bütün grupları sıralar. Bölüm 12, mertebe 15'e kadar devam eder.
+Demek ki izomorfizma farkıyla mertebesi 2, 3, 5 ve 7 olan birer grup vardır. Cayley'nin bulduğu mertebesi 4 olan iki grup ve mertebesi 6 olan iki grupla birlikte (@exr:grp-cayley-1854) bu, mertebesi 8'den küçük bütün grupları sıralar. Bölüm 12, mertebe 15'e kadar devam eder.
 
 ## Fermat ve Euler
 
-$n$ modülündeki birimler, mertebesi $\varphi(n)$ olan $U(n)$ grubunu oluşturur. Bu grupta Lagrange teoremi, F1'deki Euler teoremidir (@prop:euler-theorem).
+$n$ modülündeki tersinir elemanlar, mertebesi $\varphi(n)$ olan $U(n)$ grubunu oluşturur. Bu grupta Lagrange teoremi, F1'deki Euler teoremidir (@prop:euler-theorem).
 
 ::: corollary cor:cos-euler (Euler teoremi)
 $\gcd(a, n) = 1$ ise $a^{\varphi(n)} \equiv 1 \pmod{n}$ olur. Özellikle $p$, $a$'yı bölmeyen bir asal sayı ise $a^{p-1} \equiv 1 \pmod{p}$ olur.
@@ -60,7 +60,7 @@ $\gcd(a, n) = 1$ ise $a^{\varphi(n)} \equiv 1 \pmod{n}$ olur. Özellikle $p$, $a
 $a$'nın sınıfı, mertebesi $\varphi(n)$ olan $U(n)$ grubundadır. @cor:cos-order-divides gereğince bu sınıfın $\varphi(n)$. kuvveti birim sınıf olan $1$'dir. Bir $p$ asalı için $\varphi(p) = p - 1$ olur ve bu, Fermat'nın küçük teoremini verir (@thm:fermat-little).
 :::
 
-F1 bu teoremleri, bütün birimlerin çarpımını iki yoldan açarak ispatlamıştı. Grup ispatı bu hesabı yan kümelere bölüntünün içinde gizler. $a$'nın $n$ modülündeki mertebesi, yani $a^k \equiv 1$ olan en küçük $k \ge 1$, $\varphi(n)$'yi böler. Örneğin $2$'nin 11 modülündeki mertebesi $10$'dur ve bu, $\varphi(11) = 10$'un bir bölenidir. $3$'ün mertebesi $5$'tir, çünkü $3^5 = 243 = 22 \cdot 11 + 1$.
+F1 bu teoremleri, bütün tersinir elemanların çarpımını iki yoldan açarak ispatlamıştı. Grup ispatı bu hesabı yan kümelere bölüntünün içinde gizler. $a$'nın $n$ modülündeki mertebesi, yani $a^k \equiv 1$ olan en küçük $k \ge 1$, $\varphi(n)$'yi böler. Örneğin $2$'nin 11 modülündeki mertebesi $10$'dur ve bu, $\varphi(11) = 10$'un bir bölenidir. $3$'ün mertebesi $5$'tir, çünkü $3^5 = 243 = 22 \cdot 11 + 1$.
 
 ::: check chk:cos-lagrange
 1. Mertebesi 20 olan bir grubun mertebesi 8 olan bir elemanı olabilir mi? Mertebesi 10 olan bir alt grubu olabilir mi?

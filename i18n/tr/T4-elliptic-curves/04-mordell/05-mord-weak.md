@@ -59,7 +59,7 @@ değerine eşittir. $O$, $T$ ve $y = 0$ olan noktalar iki tarafta da $O$ noktas�
 $\phi$ dönüşümü $E$ eğrisinin *2-izojenisidir* ve $\psi$ onun dualidir. Bölüm 5 rankları bunlarla hesaplar, Bölüm 9 ise onları izojenilerin genel teorisine yerleştirir (@fig:mord-isogeny).
 
 ::: figure fig:mord-isogeny {fig=t4-mord-isogeny width=0.95}
-Gerçel noktalar üzerinde $E : y^2 = x^3 - x$ eğrisinden $\bar{E} : y^2 = x^3 + 4x$ eğrisine 2-izojeni $\phi$ ve geri dönen duali $\psi$. $P = (2, \sqrt{6})$ noktası $\phi(P) = (\tfrac32, \tfrac54\sqrt{6})$ noktasına gider ve $\psi$ onu $x = \tfrac{25}{24}$ olan $2P$ noktasına getirir. $\phi$ dönüşümü $T = (0, 0)$ noktasını $\bar{O}$ noktasına, $\psi$ ise $\bar{T}$ noktasını $O$ noktasına gönderir.
+Gerçek noktalar üzerinde $E : y^2 = x^3 - x$ eğrisinden $\bar{E} : y^2 = x^3 + 4x$ eğrisine 2-izojeni $\phi$ ve geri dönen duali $\psi$. $P = (2, \sqrt{6})$ noktası $\phi(P) = (\tfrac32, \tfrac54\sqrt{6})$ noktasına gider ve $\psi$ onu $x = \tfrac{25}{24}$ olan $2P$ noktasına getirir. $\phi$ dönüşümü $T = (0, 0)$ noktasını $\bar{O}$ noktasına, $\psi$ ise $\bar{T}$ noktasını $O$ noktasına gönderir.
 :::
 
 ## Kare sınıflarına dönüşüm

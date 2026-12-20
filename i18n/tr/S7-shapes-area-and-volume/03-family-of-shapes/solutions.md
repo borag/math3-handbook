@@ -97,9 +97,9 @@ Bir plan: önce “Dik açısı var mı?” diye sorun. Evetse “Bütün kenarl
 :::
 
 ::: hint exr:shp-kite-angles
-Deltoiti A'dan C'ye giden doğru boyunca katlayın.
+Deltoidi A'dan C'ye giden doğru boyunca katlayın.
 :::
 
 ::: solution exr:shp-kite-angles
-AC doğru parçasını çizin. ABC ve ADC üçgenleri AC kenarını paylaşır, AB, AD'ye eşittir ve CB, CD'ye eşittir. Deltoiti AC boyunca katlayın. İki üçgenin üç kenarı da aynı olduğu için AB kenarı AD boyunca, CB kenarı da CD boyunca yatar. Böylece B, D'nin üzerine düşer ve B'deki açı D'deki açının üzerine oturur. Yani iki açı eşittir.
+AC doğru parçasını çizin. ABC ve ADC üçgenleri AC kenarını paylaşır, AB, AD'ye eşittir ve CB, CD'ye eşittir. Deltoidi AC boyunca katlayın. İki üçgenin üç kenarı da aynı olduğu için AB kenarı AD boyunca, CB kenarı da CD boyunca yatar. Böylece B, D'nin üzerine düşer ve B'deki açı D'deki açının üzerine oturur. Yani iki açı eşittir.
 :::

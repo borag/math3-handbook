@@ -126,7 +126,7 @@ $$ \big( -\tfrac12E_{vv} + F_{uv} - \tfrac12G_{uu} \big)D - \tfrac12E_u\big( (F_
 İkinci determinant $-\frac14E_v^2G + \frac12FE_vG_u - \frac14EG_u^2$'dir. Farkın dört katı şudur:
 $$ -2D(E_{vv} - 2F_{uv} + G_{uu}) + E(E_vG_v - 2F_uG_v + G_u^2) + G(E_uG_u - 2E_uF_v + E_v^2) + F(E_uG_v - E_vG_u - 2E_vF_v + 4F_uF_v - 2F_uG_u) . $$
 $p = u$ ve $q = v$ ile bu, terim terim Gauss formülünün sağ tarafıdır.
-3. $\boldsymbol{\varphi}$, bir $\mathbf{x}$ haritasında $R = \mathbf{x}(Q)$ bölgesi üzerinde bire bir olan bir yerel izometri olsun. O zaman $\boldsymbol{\varphi}(R) = (\boldsymbol{\varphi} \circ \mathbf{x})(Q)$ olur ve $\boldsymbol{\varphi} \circ \mathbf{x}$ haritası aynı $E$, $F$, $G$ değerlerine sahiptir. @eq:egr-keeps-k gereğince aynı $K(u, v)$ fonksiyonuna da sahiptir. Dolayısıyla $\iint_R K\,dA$ ve $\iint_{\boldsymbol{\varphi}(R)} \bar K\,dA$ aynı $\iint_Q K\sqrt{EG - F^2}\,du\,dv$ integralidir.
+3. $\boldsymbol{\varphi}$, bir $\mathbf{x}$ haritasında $R = \mathbf{x}(Q)$ bölgesi üzerinde birebir olan bir yerel izometri olsun. O zaman $\boldsymbol{\varphi}(R) = (\boldsymbol{\varphi} \circ \mathbf{x})(Q)$ olur ve $\boldsymbol{\varphi} \circ \mathbf{x}$ haritası aynı $E$, $F$, $G$ değerlerine sahiptir. @eq:egr-keeps-k gereğince aynı $K(u, v)$ fonksiyonuna da sahiptir. Dolayısıyla $\iint_R K\,dA$ ve $\iint_{\boldsymbol{\varphi}(R)} \bar K\,dA$ aynı $\iint_Q K\sqrt{EG - F^2}\,du\,dv$ integralidir.
 :::
 
 ::: solution exr:egr-brioschi1852
@@ -160,7 +160,7 @@ Bu, ekseni $\mathbf{m} + v\mathbf{b}$ olan, yarıçapı $1/\lvert c \rvert$ olan
 | $0.1$ | $3.00 \cdot 10^{-4}$ | $3.00 \cdot 10^{-6}$ | $3.00 \cdot 10^{-6}$ |
 | $0.01$ | $3.13 \cdot 10^{-2}$ | $3.00 \cdot 10^{-4}$ | $3.00 \cdot 10^{-6}$ |
 
-Bunlar $3(h/v)^2$ ile uyuşur. $(u, v) \mapsto (cu, cv)$ dönüşümü $E$ ve $G$'yi $1/c^2$ ile çarpar ve metriğin biçimini korur. $(0, cv)$ noktasında $ch$ adımlı dokuz örnek, $(0, v)$ noktasında $h$ adımlı örneklerin $c^2$'ye bölünmüş hâlidir ve `BrioschiK` formülü ikisi için de, yuvarlamaya kadar, aynı sayıyı verir. Yani hata yalnızca $h/v$'ye bağlıdır. $v = 0$ kenarının yakınında adım $v$ ile birlikte küçülmelidir.
+Bunlar $3(h/v)^2$ ile uyuşur. $(u, v) \mapsto (cu, cv)$ dönüşümü $E$ ve $G$'yi $1/c^2$ ile çarpar ve metriğin biçimini korur. $(0, cv)$ noktasında $ch$ adımlı dokuz örnek, $(0, v)$ noktasında $h$ adımlı örneklerin $c^2$'ye bölünmüş hâlidir ve `BrioschiK` formülü ikisi için de, yuvarlama farkıyla, aynı sayıyı verir. Yani hata yalnızca $h/v$'ye bağlıdır. $v = 0$ kenarının yakınında adım $v$ ile birlikte küçülmelidir.
 
 2. Tam değer $K = 0.2633693$'tür. Hatalar şöyledir:
 

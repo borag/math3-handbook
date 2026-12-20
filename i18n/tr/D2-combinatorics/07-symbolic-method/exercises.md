@@ -64,7 +64,7 @@ $p$ bir asal sayı ve $q \ge 1$ olsun.
 :::
 
 ::: exercise exr:smb-cyclic-compositions {level=2 compute=true}
-Bir tam sayının devirli bileşimi, parçalarının dönmesine göre belirlenen bir bileşimdir, öyle ki $2 + 1 + 1$, $1 + 2 + 1$ ve $1 + 1 + 2$ aynıdır.
+Bir tam sayının devirli bileşimi, parçalarının dönmesi farkıyla belirlenen bir bileşimdir, öyle ki $2 + 1 + 1$, $1 + 2 + 1$ ve $1 + 1 + 2$ aynıdır.
 
 1. $n \ge 1$ için devirli bileşimlerin sayısının $\frac{1}{n} \sum_{d \mid n} \varphi(d) \bigl( 2^{n/d} - 1 \bigr)$ olduğunu gösterin.
 2. 4 ve 5'in devirli bileşimlerini listeleyin ve $n \le 10$ için sayıyı hesaplayın.

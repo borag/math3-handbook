@@ -10,10 +10,10 @@ reviewed_by: ""
 
 ## Yineleme
 
-$U \ne \mathbb{C}$ basit bağlantılı olsun ve $a \in U$ olsun. $F_0(a) = 0$ olan bire bir bir $F_0 \colon U \to \mathbb{D}$ dönüşümüyle başlayın, örneğin @prop:rmt-nonempty içindeki dönüşümle. Sınırlı bir bölge için bir öteleme ve bir ölçekleme yeter: $F_0(z) = (z - a)/\rho$ ve $\rho > \sup_{z \in U} |z - a|$. Her adım, $U_n = F_n(U) \subseteq \mathbb{D}$ bölgesini, $0$'dan bakıldığında daha “yuvarlak” olan bir $U_{n+1}$ bölgesiyle değiştirir.
+$U \ne \mathbb{C}$ basit bağlantılı olsun ve $a \in U$ olsun. $F_0(a) = 0$ olan birebir bir $F_0 \colon U \to \mathbb{D}$ dönüşümüyle başlayın, örneğin @prop:rmt-nonempty içindeki dönüşümle. Sınırlı bir bölge için bir öteleme ve bir ölçekleme yeter: $F_0(z) = (z - a)/\rho$ ve $\rho > \sup_{z \in U} |z - a|$. Her adım, $U_n = F_n(U) \subseteq \mathbb{D}$ bölgesini, $0$'dan bakıldığında daha “yuvarlak” olan bir $U_{n+1}$ bölgesiyle değiştirir.
 
 ::: algorithm alg:rmt-koebe (Koebe yinelemesi)
-1. girdi: $F_0(a) = 0$ olan bire bir bir $F_0 \colon U \to \mathbb{D}$ dönüşümü ve bir $N$ adım sayısı
+1. girdi: $F_0(a) = 0$ olan birebir bir $F_0 \colon U \to \mathbb{D}$ dönüşümü ve bir $N$ adım sayısı
 2. $n = 0, 1, \dots, N - 1$ için:
 3. | $U_n = F_n(U)$ olsun, $r_n$ de $0$'dan $\mathbb{D} \setminus U_n$ kümesine uzaklık ve $c_n \notin U_n$, $|c_n| = r_n$ olan bir nokta olsun
 4. | $s_n$, $U_n$ üzerinde $\varphi_{c_n}$ dönüşümünün bir karekökü olsun ve $w_n = s_n(0)$ olsun
@@ -21,10 +21,10 @@ $U \ne \mathbb{C}$ basit bağlantılı olsun ve $a \in U$ olsun. $F_0(a) = 0$ ol
 6. $F_N$, $r_N$ ve $|F_N'(a)|$ değerlerini döndürün
 :::
 
-$c_n$ noktası vardır, çünkü $\mathbb{D} \setminus U_n$ kümesi $\mathbb{D}$ içinde kapalıdır ve boş değildir ($U_n = \mathbb{D}$ ise dururuz). $s_n$ karekökü @prop:rmt-square-root gereğince vardır: $\varphi_{c_n}$ dönüşümü $U_n$ üzerinde bire birdir ve orada sıfırı yoktur, çünkü tek sıfırı olan $c_n$ noktası $U_n$ içinde değildir.
+$c_n$ noktası vardır, çünkü $\mathbb{D} \setminus U_n$ kümesi $\mathbb{D}$ içinde kapalıdır ve boş değildir ($U_n = \mathbb{D}$ ise dururuz). $s_n$ karekökü @prop:rmt-square-root gereğince vardır: $\varphi_{c_n}$ dönüşümü $U_n$ üzerinde birebirdir ve orada sıfırı yoktur, çünkü tek sıfırı olan $c_n$ noktası $U_n$ içinde değildir.
 
 ::: lemma lem:rmt-koebe-step (Bir adım)
-$T_n = \varphi_{w_n} \circ s_n$ adım dönüşümü $U_n$ üzerinde bire birdir, $U_n$'yi $\mathbb{D}$ içine gönderir, $0$'ı sabit tutar ve şu eşitlik sağlanır:
+$T_n = \varphi_{w_n} \circ s_n$ adım dönüşümü $U_n$ üzerinde birebirdir, $U_n$'yi $\mathbb{D}$ içine gönderir, $0$'ı sabit tutar ve şu eşitlik sağlanır:
 $$ |T_n'(0)| = \frac{1 + r_n}{2 \sqrt{r_n}} = 1 + \frac{(1 - \sqrt{r_n})^2}{2 \sqrt{r_n}}. $$ {#eq:rmt-koebe-step}
 :::
 
@@ -63,7 +63,7 @@ $G_n$ dizisinin $f$'ye yerel düzgün yakınsamadığını varsayın. O zaman bi
 
 Bir program $U_n$ bölgesini tutamaz ama sınırını tutabilir. $U$, bir Jordan eğrisi $\gamma$'nın içi olsun; böylece @thm:rmt-caratheodory gereğince $U_n$, $F_n \circ \gamma$ eğrisinin içidir. Program $\gamma(t_j)$ örnek noktalarını ve bunların $F_n$ altındaki görüntülerini tutar. $c_n$ olarak $0$'a en yakın görüntüyü alır.
 
-Karekök özen ister. $\varphi_{c_n}$ dönüşümü sınırı, $0$'dan geçen kapalı bir eğriye gönderir, çünkü $\varphi_{c_n}(c_n) = 0$ olur. Bu eğri boyunca, $c_n$'den başlayıp $c_n$'ye dönerken, argüman sürekli değişecek biçimde seçilebilir ve onun yarısı karekökün argümanını verir. Bu, $s_n$ dönüşümünü sınır üzerinde işaret farkına kadar tanımlar. Program, görüntü eğrisinin $w_n = \sqrt{-c_n}$ noktası etrafında dolandığı işareti tutar, çünkü $s_n(0)$ görüntünün içinde olmalıdır. Sonra $\varphi_{w_n}$ dönüşümünü uygular ve türevi, modülü @eq:rmt-koebe-step ile verilen $(1 + r_n)/(2 w_n)$ sayısıyla çarpar.
+Karekök özen ister. $\varphi_{c_n}$ dönüşümü sınırı, $0$'dan geçen kapalı bir eğriye gönderir, çünkü $\varphi_{c_n}(c_n) = 0$ olur. Bu eğri boyunca, $c_n$'den başlayıp $c_n$'ye dönerken, argüman sürekli değişecek biçimde seçilebilir ve onun yarısı karekökün argümanını verir. Bu, $s_n$ dönüşümünü sınır üzerinde işaret farkıyla tanımlar. Program, görüntü eğrisinin $w_n = \sqrt{-c_n}$ noktası etrafında dolandığı işareti tutar, çünkü $s_n(0)$ görüntünün içinde olmalıdır. Sonra $\varphi_{w_n}$ dönüşümünü uygular ve türevi, modülü @eq:rmt-koebe-step ile verilen $(1 + r_n)/(2 w_n)$ sayısıyla çarpar.
 
 ```go file=examples/N5/riemannmap/riemannmap.go region=koebe
 // Step does one step of the iteration.

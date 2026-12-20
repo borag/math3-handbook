@@ -27,11 +27,11 @@ $\varphi : R \to S$ bir halka homomorfizması olsun.
 ## Karşılık teoremi
 
 ::: theorem thm:rquo-correspondence (Halkalar için karşılık teoremi)
-$I$, $R$'nin bir ideali ve $\pi : R \to R/I$ bölüm dönüşümü olsun. $J \mapsto J/I = \pi(J)$ kuralı, $R$'nin $I \subseteq J$ koşulunu sağlayan $J$ ideallerinden $R/I$'nın ideallerine bire bir örten bir dönüşümdür. Tersi $K \mapsto \pi^{-1}(K)$'dır ve iki dönüşüm de kapsamayı korur: ancak ve ancak $J_1/I \subseteq J_2/I$ ise $J_1 \subseteq J_2$ olur.
+$I$, $R$'nin bir ideali ve $\pi : R \to R/I$ bölüm dönüşümü olsun. $J \mapsto J/I = \pi(J)$ kuralı, $R$'nin $I \subseteq J$ koşulunu sağlayan $J$ ideallerinden $R/I$'nın ideallerine birebir örten bir dönüşümdür. Tersi $K \mapsto \pi^{-1}(K)$'dır ve iki dönüşüm de kapsamayı korur: ancak ve ancak $J_1/I \subseteq J_2/I$ ise $J_1 \subseteq J_2$ olur.
 :::
 
 ::: proof
-Toplamsal gruplar için @thm:hom-correspondence gereğince $J \mapsto \pi(J)$, $I$'yı içeren $(R, +)$ alt gruplarından $(R/I, +)$ alt gruplarına bire bir örten bir dönüşümdür. Tersi $K \mapsto \pi^{-1}(K)$'dır ve iki dönüşüm de kapsamayı korur. @prop:rquo-image-preimage gereğince $\pi$ örten olduğu için idealleri ideallere götürür ve $\pi^{-1}$ de idealleri ideallere götürür. Böylece bu dönüşüm, idealler arasında bire bir örten bir dönüşüme kısıtlanır.
+Toplamsal gruplar için @thm:hom-correspondence gereğince $J \mapsto \pi(J)$, $I$'yı içeren $(R, +)$ alt gruplarından $(R/I, +)$ alt gruplarına birebir örten bir dönüşümdür. Tersi $K \mapsto \pi^{-1}(K)$'dır ve iki dönüşüm de kapsamayı korur. @prop:rquo-image-preimage gereğince $\pi$ örten olduğu için idealleri ideallere götürür ve $\pi^{-1}$ de idealleri ideallere götürür. Böylece bu dönüşüm, idealler arasında birebir örten bir dönüşüme kısıtlanır.
 :::
 
 ::: example ex:rquo-z12 ($\mathbb{Z}/12$ halkasının idealleri)

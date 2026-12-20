@@ -10,7 +10,7 @@ $F_2$ içinde çift uzunluklu kelimeler, indeksi 2 olan bir $H$ alt grubu oluşt
 
 ## Schreier çizgeleri
 
-$H$, $F_k = F(S)$ grubunun bir alt grubu olsun. Burada $S = \{a_1, \dots, a_k\}$. $H$'nin Schreier çizgesinin her sağ yan küme $Hg$ için bir köşesi vardır ve her $x \in S$ için $Hg$'den $Hgx$'e giden, $x$ etiketli bir oku vardır. $H = \{1\}$ için bu, Cayley çizgesidir. Her köşede her etiketten tek bir ok başlar ve tek bir ok biter, çünkü $x$ ile sağdan çarpma yan kümelerin bire bir örten bir dönüşümüdür.
+$H$, $F_k = F(S)$ grubunun bir alt grubu olsun. Burada $S = \{a_1, \dots, a_k\}$. $H$'nin Schreier çizgesinin her sağ yan küme $Hg$ için bir köşesi vardır ve her $x \in S$ için $Hg$'den $Hgx$'e giden, $x$ etiketli bir oku vardır. $H = \{1\}$ için bu, Cayley çizgesidir. Her köşede her etiketten tek bir ok başlar ve tek bir ok biter, çünkü $x$ ile sağdan çarpma yan kümelerin birebir örten bir dönüşümüdür.
 
 Böylece bir $w$ kelimesi ve bir başlangıç köşesi bir yürüyüş belirler: $x \in S$ harfi için $x$ etiketli oku izleyin, $x^{-1}$ harfi için $x$ etiketli oku geriye doğru geçin. $w$'nin $H$'den başlayan yürüyüşü $Hw$'de biter ve ancak ve ancak $w \in H$ ise $H$'ye döner. Geri dönüş, bir ok boyunca atılan adımın ardından aynı ok boyunca geri atılan adımdır. $w$'nin yürüyüşünde ancak ve ancak $w$ içinde bir $x x^{-1}$ bulunuyorsa geri dönüş vardır. Bu nedenle bir yürüyüşten geri dönüş silmek, kelimesinin bir temel indirgemesidir ve geri dönüşsüz bir yürüyüş indirgenmiş bir kelime okur.
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Önceki kitapların her birinin kendine ait bir “aynılık” kavramı vardı: kümelerin bire bir örten fonksiyonu, grupların izomorfizması, doğrusal izomorfizma, homeomorfizma. Her biri, aynı türden bir ters dönüşümü olan bir dönüşümdü. Bu kısım o kavramı yalnızca oklarla bir kez ifade eder, sonra her okun tersinir olduğu kategorilere bakar.
+Önceki kitapların her birinin kendine ait bir “aynılık” kavramı vardı: kümelerin birebir örten fonksiyonu, grupların izomorfizması, doğrusal izomorfizma, homeomorfizma. Her biri, aynı türden bir ters dönüşümü olan bir dönüşümdü. Bu kısım o kavramı yalnızca oklarla bir kez ifade eder, sonra her okun tersinir olduğu kategorilere bakar.
 
 ## İzomorfizmalar
 
@@ -40,17 +40,17 @@ ve aynı biçimde $(g \circ f) \circ (f^{-1} \circ g^{-1}) = 1_Z$.
 ## Önceki kitapların kategorilerinde izomorfizmalar
 
 ::: example ex:cat-iso-concrete (Yapılı kümelerin izomorfizmaları)
-1. $\mathsf{Set}$ içinde izomorfizmalar bire bir örten fonksiyonlardır, çünkü bir fonksiyonun ters fonksiyonu ancak ve ancak fonksiyon bire bir örten ise vardır (F1).
-2. $\mathsf{Grp}$ içinde izomorfizmalar bire bir örten homomorfizmalardır. Bire bir örten bir $f$ homomorfizmasının ters fonksiyonu yine bir homomorfizmadır (A3): $f^{-1}(ab) = f^{-1}(f(f^{-1}(a)) f(f^{-1}(b))) = f^{-1}(a) f^{-1}(b)$. Aynısı $\mathsf{Ring}$, $\mathsf{Vect}_K$ ve $\mathsf{Mod}_R$ içinde de geçerlidir.
+1. $\mathsf{Set}$ içinde izomorfizmalar birebir örten fonksiyonlardır, çünkü bir fonksiyonun ters fonksiyonu ancak ve ancak fonksiyon birebir örten ise vardır (F1).
+2. $\mathsf{Grp}$ içinde izomorfizmalar birebir örten homomorfizmalardır. Birebir örten bir $f$ homomorfizmasının ters fonksiyonu yine bir homomorfizmadır (A3): $f^{-1}(ab) = f^{-1}(f(f^{-1}(a)) f(f^{-1}(b))) = f^{-1}(a) f^{-1}(b)$. Aynısı $\mathsf{Ring}$, $\mathsf{Vect}_K$ ve $\mathsf{Mod}_R$ içinde de geçerlidir.
 3. $\mathsf{Top}$ içinde izomorfizmalar homeomorfizmalardır (G1, @def:tmap-homeomorphism).
 4. $\mathrm{Mat}_K$ içinde izomorfizmalar tersinir kare matrislerdir. Tersi olan bir $A \colon m \to n$ matrisinde $m = n$ olur, çünkü bu matris bir $K^m \to K^n$ doğrusal izomorfizması verir. Yani $m \cong n$ yalnızca $m = n$ olduğunda geçerlidir.
 5. $\mathsf{B}M$ içinde izomorfizmalar $M$ monoidinin tersinir elemanlarıdır. $\mathsf{B}(\mathbb{N}, +)$ içinde yalnızca $0$ bir izomorfizmadır, $\mathsf{B}(\mathbb{Z}, \cdot)$ içinde ise yalnızca $1$ ve $-1$.
 :::
 
-Madde 1 ve 2 bir farkı gizler. $\mathsf{Grp}$ içinde bir morfizma ancak ve ancak bire bir örten ise izomorfizmadır. $\mathsf{Top}$ içinde bu geçerli değildir.
+Madde 1 ve 2 bir farkı gizler. $\mathsf{Grp}$ içinde bir morfizma ancak ve ancak birebir örten ise izomorfizmadır. $\mathsf{Top}$ içinde bu geçerli değildir.
 
-::: pitfall pit:cat-bijective-not-iso (Bire bir örten bir morfizma izomorfizma olmak zorunda değildir)
-$\mathsf{Top}$ içinde $[0, 1)$ aralığından $S^1$ çemberine giden $w(t) = (\cos 2\pi t, \sin 2\pi t)$ dönüşümü sürekli ve bire bir örtendir, ama tersi sürekli değildir (G1, @ex:tmap-wrap). Dolayısıyla $w$, $\mathsf{Top}$'un bir izomorfizması değildir. $\mathsf{Pos}$ içinde, yalnızca $0 \le 0$ ve $1 \le 1$ bağıntılarının olduğu $\{0, 1\}$ kümesinden $0 < 1$ zincirine giden birim dönüşüm monoton ve bire bir örtendir, ama tersi monoton değildir. İzomorfizma olmak, morfizmanın kendi kategorisindeki bir özelliğidir. Altta yatan fonksiyonun bir özelliği değildir.
+::: pitfall pit:cat-bijective-not-iso (Birebir örten bir morfizma izomorfizma olmak zorunda değildir)
+$\mathsf{Top}$ içinde $[0, 1)$ aralığından $S^1$ çemberine giden $w(t) = (\cos 2\pi t, \sin 2\pi t)$ dönüşümü sürekli ve birebir örtendir, ama tersi sürekli değildir (G1, @ex:tmap-wrap). Dolayısıyla $w$, $\mathsf{Top}$'un bir izomorfizması değildir. $\mathsf{Pos}$ içinde, yalnızca $0 \le 0$ ve $1 \le 1$ bağıntılarının olduğu $\{0, 1\}$ kümesinden $0 < 1$ zincirine giden birim dönüşüm monoton ve birebir örtendir, ama tersi monoton değildir. İzomorfizma olmak, morfizmanın kendi kategorisindeki bir özelliğidir. Altta yatan fonksiyonun bir özelliği değildir.
 :::
 
 İnce bir kategoride, geri dönen bir ok varsa ters kendiliğinden gelir.
@@ -75,7 +75,7 @@ Her morfizmasının bir izomorfizma olduğu kategoriye **grupoit** (groupoid) de
 1. Bir $G$ grubu için $\mathsf{B}G$ kategorisi bir grupoittir, çünkü her elemanın bir tersi vardır. Tersine, $\mathsf{B}M$ bir grupoitse $M$ monoidi bir gruptur. Tek nesnesi olan bir grupoit bir gruptur.
 2. Her ayrık kategori bir grupoittir, çünkü birimler izomorfizmadır.
 3. Bir küme üzerindeki $\sim$ denklik bağıntısı bir ön sıralamadır ve $x \sim y$ ifadesi $y \sim x$ sonucunu verdiği için kategorisi, @prop:cat-poset-iso gereğince, bir grupoittir.
-4. Sonlu kümeler ve aralarındaki bire bir örten fonksiyonlar bir grupoit oluşturur. Bu grupoitte iki sonlu küme ancak ve ancak eleman sayıları aynı ise izomorf nesnelerdir, dolayısıyla izomorf nesne sınıfları doğal sayılardır.
+4. Sonlu kümeler ve aralarındaki birebir örten fonksiyonlar bir grupoit oluşturur. Bu grupoitte iki sonlu küme ancak ve ancak eleman sayıları aynı ise izomorf nesnelerdir, dolayısıyla izomorf nesne sınıfları doğal sayılardır.
 5. Herhangi bir $\mathcal{C}$ kategorisi için, $\mathcal{C}$'nin nesneleri ve izomorfizmaları, @prop:cat-iso-compose gereğince, bir grupoit oluşturur. Buna $\mathcal{C}$'nin *çekirdeği* (core) denir. Madde 4'teki grupoit, sonlu kümeler kategorisinin çekirdeğidir.
 :::
 

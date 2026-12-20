@@ -40,13 +40,13 @@ $G$ sonlu bir grup ve $p$ bir asal olsun, $|G| = p^k m$ ve $p \nmid m$ olsun. O 
 :::
 
 ::: proof
-$X$, $G$'nin $p^k$ elemanlı alt kümelerinin kümesi olsun. $g \in G$ ve $A \in X$ için $gA = \{ga : a \in A\}$ kümesi $p^k$ elemanlıdır, çünkü $a \mapsto ga$ bire birdir. $g \cdot A = gA$ kuralı $G$'nin $X$ üzerinde bir etkisidir: $eA = A$ ve $g(hA) = (gh)A$.
+$X$, $G$'nin $p^k$ elemanlı alt kümelerinin kümesi olsun. $g \in G$ ve $A \in X$ için $gA = \{ga : a \in A\}$ kümesi $p^k$ elemanlıdır, çünkü $a \mapsto ga$ birebirdir. $g \cdot A = gA$ kuralı $G$'nin $X$ üzerinde bir etkisidir: $eA = A$ ve $g(hA) = (gh)A$.
 
 @lem:syl-binomial-mod-p ile $|X| = \binom{p^k m}{p^k} \equiv m \not\equiv 0 \pmod p$. Yörüngeler $X$'i bölüntüler, bu yüzden yörüngelerin büyüklükleri toplamı $|X|$ eder. Dolayısıyla büyüklüğü $p$'nin katı olmayan bir yörünge vardır. Böyle bir yörüngeden bir $A$ seçin ve $H = G_A = \{g \in G : gA = A\}$ onun sabitleyeni olsun. Bu bir alt gruptur (@prop:act-stabilizer-subgroup).
 
 Yörünge-sabitleyen teoremi (@thm:act-orbit-stabilizer) ile $|G| = |G \cdot A| \cdot |H|$. Burada $p^k$, $|G|$'yi böler ve $p$, $|G \cdot A|$'yı bölmez, bu yüzden Öklid lemması gereğince $p^k$, $|H|$'yi böler. Özellikle $|H| \geq p^k$.
 
-Öbür yandan $a \in A$ seçin. $h \in H$ için $ha \in hA = A$ ve $h \mapsto ha$ bire birdir. Yani $|H| \leq |A| = p^k$. Dolayısıyla $|H| = p^k$.
+Öbür yandan $a \in A$ seçin. $h \in H$ için $ha \in hA = A$ ve $h \mapsto ha$ birebirdir. Yani $|H| \leq |A| = p^k$. Dolayısıyla $|H| = p^k$.
 :::
 
 ::: example ex:syl-first-s3 (S3 ve p = 2 için ispat)

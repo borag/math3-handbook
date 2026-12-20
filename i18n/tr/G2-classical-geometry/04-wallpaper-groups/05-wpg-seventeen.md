@@ -8,7 +8,7 @@ reviewed_by: ""
 
 pm ve pg gruplarının nokta grubu aynı $D_1$'dir ve kafesleri de aynı dikdörtgen kafestir, ama pm'nin aynaları vardır, pg'nin yoktur. Demek ki nokta grubu ve kafes, grubu belirlemez. Bu kısımda her duvar kâğıdı grubunu nokta grubundan, kafesinden ve bir veriden daha bulacağız: elemanların öteleme kısımlarından. $x \mapsto Ax + \mathbf{b}$ izometrisini $(A, \mathbf{b})$ ile, $(A, 0)$ izometrisini $A$ ile yazarız. O zaman $(A, \mathbf{b})(A', \mathbf{b}') = (AA', A\mathbf{b}' + \mathbf{b})$ olur.
 
-Grupları koordinat değişimine kadar sayarız. $G$ ve $G'$ iki duvar kâğıdı grubu olsun. $M$ tersinir bir matris olmak üzere $G' = \varphi G \varphi^{-1}$ eşitliğini sağlayan bir $\varphi(x) = Mx + \mathbf{c}$ afin bire bir örten dönüşümü varsa bu gruplara [afin denk]{.idx} denir. Benzerlik dönüşümü böyle bir dönüşümdür ve bir desenin yalnızca konumunu, boyutunu ve açısını değiştirir.
+Grupları koordinat değişimi farkıyla sayarız. $G$ ve $G'$ iki duvar kâğıdı grubu olsun. $M$ tersinir bir matris olmak üzere $G' = \varphi G \varphi^{-1}$ eşitliğini sağlayan bir $\varphi(x) = Mx + \mathbf{c}$ afin birebir örten dönüşümü varsa bu gruplara [afin denk]{.idx} denir. Benzerlik dönüşümü böyle bir dönüşümdür ve bir desenin yalnızca konumunu, boyutunu ve açısını değiştirir.
 
 Önce bir yansımanın koruduğu kafeslere ihtiyacımız var.
 
@@ -50,7 +50,7 @@ $T$, ikinci sütundaki kafesin vektörleriyle yapılan ötelemelerin grubu olsun
 1. Her duvar kâğıdı grubu, bir benzerlikle tablodaki bir gruba eşleniktir.
 2. Aynı satırdaki iki grup afin denktir, farklı satırlardaki iki grup afin denk değildir.
 
-Demek ki afin denkliğe kadar tam olarak on yedi duvar kâğıdı grubu vardır.
+Demek ki afin denklik farkıyla tam olarak on yedi duvar kâğıdı grubu vardır.
 :::
 
 ::: proof

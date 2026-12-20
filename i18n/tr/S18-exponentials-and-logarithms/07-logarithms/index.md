@@ -31,4 +31,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 3'ten [[real-exponent|gerçek sayı üsleri]], sıralama kuralı (@prop:rexp-order-real) ve üs kuralları (@thm:rexp-laws) gerekir. Bölüm 4'ten [[exp-function|üstel fonksiyon]] ve görüntü kümesi (@thm:expf-range) gerekir. Bölüm 6'dan [[number-e|e sayısı]] ve [[natural-exponential|doğal üstel fonksiyon]] gerekir. S17, Bölüm 6'dan [[one-to-one-function|bire bir fonksiyonun]] [[inverse-of-function|tersi]] ve $y = x$ doğrusuna göre ayna görüntüsü (@thm:finv-mirror) gerekir. S15, Bölüm 1'den [[scientific-notation|bilimsel gösterim]] gerekir.
+Bölüm 3'ten [[real-exponent|gerçek sayı üsleri]], sıralama kuralı (@prop:rexp-order-real) ve üs kuralları (@thm:rexp-laws) gerekir. Bölüm 4'ten [[exp-function|üstel fonksiyon]] ve görüntü kümesi (@thm:expf-range) gerekir. Bölüm 6'dan [[number-e|e sayısı]] ve [[natural-exponential|doğal üstel fonksiyon]] gerekir. S17, Bölüm 6'dan [[one-to-one-function|birebir fonksiyonun]] [[inverse-of-function|tersi]] ve $y = x$ doğrusuna göre ayna görüntüsü (@thm:finv-mirror) gerekir. S15, Bölüm 1'den [[scientific-notation|bilimsel gösterim]] gerekir.

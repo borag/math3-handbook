@@ -11,7 +11,7 @@ Verilen uzayda hangi kümelerin hiçbir yerde yoğun olmayan küme olduğunu bel
 
 1. $\mathbb{R}$ içinde $\{ 1/n : n \ge 1 \} \cup \{ 0 \}$ kümesi.
 2. $\mathbb{R}$ içinde $\mathbb{Q} \cap [0, 1]$ kümesi.
-3. $\mathbb{R}$ içinde, ondalık açılımında $5$ rakamı bulunmayan, $[0, 1]$ aralığındaki sayıların kümesi.
+3. $\mathbb{R}$ içinde, ondalık açılımında $5$ basamağı bulunmayan, $[0, 1]$ aralığındaki sayıların kümesi.
 4. $\mathbb{R}^2$ içinde, $f \colon \mathbb{R} \to \mathbb{R}$ sürekli fonksiyonunun grafiği $\{ (x, f(x)) : x \in \mathbb{R} \}$.
 5. $\mathbb{R}^2$ içinde ve kendi içinde birim çember $\{ (x, y) : x^2 + y^2 = 1 \}$.
 :::
@@ -54,11 +54,11 @@ $X$ bir metrik uzay olsun.
 ::: exercise exr:baire-irrationals {level=2}
 1. $\mathbb{R} \setminus \mathbb{Q}$ kümesinin bir $G_\delta$ kümesi olduğunu ve bir $F_\sigma$ kümesi olmadığını gösterin.
 2. $\{ x \in \mathbb{R} : x \sqrt 2 \notin \mathbb{Q} \}$ kümesinin yoğun bir $G_\delta$ kümesi olduğunu gösterin.
-3. İzole noktası olmayan, boş olmayan bir tam metrik uzayın sayılabilir yoğun bir kümesinin $G_\delta$ kümesi olmadığını gösterin.
+3. Yalıtılmış noktası olmayan, boş olmayan bir tam metrik uzayın sayılabilir yoğun bir kümesinin $G_\delta$ kümesi olmadığını gösterin.
 :::
 
 ::: exercise exr:baire-dense-g-delta {level=2}
-$X$, izole noktası olmayan, boş olmayan bir tam metrik uzay olsun ve $G$, $X$'in yoğun bir $G_\delta$ kümesi olsun.
+$X$, yalıtılmış noktası olmayan, boş olmayan bir tam metrik uzay olsun ve $G$, $X$'in yoğun bir $G_\delta$ kümesi olsun.
 
 1. $G$'nin sayılamaz olduğunu gösterin. İpucu: $G = \{ g_1, g_2, \dots \}$ ise $G$'yi $X \setminus \{g_n\}$ yoğun açık kümeleriyle kesiştirin.
 2. $X$'in iki yoğun $G_\delta$ kümesinin kesişiminin yoğun bir $G_\delta$ kümesi olduğunu gösterin.

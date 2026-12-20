@@ -26,12 +26,12 @@ Buradaki eğik çizgi bir bölüm yapısı belirtmez. Alt cisim, $L$'nin işleml
 
 Çoğu zaman küçük cisim, büyük cismin bir alt kümesi değildir, ona gönderilir. $\mathbb{F}_2[x]/(x^2 + x + 1)$ içinde $\mathbb{F}_2$'nin elemanları sabitlerin kendisi değil, sabitlerin sınıflarıdır. Sonraki önerme, $K$'yi görüntüsüyle özdeşleştirdiğimizde hiçbir şeyin kaybolmadığını gösterir.
 
-::: proposition prop:fext-hom-injective (Cisimlerin homomorfizmaları bire birdir)
-$K$ ve $L$ birer cisim olsun. Her $\sigma \colon K \to L$ halka homomorfizması bire birdir ve görüntüsü $\sigma(K)$, $L$'nin $K$'ye izomorf bir alt cismidir.
+::: proposition prop:fext-hom-injective (Cisimlerin homomorfizmaları birebirdir)
+$K$ ve $L$ birer cisim olsun. Her $\sigma \colon K \to L$ halka homomorfizması birebirdir ve görüntüsü $\sigma(K)$, $L$'nin $K$'ye izomorf bir alt cismidir.
 :::
 
 ::: proof
-$\sigma$'nın çekirdeği $K$'nin bir idealidir. Bir cismin yalnızca $(0)$ ve $K$ idealleri vardır (A4, @sec:rng-ideals). $\sigma(1) = 1 \neq 0$ olduğundan çekirdek $K$ değildir. Öyleyse çekirdek $(0)$'dır ve $\sigma$ bire birdir. Görüntü toplamlara, çarpımlara ve ters işaretlilere göre kapalıdır. $\sigma(a)\sigma(a^{-1}) = \sigma(1) = 1$ olduğundan terslere göre de kapalıdır.
+$\sigma$'nın çekirdeği $K$'nin bir idealidir. Bir cismin yalnızca $(0)$ ve $K$ idealleri vardır (A4, @sec:rng-ideals). $\sigma(1) = 1 \neq 0$ olduğundan çekirdek $K$ değildir. Öyleyse çekirdek $(0)$'dır ve $\sigma$ birebirdir. Görüntü toplamlara, çarpımlara ve ters işaretlilere göre kapalıdır. $\sigma(a)\sigma(a^{-1}) = \sigma(1) = 1$ olduğundan terslere göre de kapalıdır.
 :::
 
 Yani bir $K \to L$ homomorfizması, $L$'yi $K$'nin bir kopyasının genişlemesi yapar ve biz onu $K$'nin bir genişlemesi sayarız. A4'teki @thm:rquo-adjoin-root yapısı ana örnektir: indirgenemez bir $f \in K[x]$ için $K[x]/(f)$ cismi, $K$'nin içinde $f$'nin bir kökü bulunan bir genişlemesidir.

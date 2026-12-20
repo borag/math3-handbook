@@ -12,7 +12,7 @@ Bir Möbius dönüşümü üç noktayla belirlenir ve üç sabit noktası olan t
 
 $T(z) = \frac{az + b}{cz + d}$ olsun, $ad - bc = 1$ olsun ve $T$ özdeşlik dönüşümü olmasın. $z \in \mathbb{C}$ noktası, $cz^2 + (d - a) z - b = 0$ olduğunda sabittir. $c \ne 0$ ise bu ikinci dereceden denklemin çözümleri şunlardır:
 $$ z = \frac{a - d \pm \sqrt{(a + d)^2 - 4}}{2c} , $$ {#eq:conf-fixed-points}
-Bu durumda $\infty$ sabit değildir. $c = 0$ ise $\infty$ sabittir ve $a \ne d$ olduğunda $T(z) = \frac{a}{d} z + \frac{b}{d}$ dönüşümünün bir sabit noktası daha vardır. Her iki durumda da $(a + d)^2 = 4$ olduğunda $T$'nin tek bir sabit noktası, aksi hâlde iki sabit noktası vardır. $\tau = a + d$ sayısı matrisin [[trace|izidir]]. Bu sayı işarete kadar belirlidir, bu yüzden $\tau^2$ yalnızca $T$'ye bağlıdır.
+Bu durumda $\infty$ sabit değildir. $c = 0$ ise $\infty$ sabittir ve $a \ne d$ olduğunda $T(z) = \frac{a}{d} z + \frac{b}{d}$ dönüşümünün bir sabit noktası daha vardır. Her iki durumda da $(a + d)^2 = 4$ olduğunda $T$'nin tek bir sabit noktası, aksi hâlde iki sabit noktası vardır. $\tau = a + d$ sayısı matrisin [[trace|izidir]]. Bu sayı işaret farkıyla belirlidir, bu yüzden $\tau^2$ yalnızca $T$'ye bağlıdır.
 
 ## Normal biçimler
 

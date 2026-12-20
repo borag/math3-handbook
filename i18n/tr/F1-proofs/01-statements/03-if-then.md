@@ -86,7 +86,7 @@ $p$ ve $q$ birer önerme olsun. “$p$ ancak ve ancak $q$” diye okunan $p \Lef
 Ad ne yaptığını söyler. “$q$ ise $p$” ifadesi $q \Rightarrow p$, “ancak $q$ ise $p$” ifadesi $p \Rightarrow q$ demektir. Dolayısıyla “$p$ ancak ve ancak $q$” iki koşullu önermenin birlikteliğidir ve @sec:equivalence yukarıdaki tablonun $(p \Rightarrow q) \wedge (q \Rightarrow p)$ tablosu olduğunu ispatlar. İngilizce kitaplar “if and only if” ifadesini “iff” diye kısaltır ve aynı önerme için “$p$, $q$ için gerekli ve yeterlidir” der. Bir tanım çoğu zaman “ancak ve ancak” demek istediği yerde “ise” kullanır. “Bir tam sayı, bir tam sayının iki katıysa çifttir” cümlesi çift tam sayıları tanımlar, yani bir tam sayının iki katı olmayan tam sayılar çift değildir.
 
 ::: example ex:stmt-iff (İki yönlü koşullu önermeler)
-1. “Bir doğal sayı ancak ve ancak son rakamı 0 ise 10'a bölünür” her doğal sayı için doğrudur.
+1. “Bir doğal sayı ancak ve ancak son basamağı 0 ise 10'a bölünür” her doğal sayı için doğrudur.
 2. Bir $x$ gerçek sayısı için “$x^2 = 1$ ancak ve ancak $x = 1$” önermesi $x = -1$ için yanlıştır: sol taraf doğru, sağ taraf yanlıştır.
 3. Bir $n$ tam sayısı için “$n$ ancak ve ancak $n^2$ çiftse çifttir” her $n$ için doğrudur. Bölüm 3 bunu ispatlar.
 :::

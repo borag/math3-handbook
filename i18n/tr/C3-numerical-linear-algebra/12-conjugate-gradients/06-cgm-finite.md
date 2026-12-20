@@ -49,7 +49,7 @@ $$ \lVert e_j \rVert_A^{2} = \lVert e_{j + 1} \rVert_A^{2} + 2 \alpha_j p_j^{\ma
 Burada $A e_{j + 1} = r_{j + 1}$ vektörü $p_j \in \mathcal{K}_{j + 1}$ vektörüne ortogonaldir ve $\alpha_j p_j^{\mathsf T} A p_j = \lVert r_j \rVert^{2}$ olur. Böylece $\lVert e_j \rVert_A^{2} - \lVert e_{j + 1} \rVert_A^{2} = \alpha_j \lVert r_j \rVert^{2}$ bulunur. $j$ üzerinden toplayın.
 :::
 
-$\lVert e_{k + d} \rVert_A$, $\lVert e_k \rVert_A$'dan çok küçük olduğunda toplam, $\lVert e_k \rVert_A^{2}$ için bir alt kestirimdir ve $d$ adım geç bilinir. Strakoš ve Tichý, özdeşliğin kayan noktalı aritmetikte küçük terimlere kadar geçerli olduğunu gösterdi. Çünkü ispatın her adımı yalnızca ardışık vektörler arasındaki yerel ortogonalliği kullanır [@strakostichy2002].
+$\lVert e_{k + d} \rVert_A$, $\lVert e_k \rVert_A$'dan çok küçük olduğunda toplam, $\lVert e_k \rVert_A^{2}$ için bir alt kestirimdir ve $d$ adım geç bilinir. Strakoš ve Tichý, özdeşliğin kayan noktalı aritmetikte küçük terimler farkıyla geçerli olduğunu gösterdi. Çünkü ispatın her adımı yalnızca ardışık vektörler arasındaki yerel ortogonalliği kullanır [@strakostichy2002].
 
 ::: algorithm alg:cgm-error-estimate (Gecikmesi $d$ olan hata kestirimi)
 1. @alg:cgm-cg algoritmasını çalıştırın ve $\alpha_j$ ile $\lVert r_j \rVert^{2}$ değerlerini saklayın

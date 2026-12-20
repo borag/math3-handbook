@@ -38,7 +38,7 @@ $$ f(\mathbf{x}) = f(\mathbf{c}) + \nabla f(\mathbf{c}) \cdot (\mathbf{x} - \mat
 
 $[0, 1]^n$ birim küpünün her kenarını $k$ parçaya bölün. O zaman $d = \sqrt{n}/k$ olur ve kural $N = k^n$ nokta kullanır, yani hatası en çok $\frac{nM}{8} N^{-2/n}$ kadardır. Düzlemde bu $N^{-1}$'dir, ama 10 boyutta $N^{-1/5}$ olur: hatayı yarıya indirmek için 32 kat fazla nokta gerekir. $C^4$ sınıfından fonksiyonlar için çarpım Simpson kuralının hatası $k^{-4} = N^{-4/n}$ mertebesindedir ve yüksek boyutta aynı duvara takılır. Buna boyut laneti denir.
 
-`examples/N2/cubature` içindeki `Product` fonksiyonu @alg:cubature algoritmasını izler. İndis listelerini bir sayacın rakamları gibi dolaşır.
+`examples/N2/cubature` içindeki `Product` fonksiyonu @alg:cubature algoritmasını izler. İndis listelerini bir sayacın basamakları gibi dolaşır.
 
 ```go file=examples/N2/cubature/cubature.go region=product
 n, m := len(a), len(t)

@@ -32,7 +32,7 @@ Koordinat düzlemindeki her noktanın tam olarak bir $(a, b)$ koordinat ikilisi 
 Bir $A$ noktası alın. $A$'dan geçen tam olarak bir düşey doğru vardır ve bu doğru $x$ eksenini tam olarak bir noktada keser. Sayı doğrusu her noktaya bir sayı verdiği için bu nokta, $x$ eksenindeki tam olarak bir $a$ sayısının yeridir. Aynı şekilde, $A$'dan geçen tek yatay doğru, $y$ ekseninde tam olarak bir $b$ sayısı verir. Böylece $A$'nın tam olarak bir $(a, b)$ ikilisi vardır. Şimdi bir $(a, b)$ ikilisi alın. $a$ sayısının $x$ ekseninde bir yeri vardır ve bu yerden geçen tam olarak bir düşey doğru vardır. $b$ sayısının $y$ ekseninde bir yeri vardır ve bu yerden geçen tam olarak bir yatay doğru vardır. Bir düşey doğru ile bir yatay doğru tam olarak bir noktada kesişir. Bu nokta, koordinatları $(a, b)$ olan noktadır.
 :::
 
-Önerme, düzlem ile ikililerin bire bir eşleştiğini söyler. Böylece $(-2, 3)$ noktasından sanki ikilinin kendisiymiş gibi söz edebilir, noktalar hakkında bilgi edinmek için ikililerle hesap yapabiliriz.
+Önerme, düzlem ile ikililerin birebir eşleştiğini söyler. Böylece $(-2, 3)$ noktasından sanki ikilinin kendisiymiş gibi söz edebilir, noktalar hakkında bilgi edinmek için ikililerle hesap yapabiliriz.
 
 ::: example ex:quad-plane (Noktalar ve koordinatları)
 1. Orijin $O(0, 0)$ noktasıdır.

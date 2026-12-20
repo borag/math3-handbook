@@ -121,7 +121,7 @@ $|\zeta| = 1$ için $1 - \zeta \bar z = \zeta (\bar\zeta - \bar z)$ olduğundan 
 ::: solution exr:harm-harnack-proof
 1. @eq:harm-harnack ve $r = h$ ile
 $$ -\frac{2h}{R + h} u(a) \le u(a + he) - u(a) \le \frac{2h}{R - h} u(a) . $$
-$h$'ye bölün ve $h \to 0$ için limite geçin. O zaman $|\nabla u(a) \cdot e| \le \frac{2}{R} u(a)$ olur. $e$'yi $\nabla u(a)$ doğrultusunda alın.
+$h$'ye bölün ve $h \to 0$ için limite geçin. O zaman $|\nabla u(a) \cdot e| \le \frac{2}{R} u(a)$ olur. $e$'yi $\nabla u(a)$ yönünde alın.
 2. $u = \operatorname{Re} \frac{1 + z}{1 - z} = \frac{1 - |z|^2}{|1 - z|^2}$ fonksiyonu $\mathbb{D}$ üzerinde pozitiftir ve $u(0) = 1$'dir. $\frac{1 + z}{1 - z} = 1 + 2z + 2z^2 + \cdots$ olduğundan $u = 1 + 2x + \cdots$ olur, yani $R = 1$ ile $|\nabla u(0)| = 2 = \frac{2}{R} u(0)$.
 3. $\mathbb{C}$ üzerinde pozitif harmonik bir $u$ için 1. madde her $D(a, R)$ diskinde geçerlidir. Yani her $R > 0$ için $|\nabla u(a)| \le 2u(a)/R$ olur ve $\nabla u(a) = 0$ çıkar. $\mathbb{C}$ üzerinde gradyanı $0$ olan bir fonksiyon sabittir.
 :::

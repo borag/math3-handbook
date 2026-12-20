@@ -46,7 +46,7 @@ Aynı biçimde, tura gelme olasılığı $p$ olan bir madenî paranın $n$ atı�
 
 ## X'in bir fonksiyonunun beklenen değeri
 
-$X$ hilesiz bir zar olsun. $\mathbb{E}[X^2]$ kaçtır? $Y = X^2$ değişkeni 1, 4, 9, 16, 25, 36 değerlerini alır ve her birinin olasılığı $\frac16$'dır, bu yüzden $\mathbb{E}[Y] = \frac{91}{6}$ olur. $Y$'nin dağılımına ihtiyaç duymadık: $x^2$ değerlerini $X$'in $p_X(x)$ olasılıklarıyla ağırlıklandırabilirdik. $g$ bire bir olmadığında, $X$'in birkaç değeri $g(X)$'in tek bir değerini verir ve olasılıkları toplanır, @fig:exp-lotus içindeki gibi. İstatistikçiler bu kuralı, kimse ispatlamadan çok önce kullandı ve bu yüzden kuralın adı “bilinçsiz istatistikçi kuralı”dır.
+$X$ hilesiz bir zar olsun. $\mathbb{E}[X^2]$ kaçtır? $Y = X^2$ değişkeni 1, 4, 9, 16, 25, 36 değerlerini alır ve her birinin olasılığı $\frac16$'dır, bu yüzden $\mathbb{E}[Y] = \frac{91}{6}$ olur. $Y$'nin dağılımına ihtiyaç duymadık: $x^2$ değerlerini $X$'in $p_X(x)$ olasılıklarıyla ağırlıklandırabilirdik. $g$ birebir olmadığında, $X$'in birkaç değeri $g(X)$'in tek bir değerini verir ve olasılıkları toplanır, @fig:exp-lotus içindeki gibi. İstatistikçiler bu kuralı, kimse ispatlamadan çok önce kullandı ve bu yüzden kuralın adı “bilinçsiz istatistikçi kuralı”dır.
 
 ::: figure fig:exp-lotus {fig=p1-lotus width=1}
 $X$'in $\{-2, -1, 0, 1, 2\}$ üzerinde düzgün olduğu ve $g(x) = x^2$ olduğu durum için bilinçsiz istatistikçi kuralı. (a) $X$'in olasılık kütle fonksiyonu ve $g$'nin değerlerine giden oklar. (b) $Y = X^2$ değişkeninin olasılık kütle fonksiyonu: 1 ve 4'teki çubuklar ikişer çubuğu toplar. Her iki yol da $\mathbb{E}[X^2] = 2$ verir.

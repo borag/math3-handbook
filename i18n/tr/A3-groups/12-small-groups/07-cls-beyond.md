@@ -17,7 +17,7 @@ $n = 1, \dots, 32$ için mertebesi $n$ olan grupların sayısı. Her çubuğun m
 $p = 2$ için @thm:cls-order-eight, mertebesi $p^3$ olan beş grup buldu: üç değişmeli grup, $D_4$ ve $Q_8$. Bu sayı her asal için aynıdır.
 
 ::: proposition prop:cls-p-cubed (Mertebesi p küp olan gruplar)
-$p$ bir asal olsun. İzomorfizmaya kadar mertebesi $p^3$ olan tam beş grup vardır. Üçü değişmelidir: $\mathbb{Z}/p^3$, $\mathbb{Z}/p^2 \times \mathbb{Z}/p$ ve $(\mathbb{Z}/p)^3$. $p = 2$ için diğer ikisi $D_4$ ve $Q_8$'dir. Tek $p$ için biri, $e$ dışındaki her elemanın mertebesi $p$ olan, birim üçgensel $3 \times 3$ matrislerin $U_3(\mathbb{F}_p)$ grubudur. Diğeri, mertebesi $p^2$ olan elemanları bulunan $\mathbb{Z}/p^2 \rtimes_\varphi \mathbb{Z}/p$ yarı direkt çarpımıdır ve burada $\varphi_1(x) = (1 + p) x$ alınır.
+$p$ bir asal olsun. İzomorfizma farkıyla mertebesi $p^3$ olan tam beş grup vardır. Üçü değişmelidir: $\mathbb{Z}/p^3$, $\mathbb{Z}/p^2 \times \mathbb{Z}/p$ ve $(\mathbb{Z}/p)^3$. $p = 2$ için diğer ikisi $D_4$ ve $Q_8$'dir. Tek $p$ için biri, $e$ dışındaki her elemanın mertebesi $p$ olan, birim üçgensel $3 \times 3$ matrislerin $U_3(\mathbb{F}_p)$ grubudur. Diğeri, mertebesi $p^2$ olan elemanları bulunan $\mathbb{Z}/p^2 \rtimes_\varphi \mathbb{Z}/p$ yarı direkt çarpımıdır ve burada $\varphi_1(x) = (1 + p) x$ alınır.
 :::
 
 Bunu burada ispatlamıyoruz. Değişmeli kısım, $p(3) = 3$ ile @prop:fab-count-p-power sonucudur. Matris grubu, @exr:act-heisenberg ve @def:syl-unitriangular içindeki gruptur. Hölder, 1893'te mertebesi $p^3$ olan grupları, $p^4$, $p q^2$ ve $p q r$ mertebeleriyle birlikte belirledi [@holder1893]. @exr:cls-p-cubed, tek $p$ için ispatın ana hatlarını verir.

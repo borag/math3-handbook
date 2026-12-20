@@ -38,7 +38,7 @@ Pürüzsüz homotop olmanın, $M \to N$ pürüzsüz dönüşümleri üzerinde bi
 $V \colon S^2 \to \mathbb{R}^6$, $V(x, y, z) = (x^2, y^2, z^2, xy, xz, yz)$ olsun.
 
 1. Ancak ve ancak $\mathbf{q} = \pm \mathbf{p}$ ise $V(\mathbf{p}) = V(\mathbf{q})$ olduğunu gösterin.
-2. $dV_{\mathbf{p}}$ dönüşümünün bire bir olduğunu gösterin. İpucu: $V(\mathbf{p})$, $\mathbf{p} \mathbf{p}^{\mathsf T}$ matrisinin elemanlarını tutar ve $\mathbf{v} \perp \mathbf{p}$ olduğunda $\mathbf{v} \mathbf{p}^{\mathsf T} + \mathbf{p} \mathbf{v}^{\mathsf T}$ matrisi $\mathbf{p}$'yi $\mathbf{v}$'ye gönderir.
+2. $dV_{\mathbf{p}}$ dönüşümünün birebir olduğunu gösterin. İpucu: $V(\mathbf{p})$, $\mathbf{p} \mathbf{p}^{\mathsf T}$ matrisinin elemanlarını tutar ve $\mathbf{v} \perp \mathbf{p}$ olduğunda $\mathbf{v} \mathbf{p}^{\mathsf T} + \mathbf{p} \mathbf{v}^{\mathsf T}$ matrisi $\mathbf{p}$'yi $\mathbf{v}$'ye gönderir.
 3. $V$'nin, $\mathbb{R}P^2$'nin $\mathbb{R}^6$ içine pürüzsüz bir gömmesini verdiğini ve görüntüsünün bir hiperdüzlem içinde kaldığını çıkarın.
 :::
 

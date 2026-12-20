@@ -68,7 +68,7 @@ Hücreler $\{TT\}$, $\{HT, TH\}$ ve $\{HH\}$ kümeleridir. $8$ olay şunlardır:
 ::: solution exr:pspace-function-measurable
 1. $\{ g(X) \in B \} = \{ X \in g^{-1}(B) \}$ ve $g^{-1}(B)$ Borel kümesidir, bu yüzden olay $\sigma(X)$ içindedir.
 2. $R$, $g$'nin görüntü kümesi ve $h \colon R \to \mathbb{R}$ tersi olsun, $h$ $R$ üzerinde Borel olsun. O zaman $X = h(g(X))$. Borel $B$ için bir Borel $B'$ ile $h^{-1}(B) = R \cap B'$ olur ve $g(X)$ her zaman $R$ içinde olduğundan $\{ X \in B \} = \{ g(X) \in B' \}$ olur. Yani $\sigma(X) \subseteq \sigma(g(X))$.
-3. $g(x) = x^2$ alın ve $X$, $[0, 1]$ üzerinde düzgün olsun. O zaman $X = \sqrt{X^2}$ olur, bu yüzden $g$, $\mathbb{R}$ üzerinde bire bir olmasa da $\sigma(X) = \sigma(X^2)$ olur.
+3. $g(x) = x^2$ alın ve $X$, $[0, 1]$ üzerinde düzgün olsun. O zaman $X = \sqrt{X^2}$ olur, bu yüzden $g$, $\mathbb{R}$ üzerinde birebir olmasa da $\sigma(X) = \sigma(X^2)$ olur.
 :::
 
 ::: solution exr:pspace-intervals
@@ -108,7 +108,7 @@ $N$, dışında $X = Y$ olan bir sıfır olasılıklı olay olsun. O zaman $\{ Y
 ::: solution exr:pspace-doob-dynkin-vector
 Her $Y_i$ koordinatı $\sigma(X)$-ölçülebilir bir rastgele değişkendir, bu yüzden @thm:pspace-doob-dynkin gereğince ölçülebilir bir $g_i \colon E \to \mathbb{R}$ ile $Y_i = g_i(X)$ olur. $g = (g_1, \ldots, g_n)$ koyun. Bir kutu için $g^{-1}(B_1 \times \cdots \times B_n) = \bigcap_i g_i^{-1}(B_i)$ kümesi $\mathcal{E}$ içindedir. Kutular $\mathbb{R}^n$'nin Borel kümelerini üretir, bu yüzden @prop:pspace-measurable-generator gereğince $g$ ölçülebilirdir ve $Y = g(X)$.
 
-$\sigma(Y) = \sigma(X)$ ise lemma, Borel $g$ ve $h$ ile $Y = g(X)$ ve $X = h(Y)$ verir. $g$, $X$'in görüntü kümesi üzerinde bire birdir: $g(X(\omega)) = g(X(\omega'))$ ise $Y(\omega) = Y(\omega')$ olur ve $h$, $X(\omega) = X(\omega')$ verir. Görüntü kümesinin dışında bire bir olmak zorunda değildir. $X$, $[0, 1]$ üzerinde düzgün ve $Y = X$ ise $g(x) = |x|$ fonksiyonu işe yarar.
+$\sigma(Y) = \sigma(X)$ ise lemma, Borel $g$ ve $h$ ile $Y = g(X)$ ve $X = h(Y)$ verir. $g$, $X$'in görüntü kümesi üzerinde birebirdir: $g(X(\omega)) = g(X(\omega'))$ ise $Y(\omega) = Y(\omega')$ olur ve $h$, $X(\omega) = X(\omega')$ verir. Görüntü kümesinin dışında birebir olmak zorunda değildir. $X$, $[0, 1]$ üzerinde düzgün ve $Y = X$ ise $g(x) = |x|$ fonksiyonu işe yarar.
 :::
 
 ::: solution exr:pspace-decomposition-unique

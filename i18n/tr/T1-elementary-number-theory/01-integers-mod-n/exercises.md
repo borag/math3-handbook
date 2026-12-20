@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:zn-small-tables {level=1}
-$\mathbb{Z}/5\mathbb{Z}$ ve $\mathbb{Z}/6\mathbb{Z}$'nin çarpım tablolarını yazın. Birimsel elemanları ve sıfır bölenleri işaretleyin ve her birimsel elemanın tersini verin.
+$\mathbb{Z}/5\mathbb{Z}$ ve $\mathbb{Z}/6\mathbb{Z}$'nin çarpım tablolarını yazın. Tersinir elemanları ve sıfır bölenleri işaretleyin ve her tersinir elemanın tersini verin.
 :::
 
 ::: exercise exr:zn-residue-systems {level=1}
@@ -77,11 +77,11 @@ Bu sonuç Wolstenholme teoremidir.
 :::
 
 ::: exercise exr:zn-product-of-units {level=3}
-$n \geq 3$ olsun. $n$ modülündeki bütün birimsel elemanların çarpımının, $x^2 \equiv 1 \pmod n$ denkliğinin köklerinin çarpımına denk olduğunu gösterin. İkisini de $n = 15$ ve $n = 18$ için hesaplayın.
+$n \geq 3$ olsun. $n$ modülündeki bütün tersinir elemanların çarpımının, $x^2 \equiv 1 \pmod n$ denkliğinin köklerinin çarpımına denk olduğunu gösterin. İkisini de $n = 15$ ve $n = 18$ için hesaplayın.
 :::
 
 ::: exercise exr:zn-gauss-product {level=4 source=gauss1801}
-Gauss, *Disquisitiones* kitabında bir $n \geq 3$ modülündeki bütün birimsel elemanların çarpımının, bir tek asal $p$ için $n$ sayısı 4, $p^k$ ya da $2p^k$ ise $-1$, aksi hâlde $+1$ olduğunu ispatladı. Bunu @exr:zn-product-of-units ve @exr:zn-square-roots-of-one alıştırmaları yardımıyla ispatlayın.
+Gauss, *Disquisitiones* kitabında bir $n \geq 3$ modülündeki bütün tersinir elemanların çarpımının, bir tek asal $p$ için $n$ sayısı 4, $p^k$ ya da $2p^k$ ise $-1$, aksi hâlde $+1$ olduğunu ispatladı. Bunu @exr:zn-product-of-units ve @exr:zn-square-roots-of-one alıştırmaları yardımıyla ispatlayın.
 :::
 
 ::: exercise exr:zn-wilson-history {level=4 source=weil1984}

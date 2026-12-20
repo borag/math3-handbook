@@ -27,7 +27,7 @@ $\prod_i X_i$, boş olmayan uzayların kompakt bir çarpımı olsun. Her $X_i$ u
 :::
 
 ::: exercise exr:tych-cantor-set {level=2}
-@thm:tych-cantor-cube teoreminin ispatını tamamlayın. $h$ dönüşümünün sürekli olduğunu ve Cantor kümesi $C$ üzerine bire bir örten olduğunu gösterin.
+@thm:tych-cantor-cube teoreminin ispatını tamamlayın. $h$ dönüşümünün sürekli olduğunu ve Cantor kümesi $C$ üzerine birebir örten olduğunu gösterin.
 :::
 
 ::: exercise exr:tych-decreasing {level=2}
@@ -67,7 +67,7 @@ $X = \{ 0, 1 \}^{\mathcal{P}(\mathbb{N})}$ olsun ve $f_n \in X$, $n \in A$ oldu�
 :::
 
 ::: exercise exr:tych-bounded-sequences {level=3}
-$\beta \mathbb{N} \to \mathbb{R}$ biçimindeki her sürekli fonksiyonun sınırlı olduğunu ve $\mathbb{N}$ üzerindeki kısıtlamasının sınırlı bir dizi olduğunu gösterin. Bunun, $\beta \mathbb{N} \to \mathbb{R}$ sürekli fonksiyonları ile gerçek sayıların sınırlı dizileri arasında bire bir örten bir dönüşüm verdiğini gösterin.
+$\beta \mathbb{N} \to \mathbb{R}$ biçimindeki her sürekli fonksiyonun sınırlı olduğunu ve $\mathbb{N}$ üzerindeki kısıtlamasının sınırlı bir dizi olduğunu gösterin. Bunun, $\beta \mathbb{N} \to \mathbb{R}$ sürekli fonksiyonları ile gerçek sayıların sınırlı dizileri arasında birebir örten bir dönüşüm verdiğini gösterin.
 :::
 
 ::: exercise exr:tych-tychonoff-papers {level=4 source=tychonoff1935}

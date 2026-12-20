@@ -42,14 +42,14 @@ $P$'nin çalışması $R_0$ içinde $r_0$ ile durursa $M_P$ temizlik aşamasına
 
 ## İki sayıda bir şerit
 
-Tersine, bir yazmaç makinesi bir Turing makinesinin şeridini tutabilir. Şerit alfabesini $\Gamma = \{ \gamma_0, \gamma_1, \dots, \gamma_{d - 1} \}$ olarak numaralayın, burada $\gamma_0 = \sqcup$ ve $d \ge 2$ olsun. Her simgeyi indisinin rakamı olarak okuyun. Şeridi kafanın olduğu yerden kesin. Kafadan sağa doğru hücreler, dışarıya doğru okunduğunda, bir $R$ sayısının $d$ tabanındaki rakamlarıdır ve en düşük rakam kafanın altındadır. Kafanın solundaki hücreler, dışarıya doğru okunduğunda, bir $L$ sayısının rakamlarıdır. Sonlu sayıda hücre dışında hepsi boş olduğundan $L$ ve $R$ doğal sayılardır.
+Tersine, bir yazmaç makinesi bir Turing makinesinin şeridini tutabilir. Şerit alfabesini $\Gamma = \{ \gamma_0, \gamma_1, \dots, \gamma_{d - 1} \}$ olarak numaralayın, burada $\gamma_0 = \sqcup$ ve $d \ge 2$ olsun. Her simgeyi, indisine eşit bir basamak olarak okuyun. Şeridi kafanın olduğu yerden kesin. Kafadan sağa doğru hücreler, dışarıya doğru okunduğunda, bir $R$ sayısının $d$ tabanındaki basamaklarıdır ve en düşük basamak kafanın altındadır. Kafanın solundaki hücreler, dışarıya doğru okunduğunda, bir $L$ sayısının basamaklarıdır. Sonlu sayıda hücre dışında hepsi boş olduğundan $L$ ve $R$ doğal sayılardır.
 
-Kafa $a = R \bmod d$ rakamını okur. $b$ rakamını yazmak $R$'yi $R - a + b$ yapar. Sağa hareket, kafanın altındaki rakamı sol yarıya taşır. Sola hareket ise sol yarının ilk rakamını kafanın altına getirir:
+Kafa $a = R \bmod d$ basamağını okur. $b$ basamağını yazmak $R$'yi $R - a + b$ yapar. Sağa hareket, kafanın altındaki basamağı sol yarıya taşır. Sola hareket ise sol yarının ilk basamağını kafanın altına getirir:
 $$ \text{sağa:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \Bigr\rfloor ; \qquad \text{sola:}\quad L' = \Bigl\lfloor \frac{L}{d} \Bigr\rfloor,\quad R' = d\,(R - a + b) + (L \bmod d) . $$ {#eq:turm-move-numbers}
 @fig:turm-tape-as-numbers içindeki resim, $3$ tabanında sağa bir hareketi gösterir.
 
 ::: figure fig:turm-tape-as-numbers {fig=f5-turm-tape-as-numbers width=1.0}
-$3$ tabanında iki sayı olarak şerit; boşluk $0$ rakamıdır. Yukarıda, kafanın solundaki $1, 2$ hücreleri $L = 2 + 1 \cdot 3 = 5$ verir. Kafadan itibaren $1, 0, 2$ hücreleri $R = 1 + 0 \cdot 3 + 2 \cdot 9 = 19$ verir ve kafa $19 \bmod 3 = 1$ okur. Makine $2$ yazar ve sağa gider. Aşağıda $L' = 3 \cdot 5 + 2 = 17$ ve $R' = (19 - 1 + 2) \operatorname{div} 3 = 6$.
+$3$ tabanında iki sayı olarak şerit; boşluk $0$ basamağıdır. Yukarıda, kafanın solundaki $1, 2$ hücreleri $L = 2 + 1 \cdot 3 = 5$ verir. Kafadan itibaren $1, 0, 2$ hücreleri $R = 1 + 0 \cdot 3 + 2 \cdot 9 = 19$ verir ve kafa $19 \bmod 3 = 1$ okur. Makine $2$ yazar ve sağa gider. Aşağıda $L' = 3 \cdot 5 + 2 = 17$ ve $R' = (19 - 1 + 2) \operatorname{div} 3 = 6$.
 :::
 
 ::: theorem thm:turm-regm-simulates (Bir yazmaç makinesi bir Turing makinesini simüle eder)
@@ -59,9 +59,9 @@ $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonunu hesaplaya
 ::: proof
 Bir makro program yazarız ve @prop:rgm-macro bunu bir programa çevirir. Program $L$ ve $R$'yi iki yazmaçta, $M$'nin durumunu ise bulunduğu satırın numarasında tutar. $d$ sabitiyle çarpma ve bölme @prop:rgm-mult ve @prop:rgm-div gereğince hesaplanabilirdir. Kalan $x - d \lfloor x / d \rfloor$ da öyledir. Bu yüzden @eq:turm-move-numbers formülleri bir makro programın satırlarıdır.
 
-1. *Girdi.* Program $x_1, \dots, x_k$ değerlerinden $R$'yi hesaplar. $R$, rakamları $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$ kelimesinin rakamları olan sayıdır ve $1$, $1$ simgesinin rakamıdır. $x_k$'dan $x_1$'e doğru giderek $R$'yi $d$ ile çarpar ve $1$ ekler, bunu $x_i$ kez yapar. İki blok arasında boşluk için bir kez $d$ ile çarpar. $L = 0$ yapar.
+1. *Girdi.* Program $x_1, \dots, x_k$ değerlerinden $R$'yi hesaplar. $R$, basamakları $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$ kelimesinin basamakları olan sayıdır ve $1$, $1$ simgesinin basamağıdır. $x_k$'dan $x_1$'e doğru giderek $R$'yi $d$ ile çarpar ve $1$ ekler, bunu $x_i$ kez yapar. İki blok arasında boşluk için bir kez $d$ ile çarpar. $L = 0$ yapar.
 2. *Bir adım.* Her $q$ durumu için bir satır bloğu vardır. Blok $a = R \bmod d$ değerini hesaplar ve $a$'nın $0, 1, \dots, d - 1$ ile test edilmesiyle $(q, a)$ ikilisinin bloğuna gider. $\delta(q, a) = (b, D, p)$ ise bu blok, $b$ ve $D$ için @eq:turm-move-numbers hesabını yapar ve $p$ durumunun bloğuna gider. $\delta(q, a)$ tanımsızsa çıktıya gider.
-3. *Çıktı.* $M$, kafadan itibaren $1^y$ ile ve diğer her hücre boş olarak durduğunda, $R$'nin rakamları $y$ tane birdir ve sonra sıfırlardır. Program, $R$'nin en düşük basamaklarındaki $1$ rakamlarını, her seferinde $d$'ye bölerek sayar ve $R_0$ içinde $y$ ile durur.
+3. *Çıktı.* $M$, kafadan itibaren $1^y$ ile ve diğer her hücre boş olarak durduğunda, $R$'nin basamakları $y$ tane birdir ve sonra sıfırlardır. Program, $R$'nin en düşük basamaklarındaki $1$'leri, her seferinde $d$'ye bölerek sayar ve $R_0$ içinde $y$ ile durur.
 
 $t$ üzerinden tümevarımla, program bir durumun bloğuna toplamda $(t+1)$-inci kez girdiğinde, $L$ ve $R$, $M$'nin $t$ adım sonraki şeridinin iki yarısıdır ve bu durum $M$'nin durumudur. Bu yüzden program ancak ve ancak $M$ duruyorsa durur ve $R_0$ içinde $f(x_1, \dots, x_k)$ bulunur.
 :::
@@ -74,7 +74,7 @@ Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu ancak v
 Bir yönü @thm:turm-simulates-regm, öbür yönü @thm:turm-regm-simulates verir.
 :::
 
-Aynısı kelimeler üzerindeki fonksiyonlar için de geçerlidir. $\Sigma$ üzerindeki bir kelime, @prop:rgm-strings önermesindeki bire bir örten tabanla bir sayıdır ve iki makine de iki biçim arasında dönüşüm yapar. Bundan sonra “hesaplanabilir” sözü ikisinden birini anlatır ve cilt, akıl yürütmeyi hangisi kısaltıyorsa o makineyi kullanır.
+Aynısı kelimeler üzerindeki fonksiyonlar için de geçerlidir. $\Sigma$ üzerindeki bir kelime, @prop:rgm-strings önermesindeki birebir örten tabanla bir sayıdır ve iki makine de iki biçim arasında dönüşüm yapar. Bundan sonra “hesaplanabilir” sözü ikisinden birini anlatır ve cilt, akıl yürütmeyi hangisi kısaltıyorsa o makineyi kullanır.
 
 ## İki yazmaç yeter
 

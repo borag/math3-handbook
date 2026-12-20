@@ -48,14 +48,14 @@ Malzemeleri tek tek gözden geçirin ve “pizzada var mı?” sorusunu evet iç
 $\{h, o, m\}$ kümesinin 8 alt kümesi, her biri kendi E ve H dizgisinin üstünde. Dizginin ilk harfi “$h$ alt kümede mi?” sorusunu cevaplar, ikincisi $o$'yu, üçüncüsü $m$'yi sorar.
 :::
 
-Her alt küme tek bir dizgi verir. Her dizgi de tek bir alt küme geri verir: E olan malzemeleri alın. Böylece alt kümeler ve dizgiler bire bir eşleşir ve alt küme sayısı dizgi sayısına eşittir: $2^3 = 8$.
+Her alt küme tek bir dizgi verir. Her dizgi de tek bir alt küme geri verir: E olan malzemeleri alın. Böylece alt kümeler ve dizgiler birebir eşleşir ve alt küme sayısı dizgi sayısına eşittir: $2^3 = 8$.
 
 ::: theorem thm:mpr-subsets (Alt kümelerin sayısı)
 $n$ elemanlı bir kümenin $2^n$ alt kümesi vardır.
 :::
 
 ::: proof
-Elemanları $a_1, a_2, \dots, a_n$ diye sabit bir sırayla yazın. Her $B$ alt kümesine, $a_j$ elemanı $B$'de ise $j$. yerinde E, değilse H olan, $\{\text{E}, \text{H}\}$ kümesinden $n$ uzunluğunda dizgiyi verin. Farklı alt kümeler bir $a_j$ elemanında ayrılır, bu yüzden dizgileri $j$. yerde ayrılır. Her dizgi bir alt kümeden gelir: $j$. yerinde E olan $a_j$ elemanlarının kümesinden. Demek ki bu kural alt kümeleri dizgilerle bire bir eşleştirir ve @thm:mpr-strings uyarınca $2^n$ dizgi vardır.
+Elemanları $a_1, a_2, \dots, a_n$ diye sabit bir sırayla yazın. Her $B$ alt kümesine, $a_j$ elemanı $B$'de ise $j$. yerinde E, değilse H olan, $\{\text{E}, \text{H}\}$ kümesinden $n$ uzunluğunda dizgiyi verin. Farklı alt kümeler bir $a_j$ elemanında ayrılır, bu yüzden dizgileri $j$. yerde ayrılır. Her dizgi bir alt kümeden gelir: $j$. yerinde E olan $a_j$ elemanlarının kümesinden. Demek ki bu kural alt kümeleri dizgilerle birebir eşleştirir ve @thm:mpr-strings uyarınca $2^n$ dizgi vardır.
 :::
 
 Bu ispat alt kümeleri doğrudan saymaz. Onları, sayması kolay olan dizgilerle eşleştirir. Bu kitaptaki sayımların çoğu böyle çalışır: aynı büyüklükte ve sayması daha kolay bir küme bulun.

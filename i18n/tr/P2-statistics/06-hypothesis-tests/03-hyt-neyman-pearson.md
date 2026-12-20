@@ -38,7 +38,7 @@ Madde 1. $f_0$ altında $\{L = \infty\}$ olayının olasılığı 0'dır, bu yü
 
 Neyman ve Pearson sonucu 1933 tarihli makalelerinde, basit bir hipotezin testi için en iyi bölgeyi bulma yolu olarak ispatladı [@neyman1933]. Makale ona bir ad vermedi. Neyman ona 1938'de lemma demeye başladı ve **Neyman-Pearson lemması** (Neyman-Pearson lemma) adı 1945'e gelindiğinde basılı yayınlarda yer alıyordu [@miller2026n].
 
-$\phi^*$ testi bir olabilirlik oranı testidir: alternatifin veriyi sıfır hipotezinden $k$'den büyük bir çarpan kadar daha iyi açıkladığı yerde reddeder. $\alpha$ büyüklüğünde olan ve $\alpha$ düzeyindeki testler arasında gücü en büyük olan teste, $\alpha$ düzeyinde en iyi test denir. Lemma, olabilirlik oranı testinin böyle bir test olduğunu söyler. @prop:hyt-no-two-sided-ump önermesinin ispatı daha fazlasını gösterir: her en iyi test, $\{L = k\}$ kümesinin dışında, olasılığı 0 olan bir küme hariç, $\phi^*$ ile aynıdır.
+$\phi^*$ testi bir olabilirlik oranı testidir: alternatifin veriyi sıfır hipotezinden $k$'den büyük bir çarpan kadar daha iyi açıkladığı yerde reddeder. $\alpha$ büyüklüğünde olan ve $\alpha$ düzeyindeki testler arasında gücü en büyük olan teste, $\alpha$ düzeyinde en iyi test denir. Lemma, olabilirlik oranı testinin böyle bir test olduğunu söyler. @prop:hyt-no-two-sided-ump önermesinin ispatı daha fazlasını gösterir: her en iyi test, $\{L = k\}$ kümesinin dışında, olasılığı 0 olan bir küme farkıyla, $\phi^*$ ile aynıdır.
 
 ## Üç örnek
 
@@ -69,7 +69,7 @@ $n = 10$ ve $p = \frac12$ olan bir binom sayısı için, $c = 6, \ldots, 10$ de�
 :::
 
 ::: pitfall pit:hyt-randomization (Uygulamada rastgeleleştirilmiş testler)
-Az kişi, bir zar iyi geldi diye bir sıfır hipotezini reddeder ve aynı veriye sahip iki analizci ters kararlara varabilir. Uygulamada p-değerini bildirin ya da 0.0107 büyüklüğündeki rastgeleleştirilmemiş testi kullanın ve bunu belirtin. Rastgeleleştirilmiş test kuramın bir aracıdır: her $\alpha$ için en iyi testin var olmasını sağlar ve gücü, rastgeleleştirilmemiş testlerin gücü için bir üst sınırdır.
+Az kişi, bir zar iyi geldi diye bir sıfır hipotezini reddeder ve aynı veriye sahip iki analizci ters kararlara varabilir. Uygulamada p-değerini bildirin ya da 0.0107 büyüklüğündeki rastgeleleştirilmemiş testi kullanın ve bunu belirtin. Rastgeleleştirilmiş test teorinin bir aracıdır: her $\alpha$ için en iyi testin var olmasını sağlar ve gücü, rastgeleleştirilmemiş testlerin gücü için bir üst sınırdır.
 :::
 
 ::: check chk:hyt-neyman-pearson

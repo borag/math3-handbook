@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:cof-regular
 1. $\aleph_{17}$ ve $\aleph_{\omega + 5}$ ardıl kardinallerdir, bu yüzden düzenlidir. $\operatorname{cf} \aleph_{\omega^2} = \operatorname{cf} \omega^2 = \omega$, bu yüzden $\aleph_{\omega^2}$ tekildir.
 2. $\operatorname{cf} \aleph_{\omega_1 + \omega} = \operatorname{cf} (\omega_1 + \omega) = \omega$.
-3. Birleşim sınırında; bu sınır her $\gamma \in X$ için $\gamma$'dan $\kappa$'ya bir bire bir fonksiyon seçer.
+3. Birleşim sınırında; bu sınır her $\gamma \in X$ için $\gamma$'dan $\kappa$'ya bir birebir fonksiyon seçer.
 :::
 
 ::: answer chk:cof-konig
@@ -118,7 +118,7 @@ $\kappa = \aleph_\omega$ ile @cor:cof-cof-power, $\operatorname{cf} 2^{\aleph_\o
 :::
 
 ::: solution exr:cof-konig-paper
-$\lambda_n = \kappa_{n + 1}$ alın. O zaman $\kappa_n < \lambda_n$ ve @thm:cof-konig, $\sum_n \kappa_n < \prod_n \kappa_{n + 1}$ verir. $\kappa_0 \ge 1$ olduğundan, $0$ konumuna $0$ bileşenini ekleyen dönüşüm, $\prod_n \kappa_{n + 1}$ kümesinden $\prod_n \kappa_n$ kümesine bire bir bir fonksiyondur. $\kappa_0 = 0$ ise $\prod_n \kappa_n$ çarpımı $0$'dır. $\kappa_n = \aleph_n$ için zayıf biçim $\aleph_\omega = \sum_n \aleph_n < \prod_n \aleph_n \le \aleph_\omega^{\aleph_0}$ verir. Okuma kısmının sabit bir cevabı yoktur.
+$\lambda_n = \kappa_{n + 1}$ alın. O zaman $\kappa_n < \lambda_n$ ve @thm:cof-konig, $\sum_n \kappa_n < \prod_n \kappa_{n + 1}$ verir. $\kappa_0 \ge 1$ olduğundan, $0$ konumuna $0$ bileşenini ekleyen dönüşüm, $\prod_n \kappa_{n + 1}$ kümesinden $\prod_n \kappa_n$ kümesine birebir bir fonksiyondur. $\kappa_0 = 0$ ise $\prod_n \kappa_n$ çarpımı $0$'dır. $\kappa_n = \aleph_n$ için zayıf biçim $\aleph_\omega = \sum_n \aleph_n < \prod_n \aleph_n \le \aleph_\omega^{\aleph_0}$ verir. Okuma kısmının sabit bir cevabı yoktur.
 :::
 
 ::: solution exr:cof-hausdorff-paper

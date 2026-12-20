@@ -16,7 +16,7 @@ Eleman sayısı sonlu olan cisme **sonlu cisim** (finite field) denir. Sonlu cis
 
 Sonlu bir $F$ cismi $\mathbb{Q}$'yu içeremez, bu yüzden karakteristiği bir $p$ asalıdır ve asal cismi $\mathbb{F}_p$'dir. O zaman $F$, $\mathbb{F}_p$ üzerinde sonlu bir $n$ boyutlu vektör uzayıdır ve $p^n$ elemanı vardır. Bu, A2 içindeki @prop:fld-finite-field-size önermesidir. Bölüm 1'in diliyle $F/\mathbb{F}_p$, $n$ dereceli sonlu bir genişlemedir.
 
-Demek ki 6, 10 ya da 12 elemanlı bir cisim yoktur. Soru bunun tersidir: hangi $q = p^n$ asal kuvvetleri için $q$ elemanlı bir cisim vardır ve kaç tane vardır? @sec:ffld-exist şöyle cevap verir: her $q$ için izomorfizmaya kadar tek bir tane.
+Demek ki 6, 10 ya da 12 elemanlı bir cisim yoktur. Soru bunun tersidir: hangi $q = p^n$ asal kuvvetleri için $q$ elemanlı bir cisim vardır ve kaç tane vardır? @sec:ffld-exist şöyle cevap verir: her $q$ için izomorfizma farkıyla tek bir tane.
 
 ## İndirgenemez bir polinomdan cisim kurmak
 

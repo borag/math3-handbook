@@ -24,8 +24,8 @@ $x$, $p$ periyotlu bir periyodik nokta olsun ve $J_x$, @prop:erg-periodic-integr
 :::
 
 ::: exercise exr:erg-benford-seven {level=2}
-1. $2^n$ sayısının ilk rakamının $7$ olduğu $n \le N$ değerlerinin oranının $\log_{10} \frac87 = 0.05799$ sayısına yakınsadığını gösterin. Paket, $N = 10^5$ için böyle $5797$ tane $n$ sayar. En küçük $n$ değerini bulun.
-2. $2^n$ sayısının ilk iki rakamının $77$ olduğu $n \le N$ değerlerinin oranının limitini bulun.
+1. $2^n$ sayısının ilk basamağının $7$ olduğu $n \le N$ değerlerinin oranının $\log_{10} \frac87 = 0.05799$ sayısına yakınsadığını gösterin. Paket, $N = 10^5$ için böyle $5797$ tane $n$ sayar. En küçük $n$ değerini bulun.
+2. $2^n$ sayısının ilk iki basamağının $77$ olduğu $n \le N$ değerlerinin oranının limitini bulun.
 :::
 
 ::: exercise exr:erg-tent-average {level=2}
@@ -52,7 +52,7 @@ $\rho$, @eq:erg-logistic-density yoğunluğu olsun.
 $D(x) = 2x \bmod 1$ ve $\varphi(x) = \cos 2\pi x$ olsun.
 
 1. $D$ dönüşümünün sonsuz sayıda değişmez integrali olduğunu gösterin.
-2. $x$ sayısının ikili rakamları $0^{m_1} (01)^{m_2} 0^{m_3} (01)^{m_4} \cdots$ olsun. Burada $0^m$, $m$ tane sıfırdan oluşan bir blok ve $(01)^m$, $01$ dizisinin $m$ kopyasıdır. $m_k$ yeterince hızlı büyürse, örneğin $m_k = k!$ ise, $A_n \varphi(x)$ dizisinin üst limitinin $1$ ve alt limitinin $-\frac12$ olduğunu gösterin.
+2. $x$ sayısının ikili basamakları $0^{m_1} (01)^{m_2} 0^{m_3} (01)^{m_4} \cdots$ olsun. Burada $0^m$, $m$ tane sıfırdan oluşan bir blok ve $(01)^m$, $01$ dizisinin $m$ kopyasıdır. $m_k$ yeterince hızlı büyürse, örneğin $m_k = k!$ ise, $A_n \varphi(x)$ dizisinin üst limitinin $1$ ve alt limitinin $-\frac12$ olduğunu gösterin.
 :::
 
 ::: exercise exr:erg-kac-two-state {level=2}
@@ -72,7 +72,7 @@ $D(x) = 2x \bmod 1$ ve $\varphi(x) = \cos 2\pi x$ olsun.
 `ergodic` paketinin `Average`, `Discrepancy`, `Rotation`, `LeadingDigits` ve `LeadingDigitsLog` fonksiyonlarını kullanın.
 
 1. $\alpha$ altın sayı ve $\alpha = \sqrt2$ için, $N = 10, 10^2, \ldots, 10^5$ değerlerinde $k\alpha$, $k < N$ dizisi için $N D_N^*$ değerini hesaplayın. Hangisi daha hızlı büyür ve $N D_N^* / \log N$ nasıl davranır?
-2. $n \le 10^5$ için $2^n$ sayısının ilk rakamlarını iki yolla sayın ve $n \log_{10} 2$ sayısının kesir kısmının bir $\log_{10} d$ değerine en çok yaklaştığı $n$ değerini bulun.
+2. $n \le 10^5$ için $2^n$ sayısının ilk basamaklarını iki yolla sayın ve $n \log_{10} 2$ sayısının kesir kısmının bir $\log_{10} d$ değerine en çok yaklaştığı $n$ değerini bulun.
 3. $0.1$ sayısının $10^7$ kopyasını telafili toplamayla ve telafisiz olarak toplayın, iki toplamı da $10^6$ ile karşılaştırın.
 :::
 

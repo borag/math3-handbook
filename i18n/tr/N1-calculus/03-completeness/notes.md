@@ -18,7 +18,7 @@ Karl Weierstrass, 1860'lardan itibaren Berlin'de verdiği derslerde, sayılardan
 
 ## Buradan nereye
 
-Bölüm 4, seriler için Cauchy ölçütünü ve terimleri negatif olmayan seriler için monoton yakınsaklık teoremini kullanır. Bölüm 6, uç değer teoremini @thm:bolzano-weierstrass ile ispatlar: kapalı ve sınırlı bir aralıkta sürekli bir fonksiyon bir maksimuma ulaşır. Aynı teorem, integral kuramının ihtiyaç duyduğu, böyle bir fonksiyonun düzgün sürekliliğini de verir. Bölüm 16, $e = \sum 1/k!$ eşitliğini ispatlar ve üstel fonksiyonu tanımlar. Sonraki ciltlerde Cauchy ölçütü bir tam metrik uzayın tanımı olur, Bolzano-Weierstrass teoremi de $\mathbb{R}^n$ içindeki kapalı ve sınırlı kümelerin kompaktlığı olur. Bölüm 13, Heron yinelemesinin $x^2 - c = 0$ için Newton yöntemi olduğunu gösterir ve Newton yönteminin basit bir kökün yakınında doğru basamak sayısını ikiye katladığını ispatlar.
+Bölüm 4, seriler için Cauchy ölçütünü ve terimleri negatif olmayan seriler için monoton yakınsaklık teoremini kullanır. Bölüm 6, uç değer teoremini @thm:bolzano-weierstrass ile ispatlar: kapalı ve sınırlı bir aralıkta sürekli bir fonksiyon bir maksimuma ulaşır. Aynı teorem, integral teorisinin ihtiyaç duyduğu, böyle bir fonksiyonun düzgün sürekliliğini de verir. Bölüm 16, $e = \sum 1/k!$ eşitliğini ispatlar ve üstel fonksiyonu tanımlar. Sonraki ciltlerde Cauchy ölçütü bir tam metrik uzayın tanımı olur, Bolzano-Weierstrass teoremi de $\mathbb{R}^n$ içindeki kapalı ve sınırlı kümelerin kompaktlığı olur. Bölüm 13, Heron yinelemesinin $x^2 - c = 0$ için Newton yöntemi olduğunu gösterir ve Newton yönteminin basit bir kökün yakınında doğru basamak sayısını ikiye katladığını ispatlar.
 
 ## Başka kitaplar
 

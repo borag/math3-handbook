@@ -31,7 +31,7 @@ reviewed_by: ""
 ::: answer chk:pc-congruences
 1. Üçü de doğrudur: $39 - 4 = 35 = 5 \cdot 7$, $-3 - 11 = -14 = -2 \cdot 7$ ve $100 - 1 = 99 = 9 \cdot 11$.
 2. $2^3 = 8 \equiv 1 \pmod{7}$, bu yüzden $2^{20} = (2^3)^6 \cdot 2^2 \equiv 4$. Kalan 4'tür.
-3. $3^4 = 81 \equiv 1 \pmod{10}$ ve $2026 = 4 \cdot 506 + 2$, bu yüzden $3^{2026} \equiv 3^2 = 9$. Son rakam 9'dur.
+3. $3^4 = 81 \equiv 1 \pmod{10}$ ve $2026 = 4 \cdot 506 + 2$, bu yüzden $3^{2026} \equiv 3^2 = 9$. Son basamak 9'dur.
 4. $n = 2k$ ise $n^2 = 4k^2 \equiv 0$. $n = 2k + 1$ ise $n^2 = 4(k^2 + k) + 1 \equiv 1 \pmod{4}$.
 :::
 
@@ -92,9 +92,9 @@ $13^2 = 169 > 150$ olduğundan 150'ye kadar olan bir bileşik sayının en çok 
 :::
 
 ::: solution exr:pc-div-tests
-1. $10 \equiv 1 \pmod{3}$, bu yüzden $10^i \equiv 1$ ve $n = \sum d_i 10^i \equiv \sum d_i$. Böylece ancak ve ancak 3 rakamlar toplamını bölüyorsa $3 \mid n$ olur.
-2. $10 \equiv -1 \pmod{11}$, bu yüzden $10^i \equiv (-1)^i$ ve $n \equiv \sum (-1)^i d_i$. Böylece ancak ve ancak 11, rakamların son rakamdan başlayarak alınan dönüşümlü toplamını bölüyorsa $11 \mid n$ olur.
-3. Rakamlar toplamı 28'dir ve bu hem 3 hem 9 modülünde $\equiv 1$'dir, bu yüzden 918 082 ikisine de bölünmez. Dönüşümlü toplam $2 - 8 + 0 - 8 + 1 - 9 = -22$'dir, bu yüzden 11 onu böler. Gerçekten $918\,082 = 11 \cdot 83\,462$.
+1. $10 \equiv 1 \pmod{3}$, bu yüzden $10^i \equiv 1$ ve $n = \sum d_i 10^i \equiv \sum d_i$. Böylece ancak ve ancak 3 basamaklar toplamını bölüyorsa $3 \mid n$ olur.
+2. $10 \equiv -1 \pmod{11}$, bu yüzden $10^i \equiv (-1)^i$ ve $n \equiv \sum (-1)^i d_i$. Böylece ancak ve ancak 11, basamakların son basamaktan başlayarak alınan dönüşümlü toplamını bölüyorsa $11 \mid n$ olur.
+3. Basamaklar toplamı 28'dir ve bu hem 3 hem 9 modülünde $\equiv 1$'dir, bu yüzden 918 082 ikisine de bölünmez. Dönüşümlü toplam $2 - 8 + 0 - 8 + 1 - 9 = -22$'dir, bu yüzden 11 onu böler. Gerçekten $918\,082 = 11 \cdot 83\,462$.
 :::
 
 ::: solution exr:pc-lean-euclid

@@ -50,7 +50,7 @@ $$ \chi_S(n) = \begin{cases} 1 & \text{eğer } n \in S, \\ 0 & \text{eğer } n \
 Örneğin çift sayılar kümesinin göstergesi $(1, 0, 1, 0, 1, \dots)$, boş kümenin göstergesi $(0, 0, 0, \dots)$'dır.
 
 ::: corollary cor:card-power-nat-uncountable (Doğal sayıların alt kümeleri)
-$S \mapsto \chi_S$ fonksiyonu, $\mathcal{P}(\mathbb{N})$'den $\{0, 1\}^{\mathbb{N}}$'ye giden bire bir örten bir fonksiyondur. Dolayısıyla $\mathcal{P}(\mathbb{N})$ sayılamazdır.
+$S \mapsto \chi_S$ fonksiyonu, $\mathcal{P}(\mathbb{N})$'den $\{0, 1\}^{\mathbb{N}}$'ye giden birebir örten bir fonksiyondur. Dolayısıyla $\mathcal{P}(\mathbb{N})$ sayılamazdır.
 :::
 
 ::: proof
@@ -61,20 +61,20 @@ Kümeler diliyle köşegen yöntemi şöyle okunur: $\mathbb{N}$'nin alt kümele
 
 ## Gerçek sayılar
 
-Her $x \in \{0, 1\}^{\mathbb{N}}$ dizisi, ondalık gösterimde $0.x_0 x_1 x_2 \dots$ gerçek sayısını verir. Bu, bütün rakamları 0 veya 1 olan, $[0, 1)$ içinde bir sayıdır. İki farklı dizi iki farklı sayı verir. İki ondalık açılımı olan sayılar yalnızca, açılımlarından biri sonsuz bir 9'lar dizisiyle biten sayılardır, örneğin $0.0999\dots = 0.1$. Bu dizilerde ise 9 yoktur. N1, Bölüm 1 ondalık gösterimler hakkındaki bu olguları ispatlar. Böylece $\{0, 1\}^{\mathbb{N}}$'den $[0, 1)$'e giden fonksiyon bire birdir.
+Her $x \in \{0, 1\}^{\mathbb{N}}$ dizisi, ondalık gösterimde $0.x_0 x_1 x_2 \dots$ gerçek sayısını verir. Bu, bütün basamakları 0 veya 1 olan, $[0, 1)$ içinde bir sayıdır. İki farklı dizi iki farklı sayı verir. İki ondalık açılımı olan sayılar yalnızca, açılımlarından biri sonsuz bir 9'lar dizisiyle biten sayılardır, örneğin $0.0999\dots = 0.1$. Bu dizilerde ise 9 yoktur. N1, Bölüm 1 ondalık gösterimler hakkındaki bu olguları ispatlar. Böylece $\{0, 1\}^{\mathbb{N}}$'den $[0, 1)$'e giden fonksiyon birebirdir.
 
 ::: example ex:card-reals-uncountable (Gerçek sayılar sayılamazdır)
-$[0, 1)$ sayılabilir olsaydı, bir $g \colon [0, 1) \to \mathbb{N}$ bire bir fonksiyonu olurdu. Bunu yukarıdaki bire bir fonksiyonla bileştirirsek $\{0, 1\}^{\mathbb{N}}$'den $\mathbb{N}$'ye giden bire bir bir fonksiyon elde ederdik. O zaman $\{0, 1\}^{\mathbb{N}}$ sayılabilir olurdu, ki bu yanlıştır. Demek ki $[0, 1)$ sayılamazdır ve onu içeren $\mathbb{R}$ de öyledir. N1, Bölüm 1 iç içe aralıklarla ikinci bir ispat verir.
+$[0, 1)$ sayılabilir olsaydı, bir $g \colon [0, 1) \to \mathbb{N}$ birebir fonksiyonu olurdu. Bunu yukarıdaki birebir fonksiyonla bileştirirsek $\{0, 1\}^{\mathbb{N}}$'den $\mathbb{N}$'ye giden birebir bir fonksiyon elde ederdik. O zaman $\{0, 1\}^{\mathbb{N}}$ sayılabilir olurdu, ki bu yanlıştır. Demek ki $[0, 1)$ sayılamazdır ve onu içeren $\mathbb{R}$ de öyledir. N1, Bölüm 1 iç içe aralıklarla ikinci bir ispat verir.
 :::
 
 $\mathbb{Q}$ sayılabilir, $\mathbb{R}$ sayılamaz olduğundan gerçek sayıların çoğu irrasyoneldir (@exr:card-irrationals-uncountable). Sonlu metinlerin kümesi sayılabilir olduğundan (@sec:unions-products), gerçek sayıların çoğunun hiçbir sonlu tanımı yoktur. Adlandırabileceğiniz veya hesaplayabileceğiniz her sayı, sayılabilir çoklukta sayıdan biridir.
 
 ::: pitfall pit:card-diagonal-rationals
-Bu yöntemi, $[0, 1)$ içindeki rasyonel sayıların ondalık yazılmış bir $r_0, r_1, r_2, \dots$ listesine uygulayın: $r_k$'nin $k$. rakamını değiştirin. Listede olmayan bir gerçek sayı elde edersiniz. Bu bir çelişki değildir. Yeni sayı rasyonel değildir, bu yüzden rasyonellerin listesinde olması gerekmez. Köşegen yöntemi, bir listenin istediğiniz kümenin bir elemanını dışarıda bıraktığını gösterir. Yeni nesnenin o kümeye ait olduğunu ayrıca kontrol etmelisiniz.
+Bu yöntemi, $[0, 1)$ içindeki rasyonel sayıların ondalık yazılmış bir $r_0, r_1, r_2, \dots$ listesine uygulayın: $r_k$'nin $k$. basamağını değiştirin. Listede olmayan bir gerçek sayı elde edersiniz. Bu bir çelişki değildir. Yeni sayı rasyonel değildir, bu yüzden rasyonellerin listesinde olması gerekmez. Köşegen yöntemi, bir listenin istediğiniz kümenin bir elemanını dışarıda bıraktığını gösterir. Yeni nesnenin o kümeye ait olduğunu ayrıca kontrol etmelisiniz.
 :::
 
 ::: pitfall pit:card-diagonal-nines
-On ondalık rakamın hepsiyle “her köşegen rakamını değiştirin” kuralı başarısız olabilir. Yeni rakamlar 9'larla biterse yeni sayının, listede bulunan ikinci bir açılımı olabilir. Örneğin $0.1999\dots$ ve $0.2000\dots$ aynı sayıdır. Yeni rakamı 0 veya 9 olmayan iki rakamdan seçin: köşegen rakamı 5 değilse $d_k = 5$, 5 ise $d_k = 4$ alın. Bizim ispatımız yalnızca 0 ve 1 rakamlarını kullandığı için bu sorundan kaçınır.
+On ondalık basamağın hepsiyle “her köşegen basamağını değiştirin” kuralı başarısız olabilir. Yeni basamaklar 9'larla biterse yeni sayının, listede bulunan ikinci bir açılımı olabilir. Örneğin $0.1999\dots$ ve $0.2000\dots$ aynı sayıdır. Yeni basamağı 0 veya 9 olmayan iki basamaktan seçin: köşegen basamağı 5 değilse $d_k = 5$, 5 ise $d_k = 4$ alın. Bizim ispatımız yalnızca 0 ve 1 basamaklarını kullandığı için bu sorundan kaçınır.
 :::
 
 ::: check chk:card-diagonal

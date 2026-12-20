@@ -19,7 +19,7 @@ Her $G$ grubu, $S_G$ simetrik grubunun bir alt grubuna izomorftur. $G$ mertebesi
 :::
 
 ::: proof
-$G$ kendi üzerinde soldan çarpmayla etki etsin. @prop:act-action-hom gereğince bu etki, $\lambda(g)(x) = gx$ olan bir $\lambda : G \to S_G$ homomorfizması verir. Çekirdeği, her $x$ için $gx = x$ olan $g$ elemanlarının kümesidir. $x = e$ almak $g = e$ verir. Demek ki $\lambda$ bire birdir (@prop:hom-injective-kernel) ve $G$, görüntüsüne, yani $S_G$'nin bir alt grubuna izomorftur. $|G| = n$ ise $G$'nin elemanlarını 1'den $n$'ye kadar numaralandırın. Bu, $S_G$ ile $S_n$'i özdeşleştirir.
+$G$ kendi üzerinde soldan çarpmayla etki etsin. @prop:act-action-hom gereğince bu etki, $\lambda(g)(x) = gx$ olan bir $\lambda : G \to S_G$ homomorfizması verir. Çekirdeği, her $x$ için $gx = x$ olan $g$ elemanlarının kümesidir. $x = e$ almak $g = e$ verir. Demek ki $\lambda$ birebirdir (@prop:hom-injective-kernel) ve $G$, görüntüsüne, yani $S_G$'nin bir alt grubuna izomorftur. $|G| = n$ ise $G$'nin elemanlarını 1'den $n$'ye kadar numaralandırın. Bu, $S_G$ ile $S_n$'i özdeşleştirir.
 :::
 
 ::: example ex:act-cayley-examples (Permütasyon grubu olarak gruplar)

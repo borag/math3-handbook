@@ -156,7 +156,7 @@ $$ \Big| y_m(t) - y_0 - \int_a^t f(s, y_m(s)) \, ds \Big| \le M\tau = \frac{Mh}{
 ::: solution exr:asc-no-inverse
 1. İntegrali $y = x$ noktasında bölün:
 $$ u(x) = (1 - x) \int_0^x y f(y) \, dy + x \int_x^1 (1 - y) f(y) \, dy . $$
-Çarpım kuralı ve analizin temel teoremi $u'(x) = -\int_0^x y f(y) \, dy + \int_x^1 (1 - y) f(y) \, dy$ verir, çünkü $f(x)$ içeren terimler birbirini götürür. Sonra $u''(x) = -x f(x) - (1 - x) f(x) = -f(x)$ olur. Ayrıca $u(0) = u(1) = 0$. $Tf = 0$ ise $f = -(Tf)'' = 0$ olur, yani $T$ bire birdir.
+Çarpım kuralı ve analizin temel teoremi $u'(x) = -\int_0^x y f(y) \, dy + \int_x^1 (1 - y) f(y) \, dy$ verir, çünkü $f(x)$ içeren terimler birbirini götürür. Sonra $u''(x) = -x f(x) - (1 - x) f(x) = -f(x)$ olur. Ayrıca $u(0) = u(1) = 0$. $Tf = 0$ ise $f = -(Tf)'' = 0$ olur, yani $T$ birebirdir.
 2. $v = \sin(n\pi x)/(n\pi)^2$ fonksiyonu $-v'' = f_n$ ve $v(0) = v(1) = 0$ sağlar. $w = Tf_n - v$ farkı için $w'' = 0$ ve $w(0) = w(1) = 0$ olur, yani $w = 0$. Dolayısıyla $T f_n = f_n/(n\pi)^2$.
 3. $g_n = g + f_n/(n\pi)^2 = T(f + f_n)$ olsun. O zaman $\lVert g_n - g \rVert_\infty = 1/(n\pi)^2 \to 0$ olur, ama $T h = g_n$ ve $T h = g$ denklemlerinin $f + f_n$ ve $f$ çözümlerinin uzaklığı $\lVert f_n \rVert_\infty = 1$'dir. Bu yüzden $T$'nin görüntü kümesi üzerindeki $Tf \mapsto f$ ters dönüşümü hiçbir $g$ noktasında sürekli değildir ve sınırlı değildir.
 :::

@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:blue-flt
 1. $a^n + b^n = c^n$ ve $p$, $n$'yi bölüyorsa $(a^{n/p})^p + (b^{n/p})^p = (c^{n/p})^p$ olur. Her $n \ge 3$ ya $p \ge 3$ olan bir asal çarpana sahiptir ya da 4'e bölünür. $n = 4$ ve $n = 3$ durumları Fermat ve Euler'in eski teoremleridir, yani yalnızca $p \ge 5$ asalları kalır.
 2. Proje, teoremi Lean'de 1989 sonuna kadar yayımlanmış önermelerden oluşan bir listeden ispatlar ve bu önermeleri Lean'de ispatsız olarak yazar. Resimdeki gri düğümlerden biri olan Mazur'un 1977 tarihli teoremi böyle bir önermedir.
-3. Modern sayılar teorisinin ana nesnelerini, başkalarının kullanabileceği bir biçimde Mathlib'e getirmek. Ya da: insanların modern ispatı düğüm düğüm izleyebileceği bir belge vermek.
+3. Modern sayı teorisinin ana nesnelerini, başkalarının kullanabileceği bir biçimde Mathlib'e getirmek. Ya da: insanların modern ispatı düğüm düğüm izleyebileceği bir belge vermek.
 :::
 
 ::: answer chk:blue-contribute

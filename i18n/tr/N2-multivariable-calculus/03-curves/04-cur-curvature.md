@@ -16,7 +16,7 @@ $\boldsymbol{\beta}$, birim hızlı ve $C^2$ sınıfından bir eğri olsun ve bi
 $C^2$ sınıfından birim hızlı bir $\boldsymbol{\beta}$ eğrisi için $\kappa(s) = \lVert \boldsymbol{\beta}''(s) \rVert = \lVert \mathbf{T}'(s) \rVert$ sayısına eğrinin $s$ noktasındaki **eğrilik** (curvature) değeri denir. $C^2$ sınıfından regüler bir $\boldsymbol{\gamma}$ eğrisinin $t$ anındaki eğriliği, yay uzunluğuyla yeniden parametrizasyonunun (@thm:arc-length-parametrization) $s(t)$ noktasındaki eğriliğidir.
 :::
 
-Birim hızlı iki parametrizasyon birbirinden bir $s \mapsto \pm s + c$ dönüşümüyle elde edilir. Bu yüzden noktaların sırası dışında $\boldsymbol{\beta}''$ değerleri aynıdır ve eğrilik seçime bağlı değildir. Yönü ters çevirirsek $\mathbf{T}$ işaret değiştirir ama $\lVert \mathbf{T}' \rVert$ değişmez.
+Birim hızlı iki parametrizasyon birbirinden bir $s \mapsto \pm s + c$ dönüşümüyle elde edilir. Bu yüzden noktaların sırası farkıyla $\boldsymbol{\beta}''$ değerleri aynıdır ve eğrilik seçime bağlı değildir. Yönü ters çevirirsek $\mathbf{T}$ işaret değiştirir ama $\lVert \mathbf{T}' \rVert$ değişmez.
 
 ::: example ex:cur-line-circle (Doğrular ve çemberler)
 1. $\lVert \mathbf{u} \rVert = 1$ olmak üzere $\boldsymbol{\beta}(s) = \mathbf{a} + s\mathbf{u}$ doğrusunda $\boldsymbol{\beta}'' = \mathbf{0}$ olur, yani eğriliği 0'dır. Tersine, bir aralıkta $\kappa = 0$ ise $\mathbf{T}' = \mathbf{0}$ olur, dolayısıyla @prop:zero-derivative-constant gereğince $\mathbf{T}$ sabittir ve eğri bir doğrunun parçasıdır.

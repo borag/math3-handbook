@@ -10,7 +10,7 @@ $n$ sayısının bir [[integer-partition|tam sayı bölüntüsü]], toplamı $n$
 
 ## Glaisher teoremi
 
-$k \ge 2$ olsun. Her pozitif $q$ tam sayısı, $j \ge 0$ ve $k$, $p$'yi bölmeyecek biçimde, $q = p \cdot k^j$ olarak tek bir biçimde yazılabilir: sonuç tam sayı olduğu sürece $q$'yu $k$'ye bölün. Her $m \ge 0$ sayısının da $0 \le d_j < k$ rakamlarıyla tek bir $k$ tabanı gösterimi vardır: $m = d_0 + d_1 k + d_2 k^2 + \dots$. Dönüşümü bu iki olgu yürütür.
+$k \ge 2$ olsun. Her pozitif $q$ tam sayısı, $j \ge 0$ ve $k$, $p$'yi bölmeyecek biçimde, $q = p \cdot k^j$ olarak tek bir biçimde yazılabilir: sonuç tam sayı olduğu sürece $q$'yu $k$'ye bölün. Her $m \ge 0$ sayısının da $0 \le d_j < k$ basamaklarıyla tek bir $k$ tabanı gösterimi vardır: $m = d_0 + d_1 k + d_2 k^2 + \dots$. Dönüşümü bu iki olgu yürütür.
 
 ::: theorem thm:bij-glaisher (Glaisher teoremi)
 $k \ge 2$ ve $n \ge 0$ olsun. $n$ sayısının hiçbir parçası $k$ ile bölünmeyen bölüntülerinin sayısı, hiçbir parçası $k$ ya da daha fazla kez geçmeyen bölüntülerinin sayısına eşittir [@glaisher1883].
@@ -21,7 +21,7 @@ $\lambda$, hiçbir parçası $k$ ile bölünmeyen bir $n$ bölüntüsü olsun. $
 
 $g(\lambda)$ bölüntüsünün bir $q$ parçası $k \nmid p$ olmak üzere $p k^j$ biçimindedir ve bu biçim tektir. Yani $q$ parçalarının hepsi tek bir $p$ parça büyüklüğünden ve tek bir $j$ üssünden gelir ve $q$ tam $d_j < k$ kez geçer. Böylece $g(\lambda)$ ikinci türden bir bölüntüdür.
 
-Ters dönüşüm için $\mu$, her parçası $k$'den az kez geçen bir $n$ bölüntüsü olsun. Her $q$ parçasını $k \nmid p$ olmak üzere $p k^j$ diye yazın ve $q$'nun $d$ kopyasını $d k^j$ tane $p$ ile değiştirin. Sonuçta $k$ ile bölünen parça kalmaz. $p$ parçası artık $\sum_j d_j k^j$ kez geçer; burada $d_j < k$, $p k^j$ parçasının $\mu$ içinde kaç kez geçtiğidir. $k$ tabanı gösteriminin tekliği gereğince bu sayının rakamları $d_j$'lerdir, yani sonucun $g$ altındaki görüntüsü $\mu$'dür. Aynı biçimde $g(\lambda)$'nın tersi $\lambda$'dır.
+Ters dönüşüm için $\mu$, her parçası $k$'den az kez geçen bir $n$ bölüntüsü olsun. Her $q$ parçasını $k \nmid p$ olmak üzere $p k^j$ diye yazın ve $q$'nun $d$ kopyasını $d k^j$ tane $p$ ile değiştirin. Sonuçta $k$ ile bölünen parça kalmaz. $p$ parçası artık $\sum_j d_j k^j$ kez geçer; burada $d_j < k$, $p k^j$ parçasının $\mu$ içinde kaç kez geçtiğidir. $k$ tabanı gösteriminin tekliği gereğince bu sayının basamakları $d_j$'lerdir, yani sonucun $g$ altındaki görüntüsü $\mu$'dür. Aynı biçimde $g(\lambda)$'nın tersi $\lambda$'dır.
 :::
 
 ::: lean thm:bij-glaisher

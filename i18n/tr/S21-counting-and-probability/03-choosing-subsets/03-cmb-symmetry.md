@@ -14,7 +14,7 @@ $$ \binom{n}{k} = \binom{n}{n - k}. $$
 :::
 
 ::: proof
-Önce sayma yoluyla bir ispat. $S$, $n$ nesneden oluşan bir küme olsun. $k$ elemanlı her $A$ alt kümesini, $A$'da olmayan nesnelerden oluşan alt kümeyle eşleştirin. Bu ikinci alt kümenin $n - k$ elemanı vardır. Farklı $A$ alt kümeleri farklı nesneleri dışarıda bırakır, bu yüzden farklı alt kümelerin eşleri de farklıdır. $n - k$ elemanlı her $B$ alt kümesi, $B$'de olmayan nesnelerden oluşan alt kümenin eşidir. Böylece eşleme bire birdir ve iki tür alt kümenin sayısı aynıdır.
+Önce sayma yoluyla bir ispat. $S$, $n$ nesneden oluşan bir küme olsun. $k$ elemanlı her $A$ alt kümesini, $A$'da olmayan nesnelerden oluşan alt kümeyle eşleştirin. Bu ikinci alt kümenin $n - k$ elemanı vardır. Farklı $A$ alt kümeleri farklı nesneleri dışarıda bırakır, bu yüzden farklı alt kümelerin eşleri de farklıdır. $n - k$ elemanlı her $B$ alt kümesi, $B$'de olmayan nesnelerden oluşan alt kümenin eşidir. Böylece eşleme birebirdir ve iki tür alt kümenin sayısı aynıdır.
 
 Şimdi cebirle bir ispat. @thm:cmb-formula gereğince şu eşitlik vardır:
 $$ \binom{n}{n - k} = \frac{n!}{(n - k)! \, \bigl(n - (n - k)\bigr)!} = \frac{n!}{(n - k)! \, k!} = \binom{n}{k}. $$

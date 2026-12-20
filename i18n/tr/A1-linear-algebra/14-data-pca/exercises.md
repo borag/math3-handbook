@@ -124,7 +124,7 @@ $X$, kovaryans matrisi $S$ olan $N \times d$ boyutlu bir veri matrisi olsun.
 $Q = [\mathbf{q}_1 \cdots \mathbf{q}_d]$ bir ortogonal matris olsun ve $X_c\mathbf{q}_1, \dots, X_c\mathbf{q}_d$ yeni özelliklerinin korelasyonsuz olduğunu varsayın.
 
 1. Her $\mathbf{q}_j$'nin $S$'nin bir özvektörü olduğunu ispatlayın.
-2. $S$'nin özdeğerleri farklıysa $\mathbf{q}_j$'lerin, işaret ve sıra farkı dışında, temel doğrultular olduğunu ispatlayın.
+2. $S$'nin özdeğerleri farklıysa $\mathbf{q}_j$'lerin, işaret ve sıra farkıyla, temel doğrultular olduğunu ispatlayın.
 3. Özdeğerlerin eşit olduğu ve korelasyonsuz özelliklerin bir programın döndürdüğü eksenlerden gelmediği bir örnek verin.
 :::
 

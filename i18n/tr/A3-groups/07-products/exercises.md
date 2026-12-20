@@ -22,7 +22,7 @@ $G$'nin, $H$ ve $K$'nin iç direkt çarpımı olup olmadığına karar verin. De
 :::
 
 ::: exercise exr:sdp-small-semidirect {level=1}
-$2$ birimi $U(5)$ içinde 4 mertebelidir, bu yüzden $\varphi_h = \mu_{2^h}$, $\mathbb{Z}/4$'ün $\mathbb{Z}/5$ üzerindeki bir etkisidir. $G = \mathbb{Z}/5 \rtimes_\varphi \mathbb{Z}/4$ içinde:
+$2$ tersinir elemanı $U(5)$ içinde 4 mertebelidir, bu yüzden $\varphi_h = \mu_{2^h}$, $\mathbb{Z}/4$'ün $\mathbb{Z}/5$ üzerindeki bir etkisidir. $G = \mathbb{Z}/5 \rtimes_\varphi \mathbb{Z}/4$ içinde:
 
 1. $(1, 1)(2, 1)$ ve $(2, 1)(1, 1)$ çarpımlarını hesaplayın;
 2. $(0, 1)$ ve $(1, 1)$ elemanlarının mertebelerini bulun;
@@ -154,7 +154,7 @@ $N$ değişmeli olduğunda Schur-Zassenhaus teoremini ispatlayın. $|N| = m$ ve 
 :::
 
 ::: exercise exr:sdp-order-twelve {level=4 source=dummitfoote2004}
-İzomorfizmaya kadar mertebesi 12 olan tam olarak beş grup olduğunu gösterin.
+İzomorfizma farkıyla mertebesi 12 olan tam olarak beş grup olduğunu gösterin.
 
 1. Sylow 3-alt grubu normal ise @ex:sdp-order-12 örneğini kullanın ve orada bulunan dört grubun farklı olduğunu gösterin.
 2. Normal değilse dört Sylow 3-alt grubu olduğunu, bunların dışındaki elemanların normal bir Sylow 2-alt grubu $V$ oluşturduğunu, aşikâr olmayan bir etkiyle $G \cong V \rtimes \mathbb{Z}/3$ olduğunu ve $V \cong V_4$ olduğunu gösterin.

@@ -85,7 +85,7 @@ Vektör $\mathbf{u}_k = (a_{k+1}, a_k)$'dır, yani $a_k$ onun birinci değil iki
 :::
 
 ::: pitfall pit:eig-floating-binet
-Bilgisayarda @eq:eig-binet formülü büyük $k$ için yanlış rakamlar verir. Bir double (çift duyarlıklı sayı) yaklaşık 16 anlamlı rakam taşır ve $\varphi^k$'nin yuvarlama hatası $k$ ile büyür. Çift duyarlıkta yuvarlanmış formül, $k = 70$'e kadar tam döngüyle uyuşur. Bundan sonra ilk yanlış değer, kütüphanenin $\varphi^k$'yi nasıl hesapladığına bağlıdır: Python'un kuvvet fonksiyonuyla $k = 71$'de, Go'nunkiyle $k = 76$'da gelir. Tam değerler için indirgeme bağıntısını ya da $F$'nin kuvvetlerini tam sayılarla kullanın.
+Bilgisayarda @eq:eig-binet formülü büyük $k$ için yanlış basamaklar verir. Bir double (çift duyarlıklı sayı) yaklaşık 16 anlamlı basamak taşır ve $\varphi^k$'nin yuvarlama hatası $k$ ile büyür. Çift duyarlıkta yuvarlanmış formül, $k = 70$'e kadar tam döngüyle uyuşur. Bundan sonra ilk yanlış değer, kütüphanenin $\varphi^k$'yi nasıl hesapladığına bağlıdır: Python'un kuvvet fonksiyonuyla $k = 71$'de, Go'nunkiyle $k = 76$'da gelir. Tam değerler için indirgeme bağıntısını ya da $F$'nin kuvvetlerini tam sayılarla kullanın.
 :::
 
 ::: check chk:eig-recurrences

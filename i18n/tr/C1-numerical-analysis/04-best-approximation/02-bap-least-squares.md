@@ -31,7 +31,7 @@ $$ \langle f, g \rangle = \int_a^b f(x) g(x) w(x) \, dx . $$ {#eq:bap-weighted}
 $\deg p_k = k$ olan ve $j \ne k$ için $\langle p_j, p_k \rangle = 0$ sağlayan $p_0, p_1, p_2, \dots$ polinom dizisine $w$ ağırlığı için **ortogonal polinomlar** (orthogonal polynomials) dizisi denir. Her $p_k$'nin baş katsayısı 1 ise dizi moniktir.
 :::
 
-$1, x, x^2, \dots$ üzerine uygulanan [[gram-schmidt|Gram-Schmidt yöntemi]] (@thm:gram-schmidt) böyle bir dizi verir. Dizi, her $p_k$'de bir çarpana kadar tektir: $\mathcal{P}_{k - 1}$ ile ortogonal olan en çok $k$ dereceli polinomlar 1 boyutlu bir uzay oluşturur. $p_0, \dots, p_n$, $\mathcal{P}_n$ uzayının ortogonal tabanı olduğundan, ağırlıklı 2-normunda $n$. dereceden en iyi yaklaşım şudur:
+$1, x, x^2, \dots$ üzerine uygulanan [[gram-schmidt|Gram-Schmidt yöntemi]] (@thm:gram-schmidt) böyle bir dizi verir. Dizi, her $p_k$'de bir çarpan farkıyla tektir: $\mathcal{P}_{k - 1}$ ile ortogonal olan en çok $k$ dereceli polinomlar 1 boyutlu bir uzay oluşturur. $p_0, \dots, p_n$, $\mathcal{P}_n$ uzayının ortogonal tabanı olduğundan, ağırlıklı 2-normunda $n$. dereceden en iyi yaklaşım şudur:
 $$ p^*(x) = \sum_{k = 0}^{n} \frac{\langle f, p_k \rangle}{\langle p_k, p_k \rangle} \, p_k(x) . $$ {#eq:bap-ls-orth}
 Hiçbir matris çözülmez ve dereceyi artırmak, diğer terimleri değiştirmeden bir terim ekler.
 

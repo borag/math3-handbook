@@ -38,7 +38,7 @@ Bu fonksiyonlardan hangilerinin $[0, 1]$ üzerinde Riemann integrallenebilir old
 :::
 
 ::: exercise exr:leb-digit-seven {level=2}
-$A$, $[0, 1]$ içinde ondalık açılımında $7$ rakamı bulunmayan sayıların kümesi olsun.
+$A$, $[0, 1]$ içinde ondalık açılımında $7$ basamağı bulunmayan sayıların kümesi olsun.
 
 1. Her $n$ için $A$'nın, uzunluğu $10^{-n}$ olan $9^n$ kapalı aralığın birleşiminde yer aldığını gösterin.
 2. $A$'nın ölçüsünün sıfır olduğunu çıkarın.

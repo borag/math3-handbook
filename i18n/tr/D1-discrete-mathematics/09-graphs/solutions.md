@@ -72,7 +72,7 @@ $K_n$: $n$ köşe, $\binom{n}{2}$ ayrıt, her derece $n - 1$. $P_n$: $n$ köşe,
 1. Hayır: $C_4$ 2-düzenlidir ve $K_{1,3}$'ün derecesi 3 olan bir köşesi vardır.
 2. Evet. $C_4$ çizgesi $1, 2, 3, 4$ olsun. Ayrıtları, $\{1, 3\}$ kümesinin bir elemanı ile $\{2, 4\}$ kümesinin bir elemanından oluşan dört çifttir; yani $C_4$, tarafları $\{1, 3\}$ ve $\{2, 4\}$ olan $K_{2,2}$'dir.
 3. Hayır. İkisi de 6 köşeli ve 6 ayrıtlı 2-düzenli çizgedir, ama $C_6$'da üçgen yoktur, öbür çizgede iki üçgen vardır.
-4. Evet. İkisinin de 4 köşesi ve 5 ayrıtı vardır, bu yüzden ikisi de bir ayrıtı çıkarılmış $K_4$'tür. Birincide $uv$, ikincide $xy$ ayrıtı eksik olsun. $u$ ve $v$'yi $x$ ve $y$'ye gönderen her bire bir örten fonksiyon, eksik çifti eksik çifte gönderir; dolayısıyla beş ayrıtı beş ayrıta gönderir ve bir izomorfizmadır.
+4. Evet. İkisinin de 4 köşesi ve 5 ayrıtı vardır, bu yüzden ikisi de bir ayrıtı çıkarılmış $K_4$'tür. Birincide $uv$, ikincide $xy$ ayrıtı eksik olsun. $u$ ve $v$'yi $x$ ve $y$'ye gönderen her birebir örten fonksiyon, eksik çifti eksik çifte gönderir; dolayısıyla beş ayrıtı beş ayrıta gönderir ve bir izomorfizmadır.
 :::
 
 ::: solution exr:graph-adjacency-matrix

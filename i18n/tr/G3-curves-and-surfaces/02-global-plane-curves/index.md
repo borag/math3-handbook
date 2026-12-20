@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:gpc-opening içindeki üç kapalı eğri bir elips, bir sekiz şekli ve iç halkalı bir limaçondur. Her birinin çevresinde bir kez dolaşın ve teğetin doğrultusunu izleyin. Elipste teğet bir kez döner, sekiz şeklinde önce sola sonra aynı miktarda sağa döner, limaçonda ise iki kez döner. Dönme sayısı eğrinin dönme indeksidir. Bu bir tam sayıdır, eğri regüler kapalı eğriler üzerinden deforme edilirken değişmez ve basit bir kapalı eğri için $\pm 1$'dir.
+@fig:gpc-opening içindeki üç kapalı eğri bir elips, bir sekiz şekli ve iç halkalı bir limaçondur. Her birinin çevresinde bir kez dolaşın ve teğetin yönünü izleyin. Elipste teğet bir kez döner, sekiz şeklinde önce sola sonra aynı miktarda sağa döner, limaçonda ise iki kez döner. Dönme sayısı eğrinin dönme indeksidir. Bu bir tam sayıdır, eğri regüler kapalı eğriler üzerinden deforme edilirken değişmez ve basit bir kapalı eğri için $\pm 1$'dir.
 
 ::: figure fig:gpc-opening {fig=g3-gpc-opening width=1.0}
 Bir elips, bir sekiz şekli ve $r = \frac12 + \cos t$ limaçonu. Her birinde birkaç noktada birim teğet gösterilmiştir. Her eğrinin altında aynı teğetler tek bir noktadan başlar, uzunlukları eğri boyunca büyür ve açık renkli bir sarmal bütün teğetlerin uçlarını birleştirir. Teğet elipste bir kez, sekiz şeklinde toplamda hiç, limaçonda ise iki kez döner.

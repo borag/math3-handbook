@@ -29,7 +29,7 @@ $$ \operatorname{cond}(A) = \lVert\, |A^{-1}| \, |A| \,\rVert_\infty . $$ {#eq:c
 
 Bu sayılarla yukarıdaki eşitsizlik $\lVert \Delta x \rVert_\infty \le \varepsilon ( 2 \operatorname{cond}(A, x) \lVert x \rVert_\infty + \operatorname{cond}(A) \lVert \Delta x \rVert_\infty )$ verir. Bu yüzden $\varepsilon \operatorname{cond}(A) < 1$ için şu eşitsizlik elde edilir:
 $$ \frac{\lVert \Delta x \rVert_\infty}{\lVert x \rVert_\infty} \le \frac{2 \varepsilon \operatorname{cond}(A, x)}{1 - \varepsilon \operatorname{cond}(A)} . $$ {#eq:cond-componentwise-bound}
-Bu, @eq:cond-componentwise-change değişimleri için @eq:cond-perturbation eşitsizliğinin benzeridir ve 2 çarpanına kadar keskindir [@higham2002, Kısım 7.2].
+Bu, @eq:cond-componentwise-change değişimleri için @eq:cond-perturbation eşitsizliğinin benzeridir ve 2 çarpanı farkıyla keskindir [@higham2002, Kısım 7.2].
 
 Üç sayı sıralıdır:
 $$ \operatorname{cond}(A, x) \le \operatorname{cond}(A) \le \kappa_\infty(A) . $$ {#eq:cond-order}

@@ -1,5 +1,5 @@
 ---
-title: Geodezik eğrilik
+title: Jeodezik eğrilik
 source: content/G3-curves-and-surfaces/08-geodesics/02-geo-geodesic-curvature.md
 source_hash: "0d3a6f21"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,18 +12,18 @@ Bu kısımda $S$, bir birim normal alan $\mathbf{N}$ ile yönlendirilmiştir. Ya
 
 ## Eğriliğin iki kısmı
 
-::: definition def:geo-geodesic-curvature (Geodezik eğrilik)
-Yönlendirilmiş $S$ yüzeyi üzerindeki birim hızlı $\boldsymbol{\alpha}$ eğrisi için şu fonksiyona **geodezik eğrilik** (geodesic curvature) denir:
+::: definition def:geo-geodesic-curvature (Jeodezik eğrilik)
+Yönlendirilmiş $S$ yüzeyi üzerindeki birim hızlı $\boldsymbol{\alpha}$ eğrisi için şu fonksiyona **jeodezik eğrilik** (geodesic curvature) denir:
 $$ \kappa_g = \langle \boldsymbol{\alpha}'', \mathbf{N} \times \mathbf{T} \rangle . $$ {#eq:geo-kg}
-Herhangi bir parametreli regüler eğri için bir noktadaki $\kappa_g$, eğrinin aynı yöndeki yay uzunluğu yeniden parametrizasyonunun o noktadaki geodezik eğriliğidir.
+Herhangi bir parametreli regüler eğri için bir noktadaki $\kappa_g$, eğrinin aynı yöndeki yay uzunluğu yeniden parametrizasyonunun o noktadaki jeodezik eğriliğidir.
 :::
 
-$\mathbf{N} = (0, 0, 1)$ normaline sahip bir düzlemde $\mathbf{N} \times \mathbf{T}$ vektörü $J\mathbf{T}$'dir ve $\kappa_g$, @def:gpc-signed-curvature içindeki işaretli eğrilik $\kappa_s$ olur. Yani geodezik eğriliğin, $\kappa_s$ gibi bir işareti vardır. $\mathbf{N}$'yi ya da eğrinin yönünü değiştirirsek işareti değişir.
+$\mathbf{N} = (0, 0, 1)$ normaline sahip bir düzlemde $\mathbf{N} \times \mathbf{T}$ vektörü $J\mathbf{T}$'dir ve $\kappa_g$, @def:gpc-signed-curvature içindeki işaretli eğrilik $\kappa_s$ olur. Yani jeodezik eğriliğin, $\kappa_s$ gibi bir işareti vardır. $\mathbf{N}$'yi ya da eğrinin yönünü değiştirirsek işareti değişir.
 
 ::: theorem thm:geo-curvature-split (Eğrilik iki kısma ayrılır)
-$\boldsymbol{\alpha}$, yönlendirilmiş $S$ yüzeyi üzerinde, eğriliği $\kappa$, normal eğriliği $k_n$ ve geodezik eğriliği $\kappa_g$ olan birim hızlı bir eğri olsun. O zaman
+$\boldsymbol{\alpha}$, yönlendirilmiş $S$ yüzeyi üzerinde, eğriliği $\kappa$, normal eğriliği $k_n$ ve jeodezik eğriliği $\kappa_g$ olan birim hızlı bir eğri olsun. O zaman
 $$ \boldsymbol{\alpha}'' = k_n\,\mathbf{N} + \kappa_g\,\mathbf{N} \times \mathbf{T} , \qquad \frac{D\boldsymbol{\alpha}'}{ds} = \kappa_g\,\mathbf{N} \times \mathbf{T} , \qquad \kappa^2 = k_n^2 + \kappa_g^2 . $$ {#eq:geo-split}
-Geodezik eğrilik yalnızca birinci temel forma ve yönlendirmeye bağlıdır: yönlendirmeyi koruyan bir yerel izometri $\kappa_g$'yi korur.
+Jeodezik eğrilik yalnızca birinci temel forma ve yönlendirmeye bağlıdır: yönlendirmeyi koruyan bir yerel izometri $\kappa_g$'yi korur.
 :::
 
 ::: proof
@@ -34,7 +34,7 @@ Son iddia için ikinci formül $\kappa_g = \langle D\boldsymbol{\alpha}'/ds, \ma
 
 Demek ki $S$ üzerindeki bir eğrinin $\kappa\,\mathbf{n}$ eğrilik vektörünün yüzeyi çaprazlayan bir kısmı ve yüzey boyunca uzanan bir kısmı vardır. Birinci kısım, @thm:gmap-meusnier gereğince aynı teğete sahip bütün eğriler için aynıdır. İkinci kısım, yüzey üzerindeki bir böceğin hissettiği dönmedir ve yalnızca ikincisi içseldir.
 
-Dış normali $\mathbf{N}(\mathbf{p}) = \mathbf{p}$ olan birim küre üzerinde, $d\mathbf{N}_{\mathbf{p}}$ birim dönüşüm olduğundan @eq:gmap-kn-second gereğince her eğrinin $k_n = -1$'dir. $v = v_0$ enlem çemberinin yarıçapı $\cos v_0$ olduğundan $\kappa = 1/\cos v_0$ olur. @eq:geo-split gereğince $\kappa_g^2 = \kappa^2 - 1 = \tan^2 v_0$. Geodezik eğrilik ekvatorda $0$'dır, kutba yakın yerde büyüktür. Orada çember küçüktür ve küreden bakıldığında hızla döner.
+Dış normali $\mathbf{N}(\mathbf{p}) = \mathbf{p}$ olan birim küre üzerinde, $d\mathbf{N}_{\mathbf{p}}$ birim dönüşüm olduğundan @eq:gmap-kn-second gereğince her eğrinin $k_n = -1$'dir. $v = v_0$ enlem çemberinin yarıçapı $\cos v_0$ olduğundan $\kappa = 1/\cos v_0$ olur. @eq:geo-split gereğince $\kappa_g^2 = \kappa^2 - 1 = \tan^2 v_0$. Jeodezik eğrilik ekvatorda $0$'dır, kutba yakın yerde büyüktür. Orada çember küçüktür ve küreden bakıldığında hızla döner.
 
 ## Liouville formülü
 

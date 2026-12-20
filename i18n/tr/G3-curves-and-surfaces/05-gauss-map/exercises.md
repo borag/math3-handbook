@@ -132,7 +132,7 @@ Yarı eksenleri $a = 3$, $b = 2$, $c = 1$ olan elipsoit için `examples/G3/surfa
 :::
 
 ::: exercise exr:gmap-lean {level=2 lean=true}
-Asli eğrilikler gerçeldir, çünkü simetrik bir $2 \times 2$ matrisin diskriminantı negatif değildir. Euler formülü gereğince iki dik doğrultudaki normal eğrilikler toplamı $k_1 + k_2$ eder. Her iki olgunun ispatını tamamlayın. `Matrix.trace_fin_two_of`, `Matrix.det_fin_two_of`, `Real.cos_add_pi_div_two` ve `Real.sin_add_pi_div_two` lemmaları yardımcı olur.
+Asli eğrilikler gerçektir, çünkü simetrik bir $2 \times 2$ matrisin diskriminantı negatif değildir. Euler formülü gereğince iki dik doğrultudaki normal eğrilikler toplamı $k_1 + k_2$ eder. Her iki olgunun ispatını tamamlayın. `Matrix.trace_fin_two_of`, `Matrix.det_fin_two_of`, `Real.cos_add_pi_div_two` ve `Real.sin_add_pi_div_two` lemmaları yardımcı olur.
 
 ```lean
 example (a b c k₁ k₂ θ : ℝ) :

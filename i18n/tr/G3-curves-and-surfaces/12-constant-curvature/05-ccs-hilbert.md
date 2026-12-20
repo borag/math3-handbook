@@ -11,10 +11,10 @@ reviewed_by: ""
 ## Tam yüzeyler
 
 ::: definition def:ccs-complete (Tam yüzey)
-Bağlantılı bir regüler yüzey $S$, ya da bağlantılı bir soyut yüzey, birim hızlı her $\gamma \colon (a, b) \to S$ geodeziği, tüm $\mathbb{R}$ üzerinde tanımlı bir geodeziğin kısıtlaması olduğunda bu yüzeye **tam yüzey** (complete surface) denir.
+Bağlantılı bir regüler yüzey $S$, ya da bağlantılı bir soyut yüzey, birim hızlı her $\gamma \colon (a, b) \to S$ jeodeziği, tüm $\mathbb{R}$ üzerinde tanımlı bir jeodeziğin kısıtlaması olduğunda bu yüzeye **tam yüzey** (complete surface) denir.
 :::
 
-Düzlem, küre ve silindir tamdır. @thm:ccs-hyperbolic-geodesics gereğince hiperbolik düzlem de tamdır. Orijini çıkarılmış düzlem tam değildir: $t \mapsto (t, 0)$, $t < 0$ geodeziği $t = 0$ noktasının ötesine sürdürülemez. Psödoküre tam değildir, çünkü bir meridyen sonlu bir uzunluktan sonra kenara ulaşır. Bağlantılı bir yüzeyin iki noktası $p$ ve $q$ için [içsel uzaklık]{.idx} $d(p, q)$, $S$ üzerinde $p$'den $q$'ya giden parçalı regüler eğrilerin uzunluklarının en büyük alt sınırıdır. Bu uzaklık $S$'yi bir metrik uzay yapar.
+Düzlem, küre ve silindir tamdır. @thm:ccs-hyperbolic-geodesics gereğince hiperbolik düzlem de tamdır. Orijini çıkarılmış düzlem tam değildir: $t \mapsto (t, 0)$, $t < 0$ jeodeziği $t = 0$ noktasının ötesine sürdürülemez. Psödoküre tam değildir, çünkü bir meridyen sonlu bir uzunluktan sonra kenara ulaşır. Bağlantılı bir yüzeyin iki noktası $p$ ve $q$ için [içsel uzaklık]{.idx} $d(p, q)$, $S$ üzerinde $p$'den $q$'ya giden parçalı regüler eğrilerin uzunluklarının en büyük alt sınırıdır. Bu uzaklık $S$'yi bir metrik uzay yapar.
 
 ::: theorem thm:ccs-hopf-rinow (Hopf ve Rinow)
 Bağlantılı bir regüler ya da soyut $S$ yüzeyi için aşağıdakiler denktir.
@@ -24,12 +24,12 @@ Bağlantılı bir regüler ya da soyut $S$ yüzeyi için aşağıdakiler denktir
 3. Bir $p$ noktası için $\exp_p$, $T_pS$'nin tamamında tanımlıdır.
 4. $(S, d)$'nin her kapalı ve sınırlı kümesi kompakttır.
 
-Bunlar sağlandığında, $S$'nin herhangi iki noktası $p$ ve $q$, uzunluğu $d(p, q)$ olan bir geodezikle birleştirilir.
+Bunlar sağlandığında, $S$'nin herhangi iki noktası $p$ ve $q$, uzunluğu $d(p, q)$ olan bir jeodezikle birleştirilir.
 :::
 
 Teoremi ispatlamıyoruz [@docarmo2016, Kısım 5-3]. Teorem geniş bir örnek sınıfı verir. $\mathbb{R}^3$'ün kapalı bir alt kümesi olan her regüler $S$ yüzeyi tamdır. Gerçekten, $\lVert p - q \rVert \le d(p, q)$ olduğundan $d$ için bir Cauchy dizisi $\mathbb{R}^3$'te de bir Cauchy dizisidir. $S$ kapalı olduğu için dizi $S$'nin bir noktasına yakınsar ve bu noktanın yakınında $d$ ile $\mathbb{R}^3$'ün uzaklığı aynı yakınsak dizileri verir. Dolayısıyla her kompakt yüzey, tüm düzlem üzerindeki her grafik ve bir regüler değerin her seviye kümesi tamdır.
 
-İkinci olgu, $K \le 0$ iken üstel dönüşümle ilgilidir. Kürede $\exp_p$, $T_pS$ içindeki $\pi$ yarıçaplı çemberi $p$'nin antipoduna gönderir, bu yüzden orada yerel difeomorfizma değildir. $K \le 0$ olduğunda $p$'den çıkan geodezikler hiçbir zaman bu biçimde odaklanmaz.
+İkinci olgu, $K \le 0$ iken üstel dönüşümle ilgilidir. Kürede $\exp_p$, $T_pS$ içindeki $\pi$ yarıçaplı çemberi $p$'nin antipoduna gönderir, bu yüzden orada yerel difeomorfizma değildir. $K \le 0$ olduğunda $p$'den çıkan jeodezikler hiçbir zaman bu biçimde odaklanmaz.
 
 ::: theorem thm:ccs-hadamard ($K \le 0$ için üstel dönüşüm)
 $S$, $K \le 0$ olan tam bir yüzey olsun ve $p \in S$ olsun. O zaman $\exp_p \colon T_pS \to S$, $T_pS$'nin her noktasında bir yerel difeomorfizmadır.
@@ -82,7 +82,7 @@ $(EG - F^2)^2 = s^4$'e bölün.
 
 $x = u + v$ ve $t = u - v$ değişkenlerinde denklem $\theta_{xx} - \theta_{tt} = \sin\theta$ olur. $\sin\theta$ yerine $\theta$ olsaydı bu, fizikteki Klein-Gordon denklemi olurdu ve ad buna yapılmış bir şakadır. Denklem örneğin bükülmüş bir tel üzerindeki bir sarkaç dizisini betimler.
 
-Tersi de doğrudur. $\theta$, basit bağlantılı bir açık küme üzerinde $0 < \theta < \pi$ olacak biçimde @eq:ccs-sine-gordon denklemini sağlasın. $e = g = 0$ ve $f = \sin\theta$ ile @eq:ccs-chebyshev-metric katsayılarını alın. Gauss denklemi sağlanır, çünkü iki tarafı da $-1$'dir. Codazzi-Mainardi denklemleri de @thm:ccs-chebyshev teoreminin ispatındaki hesabın tersten okunmasıyla sağlanır. O zaman Bonnet teoremi (@thm:egr-bonnet) bu katsayılara sahip bir yüzey verir ve bu yüzeyin eğriliği $-1$'dir. Dolayısıyla $K = -1$ olan yüzeyler ile $0 < \theta < \pi$ olan sine-Gordon çözümleri, rijit hareketler dışında birbirine karşılık gelir.
+Tersi de doğrudur. $\theta$, basit bağlantılı bir açık küme üzerinde $0 < \theta < \pi$ olacak biçimde @eq:ccs-sine-gordon denklemini sağlasın. $e = g = 0$ ve $f = \sin\theta$ ile @eq:ccs-chebyshev-metric katsayılarını alın. Gauss denklemi sağlanır, çünkü iki tarafı da $-1$'dir. Codazzi-Mainardi denklemleri de @thm:ccs-chebyshev teoreminin ispatındaki hesabın tersten okunmasıyla sağlanır. O zaman Bonnet teoremi (@thm:egr-bonnet) bu katsayılara sahip bir yüzey verir ve bu yüzeyin eğriliği $-1$'dir. Dolayısıyla $K = -1$ olan yüzeyler ile $0 < \theta < \pi$ olan sine-Gordon çözümleri, rijit hareketler farkıyla birbirine karşılık gelir.
 
 ::: example ex:ccs-kink (Kink ve psödoküre)
 $w = u + v$ ve $\theta = 4\arctan e^w$ olsun. $t = \tan(\theta/4) = e^w$ ile yarım açı formülleri $\sin(\theta/2) = 2t/(1 + t^2) = \operatorname{sech} w$ ve $\cos(\theta/2) = (1 - t^2)/(1 + t^2) = -\tanh w$ verir. Böylece şu bulunur:
@@ -124,7 +124,7 @@ Kink'in ağında $[-L, 0]^2$ karesinin alanı, $\pi - 8\arctan e^{-L} + 4\arctan
 $S'$, $K = -1$ eğrilikli tam bir metriğe sahip $\mathbb{R}^2$ düzlemi olsun ve $\boldsymbol{\psi} \colon S' \to \mathbb{R}^3$ pürüzsüz olsun ve her noktanın yakınında görüntüsüne yerel bir izometri olsun. O zaman $\boldsymbol{\psi} \circ \mathbf{x}$'in @eq:ccs-chebyshev-metric katsayılarına ve $e = g = 0$ değerine sahip olduğu bir $\mathbf{x} \colon \mathbb{R}^2 \to S'$ difeomorfizması vardır.
 :::
 
-İspatın fikri şudur: bir noktadan başlayın, bir asimptotik eğri boyunca $u$ uzunluğu kadar, sonra öbür asimptotik eğri boyunca $v$ uzunluğu kadar ilerleyin. Chebyshev özelliği ve tamlık bunu $\mathbb{R}^2$'nin iyi tanımlı bir yerel difeomorfizması yapar ve bir örtü akıl yürütmesi bunun bire bir olduğunu gösterir [@docarmo2016, Kısım 5-11].
+İspatın fikri şudur: bir noktadan başlayın, bir asimptotik eğri boyunca $u$ uzunluğu kadar, sonra öbür asimptotik eğri boyunca $v$ uzunluğu kadar ilerleyin. Chebyshev özelliği ve tamlık bunu $\mathbb{R}^2$'nin iyi tanımlı bir yerel difeomorfizması yapar ve bir örtü akıl yürütmesi bunun birebir olduğunu gösterir [@docarmo2016, Kısım 5-11].
 
 ::: theorem thm:ccs-hilbert (Hilbert)
 $\mathbb{R}^3$ içinde sabit $K = -1$ eğrilikli tam bir regüler yüzey yoktur.
@@ -133,9 +133,9 @@ $\mathbb{R}^3$ içinde sabit $K = -1$ eğrilikli tam bir regüler yüzey yoktur.
 ::: proof
 $S$'nin böyle bir yüzey olduğunu varsayalım ve $p \in S$ olsun.
 
-*Adım 1.* @thm:ccs-hadamard gereğince $\exp_p \colon T_pS \to S$ bir yerel difeomorfizmadır. $T_pS$ düzlemine $\langle \mathbf{a}, \mathbf{b} \rangle_q = \langle d(\exp_p)_q\mathbf{a}, d(\exp_p)_q\mathbf{b} \rangle$ birinci temel formunu verin ve bu soyut yüzeye $S'$ deyin. O zaman $\exp_p$, $S'$'nün $S$ içine yerel bir izometrisidir, bu yüzden Theorema Egregium gereğince $S'$ için $K = -1$ olur. $\mathbf{0}$'dan geçen $t \mapsto t\mathbf{w}$ doğruları $S$'nin geodeziklerine gider, yani $S'$'nün geodezikleridir ve her $t$ için tanımlıdır. @thm:ccs-hopf-rinow teoremindeki Koşul 3 gereğince $S'$ tamdır.
+*Adım 1.* @thm:ccs-hadamard gereğince $\exp_p \colon T_pS \to S$ bir yerel difeomorfizmadır. $T_pS$ düzlemine $\langle \mathbf{a}, \mathbf{b} \rangle_q = \langle d(\exp_p)_q\mathbf{a}, d(\exp_p)_q\mathbf{b} \rangle$ birinci temel formunu verin ve bu soyut yüzeye $S'$ deyin. O zaman $\exp_p$, $S'$'nün $S$ içine yerel bir izometrisidir, bu yüzden Theorema Egregium gereğince $S'$ için $K = -1$ olur. $\mathbf{0}$'dan geçen $t \mapsto t\mathbf{w}$ doğruları $S$'nin jeodeziklerine gider, yani $S'$'nün jeodezikleridir ve her $t$ için tanımlıdır. @thm:ccs-hopf-rinow teoremindeki Koşul 3 gereğince $S'$ tamdır.
 
-*Adım 2.* $S'$'nün $\mathbf{0}$ noktasındaki üstel dönüşümü düzlemin birim dönüşümüdür, bu yüzden $T_pS$ üzerindeki kutupsal koordinatlar, her $\rho > 0$ için $S'$'nün geodezik kutupsal koordinatlarıdır. @eq:ccs-polar-metric gereğince $\sqrt{G} = \sinh\rho$ olur ve $\rho < r$ dairesinin alanı şudur:
+*Adım 2.* $S'$'nün $\mathbf{0}$ noktasındaki üstel dönüşümü düzlemin birim dönüşümüdür, bu yüzden $T_pS$ üzerindeki kutupsal koordinatlar, her $\rho > 0$ için $S'$'nün jeodezik kutupsal koordinatlarıdır. @eq:ccs-polar-metric gereğince $\sqrt{G} = \sinh\rho$ olur ve $\rho < r$ dairesinin alanı şudur:
 $$ \int_0^{2\pi} \int_0^r \sinh\rho\,d\rho\,d\theta = 2\pi(\cosh r - 1) . $$
 Bu, $r > \operatorname{arcosh} 2$ için $2\pi$'den büyüktür.
 

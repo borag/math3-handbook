@@ -109,7 +109,7 @@ $AC$ köşegeni $ABCD$'yi $ABC$ ve $ACD$ üçgenlerine böler. Köşegen $A$ ve 
 :::
 
 ::: solution exr:hax-pasch-independent
-1. Noktalar ve doğrular $\mathbb{R}^2$'ninkilerdir, yani I1, I2 ve I3 geçerlidir. Her doğru üzerinde arasında olma, bir bire bir örten fonksiyon yoluyla $\mathbb{R}$'nin sıralamasından gelir: alışılmış doğrularda parametre, $m$ üzerinde ise $s \mapsto \varphi(s)$. B1 ve B3, farklı üç gerçek sayı hakkında olgulardır. $m$ üzerinde B2 için $P(r) \ne P(s)$ verildiğinde $\varphi(u) = 2\varphi(s) - \varphi(r)$ olan bir $u$ alın. $\varphi$ bire bir örten olduğundan böyle bir $u$ vardır.
+1. Noktalar ve doğrular $\mathbb{R}^2$'ninkilerdir, yani I1, I2 ve I3 geçerlidir. Her doğru üzerinde arasında olma, bir birebir örten fonksiyon yoluyla $\mathbb{R}$'nin sıralamasından gelir: alışılmış doğrularda parametre, $m$ üzerinde ise $s \mapsto \varphi(s)$. B1 ve B3, farklı üç gerçek sayı hakkında olgulardır. $m$ üzerinde B2 için $P(r) \ne P(s)$ verildiğinde $\varphi(u) = 2\varphi(s) - \varphi(r)$ olan bir $u$ alın. $\varphi$ birebir örten olduğundan böyle bir $u$ vardır.
 2. $\ell$ doğrusu $A$, $B$, $C$ noktalarının hiçbirinden geçmez ve $AB$ ile $(0, 0)$'da kesişir. $BC$ doğrusu $y = -1$'dir ve $\ell$ ile kesişmez. $AC$ doğrusu $m$'dir, $A = P(0)$ ve $C = P(2)$'dir ve $\ell$ ile $P(1)$'de kesişir. Ancak $\varphi(1) = 3$ sayısı $\varphi(0) = 0$ ile $\varphi(2) = 2$ arasında değildir, yani $P(1)$ noktası $AC$ doğru parçasında değildir.
 :::
 

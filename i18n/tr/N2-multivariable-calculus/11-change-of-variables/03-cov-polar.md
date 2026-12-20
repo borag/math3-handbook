@@ -18,7 +18,7 @@ $$ \iint_E f \, dA = \int_\alpha^\beta \Big( \int_{g(\theta)}^{h(\theta)} f(r\co
 :::
 
 ::: proof
-$D = \{ (r, \theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\theta) \}$ olsun. Bu, Bölüm 10'daki ikinci türden bir bölgedir ve $\theta$, $y$'nin yerini alır. $D$ kompakt ve Jordan ölçülebilirdir. Aynı formülle bütün $\mathbb{R}^2$ üzerinde tanımlanan kutupsal dönüşüm $\mathbf{P}$, $D$'yi $E$ üzerine gönderir. $D$'nin iç noktalarında $\alpha < \theta < \beta$ ve $r > g(\theta) \ge 0$ olur. Bu noktalarda Jacobi determinantı $r$, 0'dan farklıdır ve $\mathbf{P}$ orada bire birdir. $r, r' > 0$ için $\mathbf{P}(r, \theta) = \mathbf{P}(r', \theta')$ olsun. O zaman orijine uzaklık olarak $r = r'$ bulunur. Ayrıca $\theta - \theta'$, mutlak değerce $2\pi$'den küçük olan bir $2\pi$ katıdır, dolayısıyla $\theta = \theta'$ olur. @cor:cov-boundary ve $D$ üzerinde Fubini teoremi (@thm:fubini-region) şunu verir:
+$D = \{ (r, \theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\theta) \}$ olsun. Bu, Bölüm 10'daki ikinci türden bir bölgedir ve $\theta$, $y$'nin yerini alır. $D$ kompakt ve Jordan ölçülebilirdir. Aynı formülle bütün $\mathbb{R}^2$ üzerinde tanımlanan kutupsal dönüşüm $\mathbf{P}$, $D$'yi $E$ üzerine gönderir. $D$'nin iç noktalarında $\alpha < \theta < \beta$ ve $r > g(\theta) \ge 0$ olur. Bu noktalarda Jacobi determinantı $r$, 0'dan farklıdır ve $\mathbf{P}$ orada birebirdir. $r, r' > 0$ için $\mathbf{P}(r, \theta) = \mathbf{P}(r', \theta')$ olsun. O zaman orijine uzaklık olarak $r = r'$ bulunur. Ayrıca $\theta - \theta'$, mutlak değerce $2\pi$'den küçük olan bir $2\pi$ katıdır, dolayısıyla $\theta = \theta'$ olur. @cor:cov-boundary ve $D$ üzerinde Fubini teoremi (@thm:fubini-region) şunu verir:
 $$ \iint_E f \, dA = \iint_D f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta = \int_\alpha^\beta \int_{g(\theta)}^{h(\theta)} f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta . $$
 :::
 
@@ -33,7 +33,7 @@ Kartezyen koordinatlarda iç integral $\int e^{-y^2} \, dy$ için temel fonksiyo
 :::
 
 ::: example ex:cov-cardioid (Bir kardiyoit)
-$r \le 1 + \cos\theta$, $-\pi \le \theta \le \pi$ ile verilen kardiyoidin alanı şudur:
+$r \le 1 + \cos\theta$, $-\pi \le \theta \le \pi$ ile verilen kardioidin alanı şudur:
 $$ \int_{-\pi}^{\pi} \int_0^{1 + \cos\theta} r \, dr \, d\theta = \frac12 \int_{-\pi}^{\pi} (1 + 2\cos\theta + \cos^2\theta) \, d\theta = \frac12 (2\pi + 0 + \pi) = \frac{3\pi}{2} . $$
 :::
 

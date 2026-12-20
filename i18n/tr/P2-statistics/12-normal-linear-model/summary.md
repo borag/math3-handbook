@@ -14,7 +14,7 @@ reviewed_by: ""
 - Cochran: $A_i$ simetrik olmak üzere $I_n = \sum_i A_i$ ve $\sum_i\operatorname{rank}A_i = n$ ise $\mathbf{Z}^{\mathsf T}A_i\mathbf{Z}$ formları bağımsız ki-kare rastgele değişkenleridir (@thm:nlm-cochran, @eq:nlm-three-pieces).
 - Sıfır hipotezinden uzakta formlar merkezî değildir. $\chi^2(r, \lambda)$ için beklenen değer $r + \lambda$'dır. Bir testin gücü $\lambda$ ile artar (@def:nlm-noncentral-chi-squared, @prop:nlm-noncentral-mean).
 - $H_0 : C\boldsymbol{\beta} = \mathbf{0}$ için $F$ istatistiği $\frac{(\operatorname{RSS}_0 - \operatorname{RSS})/q}{\operatorname{RSS}/(n - p)}$ ifadesidir. Dağılımı $F(q, n - p, \lambda)$'dır, olabilirlik oranı testidir ve $t$ testi ile tek yönlü varyans analizi onun özel durumlarıdır (@thm:nlm-f-test, @prop:nlm-f-lrt, @cor:nlm-t-test, @cor:nlm-anova-f).
-- $\boldsymbol{\beta}$ için güven elipsoidi aynı $F$ dağılımından gelir. Elipsoidin bütün doğrultulardaki gölgeleri Scheffé aralıklarını, regresyon doğrusu üzerindeki gölgesi ise Working-Hotelling bandını verir (@prop:nlm-ellipsoid, @prop:nlm-scheffe-shadows, @prop:nlm-working-hotelling).
+- $\boldsymbol{\beta}$ için güven elipsoidi aynı $F$ dağılımından gelir. Elipsoidin bütün yönlerdeki gölgeleri Scheffé aralıklarını, regresyon doğrusu üzerindeki gölgesi ise Working-Hotelling bandını verir (@prop:nlm-ellipsoid, @prop:nlm-scheffe-shadows, @prop:nlm-working-hotelling).
 - Normallik olmadığında kestirimler beklenen değerlerini ve kovaryanslarını korur. Şapka değerleri küçükse $F$ testi büyük örneklemlerde doğrudur. Varyanslar eşit değilse sandviç kestiricisi tutarlı standart hatalar verir, ancak küçük örneklemlerde bu hatalar fazla küçüktür (@prop:nlm-large-sample, @prop:nlm-sandwich, @pit:nlm-sandwich-small-n).
 
 ## Semboller

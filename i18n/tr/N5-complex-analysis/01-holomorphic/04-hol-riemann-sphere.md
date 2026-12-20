@@ -30,7 +30,7 @@ $$ P(z) = \frac{1}{|z|^2 + 1} \big( 2x, \; 2y, \; |z|^2 - 1 \big) \qquad \text{�
 olan $P \colon \hat{\mathbb{C}} \to S$ dönüşümüne **stereografik izdüşüm** (stereographic projection) denir.
 :::
 
-Formül, $N + t((x, y, 0) - N) = (tx, ty, 1 - t)$ doğrusundan gelir. Bu doğru, $t^2|z|^2 + (1 - t)^2 = 1$ olduğunda, yani $t = 0$ ve $t = 2/(|z|^2 + 1)$ için $S$ üzerindedir. $P$ dönüşümü, $\hat{\mathbb{C}}$'den $S$ üzerine bire bir örtendir. Tersi $N$'yi $\infty$'a, $S$'nin $N$'den farklı bir $X$ noktasını
+Formül, $N + t((x, y, 0) - N) = (tx, ty, 1 - t)$ doğrusundan gelir. Bu doğru, $t^2|z|^2 + (1 - t)^2 = 1$ olduğunda, yani $t = 0$ ve $t = 2/(|z|^2 + 1)$ için $S$ üzerindedir. $P$ dönüşümü, $\hat{\mathbb{C}}$'den $S$ üzerine birebir örtendir. Tersi $N$'yi $\infty$'a, $S$'nin $N$'den farklı bir $X$ noktasını
 $$ P^{-1}(X) = \frac{X_1 + i X_2}{1 - X_3} . $$ {#eq:hol-stereographic-inverse}
 noktasına gönderir. Birim çember sabit kalır, $\mathbb{D}$ diski $S$'nin alt yarısına gider ve $0$ güney kutbuna gider.
 
@@ -38,7 +38,7 @@ noktasına gönderir. Birim çember sabit kalır, $\mathbb{D}$ diski $S$'nin alt
 $\chi(z, w) = |P(z) - P(w)|$ uzaklığıyla donatılmış $\hat{\mathbb{C}}$ genişletilmiş düzlemine **Riemann küresi** (Riemann sphere) denir. Bu uzaklık, görüntülerin $S$ üzerindeki Öklid uzaklığıdır. $\chi$ uzaklığına **kiriş uzaklığı** (chordal distance) denir.
 :::
 
-$P$ bire bir olduğundan ve Öklid uzaklığı bir metrik olduğundan kiriş uzaklığı da bir metriktir. @eq:hol-stereographic ile yapılan bir hesap şunu verir:
+$P$ birebir olduğundan ve Öklid uzaklığı bir metrik olduğundan kiriş uzaklığı da bir metriktir. @eq:hol-stereographic ile yapılan bir hesap şunu verir:
 $$ \chi(z, w) = \frac{2 |z - w|}{\sqrt{1 + |z|^2} \sqrt{1 + |w|^2}}, \qquad \chi(z, \infty) = \frac{2}{\sqrt{1 + |z|^2}} . $$ {#eq:hol-chordal}
 Demek ki $\chi(z, w) \le 2|z - w|$ olur ve $\mathbb{C}$'nin her sınırlı kümesinde kiriş uzaklığı ile $|z - w|$ uzaklığının yakınsak dizileri aynıdır. $\mathbb{C}$'de bir $z_n$ dizisi, ancak ve ancak $|z_n| \to \infty$ ise kiriş uzaklığında $\infty$'a yakınsar.
 
@@ -67,7 +67,7 @@ Stereografik izdüşüm, $\mathbb{C}$'nin her çemberini $S$ üzerinde $N$'den g
 ::: proof
 $\Pi$, $(a_1, a_2, a_3) \neq 0$ olmak üzere $a_1 X_1 + a_2 X_2 + a_3 X_3 = a_0$ düzlemi olsun. $z = x + iy \in \mathbb{C}$ için @eq:hol-stereographic ifadesini $\Pi$'nin denkleminde yerine koyup $|z|^2 + 1$ ile çarpın. O zaman ancak ve ancak
 $$ (a_3 - a_0)(x^2 + y^2) + 2a_1 x + 2a_2 y - (a_3 + a_0) = 0 . $$ {#eq:hol-circle-equation}
-ise $P(z) \in \Pi$ olur. $a_3 \neq a_0$ ise, yani $N \notin \Pi$ ise, bu bir çemberin, bir noktanın ya da boş kümenin denklemidir. $a_3 = a_0$ ise, yani $N \in \Pi$ ise, bu bir doğrunun denklemidir, çünkü bu durumda $(a_1, a_2) \neq 0$ olur (aksi halde $\Pi$, $S$'yi yalnızca $N$'de kesen $X_3 = 1$ düzlemi olurdu). Böylece $\Pi \cap S$ çemberinin $P^{-1}$ altındaki görüntüsü $\mathbb{C}$'nin bir çemberi ya da doğrusudur. Bu görüntü bir nokta ya da boş küme değildir, çünkü $P^{-1}$ bire bir örtendir ve $\Pi \cap S$ sonsuzdur.
+ise $P(z) \in \Pi$ olur. $a_3 \neq a_0$ ise, yani $N \notin \Pi$ ise, bu bir çemberin, bir noktanın ya da boş kümenin denklemidir. $a_3 = a_0$ ise, yani $N \in \Pi$ ise, bu bir doğrunun denklemidir, çünkü bu durumda $(a_1, a_2) \neq 0$ olur (aksi halde $\Pi$, $S$'yi yalnızca $N$'de kesen $X_3 = 1$ düzlemi olurdu). Böylece $\Pi \cap S$ çemberinin $P^{-1}$ altındaki görüntüsü $\mathbb{C}$'nin bir çemberi ya da doğrusudur. Bu görüntü bir nokta ya da boş küme değildir, çünkü $P^{-1}$ birebir örtendir ve $\Pi \cap S$ sonsuzdur.
 
 Tersine, $c = c_1 + ic_2$ ve $\rho > 0$ olmak üzere $|z - c|^2 = \rho^2$ çemberinin denklemi $x^2 + y^2 - 2c_1 x - 2c_2 y + |c|^2 - \rho^2 = 0$ biçimindedir. Bu denklem, $a_1 = -c_1$, $a_2 = -c_2$ ve $a_3 - a_0 = 1$, $a_3 + a_0 = \rho^2 - |c|^2$ olacak şekilde seçilen $a_3, a_0$ için @eq:hol-circle-equation denklemidir. $2a_1 x + 2a_2 y = 2a_0$ doğrusu ise $a_3 = a_0$ ile @eq:hol-circle-equation denklemidir. Her iki durumda da $P$ eğriyi $\Pi \cap S$ içine gönderir ve ispatın birinci kısmına göre $P^{-1}(\Pi \cap S)$, aynı denkleme sahip bir çember ya da doğrudur. Dolayısıyla görüntü $\Pi \cap S$'nin tamamıdır.
 :::

@@ -88,7 +88,7 @@ $1 \leq k \leq (p - 1)/2$ için $3k < 3p/2$ olur. $3k > p$ ise $3k - p$ kalanı 
 
 ::: solution exr:qres-minus-three
 1. $x$'in mertebesi 3 ise $x^3 - 1 = (x - 1)(x^2 + x + 1) \equiv 0$ ve $x \not\equiv 1$ olur, bu yüzden $(2x + 1)^2 \equiv -3$. $y^2 \equiv -3$ ise $x = (y - 1)/2$ alın; o zaman $x^2 + x + 1 \equiv 0$ ve $p \neq 3$ olduğu için $x \not\equiv 1$.
-2. Mertebesi 3 olan bir birimsel eleman ancak ve ancak $3 \mid p - 1$ ise, yani $p \equiv 1 \pmod 6$ ise vardır (@prop:ord-count-of-order-d).
+2. Mertebesi 3 olan bir tersinir eleman ancak ve ancak $3 \mid p - 1$ ise, yani $p \equiv 1 \pmod 6$ ise vardır (@prop:ord-count-of-order-d).
 3. $p_i \equiv 1 \pmod 6$ olsun. $N$ tektir ve 3'e bölünmez; $N$'yi bölen her $q$ asalı için $\left(\frac{-3}{q}\right) = 1$ olur, bu yüzden $q \equiv 1 \pmod 6$. Hiçbir $p_i$, $N$'yi bölmez.
 :::
 

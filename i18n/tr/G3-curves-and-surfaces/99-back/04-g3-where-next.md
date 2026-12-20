@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık bir uzay eğrisinin eğriliğini ve burulmasını, bir düzlem eğrisinin eğriliğini hesaplayabilirsiniz ve kapalı düzlem eğrileri hakkındaki global teoremleri biliyorsunuz. Bir yüzey üzerinde iki temel formu, asli eğrilikleri, $K$ ve $H$ değerlerini hesaplayabilirsiniz. $K$'nin yalnızca metriğe bağlı olduğunu biliyorsunuz, geodezikleri bulabilir ve paralel taşıma ile hesap yapabilirsiniz. Gauss-Bonnet teoremini, $\iint_S K\,dA = 2\pi\chi(S)$, ispatladınız ve eğriliği cinse, vektör alanlarına ve üçgen ağlarına bağlamak için kullandınız. Bu el kitabının birçok cildi buradan başlar.
+Artık bir uzay eğrisinin eğriliğini ve burulmasını, bir düzlem eğrisinin eğriliğini hesaplayabilirsiniz ve kapalı düzlem eğrileri hakkındaki global teoremleri biliyorsunuz. Bir yüzey üzerinde iki temel formu, asli eğrilikleri, $K$ ve $H$ değerlerini hesaplayabilirsiniz. $K$'nin yalnızca metriğe bağlı olduğunu biliyorsunuz, jeodezikleri bulabilir ve paralel taşıma ile hesap yapabilirsiniz. Gauss-Bonnet teoremini, $\iint_S K\,dA = 2\pi\chi(S)$, ispatladınız ve eğriliği cinse, vektör alanlarına ve üçgen ağlarına bağlamak için kullandınız. Bu el kitabının birçok cildi buradan başlar.
 
 ## G8 Riemann Geometrisi
 
-G8, Bölüm 7'nin önerdiği gibi yüzeyin çevresindeki $\mathbb{R}^3$ uzayını bırakır ve yalnızca metriği tutar. Herhangi bir boyuttaki bir manifold üzerinde bir Riemann metriği birinci temel formun yerini alır ve Bölüm 8'deki kovaryant türev Levi-Civita bağlantısı olur. Gauss eğriliği eğrilik tensörü ve kesit eğriliği olur. Geodezikler, üstel dönüşüm ve Bölüm 12'deki Hopf ve Rinow teoremi her boyutta yeniden karşımıza çıkar. @sec:geo-polar-curvature, $K$'yi küçük bir geodezik çemberin çevresiyle ölçtü. G8'de küçük bir topun hacmi skaler eğriliği aynı biçimde ölçer. Bonnet ile Myers'in ve Cartan ile Hadamard'ın karşılaştırma teoremleri, Bölüm 12'de sabit eğrilikli yüzeyler için bulunan sonuçları genişletir. G8 için G3 ve G4 gerekir.
+G8, Bölüm 7'nin önerdiği gibi yüzeyin çevresindeki $\mathbb{R}^3$ uzayını bırakır ve yalnızca metriği tutar. Herhangi bir boyuttaki bir manifold üzerinde bir Riemann metriği birinci temel formun yerini alır ve Bölüm 8'deki kovaryant türev Levi-Civita bağlantısı olur. Gauss eğriliği eğrilik tensörü ve kesit eğriliği olur. Jeodezikler, üstel dönüşüm ve Bölüm 12'deki Hopf ve Rinow teoremi her boyutta yeniden karşımıza çıkar. @sec:geo-polar-curvature, $K$'yi küçük bir jeodezik çemberin çevresiyle ölçtü. G8'de küçük bir topun hacmi skaler eğriliği aynı biçimde ölçer. Bonnet ile Myers'in ve Cartan ile Hadamard'ın karşılaştırma teoremleri, Bölüm 12'de sabit eğrilikli yüzeyler için bulunan sonuçları genişletir. G8 için G3 ve G4 gerekir.
 
 ## G4 Manifoldlar
 
@@ -34,7 +34,7 @@ Bölüm 2 izoperimetrik eşitsizliği ve dört tepe noktası teoremini ispatlad�
 
 ## Diğer ciltler
 
-G20 Geometrik Akışlar, bir eğriyi ya da bir metriği eğriliğiyle hareket ettirir. Eğri kısaltma akışı her basit kapalı düzlem eğrisini önce dışbükey, sonra yuvarlak yapar. Kompakt bir yüzey üzerindeki Ricci akışı ise $K$'yi sabit yapar. G20 için G8 ve N11 gerekir. N4 Adi Diferansiyel Denklemler, Bölüm 1 ve 8'in Frenet denklemleri ve geodezikler için kullandığı, varlık ve başlangıç verilerine bağlılık teoremlerini ispatlar. G1 Topoloji, Bölüm 10'un ihtiyaç duyduğu kompaktlığı ve bağlantılılığı verir ve G4 ile G5'e giden ilk adımdır.
+G20 Geometrik Akışlar, bir eğriyi ya da bir metriği eğriliğiyle hareket ettirir. Eğri kısaltma akışı her basit kapalı düzlem eğrisini önce dışbükey, sonra yuvarlak yapar. Kompakt bir yüzey üzerindeki Ricci akışı ise $K$'yi sabit yapar. G20 için G8 ve N11 gerekir. N4 Adi Diferansiyel Denklemler, Bölüm 1 ve 8'in Frenet denklemleri ve jeodezikler için kullandığı, varlık ve başlangıç verilerine bağlılık teoremlerini ispatlar. G1 Topoloji, Bölüm 10'un ihtiyaç duyduğu kompaktlığı ve bağlantılılığı verir ve G4 ile G5'e giden ilk adımdır.
 
 ## Nereden başlamalı
 

@@ -43,7 +43,7 @@ Teoremi iki kez uygulamak, $f$ ve $f'$ sürekli olduğunda $\mathcal{L}\{f''\} =
 $$ \mathcal{L}\{f^{(n)}\} = s^n F(s) - s^{n-1}f(0) - s^{n-2}f'(0) - \dots - f^{(n-1)}(0) . $$
 Böylece $p(D)y$'nin dönüşümü, $p(s)Y(s)$ eksi başlangıç değerlerinden oluşan $s$ cinsinden bir polinomdur.
 
-$Y$'den $y$'ye geri dönmek için dönüşümün bire bir olması gerekir. Bunu ispatsız veriyoruz: üstel mertebeden iki sürekli fonksiyonun dönüşümleri bütün büyük $s$ değerleri için aynıysa, bu fonksiyonlar eşittir. Bununla, dönüşüm tablosunu tersten okumak çözümü verir.
+$Y$'den $y$'ye geri dönmek için dönüşümün birebir olması gerekir. Bunu ispatsız veriyoruz: üstel mertebeden iki sürekli fonksiyonun dönüşümleri bütün büyük $s$ değerleri için aynıysa, bu fonksiyonlar eşittir. Bununla, dönüşüm tablosunu tersten okumak çözümü verir.
 
 ::: example ex:lsys-laplace-solve (Bir başlangıç değer problemi)
 $y(0) = y'(0) = 0$ ile $y'' + 3y' + 2y = 1$ denklemini çözün. Çözüm, @thm:lsys-variation-constants ve @eq:lsys-exp-bound gereğince üstel mertebedendir, bu yüzden iki tarafın dönüşümünü alabiliriz:

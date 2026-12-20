@@ -26,7 +26,7 @@ $p$ bir asal sayı olsun. $\mathbb{Z}/p$'nin $\mathbb{Z}/p$ ile $\mathbb{Z}$-mod
 :::
 
 ::: proof
-$0 \to \mathbb{Z}/p \xrightarrow{f} E \xrightarrow{g} \mathbb{Z}/p \to 0$ bir genişleme olsun. $g(e) = 1$ olacak şekilde bir $e \in E$ seçin. O zaman $g(pe) = p \cdot 1 = 0$ olur. Dolayısıyla $pe \in \ker g = \operatorname{im} f$ ve $f$ bire bir olduğu için $pe = f(c)$ eşitliğini sağlayan tek bir $c \in \mathbb{Z}/p$ vardır.
+$0 \to \mathbb{Z}/p \xrightarrow{f} E \xrightarrow{g} \mathbb{Z}/p \to 0$ bir genişleme olsun. $g(e) = 1$ olacak şekilde bir $e \in E$ seçin. O zaman $g(pe) = p \cdot 1 = 0$ olur. Dolayısıyla $pe \in \ker g = \operatorname{im} f$ ve $f$ birebir olduğu için $pe = f(c)$ eşitliğini sağlayan tek bir $c \in \mathbb{Z}/p$ vardır.
 
 *$c$ sayısı $e$ seçimine bağlı değildir.* Başka bir seçim $a \in \mathbb{Z}/p$ için $e + f(a)$'dır ve $\mathbb{Z}/p$ içinde $pa = 0$ olduğundan $p(e + f(a)) = pe + f(pa) = pe$ olur.
 
@@ -36,7 +36,7 @@ $0 \to \mathbb{Z}/p \xrightarrow{f} E \xrightarrow{g} \mathbb{Z}/p \to 0$ bir ge
 
 *Aynı $c$ değerine sahip genişlemeler denktir.* $e'$, $E'$ içinde $1$'in $pe' = f'(c)$ koşulunu sağlayan bir ön görüntüsü olsun. $\varphi(f(a) + je) = f'(a) + je'$ olarak tanımlayın. Bunun iyi tanımlı olduğunu görmek için $f(a) + je = f(b) + ke$ olsun. $g$ uygulayın: o zaman $j \equiv k \pmod p$ olur, yani bir $t$ için $k = j + tp$ yazılır. O zaman $f(a) = f(b) + tpe = f(b + tc)$ olur, dolayısıyla $a = b + tc$ ve $f'(a) + je' = f'(b) + tf'(c) + je' = f'(b) + tpe' + je' = f'(b) + ke'$ bulunur. $\varphi$ toplamsaldır. $\varphi f = f'$ ve $g'\varphi = g$ eşitlikleri formülünden gelir.
 
-*Her $c$ ortaya çıkar.* $c = 0$ için, $e = (0, 1)$ elemanının $pe = 0$ sağladığı parçalanan genişlemeyi alın. $c \neq 0$ için $E = \mathbb{Z}/p^2$ alın, $g(x) = x \bmod p$ ve $f(a) = p c^{-1} a$ olsun. Burada $c^{-1}$, $c$'nin $p$ modülünde tersidir ve $c^{-1}a$ bir tam sayı olarak okunur. Bu $f$ iyi tanımlı ve bire birdir, görüntüsü $p\mathbb{Z}/p^2 = \ker g$'dir ve $e = 1$ ile $pe = p = f(c)$ elde ederiz.
+*Her $c$ ortaya çıkar.* $c = 0$ için, $e = (0, 1)$ elemanının $pe = 0$ sağladığı parçalanan genişlemeyi alın. $c \neq 0$ için $E = \mathbb{Z}/p^2$ alın, $g(x) = x \bmod p$ ve $f(a) = p c^{-1} a$ olsun. Burada $c^{-1}$, $c$'nin $p$ modülünde tersidir ve $c^{-1}a$ bir tam sayı olarak okunur. Bu $f$ iyi tanımlı ve birebirdir, görüntüsü $p\mathbb{Z}/p^2 = \ker g$'dir ve $e = 1$ ile $pe = p = f(c)$ elde ederiz.
 
 Demek ki sınıflar, $\mathbb{Z}/p$'nin $c$ elemanlarına karşılık gelir. $c \neq 0$ olduğunda $f(c)$ elemanının mertebesi $p$'dir, dolayısıyla $e$'nin mertebesi $p^2$'dir ve $E$'nin mertebesi $p^2$'dir. Yani $E$ devirlidir, $E \cong \mathbb{Z}/p^2$.
 :::
@@ -48,7 +48,7 @@ $\mathbb{Z}/3$'ün $\mathbb{Z}/3$ ile genişlemelerinin üç sınıfı. Solda: p
 :::
 
 ::: example ex:exsq-same-middle (Aynı orta modül, iki sınıf)
-$p = 3$ alın ve $f(x) = f'(x) = 3x$ olmak üzere $E = E' = \mathbb{Z}/9$ olsun. $g(x) = x \bmod 3$ ve $g'(x) = 2x \bmod 3$ olsun. İki satır da tamdır. $E$ içinde $1$'in ön görüntüsü olarak $e = 1$ alınır ve $3e = 3 = f(1)$ olduğundan $c = 1$ olur. $E'$ içinde $g'(2) = 4 \bmod 3 = 1$ olduğundan $1$'in ön görüntüsü olarak $e' = 2$ alınır ve $3e' = 6 = f'(2)$ olduğundan $c' = 2$ olur. İki genişleme denk değildir, ama orta modülleri eşittir. $\varphi f = f'$ koşulunu sağlayan bir $\mathbb{Z}/9$ izomorfizması $3$'ü sabit tutmalıdır, yani $u \equiv 1 \pmod 3$ olan bir birimle çarpmadır. O zaman $g'\varphi(1) = 2u \bmod 3 = 2$ olur, oysa $g(1) = 1$'dir.
+$p = 3$ alın ve $f(x) = f'(x) = 3x$ olmak üzere $E = E' = \mathbb{Z}/9$ olsun. $g(x) = x \bmod 3$ ve $g'(x) = 2x \bmod 3$ olsun. İki satır da tamdır. $E$ içinde $1$'in ön görüntüsü olarak $e = 1$ alınır ve $3e = 3 = f(1)$ olduğundan $c = 1$ olur. $E'$ içinde $g'(2) = 4 \bmod 3 = 1$ olduğundan $1$'in ön görüntüsü olarak $e' = 2$ alınır ve $3e' = 6 = f'(2)$ olduğundan $c' = 2$ olur. İki genişleme denk değildir, ama orta modülleri eşittir. $\varphi f = f'$ koşulunu sağlayan bir $\mathbb{Z}/9$ izomorfizması $3$'ü sabit tutmalıdır, yani $u \equiv 1 \pmod 3$ olan tersinir bir elemanla çarpmadır. O zaman $g'\varphi(1) = 2u \bmod 3 = 2$ olur, oysa $g(1) = 1$'dir.
 :::
 
 ## Baer toplamı

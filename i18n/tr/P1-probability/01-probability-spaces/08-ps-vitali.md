@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sonlu ve sayılabilir modellerde $\Omega$'nın her alt kümesi bir olaydır. $[0, 1]$ üzerindeki düzgün olasılık için yalnızca Borel kümelerini aldık. Bu ihtiyat gerekli miydi? $[0, 1)$'in her alt kümesine, her aralığın uzunluğuyla ve sayılabilir toplamsallıkla uyumlu bir olasılık verebilir miyiz? 1905'te Giuseppe Vitali bunun yapılamayacağını gösterdi [@vitali1905]. Bu kısım onun ispatını verir. İspat, kümeler kuramından tek bir araç kullanır: seçim aksiyomu. Bunun dışında yeni hiçbir şey kullanmaz.
+Sonlu ve sayılabilir modellerde $\Omega$'nın her alt kümesi bir olaydır. $[0, 1]$ üzerindeki düzgün olasılık için yalnızca Borel kümelerini aldık. Bu ihtiyat gerekli miydi? $[0, 1)$'in her alt kümesine, her aralığın uzunluğuyla ve sayılabilir toplamsallıkla uyumlu bir olasılık verebilir miyiz? 1905'te Giuseppe Vitali bunun yapılamayacağını gösterdi [@vitali1905]. Bu kısım onun ispatını verir. İspat, kümeler teorisinden tek bir araç kullanır: seçim aksiyomu. Bunun dışında yeni hiçbir şey kullanmaz.
 
 ## Çember üzerinde kaydırmalar
 

@@ -27,7 +27,7 @@ Burada $s \to 0$ iken $\lVert \mathbf{R}(s) \rVert / |s|^3 \to 0$ olur.
 ::: proof
 $\boldsymbol{\beta}$, $C^3$ sınıfından olduğu için her koordinatta Taylor teoremi $\boldsymbol{\beta}(s) - \boldsymbol{\beta}(0) = s\boldsymbol{\beta}'(0) + \frac{s^2}{2}\boldsymbol{\beta}''(0) + \frac{s^3}{6}\boldsymbol{\beta}'''(0) + \mathbf{R}(s)$ eşitliğini verir; burada $\lVert \mathbf{R}(s) \rVert/|s|^3 \to 0$ olur. Ayrıca $\boldsymbol{\beta}' = \mathbf{T}$ ve $\boldsymbol{\beta}'' = \mathbf{T}' = \kappa\mathbf{N}$'dir. $0$ civarında $\kappa = \lVert \mathbf{T}' \rVert$ eğriliği pozitiftir ve $C^1$ sınıfındandır. Bu yüzden $\mathbf{N} = \mathbf{T}'/\kappa$ da $C^1$ sınıfındandır ve Frenet denklemleri şunu verir:
 $$ \boldsymbol{\beta}''' = (\kappa\mathbf{N})' = \kappa'\mathbf{N} + \kappa(-\kappa\mathbf{T} + \tau\mathbf{B}) = -\kappa^2\mathbf{T} + \kappa'\mathbf{N} + \kappa\tau\mathbf{B} . $$
-Bu üç türevi $s = 0$ noktasında açılımda yerine koyarız ve $\mathbf{T}$, $\mathbf{N}$ ve $\mathbf{B}$ doğrultusundaki terimleri toplarız.
+Bu üç türevi $s = 0$ noktasında açılımda yerine koyarız ve $\mathbf{T}$, $\mathbf{N}$ ve $\mathbf{B}$ yönündeki terimleri toplarız.
 :::
 
 $x, y, z$, $\boldsymbol{\beta}(s) - \boldsymbol{\beta}(0)$ vektörünün $\mathbf{T}, \mathbf{N}, \mathbf{B}$ tabanındaki koordinatları olsun. Yüksek mertebeli terimleri bir yana bırakırsak @eq:scv-canonical şunu söyler:

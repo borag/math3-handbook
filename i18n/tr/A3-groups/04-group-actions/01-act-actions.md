@@ -43,7 +43,7 @@ $g$'yi sabitleyin ve $X$ üzerindeki $x \mapsto g \cdot x$ dönüşümüne bakı
 ::: proposition prop:act-action-hom (Etkiler ve homomorfizmalar)
 $G$, $X$ üzerinde etki etsin. Her $g \in G$ için $\sigma_g : X \to X$, $\sigma_g(x) = g \cdot x$ dönüşümü olsun. O zaman:
 
-1. her $\sigma_g$ bire bir örtendir ve tersi $\sigma_{g^{-1}}$'dir;
+1. her $\sigma_g$ birebir örtendir ve tersi $\sigma_{g^{-1}}$'dir;
 2. $g \mapsto \sigma_g$ dönüşümü bir $G \to S_X$ homomorfizmasıdır.
 
 Tersine, bir $\rho : G \to S_X$ homomorfizması, $g \cdot x = \rho(g)(x)$ ile bir etki verir.

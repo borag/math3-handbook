@@ -19,7 +19,7 @@ burada $\left(\frac{a}{1}\right) = 1$ alınır.
 $n$ asal ise bu, Legendre sembolüdür. Örneğin $\left(\frac{2}{15}\right) = \left(\frac{2}{3}\right)\left(\frac{2}{5}\right) = (-1)(-1) = 1$.
 
 ::: pitfall pit:rcp-jacobi-not-square (Jacobi sembolü 1 olan sayı kare olmayabilir)
-$\left(\frac{a}{n}\right) = -1$ ise $a$, bir $p_i$ modülünde karesel kalan olmayandır, bu yüzden $n$ modülünde kare değildir. Ama $\left(\frac{a}{n}\right) = 1$ olması $a$'yı kare yapmaz. 15 modülünde birimsel elemanların kareleri 1 ve 4'tür, bu yüzden $\left(\frac{2}{15}\right) = 1$ olsa da 2, 15 modülünde kare değildir. İki eksi işareti birbirini götürür.
+$\left(\frac{a}{n}\right) = -1$ ise $a$, bir $p_i$ modülünde karesel kalan olmayandır, bu yüzden $n$ modülünde kare değildir. Ama $\left(\frac{a}{n}\right) = 1$ olması $a$'yı kare yapmaz. 15 modülünde tersinir elemanların kareleri 1 ve 4'tür, bu yüzden $\left(\frac{2}{15}\right) = 1$ olsa da 2, 15 modülünde kare değildir. İki eksi işareti birbirini götürür.
 :::
 
 ## Kurallar

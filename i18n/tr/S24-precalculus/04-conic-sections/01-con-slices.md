@@ -16,7 +16,7 @@ Tepe noktasından geçen kesit birkaç dejenere eğri verir. Bunlarla kısmın s
 
 ## Düzlemin eğimi
 
-Resmi, koniye yandan, eksene dik bir doğrultudan bakacak biçimde çevirin. Koni bir X olur: $V$ noktasında kesişen iki ana doğru. Yandan görülen bir düzlem de bir doğru olur. @fig:con-opening bu biçimde çizilmişti. Düzlemin yataydan eğimini $\theta$ ile ölçün, $0^\circ \le \theta \le 90^\circ$. Resimdeki ana doğrular yatayla $90^\circ - \alpha$ açısı yapar.
+Resmi, koniye yandan, eksene dik bir yönden bakacak biçimde çevirin. Koni bir X olur: $V$ noktasında kesişen iki ana doğru. Yandan görülen bir düzlem de bir doğru olur. @fig:con-opening bu biçimde çizilmişti. Düzlemin yataydan eğimini $\theta$ ile ölçün, $0^\circ \le \theta \le 90^\circ$. Resimdeki ana doğrular yatayla $90^\circ - \alpha$ açısı yapar.
 
 Üç durum hemen göze çarpar. $\theta < 90^\circ - \alpha$ ise düzlem ana doğrulardan daha yatıktır ve her birini koninin üst yarısında keser: kesit kapalı bir eğridir. $\theta = 90^\circ - \alpha$ ise düzlem bir ana doğruya paraleldir ve onu hiç kesmez, bu yüzden kesit bir yönde sonsuza gider. $\theta > 90^\circ - \alpha$ ise düzlem ana doğrulardan daha diktir ve koninin iki yarısını da keser, bu yüzden kesit iki parçalıdır. Bu eğrilerin ne olduğunu görmek için denklemlerine ihtiyacımız var.
 

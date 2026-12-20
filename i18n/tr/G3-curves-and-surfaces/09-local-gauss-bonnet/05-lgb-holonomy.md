@@ -9,7 +9,7 @@ reviewed_by: ""
 Kuzey kutbunda, boylamı $0^\circ$ olan meridyen boyunca uzanan bir okla durun. Bu meridyen boyunca ekvatora yürüyün ve oku paralel tutun, böylece ok hep güneyi göstersin. Ekvator boyunca doğuya, $90^\circ$ boylamına yürüyün: ok hâlâ güneyi gösterir ve yolunuza dik durur. Kutba geri yürüyün: ok güneyi gösterir, şimdi tam arkanızdadır. Kutupta ok $90^\circ$ meridyeni boyunca uzanır, yani oku hiç çevirmediğiniz hâlde bir dik açı kadar dönmüştür. @fig:lgb-holonomy içindeki resim yürüyüşü gösteriyor. $\pi/2$ açısı, yürüyüşün çevrelediği üçgenin alanıdır ve bu kısım bunun bir rastlantı olmadığını ispatlar.
 
 ::: figure fig:lgb-holonomy {fig=g3-lgb-holonomy width=0.7}
-Köşeleri kuzey kutbunda ve ekvatorun $0^\circ$ ile $90^\circ$ boylamlarında olan geodezik üçgenin çevresinde paralel taşıma ile taşınan bir vektör (koyu oklar). Vektör kutupta ilk meridyen boyunca başlar (renkli ok) ve ikinci meridyen boyunca geri gelir (renkli ok), üçgenin alanı olan $\pi/2$ kadar dönmüş olarak.
+Köşeleri kuzey kutbunda ve ekvatorun $0^\circ$ ile $90^\circ$ boylamlarında olan jeodezik üçgenin çevresinde paralel taşıma ile taşınan bir vektör (koyu oklar). Vektör kutupta ilk meridyen boyunca başlar (renkli ok) ve ikinci meridyen boyunca geri gelir (renkli ok), üçgenin alanı olan $\pi/2$ kadar dönmüş olarak.
 :::
 
 ## Holonomi açısı
@@ -21,7 +21,7 @@ Paralel bir alan uzunluğunu korur, çünkü $(\mathbf{w} \cdot \mathbf{w})' = 2
 Şimdi $\boldsymbol{\alpha} \colon [0, \ell] \to S$, yönlendirilmiş bir yüzey üzerinde kapalı bir eğrisel çokgen olsun ve $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$ olsun. $\mathbf{v}$, bir $\mathbf{v}(0)$ birim vektörüyle başlayan paralel alan olsun. $\Delta$ da $T_{\mathbf{p}}S$ teğet düzleminde $\mathbf{v}(0)$'dan $\mathbf{v}(\ell)$'ye bir açı olsun, öyle ki $\mathbf{v}(\ell)$, $\mathbf{v}(0)$'ın $\Delta$ kadar döndürülmüş hâli olsun. İkinci bir birim paralel alan $\mathbf{w}$ için, $\mathbf{v}$'den $\mathbf{w}$'ye açı $0$'da ve $\ell$'de aynıdır. Dolayısıyla $\mathbf{w}(\ell)$, $\mathbf{w}(0)$'ın aynı $\Delta$ kadar döndürülmüş hâlidir. Paralel taşıma uzunlukları koruduğundan, bu $\mathbf{p}$ noktasındaki her teğet vektör için, uzunluğu ne olursa olsun, geçerlidir.
 
 ::: definition def:lgb-holonomy (Holonomi açısı)
-$\boldsymbol{\alpha}$, yönlendirilmiş bir yüzey üzerinde kapalı bir eğrisel çokgen olsun ve $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$ olsun. $\boldsymbol{\alpha}$'nın **holonomi açısı** (holonomy angle), $2\pi$'nin katına kadar tanımlı öyle bir $\Delta$ sayısıdır ki, $\boldsymbol{\alpha}$ boyunca paralel taşıma, $\mathbf{p}$ noktasındaki her teğet vektörü $T_{\mathbf{p}}S$ içinde $\Delta$ kadar döndürülmüş aynı vektöre götürür.
+$\boldsymbol{\alpha}$, yönlendirilmiş bir yüzey üzerinde kapalı bir eğrisel çokgen olsun ve $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$ olsun. $\boldsymbol{\alpha}$'nın **holonomi açısı** (holonomy angle), $2\pi$'nin katı farkıyla tanımlı öyle bir $\Delta$ sayısıdır ki, $\boldsymbol{\alpha}$ boyunca paralel taşıma, $\mathbf{p}$ noktasındaki her teğet vektörü $T_{\mathbf{p}}S$ içinde $\Delta$ kadar döndürülmüş aynı vektöre götürür.
 :::
 
 Düzlemde paralel bir alan sabittir, bu yüzden her kapalı eğrinin holonomi açısı $0$'dır. Bir yüzeyde holonomi açısı, yüzeyin eğrinin içinde bir düzlemden ne kadar uzak olduğunu ölçer.

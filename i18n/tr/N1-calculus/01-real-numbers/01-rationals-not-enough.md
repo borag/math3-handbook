@@ -48,7 +48,7 @@ Sözle söylersek: $A$'nın elemanları $\sqrt{2}$'ye doğru tırmanır ve ona h
 Bir sürecin irrasyonel bir sayıda bitmesi gereken her yerde aynı boşluk ortaya çıkar. $\sqrt{2}$'nin ondalık açılımından gelen $1$, $1.4$, $1.41$, $1.414$ gibi uzunluklar rasyoneldir. Arşimet'in bir dairenin içine çizdiği çokgenlerin alanları da öyledir. Analiz bu tür süreçlerin üzerine kuruludur. Bu yüzden, böyle her sürecin bitebileceği bir yerin bulunduğu bir sayı sistemine ihtiyaç duyar. Gerçek sayılar bu sistemdir. $\mathbb{Q}$'nun aritmetik ve sıralama kurallarının hepsini korur ve bunlara bir kural ekler: üstten sınırlı ve boş olmayan her kümenin bir en küçük üst sınırı vardır. Sonraki iki kısım bu kuralları aksiyom olarak ifade eder.
 
 ::: pitfall pit:reals-decimal-is-not-a-proof
-“$1.41421356\ldots$ sayısının karesi 2'dir” cümlesi, $\sqrt{2}$'nin var olduğunun henüz bir ispatı değildir. Noktalar sonsuz sayıda rakamın yerine geçer ve sonsuz bir ondalık gösterim, rasyonel sayıların bir limitidir. Tamlık aksiyomu olmadan böyle bir limitin var olduğunu ya da karesinin ne olduğunu bilmiyoruz. İspatı @sec:real-roots verir.
+“$1.41421356\ldots$ sayısının karesi 2'dir” cümlesi, $\sqrt{2}$'nin var olduğunun henüz bir ispatı değildir. Noktalar sonsuz sayıda basamağın yerine geçer ve sonsuz bir ondalık gösterim, rasyonel sayıların bir limitidir. Tamlık aksiyomu olmadan böyle bir limitin var olduğunu ya da karesinin ne olduğunu bilmiyoruz. İspatı @sec:real-roots verir.
 :::
 
 ::: check chk:rationals-not-enough

@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ggb-theorem
-1. Köşeler kuzey kutbu ve ekvator üzerindeki dört noktadır, yani $V = 5$. Ayrıtlar dört çeyrek meridyen ve ekvatorun dört yayıdır, yani $E = 8$ ve $F = 4$. Böylece $\chi = 1$ olur. Alan $2\pi$'dir, ekvator bir geodeziktir ve köşesi yoktur, bu yüzden @eq:ggb-gauss-bonnet-region denkleminin sol tarafı $0 + 2\pi + 0 = 2\pi = 2\pi\chi$ olur.
+1. Köşeler kuzey kutbu ve ekvator üzerindeki dört noktadır, yani $V = 5$. Ayrıtlar dört çeyrek meridyen ve ekvatorun dört yayıdır, yani $E = 8$ ve $F = 4$. Böylece $\chi = 1$ olur. Alan $2\pi$'dir, ekvator bir jeodeziktir ve köşesi yoktur, bu yüzden @eq:ggb-gauss-bonnet-region denkleminin sol tarafı $0 + 2\pi + 0 = 2\pi = 2\pi\chi$ olur.
 2. $V - E + F = 0$ olduğundan $\iint_S K\,dA = 0$ bulunur.
 3. @eq:ggb-gauss-bonnet-region denkleminin solundaki üç terimin hepsi $0$'dır, bu yüzden $\chi(\mathcal{T}) = 0$ olur. Bir örnek, iki paralel çember arasındaki bir silindir şerididir.
 :::
@@ -62,10 +62,10 @@ Köşegenler $6$ ayrıt ekler ve her biri bir yüzü ikiye böler, bu yüzden $V
 
 ::: solution exr:ggb-ellipsoid
 1. $(x, y, z) \mapsto (x/a, y/b, z/c)$ doğrusal dönüşümü, $S$'yi birim küreye gönderen, $\mathbb{R}^3$'ün bir difeomorfizmasıdır. Bu yüzden @thm:ggb-chi-invariant gereğince $\chi(S) = 2$ olur ve @thm:ggb-gauss-bonnet, $\iint_S K\,dA = 4\pi$ verir.
-2. $S$'nin $(x, y, z)$ noktasındaki normali $(2x/a^2, 2y/b^2, 2z/c^2)$ gradyanına paraleldir. $z = 0$ üzerinde üçüncü bileşeni $0$'dır, bu yüzden $\mathbf{N}$, $z = 0$ düzleminde yer alır. $\boldsymbol{\gamma}$ birim hızlı olsun. O zaman $\boldsymbol{\gamma}'$ ve $\boldsymbol{\gamma}''$ düzlemde yer alır ve $\boldsymbol{\gamma}'' \perp \boldsymbol{\gamma}'$ olur. Düzlemde $\boldsymbol{\gamma}'$ ya dik vektörler bir doğru oluşturur ve $\mathbf{N}$ bu doğru üzerindedir. Yani $\boldsymbol{\gamma}''$, $\mathbf{N}$'ye paraleldir, teğet kısmı $\mathbf{0}$'dır ve $\boldsymbol{\gamma}$ bir geodeziktir (@def:geo-geodesic).
+2. $S$'nin $(x, y, z)$ noktasındaki normali $(2x/a^2, 2y/b^2, 2z/c^2)$ gradyanına paraleldir. $z = 0$ üzerinde üçüncü bileşeni $0$'dır, bu yüzden $\mathbf{N}$, $z = 0$ düzleminde yer alır. $\boldsymbol{\gamma}$ birim hızlı olsun. O zaman $\boldsymbol{\gamma}'$ ve $\boldsymbol{\gamma}''$ düzlemde yer alır ve $\boldsymbol{\gamma}'' \perp \boldsymbol{\gamma}'$ olur. Düzlemde $\boldsymbol{\gamma}'$ ya dik vektörler bir doğru oluşturur ve $\mathbf{N}$ bu doğru üzerindedir. Yani $\boldsymbol{\gamma}''$, $\mathbf{N}$'ye paraleldir, teğet kısmı $\mathbf{0}$'dır ve $\boldsymbol{\gamma}$ bir jeodeziktir (@def:geo-geodesic).
 3. $z \mapsto -z$ yansıması $S$'yi kendine gönderir ve bir izometridir, bu yüzden $K$'yi ve alanı korur. İki yarıyı birbirine çevirir, bu yüzden her yarının değeri $\frac{4\pi}{2} = 2\pi$ olur. Aynı şekilde üç koordinat düzlemindeki yansımalar sekiz sekizde birlik parçayı birbirine gönderir, bu yüzden her birinin değeri $\frac{4\pi}{8} = \frac{\pi}{2}$ olur.
 
-Gauss-Bonnet aynı değerleri verir. Yarı, tek bir geodezik sınır eğrisi olan ve köşesi olmayan basit bir bölgedir, bu yüzden $\iint K\,dA = 2\pi$ olur. Sekizde birlik parça, 2. maddeye göre kenarları geodezik olan bir üçgendir. $(a, 0, 0)$ noktasında teğet düzlem $x = a$'dır ve iki kenarın teğetleri $\mathbf{e}_2$ ve $\mathbf{e}_3$'tür, bu yüzden açı $\frac{\pi}{2}$'dir. Diğer iki köşede de aynısı geçerlidir. Böylece $\iint K\,dA = 2\pi - 3 \cdot \frac{\pi}{2} = \frac{\pi}{2}$ olur.
+Gauss-Bonnet aynı değerleri verir. Yarı, tek bir jeodezik sınır eğrisi olan ve köşesi olmayan basit bir bölgedir, bu yüzden $\iint K\,dA = 2\pi$ olur. Sekizde birlik parça, 2. maddeye göre kenarları jeodezik olan bir üçgendir. $(a, 0, 0)$ noktasında teğet düzlem $x = a$'dır ve iki kenarın teğetleri $\mathbf{e}_2$ ve $\mathbf{e}_3$'tür, bu yüzden açı $\frac{\pi}{2}$'dir. Diğer iki köşede de aynısı geçerlidir. Böylece $\iint K\,dA = 2\pi - 3 \cdot \frac{\pi}{2} = \frac{\pi}{2}$ olur.
 :::
 
 ::: solution exr:ggb-saddle-index
@@ -81,7 +81,7 @@ Gauss-Bonnet aynı değerleri verir. Yarı, tek bir geodezik sınır eğrisi ola
 
 $m = 2$ için $[0, \pi] \times [v_j, v_{j+1}]$ dikdörtgeninin alt ayrıtı ile $[\pi, 2\pi] \times [v_j, v_{j+1}]$ dikdörtgeninin alt ayrıtı, $(0, v_j)$ ve $(\pi, v_j)$ noktalarının görüntülerini birleştirir. Bunlar farklı ayrıtlardır, bu yüzden koşul 2 bozulur. $n = 2$ durumu sol ayrıtlarla aynıdır.
 
-Şimdi $m, n \ge 3$ olsun. Dikdörtgen sütunlarını $i \in \mathbb{Z}_m$ ile numaralayın. $i$ sütununun $i$ ve $i + 1$ düşey doğruları vardır ve $m \ge 3$ olduğundan iki farklı sütunun en çok bir ortak düşey doğrusu olur. Aynısı satırlar için de geçerlidir. Bu yüzden buluşan iki dikdörtgen, $3 \times 3$ örgü noktası olan $2 \times 2$ dikdörtgenlik bir blokta yer alır. $m, n \ge 3$ olduğundan bu $9$ örgü noktası simitte $9$ farklı noktaya gider ve harita bloğu görüntüsüne bire bir gönderir. Düzlemde bloğun üçgenleri koşul 2u sağlar, bu yüzden görüntüleri de sağlar. Her ayrıt, her iki yanında birer tane olmak üzere iki üçgende bulunur ve bu da koşul 3'tür.
+Şimdi $m, n \ge 3$ olsun. Dikdörtgen sütunlarını $i \in \mathbb{Z}_m$ ile numaralayın. $i$ sütununun $i$ ve $i + 1$ düşey doğruları vardır ve $m \ge 3$ olduğundan iki farklı sütunun en çok bir ortak düşey doğrusu olur. Aynısı satırlar için de geçerlidir. Bu yüzden buluşan iki dikdörtgen, $3 \times 3$ örgü noktası olan $2 \times 2$ dikdörtgenlik bir blokta yer alır. $m, n \ge 3$ olduğundan bu $9$ örgü noktası simitte $9$ farklı noktaya gider ve harita bloğu görüntüsüne birebir gönderir. Düzlemde bloğun üçgenleri koşul 2u sağlar, bu yüzden görüntüleri de sağlar. Her ayrıt, her iki yanında birer tane olmak üzere iki üçgende bulunur ve bu da koşul 3'tür.
 :::
 
 ::: solution exr:ggb-genus-two-total
@@ -118,11 +118,11 @@ Bu küme üzerinde $K\,dA = \cos v\,du\,dv$ olur, bu yüzden $\iint_{K < 0} K\,d
 :::
 
 ::: solution exr:ggb-closed-geodesics-sharp
-İpucu. 1. maddede düşey doğru parçasının üzerindeki kısım silindirin bir parçasıdır ve paralelleri silindirdeki gibi geodeziklerdir. Orada $K = 0$ olur, bu yüzden $K > 0$ varsayımı bozulur. 2. maddede $z = 0$ ve $y = 0$ düzlemlerindeki elipsler $(\pm a, 0, 0)$ noktalarında buluşur ve böyle devam eder. 3. maddede dış ve iç ekvatorları, yani $v = 0$ ve $v = \pi$ çemberlerini alın. Bunlar @exr:ggb-ellipsoid alıştırmasındaki akıl yürütmeyle geodeziklerdir. İspat, kapalı bir geodeziğin $S$'yi her biri için $\iint K\,dA = 2\pi$ olan iki basit bölgeye ayırdığını kullanır. Simitte iki ekvatordan hiçbiri onu iki parçaya ayırmaz.
+İpucu. 1. maddede düşey doğru parçasının üzerindeki kısım silindirin bir parçasıdır ve paralelleri silindirdeki gibi jeodeziklerdir. Orada $K = 0$ olur, bu yüzden $K > 0$ varsayımı bozulur. 2. maddede $z = 0$ ve $y = 0$ düzlemlerindeki elipsler $(\pm a, 0, 0)$ noktalarında buluşur ve böyle devam eder. 3. maddede dış ve iç ekvatorları, yani $v = 0$ ve $v = \pi$ çemberlerini alın. Bunlar @exr:ggb-ellipsoid alıştırmasındaki akıl yürütmeyle jeodeziklerdir. İspat, kapalı bir jeodeziğin $S$'yi her biri için $\iint K\,dA = 2\pi$ olan iki basit bölgeye ayırdığını kullanır. Simitte iki ekvatordan hiçbiri onu iki parçaya ayırmaz.
 :::
 
 ::: solution exr:ggb-index-power
-İpucu. $z = \rho e^{it}$ çemberinde $z^n$ alanı $\rho^n e^{int}$ olur ve açısı $nt$'dir. Basit bir $a$ kökünün yakınında $f(z) = f'(a)(z - a) + O(\lvert z - a \rvert^2)$ ve $f'(a) \ne 0$ olur, bu yüzden küçük çember, küçük bir hataya kadar $f'(a)(z - a)$ alanını görür (@prop:li-winding-rules). Büyük bir çemberde $f(z) = c z^n (1 + o(1))$ olur. $f$'nin kökü yoksa, $K = 0$ ile @lem:ggb-index-region lemmasındaki gibi Green teoremi gereğince her çemberdeki dolanım sayısı, küçük bir çemberdeki dolanım sayısına eşittir ve bu da $0$'dır.
+İpucu. $z = \rho e^{it}$ çemberinde $z^n$ alanı $\rho^n e^{int}$ olur ve açısı $nt$'dir. Basit bir $a$ kökünün yakınında $f(z) = f'(a)(z - a) + O(\lvert z - a \rvert^2)$ ve $f'(a) \ne 0$ olur, bu yüzden küçük çember, küçük bir hata farkıyla $f'(a)(z - a)$ alanını görür (@prop:li-winding-rules). Büyük bir çemberde $f(z) = c z^n (1 + o(1))$ olur. $f$'nin kökü yoksa, $K = 0$ ile @lem:ggb-index-region lemmasındaki gibi Green teoremi gereğince her çemberdeki dolanım sayısı, küçük bir çemberdeki dolanım sayısına eşittir ve bu da $0$'dır.
 :::
 
 ::: solution exr:ggb-genus-from-gb
@@ -130,7 +130,7 @@ Bu küme üzerinde $K\,dA = \cos v\,du\,dv$ olur, bu yüzden $\iint_{K < 0} K\,d
 :::
 
 ::: solution exr:ggb-bonnet1848
-Kaynak: [@bonnet1848]. Basit bir bölge için @eq:lgb-gauss-bonnet, $\int_C \kappa_g\,ds + \iint_R K\,dA + \sum \theta_l = 2\pi$ biçimindedir ve her köşe dış açısını ekler. Geodezik bir üçgende $\kappa_g = 0$ ve $\theta_l = \pi - \alpha_l$ olur, bu da $\alpha_1 + \alpha_2 + \alpha_3 = \pi + \iint_R K\,dA$ verir. Bir şerit ve kompakt bir yüzey için sağ taraf $2\pi\chi$ olur, yani sırasıyla $0$ ve $2\pi\chi(S)$, @thm:ggb-gauss-bonnet-region teoremindeki gibi.
+Kaynak: [@bonnet1848]. Basit bir bölge için @eq:lgb-gauss-bonnet, $\int_C \kappa_g\,ds + \iint_R K\,dA + \sum \theta_l = 2\pi$ biçimindedir ve her köşe dış açısını ekler. Jeodezik bir üçgende $\kappa_g = 0$ ve $\theta_l = \pi - \alpha_l$ olur, bu da $\alpha_1 + \alpha_2 + \alpha_3 = \pi + \iint_R K\,dA$ verir. Bir şerit ve kompakt bir yüzey için sağ taraf $2\pi\chi$ olur, yani sırasıyla $0$ ve $2\pi\chi(S)$, @thm:ggb-gauss-bonnet-region teoremindeki gibi.
 :::
 
 ::: solution exr:ggb-poincare1885

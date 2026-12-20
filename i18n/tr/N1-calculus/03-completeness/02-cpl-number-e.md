@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir birim parayı yılda yüzde 100 faiz veren bir bankaya yatırın. Banka faizi yılın sonunda bir kez eklerse 2 birim paranız olur. Faizin yarısını altı ay sonra, öbür yarısını yılın sonunda eklerse $(1 + \tfrac12)^2 = 2.25$ birim paranız olur. $n$ eşit ödemeyle paranız şu kadar olur:
+Bir birim parayı yılda $\%100$ faiz veren bir bankaya yatırın. Banka faizi yılın sonunda bir kez eklerse 2 birim paranız olur. Faizin yarısını altı ay sonra, öbür yarısını yılın sonunda eklerse $(1 + \tfrac12)^2 = 2.25$ birim paranız olur. $n$ eşit ödemeyle paranız şu kadar olur:
 $$ e_n = \Bigl( 1 + \frac{1}{n} \Bigr)^n . $$
 Ödeme sayısı arttıkça para artar: $e_4 = 2.4414$, $e_{12} = 2.6130$, $e_{365} = 2.7146$. Para sınırsız mı büyür, yoksa bir değere mi yaklaşır? Bu sorunun ünlü bir cevabı var ve monoton yakınsaklık teoremi onu ispatlar.
 

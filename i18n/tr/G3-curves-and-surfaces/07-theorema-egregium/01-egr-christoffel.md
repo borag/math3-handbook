@@ -18,7 +18,7 @@ $$ \begin{aligned} \mathbf{x}_{uu} &= \Gamma^1_{11}\,\mathbf{x}_u + \Gamma^2_{11
 $\mathbf{x}_{vu} = \mathbf{x}_{uv}$ olduğundan $\Gamma^k_{21} = \Gamma^k_{12}$ de yazarız.
 :::
 
-$1$ indisi $u$'yu, $2$ indisi $v$'yi temsil eder. Böylece $\Gamma^k_{ij}$, $i$-inci taban vektörünün $j$-inci doğrultudaki türevinde $k$-ıncı taban vektörünün katsayısıdır. @eq:egr-frame ve @eq:gmap-weingarten birlikte bütün çatının türevlerini verir. Bunlar [Gauss-Weingarten denklemleri]{.idx}dir ve Frenet denklemlerinin yerini alırlar. @fig:egr-frame içindeki resim, bir koordinat eğrisi boyunca çatıyı gösterir.
+$1$ indisi $u$'yu, $2$ indisi $v$'yi temsil eder. Böylece $\Gamma^k_{ij}$, $i$-inci taban vektörünün $j$-inci yöndeki türevinde $k$-ıncı taban vektörünün katsayısıdır. @eq:egr-frame ve @eq:gmap-weingarten birlikte bütün çatının türevlerini verir. Bunlar [Gauss-Weingarten denklemleri]{.idx}dir ve Frenet denklemlerinin yerini alırlar. @fig:egr-frame içindeki resim, bir koordinat eğrisi boyunca çatıyı gösterir.
 
 ::: figure fig:egr-frame {fig=g3-egr-frame width=1.0}
 Simit haritasının $\mathbf{x}_u$ (mavi), $\mathbf{x}_v$ (turuncu) ve $\mathbf{N}$ (yeşil) çatısı, $v = 0.6$ koordinat eğrisinin beş noktasında (solda). Çatı döner ve vektörlerinin uzunluğu eğri boyunca değişir. Sağda: $\mathbf{x}_{uu}$'nun çatıdaki üç bileşeni, $\Gamma^1_{11} = 0$, $\Gamma^2_{11} = (A + R\cos v)\sin v/R$ ve $e$, $v$'nin fonksiyonları olarak, $A = 2$ ve $R = 0.8$ için. Simit bir dönel yüzey olduğundan bunlar $u$'ya bağlı değildir, bu yüzden soldaki eğri boyunca sabittirler. Noktalar $v = 0.6$ değerini gösterir.

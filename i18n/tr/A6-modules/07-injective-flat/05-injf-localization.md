@@ -46,7 +46,7 @@ $$ \frac1s \otimes m = \frac{us'}{uss'} \otimes m = \frac{1}{uss'} \otimes us'm 
 Yani $\psi$ iyi tanımlıdır. $\psi$ toplamsaldır, çünkü $(1/ss') \otimes (s'm + sm') = (1/s) \otimes m + (1/s') \otimes m'$ olur. Şimdi $\varphi\psi(m/s) = m/s$ ve $\psi\varphi((r/s) \otimes m) = (1/s) \otimes rm = (r/s) \otimes m$ olur. Saf tensörler $S^{-1}R \otimes_R M$'yi üretir, bu yüzden $\psi\varphi$ birim dönüşümdür. @eq:injf-operations gereğince $\varphi$, $S^{-1}R$-doğrusaldır.
 :::
 
-Yani $S = \mathbb{Z} \setminus \{0\}$ için $\mathbb{Q} \otimes M \cong S^{-1}M$ olur ve bu, @prop:tnsm-q-torsion önermesinin bulduğu gibi $M$'nin burulmasını sıfırlar. $p \nmid m$ olmak üzere $n = p^e m$ olsun. @prop:snf-crt-split gereğince $\mathbb{Z}/n \cong \mathbb{Z}/p^e \oplus \mathbb{Z}/m$ olur. $m$ sayısı $S = \mathbb{Z} \setminus p\mathbb{Z}$ içindedir ve $\mathbb{Z}/m$'yi sıfırlar, bu yüzden $(\mathbb{Z}/m)_{(p)} = 0$ olur. Her $s \in S$, $p^e$ modülünde tersinirdir, bu yüzden $\lambda: \mathbb{Z}/p^e \to (\mathbb{Z}/p^e)_{(p)}$ bire birdir. $x/s = s^{-1}x/1$ olduğundan örtendir de. @prop:tnsm-direct-sums gereğince yerelleştirme direkt toplamları korur. Dolayısıyla şu izomorfizmalar vardır:
+Yani $S = \mathbb{Z} \setminus \{0\}$ için $\mathbb{Q} \otimes M \cong S^{-1}M$ olur ve bu, @prop:tnsm-q-torsion önermesinin bulduğu gibi $M$'nin burulmasını sıfırlar. $p \nmid m$ olmak üzere $n = p^e m$ olsun. @prop:snf-crt-split gereğince $\mathbb{Z}/n \cong \mathbb{Z}/p^e \oplus \mathbb{Z}/m$ olur. $m$ sayısı $S = \mathbb{Z} \setminus p\mathbb{Z}$ içindedir ve $\mathbb{Z}/m$'yi sıfırlar, bu yüzden $(\mathbb{Z}/m)_{(p)} = 0$ olur. Her $s \in S$, $p^e$ modülünde tersinirdir, bu yüzden $\lambda: \mathbb{Z}/p^e \to (\mathbb{Z}/p^e)_{(p)}$ birebirdir. $x/s = s^{-1}x/1$ olduğundan örtendir de. @prop:tnsm-direct-sums gereğince yerelleştirme direkt toplamları korur. Dolayısıyla şu izomorfizmalar vardır:
 $$ \mathbb{Z}_{(p)} \otimes \mathbb{Z}/n \cong (\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e . $$ {#eq:injf-zp-zn}
 Bu, sonlu her değişmeli grubun yerelleştirmelerini değişmez çarpanlarından verir.
 
@@ -84,7 +84,7 @@ $R$ bir değişmeli halka ve $S$ bir çarpımsal küme olsun. Doğrusal bir $f: 
 ::: proof
 1. $gf = 0$ olduğundan $S^{-1}g\, S^{-1}f = 0$ olur. $S^{-1}C$ içinde $g(b)/s = 0$ olsun. O zaman $S$'de bir $u$ için $u\,g(b) = 0$ olur, yani $g(ub) = 0$ ve bir $a \in A$ için $ub = f(a)$ olur. Böylece $b/s = ub/(us) = S^{-1}f(a/(us))$ olur.
 
-2. $f: A \to B$ bire bir olsun. @thm:injf-localization-tensor ve $A \otimes S^{-1}R$'den $S^{-1}R \otimes A$'ya giden $a \otimes x \mapsto x \otimes a$ izomorfizması gereğince $f \otimes 1$ dönüşümü $S^{-1}f$ olur. 1. madde, $0 \to A \to B$ tam dizisiyle birlikte, $S^{-1}f$ dönüşümünün bire bir olduğunu verir.
+2. $f: A \to B$ birebir olsun. @thm:injf-localization-tensor ve $A \otimes S^{-1}R$'den $S^{-1}R \otimes A$'ya giden $a \otimes x \mapsto x \otimes a$ izomorfizması gereğince $f \otimes 1$ dönüşümü $S^{-1}f$ olur. 1. madde, $0 \to A \to B$ tam dizisiyle birlikte, $S^{-1}f$ dönüşümünün birebir olduğunu verir.
 :::
 
 Yani $\mathbb{Z}_{(p)}$, $\mathbb{Z}[1/2]$ ve $\mathbb{Q}$ düz $\mathbb{Z}$-modüllerdir ve hiçbiri projektif değildir (@prop:injf-q-not-projective, @exr:injf-zp-not-projective). Bu, @lem:injf-finite kullanılmadan $\mathbb{Q}$'nün düz olduğunun ikinci bir ispatını verir.

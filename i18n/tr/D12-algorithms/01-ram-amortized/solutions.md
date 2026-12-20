@@ -118,7 +118,7 @@ Arama, $x$ tutan bir yere ve rastgele sırada $x$ tutan $k$ yerin hepsinden önc
 :::
 
 ::: solution exr:amz-records-cycles
-Bir $\pi$ permütasyonu verilsin. Her devri en büyük elemanı başta olacak şekilde yazın, devirleri bu elemanların artan sırasına dizin ve parantezleri silin. Bu, $1, \dots, n$ sayılarının bir $w$ dizisini verir. Bir devrin ilk elemanı $w$ içinde bir rekordur: kendi devrinin geri kalanından ve en büyük elemanları daha küçük olan önceki devirlerin tüm elemanlarından büyüktür. Başka herhangi bir eleman rekor değildir, çünkü kendi devrinin ilk elemanı ondan önce gelir ve ondan büyüktür. $w$'den $\pi$'yi geri almak için her rekorda yeni bir devir açın. Böylece bu dönüşüm $k$ devri $k$ rekora çeviren bir bire bir eşlemedir. Düzgün dağılımı düzgün dağılıma götürür, dolayısıyla iki sayının dağılımı aynıdır. @thm:amz-records gereğince devir sayısının beklenen değeri $H_n$'dir.
+Bir $\pi$ permütasyonu verilsin. Her devri en büyük elemanı başta olacak şekilde yazın, devirleri bu elemanların artan sırasına dizin ve parantezleri silin. Bu, $1, \dots, n$ sayılarının bir $w$ dizisini verir. Bir devrin ilk elemanı $w$ içinde bir rekordur: kendi devrinin geri kalanından ve en büyük elemanları daha küçük olan önceki devirlerin tüm elemanlarından büyüktür. Başka herhangi bir eleman rekor değildir, çünkü kendi devrinin ilk elemanı ondan önce gelir ve ondan büyüktür. $w$'den $\pi$'yi geri almak için her rekorda yeni bir devir açın. Böylece bu dönüşüm $k$ devri $k$ rekora çeviren bir birebir eşlemedir. Düzgün dağılımı düzgün dağılıma götürür, dolayısıyla iki sayının dağılımı aynıdır. @thm:amz-records gereğince devir sayısının beklenen değeri $H_n$'dir.
 :::
 
 ::: solution exr:amz-splay-path

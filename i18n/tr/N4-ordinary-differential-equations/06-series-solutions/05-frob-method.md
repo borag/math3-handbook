@@ -49,7 +49,7 @@ Seriler $|t| < R$ için yakınsar.
 :::
 
 ::: proof
-Biçimi küçük $t > 0$ için gösteriyoruz. $y_1 = t^{r_1} h_1(t)$ yazın, burada $h_1(0) = 1$'dir ve $h_1$'in $[0, \rho)$ üzerinde sıfırı olmayacak şekilde bir $\rho > 0$ seçin. @eq:frob-regular denklemi $t^2$'ye bölününce $y'' + \frac{p(t)}{t} y' + \frac{q(t)}{t^2} y = 0$ olur. @prop:lvar-reduction önermesindeki $w$ fonksiyonu, bir sabit çarpana kadar şudur:
+Biçimi küçük $t > 0$ için gösteriyoruz. $y_1 = t^{r_1} h_1(t)$ yazın, burada $h_1(0) = 1$'dir ve $h_1$'in $[0, \rho)$ üzerinde sıfırı olmayacak şekilde bir $\rho > 0$ seçin. @eq:frob-regular denklemi $t^2$'ye bölününce $y'' + \frac{p(t)}{t} y' + \frac{q(t)}{t^2} y = 0$ olur. @prop:lvar-reduction önermesindeki $w$ fonksiyonu, bir sabit çarpan farkıyla şudur:
 $$ w(t) = \exp\Big( -\int \frac{p(s)}{s} \, ds \Big) = t^{-p_0} \, g(t) , \qquad g(t) = \exp\Big( -\int_0^t \frac{p(s) - p_0}{s} \, ds \Big) , $$
 burada $(p(s) - p_0)/s$ bir kuvvet serisidir, dolayısıyla $g$ analitiktir ve $g(0) = 1$'dir. İndis denkleminin köklerinin toplamı $r_1 + r_2 = 1 - p_0$ olduğundan $-p_0 - 2 r_1 = r_2 - r_1 - 1 = -N - 1$ olur ve şu eşitlik elde edilir:
 $$ \frac{w}{y_1^2} = t^{-N-1} \, \frac{g(t)}{h_1(t)^2} = t^{-N-1} \sum_{k \ge 0} h_k t^k , \qquad h_0 = 1 , $$

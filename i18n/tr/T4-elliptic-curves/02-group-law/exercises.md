@@ -35,7 +35,7 @@ $y^2 + xy = x^3 - 1$ denklemini, tam kareye ve tam küpe tamamlayarak $Y^2 = X^3
 :::
 
 ::: exercise exr:glaw-j-zero-f7 {level=2}
-$\mathbb{F}_7$ üzerinde $j = 0$ olan bütün eliptik eğrileri, $\mathbb{F}_7$ üzerinde izomorfizmaya kadar bulun. Bunların $b \in \{1, \dots, 6\}$ için $y^2 = x^3 + b$ eğrileri olduğunu gösterin ve her birinin noktalarını sayın.
+$\mathbb{F}_7$ üzerinde $j = 0$ olan bütün eliptik eğrileri, $\mathbb{F}_7$ üzerinde izomorfizma farkıyla bulun. Bunların $b \in \{1, \dots, 6\}$ için $y^2 = x^3 + b$ eğrileri olduğunu gösterin ve her birinin noktalarını sayın.
 :::
 
 ::: exercise exr:glaw-order-f5 {level=2}

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir akışkan $\mathbf{F}$ hız alanıyla uzayda aksın ve akışın içinde alanı $\Delta S$ olan küçük, düz bir ağ tutalım. Kısa bir $\Delta t$ süresinde ağdan ne kadar akışkan geçer? $\mathbf{F}$ sabitse, geçen akışkan, tabanı ağ ve ayrıtı $\mathbf{F} \, \Delta t$ olan eğik bir prizmayı doldurur. $\mathbf{n}$, ağın bir birim normali olsun. Prizmanın yüksekliği, ayrıtın $\mathbf{n}$ doğrultusundaki bileşeni olan $|\mathbf{F} \cdot \mathbf{n}| \, \Delta t$'dir. Bu yüzden hacmi $|\mathbf{F} \cdot \mathbf{n}| \, \Delta t \, \Delta S$ olur.
+Bir akışkan $\mathbf{F}$ hız alanıyla uzayda aksın ve akışın içinde alanı $\Delta S$ olan küçük, düz bir ağ tutalım. Kısa bir $\Delta t$ süresinde ağdan ne kadar akışkan geçer? $\mathbf{F}$ sabitse, geçen akışkan, tabanı ağ ve ayrıtı $\mathbf{F} \, \Delta t$ olan eğik bir prizmayı doldurur. $\mathbf{n}$, ağın bir birim normali olsun. Prizmanın yüksekliği, ayrıtın $\mathbf{n}$ yönündeki bileşeni olan $|\mathbf{F} \cdot \mathbf{n}| \, \Delta t$'dir. Bu yüzden hacmi $|\mathbf{F} \cdot \mathbf{n}| \, \Delta t \, \Delta S$ olur.
 
 $\mathbf{F} \cdot \mathbf{n}$ işareti bize yönü söyler. Akışkan $\mathbf{n}$'nin gösterdiği tarafa doğru geçiyorsa işaret pozitiftir, öbür yöne geçiyorsa negatiftir. Bu yüzden ağdan akış hızı, işaretiyle sayılan $(\mathbf{F} \cdot \mathbf{n}) \, \Delta S$'dir. Eğri bir yüzeyden akış hızı da $\mathbf{F} \cdot \mathbf{n}$'nin integralidir. Bu sayı $\mathbf{n}$ seçimine bağlıdır, bu yüzden önce yüzeyin bir tarafını seçmeliyiz.
 

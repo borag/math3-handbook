@@ -73,7 +73,7 @@ Ortalama 100, standart sapma 10'dur. Düzeltmeyle $\mathbb{P}(X \le 90) \approx 
 :::
 
 ::: solution exr:clt-dice-sum
-Toplamın ortalaması 350, standart sapması $\sqrt{100 \cdot 35/12} \approx 17.08$'dir. Düzeltmeyle $\mathbb{P}(S \le 330) \approx \Phi\big(\frac{330.5 - 350}{17.08}\big) = \Phi(-1.142) \approx 0.1268$ bulunur, kesin değer $0.12695$'tir. Üstteki yüzde 1 için $1 - \Phi(z) = 0.01$ koşulu $z = 2.326$ verir. Sonra $\mathbb{P}(S \ge c + 1) \approx 1 - \Phi\big(\frac{c + 0.5 - 350}{17.08}\big) = 0.01$ koşulu $c + 0.5 \approx 389.7$ verir, yani $c \approx 389$.
+Toplamın ortalaması 350, standart sapması $\sqrt{100 \cdot 35/12} \approx 17.08$'dir. Düzeltmeyle $\mathbb{P}(S \le 330) \approx \Phi\big(\frac{330.5 - 350}{17.08}\big) = \Phi(-1.142) \approx 0.1268$ bulunur, kesin değer $0.12695$'tir. Üstteki $\%1$ için $1 - \Phi(z) = 0.01$ koşulu $z = 2.326$ verir. Sonra $\mathbb{P}(S \ge c + 1) \approx 1 - \Phi\big(\frac{c + 0.5 - 350}{17.08}\big) = 0.01$ koşulu $c + 0.5 \approx 389.7$ verir, yani $c \approx 389$.
 :::
 
 ::: solution exr:clt-uniform-twelve

@@ -122,7 +122,7 @@ $k \geq n$ için $n$, $k!$'i böler, dolayısıyla $\operatorname{Fr}^{k!}$, $\m
 ::: solution exr:igal-chain
 $L$'yi $\alpha_1, \alpha_2, \dots$ diye sıralayın ve $E_n$, @prop:igal-extend ispatındaki gibi $m_{\alpha_1}\cdots m_{\alpha_n}$ polinomunun köklerinin $K$ üzerinde ürettiği cisim olsun. $L/K$ normal olduğundan bu kökler $L$ içindedir ve her $E_n$, ayrılabilir bir polinomun parçalanma cismidir. Dolayısıyla $E_n$ sonlu Galois'dır ve birleşim $L$'dir.
 
-Her $E \in \mathcal{E}$ sonlu sayıda elemanla üretilir, dolayısıyla bir $E_n$ içinde yer alır. Zincir üzerinde uyumlu bir $(\sigma_n)$ ailesi verildiğinde, $E \subseteq E_n$ olan herhangi bir $n$ için $\sigma_E = \sigma_n|_E$ alın. Bu, uyumluluk gereği $n$'ye bağlı değildir. Böylece $\mathcal{E}$'den zincire kısıtlama, uyumlu aileler arasında bire bir ve örten bir dönüşümdür ve @thm:igal-galois-limit izomorfizmayı verir. $\overline{\mathbb{F}}_p$ için @sec:igal-closure-fp kısmındaki $K_n = \mathbb{F}_{p^{n!}}$ zinciri işe yarar. $\mathbb{Q}^{\mathrm{ab}}$ için $E_n = \mathbb{Q}(\zeta_{n!})$ alın.
+Her $E \in \mathcal{E}$ sonlu sayıda elemanla üretilir, dolayısıyla bir $E_n$ içinde yer alır. Zincir üzerinde uyumlu bir $(\sigma_n)$ ailesi verildiğinde, $E \subseteq E_n$ olan herhangi bir $n$ için $\sigma_E = \sigma_n|_E$ alın. Bu, uyumluluk gereği $n$'ye bağlı değildir. Böylece $\mathcal{E}$'den zincire kısıtlama, uyumlu aileler arasında birebir ve örten bir dönüşümdür ve @thm:igal-galois-limit izomorfizmayı verir. $\overline{\mathbb{F}}_p$ için @sec:igal-closure-fp kısmındaki $K_n = \mathbb{F}_{p^{n!}}$ zinciri işe yarar. $\mathbb{Q}^{\mathrm{ab}}$ için $E_n = \mathbb{Q}(\zeta_{n!})$ alın.
 :::
 
 ::: solution exr:igal-finite-index

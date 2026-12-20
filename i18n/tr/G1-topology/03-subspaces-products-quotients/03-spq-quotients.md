@@ -18,7 +18,7 @@ $q^{-1}(V)$ kümesi, $V$ içindeki sınıfların birleşimidir. Yani $X/{\sim}$ 
 Her $V \subseteq Y$ için, $V$ kümesi ancak ve ancak $f^{-1}(V)$ kümesi $X$'te açık ise $Y$'de açık oluyorsa, topolojik uzaylar arasındaki örten bir $f \colon X \to Y$ dönüşümüne **bölüm dönüşümü** (quotient map) denir.
 :::
 
-Bir bölüm dönüşümü süreklidir ve $Y$, $f$'nin varış topolojisine sahiptir. $f$ bir bölüm dönüşümüyse ve $x \sim x'$, $f(x) = f(x')$ anlamına geliyorsa, $x$'in sınıfını $f(x)$'e gönderen $X/{\sim} \to Y$ bire bir örten dönüşümü bir homeomorfizmadır. Yani $Y$, $X$'in “aynı görüntü” bağıntısına göre bölüm uzayıdır. Varış topolojisi evrensel özelliği de verir, bu kez sınıflar üzerinde sabit olan dönüşümler için.
+Bir bölüm dönüşümü süreklidir ve $Y$, $f$'nin varış topolojisine sahiptir. $f$ bir bölüm dönüşümüyse ve $x \sim x'$, $f(x) = f(x')$ anlamına geliyorsa, $x$'in sınıfını $f(x)$'e gönderen $X/{\sim} \to Y$ birebir örten dönüşümü bir homeomorfizmadır. Yani $Y$, $X$'in “aynı görüntü” bağıntısına göre bölüm uzayıdır. Varış topolojisi evrensel özelliği de verir, bu kez sınıflar üzerinde sabit olan dönüşümler için.
 
 ::: theorem thm:spq-quotient-universal (Bölüm uzayından çıkan dönüşümler)
 $f \colon X \to Y$ bir bölüm dönüşümü olsun ve $g \colon X \to Z$ sürekli olsun, ayrıca her $f^{-1}(y)$ kümesi üzerinde sabit olsun. O zaman $h \circ f = g$ koşulunu sağlayan tek bir $h \colon Y \to Z$ dönüşümü vardır ve $h$ süreklidir. $g$ de bir bölüm dönüşümüyse ve ancak ve ancak $f(x) = f(x')$ ise $g(x) = g(x')$ oluyorsa, $h$ bir homeomorfizmadır.
@@ -64,7 +64,7 @@ Möbius şeridi ve simit $\mathbb{R}^3$ içinde durur. Klein şişesi ve projekt
 
 İkinci tür yapıştırma, bütün bir kümeyi bir noktaya büzer. $A \subseteq X$ için, $A$'nın bütün noktalarını tek bir sınıfa ve öteki her noktayı ayrı bir sınıfa koyan bağıntı $X/A$ uzayını verir. $[0, 1]/\{ 0, 1 \}$ aralığı, @prop:spq-circle içindeki çemberdir. Aynı biçimde, sınır çemberi büzülmüş kapalı $D^2$ dairesi küredir: şu dönüşüm
 $$ g(r \cos\theta, r \sin\theta) = (\sin \pi r \cos\theta, \sin \pi r \sin\theta, -\cos \pi r) $$
-$D^2$'yi $S^2$ üzerine gönderir, sınır çemberini kuzey kutbuna gönderir ve açık daire üzerinde bire birdir. Dönüşüm sürekli ve kapalıdır, dolayısıyla $D^2/S^1 \cong S^2$ olur (@fig:spq-collapse).
+$D^2$'yi $S^2$ üzerine gönderir, sınır çemberini kuzey kutbuna gönderir ve açık daire üzerinde birebirdir. Dönüşüm sürekli ve kapalıdır, dolayısıyla $D^2/S^1 \cong S^2$ olur (@fig:spq-collapse).
 
 ::: figure fig:spq-collapse {fig=g1-spq-collapse width=0.85}
 (a) Sınır çemberi $S^1$ kalın çizilmiş kapalı $D^2$ dairesi. (b) $g$ dönüşümü merkez etrafındaki çemberleri enlem çemberlerine, bütün sınır çemberini ise kuzey kutbu $N$'ye gönderir. Böylece $D^2/S^1$ küredir.

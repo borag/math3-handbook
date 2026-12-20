@@ -13,7 +13,7 @@ Başarısız bir Miller-Rabin testi $n$'nin bileşik olduğunu ispatlar ama nadi
 ::: proposition prop:prt-fermat-factor (Çarpanlar ve kareler farkı)
 $n$ tek tam sayı olsun.
 
-1. $a \geq b \geq 1$ olan $n = ab$ çarpanlarına ayırmaları, $x > y \geq 0$ olan $n = x^2 - y^2$ yazılışlarıyla $x = (a + b)/2$ ve $y = (a - b)/2$ üzerinden bire bir karşılık gelir.
+1. $a \geq b \geq 1$ olan $n = ab$ çarpanlarına ayırmaları, $x > y \geq 0$ olan $n = x^2 - y^2$ yazılışlarıyla $x = (a + b)/2$ ve $y = (a - b)/2$ üzerinden birebir karşılık gelir.
 2. $b$, $n$'nin $b \leq \sqrt n$ olan en büyük böleni ve $a = n/b$ olsun. $x^2 - n$ bir kare olacak biçimdeki en küçük $x \geq \sqrt n$ değeri $x = (a + b)/2$'dir ve $x - \sqrt n = (\sqrt a - \sqrt b)^2/2$'dir.
 :::
 

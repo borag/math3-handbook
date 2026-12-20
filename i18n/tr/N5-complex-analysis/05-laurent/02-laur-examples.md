@@ -64,7 +64,7 @@ $z$ yerine $-z$ yazın ve kesrin payını ve paydasını $-e^z$ ile çarpın. Sa
 4. Madde 3'teki çift fonksiyonda $z = 2iw$ alın. $e^{2iw} + 1 = 2 e^{iw} \cos w$ ve $e^{2iw} - 1 = 2i e^{iw} \sin w$ olduğundan (@eq:cps-sin-cos-exp), fonksiyon $iw \cos w / (i \sin w) = w \cot w$ olur. Serisi, $|2iw| < 2\pi$, yani $|w| < \pi$ için $\sum_k B_{2k} (2iw)^{2k}/(2k)!$ olur. $w$'ye bölün.
 :::
 
-Madde 2 sayıları birer birer hesaplar. $n = 2$ için $1 - \frac32 + 3B_2 = 0$ verir, yani $B_2 = \frac16$. $n = 4$ için $B_4 = -\frac{1}{30}$, sonra $B_6 = \frac{1}{42}$ bulunur. Böylece $\cot z$ fonksiyonunun $0 < |z| < \pi$ delinmiş diski üzerindeki Laurent serisi @eq:laur-cot elde edilir. Sayılar teorisinde aynı sayılar $1^m + 2^m + \dots + N^m$ toplamlarını verir ve Bölüm 12 bunlardan $\sum 1/n^{2k}$ toplamlarını bulur.
+Madde 2 sayıları birer birer hesaplar. $n = 2$ için $1 - \frac32 + 3B_2 = 0$ verir, yani $B_2 = \frac16$. $n = 4$ için $B_4 = -\frac{1}{30}$, sonra $B_6 = \frac{1}{42}$ bulunur. Böylece $\cot z$ fonksiyonunun $0 < |z| < \pi$ delinmiş diski üzerindeki Laurent serisi @eq:laur-cot elde edilir. Sayı teorisinde aynı sayılar $1^m + 2^m + \dots + N^m$ toplamlarını verir ve Bölüm 12 bunlardan $\sum 1/n^{2k}$ toplamlarını bulur.
 
 ## Bir çember üzerindeki değerlerden katsayılar
 

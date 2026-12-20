@@ -46,7 +46,7 @@ $u$ bir yarım periyot olsun, yani $2u \in \Lambda$ ve $u \notin \Lambda$. O zam
 
 $\wp - e_1$ fonksiyonu $\frac{\omega_1}{2}$ noktasında sıfır olur ve türevi $\wp'$ de öyle. Yani $\frac{\omega_1}{2}$ en az $2$ mertebeden bir sıfırdır. $\wp - e_1$ fonksiyonunun mertebesi $2$ olduğundan, @thm:ell-zeros-poles gereğince bir temel paralelkenarda başka sıfırı yoktur. Özellikle $\wp(\frac{\omega_1 + \omega_2}{2}) \ne e_1$ ve $\wp(\frac{\omega_2}{2}) \ne e_1$ olur. Aynı akıl yürütme $e_2$ için de uygulanırsa $e_2 \ne e_3$ görülür.
 
-@eq:ell-differential-equation gereğince her $e_j$, $4x^3 - g_2 x - g_3$ polinomunun bir köküdür, çünkü $\wp'$ yarım periyotlarda sıfırdır. Birbirinden farklı üç kökü $e_1, e_2, e_3$ olan ve baş katsayısı $4$ olan üçüncü dereceden bir polinom, @eq:ell-roots biçimindedir. $x^2$ katsayısı $0$'dır, yani $e_1 + e_2 + e_3 = 0$. Pozitif bir çarpana kadar, bu polinomun diskriminantı $\Delta$'dır ve kökler farklı olduğundan $0$ değildir.
+@eq:ell-differential-equation gereğince her $e_j$, $4x^3 - g_2 x - g_3$ polinomunun bir köküdür, çünkü $\wp'$ yarım periyotlarda sıfırdır. Birbirinden farklı üç kökü $e_1, e_2, e_3$ olan ve baş katsayısı $4$ olan üçüncü dereceden bir polinom, @eq:ell-roots biçimindedir. $x^2$ katsayısı $0$'dır, yani $e_1 + e_2 + e_3 = 0$. Pozitif bir çarpan farkıyla, bu polinomun diskriminantı $\Delta$'dır ve kökler farklı olduğundan $0$ değildir.
 :::
 
 $\bar\Lambda = \Lambda$ olan bir kafes için, örneğin $\omega_1 > 0$ ve $\omega_2 \in i \mathbb{R}$ olmak üzere $\mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ dikdörtgen kafesi için, $g_2$ ve $g_3$ değişmezleri gerçektir. @fig:ell-wp-real içindeki resimde üç kök $e_1 > e_2 > e_3$ biçimindedir ve $e_1$, $\wp$ fonksiyonunun gerçek eksen üzerindeki en küçük değeridir.

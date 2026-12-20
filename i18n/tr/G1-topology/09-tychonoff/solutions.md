@@ -59,7 +59,7 @@ $p_i$ izdüşümü süreklidir. Örtendir: $t \in X_i$ verilsin, çarpımın bir
 :::
 
 ::: solution exr:tych-cantor-set
-$h(a)$'nın 3 tabanındaki rakamları $2 a_0, 2 a_1, \dots$ olup hepsi $\{ 0, 2 \}$ içindedir. @prop:cpt-cantor-digits önermesinin 2. maddesi gereğince $C$'nin noktaları tam olarak bu biçimdeki toplamlardır ve rakamlar tektir. Yani $h$, $C$ üzerine bire bir örtendir. $a$ ve $b$, $0, \dots, n - 1$ koordinatlarında aynıysa $|h(a) - h(b)| \le \sum_{k \ge n} 2 \cdot 3^{-(k + 1)} = 3^{-n}$ olur. $\varepsilon > 0$ verilsin, $3^{-n} < \varepsilon$ olacak şekilde $n$ seçin. İlk $n$ koordinatta $a$ ile aynı olan noktaların temel açık kümesi $(h(a) - \varepsilon, h(a) + \varepsilon)$ içine gider, bu yüzden $h$ süreklidir. Küp kompakttır ve $C$ bir Hausdorff uzayıdır, bu yüzden $h$, @thm:tcpt-homeomorphism gereğince bir homeomorfizmadır.
+$h(a)$'nın 3 tabanındaki basamakları $2 a_0, 2 a_1, \dots$ olup hepsi $\{ 0, 2 \}$ içindedir. @prop:cpt-cantor-digits önermesinin 2. maddesi gereğince $C$'nin noktaları tam olarak bu biçimdeki toplamlardır ve basamaklar tektir. Yani $h$, $C$ üzerine birebir örtendir. $a$ ve $b$, $0, \dots, n - 1$ koordinatlarında aynıysa $|h(a) - h(b)| \le \sum_{k \ge n} 2 \cdot 3^{-(k + 1)} = 3^{-n}$ olur. $\varepsilon > 0$ verilsin, $3^{-n} < \varepsilon$ olacak şekilde $n$ seçin. İlk $n$ koordinatta $a$ ile aynı olan noktaların temel açık kümesi $(h(a) - \varepsilon, h(a) + \varepsilon)$ içine gider, bu yüzden $h$ süreklidir. Küp kompakttır ve $C$ bir Hausdorff uzayıdır, bu yüzden $h$, @thm:tcpt-homeomorphism gereğince bir homeomorfizmadır.
 :::
 
 ::: solution exr:tych-decreasing
@@ -116,7 +116,7 @@ $n_0 < n_1 < \dots$ olsun ve $A = \{ n_k : k \text{ çift} \}$ alın. O zaman ç
 :::
 
 ::: solution exr:tych-bounded-sequences
-$g \colon \beta \mathbb{N} \to \mathbb{R}$ sürekli olsun. Görüntüsü @thm:tcpt-image gereğince kompakttır, dolayısıyla sınırlıdır ve $g \circ \iota$ da sınırlıdır. Yoğun $\iota(\mathbb{N})$ kümesinde eşit olan iki sürekli fonksiyon, @thm:tych-stone-cech ispatındaki açıklama gereğince eşittir, bu yüzden $g \mapsto g \circ \iota$ bire birdir. $|x_n| \le M$ olan sınırlı bir dizi için $n \mapsto x_n$ dönüşümü kompakt Hausdorff $[-M, M]$ uzayına gider. @thm:tych-beta-n teoreminin 3. maddesi onu sürekli bir $\bar{x} \colon \beta \mathbb{N} \to [-M, M]$ dönüşümüne genişletir, bu yüzden dönüşüm örtendir.
+$g \colon \beta \mathbb{N} \to \mathbb{R}$ sürekli olsun. Görüntüsü @thm:tcpt-image gereğince kompakttır, dolayısıyla sınırlıdır ve $g \circ \iota$ da sınırlıdır. Yoğun $\iota(\mathbb{N})$ kümesinde eşit olan iki sürekli fonksiyon, @thm:tych-stone-cech ispatındaki açıklama gereğince eşittir, bu yüzden $g \mapsto g \circ \iota$ birebirdir. $|x_n| \le M$ olan sınırlı bir dizi için $n \mapsto x_n$ dönüşümü kompakt Hausdorff $[-M, M]$ uzayına gider. @thm:tych-beta-n teoreminin 3. maddesi onu sürekli bir $\bar{x} \colon \beta \mathbb{N} \to [-M, M]$ dönüşümüne genişletir, bu yüzden dönüşüm örtendir.
 :::
 
 ::: solution exr:tych-tychonoff-papers

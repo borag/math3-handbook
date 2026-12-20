@@ -40,7 +40,7 @@ $\ell^p$ uzayı, $\mathbb{N}$ üzerindeki sayma ölçüsüne göre $L^p$ uzayıd
 Tam olmayan bir normlu uzay, $\mathbb{Q}$'nun $\mathbb{R}$ içinde durduğu gibi, bir Banach uzayı içinde yoğun olarak durur.
 
 ::: theorem thm:bsp-completion (Normlu bir uzayın tamlaması)
-$X$ normlu bir uzay olsun. Bir $\widehat{X}$ Banach uzayı ve her $x$ için $\lVert \iota x \rVert = \lVert x \rVert$ olan, ayrıca $\iota(X)$ kümesi $\widehat{X}$ içinde yoğun olan bir $\iota \colon X \to \widehat{X}$ doğrusal dönüşümü vardır. $(Y, j)$ böyle ikinci bir çift ise, $\lVert \varphi z \rVert = \lVert z \rVert$ ve $\varphi \circ \iota = j$ koşullarını sağlayan tek bir $\varphi \colon \widehat{X} \to Y$ doğrusal bire bir örten dönüşümü vardır.
+$X$ normlu bir uzay olsun. Bir $\widehat{X}$ Banach uzayı ve her $x$ için $\lVert \iota x \rVert = \lVert x \rVert$ olan, ayrıca $\iota(X)$ kümesi $\widehat{X}$ içinde yoğun olan bir $\iota \colon X \to \widehat{X}$ doğrusal dönüşümü vardır. $(Y, j)$ böyle ikinci bir çift ise, $\lVert \varphi z \rVert = \lVert z \rVert$ ve $\varphi \circ \iota = j$ koşullarını sağlayan tek bir $\varphi \colon \widehat{X} \to Y$ doğrusal birebir örten dönüşümü vardır.
 :::
 
 İspat, noktaları $X$'in Cauchy dizilerinin sınıfları olan, @thm:cmpl-completion-exists teoremindeki metrik tamlamadan başlar. Toplamlar ve katlar terim terim alınır: $(x_n) + (y_n) = (x_n + y_n)$. $(x_n)$ sınıfının normu $\lim \lVert x_n \rVert$ olur. Asıl iş, bu işlemlerin bir sınıf içindeki seçime bağlı olmadığını ve @thm:cmpl-completion-exists teoremindeki teklik dönüşümünün doğrusal olduğunu göstermektir. Ayrıntılar @exr:bsp-completion-proof alıştırmasında isteniyor.

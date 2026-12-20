@@ -69,13 +69,13 @@ $L \ne M$ iki nokta olsun ve $o$, $LM$ doğrusu olsun. $a_1$, $a_2$, $a_3$, $L$'
 :::
 
 ::: solution exr:rpp-order-two
-$\Pi$'nin mertebesi $2$ olsun ve bir $\ell$ doğrusunu çıkaralım. @thm:rpp-affine-completion gereğince geri kalan, $4$ noktalı bir afin düzlemdir ve her doğrusunda $2$ nokta vardır. $6$ doğrusu noktaların bütün ikilileridir, yani bu düzlem, noktaların adları dışında, Bölüm 1'deki dört noktalı modeldir. Teoremin 2. maddesi gereğince $\Pi$, dört noktalı modelin genişletilmiş düzlemine izomorftur. Aynısı Fano düzlemi için de geçerlidir, bu yüzden $\Pi$, Fano düzlemine izomorftur.
+$\Pi$'nin mertebesi $2$ olsun ve bir $\ell$ doğrusunu çıkaralım. @thm:rpp-affine-completion gereğince geri kalan, $4$ noktalı bir afin düzlemdir ve her doğrusunda $2$ nokta vardır. $6$ doğrusu noktaların bütün ikilileridir, yani bu düzlem, noktaların adları farkıyla, Bölüm 1'deki dört noktalı modeldir. Teoremin 2. maddesi gereğince $\Pi$, dört noktalı modelin genişletilmiş düzlemine izomorftur. Aynısı Fano düzlemi için de geçerlidir, bu yüzden $\Pi$, Fano düzlemine izomorftur.
 :::
 
 ::: solution exr:rpp-affine-minus-line
 Yapıya $A$ diyelim. $\ell$'den farklı her $m$ doğrusu $\ell$ ile bir noktada kesişir, bu yüzden $m$ en az iki nokta korur ve iki noktayı paylaşan doğrular eşittir. Böylece I1 ve I2, P1'den çıkar. I3 için, P3'teki dört noktanın en çok ikisi $\ell$ üzerindedir. En fazla biri üzerindeyse üçü kalır. $\ell = CD$ ise, @thm:rpp-counts ispatındaki gibi $A$, $B$ ve ne $AB$ ne de $CD$ üzerinde olan $X = AC \cap BD$ noktasını alın.
 
-$m, m' \ne \ell$ olan iki doğru, $\Pi$ içindeki ortak noktaları $\ell$ üzerindeyse $A$ içinde paraleldir. $P$, $A$'nın $m$ üzerinde olmayan bir noktası ve $X = m \cap \ell$ olsun. $P$'den geçen bir doğru ancak ve ancak $X$'ten geçiyorsa $m$'ye paraleldir, yani tek paralel $PX$'tir. İzomorfizma için, $m$'nin sınıfını $m \cap \ell$ noktasına gönderin. Bu, sınıflardan $\ell$'nin noktalarına bire bir örten bir dönüşümdür, çünkü $\ell$'nin her noktası $\ell$'den farklı bir doğru üzerindedir. Sonsuzdaki doğruyu $\ell$'ye, her $\bar{m}$'yi $m$'ye gönderir.
+$m, m' \ne \ell$ olan iki doğru, $\Pi$ içindeki ortak noktaları $\ell$ üzerindeyse $A$ içinde paraleldir. $P$, $A$'nın $m$ üzerinde olmayan bir noktası ve $X = m \cap \ell$ olsun. $P$'den geçen bir doğru ancak ve ancak $X$'ten geçiyorsa $m$'ye paraleldir, yani tek paralel $PX$'tir. İzomorfizma için, $m$'nin sınıfını $m \cap \ell$ noktasına gönderin. Bu, sınıflardan $\ell$'nin noktalarına birebir örten bir dönüşümdür, çünkü $\ell$'nin her noktası $\ell$'den farklı bir doğru üzerindedir. Sonsuzdaki doğruyu $\ell$'ye, her $\bar{m}$'yi $m$'ye gönderir.
 :::
 
 ::: solution exr:rpp-desargues-special

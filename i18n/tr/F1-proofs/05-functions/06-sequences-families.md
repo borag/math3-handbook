@@ -53,12 +53,12 @@ $A = \{a_1, \dots, a_m\}$ yazın ve $a_i$'lerin hepsi birbirinden farklı olsun.
 
 Bu nedenle $A$'dan $B$'ye bütün fonksiyonların kümesi çoğunlukla $B^A$ diye yazılır. $m = 0$ durumu $n^0 = 1$ verir: boş kümeden $B$'ye tek bir fonksiyon vardır: grafiği boş küme olan boş fonksiyon. Her $a \in A$ için kontrol edilecek bir şey yoktur.
 
-Kural, @prop:sets-power-set-size önermesindeki alt küme sayısını da açıklar. $A$'nın bir $S$ alt kümesi, $a \in S$ için $\chi_S(a) = 1$ ve $a \notin S$ için $\chi_S(a) = 0$ olan $\chi_S \colon A \to \{0, 1\}$ fonksiyonunu verir. Bu, $S$'nin gösterge fonksiyonudur. Farklı alt kümeler farklı fonksiyonlar verir ve her $\chi \colon A \to \{0, 1\}$ fonksiyonu $\chi^{-1}(\{1\})$ alt kümesinden gelir. Böylece $S \mapsto \chi_S$ kuralı, $\mathcal{P}(A)$ kümesinden, $A$'dan $\{0, 1\}$'e giden fonksiyonların kümesine bire bir örten bir fonksiyondur. Bu kümenin $2^m$ elemanı vardır, dolayısıyla $\mathcal{P}(A)$'nın da $2^m$ elemanı vardır. @fig:power-set-cube içindeki resimde küpün köşeleri, değerlerinin listesi olarak yazılmış bu fonksiyonlardır.
+Kural, @prop:sets-power-set-size önermesindeki alt küme sayısını da açıklar. $A$'nın bir $S$ alt kümesi, $a \in S$ için $\chi_S(a) = 1$ ve $a \notin S$ için $\chi_S(a) = 0$ olan $\chi_S \colon A \to \{0, 1\}$ fonksiyonunu verir. Bu, $S$'nin gösterge fonksiyonudur. Farklı alt kümeler farklı fonksiyonlar verir ve her $\chi \colon A \to \{0, 1\}$ fonksiyonu $\chi^{-1}(\{1\})$ alt kümesinden gelir. Böylece $S \mapsto \chi_S$ kuralı, $\mathcal{P}(A)$ kümesinden, $A$'dan $\{0, 1\}$'e giden fonksiyonların kümesine birebir örten bir fonksiyondur. Bu kümenin $2^m$ elemanı vardır, dolayısıyla $\mathcal{P}(A)$'nın da $2^m$ elemanı vardır. @fig:power-set-cube içindeki resimde küpün köşeleri, değerlerinin listesi olarak yazılmış bu fonksiyonlardır.
 
-Bire bir fonksiyonları da sayabiliriz. $\{a_1, \dots, a_m\}$ kümesinden $B$'ye giden bire bir bir fonksiyonda $f(a_1)$ için $n$ seçim vardır. Sonra $f(a_2)$, $f(a_1)$'den kaçınmak zorunda olduğu için $n - 1$ seçim vardır ve böyle devam eder. Böylece $n (n - 1) \cdots (n - m + 1)$ bire bir fonksiyon vardır. $m > n$ ise güvercin yuvası ilkesi gereğince hiç yoktur.
+Birebir fonksiyonları da sayabiliriz. $\{a_1, \dots, a_m\}$ kümesinden $B$'ye giden birebir bir fonksiyonda $f(a_1)$ için $n$ seçim vardır. Sonra $f(a_2)$, $f(a_1)$'den kaçınmak zorunda olduğu için $n - 1$ seçim vardır ve böyle devam eder. Böylece $n (n - 1) \cdots (n - m + 1)$ birebir fonksiyon vardır. $m > n$ ise güvercin yuvası ilkesi gereğince hiç yoktur.
 
 ::: check chk:fun-sequences
-1. $c_n = n^2 - n$ dizisinin ilk beş terimini yazın ve $\mathbb{N}$'den $\mathbb{N}$'ye giden $n \mapsto n^2 - n$ fonksiyonunun bire bir olup olmadığına karar verin.
-2. $\{1, 2\}$ kümesinden $\{a, b, c\}$ kümesine kaç fonksiyon vardır? Bunların kaçı bire birdir? Kaçı örtendir?
+1. $c_n = n^2 - n$ dizisinin ilk beş terimini yazın ve $\mathbb{N}$'den $\mathbb{N}$'ye giden $n \mapsto n^2 - n$ fonksiyonunun birebir olup olmadığına karar verin.
+2. $\{1, 2\}$ kümesinden $\{a, b, c\}$ kümesine kaç fonksiyon vardır? Bunların kaçı birebirdir? Kaçı örtendir?
 3. $\{1, 2, 3, 4\}$ kümesinin hangi alt kümesinin gösterge fonksiyonunun değerler listesi $(0, 1, 1, 0)$'dır?
 :::

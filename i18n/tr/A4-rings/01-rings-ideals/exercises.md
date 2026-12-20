@@ -45,7 +45,7 @@ $e$, bir $R$ halkasının idempotent bir elemanı olsun.
 
 1. $1 - e$ elemanının idempotent olduğunu ve $e(1 - e) = (1 - e)e = 0$ olduğunu gösterin.
 2. @fig:rng-nilpotent içindeki resimde görülen $\mathbb{Z}/12$, $\mathbb{Z}/36$ ve $\mathbb{Z}/72$ halkalarının idempotentlerini $e$ ve $1 - e$ çiftleri olarak eşleştirin.
-3. $R$ değişmeli olsun. $a \mapsto (ae, a(1 - e))$ kuralının, toplamları ve çarpımları koruyan, bire bir bir $R \to Re \times R(1 - e)$ dönüşümü olduğunu gösterin. Burada $Re = \{ae : a \in R\}$, birim elemanı $e$ olan bir halkadır.
+3. $R$ değişmeli olsun. $a \mapsto (ae, a(1 - e))$ kuralının, toplamları ve çarpımları koruyan, birebir bir $R \to Re \times R(1 - e)$ dönüşümü olduğunu gösterin. Burada $Re = \{ae : a \in R\}$, birim elemanı $e$ olan bir halkadır.
 :::
 
 ::: exercise exr:rng-gaussian-units {level=2}
@@ -57,7 +57,7 @@ $\mathbb{Z}[i]$ içindeki $z = a + bi$ için $N(z) = a^2 + b^2 = z\bar z$ alın.
 :::
 
 ::: exercise exr:rng-finite-domain {level=2}
-$R$, $1 \neq 0$ olan ve sıfır böleni bulunmayan sonlu bir değişmeli halka olsun. $R$'nin bir cisim olduğunu gösterin. (İpucu: $a \neq 0$ için $R$'den $R$'ye giden $x \mapsto ax$ dönüşümü bire birdir.) “Sonlu” sözcüğünün gerekli olduğunu göstermek için bir örnek verin.
+$R$, $1 \neq 0$ olan ve sıfır böleni bulunmayan sonlu bir değişmeli halka olsun. $R$'nin bir cisim olduğunu gösterin. (İpucu: $a \neq 0$ için $R$'den $R$'ye giden $x \mapsto ax$ dönüşümü birebirdir.) “Sonlu” sözcüğünün gerekli olduğunu göstermek için bir örnek verin.
 :::
 
 ::: exercise exr:rng-ideals-zn {level=2}

@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: answer chk:cur-arc-parameter
 1. Hız $\sqrt{9\sin^2 t + 9\cos^2 t + 16} = 5$'tir, bu yüzden $s = 5t$ ve $\boldsymbol{\beta}(s) = (3\cos(s/5), \, 3\sin(s/5), \, 4s/5)$ olur.
-2. Burada $\boldsymbol{\gamma} = \mathbf{c} \circ \varphi$ olur; $\varphi(t) = t^2$ fonksiyonu $[0, \infty)$ aralığının $C^1$ sınıfından bire bir örten bir dönüşümüdür. Ama $\varphi'(0) = 0$ olduğundan $\boldsymbol{\gamma}$, $[0, \infty)$ üzerinde @def:reparametrization anlamında bir yeniden parametrizasyon değildir; $(0, \infty)$ üzerinde ise bir yeniden parametrizasyondur. $2t(-\sin t^2, \cos t^2)$ hız vektörü $t = 0$ için $\mathbf{0}$'dır, bu yüzden $\boldsymbol{\gamma}$ regüler değildir.
+2. Burada $\boldsymbol{\gamma} = \mathbf{c} \circ \varphi$ olur; $\varphi(t) = t^2$ fonksiyonu $[0, \infty)$ aralığının $C^1$ sınıfından birebir örten bir dönüşümüdür. Ama $\varphi'(0) = 0$ olduğundan $\boldsymbol{\gamma}$, $[0, \infty)$ üzerinde @def:reparametrization anlamında bir yeniden parametrizasyon değildir; $(0, \infty)$ üzerinde ise bir yeniden parametrizasyondur. $2t(-\sin t^2, \cos t^2)$ hız vektörü $t = 0$ için $\mathbf{0}$'dır, bu yüzden $\boldsymbol{\gamma}$ regüler değildir.
 :::
 
 ::: answer chk:cur-curvature
@@ -65,7 +65,7 @@ $$ \boldsymbol{\beta}(s) = \big( q\cos\ln q, \ q\sin\ln q, \ q \big) . $$
 :::
 
 ::: solution exr:cur-regular-graph
-$x'$ sürekli ve $x'(t_0) \ne 0$ olduğundan, $x'$ fonksiyonunun $x'(t_0)$ ile aynı işareti taşıdığı açık bir $J \ni t_0$ aralığı vardır. Ortalama değer teoremine göre $x$, $J$ üzerinde kesin monotondur, yani $J$'den $x(J)$'ye bire bir örtendir; ara değer teoremine göre $x(J)$ açık bir aralıktır. @thm:inverse-derivative gereğince $x^{-1}$ tersi türevlenebilirdir ve türevi $1/x'(x^{-1}(u))$'dur; bu türev süreklidir. Böylece zincir kuralına göre $g = y \circ x^{-1}$, $x(J)$ üzerinde $C^1$ sınıfındandır. $t \in J$ için $\boldsymbol{\gamma}(t) = (x(t), g(x(t)))$ olur, bu yüzden $J$ üzerindeki iz $g$'nin grafiğidir.
+$x'$ sürekli ve $x'(t_0) \ne 0$ olduğundan, $x'$ fonksiyonunun $x'(t_0)$ ile aynı işareti taşıdığı açık bir $J \ni t_0$ aralığı vardır. Ortalama değer teoremine göre $x$, $J$ üzerinde kesin monotondur, yani $J$'den $x(J)$'ye birebir örtendir; ara değer teoremine göre $x(J)$ açık bir aralıktır. @thm:inverse-derivative gereğince $x^{-1}$ tersi türevlenebilirdir ve türevi $1/x'(x^{-1}(u))$'dur; bu türev süreklidir. Böylece zincir kuralına göre $g = y \circ x^{-1}$, $x(J)$ üzerinde $C^1$ sınıfındandır. $t \in J$ için $\boldsymbol{\gamma}(t) = (x(t), g(x(t)))$ olur, bu yüzden $J$ üzerindeki iz $g$'nin grafiğidir.
 
 $x'(t_0) = 0$ ise eğri regüler olduğundan $y'(t_0) \ne 0$ olur. $x$ ile $y$'nin rolleri değiştirilerek aynı akıl yürütme uygulanırsa, $t_0$ yakınında izin $C^1$ sınıfından bir fonksiyonun $x = h(y)$ grafiği olduğu görülür.
 :::

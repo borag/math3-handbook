@@ -65,7 +65,7 @@ $E(t) = T(t) - R$ fazlalığı $E(t + 1) = b\,E(t)$ eşitliğini sağlar. Yani $
 
 ## Birimleri kontrol etmek
 
-Bir modelin iki tarafı aynı birime sahip olmalıdır, bir toplamın terimleri de öyle. $v$ km/sa cinsindeyken $d = 0.3v + 0.005v^2$ ifadesinde $0.3$ sayısının birimi, km/sa başına metredir. $a \cdot b^t$ ifadesinde $b$ çarpanı bir döneme aittir: yılda yüzde 3, yıllık $b = 1.03$ demektir ama aylık $1.03^{1/12} \approx 1.0025$ olur. $\sin$ ve $\log$ fonksiyonlarının girdisi saf bir sayı olmalıdır. Birimler bir yasayı bile bulabilir.
+Bir modelin iki tarafı aynı birime sahip olmalıdır, bir toplamın terimleri de öyle. $v$ km/sa cinsindeyken $d = 0.3v + 0.005v^2$ ifadesinde $0.3$ sayısının birimi, km/sa başına metredir. $a \cdot b^t$ ifadesinde $b$ çarpanı bir döneme aittir: yılda $\%3$, yıllık $b = 1.03$ demektir ama aylık $1.03^{1/12} \approx 1.0025$ olur. $\sin$ ve $\log$ fonksiyonlarının girdisi saf bir sayı olmalıdır. Birimler bir yasayı bile bulabilir.
 
 ::: example ex:fit-pendulum (Birimlerinden bir yasa)
 Bir sarkacın bir salınımının süresi $T$, metre cinsinden uzunluğu $L$'ye ve metre bölü saniye kare cinsinden yer çekimi $g$'ye bağlıdır, başka hiçbir şeye bağlı değildir. $T = C\,L^p\,g^q$ olsun ve $C$ saf bir sayı olsun. Birimler şunu verir:
@@ -106,12 +106,12 @@ Londra'daki gün ışığı süresi için @ex:fit-daylight içindeki sinüs mode
 Bir durumun anlatımı çoğu zaman modelinin ailesini söyler. Sabit bir hız doğru verir, hızın sabit bir değişim hızı ise, serbest düşmede olduğu gibi, ikinci dereceden bir fonksiyon verir. Sabit bir yüzde üstel bir fonksiyon verir. Bir düzeyin üzerindeki ve sabit bir yüzdeyle küçülen fazlalık $L + (y_0 - L)\,b^t$ verir. Bir büyüklükle ölçeklenme kuvvet modeli verir, yinelenen bir durum ise sinüs modeli verir. Üstel gibi başlayıp bir tavanın altında düzleşen büyüme, @def:twf-logistic içindeki [[logistic-function|lojistik model]]i gerektirir.
 
 ::: pitfall pit:fit-same-start (İlk değerler karar vermez)
-Bir kasabada 10 000 kişi var. Bir plana göre kasaba yılda 500 kişi büyüyor, başka bir plana göre yılda yüzde 5 büyüyor. İkisi de bir yıl sonra 10 500 verir. 10 yıl sonra 15 000 ve yaklaşık 16 300, 30 yıl sonra 25 000 ve yaklaşık 43 200 verirler. Başlangıçtaki birkaç değer iki modeli ayırt edemez ama büyümenin nedeni ayırt edebilir. Eğriye güvenmeden önce yasanın ne olduğunu sorun.
+Bir kasabada 10 000 kişi var. Bir plana göre kasaba yılda 500 kişi büyüyor, başka bir plana göre yılda $\%5$ büyüyor. İkisi de bir yıl sonra 10 500 verir. 10 yıl sonra 15 000 ve yaklaşık 16 300, 30 yıl sonra 25 000 ve yaklaşık 43 200 verirler. Başlangıçtaki birkaç değer iki modeli ayırt edemez ama büyümenin nedeni ayırt edebilir. Eğriye güvenmeden önce yasanın ne olduğunu sorun.
 :::
 
 ::: check chk:fit-laws
 1. Bir topun hacmi yarıçapının küpüyle orantılıdır. Yarıçapı 3 cm olan bir topun hacmi 113 cm³'tür. Yarıçapı 6 cm olan bir topun hacmini bulun.
-2. Her nicelik için bir modelin ailesini söyleyin. (a) Dakikada 12 litre dolan bir depodaki su. (b) Ayda yüzde 1 büyüyen bir borç. (c) Gelgitin yüksekliği. (d) Bir odada soğuyan bir fincan çay.
-3. Bir nüfus yılda yüzde 4 büyüyor. Aylık büyüme çarpanını bulun.
+2. Her nicelik için bir modelin ailesini söyleyin. (a) Dakikada 12 litre dolan bir depodaki su. (b) Ayda $\%1$ büyüyen bir borç. (c) Gelgitin yüksekliği. (d) Bir odada soğuyan bir fincan çay.
+3. Bir nüfus yılda $\%4$ büyüyor. Aylık büyüme çarpanını bulun.
 4. Bir sinüs modelinin en büyük değeri 25, en küçük değeri 5 ve periyodu 12 aydır. $D$ ve $A$'yı bulun.
 :::

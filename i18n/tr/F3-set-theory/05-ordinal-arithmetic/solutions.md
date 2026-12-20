@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:oar-goodstein
 1. $100 = 3^4 + 3^2 \cdot 2 + 1$ ve $4 = 3 + 1$, dolayısıyla $100 = 3^{3 + 1} + 3^2 \cdot 2 + 1$. O zaman $o_3(100) = \omega^{\omega + 1} + \omega^2 \cdot 2 + 1$ ve $B_3(100) = 4^{4 + 1} + 4^2 \cdot 2 + 1 = 1057$.
 2. $2 = 2^1$ sayısı $3$'e artırılır, dolayısıyla $g_1 = 2$, sonra $g_2 = 1$ ve $g_3 = 0$. Ordinaller $\omega$, $2$, $1$, $0$'dır.
-3. $g_3 = 60 = 5^2 \cdot 2 + 5 \cdot 2$ sayısı $6^2 \cdot 2 + 6 \cdot 2 = 84$'e artırılır, dolayısıyla $g_4 = 83 = 6^2 \cdot 2 + 6 + 5$. $6$ teriminin bir kopyası $5 = 6 - 1$ rakamına dönüştü ve ordinal $\omega^2 \cdot 2 + \omega \cdot 2$ değerinden $\omega^2 \cdot 2 + \omega + 5$ değerine düştü.
+3. $g_3 = 60 = 5^2 \cdot 2 + 5 \cdot 2$ sayısı $6^2 \cdot 2 + 6 \cdot 2 = 84$'e artırılır, dolayısıyla $g_4 = 83 = 6^2 \cdot 2 + 6 + 5$. $6$ teriminin bir kopyası $5 = 6 - 1$ basamağına dönüştü ve ordinal $\omega^2 \cdot 2 + \omega \cdot 2$ değerinden $\omega^2 \cdot 2 + \omega + 5$ değerine düştü.
 :::
 
 ## Alıştırmalar
@@ -120,7 +120,7 @@ reviewed_by: ""
 
 ::: solution exr:oar-compute-goodstein
 1. $2$'nin dizisi $2, 2, 1, 0$ ve ordinalleri $\omega, 2, 1, 0$'dır. $3$'ün dizisi $3, 3, 3, 2, 1, 0$ ve ordinalleri $\omega + 1, \omega, 3, 2, 1, 0$'dır.
-2. Terimler $4, 26, 41, 60, 83, 109, 139, 173, 211, 253, 299, 348$'dir. $11$ tabanında $g_9 = 253 = 11^2 \cdot 2 + 11$ ve ordinali $\omega^2 \cdot 2 + \omega$'dır. $12$ tabanında $g_{10} = 299 = 12^2 \cdot 2 + 11$ ve ordinali $\omega^2 \cdot 2 + 11$'dir. Son rakam $g_0 = 2^2$, $g_3 = 60$ ve $g_9 = 253$ terimlerinde $0$'dır. Bunların her birinden sonra bir sonraki terim, daha yüksek bir terimden tabanın bir kopyasını alır ve son rakam yeniden tabanın bir eksiğinden başlar.
+2. Terimler $4, 26, 41, 60, 83, 109, 139, 173, 211, 253, 299, 348$'dir. $11$ tabanında $g_9 = 253 = 11^2 \cdot 2 + 11$ ve ordinali $\omega^2 \cdot 2 + \omega$'dır. $12$ tabanında $g_{10} = 299 = 12^2 \cdot 2 + 11$ ve ordinali $\omega^2 \cdot 2 + 11$'dir. Son basamak $g_0 = 2^2$, $g_3 = 60$ ve $g_9 = 253$ terimlerinde $0$'dır. Bunların her birinden sonra bir sonraki terim, daha yüksek bir terimden tabanın bir kopyasını alır ve son basamak yeniden tabanın bir eksiğinden başlar.
 3. Terimler $5, 27, 255, 467, 775$'tir. Ordinalleri $\omega^\omega + 1$, $\omega^\omega$, $\omega^3 \cdot 3 + \omega^2 \cdot 3 + \omega \cdot 3 + 3$, $\omega^3 \cdot 3 + \omega^2 \cdot 3 + \omega \cdot 3 + 2$ ve $\omega^3 \cdot 3 + \omega^2 \cdot 3 + \omega \cdot 3 + 1$'dir. Örneğin $255 = 4^4 - 1 = 4^3 \cdot 3 + 4^2 \cdot 3 + 4 \cdot 3 + 3$.
 :::
 
@@ -138,7 +138,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:oar-weak-goodstein
-1. $b = k + 2$ olsun. $b$ yerine $b + 1$ yazmak rakamları değiştirmez, dolayısıyla ordinal $\sigma = \sum_i \omega^{e_i} \cdot d_i$ olarak kalır. $1$ çıkarmak son terimi $(b + 1)^{e} \cdot d$ değiştirir. $e = 0$ ise $d$ rakamı bir azalır, ordinal de öyle. $e > 0$ ise terim $(b + 1)^e \cdot (d - 1) + b \cdot (b + 1)^{e - 1} + \dots + b \cdot (b + 1) + b$ olur ve ordinali $\omega^e \cdot (d - 1) + \omega^{e - 1} \cdot b + \dots + b < \omega^e \cdot d$ olur. Her iki durumda da ordinal düşer ve hepsi $\omega^\omega$'nın altındadır. Azalan bir ordinal dizisi sonludur, dolayısıyla bir $h_k$ değeri $0$ olur.
+1. $b = k + 2$ olsun. $b$ yerine $b + 1$ yazmak basamakları değiştirmez, dolayısıyla ordinal $\sigma = \sum_i \omega^{e_i} \cdot d_i$ olarak kalır. $1$ çıkarmak son terimi $(b + 1)^{e} \cdot d$ değiştirir. $e = 0$ ise $d$ basamağı bir azalır, ordinal de öyle. $e > 0$ ise terim $(b + 1)^e \cdot (d - 1) + b \cdot (b + 1)^{e - 1} + \dots + b \cdot (b + 1) + b$ olur ve ordinali $\omega^e \cdot (d - 1) + \omega^{e - 1} \cdot b + \dots + b < \omega^e \cdot d$ olur. Her iki durumda da ordinal düşer ve hepsi $\omega^\omega$'nın altındadır. Azalan bir ordinal dizisi sonludur, dolayısıyla bir $h_k$ değeri $0$ olur.
 2. Dizi $4, 8, 9, 10, 11, 11, 11, 11, 11, 11, 11, 10, 9, \dots, 1, 0$'dır. Ordinalleri $\omega^2$, $\omega \cdot 2 + 2$, $\omega \cdot 2 + 1$, $\omega \cdot 2$, sonra $\omega + 5$'ten başlayıp $11$ tabanındaki $h_9 = 11$ teriminde $\omega$'ya inen ordinaller, ardından $11, 10, \dots, 0$'dır. Böylece $h_{21} = 0$.
 3. Zayıf dizide $e_i$ üsleri hiç değişmez, dolayısıyla ordinallerin üsleri doğal sayıdır ve ordinaller $\omega^\omega$'nın altındadır. Kalıtsal dizide üsler de artırılır ve sırayla ordinal olurlar. Her yükseklikte kuleler ortaya çıkar, örneğin $2^{2^{\cdot^{\cdot^{2}}}}$ sayısının $e_n$ ordinali gibi, dolayısıyla $\varepsilon_0$'ın tamamına ihtiyaç vardır.
 :::
@@ -147,7 +147,7 @@ reviewed_by: ""
 1. $\alpha \oplus \beta$ kümesi iki sayılabilir kümenin birleşimidir ve $\alpha \otimes \beta$ iki sayılabilir kümenin çarpımıdır. İkisi de F1'e göre sayılabilirdir.
 2. $F(\beta, \alpha)$ içindeki bir fonksiyon, $f(x) \ne 0$ olan $(x, f(x))$ ikililerinin sonlu kümesiyle, yani sayılabilir $\beta \times \alpha$ kümesinin sonlu bir alt kümesiyle verilir. Sayılabilir bir kümenin sonlu alt kümeleri sayılabilir bir küme oluşturur. Dolayısıyla @prop:oar-finite-support gereğince $\alpha^\beta$ sayılabilirdir.
 3. $e_0 = \omega$ sayılabilirdir ve 2. madde ile tümevarıma göre $e_{n + 1} = \omega^{e_n}$ sayılabilirdir.
-4. $\alpha < \varepsilon_0$ için bir $s(\alpha)$ dizgisini özyinelemeyle tanımlayın: $s(0)$, $0$ simgesidir ve normal biçimdeki $\alpha$ için $s(\alpha)$, her $c_i$ onlu yazımla olmak üzere $(s(\beta_1), c_1; \dots; s(\beta_k), c_k)$ dizgisidir. @prop:oar-epsilon-zero gereğince $\beta_i < \alpha$ olduğundan özyineleme anlamlıdır. @thm:oar-cantor-normal-form teoremindeki teklik ve tümevarımla $s$ bire birdir. Sonlu bir alfabe üzerindeki dizgiler önce uzunluğa, sonra sözlük sırasına göre listelenebilir, dolayısıyla seçim yapılmadan sayılabilir bir küme oluştururlar. Madde 3 tek başına bunu vermez, çünkü sayılabilir kümelerin sayılabilir bir birleşimi genel olarak sayılabilir seçim ister (Bölüm 7).
+4. $\alpha < \varepsilon_0$ için bir $s(\alpha)$ dizgisini özyinelemeyle tanımlayın: $s(0)$, $0$ simgesidir ve normal biçimdeki $\alpha$ için $s(\alpha)$, her $c_i$ onlu yazımla olmak üzere $(s(\beta_1), c_1; \dots; s(\beta_k), c_k)$ dizgisidir. @prop:oar-epsilon-zero gereğince $\beta_i < \alpha$ olduğundan özyineleme anlamlıdır. @thm:oar-cantor-normal-form teoremindeki teklik ve tümevarımla $s$ birebirdir. Sonlu bir alfabe üzerindeki dizgiler önce uzunluğa, sonra sözlük sırasına göre listelenebilir, dolayısıyla seçim yapılmadan sayılabilir bir küme oluştururlar. Madde 3 tek başına bunu vermez, çünkü sayılabilir kümelerin sayılabilir bir birleşimi genel olarak sayılabilir seçim ister (Bölüm 7).
 :::
 
 ::: solution exr:oar-normal-product

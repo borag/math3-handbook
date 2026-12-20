@@ -22,7 +22,7 @@ Liste, $z$ tanığının büyüklüğüne, yaklaşık olarak türetimin uzunluğ
 MIU sisteminin teoremleri, en kısa türetimlerinin uzunluğuna göre, $0$ ile $3$ adım arasında. Kurallar $x\mathrm{I} \to x\mathrm{IU}$ (1), $\mathrm{M}x \to \mathrm{M}xx$ (2), $\mathrm{III} \to \mathrm{U}$ (3) ve $\mathrm{UU} \to$ hiçbir şey (4) kurallarıdır. Bir ok, uyguladığı kuralın numarasını taşır. Sonraki düzey $14$ teorem ekler. $\mathrm{MU}$ kelimesi hiç görünmez.
 :::
 
-Church teoreminin sonlu dili için (@thm:rice-church) geçerli cümleler hesaplanabilir sayılabilirdir ve karar verilebilir değildir. Yani bunlar, hesaplanabilir sayılabilir olup ko-hesaplanabilir sayılabilir olmayan bir kümenin ikinci örneğidir. Geçerli olmayan cümleler, bir karşı modeli olan cümlelerdir ve onları hiçbir program listelemez.
+Church teoreminin sonlu dili için (@thm:rice-church) geçerli cümleler hesaplanabilir sayılabilirdir ve karar verilebilir değildir. Yani bunlar, hesaplanabilir sayılabilir olup kohesaplanabilir sayılabilir olmayan bir kümenin ikinci örneğidir. Geçerli olmayan cümleler, bir karşı modeli olan cümlelerdir ve onları hiçbir program listelemez.
 
 Tam bir teori daha iyi durumdadır. Her cümle için ya cümleyi ya da değillemesini ispatlar ve bir program hangisi önce gelirse onu bekleyebilir.
 

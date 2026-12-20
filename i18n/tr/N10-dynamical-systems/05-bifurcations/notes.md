@@ -18,6 +18,6 @@ Bölüm 6, @sec:bif-neimark-sacker içindeki değişmez çember üzerindeki hare
 
 ## Başka kitaplar
 
-[@kuznetsov2004, Bölüm 3 ve 4], katlanma, flip, Hopf ve Neimark-Sacker teoremlerini aynı testlerle ispatlar ve katsayıların formüllerini herhangi bir boyutta verir. [@guckenheimer1983, Bölüm 3], normal biçimleri ve eş boyutu bir olan çatallanmaları @eq:bif-lyapunov-coefficient içindeki Lyapunov katsayısıyla birlikte ele alır. [@strogatz2018, Bölüm 3 ve 8], daha alt düzeyde pek çok uygulama içerir.
+[@kuznetsov2004, Bölüm 3 ve 4], katlanma, flip, Hopf ve Neimark-Sacker teoremlerini aynı testlerle ispatlar ve katsayıların formüllerini herhangi bir boyutta verir. [@guckenheimer1983, Bölüm 3], normal biçimleri ve koboyutu bir olan çatallanmaları @eq:bif-lyapunov-coefficient içindeki Lyapunov katsayısıyla birlikte ele alır. [@strogatz2018, Bölüm 3 ve 8], daha alt düzeyde pek çok uygulama içerir.
 
 Mathlib'de çatallanma teorisi, vektör alanlarının normal biçimleri ve Lyapunov katsayıları yoktur [@mathlib2026]. Mathlib'de kapalı fonksiyon teoremi vardır: `ImplicitFunctionData` ve `HasStrictFDerivAt.implicitFunction`. Eyer-düğüm teoremi buradan başlardı. @exr:bif-lean ise @prop:bif-logistic-flip içinde kullanılan lojistik dönüşümün sabit noktaları formülünü Lean'de ispatlar.

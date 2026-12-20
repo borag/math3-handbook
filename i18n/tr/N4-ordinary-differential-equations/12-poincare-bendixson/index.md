@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1926'da mühendis Balthasar van der Pol, kendiliğinden salınmayı sürdüren triyotlu bir elektrik devresini inceledi. Devrenin akımı, sabit bir $\mu > 0$ için $x'' - \mu (1 - x^2) x' + x = 0$ denklemine uyar. $-\mu (1 - x^2) x'$ terimi, $|x| < 1$ iken iten, $|x| > 1$ iken frenleyen bir sürtünmedir. @fig:pbt-opening sonucu gösteriyor: küçük salınımlar büyür, büyük salınımlar küçülür ve hepsi, başlangıç durumu ne olursa olsun, tek bir kapalı yörüngeye yerleşir. Böyle ayrık bir kapalı yörüngeye limit çevrim denir. Denklemin çözümleri için bir formül yoktur. Öyleyse bu kapalı yörüngenin var olduğunu nasıl ispatlayabiliriz?
+1926'da mühendis Balthasar van der Pol, kendiliğinden salınmayı sürdüren triyotlu bir elektrik devresini inceledi. Devrenin akımı, sabit bir $\mu > 0$ için $x'' - \mu (1 - x^2) x' + x = 0$ denklemine uyar. $-\mu (1 - x^2) x'$ terimi, $|x| < 1$ iken iten, $|x| > 1$ iken frenleyen bir sürtünmedir. @fig:pbt-opening sonucu gösteriyor: küçük salınımlar büyür, büyük salınımlar küçülür ve hepsi, başlangıç durumu ne olursa olsun, tek bir kapalı yörüngeye yerleşir. Böyle yalıtılmış bir kapalı yörüngeye limit çevrim denir. Denklemin çözümleri için bir formül yoktur. Öyleyse bu kapalı yörüngenin var olduğunu nasıl ispatlayabiliriz?
 
 ::: figure fig:pbt-opening {fig=n4-pbt-opening width=0.75}
 $x' = y$, $y' = -x + (1 - x^2) y$ van der Pol sisteminin yörüngeleri, $\mu = 1$ durumu. Kararsız denge noktası $(0, 0)$'a yakın başlayan bir yörünge dışa doğru spiral çizer, uzakta başlayan bir yörünge ise içe doğru spiral çizer. İkisi de limit çevrime (vurgu renginde) yakınsar. Limit çevrim $|x| = 2.009$ değerine ulaşır ve periyodu $6.663$'tür.

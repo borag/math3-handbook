@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitabın problemlerinde minimize edilecek bir fonksiyon ve bir kısıt listesi vardır. $f$'yi maksimize etmek $-f$'yi minimize etmekle aynıdır, bu yüzden yalnızca minimumlar için bir kurama gerek vardır. Bu kısım terimleri sabitler ve her koşuldan önce gelen iki olguyu verir: bir minimum noktasının ne zaman var olduğu ve bir yerel minimum noktasının ne zaman global olduğu.
+Bu kitabın problemlerinde minimize edilecek bir fonksiyon ve bir kısıt listesi vardır. $f$'yi maksimize etmek $-f$'yi minimize etmekle aynıdır, bu yüzden yalnızca minimumlar için bir teoriye gerek vardır. Bu kısım terimleri sabitler ve her koşuldan önce gelen iki olguyu verir: bir minimum noktasının ne zaman var olduğu ve bir yerel minimum noktasının ne zaman global olduğu.
 
 ## Standart biçim
 

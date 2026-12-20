@@ -8,17 +8,17 @@ reviewed_by: ""
 
 ## İfade
 
-@eq:exsq-ses-map içindeki gibi, satırları tam olan bir dönüşüm alın. $a$, $b$ ve $c$ dönüşümlerinin çekirdekleri ve eş çekirdekleri vardır ve satırların dönüşümleri bunlar arasında dönüşümler doğurur. $a(x) = 0$ ise $b(f(x)) = f'(a(x)) = 0$ olur, yani $f$, $\ker a$ modülünü $\ker b$ içine gönderir. Aynı şekilde $g$, $\ker b$ modülünü $\ker c$ içine gönderir. Eş çekirdeklerde $f'$, $\operatorname{im} a$ modülünü $\operatorname{im} b$ içine gönderir, bu yüzden $\bar f': \operatorname{coker} a \to \operatorname{coker} b$ dönüşümünü doğurur. $g'$ de $\bar g': \operatorname{coker} b \to \operatorname{coker} c$ dönüşümünü doğurur. **Yılan lemması** (snake lemma), üçlü iki satırı bir dönüşüm daha ile birleştirir.
+@eq:exsq-ses-map içindeki gibi, satırları tam olan bir dönüşüm alın. $a$, $b$ ve $c$ dönüşümlerinin çekirdekleri ve koçekirdekleri vardır ve satırların dönüşümleri bunlar arasında dönüşümler doğurur. $a(x) = 0$ ise $b(f(x)) = f'(a(x)) = 0$ olur, yani $f$, $\ker a$ modülünü $\ker b$ içine gönderir. Aynı şekilde $g$, $\ker b$ modülünü $\ker c$ içine gönderir. Koçekirdeklerde $f'$, $\operatorname{im} a$ modülünü $\operatorname{im} b$ içine gönderir, bu yüzden $\bar f': \operatorname{coker} a \to \operatorname{coker} b$ dönüşümünü doğurur. $g'$ de $\bar g': \operatorname{coker} b \to \operatorname{coker} c$ dönüşümünü doğurur. **Yılan lemması** (snake lemma), üçlü iki satırı bir dönüşüm daha ile birleştirir.
 
 ::: theorem thm:exsq-snake (Yılan lemması)
 Satırları tam olan, sol $R$-modüllerin şu değişmeli diyagramı verilsin:
 $$ \begin{array}{ccccccccc} & & A & \xrightarrow{f} & B & \xrightarrow{g} & C & \to & 0 \\ & & \downarrow a & & \downarrow b & & \downarrow c & & \\ 0 & \to & A' & \xrightarrow{f'} & B' & \xrightarrow{g'} & C' & & \end{array} $$
 Öyle bir $\delta: \ker c \to \operatorname{coker} a$ homomorfizması vardır ki şu dizi tamdır:
 $$ \ker a \xrightarrow{\ f\ } \ker b \xrightarrow{\ g\ } \ker c \xrightarrow{\ \delta\ } \operatorname{coker} a \xrightarrow{\ \bar f'\ } \operatorname{coker} b \xrightarrow{\ \bar g'\ } \operatorname{coker} c $$ {#eq:exsq-snake}
-$f$ bire bir ise $\ker a \to \ker b$ de bire birdir. $g'$ örten ise $\operatorname{coker} b \to \operatorname{coker} c$ de örtendir.
+$f$ birebir ise $\ker a \to \ker b$ de birebirdir. $g'$ örten ise $\operatorname{coker} b \to \operatorname{coker} c$ de örtendir.
 :::
 
-Kısa tam satırlarda her iki ek koşul da sağlanır ve @eq:exsq-snake, her iki ucunda $0$ bulunan altı terimli bir tam dizi olur. @fig:exsq-opening içindeki resim diziyi bir yılan olarak çizer: yılan çekirdekler boyunca ilerler, diyagramdan aşağı döner ve eş çekirdekler boyunca ilerler.
+Kısa tam satırlarda her iki ek koşul da sağlanır ve @eq:exsq-snake, her iki ucunda $0$ bulunan altı terimli bir tam dizi olur. @fig:exsq-opening içindeki resim diziyi bir yılan olarak çizer: yılan çekirdekler boyunca ilerler, diyagramdan aşağı döner ve koçekirdekler boyunca ilerler.
 
 ## Bağlantı homomorfizması
 
@@ -26,7 +26,7 @@ $\delta$ dönüşümü, @fig:exsq-snake-chase içindeki resimde çizilen dört a
 
 1. $g$ örten olduğundan $g(y) = z$ olacak şekilde bir $y \in B$ seçin.
 2. O zaman $g'(b(y)) = c(g(y)) = c(z) = 0$ olur.
-3. Alt satırın tamlığından, $b(y) = f'(x)$ olacak şekilde bir $x \in A'$ vardır. $f'$ bire bir olduğu için bu $x$ tektir.
+3. Alt satırın tamlığından, $b(y) = f'(x)$ olacak şekilde bir $x \in A'$ vardır. $f'$ birebir olduğu için bu $x$ tektir.
 4. $\delta(z) = x + \operatorname{im} a$ olsun; bu, $x$'in $\operatorname{coker} a$ içindeki sınıfıdır.
 
 $\delta$ dönüşümüne diyagramın **bağlantı homomorfizması** (connecting homomorphism) denir.
@@ -49,10 +49,10 @@ $\operatorname{coker} a$ üzerinde. $\delta(z)$, $x$'in sınıfı ise $f'(x) = b
 
 $m, n \geq 1$ olsun ve $d = \gcd(m, n)$ alalım. $0 \to \mathbb{Z} \xrightarrow{m} \mathbb{Z} \to \mathbb{Z}/m \to 0$ dizisi üzerinde $n$ ile çarpma, kısa tam diziler arasında bir dönüşümdür (@ex:exsq-multiplication). $\mathbb{Z}$ üzerinde çekirdeği $0$, eş çekirdeği $\mathbb{Z}/n$'dir. $\mathbb{Z}/m$ üzerinde çekirdeği, $m \mid nx$ olan $x$ elemanlarının kümesidir ve bunun $d$ elemanı vardır. Görüntüsü $(n\mathbb{Z} + m\mathbb{Z})/m\mathbb{Z} = d\mathbb{Z}/m\mathbb{Z}$ ise $m/d$ elemanlıdır, dolayısıyla eş çekirdeği $\mathbb{Z}/d$'dir. Yılan dizisi şudur:
 $$ 0 \to 0 \to 0 \to \mathbb{Z}/d \xrightarrow{\ \delta\ } \mathbb{Z}/n \xrightarrow{\ m\ } \mathbb{Z}/n \to \mathbb{Z}/d \to 0 . $$
-Ortadaki dönüşüm $m$ ile çarpmadır, çünkü $\bar f'$ satırın ilk dönüşümünden doğar. Yani yılan lemması, $\delta$'nın bire bir olduğunu ve görüntüsünün $\mathbb{Z}/n$ üzerinde $m$ ile çarpmanın çekirdeği olduğunu söyler. @fig:exsq-snake-example, $m = 4$, $n = 2$ durumunu çizer.
+Ortadaki dönüşüm $m$ ile çarpmadır, çünkü $\bar f'$ satırın ilk dönüşümünden doğar. Yani yılan lemması, $\delta$'nın birebir olduğunu ve görüntüsünün $\mathbb{Z}/n$ üzerinde $m$ ile çarpmanın çekirdeği olduğunu söyler. @fig:exsq-snake-example, $m = 4$, $n = 2$ durumunu çizer.
 
 ::: figure fig:exsq-snake-example {fig=a6-exsq-snake-example width=0.95}
-$0 \to \mathbb{Z} \xrightarrow{4} \mathbb{Z} \to \mathbb{Z}/4 \to 0$ üzerinde $2$ ile çarpma için yılan lemması. Çekirdekler $0$, $0$ ve $\{0, 2\}$'dir ve üç eş çekirdeğin mertebesi $2$'dir. Bağlantı dönüşümü $2$'yi $1$'e gönderir, ilk iki eş çekirdek arasındaki dönüşüm $0$'dır ve son dönüşüm bir izomorfizmadır. Böylece altı terim $0 \to 0 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \to 0$ olur.
+$0 \to \mathbb{Z} \xrightarrow{4} \mathbb{Z} \to \mathbb{Z}/4 \to 0$ üzerinde $2$ ile çarpma için yılan lemması. Çekirdekler $0$, $0$ ve $\{0, 2\}$'dir ve üç eş çekirdeğin mertebesi $2$'dir. Bağlantı dönüşümü $2$'yi $1$'e gönderir, ilk iki koçekirdek arasındaki dönüşüm $0$'dır ve son dönüşüm bir izomorfizmadır. Böylece altı terim $0 \to 0 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \to 0$ olur.
 :::
 
 Resimde $z = 2$, $y = 2$ elemanına kaldırılır, sonra $b(y) = 4 = f'(1)$ olur ve $\delta(2)$, $\mathbb{Z}/2$ içinde $1$'in sınıfıdır.
@@ -65,7 +65,7 @@ Sonlu değişmeli gruplarda her adım arama ile yapılabilir ve sonuç kontrol e
 Girdi: devirli grupların toplamı olarak yazılmış $A, B, C, A', B', C'$ sonlu değişmeli grupları ve kısa tam diziler arasındaki bir dönüşümün homomorfizmaları; her biri üreteçlerin görüntüleriyle verilir. Çıktı: @eq:exsq-snake dizisinin altı terimi ve $\delta$ dönüşümü.
 
 1. Satırların kısa tam olduğunu ve karelerin değiştiğini kontrol edin.
-2. $a$, $b$, $c$ dönüşümlerinin çekirdeklerini her elemanı deneyerek listeleyin. Eş çekirdekleri, görüntünün her yan kümesinin en küçük elemanıyla listeleyin.
+2. $a$, $b$, $c$ dönüşümlerinin çekirdeklerini her elemanı deneyerek listeleyin. Koçekirdekleri, görüntünün her yan kümesinin en küçük elemanıyla listeleyin.
 3. Her $z \in \ker c$ için $B$ içinde $g(y) = z$ olan bir $y$ arayın ve $A'$ içinde $f'(x) = b(y)$ olan bir $x$ arayın. $\delta(z)$, $x + \operatorname{im} a$ kümesinin en küçük elemanı olsun.
 4. Altı terimin her birinde tamlığı kontrol edin.
 :::

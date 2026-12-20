@@ -23,7 +23,7 @@ $$ f(x) - p(x) = \frac{f^{(2n + 2)}(\xi)}{(2n + 2)!} \, \ell(x)^2 . $$ {#eq:itp-
 :::
 
 ::: proof
-$p \mapsto (p(x_0), p'(x_0), \dots, p(x_n), p'(x_n))$ dönüşümü, $\mathcal{P}_{2n + 1}$ uzayından $\mathbb{R}^{2n + 2}$ uzayına doğrusaldır. $p$ bu dönüşümün çekirdeğindeyse her $x_j$, $p$'nin çift katlı sıfırıdır, dolayısıyla $\ell^2$, $p$'yi böler. $\ell^2$'nin derecesi $2n + 2$ olduğundan $p = 0$ olur. Aynı sonlu boyutlu iki uzay arasındaki bire bir bir doğrusal dönüşüm örtendir, bu yüzden problemin tek bir çözümü vardır.
+$p \mapsto (p(x_0), p'(x_0), \dots, p(x_n), p'(x_n))$ dönüşümü, $\mathcal{P}_{2n + 1}$ uzayından $\mathbb{R}^{2n + 2}$ uzayına doğrusaldır. $p$ bu dönüşümün çekirdeğindeyse her $x_j$, $p$'nin çift katlı sıfırıdır, dolayısıyla $\ell^2$, $p$'yi böler. $\ell^2$'nin derecesi $2n + 2$ olduğundan $p = 0$ olur. Aynı sonlu boyutlu iki uzay arasındaki birebir bir doğrusal dönüşüm örtendir, bu yüzden problemin tek bir çözümü vardır.
 
 Hata için $x$ düğümlerden farklı olsun ve $g(t) = f(t) - p(t) - K \ell(t)^2$ fonksiyonu $t = x$'te sıfır olacak biçimde $K$'yi seçin. O zaman $g$'nin birbirinden farklı $n + 2$ sıfırı vardır: $x_0, \dots, x_n, x$. Rolle teoremine (@thm:rolle) göre $g'$'nün, bu sıfırların ardışık ikilileri arasında kalan $n + 1$ sıfırı vardır ve $g'$ ayrıca $n + 1$ düğümde de sıfır olur. $g'$'nün bu $2n + 2$ sıfırı birbirinden farklıdır. Rolle teoremini $2n + 1$ kez daha uygulamak, $g^{(2n + 2)}(\xi) = 0$ olacak biçimde bir $\xi$ verir, yani $f^{(2n + 2)}(\xi) = K (2n + 2)!$ olur.
 :::

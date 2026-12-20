@@ -47,7 +47,7 @@ $\mathbb{R}$ içinde $-1, 0, 1$ düğümlerini alın.
 :::
 
 ::: exercise exr:dual-onto-injective {level=2}
-$T \colon V \to W$ doğrusal olsun ve $V$ ile $W$ sonlu boyutlu olsun. Ancak ve ancak $T$ bire bir ise $T'$ dönüşümünün örten olduğunu gösterin. @thm:dual-map-rank teoremini kullanın.
+$T \colon V \to W$ doğrusal olsun ve $V$ ile $W$ sonlu boyutlu olsun. Ancak ve ancak $T$ birebir ise $T'$ dönüşümünün örten olduğunu gösterin. @thm:dual-map-rank teoremini kullanın.
 :::
 
 ::: exercise exr:dual-rules {level=2}
@@ -55,7 +55,7 @@ $V$ ve $W$ vektör uzayları olsun.
 
 1. $S, T \colon V \to W$ doğrusal dönüşümleri ve $c$ skaleri için $(S + T)' = S' + T'$ ve $(cT)' = c T'$ olduğunu gösterin.
 2. $T \mapsto T'$ dönüşümünün $\operatorname{Hom}(V, W)$ uzayından $\operatorname{Hom}(W^{*}, V^{*})$ uzayına giden doğrusal bir dönüşüm olduğu sonucunu çıkarın.
-3. Bu dönüşümün bire bir olduğunu ve $V$ ile $W$ sonlu boyutlu olduğunda bir izomorfizma olduğunu gösterin.
+3. Bu dönüşümün birebir olduğunu ve $V$ ile $W$ sonlu boyutlu olduğunda bir izomorfizma olduğunu gösterin.
 :::
 
 ::: exercise exr:dual-quadrature-compute {level=2 compute=true}

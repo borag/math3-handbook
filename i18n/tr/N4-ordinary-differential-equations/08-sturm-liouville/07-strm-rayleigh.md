@@ -12,7 +12,7 @@ Simetrik bir matris için en küçük özdeğer, @thm:rayleigh gereğince Raylei
 
 $y(a) = y(b) = 0$ Dirichlet koşulları için, $[a, b]$ üzerinde sürekli, parçalı olarak $C^1$ sınıfından, $0$ olmayan ve $a$ ile $b$ noktalarında sıfır olan bir fonksiyona kabul edilebilir diyoruz. Böyle bir fonksiyonun Rayleigh bölümü şudur:
 $$ R[y] = \frac{\displaystyle \int_a^b \big( p \, y'^2 + q \, y^2 \big) \, dt}{\displaystyle \int_a^b w \, y^2 \, dt} . $$ {#eq:strm-rayleigh}
-$\lambda$ özdeğerine sahip bir $\varphi$ özfonksiyonu için kısmi integrasyon $\int (p \varphi'^2 + q \varphi^2) \, dt = \int \varphi \, L \varphi \, dt = \lambda \int w \varphi^2 \, dt$ verir, çünkü $p \varphi' \varphi$ sınır terimi iki uçta da sıfırdır. Dolayısıyla $R[\varphi] = \lambda$ olur. Pay, $y$ biçimindeki telin enerjisidir. Payda ise, $\omega^2$ çarpanı dışında, telin bu moddaki kinetik enerjisidir. Kabul edilebilir bir $y$'nin ikinci türevi olmak zorunda değildir: @fig:strm-expansion içindeki çadır kabul edilebilirdir.
+$\lambda$ özdeğerine sahip bir $\varphi$ özfonksiyonu için kısmi integrasyon $\int (p \varphi'^2 + q \varphi^2) \, dt = \int \varphi \, L \varphi \, dt = \lambda \int w \varphi^2 \, dt$ verir, çünkü $p \varphi' \varphi$ sınır terimi iki uçta da sıfırdır. Dolayısıyla $R[\varphi] = \lambda$ olur. Pay, $y$ biçimindeki telin enerjisidir. Payda ise, $\omega^2$ çarpanı farkıyla, telin bu moddaki kinetik enerjisidir. Kabul edilebilir bir $y$'nin ikinci türevi olmak zorunda değildir: @fig:strm-expansion içindeki çadır kabul edilebilirdir.
 
 ::: theorem thm:strm-rayleigh (Rayleigh ilkesi)
 Düzgün bir Sturm-Liouville problemi ele alalım.
@@ -43,10 +43,10 @@ burada $\alpha = 0$ ya da $\beta = \pi$ olduğunda ilgili terim yazılmaz. Neuma
 
 Madde 1, her kabul edilebilir fonksiyonu $\lambda_1$ için bir üst sınıra çevirir. $\lambda_1 = 20.7923$ olan @ex:strm-euler örneğindeki tel için, düzgün telin $\sin \pi t$ biçimi $R[\sin \pi t] = 21.2242$ verir ve $t (1 - t)$ parabolü şunu verir:
 $$ R[t (1 - t)] = \frac{\int_0^1 (1 - 2t)^2 \, dt}{\int_0^1 t^2 (1 - t)^2 (1 + t)^{-2} \, dt} = \frac{1/3}{0.015567} = 21.4126 . $$
-Yoğunluk sol uçta daha büyüktür, bu yüzden en düşük modun maksimumu ortanın solunda, $t = 0.45$ noktasındadır. @fig:strm-rayleigh içindeki resim, maksimumunu kaydırabilen $y_c = t (1 - t)(1 + c t)$ ailesinin bölümünü gösteriyor. Minimumu $c = -0.35$ için $20.976$'dır ve $\lambda_1$'e yüzde $0.9$ içinde yakındır. Özdeğerdeki hata, biçimdeki hatadan çok daha küçüktür. $\varphi_1$'in yakınında bölüm, simetrik bir matriste olduğu gibi, fonksiyondaki değişimin yalnızca karesi kadar değişir.
+Yoğunluk sol uçta daha büyüktür, bu yüzden en düşük modun maksimumu ortanın solunda, $t = 0.45$ noktasındadır. @fig:strm-rayleigh içindeki resim, maksimumunu kaydırabilen $y_c = t (1 - t)(1 + c t)$ ailesinin bölümünü gösteriyor. Minimumu $c = -0.35$ için $20.976$'dır ve $\lambda_1$'e $\%0.9$ içinde yakındır. Özdeğerdeki hata, biçimdeki hatadan çok daha küçüktür. $\varphi_1$'in yakınında bölüm, simetrik bir matriste olduğu gibi, fonksiyondaki değişimin yalnızca karesi kadar değişir.
 
 ::: figure fig:strm-rayleigh {fig=n4-strm-rayleigh width=1.0}
-$y(0) = y(1) = 0$ ile $-y'' = \lambda y / (1 + t)^2$ teli için, $-0.84 \le c \le 0.66$ aralığında $y_c = t(1 - t)(1 + ct)$ fonksiyonunun Rayleigh bölümü $R[y_c]$ (sürekli çizgi) ve ilk özdeğer $\lambda_1 = 20.792$ (kesikli çizgi). Her değer $\lambda_1$'in üzerindedir. $c = -0.35$ için $20.976$ olan minimum, ondan yüzde $1$'den az yukarıdadır ve $R[y_0] = 21.413$'tür.
+$y(0) = y(1) = 0$ ile $-y'' = \lambda y / (1 + t)^2$ teli için, $-0.84 \le c \le 0.66$ aralığında $y_c = t(1 - t)(1 + ct)$ fonksiyonunun Rayleigh bölümü $R[y_c]$ (sürekli çizgi) ve ilk özdeğer $\lambda_1 = 20.792$ (kesikli çizgi). Her değer $\lambda_1$'in üzerindedir. $c = -0.35$ için $20.976$ olan minimum, ondan $\%1$'den az yukarıdadır ve $R[y_0] = 21.413$'tür.
 :::
 
 Alt sınır için başka bir akıl yürütme gerekir. Burada $w \le 1$ olduğundan, $[0, 1]$ üzerindeki düzgün tel $-y'' = \lambda y$ için madde 1 gereğince her kabul edilebilir $y$ için $R[y] \ge \int y'^2 / \int y^2 \ge \pi^2$ olur. Böylece $9.87 \le \lambda_1 \le 20.98$ bulunur. Aynı şekilde $w \ge \frac14$ olması $\lambda_1 \le 4 \pi^2$ verir.

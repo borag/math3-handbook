@@ -95,7 +95,7 @@ Yani çekirdek $(1 + i)$'dir ve $\mathbb{Z}[i]/(1 + i) \cong \mathbb{F}_2$. $\ma
 ::: solution exr:rquo-build-f8
 1. $x^3 + x^2 + 1$ polinomu $0$ ve $1$ noktalarında $1$ değerini alır ve derecesi 3'tür, bu yüzden indirgenemezdir. @thm:rquo-adjoin-root gereğince $K$, $2^3 = 8$ elemanlı bir cisimdir.
 2. $\beta^3 = \beta^2 + 1$ ile: $\beta^0 = 1$, $\beta$, $\beta^2$, $\beta^3 = \beta^2 + 1$, $\beta^4 = \beta^2 + \beta + 1$, $\beta^5 = \beta + 1$, $\beta^6 = \beta^2 + \beta$ ve $\beta^7 = \beta^3 + \beta^2 = 1$. Yedi kuvvet birbirinden farklıdır, bu yüzden $\beta$'nın mertebesi 7'dir.
-3. $\gamma = \alpha^2 + 1 = \alpha^6$. O zaman $\gamma^2 = \alpha^{12} = \alpha^5$ ve $\gamma^3 = \alpha^{18} = \alpha^4$. Yani $\gamma^3 + \gamma^2 + 1 = (\alpha^2 + \alpha) + (\alpha^2 + \alpha + 1) + 1 = 0$. Demek ki $\gamma$ noktasında değerlendirme $x^3 + x^2 + 1$'i sıfırlar ve @prop:rquo-universal gereğince $\beta \mapsto \gamma$ olan, $K$'den çıkan bir homomorfizma verir. $K$ bir cisim olduğundan bire birdir, iki cismin de sekiz elemanı olduğundan örtendir.
+3. $\gamma = \alpha^2 + 1 = \alpha^6$. O zaman $\gamma^2 = \alpha^{12} = \alpha^5$ ve $\gamma^3 = \alpha^{18} = \alpha^4$. Yani $\gamma^3 + \gamma^2 + 1 = (\alpha^2 + \alpha) + (\alpha^2 + \alpha + 1) + 1 = 0$. Demek ki $\gamma$ noktasında değerlendirme $x^3 + x^2 + 1$'i sıfırlar ve @prop:rquo-universal gereğince $\beta \mapsto \gamma$ olan, $K$'den çıkan bir homomorfizma verir. $K$ bir cisim olduğundan birebirdir, iki cismin de sekiz elemanı olduğundan örtendir.
 :::
 
 ::: solution exr:rquo-third-proof

@@ -53,10 +53,10 @@ Düzlemin bir kafes noktası, koordinatları tam sayı olan bir noktadır.
 :::
 
 ::: exercise exr:pig-decimal-period {level=2}
-$0 < a < b$ tam sayılar olsun. $a$'nın $b$'ye uzun bölmesi, $r_0 = a$ ve $r_{k+1}$ de $10 r_k$'nin $b$'ye bölümünden kalan olmak üzere kalanları ve $a/b = 0.d_1 d_2 d_3 \ldots$ açılımının $d_{k+1} = \lfloor 10 r_k / b \rfloor$ rakamlarını üretir.
+$0 < a < b$ tam sayılar olsun. $a$'nın $b$'ye uzun bölmesi, $r_0 = a$ ve $r_{k+1}$ de $10 r_k$'nin $b$'ye bölümünden kalan olmak üzere kalanları ve $a/b = 0.d_1 d_2 d_3 \ldots$ açılımının $d_{k+1} = \lfloor 10 r_k / b \rfloor$ basamaklarını üretir.
 
 1. Hiçbir kalan 0 değilse $r_0, \dots, r_{b-1}$ arasında ikisinin eşit olduğunu gösterin.
-2. $a/b$ sayısının ondalık açılımının ya bittiğini ya da bir yerden sonra en çok $b - 1$ rakamlık bir bloğu tekrarladığını sonuç olarak çıkarın.
+2. $a/b$ sayısının ondalık açılımının ya bittiğini ya da bir yerden sonra en çok $b - 1$ basamaklık bir bloğu tekrarladığını sonuç olarak çıkarın.
 3. $1/7$ ve $1/13$ sayılarının tekrarlanan bloğunu bulun. $b - 1$ sınırına $b = 7$ için ulaşıldığını gösterin.
 :::
 
@@ -77,11 +77,11 @@ $\alpha = a/b$, $b \ge 1$ olan bir rasyonel sayı olsun.
 :::
 
 ::: exercise exr:pig-lean {level=2 lean=true}
-Mathlib ile Lean'de `Fintype.exists_ne_map_eq_of_card_lt`, `Fintype.card β < Fintype.card α` olan her `f : α → β` için `f x = f y` eşitliğini sağlayan `x ≠ y` bulunduğunu söyler. `Fintype.card_le_of_injective` teoremi, bire bir bir `f` için `Fintype.card α ≤ Fintype.card β` olduğunu söyler. `Finite.exists_infinite_fiber` teoremi, sonsuz bir tipten sonlu bir tipe giden bir fonksiyonun sonsuz bir lifi olduğunu söyler.
+Mathlib ile Lean'de `Fintype.exists_ne_map_eq_of_card_lt`, `Fintype.card β < Fintype.card α` olan her `f : α → β` için `f x = f y` eşitliğini sağlayan `x ≠ y` bulunduğunu söyler. `Fintype.card_le_of_injective` teoremi, birebir bir `f` için `Fintype.card α ≤ Fintype.card β` olduğunu söyler. `Finite.exists_infinite_fiber` teoremi, sonsuz bir tipten sonlu bir tipe giden bir fonksiyonun sonsuz bir lifi olduğunu söyler.
 
 1. Her `f : Fin 13 → Fin 12` için `f a = f b` eşitliğini sağlayan `a ≠ b` bulunduğunu Lean'de ifade edin ve ispatlayın: 13 kişi arasında ikisinin doğum günü aynı aydadır.
-2. Hiçbir `f : Fin (n + 1) → Fin n` fonksiyonunun bire bir olmadığını ifade edin ve ispatlayın.
-3. Her `f : ℕ → Fin 10` için bir `f ⁻¹' {d}` lifinin sonsuz olduğunu ifade edin ve ispatlayın. Bu, Kısım 6'daki $\pi$ rakamları örneğine karşılık gelir.
+2. Hiçbir `f : Fin (n + 1) → Fin n` fonksiyonunun birebir olmadığını ifade edin ve ispatlayın.
+3. Her `f : ℕ → Fin 10` için bir `f ⁻¹' {d}` lifinin sonsuz olduğunu ifade edin ve ispatlayın. Bu, Kısım 6'daki $\pi$ basamakları örneğine karşılık gelir.
 :::
 
 ::: exercise exr:pig-erdos-szekeres-full {level=3 source=erdos1935}
@@ -112,4 +112,4 @@ $\pi$, $1, \dots, n$ sayılarının rastgele bir permütasyonu olsun ve $n!$ per
 - Bu bölümün her kullanımında zor adım kutuların seçimiydi: kalanlar, tek çarpanlar, küçük kareler, ikili etiketler, desteler. İki kullanım seçin ve birinin kutuları nasıl bulabileceğini tartışın.
 - Sabır sıralaması bir kart oyunudur ve aynı zamanda kendi problemi için en hızlı algoritmalardan biridir. Bir algoritma saklayan başka oyunları ya da bulmacaları tartışın.
 - @fig:monotone-subsequence ve @exr:pig-random-lis, tipik bir permütasyonun en kötü durumdan çok daha uzun monoton alt dizilere sahip olduğunu gösterir. En kötü durum ne zaman önemlidir, tipik durum ne zaman?
-- Sonsuz güvercin yuvası ilkesi, bir rakamın $\pi$ içinde sonsuz kez göründüğünü söyler ama hangisi olduğunu kimse bilmez. $\pi$ sayısının rakamları hakkında neyi bildiğimizi ve neyi bilmediğimizi tartışın.
+- Sonsuz güvercin yuvası ilkesi, bir basamağın $\pi$ içinde sonsuz kez göründüğünü söyler ama hangisi olduğunu kimse bilmez. $\pi$ sayısının basamakları hakkında neyi bildiğimizi ve neyi bilmediğimizi tartışın.

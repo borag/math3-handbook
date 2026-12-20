@@ -74,7 +74,7 @@ $$ R = \begin{bmatrix} 1 & -0.118 & 0.872 & 0.818 \\ -0.118 & 1 & -0.428 & -0.36
 
 ## PCA'nın göremedikleri
 
-PCA bir bulutu ortalaması ve kovaryans matrisi ile, yani bir elipsoitle betimler. Bir elipsoitin kötü betimlediği bulutlar yanıltıcı sonuçlar verir. @fig:pca-fails üç türünü gösterir.
+PCA bir bulutu ortalaması ve kovaryans matrisi ile, yani bir elipsoitle betimler. Bir elipsoidin kötü betimlediği bulutlar yanıltıcı sonuçlar verir. @fig:pca-fails üç türünü gösterir.
 
 ::: figure fig:pca-fails {fig=a1-pca-fails width=0.98}
 PCA'nın yanılttığı üç bulut. Oklar ortalamadan çıkan $2\sqrt{\lambda_1}\,\mathbf{w}_1$ ve $2\sqrt{\lambda_2}\,\mathbf{w}_2$'dir. (a) Bir çember üzerinde on iki nokta: $S = \tfrac{6}{11}I$ ve her doğrultunun varyansı aynıdır. (b) Bir çemberin dörtte üçü üzerinde on dokuz nokta: en iyi doğru, bir sayının (eğri boyunca yerin) betimlediği eğriyi kaçırır. (c) Beş nokta ve $(10, 0)$'daki uzak bir nokta: ilk doğrultu $45°$'den $-31.5°$'ye döner.

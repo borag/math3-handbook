@@ -40,11 +40,11 @@ $\varphi_e(e) = 0$ ise $\psi(e) = 1$ olsun. $\varphi_e(e)$ tanımlı ve $0$ değ
 :::
 
 ::: exercise exr:halt-smn-length {level=3}
-Sabit $e$, $m$ ve $n$ için $s^m_n(e, a)$ ifadesinin $a$ bakımından bire bir olduğunu ve $s^m_n(e, a) > e$ olduğunu gösterin. Buradan her hesaplanabilir fonksiyonun sonsuz sayıda indisi olduğu sonucunu yeniden çıkarın.
+Sabit $e$, $m$ ve $n$ için $s^m_n(e, a)$ ifadesinin $a$ bakımından birebir olduğunu ve $s^m_n(e, a) > e$ olduğunu gösterin. Buradan her hesaplanabilir fonksiyonun sonsuz sayıda indisi olduğu sonucunu yeniden çıkarın.
 :::
 
 ::: exercise exr:halt-turing1937 {level=4 source=turing1937}
-Turing'in makalesinin 8. kısmı, hiçbir makinenin bir makinenin *dairesiz* olup olmadığına, yani sonsuz sayıda rakam yazdırıp yazdırmadığına karar veremeyeceğini ispatlar. Argümanı okuyun. Bu argümanın neden duran makineleri değil de dairesiz makineleri kullandığını ve oradaki köşegen makinenin @thm:halt-halting teoremindeki $D$ ile nasıl karşılık geldiğini açıklayın.
+Turing'in makalesinin 8. kısmı, hiçbir makinenin bir makinenin *dairesiz* olup olmadığına, yani sonsuz sayıda basamak yazdırıp yazdırmadığına karar veremeyeceğini ispatlar. Argümanı okuyun. Bu argümanın neden duran makineleri değil de dairesiz makineleri kullandığını ve oradaki köşegen makinenin @thm:halt-halting teoremindeki $D$ ile nasıl karşılık geldiğini açıklayın.
 :::
 
 ::: exercise exr:halt-rado1962 {level=4 source=rado1962}

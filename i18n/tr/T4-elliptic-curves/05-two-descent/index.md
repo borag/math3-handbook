@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-6 sayısı, kenarları 3, 4 ve 5 olan dik üçgenin alanıdır. $y^2 = x^3 - 36x$ eğrisinde bu üçgen $(-3, 9)$ noktasına dönüşür. Eğrinin ayrıca mertebesi 2 olan üç noktası vardır ve bunlar eğrinin $x$-eksenini kestiği noktalardır (@fig:tdsc-opening). Burulma dışında, rasyonel noktaların tek kaynağı $(-3, 9)$ mudur? Başka bir deyişle, bu eğrinin rankı 1'e eşit midir?
+6 sayısı, kenarları 3, 4 ve 5 olan dik üçgenin alanıdır. $y^2 = x^3 - 36x$ eğrisinde bu üçgen $(-3, 9)$ noktasına dönüşür. Eğrinin ayrıca mertebesi 2 olan üç noktası vardır ve bunlar eğrinin $x$-eksenini kestiği noktalardır (@fig:tdsc-opening). Burulma farkıyla, rasyonel noktaların tek kaynağı $(-3, 9)$ mudur? Başka bir deyişle, bu eğrinin rankı 1'e eşit midir?
 
 ::: figure fig:tdsc-opening {fig=t4-tdsc-opening width=0.95}
 6 kongrüent sayısının $y^2 = x^3 - 36x$ eğrisi. Mertebesi 2 olan üç noktası $(-6, 0)$, $(0, 0)$ ve $(6, 0)$'dır. $P = (-3, 9)$ noktası kenarları 3, 4 ve 5 olan üçgenden gelir ve $2P = (25/4, -35/8)$ sağ koldadır.

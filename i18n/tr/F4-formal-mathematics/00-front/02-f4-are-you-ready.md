@@ -24,8 +24,8 @@ Bu test, bu kitabın F1 İspatlar ve A1 Doğrusal Cebir kitaplarından kullandı
 ## Kümeler, fonksiyonlar ve bağıntılar
 
 6. Her $A$, $B$ ve $C$ kümesi için $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ olduğunu ispatlayın.
-7. $f : \mathbb{R} \to \mathbb{R}$ ve $f(x) = x^2$ olsun. $f([-1, 2])$ görüntüsünü ve $f^{-1}([1, 4])$ ters görüntüsünü bulun. $f$ bire bir midir?
-8. İki bire bir fonksiyonun bileşkesinin bire bir olduğunu ispatlayın.
+7. $f : \mathbb{R} \to \mathbb{R}$ ve $f(x) = x^2$ olsun. $f([-1, 2])$ görüntüsünü ve $f^{-1}([1, 4])$ ters görüntüsünü bulun. $f$ birebir midir?
+8. İki birebir fonksiyonun bileşkesinin birebir olduğunu ispatlayın.
 9. Tam sayılar üzerinde, 3 sayısı $a - b$ farkını böldüğünde $a \sim b$ olsun. $\sim$ bağıntısının bir denklik bağıntısı olduğunu ispatlayın ve denklik sınıflarını sıralayın.
 
 ## Lean

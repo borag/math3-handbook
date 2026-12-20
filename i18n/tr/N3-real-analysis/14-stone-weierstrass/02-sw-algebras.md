@@ -42,9 +42,9 @@ Bir $A$ alt cebiri ne zaman $C(K)$ içinde yoğundur? $K$'nin iki $x \ne y$ nokt
 $K$ içindeki her $x \ne y$ için $f(x) \ne f(y)$ olan bir $f \in A$ varsa, $K$ üzerindeki $A$ fonksiyon kümesi **noktaları ayırır** (separates points). Her $x \in K$ için $f(x) \ne 0$ olan bir $f \in A$ varsa, $A$ kümesi $K$'nin hiçbir noktasında sıfır olmaz.
 :::
 
-Demek ki yoğun bir alt cebir noktaları ayırır ve hiçbir noktada sıfır olmaz. @sec:sw-theorem içindeki Stone-Weierstrass teoremi bunun tersidir. Sabitleri içeren bir cebir hiçbir noktada sıfır olmaz. Bire bir olan bir fonksiyonu içeren bir cebir, $[a, b]$ üzerindeki polinomların $x$ ile yaptığı gibi, noktaları ayırır.
+Demek ki yoğun bir alt cebir noktaları ayırır ve hiçbir noktada sıfır olmaz. @sec:sw-theorem içindeki Stone-Weierstrass teoremi bunun tersidir. Sabitleri içeren bir cebir hiçbir noktada sıfır olmaz. Birebir olan bir fonksiyonu içeren bir cebir, $[a, b]$ üzerindeki polinomların $x$ ile yaptığı gibi, noktaları ayırır.
 
-Bir cebirin noktaları ayırıp ayırmadığı $K$'ye bağlıdır. @fig:sw-separation içindeki resim çift polinomları gösterir. $[-1, 1]$ üzerinde her biri $a$ ve $-a$ noktalarında aynı değeri alır. $[0, 1]$ üzerinde $x^2$ çift polinomu bire birdir, bu yüzden çift polinomlar orada noktaları ayırır.
+Bir cebirin noktaları ayırıp ayırmadığı $K$'ye bağlıdır. @fig:sw-separation içindeki resim çift polinomları gösterir. $[-1, 1]$ üzerinde her biri $a$ ve $-a$ noktalarında aynı değeri alır. $[0, 1]$ üzerinde $x^2$ çift polinomu birebirdir, bu yüzden çift polinomlar orada noktaları ayırır.
 
 ::: figure fig:sw-separation {fig=n3-sw-separation width=0.85}
 (a) $[-1, 1]$ üzerinde $x^2$ ve $x^4 - x^2 + \frac12$ çift polinomları, bütün çift polinomlar gibi, $-a$ ve $a$ noktalarında eşit değerler alır. Bu iki noktayı ayırmazlar. (b) $[0, 1]$ üzerinde $x^2$ çift polinomu artandır ve herhangi iki $x_1 < x_2$ noktasında farklı değerler alır.

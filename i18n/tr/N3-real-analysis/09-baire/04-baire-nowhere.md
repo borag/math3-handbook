@@ -10,7 +10,7 @@ N1, Takagi fonksiyonu $T$'yi testere dişi dalgalarından kurmuş ve onun hiçbi
 
 ## Takagi fonksiyonu yeniden
 
-$T$ için ispatı hatırlayın. $s(x)$, $x$'ten en yakın tam sayıya olan uzaklık olsun. Bir $x_0$ noktası ve $n \ge 1$ için $u_n = j/2^n \le x_0 < (j + 1)/2^n = v_n$ olsun. $T$'nin $[u_n, v_n]$ üzerindeki kirişinin $D_n$ eğimi, her biri $\pm 1$ olan $n$ terimin toplamıdır. Gerçekten de $k$'inci terim, $x_0$'ın $(k+1)$'inci ikili basamağı $0$ ise $+1$, $1$ ise $-1$'dir. Yani $D_n$, $x_0$'ın ilk $n$ ikili basamağı arasındaki $0$ basamaklarının sayısı eksi $1$ basamaklarının sayısıdır. Her adımda $\pm 1$ değiştiği için limiti yoktur ve @lem:fs-straddle gereğince $T$'nin $x_0$ noktasında türevi yoktur.
+$T$ için ispatı hatırlayın. $s(x)$, $x$'ten en yakın tam sayıya olan uzaklık olsun. Bir $x_0$ noktası ve $n \ge 1$ için $u_n = j/2^n \le x_0 < (j + 1)/2^n = v_n$ olsun. $T$'nin $[u_n, v_n]$ üzerindeki kirişinin $D_n$ eğimi, her biri $\pm 1$ olan $n$ terimin toplamıdır. Gerçekten de $k$'inci terim, $x_0$'ın $(k+1)$'inci ikili basamağı $0$ ise $+1$, $1$ ise $-1$'dir. Yani $D_n$, $x_0$'ın ilk $n$ ikili basamağı arasında $0$ olanların sayısı eksi $1$ olanların sayısıdır. Her adımda $\pm 1$ değiştiği için limiti yoktur ve @lem:fs-straddle gereğince $T$'nin $x_0$ noktasında türevi yoktur.
 
 @fig:baire-takagi-slopes içindeki resim bunu $x_0 = \tfrac{3}{10} = 0.0100110011\ldots_2$ noktasında gösterir. Eğimler $1, 0, 1, 2, 1, 0, 1, 2, \ldots$ biçiminde ilerler ve basamakların $4$ periyoduyla tekrarlanır. Sınırlı kalırlar ama bir değere yerleşmezler.
 

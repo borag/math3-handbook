@@ -31,7 +31,7 @@ Her dönüşümün Jacobi determinantını hesaplayın.
 
 1. $\mathbb{R}^2$ üzerinde $(u, v) \mapsto (u + v, u - v)$.
 2. $(r, \theta) \mapsto (a r \cos\theta, b r \sin\theta)$, burada $a, b > 0$.
-3. $\mathbb{R}^2$ üzerinde $(u, v) \mapsto (e^u \cos v, e^u \sin v)$. Jacobi determinantı hiçbir yerde 0 değildir. Dönüşüm $\mathbb{R}^2$ üzerinde bire bir midir? $\mathbb{R} \times (-\pi, \pi)$ şeridi üzerinde bire bir midir?
+3. $\mathbb{R}^2$ üzerinde $(u, v) \mapsto (e^u \cos v, e^u \sin v)$. Jacobi determinantı hiçbir yerde 0 değildir. Dönüşüm $\mathbb{R}^2$ üzerinde birebir midir? $\mathbb{R} \times (-\pi, \pi)$ şeridi üzerinde birebir midir?
 :::
 
 ::: exercise exr:cov-triangle {level=2}
@@ -106,13 +106,13 @@ Bu alıştırma @thm:change-of-variables ispatını tamamlar. Jacobi determinant
 2. Bir $\boldsymbol{\Phi} \colon U \to V$ difeomorfizması ve kompakt bir $D \subseteq U$ kümesi için $\partial \boldsymbol{\Phi}(D) = \boldsymbol{\Phi}(\partial D)$ olduğunu ispatlayın.
 3. Bir $C$ küpü ile onun bir $T$ matrisi altındaki görüntüsü için her $\mathbf{p}$ vektöründe $v\big( \mathbf{p} + T(C) \big) = |\det T| \, v(C)$ olduğunu ispatlayın. Kaydırmanın bir hacmi neden değiştirmediğini açıklayın.
 4. 1 ile 3 arasındaki maddelerin sonuçlarını, @lem:cov-near-parallelogram ve @cor:cov-boundary ile birlikte kullanarak @thm:change-of-variables ispatını tam olarak yazın.
-5. $D = [-1, 1]^2$ üzerinde $\boldsymbol{\Phi}(u, v) = (u^3, v)$ olsun. Bu dönüşüm $C^1$ sınıfındandır ve bire birdir, ama Jacobi determinantı $D$ içindeki $u = 0$ doğrusunda 0'dır. Bu yüzden @thm:change-of-variables uygulanmaz. $f = 1$ için @eq:cov-formula eşitliğinin yine de geçerli olduğunu kontrol edin ve $D$'yi ikiye keserek @cor:cov-boundary sonucunun bunu her sürekli $f$ için nasıl verdiğini açıklayın.
+5. $D = [-1, 1]^2$ üzerinde $\boldsymbol{\Phi}(u, v) = (u^3, v)$ olsun. Bu dönüşüm $C^1$ sınıfındandır ve birebirdir, ama Jacobi determinantı $D$ içindeki $u = 0$ doğrusunda 0'dır. Bu yüzden @thm:change-of-variables uygulanmaz. $f = 1$ için @eq:cov-formula eşitliğinin yine de geçerli olduğunu kontrol edin ve $D$'yi ikiye keserek @cor:cov-boundary sonucunun bunu her sürekli $f$ için nasıl verdiğini açıklayın.
 :::
 
 ## Konuşalım
 
 - Tek değişkende değişken değiştirme kuralı, işaretiyle birlikte $\varphi'(t)$ çarpanını taşır. Değişken değiştirme teoremi ise işaretsiz $|\det J_{\boldsymbol{\Phi}}|$ taşır. İşaretin neden kaybolduğunu bir arkadaşınıza açıklayın.
-- $(u, v) \mapsto (e^u \cos v, e^u \sin v)$ dönüşümünün Jacobi determinantı hiçbir yerde 0 değildir ama dönüşüm bire bir değildir. Teoremin hangi varsayımını bozar? Bunu yok sayarsanız formülde ne ters gider?
+- $(u, v) \mapsto (e^u \cos v, e^u \sin v)$ dönüşümünün Jacobi determinantı hiçbir yerde 0 değildir ama dönüşüm birebir değildir. Teoremin hangi varsayımını bozar? Bunu yok sayarsanız formülde ne ters gider?
 - $\mathbb{R}^{20}$ içindeki birim yuvar, çevresindeki küpün on milyonda birinden azını doldurur. Bunun, 20 parametrelik bir uzayı rastgele noktalarla tarayan bir bilgisayar için ne anlama geldiğini konuşun.
 - $dA = r \, dr \, d\theta$ ifadesindeki $r$ çarpanını, yalnızca Kartezyen koordinatları bilen birine, bir kutupsal dikdörtgen çizerek öğretin.
 - Küçük proje: bir elipsin alanını, bir yuvarın hacmini ve bir daire üzerinde $e^{-x^2 - y^2}$ integralini Monte Carlo ile hesaplayan bir program yazın ve sonuçları bu bölümdeki kesin değerlerin yanında gösterin.

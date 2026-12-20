@@ -19,7 +19,7 @@ $$ \int_{\partial R} \theta = \int_R d\theta = -\int_R K \, dA . $$
 Basit bir bölgenin sınırında köşeler vardır, bu yüzden bu, @sec:stk-stokes içindeki köşeli manifoldlar için olan sürümdür. Üst yarım küre için @prop:lgb-hemisphere, formülün gerektirdiği gibi $\oint a \, du + b \, dv = -2\pi$ ve $\iint_R K \, dA = 2\pi$ buldu. @fig:stk-gauss-bonnet aynı adımı bir üçgen için gösterir.
 
 ::: figure fig:stk-gauss-bonnet {fig=g4-stk-gauss-bonnet width=1.0}
-Yerel Gauss-Bonnet teoreminin Stokes adımı. (a) $S^2$'nin ilk oktantındaki geodezik üçgen: üç dik açısı ve $\pi/2$ alanı vardır. Kenarları boyunca haritanın $\mathbf{e}_1$ çatısı çizilmiştir. (b) Sınır boyunca bir kez dolaşıldığında, kenarlarda teğetin açısının $\mathbf{e}_1$'e göre değişimi $\varphi$ ve $\theta$ integrali, yay uzunluğunun fonksiyonları olarak. Toplamları $\int \kappa_g \, ds = 0$ olur. Açı $\pi/2$ kadar değişir ve $\theta$ integrali $-\pi/2$'de biter; bu da $-\int_R K \, dA$ değeridir.
+Yerel Gauss-Bonnet teoreminin Stokes adımı. (a) $S^2$'nin ilk oktantındaki jeodezik üçgen: üç dik açısı ve $\pi/2$ alanı vardır. Kenarları boyunca haritanın $\mathbf{e}_1$ çatısı çizilmiştir. (b) Sınır boyunca bir kez dolaşıldığında, kenarlarda teğetin açısının $\mathbf{e}_1$'e göre değişimi $\varphi$ ve $\theta$ integrali, yay uzunluğunun fonksiyonları olarak. Toplamları $\int \kappa_g \, ds = 0$ olur. Açı $\pi/2$ kadar değişir ve $\theta$ integrali $-\pi/2$'de biter; bu da $-\int_R K \, dA$ değeridir.
 :::
 
 ## Eğrilik formu {#sec:stk-link-g3-global link=G3}

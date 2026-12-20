@@ -14,7 +14,7 @@ Bu kitabın on iki bölümü, kısa başlıklarla, kesimlere göre renklendirilm
 
 ## Neden okumalı
 
-Çizgeler yol, bilgisayar, molekül, insan ve görev ağlarını modeller. Bir ağ hakkındaki soru çoğu zaman bir çizge hakkında sorudur. Ağ dağılmadan önce kaç bağlantı bozulabilir? Düğümleri nasıl eşleriz, çakışan görevleri nasıl planlarız, ağı kesişme olmadan nasıl çizeriz? Bu kitabın teoremleri bu tür soruları kesin olarak yanıtlar ve ispatlarının birçoğu aynı zamanda algoritmadır. Kitap sizi D4 Olasılıksal Yöntem, D7 Ekstremal Kombinatorik, D10 Yapısal Çizge Kuramı ve D12 Algoritmalar kitaplarına hazırlar. Ayrıca D13 Kısmi Sıralamalar, Kafesler ve Matroidler, D22 Spektral Çizge Kuramı ve Genişleticiler ve C7 Kombinatoryal Optimizasyon kitaplarına da hazırlar.
+Çizgeler yol, bilgisayar, molekül, insan ve görev ağlarını modeller. Bir ağ hakkındaki soru çoğu zaman bir çizge hakkında sorudur. Ağ dağılmadan önce kaç bağlantı bozulabilir? Düğümleri nasıl eşleriz, çakışan görevleri nasıl planlarız, ağı kesişme olmadan nasıl çizeriz? Bu kitabın teoremleri bu tür soruları kesin olarak yanıtlar ve ispatlarının birçoğu aynı zamanda algoritmadır. Kitap sizi D4 Olasılıksal Yöntem, D7 Ekstremal Kombinatorik, D10 Yapısal Çizge Teorisi ve D12 Algoritmalar kitaplarına hazırlar. Ayrıca D13 Kısmi Sıralamalar, Kafesler ve Matroidler, D22 Spektral Çizge Teorisi ve Genişleticiler ve C7 Kombinatoryal Optimizasyon kitaplarına da hazırlar.
 
 D1 beş teoremi ispatsız verir ve bu kitap hepsini ispatlar. Bunlar mükemmel eşlemeler için Tutte teoremi (Bölüm 2), Brooks teoremi (Bölüm 5), Vizing teoremi (Bölüm 6), matris-ağaç teoremi (Bölüm 10) ve Kuratowski teoremidir (Bölüm 12).
 
@@ -35,7 +35,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 ## Bu kitap kimler için
 
-Kitap, D1 Ayrık Matematik ve A1 Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Ayrıca bilgisayar bilimlerinin, yöneylem araştırmasının ve kombinatoriğin kullandığı çizge kuramını kendi başına öğrenmek isteyen yetişkinler içindir. D11 Olimpiyat Kombinatoriği kitabını bitirmiş olimpiyat öğrencileri, oradaki çizge problemlerinin arkasındaki teoriyi burada bulur.
+Kitap, D1 Ayrık Matematik ve A1 Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Ayrıca bilgisayar bilimlerinin, yöneylem araştırmasının ve kombinatoriğin kullandığı çizge teorisini kendi başına öğrenmek isteyen yetişkinler içindir. D11 Olimpiyat Kombinatoriği kitabını bitirmiş olimpiyat öğrencileri, oradaki çizge problemlerinin arkasındaki teoriyi burada bulur.
 
 D1'in Bölüm 9 ile 13 arası gerekir. Bu bölümler çizgeleri ve dereceleri, yürüyüşleri ve bağlantılılığı, Euler ve Hamilton döngülerini, ağaçları, eşlemeleri, boyamaları ve düzlem çizgelerini öğretir. Beklenen değer ve olasılıksal yöntem için D1'in Kısım 15.4 ve Kısım 15.7'si gerekir; Bölüm 5 ve Bölüm 10 bunları birer kez kullanır. A1'in Bölüm 3, 7, 8 ve 12'si ile Kısım 9.3'ü gerekir: matrisler ve yürüyüşler, determinantlar, özdeğerler, simetrik matrisler için spektral teorem ve bir çizgenin Laplace matrisi. Bölüm 10 ve 11 bunları kullanır; kitabın geri kalanına yalnızca Kısım 3.8 gerekir. Tümevarımla ve çelişkiyle ispat ve denklikler için F1 İspatlar kitabı gerekir. Bu kitap bu konuları yeniden öğretmez. Her bölüm, D1 ve A1'den kullandığı sonuçları bir kaynakla birlikte hatırlatan kısa bir paragrafla başlar ve sonra devam eder.
 
@@ -80,9 +80,9 @@ Kesim I, Bölüm 1 ile 3 arası, bağlantılılığı ve eşlemeleri inceler: bl
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
 - Bir dönemlik çekirdek yol: Bölüm 1, 2, 4, 5, 6 ve 12, Kısım 8.1 ve 8.2 ve Kısım 10.1 ve 10.2 ile birlikte.
-- D10 Yapısal Çizge Kuramı'na giden yapısal yol: Bölüm 1 ile 5 arası ve Bölüm 12.
+- D10 Yapısal Çizge Teorisi'ne giden yapısal yol: Bölüm 1 ile 5 arası ve Bölüm 12.
 - Boyama yolu: Kısım 1.1 ile 1.4 arası, sonra Bölüm 5, 6, 7 ve 12.
 - D4 Olasılıksal Yöntem ve D7 Ekstremal Kombinatorik'e giden ekstremal yol: Kısım 1.7, sonra Bölüm 5, 8 ve 10.
-- D22 Spektral Çizge Kuramı ve Genişleticiler ile D6 Cebirsel Kombinatorik'e giden cebirsel yol: Kısım 1.1, Kısım 2.1 ile 2.3 arası ve Kısım 9.1 ve 9.2, sonra Bölüm 10 ve 11.
+- D22 Spektral Çizge Teorisi ve Genişleticiler ile D6 Cebirsel Kombinatorik'e giden cebirsel yol: Kısım 1.1, Kısım 2.1 ile 2.3 arası ve Kısım 9.1 ve 9.2, sonra Bölüm 10 ve 11.
 - D12 Algoritmalar ve C7 Kombinatoryal Optimizasyon'a giden algoritmalar yolu: Bölüm 1, 2, 6 ve 9, Kısım 4.6, 10.2, 10.4 ve 12.5 ve Go programlarıyla birlikte.
 - D11 Olimpiyat Kombinatoriği'nden sonra olimpiyat yolu: Kısım 1.1 ile 1.3 arası ve Kısım 3.1 ile 3.3 arası, sonra Bölüm 4, 8 ve 9.

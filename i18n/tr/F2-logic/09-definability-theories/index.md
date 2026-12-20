@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 8, birinci mertebeden cümlelerin sonsuz bir yapıyı izomorfizmaya kadar belirleyemediğini gösterdi. Bu bölüm, cümlelerin neler yapabildiğini soruyor. Üç soruya bakıyor. Bir formül tek bir yapı içinde hangi kümeleri tanımlayabilir? Bir aksiyom kümesi ne zaman her cümleye karar verir, yani aksiyomlar söylenebilecek her şeyi söyler? Ve bir yapı, formüllerle başka bir yapının içinde nasıl kurulabilir, öyle ki ikincisi hakkındaki olgular birincisi hakkında olgular olsun?
+Bölüm 8, birinci mertebeden cümlelerin sonsuz bir yapıyı izomorfizma farkıyla belirleyemediğini gösterdi. Bu bölüm, cümlelerin neler yapabildiğini soruyor. Üç soruya bakıyor. Bir formül tek bir yapı içinde hangi kümeleri tanımlayabilir? Bir aksiyom kümesi ne zaman her cümleye karar verir, yani aksiyomlar söylenebilecek her şeyi söyler? Ve bir yapı, formüllerle başka bir yapının içinde nasıl kurulabilir, öyle ki ikincisi hakkındaki olgular birincisi hakkında olgular olsun?
 
 Sıralamalı rasyonel sayılar ilk örneği verir. Yoğun olan ve en küçük ya da en büyük elemanı bulunmayan herhangi iki sayılabilir sıralama izomorftur. İspat, izomorfizmayı her seferinde bir nokta çiftiyle kurar. Çift adımlarda soldaki sonraki noktayı alır ve sağda bir eş bulur, tek adımlarda aynısını sağdan yapar. @fig:dfn-opening ilk adımları gösteriyor. Bu olgudan, uç noktasız yoğun sıralamaların aksiyomlarının sıralama hakkındaki her cümleye karar verdiği sonucunu çıkarırız.
 

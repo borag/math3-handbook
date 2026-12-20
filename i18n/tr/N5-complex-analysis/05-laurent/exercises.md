@@ -71,7 +71,7 @@ Bu alıştırma, $f$ fonksiyonunu iki parçaya ayırarak @thm:laur-laurent teore
 :::
 
 ::: exercise exr:laur-riemann-proof {level=3}
-$a$, $f$ fonksiyonunun bir ayrık tekil noktası olsun ve $z \to a$ iken $(z - a) f(z) \to 0$ olsun.
+$a$, $f$ fonksiyonunun bir yalıtılmış tekil noktası olsun ve $z \to a$ iken $(z - a) f(z) \to 0$ olsun.
 
 1. $z \ne a$ için $h(z) = (z - a)^2 f(z)$ ve $h(a) = 0$ alın. $h$ fonksiyonunun $a$ noktasında karmaşık türevlenebilir olduğunu ve $h'(a) = 0$ olduğunu gösterin.
 2. @thm:laur-riemann-removable teoremini Laurent serilerini kullanmadan, $h$ fonksiyonunun Taylor serisinden çıkarın.

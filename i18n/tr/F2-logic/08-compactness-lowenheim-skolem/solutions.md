@@ -67,7 +67,7 @@ $G$, $I$ üzerinde bir öz filtre olsun. Sonlu sayıda üyesi vardır, bu yüzde
 :::
 
 ::: solution exr:lsk-finite-ultrapower
-$a \colon I \to A$ fonksiyonunun değerleri $v_1, \dots, v_m$ olsun. O zaman $I$, $a^{-1}(v_j)$ kümelerinin birleşimidir; bunlardan biri $U$'dadır ve $a$, sabit $v_j$ fonksiyonuyla $\sim_U$ bağıntısındadır. Demek ki köşegen dönüşüm örtendir. Bir elemanter gömme olduğu için bire birdir (@prop:lsk-diagonal). Örten bir elemanter gömme bir izomorfizmadır.
+$a \colon I \to A$ fonksiyonunun değerleri $v_1, \dots, v_m$ olsun. O zaman $I$, $a^{-1}(v_j)$ kümelerinin birleşimidir; bunlardan biri $U$'dadır ve $a$, sabit $v_j$ fonksiyonuyla $\sim_U$ bağıntısındadır. Demek ki köşegen dönüşüm örtendir. Bir elemanter gömme olduğu için birebirdir (@prop:lsk-diagonal). Örten bir elemanter gömme bir izomorfizmadır.
 :::
 
 ::: solution exr:lsk-finite-variants
@@ -80,7 +80,7 @@ Sonlu bir kümenin bunu yaptığını varsayın ve $\sigma$, kümenin üyelerini
 :::
 
 ::: solution exr:lsk-shifted-n
-$n \mapsto n - 1$ dönüşümü $\mathbb{N} \setminus \{0\}$'dan $\mathbb{N}$'ye bire bir örten bir fonksiyondur ve sıralamayı korur. Yani bir izomorfizmadır ve @thm:fol-isomorphism-invariance gereğince $\mathfrak{A} \equiv \mathfrak{B}$ olur. $\varphi(x) = \neg \exists y \, (y < x)$ ve $a = 1$ olsun. $1$, $A$'nın en küçük elemanı olduğundan $\mathfrak{A} \models \varphi[1]$ doğrudur; $0 < 1$ olduğundan $\mathfrak{B} \models \varphi[1]$ bozulur. Test, $\exists y \, (y < x)$ formülünün $1$ için tanığı olan $0$'ı kaçırır.
+$n \mapsto n - 1$ dönüşümü $\mathbb{N} \setminus \{0\}$'dan $\mathbb{N}$'ye birebir örten bir fonksiyondur ve sıralamayı korur. Yani bir izomorfizmadır ve @thm:fol-isomorphism-invariance gereğince $\mathfrak{A} \equiv \mathfrak{B}$ olur. $\varphi(x) = \neg \exists y \, (y < x)$ ve $a = 1$ olsun. $1$, $A$'nın en küçük elemanı olduğundan $\mathfrak{A} \models \varphi[1]$ doğrudur; $0 < 1$ olduğundan $\mathfrak{B} \models \varphi[1]$ bozulur. Test, $\exists y \, (y < x)$ formülünün $1$ için tanığı olan $0$'ı kaçırır.
 :::
 
 ::: solution exr:lsk-char-p-converse
@@ -100,7 +100,7 @@ $p < 200$ için $46$ asal vardır. Veriler:
 - $\forall x \, \exists y \, (y \cdot y \cdot y = x)$ $21$ asal için bozulur; bunlar tam olarak bu aralıkta $p \equiv 1 \pmod 3$ olan, $7$'den $199$'a kadarki asallardır.
 - Terslerle ilgili cümle $46$ asalın hepsinde doğrudur.
 
-Verilerde her büyük $p$ için doğru olan cümleler $\neg (1 + 1 = 0)$, tikel evetleme, $x \cdot x + y \cdot y + 1$ içeren cümle ve terslerle ilgili cümledir. Bunlardan $\neg (1 + 1 = 0)$ ve terslerle ilgili cümle $\mathbb{Q}$'da doğrudur. Tikel evetleme ve $x \cdot x + y \cdot y + 1$ içeren cümle $\mathbb{Q}$'da yanlıştır, dolayısıyla @prop:lsk-char-p önermesinin karşıtının doğru olmadığını bir kez daha gösterirler. Tikel evetleme $\mathbb{F}_p$'de doğrudur, çünkü orada kare olmayan iki elemanın çarpımı bir karedir ve $(-1) \cdot 2 = -2$ olur. $x \mapsto x^3$ küp alma dönüşümü, ancak ve ancak $3$ sayısı $p - 1$'i bölmüyorsa $\mathbb{F}_p$'den kendisine bire bir örten bir dönüşümdür; bu bir cebir olgusudur ve örüntüyü açıklar.
+Verilerde her büyük $p$ için doğru olan cümleler $\neg (1 + 1 = 0)$, tikel evetleme, $x \cdot x + y \cdot y + 1$ içeren cümle ve terslerle ilgili cümledir. Bunlardan $\neg (1 + 1 = 0)$ ve terslerle ilgili cümle $\mathbb{Q}$'da doğrudur. Tikel evetleme ve $x \cdot x + y \cdot y + 1$ içeren cümle $\mathbb{Q}$'da yanlıştır, dolayısıyla @prop:lsk-char-p önermesinin karşıtının doğru olmadığını bir kez daha gösterirler. Tikel evetleme $\mathbb{F}_p$'de doğrudur, çünkü orada kare olmayan iki elemanın çarpımı bir karedir ve $(-1) \cdot 2 = -2$ olur. $x \mapsto x^3$ küp alma dönüşümü, ancak ve ancak $3$ sayısı $p - 1$'i bölmüyorsa $\mathbb{F}_p$'den kendisine birebir örten bir dönüşümdür; bu bir cebir olgusudur ve örüntüyü açıklar.
 :::
 
 ::: solution exr:lsk-ultrapower-order

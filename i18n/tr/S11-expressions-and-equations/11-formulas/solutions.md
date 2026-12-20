@@ -111,7 +111,7 @@ $P = 2l + 2w$ formülünde $w$'yi yalnız bırakın: $w = \frac{P - 2l}{2}$. Son
 :::
 
 ::: solution exr:for-interest
-Her iki tarafı 100 ile çarpın: $100I = Prt$. Her iki tarafı 0 olmayan $Pt$'ye bölün: $r = \frac{100I}{Pt}$. Banka için $r = \frac{100 \cdot 60}{500 \cdot 3} = \frac{6000}{1500} = 4$, yani yüzde $4$. Kontrol: $\frac{500 \cdot 4 \cdot 3}{100} = 60$.
+Her iki tarafı 100 ile çarpın: $100I = Prt$. Her iki tarafı 0 olmayan $Pt$'ye bölün: $r = \frac{100I}{Pt}$. Banka için $r = \frac{100 \cdot 60}{500 \cdot 3} = \frac{6000}{1500} = 4$, yani $\%4$. Kontrol: $\frac{500 \cdot 4 \cdot 3}{100} = 60$.
 :::
 
 ::: solution exr:for-rough-error

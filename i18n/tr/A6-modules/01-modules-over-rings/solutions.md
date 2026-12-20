@@ -75,7 +75,7 @@ Aksiyomlar matris cebirinin kurallarıdır ve $(AX)B = A(XB)$ birleşme özelli�
 :::
 
 ::: solution exr:lmod-transpose-op
-1. Devrik toplamsaldır, bire bir örtendir ve $I$'yı korur. $(BA)^{\mathsf{T}}$'nin $(i, j)$ girdisi $\sum_k b_{jk}a_{ki}$'dir ve $A^{\mathsf{T}}$ ile $B^{\mathsf{T}}$'nin $M_n(R^{\mathrm{op}})$ içindeki çarpımının $(i, j)$ girdisi $\sum_k a_{ki} * b_{jk} = \sum_k b_{jk}a_{ki}$'dir. Yani $M_n(R^{\mathrm{op}})$ içinde $(A * B)^{\mathsf{T}} = A^{\mathsf{T}}B^{\mathsf{T}}$.
+1. Devrik toplamsaldır, birebir örtendir ve $I$'yı korur. $(BA)^{\mathsf{T}}$'nin $(i, j)$ girdisi $\sum_k b_{jk}a_{ki}$'dir ve $A^{\mathsf{T}}$ ile $B^{\mathsf{T}}$'nin $M_n(R^{\mathrm{op}})$ içindeki çarpımının $(i, j)$ girdisi $\sum_k a_{ki} * b_{jk} = \sum_k b_{jk}a_{ki}$'dir. Yani $M_n(R^{\mathrm{op}})$ içinde $(A * B)^{\mathsf{T}} = A^{\mathsf{T}}B^{\mathsf{T}}$.
 2. $k$ değişmeli olduğundan $k^{\mathrm{op}} = k$.
 3. $A \cdot u = uA^{\mathsf{T}}$ tanımlayın. O zaman $(AB) \cdot u = uB^{\mathsf{T}}A^{\mathsf{T}} = A \cdot (B \cdot u)$. $u \mapsto u^{\mathsf{T}}$ dönüşümü $uA^{\mathsf{T}}$'yi $Au^{\mathsf{T}}$'ye gönderir, yani sütunlara bir izomorfizmadır.
 :::
@@ -93,7 +93,7 @@ Aksiyomlar matris cebirinin kurallarıdır ve $(AX)B = A(XB)$ birleşme özelli�
 :::
 
 ::: solution exr:lmod-quaternion-op
-Eşleme toplamsaldır, bire bir örtendir, $1$'i korur ve $\overline{pq} = \bar q\,\bar p = \bar p * \bar q$. Yani $\mathbb{H} \to \mathbb{H}^{\mathrm{op}}$ izomorfizmasıdır. Bir sağ modül için $(pq) \cdot m = m\bar q\,\bar p = p \cdot (q \cdot m)$. $\mathbb{H}$ sağ modülünde $i \cdot m = m\bar i = -mi$; örneğin $i \cdot j = -ji = k$.
+Eşleme toplamsaldır, birebir örtendir, $1$'i korur ve $\overline{pq} = \bar q\,\bar p = \bar p * \bar q$. Yani $\mathbb{H} \to \mathbb{H}^{\mathrm{op}}$ izomorfizmasıdır. Bir sağ modül için $(pq) \cdot m = m\bar q\,\bar p = p \cdot (q \cdot m)$. $\mathbb{H}$ sağ modülünde $i \cdot m = m\bar i = -mi$; örneğin $i \cdot j = -ji = k$.
 :::
 
 ::: solution exr:lmod-ibn-op

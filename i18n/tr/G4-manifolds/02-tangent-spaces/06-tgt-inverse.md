@@ -15,12 +15,12 @@ $F \colon M \to N$, aynı $n$ boyutlu iki manifold arasında pürüzsüz bir dö
 :::
 
 ::: proof
-$p$ noktasında $(U_0, \varphi)$ haritasını ve $F(p)$ noktasında $F(U_0) \subseteq V_0$ olacak biçimde $(V_0, \psi)$ haritasını alın ve $\hat{F} = \psi \circ F \circ \varphi^{-1}$ olsun. @eq:tgt-differential-coordinates gereğince $D\hat{F}(\varphi(p))$ Jacobi matrisi $dF_p$'nin matrisidir, dolayısıyla tersinirdir. N2'deki ters fonksiyon teoremi (@thm:inverse-function) gereğince, $\hat{F} \colon W \to W'$ pürüzsüz bir tersi olan bire bir örten bir dönüşüm olacak biçimde $W \ni \varphi(p)$ ve $W' \ni \psi(F(p))$ açık kümeleri vardır. $U = \varphi^{-1}(W)$ ve $V = \psi^{-1}(W')$ olsun. O zaman $F|_U = \psi^{-1} \circ \hat{F} \circ \varphi$, $U \to W \to W' \to V$ difeomorfizmalarının bileşkesidir.
+$p$ noktasında $(U_0, \varphi)$ haritasını ve $F(p)$ noktasında $F(U_0) \subseteq V_0$ olacak biçimde $(V_0, \psi)$ haritasını alın ve $\hat{F} = \psi \circ F \circ \varphi^{-1}$ olsun. @eq:tgt-differential-coordinates gereğince $D\hat{F}(\varphi(p))$ Jacobi matrisi $dF_p$'nin matrisidir, dolayısıyla tersinirdir. N2'deki ters fonksiyon teoremi (@thm:inverse-function) gereğince, $\hat{F} \colon W \to W'$ pürüzsüz bir tersi olan birebir örten bir dönüşüm olacak biçimde $W \ni \varphi(p)$ ve $W' \ni \psi(F(p))$ açık kümeleri vardır. $U = \varphi^{-1}(W)$ ve $V = \psi^{-1}(W')$ olsun. O zaman $F|_U = \psi^{-1} \circ \hat{F} \circ \varphi$, $U \to W \to W' \to V$ difeomorfizmalarının bileşkesidir.
 :::
 
 $M$'nin her noktasının, $F(U)$ açık ve $F|_U \colon U \to F(U)$ bir difeomorfizma olacak biçimde açık bir $U$ komşuluğu varsa, pürüzsüz $F$ dönüşümüne [[local-diffeomorphism|yerel difeomorfizma]] denir. Bu, N2'deki kavramdır; yalnızca açık kümelerin yerini manifoldlar alır. @thm:tgt-inverse-function ve zincir kuralı gereğince, $F$ ancak ve ancak $dF_p$ her $p$ noktasında bir izomorfizma ise bir yerel difeomorfizmadır. Yerel difeomorfizma açık bir dönüşümdür, çünkü her küçük açık kümeyi bir açık kümenin üzerine gönderir.
 
-Yerel difeomorfizmanın bire bir olması gerekmez. $\mathbb{R}$'den $S^1$'e giden $\theta \mapsto (\cos\theta, \sin\theta)$ dönüşümü bir yerel difeomorfizmadır ve doğruyu çemberin etrafına sonsuz kez sarar. Bire bir örten bir yerel difeomorfizma bir difeomorfizmadır, çünkü tersi her noktanın yakınında pürüzsüzdür.
+Yerel difeomorfizmanın birebir olması gerekmez. $\mathbb{R}$'den $S^1$'e giden $\theta \mapsto (\cos\theta, \sin\theta)$ dönüşümü bir yerel difeomorfizmadır ve doğruyu çemberin etrafına sonsuz kez sarar. Birebir örten bir yerel difeomorfizma bir difeomorfizmadır, çünkü tersi her noktanın yakınında pürüzsüzdür.
 
 ## Projektif düzlemin çift örtüsü
 

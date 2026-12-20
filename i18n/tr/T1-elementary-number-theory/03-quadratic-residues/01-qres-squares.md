@@ -16,24 +16,24 @@ $p$'nin katları ne kalandır ne de kalan olmayan. $a$'nın kalan olup olmadığ
 $$
 1, 2, 4, 8, 9, 13, 15, 16,
 $$
-kalan olmayanlar ise 3, 5, 6, 7, 10, 11, 12, 14'tür. Her iki durumda da birimsel elemanların yarısı kalandır.
+kalan olmayanlar ise 3, 5, 6, 7, 10, 11, 12, 14'tür. Her iki durumda da tersinir elemanların yarısı kalandır.
 
-::: proposition prop:qres-half (Birimsel elemanların yarısı karedir)
+::: proposition prop:qres-half (Tersinir elemanların yarısı karedir)
 $p$ bir tek asal olsun. $1, \dots, p - 1$ arasında tam olarak $(p - 1)/2$ karesel kalan vardır; bunlar $1^2, 2^2, \dots, \bigl(\frac{p-1}{2}\bigr)^2$ sayılarının sınıflarıdır. Her $a$ kalanının $p$ modülünde tam olarak iki karekökü vardır ve bunlar $x$ ve $-x$ biçimindedir.
 :::
 
 ::: proof
-$x^2 \equiv y^2 \pmod p$ ise $p \mid (x - y)(x + y)$ olur, bu yüzden Öklid lemması gereğince $y \equiv x$ ya da $y \equiv -x$ olur. $p$ tek olduğundan $p \nmid x$ için $x \not\equiv -x$ olur; dolayısıyla her kalanın tam olarak iki kökü vardır: $\pm x$. Her birimsel eleman, $1 \leq x \leq (p - 1)/2$ koşulunu sağlayan bir $x$ için $\equiv \pm x$ olur. Demek ki kalanlar bu $x$ sayılarının kareleridir ve bunlar birbirinden farklıdır, çünkü bu aralıktaki iki farklı $x, y$ için $x \not\equiv \pm y$ olur.
+$x^2 \equiv y^2 \pmod p$ ise $p \mid (x - y)(x + y)$ olur, bu yüzden Öklid lemması gereğince $y \equiv x$ ya da $y \equiv -x$ olur. $p$ tek olduğundan $p \nmid x$ için $x \not\equiv -x$ olur; dolayısıyla her kalanın tam olarak iki kökü vardır: $\pm x$. Her tersinir eleman, $1 \leq x \leq (p - 1)/2$ koşulunu sağlayan bir $x$ için $\equiv \pm x$ olur. Demek ki kalanlar bu $x$ sayılarının kareleridir ve bunlar birbirinden farklıdır, çünkü bu aralıktaki iki farklı $x, y$ için $x \not\equiv \pm y$ olur.
 :::
 
 İspat, 13 modülündeki kareler tablosunun iki uçtan neden aynı okunduğunu da açıklar: $(p - x)^2 \equiv x^2$. $p$ modülündeki kalanları listelemek için yalnızca $1, \dots, (p - 1)/2$ sayılarının karesini alın.
 
 ## Kalanlar ve ilkel kökler
 
-Bir ilkel kök, birimsel elemanları bir anda kalanlara ve kalan olmayanlara ayırır. $g$, $p$ modülünde bir ilkel kök olsun (@thm:ord-primitive-p). Her birimsel eleman, $0 \leq k < p - 1$ koşulunu sağlayan tek bir $k$ için $g^k$ biçimindedir; bu $k$ elemanın indeksidir.
+Bir ilkel kök, tersinir elemanları bir anda kalanlara ve kalan olmayanlara ayırır. $g$, $p$ modülünde bir ilkel kök olsun (@thm:ord-primitive-p). Her tersinir eleman, $0 \leq k < p - 1$ koşulunu sağlayan tek bir $k$ için $g^k$ biçimindedir; bu $k$ elemanın indeksidir.
 
 ::: proposition prop:qres-even-index (Kalanlar çift kuvvetlerdir)
-$g$, $p$ tek asalı modülünde bir ilkel kök olsun. $g^k$ birimsel elemanı ancak ve ancak $k$ çift ise karesel kalandır. Bunun sonucu olarak:
+$g$, $p$ tek asalı modülünde bir ilkel kök olsun. $g^k$ tersinir elemanı ancak ve ancak $k$ çift ise karesel kalandır. Bunun sonucu olarak:
 
 1. iki kalanın çarpımı kalandır;
 2. bir kalanla bir kalan olmayanın çarpımı kalan olmayandır;
@@ -41,13 +41,13 @@ $g$, $p$ tek asalı modülünde bir ilkel kök olsun. $g^k$ birimsel elemanı an
 :::
 
 ::: proof
-$g^0, g^2, \dots, g^{p-3}$ çift kuvvetleri karedir ve bunlardan $(p - 1)/2$ tane vardır. $g$'nin mertebesi $p - 1$ olduğundan bunlar birbirinden farklıdır. @prop:qres-half gereğince tam olarak $(p - 1)/2$ kalan vardır; demek ki kalanların hepsi bunlardır ve tek kuvvetler kalan olmayanlardır. Birimsel elemanlar çarpılınca indeksler toplanır (@prop:ord-index-rules) ve iki indeksin toplamı ancak ve ancak ikisi de çift ya da ikisi de tek ise çifttir.
+$g^0, g^2, \dots, g^{p-3}$ çift kuvvetleri karedir ve bunlardan $(p - 1)/2$ tane vardır. $g$'nin mertebesi $p - 1$ olduğundan bunlar birbirinden farklıdır. @prop:qres-half gereğince tam olarak $(p - 1)/2$ kalan vardır; demek ki kalanların hepsi bunlardır ve tek kuvvetler kalan olmayanlardır. Tersinir elemanlar çarpılınca indeksler toplanır (@prop:ord-index-rules) ve iki indeksin toplamı ancak ve ancak ikisi de çift ya da ikisi de tek ise çifttir.
 :::
 
 Bu, @thm:ord-power-residue teoreminin $k = 2$ durumudur. 13 modülünde 2 bir ilkel köktür ve kuvvetleri $1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7$'dir. Çift sıradakiler yine kalanları verir: $1, 4, 3, 12, 9, 10$. Üçüncü kural ilk bakışta şaşırtıcıdır: 13 modülünde kalan olmayan 2 ile 5'in çarpımı 10'dur ve bu bir kalandır, çünkü $6^2 = 36 \equiv 10$.
 
 ::: pitfall pit:qres-composite (Üçüncü kural bir asal ister)
-Bileşik bir sayı modülünde üçüncü kural bozulabilir. 15 modülünde birimsel elemanların kareleri yalnızca 1 ve 4'tür. Bu yüzden 2 ve 7 birimsel elemanların karesi değildir, çarpımları 14 de değildir. Kurallar $p$ modülünde geçerlidir, çünkü birimsel elemanlar tek bir ilkel kökün kuvvetleridir ve bunların yarısı karedir.
+Bileşik bir sayı modülünde üçüncü kural bozulabilir. 15 modülünde tersinir elemanların kareleri yalnızca 1 ve 4'tür. Bu yüzden 2 ve 7 tersinir elemanların karesi değildir, çarpımları 14 de değildir. Kurallar $p$ modülünde geçerlidir, çünkü tersinir elemanlar tek bir ilkel kökün kuvvetleridir ve bunların yarısı karedir.
 :::
 
 @fig:qres-pattern içindeki resim, 60'tan küçük asallar için kalanları gösterir. Her satırın yarısı koyudur. $p \equiv 1 \pmod 4$ için her satır iki uçtan aynı okunur, yani $a$ ile $p - a$ ya ikisi birden kalandır ya da ikisi birden kalan olmayandır. $p \equiv 3 \pmod 4$ için iki uç birbirinin tersidir. @sec:qres-minus-one-two kısmı bunu açıklar: $-1$ ancak ve ancak $p \equiv 1 \pmod 4$ ise kalandır ve $p - a \equiv (-1) \cdot a$ olur. Bu simetri dışında hiçbir örüntü görünmez; @sec:qres-sums kısmında buna geri dönülür.

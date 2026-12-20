@@ -59,9 +59,9 @@ Standart hata, $n = 100$ için bile $\sigma / \sqrt n$ değerini yakından izler
 
 ## Kaç örnek gerekir
 
-Uzun bir çalıştırmadan önce kısa bir çalıştırma $\sigma$ için bir kestirim verir. Yüzde 95'lik bir aralığın yarı genişliği $\varepsilon$'a ulaşmak için $1.96 \, \sigma / \sqrt n = \varepsilon$ denklemini çözün:
+Uzun bir çalıştırmadan önce kısa bir çalıştırma $\sigma$ için bir kestirim verir. $\%95$'lik bir aralığın yarı genişliği $\varepsilon$'a ulaşmak için $1.96 \, \sigma / \sqrt n = \varepsilon$ denklemini çözün:
 $$ n = \Big( \frac{1.96 \, \sigma}{\varepsilon} \Big)^2 . $$
-$p = 10^{-6}$ olasılığı için $\sigma \approx 10^{-3}$ olur ve yüzde 10'luk bir göreli hata ($\varepsilon = 10^{-7}$) için $3.84 \cdot 10^8$ örnek gerekir. Bunların çoğu hiçbir şey göstermez. Nadir olaylar için aşağıdaki yöntemler ya da @exr:sim-importance alıştırmasındaki yöntem gerekir.
+$p = 10^{-6}$ olasılığı için $\sigma \approx 10^{-3}$ olur ve $\%10$'luk bir göreli hata ($\varepsilon = 10^{-7}$) için $3.84 \cdot 10^8$ örnek gerekir. Bunların çoğu hiçbir şey göstermez. Nadir olaylar için aşağıdaki yöntemler ya da @exr:sim-importance alıştırmasındaki yöntem gerekir.
 
 ## Antitetik değişkenler
 
@@ -104,7 +104,7 @@ $s_n / \sqrt n$ standart hatası bağımsız örnekleri varsayar. Bir antitetik 
 :::
 
 ::: check chk:sim-monte-carlo
-1. $10^4$ örnekli bir çalıştırma $\hat\theta = 3.2$ ve $s = 2$ verir. Yüzde 95'lik bir aralık verin. Kaç örnek $0.01$ yarı genişlik verir?
+1. $10^4$ örnekli bir çalıştırma $\hat\theta = 3.2$ ve $s = 2$ verir. $\%95$'lik bir aralık verin. Kaç örnek $0.01$ yarı genişlik verir?
 2. $\int_0^1 \sqrt{u} \, du$ integralini antitetik çiftlerle kestirin. Varyans, bağımsız örneklere göre daha küçük mü? Neden?
-3. $h(u) = e^u$ için $c(u) = u$ kontrolü varyansın yüzde 98'ini giderir. $c(u) = 1 - u$ kontrolü varyansın kaçta kaçını giderir?
+3. $h(u) = e^u$ için $c(u) = u$ kontrolü varyansın $\%98$'ini giderir. $c(u) = 1 - u$ kontrolü varyansın kaçta kaçını giderir?
 :::

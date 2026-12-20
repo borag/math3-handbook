@@ -91,7 +91,7 @@ Her $\alpha$, $\beta$ ve $\gamma$ ordinali için:
 
 1. $0 \times \alpha$ kümesi boştur. $1 \otimes \alpha$ ve $\alpha \otimes 1$ ise $\alpha$'nın kopyalarıdır.
 2. $((a, b), c) \mapsto (a, (b, c))$ dönüşümü, $(\alpha \otimes \beta) \otimes \gamma$ sıralamasından $\alpha \otimes (\beta \otimes \gamma)$ sıralamasına bir izomorfizmadır. İki sıralama da önce $c$'yi, sonra $b$'yi, sonra $a$'yı karşılaştırır.
-3. $\alpha \otimes (\beta \oplus \gamma)$ sıralaması $\alpha$'nın kopyalarından oluşan bir sıradır: önce $\beta$'nın her elemanı için bir kopya, sonra $\gamma$'nın her elemanı için bir kopya gelir. Bu, izomorfizma dışında $(\alpha \otimes \beta) \oplus (\alpha \otimes \gamma)$ sıralamasıdır.
+3. $\alpha \otimes (\beta \oplus \gamma)$ sıralaması $\alpha$'nın kopyalarından oluşan bir sıradır: önce $\beta$'nın her elemanı için bir kopya, sonra $\gamma$'nın her elemanı için bir kopya gelir. Bu, izomorfizma farkıyla $(\alpha \otimes \beta) \oplus (\alpha \otimes \gamma)$ sıralamasıdır.
 4. $a_0 = 0$, $\alpha$'nın en küçük elemanı olsun. $\beta < \gamma$ ise $\alpha \otimes \beta$, $\alpha \otimes \gamma$ sıralamasının $(0, \beta)$ noktasının altındaki öz dilimidir. İspatı @prop:oar-add-laws içindeki madde 3'te olduğu gibi bitirin.
 5. Bu, toplamadaki soldan sadeleştirme gibi, madde 4'ten çıkar.
 6. $\beta \times \alpha$ kümesinin birim dönüşümü, $\beta \otimes \alpha$ sıralamasından $\gamma \otimes \alpha$ sıralamasına artan bir dönüşümdür. @lem:oar-embed lemmasını uygulayın.

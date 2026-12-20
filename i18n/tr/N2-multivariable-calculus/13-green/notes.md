@@ -14,7 +14,7 @@ Jordan eğri teoremini 1887 tarihli analiz dersinde ifade etti ve ispatladı [@j
 
 ## Buradan nereye
 
-Bölüm 14 yüzeyleri ve yüzeyler üzerindeki integralleri tanımlar. Bölüm 15, Green teoreminin uzaydaki iki biçimini ispatlar: dolaşım biçimi Stokes teoremine, akı biçimi Gauss teoremine dönüşür. Bölüm 16 bunların hepsini diferansiyel formlar için tek bir ifade olarak yazar: $\int_{\partial M} \omega = \int_M d\omega$. Karmaşık analizde Green teoremi Cauchy teoremini verir: holomorf bir fonksiyonun kapalı bir eğri boyunca integrali 0'dır. @exr:green-identities ile verilen alıştırmadaki Green özdeşlikleri, Laplace denklemi kuramının başlangıcıdır.
+Bölüm 14 yüzeyleri ve yüzeyler üzerindeki integralleri tanımlar. Bölüm 15, Green teoreminin uzaydaki iki biçimini ispatlar: dolaşım biçimi Stokes teoremine, akı biçimi Gauss teoremine dönüşür. Bölüm 16 bunların hepsini diferansiyel formlar için tek bir ifade olarak yazar: $\int_{\partial M} \omega = \int_M d\omega$. Karmaşık analizde Green teoremi Cauchy teoremini verir: holomorf bir fonksiyonun kapalı bir eğri boyunca integrali 0'dır. @exr:green-identities ile verilen alıştırmadaki Green özdeşlikleri, Laplace denklemi teorisinin başlangıcıdır.
 
 ## Başka kitaplar
 

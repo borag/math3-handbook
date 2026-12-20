@@ -21,7 +21,7 @@ $$\frac{|\psi'(z)|}{\operatorname{Im} \psi(z)} = \frac{2}{|1 - z|^2} \cdot \frac
 Birinci türden bir $T$ izometrisi için, @thm:pdh-half-plane-isometries ispatı gereğince $|T'(z)| = (ad - bc)/|cz + d|^2 = \operatorname{Im} T(z) / \operatorname{Im} z$ olur; $z \mapsto -\overline{z}$ yansıması da $|dz|$ ile $\operatorname{Im} z$ değerlerini korur. Yani izometriler her eğrinin uzunluğunu korur.
 
 ::: theorem thm:pdh-geodesics-shortest (Doğru parçaları en kısadır)
-$z$'den $w$'ye giden her eğrinin uzunluğu en az $d(z, w)$'dir. Doğrunun $z$'den $w$'ye giden parçasının uzunluğu $d(z, w)$'dir ve parametre değişikliği dışında bu uzunlukta tek eğri odur.
+$z$'den $w$'ye giden her eğrinin uzunluğu en az $d(z, w)$'dir. Doğrunun $z$'den $w$'ye giden parçasının uzunluğu $d(z, w)$'dir ve parametre değişikliği farkıyla bu uzunlukta tek eğri odur.
 :::
 
 ::: proof
@@ -30,7 +30,7 @@ $$L(\gamma) = \int_a^b \frac{\sqrt{x'^2 + y'^2}}{y} \, dt \ \ge\ \int_a^b \frac{
 İlk adımda eşitlik için $x' = 0$ gerekir, yani $\gamma$ sanal eksende kalır. İkinci adımda eşitlik için $y' \ge 0$ gerekir, yani $\gamma$ doğru parçası boyunca bir kez yukarı çıkar.
 :::
 
-Demek ki, kürede büyük çemberler gibi, hiperbolik düzlemin doğruları da onun geodezikleridir ve @def:hyb-distance tanımındaki uzaklık en kısa eğrinin uzunluğudur.
+Demek ki, kürede büyük çemberler gibi, hiperbolik düzlemin doğruları da onun jeodezikleridir ve @def:hyb-distance tanımındaki uzaklık en kısa eğrinin uzunluğudur.
 
 ## Alan
 

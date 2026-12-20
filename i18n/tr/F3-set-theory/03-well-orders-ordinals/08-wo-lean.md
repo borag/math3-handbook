@@ -27,7 +27,7 @@ example : ¬ WellFounded ((· < ·) : ℤ → ℤ → Prop) := by
 
 ## İyi sıralamaların karşılaştırılması
 
-Mathlib, başlangıç dilimi gömmesini `InitialSeg r s` ya da `r ≼i s` diye yazar. Bu, `α` tipinin `β` tipine artan bir bire bir gömülmesidir ve görüntüsü `β` tipinin bir başlangıç dilimidir. Bu dilim `β` tipinin tamamı da olabilir. Yani `Nonempty (InitialSeg r s)`, @sec:wo-comparison içindeki $A \preceq B$ bağıntısıdır. Mathlib, @thm:wo-comparison sonucunu ordinaller üzerindeki sıralama yoluyla ispatlar. Aşağıdaki liste teoremi ondan geri kazanır.
+Mathlib, başlangıç dilimi gömmesini `InitialSeg r s` ya da `r ≼i s` diye yazar. Bu, `α` tipinin `β` tipine artan bir birebir gömülmesidir ve görüntüsü `β` tipinin bir başlangıç dilimidir. Bu dilim `β` tipinin tamamı da olabilir. Yani `Nonempty (InitialSeg r s)`, @sec:wo-comparison içindeki $A \preceq B$ bağıntısıdır. Mathlib, @thm:wo-comparison sonucunu ordinaller üzerindeki sıralama yoluyla ispatlar. Aşağıdaki liste teoremi ondan geri kazanır.
 
 ```lean
 open Ordinal in
@@ -89,4 +89,4 @@ example : ¬ Small.{0} Ordinal.{0} := not_small_ordinal
 
 İlk örnek, @prop:wo-ordinal-elements içindeki madde 1'dir: bir ordinalin elemanı bir ordinaldir. İkincisi, bir ordinalin geçişken küme olduğunu söyler. Üçüncüsü, Mathlib'in ordinalleri üzerindeki sıralamanın, onların von Neumann kümeleri arasındaki elemanlık bağıntısı olduğunu söyler. Bu, @prop:wo-ordinal-trichotomy içindeki $\alpha < \beta \iff \alpha \in \beta$ ifadesidir.
 
-Son satır Burali-Forti paradoksudur, yani @thm:wo-burali-forti. Lean'de öz sınıf yoktur. Onun yerine bir evren hiyerarşisi vardır: 0. evrenin tipleri kümelerin rolünü oynar ve böyle tipler üzerindeki iyi sıralamaların ordinallerinden oluşan `Ordinal.{0}`, 1. evrenin bir tipidir. `Small.{0} Ordinal.{0}` ifadesi, bu ordinallerin 0. evrenin bir tipiyle bire bir eşlendiğini söylerdi. `not_small_ordinal` lemması bunun doğru olmadığını söyler: kümelerin ordinalleri bir küme oluşturmaz.
+Son satır Burali-Forti paradoksudur, yani @thm:wo-burali-forti. Lean'de öz sınıf yoktur. Onun yerine bir evren hiyerarşisi vardır: 0. evrenin tipleri kümelerin rolünü oynar ve böyle tipler üzerindeki iyi sıralamaların ordinallerinden oluşan `Ordinal.{0}`, 1. evrenin bir tipidir. `Small.{0} Ordinal.{0}` ifadesi, bu ordinallerin 0. evrenin bir tipiyle birebir eşlendiğini söylerdi. `not_small_ordinal` lemması bunun doğru olmadığını söyler: kümelerin ordinalleri bir küme oluşturmaz.

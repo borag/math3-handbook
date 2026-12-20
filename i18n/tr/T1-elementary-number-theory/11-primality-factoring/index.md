@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-F1'den Fermat'nın küçük teoremi (@thm:fermat-little), karşıtıyla ilgili uyarı (@pit:pc-fermat-converse) ve RSA (@prop:pc-rsa-correct) gerekir. Bu ciltten Çin kalan dönüşümü (@thm:zn-crt-map) ve ardışık kare almanın maliyeti (@prop:zn-power-cost) gerekir. Ayrıca bir birimsel elemanın mertebesi ve ilkel kökler (@def:ord-order, @prop:ord-test, @thm:ord-which-n), Carmichael fonksiyonu (@def:ord-carmichael), Euler ölçütü (@thm:qres-euler-criterion) ve Jacobi sembolü (@def:rcp-jacobi) gerekir.
+F1'den Fermat'nın küçük teoremi (@thm:fermat-little), karşıtıyla ilgili uyarı (@pit:pc-fermat-converse) ve RSA (@prop:pc-rsa-correct) gerekir. Bu ciltten Çin kalan dönüşümü (@thm:zn-crt-map) ve ardışık kare almanın maliyeti (@prop:zn-power-cost) gerekir. Ayrıca bir tersinir elemanın mertebesi ve ilkel kökler (@def:ord-order, @prop:ord-test, @thm:ord-which-n), Carmichael fonksiyonu (@def:ord-carmichael), Euler ölçütü (@thm:qres-euler-criterion) ve Jacobi sembolü (@def:rcp-jacobi) gerekir.

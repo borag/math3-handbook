@@ -73,7 +73,7 @@ $f \colon \mathbb{D} \to \mathbb{D}$ holomorf olsun. O zaman her $z, w \in \math
 $t \mapsto 2 \operatorname{artanh} t$ fonksiyonu $[0, 1)$ üzerinde artandır, bu yüzden birinci iddia @thm:conf-schwarz-pick teoreminden çıkar. Bir $f$ otomorfizması ve tersi $d$'yi artırmaz, bu yüzden $f$, $d$'yi korur.
 :::
 
-Bu uzaklıkla disk, Öklid dışı geometrinin hiperbolik düzleminin bir modeli olur. Geodezikler, çaplar ve birim çemberi dik kesen çember yaylarıdır. @fig:conf-disc-automorphism içindeki yarıçapların görüntüleri bunlara örnektir. G2 bu geometriyi ele alır, burada yalnızca uzaklığı kullanırız.
+Bu uzaklıkla disk, Öklid dışı geometrinin hiperbolik düzleminin bir modeli olur. Jeodezikler, çaplar ve birim çemberi dik kesen çember yaylarıdır. @fig:conf-disc-automorphism içindeki yarıçapların görüntüleri bunlara örnektir. G2 bu geometriyi ele alır, burada yalnızca uzaklığı kullanırız.
 
 ::: check chk:conf-schwarz
 1. $f \colon \mathbb{D} \to \mathbb{D}$ holomorf olsun, $f(0) = 0$ ve $f(\frac12) = \frac12$ olsun. $f$'yi bulun.

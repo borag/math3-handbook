@@ -101,7 +101,7 @@ $P$, her zincirinin bir üst sınırı olan bir kısmi sıralı küme olsun. Hau
 :::
 
 ::: solution exr:cho-comparability-choice
-$i \colon A \to \alpha$, bir ordinale giden bir bire bir fonksiyon olsun. O zaman ancak ve ancak $i(a) < i(b)$ ise $a \prec b$ diye tanımlanan bağıntı, $A$ üzerinde bir iyi sıralamadır ve $\alpha$'nın bir alt kümesinin kopyasıdır. Böylece her kümenin bir iyi sıralaması vardır ve @thm:cho-equivalence içindeki 2. önermenin 1. önermeyi gerektirdiğinin ispatı bir seçim fonksiyonu verir. @prop:cho-comparability, $A$'yı $h(A)$ ordinaliyle karşılaştırır ve $h(A)$'dan $A$'ya bire bir fonksiyon yoktur, bu yüzden $A$'dan $h(A)$'ya bire bir bir fonksiyon vardır. @thm:crd-hartogs ispatı, $A$'nın iyi sıralı alt kümelerinin sıra tiplerini $h(A)$ kümesinde toplamak için değiştirme aksiyomunu kullanır.
+$i \colon A \to \alpha$, bir ordinale giden bir birebir fonksiyon olsun. O zaman ancak ve ancak $i(a) < i(b)$ ise $a \prec b$ diye tanımlanan bağıntı, $A$ üzerinde bir iyi sıralamadır ve $\alpha$'nın bir alt kümesinin kopyasıdır. Böylece her kümenin bir iyi sıralaması vardır ve @thm:cho-equivalence içindeki 2. önermenin 1. önermeyi gerektirdiğinin ispatı bir seçim fonksiyonu verir. @prop:cho-comparability, $A$'yı $h(A)$ ordinaliyle karşılaştırır ve $h(A)$'dan $A$'ya birebir fonksiyon yoktur, bu yüzden $A$'dan $h(A)$'ya birebir bir fonksiyon vardır. @thm:crd-hartogs ispatı, $A$'nın iyi sıralı alt kümelerinin sıra tiplerini $h(A)$ kümesinde toplamak için değiştirme aksiyomunu kullanır.
 :::
 
 ::: solution exr:cho-tukey-choice

@@ -80,7 +80,7 @@ Yalnızca @sec:elem-sin-cos ile @sec:elem-irrational arasındaki özdeşlikleri 
 
 ::: exercise exr:elem-hyperbolic {level=2}
 1. $\cosh 2x = \cosh^2 x + \sinh^2 x$ ve $\sinh 2x = 2 \sinh x \cosh x$ eşitliklerini ispatlayın.
-2. $\tanh x = \sinh x / \cosh x$ olsun. $\tanh$ fonksiyonunun $\mathbb{R}$ kümesinden $(-1, 1)$ aralığına kesin artan bir bire bir örten fonksiyon olduğunu ve ters fonksiyonunun $\operatorname{artanh} y = \tfrac12 \ln \dfrac{1 + y}{1 - y}$ olduğunu ispatlayın.
+2. $\tanh x = \sinh x / \cosh x$ olsun. $\tanh$ fonksiyonunun $\mathbb{R}$ kümesinden $(-1, 1)$ aralığına kesin artan bir birebir örten fonksiyon olduğunu ve ters fonksiyonunun $\operatorname{artanh} y = \tfrac12 \ln \dfrac{1 + y}{1 - y}$ olduğunu ispatlayın.
 3. Madde 2'yi, @exr:elem-ln2-series içindeki $L$ fonksiyonuyla karşılaştırın.
 :::
 

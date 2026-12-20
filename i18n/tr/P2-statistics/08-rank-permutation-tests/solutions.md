@@ -9,8 +9,8 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:perm-symmetry
-1. Sıralanınca değerler 0.3, 2.5, 4.0, 7.1, 7.1 olur ve iki 7.1 değeri 4 ve 5 sıralarını paylaşır. Sıralar $2, 4.5, 1, 4.5, 3$'tür.
-2. Öteki üç sıra $3! = 6$ dizilişten herhangi birinde olabilir, bu yüzden olasılık $\frac{6}{120} = \frac{1}{20}$'dir.
+1. Sıralanınca değerler 0.3, 2.5, 4.0, 7.1, 7.1 olur ve iki 7.1 değeri 4 ve 5 ranklarını paylaşır. Ranklar $2, 4.5, 1, 4.5, 3$'tür.
+2. Öteki üç rank $3! = 6$ dizilişten herhangi birinde olabilir, bu yüzden olasılık $\frac{6}{120} = \frac{1}{20}$'dir.
 3. Hayır. Değiştirilebilir değişkenler aynı dağılıma sahiptir ve $X$ ile $2X$ ancak her $k$ için $P(|X| > t) = P(|X| > 2^k t)$ ise aynı dağılıma sahiptir; bu da $X = 0$ olmasını gerektirir.
 :::
 
@@ -21,8 +21,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:perm-signed-rank
-1. 1 ve 2 sıralarının işaretleri, her biri $\frac14$ olasılıklı $W^+ = 0, 1, 2, 3$ değerlerini verir.
-2. 0.4, 1.5, 2.2, 3.1 mutlak değerlerinin sıraları 1'den 4'e kadardır, bu yüzden $W^+ = 1 + 3 + 4 = 8$ olur. $-1.5$'i içeren Walsh ortalamaları $-1.5$, $-0.55$, $0.35$ ve $0.8$'dir.
+1. 1 ve 2 ranklarının işaretleri, her biri $\frac14$ olasılıklı $W^+ = 0, 1, 2, 3$ değerlerini verir.
+2. 0.4, 1.5, 2.2, 3.1 mutlak değerlerinin rankları 1'den 4'e kadardır, bu yüzden $W^+ = 1 + 3 + 4 = 8$ olur. $-1.5$'i içeren Walsh ortalamaları $-1.5$, $-0.55$, $0.35$ ve $0.8$'dir.
 3. $W^+$'nın sıfır dağılımı, işaretlerin $|D_i|$ büyüklüklerinden bağımsız adil yazı turalar olmasını gerektirir; bu, $D$'nin dağılımı $m_0$ etrafında simetrik olduğunda geçerlidir. İşaret testi yalnızca işaretleri kullanır ve $P(D > m_0) = \frac12$, ortancası $m_0$ olan her dağılım için geçerlidir.
 :::
 
@@ -69,8 +69,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:perm-spearman-five
-1. $y$'nin sıraları $2, 1, 4, 3, 5$'tir. Farklar $-1, 1, -1, 1, 0$'dır, bu yüzden $\rho_s = 1 - \frac{6 \cdot 4}{120} = 0.8$ olur. 1 ile 2 ve 3 ile 4 çiftleri uyumsuzdur, bu yüzden $\tau = \frac{8 - 2}{10} = 0.6$ olur.
-2. Sıralar değişmez, bu yüzden $\rho_s$ ve $\tau$ aynı kalır. Pearson korelasyonu $0.756$'ya düşer.
+1. $y$'nin rankları $2, 1, 4, 3, 5$'tir. Farklar $-1, 1, -1, 1, 0$'dır, bu yüzden $\rho_s = 1 - \frac{6 \cdot 4}{120} = 0.8$ olur. 1 ile 2 ve 3 ile 4 çiftleri uyumsuzdur, bu yüzden $\tau = \frac{8 - 2}{10} = 0.6$ olur.
+2. Ranklar değişmez, bu yüzden $\rho_s$ ve $\tau$ aynı kalır. Pearson korelasyonu $0.756$'ya düşer.
 :::
 
 ::: solution exr:perm-signed-rank-four
@@ -82,7 +82,7 @@ reviewed_by: ""
 ::: solution exr:perm-rank-moments
 1. $R_i$, $1, \dots, N$ üzerinde düzgündür, bu yüzden $E R_i = \frac{N+1}{2}$ ve $E R_i^2 = \frac{(N+1)(2N+1)}{6}$ olur; bu da $\frac{N^2 - 1}{12}$ verir.
 2. Toplam sabittir, bu yüzden $0 = \operatorname{Var} \sum_i R_i = N \operatorname{Var} R_1 + N(N-1) \operatorname{Cov}(R_1, R_2)$ ve $\operatorname{Cov}(R_1, R_2) = -\frac{N+1}{12}$ olur.
-3. $W$, $n$ sıranın toplamıdır, bu yüzden $E W = \frac{n(N+1)}{2}$ ve $\operatorname{Var} W = n \frac{N^2 - 1}{12} - n(n-1) \frac{N+1}{12} = \frac{mn(N+1)}{12}$ olur.
+3. $W$, $n$ rankın toplamıdır, bu yüzden $E W = \frac{n(N+1)}{2}$ ve $\operatorname{Var} W = n \frac{N^2 - 1}{12} - n(n-1) \frac{N+1}{12} = \frac{mn(N+1)}{12}$ olur.
 :::
 
 ::: solution exr:perm-hodges-lehmann
@@ -92,12 +92,12 @@ reviewed_by: ""
 
 ::: solution exr:perm-median-interval
 1. @prop:perm-sign-interval gereğince güven, $S \sim \operatorname{Bin}(15, \frac12)$ ile $1 - 2 P(S \le 3)$'tür ve $P(S \le 3) = \frac{576}{32768}$'dir. Bu $0.965$ verir. $P(S \le 4) = \frac{1941}{32768}$ ile ikinci aralığın güveni $0.882$'dir.
-2. Sıralanmış farklar $[x_{(4)}, x_{(12)}] = [8, 49]$ verir. İşaretli sıra aralığı $[4.0, 41.5]$ yaklaşık aynı güvene sahiptir ve daha kısadır, çünkü büyüklükleri de kullanır.
+2. Sıralanmış farklar $[x_{(4)}, x_{(12)}] = [8, 49]$ verir. İşaretli rank aralığı $[4.0, 41.5]$ yaklaşık aynı güvene sahiptir ve daha kısadır, çünkü büyüklükleri de kullanır.
 :::
 
 ::: solution exr:perm-two-sample-three
 1. Her $x$ değeri her $y$ değerinden büyüktür, bu yüzden 6 değerin başka hiçbir bölünüşü daha büyük bir $\bar x - \bar y$ vermez. Tek yönlü p-değeri $\frac{1}{20}$, iki yönlüsü ise gözlenen bölünüşten ve onun aynadaki karşılığından gelen $\frac{2}{20} = 0.1$'dir.
-2. $x$ sıraları 4, 5, 6'dır; bu en büyük sıra toplamıdır, bu yüzden p-değerleri aynıdır. Her bölünüş ve onun aynadaki karşılığı aynı $|\bar x - \bar y|$ değerini verir, bu yüzden 20 bölünüşün en az 2'si her zaman gözlenen değere eşit ya da ondan büyüktür.
+2. $x$ rankları 4, 5, 6'dır; bu en büyük rank toplamıdır, bu yüzden p-değerleri aynıdır. Her bölünüş ve onun aynadaki karşılığı aynı $|\bar x - \bar y|$ değerini verir, bu yüzden 20 bölünüşün en az 2'si her zaman gözlenen değere eşit ya da ondan büyüktür.
 :::
 
 ::: solution exr:perm-kw-two-groups
@@ -117,7 +117,7 @@ reviewed_by: ""
 :::
 
 ::: hint exr:perm-spearman-null
-Sıraların ortalaması $\frac{n+1}{2}$, varyansı $\frac{n^2 - 1}{12}$'dir; bu, madde 1'deki formülü verir. $R$ verildiğinde $S$ vektörü yine düzgündür. Madde 2'de varyansı bir çift toplam olarak açın ve $j \ne i$ için $-\frac{n+1}{12}$ kovaryansını kullanın. Madde 3'te $0.809 \cdot 3 = 2.43$ iki yönlü $0.015$ normal değerini verir.
+Rankların ortalaması $\frac{n+1}{2}$, varyansı $\frac{n^2 - 1}{12}$'dir; bu, madde 1'deki formülü verir. $R$ verildiğinde $S$ vektörü yine düzgündür. Madde 2'de varyansı bir çift toplam olarak açın ve $j \ne i$ için $-\frac{n+1}{12}$ kovaryansını kullanın. Madde 3'te $0.809 \cdot 3 = 2.43$ iki yönlü $0.015$ normal değerini verir.
 :::
 
 ::: hint exr:perm-randomized-level
@@ -129,7 +129,7 @@ Laplace: $\sigma^2 = 2$, $f(0) = \frac12$, $\int f^2 = \frac14$. Düzgün: $\sig
 :::
 
 ::: hint exr:perm-wilcoxon1945
-Her $r$ sırasını $2n + 1 - r$ sırasına götürün. 252 alt kümeden toplamı en çok 17 olan 4, en çok 19 olan 12 alt küme vardır; bu yüzden p-değerleri $0.016$ ve $0.048$'dir. Madde 3 için: eşit değerlerden oluşan bir grubun sıralarının ortalamasını almak toplamlarını korur ve kare sapmalar toplamını azaltır.
+Her $r$ rankını $2n + 1 - r$ rankına götürün. 252 alt kümeden toplamı en çok 17 olan 4, en çok 19 olan 12 alt küme vardır; bu yüzden p-değerleri $0.016$ ve $0.048$'dir. Madde 3 için: eşit değerlerden oluşan bir grubun ranklarının ortalamasını almak toplamlarını korur ve kare sapmalar toplamını azaltır.
 :::
 
 ::: hint exr:perm-mann-whitney

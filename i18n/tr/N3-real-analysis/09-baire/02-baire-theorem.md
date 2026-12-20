@@ -29,7 +29,7 @@ $B_n$ kümeleri boş değildir, kapalıdır ve iç içedir; çapları en çok $2
 @thm:baire-category ispatı düzlemde; $U_n$, $C_n$ eğrisinin tümleyenidir. (a) $B_1$ yuvarı $C_1$ eğrisiyle kesişmez, içindeki $B_2$ yuvarı da $C_2$ ile kesişmez. (b) (a)'daki kesikli kare, büyütülmüş: $B_3$, $B_2$ içindedir ve $C_3$ ile kesişmez; $B_4$, $B_3$ içindedir ve $C_4$ ile kesişmez. Her yarıçap bir öncekinin yarısından küçüktür, bu yüzden yuvarlar, eğrilerin hiçbirinin üzerinde olmayan tek bir noktaya doğru daralır.
 :::
 
-İspat iki varsayımı da gerektirir. Tam olmayan $\mathbb{Q}$ uzayında $U_q = \mathbb{Q} \setminus \{q\}$ kümeleri açıktır ve $\mathbb{Q}$ içinde hiçbir rasyonel sayı izole olmadığı için yoğundur. Bu kümeler sayılabilir çokluktadır ve kesişimleri boştur. İspat kümelerin sayılabilir çoklukta olmasını da gerektirir: $\mathbb{R}$ içinde, her $x$ gerçek sayısı için bir tane olmak üzere $\mathbb{R} \setminus \{x\}$ yoğun açık kümelerinin kesişimi boştur.
+İspat iki varsayımı da gerektirir. Tam olmayan $\mathbb{Q}$ uzayında $U_q = \mathbb{Q} \setminus \{q\}$ kümeleri açıktır ve $\mathbb{Q}$ içinde hiçbir rasyonel sayı yalıtılmış olmadığı için yoğundur. Bu kümeler sayılabilir çokluktadır ve kesişimleri boştur. İspat kümelerin sayılabilir çoklukta olmasını da gerektirir: $\mathbb{R}$ içinde, her $x$ gerçek sayısı için bir tane olmak üzere $\mathbb{R} \setminus \{x\}$ yoğun açık kümelerinin kesişimi boştur.
 
 ## Denk biçimler
 
@@ -64,7 +64,7 @@ Yani @thm:baire-category, her tam metrik uzayın bir Baire uzayı olduğunu söy
 ::: example ex:baire-spaces (Baire uzayları)
 1. $\mathbb{R}^n$ uzayları, düzgün uzaklıkla $C[a, b]$ (@cor:cmpl-continuous-functions), Bölüm 7'deki Banach uzayları ve bu uzayların kapalı alt kümeleri tamdır (@thm:cmpl-closed-subspace). Dolayısıyla Baire uzaylarıdır.
 2. Yukarıda gösterildiği gibi, $\mathbb{Q}$ uzayı bir Baire uzayı değildir. Kendi içinde birinci kategoridendir (@ex:baire-meagre).
-3. $|x - y|$ uzaklığıyla $(0, 1)$ aralığı tam değildir. $h(t) = \tan(\pi t - \tfrac{\pi}{2})$ dönüşümü, $\mathbb{R}$ üzerine sürekli, tersi de sürekli olan bire bir ve örten bir dönüşümdür. Her iki yönde de açık kümeleri açık kümelere, yoğun kümeleri yoğun kümelere götürür. Bu yüzden $\mathbb{R}$ bir Baire uzayı olduğundan $(0, 1)$ de bir Baire uzayıdır.
+3. $|x - y|$ uzaklığıyla $(0, 1)$ aralığı tam değildir. $h(t) = \tan(\pi t - \tfrac{\pi}{2})$ dönüşümü, $\mathbb{R}$ üzerine sürekli, tersi de sürekli olan birebir ve örten bir dönüşümdür. Her iki yönde de açık kümeleri açık kümelere, yoğun kümeleri yoğun kümelere götürür. Bu yüzden $\mathbb{R}$ bir Baire uzayı olduğundan $(0, 1)$ de bir Baire uzayıdır.
 :::
 
 3. örnek, Baire özelliğinin açık kümelerin bir özelliği olduğunu, tamlığın ise metriğe bağlı olduğunu gösterir. [@kechris1995] kitabının Bölüm 1'inde ispatlanan bir Alexandroff teoremi, tam bir metrik uzayın her $G_\delta$ alt kümesi üzerinde, açık kümeleri aynı olan tam bir metrik bulunduğunu söyler. Yani böyle her küme bir Baire uzayıdır.

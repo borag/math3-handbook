@@ -86,4 +86,4 @@ Hücreler hepsi aynı anda, tam saatlerde, saatte bir bölünüyor. Yani $n$ bir
 
 1. Bir arkadaşınız şöyle diyor: “Yarı ömür 8 gün, yani 16 gün sonra örnek güvenli.” Nerede yanlış var ve bir örneğin güvenli olduğunu kabul etmeden önce ne sorardınız?
 2. Karbon-14 ile yaş tayini, geçmişteki havada bulunan karbon-14 oranını bilmeyi gerektirir. Ağaç halkaları buna nasıl yardım eder? Nükleer silah denemelerinin havaya karbon-14 kattığı 1950 sonrasından alınan örneklerde yöntem ne olur?
-3. Proje: @ex:hlf-dice örneğindeki zar deneyini madenî paralarla (tura gelenleri çıkarın) ya da bir yüzünde harf olan şekerlerle tekrarlayın. Sayımlarınızı yarı logaritmik kâğıda çizin, bir doğru uydurun ve yarı ömrü kuramla karşılaştırın.
+3. Proje: @ex:hlf-dice örneğindeki zar deneyini madenî paralarla (tura gelenleri çıkarın) ya da bir yüzünde harf olan şekerlerle tekrarlayın. Sayımlarınızı yarı logaritmik kâğıda çizin, bir doğru uydurun ve yarı ömrü teoriyle karşılaştırın.

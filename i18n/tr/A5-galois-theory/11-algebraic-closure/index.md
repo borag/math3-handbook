@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{C}$ üzerindeki her polinomun $\mathbb{C}$ içinde bir kökü vardır. Bu bölüm aynı özelliği herhangi bir $K$ cismi üzerinde arar. $K$ üzerinde cebirsel olan ve içinde her polinomun bir kökü bulunan bir $\overline{K}$ cismi kurar. Sonra $\overline{K}$ cisminin $K$ üzerinde bir izomorfizmaya kadar tek olduğunu gösterir. $\mathbb{Q}$ için cevap cebirsel sayıların $\overline{\mathbb{Q}}$ cismidir, $\mathbb{F}_p$ için ise $\mathbb{F}_{p^{n!}}$ sonlu cisimlerinin birleşimidir.
+$\mathbb{C}$ üzerindeki her polinomun $\mathbb{C}$ içinde bir kökü vardır. Bu bölüm aynı özelliği herhangi bir $K$ cismi üzerinde arar. $K$ üzerinde cebirsel olan ve içinde her polinomun bir kökü bulunan bir $\overline{K}$ cismi kurar. Sonra $\overline{K}$ cisminin $K$ üzerinde bir izomorfizma farkıyla tek olduğunu gösterir. $\mathbb{Q}$ için cevap cebirsel sayıların $\overline{\mathbb{Q}}$ cismidir, $\mathbb{F}_p$ için ise $\mathbb{F}_{p^{n!}}$ sonlu cisimlerinin birleşimidir.
 
 $\overline{\mathbb{Q}}$ cismi sayılabilirdir, $\mathbb{R}$ ise değildir. Bu yüzden gerçek sayıların çoğu cebirsel değildir. @fig:aclo-opening içindeki resim, derecesi en çok 3 olan ve katsayılarının mutlak değeri en çok 2 olan tam sayı katsayılı polinomların gerçek köklerini gösterir. Bu köklerin sayısı 187'dir. $\sum_k 10^{-k!} = 0.110001000\dots$ sayısı paydaları küçük kesirlere, hiçbir cebirsel sayının olamayacağı kadar yakındır. Liouville 1844'te bunu kullanarak aşkın olduğu ispatlanan ilk sayıları verdi.
 

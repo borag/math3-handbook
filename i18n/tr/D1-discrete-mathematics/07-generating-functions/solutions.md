@@ -150,7 +150,7 @@ $$ -\frac12 \binom{1/2}{n+1} (-4)^{n+1} = -\frac12 \cdot \frac{(-1)^n (2n)!}{2^{
 
 ::: hint exr:gf-glaisher-three
 1. @thm:odd-equals-distinct ispatındaki gibi parçalar için bir $K$ sınırı alarak, $3 \mid k$ olan $1 - x^k$ çarpanlarını sadeleştirin.
-2. Her pozitif tam sayı, $3 \nmid m$ olacak biçimde tek bir yolla $m \cdot 3^j$ olarak yazılır. $m$ parçalarının sayısını 3 tabanında yazın ve bir $e_j \in \{0, 1, 2\}$ rakamını $e_j$ tane $m \cdot 3^j$ parçasına çevirin.
+2. Her pozitif tam sayı, $3 \nmid m$ olacak biçimde tek bir yolla $m \cdot 3^j$ olarak yazılır. $m$ parçalarının sayısını 3 tabanında yazın ve bir $e_j \in \{0, 1, 2\}$ basamağını $e_j$ tane $m \cdot 3^j$ parçasına çevirin.
 3. Her türden yedi tane vardır. 3'e bölünen parçası olmayanlar: $5 + 1$, $4 + 2$, $4 + 1 + 1$, $2 + 2 + 2$, $2 + 2 + 1 + 1$, $2 + 1 + 1 + 1 + 1$, altı tane 1 parçası. Hiçbir parçası üç kez geçmeyenler: $6$, $5 + 1$, $4 + 2$, $4 + 1 + 1$, $3 + 3$, $3 + 2 + 1$, $2 + 2 + 1 + 1$.
 :::
 

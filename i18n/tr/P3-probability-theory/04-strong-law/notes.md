@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Émile Borel, 1909'da hilesiz madenî paralar için güçlü yasayı, hemen hemen her sayının her ikili rakamının sıklığının $\frac12$ olduğu biçimde ispatladı [@borel1909]. Francesco Paolo Cantelli bunu 1917'de dördüncü momentleri sınırlı bağımsız değişkenlere genişletti [@cantelli1917]. Aleksandr Khinchin, 1924'te yazı tura yürüyüşünün salınımlarının kesin büyüklüğünü buldu. Bu, yinelenmiş logaritma yasasının ilk örneğidir [@khinchin1924].
+Émile Borel, 1909'da hilesiz madenî paralar için güçlü yasayı, hemen hemen her sayının her ikili basamağının sıklığının $\frac12$ olduğu biçimde ispatladı [@borel1909]. Francesco Paolo Cantelli bunu 1917'de dördüncü momentleri sınırlı bağımsız değişkenlere genişletti [@cantelli1917]. Aleksandr Khinchin, 1924'te yazı tura yürüyüşünün salınımlarının kesin büyüklüğünü buldu. Bu, yinelenmiş logaritma yasasının ilk örneğidir [@khinchin1924].
 
 Khinchin ve Andrey Kolmogorov 1925'te, varyansları toplanabilir olan bağımsız merkezlenmiş değişkenlerin bir serisinin hemen hemen kesin yakınsadığını ispatladı [@khinchinkolmogorov1925]. Kolmogorov, maksimal eşitsizliğini ve üç seri teoremini 1928'de ispatladı [@kolmogorov1928]. $\sum_n \operatorname{Var}(X_n) / n^2 < \infty$ olan değişkenler için güçlü yasasını ise 1930 tarihli bir notta ispatladı [@kolmogorov1930]. Aynı notta, sonlu ortalamalı bağımsız ve aynı dağılımlı değişkenler için güçlü yasayı duyurdu. Bu yasayı ve karşıtını 1933 tarihli Grundbegriffe kitabında ispatladı [@kolmogorov1933]. Philip Hartman ve Aurel Wintner, 1941'de yinelenmiş logaritma yasasını sonlu varyanslı bütün bağımsız ve aynı dağılımlı dizilere genişletti [@hartmanwintner1941].
 

@@ -161,7 +161,7 @@ Hedef `2 * 3 = 6` olur ve `rw` bunu hesaplayarak kapatır. Bu önerme, $K = \mat
 ::: solution exr:fext-quadratic
 1. $\beta \in L \setminus K$ alın. O zaman $L = K(\beta)$ ve $m_\beta = x^2 + bx + c$. $\alpha = \beta + b/2$ koyun, bunun için $2 \neq 0$ gerekir. O zaman $\alpha^2 = b^2/4 - c = d \in K$ ve $L = K(\alpha)$. $e \in K$ için $d = e^2$ ise $\alpha = \pm e \in K$ olur, bu yanlıştır.
 2. $d/d' = e^2$ ise $\sqrt d = \pm e\sqrt{d'}$ olur ve cisimler eşittir. Tersine $\sqrt d = u + v\sqrt{d'}$ olsun. Karesini almak $d = u^2 + v^2d' + 2uv\sqrt{d'}$ verir, bu yüzden $uv = 0$. $v = 0$ ise $d = u^2$ bir kare olur, bu yanlıştır. Demek ki $u = 0$ ve $d/d' = v^2$.
-3. Karakteristiği 2 olan bir cisimde $(a + b)^2 = a^2 + b^2$ olur, bu yüzden $x \mapsto x^2$ dönüşümü $\mathbb{F}_4$ üzerinde bire birdir. $0$ ve $1$'in kareleri $0$ ve $1$'dir. Bu yüzden $\mathbb{F}_4 \setminus \mathbb{F}_2$ içindeki hiçbir elemanın karesi $\mathbb{F}_2$ içinde değildir.
+3. Karakteristiği 2 olan bir cisimde $(a + b)^2 = a^2 + b^2$ olur, bu yüzden $x \mapsto x^2$ dönüşümü $\mathbb{F}_4$ üzerinde birebirdir. $0$ ve $1$'in kareleri $0$ ve $1$'dir. Bu yüzden $\mathbb{F}_4 \setminus \mathbb{F}_2$ içindeki hiçbir elemanın karesi $\mathbb{F}_2$ içinde değildir.
 :::
 
 ::: solution exr:fext-kronecker

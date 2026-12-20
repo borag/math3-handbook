@@ -91,7 +91,7 @@ Minibüs sayısı $m$ olmak üzere $12m = 157$ denklemi, iki ondalık basamağa 
 :::
 
 ::: solution exr:wor-discount-2
-Şeritlerle: tam fiyat, yüzde 25'lik 4 parçadan oluşur, indirimli fiyat ise bu parçaların 3 tanesidir. Böylece 3 parça 36 avro, bir parça 12 avro ve tam fiyat $4 \cdot 12 = 48$ avro olur. Denklemle: $0.75p = 36$, buradan $p = 48$. Kontrol: 48'in yüzde 25'i 12'dir ve $48 - 12 = 36$.
+Şeritlerle: tam fiyat, $\%25$'lik 4 parçadan oluşur, indirimli fiyat ise bu parçaların 3 tanesidir. Böylece 3 parça 36 avro, bir parça 12 avro ve tam fiyat $4 \cdot 12 = 48$ avro olur. Denklemle: $0.75p = 36$, buradan $p = 48$. Kontrol: 48'in $\%25$'i 12'dir ve $48 - 12 = 36$.
 :::
 
 ::: solution exr:wor-puzzle-share
@@ -133,6 +133,6 @@ Gidiş $\frac{120}{60} = 2$ saat, dönüş $\frac{120}{40} = 3$ saat sürer. Yol
 :::
 
 ::: solution exr:wor-up-down
-1. Zamdan sonra fiyat $1.1p$ olur. İndirimden sonra $0.9 \cdot 1.1p = 0.99p$ olur. Bu, eski fiyattan yüzde 1 daha azdır, çünkü indirim daha büyük bir tutarın yüzde 10'udur.
-2. $0.99p = 198$, buradan $p = 200$ avro. Kontrol: fiyat $200$'den $220$'ye çıkar, 220'nin yüzde 10'u 22 olduğundan $198$'e iner.
+1. Zamdan sonra fiyat $1.1p$ olur. İndirimden sonra $0.9 \cdot 1.1p = 0.99p$ olur. Bu, eski fiyattan $\%1$ daha azdır, çünkü indirim daha büyük bir tutarın $\%10$'udur.
+2. $0.99p = 198$, buradan $p = 200$ avro. Kontrol: fiyat $200$'den $220$'ye çıkar, 220'nin $\%10$'u 22 olduğundan $198$'e iner.
 :::

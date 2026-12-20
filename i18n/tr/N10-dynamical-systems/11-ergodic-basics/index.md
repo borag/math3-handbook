@@ -12,7 +12,7 @@ Bir dönüşümün yörüngesini uzun süre izleyin ve bir fonksiyonun bu yörü
 Üç yörünge boyunca, logaritmik ölçekte $n$'ye karşı $A_n = \frac1n \sum_{k < n} \cos(2\pi x_k)$ ortalamaları. Yörüngeler şunlardır: $x_0 = 0$ noktasından başlayan, $\alpha = \frac{\sqrt5 - 1}{2}$ ile $x \mapsto x + \alpha \bmod 1$ dönmesi (vurgu renginde), kesin aritmetikte $x_0 = \sqrt2 - 1$ noktasından başlayan ikiye katlama dönüşümü (noktalı) ve $x_0 = 0.3$ noktasından başlayan $L$ (düz çizgi). Kesikli çizgi $0.30424$ düzeyindedir. $n = 10^4$ için ortalamalar sırasıyla $10^{-4}$'ün altında, $0.0103$ ve $0.3010$'dur.
 :::
 
-Ergodik teori, böyle bir zaman ortalamasının ne zaman var olduğunu, ne olduğunu ve başlangıca bağlı olup olmadığını sorar. Konu adını, bir gazın zaman ortalamasının tüm durumları üzerindeki bir ortalamaya eşit olduğunu öne süren Boltzmann'ın hipotezinden alır. Bu bölümde kompakt metrik uzayların sürekli dönüşümleriyle çalışırız ve ölçüler yerine integralleri kullanırız. Değişmez integral, dönüşümün değiştirmediği bir ortalama alma yoludur. Her dönüşümün bir tane değişmez integrali vardır. Yalnızca bir tane olduğunda zaman ortalamalarının her biri ona düzgün yakınsar. İrrasyonel dönmeler ilk örnektir ve $n\alpha$ için Weyl'in eşit dağılımını ve $2^n$ sayılarının ilk rakamlarını verirler. Son kısımlar ortalamalardan dönüşlere geçer. Bağlantı kısmı Birkhoff ve von Neumann'ın ergodik teoremlerini ifade eder.
+Ergodik teori, böyle bir zaman ortalamasının ne zaman var olduğunu, ne olduğunu ve başlangıca bağlı olup olmadığını sorar. Konu adını, bir gazın zaman ortalamasının tüm durumları üzerindeki bir ortalamaya eşit olduğunu öne süren Boltzmann'ın hipotezinden alır. Bu bölümde kompakt metrik uzayların sürekli dönüşümleriyle çalışırız ve ölçüler yerine integralleri kullanırız. Değişmez integral, dönüşümün değiştirmediği bir ortalama alma yoludur. Her dönüşümün bir tane değişmez integrali vardır. Yalnızca bir tane olduğunda zaman ortalamalarının her biri ona düzgün yakınsar. İrrasyonel dönmeler ilk örnektir ve $n\alpha$ için Weyl'in eşit dağılımını ve $2^n$ sayılarının ilk basamaklarını verirler. Son kısımlar ortalamalardan dönüşlere geçer. Bağlantı kısmı Birkhoff ve von Neumann'ın ergodik teoremlerini ifade eder.
 
 ## Hedefler
 
@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - değişmez integralleri tanımlamak, periyodik yörüngelerde ve lojistik dönüşüm için bulmak ve kompakt bir metrik uzayın her sürekli dönüşümünün bir tane değişmez integrali olduğunu ispatlamak;
 - tek türlü ergodik bir dönüşümün düzgün yakınsak ortalamaları olduğunu ve irrasyonel dönmelerin tek türlü ergodik olduğunu ispatlamak;
 - Weyl ölçütünü ifade edip ispatlamak, sonlu bir dizinin sapmasını sıralama yoluyla hesaplamak ve ikisini de $n\alpha$, $n^2\alpha$ ve $\sqrt n$ üzerinde kullanmak;
-- $2^n$ sayılarının ilk rakamları için Benford yasasını türetmek ve dönme sayısı irrasyonel olan bir çember homeomorfizmasının neden tek türlü ergodik olduğunu açıklamak;
+- $2^n$ sayılarının ilk basamakları için Benford yasasını türetmek ve dönme sayısı irrasyonel olan bir çember homeomorfizmasının neden tek türlü ergodik olduğunu açıklamak;
 - minimal kümeleri bulmak, Birkhoff'un tekrarlama teoremini Zorn lemmasıyla ispatlamak ve Markov zincirleri için Kac lemmasını ifade etmek.
 
 ## Ön koşullar

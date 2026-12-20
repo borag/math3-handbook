@@ -16,7 +16,7 @@ Bir $v$ kelimesi için $w = uv$ ise $u$ kelimesi $w$'nin bir önekidir; $w = vu$
 
 $n$ uzunluğunda bir $t$ metni ve $m \le n$ uzunluğunda bir $p$ örüntüsü $\Sigma$ üzerinde kelimeler olsun. $0 \le s \le n - m$ koşulunu sağlayan bir $s$ kaydırması için $t[s:s+m] = p$ ise $s$, $p$'nin $t$ içindeki bir geçişidir. $p$'nin $t$ içindeki bütün geçişlerini bulma problemine **dizgi eşleme** (string matching) denir. Bu problemi çözen programlara eşleyici denir. Bir metin düzenleyici her aramada bir eşleyici çalıştırır, bir genomdaki arama da milyarlarca harf üzerinde bir eşleyici çalıştırır.
 
-$p$'nin bir harfinin $t$'nin bir harfiyle karşılaştırmalarını sayarız. Bu bölümdeki her eşleyici karşılaştırma başına $O(1)$ başka iş yapar. Bu yüzden kelime RAM'inde (@def:amz-word-ram) bu sayı, süreyi bir sabit çarpan dışında sınırlar.
+$p$'nin bir harfinin $t$'nin bir harfiyle karşılaştırmalarını sayarız. Bu bölümdeki her eşleyici karşılaştırma başına $O(1)$ başka iş yapar. Bu yüzden kelime RAM'inde (@def:amz-word-ram) bu sayı, süreyi bir sabit çarpan farkıyla sınırlar.
 
 ## Saf eşleyici
 

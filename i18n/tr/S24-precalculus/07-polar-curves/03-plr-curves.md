@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$y = f(x)$ grafiği her $x$ için bir yükseklik verir. $r = f(\theta)$ kutupsal denklemi her doğrultu için bir uzaklık verir ve $x$ ile $y$ kullanarak anlatması zor olan eğriler çizer.
+$y = f(x)$ grafiği her $x$ için bir yükseklik verir. $r = f(\theta)$ kutupsal denklemi her yön için bir uzaklık verir ve $x$ ile $y$ kullanarak anlatması zor olan eğriler çizer.
 
 ## Kutupsal eğriler
 
@@ -23,7 +23,7 @@ Bir kutupsal eğriyi çizmek için $\theta$ ve $r$ değerlerinden bir tablo yap�
 ::: example ex:plr-limacon (İç halkalı bir eğri)
 $r = 1 + 2\cos\theta$ eğrisini $0 \le \theta \le 2\pi$ için çizin. Tablo şöyledir:
 $$ \begin{array}{c|cccccccccc} \theta & 0 & \frac{\pi}{3} & \frac{\pi}{2} & \frac{2\pi}{3} & \frac{5\pi}{6} & \pi & \frac{7\pi}{6} & \frac{4\pi}{3} & \frac{3\pi}{2} & \frac{5\pi}{3} \\ \hline r & 3 & 2 & 1 & 0 & -0.73 & -1 & -0.73 & 0 & 1 & 2 \end{array} $$
-$\frac{2\pi}{3} < \theta < \frac{4\pi}{3}$ için yarıçap negatiftir, bu yüzden bu noktalar sağa bakan karşı ışınların üzerindedir. $\theta = \pi$ için $(-1, \pi)$ adı, Kartezyen $(1, 0)$ noktasını verir. Yani $\theta$ doğrultuların sol yarısını tararken nokta, büyük halkanın içinde sağda küçük bir halka çizer. @fig:plr-limacon, Fransızca “salyangoz” sözcüğünden gelen limaçon adlı bu eğriyi gösteriyor.
+$\frac{2\pi}{3} < \theta < \frac{4\pi}{3}$ için yarıçap negatiftir, bu yüzden bu noktalar sağa bakan karşı ışınların üzerindedir. $\theta = \pi$ için $(-1, \pi)$ adı, Kartezyen $(1, 0)$ noktasını verir. Yani $\theta$ yönlerin sol yarısını tararken nokta, büyük halkanın içinde sağda küçük bir halka çizer. @fig:plr-limacon, Fransızca “salyangoz” sözcüğünden gelen limaçon adlı bu eğriyi gösteriyor.
 :::
 
 ::: figure fig:plr-limacon {fig=s24-plr-limacon width=0.45}
@@ -64,7 +64,7 @@ $r = f(\theta - \beta)$ eğrisi, $r = f(\theta)$ eğrisinin kutup etrafında $\b
 :::
 
 ::: proof
-$O$ etrafında $\beta$ kadar dönme, $O$ noktasına olan uzaklıkları korur ve doğrultulara $\beta$ ekler. Bu yüzden $(s, \varphi)$ adlı noktayı $(s, \varphi + \beta)$ adlı noktaya götürür. Bu, @def:plr-negative uyarınca $s < 0$ için de geçerlidir. $r = f(\theta)$ eğrisi $\big(f(\varphi), \varphi\big)$ adlı noktalardan oluşur. Bunların görüntüleri $\big(f(\varphi), \varphi + \beta\big)$ adlı noktalardır. $\theta = \varphi + \beta$ yazın: bunlar $\big(f(\theta - \beta), \theta\big)$ adlı noktalardır ve $r = f(\theta - \beta)$ eğrisini oluşturur.
+$O$ etrafında $\beta$ kadar dönme, $O$ noktasına olan uzaklıkları korur ve yönlere $\beta$ ekler. Bu yüzden $(s, \varphi)$ adlı noktayı $(s, \varphi + \beta)$ adlı noktaya götürür. Bu, @def:plr-negative uyarınca $s < 0$ için de geçerlidir. $r = f(\theta)$ eğrisi $\big(f(\varphi), \varphi\big)$ adlı noktalardan oluşur. Bunların görüntüleri $\big(f(\varphi), \varphi + \beta\big)$ adlı noktalardır. $\theta = \varphi + \beta$ yazın: bunlar $\big(f(\theta - \beta), \theta\big)$ adlı noktalardır ve $r = f(\theta - \beta)$ eğrisini oluşturur.
 :::
 
 Örneğin $\sin\theta = \cos\left(\theta - \frac{\pi}{2}\right)$ olduğundan $r = 2\sin\theta$ çemberi, $r = 2\cos\theta$ çemberinin çeyrek dönüş kadar döndürülmüş hâlidir, @fig:plr-circles-lines içindeki gibi.
@@ -97,18 +97,18 @@ $$ 2\pi a = \frac{146 - 60}{666.7} \approx 0.129 \text{ mm}. $$
 Yani $a \approx 0.0205$ mm/radyandır. Her tur bir çembere yakındır ve turların yarıçapları 60 mm ile 146 mm arasında düzgün biçimde değişir, ortalaması 103 mm'dir. Böylece oluğun uzunluğu yaklaşık $666.7 \cdot 2\pi \cdot 103 \approx 431\,000$ mm, yani yaklaşık 431 metredir. N1 bu tür uzunlukları kesin olarak hesaplar.
 :::
 
-## Kardiyoid
+## Kardioit
 
-::: definition def:plr-cardioid (Kardiyoid)
-$a > 0$ olsun. $r = a(1 + \cos\theta)$ kutupsal eğrisine **kardiyoid** denir.
+::: definition def:plr-cardioid (Kardioit)
+$a > 0$ olsun. $r = a(1 + \cos\theta)$ kutupsal eğrisine **kardioit** denir.
 :::
 
 Yarıçap hiçbir zaman negatif olmaz: $\theta = 0$ için $2a$ değerinden $\theta = \frac{\pi}{2}$ için $a$ değerine, $\theta = \pi$ için 0 değerine düşer ve sonra yeniden artar. $\cos(-\theta) = \cos\theta$ olduğundan, $(r, \theta)$ adlı nokta eğri üzerindeyse, onun $x$ eksenine göre ayna görüntüsü olan $(r, -\theta)$ adlı nokta da eğri üzerindedir. Yani eğri $x$ eksenine göre simetriktir. Kutupta sivri bir noktası vardır ve Yunanca *kardia* (kalp) sözcüğünün anlattığı gibi bir kalp biçimindedir, @fig:plr-cardioid içinde görüldüğü gibi.
 
-Bu eğriyi @exr:pmc-cardioid alıştırmasında görmüştünüz. Yarıçapı 1 olan bir tekerlek, yarıçapı 1 olan sabit bir tekerleğin çevresinde yuvarlanır ve jantındaki bir $P$ noktası $Q = (1, 0)$ noktasından başlar. Orada, $t$ dönüşünden sonra $P$ noktasının $Q$ noktasına $2(1 - \cos t)$ uzaklıkta ve $t$ doğrultusunda olduğunu göstermiştiniz. Yani kutup $Q$ noktasına taşınırsa $P$ noktasının yolu $r = 2(1 - \cos\theta)$ kutupsal eğrisidir. $1 - \cos\theta = 1 + \cos(\theta - \pi)$ olduğundan @prop:plr-turn önermesi, bunun $r = 2(1 + \cos\theta)$ kardiyoidinin yarım dönüş kadar döndürülmüş hâli olduğunu gösterir.
+Bu eğriyi @exr:pmc-cardioid alıştırmasında görmüştünüz. Yarıçapı 1 olan bir tekerlek, yarıçapı 1 olan sabit bir tekerleğin çevresinde yuvarlanır ve jantındaki bir $P$ noktası $Q = (1, 0)$ noktasından başlar. Orada, $t$ dönüşünden sonra $P$ noktasının $Q$ noktasına $2(1 - \cos t)$ uzaklıkta ve $t$ yönünde olduğunu göstermiştiniz. Yani kutup $Q$ noktasına taşınırsa $P$ noktasının yolu $r = 2(1 - \cos\theta)$ kutupsal eğrisidir. $1 - \cos\theta = 1 + \cos(\theta - \pi)$ olduğundan @prop:plr-turn önermesi, bunun $r = 2(1 + \cos\theta)$ kardioidinin yarım dönüş kadar döndürülmüş hâli olduğunu gösterir.
 
 ::: figure fig:plr-cardioid {fig=s24-plr-cardioid width=0.85}
-(a) $\theta = 0, \frac{\pi}{4}, \frac{\pi}{2}, \dots$ için tablo noktalarıyla $r = 1 + \cos\theta$ kardiyoidi. (b) Sabit tekerleğin çevresinde yuvarlanan yarıçapı 1 olan tekerlek, $Q = (1, 0)$ kutbu etrafında $r = 2(1 - \cos\theta)$ kardiyoidini çizer. $P$ noktası $Q$ noktasına $2(1 - \cos t)$ uzaklıkta ve $t$ doğrultusundadır.
+(a) $\theta = 0, \frac{\pi}{4}, \frac{\pi}{2}, \dots$ için tablo noktalarıyla $r = 1 + \cos\theta$ kardioidi. (b) Sabit tekerleğin çevresinde yuvarlanan yarıçapı 1 olan tekerlek, $Q = (1, 0)$ kutbu etrafında $r = 2(1 - \cos\theta)$ kardioidini çizer. $P$ noktası $Q$ noktasına $2(1 - \cos t)$ uzaklıkta ve $t$ yönündedir.
 :::
 
 ::: check chk:plr-curves

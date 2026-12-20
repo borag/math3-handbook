@@ -40,11 +40,11 @@ example (α : Type u) : Cardinal.{u} := #α
 `α` tipinin kardinali `Cardinal.mk α` ile gösterilir ve `#α` diye yazılır.
 
 ::: proposition prop:stl-cardinal-quotient (Bölüm olarak kardinaller)
-`Type u` içindeki `α` ve `β` tipleri için “`α ≃ β` denkliği vardır” bağıntısı bir denklik bağıntısıdır ve `Cardinal.{u}`, `Type u` evreninin bu bağıntıya göre bölümüdür. Yani ancak ve ancak `α` tipinden `β` tipine bire bir örten bir fonksiyon varsa $\#\alpha = \#\beta$ olur. `Cardinal.{u}` tipi `Type (u + 1)` içinde yaşar.
+`Type u` içindeki `α` ve `β` tipleri için “`α ≃ β` denkliği vardır” bağıntısı bir denklik bağıntısıdır ve `Cardinal.{u}`, `Type u` evreninin bu bağıntıya göre bölümüdür. Yani ancak ve ancak `α` tipinden `β` tipine birebir örten bir fonksiyon varsa $\#\alpha = \#\beta$ olur. `Cardinal.{u}` tipi `Type (u + 1)` içinde yaşar.
 :::
 
 ::: proof
-`α ≃ β` denkliği, tersiyle birlikte verilen bire bir örten bir fonksiyondur. Özdeşlik fonksiyonu bir denkliktir, bir denkliğin tersi de bir denkliktir ve iki denklik bileşke yapılabilir. Böylece bağıntı yansıyan, simetrik ve geçişkendir. Mathlib, `Cardinal.{u}` tipini `Type u` evreninin bu bağıntıya göre bölümü olarak, `#α` ifadesini de `α` tipinin sınıfı olarak tanımlar. İki sınıf, ancak ve ancak tipleri ilişkiliyse eşittir ve iddia budur. Bölüm, `Type u` içindeki bütün tiplerden kurulur, bu yüzden `Type (u + 1)` içinde yaşar.
+`α ≃ β` denkliği, tersiyle birlikte verilen birebir örten bir fonksiyondur. Özdeşlik fonksiyonu bir denkliktir, bir denkliğin tersi de bir denkliktir ve iki denklik bileşke yapılabilir. Böylece bağıntı yansıyan, simetrik ve geçişkendir. Mathlib, `Cardinal.{u}` tipini `Type u` evreninin bu bağıntıya göre bölümü olarak, `#α` ifadesini de `α` tipinin sınıfı olarak tanımlar. İki sınıf, ancak ve ancak tipleri ilişkiliyse eşittir ve iddia budur. Bölüm, `Type u` içindeki bütün tiplerden kurulur, bu yüzden `Type (u + 1)` içinde yaşar.
 :::
 
 ::: lean prop:stl-cardinal-quotient
@@ -83,7 +83,7 @@ example (α β : Type) : Nonempty (α ↪ β) ∨ Nonempty (β ↪ α) := Functi
 example (a b : Cardinal) : a ≤ b ∨ b ≤ a := le_total a b
 ```
 
-Mathlib, `α` tipinden `β` tipine bire bir bir fonksiyon olduğunda $\#\alpha \le \#\beta$ diyerek kardinalleri sıralar. İlk örnek Schröder-Bernstein teoremidir, bu yüzden bu sıralama ters simetriktir. İkincisi kümelerin karşılaştırılabilirliğidir ve bunun için seçim gerekir (@thm:cho-equivalence). Seçimle birlikte, üçüncü örneğin söylediği gibi kardinaller üzerindeki sıralama tamdır.
+Mathlib, `α` tipinden `β` tipine birebir bir fonksiyon olduğunda $\#\alpha \le \#\beta$ diyerek kardinalleri sıralar. İlk örnek Schröder-Bernstein teoremidir, bu yüzden bu sıralama ters simetriktir. İkincisi kümelerin karşılaştırılabilirliğidir ve bunun için seçim gerekir (@thm:cho-equivalence). Seçimle birlikte, üçüncü örneğin söylediği gibi kardinaller üzerindeki sıralama tamdır.
 
 ::: check chk:stl-cardinal
 1. `Cardinal.{2}` hangi evrende yaşar?

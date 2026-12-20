@@ -114,7 +114,7 @@ $\mathbf{q} - \mathbf{p} \ne \mathbf{0}$ olduğu için bu, normal vektörü $\ma
 | 256 | 3.6180312091 | $2.8 \cdot 10^{-6}$ |
 
 2. $A(-\mathbf{u}) = -A\mathbf{u}$ vektörünün normu $A\mathbf{u}$'nunkiyle aynıdır ve $\pi$'den $2\pi$'ye kadar olan açılar, 0'dan $\pi$'ye kadar olan açıların $-\mathbf{u}$ vektörlerini verir.
-3. $g(t) = \lVert A\mathbf{u}(t) \rVert^2$ fonksiyonu $\cos^2 t$, $\sin^2 t$ ve $\sin t \cos t$ terimlerinin bir birleşimidir, bu yüzden pürüzsüzdür ve türevi en iyi $t^*$ açısında 0 olur. Burada $t^* = \arctan\big((1 + \sqrt 5)/2\big) \approx 58.3$ derecedir. $t^*$ yakınında, daha küçük terimler dışında, $g(t) = g(t^*) - c(t - t^*)^2$ olur; tıpkı bir parabolün tepesi gibi. En yakın ızgara açısı $t^*$'a en çok $\pi/(2m)$ uzaklıktadır, bu yüzden hata en çok yaklaşık $c\pi^2/(4m^2)$ olur. Tablo en az bu hızla azalır; tam adımlar, bir ızgara açısının $t^*$'a ne kadar yakın olduğuna bağlıdır.
+3. $g(t) = \lVert A\mathbf{u}(t) \rVert^2$ fonksiyonu $\cos^2 t$, $\sin^2 t$ ve $\sin t \cos t$ terimlerinin bir birleşimidir, bu yüzden pürüzsüzdür ve türevi en iyi $t^*$ açısında 0 olur. Burada $t^* = \arctan\big((1 + \sqrt 5)/2\big) \approx 58.3$ derecedir. $t^*$ yakınında, daha küçük terimler farkıyla, $g(t) = g(t^*) - c(t - t^*)^2$ olur; tıpkı bir parabolün tepesi gibi. En yakın ızgara açısı $t^*$'a en çok $\pi/(2m)$ uzaklıktadır, bu yüzden hata en çok yaklaşık $c\pi^2/(4m^2)$ olur. Tablo en az bu hızla azalır; tam adımlar, bir ızgara açısının $t^*$'a ne kadar yakın olduğuna bağlıdır.
 :::
 
 ::: solution exr:rn-triangle-lean

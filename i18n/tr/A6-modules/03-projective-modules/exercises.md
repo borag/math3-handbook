@@ -119,7 +119,7 @@ $k$ bir cisim, $R = k[x, y]$ olsun ve $\mathfrak{m} = (x, y)$ olsun. Bir $R$-mod
 ::: exercise exr:proj-conjugate {level=3}
 $e, f \in M_n(R)$ idempotent olsun ve $R^n e \cong R^n f$ ile $R^n(1 - e) \cong R^n(1 - f)$ olsun.
 
-1. İki izomorfizmayı birleştirerek bire bir örten bir $\theta: R^n \to R^n$ homomorfizması elde edin ve tersinir bir $g \in M_n(R)$ için $\theta(u) = ug$ olduğunu gösterin.
+1. İki izomorfizmayı birleştirerek birebir örten bir $\theta: R^n \to R^n$ homomorfizması elde edin ve tersinir bir $g \in M_n(R)$ için $\theta(u) = ug$ olduğunu gösterin.
 2. $eg = gf$ olduğunu, yani $f = g^{-1}eg$ olduğunu gösterin.
 3. @prop:proj-trace-rank önermesinin son cümlesini çıkarın.
 :::

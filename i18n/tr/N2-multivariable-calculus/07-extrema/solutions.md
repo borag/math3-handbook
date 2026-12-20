@@ -85,7 +85,7 @@ $E'(c) = 2\sum_{i=1}^{m} (c - y_i)$, $c = \bar y = (y_1 + \dots + y_m)/m$ için 
 :::
 
 ::: solution exr:ext-two-by-two-from-general
-1. Özdeğerler $\det(H - \lambda I) = (a - \lambda)(c - \lambda) - b^2 = \lambda^2 - (a + c)\lambda + (ac - b^2)$ polinomunun kökleridir. Dolayısıyla çarpımları $ac - b^2$, toplamları $a + c$'dir. Spektral teorem (@thm:spectral-real) gereğince gerçeldirler.
+1. Özdeğerler $\det(H - \lambda I) = (a - \lambda)(c - \lambda) - b^2 = \lambda^2 - (a + c)\lambda + (ac - b^2)$ polinomunun kökleridir. Dolayısıyla çarpımları $ac - b^2$, toplamları $a + c$'dir. Spektral teorem (@thm:spectral-real) gereğince gerçektirler.
 2. $D > 0$ ise $ac > b^2 \ge 0$ olur, yani $a$ ve $c$ sıfır değildir ve aynı işaretlidir. O zaman $\lambda_1 \lambda_2 = D > 0$ olduğundan özdeğerler aynı işaretlidir ve toplamları $a + c$, $a$ ile aynı işaretlidir. Yani her iki özdeğer de $a$ ile aynı işaretlidir.
 3. $D > 0$ ve $a > 0$ ise iki özdeğer de pozitiftir, bu yüzden $H$ pozitif tanımlıdır ve @thm:second-derivative-test-rn kesin bir yerel minimum verir. $D > 0$ ve $a < 0$ ise ikisi de negatiftir ve kesin bir yerel maksimum elde ederiz. $D < 0$ ise $\lambda_1 \lambda_2 < 0$ olur, yani özdeğerlerin işaretleri zıttır, $H$ belirsizdir ve ekstremum yoktur.
 :::
@@ -99,7 +99,7 @@ $E'(c) = 2\sum_{i=1}^{m} (c - y_i)$, $c = \bar y = (y_1 + \dots + y_m)/m$ için 
 
 ::: solution exr:ext-descent-quadratic
 1. $A\mathbf{x}^* = \mathbf{b}$ olduğundan $\nabla f(\mathbf{x}) = A\mathbf{x} - \mathbf{b} = A(\mathbf{x} - \mathbf{x}^*)$. Böylece $\mathbf{x}_{k+1} - \mathbf{x}^* = \mathbf{x}_k - \mathbf{x}^* - tA(\mathbf{x}_k - \mathbf{x}^*) = (I - tA)(\mathbf{x}_k - \mathbf{x}^*)$.
-2. $\mathbf{x}_k - \mathbf{x}^*$ ifadesini $A$'nın özvektörlerinden oluşan bir ortonormal tabanda yazın. Her adımda, $\lambda$ özdeğerli bir özvektör doğrultusundaki koordinat $1 - t\lambda$ ile çarpılır. Bütün koordinatlar, ancak ve ancak her özdeğer için $|1 - t\lambda| < 1$ ise her başlangıçtan 0'a yakınsar. $\lambda > 0$ ve $t > 0$ olduğundan $1 - t\lambda < 1$ her zaman sağlanır ve $1 - t\lambda > -1$ koşulu $t < 2/\lambda$ demektir. En güçlü koşul $t < 2/\lambda_{\max}$'dir. $t \ge 2/\lambda_{\max}$ ise, $\mathbf{q}$ bir $\lambda_{\max}$ özvektörü olmak üzere $\mathbf{x}^* + \mathbf{q}$ başlangıcında her adımda $1 - t\lambda_{\max} \le -1$ çarpanı vardır ve hata 0'a yakınsamaz.
+2. $\mathbf{x}_k - \mathbf{x}^*$ ifadesini $A$'nın özvektörlerinden oluşan bir ortonormal tabanda yazın. Her adımda, $\lambda$ özdeğerli bir özvektör yönündeki koordinat $1 - t\lambda$ ile çarpılır. Bütün koordinatlar, ancak ve ancak her özdeğer için $|1 - t\lambda| < 1$ ise her başlangıçtan 0'a yakınsar. $\lambda > 0$ ve $t > 0$ olduğundan $1 - t\lambda < 1$ her zaman sağlanır ve $1 - t\lambda > -1$ koşulu $t < 2/\lambda$ demektir. En güçlü koşul $t < 2/\lambda_{\max}$'dir. $t \ge 2/\lambda_{\max}$ ise, $\mathbf{q}$ bir $\lambda_{\max}$ özvektörü olmak üzere $\mathbf{x}^* + \mathbf{q}$ başlangıcında her adımda $1 - t\lambda_{\max} \le -1$ çarpanı vardır ve hata 0'a yakınsamaz.
 3. Özdeğerler 2 ve 8'dir, bu yüzden yöntem $0 < t < \tfrac14$ için yakınsar. En iyi adım $t = 2/10 = \tfrac15$'tir ve çarpan $(8 - 2)/(8 + 2) = \tfrac35$'tir. Hata, $(3/5)^k \le 10^{-6}$ olduğunda, yani $k \ge 6\ln 10 / \ln(5/3) \approx 27.05$ olduğunda $10^{6}$'ya bölünmüş olur; bu da 28 adımdır.
 :::
 

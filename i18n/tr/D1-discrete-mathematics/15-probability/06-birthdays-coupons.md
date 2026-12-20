@@ -59,7 +59,7 @@ Doğum günü aynı olan kişi çiftlerinin beklenen sayısı $\binom{n}{2} / N$
 :::
 
 ::: proof
-$n$ harfi birbirinden farklı olan kelimeler, $n$ kişiden $N$ güne giden bire bir fonksiyonlardır ve @thm:count-injections gereğince bunlardan $N^{\underline{n}}$ tane vardır. $N^n$'ye bölün. Sınır için her çarpanda $1 - x \le e^{-x}$ eşitsizliğini ve $0 + 1 + \dots + (n - 1) = n(n - 1)/2$ eşitliğini kullanın. Çiftler için $A_{ij}$, $i$ ve $j$ numaralı kişilerin doğum gününün aynı olması olayı olsun. Bu olayın olasılığı $1/N$'dir ve @eq:dp-count-mean böyle $\binom{n}{2}$ terimi toplar.
+$n$ harfi birbirinden farklı olan kelimeler, $n$ kişiden $N$ güne giden birebir fonksiyonlardır ve @thm:count-injections gereğince bunlardan $N^{\underline{n}}$ tane vardır. $N^n$'ye bölün. Sınır için her çarpanda $1 - x \le e^{-x}$ eşitsizliğini ve $0 + 1 + \dots + (n - 1) = n(n - 1)/2$ eşitliğini kullanın. Çiftler için $A_{ij}$, $i$ ve $j$ numaralı kişilerin doğum gününün aynı olması olayı olsun. Bu olayın olasılığı $1/N$'dir ve @eq:dp-count-mean böyle $\binom{n}{2}$ terimi toplar.
 :::
 
 $N = 365$ için ortak bir doğum gününün olasılığı $1 - q_n$, $n = 23$'te $1/2$'yi aşar ve değeri yaklaşık $0.507$ olur. 23 kişide $\binom{23}{2} = 253$ çift vardır ve her çift $1/365$ olasılıkla eşleşir, dolayısıyla ortalama $0.69$ çift eşleşir. @fig:birthday-curve içindeki resim eğrinin tamamını gösteriyor; eğri hızla yükselir: 50 kişide ortak bir doğum günü neredeyse kesindir. Sınır nedenini gösterir. Bir çakışma, $n^2$ sayısı $N$ ile kıyaslanabilir olunca olası hâle gelir, yani $N$ çekilişten sonra değil, yaklaşık $\sqrt{N}$ çekilişten sonra.

@@ -28,13 +28,13 @@ Her $O_i$, $p_i$ olasılıklı $n$ bağımsız denemedeki başarı sayısıdır.
 $$ \mathbb{E}[X^2] = \sum_{i=1}^{k} \frac{n p_i (1 - p_i)}{n p_i} = \sum_{i=1}^{k} (1 - p_i) = k - 1 . $$
 :::
 
-Ortalama $k$ değil $k - 1$'dir, çünkü sayıların toplamı $n$'dir: $k - 1$ tanesi bilinince sonuncusu belli olur. Karl Pearson 1900'de, $n \to \infty$ iken $X^2$'nin dağılımının $k - 1$ serbestlik dereceli ki-kare dağılımına, yani @def:cl-chi-squared tanımındaki $\chi^2(k - 1)$ dağılımına yaklaştığını ispatladı [@pearson1900]. Bunu ispatsız veriyoruz. Her $E_i$ en az 5 olduğunda yaklaşım iyidir. Bu dağılımların yüzde 95 noktaları, yani $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$ olan $c$ sayıları şunlardır:
+Ortalama $k$ değil $k - 1$'dir, çünkü sayıların toplamı $n$'dir: $k - 1$ tanesi bilinince sonuncusu belli olur. Karl Pearson 1900'de, $n \to \infty$ iken $X^2$'nin dağılımının $k - 1$ serbestlik dereceli ki-kare dağılımına, yani @def:cl-chi-squared tanımındaki $\chi^2(k - 1)$ dağılımına yaklaştığını ispatladı [@pearson1900]. Bunu ispatsız veriyoruz. Her $E_i$ en az 5 olduğunda yaklaşım iyidir. Bu dağılımların $\%95$ noktaları, yani $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$ olan $c$ sayıları şunlardır:
 
 | $k - 1$ | 1 | 2 | 3 | 4 | 5 | 9 |
 |---|---:|---:|---:|---:|---:|---:|
 | $c$ | $3.84$ | $5.99$ | $7.81$ | $9.49$ | $11.07$ | $16.92$ |
 
-Test, $X^2 > c$ olduğunda dağılımı $0.05$ düzeyinde reddeder. Doğru bir örnekleyici bu testte, kötü şans yüzünden, çalıştırmaların yüzde 5'inde kalır. Paketin `ChiSquared` fonksiyonu $X^2$'yi hesaplar.
+Test, $X^2 > c$ olduğunda dağılımı $0.05$ düzeyinde reddeder. Doğru bir örnekleyici bu testte, kötü şans yüzünden, çalıştırmaların $\%5$'inde kalır. Paketin `ChiSquared` fonksiyonu $X^2$'yi hesaplar.
 
 ## Ampirik dağılım fonksiyonu
 

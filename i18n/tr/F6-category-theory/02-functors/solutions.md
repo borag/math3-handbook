@@ -17,12 +17,12 @@ reviewed_by: ""
 ::: answer chk:fnt-contravariant
 1. $T$'nin matrisi, satırları $(0, -1)$ ve $(1, 0)$ olan matristir. $T'$'nin dual tabandaki matrisi onun devriğidir, satırları $(0, 1)$ ve $(-1, 0)$'dır. Demek ki $T'$, diğer yönde bir dik açı kadar dönmedir.
 2. $f^{-1}(3\mathbb{Z}) = \{n : 2n \in 3\mathbb{Z}\} = 3\mathbb{Z}$, çünkü $3$, ancak ve ancak $n$'yi bölüyorsa $2n$'yi böler. Doğrudan görüntü $f(3\mathbb{Z}) = 6\mathbb{Z}$'dir.
-3. $h \colon \{0, 1\} \to Y$ dönüşümü $(h(0), h(1))$ ikilisidir, bu yüzden $\operatorname{Hom}(\{0, 1\}, Y)$ ile $Y \times Y$ arasında bire bir örten bir fonksiyon vardır. $h \mapsto g \circ h$ dönüşümü $(y_0, y_1) \mapsto (g(y_0), g(y_1))$ olur.
+3. $h \colon \{0, 1\} \to Y$ dönüşümü $(h(0), h(1))$ ikilisidir, bu yüzden $\operatorname{Hom}(\{0, 1\}, Y)$ ile $Y \times Y$ arasında birebir örten bir fonksiyon vardır. $h \mapsto g \circ h$ dönüşümü $(y_0, y_1) \mapsto (g(y_0), g(y_1))$ olur.
 :::
 
 ::: answer chk:fnt-full-faithful
 1. Sadıktır: altta yatan toplamsal dönüşümü aynı olan iki halka homomorfizması eşittir. Tam değildir: $n \mapsto 2n$, değişmeli gruplar arasında bir $\mathbb{Z} \to \mathbb{Z}$ homomorfizmasıdır ve bir halka homomorfizması değildir, çünkü $1$'i $2$'ye gönderir.
-2. Bir ön sıralamanın kategorisinde iki nesne arasında en çok bir morfizma vardır. En çok bir elemanlı bir kümeden çıkan dönüşüm her zaman bire birdir.
+2. Bir ön sıralamanın kategorisinde iki nesne arasında en çok bir morfizma vardır. En çok bir elemanlı bir kümeden çıkan dönüşüm her zaman birebirdir.
 3. Hayır. $S_3$'ün değişmelileştirmesi $S_3/A_3$'tür. $S_3$'ün birim dönüşümü ile $(1\,2)$ ile eşleme farklı $S_3 \to S_3$ homomorfizmalarıdır ve ikisi de $S_3/A_3$'ün birim dönüşümünü doğurur, çünkü $g$'nin bir eşleniği, komütatör alt grubuna göre $g$'ye denktir.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:fnt-functor-categories
 1. Bir nesne, @chk:fnt-actions içindeki gibi, bir $s$ involüsyonu olan bir $X$ kümesidir. $(X, s)$'den $(Y, t)$'ye bir morfizma, $a \circ s = t \circ a$ olan bir $a \colon X \to Y$ dönüşümüdür.
-2. @thm:fnt-componentwise-iso gereğince, ancak ve ancak $a_0$ ve $a_1$ ikisi de bire bir örten ise.
+2. @thm:fnt-componentwise-iso gereğince, ancak ve ancak $a_0$ ve $a_1$ ikisi de birebir örten ise.
 3. $(H\alpha)_X = H(\alpha_X) \colon HF(X) \to HG(X)$. $f \colon X \to Y$ için $H$'yi $\alpha$'nın karesine uygulayın: $HG(f) \circ H(\alpha_X) = H(G(f) \circ \alpha_X) = H(\alpha_Y \circ F(f)) = H(\alpha_Y) \circ HF(f)$.
 :::
 
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:fnt-forget-faithful
-Altta yatan dönüşümü aynı olan iki homomorfizma eşittir, bu yüzden $U$ sadıktır. Tam değildir: $\mathbb{Z}/2$'nin $0$ ile $1$'i değiştiren dönüşümü bir homomorfizma değildir, çünkü $0$'ı sabit tutmaz. İki farklı grubun altta yatan kümesi aynı olabilir: $\mathbb{Z}/4$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2$ ikisi de $\{0, 1, 2, 3\}$ kümesi üzerine kurulabilir. Yani $U$ nesneler üzerinde bire bir değildir.
+Altta yatan dönüşümü aynı olan iki homomorfizma eşittir, bu yüzden $U$ sadıktır. Tam değildir: $\mathbb{Z}/2$'nin $0$ ile $1$'i değiştiren dönüşümü bir homomorfizma değildir, çünkü $0$'ı sabit tutmaz. İki farklı grubun altta yatan kümesi aynı olabilir: $\mathbb{Z}/4$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2$ ikisi de $\{0, 1, 2, 3\}$ kümesi üzerine kurulabilir. Yani $U$ nesneler üzerinde birebir değildir.
 :::
 
 ::: solution exr:fnt-monotone
@@ -87,7 +87,7 @@ $f \colon X \to Y$ ve $x \in X$ için $\mathcal{P}(f)(\eta_X(x)) = f(\{x\}) = \{
 :::
 
 ::: solution exr:fnt-ab-full
-Değişmeli gruplar arasındaki bir homomorfizma $\mathsf{Ab}$ içinde de $\mathsf{Grp}$ içinde de aynı şeydir, bu yüzden içerme her hom-kümesi üzerinde bire bir örtendir: tam ve sadıktır. Aynı nedenle $\mathsf{CRing} \to \mathsf{Ring}$ de tam ve sadıktır. $\mathsf{Ring} \to \mathsf{Ab}$ unutkan funktörü, @chk:fnt-full-faithful gereğince, sadıktır ve tam değildir.
+Değişmeli gruplar arasındaki bir homomorfizma $\mathsf{Ab}$ içinde de $\mathsf{Grp}$ içinde de aynı şeydir, bu yüzden içerme her hom-kümesi üzerinde birebir örtendir: tam ve sadıktır. Aynı nedenle $\mathsf{CRing} \to \mathsf{Ring}$ de tam ve sadıktır. $\mathsf{Ring} \to \mathsf{Ab}$ unutkan funktörü, @chk:fnt-full-faithful gereğince, sadıktır ve tam değildir.
 :::
 
 ::: solution exr:fnt-count-nats
@@ -143,12 +143,12 @@ $\alpha \circ \beta = \alpha \circ \gamma$ olacak biçimde $\beta, \gamma \colon
 
 ::: solution exr:fnt-character-dual
 1. Bir $\varphi \colon A \to B$ homomorfizması $\widehat{\varphi} \colon \widehat{B} \to \widehat{A}$, $\chi \mapsto \chi \circ \varphi$ dönüşümünü verir. Bu, noktasal toplam için bir homomorfizmadır, $\widehat{1_A}$ birim dönüşümdür ve dual uzaydaki gibi $\widehat{\psi \circ \varphi} = \widehat{\varphi} \circ \widehat{\psi}$'dir. $\widehat{A}$ grubu sonludur: bir karakter, sonlu bir üreteç kümesi üzerindeki değerleriyle belirlenir ve her değer sonlu $\frac{1}{|A|}\mathbb{Z}/\mathbb{Z}$ grubunda yer alır.
-2. $\kappa_A(a)(\chi) = \chi(a)$ yazın. Her $\kappa_A$ bir homomorfizmadır. $\varphi \colon A \to B$ için çift şapka $\Phi$'yi $\Phi \circ \widehat{\varphi}$'ye gönderir ve $\kappa_A(a) \circ \widehat{\varphi}$, $\chi$'yi $\chi(\varphi(a)) = \kappa_B(\varphi(a))(\chi)$'ye gönderir. Bu doğallıktır. $A = \mathbb{Z}/n$ için bir karakter $\chi(1)$ ile belirlenir ve bu, $\frac{1}{n}\mathbb{Z}/\mathbb{Z}$'nin herhangi bir elemanı olabilir, bu yüzden $\widehat{A} \cong \mathbb{Z}/n$'dir. A3, Bölüm 8 gereğince sonlu bir değişmeli grup devirli grupların çarpımıdır ve sonlu bir çarpımın şapkası şapkaların çarpımıdır. Yani $|\widehat{A}| = |A|$ ve $|\widehat{\widehat{A}}| = |A|$'dır. $a \neq 0$ ise, $a$'nın sıfırdan farklı koordinatı olan devirli bir çarpanın bir karakteri $\chi(a) \neq 0$ olan $\chi$'yi verir. Yani $\kappa_A$ bire birdir, dolayısıyla bire bir örtendir.
+2. $\kappa_A(a)(\chi) = \chi(a)$ yazın. Her $\kappa_A$ bir homomorfizmadır. $\varphi \colon A \to B$ için çift şapka $\Phi$'yi $\Phi \circ \widehat{\varphi}$'ye gönderir ve $\kappa_A(a) \circ \widehat{\varphi}$, $\chi$'yi $\chi(\varphi(a)) = \kappa_B(\varphi(a))(\chi)$'ye gönderir. Bu doğallıktır. $A = \mathbb{Z}/n$ için bir karakter $\chi(1)$ ile belirlenir ve bu, $\frac{1}{n}\mathbb{Z}/\mathbb{Z}$'nin herhangi bir elemanı olabilir, bu yüzden $\widehat{A} \cong \mathbb{Z}/n$'dir. A3, Bölüm 8 gereğince sonlu bir değişmeli grup devirli grupların çarpımıdır ve sonlu bir çarpımın şapkası şapkaların çarpımıdır. Yani $|\widehat{A}| = |A|$ ve $|\widehat{\widehat{A}}| = |A|$'dır. $a \neq 0$ ise, $a$'nın sıfırdan farklı koordinatı olan devirli bir çarpanın bir karakteri $\chi(a) \neq 0$ olan $\chi$'yi verir. Yani $\kappa_A$ birebirdir, dolayısıyla birebir örtendir.
 3. Her $\varphi$ izomorfizması için $\widehat{\varphi} \circ \theta_B \circ \varphi = \theta_A$ olan $\theta_A \colon A \to \widehat{A}$ izomorfizmaları olsun. $A = B = \mathbb{Z}/5$ ve $\varphi(x) = 2x$ alın. O zaman $\widehat{\varphi}(\chi) = 2\chi$ olur ve $\theta_A(x) = 2\,\theta_A(2x) = 4\,\theta_A(x)$'tir. Yani $3\,\theta_A(x) = 0$'dır. $\widehat{\mathbb{Z}/5}$'in her elemanının mertebesi $1$ ya da $5$'tir, bu yüzden $\theta_A(x) = 0$ olur, bu bir çelişkidir.
 :::
 
 ::: solution exr:fnt-center-category
 1. Birim dönüşüm merkezdedir ve merkezin iki elemanının dikey bileşkesi de merkezdedir, bu yüzden merkez bir monoiddir. $\alpha$ ve $\beta$ merkezde olsun ve $1_{\mathcal{C}}$'nin birim dönüşümünü $1$ ile yazın. @def:fnt-horizontal içindeki bileşenler $\alpha \ast 1 = \alpha = 1 \ast \alpha$ verir. Şimdi @thm:fnt-interchange içindeki bütün funktörleri $1_{\mathcal{C}}$'ye eşit alın. O zaman $\alpha \circ \beta = (\alpha \circ 1) \ast (1 \circ \beta) = (\alpha \ast 1) \circ (1 \ast \beta) = \alpha \ast \beta$ olur ve aynı biçimde $\beta \circ \alpha = (1 \circ \alpha) \ast (\beta \circ 1) = (1 \ast \beta) \circ (\alpha \ast 1) = \alpha \ast \beta$'dır. Yani $\alpha \circ \beta = \beta \circ \alpha$'dır.
 2. $\mathsf{B}G$'nin birim dönüşümünden kendisine bir doğal dönüşüm, @ex:fnt-horizontal gereğince, her $g \in G$ için $g c = c g$ olan tek bir $c$ elemanıdır. Bunlar $G$'nin merkezinin elemanlarıdır ve bileşke çarpımdır.
-3. $r \in R$ için $r$ ile çarpma, $R$ değişmeli olduğu için her modülde $R$-doğrusaldır ve her $R$-doğrusal dönüşümle sıra değiştirir. Yani merkezdedir. Tersine, $\alpha$ merkezde olsun ve $r = \alpha_R(1)$ alın. $m \in M$ için $h_m \colon R \to M$, $s \mapsto sm$ dönüşümü $R$-doğrusaldır ve doğallık $\alpha_M(m) = h_m(\alpha_R(1)) = rm$ verir. Farklı $r$ değerleri $R$ üzerinde farklı dönüşümler verir. Yani merkez ile $R$ arasında bire bir örten bir fonksiyon vardır.
+3. $r \in R$ için $r$ ile çarpma, $R$ değişmeli olduğu için her modülde $R$-doğrusaldır ve her $R$-doğrusal dönüşümle sıra değiştirir. Yani merkezdedir. Tersine, $\alpha$ merkezde olsun ve $r = \alpha_R(1)$ alın. $m \in M$ için $h_m \colon R \to M$, $s \mapsto sm$ dönüşümü $R$-doğrusaldır ve doğallık $\alpha_M(m) = h_m(\alpha_R(1)) = rm$ verir. Farklı $r$ değerleri $R$ üzerinde farklı dönüşümler verir. Yani merkez ile $R$ arasında birebir örten bir fonksiyon vardır.
 :::

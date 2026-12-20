@@ -44,7 +44,7 @@ Halley kuyruklu yıldızı için $a = 17.8$ astronomik birim (au) ve $e = 0.967$
 Halley kuyruklu yıldızının yörüngesi ölçekli çizilmiştir. Güneş $S$ bir odaktadır. Çemberler Dünya, Jüpiter, Satürn ve Neptün'ün neredeyse yuvarlak yörüngeleridir (yarıçaplar 1, 5.2, 9.5 ve 30.1 au). Kuyruklu yıldız Dünya'dan daha yakına gelir ve Neptün'ün ötesine gider.
 :::
 
-Edmond Halley, Newton'ın kuramını kullanarak 1531, 1607 ve 1682 kuyruklu yıldızlarının aynı elips üzerindeki tek bir cisim olduğunu gösterdi ve dönüşünü önceden bildirdi. Cisim, onun ölümünden sonra, 1758'de söylediği gibi geri geldi.
+Edmond Halley, Newton'ın teorisini kullanarak 1531, 1607 ve 1682 kuyruklu yıldızlarının aynı elips üzerindeki tek bir cisim olduğunu gösterdi ve dönüşünü önceden bildirdi. Cisim, onun ölümünden sonra, 1758'de söylediği gibi geri geldi.
 
 2017'de Hawaii'deki bir teleskop, bugün 'Oumuamua denen bir cisim buldu. Bu cisim Güneş'in yanından $e \approx 1.2$ olan bir hiperbol üzerinde geçti. Hiperbol üzerindeki bir cisim Güneş'in yanından bir kez geçer ve sonsuza kadar uzaklaşır. 'Oumuamua, Güneş sisteminin dışından geldiği bilinen ilk cisimdi.
 

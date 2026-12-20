@@ -89,7 +89,7 @@ Bu, bütün $n$ boyutları hakkındaki bir soruyu, sabit tensörlerin rankı hak
 $\omega$ için üst sınırlar, yayın yılına göre; 1969'da Strassen'in $\log_2 7 \approx 2.807$ değerinden 2024'teki $2.371552$ değerine kadar. Her nokta yayımlanmış bir sınırdır ve basamaklı çizgi her yıl bilinen en iyi sınırdır. 2'deki alt kenar alt sınırdır ve 3'teki kesikli çizgi okul yöntemidir. Makalelerin listesi, şeklin betiğinin yanındaki veri dosyasındadır.
 :::
 
-Bu sınırların içinde gizlenen sabitler o kadar büyüktür ki yöntemler yalnızca herhangi bir bilgisayarın tutabileceğinden çok daha büyük matrislerde kazanç sağlardı. Strassen yöntemi bir istisnadır ve doğruluk bakımından bir bedeli vardır. Yuvarlama hataları yalnızca $\|A\|\,\|B\|$ cinsinden sınırlıdır, bu yüzden $AB$'nin küçük bir elemanı bütün rakamlarını kaybedebilir [@higham2002, Bölüm 23]. Bölüm 14 kayan noktalı sayıların hatalarına geri döner.
+Bu sınırların içinde gizlenen sabitler o kadar büyüktür ki yöntemler yalnızca herhangi bir bilgisayarın tutabileceğinden çok daha büyük matrislerde kazanç sağlardı. Strassen yöntemi bir istisnadır ve doğruluk bakımından bir bedeli vardır. Yuvarlama hataları yalnızca $\|A\|\,\|B\|$ cinsinden sınırlıdır, bu yüzden $AB$'nin küçük bir elemanı bütün basamaklarını kaybedebilir [@higham2002, Bölüm 23]. Bölüm 14 kayan noktalı sayıların hatalarına geri döner.
 
 ::: check chk:tp-rank
 1. $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$ ve $B = \begin{bmatrix} 5 & 6 \\ 7 & 8 \end{bmatrix}$ için $AB$'yi @prop:tp-strassen önermesindeki yedi çarpımla hesaplayın.

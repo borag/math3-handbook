@@ -24,7 +24,7 @@ Bölüm 8, bir değişkeni diğerine koşullar. $X = x$ verildiğinde $Y$'nin ko
 
 ## Başka kitaplar
 
-William Feller (1968), kesikli değişkenlerin ortak dağılımlarını, toplamları ve kovaryansı birçok örnekle ele alır [@feller1968]. Geoffrey Grimmett ve David Stirzaker (2020), ortak yoğunlukları, değişken değiştirmeyi ve iki değişkenli normal dağılımı kapsar [@grimmett2020]. Joseph Blitzstein ve Jessica Hwang (2019), ortak dağılımları ve çok değişkenli normal dağılımı hikâyelerle açıklar [@blitzstein2019]. Patrick Billingsley (1995), çarpım ölçülerini ve bağımsızlığı ölçü kuramından kurar [@billingsley1995].
+William Feller (1968), kesikli değişkenlerin ortak dağılımlarını, toplamları ve kovaryansı birçok örnekle ele alır [@feller1968]. Geoffrey Grimmett ve David Stirzaker (2020), ortak yoğunlukları, değişken değiştirmeyi ve iki değişkenli normal dağılımı kapsar [@grimmett2020]. Joseph Blitzstein ve Jessica Hwang (2019), ortak dağılımları ve çok değişkenli normal dağılımı hikâyelerle açıklar [@blitzstein2019]. Patrick Billingsley (1995), çarpım ölçülerini ve bağımsızlığı ölçü teorisinden kurar [@billingsley1995].
 
 ## Lean
 

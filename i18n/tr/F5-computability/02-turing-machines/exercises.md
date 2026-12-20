@@ -44,7 +44,7 @@ $M$ bir makine, $w$ uzunluğu $n$ olan bir kelime olsun. $M$'nin $w$ üzerindeki
 :::
 
 ::: exercise exr:turm-regm-input {level=2}
-@thm:turm-regm-simulates teoremindeki gibi $d = 2$ alın; $\sqcup$ için $0$ rakamını, $1$ için $1$ rakamını kullanın.
+@thm:turm-regm-simulates teoremindeki gibi $d = 2$ alın; $\sqcup$ için $0$ basamağını, $1$ için $1$ basamağını kullanın.
 
 1. Add makinesinin $2, 1$ girdisi, yani $11 \sqcup 1$ kelimesi üzerindeki başlangıcı için $L$ ve $R$ değerlerini hesaplayın.
 2. Add makinesinin ilk üç adımını $L$ ve $R$ üzerinde @eq:turm-move-numbers eşitlikleriyle uygulayın ve her ikiliyi @fig:turm-trace içindeki resimdeki şeritle kontrol edin.
@@ -83,7 +83,7 @@ Turing'in makalesinin [@turing1937] 1'den 3'e kadar olan kısımlarını okuyun.
 
 1. Turing'in ilk makinesi boş şeride $0 \sqcup 1 \sqcup 0 \sqcup 1 \cdots$ yazar ve hiç durmaz. Tablosunu @def:turm-machine biçiminde yazın ve uzay-zaman diyagramının ilk satırlarını çizin.
 2. Turing simgeleri yalnızca bir hücre atlayarak, yani “F-karelerine” yazar ve aradaki hücreleri işaretler için kullanır. Neden? Bu bölümdeki hangi makine işaretleri aynı biçimde kullanır?
-3. Turing, sonsuz sayıda $0$ ve $1$ yazan makineye dairesiz der. İkili rakamlarını dairesiz bir makine yazıyorsa gerçek sayıyı hesaplanabilir sayar. Bu bölümde bir makine durarak bir değer hesaplar. $1^n$ girdisinden $n$. rakamı hesaplayan bu bölümdeki bir makineyi Turing anlamında dairesiz bir makineye nasıl çevireceğinizi ve tersini gösterin. Turing'in yazdığı bir rakamı bir daha silmediğini kullanın.
+3. Turing, sonsuz sayıda $0$ ve $1$ yazan makineye dairesiz der. İkili basamaklarını dairesiz bir makine yazıyorsa gerçek sayıyı hesaplanabilir sayar. Bu bölümde bir makine durarak bir değer hesaplar. $1^n$ girdisinden $n$. basamağı hesaplayan bu bölümdeki bir makineyi Turing anlamında dairesiz bir makineye nasıl çevireceğinizi ve tersini gösterin. Turing'in yazdığı bir basamağı bir daha silmediğini kullanın.
 :::
 
 ::: exercise exr:turm-minsky1961 {level=4 source=minsky1961}

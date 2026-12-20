@@ -21,7 +21,7 @@ Rank dizisi $6, 3, 1, 0$'dır. @prop:jor-dot-rows gereğince nokta diyagramını
 :::
 
 ::: answer chk:jor-existence
-$J_2(1) \oplus J_1(1) \oplus J_1(-2) \oplus J_1(-2)$. Bu, blokların sırası dışında tektir. $\lambda = 1$ için boyutların toplamı $3$ ve en büyüğü $2$'dir, yani boyutlar $2, 1$'dir. $\lambda = -2$ için boyutların toplamı $2$ ve en büyüğü $1$'dir, yani boyutlar $1, 1$'dir.
+$J_2(1) \oplus J_1(1) \oplus J_1(-2) \oplus J_1(-2)$. Bu, blokların sırası farkıyla tektir. $\lambda = 1$ için boyutların toplamı $3$ ve en büyüğü $2$'dir, yani boyutlar $2, 1$'dir. $\lambda = -2$ için boyutların toplamı $2$ ve en büyüğü $1$'dir, yani boyutlar $1, 1$'dir.
 :::
 
 ::: answer chk:jor-uniqueness

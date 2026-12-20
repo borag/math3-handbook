@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:cplt-baire
 1. Evet. Bu bir Hausdorff uzayıdır ve her $\alpha$ noktası kompakt açık $[0, \alpha]$ kümesinde yer alır, bu yüzden yerel kompakttır ve @thm:cplt-baire-lch uygulanır. Metriklenebilir değildir, bu yüzden @cor:cplt-baire uygulanmaz.
 2. $V_{n + 1}$ seçiminde: $V_n \cap U_{n + 1}$ kümesi açık olmalıdır ki kapanışı kendi içinde kalan bir açık küme içerebilsin.
-3. $\mathbb{R}$ içindeki $\{ 0 \} \cup \{ 1/n : n \ge 1 \}$ kümesi. Her $1/n$ noktası izole noktadır, $0$ ise değildir.
+3. $\mathbb{R}$ içindeki $\{ 0 \} \cup \{ 1/n : n \ge 1 \}$ kümesi. Her $1/n$ noktası yalıtılmış noktadır, $0$ ise değildir.
 :::
 
 ::: answer chk:cplt-uniform
@@ -44,7 +44,7 @@ reviewed_by: ""
 1. $[0, 1) = \bigcap_n (-1/n, 1)$ bir $G_\delta$ kümesidir, bu yüzden @thm:cplt-alexandrov gereğince tam metriklenebilirdir.
 2. $\mathbb{Z}$ kapalıdır, dolayısıyla bir $G_\delta$ kümesidir ve tamdır.
 3. Kümenin $K = \{ 0 \} \cup \{ 1/n \}$ kapanışı kapalıdır ve küme, $K \cap (\mathbb{R} \setminus \{ 0 \})$ kümesidir, yani bir $G_\delta$ kümesi ile bir açık kümenin kesişimidir. Dolayısıyla bir $G_\delta$ kümesidir. Topolojisi ayrıktır ve ayrık metrik tamdır.
-4. Küme sayılabilirdir ve hiçbir noktası izole değildir. Tam $[0, 1]$ uzayında @prop:baire-rationals ispatı onun bir $G_\delta$ kümesi olmadığını gösterir, sonra @thm:cplt-gdelta-converse onun tam metriklenebilir olmadığını gösterir.
+4. Küme sayılabilirdir ve hiçbir noktası yalıtılmış değildir. Tam $[0, 1]$ uzayında @prop:baire-rationals ispatı onun bir $G_\delta$ kümesi olmadığını gösterir, sonra @thm:cplt-gdelta-converse onun tam metriklenebilir olmadığını gösterir.
 :::
 
 ::: solution exr:cplt-sqrt2
@@ -62,7 +62,7 @@ $n \ge 1$ için iki nokta da en çok $1/2$'dir, bu yüzden $\rho(2^{-n}, 2^{-n -
 :::
 
 ::: solution exr:cplt-closed-polish
-Tam bir metrik uzayın kapalı alt kümesi tamdır ve açık alt kümesi @thm:cplt-open-subset gereğince tam metriklenebilirdir. Ayrılabilir bir metrik uzayın alt uzayı ayrılabilirdir, çünkü uzay ikinci sayılabilirdir (@prop:metz-necessary). $X = \{ x_1, x_2, \dots \}$ sayılabilir, boş olmayan ve izole noktası olmayan bir küme olsun. $X \setminus \{ x_n \}$ kümeleri açık ve yoğundur, kesişimleri boştur ve bu @cor:cplt-baire ile çelişir.
+Tam bir metrik uzayın kapalı alt kümesi tamdır ve açık alt kümesi @thm:cplt-open-subset gereğince tam metriklenebilirdir. Ayrılabilir bir metrik uzayın alt uzayı ayrılabilirdir, çünkü uzay ikinci sayılabilirdir (@prop:metz-necessary). $X = \{ x_1, x_2, \dots \}$ sayılabilir, boş olmayan ve yalıtılmış noktası olmayan bir küme olsun. $X \setminus \{ x_n \}$ kümeleri açık ve yoğundur, kesişimleri boştur ve bu @cor:cplt-baire ile çelişir.
 :::
 
 ::: solution exr:cplt-product-polish
@@ -117,11 +117,11 @@ Son iki satır şunu yazdırır:
 :::
 
 ::: solution exr:cplt-irrationals-nn
-$k \in \mathbb{Z}$ için $\mathbb{P} \cap (k, k + 1)$ kümeleri $\mathbb{P}$ içinde açıktır ve onu örter. Her birinde $\lfloor x \rfloor = k$ sabittir, bu yüzden $x \mapsto (\lfloor x \rfloor, x - \lfloor x \rfloor)$ süreklidir. Tersi $(k, t) \mapsto k + t$ süreklidir. Dolayısıyla @thm:cplt-nn-irrationals gereğince $\mathbb{P} \cong \mathbb{Z} \times (\mathbb{P} \cap (0, 1)) \cong \mathbb{Z} \times \mathcal{N}$ olur. Bire bir örten bir $\mathbb{Z} \to \mathbb{N}$ dönüşümü ayrık uzayların bir homeomorfizmasıdır ve $(k, x) \mapsto (k, x_0, x_1, \dots)$ bir $\mathbb{N} \times \mathcal{N} \to \mathcal{N}$ homeomorfizmasıdır: $\{ k \} \times N_s$ temel kümelerini $N_{k s}$ silindirlerine götürür.
+$k \in \mathbb{Z}$ için $\mathbb{P} \cap (k, k + 1)$ kümeleri $\mathbb{P}$ içinde açıktır ve onu örter. Her birinde $\lfloor x \rfloor = k$ sabittir, bu yüzden $x \mapsto (\lfloor x \rfloor, x - \lfloor x \rfloor)$ süreklidir. Tersi $(k, t) \mapsto k + t$ süreklidir. Dolayısıyla @thm:cplt-nn-irrationals gereğince $\mathbb{P} \cong \mathbb{Z} \times (\mathbb{P} \cap (0, 1)) \cong \mathbb{Z} \times \mathcal{N}$ olur. Birebir örten bir $\mathbb{Z} \to \mathbb{N}$ dönüşümü ayrık uzayların bir homeomorfizmasıdır ve $(k, x) \mapsto (k, x_0, x_1, \dots)$ bir $\mathbb{N} \times \mathcal{N} \to \mathcal{N}$ homeomorfizmasıdır: $\{ k \} \times N_s$ temel kümelerini $N_{k s}$ silindirlerine götürür.
 :::
 
 ::: solution exr:cplt-cantor-nn
-Her $N$ için, bir $n \ge N$ için $y_n = 1$ olan $y \in C$ noktalarının kümesi silindirlerin birleşimidir, dolayısıyla açıktır ve $C_\infty$ bu kümelerin kesişimidir. Dönüşüme $\psi$ diyelim. Her $y \in C_\infty$ tek bir biçimde $0^{k} 1$ bloklarına ayrılır, bu yüzden $\psi$, $C_\infty$ üzerine bire bir örtendir. $x$'in ilk $k + 1$ terimi, $\psi(x)$'in ilk $x_0 + \dots + x_k + k + 1$ terimini belirler. Dolayısıyla $\psi$ süreklidir. Tersine, $\psi^{-1}(y)$'nin ilk $k + 1$ terimi yalnızca $y$'nin $(k + 1)$'inci $1$ terimine kadarki kısmına bağlıdır. Bu kısımda $y$ ile uyuşan her $z \in C_\infty$ aynı ilk $k + 1$ bloğa sahiptir. Dolayısıyla $\psi^{-1}$ süreklidir.
+Her $N$ için, bir $n \ge N$ için $y_n = 1$ olan $y \in C$ noktalarının kümesi silindirlerin birleşimidir, dolayısıyla açıktır ve $C_\infty$ bu kümelerin kesişimidir. Dönüşüme $\psi$ diyelim. Her $y \in C_\infty$ tek bir biçimde $0^{k} 1$ bloklarına ayrılır, bu yüzden $\psi$, $C_\infty$ üzerine birebir örtendir. $x$'in ilk $k + 1$ terimi, $\psi(x)$'in ilk $x_0 + \dots + x_k + k + 1$ terimini belirler. Dolayısıyla $\psi$ süreklidir. Tersine, $\psi^{-1}(y)$'nin ilk $k + 1$ terimi yalnızca $y$'nin $(k + 1)$'inci $1$ terimine kadarki kısmına bağlıdır. Bu kısımda $y$ ile uyuşan her $z \in C_\infty$ aynı ilk $k + 1$ bloğa sahiptir. Dolayısıyla $\psi^{-1}$ süreklidir.
 :::
 
 ::: solution exr:cplt-alexandroff-paper

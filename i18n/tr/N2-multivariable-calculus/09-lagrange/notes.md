@@ -14,7 +14,7 @@ Yöntem, koşulları kesinleştirilmeden önce yüz yıldan uzun süre kullanıl
 
 ## Buradan nereye
 
-Bölüm 10 çok değişkenli integral kuramını başlatır; Bölüm 11 ise bu bölümle aynı fikir çevresinden gelen Jacobi determinantına ihtiyaç duyar. Geometri ciltleri, gradyanları bağımsız olan $\{\mathbf{g} = \mathbf{c}\}$ kümesini bir manifold olarak tanımlar ve @thm:lagrange-several-constraints teoremindeki koşul, $df$'nin bu manifoldun teğet uzayı üzerinde sıfır olduğunu söyler. Varyasyonlar hesabı, verilen uzunlukta olup en büyük alanı çevreleyen eğri gibi problemler için sayı olmayan, fonksiyon olan çarpanlar kullanır. C4 Optimizasyon cildi Karush, Kuhn ve Tucker koşullarını ispatlar, çarpanların ikinci bir problemin bilinmeyenlerine dönüştüğü dualiteyi inceler ve bu bölümdeki denklemleri algoritmalara çevirir.
+Bölüm 10 çok değişkenli integral teorisini başlatır; Bölüm 11 ise bu bölümle aynı fikir çevresinden gelen Jacobi determinantına ihtiyaç duyar. Geometri ciltleri, gradyanları bağımsız olan $\{\mathbf{g} = \mathbf{c}\}$ kümesini bir manifold olarak tanımlar ve @thm:lagrange-several-constraints teoremindeki koşul, $df$'nin bu manifoldun teğet uzayı üzerinde sıfır olduğunu söyler. Varyasyonlar hesabı, verilen uzunlukta olup en büyük alanı çevreleyen eğri gibi problemler için sayı olmayan, fonksiyon olan çarpanlar kullanır. C4 Optimizasyon cildi Karush, Kuhn ve Tucker koşullarını ispatlar, çarpanların ikinci bir problemin bilinmeyenlerine dönüştüğü dualiteyi inceler ve bu bölümdeki denklemleri algoritmalara çevirir.
 
 ## Başka kitaplar
 

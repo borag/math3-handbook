@@ -29,7 +29,7 @@ Bu sayı aynı zamanda $x_1 + x_2 + \dots + x_k = n$ denkleminin $x_1, \dots, x_
 :::
 
 ::: proof
-Bir paylaşım, toplamı $n$ olan $x_j \ge 0$ doğal sayılarının $(x_1, \dots, x_k)$ listesidir. Burada $x_j$, $j$ numaralı kişinin nesne sayısıdır. Yani teoremdeki iki sayım aynı sayımdır. Her paylaşımı, $x_1$ yıldız, bir çubuk, $x_2$ yıldız, bir çubuk, diye devam eden ve sonda $x_k$ yıldız bulunan sırayla eşleştirin. Sırada $n$ yıldız ve $k - 1$ çubuk vardır. Tersine, $n$ yıldız ve $k - 1$ çubuktan oluşan her sıra bir paylaşım verir: birinci çubuktan önceki, çubukların arasındaki ve son çubuktan sonraki yıldızları sayın. Demek ki eşleştirme bire birdir. Bir sırada $n + k - 1$ yer vardır ve sıra, $k - 1$ çubuğun yerleriyle belirlenir. @thm:cmb-formula gereğince $\binom{n + k - 1}{k - 1}$ sıra vardır.
+Bir paylaşım, toplamı $n$ olan $x_j \ge 0$ doğal sayılarının $(x_1, \dots, x_k)$ listesidir. Burada $x_j$, $j$ numaralı kişinin nesne sayısıdır. Yani teoremdeki iki sayım aynı sayımdır. Her paylaşımı, $x_1$ yıldız, bir çubuk, $x_2$ yıldız, bir çubuk, diye devam eden ve sonda $x_k$ yıldız bulunan sırayla eşleştirin. Sırada $n$ yıldız ve $k - 1$ çubuk vardır. Tersine, $n$ yıldız ve $k - 1$ çubuktan oluşan her sıra bir paylaşım verir: birinci çubuktan önceki, çubukların arasındaki ve son çubuktan sonraki yıldızları sayın. Demek ki eşleştirme birebirdir. Bir sırada $n + k - 1$ yer vardır ve sıra, $k - 1$ çubuğun yerleriyle belirlenir. @thm:cmb-formula gereğince $\binom{n + k - 1}{k - 1}$ sıra vardır.
 :::
 
 ## Herkes en az bir tane alır

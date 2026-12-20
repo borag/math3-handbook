@@ -12,14 +12,14 @@ N3'te kompakt bir metrik uzayı örtülerle tanımlamıştık: açık kümelerde
 Üstte: $[0, 1]$ aralığının aralıklardan oluşan bir açık örtüsü ve vurgu renginde sonlu bir alt örtüsü. Altta: $(0, 1]$ aralığının $(1/n, 2]$ aralıklarından oluşan örtüsü. Bu örtünün her sonlu parçası $0$'a yakın noktaları kaçırır.
 :::
 
-Bir metrik uzayda kompaktlığın birçok biçimi vardır: örtülerle, dizilerle, tümüyle sınırlılık ve tamlıkla. Bir topolojik uzayda bu biçimler birbirinden ayrılır ve en iyi taşınan biçim örtü biçimidir. Örtü biçimi, metrik uzayların sahip olduğu ama genel uzayların sahip olmak zorunda olmadığı bir ayırma özelliğiyle birlikte çalışır: iki nokta ayrık açık kümeler içinde yer alır. Bu bölüm ikisini birlikte inceler. Böyle bir uzayın kompakt kümeleri kapalıdır, kompakt bir uzaydan başlayan sürekli bire bir örten dönüşümler çoğu zaman homeomorfizmadır ve kompakt uzayların sonlu çarpımları kompakttır. Sonra kompaktlığın diğer biçimlerini, ana örnek olarak sayılabilir ordinallerle karşılaştırırız. Sonunda bir uzaya bir nokta ekleyerek onu kompakt yaparız ve kompakt kümeleri kompakt kümelere geri çeken dönüşümleri inceleriz.
+Bir metrik uzayda kompaktlığın birçok biçimi vardır: örtülerle, dizilerle, tümüyle sınırlılık ve tamlıkla. Bir topolojik uzayda bu biçimler birbirinden ayrılır ve en iyi taşınan biçim örtü biçimidir. Örtü biçimi, metrik uzayların sahip olduğu ama genel uzayların sahip olmak zorunda olmadığı bir ayırma özelliğiyle birlikte çalışır: iki nokta ayrık açık kümeler içinde yer alır. Bu bölüm ikisini birlikte inceler. Böyle bir uzayın kompakt kümeleri kapalıdır, kompakt bir uzaydan başlayan sürekli birebir örten dönüşümler çoğu zaman homeomorfizmadır ve kompakt uzayların sonlu çarpımları kompakttır. Sonra kompaktlığın diğer biçimlerini, ana örnek olarak sayılabilir ordinallerle karşılaştırırız. Sonunda bir uzaya bir nokta ekleyerek onu kompakt yaparız ve kompakt kümeleri kompakt kümelere geri çeken dönüşümleri inceleriz.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir uzayın kompakt olduğunu örtülerle ya da sonlu kesişim özelliğine sahip kapalı kümelerle ispatlamak;
-- Hausdorff uzaylarındaki kompakt kümelere ilişkin şu bilgileri kullanmak: bu kümeler kapalıdır, sürekli görüntüleri kompakttır ve kompakt bir uzaydan bir Hausdorff uzayına giden sürekli bire bir örten dönüşüm bir homeomorfizmadır;
+- Hausdorff uzaylarındaki kompakt kümelere ilişkin şu bilgileri kullanmak: bu kümeler kapalıdır, sürekli görüntüleri kompakttır ve kompakt bir uzaydan bir Hausdorff uzayına giden sürekli birebir örten dönüşüm bir homeomorfizmadır;
 - kompakt uzayların sonlu çarpımının kompakt olduğunu tüp lemmasıyla ispatlamak;
 - kompaktlığı yığılma noktası kompaktlıktan, sayılabilir kompaktlıktan ve dizisel kompaktlıktan ayırt etmek ve her fark için bir örnek vermek;
 - yerel kompakt bir Hausdorff uzayının tek nokta kompaktlaştırmasını kurmak ve $\mathbb{R}^n$ için bunun bir küre olduğunu görmek;

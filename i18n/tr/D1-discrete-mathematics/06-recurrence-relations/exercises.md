@@ -43,7 +43,7 @@ Hanoi kulelerinin disklerini en küçükten en büyüğe doğru $1, \dots, n$ di
 $d_n$, @fig:rec-dominoes içindeki gibi $2 \times n$ hücreli bir şeridin dominolarla döşemelerinin sayısı ve $d_0 = 1$ olsun.
 
 1. $n \ge 2$ için $d_n = d_{n-1} + d_{n-2}$ olduğunu gösterin ve $d_n = F_{n+1}$ sonucunu çıkarın. (İlk sütunun hücrelerine bakın.)
-2. $2 \times n$ şeridinin dominolarla döşemeleri ile @prop:rec-square-domino içindeki $1 \times n$ şeridinin karelerle ve dominolarla döşemeleri arasında bire bir eşleme bulun.
+2. $2 \times n$ şeridinin dominolarla döşemeleri ile @prop:rec-square-domino içindeki $1 \times n$ şeridinin karelerle ve dominolarla döşemeleri arasında birebir eşleme bulun.
 :::
 
 ::: exercise exr:rec-no-adjacent-ones {level=2}
@@ -130,7 +130,7 @@ $m \ge 2$ olsun. Bu alıştırma, D. D. Wall'ın 1960'ta yaptığı gibi [@wall1
 
 1. $n \ge 0$ için $(F_n \bmod m, F_{n+1} \bmod m)$ ikililerinin en çok $m^2$ değer aldığını, dolayısıyla bunlardan ikisinin eşit olduğunu gösterin. Kuralı tersten, $F_{n-1} = F_{n+1} - F_n$ biçiminde kullanarak $(F_n \bmod m)$ dizisinin en baştan periyodik olduğunu gösterin: her $n$ için $F_{n+p} \equiv F_n \pmod m$ olan bir $p \ge 1$ vardır. Böyle en küçük $p$'ye $\pi(m)$ deyin.
 2. $\pi(2) = 3$ ve $\pi(5) = 20$ olduğunu gösterin.
-3. $\pi(10)$'un $\pi(2)$ ile $\pi(5)$'in en küçük ortak katı olduğunu gösterin ve $\pi(10) = 60$ sonucunu çıkarın. Yani Fibonacci sayılarının son rakamları 60 periyotla tekrar eder.
+3. $\pi(10)$'un $\pi(2)$ ile $\pi(5)$'in en küçük ortak katı olduğunu gösterin ve $\pi(10) = 60$ sonucunu çıkarın. Yani Fibonacci sayılarının son basamakları 60 periyotla tekrar eder.
 4. $F_{\pi(m)} \equiv 0$ ve $F_{\pi(m)+1} \equiv 1 \pmod m$ olduğunu ve $\pi(m) \le m^2$ olduğunu gösterin.
 :::
 

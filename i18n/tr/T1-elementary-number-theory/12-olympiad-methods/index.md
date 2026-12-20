@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-F1'den Fermat'nın küçük teoremini (@thm:fermat-little) bilmeniz gerekir. Bu ciltten bir birimsel elemanın mertebesini (@def:ord-order, @prop:ord-divides), Carmichael fonksiyonunu (@def:ord-carmichael), sonsuz iniş ilkesini (@prop:dio-descent), $p$-adik değerlemeyi (@def:cheb-valuation) ve siklotomik polinomları ve asal bölenlerini (@def:cheb-cyclotomic, @prop:cheb-cyclotomic-divisors) bilmeniz gerekir.
+F1'den Fermat'nın küçük teoremini (@thm:fermat-little) bilmeniz gerekir. Bu ciltten bir tersinir elemanın mertebesini (@def:ord-order, @prop:ord-divides), Carmichael fonksiyonunu (@def:ord-carmichael), sonsuz iniş ilkesini (@prop:dio-descent), $p$-adik değerlemeyi (@def:cheb-valuation) ve siklotomik polinomları ve asal bölenlerini (@def:cheb-cyclotomic, @prop:cheb-cyclotomic-divisors) bilmeniz gerekir.

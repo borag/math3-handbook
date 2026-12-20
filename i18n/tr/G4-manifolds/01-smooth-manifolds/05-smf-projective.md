@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Gerçek projektif uzay
 
 ::: definition def:smf-real-projective-space (Gerçek projektif uzay)
-**Gerçek projektif uzay** (real projective space) $\mathbb{R}P^n$, $\mathbb{R}^{n+1}$ içinde $0$'dan geçen doğruların kümesidir. $\mathbf{x} \ne \mathbf{0}$ için $\mathbf{x}$'ten geçen doğruyu $[\mathbf{x}] = [x^1 : \dots : x^{n+1}]$ ile yazarız. Böylece her $\lambda \ne 0$ için $[\mathbf{x}] = [\lambda\mathbf{x}]$ olur. Topolojisi, $\mathbf{x} \in S^n$ için bire bir örten $\{ \pm \mathbf{x} \} \mapsto [\mathbf{x}]$ dönüşümü aracılığıyla, G1'deki $S^n/\{ \pm 1 \}$ yörünge uzayının topolojisidir.
+**Gerçek projektif uzay** (real projective space) $\mathbb{R}P^n$, $\mathbb{R}^{n+1}$ içinde $0$'dan geçen doğruların kümesidir. $\mathbf{x} \ne \mathbf{0}$ için $\mathbf{x}$'ten geçen doğruyu $[\mathbf{x}] = [x^1 : \dots : x^{n+1}]$ ile yazarız. Böylece her $\lambda \ne 0$ için $[\mathbf{x}] = [\lambda\mathbf{x}]$ olur. Topolojisi, $\mathbf{x} \in S^n$ için birebir örten $\{ \pm \mathbf{x} \} \mapsto [\mathbf{x}]$ dönüşümü aracılığıyla, G1'deki $S^n/\{ \pm 1 \}$ yörünge uzayının topolojisidir.
 :::
 
 $x^1, \dots, x^{n+1}$ sayıları $[\mathbf{x}]$ noktasının homojen koordinatlarıdır. Bunlar harita anlamında koordinat değildir, çünkü sıfırdan farklı bütün katları aynı noktayı adlandırır. Haritalar, bunlardan birine bölmekle elde edilir. $i = 1, \dots, n + 1$ için şunlar olsun:
@@ -56,7 +56,7 @@ $0 < k < n$ olsun. **Grassmann manifoldu** (Grassmannian) $\mathrm{Gr}(k, \mathb
 
 Yani $\mathrm{Gr}(1, \mathbb{R}^{n+1})$ kümesi $\mathbb{R}P^n$'dir. Harita bulmak için $\dim P = k$ ve $\dim Q = n - k$ olacak şekilde bir $\mathbb{R}^n = P \oplus Q$ ayrışımı seçin. $U_Q$, $S \cap Q = \{ \mathbf{0} \}$ olan $k$ boyutlu $S$ alt uzaylarının kümesi olsun. Böyle her $S$, tek bir $A \colon P \to Q$ doğrusal dönüşümünün grafiğidir:
 $$ S = \{ \mathbf{p} + A\mathbf{p} : \mathbf{p} \in P \} . $$ {#eq:smf-grassmann-graph}
-Gerçekten, $S$'nin $Q$ boyunca $P$ üzerine izdüşümü bire birdir, çünkü çekirdeği $S \cap Q = \{ \mathbf{0} \}$'dır. Boyutlar gereğince bu izdüşüm $P$ üzerine örtendir. $A$ dönüşümü, $\mathbf{p}$'yi $S$'nin $\mathbf{p}$ üzerindeki noktasının $Q$ kısmına götürür. Tersine, her $A \colon P \to Q$ doğrusal dönüşümünün grafiği $U_Q$ içindedir. $\varphi_{P,Q}(S) = A$ olsun ve $P$'den $Q$'ya doğrusal dönüşümlerin uzayını, $P$ ve $Q$'nun tabanlarıyla $\mathbb{R}^{k(n-k)}$ ile özdeşleyin.
+Gerçekten, $S$'nin $Q$ boyunca $P$ üzerine izdüşümü birebirdir, çünkü çekirdeği $S \cap Q = \{ \mathbf{0} \}$'dır. Boyutlar gereğince bu izdüşüm $P$ üzerine örtendir. $A$ dönüşümü, $\mathbf{p}$'yi $S$'nin $\mathbf{p}$ üzerindeki noktasının $Q$ kısmına götürür. Tersine, her $A \colon P \to Q$ doğrusal dönüşümünün grafiği $U_Q$ içindedir. $\varphi_{P,Q}(S) = A$ olsun ve $P$'den $Q$'ya doğrusal dönüşümlerin uzayını, $P$ ve $Q$'nun tabanlarıyla $\mathbb{R}^{k(n-k)}$ ile özdeşleyin.
 
 Koordinatlarla: $n$ indisten $k$ tanesini, yani bir $I$ kümesini seçin. $P$, $i \in I$ için $\mathbf{e}_i$ koordinat vektörlerinin germesi, $Q$ ise öbürlerinin germesi olsun. Bir $S$ alt uzayı, rankı $k$ olan $n \times k$ boyutlu bir $X$ matrisinin sütun uzayıdır. $S \in U_Q$ olması, ancak ve ancak indisleri $I$ içinde olan satırların $k \times k$ boyutlu $X_I$ matrisinin tersinir olmasıyla eşdeğerdir. $X X_I^{-1}$ matrisi de $S$'yi gerer ve indisleri $I$ içinde olan satırları birim matrisi oluşturur. Öbür $n - k$ satırı, $A$'nın $(n - k) \times k$ boyutlu matrisini oluşturur.
 
@@ -65,7 +65,7 @@ $\dim P = k$ olan bütün $\mathbb{R}^n = P \oplus Q$ ayrışımları için $(U_
 :::
 
 ::: proof
-Koşul 1 sağlanır: $\varphi_{P,Q}$, $U_Q$'yu $P \to Q$ doğrusal dönüşümlerinin bütün uzayı üzerine götüren bir bire bir örten dönüşümdür.
+Koşul 1 sağlanır: $\varphi_{P,Q}$, $U_Q$'yu $P \to Q$ doğrusal dönüşümlerinin bütün uzayı üzerine götüren bir birebir örten dönüşümdür.
 
 Koşul 2 ve 3. $S \in U_Q$, $A$'nın grafiği olsun ve $\mathbb{R}^n = P' \oplus Q'$, $\pi_{P'}$ ve $\pi_{Q'}$ izdüşümleriyle ikinci bir ayrışım olsun. $L_A = \pi_{P'} \circ (\mathrm{id} + A) \colon P \to P'$ dönüşümü, $\mathbf{p}$'yi $S$'nin $\mathbf{p} + A\mathbf{p}$ noktasının $P'$ kısmına götürür. Çekirdeği, $\mathbf{p} + A\mathbf{p} \in Q'$ olan $\mathbf{p}$'lerin kümesidir. Dolayısıyla $S \in U_{Q'}$ olması, ancak ve ancak $L_A$'nın tersinir olmasıyla, yani tabanlarda $\det L_A \ne 0$ olmasıyla eşdeğerdir. $\det L_A$, $A$'nın elemanlarının bir polinomu olduğu için bu, $A$ üzerinde açık bir koşuldur. Bu küme üzerinde şu eşitlik vardır:
 $$ \varphi_{P',Q'} \circ \varphi_{P,Q}^{-1}(A) = \pi_{Q'} \circ (\mathrm{id} + A) \circ L_A^{-1} , $$

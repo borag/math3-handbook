@@ -22,7 +22,7 @@ $$ h_b(t[s+1:s+m+1]) = \bigl(b\,(h_b(t[s:s+m]) - t_s \, b^{m-1}) + t_{s+m}\bigr)
 Buna yuvarlanma kuralı diyeceğiz. $b^{m-1} \bmod q$ bir kez hesaplanırsa her adım $O(1)$ maliyetlidir. @fig:str-rolling içindeki resim bu kuralı 10 tabanında, 11 modülünde gösterir.
 
 ::: figure fig:str-rolling {fig=d12-str-rolling width=0.9}
-2718281828 rakamlarındaki 3 uzunluğundaki pencereler, 10 tabanında, 11 modülünde. Her pencerenin değeri bir öncekinden yuvarlanma kuralıyla bulunur, örneğin $718 = 10(271 - 2 \cdot 100) + 8$. 828 örüntüsünün parmak izi 3'tür. 3 ve 7 kaydırmalarındaki pencereler birer geçiştir, 1 kaydırmasındaki 718 penceresi ise yanlış bir eşleşmedir.
+2718281828 basamaklarındaki 3 uzunluğundaki pencereler, 10 tabanında, 11 modülünde. Her pencerenin değeri bir öncekinden yuvarlanma kuralıyla bulunur, örneğin $718 = 10(271 - 2 \cdot 100) + 8$. 828 örüntüsünün parmak izi 3'tür. 3 ve 7 kaydırmalarındaki pencereler birer geçiştir, 1 kaydırmasındaki 718 penceresi ise yanlış bir eşleşmedir.
 :::
 
 ## Rabin-Karp algoritması

@@ -27,7 +27,7 @@ Bu bölümde vektörler kalın harflerle, $\mathbf{u}$, $\mathbf{v}$, $\mathbf{w
 
 ## İki bakış
 
-$n = 2$ için $\mathbf{v} = (v_1, v_2)$ vektörünün bir resmi vardır: orijinden koordinatları $(v_1, v_2)$ olan noktaya giden ok. Birinci eleman okun $x$ ekseni boyunca ne kadar gittiğini, ikinci eleman $y$ ekseni boyunca ne kadar gittiğini söyler. Düzlemin her noktası, böyle tek bir okun ucudur. Bu yüzden $\mathbb{R}^2$'nin vektörleriyle düzlemin noktaları bire bir eşleşir. $n = 3$ için aynısı üç eksenli uzayda geçerlidir ve @sec:dot-length-angle kısmındaki @fig:arrow-in-space, $(1, 2, 2)$ okunu gösterir.
+$n = 2$ için $\mathbf{v} = (v_1, v_2)$ vektörünün bir resmi vardır: orijinden koordinatları $(v_1, v_2)$ olan noktaya giden ok. Birinci eleman okun $x$ ekseni boyunca ne kadar gittiğini, ikinci eleman $y$ ekseni boyunca ne kadar gittiğini söyler. Düzlemin her noktası, böyle tek bir okun ucudur. Bu yüzden $\mathbb{R}^2$'nin vektörleriyle düzlemin noktaları birebir eşleşir. $n = 3$ için aynısı üç eksenli uzayda geçerlidir ve @sec:dot-length-angle kısmındaki @fig:arrow-in-space, $(1, 2, 2)$ okunu gösterir.
 
 Bir ok, orijinden başka bir noktada da başlayabilir. $P = (p_1, p_2)$ noktasından $Q = (q_1, q_2)$ noktasına giden ok, $x$ ekseni boyunca $q_1 - p_1$, $y$ ekseni boyunca $q_2 - p_2$ gider. Bu yüzden $(q_1 - p_1, q_2 - p_2)$ vektörünün resmidir. Uzunluğu ve yönü aynı olan iki ok aynı iki farkı verir, dolayısıyla aynı vektörün resimleridir. @fig:vectors-opening içindeki gri okların hepsi bu yüzden $\mathbf{v}$'yi gösterir.
 

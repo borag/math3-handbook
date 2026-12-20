@@ -51,7 +51,7 @@ Tekil bir noktada akış kutusu teoremi bir şey söylemez ve eğriler pek çok 
 Orijindeki sıfırlarının yakınında dört doğrusal $A\mathbf{x}$ alanı ve bazı $e^{tA}\mathbf{x}_0$ integral eğrileri: kaynak ($A = I$), çukur ($A = -I$), eyer ($A = \operatorname{diag}(1, -1)$) ve merkez (dik açılı dönme).
 :::
 
-Bir manifold üzerinde $X_p = 0$ olan bir alan için $p$ noktasındaki doğrusal kısım, bir haritada $A = D\hat{X}(\hat{p})$ matrisidir. @exr:vff-linear-part alıştırmasının gösterdiği gibi, bu matris harita değişince bir eşlemeyle değişir, bu yüzden özdeğerleri haritaya bağlı değildir. Hiçbir özdeğerin gerçek kısmı $0$ değilse, Hartman ve Grobman'ın teoremi $p$ yakınındaki eğrilerin, bir homeomorfizmaya kadar, doğrusal alanın eğrilerine benzediğini söyler. N4 ve N10 bu soruları ele alır.
+Bir manifold üzerinde $X_p = 0$ olan bir alan için $p$ noktasındaki doğrusal kısım, bir haritada $A = D\hat{X}(\hat{p})$ matrisidir. @exr:vff-linear-part alıştırmasının gösterdiği gibi, bu matris harita değişince bir eşlemeyle değişir, bu yüzden özdeğerleri haritaya bağlı değildir. Hiçbir özdeğerin gerçek kısmı $0$ değilse, Hartman ve Grobman'ın teoremi $p$ yakınındaki eğrilerin, bir homeomorfizma farkıyla, doğrusal alanın eğrilerine benzediğini söyler. N4 ve N10 bu soruları ele alır.
 
 ::: check chk:vff-canonical
 1. $\mathbb{R}^2$ üzerinde $X = \partial/\partial x + \partial/\partial y$ için bir akış kutusu haritası bulun.

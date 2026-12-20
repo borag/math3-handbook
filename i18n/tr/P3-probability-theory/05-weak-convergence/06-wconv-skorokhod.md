@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Zayıf yakınsaklık dağılımlar üzerine bir önermedir. Hemen hemen kesin yakınsaklık ise tek bir uzaydaki değişkenler üzerine bir önermedir ve kullanması çok daha kolaydır: fonksiyonların limitleri, Fatou lemması ve baskın yakınsaklık teoremi hep uygulanabilir. Skorokhod temsili, değişkenleri iyi seçerek birinciden ikinciye her zaman geçebileceğimizi söyler. Doğru üzerinde bu seçim, @prop:pspace-quantile-sample önermesindeki kantil dönüşümüdür.
 
-## Kantil eşlemesi
+## Kantil bağlaşımı
 
 ::: example ex:wconv-quantile-coupling (Bütün dağılımlar için tek bir düzgün değişken)
 $U$, $(0, 1)$ üzerinde düzgün, $F_n$, $p = 0.3$ için standartlaştırılmış binom sayısının dağılım fonksiyonu ve $\Phi$ normal dağılım fonksiyonu olsun. $X_n = F_n^{-1}(U)$ ve $X = \Phi^{-1}(U)$ alın. @prop:pspace-quantile-sample gereğince $X_n$'nin dağılımı sayının dağılımıdır ve $X$ standart normaldir. İki değişken artık tek bir uzay üzerindedir ve birbirlerinden ne kadar uzak olduklarını ölçebiliriz. Ortalama fark $\mathbb{E}|X_n - X| = \int_0^1 |F_n^{-1}(u) - \Phi^{-1}(u)| \, du$, aynı zamanda $F_n$ ile $\Phi$'nin grafikleri arasındaki alandır. Go programı bu alanı hesaplar:

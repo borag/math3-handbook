@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Bu bölümün iki veri kümesi kuramdan daha eskidir. Ladislaus von Bortkiewicz, 1898'de küçük sayılar yasası üzerine yazdığı bir kitapta Prusya ordusunda at tepmesiyle ölenlerin sayısını yayımladı [@bortkiewicz1898]. W. S. Gosset, uyku verilerini 1908'de, $t$ istatistiğinin dağılımını bulan makalesinde yayımladı [@student1908]. Bu cildin Bölüm 2'si onun sorusuna geri dönüyor.
+Bu bölümün iki veri kümesi teoriden daha eskidir. Ladislaus von Bortkiewicz, 1898'de küçük sayılar yasası üzerine yazdığı bir kitapta Prusya ordusunda at tepmesiyle ölenlerin sayısını yayımladı [@bortkiewicz1898]. W. S. Gosset, uyku verilerini 1908'de, $t$ istatistiğinin dağılımını bulan makalesinde yayımladı [@student1908]. Bu cildin Bölüm 2'si onun sorusuna geri dönüyor.
 
 Ampirik dağılım fonksiyonunun teoremleri, tek bir derginin tek bir cildinden çıkmıştır. 1933'te Giornale dell'Istituto Italiano degli Attuari, neredeyse aynı başlığı taşıyan üç makale yayımladı. Andrey Kolmogorov, sürekli bir $F$ için $\sqrt{n} D_n$ değişkeninin limit dağılımını buldu [@kolmogorov1933b]. Valery Glivenko, sürekli bir $F$ için hemen hemen kesin olarak $D_n \to 0$ olduğunu ispatladı [@glivenko1933]. Francesco Paolo Cantelli sonucu her $F$'ye genişletti [@cantelli1933].
 
@@ -16,7 +16,7 @@ Ampirik dağılım fonksiyonunun teoremleri, tek bir derginin tek bir cildinden 
 
 Bölüm 2, normal bir örneklem için örneklem ortalamasının ve $S_n^2$'nin kesin dağılımını buluyor. Bölüm 3, hangi özetlerin bir parametrenin iyi kestirimleri olduğunu ve $S_n^2$'de neden $n - 1$'e bölündüğünü soruyor. Bölüm 8, değerleri atılmış sıra istatistikleri olan sıralardan testler kuruyor. Bölüm 9, her formülde $F$ yerine $F_n$ koyuyor (@prop:desc-ecdf-quantile ile gelen yerine koyma kuralı) ve $F_n$'den yeniden örnekleme yapıyor. Bölüm 10, bir serpilme grafiğine bir doğru uyduruyor.
 
-P7 Matematiksel İstatistik dersi, $\sqrt{n}(F_n - F)$ ampirik sürecini ve onun limitini ele alır; bu cildin teoremlerinin genel biçimlerinin de yeri orasıdır. P17 Bayesçi Parametrik Olmayan Yöntemler dersi, $F$'nin kendisine bir önsel dağılım koyar. Dirençli kestirimler kuramı, kırılma noktasını ve tek bir değerin etkisini genel olarak inceler; @exr:desc-breakdown alıştırması bu kuramın ilk alıştırmasıdır [@huber1981].
+P7 Matematiksel İstatistik dersi, $\sqrt{n}(F_n - F)$ ampirik sürecini ve onun limitini ele alır; bu cildin teoremlerinin genel biçimlerinin de yeri orasıdır. P17 Bayesçi Parametrik Olmayan Yöntemler dersi, $F$'nin kendisine bir önsel dağılım koyar. Dirençli kestirimler teorisi, kırılma noktasını ve tek bir değerin etkisini genel olarak inceler; @exr:desc-breakdown alıştırması bu teorinin ilk alıştırmasıdır [@huber1981].
 
 ## Başka kitaplar
 

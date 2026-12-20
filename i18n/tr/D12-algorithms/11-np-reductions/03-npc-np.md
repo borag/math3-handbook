@@ -137,7 +137,7 @@ $\mathrm{NP} \subseteq \mathrm{EXP}$.
 $V$ ve $p$, $L$ için bir doğrulayıcı olsun ve $V$, $n$ uzunluğundaki $x$ girdilerinde en çok $q(n)$ adım alsın. $x$ girdisinde, uzunluğu en çok $p(n)$ olan her $y$ dizgisi için $V(x, y)$'yi çalıştırın ve bir çalışma 1 döndürürse kabul edin. @def:npc-verifier gereğince bu, $L$'ye karar verir. $2^{p(n) + 1} - 1$ tane $y$ dizgisi vardır ve her çalışma $q(n)$ adım artı $y$'yi yazma süresi alır. Toplam $O(2^{p(n) + 1} (q(n) + p(n)))$'dir ve bu uygun bir $k$ için $O(2^{n^k})$'dir.
 :::
 
-NP içindeki çoğu problem için bilinen en iyi algoritma, üstel ifadenin tabanındaki iyileştirmeler dışında, bütün sertifikaların taranmasıdır. Bir örnek, $(n - 1)!$ tura karşı @thm:dyp-held-karp içindeki $O(2^n n^2)$ adımlık tablodur. $\mathrm{P} = \mathrm{NP}$ olup olmadığı açıktır. Çoğu araştırmacı $\mathrm{P} \ne \mathrm{NP}$ olduğuna, yani bir sertifikayı bulmanın onu kontrol etmekten çok daha zor olabileceğine inanır [@fortnow2009].
+NP içindeki çoğu problem için bilinen en iyi algoritma, üstel ifadenin tabanındaki iyileştirmeler farkıyla, bütün sertifikaların taranmasıdır. Bir örnek, $(n - 1)!$ tura karşı @thm:dyp-held-karp içindeki $O(2^n n^2)$ adımlık tablodur. $\mathrm{P} = \mathrm{NP}$ olup olmadığı açıktır. Çoğu araştırmacı $\mathrm{P} \ne \mathrm{NP}$ olduğuna, yani bir sertifikayı bulmanın onu kontrol etmekten çok daha zor olabileceğine inanır [@fortnow2009].
 
 ::: check chk:npc-np
 1. @fig:npc-verifier içindeki çizgenin bir Hamilton döngüsü olduğuna dair bir sertifika verin.

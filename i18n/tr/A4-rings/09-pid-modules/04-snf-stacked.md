@@ -34,7 +34,7 @@ Böylece $e_1 = (1, 2)$ ve $e_2 = (0, 1)$ vektörleri $\mathbb{Z}^2$ modülünü
 $(4, 2)$ ve $(2, 4)$ vektörlerinin gerdiği $N$ alt kafesi için uyumlu tabanlar. Büyük noktalar $N$ alt modülünün noktalarıdır. Solda: $\mathbb{Z}^2$ modülünün standart tabanı ve $N$ alt modülünün verilen tabanı, paralelkenarıyla birlikte. Sağda: $\mathbb{Z}^2$ modülünün $e_1 = (1, 2)$, $e_2 = (0, 1)$ tabanı ve $N$ alt modülünün $2e_1$, $6e_2$ tabanı. İkinci tabanın her vektörü, birincinin bir vektörünün katıdır.
 :::
 
-Tabanlar tek değildir. Örnekte $e_1$ ve $e_2 + e_1 = (1, 3)$ vektörleri de işe yarar. Bu durumda $N$ alt modülünün tabanı $2e_1$ ve $6(e_2 + e_1)$ olur, çünkü $6e_1 = 3 \cdot 2e_1$ vektörü $N$ içindedir. $d_j$ elemanları, @sec:snf-uniqueness kısmında gösterildiği gibi tersinir elemanlara kadar tektir, çünkü $R^n / N$ modülü tarafından belirlenirler.
+Tabanlar tek değildir. Örnekte $e_1$ ve $e_2 + e_1 = (1, 3)$ vektörleri de işe yarar. Bu durumda $N$ alt modülünün tabanı $2e_1$ ve $6(e_2 + e_1)$ olur, çünkü $6e_1 = 3 \cdot 2e_1$ vektörü $N$ içindedir. $d_j$ elemanları, @sec:snf-uniqueness kısmında gösterildiği gibi tersinir elemanlar farkıyla tektir, çünkü $R^n / N$ modülü tarafından belirlenirler.
 
 ::: corollary cor:snf-quotient-of-stacked (Uyumlu bir alt modüle göre bölüm modülü)
 $e_1, \dots, e_n$ ve $d_1, \dots, d_r$, $N \subseteq R^n$ için uyumlu tabanlar ise

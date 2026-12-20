@@ -20,7 +20,7 @@ $$ \binom{n}{k} = \binom{n}{n-k} . $$
 :::
 
 ::: proof
-$A$, $n$ elemanlı bir küme olsun. $S \mapsto A \setminus S$ tümleyen fonksiyonu $k$ elemanlı bir alt kümeyi $(n-k)$ elemanlı bir alt kümeye gönderir. Bu fonksiyon kendisinin tersidir, bu yüzden iki aile arasında bire bir örten bir fonksiyondur. @thm:choose-counts-subsets gereğince ailelerin üye sayıları $\binom{n}{k}$ ve $\binom{n}{n-k}$'dir.
+$A$, $n$ elemanlı bir küme olsun. $S \mapsto A \setminus S$ tümleyen fonksiyonu $k$ elemanlı bir alt kümeyi $(n-k)$ elemanlı bir alt kümeye gönderir. Bu fonksiyon kendisinin tersidir, bu yüzden iki aile arasında birebir örten bir fonksiyondur. @thm:choose-counts-subsets gereğince ailelerin üye sayıları $\binom{n}{k}$ ve $\binom{n}{n-k}$'dir.
 :::
 
 ::: lean prop:bin-symmetry

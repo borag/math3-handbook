@@ -22,7 +22,7 @@ Bölüm yöntemi ve maliyetini anlatarak başlar. Sonra her biri yeni türde bir
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- bir problemin alt problemlerini bulmak, indirgeme bağıntısını yazmak ve tabloyu not alma ile yukarıdan aşağıya ya da alt problem çizgesinin bir sırasında aşağıdan yukarıya doldurmak;
+- bir problemin alt problemlerini bulmak, indirgeme bağıntısını yazmak ve tabloyu bellekleme ile yukarıdan aşağıya ya da alt problem çizgesinin bir sırasında aşağıdan yukarıya doldurmak;
 - bir dinamik programın maliyetini, her alt problem için yapılan işin bütün alt problemler üzerinden toplamıyla sınırlamak ve tablodan bir çözümü geri elde etmek;
 - ağırlıklı aralık çizelgelemeyi, en uzun artan ve en uzun ortak alt dizileri, düzenleme uzaklığını ve iki kelimenin hizalanmasını çözmek;
 - 0-1 sırt çantasını ve alt küme toplamını sözde polinom zamanda çözmek ve bunun neden polinom zaman olmadığını açıklamak;

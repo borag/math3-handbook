@@ -20,7 +20,7 @@ $\mathfrak{M}$, $\mathsf{PA}$'nın bir modeli olsun. $M$'nin bir elemanı, bir s
 ::: proposition prop:pa-standard-initial (Standart kısım bir başlangıç dilimidir)
 $\mathfrak{M} \models \mathsf{PA}$ olsun.
 
-1. $n \mapsto \bar{n}^{\mathfrak{M}}$ dönüşümü bire birdir ve $0$, $S$, $+$, $\cdot$ ile $<$ sembollerinin anlamlarını korur.
+1. $n \mapsto \bar{n}^{\mathfrak{M}}$ dönüşümü birebirdir ve $0$, $S$, $+$, $\cdot$ ile $<$ sembollerinin anlamlarını korur.
 2. $b < \bar{n}^{\mathfrak{M}}$ ise $b$ standarttır. Standart olmayan her eleman, her standart elemanın üstündedir.
 3. Ancak ve ancak $\mathfrak{M}$ standart olmayan bir model değilse $\mathfrak{M} \cong \mathfrak{N}$ olur.
 :::
@@ -83,7 +83,7 @@ $B$, standart kısım dışındaki blokların kümesi olsun ve yukarıdaki gibi 
 
 *Yoğunluk.* $a < b$, farklı ve standart olmayan bloklarda yer alsın ve $b = a + e$ olsun. $a \not\sim b$ olduğundan $e$ standart değildir. $e = f + f$ ya da $e = f + f + \bar{1}$ yazın ve $d = a + f$ olsun. İlk adımdaki gibi $f$ standart değildir. Şimdi $d = a + f$ olur ve $b = d + f$ ya da $b = d + f + \bar{1}$ olur. Dolayısıyla $d$, $a$'nın standart olmayan bir uzaklık üstünde ve $b$'nin standart olmayan bir uzaklık altındadır, bloğu da onların bloklarının kesin olarak arasındadır.
 
-Cantor teoremi (@thm:dfn-cantor) ile bir $g \colon (\mathbb{Q}, <) \to B$ izomorfizması vardır. Her $p \in \mathbb{Q}$ için $g(p)$ bloğundan bir $c_p$ elemanı seçin. $n \in \mathbb{N}$ elemanını $\bar{n}^{\mathfrak{M}}$'ye, $(p, k)$ elemanını ise @lem:pa-blocks içindeki madde 2'de $c = c_p$ alınarak verilen $g(p)$ elemanına gönderin. Her eleman tek bir blokta yer aldığından bu dönüşüm bire bir örtendir. Her blok içinde @lem:pa-blocks ile, bloklar arasında ise $g$'nin seçimiyle sıralamayı korur.
+Cantor teoremi (@thm:dfn-cantor) ile bir $g \colon (\mathbb{Q}, <) \to B$ izomorfizması vardır. Her $p \in \mathbb{Q}$ için $g(p)$ bloğundan bir $c_p$ elemanı seçin. $n \in \mathbb{N}$ elemanını $\bar{n}^{\mathfrak{M}}$'ye, $(p, k)$ elemanını ise @lem:pa-blocks içindeki madde 2'de $c = c_p$ alınarak verilen $g(p)$ elemanına gönderin. Her eleman tek bir blokta yer aldığından bu dönüşüm birebir örtendir. Her blok içinde @lem:pa-blocks ile, bloklar arasında ise $g$'nin seçimiyle sıralamayı korur.
 :::
 
 İspat, $\mathsf{PA}$'yı yalnızca toplamanın yasaları, sıralama ve $\bar{2}$'ye bölme aracılığıyla kullanır. Sayılamaz modellerde bloklar yine uç noktaları olmayan yoğun bir sıralama oluşturur ama bu artık $\mathbb{Q}$'nun bir kopyası değildir.

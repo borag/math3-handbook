@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-En küçük kareler yöntemi, çok değişkenli analizin bugünkü biçiminden daha eskidir. Legendre yöntemi 1805'te, kuyruklu yıldızların yörüngeleri hakkında bir incelemenin ekinde yayımladı [@legendre1805]. Bilinmeyenleri, hataların karelerinin toplamını en küçük yapacak biçimde seçti ve her bilinmeyene göre türevleri sıfıra eşitledi. Bu da @sec:ext-least-squares kısmındaki normal denklemleri verir. Gauss, 1809 tarihli gezegenlerin hareketi kuramında yönteme olasılığa dayanan bir temel kazandırdı ve orada yöntemi 1795'ten beri kullandığını yazdı [@gauss1809].
+En küçük kareler yöntemi, çok değişkenli analizin bugünkü biçiminden daha eskidir. Legendre yöntemi 1805'te, kuyruklu yıldızların yörüngeleri hakkında bir incelemenin ekinde yayımladı [@legendre1805]. Bilinmeyenleri, hataların karelerinin toplamını en küçük yapacak biçimde seçti ve her bilinmeyene göre türevleri sıfıra eşitledi. Bu da @sec:ext-least-squares kısmındaki normal denklemleri verir. Gauss, 1809 tarihli gezegenlerin hareketi teorisinde yönteme olasılığa dayanan bir temel kazandırdı ve orada yöntemi 1795'ten beri kullandığını yazdı [@gauss1809].
 
 İkinci türev testini belirleyen kuadratik formun işaretleri, on dokuzuncu yüzyılda düzene sokuldu. Sylvester 1852'de, bir formdaki pozitif ve negatif karelerin sayısının değişkenlerin seçimine bağlı olmadığını ispatladı [@sylvester1852]. Bu eylemsizlik yasası, @sec:ext-quadratic kısmındaki türleri iyi tanımlı yapar. Peano, 1884 tarihli Genocchi analizinde, dönemin ders kitaplarına karşı örnekler içeren notlar ekledi [@genocchi1884]. Bunların arasında, bir noktadan geçen her doğru boyunca minimum olmasının o noktada minimum verdiği iddiasına yönelik bir eleştiri vardır. Bu iddia @ex:ext-peano örneğiyle çürütülür.
 

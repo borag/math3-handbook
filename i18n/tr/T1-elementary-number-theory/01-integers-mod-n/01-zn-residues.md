@@ -36,7 +36,7 @@ $n \geq 2$ olsun. $n$ modülündeki kalan sınıflarının kümesi, $[a] + [b] =
 
 @prop:pc-congruence-arithmetic gereğince toplam ve çarpım, sınıflardan seçtiğimiz $a$ ve $b$ tam sayılarına bağlı değildir. Bu yüzden tam sayı aritmetiğinin kuralları aynen geçerlidir: toplam ve çarpım değişmeli ve birleşmelidir, çarpımın toplam üzerine dağılma özelliği vardır, $[0]$ ve $[1]$ etkisiz elemanlardır ve $[-a]$, $[a]$'nın toplamsal tersidir. Cebir diliyle $\mathbb{Z}/n\mathbb{Z}$ bir değişmeli halkadır.
 
-F1 bu küme için $\mathbb{Z}_n$ yazdı, başka kitaplar da öyle yazar. Biz $\mathbb{Z}/n\mathbb{Z}$ yazıyoruz, çünkü sayılar teorisinde $\mathbb{Z}_p$ çoğu zaman $p$-adik tam sayıları gösterir ve bunlar @sec:zn-hensel kısmında karşımıza çıkar. $n = p$ asal olduğunda A2 aynı küme için, bir cisim olduğunu vurgulamak üzere $\mathbb{F}_p$ yazar. Karışıklık olmayacaksa köşeli parantezleri atarız ve $\mathbb{Z}/12\mathbb{Z}$ içinde $3 \cdot 4 = 0$ yazarız.
+F1 bu küme için $\mathbb{Z}_n$ yazdı, başka kitaplar da öyle yazar. Biz $\mathbb{Z}/n\mathbb{Z}$ yazıyoruz, çünkü sayı teorisinde $\mathbb{Z}_p$ çoğu zaman $p$-adik tam sayıları gösterir ve bunlar @sec:zn-hensel kısmında karşımıza çıkar. $n = p$ asal olduğunda A2 aynı küme için, bir cisim olduğunu vurgulamak üzere $\mathbb{F}_p$ yazar. Karışıklık olmayacaksa köşeli parantezleri atarız ve $\mathbb{Z}/12\mathbb{Z}$ içinde $3 \cdot 4 = 0$ yazarız.
 
 ## Sıfır bölenler
 

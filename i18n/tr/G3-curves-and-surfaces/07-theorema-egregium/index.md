@@ -12,7 +12,7 @@ Bir kâğıt, gerilmeden ve yırtılmadan bir silindire ya da bir koniye sarıla
 Bir kâğıt dikdörtgen (solda), gerilmeden bir silindir parçasına (ortada) ve bir koni parçasına (sağda) sarılmıştır. Üçünde de aynı ızgara çizgileri çizilmiştir. Asli eğrilikler değişir ama üç yüzeyin her noktasında $K = 0$ olur.
 :::
 
-İspat, bir haritanın $\mathbf{x}_u$, $\mathbf{x}_v$, $\mathbf{N}$ çatısının türevlerine bakar. Bu türevlerin teğet kısımlarını yalnızca $E$, $F$, $G$ fonksiyonlarına bağlı olan Christoffel sembolleri verir. $\mathbf{x}$ fonksiyonunun karışık üçüncü türevleri birbirine eşit olmalıdır ve bu, iki temel form arasında üç denklem verir: Gauss denklemi ve iki Codazzi-Mainardi denklemi. Gauss denklemi $K$ değerini Christoffel sembolleriyle ifade eder. Sonra bölüm, $K$ değerini yalnızca $E$, $F$, $G$ ve bunların türevleriyle yazan Brioschi formülünü ispatlar. Gauss denklemi ile Codazzi-Mainardi denklemleri aynı zamanda tek koşullardır: Bonnet teoremine göre bunları sağlayan altı fonksiyon, bir yüzeyin iki formudur ve yüzey bir rijit harekete kadar tektir. Bu, Bölüm 1'deki eğrilerin temel teoreminin yüzeyler için karşılığıdır.
+İspat, bir haritanın $\mathbf{x}_u$, $\mathbf{x}_v$, $\mathbf{N}$ çatısının türevlerine bakar. Bu türevlerin teğet kısımlarını yalnızca $E$, $F$, $G$ fonksiyonlarına bağlı olan Christoffel sembolleri verir. $\mathbf{x}$ fonksiyonunun karışık üçüncü türevleri birbirine eşit olmalıdır ve bu, iki temel form arasında üç denklem verir: Gauss denklemi ve iki Codazzi-Mainardi denklemi. Gauss denklemi $K$ değerini Christoffel sembolleriyle ifade eder. Sonra bölüm, $K$ değerini yalnızca $E$, $F$, $G$ ve bunların türevleriyle yazan Brioschi formülünü ispatlar. Gauss denklemi ile Codazzi-Mainardi denklemleri aynı zamanda tek koşullardır: Bonnet teoremine göre bunları sağlayan altı fonksiyon, bir yüzeyin iki formudur ve yüzey bir rijit hareket farkıyla tektir. Bu, Bölüm 1'deki eğrilerin temel teoreminin yüzeyler için karşılığıdır.
 
 ## Hedefler
 
@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - karışık türevlerin eşitliğinden Gauss denklemini ve Codazzi-Mainardi denklemlerini elde etmek;
 - Theorema Egregium'u ispatlamak, $K$ değerini Brioschi formülüyle ve bu formülün ortogonal ve izotermal koordinatlar için biçimleriyle $E$, $F$, $G$ üzerinden hesaplamak;
 - kürenin bir parçasından düzleme uzunlukları koruyan hiçbir dönüşümün olmadığını ispatlamak ve karşılıklı noktalarda aynı $K$ değerine sahip olduğu hâlde izometrik olmayan iki yüzey vermek;
-- Bonnet teoremini ifade etmek ve iki formun bir yüzeyi bir rijit harekete kadar belirlediğini ispatlamak;
+- Bonnet teoremini ifade etmek ve iki formun bir yüzeyi bir rijit hareket farkıyla belirlediğini ispatlamak;
 - Bölüm 3'ten Bölüm 6'ya kadar gördüğünüz nicelikleri içsel ve dışsal olanlar diye ayırmak ve yalnızca $E$, $F$, $G$ ile verilen bir yüzeyle çalışmak.
 
 ## Ön koşullar

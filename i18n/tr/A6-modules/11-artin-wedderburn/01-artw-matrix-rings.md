@@ -17,11 +17,11 @@ $\mathbb{F}_2^2$ içinde $0$'dan geçen üç doğru ve $M_2(\mathbb{F}_2)$ halka
 Bunun nedeni, soldan çarpmanın satırlar üzerinde etki etmesidir. $BA$ matrisinin $i$. satırı $\sum_k b_{ik} \cdot (A \text{ matrisinin } k \text{. satırı})$ olur; yani $A$'nın satırlarının, katsayıları solda olan bir kombinasyonudur. Aynısı her $D$ bölme halkası için de geçerlidir. $D$ üzerinde bir sol vektör uzayı olan satır uzayını $D^{1 \times n}$ ile yazalım ve $E_{ij}$ matris birimleri olsun.
 
 ::: proposition prop:artw-left-ideals (Sol idealler ve alt uzaylar)
-$D$ bir bölme halkası ve $n \geq 1$ olsun. $D^{1 \times n}$ uzayının bir sol alt uzayı $W$ için, $L_W$ kümesi $M_n(D)$ içinde bütün satırları $W$'de bulunan matrislerin kümesi olsun. O zaman $W \mapsto L_W$, $D^{1 \times n}$ uzayının sol alt uzaylarından $M_n(D)$ halkasının sol ideallerine giden bire bir ve örten bir fonksiyondur ve içermeleri korur.
+$D$ bir bölme halkası ve $n \geq 1$ olsun. $D^{1 \times n}$ uzayının bir sol alt uzayı $W$ için, $L_W$ kümesi $M_n(D)$ içinde bütün satırları $W$'de bulunan matrislerin kümesi olsun. O zaman $W \mapsto L_W$, $D^{1 \times n}$ uzayının sol alt uzaylarından $M_n(D)$ halkasının sol ideallerine giden birebir ve örten bir fonksiyondur ve içermeleri korur.
 :::
 
 ::: proof
-$BA$ matrisinin satırları $A$'nın satırlarının kombinasyonlarıdır, bu yüzden $L_W$ bir sol idealdir. $L$ bir sol ideal olsun ve $W$, $L$'nin bütün elemanlarının bütün satırlarının kümesi olsun. $r$, $A \in L$ matrisinin $i$. satırı ise, $E_{1i} A \in L$ matrisinin ilk satırı $r$, öteki satırları $0$'dır. Böylece $E_{1i}A + E_{1j}A'$ matrisinin ilk satırı $r + r'$ olur ve $(d E_{11})E_{1i}A$ matrisinin ilk satırı $dr$ olur. Demek ki $W$ bir sol alt uzaydır ve $W$'nin seçiminden $L \subseteq L_W$ olur. Tersine, satırları $a_1, \dots, a_n$ olan $A \in L_W$ alalım. Her $a_i$, bir $A_i \in L$ matrisinin $j_i$. satırıdır; bu yüzden $E_{i j_i} A_i \in L$ matrisinin $i$. satırı $a_i$, öteki satırları $0$'dır. Bunların toplamı $A$ olduğundan $A \in L$ olur. Dolayısıyla $L = L_W$ olur. $W$ alt uzayı $L_W$'nin satırlarının kümesidir, bu yüzden $W \mapsto L_W$ bire birdir.
+$BA$ matrisinin satırları $A$'nın satırlarının kombinasyonlarıdır, bu yüzden $L_W$ bir sol idealdir. $L$ bir sol ideal olsun ve $W$, $L$'nin bütün elemanlarının bütün satırlarının kümesi olsun. $r$, $A \in L$ matrisinin $i$. satırı ise, $E_{1i} A \in L$ matrisinin ilk satırı $r$, öteki satırları $0$'dır. Böylece $E_{1i}A + E_{1j}A'$ matrisinin ilk satırı $r + r'$ olur ve $(d E_{11})E_{1i}A$ matrisinin ilk satırı $dr$ olur. Demek ki $W$ bir sol alt uzaydır ve $W$'nin seçiminden $L \subseteq L_W$ olur. Tersine, satırları $a_1, \dots, a_n$ olan $A \in L_W$ alalım. Her $a_i$, bir $A_i \in L$ matrisinin $j_i$. satırıdır; bu yüzden $E_{i j_i} A_i \in L$ matrisinin $i$. satırı $a_i$, öteki satırları $0$'dır. Bunların toplamı $A$ olduğundan $A \in L$ olur. Dolayısıyla $L = L_W$ olur. $W$ alt uzayı $L_W$'nin satırlarının kümesidir, bu yüzden $W \mapsto L_W$ birebirdir.
 :::
 
 Böylece $M_n(D)$ halkasının sol idealleri, satır vektörlerinden oluşan $D^{1 \times n}$ uzayının sol alt uzaylarıyla aynı kafesi oluşturur. $D = \mathbb{F}_2$ ve $n = 2$ için beş alt uzay vardır; bu da yukarıdaki beş sol ideali verir.
@@ -43,7 +43,7 @@ $R \neq 0$ olan ve tek iki yanlı idealleri $0$ ile $R$ olan bir $R$ halkasına 
 Bir bölme halkası basittir, çünkü sıfırdan farklı her eleman tersinirdir. Bir değişmeli halka ancak ve ancak cisim ise basittir (@thm:rng-field-ideals). Basit bir halka, kendi üzerinde basit bir modül olmak zorunda değildir: $M_2(\mathbb{F}_2)$ basit bir halkadır, ama $0$ ve $M_2(\mathbb{F}_2)$ dışında üç sol ideali vardır.
 
 ::: theorem thm:artw-matrix-simple (Bir bölme halkası üzerinde matris halkaları)
-$D$ bir bölme halkası ve $n \geq 1$ olsun. O zaman $M_n(D)$ basit bir halkadır, sol ve sağ Artin halkasıdır ve yarı basittir. İzomorfizmaya kadar tek basit sol modülü $D^n$ sütun modülüdür ve $\operatorname{End}_{M_n(D)}(D^n) \cong D^{\mathrm{op}}$ olur.
+$D$ bir bölme halkası ve $n \geq 1$ olsun. O zaman $M_n(D)$ basit bir halkadır, sol ve sağ Artin halkasıdır ve yarı basittir. İzomorfizma farkıyla tek basit sol modülü $D^n$ sütun modülüdür ve $\operatorname{End}_{M_n(D)}(D^n) \cong D^{\mathrm{op}}$ olur.
 :::
 
 ::: proof

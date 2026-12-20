@@ -27,11 +27,11 @@
   term:
     en: unit modulo n
     vi: phần tử khả nghịch modulo n
-    tr: birimsel eleman
+    tr: tersinir eleman
   forms:
     en: [units modulo n, unit, units]
     vi: [phần tử khả nghịch]
-    tr: [birimsel]
+    tr: [tersinir elemanlar, tersinir]
   home: T1/01-integers-mod-n/02-zn-units
   prerequisites: [residue-class, modular-inverse]
   mathlib: ZMod.unitOfCoprime

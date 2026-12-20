@@ -15,7 +15,7 @@ Ben, @fig:towers-compare içinde küplerden iki kule yapıyor. Bir kulede 6 küp
 :::
 
 ::: proposition prop:match-more (Eşleştirme ve sayma aynı sonucu verir)
-İki grubu bire bir eşleştirin. İlk grupta artan nesneler varsa o grupta daha fazla nesne vardır ve saydığınızda onun sayısı daha sonra gelir.
+İki grubu birebir eşleştirin. İlk grupta artan nesneler varsa o grupta daha fazla nesne vardır ve saydığınızda onun sayısı daha sonra gelir.
 :::
 
 ::: proof (Neden işe yarar)

@@ -36,7 +36,7 @@ $A$, özdeğerleri $\lambda_1$ ve $\lambda_2$ olan $2 \times 2$ boyutlu bir matr
 ::: proof
 Üniter bir Schur biçimi, $\lvert c \rvert = \operatorname{dep}(A)$ olmak üzere $A = Q \begin{pmatrix} \lambda_1 & c \\ 0 & \lambda_2 \end{pmatrix} Q^{*}$ verir. Kaydırma, döndürme ve köşegen üniter benzerlik odakları ve $W(A)$'yı aynı biçimde taşır (@prop:ept-spectrum-in-field). Bu yüzden $a, b \ge 0$ olmak üzere $A = \begin{pmatrix} a & b \\ 0 & -a \end{pmatrix}$ alabiliriz.
 
-Modülü 1 olan bir çarpana kadar, her birim vektör $0 \le t \le \pi / 2$ için $x = (\cos t, e^{i \varphi} \sin t)$ biçimindedir. $s = 2 t$ ve $B = b / 2$ ile
+Modülü 1 olan bir çarpan farkıyla, her birim vektör $0 \le t \le \pi / 2$ için $x = (\cos t, e^{i \varphi} \sin t)$ biçimindedir. $s = 2 t$ ve $B = b / 2$ ile
 $$ x^{*} A x = a \cos s + B \sin s \, e^{i \varphi} , \qquad 0 \le s \le \pi . $$ {#eq:ept-2x2-field}
 $u + i v$ bu nokta olsun ve $R^{2} = a^{2} + B^{2}$ alalım. $W(A)$'nın, odakları $\pm a$ ve yedek ekseni $2 B = \operatorname{dep}(A)$ olan, $u^{2} / R^{2} + v^{2} / B^{2} \le 1$ ile verilen $\mathcal{E}$ kümesi olduğunu iddia ediyoruz.
 

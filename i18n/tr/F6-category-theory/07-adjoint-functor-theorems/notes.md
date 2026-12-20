@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Kan, eşlenik funktörleri 1958'de tanımladı [@kan1958] ve limitleri ile kolimitleri köşegen funktörün eşlenikleri olarak açıkladı. Karşıt soru, yani limitleri koruyan bir funktörün ne zaman bir eşleniği olduğu sorusu, Freyd'in Abel kategorileri üzerine yazdığı kitapta yanıtlandı [@freyd1964]. Freyd, çözüm kümesi koşuluyla genel eşlenik funktör teoremini ve koayırıcı bir kümeyle özel teoremi ispatladı. Bunları, pek çok kategoride serbest nesneleri tek seferde kurmak için kullandı. @thm:aft-freyd-preorder da ona aittir. Bu teorem, çözüm kümesi koşulunun doğru biçimde bir koşul olduğunu gösterir: tam bir kategori, bir ön sıralama dışında küçük olamaz.
 
-Aynı yıl Gaifman ile Hales, tam Boole cebirlerinin sayılabilir bir küme üzerinde serbest nesnesi olmadığını bağımsız olarak ispatladı [@gaifman1964; @hales1964]. Sonuçları, limitleri koruyan ve sol eşleniği olmayan ilk doğal funktörlerden birini verir. @thm:aft-gaifman-hales için sonraki ispatlar, küme kuramındaki zorlama yöntemini kullanır ve daha kısadır.
+Aynı yıl Gaifman ile Hales, tam Boole cebirlerinin sayılabilir bir küme üzerinde serbest nesnesi olmadığını bağımsız olarak ispatladı [@gaifman1964; @hales1964]. Sonuçları, limitleri koruyan ve sol eşleniği olmayan ilk doğal funktörlerden birini verir. @thm:aft-gaifman-hales için sonraki ispatlar, küme teorisindeki zorlama yöntemini kullanır ve daha kısadır.
 
 ## Buradan nereye
 

@@ -14,7 +14,7 @@ Bronisław Knaster ve Kazimierz Kuratowski, 1921 tarihli uzun bir makalede bile�
 
 ## Buradan nereye
 
-Bölüm 5 kompaktlığı ekler ve onunla birlikte @exr:tcon-compact-quasi içindeki durumu da getirir. Bölüm 12, dönüşümlerin oluşturduğu bir uzayın ne zaman yol bağlantılı olduğunu sorar. Bu, iki dönüşümün bir dönüşümler yoluyla birleştirilip birleştirilemeyeceği sorusudur. Bu soru homotopi kuramının başlangıcıdır: G5, temel grubu ilmekler ve onların deformasyonları cinsinden tanımlar. Temel grup $\mathbb{R}^2$ ile $\mathbb{R}^3$'ü birbirinden ayırır, bağlantılılık ise bunu yapamaz. Karmaşık analizde N5, düzlemin açık ve bağlantılı kümeleri olan bölgeler üzerinde çalışır. Orada @thm:tcon-open-path-connected, integraller için yollar sağlar.
+Bölüm 5 kompaktlığı ekler ve onunla birlikte @exr:tcon-compact-quasi içindeki durumu da getirir. Bölüm 12, dönüşümlerin oluşturduğu bir uzayın ne zaman yol bağlantılı olduğunu sorar. Bu, iki dönüşümün bir dönüşümler yoluyla birleştirilip birleştirilemeyeceği sorusudur. Bu soru homotopi teorisinin başlangıcıdır: G5, temel grubu ilmekler ve onların deformasyonları cinsinden tanımlar. Temel grup $\mathbb{R}^2$ ile $\mathbb{R}^3$'ü birbirinden ayırır, bağlantılılık ise bunu yapamaz. Karmaşık analizde N5, düzlemin açık ve bağlantılı kümeleri olan bölgeler üzerinde çalışır. Orada @thm:tcon-open-path-connected, integraller için yollar sağlar.
 
 ## Başka kitaplar
 

@@ -66,10 +66,10 @@ Amerika Birleşik Devletleri nüfus sayımları, milyon olarak şu nüfusları s
 
 Komşu sayımların oranları $1.351$, $1.364$, $1.331$, $1.335$, $1.327$, $1.359$ ve $1.356$'dır. Birbirine yakındırlar, bu yüzden üstel bir model iyi bir tahmindir. $n$, 1790'dan sonraki on yıl sayısı olsun. Yarı logaritmik çizimde ilk ve son noktadan geçen doğrunun eğimi şudur:
 $$ m = \frac{1.498 - 0.594}{7} = 0.129 \text{ (on yıl başına)}. $$
-Böylece on yıl başına $b = 10^{0.129} = 1.346$ ve model $P = 3.929 \cdot 1.346^n$ milyondur. Yıl başına çarpan $1.346^{1/10} = 1.030$'dur, yani yılda yüzde 3 büyüme. İkiye katlanma süresi $\frac{0.301}{0.129} = 2.33$ on yıldır, yaklaşık 23 yıl.
+Böylece on yıl başına $b = 10^{0.129} = 1.346$ ve model $P = 3.929 \cdot 1.346^n$ milyondur. Yıl başına çarpan $1.346^{1/10} = 1.030$'dur, yani yılda $\%3$ büyüme. İkiye katlanma süresi $\frac{0.301}{0.129} = 2.33$ on yıldır, yaklaşık 23 yıl.
 :::
 
-@fig:fit-census yarı logaritmik çizimi gösteriyor. Her nokta doğrunun $0.015$ yakınındadır ve $0.015$'lik bir yükseklik $10^{0.015} = 1.035$ çarpanına karşılık gelir. Bu yüzden her sayım modelin yüzde 4 yakınındadır.
+@fig:fit-census yarı logaritmik çizimi gösteriyor. Her nokta doğrunun $0.015$ yakınındadır ve $0.015$'lik bir yükseklik $10^{0.015} = 1.035$ çarpanına karşılık gelir. Bu yüzden her sayım modelin $\%4$ yakınındadır.
 
 ::: figure fig:fit-census {fig=s24-fit-census width=0.85}
 Amerika Birleşik Devletleri nüfusunun 1790 ile 1860 arasındaki yarı logaritmik çizimi ve ilk ile son noktadan geçen doğru. Doğru her on yılda $0.129$ yükselir, yani $1.346$ çarpanı kadar.
@@ -89,7 +89,7 @@ Sıcaklıkların oranları $0.884$, $0.884$, $0.896$, $0.894$, $0.908$ ve $0.908
 ::: example ex:fit-cooling (Kahve için bir model)
 $E = T - 20$ fazlalığının yarı logaritmik çiziminde yükseklikler $t = 0$'da $\log 70 = 1.845$ ve $t = 30$'da $\log 26.5 = 1.423$'tür. Bu iki noktadan geçen doğrunun eğimi şudur:
 $$ m = \frac{1.423 - 1.845}{30} = -0.0141 \text{ (dakika başına)}, $$
-dolayısıyla $b = 10^{-0.0141} = 0.968$. Fazlalık her dakika kendisinin yüzde 3.2'sini kaybeder ve yarı ömrü $\frac{0.301}{0.0141} = 21$ dakikadır. Model şudur:
+dolayısıyla $b = 10^{-0.0141} = 0.968$. Fazlalık her dakika kendisinin $\%3.2$'sini kaybeder ve yarı ömrü $\frac{0.301}{0.0141} = 21$ dakikadır. Model şudur:
 $$ T = 20 + 70 \cdot 0.968^t. $$
 $t = 15$'te $63.1$ derece verir, ölçülen değer budur.
 :::

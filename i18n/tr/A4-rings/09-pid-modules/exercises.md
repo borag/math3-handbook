@@ -22,7 +22,7 @@ $G = \mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}/9$ olsun.
 :::
 
 ::: exercise exr:snf-order-60 {level=1}
-Mertebesi $60$ olan değişmeli grupları izomorfizmaya kadar sıralayın. Her birini değişmez çarpanlarıyla ve elemanter bölenleriyle verin.
+Mertebesi $60$ olan değişmeli grupları izomorfizma farkıyla sıralayın. Her birini değişmez çarpanlarıyla ve elemanter bölenleriyle verin.
 :::
 
 ::: exercise exr:snf-cyclic-sums {level=1}
@@ -34,7 +34,7 @@ Bu modüllerden hangileri devirlidir?
 :::
 
 ::: exercise exr:snf-order-360 {level=2}
-Mertebesi $360$ olan değişmeli grupları izomorfizmaya kadar değişmez çarpanlarıyla sıralayın. Bunların kaç tanesi devirlidir?
+Mertebesi $360$ olan değişmeli grupları izomorfizma farkıyla değişmez çarpanlarıyla sıralayın. Bunların kaç tanesi devirlidir?
 :::
 
 ::: exercise exr:snf-qx-two {level=2}

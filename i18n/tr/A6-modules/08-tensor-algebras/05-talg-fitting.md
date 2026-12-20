@@ -55,7 +55,7 @@ $B$, sütunları $K$ içinde olan $n \times n$ bir matris olsun ve $m$ üreteçl
 
 Bir esas ideal bölgesi üzerinde, $M$ modülünün sunum matrisi $\operatorname{diag}(d_1, \dots, d_n)$ ve $d_1 \mid d_2 \mid \dots \mid d_n$ ise @prop:snf-minors şunu verir:
 $$ \operatorname{Fitt}_j(M) = (d_1 d_2 \cdots d_{n-j}) \qquad (0 \leq j \leq n) . $$ {#eq:talg-fitting-pid}
-Böylece Fitting idealleri $M$'yi izomorfizmaya kadar belirler (@exr:talg-fitting1936).
+Böylece Fitting idealleri $M$'yi izomorfizma farkıyla belirler (@exr:talg-fitting1936).
 
 ::: example ex:talg-fitting-zmzn ($\mathbb{Z}/m \oplus \mathbb{Z}/n$ grupları)
 $\operatorname{diag}(m, n)$ sunum matrisi şunu verir:

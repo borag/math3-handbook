@@ -16,7 +16,7 @@ Aynı fonksiyonların girişteki $\lVert f \rVert_1 = \int_0^1 |f|$ ve $\lVert f
 
 ## Diziler
 
-$1 \le p < \infty$ için $\ell^p$, şu koşulu sağlayan $x = (x_1, x_2, \ldots)$ gerçel dizilerinin uzayıdır:
+$1 \le p < \infty$ için $\ell^p$, şu koşulu sağlayan $x = (x_1, x_2, \ldots)$ gerçek dizilerinin uzayıdır:
 $$ \lVert x \rVert_p = \Big( \sum_{k = 1}^\infty |x_k|^p \Big)^{1/p} < \infty , $$
 $\ell^\infty$ ise $\lVert x \rVert_\infty = \sup_k |x_k|$ normuyla sınırlı dizilerin uzayıdır. $\ell^p$ uzayı, $\mathbb{N}$ üzerindeki sayma ölçüsünün $L^p$ uzayıdır ve Minkowski eşitsizliği onun üçgen eşitsizliğidir. $\ell^\infty$ uzayının üç alt uzayının kendi adları vardır:
 

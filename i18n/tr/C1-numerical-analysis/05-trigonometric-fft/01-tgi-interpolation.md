@@ -49,7 +49,7 @@ $p$ trigonometrik interpolasyon polinomu $j = 0, \dots, N - 1$ için $p(x_j) = f
 ::: proof
 $x_j$ noktasında $e^{ikx_j} = \omega^{jk}$ olur ve çift $N$ için ayrıca $\cos nx_j = (-1)^{j} = \omega^{jn}$ olur. Tanımdaki toplamda her $k$ indisi, mod $N$ olarak $\{0, \dots, N - 1\}$ içindeki tek bir indisle denktir ve hem $\omega^{jk}$ hem de $\tilde{c}_k$ yalnızca $k$ mod $N$'ye bağlıdır. Böylece @prop:tgi-inverse gereğince $p(x_j) = \sum_{k = 0}^{N - 1} \tilde{c}_k \, \omega^{jk} = f_j$ olur.
 
-$\mathcal{T}_N$ içindeki bir fonksiyonu noktalardaki $N$ değerine götüren dönüşüm, boyutu $N$ olan bir uzaydan $\mathbb{C}^{N}$'ye doğrusaldır. Bu dönüşümün örten olduğunu gösterdik, dolayısıyla bire birdir de ve $\mathcal{T}_N$ içindeki interpolasyon polinomu tektir.
+$\mathcal{T}_N$ içindeki bir fonksiyonu noktalardaki $N$ değerine götüren dönüşüm, boyutu $N$ olan bir uzaydan $\mathbb{C}^{N}$'ye doğrusaldır. Bu dönüşümün örten olduğunu gösterdik, dolayısıyla birebirdir de ve $\mathcal{T}_N$ içindeki interpolasyon polinomu tektir.
 
 Gerçek $f_j$ için $\overline{\tilde{c}_k} = \frac{1}{N} \sum_j f_j \, \omega^{jk} = \tilde{c}_{-k}$ olur. Bu yüzden $k$ ve $-k$ terimleri eşleniktir ve toplamları gerçektir, $k = 0$ terimi gerçektir ve çift $N$ için $\tilde{c}_n = \frac{1}{N} \sum_j (-1)^{j} f_j$ katsayısı gerçektir.
 :::

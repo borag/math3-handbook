@@ -41,7 +41,7 @@ Burada $G$ üst üçgendir. $G$'nin elemanları $F_k$'dan, $E$'den ve $\beta_j v
 @exr:arn-paige-identity ile $s_i^{\mathsf T} X s_i = 0$ olur. $X$ için yazılan denklemi soldan $s_i^{\mathsf T}$ ile, sağdan $s_i$ ile çarpın. Bu, $0 = \beta_k (y_i^{\mathsf T} v_{k + 1}) s_{ki} + s_i^{\mathsf T} G s_i$ verir. Bu da $\gamma_{ii} = s_i^{\mathsf T} G s_i$ olmak üzere @eq:arn-paige eşitliğidir.
 :::
 
-@prop:arn-residual gereğince $\beta_k \lvert s_{ki} \rvert$, yuvarlama payı dışında, $(\theta_i, y_i)$ Ritz çiftinin artığıdır. Demek ki @eq:arn-paige, artık ile $v_{k + 1}$'in $y_i$ boyunca bileşeninin çarpımının $\varepsilon_{\mathrm{mach}} \lVert A \rVert$ mertebesinde olduğunu söyler. Dolayısıyla artık küçüldüğü anda yeni vektör bir Ritz vektörü boyunca bileşen kazanır. @fig:arn-orthogonality içinde bu çarpım her $k$ için $10^{-16}$ ile $6 \cdot 10^{-16}$ arasında kalır ve $\varepsilon_{\mathrm{mach}} \lVert A \rVert = 2.2 \cdot 10^{-14}$'ün altındadır. Ortogonallik kaybı yakınsamayla el ele gider.
+@prop:arn-residual gereğince $\beta_k \lvert s_{ki} \rvert$, yuvarlama payı farkıyla, $(\theta_i, y_i)$ Ritz çiftinin artığıdır. Demek ki @eq:arn-paige, artık ile $v_{k + 1}$'in $y_i$ boyunca bileşeninin çarpımının $\varepsilon_{\mathrm{mach}} \lVert A \rVert$ mertebesinde olduğunu söyler. Dolayısıyla artık küçüldüğü anda yeni vektör bir Ritz vektörü boyunca bileşen kazanır. @fig:arn-orthogonality içinde bu çarpım her $k$ için $10^{-16}$ ile $6 \cdot 10^{-16}$ arasında kalır ve $\varepsilon_{\mathrm{mach}} \lVert A \rVert = 2.2 \cdot 10^{-14}$'ün altındadır. Ortogonallik kaybı yakınsamayla el ele gider.
 
 ## Hayalet özdeğerler
 

@@ -15,7 +15,7 @@ $\sigma \colon \Sigma_N \to \Sigma_N$ **kaydırma dönüşümü** (shift map), b
 $$ \sigma(s_0 s_1 s_2 \ldots) = s_1 s_2 s_3 \ldots . $$
 :::
 
-Yani $\sigma^n(s)_i = s_{i + n}$: $\sigma^n$ yinelemesi ilk $n$ sembolü siler. Bölüm 1'deki ikiye katlama dönüşümünün ikili biçimi @eq:orb-doubling-binary, ikili rakamlar üzerinden okunduğunda $\Sigma_2$ üzerindeki kaydırmadır. @sec:symb-markov kısmı bunu kesinleştirir. @prop:symb-cantor içindeki $h$ homeomorfizması aracılığıyla, $\Sigma_2$ üzerindeki kaydırma, Cantor kümesi üzerinde $[0, \frac13]$ aralığında $g(x) = 3x$, $[\frac23, 1]$ aralığında $g(x) = 3x - 2$ olan $g$ dönüşümüne dönüşür; bkz. @fig:symb-shift içindeki resim. Gerçekten de $h(\sigma(s)) = 3 h(s) - 2 s_0$ olur.
+Yani $\sigma^n(s)_i = s_{i + n}$: $\sigma^n$ yinelemesi ilk $n$ sembolü siler. Bölüm 1'deki ikiye katlama dönüşümünün ikili biçimi @eq:orb-doubling-binary, ikili basamaklar üzerinden okunduğunda $\Sigma_2$ üzerindeki kaydırmadır. @sec:symb-markov kısmı bunu kesinleştirir. @prop:symb-cantor içindeki $h$ homeomorfizması aracılığıyla, $\Sigma_2$ üzerindeki kaydırma, Cantor kümesi üzerinde $[0, \frac13]$ aralığında $g(x) = 3x$, $[\frac23, 1]$ aralığında $g(x) = 3x - 2$ olan $g$ dönüşümüne dönüşür; bkz. @fig:symb-shift içindeki resim. Gerçekten de $h(\sigma(s)) = 3 h(s) - 2 s_0$ olur.
 
 ::: figure fig:symb-shift {fig=n10-symb-shift panels=2 width=1.0}
 Bir dizi üzerinde ve Cantor kümesi üzerinde kaydırma. (a) $s = 10110010\ldots$ dizisi ve görüntüsü $\sigma(s) = 0110010\ldots$: her sembol bir yer sola kayar ve ilki kaybolur. (b) @prop:symb-cantor içindeki $h$ aracılığıyla $\sigma$, Cantor kümesi $C$ üzerinde $g(x) = 3x \bmod 1$ olur. Resim, $C$ kümesinin dördüncü aşamasındaki $16$ aralığın üzerine çizilmiştir. $C \cap [0, \frac13]$ üzerinde $y = 3x$, $C \cap [\frac23, 1]$ üzerinde $y = 3x - 2$ olur. Üçüncü aşamanın her aralığı, dördüncü aşamanın iki aralığının görüntüsüdür, bu yüzden $g$ ikiye birdir.
@@ -62,14 +62,14 @@ $$ d(s, t) = \sum_{i \in \mathbb{Z}} \frac{\delta(s_i, t_i)}{2^{|i|}} . $$
 Silindirler artık $-n$ ile $n$ arasındaki yerlerin sembollerini sabitler. $\sigma(s)_i = s_{i+1}$ dönüşümüne **iki yönlü kaydırma** (two-sided shift) denir; bu dönüşüm noktayı bir yer sağa taşır.
 
 ::: proposition prop:symb-two-sided (İki yönlü kaydırma)
-$\Sigma_N^{\mathbb{Z}}$ uzayı kompakttır, tümüyle bağlantısızdır ve izole noktası yoktur. İki yönlü kaydırma bu uzayın bir homeomorfizmasıdır, $\sigma^n(s) = s$ olan tam olarak $N^n$ noktası vardır, periyodik noktaları yoğundur ve yoğun bir yörüngesi vardır.
+$\Sigma_N^{\mathbb{Z}}$ uzayı kompakttır, tümüyle bağlantısızdır ve yalıtılmış noktası yoktur. İki yönlü kaydırma bu uzayın bir homeomorfizmasıdır, $\sigma^n(s) = s$ olan tam olarak $N^n$ noktası vardır, periyodik noktaları yoğundur ve yoğun bir yörüngesi vardır.
 :::
 
 ::: proof
-@prop:symb-cantor ve @prop:symb-cylinders ispatları, $i < n$ yerine $|i| \le n$ yerleri alınarak aynen geçerlidir. İki yönlü kaydırma bire bir örtendir ve tersi $\sigma^{-1}(s)_i = s_{i-1}$ ile verilir. @thm:symb-shift teoreminin 1. maddesindeki gibi $d(\sigma(s), \sigma(t)) \le 2\, d(s, t)$ ve $d(\sigma^{-1}(s), \sigma^{-1}(t)) \le 2\, d(s, t)$ olur, dolayısıyla iki dönüşüm de süreklidir. $\sigma^n(s) = s$ olan bir nokta, bir $s_0 \ldots s_{n-1}$ bloğunu iki yönde tekrar eder. Yoğunluk için $s_{-n} \ldots s_{n}$ bloğunu tekrarlayın. Yoğun bir yörünge için @prop:symb-dense-orbit içindeki $s^*$ dizisini $i \ge 0$ yerlerine, $i < 0$ yerlerine ise $0$ koyun.
+@prop:symb-cantor ve @prop:symb-cylinders ispatları, $i < n$ yerine $|i| \le n$ yerleri alınarak aynen geçerlidir. İki yönlü kaydırma birebir örtendir ve tersi $\sigma^{-1}(s)_i = s_{i-1}$ ile verilir. @thm:symb-shift teoreminin 1. maddesindeki gibi $d(\sigma(s), \sigma(t)) \le 2\, d(s, t)$ ve $d(\sigma^{-1}(s), \sigma^{-1}(t)) \le 2\, d(s, t)$ olur, dolayısıyla iki dönüşüm de süreklidir. $\sigma^n(s) = s$ olan bir nokta, bir $s_0 \ldots s_{n-1}$ bloğunu iki yönde tekrar eder. Yoğunluk için $s_{-n} \ldots s_{n}$ bloğunu tekrarlayın. Yoğun bir yörünge için @prop:symb-dense-orbit içindeki $s^*$ dizisini $i \ge 0$ yerlerine, $i < 0$ yerlerine ise $0$ koyun.
 :::
 
-Tek yönlü kaydırma bire bir değildir, bu yüzden iki yönlü kaydırmaya eşlenik değildir, oysa ikisinin periyodik nokta sayıları aynıdır. Bölüm 9, iki yönlü kaydırmayı düzlemin bir dönüşümü olan Smale at nalının içinde bulur.
+Tek yönlü kaydırma birebir değildir, bu yüzden iki yönlü kaydırmaya eşlenik değildir, oysa ikisinin periyodik nokta sayıları aynıdır. Bölüm 9, iki yönlü kaydırmayı düzlemin bir dönüşümü olan Smale at nalının içinde bulur.
 
 ::: check chk:symb-shift
 1. $\sigma^3(s) = s$ olan $s \in \Sigma_2$ noktalarını sıralayın ve yörüngelere ayırın.

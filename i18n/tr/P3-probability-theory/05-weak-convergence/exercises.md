@@ -62,7 +62,7 @@ $\sqrt{n} \, (\hat\theta_n - \theta) \Rightarrow N(0, \sigma^2)$ olsun ve $g$, $
 :::
 
 ::: exercise exr:wconv-quantile-gap {level=2}
-@exr:wconv-uniform-grid alıştırmasındaki gibi $\mu_n$, $\{1/n, \ldots, n/n\}$ üzerindeki ve $\mu$, $[0, 1]$ üzerindeki düzgün dağılım olsun. @prop:wconv-skorokhod-real önermesindeki kantil eşlemesi için $\mathbb{E}|X_n - X|$ değerini hesaplayın ve bunun $\int |F_n(x) - F(x)| \, dx$ değerine eşit olduğunu kontrol edin.
+@exr:wconv-uniform-grid alıştırmasındaki gibi $\mu_n$, $\{1/n, \ldots, n/n\}$ üzerindeki ve $\mu$, $[0, 1]$ üzerindeki düzgün dağılım olsun. @prop:wconv-skorokhod-real önermesindeki kantil bağlaşımı için $\mathbb{E}|X_n - X|$ değerini hesaplayın ve bunun $\int |F_n(x) - F(x)| \, dx$ değerine eşit olduğunu kontrol edin.
 :::
 
 ::: exercise exr:wconv-wasserstein {level=3}

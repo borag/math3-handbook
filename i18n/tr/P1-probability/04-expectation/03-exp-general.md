@@ -33,7 +33,7 @@ $$ \mathbb{E}[X] = \mathbb{E}[X^+] - \mathbb{E}[X^-] . $$
 
 $X$'in beklenen değeri, $X$'in $\Omega$ üzerinde $\mathbb{P}$ ölçüsüne göre integralidir ve $\int_\Omega X \, d\mathbb{P}$ diye de yazılır. Her $\mathbb{E}[\psi_n(X)]$ yalnızca $\mathbb{P}(a \le X < b)$ ve $\mathbb{P}(X \ge n)$ olasılıklarını kullanır. Bu yüzden beklenen değer yalnızca $X$'in dağılımına bağlıdır: aynı dağılıma sahip iki rastgele değişkenin beklenen değeri aynıdır ya da ikisinin de beklenen değeri yoktur.
 
-Neden 2'nin kuvvetleri ve neden aşağıdan? İncelen ızgaralarla aşağı yuvarlamanın başka herhangi bir yolu aynı limiti verir. Bu, bir sonraki teoremin ilk kısmıdır ve ispatı N6'nın ölçü kuramını gerektirir. İkinci kısım, yeni tanımın eski cevapları değiştirmediğini söyler ve onu şimdi ispatlıyoruz.
+Neden 2'nin kuvvetleri ve neden aşağıdan? İncelen ızgaralarla aşağı yuvarlamanın başka herhangi bir yolu aynı limiti verir. Bu, bir sonraki teoremin ilk kısmıdır ve ispatı N6'nın ölçü teorisini gerektirir. İkinci kısım, yeni tanımın eski cevapları değiştirmediğini söyler ve onu şimdi ispatlıyoruz.
 
 ::: theorem thm:exp-general-agrees (Genel beklenen değer iki durumu genişletir)
 1. $X \ge 0$ bir rastgele değişken olsun ve $Y_1 \le Y_2 \le \cdots$, her sonuçta $X$'e yaklaşan, sonlu sayıda değeri olan ve $Y_n \ge 0$ koşulunu sağlayan rastgele değişkenler olsun. O zaman $\mathbb{E}[Y_n] \to \mathbb{E}[X]$. (İspat N6'dadır.)

@@ -3472,7 +3472,7 @@
   term:
     en: median of medians
     vi: trung vị của các trung vị
-    tr: medyanların medyanı
+    tr: ortancaların ortancası
   forms:
     en: [medians of medians]
     vi: [phương pháp trung vị của các trung vị]
@@ -4177,7 +4177,7 @@
   term:
     en: memoization
     vi: ghi nhớ kết quả
-    tr: not alma
+    tr: bellekleme
   forms:
     en: [memoize, memoized]
     vi: [kỹ thuật ghi nhớ]

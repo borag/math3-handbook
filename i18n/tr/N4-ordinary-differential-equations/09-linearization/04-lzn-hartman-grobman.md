@@ -20,7 +20,7 @@ $E^s$ üzerinde $A$'nın bütün özdeğerlerinin gerçek kısmı negatiftir, bu
 
 ## Topolojik eşleniklik
 
-“Benzer görünmek” kavramının doğru biçimi, iki akışı iki denge noktasının yakınında, sürekli bir koordinat değişimine kadar karşılaştırır.
+“Benzer görünmek” kavramının doğru biçimi, iki akışı iki denge noktasının yakınında, sürekli bir koordinat değişimi farkıyla karşılaştırır.
 
 ::: definition def:lzn-conjugate (Topolojik eşleniklik)
 $\varphi_t$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin akışı, $\psi_t$ ise $\mathbf{y}' = \mathbf{g}(\mathbf{y})$ denkleminin akışı olsun; denge noktaları $\mathbf{p}$ ve $\mathbf{q}$ olsun. $\mathbf{p}$ ve $\mathbf{q}$ yakınında bir **topolojik eşleniklik** (topological conjugacy), $\mathbf{p}$'nin açık bir $U$ komşuluğu ile $\mathbf{q}$'nun açık bir $V$ komşuluğu arasında, $\mathbf{h}(\mathbf{p}) = \mathbf{q}$ olan bir $\mathbf{h} \colon U \to V$ homeomorfizmasıdır ve şu koşulu sağlar:

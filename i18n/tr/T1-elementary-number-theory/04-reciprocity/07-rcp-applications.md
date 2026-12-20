@@ -30,7 +30,7 @@ Böylece $3, 7, 13, 21, 31, 43, 57, 73, 91, \dots$ olan $n^2 + n + 1$ sayıları
 
 Fermat, $x^2 + y^2$ biçimindeki tek asalların $\equiv 1 \pmod 4$ olanlar olduğunu ileri sürdü ve Bölüm 6 bunu ispatlar. Benzer iddiaları $x^2 + 2y^2$ ve $x^2 + 3y^2$ için de ortaya attı. İkincisi için bir $p$ asalı ancak ve ancak $p = 3$ ya da $p \equiv 1 \pmod 3$ olduğunda $x^2 + 3y^2$ biçimindedir. Bir yarısı yasadan çıkar.
 
-$p = x^2 + 3y^2$ ve $p \neq 3$ olsun. $p \mid y$ ise $p \mid x$ olur ve $p^2$, $x^2 + 3y^2 = p$ sayısını böler. Bu yanlıştır. Demek ki $y$, $p$ modülünde birimsel bir elemandır ve $(x y^{-1})^2 \equiv -3$ olur. Dolayısıyla $\left(\frac{-3}{p}\right) = 1$ olur ve yukarıdaki 3. madde gereğince $p \equiv 1 \pmod 3$ olur. Karşıt yön için, $p$ modülünde $-3$'ün bir karekökü ve Thue lemması, Bölüm 6'nın yöntemiyle $x^2 + 3y^2 = p$ verir. Örneğin $7 = 2^2 + 3$, $13 = 1 + 3 \cdot 2^2$, $19 = 4^2 + 3$ ve $31 = 2^2 + 3 \cdot 3^2$'dir.
+$p = x^2 + 3y^2$ ve $p \neq 3$ olsun. $p \mid y$ ise $p \mid x$ olur ve $p^2$, $x^2 + 3y^2 = p$ sayısını böler. Bu yanlıştır. Demek ki $y$, $p$ modülünde tersinir bir elemandır ve $(x y^{-1})^2 \equiv -3$ olur. Dolayısıyla $\left(\frac{-3}{p}\right) = 1$ olur ve yukarıdaki 3. madde gereğince $p \equiv 1 \pmod 3$ olur. Karşıt yön için, $p$ modülünde $-3$'ün bir karekökü ve Thue lemması, Bölüm 6'nın yöntemiyle $x^2 + 3y^2 = p$ verir. Örneğin $7 = 2^2 + 3$, $13 = 1 + 3 \cdot 2^2$, $19 = 4^2 + 3$ ve $31 = 2^2 + 3 \cdot 3^2$'dir.
 
 ## Pépin testi
 

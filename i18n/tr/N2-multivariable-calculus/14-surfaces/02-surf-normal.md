@@ -22,7 +22,7 @@ Her koordinat, $\mathbf{r}$'nin Jacobi matrisinin iki satırından oluşan $2 \t
 Bir parametrizasyonda bazı noktalarda $\mathbf{N} = \mathbf{0}$ olabilir ve parametrizasyon bir noktayı iki kez örtebilir. İkisine de $D$'nin sınırında izin veririz, küre ve simitte bunlar orada ortaya çıkar; ama $D$'nin içinde izin vermeyiz.
 
 ::: definition def:regular-surface-patch (Regüler yüzey yaması)
-$\mathbf{r}$, parametre tanım kümesi $D$ olan parametrize bir yüzey olsun. $\mathbf{r}$, $D$'nin içinde bire bir ise ve $D$'nin içindeki her $(u, v)$ için $\mathbf{N}(u, v) \ne \mathbf{0}$ ise $\mathbf{r}$'ye bir **regüler yüzey yaması** (regular surface patch) denir.
+$\mathbf{r}$, parametre tanım kümesi $D$ olan parametrize bir yüzey olsun. $\mathbf{r}$, $D$'nin içinde birebir ise ve $D$'nin içindeki her $(u, v)$ için $\mathbf{N}(u, v) \ne \mathbf{0}$ ise $\mathbf{r}$'ye bir **regüler yüzey yaması** (regular surface patch) denir.
 :::
 
 $D$'nin sınırının içeriği sıfırdır, bu yüzden sonraki kısımlardaki integralleri değiştirmez. Bozuk noktalara orada izin vermemizin nedeni budur.
@@ -47,7 +47,7 @@ $z = 2 - (x^2 + y^2)/2$ paraboloidi bir grafik olarak. $\mathbf{p} = \mathbf{r}(
 ::: example ex:surf-graph-normal (Bir grafiğin normali)
 $\mathbf{r}(x, y) = (x, y, f(x, y))$ grafiği için $\mathbf{r}_x = (1, 0, f_x)$ ve $\mathbf{r}_y = (0, 1, f_y)$ olur ve @eq:surf-normal-coordinates şunu verir:
 $$ \mathbf{N} = \mathbf{r}_x \times \mathbf{r}_y = \big( -f_x, \ -f_y, \ 1 \big) . $$ {#eq:surf-graph-normal}
-Üçüncü koordinat 1'dir, bu yüzden her yerde $\mathbf{N} \ne \mathbf{0}$ olur. Dönüşüm $x$ ve $y$'yi koruduğu için bire birdir. Demek ki $C^1$ sınıfından bir fonksiyonun her grafiği bir regüler yüzey yamasıdır. $\mathbf{N}$ vektörü yukarı bakar ve @def:tangent-plane tanımındaki $(f_x, f_y, -1)$ normalinin $-1$ katıdır. Bu yüzden yamanın teğet düzlemi, Bölüm 4'teki teğet düzlemdir.
+Üçüncü koordinat 1'dir, bu yüzden her yerde $\mathbf{N} \ne \mathbf{0}$ olur. Dönüşüm $x$ ve $y$'yi koruduğu için birebirdir. Demek ki $C^1$ sınıfından bir fonksiyonun her grafiği bir regüler yüzey yamasıdır. $\mathbf{N}$ vektörü yukarı bakar ve @def:tangent-plane tanımındaki $(f_x, f_y, -1)$ normalinin $-1$ katıdır. Bu yüzden yamanın teğet düzlemi, Bölüm 4'teki teğet düzlemdir.
 :::
 
 ::: example ex:surf-sphere-normal (Kürenin normali)

@@ -73,7 +73,7 @@ reviewed_by: ""
 ::: solution exr:evc-condition-triangular
 1. $x = (1, 0)^{\mathsf T}$ ve $y = (\delta, -1)^{\mathsf T}$, dolayısıyla $y^{\mathsf T} x = \delta$ ve $\kappa = \sqrt{1 + \delta^{2}}/\delta \approx 1000$.
 2. Özdeğerler $1 + \frac{\delta}{2} \pm \sqrt{\delta^{2}/4 + \varepsilon}$'dir. $E = \varepsilon e_2 e_1^{\mathsf T}$ ile @eq:evc-first-order değişimi $y^{\mathsf T} E x / y^{\mathsf T} x = -\varepsilon/\delta$ olarak verir.
-3. $\varepsilon = 10^{-8}$ için kesin değişim $-9.90 \cdot 10^{-6}$'dır, kestirim ise $-10^{-5}$. $\varepsilon = 10^{-5}$ için kesin değişim $-2.70 \cdot 10^{-3}$, kestirim $-10^{-2}$'dir. Karekökün açılımı yalnızca $\varepsilon$, $\delta^{2}/4 = 2.5 \cdot 10^{-7}$ değerine göre küçükse geçerlidir; bunun ötesinde iki özdeğer birbirini etkiler ve birinci mertebe kuramı hiçbir şey söylemez.
+3. $\varepsilon = 10^{-8}$ için kesin değişim $-9.90 \cdot 10^{-6}$'dır, kestirim ise $-10^{-5}$. $\varepsilon = 10^{-5}$ için kesin değişim $-2.70 \cdot 10^{-3}$, kestirim $-10^{-2}$'dir. Karekökün açılımı yalnızca $\varepsilon$, $\delta^{2}/4 = 2.5 \cdot 10^{-7}$ değerine göre küçükse geçerlidir; bunun ötesinde iki özdeğer birbirini etkiler ve birinci mertebe teorisi hiçbir şey söylemez.
 :::
 
 ::: solution exr:evc-inverse-exact
@@ -96,7 +96,7 @@ reviewed_by: ""
 
 ::: solution exr:evc-qr-by-hand
 1. $R = Q^{\mathsf T} A = \frac{1}{\sqrt{5}} \begin{pmatrix} 5 & 4 \\ 0 & 3 \end{pmatrix}$ ve $A_1 = RQ = \begin{pmatrix} 2.8 & 0.6 \\ 0.6 & 1.2 \end{pmatrix}$.
-2. Rayleigh kaydırması $h_{22} = 2$'dir ve $A - 2I$, @ex:evc-qr-stall örneğindeki matristir, dolayısıyla adım $A$'yı geri verir. Wilkinson kaydırması bir özdeğer olan $1$'dir ve tek adım, yuvarlamaya kadar $\operatorname{diag}(3, 1)$ verir.
+2. Rayleigh kaydırması $h_{22} = 2$'dir ve $A - 2I$, @ex:evc-qr-stall örneğindeki matristir, dolayısıyla adım $A$'yı geri verir. Wilkinson kaydırması bir özdeğer olan $1$'dir ve tek adım, yuvarlama farkıyla $\operatorname{diag}(3, 1)$ verir.
 3. Adım $0.105$ elemanını verir. Son sütunun açısının tanjantı, @prop:evc-inverse-rate önermesinin söylediği gibi 1'den $0.1/1.9 \approx 0.053$'e düşer ve eleman $2 \sin\theta \cos\theta$'dır (@exr:evc-qr-two); bu da 1'den $0.105$'e iner.
 :::
 

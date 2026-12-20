@@ -21,7 +21,7 @@ Eşleştirmek için saymanız gerekmez. Altıya kadar saymayı henüz bilmeyen b
 :::
 
 ::: figure fig:spread-rows {fig=s1-spread-rows width=0.90}
-(a) Bir koyu pul sırası ve bir beyaz pul sırası. (b) Aynı sıralar, bire bir eşleştirilmiş.
+(a) Bir koyu pul sırası ve bir beyaz pul sırası. (b) Aynı sıralar, birebir eşleştirilmiş.
 :::
 
 ::: example ex:chairs-children (Çocuklar için sandalyeler)

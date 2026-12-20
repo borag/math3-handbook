@@ -10,7 +10,7 @@ reviewed_by: ""
 Her iddia için hedefi “... olsun. O zaman ...” biçiminde yazın, ona uyan ispat yöntemini adlandırın ve bir ispatın ilk ve son cümlesini yazın.
 
 1. Bütün $a$ ve $b$ tam sayıları için, $a \mid b$ ise $a^2 \mid b^2$ olur.
-2. $f : \mathbb{R} \to \mathbb{R}$, $f(x) = 3x - 7$ fonksiyonu bire bir örtendir.
+2. $f : \mathbb{R} \to \mathbb{R}$, $f(x) = 3x - 7$ fonksiyonu birebir örtendir.
 3. Her $n \geq 1$ için $1 + 3 + \dots + (2n - 1) = n^2$.
 4. En büyük çift tam sayı yoktur.
 :::
@@ -132,7 +132,7 @@ Bu bilgilerin Mathlib adlarını bulmak için `exact?`, `#check` veya belgeleri 
 2. Tam sayılar için $\gcd(a, b) \mid a$.
 3. İki pozitif gerçek sayının çarpımı pozitiftir.
 4. Her $n \geq 2$ doğal sayısının bir asal böleni vardır.
-5. $f$ ve $g$ bire bir ise $g \circ f$ de bire birdir.
+5. $f$ ve $g$ birebir ise $g \circ f$ de birebirdir.
 :::
 
 ::: exercise exr:lp-infinitely-many-primes {level=4 lean=true source=joyce1996b}

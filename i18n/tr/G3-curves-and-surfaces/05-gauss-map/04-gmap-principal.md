@@ -10,13 +10,13 @@ Normal eğrilik $II_{\mathbf{p}}(\mathbf{T})$, $T_{\mathbf{p}}S$ düzleminin bir
 
 ## Asli eğrilikler ve asli doğrultular
 
-$T_{\mathbf{p}}S$ için bir ortonormal taban seçin. @thm:gmap-self-adjoint gereğince $W_{\mathbf{p}}$ operatörünün bu tabandaki matrisi bir [[symmetric-matrix|simetrik]] $2 \times 2$ matristir. [[spectral-decomposition|Spektral teorem]] (@thm:spectral-real), $T_{\mathbf{p}}S$ için $W_{\mathbf{p}}$ operatörünün [[eigenvector|özvektörlerinden]] oluşan $\mathbf{e}_1$, $\mathbf{e}_2$ ortonormal tabanını verir. Bu özvektörlerin [[eigenvalue|özdeğerleri]] gerçel sayılardır: $k_1 \ge k_2$.
+$T_{\mathbf{p}}S$ için bir ortonormal taban seçin. @thm:gmap-self-adjoint gereğince $W_{\mathbf{p}}$ operatörünün bu tabandaki matrisi bir [[symmetric-matrix|simetrik]] $2 \times 2$ matristir. [[spectral-decomposition|Spektral teorem]] (@thm:spectral-real), $T_{\mathbf{p}}S$ için $W_{\mathbf{p}}$ operatörünün [[eigenvector|özvektörlerinden]] oluşan $\mathbf{e}_1$, $\mathbf{e}_2$ ortonormal tabanını verir. Bu özvektörlerin [[eigenvalue|özdeğerleri]] gerçek sayılardır: $k_1 \ge k_2$.
 
 ::: definition def:gmap-principal-curvatures (Asli eğrilikler ve asli doğrultular)
 $W_{\mathbf{p}}$ şekil operatörünün $k_1 \ge k_2$ özdeğerlerine $S$ yüzeyinin $\mathbf{p}$ noktasındaki **asli eğrilik** (principal curvature) denir. $W_{\mathbf{p}}$ operatörünün bir birim özvektörüne $S$ yüzeyinin $\mathbf{p}$ noktasındaki **asli doğrultu** (principal direction) denir.
 :::
 
-Asli eğrilikler yönlendirmeyle birlikte işaret değiştirir ve bu durumda $k_1$ ile $k_2$ adlarını değiş tokuş eder. $k_1 > k_2$ ise işaret farkı dışında iki asli doğrultu vardır: $\pm\mathbf{e}_1$ ve $\pm\mathbf{e}_2$. Bu doğrultular ortogonaldir. $k_1 = k_2$ ise $T_{\mathbf{p}}S$ uzayının her birim vektörü bir asli doğrultudur.
+Asli eğrilikler yönlendirmeyle birlikte işaret değiştirir ve bu durumda $k_1$ ile $k_2$ adlarını değiş tokuş eder. $k_1 > k_2$ ise işaret farkıyla iki asli doğrultu vardır: $\pm\mathbf{e}_1$ ve $\pm\mathbf{e}_2$. Bu doğrultular ortogonaldir. $k_1 = k_2$ ise $T_{\mathbf{p}}S$ uzayının her birim vektörü bir asli doğrultudur.
 
 Dış normalli birim kürede @ex:gmap-forms gereğince $W = -\mathrm{id}$ olur, dolayısıyla $k_1 = k_2 = -1$ bulunur. Dış normalli $r$ yarıçaplı silindirde, doğruların doğrultusu olan $(0, 0, 1)$ doğrultusunun özdeğeri $0$, yatay doğrultunun özdeğeri $-1/r$ olur, yani $k_1 = 0$ ve $k_2 = -1/r$ olur. $z = xy$ eyerinin orijinde, $W$ operatörünün $(1, 0, 0)$, $(0, 1, 0)$ tabanındaki matrisinin elemanları $0, 1, 1, 0$ olur. Böylece $(1, 1, 0)/\sqrt{2}$ doğrultusunda $k_1 = 1$, $(1, -1, 0)/\sqrt{2}$ doğrultusunda $k_2 = -1$ olur.
 

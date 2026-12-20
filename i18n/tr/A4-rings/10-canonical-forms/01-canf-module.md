@@ -14,7 +14,7 @@ $$ f \cdot v = f(T)\,v \qquad (f \in F[x],\ v \in V) . $$
  $F$ üzerinde $n \times n$ bir $A$ matrisi için $V_A$, $F^n$ üzerinde $T(v) = Av$ operatörünün $V_T$ modülüdür.
 :::
 
-$F[x]$'in sabitleri $V$'nin skalerleri gibi etki eder. Bu yüzden $V$'nin $F$ üzerindeki bir tabanı, $V_T$'yi $F[x]$ üzerinde üretir. Dolayısıyla $V_T$ sonlu üreteçlidir. $V_T$ modülü $T$'yi de hatırlar, çünkü $x \cdot v = Tv$. @ex:modh-homomorphisms gereğince ancak ve ancak $A$ ile $B$ benzer ise $V_A \cong V_B$ olur. Yani benzerliğe göre matris sınıfları, izomorfizmaya göre $V_A$ modüllerinin sınıflarıdır.
+$F[x]$'in sabitleri $V$'nin skalerleri gibi etki eder. Bu yüzden $V$'nin $F$ üzerindeki bir tabanı, $V_T$'yi $F[x]$ üzerinde üretir. Dolayısıyla $V_T$ sonlu üreteçlidir. $V_T$ modülü $T$'yi de hatırlar, çünkü $x \cdot v = Tv$. @ex:modh-homomorphisms gereğince ancak ve ancak $A$ ile $B$ benzer ise $V_A \cong V_B$ olur. Yani benzerliğe göre matris sınıfları, izomorfizma farkıyla $V_A$ modüllerinin sınıflarıdır.
 
 ::: proposition prop:canf-submodules-invariant (Alt modüller ve devirli alt modüller)
 $T$, $V$ üzerinde bir operatör olsun ve $\dim V = n$ olsun.

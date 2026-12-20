@@ -16,7 +16,7 @@ Bölüm 2, $(0, 0)$ noktasından çıkan kafes yollarını E ve N harflerinden o
 $(a, b)$ ve $(c, d)$, koordinatları tam sayı olan noktalar olsun ve $a \le c$, $b \le d$ olsun. $(a, b)$ noktasından $(c, d)$ noktasına bir **kafes yolu** (lattice path), $P_0 = (a, b), P_1, \dots, P_r = (c, d)$ noktalarından oluşan bir dizidir. Bu dizide her $P_i - P_{i-1}$ adımı ya $(1, 0)$ olan bir E adımıdır ya da $(0, 1)$ olan bir N adımıdır. Bir $P_i$ noktası $L$ doğrusu üzerindeyse yol $L$ doğrusuna değer.
 :::
 
-Her adım bir koordinata 1 eklediği için adım sayısı $r = (c - a) + (d - b)$'dir. $(-a, -b)$ kadar bir kaydırma, $(a, b)$ noktasından $(c, d)$ noktasına giden yolları, $(0, 0)$ noktasından $(c - a, d - b)$ noktasına giden yollara bire bir ve örten biçimde gönderir. Bu yüzden @prop:sel-lattice-paths gereğince $(a, b)$ noktasından $(c, d)$ noktasına giden kafes yollarının sayısı şudur:
+Her adım bir koordinata 1 eklediği için adım sayısı $r = (c - a) + (d - b)$'dir. $(-a, -b)$ kadar bir kaydırma, $(a, b)$ noktasından $(c, d)$ noktasına giden yolları, $(0, 0)$ noktasından $(c - a, d - b)$ noktasına giden yollara birebir ve örten biçimde gönderir. Bu yüzden @prop:sel-lattice-paths gereğince $(a, b)$ noktasından $(c, d)$ noktasına giden kafes yollarının sayısı şudur:
 $$ \binom{(c - a) + (d - b)}{c - a} . $$ {#eq:bin-paths-count}
 $c < a$ ya da $d < b$ olduğunda böyle bir yol yoktur ve sayıyı 0 alırız.
 
@@ -33,13 +33,13 @@ $P_0, \dots, P_r$, $A$'dan $B$'ye giden ve $L$'ye değen bir yol olsun; $P_j$ de
 
 Şimdi $A'$ noktasından $B$'ye giden herhangi bir $Q_0, \dots, Q_r$ kafes yolu alın. Her adım $y - x$ değerini tam olarak 1 değiştirir. Yol $L$'nin üstünde başlar ve altında biter, bu yüzden $y - x$ yolda $t$ değerinden geçer: yol $L$'ye değer. $Q_j$ bu yolun $L$ üzerindeki ilk noktası olsun ve $Q_j$'den önceki kısmı yansıtın. Bu, $A$'dan $B$'ye giden ve $L$'ye değen bir yol verir. Bu fonksiyonu da $\Psi$ ile gösterin.
 
-İlk değme noktasından önceki noktalar $L$ üzerinde değildir ve $\sigma$ onları $L$ dışında tutar. Dolayısıyla $\Phi(P)$ yolunun $L$'ye ilk değdiği nokta yine $P_j$'dir ve $\sigma$ kendi kendini geri aldığından $\Psi(\Phi(P)) = P$ olur. Aynı biçimde $\Phi(\Psi(Q)) = Q$ olur. Böylece $\Phi$ bire bir örtendir ve iki kümenin eleman sayısı aynıdır.
+İlk değme noktasından önceki noktalar $L$ üzerinde değildir ve $\sigma$ onları $L$ dışında tutar. Dolayısıyla $\Phi(P)$ yolunun $L$'ye ilk değdiği nokta yine $P_j$'dir ve $\sigma$ kendi kendini geri aldığından $\Psi(\Phi(P)) = P$ olur. Aynı biçimde $\Phi(\Psi(Q)) = Q$ olur. Böylece $\Phi$ birebir örtendir ve iki kümenin eleman sayısı aynıdır.
 :::
 
 ::: lean thm:reflection-principle
 :::
 
-@fig:reflection içindeki resim bu bire bir örten fonksiyonu gösterir. **Yansıma ilkesi** (reflection principle), bir doğruya değmeyen yollar hakkındaki bir soruyu, bütün yolların iki sayısının farkına çevirir ve bütün yolların sayısı @eq:bin-paths-count ile verilir.
+@fig:reflection içindeki resim bu birebir örten fonksiyonu gösterir. **Yansıma ilkesi** (reflection principle), bir doğruya değmeyen yollar hakkındaki bir soruyu, bütün yolların iki sayısının farkına çevirir ve bütün yolların sayısı @eq:bin-paths-count ile verilir.
 
 ::: figure fig:reflection {fig=d1-reflection width=0.85}
 $L$: $y = x + 1$ doğrusuyla yansıma ilkesi. $A = (0, 0)$ noktasından $B = (7, 5)$ noktasına giden bir yol $L$'ye ilk kez $P = (1, 2)$ noktasında değer. Yolun $A$'dan $P$'ye kadar olan kısmı düz çizgiyle çizilmiştir. Bu kısmın ayna görüntüsü, kesik çizgiyle çizilmiş olarak, $A' = (-1, 1)$ noktasından $P$'ye gider. Yolun geri kalanı ortaktır.

@@ -20,7 +20,7 @@ Biliyor musunuz? I. kitabın 2. önermesi, bir doğru parçasını yeni bir nokt
 
 Yunan matematikçiler üç problemi yalnızca cetvel ve pergelle çözmeye çok uğraştı. Herhangi bir açıyı üç eşit parçaya bölmek, hacmi verilen bir küpün iki katı hacimde bir küp kurmak ve alanı verilen bir dairenin alanına eşit bir kare kurmak istediler [@heath1921v1]. 1800'lerde matematikçiler cebirle, bu iki araçla üçünün de yapılamayacağını ispatladı. Bu yüzden @sec:ruc-perpendiculars içindeki $20^\circ$ açısının bir çizimi yoktur.
 
-1796'da genç Carl Friedrich Gauss, 17 kenarlı bir düzgün çokgenin cetvel ve pergelle nasıl çizileceğini buldu [@oconnor1996b]. Öklid'den beri kimse bu türden yeni bir düzgün çokgen bulamamıştı. Gauss çizimi ve kuramını 1801 tarihli *Disquisitiones Arithmeticae* adlı kitabında yayımladı [@gauss1801].
+1796'da genç Carl Friedrich Gauss, 17 kenarlı bir düzgün çokgenin cetvel ve pergelle nasıl çizileceğini buldu [@oconnor1996b]. Öklid'den beri kimse bu türden yeni bir düzgün çokgen bulamamıştı. Gauss çizimi ve teorisini 1801 tarihli *Disquisitiones Arithmeticae* adlı kitabında yayımladı [@gauss1801].
 
 ## Buradan nereye
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın N1 Analiz, N2 Çok Değişkenli Analiz, N3 Gerçel Analiz, N4 Adi Diferansiyel Denklemler, G1 Topoloji, A1 Doğrusal Cebir ve A2 İleri Doğrusal Cebir kitaplarından kullandığı becerileri denetler. 15 soru içerir. Soruları bilgisayar kullanmadan, kurşun kalemle çözün. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n10-answers kısmındadır ve her cevap, o beceriyi öğreten kısmın adını verir.
+Bu test, bu kitabın N1 Analiz, N2 Çok Değişkenli Analiz, N3 Gerçek Analiz, N4 Adi Diferansiyel Denklemler, G1 Topoloji, A1 Doğrusal Cebir ve A2 İleri Doğrusal Cebir kitaplarından kullandığı becerileri denetler. 15 soru içerir. Soruları bilgisayar kullanmadan, kurşun kalemle çözün. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n10-answers kısmındadır ve her cevap, o beceriyi öğreten kısmın adını verir.
 
 12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabının adını verdiği kısmı okuyun. 1'den 4'e kadar olan sorular Bölüm 1'den itibaren gereklidir. 5'ten 7'ye kadar olan sorular Bölüm 8'den 10'a kadar olan bölümler ve Bölüm 13 için gereklidir. 8'den 11'e kadar olan sorular Bölüm 2, 3, 4, 8 ve 12 için gereklidir. 12'den 15'e kadar olan sorular Bölüm 1'den 5'e kadar olan bölümler için gereklidir.
 

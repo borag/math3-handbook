@@ -21,7 +21,7 @@ reviewed_by: ""
 | $\lVert x \rVert_A$ | enerji normu $\sqrt{x^{\mathsf T} A x}$ | @sec:cgm-derivation |
 | $e_k$ | $k$. adımın hatası $x^{*} - x_k$ | @sec:cgm-derivation |
 | $r_k$ | $k$. adımın artığı $b - A x_k$ | @sec:cgm-derivation |
-| $p_k$ | $k$. adımın arama doğrultusu | @sec:cgm-derivation |
+| $p_k$ | $k$. adımın arama yönü | @sec:cgm-derivation |
 | $\mathcal{P}_k^0$ | derecesi en çok $k$ olan ve $p(0) = 1$ koşulunu sağlayan polinomlar | @sec:cgm-polynomial |
 | $T_k$ | $k$. dereceden Chebyshev polinomu | @sec:cgm-chebyshev |
 | $\gamma$ | aralığın dışındaki $(b + a)/(b - a)$ noktası | @sec:cgm-chebyshev |

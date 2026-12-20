@@ -14,7 +14,7 @@ Bütün $P$ ve $Q$ noktaları için $|f(P) f(Q)| = |PQ|$ olacak biçimdeki bir $
 
 $\mathbf{v}$ vektörü kadar [öteleme]{.idx}, $\tau_{\mathbf{v}}(x) = x + \mathbf{v}$ dönüşümüdür. Bu bir izometridir, çünkü $\tau_{\mathbf{v}}(Q) - \tau_{\mathbf{v}}(P) = Q - P$. Orijin etrafında $\theta$ açısıyla [dönme]{.idx}, şu matrisle $x \mapsto R_\theta x$ dönüşümüdür:
 $$R_\theta = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}.$$
-$P$ noktası etrafında $\theta$ ile dönme $\rho_{P, \theta}(x) = P + R_\theta (x - P)$ dönüşümüdür. Bu bir izometridir, çünkü $R_\theta$ bir ortogonal matristir ve bu yüzden uzunlukları korur. Doğrulara göre yansımalar @sec:ipl-reflections kısmında gelir. İki izometrinin bileşkesi $g f$, yani $x \mapsto g(f(x))$ dönüşümü, bir izometridir. Tanım bire bir örtenlik istemez. Her izometrinin bire bir örten olduğunu @thm:ipl-three-reflections teoreminde ispatlarız.
+$P$ noktası etrafında $\theta$ ile dönme $\rho_{P, \theta}(x) = P + R_\theta (x - P)$ dönüşümüdür. Bu bir izometridir, çünkü $R_\theta$ bir ortogonal matristir ve bu yüzden uzunlukları korur. Doğrulara göre yansımalar @sec:ipl-reflections kısmında gelir. İki izometrinin bileşkesi $g f$, yani $x \mapsto g(f(x))$ dönüşümü, bir izometridir. Tanım birebir örtenlik istemez. Her izometrinin birebir örten olduğunu @thm:ipl-three-reflections teoreminde ispatlarız.
 
 İlk araç, üçgen eşitsizliğinin eşitlik halidir. $A$, $B$, $C$ üç noktası için $|AC| \le |AB| + |BC|$ olur. Eşitlik ancak ve ancak $B$ noktası $AC$ doğru parçası üzerindeyse, yani $0 \le t \le 1$ olmak üzere $B = A + t(C - A)$ ise geçerlidir. Bu, $B - A$ ve $C - B$ vektörlerine uygulanan Cauchy-Schwarz eşitsizliğinin eşitlik halinden çıkar.
 

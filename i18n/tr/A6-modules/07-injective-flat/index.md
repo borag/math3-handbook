@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölüm 3, $\operatorname{Hom}_R(P, -)$ funktörünün tam olduğu projektif modülleri $P$ inceledi. Bölüm 5 ve 6, $\operatorname{Hom}_R(-, N)$ ile $- \otimes_R N$ funktörlerinin tamlığı bir uçta yitirdiğini gösterdi. Bu bölüm, tamlığı koruyan modülleri inceler. $\operatorname{Hom}_R(-, E)$ tam olduğunda $E$ modülüne injektif denir. $- \otimes_R N$ tam olduğunda $N$ modülüne düz denir. $\mathbb{Z}$ üzerinde $\mathbb{Q}$ grubu hem injektif hem düzdür, $\mathbb{Z}$ düzdür ama injektif değildir, $\mathbb{Q}/\mathbb{Z}$ injektiftir ama düz değildir, $\mathbb{Z}/6$ ise ikisi de değildir. Baer testi, injektifliği ideallerden gelen dönüşümlere indirger. $\mathbb{Z}$ üzerinde bu test şunu söyler: bir grup ancak ve ancak her elemanı her $n \geq 1$ ile bölünebiliyorsa injektiftir. $S^{-1}R$ yerelleştirmeleri düzdür ve yerelleştirme, bir modülü her seferinde bir asal için incelememizi sağlar. @fig:injf-opening, injektif modülleri tanımlayan özelliği gösteriyor.
 
 ::: figure fig:injf-opening {fig=a6-injf-opening width=0.95}
-Bir modüle giden dönüşümleri genişletmek. (a) Her bire bir $i: A \to B$ dönüşümü için her $f: A \to E$ dönüşümü, $gi = f$ olacak biçimde bir $g: B \to E$ dönüşümüne genişliyorsa $E$ injektiftir. (b) $2\mathbb{Z} \subset \mathbb{Z}$ içerme dönüşümü ve $f(2) = 1$ olan $f$ dönüşümü. $\mathbb{Q}$ içine $f$, $g(1) = 1/2$ ile genişler. $\mathbb{Z}$ içine genişlemez, çünkü hiçbir $g(1)$ tam sayısı için $2g(1) = 1$ olmaz.
+Bir modüle giden dönüşümleri genişletmek. (a) Her birebir $i: A \to B$ dönüşümü için her $f: A \to E$ dönüşümü, $gi = f$ olacak biçimde bir $g: B \to E$ dönüşümüne genişliyorsa $E$ injektiftir. (b) $2\mathbb{Z} \subset \mathbb{Z}$ içerme dönüşümü ve $f(2) = 1$ olan $f$ dönüşümü. $\mathbb{Q}$ içine $f$, $g(1) = 1/2$ ile genişler. $\mathbb{Z}$ içine genişlemez, çünkü hiçbir $g(1)$ tam sayısı için $2g(1) = 1$ olmaz.
 :::
 
 ## Hedefler
@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $\mathbb{Q}/\mathbb{Z}$ ve $\mathbb{Z}(p^\infty)$ Prüfer grupları içinde hesap yapmak ve her modülü injektif bir modülün içine yerleştirmek;
 - bir modülün düz olup olmadığına karar vermek ve esas ideal bölgesi üzerinde düzlüğün burulmasızlık demek olduğunu kullanmak;
 - $S^{-1}M$ yerelleştirmesini kurmak, sonlu bir değişmeli grubun yerelleştirmelerini hesaplamak ve $S^{-1}M$ ile $S^{-1}R \otimes_R M$ modüllerini özdeşleştirmek;
-- bir modülün sıfır olduğunu ya da bir dönüşümün bire bir veya örten olduğunu her maksimal idealde yapılan bir kontrolle göstermek.
+- bir modülün sıfır olduğunu ya da bir dönüşümün birebir veya örten olduğunu her maksimal idealde yapılan bir kontrolle göstermek.
 
 ## Ön koşullar
 

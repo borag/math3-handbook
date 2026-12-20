@@ -8,7 +8,7 @@ reviewed_by: ""
 
 D1, $[n]$ köşe kümesi üzerindeki ağaçları Cayley formülü $n^{n-2}$ ile saydı (@thm:cayley-formula). Orada köşelerin adı vardır ve aynı biçime sahip ama adları farklı iki ağaç iki kez sayılır. Bu kısım biçimleri sayar. Bir köşenin çocuklarının sırası yoktur, bu yüzden bir ağaç, bir kök ile ağaçlardan oluşan bir çoklu kümeden oluşur ve sayıyı @sec:smb-multiset içindeki çoklu küme yapısı verir.
 
-## İzomorfizmaya kadar köklü ağaçlar
+## İzomorfizma farkıyla köklü ağaçlar
 
 İki köklü ağaç, köşe kümeleri arasında kökü köke ve ayrıtları ayrıtlara götüren bir eşleme varsa izomorftur. İzomorf köklü ağaçlardan oluşan bir sınıfa, ya da köşelerinde ad olmadan çizilmiş bir köklü ağaca, **etiketsiz köklü ağaç** (unlabelled rooted tree) denir. Büyüklük, köşe sayısıdır. @fig:smb-rooted-trees içindeki resim, 5 köşeli dokuz etiketsiz köklü ağacı gösterir.
 
@@ -76,7 +76,7 @@ Etiketsiz [serbest ağaç]{.idx}ların $F(x) = \sum_{n \ge 1} f_n x^n$ serisi ş
 $$ F(x) = H(x) - \frac{1}{2} \bigl( H(x)^2 - H(x^2) \bigr) . $$ {#eq:smb-otter}
 :::
 
-Formülü ispatsız veriyoruz. Fikri, her ağacın köşelerini ve ayrıtlarını ağacın simetrilerine göre saymaktır. İlk terim, işaretli bir köşesi olan ağaçları sayar. Bir ayrıt ağacı sırasız bir köklü ağaç çiftine böler. $\frac12 (H(x)^2 - H(x^2))$ ise işaretli bir ayrıtı olan ve iki yanı farklı köklü ağaçlar olan ağaçları sayar. Otter, ağacın merkezini kullanarak her ağaç için köşe türlerinin bu ayrıt türlerinden tam 1 fazla olduğunu ispatladı. İlk değerler şunlardır:
+Formülü ispatsız veriyoruz. Fikri, her ağacın köşelerini ve ayrıtlarını ağacın simetrileri farkıyla saymaktır. İlk terim, işaretli bir köşesi olan ağaçları sayar. Bir ayrıt ağacı sırasız bir köklü ağaç çiftine böler. $\frac12 (H(x)^2 - H(x^2))$ ise işaretli bir ayrıtı olan ve iki yanı farklı köklü ağaçlar olan ağaçları sayar. Otter, ağacın merkezini kullanarak her ağaç için köşe türlerinin bu ayrıt türlerinden tam 1 fazla olduğunu ispatladı. İlk değerler şunlardır:
 $$ f_n = 1, 1, 1, 2, 3, 6, 11, 23, 47, 106, 235 \qquad (n = 1, \dots, 11) . $$
 $n = 4$ için iki ağaç vardır, yol ve yıldız, ve $h_4 - \frac12 (h_1 h_3 + h_2 h_2 + h_3 h_1 - h_2) = 4 - \frac12 (2 + 1 + 2 - 1) = 2$ olur.
 

@@ -79,8 +79,8 @@ $f(z) = 3z^n$ ve $g(z) = 3z^n - e^z$ olsun. $|z| = 1$ üzerinde $|f - g| = |e^z|
 :::
 
 ::: solution exr:argp-injective-entire
-1. Bire bir bir fonksiyon sabit değildir. @thm:argp-open-mapping ile $f(\mathbb{D})$ açıktır. $g(z) = f(1/z)$ fonksiyonunun $0$'da esaslı tekil noktası olsun. @thm:laur-casorati-weierstrass ile $g(\{ 0 < |z| < 1 \}) = f(\{ |z| > 1 \})$ kümesi $\mathbb{C}$ içinde yoğundur, yani açık $f(\mathbb{D})$ kümesiyle kesişir. O zaman $|z| > 1 > |w|$ olan $f(z) = f(w)$ bulunur, bu bire birliğe aykırıdır.
-2. Demek ki $g$'nin $0$'da kaldırılabilir tekil noktası ya da kutbu vardır. Kaldırılabilirse $f$, $\mathbb{D}$'nin dışında ve $\bar{\mathbb{D}}$ üzerinde sınırlıdır, yani @thm:cif-liouville ile sabittir, bu mümkün değildir. Yani $f$'nin $\infty$'da kutbu vardır ve @thm:laur-entire-polynomial ile polinomdur. Derecesi $d \ge 2$ ise $f - f(0)$'ın mertebeleriyle sayılmış $d$ sıfırı vardır. Bire birlik yalnızca mertebesi $d \ge 2$ olan $0$ sıfırını bırakır, yani $f'(0) = 0$ olur ve bu @prop:argp-univalent-derivative ile çelişir. Yani $d = 1$.
+1. Birebir bir fonksiyon sabit değildir. @thm:argp-open-mapping ile $f(\mathbb{D})$ açıktır. $g(z) = f(1/z)$ fonksiyonunun $0$'da esaslı tekil noktası olsun. @thm:laur-casorati-weierstrass ile $g(\{ 0 < |z| < 1 \}) = f(\{ |z| > 1 \})$ kümesi $\mathbb{C}$ içinde yoğundur, yani açık $f(\mathbb{D})$ kümesiyle kesişir. O zaman $|z| > 1 > |w|$ olan $f(z) = f(w)$ bulunur, bu birebirliğe aykırıdır.
+2. Demek ki $g$'nin $0$'da kaldırılabilir tekil noktası ya da kutbu vardır. Kaldırılabilirse $f$, $\mathbb{D}$'nin dışında ve $\bar{\mathbb{D}}$ üzerinde sınırlıdır, yani @thm:cif-liouville ile sabittir, bu mümkün değildir. Yani $f$'nin $\infty$'da kutbu vardır ve @thm:laur-entire-polynomial ile polinomdur. Derecesi $d \ge 2$ ise $f - f(0)$'ın mertebeleriyle sayılmış $d$ sıfırı vardır. Birebirlik yalnızca mertebesi $d \ge 2$ olan $0$ sıfırını bırakır, yani $f'(0) = 0$ olur ve bu @prop:argp-univalent-derivative ile çelişir. Yani $d = 1$.
 :::
 
 ::: solution exr:argp-open-z2
@@ -102,7 +102,7 @@ $e^{z}$ ile çarpın: çözümler $g(z) = e^{\lambda} z - e^{z}$ fonksiyonunun s
 :::
 
 ::: solution exr:argp-principle-direct
-$f$, $\bar D(c, r)$ yakınında meromorf olsun ve $C(c, r)$ üzerinde sıfırı ya da kutbu olmasın. Sıfırlar ve kutuplar ayrıktır, yani $\bar D(c, r)$ içinde sonlu sayıdadır ve $r \le |z - c| < r'$ içinde hiçbiri olmayacak bir $r' > r$ vardır. $a_j$ sıfırlar, $b_k$ da $D(c, r)$ içindeki kutuplar olsun, mertebeleri kadar tekrarlanmış olarak. O zaman $g = f \prod_k (z - b_k) / \prod_j (z - a_j)$ bu noktalarda kaldırılabilir tekil noktalara sahiptir ve kaldırıldıktan sonra $g$, $D(c, r')$ üzerinde sıfırsız holomorftur. @eq:argp-log-rules ile
+$f$, $\bar D(c, r)$ yakınında meromorf olsun ve $C(c, r)$ üzerinde sıfırı ya da kutbu olmasın. Sıfırlar ve kutuplar yalıtılmıştır, yani $\bar D(c, r)$ içinde sonlu sayıdadır ve $r \le |z - c| < r'$ içinde hiçbiri olmayacak bir $r' > r$ vardır. $a_j$ sıfırlar, $b_k$ da $D(c, r)$ içindeki kutuplar olsun, mertebeleri kadar tekrarlanmış olarak. O zaman $g = f \prod_k (z - b_k) / \prod_j (z - a_j)$ bu noktalarda kaldırılabilir tekil noktalara sahiptir ve kaldırıldıktan sonra $g$, $D(c, r')$ üzerinde sıfırsız holomorftur. @eq:argp-log-rules ile
 $$ \frac{f'}{f} = \frac{g'}{g} + \sum_j \frac{1}{z - a_j} - \sum_k \frac{1}{z - b_k} . $$
 $g'/g$ fonksiyonu $D(c, r')$ üzerinde holomorftur, yani $C(c, r)$ üzerindeki integrali @thm:cint-cauchy-disc ile $0$'dır. $|a - c| < r$ için $\oint_{C(c, r)} dz/(z - a) = 2\pi i$, çünkü $C(c, r)$'nin $a$ etrafındaki indisi $1$'dir. Yani $f'/f$ integrali, sıfır sayısı eksi kutup sayısının $2\pi i$ katıdır.
 :::
@@ -114,7 +114,7 @@ $\Gamma^*$ üzerinde bir noktada $f(z) = 0$ ise eşitsizlik $|g(z)| < |g(z)|$ ve
 ::: solution exr:argp-open-minimum
 Kompakt çember üzerinde $|f - f(a)| > 0$ olduğundan $\delta > 0$. $|w - f(a)| < \delta$ olsun. $C(a, r)$ üzerinde $|f - w| \ge |f - f(a)| - |f(a) - w| > 2\delta - \delta = \delta$, oysa $|f(a) - w| < \delta$. Yani $|f - w|$'nin $\bar D(a, r)$ üzerindeki minimumu $D(a, r)$ içindeki bir noktada alınır. $f - w$'nin $D(a, r)$ içinde sıfırı olmasaydı @cor:cif-minimum-modulus ile $f - w$, $D(a, r)$ üzerinde sabit olurdu ve @thm:cif-identity ile $f$, $U$ üzerinde sabit olurdu. Yani $D(f(a), \delta) \subseteq f(D(a, r))$.
 
-$V \subseteq U$ açık küme ve $a \in V$ için $f - f(a)$ fonksiyonunun sıfırları ayrıktır, yani $\bar D(a, r) \subseteq V$ ve $C(a, r)$ üzerinde $f \ne f(a)$ olan bir $r > 0$ vardır. O zaman $f(V)$, $f(a)$ etrafında bir disk içerir, yani $f(V)$ açıktır.
+$V \subseteq U$ açık küme ve $a \in V$ için $f - f(a)$ fonksiyonunun sıfırları yalıtılmıştır, yani $\bar D(a, r) \subseteq V$ ve $C(a, r)$ üzerinde $f \ne f(a)$ olan bir $r > 0$ vardır. O zaman $f(V)$, $f(a)$ etrafında bir disk içerir, yani $f(V)$ açıktır.
 :::
 
 ::: solution exr:argp-hurwitz-integral

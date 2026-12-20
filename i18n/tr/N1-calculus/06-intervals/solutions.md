@@ -108,7 +108,7 @@ $g$ örten olduğundan $g(s) = 0$ ve $g(t) = 1$ olan $s, t \in [0, 1]$ vardır. 
 :::
 
 ::: hint exr:int-injective-path
-Madde 1 için: $I$ bir aralık olduğundan $f$'nin iki argümanı $I$'nın noktalarıdır ve farkları $(1 - t)(x' - x) + t(y' - y) > 0$'dır. Yani birbirinden farklıdırlar ve bire birlik $g(t) \ne 0$ verir. Madde 2 için: $g(0)$ ve $g(1)$ zıt işaretli olsaydı @thm:intermediate-value, $g$'nin bir sıfırını verirdi. Madde 3 için bir $x < x'$ çiftini sabitleyin; o zaman bütün çiftlerde $f(y') - f(y)$ aynı işaretlidir.
+Madde 1 için: $I$ bir aralık olduğundan $f$'nin iki argümanı $I$'nın noktalarıdır ve farkları $(1 - t)(x' - x) + t(y' - y) > 0$'dır. Yani birbirinden farklıdırlar ve birebirlik $g(t) \ne 0$ verir. Madde 2 için: $g(0)$ ve $g(1)$ zıt işaretli olsaydı @thm:intermediate-value, $g$'nin bir sıfırını verirdi. Madde 3 için bir $x < x'$ çiftini sabitleyin; o zaman bütün çiftlerde $f(y') - f(y)$ aynı işaretlidir.
 :::
 
 ::: hint exr:int-exactly-twice

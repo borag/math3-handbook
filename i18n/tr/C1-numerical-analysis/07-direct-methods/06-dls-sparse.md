@@ -64,7 +64,7 @@ Yeni elemanlar $i, j \ne k$ için $a'_{ij} = a_{ij} - a_{ik} a_{kj} / a_{kk}$ il
 
 Örnek: @fig:dls-arrow (a) içinde ilk köşenin 7 komşusu vardır, diğerlerinin 1. En küçük derece sıralaması önce diğerlerini yok eder, bu da (b) sırasıdır.
 
-@fig:dls-laplacian-fill bir ızgaranın doğal sırasını en küçük derece sıralamasıyla karşılaştırır. Satır satır numaralanan doğal sırada matris, $m \times m$ ızgara için $p = q = m$ olan bir bant matristir ve bant tamamen dolar: çarpanın yaklaşık $n m = n^{3/2}$ elemanı vardır. En küçük derece sıralaması $m = 12$ için bile yaklaşık yüzde 40 daha az eleman verir ve kazanç $m$ ile artar.
+@fig:dls-laplacian-fill bir ızgaranın doğal sırasını en küçük derece sıralamasıyla karşılaştırır. Satır satır numaralanan doğal sırada matris, $m \times m$ ızgara için $p = q = m$ olan bir bant matristir ve bant tamamen dolar: çarpanın yaklaşık $n m = n^{3/2}$ elemanı vardır. En küçük derece sıralaması $m = 12$ için bile yaklaşık $\%40$ daha az eleman verir ve kazanç $m$ ile artar.
 
 ::: figure fig:dls-laplacian-fill {fig=c1-dls-laplacian-fill width=0.9}
 $12 \times 12$ ızgaradaki beş noktalı Laplace operatörünün Cholesky çarpanı $L$'nin sıfırdan farklı eleman deseni; $n = 144$ ve alt üçgeninde 408 sıfırdan farklı eleman vardır. Siyah noktalar $A$'nın elemanları, vurgulu noktalar dolgudur. (a) Doğal sırada genişliği 12 olan bant tamamen dolar: 1739 eleman. (b) En küçük derece sıralamasında: çoğu son satırlarda olmak üzere 1026 eleman.

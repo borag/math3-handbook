@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ftgt-fundamental
-1. $S_3$'ün altı alt grubu vardır, dolayısıyla $K$ ve $L$ dahil altı ara cisim vardır. Normal alt gruplar $\{1\}$, $A_3$ ve $S_3$'tür, bu yüzden cisimlerden üçü $K$ üzerinde Galois'dır: $L$, $A_3$ tarafından sabit bırakılan ikinci dereceden cisim ve $K$.
+1. $S_3$'ün altı alt grubu vardır, dolayısıyla $K$ ve $L$ dahil altı ara cisim vardır. Normal alt gruplar $\{1\}$, $A_3$ ve $S_3$'tür, bu yüzden cisimlerden üçü $K$ üzerinde Galois'dır: $L$, $A_3$ tarafından sabit bırakılan kuadratik cisim ve $K$.
 2. $\lvert\operatorname{Gal}(L/E)\rvert = [L : E] = 12/3 = 4$.
 3. $\mathbb{Q}(\sqrt 2) = L^{\langle\tau\rangle}$ ve $\mathbb{Q}(\sqrt 6) = L^{\langle\sigma\tau\rangle}$. $\tau$ ve $\sigma\tau$ tarafından üretilen alt grup $V_4$'ün tamamıdır, bu yüzden $\mathbb{Q}(\sqrt 2) \cap \mathbb{Q}(\sqrt 6) = L^{V_4} = \mathbb{Q}$. $\langle\tau\rangle \cap \langle\sigma\tau\rangle$ kesişimi $\{1\}$'dir, bu yüzden bileşik cisim $L$'dir.
 :::
@@ -171,7 +171,7 @@ $M$, $L$'nin üreteçlerinin ayrılabilir olan farklı minimal polinomlarının 
 ::: solution exr:ftgt-galois1846
 1. $\sigma \in \operatorname{Gal}(f)$ ve $\pi = \pi_\sigma$ olsun. $P(\alpha_1, \dots, \alpha_n) = 0$ ise $\sigma$'yı uygulayın. $\sigma$, $P$'nin katsayılarını sabit bırakır, bu yüzden $0 = \sigma(P(\alpha_1, \dots, \alpha_n)) = P(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$. Yani $\pi$ kabul edilebilirdir.
 
-Tersine, $\pi$ kabul edilebilir olsun. $\alpha_i$'ler cebirsel olduğundan, $L = K(\alpha_1, \dots, \alpha_n)$ cisminin her elemanı $K$ üzerinde bir $Q$ polinomu için $Q(\alpha_1, \dots, \alpha_n)$ biçimindedir. $\sigma(Q(\alpha_1, \dots, \alpha_n)) = Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$ tanımlayın. $Q(\alpha) = Q'(\alpha)$ ise $P = Q - Q'$ bir bağıntıdır, bu yüzden $Q(\alpha_\pi) = Q'(\alpha_\pi)$ olur ve $\sigma$ iyi tanımlıdır. Toplamları ve çarpımları korur ve $K$'yı sabit bırakır, yani $K$ üzerinde bir $L \to L$ cisim homomorfizmasıdır. Bire birdir ve $L$, $K$ üzerinde sonlu boyutludur, bu yüzden örtendir. Demek ki $\sigma \in \operatorname{Gal}(f)$ ve $\sigma(\alpha_i) = \alpha_{\pi(i)}$, yani $\pi = \pi_\sigma$.
+Tersine, $\pi$ kabul edilebilir olsun. $\alpha_i$'ler cebirsel olduğundan, $L = K(\alpha_1, \dots, \alpha_n)$ cisminin her elemanı $K$ üzerinde bir $Q$ polinomu için $Q(\alpha_1, \dots, \alpha_n)$ biçimindedir. $\sigma(Q(\alpha_1, \dots, \alpha_n)) = Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)})$ tanımlayın. $Q(\alpha) = Q'(\alpha)$ ise $P = Q - Q'$ bir bağıntıdır, bu yüzden $Q(\alpha_\pi) = Q'(\alpha_\pi)$ olur ve $\sigma$ iyi tanımlıdır. Toplamları ve çarpımları korur ve $K$'yı sabit bırakır, yani $K$ üzerinde bir $L \to L$ cisim homomorfizmasıdır. Birebirdir ve $L$, $K$ üzerinde sonlu boyutludur, bu yüzden örtendir. Demek ki $\sigma \in \operatorname{Gal}(f)$ ve $\sigma(\alpha_i) = \alpha_{\pi(i)}$, yani $\pi = \pi_\sigma$.
 2. $a = Q(\alpha_1, \dots, \alpha_n)$ olsun ve her kabul edilebilir $\pi$ için $Q(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)}) = a$ olduğunu varsayın. Madde 1'e göre her $\sigma \in G = \operatorname{Gal}(f)$ için $\sigma(a) = a$'dır. $L$, ayrılabilir $f$'nin parçalanma cismi olduğundan @thm:ftgt-galois-equiv teoreminin (d) koşulu $L^G = K$ verir, yani $a \in K$.
 :::
 

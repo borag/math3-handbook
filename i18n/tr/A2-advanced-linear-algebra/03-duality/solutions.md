@@ -91,7 +91,7 @@ $p = a + bx + cx^2$ yazın.
 :::
 
 ::: solution exr:dual-onto-injective
-@thm:dual-map-rank gereğince $\operatorname{im} T' = (\ker T)^0$. @eq:dual-annihilator-dimension gereğince $\dim (\ker T)^0 = \dim V - \dim \ker T$. Böylece $T'$, boyutu $\dim V$ olan $V^{*}$ üzerine ancak ve ancak $\dim \ker T = 0$ ise, yani $T$ bire bir ise örtendir.
+@thm:dual-map-rank gereğince $\operatorname{im} T' = (\ker T)^0$. @eq:dual-annihilator-dimension gereğince $\dim (\ker T)^0 = \dim V - \dim \ker T$. Böylece $T'$, boyutu $\dim V$ olan $V^{*}$ üzerine ancak ve ancak $\dim \ker T = 0$ ise, yani $T$ birebir ise örtendir.
 :::
 
 ::: solution exr:dual-rules
@@ -155,13 +155,13 @@ $\varphi = \sum_i c_i \varphi_i$ ise $\varphi$, bütün $\varphi_i$'lerin sıfı
 :::
 
 ::: solution exr:dual-erdos-kaplansky
-1. $\psi \mapsto \psi|_B$ kısıtlaması doğrusaldır. Bire birdir, çünkü bir doğrusal dönüşüm bir taban üzerindeki değerleriyle belirlenir. @thm:fld-free-on-basis gereğince örtendir, çünkü $B$ üzerindeki her fonksiyon bir doğrusal dönüşüme genişler.
+1. $\psi \mapsto \psi|_B$ kısıtlaması doğrusaldır. Birebirdir, çünkü bir doğrusal dönüşüm bir taban üzerindeki değerleriyle belirlenir. @thm:fld-free-on-basis gereğince örtendir, çünkü $B$ üzerindeki her fonksiyon bir doğrusal dönüşüme genişler.
 2. Her vektör, bir $B$ tabanının sonlu bir $S$ alt kümesinin bir bileşimidir. $B$ sonsuz olduğundan $B$'nin $|B|$ tane sonlu alt kümesi vardır ve her biri en çok $\max(|F|, \aleph_0)$ vektör verir. Böylece $|V| \le |B| \cdot \max(|F|, \aleph_0) = \max(|F|, |B|)$. Tersine, $V$ içinde $B$ vardır ve bir taban vektörünün $cb$ katları da vardır, bu yüzden $|V| \ge \max(|F|, |B|)$.
 3. $a_1, \dots, a_k$ farklı olsun ve $\sum_j c_j u_{a_j} = 0$ olsun. İlk $k$ koordinat, matrisi $a_j$'lerin Vandermonde matrisi olan bir doğrusal denklem sistemi verir. Bu matris tersinirdir, bu yüzden bütün $c_j = 0$. Dolayısıyla $\dim F^B \ge |F|$. Birim diziler de bağımsızdır, bu yüzden $F^B$ sonsuz boyutludur. Madde 2 gereğince $|F^B| = \max(|F|, \dim F^B) = \dim F^B$. Ama $|F^B| = |F|^{\aleph_0}$, bu yüzden $\dim V^{*} = \dim F^B = |F|^{\aleph_0} \ge 2^{\aleph_0} > \aleph_0 = \dim V$.
 :::
 
 ::: solution exr:dual-trace-form-field
 1. $c = a + b\sqrt 2$ ile çarpma, $1$'i $a + b\sqrt 2$'ye ve $\sqrt 2$'yi $2b + a\sqrt 2$'ye gönderir. Matrisi $\begin{pmatrix} a & 2b \\ b & a \end{pmatrix}$'dir ve izi $2a$'dır.
-2. $c = u + v\sqrt 2$ ve $x = a + b\sqrt 2$ için $cx$ çarpımının rasyonel kısmı $ua + 2vb$'dir, bu yüzden $\operatorname{Tr}(cx) = 2ua + 4vb$. $K$'den dualine giden $c \mapsto \operatorname{Tr}(c \, \cdot)$ dönüşümü doğrusaldır. Bire birdir: her $x$ için $\operatorname{Tr}(cx) = 0$ ise $x = 1$ için $u = 0$ ve $x = \sqrt 2$ için $v = 0$ elde ederiz. İki uzayın da boyutu 2'dir, bu yüzden bir izomorfizmadır. $a + b\sqrt 2 \mapsto b$ fonksiyoneli için $2u = 0$ ve $4v = 1$ gerekir, yani $c = \frac{\sqrt 2}{4}$.
+2. $c = u + v\sqrt 2$ ve $x = a + b\sqrt 2$ için $cx$ çarpımının rasyonel kısmı $ua + 2vb$'dir, bu yüzden $\operatorname{Tr}(cx) = 2ua + 4vb$. $K$'den dualine giden $c \mapsto \operatorname{Tr}(c \, \cdot)$ dönüşümü doğrusaldır. Birebirdir: her $x$ için $\operatorname{Tr}(cx) = 0$ ise $x = 1$ için $u = 0$ ve $x = \sqrt 2$ için $v = 0$ elde ederiz. İki uzayın da boyutu 2'dir, bu yüzden bir izomorfizmadır. $a + b\sqrt 2 \mapsto b$ fonksiyoneli için $2u = 0$ ve $4v = 1$ gerekir, yani $c = \frac{\sqrt 2}{4}$.
 3. $s$ ile çarpmanın $1, s$ tabanındaki matrisi $\begin{pmatrix} 0 & t \\ 1 & 0 \end{pmatrix}$'dir ve izi 0'dır. $F$ içinde $a$ ile çarpmanın izi $2a = 0$'dır, çünkü $F$ içinde $2 = 0$. Böylece $\operatorname{Tr}$, $K$ üzerinde sıfırdır ve her $c$ için $x \mapsto \operatorname{Tr}(cx)$ sıfırdır. $K$'nin sıfırdan farklı fonksiyonelleri bu biçimde değildir. Bunun olduğu cisimlere ayrılabilir olmayan genişlemeler denir.
 :::

@@ -14,7 +14,7 @@ $$OP \cdot OP' = r^2.$$
 Bu dönüşümü $\iota_C$ ile, $C$'nin merkezi $a$ ve yarıçapı $r$ ise $\iota_{a,r}$ ile gösteririz.
 :::
 
-$C$'nin bir noktası sabit kalır, $C$'nin içindeki bir nokta dışarı gider, $O$'ya yakın bir nokta da çok uzağa gider. $OP' \cdot OP = r^2$ de olduğundan $\iota_C(P') = P$ olur, yani $\iota_C \circ \iota_C$ özdeşlik dönüşümüdür. Merkezin görüntüsü yoktur. Düzleme bir $\infty$ noktası ekler ve $\iota_C(O) = \infty$, $\iota_C(\infty) = O$ alırız. O zaman $\iota_C$, $\mathbb{C} \cup \{ \infty \}$ kümesinin bire bir örten bir dönüşümü olur.
+$C$'nin bir noktası sabit kalır, $C$'nin içindeki bir nokta dışarı gider, $O$'ya yakın bir nokta da çok uzağa gider. $OP' \cdot OP = r^2$ de olduğundan $\iota_C(P') = P$ olur, yani $\iota_C \circ \iota_C$ özdeşlik dönüşümüdür. Merkezin görüntüsü yoktur. Düzleme bir $\infty$ noktası ekler ve $\iota_C(O) = \infty$, $\iota_C(\infty) = O$ alırız. O zaman $\iota_C$, $\mathbb{C} \cup \{ \infty \}$ kümesinin birebir örten bir dönüşümü olur.
 
 ## Formül
 
@@ -43,7 +43,7 @@ $$A |z|^2 + \overline{B} z + B \overline{z} + C = 0,$$
 burada $A$ ve $C$ gerçek, $B$ karmaşık sayıdır ve $|B|^2 > AC$ olur. $A = 0$ ise kümeye $\infty$ noktasını da ekleriz.
 :::
 
-$(A, B, C)$ üçlüsü, küme tarafından $0$'dan farklı bir gerçek çarpana kadar belirlenir. $A \ne 0$ ise $A$'ya bölün. $|z + B/A|^2 = |z|^2 + (\overline{B} z + B \overline{z})/A + |B|^2/A^2$ eşitliğiyle denklem şu biçimi alır:
+$(A, B, C)$ üçlüsü, küme tarafından $0$'dan farklı bir gerçek çarpan farkıyla belirlenir. $A \ne 0$ ise $A$'ya bölün. $|z + B/A|^2 = |z|^2 + (\overline{B} z + B \overline{z})/A + |B|^2/A^2$ eşitliğiyle denklem şu biçimi alır:
 $$\Big| z + \frac{B}{A} \Big|^2 = \frac{|B|^2 - AC}{A^2},$$
 bu da merkezi $-B/A$ ve yarıçapı $\sqrt{|B|^2 - AC} / |A|$ olan çemberdir. $A = 0$ ise $B \ne 0$ olur ve denklem $2 \operatorname{Re}(\overline{B} z) + C = 0$ biçimini alır; bu, normali $B$ olan bir doğrudur. Tersine, $|z - c| = r$ çemberi $(1, -c, |c|^2 - r^2)$ üçlüsüdür (@prop:plane-circle) ve her doğrunun $A = 0$ olan bir üçlüsü vardır. $0$'dan geçen çemberler, $C = 0$ olan üçlülerdir.
 

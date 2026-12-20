@@ -53,7 +53,7 @@ Sabit yoğunluklu bir tel, birim çemberin üst yarısı boyunca uzanıyor: $0 \
 
 ## Bir vektör alanının eğrisel integrali
 
-Bir parçacığı $\mathbf{p}$ noktasından $\mathbf{q}$ noktasına giden doğru parçası boyunca hareket ettiren sabit bir $\mathbf{F}$ kuvveti $\mathbf{F} \cdot (\mathbf{q} - \mathbf{p})$ işini yapar. Yalnızca kuvvetin hareket doğrultusundaki bileşeni sayılır. Kuvvet değişiyorsa ve yol eğriyse, eğriyi $t_0 < t_1 < \dots < t_m$ anlarında kesin. Kısa bir parçada kuvvet neredeyse sabittir ve yer değiştirme $\boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \approx \boldsymbol{\gamma}'(t_i)(t_i - t_{i-1})$ olur. Böylece iş şu değere yakındır:
+Bir parçacığı $\mathbf{p}$ noktasından $\mathbf{q}$ noktasına giden doğru parçası boyunca hareket ettiren sabit bir $\mathbf{F}$ kuvveti $\mathbf{F} \cdot (\mathbf{q} - \mathbf{p})$ işini yapar. Yalnızca kuvvetin hareket yönündeki bileşeni sayılır. Kuvvet değişiyorsa ve yol eğriyse, eğriyi $t_0 < t_1 < \dots < t_m$ anlarında kesin. Kısa bir parçada kuvvet neredeyse sabittir ve yer değiştirme $\boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \approx \boldsymbol{\gamma}'(t_i)(t_i - t_{i-1})$ olur. Böylece iş şu değere yakındır:
 $$ \sum_{i=1}^m \mathbf{F}(\boldsymbol{\gamma}(t_i)) \cdot \big( \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \big) \approx \sum_{i=1}^m \mathbf{F}(\boldsymbol{\gamma}(t_i)) \cdot \boldsymbol{\gamma}'(t_i) \, (t_i - t_{i-1}) , $$
 bu da $\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$ fonksiyonunun integralinin bir Riemann toplamıdır.
 

@@ -6,16 +6,16 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısımda eşleniklik üç yolla tanımlanır: hom-kümeleri arasında doğal bire bir örten fonksiyonlarla, bir birim ve bir kobirimle ve evrensel oklarla. Üç tanım aynı kavramı verir ve her biri bazı örneklerde daha kolay kullanılır.
+Bu kısımda eşleniklik üç yolla tanımlanır: hom-kümeleri arasında doğal birebir örten fonksiyonlarla, bir birim ve bir kobirimle ve evrensel oklarla. Üç tanım aynı kavramı verir ve her biri bazı örneklerde daha kolay kullanılır.
 
-## Hom-kümeleri arasında doğal bire bir örten fonksiyonlar
+## Hom-kümeleri arasında doğal birebir örten fonksiyonlar
 
-@prop:adj-free-group içindeki bire bir örten fonksiyonda her yönde birer tane olmak üzere iki funktör ve hom-kümeleri arasında, iki yanda da doğal olan bir bire bir örten fonksiyon vardır. Genel biçim şudur.
+@prop:adj-free-group içindeki birebir örten fonksiyonda her yönde birer tane olmak üzere iki funktör ve hom-kümeleri arasında, iki yanda da doğal olan bir birebir örten fonksiyon vardır. Genel biçim şudur.
 
 ::: definition def:adj-adjunction (Eşleniklik)
 $\mathcal{C}$ ve $\mathcal{D}$ yerel olarak küçük kategoriler, $F \colon \mathcal{C} \to \mathcal{D}$ ve $G \colon \mathcal{D} \to \mathcal{C}$ de funktörler olsun. $F$ ile $G$ arasındaki bir **eşleniklik** (adjunction), $\mathcal{C}$'nin her $X$ nesnesi ve $\mathcal{D}$'nin her $Y$ nesnesi için birer tane olmak üzere
 $$ \varphi_{X, Y} \colon \mathcal{D}(F(X), Y) \to \mathcal{C}(X, G(Y)) , $$
-bire bir örten fonksiyonlardan oluşan ve $X$'te ve $Y$'de doğal olan bir ailedir: $\mathcal{C}$'deki her $u \colon X' \to X$ morfizması, $\mathcal{D}$'deki her $h \colon F(X) \to Y$ ve $k \colon Y \to Y'$ morfizması için
+birebir örten fonksiyonlardan oluşan ve $X$'te ve $Y$'de doğal olan bir ailedir: $\mathcal{C}$'deki her $u \colon X' \to X$ morfizması, $\mathcal{D}$'deki her $h \colon F(X) \to Y$ ve $k \colon Y \to Y'$ morfizması için
 $$ \varphi_{X', Y'}(k \circ h \circ F(u)) = G(k) \circ \varphi_{X, Y}(h) \circ u . $$ {#eq:adj-natural}
 O zaman $F$'ye $G$ için bir **sol eşlenik** (left adjoint), $G$'ye de $F$ için bir **sağ eşlenik** (right adjoint) denir. Bunu $F \dashv G$ diye yazarız.
 :::
@@ -32,10 +32,10 @@ Elimizde üç örnek var.
 2. Serbest modül funktörü $S \mapsto R^{(S)}$, $U \colon \mathsf{Mod}_R \to \mathsf{Set}$ funktörünün sol eşleniğidir. $S \mapsto \mathbb{Z}[S]$ de $U \colon \mathsf{CRing} \to \mathsf{Set}$ funktörünün sol eşleniğidir. Bunlar @ex:adj-free-three ile gösterilmiştir.
 3. Serbest monoid funktörü $S \mapsto S^\ast$, $U \colon \mathsf{Mon} \to \mathsf{Set}$ funktörünün sol eşleniğidir.
 
-@fig:adj-hom-sets içindeki resim, üçüncü örneğin bire bir örten fonksiyonunu $S = \{a, b\}$ kümesi ve toplamaya göre $\mathbb{Z}/2$ monoidi için gösterir. Bir homomorfizma, $a$ ve $b$ üzerindeki değerleriyle belirlenir. Dört değer ikilisi dört homomorfizmayı verir: sıfır fonksiyonu, $a$ harflerinin sayısının $2$ modülündeki değeri, $b$ harflerinin sayısının $2$ modülündeki değeri ve uzunluğun $2$ modülündeki değeri.
+@fig:adj-hom-sets içindeki resim, üçüncü örneğin birebir örten fonksiyonunu $S = \{a, b\}$ kümesi ve toplamaya göre $\mathbb{Z}/2$ monoidi için gösterir. Bir homomorfizma, $a$ ve $b$ üzerindeki değerleriyle belirlenir. Dört değer ikilisi dört homomorfizmayı verir: sıfır fonksiyonu, $a$ harflerinin sayısının $2$ modülündeki değeri, $b$ harflerinin sayısının $2$ modülündeki değeri ve uzunluğun $2$ modülündeki değeri.
 
 ::: figure fig:adj-hom-sets {fig=f6-adj-hom-sets width=0.85}
-Serbest monoid eşlenikliğinin hom-kümeleri arasındaki doğal bire bir örten fonksiyon, iki ok sütunu olarak. Solda: $S = \{a, b\}$ üzerindeki serbest monoidden toplamaya göre $\mathbb{Z}/2$ monoidine giden dört monoid homomorfizması. Burada $|w|_a$, $w$ kelimesindeki $a$ harflerinin sayısıdır. Sağda: $S$'den $U(\mathbb{Z}/2)$'ye giden dört fonksiyon. Bire bir örten fonksiyon, bir $h$ homomorfizmasını harflere kısıtlamasına, yani $U(h) \circ \eta_S$ fonksiyonuna gönderir. Program, uzunluğu en çok $3$ olan kelimelerden $\mathbb{Z}/2$'ye giden bütün fonksiyonları listeler ve boş kelimeyi $0$'a, bir $uv$ art arda yazımını $h(u) + h(v)$'ye gönderenleri tutar. Tam olarak dört tanesinin kaldığını, bunların sol sütundaki dört fonksiyon olduğunu ve kısıtlamanın $S \to \mathbb{Z}/2$ fonksiyonları üzerine bire bir örten olduğunu kontrol eder.
+Serbest monoid eşlenikliğinin hom-kümeleri arasındaki doğal birebir örten fonksiyon, iki ok sütunu olarak. Solda: $S = \{a, b\}$ üzerindeki serbest monoidden toplamaya göre $\mathbb{Z}/2$ monoidine giden dört monoid homomorfizması. Burada $|w|_a$, $w$ kelimesindeki $a$ harflerinin sayısıdır. Sağda: $S$'den $U(\mathbb{Z}/2)$'ye giden dört fonksiyon. Birebir örten fonksiyon, bir $h$ homomorfizmasını harflere kısıtlamasına, yani $U(h) \circ \eta_S$ fonksiyonuna gönderir. Program, uzunluğu en çok $3$ olan kelimelerden $\mathbb{Z}/2$'ye giden bütün fonksiyonları listeler ve boş kelimeyi $0$'a, bir $uv$ art arda yazımını $h(u) + h(v)$'ye gönderenleri tutar. Tam olarak dört tanesinin kaldığını, bunların sol sütundaki dört fonksiyon olduğunu ve kısıtlamanın $S \to \mathbb{Z}/2$ fonksiyonları üzerine birebir örten olduğunu kontrol eder.
 :::
 
 ## Birim ve kobirim
@@ -77,12 +77,12 @@ $$ 1_{F(X)} = \varphi^{-1}(\eta_X) = \varepsilon_{F(X)} \circ F(\eta_X) , \qquad
 $$ \psi(\varphi(h)) = \varepsilon_Y \circ F(G(h)) \circ F(\eta_X) = h \circ \varepsilon_{F(X)} \circ F(\eta_X) = h . $$
 $f \colon X \to G(Y)$ için $\eta$'nın doğallığı ve ikinci üçgen özdeşliği şunu verir:
 $$ \varphi(\psi(f)) = G(\varepsilon_Y) \circ G(F(f)) \circ \eta_X = G(\varepsilon_Y) \circ \eta_{G(Y)} \circ f = f . $$
-Demek ki $\varphi$ ve $\psi$ birbirinin tersi olan bire bir örten fonksiyonlardır. @eq:adj-natural için $u \colon X' \to X$ ve $k \colon Y \to Y'$ olsun. $\eta$'nın doğallığı gereğince şu olur:
+Demek ki $\varphi$ ve $\psi$ birbirinin tersi olan birebir örten fonksiyonlardır. @eq:adj-natural için $u \colon X' \to X$ ve $k \colon Y \to Y'$ olsun. $\eta$'nın doğallığı gereğince şu olur:
 $$ \varphi(k \circ h \circ F(u)) = G(k) \circ G(h) \circ G(F(u)) \circ \eta_{X'} = G(k) \circ G(h) \circ \eta_X \circ u = G(k) \circ \varphi(h) \circ u . $$
 Son olarak $\varphi(1_{F(X)}) = \eta_X$ ve $\psi(1_{G(Y)}) = \varepsilon_Y$ olduğundan $\varphi$'nin birimi ve kobirimi $\eta$ ve $\varepsilon$'dur.
 :::
 
-Böylece bir eşleniklik, üçgen özdeşliklerini sağlayan bir $(F, G, \eta, \varepsilon)$ dörtlüsüdür ve hiçbir bire bir örten fonksiyon yazmadan bir eşlenikliği kontrol edebiliriz. @fig:adj-triangles içindeki resim iki özdeşliği çizer. Bir $X$ kümesi üzerindeki serbest monoidde $F(\eta_X)$ morfizması, bir $x_1 \cdots x_n$ kelimesini tek harfli kelimelerden oluşan $(x_1) \cdots (x_n)$ kelimesine çevirir ve $\varepsilon_{F(X)}$ bunları tekrar ardı ardına yazıp $x_1 \cdots x_n$ yapar. Bir $M$ monoidi için $\eta_{U(M)}$ fonksiyonu $m$'yi tek harfli $(m)$ kelimesine çevirir ve $U(\varepsilon_M)$ onu çarparak $m$'ye döndürür.
+Böylece bir eşleniklik, üçgen özdeşliklerini sağlayan bir $(F, G, \eta, \varepsilon)$ dörtlüsüdür ve hiçbir birebir örten fonksiyon yazmadan bir eşlenikliği kontrol edebiliriz. @fig:adj-triangles içindeki resim iki özdeşliği çizer. Bir $X$ kümesi üzerindeki serbest monoidde $F(\eta_X)$ morfizması, bir $x_1 \cdots x_n$ kelimesini tek harfli kelimelerden oluşan $(x_1) \cdots (x_n)$ kelimesine çevirir ve $\varepsilon_{F(X)}$ bunları tekrar ardı ardına yazıp $x_1 \cdots x_n$ yapar. Bir $M$ monoidi için $\eta_{U(M)}$ fonksiyonu $m$'yi tek harfli $(m)$ kelimesine çevirir ve $U(\varepsilon_M)$ onu çarparak $m$'ye döndürür.
 
 ::: figure fig:adj-triangles {fig=f6-adj-triangles width=0.9}
 Serbest monoid eşlenikliği için kontrol edilen iki üçgen özdeşliği. Solda: $F(\eta_X)$ ve ardından $\varepsilon_{F(X)}$, $F(X)$'in birim morfizmasıdır. Sağda: $\eta_{G(Y)}$ ve ardından $G(\varepsilon_Y)$, $G(Y)$'nin birim morfizmasıdır. Burada $F$ bir kümeyi kelimelerden oluşan serbest monoidine gönderir, $G$ yapıyı unutur, $\eta_X$ bir harfi uzunluğu bir olan kelimeye gönderir ve $\varepsilon_M$, bir $M$ monoidinin elemanlarından oluşan bir kelimenin çarpımını hesaplar. Program sol özdeşliği $X = \{a, b\}$ üzerinde uzunluğu en çok $3$ olan bütün kelimelerde kontrol eder: $F(\eta_X)$ bir kelimeyi tek harfli kelimelerinden oluşan kelimeye çevirir ve $\varepsilon_{F(X)}$ onları tekrar ardı ardına yazar. Sağ özdeşliği toplamaya göre $\mathbb{Z}/3$ monoidi ve çarpmaya göre $\{0, 1\}$ monoidi için kontrol eder: bir $m$ elemanı $(m)$ kelimesi olur ve bu kelime çarpılınca $m$ olur.
@@ -117,7 +117,7 @@ for y := 0; y < D.Objects; y++ {
 }
 ```
 
-`TestTriangles` testi, nesneleri $0$, $1$ ve $2$ olan ve morfizmaları $u \colon 0 \to 1$, $v \colon 0 \to 2$ ile $p \circ u = q \circ u = v$ koşulunu sağlayan $p, q \colon 1 \to 2$ olan bir $\mathcal{C}$ kategorisi alır. $0$ nesnesi başlangıç nesnesidir. $\mathsf{1}$, bir nesnesi ve bir morfizması olan kategori olsun, $F \colon \mathsf{1} \to \mathcal{C}$ funktörü $0$ nesnesini seçsin ve $G \colon \mathcal{C} \to \mathsf{1}$ tek funktör olsun. $y$'deki kobirim $0 \to y$ morfizmasıdır ve `Check`, $F \dashv G$ eşlenikliğini kabul eder. $F$ bunun yerine $1$ nesnesini seçerse kobirim olacak bir $1 \to 0$ morfizması yoktur, bu yüzden hiçbir seçim geçemez ve `Check` testin denediği seçimi reddeder. Genel olarak, bir $X$ nesnesini seçen $\mathsf{1} \to \mathcal{C}$ funktörü, ancak ve ancak $X$ başlangıç nesnesi ise $\mathcal{C} \to \mathsf{1}$ funktörünün sol eşleniğidir. Gerçekten, $\mathcal{C}(X, Y) \cong \mathsf{1}(\ast, \ast)$ bire bir örten fonksiyonu, her $Y$ için tek bir $X \to Y$ morfizması olduğunu söyler.
+`TestTriangles` testi, nesneleri $0$, $1$ ve $2$ olan ve morfizmaları $u \colon 0 \to 1$, $v \colon 0 \to 2$ ile $p \circ u = q \circ u = v$ koşulunu sağlayan $p, q \colon 1 \to 2$ olan bir $\mathcal{C}$ kategorisi alır. $0$ nesnesi başlangıç nesnesidir. $\mathsf{1}$, bir nesnesi ve bir morfizması olan kategori olsun, $F \colon \mathsf{1} \to \mathcal{C}$ funktörü $0$ nesnesini seçsin ve $G \colon \mathcal{C} \to \mathsf{1}$ tek funktör olsun. $y$'deki kobirim $0 \to y$ morfizmasıdır ve `Check`, $F \dashv G$ eşlenikliğini kabul eder. $F$ bunun yerine $1$ nesnesini seçerse kobirim olacak bir $1 \to 0$ morfizması yoktur, bu yüzden hiçbir seçim geçemez ve `Check` testin denediği seçimi reddeder. Genel olarak, bir $X$ nesnesini seçen $\mathsf{1} \to \mathcal{C}$ funktörü, ancak ve ancak $X$ başlangıç nesnesi ise $\mathcal{C} \to \mathsf{1}$ funktörünün sol eşleniğidir. Gerçekten, $\mathcal{C}(X, Y) \cong \mathsf{1}(\ast, \ast)$ birebir örten fonksiyonu, her $Y$ için tek bir $X \to Y$ morfizması olduğunu söyler.
 
 ## Evrensel oklar
 
@@ -138,11 +138,11 @@ $G \colon \mathcal{D} \to \mathcal{C}$ bir funktör olsun. O zaman $G$'nin bir s
 :::
 
 ::: proof
-$\varphi$, birimi $\eta$ olan bir $F \dashv G$ eşlenikliği olsun. @thm:adj-unit-counit gereğince $\varphi(h) = G(h) \circ \eta_X$ olur. $\varphi$ bire bir örten olduğundan her $f \colon X \to G(Y)$, tek bir $h$ için $G(h) \circ \eta_X$'e eşittir. Demek ki $(F(X), \eta_X)$ bir evrensel oktur.
+$\varphi$, birimi $\eta$ olan bir $F \dashv G$ eşlenikliği olsun. @thm:adj-unit-counit gereğince $\varphi(h) = G(h) \circ \eta_X$ olur. $\varphi$ birebir örten olduğundan her $f \colon X \to G(Y)$, tek bir $h$ için $G(h) \circ \eta_X$'e eşittir. Demek ki $(F(X), \eta_X)$ bir evrensel oktur.
 
 Tersine, her $X$ için bir $(A_X, \eta_X)$ evrensel oku seçin ve $F(X) = A_X$ alın. $u \colon X \to X'$ için $\eta_{X'} \circ u \colon X \to G(F(X'))$ morfizması, tek bir $h \colon F(X) \to F(X')$ için $G(h) \circ \eta_X$ biçiminde çarpanlara ayrılır ve $F(u) = h$ alırız. Böylece $G(F(u)) \circ \eta_X = \eta_{X'} \circ u$ olur, bu da $\eta$'nın doğallığıdır ve teklik, $F(u)$ için başka hiçbir seçimin $\eta$'yı doğal yapmadığını gösterir. $F$ bir funktördür: $1_{F(X)}$, $\eta_X$'i çarpanlara ayırır ve $F(u') \circ F(u)$, $\eta_{X''} \circ u' \circ u$'yu çarpanlara ayırır, bu yüzden teklik gereğince bunlar $F(1_X)$ ve $F(u' \circ u)$'dur.
 
-$h \colon F(X) \to Y$ için $\varphi(h) = G(h) \circ \eta_X$ olsun. Evrensel özellik gereğince bu bire bir örtendir. $\varphi(k \circ h) = G(k) \circ \varphi(h)$ olduğundan $Y$'de doğaldır. $X$'te de doğaldır, çünkü $u \colon X' \to X$ için şu olur:
+$h \colon F(X) \to Y$ için $\varphi(h) = G(h) \circ \eta_X$ olsun. Evrensel özellik gereğince bu birebir örtendir. $\varphi(k \circ h) = G(k) \circ \varphi(h)$ olduğundan $Y$'de doğaldır. $X$'te de doğaldır, çünkü $u \colon X' \to X$ için şu olur:
 $$ \varphi(h \circ F(u)) = G(h) \circ G(F(u)) \circ \eta_{X'} = G(h) \circ \eta_X \circ u = \varphi(h) \circ u . $$
 Demek ki $\varphi$ bir eşlenikliktir ve $\varphi(1_{F(X)}) = \eta_X$ onun birimidir.
 :::

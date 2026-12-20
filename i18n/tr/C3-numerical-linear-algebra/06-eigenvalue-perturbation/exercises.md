@@ -84,7 +84,7 @@ $H_\phi = (e^{-i \phi} A + e^{i \phi} A^{*}) / 2$ olsun.
 :::
 
 ::: exercise exr:ept-gershgorin {level=4 source=gershgorin1931}
-Gershgorin'in makalesini okuyun. @fig:ept-bauer-fike içindeki gibi, $V^{-1} (A + E) V$ matrisine onun teoremini uygulayarak, $\lVert V^{-1} E V \rVert_\infty$ değeri en küçük boşluğun yarısından küçük olduğunda $A + E$ matrisinin özdeğerlerini $A$ matrisinin özdeğerleriyle bire bir eşleyin. Bir köşegen benzerliğin bir daireyi küçültürken diğerlerini nasıl büyütebileceğini açıklayın.
+Gershgorin'in makalesini okuyun. @fig:ept-bauer-fike içindeki gibi, $V^{-1} (A + E) V$ matrisine onun teoremini uygulayarak, $\lVert V^{-1} E V \rVert_\infty$ değeri en küçük boşluğun yarısından küçük olduğunda $A + E$ matrisinin özdeğerlerini $A$ matrisinin özdeğerleriyle birebir eşleyin. Bir köşegen benzerliğin bir daireyi küçültürken diğerlerini nasıl büyütebileceğini açıklayın.
 :::
 
 ::: exercise exr:ept-convection {level=3 compute=true}

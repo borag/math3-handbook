@@ -43,7 +43,7 @@ Küp için, düşey eksen etrafında $90$ derecelik bir dönmenin devirleri $\{\
 $n$ boncuklu ve $k$ renkli bir **kolye** (necklace), $\{0, 1, \dots, n - 1\}$ yerlerinin $k$ renkle boyamalarının $C_n$ devirli grubu altındaki bir yörüngesidir.
 :::
 
-Yerlerin bir boyaması $n$ uzunluğunda bir kelimedir, bu yüzden bir kolye, D1 ve Bölüm 7'deki gibi çevirmelere göre bir kelimedir. $\rho^r$ çevirmesi $i$'yi $i + r$'ye gönderir, bu yüzden $i$'den geçen devri $n$ modunda $i + \{0, r, 2r, \dots\}$ kümesidir. @fig:pol-fixed-points içindeki resim bu devirleri $n = 6$ için gösterir.
+Yerlerin bir boyaması $n$ uzunluğunda bir kelimedir, bu yüzden bir kolye, D1 ve Bölüm 7'deki gibi çevirme farkıyla bir kelimedir. $\rho^r$ çevirmesi $i$'yi $i + r$'ye gönderir, bu yüzden $i$'den geçen devri $n$ modunda $i + \{0, r, 2r, \dots\}$ kümesidir. @fig:pol-fixed-points içindeki resim bu devirleri $n = 6$ için gösterir.
 
 ::: figure fig:pol-fixed-points {fig=d2-pol-fixed-points width=1.0}
 6 boncuklu bir kolyenin yerlerinin 6 çevirmesi. Her altıgende oklar $i$'yi $i + r$'ye bağlar ve $\rho^r$'nin her devrinin kendi rengi vardır. Her altıgenin altında devirlerin sayısı $\gcd(r, 6)$ ve $\rho^r$'nin sabitlediği ikili kelimelerin sayısı $2^{\gcd(r, 6)}$ yazılıdır. $64, 2, 4, 8, 4, 2$ sayılarının ortalaması $84/6 = 14$'tür.
@@ -62,7 +62,7 @@ $\gcd(r, n) = n/d$ olan $r$ değerleri, $0 \le j < d$ ve $\gcd(j, d) = 1$ olmak 
 
 $n = 6$ ve $k = 2$ için formül $(2^6 + 2^3 + 2 \cdot 2^2 + 2 \cdot 2)/6 = 14$ verir, @fig:pol-fixed-points ve @eq:smb-necklaces içindeki gibi. $n$ boncuklu kolyeler, Bölüm 9'daki ilkel kolyelerle ilişkilidir. @lem:mob-primitive gereğince her kolye, $d \mid n$ uzunluğunda ilkel bir $u$ için $u^{n/d}$ kelimesinin yörüngesidir. Böylece $N_k(n) = \sum_{d \mid n} M_k(d)$ olur, burada $M_k$, @eq:mob-lyndon içindeki sayıdır.
 
-Formülün sayı kuramsal bir sonucu vardır.
+Formülün sayı teorik bir sonucu vardır.
 
 ::: corollary cor:pol-fermat (Fermat'nın küçük teoremi)
 $p$ bir asal ve $k \ge 1$ olsun. O zaman $N_k(p) = (k^p - k)/p + k$ olur ve $p$, $k^p - k$'yı böler.

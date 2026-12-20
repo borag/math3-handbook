@@ -62,7 +62,7 @@ Bazı dağılımlardan, başka dağılımlarla ilişkileri sayesinde kolayca ör
 
 Diğer dağılımlar için reddetme denen bir yöntem, istenen yoğunluğun üstündeki basit bir yoğunluğun altından noktalar çeker ve istenen yoğunluğun altında kalan noktaları tutar. Luc Devroye (1986) yüzlerce dağılım için bu tür yöntemleri bir araya getirir [@devroye1986] ve Bölüm 13 reddetme yönteminin doğru olduğunu ispatlar.
 
-Bir karşı örnek: yalnızca bir sabit çarpan dışında bilinen bir yoğunluktan bu yöntemlerle örnek çekmek zordur. Bölüm 13 bu tür dağılımları Markov zincirleriyle ele alır.
+Bir karşı örnek: yalnızca bir sabit çarpan farkıyla bilinen bir yoğunluktan bu yöntemlerle örnek çekmek zordur. Bölüm 13 bu tür dağılımları Markov zincirleriyle ele alır.
 
 ::: pitfall pit:cl-log-zero (Sıfırın logaritması)
 Birçok üreteç $[0, 1)$ aralığında sayılar döndürür, bu yüzden küçük bir olasılıkla $U = 0$ olabilir. O zaman $-\ln(U)/\lambda$ değeri $+\infty$ olur ve program ya hata verir ya da yanlış bir değer döndürür. $[0, 1)$ üzerinde güvenli olan $-\ln(1 - U)/\lambda$ ifadesini kullanın ya da `Normal` fonksiyonunun yaptığı gibi $U = 0$ olduğunda yeniden çekin.

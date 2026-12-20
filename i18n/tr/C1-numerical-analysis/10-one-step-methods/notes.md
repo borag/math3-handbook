@@ -20,4 +20,4 @@ Bölüm 11, aşamalar yerine daha önceki birkaç değeri kullanan çok adımlı
 
 ## Başka kitaplar
 
-Hairer, Nørsett ve Wanner [@hairer1993], katı olmayan problemler için standart kaynaktır; mertebe koşullarını, ağaç kuramını ve adım uzunluğu kontrolünü eksiksiz işler. Butcher [@butcher2016], Runge-Kutta yöntemlerini, onların modern kuramının kurucusunun kaleminden derinlemesine ele alır. Iserles [@iserles2009] ile Süli ve Mayers [@suli2003], bu bölümün düzeyinde kısa ve açık girişler sunar. Hairer, Lubich ve Wanner [@hairer2006], geometrik integrasyon ve simplektik yöntemler üzerine temel kitaptır.
+Hairer, Nørsett ve Wanner [@hairer1993], katı olmayan problemler için standart kaynaktır; mertebe koşullarını, ağaç teorisini ve adım uzunluğu kontrolünü eksiksiz işler. Butcher [@butcher2016], Runge-Kutta yöntemlerini, onların modern teorisinin kurucusunun kaleminden derinlemesine ele alır. Iserles [@iserles2009] ile Süli ve Mayers [@suli2003], bu bölümün düzeyinde kısa ve açık girişler sunar. Hairer, Lubich ve Wanner [@hairer2006], geometrik integrasyon ve simplektik yöntemler üzerine temel kitaptır.

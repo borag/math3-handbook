@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Olasılık kuramındaki normal dağılımların yoğunlukları $e^{-q(\mathbf{x})}$ biçimindedir. Burada $q$ bir kuadratik formdur. Bir yoğunluk elde etmek için $e^{-q}$ fonksiyonunun $\mathbb{R}^n$ üzerindeki integraline bölmemiz gerekir. Bu kısım o integrali doğrusal bir değişken değiştirmeyle hesaplar. Aynı fikir, yani bir kuadratik formun kareler toplamı olduğu koordinatları seçmek, A1'de simetrik bir matrisin köşegen biçimi olarak karşımıza çıkmıştı.
+Olasılık teorisindeki normal dağılımların yoğunlukları $e^{-q(\mathbf{x})}$ biçimindedir. Burada $q$ bir kuadratik formdur. Bir yoğunluk elde etmek için $e^{-q}$ fonksiyonunun $\mathbb{R}^n$ üzerindeki integraline bölmemiz gerekir. Bu kısım o integrali doğrusal bir değişken değiştirmeyle hesaplar. Aynı fikir, yani bir kuadratik formun kareler toplamı olduğu koordinatları seçmek, A1'de simetrik bir matrisin köşegen biçimi olarak karşımıza çıkmıştı.
 
 ## Standart durum
 
@@ -37,7 +37,7 @@ $B(Q_a)$ paralelyüzleri $a$ ile birlikte büyür ve $\mathbb{R}^n$'yi doldurur.
 @fig:cov-ellipse-area değişken değiştirmeyi $n = 2$ için gösteriyor. $\mathbf{x} \cdot A\mathbf{x}$ ifadesinin düzey kümeleri, eksenleri $A$'nın özvektörleri doğrultusunda olan elipslerdir. $B$ dönüşümü çemberleri bu elipslere gönderir ve $1/\sqrt{\det A}$ çarpanı, $\mathbf{x} \cdot A\mathbf{x} \le 1$ elipsinin alanının $\pi$'ye bölünmüş hâlidir.
 
 ::: figure fig:cov-ellipse-area {fig=n2-ellipse-area width=0.85}
-$A = \begin{bmatrix} 1 & 1/2 \\ 1/2 & 1 \end{bmatrix}$ olmak üzere $x^2 + xy + y^2 = \mathbf{x} \cdot A\mathbf{x}$ formu. (a) $\mathbf{u}$-düzleminde $\lVert \mathbf{u} \rVert = 0.5, 1, 1.5$ çemberleri. (b) Bunların $B = Q\Lambda^{-1/2}$ altındaki görüntüleri, $x^2 + xy + y^2 = 0.25, 1, 2.25$ düzey eğrileridir. Özdeğerler $(1, 1)$ doğrultusunda $\frac32$, $(1, -1)$ doğrultusunda $\frac12$'dir, bu yüzden elipsler $(1, -1)$ doğrultusunda uzundur. Boyalı $x^2 + xy + y^2 \le 1$ elipsinin alanı $\pi/\sqrt{\det A} = 2\pi/\sqrt3 \approx 3.628$'dir.
+$A = \begin{bmatrix} 1 & 1/2 \\ 1/2 & 1 \end{bmatrix}$ olmak üzere $x^2 + xy + y^2 = \mathbf{x} \cdot A\mathbf{x}$ formu. (a) $\mathbf{u}$-düzleminde $\lVert \mathbf{u} \rVert = 0.5, 1, 1.5$ çemberleri. (b) Bunların $B = Q\Lambda^{-1/2}$ altındaki görüntüleri, $x^2 + xy + y^2 = 0.25, 1, 2.25$ düzey eğrileridir. Özdeğerler $(1, 1)$ yönünde $\frac32$, $(1, -1)$ yönünde $\frac12$'dir, bu yüzden elipsler $(1, -1)$ yönünde uzundur. Boyalı $x^2 + xy + y^2 \le 1$ elipsinin alanı $\pi/\sqrt{\det A} = 2\pi/\sqrt3 \approx 3.628$'dir.
 :::
 
 ::: example ex:cov-gauss-2d (Düzlemde bir Gauss fonksiyonu)
@@ -55,7 +55,7 @@ $$ \frac{1}{(2\pi)^{n/2} \sqrt{\det\Sigma}} \exp\Big( -\frac12 (\mathbf{x} - \bo
 fonksiyonunun integrali 1'dir. Bu fonksiyon, ortalaması $\boldsymbol{\mu}$ ve kovaryans matrisi $\Sigma$ olan, $\mathbb{R}^n$ üzerindeki normal dağılımın yoğunluğudur. $n = 1$ ve $\Sigma = (\sigma^2)$ için bu, P1'deki $\frac{1}{\sigma\sqrt{2\pi}} e^{-(x - \mu)^2 / (2\sigma^2)}$ yoğunluğudur. $\sqrt{\det\Sigma}$ çarpanı, standart normal bir vektörü bu vektöre dönüştüren doğrusal dönüşümün hacim çarpanıdır.
 
 ::: pitfall pit:cov-gauss-positive
-Formül pozitif tanımlı bir $A$ ister. Bir özdeğer 0 ya da negatifse, integrand özvektör doğrultusunda 0'a yakınsamaz ve integral sonsuzdur. Örneğin $x^2 + 3xy + y^2$ formunun matrisi için $\det A = 1 - \frac94 < 0$'dır ve @eq:cov-gauss-rn negatif bir sayının karekökünü almak zorunda kalırdı. $y = -x$ doğrusu boyunca form $-x^2$'dir ve integrand büyür.
+Formül pozitif tanımlı bir $A$ ister. Bir özdeğer 0 ya da negatifse, integrand özvektör yönünde 0'a yakınsamaz ve integral sonsuzdur. Örneğin $x^2 + 3xy + y^2$ formunun matrisi için $\det A = 1 - \frac94 < 0$'dır ve @eq:cov-gauss-rn negatif bir sayının karekökünü almak zorunda kalırdı. $y = -x$ doğrusu boyunca form $-x^2$'dir ve integrand büyür.
 :::
 
 ::: check chk:cov-gaussian

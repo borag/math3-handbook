@@ -14,7 +14,7 @@ Camille Jordan normal biçimi 1870'de, yerine koyma grupları üzerine yazdığ�
 
 1874'te bu iki çizgi, Jordan ile Leopold Kronecker arasındaki açık bir tartışmada buluştu [@brechenmacher2007]. Kronecker, bir kanonik biçimin ancak değişmezleri katsayılardan rasyonel işlemlerle hesaplanabiliyorsa yararlı olduğunu söyledi. Minörlerin en büyük ortak bölenleri böyle hesaplanabilir. Jordan'ın biçimi ise karakteristik polinomun köklerine ihtiyaç duyar. Jordan, kendi biçiminin daha basit olduğunu ve yapıyı bir bakışta gösterdiğini söyledi. İki görüş de bugün hâlâ kullanılıyor. Bölüm 7'deki değişmez çarpanlar ve rasyonel kanonik biçim her cisim üzerinde hesaplanır. Jordan biçimi ise karakteristik polinom parçalandığında yapıyı gösterir.
 
-@sec:jor-nilpotent kısmındaki nokta diyagramı, bir bölüntünün Young diyagramıdır ve @cor:jor-nilpotent-classes sonucundaki sayım, Jordan biçimini bölüntüler kuramına bağlar. Gene Golub ve James Wilkinson 1976'da Jordan biçiminin neden kayan noktalı sayılarla hesaplanamayacağını ve bir sayısal programın bunun yerine neyi hesaplayabileceğini açıkladı [@golubwilkinson1976].
+@sec:jor-nilpotent kısmındaki nokta diyagramı, bir bölüntünün Young diyagramıdır ve @cor:jor-nilpotent-classes sonucundaki sayım, Jordan biçimini bölüntüler teorisine bağlar. Gene Golub ve James Wilkinson 1976'da Jordan biçiminin neden kayan noktalı sayılarla hesaplanamayacağını ve bir sayısal programın bunun yerine neyi hesaplayabileceğini açıkladı [@golubwilkinson1976].
 
 ## Buradan nereye
 

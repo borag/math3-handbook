@@ -31,7 +31,7 @@ $f \colon X \to Y$ olsun ve $g, h \colon Y \to X$ morfizmaları $g \circ f = 1_X
 :::
 
 ::: exercise exr:cat-mono-ring {level=2}
-Bir halka homomorfizmasının ancak ve ancak bire bir ise $\mathsf{Ring}$ içinde bir monomorfizma olduğunu gösterin. $\mathbb{Z}[t]$ halkasının rolünü ayrıntılı yazın ve ispatın $\mathbb{Z}[t]$'nin hangi özelliğini kullandığını söyleyin.
+Bir halka homomorfizmasının ancak ve ancak birebir ise $\mathsf{Ring}$ içinde bir monomorfizma olduğunu gösterin. $\mathbb{Z}[t]$ halkasının rolünü ayrıntılı yazın ve ispatın $\mathbb{Z}[t]$'nin hangi özelliğini kullandığını söyleyin.
 :::
 
 ::: exercise exr:cat-epi-set {level=2}
@@ -74,7 +74,7 @@ Bu önerme, kitabın $g \circ f$ gösteriminde @def:cat-mono-epi içindeki iki s
 ::: exercise exr:cat-mono-divisible {level=3}
 1. @thm:cat-mono-concrete ispatını $\mathsf{Grp}$ ve $\mathsf{Top}$ için tam olarak yazın.
 2. Bir $D$ değişmeli grubuna, her $d \in D$ ve her $n \ge 1$ tam sayısı için $nx = d$ olacak şekilde bir $x \in D$ varsa *bölünebilir* denir. $\mathbb{Q}$ ve $\mathbb{Q}/\mathbb{Z}$'nin bölünebilir olduğunu ve bölünebilir bir grubun bir homomorfizma altındaki görüntüsünün bölünebilir olduğunu gösterin.
-3. $\mathsf{Ab}$'nin bölünebilir gruplardan oluşan tam alt kategorisinde, $\mathbb{Q} \to \mathbb{Q}/\mathbb{Z}$ bölüm dönüşümünün bir monomorfizma olduğunu gösterin. Demek ki bir monomorfizmanın bire bir olması gerekmez ve madde 1 bu kategoride geçersizdir.
+3. $\mathsf{Ab}$'nin bölünebilir gruplardan oluşan tam alt kategorisinde, $\mathbb{Q} \to \mathbb{Q}/\mathbb{Z}$ bölüm dönüşümünün bir monomorfizma olduğunu gösterin. Demek ki bir monomorfizmanın birebir olması gerekmez ve madde 1 bu kategoride geçersizdir.
 :::
 
 ::: exercise exr:cat-epi-dense {level=3}
@@ -88,7 +88,7 @@ $R$ bir tamlık bölgesi ve $S$, $0 \notin S$ olan bir çarpımsal küme olsun (
 ::: exercise exr:cat-slice-iso {level=3}
 $X$ bir küme olsun.
 
-1. $\mathsf{Set}/X$ içinde $p \colon A \to X$'ten $q \colon B \to X$'e giden bir $f$ morfizmasının ancak ve ancak $f$ bire bir örten ise $\mathsf{Set}/X$ içinde bir izomorfizma olduğunu gösterin.
+1. $\mathsf{Set}/X$ içinde $p \colon A \to X$'ten $q \colon B \to X$'e giden bir $f$ morfizmasının ancak ve ancak $f$ birebir örten ise $\mathsf{Set}/X$ içinde bir izomorfizma olduğunu gösterin.
 2. $p$ ve $q$'nun ancak ve ancak her $x \in X$ için $p^{-1}(x)$ ve $q^{-1}(x)$ liflerinin kardinalitesi aynı ise $\mathsf{Set}/X$ içinde izomorf nesneler olduğunu çıkarın.
 3. Nesneleri en çok $3$ elemanlı kümelerden gelen dönüşümler olan $\mathsf{Set}/\{0, 1\}$ tam alt kategorisinde kaç izomorf nesne sınıfı vardır?
 :::

@@ -13,7 +13,7 @@ reviewed_by: ""
 - Kesikli rastgele değişken, sayılabilir bir küme üzerinde yaşar. $p_X(x) = \mathbb{P}(X = x)$ olasılık kütle fonksiyonu negatif değildir ve toplamı 1'dir. $\mathbb{P}(X \in B)$, $p_X$'in $B$ üzerindeki toplamıdır (@prop:pmf-sums-to-one).
 - Bir $f_X$ yoğunluğu $F_X(x) = \int_{-\infty}^{x} f_X$ eşitliğini verir (@def:density). Olasılıklar alanlardır, tek noktaların olasılığı 0'dır ve $f_X$'in sürekli olduğu yerde $F_X' = f_X$ olur. Bir yoğunluk değeri bir olasılık değildir ve 1'i aşabilir.
 - Bazı rastgele değişkenler ne kesiklidir ne de yoğunluğa sahiptir: trafik ışığındaki bekleme gibi bir karışım ya da dağılım fonksiyonu sürekli olan Cantor dağılımı.
-- $Y = g(X)$ için $F_Y$'yi $\{g(X) \le y\}$ olaylarından bulun. Tersi $h$ olan pürüzsüz ve bire bir bir $g$ için $f_Y(y) = f_X(h(y)) \lvert h'(y) \rvert$ olur (@thm:density-transform).
+- $Y = g(X)$ için $F_Y$'yi $\{g(X) \le y\}$ olaylarından bulun. Tersi $h$ olan pürüzsüz ve birebir bir $g$ için $f_Y(y) = f_X(h(y)) \lvert h'(y) \rvert$ olur (@thm:density-transform).
 - $F^{-1}(u) = \inf \{ x : F(x) \ge u \}$ kantil fonksiyonu için ancak ve ancak $u \le F(x)$ ise $F^{-1}(u) \le x$ olur (@prop:rv-quantile-switch). $U$, $(0, 1)$ üzerinde düzgün ise $F^{-1}(U)$ rastgele değişkeninin dağılım fonksiyonu $F$'dir. Bu, bir rastgele değişkeni simüle etmenin ilk yöntemidir.
 - Bir örneklemin ampirik dağılım fonksiyonu gerçek dağılım fonksiyonuna yaklaşır ve en büyük uzaklık $D_n$, @sec:rv-quantiles kısmındaki deneyde $\frac{1}{\sqrt n}$ gibi küçülür.
 

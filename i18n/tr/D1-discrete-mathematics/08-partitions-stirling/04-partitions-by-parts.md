@@ -65,16 +65,16 @@ $\lambda = 5 + 3 + 3 + 1$ için dört parça en az 1, üç parça en az 2 ve en 
 $\lambda$, $n$'nin $\ell$ parçalı ve en büyük parçası $\lambda_1$ olan bir bölüntüsü olsun.
 
 1. $\lambda'$, $n$'nin $\lambda_1$ parçalı ve en büyük parçası $\ell$ olan bir bölüntüsüdür.
-2. $(\lambda')' = \lambda$, bu yüzden eşlenik alma, $n$'nin bölüntülerinden yine bu bölüntülere bire bir örten bir fonksiyondur.
+2. $(\lambda')' = \lambda$, bu yüzden eşlenik alma, $n$'nin bölüntülerinden yine bu bölüntülere birebir örten bir fonksiyondur.
 3. $n, k \ge 0$ olsun. $n$'nin tam olarak $k$ parçalı bölüntüleri, en büyük parçası tam olarak $k$ olan bölüntüleri kadardır. $n$'nin en çok $k$ parçalı bölüntüleri, bütün parçaları en çok $k$ olan bölüntüleri kadardır.
 :::
 
 ::: proof
 1. $j \le \lambda_1$ olan her $\lambda'_j$ en az 1'dir, çünkü $\lambda_1 \ge j$. $\lambda_i \ge j + 1$ ise $\lambda_i \ge j$ olur, bu yüzden $\lambda'_j \ge \lambda'_{j+1}$. $\sum_j \lambda'_j$ toplamı, $1 \le j \le \lambda_i$ olan $(i, j)$ ikililerini, yani diyagramın hücrelerini sayar, bu yüzden $n$'dir. $\lambda'$ bölüntüsünün parçaları $\lambda'_1, \dots, \lambda'_{\lambda_1}$'dir ve en büyüğü $\lambda'_1 = \ell$'dir.
 
-2. Parçalar büyükten küçüğe sıralıdır, bu yüzden $\lambda_i \ge j$ olan $i$ değerleri tam olarak $1, \dots, \lambda'_j$'dir. Dolayısıyla $\lambda_i \ge j$ koşulu ancak ve ancak $\lambda'_j \ge i$ ise sağlanır. $(i, j)$ hücresi ancak ve ancak $(j, i)$ hücresi $\lambda'$ diyagramındaysa $\lambda$ diyagramındadır ve $(\lambda')'$ diyagramı, $\lambda$ diyagramıdır. Kendi tersi olan bir fonksiyon bire bir örtendir.
+2. Parçalar büyükten küçüğe sıralıdır, bu yüzden $\lambda_i \ge j$ olan $i$ değerleri tam olarak $1, \dots, \lambda'_j$'dir. Dolayısıyla $\lambda_i \ge j$ koşulu ancak ve ancak $\lambda'_j \ge i$ ise sağlanır. $(i, j)$ hücresi ancak ve ancak $(j, i)$ hücresi $\lambda'$ diyagramındaysa $\lambda$ diyagramındadır ve $(\lambda')'$ diyagramı, $\lambda$ diyagramıdır. Kendi tersi olan bir fonksiyon birebir örtendir.
 
-3. Madde 1 ve 2 gereğince eşlenik alma, $k$ parçalı bölüntülerden en büyük parçası $k$ olanlara bire bir örten bir fonksiyondur. İkinci iddia için 0'dan $k$'ye kadar parça sayıları üzerinden toplayın.
+3. Madde 1 ve 2 gereğince eşlenik alma, $k$ parçalı bölüntülerden en büyük parçası $k$ olanlara birebir örten bir fonksiyondur. İkinci iddia için 0'dan $k$'ye kadar parça sayıları üzerinden toplayın.
 :::
 
 Teorem, bölüntülerin parça sayısına göre üreteç fonksiyonlarını verir. Bölüm 7'ye göre (@eq:gf-partitions-at-most), parçaları en çok $k$ olan bölüntülerin serisi $\prod_{j=1}^{k} \frac{1}{1 - x^j}$'dir ve madde 3 gereğince en çok $k$ parçalı bölüntülerin serisi de budur. En büyük parçası tam olarak $k$ olan bir bölüntü, bir $k$ parçası ile $n - k$'nin parçaları en çok $k$ olan bir bölüntüsünden oluşur. Böylece şunu buluruz:
@@ -82,7 +82,7 @@ $$ \sum_{n \ge 0} p_k(n) \, x^n = \frac{x^k}{(1 - x) (1 - x^2) \cdots (1 - x^k)}
 $k = 2$ için bu $x^2 / ((1 - x)(1 - x^2))$'dir ve basit kesirlere ayırma yine $\lfloor n/2 \rfloor$ verir.
 
 ::: example ex:ptn-self-conjugate (Kendine eşlenik bölüntüler)
-$\lambda' = \lambda$ ise bölüntü kendine eşleniktir, yani diyagramı köşegene göre simetriktir. 8'in bölüntüleri arasında bunlar $4 + 2 + 1 + 1$ ve $3 + 3 + 2$'dir. $4 + 2 + 1 + 1$ diyagramını, her biri geriye kalan ilk satırdan ve ilk sütundan oluşan kancalara ayırın: kancalar $7$ ve $1$ hücrelidir. $3 + 3 + 2$ için kancalar $5$ ve $3$ hücrelidir. Simetrik bir kancanın hücre sayısı tektir ve kancalar küçülür. @exr:ptn-self-conjugate alıştırması bunu, parçaları farklı ve tek olan bölüntülerle bir bire bir eşlemeye dönüştürür.
+$\lambda' = \lambda$ ise bölüntü kendine eşleniktir, yani diyagramı köşegene göre simetriktir. 8'in bölüntüleri arasında bunlar $4 + 2 + 1 + 1$ ve $3 + 3 + 2$'dir. $4 + 2 + 1 + 1$ diyagramını, her biri geriye kalan ilk satırdan ve ilk sütundan oluşan kancalara ayırın: kancalar $7$ ve $1$ hücrelidir. $3 + 3 + 2$ için kancalar $5$ ve $3$ hücrelidir. Simetrik bir kancanın hücre sayısı tektir ve kancalar küçülür. @exr:ptn-self-conjugate alıştırması bunu, parçaları farklı ve tek olan bölüntülerle bir birebir eşlemeye dönüştürür.
 :::
 
 ::: check chk:ptn-parts

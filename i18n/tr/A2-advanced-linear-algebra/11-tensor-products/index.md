@@ -22,7 +22,7 @@ Bölümün ilk teması bir tensörün rankıdır: tensörü toplam olarak veren 
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- tensör çarpımının evrensel özelliğini ifade etmek, $V \otimes W$'yi serbest bir uzayın bölüm uzayı olarak kurmak ve tek bir izomorfizmaya kadar tek olduğunu ispatlamak;
+- tensör çarpımının evrensel özelliğini ifade etmek, $V \otimes W$'yi serbest bir uzayın bölüm uzayı olarak kurmak ve tek bir izomorfizma farkıyla tek olduğunu ispatlamak;
 - $e_i \otimes f_j$ tabanıyla hesap yapmak, $V \otimes W$ içindeki bir tensörü matris olarak okumak ve rankını bulmak;
 - iki matrisin Kronecker çarpımını oluşturmak ve determinantını, izini, tersini ve özdeğerlerini çarpanlarınınkilerden hesaplamak;
 - $AXB = C$ ya da $AX + XB = C$ denklemini bir Kronecker matrisiyle doğrusal denklem sistemi olarak yazmak;

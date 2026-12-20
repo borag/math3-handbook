@@ -14,7 +14,7 @@ Bir oyuncu hilesiz bir madenî paranın atışlarına bahis oynuyor. Kazanç bah
 | kazanç $1$ olana kadar $1$ bahis, en çok $100$ tur | $0.0090$ | $0.9209$ | $-50$ |
 | ilk kazanca kadar $1, 2, 4, \ldots$ bahis, en çok $10$ bahis | $-0.0271$ | $0.9990$ | $-1023$ |
 
-Son iki kural oyunların çoğunda önde biter, ama ortalama kazanç örnekleme hatasına kadar $0$ kalır. Önde bitmenin kesin olasılıkları $0.4602$, $0.9204$ ve $1 - 2^{-10} = 0.99902$'dir ve her kesin ortalama kazanç $0$'dır. Seyrek görülen büyük kayıplar, sık görülen küçük kazançların bedelini öder. @fig:mart-opening ilk kuralın servetlerini gösteriyor.
+Son iki kural oyunların çoğunda önde biter, ama ortalama kazanç örnekleme hatası farkıyla $0$ kalır. Önde bitmenin kesin olasılıkları $0.4602$, $0.9204$ ve $1 - 2^{-10} = 0.99902$'dir ve her kesin ortalama kazanç $0$'dır. Seyrek görülen büyük kayıplar, sık görülen küçük kazançların bedelini öder. @fig:mart-opening ilk kuralın servetlerini gösteriyor.
 
 ::: figure fig:mart-opening {fig=p3-mart-opening width=1.0 panels=2}
 Bir oyuncu hilesiz bir madenî paranın her atışına $1$ bahis oynuyor. (a) Yirmi servet $S_0, \ldots, S_{100}$. (b) Her $n$ zamanında $10\,000$ servetin ortalaması $0$ yakınında kalır, servetler ise $\pm\sqrt{n}$ gibi yayılır.

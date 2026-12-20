@@ -1,16 +1,16 @@
 ---
-title: Çizgeler, izomorfizmaya göre
+title: Çizgeler, izomorfizma farkıyla
 source: content/D2-combinatorics/10-polya/05-pol-graphs.md
 source_hash: "ab92b8e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-D1, $[n]$ köşe kümesi üzerindeki çizgeleri saydı: bunların sayısı $2^{\binom{n}{2}}$'dir, her ikili kümesi için bir tane. Yalnızca köşelerinin adlarıyla birbirinden ayrılan iki çizge [[graph-isomorphism|izomorftur]] ve çizgeleri izomorfizmaya göre saymak daha zor bir problemdir. Pólya teoremi bunu doğru grupla çözer.
+D1, $[n]$ köşe kümesi üzerindeki çizgeleri saydı: bunların sayısı $2^{\binom{n}{2}}$'dir, her ikili kümesi için bir tane. Yalnızca köşelerinin adlarıyla birbirinden ayrılan iki çizge [[graph-isomorphism|izomorftur]] ve çizgeleri izomorfizma farkıyla saymak daha zor bir problemdir. Pólya teoremi bunu doğru grupla çözer.
 
 ## Boyamalar olarak çizgeler
 
-$X_n$, $[n]$ içindeki köşelerin $\binom{n}{2}$ tane $\{u, v\}$ ikilisinin kümesi olsun. $[n]$ üzerindeki bir çizge, $X_n$'nin iki renkle bir boyamasıdır: bir ikili ya ayrıttır ya da değildir. $[n]$'nin bir $\sigma$ permütasyonu ikilileri $\{u, v\} \mapsto \{\sigma(u), \sigma(v)\}$ ile hareket ettirir ve $X_n$'nin bu permütasyonları bir $S_n^{(2)}$ permütasyon grubu oluşturur; buna [ikili grup]{.idx} denir. İki çizge, ancak ve ancak bir $\sigma$ yeniden adlandırması birinin ayrıtlarını ötekinin ayrıtlarına götürüyorsa izomorftur. Demek ki izomorfizmaya göre çizgeler, $X_n$'nin boyamalarının $S_n^{(2)}$ altındaki yörüngeleridir.
+$X_n$, $[n]$ içindeki köşelerin $\binom{n}{2}$ tane $\{u, v\}$ ikilisinin kümesi olsun. $[n]$ üzerindeki bir çizge, $X_n$'nin iki renkle bir boyamasıdır: bir ikili ya ayrıttır ya da değildir. $[n]$'nin bir $\sigma$ permütasyonu ikilileri $\{u, v\} \mapsto \{\sigma(u), \sigma(v)\}$ ile hareket ettirir ve $X_n$'nin bu permütasyonları bir $S_n^{(2)}$ permütasyon grubu oluşturur; buna [ikili grup]{.idx} denir. İki çizge, ancak ve ancak bir $\sigma$ yeniden adlandırması birinin ayrıtlarını ötekinin ayrıtlarına götürüyorsa izomorftur. Demek ki izomorfizma farkıyla çizgeler, $X_n$'nin boyamalarının $S_n^{(2)}$ altındaki yörüngeleridir.
 
 $n \ge 3$ için $[n]$'nin farklı iki permütasyonu ikilileri farklı biçimde hareket ettirir. Bu yüzden ikili grubun $n!$ elemanı vardır ve devir indeksi $S_n$ üzerinden alınan bir ortalamadır. $\sigma$'nın ikililer üzerindeki devirleri, yalnızca $\sigma$'nın köşeler üzerindeki devirlerine bağlıdır.
 
@@ -37,10 +37,10 @@ $$ Z(S_4^{(2)}) = \tfrac{1}{24} \bigl( p_1^6 + 9 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2 p
 
 ## Sayım
 
-::: theorem thm:pol-graph-count (Çizgeler, izomorfizmaya göre)
-$n$ köşeli çizgelerin izomorfizmaya göre sayısı şudur:
+::: theorem thm:pol-graph-count (Çizgeler, izomorfizma farkıyla)
+$n$ köşeli çizgelerin izomorfizma farkıyla sayısı şudur:
 $$ g_n = \sum_m \frac{2^{c(m)}}{z_m} , $$ {#eq:pol-graph-count}
-burada toplam $S_n$'nin $m$ devir tipleri üzerinden alınır, $c(m)$ @eq:pol-pair-cycles eşitliğinden, $z_m$ de @lem:pol-cycle-type-count lemmasından gelir. $j$ ayrıtlı çizgelerin izomorfizmaya göre sayısını, $S_n^{(2)}$'nin devir indeksinde $p_k = 1 + y^k$ alındığında $y^j$'nin katsayısı verir.
+burada toplam $S_n$'nin $m$ devir tipleri üzerinden alınır, $c(m)$ @eq:pol-pair-cycles eşitliğinden, $z_m$ de @lem:pol-cycle-type-count lemmasından gelir. $j$ ayrıtlı çizgelerin izomorfizma farkıyla sayısını, $S_n^{(2)}$'nin devir indeksinde $p_k = 1 + y^k$ alındığında $y^j$'nin katsayısı verir.
 :::
 
 ::: proof
@@ -52,12 +52,12 @@ $$ 1 + y + 2 y^2 + 3 y^3 + 2 y^4 + y^5 + y^6 . $$
 @fig:pol-graphs-4 içindeki resim 11 çizgeyi gösterir. Sayıların sırası simetriktir, çünkü $j$ ayrıtlı bir çizgenin tümleyeni $6 - j$ ayrıtlıdır.
 
 ::: figure fig:pol-graphs-4 {fig=d2-pol-graphs-4 width=1.0}
-İzomorfizmaya göre 4 köşeli 11 çizge, ayrıt sayısına göre 0'dan 6'ya kadar sütunlar hâlinde. $1, 1, 2, 3, 2, 1, 1$ sütun büyüklükleri envanterin katsayılarıdır. 3 ayrıtlı çizgeler, yalıtılmış bir köşesi olan üçgen, yol ve yıldızdır; bunlar renklidir.
+İzomorfizma farkıyla 4 köşeli 11 çizge, ayrıt sayısına göre 0'dan 6'ya kadar sütunlar hâlinde. $1, 1, 2, 3, 2, 1, 1$ sütun büyüklükleri envanterin katsayılarıdır. 3 ayrıtlı çizgeler, yalıtılmış bir köşesi olan üçgen, yol ve yıldızdır; bunlar renklidir.
 :::
 
 @eq:pol-graph-count içindeki toplam, $n!$ permütasyondan çok daha az olan $n$ tam sayı bölüntüsü üzerinden alınır. @alg:pol-graph-count algoritması hesabın tamamıdır.
 
-::: algorithm alg:pol-graph-count (Çizgeler, izomorfizmaya göre)
+::: algorithm alg:pol-graph-count (Çizgeler, izomorfizma farkıyla)
 1. girdi: bir $n \ge 1$ sayısı
 2. $s \gets 0$
 3. $\sum_j j \, m_j = n$ olan her $m$ devir tipi için:
@@ -88,12 +88,12 @@ $g_n$'nin ilk değerleri şunlardır:
 $$ 1, 2, 4, 11, 34, 156, 1044, 12346, 274668, 12005168 \qquad (n = 1, \dots, 10) . $$
 @eq:pol-graph-count içindeki birim permütasyon terimi $2^{\binom{n}{2}}/n!$'dir ve toplamın büyük kısmını oluşturur. $n = 10$ için bu terim yaklaşık $9\,695\,870$, toplam ise $12\,005\,168$'dir ve $n$ büyüdükçe oran 1'e yakınsar [@harary1973]. Yani $n$ köşeli çizgelerin çoğunun birim permütasyondan başka simetrisi yoktur ve $n!$ adlandırmasının hepsi birbirinden farklıdır.
 
-Bir çizge, bağlantılı bileşenlerinin çoklu kümesidir ve iki çizge, ancak ve ancak bileşenlerinin çoklu kümeleri izomorfizmaya göre aynıysa izomorftur. Dolayısıyla çizgeler, boyutu köşe sayısı olan bağlantılı çizgelerin $\operatorname{MSET}$'idir ve @thm:smb-multiset gereğince şu eşitlik elde edilir:
+Bir çizge, bağlantılı bileşenlerinin çoklu kümesidir ve iki çizge, ancak ve ancak bileşenlerinin çoklu kümeleri izomorfizma farkıyla aynıysa izomorftur. Dolayısıyla çizgeler, boyutu köşe sayısı olan bağlantılı çizgelerin $\operatorname{MSET}$'idir ve @thm:smb-multiset gereğince şu eşitlik elde edilir:
 $$ 1 + \sum_{n \ge 1} g_n x^n = \prod_{n \ge 1} \frac{1}{(1 - x^n)^{c_n}} , $$
-burada $c_n$, bağlantılı çizgelerin izomorfizmaya göre sayısıdır. Bölüm 7'deki köklü ağaçlarda olduğu gibi bu, her $c_n$ değerini $g_1, \dots, g_n$ ve önceki $c_j$ değerlerinden bulur. Değerler $1, 1, 2, 6, 21, 112, 853, 11\,117, 261\,080, 11\,716\,571$'dir. @fig:pol-graph-counts içindeki resim iki sayımı D1'deki etiketli sayımla karşılaştırır.
+burada $c_n$, bağlantılı çizgelerin izomorfizma farkıyla sayısıdır. Bölüm 7'deki köklü ağaçlarda olduğu gibi bu, her $c_n$ değerini $g_1, \dots, g_n$ ve önceki $c_j$ değerlerinden bulur. Değerler $1, 1, 2, 6, 21, 112, 853, 11\,117, 261\,080, 11\,716\,571$'dir. @fig:pol-graph-counts içindeki resim iki sayımı D1'deki etiketli sayımla karşılaştırır.
 
 ::: figure fig:pol-graph-counts {fig=d2-pol-graph-counts width=0.85}
-$n = 1, \dots, 10$ için $n$ köşeli çizgelerin izomorfizmaya göre sayısı $g_n$ ve bağlantılı çizgelerin sayısı $c_n$, logaritmik ölçekte. Kesikli eğri, birim permütasyon terimi olan $2^{\binom{n}{2}}/n!$'dir. $n$ büyüdükçe üç eğri birbirine yaklaşır.
+$n = 1, \dots, 10$ için $n$ köşeli çizgelerin izomorfizma farkıyla sayısı $g_n$ ve bağlantılı çizgelerin sayısı $c_n$, logaritmik ölçekte. Kesikli eğri, birim permütasyon terimi olan $2^{\binom{n}{2}}/n!$'dir. $n$ büyüdükçe üç eğri birbirine yaklaşır.
 :::
 
 ::: check chk:pol-graphs

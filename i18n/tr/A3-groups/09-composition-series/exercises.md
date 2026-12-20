@@ -87,7 +87,7 @@ $G$ grubunun bir esas serisi, $G$ grubunun normal alt gruplarından oluşan $G =
 
 1. Sonlu bir grubun esas serisi olduğunu gösterin.
 2. @thm:jh-schreier teoreminin ispatındaki bütün $H_i$ ve $K_j$ grupları $G$ içinde normalse, bütün $H_{i,j}$ ve $K_{j,i}$ gruplarının da normal olduğunu gösterin.
-3. Sonlu bir grubun herhangi iki esas serisinin aynı uzunluğa ve sıra farkı dışında izomorf çarpanlara sahip olduğunu çıkarın.
+3. Sonlu bir grubun herhangi iki esas serisinin aynı uzunluğa ve sıra farkıyla izomorf çarpanlara sahip olduğunu çıkarın.
 4. $S_4$ için bir esas seri bulun ve bu serinin $V$ çarpanının basit olmadığını gösterin.
 :::
 

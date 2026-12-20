@@ -19,7 +19,7 @@ Bir $2 \times 2$ matrisi $(a, b, c, d) \in \mathbb{R}^4$ olarak yazın. $ad - bc
 :::
 
 ::: exercise exr:sie-curve-immersion {level=1}
-$c(t) = (t^3 - t, t^2)$ olsun. $c$'nin $\mathbb{R}$, $(-1, \infty)$ ve $(-1, 1)$ aralıklarının her birinde bir daldırma mı, bire bir bir daldırma mı yoksa pürüzsüz bir gömme mi olduğuna nedenleriyle karar verin. Aynısını $\mathbb{R}$ üzerinde $t \mapsto (t^3, t^2)$ için yapın.
+$c(t) = (t^3 - t, t^2)$ olsun. $c$'nin $\mathbb{R}$, $(-1, \infty)$ ve $(-1, 1)$ aralıklarının her birinde bir daldırma mı, birebir bir daldırma mı yoksa pürüzsüz bir gömme mi olduğuna nedenleriyle karar verin. Aynısını $\mathbb{R}$ üzerinde $t \mapsto (t^3, t^2)$ için yapın.
 :::
 
 ::: exercise exr:sie-eight-not-submanifold {level=2}
@@ -39,7 +39,7 @@ $C = \{ x^2 + y^2 = z^2 \}$ ve $C_+ = C \cap \{ z \ge 0 \}$ olsun.
 
 1. $C \setminus \{\mathbf{0}\}$ kümesinin $\mathbb{R}^3$ içinde boyutu $2$ olan gömülü bir altmanifold olduğunu gösterin.
 2. $(x, y, z) \mapsto (x, y)$ izdüşümünün $C_+$ kümesini $\mathbb{R}^2$ üzerine bir homeomorfizma ile götürdüğünü gösterin. Böylece $C_+$ bir topolojik manifolddur.
-3. $C_+$ kümesinin gömülü bir altmanifold olmadığını gösterin. Olduğunu varsayın, $\mathbf{0}$ noktasındaki teğet düzlemini $P$ alın ve $C_+$ kümesini, $P$'nin izdüşümünün bire bir olduğu bir koordinat düzlemine izdüşürün.
+3. $C_+$ kümesinin gömülü bir altmanifold olmadığını gösterin. Olduğunu varsayın, $\mathbf{0}$ noktasındaki teğet düzlemini $P$ alın ve $C_+$ kümesini, $P$'nin izdüşümünün birebir olduğu bir koordinat düzlemine izdüşürün.
 :::
 
 ::: exercise exr:sie-hopf-fibre {level=2}

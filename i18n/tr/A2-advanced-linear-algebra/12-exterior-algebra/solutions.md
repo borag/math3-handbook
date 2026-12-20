@@ -146,7 +146,7 @@ Bu, @prop:wedge-alternating-rules önermesinin 4. maddesidir. Mathlib lemmayı s
 :::
 
 ::: hint exr:wedge-n-minus-one
-$v \mapsto v \wedge \omega$ dönüşümü $v$'de doğrusaldır ve değerlerini $\Lambda^n V$ doğrusunda alır, bu yüzden $\varphi_\omega$ bir doğrusal formdur; $\omega$'da da doğrusaldır. Bire birdir: $\omega = \sum_T c_T e_T$ için, $i$'yi içermeyen $T$ kümesiyle $e_i \wedge \omega = \pm c_{T} e_{1 \cdots n}$ olur, bu yüzden $\varphi_\omega = 0$ ise bütün $c_T$'ler 0'dır. İki uzayın da boyutu $n$'dir, bu yüzden bu bir izomorfizmadır. $\omega \ne 0$ için $U = \ker \varphi_\omega$ olsun; $U$'nun boyutu $n - 1$'dir. $u_1, \dots, u_{n-1}$ onun bir tabanı ve $\eta = u_1 \wedge \dots \wedge u_{n-1} \ne 0$ olsun. Bu durumda $\varphi_\eta$, $U$ üzerinde 0 olan sıfırdan farklı bir formdur, bu yüzden $c \ne 0$ olmak üzere $\varphi_\eta = c\, \varphi_\omega$'dır ve $\omega = c^{-1} \eta$'dır.
+$v \mapsto v \wedge \omega$ dönüşümü $v$'de doğrusaldır ve değerlerini $\Lambda^n V$ doğrusunda alır, bu yüzden $\varphi_\omega$ bir doğrusal formdur; $\omega$'da da doğrusaldır. Birebirdir: $\omega = \sum_T c_T e_T$ için, $i$'yi içermeyen $T$ kümesiyle $e_i \wedge \omega = \pm c_{T} e_{1 \cdots n}$ olur, bu yüzden $\varphi_\omega = 0$ ise bütün $c_T$'ler 0'dır. İki uzayın da boyutu $n$'dir, bu yüzden bu bir izomorfizmadır. $\omega \ne 0$ için $U = \ker \varphi_\omega$ olsun; $U$'nun boyutu $n - 1$'dir. $u_1, \dots, u_{n-1}$ onun bir tabanı ve $\eta = u_1 \wedge \dots \wedge u_{n-1} \ne 0$ olsun. Bu durumda $\varphi_\eta$, $U$ üzerinde 0 olan sıfırdan farklı bir formdur, bu yüzden $c \ne 0$ olmak üzere $\varphi_\eta = c\, \varphi_\omega$'dır ve $\omega = c^{-1} \eta$'dır.
 :::
 
 ::: hint exr:wedge-charpoly

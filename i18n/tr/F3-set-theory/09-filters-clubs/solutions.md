@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:club-ulam
 1. Özellik 3. Limit ordinaller ile ardıl ordinaller ayrıktır ve ikisinin de tümleyeni sayılamazdır, bu yüzden ikisinin de $\mu$ değeri $0$'dır. Birleşimleri $\omega_1$ eksi $\{0\}$'dır ve $\mu = 1$ olur.
 2. Birleşim, $\beta > 5$ olan $\beta$'ların kümesidir. $A_{5, n}$ kümesi boş olabilir: $\beta > 5$ olan her $f_\beta$, $5$'i $0$'a gönderirse her $n \ge 1$ için $A_{5, n} = \emptyset$ olur.
-3. Her $\beta < \omega_1$ için bir tane olmak üzere $f_\beta$ bire bir fonksiyonlarının seçiminde. İspatın geri kalanı en küçük elemanları alır.
+3. Her $\beta < \omega_1$ için bir tane olmak üzere $f_\beta$ birebir fonksiyonlarının seçiminde. İspatın geri kalanı en küçük elemanları alır.
 :::
 
 ## Alıştırmalar
@@ -126,7 +126,7 @@ $C$, $S$ ile ayrık bir club olsun ve $\alpha \in S$ için $f(\alpha) = \sup (C 
 :::
 
 ::: solution exr:club-ulam
-$U$, $\lambda^+$ üzerinde böyle bir ultrafiltre olsun. Metinde olduğu gibi $U$, büyüklüğü en çok $\lambda$ olan hiçbir küme içermez ve en çok $\lambda$ kümenin birleşimi $U$ içindeyse kümelerden biri $U$ içindedir. Her $\beta < \lambda^+$ için $|\beta| \le \lambda$ olur. Seçimle $f_\beta : \beta \to \lambda$ bire bir fonksiyonlarını sabitleyin ve $\alpha < \lambda^+$ ile $\nu < \lambda$ için $A_{\alpha, \nu} = \{\beta : \alpha < \beta, f_\beta(\alpha) = \nu\}$ olsun. Bir satırdaki kümeler ayrıktır ve bir sütunun birleşimi $\{\beta : \beta > \alpha\}$'dır; bunun tümleyeninin büyüklüğü en çok $\lambda$'dır. Bu yüzden her $\alpha$ için bir $A_{\alpha, \nu}$ kümesi $U$ içindedir; $\nu_\alpha$ böyle en küçük $\nu$ olsun. $\lambda^+$'dan $\lambda$'ya giden $\alpha \mapsto \nu_\alpha$ dönüşümü bire bir değildir. $\nu_\alpha = \nu_{\alpha'}$ olan $\alpha \ne \alpha'$ iki indisi, $U$ içinde iki ayrık küme verir ve bu bir çelişkidir.
+$U$, $\lambda^+$ üzerinde böyle bir ultrafiltre olsun. Metinde olduğu gibi $U$, büyüklüğü en çok $\lambda$ olan hiçbir küme içermez ve en çok $\lambda$ kümenin birleşimi $U$ içindeyse kümelerden biri $U$ içindedir. Her $\beta < \lambda^+$ için $|\beta| \le \lambda$ olur. Seçimle $f_\beta : \beta \to \lambda$ birebir fonksiyonlarını sabitleyin ve $\alpha < \lambda^+$ ile $\nu < \lambda$ için $A_{\alpha, \nu} = \{\beta : \alpha < \beta, f_\beta(\alpha) = \nu\}$ olsun. Bir satırdaki kümeler ayrıktır ve bir sütunun birleşimi $\{\beta : \beta > \alpha\}$'dır; bunun tümleyeninin büyüklüğü en çok $\lambda$'dır. Bu yüzden her $\alpha$ için bir $A_{\alpha, \nu}$ kümesi $U$ içindedir; $\nu_\alpha$ böyle en küçük $\nu$ olsun. $\lambda^+$'dan $\lambda$'ya giden $\alpha \mapsto \nu_\alpha$ dönüşümü birebir değildir. $\nu_\alpha = \nu_{\alpha'}$ olan $\alpha \ne \alpha'$ iki indisi, $U$ içinde iki ayrık küme verir ve bu bir çelişkidir.
 :::
 
 ::: solution exr:club-tarski

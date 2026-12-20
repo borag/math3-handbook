@@ -14,7 +14,7 @@ Düzlemdeki iki $u$ ve $v$ vektörü bir paralelkenar gerer ve $\det[u \; v]$ bu
 
 Kama çarpımı determinantın kurallarına uyar: çok doğrusaldır ve alternedir. $\Lambda^k V$ dış kuvveti alterne dönüşümler için neyse, Bölüm 11'deki tensör çarpımı da çift doğrusal dönüşümler için odur. Elemanları $v_1 \wedge \dots \wedge v_k$ kama çarpımlarının toplamlarıdır ve $\dim V = n$ ise boyutu $\binom{n}{k}$ olur.
 
-$k = n$ için $\Lambda^n V$ uzayı bir doğrudur ve bir $T$ doğrusal dönüşümü bu doğru üzerinde $\det T$ sayısıyla çarparak etki eder. Bu, determinantı koordinatsız tanımlar. $k$ boyutlu bir alt uzay, bir çarpan dışında, $\Lambda^k V$'nin tek bir elemanıyla betimlenir; bu elemanın koordinatları Plücker koordinatlarıdır. $V$ üzerindeki bir iç çarpım $\Lambda^k V$ üzerinde de bir iç çarpım verir; bu iç çarpımda bir kama çarpımının uzunluğu bir hacimdir ve Hodge yıldızı A1'deki vektörel çarpımı içerir. Son kısım, elemanları polinomlar olan simetrik kuvvetleri kurar.
+$k = n$ için $\Lambda^n V$ uzayı bir doğrudur ve bir $T$ doğrusal dönüşümü bu doğru üzerinde $\det T$ sayısıyla çarparak etki eder. Bu, determinantı koordinatsız tanımlar. $k$ boyutlu bir alt uzay, bir çarpan farkıyla, $\Lambda^k V$'nin tek bir elemanıyla betimlenir; bu elemanın koordinatları Plücker koordinatlarıdır. $V$ üzerindeki bir iç çarpım $\Lambda^k V$ üzerinde de bir iç çarpım verir; bu iç çarpımda bir kama çarpımının uzunluğu bir hacimdir ve Hodge yıldızı A1'deki vektörel çarpımı içerir. Son kısım, elemanları polinomlar olan simetrik kuvvetleri kurar.
 
 ## Hedefler
 

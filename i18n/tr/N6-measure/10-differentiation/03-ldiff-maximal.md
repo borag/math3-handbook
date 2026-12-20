@@ -27,7 +27,7 @@ $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ fonksiyonu pozitif ölçülü bir küme
 Monoton yakınsaklık gereğince $\int_{B(0, k)} |f| \to \int |f| > 0$ olur, bu yüzden bir $R$ için $\beta = \int_{B(0, R)} |f| > 0$ bulunur. $|x| \ge R$ ise $B(0, R) \subseteq B(x, 2|x|)$ olur. Böylece $\kappa = \beta / (2^n m(B(0, 1)))$ için $Mf(x) \ge \beta / m(B(x, 2|x|)) = \kappa \, |x|^{-n}$ elde edilir. Ölçüsü $(2^n - 1) \, 2^{kn} R^n \, m(B(0, 1))$ olan $D_k = \{ 2^k R \le |x| < 2^{k+1} R \}$ kabuğu üzerinde $|x|^{-n} > 2^{-(k+1)n} R^{-n}$ olur. Bu yüzden $\int_{D_k} Mf \ge \kappa (1 - 2^{-n}) \, m(B(0, 1))$ bulunur. Bu, her $k \ge 0$ için aynı pozitif sayıdır ve kabuklar ayrıktır.
 :::
 
-Demek ki $f \in L^1$ için bile $Mf$, $L^1$ içinde değildir. Yine de ona yakındır. Markov eşitsizliği $m\{ |f| > \alpha \} \le \frac{1}{\alpha} \lVert f \rVert_1$ verir (@prop:lint-markov) ve $Mf$ aynı sınırı bir sabite kadar sağlar.
+Demek ki $f \in L^1$ için bile $Mf$, $L^1$ içinde değildir. Yine de ona yakındır. Markov eşitsizliği $m\{ |f| > \alpha \} \le \frac{1}{\alpha} \lVert f \rVert_1$ verir (@prop:lint-markov) ve $Mf$ aynı sınırı bir sabit farkıyla sağlar.
 
 ::: theorem thm:ldiff-maximal-inequality (Hardy-Littlewood maksimal eşitsizliği)
 $f \in L^1(\mathbb{R}^n)$ ve $\alpha > 0$ için

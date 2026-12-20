@@ -12,9 +12,9 @@ reviewed_by: ""
 İki elemanlı bir kümeden $S_3$'e giden bir fonksiyon ve onun serbest gruptan tanımladığı homomorfizma. Sol: $S = \{a, b\}$ kümesi, üreteçlerin içerilmesi $\eta_S \colon S \to U F(S)$, bir $\varphi \colon S \to U(S_3)$ fonksiyonu ve $\bar\varphi \colon F(S) \to S_3$ homomorfizması; $U(\bar\varphi)$ alttaki fonksiyonu kesikli çizgiyle gösterilir ve $U(\bar\varphi) \circ \eta_S = \varphi$. Sağ: $F(S)$ içindeki $e$, $a$, $b$, $ab$, $ba$ ve $b^2$ kelimeleri ile bunların $\varphi(a) = (1\,2)$ ve $\varphi(b) = (1\,2\,3)$ için $S_3$ içindeki görüntüleri. Program, uzunluğu en çok $4$ olan her indirgenmiş kelimeyi hesaplar. $uv$ kelimesinin uzunluğu en çok $4$ olan bütün $u$ ve $v$ için $\bar\varphi(uv) = \bar\varphi(u) \bar\varphi(v)$ olduğunu, $\bar\varphi$'nin $a$ ve $b$ üzerinde $\varphi$ ile uyuştuğunu ve $\bar\varphi$'nin $S_3$ üzerine örten olduğunu kontrol eder.
 :::
 
-Bu bölüm evrensel özelliği, iki kategorinin her birinde birer tane olmak üzere iki hom-kümesi arasındaki bire bir örten bir fonksiyon olarak okur:
+Bu bölüm evrensel özelliği, iki kategorinin her birinde birer tane olmak üzere iki hom-kümesi arasındaki birebir örten bir fonksiyon olarak okur:
 $$ \mathsf{Grp}(F(S), G) \cong \mathsf{Set}(S, U(G)) . $$
-Burada $F$ serbest funktör, $U$ ise unutkan funktördür. Bu bire bir örten fonksiyon $S$'de ve $G$'de doğaldır ve böyle doğal bir bire bir örten fonksiyon bir eşlenikliktir. Serbest funktör, unutkan funktörün sol eşleniğidir.
+Burada $F$ serbest funktör, $U$ ise unutkan funktördür. Bu birebir örten fonksiyon $S$'de ve $G$'de doğaldır ve böyle doğal bir birebir örten fonksiyon bir eşlenikliktir. Serbest funktör, unutkan funktörün sol eşleniğidir.
 
 Eşleniklikler her yerdedir. Bir grubun değişmelileştirmesi, ayrık ve aşikâr topolojiler, çarpım ve koçarpım, uzaylar arasındaki sürekli dönüşümler için üstel yasa, Stone-Čech kompaktlaştırması ve bir alt kümenin kapanışı, hepsi eşleniktir. Bir eşleniklik, iki üçgen özdeşliğini sağlayan iki doğal dönüşümden, yani bir birimden ve bir kobirimden oluşur ve bunlar ikinci bir tanım verir. Bir sağ eşlenik limitleri korur; bu yüzden grupların unutkan funktörü, bir sol eşleniği olduğu için limitleri korur. Kısmi sıralı kümeler arasında bir eşleniklik, bir Galois bağlantısıdır. Birimin ve kobirimin izomorfizma olduğu nesneler üzerinde her eşleniklik bir denkliktir.
 
@@ -24,7 +24,7 @@ Bir Go paketi olan `galois`, sonlu kısmi sıralı kümeler arasındaki monoton 
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- serbest grupların, serbest modüllerin, polinom halkalarının ve değişmelileştirmelerin evrensel özelliklerini hom-kümelerinin doğal bire bir örten fonksiyonları olarak yazmak;
+- serbest grupların, serbest modüllerin, polinom halkalarının ve değişmelileştirmelerin evrensel özelliklerini hom-kümelerinin doğal birebir örten fonksiyonları olarak yazmak;
 - bir eşlenikliği hom-kümeleriyle, üçgen özdeşliklerini sağlayan bir birim ve bir kobirimle ve evrensel oklarla tanımlamak ve bu üç tanım arasında geçiş yapmak;
 - kümeler, gruplar, halkalar, uzaylar ve kısmi sıralı kümeler arasındaki standart eşleniklikleri tanımak ve basit durumlarda bir funktörün sol ya da sağ eşleniği olup olmadığına karar vermek;
 - bir yansıtıcı alt kategoriyi anlatmak ve değişmeli gruplara, Hausdorff uzaylarına ve kompakt Hausdorff uzaylarına yansımayı hesaplamak;

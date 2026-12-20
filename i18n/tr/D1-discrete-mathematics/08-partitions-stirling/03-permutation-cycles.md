@@ -14,7 +14,7 @@ Solda: $[8]$ kümesinin $\sigma = 4\,7\,1\,3\,8\,6\,2\,5$ permütasyonu, her $i$
 
 ## Devirler
 
-$\sigma$, sonlu bir $A$ kümesinin bir permütasyonu olsun; $\sigma$'nın $i$ kez uygulanmasını $\sigma^i$ ile gösterin, $\sigma^0$ birim fonksiyon olsun. $a \in A$ olsun. $a, \sigma(a), \sigma^2(a), \dots$ elemanlarının hepsi sonlu $A$ kümesinde bulunur, bu yüzden bunlardan ikisi eşittir, örneğin $i < j$ için $\sigma^i(a) = \sigma^j(a)$. $\sigma$ bire bir olduğundan soldan $i$ kez $\sigma$'yı sadeleştirebiliriz ve $\sigma^{j-i}(a) = a$ buluruz. Demek ki $\sigma^\ell(a) = a$ olan en küçük bir $\ell \ge 1$ tam sayısı vardır. $a, \sigma(a), \dots, \sigma^{\ell-1}(a)$ elemanlarının hepsi birbirinden farklıdır: $0 \le i < j < \ell$ için $\sigma^i(a) = \sigma^j(a)$ olsaydı, aynı sadeleştirme $0 < j - i < \ell$ için $\sigma^{j-i}(a) = a$ verirdi ve bu, $\ell$ seçimine aykırı olurdu.
+$\sigma$, sonlu bir $A$ kümesinin bir permütasyonu olsun; $\sigma$'nın $i$ kez uygulanmasını $\sigma^i$ ile gösterin, $\sigma^0$ birim fonksiyon olsun. $a \in A$ olsun. $a, \sigma(a), \sigma^2(a), \dots$ elemanlarının hepsi sonlu $A$ kümesinde bulunur, bu yüzden bunlardan ikisi eşittir, örneğin $i < j$ için $\sigma^i(a) = \sigma^j(a)$. $\sigma$ birebir olduğundan soldan $i$ kez $\sigma$'yı sadeleştirebiliriz ve $\sigma^{j-i}(a) = a$ buluruz. Demek ki $\sigma^\ell(a) = a$ olan en küçük bir $\ell \ge 1$ tam sayısı vardır. $a, \sigma(a), \dots, \sigma^{\ell-1}(a)$ elemanlarının hepsi birbirinden farklıdır: $0 \le i < j < \ell$ için $\sigma^i(a) = \sigma^j(a)$ olsaydı, aynı sadeleştirme $0 < j - i < \ell$ için $\sigma^{j-i}(a) = a$ verirdi ve bu, $\ell$ seçimine aykırı olurdu.
 
 ::: definition def:cycle-decomposition (Devirler ve devir ayrışımı)
 $\sigma$, sonlu bir $A$ kümesinin bir permütasyonu olsun, $a \in A$ olsun ve $\ell \ge 1$, $\sigma^\ell(a) = a$ olan en küçük tam sayı olsun. $\sigma$'nın $a$ üzerinden geçen devri $(a \; \sigma(a) \; \cdots \; \sigma^{\ell-1}(a))$ listesidir ve $\ell$ onun uzunluğudur. Uzunluğu 1 olan bir devir, $\sigma$'nın bir sabit noktasıdır. $\sigma$'nın **devir ayrışımı** (cycle decomposition), farklı devirlerinin yan yana yazılmış listesidir.
@@ -26,14 +26,14 @@ $\sigma$, sonlu bir $A$ kümesinin bir permütasyonu olsun, $a \in A$ olsun ve $
 $\sigma$, sonlu bir $A$ kümesinin bir permütasyonu olsun.
 
 1. $\sigma$'nın devirlerinin eleman kümeleri $A$'nın bir bölüntüsünü oluşturur. Her $(a_1 \; a_2 \; \cdots \; a_\ell)$ devrinde $\sigma$, her $a_i$'yi $a_{i+1}$'e ve $a_\ell$'yi $a_1$'e gönderir.
-2. $\sigma$'nın devir ayrışımı, devirlerin sırası ve her devrin döndürülmesi dışında tektir.
+2. $\sigma$'nın devir ayrışımı, devirlerin sırası ve her devrin döndürülmesi farkıyla tektir.
 3. Tersine, $A$'nın her bölüntüsü ve her blok üzerinde seçilen her devirli sıra için, devirleri bu sıralarla bu bloklar olan tek bir permütasyon vardır.
 :::
 
 ::: proof
 1. $b = \sigma^i(a)$ olan bir $i \ge 0$ varsa $a \approx b$ yazın. Bu bağıntı $i = 0$ ile yansıyandır ve $\sigma^j(\sigma^i(a)) = \sigma^{i+j}(a)$ olduğundan geçişkendir. Simetriktir: $b = \sigma^i(a)$ olsun ve $\ell$, $a$ üzerinden geçen devrin uzunluğu olsun. $m \ell \ge i$ olacak biçimde bir $m$ seçin. O zaman $\sigma^{m\ell - i}(b) = \sigma^{m\ell}(a) = a$ olur. Demek ki $\approx$ bir denklik bağıntısıdır ve $a$'nın sınıfı, devrinin kümesi olan $\{a, \sigma(a), \dots, \sigma^{\ell-1}(a)\}$ kümesidir. @thm:equivalence-partition gereğince bu kümeler $A$'nın bir bölüntüsünü oluşturur. $\sigma$'nın bir devir üzerindeki kuralı, devrin tanımıdır.
 
-2. $a$ üzerinden geçen devir yalnızca $\sigma$'ya ve $a$'ya bağlıdır. Aynı sınıftan başka bir $b$ elemanı üzerinden geçen devir $(b \; \sigma(b) \; \cdots)$'dir, yani $a$ üzerinden geçen devrin bir döndürülmüşüdür. Demek ki her biri döndürme dışında belirli olan devirlerin kümesi, $\sigma$ tarafından belirlenir.
+2. $a$ üzerinden geçen devir yalnızca $\sigma$'ya ve $a$'ya bağlıdır. Aynı sınıftan başka bir $b$ elemanı üzerinden geçen devir $(b \; \sigma(b) \; \cdots)$'dir, yani $a$ üzerinden geçen devrin bir döndürülmüşüdür. Demek ki her biri döndürme farkıyla belirli olan devirlerin kümesi, $\sigma$ tarafından belirlenir.
 
 3. Bloklar devirli sıralarıyla verilsin. $\sigma(a)$, $a$'nın kendi bloğunda ondan sonra gelen eleman olsun; sonuncudan sonra ilk eleman gelir. $a$'yı kendisinden önceki elemana gönderen fonksiyon bir terstir, bu yüzden $\sigma$ bir permütasyondur ve devirleri, verilen sıralarla verilen bloklardır. Bu devirleri olan her permütasyon, madde 1 gereğince her $a$'yı kendisinden sonraki elemana gönderir, yani bu $\sigma$'dır.
 :::

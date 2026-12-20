@@ -11,7 +11,7 @@ reviewed_by: ""
 ## 28 grup
 
 ::: theorem thm:cls-table (Mertebesi en çok 15 olan gruplar)
-İzomorfizmaya kadar mertebesi en çok 15 olan tam 28 grup vardır ve bunlar aşağıdaki tabloda listelenmiştir. Mertebesi $n \leq 15$ olan her grup, tablodaki mertebesi $n$ olan gruplardan tek biriyle izomorftur.
+İzomorfizma farkıyla mertebesi en çok 15 olan tam 28 grup vardır ve bunlar aşağıdaki tabloda listelenmiştir. Mertebesi $n \leq 15$ olan her grup, tablodaki mertebesi $n$ olan gruplardan tek biriyle izomorftur.
 :::
 
 ::: proof
@@ -101,7 +101,7 @@ for len(queue) > 0 {
 }
 ```
 
-Gezinti başarısızlık olmadan biterse, her $x$ ve her $i$ için $f(x g_i) = f(x) f(g_i)$ olur. $y$'yi üreteçlerin çarpımı olarak yazmak $f(x y) = f(x) f(y)$ verir, yani $f$ bir homomorfizmadır ve aynı büyüklükteki kümeler arasında bire birdir. Listeler üzerindeki arama geriye dönüşlü bir döngüdür.
+Gezinti başarısızlık olmadan biterse, her $x$ ve her $i$ için $f(x g_i) = f(x) f(g_i)$ olur. $y$'yi üreteçlerin çarpımı olarak yazmak $f(x y) = f(x) f(y)$ verir, yani $f$ bir homomorfizmadır ve aynı büyüklükteki kümeler arasında birebirdir. Listeler üzerindeki arama geriye dönüşlü bir döngüdür.
 
 ```go file=examples/A3/smallgroups/smallgroups.go region=search
 var try func(i int) []int

@@ -53,7 +53,7 @@ $[-1, 1]$ üzerinde $T_1, \dots, T_4$ (gri) ve $T_5$ (vurgu) Chebyshev polinomla
 
 $x = \cos \theta$, $dx = -\sin \theta \, d\theta$ dönüşümü $(1 - x^2)^{-1/2}$ ağırlığını $d\theta$'ya çevirir:
 $$ \int_{-1}^{1} \frac{T_j(x) T_k(x)}{\sqrt{1 - x^2}} \, dx = \int_0^{\pi} \cos j\theta \cos k\theta \, d\theta = \begin{cases} 0 , & j \ne k , \\ \pi/2 , & j = k \ge 1 , \\ \pi , & j = k = 0 . \end{cases} $$ {#eq:bap-chebyshev-orth}
-Demek ki $T_k$ polinomları, $(-1, 1)$ üzerinde $(1 - x^2)^{-1/2}$ ağırlığına göre ortogonal polinomlardır ve @eq:bap-chebyshev-rec, ölçek farkı dışında onların üç terimli indirgeme bağıntısıdır (@thm:bap-three-term). @eq:bap-chebyshev-zeros ile verilen sıfırlar, @prop:bap-zeros-real önermesinin öngördüğü gibi gerçek, basit ve $(-1, 1)$ içindedir.
+Demek ki $T_k$ polinomları, $(-1, 1)$ üzerinde $(1 - x^2)^{-1/2}$ ağırlığına göre ortogonal polinomlardır ve @eq:bap-chebyshev-rec, ölçek farkıyla onların üç terimli indirgeme bağıntısıdır (@thm:bap-three-term). @eq:bap-chebyshev-zeros ile verilen sıfırlar, @prop:bap-zeros-real önermesinin öngördüğü gibi gerçek, basit ve $(-1, 1)$ içindedir.
 
 $[-1, 1]$ dışında kosinüslerle tanım geçerli olmaz ama polinom yine de tanımlıdır. $\lvert x \rvert \ge 1$ için
 $$ T_n(x) = \frac{1}{2} \Bigl( \bigl( x + \sqrt{x^2 - 1} \bigr)^{n} + \bigl( x - \sqrt{x^2 - 1} \bigr)^{n} \Bigr) , $$ {#eq:bap-chebyshev-outside}

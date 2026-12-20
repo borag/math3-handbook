@@ -10,7 +10,7 @@ reviewed_by: ""
 
 1873'te Francis Galton bir dergide şu soruyu sordu: bir ailedeki her erkeğin 0, 1, 2, ... oğlu olma olasılığı sabitse, aile adının sönme olasılığı nedir? Henry William Watson soruyu yanıtladı ve 1875'te iki kişi yanıtı birlikte yayımladı [@watson1875]. Watson, oğul sayısının üreten fonksiyonunu $G$ ile yazdı ve $n$'inci kuşağın üreten fonksiyonunun $G_n$ olduğunu, yani $G$'nin $n$'inci yinelemesi olduğunu gördü. Ayrıca sönme olasılığının $G(s) = s$ denkleminin bir kökü olduğunu gördü. Ama kök olarak 1'i aldı ve her aile adının sonunda söndüğü sonucuna vardı. Bu hata onlarca yıl sürdü. En küçük kökü ve hayatta kalma koşulu olan $\mu > 1$ koşulunu içeren tam yanıt daha sonra ortaya çıktı. David Kendall (1966) bu tarihi anlatır ve dallanma sürecinin nasıl büyük bir alana dönüştüğünü açıklar [@kendall1966].
 
-Üreten fonksiyonlar olasılık kuramından daha eskidir. Yolları, bölüntüleri ve zar toplamlarını sayarlar ve @ex:gf-three-dice içindeki yöntem kombinatoriğin bir klasiğidir. Ronald Graham, Donald Knuth ve Oren Patashnik (1994) birçok örnek verir [@graham1994].
+Üreten fonksiyonlar olasılık teorisinden daha eskidir. Yolları, bölüntüleri ve zar toplamlarını sayarlar ve @ex:gf-three-dice içindeki yöntem kombinatoriğin bir klasiğidir. Ronald Graham, Donald Knuth ve Oren Patashnik (1994) birçok örnek verir [@graham1994].
 
 ## Buradan nereye
 

@@ -142,7 +142,7 @@ for j := 0; j < g.NY; j++ {
 
 $\delta$, bir pikselin köşegeninin yarısı olsun ve bir piksel kümesini merkezlerinin kümesiyle özdeşleştirelim. Adım 3, $H(S_n)$ kümesini hesaplar ve her noktayı en çok $\delta$ kadar kaydırır, bu yüzden $d_H(S_{n+1}, H(S_n)) \le \delta$ olur. Üçgen eşitsizliği ve @thm:cmap-hutchinson gereğince şu olur:
 $$ d_H(S_{n+1}, F) \le \delta + L \, d_H(S_n, F) , \qquad \text{yani} \qquad d_H(S_n, F) \le L^n d_H(S_0, F) + \frac{\delta}{1 - L} . $$
-Kümelerin yinelenmesi, her adımda $\delta$ hatayla hesaplanan bir büzülmedir ve hatalar en çok $\delta/(1 - L)$ kadar toplanır. Testler, $(0, 0)$, $(1, 0)$ ve $(0, 1)$ köşeli Sierpiński üçgenini $2^k \times 2^k$ piksellik bir ızgara üzerinde kullanır. Yinelemenin, $i$ ve $j$ sayılarının ikili yazılışında ortak $1$ rakamı bulunmayan $3^k$ adet $(i, j)$ pikselinde durduğunu kontrol ederler. $k = 8$ için yineleme $9$ adım sonra durur.
+Kümelerin yinelenmesi, her adımda $\delta$ hatayla hesaplanan bir büzülmedir ve hatalar en çok $\delta/(1 - L)$ kadar toplanır. Testler, $(0, 0)$, $(1, 0)$ ve $(0, 1)$ köşeli Sierpiński üçgenini $2^k \times 2^k$ piksellik bir ızgara üzerinde kullanır. Yinelemenin, $i$ ve $j$ sayılarının ikili yazılışında ortak $1$ basamağı bulunmayan $3^k$ adet $(i, j)$ pikselinde durduğunu kontrol ederler. $k = 8$ için yineleme $9$ adım sonra durur.
 
 ::: check chk:cmap-fractals
 1. $\mathbb{R}$ içinde $d_H(\{ 0 \}, [0, 1])$ ve $d_H([0, 1], [0, 2])$ değerlerini bulun.

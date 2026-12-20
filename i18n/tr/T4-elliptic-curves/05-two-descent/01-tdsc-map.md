@@ -34,7 +34,7 @@ $$ \delta(T_1) = (-36, -6) = (-1, -6) , \quad \delta(T_2) = (6, 72) = (6, 2) , \
 ve $\delta(-3, 9) = (-3, -9) = (-3, -1)$ olur. $2P = (25/4, -35/8)$ noktası için $\delta(2P) = (25/4, 1/4) = (1, 1)$ çıkar. Bu bir rastlantı değildir.
 
 ::: theorem thm:tdsc-descent-hom (İniş dönüşümü bir homomorfizmadır)
-$K$, $2 \neq 0$ olan bir cisim olsun ve $E$, $K$ üzerinde @eq:tdsc-full-two eğrisi olsun. O zaman $\delta$ bir grup homomorfizmasıdır ve çekirdeği $2E(K)$'dir. Dolayısıyla $\delta$, bire bir bir $E(K)/2E(K) \to (K^\times/K^{\times 2})^2$ homomorfizması doğurur.
+$K$, $2 \neq 0$ olan bir cisim olsun ve $E$, $K$ üzerinde @eq:tdsc-full-two eğrisi olsun. O zaman $\delta$ bir grup homomorfizmasıdır ve çekirdeği $2E(K)$'dir. Dolayısıyla $\delta$, birebir bir $E(K)/2E(K) \to (K^\times/K^{\times 2})^2$ homomorfizması doğurur.
 :::
 
 ::: proof

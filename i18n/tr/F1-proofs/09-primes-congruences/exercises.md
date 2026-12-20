@@ -14,8 +14,8 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:pc-last-digits {level=1}
-1. $7^{2026}$ ve $2^{2026}$ sayılarının son rakamını bulun.
-2. $3^{100}$ sayısının son iki rakamının 01 olduğunu ispatlayın. 100 modülünde çalışın ve $3^{10} = 59\,049$ eşitliğinden başlayın.
+1. $7^{2026}$ ve $2^{2026}$ sayılarının son basamağını bulun.
+2. $3^{100}$ sayısının son iki basamağının 01 olduğunu ispatlayın. 100 modülünde çalışın ve $3^{10} = 59\,049$ eşitliğinden başlayın.
 3. $2^{2026} + 1$ sayısı 5'e bölünür mü? 3'e bölünür mü?
 :::
 
@@ -42,7 +42,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:pc-div-tests {level=2}
-$n$ sayısının onluk tabandaki rakamları $d_k \dots d_1 d_0$ olsun.
+$n$ sayısının onluk tabandaki basamakları $d_k \dots d_1 d_0$ olsun.
 
 1. $n \equiv d_k + \dots + d_1 + d_0 \pmod{3}$ olduğunu ispatlayın ve 3'e bölünebilme için bir test yazın.
 2. $n \equiv d_0 - d_1 + d_2 - \dots + (-1)^k d_k \pmod{11}$ olduğunu ispatlayın ve 11'e bölünebilme için bir test yazın.
@@ -159,4 +159,4 @@ $$ f(x, y, z) = \begin{cases} (x + 2z, \, z, \, y - x - z) & \text{eğer } x < y
 - Öklid, sonsuz sayıda asal olduğunu ispatladı ama bir sonrakinin nasıl bulunacağını ispatlamadı. Bir şeyin var olduğunu gösteren ispat, onu bulan ispattan daha mı az yararlıdır?
 - $n$ modülünde tam sayıların kendi toplaması ve çarpması vardır. $\mathbb{Z}_7$ hangi yönlerden $\mathbb{Q}$'ya benzer, $\mathbb{Z}_{10}$ hangi yönlerden ona benzemez?
 - RSA yalnızca çarpanlara ayırma zor olduğu sürece güvenlidir ve bunu kimse ispatlamadı. Bir inanca dayanan bir sisteme güvenmeli miyiz? Biri çarpanlara ayırmanın hızlı bir yolunu bulsa ne değişirdi?
-- Sayılar kuramı uzun süre matematiğin en saf, hiçbir işe yaramayan dalı olarak görüldü. Bugün Fermat teoremi her telefonda çalışıyor. Bu, hangi matematiği öğrenmeniz gerektiği konusunda size ne söylüyor?
+- Sayı teorisi uzun süre matematiğin en saf, hiçbir işe yaramayan dalı olarak görüldü. Bugün Fermat teoremi her telefonda çalışıyor. Bu, hangi matematiği öğrenmeniz gerektiği konusunda size ne söylüyor?

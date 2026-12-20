@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lig usulü bir turnuva, herhangi iki köşe arasında tek bir yay bulunan bir yönlü çizge verir. Bu çizgelerin kendine özgü zengin bir kuramı vardır ve bu bölümün ilk yarısının geri kalanı onlarla ilgilidir.
+Lig usulü bir turnuva, herhangi iki köşe arasında tek bir yay bulunan bir yönlü çizge verir. Bu çizgelerin kendine özgü zengin bir teorisi vardır ve bu bölümün ilk yarısının geri kalanı onlarla ilgilidir.
 
 ::: definition def:dig-tournament (Turnuva)
 $K_n$ tam çizgesinin bir yönlendirmesine **turnuva** (tournament) denir. Bir $v$ köşesinin [puan]{.idx}ı $s(v)$, onun çıkış derecesidir, yani $v$'nin yendiği köşelerin sayısıdır.
@@ -38,7 +38,7 @@ $T$ döngüsüz olsun. @thm:dig-topological-order gereğince bir $v_1, \dots, v_
 Puanlar $0, \dots, n - 1$ olsun. Puanı $n - 1$ olan $u$ köşesi diğerlerinin hepsini yener. $T - u$ içinde her köşe puanını korur, bu yüzden $T - u$'nun puanları $0, \dots, n - 2$'dir. $n$ üzerinden tümevarımla $T - u$ geçişlidir ve $u$ herkesi yendiği için $T$ geçişlidir. Demek ki 3, 1'i gerektirir.
 :::
 
-Yani izomorfizma dışında $n$ köşeli tek bir geçişli turnuva vardır ve $n$ elemanlı sabit bir köşe kümesi üzerinde, her sıralama için bir tane olmak üzere $n!$ tane vardır. Bir turnuva ancak ve ancak uzunluğu 3 olan bir yönlü döngüsü yoksa geçişlidir (@exr:dig-transitive-triangle).
+Yani izomorfizma farkıyla $n$ köşeli tek bir geçişli turnuva vardır ve $n$ elemanlı sabit bir köşe kümesi üzerinde, her sıralama için bir tane olmak üzere $n!$ tane vardır. Bir turnuva ancak ve ancak uzunluğu 3 olan bir yönlü döngüsü yoksa geçişlidir (@exr:dig-transitive-triangle).
 
 ## Hamilton yolları
 

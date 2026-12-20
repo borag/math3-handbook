@@ -19,7 +19,7 @@ $7 \mid 2^n - 1$ olacak şekildeki bütün pozitif $n$ tam sayılarını bulun v
 :::
 
 ::: example ex:oly-imo1978 (IMO 1978, Problem 1)
-$1978^m$ ve $1978^n$ sayılarının son üç rakamı eşittir ve $1 \leq m < n$ olur. $m + n$ en küçük olacak şekilde $m$ ve $n$'yi bulun [@imo1978].
+$1978^m$ ve $1978^n$ sayılarının son üç basamağı eşittir ve $1 \leq m < n$ olur. $m + n$ en küçük olacak şekilde $m$ ve $n$'yi bulun [@imo1978].
 
 $k = n - m$ için $1000 \mid 1978^m (1978^k - 1)$ olmalıdır. İkinci çarpan tektir, bu yüzden $8 \mid 1978^m$ olur ve bu da $m \geq 3$ demektir. Ayrıca $125 \mid 1978^k - 1$ olmalıdır. 5 modülünde $1978 \equiv 3$ sayısının mertebesi 4'tür, dolayısıyla $4 \mid k$ olur. @thm:oly-lte gereğince $v_5(1978^{4j} - 1) = v_5(1978^4 - 1) + v_5(j) = 1 + v_5(j)$ bulunur. Bu yüzden $25 \mid j$ ve $100 \mid k$ olur. En küçük $m + n = 2m + k$ değeri $6 + 100$'dür ve $m = 3$, $n = 103$ için elde edilir.
 :::

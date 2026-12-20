@@ -30,7 +30,7 @@ Her problem, bir nesnenin var olup olmadığını sorar: bir klik, bir döngü, 
 Bir çizge bir bit dizgisi değildir. Önce bir bit dizgisi olarak yazılması gerekir.
 
 ::: definition def:npc-encoding (Kodlama)
-Bire bir bir $e: I \to \{0, 1\}^*$ dönüşümüne, $I$ örnekler kümesinin bir **kodlama**sı (encoding) denir. Bir $i$ örneğinin $e$ altındaki büyüklüğü $|e(i)|$'dir. $I$'nın $e$ altındaki problemi, evet örnekleri $i$ için $e(i)$ dizgilerinin kümesidir.
+Birebir bir $e: I \to \{0, 1\}^*$ dönüşümüne, $I$ örnekler kümesinin bir **kodlama**sı (encoding) denir. Bir $i$ örneğinin $e$ altındaki büyüklüğü $|e(i)|$'dir. $I$'nın $e$ altındaki problemi, evet örnekleri $i$ için $e(i)$ dizgilerinin kümesidir.
 :::
 
 Köşeleri $0, \dots, n - 1$ olan bir çizgenin birkaç doğal kodlaması vardır. Komşuluk matrisi, satır satır yazılan $n^2$ bit verir. Bir ayrıt listesi önce $n$'yi yazar, sonra her ayrıtı ikili düzende bir sayı çifti olarak yazar; $m$ ayrıt için $O((m + 1) \log (n + 1))$ bit gerekir. Hiçbir örneğin kodu olmayan bir dizgiye de cevap verilmelidir. Anlaşmaya göre bu tür dizgiler hayır örnekleridir ve bir algoritma bunları biçim denetimiyle bulur.

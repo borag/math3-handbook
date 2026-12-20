@@ -25,7 +25,7 @@ $[0, L]$ üzerinde $-y'' = \lambda y$ denkleminin gerçek özdeğerleri ve özfo
 2. Neumann koşulları $y'(0) = y'(L) = 0$: $n \ge 0$ için $\lambda_n = \big( \frac{n\pi}{L} \big)^2$, özfonksiyonlar $\cos \frac{n\pi t}{L}$.
 3. Periyodik koşullar $y(0) = y(L)$, $y'(0) = y'(L)$: $n \ge 0$ için $\lambda_n = \big( \frac{2n\pi}{L} \big)^2$. $n = 0$ için özfonksiyonlar sabitlerdir, $n \ge 1$ için ise $(c_1, c_2) \ne (0, 0)$ olmak üzere $c_1 \cos \frac{2n\pi t}{L} + c_2 \sin \frac{2n\pi t}{L}$ biçimindeki tüm fonksiyonlardır.
 
-Her durumda özfonksiyonlar bir sabit çarpana kadar tektir. Yalnızca $n \ge 1$ için periyodik durum bunun dışındadır: orada özfonksiyonlar, sıfır fonksiyonu çıkarılmış, boyutu $2$ olan bir uzay oluşturur.
+Her durumda özfonksiyonlar bir sabit çarpan farkıyla tektir. Yalnızca $n \ge 1$ için periyodik durum bunun dışındadır: orada özfonksiyonlar, sıfır fonksiyonu çıkarılmış, boyutu $2$ olan bir uzay oluşturur.
 :::
 
 ::: proof

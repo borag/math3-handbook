@@ -16,7 +16,7 @@ C1'de, $\lVert E \rVert_2 \le 1/n$ olduğunda $J_n(\lambda) + E$ matrisinin her 
 
 $T$, köşegeninde 2, köşegenin yanında $-1$ bulunan 16 mertebeli simetrik üç köşegenli matris olsun. Aynı köşe elemanını ekleyin. Bauer-Fike teoremi (@prop:man-bauer-fike) gereğince özdeğerler en çok $10^{-16}$ kadar kayar. $T + E$ ve $T$ için hesaplanan özdeğerler $10^{-14}$ içinde, yani yuvarlama düzeyinde uyuşur.
 
-Fark özvektörlerdedir: $T$'nin özvektörlerinden oluşan bir ortonormal taban vardır. $J$'nin ise ölçekleme dışında yalnızca bir özvektörü vardır.
+Fark özvektörlerdedir: $T$'nin özvektörlerinden oluşan bir ortonormal taban vardır. $J$'nin ise ölçekleme farkıyla yalnızca bir özvektörü vardır.
 
 ## Hesaplanan bir özdeğer ne demektir
 

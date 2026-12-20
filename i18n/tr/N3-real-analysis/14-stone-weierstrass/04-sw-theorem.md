@@ -21,7 +21,7 @@ $K$'nin en az iki noktası olsun ve $L = \overline A$ olsun. @prop:sw-closure-al
 İspatın üç adımı vardır: $\sqrt t$ için yineleme, @lem:sw-two-points içindeki cebir ve @thm:sw-lattice içindeki kompaktlık akıl yürütmesi. İlk adım, Weierstrass teoremini değil, tek değişkenli belirli polinomları kullanır. Böylece bu teoremin üçüncü bir ispatını elde ederiz.
 
 ::: example ex:sw-weierstrass-again (Yine polinomlar)
-$K = [a, b]$ üzerinde polinomlar, $1$ fonksiyonunu ve bire bir $x$ fonksiyonunu içeren bir cebir oluşturur. @thm:sw-stone-weierstrass gereğince polinomlar $C[a, b]$ içinde yoğundur. $[0, 1]$ üzerinde çift polinomlar da yoğundur, çünkü $1$ fonksiyonunu ve bire bir $x^2$ fonksiyonunu içerirler. Her $f \in C[0, 1]$, $x^2$ cinsinden polinomların düzgün limitidir.
+$K = [a, b]$ üzerinde polinomlar, $1$ fonksiyonunu ve birebir $x$ fonksiyonunu içeren bir cebir oluşturur. @thm:sw-stone-weierstrass gereğince polinomlar $C[a, b]$ içinde yoğundur. $[0, 1]$ üzerinde çift polinomlar da yoğundur, çünkü $1$ fonksiyonunu ve birebir $x^2$ fonksiyonunu içerirler. Her $f \in C[0, 1]$, $x^2$ cinsinden polinomların düzgün limitidir.
 :::
 
 ::: example ex:sw-lipschitz (Lipschitz fonksiyonları)

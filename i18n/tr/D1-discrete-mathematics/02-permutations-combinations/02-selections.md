@@ -47,7 +47,7 @@ el vardır. Başkanlı 4 kişilik bir komite için: komiteyi 210 yolla seçin, s
 Başkanlı komitelerin iki sayımı, olması gerektiği gibi aynı sonucu verir. Böyle bir sayım çifti bir özdeşliği ispatlar; burada bu özdeşlik $4 \binom{10}{4} = 10 \binom{9}{3}$'tür. Bölüm 3 birçok özdeşliği bu yolla ispatlar.
 
 ::: example ex:sel-complement-subsets (Kimin kalacağını seçmek)
-10 kişiden 7'sini bir geziye seçmek, evde kalacak 3 kişiyi seçmektir. $S \mapsto [10] \setminus S$ fonksiyonu $\binom{[10]}{7}$'den $\binom{[10]}{3}$'e bire bir örtendir, bu yüzden $\binom{10}{7} = \binom{10}{3} = 120$ olur. Genel olarak $\binom{n}{k} = \binom{n}{n-k}$ olur, bu $n! / (k! (n-k)!)$ formülünden de açıktır.
+10 kişiden 7'sini bir geziye seçmek, evde kalacak 3 kişiyi seçmektir. $S \mapsto [10] \setminus S$ fonksiyonu $\binom{[10]}{7}$'den $\binom{[10]}{3}$'e birebir örtendir, bu yüzden $\binom{10}{7} = \binom{10}{3} = 120$ olur. Genel olarak $\binom{n}{k} = \binom{n}{n-k}$ olur, bu $n! / (k! (n-k)!)$ formülünden de açıktır.
 :::
 
 ## Kafes yolları
@@ -59,7 +59,7 @@ $m, n \ge 0$ olsun. $(0, 0)$ noktasından $(m, n)$ noktasına giden kafes yollar
 :::
 
 ::: proof
-Bir yolu adımlarının kelimesi olarak kaydedin: $\{\mathrm{E}, \mathrm{N}\}$ üzerinde uzunluğu $m + n$ olan ve tam $m$ tane E harfi içeren bir kelime. Yol ve kelime birbirini belirler, yani bu bire bir eşlemedir. Böyle bir kelime de E'nin bulunduğu yerlerin kümesiyle belirlenir: $[m + n]$'nin $m$ elemanlı bir alt kümesi. $m$ elemanlı her alt küme bir kelime verir. Yani yolların sayısı, $[m + n]$'nin $m$ elemanlı alt kümelerinin sayısıdır ve @thm:count-combinations gereğince bu $\binom{m + n}{m}$'dir.
+Bir yolu adımlarının kelimesi olarak kaydedin: $\{\mathrm{E}, \mathrm{N}\}$ üzerinde uzunluğu $m + n$ olan ve tam $m$ tane E harfi içeren bir kelime. Yol ve kelime birbirini belirler, yani bu birebir eşlemedir. Böyle bir kelime de E'nin bulunduğu yerlerin kümesiyle belirlenir: $[m + n]$'nin $m$ elemanlı bir alt kümesi. $m$ elemanlı her alt küme bir kelime verir. Yani yolların sayısı, $[m + n]$'nin $m$ elemanlı alt kümelerinin sayısıdır ve @thm:count-combinations gereğince bu $\binom{m + n}{m}$'dir.
 :::
 
 @fig:lattice-paths (a) bir yolu ve kelimesini gösterir.

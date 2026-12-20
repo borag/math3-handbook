@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Neye bakacağımızı bildiğimizde, eşleniklikler önceki ciltlerin her yerinde karşımıza çıkar. Bu kısım gruplardan, halkalardan, uzaylardan, vektör uzaylarından ve kümelerden örnekleri bir araya toplar. Her örnek için hom-kümeleri arasındaki bire bir örten fonksiyonu, çoğu zaman da birimi ve kobirimi veririz.
+Neye bakacağımızı bildiğimizde, eşleniklikler önceki ciltlerin her yerinde karşımıza çıkar. Bu kısım gruplardan, halkalardan, uzaylardan, vektör uzaylarından ve kümelerden örnekleri bir araya toplar. Her örnek için hom-kümeleri arasındaki birebir örten fonksiyonu, çoğu zaman da birimi ve kobirimi veririz.
 
 ## Değişmelileştirme
 
 $G'$, bir $G$ grubunun komütatör alt grubu, $\pi_G \colon G \to G/G'$ de bölüm dönüşümü olsun. $G^{\mathrm{ab}} = G/G'$ [[abelianization|değişmelileştirmesi]] değişmelidir ve A3, @prop:hom-abelianization gereğince, $G$'den bir değişmeli gruba giden her homomorfizma $\pi_G$ üzerinden tek bir biçimde çarpanlara ayrılır. Bir $f \colon G \to H$ homomorfizması komütatörleri komütatörlere gönderir, bu yüzden bir $f^{\mathrm{ab}} \colon G^{\mathrm{ab}} \to H^{\mathrm{ab}}$ homomorfizması indirger. Bu da değişmelileştirmeyi bir funktör yapar (@prop:fnt-abelianization-natural).
 
 ::: proposition prop:adj-abelianization (Değişmelileştirme bir sol eşleniktir)
-$I \colon \mathsf{Ab} \to \mathsf{Grp}$ içerme funktörü olsun. O zaman $(-)^{\mathrm{ab}} \dashv I$ olur ve bire bir örten fonksiyon şudur:
+$I \colon \mathsf{Ab} \to \mathsf{Grp}$ içerme funktörü olsun. O zaman $(-)^{\mathrm{ab}} \dashv I$ olur ve birebir örten fonksiyon şudur:
 $$ \mathsf{Ab}(G^{\mathrm{ab}}, A) \to \mathsf{Grp}(G, I(A)), \qquad h \mapsto h \circ \pi_G . $$
 Birim $\pi_G \colon G \to G^{\mathrm{ab}}$ homomorfizmasıdır; $\varepsilon_A \colon A^{\mathrm{ab}} \to A$ kobirimi ise $A/\{0\} \cong A$ izomorfizmasıdır.
 :::
@@ -24,9 +24,9 @@ A3, @prop:hom-abelianization önermesinin 3. maddesi gereğince $\pi_G$ bölüm 
 
 Örneğin $S_3^{\mathrm{ab}} = S_3/A_3 \cong \mathbb{Z}/2$ olur; bu, işarettir. Dolayısıyla $S_3$'ten bir değişmeli $A$ grubuna giden homomorfizmalar, $\mathbb{Z}/2 \to A$ homomorfizmalarıdır; $2a = 0$ olan her $a \in A$ elemanı için bir tane vardır. $S$ üzerindeki serbest grubun değişmelileştirmesi $\mathbb{Z}^{(S)}$'dir; @sec:adj-preserves kısmı bunu eşlenikliklerin bileşkesini alarak gösterir.
 
-## Grup halkası ve birimler
+## Grup halkası ve tersinir elemanlar
 
-Bir $R$ halkasının birimleri (tersinir elemanları) bir $R^{\times}$ grubu, yani [[group-of-units|birimler grubunu]] oluşturur ve bir halka homomorfizması birimleri birimlere gönderir. Böylece $R \mapsto R^{\times}$, bir $\mathsf{Ring} \to \mathsf{Grp}$ funktörüdür. Bu funktörün bir sol eşleniği vardır.
+Bir $R$ halkasının tersinir elemanları bir $R^{\times}$ grubu, yani [[group-of-units|tersinir elemanlar grubunu]] oluşturur ve bir halka homomorfizması tersinir elemanları tersinir elemanlara gönderir. Böylece $R \mapsto R^{\times}$, bir $\mathsf{Ring} \to \mathsf{Grp}$ funktörüdür. Bu funktörün bir sol eşleniği vardır.
 
 $G$ bir grup olsun. $\mathbb{Z}[G]$ grup halkası, $g \in G$ için $e_g$ tabanıyla $\mathbb{Z}^{(G)}$ serbest Abel grubudur ve çarpımı şudur:
 $$ \Big(\sum_g a_g e_g\Big) \Big(\sum_h b_h e_h\Big) = \sum_{g, h} a_g b_h \, e_{gh} . $$
@@ -39,11 +39,11 @@ $U \colon \mathsf{Top} \to \mathsf{Set}$ unutkan funktörünün hem bir sol hem 
 ::: proposition prop:adj-discrete-indiscrete (Ayrık ve aşikâr uzaylar)
 $D \dashv U \dashv I$ eşleniklikleri vardır. Bir $S$ kümesi ve bir $X$ uzayı için
 $$ \mathsf{Top}(D(S), X) = \mathsf{Set}(S, U(X)) , \qquad \mathsf{Set}(U(X), S) = \mathsf{Top}(X, I(S)) , $$
-olur; burada iki bire bir örten fonksiyon da bir fonksiyonu kendisine gönderir.
+olur; burada iki birebir örten fonksiyon da bir fonksiyonu kendisine gönderir.
 :::
 
 ::: proof
-Her $V$ için $f^{-1}(V)$, $D(S)$'de açık olduğundan her $f \colon D(S) \to X$ fonksiyonu süreklidir. $g^{-1}(\varnothing) = \varnothing$ ve $g^{-1}(S) = X$ açık olduğundan her $g \colon X \to I(S)$ fonksiyonu süreklidir. Dolayısıyla iki eşitlikte de iki taraf aynı fonksiyonları içerir. Bire bir örten fonksiyonlar birim fonksiyonlar olduğundan doğallık şunu söyler: sürekli bir $u$ dönüşümüyle bileşke alıp sonra topolojiyi unutmak, önce unutup sonra $U(u)$ ile bileşke almakla aynıdır. $U$ fonksiyonları değiştirmediği için bu doğrudur.
+Her $V$ için $f^{-1}(V)$, $D(S)$'de açık olduğundan her $f \colon D(S) \to X$ fonksiyonu süreklidir. $g^{-1}(\varnothing) = \varnothing$ ve $g^{-1}(S) = X$ açık olduğundan her $g \colon X \to I(S)$ fonksiyonu süreklidir. Dolayısıyla iki eşitlikte de iki taraf aynı fonksiyonları içerir. Birebir örten fonksiyonlar birim fonksiyonlar olduğundan doğallık şunu söyler: sürekli bir $u$ dönüşümüyle bileşke alıp sonra topolojiyi unutmak, önce unutup sonra $U(u)$ ile bileşke almakla aynıdır. $U$ fonksiyonları değiştirmediği için bu doğrudur.
 :::
 
 $D \dashv U$ eşlenikliğinin birimi $S \to U(D(S))$ birim fonksiyonudur; $D(U(X)) \to X$ kobirimi ise noktalar üzerindeki birim fonksiyondur ve ayrık topolojiden $X$'in topolojisine süreklidir. $U \dashv I$ için birim, aşikâr topolojiye sürekli olan $X \to I(U(X))$ birim fonksiyonudur. @fig:adj-gallery içindeki resim üç funktörü çizer; üstteki funktör alttakinin sol eşleniği olduğunda iki funktörün arasında $\bot$ simgesi vardır.
@@ -63,7 +63,7 @@ $$ \mathcal{C}(X \sqcup Y, Z) \cong (\mathcal{C} \times \mathcal{C})((X, Y), \De
 $\Delta \dashv \times$ eşlenikliğinin $(X, Y)$ noktasındaki kobirimi, $(p_X, p_Y) \colon \Delta(X \times Y) \to (X, Y)$ izdüşüm çiftidir; $Z$ noktasındaki birimi ise $\langle 1_Z, 1_Z \rangle \colon Z \to Z \times Z$ köşegen morfizmasıdır. @fig:adj-diagonal içindeki resim iki eşlenikliği de çizer.
 
 ::: figure fig:adj-diagonal {fig=f6-adj-diagonal width=0.85}
-Koçarpım, köşegen ve çarpım: $\sqcup \dashv \Delta \dashv \times$. Solda: $X \to Z$ ve $Y \to Z$ fonksiyonlarından oluşan bir çift, yani $\mathsf{Set} \times \mathsf{Set}$ içindeki bir $(X, Y) \to \Delta(Z)$ morfizması, tek bir $X \sqcup Y \to Z$ fonksiyonudur. Sağda: $Z \to X$ ve $Z \to Y$ fonksiyonlarından oluşan bir çift, yani bir $\Delta(Z) \to (X, Y)$ morfizması, tek bir $Z \to X \times Y$ fonksiyonudur. Program, en çok $3$ elemanlı bütün $X$, $Y$, $Z$ kümelerini alır. $X \sqcup Y = (X \times \{1\}) \cup (Y \times \{2\})$ olmak üzere $X \sqcup Y \to Z$ fonksiyonlarının, kısıtlama yoluyla $X \to Z$ ve $Y \to Z$ fonksiyon çiftleriyle bire bir eşlendiğini kontrol eder. Ayrıca $Z \to X \times Y$ fonksiyonlarının, iki izdüşüm yoluyla $Z \to X$ ve $Z \to Y$ çiftlerine karşılık geldiğini de kontrol eder.
+Koçarpım, köşegen ve çarpım: $\sqcup \dashv \Delta \dashv \times$. Solda: $X \to Z$ ve $Y \to Z$ fonksiyonlarından oluşan bir çift, yani $\mathsf{Set} \times \mathsf{Set}$ içindeki bir $(X, Y) \to \Delta(Z)$ morfizması, tek bir $X \sqcup Y \to Z$ fonksiyonudur. Sağda: $Z \to X$ ve $Z \to Y$ fonksiyonlarından oluşan bir çift, yani bir $\Delta(Z) \to (X, Y)$ morfizması, tek bir $Z \to X \times Y$ fonksiyonudur. Program, en çok $3$ elemanlı bütün $X$, $Y$, $Z$ kümelerini alır. $X \sqcup Y = (X \times \{1\}) \cup (Y \times \{2\})$ olmak üzere $X \sqcup Y \to Z$ fonksiyonlarının, kısıtlama yoluyla $X \to Z$ ve $Y \to Z$ fonksiyon çiftleriyle birebir eşlendiğini kontrol eder. Ayrıca $Z \to X \times Y$ fonksiyonlarının, iki izdüşüm yoluyla $Z \to X$ ve $Z \to Y$ çiftlerine karşılık geldiğini de kontrol eder.
 :::
 
 $\mathsf{Set}$'te sol eşlenik ayrık birleşim, sağ eşlenik ise Kartezyen çarpımdır. $\mathsf{Ab}$'de ikisi de $X \oplus Y$ direkt toplamıdır, ama birimleri ve kobirimleri farklıdır. Bir kısmi sıralı kümenin kategorisinde köşegenin iki eşleniği de, ancak ve ancak kısmi sıralı kümede her iki elemanın en büyük alt sınırı ve en küçük üst sınırı varsa vardır.
@@ -73,19 +73,19 @@ $\mathsf{Set}$'te sol eşlenik ayrık birleşim, sağ eşlenik ise Kartezyen ça
 $\mathsf{Set}$'te iki değişkenli bir fonksiyon, değerleri fonksiyon olan tek değişkenli bir fonksiyondur. $X$, $Y$ ve $Z$ kümeleri için $Z^Y$, bütün $Y \to Z$ fonksiyonlarının kümesi olsun. Bir $f \colon X \times Y \to Z$ fonksiyonu, $\hat f(x)(y) = f(x, y)$ ile tanımlanan $\hat f \colon X \to Z^Y$ curry biçimini verir.
 
 ::: proposition prop:adj-exponential (Eşleniklik olarak üstel yasa)
-1. Her $Y$ kümesi için $- \times Y \colon \mathsf{Set} \to \mathsf{Set}$ funktörü $(-)^Y$ funktörünün sol eşleniğidir; bire bir örten fonksiyon, $\mathsf{Set}(X \times Y, Z)$'den $\mathsf{Set}(X, Z^Y)$'ye giden $f \mapsto \hat f$ fonksiyonudur.
-2. $Y$ yerel kompakt bir Hausdorff uzayı, $C(Y, Z)$ de kompakt-açık topolojiyle donatılmış sürekli $Y \to Z$ dönüşümlerinin uzayı olsun. O zaman $- \times Y \colon \mathsf{Top} \to \mathsf{Top}$ funktörü, aynı $f \mapsto \hat f$ bire bir örten fonksiyonuyla $C(Y, -)$ funktörünün sol eşleniğidir.
+1. Her $Y$ kümesi için $- \times Y \colon \mathsf{Set} \to \mathsf{Set}$ funktörü $(-)^Y$ funktörünün sol eşleniğidir; birebir örten fonksiyon, $\mathsf{Set}(X \times Y, Z)$'den $\mathsf{Set}(X, Z^Y)$'ye giden $f \mapsto \hat f$ fonksiyonudur.
+2. $Y$ yerel kompakt bir Hausdorff uzayı, $C(Y, Z)$ de kompakt-açık topolojiyle donatılmış sürekli $Y \to Z$ dönüşümlerinin uzayı olsun. O zaman $- \times Y \colon \mathsf{Top} \to \mathsf{Top}$ funktörü, aynı $f \mapsto \hat f$ birebir örten fonksiyonuyla $C(Y, -)$ funktörünün sol eşleniğidir.
 :::
 
 ::: proof
-1. $f \mapsto \hat f$ fonksiyonunun tersi, $g \colon X \to Z^Y$ fonksiyonunu $(x, y) \mapsto g(x)(y)$ fonksiyonuna gönderir. $u \colon X' \to X$ ve $k \colon Z \to Z'$ için @eq:adj-natural eşitliğinin iki tarafı da $(x', y)$ çiftini $k(f(u(x'), y))$ değerine gönderir, bu yüzden bire bir örten fonksiyon doğaldır.
-2. G1, @thm:fsp-exponential-law teoreminin 1. maddesi gereğince, $f$ sürekliyse her $\hat f(x)$ süreklidir ve $\hat f \colon X \to C(Y, Z)$ süreklidir. Aynı teoremin 2. maddesi gereğince, $Y$ yerel kompakt Hausdorff olduğunda sürekli bir $g \colon X \to C(Y, Z)$ dönüşümü, $f(x, y) = g(x)(y)$ sürekli dönüşümü için $\hat f$'dir. Yani $f \mapsto \hat f$, sürekli dönüşümler arasında bire bir örten bir fonksiyondur. $C(Y, k)$, $k$ ile bileşke almak olduğundan ve $u \times 1_Y$ sürekli olduğundan doğallık, madde 1'deki hesaptır.
+1. $f \mapsto \hat f$ fonksiyonunun tersi, $g \colon X \to Z^Y$ fonksiyonunu $(x, y) \mapsto g(x)(y)$ fonksiyonuna gönderir. $u \colon X' \to X$ ve $k \colon Z \to Z'$ için @eq:adj-natural eşitliğinin iki tarafı da $(x', y)$ çiftini $k(f(u(x'), y))$ değerine gönderir, bu yüzden birebir örten fonksiyon doğaldır.
+2. G1, @thm:fsp-exponential-law teoreminin 1. maddesi gereğince, $f$ sürekliyse her $\hat f(x)$ süreklidir ve $\hat f \colon X \to C(Y, Z)$ süreklidir. Aynı teoremin 2. maddesi gereğince, $Y$ yerel kompakt Hausdorff olduğunda sürekli bir $g \colon X \to C(Y, Z)$ dönüşümü, $f(x, y) = g(x)(y)$ sürekli dönüşümü için $\hat f$'dir. Yani $f \mapsto \hat f$, sürekli dönüşümler arasında birebir örten bir fonksiyondur. $C(Y, k)$, $k$ ile bileşke almak olduğundan ve $u \times 1_Y$ sürekli olduğundan doğallık, madde 1'deki hesaptır.
 :::
 
 $Z$ noktasındaki kobirim, $1_{Z^Y}$'nin devriği olan $\mathrm{ev} \colon Z^Y \times Y \to Z$, $(g, y) \mapsto g(y)$ değerlendirme fonksiyonudur. $X$ noktasındaki birim $X \to (X \times Y)^Y$, $x \mapsto (y \mapsto (x, y))$ fonksiyonudur. @eq:adj-transpose gereğince her $f \colon X \times Y \to Z$ fonksiyonu $\mathrm{ev} \circ (\hat f \times 1_Y)$ biçimindedir; @fig:adj-exponential içindeki resim bunu üç küçük küme için gösterir. Önerme, sonlu kümeler için $|Z|^{|X| |Y|} = (|Z|^{|Y|})^{|X|}$ sayımını verir.
 
 ::: figure fig:adj-exponential {fig=f6-adj-exponential width=0.85}
-Sonlu kümeler üzerinde bir $X \times Y \to Z$ fonksiyonu ve onun curry biçimi. Solda: bir $f \colon X \times Y \to Z$ fonksiyonu $\mathrm{ev} \circ (\hat f \times 1_Y)$ biçiminde çarpanlara ayrılır; burada $\mathrm{ev} \colon Z^Y \times Y \to Z$ değer hesaplar, $\hat f \colon X \to Z^Y$ de curry biçimidir. $\hat f \times 1_Y$ oku kesikli çizilmiştir. Sağda: $X = \{0, 1, 2\}$, $Y = \{0, 1\}$ ve $Z = \{0, 1\}$; $x + y$ tek olduğunda $f(x, y) = 1$ olur. Izgara $f$'nin değerlerini gösterir ($1$ için dolu bir nokta) ve her sütun $\hat f(x) \colon Y \to Z$ fonksiyonudur. Program, curry'lemenin $2^6 = 64$ tane $X \times Y \to Z$ fonksiyonundan $(2^2)^3 = 64$ tane $X \to Z^Y$ fonksiyonuna bire bir örten bir fonksiyon olduğunu, her $f$ için $\mathrm{ev} \circ (\hat f \times 1_Y) = f$ olduğunu ve $X$'te doğallığı kontrol eder: $u \colon X' \to X$ için $f \circ (u \times 1_Y)$ fonksiyonunun curry biçimi $\hat f \circ u$'dur.
+Sonlu kümeler üzerinde bir $X \times Y \to Z$ fonksiyonu ve onun curry biçimi. Solda: bir $f \colon X \times Y \to Z$ fonksiyonu $\mathrm{ev} \circ (\hat f \times 1_Y)$ biçiminde çarpanlara ayrılır; burada $\mathrm{ev} \colon Z^Y \times Y \to Z$ değer hesaplar, $\hat f \colon X \to Z^Y$ de curry biçimidir. $\hat f \times 1_Y$ oku kesikli çizilmiştir. Sağda: $X = \{0, 1, 2\}$, $Y = \{0, 1\}$ ve $Z = \{0, 1\}$; $x + y$ tek olduğunda $f(x, y) = 1$ olur. Izgara $f$'nin değerlerini gösterir ($1$ için dolu bir nokta) ve her sütun $\hat f(x) \colon Y \to Z$ fonksiyonudur. Program, curry'lemenin $2^6 = 64$ tane $X \times Y \to Z$ fonksiyonundan $(2^2)^3 = 64$ tane $X \to Z^Y$ fonksiyonuna birebir örten bir fonksiyon olduğunu, her $f$ için $\mathrm{ev} \circ (\hat f \times 1_Y) = f$ olduğunu ve $X$'te doğallığı kontrol eder: $u \colon X' \to X$ için $f \circ (u \times 1_Y)$ fonksiyonunun curry biçimi $\hat f \circ u$'dur.
 :::
 
 @prop:adj-exponential önermesinin 2. maddesi, G1'deki üstel yasanın eşleniklik diliyle ifadesidir. $\mathbb{Q}$ gibi bazı $Y$ uzayları için $- \times Y$ funktörünün $\mathsf{Top}$ üzerinde sağ eşleniği yoktur. $\mathbb{Q}$ ile çarpım bazı bölüm dönüşümlerini korumaz ve @sec:adj-preserves kısmı bir sol eşleniğin bölüm uzayları gibi kolimitleri koruduğunu gösterir.

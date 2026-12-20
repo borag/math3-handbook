@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:pgr-signs
 1. $x(x + 1)^2 (2 - x) = -x(x + 1)^2 (x - 2)$ ve baş terim $-x^4$'tür. İşaretler: $(2, \infty)$ üzerinde $-$, $(0, 2)$ üzerinde $+$, $(-1, 0)$ üzerinde $-$ ve $(-\infty, -1)$ üzerinde $-$; çünkü $-1$ çift katlı köktür.
 2. $x^2 + 4$ çarpanı her zaman pozitiftir. Bu yüzden çarpım, ancak ve ancak $(x - 1)(x + 5) < 0$, yani $-5 < x < 1$ ise negatiftir.
-3. $p(0) = -1 < 0$ ve $p(1) = 1 > 0$ olduğundan @thm:pgr-ivt gereği 0 ile 1 arasında bir kök vardır. Beşinci kuvvet, küp gibi artandır, $x$ de öyle. Bu yüzden $p$ artandır, dolayısıyla bire birdir (@prop:finv-monotone) ve 0 değerini yalnızca bir kez alır.
+3. $p(0) = -1 < 0$ ve $p(1) = 1 > 0$ olduğundan @thm:pgr-ivt gereği 0 ile 1 arasında bir kök vardır. Beşinci kuvvet, küp gibi artandır, $x$ de öyle. Bu yüzden $p$ artandır, dolayısıyla birebirdir (@prop:finv-monotone) ve 0 değerini yalnızca bir kez alır.
 :::
 
 ::: answer chk:pgr-sketch

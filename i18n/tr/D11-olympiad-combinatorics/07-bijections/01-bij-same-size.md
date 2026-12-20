@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-D1 Bölüm 1'deki eşleme yoluyla ispat, $f \colon A \to B$ gibi bire bir ve örten bir fonksiyonla iki sonlu $A$ ve $B$ kümesinin aynı büyüklükte olduğunu gösterir (@prop:cnt-same-size). Uygulamada iki fonksiyon veririz: $f \colon A \to B$ ve $g \colon B \to A$. Sonra $g(f(a)) = a$ ve $f(g(b)) = b$ eşitliklerini kontrol ederiz. Bu durumda her fonksiyon ötekinin tersidir ve ikisi de bire bir eşlemedir. Bu kontrol, $f$'nin bire bir ve örten olduğunu doğrudan ispatlamaktan çoğu zaman daha kolaydır. Bu bölümün alışkanlığı da budur: her bire bir eşleme kendi tersiyle birlikte gelir.
+D1 Bölüm 1'deki eşleme yoluyla ispat, $f \colon A \to B$ gibi birebir ve örten bir fonksiyonla iki sonlu $A$ ve $B$ kümesinin aynı büyüklükte olduğunu gösterir (@prop:cnt-same-size). Uygulamada iki fonksiyon veririz: $f \colon A \to B$ ve $g \colon B \to A$. Sonra $g(f(a)) = a$ ve $f(g(b)) = b$ eşitliklerini kontrol ederiz. Bu durumda her fonksiyon ötekinin tersidir ve ikisi de birebir eşlemedir. Bu kontrol, $f$'nin birebir ve örten olduğunu doğrudan ispatlamaktan çoğu zaman daha kolaydır. Bu bölümün alışkanlığı da budur: her birebir eşleme kendi tersiyle birlikte gelir.
 
 ## Kompozisyonlar
 
@@ -20,7 +20,7 @@ Aynı resim, $k - 1$ çubukla ve boş olabilen $n - k$ noktayla, D1 Bölüm 2'de
 
 ## $k$'ye 1 fonksiyonlar
 
-Bire bir eşleme, 1'e 1 olan bir fonksiyondur. Bir $f \colon A \to B$ fonksiyonu, $B$'nin her elemanının tam $k$ ters görüntüsü varsa, yani $f(a) = b$ olan tam $k$ tane $a$ elemanı varsa, $k$'ye 1'dir. O zaman $\lvert A \rvert = k \lvert B \rvert$ olur. Bu, D1 Bölüm 2'deki bölme kuralıdır (@prop:sel-division-rule). Burada $A$'nın sınıfları $f$'nin değerine göre verilir. Bir olimpiyat probleminde zor olan kısım fonksiyondur ve ters görüntülerin sayımı çoğu zaman küçük, ayrı bir problemdir.
+Birebir eşleme, 1'e 1 olan bir fonksiyondur. Bir $f \colon A \to B$ fonksiyonu, $B$'nin her elemanının tam $k$ ters görüntüsü varsa, yani $f(a) = b$ olan tam $k$ tane $a$ elemanı varsa, $k$'ye 1'dir. O zaman $\lvert A \rvert = k \lvert B \rvert$ olur. Bu, D1 Bölüm 2'deki bölme kuralıdır (@prop:sel-division-rule). Burada $A$'nın sınıfları $f$'nin değerine göre verilir. Bir olimpiyat probleminde zor olan kısım fonksiyondur ve ters görüntülerin sayımı çoğu zaman küçük, ayrı bir problemdir.
 
 IMO 2008'deki lambalar temiz bir örnektir. 1'den $2n$'ye numaralanmış $2n$ lamba vardır ve başlangıçta hepsi kapalıdır. Her adımda bir lambanın durumunu değiştiririz: kapalıdan açığa ya da açıktan kapalıya. $k \ge n$ olsun ve $k - n$ çift olsun. $N$, 1'den $n$'ye kadar olan lambalar açık, $n + 1$'den $2n$'ye kadar olan lambalar kapalı bitecek biçimdeki $k$ adımlık dizilerin sayısı olsun. $M$, bu dizilerden $n + 1$'den $2n$'ye kadar hiçbir lambanın hiç açılmadığı olanların sayısı olsun. Bir dizi, @fig:bij-lamps içindeki gibi, adım adım durumu değiştirilen lambaların listesidir.
 
@@ -42,7 +42,7 @@ $$ 2^{k_1 - 1} \cdot 2^{k_2 - 1} \cdots 2^{k_n - 1} = 2^{k - n} $$
 ters görüntüsü vardır ve bu sayı $m$'ye bağlı değildir. Demek ki $f$, $2^{k-n}$'ye 1'dir ve $N = 2^{k-n} M$ olur.
 :::
 
-Oran, her $n$ ve $k$ için 2'nin bir kuvvetidir ama $M$'nin kendisi uzun bir alterne toplamdır; onu @exr:bij-lamps-count bulur. Bu tipiktir. Çoktan bire bir fonksiyon, iki sayımdan hiçbiri kolay değilken bile bunların oranını bulabilir. Doğrudan bir yaklaşım, iki sayıyı da hesaplayıp bölmek zorunda kalırdı.
+Oran, her $n$ ve $k$ için 2'nin bir kuvvetidir ama $M$'nin kendisi uzun bir alterne toplamdır; onu @exr:bij-lamps-count bulur. Bu tipiktir. Çoktan birebir fonksiyon, iki sayımdan hiçbiri kolay değilken bile bunların oranını bulabilir. Doğrudan bir yaklaşım, iki sayıyı da hesaplayıp bölmek zorunda kalırdı.
 
 ::: check chk:bij-same-size
 1. 5'in 3 parçalı kompozisyonlarını listeleyin ve her birinin boşluk kümesini verin.

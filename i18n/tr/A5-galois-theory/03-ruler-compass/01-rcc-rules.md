@@ -40,7 +40,7 @@ Bu dille Yunanlıların üç problemi [@heath1921v1, Bölüm VII] tek tek sayıl
 2. Açıyı üçe bölmek. Bir $\theta$ açısı 0, 1 ve $e^{i\theta}$ noktalarıyla verilir. Her açıyı üçe bölmek için 0, 1 ve $e^{i\theta}$'dan $e^{i\theta/3}$'ü çizmemiz gerekirdi. $\theta = 60^\circ$ için $e^{i\pi/3} = \frac12 + \frac{\sqrt 3}{2}i$ noktası çizilebilirdir. Peki $e^{i\pi/9}$ çizilebilir mi, yani $\cos 20^\circ$ çizilebilir mi?
 3. Daireyi kareleştirmek. Yarıçapı 1 olan bir dairenin alanı $\pi$'dir ve kenarı $s$ olan bir karenin alanı $s^2$'dir. $\sqrt\pi$ çizilebilir mi?
 
-Sorular, 0 ve 1'in ürettiği noktalar hakkındadır. Genel bir çizim, $e^{i\theta}$ açısı gibi başka noktalardan da başlayabilir. Sonraki iki kısmın kuramı, $\mathbb{Q}$ yerine başlangıç noktalarının ürettiği cismi koyduğumuzda, herhangi bir sonlu başlangıç noktaları kümesiyle işler (@exr:rcc-trisect-criterion).
+Sorular, 0 ve 1'in ürettiği noktalar hakkındadır. Genel bir çizim, $e^{i\theta}$ açısı gibi başka noktalardan da başlayabilir. Sonraki iki kısmın teorisi, $\mathbb{Q}$ yerine başlangıç noktalarının ürettiği cismi koyduğumuzda, herhangi bir sonlu başlangıç noktaları kümesiyle işler (@exr:rcc-trisect-criterion).
 
 ::: pitfall pit:rcc-approximate (Yakın, kesin değildir)
 $\sqrt[3]{2}$'yi altı ondalık basamağa kadar veren bir çizim küpün hacmini iki katına çıkarmaz. Soru kesin çizimler hakkındadır ve cevap kesin sayılar hakkında bir teoremdir. Rasyonel sayılar çizilebilir olduğundan her gerçek sayı çizilebilir sayıların limitidir. Bu yüzden hiçbir ölçüm kesin bir çizimi iyi bir yaklaşımdan ayıramaz.

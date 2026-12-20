@@ -41,7 +41,7 @@ $H - sI = QR$ eşitliğinden $R = Q^{\mathsf T}(H - sI)$ bulunur, dolayısıyla 
 ::: lean thm:nla-qr-step
 :::
 
-$s$ bir özdeğer değilse $H - sI$ tersinirdir ve QR ayrışımı, $Q$'nun sütunlarının işaretleri dışında tektir. Bu yüzden aynı sonuç her QR ayrışımı için geçerlidir. Bir adım yaklaşık $6n^2$ çarpmaya mal olur, yoğun bir matriste ise $n^3$ çarpma gerekir. Go kodunda adım dönmeleri saklar, onları önce satırlara, sonra $R$'nin sütunlarına uygular:
+$s$ bir özdeğer değilse $H - sI$ tersinirdir ve QR ayrışımı, $Q$'nun sütunlarının işaretleri farkıyla tektir. Bu yüzden aynı sonuç her QR ayrışımı için geçerlidir. Bir adım yaklaşık $6n^2$ çarpmaya mal olur, yoğun bir matriste ise $n^3$ çarpma gerekir. Go kodunda adım dönmeleri saklar, onları önce satırlara, sonra $R$'nin sütunlarına uygular:
 
 ```go file=examples/A2/qralg/qralg.go region=step
 c := make([]float64, n)

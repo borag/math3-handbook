@@ -58,7 +58,7 @@ Lean'de Mathlib ile, normal bir uzayın iki ayrık kapalı kümesinin ayrık aç
 @thm:ury-manifold-embedding teoremini @sec:ury-partitions kısmındaki $F$ dönüşümüyle ispatlayın.
 
 1. $U_i$ dışında $0$ olarak tanımlanan $\varphi_i h_i$ fonksiyonunun $X$ üzerinde sürekli olduğunu gösterin. $U_i$ ve $X \setminus \operatorname{supp} \varphi_i$ açık kümelerini ve @thm:tmap-pasting teoremini kullanın.
-2. $F$'nin bire bir olduğunu gösterin. $F(x) = F(y)$ ise $\varphi_i(x) > 0$ olacak şekilde bir $i$ alın.
+2. $F$'nin birebir olduğunu gösterin. $F(x) = F(y)$ ise $\varphi_i(x) > 0$ olacak şekilde bir $i$ alın.
 3. @thm:tcpt-homeomorphism teoremiyle sonuçlandırın.
 :::
 
@@ -66,7 +66,7 @@ Lean'de Mathlib ile, normal bir uzayın iki ayrık kapalı kümesinin ayrık aç
 @thm:ury-cube-embedding teoremini ispatlayın.
 
 1. $[0, 1]^J$ uzayının tam regüler olduğunu gösterin ve kolay yönü çıkarın.
-2. $X$ tam regüler olsun ve $e$, @sec:ury-completely-regular kısmındaki dönüşüm olsun. $e$'nin bire bir olduğunu gösterin.
+2. $X$ tam regüler olsun ve $e$, @sec:ury-completely-regular kısmındaki dönüşüm olsun. $e$'nin birebir olduğunu gösterin.
 3. $U$, $X$'te açık olsun ve $x \in U$ olsun. $f(x) = 0$ ve $U$ dışında $f = 1$ olacak şekilde bir $f$ seçin. $e(U)$ kümesinin, $p_f(e(y)) < 1$ olan $e(y)$ noktalarının kümesini içerdiğini gösterin. Buradan $e$'nin bir gömme olduğunu çıkarın.
 :::
 

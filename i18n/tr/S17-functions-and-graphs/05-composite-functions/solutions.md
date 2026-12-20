@@ -148,5 +148,5 @@ $(f \circ g)(0) = f(4) = 2$, $(f \circ g)(4) = f(2) = 3$, $(g \circ f)(2) = g(3)
 :::
 
 ::: hint exr:fcomp-dedekind
-(a) Listede $N + 1$ terim vardır, ama yalnızca $N$ eleman vardır. (b) (a)'daki $i < j$ değerlerini alın. $i \ge 1$ ise $f\big(f^{i - 1}(x)\big) = f\big(f^{j - 1}(x)\big)$ eşitliğine bire bir olma özelliğini uygulamak iki indisi de 1 azaltır. Bunu $i = 0$ olana kadar tekrarlayın ve $k = j - i$ alın. (c) Her $x$ için (b)'den bir $k_x$ seçin ve $m$, bütün $k_x$ değerlerinin çarpımı olsun. (d) $f(1) = f(2) = f(3) = 1$ olan fonksiyon.
+(a) Listede $N + 1$ terim vardır, ama yalnızca $N$ eleman vardır. (b) (a)'daki $i < j$ değerlerini alın. $i \ge 1$ ise $f\big(f^{i - 1}(x)\big) = f\big(f^{j - 1}(x)\big)$ eşitliğine birebir olma özelliğini uygulamak iki indisi de 1 azaltır. Bunu $i = 0$ olana kadar tekrarlayın ve $k = j - i$ alın. (c) Her $x$ için (b)'den bir $k_x$ seçin ve $m$, bütün $k_x$ değerlerinin çarpımı olsun. (d) $f(1) = f(2) = f(3) = 1$ olan fonksiyon.
 :::

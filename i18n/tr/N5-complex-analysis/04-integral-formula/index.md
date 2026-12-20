@@ -12,7 +12,7 @@ $f$, kapalı birim diskin bir komşuluğunda holomorf olsun ve $z$, birim çembe
 (a) Birim çember ve onun içindeki $z = 0$, $0.5$ ve $0.8$ noktaları. (b) $\zeta = e^{it}$ için formül, $f(\zeta) \, d\zeta$ ifadesini $1/(\zeta - z)$ ile çarpar. Bu çarpanın modülü üç nokta için gösterilmiştir. $z = 0$ için çemberin bütün noktaları eşit sayılır. $z$ çembere yaklaştıkça $z$'ye yakın $f$ değerleri $1/(1 - z)$ ağırlığına kadar daha çok sayılır, uzak taraftaki değerler ise daha az sayılır.
 :::
 
-Bu tek formül kuramı değiştirir. $z$ değişkeni yalnızca $1/(\zeta - z)$ çarpanında görünür ve bu çarpan $z$'nin bir geometrik serisidir. Böylece bir holomorf fonksiyonun her mertebeden türevi vardır ve tanım kümesindeki her diskte bir Taylor serisi vardır. İntegral üzerindeki sınır, bütün türevler için sınırlar verir. Bunlardan Liouville teoremi, cebirin temel teoreminin bir ispatı, sıfırların ayrık olması, özdeşlik teoremi ve maksimum modül ilkesi çıkar. Bölüm, Cauchy teoreminin çevrimler için Dixon ispatıyla ve bir çember üzerindeki değerlerden Taylor katsayılarını hesaplayan bir programla biter.
+Bu tek formül teoriyi değiştirir. $z$ değişkeni yalnızca $1/(\zeta - z)$ çarpanında görünür ve bu çarpan $z$'nin bir geometrik serisidir. Böylece bir holomorf fonksiyonun her mertebeden türevi vardır ve tanım kümesindeki her diskte bir Taylor serisi vardır. İntegral üzerindeki sınır, bütün türevler için sınırlar verir. Bunlardan Liouville teoremi, cebirin temel teoreminin bir ispatı, sıfırların ayrık olması, özdeşlik teoremi ve maksimum modül ilkesi çıkar. Bölüm, Cauchy teoreminin çevrimler için Dixon ispatıyla ve bir çember üzerindeki değerlerden Taylor katsayılarını hesaplayan bir programla biter.
 
 ## Hedefler
 

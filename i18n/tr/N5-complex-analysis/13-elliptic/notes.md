@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Eliptik integraller geometriden ve mekanikten doğdu. Bir elipsin uzunluğu, lemniskatın yayı ve bir sarkacın periyodu, $p$ üçüncü ya da dördüncü dereceden olmak üzere $1/\sqrt{p(t)}$ integrallerine götürür. Euler ve Legendre bunlar arasında birçok bağıntı buldu. Gauss, $1$ ile $\sqrt2$ sayılarının aritmetik-geometrik ortalamasını hesapladı ve 30 Mayıs 1799'da bunun $\pi/\varpi$ değerine eşit olduğunu gördü. Günlüğüne bunun analizde yeni bir alan açacağını yazdı, ama bu konuda çok az şey yayımladı. David Cox bu hikâyeyi anlatır ve ortalamayı modüler fonksiyonlar kuramına kadar izler [@cox1984].
+Eliptik integraller geometriden ve mekanikten doğdu. Bir elipsin uzunluğu, lemniskatın yayı ve bir sarkacın periyodu, $p$ üçüncü ya da dördüncü dereceden olmak üzere $1/\sqrt{p(t)}$ integrallerine götürür. Euler ve Legendre bunlar arasında birçok bağıntı buldu. Gauss, $1$ ile $\sqrt2$ sayılarının aritmetik-geometrik ortalamasını hesapladı ve 30 Mayıs 1799'da bunun $\pi/\varpi$ değerine eşit olduğunu gördü. Günlüğüne bunun analizde yeni bir alan açacağını yazdı, ama bu konuda çok az şey yayımladı. David Cox bu hikâyeyi anlatır ve ortalamayı modüler fonksiyonlar teorisine kadar izler [@cox1984].
 
-Niels Henrik Abel 1827'de integrali tersine çevirdi [@abel1827b]. İntegralin ters fonksiyonunu inceledi, onu karmaşık argümanlara genişletti ve iki bağımsız periyodu olduğunu buldu. Ayrıca @exr:ell-lemniscate alıştırmasındaki gibi, lemniskatı cetvel ve pergelle eşit yaylara böldü. Carl Gustav Jacob Jacobi, ters fonksiyonlar üzerine kendi kuramını 1829'da yayımladı [@jacobi1829]. Bu kuramda fonksiyonların dönüşümleri ve teta serilerine açılımları vardır.
+Niels Henrik Abel 1827'de integrali tersine çevirdi [@abel1827b]. İntegralin ters fonksiyonunu inceledi, onu karmaşık argümanlara genişletti ve iki bağımsız periyodu olduğunu buldu. Ayrıca @exr:ell-lemniscate alıştırmasındaki gibi, lemniskatı cetvel ve pergelle eşit yaylara böldü. Carl Gustav Jacob Jacobi, ters fonksiyonlar üzerine kendi teorisini 1829'da yayımladı [@jacobi1829]. Bu teoride fonksiyonların dönüşümleri ve teta serilerine açılımları vardır.
 
 Joseph Liouville 1847'de özel bir ders dizisi verdi. Bu derslerde çift periyotlu bir fonksiyon başlangıç noktasıydı. Kutupsuz böyle bir fonksiyonun sabit olduğunu ispatladı ve @sec:ell-liouville kısmındaki sonuçları bundan çıkardı. Carl Wilhelm Borchardt bu derslerin notlarını 1880'de yayımladı [@borchardt1880]. Sınırlı tam fonksiyonlar üzerine teorem bugün de Liouville'in adını taşır. Aynı 1847 yılında Gotthold Eisenstein, eliptik fonksiyonları bir kafes üzerindeki toplamlardan kurdu ve bugün onun adını taşıyan çift serileri inceledi [@eisenstein1847].
 
@@ -18,7 +18,7 @@ Karl Weierstrass, 1860'lı yıllardan başlayarak $\wp$ fonksiyonunu, diferansiy
 
 ## Buradan nereye
 
-Rasyonel sayılar üzerindeki eliptik eğriler, sayılar kuramının merkezî bir konusudur. Noktaları sonlu üreteçli bir grup oluşturur ve @sec:ell-curves kısmındaki grup yasası bu kuramın başlangıcıdır. Modüler grup ve @sec:ell-modular kısmındaki $j$ fonksiyonu, modüler fonksiyonların ve modüler formların ilk örneğidir. $G_k(\tau)$ serileri $k$ ağırlıklı modüler formlardır ve $j$ fonksiyonu, $q = e^{2\pi i \tau}$ cinsinden $j(\tau) = q^{-1} + 744 + 196884 q + \cdots$ açılımına sahiptir. Tor, cinsi $1$ olan kompakt bir Riemann yüzeyidir ve uniformizasyon teoremi bütün Riemann yüzeylerini benzer biçimde ele alır.
+Rasyonel sayılar üzerindeki eliptik eğriler, sayı teorisinin merkezî bir konusudur. Noktaları sonlu üreteçli bir grup oluşturur ve @sec:ell-curves kısmındaki grup yasası bu teorinin başlangıcıdır. Modüler grup ve @sec:ell-modular kısmındaki $j$ fonksiyonu, modüler fonksiyonların ve modüler formların ilk örneğidir. $G_k(\tau)$ serileri $k$ ağırlıklı modüler formlardır ve $j$ fonksiyonu, $q = e^{2\pi i \tau}$ cinsinden $j(\tau) = q^{-1} + 744 + 196884 q + \cdots$ açılımına sahiptir. Tor, cinsi $1$ olan kompakt bir Riemann yüzeyidir ve uniformizasyon teoremi bütün Riemann yüzeylerini benzer biçimde ele alır.
 
 ## Başka kitaplar
 

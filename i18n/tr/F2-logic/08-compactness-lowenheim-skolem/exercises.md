@@ -23,7 +23,7 @@ $I$, $n$ elemanlı sonlu bir küme olsun. $\mathcal{P}(I)$ üzerindeki her öz f
 :::
 
 ::: exercise exr:lsk-finite-ultrapower {level=1}
-$\mathfrak{A}$ sonlu bir yapı ve $U$, bir $I$ kümesi üzerinde bir ultrafiltre olsun. @prop:lsk-diagonal önermesindeki köşegen gömmenin $A$'dan $A^I / U$'ya bire bir örten bir fonksiyon olduğunu gösterin. Yani $\mathfrak{A}^I / U \cong \mathfrak{A}$ olur. İpucu: bir $a \colon I \to A$ fonksiyonu sonlu sayıda değer alır.
+$\mathfrak{A}$ sonlu bir yapı ve $U$, bir $I$ kümesi üzerinde bir ultrafiltre olsun. @prop:lsk-diagonal önermesindeki köşegen gömmenin $A$'dan $A^I / U$'ya birebir örten bir fonksiyon olduğunu gösterin. Yani $\mathfrak{A}^I / U \cong \mathfrak{A}$ olur. İpucu: bir $a \colon I \to A$ fonksiyonu sonlu sayıda değer alır.
 :::
 
 ::: exercise exr:lsk-finite-variants {level=2}

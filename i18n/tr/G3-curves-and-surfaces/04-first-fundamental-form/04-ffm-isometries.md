@@ -22,7 +22,7 @@ koşulunu sağlıyorsa bir **izometri** (isometry) olarak adlandırılır. Bu du
 $V \subseteq S$ açık kümesinin bir $\boldsymbol{\varphi} \colon V \to \bar S$ pürüzsüz dönüşümü, her $\mathbf{p} \in V$ için @eq:ffm-isometry koşulunu sağlıyorsa bir **yerel izometri** (local isometry) olarak adlandırılır. $S$ yüzeyinin her noktasının, üzerinde bir $\boldsymbol{\varphi} \colon V \to \bar S$ yerel izometrisi bulunan açık bir $V$ komşuluğu varsa $S$ yüzeyi $\bar S$ yüzeyine **yerel izometrik**tir (locally isometric).
 :::
 
-Uzunlukları koruyan bir doğrusal dönüşüm bire birdir. Bu yüzden bir yerel izometrinin diferansiyeli her noktada bir izomorfizmadır ve @thm:rsf-inverse-function gereğince her noktanın, dönüşümün $\bar S$ yüzeyinin bir açık kümesi üzerine difeomorfik olarak götürdüğü açık bir komşuluğu vardır. Bu komşulukta dönüşüm bir izometridir. Yerel bir izometri her eğrinin uzunluğunu korur, çünkü @def:ffm-length içinde $\lVert (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})' \rVert = \lVert d\boldsymbol{\varphi}(\boldsymbol{\alpha}') \rVert = \lVert \boldsymbol{\alpha}' \rVert$ olur. @eq:ffm-angle gereğince eğrilerin açılarını da korur.
+Uzunlukları koruyan bir doğrusal dönüşüm birebirdir. Bu yüzden bir yerel izometrinin diferansiyeli her noktada bir izomorfizmadır ve @thm:rsf-inverse-function gereğince her noktanın, dönüşümün $\bar S$ yüzeyinin bir açık kümesi üzerine difeomorfik olarak götürdüğü açık bir komşuluğu vardır. Bu komşulukta dönüşüm bir izometridir. Yerel bir izometri her eğrinin uzunluğunu korur, çünkü @def:ffm-length içinde $\lVert (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})' \rVert = \lVert d\boldsymbol{\varphi}(\boldsymbol{\alpha}') \rVert = \lVert \boldsymbol{\alpha}' \rVert$ olur. @eq:ffm-angle gereğince eğrilerin açılarını da korur.
 
 ## Haritalarda ölçüt
 
@@ -37,7 +37,7 @@ $\mathbf{x} \colon U \to S$ ve $\bar{\mathbf{x}} \colon U \to \bar S$ aynı $U$ 
 Her iki maddede de $\bar{\mathbf{x}} = \boldsymbol{\varphi} \circ \mathbf{x}$ olduğundan zincir kuralı şunu verir:
 $$ \bar{\mathbf{x}}_u = d\boldsymbol{\varphi}(\mathbf{x}_u) , \qquad \bar{\mathbf{x}}_v = d\boldsymbol{\varphi}(\mathbf{x}_v) . $$ {#eq:ffm-push}
 
-1. $\boldsymbol{\varphi}$ dönüşümü $\mathbf{x}(U)$ kümesinden $\bar{\mathbf{x}}(U)$ kümesine bire bir ve örtendir. Pürüzsüzdür ve tersi olan $\mathbf{x} \circ \bar{\mathbf{x}}^{-1}$ de pürüzsüzdür, çünkü iki haritadaki yerel gösterimi birim dönüşümdür. $\mathbf{w} = a\,\mathbf{x}_u + b\,\mathbf{x}_v$ olsun. @eq:ffm-push gereğince $d\boldsymbol{\varphi}(\mathbf{w}) = a\,\bar{\mathbf{x}}_u + b\,\bar{\mathbf{x}}_v$ olur ve @eq:ffm-efg gereğince
+1. $\boldsymbol{\varphi}$ dönüşümü $\mathbf{x}(U)$ kümesinden $\bar{\mathbf{x}}(U)$ kümesine birebir ve örtendir. Pürüzsüzdür ve tersi olan $\mathbf{x} \circ \bar{\mathbf{x}}^{-1}$ de pürüzsüzdür, çünkü iki haritadaki yerel gösterimi birim dönüşümdür. $\mathbf{w} = a\,\mathbf{x}_u + b\,\mathbf{x}_v$ olsun. @eq:ffm-push gereğince $d\boldsymbol{\varphi}(\mathbf{w}) = a\,\bar{\mathbf{x}}_u + b\,\bar{\mathbf{x}}_v$ olur ve @eq:ffm-efg gereğince
 $$ \lVert d\boldsymbol{\varphi}(\mathbf{w}) \rVert^2 = \bar E a^2 + 2\bar F ab + \bar G b^2 = E a^2 + 2F ab + G b^2 = \lVert \mathbf{w} \rVert^2 . $$
 2. @eq:ffm-push ve @eq:ffm-isometry gereğince $\bar E = \langle d\boldsymbol{\varphi}(\mathbf{x}_u), d\boldsymbol{\varphi}(\mathbf{x}_u) \rangle = \langle \mathbf{x}_u, \mathbf{x}_u \rangle = E$ olur. $F$ ve $G$ için de aynısı geçerlidir.
 :::
@@ -48,7 +48,7 @@ Demek ki iki yüzeyin, karşılık gelen her nokta çiftinin yakınında katsay�
 
 Düzlemin $(u, v, 0)$ haritasında ve silindirin $(\cos u, \sin u, v)$ haritasında $E = G = 1$ ve $F = 0$ olur (@ex:ffm-plane). Bu yüzden
 $$ \boldsymbol{\varphi}(u, v, 0) = (\cos u, \ \sin u, \ v) $$
-dönüşümü, düzlemin silindir üzerine bir yerel izometrisidir. Her $a < u < a + 2\pi$ şeridinin, silindirden bir doğru çıkarılarak elde edilen küme üzerine bir izometrisidir. Bire bir olmadığı için bütün düzlemin bir izometrisi değildir. @fig:ffm-cylinder-unroll düzlemde bir üçgeni ve bir doğruyu, ayrıca bunların görüntülerini gösteriyor. Doğru bir helis olur ve üçgen, yüzey boyunca ölçülen kenar uzunluklarını ve açılarını korur.
+dönüşümü, düzlemin silindir üzerine bir yerel izometrisidir. Her $a < u < a + 2\pi$ şeridinin, silindirden bir doğru çıkarılarak elde edilen küme üzerine bir izometrisidir. Birebir olmadığı için bütün düzlemin bir izometrisi değildir. @fig:ffm-cylinder-unroll düzlemde bir üçgeni ve bir doğruyu, ayrıca bunların görüntülerini gösteriyor. Doğru bir helis olur ve üçgen, yüzey boyunca ölçülen kenar uzunluklarını ve açılarını korur.
 
 ::: figure fig:ffm-cylinder-unroll {fig=g3-ffm-cylinder-unroll width=1.0}
 Solda: düzlemin bir üçgen ve bir doğru içeren şeridi. Sağda: $(u, v) \mapsto (\cos u, \sin u, v)$ ile silindire sarılmış şerit. Doğru bir helis olur ve üçgenin kenarları ile açıları uzunluklarını ve büyüklüklerini korur.

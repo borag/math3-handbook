@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:cir-tangents
 1. $PO = 13$. $OAP$ üçgeninin $A$'da bir dik açısı vardır (@thm:cir-tangent-radius), bu yüzden $PO^2 = 5^2 + 12^2 = 169$ olur.
 2. @prop:cir-line-distance ile sırasıyla iki, bir ve sıfır ortak nokta.
-3. $50^\circ$. $OAPB$ deltoitinin $A$ ve $B$'deki açıları dik açıdır ve dört açısının toplamı $360^\circ$ olur, bu yüzden $\angle APB = 360^\circ - 90^\circ - 90^\circ - 130^\circ$ bulunur.
+3. $50^\circ$. $OAPB$ deltoidinin $A$ ve $B$'deki açıları dik açıdır ve dört açısının toplamı $360^\circ$ olur, bu yüzden $\angle APB = 360^\circ - 90^\circ - 90^\circ - 130^\circ$ bulunur.
 :::
 
 ::: answer chk:cir-inscribed
@@ -91,7 +91,7 @@ reviewed_by: ""
 ::: solution exr:cir-tangent-numbers
 (a) $\angle OAP$ açısı bir dik açıdır (@thm:cir-tangent-radius), bu yüzden $PA^2 = 10^2 - 6^2 = 64$ ve $PA = 8$.
 
-(b) $OAPB$ deltoitinin $A$ ve $B$'deki açıları dik açıdır, bu yüzden $\angle AOB = 360^\circ - 180^\circ - 74^\circ = 106^\circ$ olur. @exr:cir-tangent-angle bu kuralı ispatlar.
+(b) $OAPB$ deltoidinin $A$ ve $B$'deki açıları dik açıdır, bu yüzden $\angle AOB = 360^\circ - 180^\circ - 74^\circ = 106^\circ$ olur. @exr:cir-tangent-angle bu kuralı ispatlar.
 :::
 
 ::: solution exr:cir-diameter-longest

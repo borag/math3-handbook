@@ -63,15 +63,15 @@ Klein, uzayın hareketlerinden, benzerlik dönüşümlerinden ve yansımalarınd
 :::
 
 ::: exercise exr:erl-laguerre {level=4 source=cayley1859}
-Cayley'nin yapısı Öklid açısını da verir. $I = [1 : i : 0]$ ve $\bar I = [1 : -i : 0]$, her $x^2 + y^2 = r^2 z^2$ çemberinin $z = 0$ doğrusu üzerindeki iki karmaşık noktası olsun. $0$'dan geçen iki doğrunun doğrultuları $(\cos \alpha, \sin \alpha)$ ve $(\cos \beta, \sin \beta)$, bu doğruların $z = 0$ üzerindeki noktaları da $L_\alpha = [\cos \alpha : \sin \alpha : 0]$ ve $L_\beta$ olsun. $(I, \bar I; L_\alpha, L_\beta) = e^{2 i (\alpha - \beta)}$ olduğunu gösterin; böylece doğrular arasındaki açı, işaret ve $\pi$'nin katları dışında, bir çapraz oranın logaritmasının $\tfrac{1}{2i}$ katıdır.
+Cayley'nin yapısı Öklid açısını da verir. $I = [1 : i : 0]$ ve $\bar I = [1 : -i : 0]$, her $x^2 + y^2 = r^2 z^2$ çemberinin $z = 0$ doğrusu üzerindeki iki karmaşık noktası olsun. $0$'dan geçen iki doğrunun doğrultuları $(\cos \alpha, \sin \alpha)$ ve $(\cos \beta, \sin \beta)$, bu doğruların $z = 0$ üzerindeki noktaları da $L_\alpha = [\cos \alpha : \sin \alpha : 0]$ ve $L_\beta$ olsun. $(I, \bar I; L_\alpha, L_\beta) = e^{2 i (\alpha - \beta)}$ olduğunu gösterin; böylece doğrular arasındaki açı, işaret ve $\pi$'nin katları farkıyla, bir çapraz oranın logaritmasının $\tfrac{1}{2i}$ katıdır.
 :::
 
 ::: exercise exr:erl-transfer-conic {level=4 source=hawkins1984}
-Klein programı iki geometriyi, bir grup etkisini ötekine taşıyan bire bir örten bir dönüşüm aracılığıyla karşılaştırır. $t \in \mathbb{R}$ için $\nu(t) = [1 : t : t^2]$ ve $\nu(\infty) = [0 : 0 : 1]$ olsun. $\nu$'nün $\mathbb{RP}^1$'den $y^2 = x z$ koniğinin üzerine bire bir örten olduğunu gösterin. $a d - b c \ne 0$ olmak üzere $g(t) = (a t + b) / (c t + d)$ için $\nu(g(t)) = [M (1, t, t^2)^{\mathsf T}]$ olan bir $3 \times 3$ $M$ matrisi bulun. Demek ki $\mathrm{PGL}_2(\mathbb{R})$ ile birlikte projektif doğru, onu koruyan projektif dönüşümlerle birlikte bir koniktir.
+Klein programı iki geometriyi, bir grup etkisini ötekine taşıyan birebir örten bir dönüşüm aracılığıyla karşılaştırır. $t \in \mathbb{R}$ için $\nu(t) = [1 : t : t^2]$ ve $\nu(\infty) = [0 : 0 : 1]$ olsun. $\nu$'nün $\mathbb{RP}^1$'den $y^2 = x z$ koniğinin üzerine birebir örten olduğunu gösterin. $a d - b c \ne 0$ olmak üzere $g(t) = (a t + b) / (c t + d)$ için $\nu(g(t)) = [M (1, t, t^2)^{\mathsf T}]$ olan bir $3 \times 3$ $M$ matrisi bulun. Demek ki $\mathrm{PGL}_2(\mathbb{R})$ ile birlikte projektif doğru, onu koruyan projektif dönüşümlerle birlikte bir koniktir.
 :::
 
 ::: exercise exr:erl-product-geometry {level=4 source=thurston1982}
-$X = S^2 \times \mathbb{R}$ olsun ve $G = \mathrm{O}(3) \times \mathrm{E}(1)$ grubu $(A, h) \cdot (x, s) = (A x, h(s))$ ile etki etsin. Burada $\mathrm{E}(1)$, $s \mapsto \pm s + c$ dönüşümlerinin grubudur. Etkinin geçişli olduğunu gösterin, $(e_3, 0)$'ın sabitleyenini bulun ve $X$'i $G / H$ olarak yazın. Sabitleyenin hiçbir elemanının, $(e_3, 0)$ noktasında $\mathbb{R}$ boyunca olan bir doğrultuyu $S^2$ boyunca olan bir doğrultuya taşımadığını gösterin.
+$X = S^2 \times \mathbb{R}$ olsun ve $G = \mathrm{O}(3) \times \mathrm{E}(1)$ grubu $(A, h) \cdot (x, s) = (A x, h(s))$ ile etki etsin. Burada $\mathrm{E}(1)$, $s \mapsto \pm s + c$ dönüşümlerinin grubudur. Etkinin geçişli olduğunu gösterin, $(e_3, 0)$'ın sabitleyenini bulun ve $X$'i $G / H$ olarak yazın. Sabitleyenin hiçbir elemanının, $(e_3, 0)$ noktasında $\mathbb{R}$ boyunca olan bir yönü $S^2$ boyunca olan bir yöne taşımadığını gösterin.
 :::
 
 ## Konuşalım

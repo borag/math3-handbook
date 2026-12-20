@@ -54,7 +54,7 @@ $n \geq 2$ olsun.
 $C_2 = \{1, g\}$ olsun. $2$ boyutlu bir $\mathbb{Q}[C_2]$-modülü, $g$ için $T^2 = I$ olan bir $T$ matrisiyle birlikte $\mathbb{Q}^2$'dir.
 
 1. $T$'nin özdeğerleri $\{1, -1\}$ içinde olan köşegenleştirilebilir bir matris olduğunu gösterin. (İpucu: $v = \frac12(v + Tv) + \frac12(v - Tv)$.)
-2. İzomorfizmaya kadar böyle tam üç modül olduğunu çıkarın ve bunları verin.
+2. İzomorfizma farkıyla böyle tam üç modül olduğunu çıkarın ve bunları verin.
 3. $\mathbb{F}_2$ üzerinde, $T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ matrisinin iki doğrunun direkt toplamı olmayan bir $\mathbb{F}_2[C_2]$-modülü verdiğini gösterin. Madde 1'in hangi adımı bozulur?
 :::
 

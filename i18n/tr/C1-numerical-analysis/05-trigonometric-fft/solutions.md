@@ -141,7 +141,7 @@ $p = 10$ ile @thm:tgi-fft-count teoremini ve $N - 1$ olan basit kelebek sayısı
 :::
 
 ::: hint exr:tgi-multiply
-Rakamları `math/rand` ile üretin ve ondalık dizgileri `big.Int` türünün `SetString` yöntemiyle dönüştürün.
+Basamakları `math/rand` ile üretin ve ondalık dizgileri `big.Int` türünün `SetString` yöntemiyle dönüştürün.
 :::
 
 ::: solution exr:tgi-multiply

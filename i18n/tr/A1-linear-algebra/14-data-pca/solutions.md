@@ -85,7 +85,7 @@ reviewed_by: ""
 1. $\mathbf{m} = (1, 2, 3)$ ve $X_c$ matrisinin satırları $(4, 5, 2)$, $(0, 3, 6)$, $(0, -3, -6)$, $(-4, -5, -2)$'dir. Örneğin $X_c^{\mathsf T}X_c$ matrisinin $(1, 2)$ elemanı $20 + 0 + 0 + 20 = 40$'tır.
 2. $X_c(2, -2, 1) = (8 - 10 + 2, 0 - 6 + 6, 0 + 6 - 6, -8 + 10 - 2) = \mathbf{0}$. Yani $2x - 2y + z$ dört noktada da aynı değeri alır, ortalamadaki değer $2 - 4 + 3 = 1$'dir. Düzlem $2x - 2y + z = 1$'dir.
 3. $X_c^{\mathsf T}X_c(1, 2, 2) = (144, 288, 288)$ ve $X_c^{\mathsf T}X_c(2, 1, -2) = (72, 36, -72)$, bu yüzden özdeğerler 144 ve 36'dır, üçüncüsü 0'dır. $N - 1 = 3$ ile: $\mathbf{w}_1 = (1, 2, 2)/3$ ve varyansı 48, $\mathbf{w}_2 = (2, 1, -2)/3$ ve varyansı 12, $\mathbf{w}_3 = (2, -2, 1)/3$ ve varyansı 0'dır. Skorlar $\mathbf{z}_1 = (6, 6, -6, -6)$, $\mathbf{z}_2 = (3, -3, 3, -3)$ ve $\mathbf{z}_3 = \mathbf{0}$'dır.
-4. Paketin `TestPlaneCloud` testi bunu yapar. Program 48 ve 12 varyanslarını ve yuvarlama hataları büyüklüğünde bir üçüncü sayıyı verir, doğrultular da yuvarlama hataları dışında aynıdır.
+4. Paketin `TestPlaneCloud` testi bunu yapar. Program 48 ve 12 varyanslarını ve yuvarlama hataları büyüklüğünde bir üçüncü sayıyı verir, doğrultular da yuvarlama hataları farkıyla aynıdır.
 :::
 
 ::: solution exr:pca-standardized

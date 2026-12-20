@@ -25,7 +25,7 @@ $\Omega = \bigcup_n K_n$ yukarıdaki gibi olsun.
 :::
 
 ::: proof
-1. $d \mid n!$ olacak şekilde $n \geq d$ alın. @thm:ffld-subfields gereğince $K_n$'nin $p^d$ elemanlı bir alt cismi vardır: $x^{p^d} - x$ polinomunun $K_n$ içindeki kökleri. $p^d$ elemanlı bir alt cismin her $a$ elemanı, birim grubunda Lagrange teoremi gereğince $a^{p^d} = a$ eşitliğini sağlar. Bu polinomun $\Omega$ içinde en çok $p^d$ kökü vardır, bu yüzden $\Omega$'nın $p^d$ elemanlı her alt cismi bu kök kümesidir.
+1. $d \mid n!$ olacak şekilde $n \geq d$ alın. @thm:ffld-subfields gereğince $K_n$'nin $p^d$ elemanlı bir alt cismi vardır: $x^{p^d} - x$ polinomunun $K_n$ içindeki kökleri. $p^d$ elemanlı bir alt cismin her $a$ elemanı, tersinir elemanlar grubunda Lagrange teoremi gereğince $a^{p^d} = a$ eşitliğini sağlar. Bu polinomun $\Omega$ içinde en çok $p^d$ kökü vardır, bu yüzden $\Omega$'nın $p^d$ elemanlı her alt cismi bu kök kümesidir.
 
 2. $\Omega$'nın bir elemanı bir $K_n = \mathbb{F}_{p^{n!}}$ içinde yer alır. $\mathbb{F}_{p^m} \subseteq \mathbb{F}_{p^d}$ ise @thm:ffld-subfields gereğince $m \mid d$ olur. $m \mid d$ ise $x^{p^m} - x$ polinomunun her kökü $x^{p^d} - x$ polinomunun da köküdür.
 
@@ -115,7 +115,7 @@ func code(f []int, p int) int {
 
 ## Uyumlu aileler olarak otomorfizmalar
 
-$G = \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p)$ olsun. $\operatorname{Fr}(a) = a^p$ Frobenius dönüşümü $\overline{\mathbb{F}}_p$'nin bir otomorfizmasıdır. Bire birdir ve @thm:ffld-galois-cyclic gereğince her $\mathbb{F}_{p^n}$'yi kendisi üzerine gönderir, dolayısıyla örtendir. Her $\sigma \in G$, $x^{p^n} - x$ polinomunun köklerini köklere gönderir, bu yüzden $\mathbb{F}_{p^n}$'yi kendisi üzerine gönderir. @thm:ffld-galois-cyclic gereğince $\sigma$'nın $\mathbb{F}_{p^n}$ üzerindeki kısıtlaması, tek bir $a \in \mathbb{Z}/n$ için $\operatorname{Fr}^{a}$'dır. Ona $a_n(\sigma)$ deyin.
+$G = \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p)$ olsun. $\operatorname{Fr}(a) = a^p$ Frobenius dönüşümü $\overline{\mathbb{F}}_p$'nin bir otomorfizmasıdır. Birebirdir ve @thm:ffld-galois-cyclic gereğince her $\mathbb{F}_{p^n}$'yi kendisi üzerine gönderir, dolayısıyla örtendir. Her $\sigma \in G$, $x^{p^n} - x$ polinomunun köklerini köklere gönderir, bu yüzden $\mathbb{F}_{p^n}$'yi kendisi üzerine gönderir. @thm:ffld-galois-cyclic gereğince $\sigma$'nın $\mathbb{F}_{p^n}$ üzerindeki kısıtlaması, tek bir $a \in \mathbb{Z}/n$ için $\operatorname{Fr}^{a}$'dır. Ona $a_n(\sigma)$ deyin.
 
 ::: definition def:igal-zhat (Profinit tam sayılar)
 Uyumlu bir aile, $a_n \in \mathbb{Z}/n$ olan ve $m \mid n$ olduğunda her zaman $a_n \equiv a_m \pmod m$ sağlayan bir $(a_n)_{n \geq 1}$ dizisidir. Düzey düzey toplanan ve çarpılan uyumlu ailelere **profinit tam sayılar** (profinite integers) denir ve bunların kümesi $\widehat{\mathbb{Z}}$ ile gösterilir.
@@ -132,7 +132,7 @@ burada sağ taraftaki işlem toplamadır. Bu dönüşüm $\operatorname{Fr}^k$'y
 ::: proof
 Uyumluluk: $m \mid n$ olsun, yani $\mathbb{F}_{p^m} \subseteq \mathbb{F}_{p^n}$. $\mathbb{F}_{p^m}$ üzerinde $\operatorname{Fr}^m$ dönüşümü birim dönüşümdür, bu yüzden $\operatorname{Fr}^{a_n}$ kısıtlanınca $\operatorname{Fr}^{a_n \bmod m}$ olur. Böylece $a_m = a_n \bmod m$.
 
-Homomorfizma: $\mathbb{F}_{p^n}$ üzerinde $\sigma\tau$, $\operatorname{Fr}^{a_n(\sigma)}\operatorname{Fr}^{a_n(\tau)} = \operatorname{Fr}^{a_n(\sigma) + a_n(\tau)}$ olur. Bire birlik: her $a_n(\sigma)$ sıfırsa $\sigma$ her $\mathbb{F}_{p^n}$'yi sabit bırakır ve bunlar $\overline{\mathbb{F}}_p$'yi kaplar.
+Homomorfizma: $\mathbb{F}_{p^n}$ üzerinde $\sigma\tau$, $\operatorname{Fr}^{a_n(\sigma)}\operatorname{Fr}^{a_n(\tau)} = \operatorname{Fr}^{a_n(\sigma) + a_n(\tau)}$ olur. Birebirlik: her $a_n(\sigma)$ sıfırsa $\sigma$ her $\mathbb{F}_{p^n}$'yi sabit bırakır ve bunlar $\overline{\mathbb{F}}_p$'yi kaplar.
 
 Örtenlik: $(a_n)$ uyumlu olsun. $x \in \mathbb{F}_{p^n}$ için $\sigma(x) = \operatorname{Fr}^{a_n}(x)$ olarak tanımlayın. Ayrıca $x \in \mathbb{F}_{p^{n'}}$ ise iki değer de $\operatorname{Fr}^{a_{nn'}}(x)$'e eşittir, çünkü $a_{nn'} \equiv a_n \pmod n$ ve $\operatorname{Fr}^n$, $\mathbb{F}_{p^n}$'yi sabit bırakır. Yani $\sigma$ iyi tanımlıdır. Herhangi iki eleman ortak bir $\mathbb{F}_{p^n}$ içinde yer alır ve orada $\sigma$ bir cisim otomorfizmasıdır. Bu yüzden $\sigma$ bir homomorfizmadır ve $(-a_n)$ ailesi onun tersini verir.
 

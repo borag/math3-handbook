@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tst-errors
-1. I. tip hata: ilacın etkisi yokken çalışıyor diye karar veririz. II. tip hata: ilaç çalışırken etkisi yok diye karar veririz.
+1. Birinci tür hata: ilacın etkisi yokken çalışıyor diye karar veririz. İkinci tür hata: ilaç çalışırken etkisi yok diye karar veririz.
 2. $p = 0.65$ için standart hata $\sqrt{0.65 \cdot 0.35/100} \approx 0.0477$'dir. Testin gücü $1 - \Phi\left(\frac{0.582 - 0.65}{0.0477}\right) = 1 - \Phi(-1.42) \approx 0.92$'dir.
 3. Yalnızca daha büyük bir $n$. Daha küçük bir $\alpha$ kesme noktasını dışarı iter, 0.5'e daha yakın bir $p$ ise eğriyi kesme noktasına doğru öteler. İkisi de gücü düşürür.
 :::
@@ -67,7 +67,7 @@ Tek yönlü: $1 - \Phi(1.5) \approx 0.067$. İki yönlü: yaklaşık 0.134. İki
 :::
 
 ::: solution exr:tst-errors-name
-I. tip hata, yangın yokken çalan alarmdır. II. tip hata, yangın sırasındaki sessizliktir. II. tip hata daha kötüdür, çünkü can kaybına yol açabilir. Bu yüzden alarmlar kolayca çalacak biçimde yapılır.
+Birinci tür hata, yangın yokken çalan alarmdır. İkinci tür hata, yangın sırasındaki sessizliktir. İkinci tür hata daha kötüdür, çünkü can kaybına yol açabilir. Bu yüzden alarmlar kolayca çalacak biçimde yapılır.
 :::
 
 ::: solution exr:tst-tea-six

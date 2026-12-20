@@ -6,41 +6,41 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$K \le 0$ olan bir yüzeyde, yerel Gauss-Bonnet teoremindeki $K$'nin integrali sınırın kapanmasına yardım edemez. Bu kısım bu gözlemi geodezikler hakkında iki olguya dönüştürür. Sonra holonomi teoremini tersinden okuyarak, küçük döngülerin dönüşünden bir noktadaki $K$'yi bulur.
+$K \le 0$ olan bir yüzeyde, yerel Gauss-Bonnet teoremindeki $K$'nin integrali sınırın kapanmasına yardım edemez. Bu kısım bu gözlemi jeodezikler hakkında iki olguya dönüştürür. Sonra holonomi teoremini tersinden okuyarak, küçük döngülerin dönüşünden bir noktadaki $K$'yi bulur.
 
-## İki kez buluşan geodezikler
+## İki kez buluşan jeodezikler
 
 Birim kürede iki meridyen kuzey kutbundan çıkar ve güney kutbunda yeniden buluşur. Birlikte iki köşeli bir küresel ikigeni sınırlarlar ve $n = 2$ için @thm:lgb-angle-sum onun alanını verir: iki açı eşittir, diyelim ki $\alpha$, ve $2\alpha = 0 + \iint K\,dA$ olur, yani alan $2\alpha$'dır, @sec:lgb-triangles kısmındaki gibi. $K \le 0$ olan yerde bu olamaz.
 
-::: proposition prop:lgb-no-digon ($K \le 0$ olan yerde geodezik ikigen yoktur)
-$S$, her noktasında $K \le 0$ olan yönlendirilmiş bir yüzey olsun. O zaman $S$ üzerinde iki köşeli bir geodezik çokgen yoktur. Yani bir $\mathbf{p}$ noktasından bir $\mathbf{q} \ne \mathbf{p}$ noktasına giden iki geodezik yayı birlikte basit bir bölgeyi asla sınırlamaz.
+::: proposition prop:lgb-no-digon ($K \le 0$ olan yerde jeodezik ikigen yoktur)
+$S$, her noktasında $K \le 0$ olan yönlendirilmiş bir yüzey olsun. O zaman $S$ üzerinde iki köşeli bir jeodezik çokgen yoktur. Yani bir $\mathbf{p}$ noktasından bir $\mathbf{q} \ne \mathbf{p}$ noktasına giden iki jeodezik yayı birlikte basit bir bölgeyi asla sınırlamaz.
 :::
 
 ::: proof
-$P$, dış açıları $\theta_1$ ve $\theta_2$ olan, ikisi de $(-\pi, \pi)$ içinde bulunan, iki köşeli bir geodezik çokgen olsun. Kenarlarda $\kappa_g = 0$ olduğundan @thm:lgb-gauss-bonnet şunu verir:
+$P$, dış açıları $\theta_1$ ve $\theta_2$ olan, ikisi de $(-\pi, \pi)$ içinde bulunan, iki köşeli bir jeodezik çokgen olsun. Kenarlarda $\kappa_g = 0$ olduğundan @thm:lgb-gauss-bonnet şunu verir:
 $$ \iint_P K\,dA = 2\pi - \theta_1 - \theta_2 > 0 , $$
 ama $P$ üzerinde $K \le 0$ olduğundan integral en çok $0$'dır.
 :::
 
-@fig:lgb-digon içindeki resim bu karşıtlığı gösteriyor. Önerme, $K \le 0$ olan yerde bir noktadan çıkan iki geodeziğin bir daha asla buluşmadığını söylemez. Silindirde, bir noktadan geçen düşey doğru ve bir helis, helis bir kez dolandıktan sonra yeniden buluşur (@exr:lgb-cylinder-geodesics). Ama iki yay basit bir bölgeyi sınırlamaz: oluşturdukları eğri silindirin çevresini dolanır.
+@fig:lgb-digon içindeki resim bu karşıtlığı gösteriyor. Önerme, $K \le 0$ olan yerde bir noktadan çıkan iki jeodeziğin bir daha asla buluşmadığını söylemez. Silindirde, bir noktadan geçen düşey doğru ve bir helis, helis bir kez dolandıktan sonra yeniden buluşur (@exr:lgb-cylinder-geodesics). Ama iki yay basit bir bölgeyi sınırlamaz: oluşturdukları eğri silindirin çevresini dolanır.
 
 ::: figure fig:lgb-digon {fig=g3-lgb-digon width=1.0}
-(a) Kürede kuzey kutbundan çıkan iki geodezik güney kutbunda yeniden buluşur ve bir küresel ikigen sınırlar; burada $K > 0$. (b) $K < 0$ olan $z = \frac12(x^2 - y^2)$ eyerinde bir noktadan çıkan geodezikler birbirinden uzaklaşır ve hiçbir ikisi yakınında yeniden buluşmaz.
+(a) Kürede kuzey kutbundan çıkan iki jeodezik güney kutbunda yeniden buluşur ve bir küresel ikigen sınırlar; burada $K > 0$. (b) $K < 0$ olan $z = \frac12(x^2 - y^2)$ eyerinde bir noktadan çıkan jeodezikler birbirinden uzaklaşır ve hiçbir ikisi yakınında yeniden buluşmaz.
 :::
 
-Aynı gerekçe, köşesiz ya da tek köşeli kapalı bir geodezik için de işler.
+Aynı gerekçe, köşesiz ya da tek köşeli kapalı bir jeodezik için de işler.
 
-::: corollary cor:lgb-no-closed-geodesic ($K \le 0$ olan yerde kapalı geodezikler)
-$S$, her noktasında $K \le 0$ olan yönlendirilmiş bir yüzey olsun. O zaman $S$'nin basit bir bölgesinin sınırı ne kapalı bir geodeziktir ne de tek köşeli bir geodeziktir.
+::: corollary cor:lgb-no-closed-geodesic ($K \le 0$ olan yerde kapalı jeodezikler)
+$S$, her noktasında $K \le 0$ olan yönlendirilmiş bir yüzey olsun. O zaman $S$'nin basit bir bölgesinin sınırı ne kapalı bir jeodeziktir ne de tek köşeli bir jeodeziktir.
 :::
 
 ::: proof
 Köşe yoksa @thm:lgb-gauss-bonnet $\iint_R K\,dA = 2\pi$ verir. Dış açısı $\theta \in (-\pi, \pi)$ olan tek köşe varsa $\iint_R K\,dA = 2\pi - \theta > \pi$ verir. İkisi de pozitiftir.
 :::
 
-Kapalı geodezikler $K < 0$ olan yerde de bulunur. Katenoidin boğazı ve $x^2 + y^2 - z^2 = 1$ hiperboloidinin bel çemberi kapalı geodeziklerdir ve iki yüzeyde de $K < 0$'dır. Sonuç, böyle bir eğrinin basit bir bölgeyi sınırlamadığını söyler: eğri boğazı dolanır ve yüzeyin bu eğrinin içinde kalan bir dairesi yoktur. Bölüm 10 bunu bütün yüzeyin biçimi hakkında bir ifadeye dönüştürür.
+Kapalı jeodezikler $K < 0$ olan yerde de bulunur. Katenoidin boğazı ve $x^2 + y^2 - z^2 = 1$ hiperboloidinin bel çemberi kapalı jeodeziklerdir ve iki yüzeyde de $K < 0$'dır. Sonuç, böyle bir eğrinin basit bir bölgeyi sınırlamadığını söyler: eğri boğazı dolanır ve yüzeyin bu eğrinin içinde kalan bir dairesi yoktur. Bölüm 10 bunu bütün yüzeyin biçimi hakkında bir ifadeye dönüştürür.
 
-$K \le 0$ olan bir yüzeyde @thm:lgb-angle-sum ayrıca, bir geodezik üçgenin açılarının toplamının en çok $\pi$ olduğunu söyler. Yani böyle bir yüzeyin basit bir bölgesinin içindeki geometri en çok düzlem kadar yuvarlaktır: üçgenler incedir ve bir noktadan çıkan geodezikler yeniden bir araya gelmez.
+$K \le 0$ olan bir yüzeyde @thm:lgb-angle-sum ayrıca, bir jeodezik üçgenin açılarının toplamının en çok $\pi$ olduğunu söyler. Yani böyle bir yüzeyin basit bir bölgesinin içindeki geometri en çok düzlem kadar yuvarlaktır: üçgenler incedir ve bir noktadan çıkan jeodezikler yeniden bir araya gelmez.
 
 ## Küçük döngülerden eğrilik
 
@@ -64,7 +64,7 @@ $((2 + \cos v)\cos u, (2 + \cos v)\sin u, \sin v)$ simidinin $(u, v)$ düzlemind
 :::
 
 ::: check chk:lgb-consequences
-1. $K < 0$ olan bir yüzeyde bir geodezik üçgenin açılar toplamı $\pi$ olabilir mi?
-2. $x^2 + y^2 - z^2 = 1$ hiperboloidinin bel çemberi kapalı bir geodeziktir ve hiperboloitte $K < 0$'dır. Bu neden @cor:lgb-no-closed-geodesic ile çelişmez?
+1. $K < 0$ olan bir yüzeyde bir jeodezik üçgenin açılar toplamı $\pi$ olabilir mi?
+2. $x^2 + y^2 - z^2 = 1$ hiperboloidinin bel çemberi kapalı bir jeodeziktir ve hiperboloitte $K < 0$'dır. Bu neden @cor:lgb-no-closed-geodesic ile çelişmez?
 3. Bir $\mathbf{p}$ noktası çevresindeki küçük bir döngü $0.01$ alanı çevreliyor ve etrafında taşınan bir vektör $-0.003$ kadar dönüyor. $K(\mathbf{p})$'yi tahmin edin.
 :::

@@ -16,7 +16,7 @@ Derecesi 57 olan bir Moore çizgesinin var olup olmadığı hâlâ açıktır. B
 
 ## Buradan nereye
 
-D19 Tasarımlar ve Ayrışımlar, blok tasarımlardan ve kısmi geometrilerden güçlü düzenli çizgeler kurar. D22 Spektral Çizge Kuramı ve Genişleticiler, özdeğerlerle daha da ileri gider. Paley çizgeleri orada, rastgele çizgeler gibi davranan çizgeler olarak yeniden karşımıza çıkar. T1 Temel Sayılar Kuramı, bir asal modülündeki kareleri karesel karşılıklılık yasasıyla birlikte genel olarak ele alır. A3 Gruplar, örneklerin otomorfizma gruplarını inceler. Bu gruplar köşeler üzerinde geçişli olarak etki eder.
+D19 Tasarımlar ve Ayrışımlar, blok tasarımlardan ve kısmi geometrilerden güçlü düzenli çizgeler kurar. D22 Spektral Çizge Teorisi ve Genişleticiler, özdeğerlerle daha da ileri gider. Paley çizgeleri orada, rastgele çizgeler gibi davranan çizgeler olarak yeniden karşımıza çıkar. T1 Temel Sayı Teorisi, bir asal modülündeki kareleri karesel karşılıklılık yasasıyla birlikte genel olarak ele alır. A3 Gruplar, örneklerin otomorfizma gruplarını inceler. Bu gruplar köşeler üzerinde geçişli olarak etki eder.
 
 ## Başka kitaplar
 

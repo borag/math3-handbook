@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:rsf-ellipsoid {level=1}
-$a, b, c > 0$ olsun ve $E$, $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ elipsoiti olsun.
+$a, b, c > 0$ olsun ve $E$, $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ elipsoidi olsun.
 
 1. $\mathbf{x}(u, v) = (a\cos v\cos u, \ b\cos v\sin u, \ c\sin v)$ dönüşümünü @eq:rsf-spherical içindeki $U$ kümesinde alın. $\mathbf{x}_u \times \mathbf{x}_v = \cos v\,(bc\cos v\cos u, \ ac\cos v\sin u, \ ab\sin v)$ olduğunu ve bunun $U$ üzerinde $\mathbf{0}$ olmadığını gösterin.
 2. $L(x, y, z) = (ax, by, cz)$ olsun. $S^2$ yüzeyinin her $\mathbf{y}$ haritası için $L \circ \mathbf{y}$ dönüşümünün $E$ yüzeyinin bir haritası olduğunu gösterin. $E$ yüzeyini örten iki harita bulun.
@@ -69,12 +69,12 @@ $P$, $z = 0$ düzlemi, yani regüler bir yüzey olsun.
 $\mathbf{x}$, @eq:rsf-enneper içindeki Enneper yaması olsun.
 
 1. $\mathbf{x}_u \cdot \mathbf{x}_v = 0$ ve $\lVert \mathbf{x}_u \rVert = \lVert \mathbf{x}_v \rVert = 1 + u^2 + v^2$ olduğunu gösterin. Yani alan elemanı $(1 + u^2 + v^2)^2$ olur.
-2. $u^2 = 3(1 + v^2)$ olduğunda $\mathbf{x}(u, v) = \mathbf{x}(-u, v)$ olduğunu gösterin. Yani $\mathbf{x}$ dönüşümü, yarıçapı $\sqrt3$'ten büyük bir daire üzerinde bire bir değildir.
+2. $u^2 = 3(1 + v^2)$ olduğunda $\mathbf{x}(u, v) = \mathbf{x}(-u, v)$ olduğunu gösterin. Yani $\mathbf{x}$ dönüşümü, yarıçapı $\sqrt3$'ten büyük bir daire üzerinde birebir değildir.
 3. $s = 1.5, 1.6, 1.7, 1.75, 2$ için $[-s, s]^2$ kareleri üzerinde, $80 \times 80$ ızgara ve $\delta = 0.5$ ile `MinSeparation` kullanın. Değer nerede düşer ve neden orada?
 :::
 
 ::: exercise exr:rsf-lean {level=2 lean=true}
-@eq:rsf-stereo-inverse içindeki stereografik harita $S^2$ içine değer alır ve $(\cos t - w\sin t, \ \sin t + w\cos t, \ w)$ regle yüzeyi $x^2 + y^2 - z^2 = 1$ hiperboloiti üzerinde yer alır. Her iki olgunun ispatını tamamlayın. `field_simp` taktiği, $0$ olmayan paydaları temizler.
+@eq:rsf-stereo-inverse içindeki stereografik harita $S^2$ içine değer alır ve $(\cos t - w\sin t, \ \sin t + w\cos t, \ w)$ regle yüzeyi $x^2 + y^2 - z^2 = 1$ hiperboloidi üzerinde yer alır. Her iki olgunun ispatını tamamlayın. `field_simp` taktiği, $0$ olmayan paydaları temizler.
 
 ```lean
 example (u v : ℝ) :
@@ -106,7 +106,7 @@ $S$ kompakt bir regüler yüzey ve $\mathbf{w}$ bir birim vektör olsun. $\mathb
 $M$ ile $\mathbf{r}$, $\mathbf{x}$ ve $\mathbf{y}$ dönüşümleri @sec:rsf-orientation içindeki gibi olsun.
 
 1. $\lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \ge 2 + v\cos\frac{u}{2} \ge \frac32$ olduğunu gösterin.
-2. $\mathbf{x}$ dönüşümünün bire bir olduğunu, görüntüsünün $M$ içinde açık olduğunu ve tersinin sürekli olduğunu gösterin. $v$ için $x$, $y$, $z$ ve $u$ cinsinden bir formül bulun.
+2. $\mathbf{x}$ dönüşümünün birebir olduğunu, görüntüsünün $M$ içinde açık olduğunu ve tersinin sürekli olduğunu gösterin. $v$ için $x$, $y$, $z$ ve $u$ cinsinden bir formül bulun.
 3. Buradan $M$ kümesinin regüler bir yüzey olduğu sonucunu çıkarın.
 :::
 

@@ -8,11 +8,11 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Üç koordinatlı noktalar Descartes ve Fermat'ya kadar uzanır ama daha çok boyutlu uzaylar geç geldi. Hermann Grassmann 1844'te toplamlardan ve katlardan yola çıkarak her boyuttaki nicelikler için bir kuram kurdu [@grassmann1844]. O zaman az sayıda okur onu anladı. On dokuzuncu yüzyılın ikinci yarısında çok parçacıklı mekanik ve kuadratik form kuramı, $n$ sayıdan oluşan listeleri yaygın bir nesne yaptı ve $\sqrt{x_1^2 + \dots + x_n^2}$ uzunluğu da onlarla birlikte geldi.
+Üç koordinatlı noktalar Descartes ve Fermat'ya kadar uzanır ama daha çok boyutlu uzaylar geç geldi. Hermann Grassmann 1844'te toplamlardan ve katlardan yola çıkarak her boyuttaki nicelikler için bir teori kurdu [@grassmann1844]. O zaman az sayıda okur onu anladı. On dokuzuncu yüzyılın ikinci yarısında çok parçacıklı mekanik ve kuadratik form teorisi, $n$ sayıdan oluşan listeleri yaygın bir nesne yaptı ve $\sqrt{x_1^2 + \dots + x_n^2}$ uzunluğu da onlarla birlikte geldi.
 
 @prop:rn-cauchy-schwarz-sums içindeki eşitsizliğin üç adı vardır. Augustin-Louis Cauchy onu toplamlar için 1821 tarihli dersinde ispatladı [@cauchy1821]. Viktor Bunyakovsky integraller için olan sürümü 1859'da ispatladı ve Hermann Amandus Schwarz onu 1888'de iki katlı integraller için yeniden buldu. Tarihçe ve birçok ispat [@steele2004, Bölüm 1] içinde bulunur.
 
-Öklid normundan başka normlar, sayılar geometrisinden geldi. Hermann Minkowski 1896'da merkezi olan her dışbükey cismin vektörlerin bir büyüklüğünü, kendi birim yuvarıyla birlikte, tanımladığını ve üçgen eşitsizliğinin bu yuvarın dışbükeyliği olduğunu gördü [@minkowski1896]. Maurice Fréchet 1906'da soyut bir küme üzerinde bir uzaklığı özellikleriyle, yani @prop:rn-distance-rules içindeki kurallarla tanımladı [@frechet1906]. Bu, metrik uzaylar kuramını başlattı. Stefan Banach ve Norbert Wiener 1920 dolaylarında normlu uzayın aksiyomlarını verdi ve bir doğrusal dönüşümün operatör normu, sonraki on yılda standart bir araç oldu.
+Öklid normundan başka normlar, sayılar geometrisinden geldi. Hermann Minkowski 1896'da merkezi olan her dışbükey cismin vektörlerin bir büyüklüğünü, kendi birim yuvarıyla birlikte, tanımladığını ve üçgen eşitsizliğinin bu yuvarın dışbükeyliği olduğunu gördü [@minkowski1896]. Maurice Fréchet 1906'da soyut bir küme üzerinde bir uzaklığı özellikleriyle, yani @prop:rn-distance-rules içindeki kurallarla tanımladı [@frechet1906]. Bu, metrik uzaylar teorisini başlattı. Stefan Banach ve Norbert Wiener 1920 dolaylarında normlu uzayın aksiyomlarını verdi ve bir doğrusal dönüşümün operatör normu, sonraki on yılda standart bir araç oldu.
 
 ## Buradan nereye
 

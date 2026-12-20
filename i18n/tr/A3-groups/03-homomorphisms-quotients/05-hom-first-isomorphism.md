@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:hom-fibres içindeki resimde $\mathbb{Z}/12 \to \mathbb{Z}/4$ indirgemesi, çekirdeğinin yan kümelerini birleştirir ve her yan küme $\mathbb{Z}/4$'ün bir elemanına gider. Böylece çekirdeğin yan kümeleri ile görüntü arasında bir bire bir örten dönüşüm vardır ve bu dönüşüm toplamlara uyar. Bu, her homomorfizma için doğrudur ve bölümün ana aracıdır.
+@fig:hom-fibres içindeki resimde $\mathbb{Z}/12 \to \mathbb{Z}/4$ indirgemesi, çekirdeğinin yan kümelerini birleştirir ve her yan küme $\mathbb{Z}/4$'ün bir elemanına gider. Böylece çekirdeğin yan kümeleri ile görüntü arasında bir birebir örten dönüşüm vardır ve bu dönüşüm toplamlara uyar. Bu, her homomorfizma için doğrudur ve bölümün ana aracıdır.
 
 ## Bir bölümden çıkan dönüşümler
 
@@ -27,7 +27,7 @@ ve bu izomorfizma $\bar\varphi(a \ker \varphi) = \varphi(a)$ ile verilir.
 :::
 
 ::: proof
-@prop:hom-universal önermesinde, @prop:hom-kernel-normal gereğince normal olan $N = \ker \varphi$ alt grubunu alın. $\bar\varphi$ dönüşümü $\operatorname{im} \varphi$ üzerine bir homomorfizmadır. Çekirdeği $\{aN : a \in N\} = \{N\}$ kümesidir. Bu küme yalnızca $G/N$'nin birim elemanını içerir, bu yüzden @prop:hom-injective-kernel gereğince $\bar\varphi$ bire birdir.
+@prop:hom-universal önermesinde, @prop:hom-kernel-normal gereğince normal olan $N = \ker \varphi$ alt grubunu alın. $\bar\varphi$ dönüşümü $\operatorname{im} \varphi$ üzerine bir homomorfizmadır. Çekirdeği $\{aN : a \in N\} = \{N\}$ kümesidir. Bu küme yalnızca $G/N$'nin birim elemanını içerir, bu yüzden @prop:hom-injective-kernel gereğince $\bar\varphi$ birebirdir.
 :::
 
 @fig:hom-first-isomorphism içindeki resim teoremi bir üçgen olarak çizer. $\varphi$ dönüşümü, çekirdeğin her yan kümesini bir noktaya birleştiren $\pi$ bölüm dönüşümünün ardından $\bar\varphi$ izomorfizmasının uygulanmasıdır. Sonlu $G$ için teorem @eq:hom-count eşitliğini içerir, çünkü $|G|/|\ker \varphi| = |\operatorname{im} \varphi|$ olur.

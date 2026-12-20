@@ -45,7 +45,7 @@ $\bar B$, $\mathbb{R}^3$ içinde $\pi$ yarıçaplı kapalı yuvar olsun ve $F \c
 $$ F(\mathbf{v}) = I + \frac{\sin \lVert \mathbf{v} \rVert}{\lVert \mathbf{v} \rVert} \, \hat{\mathbf{v}} + \frac{1 - \cos \lVert \mathbf{v} \rVert}{\lVert \mathbf{v} \rVert^2} \, \hat{\mathbf{v}}^2 . $$
 İki katsayı, $\mathbf{v} = \mathbf{0}$ noktasında $1$ ve $1/2$ değerleriyle sürekli fonksiyonlara genişler. Yani $F$ süreklidir. @lem:smf-axis gereğince örtendir. $F(\mathbf{v}) = F(\mathbf{w})$ ise izler $\lVert \mathbf{v} \rVert = \lVert \mathbf{w} \rVert$ verir. Bu ortak uzunluk $(0, \pi)$ içindeyse çarpık simetrik kısımlar $\mathbf{v}/\lVert \mathbf{v} \rVert = \mathbf{w}/\lVert \mathbf{w} \rVert$ verir, yani $\mathbf{v} = \mathbf{w}$. Uzunluk $\pi$ ise eksenler işaret farkıyla aynıdır. Ayrıca $R(\mathbf{n}, \pi) = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I = R(-\mathbf{n}, \pi)$.
 
-2. Madde 1 gereğince $F$, $\sim$ sınıflarında sabittir, dolayısıyla $\bar B/{\sim}$'dan $SO(3)$'e sürekli ve bire bir örten bir dönüşüm verir. Bölüm, $\bar B$'nin görüntüsü olarak kompakttır ve $SO(3)$ Hausdorff'tur. Kompakt bir uzaydan Hausdorff bir uzaya giden sürekli ve bire bir örten bir dönüşüm, G1 gereğince bir homeomorfizmadır.
+2. Madde 1 gereğince $F$, $\sim$ sınıflarında sabittir, dolayısıyla $\bar B/{\sim}$'dan $SO(3)$'e sürekli ve birebir örten bir dönüşüm verir. Bölüm, $\bar B$'nin görüntüsü olarak kompakttır ve $SO(3)$ Hausdorff'tur. Kompakt bir uzaydan Hausdorff bir uzaya giden sürekli ve birebir örten bir dönüşüm, G1 gereğince bir homeomorfizmadır.
 
 3. $G(\mathbf{v}) = \big( \sin(\lVert \mathbf{v} \rVert/2) \, \mathbf{v}/\lVert \mathbf{v} \rVert, \ \cos(\lVert \mathbf{v} \rVert/2) \big)$ ve $G(\mathbf{0}) = (0, 0, 0, 1)$ olsun. Bu, $\bar B$'den $\{ \mathbf{x} \in S^3 : x^4 \ge 0 \}$ kapalı üst yarım küresi üzerine bir homeomorfizmadır; tersi $\mathbf{x} \mapsto 2\arccos(x^4) \, (x^1, x^2, x^3)/\lVert (x^1, x^2, x^3) \rVert$ ve $(0, 0, 0, 1) \mapsto \mathbf{0}$'dır. $\lVert \mathbf{v} \rVert = \pi$ için $G(-\mathbf{v}) = -G(\mathbf{v})$ olur ve bu, $x^4 = 0$ ekvatorunun bir noktasıdır. $\mathbb{R}^4$ içinde $0$'dan geçen her doğru kapalı üst yarım küreyle bir noktada ya da ekvatorun iki karşıt noktasında kesişir. Yani $\mathbb{R}P^3$, ekvatorunun karşıt noktaları yapıştırılmış kapalı üst yarım küredir; bu, @sec:smf-four-examples içindeki $\mathbb{R}P^2$ gibidir. $G$ aracılığıyla bu, $\bar B/{\sim}$'dır.
 :::
@@ -106,7 +106,7 @@ Bölüm 3 daha fazlasını gösterir: $SO(3)$, $\mathbb{R}^9$'un bir altmanifold
 ::: algorithm alg:smf-axis-angle (Bir dönmenin ekseni ve açısı)
 Girdi: bir $A \in SO(3)$ dönmesi.
 
-1. $\theta = \arccos\big( (\operatorname{tr} A - 1)/2 \big)$ alın; argümanı $[-1, 1]$ aralığına kırpın. $\theta$ yuvarlama hatası dışında $0$ ise $\mathbf{0}$ döndürün.
+1. $\theta = \arccos\big( (\operatorname{tr} A - 1)/2 \big)$ alın; argümanı $[-1, 1]$ aralığına kırpın. $\theta$ yuvarlama hatası farkıyla $0$ ise $\mathbf{0}$ döndürün.
 2. $\theta$ değeri $\pi$'ye yakın değilse $\mathbf{w}$'yi $(A - A^{\mathsf T})/2$ çarpık simetrik kısmının vektörü alın ve $\mathbf{n} = \mathbf{w}/\sin\theta$ yazın.
 3. Aksi hâlde $\mathbf{n}$'yi $A + I$'nın en uzun sütunu alıp normalleştirin. Yapışan iki noktadan birini seçmek için, sıfır olmayan ilk elemanı negatifse $\mathbf{n}$ yerine $-\mathbf{n}$ alın.
 4. $\pi$ yarıçaplı yuvarın $\theta\mathbf{n}$ noktasını döndürün.

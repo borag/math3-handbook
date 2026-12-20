@@ -33,7 +33,7 @@ F4.Day.mon
 ```
 
 ::: definition def:typ-inductive-type (Tümevarımsal tip) {lean="none: a form of definition of the type theory, not one declaration"}
-Bir $T$ **tümevarımsal tip** (inductive type), **kurucu**lar (constructor) denen sonlu bir listeyle verilir. Her kurucu, tipi $T$ ile biten bir fonksiyondur ve argümanları $T$'nin kendisinden terimler olabilir. $T$'nin terimleri, kurucuların sonlu sayıda uygulanmasıyla kurulan terimlerdir. Farklı kurucularla kurulan terimler farklıdır ve her kurucu bire birdir.
+Bir $T$ **tümevarımsal tip** (inductive type), **kurucu**lar (constructor) denen sonlu bir listeyle verilir. Her kurucu, tipi $T$ ile biten bir fonksiyondur ve argümanları $T$'nin kendisinden terimler olabilir. $T$'nin terimleri, kurucuların sonlu sayıda uygulanmasıyla kurulan terimlerdir. Farklı kurucularla kurulan terimler farklıdır ve her kurucu birebirdir.
 :::
 
 `Day` tipinin argümansız yedi kurucusu vardır. Lean'in `Bool` tipi de aynıdır, yalnızca iki kurucusu vardır: `false` ve `true`. Doğal sayıların ise tanımlanan tipten bir argüman alan bir kurucusu vardır: `Nat.succ` bir doğal sayı alır ve bir doğal sayı verir. `#print` komutu tanımı gösterir.

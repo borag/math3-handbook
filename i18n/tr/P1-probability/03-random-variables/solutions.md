@@ -181,5 +181,5 @@ Burada `lt_mem_nhds`, $\frac12$'nin üstündeki noktaların 1'in bir komşuluğu
 2. İlk $n$ atış verildiğinde, $X$ bir $[x, x + 3^{-n}]$ aralığında yer alır ve $x = \sum_{k \le n} 2 B_k 3^{-k}$'dır, çünkü toplamın geri kalanı en çok $\sum_{k > n} 2 \cdot 3^{-k} = 3^{-n}$'dir. Bunlar $C_n$'in $2^n$ aralığıdır.
 3. $X = x$ olması ilk $n$ atışı belirler ve bunun olasılığı her $n$ için $2^{-n}$'dir.
 4. $f$ bir yoğunluk olsaydı ve $C_n$ yakınında $K$ ile sınırlı olsaydı, $1 = \mathbb{P}(X \in C_n) = \int_{C_n} f \le K (\frac23)^n \to 0$ olurdu. Sonlu sayıda noktanın yakınında sınırsız olan bir $f$ için önce bu noktaların etrafındaki küçük aralıkları çıkarın.
-5. Atış dizisi sözlük sıralamasında $(b_k)$'den önce geliyorsa, olasılığı 0 olan bir küme dışında $X \le x$ olur. @thm:cp-coin-tossing ile sayın. Kaynak, Cantor'un kurduğu yapıdır [@cantor1884] ve Cantor kümesine olasılıksal bakış Lebesgue'e uzanır [@lebesgue1904].
+5. Atış dizisi sözlük sıralamasında $(b_k)$'den önce geliyorsa, olasılığı 0 olan bir küme farkıyla $X \le x$ olur. @thm:cp-coin-tossing ile sayın. Kaynak, Cantor'un kurduğu yapıdır [@cantor1884] ve Cantor kümesine olasılıksal bakış Lebesgue'e uzanır [@lebesgue1904].
 :::

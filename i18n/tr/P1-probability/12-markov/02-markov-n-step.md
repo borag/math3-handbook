@@ -37,7 +37,7 @@ Madde 3. @eq:markov-paths içinde $i$'den $j$'ye giden $m + n$ uzunluklu her yü
 ::: lean thm:chapman-kolmogorov
 :::
 
-Sydney Chapman 1928'de parçacıkların hareketi için bu biçimde denklemler yazdı ve Andrey Kolmogorov 1931'de bunları Markov süreçleri kuramının temeli yaptı. Sözle, @eq:markov-ck şunu söyler: $i$'den $j$'ye $m + n$ adımda gitmek için $m$ anında bir yerde bulunun.
+Sydney Chapman 1928'de parçacıkların hareketi için bu biçimde denklemler yazdı ve Andrey Kolmogorov 1931'de bunları Markov süreçleri teorisinin temeli yaptı. Sözle, @eq:markov-ck şunu söyler: $i$'den $j$'ye $m + n$ adımda gitmek için $m$ anında bir yerde bulunun.
 
 ::: example ex:markov-weather-two (İki gün sonrası)
 Hava zincirinde durumları güneşli 0, bulutlu 1, yağmurlu 2 diye numaralandırın. $P^2$'nin güneşli satırı şudur:
@@ -65,7 +65,7 @@ A1 bir Markov zincirini sütunlarla yazar: onun [[stochastic-matrix|stokastik ma
 
 A1'in iki olgusu @fig:n-step içindeki resimde görülen limiti açıklar. Birincisi, her stokastik matrisin bir özdeğeri 1'dir (@thm:stochastic-eigenvalue). Satır biçiminde, bütün girdileri 1 olan $\mathbf{1}$ vektörü $P \mathbf{1} = \mathbf{1}$ eşitliğini sağlar, çünkü $P \mathbf{1}$'in $i$ numaralı girdisi $\sum_j P(i, j) = 1$ satır toplamıdır. İkincisi, $P$'nin özvektörlerden oluşan bir tabanı varsa $P^n$ kuvvetleri, sabit matrislerle $\lambda^n$ çarpımlarının toplamıdır. Hava matrisinin özdeğerleri şunlardır:
 $$ 1 , \qquad \lambda_2 = \frac{3 + \sqrt 3}{10} \approx 0.4732 , \qquad \lambda_3 = \frac{3 - \sqrt 3}{10} \approx 0.1268 . $$
-Böylece $P^n$, özdeğeri 1 olan kısmın matrisine yaklaşır ve hata $0.4732^n$ gibi azalır. Limitin her satırı, $\pi P = \pi$ eşitliğini sağlayan ve girdilerinin toplamı 1 olan sol özvektör $\pi$'dir. Kısım 6 bu vektörü matris kullanmadan bulur ve Kısım 7 limiti özdeğer kullanmadan ispatlar. Matrisle ispat $P$'nin özdeğerlerine ihtiyaç duyar. Eşleme ile ispat ise sonlu, indirgenemez ve aperiyodik her zincir için işler.
+Böylece $P^n$, özdeğeri 1 olan kısmın matrisine yaklaşır ve hata $0.4732^n$ gibi azalır. Limitin her satırı, $\pi P = \pi$ eşitliğini sağlayan ve girdilerinin toplamı 1 olan sol özvektör $\pi$'dir. Kısım 6 bu vektörü matris kullanmadan bulur ve Kısım 7 limiti özdeğer kullanmadan ispatlar. Matrisle ispat $P$'nin özdeğerlerine ihtiyaç duyar. Bağlaşım ile ispat ise sonlu, indirgenemez ve aperiyodik her zincir için işler.
 
 ::: check chk:markov-n-step
 1. @ex:markov-three örneğindeki zincirde $j = 1, 2, 3$ için $P^2(1, j)$ değerlerini hesaplayın.

@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:tfr-mostowski
 1. Evet: $\emptyset$, $\{a\}$ ve $\{a, b\}$ öncül kümeleri farklıdır. Çöküş $\pi(a) = 0$, $\pi(b) = 1$ ve $\pi(c) = 2$'dir.
-2. $\pi(a) = \emptyset$, $\pi(b) = \{\emptyset\}$, $\pi(c) = \{\{\emptyset\}\}$ ve $\pi(d) = \{\emptyset\}$. Bire bir değildir, çünkü $b$ ve $d$'nin ikisinin de öncül kümesi $\{a\}$'dır.
+2. $\pi(a) = \emptyset$, $\pi(b) = \{\emptyset\}$, $\pi(c) = \{\{\emptyset\}\}$ ve $\pi(d) = \{\emptyset\}$. Birebir değildir, çünkü $b$ ve $d$'nin ikisinin de öncül kümesi $\{a\}$'dır.
 3. $\pi(x)$'in bir elemanı, bir $y \mathrel{R} x$ için $\pi(y)$'dir ve $\pi(y)$ görüntüdedir. Bu, genişlemeliliği kullanmaz.
 :::
 
@@ -142,9 +142,9 @@ $X \ne A$ olduğunu varsayalım. O zaman $A \setminus X$, $A$'nın boş olmayan 
 ::: solution exr:tfr-hartogs
 1. $Y \subseteq X$ üzerindeki bir $<$ iyi sıralaması, $Y \times Y \subseteq X \times X$'in bir alt kümesidir. Yani $(Y, <) \in \mathcal{P}(X) \times \mathcal{P}(X \times X)$ ve “$<$, $Y$ üzerinde bir iyi sıralamadır” formülüyle ayırma $W(X)$'i verir.
 2. $(Y, <)$'nin sıra tipi, çöküşünün görüntüsüdür ve @thm:tfr-mostowski bunu $(Y, <)$'den bir formülle tanımlar. Yani bu, $W(X)$ üzerinde bir sınıf fonksiyonudur ve değiştirme, değerlerinin kümesi $h(X)$'i verir.
-3. $(Y, <) \in W(X)$'in sıra tipi $\alpha$ ise çöküşün tersi $\alpha$'dan $Y$ üzerine bir bire bir örten fonksiyondur, yani bir $\alpha \to X$ bire bir fonksiyonudur. Tersine, bire bir bir $f : \alpha \to X$ fonksiyonu $\alpha$'nın sıralamasını görüntüsünün bir iyi sıralamasına taşır ve sıra tipi $\alpha$ olur. $\beta < \alpha$ ve $\alpha \in h(X)$ ise $f \restriction \beta$, $\beta \in h(X)$ olduğunu gösterir. Yani $h(X)$ ordinallerden oluşan geçişken bir kümedir ve @prop:wo-sup gereğince bir ordinaldir. Bire bir bir $h(X) \to X$ fonksiyonu olsaydı $h(X) \in h(X)$ olurdu ve hiçbir ordinal bunu sağlamaz.
-4. $X$ bir küme olsun. Bire bir bir $h(X) \to X$ fonksiyonu yoktur, bu yüzden hipotez gereğince bire bir bir $f : X \to h(X)$ fonksiyonu vardır. O zaman $x \prec y \iff f(x) < f(y)$, $X$ üzerinde bir iyi sıralamadır, çünkü $f[X]$ ordinallerden oluşan bir kümedir.
-5. Hartogs, seçim aksiyomu olmayan Zermelo aksiyom sisteminde çalıştı. Her küme için, ona bire bir olarak gönderilemeyen iyi sıralı bir küme verdi. Yani herhangi iki kümenin karşılaştırılabilirliği iyi sıralama teoremini, onunla birlikte seçim aksiyomunu gerektirir. Kanamori [@kanamori2012], Hessenberg'in Hartogs'a iyi sıralamaları son dilimler sistemleriyle nasıl ifade edeceğini anlattığını bildirir; bu, 1915'te henüz tanımlanmamış olan von Neumann ordinallerinden kaçınır. Bölüm 6, başlangıç ordinallerini kurmak için $h(X)$'i kullanır.
+3. $(Y, <) \in W(X)$'in sıra tipi $\alpha$ ise çöküşün tersi $\alpha$'dan $Y$ üzerine bir birebir örten fonksiyondur, yani bir $\alpha \to X$ birebir fonksiyonudur. Tersine, birebir bir $f : \alpha \to X$ fonksiyonu $\alpha$'nın sıralamasını görüntüsünün bir iyi sıralamasına taşır ve sıra tipi $\alpha$ olur. $\beta < \alpha$ ve $\alpha \in h(X)$ ise $f \restriction \beta$, $\beta \in h(X)$ olduğunu gösterir. Yani $h(X)$ ordinallerden oluşan geçişken bir kümedir ve @prop:wo-sup gereğince bir ordinaldir. Birebir bir $h(X) \to X$ fonksiyonu olsaydı $h(X) \in h(X)$ olurdu ve hiçbir ordinal bunu sağlamaz.
+4. $X$ bir küme olsun. Birebir bir $h(X) \to X$ fonksiyonu yoktur, bu yüzden hipotez gereğince birebir bir $f : X \to h(X)$ fonksiyonu vardır. O zaman $x \prec y \iff f(x) < f(y)$, $X$ üzerinde bir iyi sıralamadır, çünkü $f[X]$ ordinallerden oluşan bir kümedir.
+5. Hartogs, seçim aksiyomu olmayan Zermelo aksiyom sisteminde çalıştı. Her küme için, ona birebir olarak gönderilemeyen iyi sıralı bir küme verdi. Yani herhangi iki kümenin karşılaştırılabilirliği iyi sıralama teoremini, onunla birlikte seçim aksiyomunu gerektirir. Kanamori [@kanamori2012], Hessenberg'in Hartogs'a iyi sıralamaları son dilimler sistemleriyle nasıl ifade edeceğini anlattığını bildirir; bu, 1915'te henüz tanımlanmamış olan von Neumann ordinallerinden kaçınır. Bölüm 6, başlangıç ordinallerini kurmak için $h(X)$'i kullanır.
 :::
 
 ::: solution exr:tfr-cantor-derived
@@ -158,5 +158,5 @@ $X \ne A$ olduğunu varsayalım. O zaman $A \setminus X$, $A$'nın boş olmayan 
 ::: solution exr:tfr-collapse-compute
 1. Ranklar $a: 0$, $b: 1$, $c: 2$, $d: 2$, $e: 3$ ve $f: 4$'tür. $\emptyset$, $\{a\}$, $\{b\}$, $\{a, b\}$, $\{a, c\}$ ve $\{d, e\}$ öncül kümeleri farklıdır, yani $R$ genişlemelidir.
 2. $\pi(a) = \emptyset$, kodu $0$; $\pi(b) = \{\emptyset\}$, kodu $1$; $\pi(c) = \{\{\emptyset\}\}$, kodu $2$; $\pi(d) = \{\emptyset, \{\emptyset\}\}$, kodu $3$; $\pi(e) = \{\emptyset, \{\{\emptyset\}\}\}$, kodu $2^0 + 2^2 = 5$; $\pi(f) = \{\pi(d), \pi(e)\}$, kodu $2^3 + 2^5 = 40$.
-3. Hayır: $g$'nin öncül kümesi $\{a\}$'dır, $b$'nin öncül kümesiyle aynıdır. $g$ noktası $b$'nin kodu olan $1$ kodunu alır, yani çöküş bire bir değildir.
+3. Hayır: $g$'nin öncül kümesi $\{a\}$'dır, $b$'nin öncül kümesiyle aynıdır. $g$ noktası $b$'nin kodu olan $1$ kodunu alır, yani çöküş birebir değildir.
 :::

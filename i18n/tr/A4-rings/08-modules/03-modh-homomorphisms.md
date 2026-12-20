@@ -30,14 +30,14 @@ $R$'den çıkan bir homomorfizma tek bir değerle belirlenir. $\varphi: R \to M$
 $\operatorname{Hom}_R(R, M) \to M$, $\varphi \mapsto \varphi(1)$ dönüşümü, $R$-modüllerinin bir izomorfizmasıdır.
 :::
 
-## Çekirdekler, görüntüler ve eş çekirdekler
+## Çekirdekler, görüntüler ve koçekirdekler
 
-Bir $\varphi: M \to N$ homomorfizmasının çekirdeği ve görüntüsü alt modüllerdir (@prop:modh-kernel-image). Çekirdek, $\varphi$'nin bire bir olmaya ne kadar uzak olduğunu ölçer. *Eş çekirdek* $\operatorname{coker}\varphi = N / \operatorname{im}\varphi$ ise dönüşümün örten olmaya ne kadar uzak olduğunu ölçer: $\varphi$ ancak ve ancak $\operatorname{coker}\varphi = 0$ ise örtendir.
+Bir $\varphi: M \to N$ homomorfizmasının çekirdeği ve görüntüsü alt modüllerdir (@prop:modh-kernel-image). Çekirdek, $\varphi$'nin birebir olmaya ne kadar uzak olduğunu ölçer. *Koçekirdek* $\operatorname{coker}\varphi = N / \operatorname{im}\varphi$ ise dönüşümün örten olmaya ne kadar uzak olduğunu ölçer: $\varphi$ ancak ve ancak $\operatorname{coker}\varphi = 0$ ise örtendir.
 
-::: example ex:modh-kernels (Tam sayılar üzerinde çekirdekler ve eş çekirdekler)
-1. $\mathbb{Z}$ üzerinde $n \geq 1$ ile çarpmanın çekirdeği $0$, görüntüsü $n\mathbb{Z}$ ve eş çekirdeği $\mathbb{Z}/n$'dir. Dönüşüm bire birdir ama $n \geq 2$ olduğunda örten değildir.
-2. $\mathbb{Z}/12$ üzerinde $4$ ile çarpmanın çekirdeği $\{0, 3, 6, 9\}$, görüntüsü $\{0, 4, 8\}$'dir. Eş çekirdek $(\mathbb{Z}/12)/\{0, 4, 8\} \cong \mathbb{Z}/4$'tür. Birinci izomorfizma teoremi mertebeleri eşleştirir: $12 / 4 = 3$.
-3. $\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ matrisiyle verilen $\varphi: \mathbb{Z}^2 \to \mathbb{Z}^2$ dönüşümü bire birdir, çünkü determinant $6$ sıfır değildir. Görüntüsü @fig:modh-z-module içindeki $N$ alt modülüdür ve eş çekirdeği $\mathbb{Z}^2/N \cong \mathbb{Z}/6$'dır (@ex:modh-quotient).
+::: example ex:modh-kernels (Tam sayılar üzerinde çekirdekler ve koçekirdekler)
+1. $\mathbb{Z}$ üzerinde $n \geq 1$ ile çarpmanın çekirdeği $0$, görüntüsü $n\mathbb{Z}$ ve eş çekirdeği $\mathbb{Z}/n$'dir. Dönüşüm birebirdir ama $n \geq 2$ olduğunda örten değildir.
+2. $\mathbb{Z}/12$ üzerinde $4$ ile çarpmanın çekirdeği $\{0, 3, 6, 9\}$, görüntüsü $\{0, 4, 8\}$'dir. Koçekirdek $(\mathbb{Z}/12)/\{0, 4, 8\} \cong \mathbb{Z}/4$'tür. Birinci izomorfizma teoremi mertebeleri eşleştirir: $12 / 4 = 3$.
+3. $\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ matrisiyle verilen $\varphi: \mathbb{Z}^2 \to \mathbb{Z}^2$ dönüşümü birebirdir, çünkü determinant $6$ sıfır değildir. Görüntüsü @fig:modh-z-module içindeki $N$ alt modülüdür ve eş çekirdeği $\mathbb{Z}^2/N \cong \mathbb{Z}/6$'dır (@ex:modh-quotient).
 :::
 
 ## Devirli gruplar arasındaki homomorfizmalar

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 8, $xI - A$ matrisinin $V_A$ için bir sunum matrisi olduğunu belirtmişti ve ispatı A2'den almıştı (@prop:modh-operator-presentation). Bu kısım aynı sonucu tam dizi diliyle, her $F$ cismi için yeniden ispatlar ve birinci dönüşümün bire bir olduğunu da ekler.
+Bölüm 8, $xI - A$ matrisinin $V_A$ için bir sunum matrisi olduğunu belirtmişti ve ispatı A2'den almıştı (@prop:modh-operator-presentation). Bu kısım aynı sonucu tam dizi diliyle, her $F$ cismi için yeniden ispatlar ve birinci dönüşümün birebir olduğunu da ekler.
 
 $F[x]^n$, $n$ polinomdan oluşan sütunların serbest $F[x]$-modülü olsun ve standart tabanı $e_1, \dots, e_n$ olsun. Bu modül, sabit sütunlardan oluşan $F^n$'yi içerir. $F[x]$ üzerinde $n \times n$ boyutlu bir $M$ matrisi bu modül üzerinde $g \mapsto Mg$ ile etki eder.
 
@@ -25,7 +25,7 @@ $K \subseteq \ker \varepsilon$. $xI - A$ matrisinin $j$. sütunu $x e_j - \sum_i
 
 $\ker \varepsilon \subseteq K$. Önce her $f \in F[x]^n$ elemanının $K$ alt modülüne göre bir sabit sütuna denk olduğunu gösterelim. Bir $c$ sabit sütunu için $(xI - A)c = xc - Ac$ sütunu $K$ içindedir, yani $xc \equiv Ac$ ve bu yine bir sabit sütundur. $k$ üzerinden tümevarımla $x^k c$, $A^k c$ sabit sütununa denktir. Her $f$, $x^k c$ biçimindeki terimlerin toplamıdır, dolayısıyla bir $c'$ sabit sütunu için $f \equiv c'$ olur. Şimdi $\varepsilon(f) = 0$ olsun. $K \subseteq \ker \varepsilon$ olduğundan $\varepsilon(c') = \varepsilon(f) = 0$ olur. Ama $\varepsilon(c') = c'$ olduğundan $c' = 0$ ve $f \in K$ bulunur.
 
-Birinci dönüşüm bire birdir. $M = xI - A$ ve $\chi_A = \det M$ olsun. $\chi_A$, derecesi $n$ olan monik bir polinomdur, yani $\chi_A \neq 0$. Ek matris, her değişmeli halka üzerinde $\operatorname{adj}(M)\, M = \chi_A I$ eşitliğini sağlar, çünkü bu eşitlik matris elemanlarına göre bir polinom özdeşliğidir (@prop:adjugate). $Mg = 0$ ise $\chi_A g = 0$ olur. $F[x]$ bir tamlık bölgesi olduğundan $g$'nin her elemanı $0$'dır.
+Birinci dönüşüm birebirdir. $M = xI - A$ ve $\chi_A = \det M$ olsun. $\chi_A$, derecesi $n$ olan monik bir polinomdur, yani $\chi_A \neq 0$. Ek matris, her değişmeli halka üzerinde $\operatorname{adj}(M)\, M = \chi_A I$ eşitliğini sağlar, çünkü bu eşitlik matris elemanlarına göre bir polinom özdeşliğidir (@prop:adjugate). $Mg = 0$ ise $\chi_A g = 0$ olur. $F[x]$ bir tamlık bölgesi olduğundan $g$'nin her elemanı $0$'dır.
 
 Modüller için birinci izomorfizma teoremi (@thm:modh-isomorphism-theorems) $V_A \cong F[x]^n / K$ sonucunu verir.
 :::
@@ -49,7 +49,7 @@ Böylece $V_A \cong \mathbb{Q}[x]/(1) \oplus \mathbb{Q}[x]/(1) \oplus \mathbb{Q}
 :::
 
 ::: figure fig:canf-presentation {fig=a4-canf-presentation width=0.95}
-@ex:canf-presentation içindeki $xI - A$ matrisinden Smith normal biçimine ve onun sunduğu modüle. Solda: $-1$ tersinir elemanı boyalı olan $xI - A$. Ortada: iki birim ve $(x - 1)^2(x - 2)$ değişmez çarpanıyla Smith normal biçimi. Sağda: $V_A$ modülü; $\mathbb{Q}$ üzerinde $v, Av, A^2 v$ tabanı olan, $\mathbb{Q}[x]$ üzerinde devirli bir modül.
+@ex:canf-presentation içindeki $xI - A$ matrisinden Smith normal biçimine ve onun sunduğu modüle. Solda: $-1$ tersinir elemanı boyalı olan $xI - A$. Ortada: iki tersinir eleman ve $(x - 1)^2(x - 2)$ değişmez çarpanıyla Smith normal biçimi. Sağda: $V_A$ modülü; $\mathbb{Q}$ üzerinde $v, Av, A^2 v$ tabanı olan, $\mathbb{Q}[x]$ üzerinde devirli bir modül.
 :::
 
 $xI - A$ matrisinin determinantı $\chi_A$'dır. Smith normal biçiminin köşegen elemanlarının çarpımı da bir tersinir eleman çarpanı farkıyla aynıdır. Bu yüzden hiçbir köşegen eleman $0$ değildir ve Smith normal biçimi, derecesi en az $1$ olan monik $d_i$ polinomlarıyla $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ biçimindedir. Bu $d_i$ polinomları, A2'deki değişmez çarpanlardır (@def:rcf-invariant-factors).

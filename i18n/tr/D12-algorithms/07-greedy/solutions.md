@@ -112,9 +112,9 @@ Bir evreden sonra her bileşeni bir köşeye daraltın, ilmekleri atın ve paral
 :::
 
 ::: solution exr:grd-huffman-paper
-Huffman, optimal bir kodun sağlaması gereken koşulları sıralar. Daha olası bir ileti hiçbir zaman daha uzun bir kod kelimesi almaz. En az olası iki ileti, aynı ve en büyük uzunlukta kod kelimelerine sahiptir. En büyük uzunlukta iki kod kelimesi yalnızca son rakamda farklıdır; bu, @lem:grd-siblings lemmasıdır. En büyük uzunluktan bir kısa her rakam dizisi bir kod kelimesi olarak ya da bir kod kelimesinin öneki olarak kullanılır; bu, ağacın dolu olduğunu söyler. Sonra en az olası iki iletiyi tek bir iletide birleştirir ve işlemi yineler; bu @thm:grd-huffman içindeki tümevarımdır.
+Huffman, optimal bir kodun sağlaması gereken koşulları sıralar. Daha olası bir ileti hiçbir zaman daha uzun bir kod kelimesi almaz. En az olası iki ileti, aynı ve en büyük uzunlukta kod kelimelerine sahiptir. En büyük uzunlukta iki kod kelimesi yalnızca son basamakta farklıdır; bu, @lem:grd-siblings lemmasıdır. En büyük uzunluktan bir kısa her basamak dizisi bir kod kelimesi olarak ya da bir kod kelimesinin öneki olarak kullanılır; bu, ağacın dolu olduğunu söyler. Sonra en az olası iki iletiyi tek bir iletide birleştirir ve işlemi yineler; bu @thm:grd-huffman içindeki tümevarımdır.
 
-$D$ rakam için ilk birleştirme $n_0$ iletiyi birleştirir; burada $2 \le n_0 \le D$ ve $(N - n_0)/(D - 1)$ bir tam sayıdır. Sonraki birleştirmelerin her biri $D$ iletiyi birleştirir. $D = 3$ ve $N = 4$ için $n_0 = 2$ çıkar. Bu, @exr:grd-ternary-huffman alıştırmasındaki sıklığı 0 olan ek harfle uyuşur; o harf ilk birleştirmede iki gerçek harfle birleşir.
+$D$ basamak için ilk birleştirme $n_0$ iletiyi birleştirir; burada $2 \le n_0 \le D$ ve $(N - n_0)/(D - 1)$ bir tam sayıdır. Sonraki birleştirmelerin her biri $D$ iletiyi birleştirir. $D = 3$ ve $N = 4$ için $n_0 = 2$ çıkar. Bu, @exr:grd-ternary-huffman alıştırmasındaki sıklığı 0 olan ek harfle uyuşur; o harf ilk birleştirmede iki gerçek harfle birleşir.
 :::
 
 ::: solution exr:grd-edmonds-paper

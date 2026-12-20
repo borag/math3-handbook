@@ -18,7 +18,7 @@ J. S. Frame, G. de B. Robinson ve R. M. Thrall, @exr:bij-hook içindeki kanca uz
 
 ## Buradan nereye
 
-D2 Bölüm 1, bu bölümün yöntemini eşlemeler ve işaret değiştiren involüsyonlar kuramına dönüştürür ve Garsia ile Milne'in involüsyon ilkesiyle birlikte işler. D2 Bölüm 5, eşlemelerle ve üreteç fonksiyonlarla daha fazla bölüntü özdeşliği ispatlar, bunların arasında Rogers ve Ramanujan özdeşlikleri de vardır. Beşgen sayı teoremi, @exr:gf-pentagonal içindeki $p(n)$ indirgeme bağıntısını verir ve teta fonksiyonları için çarpım formüllerinin ilk durumudur.
+D2 Bölüm 1, bu bölümün yöntemini eşlemeler ve işaret değiştiren involüsyonlar teorisine dönüştürür ve Garsia ile Milne'in involüsyon ilkesiyle birlikte işler. D2 Bölüm 5, eşlemelerle ve üreteç fonksiyonlarla daha fazla bölüntü özdeşliği ispatlar, bunların arasında Rogers ve Ramanujan özdeşlikleri de vardır. Beşgen sayı teoremi, @exr:gf-pentagonal içindeki $p(n)$ indirgeme bağıntısını verir ve teta fonksiyonları için çarpım formüllerinin ilk durumudur.
 
 @exr:bij-hook içindeki standart doldurmalar, simetrik grubun indirgenemez temsillerini sayar ve D6 Bölüm 1 kanca uzunluğu formülünü bunlarla ispatlar. Catalan sayıları iki yüzden fazla nesne ailesini sayar ve her yeni aile genellikle eski bir aileye kurulan bir eşlemeyle ispatlanır.
 

@@ -42,7 +42,7 @@ ve tümevarımla $((x - \lambda)^m \cdot a)_n = \lambda^{n+m}(\Delta^m b)_n$ bul
 $$ b_n = b_0 + \sum_{l < n} (\Delta b)_l = b_0 + \sum_{j < m - 1} c_j \binom{n}{j + 1} , $$
 burada $\sum_{l < n} \binom{l}{j} = \binom{n}{j + 1}$ toplamı kullanıldı. Demek ki $b_n = p(n)$ ve $\deg p < m$.
 
-3. $j < m$ için $t^j$ polinomları, derecesi $m$'den küçük polinomların bir tabanını oluşturur. $p \mapsto (p(n)\lambda^n)_n$ dönüşümü bire birdir: her $n \in \mathbb{N}$ için $p(n) = 0$ ise $p$'nin sonsuz çoklukta kökü vardır, çünkü $0, 1, 2, \dots$ karakteristiği $0$ olan bir cisimde farklıdır, ve $p = 0$ olur. Böylece $j < m$ için $(n^j\lambda^n)_n$ dizileri $S_{(x - \lambda)^m}$ için bir taban oluşturur ve madde 1 bu tabanları birleştirir.
+3. $j < m$ için $t^j$ polinomları, derecesi $m$'den küçük polinomların bir tabanını oluşturur. $p \mapsto (p(n)\lambda^n)_n$ dönüşümü birebirdir: her $n \in \mathbb{N}$ için $p(n) = 0$ ise $p$'nin sonsuz çoklukta kökü vardır, çünkü $0, 1, 2, \dots$ karakteristiği $0$ olan bir cisimde farklıdır, ve $p = 0$ olur. Böylece $j < m$ için $(n^j\lambda^n)_n$ dizileri $S_{(x - \lambda)^m}$ için bir taban oluşturur ve madde 1 bu tabanları birleştirir.
 :::
 
 $f$, $k$ üzerinde parçalanmıyorsa teorem, $\lambda_i$ bir cisim genişlemesinde alınarak geçerlidir; $\mathbb{Q}$ üzerinde $\lambda_i \in \mathbb{C}$ alabiliriz. $f(0) = 0$ ise $x^m$ çarpanı, $m - 1$ numaralı yerden sonra $0$ olan dizileri ekler.

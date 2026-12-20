@@ -11,7 +11,7 @@ Ters fonksiyon girdilerle çıktıları değiştirir. Grafikte ise her noktanın
 ## Koordinatları değiştirmek
 
 ::: proposition prop:finv-swap (Ters fonksiyonun noktaları)
-$f$ bire bir olsun. $(a, b)$ noktası ancak ve ancak $(b, a)$ noktası $f^{-1}$ fonksiyonunun grafiği üzerindeyse $f$ fonksiyonunun grafiği üzerindedir.
+$f$ birebir olsun. $(a, b)$ noktası ancak ve ancak $(b, a)$ noktası $f^{-1}$ fonksiyonunun grafiği üzerindeyse $f$ fonksiyonunun grafiği üzerindedir.
 :::
 
 ::: proof
@@ -79,7 +79,7 @@ $y = -x^3$ (düz çizgi) ve $y = -\sqrt[3]{x}$ (kesikli çizgi) fonksiyonların�
 :::
 
 ::: check chk:finv-mirror
-1. $(0, 2)$, $(1, 3)$ ve $(3, 11)$ noktaları bire bir bir $f$ fonksiyonunun grafiği üzerindedir. $f^{-1}$ fonksiyonunun grafiğinden üç nokta yazın.
+1. $(0, 2)$, $(1, 3)$ ve $(3, 11)$ noktaları birebir bir $f$ fonksiyonunun grafiği üzerindedir. $f^{-1}$ fonksiyonunun grafiğinden üç nokta yazın.
 2. $f$ fonksiyonunun grafiği, $(0, -2)$ noktasından geçen ve eğimi 4 olan doğrudur. $f^{-1}$ fonksiyonunun grafiğinin eğimini ve bir noktasını bulun, ayrıca $f^{-1}$ için bir formül yazın.
 3. $f(x) = x^3 + x - 8$ olsun. $f^{-1}$ için formül kullanmadan, $f$ ve $f^{-1}$ grafiklerinin kesiştiği noktayı bulun.
 :::

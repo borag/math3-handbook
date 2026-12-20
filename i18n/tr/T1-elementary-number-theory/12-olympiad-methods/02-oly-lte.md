@@ -46,7 +46,7 @@ Tek durum, yukarıdaki ispattaki gibi çıkar, çünkü bu durumda $S_n$, $n$ ta
 
 ## Lemmayı kullanmak
 
-Lemma, bölünebilirlikle ilgili bir soruyu üslerin karşılaştırılmasına çevirir. $n$ tane 1 rakamından oluşan $R_n = 11\ldots1$ sayısı $(10^n - 1)/9$'dur. $a = 10$, $b = 1$ ve $v_3(10 - 1) = 2$ ile lemma $v_3(10^n - 1) = 2 + v_3(n)$ verir, yani $v_3(R_n) = v_3(n)$. Dolayısıyla ancak ve ancak $3^k \mid n$ ise $3^k \mid R_n$ olur. Örneğin $R_9 = 111\,111\,111 = 3^2 \cdot 37 \cdot 333\,667$.
+Lemma, bölünebilirlikle ilgili bir soruyu üslerin karşılaştırılmasına çevirir. $n$ basamağının hepsi 1 olan $R_n = 11\ldots1$ sayısı $(10^n - 1)/9$'dur. $a = 10$, $b = 1$ ve $v_3(10 - 1) = 2$ ile lemma $v_3(10^n - 1) = 2 + v_3(n)$ verir, yani $v_3(R_n) = v_3(n)$. Dolayısıyla ancak ve ancak $3^k \mid n$ ise $3^k \mid R_n$ olur. Örneğin $R_9 = 111\,111\,111 = 3^2 \cdot 37 \cdot 333\,667$.
 
 Lemma, asal kuvvetlerin modülündeki mertebeleri de verir. $p$ tek olsun, $p \nmid a$ olsun, $d$ sayısı $a$'nın $p$ modülündeki mertebesi olsun ve $s = v_p(a^d - 1)$ olsun. $p^k \mid a^n - 1$ olan bir $a^n$ kuvveti için $d \mid n$ gerekir ve bu durumda $v_p(a^n - 1) = s + v_p(n/d)$ olur. Bu yüzden $k \geq s$ için $a$'nın $p^k$ modülündeki mertebesi $d p^{k-s}$'dir. $a = 2$ ve $p = 3$ için $d = 2$ ve $s = v_3(3) = 1$ olur. Böylece 2'nin mertebesi $2 \cdot 3^{k-1} = \varphi(3^k)$ olur ve 2, 3'ün her kuvvetinin modülünde bir ilkel köktür.
 

@@ -51,7 +51,7 @@ $\mathbb{D}$ üzerinde aile $1$ ile sınırlıdır, bu yüzden Montel teoremiyle
 :::
 
 ::: solution exr:rmt-half-planes
-$f(z) = \frac{z - 1}{z + 1}$ dönüşümü sağ yarı düzlemi $\mathbb{D}$ üzerine gönderir, çünkü ancak ve ancak $\operatorname{Re} z > 0$ ise $|z - 1| < |z + 1|$ olur. Bu bir Möbius dönüşümüdür, bu yüzden bire birdir ve $f(1) = 0$ olur. Türevi $\frac{2}{(z + 1)^2}$, $1$ noktasında $\frac12$'dir. Demek ki $f$ Riemann dönüşümüdür ve konform yarıçap $2$'dir. $1$'in sınıra uzaklığı $d = 1$'dir ve gerçekten $1 \le 2 \le 4$ olur.
+$f(z) = \frac{z - 1}{z + 1}$ dönüşümü sağ yarı düzlemi $\mathbb{D}$ üzerine gönderir, çünkü ancak ve ancak $\operatorname{Re} z > 0$ ise $|z - 1| < |z + 1|$ olur. Bu bir Möbius dönüşümüdür, bu yüzden birebirdir ve $f(1) = 0$ olur. Türevi $\frac{2}{(z + 1)^2}$, $1$ noktasında $\frac12$'dir. Demek ki $f$ Riemann dönüşümüdür ve konform yarıçap $2$'dir. $1$'in sınıra uzaklığı $d = 1$'dir ve gerçekten $1 \le 2 \le 4$ olur.
 :::
 
 ::: solution exr:rmt-bounded-compact
@@ -59,11 +59,11 @@ Kümeye $B$ deyin. Küme yerel sınırlıdır, bu yüzden Montel teoremiyle norm
 :::
 
 ::: solution exr:rmt-slit-plane
-Esas karekök $\mathbb{C} \setminus (-\infty, 0]$ kümesini sağ yarı düzlem üzerine bire bir örten biçimde gönderir ve $1$'i $1$'e götürür, orada türevi $\frac12$'dir. @exr:rmt-half-planes ile verilen $\frac{w - 1}{w + 1}$ dönüşümü sağ yarı düzlemi $\mathbb{D}$ üzerine gönderir ve $1$ noktasında türevi $\frac12$'dir. Böylece $f$, $\mathbb{D}$ üzerine konformdur, $f(1) = 0$ ve $f'(1) = \frac12 \cdot \frac12 = \frac14$ olur. Konform yarıçap $4$'tür ve sınıra uzaklık $1$'dir, bu yüzden @eq:rmt-conformal-radius ile verilen üst sınıra ulaşılır.
+Esas karekök $\mathbb{C} \setminus (-\infty, 0]$ kümesini sağ yarı düzlem üzerine birebir örten biçimde gönderir ve $1$'i $1$'e götürür, orada türevi $\frac12$'dir. @exr:rmt-half-planes ile verilen $\frac{w - 1}{w + 1}$ dönüşümü sağ yarı düzlemi $\mathbb{D}$ üzerine gönderir ve $1$ noktasında türevi $\frac12$'dir. Böylece $f$, $\mathbb{D}$ üzerine konformdur, $f(1) = 0$ ve $f'(1) = \frac12 \cdot \frac12 = \frac14$ olur. Konform yarıçap $4$'tür ve sınıra uzaklık $1$'dir, bu yüzden @eq:rmt-conformal-radius ile verilen üst sınıra ulaşılır.
 :::
 
 ::: solution exr:rmt-plane-not-disc
-1. $f \colon \mathbb{C} \to \mathbb{D}$ konform dönüşümü sınırlı bir tam fonksiyondur, bu yüzden @thm:cif-liouville gereğince sabittir. Sabit bir dönüşüm bire bir değildir.
+1. $f \colon \mathbb{C} \to \mathbb{D}$ konform dönüşümü sınırlı bir tam fonksiyondur, bu yüzden @thm:cif-liouville gereğince sabittir. Sabit bir dönüşüm birebir değildir.
 2. $g \colon \mathbb{D} \setminus \{ 0 \} \to \mathbb{D}$ konform olsun. $0$ yakınında sınırlıdır, bu yüzden @thm:laur-riemann-removable gereğince $|g| \le 1$ olacak biçimde $\mathbb{D}$ üzerine holomorf olarak genişler. Genişleme sabit değildir, bu yüzden $g(\mathbb{D})$ açıktır (@thm:argp-open-mapping) ve $w = g(0)$ noktası $\mathbb{D}$ içindedir. $g$, $\mathbb{D} \setminus \{ 0 \}$ kümesini $\mathbb{D}$ üzerine gönderdiği için $g(z_1) = w$ olan bir $z_1 \ne 0$ vardır. $\mathbb{D}$ içinde $0$ merkezli $D_0$ ve $z_1$ merkezli $D_1$ ayrık disklerini alın. $g(D_0) \cap g(D_1)$ kümesi $w$'nin açık bir komşuluğudur, bu yüzden $w' \ne w$ olan bir nokta içerir. O zaman $p \in D_0$ ve $q \in D_1$ için $w' = g(p) = g(q)$ olur ve $g(0) = w$ olduğundan $p \ne 0$ olur. Böylece $g$, $w'$ değerini $\mathbb{D} \setminus \{ 0 \}$ içindeki iki noktada alır. Bu bir çelişkidir.
 :::
 
@@ -78,13 +78,13 @@ $A$ üzerinde $g^2 = z$ olduğunu varsayın. O zaman $g$'nin sıfırı yoktur ve
 :::
 
 ::: solution exr:rmt-conformal-radius
-(a) $e^z$ dönüşümü şeridi $\mathbb{H}$ üzerine bire bir örten biçimde ve $\frac{i\pi}{2}$ noktasını $i$ noktasına gönderir. $h(w) = i \frac{w - i}{w + i}$ dönüşümü, $\mathbb{H}$'nin taban noktası $i$ olan Riemann dönüşümüdür ve $h'(i) = \frac12$ olur. $h(e^z)$'nin $\frac{i\pi}{2}$ noktasındaki türevi $\frac12 \cdot i$'dir. Böylece Riemann dönüşümü $f(z) = -i \, h(e^z)$ olur, $f'(\frac{i\pi}{2}) = \frac12$ ve konform yarıçap $2$'dir. Sınıra uzaklık $d = \frac{\pi}{2}$'dir ve $\frac{\pi}{2} \le 2 \le 2\pi$ olur.
+(a) $e^z$ dönüşümü şeridi $\mathbb{H}$ üzerine birebir örten biçimde ve $\frac{i\pi}{2}$ noktasını $i$ noktasına gönderir. $h(w) = i \frac{w - i}{w + i}$ dönüşümü, $\mathbb{H}$'nin taban noktası $i$ olan Riemann dönüşümüdür ve $h'(i) = \frac12$ olur. $h(e^z)$'nin $\frac{i\pi}{2}$ noktasındaki türevi $\frac12 \cdot i$'dir. Böylece Riemann dönüşümü $f(z) = -i \, h(e^z)$ olur, $f'(\frac{i\pi}{2}) = \frac12$ ve konform yarıçap $2$'dir. Sınıra uzaklık $d = \frac{\pi}{2}$'dir ve $\frac{\pi}{2} \le 2 \le 2\pi$ olur.
 
-(b) $z^2$ dönüşümü çeyrek düzlemi $\mathbb{H}$ üzerine bire bir örten biçimde ve $1 + i$ noktasını $2i$ noktasına gönderir. $\frac{w - 2i}{w + 2i}$ dönüşümü $\mathbb{H}$'yi $\mathbb{D}$ üzerine gönderir ve $2i$ noktasında türevi $\frac{4i}{(4i)^2} = -\frac{i}{4}$'tür. Bileşkenin $1 + i$ noktasındaki türevi $-\frac{i}{4} \cdot 2(1 + i) = \frac{1 - i}{2} = \frac{\sqrt{2}}{2} e^{-i\pi/4}$ olur. Böylece Riemann dönüşümü $f(z) = e^{i\pi/4} \frac{z^2 - 2i}{z^2 + 2i}$ olur ve $f'(1 + i) = \frac{\sqrt{2}}{2}$ bulunur. Konform yarıçap $\sqrt{2}$'dir. Burada $d = 1$ ve $1 \le \sqrt{2} \le 4$ olur.
+(b) $z^2$ dönüşümü çeyrek düzlemi $\mathbb{H}$ üzerine birebir örten biçimde ve $1 + i$ noktasını $2i$ noktasına gönderir. $\frac{w - 2i}{w + 2i}$ dönüşümü $\mathbb{H}$'yi $\mathbb{D}$ üzerine gönderir ve $2i$ noktasında türevi $\frac{4i}{(4i)^2} = -\frac{i}{4}$'tür. Bileşkenin $1 + i$ noktasındaki türevi $-\frac{i}{4} \cdot 2(1 + i) = \frac{1 - i}{2} = \frac{\sqrt{2}}{2} e^{-i\pi/4}$ olur. Böylece Riemann dönüşümü $f(z) = e^{i\pi/4} \frac{z^2 - 2i}{z^2 + 2i}$ olur ve $f'(1 + i) = \frac{\sqrt{2}}{2}$ bulunur. Konform yarıçap $\sqrt{2}$'dir. Burada $d = 1$ ve $1 \le \sqrt{2} \le 4$ olur.
 :::
 
 ::: solution exr:rmt-real-symmetric
-$g(z) = \overline{f(\bar z)}$ olsun. $g$, $U$ üzerinde holomorfdur, çünkü her noktadaki kuvvet serileri $f$'nin eşlenik serileridir. $g$, $U$'yu $\mathbb{D}$ üzerine bire bir örten biçimde gönderir ve $g(a) = \overline{f(a)} = 0$, $g'(a) = \overline{f'(a)} = f'(a) > 0$ olur. @thm:rmt-uniqueness gereğince $g = f$ olur. $U$ içindeki gerçek $x$ için bu $f(x) = \overline{f(x)}$ verir, yani $f(x)$ gerçektir.
+$g(z) = \overline{f(\bar z)}$ olsun. $g$, $U$ üzerinde holomorfdur, çünkü her noktadaki kuvvet serileri $f$'nin eşlenik serileridir. $g$, $U$'yu $\mathbb{D}$ üzerine birebir örten biçimde gönderir ve $g(a) = \overline{f(a)} = 0$, $g'(a) = \overline{f'(a)} = f'(a) > 0$ olur. @thm:rmt-uniqueness gereğince $g = f$ olur. $U$ içindeki gerçek $x$ için bu $f(x) = \overline{f(x)}$ verir, yani $f(x)$ gerçektir.
 :::
 
 ::: solution exr:rmt-montel-converse
@@ -96,7 +96,7 @@ Montel teoremiyle $(f_n)$'nin her alt dizisinin yerel düzgün yakınsayan bir a
 :::
 
 ::: solution exr:rmt-automorphisms
-1. $T$, $\mathbb{D}$'nin bir otomorfizması ise $f^{-1} \circ T \circ f$, $U$'nun kendi üzerine holomorf bire bir örten bir dönüşümüdür. Tersine, $U$'nun bir $S$ otomorfizması için $T = f \circ S \circ f^{-1}$, $\mathbb{D}$'nin bir otomorfizmasıdır ve $S = f^{-1} \circ T \circ f$ olur.
+1. $T$, $\mathbb{D}$'nin bir otomorfizması ise $f^{-1} \circ T \circ f$, $U$'nun kendi üzerine holomorf birebir örten bir dönüşümüdür. Tersine, $U$'nun bir $S$ otomorfizması için $T = f \circ S \circ f^{-1}$, $\mathbb{D}$'nin bir otomorfizmasıdır ve $S = f^{-1} \circ T \circ f$ olur.
 2. $S(a) = a$ ise $T(0) = 0$ olur, bu yüzden @thm:conf-disc-automorphisms gereğince $T(w) = e^{i\theta} w$ olur. Zincir kuralıyla $S'(a) = (f^{-1})'(0) \, e^{i\theta} f'(a) = e^{i\theta}$ bulunur. $S'(a) > 0$ ise $e^{i\theta} = 1$ olur ve $S$ özdeşlik dönüşümüdür.
 3. $b \in U$ için $S = f^{-1} \circ \varphi_{-f(b)} \circ f$ dönüşümü $U$'nun bir otomorfizmasıdır ve $\varphi_{-f(b)}(0) = f(b)$ olduğundan $S(a) = b$ olur. Bu dönüşüme $S_b$ deyin. O zaman $S_c \circ S_b^{-1}$, $b$'yi $c$'ye götüren bir otomorfizmadır.
 :::
@@ -104,8 +104,8 @@ Montel teoremiyle $(f_n)$'nin her alt dizisinin yerel düzgün yakınsayan bir a
 ::: solution exr:rmt-quarter
 1. $g(z) = \sum_{k \le 1} c_k z^k$ yazın, burada $c_1 = 1$, $c_0 = b_0$ ve $c_{-n} = b_n$ olsun. $z = r e^{i\theta}$ üzerinde $\bar g = \sum_k \bar c_k r^k e^{-ik\theta}$ ve $dg = \sum_k k c_k r^k e^{ik\theta} \, i \, d\theta$ olur. Farklı $k$ değerli terimlerin çarpımlarının $[0, 2\pi]$ üzerindeki integralleri $0$'dır, bu yüzden şu eşitlik geçerlidir:
 $$ \frac{1}{2i} \oint \bar g \, dg = \pi \sum_k k |c_k|^2 r^{2k} = \pi \Big( r^2 - \sum_{n \ge 1} n |b_n|^2 r^{-2n} \Big). $$
-$g$ bire bir olduğundan çemberin görüntüsü bir Jordan eğrisidir ve integral, onun içindeki sınırlı bölgenin alanıdır, yani negatif değildir. Dolayısıyla her $N$ için $\sum_{n \le N} n |b_n|^2 r^{-2n} \le r^2$ olur. Önce $r \to 1$, sonra $N \to \infty$ alın.
-2. $f(z)/z$ fonksiyonunun $\mathbb{D}$ üzerinde sıfırı yoktur, çünkü $f$'nin $0$'dan başka sıfırı yoktur ve bu sıfır basittir. Bu yüzden $f(z^2)/z^2$ fonksiyonunun $0$'da değeri $1$ olan holomorf bir karekökü vardır (@cor:cint-log-simply-connected) ve $h$ holomorftur. $h$ bir tek fonksiyondur, çünkü $h(-z) = -z \sqrt{f(z^2)/z^2} = -h(z)$. $h(z_1) = h(z_2)$ ise $f(z_1^2) = f(z_2^2)$ olur, yani $z_1^2 = z_2^2$ ve $z_1 = \pm z_2$ bulunur. $z_1 = -z_2$ ise $h(z_1) = -h(z_2) = -h(z_1)$ olur, yani $h(z_1) = 0$ ve $z_1 = z_2 = 0$ olur. Demek ki $h$ bire birdir. Serisi $h(z) = z + \frac{a_2}{2} z^3 + \dots$ olduğundan $|z| > 1$ üzerinde $g(z) = 1/h(1/z) = z - \frac{a_2}{2} z^{-1} + \dots$ olur. $g$ bire bir olduğundan madde 1, $|b_1| = \frac{|a_2|}{2} \le 1$ verir.
+$g$ birebir olduğundan çemberin görüntüsü bir Jordan eğrisidir ve integral, onun içindeki sınırlı bölgenin alanıdır, yani negatif değildir. Dolayısıyla her $N$ için $\sum_{n \le N} n |b_n|^2 r^{-2n} \le r^2$ olur. Önce $r \to 1$, sonra $N \to \infty$ alın.
+2. $f(z)/z$ fonksiyonunun $\mathbb{D}$ üzerinde sıfırı yoktur, çünkü $f$'nin $0$'dan başka sıfırı yoktur ve bu sıfır basittir. Bu yüzden $f(z^2)/z^2$ fonksiyonunun $0$'da değeri $1$ olan holomorf bir karekökü vardır (@cor:cint-log-simply-connected) ve $h$ holomorftur. $h$ bir tek fonksiyondur, çünkü $h(-z) = -z \sqrt{f(z^2)/z^2} = -h(z)$. $h(z_1) = h(z_2)$ ise $f(z_1^2) = f(z_2^2)$ olur, yani $z_1^2 = z_2^2$ ve $z_1 = \pm z_2$ bulunur. $z_1 = -z_2$ ise $h(z_1) = -h(z_2) = -h(z_1)$ olur, yani $h(z_1) = 0$ ve $z_1 = z_2 = 0$ olur. Demek ki $h$ birebirdir. Serisi $h(z) = z + \frac{a_2}{2} z^3 + \dots$ olduğundan $|z| > 1$ üzerinde $g(z) = 1/h(1/z) = z - \frac{a_2}{2} z^{-1} + \dots$ olur. $g$ birebir olduğundan madde 1, $|b_1| = \frac{|a_2|}{2} \le 1$ verir.
 3. $F = \frac{w f}{w - f}$ dönüşümü, $f$'yi bir Möbius dönüşümü izlediği için yalınkattır ve $F(0) = 0$ olur. Serisi $F(z) = f(z) \big( 1 + \frac{f(z)}{w} + \dots \big) = z + \big( a_2 + \frac1w \big) z^2 + \dots$ biçimindedir. Madde 2'den $|a_2 + \frac1w| \le 2$ olur, bu yüzden $\frac{1}{|w|} \le 2 + |a_2| \le 4$ bulunur.
 :::
 

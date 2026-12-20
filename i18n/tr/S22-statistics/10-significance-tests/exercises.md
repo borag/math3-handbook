@@ -27,7 +27,7 @@ Dört çalışma 0.003, 0.04, 0.06 ve 0.3 p-değerlerini veriyor. Hangileri 0.05
 :::
 
 ::: exercise exr:tst-errors-name {level=1}
-Bir duman alarmı $H_0$: “yangın yok” hipotezini test ediyor. Alarmın I. tip hatasını ve II. tip hatasını anlatın. Hangisi daha kötüdür?
+Bir duman alarmı $H_0$: “yangın yok” hipotezini test ediyor. Alarmın birinci tür hatasını ve ikinci tür hatasını anlatın. Hangisi daha kötüdür?
 :::
 
 ::: exercise exr:tst-tea-six {level=2}
@@ -79,7 +79,7 @@ Bir tadımcıya $2m$ fincan veriliyor. Bunların $m$ tanesinde önce süt konmu�
 :::
 
 ::: exercise exr:tst-bonferroni {level=3}
-Birbirinden bağımsız olmaları gerekmeyen $k$ test yapın. Her birinin I. tip hata olasılığı $\alpha$ olsun ve her sıfır hipotezi doğru olsun. En az bir anlamlı sonuç çıkma olasılığının en çok $k\alpha$ olduğunu ispatlayın. $P(A \text{ veya } B) \le P(A) + P(B)$ eşitsizliğini kullanın.
+Birbirinden bağımsız olmaları gerekmeyen $k$ test yapın. Her birinin birinci tür hata olasılığı $\alpha$ olsun ve her sıfır hipotezi doğru olsun. En az bir anlamlı sonuç çıkma olasılığının en çok $k\alpha$ olduğunu ispatlayın. $P(A \text{ veya } B) \le P(A) + P(B)$ eşitsizliğini kullanın.
 :::
 
 ::: exercise exr:tst-power-grow {level=3}

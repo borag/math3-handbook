@@ -13,7 +13,7 @@ reviewed_by: "Bora Gonul"
 - “Fazla” ve “katı” ifadelerini doğru yönde okuyun ve denklemi küçük bir sayıyla deneyin.
 - Modelin bir çözümü her zaman cevap değildir: saydığınız şeyler için bir doğal sayı gerekir, uzunluklar ve yaşlar negatif olamaz. Bazen hikâyenin cevabı yoktur.
 - Harekette yol, hız ile zamanın çarpımıdır; hız, bir birim zamanda alınan yoldur. Birbirine doğru hareket eden iki kişi, $\frac{d}{v + w}$ süre sonra buluşur.
-- Bir yüzde, bir miktarın yüzdesidir. Yüzde 20 indirimden sonra satış fiyatı, tam fiyatın $0.8$ katıdır.
+- Bir yüzde, bir miktarın yüzdesidir. $\%20$ indirimden sonra satış fiyatı, tam fiyatın $0.8$ katıdır.
 - Bir değer tablosu, arama yaparak bir cevap bulabilir; denklem ise cevabı hemen bulur.
 
 ## Semboller

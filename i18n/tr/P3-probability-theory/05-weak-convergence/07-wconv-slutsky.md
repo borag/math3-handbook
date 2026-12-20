@@ -124,7 +124,7 @@ $(S, d)$ bir metrik uzay olsun. Bir $A \subseteq S$ kümesi ve $\varepsilon > 0$
 $$ \pi(\mu, \nu) = \inf \big\{ \varepsilon > 0 : \mu(A) \le \nu(A^\varepsilon) + \varepsilon \text{ ve } \nu(A) \le \mu(A^\varepsilon) + \varepsilon \text{ şu Borel kümelerinin her biri için: } A \big\} . $$ {#eq:wconv-prokhorov-metric}
 :::
 
-$\mathbb{R}$ üzerinde $A$ olarak $(-\infty, x]$ yarı doğrularını alın. O zaman koşul, ucun kapalı ya da açık olması dışında, @eq:wconv-levy içindeki koşul olur. Dolayısıyla $F$ ve $G$'nin $\mu$ ve $\nu$ dağılımları için $L(F, G) \le \pi(\mu, \nu)$'dür.
+$\mathbb{R}$ üzerinde $A$ olarak $(-\infty, x]$ yarı doğrularını alın. O zaman koşul, ucun kapalı ya da açık olması farkıyla, @eq:wconv-levy içindeki koşul olur. Dolayısıyla $F$ ve $G$'nin $\mu$ ve $\nu$ dağılımları için $L(F, G) \le \pi(\mu, \nu)$'dür.
 
 ::: proposition prop:wconv-metric (Zayıf yakınsaklık için metrikler)
 1. Lévy uzaklığı $\mathbb{R}$ üzerindeki dağılım fonksiyonları üzerinde bir metriktir ve $\mu_n \Rightarrow \mu$ olur ancak ve ancak $L(F_n, F) \to 0$ ise.

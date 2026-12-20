@@ -34,7 +34,8 @@ structure check (I001) must pass.
 - Thousands: four-digit numbers have no separator (2300). From five digits on, a thin space separates thousands,
   in prose and in inline math: 25 000, `$25\,000$`. Never a comma (Turkish readers take it as a decimal) and never a
   dot (the book's decimal sign). Display math keeps the English form, because it must equal the English.
-- Words inside `\text{...}` are translated; the formula around them is not changed.
+- Words inside `\text{...}` are translated; the formula around them is not changed. Exception: where `\text{}` is
+  notation (a function name such as `\text{area}` in G2), it stays as in the English (section 4d, item 21).
 
 ## 3a. Everyday words
 
@@ -156,10 +157,40 @@ Matrix or vector entry "eleman" ("girdi" only for an algorithm's input). directi
 (germe is span), shear "kayma", shift "kaydırma". dot product "standart iç çarpım" where the text tells it from
 a general inner product. exact "kesin". library "kütüphane". Lean function "fonksiyon". zero space
 "$\{\mathbf{0}\}$ uzayı" (sıfır uzayı is the null space). Picture in prose "resim". Headings "Ön koşullar",
-"Kendinizi sınayın".
+"Kendinizi sınayın". (For "direction" see also section 4d, item 20.)
 
 **Names** of theorems and methods keep the person's name in Turkish spelling (Pisagor, Öklid, Gauss);
 Lean code, bibliography keys, URLs and book titles stay as they are.
+
+## 4d. Kitap genelinde kararlar (2026-12-20)
+
+Approved for the whole book (all volumes, the registry, titles and citations). They override any earlier rule.
+
+1. theory: "teori" everywhere, also in titles (Olasılık Teorisi, Sayı Teorisi, Kümeler Teorisi, Çizge Teorisi,
+   Galois Teorisi). Never "kuram"; "kuramsal" → "teorik".
+2. "birebir" (TDK), never "bire bir": birebir fonksiyon, birebir eşleme, birebir örten.
+3. torus: "simit" in plain prose; registry terms with "tor" (karmaşık tor, toral) stay.
+4. percent: $\%95$ (section 4b); "yüzde" alone as a word ("yüzde kaçı") may stay.
+5. up to X: "X farkıyla" (izomorfizma farkıyla, işaret farkıyla); never "X'e kadar" or "X'a göre" in that sense.
+6. -oid → TDK "-oit": paraboloit, elipsoit, hiperboloit, sferoit, kardioit, sikloit; before a vowel "-oid-"
+   (paraboloidi, elipsoide).
+7. unit of a ring: "tersinir eleman", group of units "tersinir elemanlar grubu". "birim" only for identity, unit
+   vectors, unit circle and units of measure.
+8. geodesic: "jeodezik" (jeodezik eğrilik, jeodezik üçgen).
+9. isolated: "yalıtılmış", never "izole".
+10. Type I/II error: "birinci tür hata / ikinci tür hata".
+11. rank (statistics, rank tests): "rank"; "sıra istatistiği" is the order statistic.
+12. median: "ortanca" everywhere (ortancaların ortancası), never "medyan".
+13. digit: "basamak"; "rakam" only for the written symbols 0–9 where the English says numeral or symbol.
+14. coupling (probability): "bağlaşım", not "eşleme".
+15. real: "gerçek" everywhere (N3 is "Gerçek Analiz"), never "gerçel".
+16. co- prefix: "ko-" written joined: koçekirdek, kolimit, koçarpım, koeşitleyici, kobirim, koimge, koboyut;
+    never "eş çekirdek".
+17. memoization: "bellekleme".
+18. quadratic field: "kuadratik cisim".
+19. coin letters in formulas stay H/T as in the English; prose says tura / yazı.
+20. direction: "yön"; "doğrultu" only for the orientation-free direction of a line.
+21. Notation in `\text{}` that names a function stays English (G2 `\text{area}`).
 
 ## 5. Front matter
 

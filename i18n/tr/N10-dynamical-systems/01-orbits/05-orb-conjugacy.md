@@ -22,14 +22,14 @@ $$ h \circ f = g \circ h $$ {#eq:orb-conjugacy}
 $h$, $f \colon X \to X$'ten $g \colon Y \to Y$'ye bir eşleniklik olsun ve $x \in X$ olsun. O zaman:
 
 1. $h$, $x$'in ileri yörüngesini $h(x)$'in ileri yörüngesi üzerine gönderir;
-2. ancak ve ancak $h(x)$, $g$'nin asal periyodu $n$ olan bir periyodik noktasıysa $x$, $f$'nin asal periyodu $n$ olan bir periyodik noktasıdır; ayrıca $h$, $\operatorname{Per}_n(f)$ kümesini $\operatorname{Per}_n(g)$ kümesi üzerine bire bir gönderir;
+2. ancak ve ancak $h(x)$, $g$'nin asal periyodu $n$ olan bir periyodik noktasıysa $x$, $f$'nin asal periyodu $n$ olan bir periyodik noktasıdır; ayrıca $h$, $\operatorname{Per}_n(f)$ kümesini $\operatorname{Per}_n(g)$ kümesi üzerine birebir gönderir;
 3. $h(\omega(x)) = \omega(h(x))$;
 4. ancak ve ancak $h(p)$, $g$ için çeken (ya da iten) bir noktaysa $f$'nin bir $p$ sabit noktası çeken (ya da iten) bir noktadır;
 5. ancak ve ancak $h(x)$'in ileri yörüngesi $Y$'de yoğunsa $x$'in ileri yörüngesi $X$'te yoğundur.
 :::
 
 ::: proof
-Madde 1 için: her $n$ için $h(f^n(x)) = g^n(h(x))$ olur. Madde 2 için: $h$ bire bir olduğundan, ancak ve ancak $h(f^n(x)) = h(x)$, yani $g^n(h(x)) = h(x)$ ise $f^n(x) = x$ olur. Böylece $x$ ve $h(x)$ aynı periyotlara ve aynı en küçük periyoda sahiptir. Madde 5 için: bir homeomorfizma bir kümenin kapanışını görüntüsünün kapanışı üzerine gönderir. Bu yüzden yoğun kümeleri yoğun kümelere gönderir ve tersi de öyle yapar. Madde 3 ve 4 @exr:orb-conjugacy-keeps alıştırmasındadır.
+Madde 1 için: her $n$ için $h(f^n(x)) = g^n(h(x))$ olur. Madde 2 için: $h$ birebir olduğundan, ancak ve ancak $h(f^n(x)) = h(x)$, yani $g^n(h(x)) = h(x)$ ise $f^n(x) = x$ olur. Böylece $x$ ve $h(x)$ aynı periyotlara ve aynı en küçük periyoda sahiptir. Madde 5 için: bir homeomorfizma bir kümenin kapanışını görüntüsünün kapanışı üzerine gönderir. Bu yüzden yoğun kümeleri yoğun kümelere gönderir ve tersi de öyle yapar. Madde 3 ve 4 @exr:orb-conjugacy-keeps alıştırmasındadır.
 :::
 
 Bir eşleniklik yalnızca bir homeomorfizmadır ve türevleri korumak zorunda değildir. $(0, \infty)$ üzerindeki $x \mapsto 2x$ ve $x \mapsto 3x$ dönüşümleri, türevleri farklı olduğu hâlde bir kuvvet dönüşümüyle eşleniktir (@exr:orb-power-conjugacy). $h$ bir difeomorfizma ise çevrimlerin çarpanları korunur. Gerçekten de, periyodu $n$ olan bir $x$ noktasında $h \circ f^n = g^n \circ h$ eşitliğinin türevini almak şunu verir:
@@ -66,7 +66,7 @@ $L$'nin yörüngeleri çadır dönüşümünün kararsızlığını da devralır
 $[0, 1)$ üzerinde $k \circ D = T \circ k$ olduğunu kontrol ederiz. $x \le \frac12$ için iki taraf da $T(2x)$ olur. $x > \frac12$ için $D(x) = 2x - 1$ ve $k(x) = 2 - 2x = 1 - (2x - 1)$ olur ve $T(1 - y) = T(y)$ eşitliği geçerlidir. Böylece $k$, $D$'den $T$'ye, $x$ ve $1 - x$ noktalarını birleştiren bir yarı eşleniklik olur. $h$ ile bileşkesi, $D$'den $L$'ye $x \mapsto h(k(x)) = \sin^2(\pi x)$ yarı eşlenikliğini verir.
 :::
 
-Düzlemde çember birim çemberdir ve ikiye katlama dönüşümü açıyı ikiye katlayan $z \mapsto z^2$ dönüşümüdür. $\sin^2(\pi x) = \frac12 (1 - \cos 2\pi x)$ dönüşümü, açısı $2\pi x$ olan noktayı yatay eksen üzerine izdüşürür ve yeniden ölçekler. O zaman $\cos 2\phi = 2 \cos^2 \phi - 1$ özdeşliği, $z^2$'nin izdüşümünün yalnızca $z$'nin izdüşümüne bağlı olduğunu söyler ve yarı eşleniklik budur. İkiye katlama dönüşümünü incelemek $L$'yi incelemekten kolaydır, çünkü ikili rakamları kayar (@eq:orb-doubling-binary). Bölüm 8 bunu sembolik dinamikle kesinleştirir.
+Düzlemde çember birim çemberdir ve ikiye katlama dönüşümü açıyı ikiye katlayan $z \mapsto z^2$ dönüşümüdür. $\sin^2(\pi x) = \frac12 (1 - \cos 2\pi x)$ dönüşümü, açısı $2\pi x$ olan noktayı yatay eksen üzerine izdüşürür ve yeniden ölçekler. O zaman $\cos 2\phi = 2 \cos^2 \phi - 1$ özdeşliği, $z^2$'nin izdüşümünün yalnızca $z$'nin izdüşümüne bağlı olduğunu söyler ve yarı eşleniklik budur. İkiye katlama dönüşümünü incelemek $L$'yi incelemekten kolaydır, çünkü ikili basamakları kayar (@eq:orb-doubling-binary). Bölüm 8 bunu sembolik dinamikle kesinleştirir.
 
 $x^2 + 1$ için Newton yöntemi de gizlenmiş bir ikiye katlama dönüşümüdür. Dönüşümü $N(x) = \frac12 (x - 1/x)$ biçimindedir ve şu özdeşlik geçerlidir:
 $$ N(\cot \theta) = \frac{\cot^2 \theta - 1}{2 \cot \theta} = \cot 2\theta $$

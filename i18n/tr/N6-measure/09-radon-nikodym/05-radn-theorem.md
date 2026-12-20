@@ -53,7 +53,7 @@ $[0, 1]$ üzerinde $\mu = m$ ve $\nu = 2x \, dx$ için von Neumann'ın ispatı. 
 :::
 
 ::: definition def:radn-derivative (Radon-Nikodym türevi)
-@thm:radn-radon-nikodym içindeki $g$ fonksiyonuna $\nu$'nün $\mu$'ye göre **Radon-Nikodym türevi** (Radon-Nikodym derivative) denir ve $\frac{d\nu}{d\mu}$ ile gösterilir. $\mu$-hemen her yerde eşitlik dışında belirlidir.
+@thm:radn-radon-nikodym içindeki $g$ fonksiyonuna $\nu$'nün $\mu$'ye göre **Radon-Nikodym türevi** (Radon-Nikodym derivative) denir ve $\frac{d\nu}{d\mu}$ ile gösterilir. $\mu$-hemen her yerde eşitlik farkıyla belirlidir.
 :::
 
 ::: pitfall pit:radn-counting ($\mu$ ölçüsü σ-sonlu olmalıdır)

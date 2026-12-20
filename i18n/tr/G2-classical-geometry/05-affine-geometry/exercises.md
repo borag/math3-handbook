@@ -39,7 +39,7 @@ $\mathbb{R}^2$ içinde, her biri iki dairenin birleşimi olan, her ikisi kesişe
 :::
 
 ::: exercise exr:afg-fundamental-rationals {level=3}
-$\mathbb{Q}^2$ üzerinde her doğruyu bir doğruya götüren bir bire bir örten fonksiyonun afin olduğunu ispatlayın. @thm:afg-fundamental teoreminin ispatını uyarlayın.
+$\mathbb{Q}^2$ üzerinde her doğruyu bir doğruya götüren bir birebir örten fonksiyonun afin olduğunu ispatlayın. @thm:afg-fundamental teoreminin ispatını uyarlayın.
 :::
 
 ::: exercise exr:afg-caratheodory {level=3}
@@ -53,10 +53,10 @@ $\mathbb{Q}^2$ üzerinde her doğruyu bir doğruya götüren bir bire bir örten
 :::
 
 ::: exercise exr:afg-f2-bijections {level=3}
-$\mathbb{F}_2^n$ içinde her doğrunun tam iki noktası vardır, bu yüzden her bire bir örten fonksiyon doğruları doğrulara götürür.
+$\mathbb{F}_2^n$ içinde her doğrunun tam iki noktası vardır, bu yüzden her birebir örten fonksiyon doğruları doğrulara götürür.
 
-1. $\mathbb{F}_2^2$ üzerindeki her bire bir örten fonksiyonun afin olduğunu gösterin.
-2. $\mathbb{F}_2^3$ üzerinde $(0, 0, 0)$ ile $(1, 0, 0)$ noktalarını değiştirip diğer altı noktayı sabit bırakan bire bir örten fonksiyonun afin olmadığını gösterin.
+1. $\mathbb{F}_2^2$ üzerindeki her birebir örten fonksiyonun afin olduğunu gösterin.
+2. $\mathbb{F}_2^3$ üzerinde $(0, 0, 0)$ ile $(1, 0, 0)$ noktalarını değiştirip diğer altı noktayı sabit bırakan birebir örten fonksiyonun afin olmadığını gösterin.
 3. @thm:afg-fundamental teoreminin ispatının hangi adımı $\mathbb{F}_2$ üzerinde bozulur? Madde 2'deki fonksiyonun her düzlemi bir düzleme götürmediğini gösterin.
 :::
 

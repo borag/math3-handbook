@@ -36,7 +36,7 @@ $s = \{(n, S(n)) : n \in \omega\}$ olsun. O zaman $s$, $\omega$'dan $\omega$'ya 
 ::: proof
 Her $n \in \omega$ için $S(n) \in \omega$ olduğundan, $s$ kümesi $\omega \times \omega$ içinden ayırma ile kesilir. Her $n$'nin tek bir ardılı vardır, bu yüzden $s$, $\omega$'dan $\omega$'ya bir fonksiyondur. @def:peano-system içindeki üç aksiyomu kontrol edelim.
 
-1. $s$ bire birdir. $m, n \in \omega$ için $S(m) = S(n)$ olsun. $m \in S(m) = n \cup \{n\}$ olduğundan $m \in n$ ya da $m = n$ olur. Aynı şekilde $n \in m$ ya da $n = m$ olur. $m \ne n$ ise $m \in n$ ve $n \in m$ olur. $m$ geçişken olduğundan (@prop:zrel-nat-transitive), $m \in n \in m$ ifadesi $m \in m$ verir, ama @thm:zfc-no-self-member buna izin vermez. Demek ki $m = n$.
+1. $s$ birebirdir. $m, n \in \omega$ için $S(m) = S(n)$ olsun. $m \in S(m) = n \cup \{n\}$ olduğundan $m \in n$ ya da $m = n$ olur. Aynı şekilde $n \in m$ ya da $n = m$ olur. $m \ne n$ ise $m \in n$ ve $n \in m$ olur. $m$ geçişken olduğundan (@prop:zrel-nat-transitive), $m \in n \in m$ ifadesi $m \in m$ verir, ama @thm:zfc-no-self-member buna izin vermez. Demek ki $m = n$.
 2. $0$, $s$'nin bir değeri değildir: $n \in S(n)$ olduğundan $S(n) \ne \emptyset$ olur.
 3. Tümevarım aksiyomu, @thm:zrel-omega-induction sonucudur.
 :::
@@ -44,7 +44,7 @@ Her $n \in \omega$ için $S(n) \in \omega$ olduğundan, $s$ kümesi $\omega \tim
 ::: lean thm:zrel-omega-peano
 :::
 
-Bire birlik ispatı, @thm:zfc-no-self-member aracılığıyla temel aksiyomunu kullandı. Temel aksiyomu olmadan da her $n \in \omega$ için $n \notin n$ olduğunu tümevarımla ispatlayabiliriz (@exr:zrel-no-self-member-nat). Bu yüzden temel aksiyomu olmayan ZF de teoremi ispatlar.
+Birebirlik ispatı, @thm:zfc-no-self-member aracılığıyla temel aksiyomunu kullandı. Temel aksiyomu olmadan da her $n \in \omega$ için $n \notin n$ olduğunu tümevarımla ispatlayabiliriz (@exr:zrel-no-self-member-nat). Bu yüzden temel aksiyomu olmayan ZF de teoremi ispatlar.
 
 ## Özyineleme
 

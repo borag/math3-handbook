@@ -40,14 +40,14 @@ Demek ki birleştirmeli sıralama, sabit bir çarpan farkıyla en iyisidir. Kü�
 Sınır, girdinin düzgün rastgele bir sıralaması üzerinden alınan ortalama için de geçerlidir: $N$ yapraklı bir ikili ağacın yapraklarının ortalama derinliği en az $\log_2 N$'dir (@exr:asy-sorting-average). Bu yüzden ortalama olarak $2 n \ln n \approx 1.39 \, n \log_2 n$ karşılaştırma yapan hızlı sıralama, mümkün olan en iyi ortalamanın en çok yaklaşık 1.4 katıdır.
 
 ::: pitfall pit:asy-lower-bound-model (Bir alt sınır kendi modelinde geçerlidir)
-Teorem yalnızca karşılaştırma kullanan algoritmalarla ilgilidir. Sayıların rakamlarına bakan bir algoritma bu sınırla bağlı değildir. Örneğin $0, \dots, k - 1$ aralığındaki $n$ tam sayıyı sıralamak için her değerin kaç kez geçtiğini sayın ve her değeri geçtiği kadar yazın. Bu, $O(n + k)$ adım alır; $k$ küçükse bu, $n \log_2 n$'den azdır.
+Teorem yalnızca karşılaştırma kullanan algoritmalarla ilgilidir. Sayıların basamaklarına bakan bir algoritma bu sınırla bağlı değildir. Örneğin $0, \dots, k - 1$ aralığındaki $n$ tam sayıyı sıralamak için her değerin kaç kez geçtiğini sayın ve her değeri geçtiği kadar yazın. Bu, $O(n + k)$ adım alır; $k$ küçükse bu, $n \log_2 n$'den azdır.
 :::
 
 ## Kolay ve zor problemler
 
 Bu kitabın algoritmalarının çoğu, girdinin büyüklüğünün bir kuvveti olan bir sürede çalışır: genişlik öncelikli arama için $O(n + m)$, sıralama için $O(n \log n)$, Dijkstra algoritması için $O((n + m) \log n)$. Aynısı, bir çizgenin iki parçalı olup olmadığının test edilmesi (@thm:bipartite-odd-cycle), bir çizgede Euler patikası olup olmadığının test edilmesi (@thm:euler-trail) ve iki parçalı bir çizgenin en büyük eşlemesi (@alg:bipartite-matching) için de geçerlidir. Başka problemler bu tür algoritmalara direnir gibi görünür. Verilen bir çizgenin 3 renkle boyaması var mı? Bir çizgede Hamilton döngüsü var mı (@def:hamiltonian-cycle)? Her iki problemde de bilinen bütün yöntemler, en kötü durumda köşe sayısıyla üstel olarak büyüyen bir süre alır.
 
-Karmaşıklık kuramı bu farkı kesinleştirir. Bir karar problemi, büyüklüğü $n$ olan bir girdi hakkında cevabı evet ya da hayır olan bir soru sorar.
+Karmaşıklık teorisi bu farkı kesinleştirir. Bir karar problemi, büyüklüğü $n$ olan bir girdi hakkında cevabı evet ya da hayır olan bir soru sorar.
 
 - [P]{.idx} sınıfı, bir algoritmanın sabit bir $k$ için $O(n^k)$ adımda çözdüğü karar problemlerinden oluşur.
 - [NP]{.idx} sınıfı, her evet cevabının bir sertifikası olan karar problemlerinden oluşur. Sertifika, büyüklüğü $O(n^k)$ olan ve bir algoritmanın evet cevabını $O(n^k)$ adımda kontrol etmesini sağlayan ek bir bilgidir.

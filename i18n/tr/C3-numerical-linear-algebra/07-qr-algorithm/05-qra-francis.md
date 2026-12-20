@@ -25,7 +25,7 @@ $s$ ve $t$ gerçek olduğundan $M$ gerçektir. İlk sütunu $H (H e_1) - s H e_1
 
 $H - \sigma_1 I = Q_1 R_1$, $H_1 = R_1 Q_1 + \sigma_1 I = Q_1^{*} H Q_1$ ve $H_1 - \sigma_2 I = Q_2 R_2$ olsun. O zaman
 $$ Q_1 Q_2 R_2 R_1 = Q_1 (H_1 - \sigma_2 I) R_1 = (H - \sigma_2 I) Q_1 R_1 = (H - \sigma_2 I)(H - \sigma_1 I) = M . $$
-Demek ki $Q_1 Q_2$ ile $R_2 R_1$ çarpımı, tersinir olan $M$'nin bir QR ayrışımıdır. Tersinir bir matrisin QR ayrışımı, üniter bir köşegen çarpana kadar tektir. Dolayısıyla $Q = Q_1 Q_2$, $M$'nin gerçek $Q$ çarpanına üniter bir köşegen çarpana kadar eşittir; $R_1$, $R_2$ ve $R$'nin köşegenleri pozitifse tam olarak eşittir. İkinci adım $Q^{*} H Q$ matrisini verir.
+Demek ki $Q_1 Q_2$ ile $R_2 R_1$ çarpımı, tersinir olan $M$'nin bir QR ayrışımıdır. Tersinir bir matrisin QR ayrışımı, üniter bir köşegen çarpan farkıyla tektir. Dolayısıyla $Q = Q_1 Q_2$, $M$'nin gerçek $Q$ çarpanına üniter bir köşegen çarpan farkıyla eşittir; $R_1$, $R_2$ ve $R$'nin köşegenleri pozitifse tam olarak eşittir. İkinci adım $Q^{*} H Q$ matrisini verir.
 :::
 
 $M$'yi oluşturmak $n^{3}$ mertebesinde flop ister. Kapalı Q teoremi bunu önler: yalnızca $M e_1$'in bir katı olan $Q e_1$ gerekir.
@@ -34,7 +34,7 @@ $M$'yi oluşturmak $n^{3}$ mertebesinde flop ister. Kapalı Q teoremi bunu önle
 $H$ gerçek, indirgenmemiş üst Hessenberg matrisi olsun; $s$ ve $t$ gerçek olsun. Bir **Francis çift kaydırma adımı**, @eq:qra-first-column içindeki $M e_1$ vektörünü $e_1$'in bir katına götüren, $1, 2, 3$ koordinatlarında bir $P_1$ yansıması bulur ve $P_1 H P_1$ matrisini oluşturur. Sonra $P_2, \dots, P_{n - 2}$ yansımalarını uygular. Burada $P_k$, $k, k + 1, k + 2$ koordinatlarındadır. Ardından $n - 1, n$ koordinatlarında bir $P_{n - 1}$ yansıması uygular. Her $P_k$, $k - 1$ sütununun alt köşegenin altındaki elemanlarını sıfırlar. Sonuç, $Z = P_1 \cdots P_{n - 1}$ olmak üzere $H'' = Z^{\mathsf T} H Z$ matrisidir.
 :::
 
-[[francis-double-shift|Francis çift kaydırması]] adımında $Z e_1 = P_1 e_1$ olur ve bu, $M e_1$'in bir katıdır, çünkü $P_2, \dots, P_{n - 1}$ ilk koordinata dokunmaz. @thm:qra-implicit-q gereğince, sonuç indirgenmemiş kaldığı sürece bu adım, @prop:qra-double-shift-real içindeki iki kaydırmalı adıma işaretler dışında eşittir.
+[[francis-double-shift|Francis çift kaydırması]] adımında $Z e_1 = P_1 e_1$ olur ve bu, $M e_1$'in bir katıdır, çünkü $P_2, \dots, P_{n - 1}$ ilk koordinata dokunmaz. @thm:qra-implicit-q gereğince, sonuç indirgenmemiş kaldığı sürece bu adım, @prop:qra-double-shift-real içindeki iki kaydırmalı adıma işaretler farkıyla eşittir.
 
 ## Tümsek
 

@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:bij-ones-twos {level=1}
-$f_n$, $n$'nin tek parçalı bileşimlerinin sayısı ve $g_n$, $n$'nin 1 ve 2 parçalarından oluşan bileşimlerinin sayısı olsun; $g_0 = 1$. (a) Her tek $2j + 1$ parçasını, bir 1 parçası ve ardından $j$ tane 2 parçasıyla değiştirin. Bunun, $n$'nin tek parçalı bileşimlerinden 1 ile başlayan 1'ler ve 2'lerden oluşan bileşimlerine bir bire bir eşleme verdiğini ve bu yüzden $n \ge 1$ için $f_n = g_{n-1}$ olduğunu gösterin. (b) $n \ge 2$ için $g_n = g_{n-1} + g_{n-2}$ olduğunu gösterin; böylece $g_n$ sayıları $1, 1, 2, 3, 5, 8, \dots$ Fibonacci sayılarıdır. $f_5 = 5$ olduğunu bir listeyle kontrol edin.
+$f_n$, $n$'nin tek parçalı bileşimlerinin sayısı ve $g_n$, $n$'nin 1 ve 2 parçalarından oluşan bileşimlerinin sayısı olsun; $g_0 = 1$. (a) Her tek $2j + 1$ parçasını, bir 1 parçası ve ardından $j$ tane 2 parçasıyla değiştirin. Bunun, $n$'nin tek parçalı bileşimlerinden 1 ile başlayan 1'ler ve 2'lerden oluşan bileşimlerine bir birebir eşleme verdiğini ve bu yüzden $n \ge 1$ için $f_n = g_{n-1}$ olduğunu gösterin. (b) $n \ge 2$ için $g_n = g_{n-1} + g_{n-2}$ olduğunu gösterin; böylece $g_n$ sayıları $1, 1, 2, 3, 5, 8, \dots$ Fibonacci sayılarıdır. $f_5 = 5$ olduğunu bir listeyle kontrol edin.
 :::
 
 ::: exercise exr:bij-catalan-read {level=1}
@@ -43,11 +43,11 @@ Bir seçimde A adayı $a$ oy, B adayı $b$ oy alıyor ve $a > b$. Oylar rastgele
 :::
 
 ::: exercise exr:bij-ternary {level=2}
-Üçlü ağaç, bir yaprak ya da her biri bir üçlü ağaç olan sol, orta ve sağ alt ağaca sahip bir iç düğümdür. (a) $n$ iç düğümlü bir üçlü ağacın $2n + 1$ yaprağı olduğunu gösterin. (b) Ağacı önsırada okuyun: önce kök, sonra sol, orta ve sağ alt ağaç. Yaprak için $1$, iç düğüm için $-2$ yazın, sonra kelimeyi ters çevirin. Bunun, $n$ iç düğümlü üçlü ağaçlardan, $2n + 1$ tane $1$ ve $n$ tane $-2$ harfi içeren ve kısmi toplamlarının hepsi pozitif olan kelimelere bir bire bir eşleme olduğunu gösterin. (c) @thm:bij-cycle-lemma lemmasını kullanarak böyle $\frac{1}{2n + 1} \binom{3n}{n}$ ağaç olduğunu gösterin. $n = 1$ ve $n = 2$ için ağaçları çizerek kontrol edin.
+Üçlü ağaç, bir yaprak ya da her biri bir üçlü ağaç olan sol, orta ve sağ alt ağaca sahip bir iç düğümdür. (a) $n$ iç düğümlü bir üçlü ağacın $2n + 1$ yaprağı olduğunu gösterin. (b) Ağacı önsırada okuyun: önce kök, sonra sol, orta ve sağ alt ağaç. Yaprak için $1$, iç düğüm için $-2$ yazın, sonra kelimeyi ters çevirin. Bunun, $n$ iç düğümlü üçlü ağaçlardan, $2n + 1$ tane $1$ ve $n$ tane $-2$ harfi içeren ve kısmi toplamlarının hepsi pozitif olan kelimelere bir birebir eşleme olduğunu gösterin. (c) @thm:bij-cycle-lemma lemmasını kullanarak böyle $\frac{1}{2n + 1} \binom{3n}{n}$ ağaç olduğunu gösterin. $n = 1$ ve $n = 2$ için ağaçları çizerek kontrol edin.
 :::
 
 ::: exercise exr:bij-handshakes {level=2}
-Yuvarlak bir masanın etrafında sırayla $1, \dots, 2n$ diye numaralanmış $2n$ kişi oturuyor. Aynı anda $n$ ikili hâlinde el sıkışıyorlar ve hiçbir iki kol kesişmiyor. 1. kişiden başlayarak masayı dolaşın; eşi sonra gelen kişi için $U$, eşi önce gelen kişi için $D$ yazın. Bunun, $2n$ uzunluğundaki Dyck kelimelerine bir bire bir eşleme verdiğini, dolayısıyla yolların sayısının $C_n$ olduğunu gösterin. $n = 3$ için 5 yolu çizin.
+Yuvarlak bir masanın etrafında sırayla $1, \dots, 2n$ diye numaralanmış $2n$ kişi oturuyor. Aynı anda $n$ ikili hâlinde el sıkışıyorlar ve hiçbir iki kol kesişmiyor. 1. kişiden başlayarak masayı dolaşın; eşi sonra gelen kişi için $U$, eşi önce gelen kişi için $D$ yazın. Bunun, $2n$ uzunluğundaki Dyck kelimelerine bir birebir eşleme verdiğini, dolayısıyla yolların sayısının $C_n$ olduğunu gösterin. $n = 3$ için 5 yolu çizin.
 :::
 
 ::: exercise exr:bij-staircase {level=2}
@@ -102,6 +102,6 @@ $n$'nin bir $\lambda$ bölüntüsünün $n$ hücreli bir diyagramı vardır. Sta
 
 ## Konuşalım
 
-- Bu bölümde bir bire bir eşleme, daha önce bir indirgeme bağıntısının ya da bir üreteç fonksiyonun ispatladığı bir özdeşliği ispatladı. Bire bir eşlemenin, öbür ispatın vermediği neyi verdiğini bir arkadaşınızla tartışın. Örnek olarak Catalan sayılarını ve beşgen sayı teoremini kullanın.
+- Bu bölümde bir birebir eşleme, daha önce bir indirgeme bağıntısının ya da bir üreteç fonksiyonun ispatladığı bir özdeşliği ispatladı. Birebir eşlemenin, öbür ispatın vermediği neyi verdiğini bir arkadaşınızla tartışın. Örnek olarak Catalan sayılarını ve beşgen sayı teoremini kullanın.
 - @thm:bij-cycle-lemma lemmasını bir arkadaşınıza, @fig:bij-cycle-lemma içindeki gibi kareli kâğıda çizilmiş bir yürüyüşle öğretin. İspatı vermeden önce arkadaşınızın iyi başlangıçları gözle bulmasını sağlayın.
 - Küçük bir proje: `examples/D11/catalan` programını, Dyck kelimelerinden @exr:bij-handshakes içindeki el sıkışmalara giden bir dönüşümle genişletin ve $n \le 8$ olan tüm kelimelerde kontrol edin. Sonra Franklin hamlesini ekleyin ve @thm:bij-pentagonal teoremini $n \le 50$ için kontrol edin.

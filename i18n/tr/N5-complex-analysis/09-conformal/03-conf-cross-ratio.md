@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir Möbius dönüşümünün dört karmaşık katsayısı vardır ve bunlar ortak bir çarpana kadar belirlidir. Yani üç serbest karmaşık parametresi vardır ve onun üç noktanın görüntüleriyle belirlenmesini bekleriz. Bu kısım bunu ispatlar ve ispat, Möbius dönüşümlerinin değiştirmediği bir sayı verir.
+Bir Möbius dönüşümünün dört karmaşık katsayısı vardır ve bunlar ortak bir çarpan farkıyla belirlidir. Yani üç serbest karmaşık parametresi vardır ve onun üç noktanın görüntüleriyle belirlenmesini bekleriz. Bu kısım bunu ispatlar ve ispat, Möbius dönüşümlerinin değiştirmediği bir sayı verir.
 
 ## Üç nokta
 
@@ -57,7 +57,7 @@ $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ farklı olsun ve $z \in \hat{\mathbb{C}}$ o
 
 ::: proof
 1. $S$, $z_1, z_2, z_3$'ü $0, 1, \infty$'ye göndersin. O zaman $S \circ T^{-1}$, $T z_1, T z_2, T z_3$'ü $0, 1, \infty$'ye gönderir. @prop:conf-three-points içindeki tekliğe göre bu, $T z_j$ noktalarının çapraz oranını tanımlayan dönüşümdür. Onun $T z$ noktasındaki değeri $S(z)$'dir.
-2. Üç farklı nokta $\hat{\mathbb{C}}$ içinde tek bir çember üzerinde bulunur ve $S$ bu $C$ çemberini $0$, $1$ ve $\infty$'den geçen bir çembere dönüştürür (@thm:conf-circles). Bu çember $\mathbb{R} \cup \{\infty\}$ kümesidir. $S$ bire bir örten olduğundan, ancak ve ancak $S(z) \in \mathbb{R} \cup \{\infty\}$ ise $z \in C$ olur.
+2. Üç farklı nokta $\hat{\mathbb{C}}$ içinde tek bir çember üzerinde bulunur ve $S$ bu $C$ çemberini $0$, $1$ ve $\infty$'den geçen bir çembere dönüştürür (@thm:conf-circles). Bu çember $\mathbb{R} \cup \{\infty\}$ kümesidir. $S$ birebir örten olduğundan, ancak ve ancak $S(z) \in \mathbb{R} \cup \{\infty\}$ ise $z \in C$ olur.
 :::
 
 ## Simetrik noktalar

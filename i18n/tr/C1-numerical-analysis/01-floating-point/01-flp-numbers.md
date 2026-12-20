@@ -17,10 +17,10 @@ N1, `float64` sayılarını anlattı (@def:num-float). Diğer biçimler yalnızc
 ::: definition def:flp-system (Kayan noktalı sayı sistemi)
 $\beta \ge 2$ ve $p \ge 1$ tam sayı olsun, $e_{\min} < e_{\max}$ de tam sayılar olsun. $F(\beta, p, e_{\min}, e_{\max})$ kayan noktalı sayı sistemi, şu gerçek sayıların kümesidir:
 $$ x = \pm (d_0 . d_1 d_2 \ldots d_{p - 1})_\beta \cdot \beta^{e} = \pm \Bigl( d_0 + \frac{d_1}{\beta} + \dots + \frac{d_{p - 1}}{\beta^{p - 1}} \Bigr) \beta^{e} , $$ {#eq:flp-system}
-Burada rakamlar $d_i \in \{0, 1, \dots, \beta - 1\}$ ve üs $e_{\min} \le e \le e_{\max}$ koşulunu sağlar. $d_0 \ne 0$ ise sayı normaldir. $d_0 = 0$ ve $e = e_{\min}$ ise sayı alt normaldir. $0$ sayısı sistemin içindedir. $\beta$ tam sayısı tabandır, $p$ ise duyarlıktır.
+Burada basamaklar $d_i \in \{0, 1, \dots, \beta - 1\}$ ve üs $e_{\min} \le e \le e_{\max}$ koşulunu sağlar. $d_0 \ne 0$ ise sayı normaldir. $d_0 = 0$ ve $e = e_{\min}$ ise sayı alt normaldir. $0$ sayısı sistemin içindedir. $\beta$ tam sayısı tabandır, $p$ ise duyarlıktır.
 :::
 
-Normal bir $x$ sayısı için $\beta^{e} \le \lvert x \rvert < \beta^{e + 1}$ olur. $x = \pm M \beta^{e - p + 1}$ yazın; burada $M = (d_0 d_1 \ldots d_{p - 1})_\beta$ bir tam sayıdır. $x$ normalse $\beta^{p - 1} \le M < \beta^{p}$, alt normalse $0 < M < \beta^{p - 1}$ olur. 2 tabanında normal bir sayının baştaki rakamı 1'dir ve saklanmaz.
+Normal bir $x$ sayısı için $\beta^{e} \le \lvert x \rvert < \beta^{e + 1}$ olur. $x = \pm M \beta^{e - p + 1}$ yazın; burada $M = (d_0 d_1 \ldots d_{p - 1})_\beta$ bir tam sayıdır. $x$ normalse $\beta^{p - 1} \le M < \beta^{p}$, alt normalse $0 < M < \beta^{p - 1}$ olur. 2 tabanında normal bir sayının baştaki basamağı 1'dir ve saklanmaz.
 
 ::: example ex:flp-toy (Oyuncak bir sistem)
 @fig:flp-opening ile gösterilen $F(2, 3, -1, 2)$ sistemini alın. $(1.d_1 d_2)_2 \cdot 2^{e}$ biçimindeki pozitif normal sayılar $e = -1$ için $1/2, 5/8, 3/4, 7/8$, sonra $1, 5/4, 3/2, 7/4$, sonra $2, 5/2, 3, 7/2$ ve $e = 2$ için $4, 5, 6, 7$'dir. $(0.d_1 d_2)_2 \cdot 2^{-1}$ biçimindeki alt normal sayılar $1/8, 1/4, 3/8$'dir.
@@ -81,7 +81,7 @@ Son değer $2^{-1074}$, yani en küçük alt normal sayıdır.
 
 ## Alt normal sayılar, taşma ve özel değerler
 
-@eq:flp-system içinde $d_0 = 0$ ve $e = e_{\min}$ olan sıfırdan farklı bir elemana **alt normal sayı** (subnormal number) denir. Alt normal sayılar $0$ ile $\beta^{e_{\min}}$ arasındaki boşluğu $\beta^{e_{\min} - p + 1}$ adımıyla doldurur. Çift duyarlıkta bunlar $k = 1, \dots, 2^{52} - 1$ için $k \cdot 2^{-1074}$ sayılarıdır. Onlar sayesinde $x - y = 0$ yalnızca $x = y$ için geçerlidir (@exr:flp-exact). Anlamlı rakamları daha azdır, bu yüzden bu bölgede yalnızca $2^{-1075}$ mutlak hata sınırı geçerlidir.
+@eq:flp-system içinde $d_0 = 0$ ve $e = e_{\min}$ olan sıfırdan farklı bir elemana **alt normal sayı** (subnormal number) denir. Alt normal sayılar $0$ ile $\beta^{e_{\min}}$ arasındaki boşluğu $\beta^{e_{\min} - p + 1}$ adımıyla doldurur. Çift duyarlıkta bunlar $k = 1, \dots, 2^{52} - 1$ için $k \cdot 2^{-1074}$ sayılarıdır. Onlar sayesinde $x - y = 0$ yalnızca $x = y$ için geçerlidir (@exr:flp-exact). Anlamlı basamakları daha azdır, bu yüzden bu bölgede yalnızca $2^{-1075}$ mutlak hata sınırı geçerlidir.
 
 Standardın özel değerleri de vardır [@overton2001, Bölüm 4 ve 7]. En büyük sayının üstündeki bir sonuç $\pm\infty$'a taşar ve $1/0 = +\infty$'dur. $0/0$ ya da $\sqrt{-1}$ gibi tanımsız bir sonuç, “sayı değil” anlamına gelen NaN verir. $0$ sayısının bir işareti vardır, bu yüzden $1/(-0) = -\infty$'dur. NaN, kendisi dahil hiçbir şeye eşit değildir, bu yüzden `x != x` ancak ve ancak `x` NaN ise doğrudur. Uzun bir hesap bir istisnadan sonra sürebilir ve sonucunu en sonda test edebilir.
 
@@ -90,7 +90,7 @@ Go'da bir sabit ifade kesin olarak hesaplanır ve yalnızca saklanırken yuvarla
 :::
 
 ::: pitfall pit:flp-decimal-print
-Yazdırılan bir sayı saklanan sayı değil, bir ondalık dizgidir. Go, aynı sayı olarak geri okunan en kısa dizgiyi yazdırır, bu yüzden `0.1` olarak yazdırılır. Yazdırılan rakamlardan bir sayının kesin olduğu sonucunu çıkarmayın.
+Yazdırılan bir sayı saklanan sayı değil, bir ondalık dizgidir. Go, aynı sayı olarak geri okunan en kısa dizgiyi yazdırır, bu yüzden `0.1` olarak yazdırılır. Yazdırılan basamaklardan bir sayının kesin olduğu sonucunu çıkarmayın.
 :::
 
 ::: check chk:flp-numbers

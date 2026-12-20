@@ -49,7 +49,7 @@ Kayles oyununun değerlerini kullanmadan, $n \ge 1$ lobutlu her sırada ilk oyun
 ::: exercise exr:cgt-nim-sum-props {level=2}
 $a$, $b$ ve $c$ doğal sayılar olsun.
 
-1. $a + b = (a \oplus b) + 2 d$ olduğunu gösterin. Burada $d$, ikili gösteriminde bir basamağı, ancak ve ancak hem $a$ hem $b$ o basamakta 1 rakamına sahipse 1 olan sayıdır.
+1. $a + b = (a \oplus b) + 2 d$ olduğunu gösterin. Burada $d$, ikili gösteriminde bir basamağı, ancak ve ancak hem $a$ hem $b$ o basamakta 1'e sahipse 1 olan sayıdır.
 2. $a \oplus b \le a + b$ olduğunu ve $a \oplus b$ ile $a + b$ sayılarının ikisinin de çift ya da ikisinin de tek olduğunu çıkarın.
 3. $a \oplus b \oplus c = 0$ ise $a$, $b$ ve $c$ sayılarının en büyüğünün diğer ikisinin toplamından büyük olmadığını gösterin.
 :::

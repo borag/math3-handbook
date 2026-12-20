@@ -15,7 +15,7 @@ $A$ ve $B$ sayılabilir ise $A \times B$ sayılabilirdir.
 :::
 
 ::: proof
-@prop:countable-iff-injection gereğince $f \colon A \to \mathbb{N}$ ve $g \colon B \to \mathbb{N}$ bire bir fonksiyonlarını alın. $h \colon A \times B \to \mathbb{N}$ fonksiyonunu, @prop:card-pairing içindeki $\pi$ eşlemesiyle $h(a, b) = \pi(f(a), g(b))$ olarak tanımlayın. $h(a, b) = h(a', b')$ ise $\pi$ bire bir olduğu için $(f(a), g(b)) = (f(a'), g(b'))$ olur, yani $f(a) = f(a')$ ve $g(b) = g(b')$ olur, dolayısıyla $a = a'$ ve $b = b'$ bulunur. Demek ki $h$ bire birdir ve $A \times B$ sayılabilirdir.
+@prop:countable-iff-injection gereğince $f \colon A \to \mathbb{N}$ ve $g \colon B \to \mathbb{N}$ birebir fonksiyonlarını alın. $h \colon A \times B \to \mathbb{N}$ fonksiyonunu, @prop:card-pairing içindeki $\pi$ eşlemesiyle $h(a, b) = \pi(f(a), g(b))$ olarak tanımlayın. $h(a, b) = h(a', b')$ ise $\pi$ birebir olduğu için $(f(a), g(b)) = (f(a'), g(b'))$ olur, yani $f(a) = f(a')$ ve $g(b) = g(b')$ olur, dolayısıyla $a = a'$ ve $b = b'$ bulunur. Demek ki $h$ birebirdir ve $A \times B$ sayılabilirdir.
 :::
 
 ::: lean prop:card-product-countable
@@ -28,9 +28,9 @@ $A$ ve $B$ sayılabilir ise $A \cup B$ sayılabilirdir.
 :::
 
 ::: proof
-$f \colon A \to \mathbb{N}$ ve $g \colon B \to \mathbb{N}$ bire bir fonksiyonlarını alın. $h \colon A \cup B \to \mathbb{N}$ fonksiyonunu şöyle tanımlayın:
+$f \colon A \to \mathbb{N}$ ve $g \colon B \to \mathbb{N}$ birebir fonksiyonlarını alın. $h \colon A \cup B \to \mathbb{N}$ fonksiyonunu şöyle tanımlayın:
 $$ h(x) = \begin{cases} 2 f(x) & \text{eğer } x \in A, \\ 2 g(x) + 1 & \text{eğer } x \in B \setminus A. \end{cases} $$
-İki durum çakışmadığı için $A \cup B$ kümesinin her elemanı tek bir değer alır. $h(x) = h(y)$ olsun. Değer çift ise $x, y \in A$ ve $2f(x) = 2f(y)$ olur, yani $x = y$ bulunur. Değer tek ise $x, y \in B$ ve $2g(x) + 1 = 2g(y) + 1$ olur, yani $x = y$ bulunur. Demek ki $h$ bire birdir.
+İki durum çakışmadığı için $A \cup B$ kümesinin her elemanı tek bir değer alır. $h(x) = h(y)$ olsun. Değer çift ise $x, y \in A$ ve $2f(x) = 2f(y)$ olur, yani $x = y$ bulunur. Değer tek ise $x, y \in B$ ve $2g(x) + 1 = 2g(y) + 1$ olur, yani $x = y$ bulunur. Demek ki $h$ birebirdir.
 :::
 
 İspat, iki otel için kış planıdır. Tümevarımla, sonlu sayıda sayılabilir kümenin birleşimi sayılabilirdir.
@@ -60,15 +60,15 @@ $L$, doğal sayılardan oluşan, uzunluğu $k \geq 0$ olan her türlü sonlu $(a
 ::: proof
 $p_1 = 2$, $p_2 = 3$, $p_3 = 5, \dots$ asal sayıları artan sırayla yazın. $(a_1, \dots, a_k)$ listesini
 $$ c(a_1, \dots, a_k) = p_1^{a_1 + 1} \, p_2^{a_2 + 1} \cdots p_k^{a_k + 1} , $$
-sayısına, boş listeyi de $c() = 1$ sayısına gönderin. İki listenin aynı $N$ değerini aldığını varsayalım. Aritmetiğin temel teoremi (@thm:fundamental-theorem-arithmetic) gereğince $N$ sayısının asal çarpanlara tek bir ayrılışı vardır. Her $a_i + 1$ üssü en az 1 olduğu için listenin uzunluğu, $N$ sayısını bölen asalların sayısıdır ve bu asallar $p_1, \dots, p_k$ olur. $a_i$ bileşeni, $p_i$ asalının üssünden bir eksiktir. Demek ki iki liste eşittir ve $c$ bire birdir. Dolayısıyla $L$ sayılabilirdir ve uzunluğu 1 olan $(n)$ listeleri zaten $\mathbb{N}$ kümesinin bir kopyasını oluşturduğu için $L$ sonsuzdur.
+sayısına, boş listeyi de $c() = 1$ sayısına gönderin. İki listenin aynı $N$ değerini aldığını varsayalım. Aritmetiğin temel teoremi (@thm:fundamental-theorem-arithmetic) gereğince $N$ sayısının asal çarpanlara tek bir ayrılışı vardır. Her $a_i + 1$ üssü en az 1 olduğu için listenin uzunluğu, $N$ sayısını bölen asalların sayısıdır ve bu asallar $p_1, \dots, p_k$ olur. $a_i$ bileşeni, $p_i$ asalının üssünden bir eksiktir. Demek ki iki liste eşittir ve $c$ birebirdir. Dolayısıyla $L$ sayılabilirdir ve uzunluğu 1 olan $(n)$ listeleri zaten $\mathbb{N}$ kümesinin bir kopyasını oluşturduğu için $L$ sonsuzdur.
 :::
 
-Örneğin $c(2, 0, 1) = 2^3 \cdot 3^1 \cdot 5^2 = 600$ olur ve $90 = 2 \cdot 3^2 \cdot 5$ sayısı $c(0, 1, 0)$ değeridir. $10 = 2 \cdot 5$ sayısını 3 bölmediği için bu sayı $c$ fonksiyonunun bir değeri değildir ve buna izin vardır: $c$ bire birdir, örten değildir. Üsler $a_i$ değil $a_i + 1$ alınır, çünkü böylece sıfır olan bir bileşen de asalını çarpanlara ayrılışta bırakır ve $(1)$ ile $(1, 0)$ listeleri farklı sayılar, yani $4$ ve $12$ alır.
+Örneğin $c(2, 0, 1) = 2^3 \cdot 3^1 \cdot 5^2 = 600$ olur ve $90 = 2 \cdot 3^2 \cdot 5$ sayısı $c(0, 1, 0)$ değeridir. $10 = 2 \cdot 5$ sayısını 3 bölmediği için bu sayı $c$ fonksiyonunun bir değeri değildir ve buna izin vardır: $c$ birebirdir, örten değildir. Üsler $a_i$ değil $a_i + 1$ alınır, çünkü böylece sıfır olan bir bileşen de asalını çarpanlara ayrılışta bırakır ve $(1)$ ile $(1, 0)$ listeleri farklı sayılar, yani $4$ ve $12$ alır.
 
 Önermenin birçok sonucu vardır. Her sonlu metin, harflerden oluşan sonlu bir listedir ve herhangi bir sonlu alfabenin harfleri numaralandırılabilir. Demek ki herhangi bir sonlu alfabede yazılmış bütün sonlu metinlerin kümesi sayılabilirdir. Buna, herhangi birinin şimdiye dek yazabileceği bütün kitaplar, bütün ispatlar ve bütün bilgisayar programları dâhildir.
 
 ::: example ex:card-polynomials (Tam sayı katsayılı polinomlar)
-Katsayıları tam sayı olan $c_0 + c_1 x + \dots + c_k x^k$ polinomu, katsayılarının $(c_0, \dots, c_k)$ listesiyle verilir. @ex:card-integers içindeki $z \colon \mathbb{N} \to \mathbb{Z}$ bire bir örten fonksiyonuyla bu listeler doğal sayı listelerine karşılık gelir. Demek ki tam sayı katsayılı polinomların $\mathbb{Z}[x]$ kümesi sayılabilirdir. @exr:card-algebraic-countable, bu polinomların kökü olan sayıların sayılabilir bir küme oluşturduğunu göstermek için bunu kullanır.
+Katsayıları tam sayı olan $c_0 + c_1 x + \dots + c_k x^k$ polinomu, katsayılarının $(c_0, \dots, c_k)$ listesiyle verilir. @ex:card-integers içindeki $z \colon \mathbb{N} \to \mathbb{Z}$ birebir örten fonksiyonuyla bu listeler doğal sayı listelerine karşılık gelir. Demek ki tam sayı katsayılı polinomların $\mathbb{Z}[x]$ kümesi sayılabilirdir. @exr:card-algebraic-countable, bu polinomların kökü olan sayıların sayılabilir bir küme oluşturduğunu göstermek için bunu kullanır.
 :::
 
 ::: pitfall pit:card-infinite-product

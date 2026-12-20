@@ -16,13 +16,13 @@ reviewed_by: ""
 
 ::: answer chk:kernel-and-image
 1. $(x - y, y - z) = \mathbf{0}$ eşitliği ancak ve ancak $x = y = z$ olduğunda sağlanır, bu yüzden çekirdek $(1, 1, 1)$ noktasından geçen doğrudur. Görüntü $T(1, 0, 0) = (1, 0)$ ve $T(0, 0, -1) = (0, 1)$ vektörlerini içerir, yani $\mathbb{R}^2$'dir.
-2. Bire bir değildir: $x(x - 1)$ vektörü $(0, 0)$'a gider. Örtendir: $c$ sabiti $(c, c)$'ye, $x$ ise $(0, 1)$'e gider ve bu vektörler $\mathbb{R}^2$'yi gerer.
+2. Birebir değildir: $x(x - 1)$ vektörü $(0, 0)$'a gider. Örtendir: $c$ sabiti $(c, c)$'ye, $x$ ise $(0, 1)$'e gider ve bu vektörler $\mathbb{R}^2$'yi gerer.
 3. Bir çözüm $2$ sabitidir. 0'daki değerlendirmenin çekirdeği $bx + cx^2$ polinomlarının kümesidir. Yani çözümler, bütün $b$, $c$ sayıları için $2 + bx + cx^2$'dir.
 :::
 
 ::: answer chk:rank-nullity
 1. Görüntü $\mathbb{R}^3$'tür, bu yüzden çekirdeğin boyutu $5 - 3 = 2$'dir.
-2. Hayır. $\dim \mathcal{P}_4 = 5 > 4 = \dim \mathbb{R}^{2 \times 2}$ olduğundan @cor:dimension-bounds gereği dönüşüm bire bir değildir.
+2. Hayır. $\dim \mathcal{P}_4 = 5 > 4 = \dim \mathbb{R}^{2 \times 2}$ olduğundan @cor:dimension-bounds gereği dönüşüm birebir değildir.
 3. $c$ sabiti $c$'ye gider, bu yüzden dönüşüm örtendir ve rank 1'dir. Sıfırlık $4 - 1 = 3$'tür.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:isomorphisms
 1. $\mathbb{R}^6$, $\mathcal{P}_5$ ve $\mathbb{R}^{2 \times 3}$ uzaylarının boyutu 6'dır, bu yüzden birbirleriyle izomorftur. $\mathcal{P}_6$'nın boyutu 7, $\mathbb{R}^{3 \times 3}$'ün boyutu 9'dur, bu yüzden bu ikisinin her biri diğerlerinin hiçbiriyle izomorf değildir.
-2. Dönüşümün matrisi $\begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$'dir, bu yüzden doğrusaldır. $x + y = 0$ ve $x - y = 0$ ise $x = y = 0$ olur, yani bire birdir ve @cor:injective-iff-surjective gereği bir izomorfizmadır. Tersi $(u, v) \mapsto \bigl(\tfrac12(u + v),\ \tfrac12(u - v)\bigr)$'dir.
+2. Dönüşümün matrisi $\begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}$'dir, bu yüzden doğrusaldır. $x + y = 0$ ve $x - y = 0$ ise $x = y = 0$ olur, yani birebirdir ve @cor:injective-iff-surjective gereği bir izomorfizmadır. Tersi $(u, v) \mapsto \bigl(\tfrac12(u + v),\ \tfrac12(u - v)\bigr)$'dir.
 3. Hayır. İkinci sütun birincinin iki katıdır, yani sütunlar bağımlıdır, 3. önerme sağlanmaz ve dolayısıyla 4. önerme de sağlanmaz.
 :::
 
@@ -101,14 +101,14 @@ reviewed_by: ""
 
 ::: solution exr:sequence-shifts
 1. $LR(a_1, a_2, \dots) = L(0, a_1, a_2, \dots) = (a_1, a_2, \dots)$. Ama $RL(a_1, a_2, \dots) = (0, a_2, a_3, \dots)$ olur ve bu, $a_1 \neq 0$ iken diziden farklıdır.
-2. $\ker L$, $(c, 0, 0, \dots)$ dizilerinin kümesidir ve $L$ örtendir. $\ker R = \{\mathbf{0}\}$'dır ve $\operatorname{im} R$, $a_1 = 0$ olan dizilerin kümesidir. $R$ bire bir olduğundan $\ker RL = \ker L$ ve $\operatorname{im} RL = \operatorname{im} R$.
+2. $\ker L$, $(c, 0, 0, \dots)$ dizilerinin kümesidir ve $L$ örtendir. $\ker R = \{\mathbf{0}\}$'dır ve $\operatorname{im} R$, $a_1 = 0$ olan dizilerin kümesidir. $R$ birebir olduğundan $\ker RL = \ker L$ ve $\operatorname{im} RL = \operatorname{im} R$.
 3. Bir tabanda $S$ ve $T$ kare matris olur ve @thm:composition-matrix gereği $[S][T] = I$'dır. @thm:one-sided-inverse gereği $[T][S] = I$ de olur, yani $TS = I$.
 :::
 
 ::: solution exr:isomorphism-basis
-1. $\sum c_i\,T\mathbf{v}_i = \mathbf{0}$ ise $T(\sum c_i\mathbf{v}_i) = \mathbf{0}$ olur ve $T$ bire bir olduğundan $\sum c_i\mathbf{v}_i = \mathbf{0}$'dır. Bağımsızlık her $i$ için $c_i = 0$ verir.
+1. $\sum c_i\,T\mathbf{v}_i = \mathbf{0}$ ise $T(\sum c_i\mathbf{v}_i) = \mathbf{0}$ olur ve $T$ birebir olduğundan $\sum c_i\mathbf{v}_i = \mathbf{0}$'dır. Bağımsızlık her $i$ için $c_i = 0$ verir.
 2. $W$ içindeki her $\mathbf{w}$, bir $\mathbf{v}$ için $T\mathbf{v}$'dir ve $\mathbf{v} = \sum c_i\mathbf{v}_i$'dir. Yani $\mathbf{w} = \sum c_i\,T\mathbf{v}_i$.
-3. $T(U)$, $T$'nin $U$'ya kısıtlamasının görüntüsüdür; bu kısıtlama $U$'dan $W$'ye bir doğrusal dönüşümdür, bu yüzden @prop:kernel-image-subspaces gereği bir alt uzaydır. Kısıtlama bire birdir, bu yüzden @thm:rank-nullity-maps gereği $\dim T(U) = \dim U - 0$.
+3. $T(U)$, $T$'nin $U$'ya kısıtlamasının görüntüsüdür; bu kısıtlama $U$'dan $W$'ye bir doğrusal dönüşümdür, bu yüzden @prop:kernel-image-subspaces gereği bir alt uzaydır. Kısıtlama birebirdir, bu yüzden @thm:rank-nullity-maps gereği $\dim T(U) = \dim U - 0$.
 :::
 
 ::: solution exr:affine-moves

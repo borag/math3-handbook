@@ -57,7 +57,7 @@ reviewed_by: ""
 ::: solution exr:mcon-components-practice
 1. Dört açık çeyrek düzlem. Her $Q$ çeyrek düzlemi bağlantılıdır, çünkü kendi iki noktası arasındaki doğru parçasını içerir. Her $Q$ açıktır, diğer üçünün birleşimi de açıktır, bu yüzden $Q$ küme içinde hem açık hem kapalıdır. $Q$ ile kesişen bağlantılı bir küme $Q$ içinde yer alır. Bu yüzden bileşenler çeyrek düzlemlerdir ve açıktır.
 2. $\{ k \} \times \mathbb{R}$ doğruları. Her biri bağlantılıdır ve her biri kümenin $(k - \tfrac12, k + \tfrac12) \times \mathbb{R}$ açık şeridiyle kesişimidir, bu yüzden küme içinde hem açık hem kapalıdır. Bileşenler doğrulardır ve açıktır.
-3. Tek noktalar, çünkü küme sayılabilirdir (@exr:mcon-countable) ya da içindeki bağlantılı her alt küme bir aralıktır. $1/n$ noktaları izoledir, bu yüzden bileşenleri açıktır. $\{ 0 \}$ bileşeni açık değildir.
+3. Tek noktalar, çünkü küme sayılabilirdir (@exr:mcon-countable) ya da içindeki bağlantılı her alt küme bir aralıktır. $1/n$ noktaları yalıtılmıştır, bu yüzden bileşenleri açıktır. $\{ 0 \}$ bileşeni açık değildir.
 4. Küme $\mathbb{R}$ içinde açıktır, bu yüzden @ex:mcon-open-line örneği gereğince bileşenleri açık aralıklardır. $x > 0$ için koşul, bir $k \ge 0$ için $1/x \in (2k\pi, (2k+1)\pi)$ demektir. Bu, $(1/\pi, \infty)$ aralığını ve $k \ge 1$ için $\big( 1/((2k+1)\pi), 1/(2k\pi) \big)$ aralıklarını verir. $x < 0$ için $j \ge 1$ olmak üzere $\big( -1/((2j-1)\pi), -1/(2j\pi) \big)$ aralıklarını verir.
 :::
 
@@ -125,16 +125,16 @@ example {X : Type*} [TopologicalSpace X] {s : Set X} (h : IsPathConnected s) :
 :::
 
 ::: solution exr:mcon-injections
-1. $f \colon S \to \mathbb{R}$ sürekli bir bire bir dönüşüm olsun. Çember kompakttır, bu yüzden @thm:mcont-compact-bijection gereğince $f$, $f(S)$ üzerine bir homeomorfizmadır. $f(S)$ kümesi kompakt ve bağlantılıdır, bu yüzden bir $[m, M]$ aralığıdır ve $f$ bire bir olduğundan $m < M$'dir. Bu, @ex:mcon-intervals-circle ile çelişir.
-2. $\mathbb{R}^2$'den $\mathbb{R}$'ye sürekli bir bire bir dönüşümun çembere kısıtlaması da sürekli bir bire bir dönüşüm olurdu.
-3. $x(t)$ ve $y(t)$ noktaları $I$ içindedir ve $p < q$, $r < s$ olduğundan her $t \in [0, 1]$ için $x(t) < y(t)$'dir. $h(t) = f(y(t)) - f(x(t))$ fonksiyonu süreklidir ve $h(0) = f(q) - f(p) < 0$, $h(1) = f(s) - f(r) > 0$'dır. @cor:mcon-ivt gereğince $h(t) = 0$ olan bir $t$ vardır, yani $f$ iki farklı $x(t)$ ve $y(t)$ noktasında aynı değeri alır. Bu, $f$'nin bire bir olmasıyla çelişir.
+1. $f \colon S \to \mathbb{R}$ sürekli bir birebir dönüşüm olsun. Çember kompakttır, bu yüzden @thm:mcont-compact-bijection gereğince $f$, $f(S)$ üzerine bir homeomorfizmadır. $f(S)$ kümesi kompakt ve bağlantılıdır, bu yüzden bir $[m, M]$ aralığıdır ve $f$ birebir olduğundan $m < M$'dir. Bu, @ex:mcon-intervals-circle ile çelişir.
+2. $\mathbb{R}^2$'den $\mathbb{R}$'ye sürekli bir birebir dönüşümun çembere kısıtlaması da sürekli bir birebir dönüşüm olurdu.
+3. $x(t)$ ve $y(t)$ noktaları $I$ içindedir ve $p < q$, $r < s$ olduğundan her $t \in [0, 1]$ için $x(t) < y(t)$'dir. $h(t) = f(y(t)) - f(x(t))$ fonksiyonu süreklidir ve $h(0) = f(q) - f(p) < 0$, $h(1) = f(s) - f(r) > 0$'dır. @cor:mcon-ivt gereğince $h(t) = 0$ olan bir $t$ vardır, yani $f$ iki farklı $x(t)$ ve $y(t)$ noktasında aynı değeri alır. Bu, $f$'nin birebir olmasıyla çelişir.
 :::
 
 ::: solution exr:mcon-letters
-1. Bu harflerin her biri, kendini kesmeyen tek bir kalem çizgisiyle çizilir. Bu yüzden her biri, @exr:mcont-pasting alıştırmasındaki gibi art arda eklenmiş doğru parçalarından ve yaylardan oluşan, $[0, 1]$'in sürekli bir bire bir dönüşüm altındaki görüntüsüdür. @thm:mcont-compact-bijection gereğince $[0, 1]$ ile homeomorftur.
-2. E, F, T ve Y'nin her biri, yalnızca ortak bir uçta, yani orta çizginin ya da kolların buluştuğu noktada kesişen üç yayın birleşimidir. E'de yaylar orta çizgi, dik çizginin üst yarısıyla üst çizgi ve alt yarısıyla alt çizgidir. Bir harfin her yayını diğerinin bir yayı üzerine, ortak ucu koruyan bir homeomorfizmayla gönderin. Yapıştırılmış dönüşüm, kompakt kümeler arasında sürekli bir bire bir örten dönüşümdür, bu yüzden bir homeomorfizmadır. T'nin ortak ucunu çıkarmak üç bileşen bırakır ve $[0, 1]$'in hiçbir noktası bunu yapmaz, bu yüzden T, madde 1'deki harflerle homeomorf değildir.
+1. Bu harflerin her biri, kendini kesmeyen tek bir kalem çizgisiyle çizilir. Bu yüzden her biri, @exr:mcont-pasting alıştırmasındaki gibi art arda eklenmiş doğru parçalarından ve yaylardan oluşan, $[0, 1]$'in sürekli bir birebir dönüşüm altındaki görüntüsüdür. @thm:mcont-compact-bijection gereğince $[0, 1]$ ile homeomorftur.
+2. E, F, T ve Y'nin her biri, yalnızca ortak bir uçta, yani orta çizginin ya da kolların buluştuğu noktada kesişen üç yayın birleşimidir. E'de yaylar orta çizgi, dik çizginin üst yarısıyla üst çizgi ve alt yarısıyla alt çizgidir. Bir harfin her yayını diğerinin bir yayı üzerine, ortak ucu koruyan bir homeomorfizmayla gönderin. Yapıştırılmış dönüşüm, kompakt kümeler arasında sürekli bir birebir örten dönüşümdür, bu yüzden bir homeomorfizmadır. T'nin ortak ucunu çıkarmak üç bileşen bırakır ve $[0, 1]$'in hiçbir noktası bunu yapmaz, bu yüzden T, madde 1'deki harflerle homeomorf değildir.
 3. İki harf de yalnızca ortak bir uçta kesişen dört yayın birleşimidir ve madde 2'deki akıl yürütme uygulanır.
-4. D ve O ikisi de kendini kesmeyen kapalı eğrilerdir, bu yüzden her biri çemberin sürekli bir bire bir dönüşüm altındaki görüntüsüdür ve ikisi de çemberle homeomorftur. H harfinin, çıkarılınca üç bileşen bırakan iki noktası vardır. Madde 2'deki harflerin böyle bir noktası bir tanedir, madde 1, 3 ve 4'tekilerin hiç yoktur; bu yüzden @prop:mcon-cut-points bunların her birini dışarıda bırakır.
+4. D ve O ikisi de kendini kesmeyen kapalı eğrilerdir, bu yüzden her biri çemberin sürekli bir birebir dönüşüm altındaki görüntüsüdür ve ikisi de çemberle homeomorftur. H harfinin, çıkarılınca üç bileşen bırakan iki noktası vardır. Madde 2'deki harflerin böyle bir noktası bir tanedir, madde 1, 3 ve 4'tekilerin hiç yoktur; bu yüzden @prop:mcon-cut-points bunların her birini dışarıda bırakır.
 :::
 
 ::: solution exr:mcon-countable-complement

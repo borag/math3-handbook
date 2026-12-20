@@ -54,7 +54,7 @@ Demek ki U biçiminde, ya da $a < 0$ iken ters U biçiminde bir artık grafiği 
 ::: proposition prop:fit-log-residual (Logaritmik artık bir çarpandır)
 Bir model $\log y \approx \ell(x)$ versin ve bir noktanın artığı $\rho = \log y_i - \ell(x_i)$ olsun. O zaman şu eşitlik vardır:
 $$ y_i = 10^{\rho} \cdot 10^{\ell(x_i)}. $$
-Yani ölçülen değer, modelin değerinin $10^{\rho}$ katıdır. $0.01$ artık, modelin yaklaşık yüzde $2.3$ üstünde bir değer demektir. $-0.01$ artık ise yaklaşık yüzde $2.3$ altında demektir.
+Yani ölçülen değer, modelin değerinin $10^{\rho}$ katıdır. $0.01$ artık, modelin yaklaşık $\%2.3$ üstünde bir değer demektir. $-0.01$ artık ise yaklaşık $\%2.3$ altında demektir.
 :::
 
 ::: proof
@@ -67,14 +67,14 @@ Yani yarı logaritmik ya da log-log çizimde eşit artıklar, eşit miktarları 
 
 Bir modeli verilerin aralığı içinde kullanmaya interpolasyon denir. Aralığın dışında kullanmak ise ekstrapolasyondur ve risklidir. Veriler, kendi aralıklarının dışında ne olduğu hakkında hiçbir şey söylemez.
 
-@ex:fit-census örneğindeki $P = 3.929 \cdot 1.346^n$ üstel modeli 1790 ile 1860 arasındaki nüfus sayımlarına yüzde 2 içinde uyar. Sonraki yıllar için şu değerleri verir:
+@ex:fit-census örneğindeki $P = 3.929 \cdot 1.346^n$ üstel modeli 1790 ile 1860 arasındaki nüfus sayımlarına $\%2$ içinde uyar. Sonraki yıllar için şu değerleri verir:
 
 | Yıl | 1870 | 1900 | 1950 | 2000 |
 |---|---|---|---|---|
 | Model, milyon olarak | 42.3 | 103.2 | 456 | 2015 |
 | Nüfus sayımı, milyon olarak | 38.6 | 76.2 | 151.3 | 281.4 |
 
-@fig:fit-extrapolate içindeki resim, modelin ve nüfus sayımlarının nasıl ayrıldığını gösteriyor. 1861 ile 1865 arasındaki İç Savaş büyümeyi yavaşlattı ve sonra doğum oranı düştü. On yılda yüzde 35'lik büyüme sürmedi.
+@fig:fit-extrapolate içindeki resim, modelin ve nüfus sayımlarının nasıl ayrıldığını gösteriyor. 1861 ile 1865 arasındaki İç Savaş büyümeyi yavaşlattı ve sonra doğum oranı düştü. On yılda $\%35$'lik büyüme sürmedi.
 
 ::: figure fig:fit-extrapolate {fig=s24-fit-extrapolate width=0.85}
 1790 ile 1860 arasındaki nüfus sayımlarına (dolu noktalar) uydurulan üstel model ve 1870 ile 1950 arasındaki nüfus sayımları (içi boş noktalar). Verilerin aralığının dışında model, sayımlardan koparak uzaklaşır.

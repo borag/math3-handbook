@@ -26,7 +26,7 @@ Sol: $\mathbb{Z}/3 \times \mathbb{Z}/4$ grubu bir ızgara olarak. Düz ok $(1, 0
 
 İki çarpan, çarpımın içinde şu alt gruplar olarak yer alır:
 $$ G \times \{e\} = \{(g, e) : g \in G\} \quad\text{ve}\quad \{e\} \times H = \{(e, h) : h \in H\} . $$
-$g \mapsto (g, e)$ ve $h \mapsto (e, h)$ dönüşümleri bire bir homomorfizmalardır, bu yüzden bu alt gruplar $G$ ve $H$'nin kopyalarıdır. $(g, h) \mapsto g$ ve $(g, h) \mapsto h$ izdüşümleri örten homomorfizmalardır. İkinci izdüşümün çekirdeği $G \times \{e\}$'dir, dolayısıyla $G \times \{e\}$ normaldir ve birinci izomorfizma teoremi (@thm:hom-first-isomorphism) $(G \times H)/(G \times \{e\}) \cong H$ sonucunu verir. Aynı biçimde $\{e\} \times H$ normaldir ve bölümü $G$'dir. $G \times \{e\}$'nin her elemanı $\{e\} \times H$'nin her elemanıyla değişir, çünkü $(g, e)(e, h) = (g, h) = (e, h)(g, e)$.
+$g \mapsto (g, e)$ ve $h \mapsto (e, h)$ dönüşümleri birebir homomorfizmalardır, bu yüzden bu alt gruplar $G$ ve $H$'nin kopyalarıdır. $(g, h) \mapsto g$ ve $(g, h) \mapsto h$ izdüşümleri örten homomorfizmalardır. İkinci izdüşümün çekirdeği $G \times \{e\}$'dir, dolayısıyla $G \times \{e\}$ normaldir ve birinci izomorfizma teoremi (@thm:hom-first-isomorphism) $(G \times H)/(G \times \{e\}) \cong H$ sonucunu verir. Aynı biçimde $\{e\} \times H$ normaldir ve bölümü $G$'dir. $G \times \{e\}$'nin her elemanı $\{e\} \times H$'nin her elemanıyla değişir, çünkü $(g, e)(e, h) = (g, h) = (e, h)(g, e)$.
 
 ## Mertebeler
 
@@ -59,26 +59,26 @@ dönüşümü bir izomorfizmadır.
 ::: proof
 $d = \gcd(m, n)$ ve $l = \operatorname{lcm}(m, n) = mn/d$ olsun. $a$'nın mertebesi $m$'yi, $b$'nin mertebesi $n$'yi böldüğü için @prop:sdp-order-lcm gereğince her $(a, b)$ elemanının mertebesi $l$'yi böler. $d > 1$ ise $l < mn$ olur, bu yüzden hiçbir elemanın mertebesi $mn$ değildir ve grup devirli değildir.
 
-$d = 1$ olsun. $m$ ve $n$, $mn$'yi böldüğü için $f(k) = (k \bmod m, k \bmod n)$ dönüşümü $\mathbb{Z}/mn$ üzerinde iyi tanımlıdır. Mod alma toplamlara uyduğu için bir homomorfizmadır. Çekirdeği, hem $m$'ye hem $n$'ye bölünen $k$'lerin kümesidir. $\gcd(m, n) = 1$ olduğundan bunlar $mn$'ye bölünür. Yani çekirdek $\{0\}$'dır ve $f$ bire birdir. İki grubun da $mn$ elemanı vardır, bu yüzden $f$ bire bir örtendir. O zaman $\mathbb{Z}/m \times \mathbb{Z}/n$ devirlidir ve $f(1) = (1, 1)$ tarafından üretilir.
+$d = 1$ olsun. $m$ ve $n$, $mn$'yi böldüğü için $f(k) = (k \bmod m, k \bmod n)$ dönüşümü $\mathbb{Z}/mn$ üzerinde iyi tanımlıdır. Mod alma toplamlara uyduğu için bir homomorfizmadır. Çekirdeği, hem $m$'ye hem $n$'ye bölünen $k$'lerin kümesidir. $\gcd(m, n) = 1$ olduğundan bunlar $mn$'ye bölünür. Yani çekirdek $\{0\}$'dır ve $f$ birebirdir. İki grubun da $mn$ elemanı vardır, bu yüzden $f$ birebir örtendir. O zaman $\mathbb{Z}/m \times \mathbb{Z}/n$ devirlidir ve $f(1) = (1, 1)$ tarafından üretilir.
 :::
 
-$f$'nin örtenliği, Çin kalan teoreminin varlık kısmıdır: her $a$ ve $b$ için $k \equiv a \pmod m$ ve $k \equiv b \pmod n$ olan bir $k$ vardır. Yukarıdaki ispat bunu bire birlikten sayarak elde eder. Tümevarımla şu sonuç çıkar: $n_1, \dots, n_k$ ikişer ikişer aralarında asal ise
+$f$'nin örtenliği, Çin kalan teoreminin varlık kısmıdır: her $a$ ve $b$ için $k \equiv a \pmod m$ ve $k \equiv b \pmod n$ olan bir $k$ vardır. Yukarıdaki ispat bunu birebirlikten sayarak elde eder. Tümevarımla şu sonuç çıkar: $n_1, \dots, n_k$ ikişer ikişer aralarında asal ise
 $$ \mathbb{Z}/n_1 n_2 \cdots n_k \cong \mathbb{Z}/n_1 \times \mathbb{Z}/n_2 \times \dots \times \mathbb{Z}/n_k . $$
 Örneğin $60 = 2^2 \cdot 3 \cdot 5$ olduğundan $\mathbb{Z}/60 \cong \mathbb{Z}/4 \times \mathbb{Z}/3 \times \mathbb{Z}/5$ olur. Bölüm 8, her sonlu değişmeli grubun devirli grupların direkt çarpımı olduğunu ispatlar. Bu teorem, çarpanların mertebesi asal kuvvet olacak biçimde seçilebileceğini gösterir.
 
-## Birimler
+## Tersinir elemanlar
 
-Aynı dönüşüm çarpımlara da uyar ve bu, @def:grp-units-mod-n içindeki $U(mn)$ birimler grubunu ayırır.
+Aynı dönüşüm çarpımlara da uyar ve bu, @def:grp-units-mod-n içindeki $U(mn)$ tersinir elemanlar grubunu ayırır.
 
-::: corollary cor:sdp-units-crt (Bir çarpımın birimleri)
+::: corollary cor:sdp-units-crt (Bir çarpımın tersinir elemanları)
 $m, n \geq 2$ ve $\gcd(m, n) = 1$ olsun. O zaman $k \mapsto (k \bmod m, k \bmod n)$ ile $U(mn) \cong U(m) \times U(n)$ olur. Özel olarak $\varphi(mn) = \varphi(m) \varphi(n)$ olur.
 :::
 
 ::: proof
-@thm:sdp-crt içindeki $f$ dönüşümü $\mathbb{Z}/mn$ kümesinden $\mathbb{Z}/m \times \mathbb{Z}/n$ kümesine bire bir örten bir dönüşümdür ve $f(kl) = f(k) f(l)$ olur; çarpım her bileşende ayrı alınır. Bir $k$ tam sayısı ancak ve ancak hem $m$ hem $n$ ile aralarında asal ise $mn$ ile aralarında asaldır. Dolayısıyla $f$, $U(mn)$ grubunu $U(m) \times U(n)$ grubunun üzerine taşır ve bir grup izomorfizmasıdır. Elemanları saymak Euler fonksiyonu (@def:euler-phi) için formülü verir.
+@thm:sdp-crt içindeki $f$ dönüşümü $\mathbb{Z}/mn$ kümesinden $\mathbb{Z}/m \times \mathbb{Z}/n$ kümesine birebir örten bir dönüşümdür ve $f(kl) = f(k) f(l)$ olur; çarpım her bileşende ayrı alınır. Bir $k$ tam sayısı ancak ve ancak hem $m$ hem $n$ ile aralarında asal ise $mn$ ile aralarında asaldır. Dolayısıyla $f$, $U(mn)$ grubunu $U(m) \times U(n)$ grubunun üzerine taşır ve bir grup izomorfizmasıdır. Elemanları saymak Euler fonksiyonu (@def:euler-phi) için formülü verir.
 :::
 
-::: example ex:sdp-units (Birimler grupları)
+::: example ex:sdp-units (Tersinir elemanlar grupları)
 1. $U(15) \cong U(3) \times U(5)$. Burada $U(3) = \{1, 2\} \cong \mathbb{Z}/2$ ve $U(5)$, 2 tarafından üretilen mertebesi 4 olan devirli bir gruptur. Yani $U(15) \cong \mathbb{Z}/2 \times \mathbb{Z}/4$. Mertebesi 8'dir ve devirli değildir. Gerçekten de $U(15)$'in her elemanı $x^4 = 1$ sağlar: örneğin 15 modülünde $2^4 = 16 = 1$ ve $7^4 = 2401 = 1$.
 2. $U(21) \cong U(3) \times U(7) \cong \mathbb{Z}/2 \times \mathbb{Z}/6$. $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ olduğundan bu grup aynı zamanda $\mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/3$ olur.
 3. $U(8) = \{1, 3, 5, 7\}$, Bölüm 1'in bulduğu gibi $V_4 \cong \mathbb{Z}/2 \times \mathbb{Z}/2$ olur. 8 bir asal kuvvet olduğu için sonuç uygulanamaz.

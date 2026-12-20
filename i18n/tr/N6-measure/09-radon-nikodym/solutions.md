@@ -133,7 +133,7 @@ $C_0$ üzerinde $\mu$ ve $\nu$'nün kısıtlamaları σ-sonludur, dolayısıyla 
 ::: solution exr:radn-compute
 $F(x) = x^2$ için $(s, s + w]$ üzerindeki oran $\frac{(s + w)^2 - s^2}{w} = 2s + w$'dir. $0.3$ noktasında oranlar $n = 4$, $8$, $16$ ve $24$ için $0.5625$, $0.5977$, $0.599991$ ve $0.59999996$ idi. Bunlar $2 \cdot 0.3 = 0.6$ değerine yakınsar. $0.5$ noktası aralığının sağ ucudur, bu yüzden oran $1 - 2^{-n}$'dir: $0.9375$, $0.99609$, $0.999985$ ve $0.99999994$. Bunlar, $0.5$ noktasındaki yoğunluk olan $1$'e yakınsar.
 
-Cantor ölçüsü için $0.5$ noktasında her oran $0$ idi: $0.5$'i içeren $n \ge 3$ düzeyindeki aralıklar, $c$'nin sabit olduğu $(\frac13, \frac23)$ içinde kalır. $C$ içinde yer alan $\frac14$ noktasında oranlar $1.333$, $5.333$, $21.33$ ve $341.3$ idi. Sınırlı bir çarpana kadar $2^{n (1 - \log 2 / \log 3)}$ gibi büyürler, çünkü $h$, $9$ kat küçülünce $c(\frac14) - c(\frac14 - h)$ farkı $4$ kat küçülür. Yani türev orada $\infty$'dur; $\mu_c \perp m$ de bunu düşündürür.
+Cantor ölçüsü için $0.5$ noktasında her oran $0$ idi: $0.5$'i içeren $n \ge 3$ düzeyindeki aralıklar, $c$'nin sabit olduğu $(\frac13, \frac23)$ içinde kalır. $C$ içinde yer alan $\frac14$ noktasında oranlar $1.333$, $5.333$, $21.33$ ve $341.3$ idi. Sınırlı bir çarpan farkıyla $2^{n (1 - \log 2 / \log 3)}$ gibi büyürler, çünkü $h$, $9$ kat küçülünce $c(\frac14) - c(\frac14 - h)$ farkı $4$ kat küçülür. Yani türev orada $\infty$'dur; $\mu_c \perp m$ de bunu düşündürür.
 :::
 
 ::: solution exr:radn-lean

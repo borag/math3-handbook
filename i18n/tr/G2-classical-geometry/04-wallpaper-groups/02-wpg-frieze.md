@@ -63,7 +63,7 @@ Bütün tam sayılar $k$ için $(k, 0)$ noktasından $(k + 1/2, 1)$ noktasına v
 :::
 
 ::: pitfall pit:wpg-frieze-isomorphic
-Yedi friz grubu, eşlenikliğe göre yedi gruptur, izomorfizmaya göre değil. Soyut gruplar olarak sekme ve adım ikisi de sonsuz devirlidir: adım, $\gamma^2 = \tau$ olan kayan yansıması $\gamma$ tarafından üretilir. Yan yürüyüş, dönen sekme ve dönen yan yürüyüşün hepsi sonsuz dihedral gruba izomorftur. Sınıflandırma, bir grubun düzlemde durabileceği biçimleri sayar, soyut grupları değil.
+Yedi friz grubu, eşleniklik farkıyla yedi gruptur, izomorfizma farkıyla değil. Soyut gruplar olarak sekme ve adım ikisi de sonsuz devirlidir: adım, $\gamma^2 = \tau$ olan kayan yansıması $\gamma$ tarafından üretilir. Yan yürüyüş, dönen sekme ve dönen yan yürüyüşün hepsi sonsuz dihedral gruba izomorftur. Sınıflandırma, bir grubun düzlemde durabileceği biçimleri sayar, soyut grupları değil.
 :::
 
 ::: check chk:wpg-frieze

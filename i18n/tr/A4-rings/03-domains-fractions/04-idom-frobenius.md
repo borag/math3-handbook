@@ -38,14 +38,14 @@ $R$, karakteristiği $p$ asalı olan değişmeli bir halka olsun. $\operatorname
 $R$, karakteristiği $p$ asalı olan değişmeli bir halka olsun.
 
 1. $\operatorname{Fr}$, $R$'den $R$'ye bir halka homomorfizmasıdır.
-2. $R$ bir tamlık bölgesi ise $\operatorname{Fr}$ bire birdir.
+2. $R$ bir tamlık bölgesi ise $\operatorname{Fr}$ birebirdir.
 3. $R$ sonlu bir cisim ise $\operatorname{Fr}$, $R$'den $R$'ye bir izomorfizmadır, yani $R$'nin bir [[automorphism|otomorfizmasıdır]].
 :::
 
 ::: proof
 1. Bu, @eq:idom-freshman ile $(ab)^p = a^p b^p$ ve $1^p = 1$ eşitliklerinin birleşimidir.
-2. $\operatorname{Fr}$'nin çekirdeği, $x^p = 0$ olan $x$ elemanlarının kümesidir. Bir tamlık bölgesinde $x^p = 0$ eşitliği, üs üzerinden tümevarımla $x = 0$ verir. Çekirdeği $0$ olan bir homomorfizma bire birdir.
-3. Bir cisim tamlık bölgesidir, bu yüzden 2. madde gereğince $\operatorname{Fr}$ bire birdir. Sonlu bir kümeden kendisine giden bire bir dönüşüm örtendir.
+2. $\operatorname{Fr}$'nin çekirdeği, $x^p = 0$ olan $x$ elemanlarının kümesidir. Bir tamlık bölgesinde $x^p = 0$ eşitliği, üs üzerinden tümevarımla $x = 0$ verir. Çekirdeği $0$ olan bir homomorfizma birebirdir.
+3. Bir cisim tamlık bölgesidir, bu yüzden 2. madde gereğince $\operatorname{Fr}$ birebirdir. Sonlu bir kümeden kendisine giden birebir dönüşüm örtendir.
 :::
 
 Tümevarımla, her $k \geq 1$ için $(a + b)^{p^k} = a^{p^k} + b^{p^k}$ olur: $x \mapsto x^{p^k}$ dönüşümü, $\operatorname{Fr}$'nin $\operatorname{Fr}^k$ kuvvetidir. Ayrıca $\operatorname{Fr}$ farklara saygı gösterdiği için $(a - b)^p = a^p - b^p$ olur. Karakteristik $0$ iken böyle bir kural yoktur: $\mathbb{Z}$ içinde $(1 + 1)^2 = 4 \neq 2$.

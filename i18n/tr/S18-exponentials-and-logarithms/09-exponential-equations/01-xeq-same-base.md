@@ -14,7 +14,7 @@ Bazı üstel denklemler yeni bir araç gerektirmez. $2^x = 32$ denkleminin çöz
 Bilinmeyeni bir üste bulunan denkleme **üstel denklem** denir. $2^x = 32$, $3 \cdot 2^x = 50$ ve $4^x - 6 \cdot 2^x + 8 = 0$ birer örnektir.
 :::
 
-$x^2 = 9$ denklemi üstel bir denklem değildir: orada bilinmeyen tabandır. Bu fark önemlidir. $x^2 = 9$ denkleminin iki çözümü vardır: $3$ ve $-3$. $2^x = 8$ denkleminin ise yalnızca bir çözümü vardır, çünkü $x \mapsto 2^x$ fonksiyonu bire birdir.
+$x^2 = 9$ denklemi üstel bir denklem değildir: orada bilinmeyen tabandır. Bu fark önemlidir. $x^2 = 9$ denkleminin iki çözümü vardır: $3$ ve $-3$. $2^x = 8$ denkleminin ise yalnızca bir çözümü vardır, çünkü $x \mapsto 2^x$ fonksiyonu birebirdir.
 
 ## Üsleri karşılaştırın
 
@@ -24,7 +24,7 @@ $$ b^s = b^t \quad \text{ancak ve ancak} \quad s = t. $$
 :::
 
 ::: proof
-$s = t$ ise $b^s = b^t$ olur. Tersine, $b > 1$ için $x \mapsto b^x$ fonksiyonu @thm:expf-shape gereğince bire birdir, bu yüzden $b^s = b^t$ eşitliğinden $s = t$ çıkar. $0 < b < 1$ için $\frac{1}{b} > 1$ ve $b^x = \left(\frac{1}{b}\right)^{-x}$ olur. Böylece $b^s = b^t$ eşitliğinden $\left(\frac{1}{b}\right)^{-s} = \left(\frac{1}{b}\right)^{-t}$, sonra $-s = -t$ ve dolayısıyla $s = t$ çıkar.
+$s = t$ ise $b^s = b^t$ olur. Tersine, $b > 1$ için $x \mapsto b^x$ fonksiyonu @thm:expf-shape gereğince birebirdir, bu yüzden $b^s = b^t$ eşitliğinden $s = t$ çıkar. $0 < b < 1$ için $\frac{1}{b} > 1$ ve $b^x = \left(\frac{1}{b}\right)^{-x}$ olur. Böylece $b^s = b^t$ eşitliğinden $\left(\frac{1}{b}\right)^{-s} = \left(\frac{1}{b}\right)^{-t}$, sonra $-s = -t$ ve dolayısıyla $s = t$ çıkar.
 :::
 
 1 tabanı boşuna dışarıda bırakılmadı: her $s$ ve $t$ için $1^s = 1^t$ olur. Yöntem şudur. İki yanı da $b \ne 1$ olan tek bir tabanın kuvveti olarak yazın, sonra üsleri eşitleyin. Her adım denk bir denklem verir, bu yüzden hiçbir çözümü kaybetmeyiz ve fazladan çözüm kazanmayız.

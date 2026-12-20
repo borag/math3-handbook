@@ -28,25 +28,25 @@ reviewed_by: ""
 
 ::: answer chk:lim-general
 1. Tepe nesnesi $T$ olan bir koni, $f \circ t_X = t_Y$ koşulunu sağlayan $t_X \colon T \to X$ ve $t_Y \colon T \to Y$ ikilisidir. Bu yüzden $t_X$ ile belirlenir. $(X, 1_X, f)$ üçlüsü bir konidir. Bir $(T, t_X, t_Y)$ konisi bu koni üzerinden $m$ ile ancak ve ancak $1_X \circ m = t_X$ ise çarpanlanır. Yani tek çarpanlama $m = t_X$'tir ve ikinci eşitlik $f \circ m = t_Y$ sağlanır.
-2. Uyumlu bir aile, $x_1 \in \mathbb{Z}/3$, $x_2 \in \mathbb{Z}/9$ ve $x_1 = x_2 \bmod 3$ olan bir $(x_1, x_2)$ ikilisidir. Aile $x_2$ ile belirlenir, bu yüzden limitin $9$ elemanı vardır ve $\mathbb{Z}/9$'a izdüşümü bire bir örtendir. $5$'in ailesi $(5 \bmod 3^n)_n = (2, 5, 5, 5, \dots)$'tir.
+2. Uyumlu bir aile, $x_1 \in \mathbb{Z}/3$, $x_2 \in \mathbb{Z}/9$ ve $x_1 = x_2 \bmod 3$ olan bir $(x_1, x_2)$ ikilisidir. Aile $x_2$ ile belirlenir, bu yüzden limitin $9$ elemanı vardır ve $\mathbb{Z}/9$'a izdüşümü birebir örtendir. $5$'in ailesi $(5 \bmod 3^n)_n = (2, 5, 5, 5, \dots)$'tir.
 3. Tepe nesnesi $T$ olan bir koni, her $g$ ve $\tau$ için $g \cdot t(\tau) = t(\tau)$ olan bir $t \colon T \to X$ fonksiyonudur. Yani $t$ değerlerini sabit noktaların $X^G$ kümesinde alır ve koni $X^G \to X$ içermesi üzerinden tek bir biçimde çarpanlanır. @prop:lim-set gereğince kolimit, $X$'in $x \sim g \cdot x$ ile üretilen bağıntıya göre bölüm kümesidir. Bu bağıntı zaten bir denklik bağıntısıdır. Sınıfları yörüngelerdir.
 :::
 
 ::: answer chk:lim-construction
 1. İlk çarpım $X \times Y$'dir, her nesne için bir çarpan vardır. İkincisinde her morfizma için bir çarpan vardır: $1_X$, $1_Y$, $f$ ve $g$. Yani çarpım $X \times Y \times Y \times Y$'dir. O zaman $s(x, y) = (x, y, y, y)$ ve $t(x, y) = (x, y, f(x), g(x))$. Bunlar $y = f(x) = g(x)$ olduğunda eşittir. Yani eşitleyici, $f(x) = g(x)$ olan $(x, f(x))$ ikililerinin kümesidir, $f$ ile $g$'nin eşitleyicisinin bir kopyasıdır.
 2. En büyük alt sınır, $(0, 1) \cap (2, 3) = \varnothing$ kümesinin içidir, yani boş kümedir. En küçük üst sınır, açık olan $(0, 1) \cup (2, 3)$ birleşimidir.
-3. Bir $\mathbb{Q} \to K$ homomorfizması bire birdir, bu yüzden $K$, $\mathbb{Q}$'nun bir kopyasını içerir ve $n \ne 0$ için $n \cdot 1 \ne 0$ olur. Yani $K$'nın karakteristiği $0$'dır. Tersine, $K$'nın karakteristiği $0$ ise $n \ne 0$ için her $n \cdot 1$ tersinirdir ve $m/n \mapsto (m \cdot 1)(n \cdot 1)^{-1}$ iyi tanımlı bir homomorfizmadır.
+3. Bir $\mathbb{Q} \to K$ homomorfizması birebirdir, bu yüzden $K$, $\mathbb{Q}$'nun bir kopyasını içerir ve $n \ne 0$ için $n \cdot 1 \ne 0$ olur. Yani $K$'nın karakteristiği $0$'dır. Tersine, $K$'nın karakteristiği $0$ ise $n \ne 0$ için her $n \cdot 1$ tersinirdir ve $m/n \mapsto (m \cdot 1)(n \cdot 1)^{-1}$ iyi tanımlı bir homomorfizmadır.
 :::
 
 ::: answer chk:lim-preservation
-1. Hayır. İçermeler $n \mapsto (n, 0)$ ve $n \mapsto (0, n)$'dir. $\mathbb{Z} \sqcup \mathbb{Z}$ ayrık birleşiminden $\mathbb{Z} \oplus \mathbb{Z}$'ye giden fonksiyon $(1, 1)$'i kaçırır ve iki sıfırı da $(0, 0)$'a gönderir. Kümelerin bir koçarpımı bu fonksiyonu bire bir örten yapardı.
-2. Tek noktalı bir uzaydan her dönüşüm süreklidir, bu yüzden $h \mapsto h(\ast)$, $\operatorname{Hom}(\{\ast\}, X)$'ten $X$ kümesine bire bir örten bir fonksiyondur. Sürekli bir $f \colon X \to Y$ için $f \circ h$ dönüşümü $f(h(\ast))$'e gider, bu yüzden bu bire bir örten fonksiyonlar bir doğal izomorfizma oluşturur.
+1. Hayır. İçermeler $n \mapsto (n, 0)$ ve $n \mapsto (0, n)$'dir. $\mathbb{Z} \sqcup \mathbb{Z}$ ayrık birleşiminden $\mathbb{Z} \oplus \mathbb{Z}$'ye giden fonksiyon $(1, 1)$'i kaçırır ve iki sıfırı da $(0, 0)$'a gönderir. Kümelerin bir koçarpımı bu fonksiyonu birebir örten yapardı.
+2. Tek noktalı bir uzaydan her dönüşüm süreklidir, bu yüzden $h \mapsto h(\ast)$, $\operatorname{Hom}(\{\ast\}, X)$'ten $X$ kümesine birebir örten bir fonksiyondur. Sürekli bir $f \colon X \to Y$ için $f \circ h$ dönüşümü $f(h(\ast))$'e gider, bu yüzden bu birebir örten fonksiyonlar bir doğal izomorfizma oluşturur.
 3. Çarpım $X \times Y$'dir, $2$ elemanı vardır ve $G$ birinci koordinatta etki eder. $1$ yörüngesi vardır. Koçarpım ayrık birleşimdir, $3$ elemanı ve $2$ yörüngesi vardır.
 :::
 
 ::: answer chk:lim-filtered
 1. İlk kısmi sıralı küme filtrelidir: en büyük elemanı $c$ vardır, bu da bir son nesnedir. İkincisi filtreli değildir, çünkü $a$ ile $b$'nin üst sınırı yoktur.
-2. $(n, x)$ ve $(n + 1, 2x)$ ikilileri, $n \to n + 1$ morfizması ve $n + 1$'in birimi ile ilişkilidir. $[(n, x)] \mapsto x / 2^n$ fonksiyonu iyi tanımlıdır, çünkü $2x / 2^{n+1} = x / 2^n$. Zincirin homomorfizmaları bire birdir, bu yüzden @prop:lim-filtered-set gereğince $n \le m$ olan $(n, x)$ ve $(m, y)$ aynı sınıfta ancak ve ancak $2^{m - n} x = y$ ise, yani $x / 2^n = y / 2^m$ ise bulunur. Böylece fonksiyon bire birdir. Örtendir, çünkü $a / 2^n$, $(n, a)$'nın görüntüsüdür.
+2. $(n, x)$ ve $(n + 1, 2x)$ ikilileri, $n \to n + 1$ morfizması ve $n + 1$'in birimi ile ilişkilidir. $[(n, x)] \mapsto x / 2^n$ fonksiyonu iyi tanımlıdır, çünkü $2x / 2^{n+1} = x / 2^n$. Zincirin homomorfizmaları birebirdir, bu yüzden @prop:lim-filtered-set gereğince $n \le m$ olan $(n, x)$ ve $(m, y)$ aynı sınıfta ancak ve ancak $2^{m - n} x = y$ ise, yani $x / 2^n = y / 2^m$ ise bulunur. Böylece fonksiyon birebirdir. Örtendir, çünkü $a / 2^n$, $(n, a)$'nın görüntüsüdür.
 3. $3 \in \mathbb{Z}/8$ elemanının sınıfı, $\mathbb{Z}[1/2] / \mathbb{Z}$ içinde $3/8$'dir. Mertebesi $8$'dir.
 :::
 
@@ -69,13 +69,13 @@ Her $\mathbb{Z} \to \mathbb{Z}$ homomorfizması, $a$ sayısı $1$'in görüntüs
 :::
 
 ::: solution exr:lim-sets-two-three
-Koçarpım $X \sqcup Y = (X \times \{1\}) \cup (Y \times \{2\})$ kümesidir ve $5$ elemanı vardır. Çarpım $X \times Y$'dir ve $6$ ikilisi vardır. $X \sqcup Y \to Z$ fonksiyonlarının sayısı $4^5 = 1024$, fonksiyon ikililerinin sayısı $4^2 \cdot 4^3 = 1024$'tür. İki sayı eşittir, çünkü koçarpımın evrensel özelliği $\operatorname{Hom}(X \sqcup Y, Z) \to \operatorname{Hom}(X, Z) \times \operatorname{Hom}(Y, Z)$, $h \mapsto (h \circ \iota_1, h \circ \iota_2)$ bire bir örten fonksiyonunu verir.
+Koçarpım $X \sqcup Y = (X \times \{1\}) \cup (Y \times \{2\})$ kümesidir ve $5$ elemanı vardır. Çarpım $X \times Y$'dir ve $6$ ikilisi vardır. $X \sqcup Y \to Z$ fonksiyonlarının sayısı $4^5 = 1024$, fonksiyon ikililerinin sayısı $4^2 \cdot 4^3 = 1024$'tür. İki sayı eşittir, çünkü koçarpımın evrensel özelliği $\operatorname{Hom}(X \sqcup Y, Z) \to \operatorname{Hom}(X, Z) \times \operatorname{Hom}(Y, Z)$, $h \mapsto (h \circ \iota_1, h \circ \iota_2)$ birebir örten fonksiyonunu verir.
 :::
 
 ::: solution exr:lim-mono-kernel-pair
 Kare değişmelidir, çünkü $f \circ 1_X = f \circ 1_X$. Kare, $f \circ a = f \circ b$ olan her $a, b \colon T \to X$ için $1_X \circ m = a$ ve $1_X \circ m = b$ olan tek bir $m \colon T \to X$ varsa bir geri çekme karesidir. Böyle bir $m$ ancak ve ancak $a = b$ ise vardır ve o zaman $m = a$'dır. Yani kare ancak ve ancak $f \circ a = f \circ b$ eşitliği $a = b$'yi gerektiriyorsa, yani $f$ bir monomorfizma ise bir geri çekme karesidir.
 
-$\mathsf{Set}$ içinde $f$'nin kendisi boyunca geri çekmesi $\{(x, x') : f(x) = f(x')\}$ kümesidir. Bu küme köşegeni içerir ve $f$ bire bir değilse $x \ne x'$ olan ikilileri de içerir.
+$\mathsf{Set}$ içinde $f$'nin kendisi boyunca geri çekmesi $\{(x, x') : f(x) = f(x')\}$ kümesidir. Bu küme köşegeni içerir ve $f$ birebir değilse $x \ne x'$ olan ikilileri de içerir.
 :::
 
 ::: solution exr:lim-cring-coproduct
@@ -91,7 +91,7 @@ Bütün asalların çarpımı, onların en büyük ortak böleni olan $1$'dir. K
 :::
 
 ::: solution exr:lim-grp-coproduct
-@ex:lim-coproducts örneğinde görüldüğü gibi $\mathbb{Z} \ast \mathbb{Z}$, $a = \iota_1(1)$ ve $b = \iota_2(1)$ üzerindeki serbest gruptur. Fonksiyon, $\mathbb{Z} \sqcup \mathbb{Z}$'nin iki sıfırını birim $e$'ye gönderir, bu yüzden bire bir değildir. Görüntüsü $a$ ve $b$'nin kuvvetlerinin kümesidir. İndirgenmiş kelime $a b$ bunların hiçbiri değildir, bu yüzden fonksiyon örten değildir. $\mathsf{Set}$ içindeki bir koçarpım bu fonksiyonu bire bir örten yapardı, bu yüzden $(U(\mathbb{Z} \ast \mathbb{Z}), U(\iota_1), U(\iota_2))$ bir koçarpım değildir.
+@ex:lim-coproducts örneğinde görüldüğü gibi $\mathbb{Z} \ast \mathbb{Z}$, $a = \iota_1(1)$ ve $b = \iota_2(1)$ üzerindeki serbest gruptur. Fonksiyon, $\mathbb{Z} \sqcup \mathbb{Z}$'nin iki sıfırını birim $e$'ye gönderir, bu yüzden birebir değildir. Görüntüsü $a$ ve $b$'nin kuvvetlerinin kümesidir. İndirgenmiş kelime $a b$ bunların hiçbiri değildir, bu yüzden fonksiyon örten değildir. $\mathsf{Set}$ içindeki bir koçarpım bu fonksiyonu birebir örten yapardı, bu yüzden $(U(\mathbb{Z} \ast \mathbb{Z}), U(\iota_1), U(\iota_2))$ bir koçarpım değildir.
 :::
 
 ::: solution exr:lim-wedge-pushout
@@ -107,7 +107,7 @@ $\mathsf{Set}$ içinde koçarpım $(i, x)$ ikililerinin kümesidir ve koeşitley
 :::
 
 ::: solution exr:lim-hom-colimits
-$i \mapsto \operatorname{Hom}(D(i), X)$ diyagramının biçimi $J^{\mathrm{op}}$'dur: bir $u \colon i \to j$ morfizması, $\operatorname{Hom}(D(j), X)$'ten $\operatorname{Hom}(D(i), X)$'e $h \mapsto h \circ D(u)$ fonksiyonunu verir. @prop:lim-set gereğince limiti, her $u$ için $h_j \circ D(u) = h_i$ olan $(h_i)$ ailelerinin kümesidir. Böyle bir aile, $D$ üzerinde tepe nesnesi $X$ olan bir kokonidir. Kolimit özelliği gereğince bu aile, tek bir $h \colon S \to X$ için $(h \circ s_i)_i$'dir. Yani fonksiyon bire bir örtendir. @thm:lim-hom-preserves teoreminin ispatındaki gibi, bu bire bir örten fonksiyon bir koni izomorfizmasıdır, bu yüzden $h \mapsto h \circ s_i$ fonksiyonlarıyla birlikte $\operatorname{Hom}(S, X)$ bir limittir. $\mathcal{C}$ içindeki bir kolimit, $\mathcal{C}^{\mathrm{op}}$ içinde bir limittir, bu yüzden $\operatorname{Hom}(-, X)$ kolimitleri limitlere gönderir.
+$i \mapsto \operatorname{Hom}(D(i), X)$ diyagramının biçimi $J^{\mathrm{op}}$'dur: bir $u \colon i \to j$ morfizması, $\operatorname{Hom}(D(j), X)$'ten $\operatorname{Hom}(D(i), X)$'e $h \mapsto h \circ D(u)$ fonksiyonunu verir. @prop:lim-set gereğince limiti, her $u$ için $h_j \circ D(u) = h_i$ olan $(h_i)$ ailelerinin kümesidir. Böyle bir aile, $D$ üzerinde tepe nesnesi $X$ olan bir kokonidir. Kolimit özelliği gereğince bu aile, tek bir $h \colon S \to X$ için $(h \circ s_i)_i$'dir. Yani fonksiyon birebir örtendir. @thm:lim-hom-preserves teoreminin ispatındaki gibi, bu birebir örten fonksiyon bir koni izomorfizmasıdır, bu yüzden $h \mapsto h \circ s_i$ fonksiyonlarıyla birlikte $\operatorname{Hom}(S, X)$ bir limittir. $\mathcal{C}$ içindeki bir kolimit, $\mathcal{C}^{\mathrm{op}}$ içinde bir limittir, bu yüzden $\operatorname{Hom}(-, X)$ kolimitleri limitlere gönderir.
 
 $\mathsf{Grp}$ içinde $f, g \colon A \to B$'nin bir koeşitleyicisi $q \colon B \to Q$ için, $Q \to X$ homomorfizmaları, $h \mapsto h \circ q$ ile, $k \circ f = k \circ g$ olan $k \colon B \to X$ homomorfizmalarına karşılık gelir.
 :::
@@ -131,14 +131,14 @@ yani $h$ bir homomorfizmadır. Kümeler arasında bir fonksiyon olarak tek oldu�
 ::: solution exr:lim-fields-square
 Bir $\mathbb{F}_4 \to \mathbb{F}_4$ homomorfizması $\mathbb{F}_2$'yi sabit tutar ve $x^2 + x + 1$'in bir kökü $\omega$'yı bir köke, yani $\omega$'ya ya da $\omega^2$'ye gönderir. Yani $2$ homomorfizma vardır: birim ve $x \mapsto x^2$.
 
-$(P, p_1, p_2)$, $\mathbb{F}_4$'ün kendisiyle bir çarpımı olsun. O zaman $p_1 \colon P \to \mathbb{F}_4$ bire birdir, bu yüzden $P$, $\mathbb{F}_4$'ün bir alt cismine, yani $\mathbb{F}_2$'ye ya da $\mathbb{F}_4$'e izomorftur. Çarpım özelliği gereğince $\mathbb{F}_4 \to P$ homomorfizmaları, $\mathbb{F}_4 \to \mathbb{F}_4$ homomorfizma ikililerine karşılık gelir ve böyle $4$ ikili vardır. Ama $\mathbb{F}_4 \to \mathbb{F}_2$ homomorfizması yoktur ve $\mathbb{F}_4 \to \mathbb{F}_4$ homomorfizması yalnızca $2$ tanedir. Bu bir çelişkidir.
+$(P, p_1, p_2)$, $\mathbb{F}_4$'ün kendisiyle bir çarpımı olsun. O zaman $p_1 \colon P \to \mathbb{F}_4$ birebirdir, bu yüzden $P$, $\mathbb{F}_4$'ün bir alt cismine, yani $\mathbb{F}_2$'ye ya da $\mathbb{F}_4$'e izomorftur. Çarpım özelliği gereğince $\mathbb{F}_4 \to P$ homomorfizmaları, $\mathbb{F}_4 \to \mathbb{F}_4$ homomorfizma ikililerine karşılık gelir ve böyle $4$ ikili vardır. Ama $\mathbb{F}_4 \to \mathbb{F}_2$ homomorfizması yoktur ve $\mathbb{F}_4 \to \mathbb{F}_4$ homomorfizması yalnızca $2$ tanedir. Bu bir çelişkidir.
 
 @prop:lim-fields önermesinin ispatı karakteristikleri karşılaştırır. Burada iki çarpanın da karakteristiği $2$'dir, bu yüzden karakteristiği $2$ olan bir cismin ikisine de morfizmaları olabilir ve bunun yerine morfizmaları saymamız gerekir.
 :::
 
 ::: solution exr:lim-kan
 1. $f \colon T \to T'$ için $\Delta f$'nin her $i$'deki bileşeni $f$ olsun. Doğallık kareleri $1_{T'} \circ f = f \circ 1_T$ biçimindedir. Funktör kuralları bileşen bileşen sağlanır. Bir $\Delta T \Rightarrow D$ doğal dönüşümü, $D(u) \circ t_i = t_j \circ 1_T$ olan bir $t_i \colon T \to D(i)$ ailesidir; bu, @sec:lim-general kısmındaki gibi bir konidir.
-2. $\alpha \colon D \Rightarrow D'$ için $\alpha_i \circ p_i$ morfizmaları $D'$ üzerinde bir koni oluşturur, çünkü $D'(u) \circ \alpha_i \circ p_i = \alpha_j \circ D(u) \circ p_i = \alpha_j \circ p_j$. $\lim \alpha$, bu koninin $\lim D'$ üzerinden tek çarpanlaması olsun. Funktör kuralları, çarpanlamaların tekliğinden çıkar. Bire bir örten fonksiyon, $h \colon T \to \lim D$'yi $(p_i \circ h)_i$ konisine gönderir. $g \colon T' \to T$ için $h \circ g$'yi $(p_i \circ h \circ g)_i$'ye, $\alpha$ için $\lim \alpha \circ h$'yi $(\alpha_i \circ p_i \circ h)_i$'ye gönderir. Bunlar $g$ ve $\alpha$'nın koniler üzerindeki etkileridir, bu yüzden bire bir örten fonksiyon doğaldır.
+2. $\alpha \colon D \Rightarrow D'$ için $\alpha_i \circ p_i$ morfizmaları $D'$ üzerinde bir koni oluşturur, çünkü $D'(u) \circ \alpha_i \circ p_i = \alpha_j \circ D(u) \circ p_i = \alpha_j \circ p_j$. $\lim \alpha$, bu koninin $\lim D'$ üzerinden tek çarpanlaması olsun. Funktör kuralları, çarpanlamaların tekliğinden çıkar. Birebir örten fonksiyon, $h \colon T \to \lim D$'yi $(p_i \circ h)_i$ konisine gönderir. $g \colon T' \to T$ için $h \circ g$'yi $(p_i \circ h \circ g)_i$'ye, $\alpha$ için $\lim \alpha \circ h$'yi $(\alpha_i \circ p_i \circ h)_i$'ye gönderir. Bunlar $g$ ve $\alpha$'nın koniler üzerindeki etkileridir, bu yüzden birebir örten fonksiyon doğaldır.
 3. İki nesneli ayrık kategori için funktör, bir küme ikilisi $(A, B)$'yi $A \times B$'ye ve bir fonksiyon ikilisi $(f, g)$'yi $f \times g$'ye gönderir. Paralel çift için $f, g \colon X \to Y$'yi eşitleyici $\{x : f(x) = g(x)\}$'e, bir $(\alpha_0, \alpha_1)$ morfizmasını da $\alpha_0$'ın eşitleyicilere kısıtlamasına gönderir.
 :::
 

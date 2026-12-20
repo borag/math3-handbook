@@ -78,7 +78,7 @@ $2024 = 8 \cdot 253$ ve $10\,007 \equiv 7 \pmod 8$ olduğundan üç yarıya böl
 :::
 
 ::: solution exr:rcp-jacobi-21
-$\left(\frac{a}{21}\right) = \left(\frac{a}{3}\right) \left(\frac{a}{7}\right)$ değeri $a = 1, 4, 5, 16, 17, 20$ için 1'dir. On iki birimsel elemanın kareleri 1, 4 ve 16'dır. 5, 17 ve 20 birimsel elemanları yalnızca ilk listededir: bunlar için iki çarpan da $-1$'dir.
+$\left(\frac{a}{21}\right) = \left(\frac{a}{3}\right) \left(\frac{a}{7}\right)$ değeri $a = 1, 4, 5, 16, 17, 20$ için 1'dir. On iki tersinir elemanın kareleri 1, 4 ve 16'dır. 5, 17 ve 20 tersinir elemanları yalnızca ilk listededir: bunlar için iki çarpan da $-1$'dir.
 :::
 
 ::: solution exr:rcp-8k3
@@ -109,7 +109,7 @@ $2^{2^m} \equiv -1 \pmod q$ olduğundan 2'nin $q$ modülünde mertebesi $2^{m+1}
 :::
 
 ::: solution exr:rcp-composite-test
-$n = p^k m$ yazın; burada $k$ tektir ve $p \nmid m$. $p$ modülünde karesel kalan olmayan bir $b$ seçin ve Çin kalan teoremiyle $a \equiv b \pmod p$ ve $a \equiv 1 \pmod m$ olan bir $a$ bulun. O zaman $a$, $n$ modülünde birimsel bir elemandır ve $\left(\frac{a}{n}\right) = \left(\frac{b}{p}\right)^k \left(\frac{1}{m}\right) = (-1)^k = -1$.
+$n = p^k m$ yazın; burada $k$ tektir ve $p \nmid m$. $p$ modülünde karesel kalan olmayan bir $b$ seçin ve Çin kalan teoremiyle $a \equiv b \pmod p$ ve $a \equiv 1 \pmod m$ olan bir $a$ bulun. O zaman $a$, $n$ modülünde tersinir bir elemandır ve $\left(\frac{a}{n}\right) = \left(\frac{b}{p}\right)^k \left(\frac{1}{m}\right) = (-1)^k = -1$.
 :::
 
 ::: solution exr:rcp-eisenstein-even

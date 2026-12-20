@@ -161,7 +161,7 @@ $F$ bir dağılım fonksiyonu ve $F^{-1}$ onun kantil fonksiyonu olsun.
 ::: exercise exr:rv-cantor {level=4 source=cantor1884}
 @thm:cp-coin-tossing teoremindeki gibi adil bir madenî parayı sonsuza kadar atın. $k$'inci atış tura ise $B_k = 1$, değilse $B_k = 0$ olsun ve $X$ şöyle tanımlansın:
 $$ X = \sum_{k=1}^{\infty} \frac{2 B_k}{3^k} . $$
-$X$ noktasının 3 tabanındaki rakamları 0 ve 2'dir ve madenî para tarafından seçilir.
+$X$ noktasının 3 tabanındaki basamakları 0 ve 2'dir ve madenî para tarafından seçilir.
 
 1. $X$'in $[0, 1]$ içinde değerler alan bir rastgele değişken olduğunu gösterin.
 2. $C_n$, $[0, 1]$ aralığından $n$ adım boyunca orta üçte birleri çıkardıktan sonra kalan, uzunluğu $3^{-n}$ olan $2^n$ kapalı aralığın birleşimi olsun. Her $n$ için $\mathbb{P}(X \in C_n) = 1$ olduğunu gösterin.
@@ -174,5 +174,5 @@ $X$ noktasının 3 tabanındaki rakamları 0 ve 2'dir ve madenî para tarafında
 
 - Rastgele değişken ne rastgeledir ne de değişkendir. Adı, fonksiyonları bilen bir arkadaşınıza açıklayın ve onda neyin rastgele olduğunu söyleyin.
 - İki öğrenci “iki zarın toplamının dağılımı nedir?” sorusunu yanıtlıyor. Biri 11 olasılıktan oluşan bir tablo çiziyor, öbürü bir basamak fonksiyonu. İki yanıt da eksiksiz mi? $\mathbb{P}(S \le 7)$ değerini bulmak için hangisini, $\mathbb{P}(S = 7)$ değerini bulmak için hangisini kullanırdınız?
-- Cantor dağılımı süreklidir ama yoğunluğu yoktur. Böyle dağılımların var olması uygulamalar için önemli mi? Bir bilgisayarın sonlu sayıda rakamla sakladığı bir ölçümü düşünün.
+- Cantor dağılımı süreklidir ama yoğunluğu yoktur. Böyle dağılımların var olması uygulamalar için önemli mi? Bir bilgisayarın sonlu sayıda basamakla sakladığı bir ölçümü düşünün.
 - Kantil dönüşümü, tek bir düzgün sayıyı istenen dağılımdan bir sayıya çevirir. Programlar bazı dağılımlar için neden yine de başka yöntemler kullanır? Kantil fonksiyonunun formülü olmayan dağılımları düşünün.

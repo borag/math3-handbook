@@ -83,7 +83,7 @@ $ABC$ üçgeninde $\angle A = 70^\circ$ ve $\angle B = 50^\circ$'dir. $C$ açıs
 :::
 
 ::: remark rem:pll-sum-and-axiom (İç açılar toplamı ve Aksiyom 6)
-İç açılar toplamı Aksiyom 6'ya ihtiyaç duyar ve bir bakıma Aksiyom 6'nın kendisidir. Yalnızca ilk beş aksiyomla her üçgenin iç açıları toplamının en çok $180^\circ$ olduğu ispatlanabilir. Tek bir üçgenin iç açıları toplamı tam $180^\circ$ ise her üçgenin de öyle olduğu ve Aksiyom 6'nın bundan çıktığı da ispatlanabilir. Yani bölümün başındaki Gauss'un dağ üçgeni, aksiyom için yerinde bir sınamaydı. @exr:pll-saccheri ve @exr:pll-legendre bu kuramın ilk adımlarını atar.
+İç açılar toplamı Aksiyom 6'ya ihtiyaç duyar ve bir bakıma Aksiyom 6'nın kendisidir. Yalnızca ilk beş aksiyomla her üçgenin iç açıları toplamının en çok $180^\circ$ olduğu ispatlanabilir. Tek bir üçgenin iç açıları toplamı tam $180^\circ$ ise her üçgenin de öyle olduğu ve Aksiyom 6'nın bundan çıktığı da ispatlanabilir. Yani bölümün başındaki Gauss'un dağ üçgeni, aksiyom için yerinde bir sınamaydı. @exr:pll-saccheri ve @exr:pll-legendre bu teorinin ilk adımlarını atar.
 :::
 
 ::: check chk:pll-angle-sum

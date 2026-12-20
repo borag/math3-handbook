@@ -64,10 +64,10 @@ ve $H^1(S^1)$, $[d\theta]$ tarafından gerilir. Ayrıca $H^0(S^1) \cong \mathbb{
 :::
 
 ::: proof
-$S^1$ üzerindeki her $1$-form kapalıdır. Tam bir $df$ formunun $S^1$ üzerindeki integrali $0$'dır (@prop:stk-exact-zero), yani @eq:drc-circle dönüşümü iyi tanımlıdır. Doğrusaldır ve $\int_{S^1} d\theta = 2\pi$ olduğundan örtendir. $\int_{S^1} \eta = 0$ ise @eq:dfm-circle-forms içinde $c = 0$ olur ve $\eta = df$ tamdır. Yani dönüşüm bire birdir. Diğer dereceler @prop:drc-h0 önermesinden ve $\dim S^1 = 1$ olmasından çıkar.
+$S^1$ üzerindeki her $1$-form kapalıdır. Tam bir $df$ formunun $S^1$ üzerindeki integrali $0$'dır (@prop:stk-exact-zero), yani @eq:drc-circle dönüşümü iyi tanımlıdır. Doğrusaldır ve $\int_{S^1} d\theta = 2\pi$ olduğundan örtendir. $\int_{S^1} \eta = 0$ ise @eq:dfm-circle-forms içinde $c = 0$ olur ve $\eta = df$ tamdır. Yani dönüşüm birebirdir. Diğer dereceler @prop:drc-h0 önermesinden ve $\dim S^1 = 1$ olmasından çıkar.
 :::
 
-İspat iki parçalıdır ve genel kuram bunları tekrar eder. Stokes teoremi, integrali sıfırdan farklı olan kapalı bir formun tam olmadığını gösterir. Bir inşa, integrali $0$ olan kapalı bir formun tam olduğunu gösterir. Burada inşa, çember boyunca alınan bir ilkeldi; genel durumda ise @sec:drc-homotopy kısmının homotopi operatörü ile @sec:drc-mayer-vietoris kısmının Mayer-Vietoris dizisidir.
+İspat iki parçalıdır ve genel teori bunları tekrar eder. Stokes teoremi, integrali sıfırdan farklı olan kapalı bir formun tam olmadığını gösterir. Bir inşa, integrali $0$ olan kapalı bir formun tam olduğunu gösterir. Burada inşa, çember boyunca alınan bir ilkeldi; genel durumda ise @sec:drc-homotopy kısmının homotopi operatörü ile @sec:drc-mayer-vietoris kısmının Mayer-Vietoris dizisidir.
 
 ::: check chk:drc-definition
 1. $\mathbb{R}$ ile $S^1$'in ayrık birleşiminin $H^0$ ve $H^1$ gruplarını bulun.

@@ -68,7 +68,7 @@ $$ \frac{f(x)}{g(x)} = \sqrt{\frac2\pi} \, e^{x - x^2/2} = \sqrt{\frac2\pi} \, e
 Yani $M = \sqrt{2e/\pi} \approx 1.3155$. Test $V \le e^{-(Y - 1)^2/2}$'dir. Sonra her biri $\frac12$ olasılıklı rastgele bir işaret, $+$ ya da $-$, $|Z|$'yi $Z$ yapar. Kabul oranı $1/M \approx 0.760$'tır. Paketin testi $10^5$ örnekte $0.7590$ bulur ve örnekler @sec:sim-testing kısmındaki testi $\Phi$ karşısında geçer.
 :::
 
-Reddetme, $f$ yalnızca bir sabite kadar bilindiğinde de çalışır. Bilinmeyen bir $c > 0$ için $\tilde f = c f$ olsun ve $\tilde f \le \tilde M g$ olsun. $V \tilde M g(Y) \le \tilde f(Y)$ testi, @def:rejection-sampler tanımındaki testin $M = \tilde M / c$ ile yazılmış hâlidir, bu yüzden örnekleyici doğrudur. Yalnızca $\tilde M / c$ maliyeti bilinmez ve bir çalıştırma onu ölçer. Bayesçi istatistik bu tür yoğunluklarla sürekli karşılaşır: veri verildiğinde bir parametrenin yoğunluğu, bilinen bir fonksiyonun hesaplaması zor bir integrale bölünmüş hâlidir. @sec:sim-metropolis kısmında bu yoğunluklar Markov zincirleriyle ele alınıyor.
+Reddetme, $f$ yalnızca bir sabit farkıyla bilindiğinde de çalışır. Bilinmeyen bir $c > 0$ için $\tilde f = c f$ olsun ve $\tilde f \le \tilde M g$ olsun. $V \tilde M g(Y) \le \tilde f(Y)$ testi, @def:rejection-sampler tanımındaki testin $M = \tilde M / c$ ile yazılmış hâlidir, bu yüzden örnekleyici doğrudur. Yalnızca $\tilde M / c$ maliyeti bilinmez ve bir çalıştırma onu ölçer. Bayesçi istatistik bu tür yoğunluklarla sürekli karşılaşır: veri verildiğinde bir parametrenin yoğunluğu, bilinen bir fonksiyonun hesaplaması zor bir integrale bölünmüş hâlidir. @sec:sim-metropolis kısmında bu yoğunluklar Markov zincirleriyle ele alınıyor.
 
 ## Düzgün noktalar ve boyutun maliyeti
 

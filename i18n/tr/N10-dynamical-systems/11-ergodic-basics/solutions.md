@@ -33,14 +33,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:erg-applications
-1. $2^{10} = 1024$ sayısının ilk rakamı $1$'dir ve $10 \log_{10} 2 = 3.0103$ olduğundan $0.0103$ kesir kısmı $[0, \log_{10} 2)$ içindedir.
-2. $3^n$ için evet, çünkü $\log_{10} 3$ irrasyoneldir ($3^q \ne 10^p$). $10^n$ için hayır: ilk rakamı her zaman $1$'dir.
+1. $2^{10} = 1024$ sayısının ilk basamağı $1$'dir ve $10 \log_{10} 2 = 3.0103$ olduğundan $0.0103$ kesir kısmı $[0, \log_{10} 2)$ içindedir.
+2. $3^n$ için evet, çünkü $\log_{10} 3$ irrasyoneldir ($3^q \ne 10^p$). $10^n$ için hayır: ilk basamağı her zaman $1$'dir.
 3. Lifler arasındaki yaylar ayrıktır, bu yüzden her $k \ge 1$ için bunlardan $1/k$'den uzun olanların sayısı $k + 1$'den azdır. Her yay bir $1/k$'den uzundur.
 :::
 
 ::: answer chk:erg-recurrence
 1. Minimal kümeler $\{0\}$ ve $\{1\}$'dir. Diğer her yörünge $0$'a yakınsadığı için tekrarlayan noktalar $0$ ve $1$'dir.
-2. Hayır. $M$ minimalse ve $p \in M$ izole ise $f(p)$'nin yörüngesi $M$ içinde yoğundur, yani $p$'ye uğrar ve $p$ periyodiktir. O zaman $p$'nin yörüngesi kapalı bir değişmez alt kümedir, yani $M$'dir ve sonludur. Verilen küme sonsuzdur.
+2. Hayır. $M$ minimalse ve $p \in M$ yalıtılmış ise $f(p)$'nin yörüngesi $M$ içinde yoğundur, yani $p$'ye uğrar ve $p$ periyodiktir. O zaman $p$'nin yörüngesi kapalı bir değişmez alt kümedir, yani $M$'dir ve sonludur. Verilen küme sonsuzdur.
 3. @fig:erg-minimal içindeki iten $\{0, \frac13, \frac23\}$ çevrimi, çemberin bir homeomorfizmasının minimal kümesidir ve üç noktası vardır.
 :::
 
@@ -62,7 +62,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:erg-benford-seven
-1. @prop:erg-benford ispatına göre, $n \log_{10} 2 \bmod 1 \in [\log_{10} 7, \log_{10} 8)$ olduğunda rakam $7$'dir. Bu aralığın uzunluğu $\log_{10} \frac87 = 0.05799$'dur. $5797$ sayımı $0.05797 \cdot 10^5$'tir. En küçük $n$ değeri $46$'dır: $2^{46} = 70\,368\,744\,177\,664$ ve $46 \log_{10} 2 = 13.8474$.
+1. @prop:erg-benford ispatına göre, $n \log_{10} 2 \bmod 1 \in [\log_{10} 7, \log_{10} 8)$ olduğunda basamak $7$'dir. Bu aralığın uzunluğu $\log_{10} \frac87 = 0.05799$'dur. $5797$ sayımı $0.05797 \cdot 10^5$'tir. En küçük $n$ değeri $46$'dır: $2^{46} = 70\,368\,744\,177\,664$ ve $46 \log_{10} 2 = 13.8474$.
 2. Kesir kısmı $[\log_{10} 7.7, \log_{10} 7.8)$ içindeyken $2^n$ sayısı $77$ ile başlar, bu yüzden limit $\log_{10} \frac{78}{77} = 0.00560$'dır.
 :::
 
@@ -84,7 +84,7 @@ reviewed_by: ""
 
 ::: solution exr:erg-doubling-many
 1. Her periyodik yörünge @prop:erg-periodic-integral gereğince bir tane verir ve $D$'nin her periyotta periyodik yörüngesi vardır (@prop:orb-doubling-periodic).
-2. $D^k(x)$, en az $j$ sıfır kalmış bir sıfır bloğundayken $D^k(x) < 2^{-j}$ olur ve $\cos 2\pi D^k(x)$ değeri $1$'e yakındır. $j$ çifti kalmış bir $01$ bloğunun içinde $D^k(x)$, $\frac13$ ya da $\frac23$'den en çok $2^{-2j}$ uzaktadır ve orada kosinüs $-\frac12$'dir. $m_k = k!$ ile $k$-inci blok en az $k!$ rakamlıdır ve önceki bloklar toplamda en çok $2 \sum_{j<k} j! \le 4 (k-1)!$ rakamlıdır. Yani $n$ anında biten blok, ilk $n$ rakamın en az $k/(k + 4)$ oranındadır. Bu yüzden sıfır bloklarının sonundaki ortalamalar $1$'e, diğer blokların sonundakiler $-\frac12$'e yakınsar. $k$'lerin oranı sıfıra giden bir kısmı dışında $-\frac12 \le \cos 2\pi D^k(x) \le 1$ olduğundan bunlar alt ve üst limitlerdir.
+2. $D^k(x)$, en az $j$ sıfır kalmış bir sıfır bloğundayken $D^k(x) < 2^{-j}$ olur ve $\cos 2\pi D^k(x)$ değeri $1$'e yakındır. $j$ çifti kalmış bir $01$ bloğunun içinde $D^k(x)$, $\frac13$ ya da $\frac23$'den en çok $2^{-2j}$ uzaktadır ve orada kosinüs $-\frac12$'dir. $m_k = k!$ ile $k$-inci blok en az $k!$ basamaklıdır ve önceki bloklar toplamda en çok $2 \sum_{j<k} j! \le 4 (k-1)!$ basamaklıdır. Yani $n$ anında biten blok, ilk $n$ basamağın en az $k/(k + 4)$ oranındadır. Bu yüzden sıfır bloklarının sonundaki ortalamalar $1$'e, diğer blokların sonundakiler $-\frac12$'e yakınsar. $k$'lerin oranı sıfıra giden bir kısmı dışında $-\frac12 \le \cos 2\pi D^k(x) \le 1$ olduğundan bunlar alt ve üst limitlerdir.
 :::
 
 ::: solution exr:erg-kac-two-state

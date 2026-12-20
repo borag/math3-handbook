@@ -18,7 +18,7 @@ Heinz Hopf, dönen teğetler teoremi için ispatını 1935'te yayımladı [@hopf
 
 ## Buradan nereye
 
-Bölüm 8, yüzey üzerindeki bir eğrinin geodezik eğriliğini tanımlar. Bu, $\kappa_s$'nin karşılığıdır. Bölüm 9, dönen teğetler teoremini bir yüzey yamasındaki eğrisel çokgene taşır. Orada geodezik eğriliğin integrali ile dış açılar toplamı, $2\pi$ eksi Gauss eğriliğinin integraline eşit olur. Bu, yerel Gauss-Bonnet teoremidir ve @thm:gpc-hopf-piecewise bunun düz durumudur. Bölüm 10, bütün bir yüzey üzerindeki toplamı Euler karakteristiğine dönüştürür. Dönme indeksi ve dolanım sayısı, bir çembere giden dönüşümlerin dereceleridir. Topoloji bunları, kapalı manifoldlar arasındaki bir dönüşümün derecesine genelleştirir.
+Bölüm 8, yüzey üzerindeki bir eğrinin jeodezik eğriliğini tanımlar. Bu, $\kappa_s$'nin karşılığıdır. Bölüm 9, dönen teğetler teoremini bir yüzey yamasındaki eğrisel çokgene taşır. Orada jeodezik eğriliğin integrali ile dış açılar toplamı, $2\pi$ eksi Gauss eğriliğinin integraline eşit olur. Bu, yerel Gauss-Bonnet teoremidir ve @thm:gpc-hopf-piecewise bunun düz durumudur. Bölüm 10, bütün bir yüzey üzerindeki toplamı Euler karakteristiğine dönüştürür. Dönme indeksi ve dolanım sayısı, bir çembere giden dönüşümlerin dereceleridir. Topoloji bunları, kapalı manifoldlar arasındaki bir dönüşümün derecesine genelleştirir.
 
 ## Başka kitaplar
 

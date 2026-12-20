@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın A3 Gruplar, A4 Halkalar, A2 İleri Doğrusal Cebir, G1 Topoloji ve F3 Kümeler Kuramı kitaplarından kullandığı becerileri denetler. 15 soru içerir. Soruları bilgisayar kullanmadan, kurşun kalemle çözün. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:f6-answers kısmındadır ve her cevap, o beceriyi öğreten A3, A4, A2, G1 ya da F3 kısmını belirtir.
+Bu test, bu kitabın A3 Gruplar, A4 Halkalar, A2 İleri Doğrusal Cebir, G1 Topoloji ve F3 Kümeler Teorisi kitaplarından kullandığı becerileri denetler. 15 soru içerir. Soruları bilgisayar kullanmadan, kurşun kalemle çözün. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:f6-answers kısmındadır ve her cevap, o beceriyi öğreten A3, A4, A2, G1 ya da F3 kısmını belirtir.
 
 12 ya da daha fazla doğru cevabınız varsa Bölüm 1'den başlayın. Bir soruyu kaçırırsanız, bu kitabın ona ihtiyaç duyan bölümüne gelmeden önce cevabının belirttiği kısmı okuyun. Soru 1 ile 6 arası, 12 ve 13 Bölüm 1'den itibaren gereklidir. Soru 9 ve 10 Bölüm 2 için, soru 7, 8 ve 11 Bölüm 6 ve 9 için, soru 14 ve 15 ise Bölüm 6 ile 8 arası için gereklidir.
 

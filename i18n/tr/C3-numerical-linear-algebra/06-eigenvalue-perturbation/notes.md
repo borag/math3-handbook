@@ -20,4 +20,4 @@ Bölüm 7, geriye doğru kararlılığı bu sınırlarla birleşen QR algoritmas
 
 ## Başka kitaplar
 
-L. N. Trefethen ve M. Embree [@trefethen2005], sözde spektrumlar üzerine temel eserdir. G. Golub ve C. Van Loan [@golubvanloan2013, Bölüm 7] simetrik olmayan özdeğer probleminin pertürbasyon kuramını, B. Parlett [@parlett1998] ise simetrik olanı ele alır. R. Horn ve C. Johnson [@hornjohnson2013; @hornjohnson1991], Gershgorin teoremini, Hoffman-Wielandt teoremini ve değerler alanını işler. J. Wilkinson [@wilkinson1965, Bölüm 2] örnekler bakımından zengindir.
+L. N. Trefethen ve M. Embree [@trefethen2005], sözde spektrumlar üzerine temel eserdir. G. Golub ve C. Van Loan [@golubvanloan2013, Bölüm 7] simetrik olmayan özdeğer probleminin pertürbasyon teorisini, B. Parlett [@parlett1998] ise simetrik olanı ele alır. R. Horn ve C. Johnson [@hornjohnson2013; @hornjohnson1991], Gershgorin teoremini, Hoffman-Wielandt teoremini ve değerler alanını işler. J. Wilkinson [@wilkinson1965, Bölüm 2] örnekler bakımından zengindir.

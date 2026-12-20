@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:bder-inverse
 1. @eq:bder-inverse-derivative-g gereğince $g'(2) = 1/f'(g(2)) = 1/f'(1) = \frac14$ olur.
-2. $a \ne 0$ için $2a$ türevi tersinirdir ve yerel ters, $a > 0$ için $\sqrt{y}$, $a < 0$ için $-\sqrt{y}$ olur. $0$ noktasında yerel ters yoktur, çünkü $f(x) = f(-x)$ olduğundan $f$, $0$ civarındaki hiçbir aralıkta bire bir değildir.
+2. $a \ne 0$ için $2a$ türevi tersinirdir ve yerel ters, $a > 0$ için $\sqrt{y}$, $a < 0$ için $-\sqrt{y}$ olur. $0$ noktasında yerel ters yoktur, çünkü $f(x) = f(-x)$ olduğundan $f$, $0$ civarındaki hiçbir aralıkta birebir değildir.
 3. $F(0) = 0$ olduğu için yerel ters için $G(0) = 0$ ve $DG(0) = DF(0)^{-1}$ olur. Yani $DG(0) c = \int_0^x c(s) \, ds$ olur.
 :::
 
@@ -110,12 +110,12 @@ $$ \lVert \sin \circ h_n - h_n \rVert_1 = \frac{2}{n\pi} \int_0^\pi (s - \sin s)
 
 ::: solution exr:bder-strict-needed
 1. $|f(x) - x| \le 2 x^2$ olduğundan $(f(x) - f(0))/x \to 1$ olur.
-2. $x \ne 0$ için $f'(x) = 1 + 4x \sin(1/x) - 2 \cos(1/x)$ olur. $x = 1/(2\pi n)$ noktasında bu $-1$, $x = 1/(2\pi n + \pi)$ noktasında $3$ olur. Bir aralıkta bire bir ve türevlenebilir bir fonksiyon monotondur, bu yüzden türevinin işareti sabittir. $0$ civarındaki her aralık iki türden de noktalar içerir, bu yüzden $f$ orada bire bir değildir.
-3. $f$ fonksiyonunun $0$ noktasında kesin türevi $1$ olsaydı, $0$ civarında $|f(x) - f(x') - (x - x')| \le \frac12 |x - x'|$ olurdu, yani $|f(x) - f(x')| \ge \frac12 |x - x'|$ olurdu ve $f$ fonksiyonu $0$ civarında bire bir olurdu. Bu, madde 2 ile çelişir. Bozulan varsayım $C^1$ olmaktır: $f'$, $0$ noktasında sürekli değildir, çünkü $0$'a istenildiği kadar yakın yerlerde $-1$ ve $3$ değerlerini alır.
+2. $x \ne 0$ için $f'(x) = 1 + 4x \sin(1/x) - 2 \cos(1/x)$ olur. $x = 1/(2\pi n)$ noktasında bu $-1$, $x = 1/(2\pi n + \pi)$ noktasında $3$ olur. Bir aralıkta birebir ve türevlenebilir bir fonksiyon monotondur, bu yüzden türevinin işareti sabittir. $0$ civarındaki her aralık iki türden de noktalar içerir, bu yüzden $f$ orada birebir değildir.
+3. $f$ fonksiyonunun $0$ noktasında kesin türevi $1$ olsaydı, $0$ civarında $|f(x) - f(x') - (x - x')| \le \frac12 |x - x'|$ olurdu, yani $|f(x) - f(x')| \ge \frac12 |x - x'|$ olurdu ve $f$ fonksiyonu $0$ civarında birebir olurdu. Bu, madde 2 ile çelişir. Bozulan varsayım $C^1$ olmaktır: $f'$, $0$ noktasında sürekli değildir, çünkü $0$'a istenildiği kadar yakın yerlerde $-1$ ve $3$ değerlerini alır.
 :::
 
 ::: solution exr:bder-newton-compute
-`newtonbvp` programı aşağıdaki değerleri verir; aynı ızgarayı kullanan başka bir program aynı rakamları verir.
+`newtonbvp` programı aşağıdaki değerleri verir; aynı ızgarayı kullanan başka bir program aynı basamakları verir.
 
 1. Adımlar $0.1395$, $1.045 \cdot 10^{-3}$, $6.02 \cdot 10^{-8}$ ve yaklaşık $10^{-16}$'dır. $\lVert s_{k+1} \rVert / \lVert s_k \rVert^2$ oranları $0.054$ ve $0.055$'tir. Sonraki oran anlamsızdır, çünkü adım yuvarlama düzeyindedir.
 2. $u(\tfrac12)$ değerleri $n = 49$ için $0.1405449$, $n = 99$ için $0.1405406$ ve $n = 199$ için $0.1405396$'dır. Izgara noktalarındaki en büyük hatalar $5.69 \cdot 10^{-6}$, $1.42 \cdot 10^{-6}$ ve $3.56 \cdot 10^{-7}$'dir. $h$ yarıya inince hata $4$'e bölünür, yani hata $h^2$ mertebesindedir.
@@ -145,15 +145,15 @@ example (p : ℝ × ℝ) :
 
 ::: solution exr:bder-global-inverse
 1. @thm:bder-inverse-function ispatının 2. adımındaki gibi, her $x$ için $\lVert D\varphi_y(x) \rVert = \lVert A^{-1}(A - Df(x)) \rVert \le \frac12$ olur. $X$ uzayı dışbükeydir, bu yüzden @thm:bder-mean-value gereğince $\varphi_y$, $\frac12$ sabitiyle bir büzülme dönüşümüdür.
-2. $X$ uzayı tamdır, bu yüzden @thm:cmap-banach gereğince her $\varphi_y$ dönüşümünün tek bir sabit noktası vardır, yani $f(x) = y$ denkleminin tek bir çözümü vardır. Böylece $f$ bire bir örtendir. İspatın 3. adımı her $x, x'$ için $\lVert x - x' \rVert \le 2\beta \lVert f(x) - f(x') \rVert$ verir, bu yüzden $g$ dönüşümü $2\beta$ sabitiyle Lipschitz'tir.
+2. $X$ uzayı tamdır, bu yüzden @thm:cmap-banach gereğince her $\varphi_y$ dönüşümünün tek bir sabit noktası vardır, yani $f(x) = y$ denkleminin tek bir çözümü vardır. Böylece $f$ birebir örtendir. İspatın 3. adımı her $x, x'$ için $\lVert x - x' \rVert \le 2\beta \lVert f(x) - f(x') \rVert$ verir, bu yüzden $g$ dönüşümü $2\beta$ sabitiyle Lipschitz'tir.
 3. İspatın 5. ve 6. adımları her noktada uygulanır, çünkü @prop:bder-inverse-operators gereğince $Df(x)$ tersinirdir ve $\lVert Df(x)^{-1} \rVert \le 2\beta$ olur.
-4. $f(x) = 2x + \sin x$ için $A = 2$ alın, bu durumda $\beta = \frac12$ ve $|f'(x) - 2| = |\cos x| \le 1 = 1/(2\beta)$ olur. Bu yüzden $f$, $\mathbb{R}$'nin bire bir örten bir dönüşümüdür. $F(u) = u' + \frac14 \sin u$ için @ex:bder-riccati örneğindeki gibi $\beta \le 2$ olacak şekilde $A u = u'$ alın. @prop:bder-superposition gereğince $DF(u) h - A h = \frac14 \cos(u) h$ olur ve $\lVert \frac14 \cos(u) h \rVert_\infty \le \frac14 \lVert h \rVert_{C^1}$ sağlanır. Yani $\lVert DF(u) - A \rVert \le \frac14 \le 1/(2\beta)$ olur. Dolayısıyla $u' + \frac14 \sin u = c$, $u(0) = 0$ problemi her $c \in C[0, 1]$ için tek bir çözümü vardır.
+4. $f(x) = 2x + \sin x$ için $A = 2$ alın, bu durumda $\beta = \frac12$ ve $|f'(x) - 2| = |\cos x| \le 1 = 1/(2\beta)$ olur. Bu yüzden $f$, $\mathbb{R}$'nin birebir örten bir dönüşümüdür. $F(u) = u' + \frac14 \sin u$ için @ex:bder-riccati örneğindeki gibi $\beta \le 2$ olacak şekilde $A u = u'$ alın. @prop:bder-superposition gereğince $DF(u) h - A h = \frac14 \cos(u) h$ olur ve $\lVert \frac14 \cos(u) h \rVert_\infty \le \frac14 \lVert h \rVert_{C^1}$ sağlanır. Yani $\lVert DF(u) - A \rVert \le \frac14 \le 1/(2\beta)$ olur. Dolayısıyla $u' + \frac14 \sin u = c$, $u(0) = 0$ problemi her $c \in C[0, 1]$ için tek bir çözümü vardır.
 :::
 
 ::: solution exr:bder-inverse-from-implicit
 $Y \times U$ açık kümesi üzerinde $F(y, x) = f(x) - y$ olsun. Bu dönüşüm $C^1$'dir, $F(f(a), a) = 0$ olur ve $D_2 F(f(a), a) = Df(a)$ tersinirdir. @thm:bder-implicit-function, $X$ ve $Y$'nin rolleri değiştirilerek uygulandığında, $f(a)$ noktasını içeren $V_0$ ve $(f(a), a)$ noktasını içeren $W_0$ açık kümelerini ve $g(f(a)) = a$ olan bir $g \colon V_0 \to X$ $C^1$ dönüşümünü verir. $(y, x) \in W_0$ için $f(x) = y$ eşitliği ancak ve ancak $y \in V_0$ ve $x = g(y)$ ise sağlanır.
 
-$V_1 \times U_1 \subseteq W_0$ olacak şekilde $f(a)$ noktasını içeren $V_1$ ve $a$ noktasını içeren $U_1$ açık kümelerini seçin. $V_2 = V_1 \cap V_0 \cap g^{-1}(U_1)$ ve $U_2 = U_1 \cap f^{-1}(V_2)$ olsun. $f$ ve $g$ sürekli olduğundan ikisi de açıktır ve sırasıyla $f(a)$ ve $a$ noktalarını içerir. $y \in V_2$ için $(y, g(y))$ çifti $W_0$ içindedir, bu yüzden $f(g(y)) = y$ olur ve $g(y) \in U_2$ olur. $x \in U_2$ için $(f(x), x)$ çifti $W_0$ içindedir, bu yüzden $x = g(f(x))$ olur. Dolayısıyla $f$, $U_2$ kümesini $V_2$ kümesi üzerine bire bir örten biçimde taşır ve tersi $g$'dir. Burada $D_1 F = -I$ ve $D_2 F = Df$ olduğundan @eq:bder-implicit-derivative gereğince $Dg(y) = Df(g(y))^{-1}$ bulunur.
+$V_1 \times U_1 \subseteq W_0$ olacak şekilde $f(a)$ noktasını içeren $V_1$ ve $a$ noktasını içeren $U_1$ açık kümelerini seçin. $V_2 = V_1 \cap V_0 \cap g^{-1}(U_1)$ ve $U_2 = U_1 \cap f^{-1}(V_2)$ olsun. $f$ ve $g$ sürekli olduğundan ikisi de açıktır ve sırasıyla $f(a)$ ve $a$ noktalarını içerir. $y \in V_2$ için $(y, g(y))$ çifti $W_0$ içindedir, bu yüzden $f(g(y)) = y$ olur ve $g(y) \in U_2$ olur. $x \in U_2$ için $(f(x), x)$ çifti $W_0$ içindedir, bu yüzden $x = g(f(x))$ olur. Dolayısıyla $f$, $U_2$ kümesini $V_2$ kümesi üzerine birebir örten biçimde taşır ve tersi $g$'dir. Burada $D_1 F = -I$ ve $D_2 F = Df$ olduğundan @eq:bder-implicit-derivative gereğince $Dg(y) = Df(g(y))^{-1}$ bulunur.
 :::
 
 ::: solution exr:bder-newton-schulz
@@ -184,7 +184,7 @@ $$ D\exp(A) H = \begin{pmatrix} \frac12 & \frac16 \\ 1 & \frac12 \end{pmatrix} \
 $$ y - f(x_{k+1}) = y - f(x_k) - (f(x_{k+1}) - f(x_k)) = -\big( f(x_{k+1}) - f(x_k) - Df(a)(x_{k+1} - x_k) \big) . $$
 $x_k$ ve $x_{k+1}$ noktaları $\bar B(a, r)$ içindeyse, $T = Df(a)$ ile @eq:bder-mean-value gereğince $\lVert y - f(x_{k+1}) \rVert \le \frac{1}{2 \lVert R \rVert} \lVert x_{k+1} - x_k \rVert \le \frac12 \lVert y - f(x_k) \rVert$ olur.
 3. $d = \lVert y - f(a) \rVert$ olsun. Tümevarımla $\lVert y - f(x_k) \rVert \le 2^{-k} d$ ve $\lVert x_{k+1} - x_k \rVert \le \lVert R \rVert 2^{-k} d$ olur. Bu yüzden $\lVert x_k - a \rVert \le 2 \lVert R \rVert d < r$ bulunur ve bütün $x_k$ terimleri yuvarın içinde kalır; tümevarım böylece doğrulanır. Dizi Cauchy dizisidir, limiti $\bar B(a, r)$ içindedir ve süreklilikten $f(x) = \lim f(x_k) = y$ olur.
-4. $Df(0) h = -h_3$ olur ve sağ tersi $R s = (0, 0, -s)$ dönüşümüdür. Dolayısıyla $0$ civarındaki her yuvarın görüntüsü $0$ civarında bir aralık içerir; $f(0, 0, -s) = s$ olması da bunu gösterir. Dönüşüm $0$ civarında bire bir değildir: $f$, $x_3 = x_1^2 + x_2^2$ yüzeyinin tamamında $0$'dır.
+4. $Df(0) h = -h_3$ olur ve sağ tersi $R s = (0, 0, -s)$ dönüşümüdür. Dolayısıyla $0$ civarındaki her yuvarın görüntüsü $0$ civarında bir aralık içerir; $f(0, 0, -s) = s$ olması da bunu gösterir. Dönüşüm $0$ civarında birebir değildir: $f$, $x_3 = x_1^2 + x_2^2$ yüzeyinin tamamında $0$'dır.
 :::
 
 ::: solution exr:bder-kantorovich

@@ -56,7 +56,7 @@ Eğim $(1 - 0)/(0 - (-1)) = 1$'dir, bu yüzden $x_3 = 1 - (-1) - 0 = 2$ ve $y_3 
 :::
 
 ::: solution exr:cubc-p2-f3
-Dokuz tane $[x : y : 1]$ noktası ile $[0 : 1 : 0]$, $[1 : 1 : 0]$, $[2 : 1 : 0]$ ve $[1 : 0 : 0]$ noktaları: toplam on üç nokta. Bir doğrunun $3^2 - 1 = 8$ sıfır olmayan vektörü vardır ve her noktaya ikişer tane düşer, yani 4 nokta. Doğrular, bir çarpana kadar sıfır olmayan $(a, b, c)$ üçlüleridir, bu yüzden 13 tanedir.
+Dokuz tane $[x : y : 1]$ noktası ile $[0 : 1 : 0]$, $[1 : 1 : 0]$, $[2 : 1 : 0]$ ve $[1 : 0 : 0]$ noktaları: toplam on üç nokta. Bir doğrunun $3^2 - 1 = 8$ sıfır olmayan vektörü vardır ve her noktaya ikişer tane düşer, yani 4 nokta. Doğrular, bir çarpan farkıyla sıfır olmayan $(a, b, c)$ üçlüleridir, bu yüzden 13 tanedir.
 :::
 
 ::: solution exr:cubc-node-check
@@ -96,7 +96,7 @@ $f = y^2 - x^3 - x^2$ için tekil bir noktada $y = 0$, $x^2(x + 1) = 0$ ve $x(3x
 :::
 
 ::: solution exr:cubc-pq-count
-$\mathbb{F}_q^3$ içindeki sıfır olmayan vektörlerin sayısı $q^3 - 1$'dir ve her nokta, bunlardan birinin $q - 1$ sıfır olmayan katından oluşan kümedir. Yani $(q^3 - 1)/(q - 1) = q^2 + q + 1$ nokta vardır. Bir doğru, bir çarpana kadar sıfır olmayan bir $(a, b, c)$ ile verilir, bu yüzden doğru sayısı da aynıdır. Bir doğru 2 boyutlu bir alt uzaydır ve $q^2 - 1$ sıfır olmayan vektörü vardır, bu yüzden $(q^2 - 1)/(q - 1) = q + 1$ noktası vardır. Dual olarak her noktadan $q + 1$ doğru geçer.
+$\mathbb{F}_q^3$ içindeki sıfır olmayan vektörlerin sayısı $q^3 - 1$'dir ve her nokta, bunlardan birinin $q - 1$ sıfır olmayan katından oluşan kümedir. Yani $(q^3 - 1)/(q - 1) = q^2 + q + 1$ nokta vardır. Bir doğru, bir çarpan farkıyla sıfır olmayan bir $(a, b, c)$ ile verilir, bu yüzden doğru sayısı da aynıdır. Bir doğru 2 boyutlu bir alt uzaydır ve $q^2 - 1$ sıfır olmayan vektörü vardır, bu yüzden $(q^2 - 1)/(q - 1) = q + 1$ noktası vardır. Dual olarak her noktadan $q + 1$ doğru geçer.
 :::
 
 ::: solution exr:cubc-e4-multiples
@@ -118,7 +118,7 @@ $p \in K^3$ için $P = [p]$ olsun. $P \neq Q$ ise $q \in K^3$ için $Q = [q]$ al
 ::: solution exr:cubc-weierstrass-smooth-proof
 $O$ noktası tekil değildir (@ex:cubc-o-flex). $h = y^2 - f(x)$ ile @thm:cubc-singular-test gereğince bir $(a, b)$ noktası ancak ve ancak $2b = 0$, $f(a) = b^2$ ve $f'(a) = 0$ ise tekildir. $2 \neq 0$ olduğundan bu, $b = 0$ ve $a$'nın $f$'nin katlı kökü olması demektir (@thm:sepn-multiple-root); bu durum ancak ve ancak $\Delta(f) \neq 0$ ise dışlanır.
 
-Şimdi tek $p$ için $\mathbb{F}_p$ üzerindeki $f$ polinomunun katlı bir $\alpha$ köküne sahip olduğunu varsayalım. $f = (x - \alpha)^3$ ve $p \neq 3$ ise $-3\alpha \in \mathbb{F}_p$ olduğundan $\alpha \in \mathbb{F}_p$ bulunur. $p = 3$ için $\alpha^3 = c \in \mathbb{F}_3$ ve $c^3 = c$, bu yüzden küp alma bire bir olduğundan $\alpha = c$. Aksi halde $\beta \neq \alpha$ için $f = (x - \alpha)^2(x - \beta)$ olur ve $\mathbb{F}_p[x]$ içinde Öklid algoritmasıyla hesaplanan $\gcd(f, f') = x - \alpha$ olduğundan $\alpha \in \mathbb{F}_p$.
+Şimdi tek $p$ için $\mathbb{F}_p$ üzerindeki $f$ polinomunun katlı bir $\alpha$ köküne sahip olduğunu varsayalım. $f = (x - \alpha)^3$ ve $p \neq 3$ ise $-3\alpha \in \mathbb{F}_p$ olduğundan $\alpha \in \mathbb{F}_p$ bulunur. $p = 3$ için $\alpha^3 = c \in \mathbb{F}_3$ ve $c^3 = c$, bu yüzden küp alma birebir olduğundan $\alpha = c$. Aksi halde $\beta \neq \alpha$ için $f = (x - \alpha)^2(x - \beta)$ olur ve $\mathbb{F}_p[x]$ içinde Öklid algoritmasıyla hesaplanan $\gcd(f, f') = x - \alpha$ olduğundan $\alpha \in \mathbb{F}_p$.
 :::
 
 ::: solution exr:cubc-bezout-conic-param
@@ -126,7 +126,7 @@ $B(u, v) = u^{\mathsf T}Sv$ olsun, böylece $G(u + v) = G(u) + 2B(u, v) + G(v)$.
 
 1. $G = 0$ bir $U$ düzleminde ise $2 \neq 0$ olduğundan $U$ üzerinde $B = 0$ olur. O zaman $S$, $U$'yu $U$'ya ortogonal vektörlerin oluşturduğu 1 boyutlu alt uzayın içine gönderir, bu da $S$'nin tersinir olmasıyla çelişir.
 2. $a = G(v)$ ve $b = -2B(p_0, v)$ alın. O zaman $G(ap_0 + bv) = 2abB(p_0, v) + b^2G(v) = b\,(2aB(p_0, v) + bG(v)) = b\,(2G(v)B(p_0, v) - 2B(p_0, v)G(v)) = 0$. $b \neq 0$ ise $v \notin Kp_0$ olduğundan $\varphi \neq 0$. $b = 0$ ve $G(v) = 0$ ise $[p_0]$ ve $[v]$ noktalarından geçen doğru $Q$ içinde kalırdı, bu da madde 1 ile çelişir.
-3. $[\varphi(v)] = [p_0]$ ancak ve ancak $B(p_0, v) = 0$ ise olur ve bu, $p_0 \notin W$ ve $Sp_0 \neq 0$ olduğundan $W$'nin tek bir $[v]$ noktasında gerçekleşir. $Q$'nun $[p_0]$'dan farklı bir $R$ noktası, $[p_0]$'dan geçen tek bir doğru üzerindedir ve bu doğru $W$'yi tek bir $[v]$ noktasında keser. O doğru üzerinde $b\,(2aB(p_0, v) + bG(v))$ ifadesinin iki kökü $[p_0]$ ve $[\varphi(v)]$'dir, bu yüzden $[\varphi(v)] = R$. $[p_0]$'dan geçen farklı doğrular yalnızca $[p_0]$'da kesişir, bu yüzden o noktadan başka farklı $[v]$ noktaları farklı görüntüler verir ve dönüşüm bire bir örtendir.
+3. $[\varphi(v)] = [p_0]$ ancak ve ancak $B(p_0, v) = 0$ ise olur ve bu, $p_0 \notin W$ ve $Sp_0 \neq 0$ olduğundan $W$'nin tek bir $[v]$ noktasında gerçekleşir. $Q$'nun $[p_0]$'dan farklı bir $R$ noktası, $[p_0]$'dan geçen tek bir doğru üzerindedir ve bu doğru $W$'yi tek bir $[v]$ noktasında keser. O doğru üzerinde $b\,(2aB(p_0, v) + bG(v))$ ifadesinin iki kökü $[p_0]$ ve $[\varphi(v)]$'dir, bu yüzden $[\varphi(v)] = R$. $[p_0]$'dan geçen farklı doğrular yalnızca $[p_0]$'da kesişir, bu yüzden o noktadan başka farklı $[v]$ noktaları farklı görüntüler verir ve dönüşüm birebir örtendir.
 :::
 
 ::: solution exr:cubc-nine-flexes

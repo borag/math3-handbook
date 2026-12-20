@@ -138,7 +138,7 @@ $m = [G : H] \geq 2$ olsun. @prop:act-class-size gereğince $H$'nin $[G : N_G(H)
 
 ::: solution exr:act-stabilizer-conjugate
 1. $h \in G_x$ ise $(ghg^{-1}) \cdot (g \cdot x) = g \cdot (h \cdot x) = g \cdot x$, yani $g G_x g^{-1} \subseteq G_{g \cdot x}$. Öbür içermeyi elde etmek için bunu $g^{-1}$ ve $g \cdot x$ noktasına uygulayın.
-2. $g \cdot x = x$ ise $(hgh^{-1}) \cdot (h \cdot x) = h \cdot x$. Yani $h \cdot X^g \subseteq X^{hgh^{-1}}$ ve öbür içerme $h^{-1}$ ile gelir. $x \mapsto h \cdot x$ dönüşümü bire bir örtendir, bu yüzden iki kümenin büyüklüğü aynıdır.
+2. $g \cdot x = x$ ise $(hgh^{-1}) \cdot (h \cdot x) = h \cdot x$. Yani $h \cdot X^g \subseteq X^{hgh^{-1}}$ ve öbür içerme $h^{-1}$ ile gelir. $x \mapsto h \cdot x$ dönüşümü birebir örtendir, bu yüzden iki kümenin büyüklüğü aynıdır.
 3. Çekirdek, bütün $G_y$ sabitleyenlerinin kesişimidir. Etki geçişli olduğunda her $y$, bir $g$ için $g \cdot x$ biçimindedir ve 1. madde gereğince $G_{g \cdot x} = g G_x g^{-1}$'dir.
 :::
 

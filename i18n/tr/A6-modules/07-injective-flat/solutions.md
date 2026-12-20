@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:injf-injective
-1. $\mathbb{Z}/3$ grubunu $1 \mapsto 3$ ile $\mathbb{Z}/9$ içine yerleştirin. Bir $C$ tümleyeninin mertebesi $3$ olurdu ve $C$'nin $\{0, 3, 6\}$ ile kesişimi $0$ olurdu. Ama $\{0, 3, 6\}$, devirli $\mathbb{Z}/9$ grubunun mertebesi $3$ olan tek alt grubudur. Bu yüzden bu bire bir dönüşüm ayrışmaz.
+1. $\mathbb{Z}/3$ grubunu $1 \mapsto 3$ ile $\mathbb{Z}/9$ içine yerleştirin. Bir $C$ tümleyeninin mertebesi $3$ olurdu ve $C$'nin $\{0, 3, 6\}$ ile kesişimi $0$ olurdu. Ama $\{0, 3, 6\}$, devirli $\mathbb{Z}/9$ grubunun mertebesi $3$ olan tek alt grubudur. Bu yüzden bu birebir dönüşüm ayrışmaz.
 2. Bir $g$ genişlemesi için $3g(1) = g(3) = 1$ olur, yani $g(1) = 1/3$. Tek bir genişleme vardır: $g(x) = x/3$.
 3. $E$'nin birim dönüşümü, her $e \in E$ için $r(e) = e$ olan bir $r: B \to E$ dönüşümüne genişler. O zaman $fr$, $f$'yi genişleten bir $B \to M$ homomorfizmasıdır.
 :::
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:injf-flat
-1. $\mathbb{Z}$ üzerinde $3$ ile çarpma bire birdir. $\mathbb{Z} \oplus \mathbb{Z}/3$ ile tensörlenince, $\mathbb{Z} \oplus \mathbb{Z}/3$ üzerinde $3$ ile çarpma olur ve bu, $(0, 1)$'i $0$'a gönderir.
+1. $\mathbb{Z}$ üzerinde $3$ ile çarpma birebirdir. $\mathbb{Z} \oplus \mathbb{Z}/3$ ile tensörlenince, $\mathbb{Z} \oplus \mathbb{Z}/3$ üzerinde $3$ ile çarpma olur ve bu, $(0, 1)$'i $0$'a gönderir.
 2. $\mathbb{Z}[1/2]$ ve $\mathbb{Z}^3 \oplus \mathbb{Q}$ burulmasızdır, bu yüzden @thm:injf-flat-torsion-free gereğince düzdür. $\mathbb{Q}/\mathbb{Z}$ burulma içerir, bu yüzden düz değildir.
 3. @prop:tnsm-unit gereğince $\mathbb{Z}/4 \otimes \mathbb{Z}/2 \cong \mathbb{Z}/2$ ve $\mathbb{Z}/2 \otimes \mathbb{Z}/2 \cong \mathbb{Z}/2$, $0$ değildir. Dönüşüm $1 \otimes 1$'i $2 \otimes 1 = 1 \otimes 2 = 0$'a gönderir. Yani sıfırdan farklı bir grup üzerinde $0$'dır ve $\mathbb{Z}/2$, düz bir $\mathbb{Z}/4$-modül değildir.
 :::
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:injf-local
-1. $f_{(2)}$, $\mathbb{Z}/4$ üzerinde $2$ ile çarpmadır ve $2$'yi sıfırlar. $f_{(3)}$, $\mathbb{Z}/3$ üzerinde $2$ ile çarpmadır ve bire bir ve örtendir. Diğer asallarda iki taraf da $0$'dır. Yani $p = 2$ tek asaldır.
+1. $f_{(2)}$, $\mathbb{Z}/4$ üzerinde $2$ ile çarpmadır ve $2$'yi sıfırlar. $f_{(3)}$, $\mathbb{Z}/3$ üzerinde $2$ ile çarpmadır ve birebir ve örtendir. Diğer asallarda iki taraf da $0$'dır. Yani $p = 2$ tek asaldır.
 2. $p \neq q$ sayısı $S = \mathbb{Z} \setminus q\mathbb{Z}$ içindedir ve $\mathbb{Z}/p$'yi sıfırlar. Bu yüzden $M_{(q)} \cong (\mathbb{Z}/q)_{(q)} \cong \mathbb{Z}/q$.
 3. $p = 2$ ve $p = 3$ için $6$ sayısı $\mathbb{Z}_{(p)}$ içinde tersinir değildir, bu yüzden $1$ görüntüde değildir. Diğer asallarda $6$ tersinirdir ve $f_{(p)}$ örtendir. @thm:injf-local-global gereğince $f$ örten değildir.
 :::
@@ -83,7 +83,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:injf-products
-1. $i: A \to B$ bire bir ve $f: A \to \prod_k E_k$ olsun. Her $f_k = \pi_k f$ koordinatı bir $g_k: B \to E_k$ dönüşümüne genişler. $g = (g_k)$ dönüşümü için $gi = f$.
+1. $i: A \to B$ birebir ve $f: A \to \prod_k E_k$ olsun. Her $f_k = \pi_k f$ koordinatı bir $g_k: B \to E_k$ dönüşümüne genişler. $g = (g_k)$ dönüşümü için $gi = f$.
 2. $E = E' \oplus E''$ olsun ve $E'$ için içerme $\iota$, izdüşüm $\pi$ olsun. $f: A \to E'$ için $\iota f$'yi bir $g: B \to E$ dönüşümüne genişletin. O zaman $\pi g$, $f$'yi genişletir.
 3. $(\mathbb{Q}/\mathbb{Z})^{\mathbb{N}}$, injektif modüllerin çarpımıdır. $\mathbb{Q} \oplus \mathbb{Z}$ injektif olsaydı, 2. madde gereğince $\mathbb{Z}$ toplam terimi de injektif olurdu.
 :::
@@ -95,8 +95,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:injf-local-groups
-1. $\mathbb{Q}$ içinde sıfırdan farklı hiçbir $s$ sıfırdan farklı bir elemanı sıfırlamaz, bu yüzden $\lambda$ bire birdir. Ayrıca $x/s = (x/s)/1$, bu yüzden $\lambda$ örtendir. $\mathbb{Z}(q^\infty)$ içinde her eleman $q$'nun bir kuvvetiyle sıfırlanır ve bu kuvvet $S$ içindedir. Bu yüzden yerelleştirme $0$'dır.
-2. @thm:injf-localization-tensor ve @prop:tnsm-direct-sums gereğince yerelleştirme direkt toplamları korur. @prop:injf-prufer önermesinin 3. maddesi ve 1. maddeyle $(\mathbb{Q}/\mathbb{Z})_{(p)} \cong \mathbb{Z}(p^\infty)_{(p)}$. $\mathbb{Z}(p^\infty)$ üzerinde $p$ ile aralarında asal her $s$ sıfırdan farklı hiçbir elemanı sıfırlamaz. $j = 0$ ile @alg:injf-prufer gereğince $sy = x$ denkleminin bir $y$ çözümü vardır, yani $x/s = y/1$. Bu yüzden $\lambda$ bire bir ve örtendir.
+1. $\mathbb{Q}$ içinde sıfırdan farklı hiçbir $s$ sıfırdan farklı bir elemanı sıfırlamaz, bu yüzden $\lambda$ birebirdir. Ayrıca $x/s = (x/s)/1$, bu yüzden $\lambda$ örtendir. $\mathbb{Z}(q^\infty)$ içinde her eleman $q$'nun bir kuvvetiyle sıfırlanır ve bu kuvvet $S$ içindedir. Bu yüzden yerelleştirme $0$'dır.
+2. @thm:injf-localization-tensor ve @prop:tnsm-direct-sums gereğince yerelleştirme direkt toplamları korur. @prop:injf-prufer önermesinin 3. maddesi ve 1. maddeyle $(\mathbb{Q}/\mathbb{Z})_{(p)} \cong \mathbb{Z}(p^\infty)_{(p)}$. $\mathbb{Z}(p^\infty)$ üzerinde $p$ ile aralarında asal her $s$ sıfırdan farklı hiçbir elemanı sıfırlamaz. $j = 0$ ile @alg:injf-prufer gereğince $sy = x$ denkleminin bir $y$ çözümü vardır, yani $x/s = y/1$. Bu yüzden $\lambda$ birebir ve örtendir.
 3. $0 \to \mathbb{Z} \to \mathbb{Q} \to \mathbb{Q}/\mathbb{Z} \to 0$ tam dizisi yerelleştirmeden sonra her yerde tam kalır. 1. maddeyle bu, $0 \to \mathbb{Z}_{(p)} \to \mathbb{Q} \to (\mathbb{Q}/\mathbb{Z})_{(p)} \to 0$ tam dizisini verir ve 2. madde ispatı bitirir.
 :::
 
@@ -146,7 +146,7 @@ example : ∀ (q : ℚ) (n : ℕ), n ≠ 0 → ∃ r : ℚ, n • r = q := by
 ::: solution exr:injf-eckmannschopf1953
 1. $\mathbb{Q}$'nün sıfırdan farklı bir alt grubu, $a/b \neq 0$ olan bir eleman içerir ve o zaman $a = b \cdot a/b$ onun içinde sıfırdan farklı bir tam sayıdır. $\mathbb{Z}(p^\infty)$'nin sıfırdan farklı bir alt grubu, @prop:injf-prufer önermesinin 2. maddesi gereğince $H_1$'i içerir ve $H_1 \subseteq H_n$ olur; $H_n$, $\mathbb{Z}/p^n$'nin görüntüsüdür.
 2. $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$, bölünebilir olan $\mathbb{Z}(2^\infty) \oplus \mathbb{Z}(3^\infty)$ içindedir. Sıfırdan farklı bir alt grup, mertebesi $2$ ya da $3$ olan bir eleman içerir ve bu tür elemanlar yalnızca $H_1 \oplus H_1 \cong \mathbb{Z}/6$ içindedir. $\mathbb{Q}/\mathbb{Z}$'nin $\mathbb{Z}(5^\infty)$ alt grubu, $\mathbb{Z}/6$'nın görüntüsüyle $0$'da kesişir.
-3. $M$'nin esaslı olduğu bir alt modül zincirinin birleşimi yine böyledir, bu yüzden Zorn lemması $K$'yı verir. Yine Zorn lemmasıyla $L \cap K = 0$ olan maksimal bir $L \subseteq E$ seçin. O zaman $K \to E/L$ bire birdir ve $L$'nin seçimi gereğince görüntüsü esaslıdır. $E$ injektif olduğundan $K \to E$ içerme dönüşümü bir $h: E/L \to E$ dönüşümüne genişler. $h$'nin çekirdeği $K$'nın görüntüsüyle $0$'da kesişir, bu yüzden $h$ bire birdir. $h(E/L)$ görüntüsü $K$'yı içerir ve $M$ onun içinde esaslıdır. $K$'nın seçimi gereğince $h(E/L) = K$. Bu yüzden $E \to E/L \to K$, $K$ üzerinde birim dönüşümdür ve $K$, $E$'nin bir toplam terimidir. @exr:injf-products gereğince $K$ injektiftir.
+3. $M$'nin esaslı olduğu bir alt modül zincirinin birleşimi yine böyledir, bu yüzden Zorn lemması $K$'yı verir. Yine Zorn lemmasıyla $L \cap K = 0$ olan maksimal bir $L \subseteq E$ seçin. O zaman $K \to E/L$ birebirdir ve $L$'nin seçimi gereğince görüntüsü esaslıdır. $E$ injektif olduğundan $K \to E$ içerme dönüşümü bir $h: E/L \to E$ dönüşümüne genişler. $h$'nin çekirdeği $K$'nın görüntüsüyle $0$'da kesişir, bu yüzden $h$ birebirdir. $h(E/L)$ görüntüsü $K$'yı içerir ve $M$ onun içinde esaslıdır. $K$'nın seçimi gereğince $h(E/L) = K$. Bu yüzden $E \to E/L \to K$, $K$ üzerinde birim dönüşümdür ve $K$, $E$'nin bir toplam terimidir. @exr:injf-products gereğince $K$ injektiftir.
 :::
 
 ::: solution exr:injf-baer1940
@@ -157,7 +157,7 @@ example : ∀ (q : ℚ) (n : ℕ), n ≠ 0 → ∃ r : ℚ, n • r = q := by
 :::
 
 ::: solution exr:injf-lambek1964
-1. @thm:hadj-adjunction gereğince $\operatorname{Hom}_R(-, \operatorname{Hom}_R(N, E)) \cong \operatorname{Hom}_R(- \otimes_R N, E)$. $N$ düz ise sağ taraf bire bir dönüşümleri örten dönüşümlere götürür. Tersine, @thm:injf-enough-injectives gereğince injektif olan $E = \operatorname{Hom}_{\mathbb{Z}}(R, \mathbb{Q}/\mathbb{Z})$ alın. O zaman $\operatorname{Hom}_R(N, E) \cong \operatorname{Hom}_{\mathbb{Z}}(R \otimes_R N, \mathbb{Q}/\mathbb{Z}) \cong N^+$ ve @prop:injf-lambek uygulanır.
+1. @thm:hadj-adjunction gereğince $\operatorname{Hom}_R(-, \operatorname{Hom}_R(N, E)) \cong \operatorname{Hom}_R(- \otimes_R N, E)$. $N$ düz ise sağ taraf birebir dönüşümleri örten dönüşümlere götürür. Tersine, @thm:injf-enough-injectives gereğince injektif olan $E = \operatorname{Hom}_{\mathbb{Z}}(R, \mathbb{Q}/\mathbb{Z})$ alın. O zaman $\operatorname{Hom}_R(N, E) \cong \operatorname{Hom}_{\mathbb{Z}}(R \otimes_R N, \mathbb{Q}/\mathbb{Z}) \cong N^+$ ve @prop:injf-lambek uygulanır.
 2. Bir sağ $R$-modül $A$ için $\varphi \mapsto (a \mapsto (n \mapsto \varphi(a \otimes n)))$ dönüşümü bir $(A \otimes_R N)^+ \cong \operatorname{Hom}_R(A, N^+)$ izomorfizmasıdır. İspatı, tarafları değiştirilmiş @thm:hadj-adjunction ispatıdır. @prop:injf-character önermesinin 2. maddesiyle birlikte @prop:injf-lambek ispatı hiçbir değişiklik olmadan uygulanır.
-3. Bir $\mathbb{Z}/2 \to \mathbb{Q}/\mathbb{Z}$ homomorfizması $1$'i $0$'a ya da $1/2$'ye gönderir, bu yüzden $(\mathbb{Z}/2)^+ \cong \mathbb{Z}/2$. $\mathbb{Z}/4$ üzerinde injektif değildir, çünkü $\mathbb{Z}/4$ içine giden $1 \mapsto 2$ bire bir dönüşümü ayrışmaz: mertebesi $2$ olan tek alt grup $\{0, 2\}$'dir. Bu yüzden $\mathbb{Z}/2$ düz değildir; @chk:injf-flat bunu bulmuştu.
+3. Bir $\mathbb{Z}/2 \to \mathbb{Q}/\mathbb{Z}$ homomorfizması $1$'i $0$'a ya da $1/2$'ye gönderir, bu yüzden $(\mathbb{Z}/2)^+ \cong \mathbb{Z}/2$. $\mathbb{Z}/4$ üzerinde injektif değildir, çünkü $\mathbb{Z}/4$ içine giden $1 \mapsto 2$ birebir dönüşümü ayrışmaz: mertebesi $2$ olan tek alt grup $\{0, 2\}$'dir. Bu yüzden $\mathbb{Z}/2$ düz değildir; @chk:injf-flat bunu bulmuştu.
 :::

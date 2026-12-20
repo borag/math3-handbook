@@ -1,5 +1,5 @@
 ---
-title: Kapalı kümeler, yığılma noktaları ve izole noktalar
+title: Kapalı kümeler, yığılma noktaları ve yalıtılmış noktalar
 source: content/N3-real-analysis/02-open-closed/03-mtop-closed-sets.md
 source_hash: "272125a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -44,24 +44,24 @@ Düzlemin kapalı bir $F$ kümesi. Kenarı $F$'ye ait olduğu için düz çizgiy
 $F$, $[0, 1]$ üzerinde $f(0) = 0$ olan sürekli $f$ fonksiyonlarının kümesi olsun. $d_\infty$ düzgün uzaklığıyla $F$ kapalı bir kümedir. $f_n \in F$ ve $d_\infty(f_n, f) \to 0$ ise $|f(0)| = |f(0) - f_n(0)| \le d_\infty(f_n, f) \to 0$ olur, yani $f(0) = 0$. @prop:ms-l1-distance içindeki $L^1$ uzaklığı $d_1$ ile $F$ kapalı değildir. $f_n(x) = \min(nx, 1)$ fonksiyonları $F$ içindedir, sabit $1$ fonksiyonu ise değildir. Grafikleri arasındaki alan bir üçgendir, bu yüzden $d_1(f_n, 1) = \tfrac{1}{2n} \to 0$.
 :::
 
-## Yığılma noktaları ve izole noktalar
+## Yığılma noktaları ve yalıtılmış noktalar
 
 ::: definition def:mtop-limit-point (Yığılma noktası)
 $A \subseteq X$ olsun. Her $B(x, r)$ yuvarı $A$'nın $x$'ten farklı bir noktasını içeriyorsa, $x \in X$ noktasına $A$'nın **yığılma noktası** (limit point) denir.
 :::
 
-::: definition def:mtop-isolated-point (İzole nokta)
-Bir $B(a, r)$ yuvarı $A$'nın $a$'dan başka hiçbir noktasını içermiyorsa, $a \in A$ noktasına $A$'nın **izole nokta**sı (isolated point) denir.
+::: definition def:mtop-isolated-point (Yalıtılmış nokta)
+Bir $B(a, r)$ yuvarı $A$'nın $a$'dan başka hiçbir noktasını içermiyorsa, $a \in A$ noktasına $A$'nın **yalıtılmış nokta**sı (isolated point) denir.
 :::
 
-$A$'nın bir yığılma noktası $A$ içinde olmak zorunda değildir ve $A$'nın her noktası ya $A$'nın bir yığılma noktasıdır ya da $A$'nın bir izole noktasıdır. $\mathbb{R}$ içinde $[0, 1]$'in her noktası $(0, 1)$'in bir yığılma noktasıdır. $\mathbb{Z}$'nin her noktası $\mathbb{Z}$'nin bir izole noktasıdır ve $\mathbb{Z}$'nin yığılma noktası yoktur. Her gerçek sayı $\mathbb{Q}$'nun bir yığılma noktasıdır. Ayrık metrikte hiçbir kümenin yığılma noktası yoktur.
+$A$'nın bir yığılma noktası $A$ içinde olmak zorunda değildir ve $A$'nın her noktası ya $A$'nın bir yığılma noktasıdır ya da $A$'nın bir yalıtılmış noktasıdır. $\mathbb{R}$ içinde $[0, 1]$'in her noktası $(0, 1)$'in bir yığılma noktasıdır. $\mathbb{Z}$'nin her noktası $\mathbb{Z}$'nin bir yalıtılmış noktasıdır ve $\mathbb{Z}$'nin yığılma noktası yoktur. Her gerçek sayı $\mathbb{Q}$'nun bir yığılma noktasıdır. Ayrık metrikte hiçbir kümenin yığılma noktası yoktur.
 
-::: example ex:mtop-limit-isolated (Bir kümenin yığılma noktaları ve izole noktaları)
-$\mathbb{R}$ içinde $A = [0, 1) \cup \{2\} \cup \{ 4 - \tfrac1n : n \ge 1 \}$ olsun. $A$'nın yığılma noktaları $[0, 1]$'in noktaları ve $4$ noktasıdır. $A$'nın izole noktaları $2$ ve $3, 3\tfrac12, 3\tfrac23, \dots$ noktalarıdır (@fig:mtop-limit-isolated). $1$ noktası ve $4$ noktası $A$ içinde olmayan yığılma noktalarıdır.
+::: example ex:mtop-limit-isolated (Bir kümenin yığılma noktaları ve yalıtılmış noktaları)
+$\mathbb{R}$ içinde $A = [0, 1) \cup \{2\} \cup \{ 4 - \tfrac1n : n \ge 1 \}$ olsun. $A$'nın yığılma noktaları $[0, 1]$'in noktaları ve $4$ noktasıdır. $A$'nın yalıtılmış noktaları $2$ ve $3, 3\tfrac12, 3\tfrac23, \dots$ noktalarıdır (@fig:mtop-limit-isolated). $1$ noktası ve $4$ noktası $A$ içinde olmayan yığılma noktalarıdır.
 :::
 
 ::: figure fig:mtop-limit-isolated {fig=n3-mtop-limit-isolated width=0.85}
-Doğru üzerinde $A = [0, 1) \cup \{2\} \cup \{ 4 - 1/n : n \ge 1 \}$ kümesi. Yığılma noktaları $[0, 1]$'in noktaları ve $4$ noktasıdır, bunlar doğrunun altında çizilmiştir. Dolu noktalarla çizilen izole noktaları $2$ ve $4$'e doğru sıkışan $4 - 1/n$ noktalarıdır.
+Doğru üzerinde $A = [0, 1) \cup \{2\} \cup \{ 4 - 1/n : n \ge 1 \}$ kümesi. Yığılma noktaları $[0, 1]$'in noktaları ve $4$ noktasıdır, bunlar doğrunun altında çizilmiştir. Dolu noktalarla çizilen yalıtılmış noktaları $2$ ve $4$'e doğru sıkışan $4 - 1/n$ noktalarıdır.
 :::
 
 ::: proposition prop:mtop-limit-point-sequence (Dizilerle yığılma noktaları)

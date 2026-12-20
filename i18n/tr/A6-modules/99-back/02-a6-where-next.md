@@ -14,7 +14,7 @@ Bir $k$ cismi üzerinde sonlu bir $G$ grubunun temsili, $k[G]$ grup cebiri üzer
 
 ## A7 Değişmeli Cebir
 
-Bölüm 7 modülleri lokalize etti, Bölüm 12 Nakayama lemmasını ispatladı. A7 bunları değişmeli halkaların gündelik araçları yapar. Asal idealleri ve spektrumu, yassı modülleri ve Bölüm 7'deki yerel özellikleri derinlemesine, tam genişlemeleri, Dedekind bölgelerini ve ideallerin çarpanlarına ayrılmasını ve bir halkanın boyutunu inceler. Ayrıca polinom halkalarının idealleriyle Gröbner tabanları kullanarak hesap yapar. Bu tabanlar Öklid algoritmasını ve Gauss yok etmesini çok değişkenli polinomlara genişletir. Bu kitabın yanında A5 Galois Kuramı da gerekir.
+Bölüm 7 modülleri lokalize etti, Bölüm 12 Nakayama lemmasını ispatladı. A7 bunları değişmeli halkaların gündelik araçları yapar. Asal idealleri ve spektrumu, yassı modülleri ve Bölüm 7'deki yerel özellikleri derinlemesine, tam genişlemeleri, Dedekind bölgelerini ve ideallerin çarpanlarına ayrılmasını ve bir halkanın boyutunu inceler. Ayrıca polinom halkalarının idealleriyle Gröbner tabanları kullanarak hesap yapar. Bu tabanlar Öklid algoritmasını ve Gauss yok etmesini çok değişkenli polinomlara genişletir. Bu kitabın yanında A5 Galois Teorisi da gerekir.
 
 ## A9 Lie Cebirleri
 
@@ -22,7 +22,7 @@ Bir Lie cebiri bir modül üzerinde etki eder ve onun modülleri bir halkanın, 
 
 ## A10 Homolojik Cebir
 
-Bölüm 3 serbest ve projektif çözülümleri kurdu, Bölüm 7 her modülü bir injektif modülün içine koydu, Bölüm 5 ve 6 tensör çarpımının sağdan tam, Hom'un soldan tam olduğunu gösterdi. A10 bunların tam olmaktan ne kadar uzak olduğunu ölçer. Türetilmiş funktörler $\operatorname{Tor}$ ve $\operatorname{Ext}$'i çözülümlerden tanımlar, çözülümün seçimine bağlı olmadıklarını ispatlar ve onları $\mathbb{Z}$-modülleri ve $k[x]$-modülleri için hesaplar. Bunları grupların genişlemelerini sınıflandıran grup kohomolojisi için kullanır ve spektral diziler kurar. Bu kitabın yanında F6 Kategori Kuramı da gerekir.
+Bölüm 3 serbest ve projektif çözülümleri kurdu, Bölüm 7 her modülü bir injektif modülün içine koydu, Bölüm 5 ve 6 tensör çarpımının sağdan tam, Hom'un soldan tam olduğunu gösterdi. A10 bunların tam olmaktan ne kadar uzak olduğunu ölçer. Türetilmiş funktörler $\operatorname{Tor}$ ve $\operatorname{Ext}$'i çözülümlerden tanımlar, çözülümün seçimine bağlı olmadıklarını ispatlar ve onları $\mathbb{Z}$-modülleri ve $k[x]$-modülleri için hesaplar. Bunları grupların genişlemelerini sınıflandıran grup kohomolojisi için kullanır ve spektral diziler kurar. Bu kitabın yanında F6 Kategori Teorisi da gerekir.
 
 ## A18 Değişmeli Olmayan Halkalar
 
@@ -30,4 +30,4 @@ Bölüm 11'den Bölüm 14'e kadar yarı basite yakın halkalar incelendi. A18 on
 
 ## Bu kitabın yanında
 
-A5 Galois Kuramı ve F6 Kategori Kuramı da üçüncü yıl kitaplarıdır. A5 cisim genişlemelerini ve Galois gruplarını inceler. Bölüm 5'teki cisimlerin tensör çarpımları ve Bölüm 13'te adı geçen çapraz çarpımlar orada Galois gruplarıyla geri gelir. F6 kategorilerin, funktörlerin ve doğal dönüşümlerin dilini verir. Bölüm 6'daki eşleniklik ve Bölüm 14'teki Morita teoremi bu dilde genel teoremlerin özel hâlleridir. İki kitap bu kitabın alanını daha derinlemesine kapsar: Lam'ın modüller ve halkalar üzerine dersleri [@lam1999] ve Anderson ile Fuller'ın halkalar ve modül kategorileri üzerine kitabı [@andersonfuller1992].
+A5 Galois Teorisi ve F6 Kategori Teorisi da üçüncü yıl kitaplarıdır. A5 cisim genişlemelerini ve Galois gruplarını inceler. Bölüm 5'teki cisimlerin tensör çarpımları ve Bölüm 13'te adı geçen çapraz çarpımlar orada Galois gruplarıyla geri gelir. F6 kategorilerin, funktörlerin ve doğal dönüşümlerin dilini verir. Bölüm 6'daki eşleniklik ve Bölüm 14'teki Morita teoremi bu dilde genel teoremlerin özel hâlleridir. İki kitap bu kitabın alanını daha derinlemesine kapsar: Lam'ın modüller ve halkalar üzerine dersleri [@lam1999] ve Anderson ile Fuller'ın halkalar ve modül kategorileri üzerine kitabı [@andersonfuller1992].

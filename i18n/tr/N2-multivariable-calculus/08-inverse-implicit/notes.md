@@ -16,7 +16,7 @@ Sistemler için Newton yöntemi, Newton ve Raphson'un tek denklem için gelişti
 
 ## Buradan nereye
 
-Bölüm 9, Lagrange çarpanlarını temellendirmek için kapalı fonksiyon teoremini kullanır: bir regüler değerin düzey kümesinde, @prop:tangent-space-kernel önermesindeki teğet uzay, hareket edebileceğiniz yönlerin kümesidir. Bir ekstremumda fonksiyonun gradyanı bu uzaya diktir. Bölüm 11, katlı integralde değişken değiştirmeyi bir difeomorfizmayla yapar ve ters fonksiyon teoremi bir dönüşümün ne zaman difeomorfizma olduğunu söyler. Regüler değerlerin düzey kümeleri, diferansiyel geometrinin ana nesneleri olan manifoldların ilk örnekleridir ve ters fonksiyon teoremi ile kapalı fonksiyon teoremi, manifold kuramını işleten araçlardır. Sistemler için Newton yöntemi, sayısal analizde doğrusal olmayan denklemlerin standart çözücüsüdür ve optimizasyon ile diferansiyel denklemler ciltlerinde yeniden karşımıza çıkar.
+Bölüm 9, Lagrange çarpanlarını temellendirmek için kapalı fonksiyon teoremini kullanır: bir regüler değerin düzey kümesinde, @prop:tangent-space-kernel önermesindeki teğet uzay, hareket edebileceğiniz yönlerin kümesidir. Bir ekstremumda fonksiyonun gradyanı bu uzaya diktir. Bölüm 11, katlı integralde değişken değiştirmeyi bir difeomorfizmayla yapar ve ters fonksiyon teoremi bir dönüşümün ne zaman difeomorfizma olduğunu söyler. Regüler değerlerin düzey kümeleri, diferansiyel geometrinin ana nesneleri olan manifoldların ilk örnekleridir ve ters fonksiyon teoremi ile kapalı fonksiyon teoremi, manifold teorisini işleten araçlardır. Sistemler için Newton yöntemi, sayısal analizde doğrusal olmayan denklemlerin standart çözücüsüdür ve optimizasyon ile diferansiyel denklemler ciltlerinde yeniden karşımıza çıkar.
 
 ## Başka kitaplar
 

@@ -23,7 +23,7 @@ $f$, iki toplam terimini de kendi içine gönderir. $\ker f^n$ üzerinde $f$ nil
 $$ m = \bigl(m - f^n(y)\bigr) + f^n(y) , $$
 burada birinci terim $\ker f^n$ içinde, ikinci terim $f^n(M)$ içindedir. Demek ki toplam direkttir ve $M$'ye eşittir.
 
-$f^n(x) = 0$ ise $f^n(f(x)) = 0$ olur. Ayrıca $f(f^n(M)) = f^{n+1}(M) \subseteq f^n(M)$ geçerlidir. Böylece $f$, iki toplam terimini de kendi içine gönderir ve $f^n$, $\ker f^n$ üzerinde $0$'dır. $f^n(M)$ üzerinde $f$ örtendir, çünkü $f(f^n(M)) = f^{n+1}(M) = f^n(M)$. Aynı zamanda bire birdir, çünkü $\ker f \cap f^n(M) \subseteq \ker f^n \cap f^n(M) = 0$.
+$f^n(x) = 0$ ise $f^n(f(x)) = 0$ olur. Ayrıca $f(f^n(M)) = f^{n+1}(M) \subseteq f^n(M)$ geçerlidir. Böylece $f$, iki toplam terimini de kendi içine gönderir ve $f^n$, $\ker f^n$ üzerinde $0$'dır. $f^n(M)$ üzerinde $f$ örtendir, çünkü $f(f^n(M)) = f^{n+1}(M) = f^n(M)$. Aynı zamanda birebirdir, çünkü $\ker f \cap f^n(M) \subseteq \ker f^n \cap f^n(M) = 0$.
 :::
 
 ::: example ex:flen-fitting-matrix ($3 \times 3$ bir matris)

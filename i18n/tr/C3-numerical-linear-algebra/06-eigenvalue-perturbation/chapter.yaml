@@ -1,4 +1,4 @@
-title: Özdeğerler için pertürbasyon kuramı
+title: Özdeğerler için pertürbasyon teorisi
 budget: 26
 concepts: [left-eigenvector, departure-from-normality, canonical-angles, pseudospectrum, field-of-values, numerical-abscissa, transient-growth]
 figures: [c3-ept-opening, c3-ept-random-perturbations, c3-ept-bauer-fike, c3-ept-weyl, c3-ept-angles, c3-ept-davis-kahan, c3-ept-pseudospectra-jordan, c3-ept-pseudospectra-grcar, c3-ept-field, c3-ept-transient]

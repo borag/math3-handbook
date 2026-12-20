@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:nlm-ellipsoids
 1. $\sqrt{3 \cdot 3.10} = 3.05$, bu da $t_{20, 0.025}$'in yaklaşık $1.46$ katıdır.
-2. $X^{\mathsf T}X$ matrisinin küçük özdeğeri $0.845$'tir, çünkü yüklerin hepsi pozitiftir ve $\mathbf{1}$ ile $\mathbf{x}$ sütunları benzer doğrultulara bakar.
+2. $X^{\mathsf T}X$ matrisinin küçük özdeğeri $0.845$'tir, çünkü yüklerin hepsi pozitiftir ve $\mathbf{1}$ ile $\mathbf{x}$ sütunları benzer yönlere bakar.
 3. Daha geniş. Bant, bütün $x$ değerlerini aynı anda kapsamak için $t_{n-2, \alpha/2}$'den büyük olan $\sqrt{2F_{2, n-2, \alpha}}$'yi kullanır.
 :::
 

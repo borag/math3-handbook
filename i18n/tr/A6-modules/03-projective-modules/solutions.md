@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:proj-z2-z4
-1. Ancak ve ancak $n$ çiftse $p(n) = 0$ olur, yani $\ker p = \{0, 2\}$. $\mathbb{Z}/2 \to 2R$, $1 \mapsto 2$ dönüşümü bire bir örtendir ve $R$-doğrusaldır, çünkü $R$ içinde $r \cdot 2 = 2(r \bmod 2)$.
+1. Ancak ve ancak $n$ çiftse $p(n) = 0$ olur, yani $\ker p = \{0, 2\}$. $\mathbb{Z}/2 \to 2R$, $1 \mapsto 2$ dönüşümü birebir örtendir ve $R$-doğrusaldır, çünkü $R$ içinde $r \cdot 2 = 2(r \bmod 2)$.
 2. $s$ bir homomorfizma olsun ve $x = s(1)$ alın. Bu durumda $2x = s(2 \cdot 1) = s(0) = 0$, yani $x \in \{0, 2\}$ ve $p(x) = 0 \neq 1$.
 3. Madde 2 gereğince $0 \to 2R \to R \xrightarrow{p} \mathbb{Z}/2 \to 0$ dizisi parçalanmaz, bu yüzden @thm:proj-equivalent içindeki biçim 2 gereğince $\mathbb{Z}/2$ projektif değildir. Madde 1 gereğince $R$'nin $2R$ alt modülüne izomorftur.
 :::
@@ -90,7 +90,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:proj-q-not-projective
-$F$, $(b_j)$ üzerinde serbest olsun ve $F = i(\mathbb{Q}) \oplus Q'$ ile $i$ bire bir olsun. Bu durumda $i(1) = \sum c_j b_j \neq 0$, yani bir $c_j \in \mathbb{Z}$ sıfırdan farklıdır. Her $t$ için $i(1) = 2^t i(2^{-t})$ ve $i(2^{-t})$'nin koordinatları tam sayıdır, bu yüzden $2^t$ her $t$ için $c_j$'yi böler. Bu, $c_j \neq 0$ için imkânsızdır. Demek ki $\mathbb{Q}$, serbest bir modülün direkt toplam terimi değildir ve @thm:proj-equivalent gereğince projektif değildir.
+$F$, $(b_j)$ üzerinde serbest olsun ve $F = i(\mathbb{Q}) \oplus Q'$ ile $i$ birebir olsun. Bu durumda $i(1) = \sum c_j b_j \neq 0$, yani bir $c_j \in \mathbb{Z}$ sıfırdan farklıdır. Her $t$ için $i(1) = 2^t i(2^{-t})$ ve $i(2^{-t})$'nin koordinatları tam sayıdır, bu yüzden $2^t$ her $t$ için $c_j$'yi böler. Bu, $c_j \neq 0$ için imkânsızdır. Demek ki $\mathbb{Q}$, serbest bir modülün direkt toplam terimi değildir ve @thm:proj-equivalent gereğince projektif değildir.
 :::
 
 ::: solution exr:proj-triangular
@@ -136,7 +136,7 @@ $I$ için @eq:proj-psi-phi, $x_1 = 2$, $x_2 = 1 + \sqrt{-5}$, $f_1(x) = -x$ ve $
 
 ::: solution exr:proj-ideal-three
 1. Bir üreteç $\alpha$, $3$'ü ve $1 + \sqrt{-5}$'i böler, bu yüzden normu $N(3) = 9$'u ve $N(1 + \sqrt{-5}) = 6$'yı böler, yani $3$'ü böler. Hiçbir elemanın normu $a^2 + 5b^2 = 3$ değildir ve normu $1$ olan eleman $\pm 1$'dir. @exr:proj-compute-ideal gereğince bu $Q$ içinde değildir, çünkü $1 \not\equiv 0 \pmod 3$.
-2. $\lambda = \tfrac{1 + \sqrt{-5}}{2}$ olsun. Bu durumda $\lambda \cdot 2 = 1 + \sqrt{-5}$ ve $\lambda(1 + \sqrt{-5}) = \tfrac{-4 + 2\sqrt{-5}}{2} = -2 + \sqrt{-5}$ ve ikisi de $Q$ içindedir. Yani $\lambda I = (1 + \sqrt{-5}, -2 + \sqrt{-5})$, $Q$ içinde yer alır ve $(1 + \sqrt{-5}) - (-2 + \sqrt{-5}) = 3$ değerini içerir, dolayısıyla $\lambda I = Q$. $\mathbb{Q}(\sqrt{-5})$ cismi içinde $\lambda \neq 0$ ile çarpma bire bir ve $R$-doğrusaldır, bu yüzden $I \cong Q$.
+2. $\lambda = \tfrac{1 + \sqrt{-5}}{2}$ olsun. Bu durumda $\lambda \cdot 2 = 1 + \sqrt{-5}$ ve $\lambda(1 + \sqrt{-5}) = \tfrac{-4 + 2\sqrt{-5}}{2} = -2 + \sqrt{-5}$ ve ikisi de $Q$ içindedir. Yani $\lambda I = (1 + \sqrt{-5}, -2 + \sqrt{-5})$, $Q$ içinde yer alır ve $(1 + \sqrt{-5}) - (-2 + \sqrt{-5}) = 3$ değerini içerir, dolayısıyla $\lambda I = Q$. $\mathbb{Q}(\sqrt{-5})$ cismi içinde $\lambda \neq 0$ ile çarpma birebir ve $R$-doğrusaldır, bu yüzden $I \cong Q$.
 3. $Q \cong I$ ve @thm:proj-ideal-not-free gereğince $I$ projektiftir ve serbest değildir.
 :::
 
@@ -147,7 +147,7 @@ $I$ için @eq:proj-psi-phi, $x_1 = 2$, $x_2 = 1 + \sqrt{-5}$, $f_1(x) = -x$ ve $
 :::
 
 ::: solution exr:proj-conjugate
-1. $\alpha: R^n e \to R^n f$ ve $\beta: R^n(1 - e) \to R^n(1 - f)$ izomorfizma olsun ve $\theta(u) = \alpha(ue) + \beta(u(1 - e))$ alın. @thm:proj-idempotent içindeki madde 2 gereğince $R^n = R^n e \oplus R^n(1 - e) = R^n f \oplus R^n(1 - f)$, bu yüzden $\theta$ bire bir örtendir. $R^n$ sol modülünün bir endomorfizmasıdır, yani bir $g \in M_n(R)$ için $\theta(u) = ug$ (@thm:lmod-end-free) ve aynı biçimde $\theta^{-1}(u) = uh$. Sonra her $u$ için $ugh = uhg = u$, yani $gh = hg = 1$.
+1. $\alpha: R^n e \to R^n f$ ve $\beta: R^n(1 - e) \to R^n(1 - f)$ izomorfizma olsun ve $\theta(u) = \alpha(ue) + \beta(u(1 - e))$ alın. @thm:proj-idempotent içindeki madde 2 gereğince $R^n = R^n e \oplus R^n(1 - e) = R^n f \oplus R^n(1 - f)$, bu yüzden $\theta$ birebir örtendir. $R^n$ sol modülünün bir endomorfizmasıdır, yani bir $g \in M_n(R)$ için $\theta(u) = ug$ (@thm:lmod-end-free) ve aynı biçimde $\theta^{-1}(u) = uh$. Sonra her $u$ için $ugh = uhg = u$, yani $gh = hg = 1$.
 2. $ueg = \theta(ue) = \alpha(ue)$, $R^n f$ içindedir, bu yüzden $uegf = ueg$. Ayrıca $u(1 - e)g = \beta(u(1 - e))$, $R^n(1 - f)$ içindedir, bu yüzden $u(1 - e)gf = 0$. Toplarsak her $u$ için $ugf = ueg$, yani $gf = eg$ ve $f = g^{-1}eg$.
 3. Bir cisim üzerinde rankı $r$ olan $e$ ve $f$ idempotentlerinin görüntülerinin boyutu $r$, tümleyenlerinin boyutu $n - r$'dir ve aynı boyutlu vektör uzayları izomorftur. Yani madde 2 gereğince $e$ ve $f$ eşleniktir. Eşlenik matrislerin rankı aynıdır.
 :::

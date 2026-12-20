@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir düzlemin her noktasında birim normal aynıdır. Eğri bir yüzeyde ise nokta hareket ettikçe normal döner ve dönme hızı yüzeyin ne kadar büküldüğünü ölçer. Gauss, kuramın başlangıç noktası olarak bu hızı seçti: her normali orijine taşıdı, böylece normalin ucu birim küre üzerinde kalır.
+Bir düzlemin her noktasında birim normal aynıdır. Eğri bir yüzeyde ise nokta hareket ettikçe normal döner ve dönme hızı yüzeyin ne kadar büküldüğünü ölçer. Gauss, teorinin başlangıç noktası olarak bu hızı seçti: her normali orijine taşıdı, böylece normalin ucu birim küre üzerinde kalır.
 
 ## Tanım
 
@@ -38,7 +38,7 @@ Paraboloidin ve eyerin görüntüsü aynıdır ama aynı biçimde eşlenmezler. 
 $$ 2 \, \langle d\mathbf{N}_{\mathbf{p}}(\mathbf{w}), \mathbf{N}(\mathbf{p}) \rangle = 0 . $$
 Demek ki $d\mathbf{N}_{\mathbf{p}}(\mathbf{w})$, $\mathbf{N}(\mathbf{p})$'ye diktir ve $d\mathbf{N}_{\mathbf{p}}$, $T_{\mathbf{p}}S$ düzlemini kendi içine götüren doğrusal bir dönüşümdür. Bir haritada, koordinat eğrileri boyunca zincir kuralı gereğince $d\mathbf{N}_{\mathbf{p}}(\mathbf{x}_u) = \mathbf{N}_u$ ve $d\mathbf{N}_{\mathbf{p}}(\mathbf{x}_v) = \mathbf{N}_v$ olur.
 
-Örneklerde düzlemde $d\mathbf{N} = 0$'dır, dışa doğru normalli kürede $d\mathbf{N} = \frac{1}{r}\,\mathrm{id}$'dir. Silindirde $d\mathbf{N}$, $\mathbf{N}$ doğrular boyunca sabit olduğundan, düşey $(0, 0, 1)$ doğrultusunu $\mathbf{0}$'a götürür. Yatay birim teğet $(-y, x, 0)$'ı kendisine götürür, çünkü $t \mapsto (\cos t, \sin t, z_0)$ paraleli boyunca normal $(\cos t, \sin t, 0)$'dır ve hızı noktanın hızıyla aynıdır. Düzlem bükülmez, küre her doğrultuda aynı biçimde bükülür, silindir ise yalnızca bir doğrultuda bükülür. $d\mathbf{N}_{\mathbf{p}}$ doğrusal dönüşümü bunların hepsini kaydeder.
+Örneklerde düzlemde $d\mathbf{N} = 0$'dır, dışa doğru normalli kürede $d\mathbf{N} = \frac{1}{r}\,\mathrm{id}$'dir. Silindirde $d\mathbf{N}$, $\mathbf{N}$ doğrular boyunca sabit olduğundan, düşey $(0, 0, 1)$ yönünü $\mathbf{0}$'a götürür. Yatay birim teğet $(-y, x, 0)$'ı kendisine götürür, çünkü $t \mapsto (\cos t, \sin t, z_0)$ paraleli boyunca normal $(\cos t, \sin t, 0)$'dır ve hızı noktanın hızıyla aynıdır. Düzlem bükülmez, küre her doğrultuda aynı biçimde bükülür, silindir ise yalnızca bir doğrultuda bükülür. $d\mathbf{N}_{\mathbf{p}}$ doğrusal dönüşümü bunların hepsini kaydeder.
 
 ::: check chk:gmap-gauss-map
 1. $z = 2x - y + 3$ düzleminin, $z$ koordinatı pozitif olan normale göre Gauss dönüşümünü bulun.

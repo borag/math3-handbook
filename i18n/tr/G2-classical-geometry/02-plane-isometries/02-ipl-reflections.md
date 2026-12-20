@@ -20,7 +20,7 @@ $\sigma_\ell(x)$ noktası, $x$'ten $\ell$'ye inen dikmenin üzerinde, $\ell$'nin
 $\ell$ bir doğru olsun.
 
 1. $\sigma_\ell$ bir izometridir ve sabit noktaları $\ell$ doğrusunun noktalarıdır.
-2. $\sigma_\ell \sigma_\ell$ özdeşlik dönüşümüdür, yani $\sigma_\ell$ bire bir örtendir ve kendisinin tersidir.
+2. $\sigma_\ell \sigma_\ell$ özdeşlik dönüşümüdür, yani $\sigma_\ell$ birebir örtendir ve kendisinin tersidir.
 3. $P \ne Q$ ve $m$, $PQ$ doğru parçasının orta dikmesi ise $\sigma_m$, $P$ ile $Q$'nun yerini değiştirir.
 :::
 
@@ -37,7 +37,7 @@ $x$ noktası ancak ve ancak $(x - P) \cdot \mathbf{n} = 0$ ise, yani $x$, $\ell$
 Yansımalar, bütün izometrilerin yapı taşlarıdır. Dönüşümlerin çarpımını sağdan sola yazarız: $\sigma_m \sigma_\ell$ önce $\sigma_\ell$'yi uygular.
 
 ::: theorem thm:ipl-three-reflections (Üç yansıma teoremi)
-Düzlemin her izometrisi en çok üç yansımanın çarpımıdır. Özellikle her izometri bire bir örtendir ve tersi de bir izometridir.
+Düzlemin her izometrisi en çok üç yansımanın çarpımıdır. Özellikle her izometri birebir örtendir ve tersi de bir izometridir.
 :::
 
 ::: proof
@@ -49,7 +49,7 @@ Adım 2. $g_1(B) = B$ ise $r_2 = \mathrm{id}$ olsun. Değilse $r_2$, $g_1(B)$ il
 
 Adım 3. $g_2(C) = C$ ise $r_3 = \mathrm{id}$ olsun. Değilse $r_3$, $g_2(C)$ ile $C$'nin orta dikmesi $n$'ye göre yansıma olsun. $g_2$, $A$ ve $B$'yi sabit bıraktığı için ikisi de $n$ üzerindedir, dolayısıyla $r_3$ onları sabit bırakır. O zaman $g = r_3 g_2$, $A$, $B$ ve $C$'yi sabit bırakır.
 
-@thm:ipl-three-point gereğince $g$ özdeşlik dönüşümüdür. $r_3 r_2 r_1 f = \mathrm{id}$ eşitliğini soldan önce $r_3$ ile, sonra $r_2$ ile, sonra $r_1$ ile çarpın ve $r_i r_i = \mathrm{id}$ eşitliğini kullanın. Bu, $f = r_1 r_2 r_3$ verir. Bire bir örten dönüşümlerin çarpımı bire bir örtendir ve $f^{-1} = r_3 r_2 r_1$ bir izometridir.
+@thm:ipl-three-point gereğince $g$ özdeşlik dönüşümüdür. $r_3 r_2 r_1 f = \mathrm{id}$ eşitliğini soldan önce $r_3$ ile, sonra $r_2$ ile, sonra $r_1$ ile çarpın ve $r_i r_i = \mathrm{id}$ eşitliğini kullanın. Bu, $f = r_1 r_2 r_3$ verir. Birebir örten dönüşümlerin çarpımı birebir örtendir ve $f^{-1} = r_3 r_2 r_1$ bir izometridir.
 :::
 
 @fig:ipl-three-reflections içindeki resim, ispatı bir $ABC$ üçgeni ve ters yönlü eş bir $A'B'C'$ üçgeni için izler. Aynı üç adım $ABC$'den $A'B'C'$'ye doğru uygulandığında, $A \mapsto A'$, $B \mapsto B'$ ve $C \mapsto C'$ olan bir izometri bulunur.

@@ -12,7 +12,7 @@ reviewed_by: ""
 - Her pozitif doğrusal fonksiyonel, tek bir Radon ölçüsüne göre integraldir ve $\mu(U) = \sup \{\Lambda f : f \prec U\}$ ile $\mu(K) = \inf \{\Lambda f : K \prec f\}$ eşitlikleri geçerlidir (@thm:rmk-riesz, @eq:rmk-formulas). @alg:rmk-measure, bir aralığın ölçüsünü bu formüllerden bulur.
 - $\mathbb{R}^n$'de olduğu gibi her açık küme $\sigma$-kompaktsa, kompakt kümelerde sonlu her Borel ölçüsü bir Radon ölçüsüdür ve bütün Borel kümelerinde içten düzenlidir (@thm:rmk-regular). Bir Radon ölçüsü için $C_c(X)$, $1 \le p < \infty$ olmak üzere $L^p(\mu)$ içinde yoğundur (@thm:rmk-cc-dense). Bir Borel fonksiyonu, küçük ölçülü bir küme üzerinde değiştirildikten sonra süreklidir (@prop:rmk-lusin).
 - $C_0(X)$ üzerindeki sınırlı doğrusal fonksiyoneller, işaretli Radon ölçülerine göre integrallerdir ve $\lVert \Lambda \rVert = |\nu|(X)$ olur (@thm:rmk-dual). Sonlu ölçüler, bütün sınırlı sürekli fonksiyonların integralleri yakınsadığında zayıf yakınsar (@def:rmk-weak-convergence). Riemann toplamları da böyle yakınsar (@prop:rmk-riemann-sums).
-- Yerel kompakt bir grup üzerindeki Haar ölçüsü, sol ötelemeye göre değişmeyen bir Radon ölçüsüdür. Vardır ve bir sabit çarpana kadar tektir (@thm:rmk-haar). Örnekler $m_n$, $\mathbb{T}$ üzerinde yay uzunluğu, $(0, \infty)$ üzerinde $dx/x$ ve $\mathrm{GL}_n(\mathbb{R})$ üzerinde $|\det X|^{-n} \, dX$ ölçüleridir (@prop:rmk-haar-examples).
+- Yerel kompakt bir grup üzerindeki Haar ölçüsü, sol ötelemeye göre değişmeyen bir Radon ölçüsüdür. Vardır ve bir sabit çarpan farkıyla tektir (@thm:rmk-haar). Örnekler $m_n$, $\mathbb{T}$ üzerinde yay uzunluğu, $(0, \infty)$ üzerinde $dx/x$ ve $\mathrm{GL}_n(\mathbb{R})$ üzerinde $|\det X|^{-n} \, dX$ ölçüleridir (@prop:rmk-haar-examples).
 
 ## Semboller
 

@@ -34,7 +34,7 @@ $r = H_1$ retraksiyonu $[x, s]$ noktasını $f(x)$ noktasına gönderir, yani $r
 
 ## Koni
 
-G1'de @def:spq-adjunction tanımından sonra olduğu gibi, bir $X$ uzayı için $C X = (X \times I) / (X \times \{ 1 \})$ uzayına $X$ üzerindeki koni denir; bu, **uzay üzerinde koni** (cone on a space) kavramıdır. $X \times \{ 1 \}$ kümesinin sınıfı koninin tepe noktasıdır. Koni, $X$'ten bir noktaya giden dönüşümün dönüşüm silindiridir (@exr:htpy-cone-cylinder). $(p, t) \mapsto (1 - t) p$ dönüşümü, kompakt bir uzaydan Hausdorff bir uzaya giden sürekli ve bire bir örten bir $C S^n \to D^{n+1}$ dönüşümü verir. Bu yüzden @thm:tcpt-homeomorphism gereğince $C S^n \cong D^{n+1}$ olur. $n = 1$ için bu, @exr:spq-cone-suspension alıştırmasıdır.
+G1'de @def:spq-adjunction tanımından sonra olduğu gibi, bir $X$ uzayı için $C X = (X \times I) / (X \times \{ 1 \})$ uzayına $X$ üzerindeki koni denir; bu, **uzay üzerinde koni** (cone on a space) kavramıdır. $X \times \{ 1 \}$ kümesinin sınıfı koninin tepe noktasıdır. Koni, $X$'ten bir noktaya giden dönüşümün dönüşüm silindiridir (@exr:htpy-cone-cylinder). $(p, t) \mapsto (1 - t) p$ dönüşümü, kompakt bir uzaydan Hausdorff bir uzaya giden sürekli ve birebir örten bir $C S^n \to D^{n+1}$ dönüşümü verir. Bu yüzden @thm:tcpt-homeomorphism gereğince $C S^n \cong D^{n+1}$ olur. $n = 1$ için bu, @exr:spq-cone-suspension alıştırmasıdır.
 
 ::: proposition prop:htpy-cone-contractible (Koniler büzülebilirdir)
 Her $X$ uzayı için $C X$ konisinin tepe noktası üzerine bir deformasyon retraksiyonu vardır. Yani $C X$ büzülebilirdir.
@@ -57,7 +57,7 @@ $n \ge 0$ için $S(S^n)$ süspansiyonu $S^{n+1}$'e homeomorfiktir.
 ::: proof
 $g \colon S^n \times [-1, 1] \to S^{n+1} \subseteq \mathbb{R}^{n+1} \times \mathbb{R}$ dönüşümü şöyle olsun:
 $$ g(p, t) = \bigl( \sqrt{1 - t^2} \, p, \, t \bigr) . $$
-Bu dönüşüm süreklidir ve $|g(p, t)|^2 = (1 - t^2) + t^2 = 1$ olur. Örtendir: $S^{n+1}$'in $|t| < 1$ olan bir $(u, t)$ noktası $g(u / |u|, t)$ noktasıdır ve $(0, \pm 1)$ kutupları $g(p, \pm 1)$ noktalarıdır. $S^n \times \{ 1 \}$ kümesini kuzey kutbuna, $S^n \times \{ -1 \}$ kümesini güney kutbuna gönderir ve diğer noktalarda bire birdir. Bu yüzden @thm:spq-quotient-universal gereğince $S(S^n)$'den $S^{n+1}$ üzerine sürekli bir bire bir örten dönüşüm verir. Süspansiyon, kompakt bir uzayın görüntüsü olarak kompakttır ve $S^{n+1}$ Hausdorff'tur, bu yüzden bu dönüşüm bir homeomorfizmadır (@thm:tcpt-homeomorphism).
+Bu dönüşüm süreklidir ve $|g(p, t)|^2 = (1 - t^2) + t^2 = 1$ olur. Örtendir: $S^{n+1}$'in $|t| < 1$ olan bir $(u, t)$ noktası $g(u / |u|, t)$ noktasıdır ve $(0, \pm 1)$ kutupları $g(p, \pm 1)$ noktalarıdır. $S^n \times \{ 1 \}$ kümesini kuzey kutbuna, $S^n \times \{ -1 \}$ kümesini güney kutbuna gönderir ve diğer noktalarda birebirdir. Bu yüzden @thm:spq-quotient-universal gereğince $S(S^n)$'den $S^{n+1}$ üzerine sürekli bir birebir örten dönüşüm verir. Süspansiyon, kompakt bir uzayın görüntüsü olarak kompakttır ve $S^{n+1}$ Hausdorff'tur, bu yüzden bu dönüşüm bir homeomorfizmadır (@thm:tcpt-homeomorphism).
 :::
 
 $n = 0$ için iki noktalı $S^0$'ın süspansiyonu, iki ucundan birleştirilmiş iki doğru parçasıdır, yani bir çemberdir. $n = 1$ için çemberin süspansiyonu $S^2$ küresidir ve $S^1 \times \{ t \}$ çemberleri onun enlem çemberleridir.

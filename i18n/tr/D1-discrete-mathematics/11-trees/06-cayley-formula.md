@@ -86,7 +86,7 @@ $n \ge 2$ için $\{1, 2, \dots, n\}$ köşe kümesine sahip tam olarak $n^{n-2}$
 :::
 
 ::: proof
-Kod, $n$ sayıdan oluşan bir $V$ kümesi üzerindeki ağaçlardan, $V$ üzerinde $n - 2$ uzunluğundaki kelimelere giden bir fonksiyondur. $n^{n-2}$ kelime vardır, bu yüzden fonksiyonun bire bir örten olduğunu göstermek yeterlidir. Her kelimenin tek bir ağacın kodu olduğunu $n$ üzerinden tümevarımla ispatlarız. $n = 2$ için bir ağaç ve bir kelime vardır: boş kelime.
+Kod, $n$ sayıdan oluşan bir $V$ kümesi üzerindeki ağaçlardan, $V$ üzerinde $n - 2$ uzunluğundaki kelimelere giden bir fonksiyondur. $n^{n-2}$ kelime vardır, bu yüzden fonksiyonun birebir örten olduğunu göstermek yeterlidir. Her kelimenin tek bir ağacın kodu olduğunu $n$ üzerinden tümevarımla ispatlarız. $n = 2$ için bir ağaç ve bir kelime vardır: boş kelime.
 
 $n \ge 3$ olsun ve $c = (c_1, \dots, c_{n-2})$ bir kelime olsun. $T$, kodu $c$ olan bir ağaç olsun. @prop:tree-code-degree gereğince $T$'nin yaprakları $V$'nin $c$'de görünmeyen elemanlarıdır, bu yüzden ilk adım bu elemanların en küçüğü olan $\ell$'yi siler ve $\ell c_1$, $T$'nin bir ayrıtıdır. $V \setminus \{\ell\}$ üzerindeki $T - \ell$ ağacının kodu $(c_2, \dots, c_{n-2})$'dir. Tümevarım gereğince bu koda sahip tek bir ağaç vardır, dolayısıyla $T$, o ağaca $\ell c_1$ ayrıtı eklenmiş hâlidir. Yani en çok bir ağacın kodu $c$'dir.
 
@@ -100,7 +100,7 @@ $n = 5$ için $(3, 3, 1)$ kodu. Kodda olmayan sayılar 2, 4, 5'tir, bu yüzden i
 :::
 
 ::: pitfall pit:tree-code-labels (Kod etiket ister)
-Cayley formülü etiketli ağaçları sayar. $n$ köşeli ağaçların izomorfizmaya göre sayısı çok daha küçüktür ve bunun için kapalı bir formül bilinmiyor: $n = 6$ için bu sayı 6'dır, etiketli ağaç sayısı ise $6^4 = 1296$'dır. $n^{n-2}$'yi $n!$'e bölmeyin: sınıfların büyüklükleri farklıdır.
+Cayley formülü etiketli ağaçları sayar. $n$ köşeli ağaçların izomorfizma farkıyla sayısı çok daha küçüktür ve bunun için kapalı bir formül bilinmiyor: $n = 6$ için bu sayı 6'dır, etiketli ağaç sayısı ise $6^4 = 1296$'dır. $n^{n-2}$'yi $n!$'e bölmeyin: sınıfların büyüklükleri farklıdır.
 :::
 
 ::: check chk:tree-pruefer

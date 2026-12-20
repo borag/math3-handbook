@@ -21,7 +21,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - formal kuvvet serileriyle hesap yapmak: onları toplamak, konvolüsyon olarak çarpmak, tersini almak ve türevlemek;
 - bir indirgeme bağıntısından ya da bir sayma kuralından bir dizinin üreteç fonksiyonunu bulmak ve katsayıları geometrik seriyle ve basit kesirlere ayırarak okumak;
 - ikili ağaçları, Dyck yollarını, üçgenlemeleri ve parantezlemeleri Catalan sayılarıyla saymak ve bunların formülünü iki yoldan ispatlamak;
-- tam sayı bölüntülerini Euler çarpımıyla saymak ve tek parçalı bölüntülerin sayısının, farklı parçalı bölüntülerin sayısına eşit olduğunu cebirle ve bir bire bir eşlemeyle ispatlamak;
+- tam sayı bölüntülerini Euler çarpımıyla saymak ve tek parçalı bölüntülerin sayısının, farklı parçalı bölüntülerin sayısına eşit olduğunu cebirle ve bir birebir eşlemeyle ispatlamak;
 - etiketli yapılar için üstel üreteç fonksiyonları kullanmak ve düzensiz sıralama ile örten fonksiyon sayılarını yeniden bulmak;
 - kısa bir programla 1000'e kadar $n$ için $p(n)$ bölüntü sayılarını hesaplamak.
 

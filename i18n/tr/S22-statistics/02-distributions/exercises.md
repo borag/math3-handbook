@@ -21,7 +21,7 @@ Bir tabloda 0 ile 10, 10 ile 30 ve 30 ile 60 grup aralıkları var ve verinin s�
 :::
 
 ::: exercise exr:dst-area-read {level=1}
-Yoğunluk ölçeğinde, 2 ile 5 arasındaki grup aralığının üzerindeki sütunun yüksekliği birim başına yüzde 8'dir. Verinin yüzde kaçı bu grup aralığındadır?
+Yoğunluk ölçeğinde, 2 ile 5 arasındaki grup aralığının üzerindeki sütunun yüksekliği birim başına $\%8$'dir. Verinin yüzde kaçı bu grup aralığındadır?
 :::
 
 ::: exercise exr:dst-shape-name {level=1}

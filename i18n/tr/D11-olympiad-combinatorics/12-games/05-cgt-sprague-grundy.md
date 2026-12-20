@@ -69,9 +69,9 @@ $x$ ve $y$'den başlayan en uzun oynanışların uzunlukları toplamı üzerinde
 
 *Hiçbir seçeneğin değeri $s$ değildir.* Bir $(x', y)$ seçeneği alalım. Tümevarımla değeri $\mathcal{G}(x') \oplus b$ olur. 2. olguya göre $\mathcal{G}(x') \ne a$ olur, bu yüzden $\mathcal{G}(x') \oplus b \ne a \oplus b$ olur, çünkü $b$'yi sadeleştirebiliriz. $(x, y')$ seçenekleri için, oyunların rolleri değiştirilerek aynı şey yapılır.
 
-*Her $t < s$ elde edilir.* $t < s$ olsun ve $u = t \oplus s$ alalım. $t$ ile $s$'nin farklı olduğu en soldaki basamağa bakalım. $t < s$ olduğu için orada $s$'nin rakamı 1, $t$'nin rakamı 0'dır ve bu basamak $u$'nun baştaki rakamıdır. $s = a \oplus b$ bu basamakta 1 rakamına sahip olduğundan, $a$ ve $b$'den tek biri bu rakama sahiptir; diyelim ki $a$. O zaman @thm:cgt-bouton ispatındaki gibi $a \oplus u < a$ olur. 1. olguya göre $x$'in $\mathcal{G}(x') = a \oplus u$ olan bir $x'$ seçeneği vardır. Tümevarımla
+*Her $t < s$ elde edilir.* $t < s$ olsun ve $u = t \oplus s$ alalım. $t$ ile $s$'nin farklı olduğu en soldaki basamağa bakalım. $t < s$ olduğu için orada $s$'nin basamağı 1, $t$'nin basamağı 0'dır ve bu basamak $u$'nun baştaki basamağıdır. $s = a \oplus b$ bu basamakta 1'e sahip olduğundan, $a$ ve $b$'den tek biri bu basamakta 1'e sahiptir; diyelim ki $a$. O zaman @thm:cgt-bouton ispatındaki gibi $a \oplus u < a$ olur. 1. olguya göre $x$'in $\mathcal{G}(x') = a \oplus u$ olan bir $x'$ seçeneği vardır. Tümevarımla
 $$ \mathcal{G}(x', y) = a \oplus u \oplus b = s \oplus u = t . $$
-Bu rakama bunun yerine $b$ sahipse, aynı argüman değeri $t$ olan bir $(x, y')$ seçeneği verir.
+Bu basamağa bunun yerine $b$ sahipse, aynı argüman değeri $t$ olan bir $(x, y')$ seçeneği verir.
 :::
 
 R. P. Sprague bu teoremi 1935'te ispatladı [@sprague1935] ve P. M. Grundy onu 1939'da yeniden buldu [@grundy1939]. @lem:cgt-grundy-zero ile birlikte teorem her toplamı çözer: değerleri $g_1, \dots, g_k$ olan oyunların toplamı, ancak ve ancak $g_1 \oplus \dots \oplus g_k = 0$ ise bir P-konumudur. Bouton teoremi, her parçanın bir Nim yığını olduğu ve $\mathcal{G}(n) = n$ olan özel durumdur.

@@ -59,7 +59,7 @@ g := func(x, y float64) float64 { _, r := U(x, y); return r - omega*x }
 a = Taylor(f, g).Coefficient(omega)
 ```
 
-Algoritmanın 2. adımı şu nedenle işe yarar: $J(v + iw) = i\omega(v + iw)$ eşitliği $Jv = -\omega w$ ve $Jw = \omega v$ verir, dolayısıyla $J P = P \left(\begin{smallmatrix} 0 & -\omega \\ \omega & 0 \end{smallmatrix}\right)$ olur. Özvektör yalnızca karmaşık bir çarpana kadar belirlidir ve program onu $|v|^2 + |w|^2 = 2$ olacak biçimde ölçekler. Programın koordinatlarında $A = 1$ için Brusselator'ın $a$ değeri $-\frac38$ yerine $-\frac14$ olur, işaret aynıdır. Programın testi ayrıca alanı $r_0 = 0.01$ ile $(r_0, 0)$ noktasından bir tur izler ve yer değiştirmenin, aşağıdaki @eq:bif-hopf-displacement formülünün öngördüğü gibi, $2\pi a r_0^3/\omega$ değerine yakın olduğunu kontrol eder.
+Algoritmanın 2. adımı şu nedenle işe yarar: $J(v + iw) = i\omega(v + iw)$ eşitliği $Jv = -\omega w$ ve $Jw = \omega v$ verir, dolayısıyla $J P = P \left(\begin{smallmatrix} 0 & -\omega \\ \omega & 0 \end{smallmatrix}\right)$ olur. Özvektör yalnızca karmaşık bir çarpan farkıyla belirlidir ve program onu $|v|^2 + |w|^2 = 2$ olacak biçimde ölçekler. Programın koordinatlarında $A = 1$ için Brusselator'ın $a$ değeri $-\frac38$ yerine $-\frac14$ olur, işaret aynıdır. Programın testi ayrıca alanı $r_0 = 0.01$ ile $(r_0, 0)$ noktasından bir tur izler ve yer değiştirmenin, aşağıdaki @eq:bif-hopf-displacement formülünün öngördüğü gibi, $2\pi a r_0^3/\omega$ değerine yakın olduğunu kontrol eder.
 
 ## Teorem
 

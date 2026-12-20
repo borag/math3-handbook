@@ -13,7 +13,7 @@ $S \neq 0$ olan ve tek alt modülleri $0$ ile $S$ olan bir $S$ modülüne *basit
 ::: definition def:flen-composition-series (Bir modülün bileşim serisi)
 Bir $M$ modülünün [[composition-series|bileşim serisi]], her $M_{i-1}/M_i$ çarpanı basit olan şu alt modül zinciridir:
 $$ M = M_0 \supset M_1 \supset \dots \supset M_n = 0 $$
-$n$ sayısı serinin uzunluğudur, çarpanlara ise [[composition-factor|bileşim çarpanları]] denir. İki bileşim serisi aynı uzunluktaysa ve çarpanları arasında her çarpanı izomorf bir çarpanla eşleyen bire bir ve örten bir fonksiyon varsa bu serilere [[equivalent-series|denk]] seriler denir.
+$n$ sayısı serinin uzunluğudur, çarpanlara ise [[composition-factor|bileşim çarpanları]] denir. İki bileşim serisi aynı uzunluktaysa ve çarpanları arasında her çarpanı izomorf bir çarpanla eşleyen birebir ve örten bir fonksiyon varsa bu serilere [[equivalent-series|denk]] seriler denir.
 :::
 
 Bu, @def:jh-composition-series tanımının alt grupların yerine alt modüllerle yazılmış hâlidir. $\mathbb{Z}$-modüller için iki tanım örtüşür, çünkü bir değişmeli grubun her alt grubu normaldir. Bir bileşim serisi uzatılamaz, çünkü $M_i$ ile $M_{i-1}$ arasına hiçbir alt modül sığmaz. Sıfır modülün uzunluğu $0$ olan $0$ serisi vardır.
@@ -53,9 +53,9 @@ $M = M_0 \supset \dots \supset M_n = 0$ bir bileşim serisi olsun. 2. madde içi
 $$ M_{i,j} = M_{i+1} + (M_i \cap L_j) , \qquad L_{j,i} = L_{j+1} + (L_j \cap M_i) , $$
 birincide $i < n$, ikincide $j < r$ alınır. O zaman $M_{i,0} = M_i$, $M_{i,r} = M_{i+1}$, $L_{j,0} = L_j$, $L_{j,n} = L_{j+1}$ olur ve terimler hem $j$ hem $i$ ile azalır. $A = M_i$, $A' = M_{i+1}$, $B = L_j$ ve $B' = L_{j+1}$ için @lem:flen-zassenhaus gereğince
 $$ M_{i,j}/M_{i,j+1} \cong L_{j,i}/L_{j,i+1} \qquad (0 \leq i < n,\ 0 \leq j < r) . $$ {#eq:flen-match}
-Demek ki $M_i$'lerin bir inceltmesi olan $M_{i,j}$ zinciri ile $L_j$'lerin bir inceltmesi olan $L_{j,i}$ zinciri, izomorfizmaya kadar aynı $nr$ çarpana sahiptir.
+Demek ki $M_i$'lerin bir inceltmesi olan $M_{i,j}$ zinciri ile $L_j$'lerin bir inceltmesi olan $L_{j,i}$ zinciri, izomorfizma farkıyla aynı $nr$ çarpana sahiptir.
 
-$M_i/M_{i+1}$ basit olduğu için, $M_i = M_{i,0} \supseteq \dots \supseteq M_{i,r} = M_{i+1}$ zincirinde çarpanı sıfırdan farklı olan tek bir adım vardır ve bu çarpan $M_i/M_{i+1}$ olur. Yani birinci inceltmenin sıfırdan farklı tam $n$ tane çarpanı vardır: bileşim çarpanları. @eq:flen-match gereğince ikinci inceltmenin de sıfırdan farklı tam $n$ tane çarpanı vardır ve bunlar izomorfizmaya kadar aynıdır. Her $L_j \supset L_{j+1}$ adımı bunlardan en az birini verir, dolayısıyla $r \leq n$ olur. $L_{j,i}$ zincirinden tekrarlanan terimleri silin. Bütün $L_j$'lerden geçen, $n$ adımlı ve çarpanları $M_i/M_{i+1}$'lere izomorf, yani basit olan bir zincir elde ederiz. Bu, 2. maddedir. $L_j$'ler zaten bir bileşim serisi oluşturuyorsa hiçbir şey eklenmez, yani $r = n$ olur ve çarpanlar eşleşir. Bu, 1. maddedir.
+$M_i/M_{i+1}$ basit olduğu için, $M_i = M_{i,0} \supseteq \dots \supseteq M_{i,r} = M_{i+1}$ zincirinde çarpanı sıfırdan farklı olan tek bir adım vardır ve bu çarpan $M_i/M_{i+1}$ olur. Yani birinci inceltmenin sıfırdan farklı tam $n$ tane çarpanı vardır: bileşim çarpanları. @eq:flen-match gereğince ikinci inceltmenin de sıfırdan farklı tam $n$ tane çarpanı vardır ve bunlar izomorfizma farkıyla aynıdır. Her $L_j \supset L_{j+1}$ adımı bunlardan en az birini verir, dolayısıyla $r \leq n$ olur. $L_{j,i}$ zincirinden tekrarlanan terimleri silin. Bütün $L_j$'lerden geçen, $n$ adımlı ve çarpanları $M_i/M_{i+1}$'lere izomorf, yani basit olan bir zincir elde ederiz. Bu, 2. maddedir. $L_j$'ler zaten bir bileşim serisi oluşturuyorsa hiçbir şey eklenmez, yani $r = n$ olur ve çarpanlar eşleşir. Bu, 1. maddedir.
 :::
 
 ## Uzunluk

@@ -16,7 +16,7 @@ Tek yönlü modelin artıkları $e_{ij} = Y_{ij} - \overline{Y}_{i\cdot}$ ile ve
 15'erlik dört gruptan oluşan iki simüle edilmiş tasarım için artıkların uyum değerlerine göre grafiği (tohum 5). Solda: tek bir varyans, dört benzer bant. Sağda: standart sapma ortalamayla birlikte büyür ve bantlar huni gibi açılır.
 :::
 
-Bir grafiği bir testle desteklemek mümkündür. Levene testi, $|e_{ij}|$ mutlak artıklarının tek yönlü varyans analizidir. Bir grubun yayılımı daha büyükse mutlak artıklarının ortalaması da daha büyüktür ve $F$ büyük çıkar. Test yeni bir kurama ihtiyaç duymaz. İstatistiğinin $F$ dağılımı yalnızca yaklaşıktır, çünkü $|e_{ij}|$ değerleri normal değildir.
+Bir grafiği bir testle desteklemek mümkündür. Levene testi, $|e_{ij}|$ mutlak artıklarının tek yönlü varyans analizidir. Bir grubun yayılımı daha büyükse mutlak artıklarının ortalaması da daha büyüktür ve $F$ büyük çıkar. Test yeni bir teoriye ihtiyaç duymaz. İstatistiğinin $F$ dağılımı yalnızca yaklaşıktır, çünkü $|e_{ij}|$ değerleri normal değildir.
 
 ::: example ex:anova-levene (İki panelde Levene testi)
 @fig:anova-residuals içindeki sol panelde dört grubun mutlak artık ortalamaları 0.80, 0.58, 0.74 ve 0.86'dır. 3 ve 56 serbestlik derecesinde $F = 0.76$ ve $p = 0.52$ bulunur. Sağ panelde bu ortalamalar 0.40, 0.58, 1.11 ve 1.71'dir ve $F = 8.08$, $p = 0.0001$ olur. Test gözle görülene uyar. Lan'ın verisinde ortalamalar 1.2, 1.2, 1.2 ve 1.6'dır, $F = 0.24$ ve $p = 0.87$ çıkar: eşit olmayan yayılımın bir işareti yoktur.
@@ -44,17 +44,17 @@ Büyüklükler eşit olduğunda test büyüklüğü 0.05'e yakındır. Küçük 
 
 ## Daha az varsayım isteyen testler
 
-@def:perm-kruskal-wallis içindeki [[kruskal-wallis-test|Kruskal-Wallis testi]], veriyi birleştirilmiş örneklemdeki sıralarıyla değiştirir. Sıfır dağılımı her sürekli dağılım için aynıdır. [[permutation-test|Permütasyon testi]] $F$ istatistiğini korur ve onun sıfır dağılımını veriden bulur: $H_0$ altında birimler [[exchangeable|değiştirilebilir]] olduğundan grup etiketleri karıştırılabilir. @thm:perm-exact-level gereğince test, bu hipotez altında kesin $\alpha$ düzeyine sahiptir.
+@def:perm-kruskal-wallis içindeki [[kruskal-wallis-test|Kruskal-Wallis testi]], veriyi birleştirilmiş örneklemdeki ranklarıyla değiştirir. Sıfır dağılımı her sürekli dağılım için aynıdır. [[permutation-test|Permütasyon testi]] $F$ istatistiğini korur ve onun sıfır dağılımını veriden bulur: $H_0$ altında birimler [[exchangeable|değiştirilebilir]] olduğundan grup etiketleri karıştırılabilir. @thm:perm-exact-level gereğince test, bu hipotez altında kesin $\alpha$ düzeyine sahiptir.
 
-::: example ex:anova-lan-ranks (Lan'ın verisi sıralarla)
-Yirmi hasadın orta sıraları 1'den 20'ye kadar uzanır. Dört grubun ortalama sıraları 4.7, 14.3, 7.0 ve 16.0'dır (@fig:anova-ranks). Kruskal-Wallis istatistiği $H = 12.94$'tür ve $\chi^2(3)$ dağılımı $p = 0.005$ verir. $F$ için $10\,000$ rastgele karıştırmalı permütasyon testi (tohum 1) $p = 0.0014$ verir. Bu, $F$ testinin $0.0008$ değerine yakındır. Üç test de bir fark bulur.
+::: example ex:anova-lan-ranks (Lan'ın verisi ranklarla)
+Yirmi hasadın ortalama rankları 1'den 20'ye kadar uzanır. Dört grubun ortalama rankları 4.7, 14.3, 7.0 ve 16.0'dır (@fig:anova-ranks). Kruskal-Wallis istatistiği $H = 12.94$'tür ve $\chi^2(3)$ dağılımı $p = 0.005$ verir. $F$ için $10\,000$ rastgele karıştırmalı permütasyon testi (tohum 1) $p = 0.0014$ verir. Bu, $F$ testinin $0.0008$ değerine yakındır. Üç test de bir fark bulur.
 :::
 
 ::: figure fig:anova-ranks {fig=p2-anova-ranks width=1}
-Lan'ın hasatları (solda) ve birleştirilmiş örneklemdeki orta sıraları (sağda), gübreye göre. Çubuklar grup ortalamalarını ve ortalama sıraları gösterir. Kesikli çizgiler genel ortalama 23.5 ve ortalama sıra 10.5'tir.
+Lan'ın hasatları (solda) ve birleştirilmiş örneklemdeki ortalama rankları (sağda), gübreye göre. Çubuklar grup ortalamalarını ve ortalama rankları gösterir. Kesikli çizgiler genel ortalama 23.5 ve ortalama rank 10.5'tir.
 :::
 
-Normal veride sıra testi, $F$ testine göre çok az güç kaybeder. Ağır kuyruklarda üstün gelebilir. Permütasyon testi $F$ istatistiğini koruduğu için normal veride $F$ testinin gücüne, değiştirilebilir her veri için de kesin düzeye sahiptir.
+Normal veride rank testi, $F$ testine göre çok az güç kaybeder. Ağır kuyruklarda üstün gelebilir. Permütasyon testi $F$ istatistiğini koruduğu için normal veride $F$ testinin gücüne, değiştirilebilir her veri için de kesin düzeye sahiptir.
 
 ::: check chk:anova-assumptions
 1. Grup standart sapmaları 2, 2, 2 ve 8, büyüklükler 20, 20, 20 ve 5'tir. $F$ testi büyük olasılıkla fazla serbest mi, fazla temkinli mi olur?

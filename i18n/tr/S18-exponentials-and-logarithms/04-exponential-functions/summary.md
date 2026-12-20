@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 1. $b > 0$ ve $b \ne 1$ olan bir taban $b$ için üstel fonksiyon, her gerçek $x$ için $f(x) = b^x$ ile verilir. Değişken, $x^2$ örneğindeki gibi tabanda değil, üste yer alır.
-2. Tanım kümesi bütün gerçek sayılardır ve grafiği $(0, 1)$ ve $(1, b)$ noktalarından geçer. $b > 1$ için artandır, $0 < b < 1$ için azalandır. Her iki durumda da bire birdir.
+2. Tanım kümesi bütün gerçek sayılardır ve grafiği $(0, 1)$ ve $(1, b)$ noktalarından geçer. $b > 1$ için artandır, $0 < b < 1$ için azalandır. Her iki durumda da birebirdir.
 3. Görüntü kümesi bütün pozitif sayılardır: her $y > 0$ yalnızca bir kez değer olarak alınır. İspat, bir aralığı tekrar tekrar yarıya böler.
 4. $b > 1$ ve $n \ge 1$ bir doğal sayı için $b^n > n(b - 1)$ ve $0 < b^{-n} < \frac{1}{n(b - 1)}$ olur. Bu yüzden $y = 0$ doğrusu solda bir yatay asimptottur.
 5. $b^{-x} = \left(\frac{1}{b}\right)^x$ olduğundan $\left(\frac{1}{b}\right)^x$ fonksiyonunun grafiği, $b^x$ fonksiyonunun grafiğinin $y$ eksenine göre yansımasıdır.

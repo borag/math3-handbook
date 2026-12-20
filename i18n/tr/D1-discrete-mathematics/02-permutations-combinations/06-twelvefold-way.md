@@ -14,7 +14,7 @@ $K$, $k$ toptan oluşan bir küme ve $N$, $n$ kutudan oluşan bir küme olsun. B
 
 1. Toplar birbirinden farklı mı, özdeş mi?
 2. Kutular birbirinden farklı mı, özdeş mi?
-3. Her yerleştirmeye izin var mı, yoksa her kutuda en çok bir top mu olmalı ($f$ bire bir), ya da her kutuda en az bir top mu olmalı ($f$ örten)?
+3. Her yerleştirmeye izin var mı, yoksa her kutuda en çok bir top mu olmalı ($f$ birebir), ya da her kutuda en az bir top mu olmalı ($f$ örten)?
 
 Özdeş toplar, bir yerleştirmenin diğerinden topların bir permütasyonuyla elde edildiği durumda iki yerleştirmenin aynı sayıldığı anlamına gelir. O zaman yalnızca her kutudaki top sayısı önemlidir. Özdeş kutular, bir yerleştirmenin diğerinden kutuların bir permütasyonuyla elde edildiği durumda iki yerleştirmenin aynı sayıldığı anlamına gelir. O zaman yalnızca topların nasıl gruplandığı önemlidir. Sorular $2 \cdot 2 \cdot 3 = 12$ problem verir.
 
@@ -29,7 +29,7 @@ On iki katlı yol: $k$ topu $n$ kutuya koymanın yollarının sayısı. Satırla
 Yedi hücre bu bölümden ve Bölüm 1'den gelir. İlk iki satırda, birinci satırın örten fonksiyonları dışındaki bütün hücreler ispatlanmıştır:
 
 - farklı toplar, farklı kutular, her yerleştirme: $K$'den $N$'ye fonksiyonlar, @thm:count-functions gereğince $n^k$;
-- farklı toplar, farklı kutular, her kutuda en çok bir: bire bir fonksiyonlar, @thm:count-injections gereğince $n^{\underline{k}}$;
+- farklı toplar, farklı kutular, her kutuda en çok bir: birebir fonksiyonlar, @thm:count-injections gereğince $n^{\underline{k}}$;
 - özdeş toplar, farklı kutular, her yerleştirme: $N$ üzerindeki $k$-çoklu kümeler, @thm:stars-and-bars gereğince;
 - özdeş toplar, farklı kutular, her kutuda en çok bir: $N$'nin $k$ elemanlı alt kümeleri, @thm:count-combinations gereğince;
 - özdeş toplar, farklı kutular, her kutuda en az bir: $x_1 + \cdots + x_n = k$ denkleminin pozitif çözümleri, @cor:sel-positive gereğince.

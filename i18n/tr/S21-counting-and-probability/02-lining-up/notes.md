@@ -18,7 +18,7 @@ $n!$ işareti, fikirden daha gençtir. $n!$ yazan ilk kişi Christian Kramp oldu
 
 Bölüm 3, @pit:pmn-order-matters kutusundaki gibi $k$ nesnenin oluşturduğu grupları saymak için $k$ nesnenin permütasyonlarını $k!$ sayısına böler. @sec:pmn-repeats kısmındaki tekrarlı harflerle kurulan kelimeler Bölüm 3'te ve Bölüm 4'te geri döner. Bölüm 4'te R ve U harflerinden oluşan bir dizgi, bir ızgara üzerindeki bir yoldur. Bölüm 7'de birçok olasılık, iyi sıralamaların sayısının tüm sıralamaların sayısına bölünmesiyle bulunur.
 
-D1 Ayrık Matematik, permütasyonları ve kombinasyonları dairesel sıralamalarla ve daha çok sayma problemi türüyle yeniden ele alır. Orada bir kümenin permütasyonu, aynı zamanda kümeden kendisine giden bire bir bir fonksiyondur.
+D1 Ayrık Matematik, permütasyonları ve kombinasyonları dairesel sıralamalarla ve daha çok sayma problemi türüyle yeniden ele alır. Orada bir kümenin permütasyonu, aynı zamanda kümeden kendisine giden birebir bir fonksiyondur.
 
 ## Başka kitaplar
 

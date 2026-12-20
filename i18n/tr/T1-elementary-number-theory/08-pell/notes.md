@@ -14,8 +14,8 @@ Lessing sığır problemini 1773'te yayımladı. Amthor onu 1880'de $D_0 = 4\,72
 
 ## Buradan nereye
 
-Bölüm 9, ikinci dereceden başka Diofant denklemlerini çözer ve bunlardan bazıları için Pell denklemini kullanır. Bölüm 12, Pell denklemleriyle olimpiyat problemlerinde, çoğu kez Vieta atlamasından sonra karşılaşır. T2'de esas çözüm, $\mathbb{Q}(\sqrt d)$ gerçek kuadratik cisminin tam sayılar halkasının bir birimi olur ve @prop:pell-general-classes önermesindeki sınıflar ideal sınıfları olur. Lenstra'nın derlemesi, $\log \varepsilon$ ile ölçülen esas çözümün büyüklüğünün, çözümü basamak basamak yazan her yöntemin maliyetini neden belirlediğini açıklar [@lenstra2002].
+Bölüm 9, ikinci dereceden başka Diofant denklemlerini çözer ve bunlardan bazıları için Pell denklemini kullanır. Bölüm 12, Pell denklemleriyle olimpiyat problemlerinde, çoğu kez Vieta atlamasından sonra karşılaşır. T2'de esas çözüm, $\mathbb{Q}(\sqrt d)$ gerçek kuadratik cisminin tam sayılar halkasının tersinir bir elemanı olur ve @prop:pell-general-classes önermesindeki sınıflar ideal sınıfları olur. Lenstra'nın derlemesi, $\log \varepsilon$ ile ölçülen esas çözümün büyüklüğünün, çözümü basamak basamak yazan her yöntemin maliyetini neden belirlediğini açıklar [@lenstra2002].
 
 ## Başka kitaplar
 
-[@nivenzuckerman1991], Pell denklemini sürekli kesirler üzerinden ve birçok alıştırmayla işler. [@hardy2008], $\mathbb{Q}(\sqrt 2)$ gibi kuadratik cisimlerin birimlerini ele alır. [@stillwell2010], Brahmagupta ile II. Bhaskara'yı daha geniş bir tarih içine yerleştirir. [@weil1984] ise Fermat, Euler ve Lagrange'ı kendi yazıları üzerinden izler.
+[@nivenzuckerman1991], Pell denklemini sürekli kesirler üzerinden ve birçok alıştırmayla işler. [@hardy2008], $\mathbb{Q}(\sqrt 2)$ gibi kuadratik cisimlerin tersinir elemanlarını ele alır. [@stillwell2010], Brahmagupta ile II. Bhaskara'yı daha geniş bir tarih içine yerleştirir. [@weil1984] ise Fermat, Euler ve Lagrange'ı kendi yazıları üzerinden izler.

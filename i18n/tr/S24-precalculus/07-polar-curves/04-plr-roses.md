@@ -26,7 +26,7 @@ $$ (r\cos\theta, -r\sin\theta) = \big(r\cos(-\theta), r\sin(-\theta)\big), $$
 yani $(r, -\theta)$ adlı nokta. $f(-\theta) = f(\theta)$ ise $\big(f(\theta), \theta\big)$ adlı noktanın yansıması $\big(f(-\theta), -\theta\big)$ adını taşır, yani $C$ üzerindedir. Aynı biçimde, $y$ eksenine göre yansıma $(-r\cos\theta, r\sin\theta)$ noktasıdır ve $(r, \pi - \theta)$ adını taşır. Yarım dönüş ise $(-r\cos\theta, -r\sin\theta)$ noktasını verir ve bu nokta $(r, \theta + \pi)$ adını taşır.
 :::
 
-Kardiyoid ilk testi, $r = 2\sin\theta$ çemberi ikinci testi geçer.
+Kardioit ilk testi, $r = 2\sin\theta$ çemberi ikinci testi geçer.
 
 ::: pitfall pit:plr-tests (Başarısız bir test hiçbir şey ispatlamaz)
 Testler yeterli koşuldur, gerekli koşul değildir, çünkü bir noktanın başka adları da vardır. $r = \sin 2\theta$ için ilk test başarısız olur: $f(-\theta) = -f(\theta)$. Ama eğri yine de $x$ eksenine göre simetriktir. $(r, \theta)$ adlı noktanın yansıması $(-r, \pi - \theta)$ adını da taşır ve $f(\pi - \theta) = \sin(2\pi - 2\theta) = -\sin 2\theta = -f(\theta)$ olur. Böylece $\big(f(\theta), \theta\big)$ noktasının yansıması $\big(f(\pi - \theta), \pi - \theta\big)$ adını taşır ve bu nokta eğri üzerindedir.
@@ -53,17 +53,17 @@ $r = \cos k\theta$ gülünün yaprak sayısı $k$ çiftse $2k$, $k$ tekse $k$'d�
 ::: proof
 $j = 0, 1, \dots, 2k - 1$ için $I_j$, $\frac{(2j - 1)\pi}{2k} < \theta < \frac{(2j + 1)\pi}{2k}$ koşulunu sağlayan $\theta$ açılarının aralığı olsun. Bu aralığın genişliği $\frac{\pi}{k}$, merkezi $\frac{j\pi}{k}$ olur. $I_j$ üzerinde $k\theta$ açısı $j\pi - \frac{\pi}{2}$ ile $j\pi + \frac{\pi}{2}$ arasındadır. Bu yüzden orada $\cos k\theta$ sıfır değildir ve $\cos j\pi = (-1)^j$ işaretini taşır. $P_j$, $\theta$ değeri $I_j$ içindeyken çizilen yaprak olsun. Bu yaprak, kutupta $\frac{\pi}{k}$ açılı bir dilimin içindedir ve 1 uzaklığındaki ucu bu dilimin ortasındadır.
 
-$j$ çiftse $I_j$ üzerinde $r > 0$ olur. Bu yüzden $P_j$, $I_j$ doğrultularının dilimindedir ve ucu $\frac{j\pi}{k}$ doğrultusundadır. $j$ tekse $I_j$ üzerinde $r < 0$ olur. Bu yüzden $P_j$ karşı dilimdedir ve ucu $\frac{j\pi}{k} + \pi = \frac{(j + k)\pi}{k}$ doğrultusundadır.
+$j$ çiftse $I_j$ üzerinde $r > 0$ olur. Bu yüzden $P_j$, $I_j$ yönlerinin dilimindedir ve ucu $\frac{j\pi}{k}$ yönündedir. $j$ tekse $I_j$ üzerinde $r < 0$ olur. Bu yüzden $P_j$ karşı dilimdedir ve ucu $\frac{j\pi}{k} + \pi = \frac{(j + k)\pi}{k}$ yönündedir.
 
-$k$ çift olsun. O zaman $j$ tekken $j + k$ de tektir. Çift $j$'li yaprakların uçları çift $m$ için $\frac{m\pi}{k}$ doğrultularına, tek $j$'li yaprakların uçları tek $m$ için $\frac{m\pi}{k}$ doğrultularına bakar. Böylece $2k$ uç, $0 \le m < 2k$ olmak üzere $2k$ farklı $\frac{m\pi}{k}$ doğrultusuna bakar. Dilimlerinin genişliği $\frac{\pi}{k}$ olur ve merkezleri birbirinden $\frac{\pi}{k}$ uzaktadır, yani üst üste binmezler. Bu yüzden $2k$ yaprak farklıdır.
+$k$ çift olsun. O zaman $j$ tekken $j + k$ de tektir. Çift $j$'li yaprakların uçları çift $m$ için $\frac{m\pi}{k}$ yönlerine, tek $j$'li yaprakların uçları tek $m$ için $\frac{m\pi}{k}$ yönlerine bakar. Böylece $2k$ uç, $0 \le m < 2k$ olmak üzere $2k$ farklı $\frac{m\pi}{k}$ yönüne bakar. Dilimlerinin genişliği $\frac{\pi}{k}$ olur ve merkezleri birbirinden $\frac{\pi}{k}$ uzaktadır, yani üst üste binmezler. Bu yüzden $2k$ yaprak farklıdır.
 
-$k$ tek olsun. O zaman $\cos(k\theta + k\pi) = -\cos k\theta$ olur. Dolayısıyla $\big(r(\theta + \pi), \theta + \pi\big)$ adlı nokta $\big(-r(\theta), \theta + \pi\big)$ adını taşır ve @prop:plr-names gereğince bu, $\big(r(\theta), \theta\big)$ adlı noktadır. Böylece $\pi \le \theta < 2\pi$ için nokta, $0 \le \theta < \pi$ için çizilen eğri üzerinde yeniden dolaşır. $[0, \pi)$ üzerinde $P_0, P_1, \dots, P_{k-1}$ yapraklarıyla karşılaşırız. Aralıkların uçlarına kadar böyledir ve $[0, \pi)$ aralığının son parçası $P_0$'ı yeniden çizen $P_k$'ya aittir. $j < k$ için uçlar, çift $j$ için $m = j$, tek $j$ için $m = j + k$ olmak üzere $\frac{m\pi}{k}$ doğrultularına bakar. Bu $m$ değerleri 0 ile $2k$ arasındaki $k$ farklı çift sayıdır. Böylece $k$ uç, birbirinden $\frac{2\pi}{k}$ uzak $k$ farklı doğrultuya bakar ve $k$ farklı yaprak vardır.
+$k$ tek olsun. O zaman $\cos(k\theta + k\pi) = -\cos k\theta$ olur. Dolayısıyla $\big(r(\theta + \pi), \theta + \pi\big)$ adlı nokta $\big(-r(\theta), \theta + \pi\big)$ adını taşır ve @prop:plr-names gereğince bu, $\big(r(\theta), \theta\big)$ adlı noktadır. Böylece $\pi \le \theta < 2\pi$ için nokta, $0 \le \theta < \pi$ için çizilen eğri üzerinde yeniden dolaşır. $[0, \pi)$ üzerinde $P_0, P_1, \dots, P_{k-1}$ yapraklarıyla karşılaşırız. Aralıkların uçlarına kadar böyledir ve $[0, \pi)$ aralığının son parçası $P_0$'ı yeniden çizen $P_k$'ya aittir. $j < k$ için uçlar, çift $j$ için $m = j$, tek $j$ için $m = j + k$ olmak üzere $\frac{m\pi}{k}$ yönlerine bakar. Bu $m$ değerleri 0 ile $2k$ arasındaki $k$ farklı çift sayıdır. Böylece $k$ uç, birbirinden $\frac{2\pi}{k}$ uzak $k$ farklı yöne bakar ve $k$ farklı yaprak vardır.
 :::
 
 ::: example ex:plr-rose3 (Üç yapraklı gülün çizilişi)
 $r = \cos 3\theta$ için
 $$ \begin{array}{c|ccccccc} \theta & 0 & \frac{\pi}{6} & \frac{\pi}{3} & \frac{\pi}{2} & \frac{2\pi}{3} & \frac{5\pi}{6} & \pi \\ \hline r & 1 & 0 & -1 & 0 & 1 & 0 & -1 \end{array} $$
-tablosu sırayı gösterir. $\frac{\pi}{6}$'ye kadar nokta, 0 doğrultusundaki yaprağın üst yarısını çizer. $\frac{\pi}{2}$'ye kadar, $r \le 0$ olduğundan, $\frac{\pi}{3} + \pi = \frac{4\pi}{3}$ doğrultusundaki yaprağı çizer. $\frac{5\pi}{6}$'ye kadar $\frac{2\pi}{3}$ doğrultusundaki yaprağı çizer ve $r < 0$ olan son parça, 0 doğrultusundaki yaprağın alt yarısını çizer.
+tablosu sırayı gösterir. $\frac{\pi}{6}$'ye kadar nokta, 0 yönündeki yaprağın üst yarısını çizer. $\frac{\pi}{2}$'ye kadar, $r \le 0$ olduğundan, $\frac{\pi}{3} + \pi = \frac{4\pi}{3}$ yönündeki yaprağı çizer. $\frac{5\pi}{6}$'ye kadar $\frac{2\pi}{3}$ yönündeki yaprağı çizer ve $r < 0$ olan son parça, 0 yönündeki yaprağın alt yarısını çizer.
 :::
 
 ## Bir yaprağın alanı

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A1, $T$'nin çekirdeğini $T$'nin $\mathbf{0}$'a gönderdiği vektörlerin kümesi, görüntüsünü de $T$'nin aldığı değerlerin kümesi olarak tanımlar (@def:kernel ve @def:image). Sonra ikisinin de alt uzay olduğunu ve $T$'nin ancak ve ancak çekirdeği $\{\mathbf{0}\}$ ise bire bir olduğunu ispatlar. Bu kısım aynısını Lean'de yapar ve sonucu Mathlib'in `LinearMap.ker` ve `LinearMap.range` tanımlarıyla karşılaştırır.
+A1, $T$'nin çekirdeğini $T$'nin $\mathbf{0}$'a gönderdiği vektörlerin kümesi, görüntüsünü de $T$'nin aldığı değerlerin kümesi olarak tanımlar (@def:kernel ve @def:image). Sonra ikisinin de alt uzay olduğunu ve $T$'nin ancak ve ancak çekirdeği $\{\mathbf{0}\}$ ise birebir olduğunu ispatlar. Bu kısım aynısını Lean'de yapar ve sonucu Mathlib'in `LinearMap.ker` ve `LinearMap.range` tanımlarıyla karşılaştırır.
 
 ## Küme olarak çekirdek ve görüntü
 
@@ -114,11 +114,11 @@ example : ![1, 2] ∈ LinearMap.range T3 := ⟨![1, 0, 0], by
 
 Tanım `noncomputable` işaretlidir, çünkü Mathlib'in gerçek sayıları hesaplanamaz. İspatlar hesaplamaya ihtiyaç duymaz: `simp` her koordinatı yeniden yazarak değerlendirir.
 
-## Bire bir dönüşümler
+## Birebir dönüşümler
 
 Bu kısmın son teoremi @prop:kernel-injective önermesidir. Lean'de `{0}`, tek elemanı `0` olan kümedir.
 
-::: theorem thm:fla-kernel-injective (Ancak ve ancak çekirdek sıfır ise bire bir, biçimsel) {lean="none: the theorem kernel_injective of this chapter, below"}
+::: theorem thm:fla-kernel-injective (Ancak ve ancak çekirdek sıfır ise birebir, biçimsel) {lean="none: the theorem kernel_injective of this chapter, below"}
 Her `T : V →ₗ[K] W` için `Function.Injective T ↔ kernel T = {0}` geçerlidir. @prop:kernel-injective önermesini biçimselleştirir.
 :::
 
@@ -146,7 +146,7 @@ theorem kernel_injective (T : V →ₗ[K] W) :
 end F4
 ```
 
-İspat A1'i satır satır izler. $T$ bire bir ise ve $T\mathbf{v} = \mathbf{0} = T\mathbf{0}$ ise $\mathbf{v} = \mathbf{0}$ olur. Tersine, $T\mathbf{u} = T\mathbf{v}$ ise $\mathbf{u} - \mathbf{v}$ çekirdekte yer alır, dolayısıyla $\mathbf{0}$'dır. Mathlib aynı teoremi `LinearMap.ker_eq_bot : LinearMap.ker f = ⊥ ↔ Function.Injective f` biçiminde içerir. Orada $\{\mathbf{0}\}$ alt uzayı `⊥` ile gösterilir; bu, alt uzaylar kafesinin en küçük elemanıdır.
+İspat A1'i satır satır izler. $T$ birebir ise ve $T\mathbf{v} = \mathbf{0} = T\mathbf{0}$ ise $\mathbf{v} = \mathbf{0}$ olur. Tersine, $T\mathbf{u} = T\mathbf{v}$ ise $\mathbf{u} - \mathbf{v}$ çekirdekte yer alır, dolayısıyla $\mathbf{0}$'dır. Mathlib aynı teoremi `LinearMap.ker_eq_bot : LinearMap.ker f = ⊥ ↔ Function.Injective f` biçiminde içerir. Orada $\{\mathbf{0}\}$ alt uzayı `⊥` ile gösterilir; bu, alt uzaylar kafesinin en küçük elemanıdır.
 
 ::: check chk:fla-kernel-image
 1. `rangeSub T = LinearMap.range T` neden `ext` ister, `kerSub T = LinearMap.ker T` ise neden `rfl` ile biter?

@@ -38,7 +38,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cum-reflection
-1. İlki için evet: $V_\omega$ geçişkendir, bu yüzden $x \in V_\omega$ elemanının bir elemanı $V_\omega$ içindedir. İkincisi için hayır: cümle $V$'de doğru, $V_\omega$'da yanlıştır. $V_\omega$'nın her $x$ elemanı sonludur ve bir $n \in \omega$'dan $x$'in üzerine giden bir bire bir örten fonksiyon $V_\omega$'nın kendi elemanıdır, bu yüzden $x$, $V_\omega$ içinde de sonludur.
+1. İlki için evet: $V_\omega$ geçişkendir, bu yüzden $x \in V_\omega$ elemanının bir elemanı $V_\omega$ içindedir. İkincisi için hayır: cümle $V$'de doğru, $V_\omega$'da yanlıştır. $V_\omega$'nın her $x$ elemanı sonludur ve bir $n \in \omega$'dan $x$'in üzerine giden bir birebir örten fonksiyon $V_\omega$'nın kendi elemanıdır, bu yüzden $x$, $V_\omega$ içinde de sonludur.
 2. @prop:cum-zermelo-model gereğince $V_{\omega + \omega}$'da doğrudur ve $V$'de doğrudur. Parametresi yoktur, bu yüzden $V_{\omega + \omega}$ onu yansıtır.
 3. İspat, ZFC'nin tamamını ispatlayan tek bir $\sigma$ cümlesine ihtiyaç duyar. ZFC, ZFC'nin her sonlu parçasının bir $V_\alpha$ modeli olduğunu, her seferinde bir sonlu parça için ispatlar. Tek bir $V_\alpha$'nın bütün aksiyomların modeli olduğunu ispatlamaz.
 :::
@@ -70,7 +70,7 @@ $x$ geçişken olsun ve $z \in y \in \mathcal{P}(x)$ olsun. O zaman $y \subseteq
 :::
 
 ::: solution exr:cum-v-omega-countable
-@thm:zfc-ackermann içindeki Ackermann kodlaması $V_\omega$'dan $\omega$'nın üzerine bire bir örten bir fonksiyondur, bu yüzden $V_\omega$ sayılabilirdir ve ispat bu fonksiyonu seçim kullanmadan tanımlar. İkinci iddia için $\alpha$ üzerinde tümevarım kullanın. $\alpha = 0$ için $|V_\omega| = \aleph_0 = \beth_0$. Bir ardıl için $|V_{\omega + \alpha + 1}| = 2^{|V_{\omega + \alpha}|} = 2^{\beth_\alpha} = \beth_{\alpha + 1}$. Bir limit $\lambda$ için $V_{\omega + \lambda}$, $\alpha < \lambda$ olan $V_{\omega + \alpha}$ kümelerinin birleşimidir. Büyüklüğü her $\beth_\alpha$'dan en az, @thm:crd-union-bound gereğince $|\lambda| \cdot \sup_{\alpha < \lambda} \beth_\alpha = \beth_\lambda$'dan en çoktur. Birleşim sınırı, birleşimin her kümesi için bire bir örten bir fonksiyon seçmek amacıyla seçim ister; iyi sıralı olmayan kümeler için kardinallerin kullanılması da seçim ister.
+@thm:zfc-ackermann içindeki Ackermann kodlaması $V_\omega$'dan $\omega$'nın üzerine birebir örten bir fonksiyondur, bu yüzden $V_\omega$ sayılabilirdir ve ispat bu fonksiyonu seçim kullanmadan tanımlar. İkinci iddia için $\alpha$ üzerinde tümevarım kullanın. $\alpha = 0$ için $|V_\omega| = \aleph_0 = \beth_0$. Bir ardıl için $|V_{\omega + \alpha + 1}| = 2^{|V_{\omega + \alpha}|} = 2^{\beth_\alpha} = \beth_{\alpha + 1}$. Bir limit $\lambda$ için $V_{\omega + \lambda}$, $\alpha < \lambda$ olan $V_{\omega + \alpha}$ kümelerinin birleşimidir. Büyüklüğü her $\beth_\alpha$'dan en az, @thm:crd-union-bound gereğince $|\lambda| \cdot \sup_{\alpha < \lambda} \beth_\alpha = \beth_\lambda$'dan en çoktur. Birleşim sınırı, birleşimin her kümesi için birebir örten bir fonksiyon seçmek amacıyla seçim ister; iyi sıralı olmayan kümeler için kardinallerin kullanılması da seçim ister.
 :::
 
 ::: solution exr:cum-compute-sizes
@@ -95,7 +95,7 @@ $R \subseteq \omega \times \omega$ olan her $R$ bağıntısının rankı en çok
 
 ::: solution exr:cum-inaccessible-model
 1. Kuvvet kümesi: $x \in V_\kappa$ ise, $\kappa$ bir limit olduğundan $\operatorname{rank}(\mathcal{P}(x)) = \operatorname{rank}(x) + 1 < \kappa$ olur. $x$'in $V_\kappa$ içindeki alt kümeleri $x$'in bütün alt kümeleridir, bu yüzden $\mathcal{P}(x)$ $V_\kappa$'de aynı anlama gelir. Bu yalnızca $\kappa$'nın bir limit ordinal olmasını kullanır. Değiştirme aksiyom şeması @thm:cum-inaccessible-model ispatıdır. $|x| < \kappa$ elde etmek için güçlü limit özelliğini, değerlerin rankını sınırlamak için düzenliliği kullanır.
-2. $\mu < \kappa$ bir kardinal olsun. O zaman $\mu \in V_\kappa$ olur ve $V_\kappa$ içindeki kuvvet kümesi aksiyomu gereğince $\mathcal{P}(\mu) \in V_\kappa$ olur, anlamı da $V$'dekiyle aynıdır. $V_\kappa$ içindeki seçim aksiyomu gereğince, $\mathcal{P}(\mu)$'dan $\beta \in V_\kappa$ ordinalinin üzerine $V_\kappa$ içinde bire bir örten bir fonksiyon vardır. O zaman $2^\mu = |\beta| \le \beta < \kappa$.
+2. $\mu < \kappa$ bir kardinal olsun. O zaman $\mu \in V_\kappa$ olur ve $V_\kappa$ içindeki kuvvet kümesi aksiyomu gereğince $\mathcal{P}(\mu) \in V_\kappa$ olur, anlamı da $V$'dekiyle aynıdır. $V_\kappa$ içindeki seçim aksiyomu gereğince, $\mathcal{P}(\mu)$'dan $\beta \in V_\kappa$ ordinalinin üzerine $V_\kappa$ içinde birebir örten bir fonksiyon vardır. O zaman $2^\mu = |\beta| \le \beta < \kappa$.
 :::
 
 ::: solution exr:cum-reflection-one

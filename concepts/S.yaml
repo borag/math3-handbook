@@ -6115,7 +6115,7 @@
   term:
     en: Type I error
     vi: sai lầm loại I
-    tr: I. tip hata
+    tr: birinci tür hata
   forms:
     en: [Type I errors]
   home: S22/10-significance-tests/05-tst-errors
@@ -6124,7 +6124,7 @@
   term:
     en: Type II error
     vi: sai lầm loại II
-    tr: II. tip hata
+    tr: ikinci tür hata
   forms:
     en: [Type II errors]
   home: S22/10-significance-tests/05-tst-errors
@@ -7119,10 +7119,10 @@
   term:
     en: one-to-one
     vi: đơn ánh
-    tr: bire bir
+    tr: birebir
   forms:
     en: [one-to-one function, one-to-one functions]
-    tr: [bire bir fonksiyon]
+    tr: [birebir fonksiyon]
   home: S17/06-inverse/01-finv-one-to-one
   prerequisites: [function-machine]
   mathlib: Function.Injective
@@ -9163,7 +9163,7 @@
   term:
     en: cycloid
     vi: đường xicloit
-    tr: sikloid
+    tr: sikloit
   forms:
     en: [cycloids]
   home: S24/06-parametric-curves/03-pmc-cycloid
@@ -9199,7 +9199,7 @@
   term:
     en: cardioid
     vi: đường hình tim
-    tr: kardiyoid
+    tr: kardioit
   forms:
     en: [cardioids]
   home: S24/07-polar-curves/03-plr-curves

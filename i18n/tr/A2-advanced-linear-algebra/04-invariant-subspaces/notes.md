@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Hermann Grassmann, 1844'te birçok boyutlu nicelikleri bağımsız parçalardan kurdu [@grassmann1844]. Dilini okumak zordu ve direkt toplam ancak yirminci yüzyılın soyut vektör uzaylarıyla standart bir araç oldu.
 
-Issai Schur, 1909'da her karmaşık kare matrisin üniter bir matris aracılığıyla bir üçgen matrise benzer olduğunu ispatladı [@schur1909]. İspatı, @sec:inv-triangularization içindeki deflasyondur: önce bir özvektör, sonra geri kalan üzerinde aynı adım. Schur, özdeğerlerin $|\lambda_j|^2$ kareleri toplamını elemanların kareleri toplamıyla karşılaştırmak için üçgen biçimi kullandı. Paul Halmos, bu bölümün kuramını matrissiz, izdüşümler ve değişmez alt uzaylarla, operatörlerin diliyle yazdı [@halmos1958].
+Issai Schur, 1909'da her karmaşık kare matrisin üniter bir matris aracılığıyla bir üçgen matrise benzer olduğunu ispatladı [@schur1909]. İspatı, @sec:inv-triangularization içindeki deflasyondur: önce bir özvektör, sonra geri kalan üzerinde aynı adım. Schur, özdeğerlerin $|\lambda_j|^2$ kareleri toplamını elemanların kareleri toplamıyla karşılaştırmak için üçgen biçimi kullandı. Paul Halmos, bu bölümün teorisini matrissiz, izdüşümler ve değişmez alt uzaylarla, operatörlerin diliyle yazdı [@halmos1958].
 
 Sonsuz boyutlu bir uzayda bir operatörün, yalnızca kapalı alt uzaylar istesek bile, $\{0\}$ ve bütün uzaydan başka bir değişmez alt uzayı olması gerekmez. Per Enflo, bir Banach uzayında böyle bir operatör kurdu; çalışma 1970'lerde yapıldı ve 1987'de basıldı [@enflo1987]. Ayrılabilir bir Hilbert uzayındaki her sınırlı operatörün bu ikisinden başka kapalı bir değişmez alt uzayı olup olmadığı, değişmez alt uzay problemidir. Bu problem hâlâ açıktır.
 

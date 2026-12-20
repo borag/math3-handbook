@@ -22,7 +22,7 @@ $\operatorname{Gal}(L/K)$'nın bir elemanı, skalerleri sabit bıraktığı içi
 
 ## Bir polinomun grubu
 
-Uygulamadaki Galois gruplarının çoğu bir polinomdan gelir. Parçalanma cismi izomorfizmaya kadar tek olduğu için grup da öyledir.
+Uygulamadaki Galois gruplarının çoğu bir polinomdan gelir. Parçalanma cismi izomorfizma farkıyla tek olduğu için grup da öyledir.
 
 ::: definition def:ftgt-poly-group (Bir polinomun Galois grubu)
 $f \in K[x]$ ayrılabilir bir polinom ve $L$, $f$'nin $K$ üzerindeki bir parçalanma cismi olsun. $\operatorname{Gal}(f) = \operatorname{Gal}(L/K)$ grubuna $f$'nin $K$ üzerindeki Galois grubu, kısaca **polinomun Galois grubu** (Galois group of a polynomial) denir. Cisim önemli olduğunda $\operatorname{Gal}_K(f)$ yazarız.
@@ -32,7 +32,7 @@ Başka bir $L'$ parçalanma cismi izomorf bir grup verir: @thm:splf-uniqueness g
 
 $f$'nin $L$ içindeki köklerini $\alpha_1, \dots, \alpha_n$ diye numaralandırın. Her $\sigma \in \operatorname{Gal}(f)$ bir kökü bir köke gönderir, dolayısıyla $\{1, \dots, n\}$ kümesinin öyle bir $\pi_\sigma$ permütasyonu vardır ki
 $$ \sigma(\alpha_i) = \alpha_{\pi_\sigma(i)}, \qquad i = 1, \dots, n . $$
-@prop:splf-roots-permuted önermesinin 3. maddesine göre $\sigma \mapsto \pi_\sigma$, $\operatorname{Gal}(f) \to S_n$ için bire bir bir homomorfizmadır. Yani $\operatorname{Gal}(f)$ köklerin bir permütasyon grubudur ve mertebesi $n!$'i böler. Köklerin başka bir numaralandırılması görüntüyü $S_n$ içinde bir eşlemeyle değiştirir, bu yüzden görüntü eşlenikliğe kadar tanımlıdır.
+@prop:splf-roots-permuted önermesinin 3. maddesine göre $\sigma \mapsto \pi_\sigma$, $\operatorname{Gal}(f) \to S_n$ için birebir bir homomorfizmadır. Yani $\operatorname{Gal}(f)$ köklerin bir permütasyon grubudur ve mertebesi $n!$'i böler. Köklerin başka bir numaralandırılması görüntüyü $S_n$ içinde bir eşlemeyle değiştirir, bu yüzden görüntü eşleniklik farkıyla tanımlıdır.
 
 Grup, kökler kümesi üzerinde etki eder ve bu etkinin yörüngeleri vardır (A3, @def:act-orbit). Yörüngeler, indirgenemez çarpanların kökleridir.
 

@@ -12,11 +12,11 @@ $y^2 = x^3 + k$ denklemi, bir karenin ve bir küpün ne zaman $k$ kadar farklı 
 
 Fermat, bir karenin 2 fazlasının küp olduğu tek durumun $25 + 2 = 27$ olduğunu ileri sürdü. Euler, 1770 tarihli Cebir kitabında bir argüman verdi [@euler1770]. $y^2 + 2 = (y + \sqrt{-2})(y - \sqrt{-2})$ diye çarpanlarına ayırdı ve çarpanlara, sanki tek türlü çarpanlara ayırma özelliği geçerliymiş gibi davrandı. Bu özellik gerçekten geçerlidir, ama bunun bir ispatı gerekir.
 
-$\mathbb{Z}[\sqrt{-2}]$ halkası, $a$ ve $b$ tam sayı olmak üzere $\alpha = a + b\sqrt{-2}$ sayılarından oluşur; normu $N(\alpha) = a^2 + 2b^2$ olur. Norm çarpımsaldır ve birimler, normu 1 olan elemanlar, yani $\pm 1$'dir. $\mathbb{Z}[i]$ içinde olduğu gibi burada da kalanlı bölme vardır. $\alpha / \beta = s + t\sqrt{-2}$ yazın; burada $s, t$ rasyoneldir. İkisini de en yakın tam sayılara, yani $m, n$ sayılarına yuvarlayın. $\kappa = m + n\sqrt{-2}$ için $\rho = \alpha - \kappa\beta$ kalanı şunu sağlar:
+$\mathbb{Z}[\sqrt{-2}]$ halkası, $a$ ve $b$ tam sayı olmak üzere $\alpha = a + b\sqrt{-2}$ sayılarından oluşur; normu $N(\alpha) = a^2 + 2b^2$ olur. Norm çarpımsaldır ve tersinir elemanlar, normu 1 olan elemanlar, yani $\pm 1$'dir. $\mathbb{Z}[i]$ içinde olduğu gibi burada da kalanlı bölme vardır. $\alpha / \beta = s + t\sqrt{-2}$ yazın; burada $s, t$ rasyoneldir. İkisini de en yakın tam sayılara, yani $m, n$ sayılarına yuvarlayın. $\kappa = m + n\sqrt{-2}$ için $\rho = \alpha - \kappa\beta$ kalanı şunu sağlar:
 $$
 N(\rho) \leq \left( \tfrac14 + 2 \cdot \tfrac14 \right) N(\beta) = \tfrac34 N(\beta) .
 $$
-Böylece @sec:sqs-gaussian kısmındaki argüman aynen buraya taşınır: Öklid algoritması, Bézout özdeşliği, Öklid lemması ve birim çarpanlar dışında asal çarpanlara tek türlü ayırma (@exr:dio-sqrt-minus-two).
+Böylece @sec:sqs-gaussian kısmındaki argüman aynen buraya taşınır: Öklid algoritması, Bézout özdeşliği, Öklid lemması ve tersinir çarpanlar farkıyla asal çarpanlara tek türlü ayırma (@exr:dio-sqrt-minus-two).
 
 ::: proposition prop:dio-mordell-minus-two (Fermat, Euler)
 $y^2 = x^3 - 2$ denkleminin tam sayılardaki tek çözümleri $(3, 5)$ ve $(3, -5)$'tir.
@@ -27,7 +27,7 @@ $y$ çift ise $x$ de çifttir ve $y^2 + 2 \equiv 2 \pmod 4$ iken $x^3 \equiv 0 \
 $$
 (y + \sqrt{-2})(y - \sqrt{-2}) = x^3 .
 $$
-İki çarpanın bir $\delta$ ortak böleni, bunların $2\sqrt{-2} = -(\sqrt{-2})^3$ farkını böler. $\sqrt{-2}$ elemanının normu 2'dir, bu yüzden asaldır. $\delta$ birim değilse $\sqrt{-2}$, $y + \sqrt{-2}$ elemanını böler ve 2, $N(y + \sqrt{-2}) = y^2 + 2$ sayısını böler. Oysa bu sayı tektir. Demek ki çarpanlar aralarında asaldır. Çarpımları bir küp olduğundan, tek türlü çarpanlara ayırma gereğince her biri bir birimle bir küpün çarpımıdır. $\pm 1$ tersinir elemanları zaten küptür, bu yüzden
+İki çarpanın bir $\delta$ ortak böleni, bunların $2\sqrt{-2} = -(\sqrt{-2})^3$ farkını böler. $\sqrt{-2}$ elemanının normu 2'dir, bu yüzden asaldır. $\delta$ tersinir değilse $\sqrt{-2}$, $y + \sqrt{-2}$ elemanını böler ve 2, $N(y + \sqrt{-2}) = y^2 + 2$ sayısını böler. Oysa bu sayı tektir. Demek ki çarpanlar aralarında asaldır. Çarpımları bir küp olduğundan, tek türlü çarpanlara ayırma gereğince her biri tersinir bir elemanla bir küpün çarpımıdır. $\pm 1$ tersinir elemanları zaten küptür, bu yüzden
 $$
 y + \sqrt{-2} = (a + b\sqrt{-2})^3 = (a^3 - 6ab^2) + (3a^2 b - 2b^3)\sqrt{-2} .
 $$

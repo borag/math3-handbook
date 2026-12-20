@@ -71,7 +71,7 @@ $\Lambda$ kafesinin **karmaşık tor**u (complex torus), $[z] = z + \Lambda$ den
 Solda: eşit oklu kenarları özdeşleştirilmiş bir temel paralelkenar. Sağda: yapıştırmanın verdiği yüzey. Alt kenar dış çember olur, sol kenar tüpün çevresindeki küçük bir çember olur ve dört köşe tek bir nokta olur.
 :::
 
-$z \mapsto [z]$ izdüşümü süreklidir ve kompakt $\bar P_a$ kümesini tor üzerine gönderir, bu yüzden tor kompakttır. $\Lambda$ için bir $f$ eliptik fonksiyonu, tor üzerinde $\mathbb{C} \cup \{ \infty \}$ değerli bir $[z] \mapsto f(z)$ fonksiyonu tanımlar. Her noktanın yakınında izdüşüm, küçük bir diskten tordaki bir komşuluğa bire bir örten bir dönüşümdür. Bu disklerle tor bir Riemann yüzeyi olur ve $\Lambda$ için eliptik fonksiyonlar onun üzerindeki meromorf fonksiyonlardır. Bu dile ihtiyacımız yok. Sonucuna ihtiyacımız var: eliptik bir fonksiyon, kompakt bir küme üzerindeki fonksiyon gibi davranır.
+$z \mapsto [z]$ izdüşümü süreklidir ve kompakt $\bar P_a$ kümesini tor üzerine gönderir, bu yüzden tor kompakttır. $\Lambda$ için bir $f$ eliptik fonksiyonu, tor üzerinde $\mathbb{C} \cup \{ \infty \}$ değerli bir $[z] \mapsto f(z)$ fonksiyonu tanımlar. Her noktanın yakınında izdüşüm, küçük bir diskten tordaki bir komşuluğa birebir örten bir dönüşümdür. Bu disklerle tor bir Riemann yüzeyi olur ve $\Lambda$ için eliptik fonksiyonlar onun üzerindeki meromorf fonksiyonlardır. Bu dile ihtiyacımız yok. Sonucuna ihtiyacımız var: eliptik bir fonksiyon, kompakt bir küme üzerindeki fonksiyon gibi davranır.
 
 Torun aritmetiği $\mathbb{C}$'den gelir. $[z] + [w] = [z + w]$ toplamı, sınıflardan seçilen noktalara bağlı değildir, bu yüzden $\mathbb{C} / \Lambda$ bir değişmeli gruptur. @sec:ell-curves kısmında bu grup yasası bir kübik eğri üzerinde yeniden bulunuyor.
 

@@ -14,7 +14,7 @@ Bu kitabın on iki bölümü, dört kesimde. Bir kesimden başka bir kesime gide
 
 ## Neden okumalı
 
-Diferansiyel denklemler doğa bilimlerinin ve mühendisliğin dilidir. Newton yasaları, bir devrenin denklemleri, salgın ve kimyasal tepkime modelleri ve bir robot kolunun denklemleri, adi diferansiyel denklem sistemleridir. Aynı denklemler saf matematiğin içinde de karşımıza çıkar. Bir yüzey üzerindeki jeodezikler, topolojideki vektör alanlarının akışları ve sayılar teorisinin ve fiziğin özel fonksiyonları, bu tür sistemlerin çözümleridir.
+Diferansiyel denklemler doğa bilimlerinin ve mühendisliğin dilidir. Newton yasaları, bir devrenin denklemleri, salgın ve kimyasal tepkime modelleri ve bir robot kolunun denklemleri, adi diferansiyel denklem sistemleridir. Aynı denklemler saf matematiğin içinde de karşımıza çıkar. Bir yüzey üzerindeki jeodezikler, topolojideki vektör alanlarının akışları ve sayı teorisinin ve fiziğin özel fonksiyonları, bu tür sistemlerin çözümleridir.
 
 Kitap bir denkleme iki açıdan bakar. Birinci bakış N1'in bakışıdır: çözümü bir formülle, bir seriyle ya da bir programla bulmak. İkinci bakış bütün çözümlere birlikte, bir akışın yörüngeleri olarak bakar ve onların biçimi hakkında sorular sorar. Zaman ilerledikçe çözümler nereye gider? Hangi durumlar yakınlarındaki durumları kendine çeker? Bir çözüm başladığı yere geri döner mi? İkinci bakış Poincaré'ye uzanır ve kitabın dönüm noktası olan Poincaré-Bendixson teoremi, bu bakışın ilk büyük sonucudur. Teorem, düzlemdeki bir çözümün ne zaman bir kapalı yörüngeye yaklaşmak zorunda olduğunu söyler.
 

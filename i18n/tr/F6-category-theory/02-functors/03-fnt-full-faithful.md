@@ -15,12 +15,12 @@ Bir funktör iki morfizmayı tek morfizmaya göndererek morfizma kaybedebilir. G
 ::: definition def:fnt-full-faithful (Sadık, tam ve tam sadık)
 $F \colon \mathcal{C} \to \mathcal{D}$ funktörüne
 
-1. her $\mathcal{C}(X, Y) \to \mathcal{D}(F(X), F(Y))$ dönüşümü bire bir ise **sadık funktör** (faithful functor);
+1. her $\mathcal{C}(X, Y) \to \mathcal{D}(F(X), F(Y))$ dönüşümü birebir ise **sadık funktör** (faithful functor);
 2. bu dönüşümlerin her biri örten ise **tam funktör** (full functor);
-3. bu dönüşümlerin her biri bire bir örten ise **tam sadık funktör** (fully faithful functor) denir.
+3. bu dönüşümlerin her biri birebir örten ise **tam sadık funktör** (fully faithful functor) denir.
 :::
 
-Koşullar hom-kümelerinin dönüşümleri üzerindedir ve her seferinde tek bir nesne çiftine bakılır. Sadık bir funktör iki farklı nesneyi tek bir nesneye gönderebilir. Tam bir funktör de nesneleri kaçırabilir. Bu yüzden sadık bir funktörün, $\mathcal{C}$'nin bütün morfizmaları üzerinde bire bir olması gerekmez.
+Koşullar hom-kümelerinin dönüşümleri üzerindedir ve her seferinde tek bir nesne çiftine bakılır. Sadık bir funktör iki farklı nesneyi tek bir nesneye gönderebilir. Tam bir funktör de nesneleri kaçırabilir. Bu yüzden sadık bir funktörün, $\mathcal{C}$'nin bütün morfizmaları üzerinde birebir olması gerekmez.
 
 ::: example ex:fnt-full-faithful (Sadık ve tam)
 1. $\mathsf{Grp} \to \mathsf{Set}$, $\mathsf{Ring} \to \mathsf{Set}$ ve $\mathsf{Top} \to \mathsf{Set}$ unutkan funktörleri sadıktır: uçları aynı ve alttaki dönüşümleri aynı olan iki homomorfizma ya da iki sürekli dönüşüm eşittir. Bu funktörler tam değildir. $0$ ile $1$'i değiştiren $\mathbb{Z}/2 \to \mathbb{Z}/2$ dönüşümü bir homomorfizma değildir. Aşikâr topolojili $\{0, 1\}$'den ayrık topolojili $\{0, 1\}$'e giden birim dönüşüm sürekli değildir.
@@ -46,7 +46,7 @@ $n$'yi $K^n$'ye, $m \times n$ boyutlu bir $A$ matrisini de $K^n$'den $K^m$'ye gi
 :::
 
 ::: proof
-Birim matris birim dönüşümü verir ve $(BA)x = B(Ax)$ olur, bu yüzden kural bir funktördür. Bir $T \colon K^n \to K^m$ doğrusal dönüşümü, tek bir $A$ matrisi için $x \mapsto Ax$ biçimindedir: sütunları $T(e_1), \dots, T(e_n)$ olan matris (A1, @thm:matrix-of-map; ispatı her $K$ cismi üzerinde geçerlidir). Böylece hom-kümelerinin her dönüşümü bire bir örtendir.
+Birim matris birim dönüşümü verir ve $(BA)x = B(Ax)$ olur, bu yüzden kural bir funktördür. Bir $T \colon K^n \to K^m$ doğrusal dönüşümü, tek bir $A$ matrisi için $x \mapsto Ax$ biçimindedir: sütunları $T(e_1), \dots, T(e_n)$ olan matris (A1, @thm:matrix-of-map; ispatı her $K$ cismi üzerinde geçerlidir). Böylece hom-kümelerinin her dönüşümü birebir örtendir.
 :::
 
 Bu funktör kategorilerin bir izomorfizması değildir. Derecesi $n$'den küçük polinomlar gibi, boyutu $n$ olup $K^n$ olmayan bir uzay hiçbir nesnenin görüntüsü değildir. Ama sonlu boyutlu her uzay bir görüntüye izomorftur ve Bölüm 3 bunun $\mathrm{Mat}_K$ ile sonlu boyutlu uzayları denk yapmaya yettiğini gösterir.

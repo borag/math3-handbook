@@ -63,7 +63,7 @@ $S$ ve $T$ sonlu kümeler için $F(S) \cong F(T)$ ise $|S| = |T|$ olur.
 :::
 
 ::: proof
-@thm:pres-universal uyarınca $F(S) \to \mathbb{Z}/2$ homomorfizmaları $S \to \mathbb{Z}/2$ fonksiyonlarına karşılık gelir ve bunların sayısı $2^{|S|}$'dir. Bir $\alpha : F(S) \to F(T)$ izomorfizması, $F(T) \to \mathbb{Z}/2$ homomorfizmalarından $F(S) \to \mathbb{Z}/2$ homomorfizmalarına giden $\psi \mapsto \psi \circ \alpha$ ile bire bir örten bir fonksiyon verir. Dolayısıyla $2^{|S|} = 2^{|T|}$ ve $|S| = |T|$ olur.
+@thm:pres-universal uyarınca $F(S) \to \mathbb{Z}/2$ homomorfizmaları $S \to \mathbb{Z}/2$ fonksiyonlarına karşılık gelir ve bunların sayısı $2^{|S|}$'dir. Bir $\alpha : F(S) \to F(T)$ izomorfizması, $F(T) \to \mathbb{Z}/2$ homomorfizmalarından $F(S) \to \mathbb{Z}/2$ homomorfizmalarına giden $\psi \mapsto \psi \circ \alpha$ ile birebir örten bir fonksiyon verir. Dolayısıyla $2^{|S|} = 2^{|T|}$ ve $|S| = |T|$ olur.
 :::
 
 İkinci bir ispat değişmelileştirmeyi kullanır. $F(S)$'nin değişmelileştirmesi serbest Abel grubu $\mathbb{Z}^{|S|}$'dir (@exr:pres-abelianize-free) ve izomorf grupların değişmelileştirmeleri izomorftur. $\mathbb{Z}^n$'nin rankı @thm:fab-rank-invariant ile iyi tanımlıdır. Aynı fikir, $F_k$'nin $k$'den az elemanla üretilemeyeceğini de gösterir: $m$ üreteci olan bir grubun $\mathbb{Z}/2$'ye en çok $2^m$ homomorfizması vardır.

@@ -47,7 +47,7 @@ A, deltoit: 1 doğru, eşit kenarların kesiştiği iki köşeden geçer. B, eş
 :::
 
 ::: solution exr:symm-which-turn
-B, eşkenar dörtgen: mertebe 2. C, paralelkenar: mertebe 2. E, düzgün sekizgen: mertebe 8. F, artı işareti: mertebe 4. A deltoitinin ve D okunun dönme simetrisi yoktur: kendi üzerlerine ancak tam dönüşten sonra otururlar.
+B, eşkenar dörtgen: mertebe 2. C, paralelkenar: mertebe 2. E, düzgün sekizgen: mertebe 8. F, artı işareti: mertebe 4. A deltoidinin ve D okunun dönme simetrisi yoktur: kendi üzerlerine ancak tam dönüşten sonra otururlar.
 :::
 
 ::: solution exr:symm-complete-grid

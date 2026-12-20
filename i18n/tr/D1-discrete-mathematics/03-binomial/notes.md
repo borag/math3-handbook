@@ -20,7 +20,7 @@ E. Lucas, Kısım 6'daki teoremi 1878'de yazdığı uzun bir makalede ispatladı
 
 ## Buradan nereye
 
-Bölüm 5, Kısım 3'teki alterne toplamları içerme ve dışlama ilkesi için kullanır. Bölüm 7, $(1 + x)^n$ ifadesinin katsayılarını üreteç fonksiyonların ilk örneği olarak ele alır. Ayrıca Kısım 5'teki Catalan sayılarını başka birçok yoldan sayar. Bölüm 8, Kısım 2'nin $j^2$ için yaptığı gibi, kuvvetleri Stirling sayılarıyla binom katsayılarının toplamı olarak yazar. Bölüm 16 faktöriyellerin ve kuvvetlerin büyümesini, Kısım 4'tekilere benzer tahminlerle karşılaştırır. P1 Olasılık, @fig:binomial-rows içindeki satırları binom dağılımına dönüştürür ve de Moivre-Laplace teoremini ispatlar. Yansıma ilkesi P1'de rastgele yürüyüşler için temel bir araçtır. Lucas teoremi ise sayılar kuramında ve sonlu cisimlerin incelenmesinde yeniden karşımıza çıkar.
+Bölüm 5, Kısım 3'teki alterne toplamları içerme ve dışlama ilkesi için kullanır. Bölüm 7, $(1 + x)^n$ ifadesinin katsayılarını üreteç fonksiyonların ilk örneği olarak ele alır. Ayrıca Kısım 5'teki Catalan sayılarını başka birçok yoldan sayar. Bölüm 8, Kısım 2'nin $j^2$ için yaptığı gibi, kuvvetleri Stirling sayılarıyla binom katsayılarının toplamı olarak yazar. Bölüm 16 faktöriyellerin ve kuvvetlerin büyümesini, Kısım 4'tekilere benzer tahminlerle karşılaştırır. P1 Olasılık, @fig:binomial-rows içindeki satırları binom dağılımına dönüştürür ve de Moivre-Laplace teoremini ispatlar. Yansıma ilkesi P1'de rastgele yürüyüşler için temel bir araçtır. Lucas teoremi ise sayı teorisinde ve sonlu cisimlerin incelenmesinde yeniden karşımıza çıkar.
 
 ## Başka kitaplar
 

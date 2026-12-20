@@ -19,7 +19,7 @@ $\mu(a, b) = ab \bmod d$ dönüşümü iyi tanımlıdır, çünkü $d$ sayısı 
 
 Her saf tensör $a \otimes b = ab\,(1 \otimes 1)$ biçimindedir, yani $1 \otimes 1$ grubu üretir. Bézout'a göre $u, v \in \mathbb{Z}$ için $d = um + vn$ olur ve
 $$ d\,(1 \otimes 1) = u\,(m \otimes 1) + v\,(1 \otimes n) = u\,(0 \otimes 1) + v\,(1 \otimes 0) = 0 . $$
-Böylece grubun en çok $d$ elemanı vardır ve örten $\tilde\mu$ dönüşümü bire bir ve örtendir.
+Böylece grubun en çok $d$ elemanı vardır ve örten $\tilde\mu$ dönüşümü birebir ve örtendir.
 :::
 
 $\mathbb{Z}/4 \otimes \mathbb{Z}/6$ içinde $d = 2$ olur. Bu yüzden $ab$ tek olduğunda $a \otimes b$ saf tensörü $1 \otimes 1$'dir, aksi hâlde $0$'dır (@fig:tnsm-cyclic).
@@ -61,7 +61,7 @@ $\mathbb{Z} \otimes \mathbb{Z}/3 \cong \mathbb{Z}/3$ içinde $1 \otimes 1 \neq 0
 $\mathbb{Z} \otimes \mathbb{Z}/2$ içinde $2 \otimes 1 = 1 \otimes 2 = 1 \otimes 0 = 0$ olur. $2\mathbb{Z} \otimes \mathbb{Z}/2$ içinde bu geçerli olmaz, çünkü $1 \notin 2\mathbb{Z}$ ve $2 \otimes 1 \neq 0$ olur: $2\mathbb{Z} \times \mathbb{Z}/2$ üzerindeki $(2k, b) \mapsto kb \bmod 2$ dönüşümü dengelidir ve $(2, 1)$ ikilisini $1$'e gönderir.
 :::
 
-Böylece $\iota : 2\mathbb{Z} \to \mathbb{Z}$ içerme dönüşümü bire birdir, ama $\iota \otimes \mathrm{id}$ sıfırdan farklı $2 \otimes 1$ tensörünü $0$'a gönderir (@sec:tnsm-right-exact).
+Böylece $\iota : 2\mathbb{Z} \to \mathbb{Z}$ içerme dönüşümü birebirdir, ama $\iota \otimes \mathrm{id}$ sıfırdan farklı $2 \otimes 1$ tensörünü $0$'a gönderir (@sec:tnsm-right-exact).
 
 ## Bir ideal ile bölümler
 

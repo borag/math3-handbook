@@ -12,9 +12,9 @@ Andrei Markov zincirlerini 1906'da ortaya koydu [@markov1906]. Pavel Nekrasov, b
 
 Paul ve Tatiana Ehrenfest torba modellerini 1907'de önerdi [@ehrenfest1907]. O dönemin fizikçileri şunu soruyordu: zamanda geriye doğru işleyebilen mekanik yasaları, geriye işlemeyen termodinamiğin ikinci yasasını nasıl verir? Torba modeli, bir zincirin her duruma geri döndüğünü, ama dengeden uzak bir duruma ortalama dönüş süresinin o kadar büyük olduğunu ki hiç kimsenin onu görmediğini gösterir. Mark Kac bunu 1947'de ortalama dönüş süresi formülüyle kesin hâle getirdi [@kac1947].
 
-George Pólya rastgele yürüyüşler üzerine teoremini 1921'de ispatladı [@polya1921]. Sorunun aklına Zürih yakınlarındaki bir parkta yürürken geldiğini anlattı. Orada aynı genç çifte tekrar tekrar rastlıyordu. Üç boyutta dönüş olasılığı için $0.3405$ sabiti, George Neville Watson'ın 1939'da hesapladığı kafes integrallerinden gelir [@watson1939]. Sydney Chapman, @thm:chapman-kolmogorov teoremindeki denklemleri 1928'de parçacıkların hareketi için yazdı. Andrey Kolmogorov da 1931'de bunların üzerine Markov süreçlerinin genel kuramını kurdu.
+George Pólya rastgele yürüyüşler üzerine teoremini 1921'de ispatladı [@polya1921]. Sorunun aklına Zürih yakınlarındaki bir parkta yürürken geldiğini anlattı. Orada aynı genç çifte tekrar tekrar rastlıyordu. Üç boyutta dönüş olasılığı için $0.3405$ sabiti, George Neville Watson'ın 1939'da hesapladığı kafes integrallerinden gelir [@watson1939]. Sydney Chapman, @thm:chapman-kolmogorov teoremindeki denklemleri 1928'de parçacıkların hareketi için yazdı. Andrey Kolmogorov da 1931'de bunların üzerine Markov süreçlerinin genel teorisini kurdu.
 
-Wolfgang Doeblin, @sec:markov-convergence kısmındaki eşleme argümanını 1938'de, 23 yaşındayken buldu [@doeblin1938]. 1940'ta Fransız askeri olarak öldü. Ölmeden önce, difüzyon üzerine yeni sonuçlar içeren mühürlü bir mektubu Paris Bilimler Akademisi'ne gönderdi ve mektup ancak 2000'de açıldı. Sergey Brin ve Lawrence Page, 1998'de PageRank'i rastgele gezen bir kullanıcının durağan dağılımı olarak tanımladı [@brin1998].
+Wolfgang Doeblin, @sec:markov-convergence kısmındaki bağlaşım argümanını 1938'de, 23 yaşındayken buldu [@doeblin1938]. 1940'ta Fransız askeri olarak öldü. Ölmeden önce, difüzyon üzerine yeni sonuçlar içeren mühürlü bir mektubu Paris Bilimler Akademisi'ne gönderdi ve mektup ancak 2000'de açıldı. Sergey Brin ve Lawrence Page, 1998'de PageRank'i rastgele gezen bir kullanıcının durağan dağılımı olarak tanımladı [@brin1998].
 
 ## Buradan nereye
 
@@ -24,7 +24,7 @@ Bölüm 13 ergodik teoremi tersine çevirir. Doğrudan örneklemesi zor bir $\pi
 
 ## Başka kitaplar
 
-James Norris (1997) kısa ve özenli bir ilk kitaptır. Birinci adım analizini, kalıcılığı ve ergodik teoremi eksiksiz işler [@norris1997]. David Levin, Yuval Peres ve Elizabeth Wilmer (2017) karışma süreleri üzerine standart kitaptır. Eşleme, toplam varyasyon ve birçok örnek içerir [@levin2017]. Geoffrey Grimmett ve David Stirzaker (2020) kesikli ve sürekli zamanlı zincirleri ele alır [@grimmett2020]. William Feller (1968) klasik anlatıma sahiptir. Rastgele yürüyüşleri ve birçok problemi içerir [@feller1968]. Charles Grinstead ve Laurie Snell (1997) yutucu ve ergodik zincirleri programlarla anlatır. Kitap ücretsizdir [@grinstead1997].
+James Norris (1997) kısa ve özenli bir ilk kitaptır. Birinci adım analizini, kalıcılığı ve ergodik teoremi eksiksiz işler [@norris1997]. David Levin, Yuval Peres ve Elizabeth Wilmer (2017) karışma süreleri üzerine standart kitaptır. Bağlaşım, toplam varyasyon ve birçok örnek içerir [@levin2017]. Geoffrey Grimmett ve David Stirzaker (2020) kesikli ve sürekli zamanlı zincirleri ele alır [@grimmett2020]. William Feller (1968) klasik anlatıma sahiptir. Rastgele yürüyüşleri ve birçok problemi içerir [@feller1968]. Charles Grinstead ve Laurie Snell (1997) yutucu ve ergodik zincirleri programlarla anlatır. Kitap ücretsizdir [@grinstead1997].
 
 ## Lean
 

@@ -11,7 +11,7 @@ reviewed_by: ""
 Değişmeli bir halka için Artin-Wedderburn teoremi daha az şey söyler ve kullanması daha kolaydır. Matris halkaları kaybolur, bölme halkaları da cisim olur.
 
 ::: theorem thm:artw-commutative (Değişmeli yarı basit halkalar)
-1. Değişmeli bir yarı basit halka, sonlu sayıda cismin çarpımıdır ve bu çarpım sıralamaya ve izomorfizmaya kadar tektir.
+1. Değişmeli bir yarı basit halka, sonlu sayıda cismin çarpımıdır ve bu çarpım sıralama ve izomorfizma farkıyla tektir.
 2. $0$ dışında nilpotent elemanı olmayan değişmeli bir Artin halkası, sonlu sayıda cismin çarpımıdır.
 3. $k$ bir cisim ve $f \in k[x]$ derecesi en az $1$ olan bir polinom olsun. Bu durumda $k[x]/(f)$ ancak ve ancak $f$'nin kare çarpanı yoksa yarı basittir. $f = c \, p_1 \cdots p_m$ ise, burada $p_i$ farklı monik indirgenemez polinomlardır ve $c \in k^\times$'dir, $k[x]/(f) \cong \prod_{i=1}^{m} k[x]/(p_i)$ olur.
 :::

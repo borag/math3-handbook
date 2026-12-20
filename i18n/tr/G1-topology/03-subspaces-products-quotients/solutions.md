@@ -51,7 +51,7 @@ $B$, $X$ içinde açıksa $B = B \cap A$ kümesi $A$ içinde açıktır. $U$, $X
 
 ::: solution exr:spq-three-factors
 1. $U$, $V$, $W$ sırasıyla $X$, $Y$, $Z$ içinde açık olmak üzere $U \times V \times W$ kümeleri.
-2. Dönüşüm bire bir örtendir. Her $U \times V \times W$ temel kümesini $(X \times Y) \times Z$ uzayının $(U \times V) \times W$ temel kümesine gönderir ve $(U \times V) \times W$ kümeleri orada bir taban oluşturur. Bu yüzden dönüşüm ve tersi açık kümeleri açık kümelere gönderir.
+2. Dönüşüm birebir örtendir. Her $U \times V \times W$ temel kümesini $(X \times Y) \times Z$ uzayının $(U \times V) \times W$ temel kümesine gönderir ve $(U \times V) \times W$ kümeleri orada bir taban oluşturur. Bu yüzden dönüşüm ve tersi açık kümeleri açık kümelere gönderir.
 :::
 
 ::: solution exr:spq-edge-words
@@ -78,8 +78,8 @@ $V$, $\mathbb{R}/\mathbb{Q}$ içinde boş olmayan açık bir küme olsun. O zama
 :::
 
 ::: solution exr:spq-cone-suspension
-1. $S^1 \times [0, 1]$'den $D^2$ üzerine giden $(p, t) \mapsto (1 - t) p$ dönüşümü, tanım kümesi kompakt olduğundan sürekli ve kapalıdır. $S^1 \times \{ 1 \}$ çemberinin tamamını $0$'a gönderir ve başka yerde bire birdir, çünkü $p$ ve $1 - t$, sıfırdan farklı bir noktanın yönü ve uzunluğudur. @thm:spq-quotient-universal uygulanır.
-2. $S^1 \times [-1, 1]$'den $S^2$ üzerine giden $(p, t) \mapsto (\sqrt{1 - t^2}\, p, t)$ dönüşümünü kullanın. Üst ve alt çemberi iki kutba gönderir ve başka yerde bire birdir.
+1. $S^1 \times [0, 1]$'den $D^2$ üzerine giden $(p, t) \mapsto (1 - t) p$ dönüşümü, tanım kümesi kompakt olduğundan sürekli ve kapalıdır. $S^1 \times \{ 1 \}$ çemberinin tamamını $0$'a gönderir ve başka yerde birebirdir, çünkü $p$ ve $1 - t$, sıfırdan farklı bir noktanın yönü ve uzunluğudur. @thm:spq-quotient-universal uygulanır.
+2. $S^1 \times [-1, 1]$'den $S^2$ üzerine giden $(p, t) \mapsto (\sqrt{1 - t^2}\, p, t)$ dönüşümünü kullanın. Üst ve alt çemberi iki kutba gönderir ve başka yerde birebirdir.
 :::
 
 ::: solution exr:spq-translations

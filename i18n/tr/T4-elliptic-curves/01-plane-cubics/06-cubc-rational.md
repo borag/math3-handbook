@@ -56,6 +56,6 @@ Bu, A5'in sorusunu cevaplar: cismin aşkınlık derecesi 1'dir (@def:aclo-basis)
 
 ::: check chk:cubc-rational
 1. $y^2 = x^3 + x^2$ düğümünde $(3, 6)$ noktasını hangi $t$ verir ve $t = 3$ hangi noktayı verir?
-2. $(-3, 9)$ noktasının $y^2 = x^3 - 36x$ eğrisi üzerinde olduğunu ve $(x^2 - 36)/y$, $12x/y$, $(x^2 + 36)/y$ ifadelerinin, işaret dışında, kenarları 3, 4, 5 olan dik üçgenin kenarlarını verdiğini kontrol edin. Bu üçgenin alanı kaçtır?
+2. $(-3, 9)$ noktasının $y^2 = x^3 - 36x$ eğrisi üzerinde olduğunu ve $(x^2 - 36)/y$, $12x/y$, $(x^2 + 36)/y$ ifadelerinin, işaret farkıyla, kenarları 3, 4, 5 olan dik üçgenin kenarlarını verdiğini kontrol edin. Bu üçgenin alanı kaçtır?
 3. Sabit olmayan bir $\varphi \in \mathbb{Q}(t)$ neden rasyonel $t$ değerlerinde sonsuz sayıda değer alır?
 :::

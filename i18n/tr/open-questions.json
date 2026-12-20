@@ -725,7 +725,7 @@
    "level": "okul",
    "subject": "Olasılık",
    "en": "H / T (heads / tails) as letters for coin outcomes (HHT, {H, T})",
-   "current": "T / Y (T = tura, Y = yazı)",
+   "current": "H / T (İngilizcedeki gibi)",
    "options": [
     "T / Y (T = tura, Y = yazı)",
     "H / T (İngilizcedeki gibi)"
@@ -1014,9 +1014,9 @@
    "level": "üniversite",
    "subject": "Mantık ve temeller",
    "en": "co-c.e. set",
-   "current": "ko-hesaplanabilir sayılabilir küme",
+   "current": "kohesaplanabilir sayılabilir küme",
    "options": [
-    "ko-hesaplanabilir sayılabilir küme",
+    "kohesaplanabilir sayılabilir küme",
     "tümleyeni hesaplanabilir sayılabilir küme",
     "ko-c.e. küme"
    ],
@@ -1147,7 +1147,7 @@
    "id": "t-two-covering",
    "kind": "terim",
    "level": "üniversite",
-   "subject": "Sayılar teorisi",
+   "subject": "Sayı teorisi",
    "en": "2-covering",
    "current": "2-örtü",
    "options": [

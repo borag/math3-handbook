@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:fnt-forget-faithful {level=1}
-$U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktörünün sadık olduğunu ve tam olmadığını gösterin. Nesneler üzerinde bire bir midir, yani iki farklı grubun alttaki kümesi aynı olabilir mi?
+$U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktörünün sadık olduğunu ve tam olmadığını gösterin. Nesneler üzerinde birebir midir, yani iki farklı grubun alttaki kümesi aynı olabilir mi?
 :::
 
 ::: exercise exr:fnt-monotone {level=1}
@@ -108,12 +108,12 @@ Bir $\mathcal{C}$ kategorisinin merkezi, $1_{\mathcal{C}}$'den $1_{\mathcal{C}}$
 
 1. Merkezin dikey bileşke altında bir monoid ve değişmeli olduğunu gösterin. (Dört funktörün de $1_{\mathcal{C}}$ olduğu @thm:fnt-interchange teoremini kullanın.)
 2. $\mathsf{B}G$'nin merkezinin $G$ grubunun merkezi olduğunu gösterin.
-3. $R$ değişmeli bir halka olsun. @exr:fnt-identity-nats alıştırmasındaki gibi, $R$'nin bir elemanıyla çarpma yoluyla $\mathsf{Mod}_R$'nin merkezi ile $R$ arasında bire bir örten bir fonksiyon bulunduğunu gösterin.
+3. $R$ değişmeli bir halka olsun. @exr:fnt-identity-nats alıştırmasındaki gibi, $R$'nin bir elemanıyla çarpma yoluyla $\mathsf{Mod}_R$'nin merkezi ile $R$ arasında birebir örten bir fonksiyon bulunduğunu gösterin.
 :::
 
 ## Konuşalım
 
-- Eilenberg ve Mac Lane, kategorileri funktörleri tanımlamak için, funktörleri de doğal dönüşümleri tanımlamak için tanımladıklarını söylemişti. @thm:fnt-double-dual teoremindeki ikinci dual örneğinin bütün kuramı kurmak için yeterli bir neden olup olmadığını bir arkadaşınızla tartışın.
+- Eilenberg ve Mac Lane, kategorileri funktörleri tanımlamak için, funktörleri de doğal dönüşümleri tanımlamak için tanımladıklarını söylemişti. @thm:fnt-double-dual teoremindeki ikinci dual örneğinin bütün teorisi kurmak için yeterli bir neden olup olmadığını bir arkadaşınızla tartışın.
 - A2'de $V \to V^{*}$ izomorfizmasının “tabana bağlı” olduğu söylenmişti. @thm:fnt-no-natural-dual ise bunun doğal olmadığını söyler. Bunlar aynı önerme midir? Bir seçime bağlı olan ama yine de doğal olan bir dönüşüm örneği bulun.
 - $\pi_0$ funktörünü, yol bileşenlerini bilen ama kategorileri bilmeyen birine öğretin. Önce ondan çemberin ve doğrunun homeomorf olmadığını ispatlamasını isteyin. Sonra @prop:fnt-preserves-iso önermesinin, bir noktası çıkarılmış iki uzayın $\pi_0$'ına uygulanınca aynı işi nasıl gördüğünü gösterin.
 - Bir grup etkisi, bir $\mathsf{B}G \to \mathsf{Set}$ funktörüdür. A3, Bölüm 4'teki yörüngeler, sabitleyenler ve sabit noktalar gibi kavramlardan hangilerinin yalnızca funktörler ve doğal dönüşümlerle ifade edilebileceğini tartışın.

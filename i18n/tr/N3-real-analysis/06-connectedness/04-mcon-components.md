@@ -62,7 +62,7 @@ Denk olarak, iki ya da daha fazla noktası olan hiçbir bağlantılı alt küme 
 4. @ex:mcon-not-connected örneğinde görüldüğü gibi, ayrık metrikli bir uzay tümüyle bağlantısızdır.
 :::
 
-$\mathbb{Q}$ içinde ve Cantor kümesinde bileşenler açık değildir. Yani tümüyle bağlantısız bir uzayın izole olmayan noktaları olabilir. Cantor kümesi kompakttır, izole noktası yoktur ve tümüyle bağlantısızdır. Brouwer'in bir teoremi, bu üç özelliğe sahip boş olmayan her kompakt metrik uzayın Cantor kümesine homeomorf olduğunu söyler. Bu kitap bunu ispatlamaz.
+$\mathbb{Q}$ içinde ve Cantor kümesinde bileşenler açık değildir. Yani tümüyle bağlantısız bir uzayın yalıtılmış olmayan noktaları olabilir. Cantor kümesi kompakttır, yalıtılmış noktası yoktur ve tümüyle bağlantısızdır. Brouwer'in bir teoremi, bu üç özelliğe sahip boş olmayan her kompakt metrik uzayın Cantor kümesine homeomorf olduğunu söyler. Bu kitap bunu ispatlamaz.
 
 ## Küçük adımlardan oluşan zincirler
 

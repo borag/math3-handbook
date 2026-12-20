@@ -12,7 +12,7 @@ reviewed_by: ""
 4. Bir sonucun p-değeri $\alpha$'dan küçükse sonuç $\alpha$ düzeyinde istatistiksel olarak anlamlıdır. Her zamanki 0.05 düzeyi, Fisher'a kadar giden bir alışkanlıktır.
 5. Bir oran için $z = \frac{\hat{p} - p_0}{\sqrt{p_0(1 - p_0)/n}}$; bir ortalama için $z = \frac{\bar{x} - \mu_0}{s/\sqrt{n}}$ olur. Büyük $n$ için p-değeri, tek yönlü testte $1 - \Phi(z)$ ya da $\Phi(z)$, iki yönlü testte $2\bigl(1 - \Phi(|z|)\bigr)$ olur.
 6. %5 düzeyinde iki yönlü bir test, $\mu_0$ değerini ancak ve ancak $\mu_0$, %95'lik $\bar{x} \pm 1.96\operatorname{SE}$ aralığının dışındaysa reddeder. Bir oran için uyuşma yaklaşıktır, tam değildir.
-7. I. tip hata doğru bir $H_0$'ı reddeder ve olasılığı $\alpha$'dır. II. tip hata yanlış bir $H_0$'ı korur. Testin gücü, parametrenin verilen bir değerinde $H_0$'ı reddetme olasılığıdır ve $n$ ile birlikte artar.
+7. Birinci tür hata doğru bir $H_0$'ı reddeder ve olasılığı $\alpha$'dır. İkinci tür hata yanlış bir $H_0$'ı korur. Testin gücü, parametrenin verilen bir değerinde $H_0$'ı reddetme olasılığıdır ve $n$ ile birlikte artar.
 8. Büyük bir örneklemle her küçük fark anlamlı çıkar. Bir etkinin büyüklüğünü bir güven aralığıyla bildirin.
 9. Düzeyi $\alpha$ olan $k$ bağımsız testte her $H_0$ doğruysa en az bir anlamlı sonuç çıkma olasılığı $1 - (1 - \alpha)^k$'dır. 0.05 düzeyinde 20 test için bu yaklaşık 0.64'tür.
 10. Bir test yalnızca şans hatasını ölçer. Yanlı bir örneklemi düzeltmez ve bir farkın nedenini bulmaz.

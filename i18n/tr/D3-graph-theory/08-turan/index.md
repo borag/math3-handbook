@@ -12,7 +12,7 @@ $n$ köşeli bir çizge üçgen içermiyorsa en çok kaç ayrıtı olabilir? Kö
 $T_3(9)$ Turán çizgesi: üçer köşeli üç parça ve farklı parçalar arasındaki 27 ayrıtın tamamı. $K_4$ içermez ve dokuz köşeli, daha çok ayrıtlı her çizge $K_4$ içerir.
 :::
 
-Bu iki teorem ekstremal çizge kuramını başlatır. Sabit bir $H$ çizgesi için ekstremal sayı $\operatorname{ex}(n, H)$, $n$ köşeli ve $H$'nin hiçbir kopyasını içermeyen bir çizgenin sahip olabileceği en büyük ayrıt sayısıdır. Bu bölüm $\operatorname{ex}(n, K_{r+1})$ değerini beş yolla bulur, sonra ekstremal çizgelerin yakınında ve başka $H$ çizgeleri için ne olduğunu sorar. Cevap $H$'nin kromatik sayısına bağlıdır. $\chi(H) \ge 3$ ise Erdős-Stone teoremi $\operatorname{ex}(n, H)$ değerini $o(n^2)$ hatayla verir. $H$ iki parçalı ise ekstremal sayı $o(n^2)$'dir ve gerçek mertebesi çoğu zaman bilinmez.
+Bu iki teorem ekstremal çizge teorisini başlatır. Sabit bir $H$ çizgesi için ekstremal sayı $\operatorname{ex}(n, H)$, $n$ köşeli ve $H$'nin hiçbir kopyasını içermeyen bir çizgenin sahip olabileceği en büyük ayrıt sayısıdır. Bu bölüm $\operatorname{ex}(n, K_{r+1})$ değerini beş yolla bulur, sonra ekstremal çizgelerin yakınında ve başka $H$ çizgeleri için ne olduğunu sorar. Cevap $H$'nin kromatik sayısına bağlıdır. $\chi(H) \ge 3$ ise Erdős-Stone teoremi $\operatorname{ex}(n, H)$ değerini $o(n^2)$ hatayla verir. $H$ iki parçalı ise ekstremal sayı $o(n^2)$'dir ve gerçek mertebesi çoğu zaman bilinmez.
 
 ## Hedefler
 

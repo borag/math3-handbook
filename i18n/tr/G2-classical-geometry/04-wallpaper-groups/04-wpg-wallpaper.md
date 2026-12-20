@@ -42,11 +42,11 @@ $G$ simorfik olsun, $P$ tanımdaki nokta olsun ve $G_P$, $P$'nin sabitleyeni ols
 :::
 
 ::: proof
-$P$'yi sabit tutan ve doğrusal kısmı $I$ olan bir izometri özdeşliktir, bu yüzden $p$, $G_P$ üzerinde bire birdir. Tanım gereği $G_0$ üzerine örtendir. $g \in G$ olsun ve $h \in G_P$ aynı doğrusal kısma sahip olsun. O zaman $p(gh^{-1}) = I$, yani $gh^{-1} \in T$ ve $g \in T G_P$. Ayrıca sabit noktası olan bir öteleme özdeşlik olduğundan $T \cap G_P = \{1\}$ ve @prop:wpg-exact-sequence gereğince $T$ normaldir. Böylece @def:sdp-semidirect gereğince $G = T \rtimes G_P$.
+$P$'yi sabit tutan ve doğrusal kısmı $I$ olan bir izometri özdeşliktir, bu yüzden $p$, $G_P$ üzerinde birebirdir. Tanım gereği $G_0$ üzerine örtendir. $g \in G$ olsun ve $h \in G_P$ aynı doğrusal kısma sahip olsun. O zaman $p(gh^{-1}) = I$, yani $gh^{-1} \in T$ ve $g \in T G_P$. Ayrıca sabit noktası olan bir öteleme özdeşlik olduğundan $T \cap G_P = \{1\}$ ve @prop:wpg-exact-sequence gereğince $T$ normaldir. Böylece @def:sdp-semidirect gereğince $G = T \rtimes G_P$.
 :::
 
 ::: example ex:wpg-symmorphic (Simorfik ve simorfik olmayan)
-Satranç tahtasının grubu simorfiktir. Bir karenin merkezi $P$, o karenin sekiz simetrisi tarafından sabit tutulur; $D_4$'ün her matrisi için bunlardan bir tane vardır. Şimdi $G$, $\tau_{(1, 0)}$, $\tau_{(0, 1)}$ ve $g(x, y) = (-x, y + 1/2)$ kayan yansımasıyla üretilsin. Nokta grubu $D_1 = \{I, S_{\pi/2}\}$'dir ve $g^2 = \tau_{(0, 1)}$ olduğundan kafesi $\mathbb{Z}^2$'dir. Matrisi $S_{\pi/2}$ olan her eleman, $m$ ve $n$ tam sayıları için $(x, y) \mapsto (-x + m, y + n + 1/2)$ biçimindedir. Her noktayı düşey doğrultuda $n + 1/2 \ne 0$ kadar kaydırır, bu yüzden hiçbir noktayı sabit tutmaz. Dolayısıyla $G$ simorfik değildir.
+Satranç tahtasının grubu simorfiktir. Bir karenin merkezi $P$, o karenin sekiz simetrisi tarafından sabit tutulur; $D_4$'ün her matrisi için bunlardan bir tane vardır. Şimdi $G$, $\tau_{(1, 0)}$, $\tau_{(0, 1)}$ ve $g(x, y) = (-x, y + 1/2)$ kayan yansımasıyla üretilsin. Nokta grubu $D_1 = \{I, S_{\pi/2}\}$'dir ve $g^2 = \tau_{(0, 1)}$ olduğundan kafesi $\mathbb{Z}^2$'dir. Matrisi $S_{\pi/2}$ olan her eleman, $m$ ve $n$ tam sayıları için $(x, y) \mapsto (-x + m, y + n + 1/2)$ biçimindedir. Her noktayı düşey yönde $n + 1/2 \ne 0$ kadar kaydırır, bu yüzden hiçbir noktayı sabit tutmaz. Dolayısıyla $G$ simorfik değildir.
 :::
 
 Bu örnekteki grup pg'dir. @sec:wpg-seventeen kısmında on yedi duvar kâğıdı grubundan tam dördünün simorfik olmadığını buluruz: pg, pmg, pgg ve p4g.

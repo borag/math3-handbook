@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Karmaşık eşlenik alma, yani $a + bi \mapsto a - bi$, toplamları ve çarpımları koruyan bire bir örten bir $\mathbb{C} \to \mathbb{C}$ dönüşümüdür ve her gerçek sayıyı sabit bırakır. $x^2 + 1$ polinomunun $\pm i$ köklerinin yerini değiştirir. Bu kısım, herhangi bir genişleme için bu tür dönüşümleri inceler.
+Karmaşık eşlenik alma, yani $a + bi \mapsto a - bi$, toplamları ve çarpımları koruyan birebir örten bir $\mathbb{C} \to \mathbb{C}$ dönüşümüdür ve her gerçek sayıyı sabit bırakır. $x^2 + 1$ polinomunun $\pm i$ köklerinin yerini değiştirir. Bu kısım, herhangi bir genişleme için bu tür dönüşümleri inceler.
 
 ::: definition def:splf-automorphism (Bir genişlemenin otomorfizması)
 $L/K$ bir genişleme olsun. Her $c \in K$ için $\sigma(c) = c$ koşulunu sağlayan bir $\sigma \colon L \to L$ cisim izomorfizmasına $L/K$ için bir **genişlemenin otomorfizması** (automorphism of an extension) ya da $L$'nin bir **K-otomorfizma**sı (K-automorphism) denir. $L$'nin K-otomorfizmaları bileşke işlemiyle bir grup oluşturur ve bu grup $\operatorname{Aut}(L/K)$ ile yazılır.
@@ -19,13 +19,13 @@ $\sigma \in \operatorname{Aut}(L/K)$ ve $f \in K[x]$ olsun.
 
 1. $\alpha \in L$, $f$'nin bir kökü ise $\sigma(\alpha)$ da bir köküdür. Yani $\sigma$, $f$'nin $L$ içindeki köklerinin $R$ kümesini permüte eder.
 2. $L = K(\alpha_1, \dots, \alpha_n)$ ise $\sigma$, $\sigma(\alpha_1), \dots, \sigma(\alpha_n)$ değerleriyle belirlenir.
-3. $L$, $K$ üzerinde $R$ kümesiyle üretiliyorsa, $\sigma$'yı onun $R$'ye kısıtlamasına götüren dönüşüm, $\operatorname{Aut}(L/K)$ grubundan $R$'nin permütasyonları grubuna giden bire bir bir grup homomorfizmasıdır.
+3. $L$, $K$ üzerinde $R$ kümesiyle üretiliyorsa, $\sigma$'yı onun $R$'ye kısıtlamasına götüren dönüşüm, $\operatorname{Aut}(L/K)$ grubundan $R$'nin permütasyonları grubuna giden birebir bir grup homomorfizmasıdır.
 :::
 
 ::: proof
-1. $f = \sum a_i x^i$ olsun. $\sigma$ her $a_i$'yi sabit bıraktığı için $f(\sigma(\alpha)) = \sum a_i\sigma(\alpha)^i = \sigma\bigl(\sum a_i\alpha^i\bigr) = \sigma(0) = 0$ olur. Demek ki $\sigma$, $R$'yi $R$'ye götürür. Bu dönüşüm bire birdir ve $R$ sonludur, bu yüzden $R$'yi permüte eder.
+1. $f = \sum a_i x^i$ olsun. $\sigma$ her $a_i$'yi sabit bıraktığı için $f(\sigma(\alpha)) = \sum a_i\sigma(\alpha)^i = \sigma\bigl(\sum a_i\alpha^i\bigr) = \sigma(0) = 0$ olur. Demek ki $\sigma$, $R$'yi $R$'ye götürür. Bu dönüşüm birebirdir ve $R$ sonludur, bu yüzden $R$'yi permüte eder.
 2. $L$'nin her elemanı, $\alpha_i$'lerin $K$ katsayılı iki polinomunun oranıdır (@prop:fext-adjoin-quotients). $\sigma$ katsayıları sabit bırakır ve toplamayı, çarpmayı ve bölmeyi korur; bu yüzden $\sigma(\alpha_i)$ değerleri onun görüntüsünü belirler.
-3. Kısıtlama bileşkeyi korur, bu yüzden bir homomorfizmadır. 2. madde gereğince bire birdir.
+3. Kısıtlama bileşkeyi korur, bu yüzden bir homomorfizmadır. 2. madde gereğince birebirdir.
 :::
 
 Bu yüzden, derecesi $n$ olan bir polinomun parçalanma cismi için $\operatorname{Aut}(L/K)$, $S_n$'nin bir alt grubuna izomorftur (A3, @def:grp-symmetric-group). Lagrange teoremine göre (A3, @thm:cos-lagrange) mertebesi $n!$'i böler. Sıradaki teorem daha keskin bir sınır verir.

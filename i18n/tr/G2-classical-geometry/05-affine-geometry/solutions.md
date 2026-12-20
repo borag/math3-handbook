@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:afg-maps
-1. $f(x, y) = (x + 2y, \ y)$, bire bir örten bir fonksiyondur.
+1. $f(x, y) = (x + 2y, \ y)$, birebir örten bir fonksiyondur.
 2. $(M, t)(N, s) = (2I, (1, 2))$ ve $(N, s)(M, t) = (2I, (1, 1))$. Bu iki eleman değişmeli değildir.
 3. $C - B = (C - A) - (B - A) = 2 (B - A)$, bu yüzden oran $2$'dir.
 :::
@@ -65,7 +65,7 @@ $P = (1, 0, 0)$ noktasından farklar $(-1, 1, 1)$ ve $(1, 1, 0)$'dır ve bunlar 
 :::
 
 ::: solution exr:afg-medians
-Eşkenar üçgende $G = (1, \sqrt3 / 3)$ noktası simetriden dolayı üç kenarortay üzerindedir ve $A$'dan çıkan kenarortay $M = (3/2, \sqrt3/2)$ noktasında biter; $M - G = \tfrac12 (G - A)$'dır. Başka bir üçgen üzerine giden afin bire bir örten dönüşüm, kenarortayları kenarortaylara gönderir ve @prop:afg-ratio-kept gereğince $2$ oranını korur.
+Eşkenar üçgende $G = (1, \sqrt3 / 3)$ noktası simetriden dolayı üç kenarortay üzerindedir ve $A$'dan çıkan kenarortay $M = (3/2, \sqrt3/2)$ noktasında biter; $M - G = \tfrac12 (G - A)$'dır. Başka bir üçgen üzerine giden afin birebir örten dönüşüm, kenarortayları kenarortaylara gönderir ve @prop:afg-ratio-kept gereğince $2$ oranını korur.
 :::
 
 ::: solution exr:afg-varignon-area
@@ -99,7 +99,7 @@ $k \ge n + 2$ noktanın, bazı $c_i > 0$ olan bir bağımlılığı vardır. $t$
 :::
 
 ::: hint exr:afg-f2-bijections
-(1) $4! = 24$ bire bir örten fonksiyon ve $24$ afin bire bir örten fonksiyon vardır. (2) Dönüşüm $(0, 1, 0)$, $(0, 0, 1)$, $(1, 1, 0)$, $(0, 1, 1)$ afin tabanını sabit tutar ve özdeşlik dönüşümü değildir. (3) $\mathbb{F}_2$ üzerinde her küme, herhangi iki noktasından geçen doğruyu içerir ve Adım 1 $2$'ye böler. Bir düzlemin dört noktasının toplamı $0$'dır. $x = 0$ düzleminin görüntüsünün toplamı $(1, 0, 0)$'dır.
+(1) $4! = 24$ birebir örten fonksiyon ve $24$ afin birebir örten fonksiyon vardır. (2) Dönüşüm $(0, 1, 0)$, $(0, 0, 1)$, $(1, 1, 0)$, $(0, 1, 1)$ afin tabanını sabit tutar ve özdeşlik dönüşümü değildir. (3) $\mathbb{F}_2$ üzerinde her küme, herhangi iki noktasından geçen doğruyu içerir ve Adım 1 $2$'ye böler. Bir düzlemin dört noktasının toplamı $0$'dır. $x = 0$ düzleminin görüntüsünün toplamı $(1, 0, 0)$'dır.
 :::
 
 ::: hint exr:afg-helly-discs

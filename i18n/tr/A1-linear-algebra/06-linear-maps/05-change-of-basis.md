@@ -98,7 +98,7 @@ Benzer matrislerin izleri de rankları da aynıdır.
 :::
 
 ::: proof
-$B = P^{-1}AP$ olsun. Bölüm 3'teki @exr:trace-ab ile kare matrisler $X$ ve $Y$ için $\operatorname{tr}(XY) = \operatorname{tr}(YX)$'tir. $X = P^{-1}A$ ve $Y = P$ ile bu, $\operatorname{tr} B = \operatorname{tr}(PP^{-1}A) = \operatorname{tr} A$ verir. Rank için, $P$'nin dönüşümü örtendir. Bu yüzden $AP\mathbf{x}$ vektörleri bütün $A\mathbf{y}$ vektörleridir ve $\operatorname{im}(AP) = \operatorname{im} A$ olur. $P^{-1}$'in dönüşümü bire birdir. $\operatorname{im} A$ alt uzayına kısıtlandığında çekirdeği $\{\mathbf{0}\}$'dır. Bu yüzden @thm:rank-nullity-maps ile onun görüntüsü $\operatorname{im} B$, $\operatorname{im} A$ ile aynı boyuta sahiptir.
+$B = P^{-1}AP$ olsun. Bölüm 3'teki @exr:trace-ab ile kare matrisler $X$ ve $Y$ için $\operatorname{tr}(XY) = \operatorname{tr}(YX)$'tir. $X = P^{-1}A$ ve $Y = P$ ile bu, $\operatorname{tr} B = \operatorname{tr}(PP^{-1}A) = \operatorname{tr} A$ verir. Rank için, $P$'nin dönüşümü örtendir. Bu yüzden $AP\mathbf{x}$ vektörleri bütün $A\mathbf{y}$ vektörleridir ve $\operatorname{im}(AP) = \operatorname{im} A$ olur. $P^{-1}$'in dönüşümü birebirdir. $\operatorname{im} A$ alt uzayına kısıtlandığında çekirdeği $\{\mathbf{0}\}$'dır. Bu yüzden @thm:rank-nullity-maps ile onun görüntüsü $\operatorname{im} B$, $\operatorname{im} A$ ile aynı boyuta sahiptir.
 :::
 
 Böylece sonlu boyutlu bir uzaydaki bir operatörün izi iyi tanımlıdır: matrisinin herhangi bir tabandaki izini alın. Aynısı rank için de geçerlidir. Rank her durumda $\dim \operatorname{im} T$'dir.

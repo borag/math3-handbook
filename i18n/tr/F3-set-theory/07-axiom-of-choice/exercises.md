@@ -59,7 +59,7 @@ ZF içinde, Hausdorff maksimallik ilkesinin (@prop:cho-hausdorff) Zorn lemmasın
 :::
 
 ::: exercise exr:cho-comparability-choice {level=3}
-ZF içinde, “her kümeden bir ordinale bire bir bir fonksiyon vardır” önermesinin seçim aksiyomunu gerektirdiğini ispatlayın. Sonra @prop:cho-comparability önermesinin karşılaştırılabilirliği bu önermeye nasıl indirgediğini ve ispatının değiştirmeyi nerede kullandığını açıklayın.
+ZF içinde, “her kümeden bir ordinale birebir bir fonksiyon vardır” önermesinin seçim aksiyomunu gerektirdiğini ispatlayın. Sonra @prop:cho-comparability önermesinin karşılaştırılabilirliği bu önermeye nasıl indirgediğini ve ispatının değiştirmeyi nerede kullandığını açıklayın.
 :::
 
 ::: exercise exr:cho-tukey-choice {level=3}

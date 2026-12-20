@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadarki kuram sabit bir adım uzunluğu kullanır. Bir program ayrıca yöntemi başlatmalı, adım uzunluğunu değiştirmeli ve mertebeyi seçmelidir. Bu kısım programların bunu nasıl yaptığını anlatır, sonra sabit adımlı Adams yöntemlerini Kepler problemi üzerinde @sec:osm-step-control kısmındaki Dormand-Prince çiftiyle karşılaştırarak sınar.
+Şimdiye kadarki teori sabit bir adım uzunluğu kullanır. Bir program ayrıca yöntemi başlatmalı, adım uzunluğunu değiştirmeli ve mertebeyi seçmelidir. Bu kısım programların bunu nasıl yaptığını anlatır, sonra sabit adımlı Adams yöntemlerini Kepler problemi üzerinde @sec:osm-step-control kısmındaki Dormand-Prince çiftiyle karşılaştırarak sınar.
 
 ## Başlama, adım uzunluğunu ve mertebeyi değiştirme
 

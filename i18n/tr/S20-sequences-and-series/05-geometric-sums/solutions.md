@@ -31,7 +31,7 @@ reviewed_by: ""
 1. $5000 \cdot 1.03^{-4} \approx 4442.44$.
 2. $300 \cdot \frac{1 - 1.005^{-60}}{0.005} \approx 15\,517.67$.
 3. $P = \frac{9000 \cdot 0.01}{1 - 1.01^{-24}} \approx 423.66$. İlk satır: faiz 90.00, kapatılan borç 333.66, kalan borç 8666.34.
-4. $3547.93 \cdot 1.06^4 \approx 4479.18$ olur ve bu, yuvarlama farkı dışında tabloyla uyuşur.
+4. $3547.93 \cdot 1.06^4 \approx 4479.18$ olur ve bu, yuvarlama farkıyla tabloyla uyuşur.
 :::
 
 ::: answer chk:gsm-how-long

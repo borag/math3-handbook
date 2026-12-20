@@ -57,7 +57,7 @@ $a - a' = ns$ ve $b - b' = nt$ yazın.
 Bu kurallarla her adımda indirgeme yapabilir ve sayıları küçük tutabilirsiniz.
 
 ::: example ex:pc-last-digit (Son basamak)
-$7^{100}$ sayısının son rakamı nedir? Son rakam, 10 modülündeki kalandır. 7'nin kuvvetlerini 10 modülünde hesaplayın: $7^1 \equiv 7$, $7^2 = 49 \equiv 9$, $7^3 \equiv 9 \cdot 7 = 63 \equiv 3$ ve $7^4 \equiv 3 \cdot 7 = 21 \equiv 1$. Böylece $7^{100} = (7^4)^{25} \equiv 1^{25} = 1 \pmod{10}$ olur ve son rakam 1'dir. $7^{100}$ sayısı 85 basamaklıdır ve onu hiç yazmadık.
+$7^{100}$ sayısının son basamağı nedir? Son basamak, 10 modülündeki kalandır. 7'nin kuvvetlerini 10 modülünde hesaplayın: $7^1 \equiv 7$, $7^2 = 49 \equiv 9$, $7^3 \equiv 9 \cdot 7 = 63 \equiv 3$ ve $7^4 \equiv 3 \cdot 7 = 21 \equiv 1$. Böylece $7^{100} = (7^4)^{25} \equiv 1^{25} = 1 \pmod{10}$ olur ve son basamak 1'dir. $7^{100}$ sayısı 85 basamaklıdır ve onu hiç yazmadık.
 :::
 
 ::: example ex:pc-powers-of-three (3'ün kuvvetleri, 7 modülünde)
@@ -69,9 +69,9 @@ $7^{100}$ sayısının son rakamı nedir? Son rakam, 10 modülündeki kalandır.
 :::
 
 ::: example ex:pc-casting-out-nines (9 için test)
-$10 \equiv 1 \pmod{9}$ olduğundan her $k$ için $10^k \equiv 1 \pmod{9}$ olur. Bu yüzden ondalık rakamları $d_k \dots d_0$ olan bir sayı (@def:base-representation) şunu sağlar:
+$10 \equiv 1 \pmod{9}$ olduğundan her $k$ için $10^k \equiv 1 \pmod{9}$ olur. Bu yüzden ondalık basamakları $d_k \dots d_0$ olan bir sayı (@def:base-representation) şunu sağlar:
 $$ d_k 10^k + \dots + d_1 10 + d_0 \equiv d_k + \dots + d_1 + d_0 \pmod{9} . $$
-Bir sayı, 9 modülünde rakamlarının toplamına denktir. Örneğin $2026 \equiv 2 + 0 + 2 + 6 = 10 \equiv 1 \pmod{9}$ ve gerçekten $2026 = 9 \cdot 225 + 1$. Özellikle ancak ve ancak 9, $n$'nin rakamları toplamını bölüyorsa $9 \mid n$ olur.
+Bir sayı, 9 modülünde basamaklarının toplamına denktir. Örneğin $2026 \equiv 2 + 0 + 2 + 6 = 10 \equiv 1 \pmod{9}$ ve gerçekten $2026 = 9 \cdot 225 + 1$. Özellikle ancak ve ancak 9, $n$'nin basamakları toplamını bölüyorsa $9 \mid n$ olur.
 :::
 
 ::: pitfall pit:pc-no-division
@@ -81,6 +81,6 @@ Denklikler toplanabilir ve çarpılabilir ama bölünemez. $2 \cdot 3 \equiv 2 \
 ::: check chk:pc-congruences
 1. Bunlardan hangileri doğrudur: $39 \equiv 4 \pmod{7}$, $-3 \equiv 11 \pmod{7}$, $100 \equiv 1 \pmod{11}$?
 2. $2^{20}$ sayısının 7'ye bölümünden kalanı bulun.
-3. $3^{2026}$ sayısının son rakamını bulun.
+3. $3^{2026}$ sayısının son basamağını bulun.
 4. Her $n$ tam sayısı için $n^2 \equiv 0$ veya $n^2 \equiv 1 \pmod{4}$ olduğunu ispatlayın.
 :::

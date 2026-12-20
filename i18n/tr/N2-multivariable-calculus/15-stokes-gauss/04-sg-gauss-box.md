@@ -104,7 +104,7 @@ for k := 0; k < 3; k++ {
 return sum
 ```
 
-@ex:sg-gauss-cylinder örneğindeki alan için $[0, 1] \times [0, 2] \times [0, 3]$ kutusunda her iki fonksiyon da orta nokta kuralının hatasına kadar $48$ verir. Bu hata $1/m^2$ gibi azalır (@exr:sg-box-compute).
+@ex:sg-gauss-cylinder örneğindeki alan için $[0, 1] \times [0, 2] \times [0, 3]$ kutusunda her iki fonksiyon da orta nokta kuralının hatası farkıyla $48$ verir. Bu hata $1/m^2$ gibi azalır (@exr:sg-box-compute).
 
 ::: check chk:sg-gauss
 1. @thm:gauss-box yardımıyla $\mathbf{F} = (xy, \ yz, \ zx)$ alanının $[0, 1]^3$ birim küpünden dışarı akısını hesaplayın.

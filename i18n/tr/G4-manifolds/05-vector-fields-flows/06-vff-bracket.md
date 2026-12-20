@@ -67,7 +67,7 @@ $$ [V_{\mathbf{a}}, V_{\mathbf{b}}](\mathbf{x}) = \mathbf{b} \times (\mathbf{a} 
 Vektörel çarpımın kendi Jacobi özdeşliği vardır: $\mathbf{a} \times (\mathbf{b} \times \mathbf{x}) + \mathbf{b} \times (\mathbf{x} \times \mathbf{a}) + \mathbf{x} \times (\mathbf{a} \times \mathbf{b}) = \mathbf{0}$. Bu özdeşlik $\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = (\mathbf{a} \cdot \mathbf{c})\mathbf{b} - (\mathbf{a} \cdot \mathbf{b})\mathbf{c}$ eşitliğinden çıkar. $\mathbf{x} \times \mathbf{a} = -\mathbf{a} \times \mathbf{x}$ ile birlikte $\mathbf{b} \times (\mathbf{a} \times \mathbf{x}) - \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) = \mathbf{x} \times (\mathbf{a} \times \mathbf{b}) = -V_{\mathbf{a} \times \mathbf{b}}(\mathbf{x})$ verir. $S^2$ üzerinde alanlar, $\mathbb{R}^3$ alanlarıyla $\iota$-ilişkilidir. Bu yüzden @thm:vff-bracket-jacobi teoremindeki 4. madde sonucu $S^2$'ye taşır.
 :::
 
-Demek ki dönme alanlarının parantezi, işaret farkı dışında eksenlerinin vektörel çarpımıdır. $L_x$, $L_y$, $L_z$ alanları $\mathfrak{X}(S^2)$ içinde $3$ boyutlu bir Lie cebiri gerer; bu, $SO(3)$ dönme grubunun Lie cebiridir. Bölüm 12 ona yeniden rastlar ve işareti açıklar.
+Demek ki dönme alanlarının parantezi, işaret farkıyla eksenlerinin vektörel çarpımıdır. $L_x$, $L_y$, $L_z$ alanları $\mathfrak{X}(S^2)$ içinde $3$ boyutlu bir Lie cebiri gerer; bu, $SO(3)$ dönme grubunun Lie cebiridir. Bölüm 12 ona yeniden rastlar ve işareti açıklar.
 
 ## Parantez akışların farkını ölçer
 
@@ -134,7 +134,7 @@ $\partial/\partial x$ ve $\partial/\partial y$ için akışlar ötelemelerdir ve
 
 ## Bir parantezi hesaplamak
 
-Parantez, @eq:vff-bracket-coordinates ifadesinden sayısal türevlerle hesaplanabilir ve @prop:vff-bracket-gap farkıyla kontrol edilebilir.
+Parantez, @eq:vff-bracket-coordinates ifadesinden sayısal türevlerle hesaplanabilir ve @prop:vff-bracket-gap önermesindeki farkla kontrol edilebilir.
 
 ::: algorithm alg:vff-bracket (Bir parantez ve akışların farkı)
 Girdi: $\mathbb{R}^n$ içindeki bir açık küme üzerinde pürüzsüz $X$ ve $Y$ alanları, bir $\mathbf{x}$ noktası, bir $h$ adımı ve bir $t$ süresi.

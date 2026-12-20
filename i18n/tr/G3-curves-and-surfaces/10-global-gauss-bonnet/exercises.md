@@ -20,7 +20,7 @@ Sonra küpün her yüzünü bir köşegenle iki üçgene bölün ve $V - E + F$ 
 $S$, $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ elipsoidi olsun.
 
 1. $\iint_S K\,dA$ değerini bulun.
-2. $\boldsymbol{\gamma}$, $S$'nin koordinat düzlemlerinden biriyle, örneğin $z = 0$ ile kesiştiği bir eğri olsun. $S$'nin normalinin $\boldsymbol{\gamma}$ boyunca bu düzlemde kaldığını gösterin ve $\boldsymbol{\gamma}$'nın bir geodezik olduğunu çıkarın.
+2. $\boldsymbol{\gamma}$, $S$'nin koordinat düzlemlerinden biriyle, örneğin $z = 0$ ile kesiştiği bir eğri olsun. $S$'nin normalinin $\boldsymbol{\gamma}$ boyunca bu düzlemde kaldığını gösterin ve $\boldsymbol{\gamma}$'nın bir jeodezik olduğunu çıkarın.
 3. $S$'nin $z \ge 0$ yarısı üzerinde ve $S$'nin $x, y, z \ge 0$ sekizde birlik bölgesindeki kısmı üzerinde $\iint K\,dA$ değerini bulun.
 :::
 
@@ -52,7 +52,7 @@ Birim küre üzerinde @thm:ggb-gauss-bonnet-region kullanın.
 1. Sınırı ekvator olan üst yarım küre için teoremi kontrol edin.
 2. Üç çeyrek büyük çember, kürenin $x, y, z \ge 0$ sekizde birlik bölgesindeki kısmını sınırlar. Bu kısmın açılarını ve alanını bulun.
 3. Kutuplarda $\varphi$ açısıyla buluşan iki meridyen bir küresel ikigeni sınırlar. Bu ikigenin alanını bulun.
-4. Küre üzerinde açıları $\frac{\pi}{2}$, $\frac{\pi}{3}$ ve $\frac{\pi}{3}$ olan bir geodezik üçgenin alanını bulun.
+4. Küre üzerinde açıları $\frac{\pi}{2}$, $\frac{\pi}{3}$ ve $\frac{\pi}{3}$ olan bir jeodezik üçgenin alanını bulun.
 :::
 
 ::: exercise exr:ggb-euler-from-descartes {level=2}
@@ -80,9 +80,9 @@ $\mathcal{T}$, $V$ köşeli, $E$ ayrıtlı ve $F$ üçgenli bir regüler bölgen
 ::: exercise exr:ggb-closed-geodesics-sharp {level=3}
 @prop:ggb-closed-geodesics-meet, $K > 0$ varsayar. Bu alıştırma, varsayımın gerekli olduğunu ve önermenin bir şey söylediğini gösterir.
 
-1. $S$, profil eğrisinin ortasında düşey bir doğru parçası bulunan ve başka yerlerde dışbükey olan bir dönel yüzey olsun, böylece her yerde $K \ge 0$ olsun. Doğru parçasının üzerindeki kısımda yer alan iki paralelin kesişmeyen kapalı geodezikler olduğunu gösterin.
-2. Üç eksenin de farklı olduğu elipsoit üzerinde @exr:ggb-ellipsoid alıştırmasındaki üç eğri kapalı geodeziklerdir. Önermenin söylediği gibi bunlardan herhangi ikisinin kesiştiğini gösterin.
-3. Dönel simit üzerinde kesişmeyen iki kapalı geodezik bulun ve ispatın hangi adımının orada başarısız olduğunu açıklayın.
+1. $S$, profil eğrisinin ortasında düşey bir doğru parçası bulunan ve başka yerlerde dışbükey olan bir dönel yüzey olsun, böylece her yerde $K \ge 0$ olsun. Doğru parçasının üzerindeki kısımda yer alan iki paralelin kesişmeyen kapalı jeodezikler olduğunu gösterin.
+2. Üç eksenin de farklı olduğu elipsoit üzerinde @exr:ggb-ellipsoid alıştırmasındaki üç eğri kapalı jeodeziklerdir. Önermenin söylediği gibi bunlardan herhangi ikisinin kesiştiğini gösterin.
+3. Dönel simit üzerinde kesişmeyen iki kapalı jeodezik bulun ve ispatın hangi adımının orada başarısız olduğunu açıklayın.
 :::
 
 ::: exercise exr:ggb-index-power {level=3}
@@ -102,10 +102,10 @@ Düzlemi karmaşık sayılarla, $z = x + iy$, bir alanı da karmaşık bir fonks
 :::
 
 ::: exercise exr:ggb-bonnet1848 {level=4 source=bonnet1848}
-Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde [@bonnet1848] Gauss'un geodezik üçgenler üzerindeki teoremini, bir yüzey üzerindeki herhangi bir kapalı eğriyle sınırlanan bir bölgeye genişletir. Sınırın geodezik eğriliğini, yani eğrinin teğet düzlemde görülen eğriliğini kullanır ve bu eğriliğin sınır boyunca integralinin, bölgenin integral eğriliğiyle toplamının, daire tipindeki bir bölge için $2\pi$ olduğunu bulur.
+Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde [@bonnet1848] Gauss'un jeodezik üçgenler üzerindeki teoremini, bir yüzey üzerindeki herhangi bir kapalı eğriyle sınırlanan bir bölgeye genişletir. Sınırın jeodezik eğriliğini, yani eğrinin teğet düzlemde görülen eğriliğini kullanır ve bu eğriliğin sınır boyunca integralinin, bölgenin integral eğriliğiyle toplamının, daire tipindeki bir bölge için $2\pi$ olduğunu bulur.
 
 1. Bonnet'nin ifadesini @thm:lgb-gauss-bonnet teoremindeki gösterimle yazın. Köşelerin bu ifadedeki rolü nedir?
-2. Bundan Gauss'un, bir geodezik üçgenin açılarının toplamının $\pi$ artı integral eğrilik olduğunu söyleyen teoremini çıkarın.
+2. Bundan Gauss'un, bir jeodezik üçgenin açılarının toplamının $\pi$ artı integral eğrilik olduğunu söyleyen teoremini çıkarın.
 3. Bonnet daire tipindeki bölgeleri ele alır. İki kapalı eğri arasındaki bir şerit için ve kompakt bir yüzey için hangi terim eklenmelidir? @thm:ggb-gauss-bonnet-region ile karşılaştırın.
 :::
 
@@ -137,7 +137,7 @@ Radó 1925'te her yüzeyin bir üçgenlemesi olduğunu ispatladı [@rado1925]. B
 `examples/G3/mesh` paketinin `Slab`, `EulerCharacteristic` ve `DefectSum` fonksiyonlarını kullanın.
 
 1. @sec:ggb-discrete kısmındaki tabloyu yeniden üretin.
-2. `Slab(2)` ağının her köşesini uzunluğu en çok $0.1$ olan rastgele bir vektörle kaydırın. Her açı eksikliğinin değiştiğini ama toplamın yuvarlama hatası dışında $-4\pi$ kaldığını gösterin.
+2. `Slab(2)` ağının her köşesini uzunluğu en çok $0.1$ olan rastgele bir vektörle kaydırın. Her açı eksikliğinin değiştiğini ama toplamın yuvarlama hatası farkıyla $-4\pi$ kaldığını gösterin.
 3. `Slab(0)` ağından bir üçgeni çıkarın. Yeni ağın $V - E + F$ değerini ve eksikliklerinin toplamını bulun ve $2\pi\chi$ ile arasındaki farkı açıklayın.
 :::
 

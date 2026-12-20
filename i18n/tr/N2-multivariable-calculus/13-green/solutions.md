@@ -114,7 +114,7 @@ Green teoremine göre eğrisel integral $\iint_{R_h} \operatorname{curl} \mathbf
 :::
 
 ::: hint exr:green-zero-curl
-1. İki yol birlikte, yön farkı dışında, köşeleri $(0, 0)$ ve $(x, y)$ olan dikdörtgenin sınırını oluşturur. @thm:green-rectangle ile verilen eşitliği uygulayın; $x < 0$ ya da $y < 0$ olan dikdörtgen de aynı biçimde ele alınır.
+1. İki yol birlikte, yön farkıyla, köşeleri $(0, 0)$ ve $(x, y)$ olan dikdörtgenin sınırını oluşturur. @thm:green-rectangle ile verilen eşitliği uygulayın; $x < 0$ ya da $y < 0$ olan dikdörtgen de aynı biçimde ele alınır.
 2. Birinci yolla $f(x, y) = \int_0^x P(t, 0) \, dt + \int_0^y Q(x, t) \, dt$, ikinci yolla $f(x, y) = \int_0^y Q(0, t) \, dt + \int_0^x P(t, y) \, dt$ olur. İkinci biçimin $x$'e göre, birinci biçimin $y$'ye göre türevini analizin temel teoremiyle alın.
 3. Açı alanı için, köşeleri $(0, 0)$ ve $(x, y)$ olan dikdörtgen, vektör alanının tanımlı olmadığı orijini içerir. $(1, 0)$ gibi başka bir noktadan başlansa bile dikdörtgen orijini yine içerebilir.
 :::

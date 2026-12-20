@@ -28,7 +28,7 @@ $\alpha \cup \{\alpha\}$ kümesi ordinallerden oluşan bir kümedir. Geçişkend
 ::: lean prop:wo-successor-least
 :::
 
-Bir $n$ doğal sayısı için ardıl $n \cup \{n\}$, Bölüm 2'deki gibi $n + 1$'dir. $\omega$'nın ardılı, @ex:wo-order-types içindeki ordinal olan $\omega + 1$'dir. $\alpha \mapsto \alpha + 1$ dönüşümü bire birdir: $\alpha$, $\alpha + 1$'in en büyük elemanıdır, bu yüzden $\alpha + 1$'den geri okunabilir.
+Bir $n$ doğal sayısı için ardıl $n \cup \{n\}$, Bölüm 2'deki gibi $n + 1$'dir. $\omega$'nın ardılı, @ex:wo-order-types içindeki ordinal olan $\omega + 1$'dir. $\alpha \mapsto \alpha + 1$ dönüşümü birebirdir: $\alpha$, $\alpha + 1$'in en büyük elemanıdır, bu yüzden $\alpha + 1$'den geri okunabilir.
 
 ## Limitler
 

@@ -45,7 +45,7 @@ $4$'ün bölenleri $1 + 2 + 4 = 7$ alt grup verir. $a = 4$, $d = 1$ ile: $(4, 0)
 :::
 
 ::: check chk:snf-abelian
-1. Mertebesi $72$ olan, izomorfizmaya kadar kaç değişmeli grup vardır?
+1. Mertebesi $72$ olan, izomorfizma farkıyla kaç değişmeli grup vardır?
 2. $\mathbb{Z}^2$'nin indeksi $6$ olan kaç alt grubu vardır ve bütün bölüm grupları devirli midir?
 3. $(2, 2)$ ve $(0, 4)$ tarafından gerilen alt grup, @prop:snf-sublattice-count içindeki alt gruplardan biri midir? Bölüm grubu nedir?
 :::

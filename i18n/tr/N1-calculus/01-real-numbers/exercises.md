@@ -92,7 +92,7 @@ $F$, $q \neq 0$ olmak üzere gerçek katsayılı polinomların $p(t)/q(t)$ kesir
 :::
 
 ::: exercise exr:reals-diagonal {level=3}
-Ondalık gösterimlerle @thm:reals-uncountable için ikinci bir ispat verin. $[0, 1)$ aralığındaki $x_1, x_2, \dots$ sayı listesinden, $x_n$ sayısının $n$. ondalık basamağı 5 değilse $d_n = 5$, 5 ise $d_n = 4$ alarak $y = 0.d_1 d_2 d_3 \dots$ sayısını tanımlayın. $y$ sayısının listede olmadığını ispatlayın. İspat, $y$ sayısında 0 ya da 9 rakamı bulunmadığını nerede kullanıyor?
+Ondalık gösterimlerle @thm:reals-uncountable için ikinci bir ispat verin. $[0, 1)$ aralığındaki $x_1, x_2, \dots$ sayı listesinden, $x_n$ sayısının $n$. ondalık basamağı 5 değilse $d_n = 5$, 5 ise $d_n = 4$ alarak $y = 0.d_1 d_2 d_3 \dots$ sayısını tanımlayın. $y$ sayısının listede olmadığını ispatlayın. İspat, $y$ sayısında 0 ya da 9 basamağı bulunmadığını nerede kullanıyor?
 :::
 
 ::: exercise exr:reals-unique-outline {level=3}

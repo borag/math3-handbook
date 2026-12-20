@@ -7,18 +7,18 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:cnt-plates {level=1}
-Bir ülke, 3 harf ve ardından 3 rakamdan oluşan plakalar üretiyor. I ve O harflerini kullanmıyor, çünkü 1 ve 0'a benziyorlar.
+Bir ülke, 3 harf ve ardından 3 basamaktan oluşan plakalar üretiyor. I ve O harflerini kullanmıyor, çünkü 1 ve 0'a benziyorlar.
 
 1. Kaç plaka vardır?
-2. İlk rakam 0 olamıyorsa kaç plaka vardır?
+2. İlk basamak 0 olamıyorsa kaç plaka vardır?
 3. Kaç plakada üç harf de aynıdır?
 :::
 
 ::: exercise exr:cnt-passwords {level=1}
-Bir parola, a'dan z'ye harfler ve 0'dan 9'a rakamlardan oluşan 36 simge üzerinde bir kelimedir.
+Bir parola, a'dan z'ye harfler ve 0'dan 9'a basamaklardan oluşan 36 simge üzerinde bir kelimedir.
 
 1. Uzunluğu 6 olan kaç parola vardır?
-2. Bunların kaçı en az bir rakam içerir?
+2. Bunların kaçı en az bir basamak içerir?
 3. Uzunluğu 6, 7 ya da 8 olan kaç parola vardır?
 :::
 
@@ -47,7 +47,7 @@ Uzunluğu 8 olan ikili kelimelerden şunları sayın:
 ::: exercise exr:cnt-divisors {level=2}
 $n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}$ olsun. Burada $p_i$ farklı asal sayılar ve $a_i \ge 1$ üslerdir.
 
-1. $n$'nin pozitif bölenlerinin sayısının $d(n) = (a_1 + 1)(a_2 + 1) \cdots (a_k + 1)$ olduğunu gösterin. Kullandığınız bire bir eşlemeyi açıkça belirtin.
+1. $n$'nin pozitif bölenlerinin sayısının $d(n) = (a_1 + 1)(a_2 + 1) \cdots (a_k + 1)$ olduğunu gösterin. Kullandığınız birebir eşlemeyi açıkça belirtin.
 2. $d(360)$ değerini hesaplayın.
 3. $d(n) = 12$ olan en küçük $n$ sayısını bulun.
 :::
@@ -60,9 +60,9 @@ $n = p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}$ olsun. Burada $p_i$ farklı asal say�
 ::: exercise exr:cnt-distinct-digits-four {level=2}
 Dört basamaklı sayılardan (1000'den 9999'a kadar) şunları sayın:
 
-1. dört rakamı da farklı olanlar;
-2. dört rakamı da farklı ve çift olanlar;
-3. dört rakamı da farklı olan ve rakamlarından biri 7 olanlar.
+1. dört basamağı da farklı olanlar;
+2. dört basamağı da farklı ve çift olanlar;
+3. dört basamağı da farklı olan ve basamaklarından biri 7 olanlar.
 :::
 
 ::: exercise exr:cnt-handshake-parity {level=2}
@@ -112,7 +112,7 @@ Mathlib ile Lean'de `Fintype.card α`, sonlu bir `α` tipinin eleman sayısıdı
 ::: exercise exr:cnt-permutation-matrices {level=4 source=anand1966}
 $a_r(n)$, her satırında ve her sütununda tam $r$ tane 1 bulunan, 0 ve 1'lerden oluşan $n \times n$ tabloların sayısı olsun.
 
-1. $a_1(n) = n!$ olduğunu, yani $[n]$ kümesinin bire bir örten fonksiyonlarının sayısı olduğunu gösterin.
+1. $a_1(n) = n!$ olduğunu, yani $[n]$ kümesinin birebir örten fonksiyonlarının sayısı olduğunu gösterin.
 2. $a_2(1) = 0$, $a_2(2) = 1$ ve $a_2(3) = 6$ olduğunu gösterin.
 3. $a_2(0) = 1$ alarak şu eşitliği ispatlayın:
 $$ a_2(n) = \frac{n(n-1)}{2} \bigl( 2 a_2(n-1) + (n-1) a_2(n-2) \bigr) \qquad (n \ge 2) . $$

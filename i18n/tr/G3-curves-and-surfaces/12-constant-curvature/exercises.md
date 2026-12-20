@@ -27,16 +27,16 @@ $\pi/2 < v < \pi$ için $\mathbf{x}(v, \lambda) = \big( \sin v\cos\lambda, \ \si
 :::
 
 ::: exercise exr:ccs-half-circles {level=2}
-Bu alıştırma, @thm:ccs-hyperbolic-geodesics teoreminin ispatını kullanmadan $\mathbb{H}$'nin geodeziklerini izometrilerinden bulur.
+Bu alıştırma, @thm:ccs-hyperbolic-geodesics teoreminin ispatını kullanmadan $\mathbb{H}$'nin jeodeziklerini izometrilerinden bulur.
 
 1. $u = 0$, $v = e^t$ çiftinin @eq:ccs-hyperbolic-geodesics denklemini sağladığını gösterin.
 2. $z \mapsto z/\lvert z \rvert^2$ evirmesinin $u = 1$ yarı doğrusunu $\lvert z - \frac12 \rvert = \frac12$, $v > 0$ yarım çemberine gönderdiğini gösterin.
-3. Bir izometri geodezikleri geodeziklere gönderir. Bunu ve @thm:ccs-hyperbolic-curvature teoremindeki izometrileri kullanarak $(u - a)^2 + v^2 = r^2$, $v > 0$ biçimindeki her yarım çemberin bir geodezik taşıdığını gösterin.
+3. Bir izometri jeodezikleri jeodeziklere gönderir. Bunu ve @thm:ccs-hyperbolic-curvature teoremindeki izometrileri kullanarak $(u - a)^2 + v^2 = r^2$, $v > 0$ biçimindeki her yarım çemberin bir jeodezik taşıdığını gösterin.
 :::
 
 ::: exercise exr:ccs-distance {level=2}
 1. $\boldsymbol{\alpha}$, $\mathbb{H}$ içinde $(0, 1)$ noktasından $(0, 2)$ noktasına giden parçalı pürüzsüz bir eğri olsun. Uzunluğunun en az $\log 2$ olduğunu ve düşey doğru parçası için eşitliğin sağlandığını gösterin. Yani iki noktanın uzaklığı $\log 2$'dir.
-2. $(0, 1)$ noktasından $(2, 1)$ noktasına giden geodezik yayın uzunluğunu bulun ve onu noktalar arasındaki yatay doğru parçasının uzunluğuyla karşılaştırın.
+2. $(0, 1)$ noktasından $(2, 1)$ noktasına giden jeodezik yayın uzunluğunu bulun ve onu noktalar arasındaki yatay doğru parçasının uzunluğuyla karşılaştırın.
 :::
 
 ::: exercise exr:ccs-spindle-axis {level=2}
@@ -48,9 +48,9 @@ $S$, $z$ ekseninin bir $\mathbf{p}$ noktasını içeren regüler bir yüzey olsu
 :::
 
 ::: exercise exr:ccs-angle-sum {level=2}
-$T$, köşeleri $A = (0, 1)$, $B = (0, 2)$ ve $C = (1, 1)$ olan, $\mathbb{H}$ içindeki geodezik üçgen olsun.
+$T$, köşeleri $A = (0, 1)$, $B = (0, 2)$ ve $C = (1, 1)$ olan, $\mathbb{H}$ içindeki jeodezik üçgen olsun.
 
-1. Köşelerin her çiftinden geçen geodeziği bulun.
+1. Köşelerin her çiftinden geçen jeodeziği bulun.
 2. $A$ ve $B$ köşelerindeki açıların $\arctan 2$, $C$ köşesindeki açının $\arccos\frac45$ olduğunu gösterin.
 3. @prop:ccs-hyperbolic-area gereğince $T$ üçgeninin alanını bulun ve bunun $\arctan\frac{7}{24}$ olduğunu gösterin.
 :::
@@ -59,8 +59,8 @@ $T$, köşeleri $A = (0, 1)$, $B = (0, 2)$ ve $C = (1, 1)$ olan, $\mathbb{H}$ i�
 Bu alıştırma, @thm:ccs-revolution teoremindeki $K = -1$ olan yüzeyleri, @thm:ccs-minding teoreminin gerektirdiği gibi $\mathbb{H}$ parçaları olarak yazar.
 
 1. Hiperboloit türünün metriği $ds^2 + C^2\cosh^2 s\,d\theta^2$ biçimindedir. $t = C\theta$ ve $z = e^t(\tanh s + i\operatorname{sech} s)$ olsun. $\lvert dz \rvert^2/v^2 = ds^2 + \cosh^2 s\,dt^2$ olduğunu gösterin. Yani $(s, \theta) \mapsto z$ dönüşümü, $\mathbb{H}$ içine bir yerel izometridir.
-2. Meridyenlerin ve paralellerin görüntülerini tanımlayın. Dönüşümün $0 \le \theta < 2\pi$ üzerinde bire bir olduğunu ve $z \mapsto e^{2\pi C}z$ homotetisinin $\theta = 0$ ve $\theta = 2\pi$ görüntülerini özdeşleştirdiğini gösterin.
-3. Koni türünün metriği $ds^2 + C^2\sinh^2 s\,d\theta^2$ biçimindedir. $(0, 1)$ noktası etrafında geodezik kutupsal koordinatlarla $\mathbb{H}$ içine bir yerel izometri bulun. Hangi $C$ için bu dönüşüm $0 \le \theta < 2\pi$ üzerinde bire bir olur?
+2. Meridyenlerin ve paralellerin görüntülerini tanımlayın. Dönüşümün $0 \le \theta < 2\pi$ üzerinde birebir olduğunu ve $z \mapsto e^{2\pi C}z$ homotetisinin $\theta = 0$ ve $\theta = 2\pi$ görüntülerini özdeşleştirdiğini gösterin.
+3. Koni türünün metriği $ds^2 + C^2\sinh^2 s\,d\theta^2$ biçimindedir. $(0, 1)$ noktası etrafında jeodezik kutupsal koordinatlarla $\mathbb{H}$ içine bir yerel izometri bulun. Hangi $C$ için bu dönüşüm $0 \le \theta < 2\pi$ üzerinde birebir olur?
 :::
 
 ::: exercise exr:ccs-codazzi-lines {level=3}
@@ -74,14 +74,14 @@ $\mathbf{x}$, @thm:ccs-chebyshev teoremindeki gibi bir harita olsun ve $R = [u_1
 
 1. $\mathbf{x}(R)$ dörtgeninin $\mathbf{x}(u_1, v_1)$, $\mathbf{x}(u_2, v_1)$, $\mathbf{x}(u_2, v_2)$ ve $\mathbf{x}(u_1, v_2)$ köşelerindeki iç açılarının $\theta_{11}$, $\pi - \theta_{21}$, $\theta_{22}$ ve $\pi - \theta_{12}$ olduğunu gösterin.
 2. @prop:ccs-net-area ile dört açının toplamının $2\pi + A$ olduğunu gösterin. Bunu düzlemdeki bir dörtgenin açılar toplamıyla karşılaştırın.
-3. Yerel Gauss-Bonnet teoremi olan @thm:lgb-gauss-bonnet ile $\mathbf{x}(R)$ sınırı boyunca geodezik eğriliğin integralini bulun.
+3. Yerel Gauss-Bonnet teoremi olan @thm:lgb-gauss-bonnet ile $\mathbf{x}(R)$ sınırı boyunca jeodezik eğriliğin integralini bulun.
 :::
 
 ::: exercise exr:ccs-sine-gordon-gauss {level=3}
 Bu alıştırma, @thm:ccs-sine-gordon teoremini Brioschi formülü olmadan çatı denklemlerinden ispatlar. $\mathbf{x}$, @eq:ccs-chebyshev-metric katsayılarına sahip, $e = g = 0$ ve $f = \sin\theta$ olan bir harita olsun.
 
 1. $\mathbf{x}_{uu} \cdot \mathbf{x}_u = 0$ ve $\mathbf{x}_{uu} \cdot \mathbf{x}_v = -\theta_u\sin\theta$ olduğunu gösterin ve @eq:ccs-frame eşitliğindeki $\mathbf{x}_{uu}$ formülünü türetin. $\mathbf{N}_u$ formülünü de aynı biçimde türetin.
-2. $\mathbf{x}_u$, $\mathbf{x}_v$, $\mathbf{N}$ çatısında $(\mathbf{x}_{uu})_v$ ve $(\mathbf{x}_{uv})_u$ ifadelerini hesaplayın. $\mathbf{x}_v$ doğrultusundaki bileşenlerini karşılaştırın ve $\theta_{uv} = \sin\theta$ olduğunu gösterin.
+2. $\mathbf{x}_u$, $\mathbf{x}_v$, $\mathbf{N}$ çatısında $(\mathbf{x}_{uu})_v$ ve $(\mathbf{x}_{uv})_u$ ifadelerini hesaplayın. $\mathbf{x}_v$ yönündeki bileşenlerini karşılaştırın ve $\theta_{uv} = \sin\theta$ olduğunu gösterin.
 :::
 
 ::: exercise exr:ccs-pseudosphere-net {level=3}
@@ -90,7 +90,7 @@ $\mathbf{x}(s, \lambda)$, psödokürenin @eq:ccs-chart haritası olsun; $\varphi
 1. Paraleller $k_p = \psi'/\varphi$ normal eğriliğine, meridyenler $k_m = -1/k_p$ normal eğriliğine sahiptir. Asimptotik eğrilerin $d\lambda/ds = \pm 1/\sqrt{1 - e^{-2s}}$ sağladığını ve bunların $\lambda = c \pm \operatorname{arcosh} V$ eğrileri olduğunu gösterin.
 2. Bir asimptotik eğrinin kenardan $V$ paraleline kadar olan yayının uzunluğunun $\operatorname{arcosh} V$ olduğunu ve meridyeni $\sin\alpha = 1/V$ olan $\alpha$ açısıyla kestiğini gösterin.
 3. $u = -\frac12(\operatorname{arcosh} V + \lambda)$ ve $v = -\frac12(\operatorname{arcosh} V - \lambda)$ olsun. $u$ ve $v$ değerlerinin iki ailedeki yay uzunlukları olduğunu, $u + v = -\operatorname{arcosh} V < 0$ olduğunu ve ağın $\theta = 2\alpha$ açısının @ex:ccs-kink örneğindeki $4\arctan e^{u + v}$ kink'i olduğunu gösterin.
-4. @thm:egr-bonnet-unique ile kink'in yüzeyinin, bir rijit harekete kadar, psödoküre olduğunu gösterin.
+4. @thm:egr-bonnet-unique ile kink'in yüzeyinin, bir rijit hareket farkıyla, psödoküre olduğunu gösterin.
 :::
 
 ::: exercise exr:ccs-compute-net {level=3 compute=true}
@@ -120,10 +120,10 @@ Minding'in 1839 tarihli makalesini [@minding1839] ve sabit eğrilikli yüzeyler 
 :::
 
 ::: exercise exr:ccs-beltrami-source {level=4 source=beltrami1868}
-Beltrami'nin 1868 tarihli denemesini [@beltrami1868] okuyun. Her geodeziğin bir kiriş olduğu $u^2 + v^2 < a^2$ dairesinde koordinatlar kullanır ve bir geodezikten $\delta$ uzaklıktaki bir nokta için Lobaçevski'nin paralellik açısı $\Delta$ değerini $\tan\frac{\Delta}{2} = e^{-\delta/R}$ olarak bulur.
+Beltrami'nin 1868 tarihli denemesini [@beltrami1868] okuyun. Her jeodeziğin bir kiriş olduğu $u^2 + v^2 < a^2$ dairesinde koordinatlar kullanır ve bir jeodezikten $\delta$ uzaklıktaki bir nokta için Lobaçevski'nin paralellik açısı $\Delta$ değerini $\tan\frac{\Delta}{2} = e^{-\delta/R}$ olarak bulur.
 
-1. $R = 1$ alın. $\mathbb{H}$ içinde $\gamma$, $u^2 + v^2 = 1$ yarım çemberi olsun ve $P = (0, e^\delta)$, $\delta > 0$ olsun. $P$ noktasının $\gamma$ geodeziğine düşey doğru boyunca uzaklığının $\delta$ olduğunu gösterin.
-2. $P$ noktasından geçen ve $\gamma$ geodeziğinin $(1, 0)$ ucuna giden geodeziği bulun ve bunun düşey doğruyla $\tan\Delta\sinh\delta = 1$ olan $\Delta$ açısını yaptığını gösterin. Bunun Beltrami'nin formülü olduğunu gösterin.
+1. $R = 1$ alın. $\mathbb{H}$ içinde $\gamma$, $u^2 + v^2 = 1$ yarım çemberi olsun ve $P = (0, e^\delta)$, $\delta > 0$ olsun. $P$ noktasının $\gamma$ jeodeziğine düşey doğru boyunca uzaklığının $\delta$ olduğunu gösterin.
+2. $P$ noktasından geçen ve $\gamma$ jeodeziğinin $(1, 0)$ ucuna giden jeodeziği bulun ve bunun düşey doğruyla $\tan\Delta\sinh\delta = 1$ olan $\Delta$ açısını yaptığını gösterin. Bunun Beltrami'nin formülü olduğunu gösterin.
 3. Beltrami, traktrisin dönel yüzeyinin yalnızca dairesinin bir parçasına karşılık geldiğini ve yüzeyin her noktasının bu parçanın sonsuz sayıda noktasına karşılık geldiğini söyler. Her iki iddiayı @ex:ccs-pseudosphere-map ile açıklayın.
 :::
 

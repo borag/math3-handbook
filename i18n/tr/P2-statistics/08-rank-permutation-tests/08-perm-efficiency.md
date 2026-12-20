@@ -28,9 +28,9 @@ $t$ testi için $T_n = \bar X$ alın: $\mu(\theta) = \theta$ ve $\tau = \sigma$,
 
 Demek ki normal veri için işaret testi $t$ testinin yaklaşık $\frac{\pi}{2} = 1.57$ katı gözleme ihtiyaç duyar. $\sigma^2 = 2$ ve $f(0) = \frac12$ olan $f(x) = \frac12 e^{-|x|}$ Laplace dağılımı için etkinlik 2'dir.
 
-İşaretli sıra testi için aynı yöntem $12 \bigl(\int f^2\bigr)^2$ etkililiğini verir ve $t$ testine göre etkinlik şudur:
+İşaretli rank testi için aynı yöntem $12 \bigl(\int f^2\bigr)^2$ etkililiğini verir ve $t$ testine göre etkinlik şudur:
 $$ e_{W, t}(f) = 12 \, \sigma^2 \Bigl( \int_{-\infty}^\infty f(x)^2 \, dx \Bigr)^2 . $$ {#eq:perm-are-wilcoxon}
-Aynı değer, sıra toplamı testinin [[two-sample-t-test|iki örneklem t testine]] (@prop:hyt-two-sample) karşı etkinliği için de geçerlidir [@hodges1956]. Normal dağılım için $\int f^2 = \frac{1}{2 \sigma \sqrt \pi}$ olduğundan $e_{W,t} = \frac{3}{\pi} = 0.955$ olur. Laplace dağılımı için bu değer 1.5'tir; [[cauchy-distribution|Cauchy dağılımı]] için ise $t$ testi çöker ve etkinlik sonsuzdur.
+Aynı değer, rank toplamı testinin [[two-sample-t-test|iki örneklem t testine]] (@prop:hyt-two-sample) karşı etkinliği için de geçerlidir [@hodges1956]. Normal dağılım için $\int f^2 = \frac{1}{2 \sigma \sqrt \pi}$ olduğundan $e_{W,t} = \frac{3}{\pi} = 0.955$ olur. Laplace dağılımı için bu değer 1.5'tir; [[cauchy-distribution|Cauchy dağılımı]] için ise $t$ testi çöker ve etkinlik sonsuzdur.
 
 ## Hodges ve Lehmann sınırı
 
@@ -55,7 +55,7 @@ Hodges ve Lehmann bu sınırı 1956'da ispatladı [@hodges1956]. En kötü durum
 Etkinlik, küçük kaydırmalar ve büyük örneklemler için bir limittir. @fig:perm-power içindeki resim $n = 20$ için gücü simülasyonla hesaplıyor. Normal veride $t$ testi ile Wilcoxon testi birbirine yakındır (0.5 kaydırmada güçleri 0.56 ve 0.54) ve işaret testi geride kalır (0.39). Cauchy verisinde sıra tersine döner: 1 kaydırmada $t$ testinin gücü 0.18, Wilcoxon testininki 0.51, işaret testininki 0.62'dir. Cauchy dağılımı için $4 f(0)^2 = \frac{4}{\pi^2}$, Wilcoxon testi için ise $12 (\int f^2)^2 = \frac{3}{\pi^2}$ olur; bu yüzden orada ikisinden daha iyisi işaret testidir.
 
 ::: figure fig:perm-power {fig=p2-perm-power width=0.82}
-$n = 20$ ve bir $\theta$ kaydırması için 0.05 düzeyindeki iki yönlü tek örneklem testlerinin gücü; her $\theta$ için 2000 örneklemden (tohum 85). Eğriler $t$ testi (düz), Wilcoxon işaretli sıra testi (kesikli) ve işaret testidir (noktalı). (a) Normal veri. (b) Cauchy verisi.
+$n = 20$ ve bir $\theta$ kaydırması için 0.05 düzeyindeki iki yönlü tek örneklem testlerinin gücü; her $\theta$ için 2000 örneklemden (tohum 85). Eğriler $t$ testi (düz), Wilcoxon işaretli rank testi (kesikli) ve işaret testidir (noktalı). (a) Normal veri. (b) Cauchy verisi.
 :::
 
 Rank testleri veri normal olduğunda az şey kaybettirir ve ağır kuyruklara karşı korur. Bu kısmın sayılarının onlardan yana ortaya koyduğu gerekçe budur.

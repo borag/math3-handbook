@@ -21,7 +21,7 @@ inductive MyNat where
 
 `inductive` sözcüğü, `MyNat` elemanlarının tam olarak şu iki satırın kurduğu elemanlar olduğunu söyler: `zero` ve her `n` elemanı için `succ n`. Yani elemanlar `zero`, `succ zero`, `succ (succ zero)` ve böyle devam eder. `deriving Repr` satırı Lean'in elemanları yazdırmasını sağlar.
 
-Başlangıcı `zero`, adımı `succ` olan `MyNat` tipi bir Peano sistemidir (@def:peano-system) ve Lean tanımdan üç aksiyomu ispatlar. İki farklı kurucu farklı elemanlar verir, bu yüzden `succ n ≠ zero`: bu 2. aksiyomdur. Her kurucu bire birdir ve Lean bu lemmayı `MyNat.succ.inj` diye adlandırır: bu 1. aksiyomdur. Lean ayrıca, `induction` taktiğinin kullandığı `MyNat.rec` tümevarım ilkesini üretir: bu 3. aksiyomdur. Lean'de aksiyomlar varsayılmaz. Tipin tanımıyla birlikte gelirler.
+Başlangıcı `zero`, adımı `succ` olan `MyNat` tipi bir Peano sistemidir (@def:peano-system) ve Lean tanımdan üç aksiyomu ispatlar. İki farklı kurucu farklı elemanlar verir, bu yüzden `succ n ≠ zero`: bu 2. aksiyomdur. Her kurucu birebirdir ve Lean bu lemmayı `MyNat.succ.inj` diye adlandırır: bu 1. aksiyomdur. Lean ayrıca, `induction` taktiğinin kullandığı `MyNat.rec` tümevarım ilkesini üretir: bu 3. aksiyomdur. Lean'de aksiyomlar varsayılmaz. Tipin tanımıyla birlikte gelirler.
 
 ## Özyinelemeyle tanımlar
 

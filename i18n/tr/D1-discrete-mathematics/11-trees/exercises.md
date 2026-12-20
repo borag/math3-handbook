@@ -63,7 +63,7 @@ Bir ikili ağaç $T$ için $w(T)$, @sec:rooted-trees kısmındaki kelime olsun: 
 
 1. 3 köşeli beş ikili ağacı çizin ve kelimelerini yazın.
 2. $T$'nin $n$ köşesi varsa $w(T)$'nin $n$ tane $U$ ve $n$ tane $D$ harfi olduğunu ve $w(T)$'nin hiçbir önekinde $D$ harflerinin $U$ harflerinden çok olmadığını güçlü tümevarımla gösterin.
-3. $w$'nin, $n$ köşeli ikili ağaçlardan bu özelliklere sahip kelimelere bire bir örten bir fonksiyon olduğunu gösterin. (İpucu: bu türden boş olmayan bir kelime $U$ ile başlar; önekinde $D$ sayısının ilk kez $U$ sayısına eşit olduğu yere bakın.)
+3. $w$'nin, $n$ köşeli ikili ağaçlardan bu özelliklere sahip kelimelere birebir örten bir fonksiyon olduğunu gösterin. (İpucu: bu türden boş olmayan bir kelime $U$ ile başlar; önekinde $D$ sayısının ilk kez $U$ sayısına eşit olduğu yere bakın.)
 :::
 
 ::: exercise exr:tree-degree-sequence {level=2}
@@ -118,7 +118,7 @@ $T$, bağlantılı ve ağırlıklı bir $G$ çizgesinin en küçük kapsayan ağ
 $\{1, \dots, n\}$ üzerinde, bir köşesi kök olarak seçilmiş bir ağaca köklü etiketli ağaç denir.
 
 1. $n^{n-1}$ köklü etiketli ağaç olduğunu gösterin.
-2. Köklü orman, her bileşeninde bir kök seçilmiş bir ormandır. $\{1, \dots, n\}$ üzerindeki bir köklü ormandan, 0'ı her köke bağlayarak $\{0, 1, \dots, n\}$ üzerinde bir ağaç yapın. Bunun bir bire bir eşleme olduğunu ve $\{1, \dots, n\}$ üzerinde $(n+1)^{n-1}$ köklü orman bulunduğunu gösterin.
+2. Köklü orman, her bileşeninde bir kök seçilmiş bir ormandır. $\{1, \dots, n\}$ üzerindeki bir köklü ormandan, 0'ı her köke bağlayarak $\{0, 1, \dots, n\}$ üzerinde bir ağaç yapın. Bunun bir birebir eşleme olduğunu ve $\{1, \dots, n\}$ üzerinde $(n+1)^{n-1}$ köklü orman bulunduğunu gösterin.
 3. $\{1, \dots, n\}$ üzerindeki kaç köklü ormanın tam olarak $k$ bileşeni vardır? (İpucu: @exr:tree-degree-sequence alıştırmasının madde 3'ünü kullanın.)
 :::
 

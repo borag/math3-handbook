@@ -36,16 +36,16 @@ Georg Cantor ve Charles Méray, sırasıyla 1872 ve 1869'da, öteki doğal gör�
 
 Bu inşayı kurmak Dedekind'inkinden daha uzundur, ama başka ortamlara genişler: sayı teorisindeki $p$-adik sayılar ve sonraki ciltlerdeki bir metrik uzayın tamlaması gibi. Bu kitabın biçimsel yanının kullandığı Lean kütüphanesi Mathlib, gerçek sayılarını bu yolla kurar.
 
-## Adlandırma dışında tek bir cisim
+## Adlandırma farkıyla tek bir cisim
 
 İki inşa farklı nesneler verir: bir kesim rasyonel sayıların bir kümesidir, bir dizi sınıfı ise dizilerin bir kümesidir. Ama önem taşıyan her bakımdan aynı sıralı cismi verirler.
 
 ::: proposition prop:reals-unique-field (Tam sıralı cismin tekliği)
-$F$ ve $G$ tam sıralı cisimler olsun. $\phi(x + y) = \phi(x) + \phi(y)$ ve $\phi(xy) = \phi(x)\phi(y)$ olan ve $x < y$ iken $\phi(x) < \phi(y)$ sağlayan tek bir $\phi : F \to G$ bire bir örten fonksiyonu vardır.
+$F$ ve $G$ tam sıralı cisimler olsun. $\phi(x + y) = \phi(x) + \phi(y)$ ve $\phi(xy) = \phi(x)\phi(y)$ olan ve $x < y$ iken $\phi(x) < \phi(y)$ sağlayan tek bir $\phi : F \to G$ birebir örten fonksiyonu vardır.
 :::
 
 ::: proof
-Özetini veriyoruz; @exr:reals-unique-outline bir kısmını doldurur. Her sıralı cisim $\mathbb{Q}$'nun bir kopyasını içerir (@ex:reals-no-order). Önermedeki gibi bir $\phi$, $1$'i $1$'e göndermelidir, dolayısıyla $1 + 1$'i $1 + 1$'e gönderir. Sonuçta $F$'deki her $p/q$ rasyonel sayısını $G$'deki $p/q$ rasyonel sayısına gönderir. İki cisim de Arşimet özelliğine sahiptir (@thm:reals-archimedean ispatına göre), bu yüzden her $x \in F$ için $\{ q \in \mathbb{Q} : q < x \}$ kümesinin $F$ içindeki supremumu, @thm:reals-rationals-dense gereğince $x$'tir. Sırayı koruyan bir $\phi$, $x$'i aynı rasyonel sayıların $G$ içindeki supremumuna göndermelidir. Yani $\phi$ tektir. Varlık için $\phi(x)$'i bu biçimde tanımlayın ve bunun toplamı, çarpımı ve sırayı koruyan bire bir örten bir fonksiyon olduğunu kontrol edin.
+Özetini veriyoruz; @exr:reals-unique-outline bir kısmını doldurur. Her sıralı cisim $\mathbb{Q}$'nun bir kopyasını içerir (@ex:reals-no-order). Önermedeki gibi bir $\phi$, $1$'i $1$'e göndermelidir, dolayısıyla $1 + 1$'i $1 + 1$'e gönderir. Sonuçta $F$'deki her $p/q$ rasyonel sayısını $G$'deki $p/q$ rasyonel sayısına gönderir. İki cisim de Arşimet özelliğine sahiptir (@thm:reals-archimedean ispatına göre), bu yüzden her $x \in F$ için $\{ q \in \mathbb{Q} : q < x \}$ kümesinin $F$ içindeki supremumu, @thm:reals-rationals-dense gereğince $x$'tir. Sırayı koruyan bir $\phi$, $x$'i aynı rasyonel sayıların $G$ içindeki supremumuna göndermelidir. Yani $\phi$ tektir. Varlık için $\phi(x)$'i bu biçimde tanımlayın ve bunun toplamı, çarpımı ve sırayı koruyan birebir örten bir fonksiyon olduğunu kontrol edin.
 :::
 
 ::: lean prop:reals-unique-field

@@ -61,7 +61,7 @@ Mercator haritasında limandan hedefe bir doğru çizen ve bu doğrunun düşeyl
 ## Alan koruyan dönüşümler
 
 ::: definition def:ffm-equiareal (Alan koruyan dönüşüm)
-$V \subseteq S$ açık olsun. Bir $\boldsymbol{\varphi} \colon V \to \bar S$ yerel difeomorfizması, $\boldsymbol{\varphi}$'nin bire bir olduğu bir açık kümede bulunan ve @def:ffm-area içindeki gibi olan her $R$ bölgesi için $A(\boldsymbol{\varphi}(R)) = A(R)$ ise **alan koruyan** (equiareal) dönüşümdür.
+$V \subseteq S$ açık olsun. Bir $\boldsymbol{\varphi} \colon V \to \bar S$ yerel difeomorfizması, $\boldsymbol{\varphi}$'nin birebir olduğu bir açık kümede bulunan ve @def:ffm-area içindeki gibi olan her $R$ bölgesi için $A(\boldsymbol{\varphi}(R)) = A(R)$ ise **alan koruyan** (equiareal) dönüşümdür.
 :::
 
 $\mathbf{x}$ ve $\bar{\mathbf{x}} = \boldsymbol{\varphi} \circ \mathbf{x}$ haritaları alınırsa, dönüşüm ancak ve ancak şu eşitlik sağlanırsa alan koruyandır:

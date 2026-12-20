@@ -12,11 +12,11 @@ reviewed_by: ""
 - Nilpotent eleman için $a^m = 0$ olur, idempotent eleman için ise $e^2 = e$ olur. $\mathbb{Z}/n$ içinde nilpotent elemanlar, $n$'nin asal çarpanlarının çarpımının katlarıdır.
 - Cisim, $1 \neq 0$ olan ve sıfırdan farklı elemanları tersinir olan değişmeli bir halkadır; bölme halkasında değişmelilik koşulu kaldırılır. Kuaterniyonlar cisim olmayan bir bölme halkasıdır ve sonlu bir bölme halkası cisimdir.
 - Alt halka $1$'i içerir, farklar ve çarpımlar altında kapalıdır (@prop:rng-subring-test). $Z(R)$ merkezi bir alt halkadır ve $M_n(F)$'nin merkezi skaler matrisler kümesidir.
-- Halka homomorfizması toplamları, çarpımları ve $1$'i korur (@def:rng-homomorphism). Örnekler $n$ modülünde indirgeme, bir noktada değerlendirme, karmaşık eşlenik alma ve $\mathbb{Z}$'den çıkan tek homomorfizmadır. Bir homomorfizma ancak ve ancak çekirdeği $0$ ise bire birdir. Görüntüsü bir alt halkadır.
+- Halka homomorfizması toplamları, çarpımları ve $1$'i korur (@def:rng-homomorphism). Örnekler $n$ modülünde indirgeme, bir noktada değerlendirme, karmaşık eşlenik alma ve $\mathbb{Z}$'den çıkan tek homomorfizmadır. Bir homomorfizma ancak ve ancak çekirdeği $0$ ise birebirdir. Görüntüsü bir alt halkadır.
 - İdeal, halkanın her elemanıyla iki yandan çarpmaya göre kapalı olan bir toplamsal alt gruptur (@def:rng-ideal). Homomorfizmaların çekirdekleri idealdir (@thm:rng-kernel-ideal). Bir tersinir eleman içeren ideal, halkanın tamamıdır.
 - Değişmeli bir halkada $(a_1, \dots, a_n)$, $a_1, \dots, a_n$ elemanlarını içeren en küçük idealdir ve $(a)$ bir esas idealdir. İdeallerin toplamları, kesişimleri ve çarpımları idealdir ve $IJ \subseteq I \cap J$ olur.
 - $\mathbb{Z}$'nin her ideali $n\mathbb{Z}$ biçimindedir (@thm:rng-ideals-of-z) ve $\mathbb{Z}/n$'nin idealleri, $n$'nin bölenleri $d$ için $(d)$ idealleridir (@alg:rng-ideals). $\mathbb{Z}$ içinde $(m) + (n) = (\gcd(m, n))$ ve $(m) \cap (n) = (\operatorname{lcm}(m, n))$ olur.
-- $1 \neq 0$ olan değişmeli bir halka, ancak ve ancak tek idealleri $0$ ve kendisi ise cisimdir (@thm:rng-field-ideals). Bu yüzden bir cisimden sıfırdan farklı bir halkaya giden homomorfizma bire birdir. $M_n(F)$ matris halkasının yalnızca bu iki iki yanlı ideali vardır ama başka sol idealleri vardır ve cisim değildir.
+- $1 \neq 0$ olan değişmeli bir halka, ancak ve ancak tek idealleri $0$ ve kendisi ise cisimdir (@thm:rng-field-ideals). Bu yüzden bir cisimden sıfırdan farklı bir halkaya giden homomorfizma birebirdir. $M_n(F)$ matris halkasının yalnızca bu iki iki yanlı ideali vardır ama başka sol idealleri vardır ve cisim değildir.
 
 ## Semboller
 
@@ -27,7 +27,7 @@ reviewed_by: ""
 | $R[x]$ | katsayıları değişmeli bir R halkasında olan x'in polinomları | @sec:rng-examples |
 | $\mathbb{Z}[i]$ | a ve b tam sayı olmak üzere a + bi biçimindeki Gauss tam sayıları | @sec:rng-examples |
 | $\mathbb{H}$ | a, b, c, d gerçek olmak üzere a + bi + cj + dk biçimindeki kuaterniyonlar | @sec:rng-examples |
-| $R^{\times}$ | bir R halkasının birimler grubu | @sec:rng-units |
+| $R^{\times}$ | bir R halkasının tersinir elemanlar grubu | @sec:rng-units |
 | $Z(R)$ | bir R halkasının merkezi | @sec:rng-subrings |
 | $\ker \varphi$ | bir halka homomorfizmasının çekirdeği | @sec:rng-homomorphisms |
 | $\operatorname{im} \varphi$ | bir halka homomorfizmasının görüntüsü | @sec:rng-homomorphisms |

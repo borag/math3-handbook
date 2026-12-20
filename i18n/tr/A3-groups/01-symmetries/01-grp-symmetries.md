@@ -13,10 +13,10 @@ Bir kare çeyrek dönüşten sonra aynı görünür, bir köşegen boyunca çevr
 Kâğıttan bir kare kesin ve aynı boyutta kare bir deliğe yerleştirin. Onu kaldırıp delik yeniden dolacak biçimde geri koymanın kaç yolu vardır? Onu $0$, $90$, $180$ ya da $270$ derece döndürebilirsiniz. Onu ters de çevirebilirsiniz ve bu durumda dört konum daha ortaya çıkar. Konumları ayırt etmek için köşelere 1'den 4'e kadar sayılar yazın. Deliğin dört sabit yeri vardır ve bir hareket, her yerdeki köşeyi başka bir yere gönderir.
 
 ::: definition def:grp-symmetry (Bir şeklin simetrisi)
-$F$, düzlemde bir nokta kümesi olsun. Düzlemin kendi üzerine bire bir örten bir $g$ fonksiyonu bütün uzaklıkları koruyorsa, yani bütün $P$ ve $Q$ noktaları için $|g(P) - g(Q)| = |P - Q|$ ise, ve $F$'yi $F$ üzerine gönderiyorsa, $g$'ye $F$'nin bir **simetri**si (symmetry) denir.
+$F$, düzlemde bir nokta kümesi olsun. Düzlemin kendi üzerine birebir örten bir $g$ fonksiyonu bütün uzaklıkları koruyorsa, yani bütün $P$ ve $Q$ noktaları için $|g(P) - g(Q)| = |P - Q|$ ise, ve $F$'yi $F$ üzerine gönderiyorsa, $g$'ye $F$'nin bir **simetri**si (symmetry) denir.
 :::
 
-Düzlemin bire bir örten fonksiyonları, F1 anlamında tersi olan fonksiyonlardır (@thm:bijective-iff-inverse). Bir simetri yalnızca şekli değil, bütün düzlemi hareket ettirir. Karenin merkezi etrafında $90$ derecelik bir dönme bir simetridir, köşegenlerinden birine göre yansıma da öyledir. Düzlemin bir ötelemesi kareyi kendi üzerinden çıkarır, bu yüzden karenin simetrisi değildir.
+Düzlemin birebir örten fonksiyonları, F1 anlamında tersi olan fonksiyonlardır (@thm:bijective-iff-inverse). Bir simetri yalnızca şekli değil, bütün düzlemi hareket ettirir. Karenin merkezi etrafında $90$ derecelik bir dönme bir simetridir, köşegenlerinden birine göre yansıma da öyledir. Düzlemin bir ötelemesi kareyi kendi üzerinden çıkarır, bu yüzden karenin simetrisi değildir.
 
 Bölümün başındaki resim (@fig:grp-opening), karenin sekiz simetrisini çizer. Saat yönünün tersine $90$ derecelik dönmeye $r$, 1 numaralı yerden geçen köşegene göre yansımaya $s$ diyoruz. Karelerin altındaki adları birer talimat olarak okuyun: $rs$, önce $s$, sonra $r$ demektir. Bu sıra, F1'deki $f \circ g$ fonksiyon bileşkesinin sırasıdır (@def:composition); orada $g$ önce etki eder.
 
@@ -26,7 +26,7 @@ Neden tam sekiz tane vardır? Bir simetri uzaklıkları korur, dolayısıyla dü
 
 ## İki simetriyi bileştirmek
 
-$g$ ve $h$, $F$'nin simetrileriyse bileşkeleri $gh = g \circ h$ de bir simetridir. F1'e göre bire bir örtendir (@cor:fun-comp-bijective), $g$ ve $h$ uzaklıkları koruduğu için uzaklıkları korur ve $F$'yi $F$'nin üzerine gönderir. Bir simetrinin $g^{-1}$ tersi de bir simetridir. Düzlemin $e$ birim fonksiyonu her şeklin simetrisidir.
+$g$ ve $h$, $F$'nin simetrileriyse bileşkeleri $gh = g \circ h$ de bir simetridir. F1'e göre birebir örtendir (@cor:fun-comp-bijective), $g$ ve $h$ uzaklıkları koruduğu için uzaklıkları korur ve $F$'yi $F$'nin üzerine gönderir. Bir simetrinin $g^{-1}$ tersi de bir simetridir. Düzlemin $e$ birim fonksiyonu her şeklin simetrisidir.
 
 Bir eşkenar üçgenin iki simetrisini bileştirin. Yerlerini tepeden başlayarak saat yönünün tersine 1, 2, 3 diye numaralandırın. $r$, saat yönünün tersine $120$ derecelik dönme, $s$ de 1 numaralı yerden geçen dikey eksene göre yansıma olsun. @fig:grp-compose-symmetries içindeki resim önce $r$'yi, sonra $s$'yi uygular. Sonuç, 2 numaralı yerdeki köşeyi yerinde bırakır ve öbür ikisinin yerini değiştirir. Yani $sr$, 2 numaralı yerden geçen eksene göre yansımadır.
 

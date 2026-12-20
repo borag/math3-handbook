@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$n$ anahtarın medyanını bulmak için anahtarları sıralayıp ortadakini alabiliriz. Bu $O(n \log n)$ adım sürer. Seçme, sıralı bir listeden daha azını ister ve daha ucuza mal olur. Rastgele bir pivotla ortalama $O(n)$ adım sürer. Özenle seçilmiş bir pivotla en kötü durumda da $O(n)$ adım sürer.
+$n$ anahtarın ortancasını bulmak için anahtarları sıralayıp ortadakini alabiliriz. Bu $O(n \log n)$ adım sürer. Seçme, sıralı bir listeden daha azını ister ve daha ucuza mal olur. Rastgele bir pivotla ortalama $O(n)$ adım sürer. Özenle seçilmiş bir pivotla en kötü durumda da $O(n)$ adım sürer.
 
 ::: definition def:srt-order-statistic (Sıra istatistiği)
-$a_1, \dots, a_n$ anahtarlar olsun ve $b_1 \le b_2 \le \dots \le b_n$ aynı anahtarların sıralı hâli olsun. $1 \le k \le n$ için $b_k$ anahtarı, $k$ rankındaki **sıra istatistiği** (order statistic) ya da $k$. en küçük anahtardır. Minimumun rankı 1, maksimumun rankı $n$, alt medyanın rankı $\lceil n/2 \rceil$'dir. Seçme problemi, anahtarlar ve $k$ verilince $b_k$'yı ister.
+$a_1, \dots, a_n$ anahtarlar olsun ve $b_1 \le b_2 \le \dots \le b_n$ aynı anahtarların sıralı hâli olsun. $1 \le k \le n$ için $b_k$ anahtarı, $k$ rankındaki **sıra istatistiği** (order statistic) ya da $k$. en küçük anahtardır. Minimumun rankı 1, maksimumun rankı $n$, alt ortancanın rankı $\lceil n/2 \rceil$'dir. Seçme problemi, anahtarlar ve $k$ verilince $b_k$'yı ister.
 :::
 
 ## Minimum ve maksimum
@@ -106,13 +106,13 @@ $$
 
 ## Doğrusal en kötü durum zamanında seçme
 
-Blum, Floyd, Pratt, Rivest ve Tarjan her zaman yeterince iyi olan bir pivot buldu [@blum1973]. Yöntemleri, beşerli grupların medyanlarından oluşan **medyanların medyanı** (median of medians) değerini alır.
+Blum, Floyd, Pratt, Rivest ve Tarjan her zaman yeterince iyi olan bir pivot buldu [@blum1973]. Yöntemleri, beşerli grupların ortancalarından oluşan **ortancaların ortancası** (median of medians) değerini alır.
 
-::: algorithm alg:srt-select (Medyanların medyanıyla seçme)
+::: algorithm alg:srt-select (Ortancaların ortancasıyla seçme)
 1. $n$ anahtar ve bir $k$ rankı verilsin; $n \le 5$ ise onları eklemeli sıralamayla sıralayın ve $k$ rankındaki anahtarı döndürün
 2. anahtarları $\lceil n/5 \rceil$ tane beşli gruba ayırın; 5, $n$'yi bölmüyorsa son grupta daha az anahtar olur
-3. her grubu eklemeli sıralamayla sıralayın ve medyanını alın
-4. bu $\lceil n/5 \rceil$ medyanın medyanı $x$'i, bu algoritmayı medyanlar üzerinde çağırarak bulun
+3. her grubu eklemeli sıralamayla sıralayın ve ortancasını alın
+4. bu $\lceil n/5 \rceil$ ortancanın ortancası $x$'i, bu algoritmayı ortancalar üzerinde çağırarak bulun
 5. anahtarları $x$'ten küçükler, $x$'e eşitler ve $x$'ten büyükler olarak ayırın; bunların sayıları $\ell$, $e$ ve $g$ olsun
 6. $k \le \ell$ ise küçük anahtarlar arasında $k$ rankındaki anahtarı bu algoritmayla seçin
 7. değilse, $k \le \ell + e$ ise $x$'i döndürün
@@ -164,10 +164,10 @@ func Select(a []int, k int) (int, int) {
 }
 ```
 
-@fig:srt-median-of-medians içinde gruplar sütun olarak durur ve her sütun, en küçük anahtarı altta olacak biçimde sıralıdır. Sütunlar medyanlarının sırasına dizilmiştir. $x$'in altındaki ve solundaki her anahtar en çok $x$'tir, üstündeki ve sağındaki her anahtar en az $x$'tir. Pivotu iyi yapan bu iki bloktur.
+@fig:srt-median-of-medians içinde gruplar sütun olarak durur ve her sütun, en küçük anahtarı altta olacak biçimde sıralıdır. Sütunlar ortancalarının sırasına dizilmiştir. $x$'in altındaki ve solundaki her anahtar en çok $x$'tir, üstündeki ve sağındaki her anahtar en az $x$'tir. Pivotu iyi yapan bu iki bloktur.
 
 ::: figure fig:srt-median-of-medians {fig=d12-srt-median-of-medians width=0.8}
-Dokuz beşli grupta kırk beş anahtar. Her sütun sıralı bir gruptur ve sütunlar, orta satırı oluşturan medyanlarının sırasına dizilmiştir. Medyanların medyanı $x$ ortadadır. Sol alt bloktaki anahtarlar en çok $x$'tir, sağ üst bloktaki anahtarlar en az $x$'tir.
+Dokuz beşli grupta kırk beş anahtar. Her sütun sıralı bir gruptur ve sütunlar, orta satırı oluşturan ortancalarının sırasına dizilmiştir. Ortancaların ortancası $x$ ortadadır. Sol alt bloktaki anahtarlar en çok $x$'tir, sağ üst bloktaki anahtarlar en az $x$'tir.
 :::
 
 ::: theorem thm:srt-linear-select (Doğrusal zamanda seçme)
@@ -177,7 +177,7 @@ Dokuz beşli grupta kırk beş anahtar. Her sütun sıralı bir gruptur ve sütu
 ::: proof
 Yöntem doğrudur, çünkü rankı en çok $\ell$ olan anahtarlar $x$'ten küçüktür, rankı $\ell + 1$ ile $\ell + e$ arasında olanlar $x$'e eşittir, diğerleri $x$'ten büyüktür.
 
-$m = \lceil n/5 \rceil$ olsun. Medyanlardan en az $\lceil m/2 \rceil$ tanesi en çok $x$'tir. $x$'in grubunu ve kısa ise son grubu dışarıda bırakın. Medyansı en çok $x$ olan her diğer grubun, en çok $x$ olan üç anahtarı vardır: medyan ve altındaki iki anahtar. Yani en az $3(\lceil m/2 \rceil - 2) \ge 3n/10 - 6$ anahtar en çok $x$'tir ve $g \le 7n/10 + 6$. Aynı biçimde $\ell \le 7n/10 + 6$.
+$m = \lceil n/5 \rceil$ olsun. Ortancalardan en az $\lceil m/2 \rceil$ tanesi en çok $x$'tir. $x$'in grubunu ve kısa ise son grubu dışarıda bırakın. Ortancası en çok $x$ olan her diğer grubun, en çok $x$ olan üç anahtarı vardır: ortanca ve altındaki iki anahtar. Yani en az $3(\lceil m/2 \rceil - 2) \ge 3n/10 - 6$ anahtar en çok $x$'tir ve $g \le 7n/10 + 6$. Aynı biçimde $\ell \le 7n/10 + 6$.
 
 $T(n)$, en çok $n$ anahtarlı bütün girdiler üzerinde en büyük karşılaştırma sayısı olsun. Beşli bir grup en çok 10 karşılaştırma istediği için 3. ve 5. satırlar bir $a$ sabiti için en çok $an$ karşılaştırma yapar. Böylece
 $$
@@ -195,5 +195,5 @@ $n \ge 140$ için $n/10 - 7 \ge n/20$ olur, bu yüzden son parantez en az $(c/20
 ::: check chk:srt-selection
 1. $3, 8, 1, 9, 4, 7$ anahtarlarının minimumunu ve maksimumunu çift yöntemiyle bulun. Kaç karşılaştırma yapıyor?
 2. @alg:srt-randomized-select algoritmasını $5, 1, 4, 2, 3$ üzerinde $k = 2$ için, sırasıyla 3 ve 2 pivotlarıyla çalıştırın.
-3. Beşli gruplarla ve $n = 25$ için, kaç anahtarın medyanların medyanına eşit ya da ondan küçük olduğu kesindir?
+3. Beşli gruplarla ve $n = 25$ için, kaç anahtarın ortancaların ortancasına eşit ya da ondan küçük olduğu kesindir?
 :::

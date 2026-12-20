@@ -26,7 +26,7 @@ Demek ki $\operatorname{Gal}(L/E)$ ile eşlenik olan alt gruplar (A3, @def:hom-c
 ::: theorem thm:ftgt-fundamental (Galois teorisinin temel teoremi)
 $L/K$ sonlu bir Galois genişlemesi ve grubu $G = \operatorname{Gal}(L/K)$ olsun.
 
-1. $H \mapsto L^H$ ve $E \mapsto \operatorname{Gal}(L/E)$ dönüşümleri, $G$'nin $H$ alt grupları ile $L/K$'nin $E$ ara cisimleri arasında birbirinin tersi olan bire bir örten dönüşümlerdir. Bu dönüşümler kapsamayı ters çevirir.
+1. $H \mapsto L^H$ ve $E \mapsto \operatorname{Gal}(L/E)$ dönüşümleri, $G$'nin $H$ alt grupları ile $L/K$'nin $E$ ara cisimleri arasında birbirinin tersi olan birebir örten dönüşümlerdir. Bu dönüşümler kapsamayı ters çevirir.
 2. Her $E$ ara cismi için $[L : E] = \lvert\operatorname{Gal}(L/E)\rvert$ ve $[E : K] = [G : \operatorname{Gal}(L/E)]$ olur.
 3. $E/K$, ancak ve ancak $\operatorname{Gal}(L/E)$, $G$'nin bir normal alt grubu ise bir Galois genişlemesidir. Bu durumda $\sigma \mapsto \sigma|_E$ kısıtlaması, çekirdeği $\operatorname{Gal}(L/E)$ olan örten bir $G \to \operatorname{Gal}(E/K)$ homomorfizmasıdır. Dolayısıyla
 $$ \operatorname{Gal}(E/K) \cong G/\operatorname{Gal}(L/E) . $$
@@ -70,7 +70,7 @@ Birincisi için, bir otomorfizma $E_1E_2$'yi ancak ve ancak $E_1$'i ve $E_2$'yi 
 Örneğin $\mathbb{Q}(\theta, \omega)$ içinde $\mathbb{Q}(\theta)$ ve $\mathbb{Q}(\omega)$ cisimlerinin grupları $\langle\kappa\rangle$ ve $\langle\rho\rangle$'dur. Bunların kesişimi $\{1\}$'dir ve ikisi $S_3$'ü üretir. Dolayısıyla $\mathbb{Q}(\theta)\mathbb{Q}(\omega) = L$ ve $\mathbb{Q}(\theta) \cap \mathbb{Q}(\omega) = \mathbb{Q}$ olur.
 
 ::: pitfall pit:ftgt-needs-galois (Eşleme bir Galois genişlemesi ister)
-Galois olmayan bir genişleme için iki dönüşüm birbirinin tersi olan bire bir örten dönüşümler değildir. $\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$ genişlemesinin $\mathbb{Q}$ ve $\mathbb{Q}(\sqrt[3]{2})$ olmak üzere iki ara cismi vardır, ama grubu aşikârdır ve tek bir alt grubu vardır. Çare, normal kapanışa geçmektir; burada bu $\mathbb{Q}(\sqrt[3]{2}, \omega)$ cismidir. O zaman $\mathbb{Q}(\sqrt[3]{2})$'nin cisimleri, bu cismin içinde yer alan cisimlerdir ve $\langle\kappa\rangle$'yı içeren alt gruplarla eşleşir.
+Galois olmayan bir genişleme için iki dönüşüm birbirinin tersi olan birebir örten dönüşümler değildir. $\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$ genişlemesinin $\mathbb{Q}$ ve $\mathbb{Q}(\sqrt[3]{2})$ olmak üzere iki ara cismi vardır, ama grubu aşikârdır ve tek bir alt grubu vardır. Çare, normal kapanışa geçmektir; burada bu $\mathbb{Q}(\sqrt[3]{2}, \omega)$ cismidir. O zaman $\mathbb{Q}(\sqrt[3]{2})$'nin cisimleri, bu cismin içinde yer alan cisimlerdir ve $\langle\kappa\rangle$'yı içeren alt gruplarla eşleşir.
 :::
 
 ::: check chk:ftgt-fundamental

@@ -82,7 +82,7 @@ $\tau = \tau_{(1, 0)}$ ve $g = (S_0, (1/2, 0))$ olsun; @thm:wpg-seven-friezes te
 :::
 
 ::: solution exr:wpg-symmorphic-four
-Diğer on üç satırda her üreteç $O$ noktasını sabit tutar, bu yüzden $O$ noktası, $G_0$ içindeki her matris için o matrise sahip bir eleman tarafından sabit tutulur. pg için @ex:wpg-symmorphic örneğine bakın. pmg ve pgg gruplarında $S_0$ matrisli elemanlar bir $c$ için $(x, y) \mapsto (x + 1/2 + m, -y + c)$ biçimindedir ve kayması sıfırdan farklıdır, bu yüzden hiçbirinin sabit noktası yoktur. p4g'de, @thm:wpg-seventeen teoreminin ispatı gereğince, $S_0$ için de aynısı geçerlidir. Afin bir bire bir örten dönüşümle eşleme sabit noktaları sabit noktalara götürür, bu yüzden cevap koordinatlara bağlı değildir.
+Diğer on üç satırda her üreteç $O$ noktasını sabit tutar, bu yüzden $O$ noktası, $G_0$ içindeki her matris için o matrise sahip bir eleman tarafından sabit tutulur. pg için @ex:wpg-symmorphic örneğine bakın. pmg ve pgg gruplarında $S_0$ matrisli elemanlar bir $c$ için $(x, y) \mapsto (x + 1/2 + m, -y + c)$ biçimindedir ve kayması sıfırdan farklıdır, bu yüzden hiçbirinin sabit noktası yoktur. p4g'de, @thm:wpg-seventeen teoreminin ispatı gereğince, $S_0$ için de aynısı geçerlidir. Afin bir birebir örten dönüşümle eşleme sabit noktaları sabit noktalara götürür, bu yüzden cevap koordinatlara bağlı değildir.
 :::
 
 ::: solution exr:wpg-brick-wall
@@ -90,7 +90,7 @@ $(2, 0)$ ve $(1, 1)$ ötelemeleri duvarı kendi üzerine götürür, bu yüzden 
 :::
 
 ::: hint exr:wpg-no-translations
-$p$ dönüşümü $G$ üzerinde bire birdir, bu yüzden $G_0$ grubunun sonlu olduğunu göstermek yeter. Sonlu değilse $G$ içinde sonsuz sayıda dönme vardır. Hepsinin merkezi aynıysa, merkez dışındaki bir noktanın görüntüleri bir çember üzerinde yer alır ve sonsuz sayıdadır. Aksi hâlde, merkezleri farklı iki dönmenin komütatörü birim elemandan farklı bir öteleme olur.
+$p$ dönüşümü $G$ üzerinde birebirdir, bu yüzden $G_0$ grubunun sonlu olduğunu göstermek yeter. Sonlu değilse $G$ içinde sonsuz sayıda dönme vardır. Hepsinin merkezi aynıysa, merkez dışındaki bir noktanın görüntüleri bir çember üzerinde yer alır ve sonsuz sayıdadır. Aksi hâlde, merkezleri farklı iki dönmenin komütatörü birim elemandan farklı bir öteleme olur.
 :::
 
 ::: hint exr:wpg-crystallographic-cyclotomic

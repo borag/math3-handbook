@@ -14,16 +14,16 @@ Bir $t$ testi bu soruyu bir modelle yanıtlardı: varyansları eşit iki normal 
 (a) Sara'nın 8 boyu; gübre verilen bitkiler dolu, ötekiler içi boş. (b) 8 boyun 4'er değerlik iki gruba 70 bölünüşünün hepsi için ortalamaların farkları, bir histogram olarak. 5.25 ya da daha büyük olan iki bölünüş, yani gözlenen ve bir başkası, koyu renklidir.
 :::
 
-Bu bölüm bu türden testler kurar. Düzeyleri her sürekli dağılım için geçerlidir ve tek bir varsayım isterler: hipotez altında verinin bir simetrisi. Bölüm değiştirilebilir değişkenlerle ve onların sıralarının düzgün dağılımıyla başlar. Sonra klasik rank testlerini, yani işaret testini, işaretli sıra testini ve sıra toplamı testini, kesin sıfır dağılımları ve kestiricileriyle birlikte verir. Permütasyon testi veri değerlerini tutar; onun kesin ve Monte Carlo sürümlerinin düzeylerini tuttuğunu ispatlıyoruz. Ardından birkaç grup ve bağımsızlık için testler, bütün bir dağılımı sınayan Kolmogorov-Smirnov testi ve veri normal olduğunda bu testlerin neye mal olduğunun bir ölçüsü gelir.
+Bu bölüm bu türden testler kurar. Düzeyleri her sürekli dağılım için geçerlidir ve tek bir varsayım isterler: hipotez altında verinin bir simetrisi. Bölüm değiştirilebilir değişkenlerle ve onların ranklarının düzgün dağılımıyla başlar. Sonra klasik rank testlerini, yani işaret testini, işaretli rank testini ve rank toplamı testini, kesin sıfır dağılımları ve kestiricileriyle birlikte verir. Permütasyon testi veri değerlerini tutar; onun kesin ve Monte Carlo sürümlerinin düzeylerini tuttuğunu ispatlıyoruz. Ardından birkaç grup ve bağımsızlık için testler, bütün bir dağılımı sınayan Kolmogorov-Smirnov testi ve veri normal olduğunda bu testlerin neye mal olduğunun bir ölçüsü gelir.
 
 ## Hedefler
 
 Bu bölümden sonra şunları yapabilirsiniz:
 
-- değiştirilebilirliği açıklamak ve sürekli b.a.d. bir örneklemin sıralarının düzgün olduğunu ispatlamak;
-- işaret testini, işaretli sıra testini ve sıra toplamı testini kesin sıfır dağılımları ve normal yaklaşımlarla uygulamak, karşılık gelen aralıkları ve Hodges-Lehmann kestirimini hesaplamak;
+- değiştirilebilirliği açıklamak ve sürekli b.a.d. bir örneklemin ranklarının düzgün olduğunu ispatlamak;
+- işaret testini, işaretli rank testini ve rank toplamı testini kesin sıfır dağılımları ve normal yaklaşımlarla uygulamak, karşılık gelen aralıkları ve Hodges-Lehmann kestirimini hesaplamak;
 - kesin ve Monte Carlo permütasyon testlerini uygulamak ve bunların düzeylerini tuttuğunu ispatlamak;
-- Kruskal-Wallis testini, Spearman ve Kendall sıra korelasyonlarını ve Kolmogorov-Smirnov testini kullanmak;
+- Kruskal-Wallis testini, Spearman ve Kendall rank korelasyonlarını ve Kolmogorov-Smirnov testini kullanmak;
 - testleri asimptotik göreli etkinlikleriyle ve simülasyonla bulunan güçleriyle karşılaştırmak;
 - kesin sıfır dağılımlarını Go ile dinamik programlamayla hesaplamak.
 

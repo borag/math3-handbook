@@ -56,7 +56,7 @@ Sözle: önce $U$'ya, sonra $W$'nin görüntüsüne göre bölüm almak, doğrud
 @thm:quo-third-isomorphism ispatında, $U$ ile $V$ arasındaki her $W$ alt uzayının $V/U$'nun $W/U$ alt uzayını verdiği kullanıldı. $V/U$'nun her alt uzayı bu biçimdedir.
 
 ::: theorem thm:quo-correspondence (Bir bölüm uzayının alt uzayları)
-$U$, $V$'nin bir alt uzayı ve $q \colon V \to V/U$ bölüm dönüşümü olsun. $W \mapsto W/U = q(W)$ ve $S \mapsto q^{-1}(S)$ dönüşümleri, $U$'yu içeren $V$'nin $W$ alt uzayları ile $V/U$'nun $S$ alt uzayları arasında birbirinin tersi olan bire bir örten eşlemelerdir. İçermeyi korurlar.
+$U$, $V$'nin bir alt uzayı ve $q \colon V \to V/U$ bölüm dönüşümü olsun. $W \mapsto W/U = q(W)$ ve $S \mapsto q^{-1}(S)$ dönüşümleri, $U$'yu içeren $V$'nin $W$ alt uzayları ile $V/U$'nun $S$ alt uzayları arasında birbirinin tersi olan birebir örten eşlemelerdir. İçermeyi korurlar.
 :::
 
 ::: proof

@@ -12,7 +12,7 @@ Kürenin bir hareketi bütün uzaklıkları korur. Bu kısımda bu hareketlerin 
 $S^2$'deki her $x$ ve $y$ için $d(f(x), f(y)) = d(x, y)$ koşulunu sağlayan bir $f : S^2 \to S^2$ dönüşümüne **kürenin izometrisi** (isometry of the sphere) denir.
 :::
 
-$d(x, y) = \arccos \langle x, y \rangle$ olduğundan ve arccos bire bir olduğundan, kürenin bir $f$ dönüşümü ancak ve ancak iç çarpımları koruyorsa bir izometridir: her $x$ ve $y$ için $\langle f(x), f(y) \rangle = \langle x, y \rangle$.
+$d(x, y) = \arccos \langle x, y \rangle$ olduğundan ve arccos birebir olduğundan, kürenin bir $f$ dönüşümü ancak ve ancak iç çarpımları koruyorsa bir izometridir: her $x$ ve $y$ için $\langle f(x), f(y) \rangle = \langle x, y \rangle$.
 
 ## Yansımalar
 

@@ -48,7 +48,7 @@ $X \subseteq \kappa^+$ kofinal olsun ve $|X| \le \kappa$ olduğunu varsayalım. 
 ::: lean thm:cof-successor-regular
 :::
 
-İspat, birleşim sınırında seçimi kullanır: her $\gamma \in X$ için $\gamma$'dan $\kappa$'ya bire bir bir fonksiyon seçer. Böylece her $\alpha$ ordinali için $\aleph_{\alpha + 1}$ düzenlidir. İndis bir limit olduğunda alefin kofinalitesi, indisin kofinalitesidir.
+İspat, birleşim sınırında seçimi kullanır: her $\gamma \in X$ için $\gamma$'dan $\kappa$'ya birebir bir fonksiyon seçer. Böylece her $\alpha$ ordinali için $\aleph_{\alpha + 1}$ düzenlidir. İndis bir limit olduğunda alefin kofinalitesi, indisin kofinalitesidir.
 
 ::: proposition prop:cof-aleph-omega (Limit alefin kofinalitesi)
 Her limit $\alpha$ ordinali için $\operatorname{cf} \aleph_\alpha = \operatorname{cf} \alpha$ olur. Özel olarak $\operatorname{cf} \aleph_\omega = \aleph_0$ ve $\aleph_\omega$ tekildir.

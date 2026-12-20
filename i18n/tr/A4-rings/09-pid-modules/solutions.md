@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:snf-smith
 1. Burada $g = 2 = 1 \cdot 10 + (-2) \cdot 4$ olduğundan $s = 1$, $t = -2$ ve $U = \begin{pmatrix} 1 & -2 \\ -2 & 5 \end{pmatrix}$'dir. O zaman $\det U = 5 - 4 = 1$ ve $U(10, 4) = (10 - 8, -20 + 20) = (2, 0)$ olur.
-2. $2$ köşe elemanı, birinci satırın ve sütunun geri kalanını böler, çünkü onlar $0$'dır. Ama $3$ elemanını bölmez. İspatın 4. adımı 2. satırı 1. satıra ekler ve $\begin{pmatrix} 2 & 3 \\ 0 & 3 \end{pmatrix}$ verir. Sütunlar üzerinde bir Bézout adımı, en büyük ortak böleni $1$'i köşeye koyar. Sonuç $\operatorname{diag}(1, 6)$'dır, çünkü determinant işarete kadar $6$ kalır.
+2. $2$ köşe elemanı, birinci satırın ve sütunun geri kalanını böler, çünkü onlar $0$'dır. Ama $3$ elemanını bölmez. İspatın 4. adımı 2. satırı 1. satıra ekler ve $\begin{pmatrix} 2 & 3 \\ 0 & 3 \end{pmatrix}$ verir. Sütunlar üzerinde bir Bézout adımı, en büyük ortak böleni $1$'i köşeye koyar. Sonuç $\operatorname{diag}(1, 6)$'dır, çünkü determinant işaret farkıyla $6$ kalır.
 3. Elemanların en büyük ortak böleni $\Delta_1 = 1$'dir. $2 \times 2$ minörler $60$, $90$ ve $60$'dır ve en büyük ortak bölenleri $\Delta_2 = 30$'dur. Böylece biçim $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 30 & 0 \end{pmatrix}$'dir.
 4. $xI - A$'nın determinantı, $n$. dereceden monik olan ve bu yüzden $0$ olmayan $\chi_A$ karakteristik polinomudur. Smith normal biçiminin köşegen elemanlarının çarpımı $\det(P(xI - A)Q)$'dur ve bu, $\chi_A$ ile bir tersinir elemanın çarpımıdır. Bu yüzden hiçbir köşegen eleman $0$ değildir.
 :::
@@ -123,7 +123,7 @@ $P \begin{pmatrix} 2 & x \end{pmatrix} Q = \begin{pmatrix} d & 0 \end{pmatrix}$ 
 :::
 
 ::: solution exr:snf-unimodular-row
-$a = \begin{pmatrix} a_1 & \dots & a_n \end{pmatrix}$ olsun. @thm:snf-smith gereğince bir $u$ tersinir elemanı ve tersinir bir $Q$ vardır ve $uaQ = \begin{pmatrix} d & 0 & \dots & 0 \end{pmatrix}$ olur. @prop:snf-minors gereğince $d \sim \Delta_1 = 1$, yani $d$ bir birimdir. Böylece $a = w \cdot (Q^{-1}\text{'in 1. satırı})$ olur ve $w = u^{-1}d$ bir birimdir. $Q^{-1}$'in birinci satırını $w$ ile çarpın. Sonucun birinci satırı $a$'dır ve determinantı $w \det Q^{-1}$'dir, yani bir birimdir.
+$a = \begin{pmatrix} a_1 & \dots & a_n \end{pmatrix}$ olsun. @thm:snf-smith gereğince bir $u$ tersinir elemanı ve tersinir bir $Q$ vardır ve $uaQ = \begin{pmatrix} d & 0 & \dots & 0 \end{pmatrix}$ olur. @prop:snf-minors gereğince $d \sim \Delta_1 = 1$, yani $d$ tersinir bir elemandır. Böylece $a = w \cdot (Q^{-1}\text{'in 1. satırı})$ olur ve $w = u^{-1}d$ tersinir bir elemandır. $Q^{-1}$'in birinci satırını $w$ ile çarpın. Sonucun birinci satırı $a$'dır ve determinantı $w \det Q^{-1}$'dir, yani tersinir bir elemandır.
 
 $(6, 10, 15)$ için
 $$ \begin{pmatrix} 6 & 10 & 15 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix} $$
@@ -131,7 +131,7 @@ matrisi uygundur: üçüncü satır boyunca kofaktör açılımı $\det = -(6 - 
 :::
 
 ::: solution exr:snf-hom-count
-1. Bir direkt toplamdan çıkan homomorfizma, toplam terimlerine kısıtlamalarıyla belirlenir ve bunlar herhangi homomorfizmalar olabilir. Bir direkt toplama giden homomorfizma koordinatlarıyla belirlenir ve bunlar herhangi homomorfizmalar olabilir. Böylece $\operatorname{Hom}(G, H)$, $\mathbb{Z}/m_i \to \mathbb{Z}/n_j$ dönüşümlerinin aileleriyle bire bir eşlenir. @prop:modh-hom-cyclic gereğince her birinden $\gcd(m_i, n_j)$ tane vardır.
+1. Bir direkt toplamdan çıkan homomorfizma, toplam terimlerine kısıtlamalarıyla belirlenir ve bunlar herhangi homomorfizmalar olabilir. Bir direkt toplama giden homomorfizma koordinatlarıyla belirlenir ve bunlar herhangi homomorfizmalar olabilir. Böylece $\operatorname{Hom}(G, H)$, $\mathbb{Z}/m_i \to \mathbb{Z}/n_j$ dönüşümlerinin aileleriyle birebir eşlenir. @prop:modh-hom-cyclic gereğince her birinden $\gcd(m_i, n_j)$ tane vardır.
 2. $\gcd(4, 6) \gcd(4, 8) \gcd(6, 6) \gcd(6, 8) = 2 \cdot 4 \cdot 6 \cdot 2 = 96$.
 3. $G$'yi elemanter bölenleriyle yazın. $q = p^k$ için yalnızca mertebesi $p$'nin bir kuvveti olan toplam terimleri $1$'den farklı çarpanlar verir. Bir $\mathbb{Z}/p^e$ toplam terimi $p^{\min(k, e)}$ verir. Böylece $|\operatorname{Hom}(\mathbb{Z}/p^k, G)| = p^{c_1 + \dots + c_k}$ olur; burada $c_j = c_j(p)$, @fig:snf-young içindeki $j$. sütundaki kutu sayısıdır. $k = 1, 2, \dots$ için sayılar bütün $c_k(p)$ değerlerini verir ve bunlar, @thm:snf-uniqueness ispatındaki gibi elemanter bölenleri verir. Böylece $G \cong G'$.
 :::
@@ -139,7 +139,7 @@ matrisi uygundur: üçüncü satır boyunca kofaktör açılımı $\det = -(6 - 
 ::: solution exr:snf-sublattice-count
 1. $\mathbb{Z}^2 / N \cong \mathbb{Z}/n$ ise, bölüm dönüşümü ve ardından izomorfizma, çekirdeği $N$ olan örten bir dönüşümdür. Tersine, çekirdeği $N$ olan örten bir $f$, $\mathbb{Z}^2 / N \cong \mathbb{Z}/n$ verir. $f$ ve $g$, çekirdekleri aynı $N$ olan örten dönüşümler ise $\bar f, \bar g: \mathbb{Z}^2/N \to \mathbb{Z}/n$ izomorfizmalarını üretirler ve $\alpha = \bar g \circ \bar f^{-1}$ otomorfizmasıyla $g = \alpha \circ f$ olur. $f$ örten olduğundan farklı $\alpha$'lar farklı $\alpha \circ f$ verir.
 2. Bir $f$ homomorfizması $(f(e_1), f(e_2)) = (x, y) \in (\mathbb{Z}/n)^2$ ile belirlenir ve $x$ ile $y$, $\mathbb{Z}/n$'yi ürettiğinde, yani $\gcd(x, y, n) = 1$ olduğunda örtendir. Çin kalan teoremi gereğince sayı $n$'de çarpımsaldır. $n = p^k$ için ikililer ikisi birden $p$'nin katı olmamalıdır, bu da $p^{2k} - p^{2k - 2} = p^{2k}(1 - 1/p^2)$ ikili bırakır.
-3. $\mathbb{Z}/n$'nin her birim için bir tane olmak üzere $\varphi(n) = n \prod_{p \mid n} (1 - 1/p)$ otomorfizması vardır. Her alt grup tam olarak $\varphi(n)$ örten dönüşümün çekirdeğidir, bu yüzden sayı $n^2 \prod (1 - 1/p^2) / (n \prod (1 - 1/p)) = n \prod_{p \mid n} (1 + 1/p)$'dir. $n = 4$ için bu $4 \cdot 3/2 = 6$'dır; bunlar @ex:snf-index-four içindeki, bölümü $\mathbb{Z}/4$ olan altı alt gruptur.
+3. $\mathbb{Z}/n$'nin her tersinir elemanı için bir tane olmak üzere $\varphi(n) = n \prod_{p \mid n} (1 - 1/p)$ otomorfizması vardır. Her alt grup tam olarak $\varphi(n)$ örten dönüşümün çekirdeğidir, bu yüzden sayı $n^2 \prod (1 - 1/p^2) / (n \prod (1 - 1/p)) = n \prod_{p \mid n} (1 + 1/p)$'dir. $n = 4$ için bu $4 \cdot 3/2 = 6$'dır; bunlar @ex:snf-index-four içindeki, bölümü $\mathbb{Z}/4$ olan altı alt gruptur.
 :::
 
 ::: solution exr:snf-smith1861

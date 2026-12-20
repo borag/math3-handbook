@@ -15,11 +15,11 @@ $$ \mathbf{x}(u, v) = \big( f(v) \cos u, \ f(v) \sin u, \ g(v) \big) . $$ {#eq:r
 $u = \text{sabit}$ eğrilerine [meridyen]{.idx}ler, $v = \text{sabit}$ eğrilerine ise [paralel]{.idx}ler denir.
 
 ::: proposition prop:rsf-revolution (Dönel yüzeyler regülerdir)
-$\boldsymbol{\beta}$, açık bir $I$ aralığında regüler ve bire bir olsun ve görüntüsü üzerinde sürekli bir tersi bulunsun. O zaman @eq:rsf-revolution ile verilen $S$ görüntüsü regüler bir yüzeydir ve $\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert = f\sqrt{f'^2 + g'^2}$ olur.
+$\boldsymbol{\beta}$, açık bir $I$ aralığında regüler ve birebir olsun ve görüntüsü üzerinde sürekli bir tersi bulunsun. O zaman @eq:rsf-revolution ile verilen $S$ görüntüsü regüler bir yüzeydir ve $\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert = f\sqrt{f'^2 + g'^2}$ olur.
 :::
 
 ::: proof
-Norm, N2'deki @eq:surf-revolution-normal ile verilir ve $f > 0$, $\boldsymbol{\beta}' \ne \mathbf{0}$ olduğundan pozitiftir. $\mathbf{x}$'in $(0, 2\pi) \times I$ ve $(-\pi, \pi) \times I$ üzerindeki kısıtlamalarını alın. Bunlar $S$'yi örter. Birincisinde görüntünün bir $(x, y, z)$ noktası, $u$'yu $(0, 2\pi)$ içindeki kutupsal açısı olarak belirler. Bu açı, $\{y = 0, x \ge 0\}$ yarı düzlemi dışında süreklidir. Ayrıca $v = \boldsymbol{\beta}^{-1}\big( \sqrt{x^2 + y^2}, z \big)$ de süreklidir. Böylece kısıtlama, sürekli bir tersi olan bire bir bir dönüşümdür ve görüntüsü, yani $S$'den bir meridyen çıkarılarak elde edilen küme, $S$'de açıktır. İkinci harita da aynıdır.
+Norm, N2'deki @eq:surf-revolution-normal ile verilir ve $f > 0$, $\boldsymbol{\beta}' \ne \mathbf{0}$ olduğundan pozitiftir. $\mathbf{x}$'in $(0, 2\pi) \times I$ ve $(-\pi, \pi) \times I$ üzerindeki kısıtlamalarını alın. Bunlar $S$'yi örter. Birincisinde görüntünün bir $(x, y, z)$ noktası, $u$'yu $(0, 2\pi)$ içindeki kutupsal açısı olarak belirler. Bu açı, $\{y = 0, x \ge 0\}$ yarı düzlemi dışında süreklidir. Ayrıca $v = \boldsymbol{\beta}^{-1}\big( \sqrt{x^2 + y^2}, z \big)$ de süreklidir. Böylece kısıtlama, sürekli bir tersi olan birebir bir dönüşümdür ve görüntüsü, yani $S$'den bir meridyen çıkarılarak elde edilen küme, $S$'de açıktır. İkinci harita da aynıdır.
 :::
 
 $f = A + R\cos v$, $g = R\sin v$ ve $A > R > 0$ olan [[torus|simit]] için profil eğrisi kapalı bir çemberdir. $v$'yi, çemberi örten ve uzunluğu $2\pi$'den küçük iki açık aralıkla kısıtlayın; aynı ispat dört haritayla geçerli olur. Alan elemanı $R(A + R\cos v)$'dir. $I = \mathbb{R}$ üzerinde $f = \cosh v$ ve $g = v$ ile verilen yüzey [katenoit]{.idx}tir. Bir zincir eğrisinin dönel yüzeyidir ve Bölüm 11 onun bir minimal yüzey olduğunu gösterir.
@@ -48,7 +48,7 @@ Regüler bir yüzeyin her noktasından, noktanın yakınındaki açık parçalar
 :::
 
 ::: proposition prop:rsf-hyperboloid-ruled (Hiperboloit çift regle yüzeydir)
-$S \colon x^2 + y^2 - z^2 = 1$ hiperboloitinin her $\mathbf{p}$ noktasından, $S$ içinde kalan tam iki doğru geçer. $\boldsymbol{\alpha}(t) = (\cos t, \sin t, 0)$ ile bu doğrular $\boldsymbol{\alpha}(t) + v\,\big( \boldsymbol{\alpha}'(t) \pm \mathbf{e}_3 \big)$ doğrularıdır.
+$S \colon x^2 + y^2 - z^2 = 1$ hiperboloidinin her $\mathbf{p}$ noktasından, $S$ içinde kalan tam iki doğru geçer. $\boldsymbol{\alpha}(t) = (\cos t, \sin t, 0)$ ile bu doğrular $\boldsymbol{\alpha}(t) + v\,\big( \boldsymbol{\alpha}'(t) \pm \mathbf{e}_3 \big)$ doğrularıdır.
 :::
 
 ::: proof
@@ -59,7 +59,7 @@ Bu, her $s$ için ancak ve ancak iki parantez de $0$ ise sağlanır. $d_3 = 0$ i
 İkinci iddia için $\boldsymbol{\alpha}(t) + v\,(\boldsymbol{\alpha}' \pm \mathbf{e}_3) = (\cos t - v\sin t, \ \sin t + v\cos t, \ \pm v)$ noktası için $x^2 + y^2 = 1 + v^2 = 1 + z^2$ olur, yani bu doğrular $S$ içindedir. Bu noktanın ilk iki koordinatı, $(1, v)$ vektörünün $t$ açısı kadar döndürülmüş hâlidir. $\mathbf{p} \in S$ ve $v = \pm p_3$ olsun. $(1, v)$ ve $(p_1, p_2)$ vektörlerinin uzunlukları aynıdır, ikisi de $\sqrt{1 + p_3^2}$'dir, bu yüzden bir $t$ açısı kadar dönme birini ötekine götürür. O zaman $\mathbf{p}$, her işaret için bu $t$ ile verilen doğrunun üzerindedir. İki doğrunun doğrultuları $\boldsymbol{\alpha}' \pm \mathbf{e}_3$'tür, dolayısıyla farklıdırlar.
 :::
 
-@fig:rsf-ruled içindeki resim hiperboloit üzerindeki iki aileyi, helikoit ve bir tüple birlikte gösterir. $z = xy$ hiperbolik paraboloiti de çift regle yüzeydir (@exr:rsf-saddle-ruled). Bir düzlem ise her noktasından geçen ve her doğrultuda olan bir doğru içerir.
+@fig:rsf-ruled içindeki resim hiperboloit üzerindeki iki aileyi, helikoit ve bir tüple birlikte gösterir. $z = xy$ hiperbolik paraboloidi de çift regle yüzeydir (@exr:rsf-saddle-ruled). Bir düzlem ise her noktasından geçen ve her doğrultuda olan bir doğru içerir.
 
 ## Tüpler
 
@@ -75,7 +75,7 @@ $$ \mathbf{x}_s = (1 - r\kappa\cos\theta)\,\mathbf{T} + r\tau\,\mathbf{e} , \qqu
 Dolayısıyla tüp, $r\kappa\cos\theta \ne 1$ olan yerlerde regülerdir ve $r\kappa < 1$ ise her noktada regülerdir. Birim normal $\pm\mathbf{n}$'dir, yani çemberin merkezinden noktaya doğru olan yöndür. $\boldsymbol{\beta}$'nın birbirinden uzak iki yayı birbirine yaklaşırsa dönüşüm yine de kendisiyle kesişebilir. Çift noktası olmayan kapalı bir eğri ve yeterince küçük bir $r$ için tüp regüler bir yüzeydir. $\boldsymbol{\beta}$ düğümlüyse bu, düğümlü bir simittir. Bunu burada ispatlamıyoruz.
 
 ::: figure fig:rsf-ruled {fig=g3-rsf-ruled width=1.0}
-Solda: helikoit ve ana doğruları. Ortada: $x^2 + y^2 - z^2 = 1$ hiperboloiti ve @prop:rsf-hyperboloid-ruled içindeki iki doğru ailesi. Sağda: $(\cos t, \sin t, 0.4t)$, $0 \le t \le 4\pi$ helisi etrafındaki $r = 0.3$ yarıçaplı tüp. Burada $r\kappa = 0.26$'dır.
+Solda: helikoit ve ana doğruları. Ortada: $x^2 + y^2 - z^2 = 1$ hiperboloidi ve @prop:rsf-hyperboloid-ruled içindeki iki doğru ailesi. Sağda: $(\cos t, \sin t, 0.4t)$, $0 \le t \le 4\pi$ helisi etrafındaki $r = 0.3$ yarıçaplı tüp. Burada $r\kappa = 0.26$'dır.
 :::
 
 ::: check chk:rsf-gallery

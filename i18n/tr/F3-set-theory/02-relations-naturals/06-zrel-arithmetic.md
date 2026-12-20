@@ -38,7 +38,7 @@ Yani her doğal sayı, kendisinden küçük doğal sayıların kümesidir: $n = 
 :::
 
 ::: proof
-Önce şunu gösterelim: $m < S(n)$ ancak ve ancak $m < n$ ya da $m = n$ ise. $m < S(n)$ ise $k \ne 0$ olmak üzere $S(n) = m + k$ olur. @ex:zrel-zero-or-successor gereğince bir $j$ için $k = S(j)$ olur, dolayısıyla $S(n) = m + S(j) = S(m + j)$ ve $s$ bire bir olduğundan $n = m + j$ olur. Yani $m \le n$. Tersine, $m \le n$ ise $n = m + j$ ve $S(n) = m + S(j)$ olur, dolayısıyla $m \le S(n)$. Ayrıca $m \ne S(n)$ olur, çünkü $m = m + S(j)$ olsaydı sadeleştirmeyle $S(j) = 0$ çıkardı.
+Önce şunu gösterelim: $m < S(n)$ ancak ve ancak $m < n$ ya da $m = n$ ise. $m < S(n)$ ise $k \ne 0$ olmak üzere $S(n) = m + k$ olur. @ex:zrel-zero-or-successor gereğince bir $j$ için $k = S(j)$ olur, dolayısıyla $S(n) = m + S(j) = S(m + j)$ ve $s$ birebir olduğundan $n = m + j$ olur. Yani $m \le n$. Tersine, $m \le n$ ise $n = m + j$ ve $S(n) = m + S(j)$ olur, dolayısıyla $m \le S(n)$. Ayrıca $m \ne S(n)$ olur, çünkü $m = m + S(j)$ olsaydı sadeleştirmeyle $S(j) = 0$ çıkardı.
 
 Şimdi madde 1'i $n$ üzerinde tümevarımla ispatlayalım. $A$, şu koşulu sağlayan $n \in \omega$ elemanlarının kümesi olsun: her $m \in \omega$ için, $m < n$ ancak ve ancak $m \in n$ ise. O zaman $0 \in A$ olur: hiçbir $m$ için $m < 0$ değildir ve hiçbir $m$, $0 = \emptyset$ kümesinde değildir. $n \in A$ ve $m \in \omega$ olsun. O zaman
 $$ m < S(n) \iff m < n \text{ veya } m = n \iff m \in n \text{ veya } m = n \iff m \in S(n) . $$

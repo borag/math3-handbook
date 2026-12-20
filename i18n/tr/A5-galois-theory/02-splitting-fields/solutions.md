@@ -69,13 +69,13 @@ $x^3 - 4x^2 + x + 6$ için $e_1 = 4$ ve $e_2 = 1$ olduğundan köklerin kareleri
 :::
 
 ::: solution exr:splf-aut-quadratic
-Bir $\mathbb{Q}$-otomorfizma $\sqrt d$'yi $x^2 - d$ polinomunun bir köküne, yani $\pm\sqrt d$'ye gönderir. $\mathbb{Q}(\sqrt d)$, $x^2 - d$ polinomunun parçalanma cismidir, derecesi 2'dir ve kökleri farklıdır; bu yüzden @thm:splf-aut-bound gereğince iki seçim de otomorfizma verir. Bunlar birim dönüşüm ve $a + b\sqrt d \mapsto a - b\sqrt d$ dönüşümüdür. Aynı biçimde $\mathbb{F}_4$, $\mathbb{F}_2$ üzerinde $x^2 + x + 1$ polinomunun parçalanma cismidir ve $\alpha, \alpha + 1$ farklı kökleri vardır, bu yüzden $\operatorname{Aut}(\mathbb{F}_4/\mathbb{F}_2)$ iki elemanlıdır. $\beta \mapsto \beta^2$ dönüşümü çarpımlara uyar, $2 = 0$ olduğundan toplamlara da uyar. Sonlu bir küme üzerinde bire bir olduğundan bire bir örtendir. $\alpha$'yı $\alpha^2 = \alpha + 1$'e gönderir, yani birim dönüşümden farklı olan elemandır.
+Bir $\mathbb{Q}$-otomorfizma $\sqrt d$'yi $x^2 - d$ polinomunun bir köküne, yani $\pm\sqrt d$'ye gönderir. $\mathbb{Q}(\sqrt d)$, $x^2 - d$ polinomunun parçalanma cismidir, derecesi 2'dir ve kökleri farklıdır; bu yüzden @thm:splf-aut-bound gereğince iki seçim de otomorfizma verir. Bunlar birim dönüşüm ve $a + b\sqrt d \mapsto a - b\sqrt d$ dönüşümüdür. Aynı biçimde $\mathbb{F}_4$, $\mathbb{F}_2$ üzerinde $x^2 + x + 1$ polinomunun parçalanma cismidir ve $\alpha, \alpha + 1$ farklı kökleri vardır, bu yüzden $\operatorname{Aut}(\mathbb{F}_4/\mathbb{F}_2)$ iki elemanlıdır. $\beta \mapsto \beta^2$ dönüşümü çarpımlara uyar, $2 = 0$ olduğundan toplamlara da uyar. Sonlu bir küme üzerinde birebir olduğundan birebir örtendir. $\alpha$'yı $\alpha^2 = \alpha + 1$'e gönderir, yani birim dönüşümden farklı olan elemandır.
 :::
 
 ::: solution exr:splf-x4-minus-2
 1. $x^4 - 2$, 2'de Eisenstein ölçütüyle indirgenemezdir, bu yüzden $[\mathbb{Q}(\delta) : \mathbb{Q}] = 4$. $\mathbb{Q}(\delta)$ cismi $\mathbb{R}$ içindedir, $i$ ise değildir; bu yüzden $x^2 + 1$, $i$'nin $\mathbb{Q}(\delta)$ üzerindeki minimal polinomudur. Kule yasası gereğince derece $4 \cdot 2 = 8$'dir.
 2. $x^4 - 2$ polinomunun kökleri farklıdır, bu yüzden @thm:splf-aut-bound gereğince $\lvert\operatorname{Aut}(L/\mathbb{Q})\rvert = 8$. Her $\sigma$, $\delta$'yı $x^4 - 2$ polinomunun bir köküne, $i$'yi $x^2 + 1$ polinomunun bir köküne gönderir ve bu değerler $\sigma$'yı belirler (@prop:splf-roots-permuted). $4 \cdot 2 = 8$ ikili vardır, bu yüzden her ikili ortaya çıkar.
-3. Karenin iki köşesi, oranları $\pm i$ ise komşudur. $\gamma'/\gamma = \pm i$ ise $\sigma(\gamma')/\sigma(\gamma) = \sigma(\pm i) = \pm i$ olur. Yani $\sigma$ komşu köşeleri komşu bırakır ve karenin bir simetrisi gibi etki eder. Bu, mertebesi 8 olan $D_4$ grubuna bire bir bir homomorfizma verir, dolayısıyla izomorfizmadır. Dönme $\delta \mapsto i\delta$, $i \mapsto i$ dönüşümüdür ve karmaşık eşlenik alma bir yansımadır.
+3. Karenin iki köşesi, oranları $\pm i$ ise komşudur. $\gamma'/\gamma = \pm i$ ise $\sigma(\gamma')/\sigma(\gamma) = \sigma(\pm i) = \pm i$ olur. Yani $\sigma$ komşu köşeleri komşu bırakır ve karenin bir simetrisi gibi etki eder. Bu, mertebesi 8 olan $D_4$ grubuna birebir bir homomorfizma verir, dolayısıyla izomorfizmadır. Dönme $\delta \mapsto i\delta$, $i \mapsto i$ dönüşümüdür ve karmaşık eşlenik alma bir yansımadır.
 :::
 
 ::: solution exr:splf-x6-minus-1
@@ -90,7 +90,7 @@ $\delta = \sqrt[4]{2}$ olsun. Bir $\mathbb{Q}$-otomorfizma $\delta$'yı $x^4 - 2
 
 ::: solution exr:splf-f2-cubic
 1. $x^3 + x + 1$, 0'da ve 1'de 1 değerini alır, yani $\mathbb{F}_2$ içinde kökü yoktur. Kökü olmayan bir kübik indirgenemezdir, bu yüzden $[L : \mathbb{F}_2] = 3$ ve $L$'nin $2^3 = 8$ elemanı vardır. @ex:splf-kronecker-f2 gereğince $\beta$, $\beta^2$ ve $\beta^4 = \beta^2 + \beta$ kökleri farklıdır ve $L$ içindedir. Yani $L$ parçalanma cismidir.
-2. $\phi$ çarpımlara uyar, karakteristik 2'de $(a + b)^2 = a^2 + b^2$ olduğundan toplamlara da uyar. Bire birdir, dolayısıyla bire bir örtendir ve 0 ile 1'i sabit bırakır. $L^\times$ grubunun mertebesi 7'dir, bu yüzden $\gamma \neq 0$ için $\gamma^7 = 1$ ve her $\gamma$ için $\phi^3(\gamma) = \gamma^8 = \gamma$. $\phi(\beta) = \beta^2 \neq \beta$ olduğundan $\phi$'nin mertebesi 3'tür. @thm:splf-aut-bound gereğince grubun mertebesi en çok 3'tür, bu yüzden grup $\{1, \phi, \phi^2\}$ olur.
+2. $\phi$ çarpımlara uyar, karakteristik 2'de $(a + b)^2 = a^2 + b^2$ olduğundan toplamlara da uyar. Birebirdir, dolayısıyla birebir örtendir ve 0 ile 1'i sabit bırakır. $L^\times$ grubunun mertebesi 7'dir, bu yüzden $\gamma \neq 0$ için $\gamma^7 = 1$ ve her $\gamma$ için $\phi^3(\gamma) = \gamma^8 = \gamma$. $\phi(\beta) = \beta^2 \neq \beta$ olduğundan $\phi$'nin mertebesi 3'tür. @thm:splf-aut-bound gereğince grubun mertebesi en çok 3'tür, bu yüzden grup $\{1, \phi, \phi^2\}$ olur.
 :::
 
 ::: solution exr:splf-newton-cubes

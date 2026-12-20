@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:mlib-namespaces
 1. Bu, `F4.double` demektir. Ad alanının dışında `F4.double` yazarsınız ya da `open F4` sonrasında `double` yazarsınız.
-2. `Function.Injective.comp hf hg`, çünkü `hf`'nin tipinin başı `Function.Injective`'dir. Teorem, `f` ve `g` bire bir ise `f ∘ g` fonksiyonunun da bire bir olduğunu söyler.
+2. `Function.Injective.comp hf hg`, çünkü `hf`'nin tipinin başı `Function.Injective`'dir. Teorem, `f` ve `g` birebir ise `f ∘ g` fonksiyonunun da birebir olduğunu söyler.
 3. `h`'nin tipi `LT.lt a b` olduğundan Lean `LT.lt.trans` adını arar ve bu ad `lt_trans` için bir takma addır. Yazarın yalnızca `h`'nin bir kesin eşitsizlik olduğunu bilmesi yeterlidir.
 :::
 

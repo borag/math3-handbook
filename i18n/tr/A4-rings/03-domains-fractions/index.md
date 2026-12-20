@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tam sayılarda $6 = 2 \cdot 3$ olur ve $6$'yı, $\pm 1$ olmayan iki tam sayının çarpımı olarak yazmanın sıra ve işaret farkları dışında tek bir yolu vardır. Şimdi tam sayılara $-5$'in bir karekökünü ekleyin. $a$ ve $b$ tam sayıları için $a + b\sqrt{-5}$ biçimindeki sayıların oluşturduğu $\mathbb{Z}[\sqrt{-5}]$ halkasında ikinci bir çarpım vardır:
+Tam sayılarda $6 = 2 \cdot 3$ olur ve $6$'yı, $\pm 1$ olmayan iki tam sayının çarpımı olarak yazmanın sıra ve işaret farkıyla tek bir yolu vardır. Şimdi tam sayılara $-5$'in bir karekökünü ekleyin. $a$ ve $b$ tam sayıları için $a + b\sqrt{-5}$ biçimindeki sayıların oluşturduğu $\mathbb{Z}[\sqrt{-5}]$ halkasında ikinci bir çarpım vardır:
 $$ 6 = 2 \cdot 3 = (1 + \sqrt{-5})(1 - \sqrt{-5}) . $$
 $a + b\sqrt{-5}$ sayısını, @fig:idom-opening içindeki gibi düzlemin $(a, b\sqrt 5)$ noktası olarak çizin. $0$'a olan uzaklığın karesi $a^2 + 5b^2$ olur ve bu değer çarpımsaldır: dört çarpan, yarıçapının karesi $4$, $9$, $6$ ve $6$ olan çemberler üzerindedir ve $4 \cdot 9 = 6 \cdot 6 = 36$ olur. Yarıçapının karesi $2$ ya da $3$ olan çemberlerin üzerinde hiçbir nokta yoktur. Bu yüzden dört çarpanın hiçbiri daha fazla çarpanlara ayrılmaz ve $6$'nın iki farklı çarpanlara ayrılışı vardır.
 
@@ -28,7 +28,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir halkanın karakteristiğini bulmak ve bir tamlık bölgesinin karakteristiğinin $0$ ya da bir asal olduğunu ispatlamak;
 - $p$ karakteristiğinde $(a + b)^p = a^p + b^p$ kuralını kullanmak ve sonlu bir cismin Frobenius dönüşümünü kullanmak;
 - bir tamlık bölgesinin kesirler cismini kurmak ve $\mathbb{Q}(i)$ ile $F(x)$ içinde hesap yapmak;
-- bir tamlık bölgesinden bir cisme giden bire bir bir homomorfizmayı evrensel özellikle genişletmek;
+- bir tamlık bölgesinden bir cisme giden birebir bir homomorfizmayı evrensel özellikle genişletmek;
 - çarpımsal bir $S$ kümesi için $S^{-1}R$ kesirler halkasını kurmak ve $\mathbb{Z}_{(p)}$ halkasının tersinir elemanlarını ve ideallerini bulmak.
 
 ## Ön koşullar

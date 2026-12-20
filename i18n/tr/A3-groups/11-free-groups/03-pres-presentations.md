@@ -56,7 +56,7 @@ $P = \langle S \mid R \rangle$ olsun, $G$ bir grup olsun ve $f : S \to G$ bir fo
 $\varphi$ dönüşümünün çekirdeği $R$ kümesini içeren bir normal alt gruptur, bu yüzden @prop:pres-normal-closure gereğince $\langle\langle R \rangle\rangle$ grubunu içerir. @prop:hom-universal gereğince $\varphi$, tek bir $\bar\varphi : P \to G$ homomorfizması üzerinden çarpanlara ayrılır. $\bar\varphi$ dönüşümünün görüntüsü, $\varphi$ dönüşümünün görüntüsüdür, yani $f(S)$ ile üretilen alt gruptur.
 :::
 
-Bir $G$ grubunun $\langle S \mid R \rangle$ sunumuna sahip olduğunu göstermek için genellikle iki şey yaparsınız. Önce $G$ grubunun üreteçlerinin bağıntı sözcüklerini sağladığını kontrol edersiniz. Böylece von Dyck, $P \to G$ örten dönüşümünü verir ve $|P| \geq |G|$ olur. Sonra bağıntı sözcüklerini kullanarak $P$ grubunun her elemanının $|G|$ biçimden birine sahip olduğunu gösterirsiniz. Böylece $|P| \leq |G|$ olur. Sonlu $G$ için örten dönüşüm bu durumda bire bir örtendir.
+Bir $G$ grubunun $\langle S \mid R \rangle$ sunumuna sahip olduğunu göstermek için genellikle iki şey yaparsınız. Önce $G$ grubunun üreteçlerinin bağıntı sözcüklerini sağladığını kontrol edersiniz. Böylece von Dyck, $P \to G$ örten dönüşümünü verir ve $|P| \geq |G|$ olur. Sonra bağıntı sözcüklerini kullanarak $P$ grubunun her elemanının $|G|$ biçimden birine sahip olduğunu gösterirsiniz. Böylece $|P| \leq |G|$ olur. Sonlu $G$ için örten dönüşüm bu durumda birebir örtendir.
 
 ::: proposition prop:pres-dihedral (Dihedral grubun bir sunumu)
 $n \geq 3$ için
@@ -84,7 +84,7 @@ $\mathbb{Z}^2 \cong \langle a, b \mid a b a^{-1} b^{-1} \rangle$.
 :::
 
 ::: proof
-$P$ sunumla verilen grup olsun. $(1, 0)$ ve $(0, 1)$ değişmeli olduğundan von Dyck, $a \mapsto (1, 0)$ ve $b \mapsto (0, 1)$ olan örten bir $\bar\varphi : P \to \mathbb{Z}^2$ homomorfizması verir. $P$ içinde üreteçler değişmelidir, bu yüzden her eleman $i, j \in \mathbb{Z}$ için $a^i b^j$ biçiminde yazılabilir. O zaman $\bar\varphi(a^i b^j) = (i, j)$ olur ve $\bar\varphi$ bire birdir.
+$P$ sunumla verilen grup olsun. $(1, 0)$ ve $(0, 1)$ değişmeli olduğundan von Dyck, $a \mapsto (1, 0)$ ve $b \mapsto (0, 1)$ olan örten bir $\bar\varphi : P \to \mathbb{Z}^2$ homomorfizması verir. $P$ içinde üreteçler değişmelidir, bu yüzden her eleman $i, j \in \mathbb{Z}$ için $a^i b^j$ biçiminde yazılabilir. O zaman $\bar\varphi(a^i b^j) = (i, j)$ olur ve $\bar\varphi$ birebirdir.
 :::
 
 Bağıntı sözcükleri eklemek bölümler verir. $\langle a, b \mid a^3, b^3, a b a^{-1} b^{-1} \rangle$ grubu, $(3, 0)$ ve $(0, 3)$ elemanları aşikâr yapılmış $\mathbb{Z}^2$ grubudur, yani $\mathbb{Z}/3 \times \mathbb{Z}/3$ grubudur. Cayley çizgesi katlanmış ızgaradır: $(i, j)$ köşesi $(i \bmod 3, j \bmod 3)$ olur, @fig:pres-cayley-quotient içindeki gibi. $a^3$ okuyan bir yürüyüş katlanmayı bir kez dolanır.

@@ -13,7 +13,7 @@ Bu seri, $0 < \rho < r$ olan her $C(a, \rho)$ çemberi üzerinde düzgün yakın
 ## Tanım
 
 ::: definition def:res-residue (Rezidü)
-$f$, $0 < |z - a| < r$ üzerinde holomorf olsun. Yani $a$, $f$'nin ayrık bir tekil noktasıdır ya da $f$'nin holomorf olduğu bir noktadır. @eq:res-laurent serisinin $c_{-1}$ katsayısına $f$'nin $a$ noktasındaki **rezidü**sü (residue) denir. Bunu $\operatorname{Res}(f, a)$ ile gösteririz. $0 < \rho < r$ olan her $\rho$ için
+$f$, $0 < |z - a| < r$ üzerinde holomorf olsun. Yani $a$, $f$'nin yalıtılmış bir tekil noktasıdır ya da $f$'nin holomorf olduğu bir noktadır. @eq:res-laurent serisinin $c_{-1}$ katsayısına $f$'nin $a$ noktasındaki **rezidü**sü (residue) denir. Bunu $\operatorname{Res}(f, a)$ ile gösteririz. $0 < \rho < r$ olan her $\rho$ için
 $$ \operatorname{Res}(f, a) = \frac{1}{2\pi i} \oint_{C(a, \rho)} f(z) \, dz . $$ {#eq:res-residue-integral}
 :::
 

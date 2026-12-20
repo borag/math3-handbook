@@ -18,7 +18,7 @@ $$ y = \rho \sin\theta , \qquad p y' = \rho \cos\theta . $$ {#eq:strm-polar}
 $\theta$ fonksiyonuna $y$'nin Prüfer açısı denir.
 :::
 
-Yarıçap $\rho = \sqrt{y^2 + (p y')^2}$'dir. Açı bir noktada $2\pi$'nin katı kadar belirsizdir, sonra N2'deki kapalı bir eğrinin açısında olduğu gibi süreklilikle bütün $[a, b]$ üzerinde belirlenir. $\tan\theta = y / (p y')$ ifadesinin ya da $\theta = \operatorname{atan2}(y, p y')$ ifadesinin türevini almak şunu verir:
+Yarıçap $\rho = \sqrt{y^2 + (p y')^2}$'dir. Açı bir noktada $2\pi$'nin bir katı farkıyla belirlidir, sonra N2'deki kapalı bir eğrinin açısında olduğu gibi süreklilikle bütün $[a, b]$ üzerinde belirlenir. $\tan\theta = y / (p y')$ ifadesinin ya da $\theta = \operatorname{atan2}(y, p y')$ ifadesinin türevini almak şunu verir:
 $$ \theta' = \frac{(p y') \, y' - y \, (p y')'}{\rho^2} = \frac{(p y')^2 / p + Q y^2}{\rho^2} . $$
 @eq:strm-polar ile bu şu hâli alır:
 $$ \theta' = \frac{\cos^2\theta}{p} + Q \sin^2\theta , \qquad \rho' = \Big( \frac{1}{p} - Q \Big) \rho \sin\theta \cos\theta . $$ {#eq:strm-pruefer}
@@ -54,7 +54,7 @@ $$ \lim_{\lambda \to -\infty} \theta(b, \lambda) = 0 , \qquad \lim_{\lambda \to 
 ::: proof
 $\lambda$, @eq:strm-pruefer denkleminin sağ tarafına sürekli girdiği için süreklilik @prop:dep-parameters önermesinden gelir. $\lambda_1 < \lambda_2$ için @eq:strm-pruefer denkleminin sağ tarafları $f_1$ ve $f_2$, $(\lambda_2 - \lambda_1) w \sin^2\theta \ge 0$ kadar farklıdır, bu yüzden $\theta_i = \theta(\cdot, \lambda_i)$ olmak üzere @lem:strm-angle-comparison lemması gereğince $\theta_1 \le \theta_2$ olur. Kesinlik için $d = \theta_2 - \theta_1 \ge 0$ olsun ve $K$, $f_2$'nin $\theta$'ya göre türevinin sınırı olsun. O zaman şu eşitsizlik geçerlidir:
 $$ d' = \big( f_2(t, \theta_2) - f_2(t, \theta_1) \big) + (\lambda_2 - \lambda_1) w \sin^2 \theta_1 \ge -K d + (\lambda_2 - \lambda_1) w \sin^2\theta_1 , $$
-Buradan $(e^{K t} d)' \ge (\lambda_2 - \lambda_1) e^{K t} w \sin^2\theta_1$ çıkar. Sağ taraf süreklidir, negatif değildir ve yalnızca $\theta_1$'in $\pi$'nin bir katı olduğu yerde $0$'dır; yukarıdaki ikinci olguya göre bu yalnızca izole noktalarda olur. $a$'dan başlayarak integral alınınca $e^{K b} d(b) > 0$ bulunur.
+Buradan $(e^{K t} d)' \ge (\lambda_2 - \lambda_1) e^{K t} w \sin^2\theta_1$ çıkar. Sağ taraf süreklidir, negatif değildir ve yalnızca $\theta_1$'in $\pi$'nin bir katı olduğu yerde $0$'dır; yukarıdaki ikinci olguya göre bu yalnızca yalıtılmış noktalarda olur. $a$'dan başlayarak integral alınınca $e^{K b} d(b) > 0$ bulunur.
 
 $\lambda \to \infty$ için sabit katsayılı bir denklemle karşılaştırırız. $P = \max p$, $m_w = \min w$ olsun ve $\lambda$ o kadar büyük olsun ki $M = \lambda m_w - \max q > 0$ olsun. O zaman $f(t, \theta) \ge \cos^2\theta / P + M \sin^2\theta = g(\theta)$ ve lemmaya göre $\theta(t, \lambda) \ge \psi(t)$, burada $\psi' = g(\psi)$ ve $\psi(a) = \alpha$. Bu denklem değişkenlerine ayrılır ve şu eşitlik geçerlidir:
 $$ \int_0^\pi \frac{d\psi}{\cos^2\psi / P + M \sin^2\psi} = \pi \sqrt{\frac{P}{M}} , $$

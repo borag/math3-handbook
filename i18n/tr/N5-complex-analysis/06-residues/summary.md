@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- $f$ fonksiyonunun $a$ ayrık tekil noktasındaki rezidüsü, Laurent serisinin $c_{-1}$ katsayısıdır ve $\oint_{C(a, r)} f \, dz = 2\pi i \operatorname{Res}(f, a)$ olur (@def:res-residue).
+- $f$ fonksiyonunun $a$ yalıtılmış tekil noktasındaki rezidüsü, Laurent serisinin $c_{-1}$ katsayısıdır ve $\oint_{C(a, r)} f \, dz = 2\pi i \operatorname{Res}(f, a)$ olur (@def:res-residue).
 - Basit bir kutupta rezidü $\lim (z - a) f(z)$ değeridir. $f = \frac{g}{h}$ olup $h$ fonksiyonunun basit bir sıfırı varsa rezidü $\frac{g(a)}{h'(a)}$ olur (@prop:res-simple-pole). Mertebesi $m$ olan bir kutupta rezidü, $(z - a)^m f$ fonksiyonunun $m - 1$ türevinden (@prop:res-higher-pole) ya da kısa bir seriden bulunur.
 - Rezidü teoremi (@thm:res-residue-theorem): $\oint_\Gamma f \, dz = 2\pi i \sum n(\Gamma, a) \operatorname{Res}(f, a)$. $\infty$ noktasındaki rezidü (@def:res-residue-infinity) ile birlikte, bir rasyonel fonksiyonun rezidüleri toplamı $0$ eder (@thm:res-sphere-sum).
 - Bir periyot üzerinde $R(\cos \theta, \sin \theta)$ integralleri, birim çember üzerindeki integrallere dönüşür (@prop:res-trigonometric).

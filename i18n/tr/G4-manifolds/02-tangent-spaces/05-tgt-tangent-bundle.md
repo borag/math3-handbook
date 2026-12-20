@@ -18,7 +18,7 @@ burada $\pi^{-1}(p)$ lifi, $T_pM$ teğet uzayıdır.
 
 $p$ açıkça belli olduğunda çoğu zaman $(p, v)$ yerine $v$ yazarız. Bir harita, $TM$'nin onun üzerindeki parçasında koordinatlar verir. $(U, \varphi) = (x^i)$, $M$'nin pürüzsüz bir haritası olsun. $p \in U$ olan her $v \in T_pM$ için @eq:tgt-components içindeki $v^i = v(x^i)$ bileşenleri vardır. Şunu tanımlayın:
 $$ \tilde{\varphi} \colon \pi^{-1}(U) \to \varphi(U) \times \mathbb{R}^n , \qquad \tilde{\varphi}\Big( p, \sum_{i=1}^n v^i \frac{\partial}{\partial x^i}\Big|_p \Big) = \big( x^1(p), \dots, x^n(p), v^1, \dots, v^n \big) . $$ {#eq:tgt-natural-chart}
-Bu, $(U, \varphi)$ haritası için $TM$'nin doğal haritasıdır. Koordinat teğet vektörleri her $T_pM$'nin tabanı olduğundan bu harita bire bir örtendir.
+Bu, $(U, \varphi)$ haritası için $TM$'nin doğal haritasıdır. Koordinat teğet vektörleri her $T_pM$'nin tabanı olduğundan bu harita birebir örtendir.
 
 ::: theorem thm:tgt-tangent-bundle (Teğet demet bir manifolddur)
 $M$ pürüzsüz bir $n$-manifold olsun. O zaman $TM$ üzerinde, @eq:tgt-natural-chart doğal haritalarının pürüzsüz harita olduğu tek bir topoloji ve pürüzsüz yapı vardır. Bunlarla $TM$, $2n$ boyutlu pürüzsüz bir manifolddur ve $\pi \colon TM \to M$ pürüzsüzdür.
@@ -27,7 +27,7 @@ $M$ pürüzsüz bir $n$-manifold olsun. O zaman $TM$ üzerinde, @eq:tgt-natural-
 ::: proof
 $M$'nin bütün pürüzsüz haritalarının doğal haritaları için @thm:smf-chart-lemma harita lemmasının koşullarını kontrol ederiz.
 
-1. Her $\tilde{\varphi}$ bire birdir ve görüntüsü, $\mathbb{R}^{2n}$ içinde açık olan $\varphi(U) \times \mathbb{R}^n$ kümesidir.
+1. Her $\tilde{\varphi}$ birebirdir ve görüntüsü, $\mathbb{R}^{2n}$ içinde açık olan $\varphi(U) \times \mathbb{R}^n$ kümesidir.
 2. İki harita için $\tilde{\varphi}\big( \pi^{-1}(U) \cap \pi^{-1}(V) \big) = \varphi(U \cap V) \times \mathbb{R}^n$ olur ve bu küme açıktır.
 3. $\tau = \psi \circ \varphi^{-1}$, $(x^i)$ ve $(\tilde{x}^j)$ haritalarının geçiş dönüşümü olsun. @eq:tgt-change-components gereğince bileşenler $\tau$'nun Jacobi matrisiyle değişir, dolayısıyla şu eşitlik vardır:
 $$ \tilde{\psi} \circ \tilde{\varphi}^{-1}(\mathbf{x}, \mathbf{v}) = \big( \tau(\mathbf{x}), \, D\tau(\mathbf{x}) \mathbf{v} \big) . $$ {#eq:tgt-bundle-transition}

@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:cheb-bertrand
 1. 11, 101 ve 1009.
 2. 1259, 2503 ve 5003. Her biri asaldır ve $1259 < 1262$, $2503 < 2518$ ve $5003 < 5006$.
-3. Teoremi $n = 10^{d - 1}$ ile uygulayın. Asal $(10^{d - 1}, 2 \cdot 10^{d - 1}]$ aralığında yer alır ve bu sayıların $d$ rakamı vardır.
+3. Teoremi $n = 10^{d - 1}$ ile uygulayın. Asal $(10^{d - 1}, 2 \cdot 10^{d - 1}]$ aralığında yer alır ve bu sayıların $d$ basamağı vardır.
 :::
 
 ::: answer chk:cheb-reciprocals
@@ -65,11 +65,11 @@ $x = 10^3$, $10^6$ ve $10^9$ için $x/\log x$ değerleri $145$, $72\,382$ ve $48
 :::
 
 ::: solution exr:cheb-legendre-digits
-@thm:cheb-legendre-formula teoreminde $p = 2$ yazın. $n \geq 1$ için $s_2(n) \geq 1$ olduğundan $v_2(n!) \leq n - 1 < n$. $v_2(n!) = n - 1$ eşitliği $s_2(n) = 1$ demektir, yani $n$'nin ikili gösteriminde tek bir 1 rakamı vardır ve $n$, 2'nin bir kuvvetidir.
+@thm:cheb-legendre-formula teoreminde $p = 2$ yazın. $n \geq 1$ için $s_2(n) \geq 1$ olduğundan $v_2(n!) \leq n - 1 < n$. $v_2(n!) = n - 1$ eşitliği $s_2(n) = 1$ demektir, yani $n$'nin ikili gösteriminde yalnızca bir basamak 1'dir ve $n$, 2'nin bir kuvvetidir.
 :::
 
 ::: solution exr:cheb-kummer-rows
-@prop:cheb-kummer gereğince, $k + (n - k)$ toplamında 2 tabanında elde yoksa $\binom{n}{k}$ tektir. Bu, ancak ve ancak $k$'nin ikili gösterimindeki 1 rakamları $n$'nin 1 rakamlarının arasında ise gerçekleşir ve o zaman $n - k$ öbürlerini taşır. Yani tek elemanlar, $n$'nin $s_2(n)$ tane 1 rakamının alt kümelerine karşılık gelir ve bunlar $2^{s_2(n)}$ tanedir. Bütün elemanlar ancak ve ancak $2^{s_2(n)} = n + 1$, yani $n = 2^m - 1$ ise tektir. $30 = 11110_2$ satırında 16 tek eleman, $31 = 11111_2$ satırında 32 tek eleman vardır.
+@prop:cheb-kummer gereğince, $k + (n - k)$ toplamında 2 tabanında elde yoksa $\binom{n}{k}$ tektir. Bu, ancak ve ancak $k$'nin ikili gösteriminde 1 olan basamaklar $n$'nin 1 olan basamakları arasında ise gerçekleşir ve o zaman $n - k$ öbürlerini taşır. Yani tek elemanlar, $n$'nin 1 olan $s_2(n)$ basamağının alt kümelerine karşılık gelir ve bunlar $2^{s_2(n)}$ tanedir. Bütün elemanlar ancak ve ancak $2^{s_2(n)} = n + 1$, yani $n = 2^m - 1$ ise tektir. $30 = 11110_2$ satırında 16 tek eleman, $31 = 11111_2$ satırında 32 tek eleman vardır.
 :::
 
 ::: solution exr:cheb-central-lower

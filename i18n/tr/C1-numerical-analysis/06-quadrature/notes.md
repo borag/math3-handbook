@@ -18,4 +18,4 @@ Bölüm 9, simetrik üç köşegenli matrislerin özdeğerlerini hesaplar. Bu, @
 
 ## Başka kitaplar
 
-Davis ve Rabinowitz [@davis1984], kuadratür üzerine standart başvuru kitabıdır. Hata kuramını, birçok kuralı ve tabloları içerir. Süli ve Mayers [@suli2003], Newton-Cotes, Gauss ve bileşik kuralları ve Euler-Maclaurin formülünü bu bölümün düzeyinde, tam ispatlarla ele alır. Trefethen [@trefethen2019], Gauss ve Clenshaw-Curtis kuadratürlerini programlarla birlikte kısa bir bölümde karşılaştırır. Higham [@higham2002], sonlu farkların ve kuadratür kurallarındaki toplamların yuvarlama hatalarını tartışır.
+Davis ve Rabinowitz [@davis1984], kuadratür üzerine standart başvuru kitabıdır. Hata teorisini, birçok kuralı ve tabloları içerir. Süli ve Mayers [@suli2003], Newton-Cotes, Gauss ve bileşik kuralları ve Euler-Maclaurin formülünü bu bölümün düzeyinde, tam ispatlarla ele alır. Trefethen [@trefethen2019], Gauss ve Clenshaw-Curtis kuadratürlerini programlarla birlikte kısa bir bölümde karşılaştırır. Higham [@higham2002], sonlu farkların ve kuadratür kurallarındaki toplamların yuvarlama hatalarını tartışır.

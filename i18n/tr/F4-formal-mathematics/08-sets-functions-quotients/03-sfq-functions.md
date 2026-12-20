@@ -1,12 +1,12 @@
 ---
-title: Bire bir ve örten fonksiyonlar, paketli eşlemeler
+title: Birebir ve örten fonksiyonlar, paketli eşlemeler
 source: content/F4-formal-mathematics/08-sets-functions-quotients/03-sfq-functions.md
 source_hash: "2b4f2a48"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lean'de bir fonksiyon, Bölüm 1'deki gibi `α → β` tipinin bir terimidir. Bu kısım F1, Kısım 5.4 içindeki özellikleri Lean'de ifade eder, sonra F1, Kısım 10.9 içinde eşlemeleri veri olarak vermek için kullanılan `Equiv` yapısıyla tanışır. Yeni olan, bire bir örten bir fonksiyondan bir `Equiv` yapısına geçiştir: bu geçiş seçim aksiyomunu gerektirir.
+Lean'de bir fonksiyon, Bölüm 1'deki gibi `α → β` tipinin bir terimidir. Bu kısım F1, Kısım 5.4 içindeki özellikleri Lean'de ifade eder, sonra F1, Kısım 10.9 içinde eşlemeleri veri olarak vermek için kullanılan `Equiv` yapısıyla tanışır. Yeni olan, birebir örten bir fonksiyondan bir `Equiv` yapısına geçiştir: bu geçiş seçim aksiyomunu gerektirir.
 
 ## Üç özellik
 
@@ -29,7 +29,7 @@ fun {α} {β} f => Function.Injective f ∧ Function.Surjective f
 
 Bunlar F1 içindeki @def:injective, @def:surjective ve @def:bijective tanımlarıdır. `⦃a₁ a₂⦄` parantezleri iki argümanı katı örtük yapar: Lean bunları yalnızca `f a₁ = f a₂` eşitliğinin ispatı ardından geldiğinde doldurur. Yani `hf : Function.Injective f` ve `h : f x = f y` için `hf h` terimi `x = y` önermesini ispatlar.
 
-İşte F1'deki @prop:comp-injective önermesi (bire bir fonksiyonların bileşkesi bire birdir):
+İşte F1'deki @prop:comp-injective önermesi (birebir fonksiyonların bileşkesi birebirdir):
 
 ```lean
 example (α β γ : Type) (f : β → γ) (g : α → β)
@@ -41,7 +41,7 @@ example (α β γ : Type) (f : β → γ) (g : α → β)
 
 `h : (f ∘ g) a₁ = (f ∘ g) a₂` hipotezi tanım gereği `f (g a₁) = f (g a₂)` demektir. Sonra `hf h : g a₁ = g a₂` olur ve `hg` buna uygulanınca `a₁ = a₂` elde edilir. Mathlib bu lemmaya `Function.Injective.comp` der.
 
-Somut bir dönüşümün bire bir olduğunu ispatlamak için eşitliği varsayın ve çözün. Örten olduğunu ispatlamak için, F1'in @ex:fun-surjective-linear örneğinde yaptığı gibi girdiyi adlandırın:
+Somut bir dönüşümün birebir olduğunu ispatlamak için eşitliği varsayın ve çözün. Örten olduğunu ispatlamak için, F1'in @ex:fun-surjective-linear örneğinde yaptığı gibi girdiyi adlandırın:
 
 ```lean
 example : Function.Injective (fun x : ℤ => x + 1) := by
@@ -129,16 +129,16 @@ Bir `Equiv` zorlama ile fonksiyona dönüşür, bu yüzden `F4.shift 5` ifadesi 
 
 Bir `Equiv` veridir, önerme değildir. `α ≃ β` tipinin iki terimi farklı olabilir: `ℤ ≃ ℤ` tipinde birim fonksiyon, kaydırma ve işaret değiştirme ($x \mapsto -x$) vardır ve hepsi farklı paketli eşlemelerdir. `Equiv.ext` lemması, iki paketli eşlemenin `toFun` dönüşümleri her noktada eşitse kendilerinin de eşit olduğunu söyler.
 
-## Bire bir örten dönüşümden paketli eşlemeye
+## Birebir örten dönüşümden paketli eşlemeye
 
-F1, @thm:bijective-iff-inverse teoremini ispatladı: bir fonksiyon ancak ve ancak tersi varsa bire bir örtendir. Lean'de tersten bire bir örten dönüşüme giden yön, verilen dönüşümler hakkında bir ispattır. Öbür yön ise ters dönüşümü kurmak zorundadır.
+F1, @thm:bijective-iff-inverse teoremini ispatladı: bir fonksiyon ancak ve ancak tersi varsa birebir örtendir. Lean'de tersten birebir örten dönüşüme giden yön, verilen dönüşümler hakkında bir ispattır. Öbür yön ise ters dönüşümü kurmak zorundadır.
 
-::: theorem thm:sfq-bijective-equiv (Bire bir örten dönüşüm paketli eşleme verir)
-`f : α → β` bire bir örten olsun. O zaman her `a` için `e a = f a` olan bir `e : α ≃ β` vardır.
+::: theorem thm:sfq-bijective-equiv (Birebir örten dönüşüm paketli eşleme verir)
+`f : α → β` birebir örten olsun. O zaman her `a` için `e a = f a` olan bir `e : α ≃ β` vardır.
 :::
 
 ::: proof
-Her `b` için örtenlik, `∃ a, f a = b` önermesinin bir ispatını verir. Seçim aksiyomu, `Classical.choose` olarak, bu ispattan bir girdi alır. `invFun b` bu girdi olsun. O zaman `Classical.choose_spec` gereği `f (invFun b) = b` olur ve bu `right_inv` alanıdır. `left_inv` için, `invFun (f a)` girdisinin görüntüsü `a`'nın görüntüsüyle aynıdır, bu yüzden bire birlik gereği o girdi `a`'dır. ∎
+Her `b` için örtenlik, `∃ a, f a = b` önermesinin bir ispatını verir. Seçim aksiyomu, `Classical.choose` olarak, bu ispattan bir girdi alır. `invFun b` bu girdi olsun. O zaman `Classical.choose_spec` gereği `f (invFun b) = b` olur ve bu `right_inv` alanıdır. `left_inv` için, `invFun (f a)` girdisinin görüntüsü `a`'nın görüntüsüyle aynıdır, bu yüzden birebirlik gereği o girdi `a`'dır. ∎
 :::
 
 Lean'de ispat tanımın kendisidir:
@@ -169,7 +169,7 @@ error(lean.dependsOnNoncomputable): failed to compile definition, consider marki
 
 `∃ a, f a = b` bir önermedir ve ispat ilgisizliği (Kısım 3.7) gereği bütün ispatları eşittir. Bu yüzden hiçbir program tanığı ondan okuyamaz ve `Classical.choose` için `#eval` komutunun çalıştırabileceği bir kod yoktur. Mathlib bu tanımı `Equiv.ofBijective` adıyla içerir. Tersi `F4.shift` örneğindeki gibi bir formülle yazılabiliyorsa `Equiv` yapısını elle yazın: o zaman hesaplanır ve `#eval` çalışır.
 
-Mathlib ayrıca bire bir bir dönüşümün görüntü kümesi üzerindeki tersini de içerir: `Function.invFun`, yine seçimle. Boş olmayan bir `α` ve bire bir bir `f` için `Function.leftInverse_invFun` lemması `Function.invFun f (f a) = a` der.
+Mathlib ayrıca birebir bir dönüşümün görüntü kümesi üzerindeki tersini de içerir: `Function.invFun`, yine seçimle. Boş olmayan bir `α` ve birebir bir `f` için `Function.leftInverse_invFun` lemması `Function.invFun f (f a) = a` der.
 
 `Fin 2 × Fin 3` ve `Fin 6` tiplerinin ikisinin de altı terimi vardır. Açık bir paketli eşleme `(a, b)` çiftini `3a + b` sayısı olarak yazar, `k` sayısını da 3'e bölmenin sonucu ve kalanından oluşan çift olarak yazar:
 
@@ -200,5 +200,5 @@ Her `by omega`, `a < 2` ve `b < 3` önermelerinden `3 * a + b < 6` gibi bir sın
 ::: check chk:sfq-functions
 1. `hf : Function.Injective f` ve `h : f 2 = f 5` için `hf h` neyi ispatlar?
 2. `F4.shift` hesaplanabilirken `F4.ofBij` neden `noncomputable` olmak zorundadır?
-3. `fun n : ℕ => 2 * n` dönüşümü bire bir mi? Örten mi? Örtenlik ispatının ihtiyaç duyacağı girdiyi ya da girdisi olmayan değeri verin.
+3. `fun n : ℕ => 2 * n` dönüşümü birebir mi? Örten mi? Örtenlik ispatının ihtiyaç duyacağı girdiyi ya da girdisi olmayan değeri verin.
 :::

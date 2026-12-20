@@ -12,7 +12,7 @@ Bu kısımda ve sonraki kısımda, işe yaradığında $\mathbb{R}^2$ ile $\math
 
 ## Sürekli bir açı
 
-$S^1$ üzerindeki bir noktanın açısı yalnızca $2\pi$'nin katları kadar belirsizdir. Bir yol boyunca bu seçim sürekli yapılabilir ve o zaman başlangıç değeri seçildikten sonra tektir. Parçalı pürüzsüz eğriler için N2'deki @thm:winding-integer ispatı bu açıyı açı alanının eğrisel integrali olarak kurar. Biz bunu sürekli eğriler için istiyoruz ve ispat daha kısadır.
+$S^1$ üzerindeki bir noktanın açısı yalnızca $2\pi$'nin katları farkıyla belirlidir. Bir yol boyunca bu seçim sürekli yapılabilir ve o zaman başlangıç değeri seçildikten sonra tektir. Parçalı pürüzsüz eğriler için N2'deki @thm:winding-integer ispatı bu açıyı açı alanının eğrisel integrali olarak kurar. Biz bunu sürekli eğriler için istiyoruz ve ispat daha kısadır.
 
 ::: lemma lem:phpl-lift (Sürekli bir açı)
 $u \colon [0, 1] \to S^1$ sürekli olsun ve $\theta_0$, $u(0) = (\cos\theta_0, \sin\theta_0)$ olan bir sayı olsun. Her $s$ için $u(s) = (\cos\theta(s), \sin\theta(s))$ ve $\theta(0) = \theta_0$ olan tek bir sürekli $\theta \colon [0, 1] \to \mathbb{R}$ vardır.
@@ -81,10 +81,10 @@ $C \subset W$ kompakt ve değişmez olsun ve $h \colon C \to S^1$ bir homeomorfi
 :::
 
 ::: proof
-$\mathbf{x}$, $C$ içinde bir çözüm olsun. @thm:exu-blowup gereğince tüm zamanlar için vardır. @lem:phpl-lift her $[-n, n]$ aralığına uygulanırsa $h \circ \mathbf{x}$ dönüşümünün $\mathbb{R}$ üzerinde sürekli bir $\theta$ açısı vardır. $\mathbf{x}$ periyodik değilse bire birdir ve eşit açılar eşit noktalar verdiğinden $\theta$ da bire birdir. $\mathbb{R}$ üzerinde sürekli ve bire bir bir fonksiyon kesin monotondur, diyelim artandır. $\theta$ üstten sınırlıysa $t \to \infty$ iken $\theta(t)$ yakınsar, dolayısıyla $\mathbf{x}(t)$, $C$'nin bir noktasına yakınsar. Bu nokta bir denge noktasıdır (@sec:phpl-nullclines) ve bu bir çelişkidir. $\theta$ sınırsızsa $\theta(0)$ ve $\theta(0) + 2\pi$ değerlerini alır ve $\mathbf{x}$ bire bir değildir, yine bir çelişki. Demek ki $\mathbf{x}$ periyodiktir. $T$ en küçük periyodu olsun. O zaman $\theta$, $[0, T)$ üzerinde bire bir ve dolayısıyla kesin monotondur, bu yüzden $\theta(T) \ne \theta(0)$ ve $\theta(T) - \theta(0)$, $2\pi$'nin sıfırdan farklı bir katıdır. Ara değer teoremi gereğince $\theta$ aralarındaki tüm değerleri alır, yani yörünge $C$'nin tamamıdır.
+$\mathbf{x}$, $C$ içinde bir çözüm olsun. @thm:exu-blowup gereğince tüm zamanlar için vardır. @lem:phpl-lift her $[-n, n]$ aralığına uygulanırsa $h \circ \mathbf{x}$ dönüşümünün $\mathbb{R}$ üzerinde sürekli bir $\theta$ açısı vardır. $\mathbf{x}$ periyodik değilse birebirdir ve eşit açılar eşit noktalar verdiğinden $\theta$ da birebirdir. $\mathbb{R}$ üzerinde sürekli ve birebir bir fonksiyon kesin monotondur, diyelim artandır. $\theta$ üstten sınırlıysa $t \to \infty$ iken $\theta(t)$ yakınsar, dolayısıyla $\mathbf{x}(t)$, $C$'nin bir noktasına yakınsar. Bu nokta bir denge noktasıdır (@sec:phpl-nullclines) ve bu bir çelişkidir. $\theta$ sınırsızsa $\theta(0)$ ve $\theta(0) + 2\pi$ değerlerini alır ve $\mathbf{x}$ birebir değildir, yine bir çelişki. Demek ki $\mathbf{x}$ periyodiktir. $T$ en küçük periyodu olsun. O zaman $\theta$, $[0, T)$ üzerinde birebir ve dolayısıyla kesin monotondur, bu yüzden $\theta(T) \ne \theta(0)$ ve $\theta(T) - \theta(0)$, $2\pi$'nin sıfırdan farklı bir katıdır. Ara değer teoremi gereğince $\theta$ aralarındaki tüm değerleri alır, yani yörünge $C$'nin tamamıdır.
 :::
 
-Bir ilk integralin kapalı eğri olan bir düzey kümesi bileşeni, @prop:phpl-period ispatındaki gibi düzey kümesinin geri kalanından ayrık ise varsayımı sağlar.
+Bir ilk integralin kapalı eğri olan bir düzey kümesi bileşeni, @prop:phpl-period ispatındaki gibi düzey kümesinin geri kalanından yalıtılmış ise varsayımı sağlar.
 
 ## İndisin hesaplanması
 

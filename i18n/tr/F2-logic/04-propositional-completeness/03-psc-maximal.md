@@ -53,7 +53,7 @@ Bütün formüllerin kümesi sayılabilir sonsuzdur. Yani her formülün yer ald
 :::
 
 ::: proof
-Her sembole bir doğal sayı verin: $\bot$, $\neg$, $\wedge$, $\vee$, $\to$, $\leftrightarrow$, $($ ve $)$ sembolleri $0$ ile $7$ arasındaki sayıları alsın, $p_i$ değişkeni de $8 + i$ sayısını alsın. Semboller kümesinden $\mathbb{N}$ kümesine giden bu dönüşüm bire birdir. O zaman her formül, yani bir sembol dizgisi, sonlu bir doğal sayı listesine dönüşür ve farklı formüller farklı listeler verir. @prop:card-finite-sequences gereğince bu listelerin kümesi sayılabilirdir, dolayısıyla formüllerin kümesi sayılabilirdir. Her $p_i$ değişkenini içerdiği için sonsuzdur.
+Her sembole bir doğal sayı verin: $\bot$, $\neg$, $\wedge$, $\vee$, $\to$, $\leftrightarrow$, $($ ve $)$ sembolleri $0$ ile $7$ arasındaki sayıları alsın, $p_i$ değişkeni de $8 + i$ sayısını alsın. Semboller kümesinden $\mathbb{N}$ kümesine giden bu dönüşüm birebirdir. O zaman her formül, yani bir sembol dizgisi, sonlu bir doğal sayı listesine dönüşür ve farklı formüller farklı listeler verir. @prop:card-finite-sequences gereğince bu listelerin kümesi sayılabilirdir, dolayısıyla formüllerin kümesi sayılabilirdir. Her $p_i$ değişkenini içerdiği için sonsuzdur.
 :::
 
 ::: lean lem:psc-formulas-countable

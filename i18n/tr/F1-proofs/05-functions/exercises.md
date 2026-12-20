@@ -30,7 +30,7 @@ Her kuralın birinci kümeden ikinci kümeye bir fonksiyon olup olmadığına ka
 :::
 
 ::: exercise exr:fun-decide-injective {level=1}
-Her fonksiyonun bire bir olup olmadığına ve örten olup olmadığına karar verin. Her durumda bir ispat ya da bir karşı örnek verin.
+Her fonksiyonun birebir olup olmadığına ve örten olup olmadığına karar verin. Her durumda bir ispat ya da bir karşı örnek verin.
 
 1. $f \colon \mathbb{R} \to \mathbb{R}$, $f(x) = 5 - 4x$.
 2. $g \colon \mathbb{Z} \to \mathbb{Z}$, $g(n) = n + 7$.
@@ -44,9 +44,9 @@ Her fonksiyonun bire bir olup olmadığına ve örten olup olmadığına karar v
 $A = \{1, 2, 3\}$ ve $B = \{a, b\}$ olsun.
 
 1. $A$'dan $B$'ye bütün fonksiyonları $(f(1), f(2), f(3))$ değer listeleri olarak yazın. Kaç tane var?
-2. Bunlardan hangileri örtendir? Bire bir olan var mı?
-3. $B$'den $A$'ya kaç fonksiyon vardır? Bunların kaçı bire birdir?
-4. $\{1, 2, 3, 4\}$'ten kendisine kaç bire bir örten fonksiyon vardır?
+2. Bunlardan hangileri örtendir? Birebir olan var mı?
+3. $B$'den $A$'ya kaç fonksiyon vardır? Bunların kaçı birebirdir?
+4. $\{1, 2, 3, 4\}$'ten kendisine kaç birebir örten fonksiyon vardır?
 :::
 
 ::: exercise exr:fun-image-intersection {level=2}
@@ -54,7 +54,7 @@ $f \colon A \to B$ olsun ve $S$ ile $S'$, $A$'nın alt kümeleri olsun.
 
 1. $f(S \cup S') = f(S) \cup f(S')$ olduğunu ispatlayın.
 2. $f(S \cap S') \subseteq f(S) \cap f(S')$ olduğunu ispatlayın.
-3. $A$'nın bütün $S$ ve $S'$ alt kümeleri için $f(S \cap S') = f(S) \cap f(S')$ eşitliğinin ancak ve ancak $f$ bire bir ise sağlandığını ispatlayın.
+3. $A$'nın bütün $S$ ve $S'$ alt kümeleri için $f(S \cap S') = f(S) \cap f(S')$ eşitliğinin ancak ve ancak $f$ birebir ise sağlandığını ispatlayın.
 :::
 
 ::: exercise exr:fun-preimage-operations {level=2}
@@ -68,14 +68,14 @@ $A = \mathbb{R} \setminus \{1\}$ ve $f \colon A \to A$, $f(x) = \tfrac{x + 1}{x 
 
 1. Her $x \in A$ için $f(x) \neq 1$ olduğunu kontrol edin. Böylece $f$, $A$'dan $A$'ya bir fonksiyon olur.
 2. $f(f(x))$ ifadesini hesaplayın.
-3. $f$'nin bire bir örten olduğu sonucunu çıkarın ve $f^{-1}$'i bulun.
+3. $f$'nin birebir örten olduğu sonucunu çıkarın ve $f^{-1}$'i bulun.
 :::
 
 ::: exercise exr:fun-image-preimage-equal {level=2}
 $f \colon A \to B$ olsun.
 
 1. Her $T \subseteq B$ için $f(f^{-1}(T)) = T$ eşitliğinin ancak ve ancak $f$ örten ise sağlandığını ispatlayın.
-2. Her $S \subseteq A$ için $f^{-1}(f(S)) = S$ eşitliğinin ancak ve ancak $f$ bire bir ise sağlandığını ispatlayın.
+2. Her $S \subseteq A$ için $f^{-1}(f(S)) = S$ eşitliğinin ancak ve ancak $f$ birebir ise sağlandığını ispatlayın.
 :::
 
 ::: exercise exr:fun-lean-surjective-comp {level=2 lean=true}
@@ -97,7 +97,7 @@ example {α β γ : Type} (f : α → β) (g : β → γ)
 $f \colon A \to B$ örten olsun.
 
 1. $(f^{-1}(\{b\}))_{b \in B}$ ailesi için seçim aksiyomunu kullanarak $f$'nin bir $h$ sağ tersini kurun.
-2. $f$'nin her sağ tersinin bire bir olduğunu ispatlayın.
+2. $f$'nin her sağ tersinin birebir olduğunu ispatlayın.
 3. $f(1) = f(2) = a$ ve $f(3) = f(4) = b$ olan $f \colon \{1, 2, 3, 4\} \to \{a, b\}$ fonksiyonunun bütün sağ terslerini bulun.
 4. $f \colon \mathbb{R} \to [0, \infty)$, $f(x) = x^2$ fonksiyonunun, seçim aksiyomu olmadan yazabileceğiniz bir sağ tersi neden vardır? Açıklayın.
 :::
@@ -105,25 +105,25 @@ $f \colon A \to B$ örten olsun.
 ::: exercise exr:fun-comp-injective-converse {level=3}
 $f \colon A \to B$ ve $g \colon B \to C$ olsun.
 
-1. $g \circ f$ bire bir ise $f$'nin bire bir olduğunu ispatlayın.
+1. $g \circ f$ birebir ise $f$'nin birebir olduğunu ispatlayın.
 2. $g \circ f$ örten ise $g$'nin örten olduğunu ispatlayın.
-3. $g \circ f$ bire bir örten olduğu hâlde $f$'nin örten olmadığı ve $g$'nin bire bir olmadığı $f$ ile $g$ fonksiyonlarını bulun.
-4. $g \circ f$ bire bir ve $f$ örten ise $g$'nin bire bir olduğunu ispatlayın.
+3. $g \circ f$ birebir örten olduğu hâlde $f$'nin örten olmadığı ve $g$'nin birebir olmadığı $f$ ile $g$ fonksiyonlarını bulun.
+4. $g \circ f$ birebir ve $f$ örten ise $g$'nin birebir olduğunu ispatlayın.
 :::
 
 ::: exercise exr:fun-cancel {level=3}
 $f \colon A \to B$ olsun.
 
-1. $f$'nin ancak ve ancak şu koşul sağlanıyorsa bire bir olduğunu ispatlayın: her $X$ kümesi ve bütün $u, v \colon X \to A$ fonksiyonları için $f \circ u = f \circ v$ eşitliği $u = v$ eşitliğini gerektirir.
+1. $f$'nin ancak ve ancak şu koşul sağlanıyorsa birebir olduğunu ispatlayın: her $X$ kümesi ve bütün $u, v \colon X \to A$ fonksiyonları için $f \circ u = f \circ v$ eşitliği $u = v$ eşitliğini gerektirir.
 2. $f$'nin ancak ve ancak şu koşul sağlanıyorsa örten olduğunu ispatlayın: her $Y$ kümesi ve bütün $u, v \colon B \to Y$ fonksiyonları için $u \circ f = v \circ f$ eşitliği $u = v$ eşitliğini gerektirir.
 :::
 
 ::: exercise exr:fun-finite-inj-surj {level=3}
 $A$ sonlu bir küme ve $f \colon A \to A$ olsun.
 
-1. $f$'nin ancak ve ancak örten ise bire bir olduğunu ispatlayın. $A$ ve $f(A)$ kümelerinin eleman sayılarını kullanın.
-2. $A = \mathbb{N}$ için iki yönün de sağlanmadığını gösterin: $\mathbb{N}$'den $\mathbb{N}$'ye örten olmayan bir bire bir fonksiyon ve bire bir olmayan bir örten fonksiyon bulun.
-3. $f \colon A \to A$ bire bir ve $A$ sonlu olsun. $f$'nin $k \geq 1$ kopyasından oluşan $f \circ f \circ \cdots \circ f$ bileşkelerinden birinin $\operatorname{id}_A$ olduğunu ispatlayın. ($A$'nın bire bir örten fonksiyonlarından oluşan $\operatorname{id}_A, f, f \circ f, \dots$ listesine bakın. Bunlardan yalnızca sonlu sayıda vardır.)
+1. $f$'nin ancak ve ancak örten ise birebir olduğunu ispatlayın. $A$ ve $f(A)$ kümelerinin eleman sayılarını kullanın.
+2. $A = \mathbb{N}$ için iki yönün de sağlanmadığını gösterin: $\mathbb{N}$'den $\mathbb{N}$'ye örten olmayan bir birebir fonksiyon ve birebir olmayan bir örten fonksiyon bulun.
+3. $f \colon A \to A$ birebir ve $A$ sonlu olsun. $f$'nin $k \geq 1$ kopyasından oluşan $f \circ f \circ \cdots \circ f$ bileşkelerinden birinin $\operatorname{id}_A$ olduğunu ispatlayın. ($A$'nın birebir örten fonksiyonlarından oluşan $\operatorname{id}_A, f, f \circ f, \dots$ listesine bakın. Bunlardan yalnızca sonlu sayıda vardır.)
 :::
 
 ::: exercise exr:fun-lean-left-inverse {level=3 lean=true}
@@ -150,6 +150,6 @@ Her $n \in \mathbb{N}$ için $f(f(n)) = n + 1987$ olacak şekilde bir $f \colon 
 
 ## Konuşalım
 
-- “$x^2$ fonksiyonu”nun neden bu bölümün anlamında henüz bir fonksiyon olmadığını bir arkadaşınıza açıklayın. Hangi iki kümeyi belirtmeniz gerekir? “Bire bir mi?” ve “örten mi?” sorularının cevapları bu kümelerle nasıl değişir?
-- Bir şehrin telefon numaraları ve o şehrin insanları: “kişiden telefon numarasına” bir fonksiyon mudur? “Telefon numarasından kişiye” bir fonksiyon mudur? Her yönde neyin ters gittiğini ve iki küme arasındaki bir bire bir örten fonksiyonun ne anlama geleceğini tartışın.
+- “$x^2$ fonksiyonu”nun neden bu bölümün anlamında henüz bir fonksiyon olmadığını bir arkadaşınıza açıklayın. Hangi iki kümeyi belirtmeniz gerekir? “Birebir mi?” ve “örten mi?” sorularının cevapları bu kümelerle nasıl değişir?
+- Bir şehrin telefon numaraları ve o şehrin insanları: “kişiden telefon numarasına” bir fonksiyon mudur? “Telefon numarasından kişiye” bir fonksiyon mudur? Her yönde neyin ters gittiğini ve iki küme arasındaki bir birebir örten fonksiyonun ne anlama geleceğini tartışın.
 - Bileşke neden sağdan sola okunur? “Önce $f$, sonra $g$” için $f ; g$ gibi bir gösterimin daha iyi olup olmayacağını bir arkadaşınızla tartışın ve günlük yaşamda iki adımın sırasının önemli olduğu yerler bulun.

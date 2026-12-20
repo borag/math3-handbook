@@ -31,7 +31,7 @@ Deliller üç türlüdür.
 Tez çoğu zaman bundan daha güçlü biçimde ifade edilir ve daha güçlü biçimler başka iddialardır.
 
 - Tez, bir *algoritmanın* hesapladığı fonksiyonlarla ilgilidir, yani bir kişinin ilke olarak uygulayabileceği bir yöntemle. Fiziksel bir aygıtın neler yapabileceğiyle ilgili değildir. Her fiziksel sürecin bir Turing makinesiyle simüle edilip edilemeyeceği fizikle ilgili bir sorudur, çoğu zaman fiziksel Church-Turing tezi diye anılır ve hâlâ açıktır.
-- Tez hızla ilgili değildir. @thm:murec-equivalence içindeki modeller birbirini büyük bir zaman kaybıyla simüle eder, @sec:murec-to-machines içindeki tablonun gösterdiği gibi. Hepsinin zamanda bir polinoma kadar uyuştuğu iddiası başka bir tezdir ve Bölüm 14 ona döner.
+- Tez hızla ilgili değildir. @thm:murec-equivalence içindeki modeller birbirini büyük bir zaman kaybıyla simüle eder, @sec:murec-to-machines içindeki tablonun gösterdiği gibi. Hepsinin zamanda bir polinom farkıyla uyuştuğu iddiası başka bir tezdir ve Bölüm 14 ona döner.
 - Tez her fonksiyonun hesaplanabilir olduğunu söylemez. Bölüm 1 programları saydı ve hiçbir programın hesaplamadığı fonksiyonlar buldu, Bölüm 6 ise doğal olanlarını bulur.
 - Tez zihinler hakkında hiçbir şey söylemez. Turing'in çözümlemesi kuralları izleyen bir kişiyle ilgilidir, düşünen bir kişiyle değil.
 

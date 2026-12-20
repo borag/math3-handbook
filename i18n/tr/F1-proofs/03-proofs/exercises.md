@@ -83,7 +83,7 @@ Her tam sayının karesinin, bir $j$ tam sayısı için $3j$ veya $3j + 1$ biçi
 :::
 
 ::: exercise exr:pf-fourth-powers {level=2}
-Bir $n$ tam sayısının dördüncü kuvveti $n^4$ sayısının 0, 1, 5 veya 6 rakamıyla bittiğini ispatlayın. @ex:pf-last-digit örneğindeki gibi tüketme yoluyla ispat kullanın.
+Bir $n$ tam sayısının dördüncü kuvveti $n^4$ sayısının 0, 1, 5 veya 6 basamağıyla bittiğini ispatlayın. @ex:pf-last-digit örneğindeki gibi tüketme yoluyla ispat kullanın.
 :::
 
 ::: exercise exr:pf-find-the-error {level=2}

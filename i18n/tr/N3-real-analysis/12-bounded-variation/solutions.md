@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:bv-jumps
 1. Fonksiyon $1$, $2$ ve $3$'te $1$ sıçrar; burada $f(3^+) = f(3) = 6$ ve $f(3^-) = 5$'tir. Sıçrama fonksiyonu $J = \lfloor x \rfloor$, sürekli kısım ise $x$'tir.
-2. $\frac14$'ün rakamları $0, 2, 0, 2, \dots$ olduğundan @prop:bv-cantor-function içindeki 3. madde $c(\frac14) = \sum_{k \ge 1} 2^{-2k} = \frac13$ verir.
+2. $\frac14$'ün basamakları $0, 2, 0, 2, \dots$ olduğundan @prop:bv-cantor-function içindeki 3. madde $c(\frac14) = \sum_{k \ge 1} 2^{-2k} = \frac13$ verir.
 3. $d(x) = 1 - c(1 - x)$ olsun. O zaman $d \in F$. $x \le \frac13$ için $1 - x \ge \frac23$ olur ve @eq:bv-cantor-equation, $d(x) = 1 - \frac12 - \frac12 c(1 - 3x) = \frac12 d(3x)$ verir. Diğer iki durum aynıdır, bu yüzden $T d = d$ olur ve sabit nokta tek olduğundan $d = c$'dir.
 :::
 
@@ -120,7 +120,7 @@ reviewed_by: ""
 
 $0$ noktası bir ızgara noktasıdır. $0$'daki $\frac12$ sıçraması $[-h, 0]$ parçasına düşer; bu parçanın $-(1 - \theta) h$ etiketi $-\frac12 (1 - \theta) h$ hatasını getirir. Yoğunluk kısmı, $[0, 1]$ üzerinde $\frac12 x$'in bir Riemann toplamıdır ve hatası $\frac12 (\theta - \frac12) h$'dır. Toplam $(\theta - \frac34) h$'dır.
 
-2. Orta nokta etiketleri, $c$'nin simetrisi sayesinde her $n = 3^k$ için yuvarlama hatası dışında $m_1 = 0.5$ verir. $m_2$ için orta nokta toplamları $0.374981$, $0.3749998$ ve $0.374999997$'dir. Sol ve sağ etiketler $m_1$'i $0.0062$, $0.00069$ ve $0.000076$ ile ıskalar; bunlar $\frac12 h$'a yakındır.
+2. Orta nokta etiketleri, $c$'nin simetrisi sayesinde her $n = 3^k$ için yuvarlama hatası farkıyla $m_1 = 0.5$ verir. $m_2$ için orta nokta toplamları $0.374981$, $0.3749998$ ve $0.374999997$'dir. Sol ve sağ etiketler $m_1$'i $0.0062$, $0.00069$ ve $0.000076$ ile ıskalar; bunlar $\frac12 h$'a yakındır.
 3. Farklar $0.049167$, $0.0049917$ ve $0.00049992$'dir. $1/N$'in altındadırlar ve $1/(2N)$'e yakındırlar.
 :::
 
@@ -166,7 +166,7 @@ bu da $g(y) - g(x)$'tir. Bu yüzden $g - p$ artandır ve $h - n = g - p - f(a)$ 
 ::: solution exr:bv-cantor-holder
 1. @eq:bv-cantor-equation eşitliğinden tümevarımla, $c$ fonksiyonu $C_n$'nin her aralığında $2^{-n}$ artar ve @prop:bv-cantor-function içindeki 2. madde gereğince boşluklarda sabittir. Uzunluğu $3^{-n}$ olan bir $I$ aralığı $C_n$'nin en çok iki aralığıyla kesişir, çünkü aralarındaki boşlukların uzunluğu en az $3^{-n}$'dir. Bu yüzden $c$, $I$ üzerinde en çok $2 \cdot 2^{-n}$ değişir.
 2. $0 < |x - y| \le 1$ olsun ve $3^{-n-1} < |x - y| \le 3^{-n}$ olacak şekilde $n \ge 0$ seçin. $3^s = 2$ olduğundan madde 1 $|c(x) - c(y)| \le 2 \cdot 2^{-n} = 2 \cdot 2 \cdot (3^{-n-1})^s < 4 |x - y|^s$ verir.
-3. $3^{-n}$ sayısının üçlü rakamları ilk $n$ basamakta $0$, sonra $2$'dir, bu yüzden $c(3^{-n}) = 2^{-n} = (3^{-n})^s$. $r > s$ için $K 3^{-nr}$ sınırı, büyük $n$ için $3^{-ns}$'den küçüktür.
+3. $3^{-n}$ sayısının üçlü basamakları ilk $n$ basamakta $0$, sonra $2$'dir, bu yüzden $c(3^{-n}) = 2^{-n} = (3^{-n})^s$. $r > s$ için $K 3^{-nr}$ sınırı, büyük $n$ için $3^{-ns}$'den küçüktür.
 :::
 
 ::: solution exr:bv-helly-convergence

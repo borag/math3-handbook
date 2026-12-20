@@ -85,13 +85,13 @@ Sonlu bir değişmeli $A$ grubu için $A^+ \cong A$ olur (@exr:hadj-pontryagin) 
 $M$ bir sol $R$-modül olsun.
 
 1. $M$'nin sıfırdan farklı her $m$ elemanı için $\varphi(m) \neq 0$ olan bir $\varphi \in M^+$ vardır.
-2. $u: M \to N$ doğrusal dönüşümü ancak ve ancak $u^+: N^+ \to M^+$ örten ise bire birdir.
+2. $u: M \to N$ doğrusal dönüşümü ancak ve ancak $u^+: N^+ \to M^+$ örten ise birebirdir.
 :::
 
 ::: proof
 1. $\mathbb{Z}m$ alt grubu $\mathbb{Z}$'ye ya da $n \geq 2$ olmak üzere $\mathbb{Z}/n$'ye izomorftur. İlk durumda $\varphi_0(km) = k/2$, ikinci durumda $\varphi_0(km) = k/n$ olsun. Bu, $\varphi_0(m) \neq 0$ olan, iyi tanımlı bir $\mathbb{Z}m \to \mathbb{Q}/\mathbb{Z}$ homomorfizmasıdır. $\mathbb{Q}/\mathbb{Z}$ injektif olduğundan $\varphi_0$, bir $\varphi: M \to \mathbb{Q}/\mathbb{Z}$ dönüşümüne genişletilir.
 
-2. $u$ bire bir ise, $\mathbb{Q}/\mathbb{Z}$ injektif olduğu için her $\varphi: M \to \mathbb{Q}/\mathbb{Z}$ bir $\psi$ ile $\psi u$ biçimindedir. Yani $u^+$ örtendir. $m \neq 0$ için $u(m) = 0$ ise 1. maddedeki gibi bir $\varphi$ alın. Her $\psi u$ dönüşümü $m$'de $0$'dır, dolayısıyla $\varphi$, $\psi u$ biçiminde değildir.
+2. $u$ birebir ise, $\mathbb{Q}/\mathbb{Z}$ injektif olduğu için her $\varphi: M \to \mathbb{Q}/\mathbb{Z}$ bir $\psi$ ile $\psi u$ biçimindedir. Yani $u^+$ örtendir. $m \neq 0$ için $u(m) = 0$ ise 1. maddedeki gibi bir $\varphi$ alın. Her $\psi u$ dönüşümü $m$'de $0$'dır, dolayısıyla $\varphi$, $\psi u$ biçiminde değildir.
 :::
 
 ::: theorem thm:injf-enough-injectives (Yeterince injektif modül)
@@ -102,12 +102,12 @@ $R$ bir halka olsun.
 :::
 
 ::: proof
-1. $i: A \to B$ bire bir ve $f: A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ doğrusal olsun. $f_0(a) = f(a)(1)$ dönüşümü bir $A \to D$ homomorfizmasıdır. $D$ injektif bir $\mathbb{Z}$-modülü olduğundan bir $g_0: B \to D$ homomorfizması için $f_0 = g_0 i$ olur. $g(b)(s) = g_0(sb)$ alın. O zaman $g(rb)(s) = g_0(srb) = g(b)(sr) = (r\,g(b))(s)$ olur, yani $g$ doğrusaldır. $a \in A$ için $g(i(a))(s) = g_0(i(sa)) = f(sa)(1) = (s f(a))(1) = f(a)(s)$ olur, dolayısıyla $gi = f$.
+1. $i: A \to B$ birebir ve $f: A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ doğrusal olsun. $f_0(a) = f(a)(1)$ dönüşümü bir $A \to D$ homomorfizmasıdır. $D$ injektif bir $\mathbb{Z}$-modülü olduğundan bir $g_0: B \to D$ homomorfizması için $f_0 = g_0 i$ olur. $g(b)(s) = g_0(sb)$ alın. O zaman $g(rb)(s) = g_0(srb) = g(b)(sr) = (r\,g(b))(s)$ olur, yani $g$ doğrusaldır. $a \in A$ için $g(i(a))(s) = g_0(i(sa)) = f(sa)(1) = (s f(a))(1) = f(a)(s)$ olur, dolayısıyla $gi = f$.
 
-2. $D = \prod_{\varphi \in M^+} \mathbb{Q}/\mathbb{Z}$ olsun; bu, $M$'nin her karakteri için bir tane olmak üzere $\mathbb{Q}/\mathbb{Z}$ kopyalarının çarpımıdır. Her koordinatta bölebildiğimiz için bölünebilirdir. $j: M \to D$, $j(m) = (\varphi(m))_\varphi$ homomorfizması, @prop:injf-character önermesinin 1. maddesi gereğince bire birdir. $J(m)$, $\operatorname{Hom}_{\mathbb{Z}}(R, D)$ içinde $s \mapsto j(sm)$ dönüşümü olsun. O zaman $J(rm)(s) = j(srm) = (r J(m))(s)$ olur, yani $J$ doğrusaldır ve $J(m)(1) = j(m)$ olduğundan $J$ bire birdir. 1. madde gereğince $J$, $M$'yi injektif bir modülün içine yerleştirir.
+2. $D = \prod_{\varphi \in M^+} \mathbb{Q}/\mathbb{Z}$ olsun; bu, $M$'nin her karakteri için bir tane olmak üzere $\mathbb{Q}/\mathbb{Z}$ kopyalarının çarpımıdır. Her koordinatta bölebildiğimiz için bölünebilirdir. $j: M \to D$, $j(m) = (\varphi(m))_\varphi$ homomorfizması, @prop:injf-character önermesinin 1. maddesi gereğince birebirdir. $J(m)$, $\operatorname{Hom}_{\mathbb{Z}}(R, D)$ içinde $s \mapsto j(sm)$ dönüşümü olsun. O zaman $J(rm)(s) = j(srm) = (r J(m))(s)$ olur, yani $J$ doğrusaldır ve $J(m)(1) = j(m)$ olduğundan $J$ birebirdir. 1. madde gereğince $J$, $M$'yi injektif bir modülün içine yerleştirir.
 :::
 
-Birinci madde, $R$'nin bir $(\mathbb{Z}, R)$-çift modül olarak alındığı @thm:hadj-adjunction eşlenikliğidir: $A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ dönüşümleri, $R \otimes_R A \cong A \to D$ dönüşümleriyle eşleşir ve ispat ikinci türü genişletir. $D = \mathbb{Q}/\mathbb{Z}$ için $\operatorname{Hom}_{\mathbb{Z}}(R, D)$ modülü, $R$'nin bir sağ $R$-modülü olarak karakter modülüdür. $R = \mathbb{Z}$ için $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}, D) \cong D$ olur ve ispat $M$'yi $\mathbb{Q}/\mathbb{Z}$ kopyalarının bir çarpımının içine yerleştirir. $M = \mathbb{Z}/n$ için bir karakter yeter: $1 \mapsto 1/n$ dönüşümü bire birdir.
+Birinci madde, $R$'nin bir $(\mathbb{Z}, R)$-çift modül olarak alındığı @thm:hadj-adjunction eşlenikliğidir: $A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ dönüşümleri, $R \otimes_R A \cong A \to D$ dönüşümleriyle eşleşir ve ispat ikinci türü genişletir. $D = \mathbb{Q}/\mathbb{Z}$ için $\operatorname{Hom}_{\mathbb{Z}}(R, D)$ modülü, $R$'nin bir sağ $R$-modülü olarak karakter modülüdür. $R = \mathbb{Z}$ için $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}, D) \cong D$ olur ve ispat $M$'yi $\mathbb{Q}/\mathbb{Z}$ kopyalarının bir çarpımının içine yerleştirir. $M = \mathbb{Z}/n$ için bir karakter yeter: $1 \mapsto 1/n$ dönüşümü birebirdir.
 
 ::: check chk:injf-divisible
 1. $\mathbb{Z}(3^\infty)$ içinde $H_2$'nin elemanlarını sıralayın ve $\mathbb{Z}(3^\infty)$ içinde $3y = 1/3$ denklemini çözün.

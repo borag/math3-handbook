@@ -111,7 +111,7 @@ Böylece Mathlib'de F1'in sonlu küme dediği üç kavram vardır: veri olan bir
 :::
 
 ::: proof
-`f`, `s` üzerinde bire bir olsaydı `s`'nin görüntüsü `s.card` tane elemanı olurdu ve hepsi `t` içinde olurdu, yani `s.card ≤ t.card` olurdu. Bu, F1'deki @cor:card-pigeonhole sonucudur. Mathlib'de bu önerme `Finset.exists_ne_map_eq_of_card_lt_of_maps_to` olarak geçer. ∎
+`f`, `s` üzerinde birebir olsaydı `s`'nin görüntüsü `s.card` tane elemanı olurdu ve hepsi `t` içinde olurdu, yani `s.card ≤ t.card` olurdu. Bu, F1'deki @cor:card-pigeonhole sonucudur. Mathlib'de bu önerme `Finset.exists_ne_map_eq_of_card_lt_of_maps_to` olarak geçer. ∎
 :::
 
 İşte kalanlar için kullanımı. Beş doğal sayı arasında ikisinin 4 modülündeki kalanı aynıdır, çünkü dört kalan vardır:

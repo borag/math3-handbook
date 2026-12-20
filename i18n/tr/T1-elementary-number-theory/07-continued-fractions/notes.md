@@ -14,7 +14,7 @@ Lagrange 1770'de her karesel irrasyonelin periyodik bir açılımı olduğunu is
 
 ## Buradan nereye
 
-Bölüm 8, $x^2 - d y^2 = \pm 1$ Pell denkleminin çözümlerini $\sqrt d$ sayısının periyodundan okur. Bölüm 12 ise Pell denklemini olimpiyat problemlerinde kullanır. T2'de aynı periyotlar, gerçek kuadratik cisimlerin birimlerini (tersinir elemanlarını) verir. T8 Diofant Yaklaşımı, Dirichlet teoreminden ve sürekli kesirlerden başlar. Sonra Liouville sayılarına, $e$ ve $\pi$ sayılarının aşkınlığına ve Roth teoremine geçer. Roth teoremine göre daha yüksek dereceli cebirsel irrasyonellerin, @prop:cfr-dirichlet ile verilenlerden çok daha iyi yaklaşımları yoktur. Gauss-Kuzmin yasası, $x \mapsto 1/x - \lfloor 1/x \rfloor$ dönüşümü hakkında ergodik teoriden bir teoremdir.
+Bölüm 8, $x^2 - d y^2 = \pm 1$ Pell denkleminin çözümlerini $\sqrt d$ sayısının periyodundan okur. Bölüm 12 ise Pell denklemini olimpiyat problemlerinde kullanır. T2'de aynı periyotlar, gerçek kuadratik cisimlerin tersinir elemanlarını verir. T8 Diofant Yaklaşımı, Dirichlet teoreminden ve sürekli kesirlerden başlar. Sonra Liouville sayılarına, $e$ ve $\pi$ sayılarının aşkınlığına ve Roth teoremine geçer. Roth teoremine göre daha yüksek dereceli cebirsel irrasyonellerin, @prop:cfr-dirichlet ile verilenlerden çok daha iyi yaklaşımları yoktur. Gauss-Kuzmin yasası, $x \mapsto 1/x - \lfloor 1/x \rfloor$ dönüşümü hakkında ergodik teoriden bir teoremdir.
 
 ## Başka kitaplar
 

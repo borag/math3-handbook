@@ -21,9 +21,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sfq-functions
-1. `2 = 5`. Bu, `ℕ` içinde yanlış olduğundan `f 2 = f 5` olan bir fonksiyon bire bir değildir.
+1. `2 = 5`. Bu, `ℕ` içinde yanlış olduğundan `f 2 = f 5` olan bir fonksiyon birebir değildir.
 2. `F4.ofBij`, tersini çalıştırılacak kodu olmayan `Classical.choose` ile alır. `F4.shift` tersini `x - 1` formülüyle verir.
-3. Bire birdir, çünkü $2a = 2b$ ise $a = b$ olur. Örten değildir: $2n$ çift olduğundan $1$ değerinin girdisi yoktur.
+3. Birebirdir, çünkü $2a = 2b$ ise $a = b$ olur. Örten değildir: $2n$ çift olduğundan $1$ değerinin girdisi yoktur.
 :::
 
 ::: answer chk:sfq-finite
@@ -182,7 +182,7 @@ example (α β γ : Type) (f : α → β) (g : β → γ)
   rw [hf]
 ```
 
-Örnek için, bir terimi olan bir tipin tek elemanını `f` ile `0 : ℕ` değerine gönderin ve `g : ℕ → ℕ` sabit olsun. O zaman `g ∘ f` fonksiyonunun tanım kümesinde tek eleman vardır, bu yüzden bire birdir ve `g` bire bir değildir.
+Örnek için, bir terimi olan bir tipin tek elemanını `f` ile `0 : ℕ` değerine gönderin ve `g : ℕ → ℕ` sabit olsun. O zaman `g ∘ f` fonksiyonunun tanım kümesinde tek eleman vardır, bu yüzden birebirdir ve `g` birebir değildir.
 :::
 
 ::: solution exr:sfq-bool-equiv

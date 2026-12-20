@@ -14,7 +14,7 @@ Frobenius ve [Ludwig Stickelberger]{.idx}, teoremi sonlu değişmeli gruplar iç
 
 ## Buradan nereye
 
-Bölüm 9, sonlu bir grubu basit parçalara ayırır. Değişmeli bir grupta bu parçalar $\mathbb{Z}/p$ gruplarıdır: mertebenin her asal çarpanı için bir tane, katlılığıyla sayılarak. Bölüm 10, çözülebilir grupları değişmeli parçalardan kurar. A4 cildi, yapı teoremini bir esas ideal bölgesi üzerindeki modüller için Bölüm 9'da bir kez ispatlar. $\mathbb{Z}$ durumu bu bölümü verir, $F[x]$ durumu ise bu bölümün son kısmının açıkladığı gibi A2 içindeki rasyonel kanonik biçimi verir. @sec:fab-applications kısmındaki $U(n)$ grupları sayılar kuramında geri döner. Orada bir ilkel kök, $p$ modülündeki birimleri tek bir sayının kuvvetleri yapar.
+Bölüm 9, sonlu bir grubu basit parçalara ayırır. Değişmeli bir grupta bu parçalar $\mathbb{Z}/p$ gruplarıdır: mertebenin her asal çarpanı için bir tane, katlılığıyla sayılarak. Bölüm 10, çözülebilir grupları değişmeli parçalardan kurar. A4 cildi, yapı teoremini bir esas ideal bölgesi üzerindeki modüller için Bölüm 9'da bir kez ispatlar. $\mathbb{Z}$ durumu bu bölümü verir, $F[x]$ durumu ise bu bölümün son kısmının açıkladığı gibi A2 içindeki rasyonel kanonik biçimi verir. @sec:fab-applications kısmındaki $U(n)$ grupları sayı teorisinde geri döner. Orada bir ilkel kök, $p$ modülündeki tersinir elemanları tek bir sayının kuvvetleri yapar.
 
 ## Başka kitaplar
 

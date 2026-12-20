@@ -72,7 +72,7 @@ $$ \ker T' = (\operatorname{im} T)^0 . $$ {#eq:dual-kernel}
 $T'(\psi) = 0$, $V$ içindeki her $v$ için $\psi(Tv) = 0$ demektir, yani $\psi$, $\operatorname{im} T$ üzerinde sıfırdır.
 :::
 
-Dolayısıyla ancak ve ancak $\operatorname{im} T$'nin sıfırlayanı 0 ise, yani $T$ örtense $T'$ bire birdir. Burada, $W$'den farklı bir alt uzayın sıfırlayanının sıfırdan farklı olduğunu kullanırız. Bunu @prop:dual-annihilator-match ispatının ilk adımı her boyutta gösterir. Düzeyi 2 olan bir alıştırma ayna ifadeyi ister: ancak ve ancak $T$ bire bir ise $T'$ örtendir.
+Dolayısıyla ancak ve ancak $\operatorname{im} T$'nin sıfırlayanı 0 ise, yani $T$ örtense $T'$ birebirdir. Burada, $W$'den farklı bir alt uzayın sıfırlayanının sıfırdan farklı olduğunu kullanırız. Bunu @prop:dual-annihilator-match ispatının ilk adımı her boyutta gösterir. Düzeyi 2 olan bir alıştırma ayna ifadeyi ister: ancak ve ancak $T$ birebir ise $T'$ örtendir.
 
 ::: example ex:dual-map-derivative (Türevin duali)
 $D$, derecesi en çok 2 olan polinomların $\mathcal{P}_2$ uzayında türev dönüşümü olsun. O zaman $D'(\operatorname{ev}_0)$, $p \mapsto p'(0)$ fonksiyonelidir ve $I(p) = \int_0^1 p$ için $D'(I)$, $p \mapsto \int_0^1 p' = p(1) - p(0)$ fonksiyonelidir. Yani $D'(I) = \operatorname{ev}_1 - \operatorname{ev}_0$: analizin temel teoremi bir dual dönüşüm hakkında bir önermedir. $D$'nin görüntüsü $\mathcal{P}_1$'dir, bu yüzden $\ker D'$, $\mathcal{P}_1^0$'dır; bu da $x^2$'nin katsayısını okuyan fonksiyonelin gerdiği doğrudur.

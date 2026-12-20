@@ -18,7 +18,7 @@ Sergei Bernstein, Weierstrass teoreminin ispatını 1912'de iki sayfalık bir ma
 
 Bölüm 11, $\overline{X}_n$'in $\mu$'den ne kadar uzak olduğunu $\frac{\sigma}{\sqrt n}$ ölçeğinde sorar ve normal dağılımı bulur: merkezî limit teoremi. Ayrıca Monte Carlo için Hoeffding'inkilerden daha kısa ama yalnızca limitte geçerli hata çubukları verir. Bölüm 12, değişkenlerin bağımlı olduğu Markov zincirleri için bir büyük sayılar yasası ispatlar: bir durumda geçirilen sürenin oranı, o durumun durağan olasılığına yakınsar. Bölüm 13, Monte Carlo yöntemini bilgisayarın ürettiği rastgele sayılarla kullanır.
 
-N6 analiz dersi @thm:strong-law teoremini sonlu ortalamayla ispatlar ve üç yakınsama türünün, ölçü kuramında fonksiyonların yakınsama türlerinden üçü olduğunu gösterir. İstatistik, kestiricilerin gerçek değerlere yakınsadığını ispatlamak için büyük sayılar yasalarını kullanır. Öğrenme kuramı ise bir sınıflandırıcının yeni veri üzerindeki hatasını sınırlamak için Hoeffding eşitsizliğini kullanır.
+N6 analiz dersi @thm:strong-law teoremini sonlu ortalamayla ispatlar ve üç yakınsama türünün, ölçü teorisinde fonksiyonların yakınsama türlerinden üçü olduğunu gösterir. İstatistik, kestiricilerin gerçek değerlere yakınsadığını ispatlamak için büyük sayılar yasalarını kullanır. Öğrenme teorisi ise bir sınıflandırıcının yeni veri üzerindeki hatasını sınırlamak için Hoeffding eşitsizliğini kullanır.
 
 ## Başka kitaplar
 

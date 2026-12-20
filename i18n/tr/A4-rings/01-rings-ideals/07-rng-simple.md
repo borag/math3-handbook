@@ -27,11 +27,11 @@ Aynı ispat, değişmeli olmayan bir $D$ bölme halkası için de işler: sıfı
 ## Bir cisimden çıkan homomorfizmalar
 
 ::: proposition prop:rng-hom-from-field (Bir cisimden çıkan homomorfizmalar)
-$F$ bir cisim olsun ve $S$, $1 \neq 0$ olan bir halka olsun. Her $\varphi : F \to S$ halka homomorfizması bire birdir.
+$F$ bir cisim olsun ve $S$, $1 \neq 0$ olan bir halka olsun. Her $\varphi : F \to S$ halka homomorfizması birebirdir.
 :::
 
 ::: proof
-@thm:rng-kernel-ideal gereğince $\varphi$'nin çekirdeği $F$'nin bir idealidir, dolayısıyla @thm:rng-field-ideals gereğince $0$ ya da $F$'dir. $S$ içinde $\varphi(1) = 1 \neq 0$ olduğundan çekirdek $F$ değildir. Yani çekirdek $0$'dır ve @prop:hom-injective-kernel gereğince $\varphi$ bire birdir.
+@thm:rng-kernel-ideal gereğince $\varphi$'nin çekirdeği $F$'nin bir idealidir, dolayısıyla @thm:rng-field-ideals gereğince $0$ ya da $F$'dir. $S$ içinde $\varphi(1) = 1 \neq 0$ olduğundan çekirdek $F$ değildir. Yani çekirdek $0$'dır ve @prop:hom-injective-kernel gereğince $\varphi$ birebirdir.
 :::
 
 Yani bir cisimden çıkan homomorfizma, hedefin içine cismin bir kopyasını yerleştirir. Örneğin $\mathbb{Q} \to S$ halka homomorfizmasının görüntüsü $\mathbb{Q}$'nun bir kopyasıdır. Bundan, $n \geq 2$ için $\mathbb{Q}$'dan $\mathbb{Z}/n$'ye halka homomorfizması olmadığı çıkar: görüntünün sonsuz sayıda elemanı olurdu. Doğrudan bir ispat da kısadır: $\mathbb{Z}/n$ içinde $n \cdot 1 = 0$'dır, ama $n \cdot 1$, $\mathbb{Q}$'nun tersinir bir elemanıdır ve bir homomorfizma tersinir elemanları tersinir elemanlara götürür, oysa $0$ tersinir değildir. Bu önerme, A5'teki cisim teorisinin neden $F \to K$ dönüşümlerinden değil de $F \subseteq K$ genişlemelerinden söz ettiğinin nedenidir.

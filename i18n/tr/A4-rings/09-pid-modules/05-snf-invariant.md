@@ -20,10 +20,10 @@ $$ M \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} . $$
 $d_i$ tersinir ise $(d_i) = R$ ve $R/(d_i) = 0$ olur, bu yüzden bu toplam terimlerini dışarıda bırakırız. $d_1 \mid d_2 \mid \dots$ olduğundan tersinir elemanlar başta gelir: $d_i$ tersinir ve $j < i$ ise $d_j$ bir tersinir elemanı böler ve kendisi de tersinirdir. Geriye kalan elemanlar sıfırdan farklıdır, tersinir değildir ve hâlâ sırayla birbirini böler. $s = n - r$ alın ve onları yeniden $d_1, \dots, d_t$ diye numaralandırın.
 :::
 
-@thm:snf-structure, bir esas ideal bölgesi üzerinde **sonlu üreteçli modüller için yapı teoremi**dir (structure theorem for finitely generated modules). $R$ içinde hesap yapabildiğimizde ispat yapıcıdır: üreteçleri seçin, bir sunum matrisi bulun ve onu Smith normal biçimine indirgeyin. @sec:snf-uniqueness, $s$ ve $d_i$ elemanlarının, tersinir çarpanlara kadar, yalnızca $M$'ye bağlı olduğunu ispatlar.
+@thm:snf-structure, bir esas ideal bölgesi üzerinde **sonlu üreteçli modüller için yapı teoremi**dir (structure theorem for finitely generated modules). $R$ içinde hesap yapabildiğimizde ispat yapıcıdır: üreteçleri seçin, bir sunum matrisi bulun ve onu Smith normal biçimine indirgeyin. @sec:snf-uniqueness, $s$ ve $d_i$ elemanlarının, tersinir çarpanlar farkıyla, yalnızca $M$'ye bağlı olduğunu ispatlar.
 
 ::: definition def:snf-invariant-factors (Modülün değişmez çarpanları)
-@thm:snf-structure içinde, her biri bir tersinir çarpana kadar belirli olan $d_1, \dots, d_t$ elemanlarına $M$ için **modülün değişmez çarpanları** (invariant factors of a module), $s$ tam sayısına da $M$'nin *rankı* denir.
+@thm:snf-structure içinde, her biri bir tersinir çarpan farkıyla belirli olan $d_1, \dots, d_t$ elemanlarına $M$ için **modülün değişmez çarpanları** (invariant factors of a module), $s$ tam sayısına da $M$'nin *rankı* denir.
 :::
 
 $\mathbb{Z}$ üzerinde $d_i$ elemanlarını pozitif alırız ve bunlar A3'teki değişmez çarpanlardır (@def:fab-invariant-factors). $F[x]$ üzerinde onları monik alırız. Bir matrisin $V_A$ modülü için bunlar, A2'deki (@def:rcf-invariant-factors) değişmez çarpanların $1$ olmayanlarıdır; Bölüm 10 bunu gösterir. $M$ serbest ise $M$'nin rankı serbest bir modülün rankı ile (@def:modh-rank) aynıdır, çünkü o zaman @thm:snf-uniqueness gereğince $t = 0$ olur.

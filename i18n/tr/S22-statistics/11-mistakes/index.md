@@ -15,7 +15,7 @@ Berkeley'in en büyük altı bölümünde 1973'te erkeklerin (boş noktalar) ve 
 @fig:mis-opening içindeki resim her bölümün oranlarını gösteriyor. Altı bölümün dördünde kadınların oranı daha yüksekti. A bölümünde kadınların %82'si, erkeklerin ise yalnızca %62'si kabul edildi. Yani toplamların karşılaştırması bir yönü gösterir, bölümlerin içindeki karşılaştırma ise ters yönü gösterir ya da neredeyse hiç fark göstermez. İki karşılaştırma da aynı doğru sayıları kullanır. Bu bölüm bunun nasıl olabildiğini açıklar. Ayrıca doğru sayıların yanlış sonuçlara götürdüğü başka yaygın yolları da bir araya getirir ve her birinin neden yanılttığını ispatlar.
 
 ::: note {for=teachers}
-Her kısım, öğrencilerin gazetelerde bulabileceği bir hatadan başlar, sonra onu açıklayan kısa bir önermeyi ispatlar. İspatlar yalnızca ağırlıklı ortalamayı, S21'in olasılık kurallarını ve kesirlerin cebirini kullanır. Berkeley verileri gerçektir; öteki veri kümeleri uydurmadır ve uydurma olarak işaretlenmiştir. Bölüm 7 ve 10, regresyonun ve testlerin kuramını verir; bu bölüm onların yanlış okunma biçimlerine bakar.
+Her kısım, öğrencilerin gazetelerde bulabileceği bir hatadan başlar, sonra onu açıklayan kısa bir önermeyi ispatlar. İspatlar yalnızca ağırlıklı ortalamayı, S21'in olasılık kurallarını ve kesirlerin cebirini kullanır. Berkeley verileri gerçektir; öteki veri kümeleri uydurmadır ve uydurma olarak işaretlenmiştir. Bölüm 7 ve 10, regresyonun ve testlerin teorisini verir; bu bölüm onların yanlış okunma biçimlerine bakar.
 :::
 
 ## Hedefler

@@ -72,12 +72,12 @@ $n$ kişi arasından seçilen, başkanı olan $k$ kişilik komiteleri iki yoldan
 $[n]$ kümesinin bir alt kümesi, hiçbir $i$ için hem $i$ hem $i + 1$ elemanını içermiyorsa ardışık iki elemanı yoktur.
 
 1. $[7]$ kümesinin ardışık iki elemanı olmayan 3 elemanlı alt kümelerini listeleyin.
-2. $[n]$ kümesinin ardışık iki elemanı olmayan bir $k$ elemanlı $\{a_1 < a_2 < \dots < a_k\}$ alt kümesi için $b_i = a_i - (i - 1)$ alın. $\{b_1, \dots, b_k\}$ kümesinin $[n - k + 1]$ kümesinin $k$ elemanlı bir alt kümesi olduğunu ve bu fonksiyonun bire bir örten olduğunu gösterin.
+2. $[n]$ kümesinin ardışık iki elemanı olmayan bir $k$ elemanlı $\{a_1 < a_2 < \dots < a_k\}$ alt kümesi için $b_i = a_i - (i - 1)$ alın. $\{b_1, \dots, b_k\}$ kümesinin $[n - k + 1]$ kümesinin $k$ elemanlı bir alt kümesi olduğunu ve bu fonksiyonun birebir örten olduğunu gösterin.
 3. Bu tür alt kümelerin sayısının $\binom{n - k + 1}{k}$ olduğu sonucuna varın.
 :::
 
 ::: exercise exr:sel-multiset-shift {level=3}
-@thm:stars-and-bars için ikinci bir ispat verin. $[n]$ üzerindeki bir $k$-çoklu kümeyi $a_1 \le a_2 \le \dots \le a_k$ diye yazın ve onu $\{a_1, a_2 + 1, a_3 + 2, \dots, a_k + k - 1\}$ kümesine gönderin. Bunun, $[n]$ üzerindeki $k$-çoklu kümelerden $[n + k - 1]$ kümesinin $k$ elemanlı alt kümelerine bire bir örten bir fonksiyon olduğunu gösterin.
+@thm:stars-and-bars için ikinci bir ispat verin. $[n]$ üzerindeki bir $k$-çoklu kümeyi $a_1 \le a_2 \le \dots \le a_k$ diye yazın ve onu $\{a_1, a_2 + 1, a_3 + 2, \dots, a_k + k - 1\}$ kümesine gönderin. Bunun, $[n]$ üzerindeki $k$-çoklu kümelerden $[n + k - 1]$ kümesinin $k$ elemanlı alt kümelerine birebir örten bir fonksiyon olduğunu gösterin.
 :::
 
 ::: exercise exr:sel-multinomial-recurrence {level=3}
@@ -103,9 +103,9 @@ $[n]$ kümesinin permütasyonlarını sözlük sırasıyla, 1'den başlayarak nu
 :::
 
 ::: exercise exr:sel-injections-lean {level=2 lean=true}
-Mathlib ile Lean'de `α ↪ β`, `α` tipinden `β` tipine bire bir fonksiyonların tipidir ve `Nat.descFactorial n k`, $n^{\underline{k}}$ değeridir. `Fintype.card_embedding_eq` teoremi `Fintype.card (α ↪ β) = (Fintype.card β).descFactorial (Fintype.card α)` olduğunu söyler.
+Mathlib ile Lean'de `α ↪ β`, `α` tipinden `β` tipine birebir fonksiyonların tipidir ve `Nat.descFactorial n k`, $n^{\underline{k}}$ değeridir. `Fintype.card_embedding_eq` teoremi `Fintype.card (α ↪ β) = (Fintype.card β).descFactorial (Fintype.card α)` olduğunu söyler.
 
-1. `Fin 3` tipinden `Fin 8` tipine bire bir fonksiyonların sayısının 336 olduğunu ispatlayın.
+1. `Fin 3` tipinden `Fin 8` tipine birebir fonksiyonların sayısının 336 olduğunu ispatlayın.
 2. @thm:count-injections teoremini `Fin k ↪ Fin n` için ifade edin ve ispatlayın.
 :::
 

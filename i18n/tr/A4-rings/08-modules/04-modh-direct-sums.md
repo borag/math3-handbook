@@ -27,7 +27,7 @@ $N$ ve $K$, $M$'nin alt modülleri olsun ve $N + K = M$, $N \cap K = 0$ olsun. O
 :::
 
 ::: proof
-$\alpha$ bir homomorfizmadır ve $N + K = M$ olduğu için örtendir. $\alpha(n, k) = 0$ ise $n = -k$ elemanı $N \cap K = 0$ içinde yer alır, yani $n = k = 0$ olur. Böylece $\alpha$ bire birdir (@prop:modh-kernel-image). Son cümle, $\alpha$'nın bire bir örten olduğunu yeniden söyler.
+$\alpha$ bir homomorfizmadır ve $N + K = M$ olduğu için örtendir. $\alpha(n, k) = 0$ ise $n = -k$ elemanı $N \cap K = 0$ içinde yer alır, yani $n = k = 0$ olur. Böylece $\alpha$ birebirdir (@prop:modh-kernel-image). Son cümle, $\alpha$'nın birebir örten olduğunu yeniden söyler.
 :::
 
 $N + K = M$ ve $N \cap K = 0$ olduğunda $M = N \oplus K$ yazarız ve buna iç direkt toplam deriz. O zaman $K$, $N$'nin bir *tümleyeni*dir ve $N$, $M$'nin bir *direkt toplam terimi*dir.

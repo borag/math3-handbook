@@ -123,7 +123,7 @@ example : Nat.stirlingSecond 6 3 = 90 := by decide
 
 example : Nat.stirlingFirst 5 2 = 50 := by decide
 ```
-4. $b_i = \pi(a_i)$ olsun. O zaman $\tau(b_i) = \pi \sigma \pi^{-1} \pi(a_i) = \pi(\sigma(a_i)) = \pi(a_{i+1})= b_{i+1}$ ve $a_{\ell+1} = a_1$. $\pi$ bire bir olduğu için $b_i$'ler farklıdır. Böylece $(b_1 \; \cdots \; b_\ell)$, $\tau$'nun uzunluğu $\ell$ olan bir devridir. $\pi$, $\sigma$'nın devirlerini bu şekilde $\tau$'nun devirlerine taşıdığı için $\sigma$ ile $\tau$'nun devir tipi aynıdır.
+4. $b_i = \pi(a_i)$ olsun. O zaman $\tau(b_i) = \pi \sigma \pi^{-1} \pi(a_i) = \pi(\sigma(a_i)) = \pi(a_{i+1})= b_{i+1}$ ve $a_{\ell+1} = a_1$. $\pi$ birebir olduğu için $b_i$'ler farklıdır. Böylece $(b_1 \; \cdots \; b_\ell)$, $\tau$'nun uzunluğu $\ell$ olan bir devridir. $\pi$, $\sigma$'nın devirlerini bu şekilde $\tau$'nun devirlerine taşıdığı için $\sigma$ ile $\tau$'nun devir tipi aynıdır.
 :::
 
 ::: hint exr:ptn-stirling-binomial

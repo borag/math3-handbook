@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## İdeallerden genişletmek
 
-$\mathbb{Z}/4$ halkası kendi üzerinde injektif modül müdür? Tanım her bire bir $A \to B$ dönüşümü hakkında soru sorar ve hepsini kontrol edemeyiz. Baer, $B = R$ almanın ve $A$ olarak bir ideal seçmenin yeterli olduğunu gösterdi. $\mathbb{Z}/4$ halkasının idealleri $0$, $(2) = \{0, 2\}$ ve $\mathbb{Z}/4$'tür. Bir $f: (2) \to \mathbb{Z}/4$ doğrusal dönüşümü $y = f(2)$ ile belirlenir ve $2y = f(4) = f(0) = 0$ olduğundan $y = 0$ ya da $y = 2$ olur. $y = 0$ ise $f$, $0$ dönüşümünün kısıtlamasıdır. $y = 2$ ise $f$, birim dönüşümün kısıtlamasıdır. Yani bir idealden tanımlı her dönüşüm $\mathbb{Z}/4$'e genişler ve aşağıdaki teorem $\mathbb{Z}/4$ halkasının injektif olduğunu gösterir.
+$\mathbb{Z}/4$ halkası kendi üzerinde injektif modül müdür? Tanım her birebir $A \to B$ dönüşümü hakkında soru sorar ve hepsini kontrol edemeyiz. Baer, $B = R$ almanın ve $A$ olarak bir ideal seçmenin yeterli olduğunu gösterdi. $\mathbb{Z}/4$ halkasının idealleri $0$, $(2) = \{0, 2\}$ ve $\mathbb{Z}/4$'tür. Bir $f: (2) \to \mathbb{Z}/4$ doğrusal dönüşümü $y = f(2)$ ile belirlenir ve $2y = f(4) = f(0) = 0$ olduğundan $y = 0$ ya da $y = 2$ olur. $y = 0$ ise $f$, $0$ dönüşümünün kısıtlamasıdır. $y = 2$ ise $f$, birim dönüşümün kısıtlamasıdır. Yani bir idealden tanımlı her dönüşüm $\mathbb{Z}/4$'e genişler ve aşağıdaki teorem $\mathbb{Z}/4$ halkasının injektif olduğunu gösterir.
 
 $\mathbb{Z}/4$-modülü $\mathbb{Z}/2$ bu sınamadan geçemez. $f(2) = 1$ olan $f: (2) \to \mathbb{Z}/2$ dönüşümü doğrusaldır, çünkü $\mathbb{Z}/4$ içinde $r \cdot 2 = 0$ yalnızca çift $r$ için olur. Bir $g$ genişlemesi için $g(2) = 2g(1) = 0 \neq 1$ olurdu.
 
@@ -19,7 +19,7 @@ $R$ bir halka ve $E$ bir sol $R$-modül olsun. O zaman $E$, ancak ve ancak $R$'n
 Koşulun iki biçimi birbirine denktir, çünkü bir $R$-doğrusal $g: R \to E$ dönüşümü $r \mapsto r\,g(1)$ biçimindedir. Dolayısıyla $g$, ancak ve ancak $e = g(1)$ için $I$ üzerinde $f(a) = ae$ ise $f$'yi genişletir.
 
 ::: proof
-Koşul, tanımın $A = I$, $B = R$ durumudur, bu yüzden her injektif modül bu koşulu sağlar. Tersine, koşulun sağlandığını varsayın. $i: A \to B$ bire bir ve $f: A \to E$ olsun. $A$ yerine $i(A)$ alırız; böylece $A \subseteq B$ olur ve $i$ içerme dönüşümüdür.
+Koşul, tanımın $A = I$, $B = R$ durumudur, bu yüzden her injektif modül bu koşulu sağlar. Tersine, koşulun sağlandığını varsayın. $i: A \to B$ birebir ve $f: A \to E$ olsun. $A$ yerine $i(A)$ alırız; böylece $A \subseteq B$ olur ve $i$ içerme dönüşümüdür.
 
 Kısmi genişleme, $A \subseteq C \subseteq B$ olan bir $C$ alt modülü ile $A$ üzerinde $f$ ile uyuşan bir $h: C \to E$ doğrusal dönüşümünden oluşan $(C, h)$ ikilisidir. $C \subseteq C'$ ve $h'$, $C$ üzerinde $h$ ile uyuşuyorsa $(C, h) \leq (C', h')$ yazın. $(A, f)$ ikilisi bir kısmi genişlemedir. $(C_k, h_k)$ kısmi genişlemelerden oluşan bir zincir olsun. $C_k$'lerin birleşimi olan $C$ bir alt modüldür, çünkü $C$'nin herhangi iki elemanı tek bir $C_k$ içinde yer alır. $c \in C_k$ için $h(c) = h_k(c)$ alın. Bu, $k$'ye bağlı değildir, çünkü $h_k$'ler kesiştikleri yerde uyuşur. Böylece $(C, h)$ zincirin bir üst sınırıdır. Zorn lemması (@thm:fld-zorn) gereğince maksimal bir $(C, h)$ kısmi genişlemesi vardır.
 

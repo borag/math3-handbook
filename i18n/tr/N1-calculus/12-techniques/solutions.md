@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:tech-gaussian
 1. $[-b, b]$ üzerinde $u = 2x$ değişken değiştirmesini yapın (@cor:ftc-linear-substitution). İntegral $\tfrac12 \int_{-\infty}^\infty e^{-u^2} \, du = \frac{\sqrt \pi}{2}$ olur.
-2. $-\tfrac12 e^{-x^2}$ bir ters türevdir, dolayısıyla integral $\tfrac12$'dir. $x$ çarpanı, $-2$ sabitine kadar, iç fonksiyon $-x^2$'nin türevidir, bu yüzden $e^{g} g'$ kuralı uygulanır. $x$ çarpanı olmadan kapalı formda bir ters türev yoktur.
+2. $-\tfrac12 e^{-x^2}$ bir ters türevdir, dolayısıyla integral $\tfrac12$'dir. $x$ çarpanı, $-2$ sabiti farkıyla, iç fonksiyon $-x^2$'nin türevidir, bu yüzden $e^{g} g'$ kuralı uygulanır. $x$ çarpanı olmadan kapalı formda bir ters türev yoktur.
 3. Lemma, 0'ı içeren açık aralık $J = (-T, T)$ üzerinde uygulanır ve @prop:zero-derivative-constant, $\mathbb{R}$ üzerinde uygulanır. İkisi de $t$'nin 0'ın iki yanında olmasını ister. İspat negatif $t$'den kaçınabilir: $[0, T]$ üzerinde $G$ ve $H$ fonksiyonları süreklidir ve $(0, T)$ üzerindeki türevlerinin toplamı 0'dır, bu yüzden ortalama değer teoremi $t \in [0, T]$ için $G(t) + H(t) = G(0) + H(0)$ verir.
 :::
 

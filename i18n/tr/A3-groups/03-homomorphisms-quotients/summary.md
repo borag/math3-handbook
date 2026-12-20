@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Homomorfizma, $\varphi(ab) = \varphi(a)\varphi(b)$ koşulunu sağlayan bir fonksiyondur (@def:hom-homomorphism). $e$'yi $e$'ye, tersleri terslere gönderir. Örnekler $\det$, $\operatorname{sgn}$, $\exp$, $n$ modülünde indirgeme ve $k \mapsto g^k$ fonksiyonlarıdır.
-- Bir homomorfizmanın çekirdeği ve görüntüsü alt gruptur. $\varphi$'nin lifleri çekirdeğin yan kümeleridir. Bu yüzden $\varphi$, ancak ve ancak çekirdeği $\{e\}$ ise bire birdir ve sonlu $G$ için $|G| = |\ker \varphi| \cdot |\operatorname{im} \varphi|$ olur.
+- Bir homomorfizmanın çekirdeği ve görüntüsü alt gruptur. $\varphi$'nin lifleri çekirdeğin yan kümeleridir. Bu yüzden $\varphi$, ancak ve ancak çekirdeği $\{e\}$ ise birebirdir ve sonlu $G$ için $|G| = |\ker \varphi| \cdot |\operatorname{im} \varphi|$ olur.
 - Otomorfizma, $G$'nin kendisiyle olan bir izomorfizmasıdır ve $\operatorname{Aut}(\mathbb{Z}/n) \cong U(n)$ olur. $c_g(x) = gxg^{-1}$ eşlemesi bir otomorfizmadır ve $g \mapsto c_g$ bir homomorfizmadır. Çekirdeği $Z(G)$ merkezidir, görüntüsü $\operatorname{Inn}(G)$'dir.
 - Bir $N$ alt grubu, her $g$ için $gNg^{-1} = N$ ise ya da sol ve sağ yan kümeleri aynıysa normaldir. Çekirdekler, merkezler ve indeksi 2 olan alt gruplar normaldir. Normal bir alt grubun normal alt grubu normal olmak zorunda değildir. Üreteçleri test etmek yeter (@alg:hom-normal-test).
 - Normal bir $N$ alt grubu için yan kümeler, $(aN)(bN) = abN$ kuralıyla bölüm grubunu oluşturur ve bu kural yalnızca $N$ normal olduğunda iyi tanımlıdır. Normal alt gruplar tam olarak çekirdeklerdir.

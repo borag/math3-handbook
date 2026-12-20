@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir kuvvet serisi, yakınsaklık diskinde bir holomorf fonksiyon tanımlar ve seri çoğu zaman fonksiyon hakkında diskin dışında hiçbir şey söylemez. $\sum z^n$ geometrik serisi yalnızca $|z| < 1$ için yakınsar, ama toplamı olan $\frac{1}{1 - z}$ fonksiyonu $\mathbb{C} \setminus \{1\}$ kümesinde holomorftur. Özdeşlik teoremi, verilen bir bölgeye böyle en çok bir genişletmenin olabileceğini söyler. Bu bölüm fikri kesin hâle getirir ve sayı kuramının ve analizin iki fonksiyonuna uygular.
+Bir kuvvet serisi, yakınsaklık diskinde bir holomorf fonksiyon tanımlar ve seri çoğu zaman fonksiyon hakkında diskin dışında hiçbir şey söylemez. $\sum z^n$ geometrik serisi yalnızca $|z| < 1$ için yakınsar, ama toplamı olan $\frac{1}{1 - z}$ fonksiyonu $\mathbb{C} \setminus \{1\}$ kümesinde holomorftur. Özdeşlik teoremi, verilen bir bölgeye böyle en çok bir genişletmenin olabileceğini söyler. Bu bölüm fikri kesin hâle getirir ve sayı teorisinin ve analizin iki fonksiyonuna uygular.
 
 Birinci fonksiyon, N1'den bilinen [[gamma-function]]. Euler integrali onu yalnızca $\operatorname{Re} z > 0$ için tanımlar. $\Gamma(z + 1) = z \Gamma(z)$ kuralı ise onu, $0, -1, -2, \dots$ tam sayıları dışında bütün düzleme taşır. İkincisi, yalnızca $\operatorname{Re} s > 1$ için yakınsayan $\zeta(s) = \sum n^{-s}$ zeta fonksiyonudur. Riemann onu $\mathbb{C} \setminus \{1\}$ kümesine devam ettirdi ve $s$ ile $1 - s$ arasında bir simetri buldu. Devam ettirilmiş fonksiyonun sıfırları asalların dağılımını belirler. @fig:gz-opening içindeki resim, şimdiye kadar bulunan bütün sıfırların üzerinde yer aldığı $\operatorname{Re} s = \frac12$ doğrusunda $|\zeta|$ değerini gösteriyor.
 

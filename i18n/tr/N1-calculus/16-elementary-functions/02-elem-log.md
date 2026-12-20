@@ -13,7 +13,7 @@ $\exp$ fonksiyonunun tersi olan $\ln : (0, \infty) \to \mathbb{R}$ fonksiyonuna 
 $$ \exp(\ln y) = y \quad\text{şu değerler için: } y > 0, \qquad \ln(\exp x) = x \quad\text{şu gerçek sayıların her biri için: } x . $$ {#eq:elem-log-inverse}
 :::
 
-Tanım sağlamdır. $\exp$ kesin artandır (@prop:elem-exp-positive), bu yüzden bire birdir ve görüntüsü $(0, \infty)$ aralığıdır (@prop:elem-exp-image). Böylece her $y > 0$, tek bir $x$ için $\exp x$ olur. @thm:continuous-inverse gereğince $\ln$, $(0, \infty)$ üzerinde sürekli ve kesin artandır. @fig:elem-exp-log içinde görüldüğü gibi grafiği, $\exp$ grafiğinin $y = x$ doğrusuna göre yansımasıdır. $\exp 0 = 1$ ve $\exp 1 = e$ olduğundan $\ln 1 = 0$ ve $\ln e = 1$ bulunur.
+Tanım sağlamdır. $\exp$ kesin artandır (@prop:elem-exp-positive), bu yüzden birebirdir ve görüntüsü $(0, \infty)$ aralığıdır (@prop:elem-exp-image). Böylece her $y > 0$, tek bir $x$ için $\exp x$ olur. @thm:continuous-inverse gereğince $\ln$, $(0, \infty)$ üzerinde sürekli ve kesin artandır. @fig:elem-exp-log içinde görüldüğü gibi grafiği, $\exp$ grafiğinin $y = x$ doğrusuna göre yansımasıdır. $\exp 0 = 1$ ve $\exp 1 = e$ olduğundan $\ln 1 = 0$ ve $\ln e = 1$ bulunur.
 
 Birçok kitap $\ln$ yerine $\log$ yazar. Bu kitapta $\ln$ doğal logaritmadır. Başka bir tabanın logaritması tabanı da taşır, örneğin $\log_{10}$.
 

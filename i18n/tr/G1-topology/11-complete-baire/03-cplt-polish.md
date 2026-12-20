@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Analiz ve olasılık, $\mathbb{R}^n$, Cantor kümesi ve sürekli fonksiyonların uzayları gibi uzaylarda çalışır. Bu uzaylar tamdır ve sayılabilir bir yoğun kümeleri vardır. Böyle bir uzayın topolojisi, betimleyici küme kuramının konusudur.
+Analiz ve olasılık, $\mathbb{R}^n$, Cantor kümesi ve sürekli fonksiyonların uzayları gibi uzaylarda çalışır. Bu uzaylar tamdır ve sayılabilir bir yoğun kümeleri vardır. Böyle bir uzayın topolojisi, betimleyici küme teorisinin konusudur.
 
 ::: definition def:cplt-polish (Polonya uzayı)
 [[separable-space|Ayrılabilir]] ve tam metriklenebilir bir uzaya **Polonya uzayı** (Polish space) denir.
@@ -20,7 +20,7 @@ $\mathbb{R}^n$, $[0, 1]$, Cantor kümesi ve Hilbert küpü Polonya uzaylarıdır
 $\mathbb{N} = \{ 0, 1, 2, \dots \}$ ayrık uzayının sayılabilir sonsuz sayıda kopyasının çarpımı olan $\mathcal{N} = \mathbb{N}^{\mathbb{N}}$ uzayına **dizilerin Baire uzayı** (Baire space of sequences) denir. Noktaları, doğal sayıların $x = (x_0, x_1, x_2, \dots)$ dizileridir.
 :::
 
-Betimleyici küme kuramı $\mathcal{N}$ uzayına Baire uzayı der. Onu @def:baire-space içindeki Baire uzaylarından ayırmak için “dizilerin” sözünü ekleriz. $s = (s_0, \dots, s_{k - 1})$ sonlu dizisi için *silindir* $N_s$, $s$ ile başlayan $x \in \mathcal{N}$ noktalarının kümesidir. Silindirler çarpım topolojisinin temel açık kümeleridir ve aynı zamanda kapalıdır: $N_s$ kümesinin tümleyeni, uzunluğu $k$ olan ve $t \ne s$ koşulunu sağlayan $t$ dizileri için $N_t$ silindirlerinin birleşimidir. Sonlu diziler bir ağaç oluşturur ve $\mathcal{N}$ uzayının bir noktası bu ağacın sonsuz bir dalıdır (@fig:cplt-opening).
+Betimleyici küme teorisi $\mathcal{N}$ uzayına Baire uzayı der. Onu @def:baire-space içindeki Baire uzaylarından ayırmak için “dizilerin” sözünü ekleriz. $s = (s_0, \dots, s_{k - 1})$ sonlu dizisi için *silindir* $N_s$, $s$ ile başlayan $x \in \mathcal{N}$ noktalarının kümesidir. Silindirler çarpım topolojisinin temel açık kümeleridir ve aynı zamanda kapalıdır: $N_s$ kümesinin tümleyeni, uzunluğu $k$ olan ve $t \ne s$ koşulunu sağlayan $t$ dizileri için $N_t$ silindirlerinin birleşimidir. Sonlu diziler bir ağaç oluşturur ve $\mathcal{N}$ uzayının bir noktası bu ağacın sonsuz bir dalıdır (@fig:cplt-opening).
 
 $x \ne y$ için $x_n \ne y_n$ olan en küçük indis $n$ olsun ve $d(x, y) = 2^{-n}$ alın; $d(x, x) = 0$ alın. $x$ merkezli $2^{-k}$ yarıçaplı yuvar, $N_{(x_0, \dots, x_k)}$ silindiridir. Yani $d$ uyumlu bir metriktir. Bu metrik tamdır. $(x^{(m)})$ bir Cauchy dizisiyse, her $n$ için $x^{(m)}_n$ koordinatları büyük $m$ değerlerinde sabittir ve dizi, bu sabit değerlerin oluşturduğu noktaya yakınsar. Belli bir indisten sonra $0$ olan diziler sayılabilir bir yoğun küme oluşturur. Yani $\mathcal{N}$ bir Polonya uzayıdır.
 
@@ -33,7 +33,7 @@ $x$ noktasını, kısmi bölümleri $x_0 + 1, x_1 + 1, x_2 + 1, \dots$ olan irra
 :::
 
 ::: proof
-Açılımın tekliği gereğince dönüşüm bire bir örtendir. İlk kısmi bölümleri $a_1, \dots, a_k$ olan sayılar, $I(a_1, \dots, a_k)$ açık aralığının irrasyonellerini oluşturur. $k = 1$ için bu aralık $(1/(a_1 + 1), 1/a_1)$ aralığıdır ve her adımda sonraki bölümün aralığı, aynı biçimde bir alt aralıktır (@fig:cplt-continued-fraction). Yani $\Phi$ her silindiri bir açık aralığın irrasyonellerinin kümesinin üzerine gönderir ve $\Phi^{-1}$ süreklidir. Uç noktaların paydaları en az Fibonacci sayıları kadar hızlı büyüdüğünden, $k$'inci adımın aralıklarının uzunlukları en çok $2^{-(k - 1)}$ olur. Yani $x$ ve $\varepsilon > 0$ için öyle bir $k$ vardır ki $\Phi(N_{(x_0, \dots, x_k)})$, $\Phi(x)$ merkezli $\varepsilon$-aralığının içinde kalır ve $\Phi$ süreklidir.
+Açılımın tekliği gereğince dönüşüm birebir örtendir. İlk kısmi bölümleri $a_1, \dots, a_k$ olan sayılar, $I(a_1, \dots, a_k)$ açık aralığının irrasyonellerini oluşturur. $k = 1$ için bu aralık $(1/(a_1 + 1), 1/a_1)$ aralığıdır ve her adımda sonraki bölümün aralığı, aynı biçimde bir alt aralıktır (@fig:cplt-continued-fraction). Yani $\Phi$ her silindiri bir açık aralığın irrasyonellerinin kümesinin üzerine gönderir ve $\Phi^{-1}$ süreklidir. Uç noktaların paydaları en az Fibonacci sayıları kadar hızlı büyüdüğünden, $k$'inci adımın aralıklarının uzunlukları en çok $2^{-(k - 1)}$ olur. Yani $x$ ve $\varepsilon > 0$ için öyle bir $k$ vardır ki $\Phi(N_{(x_0, \dots, x_k)})$, $\Phi(x)$ merkezli $\varepsilon$-aralığının içinde kalır ve $\Phi$ süreklidir.
 :::
 
 ::: figure fig:cplt-continued-fraction {fig=g1-cplt-continued-fraction width=1.0}

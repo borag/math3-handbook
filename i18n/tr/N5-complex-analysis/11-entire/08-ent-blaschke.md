@@ -31,7 +31,7 @@ $f$, $\bar{\mathbb{D}}$ üzerinde sürekli, $\mathbb{D}$ üzerinde holomorf olsu
 :::
 
 ::: proof
-Süreklilik gereğince $1 - \delta \le |z| \le 1$ dairesel halkasında $|f| > \frac{1}{2}$'dir. Dolayısıyla $f$'nin sıfırları kompakt $|z| \le 1 - \delta$ diskinde bulunur. $f$ her yerde $0$ olmadığından sıfırlar ayrıktır (@prop:cif-zeros-isolated), yani sonlu sayıdadır. Hiç sıfır yoksa $B = 1$ alın. Aksi hâlde $B$, $f$'nin sıfırlarına mertebeleri kadar tekrarlanarak sahip olan sonlu Blaschke çarpımı olsun ve $\theta = 0$ alın.
+Süreklilik gereğince $1 - \delta \le |z| \le 1$ dairesel halkasında $|f| > \frac{1}{2}$'dir. Dolayısıyla $f$'nin sıfırları kompakt $|z| \le 1 - \delta$ diskinde bulunur. $f$ her yerde $0$ olmadığından sıfırlar yalıtılmıştır (@prop:cif-zeros-isolated), yani sonlu sayıdadır. Hiç sıfır yoksa $B = 1$ alın. Aksi hâlde $B$, $f$'nin sıfırlarına mertebeleri kadar tekrarlanarak sahip olan sonlu Blaschke çarpımı olsun ve $\theta = 0$ alın.
 
 $f/B$ ve $B/f$ oranları, @prop:cif-factor gereğince sıfırlarda kaldırılabilir tekil noktalara sahiptir ve $\mathbb{D}$ içinde sıfırı yoktur. Bunlar $\bar{\mathbb{D}}$ üzerinde süreklidir ve çember üzerinde modülleri $1$'dir. Maksimum modül ilkesi (@cor:cif-maximum-boundary) gereğince $\mathbb{D}$ üzerinde $|f/B| \le 1$ ve $|B/f| \le 1$'dir. Böylece $|f/B| = 1$ olur ve @prop:hol-modulus-constant gereğince $f/B$ bir $e^{i\theta}$ sabitidir.
 

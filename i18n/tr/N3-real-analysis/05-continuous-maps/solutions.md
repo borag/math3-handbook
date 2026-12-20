@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:mcont-continuity
 1. $(x, y) \mapsto x$ ve $(x, y) \mapsto y$ dönüşümleri @ex:mcont-coordinates gereğince süreklidir, bu yüzden $x^2 y$ ve $xy$ çarpımları @prop:mcont-composition gereğince süreklidir. Sinüs $\mathbb{R}$ üzerinde süreklidir, bu yüzden $\sin(xy)$ sürekli dönüşümlerin bir bileşkesidir ve fark süreklidir.
-2. $x_n = -1/n$ alın. O zaman $x_n \to 0$ ve $f(x_n) = 0$ olur, oysa $f(0) = 1$'dir. $\mathbb{Z}$'nin her noktası $\mathbb{Z}$ içinde izoledir, bu yüzden $\mathbb{Z}$ üzerindeki her dönüşüm süreklidir ve özellikle $f$'nin kısıtlaması da süreklidir.
+2. $x_n = -1/n$ alın. O zaman $x_n \to 0$ ve $f(x_n) = 0$ olur, oysa $f(0) = 1$'dir. $\mathbb{Z}$'nin her noktası $\mathbb{Z}$ içinde yalıtılmıştır, bu yüzden $\mathbb{Z}$ üzerindeki her dönüşüm süreklidir ve özellikle $f$'nin kısıtlaması da süreklidir.
 3. Her $t$ için $f(t) \le g(t) + d_\infty(f, g) \le \max g + d_\infty(f, g)$ olur, bu yüzden $\max f \le \max g + d_\infty(f, g)$ bulunur. $f$ ile $g$ yer değiştirince $|\max f - \max g| \le d_\infty(f, g)$ olur ve $\delta = \varepsilon$ işe yarar.
 :::
 
@@ -21,15 +21,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mcont-homeomorphisms
-1. $x \mapsto 1/x$ dönüşümü $(0, 1)$'den $(1, \infty)$'un üzerine sürekli bir bire bir örten dönüşümdür ve kendi tersidir. Üstel fonksiyon $\mathbb{R}$'yi $(0, \infty)$'un üzerine götürür ve tersi olan $\log$ süreklidir.
-2. $f(x) = x^3$ fonksiyonu süreklidir, artandır ve $\mathbb{R}$'yi $\mathbb{R}$'nin üzerine götürür. Tersi olan küpkök, @thm:continuous-inverse gereğince süreklidir. $f$ bire bir olduğundan $d(x, y) = |f(x) - f(y)|$ bir metriktir ve $f$, $(\mathbb{R}, d)$ uzayından $(\mathbb{R}, |x - y|)$ uzayı üzerine bir izometridir. Böylece $d$-açık kümeler, olağan açık kümelerin $f$ altındaki ters görüntüleridir. $f$ olağan metrik için bir homeomorfizma olduğundan bunlar olağan açık kümelerdir.
-3. Homeomorfizma bire bir örten bir dönüşümdür, bu yüzden sonlu bir uzaya homeomorf olan uzay sonludur, sayılabilir bir uzaya homeomorf olan uzay da sayılabilirdir. Her yuvarın sonlu olması özelliği topolojik değildir. $\mathbb{Z}$ ve $\{ 1/n : n \ge 1 \}$ uzaylarında yalnızca izole noktalar vardır, bu yüzden bunlardaki her küme açıktır ve aralarındaki her bire bir örten dönüşüm bir homeomorfizmadır. $\mathbb{Z}$'de her yuvar sonludur, ikinci uzayın $B(1, 1)$ yuvarı ise bütün noktalarını içerir.
+1. $x \mapsto 1/x$ dönüşümü $(0, 1)$'den $(1, \infty)$'un üzerine sürekli bir birebir örten dönüşümdür ve kendi tersidir. Üstel fonksiyon $\mathbb{R}$'yi $(0, \infty)$'un üzerine götürür ve tersi olan $\log$ süreklidir.
+2. $f(x) = x^3$ fonksiyonu süreklidir, artandır ve $\mathbb{R}$'yi $\mathbb{R}$'nin üzerine götürür. Tersi olan küpkök, @thm:continuous-inverse gereğince süreklidir. $f$ birebir olduğundan $d(x, y) = |f(x) - f(y)|$ bir metriktir ve $f$, $(\mathbb{R}, d)$ uzayından $(\mathbb{R}, |x - y|)$ uzayı üzerine bir izometridir. Böylece $d$-açık kümeler, olağan açık kümelerin $f$ altındaki ters görüntüleridir. $f$ olağan metrik için bir homeomorfizma olduğundan bunlar olağan açık kümelerdir.
+3. Homeomorfizma birebir örten bir dönüşümdür, bu yüzden sonlu bir uzaya homeomorf olan uzay sonludur, sayılabilir bir uzaya homeomorf olan uzay da sayılabilirdir. Her yuvarın sonlu olması özelliği topolojik değildir. $\mathbb{Z}$ ve $\{ 1/n : n \ge 1 \}$ uzaylarında yalnızca yalıtılmış noktalar vardır, bu yüzden bunlardaki her küme açıktır ve aralarındaki her birebir örten dönüşüm bir homeomorfizmadır. $\mathbb{Z}$'de her yuvar sonludur, ikinci uzayın $B(1, 1)$ yuvarı ise bütün noktalarını içerir.
 :::
 
 ::: answer chk:mcont-compact
 1. Cauchy-Schwarz eşitsizliği gereğince disk üzerinde $|x + y| \le \sqrt 2 \sqrt{x^2 + y^2} \le \sqrt 2$ olur. Yani en büyük değer $(1/\sqrt 2, 1/\sqrt 2)$ noktasında $\sqrt 2$, en küçük değer $(-1/\sqrt 2, -1/\sqrt 2)$ noktasında $-\sqrt 2$'dir.
 2. @thm:mcont-extreme-value gereğince $f$'nin bir en küçük değeri $c = f(p)$ vardır ve $c > 0$'dır. $(0, 1]$ üzerinde bu geçerli değildir: $f(x) = x$ pozitiftir ama infimumu $0$'dır.
-3. $(t_n)$, $[0, 2\pi)$ içinde bir dizi olsun. Bir alt dizi, olağan metrik için bir $t \in [0, 2\pi]$ değerine yakınsar. $t < 2\pi$ ise $d(s, t) \le |s - t|$ olduğundan $d$ için de $t$'ye yakınsar. $t = 2\pi$ ise bu alt dizi boyunca $d(t_n, 0) = 2\pi - t_n \to 0$ olur. Yani uzay dizisel kompakttır. $f$ dönüşümü $S$'nin üzerine bire bir örtendir ve bir kiriş yaydan uzun olmadığı için $|f(s) - f(t)| \le d(s, t)$ olur. @thm:mcont-compact-bijection gereğince $f$ bir homeomorfizmadır.
+3. $(t_n)$, $[0, 2\pi)$ içinde bir dizi olsun. Bir alt dizi, olağan metrik için bir $t \in [0, 2\pi]$ değerine yakınsar. $t < 2\pi$ ise $d(s, t) \le |s - t|$ olduğundan $d$ için de $t$'ye yakınsar. $t = 2\pi$ ise bu alt dizi boyunca $d(t_n, 0) = 2\pi - t_n \to 0$ olur. Yani uzay dizisel kompakttır. $f$ dönüşümü $S$'nin üzerine birebir örtendir ve bir kiriş yaydan uzun olmadığı için $|f(s) - f(t)| \le d(s, t)$ olur. @thm:mcont-compact-bijection gereğince $f$ bir homeomorfizmadır.
 :::
 
 ::: answer chk:mcont-uniform
@@ -119,7 +119,7 @@ example {X Y : Type*} [MetricSpace X] [MetricSpace Y] {f : X → Y} (hf : Contin
 
 ::: solution exr:mcont-closed-map
 1. $F$, kompakt $K$ uzayında kapalı olsun. O zaman $F$ kompakttır (@prop:cpt-closed-subset), yani $f(F)$ kompakttır (@thm:mcont-compact-image) ve kapalıdır (@prop:cpt-closed-bounded).
-2. Tersi $g$ olan bire bir örten bir $f$ için $g^{-1}(F)$ ters görüntüsü $f(F)$'tir. $f$ kapalı ise $g$ altında kapalı kümelerin ters görüntüleri kapalıdır ve $g$ süreklidir. 1. maddeyle birlikte bu, @thm:mcont-compact-bijection teoremini verir.
+2. Tersi $g$ olan birebir örten bir $f$ için $g^{-1}(F)$ ters görüntüsü $f(F)$'tir. $f$ kapalı ise $g$ altında kapalı kümelerin ters görüntüleri kapalıdır ve $g$ süreklidir. 1. maddeyle birlikte bu, @thm:mcont-compact-bijection teoremini verir.
 3. $[\pi, 2\pi)$ kümesi, $[0, 2\pi)$ ile kapalı $[\pi, 2\pi]$ kümesinin kesişimi olarak $[0, 2\pi)$ içinde kapalıdır. Görüntüsü, $(1, 0)$ noktası çıkarılmış çemberin alt yarısıdır. Bu nokta $f(2\pi - 1/n)$ dizisinin limitidir, yani görüntü kapalı değildir.
 4. $xy = 1$ hiperbolü kapalıdır ve izdüşümü, kapalı olmayan $\mathbb{R} \setminus \{ 0 \}$ kümesidir. $K$ kompakt, $F$ de $\mathbb{R} \times K$ içinde kapalı olsun ve $(x_n, k_n) \in F$ iken $x_n \to x$ olsun. $(k_n)$'nin bir alt dizisi bir $k \in K$ değerine yakınsar. Bu alt dizi boyunca $(x_n, k_n) \to (x, k)$ olur, yani $(x, k) \in F$'tir ve $x$, $F$'nin izdüşümünde yer alır.
 :::
@@ -132,7 +132,7 @@ example {X Y : Type*} [MetricSpace X] [MetricSpace Y] {f : X → Y} (hf : Contin
 
 ::: solution exr:mcont-circle-interval
 1. $h$ örten olduğundan $h(a) = 0$ ve $h(b) = 1$ olan $a, b \in S$ noktaları vardır. Bunlar $p$'den farklıdır ve çemberi iki yaya böler; bu yaylardan biri $p$'yi içermez. $\gamma$, bu yay boyunca $a$'dan $b$'ye gitsin; uygun açılar için $t \mapsto (\cos(\theta_0 + t\theta), \sin(\theta_0 + t\theta))$ biçimindedir.
-2. $h \circ \gamma$ fonksiyonu $[0, 1]$ üzerinde süreklidir, $0$'da $0$ ve $1$'de $1$ değerini alır. @thm:intermediate-value gereğince bir $t$ için $\tfrac12$ değerini alır. O zaman $h(\gamma(t)) = h(p)$ olur ve $h$ bire bir olduğundan $\gamma(t) = p$ bulunur. Bu, yayın seçimiyle çelişir.
+2. $h \circ \gamma$ fonksiyonu $[0, 1]$ üzerinde süreklidir, $0$'da $0$ ve $1$'de $1$ değerini alır. @thm:intermediate-value gereğince bir $t$ için $\tfrac12$ değerini alır. O zaman $h(\gamma(t)) = h(p)$ olur ve $h$ birebir olduğundan $\gamma(t) = p$ bulunur. Bu, yayın seçimiyle çelişir.
 3. $h \colon \mathbb{R}^2 \to \mathbb{R}$ bir homeomorfizma, $p$ bir nokta ve $c = h(p)$ olsun. $h(a) < c < h(b)$ olacak şekilde $a$ ve $b$ seçin. $a$'dan $b$'ye bir veya iki doğru parçasından oluşan ve $p$'den kaçınan bir yol vardır. $h$ için ara değer teoremi bu yol boyunca $c$ değerini alan bir nokta verir; bu nokta $p$ olmalıdır ve bu bir çelişkidir.
 4. $[0, 1]$ aralığı kompakttır ve $[0, 1)$ kompakt değildir, yani @prop:mcont-topological uygulanır. $h \colon [0, 1) \to (0, 1)$ bir homeomorfizma ve $c = h(0)$ olsun. $(0, 1)$'in $c$'nin her iki yanında da noktaları vardır ve bunlar $a, b > 0$ için $h(a)$ ve $h(b)$ biçimindedir. $a$ ile $b$ arasındaki doğru parçası $0$'dan kaçınır ve $h$ için bu parça üzerindeki ara değer teoremi, 2. maddedeki gibi bir çelişki verir.
 :::
@@ -162,7 +162,7 @@ example {X Y : Type*} [MetricSpace X] [MetricSpace Y] {f : X → Y} (hf : Contin
 2. Madde 1 gereğince $h_n$'nin koordinatları, tam olan $C[0, 1]$ içinde $d_\infty$ için Cauchy dizileri oluşturur (@cor:cmpl-continuous-functions). Yani $h_n$ dizisi $h$'ye düzgün yakınsar ve $h$ süreklidir. $t \in I_{n,k}$ için $m \ge n$ olan $h_m(t)$ noktaları kapalı $Q_{n,k}$ içinde yer alır ve limitleri de öyledir.
 3. $h([0, 1])$ görüntüsü @thm:mcont-compact-image gereğince kompakttır, yani kapalıdır. 2. madde gereğince her $Q_{n,k}$ ile kesişir. $Q$'nun her noktası her $n$ için bir $Q_{n,k}$ içinde yer alır, yani görüntüye $\sqrt 2 \cdot 2^{-n}$ kadar yakındır. Böylece görüntü yoğun ve kapalıdır, yani $Q$'nun tamamıdır.
 4. $|s - t| \le 4^{-n}$ ise $s$ ve $t$ aynı $I_{n,k}$ aralığında ya da ardışık iki aralıkta yer alır. Görüntüleri tek bir karede ya da ortak kenarı olan iki karede bulunur ve bu iki kare, çapı $\sqrt 5 \cdot 2^{-n}$ olan bir dikdörtgen oluşturur. $s \ne t$ verildiğinde $4^{-n-1} < |s - t| \le 4^{-n}$ olacak şekilde $n$ seçin. O zaman $2^{-n} < 2|s - t|^{1/2}$ olur, yani $d_2(h(s), h(t)) \le 2\sqrt 5\, |s - t|^{1/2}$ bulunur.
-5. $h$ bire bir olsaydı, @thm:mcont-compact-bijection gereğince $[0, 1]$'den $Q$'nun üzerine bir homeomorfizma olurdu. $p = h(\tfrac12)$ olsun. $Q$ içinde $h(0)$'dan $h(1)$'e giden, bir veya iki doğru parçasından oluşan bir yol $p$'den kaçınır. Bu yolun $h^{-1}$ altındaki görüntüsü, $0$'dan $1$'e giden ve $\tfrac12$ değerini hiç almayan sürekli bir gerçek fonksiyondur. Bu, ara değer teoremiyle çelişir.
+5. $h$ birebir olsaydı, @thm:mcont-compact-bijection gereğince $[0, 1]$'den $Q$'nun üzerine bir homeomorfizma olurdu. $p = h(\tfrac12)$ olsun. $Q$ içinde $h(0)$'dan $h(1)$'e giden, bir veya iki doğru parçasından oluşan bir yol $p$'den kaçınır. Bu yolun $h^{-1}$ altındaki görüntüsü, $0$'dan $1$'e giden ve $\tfrac12$ değerini hiç almayan sürekli bir gerçek fonksiyondur. Bu, ara değer teoremiyle çelişir.
 :::
 
 ::: solution exr:mcont-modulus-compute

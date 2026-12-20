@@ -12,14 +12,14 @@ Bir çit direği sırasını çizen ressam, direkleri gözden tuvale izdüşür�
 $\ell$ ve $m$, bir projektif düzlemin farklı doğruları olsun; $O$ da ikisinin üzerinde olmayan bir nokta olsun. $\ell$ doğrusundan $m$ doğrusuna $O$ merkezli **perspektivite** (perspectivity), $\ell$ üzerindeki her $X$ noktasını $OX \cap m$ noktasına götürür.
 :::
 
-Perspektivite bire bir örtendir ve tersi, $m$'den $\ell$'ye aynı merkezli perspektivitedir. Perspektivite $\ell \cap m$ noktasını sabit bırakır.
+Perspektivite birebir örtendir ve tersi, $m$'den $\ell$'ye aynı merkezli perspektivitedir. Perspektivite $\ell \cap m$ noktasını sabit bırakır.
 
 ::: proposition prop:pmap-perspectivity-projective (Perspektiviteler projektiftir)
 $\mathbf{P}^2(F)$ içinde her perspektivite, doğrular arasında bir projektif dönüşümdür. Dolayısıyla çapraz oranı korur.
 :::
 
 ::: proof
-$\ell = \mathbf{P}(U)$, $m = \mathbf{P}(W)$ ve $O = [o]$ olsun. $O$ iki doğrunun da üzerinde olmadığı için $F^3 = U \oplus Fo = W \oplus Fo$ olur. $\pi \colon F^3 \to W$, $Fo$ boyunca izdüşüm olsun. Bunun $U$'ya kısıtlanışı doğrusaldır ve bire birdir, çünkü çekirdeği olan $Fo$, $U$ ile yalnızca $0$'da kesişir. Dolayısıyla bu kısıtlanış bire bir örten doğrusal bir $T \colon U \to W$ dönüşümüdür. $u \in U$ için $Tu = u - so$ vektörü hem $o$ ile $u$'nun gerdiği alt uzaydadır hem de $W$ içindedir. Yani $X = [u]$ için $[Tu] = OX \cap m$ olur. Çapraz oranın korunduğu @thm:pmap-cross-ratio-invariant gereğincedir.
+$\ell = \mathbf{P}(U)$, $m = \mathbf{P}(W)$ ve $O = [o]$ olsun. $O$ iki doğrunun da üzerinde olmadığı için $F^3 = U \oplus Fo = W \oplus Fo$ olur. $\pi \colon F^3 \to W$, $Fo$ boyunca izdüşüm olsun. Bunun $U$'ya kısıtlanışı doğrusaldır ve birebirdir, çünkü çekirdeği olan $Fo$, $U$ ile yalnızca $0$'da kesişir. Dolayısıyla bu kısıtlanış birebir örten doğrusal bir $T \colon U \to W$ dönüşümüdür. $u \in U$ için $Tu = u - so$ vektörü hem $o$ ile $u$'nun gerdiği alt uzaydadır hem de $W$ içindedir. Yani $X = [u]$ için $[Tu] = OX \cap m$ olur. Çapraz oranın korunduğu @thm:pmap-cross-ratio-invariant gereğincedir.
 :::
 
 Böylece @fig:pmap-cross-ratio içindeki dört noktanın çapraz oranı yalnızca $O$ üzerinden geçen dört doğruya bağlıdır. Bu, dual düzlemin noktaları olarak dört doğrunun çapraz oranıdır.
@@ -39,7 +39,7 @@ $A$, $B$, $C$, bir $\ell$ doğrusunun farklı noktaları; $A'$, $B'$, $C'$ de bi
 :::
 
 ::: proof
-Bir doğrunun üç farklı noktası, o doğrunun bir projektif çatısını oluşturur. @thm:pmap-frame teoreminin $n = 1$ için ispatı, bu noktaları $A'$, $B'$, $C'$ noktalarına götüren bire bir örten doğrusal bir $T$ dönüşümü verir ve $T$'nin bir çarpana kadar tek olduğunu gösterir. İkinci ifade @thm:pmap-cross-ratio-invariant teoreminden çıkar, çünkü çapraz oran dördüncü noktayı belirler.
+Bir doğrunun üç farklı noktası, o doğrunun bir projektif çatısını oluşturur. @thm:pmap-frame teoreminin $n = 1$ için ispatı, bu noktaları $A'$, $B'$, $C'$ noktalarına götüren birebir örten doğrusal bir $T$ dönüşümü verir ve $T$'nin bir çarpan farkıyla tek olduğunu gösterir. İkinci ifade @thm:pmap-cross-ratio-invariant teoreminden çıkar, çünkü çapraz oran dördüncü noktayı belirler.
 :::
 
 Özel olarak, bir doğruyu kendi üzerine götüren ve üç noktayı sabit bırakan bir projektif dönüşüm özdeşlik dönüşümüdür.
@@ -62,7 +62,7 @@ $\varphi \colon \ell \to \ell$ için, $\ell$ doğrusundan başka bir doğruya bi
 @thm:pmap-perspectivity-product teoreminin ispatı. $A'$ merkezli perspektivite, $\ell$ üzerindeki $B$ ve $C$ noktalarını $n$ üzerindeki $P$ ve $Q$ noktalarına götürür. $A$ merkezli perspektivite, $P$ ve $Q$ noktalarını $m$ üzerindeki $B'$ ve $C'$ noktalarına götürür.
 :::
 
-Demek ki doğrular arasındaki projektivitelerle doğruların projektif dönüşümleri tam olarak aynı dönüşümlerdir. Von Staudt bunları üçüncü bir biçimde, doğruların harmonik dörtlüleri koruyan bire bir örten dönüşümleri olarak tanımladı ve gerçek doğrular için üç tanımın da uyuştuğunu gösterdi [@staudt1847].
+Demek ki doğrular arasındaki projektivitelerle doğruların projektif dönüşümleri tam olarak aynı dönüşümlerdir. Von Staudt bunları üçüncü bir biçimde, doğruların harmonik dörtlüleri koruyan birebir örten dönüşümleri olarak tanımladı ve gerçek doğrular için üç tanımın da uyuştuğunu gösterdi [@staudt1847].
 
 ::: check chk:pmap-perspectivities
 1. $\ell$'den $m$'ye bir perspektivite $\ell \cap m$ noktasını sabit bırakır. $\ell$'den $m$'ye giden ve $\ell \cap m$ noktasını sabit bırakan her projektif dönüşüm bir perspektivite midir? @exr:pmap-perspectivity-fixed alıştırmasında deneyin.

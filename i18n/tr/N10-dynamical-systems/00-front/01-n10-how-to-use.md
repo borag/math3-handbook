@@ -14,7 +14,7 @@ Bu kitabın beş kesimi ve her kesimdeki bölümler. Bir kesimden başka bir kes
 
 ## Neden okumalı
 
-Yineleme her yerdedir. Newton yöntemi bir kök bulmak için bir dönüşümü yineler, bir nüfus modeli de bir dönüşümü bir yıldan ötekine yineler. Bir periyodik yörüngenin dönüş dönüşümü, bir diferansiyel denklemin akışını yinelenen bir dönüşüme çevirir. Gezegenler, hava durumu ve kalp birer dinamik sistemdir; bir rakam dizisinin kaydırılması ve bir çemberin dönmesi de öyledir. Dinamik sistemler saf matematiğin parçalarını da birbirine bağlar. Sayılar teorisi dinamikle bir çemberin dönmesinde buluşur, olasılık bir yörüngenin ortalamalarında buluşur, karmaşık analiz de bir polinomun Julia kümelerinde buluşur.
+Yineleme her yerdedir. Newton yöntemi bir kök bulmak için bir dönüşümü yineler, bir nüfus modeli de bir dönüşümü bir yıldan ötekine yineler. Bir periyodik yörüngenin dönüş dönüşümü, bir diferansiyel denklemin akışını yinelenen bir dönüşüme çevirir. Gezegenler, hava durumu ve kalp birer dinamik sistemdir; bir basamak dizisinin kaydırılması ve bir çemberin dönmesi de öyledir. Dinamik sistemler saf matematiğin parçalarını da birbirine bağlar. Sayı teorisi dinamikle bir çemberin dönmesinde buluşur, olasılık bir yörüngenin ortalamalarında buluşur, karmaşık analiz de bir polinomun Julia kümelerinde buluşur.
 
 Kitap iki türden soru sorar. Birinci tür yereldir: bir sabit noktanın ya da bir periyodik yörüngenin yakınındaki yörüngeler ne yapar ve sistem biraz değiştirildiğinde resim korunur mu? Yanıtları Hartman-Grobman teoremi, kararlı manifold teoremi ve çatallanmalar teorisidir. İkinci tür globaldir: tek bir dönüşümün yörüngeleri ne kadar karmaşık olabilir? Yanıtları sembolik dinamik, topolojik entropi ve kitabın dönüm noktası olan Smale at nalıdır. At nalı, iki sembolden oluşan her dizinin bir kopyasını içeren bir düzlem dönüşümüdür. Yani düzlemin küçük bir bölgesi, yazı tura atışları kadar rastgele yörüngeler barındırır.
 
@@ -27,7 +27,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 - lojistik ailede kaosa giden periyot ikilenmesi yolunu açıklamak, Sharkovskii teoremini ve Schwarz türevini kullanmak;
 - bir dönüşümün yörüngelerini sembol dizileriyle kodlamak, bir alt kaydırmanın periyodik noktalarını bir matrisin kuvvetleriyle saymak ve at nalının kaydırmaya eşlenik olduğunu ispatlamak;
 - topolojik entropiyi ve Lyapunov üslerini hesaplamak ve kaosun ne demek olduğunu söylemek;
-- yörüngeler boyunca zaman ortalamalarını hesaplamak, Weyl'in eşit dağılım teoremini ispatlamak ve onu $2^n$ sayısının rakamlarına uygulamak;
+- yörüngeler boyunca zaman ortalamalarını hesaplamak, Weyl'in eşit dağılım teoremini ispatlamak ve onu $2^n$ sayısının basamaklarına uygulamak;
 - alan koruyan dönüşümleri tanımak, standart dönüşümün ve bir bilardonun faz portresini çizmek;
 - $z^2 + c$'nin Julia kümelerini ve Mandelbrot kümesini çizmek ve onlarla ilgili ilk olguları ispatlamak.
 
@@ -79,4 +79,4 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1'den 3'e kadar olanlar çekirdektir v
 - Bilim insanları ve mühendisler için: Bölüm 1, 2, 3, 5, 7, 10 ve 12.
 - Bir dönemlik ders: Bölüm 1'den 3'e, 5 ve 7'den 9'a.
 
-Bir bölümü bitiren bazı kısımların başlığında “Bağlantı” sözcüğü vardır. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar: N5 Karmaşık Analiz, N6 Ölçü veya T1 Sayılar Teorisi. Bunları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.
+Bir bölümü bitiren bazı kısımların başlığında “Bağlantı” sözcüğü vardır. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar: N5 Karmaşık Analiz, N6 Ölçü veya T1 Temel Sayı Teorisi. Bunları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.

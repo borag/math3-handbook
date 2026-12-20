@@ -62,7 +62,7 @@ $J_c$ sonsuz bir kümedir. $|E|$ noktalı sonlu bir $E$ kümesinin tamamen deği
 
 Çok daha fazlası doğrudur. Julia ve Fatou her $c$ için şu üç olguyu ispatladı [@milnor2006]. Bölümün son kısmı ilk ikisini ispatlar.
 
-1. $J_c$'nin izole noktası yoktur.
+1. $J_c$'nin yalıtılmış noktası yoktur.
 2. Her $z \in J_c$ için geri yörünge $\bigcup_{n} f^{-n}(z)$, $J_c$ içinde yoğundur.
 3. $J_c$, iten periyodik noktalar kümesinin kapanışıdır.
 

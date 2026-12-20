@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sınırlı bir tersi olan sınırlı bir $A$ doğrusal dönüşümü, $X$'ten $Y$'ye bire bir örten bir dönüşümdür. Bir $C^1$ dönüşüm, bir noktanın yakınında türevine yakındır. Ters fonksiyon teoremi, $Df(a)$'nın sınırlı bir tersi olduğunda bire bir örtenliğin noktanın yakınında korunduğunu söyler. $f(x) = y$ denklemini Bölüm 8'deki büzülme ilkesiyle çözeriz ve ispat açık yarıçaplar verir.
+Sınırlı bir tersi olan sınırlı bir $A$ doğrusal dönüşümü, $X$'ten $Y$'ye birebir örten bir dönüşümdür. Bir $C^1$ dönüşüm, bir noktanın yakınında türevine yakındır. Ters fonksiyon teoremi, $Df(a)$'nın sınırlı bir tersi olduğunda birebir örtenliğin noktanın yakınında korunduğunu söyler. $f(x) = y$ denklemini Bölüm 8'deki büzülme ilkesiyle çözeriz ve ispat açık yarıçaplar verir.
 
 ## Yerel tersler
 
 ::: definition def:bder-local-inverse (Yerel ters)
-$U \subseteq X$ açık olsun, $f \colon U \to Y$ olsun ve $a \in U$ olsun. $a$'yı içeren açık bir $U_0 \subseteq U$ kümesi ve $f(a)$'yı içeren açık bir $V_0 \subseteq Y$ kümesi, $f$ dönüşümü $U_0$'ı $V_0$ üzerine bire bir örten biçimde taşıyacak şekilde verilsin. Bu bire bir örten dönüşümün tersi olan $g \colon V_0 \to U_0$ dönüşümüne $f$'nin $a$ noktasında bir **yerel ters**i (local inverse) denir.
+$U \subseteq X$ açık olsun, $f \colon U \to Y$ olsun ve $a \in U$ olsun. $a$'yı içeren açık bir $U_0 \subseteq U$ kümesi ve $f(a)$'yı içeren açık bir $V_0 \subseteq Y$ kümesi, $f$ dönüşümü $U_0$'ı $V_0$ üzerine birebir örten biçimde taşıyacak şekilde verilsin. Bu birebir örten dönüşümün tersi olan $g \colon V_0 \to U_0$ dönüşümüne $f$'nin $a$ noktasında bir **yerel ters**i (local inverse) denir.
 :::
 
 Yerel bir ters, $y \in V_0$ için $f(x) = y$ denkleminin $U_0$ içindeki bütün $x$ çözümlerini betimler: tek bir çözüm vardır ve o da $g(y)$'dir. Başka çözümler $U_0$'ın dışında kalabilir.
@@ -33,16 +33,16 @@ $$ Dg(y) = Df(g(y))^{-1} \qquad \text{şu değerler için: } y \in V_0 . $$ {#eq
 *Adım 1: yarıçap.* $A = Df(a)$ ve $\beta = \lVert A^{-1} \rVert$ olsun. $Df$ sürekli ve $U$ açık olduğundan öyle bir $r > 0$ vardır ki $\bar B = \bar B(a, r)$ kapalı yuvarı $U$ içinde kalır ve şu geçerlidir:
 $$ \lVert Df(x) - A \rVert \le \frac{1}{2\beta} \qquad \text{şu değerler için: } x \in \bar B . $$ {#eq:bder-inverse-radius}
 
-*Adım 2: büzülme.* $y \in Y$ için $U$ üzerinde $\varphi_y(x) = x + A^{-1}(y - f(x))$ olsun. $A^{-1}$ bire bir olduğundan, $\varphi_y(x) = x$ eşitliği ancak ve ancak $f(x) = y$ ise sağlanır. Türev $D\varphi_y(x) = I - A^{-1} Df(x) = A^{-1}(A - Df(x))$ olur ve $\bar B$ üzerinde normu en çok $\beta / (2\beta) = \frac12$'dir. Yuvar dışbükey olduğundan @thm:bder-mean-value şunu verir:
+*Adım 2: büzülme.* $y \in Y$ için $U$ üzerinde $\varphi_y(x) = x + A^{-1}(y - f(x))$ olsun. $A^{-1}$ birebir olduğundan, $\varphi_y(x) = x$ eşitliği ancak ve ancak $f(x) = y$ ise sağlanır. Türev $D\varphi_y(x) = I - A^{-1} Df(x) = A^{-1}(A - Df(x))$ olur ve $\bar B$ üzerinde normu en çok $\beta / (2\beta) = \frac12$'dir. Yuvar dışbükey olduğundan @thm:bder-mean-value şunu verir:
 $$ \lVert \varphi_y(x) - \varphi_y(x') \rVert \le \tfrac12 \lVert x - x' \rVert \qquad \text{şu değerler için: } x, x' \in \bar B . $$
 
 *Adım 3: bir alt sınır.* $x, x' \in \bar B$ için $x - x' = \varphi_y(x) - \varphi_y(x') + A^{-1}(f(x) - f(x'))$ olur, bu yüzden $\lVert x - x' \rVert \le \frac12 \lVert x - x' \rVert + \beta \lVert f(x) - f(x') \rVert$ elde edilir. Dolayısıyla
 $$ \lVert x - x' \rVert \le 2 \beta \, \lVert f(x) - f(x') \rVert \qquad \text{şu değerler için: } x, x' \in \bar B . $$ {#eq:bder-inverse-lower}
-Özellikle $f$, $\bar B$ üzerinde bire birdir.
+Özellikle $f$, $\bar B$ üzerinde birebirdir.
 
 *Adım 4: çözümler.* $V_0 = B(f(a), r / (2\beta))$ olsun ve $y \in V_0$ olsun. $x \in \bar B$ için
 $$ \lVert \varphi_y(x) - a \rVert \le \lVert \varphi_y(x) - \varphi_y(a) \rVert + \lVert \varphi_y(a) - a \rVert \le \tfrac12 r + \beta \lVert y - f(a) \rVert < r . $$
-Yani $\varphi_y$, $\bar B$'yi açık $B(a, r)$ yuvarının içine taşır. Kapalı yuvar $\bar B$, bir Banach uzayının kapalı bir alt kümesidir, bu yüzden tamdır ve @thm:cmap-banach bir $x \in \bar B$ sabit noktası verir. $x = \varphi_y(x)$ olduğundan bu nokta $B(a, r)$ içindedir. Böylece her $y \in V_0$, $\bar B$ içindeki tek bir $x$ için $f(x)$'e eşittir ve bu $x$, $B(a, r)$ içindedir. $U_0 = B(a, r) \cap f^{-1}(V_0)$ olsun. $f$ sürekli olduğundan $U_0$ açıktır ve $a$'yı içerir. $f$ dönüşümü $U_0$'ı $V_0$ üzerine bire bir örten biçimde taşır ve tersine $g \colon V_0 \to U_0$ diyelim. @eq:bder-inverse-lower gereğince $\lVert g(y) - g(y') \rVert \le 2\beta \lVert y - y' \rVert$ olur, bu yüzden $g$ süreklidir.
+Yani $\varphi_y$, $\bar B$'yi açık $B(a, r)$ yuvarının içine taşır. Kapalı yuvar $\bar B$, bir Banach uzayının kapalı bir alt kümesidir, bu yüzden tamdır ve @thm:cmap-banach bir $x \in \bar B$ sabit noktası verir. $x = \varphi_y(x)$ olduğundan bu nokta $B(a, r)$ içindedir. Böylece her $y \in V_0$, $\bar B$ içindeki tek bir $x$ için $f(x)$'e eşittir ve bu $x$, $B(a, r)$ içindedir. $U_0 = B(a, r) \cap f^{-1}(V_0)$ olsun. $f$ sürekli olduğundan $U_0$ açıktır ve $a$'yı içerir. $f$ dönüşümü $U_0$'ı $V_0$ üzerine birebir örten biçimde taşır ve tersine $g \colon V_0 \to U_0$ diyelim. @eq:bder-inverse-lower gereğince $\lVert g(y) - g(y') \rVert \le 2\beta \lVert y - y' \rVert$ olur, bu yüzden $g$ süreklidir.
 
 *Adım 5: $g$'nin türevi.* $y \in V_0$ ve $x = g(y)$ olsun. @eq:bder-inverse-radius ve @prop:bder-inverse-operators gereğince $B = Df(x)$ tersinirdir ve $\lVert B^{-1} \rVert \le 2\beta$ olur. Küçük $k$ için $h = g(y + k) - x$ olsun; böylece $f(x + h) = y + k$ ve $\lVert h \rVert \le 2\beta \lVert k \rVert$ olur. $r_x$, $f$'nin $x$ noktasındaki kalanı olsun. O zaman
 $$ g(y + k) - g(y) - B^{-1} k = h - B^{-1}\big( f(x + h) - f(x) \big) = -B^{-1} r_x(h) . $$
@@ -60,7 +60,7 @@ $\mathbb{C} = \mathbb{R}^2$ üzerinde $f(z) = z^2$ için $a = 1 + 0.5i$ noktası
 Teorem, $Df(x)$ her $x$ için tersinir olsa bile, global değil yerel bir ters verir.
 
 ::: pitfall
-$\mathbb{C} = \mathbb{R}^2$ üzerinde $f(z) = e^z$ üstel fonksiyonunun türevi $h \mapsto e^z h$'dir ve her $z$ için tersinirdir. Bu yüzden $f$'nin her noktada bir yerel tersi, yani logaritmanın bir dalı vardır. Ama $e^{z + 2\pi i} = e^z$ olduğundan $f$ bire bir değildir. Global bir ters için daha fazlası gerekir. Örneğin, $f$ bütün $X$ üzerinde $C^1$ ise ve tersinir bir $A$ ile her $x$ için $\lVert Df(x) - A \rVert \le 1/(2 \lVert A^{-1} \rVert)$ ise, $f$ dönüşümü $X$'ten $Y$'ye bire bir örten bir dönüşümdür (@exr:bder-global-inverse).
+$\mathbb{C} = \mathbb{R}^2$ üzerinde $f(z) = e^z$ üstel fonksiyonunun türevi $h \mapsto e^z h$'dir ve her $z$ için tersinirdir. Bu yüzden $f$'nin her noktada bir yerel tersi, yani logaritmanın bir dalı vardır. Ama $e^{z + 2\pi i} = e^z$ olduğundan $f$ birebir değildir. Global bir ters için daha fazlası gerekir. Örneğin, $f$ bütün $X$ üzerinde $C^1$ ise ve tersinir bir $A$ ile her $x$ için $\lVert Df(x) - A \rVert \le 1/(2 \lVert A^{-1} \rVert)$ ise, $f$ dönüşümü $X$'ten $Y$'ye birebir örten bir dönüşümdür (@exr:bder-global-inverse).
 :::
 
 ## Bir diferansiyel denklem

@@ -102,7 +102,7 @@ Gauss, 1822 tarihli ödül yazısında [@gauss1825] bir yüzeyin başka bir yüz
 1. Orta nokta kuralının hatasının $\pi^3/(6n^2)$ değerine, ağın hatasının ise bu hatanın $-5$ katına yakın olduğunu gösterin.
 
 2. $(5A_{\text{mid}} + A_{\text{mesh}})/6$ değerini ve hatasını hesaplayın. Bu hata ne kadar hızlı azalır?
-3. Orta nokta kuralı, kaba bir ızgarada simit için neden yuvarlama hatası dışında tam çıkar?
+3. Orta nokta kuralı, kaba bir ızgarada simit için neden yuvarlama hatası farkıyla tam çıkar?
 :::
 
 ::: exercise exr:ffm-lean {level=2 lean=true}

@@ -49,7 +49,7 @@ $p > 3$ bir asal olsun. $a = 3$ için Gauss lemmasındaki $\mu$ sayısının $\l
 ::: exercise exr:qres-minus-three {level=3}
 $p > 3$ bir asal olsun.
 
-1. Şunu gösterin: $\left(\frac{-3}{p}\right) = 1$ ancak ve ancak $p$ modülünde mertebesi 3 olan bir $x$ birimsel elemanı varsa. $(2x + 1)^2 = 4(x^2 + x + 1) - 3$ eşitliğini kullanın.
+1. Şunu gösterin: $\left(\frac{-3}{p}\right) = 1$ ancak ve ancak $p$ modülünde mertebesi 3 olan bir $x$ tersinir elemanı varsa. $(2x + 1)^2 = 4(x^2 + x + 1) - 3$ eşitliğini kullanın.
 2. Buradan şu sonucu çıkarın: $\left(\frac{-3}{p}\right) = 1$ ancak ve ancak $p \equiv 1 \pmod 6$ ise.
 3. $N = (2 p_1 \cdots p_r)^2 + 3$ sayısıyla, sonsuz sayıda $\equiv 1 \pmod 6$ asalı olduğunu gösterin.
 :::

@@ -70,7 +70,7 @@ $R = \mathbb{Z}[\sqrt{-5}]$ olsun.
 
 1. $R$'nin indirgenemez bir elemanının normunun en az 4 olduğunu gösterin.
 2. Norm üzerinde tümevarımla, sıfırdan farklı her tersinir olmayan $a$ elemanının indirgenemezlerin çarpımı olduğunu ve böyle her çarpımın en çok $\log_4 N(a)$ çarpan içerdiğini gösterin.
-3. $6$ ve $9$ sayılarının indirgenemezlere bütün çarpanlara ayrılışlarını, sıraya ve tersinir elemanlara kadar, bulun.
+3. $6$ ve $9$ sayılarının indirgenemezlere bütün çarpanlara ayrılışlarını, sıra ve tersinir eleman farkıyla, bulun.
 :::
 
 ::: exercise exr:ufd-gaussian-primes-quotient {level=3}

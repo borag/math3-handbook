@@ -52,7 +52,7 @@ $$ \nabla F_1 = \Big( \frac{1 + p^2}{W}, \ \frac{pq}{W} \Big) , \qquad \nabla F_
 
 **Adım 3: yeni koordinatlar.** $\boldsymbol{\psi}(x, y) = (x + F_1, \ y + F_2)$ olsun. $\mathbf{y}(x, y) = (x, y, h)$ grafik haritasının birinci temel form matrisi şudur:
 $$ g = \begin{pmatrix} 1 + p^2 & pq \\ pq & 1 + q^2 \end{pmatrix} , \qquad \det g = W^2 , \qquad \operatorname{tr} g = 2 + p^2 + q^2 , $$
-Adım 2 ise $D\boldsymbol{\psi} = I + g/W$ olduğunu söyler. Determinantı $2 + (2 + p^2 + q^2)/W > 0$ olur. @thm:inverse-function gereğince $\boldsymbol{\psi}$, $\mathbf{p}$'nin altındaki noktanın bir $B'$ komşuluğunu açık bir $V$ kümesi üzerine bire bir dönüştürür ve tersi pürüzsüzdür.
+Adım 2 ise $D\boldsymbol{\psi} = I + g/W$ olduğunu söyler. Determinantı $2 + (2 + p^2 + q^2)/W > 0$ olur. @thm:inverse-function gereğince $\boldsymbol{\psi}$, $\mathbf{p}$'nin altındaki noktanın bir $B'$ komşuluğunu açık bir $V$ kümesi üzerine birebir dönüştürür ve tersi pürüzsüzdür.
 
 **Adım 4: birinci temel form.** $V$ üzerindeki $\mathbf{z} = \mathbf{y} \circ \boldsymbol{\psi}^{-1}$ haritasının matrisi, @eq:ffm-change gereğince $P = (D\boldsymbol{\psi})^{-1}$ ile $P^{\mathsf T} g P$ olur. $g$ ve $D\boldsymbol{\psi} = (W I + g)/W$ matrisleri simetriktir ve değişmelidir, bu yüzden bu matris $W^2 g \, (WI + g)^{-2}$ olur. Cayley ve Hamilton teoremi gereğince $g^2 = (\operatorname{tr} g) \, g - W^2 I$ olduğundan
 $$ (WI + g)^2 = W^2 I + 2Wg + g^2 = (2W + \operatorname{tr} g) \, g . $$

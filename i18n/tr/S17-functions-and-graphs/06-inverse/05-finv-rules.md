@@ -11,11 +11,11 @@ Terslerin, sayıların çarpmaya göre terslerindeki gibi birkaç kuralı vardı
 ## Tersin tersi
 
 ::: theorem thm:finv-double (Tersin tersi)
-$f$, tanım kümesi $A$ ve görüntü kümesi $B$ olan bire bir bir fonksiyon olsun. O zaman $f^{-1}$, görüntü kümesi $A$ olan bire bir bir fonksiyondur ve $(f^{-1})^{-1} = f$ olur.
+$f$, tanım kümesi $A$ ve görüntü kümesi $B$ olan birebir bir fonksiyon olsun. O zaman $f^{-1}$, görüntü kümesi $A$ olan birebir bir fonksiyondur ve $(f^{-1})^{-1} = f$ olur.
 :::
 
 ::: proof
-@prop:finv-check önermesini, tanım kümesi $B$ ve görüntü kümesi $A$ olan $f^{-1}$ fonksiyonuna ve tanım kümesi $A$ olan $g = f$ adayına uygulayın. @prop:finv-cancel gereği, $B$ içindeki her $y$ için $f(f^{-1}(y)) = y$ ve $A$ içindeki her $x$ için $f^{-1}(f(x)) = x$ olur. Bunlar @prop:finv-check önermesinin iki koşuludur. Demek ki $f^{-1}$ bire birdir ve tersi $f$'dir.
+@prop:finv-check önermesini, tanım kümesi $B$ ve görüntü kümesi $A$ olan $f^{-1}$ fonksiyonuna ve tanım kümesi $A$ olan $g = f$ adayına uygulayın. @prop:finv-cancel gereği, $B$ içindeki her $y$ için $f(f^{-1}(y)) = y$ ve $A$ içindeki her $x$ için $f^{-1}(f(x)) = x$ olur. Bunlar @prop:finv-check önermesinin iki koşuludur. Demek ki $f^{-1}$ birebirdir ve tersi $f$'dir.
 :::
 
 Makine diliyle söylersek: geriye doğru çalışan makineyi bir de geriye doğru çalıştırırsak ilk makineyi elde ederiz. Grafik diliyle söylersek: aynı doğruya göre iki yansıma, ilk grafiği geri verir.
@@ -25,7 +25,7 @@ Makine diliyle söylersek: geriye doğru çalışan makineyi bir de geriye doğr
 Önce çorapları, sonra ayakkabıları giyin. Bunu geri almak için önce ayakkabıları, sonra çorapları çıkarın. Son adım ilk önce geri alınır. Arka arkaya dizilen makineler için de aynısı geçerlidir.
 
 ::: theorem thm:finv-composite (Bileşkenin tersi)
-$f$, tanım kümesi $A$ ve görüntü kümesi $B$ olan bire bir bir fonksiyon, $g$ de tanım kümesi $B$ ve görüntü kümesi $C$ olan bire bir bir fonksiyon olsun. O zaman $g \circ f$, tanım kümesi $A$ ve görüntü kümesi $C$ olan bire bir bir fonksiyondur ve
+$f$, tanım kümesi $A$ ve görüntü kümesi $B$ olan birebir bir fonksiyon, $g$ de tanım kümesi $B$ ve görüntü kümesi $C$ olan birebir bir fonksiyon olsun. O zaman $g \circ f$, tanım kümesi $A$ ve görüntü kümesi $C$ olan birebir bir fonksiyondur ve
 $$ (g \circ f)^{-1} = f^{-1} \circ g^{-1}. $$
 :::
 
@@ -34,7 +34,7 @@ Her $f(x)$ değeri $g$'nin tanım kümesi olan $B$ içinde olduğundan, $g \circ
 $$ h\big((g \circ f)(x)\big) = f^{-1}\Big(g^{-1}\big(g(f(x))\big)\Big) = f^{-1}\big(f(x)\big) = x, $$
 ve $C$ içindeki her $z$ için
 $$ (g \circ f)\big(h(z)\big) = g\Big(f\big(f^{-1}(g^{-1}(z))\big)\Big) = g\big(g^{-1}(z)\big) = z. $$
-@prop:finv-check gereği $g \circ f$ bire birdir ve tersi $h$'dir.
+@prop:finv-check gereği $g \circ f$ birebirdir ve tersi $h$'dir.
 :::
 
 @fig:finv-socks içinde iki makine dizisi görülüyor. İleri dizi önce $f$'yi, sonra $g$'yi çalıştırır. Geri dizi önce $g^{-1}$'i, sonra $f^{-1}$'i çalıştırır.
@@ -49,7 +49,7 @@ $$ (s_b \circ m_a)^{-1} = m_{1/a} \circ s_{-b}, \qquad \text{yani} \qquad (ax + 
 :::
 
 ::: example ex:finv-moved (Ötelenmiş bir fonksiyonun tersi)
-$f$ bire bir olsun ve $g(x) = f(x - h) + k$ olsun. $g^{-1}$ fonksiyonunu bulun.
+$f$ birebir olsun ve $g(x) = f(x - h) + k$ olsun. $g^{-1}$ fonksiyonunu bulun.
 
 @prop:fcomp-moves gereği $g = s_k \circ f \circ s_{-h}$. $s_c$'nin tersi $s_{-c}$'dir. @thm:finv-composite iki kez uygulanırsa $g^{-1} = s_h \circ f^{-1} \circ s_{-k}$ olur, yani
 $$ g^{-1}(x) = f^{-1}(x - k) + h. $$
@@ -61,11 +61,11 @@ $g$'nin grafiği, $f$'nin grafiğinin $h$ sağa ve $k$ yukarı ötelenmiş hâli
 Bazı makineler kendilerini geri alır. “İşareti değiştir” makinesi 5'i $-5$'e, $-5$'i de 5'e götürür.
 
 ::: proposition prop:finv-self (Kendi tersi olan fonksiyonlar)
-$f$, tanım kümesi $A$ olan bir fonksiyon olsun ve $A$ içindeki her $x$ için $f(x)$ de $A$ içinde olsun, ayrıca $A$ içindeki her $x$ için $f(f(x)) = x$ olsun. O zaman $f$ bire birdir, görüntü kümesi $A$'dır ve $f^{-1} = f$ olur. Grafiği, $y = x$ doğrusuna göre kendi yansımasıdır.
+$f$, tanım kümesi $A$ olan bir fonksiyon olsun ve $A$ içindeki her $x$ için $f(x)$ de $A$ içinde olsun, ayrıca $A$ içindeki her $x$ için $f(f(x)) = x$ olsun. O zaman $f$ birebirdir, görüntü kümesi $A$'dır ve $f^{-1} = f$ olur. Grafiği, $y = x$ doğrusuna göre kendi yansımasıdır.
 :::
 
 ::: proof
-$A$ içindeki her $x$, $f(f(x))$'e eşittir, yani $f$'nin bir değeridir. Bütün değerler $A$ içinde olduğundan $f$'nin görüntü kümesi $A$'dır. Şimdi @prop:finv-check önermesini $B = A$ ve $g = f$ ile uygulayın: iki koşul da $f(f(x)) = x$ der. Demek ki $f$ bire birdir ve $f^{-1} = f$'dir. Son cümle @thm:finv-mirror sonucundan çıkar.
+$A$ içindeki her $x$, $f(f(x))$'e eşittir, yani $f$'nin bir değeridir. Bütün değerler $A$ içinde olduğundan $f$'nin görüntü kümesi $A$'dır. Şimdi @prop:finv-check önermesini $B = A$ ve $g = f$ ile uygulayın: iki koşul da $f(f(x)) = x$ der. Demek ki $f$ birebirdir ve $f^{-1} = f$'dir. Son cümle @thm:finv-mirror sonucundan çıkar.
 :::
 
 $x \mapsto -x$, $x \mapsto c - x$ ve $x \ne 0$ için $x \mapsto \frac1x$ fonksiyonları kendi tersleridir. Bölüm 5'te gördüğünüz, $x \ne 1$ için tanımlı $f(x) = \frac{x + 1}{x - 1}$ fonksiyonu da öyledir. @fig:finv-self bu tür iki grafiği gösteriyor. Her biri $y = x$ doğrusuna göre simetriktir.

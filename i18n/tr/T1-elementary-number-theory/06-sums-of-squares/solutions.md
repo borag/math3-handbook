@@ -43,7 +43,7 @@ $98 = 2 \cdot 7^2 = 7^2 + 7^2$ iki karenin toplamıdır. $99 = 3^2 \cdot 11$ de�
 :::
 
 ::: solution exr:sqs-factor
-$2 = -i (1 + i)^2$, $5 = (2 + i)(2 - i)$, $13 = (3 + 2i)(3 - 2i)$ ve $65 = (2 + i)(2 - i)(3 + 2i)(3 - 2i)$. Normu 65 olan bir eleman, normu 5 olan bir çarpan ile normu 13 olan bir çarpan alır. Birimler ve eşlenik alma dışında bunlar $(2 + i)(3 + 2i) = 4 + 7i$ ve $(2 + i)(3 - 2i) = 8 - i$ olur. Böylece $65 = 7^2 + 4^2 = 8^2 + 1^2$ olur ve başka bir yol yoktur.
+$2 = -i (1 + i)^2$, $5 = (2 + i)(2 - i)$, $13 = (3 + 2i)(3 - 2i)$ ve $65 = (2 + i)(2 - i)(3 + 2i)(3 - 2i)$. Normu 65 olan bir eleman, normu 5 olan bir çarpan ile normu 13 olan bir çarpan alır. Tersinir elemanlar ve eşlenik alma farkıyla bunlar $(2 + i)(3 + 2i) = 4 + 7i$ ve $(2 + i)(3 - 2i) = 8 - i$ olur. Böylece $65 = 7^2 + 4^2 = 8^2 + 1^2$ olur ve başka bir yol yoktur.
 :::
 
 ::: solution exr:sqs-r2-325
@@ -51,7 +51,7 @@ $325 = 5^2 \cdot 13$, bu yüzden $r_2(325) = 4 \cdot 3 \cdot 2 = 24$ olur. Göst
 :::
 
 ::: solution exr:sqs-gcd
-İlk bölme $5 + 12i = (3 + i)(3 + 4i) - 3i$ verir. İkincisi $3 + 4i = (-1 + i)(-3i) + i$ verir, sonra $-3i = -3 \cdot i$ ve kalan 0 olur. Yani en büyük ortak bölen bir birim olan $i$'dir ve iki sayı aralarında asaldır. Bu, çarpanlara ayırmalarla uyuşur: $3 + 2i$ ve $2 + i$'nin normları farklıdır (13 ve 5), bu yüzden ilişkili elemanlar değildir ve iki sayının ortak bir Gauss asalı yoktur.
+İlk bölme $5 + 12i = (3 + i)(3 + 4i) - 3i$ verir. İkincisi $3 + 4i = (-1 + i)(-3i) + i$ verir, sonra $-3i = -3 \cdot i$ ve kalan 0 olur. Yani en büyük ortak bölen tersinir bir eleman olan $i$'dir ve iki sayı aralarında asaldır. Bu, çarpanlara ayırmalarla uyuşur: $3 + 2i$ ve $2 + i$'nin normları farklıdır (13 ve 5), bu yüzden ilişkili elemanlar değildir ve iki sayının ortak bir Gauss asalı yoktur.
 :::
 
 ::: solution exr:sqs-rational
@@ -63,7 +63,7 @@ $p = x^2 + y^2$ yazın. O zaman $p^2 = (x^2 - y^2)^2 + (2xy)^2$ olur ve iki teri
 :::
 
 ::: solution exr:sqs-uniqueness
-$p = 2$ için iddia açıktır, o hâlde $p$ tek olsun. Birinci ispat: $a + bi$ ve $c + di$'nin normu $p$ asalıdır, bu yüzden ikisi de Gauss asalıdır. $(a + bi)(a - bi) = (c + di)(c - di)$ eşitliğinden ve tek türlü çarpanlara ayırmadan, $c + di$, $a + bi$ ya da $a - bi$'nin bir birimle çarpımıdır. $\pm 1$ ve $\pm i$ ile çarpmak yalnızca işaretleri değiştirir ve iki kısmın yerini değiştirir, bu yüzden $\{c^2, d^2\} = \{a^2, b^2\}$ olur.
+$p = 2$ için iddia açıktır, o hâlde $p$ tek olsun. Birinci ispat: $a + bi$ ve $c + di$'nin normu $p$ asalıdır, bu yüzden ikisi de Gauss asalıdır. $(a + bi)(a - bi) = (c + di)(c - di)$ eşitliğinden ve tek türlü çarpanlara ayırmadan, $c + di$, $a + bi$ ya da $a - bi$'nin tersinir bir elemanla çarpımıdır. $\pm 1$ ve $\pm i$ ile çarpmak yalnızca işaretleri değiştirir ve iki kısmın yerini değiştirir, bu yüzden $\{c^2, d^2\} = \{a^2, b^2\}$ olur.
 
 İkinci ispat: $p$ modülünde $b^2 \equiv -a^2$ ve $d^2 \equiv -c^2$ olur, bu yüzden $(ac + bd)(ac - bd) = a^2 c^2 - b^2 d^2 \equiv a^2 c^2 - a^2 c^2 = 0$ olur. @prop:sqs-brahmagupta özdeşliğinden $p^2 = (ac + bd)^2 + (ad - bc)^2 = (ac - bd)^2 + (ad + bc)^2$ elde edilir. $p \mid ac + bd$ olduğunu varsayalım. $|ac + bd| \leq p$ olduğundan ya $ac + bd = \pm p$ ve $ad = bc$ olur ya da $ac + bd = 0$ olur. $(a, b)$ ve $(c, d)$ vektörleri aynı uzunluktadır, bu yüzden birinci durumda $(c, d) = \pm (a, b)$, ikincide $(c, d) = \pm (-b, a)$ olur. $p \mid ac - bd$ durumu, $d$ yerine $-d$ konarak aynı biçimde çözülür. Böylece $p$'nin $(\pm a, \pm b)$ ve $(\pm b, \pm a)$ olmak üzere 8 gösterimi vardır ve başka gösterimi yoktur. $a \neq \pm b$ ve $ab \neq 0$ olduğundan bunlar birbirinden farklıdır.
 :::

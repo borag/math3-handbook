@@ -44,7 +44,7 @@ $S_3$, değişmeli olmayan, mertebesi 6 olan bir grup olduğundan $D_3 \cong S_3
 $p < q$ asal sayılar olsun.
 
 1. $p \nmid q - 1$ ise mertebesi $pq$ olan her grup devirlidir.
-2. $p \mid q - 1$ ise izomorfizmaya kadar mertebesi $pq$ olan tam iki grup vardır: $\mathbb{Z}/pq$ ve $\varphi_1(x) = bx$ ile $\mathbb{Z}/q \rtimes_\varphi \mathbb{Z}/p$. Burada $b$, $U(q)$ içinde mertebesi $p$ olan herhangi bir elemandır. İkincisi değişmeli değildir.
+2. $p \mid q - 1$ ise izomorfizma farkıyla mertebesi $pq$ olan tam iki grup vardır: $\mathbb{Z}/pq$ ve $\varphi_1(x) = bx$ ile $\mathbb{Z}/q \rtimes_\varphi \mathbb{Z}/p$. Burada $b$, $U(q)$ içinde mertebesi $p$ olan herhangi bir elemandır. İkincisi değişmeli değildir.
 :::
 
 ::: proof

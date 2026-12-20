@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Verilerinden bir üçgen
 
-@prop:cns-sss-exists önermesi üç kenardan bir üçgen çizer. Başka iki veri grubu da bir üçgeni belirler. Bölüm 2 ve 3'teki eşlik kuralları, çizilen üçgenin eşliği bir yana bırakılırsa tek üçgen olduğunu söyler.
+@prop:cns-sss-exists önermesi üç kenardan bir üçgen çizer. Başka iki veri grubu da bir üçgeni belirler. Bölüm 2 ve 3'teki eşlik kuralları, çizilen üçgenin eşlik farkıyla tek üçgen olduğunu söyler.
 
 ::: proposition prop:cns-sas-asa (KAK ve AKA verilerinden bir üçgen)
 (a) $b, c > 0$ olsun ve $0^\circ < \alpha < 180^\circ$ olsun. $AC = b$, $AB = c$ ve $\angle A = \alpha$ olan bir $ABC$ üçgeni vardır ve böyle her iki üçgen eştir.

@@ -129,7 +129,7 @@ $X$ kompakt olsun. Evrensel bir ağın kuyruk filtresi bir ultrafiltredir, dolay
 
 2. $\infty$ civarındaki bir açık küme bir $a_n$ içerir, dolayısıyla bir $a_{n, m}$ içerir ve $\infty \in \overline{A}$. $(s_k)$, $A$ içinde bir dizi olsun. Sonsuz çoklukta terim tek bir $\{ a_{n, m} : m \ge 1 \}$ sütununda yer alıyorsa, bu sütunun dışındaki ve $a_n$'den farklı tüm noktaların $U$ kümesi açıktır, $\infty$'yi içerir ve bu terimlerin hiçbirini içermez. Aksi hâlde her sütun sonlu sayıda terim içerir ve terim olmayan tüm noktaların $U$ kümesi açıktır ve $\infty$'yi içerir. Her iki durumda da dizi sonunda $U$ içinde değildir.
 
-3. $F$ dizisel kapalı olsun. Her $a_{n, m}$ izoledir. $a_n \notin F$ ise $F$ yalnızca sonlu sayıda $a_{n, m}$ içerir, çünkü aksi halde bu noktalar $a_n$'ye yakınsayan bir dizi oluşturur. Bu yüzden büyük bir $k$ için $\{ a_n \} \cup \{ a_{n, m} : m \ge k \}$ kümesi $F$ ile kesişmez ve açıktır. $\infty \notin F$ ise $F$ yalnızca sonlu sayıda $a_n$ içerir, çünkü farklı $a_n$ noktalarının bir dizisi $\infty$'ye yakınsar. Bunların üstünde bir $n_0$ alın. $\infty$'nin, $n \ge n_0$ olan $a_n$'lerin ve $F$ içinde olmayan, $n \ge n_0$ olan $a_{n, m}$'lerin kümesi açıktır ve $F$ ile kesişmez. Yani $X \setminus F$ her noktasının bir komşuluğudur ve $F$ kapalıdır.
+3. $F$ dizisel kapalı olsun. Her $a_{n, m}$ yalıtılmıştır. $a_n \notin F$ ise $F$ yalnızca sonlu sayıda $a_{n, m}$ içerir, çünkü aksi halde bu noktalar $a_n$'ye yakınsayan bir dizi oluşturur. Bu yüzden büyük bir $k$ için $\{ a_n \} \cup \{ a_{n, m} : m \ge k \}$ kümesi $F$ ile kesişmez ve açıktır. $\infty \notin F$ ise $F$ yalnızca sonlu sayıda $a_n$ içerir, çünkü farklı $a_n$ noktalarının bir dizisi $\infty$'ye yakınsar. Bunların üstünde bir $n_0$ alın. $\infty$'nin, $n \ge n_0$ olan $a_n$'lerin ve $F$ içinde olmayan, $n \ge n_0$ olan $a_{n, m}$'lerin kümesi açıktır ve $F$ ile kesişmez. Yani $X \setminus F$ her noktasının bir komşuluğudur ve $F$ kapalıdır.
 
 4. $X$ birinci sayılabilir olsaydı @thm:sax-sequence-lemma teoremi gereğince $A$'nın noktalarından oluşan bir dizi $\infty$'ye yakınsardı; bu da madde 2'ye aykırıdır.
 :::
@@ -140,7 +140,7 @@ $X$ kompakt olsun. Evrensel bir ağın kuyruk filtresi bir ultrafiltredir, dolay
 :::
 
 ::: solution exr:fil-moore-smith
-Moore ve Smith, herhangi iki indisin ortak bir ardılı olduğu, geçişken bağıntılı bir indis kümesi alır. Bu, limit kuramının kullanmadığı yansıyan özellik olmadan @def:fil-directed-set tanımıdır.
+Moore ve Smith, herhangi iki indisin ortak bir ardılı olduğu, geçişken bağıntılı bir indis kümesi alır. Bu, limit teorisinin kullanmadığı yansıyan özellik olmadan @def:fil-directed-set tanımıdır.
 
 Cauchy testi için $x_d \to L$ olsun. $\varepsilon > 0$ için bir $d_0$ vardır ve $d \ge d_0$ iken $|x_d - L| < \varepsilon / 2$ olur, dolayısıyla $d, e \ge d_0$ iken $|x_d - x_e| < \varepsilon$ olur. Tersine, $d, e \ge d_k$ iken $|x_d - x_e| < 1/k$ olacak şekilde $d_1 \le d_2 \le \dots$ seçin. $d_{k+1}$'i, $d_k$'nin ve $1/(k + 1)$ için işleyen bir indisin üst sınırı olarak alın. $x_{d_k}$ dizisi bir Cauchy dizisidir, dolayısıyla $\mathbb{R}$ tam olduğundan bir $L$ limiti vardır. $d \ge d_k$ ve $j \ge k$ için hem $d$ hem $d_j$, $d_k$'den sonra gelir, dolayısıyla $|x_d - x_{d_j}| < 1/k$. $j \to \infty$ alın: o zaman $d \ge d_k$ için $|x_d - L| \le 1/k$ olur ve $x_d \to L$.
 :::

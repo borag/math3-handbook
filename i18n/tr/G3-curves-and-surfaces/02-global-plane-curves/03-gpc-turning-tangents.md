@@ -76,7 +76,7 @@ Saat yönünün tersine dolaşılan dışbükey bir çokgen için parçalar sabi
 İki çember yayı ve bir doğru parçasıyla sınırlanan, saat yönünün tersine dolaşılan eğrisel bir üçgen. Her köşede oklar $\mathbf{T}^-_i$ ve $\mathbf{T}^+_i$ vektörlerini verir, yay da $\varepsilon_i$ dış açısını gösterir. Teğetin yaylar boyunca dönüşü ve üç dış açı toplamda $2\pi$ eder.
 :::
 
-@eq:gpc-hopf-piecewise içindeki toplam, bir yüzey üzerindeki eğriler için Bölüm 9'da yine karşımıza çıkar. Orada teğetin dönüşü geodezik eğrilikle ölçülür ve Gauss eğriliği içeren ek bir terim belirir.
+@eq:gpc-hopf-piecewise içindeki toplam, bir yüzey üzerindeki eğriler için Bölüm 9'da yine karşımıza çıkar. Orada teğetin dönüşü jeodezik eğrilikle ölçülür ve Gauss eğriliği içeren ek bir terim belirir.
 
 ::: check chk:gpc-turning-tangents
 1. İndeksi $0$ olan sekiz şekli için Hopf'un ispatının hangi adımı bozulur?

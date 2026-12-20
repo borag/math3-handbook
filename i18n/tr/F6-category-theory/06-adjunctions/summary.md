@@ -6,8 +6,8 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- $S$ üzerindeki serbest grup, $F(S) \to G$ homomorfizmaları ile $S \to U(G)$ fonksiyonları arasında, $S$'de ve $G$'de doğal olan bir bire bir örten fonksiyonla belirlenir (@prop:adj-free-group). Serbest Abel grupları, serbest modüller ve polinom halkaları da aynı biçimdedir (@ex:adj-free-three).
-- Bir $F \dashv G$ eşlenikliği, $X$'te ve $Y$'de doğal olan bir $\mathcal{D}(F(X), Y) \cong \mathcal{C}(X, G(Y))$ bire bir örten fonksiyonudur (@def:adj-adjunction). $F$ sol eşlenik, $G$ sağ eşleniktir.
+- $S$ üzerindeki serbest grup, $F(S) \to G$ homomorfizmaları ile $S \to U(G)$ fonksiyonları arasında, $S$'de ve $G$'de doğal olan bir birebir örten fonksiyonla belirlenir (@prop:adj-free-group). Serbest Abel grupları, serbest modüller ve polinom halkaları da aynı biçimdedir (@ex:adj-free-three).
+- Bir $F \dashv G$ eşlenikliği, $X$'te ve $Y$'de doğal olan bir $\mathcal{D}(F(X), Y) \cong \mathcal{C}(X, G(Y))$ birebir örten fonksiyonudur (@def:adj-adjunction). $F$ sol eşlenik, $G$ sağ eşleniktir.
 - $\eta \colon 1 \Rightarrow G F$ eşlenikliğin birimi ve $\varepsilon \colon F G \Rightarrow 1$ eşlenikliğin kobirimi üçgen özdeşliklerini sağlar ve böyle bir çift eşlenikliği belirler (@thm:adj-unit-counit). Bir sol eşlenik ancak ve ancak her nesnenin $G$'ye giden bir evrensel oku varsa vardır (@thm:adj-universal-arrows).
 - Değişmelileştirme, grup halkası, ayrık ve aşikâr uzaylar, koçarpım ve çarpım, üstel ve alt kümelerin doğrudan ve ters görüntüleri eşlenik funktörlerdir (@prop:adj-abelianization, @prop:adj-discrete-indiscrete, @prop:adj-exponential).
 - Yansıtıcı bir alt kategori, içerme funktörünün bir sol eşleniği olan tam alt kategoridir (@def:adj-reflective). Bir sağ eşlenik ancak ve ancak kobirim bir izomorfizma ise tam sadıktır (@thm:adj-reflective). Abel grupları, burulmasız gruplar, Hausdorff uzayları ve kompakt Hausdorff uzayları yansıtıcıdır (@prop:adj-hausdorff, @prop:adj-stone-cech), ama cisimler değişmeli halkalar içinde yansıtıcı değildir.
@@ -25,7 +25,7 @@ reviewed_by: ""
 | $\varepsilon$ | bir eşlenikliğin kobirimi, F G'den birim funktöre giden doğal dönüşüm | @sec:adj-definition |
 | $G^{\mathrm{ab}}$ | bir G grubunun değişmelileştirmesi, komütatör alt grubuna göre bölüm grubu | @sec:adj-gallery |
 | $\mathbb{Z}[G]$ | bir G grubunun grup halkası | @sec:adj-gallery |
-| $R^{\times}$ | bir R halkasının birimler grubu | @sec:adj-gallery |
+| $R^{\times}$ | bir R halkasının tersinir elemanlar grubu | @sec:adj-gallery |
 | $\Delta$ | bir kategoriden kendisiyle çarpımına giden köşegen funktör | @sec:adj-gallery |
 | $Z^Y$ | Y'den Z'ye giden fonksiyonların kümesi | @sec:adj-gallery |
 | $f_\ast$ | bir f fonksiyonu altında alt kümelerin doğrudan görüntüsü | @sec:adj-gallery |

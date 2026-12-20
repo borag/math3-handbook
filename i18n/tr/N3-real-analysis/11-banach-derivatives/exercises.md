@@ -69,7 +69,7 @@ $C[0, 1]$ uzayına $\lVert h \rVert_1 = \int_0^1 |h|$ normunu verin ve $N(f) = \
 $x \ne 0$ için $f(x) = x + 2 x^2 \sin(1/x)$ ve $f(0) = 0$ olsun.
 
 1. $f'(0) = 1$ olduğunu gösterin.
-2. Büyük $n$ için $x = 1/(2\pi n)$ noktasında $f'(x) < 0$ olduğunu gösterin ve $f$ fonksiyonunun $0$ noktasını içeren hiçbir aralıkta bire bir olmadığını çıkarın.
+2. Büyük $n$ için $x = 1/(2\pi n)$ noktasında $f'(x) < 0$ olduğunu gösterin ve $f$ fonksiyonunun $0$ noktasını içeren hiçbir aralıkta birebir olmadığını çıkarın.
 3. $f$ fonksiyonunun $0$ noktasında kesin türevlenebilir olmadığını gösterin. @thm:bder-inverse-function teoreminin hangi varsayımı bozulur?
 :::
 
@@ -90,7 +90,7 @@ Mathlib'de bir `b : E × F → G` dönüşümü için sınırlı çift doğrusal
 $X$ ve $Y$ Banach uzayları olsun, $A \in L(X, Y)$ tersinir olsun ve $\beta = \lVert A^{-1} \rVert$ olsun. $f \colon X \to Y$ bir $C^1$ dönüşüm olsun ve her $x \in X$ için $\lVert Df(x) - A \rVert \le 1/(2\beta)$ olsun.
 
 1. Her $y \in Y$ için $\varphi_y(x) = x + A^{-1}(y - f(x))$ dönüşümünün $X$ üzerinde bir büzülme dönüşümü olduğunu gösterin.
-2. $f$'nin $X$'ten $Y$'ye bire bir örten olduğunu ve tersi $g$'nin $2\beta$ sabitiyle Lipschitz olduğunu çıkarın.
+2. $f$'nin $X$'ten $Y$'ye birebir örten olduğunu ve tersi $g$'nin $2\beta$ sabitiyle Lipschitz olduğunu çıkarın.
 3. $g$'nin $C^1$ olduğunu gösterin.
 4. Sonucu $\mathbb{R}$ üzerinde $f(x) = 2x + \sin x$ fonksiyonuna ve $\{ u \in C^1[0, 1] : u(0) = 0 \}$ kümesinden $C[0, 1]$ uzayına giden $u \mapsto u' + \frac14 \sin u$ dönüşümüne uygulayın.
 :::
@@ -132,7 +132,7 @@ $X$ ve $Y$ Banach uzayları olsun, $f \colon U \to Y$ dönüşümü $a$ yakını
 1. $\bar B(a, r)$ üzerinde $\lVert Df(x) - Df(a) \rVert \le 1/(2 \lVert R \rVert)$ olacak şekilde $r$ seçin. $f(a)$ yakınındaki $y$ için $x_0 = a$ ve $x_{k+1} = x_k + R(y - f(x_k))$ olsun.
 2. $y - f(x_{k+1}) = -\big( f(x_{k+1}) - f(x_k) - Df(a)(x_{k+1} - x_k) \big)$ olduğunu gösterin ve $\lVert y - f(x_{k+1}) \rVert \le \frac12 \lVert y - f(x_k) \rVert$ olduğunu çıkarın.
 3. $\lVert y - f(a) \rVert < r / (2 \lVert R \rVert)$ iken $(x_k)$ dizisinin $\bar B(a, r)$ içinde bir Cauchy dizisi olduğunu ve limiti $x$ için $f(x) = y$ olduğunu gösterin.
-4. $\mathbb{R}^3$ üzerinde $f(x) = x_1^2 + x_2^2 - x_3$ fonksiyonunun, $0$ merkezli her yuvarı $0$ noktasını içeren bir aralığı kapsayan bir kümeye gönderdiğini gösterin. Oysa $f$, $0$ yakınında bire bir değildir.
+4. $\mathbb{R}^3$ üzerinde $f(x) = x_1^2 + x_2^2 - x_3$ fonksiyonunun, $0$ merkezli her yuvarı $0$ noktasını içeren bir aralığı kapsayan bir kümeye gönderdiğini gösterin. Oysa $f$, $0$ yakınında birebir değildir.
 :::
 
 ::: exercise exr:bder-kantorovich {level=4 source=ortega2000}

@@ -63,7 +63,7 @@ reviewed_by: ""
 
 ::: solution exr:wo-finite-types
 1. Tipler $3$, $4$ (sıralama $\varnothing, \{1\}, \{2\}, \{1, 2\}$ biçimindedir) ve $0$'dır.
-2. $n \ge 1$ için $n \mapsto n - 1$ ve $0 \mapsto \omega$ dönüşümünü alın. Bu, $\omega \cup \{\omega\}$ üzerine bir bire bir örten dönüşümdür ve artandır: pozitif sayıların sırasını korur ve en büyük eleman olan $0$'ı en büyük eleman $\omega$'ya gönderir.
+2. $n \ge 1$ için $n \mapsto n - 1$ ve $0 \mapsto \omega$ dönüşümünü alın. Bu, $\omega \cup \{\omega\}$ üzerine bir birebir örten dönüşümdür ve artandır: pozitif sayıların sırasını korur ve en büyük eleman olan $0$'ı en büyük eleman $\omega$'ya gönderir.
 3. Madde 2'deki sıralamanın bir en büyük elemanı vardır, olağan sıralamanın ise yoktur.
 :::
 
@@ -120,7 +120,7 @@ $S \subseteq L$ boş olmayan ve en küçük elemanı olmayan bir küme olsun. O 
 :::
 
 ::: solution exr:wo-embed-in-q
-$A$'nın ve $B$'nin sonlu alt kümeleri arasında, $f_0 = \varnothing$ olacak şekilde, $f_0 \subseteq f_1 \subseteq \dots$ sonlu artan bire bir örten dönüşümler kurun. $2k + 1$. adımda $a$, $A$'nın listesindeki, $f_{2k}$'nin tanım kümesinde olmayan ilk eleman olsun. Tanım kümesinin $a$'nın altındaki elemanları $B$'nin sonlu bir $L$ alt kümesine, üstündekiler sonlu bir $U$ kümesine gider ve $L$, $U$'nun altındadır. $B$ yoğun olduğundan ve uç noktaları bulunmadığından $L$'nin üstünde ve $U$'nun altında bir $b \in B$ vardır; $B$'nin listesindeki bu özellikteki ilk $b$'yi alın ve $(a, b)$ ikilisini ekleyin. $2k + 2$. adım aynısını $B$'den $A$'ya yapar. $f_n$'lerin birleşimi artandır, tek adımlarla $A$'nın tamamında tanımlıdır ve çift adımlarla $B$ üzerine örtendir. $\mathbb{Q}$ ve $\mathbb{Q} \cap (0, 1)$ sıralamalarının ikisi de sayılabilirdir, yoğundur ve uç noktaları yoktur, bu yüzden izomorftur.
+$A$'nın ve $B$'nin sonlu alt kümeleri arasında, $f_0 = \varnothing$ olacak şekilde, $f_0 \subseteq f_1 \subseteq \dots$ sonlu artan birebir örten dönüşümler kurun. $2k + 1$. adımda $a$, $A$'nın listesindeki, $f_{2k}$'nin tanım kümesinde olmayan ilk eleman olsun. Tanım kümesinin $a$'nın altındaki elemanları $B$'nin sonlu bir $L$ alt kümesine, üstündekiler sonlu bir $U$ kümesine gider ve $L$, $U$'nun altındadır. $B$ yoğun olduğundan ve uç noktaları bulunmadığından $L$'nin üstünde ve $U$'nun altında bir $b \in B$ vardır; $B$'nin listesindeki bu özellikteki ilk $b$'yi alın ve $(a, b)$ ikilisini ekleyin. $2k + 2$. adım aynısını $B$'den $A$'ya yapar. $f_n$'lerin birleşimi artandır, tek adımlarla $A$'nın tamamında tanımlıdır ve çift adımlarla $B$ üzerine örtendir. $\mathbb{Q}$ ve $\mathbb{Q} \cap (0, 1)$ sıralamalarının ikisi de sayılabilirdir, yoğundur ve uç noktaları yoktur, bu yüzden izomorftur.
 :::
 
 ::: solution exr:wo-bounded
@@ -131,7 +131,7 @@ $A$'nın ve $B$'nin sonlu alt kümeleri arasında, $f_0 = \varnothing$ olacak ş
 :::
 
 ::: solution exr:wo-real-countable
-$\mathbb{Q}$'nun bir $r_0, r_1, \dots$ listesini sabitleyin ve $q_x$, listedeki $x$ ile $x'$ arasındaki ilk rasyonel sayı olsun. $W$ içinde $x < y$ ise $x' \le y$ olur, bu yüzden $q_x < x' \le y < q_y$. Böylece $x \mapsto q_x$ dönüşümü, varsa en büyük eleman çıkarılmış $W$ üzerinde bire birdir ve $W$ sayılabilirdir. $\omega_1$ ordinali sayılabilir değildir, bu yüzden $\mathbb{R}$'nin bir alt kümesinin tipi olamaz.
+$\mathbb{Q}$'nun bir $r_0, r_1, \dots$ listesini sabitleyin ve $q_x$, listedeki $x$ ile $x'$ arasındaki ilk rasyonel sayı olsun. $W$ içinde $x < y$ ise $x' \le y$ olur, bu yüzden $q_x < x' \le y < q_y$. Böylece $x \mapsto q_x$ dönüşümü, varsa en büyük eleman çıkarılmış $W$ üzerinde birebirdir ve $W$ sayılabilirdir. $\omega_1$ ordinali sayılabilir değildir, bu yüzden $\mathbb{R}$'nin bir alt kümesinin tipi olamaz.
 :::
 
 ::: solution exr:wo-order-preserving-type

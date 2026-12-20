@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-4 modülünde $0, 1, \dots, 11$ sayılarını indirgeyin. İki sayının 12 modülünde toplamını 4 modülünde indirgersek, indirgenmiş sayıların 4 modülünde toplamını buluruz, çünkü 4, 12'yi böler. Yani indirgeme, $\mathbb{Z}/12$ içindeki toplamayı $\mathbb{Z}/4$ içindeki toplamaya taşır. Bu dönüşüm bire bir değildir: her sınıfa üç sayı gider ve @fig:hom-fibres içindeki resim üçlü dört grubu gösterir. Çarpımları çarpımlara taşıyan, iki grup arasındaki bir dönüşüm bir homomorfizmadır. Bu dönüşümün birim elemana gönderdiği elemanlar, dönüşümün ne kadarını unuttuğunu bize söyler.
+4 modülünde $0, 1, \dots, 11$ sayılarını indirgeyin. İki sayının 12 modülünde toplamını 4 modülünde indirgersek, indirgenmiş sayıların 4 modülünde toplamını buluruz, çünkü 4, 12'yi böler. Yani indirgeme, $\mathbb{Z}/12$ içindeki toplamayı $\mathbb{Z}/4$ içindeki toplamaya taşır. Bu dönüşüm birebir değildir: her sınıfa üç sayı gider ve @fig:hom-fibres içindeki resim üçlü dört grubu gösterir. Çarpımları çarpımlara taşıyan, iki grup arasındaki bir dönüşüm bir homomorfizmadır. Bu dönüşümün birim elemana gönderdiği elemanlar, dönüşümün ne kadarını unuttuğunu bize söyler.
 
 ::: figure fig:hom-fibres {fig=a3-hom-fibres width=0.75}
 $a \mapsto a \bmod 4$ ile verilen $\mathbb{Z}/12 \to \mathbb{Z}/4$ indirgemesi. On iki eleman, her biri $\mathbb{Z}/4$ içindeki bir elemanın üzerinde duran, üçer elemanlı dört sütuna ayrılır. $0$ üzerindeki sütun $\{0, 4, 8\}$ çekirdeğidir, diğer sütunlar onun yan kümeleridir.
@@ -20,7 +20,7 @@ $$ \varphi(ab) = \varphi(a)\,\varphi(b) \quad \text{şu değerlerin her biri iç
 Soldaki $ab$ çarpımı $G$'nin çarpımıdır, sağdaki çarpım ise $H$'nin çarpımıdır.
 :::
 
-Bir [[group-isomorphism|grup izomorfizması]] (@def:grp-isomorphism), bire bir örten bir homomorfizmadır. Bir homomorfizmanın bire bir ya da örten olması gerekmez. $+$ ile yazılan bir grupta kural $\varphi(a + b) = \varphi(a) + \varphi(b)$ biçimini alır ve iki yazımı karıştırabilir, örneğin $\varphi(a + b) = \varphi(a)\varphi(b)$ gibi.
+Bir [[group-isomorphism|grup izomorfizması]] (@def:grp-isomorphism), birebir örten bir homomorfizmadır. Bir homomorfizmanın birebir ya da örten olması gerekmez. $+$ ile yazılan bir grupta kural $\varphi(a + b) = \varphi(a) + \varphi(b)$ biçimini alır ve iki yazımı karıştırabilir, örneğin $\varphi(a + b) = \varphi(a)\varphi(b)$ gibi.
 
 ::: example ex:hom-examples (Homomorfizmalar)
 1. [[determinant|Determinant]] $\det : \mathrm{GL}_n(\mathbb{R}) \to \mathbb{R}^{\times}$, sıfırdan farklı gerçek sayıların çarpma altındaki grubuna giden bir homomorfizmadır, çünkü $\det(AB) = \det A \det B$ (@thm:det-product).
@@ -69,12 +69,12 @@ $\varphi : G \to H$ bir homomorfizma ise çekirdeği $G$'nin bir alt grubudur ve
 @prop:cos-subgroup-test testini kullanırız. @prop:hom-basic gereğince her iki küme de $e$'yi içerir. $a$ ve $b$ çekirdekte ise $\varphi(ab^{-1}) = \varphi(a)\varphi(b)^{-1} = e$ olur, yani $ab^{-1}$ çekirdektedir. $\varphi(a)$ ve $\varphi(b)$ görüntüde ise $\varphi(a)\varphi(b)^{-1} = \varphi(ab^{-1})$ görüntüdedir.
 :::
 
-::: proposition prop:hom-injective-kernel (Ancak ve ancak çekirdek aşikârsa bire bir)
-$\varphi : G \to H$ bir homomorfizma olsun ve $a, b \in G$ alalım. O zaman ancak ve ancak $a^{-1}b \in \ker \varphi$ ise $\varphi(a) = \varphi(b)$ olur. Yani $\varphi$'nin $\varphi(a)$ üzerindeki lifi $a \ker \varphi$ sol yan kümesidir ve $\varphi$, ancak ve ancak $\ker \varphi = \{e\}$ ise bire birdir.
+::: proposition prop:hom-injective-kernel (Ancak ve ancak çekirdek aşikârsa birebir)
+$\varphi : G \to H$ bir homomorfizma olsun ve $a, b \in G$ alalım. O zaman ancak ve ancak $a^{-1}b \in \ker \varphi$ ise $\varphi(a) = \varphi(b)$ olur. Yani $\varphi$'nin $\varphi(a)$ üzerindeki lifi $a \ker \varphi$ sol yan kümesidir ve $\varphi$, ancak ve ancak $\ker \varphi = \{e\}$ ise birebirdir.
 :::
 
 ::: proof
-Ancak ve ancak $e = \varphi(a)^{-1}\varphi(b) = \varphi(a^{-1}b)$ ise $\varphi(a) = \varphi(b)$ olur. @prop:cos-cosets-partition gereğince $a^{-1}b$ elemanı $K = \ker \varphi$ içinde olan $b$ elemanları $aK$ elemanlarıdır. $K = \{e\}$ ise her $aK = \{a\}$ lifinin bir elemanı vardır, yani $\varphi$ bire birdir. $\varphi$ bire bir ise yalnızca $e$, $e$'ye gider, yani $K = \{e\}$ olur.
+Ancak ve ancak $e = \varphi(a)^{-1}\varphi(b) = \varphi(a^{-1}b)$ ise $\varphi(a) = \varphi(b)$ olur. @prop:cos-cosets-partition gereğince $a^{-1}b$ elemanı $K = \ker \varphi$ içinde olan $b$ elemanları $aK$ elemanlarıdır. $K = \{e\}$ ise her $aK = \{a\}$ lifinin bir elemanı vardır, yani $\varphi$ birebirdir. $\varphi$ birebir ise yalnızca $e$, $e$'ye gider, yani $K = \{e\}$ olur.
 :::
 
 Böylece bir homomorfizma, çekirdeğinin her yan kümesindeki elemanları birbirine yapıştırır ve başka eleman yapıştırmaz. Sonlu bir $G$ grubu için her lifin $|\ker \varphi|$ elemanı vardır (@prop:cos-coset-size) ve görüntünün her elemanı için bir lif vardır. Bu nedenle
@@ -84,7 +84,7 @@ $$ |G| = |\ker \varphi| \cdot |\operatorname{im} \varphi| . $$ {#eq:hom-count}
 ::: example ex:hom-kernels (Çekirdekler)
 1. $\mathrm{GL}_n(\mathbb{R})$ üzerinde $\det$ dönüşümünün çekirdeği, determinantı 1 olan matrislerden oluşan $\mathrm{SL}_n(\mathbb{R})$ kümesidir. Görüntü bütün $\mathbb{R}^{\times}$ kümesidir, çünkü $\det \operatorname{diag}(c, 1, \dots, 1) = c$.
 2. $\operatorname{sgn}$ dönüşümünün çekirdeği çift permütasyonlar kümesidir ve $A_n$ ile yazılır. Bölüm 6 bu grubu inceler. $n \geq 2$ için görüntü $\{1, -1\}$ olduğundan @eq:hom-count gereğince $|A_n| = n!/2$ olur.
-3. $\exp$ dönüşümünün çekirdeği $\{0\}$ olduğundan $\exp$ bire birdir; pozitif gerçek sayılar üzerine bir izomorfizmadır.
+3. $\exp$ dönüşümünün çekirdeği $\{0\}$ olduğundan $\exp$ birebirdir; pozitif gerçek sayılar üzerine bir izomorfizmadır.
 4. $\mathbb{Z} \to \mathbb{Z}/n$ indirgemesinin çekirdeği $n\mathbb{Z}$'dir.
 5. $k \mapsto g^k$ dönüşümünün çekirdeği, $g$'nin mertebesi $m$ ise $m\mathbb{Z}$, mertebesi sonsuz ise $\{0\}$'dır. Görüntüsü $\langle g \rangle$'dir.
 :::

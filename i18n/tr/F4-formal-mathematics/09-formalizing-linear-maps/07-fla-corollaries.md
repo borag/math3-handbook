@@ -25,10 +25,10 @@ theorem rank_nullity [FiniteDimensional K V] (T : V →ₗ[K] W) :
   omega
 ```
 
-## Bire bir olmak örten olmaktır
+## Birebir olmak örten olmaktır
 
-::: corollary cor:fla-injective-iff-surjective (Bire bir olmak örten olmaktır, biçimsel) {lean="none: the theorem injective_iff_surjective of this chapter, below"}
-`V` ve `W` sonlu boyutluysa ve `finrank K V = finrank K W` ise her `T : V →ₗ[K] W` ancak ve ancak örtense bire birdir. Bu, @cor:injective-iff-surjective sonucunun biçimselleştirmesidir.
+::: corollary cor:fla-injective-iff-surjective (Birebir olmak örten olmaktır, biçimsel) {lean="none: the theorem injective_iff_surjective of this chapter, below"}
+`V` ve `W` sonlu boyutluysa ve `finrank K V = finrank K W` ise her `T : V →ₗ[K] W` ancak ve ancak örtense birebirdir. Bu, @cor:injective-iff-surjective sonucunun biçimselleştirmesidir.
 :::
 
 ```lean
@@ -76,7 +76,7 @@ theorem isomorphic_iff_dimension [FiniteDimensional K V] [FiniteDimensional K W]
 end F4
 ```
 
-A1'in ispatı da aynı yoldan gider. Bir yön `LinearEquiv.finrank_eq` lemmasıdır: izomorfizma boyutu korur. Öbür yön için A1, $V$'nin $\mathbf{v}_1, \dots, \mathbf{v}_n$ tabanını ve $W$'nin $\mathbf{w}_1, \dots, \mathbf{w}_n$ tabanını alır. Lean'de `Module.finBasis K V`, `Fin (finrank K V)` ile indekslenmiş bir `V` tabanıdır. `Module.finBasisOfFinrankEq` ise boyutlar eşit olduğu için aynı indeks tipine sahip bir `W` tabanı verir. Sonra A1, @prop:map-from-basis ile $T\mathbf{v}_i = \mathbf{w}_i$ olan doğrusal dönüşümü alır. Mathlib'de bu dönüşüm `b.constr K c`'dir ve `b.constr_basis`, onun `b i`'yi `c i`'ye gönderdiğini söyler. Görüntüsü her `c i`'yi içerir ve `c i` elemanları `W`'yi gerer, bu yüzden `T` örtendir. Bir önceki alt başlıktaki sonucumuz onu bire bir yapar ve `LinearEquiv.ofBijective` onu bir izomorfizma olarak paketler.
+A1'in ispatı da aynı yoldan gider. Bir yön `LinearEquiv.finrank_eq` lemmasıdır: izomorfizma boyutu korur. Öbür yön için A1, $V$'nin $\mathbf{v}_1, \dots, \mathbf{v}_n$ tabanını ve $W$'nin $\mathbf{w}_1, \dots, \mathbf{w}_n$ tabanını alır. Lean'de `Module.finBasis K V`, `Fin (finrank K V)` ile indekslenmiş bir `V` tabanıdır. `Module.finBasisOfFinrankEq` ise boyutlar eşit olduğu için aynı indeks tipine sahip bir `W` tabanı verir. Sonra A1, @prop:map-from-basis ile $T\mathbf{v}_i = \mathbf{w}_i$ olan doğrusal dönüşümü alır. Mathlib'de bu dönüşüm `b.constr K c`'dir ve `b.constr_basis`, onun `b i`'yi `c i`'ye gönderdiğini söyler. Görüntüsü her `c i`'yi içerir ve `c i` elemanları `W`'yi gerer, bu yüzden `T` örtendir. Bir önceki alt başlıktaki sonucumuz onu birebir yapar ve `LinearEquiv.ofBijective` onu bir izomorfizma olarak paketler.
 
 ## Bütün dosya
 

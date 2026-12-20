@@ -27,7 +27,7 @@ $A$, $n \times n$ bir matris olsun. $A\mathbf{v} = \lambda\mathbf{v}$ eşitliği
 
 “Eigen” sözcüğü Almancada “kendine ait” demektir: özvektör kendi doğrusunu koruyan bir vektördür ve özdeğeri, bu doğru boyunca uzatmanın çarpanıdır. Negatif bir özdeğer vektörü kendi doğrusu üzerinde ters çevirir, 0 özdeğeri ise onu $\mathbf{0}$'a gönderir. Yukarıdaki $A$ matrisi için $5$ ve $2$ özdeğerlerdir ve özvektörleri $(1, 1)$ ve $(1, -2)$'dir.
 
-Bir özvektörün sıfırdan farklı her katı da bir özvektördür. $A\mathbf{v} = \lambda\mathbf{v}$ ise her $c$ sayısı için $A(c\mathbf{v}) = cA\mathbf{v} = \lambda (c\mathbf{v})$ olur ve $\lambda$ aynı kalır. Bu yüzden özvektörlerden, sıfırdan farklı bir çarpana kadar söz ederiz ve küçük tam sayılı bir kat seçeriz.
+Bir özvektörün sıfırdan farklı her katı da bir özvektördür. $A\mathbf{v} = \lambda\mathbf{v}$ ise her $c$ sayısı için $A(c\mathbf{v}) = cA\mathbf{v} = \lambda (c\mathbf{v})$ olur ve $\lambda$ aynı kalır. Bu yüzden özvektörlerden, sıfırdan farklı bir çarpan farkıyla söz ederiz ve küçük tam sayılı bir kat seçeriz.
 
 ::: example ex:eig-diagonal (Köşegen ve üçgen matrisler)
 Köşegen elemanları $d_1, \dots, d_n$ olan bir $D$ köşegen matrisi için, $\mathbf{e}_i$ standart taban vektörü $D\mathbf{e}_i = d_i\mathbf{e}_i$ eşitliğini sağlar. Yani her $d_i$ bir özdeğerdir ve özvektörü $\mathbf{e}_i$'dir. Birim matris için sıfırdan farklı her vektör $\lambda = 1$ özdeğerine karşılık gelen bir özvektördür. Sıfır matrisi için sıfırdan farklı her vektör $\lambda = 0$ özdeğerine karşılık gelen bir özvektördür.

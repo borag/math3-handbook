@@ -121,7 +121,7 @@ Bir $y \in Y \cap Z$ köşesi $M$ tarafından örtülür, çünkü aksi hâlde o
 
 $xy$, $x \in S$ olan bir ayrıt olsun. $xy \notin M$ ise $x$ köşesine ulaşan yol $y$ köşesine devam eder, yani $y \in Z$. $xy \in M$ ise yukarıdaki paragraf gereğince $y \in Z$. Bu yüzden her ayrıtın bir ucu $X \setminus Z$ içinde ya da $Y \cap Z$ içindedir ve $C$ bir köşe örtüsüdür. Ayrıca $N(S) \subseteq Y \cap Z$ ve diğer kapsama da geçerlidir, çünkü $Y \cap Z$ içindeki her köşeye $S$ kümesinin bir köşesinden ulaşılır.
 
-$X$ tarafının her serbest köşesi $Z$ içindedir, bu yüzden $C$ kümesinin her köşesi $M$ tarafından örtülür. $M$ içindeki hiçbir ayrıtın iki ucu da $C$ içinde değildir, çünkü $Y \cap Z$ içindeki bir köşenin eşi $Z$ içindedir. Bu yüzden $C$ kümesinin her köşesini kendi $M$ ayrıtına gönderen dönüşüm bire birdir ve $\lvert C \rvert \le \lvert M \rvert$ olur; @prop:match-weak-duality de eşitliği verir.
+$X$ tarafının her serbest köşesi $Z$ içindedir, bu yüzden $C$ kümesinin her köşesi $M$ tarafından örtülür. $M$ içindeki hiçbir ayrıtın iki ucu da $C$ içinde değildir, çünkü $Y \cap Z$ içindeki bir köşenin eşi $Z$ içindedir. Bu yüzden $C$ kümesinin her köşesini kendi $M$ ayrıtına gönderen dönüşüm birebirdir ve $\lvert C \rvert \le \lvert M \rvert$ olur; @prop:match-weak-duality de eşitliği verir.
 :::
 
 Böylece algoritma, @thm:konig için ikinci bir ispat verir. Ayrıca @pit:match-hall-all-sets sorusunu da yanıtlar: $M$, $X$ tarafını örtmediğinde $S$ kümesinin komşuları eleman sayısından azdır. `examples/D1/matching` içindeki `Cover` fonksiyonu, $X$ tarafının tüm serbest köşelerinden yapılan ikinci bir derinlik öncelikli aramayla $Z$ kümesini hesaplar ve $C$ kümesini döndürür.

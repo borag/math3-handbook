@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:mtop-equivalent
 1. $\mathbb{R}^3$ içinde $d_1 \le 3\, d_\infty$ olduğundan $s = r/3$ işe yarar.
 2. Hayır. 2-adik metrikte $2^n \to 0$ olur, olağan metrikte ise $2^n$'nin limiti yoktur. @prop:mtop-equivalent-same-open gereğince bu metrikler denk değildir.
-3. $x \mapsto x^3$ dönüşümü $\mathbb{R}$'nin kesin artan bir bire bir örten dönüşümüdür, süreklidir ve tersi de süreklidir. Yani ancak ve ancak $x_n^3 \to x^3$ ise $x_n \to x$ olur ve @prop:mtop-equivalent-same-open önermesinin 3. maddesi uygulanır. $|x^3 - y^3|/|x - y| = x^2 + xy + y^2$ oranı $(0, \infty)$ içindeki bütün değerleri alır, dolayısıyla metriklerin hiçbiri ötekinin sabit bir katından küçük ya da ona eşit değildir.
+3. $x \mapsto x^3$ dönüşümü $\mathbb{R}$'nin kesin artan bir birebir örten dönüşümüdür, süreklidir ve tersi de süreklidir. Yani ancak ve ancak $x_n^3 \to x^3$ ise $x_n \to x$ olur ve @prop:mtop-equivalent-same-open önermesinin 3. maddesi uygulanır. $|x^3 - y^3|/|x - y| = x^2 + xy + y^2$ oranı $(0, \infty)$ içindeki bütün değerleri alır, dolayısıyla metriklerin hiçbiri ötekinin sabit bir katından küçük ya da ona eşit değildir.
 :::
 
 ::: answer chk:mtop-subspaces
@@ -93,12 +93,12 @@ reviewed_by: ""
 
 ::: solution exr:mtop-integers-open
 1. $B(n, \tfrac12) \cap \mathbb{Z} = \{n\}$ olduğundan tek noktalı her küme açıktır, bunların her birleşimi de açıktır. O zaman her tümleyen de açıktır. Tam sayıların yakınsak bir dizisinde büyük $n$ için $|x_n - x| < \tfrac12$ olur ve bu yalnızca bir tam sayı bırakır.
-2. $n \mapsto 1/n$ fonksiyonu bire birdir, bu yüzden @ex:ms-metric-from-injection gereğince $d$ bir metriktir. $n$ çevresindeki $\tfrac1n - \tfrac{1}{n+1}$ yarıçaplı yuvar $\{n\}$'dir, bu yüzden her küme $\delta$ için olduğu gibi $d$ için de açıktır. Ama $d(n, n+1) \to 0$ iken $\delta(n, n + 1) = 1$'dir.
+2. $n \mapsto 1/n$ fonksiyonu birebirdir, bu yüzden @ex:ms-metric-from-injection gereğince $d$ bir metriktir. $n$ çevresindeki $\tfrac1n - \tfrac{1}{n+1}$ yarıçaplı yuvar $\{n\}$'dir, bu yüzden her küme $\delta$ için olduğu gibi $d$ için de açıktır. Ama $d(n, n+1) \to 0$ iken $\delta(n, n + 1) = 1$'dir.
 3. $\{2\} = Y \cap (1, 3)$ açıktır ve $\{2\} = Y \cap [2, 2]$ kapalıdır. Onun $Y$ içindeki tümleyeni $[0, 1)$ de o zaman kapalı ve açıktır.
 :::
 
 ::: solution exr:mtop-arctan-metric
-1. $\arctan$ fonksiyonu bire birdir, bu yüzden @ex:ms-metric-from-injection gereğince $d$ bir metriktir. Süreklidir ve kesin artandır, $(-\pi/2, \pi/2)$ üzerinde sürekli $\tan$ tersine sahiptir. Yani ancak ve ancak $\arctan x_n \to \arctan x$ ise $x_n \to x$ olur ve @prop:mtop-equivalent-same-open önermesinin 3. maddesi uygulanır.
+1. $\arctan$ fonksiyonu birebirdir, bu yüzden @ex:ms-metric-from-injection gereğince $d$ bir metriktir. Süreklidir ve kesin artandır, $(-\pi/2, \pi/2)$ üzerinde sürekli $\tan$ tersine sahiptir. Yani ancak ve ancak $\arctan x_n \to \arctan x$ ise $x_n \to x$ olur ve @prop:mtop-equivalent-same-open önermesinin 3. maddesi uygulanır.
 2. Her $x$ ve $y$ için $d(x, y) < \pi$ iken $|x - y|$ sınırsızdır. Yani $|x - y| \le b\, d(x, y)$ eşitsizliği hiçbir $b$ için sağlanmaz.
 3. $\arctan n \to \pi/2$ olduğundan $d(m, n) \to 0$ olur. $d$ için $n \to x$ olsaydı $\arctan n \to \arctan x < \pi/2$ olurdu, bu bir çelişkidir.
 :::
@@ -133,7 +133,7 @@ example {X : Type*} [MetricSpace X] {s : Set X} (hs : IsClosed s)
 
 ::: solution exr:mtop-open-sets-of-r
 1. Birleşimdeki her aralık $x$'i içerir, bu yüzden birleşim bir aralıktır ve açık kümelerin birleşimi olarak açıktır. $I_x$ ve $I_y$ kesişirse $I_x \cup I_y$, $U$ içinde $x$'i içeren açık bir aralıktır, bu yüzden $I_x$ içinde kalır. Aynı şekilde $I_y$ içinde kalır ve $I_x = I_y$ olur.
-2. Her aralıkta bir rasyonel sayı seçmek, aralıkların kümesinden sayılabilir olan $\mathbb{Q}$'ya bire bir bir fonksiyon verir. $U$'nun her $x$ noktası $I_x$ içindedir, bu yüzden $U$ bunların birleşimidir.
+2. Her aralıkta bir rasyonel sayı seçmek, aralıkların kümesinden sayılabilir olan $\mathbb{Q}$'ya birebir bir fonksiyon verir. $U$'nun her $x$ noktası $I_x$ içindedir, bu yüzden $U$ bunların birleşimidir.
 3. Hayır. Açık bir kare, ayrık açık dairelerin birleşimi değildir: en az iki daire gerekirdi ve kare, Bölüm 6'nın gösterdiği gibi boş olmayan iki ayrık açık kümeye ayrılamaz.
 :::
 
@@ -146,7 +146,7 @@ example {X : Type*} [MetricSpace X] {s : Set X} (hs : IsClosed s)
 ::: solution exr:mtop-cantor-set
 1. Her $C_n$ kapalı aralıkların sonlu birleşimidir, bu yüzden kapalıdır ve $C$ kapalı kümelerin kesişimidir. $C_n$ kümesi $3^{-n}$'den uzun hiçbir aralık içermez, bu yüzden $C$ hiçbir aralık içermez.
 2. $x \in C$ ve $r > 0$ olsun. $3^{-n} < r$ olacak şekilde $n$ seçin. $x$ noktası $C_n$'nin $3^{-n}$ uzunluğundaki bir aralığındadır ve bu aralığın iki ucu da $C$ içindedir. Bunlardan biri $x$'ten farklıdır ve $B(x, r)$ içindedir.
-3. $x$'in üç tabanındaki ilk $n$ basamağı, $x$'i içeren $C_n$ aralığını belirler. Orta üçte birleri çıkarmak, bir yerde 1 basamağı gerektiren sayıları çıkarmaktır. $\{0, 1\}^{\mathbb{N}}$ kümesinden $(b_k)$'yi $\sum 2 b_k 3^{-k}$'ye götüren dönüşüm bire birdir ve görüntüsü $C$'dir, bu yüzden @thm:cantor-diagonal gereğince $C$ sayılamazdır.
+3. $x$'in üç tabanındaki ilk $n$ basamağı, $x$'i içeren $C_n$ aralığını belirler. Orta üçte birleri çıkarmak, bir yerde 1 basamağı gerektiren sayıları çıkarmaktır. $\{0, 1\}^{\mathbb{N}}$ kümesinden $(b_k)$'yi $\sum 2 b_k 3^{-k}$'ye götüren dönüşüm birebirdir ve görüntüsü $C$'dir, bu yüzden @thm:cantor-diagonal gereğince $C$ sayılamazdır.
 :::
 
 ::: solution exr:mtop-derived-sets
@@ -162,7 +162,7 @@ example {X : Type*} [MetricSpace X] {s : Set X} (hs : IsClosed s)
 :::
 
 ::: solution exr:mtop-perfect-uncountable
-1. İçi $P$ ile kesişen, uzunluğu en çok 1 olan kapalı bir $I_\emptyset$ aralığıyla başlayın. $I_s$ verildiğinde, içi $P$'nin bir $x$ noktasıyla kesişir ve bu nokta izole değildir, bu yüzden iç, $P$'nin iki farklı $y$ ve $z$ noktasını içerir. $I_s$ içinde, $y$ ve $z$'yi içeren ve uzunlukları en çok $2^{-|s| - 1}$ olan ayrık kapalı aralıklar seçin.
+1. İçi $P$ ile kesişen, uzunluğu en çok 1 olan kapalı bir $I_\emptyset$ aralığıyla başlayın. $I_s$ verildiğinde, içi $P$'nin bir $x$ noktasıyla kesişir ve bu nokta yalıtılmış değildir, bu yüzden iç, $P$'nin iki farklı $y$ ve $z$ noktasını içerir. $I_s$ içinde, $y$ ve $z$'yi içeren ve uzunlukları en çok $2^{-|s| - 1}$ olan ayrık kapalı aralıklar seçin.
 2. $\sigma$ boyunca aralıklar iç içe ve kapalıdır, uzunlukları 0'a yakınsar, bu yüzden iç içe aralıklar özelliği (@prop:reals-nested-intervals) gereğince tek bir $f(\sigma)$ noktasında kesişirler. Her biri $P$'nin bir noktasını içerir ve bu noktalar $f(\sigma)$'ya yakınsar, $P$ kapalı olduğundan $f(\sigma) \in P$ olur. $\sigma \ne \tau$ ilk olarak $n$ yerinde ayrılıyorsa $f(\sigma)$ ve $f(\tau)$ ayrık aralıklarda yer alır.
 3. Madde 2 ve @thm:cantor-diagonal gereğince $P$ sayılamazdır. Sayılamaz bir kapalı küme, @exr:mtop-cantor-bendixson gereğince mükemmel bir küme ile sayılabilir bir kümenin birleşimidir ve mükemmel parça boş değildir, bu yüzden böyle bir kopya içerir.
 :::

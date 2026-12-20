@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:cvar-theorem
 1. $\det D\varphi = 2^n$, bu yüzden $\int f \, dm = 2^n \int f(2x) \, dx$ ve $\int f(2x) \, dx = 2^{-n} \int f \, dm$.
 2. Sıfır ölçülü bir $E$ kümesinin $\varphi(E)$ görüntüsü, @cor:cvar-c1-measurable gereğince sıfır ölçülüdür.
-3. Hayır. Bu bir $C^1$ bire bir örten dönüşümdür ama tersi olan $y^{1/3}$ fonksiyonunun $0$'da türevi yoktur.
+3. Hayır. Bu bir $C^1$ birebir örten dönüşümdür ama tersi olan $y^{1/3}$ fonksiyonunun $0$'da türevi yoktur.
 :::
 
 ::: answer chk:cvar-polar
@@ -109,7 +109,7 @@ theorem integral_comp_two_mul (f : ℝ → ℝ) :
 #check @MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul
 ```
 
-`#check`, ölçülebilir bir `s` kümesi ve `s` üzerinde bire bir olan bir `f` dönüşümü için teoremi yazdırır. Burada `s` içindeki her noktada, `s` içinde `f' x` türevi vardır. Teorem, `g`'nin `f '' s` üzerindeki integralinin, `|(f' x).det| • g (f x)` ifadesinin `s` üzerindeki integraline eşit olduğunu söyler. Türevin sürekli olmasını istemez.
+`#check`, ölçülebilir bir `s` kümesi ve `s` üzerinde birebir olan bir `f` dönüşümü için teoremi yazdırır. Burada `s` içindeki her noktada, `s` içinde `f' x` türevi vardır. Teorem, `g`'nin `f '' s` üzerindeki integralinin, `|(f' x).det| • g (f x)` ifadesinin `s` üzerindeki integraline eşit olduğunu söyler. Türevin sürekli olmasını istemez.
 :::
 
 ::: solution exr:cvar-fold
@@ -117,7 +117,7 @@ $\varphi(E) = [0, 1]^2$ kümesinin ölçüsü $1$'dir ama $\int_E 2|y| \, dm = 2
 :::
 
 ::: solution exr:cvar-injective
-$U' = \{ \det D\varphi \ne 0 \}$ kümesi açıktır. Ters fonksiyon teoremi (@thm:inverse-function) gereğince ve $\varphi$ bire bir olduğundan $\varphi(U')$ açıktır ve $\varphi : U' \to \varphi(U')$ bir $C^1$ difeomorfizmadır. @thm:cvar-sard gereğince $\varphi(U \setminus U')$ sıfır ölçülüdür. Bu yüzden şu eşitlikler geçerlidir:
+$U' = \{ \det D\varphi \ne 0 \}$ kümesi açıktır. Ters fonksiyon teoremi (@thm:inverse-function) gereğince ve $\varphi$ birebir olduğundan $\varphi(U')$ açıktır ve $\varphi : U' \to \varphi(U')$ bir $C^1$ difeomorfizmadır. @thm:cvar-sard gereğince $\varphi(U \setminus U')$ sıfır ölçülüdür. Bu yüzden şu eşitlikler geçerlidir:
 $$ \int_{\varphi(U)} f \, dm = \int_{\varphi(U')} f \, dm = \int_{U'} (f \circ \varphi) |\det D\varphi| \, dm = \int_U (f \circ \varphi) |\det D\varphi| \, dm . $$
 Örneğin $\mathbb{R}$ üzerinde $\varphi(x) = x^3$ için $\varphi'(0) = 0$'dır.
 :::
@@ -145,5 +145,5 @@ $x'$ üzerinden integral alın ve her iki tarafta Tonelli teoremini kullanın.
 ::: solution exr:cvar-lax1999
 $F(t) = \int_{-\infty}^t f$ olsun ve $f$, $[-S, S]$ dışında $0$ olacak şekilde $S \ge R$ alın. O zaman $(F \circ \varphi)' = (f \circ \varphi) \varphi'$ ve $|x| > S$ için $f(\varphi(x)) = f(x) = 0$'dır. Bu yüzden şu eşitlikler geçerlidir:
 $$ \int f(\varphi(x)) \varphi'(x) \, dx = F(\varphi(S)) - F(\varphi(-S)) = F(S) - F(-S) = \int f(y) \, dy . $$
-Verilen $\varphi$ için $\varphi'(\pm 1) = 1$'dir, bu yüzden $\varphi$, $C^1$'dir. $\varphi(x) = 0$ olması $x = 0$ noktasında ve $3(1 - x^2)^2 = 1$ olan $x = \pm \sqrt{1 - 1/\sqrt{3}} \approx \pm 0.650$ noktalarında gerçekleşir. Orada $\varphi'(0) = -2$ ve $\varphi' = 4\sqrt{3} - 4 \approx 2.93$'tür. $+$, $-$, $+$ işaretleri toplamda $1$ eder. $\varphi'$ yerine $|\varphi'|$ alınırsa, $0$ yakınındaki her değer $3$ kez sayılırdı. Demek ki $|\det|$ ile yazılan formül bire bir bir dönüşüm ister, $\det$ ile yazılan formül istemez.
+Verilen $\varphi$ için $\varphi'(\pm 1) = 1$'dir, bu yüzden $\varphi$, $C^1$'dir. $\varphi(x) = 0$ olması $x = 0$ noktasında ve $3(1 - x^2)^2 = 1$ olan $x = \pm \sqrt{1 - 1/\sqrt{3}} \approx \pm 0.650$ noktalarında gerçekleşir. Orada $\varphi'(0) = -2$ ve $\varphi' = 4\sqrt{3} - 4 \approx 2.93$'tür. $+$, $-$, $+$ işaretleri toplamda $1$ eder. $\varphi'$ yerine $|\varphi'|$ alınırsa, $0$ yakınındaki her değer $3$ kez sayılırdı. Demek ki $|\det|$ ile yazılan formül birebir bir dönüşüm ister, $\det$ ile yazılan formül istemez.
 :::

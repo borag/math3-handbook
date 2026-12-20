@@ -41,7 +41,7 @@ $$
 f < g \iff f(x) < g(x) \text{, şu koşulu sağlayan en büyük } x \text{ için: } f(x) \ne g(x).
 $$ {#eq:oar-finite-support}
 
-Bu, kesin bir doğrusal sıralamadır. Rakamlarla yazılmış bir sayıyla karşılaştırın: iki sayının farklı olduğu en yüksek basamağın rakamı hangisinin büyük olduğunu belirler. Burada $\beta$ basamakları, $\alpha$ rakamları verir.
+Bu, kesin bir doğrusal sıralamadır. Rakamlarla yazılmış bir sayıyla karşılaştırın: iki sayının farklı olduğu en yüksek konumdaki basamak hangisinin büyük olduğunu belirler. Burada $\beta$ konumları, $\alpha$ basamakları verir.
 
 ::: proposition prop:oar-finite-support (Sonlu destekli fonksiyonlar olarak kuvvetler)
 $\alpha$ ve $\beta$ ordinalleri için, @eq:oar-finite-support sıralamasıyla $F(\beta, \alpha)$ kümesi, tipi $\alpha^\beta$ olan bir iyi sıralamadır.

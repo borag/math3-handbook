@@ -75,7 +75,7 @@ $K$ bir cisim ve $R$, $K$'yi alt halka olarak içeren bir [[integral-domain|taml
 :::
 
 ::: proof
-$r \in R$ sıfırdan farklı olsun. $\mu_r \colon R \to R$, $x \mapsto rx$ dönüşümü $K$-doğrusaldır. Bu dönüşüm bire birdir, çünkü bir tamlık bölgesinde $rx = 0$ olması $x = 0$ olmasını gerektirir. Sonlu boyutlu bir uzayın kendisine giden bire bir doğrusal dönüşümü örtendir. Bu yüzden bir $x$ için $rx = 1$ olur.
+$r \in R$ sıfırdan farklı olsun. $\mu_r \colon R \to R$, $x \mapsto rx$ dönüşümü $K$-doğrusaldır. Bu dönüşüm birebirdir, çünkü bir tamlık bölgesinde $rx = 0$ olması $x = 0$ olmasını gerektirir. Sonlu boyutlu bir uzayın kendisine giden birebir doğrusal dönüşümü örtendir. Bu yüzden bir $x$ için $rx = 1$ olur.
 :::
 
 ::: proposition prop:fext-compositum-degree (Bileşik cismin derecesi)

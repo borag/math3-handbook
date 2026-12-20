@@ -79,18 +79,18 @@ $F = Y^2Z + a_1XYZ + a_3YZ^2 - X^3 - a_2X^2Z - a_4XZ^2 - a_6Z^3$ olsun; bu, bir 
 
 $K$ cebirsel kapalı ve $2 \neq 0$ olsun. $Q : G = 0$, simetrik ve tersinir bir $3 \times 3$ matris $S$ için $G(v) = v^{\mathsf T}Sv$ olsun. $Q$'nun bir $[p_0]$ noktasını ve $K^3$ içinde $p_0$'ı içermeyen, tabanı $w_1$, $w_2$ olan bir $W$ düzlemini seçin. $v = sw_1 + tw_2$ için şunu tanımlayın:
 $$ \varphi(s, t) = G(v)\, p_0 - 2\,(p_0^{\mathsf T}Sv)\, v , $$
-bu, $[p_0]$ ve $[v]$ noktalarından geçen doğrunun $Q$'yu kestiği ikinci noktadır. O zaman $[s : t] \mapsto [\varphi(s, t)]$, $\mathbb{P}^1(K)$ kümesinden $Q(K)$ üzerine giden, koordinatları 2 dereceli homojen olan bire bir örten bir dönüşümdür (@exr:cubc-bezout-conic-param). $d$ dereceli bir $C : F = 0$ eğrisi için $I_R(C, Q)$, $R = [\varphi(s_0, t_0)]$ olmak üzere $F \circ \varphi$ polinomunun $[s_0 : t_0]$ kökünün katlılığı olarak tanımlanır.
+bu, $[p_0]$ ve $[v]$ noktalarından geçen doğrunun $Q$'yu kestiği ikinci noktadır. O zaman $[s : t] \mapsto [\varphi(s, t)]$, $\mathbb{P}^1(K)$ kümesinden $Q(K)$ üzerine giden, koordinatları 2 dereceli homojen olan birebir örten bir dönüşümdür (@exr:cubc-bezout-conic-param). $d$ dereceli bir $C : F = 0$ eğrisi için $I_R(C, Q)$, $R = [\varphi(s_0, t_0)]$ olmak üzere $F \circ \varphi$ polinomunun $[s_0 : t_0]$ kökünün katlılığı olarak tanımlanır.
 
 ::: proposition prop:cubc-bezout-conic (Bir konik, d dereceli bir eğriyi 2d noktada keser)
 $K$ cebirsel kapalı ve $2 \neq 0$ olsun. $Q$, $S$ tersinir olmak üzere $v^{\mathsf T}Sv = 0$ koniği olsun ve $C$, $Q(K) \not\subseteq C(K)$ olan $d$ dereceli bir eğri olsun. O zaman $\sum_{R \in Q(K)} I_R(C, Q) = 2d$ olur.
 :::
 
 ::: proof
-$\varphi$, $Q(K)$ üzerine örten olduğundan $F \circ \varphi$ polinomu 0 değildir. Dolayısıyla $2d$ dereceli homojendir. @thm:cubc-line-cubic ispatındaki gibi, $2d$ tane doğrusal çarpanın çarpımıdır. $\varphi$ bire bir örten olduğundan katlılıkların toplamı $2d$ eder.
+$\varphi$, $Q(K)$ üzerine örten olduğundan $F \circ \varphi$ polinomu 0 değildir. Dolayısıyla $2d$ dereceli homojendir. @thm:cubc-line-cubic ispatındaki gibi, $2d$ tane doğrusal çarpanın çarpımıdır. $\varphi$ birebir örten olduğundan katlılıkların toplamı $2d$ eder.
 :::
 
 ::: example ex:cubc-parabola-e2 (Bir parabol ve ikinci eğri)
-$YZ = X^2$ parabolünün daha basit bir bire bir örten dönüşümü vardır: $[s : t] \mapsto [st : s^2 : t^2]$. Bunu $F = Y^2Z - X^3 - Z^3$ içine koyun: $F(st, s^2, t^2) = t^2\,(s^4 - s^3t - t^4)$. $t^2$ çarpanı, ikisinin de $Z = 0$ teğetine sahip olduğu $O$ noktasında iki kez kesiştiklerini söyler. $s^4 - s^3t - t^4$ çarpanı, $x^4 - x^3 - 1 = 0$ olan dört afin $(x, x^2)$ noktasını verir.
+$YZ = X^2$ parabolünün daha basit bir birebir örten dönüşümü vardır: $[s : t] \mapsto [st : s^2 : t^2]$. Bunu $F = Y^2Z - X^3 - Z^3$ içine koyun: $F(st, s^2, t^2) = t^2\,(s^4 - s^3t - t^4)$. $t^2$ çarpanı, ikisinin de $Z = 0$ teğetine sahip olduğu $O$ noktasında iki kez kesiştiklerini söyler. $s^4 - s^3t - t^4$ çarpanı, $x^4 - x^3 - 1 = 0$ olan dört afin $(x, x^2)$ noktasını verir.
 :::
 
 ::: remark rem:cubc-bezout (Bézout teoremi)

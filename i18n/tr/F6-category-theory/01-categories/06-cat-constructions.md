@@ -102,7 +102,7 @@ Alt kategori, $\mathcal{C}$'nin bileşkesine sahip bir kategoridir. Tam alt kate
 ::: example ex:cat-subcategories (Alt kategoriler)
 1. $\mathsf{Ab}$, $\mathsf{Grp}$'nin tam alt kategorisidir, çünkü değişmeli grupların homomorfizması grupların homomorfizmasıdır. $\mathsf{CRing}$, $\mathsf{Ring}$'in tam alt kategorisidir ve $\mathsf{Grp}$, $\mathsf{Mon}$'un tam alt kategorisidir.
 2. $\mathsf{Haus}$, $\mathsf{Top}$'un tam alt kategorisidir ve sonlu kümeler ile aralarındaki bütün fonksiyonlardan oluşan $\mathsf{FinSet}$, $\mathsf{Set}$'in tam alt kategorisidir.
-3. Kümeler ve bire bir fonksiyonlar, $\mathsf{Set}$'in tam olmayan bir alt kategorisini oluşturur.
+3. Kümeler ve birebir fonksiyonlar, $\mathsf{Set}$'in tam olmayan bir alt kategorisini oluşturur.
 4. Bir kategorinin çekirdeği, yani nesneleri ve izomorfizmaları, kategori bir grupoit olmadıkça tam olmayan bir alt kategoridir.
 5. $\mathsf{Grp}$, $\mathsf{Set}$'in bir alt kategorisi değildir. Bir grup, çarpımı olan bir kümedir, bir küme değildir. Bölüm 2 bunları çarpımı unutan bir funktörle ilişkilendirir.
 :::

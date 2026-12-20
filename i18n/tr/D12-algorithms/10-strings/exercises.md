@@ -15,7 +15,7 @@ abracadabra kelimesinin soneklerini sıralı olarak yazın. Sonek dizisini, lcp 
 :::
 
 ::: exercise exr:str-rk-hand {level=1}
-@alg:str-rabin-karp algoritmasını 10 tabanında, 7 modülünde, 14142135623730 rakamları üzerinde 35 örüntüsüyle çalıştırın. Her pencerenin parmak izini yazın; geçişleri ve yanlış eşleşmeleri işaretleyin.
+@alg:str-rabin-karp algoritmasını 10 tabanında, 7 modülünde, 14142135623730 basamakları üzerinde 35 örüntüsüyle çalıştırın. Her pencerenin parmak izini yazın; geçişleri ve yanlış eşleşmeleri işaretleyin.
 :::
 
 ::: exercise exr:str-shortest-border {level=2}

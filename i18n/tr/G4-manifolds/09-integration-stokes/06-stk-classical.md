@@ -74,7 +74,7 @@ girdi: $\mathbb{R}^3$ üzerinde bir polinom vektör alanı $\mathbf{F}$; bir bö
 2. Sol taraf: $d\omega$ formunun geri çekmesinin, ölçüsü sıfır olan bir kümeyi dışarıda bırakan bir haritada integralini alın (@lem:stk-null-sets). Yarım küre ve silindir için küresel ve silindirik haritada $d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}}$ olur. Dolu simit için Jacobi determinantı $\rho(R + \rho \cos v)$ olan $(\rho, u, v)$ haritasında $d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol}$ olur.
 3. Sağ taraf: $\omega$ formunun her sınır bileşeni üzerinde, sınır yönlendirmesiyle integralini alın. Ekvator, yukarıdan bakıldığında saat yönünün tersine gider. Silindirin alt çemberi saat yönünün tersine, üst çemberi saat yönünde gider. Simit için $\mathbf{F}$ alanının dış normalle akısını alın.
 
-çıktı: her iki taraf; bunlar, kuadratür hatasına kadar eşittir.
+çıktı: her iki taraf; bunlar, kuadratür hatası farkıyla eşittir.
 :::
 
 ```go file=examples/G4/integrate/integrate.go region=stokes

@@ -108,7 +108,7 @@ Church'ün öğrencisi Kleene, 1930'ların başında sayı çiftleriyle öncel f
 Tam bir hesap kendisi için bir yorumlayıcı içeremez. İspat, Cantor'un [[diagonal-argument|köşegen yöntemi]]dir ve $N \to N$ tipindeki kapalı terimlere uygulanır.
 
 ::: proposition prop:stlc-no-interpreter (Yorumlayıcı yoktur)
-$M \mapsto \ulcorner M \urcorner$, $N \to N$ tipindeki kapalı Church biçimindeki terimlerden $\mathbb{N}$'ye giden herhangi bir bire bir dönüşüm olsun. $N \to N$ tipindeki her kapalı $M$ terimi ve her $n \in \mathbb{N}$ için
+$M \mapsto \ulcorner M \urcorner$, $N \to N$ tipindeki kapalı Church biçimindeki terimlerden $\mathbb{N}$'ye giden herhangi bir birebir dönüşüm olsun. $N \to N$ tipindeki her kapalı $M$ terimi ve her $n \in \mathbb{N}$ için
 $$ E\,\overline{\ulcorner M \urcorner}\,\overline{n} =_\beta M\,\overline{n} $$
 eşitliğini sağlayan, $N \to N \to N$ tipinde kapalı bir $E$ terimi yoktur.
 :::

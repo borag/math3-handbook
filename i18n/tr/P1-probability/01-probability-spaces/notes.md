@@ -12,7 +12,7 @@ Olasılık şans oyunlarıyla başladı ve iki yüzyıl boyunca sonlu örnek uza
 
 1900 dolaylarında, sonsuz sayıda sonucu olan problemler “eşit olasılıklı” ifadesinin güvenli bir rehber olmadığını gösterdi. Henri Lebesgue 1902'de, sayılabilir toplamsallıkla, aralıklardan çok daha fazla küme için bir uzunluk tanımladı [@lebesgue1902]. Üç yıl sonra Giuseppe Vitali, @sec:ps-vitali içindeki kümeyle, böyle bir uzunluğun doğrunun bütün alt kümelerini ölçemeyeceğini gösterdi [@vitali1905].
 
-Andrey Kolmogorov 1933'te bu iki akımı birleştirdi [@kolmogorov1933]. Kısa kitabı, @def:probability-space içindeki gibi, olasılık uzayını toplam kütlesi 1 olan bir ölçü uzayı olarak tanımlar ve rastgele değişkenler ile sonsuz deneme dizileri kuramını bu zemin üzerine kurar. Patrick Billingsley (1995), bu çerçevenin ardındaki ölçü kuramını olasılıkla birlikte verir [@billingsley1995].
+Andrey Kolmogorov 1933'te bu iki akımı birleştirdi [@kolmogorov1933]. Kısa kitabı, @def:probability-space içindeki gibi, olasılık uzayını toplam kütlesi 1 olan bir ölçü uzayı olarak tanımlar ve rastgele değişkenler ile sonsuz deneme dizileri teorisini bu zemin üzerine kurar. Patrick Billingsley (1995), bu çerçevenin ardındaki ölçü teorisini olasılıkla birlikte verir [@billingsley1995].
 
 ## Başka kitaplar
 

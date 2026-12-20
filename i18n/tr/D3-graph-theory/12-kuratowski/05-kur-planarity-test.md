@@ -129,7 +129,7 @@ for _, e := range g.Edges() {
 }
 ```
 
-Testler programı en çok 6 köşeli bütün çizgelerde çalıştırır. İzomorfizmaya kadar 6 köşeli 156 çizge vardır ve bunların 142'si düzlemseldir. Her cevap sertifikasıyla gelir ve testler onu kontrol eder: her çizimin yüzleri Euler formülünü sağlar ve her Kuratowski alt çizgesi $K_5$'in ya da $K_{3,3}$'ün bir altbölüntüsüdür. Petersen çizgesi için program, @fig:kur-subdivision içindeki gibi $K_{3,3}$'ün bir altbölüntüsünü bulur.
+Testler programı en çok 6 köşeli bütün çizgelerde çalıştırır. İzomorfizma farkıyla 6 köşeli 156 çizge vardır ve bunların 142'si düzlemseldir. Her cevap sertifikasıyla gelir ve testler onu kontrol eder: her çizimin yüzleri Euler formülünü sağlar ve her Kuratowski alt çizgesi $K_5$'in ya da $K_{3,3}$'ün bir altbölüntüsüdür. Petersen çizgesi için program, @fig:kur-subdivision içindeki gibi $K_{3,3}$'ün bir altbölüntüsünü bulur.
 
 ::: check chk:kur-planarity-test
 1. $K_4$'ün bir 4-döngüye göre hangi parçacıkları vardır ve her birinin kaç kabul edilebilir yüzü vardır?

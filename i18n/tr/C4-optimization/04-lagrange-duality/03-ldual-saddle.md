@@ -61,7 +61,7 @@ Minimaks eşitsizliği önce oyunlar hakkında bir ifadeydi. İki oyuncu aynı a
 Satır oyuncusu önce $y$'yi açıklarsa sütun oyuncusu en iyi $x$ ile karşılık verir ve satır oyuncusu $\max_y \min_x \langle y, Ax \rangle$ değerini garanti edebilir. Sütun oyuncusu önce açıklarsa ödeme $\min_x \max_y \langle y, Ax \rangle$ olur. @prop:ldual-minimax-inequality gereğince birinci sayı en çok ikinci sayı kadardır.
 
 ::: theorem thm:ldual-von-neumann (von Neumann minimaks teoremi)
-Her gerçel $m \times n$ boyutlu $A$ matrisi için şu sağlanır:
+Her gerçek $m \times n$ boyutlu $A$ matrisi için şu sağlanır:
 $$ \max_{y \in \Delta_m} \min_{x \in \Delta_n} \langle y, Ax \rangle = \min_{x \in \Delta_n} \max_{y \in \Delta_m} \langle y, Ax \rangle . $$
 :::
 

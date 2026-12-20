@@ -15,9 +15,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:zn-units
-1. 18 modülündeki birimsel elemanlar 1, 5, 7, 11, 13 ve 17'dir. Çiftler $5 \cdot 11 = 55 \equiv 1$ ve $7 \cdot 13 = 91 \equiv 1$'dir. 1 ve 17 birimsel elemanları kendi kendilerinin tersidir.
+1. 18 modülündeki tersinir elemanlar 1, 5, 7, 11, 13 ve 17'dir. Çiftler $5 \cdot 11 = 55 \equiv 1$ ve $7 \cdot 13 = 91 \equiv 1$'dir. 1 ve 17 tersinir elemanları kendi kendilerinin tersidir.
 2. 13'ten çıkan kiriş 17'de biter ve $13 \cdot 17 = 221 = 11 \cdot 20 + 1$.
-3. 24 modülünde her birimsel eleman için $a^2 \equiv 1$ olur; 11 için $121 = 5 \cdot 24 + 1$. Böylece $11^{1001} = (11^2)^{500} \cdot 11 \equiv 11 \pmod{24}$.
+3. 24 modülünde her tersinir eleman için $a^2 \equiv 1$ olur; 11 için $121 = 5 \cdot 24 + 1$. Böylece $11^{1001} = (11^2)^{500} \cdot 11 \equiv 11 \pmod{24}$.
 :::
 
 ::: answer chk:zn-linear
@@ -62,7 +62,7 @@ $7^{-1} \equiv 9 \pmod{31}$, çünkü $63 = 2 \cdot 31 + 1$. @chk:zn-computing i
 :::
 
 ::: solution exr:zn-small-tables
-Yalnızca 0 içeren 0'ın satırını ve sütununu atlayın. 5 modülünde 1, 2, 3, 4'ün satırları şöyledir: $1, 2, 3, 4$; $2, 4, 1, 3$; $3, 1, 4, 2$; $4, 3, 2, 1$. Dört sınıfın hepsi birimsel elemandır; $2 \cdot 3 = 1$'dir, 1 ve 4 ise kendi kendilerinin tersidir. 6 modülünde 1'den 5'e kadar sayıların satırları şöyledir: $1, 2, 3, 4, 5$; $2, 4, 0, 2, 4$; $3, 0, 3, 0, 3$; $4, 2, 0, 4, 2$; $5, 4, 3, 2, 1$. Birimsel elemanlar 1 ve 5'tir, her biri kendi kendisinin tersidir; 2, 3 ve 4 sıfır bölenlerdir.
+Yalnızca 0 içeren 0'ın satırını ve sütununu atlayın. 5 modülünde 1, 2, 3, 4'ün satırları şöyledir: $1, 2, 3, 4$; $2, 4, 1, 3$; $3, 1, 4, 2$; $4, 3, 2, 1$. Dört sınıfın hepsi tersinir elemandır; $2 \cdot 3 = 1$'dir, 1 ve 4 ise kendi kendilerinin tersidir. 6 modülünde 1'den 5'e kadar sayıların satırları şöyledir: $1, 2, 3, 4, 5$; $2, 4, 0, 2, 4$; $3, 0, 3, 0, 3$; $4, 2, 0, 4, 2$; $5, 4, 3, 2, 1$. Tersinir elemanlar 1 ve 5'tir, her biri kendi kendisinin tersidir; 2, 3 ve 4 sıfır bölenlerdir.
 :::
 
 ::: solution exr:zn-residue-systems
@@ -111,11 +111,11 @@ $(p - 1)! = \prod_{k=1}^{h} k (p - k)$ içinde her $p - k \equiv -k$ olur. Böyl
 :::
 
 ::: hint exr:zn-wolstenholme
-$k$ ile $p - k$'yi eşleştirin: $\frac{1}{k} + \frac{1}{p-k} = \frac{p}{k(p - k)}$. Böylece toplam, $p$ ile $S = \sum_{k=1}^{(p-1)/2} \frac{1}{k(p - k)}$ sayısının çarpımıdır ve $p$'nin $S$'nin payını böldüğünü göstermek yeter. $p$ modülünde $k(p - k) \equiv -k^2$ olur, dolayısıyla $S \equiv -\frac{1}{2} \sum_{k=1}^{p-1} k^{-2}$ olur. $k$ birimsel elemanların hepsini dolaştıkça $k^{-1}$ de hepsini dolaşır ve $p \geq 5$ iken $\sum_{k=1}^{p-1} k^2 = (p - 1)p(2p - 1)/6 \equiv 0$ olur.
+$k$ ile $p - k$'yi eşleştirin: $\frac{1}{k} + \frac{1}{p-k} = \frac{p}{k(p - k)}$. Böylece toplam, $p$ ile $S = \sum_{k=1}^{(p-1)/2} \frac{1}{k(p - k)}$ sayısının çarpımıdır ve $p$'nin $S$'nin payını böldüğünü göstermek yeter. $p$ modülünde $k(p - k) \equiv -k^2$ olur, dolayısıyla $S \equiv -\frac{1}{2} \sum_{k=1}^{p-1} k^{-2}$ olur. $k$ tersinir elemanların hepsini dolaştıkça $k^{-1}$ de hepsini dolaşır ve $p \geq 5$ iken $\sum_{k=1}^{p-1} k^2 = (p - 1)p(2p - 1)/6 \equiv 0$ olur.
 :::
 
 ::: solution exr:zn-product-of-units
-Her birimsel elemanı tersiyle eşleyin. Tersi kendisi olmayan bir birimsel eleman, çarpımı 1 olan bir çiftte yer alır. Tersi kendisi olan bir birimsel eleman $x^2 \equiv 1$ denkliğinin bir köküdür ve her kök birimsel elemandır. Yani bütün birimsel elemanların çarpımı köklerin çarpımıdır. 15 modülünde kökler 1, 4, 11 ve 14'tür ve çarpımları $616 \equiv 1$'dir. 18 modülünde kökler 1 ve 17'dir ve çarpımları $17 \equiv -1$'dir.
+Her tersinir elemanı tersiyle eşleyin. Tersi kendisi olmayan bir tersinir eleman, çarpımı 1 olan bir çiftte yer alır. Tersi kendisi olan bir tersinir eleman $x^2 \equiv 1$ denkliğinin bir köküdür ve her kök tersinir elemandır. Yani bütün tersinir elemanların çarpımı köklerin çarpımıdır. 15 modülünde kökler 1, 4, 11 ve 14'tür ve çarpımları $616 \equiv 1$'dir. 18 modülünde kökler 1 ve 17'dir ve çarpımları $17 \equiv -1$'dir.
 :::
 
 ::: hint exr:zn-gauss-product

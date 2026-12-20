@@ -31,11 +31,11 @@ Tersine, $f$ afin bileşimleri korusun. Bir $O$ noktası seçin ve $L(v) = f(O +
 Demek ki bir afin dönüşüm bir doğruyu bir doğruya ya da bir noktaya gönderir, orta noktaları ve barisentrik koordinatları korur, $P + W$ kümesini $f(P) + L(W)$ kümesine gönderir. Bu da paralel alt uzayları paralel tutar.
 
 ::: theorem thm:afg-maps-basis (Afin dönüşümler ve tabanlar)
-$P_0, \dots, P_n$, $\mathcal{A}$'nın bir afin tabanı olsun ve $Q_0, \dots, Q_n$, $\mathcal{B}$'nin noktaları olsun. Her $i$ için $f(P_i) = Q_i$ olan tek bir $f$ afin dönüşümü vardır. Bu dönüşüm, barisentrik koordinatları $(\lambda_0, \dots, \lambda_n)$ olan noktayı $\lambda_0 Q_0 + \dots + \lambda_n Q_n$ noktasına gönderir. $\mathcal{B}$'nin boyutu $n$ ise $f$, ancak ve ancak $Q_0, \dots, Q_n$ listesi $\mathcal{B}$'nin bir afin tabanı ise bire bir örtendir.
+$P_0, \dots, P_n$, $\mathcal{A}$'nın bir afin tabanı olsun ve $Q_0, \dots, Q_n$, $\mathcal{B}$'nin noktaları olsun. Her $i$ için $f(P_i) = Q_i$ olan tek bir $f$ afin dönüşümü vardır. Bu dönüşüm, barisentrik koordinatları $(\lambda_0, \dots, \lambda_n)$ olan noktayı $\lambda_0 Q_0 + \dots + \lambda_n Q_n$ noktasına gönderir. $\mathcal{B}$'nin boyutu $n$ ise $f$, ancak ve ancak $Q_0, \dots, Q_n$ listesi $\mathcal{B}$'nin bir afin tabanı ise birebir örtendir.
 :::
 
 ::: proof
-$i \ge 1$ için $P_i - P_0$ vektörleri $V$'nin bir tabanıdır. Bu yüzden A1 gereğince $L(P_i - P_0) = Q_i - Q_0$ olan tek bir $L$ doğrusal dönüşümü vardır. $f(P_0 + v) = Q_0 + L(v)$ dönüşümü afindir ve $P_i$'yi $Q_i$'ye gönderir. $g$ de böyle ikinci bir dönüşüm olsun. @prop:afg-map-combinations gereğince $g(\sum_i \lambda_i P_i) = \sum_i \lambda_i Q_i$ olur ve @thm:afg-barycentric-unique gereğince her nokta bu biçimdedir, dolayısıyla $g = f$. Son olarak, $f$ ancak ve ancak $L$ bire bir örten ise bire bir örtendir; $L$ de ancak ve ancak $Q_i - Q_0$ vektörleri bir taban oluşturuyorsa bire bir örtendir.
+$i \ge 1$ için $P_i - P_0$ vektörleri $V$'nin bir tabanıdır. Bu yüzden A1 gereğince $L(P_i - P_0) = Q_i - Q_0$ olan tek bir $L$ doğrusal dönüşümü vardır. $f(P_0 + v) = Q_0 + L(v)$ dönüşümü afindir ve $P_i$'yi $Q_i$'ye gönderir. $g$ de böyle ikinci bir dönüşüm olsun. @prop:afg-map-combinations gereğince $g(\sum_i \lambda_i P_i) = \sum_i \lambda_i Q_i$ olur ve @thm:afg-barycentric-unique gereğince her nokta bu biçimdedir, dolayısıyla $g = f$. Son olarak, $f$ ancak ve ancak $L$ birebir örten ise birebir örtendir; $L$ de ancak ve ancak $Q_i - Q_0$ vektörleri bir taban oluşturuyorsa birebir örtendir.
 :::
 
 ::: example ex:afg-map-triangle (Bir üçgenin bir üçgene gönderilmesi)
@@ -50,10 +50,10 @@ $(1, 1) = -P_0 + P_1 + P_2$ noktası $-Q_0 + Q_1 + Q_2 = (4, 5)$ noktasına gide
 
 ## Afin grup
 
-Bir afin bire bir örten dönüşümün tersi afin bileşimleri korur, dolayısıyla afindir.
+Bir afin birebir örten dönüşümün tersi afin bileşimleri korur, dolayısıyla afindir.
 
 ::: definition def:afg-affine-group (Afin grup)
-$\mathcal{A} \to \mathcal{A}$ afin bire bir örten dönüşümlerinin grubuna $\mathcal{A}$'nın **afin grup** (affine group) denir. $\mathcal{A} = F^n$ için bu grup $\mathrm{AGL}_n(F)$'dir. Bu grubun $x \mapsto Mx + t$ elemanını, $M \in \mathrm{GL}_n(F)$ ve $t \in F^n$ olmak üzere $(M, t)$ diye yazarız.
+$\mathcal{A} \to \mathcal{A}$ afin birebir örten dönüşümlerinin grubuna $\mathcal{A}$'nın **afin grup** (affine group) denir. $\mathcal{A} = F^n$ için bu grup $\mathrm{AGL}_n(F)$'dir. Bu grubun $x \mapsto Mx + t$ elemanını, $M \in \mathrm{GL}_n(F)$ ve $t \in F^n$ olmak üzere $(M, t)$ diye yazarız.
 :::
 
 $M(Nx + s) + t = MNx + (Ms + t)$ kuralı şu çarpımı verir:
@@ -89,7 +89,7 @@ $L$ doğrusal kısım olmak üzere $f(D) - f(C) = L(D - C) = \lambda L(B - A) = 
 :::
 
 ::: check chk:afg-maps
-1. $(0, 0)$ ve $(1, 0)$ noktalarını sabit tutan ve $(0, 1)$'i $(2, 1)$'e gönderen $\mathbb{R}^2$ afin dönüşümünü bulun. Bu dönüşüm bire bir örten midir?
+1. $(0, 0)$ ve $(1, 0)$ noktalarını sabit tutan ve $(0, 1)$'i $(2, 1)$'e gönderen $\mathbb{R}^2$ afin dönüşümünü bulun. Bu dönüşüm birebir örten midir?
 2. $M = 2I$, $t = (1, 0)$, $N = I$, $s = (0, 1)$ için $(M, t)(N, s)$ ve $(N, s)(M, t)$ çarpımlarını hesaplayın. Bu iki eleman değişmeli midir?
 3. $A$, $B$, $C$ noktaları bir doğru üzerindedir ve $\overline{AC} / \overline{AB} = 3$'tür. $\overline{BC} / \overline{AB}$ kaçtır?
 :::

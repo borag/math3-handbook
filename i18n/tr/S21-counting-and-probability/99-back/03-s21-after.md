@@ -16,7 +16,7 @@ Bölüm 12, bir madenî para $n$ kez atıldığında $k$ tura gelme olasılığ�
 
 S24, bir eğrinin bir noktada ne kadar dik olduğunu sorar. $y = x^n$ eğrisi için cevap $(x + h)^n$ açılımını gerektirir ve Bölüm 5'teki binom teoremi onu hemen verir. Bölüm 4 ve Bölüm 5'teki toplamlar, S24 birçok ince dikdörtgenin alanlarını topladığında geri gelir.
 
-## D1 Kesikli Matematik
+## D1 Ayrık Matematik
 
 D1 daha güçlü araçlarla sayar. Bir üreteç fonksiyonu, Pascal üçgeninin bir satırı gibi bütün bir sayma dizisini tek bir polinomun ya da tek bir kuvvet serisinin içine toplar ve Bölüm 5'teki binom teoremi onun ilk örneğidir. D1 ayrıca bir kümeyi bloklara ayırmanın yollarını sayar, güvercin yuvası ilkesini ispatlar ve Bölüm 6'daki düzensiz sıralamalar için olanlar gibi indirgeme bağıntılarını çözer. Sonra çizgelere geçer. Orada pek çok sayma sorusu, bir ağın kaç yolu ya da kaç boyaması olduğunu sorar.
 
@@ -26,7 +26,7 @@ Bu kitap sonuçların sayısını sonlu tuttu. P1 sonuçların sonsuz çoklukta 
 
 ## Daha sonra
 
-F1 İspatlar, bu kitabın iki yöntemini kesinleştirir. İki kümenin bire bir eşleştirilmesi bir eşlemedir ve bir şeyi iki yolla saymak bir kombinatoryal ispattır. Olimpiyat problemlerinde akıllıca bir eşlemeyle sayma ve Bölüm 11'deki beklenen değerin doğrusallığı, zor görünen birçok problemi çözer. D11 bu tür problemleri toplar. Bölüm 10'daki Bayes kuralı, istenmeyen posta süzgeçlerinden tıbbi tanıya kadar verilerden öğrenen birçok yöntemin temelidir.
+F1 İspatlar, bu kitabın iki yöntemini kesinleştirir. İki kümenin birebir eşleştirilmesi bir eşlemedir ve bir şeyi iki yolla saymak bir kombinatoryal ispattır. Olimpiyat problemlerinde akıllıca bir eşlemeyle sayma ve Bölüm 11'deki beklenen değerin doğrusallığı, zor görünen birçok problemi çözer. D11 bu tür problemleri toplar. Bölüm 10'daki Bayes kuralı, istenmeyen posta süzgeçlerinden tıbbi tanıya kadar verilerden öğrenen birçok yöntemin temelidir.
 
 ## Yeniden başlayan yetişkinler için
 

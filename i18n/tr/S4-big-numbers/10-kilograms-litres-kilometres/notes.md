@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-1889'da birçok ülkenin katıldığı bir toplantı, Ağırlıklar ve Ölçüler Genel Konferansı, bir metal parçasını kilogram olarak seçti. Bu parça, yüzde 10 iridyum içeren platinden yapılmıştı ve kütlesi kütle birimiydi [@bipm2019]. 2018'de aynı konferans kilograma, metal bir parça kullanmayan yeni bir tanım verdi. Bu tanım fizikten sabit bir sayıyı, Planck sabitini kullanır.
+1889'da birçok ülkenin katıldığı bir toplantı, Ağırlıklar ve Ölçüler Genel Konferansı, bir metal parçasını kilogram olarak seçti. Bu parça, $\%10$ iridyum içeren platinden yapılmıştı ve kütlesi kütle birimiydi [@bipm2019]. 2018'de aynı konferans kilograma, metal bir parça kullanmayan yeni bir tanım verdi. Bu tanım fizikten sabit bir sayıyı, Planck sabitini kullanır.
 :::
 
 ::: note {for=history}

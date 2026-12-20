@@ -32,7 +32,7 @@ Plan dört adımdan oluşur. Tekil bir $T$'nin görüntüsü sıfır ölçülü 
 
 Önce $\det T = 0$ olsun. O zaman $T(\mathbb{R}^n)$, $a \ne 0$ olmak üzere $H = \{ y : a \cdot y = 0 \}$ hiperdüzleminde yer alır. $a_n \ne 0$ olduğunu varsayalım. Sabit $y_1, \dots, y_{n-1}$ için $H$'nin $y_n$ yönündeki kesiti tek bir noktadır ve ölçüsü $0$'dır. Yani Tonelli teoremi gereğince (@thm:fub-tonelli) $m(H) = 0$ olur. Lebesgue ölçüsü tam olduğundan $H$'nin alt kümesi $T(E)$ ölçülebilirdir ve ölçüsü $0$'dır.
 
-Şimdi $T$ tersinir olsun. O zaman $T$ bir homeomorfizmadır, dolayısıyla Borel kümelerini Borel kümelerine taşır. Bir $B$ Borel kümesi için $\mu(B) = m(T(B))$ alalım. $T$ bire bir olduğundan $\mu$ bir ölçüdür. $T(B + x) = T(B) + T(x)$ olduğundan $\mu$ öteleme altında değişmezdir. $T((0, 1]^n)$ kümesi sınırlıdır, bu yüzden $\mu((0, 1]^n) < \infty$ olur. @thm:omeas-translation-unique gereğince her $B$ Borel kümesi için $m(T(B)) = c_T \, m(B)$ olacak şekilde bir $c_T \ge 0$ sayısı vardır.
+Şimdi $T$ tersinir olsun. O zaman $T$ bir homeomorfizmadır, dolayısıyla Borel kümelerini Borel kümelerine taşır. Bir $B$ Borel kümesi için $\mu(B) = m(T(B))$ alalım. $T$ birebir olduğundan $\mu$ bir ölçüdür. $T(B + x) = T(B) + T(x)$ olduğundan $\mu$ öteleme altında değişmezdir. $T((0, 1]^n)$ kümesi sınırlıdır, bu yüzden $\mu((0, 1]^n) < \infty$ olur. @thm:omeas-translation-unique gereğince her $B$ Borel kümesi için $m(T(B)) = c_T \, m(B)$ olacak şekilde bir $c_T \ge 0$ sayısı vardır.
 
 Tersinir $S$ ve $T$ için $m(ST(B)) = c_S c_T \, m(B)$ elde ederiz, yani $c_{ST} = c_S c_T$ olur. Ayrıca $|\det ST| = |\det S| \, |\det T|$ olur (@thm:det-product). Her tersinir matris elemanter matrislerin çarpımıdır (@thm:invertible-elementary), bu yüzden elemanter bir $T$ için $c_T = |\det T|$ olduğunu ispatlamak yeter. Bir yer değiştirme $(0, 1]^n$ kümesini kendisine taşır, yani $c_T = 1$. Bir koordinatın $c$ ile ölçeklenmesi $(0, 1]^n$ kümesini bir kenarı $|c|$, diğerleri $1$ olan bir kutuya taşır, yani $c_T = |c|$. $T$, $i \ne j$ için $x_i$'ye $c x_j$ eklesin. $x_i$ dışındaki bütün koordinatları sabitleyin. $T((0, 1]^n)$ kümesinin $x_i$ yönündeki kesiti, $c x_j$ kadar kaydırılmış, uzunluğu $1$ olan bir aralıktır. Yani Tonelli teoremi gereğince $c_T = 1$ olur.
 
@@ -46,7 +46,7 @@ $R : \mathbb{R}^n \to \mathbb{R}^n$ doğrusal olsun ve her $x$ için $|Rx| = |x|
 :::
 
 ::: proof
-$R$ bire birdir ve $B(0, 1)$ açık birim yuvarını kendi üzerine taşır. @eq:cvar-linear gereğince $m(B(0, 1)) = |\det R| \, m(B(0, 1))$ olur ve $0 < m(B(0, 1)) < \infty$'dur. Yani $|\det R| = 1$ olur.
+$R$ birebirdir ve $B(0, 1)$ açık birim yuvarını kendi üzerine taşır. @eq:cvar-linear gereğince $m(B(0, 1)) = |\det R| \, m(B(0, 1))$ olur ve $0 < m(B(0, 1)) < \infty$'dur. Yani $|\det R| = 1$ olur.
 :::
 
 ::: check chk:cvar-linear

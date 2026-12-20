@@ -56,7 +56,7 @@ Nokta $\left(3, \frac{\pi}{2}\right)$'dir, yani @prop:plr-names uyarınca adlar�
 :::
 
 ::: solution exr:plr-table
-$r$ değerleri $2$, $2 + \sqrt{2} \approx 3.41$, $4$, $3.41$, $2$, $2 - \sqrt{2} \approx 0.59$, $0$ ve $0.59$'dur. $\sin\theta = \cos\left(\theta - \frac{\pi}{2}\right)$ olduğu için bu eğri, @prop:plr-turn uyarınca $r = 2(1 + \cos\theta)$ kardiyoidinin $\frac{\pi}{2}$ kadar döndürülmüş hâlidir.
+$r$ değerleri $2$, $2 + \sqrt{2} \approx 3.41$, $4$, $3.41$, $2$, $2 - \sqrt{2} \approx 0.59$, $0$ ve $0.59$'dur. $\sin\theta = \cos\left(\theta - \frac{\pi}{2}\right)$ olduğu için bu eğri, @prop:plr-turn uyarınca $r = 2(1 + \cos\theta)$ kardioidinin $\frac{\pi}{2}$ kadar döndürülmüş hâlidir.
 :::
 
 ::: solution exr:plr-petals
@@ -84,7 +84,7 @@ $x = p$ doğrultmanı için $P = (x, y)$ noktasının uzaklığı $|p - x|$'tir 
 :::
 
 ::: solution exr:plr-cardioid-chord
-$O$'dan geçen doğrunun doğrultuları $\theta$ ve $\theta + \pi$ olsun. Kardiyoid üzerinde $r \ge 0$ olduğu için, $\theta$ doğrultusundaki ışın üzerinde $O$'dan başka tek noktası $O$'ya $a(1 + \cos\theta)$ uzaklıktadır. Ters ışın üzerinde ise bu uzaklık $a(1 + \cos(\theta + \pi)) = a(1 - \cos\theta)$'dir. İki nokta $O$'nun zıt yanlarında olduğu için kirişin uzunluğu $a(1 + \cos\theta) + a(1 - \cos\theta) = 2a$ olur. $\theta = 0$ için uçlardan biri kutup noktasının kendisidir ve uzunluk yine $2a$'dır.
+$O$'dan geçen doğrunun yönleri $\theta$ ve $\theta + \pi$ olsun. Kardioit üzerinde $r \ge 0$ olduğu için, $\theta$ yönündeki ışın üzerinde $O$'dan başka tek noktası $O$'ya $a(1 + \cos\theta)$ uzaklıktadır. Ters ışın üzerinde ise bu uzaklık $a(1 + \cos(\theta + \pi)) = a(1 - \cos\theta)$'dir. İki nokta $O$'nun zıt yanlarında olduğu için kirişin uzunluğu $a(1 + \cos\theta) + a(1 - \cos\theta) = 2a$ olur. $\theta = 0$ için uçlardan biri kutup noktasının kendisidir ve uzunluk yine $2a$'dır.
 :::
 
 ::: solution exr:plr-mercury
@@ -108,7 +108,7 @@ $(1 + \cos\theta)^2 = \frac{3}{2} + 2\cos\theta + \frac{1}{2}\cos 2\theta$ yazı
 ::: solution exr:plr-cardioid-area
 İpucuyla,
 $$ S_N = \frac{\pi}{N}\sum_{i = 0}^{N - 1}\left(\frac{3}{2} + 2\cos\theta_i + \frac{1}{2}\cos 2\theta_i\right) = \frac{\pi}{N}\left(\frac{3N}{2} + 2\sum_{i = 0}^{N - 1}\cos\frac{2\pi i}{N} + \frac{1}{2}\sum_{i = 0}^{N - 1}\cos\frac{4\pi i}{N}\right). $$
-Birinci toplam @cor:moivre-full-turn uyarınca 0'dır. İkinci toplam, $\frac{4\pi}{N}$ açısıyla @thm:moivre-cos-sum uyarınca 0'dır, çünkü $N \ge 3$ için bu açı $2\pi$'nin katı değildir ve $\sin\frac{N}{2} \cdot \frac{4\pi}{N} = \sin 2\pi = 0$'dır. Yani $S_N = \frac{3\pi}{2}$. Kardiyoid bir tam dönüşte bir kez çizilir, bu yüzden alanı $\frac{3\pi}{2}$'dir ve $a$ ile büyütülmüş hâlinin alanı $\frac{3}{2}\pi a^2$'dir.
+Birinci toplam @cor:moivre-full-turn uyarınca 0'dır. İkinci toplam, $\frac{4\pi}{N}$ açısıyla @thm:moivre-cos-sum uyarınca 0'dır, çünkü $N \ge 3$ için bu açı $2\pi$'nin katı değildir ve $\sin\frac{N}{2} \cdot \frac{4\pi}{N} = \sin 2\pi = 0$'dır. Yani $S_N = \frac{3\pi}{2}$. Kardioit bir tam dönüşte bir kez çizilir, bu yüzden alanı $\frac{3\pi}{2}$'dir ve $a$ ile büyütülmüş hâlinin alanı $\frac{3}{2}\pi a^2$'dir.
 :::
 
 ::: hint exr:plr-rose-cartesian
@@ -128,7 +128,7 @@ $\frac{(x - x_0)^2}{a^2} - \frac{y^2}{b^2} = 1$ hiperbolünün uzak bir $(x, y)$
 ::: solution exr:plr-asymptotes
 $\cos\alpha = \frac{1}{e}$ eşitliğinden $\sin\alpha = \sqrt{1 - \frac{1}{e^2}} = \frac{\sqrt{e^2 - 1}}{e}$ bulunur, yani $\tan\alpha = \sqrt{e^2 - 1}$. @thm:fdx-eccentricity uyarınca $a = \frac{ep}{e^2 - 1}$ ve $b = \frac{ep}{\sqrt{e^2 - 1}}$'dir, yani $\frac{b}{a} = \sqrt{e^2 - 1} = \tan\alpha$.
 
-$|r|$ yarıçapı ancak ve ancak $\theta$, $\pm\alpha$'ya yakınsa büyüktür. Yani hiperbolün uzak noktaları $O$'dan $\pm\alpha$ ya da bunların zıtlarına yakın doğrultularda görülür. Uzak bir nokta için $\frac{y^2}{(x - x_0)^2} = \frac{b^2}{a^2}\left(1 - \frac{a^2}{(x - x_0)^2}\right)$ ifadesi $\frac{b^2}{a^2}$'ye yakındır ve $\frac{x}{x - x_0}$ ifadesi 1'e yakındır. Yani $OP$ doğrusunun eğimi, asimptotların eğimleri olan $\pm\frac{b}{a} = \pm\tan\alpha$'ya yakındır. N1 bunu limitlerle kesinleştirir.
+$|r|$ yarıçapı ancak ve ancak $\theta$, $\pm\alpha$'ya yakınsa büyüktür. Yani hiperbolün uzak noktaları $O$'dan $\pm\alpha$ ya da bunların zıtlarına yakın yönlerde görülür. Uzak bir nokta için $\frac{y^2}{(x - x_0)^2} = \frac{b^2}{a^2}\left(1 - \frac{a^2}{(x - x_0)^2}\right)$ ifadesi $\frac{b^2}{a^2}$'ye yakındır ve $\frac{x}{x - x_0}$ ifadesi 1'e yakındır. Yani $OP$ doğrusunun eğimi, asimptotların eğimleri olan $\pm\frac{b}{a} = \pm\tan\alpha$'ya yakındır. N1 bunu limitlerle kesinleştirir.
 :::
 
 ::: hint exr:plr-doubling-spiral

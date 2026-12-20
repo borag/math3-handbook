@@ -64,7 +64,7 @@ Merkür ile Satürn'den geçen doğrunun eğimi şudur:
 $$ k = \frac{1.469 - (-0.618)}{0.979 - (-0.412)} = \frac{2.087}{1.391} = 1.500. $$
 Dünya orijindedir, yani doğru $(0, 0)$ noktasından geçer ve $c = 0$'dır. @thm:fit-loglog gereğince model $T = a^{3/2}$'dir. İki tarafın karesini almak şunu verir:
 $$ T^2 = a^3. $$
-Her gezegen için $T^2$ ile $a^3$ yüzde 0.3 içinde uyuşur.
+Her gezegen için $T^2$ ile $a^3$ $\%0.3$ içinde uyuşur.
 :::
 
 Bu, Kepler'in üçüncü yasasıdır: periyotların kareleri, uzaklıkların küpleriyle aynı oranda olur. Kepler bunu 1618'de buldu ve bir yıl sonra yayımladı [@oconnor1999ke]. @sec:fdx-orbits kısmı bu yasayı Halley kuyruklu yıldızının periyodunu bulmak için kullandı. @fig:fit-kepler altı gezegeni, çok daha sonra bulunan Uranüs ve Neptün ile birlikte kendi doğruları üzerinde gösteriyor. Uranüs için $a = 19.19$'dur ve yasa $19.19^{3/2} = 84.1$ yıl öngörür, ölçülen periyot ise $84.0$ yıldır.

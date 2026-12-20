@@ -91,7 +91,7 @@ $X$ ile $Y$'yi değiştirin ve çıkarın. $(Xf)(Yg) + (Xg)(Yf)$ terimleri ikisi
 ::: solution exr:vff-s3-frame
 1. $X_i = A_i \mathbf{x}$ yazın. Her $A_i$ matrisi çarpık simetrik ve ortogonaldir ve çarparak kontrol edebileceğiniz gibi $A_1 A_2 = A_3$, $A_2 A_3 = A_1$, $A_3 A_1 = A_2$ olur. Çarpık simetrik bir $A$ için $\mathbf{x} \cdot A\mathbf{x} = 0$ olduğundan her $X_i$, $S^3$'e teğettir ve @prop:vff-restriction gereğince $S^3$ üzerinde pürüzsüzdür. $A_i$ ortogonal olduğundan $\lVert X_i \rVert = \lVert \mathbf{x} \rVert = 1$ olur. $i \ne j$ için $A_i\mathbf{x} \cdot A_j\mathbf{x} = -\mathbf{x} \cdot A_i A_j \mathbf{x}$ ve $A_i A_j = \pm A_k$ çarpık simetrik olduğundan bu $0$'dır. $3$ boyutlu $T_pS^3$ uzayında üç ortonormal vektör bir tabandır.
 2. $D(B\mathbf{x}) = B$ ve $D(A\mathbf{x}) = A$ olduğundan @eq:vff-bracket-coordinates, $B A\mathbf{x} - A B\mathbf{x}$ verir.
-3. $A_1 A_2 = A_3$ eşitliğinin devriği $A_2 A_1 = -A_3$ olur. Böylece $[X_1, X_2] = (A_2 A_1 - A_1 A_2)\mathbf{x} = -2A_3\mathbf{x} = -2X_3$. Aynı biçimde $[X_2, X_3] = -2X_1$ ve $[X_3, X_1] = -2X_2$. $-1$ çarpanı dışında bunlar $i$, $j$, $k$ kuaterniyonlarının $[i, j] = 2k$ kurallarıdır ve Bölüm 12 bunlarla $S^3$ üzerinde sol değişmez alanlar olarak karşılaşır.
+3. $A_1 A_2 = A_3$ eşitliğinin devriği $A_2 A_1 = -A_3$ olur. Böylece $[X_1, X_2] = (A_2 A_1 - A_1 A_2)\mathbf{x} = -2A_3\mathbf{x} = -2X_3$. Aynı biçimde $[X_2, X_3] = -2X_1$ ve $[X_3, X_1] = -2X_2$. $-1$ çarpanı farkıyla bunlar $i$, $j$, $k$ kuaterniyonlarının $[i, j] = 2k$ kurallarıdır ve Bölüm 12 bunlarla $S^3$ üzerinde sol değişmez alanlar olarak karşılaşır.
 :::
 
 ::: solution exr:vff-linear-growth

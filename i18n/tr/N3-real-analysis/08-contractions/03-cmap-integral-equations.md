@@ -53,7 +53,7 @@ $\varepsilon$ ve $\delta$ küçük olduğunda sağ taraf küçüktür. $V$ doğr
 
 @eq:cmap-volterra-bound sınırı $n = 0$ için geçerlidir. $n$ için geçerliyse şu olur:
 $$ |V^{n+1} f(t)| \le \int_a^t M \, \frac{M^n (s - a)^n}{n!} \, \lVert f \rVert_\infty \, ds = \frac{M^{n+1} (t - a)^{n+1}}{(n + 1)!} \, \lVert f \rVert_\infty . $$
-Böylece $c_n = (|\lambda| M (b - a))^n / n!$ olmak üzere $\lVert (\lambda V)^n \rVert \le c_n$ olur. $\sum c_n$ serisi $e^{|\lambda| M (b - a)}$ değerine yakınsar. @prop:cmap-neumann gereğince $I - \lambda V$, $C[a, b]$'nin bire bir örten bir dönüşümüdür. Bu da tek bir $f$ çözümü verir.
+Böylece $c_n = (|\lambda| M (b - a))^n / n!$ olmak üzere $\lVert (\lambda V)^n \rVert \le c_n$ olur. $\sum c_n$ serisi $e^{|\lambda| M (b - a)}$ değerine yakınsar. @prop:cmap-neumann gereğince $I - \lambda V$, $C[a, b]$'nin birebir örten bir dönüşümüdür. Bu da tek bir $f$ çözümü verir.
 
 Yinelemeler için tümevarım $f_n = \sum_{k < n} (\lambda V)^k g + (\lambda V)^n f_0$ eşitliğini verir. Birinci terim $f$'ye yakınsar. İkinci terimin normu en çok $c_n \lVert f_0 \rVert_\infty \to 0$ olur.
 :::

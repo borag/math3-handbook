@@ -42,7 +42,7 @@ $\mathbf{w} = \mathbf{w}_k$ iken $\mathbf{y}$ vektörü $\mathbf{e}_k$'dir ve de
 $S$, bir veri matrisinin kovaryans matrisi olsun; özdeğerleri $\lambda_1 \ge \dots \ge \lambda_d$ ve ortonormal özvektörleri $\mathbf{w}_1, \dots, \mathbf{w}_d$ olsun. $\mathbf{w}_k$ vektörü verinin $k$. **temel doğrultu**sudur (principal direction) ve $\lambda_k$ bu doğrultu boyunca varyanstır.
 :::
 
-Birçok kitap $\mathbf{w}_k$ vektörüne $k$. temel bileşen der. Bazıları bu adı bir sonraki tanımdaki yeni özniteliğe verir; bu nedenle biz bu addan kaçınırız. Özdeğerler farklı olduğunda her $\mathbf{w}_k$, işareti dışında tektir. İki özdeğer eşit olduğunda, özuzaylarının herhangi bir ortonormal tabanı işe yarar ve doğrultular tek değildir.
+Birçok kitap $\mathbf{w}_k$ vektörüne $k$. temel bileşen der. Bazıları bu adı bir sonraki tanımdaki yeni özniteliğe verir; bu nedenle biz bu addan kaçınırız. Özdeğerler farklı olduğunda her $\mathbf{w}_k$, işareti farkıyla tektir. İki özdeğer eşit olduğunda, özuzaylarının herhangi bir ortonormal tabanı işe yarar ve doğrultular tek değildir.
 
 ::: definition def:principal-score (Skorlar)
 $\mathbf{w}_1, \dots, \mathbf{w}_d$, ortalaması $\mathbf{m}$ olan bir $X$ veri matrisinin temel doğrultuları olsun. $i$. örneğin $k$. doğrultudaki **skor**u (score) $z_{ik} = (\mathbf{x}_i - \mathbf{m}) \cdot \mathbf{w}_k$ sayısıdır. $k$. doğrultudaki skorların vektörü $\mathbf{z}_k = X_c\mathbf{w}_k$, bütün skorların matrisi ise $Z = X_cW$ olur.

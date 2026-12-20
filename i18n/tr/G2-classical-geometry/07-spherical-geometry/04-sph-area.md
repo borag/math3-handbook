@@ -94,7 +94,7 @@ $V$ köşeli, $E$ ayrıtlı ve $F$ yüzlü dışbükey bir çokyüzlü için $V 
 :::
 
 ::: proof
-Çokyüzlüyü, $0$ noktası içinde kalacak biçimde taşıyın. $x \mapsto x / |x|$ dönüşümü çokyüzlünün sınırını bire bir ve örten biçimde küreye götürür. Bir ayrıt ile $0$ noktası, $0$'dan geçen bir düzlemi gerer, bu yüzden her ayrıt bir büyük çember yayına gider. $n$ kenarlı her yüz, $n$ kenarlı dışbükey bir küresel çokgene gider. Yüzlerin görüntüleri küreyi örter ve yalnızca yaylar boyunca kesişir. Bütün yüzlerin alanlarını toplayın:
+Çokyüzlüyü, $0$ noktası içinde kalacak biçimde taşıyın. $x \mapsto x / |x|$ dönüşümü çokyüzlünün sınırını birebir ve örten biçimde küreye götürür. Bir ayrıt ile $0$ noktası, $0$'dan geçen bir düzlemi gerer, bu yüzden her ayrıt bir büyük çember yayına gider. $n$ kenarlı her yüz, $n$ kenarlı dışbükey bir küresel çokgene gider. Yüzlerin görüntüleri küreyi örter ve yalnızca yaylar boyunca kesişir. Bütün yüzlerin alanlarını toplayın:
 $$4\pi = \sum_{\text{yüzler}} \bigl( \text{açı toplamı} - (n - 2)\pi \bigr).$$
 Her köşede yüzlerin açıları $2\pi$'ye toplanır, çünkü yüzlerin görüntüleri köşenin görüntüsünün bir komşuluğunu doldurur. Bu yüzden açı toplamlarının toplamı $2\pi V$'dir. Her ayrıt iki yüzün üzerindedir, bu yüzden $n$ sayılarının toplamı $2E$, $2\pi$ terimlerinin toplamı ise $2\pi F$'dir. Dolayısıyla $4\pi = 2\pi V - 2\pi E + 2\pi F$ olur. $2\pi$'ye bölün.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{Z}/12$ grubunun altı alt grubu vardır ve $0$'dan $\mathbb{Z}/12$'ye giden, daha uzatılamayan her zincirin üç adımı vardır (@fig:flen-opening). Adımların büyüklükleri, bir sıralamayla, $2$, $2$ ve $3$'tür. Bu bölüm, iki zincir koşulunu sağlayan her modülde aynı şeyin geçerli olduğunu gösterir: adım sayısı, yani uzunluk, ve basit çarpanlar zincire bağlı değildir. Sonra uzunluğu kullanarak bir modülü daha fazla ayrılmayan parçalara ayırırız ve bu parçaların izomorfizmaya kadar tek olduğunu gösteririz. Bir matrisin Jordan biçimi bu sonucun bir özel durumudur.
+$\mathbb{Z}/12$ grubunun altı alt grubu vardır ve $0$'dan $\mathbb{Z}/12$'ye giden, daha uzatılamayan her zincirin üç adımı vardır (@fig:flen-opening). Adımların büyüklükleri, bir sıralamayla, $2$, $2$ ve $3$'tür. Bu bölüm, iki zincir koşulunu sağlayan her modülde aynı şeyin geçerli olduğunu gösterir: adım sayısı, yani uzunluk, ve basit çarpanlar zincire bağlı değildir. Sonra uzunluğu kullanarak bir modülü daha fazla ayrılmayan parçalara ayırırız ve bu parçaların izomorfizma farkıyla tek olduğunu gösteririz. Bir matrisin Jordan biçimi bu sonucun bir özel durumudur.
 
 ::: figure fig:flen-opening {fig=a6-flen-opening width=0.8}
 $\mathbb{Z}/12$ grubunun alt grupları; $(d)$, $d$ ile üretilen alt gruptur. Bir alt grup, ötekinin asal indeksli alt grubu ise iki alt grubu bir doğru birleştirir ve indeks doğrunun üzerindedir. Vurgu rengi, $\mathbb{Z}/12 \supset (2) \supset (4) \supset 0$ bileşim serisini ve $\mathbb{Z}/2$, $\mathbb{Z}/2$ ve $\mathbb{Z}/3$ çarpanlarını işaretler.

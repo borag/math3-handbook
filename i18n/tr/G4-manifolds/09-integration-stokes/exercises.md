@@ -53,7 +53,7 @@ $S_r$, $\mathbb{R}^3$ içinde dış yönlendirmeli, $r$ yarıçaplı küre olsun
 @prop:stk-green gereğince, sınırı pürüzsüz olan kompakt bir $D$ bölgesinin alanı $\frac{1}{2} \int_{\partial D} (x \, dy - y \, dx)$ değerine eşittir.
 
 1. $x^2/a^2 + y^2/b^2 \le 1$ elipsinin alanını bulun.
-2. Sınırı orijin dışında pürüzsüz olan $r = 1 + \cos t$ kardiyoidin içindeki alanı bulun. Formülün yine de neden geçerli olduğunu açıklayın.
+2. Sınırı orijin dışında pürüzsüz olan $r = 1 + \cos t$ kardioidin içindeki alanı bulun. Formülün yine de neden geçerli olduğunu açıklayın.
 :::
 
 ::: exercise exr:stk-s3-volume {level=2}

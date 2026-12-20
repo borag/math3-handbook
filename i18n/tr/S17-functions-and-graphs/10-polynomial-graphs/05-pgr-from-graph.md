@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadar formülden grafiğe gittik. Şimdi ters yöne gidiyoruz. Kökler ve katlılıkları bir polinomu bir sayı dışında belirler ve bir nokta daha bu sayıyı belirler. Sonunda bölümün açılışındaki kutuya geri döneceğiz.
+Şimdiye kadar formülden grafiğe gittik. Şimdi ters yöne gidiyoruz. Kökler ve katlılıkları bir polinomu bir sayı farkıyla belirler ve bir nokta daha bu sayıyı belirler. Sonunda bölümün açılışındaki kutuya geri döneceğiz.
 
-## Kökler polinomu bir çarpan dışında belirler
+## Kökler polinomu bir çarpan farkıyla belirler
 
 ::: proposition prop:pgr-from-roots (Köklerinden bir polinom)
 $p$ polinomunun derecesi $n$, baş katsayısı $c$ olsun. $p$'nin farklı gerçek kökleri $r_1, \dots, r_m$ olsun ve bunların katlılıkları $k_1, \dots, k_m$ olmak üzere $k_1 + \dots + k_m = n$ olsun. O zaman

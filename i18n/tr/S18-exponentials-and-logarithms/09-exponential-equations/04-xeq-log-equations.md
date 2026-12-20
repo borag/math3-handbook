@@ -74,7 +74,7 @@ Tanım kümesi: $x + 1 > 0$ ve $x > 0$, yani $x > 0$. Bölüm özelliği $\ln \f
 ::: example ex:xeq-equal-logs
 $\log (2x + 3) = \log (x^2)$ denklemini çözün.
 
-Tanım kümesi: $2x + 3 > 0$ ve $x^2 > 0$, yani $x > -\frac{3}{2}$ ve $x \ne 0$. Logaritma bire bir olduğu için $2x + 3 = x^2$ olur, yani $x^2 - 2x - 3 = (x - 3)(x + 1) = 0$. Hem $x = 3$ hem $x = -1$ tanım kümesindedir, bu yüzden ikisi de çözümdür. $x = -1$'i kontrol edin: iki tarafta da $\log 1 = 0$.
+Tanım kümesi: $2x + 3 > 0$ ve $x^2 > 0$, yani $x > -\frac{3}{2}$ ve $x \ne 0$. Logaritma birebir olduğu için $2x + 3 = x^2$ olur, yani $x^2 - 2x - 3 = (x - 3)(x + 1) = 0$. Hem $x = 3$ hem $x = -1$ tanım kümesindedir, bu yüzden ikisi de çözümdür. $x = -1$'i kontrol edin: iki tarafta da $\log 1 = 0$.
 :::
 
 @ex:xeq-equal-logs negatif bir kökün her zaman yanlış olmadığını gösterir. Ölçüt kökün işareti değil, tanım kümesidir.

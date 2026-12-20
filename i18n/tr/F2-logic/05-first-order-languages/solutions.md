@@ -122,7 +122,7 @@ Madde 2'deki formül bir örnektir: $x$, $R(x, c)$ içinde serbest, $\exists x \
 ::: solution exr:fol-z-q-addition
 1. $\forall x \, \exists y \, (y + y = x)$. $\mathbb{Q}$ içinde $y = x/2$ ile doğrudur, $\mathbb{Z}$ içinde $x = 1$ için yanlıştır. @thm:fol-isomorphism-invariance teoremine göre yapılar izomorf değildir.
 2. $\forall x \, ((((x + x) + x) + x) + x = 0)$.
-3. $n \mapsto 2n$ dönüşümü $\mathbb{Z}$'den $2\mathbb{Z}$'ye bire bir örtendir, $0$'ı $0$'a götürür ve $2(m + n) = 2m + 2n$ sağlanır. Yani bir izomorfizmadır ve @thm:fol-isomorphism-invariance iddiayı verir.
+3. $n \mapsto 2n$ dönüşümü $\mathbb{Z}$'den $2\mathbb{Z}$'ye birebir örtendir, $0$'ı $0$'a götürür ve $2(m + n) = 2m + 2n$ sağlanır. Yani bir izomorfizmadır ve @thm:fol-isomorphism-invariance iddiayı verir.
 :::
 
 ::: solution exr:fol-valid-or-not
@@ -149,7 +149,7 @@ $n = 4$ için program $2^{16} = 65\,536$ bağıntıyı test eder ve her biri iç
 ::: solution exr:fol-homomorphism-positive
 1. Önce @thm:fol-isomorphism-invariance teoreminin ispatındaki gibi $h(t^{\mathfrak{A}}[s]) = t^{\mathfrak{B}}[h \circ s]$ olur. $R(t_1, \dots, t_n)$ için 3. maddenin tek yönünü kullanın. $t_1 = t_2$ için: $\mathfrak{A}$ içindeki değerler eşitse $h$ altındaki görüntüleri de eşittir. $\wedge$ ve $\vee$ için tümevarım hipotezini kullanın. $\exists x \, \psi$ için: $\mathfrak{A}$ içindeki bir $a$ tanığı, $\mathfrak{B}$ içinde $h(a)$ tanığını verir, çünkü $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$. $\forall x \, \psi$ için: her $b \in B$ bir $a$ için $h(a)$'dır ve $\psi$ formülü $\mathfrak{A}$ içinde $s(x \mid a)$ altında, dolayısıyla $\mathfrak{B}$ içinde $(h \circ s)(x \mid b)$ altında sağlanır.
 2. $A = B = \{0, 1\}$, $R^{\mathfrak{A}} = \varnothing$, $R^{\mathfrak{B}} = \{(0, 0)\}$ olsun ve $h$ birim fonksiyon olsun. O zaman $\forall x \, \neg R(x, x)$ cümlesi $\mathfrak{A}$ içinde doğru, $\mathfrak{B}$ içinde yanlıştır.
-3. Örtenlik yalnızca $\forall$ durumunda kullanılır. Bire birlik kullanılmaz: $=$ durumu yalnızca eşit elemanların görüntülerinin eşit olmasını ister.
+3. Örtenlik yalnızca $\forall$ durumunda kullanılır. Birebirlik kullanılmaz: $=$ durumu yalnızca eşit elemanların görüntülerinin eşit olmasını ister.
 :::
 
 ::: solution exr:fol-prenex-forms

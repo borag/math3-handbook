@@ -37,7 +37,7 @@ Kapalı eğriler için, $\gamma_1$ ve $\gamma_2$ kesişmiyorsa $\gamma_1 + \gamm
 
 ## Yeniden parametrizasyon
 
-$\varphi \colon [c, d] \to [a, b]$, sınıf $C^1$ olan ve $\varphi' > 0$ koşulunu sağlayan bire bir örten bir dönüşüm olsun. O zaman $\gamma \circ \varphi$, $\gamma$'nın bir yeniden parametrizasyonudur. Aynı noktalardan aynı sırayla, ama başka bir hızla geçer. Örneğin $C(0, 1)$, $[0, 2\pi]$ üzerinde $e^{it}$'dir ve $[0, 1]$ üzerinde $e^{2\pi i s}$, $\varphi(s) = 2\pi s$ ile onun bir yeniden parametrizasyonudur. $\varphi' < 0$ olduğunda bileşke eğri ters yönde ilerler ve $-\gamma$'nın bir yeniden parametrizasyonu olur.
+$\varphi \colon [c, d] \to [a, b]$, sınıf $C^1$ olan ve $\varphi' > 0$ koşulunu sağlayan birebir örten bir dönüşüm olsun. O zaman $\gamma \circ \varphi$, $\gamma$'nın bir yeniden parametrizasyonudur. Aynı noktalardan aynı sırayla, ama başka bir hızla geçer. Örneğin $C(0, 1)$, $[0, 2\pi]$ üzerinde $e^{it}$'dir ve $[0, 1]$ üzerinde $e^{2\pi i s}$, $\varphi(s) = 2\pi s$ ile onun bir yeniden parametrizasyonudur. $\varphi' < 0$ olduğunda bileşke eğri ters yönde ilerler ve $-\gamma$'nın bir yeniden parametrizasyonu olur.
 
 $[0, 2\pi]$ üzerinde $e^{2it}$ eğrisi, $C(0, 1)$'in bir yeniden parametrizasyonu değildir. Çemberin çevresinde iki kez döner ve @sec:cint-index içindeki indis iki eğriyi birbirinden ayırır.
 

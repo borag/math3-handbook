@@ -26,7 +26,7 @@ $n = qk$ ise @eq:orb-iterates gereğince $f^n(x) = (f^k)^q(x) = x$ olur. Tersine
 
 Böylece asal periyodu $n$ olan noktaların sayısı, $n$'nin bölenleri $d$ için $|\operatorname{Per}_d(f)|$ sayılarından çıkar. $P_n$, asal periyodu $n$ olan noktaların sayısı ise lemma şunu verir:
 $$ |\operatorname{Per}_n(f)| = \sum_{d \mid n} P_d , $$ {#eq:orb-divisor-sum}
-ve $P_n$ için her seferinde bir $n$ olmak üzere çözebiliriz: $P_n$, $|\operatorname{Per}_n(f)|$ sayısından $d \mid n$, $d < n$ olan $P_d$ sayılarının çıkarılmasıyla bulunur. Sayılar teorisindeki Möbius ters çevirme formülü çözümü tek bir toplam olarak yazar: $P_n = \sum_{d \mid n} \mu(n/d) |\operatorname{Per}_d(f)|$.
+ve $P_n$ için her seferinde bir $n$ olmak üzere çözebiliriz: $P_n$, $|\operatorname{Per}_n(f)|$ sayısından $d \mid n$, $d < n$ olan $P_d$ sayılarının çıkarılmasıyla bulunur. Sayı teorisindeki Möbius ters çevirme formülü çözümü tek bir toplam olarak yazar: $P_n = \sum_{d \mid n} \mu(n/d) |\operatorname{Per}_d(f)|$.
 
 ## İkiye katlama dönüşümü
 
@@ -46,7 +46,7 @@ Her $k/(2^n - 1)$ sayısının paydası tektir. Tersine, $q$ tek olmak üzere $x
 Rasyonel bir noktanın yörüngesi, paydası aynı olan kesirlerin sonlu kümesinde kalır, bu yüzden sonunda periyodiktir. Sonunda periyodik bir $x$ noktası için bir $m$ ve $j$ ile $D^m(x) = 2^m x - j$ rasyoneldir, dolayısıyla $x$ rasyoneldir.
 :::
 
-@eq:orb-divisor-sum gereğince ikiye katlama dönüşümünün asal periyodu $n$ olan noktalarının sayıları $P_1 = 1$, $P_2 = 3 - 1 = 2$, $P_3 = 7 - 1 = 6$, $P_4 = 15 - 1 - 2 = 12$, $P_5 = 30$ ve $P_6 = 63 - 1 - 2 - 6 = 54$'tür. Bunları $n$'ye bölmek çevrim sayılarını verir: $1, 1, 2, 3, 6, 9$. İki $3$-çevrimi $\{ \frac17, \frac27, \frac47 \}$ ve $\{ \frac37, \frac67, \frac57 \}$ kümeleridir. İkili gösterimde $n$ periyotlu periyodik noktalar, rakamları $n$ uzunluğunda bir bloğu tekrarlayan sayılardır; örneğin $\frac17 = 0.\overline{001}$ ve @eq:orb-doubling-binary bloğu kaydırır. Bölüm 8 bu resmin üzerine kurulur.
+@eq:orb-divisor-sum gereğince ikiye katlama dönüşümünün asal periyodu $n$ olan noktalarının sayıları $P_1 = 1$, $P_2 = 3 - 1 = 2$, $P_3 = 7 - 1 = 6$, $P_4 = 15 - 1 - 2 = 12$, $P_5 = 30$ ve $P_6 = 63 - 1 - 2 - 6 = 54$'tür. Bunları $n$'ye bölmek çevrim sayılarını verir: $1, 1, 2, 3, 6, 9$. İki $3$-çevrimi $\{ \frac17, \frac27, \frac47 \}$ ve $\{ \frac37, \frac67, \frac57 \}$ kümeleridir. İkili gösterimde $n$ periyotlu periyodik noktalar, basamakları $n$ uzunluğunda bir bloğu tekrarlayan sayılardır; örneğin $\frac17 = 0.\overline{001}$ ve @eq:orb-doubling-binary bloğu kaydırır. Bölüm 8 bu resmin üzerine kurulur.
 
 ::: figure fig:orb-doubling {fig=n10-orb-doubling panels=3 width=1.0}
 $[0, 1)$ üzerinde $D$ ikiye katlama dönüşümünün, $D^2$'nin ve $D^3$'ün grafikleri ve köşegen (kesik çizgi). $D^n$ grafiğinin eğimi $2^n$ olan $2^n$ kolu vardır ve grafik köşegenle $2^n - 1$ noktada, yani $k / (2^n - 1)$ noktalarında kesişir: $1$, $3$ ve $7$ kez.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@eq:cif-coefficients formülü türevleri integrallere dönüştürür. Türevleri değerlerden hesaplamak zordur, çünkü bir fark bölümü küçük bir farkı küçük bir adıma böler. Bir çember üzerindeki integral ise değerlerin ortalamasını alır ve rakam kaybına bu biçimde yol açmaz. Bu kısım, Taylor katsayılarını $f$'nin bir çember üzerindeki değerlerinden hesaplar ve hatayı bulur.
+@eq:cif-coefficients formülü türevleri integrallere dönüştürür. Türevleri değerlerden hesaplamak zordur, çünkü bir fark bölümü küçük bir farkı küçük bir adıma böler. Bir çember üzerindeki integral ise değerlerin ortalamasını alır ve basamak kaybına bu biçimde yol açmaz. Bu kısım, Taylor katsayılarını $f$'nin bir çember üzerindeki değerlerinden hesaplar ve hatayı bulur.
 
 ## Ayrık formül
 
@@ -87,7 +87,7 @@ $f = \exp$, $a = 0$, $n = 20$ ve $N = 64$ olsun; bu durumda $a_{20} = 1/20! \app
 $r = 0.1$ için sonuç saf gürültüdür. $r = 20$ yakınında hata $11 \varepsilon$'a yakındır. $r = 40$ için @eq:cif-aliasing içindeki $a_{84} r^{64}$ örtüşme terimi geri döner ve $40^{64} \, 20!/84! \approx 2.5 \cdot 10^{-6}$ olur.
 :::
 
-Demek ki $n$. katsayı için en iyi yarıçap, çember üzerinde $|f|$ ile $r^n$'nin aynı hızla büyüdüğü yarıçapın yakınındadır. Bir tam fonksiyon için bu yarıçap $n$ ile birlikte büyür. Sonlu bir $R$ yakınsaklık yarıçapı olan bir fonksiyon için, $r$ değeri $R$'ye yakınken hata $\varepsilon \max |f| / r^n$ dolayında kalır ve $R < 1$ ise yüksek katsayılar rakam kaybeder. Yeniden ölçeklenmiş bir $z = R w$ değişkeni, problemi birim diske taşır.
+Demek ki $n$. katsayı için en iyi yarıçap, çember üzerinde $|f|$ ile $r^n$'nin aynı hızla büyüdüğü yarıçapın yakınındadır. Bir tam fonksiyon için bu yarıçap $n$ ile birlikte büyür. Sonlu bir $R$ yakınsaklık yarıçapı olan bir fonksiyon için, $r$ değeri $R$'ye yakınken hata $\varepsilon \max |f| / r^n$ dolayında kalır ve $R < 1$ ise yüksek katsayılar basamak kaybeder. Yeniden ölçeklenmiş bir $z = R w$ değişkeni, problemi birim diske taşır.
 
 ::: pitfall
 Cauchy formülü sayısal türev almayı zahmetsiz kılmaz. Yarıçap, $f$'nin holomorf olduğu diskin içinde kalmalıdır ve $N$, istediğiniz en yüksek katsayıdan büyük olmalıdır. Go fonksiyonu $m \ge N$ için bir hata döndürür, çünkü @eq:cif-discrete toplamı yalnızca $N$ farklı katsayı verir.

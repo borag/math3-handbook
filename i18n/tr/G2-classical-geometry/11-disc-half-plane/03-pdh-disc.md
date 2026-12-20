@@ -14,12 +14,12 @@ $$\sigma(x) = \frac{x_1 + i x_2}{1 + x_3}.$$
 @def:hyb-distance tanımındaki $d(\sigma x, \sigma y) = d(x, y)$ uzaklığıyla donatılmış ve doğruları hiperbolik doğruların görüntüleri olan $\mathbb{D}$ kümesine **Poincaré diski** (Poincaré disc) denir.
 :::
 
-$\sigma(x)$ noktası, @fig:pdh-projection içindeki resimde olduğu gibi, $(0, 0, -1)$ noktasından $x$ noktasına giden doğru parçasının $x_3 = 0$ düzlemini kestiği noktadır. $x_3 \ge 1$ ve $x_1^2 + x_2^2 = x_3^2 - 1$ olduğundan $|\sigma(x)|^2 = (x_3 - 1)/(x_3 + 1) < 1$ olur. Dönüşüm $\mathbb{D}$ üzerine bire bir örtendir ve tersi şudur:
+$\sigma(x)$ noktası, @fig:pdh-projection içindeki resimde olduğu gibi, $(0, 0, -1)$ noktasından $x$ noktasına giden doğru parçasının $x_3 = 0$ düzlemini kestiği noktadır. $x_3 \ge 1$ ve $x_1^2 + x_2^2 = x_3^2 - 1$ olduğundan $|\sigma(x)|^2 = (x_3 - 1)/(x_3 + 1) < 1$ olur. Dönüşüm $\mathbb{D}$ üzerine birebir örtendir ve tersi şudur:
 $$\sigma^{-1}(z) = \frac{1}{1 - |z|^2} \big( 2 \operatorname{Re} z, \ 2 \operatorname{Im} z, \ 1 + |z|^2 \big).$$
 Bunu test etmek için sağdaki vektörün $\langle x, x \rangle = (4|z|^2 - (1 + |z|^2)^2)/(1 - |z|^2)^2 = -1$ ve $x_3 > 0$ koşullarını sağladığına ve $1 + x_3 = 2/(1 - |z|^2)$ olduğuna dikkat edin.
 
 ::: figure fig:pdh-projection {fig=g2-pdh-projection width=0.62}
-Hiperboloitin $x_2 = 0$ kesiti. $(0, 0, -1)$ noktasından $\mathbf{H}^2$ üzerindeki bir $x$ noktasına çizilen doğru parçası, $x_3 = 0$ düzlemini birim diskin içinde $\sigma(x)$ noktasında keser. Hiperboloit üzerinde uzaktaki noktalar birim çembere yakın bir yere gider, asimptotlar ise çemberin $\pm 1$ noktalarına gider.
+Hiperboloidin $x_2 = 0$ kesiti. $(0, 0, -1)$ noktasından $\mathbf{H}^2$ üzerindeki bir $x$ noktasına çizilen doğru parçası, $x_3 = 0$ düzlemini birim diskin içinde $\sigma(x)$ noktasında keser. Hiperboloit üzerinde uzaktaki noktalar birim çembere yakın bir yere gider, asimptotlar ise çemberin $\pm 1$ noktalarına gider.
 :::
 
 Orijin $e_3$, $0$'a gider; $p(t) = (\sinh t, 0, \cosh t)$ noktası ise $\sinh t / (1 + \cosh t) = \tanh(t/2)$ noktasına gider. Dolayısıyla
@@ -65,7 +65,7 @@ $$1 - |\iota z|^2 = \frac{\rho^2 (1 - |z|^2)}{|z - a|^2}, \qquad |\iota z - \iot
 Böylece $f = \sigma^{-1} \iota \sigma$ bir hiperbolik izometridir ve @thm:hyb-isometries gereğince $\mathrm{O}^+(2,1)$ içinde bir $A$ matrisidir. $\iota$, $C_n$'nin her noktasını sabit tuttuğu için $f$ de $L_n$'nin her noktasını sabit tutar. $L_n$ doğrusu $n^{\perp}$ düzlemini gerer, bu yüzden $A$, $n^{\perp}$ düzleminin her noktasını sabit tutar ve $n$'yi $n^{\perp}$'ye dik bir birim vektöre, yani $n$ ya da $-n$'ye götürür. İlk durumda $A = I$ olur, ama $\iota$, $\mathbb{D}$ üzerinde özdeşlik dönüşümü değildir. Demek ki $A n = -n$ ve $A = r_n$ olur.
 :::
 
-Yani Poincaré diski, evirtimle çizilmiş hiperbolik düzlemdir. @thm:hyb-three-reflections gereğince $\mathbb{D}$'nin her izometrisi, birim çembere dik çemberlere göre en çok üç evirtimin çarpımıdır, bu yüzden bir Möbius ya da anti-Möbius dönüşümüdür (@thm:pdh-inversive-mobius). Bu dönüşümler Öklid açılarını korur ve @def:hyb-angle tanımındaki hiperbolik açıları da verir. $e_3$ noktasında $u$ doğrultulu doğru parçası $\cosh t \, e_3 + \sinh t \, u$ olur ve $\sigma$ onu $\tanh(t/2) (u_1 + i u_2)$ yarıçapına götürür. Demek ki $0$ noktasında iki doğru parçası arasındaki hiperbolik açı, onların Öklid açısıdır. Bir izometri her noktayı $0$'a götürür (@lem:hyb-transitive) ve iki tür açıyı da korur, dolayısıyla $\mathbb{D}$'nin her noktasında hiperbolik açı Öklid açısına eşittir.
+Yani Poincaré diski, evirtimle çizilmiş hiperbolik düzlemdir. @thm:hyb-three-reflections gereğince $\mathbb{D}$'nin her izometrisi, birim çembere dik çemberlere göre en çok üç evirtimin çarpımıdır, bu yüzden bir Möbius ya da anti-Möbius dönüşümüdür (@thm:pdh-inversive-mobius). Bu dönüşümler Öklid açılarını korur ve @def:hyb-angle tanımındaki hiperbolik açıları da verir. $e_3$ noktasında yönü $u$ olan doğru parçası $\cosh t \, e_3 + \sinh t \, u$ olur ve $\sigma$ onu $\tanh(t/2) (u_1 + i u_2)$ yarıçapına götürür. Demek ki $0$ noktasında iki doğru parçası arasındaki hiperbolik açı, onların Öklid açısıdır. Bir izometri her noktayı $0$'a götürür (@lem:hyb-transitive) ve iki tür açıyı da korur, dolayısıyla $\mathbb{D}$'nin her noktasında hiperbolik açı Öklid açısına eşittir.
 
 ::: theorem thm:pdh-disc-isometries (Diskin izometrileri)
 $\mathbb{D}$'nin izometrileri, $\theta$ gerçek ve $|a| < 1$ olmak üzere

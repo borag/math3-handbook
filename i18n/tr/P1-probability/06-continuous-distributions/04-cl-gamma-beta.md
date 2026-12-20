@@ -61,7 +61,7 @@ Bir karşı örnek: bir ofise dakikada 3 e-posta geliyor ama bunlar öbekler hâ
 
 ## Beta fonksiyonu ve beta dağılımı
 
-Bir makine şişeleri dolduruyor ve şişelerin bir kısmı eksik doluyor. Bu oran günden güne değişir ve beta dağılımları onu modeller. Beta dağılımları düzgün sayılardan da çıkar. $U_1, \ldots, U_n$ bağımsız ve $[0, 1]$ üzerinde düzgün ise, maksimumları $M$'nin $[0, 1]$ üzerinde dağılım fonksiyonu $x^n$ ve yoğunluğu $n x^{n-1}$ olur (@exr:rv-max-uniforms). Bu yoğunluk, bir sabite kadar, $\alpha = n$ ve $\beta = 1$ ile $x^{\alpha - 1} (1 - x)^{\beta - 1}$ biçimindedir.
+Bir makine şişeleri dolduruyor ve şişelerin bir kısmı eksik doluyor. Bu oran günden güne değişir ve beta dağılımları onu modeller. Beta dağılımları düzgün sayılardan da çıkar. $U_1, \ldots, U_n$ bağımsız ve $[0, 1]$ üzerinde düzgün ise, maksimumları $M$'nin $[0, 1]$ üzerinde dağılım fonksiyonu $x^n$ ve yoğunluğu $n x^{n-1}$ olur (@exr:rv-max-uniforms). Bu yoğunluk, bir sabit farkıyla, $\alpha = n$ ve $\beta = 1$ ile $x^{\alpha - 1} (1 - x)^{\beta - 1}$ biçimindedir.
 
 $\alpha > 0$ ve $\beta > 0$ için beta fonksiyonu şudur:
 $$ \mathrm{B}(\alpha, \beta) = \int_0^1 x^{\alpha - 1} (1 - x)^{\beta - 1} \, dx . $$ {#eq:cl-beta-function}

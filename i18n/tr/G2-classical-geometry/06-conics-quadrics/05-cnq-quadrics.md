@@ -9,7 +9,7 @@ reviewed_by: ""
 $x^2/4 + z^2 = 1$ elipsini $z$ ekseni etrafında döndürün. Mercimeğe benzeyen kapalı bir yüzey elde edersiniz ve denklemi $(x^2 + y^2)/4 + z^2 = 1$ olur. $x^2 - z^2 = 1$ hiperbolünü aynı eksen etrafında döndürürseniz beli olan bir yüzey elde edersiniz: $x^2 + y^2 - z^2 = 1$. Her iki denklemin de üç değişkende derecesi $2$'dir. @sec:cnq-affine içindeki yöntem, bir değişken daha olan bütün bu denklemler için çalışır: matrisler $3 \times 3$ ve $4 \times 4$ boyutuna çıkar, türlerin listesi dokuzdan on yediye çıkar.
 
 ::: definition def:cnq-quadric (Kuadrik)
-$x = (x_1, x_2, x_3)$ değişkenlerinde, sıfırdan farklı bir çarpana kadar alınan şu biçimdeki bir polinoma **kuadrik** (quadric) denir:
+$x = (x_1, x_2, x_3)$ değişkenlerinde, sıfırdan farklı bir çarpan farkıyla alınan şu biçimdeki bir polinoma **kuadrik** (quadric) denir:
 $$ q(x) = x^{\mathsf T} A x + 2 b^{\mathsf T} x + c $$
 Burada $A \ne 0$ simetrik bir $3 \times 3$ matris, $b \in \mathbb{R}^3$ bir vektör ve $c$ bir sayıdır. Kuadriğin matrisi şu simetrik $4 \times 4$ matristir:
 $$ \hat A = \begin{pmatrix} A & b \\ b^{\mathsf T} & c \end{pmatrix} , $$
@@ -19,7 +19,7 @@ ve $\hat x = (x_1, x_2, x_3, 1)$ için $q(x) = \hat x^{\mathsf T} \hat A \hat x$
 Uzayın $x = M x' + t$ afin dönüşümü, matrisleri $\hat M^{\mathsf T} \hat A \hat M$ ve $M^{\mathsf T} A M$ olarak değiştirir. Hesap @eq:cnq-change için yapılanla aynıdır. Bu yüzden Sylvester'in eylemsizlik yasası düzlemdekiyle aynı değişmezi verir. $q$'nun işaretini @sec:cnq-affine içindeki kurala göre seçeriz ve iki imzaya $q$'nun imza çifti deriz.
 
 ::: theorem thm:cnq-quadric-classification (Kuadriklerin afin sınıflandırması)
-Her kuadrik için, onu sıfırdan farklı bir çarpana kadar tablodaki on yedi kuadrikten tek birine taşıyan bir afin dönüşüm vardır. İki kuadrik, aynı kuadriğe ancak ve ancak imza çiftleri aynıysa taşınır.
+Her kuadrik için, onu sıfırdan farklı bir çarpan farkıyla tablodaki on yedi kuadrikten tek birine taşıyan bir afin dönüşüm vardır. İki kuadrik, aynı kuadriğe ancak ve ancak imza çiftleri aynıysa taşınır.
 
 | | Normal biçim | Noktalar | $A$'nın imzası | $\hat A$'nın imzası |
 | --- | --- | --- | --- | --- |

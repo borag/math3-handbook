@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F1, doğal sayıları bir başlangıç $z$ ve bir ardıl fonksiyonu $s$ ile tanımlar. Bir Peano sistemi (@def:peano-system), $z \in P$ olan ve $s \colon P \to P$ fonksiyonunun bire bir olduğu, $z$'nin $s$'nin bir değeri olmadığı ve tümevarım aksiyomunun geçerli olduğu bir $P$ kümesidir:
+F1, doğal sayıları bir başlangıç $z$ ve bir ardıl fonksiyonu $s$ ile tanımlar. Bir Peano sistemi (@def:peano-system), $z \in P$ olan ve $s \colon P \to P$ fonksiyonunun birebir olduğu, $z$'nin $s$'nin bir değeri olmadığı ve tümevarım aksiyomunun geçerli olduğu bir $P$ kümesidir:
 
 $$ \text{her } A \subseteq P \text{ için: } z \in A \text{ ise ve } s(n) \in A \text{, her } n \in A \text{ için geçerliyse } A = P . $$
 

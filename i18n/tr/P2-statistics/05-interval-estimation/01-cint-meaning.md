@@ -48,7 +48,7 @@ Veri geldikten sonra “$\mu$'nün $[0.70, 2.46]$ içinde olma olasılığı $\%
 
 Daha büyük bir düzey daha geniş bir aralık verir: $\Theta$ uzayının tamamı 1 düzeyinde bir güven kümesidir ve hiçbir işe yaramaz. Sabit bir düzey için kısa bir aralık ya da $\theta$'nın yanlış değerlerini nadiren kapsayan bir aralık isteriz. Bu iki amaç çoğu zaman örtüşür. Genişlik örneklem büyüklüğüyle, çoğunlukla $\frac{1}{\sqrt n}$ gibi küçülür; bu yüzden dört kat veri onu yarıya indirir.
 
-Bir aralığı okumanın başka yolları da vardır. Fisher 1930'da fidüsyal aralıkları önerdi; Neyman'ın 1934 ve 1937 tarihli kuramı ise bu bölümün kullandığı, tekrarlanan örneklemeye dayanan okumayı verdi (notlar). Bölüm 7'deki Bayes aralıkları $\theta$ için bir olasılık taşır ama bir önsel dağılım ister.
+Bir aralığı okumanın başka yolları da vardır. Fisher 1930'da fidüsyal aralıkları önerdi; Neyman'ın 1934 ve 1937 tarihli teorisi ise bu bölümün kullandığı, tekrarlanan örneklemeye dayanan okumayı verdi (notlar). Bölüm 7'deki Bayes aralıkları $\theta$ için bir olasılık taşır ama bir önsel dağılım ister.
 
 ::: check chk:cint-meaning
 1. Bir yöntem $\%90$'lık aralıklar veriyor. Bağımsız on çalışma onu kullanıyor. On aralığın hepsinin kendi gerçek değerini kapsama olasılığı nedir?

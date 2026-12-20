@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$x \mapsto x^2$ kare fonksiyonu bire bir değildir, bu yüzden tersi yoktur. Ama grafiğinin sağ yarısı yatay doğru testini geçer. Yalnızca $x \ge 0$ girdilerini tutarsak yeni fonksiyonun tersi vardır ve bu ters fonksiyon kareköktür. Bu kısımda tanım kümelerini bu biçimde keseriz.
+$x \mapsto x^2$ kare fonksiyonu birebir değildir, bu yüzden tersi yoktur. Ama grafiğinin sağ yarısı yatay doğru testini geçer. Yalnızca $x \ge 0$ girdilerini tutarsak yeni fonksiyonun tersi vardır ve bu ters fonksiyon kareköktür. Bu kısımda tanım kümelerini bu biçimde keseriz.
 
 ## Kısıtlamalar
 
@@ -14,12 +14,12 @@ $x \mapsto x^2$ kare fonksiyonu bire bir değildir, bu yüzden tersi yoktur. Ama
 $f$ bir fonksiyon, $D$ de tanım kümesindeki sayılardan oluşan bir küme olsun. $f$'nin $D$'ye kısıtlaması, tanım kümesi $D$ olan ve kuralı $f$ ile aynı olan fonksiyondur.
 :::
 
-**Kısıtlama**lar kuralı korur ve tanım kümesini küçültür. Bir kısıtlamanın grafiği, $f$ grafiğinin $D$ üzerindeki parçasıdır. Bire bir bir fonksiyonun kısıtlaması bire birdir. Bire bir olmayan bir fonksiyonun bire bir kısıtlamaları olabilir ve bu kısıtlamaların tersleri vardır.
+**Kısıtlama**lar kuralı korur ve tanım kümesini küçültür. Bir kısıtlamanın grafiği, $f$ grafiğinin $D$ üzerindeki parçasıdır. Birebir bir fonksiyonun kısıtlaması birebirdir. Birebir olmayan bir fonksiyonun birebir kısıtlamaları olabilir ve bu kısıtlamaların tersleri vardır.
 
 ::: example ex:finv-square-root (Ters olarak karekök)
-$s$, $x \mapsto x^2$ fonksiyonunun $[0, \infty)$ kümesine kısıtlaması olsun. @prop:finv-square-increasing gereğince $s$ artandır, bu yüzden @prop:finv-monotone gereğince bire birdir. Görüntü kümesi $[0, \infty)$'dir, çünkü her $y \ge 0$ için $y = s(\sqrt y)$ olur. $y \ge 0$ için $s^{-1}(y)$ sayısı, $x^2 = y$ olan $x \ge 0$ sayısıdır. Bu, $\sqrt y$ tanımıdır. Yani $s^{-1}(x) = \sqrt x$ olur ve tanım kümesi $[0, \infty)$'dir.
+$s$, $x \mapsto x^2$ fonksiyonunun $[0, \infty)$ kümesine kısıtlaması olsun. @prop:finv-square-increasing gereğince $s$ artandır, bu yüzden @prop:finv-monotone gereğince birebirdir. Görüntü kümesi $[0, \infty)$'dir, çünkü her $y \ge 0$ için $y = s(\sqrt y)$ olur. $y \ge 0$ için $s^{-1}(y)$ sayısı, $x^2 = y$ olan $x \ge 0$ sayısıdır. Bu, $\sqrt y$ tanımıdır. Yani $s^{-1}(x) = \sqrt x$ olur ve tanım kümesi $[0, \infty)$'dir.
 
-$x \mapsto x^2$ fonksiyonunun $(-\infty, 0]$ kümesine kısıtlaması da bire birdir. Tersi, $y \ge 0$ sayısını $x^2 = y$ olan $x \le 0$ sayısına, yani $-\sqrt y$'ye götürür. @fig:finv-restrict iki kısıtlamayı ve iki tersi gösteriyor.
+$x \mapsto x^2$ fonksiyonunun $(-\infty, 0]$ kümesine kısıtlaması da birebirdir. Tersi, $y \ge 0$ sayısını $x^2 = y$ olan $x \le 0$ sayısına, yani $-\sqrt y$'ye götürür. @fig:finv-restrict iki kısıtlamayı ve iki tersi gösteriyor.
 :::
 
 ::: figure fig:finv-restrict {fig=s17-finv-restrict width=1}
@@ -59,7 +59,7 @@ Kısıtlamayı biz seçeriz ama bazı seçimler doğaldır. Kare için $x \ge 0$
 
 ## Günlük hayatta kısıtlamalar
 
-Modeller çoğu zaman anlamla ilgili bir nedenle tanım kümesini kısıtlar. Bir top 45 m yükseklikten düşüyor. $t$ saniye sonra yüksekliği yaklaşık $h(t) = 45 - 5t^2$ metredir. Formül her gerçek $t$ için anlamlıdır ama model yalnızca top düşerken, yani $0 \le t \le 3$ için geçerlidir. $[0, 3]$ üzerinde $h$ azalandır, bu yüzden bire birdir. Tersi, topun $h$ yüksekliğinde olduğu anı verir: $5t^2 = 45 - h$ ve $t \ge 0$ eşitliklerinden $0 \le h \le 45$ için $t = \sqrt{\frac{45 - h}{5}}$ buluruz. Örneğin top 25 m yüksekliğini $\sqrt 4 = 2$ saniye sonra geçer.
+Modeller çoğu zaman anlamla ilgili bir nedenle tanım kümesini kısıtlar. Bir top 45 m yükseklikten düşüyor. $t$ saniye sonra yüksekliği yaklaşık $h(t) = 45 - 5t^2$ metredir. Formül her gerçek $t$ için anlamlıdır ama model yalnızca top düşerken, yani $0 \le t \le 3$ için geçerlidir. $[0, 3]$ üzerinde $h$ azalandır, bu yüzden birebirdir. Tersi, topun $h$ yüksekliğinde olduğu anı verir: $5t^2 = 45 - h$ ve $t \ge 0$ eşitliklerinden $0 \le h \le 45$ için $t = \sqrt{\frac{45 - h}{5}}$ buluruz. Örneğin top 25 m yüksekliğini $\sqrt 4 = 2$ saniye sonra geçer.
 
 ::: pitfall pit:finv-forget-restriction (Kısıtlamayı unutmayın)
 $2 + \sqrt{x + 3}$ formülü, @ex:finv-quadratic içindeki parabolün sağ yarısına aittir. Bunun $\mathbb{R}$'nin tamamında $x^2 - 4x + 1$ fonksiyonunun tersi olduğunu söylemek yanlıştır: bu fonksiyonun tersi yoktur. Kısıtlamanın tanım kümesini her zaman belirtin ve cevabı bu küme üzerinde kontrol edin. Örneğin $2 + \sqrt{f(0) + 3} = 2 + 2 = 4$ olur, 0 değil, çünkü 0, $[2, \infty)$ içinde değildir.

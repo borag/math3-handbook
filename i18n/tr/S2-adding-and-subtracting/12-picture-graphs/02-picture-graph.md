@@ -19,7 +19,7 @@ Bir şekil grafiğinde bütün resimler aynı boydadır ve aynı sütunlarda dur
 :::
 
 ::: proof (Neden işe yarar)
-Aynı sütundaki resimler, @sec:match-one-to-one kısmındaki gibi, bire bir eşleşir. İki satır alın. Kısa satırın her resminin uzun satırda tam üstünde ya da altında bir eşi vardır. Uzun satırda eşi olmayan resimler artar. Bu yüzden uzun satırda daha çok resim vardır.
+Aynı sütundaki resimler, @sec:match-one-to-one kısmındaki gibi, birebir eşleşir. İki satır alın. Kısa satırın her resminin uzun satırda tam üstünde ya da altında bir eşi vardır. Uzun satırda eşi olmayan resimler artar. Bu yüzden uzun satırda daha çok resim vardır.
 :::
 
 ::: example ex:pic-how-many-more (Elma, portakaldan kaç fazla?)

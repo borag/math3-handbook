@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. Sinüs, kosinüs ve tanjant bire bir değildir. Her birinin, tanım kümesinin bir parçası üzerinde bir ters fonksiyonu vardır.
+1. Sinüs, kosinüs ve tanjant birebir değildir. Her birinin, tanım kümesinin bir parçası üzerinde bir ters fonksiyonu vardır.
 2. $-1 \le y \le 1$ için $\arcsin y$, $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ aralığında sinüsü $y$ olan açıdır. $\arccos y$ ise $[0, \pi]$ aralığında kosinüsü $y$ olan açıdır. Her gerçek $y$ için $\arctan y$, $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ aralığında tanjantı $y$ olan açıdır.
 3. Bir ters fonksiyonun değeri esas değerdir: $\sin x = y$ gibi bir denklemin, sabit bir kuralla seçilmiş bir çözümüdür.
 4. Hesap makinesindeki $\sin^{-1}$ etiketi arksinüs demektir, $\frac{1}{\sin}$ demek değildir.

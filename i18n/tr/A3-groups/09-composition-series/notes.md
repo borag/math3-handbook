@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-[Camille Jordan]{.idx}, 1870 tarihli *Traité des substitutions* adlı kitabında permütasyon gruplarının bileşim serilerini ortaya koydu [@jordan1870]. Bir denklem adım adım çözülürken ortaya çıkan normal alt gruplar zincirini inceledi ve tekliğin ilk biçimini ispatladı. [Otto Hölder]{.idx} 1889'da bölüm gruplarının kendilerinin de izomorfizma ve sıra farkı dışında tek olduğunu ispatladı [@holder1889]. Makalesi bölüm grubunu açık bir kavram olarak kullanır ve teorem o günden beri iki adı birlikte taşır.
+[Camille Jordan]{.idx}, 1870 tarihli *Traité des substitutions* adlı kitabında permütasyon gruplarının bileşim serilerini ortaya koydu [@jordan1870]. Bir denklem adım adım çözülürken ortaya çıkan normal alt gruplar zincirini inceledi ve tekliğin ilk biçimini ispatladı. [Otto Hölder]{.idx} 1889'da bölüm gruplarının kendilerinin de izomorfizma ve sıra farkıyla tek olduğunu ispatladı [@holder1889]. Makalesi bölüm grubunu açık bir kavram olarak kullanır ve teorem o günden beri iki adı birlikte taşır.
 
 [Otto Schreier]{.idx} 1928'de inceltme teoremini ispatladı [@schreier1928]. Bu teorem herhangi iki alt normal seriyi karşılaştırır, bu yüzden sonluluk istemez. [Hans Zassenhaus]{.idx} 1934'te kelebek lemmasını ispatladı ve onunla Schreier teoremine kısa bir ispat verdi [@zassenhaus1934]. @thm:jh-schreier ispatı onundur.
 

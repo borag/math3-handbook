@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Sokak ızgarası olan bir şehir haritasında her kavşağa iki tür adımla ulaşabilirsiniz: doğuya giden bloklar ve kuzeye giden bloklar. Bazı adımlar geriye, batıya ya da güneye gider ve bunlar negatif sayılır. Paralel olmayan iki vektör, bütün düzlemde aynı rolü oynar. Böyle iki vektörün toplamları ve katlarıyla her noktaya ulaşırsınız ve her noktaya tek bir yolla ulaşırsınız.
 
-## İki doğrultudan her vektör
+## İki yönden her vektör
 
 $a$ ve $b$ gerçek sayıları için $a\mathbf{u} + b\mathbf{v}$ toplamı, $\mathbf{u}$ ve $\mathbf{v}$ vektörlerinin bir [[linear-combination>|doğrusal bileşimi]]dir. @fig:combination-grid içindeki resim $\mathbf{u}$ ve $\mathbf{v}$ vektörlerinin katlarının oluşturduğu eğik ızgarayı ve üzerindeki $\mathbf{w} = 2\mathbf{u} + 1.5\mathbf{v}$ vektörünü gösteriyor.
 
@@ -16,7 +16,7 @@ $a$ ve $b$ gerçek sayıları için $a\mathbf{u} + b\mathbf{v}$ toplamı, $\math
 Paralel olmayan iki vektör $\mathbf{u}$ ve $\mathbf{v}$ eğik bir ızgara oluşturur. $\mathbf{w} = 2\mathbf{u} + 1.5\,\mathbf{v}$ vektörü, kenarları $2\mathbf{u}$ ve $1.5\,\mathbf{v}$ olan paralelkenarın köşegenidir.
 :::
 
-::: theorem thm:two-directions (İki doğrultu yeter)
+::: theorem thm:two-directions (İki yön yeter)
 $\mathbf{u}$ ve $\mathbf{v}$, paralel olmayan sıfırdan farklı vektörler olsun. Her $\mathbf{w}$ vektörü için
 $$ \mathbf{w} = a\mathbf{u} + b\mathbf{v}, $$ {#eq:two-directions}
 eşitliğini sağlayan $a$ ve $b$ gerçek sayıları vardır ve bu iki sayı tektir.
@@ -43,8 +43,8 @@ $$ \overrightarrow{OM} = \overrightarrow{OA} + \overrightarrow{AM} = \mathbf{u} 
 Aynı yolla $\overrightarrow{BM} = \overrightarrow{BO} + \overrightarrow{OM} = -\mathbf{v} + \mathbf{u} + \tfrac{1}{2}\mathbf{v} = \mathbf{u} - \tfrac{1}{2}\mathbf{v}$ bulunur.
 :::
 
-::: pitfall pit:parallel-directions-fail (Paralel iki doğrultu yetmez)
-@thm:two-directions için $\mathbf{u}$ ve $\mathbf{v}$ vektörlerinin paralel olmaması gerekir. $\mathbf{v} = 2\mathbf{u}$ ise her $a\mathbf{u} + b\mathbf{v} = (a + 2b)\mathbf{u}$ bileşimi tek bir doğru boyunca uzanır ve bu doğrunun dışındaki bir vektör hiçbir biçimde bir bileşim olamaz. Doğru üzerindeki bir vektör ise birçok biçimde bir bileşimdir: $2\mathbf{u} = 2\mathbf{u} + 0\mathbf{v} = 0\mathbf{u} + 1\mathbf{v}$. Sayıları karşılaştırmadan önce iki doğrultunun paralel olmadığını kontrol edin.
+::: pitfall pit:parallel-directions-fail (Paralel iki yön yetmez)
+@thm:two-directions için $\mathbf{u}$ ve $\mathbf{v}$ vektörlerinin paralel olmaması gerekir. $\mathbf{v} = 2\mathbf{u}$ ise her $a\mathbf{u} + b\mathbf{v} = (a + 2b)\mathbf{u}$ bileşimi tek bir doğru boyunca uzanır ve bu doğrunun dışındaki bir vektör hiçbir biçimde bir bileşim olamaz. Doğru üzerindeki bir vektör ise birçok biçimde bir bileşimdir: $2\mathbf{u} = 2\mathbf{u} + 0\mathbf{v} = 0\mathbf{u} + 1\mathbf{v}$. Sayıları karşılaştırmadan önce iki yönün paralel olmadığını kontrol edin.
 :::
 
 ## Orta noktalar ve üçgenin merkezi
@@ -94,10 +94,10 @@ Bir üçgenin üç kenarortayı $G$ noktasında kesişir. Her kenarortayda $G$ n
 
 ## Karşıya çıkan tekne
 
-Artık açılıştaki soruyu cevaplayabiliriz. Tekne durgun suda 4 km/sa hızla gidiyor ve nehir 3 km/sa hızla akıyor. Tekne $P$ noktasının tam karşısına çıkmak için hangi doğrultuya yönelmelidir?
+Artık açılıştaki soruyu cevaplayabiliriz. Tekne durgun suda 4 km/sa hızla gidiyor ve nehir 3 km/sa hızla akıyor. Tekne $P$ noktasının tam karşısına çıkmak için hangi yöne yönelmelidir?
 
 ::: example ex:river-heading
-$\mathbf{c}$, suyun bir saatteki hareketi olsun: akıntı yönünde 3 km. $\mathbf{h}$, teknenin durgun suda bir saatte yöneldiği doğrultudaki hareketi olsun; yani $\lVert \mathbf{h} \rVert = 4$. Tekne gerçekte $\mathbf{h} + \mathbf{c}$ kadar hareket eder ve bu hareket tam karşıya doğru olmalıdır. Yani $\mathbf{h} + \mathbf{c}$ vektörü $\mathbf{c}$ vektörüne diktir. Uç uca eklenen $\mathbf{h}$, $\mathbf{c}$ ve $\mathbf{h} + \mathbf{c}$ okları, hipotenüsü $\mathbf{h}$ olan bir dik üçgen oluşturur (@fig:river-upstream). Pisagor bağıntısına göre şu eşitlik vardır:
+$\mathbf{c}$, suyun bir saatteki hareketi olsun: akıntı yönünde 3 km. $\mathbf{h}$, teknenin durgun suda bir saatte yöneldiği yöndeki hareketi olsun; yani $\lVert \mathbf{h} \rVert = 4$. Tekne gerçekte $\mathbf{h} + \mathbf{c}$ kadar hareket eder ve bu hareket tam karşıya doğru olmalıdır. Yani $\mathbf{h} + \mathbf{c}$ vektörü $\mathbf{c}$ vektörüne diktir. Uç uca eklenen $\mathbf{h}$, $\mathbf{c}$ ve $\mathbf{h} + \mathbf{c}$ okları, hipotenüsü $\mathbf{h}$ olan bir dik üçgen oluşturur (@fig:river-upstream). Pisagor bağıntısına göre şu eşitlik vardır:
 $$ \lVert \mathbf{h} + \mathbf{c} \rVert = \sqrt{4^2 - 3^2} = \sqrt{7} \approx 2.65. $$
 $\mathbf{h}$ ile kıyı arasındaki, akıntıya karşı ölçülen $\theta$ açısı için $\cos\theta = \tfrac{3}{4}$ olur, yani $\theta \approx 41.4^\circ$. Tekne, akıntıya karşı kıyıyla yaklaşık $41^\circ$ açı yapacak biçimde yönelmelidir. O zaman yaklaşık 2.65 km/sa hızla karşıya geçer. Bu hız @ex:boat-speed örneğindeki 5 km/sa hızdan yavaştır ama tekne $P$ noktasının karşısına çıkar.
 :::

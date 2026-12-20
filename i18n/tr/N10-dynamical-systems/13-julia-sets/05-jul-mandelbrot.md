@@ -29,28 +29,28 @@ $M$ parametre düzleminde bulunur, her $K_c$ ise $z$ değişkeninin düzleminde 
 Tanımı okumanın ikinci bir yolu vardır. $f(0) = c$ olduğundan ve $K_c$ tamamen değişmez olduğundan (@thm:jul-invariant), $0 \in K_c$ ilişkisi ancak ve ancak $c \in K_c$ ise sağlanır. Yani $M$, kendi dolu Julia kümesinde bulunan $c$ değerlerinin kümesidir. $c = 1$ için $c$'nin yörüngesi $1, 2, 5, 26, \ldots$ olur ve kaçar. $c = -2$ için $-2, 2, 2, \ldots$ olur ve sınırlı kalır. Demek ki $1 \notin M$ ve $-2 \in M$. $z = 0$, yarıçap $2$ ve $c$ değişkeniyle çalışan kaçış zamanı algoritması $M$'yi çizer. @fig:jul-mandelbrot sonucu gösterir. En büyük parçası, $1/4$ noktasında sivri uçlu bir kalp biçimindedir ve sol tarafına bir daire bağlıdır.
 
 ::: figure fig:jul-mandelbrot {fig=n10-jul-mandelbrot panels=1 width=1.0}
-Mandelbrot kümesi, yani $|f_c^{60}(0)| = 2$ eğrisinin içi. Vurgulu eğriler ana kardiyoidi ve $|c + 1| < 1/4$ dairesini sınırlar. İşaretli noktalar: $1/4$ sivri ucu, ikisinin değdiği $-3/4$ noktası, $-2$ ucu, $-1.7549$ uçağı ve $-0.1226 + 0.7449 i$ tavşanı.
+Mandelbrot kümesi, yani $|f_c^{60}(0)| = 2$ eğrisinin içi. Vurgulu eğriler ana kardioidi ve $|c + 1| < 1/4$ dairesini sınırlar. İşaretli noktalar: $1/4$ sivri ucu, ikisinin değdiği $-3/4$ noktası, $-2$ ucu, $-1.7549$ uçağı ve $-0.1226 + 0.7449 i$ tavşanı.
 :::
 
-::: definition def:jul-main-cardioid (Ana kardiyoid)
-$|\lambda| < 1$ olmak üzere $c = \lambda/2 - \lambda^2/4$ biçimindeki $c$ değerlerinin kümesine **ana kardiyoid** (main cardioid) denir.
+::: definition def:jul-main-cardioid (Ana kardioit)
+$|\lambda| < 1$ olmak üzere $c = \lambda/2 - \lambda^2/4$ biçimindeki $c$ değerlerinin kümesine **ana kardioit** (main cardioid) denir.
 :::
 
 ::: proposition prop:jul-cardioid (Çeken sabit noktalar)
-$f_c$'nin ancak ve ancak $c$ ana kardiyoidin içindeyse çeken bir sabit noktası vardır. Sınırı $c = e^{it}/2 - e^{2it}/4$ eğrisidir. Bu eğrinin $c = 1/4$ noktasında bir sivri ucu vardır ve $t = \pi$ için $-3/4$ noktasından geçer.
+$f_c$'nin ancak ve ancak $c$ ana kardioidin içindeyse çeken bir sabit noktası vardır. Sınırı $c = e^{it}/2 - e^{2it}/4$ eğrisidir. Bu eğrinin $c = 1/4$ noktasında bir sivri ucu vardır ve $t = \pi$ için $-3/4$ noktasından geçer.
 :::
 
 ::: proof
 Bir $z$ sabit noktasının çarpanı $\lambda = 2z$'dir. $z^2 - z + c = 0$ olduğundan $c = z - z^2 = \lambda/2 - \lambda^2/4$ buluruz. Tersine, her $\lambda$ için $z = \lambda/2$ noktası, $c = \lambda/2 - \lambda^2/4$ olan $f_c$'nin bir sabit noktasıdır ve çarpanı $\lambda$'dır. Yani $f_c$'nin ancak ve ancak $c = \lambda/2 - \lambda^2/4$ ise çarpanı $\lambda$ olan bir sabit noktası vardır. Bu, ilk iddiayı ispatlar. $t = 0$ için eğri $1/4$ noktasından türevi sıfır olarak geçer. $t = \pi$ için $-1/2 - 1/4$ değerini verir.
 :::
 
-Kardiyoidin içindeki $c$ için @rem:jul-one-cycle, $0$'ın yörüngesinin çeken sabit noktaya yakınsadığını söyler. Dolayısıyla ana kardiyoid $M$'nin içindedir. Bu, yalnızca bölümün son kısmında ispatlanan Fatou teoremine dayanır.
+Kardioidin içindeki $c$ için @rem:jul-one-cycle, $0$'ın yörüngesinin çeken sabit noktaya yakınsadığını söyler. Dolayısıyla ana kardioit $M$'nin içindedir. Bu, yalnızca bölümün son kısmında ispatlanan Fatou teoremine dayanır.
 
 Periyot $2$ için sabit noktaları bölerek ayırırız:
 $$ f^2(z) - z = (z^2 - z + c)(z^2 + z + c + 1) . $$
-İkinci çarpanın $z_1, z_2$ kökleri periyodu $2$ olan çevrimi oluşturur ve $z_1 z_2 = c + 1$ olur. @eq:jul-multiplier gereğince çarpanı $4z_1 z_2 = 4(c + 1)$'dir. Yani çevrim ancak ve ancak $|c + 1| < 1/4$ ise çeker. Bu, yarıçapı $1/4$ olan ve kardiyoide $-3/4$ noktasında değen bir dairedir. $c$, gerçek doğru boyunca sağdan $-3/4$ noktasını geçerken sabit nokta kararlılığını periyot $2$ çevrimine kaybeder. Bu, @sec:logi-period-doubling kısmındaki ilk periyot ikilenmesidir ve karmaşık düzlemde görülür.
+İkinci çarpanın $z_1, z_2$ kökleri periyodu $2$ olan çevrimi oluşturur ve $z_1 z_2 = c + 1$ olur. @eq:jul-multiplier gereğince çarpanı $4z_1 z_2 = 4(c + 1)$'dir. Yani çevrim ancak ve ancak $|c + 1| < 1/4$ ise çeker. Bu, yarıçapı $1/4$ olan ve kardioide $-3/4$ noktasında değen bir dairedir. $c$, gerçek doğru boyunca sağdan $-3/4$ noktasını geçerken sabit nokta kararlılığını periyot $2$ çevrimine kaybeder. Bu, @sec:logi-period-doubling kısmındaki ilk periyot ikilenmesidir ve karmaşık düzlemde görülür.
 
-Bu daire, kardiyoide bağlı birçok soğandan biridir. Sınırın, sabit noktanın çarpanının $e^{2\pi i p/q}$ olduğu noktasına ($p/q$ en sade biçimde), içinde $f_c$'nin periyodu $q$ olan çeken bir çevriminin bulunduğu bir soğan bağlıdır [@douady1984]. Periyot $2$ dairesi, çarpanın $-1$ olduğu $-3/4$ noktasına bağlı $\frac12$ soğanıdır. Her soğanın, $0$'ın çevrim üzerinde bulunduğu bir merkezi vardır. Go paketi merkezleri $f_c^q(0) = 0$ denklemine Newton yöntemini uygulayarak bulur. Her merkez için iten $\alpha$ sabit noktasının $2\alpha$ çarpanının argümanını da bulur:
+Bu daire, kardioide bağlı birçok soğandan biridir. Sınırın, sabit noktanın çarpanının $e^{2\pi i p/q}$ olduğu noktasına ($p/q$ en sade biçimde), içinde $f_c$'nin periyodu $q$ olan çeken bir çevriminin bulunduğu bir soğan bağlıdır [@douady1984]. Periyot $2$ dairesi, çarpanın $-1$ olduğu $-3/4$ noktasına bağlı $\frac12$ soğanıdır. Her soğanın, $0$'ın çevrim üzerinde bulunduğu bir merkezi vardır. Go paketi merkezleri $f_c^q(0) = 0$ denklemine Newton yöntemini uygulayarak bulur. Her merkez için iten $\alpha$ sabit noktasının $2\alpha$ çarpanının argümanını da bulur:
 
 | soğan $p/q$ | merkez $c$ | $\lvert 2\alpha \rvert$ | $2\alpha$'nın tur cinsinden argümanı |
 |---|---|---|---|
@@ -94,7 +94,7 @@ Merkezler, @sec:logi-feigenbaum kısmındaki süperkararlı $s_k$ parametrelerin
 $M$ için kaçış testi tek yönlüdür: $n_{\max}$ adımdan sonra kaçmamış bir nokta yine de kaçabilir. Sivri uç yakınında ve $-3/4$ yakınında kaçış yavaştır. Go paketi ve $60$ basamaklı bir kontrol şunda uyuşur: $c = 1/4 + \varepsilon$, $\varepsilon = 10^{-2}, 10^{-4}, 10^{-6}$ için sırasıyla $30$, $312$ ve $3140$ adımdan sonra kaçar. $c = -3/4 + \varepsilon i$, $\varepsilon = 10^{-1}, 10^{-2}, 10^{-3}$ için sırasıyla $33$, $315$ ve $3143$ adımdan sonra kaçar. Adım sayıları $\pi/\sqrt\varepsilon$ ve $\pi/\varepsilon$ gibi büyür [@klebanoff2001]. $n_{\max} = 100$ olan bir resim bu noktaların hepsini $M$'ye sayar.
 :::
 
-Bu tuzak, $M$'nin alanının kestirimlerinde görünür. `Area` fonksiyonu, merkezleri testi geçen $h$ kenarlı hücreleri sayar ve ana kardiyoidin ile periyot $2$ dairesinin hücrelerini test etmeden ekler. $h = 0.0025$ ile $n_{\max} = 100, 10^3, 10^4$ için $1.5467$, $1.5103$ ve $1.5068$ bulur. Bir komşusundan farklı olan hücreler $0.065$ alanı kaplar, yani ızgara hatası son değişimden büyüktür. $M$'nin kesin alanı bilinmez ve onu veren basit bir formül yoktur.
+Bu tuzak, $M$'nin alanının kestirimlerinde görünür. `Area` fonksiyonu, merkezleri testi geçen $h$ kenarlı hücreleri sayar ve ana kardioidin ile periyot $2$ dairesinin hücrelerini test etmeden ekler. $h = 0.0025$ ile $n_{\max} = 100, 10^3, 10^4$ için $1.5467$, $1.5103$ ve $1.5068$ bulur. Bir komşusundan farklı olan hücreler $0.065$ alanı kaplar, yani ızgara hatası son değişimden büyüktür. $M$'nin kesin alanı bilinmez ve onu veren basit bir formül yoktur.
 
 ::: check chk:jul-mandelbrot
 1. $0$'ın yörüngesini hesaplayarak $c = -2$ ve $c = i$ değerlerinin $M$ içinde olduğunu gösterin.

@@ -100,7 +100,7 @@ mean = s / n
 variance = (s2 - n*mean*mean) / (n - 1)
 ```
 
-Kesin aritmetikte doğrudur. Kayan noktalı aritmetikte bozulabilir. $10^9 + 4$, $10^9 + 7$, $10^9 + 13$ ve $10^9 + 16$ değerlerini alın; bu dört değerin örneklem varyansı $\frac{36 + 9 + 9 + 36}{3} = 30$'dur. Kareler toplamı $4 \cdot 10^{18}$ civarındadır ve $4 \cdot 10^{18}$ civarında ardışık iki float64 sayısı arasındaki uzaklık 512'dir. İki büyük sayının farkı doğru rakamlardan hiçbirini korumaz ve program $-170.67$ yazdırır, yani negatif bir varyans.
+Kesin aritmetikte doğrudur. Kayan noktalı aritmetikte bozulabilir. $10^9 + 4$, $10^9 + 7$, $10^9 + 13$ ve $10^9 + 16$ değerlerini alın; bu dört değerin örneklem varyansı $\frac{36 + 9 + 9 + 36}{3} = 30$'dur. Kareler toplamı $4 \cdot 10^{18}$ civarındadır ve $4 \cdot 10^{18}$ civarında ardışık iki float64 sayısı arasındaki uzaklık 512'dir. İki büyük sayının farkı doğru basamaklardan hiçbirini korumaz ve program $-170.67$ yazdırır, yani negatif bir varyans.
 
 İki geçişli yöntem önce $\bar{x}$'yi, sonra $\sum (x_i - \bar{x})^2$ toplamını hesaplar. Duyarlıdır, ama veriyi iki kez okur ve saklanmayan bir değer akışı üzerinde çalışamaz. B. P. Welford, değerler geldikçe ortalamayı ve kare sapmaların toplamını tutan bir güncelleme verdi [@welford1962].
 

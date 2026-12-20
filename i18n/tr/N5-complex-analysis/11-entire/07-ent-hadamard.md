@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Weierstrass teoremindeki $e^{g}$ çarpanı, sıfırı olmayan herhangi bir tam fonksiyon olabilir. Hadamard, sonlu mertebeli fonksiyonlar için $g$'nin bir polinom olduğunu ve çarpımın sabit bir temel çarpanla alınabileceğini gösterdi. Böylece sıfırlar, fonksiyonu sonlu sayıda sabit dışında belirler.
+Weierstrass teoremindeki $e^{g}$ çarpanı, sıfırı olmayan herhangi bir tam fonksiyon olabilir. Hadamard, sonlu mertebeli fonksiyonlar için $g$'nin bir polinom olduğunu ve çarpımın sabit bir temel çarpanla alınabileceğini gösterdi. Böylece sıfırlar, fonksiyonu sonlu sayıda sabit farkıyla belirler.
 
 ## Cins
 

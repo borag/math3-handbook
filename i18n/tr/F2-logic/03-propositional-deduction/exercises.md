@@ -140,7 +140,7 @@ G. Gentzen'in NJ hesabında bu bölümün RAA dışındaki kuralları vardır am
 ::: exercise exr:pnd-frege {level=4 source=frege1879}
 @exr:plf-frege, Frege'nin *Begriffsschrift* kitabındaki altı önermesel aksiyomu $a$, $b$, $c$, $d$ harfleriyle sıralar. $\neg$ sembolünü $\cdot \to \bot$ olarak okuyun.
 
-1. Frege'nin ilk iki aksiyomu, harflerin adları dışında H1 ve H2'dir. Üçüncü aksiyomunun, $(d \to (b \to a)) \to (b \to (d \to a))$, Hilbert sisteminde H3 olmadan H1 ve H2'den türetilebildiğini gösterin. @thm:pnd-deduction teoremini kullanın.
+1. Frege'nin ilk iki aksiyomu, harflerin adları farkıyla H1 ve H2'dir. Üçüncü aksiyomunun, $(d \to (b \to a)) \to (b \to (d \to a))$, Hilbert sisteminde H3 olmadan H1 ve H2'den türetilebildiğini gösterin. @thm:pnd-deduction teoremini kullanın.
 2. Dördüncü ve altıncı aksiyomlarının, $(b \to a) \to (\neg a \to \neg b)$ ve $a \to \neg \neg a$, H1 ve H2'den türetilebildiğini gösterin.
 3. Beşinci aksiyomu H3'tür. Frege'nin aksiyomlarının modus ponens ile türettiği her formülün, @def:pnd-hilbert-system tanımındaki Hilbert sisteminde türetilebilir olduğu sonucuna varın.
 :::

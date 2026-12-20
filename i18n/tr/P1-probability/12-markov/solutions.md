@@ -191,7 +191,7 @@ $r$ üzerinden tümevarım. $r = 1$ için iddia $\mathbb{P}_k(\tau_1 = l_1) = \m
 
 ::: solution exr:markov-coupling-glue
 1. $Z_0 = Y_0$, çünkü $T = 0$ olması $X_0 = Y_0$ demektir, bu yüzden $Z_0 \sim \nu$. İkilinin $n$ anına kadar olan sabit bir $h$ geçmişini alın. Bu geçmiş $T \le n$ olup olmadığını belirler. $T \le n$ ise $Z_n = X_n$ ve $Z_{n+1} = X_{n+1}$ olur ve $h$ verildiğinde bunun dağılımı $P(X_n, \cdot)$'dir. $T > n$ ise $Z_n = Y_n$ ve $Z_{n+1} = Y_{n+1}$ olur: $T = n + 1$ ise zaten $X_{n+1} = Y_{n+1}$'dir. $h$ verildiğinde $Y_{n+1}$'in dağılımı $P(Y_n, \cdot)$'dir. Yani her iki durumda da $\mathbb{P}(Z_{n+1} = z \mid h) = P(Z_n, z)$ olur. $Z$ için $z_0, \dots, z_n$ yolunu veren geçmişler üzerinden toplayın: $\mathbb{P}(Z_0 = z_0, \dots, Z_{n+1} = z_{n+1}) = \mathbb{P}(Z_0 = z_0, \dots, Z_n = z_n) P(z_n, z_{n+1})$. Tümevarımla bu @eq:markov-path eşitliğidir ve @prop:markov-path ile $Z$, $\nu$'dan başlayan bir zincirdir.
-2. $(X_n, Z_n)$ ikilisi $\mu P^n$ ve $\nu P^n$ için bir eşlemedir ve $X_n \ne Z_n$ olması yalnızca $n < T$ ise mümkündür. @lem:coupling-inequality ile $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ olur.
+2. $(X_n, Z_n)$ ikilisi $\mu P^n$ ve $\nu P^n$ için bir bağlaşımdır ve $X_n \ne Z_n$ olması yalnızca $n < T$ ise mümkündür. @lem:coupling-inequality ile $d_{TV}(\mu P^n, \nu P^n) \le \mathbb{P}(T > n)$ olur.
 :::
 
 ::: solution exr:markov-pagerank-rate

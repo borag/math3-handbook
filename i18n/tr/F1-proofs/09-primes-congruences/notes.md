@@ -12,7 +12,7 @@ Kalbur, MÖ üçüncü yüzyılda yaşamış ve dünyanın büyüklüğünü de 
 
 Pierre de Fermat küçük teoremini 1640 tarihli bir mektupta, ispatsız olarak ifade etti. Leonhard Euler ilk ispatları 1730'lu ve 1740'lı yıllarda yayımladı, daha sonra da genel biçimini $\varphi$ fonksiyonuyla ispatladı. Carl Friedrich Gauss, 1801 tarihli Disquisitiones Arithmeticae adlı kitabında $\equiv$ işaretini ve “denk” sözcüğünü getirdi ve bunlarla $n$ modülünde aritmetiği başlı başına bir konu yaptı [@stillwell2010]. @ex:pc-sunzi içindeki Sunzi problemi, Çin kalan teoreminin bilinen en eski örneğidir. Knuth, Qin Jiushao'nun 1247'de yayımladığı genel yöntemle birlikte bu teoremin tarihini anlatır [@knuth1997, Kısım 4.3.2].
 
-İki bin yıl boyunca sayılar kuramının matematik dışında bir kullanımı olmadı. Bu, 1977'de Rivest, Shamir ve Adleman'ın @sec:rsa kısmındaki yöntemi bulmasıyla değişti. Alice ve Bob adları da ilk kez onların 1978 tarihli makalesinde görünür [@rivest1978]. Fermat'nın ifade ettiği ve Euler'in ispatladığı bir teorem olan, $p \equiv 1 \pmod{4}$ olan her asalın iki karenin toplamı olduğunun @exr:pc-zagier alıştırmasındaki ispatı, Don Zagier tarafından tek cümlelik bir makalede yayımlandı [@zagier1990].
+İki bin yıl boyunca sayı teorisinin matematik dışında bir kullanımı olmadı. Bu, 1977'de Rivest, Shamir ve Adleman'ın @sec:rsa kısmındaki yöntemi bulmasıyla değişti. Alice ve Bob adları da ilk kez onların 1978 tarihli makalesinde görünür [@rivest1978]. Fermat'nın ifade ettiği ve Euler'in ispatladığı bir teorem olan, $p \equiv 1 \pmod{4}$ olan her asalın iki karenin toplamı olduğunun @exr:pc-zagier alıştırmasındaki ispatı, Don Zagier tarafından tek cümlelik bir makalede yayımlandı [@zagier1990].
 
 ## Buradan nereye
 

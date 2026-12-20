@@ -14,7 +14,7 @@ L. Rédei 1934'te her turnuvada bütün oyuncuların üzerinden geçen bir yol b
 
 T. Gallai @thm:ogr-gallai-even teoremini ispatladı. Teorem, L. Lovász'ın problem kitabındaki 5.17 numaralı alıştırma olarak geniş bir okuyucu kitlesine ulaştı [@lovasz1993].
 
-D. Kőnig 1916'da düzenli bir iki parçalı çizgenin mükemmel eşlemelere ayrıldığını ispatladı [@konig1916]. @prop:ogr-timetable önermesinin ders programı biçimi, eşleme kuramının en eski uygulamalarından biridir. Beş kart numarası, aynı zamanda sihirbaz olan matematikçi W. Fitch Cheney'e aittir. M. Kleber bu numaranın tarihçesini yazdı ve Hall teoremiyle 124 kartlık bir destenin mümkün olan en büyük deste olduğunu ispatladı [@kleber2002].
+D. Kőnig 1916'da düzenli bir iki parçalı çizgenin mükemmel eşlemelere ayrıldığını ispatladı [@konig1916]. @prop:ogr-timetable önermesinin ders programı biçimi, eşleme teorisinin en eski uygulamalarından biridir. Beş kart numarası, aynı zamanda sihirbaz olan matematikçi W. Fitch Cheney'e aittir. M. Kleber bu numaranın tarihçesini yazdı ve Hall teoremiyle 124 kartlık bir destenin mümkün olan en büyük deste olduğunu ispatladı [@kleber2002].
 
 Adı verilen problemlerden üçü Uluslararası Matematik Olimpiyatı'ndan gelir. @prop:ogr-scientists içindeki on yedi bilim insanı, 1964'te Moskova'da yapılan 6. olimpiyatın 4. problemidir [@imo1964]. @prop:ogr-imo1991 içindeki etiketler, 1991'de Sigtuna'da yapılan 32. olimpiyatın 4. problemidir [@imo1991]. @prop:ogr-imo1992 içindeki dokuz nokta, 1992'de Moskova'da yapılan 33. olimpiyatın 3. problemidir [@imo1992]. @exr:ogr-two-rooms içindeki iki oda, 2007'de Hanoi'de yapılan 48. olimpiyatın 3. problemidir [@imo2007].
 

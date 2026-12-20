@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sonsuz sayıda nesneyi sonlu sayıda kutuya koyun. O zaman bir kutuya sonsuz sayıda nesne düşer. Bu, ilkenin sonsuz biçimidir. Hiçbir şeyi saymaz ama @thm:pigeonhole ile aynı yapıya sahiptir ve Bölüm 14'teki Ramsey kuramının ilk adımıdır.
+Sonsuz sayıda nesneyi sonlu sayıda kutuya koyun. O zaman bir kutuya sonsuz sayıda nesne düşer. Bu, ilkenin sonsuz biçimidir. Hiçbir şeyi saymaz ama @thm:pigeonhole ile aynı yapıya sahiptir ve Bölüm 14'teki Ramsey teorisinin ilk adımıdır.
 
 ::: theorem thm:pigeonhole-infinite (Sonsuz güvercin yuvası ilkesi)
 $A$ bir [[infinite-set|sonsuz küme]], $B$ bir [[finite-set|sonlu]] küme ve $f : A \to B$ bir fonksiyon olsun. O zaman bir $b \in B$ için $f^{-1}(b)$ lifi sonsuzdur.
@@ -21,7 +21,7 @@ Buna **sonsuz güvercin yuvası ilkesi** (infinite pigeonhole principle) denir. 
 Her $f^{-1}(b)$ lifinin sonlu olduğunu varsayın. Lifler ayrıktır ve birleşimleri $A$'dır. Bu yüzden @thm:sum-rule gereğince $A$ kümesi sonludur ve $\lvert A \rvert = \sum_{b \in B} \lvert f^{-1}(b) \rvert$ olur. Bu, $A$'nın sonsuz olduğu varsayımıyla çelişir.
 :::
 
-İspat hangi lifin sonsuz olduğunu söylemez ve çoğu zaman kimse bunu bilmez. $\pi = 3.14159\ldots$ sayısının ondalık basamaklarını yazın. Sonsuz sayıda basamak yeri ve on rakam vardır, bu yüzden bir rakam sonsuz sayıda yerde görünür. $\pi$ irrasyonel olduğundan ondalık açılımı tekrar eden bir blokla bitmez, bu yüzden en az iki rakam sonsuz kez görünür. Ama 7 rakamının sonsuz kez göründüğünü kimse ispatlamadı. Mathlib, @thm:pigeonhole-infinite teoremini `Finite.exists_infinite_fiber` olarak ifade eder.
+İspat hangi lifin sonsuz olduğunu söylemez ve çoğu zaman kimse bunu bilmez. $\pi = 3.14159\ldots$ sayısının ondalık basamaklarını yazın. Sonsuz sayıda basamak yeri ve on basamak vardır, bu yüzden bir basamak sonsuz sayıda yerde görünür. $\pi$ irrasyonel olduğundan ondalık açılımı tekrar eden bir blokla bitmez, bu yüzden en az iki basamak sonsuz kez görünür. Ama 7 basamağının sonsuz kez göründüğünü kimse ispatlamadı. Mathlib, @thm:pigeonhole-infinite teoremini `Finite.exists_infinite_fiber` olarak ifade eder.
 
 Diziler için teorem şöyle okunur.
 

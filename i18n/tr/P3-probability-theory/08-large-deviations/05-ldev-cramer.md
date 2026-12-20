@@ -18,7 +18,7 @@ elde edilir. $\mathbb{P}_\theta$ altında atışların beklenen değeri $0.6$ ve
 $$ \liminf_{n \to \infty} \frac1n \log \mathbb{P}(S_n \ge 0.6n) \ge -I - \theta\delta . $$
 Bu, her $\delta > 0$ için geçerlidir. Bu yüzden sol taraf en az $-I$ olur ve @eq:ldev-coin-limit bir kez daha hiçbir sayım yapmadan çıkar.
 
-@fig:ldev-proof içindeki resim fikri gösteriyor. Hilesiz madenî paranın dağılımı, bir $k$ noktasında, eğilmiş dağılımın o noktadaki değeri ile $W(k)$ ağırlığının çarpımıdır. $k = 60$ civarında eğilmiş dağılım büyüktür ve ağırlık, dar bir pencerede $1$'e yakın olan $e^{-\theta(k - 60)}$ çarpanına kadar $e^{-nI}$'dir.
+@fig:ldev-proof içindeki resim fikri gösteriyor. Hilesiz madenî paranın dağılımı, bir $k$ noktasında, eğilmiş dağılımın o noktadaki değeri ile $W(k)$ ağırlığının çarpımıdır. $k = 60$ civarında eğilmiş dağılım büyüktür ve ağırlık, dar bir pencerede $1$'e yakın olan $e^{-\theta(k - 60)}$ çarpanı farkıyla $e^{-nI}$'dir.
 
 ::: figure fig:ldev-proof {fig=p3-ldev-proof width=1.0 panels=2}
 $n = 100$ atış ve $x = 0.6$ için eğme yoluyla alt sınır. (a) $S_n$ dağılımı, hilesiz madenî para altında (noktalar) ve tura olasılığı $0.6$ olan eğilmiş para altında (daireler); taralı $60 \le k < 65$ penceresi eğilmiş dağılımın $0.364$ kütlesini tutar. (b) $\log_{10}$ ölçeğinde hilesiz madenî paranın dağılımı (noktalar), eğilmiş dağılım (daireler) ile $\log_{10} W(k)$ ağırlığının (çizgi) toplamıdır; ağırlık $k = 60$'ta $-nI(0.6)/\log 10 = -0.874$ değerindedir.

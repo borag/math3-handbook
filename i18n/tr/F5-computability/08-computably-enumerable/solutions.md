@@ -61,7 +61,7 @@ $x \mapsto x^2$ tamdır ve hesaplanabilirdir, bu yüzden biçim 3 uygulanır. $f
 :::
 
 ::: solution exr:cenum-injective
-$A$, tam ve hesaplanabilir bir $f$'nin görüntü kümesi olsun. $h(n) = f(m)$ olsun; burada $m$, $f(m)$'in $h(0), \dots, h(n - 1)$ arasında olmadığı en küçük sayıdır. $A$ sonsuz olduğundan böyle bir $m$ vardır, bu yüzden $h$ tamdır, bire birdir ve $A$ üzerine örtendir. Sonlu h.s. kümeler bu biçimde değildir, çünkü $\mathbb{N}$ üzerinde bire bir bir fonksiyonun görüntü kümesi sonsuzdur.
+$A$, tam ve hesaplanabilir bir $f$'nin görüntü kümesi olsun. $h(n) = f(m)$ olsun; burada $m$, $f(m)$'in $h(0), \dots, h(n - 1)$ arasında olmadığı en küçük sayıdır. $A$ sonsuz olduğundan böyle bir $m$ vardır, bu yüzden $h$ tamdır, birebirdir ve $A$ üzerine örtendir. Sonlu h.s. kümeler bu biçimde değildir, çünkü $\mathbb{N}$ üzerinde birebir bir fonksiyonun görüntü kümesi sonsuzdur.
 :::
 
 ::: solution exr:cenum-dlo

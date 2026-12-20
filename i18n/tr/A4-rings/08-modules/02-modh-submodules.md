@@ -30,7 +30,7 @@ Bir alt modül testi geçer, çünkü $rn$ elemanını içerir ve toplamlar alt�
 :::
 
 ::: proposition prop:modh-kernel-image (Çekirdek ve görüntü)
-$\varphi: M \to N$ bir modül homomorfizması olsun. Çekirdeği $\ker \varphi = \{m \in M : \varphi(m) = 0\}$, $M$'nin bir alt modülüdür ve görüntüsü $\operatorname{im} \varphi = \varphi(M)$, $N$'nin bir alt modülüdür. $\varphi$ dönüşümü ancak ve ancak $\ker \varphi = 0$ ise bire birdir.
+$\varphi: M \to N$ bir modül homomorfizması olsun. Çekirdeği $\ker \varphi = \{m \in M : \varphi(m) = 0\}$, $M$'nin bir alt modülüdür ve görüntüsü $\operatorname{im} \varphi = \varphi(M)$, $N$'nin bir alt modülüdür. $\varphi$ dönüşümü ancak ve ancak $\ker \varphi = 0$ ise birebirdir.
 :::
 
 ::: proof
@@ -87,14 +87,14 @@ $M$ bir $R$-modül olsun.
 1. (Birinci.) $\varphi: M \to N$ bir homomorfizma olsun. O zaman $\bar\varphi(m + \ker\varphi) = \varphi(m)$ iyi tanımlı bir $M / \ker \varphi \to \operatorname{im} \varphi$ izomorfizmasıdır.
 2. (İkinci.) $A$ ve $B$, $M$'nin alt modülleri olsun. O zaman $A \cap B$, $A$'nın bir alt modülüdür ve $(A + B)/B \cong A/(A \cap B)$.
 3. (Üçüncü.) $N \subseteq L$, $M$'nin alt modülleri olsun. O zaman $L/N$, $M/N$'nin bir alt modülüdür ve $(M/N)/(L/N) \cong M/L$.
-4. (Karşılık.) $N$, $M$'nin bir alt modülü ve $\pi: M \to M/N$ bölüm dönüşümü olsun. O zaman $L \mapsto L/N = \pi(L)$, $N$'yi içeren $M$'nin $L$ alt modüllerinden $M/N$'nin alt modüllerine bire bir örten bir dönüşümdür ve tersi $L' \mapsto \pi^{-1}(L')$'dür. Bu dönüşüm kapsamaları korur.
+4. (Karşılık.) $N$, $M$'nin bir alt modülü ve $\pi: M \to M/N$ bölüm dönüşümü olsun. O zaman $L \mapsto L/N = \pi(L)$, $N$'yi içeren $M$'nin $L$ alt modüllerinden $M/N$'nin alt modüllerine birebir örten bir dönüşümdür ve tersi $L' \mapsto \pi^{-1}(L')$'dür. Bu dönüşüm kapsamaları korur.
 :::
 
 ::: proof
 1. Gruplar için birinci izomorfizma teoremi (A3, @thm:hom-first-isomorphism), $\bar\varphi$'nin $\operatorname{im}\varphi$ üzerine iyi tanımlı bir grup izomorfizması olduğunu söyler. Bu dönüşüm $R$-doğrusaldır: $\bar\varphi(r(m + \ker\varphi)) = \bar\varphi(rm + \ker\varphi) = \varphi(rm) = r\varphi(m)$.
 2. $\psi: A \to (A + B)/B$, $\psi(a) = a + B$ dönüşümü bir homomorfizmadır. $(a + b) + B = a + B$ olduğundan örtendir. Çekirdeği $A \cap B$'dir. 1. maddeyi $\psi$'ye uygulayın.
 3. $\psi: M/N \to M/L$, $\psi(m + N) = m + L$ dönüşümü, $N \subseteq L$ olduğundan iyi tanımlıdır. Bu, örten bir homomorfizmadır ve çekirdeği, $m \in L$ olan $m + N$ yan kümelerinin kümesidir, yani $L/N$'dir. 1. maddeyi $\psi$'ye uygulayın.
-4. Gruplar için karşılık teoremi (A3, @thm:hom-correspondence) alt gruplar arasında bire bir örten dönüşümü verir ve bu dönüşüm kapsamaları korur. $L$ bir alt modülse $\pi(L)$ bir görüntü olduğu için alt modüldür. $L'$, $M/N$'nin bir alt modülüyse $\pi^{-1}(L')$ de bir alt modüldür: $m, m' \in \pi^{-1}(L')$ için $\pi(rm + m') = r\pi(m) + \pi(m') \in L'$. Böylece bu dönüşüm alt modülleri alt modüllerle eşleştirir.
+4. Gruplar için karşılık teoremi (A3, @thm:hom-correspondence) alt gruplar arasında birebir örten dönüşümü verir ve bu dönüşüm kapsamaları korur. $L$ bir alt modülse $\pi(L)$ bir görüntü olduğu için alt modüldür. $L'$, $M/N$'nin bir alt modülüyse $\pi^{-1}(L')$ de bir alt modüldür: $m, m' \in \pi^{-1}(L')$ için $\pi(rm + m') = r\pi(m) + \pi(m') \in L'$. Böylece bu dönüşüm alt modülleri alt modüllerle eşleştirir.
 :::
 
 $R = \mathbb{Z}$ için teorem, A3'ün değişmeli durumudur. Bir cisim için A2'nin teoremidir. $R$'nin bir $I$ ideali ve $R/I$ halkası için 1. madde, halkalar için birinci izomorfizma teoreminin toplamsal ve $R$-doğrusal kısmını verir ve çarpım, @thm:rquo-first-isomorphism teoremindeki gibi taşınır.

@@ -12,7 +12,7 @@ reviewed_by: ""
 - Kenarlarına göre bir üçgen eşkenar üçgen (üç kenarı eşit), ikizkenar üçgen (en az iki kenarı eşit) ya da çeşitkenar üçgen (hiçbir kenarı eşit değil) olur. Her eşkenar üçgen ikizkenardır.
 - İkizkenar üçgenin taban açıları eşittir (@prop:shp-iso-base). Eşkenar üçgenin her açısı $60^\circ$'dir (@prop:shp-equi-angles).
 - Açılarına göre bir üçgen dik üçgen (bir dik açısı var), dar açılı üçgen (üç açısı dar) ya da geniş açılı üçgen (bir açısı geniş) olur. Bir üçgenin en çok bir dik ya da geniş açısı olabilir (@prop:shp-one-large).
-- Dörtgenin dört kenarı vardır. Yamuğun en az bir çift paralel kenarı vardır, paralelkenarın iki çift paralel kenarı vardır. Eşkenar dörtgenin dört kenarı eşittir. Deltoitin yan yana iki çift eşit kenarı vardır.
+- Dörtgenin dört kenarı vardır. Yamuğun en az bir çift paralel kenarı vardır, paralelkenarın iki çift paralel kenarı vardır. Eşkenar dörtgenin dört kenarı eşittir. Deltoidin yan yana iki çift eşit kenarı vardır.
 - Paralelkenarda karşılıklı kenarlar eşittir ve karşılıklı açılar eşittir (@prop:shp-para-opposite).
 - Soy ağacı: her kare bir dikdörtgen ve bir eşkenar dörtgendir (@prop:shp-square-family), her dikdörtgen bir paralelkenardır (@prop:shp-rect-para), her eşkenar dörtgen bir paralelkenar ve bir deltoittir (@prop:shp-rhombus-para), her paralelkenar da bir yamuktur.
 - Köşegen, yan yana olmayan iki köşeyi birleştirir. $n$ köşeli bir çokgenin her köşesinden $n - 3$ köşegen çizilir.

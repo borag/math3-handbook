@@ -142,7 +142,7 @@ $\mathbb{Q}$ üzerinde $y^2 = x^3 + x + 1$ ve $y^2 = x^3 + 4x + 8$ eğrilerini a
 ::: solution exr:glaw-poincare
 (a) ve (b) Her $A$ ve $B$ için @exr:glaw-collinear-sum, $A * B = -(A + B)$ verir. Böylece şu eşitlik sağlanır:
 $$ P \oplus Q = T * (P * Q) = -\big( T - (P + Q) \big) = P + Q - T . $$
-$\varphi(P) = P - T$ bire bir örten dönüşümü $\varphi(P \oplus Q) = \varphi(P) + \varphi(Q)$ eşitliğini sağlar. Bu yüzden $\oplus$, sıfırı $T$ olan bir grup işlemidir ve $\varphi$ bir izomorfizmadır.
+$\varphi(P) = P - T$ birebir örten dönüşümü $\varphi(P \oplus Q) = \varphi(P) + \varphi(Q)$ eşitliğini sağlar. Bu yüzden $\oplus$, sıfırı $T$ olan bir grup işlemidir ve $\varphi$ bir izomorfizmadır.
 
 (c) $(E(\mathbb{Q}), \oplus)$ ve $(E(\mathbb{Q}), +)$ grupları izomorftur, bu yüzden aynı yapıya sahiptir ve aynı sayıda üretece ihtiyaç duyar.
 :::

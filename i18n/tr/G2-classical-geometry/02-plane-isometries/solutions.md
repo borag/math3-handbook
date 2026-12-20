@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:ipl-isometries
-1. Hayır. $(0, 0)$ ve $(0, 1)$ noktalarının uzaklığı $1$'dir, görüntüleri $(0, 0)$ ve $(0, 2)$ noktalarının uzaklığı ise $2$'dir. Dönüşüm doğrusal bir bire bir örten dönüşümdür, bu yüzden @lem:ipl-lines-to-lines lemmasının üç maddesini de sağlar. Lemma izometrileri karakterize etmez.
+1. Hayır. $(0, 0)$ ve $(0, 1)$ noktalarının uzaklığı $1$'dir, görüntüleri $(0, 0)$ ve $(0, 2)$ noktalarının uzaklığı ise $2$'dir. Dönüşüm doğrusal bir birebir örten dönüşümdür, bu yüzden @lem:ipl-lines-to-lines lemmasının üç maddesini de sağlar. Lemma izometrileri karakterize etmez.
 2. $f(3, 5) = (3, 5)$. Üç nokta aynı doğru üzerinde değildir, bu yüzden @thm:ipl-three-point gereğince $f$ özdeşlik dönüşümüdür.
 3. $Q - P = (2, 4)$ ve $\lVert Q \rVert^2 - \lVert P \rVert^2 = 34 - 2 = 32$. $2X \cdot (2, 4) = 32$ denklemi $x + 2y = 8$ olur. $(2, 3)$ orta noktası bu denklemi sağlar.
 :::

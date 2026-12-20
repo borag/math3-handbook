@@ -82,7 +82,7 @@ Her iyi sıralamanın sıra tipini verin.
 `examples/F3/cnf` paketini ya da kendi programınızı kullanın.
 
 1. $2$ ve $3$ sayılarının Goodstein dizilerini, her terimin $o_{k + 2}(g_k)$ ordinaliyle birlikte hesaplayın.
-2. $4$ sayısının Goodstein dizisinin ilk 12 terimini ve $g_9$ ile $g_{10}$ terimlerinin ordinallerini hesaplayın. Son rakam hangi terimlerde $0$ olur?
+2. $4$ sayısının Goodstein dizisinin ilk 12 terimini ve $g_9$ ile $g_{10}$ terimlerinin ordinallerini hesaplayın. Son basamak hangi terimlerde $0$ olur?
 3. $5$ sayısının dizisinin ilk 5 terimini ordinalleriyle birlikte hesaplayın.
 :::
 

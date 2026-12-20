@@ -11,7 +11,7 @@ reviewed_by: ""
 $M_n(D)$ matris halkaları basittir ve sol Artin halkasıdır. Wedderburn 1908'de sonlu boyutlu cebirler için başka halka olmadığını ispatladı [@wedderburn1908]. Artin bunu 1927'de sol ideallerde iki zincir koşulunu da sağlayan halkalara genişletti [@artin1927]. Hopkins sonradan azalan zincir koşulunun yeterli olduğunu gösterdi [@hopkins1939]. Bunu Bölüm 12 açıklar. Aşağıdaki ispat yalnızca bu koşulu kullanır.
 
 ::: theorem thm:artw-wedderburn (Wedderburn teoremi)
-$R$, sol Artin olan bir basit halka olsun. O zaman bir bölme halkası $D$ ve bir $n \geq 1$ tam sayısı için $R \cong M_n(D)$ olur. $n$ tam sayısı tektir ve $D$ izomorfizmaya kadar tektir.
+$R$, sol Artin olan bir basit halka olsun. O zaman bir bölme halkası $D$ ve bir $n \geq 1$ tam sayısı için $R \cong M_n(D)$ olur. $n$ tam sayısı tektir ve $D$ izomorfizma farkıyla tektir.
 :::
 
 İspat dört adımdan oluşur (@fig:artw-wedderburn-plan). $R$ halkasının bir minimal sol ideali $L$ vardır. Sonra ${}_R R$, $L$'nin kopyalarının toplamıdır. ${}_R R$'nin endomorfizmaları $R^{\mathrm{op}}$ halkasıdır ve $L^n$'nin endomorfizmaları matrislerdir.
@@ -31,7 +31,7 @@ Adım 4. $E = \operatorname{End}_R(L)$ olsun. Schur lemması (@thm:ssm-schur) ge
 $$ R^{\mathrm{op}} \cong \operatorname{End}_R({}_R R) \cong \operatorname{End}_R(L^n) \cong M_n(E) . $$
 Her iki tarafın karşıt halkasını alın. $A \mapsto A^{\mathsf{T}}$ devriği bir $M_n(E)^{\mathrm{op}} \cong M_n(E^{\mathrm{op}})$ izomorfizmasıdır, çünkü $E$'de hesaplanan $(AB)^{\mathsf{T}}$, $E^{\mathrm{op}}$'de hesaplanan $B^{\mathsf{T}} A^{\mathsf{T}}$'dir. Böylece $D = E^{\mathrm{op}}$ bir bölme halkası olmak üzere $R \cong M_n(D)$ olur.
 
-Teklik. $R \cong M_n(D) \cong M_m(D')$ olsun. @thm:artw-matrix-simple gereğince $R$'nin izomorfizmaya kadar tek bir basit modülü $S$ vardır ve $S \cong D^n$ olur. Bu modülün endomorfizma halkası $D^{\mathrm{op}}$'dir ve aynı zamanda $D'^{\mathrm{op}}$'dir, yani $D \cong D'$ olur. Sütunlar ${}_R R \cong S^n$ ve ${}_R R \cong S^m$ eşitliklerini verir. Jordan-Hölder teoremi (@thm:flen-jordan-holder) gereğince ${}_R R$'nin uzunluğu tektir, yani $n = m$ olur.
+Teklik. $R \cong M_n(D) \cong M_m(D')$ olsun. @thm:artw-matrix-simple gereğince $R$'nin izomorfizma farkıyla tek bir basit modülü $S$ vardır ve $S \cong D^n$ olur. Bu modülün endomorfizma halkası $D^{\mathrm{op}}$'dir ve aynı zamanda $D'^{\mathrm{op}}$'dir, yani $D \cong D'$ olur. Sütunlar ${}_R R \cong S^n$ ve ${}_R R \cong S^m$ eşitliklerini verir. Jordan-Hölder teoremi (@thm:flen-jordan-holder) gereğince ${}_R R$'nin uzunluğu tektir, yani $n = m$ olur.
 :::
 
 $R = M_2(\mathbb{Q})$ için ispat bildiğimiz şeyi geri verir. İlk sütun $L = C_1$ bir minimal sol idealdir, ${}_R R = C_1 \oplus C_2 \cong L^2$ olur ve $E = \operatorname{End}_R(L) \cong \mathbb{Q}$ olur. Böylece $n = 2$ ile $R \cong M_2(\mathbb{Q})$ bulunur.
@@ -61,7 +61,7 @@ $R$ bir basit halka, $L$ sıfırdan farklı bir sol ideal ve $E = \operatorname{
 :::
 
 ::: proof
-$\lambda$'nın çekirdeği iki yanlı bir idealdir. $1$'i içermez, çünkü $\lambda(1)$, $L \neq 0$ üzerinde birim dönüşümdür. Dolayısıyla çekirdek $0$'dır ve $\lambda$ bire birdir.
+$\lambda$'nın çekirdeği iki yanlı bir idealdir. $1$'i içermez, çünkü $\lambda(1)$, $L \neq 0$ üzerinde birim dönüşümdür. Dolayısıyla çekirdek $0$'dır ve $\lambda$ birebirdir.
 
 $x \in L$ için sağdan çarpma $\rho_x : L \to L$, $y \mapsto yx$, sol $R$-modüllerin bir dönüşümüdür, yani $\rho_x \in E$ olur. $\varphi \in \operatorname{End}_E(L)$ ve $l \in L$ olsun. $\varphi$, $\rho_x$ ile değiştiği için her $x \in L$ için $\varphi(lx) = \varphi(l)x$ olur, yani
 $$ \varphi \circ \lambda(l) = \lambda(\varphi(l)) . $$ {#eq:artw-rieffel}

@@ -34,7 +34,7 @@ Bir $T$ düzlem üçgenlemesindeki bir **konfigürasyon** (configuration), $T$'n
 
 Dört komşusu halka olan, derecesi 4 olan bir köşe, gördüğümüz gibi, indirgenebilir bir konfigürasyondur. İndirgenebilir konfigürasyonlardan oluşan kaçınılmaz bir küme dört renk teoremini ispatlar: en küçük bir karşı örnek konfigürasyonlardan birini içerirdi ve içeremez. Demek ki ispatın iki yarısı vardır. Biri kaçınılmaz bir küme bulur, öbürü bu kümenin her konfigürasyonunun indirgenebilir olduğunu kontrol eder.
 
-İndirgenebilirliği kontrol etmek için, renklerin yeniden adlandırılmasına kadar, $R$ halkasının 4-boyamaları alınır. $R$'nin dışının zorlayabileceği her boyama, belki $R$'nin dışında yapılan Kempe zinciri değişimlerinden sonra, içeriye genişletilebilmelidir. Uzunluğu $k$ olan bir halkanın $3^k + 3(-1)^k$ boyaması vardır, bu yüzden bu yarıyı bir bilgisayar yapar.
+İndirgenebilirliği kontrol etmek için, renklerin yeniden adlandırılması farkıyla, $R$ halkasının 4-boyamaları alınır. $R$'nin dışının zorlayabileceği her boyama, belki $R$'nin dışında yapılan Kempe zinciri değişimlerinden sonra, içeriye genişletilebilmelidir. Uzunluğu $k$ olan bir halkanın $3^k + 3(-1)^k$ boyaması vardır, bu yüzden bu yarıyı bir bilgisayar yapar.
 
 ## Yük boşaltma
 

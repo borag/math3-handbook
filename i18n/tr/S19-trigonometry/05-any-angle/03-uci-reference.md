@@ -65,7 +65,7 @@ $\theta$ bir bölgede bulunsun ve referans açısı $\theta'$ olsun. O zaman $\s
 :::
 
 ::: proof
-@prop:uci-bounds uyarınca $0^\circ < \theta < 360^\circ$ alabiliriz. İkinci bölgede $\theta = 180^\circ - \theta'$, üçüncü bölgede $\theta = 180^\circ + \theta'$, dördüncü bölgede $\theta = -\theta' + 360^\circ$ olur ve bu açının değerleri $-\theta'$ açısının değerleridir. @thm:uci-symmetry uyarınca her durumda $\theta$ açısının sinüsü ve kosinüsü, işaret dışında $\theta'$ açısınınkilerle aynıdır. İşaret, @fig:uci-signs içindeki gibi, fonksiyonun $\theta$ açısının bölgesinde sahip olduğu işarettir. Tanjant kuralı bölmeyle elde edilir.
+@prop:uci-bounds uyarınca $0^\circ < \theta < 360^\circ$ alabiliriz. İkinci bölgede $\theta = 180^\circ - \theta'$, üçüncü bölgede $\theta = 180^\circ + \theta'$, dördüncü bölgede $\theta = -\theta' + 360^\circ$ olur ve bu açının değerleri $-\theta'$ açısının değerleridir. @thm:uci-symmetry uyarınca her durumda $\theta$ açısının sinüsü ve kosinüsü, işaret farkıyla $\theta'$ açısınınkilerle aynıdır. İşaret, @fig:uci-signs içindeki gibi, fonksiyonun $\theta$ açısının bölgesinde sahip olduğu işarettir. Tanjant kuralı bölmeyle elde edilir.
 :::
 
 Böylece üç adım herhangi bir değeri verir: bölgeyi bulun, referans açıyı bulun ve referans açının değerini bölgenin işaretiyle alın.

@@ -37,7 +37,7 @@ Bu $2^k - 1$ tane $Y_S$ biti, $k$ bitlik ikişerli bağımsız ailedir. $k = 2$ 
 ::: proof
 Tohumu $x = (B_1, \ldots, B_k)$ diye yazın; bu, $\{0, 1\}^k$ kümesinin düzgün seçilmiş bir noktasıdır. $2^k$ tohumun her birinin olasılığı $2^{-k}$'dır, bu yüzden her iddia bir tohum saymasıdır.
 
-Madde 1 için $i \in S$ alın. $B_i$ bitini değiştiren dönüşüm $\{0, 1\}^k$ kümesinin bire bir örten bir dönüşümüdür ve $Y_S$'yi değiştirir. Yani tohumların tam olarak yarısında $Y_S = 1$ olur.
+Madde 1 için $i \in S$ alın. $B_i$ bitini değiştiren dönüşüm $\{0, 1\}^k$ kümesinin birebir örten bir dönüşümüdür ve $Y_S$'yi değiştirir. Yani tohumların tam olarak yarısında $Y_S = 1$ olur.
 
 Madde 2 için kümeler farklıdır, bu yüzden birinde bulunan ve diğerinde bulunmayan bir eleman vardır. Diyelim ki $i \in S \setminus T$; diğer durum aynıdır. $Y_T$'nin her $b$ değeri için, $Y_T = b$ olan tohumlar $B_i$'nin değiştirilmesi altında kapalıdır, çünkü $i \notin T$. Bu tohumlarda $B_i$'nin değiştirilmesi $Y_S$'yi değiştirir, bu yüzden bunların yarısında $Y_S = 1$ olur. Madde 1 gereğince $Y_T = b$ olan $2^{k-1}$ tohum vardır, bu yüzden $(Y_S, Y_T)$'nin dört değerinin her birinin $2^{k-2}$ tohumu vardır. Bu, $\frac14 = \frac12 \cdot \frac12$ olasılığıdır.
 

@@ -10,7 +10,7 @@ $\langle a, b \mid a^2, b^3, (ab)^3 \rangle$ grubunun kaç elemanı vardır? Von
 
 ## Yan küme tabloları
 
-$S$ ve $R$ sonlu olmak üzere $G = \langle S \mid R \rangle$ olsun ve $H$, bazı $w_1, \dots, w_m$ kelimeleriyle üretilen alt grup olsun. $Hg$ sağ yan kümeleriyle çalışırız. Grup bunlara sağdan etki eder: $Hg$ yan kümesinin $x$ ile çarpımı $Hgx$ olur. $Hg \mapsto g^{-1} H$ dönüşümü sağ yan kümelerden sol yan kümelere bire bir örten bir fonksiyondur, bu yüzden $[G : H]$ tane sağ yan küme vardır.
+$S$ ve $R$ sonlu olmak üzere $G = \langle S \mid R \rangle$ olsun ve $H$, bazı $w_1, \dots, w_m$ kelimeleriyle üretilen alt grup olsun. $Hg$ sağ yan kümeleriyle çalışırız. Grup bunlara sağdan etki eder: $Hg$ yan kümesinin $x$ ile çarpımı $Hgx$ olur. $Hg \mapsto g^{-1} H$ dönüşümü sağ yan kümelerden sol yan kümelere birebir örten bir fonksiyondur, bu yüzden $[G : H]$ tane sağ yan küme vardır.
 
 Bir tablonun $i$ satırı ve $w = x_1 \cdots x_n$ kelimesi için, $w$'yi $i$'den okumak, önce $i \cdot x_1$ hücresini, sonra $(i \cdot x_1) \cdot x_2$ hücresini izlemek ve böyle sürdürmek demektir. Bittiği satıra $i \cdot w$ deriz.
 
@@ -25,7 +25,7 @@ $G = \langle S \mid R \rangle$ içinde $H$ için bir yan küme tablosu, $1, \dot
 Bir yan küme tablosu bulmaya **yan küme sayımı** (coset enumeration) denir. Tablo, $H$ alt grubunun Schreier çizgesinin liste olarak yazılmış hâlidir: her satır için bir köşe çizin ve $i$'den $i \cdot x$'e $x$ etiketli bir ok çizin. $H = \{e\}$ için bu, $G$'nin Cayley çizgesidir.
 
 ::: proposition prop:pres-todd-coxeter (Tablo yan kümeleri sayar)
-$G$ içinde $H$ için bir yan küme tablosunun satırları $1, \dots, N$ olsun. Her $i$ satırının bir $u_i$ kelimesi taşıdığını ve $u_1 = 1$ olduğunu varsayın. Ayrıca $i \cdot x = j$ olduğunda $G$ içinde her zaman $H u_i x = H u_j$ olsun. O zaman $N = [G : H]$ olur ve $i \mapsto H u_i$, satırlardan $H$'nin sağ yan kümelerine bire bir örten bir fonksiyondur.
+$G$ içinde $H$ için bir yan küme tablosunun satırları $1, \dots, N$ olsun. Her $i$ satırının bir $u_i$ kelimesi taşıdığını ve $u_1 = 1$ olduğunu varsayın. Ayrıca $i \cdot x = j$ olduğunda $G$ içinde her zaman $H u_i x = H u_j$ olsun. O zaman $N = [G : H]$ olur ve $i \mapsto H u_i$, satırlardan $H$'nin sağ yan kümelerine birebir örten bir fonksiyondur.
 :::
 
 ::: proof
@@ -33,7 +33,7 @@ $G$ içinde $H$ için bir yan küme tablosunun satırları $1, \dots, N$ olsun. 
 
 $\beta : Hg \mapsto 1 \cdot g$ dönüşümü iyi tanımlıdır: $h \in H$ için $1 \cdot (hg) = (1 \cdot h) \cdot g = 1 \cdot g$. 4. koşula göre örtendir. Dolayısıyla $N \leq [G : H]$.
 
-$\alpha : i \mapsto H u_i$ dönüşümü örtendir. $g = x_1 \cdots x_n$ olsun, $i_0 = 1$ ve $i_k = i_{k-1} \cdot x_k$ alın. Varsayıma göre $H u_{i_k} = H u_{i_{k-1}} x_k$ olur, bu yüzden $H u_{i_n} = H u_1 x_1 \cdots x_n = Hg$. Böylece $[G : H] \leq N$. İki kümenin de $N$ elemanı vardır ve örten $\alpha$ bire bir örtendir.
+$\alpha : i \mapsto H u_i$ dönüşümü örtendir. $g = x_1 \cdots x_n$ olsun, $i_0 = 1$ ve $i_k = i_{k-1} \cdot x_k$ alın. Varsayıma göre $H u_{i_k} = H u_{i_{k-1}} x_k$ olur, bu yüzden $H u_{i_n} = H u_1 x_1 \cdots x_n = Hg$. Böylece $[G : H] \leq N$. İki kümenin de $N$ elemanı vardır ve örten $\alpha$ birebir örtendir.
 :::
 
 $u_i$ kelimeleri, her satırın neden bir yan kümeyi temsil ettiğini kaydeder. Aşağıdaki yöntem bunları ilerledikçe oluşturur ve bir hücreyi yalnızca $H u_i x = H u_j$ denkleminin $G$ içinde geçerli olduğu bilindiğinde doldurur.

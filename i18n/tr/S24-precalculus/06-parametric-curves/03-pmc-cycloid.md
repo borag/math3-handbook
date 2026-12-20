@@ -1,5 +1,5 @@
 ---
-title: "Sikloid"
+title: "Sikloit"
 source: content/S24-precalculus/06-parametric-curves/03-pmc-cycloid.md
 source_hash: "f5707c95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -8,8 +8,8 @@ reviewed_by: ""
 
 Şimdi bölümün ilk sorusunu cevaplayabiliriz. Bir tekerlek düz bir doğru boyunca yuvarlanıyor ve biz jantının üzerindeki bir noktayı izliyoruz.
 
-::: definition def:pmc-cycloid (Sikloid)
-Yarıçapı $r$ olan bir tekerlek bir doğru boyunca kaymadan yuvarlanır. Tekerleğin jantı üzerindeki bir noktanın çizdiği eğriye **sikloid** denir.
+::: definition def:pmc-cycloid (Sikloit)
+Yarıçapı $r$ olan bir tekerlek bir doğru boyunca kaymadan yuvarlanır. Tekerleğin jantı üzerindeki bir noktanın çizdiği eğriye **sikloit** denir.
 :::
 
 “Kaymadan” demek, tekerleğin patinaj yapmaması demektir: tekerleğin zeminde aldığı yolun uzunluğu, zemine değen jant uzunluğuna eşittir. Bu tek koşul bütün eğriyi belirler.
@@ -56,12 +56,12 @@ $OT = rt$ yuvarlanma koşulu, yalnızca $t$ radyan cinsinden olduğunda geçerli
 
 Merkezden $d$ uzaklıkta, bir jant telinin üzerine sabitlenmiş bir reflektör, dönme kısmında $r$ yerine $d$ olacak şekilde aynı biçimde hareket eder. Merkez yine $(rt, r)$ noktasındadır, bu yüzden nokta şurada bulunur:
 $$ x = rt - d\sin t, \qquad y = r - d\cos t. $$
-Böyle bir eğriye trokoid denir. @fig:pmc-trochoids iki türü gösteriyor.
+Böyle bir eğriye trokoit denir. @fig:pmc-trochoids iki türü gösteriyor.
 
 $d < r$ ise nokta jantın içindedir. Yüksekliği $r - d\cos t$, $r - d > 0$ ile $r + d$ arasında kalır. Bu yüzden zemine hiç değmez ve yol düzgün bir dalgadır. $d > r$ ise nokta jantın dışındadır. Bu, trenin raylar üzerinde kalmasını sağlamak için rayın üst yüzeyinin altına uzanan bir tren tekerleğinin kenar çıkıntısı gibidir. Her dönüşün en alt noktasında nokta zeminin altındadır ve yolda ilmekler vardır.
 
 ::: figure fig:pmc-trochoids {fig=s24-pmc-trochoids width=0.95}
-$r = 1$ için tekerleğin iki dönüşünde çizilen iki trokoid. (a) $d = \frac{1}{2}$: bir jant teli üzerindeki nokta, zemine hiç ulaşmayan bir dalga çizer. (b) $d = \frac{3}{2}$: bir tren tekerleğinin kenar çıkıntısı üzerindeki nokta ilmekler çizer ve her dönüşün en altında rayın altına iner.
+$r = 1$ için tekerleğin iki dönüşünde çizilen iki trokoit. (a) $d = \frac{1}{2}$: bir jant teli üzerindeki nokta, zemine hiç ulaşmayan bir dalga çizer. (b) $d = \frac{3}{2}$: bir tren tekerleğinin kenar çıkıntısı üzerindeki nokta ilmekler çizer ve her dönüşün en altında rayın altına iner.
 :::
 
 Her ilmekte nokta geriye doğru, trenin hareketinin tersine gider. Bunu $t = 0$ yakınında görmek için @thm:nfo-sinc sonucunu hatırlayın: küçük $t$ için $\sin t \approx t$. O zaman $x \approx rt - dt = (r - d)t$ olur. Bu, $d > r$ iken küçük $t > 0$ için negatiftir. Yani tren ileri giderken kenar çıkıntısının en alt kısmı geriye doğru gider. @sec:pmc-speed “geriye doğru gider” ifadesini bir hız vektörüyle kesin hâle getirir.

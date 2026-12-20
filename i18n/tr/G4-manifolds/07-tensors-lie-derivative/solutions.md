@@ -133,7 +133,7 @@ $X$ ile $Y$'yi değiştirip çıkarın. Ortadaki terimler sadeleşir ve geriye $
 :::
 
 ::: solution exr:tlie-riemann
-Riemann, $n - 1$ boyutlu bir manifoldu hareket ettirerek $n$ katlı genişlemiş bir manifold kurar; böylece bir nokta $n$ sayıyla belirlenir. Çizgi elemanı için $ds$'in $dx$'lerde birinci dereceden homojen olmasını ve bütün $dx$'ler işaret değiştirdiğinde değişmemesini ister. Böyle en basit ifade, her yerde pozitif olan bir kuadratik formun, $\sum g_{ij} \, dx^i \, dx^j$'nin karekökü, yani bir Riemann metriğidir. Bir sonraki durum olarak dördüncü dereceden bir formun dördüncü kökünü anar ve onu bir kenara bırakır. Formda $n(n + 1)/2$ fonksiyon vardır ve bir koordinat değişimi bunlardan $n$ tanesini seçebilir. Böylece her noktada $n(n - 1)/2$ sayı kalır. Riemann bu sayıların, noktada $n(n - 1)/2$ yüzey yönündeki eğrilikler olduğunu gösterir. Bir yüzey yönündeki eğrilik, o yönde başlayan geodeziklerin oluşturduğu yüzeyin Gauss eğriliğidir.
+Riemann, $n - 1$ boyutlu bir manifoldu hareket ettirerek $n$ katlı genişlemiş bir manifold kurar; böylece bir nokta $n$ sayıyla belirlenir. Çizgi elemanı için $ds$'in $dx$'lerde birinci dereceden homojen olmasını ve bütün $dx$'ler işaret değiştirdiğinde değişmemesini ister. Böyle en basit ifade, her yerde pozitif olan bir kuadratik formun, $\sum g_{ij} \, dx^i \, dx^j$'nin karekökü, yani bir Riemann metriğidir. Bir sonraki durum olarak dördüncü dereceden bir formun dördüncü kökünü anar ve onu bir kenara bırakır. Formda $n(n + 1)/2$ fonksiyon vardır ve bir koordinat değişimi bunlardan $n$ tanesini seçebilir. Böylece her noktada $n(n - 1)/2$ sayı kalır. Riemann bu sayıların, noktada $n(n - 1)/2$ yüzey yönündeki eğrilikler olduğunu gösterir. Bir yüzey yönündeki eğrilik, o yönde başlayan jeodeziklerin oluşturduğu yüzeyin Gauss eğriliğidir.
 :::
 
 ::: solution exr:tlie-killing
@@ -143,7 +143,7 @@ Sınır için $Y_j = \sum_l g_{jl} X^l$ alın. Çarpım kuralı gereğince @eq:t
 
 Haritada pürüzsüz bir $c$ eğrisi boyunca $z(s) = (Y(c(s)), DY(c(s)))$, $z' = M(s) z$ doğrusal sistemini çözer. $z(0) = 0$ ise çözümlerin tekliği gereğince $z = 0$'dır. $p$ çevresindeki bir harita yuvarının her noktasına bir doğru parçasıyla ulaşılır, dolayısıyla yuvar üzerinde $X = 0$'dır. Demek ki yakınında $X = 0$ olan noktaların kümesi açıktır. Bu küme kapalıdır da: kümenin bir $q$ yığılma noktasında süreklilikten $X(q) = 0$ ve $DX(q) = 0$'dır ve argüman $q$'da uygulanır. $M$ bağlantılı olduğundan $M$ üzerinde $X = 0$'dır.
 
-Böylece $X \mapsto (Y(p), DY(p))$ doğrusal dönüşümü Killing alanları üzerinde bire birdir. Denklem, $DY(p)$'nin simetrik kısmının $Y(p)$ ile belirlendiğini söyler. Dolayısıyla görüntü, boyutu $n + n(n - 1)/2 = n(n + 1)/2$ olan bir uzayda yer alır.
+Böylece $X \mapsto (Y(p), DY(p))$ doğrusal dönüşümü Killing alanları üzerinde birebirdir. Denklem, $DY(p)$'nin simetrik kısmının $Y(p)$ ile belirlendiğini söyler. Dolayısıyla görüntü, boyutu $n + n(n - 1)/2 = n(n + 1)/2$ olan bir uzayda yer alır.
 :::
 
 ::: solution exr:tlie-compute

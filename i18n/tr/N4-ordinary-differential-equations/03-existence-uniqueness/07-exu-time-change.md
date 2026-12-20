@@ -13,7 +13,7 @@ Bir yörünge $W$ içinde bir eğridir ve zaman onun üzerindeki bir parametredi
 ::: proposition prop:exu-time-change (Pozitif bir çarpan yörüngeleri korur)
 $\mathbf{f} \colon W \to \mathbb{R}^n$ ve $g \colon W \to (0, \infty)$ yerel Lipschitz olsun ve $\varphi$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ sisteminin akışı olsun. $\mathbf{y}$, $J_g$ aralığında şu problemin maksimal çözümü olsun:
 $$ \mathbf{y}' = g(\mathbf{y}) \, \mathbf{f}(\mathbf{y}) , \qquad \mathbf{y}(0) = \boldsymbol{\xi} , $$ {#eq:exu-time-changed}
-$s(t) = \int_0^t g(\mathbf{y}(r)) \, dr$ olsun. O zaman $s$, $J_g$ aralığından $J(\boldsymbol{\xi})$ aralığına giden artan, bire bir ve örten bir dönüşümdür ve her $t \in J_g$ için $\mathbf{y}(t) = \varphi_{s(t)}(\boldsymbol{\xi})$ olur. Yani iki sistemin yörüngeleri aynıdır ve hareket yönü de aynıdır.
+$s(t) = \int_0^t g(\mathbf{y}(r)) \, dr$ olsun. O zaman $s$, $J_g$ aralığından $J(\boldsymbol{\xi})$ aralığına giden artan, birebir ve örten bir dönüşümdür ve her $t \in J_g$ için $\mathbf{y}(t) = \varphi_{s(t)}(\boldsymbol{\xi})$ olur. Yani iki sistemin yörüngeleri aynıdır ve hareket yönü de aynıdır.
 :::
 
 ::: proof
@@ -21,7 +21,7 @@ $g\mathbf{f}$ çarpımı yerel Lipschitz'tir, çünkü kompakt bir küme üzerin
 $$ \mathbf{z}'(\sigma) = \mathbf{y}'(\tau(\sigma)) \, \tau'(\sigma) = g(\mathbf{z}) \, \mathbf{f}(\mathbf{z}) \cdot \frac{1}{g(\mathbf{z})} = \mathbf{f}(\mathbf{z}(\sigma)) , $$
 ayrıca $\mathbf{z}(0) = \boldsymbol{\xi}$ olur. @thm:exu-maximal gereğince $I \subseteq J(\boldsymbol{\xi})$ ve $\mathbf{z}(\sigma) = \varphi_\sigma(\boldsymbol{\xi})$ elde ederiz. $\sigma = s(t)$ alınırsa bu, $\mathbf{y}(t) = \varphi_{s(t)}(\boldsymbol{\xi})$ demektir.
 
-Ters kapsama için $J(\boldsymbol{\xi})$ üzerinde $\sigma \mapsto \varphi_\sigma(\boldsymbol{\xi})$ çözümünden başlayalım ve zamanı $1/g$ çarpanıyla değiştirelim. Aynı hesap, $\boldsymbol{\xi}$ noktasından geçen ve $I'$ aralığında tanımlı olan @eq:exu-time-changed sisteminin bir çözümünü verir. Ayrıca $J(\boldsymbol{\xi})$ aralığından $I'$ aralığına giden artan, bire bir ve örten bir $\sigma \mapsto t(\sigma)$ dönüşümü verir; bu çözümün $t(\sigma)$ anındaki değeri $\varphi_\sigma(\boldsymbol{\xi})$ olur. @thm:exu-maximal gereğince $I' \subseteq J_g$ ve çözüm orada $\mathbf{y}$'dir. O zaman $\frac{d}{d\sigma} s(t(\sigma)) = g(\varphi_\sigma(\boldsymbol{\xi})) \cdot 1/g(\varphi_\sigma(\boldsymbol{\xi})) = 1$ olur, dolayısıyla $s(t(\sigma)) = \sigma$ ve $\sigma \in I$ bulunur. Yani $I = J(\boldsymbol{\xi})$ olur.
+Ters kapsama için $J(\boldsymbol{\xi})$ üzerinde $\sigma \mapsto \varphi_\sigma(\boldsymbol{\xi})$ çözümünden başlayalım ve zamanı $1/g$ çarpanıyla değiştirelim. Aynı hesap, $\boldsymbol{\xi}$ noktasından geçen ve $I'$ aralığında tanımlı olan @eq:exu-time-changed sisteminin bir çözümünü verir. Ayrıca $J(\boldsymbol{\xi})$ aralığından $I'$ aralığına giden artan, birebir ve örten bir $\sigma \mapsto t(\sigma)$ dönüşümü verir; bu çözümün $t(\sigma)$ anındaki değeri $\varphi_\sigma(\boldsymbol{\xi})$ olur. @thm:exu-maximal gereğince $I' \subseteq J_g$ ve çözüm orada $\mathbf{y}$'dir. O zaman $\frac{d}{d\sigma} s(t(\sigma)) = g(\varphi_\sigma(\boldsymbol{\xi})) \cdot 1/g(\varphi_\sigma(\boldsymbol{\xi})) = 1$ olur, dolayısıyla $s(t(\sigma)) = \sigma$ ve $\sigma \in I$ bulunur. Yani $I = J(\boldsymbol{\xi})$ olur.
 :::
 
 Yeni zaman $s$, çözümün eski sistemin yörüngesi boyunca ne kadar ilerlediğini ölçer. $g$ büyükken yeni sistem hızlı, $g$ küçükken yavaş işler. Maksimal aralıklar değişir ama yörüngeler değişmez.

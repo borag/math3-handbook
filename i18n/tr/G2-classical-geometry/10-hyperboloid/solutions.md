@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:hyb-lorentz-group
 1. $J^{\mathsf{T}} J J = J$ olduğundan $J$, $\mathrm{O}(2,1)$ içindedir. $a_{33} = -1$ elemanı negatiftir, bu yüzden $J$, $\mathrm{O}^+(2,1)$ içinde değildir.
 2. $\operatorname{diag}(1, -1, 1)$ ve çarpım $\operatorname{diag}(-1, -1, 1) = R_\pi$ olur.
-3. $(\sinh 2, 0, \cosh 2 - 1) = 2 \sinh 1 \, (\cosh 1, 0, \sinh 1)$ vektörü, işarete kadar $n = (\cosh 1, 0, \sinh 1)$ verir.
+3. $(\sinh 2, 0, \cosh 2 - 1) = 2 \sinh 1 \, (\cosh 1, 0, \sinh 1)$ vektörü, işaret farkıyla $n = (\cosh 1, 0, \sinh 1)$ verir.
 :::
 
 ::: answer chk:hyb-classification

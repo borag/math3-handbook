@@ -59,12 +59,12 @@ Teorem, $\chi_T$ ve $m_T$ polinomlarını bir Jordan biçiminden okumamızı sa�
 Her $A$ karmaşık kare matrisi bir Jordan matrisine benzerdir: tersinir bir karmaşık $S$ ve bir Jordan matrisi $J$ için $A = S J S^{-1}$.
 :::
 
-Bir Jordan tabanı tek olmaktan çok uzaktır. @ex:jor-chains örneğinde $e_1$ yerine $e_1 + e_4$ ya da $2 e_1$ alabiliriz ve $3$ uzunluğunda başka bir zincir elde ederiz. Blokların sırası da serbesttir. Kısım 6.5, blokların kendilerinin değişmediğini ispatlar: sıraları dışında yalnızca $T$'ye bağlıdırlar.
+Bir Jordan tabanı tek olmaktan çok uzaktır. @ex:jor-chains örneğinde $e_1$ yerine $e_1 + e_4$ ya da $2 e_1$ alabiliriz ve $3$ uzunluğunda başka bir zincir elde ederiz. Blokların sırası da serbesttir. Kısım 6.5, blokların kendilerinin değişmediğini ispatlar: sıraları farkıyla yalnızca $T$'ye bağlıdırlar.
 
 ::: pitfall pit:jor-ones-position (Birler üstte ya da altta)
 Bu kitap $J_k(\lambda)$ bloğunun birlerini köşegenin üstüne koyar. Bazı kitaplar onları altına koyar. İki gösterim, tabanın ters çevrilmesiyle birbirinden ayrılır: $P$, $e_1, \dots, e_k$ sırasını ters çevirirse $P^{-1} J_k(\lambda) P$ matrisinin birleri köşegenin altındadır. Bir gösterimdeki teorem, bu taban değişiminden sonra öbüründe de geçerlidir.
 :::
 
 ::: check chk:jor-existence
-$\chi = (x - 1)^3 (x + 2)^2$ ve $m = (x - 1)^2 (x + 2)$ olan bir Jordan matrisi yazın. Blokların sırası dışında tek midir?
+$\chi = (x - 1)^3 (x + 2)^2$ ve $m = (x - 1)^2 (x + 2)$ olan bir Jordan matrisi yazın. Blokların sırası farkıyla tek midir?
 :::

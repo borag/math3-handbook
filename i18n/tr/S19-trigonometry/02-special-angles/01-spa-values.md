@@ -51,7 +51,7 @@ Kökün altındaki sayılar 1, 2, 3 diye artar. Kosinüsler, @prop:rtt-complemen
 @fig:spa-quarter örüntüyü tek bir resimde gösteriyor. Hipotenüsü 1 olan üç üçgeni, açıları aynı $O$ noktasında olacak biçimde üst üste koyun. Hipotenüslerin uçları yarıçapı 1 olan bir çember üzerinde bulunur. Yükseklikler sinüslerdir ve @prop:rtt-increasing önermesinin dediği gibi açıyla birlikte büyür.
 
 ::: figure fig:spa-quarter {fig=s19-spa-quarter width=0.55}
-Yarıçapı 1 ve merkezi $O$ olan bir çeyrek çember. $30^\circ$, $45^\circ$ ve $60^\circ$ doğrultularındaki yarıçaplar üç dik üçgenin hipotenüsleridir. Yükseklikleri $\frac{\sqrt1}{2}$, $\frac{\sqrt2}{2}$ ve $\frac{\sqrt3}{2}$'dir, yani üç açının sinüsleridir.
+Yarıçapı 1 ve merkezi $O$ olan bir çeyrek çember. $30^\circ$, $45^\circ$ ve $60^\circ$ yönlerindeki yarıçaplar üç dik üçgenin hipotenüsleridir. Yükseklikleri $\frac{\sqrt1}{2}$, $\frac{\sqrt2}{2}$ ve $\frac{\sqrt3}{2}$'dir, yani üç açının sinüsleridir.
 :::
 
 Örüntünün kuralı diğer açılara basit biçimde devam etmez. $75^\circ$ açısının sinüsü $\frac{\sqrt4}{2} = 1$ değildir. Gerçek değerini Kısım 3 bulur.

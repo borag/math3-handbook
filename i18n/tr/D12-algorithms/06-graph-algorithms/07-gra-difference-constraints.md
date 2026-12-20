@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir görev planı, “2. görev 1. görevden en çok 3 saat sonra başlar” ve “4. görev 2. görevden en az 3 saat önce başlar” gibi kurallar koyar. $x_i$, $i$ numaralı görevin başlangıcı olsun. Bu kurallar $x_2 - x_1 \le 3$ ve $x_4 - x_2 \le -3$ biçiminde yazılır. **Fark kısıtları sistemi** (system of difference constraints), $x_1, \dots, x_n$ bilinmeyenlerinde, $b$ gerçel sayılar olmak üzere $x_j - x_i \le b$ biçimindeki eşitsizliklerden oluşan sonlu bir kümedir. $x$ bir çözümse, her $c$ sabiti için $x + c$ de çözümdür, çünkü farklar değişmez.
+Bir görev planı, “2. görev 1. görevden en çok 3 saat sonra başlar” ve “4. görev 2. görevden en az 3 saat önce başlar” gibi kurallar koyar. $x_i$, $i$ numaralı görevin başlangıcı olsun. Bu kurallar $x_2 - x_1 \le 3$ ve $x_4 - x_2 \le -3$ biçiminde yazılır. **Fark kısıtları sistemi** (system of difference constraints), $x_1, \dots, x_n$ bilinmeyenlerinde, $b$ gerçek sayılar olmak üzere $x_j - x_i \le b$ biçimindeki eşitsizliklerden oluşan sonlu bir kümedir. $x$ bir çözümse, her $c$ sabiti için $x + c$ de çözümdür, çünkü farklar değişmez.
 
 Kısıt çizgesinde her bilinmeyen için bir $v_i$ köşesi vardır. Her $x_j - x_i \le b$ kısıtı için ağırlığı $b$ olan bir $(v_i, v_j)$ yayı vardır. Ayrıca fazladan bir $v_0$ köşesi vardır ve bu köşeden her $v_i$ köşesine ağırlığı 0 olan bir $(v_0, v_i)$ yayı gider. $x_j \le x_i + b$ eşitsizliği, $\delta(v_0, v_j) \le \delta(v_0, v_i) + w(v_i, v_j)$ üçgen eşitsizliğinin biçimindedir ve bütün fikir budur.
 

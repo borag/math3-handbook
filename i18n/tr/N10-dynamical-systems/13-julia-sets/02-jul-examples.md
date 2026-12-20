@@ -26,7 +26,7 @@ $c = 0$ olsun, yani $f(z) = z^2$.
 
 Böylece çemberin içindeki her yörünge $0$ sabit noktasına yakınsar, dışındaki her yörünge $\infty$'a ıraksar. Çember üzerinde ise dönüşüm, @def:chao-devaney anlamında kaotik olan ikiye katlama dönüşümüdür. Çember, iki tür yörüngenin buluştuğu yerdir. $z$'nin çemberden küçük bir sapması kaderini belirler. Bu sırada $|f^n(z)|$ modülleri $2^n$ hızıyla birbirinden ayrılır. @fig:jul-circle içindeki resim iki taraftaki yörüngeleri gösterir.
 
-İkiye katlama dönüşümünün bir kodu vardır. $t \in [0, 1)$ sayısını ikilik düzende $t = 0.t_1 t_2 t_3 \ldots$ diye yazın. O zaman $2t \bmod 1 = 0.t_2 t_3 \ldots$ olur. Yani $J_0$ üzerinde $f$ ilk rakamı siler. Bu, rakam dizisi üzerinde @def:symb-shift ile verilen kaydırmadır. Kod bir eşleniklik değildir: diyadik açıların iki açılımı vardır, örneğin $0.1000\ldots = 0.0111\ldots$. Dizilerden çembere giden dönüşüm bu çiftleri yapıştırır. Periyodik noktalar, periyodik açılımı olan açılardır. Örneğin $1/7 = 0.001001\ldots$ açısının yörüngesi $1/7, 2/7, 4/7$ olup @fig:jul-circle içinde görünür.
+İkiye katlama dönüşümünün bir kodu vardır. $t \in [0, 1)$ sayısını ikilik düzende $t = 0.t_1 t_2 t_3 \ldots$ diye yazın. O zaman $2t \bmod 1 = 0.t_2 t_3 \ldots$ olur. Yani $J_0$ üzerinde $f$ ilk basamağı siler. Bu, basamak dizisi üzerinde @def:symb-shift ile verilen kaydırmadır. Kod bir eşleniklik değildir: diyadik açıların iki açılımı vardır, örneğin $0.1000\ldots = 0.0111\ldots$. Dizilerden çembere giden dönüşüm bu çiftleri yapıştırır. Periyodik noktalar, periyodik açılımı olan açılardır. Örneğin $1/7 = 0.001001\ldots$ açısının yörüngesi $1/7, 2/7, 4/7$ olup @fig:jul-circle içinde görünür.
 
 ::: figure fig:jul-circle {fig=n10-jul-circle panels=1 width=0.7}
 $z \mapsto z^2$ dönüşümünün yörüngeleri. $0.93\,e^{6\pi i/7}$ noktasından başlayınca modüller $0$'a küçülür, açılar bir turun $3/7$, $6/7$, $5/7$ değerlerinden geçer. $1.04\,e^{0.05 i}$ noktasından başlayınca modüller büyür, açılar ikiye katlanır. Çember üzerinde üçgen, $1/7$, $2/7$, $4/7$ açılarının çevrimini birleştirir.
@@ -39,13 +39,13 @@ $c = -2$ için kritik yörünge $0, -2, 2, 2, \ldots$ olur ve $2$ sabit noktası
 ::: theorem thm:jul-chebyshev (Chebyshev dönüşümü)
 $f(z) = z^2 - 2$ ve $h(w) = w + 1/w$ olsun.
 
-1. $h$, $\{ w : |w| > 1 \}$ kümesinden $\mathbb{C} \setminus [-2, 2]$ üzerine bire bir örten bir fonksiyondur ve $h(w^2) = f(h(w))$ olur.
+1. $h$, $\{ w : |w| > 1 \}$ kümesinden $\mathbb{C} \setminus [-2, 2]$ üzerine birebir örten bir fonksiyondur ve $h(w^2) = f(h(w))$ olur.
 2. $f(2\cos t) = 2\cos 2t$ olur, dolayısıyla $[-2, 2]$ değişmezdir.
 3. $K_{-2} = J_{-2} = [-2, 2]$.
 :::
 
 ::: proof
-1. Özdeşlik şudur: $h(w)^2 - 2 = w^2 + 2 + w^{-2} - 2 = h(w^2)$. $z$'yi sabitleyin. $h(w) = z$ denklemi $w^2 - zw + 1 = 0$ biçimindedir ve iki kökünün çarpımı $1$'dir. $t$ gerçek olmak üzere $z = 2\cos t$ ise kökler $e^{\pm it}$ olur ve ikisinin de modülü $1$'dir. Köklerden birinin modülü $1$ ise, diyelim $e^{it}$, o zaman $z = e^{it} + e^{-it} = 2\cos t$ olur. Dolayısıyla $z \notin [-2, 2]$ için hiçbir kökün modülü $1$ değildir ve çarpımları $1$ olduğundan köklerden tek birinin modülü $1$'den büyüktür. Bu, bire bir örtenliği verir.
+1. Özdeşlik şudur: $h(w)^2 - 2 = w^2 + 2 + w^{-2} - 2 = h(w^2)$. $z$'yi sabitleyin. $h(w) = z$ denklemi $w^2 - zw + 1 = 0$ biçimindedir ve iki kökünün çarpımı $1$'dir. $t$ gerçek olmak üzere $z = 2\cos t$ ise kökler $e^{\pm it}$ olur ve ikisinin de modülü $1$'dir. Köklerden birinin modülü $1$ ise, diyelim $e^{it}$, o zaman $z = e^{it} + e^{-it} = 2\cos t$ olur. Dolayısıyla $z \notin [-2, 2]$ için hiçbir kökün modülü $1$ değildir ve çarpımları $1$ olduğundan köklerden tek birinin modülü $1$'den büyüktür. Bu, birebir örtenliği verir.
 2. $4\cos^2 t - 2 = 2\cos 2t$.
 3. Madde 2 gereğince $[-2, 2]$ noktalarının yörüngeleri $[-2, 2]$ içinde kalır. $z \notin [-2, 2]$ ise $|w| > 1$ olacak biçimde $z = h(w)$ yazın. Madde 1 ve tümevarımla $f^n(z) = h(w^{2^n})$ olur ve $|h(w^{2^n})| \ge |w|^{2^n} - 1 \to \infty$ bulunur. Demek ki $K_{-2} = [-2, 2]$. Bu kümenin $\mathbb{C}$ içinde içi yoktur, bu yüzden sınırına eşittir.
 :::

@@ -12,7 +12,7 @@ Bölüm boyunca [pürüzsüz]{.idx}, $C^\infty$ sınıfından demektir. Sonuçla
 
 ## Bir yüzeyin açık kümeleri
 
-$S \subseteq \mathbb{R}^3$ olsun. $\mathbb{R}^3$'ün bir [[open-set|açık kümesi]] $V$ için $A = V \cap S$ ise $A \subseteq S$ kümesi [$S$'de açık]{.idx} olur. $A \subseteq \mathbb{R}^3$ kümesi üzerinde tanımlı bir $\mathbf{f} \colon A \to \mathbb{R}^k$ dönüşümü, her $\varepsilon > 0$ için, $\lVert \mathbf{q} - \mathbf{p} \rVert < \delta$ olan bütün $\mathbf{q} \in A$ noktalarında $\lVert \mathbf{f}(\mathbf{q}) - \mathbf{f}(\mathbf{p}) \rVert < \varepsilon$ olacak biçimde bir $\delta > 0$ varsa $\mathbf{p} \in A$ noktasında süreklidir; @def:continuous-rn içindeki gibi. Yalnızca $A$'nın noktaları sayılır. Öklid uzaylarının kümeleri arasında bir $\mathbf{f} \colon A \to B$ bire bir örten dönüşümü, $\mathbf{f}$ ve $\mathbf{f}^{-1}$ sürekliyse bir [homeomorfizma]{.idx}dır.
+$S \subseteq \mathbb{R}^3$ olsun. $\mathbb{R}^3$'ün bir [[open-set|açık kümesi]] $V$ için $A = V \cap S$ ise $A \subseteq S$ kümesi [$S$'de açık]{.idx} olur. $A \subseteq \mathbb{R}^3$ kümesi üzerinde tanımlı bir $\mathbf{f} \colon A \to \mathbb{R}^k$ dönüşümü, her $\varepsilon > 0$ için, $\lVert \mathbf{q} - \mathbf{p} \rVert < \delta$ olan bütün $\mathbf{q} \in A$ noktalarında $\lVert \mathbf{f}(\mathbf{q}) - \mathbf{f}(\mathbf{p}) \rVert < \varepsilon$ olacak biçimde bir $\delta > 0$ varsa $\mathbf{p} \in A$ noktasında süreklidir; @def:continuous-rn içindeki gibi. Yalnızca $A$'nın noktaları sayılır. Öklid uzaylarının kümeleri arasında bir $\mathbf{f} \colon A \to B$ birebir örten dönüşümü, $\mathbf{f}$ ve $\mathbf{f}^{-1}$ sürekliyse bir [homeomorfizma]{.idx}dır.
 
 ## Tanım
 
@@ -21,21 +21,21 @@ Her $\mathbf{p} \in S$ için, $\mathbf{p} \in V$ olan $\mathbb{R}^3$'ün bir $V$
 
 1. $\mathbf{x}$, $U$'dan $\mathbb{R}^3$'e bir dönüşüm olarak pürüzsüzdür;
 2. $\mathbf{x}$, $U$'dan $V \cap S$ üzerine bir homeomorfizmadır;
-3. her $\mathbf{q} \in U$ için $d\mathbf{x}_{\mathbf{q}} \colon \mathbb{R}^2 \to \mathbb{R}^3$ diferansiyeli bire birdir.
+3. her $\mathbf{q} \in U$ için $d\mathbf{x}_{\mathbf{q}} \colon \mathbb{R}^2 \to \mathbb{R}^3$ diferansiyeli birebirdir.
 :::
 
 ::: definition def:rsf-parametrization (Parametrizasyon ve koordinatlar)
 @def:rsf-regular-surface içindeki gibi bir $\mathbf{x}$ dönüşümüne $S$'nin bir **yüzey parametrizasyonu** (surface parametrization) denir. Buna **koordinat haritası** (coordinate chart) da denir. $\mathbf{x}(U) = V \cap S$ açık kümesi bir [koordinat komşuluğu]{.idx}dur ve $(u, v) = \mathbf{x}^{-1}(\mathbf{p})$, $\mathbf{p}$ noktasının koordinatlarıdır. Sabit bir $v_0$ için $u \mapsto \mathbf{x}(u, v_0)$ eğrisi bir [koordinat eğrisi]{.idx}dir, $v \mapsto \mathbf{x}(u_0, v)$ eğrisi de öyledir.
 :::
 
-@fig:rsf-opening içindeki resim bir simit üzerindeki bir koordinat komşuluğunu gösterir. $d\mathbf{x}_{\mathbf{q}}$'nun matrisi, sütunları $\mathbf{x}_u$ ve $\mathbf{x}_v$ olan $3 \times 2$ boyutlu [[jacobian-matrix|Jacobi matrisi]]dir. Bu matris, ancak ve ancak sütunlar doğrusal bağımsızsa, yani $\mathbf{x}_u \times \mathbf{x}_v \ne \mathbf{0}$ ise bire birdir. Demek ki koşul 3, $\mathbf{x}$'in N2 anlamında bir [[regular-surface-patch|regüler yüzey yaması]] olduğunu söyler: @def:normal-vector içindeki $\mathbf{x}_u \times \mathbf{x}_v$ normali hiçbir yerde $\mathbf{0}$ olmaz.
+@fig:rsf-opening içindeki resim bir simit üzerindeki bir koordinat komşuluğunu gösterir. $d\mathbf{x}_{\mathbf{q}}$'nun matrisi, sütunları $\mathbf{x}_u$ ve $\mathbf{x}_v$ olan $3 \times 2$ boyutlu [[jacobian-matrix|Jacobi matrisi]]dir. Bu matris, ancak ve ancak sütunlar doğrusal bağımsızsa, yani $\mathbf{x}_u \times \mathbf{x}_v \ne \mathbf{0}$ ise birebirdir. Demek ki koşul 3, $\mathbf{x}$'in N2 anlamında bir [[regular-surface-patch|regüler yüzey yaması]] olduğunu söyler: @def:normal-vector içindeki $\mathbf{x}_u \times \mathbf{x}_v$ normali hiçbir yerde $\mathbf{0}$ olmaz.
 
-Her koşulun bir görevi vardır. Koşul 1, $S$ üzerinde analiz yapmamızı sağlar. Koşul 3 her noktaya, $\mathbf{x}_u$ ve $\mathbf{x}_v$ ile gerilen bir teğet düzlem verir. Koşul 2 daha az göze çarpar. $\mathbf{x}$'i bire bir yapar ve kendi kendine yeniden yaklaşan bir yamayı yasaklar. $(0, 2\pi) \times \mathbb{R}$ üzerindeki $(\sin 2u, \sin u, v)$ dönüşümü pürüzsüz, bire bir ve regülerdir ve görüntüsü, sekiz rakamı biçimindeki bir eğri üzerine kurulan bir silindirdir. Ters dönüşümü, $u = \pi$ olan $(0, 0, v)$ noktalarında sürekli değildir, çünkü görüntünün bu noktalara yakın noktaları arasında $u$ değeri $0$'a ya da $2\pi$'ye yakın olanlar da vardır. @sec:rsf-change-of-parameters kısmında koşul 2, bir haritadan ötekine geçişi pürüzsüz yapar.
+Her koşulun bir görevi vardır. Koşul 1, $S$ üzerinde analiz yapmamızı sağlar. Koşul 3 her noktaya, $\mathbf{x}_u$ ve $\mathbf{x}_v$ ile gerilen bir teğet düzlem verir. Koşul 2 daha az göze çarpar. $\mathbf{x}$'i birebir yapar ve kendi kendine yeniden yaklaşan bir yamayı yasaklar. $(0, 2\pi) \times \mathbb{R}$ üzerindeki $(\sin 2u, \sin u, v)$ dönüşümü pürüzsüz, birebir ve regülerdir ve görüntüsü, sekiz rakamı biçimindeki bir eğri üzerine kurulan bir silindirdir. Ters dönüşümü, $u = \pi$ olan $(0, 0, v)$ noktalarında sürekli değildir, çünkü görüntünün bu noktalara yakın noktaları arasında $u$ değeri $0$'a ya da $2\pi$'ye yakın olanlar da vardır. @sec:rsf-change-of-parameters kısmında koşul 2, bir haritadan ötekine geçişi pürüzsüz yapar.
 
 Koşul 2 için bir test gerekir. Sonraki lemma en sık kullandığımız testi verir.
 
 ::: lemma lem:rsf-continuous-inverse (Sürekli bir dönüşümden sürekli bir ters)
-$U \subseteq \mathbb{R}^2$ açık olsun ve $\mathbf{x} \colon U \to \mathbb{R}^3$ sürekli ve bire bir olsun. $\mathbf{x}(U) \subseteq W$ olan $\mathbb{R}^3$'ün bir $W$ açık kümesi ve her $\mathbf{q} \in U$ için $\mathbf{g}(\mathbf{x}(\mathbf{q})) = \mathbf{q}$ olan sürekli bir $\mathbf{g} \colon W \to \mathbb{R}^2$ dönüşümü olsun. O zaman $\mathbf{x}^{-1} \colon \mathbf{x}(U) \to U$ süreklidir.
+$U \subseteq \mathbb{R}^2$ açık olsun ve $\mathbf{x} \colon U \to \mathbb{R}^3$ sürekli ve birebir olsun. $\mathbf{x}(U) \subseteq W$ olan $\mathbb{R}^3$'ün bir $W$ açık kümesi ve her $\mathbf{q} \in U$ için $\mathbf{g}(\mathbf{x}(\mathbf{q})) = \mathbf{q}$ olan sürekli bir $\mathbf{g} \colon W \to \mathbb{R}^2$ dönüşümü olsun. O zaman $\mathbf{x}^{-1} \colon \mathbf{x}(U) \to U$ süreklidir.
 :::
 
 ::: proof
@@ -77,7 +77,7 @@ $$ \mathbf{x}_u \cdot \mathbf{x}_v = 0 , \qquad \lVert \mathbf{x}_u \rVert = \lV
 :::
 
 ::: proof
-Üç koordinatın karelerinin toplamı $\big( 4r^2 + (r^2 - 1)^2 \big)/(r^2 + 1)^2 = 1$'dir, yani $\mathbf{x}(u, v) \in S^2$. Üçüncü koordinat $1$'den küçüktür, yani $\mathbf{x}(u, v) \ne \mathbf{n}$. $1 - z = 2/(r^2 + 1)$ olduğundan $\pi_{\mathbf{n}}(\mathbf{x}(u, v)) = (u, v)$ elde ederiz. Tersine, $\mathbf{p} \in S^2 \setminus \{\mathbf{n}\}$ için $\mathbf{x}(\pi_{\mathbf{n}}(\mathbf{p}))$ noktası hem $\mathbf{n}$ ile $\mathbf{p}$ üzerinden geçen doğru üzerindedir hem de $S^2$ üzerindedir. Bu doğru $S^2$ ile yalnızca $\mathbf{n}$ ve $\mathbf{p}$ noktalarında kesişir, bu yüzden $\mathbf{x}(\pi_{\mathbf{n}}(\mathbf{p})) = \mathbf{p}$ olur. Demek ki $\mathbf{x}$, $S^2$'de açık olan $S^2 \setminus \{\mathbf{n}\}$ kümesi üzerine tersi $\pi_{\mathbf{n}}$ olan bire bir örten bir dönüşümdür. @eq:rsf-stereo formülü, $\mathbb{R}^3$'ün $z < 1$ açık kümesinde süreklidir, bu yüzden @lem:rsf-continuous-inverse gereğince koşul 2 sağlanır.
+Üç koordinatın karelerinin toplamı $\big( 4r^2 + (r^2 - 1)^2 \big)/(r^2 + 1)^2 = 1$'dir, yani $\mathbf{x}(u, v) \in S^2$. Üçüncü koordinat $1$'den küçüktür, yani $\mathbf{x}(u, v) \ne \mathbf{n}$. $1 - z = 2/(r^2 + 1)$ olduğundan $\pi_{\mathbf{n}}(\mathbf{x}(u, v)) = (u, v)$ elde ederiz. Tersine, $\mathbf{p} \in S^2 \setminus \{\mathbf{n}\}$ için $\mathbf{x}(\pi_{\mathbf{n}}(\mathbf{p}))$ noktası hem $\mathbf{n}$ ile $\mathbf{p}$ üzerinden geçen doğru üzerindedir hem de $S^2$ üzerindedir. Bu doğru $S^2$ ile yalnızca $\mathbf{n}$ ve $\mathbf{p}$ noktalarında kesişir, bu yüzden $\mathbf{x}(\pi_{\mathbf{n}}(\mathbf{p})) = \mathbf{p}$ olur. Demek ki $\mathbf{x}$, $S^2$'de açık olan $S^2 \setminus \{\mathbf{n}\}$ kümesi üzerine tersi $\pi_{\mathbf{n}}$ olan birebir örten bir dönüşümdür. @eq:rsf-stereo formülü, $\mathbb{R}^3$'ün $z < 1$ açık kümesinde süreklidir, bu yüzden @lem:rsf-continuous-inverse gereğince koşul 2 sağlanır.
 
 Türevler şunlardır:
 $$ \mathbf{x}_u = \frac{2}{(1 + r^2)^2} \big( 1 - u^2 + v^2, \ -2uv, \ 2u \big) , \qquad \mathbf{x}_v = \frac{2}{(1 + r^2)^2} \big( -2uv, \ 1 + u^2 - v^2, \ 2v \big) . $$

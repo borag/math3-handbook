@@ -14,7 +14,7 @@ Weierstrass'ın $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ fonksiyonu, en b�
 
 “Küçük” sözcüğünün bir anlama ihtiyacı var. Her yuvar, kümeyi kesmeyen daha küçük bir yuvar içeriyorsa küme hiçbir yerde yoğun olmayan bir kümedir; hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimi ise birinci kategoriden bir kümedir. Baire teoremi, tam bir metrik uzayın birinci kategoriden olmadığını söyler: yoğun açık kümelerin sayılabilir bir kesişimi yoğundur. İspat, Bölüm 3'teki iç içe kapalı yuvarları kullanır.
 
-Teoremin birçok kullanımı vardır ve bölüm ilk kullanımları verir. İzole noktası olmayan tam bir uzay sayılamazdır. Rasyonel sayılar açık kümelerin sayılabilir bir kesişimi değildir, bu yüzden hiçbir fonksiyon rasyonel noktalarda sürekli ve irrasyonel noktalarda süreksiz olamaz. Weierstrass'ın kendi fonksiyonu için ispatı ve tipik fonksiyon için Banach'ın bir testere dişi akıl yürütmesi, hiçbir yerde türevlenemeyen fonksiyonların var olduğunu ve yoğun olduğunu gösterir. Sürekli fonksiyonların bir noktasal limiti, örneğin bir türev, noktaların çoğunda süreklidir. Son kısım, Banach ve Steinhaus'un düzgün sınırlılık ilkesini ispatlar ve bunu, Fourier serisi bir noktada ıraksayan sürekli bir fonksiyon bulmak için kullanır.
+Teoremin birçok kullanımı vardır ve bölüm ilk kullanımları verir. Yalıtılmış noktası olmayan tam bir uzay sayılamazdır. Rasyonel sayılar açık kümelerin sayılabilir bir kesişimi değildir, bu yüzden hiçbir fonksiyon rasyonel noktalarda sürekli ve irrasyonel noktalarda süreksiz olamaz. Weierstrass'ın kendi fonksiyonu için ispatı ve tipik fonksiyon için Banach'ın bir testere dişi akıl yürütmesi, hiçbir yerde türevlenemeyen fonksiyonların var olduğunu ve yoğun olduğunu gösterir. Sürekli fonksiyonların bir noktasal limiti, örneğin bir türev, noktaların çoğunda süreklidir. Son kısım, Banach ve Steinhaus'un düzgün sınırlılık ilkesini ispatlar ve bunu, Fourier serisi bir noktada ıraksayan sürekli bir fonksiyon bulmak için kullanır.
 
 ## Hedefler
 
@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir kümenin hiçbir yerde yoğun olmayan, birinci kategoriden ya da rezidüel olup olmadığına karar vermek ve kümeleri $G_\delta$ ya da $F_\sigma$ kümeleri olarak yazmak;
 - Baire kategori teoremini iç içe yuvarlarla ispatlamak ve onun yoğun açık kümelerle ve kapalı örtülerle verilen biçimlerini kullanmak;
-- izole noktası olmayan tam bir uzayın sayılamaz olduğunu ve rasyonel sayıların bir $G_\delta$ kümesi olmadığını göstermek;
+- yalıtılmış noktası olmayan tam bir uzayın sayılamaz olduğunu ve rasyonel sayıların bir $G_\delta$ kümesi olmadığını göstermek;
 - bir fonksiyonun süreklilik noktalarının bir $G_\delta$ kümesi oluşturduğunu ve sürekli fonksiyonların noktasal limitinin bir rezidüel küme üzerinde sürekli olduğunu ispatlamak;
 - Weierstrass fonksiyonunun türevinin olmadığını ve hiçbir yerde türevlenemeyen fonksiyonların $C[0, 1]$'in bir rezidüel kümesi olduğunu ispatlamak;
 - Weierstrass ve Takagi fonksiyonlarının fark bölümlerini birçok ölçekte bir programla hesaplamak;
@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 2'den iç, kapanış, yoğun kümeler ve izole noktalar gerekir (@def:mtop-interior, @def:mtop-closure, @def:mtop-dense, @def:mtop-isolated-point). Bölüm 3 ve 4'ten Cantor kesişim teoremi, $C[a, b]$'nin tamlığı ve Cantor kümesi gerekir (@thm:cmpl-cantor-intersection, @cor:cmpl-continuous-functions, @def:cpt-cantor-set). Bölüm 7'den Banach uzayları ve sınırlı doğrusal dönüşümler gerekir (@def:nsp-banach-space, @def:nsp-bounded-operator). N1'den Thomae ve Takagi fonksiyonları, M-testi ve Weierstrass yaklaşım teoremi gerekir (@prop:cont-thomae, @thm:fs-takagi-nowhere, @thm:weierstrass-m-test, @thm:weierstrass-approximation).
+Bölüm 2'den iç, kapanış, yoğun kümeler ve yalıtılmış noktalar gerekir (@def:mtop-interior, @def:mtop-closure, @def:mtop-dense, @def:mtop-isolated-point). Bölüm 3 ve 4'ten Cantor kesişim teoremi, $C[a, b]$'nin tamlığı ve Cantor kümesi gerekir (@thm:cmpl-cantor-intersection, @cor:cmpl-continuous-functions, @def:cpt-cantor-set). Bölüm 7'den Banach uzayları ve sınırlı doğrusal dönüşümler gerekir (@def:nsp-banach-space, @def:nsp-bounded-operator). N1'den Thomae ve Takagi fonksiyonları, M-testi ve Weierstrass yaklaşım teoremi gerekir (@prop:cont-thomae, @thm:fs-takagi-nowhere, @thm:weierstrass-m-test, @thm:weierstrass-approximation).

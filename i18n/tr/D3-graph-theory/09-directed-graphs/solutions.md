@@ -109,7 +109,7 @@ Demek ki her $v$ köşesinin $r$'den $v$'ye giden her yürüyüşün paritesi ol
 :::
 
 ::: solution exr:dig-insertion-count
-Algoritmayı sabitleyin ve onu $n$ köşe üzerindeki $n!$ geçişli turnuvada çalıştırın. Soruları ve cevapları bir ikili ağaç oluşturur ve her girdi bir yaprağa varır. Geçişli bir turnuvada tek Hamilton yolu, @exr:dig-unique-path gereğince turnuvanın sırasıdır. Farklı sıralar farklı yollar verir, bu yüzden $n!$ girdi $n!$ farklı yaprakta biter. Derinliği $d$ olan bir ikili ağacın en çok $2^d$ yaprağı vardır, bu yüzden $2^d \ge n!$ ve $d \ge \log_2 n!$. $\log_2 n! = n \log_2 n - O(n)$ olduğundan ikili ekleme, düşük mertebeli terimler dışında en iyisidir.
+Algoritmayı sabitleyin ve onu $n$ köşe üzerindeki $n!$ geçişli turnuvada çalıştırın. Soruları ve cevapları bir ikili ağaç oluşturur ve her girdi bir yaprağa varır. Geçişli bir turnuvada tek Hamilton yolu, @exr:dig-unique-path gereğince turnuvanın sırasıdır. Farklı sıralar farklı yollar verir, bu yüzden $n!$ girdi $n!$ farklı yaprakta biter. Derinliği $d$ olan bir ikili ağacın en çok $2^d$ yaprağı vardır, bu yüzden $2^d \ge n!$ ve $d \ge \log_2 n!$. $\log_2 n! = n \log_2 n - O(n)$ olduğundan ikili ekleme, düşük mertebeli terimler farkıyla en iyisidir.
 :::
 
 ::: solution exr:dig-robbins-paper

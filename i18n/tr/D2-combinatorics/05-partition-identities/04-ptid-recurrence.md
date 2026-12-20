@@ -98,7 +98,7 @@ $$ n e_n = -\sum_{i=0}^{n-1} e_i \, \sigma(n - i) , \qquad \text{yani} \qquad \s
 
 $n = 12$ için indirgeme bağıntısı şunu verir:
 $$ \sigma(12) = \sigma(11) + \sigma(10) - \sigma(7) - \sigma(5) + 12 = 12 + 18 - 8 - 6 + 12 = 28 , $$
-Gerçekten de $1 + 2 + 3 + 4 + 6 + 12 = 28$'dir. Euler bu sonuca sayıların son derece olağanüstü bir yasası dedi. İspat bunun neden geçerli olduğunu gösterir: $\sigma(n)$, $(q; q)_\infty$ çarpımının logaritmik türevi yoluyla işin içine girer ve beşgen sayı teoremi bu çarpımı seyrek yapar. T1, $\sigma(n)$ fonksiyonunu sayılar kuramının araçlarıyla inceler.
+Gerçekten de $1 + 2 + 3 + 4 + 6 + 12 = 28$'dir. Euler bu sonuca sayıların son derece olağanüstü bir yasası dedi. İspat bunun neden geçerli olduğunu gösterir: $\sigma(n)$, $(q; q)_\infty$ çarpımının logaritmik türevi yoluyla işin içine girer ve beşgen sayı teoremi bu çarpımı seyrek yapar. T1, $\sigma(n)$ fonksiyonunu sayı teorisinin araçlarıyla inceler.
 
 ::: check chk:ptid-recurrence
 1. D1 Bölüm 7'deki $p(0), \dots, p(12)$ değerlerinden $p(13)$ değerini hesaplayın.

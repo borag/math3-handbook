@@ -56,7 +56,7 @@ $R$'nin herhangi bir alt halkalar ailesinin kesişimi bir alt halkadır, çünk�
 $R$ halkasının merkezi $Z(R) = \{a \in R : \text{her } b \in R \text{ için } ab = ba\}$ kümesidir.
 :::
 
-Merkez bir alt halkadır. $1$'i içerir. $a$ ve $a'$ her $b$ ile değişiyorsa $(a - a')b = ab - a'b = ba - ba' = b(a - a')$ ve $(aa')b = a(ba') = (ab)a' = b(aa')$ olur. Yani $Z(R)$ alt halka testini geçer. $R$ halkası ancak ve ancak $Z(R) = R$ ise değişmelidir. $R^{\times}$ grubunun A3 anlamındaki merkezi başka bir kümedir: birimler grubunun [[center-of-group|merkezi]].
+Merkez bir alt halkadır. $1$'i içerir. $a$ ve $a'$ her $b$ ile değişiyorsa $(a - a')b = ab - a'b = ba - ba' = b(a - a')$ ve $(aa')b = a(ba') = (ab)a' = b(aa')$ olur. Yani $Z(R)$ alt halka testini geçer. $R$ halkası ancak ve ancak $Z(R) = R$ ise değişmelidir. $R^{\times}$ grubunun A3 anlamındaki merkezi başka bir kümedir: tersinir elemanlar grubunun [[center-of-group|merkezi]].
 
 ::: proposition prop:rng-matrix-center (Matris halkasının merkezi)
 $F$ bir cisim olsun ve $n \geq 1$ olsun. $M_n(F)$'nin merkezi, $c \in F$ için $cI_n$ skaler matrislerinin kümesidir.

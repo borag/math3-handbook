@@ -105,10 +105,10 @@ $\varphi(t) = t$ ve $\psi(t) = t^3$ dönüşümleri, $\mathbb{R}$'nin tanım kü
 :::
 
 ::: proof
-$\psi$ dönüşümü, sürekli tersi $t \mapsto t^{1/3}$ olan, $\mathbb{R}$'den $\mathbb{R}$'ye sürekli ve bire bir örten bir dönüşümdür, yani bir homeomorfizmadır ve $(\mathbb{R}, \psi)$ bir haritadır. Tek haritalı bir atlas pürüzsüz bir atlastır, çünkü bir haritanın kendisine geçiş dönüşümü birim dönüşümdür. $\varphi \circ \psi^{-1}(t) = t^{1/3}$ geçiş dönüşümünün $0$ noktasındaki fark bölümü $h^{1/3}/h = h^{-2/3}$'tür ve $h \to 0$ iken sınırlı değildir. Bu yüzden $0$ noktasında türevlenebilir değildir ve haritalar uyumlu değildir. @thm:smf-maximal-atlas gereğince iki maksimal atlas farklıdır.
+$\psi$ dönüşümü, sürekli tersi $t \mapsto t^{1/3}$ olan, $\mathbb{R}$'den $\mathbb{R}$'ye sürekli ve birebir örten bir dönüşümdür, yani bir homeomorfizmadır ve $(\mathbb{R}, \psi)$ bir haritadır. Tek haritalı bir atlas pürüzsüz bir atlastır, çünkü bir haritanın kendisine geçiş dönüşümü birim dönüşümdür. $\varphi \circ \psi^{-1}(t) = t^{1/3}$ geçiş dönüşümünün $0$ noktasındaki fark bölümü $h^{1/3}/h = h^{-2/3}$'tür ve $h \to 0$ iken sınırlı değildir. Bu yüzden $0$ noktasında türevlenebilir değildir ve haritalar uyumlu değildir. @thm:smf-maximal-atlas gereğince iki maksimal atlas farklıdır.
 :::
 
-@fig:smf-cube-root iki geçiş dönüşümünü gösteriyor. Küp kökün $0$ noktasında düşey bir teğeti vardır. İki yapı farklı harita kümeleridir, ama adların değiştirilmesi dışında aynı manifoldu verirler. Bölüm 2, $t \mapsto t^{1/3}$ dönüşümünün $\psi$ haritalı $\mathbb{R}$'den $\varphi$ haritalı $\mathbb{R}$'ye bir difeomorfizma olduğunu gösterir. Yani iki manifold difeomorfizma farkıyla aynıdır, tıpkı sayfa numaraları farklı olan bir kitabın iki nüshasının aynı kitap olması gibi.
+@fig:smf-cube-root iki geçiş dönüşümünü gösteriyor. Küp kökün $0$ noktasında düşey bir teğeti vardır. İki yapı farklı harita kümeleridir, ama adların değiştirilmesi farkıyla aynı manifoldu verirler. Bölüm 2, $t \mapsto t^{1/3}$ dönüşümünün $\psi$ haritalı $\mathbb{R}$'den $\varphi$ haritalı $\mathbb{R}$'ye bir difeomorfizma olduğunu gösterir. Yani iki manifold difeomorfizma farkıyla aynıdır, tıpkı sayfa numaraları farklı olan bir kitabın iki nüshasının aynı kitap olması gibi.
 
 ::: figure fig:smf-cube-root {fig=g4-smf-cube-root width=0.8}
 $\mathbb{R}$'nin $\varphi(t) = t$ ve $\psi(t) = t^3$ haritalarının geçiş dönüşümleri. (a) $\psi \circ \varphi^{-1}(t) = t^3$ pürüzsüzdür. (b) $\varphi \circ \psi^{-1}(t) = t^{1/3}$ dönüşümünün $0$ noktasında düşey bir teğeti vardır, bu yüzden pürüzsüz değildir.
@@ -133,7 +133,7 @@ Demek ki pürüzsüz geçiş dönüşümleri bir uzayı Hausdorff yapmaz. Bir p�
 ::: theorem thm:smf-chart-lemma (Pürüzsüz manifold harita lemması)
 $M$ bir küme, $\{ U_\alpha \}$ de $M$'nin alt kümelerinden oluşan ve $\varphi_\alpha \colon U_\alpha \to \mathbb{R}^n$ dönüşümleri olan bir aile olsun. Şunlar sağlansın:
 
-1. her $\varphi_\alpha$ bire bir olsun ve $\varphi_\alpha(U_\alpha)$, $\mathbb{R}^n$ içinde açık olsun;
+1. her $\varphi_\alpha$ birebir olsun ve $\varphi_\alpha(U_\alpha)$, $\mathbb{R}^n$ içinde açık olsun;
 2. her $\alpha$ ve $\beta$ için $\varphi_\alpha(U_\alpha \cap U_\beta)$ kümesi $\mathbb{R}^n$ içinde açık olsun;
 3. $U_\alpha \cap U_\beta \ne \emptyset$ olduğunda $\varphi_\beta \circ \varphi_\alpha^{-1} \colon \varphi_\alpha(U_\alpha \cap U_\beta) \to \varphi_\beta(U_\alpha \cap U_\beta)$ dönüşümü pürüzsüz olsun;
 4. $U_\alpha$ kümelerinden sayılabilir tanesi $M$'yi örtsün;

@@ -27,4 +27,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-F1'den Öklid'in asallar teoremi (@thm:infinitely-many-primes), [[binomial-coefficient|binom katsayıları]] ve binom teoremi (@thm:binomial-theorem) ile [[sieve-of-eratosthenes|Eratosthenes kalburu]] gerekir. Bu ciltten bir birimsel elemanın mertebesi (@def:ord-order, @prop:ord-divides), @prop:qres-primes-4k1 önermesindeki $\equiv 1 \pmod 4$ olan asallar ve Bölüm 5'ten von Mangoldt fonksiyonu $\Lambda$, Möbius ters çevirme formülü ve harmonik toplam (@lem:arf-harmonic) gerekir. Logaritma, her yerde doğal logaritmadır.
+F1'den Öklid'in asallar teoremi (@thm:infinitely-many-primes), [[binomial-coefficient|binom katsayıları]] ve binom teoremi (@thm:binomial-theorem) ile [[sieve-of-eratosthenes|Eratosthenes kalburu]] gerekir. Bu ciltten bir tersinir elemanın mertebesi (@def:ord-order, @prop:ord-divides), @prop:qres-primes-4k1 önermesindeki $\equiv 1 \pmod 4$ olan asallar ve Bölüm 5'ten von Mangoldt fonksiyonu $\Lambda$, Möbius ters çevirme formülü ve harmonik toplam (@lem:arf-harmonic) gerekir. Logaritma, her yerde doğal logaritmadır.

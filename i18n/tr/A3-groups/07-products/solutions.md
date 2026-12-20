@@ -92,7 +92,7 @@ reviewed_by: ""
 
 ::: solution exr:sdp-aut-v4
 1. Bir otomorfizma mertebeleri korur, bu yüzden mertebesi 2 olan üç elemanı kendi içlerine gönderir. Bu görüntülerle belirlenir, bu yüzden $\operatorname{Aut}(V_4)$, $S_3$ içine gömülür. Tersine, $\{a, b, c\}$ kümesinin farklı iki elemanının çarpımı üçüncüsüdür. $\pi(e) = e$ olan bir $\pi$ permütasyonu bu kuralı korur, bu yüzden bir homomorfizmadır. Dolayısıyla $\operatorname{Aut}(V_4) \cong S_3$.
-2. @chk:sdp-extensions uyarınca $S_4 \cong V \rtimes_\varphi H$ ve $H$, 4'ün sabitleyeni olup eşlemeyle etki eder. $h \in H$ elemanı $(1\ 2)(3\ 4)$ ile değişiyorsa $(h(1)\ h(2))(h(3)\ 4) = (1\ 2)(3\ 4)$ olur, bu yüzden $h(3) = 3$. Aynı biçimde $h$, 2 ve 1'i sabitler, yani $h = e$. Demek ki $H \to \operatorname{Aut}(V)$ bire birdir ve iki grubun da mertebesi 6 olduğu için örtendir.
+2. @chk:sdp-extensions uyarınca $S_4 \cong V \rtimes_\varphi H$ ve $H$, 4'ün sabitleyeni olup eşlemeyle etki eder. $h \in H$ elemanı $(1\ 2)(3\ 4)$ ile değişiyorsa $(h(1)\ h(2))(h(3)\ 4) = (1\ 2)(3\ 4)$ olur, bu yüzden $h(3) = 3$. Aynı biçimde $h$, 2 ve 1'i sabitler, yani $h = e$. Demek ki $H \to \operatorname{Aut}(V)$ birebirdir ve iki grubun da mertebesi 6 olduğu için örtendir.
 :::
 
 ::: solution exr:sdp-wreath-action
@@ -159,7 +159,7 @@ $i \neq j$ için $H_i \cap H_j$, $H_i \cap \prod_{l \neq i} H_l = \{e\}$ içinde
 ::: solution exr:sdp-schur-zassenhaus-abelian
 1. $s_Q$ ve $t_Q$ aynı yan kümede yer aldığı için $s_Q t_Q^{-1}$, $N$ içindedir. $N$ değişmeli olduğundan $\prod_Q s_Q t_Q^{-1} \cdot \prod_Q t_Q u_Q^{-1} = \prod_Q s_Q u_Q^{-1}$. $N$ normal olduğu için $nS$ kümesinin $n s_Q$ elemanı $n s_Q N = Q$ yan kümesindedir, bu yüzden $d(nS, S) = \prod_Q n = n^k$.
 2. $gQ$ yan kümesi $g s_Q$ elemanını içerir, bu yüzden $gS$ bir transversaldir. O zaman $d(gS, gT) = \prod_Q g s_Q t_Q^{-1} g^{-1} = g \, d(S, T) \, g^{-1}$, çünkü $g$ ile eşleme $N$ grubunun bir otomorfizmasıdır. 1. madde uyarınca bağıntı bir denklik bağıntısıdır ve $g$, denk transversalleri denk transversallere götürür.
-3. $n \mapsto n^k$ dönüşümü, değişmeli $N$ grubunun bir homomorfizmasıdır. $n^k = e$ ise $n$ elemanının mertebesi $\gcd(k, m) = 1$ sayısını böler. Demek ki $N$ üzerinde bire bir örtendir. $S$ ve $T$ transversalleri için $d(nS, T) = n^k d(S, T)$ ve bu, tek bir $n$ için $e$ olur. Demek ki tek bir $n$, $S$ sınıfını $T$ sınıfına götürür.
+3. $n \mapsto n^k$ dönüşümü, değişmeli $N$ grubunun bir homomorfizmasıdır. $n^k = e$ ise $n$ elemanının mertebesi $\gcd(k, m) = 1$ sayısını böler. Demek ki $N$ üzerinde birebir örtendir. $S$ ve $T$ transversalleri için $d(nS, T) = n^k d(S, T)$ ve bu, tek bir $n$ için $e$ olur. Demek ki tek bir $n$, $S$ sınıfını $T$ sınıfına götürür.
 4. 3. madde uyarınca $|N| = m$ sınıf vardır ve $G$ bunlar üzerinde geçişli etki eder. Bir sınıfın sabitleyeni $H$'nin mertebesi, yörünge-sabitleyen teoremi uyarınca $|G|/m = k$'dır ve $N$ serbest etki ettiği için $H \cap N = \{e\}$. Demek ki $|HN| = km = |G|$ ve $H$, $N$'nin bir tümleyenidir.
 :::
 

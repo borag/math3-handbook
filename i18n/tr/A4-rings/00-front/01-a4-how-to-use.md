@@ -14,7 +14,7 @@ Bu kitabın on bir bölümü, kısa başlıklarla, dört kesimde. Her kesim Kesi
 
 ## Neden okumalı
 
-Halka, toplama, çıkarma ve çarpma yapabildiğiniz bir kümedir. Tam sayılar, $n$ modülünde tam sayılar, polinomlar ve kare matrisler halkadır. Bu kitabın fikirleri hepsine aynı anda uygulanır. Bu fikirlerle kodlamanın ve kriptografinin kullandığı sonlu cisimleri kurabilir, bir polinomun çarpanları olup olmadığını test edebilirsiniz. Birçok denkliği birlikte çözebilir ve bir matrisin neden rasyonel kanonik biçimdeki tek bir matrise benzer olduğunu görebilirsiniz. Galois teorisi, cebirsel sayılar teorisi, cebirsel geometri ve cebirsel topoloji, halkalardan ve modüllerden başlar.
+Halka, toplama, çıkarma ve çarpma yapabildiğiniz bir kümedir. Tam sayılar, $n$ modülünde tam sayılar, polinomlar ve kare matrisler halkadır. Bu kitabın fikirleri hepsine aynı anda uygulanır. Bu fikirlerle kodlamanın ve kriptografinin kullandığı sonlu cisimleri kurabilir, bir polinomun çarpanları olup olmadığını test edebilirsiniz. Birçok denkliği birlikte çözebilir ve bir matrisin neden rasyonel kanonik biçimdeki tek bir matrise benzer olduğunu görebilirsiniz. Galois teorisi, cebirsel sayı teorisi, cebirsel geometri ve cebirsel topoloji, halkalardan ve modüllerden başlar.
 
 Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
@@ -33,7 +33,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, A3 Gruplar ve A2 İleri Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı halka teorisini isteyen yetişkinler için de yazılmıştır. İkinci yılın ikinci cebir kitabıdır. A5 Galois Teorisi, A6 Modüller, F6 Kategori Teorisi ve G5 Cebirsel Topoloji bu kitaptan başlar.
 
-A3'ün Bölüm 1 ile 3 arası ve Bölüm 8'i gerekir: gruplar, homomorfizmalar, bölüm grupları, izomorfizma teoremleri ve sonlu üreteçli değişmeli gruplar. A2'nin Bölüm 1, 2 ve 5 ile 7 arası gerekir: cisimler, bölüm uzayları, bir operatörün polinomları, minimal polinom, Jordan ve rasyonel kanonik biçimler. F1'in Bölüm 6 ile 9 arası da gerekir: denklik bağıntıları, bölünebilme, asallar ve denklikler. Birçok okur T1 Temel Sayılar Teorisi kitabını da okumuştur. Bu kitap ona dayanmaz, ama onunla nerede buluştuğunu söyler. Önce @sec:a4-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten A3, A2 ya da F1 kısmının adını verir; böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
+A3'ün Bölüm 1 ile 3 arası ve Bölüm 8'i gerekir: gruplar, homomorfizmalar, bölüm grupları, izomorfizma teoremleri ve sonlu üreteçli değişmeli gruplar. A2'nin Bölüm 1, 2 ve 5 ile 7 arası gerekir: cisimler, bölüm uzayları, bir operatörün polinomları, minimal polinom, Jordan ve rasyonel kanonik biçimler. F1'in Bölüm 6 ile 9 arası da gerekir: denklik bağıntıları, bölünebilme, asallar ve denklikler. Birçok okur T1 Temel Sayı Teorisi kitabını da okumuştur. Bu kitap ona dayanmaz, ama onunla nerede buluştuğunu söyler. Önce @sec:a4-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten A3, A2 ya da F1 kısmının adını verir; böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 
@@ -61,7 +61,7 @@ Büyük halkalarla yapılan hesapları kontrol etmek için bilgisayar yararlıd�
 
 ## Gösterim
 
-Bu kitaptaki her halkanın bir $1$ elemanı vardır ve bir halka homomorfizması $1$'i $1$'e götürür. Bazı kitaplar bir $1$ istemez; Bölüm 1 bunun bir örneğini verir. Bölüm 3'ten itibaren halkalar değişmelidir ve metin bunu, önemli olduğu yerlerde söyler. $R^\times$, bir $R$ halkasının birimler grubudur; A3'teki $U(n) = (\mathbb{Z}/n)^\times$ gibi. $(a)$, $a$'nın ürettiği idealdir ve $(a_1, \dots, a_n)$, $a_1, \dots, a_n$'nin ürettiği idealdir. $I + J$, $IJ$ ve $I \cap J$, iki idealin toplamı, çarpımı ve kesişimidir. $R/I$ bölüm halkasıdır ve $a + I$, $a$'nın sınıfıdır.
+Bu kitaptaki her halkanın bir $1$ elemanı vardır ve bir halka homomorfizması $1$'i $1$'e götürür. Bazı kitaplar bir $1$ istemez; Bölüm 1 bunun bir örneğini verir. Bölüm 3'ten itibaren halkalar değişmelidir ve metin bunu, önemli olduğu yerlerde söyler. $R^\times$, bir $R$ halkasının tersinir elemanlar grubudur; A3'teki $U(n) = (\mathbb{Z}/n)^\times$ gibi. $(a)$, $a$'nın ürettiği idealdir ve $(a_1, \dots, a_n)$, $a_1, \dots, a_n$'nin ürettiği idealdir. $I + J$, $IJ$ ve $I \cap J$, iki idealin toplamı, çarpımı ve kesişimidir. $R/I$ bölüm halkasıdır ve $a + I$, $a$'nın sınıfıdır.
 
 $\mathbb{Z}/n$, A3'teki gibi $n$ modülündeki tam sayılar halkasıdır ve $\mathbb{F}_p$, bir $p$ asalı için $\mathbb{Z}/p$ cismidir. $R[x]$, katsayıları $R$'de olan polinomlar halkasıdır, $F(x)$, bir $F$ cismi üzerinde rasyonel fonksiyonlar cismidir ve $\operatorname{Frac} R$, bir $R$ tamlık bölgesinin kesirler cismidir. $\mathbb{Z}[\sqrt{d}]$, $a$ ve $b$ tam sayı olmak üzere $a + b\sqrt{d}$ sayılarının halkasıdır ve $N(a + b\sqrt{d}) = a^2 - db^2$ bunların normudur. Modüller $M$ ve $N$ ile yazılır, $R^n$, rankı $n$ olan serbest modüldür ve $\operatorname{Hom}_R(M, N)$, $M$'den $N$'ye homomorfizmaların kümesidir. $F$ üzerinde bir $V$ vektör uzayında bir $T$ doğrusal operatörü için $V_T$, A2, Bölüm 7'deki gibi, $F[x]$ üzerinde modül olarak $V$'dir. “A3, Kısım 8.4” gibi bir gönderme, A3'ün bir kısmını gösterir.
 
@@ -77,5 +77,5 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - A5 Galois Teorisi'ne giden yol: Bölüm 1 ile 6 arası.
 - A6 Modüller'e giden yol: Bölüm 1, 2, 4, 8, 9 ve 11.
 - Doğrusal cebir yolu: Bölüm 1, 2, 4, 8, 9 ve 10.
-- Sayılar teorisi yolu: Bölüm 1 ile 4 arası, Bölüm 7 ve Kısım 11.6.
+- Sayı teorisi yolu: Bölüm 1 ile 4 arası, Bölüm 7 ve Kısım 11.6.
 - Hesaplama yolu: Kısım 2.6, 4.3, 6.4 ile 6.6 arası, 7.5, 9.3 ve 11.4, Go programlarıyla birlikte.

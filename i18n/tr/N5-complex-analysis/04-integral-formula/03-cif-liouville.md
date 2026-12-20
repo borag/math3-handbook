@@ -22,7 +22,7 @@ $$ |f^{(n)}(a)| \le \frac{n! \, M_r}{r^n} , \qquad |a_n| \le \frac{M_r}{r^n} . $
 Bu sınırlara **Cauchy kestirimleri** (Cauchy's estimates) denir. Yarıçapı $r$ olan bir disk üzerinde $M$ ile sınırlı bir fonksiyonun Taylor katsayılarının en az $M r^{-n}$ kadar hızlı azaldığını söylerler. Gerçek bir fonksiyon bir aralıkta küçük olduğu hâlde çok büyük türevlere sahip olabilir: $\varepsilon \sin(x/\varepsilon^2)$ fonksiyonunun büyüklüğü en çok $\varepsilon$'dur ama $0$'daki türevi $1/\varepsilon$'dur. Holomorf fonksiyonlarda bu olamaz.
 
 ::: example ex:cif-estimates ($e^z$ için kestirimler)
-$f = e^z$ ve $a = 0$ için $|e^z| = e^{\operatorname{Re} z}$ fonksiyonunun $C(0, r)$ üzerindeki maksimumu $e^r$'dir. Böylece @eq:cif-estimates her $r > 0$ için $1/n! = |a_n| \le e^r / r^n$ verir. Sağ taraf $r = n$ noktasında en küçüktür ve orada $e^n / n^n$ olur. Bu, $n! \ge n^n e^{-n}$ biçiminde bir alt sınırdır. Stirling formülünün zayıf bir biçimidir ve $\sqrt n$ mertebesinde bir çarpana kadar doğrudur.
+$f = e^z$ ve $a = 0$ için $|e^z| = e^{\operatorname{Re} z}$ fonksiyonunun $C(0, r)$ üzerindeki maksimumu $e^r$'dir. Böylece @eq:cif-estimates her $r > 0$ için $1/n! = |a_n| \le e^r / r^n$ verir. Sağ taraf $r = n$ noktasında en küçüktür ve orada $e^n / n^n$ olur. Bu, $n! \ge n^n e^{-n}$ biçiminde bir alt sınırdır. Stirling formülünün zayıf bir biçimidir ve $\sqrt n$ mertebesinde bir çarpan farkıyla doğrudur.
 :::
 
 ## Liouville teoremi

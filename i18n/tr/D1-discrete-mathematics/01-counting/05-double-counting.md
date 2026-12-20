@@ -19,16 +19,16 @@ $n \ge 1$ olsun. O zaman $[n]$ kümesinin çift büyüklükte ve tek büyüklük
 :::
 
 ::: proof
-$E$ ve $O$, $[n]$ kümesinin sırasıyla çift ve tek büyüklükteki alt kümelerinin kümeleri olsun. Bir $S$ alt kümesi için, $1 \in S$ ise $t(S) = S \setminus \{1\}$, $1 \notin S$ ise $t(S) = S \cup \{1\}$ olsun. O zaman $\lvert t(S) \rvert = \lvert S \rvert \pm 1$ olur, bu yüzden $t$, $E$'yi $O$'ya ve $O$'yu $E$'ye götürür. Ayrıca $t(t(S)) = S$ olur, çünkü 1'i iki kez değiştirmek hiçbir şeyi değiştirmez. Böylece $t$'nin $E$'ye kısıtlaması $E$'den $O$'ya bire bir örten bir fonksiyondur; tersi $t$'nin $O$'ya kısıtlamasıdır. @prop:cnt-same-size gereğince $\lvert E \rvert = \lvert O \rvert$ olur. İki küme ayrıktır ve birlikte $2^n$ alt kümenin hepsini içerir (@thm:count-subsets), bu yüzden toplama ilkesi $\lvert E \rvert + \lvert O \rvert = 2^n$ verir ve her biri $2^{n-1}$ olur.
+$E$ ve $O$, $[n]$ kümesinin sırasıyla çift ve tek büyüklükteki alt kümelerinin kümeleri olsun. Bir $S$ alt kümesi için, $1 \in S$ ise $t(S) = S \setminus \{1\}$, $1 \notin S$ ise $t(S) = S \cup \{1\}$ olsun. O zaman $\lvert t(S) \rvert = \lvert S \rvert \pm 1$ olur, bu yüzden $t$, $E$'yi $O$'ya ve $O$'yu $E$'ye götürür. Ayrıca $t(t(S)) = S$ olur, çünkü 1'i iki kez değiştirmek hiçbir şeyi değiştirmez. Böylece $t$'nin $E$'ye kısıtlaması $E$'den $O$'ya birebir örten bir fonksiyondur; tersi $t$'nin $O$'ya kısıtlamasıdır. @prop:cnt-same-size gereğince $\lvert E \rvert = \lvert O \rvert$ olur. İki küme ayrıktır ve birlikte $2^n$ alt kümenin hepsini içerir (@thm:count-subsets), bu yüzden toplama ilkesi $\lvert E \rvert + \lvert O \rvert = 2^n$ verir ve her biri $2^{n-1}$ olur.
 :::
 
 ::: lean prop:cnt-even-odd
 :::
 
-İspat bir yöntem gösterir. İki sonlu kümenin aynı büyüklükte olduğunu aralarındaki bire bir eşlemeyle gösteren ve böylece bir sayımı bilmediğimiz bir kümeden bildiğimiz bir kümeye taşıyan ispata **eşleme yoluyla ispat** (bijective proof) denir. İyi bir bire bir eşleme büyüklüklerin neden aynı olduğunu da açıklar, bir hesap ise çoğu zaman bunu yapmaz. $n \ge 1$ koşulu gereklidir: $n = 0$ için tek alt küme $\varnothing$'tür ve bu çifttir, ayrıca $t$ dönüşümü için 1 elemanının var olması gerekir.
+İspat bir yöntem gösterir. İki sonlu kümenin aynı büyüklükte olduğunu aralarındaki birebir eşlemeyle gösteren ve böylece bir sayımı bilmediğimiz bir kümeden bildiğimiz bir kümeye taşıyan ispata **eşleme yoluyla ispat** (bijective proof) denir. İyi bir birebir eşleme büyüklüklerin neden aynı olduğunu da açıklar, bir hesap ise çoğu zaman bunu yapmaz. $n \ge 1$ koşulu gereklidir: $n = 0$ için tek alt küme $\varnothing$'tür ve bu çifttir, ayrıca $t$ dönüşümü için 1 elemanının var olması gerekir.
 
 ::: example ex:cnt-complement-bijection (Büyük ve küçük alt kümeler)
-$s(n, k)$, $[n]$ kümesinin $k$ elemanlı alt kümelerinin sayısı olsun. $S \mapsto [n] \setminus S$ tümleyeni, $k$ elemanlı bir alt kümeyi $(n - k)$ elemanlı bir alt kümeye götürür ve iki kez uygulandığında $S$'yi geri verir. Demek ki bu bire bir eşlemedir ve $s(n, k) = s(n, n - k)$ olur. Örneğin $[5]$ kümesinin 4 elemanlı alt kümeleri ile 1 elemanlı alt kümelerinin sayısı eşittir, ikisi de 5'tir. Bölüm 3, $s(n, k)$ sayısının F1 Bölüm 7'deki binom katsayısı olduğunu gösterir.
+$s(n, k)$, $[n]$ kümesinin $k$ elemanlı alt kümelerinin sayısı olsun. $S \mapsto [n] \setminus S$ tümleyeni, $k$ elemanlı bir alt kümeyi $(n - k)$ elemanlı bir alt kümeye götürür ve iki kez uygulandığında $S$'yi geri verir. Demek ki bu birebir eşlemedir ve $s(n, k) = s(n, n - k)$ olur. Örneğin $[5]$ kümesinin 4 elemanlı alt kümeleri ile 1 elemanlı alt kümelerinin sayısı eşittir, ikisi de 5'tir. Bölüm 3, $s(n, k)$ sayısının F1 Bölüm 7'deki binom katsayısı olduğunu gösterir.
 :::
 
 ## Bir küme, iki sayım
@@ -47,7 +47,7 @@ $$ \sum_{a \in A} r(a) = \lvert R \rvert = \sum_{b \in B} c(b) . $$ {#eq:cnt-dou
 :::
 
 ::: proof
-$a \in A$ için $R_a = \{(a, b) \in R : b \in B\}$ olsun, yani $R$'nin $a$ ile başlayan ikilileri. $R$'nin her ikilisi tek bir $R_a$ içinde yer alır, bu yüzden $R_a$ kümeleri ayrıktır ve birleşimleri $R$'dir. $(a, b) \mapsto b$ dönüşümü, $R_a$'dan $(a, b) \in R$ olan $b$'lerin kümesine bire bir örten bir fonksiyondur, bu yüzden $\lvert R_a \rvert = r(a)$ olur. Toplama ilkesi (@thm:sum-rule) $\lvert R \rvert = \sum_a r(a)$ verir. $b$ ile biten ikililerle yapılan aynı akıl yürütme $\lvert R \rvert = \sum_b c(b)$ verir.
+$a \in A$ için $R_a = \{(a, b) \in R : b \in B\}$ olsun, yani $R$'nin $a$ ile başlayan ikilileri. $R$'nin her ikilisi tek bir $R_a$ içinde yer alır, bu yüzden $R_a$ kümeleri ayrıktır ve birleşimleri $R$'dir. $(a, b) \mapsto b$ dönüşümü, $R_a$'dan $(a, b) \in R$ olan $b$'lerin kümesine birebir örten bir fonksiyondur, bu yüzden $\lvert R_a \rvert = r(a)$ olur. Toplama ilkesi (@thm:sum-rule) $\lvert R \rvert = \sum_a r(a)$ verir. $b$ ile biten ikililerle yapılan aynı akıl yürütme $\lvert R \rvert = \sum_b c(b)$ verir.
 :::
 
 Bir özdeşliği **iki yoldan sayma** (double counting) ile ispatlamak için, iki tarafın da saydığı tek bir küme bulun ve onu iki yolla sayın. Bütün fikir $R$ kümesidir, bu yüzden ispatta ona ad verin.
@@ -70,6 +70,6 @@ Burada $\lfloor x \rfloor$, $x$'in tam değeridir. $A = B = [n]$ alın ve $R$, $
 
 ::: check chk:cnt-double
 1. Bir okulda 30 öğrencinin her biri 3 ders alıyor ve her dersin 18 öğrencisi var. Kaç ders vardır?
-2. $[n]$ kümesinin 2 elemanlı alt kümelerinin sayısının $n - 2$ elemanlı alt kümelerinin sayısına eşit olduğunu gösteren bire bir eşleme verin.
+2. $[n]$ kümesinin 2 elemanlı alt kümelerinin sayısının $n - 2$ elemanlı alt kümelerinin sayısına eşit olduğunu gösteren birebir eşleme verin.
 3. @eq:cnt-divisor-sum eşitliğini kullanarak $d(1) + \dots + d(10)$ değerini hesaplayın.
 :::

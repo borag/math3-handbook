@@ -10,7 +10,7 @@ Bir derleyici, bir programın her girdi için durup durmadığını ya da iki pr
 
 $P_c$, $(e, y)$ girdisinde $\Phi(e, e)$ hesabını çalıştıran ve sonra $0$ çıktısını veren iki girdili program olsun. $g(e) = s^1_1(c, e)$ olsun. O zaman $P_{g(e)}$ programı $y$ girdisinde $P_e$ programını $e$ üzerinde çalıştırır, döndürdüğü değeri yok sayar ve $0$ çıktısını verir. Yani her $y$ için şu geçerlidir:
 $$ \varphi_{g(e)}(y) \simeq \begin{cases} 0 & \text{eğer } e \in K, \\ \text{tanımsız} & \text{eğer } e \notin K, \end{cases} $$ {#eq:rice-g}
-$g$ fonksiyonu ilkel özyinelemeli ve bire birdir (@thm:halt-smn, @exr:halt-smn-length). $g$, $P_e$ programının bir girdide durup durmadığı sorusunu, $P_{g(e)}$ programının her girdide ya da herhangi bir girdide durup durmadığı sorusuna çevirir.
+$g$ fonksiyonu ilkel özyinelemeli ve birebirdir (@thm:halt-smn, @exr:halt-smn-length). $g$, $P_e$ programının bir girdide durup durmadığı sorusunu, $P_{g(e)}$ programının her girdide ya da herhangi bir girdide durup durmadığı sorusuna çevirir.
 
 ::: proposition prop:rice-totality (Tamlık karar verilemez)
 $\mathrm{Tot} = \{ e : \varphi_e \text{ tam bir fonksiyondur} \}$ kümesi için $K \le_1 \mathrm{Tot}$ olur. Dolayısıyla $\mathrm{Tot}$ karar verilebilir değildir.
@@ -27,7 +27,7 @@ Aynı tek argümanlı fonksiyonu hesaplayan program çiftlerinin kümesi $\mathr
 :::
 
 ::: proof
-Boş program $P_0$ hemen durur ve $R_0 = 0$ olur, yani $\varphi_0$ sabit $0$ fonksiyonudur. @eq:rice-g eşitliğinden, ancak ve ancak $e \in K$ ise $\varphi_{g(e)} = \varphi_0$ olur. Yani $e \mapsto \pi(g(e), 0)$ fonksiyonu $K$ kümesini $\mathrm{Eq}$ kümesine indirger. $g$ ve $\pi$ bire bir olduğundan bu fonksiyon da bire birdir.
+Boş program $P_0$ hemen durur ve $R_0 = 0$ olur, yani $\varphi_0$ sabit $0$ fonksiyonudur. @eq:rice-g eşitliğinden, ancak ve ancak $e \in K$ ise $\varphi_{g(e)} = \varphi_0$ olur. Yani $e \mapsto \pi(g(e), 0)$ fonksiyonu $K$ kümesini $\mathrm{Eq}$ kümesine indirger. $g$ ve $\pi$ birebir olduğundan bu fonksiyon da birebirdir.
 :::
 
 Bu ispattaki $P_0$ programı basittir. Bu yüzden “bu program sabit $0$ fonksiyonunu hesaplıyor mu?” testi bile var olamaz. Bir denklik testi, argümanlardan biri $0$ olarak sabitlenerek bu soruyu yanıtlardı.

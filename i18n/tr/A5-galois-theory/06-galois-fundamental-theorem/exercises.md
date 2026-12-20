@@ -27,7 +27,7 @@ $\zeta = e^{2\pi i/7}$ ve $c = \zeta + \zeta^6 = 2\cos(2\pi/7)$ olsun. Karmaşı
 :::
 
 ::: exercise exr:ftgt-three-quadratics {level=2 compute=true}
-$L$, $(x^2 - 2)(x^2 - 3)(x^2 - 5)$ polinomunun $\mathbb{Q}$ üzerindeki parçalanma cismi olsun. $\operatorname{Gal}(L/\mathbb{Q}) \cong (\mathbb{Z}/2)^3$ olduğunu gösterin. Grubun indeksi 2 olan 7 alt grubu olduğunu gösterin ve $L$ içindeki 7 ikinci dereceden cismi yazın. Sonra `examples/A5/galois` paketinin `Correspondence` fonksiyonunu altı kök üzerinde çalıştırın ve bulduğu alt grup sayısını ve ikinci dereceden cisimleri kontrol edin.
+$L$, $(x^2 - 2)(x^2 - 3)(x^2 - 5)$ polinomunun $\mathbb{Q}$ üzerindeki parçalanma cismi olsun. $\operatorname{Gal}(L/\mathbb{Q}) \cong (\mathbb{Z}/2)^3$ olduğunu gösterin. Grubun indeksi 2 olan 7 alt grubu olduğunu gösterin ve $L$ içindeki 7 kuadratik cismi yazın. Sonra `examples/A5/galois` paketinin `Correspondence` fonksiyonunu altı kök üzerinde çalıştırın ve bulduğu alt grup sayısını ve kuadratik cisimleri kontrol edin.
 :::
 
 ::: exercise exr:ftgt-zeta8 {level=2}

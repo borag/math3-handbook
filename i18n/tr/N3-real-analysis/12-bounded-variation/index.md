@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir fonksiyonun grafiği yukarı ve aşağı doğru ne kadar yol alır? @fig:bv-opening içindeki fonksiyonun grafiği toplam $3.79$ yükselir ve $2.29$ alçalır, yani dikey doğrultuda $6.08$ yol alır. Bu sayı fonksiyonun toplam değişimidir. Monoton fonksiyonlar, Lipschitz fonksiyonları ve bunların farkları için sonludur. $0$ yakınındaki $x \sin(1/x)$ gibi bazı sürekli fonksiyonlar için ise sonsuzdur.
+Bir fonksiyonun grafiği yukarı ve aşağı doğru ne kadar yol alır? @fig:bv-opening içindeki fonksiyonun grafiği toplam $3.79$ yükselir ve $2.29$ alçalır, yani dikey yönde $6.08$ yol alır. Bu sayı fonksiyonun toplam değişimidir. Monoton fonksiyonlar, Lipschitz fonksiyonları ve bunların farkları için sonludur. $0$ yakınındaki $x \sin(1/x)$ gibi bazı sürekli fonksiyonlar için ise sonsuzdur.
 
 ::: figure fig:bv-opening {fig=n3-bv-opening width=0.85}
 $[0, 3]$ üzerinde $f(x) = \sin(\pi x) + x/2$ fonksiyonu. İki aralıkta $1.26$ ve $2.53$ kadar yükselir, iki aralıkta $1.53$ ve $0.76$ kadar alçalır. Sağdaki çubuk yükselmeleri ve alçalmaları üst üste dizer. Toplamları olan $6.08$, $f$ fonksiyonunun toplam değişimidir. Yükselmelerden alçalmalar çıkarılınca $f(3) - f(0) = 1.5$ bulunur.

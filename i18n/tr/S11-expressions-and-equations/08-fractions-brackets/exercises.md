@@ -88,7 +88,7 @@ Bir sınıfta öğrencilerin $\frac{3}{8}$'ü okula yürüyerek gidiyor, $\frac{
 :::
 
 ::: exercise exr:fra-sale {level=2}
-$\%30$ indirimden sonra bir ceketin fiyatı 63 avrodur. İndirimden önceki fiyatı bulun. Sonra $63 + \%30$ yazmanın, yani 63'e 63'ün yüzde 30'unu eklemenin neden cevap olmadığını açıklayın.
+$\%30$ indirimden sonra bir ceketin fiyatı 63 avrodur. İndirimden önceki fiyatı bulun. Sonra $63 + \%30$ yazmanın, yani 63'e 63'ün $\%30$'unu eklemenin neden cevap olmadığını açıklayın.
 :::
 
 ::: exercise exr:fra-map {level=2}

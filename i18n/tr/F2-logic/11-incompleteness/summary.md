@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Gödel numaralaması, $\mathcal{L}_A$ dilinin her sembolüne, formülüne ve türetimine asal sayıların kuvvetleriyle bir sayı verir (@def:inc-godel-number). Kodlama bire birdir (@prop:inc-coding-injective), programlar kodlar ve kodları çözer (@alg:inc-encode, @alg:inc-decode) ve bir program türetimleri kodları üzerinden denetler (@prop:inc-derivation-check).
+- Gödel numaralaması, $\mathcal{L}_A$ dilinin her sembolüne, formülüne ve türetimine asal sayıların kuvvetleriyle bir sayı verir (@def:inc-godel-number). Kodlama birebirdir (@prop:inc-coding-injective), programlar kodlar ve kodları çözer (@alg:inc-encode, @alg:inc-decode) ve bir program türetimleri kodları üzerinden denetler (@prop:inc-derivation-check).
 - Gödel'in $\beta$ fonksiyonu, yalnızca $+$ ve $\cdot$ kullanarak sonlu bir diziyi iki sayıyla kodlar (@def:inc-beta, @thm:inc-beta, @alg:inc-beta). Bununla formüller, özyineleme ile verilen fonksiyonları tanımlar.
 - Bir formül, $\mathsf{Q}$ her değerini ispatlıyorsa bir fonksiyonu $\mathsf{Q}$ içinde temsil eder (@def:inc-representable). Her hesaplanabilir fonksiyon ve her karar verilebilir küme temsil edilebilirdir (@prop:inc-representability, ispatsız, F5 içinde ispatlanır).
 - Köşegen lemması, her $\psi(y)$ için $\mathsf{Q} \vdash \sigma \leftrightarrow \psi(\overline{\ulcorner \sigma \urcorner})$ koşulunu sağlayan bir $\sigma$ cümlesi verir (@thm:inc-diagonal).

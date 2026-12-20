@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Cauchy teoreminin genel biçimi (@thm:cint-general), bir holomorf fonksiyonun bir döngü boyunca integralinin, döngü bölgenin dışındaki hiçbir noktanın etrafında dolanmıyorsa $0$ olduğunu söyler. Fonksiyonun bölgede ayrık tekil noktaları varsa her tekil nokta, döngünün o nokta etrafındaki indisiyle sayılarak kendi rezidüsünü ekler.
+Cauchy teoreminin genel biçimi (@thm:cint-general), bir holomorf fonksiyonun bir döngü boyunca integralinin, döngü bölgenin dışındaki hiçbir noktanın etrafında dolanmıyorsa $0$ olduğunu söyler. Fonksiyonun bölgede yalıtılmış tekil noktaları varsa her tekil nokta, döngünün o nokta etrafındaki indisiyle sayılarak kendi rezidüsünü ekler.
 
 ## Teorem
 

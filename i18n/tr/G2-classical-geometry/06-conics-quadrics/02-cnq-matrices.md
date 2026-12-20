@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ q(x) = a_{11} x_1^2 + 2 a_{12} x_1 x_2 + a_{22} x_2^2 + 2 b_1 x_1 + 2 b_2 x_2 + c = x^{\mathsf T} A x + 2 b^{\mathsf T} x + c , $$
 burada $A = (a_{ij}) \ne 0$ simetrik bir matristir, $b = (b_1, b_2)$ bir vektördür ve $c$ bir sayıdır. $2$ çarpanları aşağıdaki formülleri kısaltır. İkinci dereceden kısım olan $x^{\mathsf T} A x$, @def:quadratic-form anlamında bir [[quadratic-form|kuadratik formdur]].
 
-Bu bölümde bir konik, sıfırdan farklı bir çarpana kadar böyle bir $q$ polinomudur: $q$ ve $\lambda q$ aynı koniği verir. $Z(q) = \{x \in \mathbb{R}^2 : q(x) = 0\}$ kümesi, koniğin noktalarının kümesidir. İki koniğin nokta kümesi aynı olabilir. $x_1^2 + x_2^2 + 1$ ve $x_1^2 + 1$ polinomlarının ikisinin de nokta kümesi boştur, ama bunlar farklı koniklerdir. $\mathbb{C}$ üzerinde nokta kümeleri farklıdır.
+Bu bölümde bir konik, sıfırdan farklı bir çarpan farkıyla böyle bir $q$ polinomudur: $q$ ve $\lambda q$ aynı koniği verir. $Z(q) = \{x \in \mathbb{R}^2 : q(x) = 0\}$ kümesi, koniğin noktalarının kümesidir. İki koniğin nokta kümesi aynı olabilir. $x_1^2 + x_2^2 + 1$ ve $x_1^2 + 1$ polinomlarının ikisinin de nokta kümesi boştur, ama bunlar farklı koniklerdir. $\mathbb{C}$ üzerinde nokta kümeleri farklıdır.
 
 ## Koniğin matrisi
 

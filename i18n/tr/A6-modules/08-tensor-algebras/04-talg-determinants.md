@@ -75,18 +75,18 @@ $$ \chi_A(A) = \sum_{k=0}^{n} c_k A^k = \sum_{k=0}^{n} \left( A^k B_{k-1} - A^{k
 
 ## Sonlu üreteçli modüllerin örten dönüşümleri
 
-::: proposition prop:talg-surjective-injective (Örten olan bire bir olur)
-$M$ sonlu üreteçli bir $R$-modül ve $f: M \to M$ örten bir $R$-doğrusal dönüşüm olsun. O zaman $f$ bire birdir, dolayısıyla bir izomorfizmadır.
+::: proposition prop:talg-surjective-injective (Örten olan birebir olur)
+$M$ sonlu üreteçli bir $R$-modül ve $f: M \to M$ örten bir $R$-doğrusal dönüşüm olsun. O zaman $f$ birebirdir, dolayısıyla bir izomorfizmadır.
 :::
 
 ::: proof
 $x \cdot m = f(m)$ ile $M$'yi bir $R[x]$-modülü yapın. $m_1, \dots, m_n$, $M$'yi üretsin. $f$ örten olduğu için bazı $b_{ij} \in R$ değerleri için $m_i = \sum_j b_{ij} x \cdot m_j$ olur. $P = (b_{ij}x)$ alırsak $(I - P)$, $m_j$ sütununu sıfırlar. $\operatorname{adj}(I - P)$ ile çarpın: @eq:talg-adjugate gereğince $\det(I - P)\, m_j = 0$ olur. Şimdi $\det(I - P) = 1 + x q(x)$ olduğundan her $m$ için $m + q(f)(f(m)) = 0$ olur. $f(m) = 0$ ise $m = 0$ olur.
 :::
 
-@prop:injf-prufer içindeki Prüfer grubunda $p$ ile çarpma örtendir ve çekirdeği $p$ elemanlıdır: bu grup sonlu üreteçli değildir. $\mathbb{Z}$ üzerinde $2$ ile çarpma bire birdir ama örten değildir. Sonuç olarak, $R^n$'yi üreten $n$ eleman bir taban oluşturur.
+@prop:injf-prufer içindeki Prüfer grubunda $p$ ile çarpma örtendir ve çekirdeği $p$ elemanlıdır: bu grup sonlu üreteçli değildir. $\mathbb{Z}$ üzerinde $2$ ile çarpma birebirdir ama örten değildir. Sonuç olarak, $R^n$'yi üreten $n$ eleman bir taban oluşturur.
 
 ::: check chk:talg-determinants
 1. $\mathbb{Z}/6$ üzerinde $\begin{bmatrix} 1 & 2 \\ 3 & 1 \end{bmatrix}$ matrisi tersinir mi? $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ matrisi tersinir mi?
 2. $\mathbb{Z}[t]$ üzerinde $A = \begin{bmatrix} 0 & 1 \\ t & 0 \end{bmatrix}$ için $\chi_A$ polinomunu yazın ve $\chi_A(A) = 0$ eşitliğini kontrol edin.
-3. $f$, $\bigoplus_{i \geq 1} \mathbb{Z}$ üzerinde $f(e_1) = 0$ ve $f(e_{i+1}) = e_i$ ile tanımlanan dönüşüm olsun. $f$'nin örten olduğunu ve bire bir olmadığını gösterin. @prop:talg-surjective-injective önermesinin hangi koşulu sağlanmıyor?
+3. $f$, $\bigoplus_{i \geq 1} \mathbb{Z}$ üzerinde $f(e_1) = 0$ ve $f(e_{i+1}) = e_i$ ile tanımlanan dönüşüm olsun. $f$'nin örten olduğunu ve birebir olmadığını gösterin. @prop:talg-surjective-injective önermesinin hangi koşulu sağlanmıyor?
 :::

@@ -60,7 +60,7 @@ $\varphi$ fonksiyonu teoremdeki aralığın ötesine uzanır. $\varphi(x) = \lam
 $f(x) = x/2 + x^2$ için Koenigs fonksiyonu. (a) $\varphi$'nin $(-1, \frac12)$ havzası üzerindeki grafiği, $4$ yüksekliğinde kesilmiştir. $0$ yakınındaki kübik yaklaşımı $x + 4x^2 + \frac{32}{3} x^3$ kesik çizgiyle gösterilmiştir. $f(-\frac12 - x) = f(x)$ olduğundan grafik $-\frac14$ kritik noktasına göre simetriktir ve iki ucunda da sınırsız büyür. (b) $f$'nin $x_0 = 0.4$ noktasından başlayan yörüngesi (siyah) ve onun görüntüsü $\varphi(x_n) = \varphi(x_0)/2^n$ (vurgu rengi), $n$'ye karşı logaritmik ölçekte. Görüntü bir doğru üzerindedir. Yörünge ise $x_n$, $0$'a yakınsarken bu doğruya yaklaşır.
 :::
 
-Koenigs teoremi, $0 < |\lambda| < 1$ olan karmaşık düzlemin holomorf dönüşümleri için de aynı ispatla geçerlidir ve bu durumda $\varphi$ holomorf olur. Bu teorem, karmaşık dinamiğin yerel teorisinin başlangıç noktasıdır. Bu teoride $|\lambda| = 1$ durumu, $\lambda = e^{2\pi i \theta}$ içindeki $\theta$ sayısının kesirlerle ne kadar iyi yaklaşıldığına dair sayılar teorisi sorularına götürür.
+Koenigs teoremi, $0 < |\lambda| < 1$ olan karmaşık düzlemin holomorf dönüşümleri için de aynı ispatla geçerlidir ve bu durumda $\varphi$ holomorf olur. Bu teorem, karmaşık dinamiğin yerel teorisinin başlangıç noktasıdır. Bu teoride $|\lambda| = 1$ durumu, $\lambda = e^{2\pi i \theta}$ içindeki $\theta$ sayısının kesirlerle ne kadar iyi yaklaşıldığına dair sayı teorisi sorularına götürür.
 
 ::: check chk:hgr-koenigs
 1. $0 < \lambda < 1$ için $f(x) = \lambda x / (1 + x)$ fonksiyonunun Koenigs fonksiyonunu bulun. (İpucu: $1/f(x)$ ifadesini düşünün.)

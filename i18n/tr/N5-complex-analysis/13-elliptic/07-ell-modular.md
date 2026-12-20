@@ -1,5 +1,5 @@
 ---
-title: Ölçeklemeye göre kafesler ve modüler grup
+title: Ölçekleme farkıyla kafesler ve modüler grup
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
 source_hash: "e4a8ea18"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -36,7 +36,7 @@ Tersine, $\Lambda_{\tau'} = \lambda \Lambda_\tau$ olsun. O zaman $\lambda \tau$ 
 
 ## Temel bölge
 
-Bir sonraki sonuç, sınır noktaları dışında, benzerliğe göre her kafesten bir temsilci seçer.
+Bir sonraki sonuç, sınır noktaları dışında, benzerlik farkıyla her kafesten bir temsilci seçer.
 
 ::: proposition prop:ell-fundamental-domain (Temel bölge)
 $F = \{ \tau \in \mathbb{H} : |\operatorname{Re} \tau| \le \frac12, \ |\tau| \ge 1 \}$ olsun. Her $\tau \in \mathbb{H}$, $\mathrm{SL}_2(\mathbb{Z})$ altında $F$'nin bir noktasına denktir. $F$'nin iki farklı noktası yalnızca $F$'nin sınırında iseler denk olabilir ve bu durumda $T^{\pm 1}$ ya da $S$ ile birbirlerine bağlıdırlar.
@@ -48,7 +48,7 @@ $F = \{ \tau \in \mathbb{H} : |\operatorname{Re} \tau| \le \frac12, \ |\tau| \ge
 İkinci iddianın ispatı, $F$ içindeki $\tau$ ve $g\tau$ için $\operatorname{Im}(g\tau)$ ile $\operatorname{Im}\tau$'yu karşılaştırır ve $c$'nin olası birkaç değerini tek tek inceler [@serre1973, Bölüm VII].
 :::
 
-@fig:ell-fundamental-domain içindeki resim, $F$'yi ve üç görüntüsünü gösteriyor. $F$'nin bütün grup altındaki görüntüleri, sınırlar dışında, $\mathbb{H}$'yi örtüşmeden kaplar. İkinci iddianın ispatının bir sonucu, $S$ ve $T$'nin $\mathrm{SL}_2(\mathbb{Z})$'yi $\pm I$ işareti dışında üretmesidir.
+@fig:ell-fundamental-domain içindeki resim, $F$'yi ve üç görüntüsünü gösteriyor. $F$'nin bütün grup altındaki görüntüleri, sınırlar dışında, $\mathbb{H}$'yi örtüşmeden kaplar. İkinci iddianın ispatının bir sonucu, $S$ ve $T$'nin $\mathrm{SL}_2(\mathbb{Z})$'yi $\pm I$ işareti farkıyla üretmesidir.
 
 ::: figure fig:ell-fundamental-domain {fig=n5-ell-fundamental-domain width=0.75}
 Modüler grubun $F$ temel bölgesi; $T(F) = F + 1$ ve $T^{-1}(F) = F - 1$ görüntüleri ve birim çemberin içindeki $S(F)$ görüntüsü. İşaretli noktalar, $S$'nin sabit tuttuğu $i$ ve $ST$'nin sabit tuttuğu $\rho = e^{2\pi i/3}$'tür.

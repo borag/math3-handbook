@@ -81,7 +81,7 @@ reviewed_by: ""
 ::: solution exr:elem-log-rules
 1. $\ln 8 / \ln 2 = 3 \ln 2 / \ln 2 = 3$ ve $e^{3 \ln 2 - \ln 4} = 8/4 = 2$.
 2. $(3/2)^x = 7$ olduğundan $x = \ln 7 / \ln 1.5 = 4.7992$.
-3. $\ln\big(x(x - 1)\big) = \ln 6$ ve $\ln$ bire bir olduğundan $x^2 - x - 6 = (x - 3)(x + 2) = 0$. Yalnızca $x = 3$, $x > 1$ koşulunu sağlar.
+3. $\ln\big(x(x - 1)\big) = \ln 6$ ve $\ln$ birebir olduğundan $x^2 - x - 6 = (x - 3)(x + 2) = 0$. Yalnızca $x = 3$, $x > 1$ koşulunu sağlar.
 4. $\log_{10} 2^{100} = 30.103 > 30$ olduğundan $2^{100}$ daha büyüktür.
 :::
 
@@ -138,7 +138,7 @@ reviewed_by: ""
 
 ::: solution exr:elem-tan-addition
 1. @eq:elem-addition içindeki iki formülü bölün: $\tan(x + y) = \dfrac{\sin x \cos y + \cos x \sin y}{\cos x \cos y - \sin x \sin y}$ ve pay ile paydayı $\cos x \cos y$ ile bölün.
-2. $a = \arctan \tfrac12$ ve $b = \arctan \tfrac13$ olsun. $\arctan$ artan ve $\arctan 1 = \pi/4$ olduğundan ikisi de $(0, \pi/4)$ içindedir, dolayısıyla $a + b \in (0, \pi/2)$. O zaman $\tan(a + b) = \frac{1/2 + 1/3}{1 - 1/6} = 1$ ve $\tan$ fonksiyonu $(-\pi/2, \pi/2)$ üzerinde bire bir olduğundan $a + b = \pi/4$.
+2. $a = \arctan \tfrac12$ ve $b = \arctan \tfrac13$ olsun. $\arctan$ artan ve $\arctan 1 = \pi/4$ olduğundan ikisi de $(0, \pi/4)$ içindedir, dolayısıyla $a + b \in (0, \pi/2)$. O zaman $\tan(a + b) = \frac{1/2 + 1/3}{1 - 1/6} = 1$ ve $\tan$ fonksiyonu $(-\pi/2, \pi/2)$ üzerinde birebir olduğundan $a + b = \pi/4$.
 3. $a = \arctan \tfrac15$ ve $b = \arctan \tfrac1{239}$ olsun. O zaman $\tan 2a = \frac{2/5}{1 - 1/25} = \frac5{12}$ ve $\tan 4a = \frac{10/12}{1 - 25/144} = \frac{120}{119}$. $\tan 2a < 1$ olduğundan $2a < \pi/4$, yani $4a \in (0, \pi/2)$ ve $4a - b \in (-\pi/2, \pi/2)$. Son olarak $\tan(4a - b) = \frac{120/119 - 1/239}{1 + 120/(119 \cdot 239)} = \frac{120 \cdot 239 - 119}{119 \cdot 239 + 120} = \frac{28561}{28561} = 1$.
 :::
 

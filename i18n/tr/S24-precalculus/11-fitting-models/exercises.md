@@ -54,7 +54,7 @@ $x = 1, 2, 3, 4, 5, 6$ ve $y = 3.1, 4.8, 7.2, 8.9, 11.1, 12.9$ noktalarına iki 
 :::
 
 ::: exercise exr:fit-salary {level=2}
-İki iş de yılda 30 000 avroyla başlıyor. A işinde maaş her yıl 1500 avro artıyor, B işinde ise her yıl yüzde 4 artıyor. Her biri için bir model yazın. B işi hangi yıl ilk kez daha çok ödüyor? B işinin bir noktada A işini neden geçmesi gerektiğini açıklayın.
+İki iş de yılda 30 000 avroyla başlıyor. A işinde maaş her yıl 1500 avro artıyor, B işinde ise her yıl $\%4$ artıyor. Her biri için bir model yazın. B işi hangi yıl ilk kez daha çok ödüyor? B işinin bir noktada A işini neden geçmesi gerektiğini açıklayın.
 :::
 
 ::: exercise exr:fit-room {level=3}

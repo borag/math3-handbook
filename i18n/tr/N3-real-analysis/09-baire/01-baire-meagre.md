@@ -40,7 +40,7 @@ Tümevarımla, hiçbir yerde yoğun olmayan kümelerin sonlu bir birleşimi de h
 3. $A = \{ 1/n : n \ge 1 \}$ kümesi $\mathbb{R}$ içinde kapalı değildir ve $\overline{A} = A \cup \{0\}$ olur. Bu kapanış hiçbir aralık içermez, bu yüzden $A$ hiçbir yerde yoğun olmayan bir kümedir.
 4. Cantor kümesi $C$, $\mathbb{R}$ içinde hiçbir yerde yoğun olmayan bir kümedir. Kapalıdır ve @def:cpt-cantor-set içindeki $C_n$ kümesinin içinde kalır; $C_n$, uzunluğu $3^{-n}$ olan $2^n$ aralığın birleşimidir. Böylece $C$, hiçbir $n$ için uzunluğu $3^{-n}$'den büyük bir aralık içermez, yani hiçbir aralık içermez.
 5. $\mathbb{Q}$ kümesinin $\mathbb{R}$ içinde içi boştur, ama $\overline{\mathbb{Q}} = \mathbb{R}$ olduğu için $\mathbb{Q}$ hiçbir yerde yoğun olmayan bir küme değildir. İçin boş olması yetmez: kapanışın içi boş olmalıdır.
-6. Bir metrik uzayın tek noktalı bir $\{x\}$ kümesi kapalıdır ve içi $\{x\}$ ya da $\varnothing$'dir. Yani $\{x\}$ ancak ve ancak $x$ uzayın bir izole noktası değilse hiçbir yerde yoğun olmayan bir kümedir (@def:mtop-isolated-point).
+6. Bir metrik uzayın tek noktalı bir $\{x\}$ kümesi kapalıdır ve içi $\{x\}$ ya da $\varnothing$'dir. Yani $\{x\}$ ancak ve ancak $x$ uzayın bir yalıtılmış noktası değilse hiçbir yerde yoğun olmayan bir kümedir (@def:mtop-isolated-point).
 :::
 
 @fig:baire-cantor-nowhere-dense içindeki resimde, Cantor kümesinin $\tfrac14 = 0.0202\ldots_3$ noktası çevresindeki $B(\tfrac14, 0.06)$ yuvarı, $(\tfrac{7}{27}, \tfrac{8}{27})$ boşluğunu, yani $C$ ile kesişmeyen açık bir aralığı içerir. Burada @prop:baire-nowhere-dense-balls önermesinin 1. maddesi iş başındadır. $C$'nin her noktası çevresindeki her yuvar böyle bir boşluk içerir.
@@ -63,7 +63,7 @@ $X$ bir metrik uzay olsun. Bir $M \subseteq X$ kümesi, $X$'in hiçbir yerde yo�
 1. $\mathbb{R}$'nin her sayılabilir alt kümesi $\mathbb{R}$ içinde birinci kategoridendir, çünkü her nokta hiçbir yerde yoğun olmayan bir kümedir. Özellikle $\mathbb{Q}$ ve cebirsel sayılar kümesi $\mathbb{R}$ içinde birinci kategoridendir.
 2. Cantor kümesi sayılamaz olduğu hâlde (@thm:cpt-cantor-set), hiçbir yerde yoğun olmayan bir küme olarak $\mathbb{R}$ içinde birinci kategoridendir. Yani birinci kategoriden bir kümenin sayılabilir olması gerekmez.
 3. $\mathbb{Q}$ kümesi kendi içinde birinci kategoridendir. Her $q$ noktası $\mathbb{Q}$ içinde hiçbir yerde yoğun olmayan bir kümedir, çünkü $\mathbb{Q}$'nun $q$ çevresindeki her yuvarı başka rasyonel sayılar içerir.
-4. $\mathbb{Z}$ kümesi kendi içinde birinci kategoriden değildir. $\mathbb{Z}$'nin her noktası izoledir, bu yüzden $\mathbb{Z}$'nin boş olmayan her $A$ alt kümesi bir $\{n\}$ açık kümesi içerir ve $A$ hiçbir yerde yoğun olmayan bir küme değildir. $\mathbb{Z}$'nin hiçbir yerde yoğun olmayan tek alt kümesi $\varnothing$'dir.
+4. $\mathbb{Z}$ kümesi kendi içinde birinci kategoriden değildir. $\mathbb{Z}$'nin her noktası yalıtılmıştır, bu yüzden $\mathbb{Z}$'nin boş olmayan her $A$ alt kümesi bir $\{n\}$ açık kümesi içerir ve $A$ hiçbir yerde yoğun olmayan bir küme değildir. $\mathbb{Z}$'nin hiçbir yerde yoğun olmayan tek alt kümesi $\varnothing$'dir.
 :::
 
 Küçük bir kümenin tümleyeni büyük bir kümedir.

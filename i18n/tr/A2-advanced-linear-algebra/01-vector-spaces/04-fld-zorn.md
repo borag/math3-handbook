@@ -50,7 +50,7 @@ Madde 2 için aynı ispatı $S$ boş alarak ve $P$ olarak $T$'nin bağımsız al
 :::
 
 ::: example ex:fld-basis-r-over-q (Gerçek sayıların rasyonel sayılar üzerindeki bir tabanı)
-@thm:fld-basis-exists gereğince $\mathbb{R}$, $\mathbb{Q}$ üzerinde bir uzay olarak bir $(h_i)_{i \in I}$ tabanı vardır ve $1$ ile $\sqrt{2}$, $\mathbb{Q}$ üzerinde bağımsız olduğu için $h_1 = 1$ ve $h_2 = \sqrt{2}$ alabiliriz. O zaman her gerçek sayı, $q_j$ katsayıları rasyonel olan bir $q_1h_{i_1} + \dots + q_kh_{i_k}$ sonlu bileşimi olarak tek bir biçimde yazılır. Böyle bir tabana **Hamel tabanı** (Hamel basis) denir; adını, 1905'te bir tane kuran Georg Hamel'den alır [@hamel1905]. Kimse bir tanesini yazamaz. Varlığı seçim aksiyomuna dayanır: küme kuramcıları, bu aksiyom olmadan $\mathbb{R}$'nin $\mathbb{Q}$ üzerinde hiç tabanı olmamasının tutarlı olduğunu göstermiştir [@moore1982].
+@thm:fld-basis-exists gereğince $\mathbb{R}$, $\mathbb{Q}$ üzerinde bir uzay olarak bir $(h_i)_{i \in I}$ tabanı vardır ve $1$ ile $\sqrt{2}$, $\mathbb{Q}$ üzerinde bağımsız olduğu için $h_1 = 1$ ve $h_2 = \sqrt{2}$ alabiliriz. O zaman her gerçek sayı, $q_j$ katsayıları rasyonel olan bir $q_1h_{i_1} + \dots + q_kh_{i_k}$ sonlu bileşimi olarak tek bir biçimde yazılır. Böyle bir tabana **Hamel tabanı** (Hamel basis) denir; adını, 1905'te bir tane kuran Georg Hamel'den alır [@hamel1905]. Kimse bir tanesini yazamaz. Varlığı seçim aksiyomuna dayanır: küme teorisyenleri, bu aksiyom olmadan $\mathbb{R}$'nin $\mathbb{Q}$ üzerinde hiç tabanı olmamasının tutarlı olduğunu göstermiştir [@moore1982].
 :::
 
 ::: remark rem:fld-hamel-additive (f(x + y) = f(x) + f(y) denkleminin garip çözümleri)

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 August Ferdinand Möbius, 1855 tarihli *Theorie der Kreisverwandtschaft* adlı eserinde düzlemin çemberleri çemberlere götüren dönüşümlerini inceledi [@mobius1855]. Bu dönüşümlerin bileşke altında kapalı olduğunu ve dört noktanın çapraz oranını koruduğunu buldu. Bernhard Riemann, 1851 tarihli tezinde konform dönüşümleri karmaşık analizin bir parçası yaptı [@riemann1851]. Birden fazla sınır noktası olan her basit bağlantılı bölgenin diske konform denk olduğunu ileri sürdü. Bu, Bölüm 10'daki teoremdir. İspatı Dirichlet ilkesini kullandı ve sonradan onarılması gerekti.
 
-Elwin Bruno Christoffel [@christoffel1867] ve Hermann Amandus Schwarz [@schwarz1869], yarı düzlemin çokgenler üzerine dönüşümlerini yaklaşık aynı zamanda buldu. Schwarz, @thm:conf-schwarz-lemma ile gösterilen lemmayı bire bir dönüşümler için, konform dönüşümler üzerindeki çalışmasında bir adım olarak ispatladı. Constantin Carathéodory onu genel biçimiyle ifade etti ve ona adını verdi [@caratheodory1912]. Georg Pick onu @thm:conf-schwarz-pick ile gösterilen değişmez biçimde yazdı [@pick1916].
+Elwin Bruno Christoffel [@christoffel1867] ve Hermann Amandus Schwarz [@schwarz1869], yarı düzlemin çokgenler üzerine dönüşümlerini yaklaşık aynı zamanda buldu. Schwarz, @thm:conf-schwarz-lemma ile gösterilen lemmayı birebir dönüşümler için, konform dönüşümler üzerindeki çalışmasında bir adım olarak ispatladı. Constantin Carathéodory onu genel biçimiyle ifade etti ve ona adını verdi [@caratheodory1912]. Georg Pick onu @thm:conf-schwarz-pick ile gösterilen değişmez biçimde yazdı [@pick1916].
 
 ## Buradan nereye
 

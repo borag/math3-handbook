@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - iki tam sayının en büyük ortak bölenini Öklid algoritmasıyla hesaplamak ve algoritmanın neden durduğunu ve neden doğru cevabı verdiğini açıklamak;
 - genişletilmiş algoritmayla $ax + by = \gcd(a, b)$ olacak biçimde $x$ ve $y$ tam sayılarını bulmak ve $ax + by = c$ denkleminin ne zaman tam sayı çözümü olduğuna karar vermek;
 - en küçük ortak katları hesaplamak ve $\gcd(a, b) \operatorname{lcm}(a, b) = ab$ eşitliğini kullanmak;
-- bir doğal sayıyı $b \geq 2$ olan herhangi bir tabanda yazmak ve rakamlarının tek türlü belirlendiğini ispatlamak.
+- bir doğal sayıyı $b \geq 2$ olan herhangi bir tabanda yazmak ve basamaklarının tek türlü belirlendiğini ispatlamak.
 
 ## Ön koşullar
 

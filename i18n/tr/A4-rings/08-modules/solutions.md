@@ -23,7 +23,7 @@ reviewed_by: ""
 
 ::: answer chk:modh-homomorphisms
 1. @prop:modh-hom-cyclic gereğince $\gcd(12, 18) = 6$ tane vardır. Bunların $1$'deki değerleri $18/6 = 3$'ün katlarıdır: $0, 3, 6, 9, 12, 15$.
-2. $\mathbb{Z}/9$ içinde ancak ve ancak $3 \mid x$ ise $6x = 0$ olur, bu yüzden çekirdek $\{0, 3, 6\}$'dır. Görüntü $\{0, 6, 3\}$'tür, yani aynı kümedir. Eş çekirdek $(\mathbb{Z}/9)/\{0, 3, 6\} \cong \mathbb{Z}/3$'tür.
+2. $\mathbb{Z}/9$ içinde ancak ve ancak $3 \mid x$ ise $6x = 0$ olur, bu yüzden çekirdek $\{0, 3, 6\}$'dır. Görüntü $\{0, 6, 3\}$'tür, yani aynı kümedir. Koçekirdek $(\mathbb{Z}/9)/\{0, 3, 6\} \cong \mathbb{Z}/3$'tür.
 3. $x \mapsto 2x$ bir homomorfizmadır: $1$'deki değeri $2$'dir ve $\mathbb{Z}/6$ içinde $3 \cdot 2 = 6 = 0$. $x \mapsto x$ dönüşümü iyi tanımlı değildir: $\mathbb{Z}/3$ içinde $3 = 0$ ama $\mathbb{Z}/6$ içinde $3 \neq 0$.
 :::
 
@@ -40,8 +40,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:modh-exact
-1. Tamdır: $\mathbb{Z}/9$ içinde $3 \cdot 3 = 0$ olduğu için $f$ iyi tanımlıdır ve $\mathbb{Z}/9$ içinde $3x = 0$ yalnızca $\mathbb{Z}/3$ içinde $x = 0$ için olduğundan $f$ bire birdir. $g$ örtendir ve $\ker g = \{0, 3, 6\} = \operatorname{im} f$. Parçalanmaz: $\mathbb{Z}/9$ içinde mertebesi $9$ olan bir eleman vardır, $\mathbb{Z}/3 \oplus \mathbb{Z}/3$ içinde ise yoktur.
-2. Tamdır: $\operatorname{im} f = \{0, 3\} = \ker g$, $f$ bire bir ve $g$ örtendir. Parçalanır: $\mathbb{Z}/6$ içinde $3 \cdot 4 = 12 = 0$ olduğundan $s(x) = 4x$, $\mathbb{Z}/3 \to \mathbb{Z}/6$ bir homomorfizmasıdır ve $\mathbb{Z}/3$ içinde $g(s(1)) = 4 = 1$.
+1. Tamdır: $\mathbb{Z}/9$ içinde $3 \cdot 3 = 0$ olduğu için $f$ iyi tanımlıdır ve $\mathbb{Z}/9$ içinde $3x = 0$ yalnızca $\mathbb{Z}/3$ içinde $x = 0$ için olduğundan $f$ birebirdir. $g$ örtendir ve $\ker g = \{0, 3, 6\} = \operatorname{im} f$. Parçalanmaz: $\mathbb{Z}/9$ içinde mertebesi $9$ olan bir eleman vardır, $\mathbb{Z}/3 \oplus \mathbb{Z}/3$ içinde ise yoktur.
+2. Tamdır: $\operatorname{im} f = \{0, 3\} = \ker g$, $f$ birebir ve $g$ örtendir. Parçalanır: $\mathbb{Z}/6$ içinde $3 \cdot 4 = 12 = 0$ olduğundan $s(x) = 4x$, $\mathbb{Z}/3 \to \mathbb{Z}/6$ bir homomorfizmasıdır ve $\mathbb{Z}/3$ içinde $g(s(1)) = 4 = 1$.
 3. $s(t) = (t, 0, 0)$ için $\varphi(s(t)) = t$. Çekirdeğin tabanı $(1, -1, 0)$ ve $(0, 1, -1)$'dir: $a + b + c = 0$ ise $(a, b, c) = a(1, -1, 0) + (a + b)(0, 1, -1)$ ve bu iki vektör bağımsızdır.
 :::
 
@@ -116,13 +116,13 @@ $f_1 = (1, 2)$ ve $f_2 = (0, 1)$ yazalım. Bunlar $\mathbb{Z}^2$'nin bir tabanı
 :::
 
 ::: solution exr:modh-cokernel
-$A$ için: $A(u, v) = (u + 2v)(2, 1)$. Çekirdek $\mathbb{Z}(2, -1)$, görüntü $\mathbb{Z}(2, 1)$'dir. $\mathbb{Z}^2$'yi $\mathbb{Z}$ üzerine gönderen $\psi(a, b) = a - 2b$ dönüşümünün çekirdeği $\mathbb{Z}(2, 1)$'dir, bu yüzden eş çekirdek $\cong \mathbb{Z}$'dir.
+$A$ için: $A(u, v) = (u + 2v)(2, 1)$. Çekirdek $\mathbb{Z}(2, -1)$, görüntü $\mathbb{Z}(2, 1)$'dir. $\mathbb{Z}^2$'yi $\mathbb{Z}$ üzerine gönderen $\psi(a, b) = a - 2b$ dönüşümünün çekirdeği $\mathbb{Z}(2, 1)$'dir, bu yüzden koçekirdek $\cong \mathbb{Z}$'dir.
 
-$B$ için: çekirdek $0$'dır, görüntü $2\mathbb{Z} \oplus 4\mathbb{Z}$'dir ve eş çekirdek $\mathbb{Z}/2 \oplus \mathbb{Z}/4$'tür.
+$B$ için: çekirdek $0$'dır, görüntü $2\mathbb{Z} \oplus 4\mathbb{Z}$'dir ve koçekirdek $\mathbb{Z}/2 \oplus \mathbb{Z}/4$'tür.
 :::
 
 ::: solution exr:modh-isomorphism-proof
-1. $K = \ker\varphi$ olsun. $m + K = m' + K$ ise $m - m' \in K$, yani $\varphi(m) = \varphi(m')$ ve $\bar\varphi$ iyi tanımlıdır. Bir homomorfizmadır: $\bar\varphi(r(m + K) + (m' + K)) = \varphi(rm + m') = r\varphi(m) + \varphi(m')$. $\bar\varphi(m + K) = 0$ ise $m \in K$ ve $m + K$, $M/K$'nın sıfırıdır. Yani $\bar\varphi$ bire birdir. Görüntüsü $\operatorname{im}\varphi$'dir.
+1. $K = \ker\varphi$ olsun. $m + K = m' + K$ ise $m - m' \in K$, yani $\varphi(m) = \varphi(m')$ ve $\bar\varphi$ iyi tanımlıdır. Bir homomorfizmadır: $\bar\varphi(r(m + K) + (m' + K)) = \varphi(rm + m') = r\varphi(m) + \varphi(m')$. $\bar\varphi(m + K) = 0$ ise $m \in K$ ve $m + K$, $M/K$'nın sıfırıdır. Yani $\bar\varphi$ birebirdir. Görüntüsü $\operatorname{im}\varphi$'dir.
 2. $A = 4\mathbb{Z}$ ve $B = 6\mathbb{Z}$ ile: $A + B = 2\mathbb{Z}$ ve $A \cap B = 12\mathbb{Z}$. Yani $(4\mathbb{Z} + 6\mathbb{Z})/6\mathbb{Z} \cong 4\mathbb{Z}/12\mathbb{Z}$, bu da $4$ tarafından üretilen, mertebesi $3$ olan devirli bir gruptur.
 3. $N$ üzerinde $p(n) = n$ olan bir $p: M \to N$ homomorfizması olsun (@prop:modh-summand). Onun $L$'ye kısıtlaması, $N$'yi sabit bırakan bir $L \to N$ homomorfizmasıdır, bu yüzden $N$, $L$'nin bir direkt toplam terimidir. Karşıtı yanlıştır: $N = L = 2\mathbb{Z}$, $L$'nin bir direkt toplam terimidir ama $M = \mathbb{Z}$'nin değildir (@ex:modh-not-summand).
 :::
@@ -136,7 +136,7 @@ $B$ için: çekirdek $0$'dır, görüntü $2\mathbb{Z} \oplus 4\mathbb{Z}$'dir v
 ::: solution exr:modh-splitting-lemma
 $k(m) = (r(m), g(m))$ koyalım. Bu, bir $M \to N \oplus P$ homomorfizmasıdır.
 
-Bire birdir. $r(m) = 0$ ve $g(m) = 0$ ise $M$'deki tamlık gereğince bir $n$ için $m = f(n)$ olur. O zaman $n = rf(n) = r(m) = 0$, yani $m = 0$.
+Birebirdir. $r(m) = 0$ ve $g(m) = 0$ ise $M$'deki tamlık gereğince bir $n$ için $m = f(n)$ olur. O zaman $n = rf(n) = r(m) = 0$, yani $m = 0$.
 
 Örtendir. $(n, p)$ verilsin, $g(m_0) = p$ olan bir $m_0$ seçelim ve $m = m_0 + f(n - r(m_0))$ koyalım. O zaman $gf = 0$ olduğundan $g(m) = p$ ve $r(m) = r(m_0) + n - r(m_0) = n$.
 

@@ -31,7 +31,7 @@ Bir $R$ halkası için aşağıdakiler denktir.
 :::
 
 ::: corollary cor:ssm-ring-finite (Yarı basit bir halka sonlu bir toplamdır)
-$R$ yarı basit bir halka olsun. O zaman sonlu sayıda basit sol $L_a$ ideali için $R = L_1 \oplus \dots \oplus L_N$ olur. Her basit sol $R$-modülü bir $L_a$'ya izomorftur, bu yüzden $R$'nin izomorfizmaya kadar yalnızca sonlu sayıda basit modülü vardır.
+$R$ yarı basit bir halka olsun. O zaman sonlu sayıda basit sol $L_a$ ideali için $R = L_1 \oplus \dots \oplus L_N$ olur. Her basit sol $R$-modülü bir $L_a$'ya izomorftur, bu yüzden $R$'nin izomorfizma farkıyla yalnızca sonlu sayıda basit modülü vardır.
 :::
 
 ::: proof
@@ -71,6 +71,6 @@ $Re$ üzerinde $g$ elemanı $1$ olarak etki eder. $Rf$ üzerinde ise birimi $f$ 
 
 ::: check chk:ssm-rings
 1. $\mathbb{Z}/30$ yarı basit bir halka mıdır? $\mathbb{Z}/12$ yarı basit bir halka mıdır?
-2. $M_2(\mathbb{C}) \times \mathbb{C}$ halkasının izomorfizmaya kadar kaç basit modülü vardır?
+2. $M_2(\mathbb{C}) \times \mathbb{C}$ halkasının izomorfizma farkıyla kaç basit modülü vardır?
 3. $M_2(k)$ halkasının hangi sol idealleri basittir? $M_2(k)$'yi iki basit sol idealin toplamı olarak iki farklı biçimde ayrıştırın.
 :::

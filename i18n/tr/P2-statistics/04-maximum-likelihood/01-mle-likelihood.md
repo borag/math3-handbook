@@ -38,7 +38,7 @@ $$ L_5(\lambda) = \prod_{i=1}^5 \lambda e^{-\lambda t_i} = \lambda^5 e^{-6.5 \la
 Olabilirlik veriye yalnızca 5 sayısı ve 6.5 toplamı üzerinden bağlıdır.
 :::
 
-Olabilirliğin veriye yalnızca birkaç sayı üzerinden bağlı olması bir rastlantı değildir. Çarpanlara ayırma teoremine (@thm:pest-factorization) göre bir $T$ istatistiği ancak ve ancak $f(x; \theta) = g(T(x); \theta) \, h(x)$ ise [[sufficient-statistic|yeterli]] olur. Yani olabilirlik, $h(x)$ sabit çarpanı hariç, yeterli istatistiğin bir fonksiyonudur. Yalnızca olabilirliği kullanan her yöntem, yalnızca yeterli istatistiği kullanmış olur.
+Olabilirliğin veriye yalnızca birkaç sayı üzerinden bağlı olması bir rastlantı değildir. Çarpanlara ayırma teoremine (@thm:pest-factorization) göre bir $T$ istatistiği ancak ve ancak $f(x; \theta) = g(T(x); \theta) \, h(x)$ ise [[sufficient-statistic|yeterli]] olur. Yani olabilirlik, $h(x)$ sabit çarpanı farkıyla, yeterli istatistiğin bir fonksiyonudur. Yalnızca olabilirliği kullanan her yöntem, yalnızca yeterli istatistiği kullanmış olur.
 
 ## Daha çok veri, daha keskin olabilirlik
 

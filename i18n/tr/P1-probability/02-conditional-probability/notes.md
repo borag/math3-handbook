@@ -12,7 +12,7 @@ Adını taşıyan kural, Thomas Bayes'in bir denemesinde yer alır. Deneme, Baye
 
 Koşullu olasılığın bir oran olarak, bağımsızlığın da bir çarpım kuralı olarak tanımı, Kolmogorov'un 1933'te yazdığı aksiyomların parçasıdır [@kolmogorov1933]. Ondan önce bağımsızlık, deneylerin bir özelliğiydi: iki atış, paranın belleği olmadığı için bağımsızdı. Kolmogorov bağımsızlığı olasılık ölçüsünün bir özelliği, yani kontrol edebileceğimiz bir denklem yaptı.
 
-Émile Borel, 1909'da bağımsız denemelerin sonsuz dizilerini inceledi [@borel1909]. Rastgele bir sayının ondalık açılımında her rakamın ne sıklıkla göründüğünü bilmek istedi ve bu yolda birinci lemmanın bir biçimini ispatladı. Francesco Paolo Cantelli 1917'de birinci lemmanın bağımsızlığa ihtiyaç duymadığını ispatladı [@cantelli1917]. Bağımsızlık gerektiren ikinci lemma, Borel'in makalesine dayanır.
+Émile Borel, 1909'da bağımsız denemelerin sonsuz dizilerini inceledi [@borel1909]. Rastgele bir sayının ondalık açılımında her basamağın ne sıklıkla göründüğünü bilmek istedi ve bu yolda birinci lemmanın bir biçimini ispatladı. Francesco Paolo Cantelli 1917'de birinci lemmanın bağımsızlığa ihtiyaç duymadığını ispatladı [@cantelli1917]. Bağımsızlık gerektiren ikinci lemma, Borel'in makalesine dayanır.
 
 Üç kapı bilmecesini Steve Selvin 1975 tarihli bir mektupta ortaya attı [@selvin1975]. İki çocuk bilmecesi daha eskidir ve 1950'lerde matematik üzerine popüler köşe yazılarında yer aldı. William Thompson ve Edward Schumann, insanların bu hatayı ne sıklıkla yaptığını gösteren deneylerin ardından 1987'de savcının yanılgısını adlandırdı [@thompson1987]. Dennis Lindley, @exr:cp-secretary ile verilen sekreter problemini 1961'de çözdü [@lindley1961]. Thomas Ferguson onun dolambaçlı tarihini 1989'da anlattı [@ferguson1989].
 
@@ -22,4 +22,4 @@ Bölüm 3, rastgele değişkenler için bağımsızlığı onların tanımladı�
 
 ## Başka kitaplar
 
-[@grimmett2020, Bölüm 1] bu bölümü aynı düzeyde ele alır ve ölçü kuramsal çerçeveyi erkenden belirtir. [@feller1968, Bölüm V] koşullu olasılığa dair pek çok örnek ve Bayes kuralının klasik bir işlenişini içerir. [@blitzstein2019, Bölüm 2], üç kapı bilmecesi ve bütün çeşitlemeleri dahil birçok bilmeceyle dolu, okuru yormayan bir anlatımdır. [@grinstead1997, Bölüm 4] simülasyonlar ve tarih ekler.
+[@grimmett2020, Bölüm 1] bu bölümü aynı düzeyde ele alır ve ölçü teorik çerçeveyi erkenden belirtir. [@feller1968, Bölüm V] koşullu olasılığa dair pek çok örnek ve Bayes kuralının klasik bir işlenişini içerir. [@blitzstein2019, Bölüm 2], üç kapı bilmecesi ve bütün çeşitlemeleri dahil birçok bilmeceyle dolu, okuru yormayan bir anlatımdır. [@grinstead1997, Bölüm 4] simülasyonlar ve tarih ekler.

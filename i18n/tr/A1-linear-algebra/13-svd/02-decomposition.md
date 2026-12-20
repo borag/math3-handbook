@@ -60,7 +60,7 @@ $$ \mathbf{u}_1 = \frac{B\mathbf{v}_1}{\sqrt3} = \frac{1}{\sqrt6}\begin{bmatrix}
 Ayrışım tek değildir. Her $\mathbf{u}_i$, $\mathbf{v}_i$ çifti birlikte işaret değiştirebilir. Bir tekil değer tekrarlandığında, $A^{\mathsf T}A$ matrisinin ona ait özuzayının her ortonormal tabanı işe yarar; örneğin birim matriste $U = V$ herhangi bir ortogonal matris olabilir. Tekil değerlerin kendileri ise tektir, çünkü $A^{\mathsf T}A$'nın özdeğerlerinden gelirler.
 
 ::: pitfall pit:svd-independent-u
-$U$ matrisini $AA^{\mathsf T}$ matrisinin özvektörlerinden, $V$ matrisini $A^{\mathsf T}A$ matrisinin özvektörlerinden birbirinden ayrı olarak hesaplamayın. Özvektörler yalnızca işarete kadar belirlidir ve yanlış bir işaret çifti $U\Sigma V^{\mathsf T} \neq A$ verir. $A = \begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix}$ için $\mathbf{u}_1 = -(1, 3)/\sqrt{10}$ ile $\mathbf{v}_1 = (1, 1)/\sqrt2$ seçimi iki matrisin de özvektörlerinden oluşan bir çifttir ama ilk terimde $-A$ verir. Önce $\mathbf{v}_i$'yi alın, sonra $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$ hesaplayın.
+$U$ matrisini $AA^{\mathsf T}$ matrisinin özvektörlerinden, $V$ matrisini $A^{\mathsf T}A$ matrisinin özvektörlerinden birbirinden ayrı olarak hesaplamayın. Özvektörler yalnızca işaret farkıyla belirlidir ve yanlış bir işaret çifti $U\Sigma V^{\mathsf T} \neq A$ verir. $A = \begin{bmatrix} 3 & 0 \\ 4 & 5 \end{bmatrix}$ için $\mathbf{u}_1 = -(1, 3)/\sqrt{10}$ ile $\mathbf{v}_1 = (1, 1)/\sqrt2$ seçimi iki matrisin de özvektörlerinden oluşan bir çifttir ama ilk terimde $-A$ verir. Önce $\mathbf{v}_i$'yi alın, sonra $\mathbf{u}_i = A\mathbf{v}_i/\sigma_i$ hesaplayın.
 :::
 
 ## Ayrışımı hesaplamak

@@ -37,7 +37,7 @@ Birçok nicelik yıldan yıla büyür: bir kentin nüfusu, dükkânlarındaki fi
 
 ## Neden nasıl bulunur
 
-$x$'in $y$'yi etkilediğini göstermenin en sağlam yolu bir [[randomized-controlled-experiment|rastgele kontrollü deney]]dir (@def:sty-rce). Hangi birimlerin $x$'in hangi değerini alacağına şans karar verir. @prop:sty-balance gereğince şans, bilinen ve bilinmeyen karıştırıcı değişkenleri gruplar arasında dengeler. Böylece gruplar arasında $y$'deki bir fark, şans payı dışında, $x$'in etkisidir.
+$x$'in $y$'yi etkilediğini göstermenin en sağlam yolu bir [[randomized-controlled-experiment|rastgele kontrollü deney]]dir (@def:sty-rce). Hangi birimlerin $x$'in hangi değerini alacağına şans karar verir. @prop:sty-balance gereğince şans, bilinen ve bilinmeyen karıştırıcı değişkenleri gruplar arasında dengeler. Böylece gruplar arasında $y$'deki bir fark, şans payı farkıyla, $x$'in etkisidir.
 
 Çoğu zaman deney yapmak mümkün ya da izinli değildir. Öğrencilerin yaşını biz seçemeyiz; kimin sigara içeceğini de seçmemeliyiz. O zaman bir nedene ilişkin kanıt, birçok gözlemsel çalışmanın birlikte verdiği sonuçtan gelir. İlişki güçlüyse ve birçok grupta ve birçok çalışmada görülüyorsa neden daha inandırıcı olur. Nedenin etkiden önce gelmesi, nedenin artınca etkinin de artması ve bir mekanizmanın bunu açıklaması da yardımcı olur.
 

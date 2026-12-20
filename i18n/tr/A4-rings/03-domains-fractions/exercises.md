@@ -84,7 +84,7 @@ $p$ bir asal sayı olsun.
 
 1. $F$, karakteristiği $p$ olan sonlu bir cisim olsun. $F$'nin her elemanının $F$ içinde tek bir $p$. dereceden kökü olduğunu gösterin. @ex:idom-frobenius-f9 içindeki $\mathbb{F}_9$ cisminde $\alpha$'nın küpkökünü bulun.
 2. $x$'in $\mathbb{F}_p(x)$ içinde bir $p$. kuvvet olmadığını gösterin. (İpucu: $f^p = xg^p$ eşitliğinde dereceleri karşılaştırın.)
-3. Sonsuz $\mathbb{F}_p(x)$ cisminin Frobenius dönüşümünün bire bir olduğunu ama örten olmadığını çıkarın.
+3. Sonsuz $\mathbb{F}_p(x)$ cisminin Frobenius dönüşümünün birebir olduğunu ama örten olmadığını çıkarın.
 :::
 
 ::: exercise exr:idom-finite-ideals {level=3}
@@ -100,7 +100,7 @@ $A$, $\mathbb{Q}$ halkasının bir alt halkası olsun. $A$, $1$'i içerdiği iç
 
 1. $a/b \in A$ en sade biçimde yazılmış olsun. $1/b \in A$ olduğunu gösterin. (İpucu: Bézout teoremini, @thm:bezout, kullanın.)
 2. $P$, $1/p \in A$ olan asal $p$ sayılarının kümesi olsun; $S$ de $P$ içindeki asalların çarpımlarının kümesi olsun ve $1$ boş çarpım sayılsın. $S$'nin bir çarpımsal küme olduğunu ve $A = S^{-1}\mathbb{Z}$ olduğunu gösterin.
-3. $\mathbb{Q}$ halkasının alt halkalarının, asal sayı kümeleriyle bire bir karşılık geldiğini çıkarın. Hangi küme $\mathbb{Z}$'yi, hangisi $\mathbb{Q}$'yu, hangisi $\mathbb{Z}_{(3)}$'ü verir?
+3. $\mathbb{Q}$ halkasının alt halkalarının, asal sayı kümeleriyle birebir karşılık geldiğini çıkarın. Hangi küme $\mathbb{Z}$'yi, hangisi $\mathbb{Q}$'yu, hangisi $\mathbb{Z}_{(3)}$'ü verir?
 :::
 
 ::: exercise exr:idom-gauss-fermat {level=4 source=gauss1801}
@@ -116,7 +116,7 @@ Gauss, 1801 tarihli *Disquisitiones Arithmeticae* adlı kitabında Fermat teorem
 $d > 1$, kare olmayan bir tam sayı olsun.
 
 1. $x^2 - dy^2 = 1$ denkleminin tam sayılardaki çözümlerinin, $\mathbb{Z}[\sqrt d]$ içinde normu $1$ olan $x + y\sqrt d$ elemanları olduğunu ve bunların $\mathbb{Z}[\sqrt d]^{\times}$ grubunda indeksi $1$ ya da $2$ olan bir alt grup oluşturduğunu gösterin.
-2. Sayılar teorisi cildinin ispatladığı gibi, $u \neq \pm 1$ olan bir tersinir eleman bulunduğunu kabul edin. $\varepsilon > 1$ olan en küçük bir tersinir eleman olduğunu ve tersinir elemanların $n \in \mathbb{Z}$ için $\pm \varepsilon^n$ sayıları olduğunu gösterin.
+2. Sayı teorisi cildinin ispatladığı gibi, $u \neq \pm 1$ olan bir tersinir eleman bulunduğunu kabul edin. $\varepsilon > 1$ olan en küçük bir tersinir eleman olduğunu ve tersinir elemanların $n \in \mathbb{Z}$ için $\pm \varepsilon^n$ sayıları olduğunu gösterin.
 3. $d = 7$ için $b = 1, 2, 3, \dots$ değerlerini tarayarak $\varepsilon$'u bulun ve normu $-1$ olan hiçbir tersinir eleman olmadığını gösterin.
 4. $d = 61$ için $\varepsilon = 29718 + 3805\sqrt{61}$ olduğunu kabul edin. $N(\varepsilon) = -1$ olduğunu kontrol edin ve $x^2 - 61y^2 = 1$ denkleminin pozitif tam sayılardaki en küçük çözümünü bulun.
 :::

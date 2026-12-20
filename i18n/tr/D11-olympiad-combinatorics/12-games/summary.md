@@ -17,7 +17,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $a \oplus b$ | $a$ ile $b$'nin Nim toplamı: ikilik tabandaki rakamlarının elde olmadan toplanması | @sec:cgt-nim |
+| $a \oplus b$ | $a$ ile $b$'nin Nim toplamı: ikilik tabandaki basamaklarının elde olmadan toplanması | @sec:cgt-nim |
 | $\operatorname{mex} S$ | $S$ sonlu kümesinde bulunmayan en küçük doğal sayı | @sec:cgt-sprague-grundy |
 | $\mathcal{G}(x)$ | $x$ konumunun Grundy değeri | @sec:cgt-sprague-grundy |
 | $\phi$ | altın oran $(1 + \sqrt{5})/2$ | @sec:cgt-computing |

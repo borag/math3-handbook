@@ -17,7 +17,7 @@ $A$, $F$ cismi üzerinde bir $n \times n$ matris olsun ve değişmez çarpanlar�
 :::
 
 ::: proof
-1. $P$ ve $Q$, $F[x]$ üzerinde tersinir olmak üzere $P(xI - A)Q = \operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ olsun. $P$ ve $Q$'nun determinantları $F[x]$'in birimleridir, yani sıfırdan farklı sabitlerdir. Böylece $\chi_A = \det(xI - A)$, $d_1 \cdots d_s$ çarpımının sıfırdan farklı bir sabit katıdır. İki polinom da moniktir, bu yüzden sabit $1$'dir.
+1. $P$ ve $Q$, $F[x]$ üzerinde tersinir olmak üzere $P(xI - A)Q = \operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ olsun. $P$ ve $Q$'nun determinantları $F[x]$'in tersinir elemanlarıdır, yani sıfırdan farklı sabitlerdir. Böylece $\chi_A = \det(xI - A)$, $d_1 \cdots d_s$ çarpımının sıfırdan farklı bir sabit katıdır. İki polinom da moniktir, bu yüzden sabit $1$'dir.
 
 2. @prop:canf-annihilator-minpoly gereğince $\operatorname{Ann}(V_A) = (m_A)$ olur. @thm:canf-rational gereğince $V_A$, değişmez çarpanları $d_1, \dots, d_s$ olan bir burulma modülüdür, bu yüzden @prop:snf-annihilator gereğince $\operatorname{Ann}(V_A) = (d_s)$ olur. Bir idealin iki monik üreteci eşittir, dolayısıyla $m_A = d_s$.
 

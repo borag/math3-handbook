@@ -91,9 +91,9 @@ $K = ([0, 1] \times \{ 0 \}) \cup \bigcup_{n \ge 1} (\{ 1/n \} \times [0, 1])$ o
 :::
 
 ::: exercise exr:mcon-injections {level=3}
-1. $S$ çemberinden $\mathbb{R}$'ye sürekli bir bire bir dönüşüm olmadığını gösterin. @thm:mcont-compact-bijection teoremini ve @ex:mcon-intervals-circle örneğini kullanın.
-2. $\mathbb{R}^2$'den $\mathbb{R}$'ye sürekli bir bire bir dönüşüm olmadığını gösterin.
-3. $I$ bir aralık ve $f \colon I \to \mathbb{R}$ sürekli bir bire bir dönüşüm olsun. $f$'nin kesin monoton olduğunu gösterin. Değilse $I$ içinde $f(p) > f(q)$ olan $p < q$ ve $f(r) < f(s)$ olan $r < s$ vardır. $x(t) = (1 - t) p + t r$ ve $y(t) = (1 - t) q + t s$ için $[0, 1]$ üzerindeki $f(y(t)) - f(x(t))$ fonksiyonuna @cor:mcon-ivt uygulayın.
+1. $S$ çemberinden $\mathbb{R}$'ye sürekli bir birebir dönüşüm olmadığını gösterin. @thm:mcont-compact-bijection teoremini ve @ex:mcon-intervals-circle örneğini kullanın.
+2. $\mathbb{R}^2$'den $\mathbb{R}$'ye sürekli bir birebir dönüşüm olmadığını gösterin.
+3. $I$ bir aralık ve $f \colon I \to \mathbb{R}$ sürekli bir birebir dönüşüm olsun. $f$'nin kesin monoton olduğunu gösterin. Değilse $I$ içinde $f(p) > f(q)$ olan $p < q$ ve $f(r) < f(s)$ olan $r < s$ vardır. $x(t) = (1 - t) p + t r$ ve $y(t) = (1 - t) q + t s$ için $[0, 1]$ üzerindeki $f(y(t)) - f(x(t))$ fonksiyonuna @cor:mcon-ivt uygulayın.
 :::
 
 ::: exercise exr:mcon-letters {level=3}

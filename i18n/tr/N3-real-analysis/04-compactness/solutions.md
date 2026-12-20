@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:cpt-cantor-set
 1. $\tfrac14 = 0.020202\dots_3$ sayısı $C$ içindedir. $\tfrac{3}{10} = 0.02200220\dots_3$ sayısı $C$ içindedir. $3$ ile çarpmanın $0.9, 2.7, 2.1, 0.3$ adımları bunu gösterir. $\tfrac59$ sayısı çıkarılan $(\tfrac13, \tfrac23)$ aralığındadır, bu yüzden $C$ içinde değildir. $\tfrac79 = 0.20222\dots_3$ sayısı $C$ içindedir ve $C_2$'nin $[\tfrac23, \tfrac79]$ aralığının sağ ucudur.
-2. $a_k \in \{0, 2\}$ olmak üzere $x = \sum_k a_k 3^{-k}$ ise, $\sum_k 2 \cdot 3^{-k} = 1$ olduğundan $1 - x = \sum_k (2 - a_k) 3^{-k}$ olur. $2 - a_k$ rakamları yine $\{0, 2\}$ içindedir. Bu yüzden @prop:cpt-cantor-digits gereğince $x \in C$ ise $1 - x \in C$ olur. Tersi, bunu $1 - x$'e uygulayarak çıkar.
+2. $a_k \in \{0, 2\}$ olmak üzere $x = \sum_k a_k 3^{-k}$ ise, $\sum_k 2 \cdot 3^{-k} = 1$ olduğundan $1 - x = \sum_k (2 - a_k) 3^{-k}$ olur. $2 - a_k$ basamakları yine $\{0, 2\}$ içindedir. Bu yüzden @prop:cpt-cantor-digits gereğince $x \in C$ ise $1 - x \in C$ olur. Tersi, bunu $1 - x$'e uygulayarak çıkar.
 3. $C_{10}$ aşamasında uzunluğu $3^{-10}$ olan $2^{10} = 1024$ aralık vardır. Toplam uzunluk $(2/3)^{10} = 1024/59049 \approx 0.0173$'tür.
 :::
 
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cpt-ternary-quarter
-1. $3$ ile çarpmak, $\tfrac14 \to \tfrac34$ dönüşümünü $0$ basamağıyla, $\tfrac34 \to \tfrac94$ dönüşümünü $2$ basamağı ve $\tfrac14$ kalanıyla verir. Yani $\tfrac14 = 0.020202\dots_3$ ve $\tfrac34 = 0.202020\dots_3$. İkisinde de yalnızca $0$ ve $2$ rakamları vardır, bu yüzden @prop:cpt-cantor-digits gereğince ikisi de $C$ içindedir.
+1. $3$ ile çarpmak, $\tfrac14 \to \tfrac34$ dönüşümünü $0$ basamağıyla, $\tfrac34 \to \tfrac94$ dönüşümünü $2$ basamağı ve $\tfrac14$ kalanıyla verir. Yani $\tfrac14 = 0.020202\dots_3$ ve $\tfrac34 = 0.202020\dots_3$. İkisinde de yalnızca $0$ ve $2$ basamakları vardır, bu yüzden @prop:cpt-cantor-digits gereğince ikisi de $C$ içindedir.
 2. $C_n$ aralıklarının uzunluğu $3^{-n}$'dir ve $n$ üzerinden tümevarımla uçları $3^{-n}$'nin katlarıdır. $k/3^n$ ucunun üçlü gösterimi sonludur. $\tfrac14$ sayısının üçlü gösterimi sıfırlarla ya da ikilerle bitmez, bu yüzden $k/3^n$ biçiminde değildir ve bir uç değildir.
 :::
 
@@ -83,7 +83,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cpt-cantor-uncountable
-1. @prop:cpt-cantor-digits gereğince $\varphi$, $\{0, 1\}^{\mathbb{N}}$ kümesinden $C$ üzerine bir bire bir örten dönüşümdür. @thm:cantor-diagonal gereğince $\{0, 1\}^{\mathbb{N}}$ sayılamazdır, bu yüzden $C$ sayılamazdır.
+1. @prop:cpt-cantor-digits gereğince $\varphi$, $\{0, 1\}^{\mathbb{N}}$ kümesinden $C$ üzerine bir birebir örten dönüşümdür. @thm:cantor-diagonal gereğince $\{0, 1\}^{\mathbb{N}}$ sayılamazdır, bu yüzden $C$ sayılamazdır.
 2. $C_n$ aşamasında $2^{n+1}$ uç vardır ve sayılabilir sayıda sonlu kümenin birleşimi sayılabilirdir. Sayılamaz $C$ kümesinin sayılabilir bir alt kümesi, $C$'nin sayılamaz sayıda noktasını dışarıda bırakır. Bir örnek, @exr:cpt-ternary-quarter gereğince, $\tfrac14$ sayısıdır.
 :::
 
@@ -96,7 +96,7 @@ reviewed_by: ""
 ::: solution exr:cpt-discrete
 1. Sonlu bir uzay @ex:cpt-first-examples gereğince kompakttır. Ayrık metrikte her tek noktalı $\{x\} = B(x, \tfrac12)$ kümesi açıktır. Bu kümeler $X$'i örter ve bir alt örtü bunların her birini tutmak zorundadır. Bu yüzden sonlu bir alt örtü yalnızca $X$ sonlu ise vardır.
 2. Her $x \in K$ için $B(x, r_x) \cap K = \{x\}$ olacak biçimde $r_x > 0$ seçin. Bu yuvarlar $K$'yi örter ve sonlu bir alt örtü $K$'nin yalnızca sonlu sayıda noktasını içerir. $K$'yi örttükleri için $K$ sonludur.
-3. Sonsuz bir kompakt metrik uzayın her noktası izole olsaydı, 2. madde uzayı sonlu yapardı.
+3. Sonsuz bir kompakt metrik uzayın her noktası yalıtılmış olsaydı, 2. madde uzayı sonlu yapardı.
 :::
 
 ::: solution exr:cpt-compact-lean
@@ -146,7 +146,7 @@ $$ 2^{n-1} \le N(3^{-n}) \le N(s) \le N(3^{-n-1}) \le 2^{n+1} . $$
 Ayrıca $n \log 3 \le \log(1/s) \le (n + 1) \log 3$. Böylece şu elde edilir:
 $$ \frac{(n - 1) \log 2}{(n + 1) \log 3} \le \frac{\log N(s)}{\log(1/s)} \le \frac{(n + 1) \log 2}{n \log 3} , $$
 ve iki sınır da $n \to \infty$ iken $\log 2 / \log 3$'e yakınsar.
-2. Her $D_n$ sonlu sayıda kapalı aralığın birleşimidir, bu yüzden $D$ kapalıdır ve $[0, 1]$ içinde olduğu için kompakttır. $\sigma \mapsto \sum_k 3 \sigma_k 4^{-k}$ dönüşümü $\{0, 1\}^{\mathbb{N}}$ kümesinden $D$ içine bire birdir, bu yüzden $D$ sayılamazdır. $D_n$ aşamasında uzunluğu $4^{-n}$ olan $2^n$ aralık vardır ve aralarındaki boşluklar en az $2 \cdot 4^{-n}$ uzunluğundadır. @eq:cpt-cantor-boxes için kullanılan akıl yürütme $2^{n-1} \le N(4^{-n}) \le 2^n$ verir. 1. maddedeki gibi oran $\log 2 / \log 4 = \tfrac12$'ye yakınsar.
+2. Her $D_n$ sonlu sayıda kapalı aralığın birleşimidir, bu yüzden $D$ kapalıdır ve $[0, 1]$ içinde olduğu için kompakttır. $\sigma \mapsto \sum_k 3 \sigma_k 4^{-k}$ dönüşümü $\{0, 1\}^{\mathbb{N}}$ kümesinden $D$ içine birebirdir, bu yüzden $D$ sayılamazdır. $D_n$ aşamasında uzunluğu $4^{-n}$ olan $2^n$ aralık vardır ve aralarındaki boşluklar en az $2 \cdot 4^{-n}$ uzunluğundadır. @eq:cpt-cantor-boxes için kullanılan akıl yürütme $2^{n-1} \le N(4^{-n}) \le 2^n$ verir. 1. maddedeki gibi oran $\log 2 / \log 4 = \tfrac12$'ye yakınsar.
 :::
 
 ::: solution exr:cpt-cantor-sum
@@ -166,11 +166,11 @@ ve iki sınır da $n \to \infty$ iken $\log 2 / \log 3$'e yakınsar.
 1. $L$ kompakttır, bu yüzden tümüyle sınırlıdır. @prop:cpt-net-inside gereğince $L$'nin noktalarından oluşan sonlu bir $(\varepsilon/2)$-ağı $s_1, \dots, s_r$ vardır. $L_i = \{ y \in L : d(y, s_i) \le \varepsilon/2 \}$ kümeleri kapalıdır, boş değildir, çapları en çok $\varepsilon$'dur ve $L$'yi örter. $2^m \ge r$ olacak biçimde $m$ seçin ve $2^m$ küme elde etmek için $L_r$'yi tekrarlayın.
 2. Aşama aşama ilerleyin. Uzunluğu en çok $n_j$ olan kelimeler için $K_w$ kümelerinin kurulduğunu varsayın. Uzunluğu $n_j$ olan her $w$ kelimesi için, $\varepsilon = 2^{-j}$ ile 1. madde $K_w$'yi $2^{m}$ parçaya böler ve bu kelimelerin hepsi için tek bir $m$ vardır. $K_w$'nin parçalarını, uzunluğu $m$ olan $u$ kelimeleri için $wu$ kelimeleriyle indisleyin. Daha kısa bir $u$ için $K_{wu}$, indisi $wu$ ile başlayan parçaların birleşimi olsun. Bu kümeler kapalıdır, boş değildir ve $K_{wu} = K_{wu0} \cup K_{wu1}$. $n_{j+1} = n_j + m$ alın. Uzunluğu en az $n_{j+1}$ olan kelimelerin kümelerinin çapı en çok $2^{-j}$'dir.
 3. $K_{\sigma_1 \dots \sigma_n}$ kümeleri iç içedir, boş değildir, kapalıdır ve çapları $0$'a yakınsar. Kompakt $K$ uzayı tamdır, bu yüzden @thm:cmpl-cantor-intersection gereğince bu kümelerin tek bir $g(\sigma)$ ortak noktası vardır. $y \in K$ olsun. $K_w = K_{w0} \cup K_{w1}$ olduğundan, $\sigma$'nın harfleri her $n$ için $y \in K_{\sigma_1 \dots \sigma_n}$ olacak biçimde birer birer seçilebilir ve o zaman $g(\sigma) = y$. $\sigma$ ve $\tau$ ilk $n$ harfte uyuşuyorsa, $g(\sigma)$ ve $g(\tau)$, $|w| = n$ olan aynı $K_w$ kümesindedir ve $d(g(\sigma), g(\tau)) \le \sup_{|w| = n} \operatorname{diam} K_w$.
-4. $g$ örten ve $\varphi$, $C$ üzerine bire bir örten olduğundan $f$ örtendir. $C$ içinde $x_k \to x$ olsun. @eq:cpt-cantor-map eşitliğinden sonraki gözlem gereğince, her $n$ için bir $k$'den itibaren $x_k$ ve $x$'in rakamları ilk $n$ yerde uyuşur. 3. madde gereğince bu $k$'ler için $d(f(x_k), f(x)) \le \sup_{|w| = n} \operatorname{diam} K_w$ ve bu sınır $n$ büyürken $0$'a yakınsar. Böylece $f(x_k) \to f(x)$.
+4. $g$ örten ve $\varphi$, $C$ üzerine birebir örten olduğundan $f$ örtendir. $C$ içinde $x_k \to x$ olsun. @eq:cpt-cantor-map eşitliğinden sonraki gözlem gereğince, her $n$ için bir $k$'den itibaren $x_k$ ve $x$'in basamakları ilk $n$ yerde uyuşur. 3. madde gereğince bu $k$'ler için $d(f(x_k), f(x)) \le \sup_{|w| = n} \operatorname{diam} K_w$ ve bu sınır $n$ büyürken $0$'a yakınsar. Böylece $f(x_k) \to f(x)$.
 :::
 
 ::: solution exr:cpt-box-count
-1. Her sol ucu, $a$ bir tam sayı olmak üzere $a / 3^m$ biçiminde yazın ve kenarı $3^{-n}$ olan kutuyu, $a$'nın $3^{m-n}$'e tam sayı bölmesinin sonucu olarak hesaplayın. Tam sayı bölmesi, kutuların uçlarında kayan noktalı sayıların yuvarlama hatalarından kaçınır. Bu bölmenin sonucu, $a / 3^m$ sayısının ilk $n$ üçlü basamağını taşır ve bu rakamlar $0$ ya da $2$'dir. Böylece $n = 0, \dots, 10$ için sayımlar $1, 2, 4, \dots, 1024$ olur.
+1. Her sol ucu, $a$ bir tam sayı olmak üzere $a / 3^m$ biçiminde yazın ve kenarı $3^{-n}$ olan kutuyu, $a$'nın $3^{m-n}$'e tam sayı bölmesinin sonucu olarak hesaplayın. Tam sayı bölmesi, kutuların uçlarında kayan noktalı sayıların yuvarlama hatalarından kaçınır. Bu bölmenin sonucu, $a / 3^m$ sayısının ilk $n$ üçlü basamağını taşır ve bu basamaklar $0$ ya da $2$'dir. Böylece $n = 0, \dots, 10$ için sayımlar $1, 2, 4, \dots, 1024$ olur.
 2. $n = 4, \dots, 20$ için sayımlar $10, 16, 28, 42, 70, 102, 154, 240, 362, 570, 887, 1334, 2145, 3258, 4952, 7686, 11\,281$'dir. En küçük kareler eğimi $0.6295$'tir ve $\log 2 / \log 3 \approx 0.6309$.
 3. Kenarı $2^{-2k}$ olan bir kutu, 4 tabanında ilk $k$ basamağı sabitler. Kenarı $2^{-2k-1}$ olan bir kutu, sonraki basamağın $0$'ı $3$'ten ayıran ilk ikili basamağını da sabitler. Bu yüzden sayımlar $2^{\lceil n/2 \rceil}$, yani $4, 8, 8, 16, 16, \dots, 1024, 1024$ olur. $n = 4, \dots, 20$ üzerindeki eğim $0.5$'tir, çünkü tek $n$'lerdeki fazladan yarımlar aralığın ortasına göre simetrik durur.
 :::

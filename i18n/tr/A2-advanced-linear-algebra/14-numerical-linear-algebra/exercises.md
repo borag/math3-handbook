@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:nla-epsilon {level=1}
-1. `float32` biçimi 24 ikili rakam, `bfloat16` biçimi 8 ikili rakam saklar. Her biri için $\varepsilon_{\mathrm{mach}}$ ve $u$ değerlerini ve vaat ettikleri doğru ondalık basamak sayısını bulun.
+1. `float32` biçimi 24 ikili basamak, `bfloat16` biçimi 8 ikili basamak saklar. Her biri için $\varepsilon_{\mathrm{mach}}$ ve $u$ değerlerini ve vaat ettikleri doğru ondalık basamak sayısını bulun.
 2. `float64` biçiminde $\operatorname{fl}(1 + u)$ nedir? Tam ortada kalma durumu için @rem:num-ieee içindeki kuralı kullanın.
 3. $\varepsilon_{\mathrm{mach}}$, $\operatorname{fl}(1 + x) > 1$ olan en küçük $x > 0$ sayısı mıdır?
 :::

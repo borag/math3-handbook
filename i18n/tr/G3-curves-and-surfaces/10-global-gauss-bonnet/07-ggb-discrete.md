@@ -53,7 +53,7 @@ Girdi: $\mathbf{x}_i$ köşeleri ve üçgenleriyle bir ağ.
 1. Her üçgen ve onun her üç ayrıtı $\{i, j\}$ için, $i < j$ olarak yazılmış hâliyle, $\{i, j\}$ sayacına $1$ ekleyin.
 2. Her sayaç $2$ ise ağ kapalıdır. $E$ sayısı, sayacı olan ayrıtların sayısıdır.
 3. $\chi = V - E + F$ değerini ve @alg:gcv-discrete algoritmasındaki $D_i$ açı eksikliklerinin toplamını döndürün.
-4. Kapalı bir ağ için $\lvert \sum_i D_i - 2\pi\chi \rvert$ değerinin yuvarlama hatası dışında $0$ olduğunu kontrol edin.
+4. Kapalı bir ağ için $\lvert \sum_i D_i - 2\pi\chi \rvert$ değerinin yuvarlama hatası farkıyla $0$ olduğunu kontrol edin.
 :::
 
 Adım 1'deki sayım, indeks çiftlerinden tam sayılara giden bir dönüşümdür. Her ayrıt, iki üçgeninin her birinden bir kez bulunur.

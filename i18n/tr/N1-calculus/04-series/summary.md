@@ -23,4 +23,4 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\sum_{n=1}^{\infty} a_n$ | terimleri $a_n$ olan seri ya da onun toplamı | @sec:series-partial-sums |
 | $\sum_{n=1}^{\infty} a_n = \infty$ | kısmi toplamlar sonsuza ıraksar | @sec:series-partial-sums |
-| $\sum_{n=1}^{\infty} a_{\sigma(n)}$ | $\sum a_n$ serisinin $\sigma$ bire bir örten fonksiyonuyla yeniden düzenlenmesi | @sec:series-absolute |
+| $\sum_{n=1}^{\infty} a_{\sigma(n)}$ | $\sum a_n$ serisinin $\sigma$ birebir örten fonksiyonuyla yeniden düzenlenmesi | @sec:series-absolute |

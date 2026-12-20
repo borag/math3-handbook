@@ -12,7 +12,7 @@ Evgraf Fedorov, 1891'de on yedi düzlem grubunun ilk eksiksiz listesini verdi [@
 
 ## Buradan nereye
 
-Bölüm 5, duvar kâğıdı gruplarını karşılaştırmak için kullandığımız bütün afin dönüşümleri inceler. Bölüm 7 küreyi inceler. Orada $O(3)$'ün sonlu grupları nokta gruplarının rolünü oynar. Bölüm 11 hiperbolik düzlemi kurar. Orada ayrık gruplar, $1/p + 1/q + 1/r < 1$ koşulunda $\pi/p$, $\pi/q$ ve $\pi/r$ açılı üçgenlerle döşemelere sahiptir. Bu grupların orbifold imzalarının bedeli $2$'den büyüktür. Uzayda, bir kafes ve bir nokta grubundan oluşan aynı yöntem 230 kristalografik grubu verir. Bieberbach'ın bir teoremi, her boyutta bunların afin denkliğe kadar yalnızca sonlu sayıda olduğunu söyler.
+Bölüm 5, duvar kâğıdı gruplarını karşılaştırmak için kullandığımız bütün afin dönüşümleri inceler. Bölüm 7 küreyi inceler. Orada $O(3)$'ün sonlu grupları nokta gruplarının rolünü oynar. Bölüm 11 hiperbolik düzlemi kurar. Orada ayrık gruplar, $1/p + 1/q + 1/r < 1$ koşulunda $\pi/p$, $\pi/q$ ve $\pi/r$ açılı üçgenlerle döşemelere sahiptir. Bu grupların orbifold imzalarının bedeli $2$'den büyüktür. Uzayda, bir kafes ve bir nokta grubundan oluşan aynı yöntem 230 kristalografik grubu verir. Bieberbach'ın bir teoremi, her boyutta bunların afin denklik farkıyla yalnızca sonlu sayıda olduğunu söyler.
 
 ## Başka kitaplar
 

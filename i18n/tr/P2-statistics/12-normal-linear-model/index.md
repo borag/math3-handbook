@@ -12,7 +12,7 @@ Bölüm 10, bir seferde tek bir katsayıyı $t$ istatistiğiyle test etti. Bilim
 $\mathbb{R}^3$ içinde $\mathbf{y} = (1, 3, 2)$ verisi, $\mathbf{1}$ ve $\mathbf{x} = (1, 2, 3)$ ile gerilen $L$ düzlemi ve $\mathbf{1}$ doğrusu $L_0$. Düzlemdeki uyum $\hat{\mathbf{y}} = (1.5, 2, 2.5)$, doğru üzerindeki uyum $\hat{\mathbf{y}}_0 = (2, 2, 2)$ olur. Artıkların uzunluklarının kareleri $\operatorname{RSS} = 1.5$ ve $\operatorname{RSS}_0 = 2$ olur. $\hat{\mathbf{y}} - \hat{\mathbf{y}}_0$ kenarının uzunluğunun karesi $0.5 = 2 - 1.5$ olur.
 :::
 
-$F$ istatistiği, her biri kendi serbest doğrultu sayısına bölünmüş iki uzunluk karesini karşılaştırır. Hatalar normal olduğunda ve küçük model doğru olduğunda bu oranın dağılımı her örneklem büyüklüğü için kesindir. İspat iki teoreme dayanır. Gauss ve Markov teoremi, en küçük karelerin hiç normallik varsaymadan en iyi doğrusal yansız kestiricileri verdiğini söyler. Cochran teoremi, normal değişkenlerin bir kareler toplamını bağımsız ki-kare parçalarına ayırır ve $F$ dağılımı hemen çıkar.
+$F$ istatistiği, her biri kendi serbest yön sayısına bölünmüş iki uzunluk karesini karşılaştırır. Hatalar normal olduğunda ve küçük model doğru olduğunda bu oranın dağılımı her örneklem büyüklüğü için kesindir. İspat iki teoreme dayanır. Gauss ve Markov teoremi, en küçük karelerin hiç normallik varsaymadan en iyi doğrusal yansız kestiricileri verdiğini söyler. Cochran teoremi, normal değişkenlerin bir kareler toplamını bağımsız ki-kare parçalarına ayırır ve $F$ dağılımı hemen çıkar.
 
 ## Hedefler
 

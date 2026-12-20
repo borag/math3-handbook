@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Teorem
 
-Sonlu uzunluklu bir modül, ayrışmaz modüllere ayrışır: $M$ ayrışmaz değilse $N, K \neq 0$ olmak üzere $M = N \oplus K$ olur ve @cor:flen-length-rules gereğince ikisinin de uzunluğu daha küçüktür. Soru, parçaların tek olup olmadığıdır. Alt modül olarak tek değildir: $\mathbb{Z}/2 \oplus \mathbb{Z}/2$, üç doğrusundan ikisinin toplamı olarak üç farklı biçimde yazılır. Ama parçalar izomorfizmaya kadar tektir. Buna **Krull-Schmidt teoremi** (Krull-Schmidt theorem) denir.
+Sonlu uzunluklu bir modül, ayrışmaz modüllere ayrışır: $M$ ayrışmaz değilse $N, K \neq 0$ olmak üzere $M = N \oplus K$ olur ve @cor:flen-length-rules gereğince ikisinin de uzunluğu daha küçüktür. Soru, parçaların tek olup olmadığıdır. Alt modül olarak tek değildir: $\mathbb{Z}/2 \oplus \mathbb{Z}/2$, üç doğrusundan ikisinin toplamı olarak üç farklı biçimde yazılır. Ama parçalar izomorfizma farkıyla tektir. Buna **Krull-Schmidt teoremi** (Krull-Schmidt theorem) denir.
 
 ::: theorem thm:flen-krull-schmidt (Krull-Schmidt)
 $M$ sonlu uzunluklu olsun.
@@ -26,13 +26,13 @@ $M = M_1 \oplus M' = N_1 \oplus \dots \oplus N_n$ olsun. Burada $\operatorname{E
 ::: proof
 $\pi : M \to M_1$, $M'$ boyunca izdüşüm olsun. $q_j : M \to N_j$ de diğer $N_i$'ler boyunca izdüşüm olsun. $x \in M_1$ için $x = \pi(x) = \sum_j \pi q_j(x)$ olur. Yani $M_1$'in birim dönüşümü, $M_1$'in endomorfizmaları olan $\pi q_j|_{M_1}$ dönüşümlerinin toplamıdır. Yerel bir halkada tersinir olmayan elemanların toplamı tersinir değildir. Bu yüzden bir $\alpha = \pi q_j |_{M_1}$, $M_1$'in bir otomorfizmasıdır.
 
-$\varphi = q_j|_{M_1} : M_1 \to N_j$ ve $\psi = \pi|_{N_j} : N_j \to M_1$ olsun. Bu durumda $\psi\varphi = \alpha$ olur. O zaman $e = \varphi\alpha^{-1}\psi$, $\operatorname{End}_R(N_j)$ içinde bir idempotenttir, çünkü $e^2 = \varphi\alpha^{-1}(\psi\varphi)\alpha^{-1}\psi = e$. Ayrıca $\alpha$ bire bir olduğundan ve $M_1 \neq 0$ olduğundan $e\varphi = \varphi \neq 0$ olur. $N_j$ ayrışmaz olduğu için $e = 1$ olur. Böylece $\psi$ bire birdir ve $\psi(\varphi\alpha^{-1}) = 1$ olduğundan örtendir. Yani $\psi : N_j \to M_1$ bir izomorfizmadır.
+$\varphi = q_j|_{M_1} : M_1 \to N_j$ ve $\psi = \pi|_{N_j} : N_j \to M_1$ olsun. Bu durumda $\psi\varphi = \alpha$ olur. O zaman $e = \varphi\alpha^{-1}\psi$, $\operatorname{End}_R(N_j)$ içinde bir idempotenttir, çünkü $e^2 = \varphi\alpha^{-1}(\psi\varphi)\alpha^{-1}\psi = e$. Ayrıca $\alpha$ birebir olduğundan ve $M_1 \neq 0$ olduğundan $e\varphi = \varphi \neq 0$ olur. $N_j$ ayrışmaz olduğu için $e = 1$ olur. Böylece $\psi$ birebirdir ve $\psi(\varphi\alpha^{-1}) = 1$ olduğundan örtendir. Yani $\psi : N_j \to M_1$ bir izomorfizmadır.
 
 $y \in N_j \cap M'$ ise $\psi(y) = \pi(y) = 0$ olur, dolayısıyla $y = 0$ olur. $x \in M_1$ ise bir $y \in N_j$ için $x = \psi(y) = \pi(y)$ olur ve $y - \pi(y) \in M'$ olmak üzere $x = y - (y - \pi(y))$ yazılır. Böylece $N_j + M'$, $M_1 + M' = M$ kümesini içerir ve $M = N_j \oplus M'$ olur.
 :::
 
 ::: figure fig:flen-exchange {fig=a6-flen-exchange width=0.9}
-Değiştirme adımı. Üstte: $M = M_1 \oplus M'$. Altta: $M = N_1 \oplus N_2 \oplus N_3$. $\varphi = q_j|_{M_1}$ ve $\psi = \pi|_{N_j}$ dönüşümleri, $\alpha = \psi\varphi$ otomorfizmasına kadar birbirinin tersi olan izomorfizmalardır. Burada $j = 2$ alınmıştır. Sonra $N_2$, $M_1$'in yerini alır: $M = N_2 \oplus M'$.
+Değiştirme adımı. Üstte: $M = M_1 \oplus M'$. Altta: $M = N_1 \oplus N_2 \oplus N_3$. $\varphi = q_j|_{M_1}$ ve $\psi = \pi|_{N_j}$ dönüşümleri, $\alpha = \psi\varphi$ otomorfizması farkıyla birbirinin tersi olan izomorfizmalardır. Burada $j = 2$ alınmıştır. Sonra $N_2$, $M_1$'in yerini alır: $M = N_2 \oplus M'$.
 :::
 
 ::: proof (@thm:flen-krull-schmidt ispatı)
@@ -63,7 +63,7 @@ $p^e$ içeren idealler $(p^i)$ olduğundan, karşılık gereğince $R/(p^e)$ mod
 Tersine, $M$ Noether modülüdür, dolayısıyla @thm:noeth-equivalent gereğince sonlu üreteçlidir. Bir $p$ asalı için $R \supset (p) \supset (p^2) \supset \cdots$ zinciri durmaz. Bu yüzden $R$ sonsuz uzunluklu olur ve $M$'nin $R$ toplam terimi yoktur. @thm:snf-elementary gereğince $M \cong R/(q_1) \oplus \dots \oplus R/(q_l)$ olur ve her $q_i$ bir asalın kuvvetidir. $M$ ayrışmazsa $l = 1$ olur.
 :::
 
-$R = \mathbb{Z}$ için @thm:flen-krull-schmidt, sonlu bir değişmeli grubun elemanter bölenlerinin tek olduğunu söyler. $R = k[x]$ için Jordan biçiminin tekliğini verir. $A$, $k$ üzerinde $n \times n$ bir matris olsun ve $\chi_A$ parçalansın. $V_A$ modülü, $x$'in $A$ olarak etki ettiği $k^n$'dir ve alt modülleri alt uzaylar olduğundan sonlu uzunlukludur. Ayrışmaz toplam terimleri $k[x]/((x - \lambda)^e)$ modülleridir ve bunların her birinde $x$, bir $J_e(\lambda)$ Jordan bloğuyla etki eder (@thm:canf-jordan). Dolayısıyla $A$'nın blokları sıralamaya kadar tektir.
+$R = \mathbb{Z}$ için @thm:flen-krull-schmidt, sonlu bir değişmeli grubun elemanter bölenlerinin tek olduğunu söyler. $R = k[x]$ için Jordan biçiminin tekliğini verir. $A$, $k$ üzerinde $n \times n$ bir matris olsun ve $\chi_A$ parçalansın. $V_A$ modülü, $x$'in $A$ olarak etki ettiği $k^n$'dir ve alt modülleri alt uzaylar olduğundan sonlu uzunlukludur. Ayrışmaz toplam terimleri $k[x]/((x - \lambda)^e)$ modülleridir ve bunların her birinde $x$, bir $J_e(\lambda)$ Jordan bloğuyla etki eder (@thm:canf-jordan). Dolayısıyla $A$'nın blokları sıralama farkıyla tektir.
 
 ::: example ex:flen-jordan-blocks (İki blok)
 $A = \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix}$ olsun. O zaman $V_A \cong k[x]/(x^2) \oplus k[x]/(x - 1)$ olur: birinci toplam terimi $e_2$ ve $Ae_2 = e_1$ ile, ikincisi $e_3$ ile gerilir (@fig:flen-jordan-blocks). Toplam terimlerinin endomorfizma halkaları $k[x]/(x^2)$ ve $k$'dir ve ikisi de yereldir.

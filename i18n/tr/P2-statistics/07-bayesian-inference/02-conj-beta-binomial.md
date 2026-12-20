@@ -15,7 +15,7 @@ $p \sim \operatorname{Beta}(a, b)$ olsun ve $p$ verildiğinde $K$ rastgele deği
 ::: proof
 @eq:conj-proportional gereğince, $0 < p < 1$ için,
 $$ \pi(p \mid k) \propto p^{a-1}(1-p)^{b-1} \cdot \binom{n}{k} p^k (1-p)^{n-k} \propto p^{a+k-1}(1-p)^{b+n-k-1} . $$
-Sağ taraf, bir sabit çarpan dışında, $a + k$ ve $b + n - k$ parametreli beta yoğunluğudur. Orantılı olan iki yoğunluk eşittir, çünkü ikisinin de integrali 1'dir. $k$ başarılı bir Bernoulli denemeleri dizisinin olabilirlik fonksiyonu $p^k(1-p)^{n-k}$'dir. Bu, binom olabilirlik fonksiyonundan $\binom nk$ çarpanı kadar farklıdır.
+Sağ taraf, bir sabit çarpan farkıyla, $a + k$ ve $b + n - k$ parametreli beta yoğunluğudur. Orantılı olan iki yoğunluk eşittir, çünkü ikisinin de integrali 1'dir. $k$ başarılı bir Bernoulli denemeleri dizisinin olabilirlik fonksiyonu $p^k(1-p)^{n-k}$'dir. Bu, binom olabilirlik fonksiyonundan $\binom nk$ çarpanı kadar farklıdır.
 :::
 
 Güncelleme, başarı sayısını $a$'ya, başarısızlık sayısını $b$'ye ekler. Yani $a$ ve $b$, daha önceki başarıların ve başarısızlıkların sayısı gibi davranır ve $a + b$, önselin gözlem birimleriyle ağırlığıdır. $\operatorname{Beta}(1, 1)$ önseli düzgündür ve her türden birer tane olmak üzere iki gözlem yerine geçer.

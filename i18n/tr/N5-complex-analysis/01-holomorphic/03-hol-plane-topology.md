@@ -12,7 +12,7 @@ Modül, $\mathbb{C}$ üzerinde $d(z, w) = |z - w|$ uzaklığını verir. $z = a 
 
 Merkezi $a$ ve yarıçapı $r > 0$ olan açık disk $D(a, r) = \{ z : |z - a| < r \}$ kümesidir. Bu, N3'teki [[metric-open-ball]] kavramıdır (@def:ms-ball). Kapalı disk $\bar D(a, r) = \{ z : |z - a| \le r \}$ kümesidir ve $C(a, r) = \{ z : |z - a| = r \}$ çemberi onun sınırıdır. Birim disk için $\mathbb{D} = D(0, 1)$ yazarız. Bir $U \subseteq \mathbb{C}$ kümesinin her noktası, $U$ içinde kalan bir diskin merkeziyse $U$ açıktır (@def:mtop-open-set). $\mathbb{C}$ uzayı tamdır (@prop:cmpl-rm-complete) ve kompakt kümeleri, Heine-Borel teoremine göre kapalı ve sınırlı kümeleridir (@thm:cpt-heine-borel).
 
-Karmaşık dizilere ve serilere yeni bir kuram gerekmez. $z_n = a_n + i b_n$ dizisi, ancak ve ancak $a_n \to a$ ve $b_n \to b$ ise $z = a + ib$ sayısına yakınsar, çünkü
+Karmaşık dizilere ve serilere yeni bir teori gerekmez. $z_n = a_n + i b_n$ dizisi, ancak ve ancak $a_n \to a$ ve $b_n \to b$ ise $z = a + ib$ sayısına yakınsar, çünkü
 $$ \max(|a_n - a|, |b_n - b|) \le |z_n - z| \le |a_n - a| + |b_n - b| . $$
 Bir $\sum z_n$ serisi, kısmi toplamları yakınsadığında yakınsar. $\mathbb{C}$ tam olduğu için [[absolute-convergence]] yakınsaklığı gerektirir. N1'in ispatları kelimesi kelimesine geçer: mutlak yakınsak seriler yeniden düzenlenebilir ve Cauchy çarpımı olarak çarpılabilir (@thm:cauchy-product). $\sum_{n \ge 0} z^n$ geometrik serisi, N1'in ispatına göre $|z| < 1$ için $1/(1 - z)$ değerine mutlak yakınsar.
 

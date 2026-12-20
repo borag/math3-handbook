@@ -67,7 +67,7 @@ $$ II_{\mathbf{p}}(\mathbf{w}) = \begin{pmatrix} a & b \end{pmatrix} \operatorna
 @prop:rsf-local-graph ile $\mathbf{p}$'nin bir komşuluğu teğet düzlem üzerinde bir grafiktir. Yani $h(0, 0) = 0$ olan bir $z = h(x, y)$ grafiğidir. $z = 0$ düzlemi $\mathbf{0}$ noktasında teğettir, bu yüzden $\nabla h(0, 0) = \mathbf{0}$ olur. $\mathbf{x}(x, y) = (x, y, h(x, y))$ haritası için $\mathbf{x}_x \times \mathbf{x}_y = (-h_x, -h_y, 1)$ olur ve bu orijinde $(0, 0, 1)$'dir. Böylece harita normali, $\mathbf{p}$ noktasında verilen yönlendirmeyle uyuşur. $\mathbf{x}_{xx} = (0, 0, h_{xx})$, $\mathbf{x}_{xy} = (0, 0, h_{xy})$ ve $\mathbf{x}_{yy} = (0, 0, h_{yy})$ olduğundan @eq:gmap-efg, orijinde $e = h_{xx}$, $f = h_{xy}$, $g = h_{yy}$ verir. Demek ki $B$, $h$ fonksiyonunun $(0, 0)$ noktasındaki [[hessian-matrix|Hesse matrisi]]dir (@def:hessian) ve orada $\mathbf{x}_x$, $\mathbf{x}_y$ vektörleri $(1, 0, 0)$, $(0, 1, 0)$'dır. İkinci ifade, ikinci mertebeden Taylor formülüdür (@thm:taylor-second-order-rn), çünkü $h$ ve gradyanı orijinde sıfırdır.
 :::
 
-Yani ikinci mertebeye kadar yüzey, teğet düzlemi üzerinde $\frac{1}{2} II_{\mathbf{p}}$ fonksiyonunun grafiğidir. $II_{\mathbf{p}}(\mathbf{w}) > 0$ ise yüzey $\mathbf{w}$ doğrultusunda $\mathbf{N}$'ye doğru yükselir, $II_{\mathbf{p}}(\mathbf{w}) < 0$ ise $\mathbf{N}$'den uzaklaşarak alçalır.
+Yani ikinci mertebeye kadar yüzey, teğet düzlemi üzerinde $\frac{1}{2} II_{\mathbf{p}}$ fonksiyonunun grafiğidir. $II_{\mathbf{p}}(\mathbf{w}) > 0$ ise yüzey $\mathbf{w}$ yönünde $\mathbf{N}$'ye doğru yükselir, $II_{\mathbf{p}}(\mathbf{w}) < 0$ ise $\mathbf{N}$'den uzaklaşarak alçalır.
 
 ::: example ex:gmap-forms (Düzlem, küre, silindir ve eyer)
 1. Bir düzlemde $\mathbf{N}$ sabittir, bu yüzden $W = 0$ ve $II = 0$ olur.

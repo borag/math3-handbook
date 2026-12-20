@@ -53,7 +53,7 @@ $\mathcal{P}_\ast \colon \mathsf{Set} \to \mathsf{Set}$, $X$'i alt kümelerinin 
 :::
 
 ::: exercise exr:yon-covariant-direct {level=3}
-Yoneda lemmasının kovaryant biçimini (@cor:yon-covariant) karşıt kategori kullanmadan doğrudan ispatlayın. Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü ve bir $X$ nesnesi için $\alpha \mapsto \alpha_X(1_X)$ fonksiyonunun, $\operatorname{Hom}(X, -) \Rightarrow G$ doğal dönüşümlerinden $G(X)$'e bire bir örten bir fonksiyon olduğunu gösterin ve tersini verin.
+Yoneda lemmasının kovaryant biçimini (@cor:yon-covariant) karşıt kategori kullanmadan doğrudan ispatlayın. Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü ve bir $X$ nesnesi için $\alpha \mapsto \alpha_X(1_X)$ fonksiyonunun, $\operatorname{Hom}(X, -) \Rightarrow G$ doğal dönüşümlerinden $G(X)$'e birebir örten bir fonksiyon olduğunu gösterin ve tersini verin.
 :::
 
 ::: exercise exr:yon-truth-values {level=3}
@@ -65,7 +65,7 @@ $P$ bir kısmi sıralı küme olsun.
 :::
 
 ::: exercise exr:yon-frac-direct {level=3}
-$R$ bir tamlık bölgesi olsun. Bir $K$ cismi ve bire bir bir $\iota \colon R \to K$ homomorfizması, A4, @thm:idom-universal teoremindeki özelliğe sahip olsun: bir cisme giden bire bir her $\varphi \colon R \to L$ homomorfizması, tek bir $\Phi \colon K \to L$ için $\Phi \circ \iota$ biçimindedir. Yoneda lemması olmadan, $\iota(a)$'yı $a/1$'e götüren tek bir izomorfizma ile $K \cong \operatorname{Frac} R$ olduğunu gösterin. İspatınızı @thm:yon-unique teoreminin ispatıyla karşılaştırın.
+$R$ bir tamlık bölgesi olsun. Bir $K$ cismi ve birebir bir $\iota \colon R \to K$ homomorfizması, A4, @thm:idom-universal teoremindeki özelliğe sahip olsun: bir cisme giden birebir her $\varphi \colon R \to L$ homomorfizması, tek bir $\Phi \colon K \to L$ için $\Phi \circ \iota$ biçimindedir. Yoneda lemması olmadan, $\iota(a)$'yı $a/1$'e götüren tek bir izomorfizma ile $K \cong \operatorname{Frac} R$ olduğunu gösterin. İspatınızı @thm:yon-unique teoreminin ispatıyla karşılaştırın.
 :::
 
 ::: exercise exr:yon-abelian-elements {level=3}
@@ -77,7 +77,7 @@ $U \colon \mathsf{Ab} \to \mathsf{Set}$ unutkan funktör olsun.
 :::
 
 ::: exercise exr:yon-ext {level=4 source=yoneda1954}
-$p$ bir asal olsun. $\mathbb{Z}/p$'nin $\mathbb{Z}/p$ ile genişlemesi, bire bir bir $i \colon \mathbb{Z}/p \to E$ homomorfizması ve $\operatorname{im} i = \ker q$ olacak biçimde örten bir $q \colon E \to \mathbb{Z}/p$ homomorfizması olan bir $E$ değişmeli grubudur. $E \to E'$ biçiminde $i$ ve $q$'yu koruyan bir izomorfizma varsa iki genişleme denktir.
+$p$ bir asal olsun. $\mathbb{Z}/p$'nin $\mathbb{Z}/p$ ile genişlemesi, birebir bir $i \colon \mathbb{Z}/p \to E$ homomorfizması ve $\operatorname{im} i = \ker q$ olacak biçimde örten bir $q \colon E \to \mathbb{Z}/p$ homomorfizması olan bir $E$ değişmeli grubudur. $E \to E'$ biçiminde $i$ ve $q$'yu koruyan bir izomorfizma varsa iki genişleme denktir.
 
 1. $E$'nin $p^2$ elemanı olduğunu, dolayısıyla $\mathbb{Z}/p^2$ ya da $\mathbb{Z}/p \times \mathbb{Z}/p$ olduğunu gösterin.
 2. Tam olarak $p$ genişleme sınıfı olduğunu gösterin: biri $E = \mathbb{Z}/p \times \mathbb{Z}/p$ için, $p - 1$ tanesi $E = \mathbb{Z}/p^2$ için.
@@ -112,7 +112,7 @@ example {C : Type*} [Category C] (X Y : C) (e : yoneda.obj X ≅ yoneda.obj Y) :
   sorry
 ```
 
-@thm:yon-lemma teoremindeki bire bir örten fonksiyon `yonedaEquiv` olarak verilir ve bir `F` ön demetinin `X` ile temsili, `F.RepresentableBy X` yapısıdır.
+@thm:yon-lemma teoremindeki birebir örten fonksiyon `yonedaEquiv` olarak verilir ve bir `F` ön demetinin `X` ile temsili, `F.RepresentableBy X` yapısıdır.
 :::
 
 ## Konuşalım

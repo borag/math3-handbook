@@ -54,7 +54,7 @@ Bir dizinin sonlu bir permütasyonu. Üstte, tohum $2$ ile bir yürüyüşün $X
 
 ## Değiştirilebilir olaylar
 
-$\mathbb{N} = \{1, 2, \ldots\}$ kümesinin sonlu bir permütasyonu, bir sonlu küme dışındaki bütün $i$ için $\pi(i) = i$ olan bir $\pi$ bire bir örten dönüşümüdür. Dizilere $(x \circ \pi)_i = x_{\pi(i)}$ ile etki eder.
+$\mathbb{N} = \{1, 2, \ldots\}$ kümesinin sonlu bir permütasyonu, bir sonlu küme dışındaki bütün $i$ için $\pi(i) = i$ olan bir $\pi$ birebir örten dönüşümüdür. Dizilere $(x \circ \pi)_i = x_{\pi(i)}$ ile etki eder.
 
 ::: definition def:indep-exchangeable (Değiştirilebilir σ-cebir)
 $X = (X_1, X_2, \ldots)$ gerçek değerli rastgele değişkenlerin bir dizisi, yani çarpım σ-cebiriyle donatılmış $\mathbb{R}^{\mathbb{N}}$ içinde bir rastgele eleman olsun. Çarpım σ-cebirinin bir $B$ kümesi, her sonlu $\pi$ permütasyonu ve her $x \in \mathbb{R}^{\mathbb{N}}$ için $x \circ \pi \in B$ olması ile $x \in B$ olması denk ise simetriktir. Simetrik bir $B$ kümesiyle yazılan $\{X \in B\}$ olayı değiştirilebilir bir olaydır. Bu olaylar $X$'in **değiştirilebilir σ-cebir**ini (exchangeable σ-algebra) oluşturur.
@@ -91,7 +91,7 @@ $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun. O zaman her değiş
 :::
 
 ::: proof
-$B$ simetrik bir küme olmak üzere $A = \{X \in B\}$ olsun. $A$'nın, $0$'a giden bir hataya kadar kendisinden bağımsız olduğunu göstereceğiz.
+$B$ simetrik bir küme olmak üzere $A = \{X \in B\}$ olsun. $A$'nın, $0$'a giden bir hata farkıyla kendisinden bağımsız olduğunu göstereceğiz.
 
 1. $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$ ile @lem:indep-approximation gereğince, $A_n = \{(X_1, \ldots, X_n) \in C_n\}$ olayları $\varepsilon_n = \mathbb{P}(A \mathbin{\triangle} A_n) \to 0$ koşulunu sağlayacak biçimde $C_n \subseteq \mathbb{R}^n$ Borel kümeleri vardır.
 2. $\pi_n$, $1, \ldots, n$ yerlerini $n + 1, \ldots, 2n$ yerleriyle değiştiren sonlu permütasyon olsun: $i \le n$ için $\pi_n(i) = i + n$ ve $\pi_n(i + n) = i$. $A'_n = \{(X_{n+1}, \ldots, X_{2n}) \in C_n\}$ koyun. $X$ ve $X \circ \pi_n$ dizilerinin dağılımı aynıdır, çünkü ikisi de her terimin dağılımı aynı olan bağımsız ve aynı dağılımlı dizilerdir (@thm:pspace-law-unique). $B$ kümesi simetriktir, bu yüzden $\{X \circ \pi_n \in B\} = A$. Böylece şu eşitlik geçerlidir:

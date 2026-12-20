@@ -74,7 +74,7 @@ example (R M N P : Type*) [CommRing R] [AddCommGroup M] [AddCommGroup N] [AddCom
 ::: exercise exr:hadj-finite-rank {level=3}
 $V$ ve $W$, $k$ cismi üzerinde herhangi boyutlu vektör uzayları olsun.
 
-1. @thm:hadj-dual-tensor teoremindeki $\theta: V^* \otimes W \to \operatorname{Hom}(V, W)$ dönüşümünün bire bir olduğunu ve görüntüsünün sonlu rankı olan dönüşümlerin kümesi olduğunu gösterin.
+1. @thm:hadj-dual-tensor teoremindeki $\theta: V^* \otimes W \to \operatorname{Hom}(V, W)$ dönüşümünün birebir olduğunu ve görüntüsünün sonlu rankı olan dönüşümlerin kümesi olduğunu gösterin.
 2. $\theta$'nın ancak ve ancak $V$ ya da $W$ sonlu boyutlu ise örten olduğunu gösterin.
 :::
 
@@ -103,8 +103,8 @@ Frobenius, verilen bir matrisle değişen matrisleri saydı [@frobenius1910]. $A
 :::
 
 ::: exercise exr:hadj-kan1958 {level=4 source=kan1958}
-Kan, bir sol eşleniğin izomorfizmaya kadar tek olduğunu gösterdi [@kan1958]. Bu alıştırma bunu @thm:hadj-adjunction teoremindeki eşleniklik için ispatlar.
+Kan, bir sol eşleniğin izomorfizma farkıyla tek olduğunu gösterdi [@kan1958]. Bu alıştırma bunu @thm:hadj-adjunction teoremindeki eşleniklik için ispatlar.
 
-1. $X$ ve $Y$ sol $S$-modüller olsun. Her sol $S$-modül $P$ için bir $\beta_P: \operatorname{Hom}_S(X, P) \to \operatorname{Hom}_S(Y, P)$ bire bir ve örten dönüşümü verilsin ve her $v: P \to P'$ için $\beta_{P'}(vf) = v\,\beta_P(f)$ olsun. $u = \beta_X(1_X)$ için $\beta_P = u^*$ olduğunu ve $u: Y \to X$ dönüşümünün bir izomorfizma olduğunu gösterin.
-2. $M$ bir $(S, R)$-çift modül ve $N$ bir sol $R$-modül olsun. $T$ bir sol $S$-modül olsun ve $\alpha_{P'}(vf) = v_*\, \alpha_P(f)$ koşulunu sağlayan $\alpha_P: \operatorname{Hom}_S(T, P) \to \operatorname{Hom}_R(N, \operatorname{Hom}_S(M, P))$ bire bir ve örten dönüşümleri bulunsun. $T \cong M \otimes_R N$ olduğunu gösterin.
+1. $X$ ve $Y$ sol $S$-modüller olsun. Her sol $S$-modül $P$ için bir $\beta_P: \operatorname{Hom}_S(X, P) \to \operatorname{Hom}_S(Y, P)$ birebir ve örten dönüşümü verilsin ve her $v: P \to P'$ için $\beta_{P'}(vf) = v\,\beta_P(f)$ olsun. $u = \beta_X(1_X)$ için $\beta_P = u^*$ olduğunu ve $u: Y \to X$ dönüşümünün bir izomorfizma olduğunu gösterin.
+2. $M$ bir $(S, R)$-çift modül ve $N$ bir sol $R$-modül olsun. $T$ bir sol $S$-modül olsun ve $\alpha_{P'}(vf) = v_*\, \alpha_P(f)$ koşulunu sağlayan $\alpha_P: \operatorname{Hom}_S(T, P) \to \operatorname{Hom}_R(N, \operatorname{Hom}_S(M, P))$ birebir ve örten dönüşümleri bulunsun. $T \cong M \otimes_R N$ olduğunu gösterin.
 :::

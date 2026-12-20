@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:msf-isothermal
 1. Harita, @eq:rsf-stereo-metric gereğince $E = G = \lambda^2 = 4/(1 + r^2)^2$ değerlerine sahiptir. Bir hesap $\Delta\mathbf{x} = -8\mathbf{x}/(1 + r^2)^2 = -2\lambda^2 \mathbf{x}$ verir. $\mathbf{x}_u \times \mathbf{x}_v / \lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$ normali, $H = 1$ olan iç normal $-\mathbf{x}$'tir. Böylece $2\lambda^2 H N = -2\lambda^2\mathbf{x}$ olur ve @eq:msf-laplace eşitliği de bunu söyler.
-2. O zaman $p = q = 0$, $W = 1$, $F_1 = x$ ve $F_2 = y$ olur (sabitler hariç), yani $\boldsymbol{\psi}(x, y) = (2x, 2y)$ bulunur. Yeni harita $E = G = \frac14$ değerlerine sahiptir ve bu, $W^2/(2W + 2)$ ile uyumludur.
+2. O zaman $p = q = 0$, $W = 1$, $F_1 = x$ ve $F_2 = y$ olur (sabitler farkıyla), yani $\boldsymbol{\psi}(x, y) = (2x, 2y)$ bulunur. Yeni harita $E = G = \frac14$ değerlerine sahiptir ve bu, $W^2/(2W + 2)$ ile uyumludur.
 3. Birim küre üzerinde $\Delta\ell = 4\lambda^2 + 2\langle \mathbf{x}, \Delta\mathbf{x} \rangle = 4\lambda^2 - 4\lambda^2 = 0$ olur, çünkü $\Delta\mathbf{x} \ne \mathbf{0}$ olur. Böylece $\ell$ sabittir ve bir çelişki yoktur.
 :::
 
@@ -127,7 +127,7 @@ reviewed_by: ""
 ::: solution exr:msf-meusnier-source
 1. $\rho = a\cosh(z/a)$ için profilin eğriliği $\lvert \rho'' \rvert/(1 + \rho'^2)^{3/2} = 1/(a\cosh^2(z/a))$ olur, yani eğrilik yarıçapı $a\cosh^2(z/a)$'dır. Normal doğru eksenle $\rho\sqrt{1 + \rho'^2} = a\cosh^2(z/a)$ uzunluğundan sonra kesişir.
 2. Paralel, $\rho$ yarıçaplı bir çemberdir ve düzlemi, yüzeyin normaliyle kosinüsü $1/\sqrt{1 + \rho'^2}$ olan bir açı yapar. Meusnier teoremi gereğince bu doğrultudaki normal eğrilik mutlak değerce $1/(\rho\sqrt{1 + \rho'^2})$'dir ve bu, Madde 1'deki uzunluğun tersidir. Profil eksenden uzağa, paralel ise eksene doğru bükülür, bu yüzden iki asli eğrilik zıt işaretli ve mutlak değerce eşittir.
-3. $h = F(r)$ için $\nabla h = F'(r) \, (x, y)/r$ ve $\operatorname{div}(\nabla h/W) = \frac1r \big( rF'/\sqrt{1 + F'^2} \big)'$ olur. @exr:msf-graph-equation alıştırması gereğince grafik, ancak ve ancak $rF'/\sqrt{1 + F'^2} = a$ sabit olduğunda minimaldir. O zaman $F'^2(r^2 - a^2) = a^2$ olur, yani $F' = a/\sqrt{r^2 - a^2}$ ve (bir sabit hariç) $F = a\operatorname{arcosh}(r/a)$ bulunur. Bu, $r = a\cosh(z/a)$ katenoidinin üst yarısıdır.
+3. $h = F(r)$ için $\nabla h = F'(r) \, (x, y)/r$ ve $\operatorname{div}(\nabla h/W) = \frac1r \big( rF'/\sqrt{1 + F'^2} \big)'$ olur. @exr:msf-graph-equation alıştırması gereğince grafik, ancak ve ancak $rF'/\sqrt{1 + F'^2} = a$ sabit olduğunda minimaldir. O zaman $F'^2(r^2 - a^2) = a^2$ olur, yani $F' = a/\sqrt{r^2 - a^2}$ ve (bir sabit farkıyla) $F = a\operatorname{arcosh}(r/a)$ bulunur. Bu, $r = a\cosh(z/a)$ katenoidinin üst yarısıdır.
 :::
 
 ::: solution exr:msf-douglas-source

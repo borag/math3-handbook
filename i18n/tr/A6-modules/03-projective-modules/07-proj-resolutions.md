@@ -21,7 +21,7 @@ $M$'yi dışarıda bırakın. O zaman $P$, @def:exsq-chain-complex anlamında bi
 Her modülün bir serbest çözülümü vardır. Serbest bir modülden $M$'ye örten bir $\varepsilon: F_0 \to M$ dönüşümü seçin (@prop:modh-quotient-of-free). Serbest bir $F_1$ modülünden $\ker \varepsilon$'a örten bir dönüşüm seçin ve $d_1$, bu dönüşümün $\ker \varepsilon \to F_0$ kapsama dönüşümüyle bileşkesi olsun. O zaman $\operatorname{im} d_1 = \ker \varepsilon$ olur. Aynı işlemi $\ker d_1$ ile sürdürün ve böyle devam edin. $R$ değişmeli ve Noether halkası, $M$ de sonlu üreteçli ise her çekirdek sonlu üreteçlidir, dolayısıyla her $F_i$ için $R^{n_i}$ alınabilir.
 
 ::: example ex:proj-resolution-zn (Tam sayılar üzerinde)
-$n \geq 1$ için $0 \to \mathbb{Z} \xrightarrow{\ n\ } \mathbb{Z} \to \mathbb{Z}/n \to 0$ dizisi, $\mathbb{Z}/n$'nin uzunluğu $1$ olan bir serbest çözülümüdür. Daha genel olarak $R$ bir esas ideal bölgesi ve $M = R^p / AR^q$ olsun. $AR^q$ görüntüsü $R^p$'nin bir alt modülüdür, dolayısıyla serbesttir (@thm:snf-submodule-free), diyelim ki rankı $r$'dir. Onun bir tabanı, görüntüsü $AR^q$ olan bire bir bir $d_1: R^r \to R^p$ dönüşümü verir ve şu dizi, uzunluğu en çok $1$ olan bir serbest çözülümdür:
+$n \geq 1$ için $0 \to \mathbb{Z} \xrightarrow{\ n\ } \mathbb{Z} \to \mathbb{Z}/n \to 0$ dizisi, $\mathbb{Z}/n$'nin uzunluğu $1$ olan bir serbest çözülümüdür. Daha genel olarak $R$ bir esas ideal bölgesi ve $M = R^p / AR^q$ olsun. $AR^q$ görüntüsü $R^p$'nin bir alt modülüdür, dolayısıyla serbesttir (@thm:snf-submodule-free), diyelim ki rankı $r$'dir. Onun bir tabanı, görüntüsü $AR^q$ olan birebir bir $d_1: R^r \to R^p$ dönüşümü verir ve şu dizi, uzunluğu en çok $1$ olan bir serbest çözülümdür:
 $$ 0 \to R^r \xrightarrow{d_1} R^p \to M \to 0 $$
 Yani bir esas ideal bölgesi üzerinde her sonlu üreteçli modülün, uzunluğu en çok $1$ olan bir serbest çözülümü vardır.
 :::
@@ -65,7 +65,7 @@ Yani bu dizi, $k$'nin uzunluğu $2$ olan bir serbest çözülümüdür.
 :::
 
 ::: proof
-$\varepsilon$ örtendir ve çekirdeği, sabit terimi $0$ olan polinomların kümesidir; bu da $(x, y) = \operatorname{im} d_1$ idealidir. $d_2$ bire birdir, çünkü $R$ bir bölge olduğundan $xr = 0$ olması $r = 0$ demektir. Ayrıca $d_1d_2(r) = -xyr + yxr = 0$ olduğundan $\operatorname{im} d_2 \subseteq \ker d_1$ olur. Tersine, $xa + yb = 0$ olsun. $R$ bir tek türlü çarpanlama bölgesidir (@thm:pring-ufd) ve $y$, $x$'i bölmeyen bir asal elemandır. $y$, $xa = -yb$'yi böldüğü için $a$'yı da böler: $a = yc$. O zaman $xyc = -yb$ eşitliği $b = -xc$ verir ve $(a, b) = (yc, -xc) = d_2(-c)$ olur.
+$\varepsilon$ örtendir ve çekirdeği, sabit terimi $0$ olan polinomların kümesidir; bu da $(x, y) = \operatorname{im} d_1$ idealidir. $d_2$ birebirdir, çünkü $R$ bir bölge olduğundan $xr = 0$ olması $r = 0$ demektir. Ayrıca $d_1d_2(r) = -xyr + yxr = 0$ olduğundan $\operatorname{im} d_2 \subseteq \ker d_1$ olur. Tersine, $xa + yb = 0$ olsun. $R$ bir tek türlü çarpanlama bölgesidir (@thm:pring-ufd) ve $y$, $x$'i bölmeyen bir asal elemandır. $y$, $xa = -yb$'yi böldüğü için $a$'yı da böler: $a = yc$. O zaman $xyc = -yb$ eşitliği $b = -xc$ verir ve $(a, b) = (yc, -xc) = d_2(-c)$ olur.
 :::
 
 @fig:proj-koszul içindeki resim çözülümü tek terimliler üzerinde gösterir. $\ker \varepsilon = (x, y)$ ideali esas değildir, çünkü bir üreteç hem $x$'i hem $y$'yi bölerdi ve bu yüzden sıfırdan farklı bir sabit olurdu. Bu nedenle $P_1$'in rankı $2$ olmalıdır; $xR$ ile $yR$'nin kesişimi, $d_2$'nin kaydettiği şeydir.

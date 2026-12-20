@@ -84,7 +84,7 @@ Bir dizinin alt dizileri vardır. Bir ağın alt ağları vardır ve bunların i
 $(x_d)_{d \in D}$ bir ağ olsun. Bir $(y_e)_{e \in E}$ ağı, şu özelliği taşıyan bir $\varphi \colon E \to D$ dönüşümü için $y_e = x_{\varphi(e)}$ olduğunda $(y_e)_{e \in E}$ ağına $(x_d)$ ağının bir **alt ağ**ı (subnet) denir: her $d_0 \in D$ için bir $e_0 \in E$ vardır ve her $e \ge e_0$ için $\varphi(e) \ge d_0$ olur.
 :::
 
-$\varphi$'nin bire bir ya da artan olması gerekmez. Yalnızca $E$'nin indislerini $D$ içinde uzağa taşımalıdır. Bir alt dizi, $E = \mathbb{N}$ ve $\varphi(k) = n_k$ ile bir alt ağdır. @fig:fil-subnet içindeki resimde görüldüğü gibi, bir dizinin alt ağı alt dizi olmak zorunda değildir. $x$'e yakınsayan bir ağın alt ağı $x$'e yakınsar. Ağ $d \ge d_0$ için $N$ içindeyse, alt ağ $e \ge e_0$ için $N$ içindedir.
+$\varphi$'nin birebir ya da artan olması gerekmez. Yalnızca $E$'nin indislerini $D$ içinde uzağa taşımalıdır. Bir alt dizi, $E = \mathbb{N}$ ve $\varphi(k) = n_k$ ile bir alt ağdır. @fig:fil-subnet içindeki resimde görüldüğü gibi, bir dizinin alt ağı alt dizi olmak zorunda değildir. $x$'e yakınsayan bir ağın alt ağı $x$'e yakınsar. Ağ $d \ge d_0$ için $N$ içindeyse, alt ağ $e \ge e_0$ için $N$ içindedir.
 
 ::: figure fig:fil-subnet {fig=g1-fil-subnet width=1.0}
 (a) Limiti olmayan $x_n = (-1)^n (1 + 1/n)$ dizisi. (b) Sıralamasıyla birlikte $t \ge 1$ gerçek sayılarıyla indislenmiş $y_t = x_{2 \lfloor t \rfloor}$ alt ağı. $\varphi(t) = 2 \lfloor t \rfloor$ dönüşümü $t \ge n$ için $\varphi(t) \ge n$ sağlar. Alt ağ, kesikli çizgiyle gösterilen $1$'e yakınsar ve indis kümesi $\mathbb{N}$ olmadığı için bir alt dizi değildir.

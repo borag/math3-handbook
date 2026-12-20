@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Adil bir madenî para atın ve tura oranını kaydedin. 10 atıştan sonra oran 0.3 ya da 0.7 olabilir. 100 atıştan sonra oran nadiren $[0.4, 0.6]$ aralığının dışına çıkar, 10 000 atıştan sonra ise nadiren $[0.49, 0.51]$ aralığının dışına çıkar. @fig:lln-running-mean bu türden dört kayıt gösteriyor. Her biri başlangıçta dolaşır ve her biri $\frac12$ civarında yerleşir. İnsanlar bunu olasılık kuramı doğmadan çok önce deneyimden biliyordu. Kumarbazlar oyunların fiyatını belirlemek için, sigortacılar poliçelerin fiyatını belirlemek için bundan yararlandı.
+Adil bir madenî para atın ve tura oranını kaydedin. 10 atıştan sonra oran 0.3 ya da 0.7 olabilir. 100 atıştan sonra oran nadiren $[0.4, 0.6]$ aralığının dışına çıkar, 10 000 atıştan sonra ise nadiren $[0.49, 0.51]$ aralığının dışına çıkar. @fig:lln-running-mean bu türden dört kayıt gösteriyor. Her biri başlangıçta dolaşır ve her biri $\frac12$ civarında yerleşir. İnsanlar bunu olasılık teorisi doğmadan çok önce deneyimden biliyordu. Kumarbazlar oyunların fiyatını belirlemek için, sigortacılar poliçelerin fiyatını belirlemek için bundan yararlandı.
 
 ::: figure fig:lln-running-mean {fig=p1-running-mean width=1}
 Adil bir madenî paranın ilk $n$ atışındaki tura oranı; 10 000 atışlık dört seri için. Yatay eksen logaritmik ölçektedir. Gri bant $\frac12 \pm 0.02$ aralığıdır. Her seri başlangıçta dolaşır, sonra $\frac12$ civarında kalır.

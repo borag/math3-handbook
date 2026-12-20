@@ -83,7 +83,7 @@ $|z| = r$ çemberinin $z^3 - z + 1$ altındaki görüntüsü, $0$ çevresinde k�
 :::
 
 ::: remark rem:fta-gaps (İspatın sonraki ciltlere bıraktığı noktalar)
-Yukarıdaki akıl yürütmede iki boşluk var. Birincisi, dolanım sayısının tanımlı olması için $0$'dan kaçınan kapalı bir eğri boyunca argümanın sürekli bir seçimi gerekir. İkincisi, “her nokta $0$'a olan uzaklığından daha az kayar” ifadesi, eğriden $0$'a bütün noktalar için aynı olan, pozitif bir en küçük uzaklık ister. Bir çember üzerinde pozitif değerler alan sürekli bir fonksiyonun pozitif bir en küçük değeri vardır, ama bunun ispatı limit kuramını gerektirir. N3 Gerçek Analiz en küçük değeri ispatlar. N2 Çok Değişkenli Analiz ile N5 Karmaşık Analiz dolanım sayısını özenle tanımlar.
+Yukarıdaki akıl yürütmede iki boşluk var. Birincisi, dolanım sayısının tanımlı olması için $0$'dan kaçınan kapalı bir eğri boyunca argümanın sürekli bir seçimi gerekir. İkincisi, “her nokta $0$'a olan uzaklığından daha az kayar” ifadesi, eğriden $0$'a bütün noktalar için aynı olan, pozitif bir en küçük uzaklık ister. Bir çember üzerinde pozitif değerler alan sürekli bir fonksiyonun pozitif bir en küçük değeri vardır, ama bunun ispatı limit teorisini gerektirir. N3 Gerçek Analiz en küçük değeri ispatlar. N2 Çok Değişkenli Analiz ile N5 Karmaşık Analiz dolanım sayısını özenle tanımlar.
 :::
 
 Resimler teoremden daha fazlasını düşündürür. @fig:fta-winding içindeki resimde dolanım sayısı, çemberin içindeki kök sayısıdır: $0$, $2$ ve $3$. Bu, her polinom ve hiçbir kökten geçmeyen her çember için doğrudur. Bu, N5 Karmaşık Analiz'deki argüman ilkesinin bir özel durumudur.

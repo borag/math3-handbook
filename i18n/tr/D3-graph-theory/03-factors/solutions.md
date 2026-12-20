@@ -67,7 +67,7 @@ Kübik bir çizgede $3n = 2m$ olduğundan $n$ çifttir. Bir $C$ Hamilton döngü
 :::
 
 ::: solution exr:fctr-gadget-count
-$N$, $G_f$'nin $H$ $f$-faktörünü veren bir mükemmel eşlemesi olsun. $H$'nin bir ayrıtının iki dış köşesi birbiriyle eşlenir. $H$ dışındaki bir ayrıtın her dış köşesi bir iç köşeyle eşlenir. Bu yüzden $N$, her $v$ için $v$'nin $\deg_G(v) - f(v)$ serbest dış köşesiyle $v$'nin iç köşeleri arasındaki bire bir örten fonksiyon dışında belirlidir. Bu fonksiyonların her biri işe yarar, dolayısıyla $\prod_v (\deg_G(v) - f(v))!$ tane böyle $N$ vardır. Kübik bir çizge ve $f(v) = 1$ için bu sayı $2^n$'dir.
+$N$, $G_f$'nin $H$ $f$-faktörünü veren bir mükemmel eşlemesi olsun. $H$'nin bir ayrıtının iki dış köşesi birbiriyle eşlenir. $H$ dışındaki bir ayrıtın her dış köşesi bir iç köşeyle eşlenir. Bu yüzden $N$, her $v$ için $v$'nin $\deg_G(v) - f(v)$ serbest dış köşesiyle $v$'nin iç köşeleri arasındaki birebir örten fonksiyon dışında belirlidir. Bu fonksiyonların her biri işe yarar, dolayısıyla $\prod_v (\deg_G(v) - f(v))!$ tane böyle $N$ vardır. Kübik bir çizge ve $f(v) = 1$ için bu sayı $2^n$'dir.
 :::
 
 ::: solution exr:fctr-claw-critical
@@ -98,7 +98,7 @@ $F$, $r - 2$'den az ayrıttan oluşan bir küme olsun. Bir öbeğin $r + 2$ kö�
 :::
 
 ::: solution exr:fctr-petersen-paper
-Petersen, değişmezler kuramından bir soruyu yanıtladı. $1, \dots, n$ köşeleri üzerindeki bir çizge, $ij$ ayrıtları üzerinden $x_i - x_j$ doğrusal formlarının çarpımını temsil eder. $r$ dereceli düzenli bir çizgede her değişken $r$ derecesiyle görünür. Soru, böyle bir çarpımın daha küçük dereceli aynı türden çarpımlara ayrılıp ayrılmadığıydı. Bu türden bir çarpım, düzenli bir kapsayan alt çizgenin ayrıtları üzerindeki çarpımdır. Yani polinomun bir çarpanı, çizgenin bir faktörüdür ve sözcüğün kökeni budur. Petersen, çift dereceli düzenli bir çizgenin 2-faktörlere ayrıldığını (@cor:fctr-two-factorable) ve kübik bir çizgenin bir 1-faktörünün olması için köprü olmaması gibi bir koşul gerektiğini gösterdi.
+Petersen, değişmezler teorisinden bir soruyu yanıtladı. $1, \dots, n$ köşeleri üzerindeki bir çizge, $ij$ ayrıtları üzerinden $x_i - x_j$ doğrusal formlarının çarpımını temsil eder. $r$ dereceli düzenli bir çizgede her değişken $r$ derecesiyle görünür. Soru, böyle bir çarpımın daha küçük dereceli aynı türden çarpımlara ayrılıp ayrılmadığıydı. Bu türden bir çarpım, düzenli bir kapsayan alt çizgenin ayrıtları üzerindeki çarpımdır. Yani polinomun bir çarpanı, çizgenin bir faktörüdür ve sözcüğün kökeni budur. Petersen, çift dereceli düzenli bir çizgenin 2-faktörlere ayrıldığını (@cor:fctr-two-factorable) ve kübik bir çizgenin bir 1-faktörünün olması için köprü olmaması gibi bir koşul gerektiğini gösterdi.
 :::
 
 ::: solution exr:fctr-tutte-paper

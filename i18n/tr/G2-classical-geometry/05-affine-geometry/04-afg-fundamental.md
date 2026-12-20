@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir afin bire bir örten dönüşüm doğruları doğrulara taşır. $\mathbb{R}$ üzerinde, boyut en az $2$ ise bunun tersi de doğrudur.
+Bir afin birebir örten dönüşüm doğruları doğrulara taşır. $\mathbb{R}$ üzerinde, boyut en az $2$ ise bunun tersi de doğrudur.
 
 ::: theorem thm:afg-fundamental (Afin geometrinin temel teoremi)
-$n \ge 2$ olsun ve $f \colon \mathbb{R}^n \to \mathbb{R}^n$, her doğruyu bir doğruya taşıyan bire bir örten bir dönüşüm olsun. O zaman $f$ afindir.
+$n \ge 2$ olsun ve $f \colon \mathbb{R}^n \to \mathbb{R}^n$, her doğruyu bir doğruya taşıyan birebir örten bir dönüşüm olsun. O zaman $f$ afindir.
 :::
 
 Bu, **afin geometrinin temel teoremi** (fundamental theorem of affine geometry) olarak bilinir. İspat beş adımdan oluşur.
@@ -36,11 +36,11 @@ $u + v = 0$ olmadıkça $u + v$, $w$ ikilisi de bağımsızdır, yani $g(u + v +
 
 ## Adım 3: skalerlerin tek bir fonksiyonu
 
-$v \ne 0$ olsun. $g$, $0$'dan geçen $\mathbb{R} v$ doğrusunu $0$ ile $g(v)$ noktalarından geçen doğruya taşır, dolayısıyla $\varphi_v(0) = 0$ ve $\varphi_v(1) = 1$ olan bir $\varphi_v \colon \mathbb{R} \to \mathbb{R}$ bire bir örten fonksiyonu için $g(tv) = \varphi_v(t) \, g(v)$ olur.
+$v \ne 0$ olsun. $g$, $0$'dan geçen $\mathbb{R} v$ doğrusunu $0$ ile $g(v)$ noktalarından geçen doğruya taşır, dolayısıyla $\varphi_v(0) = 0$ ve $\varphi_v(1) = 1$ olan bir $\varphi_v \colon \mathbb{R} \to \mathbb{R}$ birebir örten fonksiyonu için $g(tv) = \varphi_v(t) \, g(v)$ olur.
 
 $v$ ve $w$ bağımsız olsun ve $t \ne 0$ alın. $tv$ ile $tw$ noktalarından geçen doğru, $v$ ile $w$ noktalarından geçen doğruya paraleldir ya da $t = 1$ ise ona eşittir. Yani $g(tv) - g(tw) = \varphi_v(t) g(v) - \varphi_w(t) g(w)$, $g(v) - g(w)$ vektörünün bir katıdır. $g(v)$ ve $g(w)$ vektörleri bağımsızdır, dolayısıyla $\varphi_v(t) = \varphi_w(t)$ olur. $v$ ve $w$ bağımlı ise ikisini de bunlardan bağımsız üçüncü bir vektörle karşılaştırın. Böylece bütün $\varphi_v$ fonksiyonları tek bir $\varphi$ fonksiyonudur.
 
-Adım 2'ye göre $\varphi(s + t) g(v) = g(sv + tv) = \bigl(\varphi(s) + \varphi(t)\bigr) g(v)$ olur. $t \ne 0$ için $g(stv) = \varphi(s) g(tv) = \varphi(s) \varphi(t) g(v)$ ve ayrıca $g(stv) = \varphi(st) g(v)$ olur. Yani $\varphi$ şu koşulları sağlayan bire bir örten bir fonksiyondur:
+Adım 2'ye göre $\varphi(s + t) g(v) = g(sv + tv) = \bigl(\varphi(s) + \varphi(t)\bigr) g(v)$ olur. $t \ne 0$ için $g(stv) = \varphi(s) g(tv) = \varphi(s) \varphi(t) g(v)$ ve ayrıca $g(stv) = \varphi(st) g(v)$ olur. Yani $\varphi$ şu koşulları sağlayan birebir örten bir fonksiyondur:
 $$ \varphi(s + t) = \varphi(s) + \varphi(t) , \qquad \varphi(st) = \varphi(s) \varphi(t) , $$
 yani $\mathbb{R}$ cisminin bir [[automorphism]]sıdır.
 
@@ -60,12 +60,12 @@ Adım 3 ve 4'e göre her $t$ ve $v$ için $g(tv) = t g(v)$ olur ve Adım 2'ye g�
 
 ## Teoremin geçersiz olduğu durumlar
 
-$n = 1$ için her bire bir örten dönüşüm tek doğruyu kendisine taşır ve $x \mapsto x^3$ afin değildir. $\mathbb{C}$ üzerinde $(z_1, z_2) \mapsto (\bar z_1, \bar z_2)$ dönüşümü doğruları doğrulara taşır, çünkü $\overline{P + t v} = \bar P + \bar t \bar v$ olur, ama $\mathbb{C}$-doğrusal değildir. Burada Adım 4 bozulur: karmaşık eşlenik alma, $\mathbb{C}$ cisminin özdeşlikten farklı bir cisim otomorfizmasıdır.
+$n = 1$ için her birebir örten dönüşüm tek doğruyu kendisine taşır ve $x \mapsto x^3$ afin değildir. $\mathbb{C}$ üzerinde $(z_1, z_2) \mapsto (\bar z_1, \bar z_2)$ dönüşümü doğruları doğrulara taşır, çünkü $\overline{P + t v} = \bar P + \bar t \bar v$ olur, ama $\mathbb{C}$-doğrusal değildir. Burada Adım 4 bozulur: karmaşık eşlenik alma, $\mathbb{C}$ cisminin özdeşlikten farklı bir cisim otomorfizmasıdır.
 
-$F$ en az üç elemanlı bir cisim ve $n \ge 2$ olsun. Aynı plan, doğruları doğrulara taşıyan $F^n$ üzerindeki bire bir örten bir dönüşümün $x \mapsto M \varphi(x) + t$ biçiminde olduğunu ispatlar [@berger1987, Bölüm 2]. Burada $\varphi$, $F$ cisminin her koordinata uygulanan bir otomorfizmasıdır. Böyle bir dönüşüme [yarı afin]{.idx} denir. $\mathbb{F}_2$ cismi için teorem geçersizdir: her doğrunun iki noktası vardır, dolayısıyla her bire bir örten dönüşüm doğruları doğrulara taşır. $\mathbb{F}_2^2$ üzerindeki $24$ bire bir örten dönüşümün hepsi afindir, ama $\mathbb{F}_2^3$ üzerindeki $8! = 40320$ bire bir örten dönüşümün yalnızca $8 \cdot 168 = 1344$ tanesi afindir. İspatın nerede bozulduğu @exr:afg-f2-bijections alıştırmasında bulunur.
+$F$ en az üç elemanlı bir cisim ve $n \ge 2$ olsun. Aynı plan, doğruları doğrulara taşıyan $F^n$ üzerindeki birebir örten bir dönüşümün $x \mapsto M \varphi(x) + t$ biçiminde olduğunu ispatlar [@berger1987, Bölüm 2]. Burada $\varphi$, $F$ cisminin her koordinata uygulanan bir otomorfizmasıdır. Böyle bir dönüşüme [yarı afin]{.idx} denir. $\mathbb{F}_2$ cismi için teorem geçersizdir: her doğrunun iki noktası vardır, dolayısıyla her birebir örten dönüşüm doğruları doğrulara taşır. $\mathbb{F}_2^2$ üzerindeki $24$ birebir örten dönüşümün hepsi afindir, ama $\mathbb{F}_2^3$ üzerindeki $8! = 40320$ birebir örten dönüşümün yalnızca $8 \cdot 168 = 1344$ tanesi afindir. İspatın nerede bozulduğu @exr:afg-f2-bijections alıştırmasında bulunur.
 
 ::: check chk:afg-fundamental
 1. $\mathbb{R}^2$ üzerindeki $(x, y) \mapsto (x^3, y)$ dönüşümü doğruları doğrulara taşır mı?
 2. Adım 1'de $f(S_0) \subset f(S_1) \subset \dots$ neden $\dim f(S) \ge k$ verir?
-3. $0$'dan geçen her doğruyu $0$'dan geçen bir doğruya taşıyan ama afin olmayan, $\mathbb{R}^2$ üzerinde bir bire bir örten dönüşüm söyleyin.
+3. $0$'dan geçen her doğruyu $0$'dan geçen bir doğruya taşıyan ama afin olmayan, $\mathbb{R}^2$ üzerinde bir birebir örten dönüşüm söyleyin.
 :::

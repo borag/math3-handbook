@@ -56,7 +56,7 @@ Parametre olarak enlem alınırsa $\theta' = \tan\beta/\cos\varphi$ olur ve @eq:
 
 ::: solution exr:ffm-cone
 1. $\mathbf{x}_r = (\sin\alpha\cos\theta, \sin\alpha\sin\theta, \cos\alpha)$ bir birim vektördür ve $\mathbf{x}_\theta = r\sin\alpha\,(-\sin\theta, \cos\theta, 0)$ ona ortogonaldir. Bu yüzden $E = 1$, $F = 0$ ve $G = r^2\sin^2\alpha$ olur.
-2. $s = \sin\alpha$ olsun. O zaman $\bar{\mathbf{x}}_r = (\cos s\theta, \sin s\theta, 0)$ ve $\bar{\mathbf{x}}_\theta = rs\,(-\sin s\theta, \cos s\theta, 0)$ olur, dolayısıyla $\bar E = 1$, $\bar F = 0$ ve $\bar G = r^2 s^2$ bulunur. $U = (0, \infty) \times (\theta_0, \theta_0 + 2\pi)$ üzerinde iki dönüşüm de haritadır, çünkü $s < 1$ olması $\bar{\mathbf{x}}$'i bire bir tutar. @thm:ffm-isometry-criterion gereğince $\bar{\mathbf{x}} \circ \mathbf{x}^{-1}$, $\mathbf{x}(U)$ kümesini $\bar{\mathbf{x}}(U)$ üzerine götüren bir izometridir. $C$'nin her noktası böyle bir kümede bulunur.
+2. $s = \sin\alpha$ olsun. O zaman $\bar{\mathbf{x}}_r = (\cos s\theta, \sin s\theta, 0)$ ve $\bar{\mathbf{x}}_\theta = rs\,(-\sin s\theta, \cos s\theta, 0)$ olur, dolayısıyla $\bar E = 1$, $\bar F = 0$ ve $\bar G = r^2 s^2$ bulunur. $U = (0, \infty) \times (\theta_0, \theta_0 + 2\pi)$ üzerinde iki dönüşüm de haritadır, çünkü $s < 1$ olması $\bar{\mathbf{x}}$'i birebir tutar. @thm:ffm-isometry-criterion gereğince $\bar{\mathbf{x}} \circ \mathbf{x}^{-1}$, $\mathbf{x}(U)$ kümesini $\bar{\mathbf{x}}(U)$ üzerine götüren bir izometridir. $C$'nin her noktası böyle bir kümede bulunur.
 3. Görüntü, düzlemin orijindeki açısı $2\pi\sin\alpha$ olan açık daire dilimidir. Köşeden geçen bir doğrusu boyunca kesilen kâğıt koni, bu açıyla bir daire dilimi olarak düz yatar ve köşeye olan uzaklık korunur.
 :::
 
@@ -90,7 +90,7 @@ $\boldsymbol{\varphi}$ eğrilerin açılarını korusun. $\mathbf{p}$ noktasınd
 :::
 
 ::: solution exr:ffm-stereo-circles
-1. $x = 2u/(1 + r^2)$, $y = 2v/(1 + r^2)$, $z = (r^2 - 1)/(r^2 + 1)$ değerlerini düzlemin denkleminde yerine koyup $1 + r^2$ ile çarpın. Bu, $2au + 2bv + c(r^2 - 1) = d(r^2 + 1)$ denklemini verir. $\pi_{\mathbf{n}}$ düzlem üzerine bire bir ve örten olduğundan görüntü tam olarak bu kümedir.
+1. $x = 2u/(1 + r^2)$, $y = 2v/(1 + r^2)$, $z = (r^2 - 1)/(r^2 + 1)$ değerlerini düzlemin denkleminde yerine koyup $1 + r^2$ ile çarpın. Bu, $2au + 2bv + c(r^2 - 1) = d(r^2 + 1)$ denklemini verir. $\pi_{\mathbf{n}}$ düzlem üzerine birebir ve örten olduğundan görüntü tam olarak bu kümedir.
 2. Çember $\mathbf{n} = (0, 0, 1)$ noktasından ancak ve ancak $c = d$ ise geçer. O zaman denklem $au + bv = c$ olur, yani bir doğrudur, çünkü $a^2 + b^2 > d^2 - c^2 = 0$. $c \ne d$ ise $c - d$ ile bölüp tam kareye tamamlayın. Merkez $-(a, b)/(c - d)$ olur ve yarıçapın karesi şudur:
 $$ \frac{a^2 + b^2}{(c - d)^2} + \frac{c + d}{c - d} = \frac{a^2 + b^2 + c^2 - d^2}{(c - d)^2} > 0 . $$
 3. Orijin, $c + d = 0$ olduğunda, yani düzlem güney kutbu $(0, 0, -1)$ noktasını içerdiğinde görüntünün üzerindedir. Güney kutbu orijine gider.
@@ -98,7 +98,7 @@ $$ \frac{a^2 + b^2}{(c - d)^2} + \frac{c + d}{c - d} = \frac{a^2 + b^2 + c^2 - d
 
 ::: solution exr:ffm-sphere-plane
 1. Yerel difeomorfizmaların bileşkesi bir yerel difeomorfizmadır. $\boldsymbol{\varphi}$ ve $\boldsymbol{\chi}$ dönüşümlerinin ölçek çarpanları $\lambda$ ve $\mu$ ise zincir kuralı $\langle d\boldsymbol{\chi}\,d\boldsymbol{\varphi}\,\mathbf{w}_1, d\boldsymbol{\chi}\,d\boldsymbol{\varphi}\,\mathbf{w}_2 \rangle = (\mu \circ \boldsymbol{\varphi})^2\lambda^2\langle \mathbf{w}_1, \mathbf{w}_2 \rangle$ verir.
-2. $\boldsymbol{\epsilon}_X = e^{Y}(-\sin X, \cos X)$ ve $\boldsymbol{\epsilon}_Y = e^{Y}(\cos X, \sin X)$ olur, bu yüzden $\bar E = \bar G = e^{2Y}$ ve $\bar F = 0$ bulunur. Birim harita için $E = G = 1$ ve $F = 0$ olur. @thm:ffm-conformal-criterion, $\boldsymbol{\epsilon}$'un bire bir olduğu her kümede $e^{Y}$ ölçek çarpanını verir. Böylece $\boldsymbol{\epsilon}$ konform bir yerel difeomorfizmadır.
+2. $\boldsymbol{\epsilon}_X = e^{Y}(-\sin X, \cos X)$ ve $\boldsymbol{\epsilon}_Y = e^{Y}(\cos X, \sin X)$ olur, bu yüzden $\bar E = \bar G = e^{2Y}$ ve $\bar F = 0$ bulunur. Birim harita için $E = G = 1$ ve $F = 0$ olur. @thm:ffm-conformal-criterion, $\boldsymbol{\epsilon}$'un birebir olduğu her kümede $e^{Y}$ ölçek çarpanını verir. Böylece $\boldsymbol{\epsilon}$ konform bir yerel difeomorfizmadır.
 3. $\mathbf{x}(\theta, \varphi)$ noktası $(\theta, \psi)$ noktasına, sonra $e^{\psi}(\cos\theta, \sin\theta)$ noktasına gider. Burada $e^{\psi} = \tan(\pi/4 + \varphi/2) = (1 + \sin\varphi)/\cos\varphi = \cos\varphi/(1 - \sin\varphi)$ olur. @eq:rsf-stereo gereğince $\pi_{\mathbf{n}}(\mathbf{x}(\theta, \varphi)) = (\cos\varphi\cos\theta, \cos\varphi\sin\theta)/(1 - \sin\varphi)$ olur, bu da aynı noktadır. Bu yüzden $\pi_{\mathbf{n}}$, $C$ dışında konformdur ve ölçek çarpanı @prop:ffm-stereographic-conformal içindeki gibi $e^{\psi}/\cos\varphi = 1/(1 - \sin\varphi)$ olur. @prop:rsf-stereographic gereğince $S^2 \setminus \{\mathbf{n}\}$ kümesini düzlem üzerine götürür ve güney kutbu orijine gider. Böylece iki kutbu çıkarılmış küre, orijini çıkarılmış düzlem üzerine gider.
 :::
 

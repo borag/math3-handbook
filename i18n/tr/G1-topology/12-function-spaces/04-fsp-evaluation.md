@@ -36,7 +36,7 @@ $X$, $Y$ ve $Z$ birer uzay ve $f \colon X \times Y \to Z$ bir dönüşüm olsun.
 2. $f$ dönüşümü, $\hat{f} \times \mathrm{id}_Y \colon X \times Y \to C(Y, Z) \times Y$ ile $\operatorname{ev}$ dönüşümünün bileşkesidir ve $\operatorname{ev}$, @thm:fsp-evaluation gereğince süreklidir.
 :::
 
-Böylece yerel kompakt Hausdorff olan bir $Y$ için $f \mapsto \hat{f}$ dönüşümü, $C(X \times Y, Z)$ kümesinden $C(X, C(Y, Z))$ kümesi üzerine bire bir örten bir dönüşümdür. Dönüşümler kümesi için $Z^Y$ yazarsak bu, sayıların kuvvetlerinde olduğu gibi $Z^{X \times Y} = (Z^Y)^X$ olur. Adın nedeni budur (@fig:fsp-curry). Bilgisayar bilimi, Haskell Curry'nin adıyla, $\hat{f}$ dönüşümüne $f$'nin *curry'lenmiş* biçimi der.
+Böylece yerel kompakt Hausdorff olan bir $Y$ için $f \mapsto \hat{f}$ dönüşümü, $C(X \times Y, Z)$ kümesinden $C(X, C(Y, Z))$ kümesi üzerine birebir örten bir dönüşümdür. Dönüşümler kümesi için $Z^Y$ yazarsak bu, sayıların kuvvetlerinde olduğu gibi $Z^{X \times Y} = (Z^Y)^X$ olur. Adın nedeni budur (@fig:fsp-curry). Bilgisayar bilimi, Haskell Curry'nin adıyla, $\hat{f}$ dönüşümüne $f$'nin *curry'lenmiş* biçimi der.
 
 ::: figure fig:fsp-curry {fig=g1-fsp-curry width=0.75}
 Üstel yasa. İki değişkenli sürekli bir $f$ dönüşümü, dönüşümler uzayına giden sürekli $\hat{f}$ dönüşümünü verir. $f$ dönüşümü de $\hat{f}$ dönüşümünden değerlendirme yoluyla geri gelir: $f = \operatorname{ev} \circ (\hat{f} \times \mathrm{id}_Y)$. Geri dönüş yolu, yerel kompakt bir Hausdorff uzayı olan $Y$ ister.

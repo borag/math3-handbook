@@ -53,11 +53,11 @@ Bir hedef ve bir lemmanın sonucundan oluşan her çift için, onları birleşti
 :::
 
 ::: exercise exr:srch-words-translate {level=2 lean=true}
-Her olguyu bir Lean önermesi olarak yazın, lemmasını herhangi bir yöntemle bulun ve adını verin. (a) İki bire bir fonksiyonun bileşkesi bire birdir. (b) Bir asal, iki doğal sayının çarpımını ancak ve ancak onlardan birini bölüyorsa böler. (c) $x^2$'nin karekökü $|x|$'tir. (d) $\mathbb{R}$'den $\mathbb{R}$'ye iki sürekli fonksiyonun toplamı süreklidir.
+Her olguyu bir Lean önermesi olarak yazın, lemmasını herhangi bir yöntemle bulun ve adını verin. (a) İki birebir fonksiyonun bileşkesi birebirdir. (b) Bir asal, iki doğal sayının çarpımını ancak ve ancak onlardan birini bölüyorsa böler. (c) $x^2$'nin karekökü $|x|$'tir. (d) $\mathbb{R}$'den $\mathbb{R}$'ye iki sürekli fonksiyonun toplamı süreklidir.
 :::
 
 ::: exercise exr:srch-a1-fact {level=3 lean=true}
-A1, sonlu boyutlu bir uzay üzerindeki bir $T \colon V \to V$ doğrusal dönüşümünün ancak ve ancak örten ise bire bir olduğunu ispatlar. Bu olguyu Mathlib'de, adını kullanmadan, arayarak bulun. Denediğiniz her sorguyu ve sonucunu yazın, sonra olguyu bir `K` cismi ve bir `V` uzayı için Lean'de ifade edin ve lemma ile ispatlayın.
+A1, sonlu boyutlu bir uzay üzerindeki bir $T \colon V \to V$ doğrusal dönüşümünün ancak ve ancak örten ise birebir olduğunu ispatlar. Bu olguyu Mathlib'de, adını kullanmadan, arayarak bulun. Denediğiniz her sorguyu ve sonucunu yazın, sonra olguyu bir `K` cismi ve bir `V` uzayı için Lean'de ifade edin ve lemma ile ispatlayın.
 :::
 
 ::: exercise exr:srch-time-imports {level=3 lean=true}

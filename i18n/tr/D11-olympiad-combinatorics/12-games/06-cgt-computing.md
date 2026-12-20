@@ -69,7 +69,7 @@ Wythoff oyununun P-konumları, $k \ge 0$ için $(a_k, b_k)$ ve $(b_k, a_k)$ ikil
 :::
 
 ::: proof
-$W$ bu ikililerin kümesi olsun. Kısım 1'deki iki koşulu kontrol ederiz. Üç olgu kullanırız. $k$ numaralı ikilinin farkı $b_k - a_k = k$'dır, bu yüzden farklı ikililerin farkları farklıdır. Her pozitif tam sayı, @lem:cgt-beatty gereğince, sıra dışında $W$'nin tam olarak bir ikilisinde yer alır. 0 ise yalnızca $(0, 0)$ içinde yer alır.
+$W$ bu ikililerin kümesi olsun. Kısım 1'deki iki koşulu kontrol ederiz. Üç olgu kullanırız. $k$ numaralı ikilinin farkı $b_k - a_k = k$'dır, bu yüzden farklı ikililerin farkları farklıdır. Her pozitif tam sayı, @lem:cgt-beatty gereğince, sıra farkıyla $W$'nin tam olarak bir ikilisinde yer alır. 0 ise yalnızca $(0, 0)$ içinde yer alır.
 
 *$W$'den $W$'ye giden bir hamle yoktur.* $(a_k, b_k)$ konumundan tek bir yığından taş alan bir hamle diğer girdiyi korur. Korunan girdi pozitifse, $W$ içinde bu girdiyi bu yerde taşıyan tek ikili $(a_k, b_k)$'nin kendisidir. İki yığından da taş alan bir hamle $k$ farkını korur ve $b - a = k$ farkına sahip $W$ ikilisi yine yalnızca $(a_k, b_k)$'dir. $k = 0$ ise hamle yoktur. $(b_k, a_k)$ ikilileri, yığınların yerleri değiştirilmiş aynı durumdur.
 

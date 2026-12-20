@@ -14,7 +14,7 @@ Bu boşluğu ilk dolduran Charles Méray oldu, 1869 tarihli bir makalede [@meray
 
 Felix Hausdorff, 1914 tarihli kitabında [@hausdorff1914] kuruluşu sayılardan uzaylara taşıdı. Temel dizilerinin her biri yakınsayan bir metrik uzaya tam dedi ve bir metrik uzayın tamlamasını, @sec:cmpl-completion kısmının yöntemiyle, bu dizilerin sınıflarından kurdu. Stefan Banach, tam normlu uzayları 1922 tarihli tezinin [@banach1922] zemini yaptı. Bu tezde Bölüm 8'deki büzülme dönüşümü teoremini de ispatladı. Kazimierz Kuratowski, 1935'te [@kuratowski1935] her metrik uzayı bir izometriyle sınırlı fonksiyonlarının uzayının içine yerleştirdi. Bu, @exr:cmpl-kuratowski-embedding içindeki gibi, tamlamayı dizi sınıfları olmadan verir.
 
-$p$-adik sayılar analizden değil, sayılar teorisinden geldi. Kurt Hensel onları 1897'de [@hensel1897], bir fonksiyonun bir nokta çevresindeki kuvvet serisine benzetmeyle, sayıların bir asalın kuvvetleri cinsinden açılımları olarak getirdi. Polinomların köklerini bu sayılarda, @alg:cmpl-hensel algoritmasının yöntemiyle, rakam rakam buldu. $\mathbb{Q}_p$'nin, $\mathbb{Q}$'nun $p$-adik uzaklığa göre tamlaması olarak görülmesi daha sonra geldi ve bugün olağan ilk tanımdır [@gouvea1997].
+$p$-adik sayılar analizden değil, sayı teorisinden geldi. Kurt Hensel onları 1897'de [@hensel1897], bir fonksiyonun bir nokta çevresindeki kuvvet serisine benzetmeyle, sayıların bir asalın kuvvetleri cinsinden açılımları olarak getirdi. Polinomların köklerini bu sayılarda, @alg:cmpl-hensel algoritmasının yöntemiyle, basamak basamak buldu. $\mathbb{Q}_p$'nin, $\mathbb{Q}$'nun $p$-adik uzaklığa göre tamlaması olarak görülmesi daha sonra geldi ve bugün olağan ilk tanımdır [@gouvea1997].
 
 ## Buradan nereye
 

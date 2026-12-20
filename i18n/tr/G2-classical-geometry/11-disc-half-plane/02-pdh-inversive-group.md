@@ -9,7 +9,7 @@ reviewed_by: ""
 İki doğruya göre yansıma bir dönme ya da bir öteleme verir (@prop:ipl-two-reflections). Bu kısımda iki evirtimin ne verdiğini soruyoruz ve evirtimlerin ürettiği bütün dönüşümleri buluyoruz.
 
 ::: definition def:pdh-inversive-group (Evirtim grubu)
-Bütün genelleştirilmiş çemberlere göre evirtimlerin ürettiği, $\mathbb{C} \cup \{ \infty \}$'un bire bir örten dönüşümlerinden oluşan gruba **evirtim grubu** (inversive group) denir; burada doğrulara göre evirtimler, doğrulara göre yansımalardır (@def:cos-generated).
+Bütün genelleştirilmiş çemberlere göre evirtimlerin ürettiği, $\mathbb{C} \cup \{ \infty \}$'un birebir örten dönüşümlerinden oluşan gruba **evirtim grubu** (inversive group) denir; burada doğrulara göre evirtimler, doğrulara göre yansımalardır (@def:cos-generated).
 :::
 
 Düzlemin her izometrisi yansımaların çarpımı olduğundan (@thm:ipl-three-reflections), grup düzlemin her izometrisini içerir. Grup, $k > 0$ olmak üzere her $z \mapsto k z$ homotetisini de içerir, çünkü

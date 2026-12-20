@@ -88,7 +88,7 @@ $A = E_{12}$ ve $B = E_{21}$ alın. O zaman $A^2 = B^2 = 0$ ve $AB = E_{11}$, do
 ::: solution exr:rng-complement-idempotent
 1. $(1 - e)^2 = 1 - 2e + e^2 = 1 - 2e + e = 1 - e$ ve $e(1 - e) = e - e^2 = 0$, aynı biçimde $(1 - e)e = 0$.
 2. $\mathbb{Z}/12$ içinde: $0 \leftrightarrow 1$ ve $4 \leftrightarrow 9$, çünkü $1 - 4 = -3 = 9$. $\mathbb{Z}/36$ içinde: $0 \leftrightarrow 1$ ve $9 \leftrightarrow 28$. $\mathbb{Z}/72$ içinde: $0 \leftrightarrow 1$ ve $9 \leftrightarrow 64$.
-3. Dönüşüm toplamlara ve çarpımlara uyar, çünkü $e^2 = e$ ve değişmelilik ile $(ab)e = (ae)(be)$ olur, aynısı $1 - e$ için de geçerlidir. $ae = 0$ ve $a(1 - e) = 0$ ise $a = ae + a(1 - e) = 0$ olur, dolayısıyla dönüşüm bire birdir. Aynı zamanda örtendir: $(xe, y(1 - e))$, $xe + y(1 - e)$'nin görüntüsüdür. Yani $R \cong Re \times R(1 - e)$. $\mathbb{Z}/12$ ve $e = 4$ için bu, $\mathbb{Z}/12 \cong \mathbb{Z}/3 \times \mathbb{Z}/4$ verir.
+3. Dönüşüm toplamlara ve çarpımlara uyar, çünkü $e^2 = e$ ve değişmelilik ile $(ab)e = (ae)(be)$ olur, aynısı $1 - e$ için de geçerlidir. $ae = 0$ ve $a(1 - e) = 0$ ise $a = ae + a(1 - e) = 0$ olur, dolayısıyla dönüşüm birebirdir. Aynı zamanda örtendir: $(xe, y(1 - e))$, $xe + y(1 - e)$'nin görüntüsüdür. Yani $R \cong Re \times R(1 - e)$. $\mathbb{Z}/12$ ve $e = 4$ için bu, $\mathbb{Z}/12 \cong \mathbb{Z}/3 \times \mathbb{Z}/4$ verir.
 :::
 
 ::: solution exr:rng-gaussian-units
@@ -98,7 +98,7 @@ $A = E_{12}$ ve $B = E_{21}$ alın. O zaman $A^2 = B^2 = 0$ ve $AB = E_{11}$, do
 :::
 
 ::: solution exr:rng-finite-domain
-$a \neq 0$ olsun. $ax = ay$ ise $a(x - y) = 0$ olur ve $R$'de sıfır bölen olmadığı için $x - y = 0$. Yani $x \mapsto ax$ bire birdir. Sonlu bir kümeden kendisine giden bire bir dönüşüm örtendir, dolayısıyla bir $b$ için $ab = 1$ olur. $R$ değişmeli olduğundan $a$ tersinirdir. “Sonlu” koşulunun gerekli olduğunu $\mathbb{Z}$ halkası gösterir: sıfır böleni yoktur ama $2$ tersinir değildir.
+$a \neq 0$ olsun. $ax = ay$ ise $a(x - y) = 0$ olur ve $R$'de sıfır bölen olmadığı için $x - y = 0$. Yani $x \mapsto ax$ birebirdir. Sonlu bir kümeden kendisine giden birebir dönüşüm örtendir, dolayısıyla bir $b$ için $ab = 1$ olur. $R$ değişmeli olduğundan $a$ tersinirdir. “Sonlu” koşulunun gerekli olduğunu $\mathbb{Z}$ halkası gösterir: sıfır böleni yoktur ama $2$ tersinir değildir.
 :::
 
 ::: solution exr:rng-ideals-zn

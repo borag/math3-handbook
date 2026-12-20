@@ -64,9 +64,9 @@ Mathlib içinde `CompleteSpace X`, `X`'in her Cauchy dizisinin yakınsadığın�
 :::
 
 ::: exercise exr:cmpl-hensel-compute {level=2 compute=true}
-1. @alg:cmpl-hensel için bir program yazın ve $\mathbb{Q}_5$ içinde $-1$'in iki karekökünün 5 tabanındaki ilk 20 rakamını hesaplayın.
-2. İki rakam dizisinin, elde ile rakam rakam toplandığında $5^{20}$ modülünde $0$ ettiğini kontrol edin.
-3. $3^2 = 9 \equiv 2 \pmod 7$ eşitliğinden başlayarak $\mathbb{Q}_7$ içinde $2$'nin kareköklerinin 7 tabanındaki ilk 15 rakamını hesaplayın.
+1. @alg:cmpl-hensel için bir program yazın ve $\mathbb{Q}_5$ içinde $-1$'in iki karekökünün 5 tabanındaki ilk 20 basamağını hesaplayın.
+2. İki basamak dizisinin, elde ile basamak basamak toplandığında $5^{20}$ modülünde $0$ ettiğini kontrol edin.
+3. $3^2 = 9 \equiv 2 \pmod 7$ eşitliğinden başlayarak $\mathbb{Q}_7$ içinde $2$'nin kareköklerinin 7 tabanındaki ilk 15 basamağını hesaplayın.
 :::
 
 ::: exercise exr:cmpl-completion-details {level=3}
@@ -84,7 +84,7 @@ $X$, $\operatorname{diam} F_n \to 0$ olan boş olmayan kapalı kümelerin her $F
 
 ::: exercise exr:cmpl-squares-qp {level=3}
 1. $-1$'in $\mathbb{Q}_3$ içinde karekökü olmadığını gösterin. Bir $\xi$ karekökünün $|\xi|_3 = 1$ sağlayacağını ve $\xi$'ye yakın bir tam sayının $x^2 + 1 \equiv 0 \pmod 3$ denkliğini çözeceğini kullanın.
-2. $6$'nın $\mathbb{Q}_5$ içinde bir karekökü olduğunu gösterin ve ilk üç rakamını hesaplayın.
+2. $6$'nın $\mathbb{Q}_5$ içinde bir karekökü olduğunu gösterin ve ilk üç basamağını hesaplayın.
 3. $x^2 + 1$'in $\mathbb{Q}_5$ içinde tam olarak iki kökü olduğunu gösterin.
 4. $p$, tek sayı olan bir asal olsun. @prop:cmpl-hensel-five yöntemiyle $1 - p$'nin $\mathbb{Q}_p$ içinde bir karekökü olduğunu gösterin ve $\mathbb{Q}_p$'nin sıralı bir cisim olmadığını çıkarın.
 :::
@@ -99,8 +99,8 @@ $p$ bir asal olsun ve $\mathbb{Q}_p$, $\mathbb{Q}$'nun $p$-adik uzaklığa göre
 :::
 
 ::: exercise exr:cmpl-completion-examples {level=3}
-1. $\mathbb{Z}$'nin 2-adik uzaklıkla tamlamasının $\mathbb{Z}_2$ olduğunu ve $\mathbb{Z}_2$'nin her elemanının, $c_k \in \{0, 1\}$ rakamlı tek bir $\sum_{k \ge 0} c_k 2^k$ serisinin toplamı olduğunu gösterin.
-2. $\tfrac13$'in 2-adik rakamlarını bulun ve $\tfrac13$'in $\mathbb{Z}_2$ içinde olduğunu gösterin.
+1. $\mathbb{Z}$'nin 2-adik uzaklıkla tamlamasının $\mathbb{Z}_2$ olduğunu ve $\mathbb{Z}_2$'nin her elemanının, $c_k \in \{0, 1\}$ basamaklı tek bir $\sum_{k \ge 0} c_k 2^k$ serisinin toplamı olduğunu gösterin.
+2. $\tfrac13$'in 2-adik basamaklarını bulun ve $\tfrac13$'in $\mathbb{Z}_2$ içinde olduğunu gösterin.
 3. $\mathbb{Q} \cap [0, 1]$ kümesinin tamlamasının $[0, 1]$ olduğunu ve $[0, 1]$ üzerindeki rasyonel katsayılı polinomların kümesinin düzgün uzaklıkla tamlamasının $C[0, 1]$ olduğunu gösterin.
 :::
 

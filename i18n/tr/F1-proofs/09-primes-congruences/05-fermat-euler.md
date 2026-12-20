@@ -97,11 +97,11 @@ $$ a^m \cdot r_1 \cdots r_m \equiv r_1 \cdots r_m \pmod{n} . $$
 $r_1 \cdots r_m$ çarpımı $n$ ile aralarında asaldır, bu yüzden onu sadeleştirebiliriz ve geriye $a^m \equiv 1$ kalır.
 :::
 
-Bu, **Euler teoremi**dir (Euler's theorem). $n = p$ asal olduğunda Fermat teoremidir. $n = 10$ için, $a$ tek olduğunda ve 5'in katı olmadığında $a^4 \equiv 1 \pmod{10}$ olduğunu söyler. @ex:pc-last-digit içindeki $7^{100}$ sayısının son rakamının 1 olmasının nedeni budur. Şimdi @pit:pc-no-division anlam kazanır: $\gcd(a, n) = 1$ olduğunda $a$'nın üsleri $n$ modülünde değil, $\varphi(n)$ modülünde indirgenebilir.
+Bu, **Euler teoremi**dir (Euler's theorem). $n = p$ asal olduğunda Fermat teoremidir. $n = 10$ için, $a$ tek olduğunda ve 5'in katı olmadığında $a^4 \equiv 1 \pmod{10}$ olduğunu söyler. @ex:pc-last-digit içindeki $7^{100}$ sayısının son basamağının 1 olmasının nedeni budur. Şimdi @pit:pc-no-division anlam kazanır: $\gcd(a, n) = 1$ olduğunda $a$'nın üsleri $n$ modülünde değil, $\varphi(n)$ modülünde indirgenebilir.
 
 ## Büyük kuvvetleri hesaplamak
 
-Üs $\varphi(n)$'den küçük olduğunda veya $\gcd(a, n) > 1$ olduğunda Euler teoremi işe yaramaz. O zaman bir bilgisayar ardışık kare alma kullanır. $3^{100} \bmod 7$ değerini bulmak için tekrar tekrar kare alın: $3^2 \equiv 2$, $3^4 \equiv 4$, $3^8 \equiv 2$, $3^{16} \equiv 4$, $3^{32} \equiv 2$, $3^{64} \equiv 4$. $100 = 64 + 32 + 4$ olduğu için $3^{100} = 3^{64} \cdot 3^{32} \cdot 3^4 \equiv 4 \cdot 2 \cdot 4 = 32 \equiv 4 \pmod{7}$ buluruz; @ex:pc-powers-of-three içindeki gibi. Üssün ikilik tabandaki rakamları hangi karelerin çarpılacağını söyler.
+Üs $\varphi(n)$'den küçük olduğunda veya $\gcd(a, n) > 1$ olduğunda Euler teoremi işe yaramaz. O zaman bir bilgisayar ardışık kare alma kullanır. $3^{100} \bmod 7$ değerini bulmak için tekrar tekrar kare alın: $3^2 \equiv 2$, $3^4 \equiv 4$, $3^8 \equiv 2$, $3^{16} \equiv 4$, $3^{32} \equiv 2$, $3^{64} \equiv 4$. $100 = 64 + 32 + 4$ olduğu için $3^{100} = 3^{64} \cdot 3^{32} \cdot 3^4 \equiv 4 \cdot 2 \cdot 4 = 32 \equiv 4 \pmod{7}$ buluruz; @ex:pc-powers-of-three içindeki gibi. Üssün ikilik tabandaki basamakları hangi karelerin çarpılacağını söyler.
 
 ::: algorithm alg:modpow (Kare al ve çarp)
 1. girdi: $a \geq 0$, $k \geq 0$ ve $n \geq 2$ tam sayıları
@@ -112,7 +112,7 @@ Bu, **Euler teoremi**dir (Euler's theorem). $n = p$ asal olduğunda Fermat teore
 6. $a^k \bmod n$ olan $r$ değerini döndürün
 :::
 
-Her adımda $r \cdot s^k \bmod n$ değişmeden kalır ve sonda $k = 0$ olur, dolayısıyla $r$ cevaptır. Döngü, $k$'nin her ikilik rakamı için bir kez çalışır; bu yüzden 600 basamaklı bir üs yaklaşık 2000 adım ister, $10^{600}$ adım değil. Go'da çarpımlar 64 bitten büyük olabilir, bu yüzden program her adım için 128 bitlik bir çarpım kullanır.
+Her adımda $r \cdot s^k \bmod n$ değişmeden kalır ve sonda $k = 0$ olur, dolayısıyla $r$ cevaptır. Döngü, $k$'nin her ikilik basamağı için bir kez çalışır; bu yüzden 600 basamaklı bir üs yaklaşık 2000 adım ister, $10^{600}$ adım değil. Go'da çarpımlar 64 bitten büyük olabilir, bu yüzden program her adım için 128 bitlik bir çarpım kullanır.
 
 ```go file=examples/F1/modpow/modpow.go region=modpow
 // Pow returns a^k mod n for n >= 1. It reads the bits of k from the right:

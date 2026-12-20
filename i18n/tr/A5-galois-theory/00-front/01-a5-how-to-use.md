@@ -14,7 +14,7 @@ Bu kitabın on iki bölümü, kısa başlıklarla, beş kesimde. Her kesim Kesim
 
 ## Neden okumalı
 
-Galois teorisi, cisimler hakkındaki bir soruyu sonlu gruplar hakkındaki bir soruya çevirir ve grup sorusu cevaplanabilir. Cetvel ve pergelle hangi uzunlukların ve hangi düzgün çokgenlerin çizilebileceğine karar verir ve Gauss'un 17 kenarlı düzgün çokgeni çizişini açıklar. Hangi denklemlerin köklerle çözülebileceğine karar verir. Her sonlu cismi betimler; sonlu cisimler de kodların, AES şifresinin ve kriptografinin büyük bölümünün üzerine kurulduğu zemindir. Cebirsel sayılar teorisinin de başlangıcıdır: $\mathbb{Q}$ üzerindeki bir polinomun grubu, polinomun her asal modülünde nasıl çarpanlarına ayrıldığında yeniden ortaya çıkar.
+Galois teorisi, cisimler hakkındaki bir soruyu sonlu gruplar hakkındaki bir soruya çevirir ve grup sorusu cevaplanabilir. Cetvel ve pergelle hangi uzunlukların ve hangi düzgün çokgenlerin çizilebileceğine karar verir ve Gauss'un 17 kenarlı düzgün çokgeni çizişini açıklar. Hangi denklemlerin köklerle çözülebileceğine karar verir. Her sonlu cismi betimler; sonlu cisimler de kodların, AES şifresinin ve kriptografinin büyük bölümünün üzerine kurulduğu zemindir. Cebirsel sayı teorisinin de başlangıcıdır: $\mathbb{Q}$ üzerindeki bir polinomun grubu, polinomun her asal modülünde nasıl çarpanlarına ayrıldığında yeniden ortaya çıkar.
 
 Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
@@ -33,7 +33,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 ## Bu kitap kimler için
 
-Kitap, A4 Halkalar kitabını bitirmiş, üniversitenin üçüncü yılındaki öğrenciler içindir. Kendi başına öğrenen ve denklemler hakkındaki klasik soruları cevaplayan teoriyi isteyen yetişkinler için de yazılmıştır. Üçüncü yılın ilk cebir kitabıdır; A6 Modüller ve A8 Sonlu Grupların Temsilleri kitaplarıyla yan yanadır. A7 Değişmeli Cebir, T4 Eliptik Eğriler, D5 Kodlama Teorisi, F8 Model Teorisi ve F12 Matematik Tarihi bu kitaptan başlar; T2 Cebirsel Sayılar Teorisi ise ona A7 üzerinden ulaşır.
+Kitap, A4 Halkalar kitabını bitirmiş, üniversitenin üçüncü yılındaki öğrenciler içindir. Kendi başına öğrenen ve denklemler hakkındaki klasik soruları cevaplayan teoriyi isteyen yetişkinler için de yazılmıştır. Üçüncü yılın ilk cebir kitabıdır; A6 Modüller ve A8 Sonlu Grupların Temsilleri kitaplarıyla yan yanadır. A7 Değişmeli Cebir, T4 Eliptik Eğriler, D5 Kodlama Teorisi, F8 Model Teorisi ve F12 Matematik Tarihi bu kitaptan başlar; T2 Cebirsel Sayı Teorisi ise ona A7 üzerinden ulaşır.
 
 A3'ün Bölüm 1 ile 6 arası ve Bölüm 10'u gerekir. Bunlar grupları ve alt grupları, Lagrange teoremini ve alt grup kafesini, normal alt grupları ve bölüm gruplarını kapsar. Ayrıca yörüngeleri ve sabitleyenleriyle grup etkilerini, Sylow teoremlerini, simetrik ve alterne grupları ve çözülebilir grupları kapsar. A4'ün Bölüm 1 ile 6 arası gerekir: halkalar, idealler, bölüm halkaları, indirgenemez bir $f$ için $K[x]/(f)$ cismi, Frobenius dönüşümü, Öklid bölgeleri, polinom halkaları, Gauss lemması ve indirgenemez polinomlar için testler. A2'nin cisimler, boyut ve kule yasası üzerine Bölüm 1'i ve A2, Kısım 5.3 ile 7.2'deki minimal polinom ve eşlik matrisi gerekir. F1'in Bölüm 8 ile 10 arasındaki en büyük ortak bölen, Euler fonksiyonu ve sayılabilir kümeler de gerekir. Önce @sec:a5-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten A2, A3 ya da A4 kısmının adını verir; böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
 
@@ -45,7 +45,7 @@ Her bölümün parçaları aynıdır.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Her kısım, içinde hesap yapabileceğiniz bir cisimle ya da sayılarla küçük bir örnekle başlar, sonra tanımları, tam ispatlı teoremleri ve daha fazla örneği verir. Uzun bir ispat, planını numaralı adımlarla vererek başlar. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
-5. Algoritmalar. Bazı kısımlar, Go dilinde bir programla birlikte bir algoritma verir. Programlar kitabın kaynağındaki `examples/A5` klasöründedir ve onları kontrol eden testlerle birliktedir. $\mathbb{Q}(\alpha)$ ve $\mathbb{F}_q$ cisimlerinde hesap yaparlar, simetrik polinomları indirgerler, Gauss periyotlarını ve siklotomik polinomları bulurlar, üçüncü ve dördüncü dereceden denklemleri formülleriyle çözerler, gerçel kökleri sayarlar ve Galois gruplarını asallar modülündeki çarpanlardan tahmin ederler.
+5. Algoritmalar. Bazı kısımlar, Go dilinde bir programla birlikte bir algoritma verir. Programlar kitabın kaynağındaki `examples/A5` klasöründedir ve onları kontrol eden testlerle birliktedir. $\mathbb{Q}(\alpha)$ ve $\mathbb{F}_q$ cisimlerinde hesap yaparlar, simetrik polinomları indirgerler, Gauss periyotlarını ve siklotomik polinomları bulurlar, üçüncü ve dördüncü dereceden denklemleri formülleriyle çözerler, gerçek kökleri sayarlar ve Galois gruplarını asallar modülündeki çarpanlardan tahmin ederler.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 7. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 8. Bir özet.
@@ -69,7 +69,7 @@ $\mathbb{F}_q$, $q$ elemanlı cisimdir ve $\operatorname{Frob}$, A4'teki gibi $x
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ile 3 arası, cisimlerin dilini verir: cisim genişlemeleri ve dereceleri, cebirsel elemanlar ve minimal polinomlar, parçalanma cisimleri ve simetrik polinomlar, ve ilk uygulama olarak cetvel ve pergelle çizimler. Kesim II, Bölüm 4 ile 5, bir Galois genişlemesinin gerektirdiği iki koşulu, ayrılabilirliği ve normalliği verir ve her sonlu cismi kurar. Kesim III, Bölüm 6 ile 7, Galois teorisinin temel teoremini ispatlar ve onu birim köklerin cisimleri için ayrıntılı olarak işler. Kesim IV, Bölüm 8 ile 10 arası, denklemler hakkındadır: Kummer genişlemeleri ve köklerle çözülebilirlik için Galois ölçütü, beşinci dereceden denklemin köklerle çözülemezliği ve Galois gruplarının hesaplanması. Kesim V, Bölüm 11 ile 12, sonlu genişlemelerin ötesine geçer: cebirsel kapanışlara ve aşkın sayılara, ve sayılar teorisi üzerine sonraki kitapların incelediği sonsuz Galois gruplarına.
+Kesim I, Bölüm 1 ile 3 arası, cisimlerin dilini verir: cisim genişlemeleri ve dereceleri, cebirsel elemanlar ve minimal polinomlar, parçalanma cisimleri ve simetrik polinomlar, ve ilk uygulama olarak cetvel ve pergelle çizimler. Kesim II, Bölüm 4 ile 5, bir Galois genişlemesinin gerektirdiği iki koşulu, ayrılabilirliği ve normalliği verir ve her sonlu cismi kurar. Kesim III, Bölüm 6 ile 7, Galois teorisinin temel teoremini ispatlar ve onu birim köklerin cisimleri için ayrıntılı olarak işler. Kesim IV, Bölüm 8 ile 10 arası, denklemler hakkındadır: Kummer genişlemeleri ve köklerle çözülebilirlik için Galois ölçütü, beşinci dereceden denklemin köklerle çözülemezliği ve Galois gruplarının hesaplanması. Kesim V, Bölüm 11 ile 12, sonlu genişlemelerin ötesine geçer: cebirsel kapanışlara ve aşkın sayılara, ve sayı teorisi üzerine sonraki kitapların incelediği sonsuz Galois gruplarına.
 
 ## Okuma yolları
 
@@ -78,6 +78,6 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Her okur için çekirdek: Bölüm 1, 2, 4 ve 6.
 - Klasik problemler: çekirdek, sonra Bölüm 3, 7, 8 ve 9.
 - Sonlu cisimlere ve kodlamaya (D5) giden yol: Bölüm 1, 2, 4, 5, 6 ve 7.
-- Sayılar teorisine (T2 ve T4) giden yol: çekirdek, sonra Bölüm 5, 7, 10 ve 12.
+- Sayı teorisine (T2 ve T4) giden yol: çekirdek, sonra Bölüm 5, 7, 10 ve 12.
 - Değişmeli cebire ve model teorisine (A7 ve F8) giden yol: çekirdek, sonra Bölüm 5 ve 11.
 - Bir dönemlik ders: Bölüm 1 ile 4 arası ve Bölüm 6 ile 9 arası.

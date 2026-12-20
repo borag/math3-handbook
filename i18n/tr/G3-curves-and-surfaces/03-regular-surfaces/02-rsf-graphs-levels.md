@@ -35,11 +35,11 @@ Yani $V \cap S$ bir grafiktir ve @thm:rsf-graph gereğince $(u, v, \varphi(u, v)
 ::: example ex:rsf-quadrics (Elipsoitler ve hiperboloitler)
 $a, b, c > 0$ için
 $$ \frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1 $$
-elipsoiti, soldaki $F$ polinomu için $F^{-1}(1)$ kümesidir. Gradyanı $2(x/a^2, y/b^2, z/c^2)$ yalnızca orijinde $\mathbf{0}$ olur ve orada $F = 0$'dır. Yani $1$ bir regüler değerdir ve elipsoit regüler yüzeydir. $x^2 + y^2 - z^2 = 1$ tek kanatlı hiperboloiti ve $-x^2 - y^2 + z^2 = 1$ iki kanatlı hiperboloiti de aynı nedenle regüler yüzeylerdir; gradyanları $2(x, y, -z)$ ya da onun negatifidir. @fig:rsf-level-sets içindeki resim üç yüzeyi gösterir.
+elipsoidi, soldaki $F$ polinomu için $F^{-1}(1)$ kümesidir. Gradyanı $2(x/a^2, y/b^2, z/c^2)$ yalnızca orijinde $\mathbf{0}$ olur ve orada $F = 0$'dır. Yani $1$ bir regüler değerdir ve elipsoit regüler yüzeydir. $x^2 + y^2 - z^2 = 1$ tek kanatlı hiperboloidi ve $-x^2 - y^2 + z^2 = 1$ iki kanatlı hiperboloidi de aynı nedenle regüler yüzeylerdir; gradyanları $2(x, y, -z)$ ya da onun negatifidir. @fig:rsf-level-sets içindeki resim üç yüzeyi gösterir.
 :::
 
 ::: figure fig:rsf-level-sets {fig=g3-rsf-level-sets width=1.0}
-Regüler değerlerin üç seviye kümesi: $x^2/4 + y^2 + z^2/0.64 = 1$ elipsoiti, $x^2 + y^2 - z^2 = 1$ tek kanatlı hiperboloiti ve $-x^2 - y^2 + z^2 = 1$ iki kanatlı hiperboloiti.
+Regüler değerlerin üç seviye kümesi: $x^2/4 + y^2 + z^2/0.64 = 1$ elipsoidi, $x^2 + y^2 - z^2 = 1$ tek kanatlı hiperboloidi ve $-x^2 - y^2 + z^2 = 1$ iki kanatlı hiperboloidi.
 :::
 
 ::: example ex:rsf-torus-level (Simit)

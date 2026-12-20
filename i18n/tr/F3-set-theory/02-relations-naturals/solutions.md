@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:zrel-recursion
 1. $A = \{n \in \omega : n = 0 \text{ veya } 0 \in n\}$ olsun. O zaman $0 \in A$ olur. $n \in A$ olsun. $n = 0$ ise $0 \in \{n\} \subseteq S(n)$ olur. $0 \in n$ ise $0 \in n \subseteq S(n)$ olur. Yani $S(n) \in A$ ve @thm:zrel-omega-induction gereğince $A = \omega$ olur.
 2. Değerler $f(0) = 0$, $f(1) = 2$ ve $f(2) = 4$ olur. Yani $f_0 = \{(0, 0)\}$, $f_1 = \{(0, 0), (1, 2)\}$ ve $f_2 = \{(0, 0), (1, 2), (2, 4)\}$.
-3. $s$'nin bire bir olduğunun ispatında. $m \in n$ ve $n \in m$ önermelerinden $m \in m$ sonucuna varır: $m$ geçişken olduğundan $n \in m$ için $n \subseteq m$ olur, böylece $m \in n \subseteq m$ olur.
+3. $s$'nin birebir olduğunun ispatında. $m \in n$ ve $n \in m$ önermelerinden $m \in m$ sonucuna varır: $m$ geçişken olduğundan $n \in m$ için $n \subseteq m$ olur, böylece $m \in n \subseteq m$ olur.
 :::
 
 ::: answer chk:zrel-arithmetic
@@ -158,7 +158,7 @@ $m \subsetneq n$ olsun. Sıralama tam olduğundan $m < n$, $m = n$ ya da $n < m$
 :::
 
 ::: solution exr:zrel-dedekind-chains
-1. @thm:zrel-omega-peano gereğince $s$ bire birdir ve $0 \notin s[\omega]$ olur. $0$'ı içeren bir zincir, $0 \in K$ ve $s[K] \subseteq K$ olan bir $K \subseteq \omega$ kümesidir, bu da $\omega$'nın tümevarımsal bir alt kümesidir. @def:zrel-omega gereğince her tümevarımsal küme $\omega$'yı içerir, yani $K = \omega$ olur. Yani $\{0\}$ kümesinin zinciri $\omega$'dır. $\omega$ tanımı bütün tümevarımsal kümelerin kesişimini alır, Dedekind ise verilen tek bir küme içindeki zincirlerin kesişimini alır.
-2. $\varphi \colon S \to S$ bire bir olsun ve $e \in S \setminus \varphi[S]$ olsun. $N$, $S$ içinde $\{e\}$ kümesinin zinciri olsun. Zincirlerin kesişimi bir zincirdir, yani $\varphi[N] \subseteq N$ olur ve $\varphi$'nin $N$ üzerindeki kısıtlaması bire birdir ve $e \notin \varphi[N]$ olur. $e \in K$ olan bir $K \subseteq N$ zinciri $S$ içinde de bir zincirdir, yani $N \subseteq K$ olur. Yani $N$, $N$ içinde de $\{e\}$ kümesinin zinciridir ve $N$ bir Dedekind sistemidir. Tersine, $\varphi$ ve $e$ ile $N \subseteq S$ bir Dedekind sistemi olsun. $\psi$, $N$ üzerinde $\varphi$ olsun ve $S \setminus N$ üzerinde birim fonksiyon olsun. O zaman $\psi$ bire birdir ve $e \notin \psi[S]$ olur. Yani $S$ Dedekind sonsuzdur.
+1. @thm:zrel-omega-peano gereğince $s$ birebirdir ve $0 \notin s[\omega]$ olur. $0$'ı içeren bir zincir, $0 \in K$ ve $s[K] \subseteq K$ olan bir $K \subseteq \omega$ kümesidir, bu da $\omega$'nın tümevarımsal bir alt kümesidir. @def:zrel-omega gereğince her tümevarımsal küme $\omega$'yı içerir, yani $K = \omega$ olur. Yani $\{0\}$ kümesinin zinciri $\omega$'dır. $\omega$ tanımı bütün tümevarımsal kümelerin kesişimini alır, Dedekind ise verilen tek bir küme içindeki zincirlerin kesişimini alır.
+2. $\varphi \colon S \to S$ birebir olsun ve $e \in S \setminus \varphi[S]$ olsun. $N$, $S$ içinde $\{e\}$ kümesinin zinciri olsun. Zincirlerin kesişimi bir zincirdir, yani $\varphi[N] \subseteq N$ olur ve $\varphi$'nin $N$ üzerindeki kısıtlaması birebirdir ve $e \notin \varphi[N]$ olur. $e \in K$ olan bir $K \subseteq N$ zinciri $S$ içinde de bir zincirdir, yani $N \subseteq K$ olur. Yani $N$, $N$ içinde de $\{e\}$ kümesinin zinciridir ve $N$ bir Dedekind sistemidir. Tersine, $\varphi$ ve $e$ ile $N \subseteq S$ bir Dedekind sistemi olsun. $\psi$, $N$ üzerinde $\varphi$ olsun ve $S \setminus N$ üzerinde birim fonksiyon olsun. O zaman $\psi$ birebirdir ve $e \notin \psi[S]$ olur. Yani $S$ Dedekind sonsuzdur.
 3. ZF içinde bütün kümelerin kümesi yoktur (@thm:zfc-no-universal-set) ve “bir düşünce nesnesi olabilir” ifadesi $\in$ ve $=$ ile yazılmış bir formül değildir. Argümanın yerini sonsuzluk aksiyomu alır. Bu aksiyom tümevarımsal bir kümenin var olduğunu söyler.
 :::

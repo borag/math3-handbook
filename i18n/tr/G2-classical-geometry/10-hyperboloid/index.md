@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölüm 7'deki birim küre, $\mathbb{R}^3$'ün $x_1^2 + x_2^2 + x_3^2 = 1$ eşitliğini sağlayan $x$ vektörlerinin kümesidir. Bir işareti değiştirin ve onun yerine $x_1^2 + x_2^2 - x_3^2 = -1$ denklemini çözün. Çözümler iki kanatlı bir hiperboloit oluşturur; bunun üst kanadı @fig:hyb-opening içindeki resimde görülüyor. Bu kanat üzerinde, bir doğruya bir noktadan birçok paralel çizilebilen bir düzlem kuracağız.
 
 ::: figure fig:hyb-opening {fig=g2-hyb-opening width=0.8}
-$x_1^2 + x_2^2 - x_3^2 = -1$ hiperboloitinin üst kanadı, $x_1^2 + x_2^2 = x_3^2$ ışık konisinin içinde. $PQR$ üçgeninin kenarları, küresel bir üçgenin kenarlarının küreden kesilmesi gibi, $0$ noktasından geçen düzlemlerle kanattan kesilir.
+$x_1^2 + x_2^2 - x_3^2 = -1$ hiperboloidinin üst kanadı, $x_1^2 + x_2^2 = x_3^2$ ışık konisinin içinde. $PQR$ üçgeninin kenarları, küresel bir üçgenin kenarlarının küreden kesilmesi gibi, $0$ noktasından geçen düzlemlerle kanattan kesilir.
 :::
 
 Bu kuruluş küreyi örnek alır. $x_1 y_1 + x_2 y_2 - x_3 y_3$ Lorentz formu standart iç çarpımın yerini alır, doğrular $0$ noktasından geçen düzlemlerle kesilir ve hareketler formu koruyan matrislerdir. Bu durumda Bölüm 7'deki ispatların çoğu, $\cos$ ve $\sin$ yerine $\cosh$ ve $\sinh$ ile yeniden işe yarar.

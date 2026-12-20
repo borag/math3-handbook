@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:finv-one-to-one
-1. $5 - 3x$ bire birdir: $5 - 3x_1 = 5 - 3x_2$ eşitliğinden $x_1 = x_2$ çıkar. $x^2 - 2x$ bire bir değildir: 0 ve 2 ikisi de 0 verir. $\frac{2}{x + 4}$ bire birdir: payı 2 olan eşit kesirlerin paydaları da eşittir, bu yüzden $x_1 + 4 = x_2 + 4$. $|x - 1|$ bire bir değildir: 0 ve 2 ikisi de 1 verir.
+1. $5 - 3x$ birebirdir: $5 - 3x_1 = 5 - 3x_2$ eşitliğinden $x_1 = x_2$ çıkar. $x^2 - 2x$ birebir değildir: 0 ve 2 ikisi de 0 verir. $\frac{2}{x + 4}$ birebirdir: payı 2 olan eşit kesirlerin paydaları da eşittir, bu yüzden $x_1 + 4 = x_2 + 4$. $|x - 1|$ birebir değildir: 0 ve 2 ikisi de 1 verir.
 2. Parabolü tepe noktası biçiminde $y = a(x - p)^2 + q$ olarak yazın. $p - 1$ ve $p + 1$ girdilerinin ikisi de $a + q$ verir. Bu yüzden $y = a + q$ yatay doğrusu grafikle iki noktada kesişir.
 3. $2 \le x_1 < x_2$ olsun. O zaman $0 \le x_1 - 2 < x_2 - 2$ olur. @prop:finv-square-increasing gereği $(x_1 - 2)^2 < (x_2 - 2)^2$.
 :::
@@ -41,17 +41,17 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:finv-test
-(a) Bire birdir: $4 - 7x_1 = 4 - 7x_2$ eşitliğinden $x_1 = x_2$ çıkar.
+(a) Birebirdir: $4 - 7x_1 = 4 - 7x_2$ eşitliğinden $x_1 = x_2$ çıkar.
 
-(b) Bire bir değildir: $f(1) = f(-1) = 2$.
+(b) Birebir değildir: $f(1) = f(-1) = 2$.
 
-(c) Bire bir değildir: $f(0) = f(1) = 0$.
+(c) Birebir değildir: $f(0) = f(1) = 0$.
 
-(d) Bire birdir: $\frac{1}{x_1 + 2} = \frac{1}{x_2 + 2}$ eşitliğinden $x_1 + 2 = x_2 + 2$ çıkar.
+(d) Birebirdir: $\frac{1}{x_1 + 2} = \frac{1}{x_2 + 2}$ eşitliğinden $x_1 + 2 = x_2 + 2$ çıkar.
 
-(e) Bire bir değildir: $|1| = |-1|$.
+(e) Birebir değildir: $|1| = |-1|$.
 
-(f) Bire birdir: $\sqrt{x_1} = \sqrt{x_2}$ eşitliğinin iki tarafının karesini alınca $x_1 = x_2$ çıkar.
+(f) Birebirdir: $\sqrt{x_1} = \sqrt{x_2}$ eşitliğinin iki tarafının karesini alınca $x_1 = x_2$ çıkar.
 :::
 
 ::: solution exr:finv-formula
@@ -73,7 +73,7 @@ reviewed_by: ""
 
 Böylece $f^{-1}\big(f^{-1}(1)\big) = f^{-1}(3) = 4$.
 
-(b) $g(1) = g(3) = 2$ olduğundan $g$ bire bir değildir. 2 çıktısının iki girdisi vardır ve $g^{-1}(2)$ tanımlanamaz. Ayrıca 4, $g$ fonksiyonunun bir çıktısı değildir.
+(b) $g(1) = g(3) = 2$ olduğundan $g$ birebir değildir. 2 çıktısının iki girdisi vardır ve $g^{-1}(2)$ tanımlanamaz. Ayrıca 4, $g$ fonksiyonunun bir çıktısı değildir.
 :::
 
 ::: solution exr:finv-values
@@ -143,7 +143,7 @@ $$ 3f(x) + 4 = \frac{3(3x + 4) + 4(x - 3)}{x - 3} = \frac{13x}{x - 3}, \qquad f(
 :::
 
 ::: solution exr:finv-disc
-(a) Yarıçap hiçbir zaman negatif olmaz. $[0, \infty)$ üzerinde alan artandır, bu yüzden $A$ orada bire birdir. $r \ge 0$ için $A = \pi r^2$ eşitliğinden $A \ge 0$ olmak üzere $r = \sqrt{A / \pi}$ bulunur.
+(a) Yarıçap hiçbir zaman negatif olmaz. $[0, \infty)$ üzerinde alan artandır, bu yüzden $A$ orada birebirdir. $r \ge 0$ için $A = \pi r^2$ eşitliğinden $A \ge 0$ olmak üzere $r = \sqrt{A / \pi}$ bulunur.
 
 (b) $r = \sqrt{50/\pi} \approx 3.99$ cm.
 :::

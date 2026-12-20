@@ -42,4 +42,4 @@ Bu kitap S12 ve S16 geometrisini (benzer üçgenler ve Pisagor bağıntısı), S
 12. $2x^2 - x - 1 = (2x + 1)(x - 1) = 0$, bu yüzden $x = 1$ ya da $x = -\frac{1}{2}$. Kök formülü de aynı kökleri verir. S15, Bölüm 6 ve 8'e bakın.
 13. $f(3) = 9 - 6 = 3$ ve $f(a + 1) = (a + 1)^2 - 2(a + 1) = a^2 - 1$. S17, Bölüm 1'e bakın.
 14. İlk grafik, $f$ grafiğinin 2 birim sağa ve 1 birim yukarı ötelenmiş hâlidir. İkinci grafik, $f$ grafiğinin $y$ eksenine doğru 2 çarpanıyla sıkıştırılmış hâlidir. S17, Bölüm 2'ye bakın.
-15. $f(-x) = -x^3 + x = -f(x)$, bu yüzden $f$ tektir. $g$ fonksiyonu 2'de ve $-2$'de aynı değeri alır, bu yüzden bire bir değildir. $x \ge 0$ tanım kümesinde bire birdir ve tersi $\sqrt{x}$'tir. S17, Bölüm 3 ve 6'ya bakın.
+15. $f(-x) = -x^3 + x = -f(x)$, bu yüzden $f$ tektir. $g$ fonksiyonu 2'de ve $-2$'de aynı değeri alır, bu yüzden birebir değildir. $x \ge 0$ tanım kümesinde birebirdir ve tersi $\sqrt{x}$'tir. S17, Bölüm 3 ve 6'ya bakın.

@@ -66,7 +66,7 @@ $\star$'ı taban üzerinde $\star e_T = \varepsilon(T)\, e_{T'}$ ile tanımlayı
 @prop:wedge-hodge-exists önermesindeki $\star$ dönüşümüne $V$'nin **Hodge yıldızı** (Hodge star) denir.
 :::
 
-Tabandaki formül, $\star$'ın $e_S$ ortonormal tabanını işaretler dışında $e_{S'}$ ortonormal tabanına götürdüğünü gösterir, bu yüzden $\star$ iç çarpımı korur. İki uç için $\star 1 = \mathrm{vol}$ ve $\star \mathrm{vol} = 1$ olur. İki kez uygulanınca $\star \star e_S = \varepsilon(S)\, \varepsilon(S')\, e_S$ olur ve @prop:wedge-product-rules önermesinin 2. maddesi gereğince $e_{S'} \wedge e_S = (-1)^{k(n - k)} e_S \wedge e_{S'}$'dir, bu yüzden şu elde edilir:
+Tabandaki formül, $\star$'ın $e_S$ ortonormal tabanını işaretler farkıyla $e_{S'}$ ortonormal tabanına götürdüğünü gösterir, bu yüzden $\star$ iç çarpımı korur. İki uç için $\star 1 = \mathrm{vol}$ ve $\star \mathrm{vol} = 1$ olur. İki kez uygulanınca $\star \star e_S = \varepsilon(S)\, \varepsilon(S')\, e_S$ olur ve @prop:wedge-product-rules önermesinin 2. maddesi gereğince $e_{S'} \wedge e_S = (-1)^{k(n - k)} e_S \wedge e_{S'}$'dir, bu yüzden şu elde edilir:
 $$ \star \star \alpha = (-1)^{k (n - k)} \alpha \quad \text{şu elemanlar için: } \alpha \in \Lambda^k V . $$
 
 ::: example ex:wedge-cross (Vektörel çarpım)

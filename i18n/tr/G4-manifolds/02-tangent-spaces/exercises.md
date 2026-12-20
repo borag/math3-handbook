@@ -63,7 +63,7 @@ $\mathbb{R}^2$ üzerinde $\omega = -y \, dx + x \, dy$ olsun. $\omega$'nın $S^1
 $p \in M$ olsun. $p$ noktasından geçen ve $\gamma(0) = \sigma(0) = p$ olan iki pürüzsüz $\gamma, \sigma$ eğrisine, $p$ noktasındaki bir $\varphi$ haritası için $(\varphi \circ \gamma)'(0) = (\varphi \circ \sigma)'(0)$ ise denk deyin.
 
 1. Bu bağıntının haritaya bağlı olmadığını gösterin.
-2. $[\gamma] \mapsto \gamma'(0)$ dönüşümünün, sınıflar kümesinden $T_pM$'ye iyi tanımlı bir bire bir örten dönüşüm olduğunu gösterin.
+2. $[\gamma] \mapsto \gamma'(0)$ dönüşümünün, sınıflar kümesinden $T_pM$'ye iyi tanımlı bir birebir örten dönüşüm olduğunu gösterin.
 3. Sınıflar bu dönüşüm yoluyla bir vektör uzayı oluşturur. $[\gamma] + [\sigma]$ toplamını bir haritadaki bir eğriyle betimleyin.
 :::
 
@@ -74,13 +74,13 @@ $S^1 \times S^1$ simidinin teğet uzaylarını bu yolla tanımlayın ve $T(S^1 \
 :::
 
 ::: exercise exr:tgt-boundary-diffeo {level=3}
-$F \colon M \to N$, sınırı olan pürüzsüz manifoldlar arasında bir difeomorfizma olsun: yani $F$ ve $F^{-1}$, @sec:smf-boundary anlamında haritalarda pürüzsüz olan bir bire bir örten dönüşüm. @thm:tgt-invariance teoremini kullanarak $F(\partial M) = \partial N$ ve $F(\operatorname{Int} M) = \operatorname{Int} N$ olduğunu gösterin. @ex:smf-closed-ball içindeki $\bar B^n$ kapalı yuvarının her difeomorfizmasının $S^{n-1}$ küresini kendi üzerine taşıdığı sonucuna varın.
+$F \colon M \to N$, sınırı olan pürüzsüz manifoldlar arasında bir difeomorfizma olsun: yani $F$ ve $F^{-1}$, @sec:smf-boundary anlamında haritalarda pürüzsüz olan bir birebir örten dönüşüm. @thm:tgt-invariance teoremini kullanarak $F(\partial M) = \partial N$ ve $F(\operatorname{Int} M) = \operatorname{Int} N$ olduğunu gösterin. @ex:smf-closed-ball içindeki $\bar B^n$ kapalı yuvarının her difeomorfizmasının $S^{n-1}$ küresini kendi üzerine taşıdığı sonucuna varın.
 :::
 
 ::: exercise exr:tgt-sphere-bundle {level=3}
 $E = \{ (\mathbf{p}, \mathbf{v}) \in \mathbb{R}^3 \times \mathbb{R}^3 : \lVert \mathbf{p} \rVert = 1, \ \mathbf{p} \cdot \mathbf{v} = 0 \}$ olsun ve $(p, v) \in TS^2$ için $\Phi(p, v) = \big( p, d\iota_p(v) \big)$ olsun.
 
-1. $\Phi$'nin $TS^2$'den $E$'ye bire bir örten bir dönüşüm olduğunu gösterin.
+1. $\Phi$'nin $TS^2$'den $E$'ye birebir örten bir dönüşüm olduğunu gösterin.
 2. $\varphi_N$ ve $\varphi_S$ haritalarının doğal haritalarının $\Phi$ ile $E$'ye taşınmış hâllerinin @lem:smf-ambient-charts koşullarını sağladığını gösterin.
 3. $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$ dönüşümünün Jacobi matrisini kullanarak iki doğal haritanın @eq:tgt-bundle-transition geçiş dönüşümünü hesaplayın.
 :::

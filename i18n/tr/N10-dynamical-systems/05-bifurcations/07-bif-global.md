@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Homoklinik bir halka
 
-Bir $p$ eyerinin [homoklinik yörünge]{.idx}si, $p$'den farklı olan ve hem $t \to \infty$ hem de $t \to -\infty$ iken $p$'ye yakınsayan bir yörüngedir. Yörünge, $p$'nin hem kararlı hem de kararsız manifoldunda yer alır. Düzlemde $p$ ile birlikte bir bölgeyi sınırlar ve $p$'den kendisine giden bir eyer bağlantısıdır. Bu yüzden @thm:sst-peixoto gereğince homoklinik yörüngesi olan bir alan yapısal kararlı değildir. Bir ailede homoklinik yörünge genellikle yalnızca izole parametrelerde vardır. Böyle bir parametrede faz portresinde olan değişikliğe **homoklinik çatallanma** (homoclinic bifurcation) denir. Bir tarafta halkanın yakınında bir periyodik yörünge vardır. Parametre kritik değere yaklaştıkça yörünge halkaya doğru büyür ve periyodu sonsuza ıraksar.
+Bir $p$ eyerinin [homoklinik yörünge]{.idx}si, $p$'den farklı olan ve hem $t \to \infty$ hem de $t \to -\infty$ iken $p$'ye yakınsayan bir yörüngedir. Yörünge, $p$'nin hem kararlı hem de kararsız manifoldunda yer alır. Düzlemde $p$ ile birlikte bir bölgeyi sınırlar ve $p$'den kendisine giden bir eyer bağlantısıdır. Bu yüzden @thm:sst-peixoto gereğince homoklinik yörüngesi olan bir alan yapısal kararlı değildir. Bir ailede homoklinik yörünge genellikle yalnızca yalıtılmış parametrelerde vardır. Böyle bir parametrede faz portresinde olan değişikliğe **homoklinik çatallanma** (homoclinic bifurcation) denir. Bir tarafta halkanın yakınında bir periyodik yörünge vardır. Parametre kritik değere yaklaştıkça yörünge halkaya doğru büyür ve periyodu sonsuza ıraksar.
 
 ::: example ex:bif-homoclinic (Halkaya doğru büyüyen bir çevrim)
 Şu sistemi ele alın:

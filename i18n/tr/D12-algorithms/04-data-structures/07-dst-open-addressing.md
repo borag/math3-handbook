@@ -10,7 +10,7 @@ Zincirleme, her göz için bir liste ve her çift için bir işaretçi ister. A�
 
 ## Yoklama dizileri
 
-Çakışmalar erken başlar. $n$ anahtar rastgele $m$ göze özetlenirse, hiçbir iki anahtarın çakışmama olasılığı, doğum günü problemi (@prop:birthday) gereğince en çok $\exp(-n(n-1)/(2m))$'dir. $m = 10^6$ için bu değer, tablo yaklaşık yüzde 0.1 dolu olduğunda, yani $n \ge 1178$ olduğunda $\frac12$'den küçüktür. Bu yüzden her özet tablosu çakışmaları ele almalıdır, neredeyse boş bir tablo bile.
+Çakışmalar erken başlar. $n$ anahtar rastgele $m$ göze özetlenirse, hiçbir iki anahtarın çakışmama olasılığı, doğum günü problemi (@prop:birthday) gereğince en çok $\exp(-n(n-1)/(2m))$'dir. $m = 10^6$ için bu değer, tablo yaklaşık $\%0.1$ dolu olduğunda, yani $n \ge 1178$ olduğunda $\frac12$'den küçüktür. Bu yüzden her özet tablosu çakışmaları ele almalıdır, neredeyse boş bir tablo bile.
 
 Her $k$ anahtarının, gözlerin bir permütasyonu olan bir $h(k, 0), h(k, 1), \dots, h(k, m - 1)$ yoklama dizisinin olduğu yönteme **açık adresleme** (open addressing) denir. Ekleme, $k$'yi dizisindeki ilk boş göze koyar. Arama, $k$'yi ya da boş bir gözü bulana kadar aynı diziyi izler. İki yaygın dizi şunlardır:
 

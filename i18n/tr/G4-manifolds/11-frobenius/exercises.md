@@ -79,7 +79,7 @@ Deahna, uygun koşulları sağlayan bir Pfaff denkleminin integral manifoldları
 ::: exercise exr:frb-reeb1952 {level=4 source=reeb1952}
 Reeb, kompakt bir yaprağın yakınındaki yaprakları inceledi [@reeb1952]. Reeb'in kararlılık teoremi şunu söyler: temel grubu sonlu olan kompakt bir yaprağın, kompakt yaprakların birleşimi olan bir komşuluğu vardır.
 
-1. Dolu simidin Reeb yapraklanmasında, her iç yaprağın, kapanışı sınır simidini içeren açık dairenin bire bir bir daldırmasının görüntüsü olduğunu gösterin.
+1. Dolu simidin Reeb yapraklanmasında, her iç yaprağın, kapanışı sınır simidini içeren açık dairenin birebir bir daldırmasının görüntüsü olduğunu gösterin.
 2. Yapraklara transversal olan $x \in [0, 1]$, $y = 0$, $z = 0$ yayını alın. $(x_0, 0, 0)$ noktasından başlayarak bir yaprağı simidin etrafında bir kez izleyin ve yaprağın yayı bir sonraki kez nerede kestiğini bulun.
 3. Simit yaprağının kararlılık teoremiyle neden çelişmediğini açıklayın.
 :::
@@ -97,7 +97,7 @@ Chow, @thm:frb-chow teoremini doğrusal kısmi diferansiyel denklem sistemleri i
 
 1. $u_x = yu$, $u_y = xu$, $u(0, 0) = 1$ için iki sırayı, $[-1, 1]^2$ içindeki $(a, b)$ noktalarından oluşan bir ızgarada $e^{ab}$ ile karşılaştırın. Hata adım sayısıyla nasıl değişiyor?
 2. $z_x = y$, $z_y = 0$ kontak düzlemleri için iki sıranın $(a, b)$ noktasındaki farkını tablo hâlinde yazın ve $ab$ ile karşılaştırın.
-3. Uyumlu olmayan $u_x = u$, $u_y = x$ için küçük $a$ ve $b$ değerlerinde iki sıranın $(a, b)$ noktasındaki farkını hesaplayın. `SolveXY` eksi `SolveYX` değerinin, daha yüksek mertebeden terimler dışında, $-ab$ çarpı $0$ noktasındaki $f_y + f_u g - g_x - g_u f$ kusuru olduğunu gösterin ve aynı kuralı madde 2'de kontrol edin.
+3. Uyumlu olmayan $u_x = u$, $u_y = x$ için küçük $a$ ve $b$ değerlerinde iki sıranın $(a, b)$ noktasındaki farkını hesaplayın. `SolveXY` eksi `SolveYX` değerinin, daha yüksek mertebeden terimler farkıyla, $-ab$ çarpı $0$ noktasındaki $f_y + f_u g - g_x - g_u f$ kusuru olduğunu gösterin ve aynı kuralı madde 2'de kontrol edin.
 :::
 
 ::: exercise exr:frb-lean {level=2 lean=true}

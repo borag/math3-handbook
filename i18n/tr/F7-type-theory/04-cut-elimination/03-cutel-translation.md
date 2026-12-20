@@ -94,7 +94,7 @@ Kesmenin sol öncülü, $q \wedge p$'nin girişi olan $\mathrm{R}{\wedge}$ ile b
 
 Her kesme bir dolambaç değildir. $\lambda x{:}(p \to q) \wedge (p \to r).\lambda y{:}p.\langle \operatorname{fst} x\, y, \operatorname{snd} x\, y \rangle$ terimi normaldir. Ama iki uygulamasının ana kısımları $\operatorname{fst} x$ ve $\operatorname{snd} x$ değişken değildir ve `seq -cut`, $p \to q$ ve $p \to r$ üzerinde iki kesmesi olan, $21$ kurallık bir türetim yapar. Bunların sol öncülleri bir sağ kuralla değil, $\mathrm{L}{\wedge}$ ile biter. Onları kaldırmak, terimi aynı normal terim olan $11$ kurallık bir türetim verir. Sekuent hesabının sol kuralları yalnızca sol taraftaki formüller üzerinde işleyebilir; doğal çıkarımın bir elemesi ise başka bir elemenin sonucu üzerinde işleyebilir. Çevirinin kesmeleri bu farkı kapatır.
 
-Öbür yönde teoremin 2. maddesi, $D$ üzerindeki bir kesmeyi $(\lambda x{:}D.P) N$ redeksi, yani $\to$ türünden bir dolambaç olarak okur. Böylece LJ'nin kesmesiz türetimleri normal terimleri verir ve kesmeler dolambaçları verir; yukarıdaki nedenle çevirinin yaptığı kesmeler hariç.
+Öbür yönde teoremin 2. maddesi, $D$ üzerindeki bir kesmeyi $(\lambda x{:}D.P) N$ redeksi, yani $\to$ türünden bir dolambaç olarak okur. Böylece LJ'nin kesmesiz türetimleri normal terimleri verir ve kesmeler dolambaçları verir; yukarıdaki nedenle çevirinin yaptığı kesmeler farkıyla.
 
 ::: check chk:cutel-translation
 1. $\lambda x{:}p \to q.\lambda y{:}q \to r.\lambda z{:}p.y (x z)$ terimi için çeviri kaç kesme yapar? Neden?

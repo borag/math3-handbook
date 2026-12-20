@@ -37,10 +37,10 @@ $A = \{1, 2, 3\}$ ve $f(1) = \{1, 2\}$, $f(2) = \{1, 3\}$, $f(3) = \{2\}$ olsun.
 
 ## Büyüklükleri karşılaştırmak
 
-Eşgüçlü kümelerin büyüklüğü aynıdır. Bir kümenin en çok öteki kadar büyük olduğunu söylemek için bire bir fonksiyonlar kullanılır.
+Eşgüçlü kümelerin büyüklüğü aynıdır. Bir kümenin en çok öteki kadar büyük olduğunu söylemek için birebir fonksiyonlar kullanılır.
 
 ::: definition def:card-at-most (En çok o kadar büyük)
-Bire bir bir $A \to B$ fonksiyonu varsa $A \preceq B$ yazarız ve $A$ kümesinin en çok $B$ kümesi kadar büyük olduğunu söyleriz. $A \preceq B$ ve $A \not\approx B$ ise $A \prec B$ yazarız ve $A$'nın $B$'den daha küçük olduğunu söyleriz.
+Birebir bir $A \to B$ fonksiyonu varsa $A \preceq B$ yazarız ve $A$ kümesinin en çok $B$ kümesi kadar büyük olduğunu söyleriz. $A \preceq B$ ve $A \not\approx B$ ise $A \prec B$ yazarız ve $A$'nın $B$'den daha küçük olduğunu söyleriz.
 :::
 
 $\preceq$ bağıntısı birim fonksiyon sayesinde yansıyandır, @prop:comp-injective sayesinde de geçişkendir. $A \subseteq B$ ise $a \mapsto a$ içerme dönüşümü sayesinde $A \preceq B$ olur. $A \approx B$ ise $A \preceq B$ olur. Bir $A$ kümesi, @prop:countable-iff-injection gereğince, ancak ve ancak $A \preceq \mathbb{N}$ ise sayılabilirdir. Sonlu kümelerde $A \preceq B$, @cor:card-pigeonhole gereğince $\lvert A \rvert \leq \lvert B \rvert$ demektir.
@@ -50,7 +50,7 @@ Her $A$ kümesi için $A \prec \mathcal{P}(A)$.
 :::
 
 ::: proof
-$A$'dan $\mathcal{P}(A)$'ya giden $a \mapsto \{a\}$ fonksiyonu bire birdir, çünkü $\{a\} = \{a'\}$ ise $a = a'$ olur. Yani $A \preceq \mathcal{P}(A)$. $A$'dan $\mathcal{P}(A)$'ya bir bire bir örten fonksiyon örten olurdu, oysa @thm:cantor-power-set bunu dışlar. Yani $A \not\approx \mathcal{P}(A)$.
+$A$'dan $\mathcal{P}(A)$'ya giden $a \mapsto \{a\}$ fonksiyonu birebirdir, çünkü $\{a\} = \{a'\}$ ise $a = a'$ olur. Yani $A \preceq \mathcal{P}(A)$. $A$'dan $\mathcal{P}(A)$'ya bir birebir örten fonksiyon örten olurdu, oysa @thm:cantor-power-set bunu dışlar. Yani $A \not\approx \mathcal{P}(A)$.
 :::
 
 Sonucu tekrar tekrar uygulayın:
@@ -66,7 +66,7 @@ Cantor teoremi, $A$'dan $\mathcal{P}(A)$'ya giden hiçbir fonksiyonun örten olm
 :::
 
 ::: pitfall pit:card-prec-strict
-$A \prec B$, “$A$'dan $B$'ye örten olmayan bire bir bir fonksiyon vardır” demekten fazlasını söyler. $\mathbb{N}$'den $\mathbb{N}$'ye giden $n \mapsto n + 1$ bire bir fonksiyonu örten değildir, ama $\mathbb{N} \not\prec \mathbb{N}$. $A \prec B$ olduğunu ispatlamak için hiçbir bire bir örten fonksiyonun olmadığını göstermeniz gerekir.
+$A \prec B$, “$A$'dan $B$'ye örten olmayan birebir bir fonksiyon vardır” demekten fazlasını söyler. $\mathbb{N}$'den $\mathbb{N}$'ye giden $n \mapsto n + 1$ birebir fonksiyonu örten değildir, ama $\mathbb{N} \not\prec \mathbb{N}$. $A \prec B$ olduğunu ispatlamak için hiçbir birebir örten fonksiyonun olmadığını göstermeniz gerekir.
 :::
 
 ::: check chk:card-cantor

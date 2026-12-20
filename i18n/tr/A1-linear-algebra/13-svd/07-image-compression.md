@@ -98,14 +98,14 @@ for _, k := range []int{1, 5, 20, 50} {
 }
 ```
 
-Program 13 tarama yapar ve rankı 66 olarak bulur: resimde gökyüzünde ve çizgilerde çok sayıda tekrarlanan satır ve sütun vardır, bu yüzden rankı tam rankın altındadır. En büyük tekil değer $\sigma_1 = 18710.6$'dır ve $\lVert A \rVert_F = 19429.1$'e yakındır, çünkü ilk parça ortalama parlaklığı taşır: $\sigma_1^2$, $\lVert A \rVert_F^2$'nin %93'üdür. Çıktı aşağıdadır; $A_k$, $k(m + n + 1)$ sayı olarak saklanır:
+Program 13 tarama yapar ve rankı 66 olarak bulur: resimde gökyüzünde ve çizgilerde çok sayıda tekrarlanan satır ve sütun vardır, bu yüzden rankı tam rankın altındadır. En büyük tekil değer $\sigma_1 = 18710.6$'dır ve $\lVert A \rVert_F = 19429.1$'e yakındır, çünkü ilk parça ortalama parlaklığı taşır: $\sigma_1^2$, $\lVert A \rVert_F^2$'nin $\%93$'üdür. Çıktı aşağıdadır; $A_k$, $k(m + n + 1)$ sayı olarak saklanır:
 
 | $k$ | spektral hata $\sigma_{k+1}/\sigma_1$ | Frobenius hatası | saklanan sayılar | $128^2$'nin payı |
 |---|---|---|---|---|
-| 1 | 0.1628 | 0.2694 | 257 | %1.6 |
-| 5 | 0.0534 | 0.1053 | 1285 | %7.8 |
-| 20 | 0.0129 | 0.0421 | 5140 | %31.4 |
-| 50 | 0.0034 | 0.0069 | 12850 | %78.4 |
+| 1 | 0.1628 | 0.2694 | 257 | $\%1.6$ |
+| 5 | 0.0534 | 0.1053 | 1285 | $\%7.8$ |
+| 20 | 0.0129 | 0.0421 | 5140 | $\%31.4$ |
+| 50 | 0.0034 | 0.0069 | 12850 | $\%78.4$ |
 
 @fig:compression-ranks içindeki resim, yaklaşımları gösteriyor. $k = 1$ için yalnızca satırların ve sütunların parlaklık örüntüsü kalır, bu, tek bir $\mathbf{u}_1\mathbf{v}_1^{\mathsf T}$ çarpımından oluşan bir toplamdır. $k = 5$ için ev ve güneş görünür; kenarları boyunca hata çizgileri vardır. $k = 20$ için resim aslına yakındır. Geriye kalan hata güneşin ve ağacın yuvarlak kenarlarında durur, çünkü birkaç satır ve sütun bunları iyi anlatamaz. Çizimden önce tüm elemanlar, @pit:low-rank-entries uyarınca 0 ile 255 aralığına kırpılır.
 
@@ -113,7 +113,7 @@ Program 13 tarama yapar ve rankı 66 olarak bulur: resimde gökyüzünde ve çiz
 Deneme resmi (solda) ve rankı $k = 1, 5, 20, 50$ olan en iyi $A_k$ yaklaşımları. Bağıl spektral hatalar $0.163$, $0.053$, $0.013$ ve $0.003$'tür. Rankı 20 olan bir resim 16384 sayı yerine 5140 sayı saklar.
 :::
 
-Resimler neden iyi sıkışır? @fig:singular-value-decay içindeki resim, resmin tekil değerlerini rastgele gri değerlerden oluşan $128 \times 128$ boyutunda bir matrisin tekil değerleriyle karşılaştırır. Resmin tekil değerleri düşmeyi sürdürür: $\sigma_{21}$, $\sigma_1$'in %1.3'üdür, çünkü bir resmin komşu satırları birbirine benzer. Gürültüde ise $\sigma_2$, ortalama griyi taşıyan $\sigma_1$'in yaklaşık %10'udur ve ondan sonra değerler yavaş düşer: $\sigma_{51}$ hâlâ $\sigma_2$'nin yarısıdır. Gürültüyü küçük bir parça kümesi anlatamaz, bu yüzden düşük rankta hiçbir yaklaşım onun için iyi değildir.
+Resimler neden iyi sıkışır? @fig:singular-value-decay içindeki resim, resmin tekil değerlerini rastgele gri değerlerden oluşan $128 \times 128$ boyutunda bir matrisin tekil değerleriyle karşılaştırır. Resmin tekil değerleri düşmeyi sürdürür: $\sigma_{21}$, $\sigma_1$'in $\%1.3$'üdür, çünkü bir resmin komşu satırları birbirine benzer. Gürültüde ise $\sigma_2$, ortalama griyi taşıyan $\sigma_1$'in yaklaşık $\%10$'udur ve ondan sonra değerler yavaş düşer: $\sigma_{51}$ hâlâ $\sigma_2$'nin yarısıdır. Gürültüyü küçük bir parça kümesi anlatamaz, bu yüzden düşük rankta hiçbir yaklaşım onun için iyi değildir.
 
 ::: figure fig:singular-value-decay {fig=a1-singular-value-decay width=0.7}
 Deneme resmi ve 0 ile 255 arasında rastgele değerlerden oluşan $128 \times 128$ boyutunda bir matris (gürültü olarak etiketli) için logaritmik ölçekte $\sigma_k/\sigma_1$ tekil değerleri. Resmin rankı 66'dır, bu yüzden eğrisi orada durur. Gürültünün rankı tamdır ve değerleri yavaş azalır.

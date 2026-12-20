@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Birçok kitap üç eksen için $\mathbf{e}_1$, $\mathbf{e}_2$ ve $\mathbf{e}_3$ yerine $\mathbf{i}$, $\mathbf{j}$ ve $\mathbf{k}$ harflerini kullanır. Bu harfler William Rowan Hamilton'ın kuaterniyonlarından gelir. Hamilton kuaterniyonların kurallarını 16 Ekim 1843'te Dublin'de bir kanal boyunca yürürken buldu ve onları bir köprünün taşına kazıdı [@crowe1967]. Bir kuaterniyonun bir sayı kısmı ve $i$, $j$ ile $k$ boyunca üç bileşenden oluşan bir kısmı vardır. Hamilton ikinci kısma vektör adını verdi [@crowe1967].
 
-İki kuaterniyon vektörünün çarpımının bir sayı kısmı ve bir vektör kısmı vardır. 1880'lerde Josiah Willard Gibbs ve Oliver Heaviside bu iki kısmı birbirinden ayırdı ve her birinden ayrı bir çarpım yaptı [@crowe1967]. Birincisi, işareti dışında, bu bölümdeki iç çarpımdır. İkincisi, A1 Doğrusal Cebir'deki vektörel çarpımdır. 1890'ların dergilerinde kuaterniyon yanlıları ile vektör yanlıları arasında uzun bir tartışma yaşandı ve vektörler kazandı [@crowe1967].
+İki kuaterniyon vektörünün çarpımının bir sayı kısmı ve bir vektör kısmı vardır. 1880'lerde Josiah Willard Gibbs ve Oliver Heaviside bu iki kısmı birbirinden ayırdı ve her birinden ayrı bir çarpım yaptı [@crowe1967]. Birincisi, işareti farkıyla, bu bölümdeki iç çarpımdır. İkincisi, A1 Doğrusal Cebir'deki vektörel çarpımdır. 1890'ların dergilerinde kuaterniyon yanlıları ile vektör yanlıları arasında uzun bir tartışma yaşandı ve vektörler kazandı [@crowe1967].
 
 Düzlemde koordinatlar önce geldi: 1630'larda Fermat ve Descartes ile [@stillwell2010, Bölüm 7]. Uzayda iki sayıdan üç sayıya geçmek kolaydır ama çizimler zorlaşır. Bu bölümün kutular çizmesinin nedeni budur.
 

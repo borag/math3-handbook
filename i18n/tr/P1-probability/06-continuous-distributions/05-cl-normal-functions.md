@@ -12,7 +12,7 @@ Bir oyuncu, bir tahtanın merkezine ok atıyor. Yatay ve dikey hatalar bağıms�
 
 $Z \sim \mathcal{N}(0, 1)$ olsun. Karesi $Z^2$ negatif değildir ve yoğunluğu şudur:
 $$ f_{Z^2}(y) = \frac{1}{\sqrt{2\pi y}} \, e^{-y/2} , \qquad y > 0 , $$
-Bu yoğunluk @ex:rv-square örneğindeki yöntemle bulunur (ispatı @exr:cl-normal-square alıştırması ister). Bir sabit çarpan dışında bu, $y^{1/2 - 1} e^{-y/2}$ ifadesidir. Yani şekil parametresi $\frac12$ ve hız parametresi $\frac12$ olan bir gama yoğunluğudur. $\Gamma(\frac12) = \sqrt\pi$ olduğundan (@ex:tech-gamma-half) sabitler de uyuşur. Bu tür karelerin toplamları bir sonraki aileyi verir.
+Bu yoğunluk @ex:rv-square örneğindeki yöntemle bulunur (ispatı @exr:cl-normal-square alıştırması ister). Bir sabit çarpan farkıyla bu, $y^{1/2 - 1} e^{-y/2}$ ifadesidir. Yani şekil parametresi $\frac12$ ve hız parametresi $\frac12$ olan bir gama yoğunluğudur. $\Gamma(\frac12) = \sqrt\pi$ olduğundan (@ex:tech-gamma-half) sabitler de uyuşur. Bu tür karelerin toplamları bir sonraki aileyi verir.
 
 ::: definition def:cl-chi-squared (Ki-kare dağılımı)
 $k \ge 1$ bir tam sayı olsun. $k$ serbestlik dereceli **ki-kare dağılımı** (chi-squared distribution), $\operatorname{Gamma}(\frac{k}{2}, \frac12)$ dağılımıdır. Yoğunluğu şudur:

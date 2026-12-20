@@ -79,7 +79,7 @@ Son iddia D1'deki @eq:ptn-rising eşitliğidir ve ikinci serideki $u^k$ terimini
 
 ## Dobiński formülü
 
-$u = 1$ iken @eq:lbl-stirling-bgf içindeki ikinci seri $\exp(\exp x - 1)$'dir. $\exp$'i bir gerçel sayının fonksiyonu olarak ele alırsak $\exp(\exp x - 1) = e^{-1} \sum_m \exp(mx)/m!$ olur ve $\exp(mx)$ içindeki $x^n/n!$ teriminin katsayısı $m^n$'dir. Bu, $B_n$ için sonsuz bir toplam olarak bir formül akla getirir. İspat biraz özen ister, çünkü formal seri ile gerçel toplam farklı dünyalarda yaşar.
+$u = 1$ iken @eq:lbl-stirling-bgf içindeki ikinci seri $\exp(\exp x - 1)$'dir. $\exp$'i bir gerçek sayının fonksiyonu olarak ele alırsak $\exp(\exp x - 1) = e^{-1} \sum_m \exp(mx)/m!$ olur ve $\exp(mx)$ içindeki $x^n/n!$ teriminin katsayısı $m^n$'dir. Bu, $B_n$ için sonsuz bir toplam olarak bir formül akla getirir. İspat biraz özen ister, çünkü formal seri ile gerçek toplam farklı dünyalarda yaşar.
 
 ::: theorem thm:lbl-dobinski (Dobiński formülü)
 Her $n \ge 0$ için şu eşitlik vardır:

@@ -41,7 +41,7 @@ alt uzay topolojisiyle topolojik bir $n$-manifolddur ve tek haritalı $\pi(\math
 :::
 
 ::: proof
-$\Gamma(f)$, $\mathbb{R}^{n+k}$'nin bir alt uzayı olarak Hausdorff ve ikinci sayılabilirdir. $\pi \colon \Gamma(f) \to U$ dönüşümü doğrusal bir dönüşümün kısıtlamasıdır, bu yüzden süreklidir. Bire bir ve örtendir ve tersi $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$'tir. Bu ters, $f$ sürekli olduğu için süreklidir. Yani $\pi$, $U$ açık kümesi üzerine bir homeomorfizmadır ve $\Gamma(f)$ yerel Öklidyendir. Tek haritalı bir atlas pürüzsüzdür.
+$\Gamma(f)$, $\mathbb{R}^{n+k}$'nin bir alt uzayı olarak Hausdorff ve ikinci sayılabilirdir. $\pi \colon \Gamma(f) \to U$ dönüşümü doğrusal bir dönüşümün kısıtlamasıdır, bu yüzden süreklidir. Birebir ve örtendir ve tersi $\mathbf{x} \mapsto (\mathbf{x}, f(\mathbf{x}))$'tir. Bu ters, $f$ sürekli olduğu için süreklidir. Yani $\pi$, $U$ açık kümesi üzerine bir homeomorfizmadır ve $\Gamma(f)$ yerel Öklidyendir. Tek haritalı bir atlas pürüzsüzdür.
 :::
 
 $S^2$'nin üst yarım küresi $\{ z > 0 \}$, açık birim daire üzerinde $f(x, y) = \sqrt{1 - x^2 - y^2}$ fonksiyonunun grafiğidir. Demek ki @sec:smf-four-examples içindeki grafik haritaları bu türden haritalardır. Kısmın devamı bunların birbirine uyduğunu gösterir.

@@ -12,7 +12,7 @@ Orijinden geçen doğrular modeli, her cisim üzerindeki her vektör uzayı içi
 **Projektif uzay** (projective space) $\mathbf{P}(V)$, $V$'nin boyutu $1$ olan alt uzaylarının kümesidir. Noktaları bu alt uzaylardır. Doğruları boyutu $2$ olan alt uzaylardır ve bir nokta, bir doğrunun içinde yer alıyorsa o doğru üzerindedir. $V$'nin boyutu $n + 1$ ise $\mathbf{P}(V)$'nin boyutu $n$'dir ve $\mathbf{P}^n(F)$, $\mathbf{P}(F^{n+1})$ demektir.
 :::
 
-$\mathbf{P}^2(F)$'nin bir noktası, sıfırdan farklı bir $v = (x, y, z)$ vektörünün $\lambda v$ katlarının kümesidir. Bunu $[x : y : z]$ diye yazarız. Bunlar A1'deki homojen koordinatlardır (@def:homogeneous-coordinates), şimdi herhangi bir cisim üzerinde. Ortak bir çarpana kadar tanımlıdırlar: her $\lambda \ne 0$ için $[x : y : z] = [\lambda x : \lambda y : \lambda z]$ ve $[0 : 0 : 0]$ bir nokta değildir. Gerçek projektif düzlem $\mathbb{RP}^2$, yani @sec:rpp-perspective kısmındaki model olan $\mathbf{P}^2(\mathbb{R})$'dir.
+$\mathbf{P}^2(F)$'nin bir noktası, sıfırdan farklı bir $v = (x, y, z)$ vektörünün $\lambda v$ katlarının kümesidir. Bunu $[x : y : z]$ diye yazarız. Bunlar A1'deki homojen koordinatlardır (@def:homogeneous-coordinates), şimdi herhangi bir cisim üzerinde. Ortak bir çarpan farkıyla tanımlıdırlar: her $\lambda \ne 0$ için $[x : y : z] = [\lambda x : \lambda y : \lambda z]$ ve $[0 : 0 : 0]$ bir nokta değildir. Gerçek projektif düzlem $\mathbb{RP}^2$, yani @sec:rpp-perspective kısmındaki model olan $\mathbf{P}^2(\mathbb{R})$'dir.
 
 ## Doğrular, dualin noktaları olarak
 

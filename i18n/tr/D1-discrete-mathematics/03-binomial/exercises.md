@@ -52,7 +52,7 @@ Her toplamı terimleri tek tek toplamadan hesaplayın.
 :::
 
 ::: exercise exr:bin-even-subsets {level=2}
-1. $n \ge 1$ için $\binom{n}{0} + \binom{n}{2} + \binom{n}{4} + \dots = 2^{n-1}$ olduğunu, $[n]$ kümesinin eleman sayısı çift olan alt kümeleri ile $[n - 1]$ kümesinin bütün alt kümeleri arasında bire bir örten bir fonksiyonla gösterin.
+1. $n \ge 1$ için $\binom{n}{0} + \binom{n}{2} + \binom{n}{4} + \dots = 2^{n-1}$ olduğunu, $[n]$ kümesinin eleman sayısı çift olan alt kümeleri ile $[n - 1]$ kümesinin bütün alt kümeleri arasında birebir örten bir fonksiyonla gösterin.
 2. $n \ge 1$ olsun. @eq:bin-expansion eşitliğinde $x = i$ koyun; burada $i$, $i^2 = -1$ olan bir sayıdır. $n = 4$ ve $n = 8$ için $\binom{n}{0} - \binom{n}{2} + \binom{n}{4} - \dots$ değerini bulun.
 :::
 
@@ -120,12 +120,12 @@ $x \ge 1$ için $\Pi(x)$, $p \le x$ olan bütün asalların çarpımı olsun; $\
 :::
 
 ::: exercise exr:bin-lucas {level=4 source=lucas1878}
-Bu alıştırma Lucas'ın @thm:lucas teoremini ispatlar. $p$ bir asal olsun ve $n$ ile $k$ sayılarının $p$ tabanındaki rakamları $n_0, \dots, n_r$ ve $k_0, \dots, k_r$ olsun.
+Bu alıştırma Lucas'ın @thm:lucas teoremini ispatlar. $p$ bir asal olsun ve $n$ ile $k$ sayılarının $p$ tabanındaki basamakları $n_0, \dots, n_r$ ve $k_0, \dots, k_r$ olsun.
 
 1. @prop:bin-prime-row önermesini kullanarak şunu gösterin:
 $$ (1 + x)^n \equiv \prod_{i=0}^{r} \bigl(1 + x^{p^i}\bigr)^{n_i} \pmod{p} . $$
 2. Çarpımın her çarpanını @prop:bin-expansion ile açın. Açılmış çarpımın her teriminin, her $i$ için $0 \le c_i \le n_i$ olmak üzere $\prod_i \binom{n_i}{c_i} x^{c_i p^i}$ biçiminde olduğunu gösterin.
-3. $(c_0, \dots, c_r)$ için iki farklı seçimin $x$'in farklı kuvvetlerini verdiğini gösterin. (İpucu: her $c_i \le n_i \le p - 1$ olduğundan $\sum_i c_i p^i$, $p$ tabanında yazılmış bir sayıdır ve bir sayının $p$ tabanındaki rakamları tek biçimde belirlidir.)
+3. $(c_0, \dots, c_r)$ için iki farklı seçimin $x$'in farklı kuvvetlerini verdiğini gösterin. (İpucu: her $c_i \le n_i \le p - 1$ olduğundan $\sum_i c_i p^i$, $p$ tabanında yazılmış bir sayıdır ve bir sayının $p$ tabanındaki basamakları tek biçimde belirlidir.)
 4. İki taraftaki $x^k$ katsayılarını karşılaştırın ve teoremi ispatlayın. Bir $k_i > n_i$ olduğunda ne olur?
 5. Teoremi kullanarak her $n, k \ge 0$ için $\binom{pn}{pk} \equiv \binom{n}{k} \pmod{p}$ olduğunu gösterin.
 :::

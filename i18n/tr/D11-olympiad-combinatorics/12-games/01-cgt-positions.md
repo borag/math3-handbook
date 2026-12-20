@@ -18,7 +18,7 @@ Her konumda iki oyuncunun da seçenekleri aynıysa oyun bir **tarafsız oyun**du
 
 Bu anlamdaki bir oyun, @def:ivt-state-graph içindeki gibi bir [[state-graph|durum çizgesi]]dir. Her konumdan her seçeneğine bir ok gider. Hiçbir oyunun bir konumu iki kez ziyaret etmemesi koşulu, okların döngü oluşturmadığını söyler. Yani her oyun biter ve uzunluğu en çok konum sayısı kadardır.
 
-@fig:cgt-opening içindeki yığın bir tarafsız oyundur. Konumları $0, 1, \dots, n$ yığınlarıdır, $k$ konumunun seçenekleri 0 ya da daha büyük olmaları koşuluyla $k - 1$ ve $k - 2$'dir ve tek uç konum 0'dır. Satrançta ve XOX oyununda iki oyuncunun taşları farklıdır, bu yüzden bu oyunlar tarafsız değildir. Bunlar taraflı oyunlardır. Bu bölümdeki kuramın büyük kısmı normal oyun altındaki tarafsız oyunlar hakkındadır, ama Kısım 2 ve 3 bazı taraflı oyunları da ele alır.
+@fig:cgt-opening içindeki yığın bir tarafsız oyundur. Konumları $0, 1, \dots, n$ yığınlarıdır, $k$ konumunun seçenekleri 0 ya da daha büyük olmaları koşuluyla $k - 1$ ve $k - 2$'dir ve tek uç konum 0'dır. Satrançta ve XOX oyununda iki oyuncunun taşları farklıdır, bu yüzden bu oyunlar tarafsız değildir. Bunlar taraflı oyunlardır. Bu bölümdeki teorinin büyük kısmı normal oyun altındaki tarafsız oyunlar hakkındadır, ama Kısım 2 ve 3 bazı taraflı oyunları da ele alır.
 
 Tarafsız bir oyunda iki oyuncunun hamleleri aynı olduğu için, bir konumun sonucu yalnızca hamle sırası kendisinde olan oyuncunun mu yoksa diğer oyuncunun mu kazandığına bağlıdır.
 

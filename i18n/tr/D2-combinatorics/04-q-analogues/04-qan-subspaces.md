@@ -84,7 +84,7 @@ burada son eşitlik @thm:qan-partitions-in-box teoreminden gelir. İkinci ispat 
 
 ## Bilgisayarla bir kontrol
 
-@thm:qan-subspace-count içindeki sayım, kuram kullanılmadan kontrol edilebilir: $k$ vektörden oluşan bütün kümeleri listeleyin, her kümeyi satır indirgeyin ve rankı $k$ olan farklı indirgenmiş basamak biçimlerini toplayın. @eq:qan-rref-bijection gereğince her alt uzay bu toplulukta bir kez görünür.
+@thm:qan-subspace-count içindeki sayım, teori kullanılmadan kontrol edilebilir: $k$ vektörden oluşan bütün kümeleri listeleyin, her kümeyi satır indirgeyin ve rankı $k$ olan farklı indirgenmiş basamak biçimlerini toplayın. @eq:qan-rref-bijection gereğince her alt uzay bu toplulukta bir kez görünür.
 
 ::: algorithm alg:qan-rref-enumerate (Alt uzayları basamak biçimlerine göre saymak)
 1. girdi: bir $p$ asalı ve $0 \le k \le n$ tam sayıları

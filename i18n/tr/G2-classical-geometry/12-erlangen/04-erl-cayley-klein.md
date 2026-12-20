@@ -45,7 +45,7 @@ Böylece $d_K(\kappa(x), \kappa(y)) = \tfrac12 \cdot 2t = t$ olur.
 Taban noktasından formül $d_K(0, u) = \operatorname{artanh} |u|$ biçimini alır. Yani $(\tfrac12, 0)$ noktası merkeze $\operatorname{artanh} \tfrac12 = \tfrac12 \log 3 \approx 0.549$ uzaklıktadır.
 
 ::: theorem thm:erl-klein-isometric (Klein modeli hiperbolik düzlemdir)
-1. $\kappa$ dönüşümü $\mathbf{H}^2$'den $D$'nin üzerine bire bir örtendir. $\mathbf{H}^2$'nin her doğrusunu bir kirişin üzerine götürür ve her kiriş bir doğrunun görüntüsüdür.
+1. $\kappa$ dönüşümü $\mathbf{H}^2$'den $D$'nin üzerine birebir örtendir. $\mathbf{H}^2$'nin her doğrusunu bir kirişin üzerine götürür ve her kiriş bir doğrunun görüntüsüdür.
 2. $\mathbb{RP}^2$'nin bir $f$ projektif dönüşümü, ancak ve ancak $\mathrm{O}^+(2,1)$ içindeki bir $A$ için $f = f_A$ ise $C$'yi kendi üzerine götürür ve bu $A$ tektir.
 3. Dolayısıyla $\kappa$, $\mathbf{H}^2$'den $(D, d_K)$'nin üzerine bir izometridir ve $\mathbf{H}^2$'nin izometrilerini Klein modelinin hareketlerine taşır.
 :::
@@ -90,7 +90,7 @@ $$-\log (A, B; P, Q) = \log \frac{q - a}{p - a} + \log \frac{b - p}{b - q} = \lo
 Burada $A$ ve $B$ yarıçapı $R$ olan çemberin üzerinde olduğundan $p - a = |PA|$ ve $b - q = |QB|$, $R - c$ ile $R + c$ arasındadır. Böylece $R / (p - a) \to 1$ olur ve $s \to 0$ iken $\log(1 + s) / s \to 1$ olduğundan birinci terimin $R/2$ katı $\delta / 2$'ye yakınsar. İkinci terim için de aynısı geçerlidir ve toplam $\delta$'ya yakınsar.
 :::
 
-$u \mapsto u / R$ dönüşümü çapraz oranları korur, bu yüzden yarıçapı $R$ olan ve $d_R$ ile donatılmış disk, bütün uzaklıkları $R$ ile çarpılmış hiperbolik düzlemdir. @thm:pdh-area-defect gereğince $\mathbf{H}^2$'nin bir üçgeninin alanı onun eksikliğidir, dolayısıyla ölçeklenmiş düzlemde bir üçgenin açı toplamı $\pi - \text{alan} / R^2$'dir. $R$ büyüdükçe eksiklikler $0$'a yakınsar ve sabit bir bölgenin geometrisi Öklid geometrisine yakınsar. Aynı biçimde yarıçapı $R$ olan küre de düzleme yakınsar. Böylece Klein'ın şemasında Öklid düzlemi eliptik ve hiperbolik düzlemin arasında, ikisinin de limiti olarak durur.
+$u \mapsto u / R$ dönüşümü çapraz oranları korur, bu yüzden yarıçapı $R$ olan ve $d_R$ ile donatılmış disk, bütün uzaklıkları $R$ ile çarpılmış hiperbolik düzlemdir. @thm:pdh-area-defect gereğince $\mathbf{H}^2$'nin bir üçgeninin alanı onun eksikliğidir, dolayısıyla ölçeklenmiş düzlemde bir üçgenin açı toplamı $\pi - \text{area} / R^2$'dir. $R$ büyüdükçe eksiklikler $0$'a yakınsar ve sabit bir bölgenin geometrisi Öklid geometrisine yakınsar. Aynı biçimde yarıçapı $R$ olan küre de düzleme yakınsar. Böylece Klein'ın şemasında Öklid düzlemi eliptik ve hiperbolik düzlemin arasında, ikisinin de limiti olarak durur.
 
 ::: check chk:erl-cayley-klein
 1. Klein modelinde $d_K(0, (0.6, 0))$ değerini bulun.

@@ -34,13 +34,13 @@ $$ \binom{n + k - 1}{k} = \binom{n + k - 1}{n - 1} . $$
 :::
 
 ::: proof
-$(x_1, \dots, x_n)$, @eq:sel-solutions denkleminin bir çözümü olsun. Onu, $\{\star, \mid\}$ üzerinde $n + k - 1$ uzunluğundaki şu kelimeye gönderin: $x_1$ yıldız, bir çubuk, $x_2$ yıldız, bir çubuk ve böyle devam ederek $x_n$ yıldızla biten kelime. Bu kelimede $k$ yıldız ve $n - 1$ çubuk vardır. Tersine, $k$ yıldızlı ve $n - 1$ çubuklu her kelime tek bir çözümden gelir. Bu kelimede $x_1$ ilk çubuktan önceki yıldızların sayısıdır, $x_i$ ($i - 1$). ve $i$. çubuklar arasındaki yıldızların sayısıdır, $x_n$ ise son çubuktan sonraki yıldızların sayısıdır. Demek ki bu dönüşüm bire bir örtendir. $n + k - 1$ yer arasında $n - 1$ çubuklu bir kelime, çubukların bulunduğu yerlerin oluşturduğu $n - 1$ elemanlı alt kümeyle belirlenir. Bu yüzden @thm:count-combinations, $\binom{n + k - 1}{n - 1}$ kelime olduğunu verir. Sonucun iki biçimi, @ex:sel-complement-subsets içindeki $\binom{N}{j} = \binom{N}{N - j}$ tümleyen kuralıyla eşittir.
+$(x_1, \dots, x_n)$, @eq:sel-solutions denkleminin bir çözümü olsun. Onu, $\{\star, \mid\}$ üzerinde $n + k - 1$ uzunluğundaki şu kelimeye gönderin: $x_1$ yıldız, bir çubuk, $x_2$ yıldız, bir çubuk ve böyle devam ederek $x_n$ yıldızla biten kelime. Bu kelimede $k$ yıldız ve $n - 1$ çubuk vardır. Tersine, $k$ yıldızlı ve $n - 1$ çubuklu her kelime tek bir çözümden gelir. Bu kelimede $x_1$ ilk çubuktan önceki yıldızların sayısıdır, $x_i$ ($i - 1$). ve $i$. çubuklar arasındaki yıldızların sayısıdır, $x_n$ ise son çubuktan sonraki yıldızların sayısıdır. Demek ki bu dönüşüm birebir örtendir. $n + k - 1$ yer arasında $n - 1$ çubuklu bir kelime, çubukların bulunduğu yerlerin oluşturduğu $n - 1$ elemanlı alt kümeyle belirlenir. Bu yüzden @thm:count-combinations, $\binom{n + k - 1}{n - 1}$ kelime olduğunu verir. Sonucun iki biçimi, @ex:sel-complement-subsets içindeki $\binom{N}{j} = \binom{N}{N - j}$ tümleyen kuralıyla eşittir.
 :::
 
 ::: lean thm:stars-and-bars
 :::
 
-Donutlar için $n = 4$ ve $k = 6$ olduğundan $\binom{9}{3} = 84$ kutu vardır. İspat, Bölüm 1'deki anlamda bir eşleme yoluyla ispattır: zor küme (kutular) ile kolay küme (3 çubuklu kelimeler) arasında bire bir eşleme vardır.
+Donutlar için $n = 4$ ve $k = 6$ olduğundan $\binom{9}{3} = 84$ kutu vardır. İspat, Bölüm 1'deki anlamda bir eşleme yoluyla ispattır: zor küme (kutular) ile kolay küme (3 çubuklu kelimeler) arasında birebir eşleme vardır.
 
 ::: example ex:sel-dice (Üç zar)
 Aynı renkte üç zar atın ve sonucu yüzlerin bir çoklu kümesi olarak kaydedin. Böylece 1, 3, 3 ve 3, 1, 3 aynı sonuç olur. O zaman $\binom{6 + 3 - 1}{3} = \binom{8}{3} = 56$ sonuç vardır. Farklı renkte üç zarla $6^3 = 216$ sonuç vardır, çünkü bu durumda sıra önemlidir.
@@ -55,7 +55,7 @@ $1 \le n \le k$ olsun. @eq:sel-solutions denkleminin $x_i \ge 1$ tam sayıların
 :::
 
 ::: proof
-$y_i = x_i - 1$ alın. O zaman $x_i \ge 1$ olması ile $y_i \ge 0$ olması aynı şeydir ve denklem $y_1 + \cdots + y_n = k - n$ olur. $(x_i) \mapsto (y_i)$ dönüşümü iki çözüm kümesi arasında bire bir örten bir fonksiyondur ve tersi $y_i \mapsto y_i + 1$'dir. @thm:stars-and-bars gereğince $\binom{n + (k - n) - 1}{n - 1} = \binom{k - 1}{n - 1}$ çözüm vardır.
+$y_i = x_i - 1$ alın. O zaman $x_i \ge 1$ olması ile $y_i \ge 0$ olması aynı şeydir ve denklem $y_1 + \cdots + y_n = k - n$ olur. $(x_i) \mapsto (y_i)$ dönüşümü iki çözüm kümesi arasında birebir örten bir fonksiyondur ve tersi $y_i \mapsto y_i + 1$'dir. @thm:stars-and-bars gereğince $\binom{n + (k - n) - 1}{n - 1} = \binom{k - 1}{n - 1}$ çözüm vardır.
 :::
 
 Aynı yerine koyma, her türlü alt sınırı halleder. Bu sonucun ikinci bir ispatı da vardır: $k$ yıldızlık bir sırada $k - 1$ boşluk vardır ve bir pozitif çözüm, $n - 1$ çubuğu farklı boşluklara yerleştirir. Üst sınırlar daha zordur. @exr:sel-nonneg-solutions, bir üst sınırı bozan çözümleri tümleyen yoluyla çıkarır. Bölüm 5 ise birçok üst sınırı aynı anda ele alır.

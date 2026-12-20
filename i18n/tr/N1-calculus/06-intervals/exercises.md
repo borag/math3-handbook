@@ -82,7 +82,7 @@ Her fonksiyonun verilen kümede düzgün sürekli olup olmadığına karar verin
 :::
 
 ::: exercise exr:int-injective-path {level=3}
-Bu alıştırma @prop:int-injective-monotone için ikinci bir ispat verir. $f$, bir $I$ aralığında sürekli ve bire bir olsun ve $x < x'$ ile $y < y'$, $I$ içindeki noktalar olsun. $t \in [0, 1]$ için şunu tanımlayın:
+Bu alıştırma @prop:int-injective-monotone için ikinci bir ispat verir. $f$, bir $I$ aralığında sürekli ve birebir olsun ve $x < x'$ ile $y < y'$, $I$ içindeki noktalar olsun. $t \in [0, 1]$ için şunu tanımlayın:
 $$ g(t) = f\big((1 - t)x' + t y'\big) - f\big((1 - t)x + t y\big) . $$
 
 1. $g$'nin $[0, 1]$ üzerinde sürekli olduğunu ve hiçbir zaman 0 olmadığını ispatlayın.

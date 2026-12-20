@@ -73,7 +73,7 @@ reviewed_by: ""
 
 ::: solution exr:rec-domino-strip
 1. İlk sütunun üst hücresi ya dik bir dominoda ya da yatay bir dominoda yer alır. Domino dikse ilk sütunu doldurur ve geri kalan, $2 \times (n-1)$ şeridin bir döşemesidir. Yataysa ilk iki sütunun üstünü doldurur ve ilk sütunun alt hücresi bu durumda onun altındaki yatay bir dominoda yer almak zorundadır. Bu iki domino ilk iki sütunu doldurur ve geri kalan, $2 \times (n-2)$ şeridin bir döşemesidir. Böylece $d_0 = 1 = F_1$ ve $d_1 = 1 = F_2$ olmak üzere $d_n = d_{n-1} + d_{n-2}$ olur ve güçlü tümevarımla $d_n = F_{n+1}$ elde edilir.
-2. Döşemeyi soldan sağa okuyun. Her dik dominoyu bir kareyle, üst üste duran her yatay domino çiftini bir dominoyla değiştirin. Madde 1 gereğince bu, iki tür döşeme arasında bire bir eşlemedir, çünkü ikisi de ilk parçalarından başlayarak aynı biçimde kurulur.
+2. Döşemeyi soldan sağa okuyun. Her dik dominoyu bir kareyle, üst üste duran her yatay domino çiftini bir dominoyla değiştirin. Madde 1 gereğince bu, iki tür döşeme arasında birebir eşlemedir, çünkü ikisi de ilk parçalarından başlayarak aynı biçimde kurulur.
 :::
 
 ::: solution exr:rec-no-adjacent-ones

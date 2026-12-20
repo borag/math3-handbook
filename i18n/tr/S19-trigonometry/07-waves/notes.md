@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Uzun süre sinüs, bir çemberin içindeki bir uzunluktu ve tablolarda listelenirdi. 1630'larda Fransız matematikçi Gilles Personne de Roberval, sikloidin bir kemerinin altındaki alanı buldu. Sikloid, yuvarlanan bir tekerlek üzerindeki bir noktanın izlediği yoldur [@oconnor2008ro]. Roberval, sikloidin arkadaşı adını verdiği ikinci bir eğriden yararlandı. Bugünün gözüyle bu arkadaş eğri, ötelenmiş ve uzatılmış bir sinüs eğrisidir [@dennis2010]. Çalışması ancak 1693'te, ölümünden sonra basıldı [@oconnor2008ro].
+Uzun süre sinüs, bir çemberin içindeki bir uzunluktu ve tablolarda listelenirdi. 1630'larda Fransız matematikçi Gilles Personne de Roberval, sikloidin bir kemerinin altındaki alanı buldu. Sikloit, yuvarlanan bir tekerlek üzerindeki bir noktanın izlediği yoldur [@oconnor2008ro]. Roberval, sikloidin arkadaşı adını verdiği ikinci bir eğriden yararlandı. Bugünün gözüyle bu arkadaş eğri, ötelenmiş ve uzatılmış bir sinüs eğrisidir [@dennis2010]. Çalışması ancak 1693'te, ölümünden sonra basıldı [@oconnor2008ro].
 
-1807'de Joseph Fourier, ısının yayılması üzerine yazdığı bir tezi Paris Enstitüsü'ne gönderdi. Periyodik bir fonksiyonun, $T$, $\frac{T}{2}$, $\frac{T}{3}$ ve benzeri periyotları olan sinüzoitlerin toplamı olduğunu ileri sürdü. 1808'de Lagrange ve Laplace bu iddiaya itiraz etti [@oconnor1997fo]. Fourier kuramını 1822'de bastırdı [@fourier1822]. Bugün onun toplamları fizikte ve mühendislikte başlıca araçlardan biridir.
+1807'de Joseph Fourier, ısının yayılması üzerine yazdığı bir tezi Paris Enstitüsü'ne gönderdi. Periyodik bir fonksiyonun, $T$, $\frac{T}{2}$, $\frac{T}{3}$ ve benzeri periyotları olan sinüzoitlerin toplamı olduğunu ileri sürdü. 1808'de Lagrange ve Laplace bu iddiaya itiraz etti [@oconnor1997fo]. Fourier teorisini 1822'de bastırdı [@fourier1822]. Bugün onun toplamları fizikte ve mühendislikte başlıca araçlardan biridir.
 
 ## Buradan nereye
 

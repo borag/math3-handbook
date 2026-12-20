@@ -33,7 +33,7 @@ Demek ki sabit $s$ ve $t$ için $\operatorname{ex}(n, K_{s,t}) = O(n^{2 - 1/s})$
 
 ## 4-döngüsü olmayan bir geometri
 
-İyi bir alt sınır için, iki köşenin hiçbir zaman iki ortak komşusu olmayan ama çoğu ikilinin bir ortak komşusu olan bir çizge gerekir. Sonlu geometri böyle bir çizge verir. Bir $p$ asalı için $p$ modülündeki tam sayılar bir $\mathbb{F}_p$ cismi oluşturur (@def:field). Kontrol edilecek tek nokta terslerdir: $a \not\equiv 0$ ise $x \mapsto ax$ dönüşümü $p$ sınıf üzerinde bire birdir, çünkü $p \mid a(x - y)$ ise $p \mid x - y$ olur. Bu yüzden bir $x$ için $ax \equiv 1$ olur.
+İyi bir alt sınır için, iki köşenin hiçbir zaman iki ortak komşusu olmayan ama çoğu ikilinin bir ortak komşusu olan bir çizge gerekir. Sonlu geometri böyle bir çizge verir. Bir $p$ asalı için $p$ modülündeki tam sayılar bir $\mathbb{F}_p$ cismi oluşturur (@def:field). Kontrol edilecek tek nokta terslerdir: $a \not\equiv 0$ ise $x \mapsto ax$ dönüşümü $p$ sınıf üzerinde birebirdir, çünkü $p \mid a(x - y)$ ise $p \mid x - y$ olur. Bu yüzden bir $x$ için $ax \equiv 1$ olur.
 
 $\mathbb{F}_p$ üzerindeki [projektif düzlem]{.idx}in noktaları, $\mathbb{F}_p^3$ içinde 0'dan geçen doğrulardır. Her nokta, sıfırdan farklı tek bir $x$ vektörünün sıfırdan farklı katlarından oluşan kümedir. Sıfırdan farklı $p^3 - 1$ vektör vardır ve her nokta bunlardan $p - 1$ tanesini içerir, yani $p^2 + p + 1$ nokta vardır. $(1, y, z)$, $(0, 1, z)$ ve $(0, 0, 1)$ vektörleri her noktayı bir kez adlandırır. $x \cdot y = x_1 y_1 + x_2 y_2 + x_3 y_3 = 0$ koşulu, $x$ ya da $y$ sıfırdan farklı bir skalerle çarpılınca değişmez, bu yüzden noktalar arasında bir bağıntıdır.
 
@@ -78,7 +78,7 @@ $n \to \infty$ iken $\operatorname{ex}(n, C_4) = \left(\frac{1}{2} + o(1)\right)
 :::
 
 ::: proof
-Üst sınır, $s = t = 2$ için @thm:tur-kst teoremidir. Alt sınır için, $p^2 + p + 1 \le n$ olacak şekilde en büyük asal $p$ olsun. $\operatorname{ER}_p$ çizgesine $n - p^2 - p - 1$ yalıtılmış köşe eklenerek elde edilen çizge $C_4$ içermez ve $\frac{1}{2} p (p+1)^2 > \frac{1}{2} p^3$ ayrıtı vardır. Sayılar kuramından bir olguyu ispatsız kullanıyoruz: her $\varepsilon > 0$ ve bütün büyük $x$ için $(1 - \varepsilon) x$ ile $x$ arasında bir asal vardır. Böylece $p \ge (1 - o(1)) \sqrt{n}$ olur ve çizgenin en az $(\frac{1}{2} - o(1))\, n^{3/2}$ ayrıtı vardır.
+Üst sınır, $s = t = 2$ için @thm:tur-kst teoremidir. Alt sınır için, $p^2 + p + 1 \le n$ olacak şekilde en büyük asal $p$ olsun. $\operatorname{ER}_p$ çizgesine $n - p^2 - p - 1$ yalıtılmış köşe eklenerek elde edilen çizge $C_4$ içermez ve $\frac{1}{2} p (p+1)^2 > \frac{1}{2} p^3$ ayrıtı vardır. Sayı teorisinden bir olguyu ispatsız kullanıyoruz: her $\varepsilon > 0$ ve bütün büyük $x$ için $(1 - \varepsilon) x$ ile $x$ arasında bir asal vardır. Böylece $p \ge (1 - o(1)) \sqrt{n}$ olur ve çizgenin en az $(\frac{1}{2} - o(1))\, n^{3/2}$ ayrıtı vardır.
 :::
 
 Brown, $\mathbb{F}_p^3$ içindeki kürelerden, $K_{3,3}$ içermeyen ve yaklaşık $\frac{1}{2} n^{5/3}$ ayrıtlı çizgeler kurdu [@brown1966]. Demek ki @thm:tur-kst teoremindeki üs, $s = 2$ ve $s = 3$ için doğrudur. $K_{4,4}$ ve $C_8$ döngüsü için ekstremal sayının mertebesi bilinmiyor.

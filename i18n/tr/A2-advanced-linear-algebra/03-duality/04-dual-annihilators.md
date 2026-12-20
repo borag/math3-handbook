@@ -39,7 +39,7 @@ $$ \dim W + \dim W^0 = \dim V . $$ {#eq:dual-annihilator-dimension}
 :::
 
 ::: proof
-$(V/W)^{*}$ içindeki bir $\psi$ için $\psi \circ q$ fonksiyoneli $W$ üzerinde sıfırdır, çünkü $q$ öyledir. Yani $\psi \mapsto \psi \circ q$ dönüşümü $W^0$'a gider ve doğrusaldır. Bire birdir: $\psi \circ q = 0$ ise $\psi$, her $q(v)$ yan kümesinde sıfırdır, dolayısıyla $\psi = 0$. Örtendir: $W$ üzerinde sıfır olan bir $\varphi$ fonksiyoneli, @thm:quo-universal gereğince $\varphi = \bar{\varphi} \circ q$ biçiminde çarpanlara ayrılır. Sonlu boyutta @thm:dual-basis ve @thm:quo-dimension, $\dim W^0 = \dim (V/W)^{*} = \dim V/W = \dim V - \dim W$ sonucunu verir.
+$(V/W)^{*}$ içindeki bir $\psi$ için $\psi \circ q$ fonksiyoneli $W$ üzerinde sıfırdır, çünkü $q$ öyledir. Yani $\psi \mapsto \psi \circ q$ dönüşümü $W^0$'a gider ve doğrusaldır. Birebirdir: $\psi \circ q = 0$ ise $\psi$, her $q(v)$ yan kümesinde sıfırdır, dolayısıyla $\psi = 0$. Örtendir: $W$ üzerinde sıfır olan bir $\varphi$ fonksiyoneli, @thm:quo-universal gereğince $\varphi = \bar{\varphi} \circ q$ biçiminde çarpanlara ayrılır. Sonlu boyutta @thm:dual-basis ve @thm:quo-dimension, $\dim W^0 = \dim (V/W)^{*} = \dim V/W = \dim V - \dim W$ sonucunu verir.
 :::
 
 ::: lean thm:dual-annihilator-dimension
@@ -54,7 +54,7 @@ $$ Z(S) = \{ v \in V : \varphi(v) = 0 \text{ şu değerlerin her biri için: } \
 $V$'nin bir alt uzayıdır. Bir satırlar kümesi için $Z(S)$, bu satırlarla kurulan homojen sistemin çözüm kümesidir. Sonlu boyutta bu iki işlem birbirini geri alır.
 
 ::: proposition prop:dual-annihilator-match (V'nin ve dualinin alt uzayları eşleşir)
-$V$'nin boyutu $n$ olsun. O zaman $W \mapsto W^0$, $V$'nin alt uzaylarının $V^{*}$'nin alt uzaylarıyla bire bir eşleşmesidir. Tersi $U \mapsto Z(U)$'dur. İçermeyi tersine çevirir, $k$ boyutunu $n - k$ boyutuna götürür ve
+$V$'nin boyutu $n$ olsun. O zaman $W \mapsto W^0$, $V$'nin alt uzaylarının $V^{*}$'nin alt uzaylarıyla birebir eşleşmesidir. Tersi $U \mapsto Z(U)$'dur. İçermeyi tersine çevirir, $k$ boyutunu $n - k$ boyutuna götürür ve
 $$ (W_1 + W_2)^0 = W_1^0 \cap W_2^0 , \qquad (W_1 \cap W_2)^0 = W_1^0 + W_2^0 . $$
 :::
 

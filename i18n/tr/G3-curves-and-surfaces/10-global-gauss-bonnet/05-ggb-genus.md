@@ -57,7 +57,7 @@ Her kompakt yüzey kulplu bir küre midir? Evet, ve bu önermeye **kompakt yüze
 $\mathbb{R}^3$ içindeki her kompakt ve bağlantılı yüzeyin $g \ge 0$ olan bir cinsi vardır. $\mathbb{R}^3$ içindeki iki kompakt ve bağlantılı yüzey ancak ve ancak aynı cinse, ya da buna denk olarak aynı Euler karakteristiğine sahipse difeomorftur.
 :::
 
-$\mathbb{R}^3$ içindeki kompakt bir yüzey yönlendirilebilirdir [@samelson1969], bu yüzden bu bölümün varsaydığı yönlendirme onlar için bir kısıtlama değildir. Bu teorem ve @prop:ggb-genus-chi birlikte, $\chi(S)$ değerinin yalnızca $2, 0, -2, -4, \dots$ değerlerini aldığını ve bu tek sayının $S$'nin biçimini difeomorfizmaya kadar belirlediğini söyler.
+$\mathbb{R}^3$ içindeki kompakt bir yüzey yönlendirilebilirdir [@samelson1969], bu yüzden bu bölümün varsaydığı yönlendirme onlar için bir kısıtlama değildir. Bu teorem ve @prop:ggb-genus-chi birlikte, $\chi(S)$ değerinin yalnızca $2, 0, -2, -4, \dots$ değerlerini aldığını ve bu tek sayının $S$'nin biçimini difeomorfizma farkıyla belirlediğini söyler.
 
 ::: proposition prop:ggb-positive-sphere (Pozitif eğrilik küre verir)
 Her yerde $K > 0$ olan kompakt ve bağlantılı bir yüzey küreye difeomorftur.
@@ -67,20 +67,20 @@ Her yerde $K > 0$ olan kompakt ve bağlantılı bir yüzey küreye difeomorftur.
 Toplam eğrilik pozitiftir, dolayısıyla @thm:ggb-gauss-bonnet gereğince $\chi(S) > 0$'dır. @thm:ggb-classification gereğince $S$'nin bir $g$ cinsi vardır ve @prop:ggb-genus-chi gereğince $2 - 2g > 0$'dır. Yani $g = 0$ ve @def:ggb-genus gereğince $S$ yüzeyi $P_0 = S^2$'ye difeomorftur.
 :::
 
-## Pozitif eğrilikli bir yüzeyde kapalı geodezikler
+## Pozitif eğrilikli bir yüzeyde kapalı jeodezikler
 
-Dönel simitte $u = u_1$ ve $u = u_2$ meridyenleri, birbirine değmeyen kapalı geodeziklerdir. Birim kürede iki büyük çember her zaman kesişir. Aşağıdaki önerme, $K > 0$ için kürenin tipik olduğunu söyler.
+Dönel simitte $u = u_1$ ve $u = u_2$ meridyenleri, birbirine değmeyen kapalı jeodeziklerdir. Birim kürede iki büyük çember her zaman kesişir. Aşağıdaki önerme, $K > 0$ için kürenin tipik olduğunu söyler.
 
-::: proposition prop:ggb-closed-geodesics-meet (K > 0 iken kapalı geodezikler kesişir)
-$S$, $K > 0$ olan kompakt ve bağlantılı bir yüzey olsun. O zaman $S$'nin herhangi iki basit kapalı geodeziği kesişir.
+::: proposition prop:ggb-closed-geodesics-meet (K > 0 iken kapalı jeodezikler kesişir)
+$S$, $K > 0$ olan kompakt ve bağlantılı bir yüzey olsun. O zaman $S$'nin herhangi iki basit kapalı jeodeziği kesişir.
 :::
 
 ::: proof
-Önce $\boldsymbol{\gamma}$ bir basit kapalı geodezik olsun. @prop:ggb-positive-sphere gereğince $S$'den $S^2$'ye giden bir $\psi$ difeomorfizması vardır. $S^2$'nin $\psi(\boldsymbol{\gamma})$ üzerinde olmayan bir $\mathbf{q}$ noktasını seçin. $\mathbf{q}$ noktasından yapılan stereografik izdüşüm $S^2 \setminus \{\mathbf{q}\}$ kümesini düzlemin üzerine götürür (@prop:rsf-stereographic) ve $\psi(\boldsymbol{\gamma})$'yi bir basit kapalı eğriye götürür. [[jordan-curve-theorem|Jordan eğri teoremi]] (@thm:jordan-curve) gereğince bu eğri çıkarılmış düzlemin iç ve dış olmak üzere iki bağlantılı parçası vardır ve eğri ikisinin de sınırıdır. Yani $\boldsymbol{\gamma}$ çıkarılmış $S$'nin iki bağlantılı parçası vardır ve bunlardan birinde $\psi^{-1}(\mathbf{q})$ noktası bulunur. Bu parçaların kapanışları olan $R_1$ ve $R_2$, tek sınır eğrisi $\boldsymbol{\gamma}$ olan regüler bölgelerdir. $\boldsymbol{\gamma}$ üzerinde $\kappa_g = 0$'dır ve dış açı yoktur, bu yüzden @thm:ggb-gauss-bonnet-region, $\iint_{R_i} K\,dA = 2\pi\chi(R_i)$ eşitliğini verir. İki integral de pozitiftir, dolayısıyla $\chi(R_1) \ge 1$ ve $\chi(R_2) \ge 1$'dir. Toplamları $\frac{1}{2\pi}\iint_S K\,dA = \chi(S) = 2$'dir. Böylece
+Önce $\boldsymbol{\gamma}$ bir basit kapalı jeodezik olsun. @prop:ggb-positive-sphere gereğince $S$'den $S^2$'ye giden bir $\psi$ difeomorfizması vardır. $S^2$'nin $\psi(\boldsymbol{\gamma})$ üzerinde olmayan bir $\mathbf{q}$ noktasını seçin. $\mathbf{q}$ noktasından yapılan stereografik izdüşüm $S^2 \setminus \{\mathbf{q}\}$ kümesini düzlemin üzerine götürür (@prop:rsf-stereographic) ve $\psi(\boldsymbol{\gamma})$'yi bir basit kapalı eğriye götürür. [[jordan-curve-theorem|Jordan eğri teoremi]] (@thm:jordan-curve) gereğince bu eğri çıkarılmış düzlemin iç ve dış olmak üzere iki bağlantılı parçası vardır ve eğri ikisinin de sınırıdır. Yani $\boldsymbol{\gamma}$ çıkarılmış $S$'nin iki bağlantılı parçası vardır ve bunlardan birinde $\psi^{-1}(\mathbf{q})$ noktası bulunur. Bu parçaların kapanışları olan $R_1$ ve $R_2$, tek sınır eğrisi $\boldsymbol{\gamma}$ olan regüler bölgelerdir. $\boldsymbol{\gamma}$ üzerinde $\kappa_g = 0$'dır ve dış açı yoktur, bu yüzden @thm:ggb-gauss-bonnet-region, $\iint_{R_i} K\,dA = 2\pi\chi(R_i)$ eşitliğini verir. İki integral de pozitiftir, dolayısıyla $\chi(R_1) \ge 1$ ve $\chi(R_2) \ge 1$'dir. Toplamları $\frac{1}{2\pi}\iint_S K\,dA = \chi(S) = 2$'dir. Böylece
 $$ \iint_{R_1} K\,dA = \iint_{R_2} K\,dA = 2\pi . $$ {#eq:ggb-half-curvature}
-Her basit kapalı geodezik $S$'yi, toplam eğriliği $2\pi$ olan iki bölgeye ayırır.
+Her basit kapalı jeodezik $S$'yi, toplam eğriliği $2\pi$ olan iki bölgeye ayırır.
 
-Şimdi $\boldsymbol{\gamma}$ ve $\boldsymbol{\delta}$ kesişmeyen basit kapalı geodezikler olsun. $Q_1$ ve $Q_2$, $\boldsymbol{\delta}$'nın iki bölgesi olsun. Bağlantılı $\boldsymbol{\gamma}$ kümesi, $\boldsymbol{\delta}$ çıkarılmış $S$'nin iki parçasından birinde yer alır. Bunları, $\boldsymbol{\gamma}$ kümesi $Q_1$ ile kesişmeyecek biçimde numaralandırın. O zaman $Q_1$, $\boldsymbol{\gamma}$ ile kesişmeyen bağlantılı bir kümedir, dolayısıyla $R_1$'in ya da $R_2$'nin içinde yer alır, diyelim $R_1$'in. $Q_1$ kümesi kompakttır ve $\boldsymbol{\gamma}$ ile kesişmez, bu yüzden $\boldsymbol{\gamma}$'nın bir komşuluğu $Q_1$ ile kesişmez. $\boldsymbol{\gamma}$, $R_1$'in içinin sınırı olduğundan bu komşuluk $R_1$'in içinden noktalar içerir. Yani $R_1 \setminus Q_1$ kümesi boş olmayan bir $W$ açık kümesi içerir. $K > 0$ olduğundan
+Şimdi $\boldsymbol{\gamma}$ ve $\boldsymbol{\delta}$ kesişmeyen basit kapalı jeodezikler olsun. $Q_1$ ve $Q_2$, $\boldsymbol{\delta}$'nın iki bölgesi olsun. Bağlantılı $\boldsymbol{\gamma}$ kümesi, $\boldsymbol{\delta}$ çıkarılmış $S$'nin iki parçasından birinde yer alır. Bunları, $\boldsymbol{\gamma}$ kümesi $Q_1$ ile kesişmeyecek biçimde numaralandırın. O zaman $Q_1$, $\boldsymbol{\gamma}$ ile kesişmeyen bağlantılı bir kümedir, dolayısıyla $R_1$'in ya da $R_2$'nin içinde yer alır, diyelim $R_1$'in. $Q_1$ kümesi kompakttır ve $\boldsymbol{\gamma}$ ile kesişmez, bu yüzden $\boldsymbol{\gamma}$'nın bir komşuluğu $Q_1$ ile kesişmez. $\boldsymbol{\gamma}$, $R_1$'in içinin sınırı olduğundan bu komşuluk $R_1$'in içinden noktalar içerir. Yani $R_1 \setminus Q_1$ kümesi boş olmayan bir $W$ açık kümesi içerir. $K > 0$ olduğundan
 $$ \iint_{R_1} K\,dA \ge \iint_{Q_1} K\,dA + \iint_{W} K\,dA > \iint_{Q_1} K\,dA . $$
 @eq:ggb-half-curvature gereğince bu eşitsizliğin iki tarafı da $2\pi$'dir, bu imkânsızdır. Demek ki $\boldsymbol{\gamma}$ ve $\boldsymbol{\delta}$ kesişir.
 :::

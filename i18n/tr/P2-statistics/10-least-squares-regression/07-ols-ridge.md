@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Doğrusal bağlantılı sütunlar
 
-Tasarım matrisinin sütunları doğrusal bağımlıya yakın olduğunda matriste **çoklu doğrusal bağlantı** (multicollinearity) vardır. @def:ols-linear-model içindeki rank koşulu yine sağlanır ama $X^{\mathsf T}X$ tekile yakındır. Bu matrisin tersi, $\sigma^2$ çarpanı dışında $\hat{\boldsymbol{\beta}}$'nın kovaryans matrisidir ve büyük elemanlara sahiptir. A1'in diliyle $X$'in en küçük tekil değeri küçüktür ve en büyük tekil değerin en küçüğe oranı, yani @def:condition-number ile verilen koşul sayısı, büyüktür.
+Tasarım matrisinin sütunları doğrusal bağımlıya yakın olduğunda matriste **çoklu doğrusal bağlantı** (multicollinearity) vardır. @def:ols-linear-model içindeki rank koşulu yine sağlanır ama $X^{\mathsf T}X$ tekile yakındır. Bu matrisin tersi, $\sigma^2$ çarpanı farkıyla $\hat{\boldsymbol{\beta}}$'nın kovaryans matrisidir ve büyük elemanlara sahiptir. A1'in diliyle $X$'in en küçük tekil değeri küçüktür ve en büyük tekil değerin en küçüğe oranı, yani @def:condition-number ile verilen koşul sayısı, büyüktür.
 
 @fig:ols-collinear etkiyi gösteriyor. Her iki panelde model $Y = 1 + x_1 + x_2 + \varepsilon$, $n = 20$ ve $\sigma = 1$'dir. Her nokta, simüle edilen bir veri kümesinin $(\hat\beta_1, \hat\beta_2)$ ikilisidir. İki sütunun korelasyonu $0.97$ olduğunda bulut, $\hat\beta_1 + \hat\beta_2 = 2$ doğrusu boyunca uzanan uzun ve ince bir elips olur. İki katsayının toplamı iyi belirlenir ama her biri tek başına belirlenemez. $\hat\beta_1$'in varyansı, korelasyonu $0.32$ olan sütunlara göre yaklaşık on bir kat büyüktür.
 
@@ -58,7 +58,7 @@ $$ \hat{\boldsymbol{\beta}} = \sum_{j=1}^p \frac{\mathbf{u}_j^{\mathsf T}\mathbf
 Burada $X^{\mathsf T}X = VD^2V^{\mathsf T}$ ve $X^{\mathsf T}X + \lambda I = V(D^2 + \lambda I)V^{\mathsf T}$ olur, dolayısıyla $(X^{\mathsf T}X + \lambda I)^{-1}X^{\mathsf T}\mathbf{Y} = V(D^2 + \lambda I)^{-1}DU^{\mathsf T}\mathbf{Y}$ bulunur. Bunu sütun sütun okuyun. $\hat{\boldsymbol{\beta}}$ için $\lambda = 0$ koyun.
 :::
 
-Demek ki ridge regresyonu, $\hat{\boldsymbol{\beta}}$'nın $\mathbf{v}_j$ doğrultusundaki bileşenini $\frac{d_j^2}{d_j^2 + \lambda}$ çarpanıyla çarpar. Bu çarpan büyük bir $d_j$ için 1'e, küçük bir $d_j$ için 0'a yakındır. Küçük tekil değerler, verinin az şey söylediği ve $\hat{\boldsymbol{\beta}}$'nın büyük varyansa sahip olduğu doğrultulardır. Bu yüzden ridge regresyonu en çok gürültülü doğrultuları küçültür.
+Demek ki ridge regresyonu, $\hat{\boldsymbol{\beta}}$'nın $\mathbf{v}_j$ yönündeki bileşenini $\frac{d_j^2}{d_j^2 + \lambda}$ çarpanıyla çarpar. Bu çarpan büyük bir $d_j$ için 1'e, küçük bir $d_j$ için 0'a yakındır. Küçük tekil değerler, verinin az şey söylediği ve $\hat{\boldsymbol{\beta}}$'nın büyük varyansa sahip olduğu yönlerdir. Bu yüzden ridge regresyonu en çok gürültülü yönleri küçültür.
 
 ## Yanlılığa karşı varyans
 
@@ -87,5 +87,5 @@ En küçük kareler, santimetrede ve metrede aynı uyum değerlerini verir. Ridg
 ::: check chk:ols-ridge
 1. Bir regresörün $R_j^2 = 0.9$'dur. Varyans şişirme faktörü kaçtır?
 2. $\lambda \to \infty$ olduğunda $\hat{\boldsymbol{\beta}}_\lambda$ nedir? $\lambda \to 0$ olduğunda nedir?
-3. Tekil koordinatlarda bir doğrultuda $d_j = 0.1$ ve $\lambda = 1$'dir. Ridge regresyonu $\hat{\boldsymbol{\beta}}$'nın o bileşenini hangi çarpanla çarpar?
+3. Tekil koordinatlarda bir yönde $d_j = 0.1$ ve $\lambda = 1$'dir. Ridge regresyonu $\hat{\boldsymbol{\beta}}$'nın o bileşenini hangi çarpanla çarpar?
 :::

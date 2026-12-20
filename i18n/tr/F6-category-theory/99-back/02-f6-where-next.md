@@ -18,7 +18,7 @@ Bölüm 12, bir topolojik uzay üzerindeki demetleri, onların saplarını ve bi
 
 ## F10 Topos Teorisi
 
-Küçük bir kategori üzerindeki ön demetler ve bir uzay üzerindeki demetler kartezyen kapalıdır; Bölüm 10 bunu ön demetler için göstermişti. F10, bir site üzerindeki demetlerin kategorilerini, yani toposları inceler. Toposlar, değişen kümelerden oluşan bir evren gibi davranır. Her toposun bir iç mantığı vardır ve geometrideki demet teorisi ile küme kuramındaki zorlamanın aynı inşa olduğu ortaya çıkar. Kilometre taşı, geometrik bir teorinin sınıflandıran toposudur. Bu kitabın yanında F2 Mantık da gerekir.
+Küçük bir kategori üzerindeki ön demetler ve bir uzay üzerindeki demetler kartezyen kapalıdır; Bölüm 10 bunu ön demetler için göstermişti. F10, bir site üzerindeki demetlerin kategorilerini, yani toposları inceler. Toposlar, değişen kümelerden oluşan bir evren gibi davranır. Her toposun bir iç mantığı vardır ve geometrideki demet teorisi ile küme teorisindeki zorlamanın aynı inşa olduğu ortaya çıkar. Kilometre taşı, geometrik bir teorinin sınıflandıran toposudur. Bu kitabın yanında F2 Mantık da gerekir.
 
 ## F14 Monoidal Kategoriler
 

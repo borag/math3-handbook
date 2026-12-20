@@ -11,10 +11,10 @@ Karenin her simetrisi dört köşeyi dört yer arasında hareket ettirir, yani 1
 ## Bir kümenin simetrik grubu
 
 ::: definition def:grp-symmetric-group (Simetrik grup)
-$X$ bir küme olsun. $X \to X$ biçimindeki bütün [[bijective|bire bir örten fonksiyonlar]]ın kümesine, bileşke işlemiyle birlikte, $X$ üzerindeki **simetrik grup** (symmetric group) denir ve bu grup $S_X$ ile gösterilir. Elemanları $X$'in [permütasyon]{.idx}larıdır. $X = \{1, 2, \dots, n\}$ için $S_n$ yazarız.
+$X$ bir küme olsun. $X \to X$ biçimindeki bütün [[bijective|birebir örten fonksiyonlar]]ın kümesine, bileşke işlemiyle birlikte, $X$ üzerindeki **simetrik grup** (symmetric group) denir ve bu grup $S_X$ ile gösterilir. Elemanları $X$'in [permütasyon]{.idx}larıdır. $X = \{1, 2, \dots, n\}$ için $S_n$ yazarız.
 :::
 
-Bu bir gruptur. İki bire bir örten fonksiyonun bileşkesi bire bir örtendir (@cor:fun-comp-bijective) ve bileşke birleşmelidir (@prop:fun-comp-assoc). $X$'in [[identity-function|birim fonksiyon]]u grubun birim elemanıdır. Her bire bir örten fonksiyonun bir [[inverse-function|ters fonksiyon]]u vardır ve bu da bire bir örtendir (@thm:bijective-iff-inverse). Simetrilerde olduğu gibi, $\sigma\tau$ çarpımı $\sigma \circ \tau$ demektir: önce $\tau$, sonra $\sigma$.
+Bu bir gruptur. İki birebir örten fonksiyonun bileşkesi birebir örtendir (@cor:fun-comp-bijective) ve bileşke birleşmelidir (@prop:fun-comp-assoc). $X$'in [[identity-function|birim fonksiyon]]u grubun birim elemanıdır. Her birebir örten fonksiyonun bir [[inverse-function|ters fonksiyon]]u vardır ve bu da birebir örtendir (@thm:bijective-iff-inverse). Simetrilerde olduğu gibi, $\sigma\tau$ çarpımı $\sigma \circ \tau$ demektir: önce $\tau$, sonra $\sigma$.
 
 ::: proposition prop:grp-symmetric-order ($S_n$'nin mertebesi)
 $S_n$ grubunun $n!$ elemanı vardır.
@@ -38,7 +38,7 @@ O zaman $\sigma\tau$, $1$'i $\sigma(\tau(1)) = \sigma(2) = 4$'e gönderir ve ayn
 
 ## Devirlere ilk bakış
 
-Bir sayıdan başlayın ve $\sigma$'nın oklarını izleyin: $1 \mapsto 3 \mapsto 5 \mapsto 1$. $X$ sonlu ve $\sigma$ bire bir olduğu için yürüyüş başladığı yere döner. $2$ ve $4$ sayıları ikinci bir halka oluşturur: $2 \mapsto 4 \mapsto 2$. Şöyle yazarız:
+Bir sayıdan başlayın ve $\sigma$'nın oklarını izleyin: $1 \mapsto 3 \mapsto 5 \mapsto 1$. $X$ sonlu ve $\sigma$ birebir olduğu için yürüyüş başladığı yere döner. $2$ ve $4$ sayıları ikinci bir halka oluşturur: $2 \mapsto 4 \mapsto 2$. Şöyle yazarız:
 $$ \sigma = (1\ 3\ 5)(2\ 4) . $$
 Birbirinden farklı $a_i$ sayılarıyla $(a_1\ a_2\ \dots\ a_k)$ simgesi, $a_1$'i $a_2$'ye, $a_2$'yi $a_3$'e gönderen ve böyle sürdürerek $a_k$'yi yeniden $a_1$'e gönderen, diğer bütün sayıları sabit bırakan [devir]{.idx}dir. Uzunluğu $k$'dir. Uzunluğu 2 olan devir bir [transpozisyon]{.idx}dur. @fig:grp-permutation-arrows içindeki sağ panel $\sigma$'nın iki devrini çizer.
 
@@ -46,7 +46,7 @@ Birbirinden farklı $a_i$ sayılarıyla $(a_1\ a_2\ \dots\ a_k)$ simgesi, $a_1$'
 Alt satırı $3\ 4\ 5\ 2\ 1$ olan $\sigma$ permütasyonu. Solda: her sayıdan görüntüsüne giden bir ok. Sağda: aynı oklar halkalar hâlinde sıralanmış, yani $(1\ 3\ 5)$ ve $(2\ 4)$ devirleri.
 :::
 
-Aynı yürüyüş sonlu bir kümenin her permütasyonu için işe yarar. En küçük sayıdan başlayın, yürüyüş geri dönene kadar okları izleyin ve devri yazın. Sonra henüz kullanılmamış en küçük sayıdan yeniden başlayın. Bu yolla bulunan devirler [ayrık]{.idx}tır: hiçbir sayı ikisinde birden bulunmaz. Sabit noktalar uzunluğu 1 olan devirlerdir ve onları yazmayız. Böylece sonlu bir kümenin her permütasyonu ayrık devirlerin çarpımıdır. Bölüm 6, bu çarpımın devirlerin sırası dışında tek olduğunu ve ayrık devirlerin birbiriyle değiştiğini ispatlar.
+Aynı yürüyüş sonlu bir kümenin her permütasyonu için işe yarar. En küçük sayıdan başlayın, yürüyüş geri dönene kadar okları izleyin ve devri yazın. Sonra henüz kullanılmamış en küçük sayıdan yeniden başlayın. Bu yolla bulunan devirler [ayrık]{.idx}tır: hiçbir sayı ikisinde birden bulunmaz. Sabit noktalar uzunluğu 1 olan devirlerdir ve onları yazmayız. Böylece sonlu bir kümenin her permütasyonu ayrık devirlerin çarpımıdır. Bölüm 6, bu çarpımın devirlerin sırası farkıyla tek olduğunu ve ayrık devirlerin birbiriyle değiştiğini ispatlar.
 
 Bir devir, kendi sayılarından herhangi biriyle başlayarak yazılabilir: $(1\ 3\ 5) = (3\ 5\ 1) = (5\ 1\ 3)$. Ayrık olmayan devirler de sağdan sola çarpılabilir. Örneğin $S_3$ içinde
 $$ (1\ 2)(2\ 3) = (1\ 2\ 3), \qquad (2\ 3)(1\ 2) = (1\ 3\ 2) . $$

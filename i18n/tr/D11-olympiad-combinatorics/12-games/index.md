@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - sonlu bir oyunun konumlarını P-konumu ve N-konumu olarak etiketlemek ve bir N-konumundan kazandıran bir hamle bulmak;
 - bir oyunu simetriyle ya da hamlelerin eşleştirilmesiyle kazanmak ve yanıt hamlesinin her zaman geçerli olduğunu kontrol etmek;
 - strateji çalma ile ilk oyuncunun Chomp ve Hex'i kazandığını ya da XOX gibi bir oyunu kaybetmediğini ispatlamak;
-- Nim'i Nim toplamı ile çözmek ve yığınların ikili rakamlarından kazandıran bir hamle bulmak;
+- Nim'i Nim toplamı ile çözmek ve yığınların ikili basamaklarından kazandıran bir hamle bulmak;
 - Grundy değerlerini mex kuralıyla hesaplamak ve oyunların toplamını Sprague-Grundy teoremiyle çözmek;
 - bir çıkarma oyununun periyodunu bulmak ve Kayles oyununun değerlerini ve Wythoff oyununun P-konumlarını kullanmak.
 

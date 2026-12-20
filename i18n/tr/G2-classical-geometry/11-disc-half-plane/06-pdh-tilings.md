@@ -82,7 +82,7 @@ $s_2 s_1(z) = z + 1$ ve $s_3 s_1(z) = -1/z$ çarpımlarının matrisleri tam say
 Açıları $\pi/2$, $\pi/3$ ve $0$ olan $\Delta$ üçgeni (vurgulu) ve onun kenarlara göre yansımalar altındaki görüntüleriyle $\mathbb{U}$'nun döşenmesi. Her karonun alanı $\pi/6$'dır.
 :::
 
-Karmaşık analiz, disk modeliyle başka bir yönden buluşur. $\mathbb{D}$'nin holomorf bire bir örten dönüşümleri @thm:conf-disc-automorphisms teoremindeki dönüşümlerdir ve bunlar, @thm:pdh-disc-isometries teoremindeki izometrilerden yönü koruyanlardır. @def:conf-hyperbolic-distance tanımındaki uzaklık bizim uzaklığımızdır, çünkü $d(z, w) = d(0, \varphi_w(z)) = 2 \operatorname{artanh} |\varphi_w(z)|$ olur. O zaman Schwarz-Pick lemması (@thm:conf-schwarz-pick), $\mathbb{D}$'yi kendi içine götüren holomorf bir dönüşümün hiperbolik uzaklığı artırmadığını söyler.
+Karmaşık analiz, disk modeliyle başka bir yönden buluşur. $\mathbb{D}$'nin holomorf birebir örten dönüşümleri @thm:conf-disc-automorphisms teoremindeki dönüşümlerdir ve bunlar, @thm:pdh-disc-isometries teoremindeki izometrilerden yönü koruyanlardır. @def:conf-hyperbolic-distance tanımındaki uzaklık bizim uzaklığımızdır, çünkü $d(z, w) = d(0, \varphi_w(z)) = 2 \operatorname{artanh} |\varphi_w(z)|$ olur. O zaman Schwarz-Pick lemması (@thm:conf-schwarz-pick), $\mathbb{D}$'yi kendi içine götüren holomorf bir dönüşümün hiperbolik uzaklığı artırmadığını söyler.
 
 ::: check chk:pdh-tilings
 1. $\mathbb{U}$ içinde merkezi $0$ olan ve $i$'den geçen horosikli bulun.

@@ -21,7 +21,7 @@ $\kappa$ ve $\lambda$ kardinalleri için kuvvet, $\kappa^\lambda = |{}^{\lambda}
 ::: lean def:crd-power
 :::
 
-Toplamda olduğu gibi, kardinal kümelere bağlı değildir: $A \approx \kappa$ ve $B \approx \lambda$ ise $|{}^{B}A| = \kappa^\lambda$ olur. $g \colon A \to \kappa$ bire bir örten fonksiyonu ve $h \colon \lambda \to B$ bire bir örten fonksiyonu, $f \mapsto g \circ f \circ h$ bire bir örten fonksiyonunu verir.
+Toplamda olduğu gibi, kardinal kümelere bağlı değildir: $A \approx \kappa$ ve $B \approx \lambda$ ise $|{}^{B}A| = \kappa^\lambda$ olur. $g \colon A \to \kappa$ birebir örten fonksiyonu ve $h \colon \lambda \to B$ birebir örten fonksiyonu, $f \mapsto g \circ f \circ h$ birebir örten fonksiyonunu verir.
 
 Sonlu $m$ ve $n$ için $n$'den $m$'ye giden bir fonksiyon, her biri $m$ değerden biri olan $n$ değerlik bir listedir. Bu yüzden F1'deki gibi $m^n$ tane fonksiyon vardır. @fig:crd-exponent-tree içindeki resim, $3$'ten $2$'ye giden $2^3 = 8$ fonksiyonu gösterir. $\lambda = 0$ durumu $\kappa^0 = 1$ verir, çünkü boş fonksiyon $\emptyset$'den çıkan tek fonksiyondur. $\lambda \ge 1$ ise $0^\lambda = 0$ olur.
 
@@ -31,7 +31,7 @@ $3$'ten $2$'ye giden fonksiyonlar, bir ikili ağacın yaprakları olarak. Ağaç
 
 ## Kuvvet kümeleri
 
-$A$'nın bir $S$ alt kümesi, $S$ üzerinde $1$, dışında $0$ olan karakteristik fonksiyonuyla belirlenir. $S$'yi karakteristik fonksiyonuna götüren dönüşüm, $\mathcal{P}(A)$'dan ${}^{A}2$'ye bire bir örten bir fonksiyondur. Böylece
+$A$'nın bir $S$ alt kümesi, $S$ üzerinde $1$, dışında $0$ olan karakteristik fonksiyonuyla belirlenir. $S$'yi karakteristik fonksiyonuna götüren dönüşüm, $\mathcal{P}(A)$'dan ${}^{A}2$'ye birebir örten bir fonksiyondur. Böylece
 
 $$
 |\mathcal{P}(A)| = 2^{|A|}.
@@ -55,10 +55,10 @@ Bütün $\kappa$, $\lambda$ ve $\mu$ kardinalleri için:
 :::
 
 ::: proof
-1. $B$ ve $C$ ayrık olsun. $B \cup C$ üzerindeki bir fonksiyon, biri $B$ üzerinde, biri $C$ üzerinde olan bir fonksiyon ikilisidir. $f \mapsto (f \restriction B, f \restriction C)$ dönüşümü, ${}^{B \cup C}A$'dan ${}^{B}A \times {}^{C}A$'ya bire bir örten bir fonksiyondur.
-2. $C$'den ${}^{B}A$'ya giden bir $F$ fonksiyonu, $B \times C$ üzerinde $(b, c) \mapsto F(c)(b)$ fonksiyonunu verir. $B \times C$ üzerindeki her fonksiyon tek bir $F$'den gelir, bu yüzden bu dönüşüm ${}^{C}({}^{B}A)$'dan ${}^{B \times C}A$'ya bire bir örten bir fonksiyondur.
+1. $B$ ve $C$ ayrık olsun. $B \cup C$ üzerindeki bir fonksiyon, biri $B$ üzerinde, biri $C$ üzerinde olan bir fonksiyon ikilisidir. $f \mapsto (f \restriction B, f \restriction C)$ dönüşümü, ${}^{B \cup C}A$'dan ${}^{B}A \times {}^{C}A$'ya birebir örten bir fonksiyondur.
+2. $C$'den ${}^{B}A$'ya giden bir $F$ fonksiyonu, $B \times C$ üzerinde $(b, c) \mapsto F(c)(b)$ fonksiyonunu verir. $B \times C$ üzerindeki her fonksiyon tek bir $F$'den gelir, bu yüzden bu dönüşüm ${}^{C}({}^{B}A)$'dan ${}^{B \times C}A$'ya birebir örten bir fonksiyondur.
 3. $A \times A'$ içine giden bir fonksiyon, iki koordinatı yoluyla, biri $A$ içine, biri $A'$ içine giden bir fonksiyon ikilisidir.
-4. $\kappa = 0$ ise $\lambda \ge 1$ olur ve $\kappa^\lambda = 0$ olur. Aksi hâlde $a_0 \in \kappa$ seçin. $f \in {}^{\lambda}\kappa$ fonksiyonunu, $\lambda$ üzerinde $f$, $\lambda$ dışında $a_0$ olan $\lambda'$ üzerindeki fonksiyona gönderin. Bu, ${}^{\lambda'}\kappa'$ içine bire bir bir fonksiyondur.
+4. $\kappa = 0$ ise $\lambda \ge 1$ olur ve $\kappa^\lambda = 0$ olur. Aksi hâlde $a_0 \in \kappa$ seçin. $f \in {}^{\lambda}\kappa$ fonksiyonunu, $\lambda$ üzerinde $f$, $\lambda$ dışında $a_0$ olan $\lambda'$ üzerindeki fonksiyona gönderin. Bu, ${}^{\lambda'}\kappa'$ içine birebir bir fonksiyondur.
 :::
 
 ::: lean prop:crd-power-laws

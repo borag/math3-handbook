@@ -51,7 +51,7 @@ func Bracket(x string, c *CL) *CL {
 }
 ```
 
-Çeviriyi yazmak kısadır, çalıştırmak uzundur. $\mathsf{K}$, $6$ harfli $\mathsf{S}\, (\mathsf{K}\, \mathsf{K})\, (\mathsf{S}\, \mathsf{K}\, \mathsf{K})$ terimi olur. $c_2$ için $24$, $\mathsf{S}$ için $39$, $\mathsf{succ}$ için $45$ harf gerekir (@fig:lcalc-ski). $x$, $c$ içinde yoksa $[x]\, (c\, x) = c$ diyen dördüncü bir kural çıktıyı kısaltır. Ancak o zaman sonuç, $M$'ye yalnızca $\lambda x.\, c x = c$ η-kuralına kadar eşit olur.
+Çeviriyi yazmak kısadır, çalıştırmak uzundur. $\mathsf{K}$, $6$ harfli $\mathsf{S}\, (\mathsf{K}\, \mathsf{K})\, (\mathsf{S}\, \mathsf{K}\, \mathsf{K})$ terimi olur. $c_2$ için $24$, $\mathsf{S}$ için $39$, $\mathsf{succ}$ için $45$ harf gerekir (@fig:lcalc-ski). $x$, $c$ içinde yoksa $[x]\, (c\, x) = c$ diyen dördüncü bir kural çıktıyı kısaltır. Ancak o zaman sonuç, $M$'ye yalnızca $\lambda x.\, c x = c$ η-kuralı farkıyla eşit olur.
 
 ::: figure fig:lcalc-ski {fig=f5-lcalc-ski width=1.0}
 Solda: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, x$ terimi $x$'e $2$ zayıf adımda ulaşır. Sağda: $c_2 = \lambda f x.\, f (f x)$ teriminin $\mathsf{S}$ ve $\mathsf{K}$'ya çevirisinin ağacı, $24$ yapraklıdır. $f$ ve $x$'e uygulandığında en soldaki en dıştaki $21$ zayıf adımda $f (f x)$ terimine ulaşır.

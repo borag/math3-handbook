@@ -45,9 +45,9 @@ izomorfizması vardır ve bu, $h \mapsto (p_i \circ h)_i$ fonksiyonuyla verilir.
 :::
 
 ::: proof
-$(L, p)$, $D \colon J \to \mathcal{C}$'nin bir limiti olsun. @prop:lim-set gereğince $i \mapsto \operatorname{Hom}(X, D(i))$ diyagramının bir limiti, uyumlu ailelerin $K$ kümesidir: yani her $u \colon i \to j$ için $h_i \colon X \to D(i)$ ve $D(u) \circ h_i = h_j$ olan $(h_i)$ aileleri. Böyle bir aile, $D$ üzerinde tepe nesnesi $X$ olan bir konidir. @def:lim-limit gereğince bu aile tek bir $h \colon X \to L$ için $(p_i \circ h)_i$ biçimindedir. Yani $h \mapsto (p_i \circ h)_i$ fonksiyonu, $\operatorname{Hom}(X, L)$'den $K$'ya bire bir örten bir fonksiyondur.
+$(L, p)$, $D \colon J \to \mathcal{C}$'nin bir limiti olsun. @prop:lim-set gereğince $i \mapsto \operatorname{Hom}(X, D(i))$ diyagramının bir limiti, uyumlu ailelerin $K$ kümesidir: yani her $u \colon i \to j$ için $h_i \colon X \to D(i)$ ve $D(u) \circ h_i = h_j$ olan $(h_i)$ aileleri. Böyle bir aile, $D$ üzerinde tepe nesnesi $X$ olan bir konidir. @def:lim-limit gereğince bu aile tek bir $h \colon X \to L$ için $(p_i \circ h)_i$ biçimindedir. Yani $h \mapsto (p_i \circ h)_i$ fonksiyonu, $\operatorname{Hom}(X, L)$'den $K$'ya birebir örten bir fonksiyondur.
 
-Bu bire bir örten fonksiyon bir koni izomorfizmasıdır: $\operatorname{Hom}(X, p)$ konisinin görüntüsünün bacakları $h \mapsto p_i \circ h$ fonksiyonlarıdır ve bunlar, bu fonksiyondan sonra $K$'nın izdüşümleridir. Dolayısıyla bu kısmın ilk olgusu gereğince bu bacaklarla $\operatorname{Hom}(X, L)$ bir limittir.
+Bu birebir örten fonksiyon bir koni izomorfizmasıdır: $\operatorname{Hom}(X, p)$ konisinin görüntüsünün bacakları $h \mapsto p_i \circ h$ fonksiyonlarıdır ve bunlar, bu fonksiyondan sonra $K$'nın izdüşümleridir. Dolayısıyla bu kısmın ilk olgusu gereğince bu bacaklarla $\operatorname{Hom}(X, L)$ bir limittir.
 :::
 
 Teorem, bir limite giden bir morfizmanın, parçalara giden morfizmaların uyumlu bir ailesi olduğunu söyler. Üç durum tanıdıktır.
@@ -84,7 +84,7 @@ Bölüm 6 bu örüntüyü açıklar. Sol eşleniği olan bir funktör limitleri 
 
 $U \colon \mathsf{Top} \to \mathsf{Set}$ unutkan funktörü yeni bir biçimde davranır. @thm:lim-top gereğince, bir uzay diyagramının limitinin ve kolimitinin altta yatan kümeleri, altta yatan kümelerin limiti ve kolimitidir. Dolayısıyla $U$ limitleri ve kolimitleri korur. Ama $U$ onları yansıtmaz.
 
-1. $\mathbb{R}_d$, ayrık topolojili $\mathbb{R}$ kümesi olsun. $\mathbb{R}_d \to \mathbb{R}$ birim fonksiyonu, tek nesnesi $\mathbb{R}$ ve onun birim morfizması olan diyagram üzerinde bir konidir. $\mathsf{Set}$ içindeki görüntüsü bire bir örten bir fonksiyondur, dolayısıyla orada bir limittir. $\mathsf{Top}$ içinde bir limit değildir, çünkü $1_{\mathbb{R}}$ konisi onun üzerinden sürekli bir dönüşümle çarpanlanmaz.
+1. $\mathbb{R}_d$, ayrık topolojili $\mathbb{R}$ kümesi olsun. $\mathbb{R}_d \to \mathbb{R}$ birim fonksiyonu, tek nesnesi $\mathbb{R}$ ve onun birim morfizması olan diyagram üzerinde bir konidir. $\mathsf{Set}$ içindeki görüntüsü birebir örten bir fonksiyondur, dolayısıyla orada bir limittir. $\mathsf{Top}$ içinde bir limit değildir, çünkü $1_{\mathbb{R}}$ konisi onun üzerinden sürekli bir dönüşümle çarpanlanmaz.
 2. Ayrık topolojili $\mathbb{R}^2$ kümesi ve iki izdüşüm, $\mathbb{R}, \mathbb{R}$ çifti üzerinde bir konidir. Görüntüsü $\mathsf{Set}$ içinde bir çarpımdır. $\mathsf{Top}$ içinde bir çarpım değildir, çünkü çarpım topolojisi ayrık değildir.
 3. Düal olarak, aşikâr topolojiye giden $\mathbb{R} \to \mathbb{R}_i$ birim fonksiyonu, tek nesnesi $\mathbb{R}$ olan diyagram üzerinde bir kokonidir. $\mathsf{Set}$ içinde bir kolimittir, $\mathsf{Top}$ içinde değildir.
 

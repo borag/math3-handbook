@@ -34,7 +34,7 @@ $\mathbf{f} \colon W \to \mathbb{R}^n$ yerel Lipschitz olsun ve akışı $\varph
 1. Her $\boldsymbol{\xi} \in W$ için $\varphi_0(\boldsymbol{\xi}) = \boldsymbol{\xi}$ olur.
 2. $\boldsymbol{\xi} \in W$ ve $s \in J(\boldsymbol{\xi})$ olsun. O zaman $J(\varphi_s(\boldsymbol{\xi})) = J(\boldsymbol{\xi}) - s$ olur ve şu eşitlik geçerlidir:
 $$ \varphi_t(\varphi_s(\boldsymbol{\xi})) = \varphi_{t + s}(\boldsymbol{\xi}) \qquad \text{şu değerlerin her biri için: } t \in J(\boldsymbol{\xi}) - s . $$ {#eq:exu-group}
-3. Her $\boldsymbol{\xi} \in W$ için $J(\boldsymbol{\xi}) = \mathbb{R}$ ise her $\varphi_t$, $W$'den $W$'ye bire bir ve örten bir dönüşümdür ve tersi $\varphi_{-t}$'dir.
+3. Her $\boldsymbol{\xi} \in W$ için $J(\boldsymbol{\xi}) = \mathbb{R}$ ise her $\varphi_t$, $W$'den $W$'ye birebir ve örten bir dönüşümdür ve tersi $\varphi_{-t}$'dir.
 :::
 
 ::: proof

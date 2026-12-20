@@ -36,7 +36,7 @@ Uygulamada kullanılan çözümler başka birleşimlerdir. Şunları alın:
 $$ c_1 = \frac{3^{-2/3}}{\Gamma(\frac23)} = 0.355028\ldots , \qquad c_2 = \frac{3^{-1/3}}{\Gamma(\frac13)} = 0.258819\ldots , $$
 burada $\Gamma$, N1'deki [[gamma-function|gama fonksiyonudur]]. Airy fonksiyonları şunlardır:
 $$ \mathrm{Ai} = c_1 y_1 - c_2 y_2 , \qquad \mathrm{Bi} = \sqrt{3} \, ( c_1 y_1 + c_2 y_2 ) . $$ {#eq:frob-ai-bi}
-Wronskiyenleri, $\Gamma(\frac13) \Gamma(\frac23) = 2\pi/\sqrt{3}$ yansıma formülü gereğince $W(\mathrm{Ai}, \mathrm{Bi}) = 2\sqrt{3} \, c_1 c_2 = 1/\pi$'dir. Çarpanlar, $+\infty$ yanındaki davranışa göre seçilmiştir: $\mathrm{Ai}$, orada bir çarpana kadar sönümlenen çözümdür. $\mathrm{Bi}$ ise $t < 0$ yanında $\mathrm{Ai}$ ile aynı büyüklükte olan büyüyen bir çözümdür.
+Wronskiyenleri, $\Gamma(\frac13) \Gamma(\frac23) = 2\pi/\sqrt{3}$ yansıma formülü gereğince $W(\mathrm{Ai}, \mathrm{Bi}) = 2\sqrt{3} \, c_1 c_2 = 1/\pi$'dir. Çarpanlar, $+\infty$ yanındaki davranışa göre seçilmiştir: $\mathrm{Ai}$, orada bir çarpan farkıyla sönümlenen çözümdür. $\mathrm{Bi}$ ise $t < 0$ yanında $\mathrm{Ai}$ ile aynı büyüklükte olan büyüyen bir çözümdür.
 
 İki rejim denklemden okunabilir. $t > 0$ için katsayı pozitiftir ve bir çözüm pozitif olduğu yerde dışbükeydir. Bir $t_0 > 0$ noktasında pozitif ve artan olan bir çözüm öyle kalır ve büyür. $t < 0$ için denklem $y'' + |t| y = 0$ olur. Bu, frekansı $\sqrt{|t|}$ olup sola doğru artan bir osilatördür. Sıfırlar birbirine yaklaşır ve genlik azalır.
 

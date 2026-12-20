@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:pf-cases
 1. $n = 2k$ ise $n^2 + n + 1 = 2(2k^2 + k) + 1$. $n = 2k + 1$ ise $n^2 + n + 1 = 4k^2 + 6k + 3 = 2(2k^2 + 3k + 1) + 1$. Her iki durumda da sayı tektir.
 2. İki durum vardır. $x \ge 0$ ise $|x| = x \ge x$. $x < 0$ ise $|x| = -x > 0 > x$. Her gerçek sayı iki durumdan birindedir.
-3. Hayır. $4444447 = 4 \cdot 1111111 + 3$ sayısı $4j + 3$ biçimindedir ve 7 rakamıyla biter. İki olgunun her biri onun bir kare olmadığını gösterir.
+3. Hayır. $4444447 = 4 \cdot 1111111 + 3$ sayısı $4j + 3$ biçimindedir ve 7 basamağıyla biter. İki olgunun her biri onun bir kare olmadığını gösterir.
 :::
 
 ::: answer chk:pf-counterexamples
@@ -121,7 +121,7 @@ $a$ ve $b$ pozitif tam sayılar olsun. O zaman $2^a = 2 \cdot 2^{a-1}$ çifttir.
 :::
 
 ::: solution exr:pf-fourth-powers
-@ex:pf-last-digit örneğindeki gibi, $m^2$'nin son rakamı yalnızca $m$'nin son rakamına bağlıdır. Bu örneğe göre $n^2$'nin son rakamı 0, 1, 4, 5, 6 veya 9'dur. Şimdi $n^4 = (n^2)^2$, bu yüzden son rakamı $0^2$, $1^2$, $4^2$, $5^2$, $6^2$ veya $9^2$'nin son rakamıdır. Bunlar 0, 1, 16, 25, 36 ve 81'dir; son rakamlar 0, 1, 6, 5, 6 ve 1'dir. Yani $n^4$ sayısı 0, 1, 5 veya 6 ile biter.
+@ex:pf-last-digit örneğindeki gibi, $m^2$'nin son basamağı yalnızca $m$'nin son basamağına bağlıdır. Bu örneğe göre $n^2$'nin son basamağı 0, 1, 4, 5, 6 veya 9'dur. Şimdi $n^4 = (n^2)^2$, bu yüzden son basamağı $0^2$, $1^2$, $4^2$, $5^2$, $6^2$ veya $9^2$'nin son basamağıdır. Bunlar 0, 1, 16, 25, 36 ve 81'dir; son basamaklar 0, 1, 6, 5, 6 ve 1'dir. Yani $n^4$ sayısı 0, 1, 5 veya 6 ile biter.
 :::
 
 ::: solution exr:pf-find-the-error

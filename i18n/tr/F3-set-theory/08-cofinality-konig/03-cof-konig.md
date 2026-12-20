@@ -18,7 +18,7 @@ $|K_i| = \kappa_i$ ve $|L_i| = \lambda_i$ olan $K_i$ ve $L_i$ kümelerini alın.
 
 Önce, örten olan hiçbir $F : S \to P$ fonksiyonu yoktur. $F : S \to P$ bir fonksiyon olsun. Her $i$ için $D_i = \{F(i, k)(i) : k \in K_i\} \subseteq L_i$ kümesi $K_i$'nin bir görüntüsüdür. Dolayısıyla $|D_i| \le \kappa_i < \lambda_i$ olur ve $L_i \setminus D_i$ boş değildir. Seçimle, her $i$ için $d(i) \in L_i \setminus D_i$ seçin. O zaman $d \in P$ olur. Her $(i, k) \in S$ için $d(i) \ne F(i, k)(i)$ olduğundan $d \ne F(i, k)$ olur. Demek ki $d$, $F$'nin görüntü kümesinde değildir.
 
-İkinci olarak, $g : P \to S$ bir bire bir fonksiyon olsun. Her $L_i$ boş olmadığından, seçimle $P$ boş değildir. O zaman $g$'nin bir sol tersi vardır (@def:left-inverse): $S$'den $P$'ye örten bir fonksiyon. İspatın birinci kısmı gereğince bu yanlıştır. Yani $|P| \le |S|$ yanlıştır. Seçimle, herhangi iki kardinal karşılaştırılabilir (@thm:cho-equivalence), dolayısıyla $|S| < |P|$ olur.
+İkinci olarak, $g : P \to S$ bir birebir fonksiyon olsun. Her $L_i$ boş olmadığından, seçimle $P$ boş değildir. O zaman $g$'nin bir sol tersi vardır (@def:left-inverse): $S$'den $P$'ye örten bir fonksiyon. İspatın birinci kısmı gereğince bu yanlıştır. Yani $|P| \le |S|$ yanlıştır. Seçimle, herhangi iki kardinal karşılaştırılabilir (@thm:cho-equivalence), dolayısıyla $|S| < |P|$ olur.
 :::
 
 ::: lean thm:cof-konig

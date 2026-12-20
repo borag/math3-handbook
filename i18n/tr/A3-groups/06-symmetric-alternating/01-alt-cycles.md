@@ -28,7 +28,7 @@ Alt satırı $5\ 7\ 2\ 1\ 9\ 8\ 3\ 6\ 4$ olan dokuz noktalı $\sigma$ permütasy
 $\langle \sigma \rangle$ devirli grubu $X$ üzerinde etki eder ve yörüngeleri resimdeki halkalardır. Bir $a$ noktasının yörüngesi $\{a, \sigma(a), \sigma^2(a), \dots\}$ olup $a$'dan başlayan yürüyüşün uğradığı noktaların kümesidir. @prop:act-orbits-partition uyarınca yörüngeler $X$'in bir bölüntüsünü oluşturur. Yürüyüşün, daha önce çizdiği bir halkaya hiç çarpmamasının nedeni budur.
 
 ::: theorem thm:alt-cycle-decomposition (Devir ayrışımı)
-$X$ sonlu bir küme olsun. $X$'in her $\sigma \neq e$ permütasyonu ayrık devirlerin çarpımıdır. Bu devirler, $\langle \sigma \rangle$'nın en az iki noktalı bir yörüngesinde $\sigma$ ile uyuşan ve diğer bütün noktaları sabit bırakan permütasyonlardır. Dolayısıyla çarpım, çarpanların sırası dışında tektir.
+$X$ sonlu bir küme olsun. $X$'in her $\sigma \neq e$ permütasyonu ayrık devirlerin çarpımıdır. Bu devirler, $\langle \sigma \rangle$'nın en az iki noktalı bir yörüngesinde $\sigma$ ile uyuşan ve diğer bütün noktaları sabit bırakan permütasyonlardır. Dolayısıyla çarpım, çarpanların sırası farkıyla tektir.
 :::
 
 ::: proof

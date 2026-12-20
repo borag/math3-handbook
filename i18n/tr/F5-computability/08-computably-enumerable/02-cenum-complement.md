@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Hesaplanabilir sayılabilir bir $A$ kümesi için yazılmış bir program, $A$'nın elemanlarında sonlu zamanda “evet” der, diğerlerinde ise sessiz kalır. İkinci bir program $\overline{A} = \mathbb{N} \setminus A$ tümleyeninin elemanlarında “evet” diyorsa, bu iki program birlikte $A$'ya karar verir. Post bu gözlemi h.s. kümeler teorisinin başlangıcı yaptı [@post1944].
 
-Tümleyeni h.s. olan bir kümeye **ko-hesaplanabilir sayılabilir küme** (co-c.e. set) ya da ko-h.s. küme denir.
+Tümleyeni h.s. olan bir kümeye **kohesaplanabilir sayılabilir küme** (co-c.e. set) ya da ko-h.s. küme denir.
 
 ::: theorem thm:cenum-complement (Tümleyen teoremi)
 Bir $A \subseteq \mathbb{N}$ kümesi, ancak ve ancak $A$ ve $\overline{A}$ h.s. ise karar verilebilirdir. Yani karar verilebilir kümeler, hem h.s. hem de ko-h.s. olan kümelerdir.

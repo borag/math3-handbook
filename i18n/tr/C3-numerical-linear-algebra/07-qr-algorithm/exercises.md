@@ -43,7 +43,7 @@ $H$ indirgenmemiş ve $\lambda$ bir özdeğer olsun. $\lambda$ kaydırmasıyla y
 :::
 
 ::: exercise exr:qra-cyclic {level=2}
-$H$, mertebesi $n \ge 3$ olan devirli öteleme matrisi olsun: alt köşegeninde ve $(1, n)$ konumunda birler vardır. @eq:qra-double-shift kaydırmalarıyla yapılan Francis adımının $H$'yi işaretler dışında aynen verdiğini gösterin.
+$H$, mertebesi $n \ge 3$ olan devirli öteleme matrisi olsun: alt köşegeninde ve $(1, n)$ konumunda birler vardır. @eq:qra-double-shift kaydırmalarıyla yapılan Francis adımının $H$'yi işaretler farkıyla aynen verdiğini gösterin.
 :::
 
 ::: exercise exr:qra-implicit-q-proof {level=3}

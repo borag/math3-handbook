@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Yunan yazarlar, Miletli Thales'in yaklaşık MÖ 600 yılında Mısır'daki bir piramidin yüksekliğini gölgesinden bulduğunu anlatır. Bir hikâyeye göre Thales, bir değneğin gölgesinin değneğin boyuna eşit olduğu anı bekledi. O anda piramidin gölgesi de piramidin yüksekliği kadardı [@heath1921v1]. Başka bir hikâyeye göre Thales iki gölgeyi herhangi bir anda karşılaştırdı, tıpkı @ex:simf-shadow içinde olduğu gibi.
 
-Öklid, benzer şekillerin kuramını *Elemanlar*'ın VI. Kitabına yerleştirdi. 2. önerme, paralel kesiti ve onun karşıtını verir. Öklid bunu, @thm:simf-parallel-cut gibi, üçgenlerin alanlarıyla ispatlar [@joyce1996vi2]. 4. önerme, açıları eşit olan üçgenlerin kenarlarının orantılı olduğunu söyler. Bu, AA benzerlik kuralıdır [@joyce1996vi4]. Öklid büyütmeleri kullanmadı. Benzer şekilleri, eşit açıları ve orantılı kenarları ile tanımladı.
+Öklid, benzer şekillerin teorisini *Elemanlar*'ın VI. Kitabına yerleştirdi. 2. önerme, paralel kesiti ve onun karşıtını verir. Öklid bunu, @thm:simf-parallel-cut gibi, üçgenlerin alanlarıyla ispatlar [@joyce1996vi2]. 4. önerme, açıları eşit olan üçgenlerin kenarlarının orantılı olduğunu söyler. Bu, AA benzerlik kuralıdır [@joyce1996vi4]. Öklid büyütmeleri kullanmadı. Benzer şekilleri, eşit açıları ve orantılı kenarları ile tanımladı.
 
 Arşimet, bir çemberin içindeki ve çevresindeki düzgün çokgenlerle çalıştı. 96 kenarlı çokgenlere kadar çıktı ve $\pi$ sayısının $3\tfrac{10}{71}$ ile $3\tfrac{1}{7}$ arasında olduğunu buldu [@heath1897]. Çalışması, @thm:simf-same-pi içindeki bilgiye dayanır: bütün çemberler için tek bir sayı geçerlidir.
 

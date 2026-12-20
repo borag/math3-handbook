@@ -56,7 +56,7 @@ Bayan Smith $n = 3$ el sıkmıştır. Uyan bir parti: çiftler $6$ ile $0$, $5$ 
 
 ::: solution exr:atk-complement-digits
 1. $10^4$ kod vardır ve bunların $9^4 = 6561$ tanesinde 7 yoktur. Böylece $10000 - 6561 = 3439$ kod 7 içerir.
-2. Dört farklı rakamlı kodların sayısı $10 \cdot 9 \cdot 8 \cdot 7 = 5040$'tır, bu yüzden $10000 - 5040 = 4960$ kodda iki eşit rakam vardır.
+2. Dört farklı basamaklı kodların sayısı $10 \cdot 9 \cdot 8 \cdot 7 = 5040$'tır, bu yüzden $10000 - 5040 = 4960$ kodda iki eşit basamak vardır.
 3. 3 içermeyen kodlar: $9^4$; 7 içermeyen kodlar: $9^4$; ikisini de içermeyenler: $8^4$. 3'ü ya da 7'yi içermeyen kodların sayısı $2 \cdot 6561 - 4096 = 9026$'dır, çünkü ikisini de içermeyenler iki kez sayılmıştır. Böylece $10000 - 9026 = 974$ kod ikisini de içerir.
 :::
 
@@ -65,9 +65,9 @@ Bayan Smith $n = 3$ el sıkmıştır. Uyan bir parti: çiftler $6$ ile $0$, $5$ 
 :::
 
 ::: solution exr:atk-josephus-binary
-1. $n = 2^m + l$ ve $0 \le l < 2^m$ ise $n$'nin ikili rakamları, bir 1 ve ardından başına sıfır eklenmiş $l$'nin $m$ rakamıdır. 1'i sona taşımak, $l$'nin rakamlarının ardından bir 1 verir ve bu $2l + 1 = J(n)$'dir.
+1. $n = 2^m + l$ ve $0 \le l < 2^m$ ise $n$'nin ikili basamakları, bir 1 ve ardından başına sıfır eklenmiş $l$'nin $m$ basamağıdır. 1'i sona taşımak, $l$'nin basamaklarının ardından bir 1 verir ve bu $2l + 1 = J(n)$'dir.
 2. $J(n) = 2l + 1 \le 2^m + l = n$, çünkü $l + 1 \le 2^m$. Eşitlik ancak ve ancak $l = 2^m - 1$, yani $n = 2^{m+1} - 1$ ise geçerlidir.
-3. $100 = (1100100)_2$ için $(1001001)_2 = 73$, sonra $(0010011)_2 = 19$, sonra $(00111)_2 = 7$ ve $J(7) = 7$. Her adım rakamlar arasındaki 1'lerin sayısını korur ve sayıyı artırmaz. Sıfırlar öne gelince rakam kaybeder ve kaybedecek bir şey kalmadığında durur, bu da yalnızca bütün rakamlar 1 olduğunda olur. Yani $n$'nin ikili rakamlarındaki 1'lerin sayısı $k$ ise $2^k - 1$'de durur.
+3. $100 = (1100100)_2$ için $(1001001)_2 = 73$, sonra $(0010011)_2 = 19$, sonra $(00111)_2 = 7$ ve $J(7) = 7$. Her adım basamaklar arasındaki 1'lerin sayısını korur ve sayıyı artırmaz. Sıfırlar öne gelince basamak kaybeder ve kaybedecek bir şey kalmadığında durur, bu da yalnızca bütün basamaklar 1 olduğunda olur. Yani $n$'nin ikili basamaklarındaki 1'lerin sayısı $k$ ise $2^k - 1$'de durur.
 :::
 
 ::: solution exr:atk-balance-orders

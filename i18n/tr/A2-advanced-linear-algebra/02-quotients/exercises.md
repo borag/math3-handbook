@@ -50,7 +50,7 @@ $T \colon V \to V$ doğrusal olsun ve $W$, $T(W) \subseteq W$ koşulunu sağlaya
 :::
 
 ::: exercise exr:quo-hamming {level=2}
-$H$, $\mathbb{F}_2$ üzerinde $3 \times 7$ bir matris olsun; $j$. sütunu $j$ sayısının ikilik rakamlarından oluşsun. $C = \ker H$ Hamming kodu olsun.
+$H$, $\mathbb{F}_2$ üzerinde $3 \times 7$ bir matris olsun; $j$. sütunu $j$ sayısının ikilik basamaklarından oluşsun. $C = \ker H$ Hamming kodu olsun.
 
 1. $H$'nin rankının 3 olduğunu gösterin ve $\dim C$ değerini ve kod kelimelerinin sayısını bulun.
 2. @thm:quo-first-isomorphism ile, iki vektörün ancak ve ancak $H$ onlara aynı değeri, yani sendromu, verdiğinde $C$'nin aynı yan kümesinde olduğunu açıklayın.
@@ -66,7 +66,7 @@ $\mathbb{R}^4$ içinde $U$, $e_1, e_2, e_3$ vektörlerinin, $W$ ise $e_3, e_4$ v
 :::
 
 ::: exercise exr:quo-universal-unique {level=3}
-$W$, $V$'nin bir alt uzayı olsun. $Q$ bir uzay ve $p \colon V \to Q$, $W$ üzerinde sıfır olan bir doğrusal dönüşüm olsun. $W$ üzerinde sıfır olan her doğrusal $T$ dönüşümünün, $Q$ üzerinde tek bir doğrusal $S$ için $S \circ p$ biçiminde olduğunu varsayın. $\varphi \circ q = p$ koşulunu sağlayan tek bir $\varphi \colon V/W \to Q$ izomorfizmasının var olduğunu gösterin. Yani evrensel özellik $V/W$'yi izomorfizmaya kadar belirler.
+$W$, $V$'nin bir alt uzayı olsun. $Q$ bir uzay ve $p \colon V \to Q$, $W$ üzerinde sıfır olan bir doğrusal dönüşüm olsun. $W$ üzerinde sıfır olan her doğrusal $T$ dönüşümünün, $Q$ üzerinde tek bir doğrusal $S$ için $S \circ p$ biçiminde olduğunu varsayın. $\varphi \circ q = p$ koşulunu sağlayan tek bir $\varphi \colon V/W \to Q$ izomorfizmasının var olduğunu gösterin. Yani evrensel özellik $V/W$'yi izomorfizma farkıyla belirler.
 :::
 
 ::: exercise exr:quo-alternating-proof {level=3}
@@ -92,7 +92,7 @@ $U$, $\mathbb{F}_q^n$ içinde $k$ boyutlu bir alt uzay olsun. @thm:quo-correspon
 $W$, herhangi bir $V$ vektör uzayının bir alt uzayı olsun.
 
 1. Kardinaller olarak $\dim V = \dim W + \dim V/W$ olduğunu gösterin.
-2. Sonsuz boyutlu bir uzayda sonlu eş boyutlu bir alt uzayın boyutunun uzayın boyutuna eşit olduğu sonucunu çıkarın.
+2. Sonsuz boyutlu bir uzayda sonlu koboyutlu bir alt uzayın boyutunun uzayın boyutuna eşit olduğu sonucunu çıkarın.
 3. $\mathbb{R}[x]$ içinde $\dim W = \dim V/W$ olan bir $W$ alt uzayı verin.
 :::
 

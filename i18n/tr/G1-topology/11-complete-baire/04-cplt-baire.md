@@ -31,17 +31,17 @@ $U_1, U_2, \dots$, $X$'in yoğun açık kümeleri olsun ve $W$ boş olmayan aç�
 İspat, tamlığın yerine kompaktlığı koyan @thm:baire-category ispatıdır. İki sınıf birbirinden farklıdır. $[0, \omega_1]$ ve $[0, 1]^{\mathbb{R}}$ kompakt Hausdorff uzayları Baire uzayıdır ve metriklenebilir değildir. $\mathcal{N}$ Polonya uzayı ise yerel kompakt değildir (@chk:cplt-polish). Teoremin metriği olmayan uzaylardaki bir kullanımı şudur.
 
 ::: proposition prop:cplt-countable-lch (Sayılabilir yerel kompakt uzaylar)
-Boş olmayan, sayılabilir, yerel kompakt bir Hausdorff uzayının bir izole noktası vardır. Sayılabilir, yerel kompakt bir Hausdorff topolojik grubu ayrıktır.
+Boş olmayan, sayılabilir, yerel kompakt bir Hausdorff uzayının bir yalıtılmış noktası vardır. Sayılabilir, yerel kompakt bir Hausdorff topolojik grubu ayrıktır.
 :::
 
 ::: proof
-$X = \{ x_1, x_2, \dots \}$ olsun. $X$ bir Hausdorff uzayı olduğundan her nokta kapalıdır. Hiçbir nokta izole değilse her $X \setminus \{ x_n \}$ kümesi açık ve yoğundur ve bunların kesişimi boştur. Bu, @thm:cplt-baire-lch ile çelişir. Bir $G$ grubu için bir $\{ g \}$ kümesi açıktır. Her $h \in G$ için $x \mapsto h g^{-1} x$ dönüşümü $G$'nin $g$'yi $h$'ye götüren bir homeomorfizmasıdır, dolayısıyla $\{ h \}$ açıktır.
+$X = \{ x_1, x_2, \dots \}$ olsun. $X$ bir Hausdorff uzayı olduğundan her nokta kapalıdır. Hiçbir nokta yalıtılmış değilse her $X \setminus \{ x_n \}$ kümesi açık ve yoğundur ve bunların kesişimi boştur. Bu, @thm:cplt-baire-lch ile çelişir. Bir $G$ grubu için bir $\{ g \}$ kümesi açıktır. Her $h \in G$ için $x \mapsto h g^{-1} x$ dönüşümü $G$'nin $g$'yi $h$'ye götüren bir homeomorfizmasıdır, dolayısıyla $\{ h \}$ açıktır.
 :::
 
-Demek ki hiç izole noktası olmayan $\mathbb{Q}$ yerel kompakt değildir ve çemberin alt uzayı olarak aldığı topolojiyle $\mathbb{Q}/\mathbb{Z}$ grubu da yerel kompakt değildir. $\mathbb{Q}$ uzayı ayrıca bir Baire uzayı da değildir: yukarıdaki ispat ona olduğu gibi uygulanır.
+Demek ki hiç yalıtılmış noktası olmayan $\mathbb{Q}$ yerel kompakt değildir ve çemberin alt uzayı olarak aldığı topolojiyle $\mathbb{Q}/\mathbb{Z}$ grubu da yerel kompakt değildir. $\mathbb{Q}$ uzayı ayrıca bir Baire uzayı da değildir: yukarıdaki ispat ona olduğu gibi uygulanır.
 
 ::: check chk:cplt-baire
 1. $[0, \omega_1)$ uzayı bir Baire uzayı mıdır? ($\alpha < \omega_1$ olmak üzere her $[0, \alpha]$ aralığı kompakt ve açıktır.)
 2. @thm:cplt-baire-lch teoreminin ispatı $U_n$ kümelerinin açık olduğunu nerede kullanır?
-3. İzole olmayan tek bir noktası bulunan sayılabilir bir kompakt Hausdorff uzayı verin.
+3. Yalıtılmış olmayan tek bir noktası bulunan sayılabilir bir kompakt Hausdorff uzayı verin.
 :::

@@ -164,6 +164,6 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
 ::: hint exr:lln-borel-normal
 1. $\{D_1 = d_1, \ldots, D_k = d_k\}$ olayı uzunluğu $10^{-k}$ olan bir aralıktır.
 2. @cor:lln-frequency sonucunu $\{D_i = d\}$ olaylarına uygulayın.
-3. Uzunluğu $k$ olan bir $w$ bloğu ve bir $r$ sınıfı için, $m = 0, 1, 2, \ldots$ olmak üzere “$w$ bloğu $mk + r$ numaralı yerde başlar” olayları ayrık rakam kümeleri kullanır. Yani bağımsızdırlar ve her birinin olasılığı $10^{-k}$'dır. Bütün yerler üzerindeki sıklık, $k$ sınıf sıklığının ortalamasıdır.
-4. Olasılığı 0 olan olayların sayılabilir birleşiminin olasılığı 0'dır. Hiçbir rasyonel sayı 10 tabanında normal değildir, çünkü rakamları yinelenir; örneğin $\frac13 = 0.333\ldots$. Kaynak, Borel'in 1909 tarihli makalesidir [@borel1909].
+3. Uzunluğu $k$ olan bir $w$ bloğu ve bir $r$ sınıfı için, $m = 0, 1, 2, \ldots$ olmak üzere “$w$ bloğu $mk + r$ numaralı yerde başlar” olayları ayrık basamak kümeleri kullanır. Yani bağımsızdırlar ve her birinin olasılığı $10^{-k}$'dır. Bütün yerler üzerindeki sıklık, $k$ sınıf sıklığının ortalamasıdır.
+4. Olasılığı 0 olan olayların sayılabilir birleşiminin olasılığı 0'dır. Hiçbir rasyonel sayı 10 tabanında normal değildir, çünkü basamakları yinelenir; örneğin $\frac13 = 0.333\ldots$. Kaynak, Borel'in 1909 tarihli makalesidir [@borel1909].
 :::

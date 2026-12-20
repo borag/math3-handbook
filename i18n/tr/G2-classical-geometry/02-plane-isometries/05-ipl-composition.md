@@ -39,7 +39,7 @@ $g(x) = Ax + b$ bir izometri olsun.
 ::: proof
 (1) Ters dönüşüm $g^{-1}(x) = A^{-1}(x - b)$ olduğundan $g \tau_{\mathbf{v}} g^{-1}(x) = A(A^{-1}(x - b) + \mathbf{v}) + b = x + A\mathbf{v}$ bulunur.
 
-(2) $h = g \sigma_\ell g^{-1}$ dönüşümü, determinantlar nedeniyle yön değiştirir. $X$ noktası $\ell$ üzerindeyken her $g(X)$ noktasını sabit bırakır. Bu noktalar, @lem:ipl-lines-to-lines gereğince ve $g$ bire bir örten olduğu için $g(\ell)$ doğrusunu oluşturur. Sabit noktalardan oluşan bir doğrusu olan yön değiştiren bir izometri, @thm:ipl-chasles gereğince bir yansımadır. Dolayısıyla $h = \sigma_{g(\ell)}$.
+(2) $h = g \sigma_\ell g^{-1}$ dönüşümü, determinantlar nedeniyle yön değiştirir. $X$ noktası $\ell$ üzerindeyken her $g(X)$ noktasını sabit bırakır. Bu noktalar, @lem:ipl-lines-to-lines gereğince ve $g$ birebir örten olduğu için $g(\ell)$ doğrusunu oluşturur. Sabit noktalardan oluşan bir doğrusu olan yön değiştiren bir izometri, @thm:ipl-chasles gereğince bir yansımadır. Dolayısıyla $h = \sigma_{g(\ell)}$.
 
 (3) $h = g \rho_{P, \theta} g^{-1}$ dönüşümü yön korur ve $g(P)$'yi sabit bırakır, yani $g(P)$ etrafında bir dönmedir. Doğrusal kısmı $A R_\theta A^{-1}$'dir. $A$ bir dönme matrisiyse bu $R_\theta$'dır, çünkü dönme matrisleri değişmelidir. $A$ bir yansıma matrisiyse bu $R_{-\theta}$'dır, çünkü $S_\beta S_\alpha = R_{2(\beta - \alpha)}$ formülünden $S_\varphi R_\theta S_\varphi = R_{-\theta}$ çıkar.
 
@@ -59,7 +59,7 @@ $G$, $E(2)$'nin $n$ elemanlı sonlu bir alt grubu olsun. O zaman $G$'nin bütün
 :::
 
 ::: proof
-Bir $x_0$ noktası alın ve $c$, görüntülerinin ağırlık merkezi olsun: $c = \frac{1}{n} \sum_{h \in G} h(x_0)$. $G$'den alınan $g$ için ağırlık merkezi kuralı $g(c) = \frac{1}{n} \sum_{h} gh(x_0) = c$ verir, çünkü $h \mapsto gh$, $G$'nin bire bir örten bir dönüşümüdür. $c$ noktasını bir ötelemeyle $O$'ya taşıyın. Bu, $G$'nin eşleniğini verir ve @prop:ipl-conjugation gereğince dönmeler dönme, yansımalar yansıma olarak kalır. Böylece $G$'nin $O$'yu sabit bıraktığını varsayabiliriz. O zaman $G$, $O(2)$'nin bir alt grubudur.
+Bir $x_0$ noktası alın ve $c$, görüntülerinin ağırlık merkezi olsun: $c = \frac{1}{n} \sum_{h \in G} h(x_0)$. $G$'den alınan $g$ için ağırlık merkezi kuralı $g(c) = \frac{1}{n} \sum_{h} gh(x_0) = c$ verir, çünkü $h \mapsto gh$, $G$'nin birebir örten bir dönüşümüdür. $c$ noktasını bir ötelemeyle $O$'ya taşıyın. Bu, $G$'nin eşleniğini verir ve @prop:ipl-conjugation gereğince dönmeler dönme, yansımalar yansıma olarak kalır. Böylece $G$'nin $O$'yu sabit bıraktığını varsayabiliriz. O zaman $G$, $O(2)$'nin bir alt grubudur.
 
 $G$'nin dönmeleri, $m$ elemanlı bir $H$ alt grubu oluşturur. $m = 1$ ise $\theta = 2\pi$ olsun. Aksi durumda $\theta$, $H$ içindeki $R_\theta$ dönmelerinin $(0, 2\pi)$ aralığındaki açılarının en küçüğü olsun. $H$ içindeki her $R_\psi$ için $\psi = q\theta + r$ yazın, burada $0 \le r < \theta$ olsun. O zaman $R_r = R_\psi R_\theta^{-q}$, $H$ içindedir. $\theta$'nın seçimi gereğince $r = 0$ olur. Demek ki $H$, $R_\theta$ tarafından üretilen devirli gruptur ve $\theta = 2\pi/m$.
 

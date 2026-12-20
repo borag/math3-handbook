@@ -25,7 +25,7 @@ $\lambda > 0$ ve $t > 0$ olsun.
 ::: proof
 1. Sayım, her biri $\lambda / n$ olasılıklı $\lfloor nt \rfloor$ bağımsız denemedeki tura sayısıdır. $nt - 1 < \lfloor nt \rfloor \le nt$ olduğundan $\lfloor nt \rfloor \cdot \lambda / n$ çarpımı $\lambda t$'ye yaklaşır. Şimdi @thm:poisson-limit teoremini $m = \lfloor nt \rfloor$ sayıları boyunca uygulayın.
 2. İlk olayın dilimi, ilk turanın geldiği denemenin numarasıdır ve bu $\operatorname{Geom}(\lambda / n)$ dağılımına sahiptir. @eq:dl-geometric-tail denklemine göre $\mathbb{P}(T_n > t) = \mathbb{P}(n T_n > \lfloor nt \rfloor) = (1 - \lambda / n)^{\lfloor nt \rfloor}$ olur. @thm:poisson-limit teoreminin ispatındaki gibi $\lfloor nt \rfloor \log(1 - \lambda / n) \to -\lambda t$ olur, bu yüzden bu ifade $e^{-\lambda t}$'ye yaklaşır.
-3. Ayrık zaman aralıkları, uç noktalarındaki dilimler dışında, ayrık dilim kümeleri içerir. @exr:cp-blocks alıştırması gereğince bağımsız denemelerin ayrık bloklarıyla tanımlanan olaylar bağımsızdır.
+3. Ayrık zaman aralıkları, uç noktalarındaki dilimler farkıyla, ayrık dilim kümeleri içerir. @exr:cp-blocks alıştırması gereğince bağımsız denemelerin ayrık bloklarıyla tanımlanan olaylar bağımsızdır.
 :::
 
 ::: lean prop:dl-slots-limit

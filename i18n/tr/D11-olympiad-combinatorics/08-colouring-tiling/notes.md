@@ -26,7 +26,7 @@ Bir tahtanın domino döşemesi, ızgara çizgesinin bir [[perfect-matching|mük
 
 @sec:tile-counting içindeki program, D2 Bölüm 6'daki transfer matrisi yönteminin bir örneğidir. Profiller tablosu bir sütundan sonrakine sabit bir matrisle geçer. Bu yüzden sabit bir $m$ için $T(m, n)$ sayıları $n$ üzerinden bir doğrusal indirgeme bağıntısı sağlar ve üreteç fonksiyonları rasyoneldir. Bu bölümdeki iki, üç ve dört satır için indirgeme bağıntıları bu olgunun üç durumudur.
 
-Sayılardan fazlasını kullanan boyamalar, J. H. Conway ve J. C. Lagarias'ın döşeme gruplarına ve W. P. Thurston'ın yükseklik fonksiyonlarına götürür. Bunlar, hiçbir boyamanın çözemediği bazı döşeme sorularına karar verir. Büyük bölgelerin domino döşemelerinin de kendine ait bir kuramı vardır. Elmas biçimli bir tahtada rastgele seçilen döşemeler köşelerin yakınında sabittir ve bir çemberin içinde rastgeledir. Bu olgu 1990'larda bulundu.
+Sayılardan fazlasını kullanan boyamalar, J. H. Conway ve J. C. Lagarias'ın döşeme gruplarına ve W. P. Thurston'ın yükseklik fonksiyonlarına götürür. Bunlar, hiçbir boyamanın çözemediği bazı döşeme sorularına karar verir. Büyük bölgelerin domino döşemelerinin de kendine ait bir teorisi vardır. Elmas biçimli bir tahtada rastgele seçilen döşemeler köşelerin yakınında sabittir ve bir çemberin içinde rastgeledir. Bu olgu 1990'larda bulundu.
 
 ## Başka kitaplar
 

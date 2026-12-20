@@ -11,7 +11,7 @@ Bir alt martingal, bir martingal ile bir adım önceden bilinen bir sürüklenme
 ## Doob ayrışımı
 
 ::: theorem thm:mart-doob-decomposition (Doob ayrışımı)
-$(X_n)$ uyarlanmış ve integrallenebilir olsun. O zaman $X_n = X_0 + M_n + A_n$ olur. Burada $(M_n)$, $M_0 = 0$ olan bir martingaldir ve $(A_n)$, $A_0 = 0$ olan öngörülebilir bir süreçtir. Ayrışım sıfır ölçülü kümeler dışında tektir ve
+$(X_n)$ uyarlanmış ve integrallenebilir olsun. O zaman $X_n = X_0 + M_n + A_n$ olur. Burada $(M_n)$, $M_0 = 0$ olan bir martingaldir ve $(A_n)$, $A_0 = 0$ olan öngörülebilir bir süreçtir. Ayrışım sıfır ölçülü kümeler farkıyla tektir ve
 $$ A_n = \sum_{k=1}^n \mathbb{E}[X_k - X_{k-1} \mid \mathcal{F}_{k-1}] . $$ {#eq:mart-compensator}
 $(X_n)$ ancak ve ancak her $n$ için hemen hemen kesin olarak $A_n \le A_{n+1}$ ise bir alt martingaldir.
 :::

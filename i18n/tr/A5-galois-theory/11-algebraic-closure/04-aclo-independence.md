@@ -14,7 +14,7 @@ $e$ sayısı aşkındır, $e^2$ de öyledir. Ama ikisi $y = x^2$ denklemiyle bir
 $L/K$ bir genişleme olsun. $f(t_1, \dots, t_n) = 0$ koşulunu sağlayan tek $f \in K[x_1, \dots, x_n]$ polinomu $f = 0$ ise $t_1, \dots, t_n \in L$ elemanlarına $K$ üzerinde **cebirsel bağımsız** (algebraically independent) denir. Aksi hâlde cebirsel bağımlıdır. $S \subseteq L$ alt kümesi, $S$'nin farklı elemanlarından oluşan her sonlu liste cebirsel bağımsız ise cebirsel bağımsızdır.
 :::
 
-Eşdeğer olarak, $x_i \mapsto t_i$ ile tanımlanan $K[x_1, \dots, x_n] \to L$ homomorfizması bire birdir. O zaman bu, $K[t_1, \dots, t_n]$ üzerine bir izomorfizmadır ve kesirler cisimlerinin şu izomorfizmasına genişler:
+Eşdeğer olarak, $x_i \mapsto t_i$ ile tanımlanan $K[x_1, \dots, x_n] \to L$ homomorfizması birebirdir. O zaman bu, $K[t_1, \dots, t_n]$ üzerine bir izomorfizmadır ve kesirler cisimlerinin şu izomorfizmasına genişler:
 $$ K(x_1, \dots, x_n) \cong K(t_1, \dots, t_n) . $$
 Yani cebirsel bağımsız elemanlar tıpkı değişkenler gibi davranır. Tek bir eleman için cebirsel bağımsız olmak aşkın olmak demektir ve bu durumda izomorfizma @prop:fext-transcendental içinde verilmiştir.
 

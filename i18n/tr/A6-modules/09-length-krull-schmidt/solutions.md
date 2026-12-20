@@ -98,12 +98,12 @@ $\mathbb{Z}/27$, $\mathfrak{m} = (3)$ ile yereldir. $\mathbb{Z}/12$ yerel değil
 
 ::: solution exr:flen-noetherian-onto
 1. $\ker f^n = \ker f^{n+1}$ olsun ve $x \in \ker f$ alalım. $f^n$ örten olduğundan $x = f^n(y)$. O zaman $f^{n+1}(y) = 0$, yani $y \in \ker f^n$ ve $x = 0$.
-2. $f^n(M) = f^{n+1}(M)$ olsun ve $m \in M$ alalım. O zaman bir $y$ için $f^n(m) = f^{n+1}(y)$. Yani $f^n(m - f(y)) = 0$ ve $f^n$ bire bir olduğundan $m = f(y)$.
-3. $\mathbb{Z}(p^\infty)$ üzerinde $p$ ile çarpma örtendir ve bire bir değildir. $\mathbb{Z}$ üzerinde $2$ ile çarpma bire birdir ve örten değildir.
+2. $f^n(M) = f^{n+1}(M)$ olsun ve $m \in M$ alalım. O zaman bir $y$ için $f^n(m) = f^{n+1}(y)$. Yani $f^n(m - f(y)) = 0$ ve $f^n$ birebir olduğundan $m = f(y)$.
+3. $\mathbb{Z}(p^\infty)$ üzerinde $p$ ile çarpma örtendir ve birebir değildir. $\mathbb{Z}$ üzerinde $2$ ile çarpma birebirdir ve örten değildir.
 :::
 
 ::: solution exr:flen-cancel
-@thm:flen-krull-schmidt gereğince $M$, $N$ ve $N'$ modüllerini ayrışmaz modüllere ayırın. $M \oplus N \cong M \oplus N'$ modülünün iki ayrışımı, aynı katlılıklarla izomorfizmaya kadar aynı toplam terimlerine sahiptir. $M$'nin toplam terimlerini çıkarın; $N$ ile $N'$ modüllerinin toplam terimleri aynı kalır. Yani $N \cong N'$. Örnek için $(a, (x_1, x_2, \dots)) \mapsto (a, x_1, x_2, \dots)$ dönüşümü $\mathbb{Z} \oplus \mathbb{Z}^{(\mathbb{N})} \to \mathbb{Z}^{(\mathbb{N})}$ bir izomorfizmadır. Yani $M \oplus N \cong M \oplus N'$ ama $\mathbb{Z} \not\cong 0$.
+@thm:flen-krull-schmidt gereğince $M$, $N$ ve $N'$ modüllerini ayrışmaz modüllere ayırın. $M \oplus N \cong M \oplus N'$ modülünün iki ayrışımı, aynı katlılıklarla izomorfizma farkıyla aynı toplam terimlerine sahiptir. $M$'nin toplam terimlerini çıkarın; $N$ ile $N'$ modüllerinin toplam terimleri aynı kalır. Yani $N \cong N'$. Örnek için $(a, (x_1, x_2, \dots)) \mapsto (a, x_1, x_2, \dots)$ dönüşümü $\mathbb{Z} \oplus \mathbb{Z}^{(\mathbb{N})} \to \mathbb{Z}^{(\mathbb{N})}$ bir izomorfizmadır. Yani $M \oplus N \cong M \oplus N'$ ama $\mathbb{Z} \not\cong 0$.
 :::
 
 ::: solution exr:flen-local-one-minus

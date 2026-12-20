@@ -58,7 +58,7 @@ Bir dikdörtgenin köşegenleri eşittir.
 $ABCD$ bir dikdörtgen olsun. $ABC$ ve $BAD$ üçgenlerini karşılaştırın. Ortak kenarları $AB$'dir. $B$ ve $A$ köşelerindeki açıların ikisi de diktir. Dikdörtgen bir paralelkenar olduğu için $BC = AD$ olur. @thm:cng-sas gereğince $ABC \cong BAD$ olur. Böylece $AC = BD$ bulunur.
 :::
 
-::: proposition prop:cng-kite (Deltoitin köşegenleri)
+::: proposition prop:cng-kite (Deltoidin köşegenleri)
 $ABCD$, $AB = AD$ ve $CB = CD$ olan bir deltoit olsun. O zaman $AC$ doğrusu, $BD$ köşegeninin orta dikmesidir. Yani köşegenler dik açıyla kesişir ve $AC$, $BD$'yi ikiye böler.
 :::
 
@@ -71,11 +71,11 @@ Eşkenar dörtgenin dört kenarı eşittir. Bu yüzden iki biçimde deltoittir: 
 Karenin dört dik açısı ve dört eşit kenarı vardır. Bu yüzden hem dikdörtgendir hem de eşkenar dörtgendir ve yukarıdaki bütün bilgilere sahiptir. @fig:cng-special üç durumu gösteriyor.
 
 ::: figure fig:cng-special {fig=s12-cng-special width=0.9}
-Köşegenlerinin dört yarısı eşit olan bir dikdörtgen, köşegenleri dik açıyla kesişen bir eşkenar dörtgen ve $AB = AD$, $CB = CD$ olan bir $ABCD$ deltoiti.
+Köşegenlerinin dört yarısı eşit olan bir dikdörtgen, köşegenleri dik açıyla kesişen bir eşkenar dörtgen ve $AB = AD$, $CB = CD$ olan bir $ABCD$ deltoidi.
 :::
 
 ::: pitfall pit:cng-converse (Bir bilgi ve karşıtı)
-Dikdörtgenin köşegenleri eşittir. Bir öğrenci bunu tersinden okur: “Köşegenleri eşit olan bir dörtgen dikdörtgendir.” Bu yanlıştır. Birinin orta noktasında, ötekinin bir ucundan 1 cm uzakta dik açıyla kesişen 6 cm'lik iki doğru parçası çizin. Dört uç, köşegenleri eşit olan bir deltoit oluşturur ve bu deltoitin hiç dik açısı yoktur. Karşıtı yalnızca paralelkenar için geçerlidir. @exr:cng-rectangle-test bunu gösterir.
+Dikdörtgenin köşegenleri eşittir. Bir öğrenci bunu tersinden okur: “Köşegenleri eşit olan bir dörtgen dikdörtgendir.” Bu yanlıştır. Birinin orta noktasında, ötekinin bir ucundan 1 cm uzakta dik açıyla kesişen 6 cm'lik iki doğru parçası çizin. Dört uç, köşegenleri eşit olan bir deltoit oluşturur ve bu deltoidin hiç dik açısı yoktur. Karşıtı yalnızca paralelkenar için geçerlidir. @exr:cng-rectangle-test bunu gösterir.
 :::
 
 ::: example ex:cng-rhombus (Eşkenar dörtgenin bir köşegeni)

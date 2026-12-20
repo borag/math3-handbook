@@ -28,12 +28,12 @@ $M$ ve $N$ sol $R$-modülleri olsun.
 :::
 
 ::: proof
-1. $fh = 0$ ise $h = 0$ olur, çünkü $f$ bire birdir. Sonra $g_* f_* = (gf)_* = 0$. $gh = 0$ olacak biçimde $h: M \to B$ alalım. O zaman $h(M) \subseteq \ker g = f(A)$. $f$, $A$'dan $f(A)$'ya bire bir ve örten bir dönüşüm olduğundan $h' = f^{-1}h$, $fh' = h$ olacak biçimde $R$-doğrusal bir $M \to A$ dönüşümüdür.
+1. $fh = 0$ ise $h = 0$ olur, çünkü $f$ birebirdir. Sonra $g_* f_* = (gf)_* = 0$. $gh = 0$ olacak biçimde $h: M \to B$ alalım. O zaman $h(M) \subseteq \ker g = f(A)$. $f$, $A$'dan $f(A)$'ya birebir ve örten bir dönüşüm olduğundan $h' = f^{-1}h$, $fh' = h$ olacak biçimde $R$-doğrusal bir $M \to A$ dönüşümüdür.
 
 2. $hg = 0$ ise $h = 0$ olur, çünkü $g$ örtendir. Sonra $f^* g^* = (gf)^* = 0$. $hf = 0$ olacak biçimde $h: B \to N$ alalım. O zaman $h$, $f(A) = \ker g$ üzerinde $0$'dır. @thm:modh-isomorphism-theorems gereğince $g$ bir $\bar g: B/\ker g \to C$ izomorfizması, $h$ ise bir $\bar h: B/\ker g \to N$ dönüşümü indükler. Böylece $h' = \bar h \bar g^{-1}$ için $h = h'g$ olur.
 :::
 
-Kısacası $\operatorname{Hom}(M, -)$ çekirdekleri korur, $\operatorname{Hom}(-, N)$ ise eş çekirdekleri çekirdeklere çevirir. Örnek, $\operatorname{Hom}(M, -)$ funktörünün örten dönüşümleri korumak zorunda olmadığını ve $\operatorname{Hom}(-, N)$ funktörünün bire bir dönüşümleri örten dönüşümlere çevirmek zorunda olmadığını gösterir.
+Kısacası $\operatorname{Hom}(M, -)$ çekirdekleri korur, $\operatorname{Hom}(-, N)$ ise koçekirdekleri çekirdeklere çevirir. Örnek, $\operatorname{Hom}(M, -)$ funktörünün örten dönüşümleri korumak zorunda olmadığını ve $\operatorname{Hom}(-, N)$ funktörünün birebir dönüşümleri örten dönüşümlere çevirmek zorunda olmadığını gösterir.
 
 ## Projektif modüller
 

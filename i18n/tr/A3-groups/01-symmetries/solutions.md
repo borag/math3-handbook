@@ -113,8 +113,8 @@ $G$ değişmeliyse $(ab)^2 = abab = aabb = a^2 b^2$. Tersine, $abab = aabb$ ise 
 :::
 
 ::: solution exr:grp-units-isomorphic
-1. $3$'ün $U(10)$'daki mertebesi 4'tür (@exr:grp-orders-small). Yani $k \mapsto 3^k \bmod 10$, $\mathbb{Z}/4$'ten $U(10)$'a bire bir örten bir dönüşümdür ve $3^{a+b} = 3^a 3^b$'dir.
-2. İki grupta da $1$'den farklı her elemanın mertebesi 2'dir ve $1$'den farklı iki ayrı elemanın çarpımı üçüncüsüdür. Bu yüzden $1$'i $1$'e götüren her bire bir örten dönüşüm bir izomorfizmadır, örneğin $1 \mapsto 1$, $3 \mapsto 5$, $5 \mapsto 7$, $7 \mapsto 11$. Bir çarpımı kontrol edin: 8 modülünde $3 \cdot 5 = 15 = 7$ ve 12 modülünde $5 \cdot 7 = 35 = 11$.
+1. $3$'ün $U(10)$'daki mertebesi 4'tür (@exr:grp-orders-small). Yani $k \mapsto 3^k \bmod 10$, $\mathbb{Z}/4$'ten $U(10)$'a birebir örten bir dönüşümdür ve $3^{a+b} = 3^a 3^b$'dir.
+2. İki grupta da $1$'den farklı her elemanın mertebesi 2'dir ve $1$'den farklı iki ayrı elemanın çarpımı üçüncüsüdür. Bu yüzden $1$'i $1$'e götüren her birebir örten dönüşüm bir izomorfizmadır, örneğin $1 \mapsto 1$, $3 \mapsto 5$, $5 \mapsto 7$, $7 \mapsto 11$. Bir çarpımı kontrol edin: 8 modülünde $3 \cdot 5 = 15 = 7$ ve 12 modülünde $5 \cdot 7 = 35 = 11$.
 3. $\mathbb{Z}/8$'in mertebesi 8 olan bir elemanı vardır. $U(16)$'da $7, 9, 15$ elemanlarının mertebesi 2, $3, 5, 11, 13$ elemanlarının mertebesi 4'tür: örneğin $3^2 = 9$ ve $3^4 = 81 = 1$. Yani $U(16)$'da mertebesi 8 olan eleman yoktur (@prop:grp-isomorphism-invariants).
 :::
 
@@ -140,7 +140,7 @@ fmt.Println(g.Order(), g.OrderProfile())
 :::
 
 ::: solution exr:grp-cancellation-group
-1. $G$'de bir $a$ seçin. $x \mapsto xa$ dönüşümü sağdan sadeleştirme kuralı gereğince bire birdir, $G$ sonlu olduğu için de örtendir. Aynı biçimde $x \mapsto ax$ örtendir. $ae = a$ olacak şekilde bir $e$ seçin. Herhangi bir $b$ için $b = ya$ yazın; o zaman $be = yae = ya = b$, yani $e$ sağ birim elemandır. O zaman $ee = e$ ve $b(eb) = (be)b = bb$ olur, yani soldan sadeleştirmeyle $eb = b$. Tersler için $bc = e$ olacak şekilde bir $c$ seçin. O zaman $(cb)c = c(bc) = c = ec$ olur ve sağdan sadeleştirme $cb = e$ verir.
+1. $G$'de bir $a$ seçin. $x \mapsto xa$ dönüşümü sağdan sadeleştirme kuralı gereğince birebirdir, $G$ sonlu olduğu için de örtendir. Aynı biçimde $x \mapsto ax$ örtendir. $ae = a$ olacak şekilde bir $e$ seçin. Herhangi bir $b$ için $b = ya$ yazın; o zaman $be = yae = ya = b$, yani $e$ sağ birim elemandır. O zaman $ee = e$ ve $b(eb) = (be)b = bb$ olur, yani soldan sadeleştirmeyle $eb = b$. Tersler için $bc = e$ olacak şekilde bir $c$ seçin. O zaman $(cb)c = c(bc) = c = ec$ olur ve sağdan sadeleştirme $cb = e$ verir.
 2. Toplama altında pozitif tam sayılar birleşmelidir ve iki sadeleştirme kuralına da sahiptir, ama birim elemanı yoktur. $n \geq 0$ tam sayılarının birim elemanı $0$'dır, ama $1$'in tersi yoktur.
 :::
 
@@ -158,7 +158,7 @@ fmt.Println(g.Order(), g.OrderProfile())
 ::: solution exr:grp-gl2-f2
 1. İlk sütun, sıfırdan farklı üç vektörden herhangi biri olabilir. İkinci sütun ilkinin bir katı olmamalıdır, yani $\{0, \text{ilk sütun}\}$ dışındaki $4 - 2 = 2$ vektörden biridir. Bu, $3 \cdot 2 = 6$ tersinir matris eder. Bunlar şunlardır:
 $$ \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}, \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}, \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}, \begin{bmatrix} 1 & 0 \\ 1 & 1 \end{bmatrix}, \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}, \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix} . $$
-2. Tersinir bir $A$, sıfırdan farklı vektörleri sıfırdan farklı vektörlere bire bir götürür, yani sıfırdan farklı üç vektörü permüte eder. Bu permütasyona $\varphi(A)$ deyin. $(AB)v = A(Bv)$ olduğu için $\varphi(AB) = \varphi(A)\varphi(B)$. $\varphi(A)$ birim permütasyonsa $A$, $(1, 0)$ ve $(0, 1)$'i sabit bırakır, yani $A = I$. Demek ki $\varphi$ bire birdir. İki grubun da altı elemanı olduğu için $\varphi$ bire bir örtendir ve bir izomorfizmadır.
+2. Tersinir bir $A$, sıfırdan farklı vektörleri sıfırdan farklı vektörlere birebir götürür, yani sıfırdan farklı üç vektörü permüte eder. Bu permütasyona $\varphi(A)$ deyin. $(AB)v = A(Bv)$ olduğu için $\varphi(AB) = \varphi(A)\varphi(B)$. $\varphi(A)$ birim permütasyonsa $A$, $(1, 0)$ ve $(0, 1)$'i sabit bırakır, yani $A = I$. Demek ki $\varphi$ birebirdir. İki grubun da altı elemanı olduğu için $\varphi$ birebir örtendir ve bir izomorfizmadır.
 :::
 
 ::: solution exr:grp-cayley-1854

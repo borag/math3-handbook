@@ -59,7 +59,7 @@ Bazı satırlar için bir açıklama gerekir. $<$ bağıntısı ters simetriktir
 
 ## İspatlar ve karşı örnekler
 
-Dört tanım, Bölüm 5'te bire bir ve örten tanımlarının verdiği gibi kalıplar verir.
+Dört tanım, Bölüm 5'te birebir ve örten tanımlarının verdiği gibi kalıplar verir.
 
 - $R$'nin geçişken olduğunu ispatlamak için: $a \mathrel{R} b$ ve $b \mathrel{R} c$ olacak biçimde $a, b, c \in A$ alın ve $a \mathrel{R} c$ sonucunu çıkarın.
 - $R$'nin geçişken olmadığını ispatlamak için: $a \mathrel{R} b$ ve $b \mathrel{R} c$ olduğu hâlde $a \mathrel{R} c$ olmayan üç eleman bulun.

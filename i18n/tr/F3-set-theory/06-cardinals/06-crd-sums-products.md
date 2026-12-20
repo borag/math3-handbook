@@ -36,7 +36,7 @@ $$
 :::
 
 ::: proof
-Her $\kappa_i \times \{i\}$, $\kappa \times I$ kümesinin bir alt kümesidir, bu yüzden toplam en çok $|I| \cdot \kappa$ olur. Öbür yönde, $i \mapsto (0, i)$ bire bir fonksiyonu nedeniyle toplam en az $|I|$ olur ve her $\kappa_i$ değerinden de küçük değildir. Yani her $i$ için en az $\max(|I|, \kappa_i)$ olur. Bir kardinal kümesinin supremumu bir kardinaldir. Ya kümenin en büyük elemanıdır ya da sonsuz çoklukta alefin supremumudur, bu da @prop:crd-alephs gereğince bir aleftir. Dolayısıyla toplam en az $\max(|I|, \kappa)$ olur. @prop:crd-max gereğince $\max(|I|, \kappa) = |I| \cdot \kappa$ olur.
+Her $\kappa_i \times \{i\}$, $\kappa \times I$ kümesinin bir alt kümesidir, bu yüzden toplam en çok $|I| \cdot \kappa$ olur. Öbür yönde, $i \mapsto (0, i)$ birebir fonksiyonu nedeniyle toplam en az $|I|$ olur ve her $\kappa_i$ değerinden de küçük değildir. Yani her $i$ için en az $\max(|I|, \kappa_i)$ olur. Bir kardinal kümesinin supremumu bir kardinaldir. Ya kümenin en büyük elemanıdır ya da sonsuz çoklukta alefin supremumudur, bu da @prop:crd-alephs gereğince bir aleftir. Dolayısıyla toplam en az $\max(|I|, \kappa)$ olur. @prop:crd-max gereğince $\max(|I|, \kappa) = |I| \cdot \kappa$ olur.
 :::
 
 ::: lean prop:crd-sum-sup
@@ -57,7 +57,7 @@ $$
 ::: proof
 Hiçbir şey eklemeyen boş $A_i$ kümelerini atın. Her $i$ için, $\kappa$'dan $A_i$ üzerine dönüşümlerin kümesi olan $S_i$ boş değildir, çünkü $0 < |A_i| \le \kappa$. Seçim aksiyomuyla, her $i$ için $f_i \in S_i$ olan bir $i \mapsto f_i$ fonksiyonu vardır.
 
-$F(i, \xi) = f_i(\xi)$ dönüşümü, $I \times \kappa$ kümesini $U$ birleşimi üzerine gönderir. $I \times \kappa$ üzerinde bir iyi sıralama ile her $u \in U$ elemanını, $F(p) = u$ olan en küçük $p$ ikilisine gönderin. $U$'dan $I \times \kappa$'ya giden bu dönüşüm bire birdir, dolayısıyla $|U| \le |I \times \kappa| = |I| \cdot \kappa$ olur.
+$F(i, \xi) = f_i(\xi)$ dönüşümü, $I \times \kappa$ kümesini $U$ birleşimi üzerine gönderir. $I \times \kappa$ üzerinde bir iyi sıralama ile her $u \in U$ elemanını, $F(p) = u$ olan en küçük $p$ ikilisine gönderin. $U$'dan $I \times \kappa$'ya giden bu dönüşüm birebirdir, dolayısıyla $|U| \le |I \times \kappa| = |I| \cdot \kappa$ olur.
 :::
 
 ::: lean thm:crd-union-bound

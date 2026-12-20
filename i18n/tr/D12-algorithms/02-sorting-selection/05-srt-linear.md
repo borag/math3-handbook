@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:srt-lower-bound içindeki alt sınırlar, anahtarlar hakkında yalnızca karşılaştırmalarla bilgi edinen yöntemler için geçerlidir. Birçok anahtar küçük tam sayıdır: yaşlar, notlar ya da daha uzun bir anahtarın rakamları gibi. O zaman bir algoritma bir anahtarı bir dizide indeks olarak kullanabilir ve böyle bir adımın iki değil $k$ sonucu olabilir. Bu kısım tam sayıları bu yolla doğrusal zamanda sıralar ve rastgele gerçek sayıları doğrusal beklenen zamanda sıralar.
+@sec:srt-lower-bound içindeki alt sınırlar, anahtarlar hakkında yalnızca karşılaştırmalarla bilgi edinen yöntemler için geçerlidir. Birçok anahtar küçük tam sayıdır: yaşlar, notlar ya da daha uzun bir anahtarın basamakları gibi. O zaman bir algoritma bir anahtarı bir dizide indeks olarak kullanabilir ve böyle bir adımın iki değil $k$ sonucu olabilir. Bu kısım tam sayıları bu yolla doğrusal zamanda sıralar ve rastgele gerçek sayıları doğrusal beklenen zamanda sıralar.
 
 ## Sayarak sıralama
 
@@ -45,26 +45,26 @@ Kararlılık yöntemin yan etkisi değil, asıl amacıdır. 4. satır $i = n - 1
 
 ## Taban sıralaması
 
-$b$ tabanında $d$ rakamlı bir anahtar, $0 \le x_t < b$ rakamlarıyla $x = x_{d-1} b^{d-1} + \dots + x_1 b + x_0$ biçimindedir. Anahtar $\{0, \dots, b^d - 1\}$ kümesindedir. $d$ büyük olduğunda bu aralık, sayarak sıralama için fazla büyüktür. Bunun yerine **taban sıralaması** (radix sort) her seferinde bir rakama göre sıralar ve en önemsiz rakam olan son rakamla başlar. Bu sıra ters görünür ama her geçiş kararlı olduğu için önceki geçişlerin işini korur.
+$b$ tabanında $d$ basamaklı bir anahtar, $0 \le x_t < b$ basamaklarıyla $x = x_{d-1} b^{d-1} + \dots + x_1 b + x_0$ biçimindedir. Anahtar $\{0, \dots, b^d - 1\}$ kümesindedir. $d$ büyük olduğunda bu aralık, sayarak sıralama için fazla büyüktür. Bunun yerine **taban sıralaması** (radix sort) her seferinde bir basamağa göre sıralar ve en önemsiz basamak olan son basamakla başlar. Bu sıra ters görünür ama her geçiş kararlı olduğu için önceki geçişlerin işini korur.
 
 ::: algorithm alg:srt-radix-sort (Taban sıralaması)
-1. $b$ tabanında $d$ rakamlı anahtarları olan kayıtlar verilsin
+1. $b$ tabanında $d$ basamaklı anahtarları olan kayıtlar verilsin
 2. $t = 0$ değerinden $d - 1$ değerine kadar her $t$ için
-3. | kayıtları $k = b$ ile sayarak sıralamayla (@alg:srt-counting-sort) $x_t$ rakamına göre sıralayın
+3. | kayıtları $k = b$ ile sayarak sıralamayla (@alg:srt-counting-sort) $x_t$ basamağına göre sıralayın
 :::
 
 ::: proposition prop:srt-radix-correct (Taban sıralaması doğrudur)
-@alg:srt-radix-sort algoritmasının $t$. geçişinden sonra kayıtlar son $t + 1$ rakamlarına, yani $x \bmod b^{t+1}$ değerine göre sıralıdır. Böylece $d$ geçişten sonra sıralıdırlar. Yöntem $O(d(n + b))$ adımda çalışır.
+@alg:srt-radix-sort algoritmasının $t$. geçişinden sonra kayıtlar son $t + 1$ basamaklarına, yani $x \bmod b^{t+1}$ değerine göre sıralıdır. Böylece $d$ geçişten sonra sıralıdırlar. Yöntem $O(d(n + b))$ adımda çalışır.
 :::
 
 ::: proof
-$t$ üzerinde tümevarım kullanırız. $t = 0$ geçişinden sonra kayıtlar $x_0 = x \bmod b$ değerine göre sıralıdır. $t \ge 1$ olsun ve $x$ ile $y$, $x \bmod b^{t+1} < y \bmod b^{t+1}$ olan iki anahtar olsun. $x_t < y_t$ ise $t$ geçişi $x$'i $y$'den önce koyar. $x_t = y_t$ ise $x \bmod b^t < y \bmod b^t$ olur, dolayısıyla tümevarım varsayımı gereğince $t - 1$ geçişinden sonra $x$, $y$'den öncedir. $t$ geçişi kararlıdır ve $x_t$ ile $y_t$ rakamları eşittir, bu yüzden $x$, $y$'den önce kalır. Her iki durumda da $x$, $y$'den önce gelir. Her geçiş, sayarak sıralamanın analizine göre $O(n + b)$ adım sürer ve $d$ geçiş vardır.
+$t$ üzerinde tümevarım kullanırız. $t = 0$ geçişinden sonra kayıtlar $x_0 = x \bmod b$ değerine göre sıralıdır. $t \ge 1$ olsun ve $x$ ile $y$, $x \bmod b^{t+1} < y \bmod b^{t+1}$ olan iki anahtar olsun. $x_t < y_t$ ise $t$ geçişi $x$'i $y$'den önce koyar. $x_t = y_t$ ise $x \bmod b^t < y \bmod b^t$ olur, dolayısıyla tümevarım varsayımı gereğince $t - 1$ geçişinden sonra $x$, $y$'den öncedir. $t$ geçişi kararlıdır ve $x_t$ ile $y_t$ basamakları eşittir, bu yüzden $x$, $y$'den önce kalır. Her iki durumda da $x$, $y$'den önce gelir. Her geçiş, sayarak sıralamanın analizine göre $O(n + b)$ adım sürer ve $d$ geçiş vardır.
 :::
 
-@fig:srt-radix, üç rakamlı on sayı üzerinde üç geçişi gösteriyor. İlk geçişten sonra 1 ile biten üç sayı girdideki sırasındadır. İkinci geçiş orta rakama göre sıralar ve orta rakamları eşit olan sayılar arasında bu sırayı korur.
+@fig:srt-radix, üç basamaklı on sayı üzerinde üç geçişi gösteriyor. İlk geçişten sonra 1 ile biten üç sayı girdideki sırasındadır. İkinci geçiş orta basamağa göre sıralar ve orta basamakları eşit olan sayılar arasında bu sırayı korur.
 
 ::: figure fig:srt-radix {fig=d12-srt-radix width=0.75}
-Üç rakamlı on sayı üzerinde 10 tabanında taban sıralaması. Her sütun, kalın yazılı rakam üzerinde yapılan bir kararlı geçişten sonraki listedir: önce son rakam, sonra orta rakam, sonra ilk rakam. Orta rakam geçişinden sonra liste son iki rakama göre sıralıdır ve üçüncü geçişten sonra sıralıdır.
+Üç basamaklı on sayı üzerinde 10 tabanında taban sıralaması. Her sütun, kalın yazılı basamak üzerinde yapılan bir kararlı geçişten sonraki listedir: önce son basamak, sonra orta basamak, sonra ilk basamak. Orta basamak geçişinden sonra liste son iki basamağa göre sıralıdır ve üçüncü geçişten sonra sıralıdır.
 :::
 
 ```go file=examples/D12/sorting/sorting.go region=radix-sort
@@ -90,7 +90,7 @@ func RadixSort(a []int, base, d int) []int {
 }
 ```
 
-Taban serbestçe seçilir. $b = n$ ile $\{0, \dots, n^c - 1\}$ kümesindeki anahtarlar $c$ rakamlıdır ve taban sıralaması $O(cn)$ adımda çalışır. Yani $n$'nin sabit bir kuvvetiyle sınırlı $n$ tam sayı, doğrusal zamanda sıralanabilir. Böyle bir tam sayı $c \log_2 n$ bittir ve RAM'in bir kelimesi en az $\log_2 n$ bittir (@def:amz-word-ram), dolayısıyla tam sayı en çok $c$ kelimeyi doldurur. Bölüm 10, bir dizginin soneklerini sıralayan bir algoritmanın her geçişinde bunu kullanır.
+Taban serbestçe seçilir. $b = n$ ile $\{0, \dots, n^c - 1\}$ kümesindeki anahtarlar $c$ basamaklıdır ve taban sıralaması $O(cn)$ adımda çalışır. Yani $n$'nin sabit bir kuvvetiyle sınırlı $n$ tam sayı, doğrusal zamanda sıralanabilir. Böyle bir tam sayı $c \log_2 n$ bittir ve RAM'in bir kelimesi en az $\log_2 n$ bittir (@def:amz-word-ram), dolayısıyla tam sayı en çok $c$ kelimeyi doldurur. Bölüm 10, bir dizginin soneklerini sıralayan bir algoritmanın her geçişinde bunu kullanır.
 
 ## Kova sıralaması
 

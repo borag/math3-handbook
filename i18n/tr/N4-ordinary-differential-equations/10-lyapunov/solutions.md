@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:lyap-gradient-hamiltonian
 1. Birincisi $V = x_1^2 + 2 x_2^2$ fonksiyonunun gradyan sistemidir. İkincisi değildir, çünkü $\partial f_1 / \partial x_2 = 1$ ve $\partial f_2 / \partial x_1 = -1$. O, $H = \frac12 (x_1^2 + x_2^2)$ fonksiyonunun Hamilton sistemidir.
 2. $H = \frac12 x_2^2 + \frac12 x_1^2 - \frac13 x_1^3$ için $\partial H / \partial x_2 = x_2$ ve $-\partial H / \partial x_1 = -x_1 + x_1^2$ olur. Denge noktaları $\mathbf{0}$ ve $(1, 0)$'dır. $\mathbf{0}$'da Hesse matrisi $I$'dır, yani kesin bir minimumdur ve $\mathbf{0}$ kararlıdır. $(1, 0)$'da Hesse matrisi $\operatorname{diag}(-1, 1)$'dir ve $u = x_1 - 1$ ile doğrusallaştırma $u' = x_2$, $x_2' = u$ olur; özdeğerler $\pm 1$'dir, bu yüzden $(1, 0)$ kararsızdır.
-3. Hayır. Doğrusallaştırma, Hesse matrisinin eksisidir; bu simetrik bir matristir ve özdeğerleri gerçeldir.
+3. Hayır. Doğrusallaştırma, Hesse matrisinin eksisidir; bu simetrik bir matristir ve özdeğerleri gerçektir.
 :::
 
 ::: answer chk:lyap-instability

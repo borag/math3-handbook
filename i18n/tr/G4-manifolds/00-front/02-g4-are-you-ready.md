@@ -26,7 +26,7 @@ Bu test, bu kitabın G1 Topoloji, A2 İleri Doğrusal Cebir ve N2 Çok Değişke
 
 ## Türevler
 
-9. $F(x, y) = (x^2 - y^2, 2xy)$ olsun. Ters fonksiyon teoremi, $\mathbb{R}^2$'nin hangi noktalarında $F$ için bir yerel ters verir? $F$, $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde bire bir midir?
+9. $F(x, y) = (x^2 - y^2, 2xy)$ olsun. Ters fonksiyon teoremi, $\mathbb{R}^2$'nin hangi noktalarında $F$ için bir yerel ters verir? $F$, $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde birebir midir?
 10. 6'nın $f(x, y, z) = x^2 + 2y^2 + 3z^2$ için bir regüler değer olduğunu gösterin. $f = 6$ seviye kümesinin $(1, 1, 1)$ noktasındaki teğet düzlemini bulun.
 
 ## İntegraller ve formlar

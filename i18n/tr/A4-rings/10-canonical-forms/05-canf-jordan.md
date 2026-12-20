@@ -9,7 +9,7 @@ reviewed_by: ""
 Karakteristik polinom doğrusal çarpanlara ayrıldığında her elemanter bölen bir $(x - \lambda)^e$ kuvvetidir ve her $F[x]/((x - \lambda)^e)$ toplam teriminin, $x$'in bir Jordan bloğu olarak etki ettiği bir tabanı vardır. Bu, A2, Bölüm 6'daki Jordan biçimini yapı teoreminden verir.
 
 ::: theorem thm:canf-jordan (Elemanter bölenlerden Jordan biçimi)
-$A$, bir $F$ cismi üzerinde $n \times n$ bir matris olsun ve $\chi_A$, $F$ üzerinde doğrusal çarpanlara ayrılsın. O zaman $A$'nın her elemanter böleni, bir özdeğer $\lambda$ ve bir $e \geq 1$ için $(x - \lambda)^e$ biçimindedir. $A$, her $(x - \lambda)^e$ elemanter böleni için bir tane olmak üzere $J_e(\lambda)$ [[jordan-block|Jordan bloklarının]] direkt toplamına benzerdir. Bu tür iki direkt toplam, ancak ve ancak blokları sıra farkı dışında aynıysa benzerdir.
+$A$, bir $F$ cismi üzerinde $n \times n$ bir matris olsun ve $\chi_A$, $F$ üzerinde doğrusal çarpanlara ayrılsın. O zaman $A$'nın her elemanter böleni, bir özdeğer $\lambda$ ve bir $e \geq 1$ için $(x - \lambda)^e$ biçimindedir. $A$, her $(x - \lambda)^e$ elemanter böleni için bir tane olmak üzere $J_e(\lambda)$ [[jordan-block|Jordan bloklarının]] direkt toplamına benzerdir. Bu tür iki direkt toplam, ancak ve ancak blokları sıra farkıyla aynıysa benzerdir.
 :::
 
 ::: proof

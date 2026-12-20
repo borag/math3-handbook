@@ -9,20 +9,20 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:ccs-revolution
-1. $s = \pi/2$ için profilin hız vektörü $(\varphi', \psi') = (-\frac12, \frac{\sqrt3}{2})$'dir. Bu vektörün $(0, 1)$ eksen doğrultusuyla yaptığı açının kosinüsü $\frac{\sqrt3}{2}$'dir, bu yüzden açı $\pi/6$'dır.
+1. $s = \pi/2$ için profilin hız vektörü $(\varphi', \psi') = (-\frac12, \frac{\sqrt3}{2})$'dir. Bu vektörün $(0, 1)$ eksen yönüyle yaptığı açının kosinüsü $\frac{\sqrt3}{2}$'dir, bu yüzden açı $\pi/6$'dır.
 2. Uçlar $s = \pm\operatorname{arsinh} 1$ noktalarındadır ve orada $\varphi = \cosh(\operatorname{arsinh} 1) = \sqrt{1 + 1} = \sqrt2$ olur.
 3. $z \ge 0$ olan yarım, $\pi/2 \le v < \pi$ olan kısımdır. Orada $x = \sin v$ ve $\cos v = -\sqrt{1 - x^2}$ olur. Ayrıca $\tan\frac{v}{2} = (1 - \cos v)/\sin v = (1 + \sqrt{1 - x^2})/x$ ve bunun logaritması $\operatorname{arcosh}(1/x)$'tir, çünkü $\operatorname{arcosh} y = \log(y + \sqrt{y^2 - 1})$.
 :::
 
 ::: answer chk:ccs-minding
-1. Kuzey kutbundan çıkan geodezikler meridyenlerdir ve $\rho$ kutuptan olan açıdır. Nokta $(\sin\rho\cos\theta, \ \sin\rho\sin\theta, \ \cos\rho)$ biçimindedir ve metrik $d\rho^2 + \sin^2\rho\,d\theta^2$'dir. Yani $\sqrt{G} = \sin\rho$ olur. Bu, @eq:ccs-polar-metric denkleminin $K = 1$ durumudur.
+1. Kuzey kutbundan çıkan jeodezikler meridyenlerdir ve $\rho$ kutuptan olan açıdır. Nokta $(\sin\rho\cos\theta, \ \sin\rho\sin\theta, \ \cos\rho)$ biçimindedir ve metrik $d\rho^2 + \sin^2\rho\,d\theta^2$'dir. Yani $\sqrt{G} = \sin\rho$ olur. Bu, @eq:ccs-polar-metric denkleminin $K = 1$ durumudur.
 2. Yarıçapı $2$ olan kürenin $K = \frac14$, birim kürenin $K = 1$ değerindedir. Theorema Egregium gereğince bir izometri $K$'yi korur.
 3. Çember, kutupsal koordinatlarda $\rho = \text{sabit}$ eğrisidir ve uzunluğu $\int_0^{2\pi} \sqrt{G}\,d\theta = 2\pi\sinh\rho$'dur. Bu, düzlemdeki $2\pi\rho$ uzunluğundan büyüktür.
 :::
 
 ::: answer chk:ccs-hyperbolic-plane
 1. Doğru parçası üzerinde $v = 1$ olur, bu yüzden uzunluğu $\int_0^a du = a$'dır.
-2. Merkez $(c, 0)$ iki noktaya da aynı uzaklıktadır, bu yüzden $c = 1$ olur. Geodezik, $(u - 1)^2 + v^2 = 2$ yarım çemberidir.
+2. Merkez $(c, 0)$ iki noktaya da aynı uzaklıktadır, bu yüzden $c = 1$ olur. Jeodezik, $(u - 1)^2 + v^2 = 2$ yarım çemberidir.
 3. Alan $\pi - (\frac{\pi}{2} + \frac{\pi}{4} + \frac{\pi}{6}) = \pi - \frac{11\pi}{12} = \frac{\pi}{12}$'dir.
 :::
 
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ccs-hilbert
-1. Dördü de sağlanmaz. Koşul 3 için, $p \ne \mathbf{0}$ noktasından orijine doğru giden geodezik orijinde duran bir doğru parçasıdır, bu yüzden her $p$ için $\exp_p$ bütün $T_pS$ üzerinde tanımlı değildir.
+1. Dördü de sağlanmaz. Koşul 3 için, $p \ne \mathbf{0}$ noktasından orijine doğru giden jeodezik orijinde duran bir doğru parçasıdır, bu yüzden her $p$ için $\exp_p$ bütün $T_pS$ üzerinde tanımlı değildir.
 2. $\theta$ sabit olsaydı $\theta_{uv} = 0$ olurdu, oysa $0 < \theta < \pi$ için $\sin\theta > 0$'dır.
 3. $\mathbf{x}$ bir difeomorfizmadır, bu yüzden $\mathbf{x}^{-1}$ süreklidir ve kompakt dairesi $\mathbb{R}^2$'nin kompakt bir kümesine gönderir. Kompakt küme sınırlıdır, dolayısıyla bir karenin içinde kalır.
 :::
@@ -74,16 +74,16 @@ $$ \int_0^\infty \pi e^{-2s}\sqrt{1 - e^{-2s}}\,ds = \frac{\pi}{2}\int_0^1 \sqrt
 2. Evirme $w = 1/\bar z$'dir. $z = 1 + iy$ için $w = (1 + iy)/(1 + y^2)$ olur ve
 $$ \Big\lvert w - \frac12 \Big\rvert^2 = \frac{(1 - y^2)^2 + 4y^2}{4(1 + y^2)^2} = \frac14 . $$
 $y > 0$ için $w$ noktasında $\operatorname{Im} w > 0$ olur ve yarım çemberin her noktası bir $y > 0$ değerinden gelir.
-3. $1$ kadar öteleme $u = 0$ geodezik doğrusunu $u = 1$ doğrusuna götürür, bu yüzden Madde 2'ye göre $\lvert z - \frac12 \rvert = \frac12$ yarım çemberi bir geodezik taşır. $2r$ ile homoteti onu merkezi $r$, yarıçapı $r$ olan yarım çembere götürür ve $a - r$ kadar öteleme merkezi $a$'ya taşır.
+3. $1$ kadar öteleme $u = 0$ jeodezik doğrusunu $u = 1$ doğrusuna götürür, bu yüzden Madde 2'ye göre $\lvert z - \frac12 \rvert = \frac12$ yarım çemberi bir jeodezik taşır. $2r$ ile homoteti onu merkezi $r$, yarıçapı $r$ olan yarım çembere götürür ve $a - r$ kadar öteleme merkezi $a$'ya taşır.
 :::
 
 ::: solution exr:ccs-distance
 1. $\boldsymbol{\alpha} = (u, v)$ olsun ve $[a, b]$ üzerinde yazalım. O zaman
 $$ \int_a^b \frac{\sqrt{u'^2 + v'^2}}{v}\,dt \ge \int_a^b \frac{\lvert v' \rvert}{v}\,dt \ge \Big\lvert \int_a^b \frac{v'}{v}\,dt \Big\rvert = \log 2 . $$
 Eşitlik $u' = 0$ ve $v' \ge 0$ için, yani düşey doğru parçasında sağlanır.
-2. Geodezik, merkezi $(1, 0)$ ve yarıçapı $\sqrt2$ olan yarım çemberdir (@chk:ccs-hyperbolic-plane). $u = 1 + \sqrt2\cos\phi$ ve $v = \sqrt2\sin\phi$ ile noktalar $\phi = 3\pi/4$ ve $\phi = \pi/4$ değerlerindedir. Uzunluk elemanı $d\phi/\sin\phi$'dir, bu yüzden uzunluk
+2. Jeodezik, merkezi $(1, 0)$ ve yarıçapı $\sqrt2$ olan yarım çemberdir (@chk:ccs-hyperbolic-plane). $u = 1 + \sqrt2\cos\phi$ ve $v = \sqrt2\sin\phi$ ile noktalar $\phi = 3\pi/4$ ve $\phi = \pi/4$ değerlerindedir. Uzunluk elemanı $d\phi/\sin\phi$'dir, bu yüzden uzunluk
 $$ \Big[ \log\tan\frac{\phi}{2} \Big]_{\pi/4}^{3\pi/4} = \log\frac{\tan(3\pi/8)}{\tan(\pi/8)} = \log\frac{\sqrt2 + 1}{\sqrt2 - 1} = 2\log(1 + \sqrt2) \approx 1.763 . $$
-Yatay doğru parçasının uzunluğu $2$'dir, yani daha uzundur. Geodezik daha büyük $v$ değerlerine çıkar ve orada uzunluklar daha küçüktür.
+Yatay doğru parçasının uzunluğu $2$'dir, yani daha uzundur. Jeodezik daha büyük $v$ değerlerine çıkar ve orada uzunluklar daha küçüktür.
 :::
 
 ::: solution exr:ccs-spindle-axis
@@ -93,16 +93,16 @@ Yatay doğru parçasının uzunluğu $2$'dir, yani daha uzundur. Geodezik daha b
 :::
 
 ::: solution exr:ccs-angle-sum
-1. $A$ ve $B$'den geçen geodezik $u = 0$ doğrusudur. $A$ ve $C$'den geçen yarım çemberin merkezi $u = \frac12$ orta dikmesi üzerindedir, bu yüzden merkezi $(\frac12, 0)$, yarıçapı $\frac{\sqrt5}{2}$'dir. $B$ ve $C$'den geçen yarım çemberin merkezi $(c, 0)$ için $c^2 + 4 = (1 - c)^2 + 1$ olur, yani $c = -1$ ve yarıçap $\sqrt5$'tir.
-2. Bir yarım çemberin teğeti yarıçapa diktir ve $\mathbb{H}$ içindeki açılar Öklid açılarıdır. $A$'da yarıçap $(-\frac12, 1)$'dir, $C$ tarafındaki kenarın doğrultusu $(1, \frac12)$, $B$ tarafındaki kenarın doğrultusu $(0, 1)$'dir. Açının kosinüsü $\frac12/\sqrt{5/4} = 1/\sqrt5$'tir, yani açı $\arctan 2$'dir. $B$'de doğrultular $(0, -1)$ ve $(2, -1)$'dir ve kosinüs aynıdır. $C$'de doğrultular $(-1, \frac12)$ ve $(-1, 2)$'dir ve kosinüs $2/(\frac{\sqrt5}{2}\sqrt5) = \frac45$'tir.
+1. $A$ ve $B$'den geçen jeodezik $u = 0$ doğrusudur. $A$ ve $C$'den geçen yarım çemberin merkezi $u = \frac12$ orta dikmesi üzerindedir, bu yüzden merkezi $(\frac12, 0)$, yarıçapı $\frac{\sqrt5}{2}$'dir. $B$ ve $C$'den geçen yarım çemberin merkezi $(c, 0)$ için $c^2 + 4 = (1 - c)^2 + 1$ olur, yani $c = -1$ ve yarıçap $\sqrt5$'tir.
+2. Bir yarım çemberin teğeti yarıçapa diktir ve $\mathbb{H}$ içindeki açılar Öklid açılarıdır. $A$'da yarıçap $(-\frac12, 1)$'dir, $C$ tarafındaki kenarın yönü $(1, \frac12)$, $B$ tarafındaki kenarın yönü $(0, 1)$'dir. Açının kosinüsü $\frac12/\sqrt{5/4} = 1/\sqrt5$'tir, yani açı $\arctan 2$'dir. $B$'de yönler $(0, -1)$ ve $(2, -1)$'dir ve kosinüs aynıdır. $C$'de yönler $(-1, \frac12)$ ve $(-1, 2)$'dir ve kosinüs $2/(\frac{\sqrt5}{2}\sqrt5) = \frac45$'tir.
 3. $\alpha = \arctan 2$ olsun. O zaman $\tan 2\alpha = 4/(1 - 4) = -\frac43$, yani $2\alpha = \pi - \arctan\frac43$. Ayrıca $\arccos\frac45 = \arctan\frac34$. Alan
 $$ \pi - 2\alpha - \arctan\frac34 = \arctan\frac43 - \arctan\frac34 = \arctan\frac{4/3 - 3/4}{1 + 1} = \arctan\frac{7}{24} \approx 0.284 . $$
 :::
 
 ::: solution exr:ccs-minding-explicit
 1. $w(s) = \tanh s + i\operatorname{sech} s$ olsun. O zaman $\lvert w \rvert = 1$ ve $w' = \operatorname{sech}^2 s - i\operatorname{sech} s\tanh s = -i\operatorname{sech} s\,w$ olur. Yani $dz = e^t w\,(dt - i\operatorname{sech} s\,ds)$ ve $\lvert dz \rvert^2 = e^{2t}(dt^2 + \operatorname{sech}^2 s\,ds^2)$ bulunur. $v = \operatorname{Im} z = e^t\operatorname{sech} s$ ile $\lvert dz \rvert^2/v^2 = \cosh^2 s\,dt^2 + ds^2$ elde edilir ve $dt = C\,d\theta$'dır.
-2. Bir meridyenin $t$ değeri sabittir, bu yüzden $\lvert z \rvert = e^t$ yarım çemberinin bir yayına, yani bir geodeziğe gider. Bir paralelin $s$ değeri sabittir, bu yüzden orijinden çıkan bir ışının bir parçasına gider. En dar çember olan $s = 0$ paraleli $u = 0$ doğrusuna gider. $z$ noktası $t = \log\lvert z \rvert$ ve $w = z/\lvert z \rvert$ değerlerini belirler, bu yüzden dönüşüm $0 \le t < 2\pi C$ üzerinde bire birdir. $\theta = 0$ ve $\theta = 2\pi$ noktalarında $z(s, 2\pi) = e^{2\pi C}z(s, 0)$ olur.
-3. $(0, 1)$'den geçen geodezikler $u = 0$ doğrusu ve $(0, 1)$'den geçen yarım çemberlerdir. Bunlardan ikisi yalnızca $(0, 1)$'de kesişir, $\mathbb{H}$'nin her noktası birinin üzerindedir ve hepsi her $t$ için tanımlıdır. Yani $(0, 1)$'de $\exp$ bire bir ve örtendir, geodezik kutupsal koordinatlar $(\rho, \phi)$ her $\rho > 0$ için vardır ve metrik, @eq:ccs-polar-metric eşitliğindeki $d\rho^2 + \sinh^2\rho\,d\phi^2$'dir. $(s, \theta) \mapsto (\rho, \phi) = (s, C\theta)$ dönüşümü bir yerel izometridir. $2\pi C \le 2\pi$ olduğunda $0 \le \theta < 2\pi$ üzerinde bire birdir; bu, bütün koni türleri için geçerlidir, çünkü onların $C < 1$ değeri vardır. Görüntü, $(0, 1)$ etrafında $2\pi C$ açılı bir daire dilimidir ve iki kenarı $(0, 1)$ etrafında bir dönmeyle yapıştırılır.
+2. Bir meridyenin $t$ değeri sabittir, bu yüzden $\lvert z \rvert = e^t$ yarım çemberinin bir yayına, yani bir jeodeziğe gider. Bir paralelin $s$ değeri sabittir, bu yüzden orijinden çıkan bir ışının bir parçasına gider. En dar çember olan $s = 0$ paraleli $u = 0$ doğrusuna gider. $z$ noktası $t = \log\lvert z \rvert$ ve $w = z/\lvert z \rvert$ değerlerini belirler, bu yüzden dönüşüm $0 \le t < 2\pi C$ üzerinde birebirdir. $\theta = 0$ ve $\theta = 2\pi$ noktalarında $z(s, 2\pi) = e^{2\pi C}z(s, 0)$ olur.
+3. $(0, 1)$'den geçen jeodezikler $u = 0$ doğrusu ve $(0, 1)$'den geçen yarım çemberlerdir. Bunlardan ikisi yalnızca $(0, 1)$'de kesişir, $\mathbb{H}$'nin her noktası birinin üzerindedir ve hepsi her $t$ için tanımlıdır. Yani $(0, 1)$'de $\exp$ birebir ve örtendir, jeodezik kutupsal koordinatlar $(\rho, \phi)$ her $\rho > 0$ için vardır ve metrik, @eq:ccs-polar-metric eşitliğindeki $d\rho^2 + \sinh^2\rho\,d\phi^2$'dir. $(s, \theta) \mapsto (\rho, \phi) = (s, C\theta)$ dönüşümü bir yerel izometridir. $2\pi C \le 2\pi$ olduğunda $0 \le \theta < 2\pi$ üzerinde birebirdir; bu, bütün koni türleri için geçerlidir, çünkü onların $C < 1$ değeri vardır. Görüntü, $(0, 1)$ etrafında $2\pi C$ açılı bir daire dilimidir ve iki kenarı $(0, 1)$ etrafında bir dönmeyle yapıştırılır.
 :::
 
 ::: solution exr:ccs-codazzi-lines
@@ -113,8 +113,8 @@ $$ \frac{2\bar G\,(k_2)_{\bar u}}{k_1 - k_2} = 2(2 + \cos\bar u)^2 \cdot \frac{-
 :::
 
 ::: solution exr:ccs-net-angles
-1. $\mathbf{x}(u_1, v_1)$ noktasında iki kenar $\mathbf{x}_u$ ve $\mathbf{x}_v$ doğrultularında çıkar ve aralarındaki açı $\theta_{11}$'dir. $\mathbf{x}(u_2, v_1)$ noktasında $-\mathbf{x}_u$ ve $\mathbf{x}_v$ doğrultularında çıkarlar ve açı $\pi - \theta_{21}$'dir. $\mathbf{x}(u_2, v_2)$ noktasında doğrultular $-\mathbf{x}_u$ ve $-\mathbf{x}_v$'dir ve açı $\theta_{22}$'dir, $\mathbf{x}(u_1, v_2)$ noktasında ise doğrultular $\mathbf{x}_u$ ve $-\mathbf{x}_v$'dir ve açı $\pi - \theta_{12}$'dir.
-2. Toplam $2\pi + \theta_{11} - \theta_{21} + \theta_{22} - \theta_{12} = 2\pi + A$'dır. Düzlemde toplam $2\pi$'dir. $K = -1$ olan bir yüzeyde kenarları geodezik olan bir dörtgenin toplamı $2\pi - A$'dır, bu yüzden ağın kenarları geodezik değildir.
+1. $\mathbf{x}(u_1, v_1)$ noktasında iki kenar $\mathbf{x}_u$ ve $\mathbf{x}_v$ yönlerinde çıkar ve aralarındaki açı $\theta_{11}$'dir. $\mathbf{x}(u_2, v_1)$ noktasında $-\mathbf{x}_u$ ve $\mathbf{x}_v$ yönlerinde çıkarlar ve açı $\pi - \theta_{21}$'dir. $\mathbf{x}(u_2, v_2)$ noktasında yönler $-\mathbf{x}_u$ ve $-\mathbf{x}_v$'dir ve açı $\theta_{22}$'dir, $\mathbf{x}(u_1, v_2)$ noktasında ise yönler $\mathbf{x}_u$ ve $-\mathbf{x}_v$'dir ve açı $\pi - \theta_{12}$'dir.
+2. Toplam $2\pi + \theta_{11} - \theta_{21} + \theta_{22} - \theta_{12} = 2\pi + A$'dır. Düzlemde toplam $2\pi$'dir. $K = -1$ olan bir yüzeyde kenarları jeodezik olan bir dörtgenin toplamı $2\pi - A$'dır, bu yüzden ağın kenarları jeodezik değildir.
 3. Dış açılar, iç açıların $\pi$'ye tümleyenleridir ve toplamları $4\pi - (2\pi + A) = 2\pi - A$'dır, ayrıca $\iint K\,dA = -A$'dır. Böylece $\oint \kappa_g\,ds - A + 2\pi - A = 2\pi$ olur ve $\oint \kappa_g\,ds = 2A$ bulunur.
 :::
 
@@ -160,7 +160,7 @@ example (a b c d : ℝ) (ha : 0 < a) (ha' : a < Real.pi) (hb : 0 < b) (hb' : b <
 
 ::: solution exr:ccs-beltrami-source
 1. $u = 0$ doğrusu $\gamma$'nın merkezinden geçer, bu yüzden $\gamma$'yı $(0, 1)$ noktasında dik açıyla keser. $(0, 1)$ noktasından $P$'ye onun boyunca uzaklık, @exr:ccs-distance gereğince $\log(e^\delta/1) = \delta$'dır.
-2. Geodezik, $P$ ve $(1, 0)$'dan geçen ve merkezi $u$ ekseni üzerinde $(c, 0)$ olan bir yarım çemberdir. O zaman $(1 - c)^2 = c^2 + e^{2\delta}$ olur, yani $c = (1 - e^{2\delta})/2 < 0$. $P$'deki yarıçapın doğrultusu $(\lvert c \rvert, e^\delta)$'dir ve $(1, 0)$'a doğru teğetin doğrultusu $(e^\delta, -\lvert c \rvert)$'dir. Bunun aşağı doğru düşeyle yaptığı $\Delta$ açısı için $\tan\Delta = e^\delta/\lvert c \rvert = 2/(e^\delta - e^{-\delta}) = 1/\sinh\delta$ olur. $t = e^{-\delta}$ ile $\tan 2\arctan t = 2t/(1 - t^2) = 1/\sinh\delta$ de aynıdır, yani $\tan\frac{\Delta}{2} = e^{-\delta}$. $P$'den geçen ve aşağı doğru düşeyle daha küçük açı yapan geodezikler $\gamma$'yı keser, daha büyük açı yapanlar kesmez.
+2. Jeodezik, $P$ ve $(1, 0)$'dan geçen ve merkezi $u$ ekseni üzerinde $(c, 0)$ olan bir yarım çemberdir. O zaman $(1 - c)^2 = c^2 + e^{2\delta}$ olur, yani $c = (1 - e^{2\delta})/2 < 0$. $P$'deki yarıçapın yönü $(\lvert c \rvert, e^\delta)$'dir ve $(1, 0)$'a doğru teğetin yönü $(e^\delta, -\lvert c \rvert)$'dir. Bunun aşağı doğru düşeyle yaptığı $\Delta$ açısı için $\tan\Delta = e^\delta/\lvert c \rvert = 2/(e^\delta - e^{-\delta}) = 1/\sinh\delta$ olur. $t = e^{-\delta}$ ile $\tan 2\arctan t = 2t/(1 - t^2) = 1/\sinh\delta$ de aynıdır, yani $\tan\frac{\Delta}{2} = e^{-\delta}$. $P$'den geçen ve aşağı doğru düşeyle daha küçük açı yapan jeodezikler $\gamma$'yı keser, daha büyük açı yapanlar kesmez.
 3. @ex:ccs-pseudosphere-map gereğince psödoküre, $\mathbb{H}$'nin $v > 1$ bölgesine karşılık gelir ve bu bölge bütün düzlemin bir parçasıdır. $\Phi$ dönüşümü her $k$ tam sayısı için $\Phi(u + 2\pi k, v) = \Phi(u, v)$ eşitliğini sağlar, bu yüzden psödokürenin her noktası bu bölgenin sonsuz çok noktasına karşılık gelir.
 :::
 
@@ -173,7 +173,7 @@ example (a b c d : ℝ) (ha : 0 < a) (ha' : a < Real.pi) (hb : 0 < b) (hb' : b <
 ::: solution exr:ccs-hilbert-source
 1. Adım 1 ve Adım 2 yalnızca birinci temel formu kullanır; @thm:ccs-hadamard ve @eq:ccs-polar-metric üzerinden gider. Adım 3, $\mathbb{R}^3$ içine dönüşümü kullanır: asimptotik eğriler ikinci temel formdan gelir ve @lem:ccs-global-net lemması onlara ihtiyaç duyar. Adım 4, bu ağ için @prop:ccs-net-area önermesini kullanır. $\mathbb{H}$ düzlemi $K = -1$ ile tamdır (@thm:ccs-hyperbolic-geodesics) ve asimptotik ağı yoktur, bu yüzden ispat Adım 3'te durur.
 2. Haritaları pürüzsüz olan, @def:rsf-regular-surface anlamında regüler bir yüzey ister. İspat, haritaların türevlerini Codazzi-Mainardi denklemlerinde ve $K$ formüllerinde yalnızca sabit bir mertebeye kadar kullanır.
-3. Meridyenler yay uzunluğu $s$ olan geodeziklerdir ve $s_1$ paralelinden çıkan bir meridyen, $s_1$ uzunluğundan sonra $s = 0$ kenarına ulaşır. Yani her $p$ için, $p$'den meridyen boyunca aşağı giden geodezik her $t$ için tanımlı değildir, @thm:ccs-hopf-rinow teoremindeki Koşul 3 sağlanmaz ve psödoküre tam değildir. @exr:ccs-pseudosphere-net gereğince $k_m = -1/\sqrt{V^2 - 1}$ asli eğriliği kenarda $-\infty$'a gider. Regüler bir yüzeyde asli eğrilikler, @prop:gcv-principal-from-kh gereğince süreklidir, bu yüzden her noktanın yakınında sınırlıdır. Yani hiçbir regüler yüzey psödoküreyi ve onun bir kenar noktasını birlikte içermez.
+3. Meridyenler yay uzunluğu $s$ olan jeodeziklerdir ve $s_1$ paralelinden çıkan bir meridyen, $s_1$ uzunluğundan sonra $s = 0$ kenarına ulaşır. Yani her $p$ için, $p$'den meridyen boyunca aşağı giden jeodezik her $t$ için tanımlı değildir, @thm:ccs-hopf-rinow teoremindeki Koşul 3 sağlanmaz ve psödoküre tam değildir. @exr:ccs-pseudosphere-net gereğince $k_m = -1/\sqrt{V^2 - 1}$ asli eğriliği kenarda $-\infty$'a gider. Regüler bir yüzeyde asli eğrilikler, @prop:gcv-principal-from-kh gereğince süreklidir, bu yüzden her noktanın yakınında sınırlıdır. Yani hiçbir regüler yüzey psödoküreyi ve onun bir kenar noktasını birlikte içermez.
 :::
 
 ::: solution exr:ccs-flat-torus-source

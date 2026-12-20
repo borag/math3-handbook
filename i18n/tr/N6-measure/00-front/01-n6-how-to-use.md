@@ -34,7 +34,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 ## Bu kitap kimler için
 
-Kitap, N2 Çok Değişkenli Analiz ve G1 Topoloji'yi bitirmiş, üniversitenin üçüncü yılındaki öğrenciler içindir. Kendi başına öğrenen ve ölçü teorisini tam ispatlarla ve çok sayıda resimle isteyen yetişkinler için de yazılmıştır. Ölçü teorisi kuru olmakla tanınır ve bu kitap öyle olmamaya özen gösterir: her yeni fikir önce bir resimde ya da küçük bir örnekte gösterilir. P3 Olasılık Kuramı ve N7 Fonksiyonel Analiz bu kitaptan başlar. N8 Fourier Analizi, N16 Ergodik Teori ve N20 Geometrik Ölçü Teorisi bu kitabı kullanır.
+Kitap, N2 Çok Değişkenli Analiz ve G1 Topoloji'yi bitirmiş, üniversitenin üçüncü yılındaki öğrenciler içindir. Kendi başına öğrenen ve ölçü teorisini tam ispatlarla ve çok sayıda resimle isteyen yetişkinler için de yazılmıştır. Ölçü teorisi kuru olmakla tanınır ve bu kitap öyle olmamaya özen gösterir: her yeni fikir önce bir resimde ya da küçük bir örnekte gösterilir. P3 Olasılık Teorisi ve N7 Fonksiyonel Analiz bu kitaptan başlar. N8 Fourier Analizi, N16 Ergodik Teori ve N20 Geometrik Ölçü Teorisi bu kitabı kullanır.
 
 N1'den Riemann integralini, has olmayan integralleri ve düzgün yakınsaklığı; N2'den bir kutu üzerinde integrali, kutu üzerinde Fubini teoremini ve değişken değiştirme teoremini bilmeniz gerekir. N3'ten metrik uzayları, kompakt kümeleri ve Cantor kümesini, normlu uzayları ve Banach uzaylarını, sınırlı değişimli fonksiyonları ve N3, Bölüm 13'teki sıfır ölçülü kümeleri ve Lebesgue ölçütünü bilmeniz gerekir. G1'den kompakt ve yerel kompakt uzayları ve Urysohn lemmasını, F1'den sayılabilir ve sayılamaz kümeleri bilmeniz gerekir. A1'den determinantları ve Bölüm 11'in kullandığı elemanter matrisleri bilmeniz gerekir. Önce @sec:n6-are-you-ready testini çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten F1, N1, N2, N3 ya da G1 kısmını belirtir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
@@ -73,7 +73,7 @@ Kesim I, Bölüm 1 ile 3, ölçüleri kurar. Bölüm 1, Riemann integralinin ner
 
 Kitabı sırayla okuyabilirsiniz. Bölüm 1 ile 6 çekirdektir ve her yol onlarla başlar. Aşağıdaki yollar, ardından okuyacağınız kitap için bölümler ekler.
 
-- P3 Olasılık Kuramı'na: çekirdek, sonra Bölüm 7, 8 ve 9, “Bağlantı” kısımlarıyla birlikte.
+- P3 Olasılık Teorisi'ne: çekirdek, sonra Bölüm 7, 8 ve 9, “Bağlantı” kısımlarıyla birlikte.
 - N7 Fonksiyonel Analiz'e: çekirdek, sonra Bölüm 7, 8, 9 ve 12.
 - Harmonik analize ve kısmi diferansiyel denklemlere: çekirdek, sonra Bölüm 7, 8, 10 ve 11.
 - Geometrik ölçü teorisine ve fraktallara: çekirdek, sonra Bölüm 7, 8, 10, 11 ve 13.

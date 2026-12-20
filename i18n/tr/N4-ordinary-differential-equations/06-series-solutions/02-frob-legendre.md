@@ -101,7 +101,7 @@ Sol taraf, çarpım kuralına göre $(1 - t^2)(P_n' P_m - P_m' P_n)$ ifadesinin 
 
 Rodrigues formülü ve kısmi integrasyonla normlar bulunur:
 $$ \int_{-1}^{1} P_n(t)^2 \, dt = \frac{2}{2n + 1} , $$ {#eq:frob-legendre-norm}
-bunu @exr:frob-legendre-norm alıştırmasında göreceksiniz. A2'nin diliyle $P_n$'ler, $\langle f, g \rangle = \int_{-1}^1 f g \, dt$ iç çarpımı için polinomların ortogonal bir tabanıdır. $P_n$'nin derecesi $n$ olduğundan ve daha düşük dereceli bütün polinomlara ortogonal olduğundan, $P_n$'ler sabit çarpanlar dışında $1, t, t^2, \dots$ dizisinden Gram-Schmidt yöntemiyle elde edilir. $N$ dereceli bir $f$ polinomu, $c_n = \frac{2n + 1}{2} \int_{-1}^1 f P_n \, dt$ olmak üzere $\sum_{n \le N} c_n P_n$ biçimindedir.
+bunu @exr:frob-legendre-norm alıştırmasında göreceksiniz. A2'nin diliyle $P_n$'ler, $\langle f, g \rangle = \int_{-1}^1 f g \, dt$ iç çarpımı için polinomların ortogonal bir tabanıdır. $P_n$'nin derecesi $n$ olduğundan ve daha düşük dereceli bütün polinomlara ortogonal olduğundan, $P_n$'ler sabit çarpanlar farkıyla $1, t, t^2, \dots$ dizisinden Gram-Schmidt yöntemiyle elde edilir. $N$ dereceli bir $f$ polinomu, $c_n = \frac{2n + 1}{2} \int_{-1}^1 f P_n \, dt$ olmak üzere $\sum_{n \le N} c_n P_n$ biçimindedir.
 
 ::: check chk:frob-legendre
 1. @eq:frob-legendre-recurrence bağıntısını kullanarak $a_1 = 1$ değerinden $P_3$'ü bulun ve normalleştirin.

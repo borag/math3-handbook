@@ -14,7 +14,7 @@ Nagell-Lutz testi burulma alt grubunu sonlu bir listeyle üstten sınırlar. Son
 $E$, $a_i \in \mathbb{Z}$ olan bir $[a_1, a_2, a_3, a_4, a_6]$ Weierstrass denklemiyle verilsin ve $p$ bir asal olsun. Katsayıların $p$ modülündeki kalanlarının oluşturduğu $[\tilde{a}_1, \tilde{a}_2, \tilde{a}_3, \tilde{a}_4, \tilde{a}_6]$ denklemiyle $\mathbb{F}_p$ üzerinde verilen $\tilde{E}$ eğrisine **indirgenmiş eğri** (reduced curve), yani $E$'nin $p$ modülünde indirgemesi denir. $P \in E(\mathbb{Q})$ için $P = [X : Y : Z]$ yazın; burada $X$, $Y$, $Z$ en büyük ortak böleni 1 olan tam sayılardır. $P$'nin indirgemesi $\tilde{P} = [\tilde{X} : \tilde{Y} : \tilde{Z}]$ noktasıdır.
 :::
 
-$(X, Y, Z)$ üçlüsü işaret farkı dışında tektir ve kalanlarının hepsi birden 0 değildir, bu yüzden $\tilde{P}$, $\mathbb{F}_p$ üzerindeki projektif düzlemin bir noktasıdır. $E$'nin projektif denkleminin katsayıları tam sayıdır ve denklem $(X, Y, Z)$ için sağlanır. Dolayısıyla denklem $p$ modülünde de sağlanır ve $\tilde{P}$, $\tilde{E}$ üzerindedir. İndirgenmiş eğrinin diskriminantı $\tilde{\Delta}$, $\Delta$'nın kalanıdır, çünkü $\Delta$, $a_i$'lerin tam katsayılı bir polinomudur (@def:glaw-discriminant).
+$(X, Y, Z)$ üçlüsü işaret farkıyla tektir ve kalanlarının hepsi birden 0 değildir, bu yüzden $\tilde{P}$, $\mathbb{F}_p$ üzerindeki projektif düzlemin bir noktasıdır. $E$'nin projektif denkleminin katsayıları tam sayıdır ve denklem $(X, Y, Z)$ için sağlanır. Dolayısıyla denklem $p$ modülünde de sağlanır ve $\tilde{P}$, $\tilde{E}$ üzerindedir. İndirgenmiş eğrinin diskriminantı $\tilde{\Delta}$, $\Delta$'nın kalanıdır, çünkü $\Delta$, $a_i$'lerin tam katsayılı bir polinomudur (@def:glaw-discriminant).
 
 $y^2 = x^3 + ax + b$ kısa biçimi için bir afin noktayı, @lem:tors-denominators içindeki gibi, en sade biçimde $P = (m/e^2, n/e^3)$ diye yazın. O zaman
 $$ P = [me : n : e^3] , $$
@@ -37,8 +37,8 @@ Tüm $i$ için $v_p(a_i) \geq 0$ olan bir $E$ denklemi, $v_p(\Delta)$ bu türden
 
 ## Burulma alt grubu gömülür
 
-::: theorem thm:tors-reduction-injective (İndirgeme burulma üzerinde bire birdir)
-$a, b \in \mathbb{Z}$ olmak üzere $E : y^2 = x^3 + ax + b$ olsun ve $p$, $p \nmid 2(4a^3 + 27b^2)$ olan bir asal olsun. O zaman $\tilde{E}$, $\mathbb{F}_p$ üzerinde bir eliptik eğridir ve $P \mapsto \tilde{P}$, çekirdeği $E(p)$ olan bir $E(\mathbb{Q}) \to \tilde{E}(\mathbb{F}_p)$ homomorfizmasıdır. Bu dönüşüm $E(\mathbb{Q})_{\mathrm{tors}}$ üzerinde bire birdir. Dolayısıyla $E(\mathbb{Q})_{\mathrm{tors}}$'un mertebesi $\#\tilde{E}(\mathbb{F}_p)$'yi böler.
+::: theorem thm:tors-reduction-injective (İndirgeme burulma üzerinde birebirdir)
+$a, b \in \mathbb{Z}$ olmak üzere $E : y^2 = x^3 + ax + b$ olsun ve $p$, $p \nmid 2(4a^3 + 27b^2)$ olan bir asal olsun. O zaman $\tilde{E}$, $\mathbb{F}_p$ üzerinde bir eliptik eğridir ve $P \mapsto \tilde{P}$, çekirdeği $E(p)$ olan bir $E(\mathbb{Q}) \to \tilde{E}(\mathbb{F}_p)$ homomorfizmasıdır. Bu dönüşüm $E(\mathbb{Q})_{\mathrm{tors}}$ üzerinde birebirdir. Dolayısıyla $E(\mathbb{Q})_{\mathrm{tors}}$'un mertebesi $\#\tilde{E}(\mathbb{F}_p)$'yi böler.
 :::
 
 ::: proof
@@ -57,12 +57,12 @@ Homomorfizma. @exr:glaw-collinear-sum gereğince doğrudaş noktalar için $P_1 
 Burulma. $P$ sonlu mertebeliyse ve $\tilde{P} = \tilde{O}$ ise $P \in E(p)$ olur, dolayısıyla @thm:tors-filtration teoreminin 3. maddesi gereğince $P = O$ olur. Yani çekirdek, $E(\mathbb{Q})_{\mathrm{tors}}$ ile yalnızca $O$'da kesişir. $E(\mathbb{Q})_{\mathrm{tors}}$'un görüntüsü, $\tilde{E}(\mathbb{F}_p)$'nin aynı mertebeden bir alt grubudur ve mertebesi Lagrange teoremi gereğince $\#\tilde{E}(\mathbb{F}_p)$'yi böler.
 :::
 
-Teorem kısa biçimler için verilmiştir, bu yüzden her eğri için $p = 2$'yi, $3 \mid a$ olduğunda da $p = 3$'ü kaçırır. Tam katsayılı ve $p$ asalında iyi indirgemesi olan bir $[a_1, \dots, a_6]$ denklemi için indirgeme yine bir homomorfizmadır [@silverman2009, Önerme VII.2.1]. İndirgeme, mertebesi $p$ ile aralarında asal olan burulma noktaları üzerinde bire birdir [@silverman2009, Önerme VII.3.1]. Bunları ispatlamıyoruz.
+Teorem kısa biçimler için verilmiştir, bu yüzden her eğri için $p = 2$'yi, $3 \mid a$ olduğunda da $p = 3$'ü kaçırır. Tam katsayılı ve $p$ asalında iyi indirgemesi olan bir $[a_1, \dots, a_6]$ denklemi için indirgeme yine bir homomorfizmadır [@silverman2009, Önerme VII.2.1]. İndirgeme, mertebesi $p$ ile aralarında asal olan burulma noktaları üzerinde birebirdir [@silverman2009, Önerme VII.3.1]. Bunları ispatlamıyoruz.
 
 ## İki çalışılmış örnek
 
 ::: example ex:tors-x3-plus-1-reduction (y^2 = x^3 + 1 eğrisinin burulma alt grubu, nokta sayarak)
-Burada $4a^3 + 27b^2 = 27$ olduğundan $p = 5$ ve $p = 7$ kullanılabilir. $\mathbb{F}_5$ üzerinde kareler 0, 1, 4'tür. $x = 0, \dots, 4$ için $x^3 + 1$ değerleri 1, 2, 4, 3, 0'dır; bu yüzden $x = 0$ ve $x = 2$ ikişer nokta, $x = 4$ ise bir nokta verir. $\tilde{O}$ ile birlikte 6 nokta eder. $\mathbb{F}_7$ üzerinde aynı sayım 12 verir. Yani burulma alt grubunun mertebesi $\gcd(6, 12) = 6$'yı böler. @prop:glaw-e1-z6 içindeki altı nokta sonlu mertebelidir, bu yüzden $E(\mathbb{Q})_{\mathrm{tors}} \cong \mathbb{Z}/6\mathbb{Z}$ olur ve 5 modülünde indirgeme, $\tilde{E}(\mathbb{F}_5)$ üzerine bire bir örten bir dönüşümdür (@fig:tors-reduction).
+Burada $4a^3 + 27b^2 = 27$ olduğundan $p = 5$ ve $p = 7$ kullanılabilir. $\mathbb{F}_5$ üzerinde kareler 0, 1, 4'tür. $x = 0, \dots, 4$ için $x^3 + 1$ değerleri 1, 2, 4, 3, 0'dır; bu yüzden $x = 0$ ve $x = 2$ ikişer nokta, $x = 4$ ise bir nokta verir. $\tilde{O}$ ile birlikte 6 nokta eder. $\mathbb{F}_7$ üzerinde aynı sayım 12 verir. Yani burulma alt grubunun mertebesi $\gcd(6, 12) = 6$'yı böler. @prop:glaw-e1-z6 içindeki altı nokta sonlu mertebelidir, bu yüzden $E(\mathbb{Q})_{\mathrm{tors}} \cong \mathbb{Z}/6\mathbb{Z}$ olur ve 5 modülünde indirgeme, $\tilde{E}(\mathbb{F}_5)$ üzerine birebir örten bir dönüşümdür (@fig:tors-reduction).
 :::
 
 ::: figure fig:tors-reduction {fig=t4-tors-reduction width=0.9}

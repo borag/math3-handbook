@@ -65,7 +65,7 @@ Teorem, derecenin çözemediği soruyu çözer. $x^4 - x - 1$ polinomunun bir k�
 $K \subseteq L$ ve $K \subseteq F$, ortak bir cismin içindeki cisimler olsun ve $L/K$ sonlu Galois olsun.
 
 1. $LF/F$ Galois'dır ve $\sigma \mapsto \sigma|_L$ kısıtlaması bir $\operatorname{Gal}(LF/F) \to \operatorname{Gal}(L/L \cap F)$ izomorfizmasıdır. Özellikle $[LF : F] = [L : L \cap F]$.
-2. $F/K$ de sonlu Galois ise $LF/K$ Galois'dır ve $\sigma \mapsto (\sigma|_L, \sigma|_F)$, $\operatorname{Gal}(LF/K) \to \operatorname{Gal}(L/K) \times \operatorname{Gal}(F/K)$ için bire bir bir homomorfizmadır. Bu dönüşüm ancak ve ancak $L \cap F = K$ ise örtendir.
+2. $F/K$ de sonlu Galois ise $LF/K$ Galois'dır ve $\sigma \mapsto (\sigma|_L, \sigma|_F)$, $\operatorname{Gal}(LF/K) \to \operatorname{Gal}(L/K) \times \operatorname{Gal}(F/K)$ için birebir bir homomorfizmadır. Bu dönüşüm ancak ve ancak $L \cap F = K$ ise örtendir.
 :::
 
 ::: proof

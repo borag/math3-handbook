@@ -42,7 +42,7 @@ Her eşkenar dörtgen bir paralelkenardır ve her eşkenar dörtgen bir deltoitt
 Bir ABCD eşkenar dörtgeni alın. Dört kenarı eşittir; yani AB ve BC yan yana iki eşit kenardır, CD ve DA da öyle. Demek ki bu bir deltoittir. Şimdi AC doğru parçasını çizin. ABC üçgeninin BA ve BC adlı iki eşit kenarı vardır, bu yüzden BAC ve BCA açıları @prop:shp-iso-base gereği eşittir. ABC ve ADC üçgenlerinin üç kenarı da aynıdır, bu yüzden biri ötekinin üzerine oturur ve BCA açısı DCA açısına eşittir. Böylece BAC açısı DCA açısına eşit olur. Bu iki açı, AB, AC ve DC ile bir Z oluşturur. Bir Z'nin açıları eşitse üst ve alt çizgileri paraleldir, yani AB ve DC paraleldir. Aynı biçimde AD ve BC de paraleldir.
 :::
 
-Öbür oklar kısadır. Bir paralelkenarın iki çift paralel kenarı vardır, yani en az bir çifti vardır: bu bir yamuktur. Bir yamuğun ve bir deltoitin dört kenarı vardır, bu yüzden dörtgendirler.
+Öbür oklar kısadır. Bir paralelkenarın iki çift paralel kenarı vardır, yani en az bir çifti vardır: bu bir yamuktur. Bir yamuğun ve bir deltoidin dört kenarı vardır, bu yüzden dörtgendirler.
 
 ::: pitfall pit:shp-backwards (Oklar tek yöne gider)
 Her kare bir dikdörtgendir. Ama her dikdörtgen bir kare değildir: bir kitabın sayfasının dört dik açısı vardır ama kenarlarının hepsi eşit değildir. Aynı biçimde her eşkenar dörtgen bir deltoittir ama Lan'ın uçurtması bir eşkenar dörtgen değildir. Ağacın bir oku asla geri gitmez.

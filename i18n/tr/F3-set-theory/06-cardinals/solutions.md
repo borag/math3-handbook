@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:crd-hartogs
-1. $h(\{a, b, c\}) = 4$, çünkü $0, 1, 2, 3$ içine bire bir gider, $4$ gitmez. $\omega + 5$ kümesi sayılabilirdir, bu yüzden içine bire bir giden ordinaller sayılabilir olanlardır ve $h(\omega + 5) = \omega_1$.
+1. $h(\{a, b, c\}) = 4$, çünkü $0, 1, 2, 3$ içine birebir gider, $4$ gitmez. $\omega + 5$ kümesi sayılabilirdir, bu yüzden içine birebir giden ordinaller sayılabilir olanlardır ve $h(\omega + 5) = \omega_1$.
 2. Bu bir ordinaller kümesidir ve aşağı doğru kapalıdır, bu yüzden geçişkendir. Ordinallerden oluşan geçişken bir küme, @def:wo-ordinal gereğince bir ordinaldir.
 3. Hayır: $\omega_\omega$, $\omega_n$ ordinallerinin supremumudur ve her $\omega_n$'nin $\omega_\omega$'dan küçük bir ardıl kardinali $\omega_{n + 1}$ vardır. Evet: bu sonsuz bir kardinaldir, dolayısıyla @prop:crd-initial-limit gereğince bir limit ordinaldir.
 :::
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:crd-beth
 1. $|\mathcal{P}(\mathcal{P}(\mathbb{N}))| = 2^{2^{\aleph_0}} = \beth_2$.
-2. Eşit. $\mathbb{Q} \cap [0, 1]$ kümesine kısıtlama, büyüklüğü $\mathfrak{c}^{\aleph_0} = \mathfrak{c}$ olan bir kümeye bire bir bir dönüşümdür ve sabit fonksiyonlar $\mathfrak{c}$ tane verir.
+2. Eşit. $\mathbb{Q} \cap [0, 1]$ kümesine kısıtlama, büyüklüğü $\mathfrak{c}^{\aleph_0} = \mathfrak{c}$ olan bir kümeye birebir bir dönüşümdür ve sabit fonksiyonlar $\mathfrak{c}$ tane verir.
 3. Hipotez altında her $\alpha$ için $\beth_\alpha = \aleph_\alpha$'dır, bu yüzden $\beth_3 = \aleph_3$.
 :::
 
@@ -62,7 +62,7 @@ reviewed_by: ""
 ::: solution exr:crd-familiar-sizes
 - $|\mathbb{Z}| = \aleph_0$, çünkü F1, $\mathbb{Z}$'yi $0, 1, -1, 2, -2, \dots$ diye sıraladı.
 - @ex:crd-rationals gereğince $|\mathbb{Q} \times \mathbb{Q}| = \aleph_0 \cdot \aleph_0 = \aleph_0$.
-- $\omega$'nın sonlu alt kümeleri: $S$'yi $\sum_{n \in S} 2^n$'ye gönderin. İkilik gösterim gereğince bu, $\omega$ üzerine bire bir örten bir dönüşümdür, yani bunlardan $\aleph_0$ tane vardır.
+- $\omega$'nın sonlu alt kümeleri: $S$'yi $\sum_{n \in S} 2^n$'ye gönderin. İkilik gösterim gereğince bu, $\omega$ üzerine birebir örten bir dönüşümdür, yani bunlardan $\aleph_0$ tane vardır.
 - $\kappa = |\mathbb{R} \setminus \mathbb{Q}|$ olsun. O zaman $\mathfrak{c} = \aleph_0 + \kappa$. $\kappa$ en çok $\aleph_0$ olsaydı toplam $\aleph_0$ olurdu. Bu yüzden $\kappa$ sonsuzdur ve $\mathfrak{c} = \max(\aleph_0, \kappa) = \kappa$.
 - $|[0, 1]| = \mathfrak{c}$. Küme $\mathbb{R}$ içindedir ve F1'in $\mathbb{R}$ ile eşgüçlü olduğunu gösterdiği $(0, 1)$ aralığını içerir.
 - @prop:crd-continuum gereğince $|{}^{\omega}\omega| = \aleph_0^{\aleph_0} = \mathfrak{c}$.
@@ -81,11 +81,11 @@ Kardinaller $0$, $1$, $100$, $\omega$, $\omega_1$, $\omega_2$ ve $\omega_\omega$
 :::
 
 ::: solution exr:crd-double
-$2 \le \kappa$ olduğundan @prop:crd-laws içindeki madde 5 $\kappa \le \kappa + \kappa = 2 \cdot \kappa \le \kappa \cdot \kappa = \kappa$ verir. Burada $\kappa + \kappa = 2 \cdot \kappa$, çünkü ikisi de $\kappa \times 2$'nin büyüklüğüdür. İkinci iddia için $|A| = \kappa$ olsun. O zaman $2 \cdot \kappa = \kappa$ olduğundan $A \approx \kappa \approx \kappa \times 2$. $g \colon \kappa \times 2 \to A$ bire bir örten bir dönüşüm olsun. $g[\kappa \times \{0\}]$ ve $g[\kappa \times \{1\}]$ kümeleri ayrıktır, her birinin büyüklüğü $\kappa$'dır ve birleşimleri $A$'dır.
+$2 \le \kappa$ olduğundan @prop:crd-laws içindeki madde 5 $\kappa \le \kappa + \kappa = 2 \cdot \kappa \le \kappa \cdot \kappa = \kappa$ verir. Burada $\kappa + \kappa = 2 \cdot \kappa$, çünkü ikisi de $\kappa \times 2$'nin büyüklüğüdür. İkinci iddia için $|A| = \kappa$ olsun. O zaman $2 \cdot \kappa = \kappa$ olduğundan $A \approx \kappa \approx \kappa \times 2$. $g \colon \kappa \times 2 \to A$ birebir örten bir dönüşüm olsun. $g[\kappa \times \{0\}]$ ve $g[\kappa \times \{1\}]$ kümeleri ayrıktır, her birinin büyüklüğü $\kappa$'dır ve birleşimleri $A$'dır.
 :::
 
 ::: solution exr:crd-aleph-zero-n
-$n = 1$ için ispatlanacak bir şey yoktur. $\aleph_0^n = \aleph_0$ ise, @prop:crd-power-laws içindeki madde 1 ve Cantor'un eşleme fonksiyonu gereğince $\aleph_0^{n + 1} = \aleph_0^n \cdot \aleph_0 = \aleph_0 \cdot \aleph_0 = \aleph_0$. Burada $\aleph_0^{n + 1}$, ${}^{n + 1}\omega$ kümesinin büyüklüğüdür ve $n$'ye kısıtlama ile son değer sayesinde ${}^{n + 1}\omega \approx {}^{n}\omega \times \omega$. Cantor'un eşleme fonksiyonuna $C$ dersek, $(x, y, z) \mapsto C(C(x, y), z)$, $\omega \times \omega \times \omega$ kümesinden $\omega$'ya bire bir örten bir dönüşümdür. Bu, $((x, y), z) \mapsto (C(x, y), z)$ bire bir örten dönüşümü ile $C$'nin bileşkesidir.
+$n = 1$ için ispatlanacak bir şey yoktur. $\aleph_0^n = \aleph_0$ ise, @prop:crd-power-laws içindeki madde 1 ve Cantor'un eşleme fonksiyonu gereğince $\aleph_0^{n + 1} = \aleph_0^n \cdot \aleph_0 = \aleph_0 \cdot \aleph_0 = \aleph_0$. Burada $\aleph_0^{n + 1}$, ${}^{n + 1}\omega$ kümesinin büyüklüğüdür ve $n$'ye kısıtlama ile son değer sayesinde ${}^{n + 1}\omega \approx {}^{n}\omega \times \omega$. Cantor'un eşleme fonksiyonuna $C$ dersek, $(x, y, z) \mapsto C(C(x, y), z)$, $\omega \times \omega \times \omega$ kümesinden $\omega$'ya birebir örten bir dönüşümdür. Bu, $((x, y), z) \mapsto (C(x, y), z)$ birebir örten dönüşümü ile $C$'nin bileşkesidir.
 :::
 
 ::: solution exr:crd-plane
@@ -94,7 +94,7 @@ $n = 1$ için ispatlanacak bir şey yoktur. $\aleph_0^n = \aleph_0$ ise, @prop:c
 :::
 
 ::: solution exr:crd-power-laws
-1. $A$, $A'$ ve $C$ kümeleri için $f \colon C \to A \times A'$ fonksiyonunu $(p \circ f, p' \circ f)$ ikilisine gönderin; burada $p$ ve $p'$ iki izdüşümdür. Ters dönüşüm $(g, g')$'yi $c \mapsto (g(c), g'(c))$ fonksiyonuna gönderir. İki dönüşüm birbirini geri alır, bu yüzden ilk dönüşüm ${}^{C}(A \times A')$ kümesinden ${}^{C}A \times {}^{C}A'$ kümesine bire bir örtendir.
+1. $A$, $A'$ ve $C$ kümeleri için $f \colon C \to A \times A'$ fonksiyonunu $(p \circ f, p' \circ f)$ ikilisine gönderin; burada $p$ ve $p'$ iki izdüşümdür. Ters dönüşüm $(g, g')$'yi $c \mapsto (g(c), g'(c))$ fonksiyonuna gönderir. İki dönüşüm birbirini geri alır, bu yüzden ilk dönüşüm ${}^{C}(A \times A')$ kümesinden ${}^{C}A \times {}^{C}A'$ kümesine birebir örtendir.
 2. Burada $\kappa^\lambda = 0^0 = 1$ ve $\kappa'^{\lambda'} = 0^1 = 0$ ve $1 \le 0$ yanlıştır.
 3. $(2^2)^3 = 4^3 = 64$, oysa $2^{(2^3)} = 2^8 = 256$.
 :::
@@ -106,7 +106,7 @@ $n = 1$ için ispatlanacak bir şey yoktur. $\aleph_0^n = \aleph_0$ ise, @prop:c
 :::
 
 ::: solution exr:crd-hartogs-bound
-$\alpha < h(A)$ için $F(\alpha)$, $R \subseteq A \times A$ bağıntılarından, $A$'nın bir $B$ alt kümesi olan alanında $\alpha$ tipinde bir iyi sıralama olanların kümesi olsun. Her $R$, $\mathcal{P}(A \times A)$ içindedir, bu yüzden $F(\alpha) \in \mathcal{P}(\mathcal{P}(A \times A))$. $\alpha < h(A)$ olduğundan $\alpha$'dan $A$'ya bire bir bir dönüşüm vardır ve bu, $\alpha$'nın sıralamasını böyle bir $R$'ye taşır, dolayısıyla $F(\alpha) \ne \emptyset$. Bir iyi sıralamanın tek bir sıra tipi vardır, bu yüzden $F(\alpha)$ kümeleri ikişer ikişer ayrıktır. Ayrık iki boş olmayan küme birbirinden farklıdır, bu yüzden $F$ bire birdir. Hiçbir adımda bir şey seçilmedi: $F(\alpha)$, $\alpha$'dan ayırma ile tanımlanır.
+$\alpha < h(A)$ için $F(\alpha)$, $R \subseteq A \times A$ bağıntılarından, $A$'nın bir $B$ alt kümesi olan alanında $\alpha$ tipinde bir iyi sıralama olanların kümesi olsun. Her $R$, $\mathcal{P}(A \times A)$ içindedir, bu yüzden $F(\alpha) \in \mathcal{P}(\mathcal{P}(A \times A))$. $\alpha < h(A)$ olduğundan $\alpha$'dan $A$'ya birebir bir dönüşüm vardır ve bu, $\alpha$'nın sıralamasını böyle bir $R$'ye taşır, dolayısıyla $F(\alpha) \ne \emptyset$. Bir iyi sıralamanın tek bir sıra tipi vardır, bu yüzden $F(\alpha)$ kümeleri ikişer ikişer ayrıktır. Ayrık iki boş olmayan küme birbirinden farklıdır, bu yüzden $F$ birebirdir. Hiçbir adımda bir şey seçilmedi: $F(\alpha)$, $\alpha$'dan ayırma ile tanımlanır.
 :::
 
 ::: solution exr:crd-omega-one-square
@@ -138,9 +138,9 @@ Bu bir okuma alıştırmasıdır. Hessenberg'in ikililer üzerine koyduğu sıra
 :::
 
 ::: solution exr:crd-hartogs-paper
-Bu bir okuma alıştırmasıdır. Hartogs, bir ordinal yerine, verilen kümenin iyi sıralı alt kümelerinden iyi sıralı bir küme kurar ve bu kümenin, o alt kümelerin her birinden büyük olduğunu gösterir. İkinci sonuç için $A$ bir küme olsun. Hipoteze göre $A \preceq h(A)$ ya da $h(A) \preceq A$. İkincisi, @thm:crd-hartogs gereğince yanlıştır. Bu yüzden $f \colon A \to h(A)$ bire bir bir dönüşümü vardır. $A$ içinde $a < b$ bağıntısını $f(a) < f(b)$ olduğunda tanımlayın. O zaman $f$, $h(A)$ ordinalinin bir alt kümesi üzerine bir izomorfizmadır ve $A$ bir iyi sıralamaya sahiptir.
+Bu bir okuma alıştırmasıdır. Hartogs, bir ordinal yerine, verilen kümenin iyi sıralı alt kümelerinden iyi sıralı bir küme kurar ve bu kümenin, o alt kümelerin her birinden büyük olduğunu gösterir. İkinci sonuç için $A$ bir küme olsun. Hipoteze göre $A \preceq h(A)$ ya da $h(A) \preceq A$. İkincisi, @thm:crd-hartogs gereğince yanlıştır. Bu yüzden $f \colon A \to h(A)$ birebir bir dönüşümü vardır. $A$ içinde $a < b$ bağıntısını $f(a) < f(b)$ olduğunda tanımlayın. O zaman $f$, $h(A)$ ordinalinin bir alt kümesi üzerine bir izomorfizmadır ve $A$ bir iyi sıralamaya sahiptir.
 :::
 
 ::: solution exr:crd-cantor-1878
-Bu bir okuma alıştırmasıdır. Makale, bir karenin noktalarının bir doğru parçasının noktalarıyla bire bir eşlenebileceğini gösterir. Zorluk şudur: $0.1000\dots$ gibi bir gerçek sayı aynı zamanda $0.0999\dots$ sayısıdır, bu yüzden rakamları iç içe dizmek hemen bir bire bir örten dönüşüm vermez. Makalenin bunu nasıl ele aldığını, gerçek sayıların hiçbir rakamını kullanmayan @prop:crd-continuum ve @exr:crd-plane ile karşılaştırın.
+Bu bir okuma alıştırmasıdır. Makale, bir karenin noktalarının bir doğru parçasının noktalarıyla birebir eşlenebileceğini gösterir. Zorluk şudur: $0.1000\dots$ gibi bir gerçek sayı aynı zamanda $0.0999\dots$ sayısıdır, bu yüzden basamakları iç içe dizmek hemen bir birebir örten dönüşüm vermez. Makalenin bunu nasıl ele aldığını, gerçek sayıların hiçbir basamağını kullanmayan @prop:crd-continuum ve @exr:crd-plane ile karşılaştırın.
 :::

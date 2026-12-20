@@ -86,10 +86,10 @@ for len(free) > 0 {
 Serbest teklif edenlerin teklif etme sırası sonucu değiştirmez. Aslında her teklif eden, herhangi bir kararlı eşlemede sahip olabileceği en iyi eşi, her teklif alan ise en kötü eşi alır (@exr:match-gs-optimal). Teklif eden taraf avantajlıdır.
 
 ::: pitfall pit:match-roommates (Tek bir insan kümesinin kararlı bir eşlemesi olmayabilir)
-İspat iki taraf kullanır. Tek bir insan kümesi çiftlere ayrılacaksa, kararlı bir eşleme var olmayabilir. $a$, $b$, $c$, $d$ dört kişi olsun. Listeler $a\colon b, c, d$ ve $b\colon c, a, d$ ve $c\colon a, b, d$ olsun, $d$'nin listesi herhangi bir liste olsun. $d$'nin eşi $a$, $b$, $c$'den biridir, örneğin $c$. O zaman $c$, $b$'yi $d$'ye tercih eder ve $b$, $c$'yi eşi $a$'ya tercih eder. Öbür iki durum, adların döngüsel olarak değiştirilmesi dışında aynıdır. Bu, [kararlı oda arkadaşları problemi]{.idx}dir.
+İspat iki taraf kullanır. Tek bir insan kümesi çiftlere ayrılacaksa, kararlı bir eşleme var olmayabilir. $a$, $b$, $c$, $d$ dört kişi olsun. Listeler $a\colon b, c, d$ ve $b\colon c, a, d$ ve $c\colon a, b, d$ olsun, $d$'nin listesi herhangi bir liste olsun. $d$'nin eşi $a$, $b$, $c$'den biridir, örneğin $c$. O zaman $c$, $b$'yi $d$'ye tercih eder ve $b$, $c$'yi eşi $a$'ya tercih eder. Öbür iki durum, adların döngüsel olarak değiştirilmesi farkıyla aynıdır. Bu, [kararlı oda arkadaşları problemi]{.idx}dir.
 :::
 
-Hastaneler ve doktorlar bu yöntemi kullanır. Roth 1984'te, Amerika Birleşik Devletleri'nde 1952'den beri genç doktorları hastanelerle eşleştirmek için kullanılan yöntemin, hastanelerin teklif eden olduğu bu algoritmayla aynı eşlemeyi verdiğini gösterdi [@roth1984]. Roth ve Shapley, bu kuram ve kullanımı için 2012'de Nobel Anma Ekonomi Bilimleri Ödülü'nü aldı [@nobel2012].
+Hastaneler ve doktorlar bu yöntemi kullanır. Roth 1984'te, Amerika Birleşik Devletleri'nde 1952'den beri genç doktorları hastanelerle eşleştirmek için kullanılan yöntemin, hastanelerin teklif eden olduğu bu algoritmayla aynı eşlemeyi verdiğini gösterdi [@roth1984]. Roth ve Shapley, bu teori ve kullanımı için 2012'de Nobel Anma Ekonomi Bilimleri Ödülü'nü aldı [@nobel2012].
 
 ::: check chk:match-stable
 1. @fig:stable-blocking içindeki listeler için $\{A1, B2, C3\}$ eşlemesinin bütün engelleyen çiftlerini bulun.

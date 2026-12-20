@@ -20,7 +20,7 @@ $$ g'(b) = \frac{1}{f'(a)} = \frac{1}{f'(g(b))} . $$
 ::: proof
 $f$ artan olsun; azalan bir $f$ için ispat aynıdır. @thm:continuous-inverse gereğince $J = f(I)$ bir aralıktır ve $g$, $J$ üzerinde süreklidir. $J$ aralığının en büyük elemanı yoktur: $f(x)$ en büyük eleman olsaydı, açık $I$ aralığındaki bir $x' > x$ noktası $f(x') > f(x)$ verirdi. Aynı şekilde $J$ aralığının en küçük elemanı da yoktur, dolayısıyla $J$ açık bir aralıktır ve $g$, $b$ yakınında tanımlıdır.
 
-$a + h \in I$ olacak biçimdeki $h \ne 0$ için $Q(h) = \big(f(a + h) - f(a)\big)/h$ olsun; böylece $h \to 0$ iken $Q(h) \to f'(a)$ olur. $k_n \ne 0$, $b + k_n \in J$ ve $k_n \to 0$ olan bir $(k_n)$ dizisi alın. $h_n = g(b + k_n) - a$ olsun. $g$ bire bir ve $g(b) = a$ olduğu için $h_n \ne 0$ olur; $g$, $b$ noktasında sürekli olduğu için $h_n \to 0$ olur. Ayrıca $f(a + h_n) = b + k_n$ olduğundan
+$a + h \in I$ olacak biçimdeki $h \ne 0$ için $Q(h) = \big(f(a + h) - f(a)\big)/h$ olsun; böylece $h \to 0$ iken $Q(h) \to f'(a)$ olur. $k_n \ne 0$, $b + k_n \in J$ ve $k_n \to 0$ olan bir $(k_n)$ dizisi alın. $h_n = g(b + k_n) - a$ olsun. $g$ birebir ve $g(b) = a$ olduğu için $h_n \ne 0$ olur; $g$, $b$ noktasında sürekli olduğu için $h_n \to 0$ olur. Ayrıca $f(a + h_n) = b + k_n$ olduğundan
 $$ \frac{g(b + k_n) - g(b)}{k_n} = \frac{h_n}{f(a + h_n) - f(a)} = \frac{1}{Q(h_n)} . $$
 @thm:sequential-criterion gereğince $Q(h_n) \to f'(a)$ olur ve $f'(a) \ne 0$ olduğundan limit kuralları $1/Q(h_n) \to 1/f'(a)$ verir. Bu, böyle her $(k_n)$ dizisi için geçerlidir; bu yüzden @thm:sequential-criterion, $g'(b) = 1/f'(a)$ sonucunu verir.
 :::

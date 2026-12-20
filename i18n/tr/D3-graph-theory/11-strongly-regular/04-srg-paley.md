@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@def:srg-conference-graph ile tanımlanan konferans çizgelerinin özdeğerleri irrasyoneldir, bu yüzden tam sayılık koşulu onları sınırlamaz. Sayılar kuramı, $p \equiv 1 \pmod 4$ olan her $p$ asalı için bir tane verir. $p$ modülünde $0, 1, \dots, p - 1$ kalanlarıyla çalışırız (@def:congruence). Sıfırdan farklı bir $x$ kalanı, bir $y$ için $x \equiv y^2 \pmod p$ ise $x$'e [p modülünde kare]{.idx} denir.
+@def:srg-conference-graph ile tanımlanan konferans çizgelerinin özdeğerleri irrasyoneldir, bu yüzden tam sayılık koşulu onları sınırlamaz. Sayı teorisi, $p \equiv 1 \pmod 4$ olan her $p$ asalı için bir tane verir. $p$ modülünde $0, 1, \dots, p - 1$ kalanlarıyla çalışırız (@def:congruence). Sıfırdan farklı bir $x$ kalanı, bir $y$ için $x \equiv y^2 \pmod p$ ise $x$'e [p modülünde kare]{.idx} denir.
 
 ::: proposition prop:srg-squares-mod-p (Bir asal modülünde kareler)
 $p$ bir tek asal sayı olsun. O zaman:
@@ -18,7 +18,7 @@ $p$ bir tek asal sayı olsun. O zaman:
 
 ::: proof
 1. $x^2 \equiv y^2$ ise $p$, $(x - y)(x + y)$ çarpımını böler, dolayısıyla @thm:euclid-lemma gereğince $x \equiv y$ ya da $x \equiv -y$ olur. $p$ tek olduğundan, $y \not\equiv 0$ için $y \not\equiv -y$ olur. Yani her karenin sıfırdan farklı kalanlar arasında tam iki karekökü vardır ve $(p - 1)/2$ kare vardır.
-2. Karelerin çarpımı, köklerin çarpımının karesidir. $q = y^2$ sıfırdan farklı bir kare olsun ve $y'$, $y$'nin tersi olsun (@prop:inverse-mod-n). $qt$ bir $z^2$ karesi ise $t = (y'z)^2$ bir karedir. Yani bir kare ile kare olmayanın çarpımı kare olmayandır. Kare olmayan bir $t$ seçin. $x \mapsto tx$ dönüşümü bire birdir, bu yüzden $(p - 1)/2$ kareyi $(p - 1)/2$ kare olmayana örten biçimde gönderir. Dolayısıyla her kare olmayan, $q$ bir kare olmak üzere $tq$ biçimindedir ve $(tq)(tq') = t^2qq'$ bir karedir.
+2. Karelerin çarpımı, köklerin çarpımının karesidir. $q = y^2$ sıfırdan farklı bir kare olsun ve $y'$, $y$'nin tersi olsun (@prop:inverse-mod-n). $qt$ bir $z^2$ karesi ise $t = (y'z)^2$ bir karedir. Yani bir kare ile kare olmayanın çarpımı kare olmayandır. Kare olmayan bir $t$ seçin. $x \mapsto tx$ dönüşümü birebirdir, bu yüzden $(p - 1)/2$ kareyi $(p - 1)/2$ kare olmayana örten biçimde gönderir. Dolayısıyla her kare olmayan, $q$ bir kare olmak üzere $tq$ biçimindedir ve $(tq)(tq') = t^2qq'$ bir karedir.
 3. $1, \dots, p - 1$ içindeki her $x$'i $-x$ ile eşleştirin. O zaman $m = ((p - 1)/2)!$ olmak üzere $(p - 1)! \equiv (-1)^{(p - 1)/2}\, m^2$ olur. $(p - 1)/2$ üssü çifttir. Wilson teoremi (@exr:pc-wilson) $(p - 1)! \equiv -1$ verir, yani $-1 \equiv m^2$.
 :::
 
@@ -39,7 +39,7 @@ $t$, $p$ modülünde kare olmayan bir sayı olsun. $x \mapsto tx$ dönüşümü,
 :::
 
 ::: proof
-$t$'nin tersi olduğundan dönüşüm bire birdir. $x \ne y$ için $tx - ty = t(x - y)$, @prop:srg-squares-mod-p gereğince, ancak ve ancak $x - y$ kare ise kare değildir. Yani komşu köşeler komşu olmayanlara, komşu olmayanlar da komşulara gider.
+$t$'nin tersi olduğundan dönüşüm birebirdir. $x \ne y$ için $tx - ty = t(x - y)$, @prop:srg-squares-mod-p gereğince, ancak ve ancak $x - y$ kare ise kare değildir. Yani komşu köşeler komşu olmayanlara, komşu olmayanlar da komşulara gider.
 :::
 
 ::: theorem thm:srg-paley (Paley çizgeleri güçlü düzenlidir)

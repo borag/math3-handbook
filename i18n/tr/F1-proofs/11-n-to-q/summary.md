@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Peano sistemi, bir başlangıç $z$ ve bire bir bir adım $s$ içeren bir kümedir. Burada $z$, $s$'nin bir değeri değildir ve tümevarım aksiyomu geçerlidir (@def:peano-system). Her aksiyom gereklidir: herhangi birini çıkarırsak @ex:nq-not-peano içindeki sistemlere izin vermiş oluruz.
+- Peano sistemi, bir başlangıç $z$ ve birebir bir adım $s$ içeren bir kümedir. Burada $z$, $s$'nin bir değeri değildir ve tümevarım aksiyomu geçerlidir (@def:peano-system). Her aksiyom gereklidir: herhangi birini çıkarırsak @ex:nq-not-peano içindeki sistemlere izin vermiş oluruz.
 - Özyineleme teoremi (@thm:recursion-theorem) şunu söyler: her $a \in X$ ve her $g \colon X \to X$ için $f(0) = a$ ve $f(s(n)) = g(f(n))$ koşullarını sağlayan tek bir $f \colon \mathbb{N} \to X$ vardır. İspatı, iki kuralın zorunlu kıldığı en küçük ikililer kümesini alır ve bunun bir fonksiyonun grafiği olduğunu gösterir.
 - $\mathbb{N}$ üzerindeki toplama ve çarpma özyineleme teoreminden gelir: $m + s(n) = s(m + n)$ ve $m \cdot s(n) = mn + m$ (@eq:nq-add, @eq:nq-mul). Değişme ve sadeleştirme gibi kuralları tümevarımla çıkar (@prop:nat-add-comm, @prop:nq-add-cancel, @prop:nq-mul-rules). $n = m + k$ anlamına gelen $m \leq n$ sıralaması bir tam sıralamadır ve $m$ ile $s(m)$ arasında hiçbir sayı yoktur (@prop:nq-nat-order).
 - Tam sayılar, $a + d = b + c$ bağıntısına göre doğal sayıların $(a, b)$ ikililerinin sınıflarıdır. $[(a, b)] \cdot [(c, d)] = [(ac + bd, ad + bc)]$ çarpımı iyi tanımlıdır (@prop:nq-int-mul) ve $\mathbb{Z}$, sıfır böleni olmayan, tam sıralamalı bir değişmeli halkadır (@prop:nq-int-rules). Bu tanıma göre eksi çarpı eksi artıdır.

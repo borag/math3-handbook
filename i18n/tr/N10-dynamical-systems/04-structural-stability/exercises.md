@@ -109,7 +109,7 @@ Bir simidi dik durdurun. $(\theta, \varphi)$ açılarının simidi üzerinde $V(
 Anosov'un monografisi [@anosov1967], bugün onun adıyla anılan sistemlerin yapısal kararlılığını ispatlar.
 
 1. Anosov'un bir difeomorfizma ve bir akış için U-sistemi tanımını yazın ve kedi dönüşümünün bir U-sistemi olduğunu kontrol edin.
-2. Onun geodezik akışlar üzerindeki teoremini bulun. Eğrilik için hangi koşulu ister ve bu koşul neden bir U-sistemi verir?
+2. Onun jeodezik akışlar üzerindeki teoremini bulun. Eğrilik için hangi koşulu ister ve bu koşul neden bir U-sistemi verir?
 3. Onun yapısal kararlılık ispatını @thm:sst-cat-map teoreminin ispatıyla karşılaştırın. Yükseltmenin periyodikliğinin yerini hangi adım alır?
 :::
 

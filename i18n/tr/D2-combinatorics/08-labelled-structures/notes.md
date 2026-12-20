@@ -16,7 +16,7 @@ G. Dobiński, Bell sayılarının henüz bir adı yokken, 1877'de küçük $n$ d
 
 ## Buradan nereye
 
-Bölüm 9, küme bölüntüleri üzerindeki toplamları bölüntü kafesinin Möbius fonksiyonuyla ters çevirir ve üstel formülü bu kez farklı bir yönden yeniden elde eder. Bölüm 10, yapıları simetriye göre sayar; orada bu bölümün ne etiketli ne de etiketsiz serileri doğrudan uygulanabilir. Bölüm 11, $E_n$ sayılarının, Fubini sayılarının ve involüsyonların büyümesini serilerinin tekilliklerinden bulur. Bölüm 12, $T = x \exp T$ ağaç denklemini Lagrange ters çevirme formülüyle çözer ve kökleri verilmiş ormanları ve bağlantılı dönüşümleri kapalı biçimde sayar.
+Bölüm 9, küme bölüntüleri üzerindeki toplamları bölüntü kafesinin Möbius fonksiyonuyla ters çevirir ve üstel formülü bu kez farklı bir yönden yeniden elde eder. Bölüm 10, yapıları simetri farkıyla sayar; orada bu bölümün ne etiketli ne de etiketsiz serileri doğrudan uygulanabilir. Bölüm 11, $E_n$ sayılarının, Fubini sayılarının ve involüsyonların büyümesini serilerinin tekilliklerinden bulur. Bölüm 12, $T = x \exp T$ ağaç denklemini Lagrange ters çevirme formülüyle çözer ve kökleri verilmiş ormanları ve bağlantılı dönüşümleri kapalı biçimde sayar.
 
 ## Başka kitaplar
 

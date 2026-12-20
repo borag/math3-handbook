@@ -6,21 +6,21 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım Baire kategori teoreminden üç sonuç çıkarır. İzole noktası olmayan tam bir uzay sayılamazdır. Rasyonel sayılar bir $G_\delta$ kümesi değildir. Ayrıca $\mathbb{R}$ üzerinde, her rasyonel noktada sürekli ve her irrasyonel noktada süreksiz olan hiçbir fonksiyon yoktur; oysa N1'deki Thomae fonksiyonu her irrasyonel noktada sürekli ve her rasyonel noktada süreksizdir.
+Bu kısım Baire kategori teoreminden üç sonuç çıkarır. Yalıtılmış noktası olmayan tam bir uzay sayılamazdır. Rasyonel sayılar bir $G_\delta$ kümesi değildir. Ayrıca $\mathbb{R}$ üzerinde, her rasyonel noktada sürekli ve her irrasyonel noktada süreksiz olan hiçbir fonksiyon yoktur; oysa N1'deki Thomae fonksiyonu her irrasyonel noktada sürekli ve her rasyonel noktada süreksizdir.
 
-## İzole noktası olmayan tam uzaylar
+## Yalıtılmış noktası olmayan tam uzaylar
 
-::: proposition prop:baire-perfect-uncountable (İzole noktası olmayan tam uzaylar)
-$X$, hiçbir noktası izole olmayan boş olmayan bir tam metrik uzay olsun. O zaman $X$ sayılamazdır.
+::: proposition prop:baire-perfect-uncountable (Yalıtılmış noktası olmayan tam uzaylar)
+$X$, hiçbir noktası yalıtılmış olmayan boş olmayan bir tam metrik uzay olsun. O zaman $X$ sayılamazdır.
 :::
 
 ::: proof
-$X$'in sayılabilir olduğunu varsayalım: $X = \{ a_1, a_2, a_3, \dots \}$ olsun ($X$ sonluysa liste sonludur). $a_n$ izole olmadığı için her $\{a_n\}$ kümesi hiçbir yerde yoğun olmayan bir kümedir (@ex:baire-nowhere-dense, 6. madde). Böylece $X$, hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimidir, yani kendi içinde birinci kategoridendir. Bu, @cor:baire-category sonucunun 2. maddesiyle çelişir.
+$X$'in sayılabilir olduğunu varsayalım: $X = \{ a_1, a_2, a_3, \dots \}$ olsun ($X$ sonluysa liste sonludur). $a_n$ yalıtılmış olmadığı için her $\{a_n\}$ kümesi hiçbir yerde yoğun olmayan bir kümedir (@ex:baire-nowhere-dense, 6. madde). Böylece $X$, hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimidir, yani kendi içinde birinci kategoridendir. Bu, @cor:baire-category sonucunun 2. maddesiyle çelişir.
 :::
 
-Bu, @sec:cmpl-nested kısmındaki akıl yürütmenin kategori diliyle söylenişidir. $X = \mathbb{R}$ alınırsa $\mathbb{R}$'nin sayılamaz olduğu yeniden ispatlanır. Cantor kümesi $\mathbb{R}$ içinde kapalıdır, bu yüzden tamdır, ve izole noktası yoktur. $C$'nin her $x$ noktasının üçlü rakamları $0$ ve $2$'dir (@prop:cpt-cantor-digits) ve $n$'inci basamağı değiştirmek, $C$ içinde $x$'ten $2 \cdot 3^{-n}$ uzaklıkta bir nokta verir. Böylece önerme, $C$'nin sayılamaz olduğunu yeniden ispatlar.
+Bu, @sec:cmpl-nested kısmındaki akıl yürütmenin kategori diliyle söylenişidir. $X = \mathbb{R}$ alınırsa $\mathbb{R}$'nin sayılamaz olduğu yeniden ispatlanır. Cantor kümesi $\mathbb{R}$ içinde kapalıdır, bu yüzden tamdır, ve yalıtılmış noktası yoktur. $C$'nin her $x$ noktasının üçlü basamakları $0$ ve $2$'dir (@prop:cpt-cantor-digits) ve $n$'inci basamağı değiştirmek, $C$ içinde $x$'ten $2 \cdot 3^{-n}$ uzaklıkta bir nokta verir. Böylece önerme, $C$'nin sayılamaz olduğunu yeniden ispatlar.
 
-İspat daha fazlasını verir. İzole noktası olmayan tam bir uzayda sayılabilir bir küme birinci kategoridendir, bu yüzden tümleyeni rezidüeldir ve özellikle yoğundur. Aynısı uzayın boş olmayan her açık kümesinde de geçerlidir.
+İspat daha fazlasını verir. Yalıtılmış noktası olmayan tam bir uzayda sayılabilir bir küme birinci kategoridendir, bu yüzden tümleyeni rezidüeldir ve özellikle yoğundur. Aynısı uzayın boş olmayan her açık kümesinde de geçerlidir.
 
 ## Rasyonel sayılar bir G-delta kümesi değildir
 
@@ -34,7 +34,7 @@ $$ \bigcap_n U_n \cap \bigcap_{q \in \mathbb{Q}} V_q = \mathbb{Q} \setminus \mat
 $\mathbb{R}$ tam olduğu için bu, @thm:baire-category ile çelişir. İkinci iddia tümleyenler alınarak elde edilir.
 :::
 
-Aynı ispat, izole noktası olmayan tam bir uzayın sayılabilir yoğun bir alt kümesinin hiçbir zaman bir $G_\delta$ kümesi olmadığını gösterir. Rasyonel sayılar birinci kategoriden bir $F_\sigma$ kümesi, irrasyonel sayılar ise rezidüel bir $G_\delta$ kümesidir. @sec:baire-meagre kısmındaki iki küme sınıfı iki tarafta farklı davranır.
+Aynı ispat, yalıtılmış noktası olmayan tam bir uzayın sayılabilir yoğun bir alt kümesinin hiçbir zaman bir $G_\delta$ kümesi olmadığını gösterir. Rasyonel sayılar birinci kategoriden bir $F_\sigma$ kümesi, irrasyonel sayılar ise rezidüel bir $G_\delta$ kümesidir. @sec:baire-meagre kısmındaki iki küme sınıfı iki tarafta farklı davranır.
 
 ## Süreklilik noktaları
 
@@ -81,7 +81,7 @@ Böyle bir dönüşüm için süreklilik noktalarının kümesi $\mathbb{Q}$ olu
 N1 bu soruyu @exr:cont-thomae-volterra alıştırmasında sordu. Vito Volterra soruyu 1881'de, Baire teoremi henüz yokken, farklı bir ispatla yanıtladı [@oconnor2013v]. Teorem daha fazlasını verir. $f \colon \mathbb{R} \to Y$ yoğun bir $D$ kümesinin her noktasında sürekliyse, süreklilik noktalarının $\bigcap_n G_n$ kümesi yoğun bir $G_\delta$ kümesidir, dolayısıyla rezidüeldir ve sayılamazdır (@exr:baire-dense-g-delta). Yoğun bir kümede sürekli olan bir fonksiyon, büyük bir kümede süreklidir.
 
 ::: check chk:baire-first-uses
-1. $\{ 0 \} \cup \{ 1/n : n \ge 1 \}$ kümesi, $\mathbb{R}$'nin uzaklığıyla, izole noktası olmayan tam bir uzay mıdır?
+1. $\{ 0 \} \cup \{ 1/n : n \ge 1 \}$ kümesi, $\mathbb{R}$'nin uzaklığıyla, yalıtılmış noktası olmayan tam bir uzay mıdır?
 2. $x < 0$ için $f(x) = 0$ ve $x \ge 0$ için $f(x) = 1$ olan fonksiyon için @thm:baire-continuity-points içindeki $G_1$ ve $G_2$ kümelerini bulun.
 3. $\mathbb{Z}$ kümesi, $\mathbb{R}$'nin bir $G_\delta$ kümesi midir?
 :::

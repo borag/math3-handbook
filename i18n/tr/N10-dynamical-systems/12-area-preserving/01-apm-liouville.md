@@ -19,7 +19,7 @@ $K = 0.97$ için düzlemde daireler ve $T_K$ altındaki görüntüleri. (a)~$(\p
 :::
 
 ::: definition def:apm-area-preserving (Alan koruyan dönüşüm)
-$W \subseteq \mathbb{R}^2$ açık olsun. $C^1$ sınıfından bir $f \colon W \to \mathbb{R}^2$ dönüşümü bire bir ise ve her $\mathbf{x} \in W$ için $\det Df(\mathbf{x}) = 1$ ise $f$'ye **alan koruyan dönüşüm** (area-preserving map) denir. Bu bölümde $\mathbb{S} = \mathbb{R}/2\pi\mathbb{Z}$ alınır (@sec:orb-circle kısmındaki $\mathbb{R}/\mathbb{Z}$ değil). $I$ bir aralık olmak üzere $\mathbb{S} \times I$ silindirinin bir dönüşümü, $\mathbb{R} \times I$ üzerindeki bir $F$ yükseltmesi alanı koruyorsa alanı korur; burada $F(\theta + 2\pi, r) = F(\theta, r) + (2\pi, 0)$ olur.
+$W \subseteq \mathbb{R}^2$ açık olsun. $C^1$ sınıfından bir $f \colon W \to \mathbb{R}^2$ dönüşümü birebir ise ve her $\mathbf{x} \in W$ için $\det Df(\mathbf{x}) = 1$ ise $f$'ye **alan koruyan dönüşüm** (area-preserving map) denir. Bu bölümde $\mathbb{S} = \mathbb{R}/2\pi\mathbb{Z}$ alınır (@sec:orb-circle kısmındaki $\mathbb{R}/\mathbb{Z}$ değil). $I$ bir aralık olmak üzere $\mathbb{S} \times I$ silindirinin bir dönüşümü, $\mathbb{R} \times I$ üzerindeki bir $F$ yükseltmesi alanı koruyorsa alanı korur; burada $F(\theta + 2\pi, r) = F(\theta, r) + (2\pi, 0)$ olur.
 :::
 
 Ters fonksiyon teoremi gereğince $f$, $W$'yu $f(W)$ açık kümesi üzerine taşıyan bir difeomorfizmadır. Böylece değişken değiştirme (@thm:change-of-variables), $W$ içindeki her kompakt Jordan ölçülebilir $D$ için $v(f(D)) = v(D)$ verir. $T_K$ dönüşümü düzlemde alanı korur. $T_K(\theta + 2\pi, r) = T_K(\theta, r) + (2\pi, 0)$ ve $T_K(\theta, r + 2\pi) = T_K(\theta, r) + (2\pi, 2\pi)$ olduğundan silindirde ve simitte de alanı korur.

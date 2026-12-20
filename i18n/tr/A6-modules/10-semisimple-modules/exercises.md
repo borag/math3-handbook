@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: exercise exr:ssm-z12 {level=1}
 1. $\mathbb{Z}/12$ modülünü ayrışmaz $\mathbb{Z}$-modüllerinin toplamı olarak yazın. $\mathbb{Z}/4$ modülünün ayrışmaz olduğunu gösterin.
 2. $\mathbb{Z}/12$ yarı basit midir? Kaidesini bulun ve $(6)$ için $\mathbb{Z}/12$ içinde bir tümleyen olmadığını gösterin.
-3. Basit $\mathbb{Z}/12$-modüllerini izomorfizmaya kadar bulun.
+3. Basit $\mathbb{Z}/12$-modüllerini izomorfizma farkıyla bulun.
 :::
 
 ::: exercise exr:ssm-char2 {level=1}
@@ -43,7 +43,7 @@ $\mathbb{H}$ gerçek kuaterniyonlar olsun ve $R = M_2(\mathbb{H})$ alınsın.
 :::
 
 ::: exercise exr:ssm-f2-dim3 {level=2}
-$\mathbb{F}_2$ üzerinde boyutu $3$ olan yarı basit $\mathbb{F}_2[x]$-modüllerini izomorfizmaya kadar sınıflandırın. $8$ sınıf olduğunu gösterin ve her biri için bir matris verin.
+$\mathbb{F}_2$ üzerinde boyutu $3$ olan yarı basit $\mathbb{F}_2[x]$-modüllerini izomorfizma farkıyla sınıflandırın. $8$ sınıf olduğunu gösterin ve her biri için bir matris verin.
 :::
 
 ::: exercise exr:ssm-no-nilpotent-ideal {level=2}
@@ -79,7 +79,7 @@ $G = C_2 \times C_2$ olsun ve üreteçleri $a$ ile $b$ olsun.
 :::
 
 ::: exercise exr:ssm-socle-essential {level=3}
-$M$ sonlu uzunluklu bir modül olsun. $M$'nin $0$ olmayan her $N$ alt modülünün, $\operatorname{soc}(M)$ ile kesişiminin $0$ dışında bir alt modül olduğunu gösterin. Bir $f : M \to M'$ dönüşümünün $\operatorname{soc}(M)$ üzerine kısıtlaması bire bir ise $f$'nin bire bir olduğunu sonuçlandırın. Kaidesi $0$ olan $M \neq 0$ bir $\mathbb{Z}$-modülü bulun.
+$M$ sonlu uzunluklu bir modül olsun. $M$'nin $0$ olmayan her $N$ alt modülünün, $\operatorname{soc}(M)$ ile kesişiminin $0$ dışında bir alt modül olduğunu gösterin. Bir $f : M \to M'$ dönüşümünün $\operatorname{soc}(M)$ üzerine kısıtlaması birebir ise $f$'nin birebir olduğunu sonuçlandırın. Kaidesi $0$ olan $M \neq 0$ bir $\mathbb{Z}$-modülü bulun.
 :::
 
 ::: exercise exr:ssm-tensor-split {level=3}
@@ -111,7 +111,7 @@ Maschke, karakteristiği $0$ olan sonlu bir grubun her temsilinin basit temsille
 :::
 
 ::: exercise exr:ssm-lean {level=2 lean=true}
-Mathlib'de `IsSimpleModule R M`, $M$'nin basit bir $R$-modülü olduğunu söyler. Schur lemmasını @thm:ssm-schur biçiminde ispatlayın: basit modüller arasında $0$ olmayan bir dönüşüm bire bir ve örtendir.
+Mathlib'de `IsSimpleModule R M`, $M$'nin basit bir $R$-modülü olduğunu söyler. Schur lemmasını @thm:ssm-schur biçiminde ispatlayın: basit modüller arasında $0$ olmayan bir dönüşüm birebir ve örtendir.
 
 ```lean
 example {R M N : Type*} [Ring R] [AddCommGroup M] [Module R M] [AddCommGroup N] [Module R N]

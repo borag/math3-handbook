@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir polinom, bir sabit çarpan dışında sıfırlarıyla belirlenir: $p(z) = c \prod_k (z - a_k)$. Euler, aynı şeyin sinüs için de geçerli olup olmadığını sordu. Sinüsün sıfırları tam sayılardır ve Euler şunu yazdı:
+Bir polinom, bir sabit çarpan farkıyla sıfırlarıyla belirlenir: $p(z) = c \prod_k (z - a_k)$. Euler, aynı şeyin sinüs için de geçerli olup olmadığını sordu. Sinüsün sıfırları tam sayılardır ve Euler şunu yazdı:
 $$ \sin \pi z = \pi z \Big( 1 - \frac{z^2}{1^2} \Big) \Big( 1 - \frac{z^2}{2^2} \Big) \Big( 1 - \frac{z^2}{3^2} \Big) \cdots , $$
 yani sonsuz dereceli bir polinom. @fig:ent-opening içindeki resim, gerçek doğru üzerinde ilk kısmi çarpımları gösteriyor. Her birinin sıfırları doğru yerdedir ve daha çok çarpan girdikçe çarpımlar $\sin \pi x$'e yaklaşır.
 

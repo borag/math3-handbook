@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:bin-algebra
 1. $2^7 = 128$, sonra $0$, sonra $7 \cdot 2^6 = 448$.
 2. Doğrudan, $1 - 8 + 28 - 56 = -35$. @prop:bin-partial-alternating ile $n = 8$ ve $m = 3$ için toplam $(-1)^3 \binom{7}{3} = -35$ olur.
-3. Bu, $11^n = \sum_k \binom{n}{k} 10^k$ olduğunu söyler. $n = 4$ için $1, 4, 6, 4, 1$ elemanları birer rakamdır ve $11^4 = 14641$. 5. satırda rakam olmayan 10 vardır, bu yüzden eldeler basamakları karıştırır: $11^5 = 161051$.
+3. Bu, $11^n = \sum_k \binom{n}{k} 10^k$ olduğunu söyler. $n = 4$ için $1, 4, 6, 4, 1$ elemanları birer basamaktır ve $11^4 = 14641$. 5. satırda basamak olmayan 10 vardır, bu yüzden eldeler basamakları karıştırır: $11^5 = 161051$.
 :::
 
 ::: answer chk:bin-central
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bin-mod-p
-1. İkili yazılışta 37'nin son rakamı 1, 100'ün son rakamı 0'dır. Bu yüzden $p = 2$ için Lucas teoremine göre $\binom{100}{37}$ çifttir.
+1. İkili yazılışta 37'nin son basamağı 1, 100'ün son basamağı 0'dır. Bu yüzden $p = 2$ için Lucas teoremine göre $\binom{100}{37}$ çifttir.
 2. İkili yazılışta $31 = 11111$'dir, bu yüzden 31. satırda tek sayı olan $2^5 = 32$ eleman vardır: hepsi. $32 = 100000$, bu yüzden 32. satırda tek sayı olan $2^1 = 2$ eleman vardır, uçlarda.
 3. $14 = 112_3$ ve $5 = 012_3$, bu yüzden $\binom{14}{5} \equiv \binom{1}{0}\binom{1}{1}\binom{2}{2} = 1 \pmod{3}$. Gerçekten de $\binom{14}{5} = 2002 = 3 \cdot 667 + 1$.
 :::
@@ -61,9 +61,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bin-lucas-small
-1. $\binom{12}{k}$, ancak ve ancak $k$'nin ikili yazılışındaki 1 rakamları $1100$'ün 1 rakamlarının bulunduğu yerlerdeyse tektir, yani $k \in \{0, 4, 8, 12\}$. Bu elemanlar $1, 495, 495, 1$'dir.
-2. $20 = 202_3$ ve $7 = 021_3$. 7'nin ortadaki rakamı 2, 20'ninki 0'dır, bu yüzden $\binom{20}{7} \equiv 0 \pmod{3}$.
-3. $30 = 110_5$ ve $12 = 022_5$. 12'nin ortadaki rakamı 2'dir ve 30'un aynı yerdeki rakamı olan 1'den büyüktür, bu yüzden $\binom{30}{12} \equiv 0 \pmod{5}$. Gerçekten de $86\,493\,225$ sayısı 5 ile biter.
+1. $\binom{12}{k}$, ancak ve ancak $k$'nin ikili yazılışındaki 1 basamakları $1100$'ün 1 basamaklarının bulunduğu yerlerdeyse tektir, yani $k \in \{0, 4, 8, 12\}$. Bu elemanlar $1, 495, 495, 1$'dir.
+2. $20 = 202_3$ ve $7 = 021_3$. 7'nin ortadaki basamağı 2, 20'ninki 0'dır, bu yüzden $\binom{20}{7} \equiv 0 \pmod{3}$.
+3. $30 = 110_5$ ve $12 = 022_5$. 12'nin ortadaki basamağı 2'dir ve 30'un aynı yerdeki basamağı olan 1'den büyüktür, bu yüzden $\binom{30}{12} \equiv 0 \pmod{5}$. Gerçekten de $86\,493\,225$ sayısı 5 ile biter.
 :::
 
 ::: solution exr:bin-vandermonde-two-ways
@@ -108,7 +108,7 @@ reviewed_by: ""
 
 ::: solution exr:bin-odd-entries
 1. İkili yazılışta $13 = 1101$'dir, bu yüzden $k$ yalnızca 8, 4 ve 1 değerli yerleri kullanabilir: $k \in \{0, 1, 4, 5, 8, 9, 12, 13\}$, yani sekiz değer, $2^3$.
-2. @cor:bin-odd-entries gereğince $n + 1$ elemanın hepsi ancak ve ancak $2^{s(n)} = n + 1$ ise tektir. $n \ge 1$ sayısının ikili yazılışında $b$ rakam olsun, yani $2^{b-1} \le n < 2^b$ ve $s(n) \le b$. $2^{s(n)} = n + 1 > 2^{b-1}$ ise $s(n) = b$ olur: bütün rakamlar 1'dir ve $n = 2^b - 1$. Tersine, $n = 2^b - 1$ için $s(n) = b$ ve $2^b = n + 1$. $n = 0 = 2^0 - 1$ durumu da sağlanır.
+2. @cor:bin-odd-entries gereğince $n + 1$ elemanın hepsi ancak ve ancak $2^{s(n)} = n + 1$ ise tektir. $n \ge 1$ sayısının ikili yazılışında $b$ basamak olsun, yani $2^{b-1} \le n < 2^b$ ve $s(n) \le b$. $2^{s(n)} = n + 1 > 2^{b-1}$ ise $s(n) = b$ olur: bütün basamaklar 1'dir ve $n = 2^b - 1$. Tersine, $n = 2^b - 1$ için $s(n) = b$ ve $2^b = n + 1$. $n = 0 = 2^0 - 1$ durumu da sağlanır.
 3. @prop:pascal-mod-2 içindeki madde 3 ile $j$ üzerinden tümevarım: $2^j$ ile $2^{j+1} - 1$ arasındaki satırlar, 0 ile $2^j - 1$ arasındaki satırların iki kopyasını içerir, bu yüzden sayı $3^j$'den $3^{j+1}$'e üç katına çıkar. Bu satırlarda toplam $2^j(2^j + 1)/2$ eleman vardır, bu yüzden tek elemanların oranı $2 \cdot 3^j / (2^j (2^j + 1))$ olur; bu oran $2 (3/4)^j$'den küçüktür ve 0'a yakınsar.
 :::
 
@@ -116,8 +116,8 @@ reviewed_by: ""
 `examples/D1/binomial` içindeki `Art` fonksiyonu üçgeni `#` ve `.` ile yazdırır ve testi, 0 ile 7 arasındaki satırları 2 modülünde yazdırır.
 
 1. $p = 2$ için resim, @fig:sierpinski-pascal içindeki resimdir.
-2. $p = 3$ için 0 ile 8 arasındaki satırlar, 0 ile 2 arasındaki satırların altı kopyasını üç düzeyde içerir: üstte bir kopya, altında iki, en altta üç kopya, aralarında boş üçgenler. 0 ile 26 arasındaki satırlar, 0 ile 8 arasındaki satırların altı kopyasını aynı düzende içerir ve böyle sürer. Lucas teoremine göre ancak ve ancak $k$'nin 3 tabanındaki her rakamı $n$'nin aynı yerdeki rakamından büyük değilse $\binom{n}{k} \not\equiv 0$ olur. $a \in \{0, 1, 2\}$ ve $r < 3^j$ için $3^j a + r$ satırları, baştaki rakam için $\binom{a}{b}$ çarpanını alır, yani üstteki $3^j$ satırı $a + 1$ kez tekrarlar.
-3. Sayılar 6, 36, 216, 1296'dır, yani formül $6^j$'dir. İspat: Lucas teoremine göre, $n < 3^j$ ve $\binom{n}{k} \not\equiv 0$ olan $(n, k)$ ikilileri, rakamları $j$ yerin her birinde $k_i \le n_i$ koşulunu sağlayanlardır. Her yerde $k_i \le n_i \le 2$ olan $1 + 2 + 3 = 6$ tane $(n_i, k_i)$ ikilisi vardır ve yerler birbirinden bağımsızdır, yani böyle $6^j$ ikili vardır.
+2. $p = 3$ için 0 ile 8 arasındaki satırlar, 0 ile 2 arasındaki satırların altı kopyasını üç düzeyde içerir: üstte bir kopya, altında iki, en altta üç kopya, aralarında boş üçgenler. 0 ile 26 arasındaki satırlar, 0 ile 8 arasındaki satırların altı kopyasını aynı düzende içerir ve böyle sürer. Lucas teoremine göre ancak ve ancak $k$'nin 3 tabanındaki her basamağı $n$'nin aynı yerdeki basamağından büyük değilse $\binom{n}{k} \not\equiv 0$ olur. $a \in \{0, 1, 2\}$ ve $r < 3^j$ için $3^j a + r$ satırları, baştaki basamak için $\binom{a}{b}$ çarpanını alır, yani üstteki $3^j$ satırı $a + 1$ kez tekrarlar.
+3. Sayılar 6, 36, 216, 1296'dır, yani formül $6^j$'dir. İspat: Lucas teoremine göre, $n < 3^j$ ve $\binom{n}{k} \not\equiv 0$ olan $(n, k)$ ikilileri, basamakları $j$ yerin her birinde $k_i \le n_i$ koşulunu sağlayanlardır. Her yerde $k_i \le n_i \le 2$ olan $1 + 2 + 3 = 6$ tane $(n_i, k_i)$ ikilisi vardır ve yerler birbirinden bağımsızdır, yani böyle $6^j$ ikili vardır.
 :::
 
 ::: solution exr:bin-lean
@@ -140,7 +140,7 @@ theorem four_pow_le (n : ℕ) (hn : 0 < n) : 4 ^ n ≤ 2 * n * (2 * n).choose n 
 ::: solution exr:bin-ballot
 1. $i$ oydan sonra yol $(x, y)$ noktasındadır; $x$ oy $A$ için, $y$ oy $B$ içindir. $A$ hiçbir zaman geride değilse her noktada $y \le x$ olur, yani $y < x + 1$; koordinatlar tam sayı olduğundan bu, hiçbir noktanın $y = x + 1$ doğrusu üzerinde ya da üstünde olmaması demektir. Doğrunun üstüne çıkan bir yol ona değmek zorundadır, çünkü $y - x$ her adımda 1 değişir.
 2. $b \le a$ olduğundan $(0, 0)$ ve $(a, b)$ noktaları $y = x + 1$ doğrusunun altındadır. $(0, 0)$ noktasının ayna görüntüsü $(-1, 1)$'dir. @thm:reflection-principle ve @eq:bin-paths-count ile doğruya değen yolların sayısı $\binom{a+b}{a+1}$ olur, yani iyi yolların sayısı $\binom{a+b}{a} - \binom{a+b}{a+1} = \bigl(1 - \frac{b}{a+1}\bigr)\binom{a+b}{a} = \frac{a - b + 1}{a+1}\binom{a+b}{a}$'dır.
-3. $A$'nın kesin olarak önde olduğu bir sıra $A$ için bir oyla başlar. Bu oyu çıkarın. Yeni sayımdaki $x$ ve $y$ oyları için, $i$ oydan sonra $A$'nın eski sayımdaki oyu $x + 1 > y$'dir; yani $x \ge y$. Geri kalan, $A$'nın hiçbir zaman geride olmadığı, $a - 1$ ve $b$ oylu bir sıradır ve bu fonksiyon bire bir örtendir. $a - 1 \ge b$ ile madde 2'den sayı $\frac{a - b}{a}\binom{a+b-1}{a-1} = \frac{a - b}{a} \cdot \frac{a}{a+b}\binom{a+b}{a} = \frac{a-b}{a+b}\binom{a+b}{a}$ olur.
+3. $A$'nın kesin olarak önde olduğu bir sıra $A$ için bir oyla başlar. Bu oyu çıkarın. Yeni sayımdaki $x$ ve $y$ oyları için, $i$ oydan sonra $A$'nın eski sayımdaki oyu $x + 1 > y$'dir; yani $x \ge y$. Geri kalan, $A$'nın hiçbir zaman geride olmadığı, $a - 1$ ve $b$ oylu bir sıradır ve bu fonksiyon birebir örtendir. $a - 1 \ge b$ ile madde 2'den sayı $\frac{a - b}{a}\binom{a+b-1}{a-1} = \frac{a - b}{a} \cdot \frac{a}{a+b}\binom{a+b}{a} = \frac{a-b}{a+b}\binom{a+b}{a}$ olur.
 4. $\frac{6 - 4 + 1}{7} = \frac{3}{7}$, yani 210 sıranın 90'ı.
 :::
 
@@ -161,7 +161,7 @@ theorem four_pow_le (n : ℕ) (hn : 0 < n) : 4 ^ n ≤ 2 * n * (2 * n).choose n 
 ::: solution exr:bin-lucas
 1. $n = \sum_i n_i p^i$ yazın. O zaman $(1 + x)^n = \prod_i \bigl((1+x)^{p^i}\bigr)^{n_i}$ olur ve @prop:bin-prime-row ile her $(1+x)^{p^i}$, $1 + x^{p^i}$ ile denktir. Çarpımlar denklikleri korur.
 2. @prop:bin-expansion ile $(1 + x^{p^i})^{n_i} = \sum_{c_i=0}^{n_i}\binom{n_i}{c_i} x^{c_i p^i}$. $i$ üzerinden çarpımı açmak her çarpandan bir $c_i$ terimi seçer ve $\prod_i \binom{n_i}{c_i} x^{c_i p^i}$ verir.
-3. $(c_0, \dots, c_r)$ teriminin $x^e$ çarpanı vardır, $e = \sum_i c_i p^i$. $0 \le c_i \le p - 1$ olduğundan $c_i$ sayıları $e$'nin $p$ tabanındaki rakamlarıdır. $p$ tabanında farklı rakamları olan iki sayı, $p$ tabanındaki yazılışın tekliği gereği farklıdır.
+3. $(c_0, \dots, c_r)$ teriminin $x^e$ çarpanı vardır, $e = \sum_i c_i p^i$. $0 \le c_i \le p - 1$ olduğundan $c_i$ sayıları $e$'nin $p$ tabanındaki basamaklarıdır. $p$ tabanında farklı basamakları olan iki sayı, $p$ tabanındaki yazılışın tekliği gereği farklıdır.
 4. Madde 3 gereğince sağ tarafta $x^k$'nin katsayısı en çok bir seçimden gelir: bütün $i$ için $c_i = k_i$ olan seçimden. Bu seçim, bütün $i$ için $k_i \le n_i$ olduğunda vardır ve katsayısı $\prod_i \binom{n_i}{k_i}$'dir. Sol tarafta katsayı $\binom{n}{k}$'dir, yani ikisi $p$ modülünde denktir. Bazı $k_i > n_i$ ise hiçbir terim $x^k$ vermez, bu yüzden $\binom{n}{k} \equiv 0$ olur; $\binom{n_i}{k_i} = 0$ olduğundan bu, formülle uyumludur.
-5. $pn$'nin $p$ tabanındaki rakamları, $n$'nin rakamlarının ardına 0 gelmesiyle oluşur; $pk$ için de aynısı geçerlidir. Lucas teoremi $\binom{pn}{pk} \equiv \binom{0}{0}\prod_i\binom{n_i}{k_i} \equiv \binom{n}{k} \pmod{p}$ verir.
+5. $pn$'nin $p$ tabanındaki basamakları, $n$'nin basamaklarının ardına 0 gelmesiyle oluşur; $pk$ için de aynısı geçerlidir. Lucas teoremi $\binom{pn}{pk} \equiv \binom{0}{0}\prod_i\binom{n_i}{k_i} \equiv \binom{n}{k} \pmod{p}$ verir.
 :::

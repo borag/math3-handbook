@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir simetri grubunun eleman sayısını yörünge-sabitleyen teoremiyle saymak;
 - küçük grupların eşlenik sınıflarını, merkezleyenlerini ve normalleyenlerini bulmak ve sınıf denklemlerini yazmak;
 - bir $p$-grubunun aşikâr olmayan bir merkezi olduğunu ve mertebesi $p^2$ olan bir grubun değişmeli olduğunu ispatlamak;
-- renklendirmeleri ve kolyeleri simetriye göre Burnside lemmasıyla saymak;
+- renklendirmeleri ve kolyeleri simetri farkıyla Burnside lemmasıyla saymak;
 - Cauchy teoremini ispatlamak ve asal mertebeli elemanları bulmak için kullanmak.
 
 ## Ön koşullar

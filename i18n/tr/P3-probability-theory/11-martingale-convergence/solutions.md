@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:mconv-levy-upward
 1. $\mathcal{D}_1$'in atomları $[0, \frac12)$ ve $[\frac12, 1)$'dir. Birincisinde $\mathbb{E}[U^2 \mid \mathcal{D}_1] = 2 \int_0^{1/2} u^2 \, du = \frac{1}{12}$ olur. İkincisinde $2 \int_{1/2}^1 u^2 \, du = \frac{7}{12} = 0.583333$ olur, bu da $U = 0.7$ noktasındaki değerdir.
 2. O zaman $\mathcal{F}_\infty = \mathcal{F}_0$ olur ve teorem, sabit $\mathbb{E}[X \mid \mathcal{F}_0]$ dizisinin kendisine yakınsadığını söyler. Yeni bir şey söylemez.
-3. Uzunluğu $2^{-N}$ olan her dyadik aralıkta, sıfır ölçülü bir küme dışında sabit olan $f$ fonksiyonları için. Bunlar $\mathcal{D}_N$'ye göre ölçülebilir $f$ fonksiyonlarıdır.
+3. Uzunluğu $2^{-N}$ olan her dyadik aralıkta, sıfır ölçülü bir küme farkıyla sabit olan $f$ fonksiyonları için. Bunlar $\mathcal{D}_N$'ye göre ölçülebilir $f$ fonksiyonlarıdır.
 :::
 
 ::: answer chk:mconv-zero-one

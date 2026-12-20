@@ -20,7 +20,7 @@ Bu test, bu kitabın F1 İspatlar ve D1 Ayrık Matematik kitaplarından kulland�
 ## Kalanlar
 
 5. $2^{100}$ sayısının 7'ye bölümünden kalanı bulun.
-6. Bir tam sayının ve ondalık rakamları toplamının 9'a bölümünden aynı kalanı verdiğini ispatlayın.
+6. Bir tam sayının ve ondalık basamakları toplamının 9'a bölümünden aynı kalanı verdiğini ispatlayın.
 
 ## Sayma
 

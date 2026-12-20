@@ -50,7 +50,7 @@ $$
 Sol yan bir tam sayıdır, bu yüzden @lem:rcp-constant gereğince $q$ onu böler. $q \nmid p^*$ olduğundan $(p^*)^{(q-1)/2} \equiv \left(\frac{q}{p}\right) \pmod q$ elde ederiz. Euler ölçütüne göre sol yan $\equiv \left(\frac{p^*}{q}\right)$ olur. $q \geq 3$ modülünde denk olan $\pm 1$ değerindeki iki sayı eşittir, bu yüzden $\left(\frac{q}{p}\right) = \left(\frac{p^*}{q}\right)$ olur. Bu, @sec:rcp-statement içindeki yasanın, $p$ ile $q$'nun rolleri değiştirilmiş kısa biçimidir.
 :::
 
-@fig:rcp-proof-map içindeki resim, iki ispatı karşılaştırır. Birinci ispat elemanterdir ama yasanın nedenini gizler. İkincisi yasanın nereden geldiğini gösterir: $\sqrt{p^*}$, mertebesi $p$ olan birim köklerin ürettiği cismin içindedir. $q$. kuvvete yükseltme bu cisim üzerinde iki yolla etki eder ve ikisi aynı sonucu vermelidir. Bu fikir kübik ve daha yüksek karşılıklılık yasalarına uzanır ve cebirsel sayılar teorisinin başlangıcıdır.
+@fig:rcp-proof-map içindeki resim, iki ispatı karşılaştırır. Birinci ispat elemanterdir ama yasanın nedenini gizler. İkincisi yasanın nereden geldiğini gösterir: $\sqrt{p^*}$, mertebesi $p$ olan birim köklerin ürettiği cismin içindedir. $q$. kuvvete yükseltme bu cisim üzerinde iki yolla etki eder ve ikisi aynı sonucu vermelidir. Bu fikir kübik ve daha yüksek karşılıklılık yasalarına uzanır ve cebirsel sayı teorisinin başlangıcıdır.
 
 ::: figure fig:rcp-proof-map {fig=t1-rcp-proof-map width=0.95}
 Karesel karşılıklılığın iki ispatı. Üstte: Gauss lemması, Eisenstein lemması ve bir dikdörtgendeki kafes noktalarının sayımı. Altta: Gauss toplamı, onun karesi $p^*$, iki yolla hesaplanan $q$. kuvvet ve Euler ölçütüyle karşılaştırma.

@@ -91,7 +91,7 @@ Burada $k = 3$ ve $\lambda = 1$. @prop:dbc-design içindeki üçüncü denklem $
 :::
 
 ::: solution exr:dbc-inversions
-$\sigma'$, $\sigma$'nın değerlerini ters sırada listelesin: $\sigma'(i) = \sigma(n + 1 - i)$. $\sigma \mapsto \sigma'$ dönüşümü bire bir eşlemedir ve kendi tersidir. Bir konum ikilisi, $\sigma$ ve $\sigma'$ permütasyonlarından tek birinin inversiyonudur, bu yüzden $\operatorname{inv}(\sigma) + \operatorname{inv}(\sigma') = \binom{n}{2}$. Bütün $\sigma$'lar üzerinden toplamak her permütasyonu iki kez sayar, yani $2 \sum_\sigma \operatorname{inv}(\sigma) = n! \binom{n}{2}$ ve ortalama $\frac12 \binom{n}{2} = n(n - 1)/4$ olur.
+$\sigma'$, $\sigma$'nın değerlerini ters sırada listelesin: $\sigma'(i) = \sigma(n + 1 - i)$. $\sigma \mapsto \sigma'$ dönüşümü birebir eşlemedir ve kendi tersidir. Bir konum ikilisi, $\sigma$ ve $\sigma'$ permütasyonlarından tek birinin inversiyonudur, bu yüzden $\operatorname{inv}(\sigma) + \operatorname{inv}(\sigma') = \binom{n}{2}$. Bütün $\sigma$'lar üzerinden toplamak her permütasyonu iki kez sayar, yani $2 \sum_\sigma \operatorname{inv}(\sigma) = n! \binom{n}{2}$ ve ortalama $\frac12 \binom{n}{2} = n(n - 1)/4$ olur.
 
 Tablo diliyle: satırlar permütasyonlardır, sütunlar $i < j$ olan $\binom{n}{2}$ ikilidir ve bir hücre, ikili bir inversiyon ise 1 içerir. $\sigma(i)$ ile $\sigma(j)$ değerlerinin yer değiştirmesi, her sütunun $n!/2$ tane 1 içerdiğini gösterir.
 :::

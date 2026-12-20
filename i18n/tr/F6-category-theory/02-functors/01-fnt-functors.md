@@ -67,7 +67,7 @@ $F(f^{-1}) \circ F(f) = F(f^{-1} \circ f) = F(1_X) = 1_{F(X)}$ olur ve aynı bi�
 
 Bu önerme, iki nesnenin izomorf olmadığını göstermek için hızlı bir testtir. $\mathbb{R}$ ve $\mathbb{R} \setminus \{0\}$ uzayları homeomorf değildir, çünkü $\pi_0$ onları $1$ ve $2$ elemanlı kümelere gönderir. $S_3$ ve $\mathbb{Z}/6$ grupları izomorf değildir, çünkü değişmelileştirme onları $\mathbb{Z}/2$ ve $\mathbb{Z}/6$'ya gönderir. Bölüm sonundaki Lean alıştırması bu önermeyi Mathlib'de ispatlar.
 
-Aynı ispat, bir funktörün parçalanan monomorfizmaları ve parçalanan epimorfizmaları koruduğunu gösterir. Bütün monomorfizmaları korumaz. $\mathsf{2}$ kategorisinde $u \colon 0 \to 1$ oku bir monomorfizmadır, nitekim bir ön sıralamanın her oku öyledir. $F \colon \mathsf{2} \to \mathsf{Set}$ funktörü $0$'ı $\{a, b\}$'ye, $1$'i $\{c\}$'ye ve $u$'yu sabit fonksiyona göndersin. Bu bir funktördür ve $F(u)$ bire bir değildir, dolayısıyla $\mathsf{Set}$ kategorisinin bir monomorfizması değildir.
+Aynı ispat, bir funktörün parçalanan monomorfizmaları ve parçalanan epimorfizmaları koruduğunu gösterir. Bütün monomorfizmaları korumaz. $\mathsf{2}$ kategorisinde $u \colon 0 \to 1$ oku bir monomorfizmadır, nitekim bir ön sıralamanın her oku öyledir. $F \colon \mathsf{2} \to \mathsf{Set}$ funktörü $0$'ı $\{a, b\}$'ye, $1$'i $\{c\}$'ye ve $u$'yu sabit fonksiyona göndersin. Bu bir funktördür ve $F(u)$ birebir değildir, dolayısıyla $\mathsf{Set}$ kategorisinin bir monomorfizması değildir.
 
 ## Bir funktörü kontrol etmek
 

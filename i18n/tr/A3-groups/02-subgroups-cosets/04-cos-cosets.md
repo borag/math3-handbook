@@ -44,11 +44,11 @@ Bir denklik bağıntısının sınıfları kümeyi böler (@thm:equivalence-part
 :::
 
 ::: proposition prop:cos-coset-size (Bütün yan kümeler alt grubun büyüklüğündedir)
-$G$'deki her $g$ için $h \mapsto gh$ dönüşümü $H$'den $gH$'ye bire bir örten bir fonksiyondur. Dolayısıyla sonlu bir $H$ alt grubunun her sol yan kümesi $|H|$ elemanlıdır.
+$G$'deki her $g$ için $h \mapsto gh$ dönüşümü $H$'den $gH$'ye birebir örten bir fonksiyondur. Dolayısıyla sonlu bir $H$ alt grubunun her sol yan kümesi $|H|$ elemanlıdır.
 :::
 
 ::: proof
-Dönüşüm, $gH$'nin tanımı gereğince $gH$ üzerine örtendir. Sadeleştirme ile bire birdir: $gh = gh'$ ise $h = h'$ olur.
+Dönüşüm, $gH$'nin tanımı gereğince $gH$ üzerine örtendir. Sadeleştirme ile birebirdir: $gh = gh'$ ise $h = h'$ olur.
 :::
 
 Aynı ispatlar, $ab^{-1} \in H$ bağıntısıyla sağ yan kümeler için de geçerlidir. $H$'nin sol yan kümelerini sıralamak için bir $g_1$ elemanı alın ve $g_1 H$'yi yazın. Sonra henüz yazılmamış bir $g_2$ elemanı alın ve $g_2 H$'yi yazın, böyle devam edin. $g_1, g_2, \dots$ elemanları, her yan küme için bir tane olmak üzere [yan küme temsilcileri]{.idx}dir.
@@ -64,7 +64,7 @@ Demek ki $(1\ 3)H \neq H(1\ 3)$ olur ve üç sol yan kümeden yalnızca $H$ bir 
 $S_3$'te $H = \langle (1\ 2) \rangle$ alt grubunun sol yan kümeleri (solda) ve sağ yan kümeleri (sağda). Altı eleman iki panelde de aynı yerlerdedir ve her yan küme kendi renginde bir çizgidir. Yalnızca $H$ iki bölüntüde de vardır.
 :::
 
-İki bölüntünün parça sayısı yine aynıdır: burada üçtür. $x \mapsto x^{-1}$ dönüşümü $gH$'yi $\{h^{-1}g^{-1}\} = Hg^{-1}$'ye gönderir, yani sol yan kümeleri sağ yan kümelerin üzerine bire bir taşır. Bölüm 3, iki bölüntünün aynı olduğu alt grupları inceler.
+İki bölüntünün parça sayısı yine aynıdır: burada üçtür. $x \mapsto x^{-1}$ dönüşümü $gH$'yi $\{h^{-1}g^{-1}\} = Hg^{-1}$'ye gönderir, yani sol yan kümeleri sağ yan kümelerin üzerine birebir taşır. Bölüm 3, iki bölüntünün aynı olduğu alt grupları inceler.
 
 ::: definition def:cos-index (İndeks)
 $H$'nin $G$'deki sol yan kümelerinin sayısına $H$'nin $G$'deki **indeks**i (index) denir ve bu sayı $[G : H]$ ile yazılır. Sonsuz olabilir.

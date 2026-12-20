@@ -9,11 +9,11 @@ reviewed_by: ""
 Kısım 7.2 ve 7.3, iyi sıralama teoremini ve Zorn lemmasını seçim aksiyomundan ispatladı. Bu kısım karşıtlarını ispatlar ve dördüncü bir önerme ekler: herhangi iki küme büyüklük bakımından karşılaştırılabilir. Dört ispatın hepsi ZF içinde çalışır ve varsayılan önermenin ötesinde seçim kullanılmaz.
 
 ::: proposition prop:cho-comparability (Karşılaştırılabilirlik iyi sıralamalar verir)
-ZF üzerinde, herhangi iki $A$ ve $B$ kümesi için $A$'dan $B$'ye ya da $B$'den $A$'ya bire bir bir fonksiyon olduğunu varsayın. O zaman her kümenin bir iyi sıralaması vardır.
+ZF üzerinde, herhangi iki $A$ ve $B$ kümesi için $A$'dan $B$'ye ya da $B$'den $A$'ya birebir bir fonksiyon olduğunu varsayın. O zaman her kümenin bir iyi sıralaması vardır.
 :::
 
 ::: proof
-$A$ bir küme olsun ve $h(A)$, @thm:crd-hartogs ile verilen Hartogs sayısı olsun. Tanım gereğince $h(A)$'dan $A$'ya bire bir fonksiyon yoktur. Hipotez gereğince $A$'dan $h(A)$'ya bire bir bir fonksiyon vardır. $i \colon A \to h(A)$ bire bir olsun ve $a \prec b$ bağıntısını, ancak ve ancak $i(a) < i(b)$ ise sağlanacak biçimde tanımlayın. $i$ dönüşümü, $(A, \prec)$'den $h(A)$ ordinalinin bir alt kümesi üzerine bir izomorfizmadır. İyi sıralı bir kümenin alt kümesi iyi sıralıdır, bu yüzden $\prec$, $A$ üzerinde bir iyi sıralamadır.
+$A$ bir küme olsun ve $h(A)$, @thm:crd-hartogs ile verilen Hartogs sayısı olsun. Tanım gereğince $h(A)$'dan $A$'ya birebir fonksiyon yoktur. Hipotez gereğince $A$'dan $h(A)$'ya birebir bir fonksiyon vardır. $i \colon A \to h(A)$ birebir olsun ve $a \prec b$ bağıntısını, ancak ve ancak $i(a) < i(b)$ ise sağlanacak biçimde tanımlayın. $i$ dönüşümü, $(A, \prec)$'den $h(A)$ ordinalinin bir alt kümesi üzerine bir izomorfizmadır. İyi sıralı bir kümenin alt kümesi iyi sıralıdır, bu yüzden $\prec$, $A$ üzerinde bir iyi sıralamadır.
 :::
 
 ::: lean prop:cho-comparability
@@ -27,7 +27,7 @@ ZF üzerinde şu önermeler denktir.
 1. Seçim aksiyomu.
 2. İyi sıralama teoremi: her kümenin bir iyi sıralaması vardır.
 3. Zorn lemması: her zincirin bir üst sınırı olan her kısmi sıralı kümenin bir maksimal elemanı vardır.
-4. Karşılaştırılabilirlik: herhangi iki $A$ ve $B$ kümesi için $A$'dan $B$'ye ya da $B$'den $A$'ya bire bir bir fonksiyon vardır.
+4. Karşılaştırılabilirlik: herhangi iki $A$ ve $B$ kümesi için $A$'dan $B$'ye ya da $B$'den $A$'ya birebir bir fonksiyon vardır.
 :::
 
 ::: proof
@@ -37,7 +37,7 @@ ZF üzerinde şu önermeler denktir.
 
 3'ten 1 çıkar. $\mathcal{F}$ boş olmayan kümelerden oluşan bir küme olsun. $P$, kısmi seçim fonksiyonlarının kümesi olsun: $\operatorname{dom} g \subseteq \mathcal{F}$ ve her $X \in \operatorname{dom} g$ için $g(X) \in X$ olan $g$ fonksiyonları. $P$'yi, ikililerin kümeleri olarak kapsama ile sıralayın. Boş fonksiyon $P$ içindedir. $P$ içindeki bir $C$ zinciri için $C$'nin herhangi iki elemanı, biri ötekini içerdiğinden, ikisinin de tanımlı olduğu yerde aynı değeri alır. Böylece $\bigcup C$ bir fonksiyondur, $P$ içindedir ve $C$'nin bir üst sınırıdır. Zorn lemması gereğince $P$'nin bir maksimal elemanı $g$ vardır. Bir $X \in \mathcal{F}$ için $X \notin \operatorname{dom} g$ olsaydı, bir $x \in X$ seçerdik. O zaman $g \cup \{(X, x)\}$, $P$ içinde ve $g$'den büyük olurdu. Demek ki $\operatorname{dom} g = \mathcal{F}$ ve $g$ bir seçim fonksiyonudur.
 
-2'den 4 çıkar. $A$ ve $B$'nin iyi sıralamaları olsun. O zaman $|A|$ ve $|B|$ ordinaldir ve biri ötekinin alt kümesidir. $|A| \subseteq |B|$ ise $A \approx |A| \subseteq |B| \approx B$ olur, yani $A$'dan $B$'ye bire bir bir fonksiyon vardır. Öbür durumda $B$'den $A$'ya bire bir bir fonksiyon vardır.
+2'den 4 çıkar. $A$ ve $B$'nin iyi sıralamaları olsun. O zaman $|A|$ ve $|B|$ ordinaldir ve biri ötekinin alt kümesidir. $|A| \subseteq |B|$ ise $A \approx |A| \subseteq |B| \approx B$ olur, yani $A$'dan $B$'ye birebir bir fonksiyon vardır. Öbür durumda $B$'den $A$'ya birebir bir fonksiyon vardır.
 
 4'ten 2'nin çıkması @prop:cho-comparability ile gösterilir.
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-G. Cardano şans oyunları üzerine ilk kitabı 1564 civarında yazdı; kitap ancak 1663'te yayımlandı. B. Pascal ile P. Fermat'nın 1654'te bahis paylaşımı üzerine yazdıkları mektuplar, kuramın olağan başlangıcı sayılır. C. Huygens, 1657'de bu konuda basılan ilk metni yazdı. T. Bayes'in, ölümünden sonra R. Price tarafından yayımlanan denemesi ters problemi çözdü: gözlenen etkilerden nedenin olasılığına ulaşmak [@bayes1763]. P.-S. Laplace bu kuralı genel bir çıkarım yöntemi hâline getirdi.
+G. Cardano şans oyunları üzerine ilk kitabı 1564 civarında yazdı; kitap ancak 1663'te yayımlandı. B. Pascal ile P. Fermat'nın 1654'te bahis paylaşımı üzerine yazdıkları mektuplar, teorinin olağan başlangıcı sayılır. C. Huygens, 1657'de bu konuda basılan ilk metni yazdı. T. Bayes'in, ölümünden sonra R. Price tarafından yayımlanan denemesi ters problemi çözdü: gözlenen etkilerden nedenin olasılığına ulaşmak [@bayes1763]. P.-S. Laplace bu kuralı genel bir çıkarım yöntemi hâline getirdi.
 
 I.-J. Bienaymé varyans için eşitsizliği 1853'te buldu. P. L. Chebyshev onu yeniden buldu ve 1867'de bir büyük sayılar yasasını ispatlamak için kullandı [@chebyshev1867]. R. von Mises doğum günü problemini 1939'da ortaya koydu. S. Selvin üç kapı bilmecesini 1975 tarihli bir mektupta ifade etti [@selvin1975]. Bilmece 1990'da ünlendi: M. vos Savant bir dergide $2/3$ cevabını verdi ve bazıları matematikçi olan binlerce okuyucu, yanıldığını söylemek için ona mektup yazdı.
 
@@ -16,7 +16,7 @@ P. Erdős, Ramsey sayıları için alt sınırı 1947'de çizgeleri sayarak ispa
 
 ## Buradan nereye
 
-P1 Olasılık, olasılık uzaylarını genel olarak kurar: sonsuz sayıda sonuç ve yoğunluklar da buna dahildir. Büyük sayılar yasalarını ve merkezî limit teoremini ispatlar. İlk dört bölümü bu bölümün tanımlarını genelleştirir ve sonlu durum akılda tutulacak model olarak kalır. Bölüm 16, rastgele seçimler yapan algoritmaları çözümlemek için beklenen değerleri kullanır ve C2 Algoritmalar bunu sürdürür. D3 Çizge Kuramı rastgele çizgeleri ve olasılıksal yöntemi ikinci momentler ve silme yöntemiyle birlikte kullanır. P2 İstatistik ise Bayes kuralını bir çıkarım yöntemine dönüştürür.
+P1 Olasılık, olasılık uzaylarını genel olarak kurar: sonsuz sayıda sonuç ve yoğunluklar da buna dahildir. Büyük sayılar yasalarını ve merkezî limit teoremini ispatlar. İlk dört bölümü bu bölümün tanımlarını genelleştirir ve sonlu durum akılda tutulacak model olarak kalır. Bölüm 16, rastgele seçimler yapan algoritmaları çözümlemek için beklenen değerleri kullanır ve C2 Algoritmalar bunu sürdürür. D3 Çizge Teorisi rastgele çizgeleri ve olasılıksal yöntemi ikinci momentler ve silme yöntemiyle birlikte kullanır. P2 İstatistik ise Bayes kuralını bir çıkarım yöntemine dönüştürür.
 
 ## Başka kitaplar
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir bisiklet kilidinin üç çarkı vardır ve her çarkta 0'dan 9'a kadar rakamlar bulunur. Kilidin bir ayarı, 0 4 7 gibi üç rakamlık bir listedir ve çarpma ilkesi $10^3 = 1000$ ayar olduğunu söyler. Rakamlar tekrarlanabilir ve sıra önemlidir: 0 4 7 ile 7 4 0 farklı kilitleri açar. Bu türden listeler sayma işinde her yerde karşımıza çıkar, bu yüzden onlara bir ad veririz.
+Bir bisiklet kilidinin üç çarkı vardır ve her çarkta 0'dan 9'a kadar basamaklar bulunur. Kilidin bir ayarı, 0 4 7 gibi üç basamaklık bir listedir ve çarpma ilkesi $10^3 = 1000$ ayar olduğunu söyler. Basamaklar tekrarlanabilir ve sıra önemlidir: 0 4 7 ile 7 4 0 farklı kilitleri açar. Bu türden listeler sayma işinde her yerde karşımıza çıkar, bu yüzden onlara bir ad veririz.
 
 ::: definition def:word (Kelime)
 $A$, [alfabe]{.idx} adı verilen sonlu bir küme ve $k \ge 0$ bir tam sayı olsun. $A$ üzerinde uzunluğu $k$ olan bir **kelime** (word), $A$'nın elemanlarından oluşan ve $a_1a_2 \cdots a_k$ biçiminde yazılan $(a_1, a_2, \dots, a_k)$ listesidir. Bu kelimelerin kümesi $A^k$'dir. $k = 0$ için tek bir kelime, [boş kelime]{.idx} vardır.
@@ -29,7 +29,7 @@ $A$ ve $B$ sonlu kümeler olsun ve $\lvert A \rvert = m$, $\lvert B \rvert = n$ 
 :::
 
 ::: proof
-$A$'nın elemanlarını $a_1, \dots, a_m$ diye sıralayın. Bir $f \colon A \to B$ fonksiyonu $(f(a_1), \dots, f(a_m))$ listesini verir ve $B$'nin elemanlarından oluşan her $(b_1, \dots, b_m)$ listesi tek bir fonksiyondan gelir: $f(a_i) = b_i$ olan fonksiyondan. Yani $f \mapsto (f(a_1), \dots, f(a_m))$, $B^A$ kümesinden $B$ üzerinde uzunluğu $m$ olan listelerin kümesine bire bir örten bir fonksiyondur. Böyle bir listenin her yerinde, diğer yerlerde ne olursa olsun, $n$ seçenek vardır. Bu yüzden çarpma ilkesi (@thm:product-rule) $n^m$ liste sayar. @prop:cnt-same-size gereğince $\lvert B^A \rvert = n^m$ bulunur. $A$ üzerinde uzunluğu $k$ olan kelimeler $[k]$'den $A$'ya giden fonksiyonlardır, dolayısıyla $\lvert A^k \rvert = \lvert A \rvert^k$.
+$A$'nın elemanlarını $a_1, \dots, a_m$ diye sıralayın. Bir $f \colon A \to B$ fonksiyonu $(f(a_1), \dots, f(a_m))$ listesini verir ve $B$'nin elemanlarından oluşan her $(b_1, \dots, b_m)$ listesi tek bir fonksiyondan gelir: $f(a_i) = b_i$ olan fonksiyondan. Yani $f \mapsto (f(a_1), \dots, f(a_m))$, $B^A$ kümesinden $B$ üzerinde uzunluğu $m$ olan listelerin kümesine birebir örten bir fonksiyondur. Böyle bir listenin her yerinde, diğer yerlerde ne olursa olsun, $n$ seçenek vardır. Bu yüzden çarpma ilkesi (@thm:product-rule) $n^m$ liste sayar. @prop:cnt-same-size gereğince $\lvert B^A \rvert = n^m$ bulunur. $A$ üzerinde uzunluğu $k$ olan kelimeler $[k]$'den $A$'ya giden fonksiyonlardır, dolayısıyla $\lvert A^k \rvert = \lvert A \rvert^k$.
 :::
 
 ::: lean thm:count-functions
@@ -54,7 +54,7 @@ $A$, $n$ elemanlı sonlu bir küme olsun. Onun [[power-set|kuvvet kümesi]] $\ma
 :::
 
 ::: proof
-$S \mapsto \chi_S$ dönüşümü, $A$'nın her alt kümesini $A$'dan $\{0, 1\}$'e giden bir fonksiyona gönderir. Bu fonksiyon bire bir örtendir. Tersi, bir $g \colon A \to \{0, 1\}$ fonksiyonunu $\{x \in A : g(x) = 1\}$ alt kümesine gönderir ve iki dönüşüm birbirini geri alır: $\chi_S$'nin alt kümesi $S$'dir ve $\{x : g(x) = 1\}$ kümesinin göstergesi $g$'dir. @thm:count-functions gereğince $A$'dan $\{0, 1\}$'e giden $2^n$ fonksiyon vardır, dolayısıyla @prop:cnt-same-size gereğince $\lvert \mathcal{P}(A) \rvert = 2^n$.
+$S \mapsto \chi_S$ dönüşümü, $A$'nın her alt kümesini $A$'dan $\{0, 1\}$'e giden bir fonksiyona gönderir. Bu fonksiyon birebir örtendir. Tersi, bir $g \colon A \to \{0, 1\}$ fonksiyonunu $\{x \in A : g(x) = 1\}$ alt kümesine gönderir ve iki dönüşüm birbirini geri alır: $\chi_S$'nin alt kümesi $S$'dir ve $\{x : g(x) = 1\}$ kümesinin göstergesi $g$'dir. @thm:count-functions gereğince $A$'dan $\{0, 1\}$'e giden $2^n$ fonksiyon vardır, dolayısıyla @prop:cnt-same-size gereğince $\lvert \mathcal{P}(A) \rvert = 2^n$.
 :::
 
 Alt kümeler üzerindeki koşullar çoğu zaman kelimenin sabit yerlerine dönüşür. $[10]$ kümesinin 1'i içeren ve 2'yi içermeyen alt kümelerinin kelimeleri 10 ile başlar. Diğer 8 yer serbesttir, dolayısıyla böyle $2^8 = 256$ alt küme vardır.

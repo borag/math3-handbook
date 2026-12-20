@@ -27,7 +27,7 @@ Bölüm 8'deki üstel formül aynı özdeşliği başka bir yönden verir. $[n]$
 
 ## Devir indeksinden çoklu kümeler
 
-$\mathcal{B}$, Bölüm 7'deki gibi bir sınıf olsun; büyüklüğü $n$ olan $b_n$ nesnesi olsun ve serisi $B(x)$ olsun. $\mathcal{B}$'nin $j$ nesnesinden oluşan bir çoklu küme, $1, \dots, j$ yerlerinin, $\mathcal{B}$'nin nesneleri renk sayılarak, yerlerin her permütasyonuna göre bir boyamasıdır. $\beta$ rengine $x^{\lvert \beta \rvert}$ ağırlığını verin. Sonsuz sayıda renk vardır ama her büyüklükte yalnızca sonlu sayıda renk vardır. Bu yüzden envanterin $x^N$'e kadar olan terimleri yalnızca büyüklüğü en çok $N$ olan sonlu sayıda rengi içerir ve @thm:pol-polya bunlara uygulanır. @eq:pol-power-sum içindeki kuvvet toplamı şu olur:
+$\mathcal{B}$, Bölüm 7'deki gibi bir sınıf olsun; büyüklüğü $n$ olan $b_n$ nesnesi olsun ve serisi $B(x)$ olsun. $\mathcal{B}$'nin $j$ nesnesinden oluşan bir çoklu küme, $1, \dots, j$ yerlerinin, $\mathcal{B}$'nin nesneleri renk sayılarak, yerlerin permütasyonları farkıyla bir boyamasıdır. $\beta$ rengine $x^{\lvert \beta \rvert}$ ağırlığını verin. Sonsuz sayıda renk vardır ama her büyüklükte yalnızca sonlu sayıda renk vardır. Bu yüzden envanterin $x^N$'e kadar olan terimleri yalnızca büyüklüğü en çok $N$ olan sonlu sayıda rengi içerir ve @thm:pol-polya bunlara uygulanır. @eq:pol-power-sum içindeki kuvvet toplamı şu olur:
 $$ p_k = \sum_{\beta \in \mathcal{B}} x^{k \lvert \beta \rvert} = B(x^k) . $$
 Böylece $\mathcal{B}$'nin tam $j$ nesnesinden oluşan çoklu kümelerin büyüklüğe göre sayımı şu seriyi verir:
 $$ \operatorname{MSET}_j(\mathcal{B})(x) = Z(S_j) \bigl( B(x), B(x^2), \dots, B(x^j) \bigr) . $$ {#eq:pol-mset-j}

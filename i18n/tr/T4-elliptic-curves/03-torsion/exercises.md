@@ -55,7 +55,7 @@ $p$ bir asal olsun ve @thm:tors-filtration teoremindeki gibi bir eğri için $P 
 :::
 
 ::: exercise exr:tors-filtration-proof {level=3}
-@thm:tors-filtration teoreminin ispatındaki iki adımı doldurun. (a) $(t_1, s_1)$ noktasındaki teğet eğimini @eq:tors-ts-curve eşitliğinden türetin ve $t_1 = t_2$ ve $s_1 = s_2$ iken bunun $V/U$'ya eşit olduğunu kontrol edin. (b) $\mathbb{Z}_{(p)}$, $v_p(r) \geq 0$ olan $r$ rasyonel sayılarının halkası olsun. $P \mapsto t(P)$ dönüşümünün bire bir bir $E(p^k)/E(p^{5k}) \to p^k\mathbb{Z}_{(p)}/p^{5k}\mathbb{Z}_{(p)}$ homomorfizması doğurduğunu gösterin. (c) Buradan $E(p^k)/E(p^{k+1})$ grubunun $\mathbb{Z}/p\mathbb{Z}$'nin bir alt grubuna izomorf olduğunu çıkarın.
+@thm:tors-filtration teoreminin ispatındaki iki adımı doldurun. (a) $(t_1, s_1)$ noktasındaki teğet eğimini @eq:tors-ts-curve eşitliğinden türetin ve $t_1 = t_2$ ve $s_1 = s_2$ iken bunun $V/U$'ya eşit olduğunu kontrol edin. (b) $\mathbb{Z}_{(p)}$, $v_p(r) \geq 0$ olan $r$ rasyonel sayılarının halkası olsun. $P \mapsto t(P)$ dönüşümünün birebir bir $E(p^k)/E(p^{5k}) \to p^k\mathbb{Z}_{(p)}/p^{5k}\mathbb{Z}_{(p)}$ homomorfizması doğurduğunu gösterin. (c) Buradan $E(p^k)/E(p^{k+1})$ grubunun $\mathbb{Z}/p\mathbb{Z}$'nin bir alt grubuna izomorf olduğunu çıkarın.
 :::
 
 ::: exercise exr:tors-reduction-proof {level=3}

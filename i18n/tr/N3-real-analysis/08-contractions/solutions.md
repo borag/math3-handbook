@@ -169,11 +169,11 @@ $[0, 1]$ kümesi $\mathbb{R}$ içinde kapalıdır, bu yüzden alt tip tamdır ve
 1. $L_i \le L$ sabitli $k$ dönüşümün bileşkesinin sabiti $L^k$ olur. $f_w$ dönüşümü $F$'yi $F$ içine götürür ve $F$ tamdır, yani $f_w$'nin $F$ içinde bir sabit noktası vardır. Teklikten dolayı bu, $X$ içindeki $p_w$ sabit noktasıdır.
 2. $F = H^k(F)$ olduğundan $F$, $k$ uzunluklu kelimeler üzerinden $f_w(F)$ kümelerinin birleşimidir. Her $f_w$ uzaklıkları en çok $L^k$ ile çarpar.
 3. Bütün $p_w$ noktaları kapalı $F$ kümesi içindedir, yani kapanışları da $F$ içindedir. $x \in F$ ve $k \ge 1$ olsun. Madde 2 gereğince $k$ uzunluklu bir $w$ kelimesi için $x \in f_w(F)$. Ayrıca $p_w = f_w(p_w) \in f_w(F)$, yani $d(x, p_w) \le L^k \operatorname{diam} F$. Bu sınır $0$'a yakınsar.
-4. $0$ ve $1$ rakamlarından oluşan $d_1 \cdots d_k$ kelimesi için $f_w(x) = 0.d_1 \cdots d_k + 2^{-k} x$ (2 tabanında). Yani $p_w$, ikili rakamları $d_1 \cdots d_k$ dizisini sonsuza kadar yineleyen sayıdır. Bu sayılar $[0, 1]$ çekicinde yoğundur.
+4. $0$ ve $1$ basamaklarından oluşan $d_1 \cdots d_k$ kelimesi için $f_w(x) = 0.d_1 \cdots d_k + 2^{-k} x$ (2 tabanında). Yani $p_w$, ikili basamakları $d_1 \cdots d_k$ dizisini sonsuza kadar yineleyen sayıdır. Bu sayılar $[0, 1]$ çekicinde yoğundur.
 :::
 
 ::: solution exr:cmap-cantor-ifs
-1. $f_1$ dönüşümü üçlü tabandaki rakamları bir basamak sağa kaydırır ve öne $0$ koyar, $f_2$ ise öne $2$ koyar. Yani $f_1(C) \cup f_2(C)$ kümesi, bütün rakamları $0$ ya da $2$ olan sayıların kümesidir ve bu, @prop:cpt-cantor-digits gereğince $C$'dir. Çekici tek olduğundan o $C$'dir.
+1. $f_1$ dönüşümü üçlü tabandaki basamakları bir basamak sağa kaydırır ve öne $0$ koyar, $f_2$ ise öne $2$ koyar. Yani $f_1(C) \cup f_2(C)$ kümesi, bütün basamakları $0$ ya da $2$ olan sayıların kümesidir ve bu, @prop:cpt-cantor-digits gereğince $C$'dir. Çekici tek olduğundan o $C$'dir.
 2. @eq:cpt-cantor-step adımı $C_{n+1} = H(C_n)$ der ve $C_0 = [0, 1]$. @thm:cmap-hutchinson, $d_H(C_n, C) \le 3^{-n} d_H([0, 1], C)$ verir ve $d_H([0, 1], C) = \tfrac16$. Bu $\tfrac16 3^{-n}$ verir; @ex:cmap-hausdorff-cantor içindeki $\tfrac12 3^{-n}$ sınırından daha iyidir.
 3. Çekici, madde 1'deki gibi her $a_k \in \{ 0, 3 \}$ olan $\sum_k a_k 4^{-k}$ sayılarının kümesidir. Bu, @exr:cpt-box-dimension içindeki $D$ kümesidir, çünkü $D_n$'den $D_{n+1}$'e adım bu sistemin $H$ operatörüdür.
 :::

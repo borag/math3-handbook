@@ -60,7 +60,7 @@ $f(x_1) \cdots f(x_k)$ çarpımı $k$-doğrusaldır, bu yüzden bir $F_k: T^k(M)
 Böylece bir serbest cebirin harflerini, değişmeli olmak zorunda olmayan herhangi bir $R$-cebirinin herhangi elemanlarına gönderebiliriz. @prop:pring-universal ile karşılaştırın.
 
 ::: example ex:talg-matrix-units (İki harf matris olarak)
-$M_2(\mathbb{Z})$ içinde $x \mapsto E_{12}$ ve $y \mapsto E_{21}$ alın. Bu, $F(xy) = E_{11}$, $F(yx) = E_{22}$ ve $F(xyx) = E_{12}$ olan bir $F: \mathbb{Z}\langle x, y \rangle \to M_2(\mathbb{Z})$ verir. $F(xy)$, $F(x)$, $F(y)$, $F(yx)$ değerleri matris birimleridir, bu yüzden $F$ örtendir. $F(x^2) = 0$ olduğundan bire bir değildir.
+$M_2(\mathbb{Z})$ içinde $x \mapsto E_{12}$ ve $y \mapsto E_{21}$ alın. Bu, $F(xy) = E_{11}$, $F(yx) = E_{22}$ ve $F(xyx) = E_{12}$ olan bir $F: \mathbb{Z}\langle x, y \rangle \to M_2(\mathbb{Z})$ verir. $F(xy)$, $F(x)$, $F(y)$, $F(yx)$ değerleri matris birimleridir, bu yüzden $F$ örtendir. $F(x^2) = 0$ olduğundan birebir değildir.
 :::
 
 ::: check chk:talg-tensor-algebra

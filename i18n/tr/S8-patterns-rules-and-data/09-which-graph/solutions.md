@@ -74,7 +74,7 @@ B okulunun dilimi daha büyüktür: yarıya karşı dörtte bir. Ama A okulunda 
 :::
 
 ::: solution exr:wgr-percent
-Yüzde 50, yüzde 10'un 5 katıdır, bu yüzden $5 \times 36^\circ = 180^\circ$. Yüzde 30 için $108^\circ$, yüzde 20 için $72^\circ$ bulunur. Kontrol edin: $180 + 108 + 72 = 360$.
+$\%50$, $\%10$'un 5 katıdır, bu yüzden $5 \times 36^\circ = 180^\circ$. $\%30$ için $108^\circ$, $\%20$ için $72^\circ$ bulunur. Kontrol edin: $180 + 108 + 72 = 360$.
 :::
 
 ::: solution exr:wgr-cut-b

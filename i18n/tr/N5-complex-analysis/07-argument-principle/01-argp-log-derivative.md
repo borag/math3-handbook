@@ -46,7 +46,7 @@ $f(z) = \sin z$ için logaritmik türev $\cot z$'dir. $\sin z$'nin her $k\pi$ s�
 
 $\gamma \colon [\alpha, \beta] \to U$, üzerinde $f$'nin holomorf olduğu ve sıfırının bulunmadığı parçalı pürüzsüz bir eğri olsun. O zaman $f \circ \gamma$, $0$'dan geçmeyen parçalı pürüzsüz bir eğridir ve zincir kuralıyla $(f \circ \gamma)'(t) = f'(\gamma(t)) \gamma'(t)$ olur. Dolayısıyla
 $$ \int_\gamma \frac{f'(z)}{f(z)} \, dz = \int_\alpha^\beta \frac{(f \circ \gamma)'(t)}{f(\gamma(t))} \, dt = \int_{f \circ \gamma} \frac{dw}{w} . $$ {#eq:argp-substitution}
-$f'/f$'nin $\gamma$ boyunca integrali, $dw/w$'nin görüntü eğrisi boyunca integralidir. @thm:cint-index-integer ispatında, $dw/w$'nin bir eğri boyunca integrali olan $h(t)$, bir sabite kadar, eğrinin $t$ ile sürekli değişen bir logaritmasıdır. Böylece
+$f'/f$'nin $\gamma$ boyunca integrali, $dw/w$'nin görüntü eğrisi boyunca integralidir. @thm:cint-index-integer ispatında, $dw/w$'nin bir eğri boyunca integrali olan $h(t)$, bir sabit farkıyla, eğrinin $t$ ile sürekli değişen bir logaritmasıdır. Böylece
 $$ \int_\gamma \frac{f'}{f} \, dz = \log |f(\gamma(\beta))| - \log |f(\gamma(\alpha))| + i \, \Delta_\gamma \arg f , $$ {#eq:argp-change}
 olur. Burada $\Delta_\gamma \arg f$, $f(\gamma(t))$'nin argümanının sürekli bir seçiminin değişimidir.
 

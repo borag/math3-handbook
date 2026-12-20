@@ -68,7 +68,7 @@ $V_T$ modülü, $V$ vektör uzayından daha fazla yapıya sahiptir. Sonraki kıs
 ::: definition def:modh-homomorphism (Modül homomorfizması)
 $M$ ve $N$ birer $R$-modül olsun. Bir $\varphi: M \to N$ dönüşümü
 $$ \varphi(m + m') = \varphi(m) + \varphi(m') \quad\text{ve}\quad \varphi(rm) = r \varphi(m) $$
-koşullarını bütün $m, m' \in M$ ve $r \in R$ için sağlıyorsa $\varphi$ dönüşümüne **modül homomorfizması** (module homomorphism) ya da $R$-doğrusal dönüşüm denir. Bire bir örten bir homomorfizma bir *izomorfizma*dır ve $M \cong N$ yazılışı böyle bir izomorfizmanın var olduğunu söyler.
+koşullarını bütün $m, m' \in M$ ve $r \in R$ için sağlıyorsa $\varphi$ dönüşümüne **modül homomorfizması** (module homomorphism) ya da $R$-doğrusal dönüşüm denir. Birebir örten bir homomorfizma bir *izomorfizma*dır ve $M \cong N$ yazılışı böyle bir izomorfizmanın var olduğunu söyler.
 :::
 
 Bir izomorfizmanın tersi, doğrusal dönüşümlerdekiyle aynı kısa ispatla, bir homomorfizmadır. Homomorfizmaların bileşkesi bir homomorfizmadır.
@@ -80,7 +80,7 @@ Bir izomorfizmanın tersi, doğrusal dönüşümlerdekiyle aynı kısa ispatla, 
 4. $r \in R$ için $m \mapsto rm$ dönüşümü bir $M \to M$ homomorfizmasıdır. Burada $R$'nin değişmeli olması gerekir: $r(sm) = (rs)m = (sr)m = s(rm)$.
 :::
 
-3. örnek, A2, Bölüm 7'nin nedenidir. Operatörleri benzerliğe göre sınıflandırmak, $V_T$ biçimindeki $F[x]$-modülleri izomorfizmaya göre sınıflandırmaktır. Bölüm 10 bunu Bölüm 9'un teorisiyle yapar.
+3. örnek, A2, Bölüm 7'nin nedenidir. Operatörleri benzerliğe göre sınıflandırmak, $V_T$ biçimindeki $F[x]$-modülleri izomorfizma farkıyla sınıflandırmaktır. Bölüm 10 bunu Bölüm 9'un teorisiyle yapar.
 
 ::: check chk:modh-modules
 1. $\mathbb{Z}$, $\mathbb{Q}$'nün çarpımıyla $\mathbb{Q}$ üzerinde bir modül müdür? $\mathbb{Q}$, $\mathbb{Z}$ üzerinde bir modül müdür?

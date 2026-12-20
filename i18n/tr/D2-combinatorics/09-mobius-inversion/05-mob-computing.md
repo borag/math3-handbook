@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İndirgeme bağıntısı $\mu$'yü her sonlu kısmi sıralı kümede bulur ama bir formül daha iyidir. Bölen kafesi için çarpım teoremi, sayılar kuramının klasik Möbius fonksiyonunu verir. Alt uzay kafesi ve bölüntü kafesi için dönüşümleri iki yolla sayarız ve sonra ters çeviririz. Bölüntü kafesi, Bölüm 8'deki bağlantılı çizgeleri bir kez daha verir.
+İndirgeme bağıntısı $\mu$'yü her sonlu kısmi sıralı kümede bulur ama bir formül daha iyidir. Bölen kafesi için çarpım teoremi, sayı teorisinin klasik Möbius fonksiyonunu verir. Alt uzay kafesi ve bölüntü kafesi için dönüşümleri iki yolla sayarız ve sonra ters çeviririz. Bölüntü kafesi, Bölüm 8'deki bağlantılı çizgeleri bir kez daha verir.
 
 ## Bölenler
 
@@ -18,7 +18,7 @@ Pozitif tam sayıları bölünebilme ile sıralayın ve $a \mid b$ olsun. Bu dur
 $d \mapsto d/a$ dönüşümü, $[a, b]$ aralığının $[1, b/a]$ üzerine bir izomorfizmadır. Bu aralık, $m = b/a$ için bölen kafesidir. Yani $\mu(a, b) = \mu(1, m)$ olur. $m = p_1^{e_1} \cdots p_r^{e_r}$ yazın. @ex:mob-divisors-product gereğince $D_m$, $C_{e_i}$ zincirlerinin çarpımıdır ve $1$ ile $m$, $(0, \dots, 0)$ ve $(e_1, \dots, e_r)$ vektörleridir. @thm:mob-product gereğince $\mu(1, m)$, $\mu_{C_{e_i}}(0, e_i)$ sayılarının çarpımıdır. Bunların her biri $e_i = 1$ iken $-1$, $e_i \ge 2$ iken $0$ olur.
 :::
 
-$\mu(m)$ fonksiyonuna [sayılar kuramının Möbius fonksiyonu]{.idx} denir. A. F. Möbius, değerlerini 1832'de kuvvet serilerini ters çevirmek için kullandı [@mobius1832]. @thm:mob-inversion-below $n$'nin bölenlerine uygulanınca bu teoremden klasik [Möbius ters çevirme formülü]{.idx} çıkar:
+$\mu(m)$ fonksiyonuna [sayı teorisinin Möbius fonksiyonu]{.idx} denir. A. F. Möbius, değerlerini 1832'de kuvvet serilerini ters çevirmek için kullandı [@mobius1832]. @thm:mob-inversion-below $n$'nin bölenlerine uygulanınca bu teoremden klasik [Möbius ters çevirme formülü]{.idx} çıkar:
 $$ g(n) = \sum_{d \mid n} f(d) \text{ şu değerlerin her biri için: } n \ge 1 \quad \text{ancak ve ancak} \quad f(n) = \sum_{d \mid n} \mu(n/d) \, g(d) \text{ şu değerlerin her biri için: } n \ge 1 . $$ {#eq:mob-classical}
 $\sum_{d \mid n} \mu(d)$ toplamı, $[1, n]$ aralığı üzerinde $\mu(1, d)$ toplamıdır ve @eq:mob-recursion gereğince $n > 1$ için $0$'dır. Bunu formülden de görebilirsiniz: $n$'nin karesiz bölenleri, $r$ asal çarpanının alt kümelerinin çarpımlarıdır ve $r \ge 1$ için $\sum_k \binom{r}{k} (-1)^k = 0$ olur.
 

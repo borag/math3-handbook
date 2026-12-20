@@ -105,7 +105,7 @@ reviewed_by: ""
 1. $B$ içinde eşitlik yansıyan, simetrik ve geçişkendir, bu yüzden aynısı $f(a) = f(a')$ için de geçerlidir.
 2. $x \in [a]$ demek $f(x) = f(a)$ demektir, yani $f(x) \in \{f(a)\}$, yani $x \in f^{-1}(\{f(a)\})$.
 3. @prop:well-defined-quotient-map önermesinin hipotezi $\sim$ bağıntısının tanımıdır, bu yüzden $\bar f$ bir fonksiyondur. $\bar f([a]) = \bar f([a'])$ ise $f(a) = f(a')$, yani $a \sim a'$ ve $[a] = [a']$.
-4. $\bar f$ fonksiyonunun görüntü kümesi $f(a)$ değerlerinin kümesidir, yani $f(A)$. Bu yüzden değer kümesi $f(A)$ olan $\bar f$ bire bir ve örtendir.
+4. $\bar f$ fonksiyonunun görüntü kümesi $f(a)$ değerlerinin kümesidir, yani $f(A)$. Bu yüzden değer kümesi $f(A)$ olan $\bar f$ birebir ve örtendir.
 :::
 
 ::: solution exr:rel-intersection-union

@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:metz-urysohn
-1. @lem:metz-embedding içinde $F$'nin bire bir olması: $X \setminus \{ y \}$ kümesi açık olmalıdır.
+1. @lem:metz-embedding içinde $F$'nin birebir olması: $X \setminus \{ y \}$ kümesi açık olmalıdır.
 2. Orijin merkezli $1$ yarıçaplı $B$ ve $2$ yarıçaplı $B'$ daireleri iyi bir ikili oluşturur. $g(x) = \min(1, \max(0, 2 - |x|))$ fonksiyonu $\overline{B}$ üzerinde $1$, $B'$ dışında $0$'dır ve iki çember arasında doğrusal olarak azalır.
 3. Sorgenfrey doğrusu ikinci sayılabilir değildir (@prop:sax-sorgenfrey). Metrik uzaylar dışında sayılabilir yoğun bir küme sayılabilir bir taban vermez.
 :::
@@ -67,7 +67,7 @@ Bir $X$ manifoldu Hausdorff ve ikinci sayılabilirdir, bu yüzden @thm:metz-urys
 :::
 
 ::: solution exr:metz-two-origins
-$q$ bölüm dönüşümü olsun ve $L_i = q(\mathbb{R} \times \{ i \})$ alın. Açık bir $O \subseteq \mathbb{R}$ için $q(O \times \{ i \})$ kümesinin ters görüntüsü $(O \times \{ i \}) \cup ((O \setminus \{ 0 \}) \times \{ 1 - i \})$ olur ve bu açıktır. Yani $q$, $O \times \{ i \}$ kümesini açık bir kümeye gönderir. O zaman $L_i$ açıktır ve $q$'nün $\mathbb{R} \times \{ i \}$ üzerine kısıtlaması $L_i$ üzerine sürekli açık bir bire bir örten dönüşümdür, dolayısıyla homeomorfizmadır. Bu yüzden uzay yerel metriklenebilirdir ve her iki kopyadaki rasyonel aralıkların görüntüleri sayılabilir bir taban oluşturur. $q(0, 0)$ ve $q(0, 1)$ orijinlerinin ayrık komşulukları yoktur: komşuluklar $q((-\varepsilon, \varepsilon) \times \{ 0 \})$ ve $q((-\varepsilon', \varepsilon') \times \{ 1 \})$ kümelerini içerir ve ikisi de küçük $\delta > 0$ için $q(\delta, 0)$ noktasını içerir. Dolayısıyla uzay Hausdorff değildir ve metriklenebilir değildir. Bir $T_1$ uzayıdır ve ikinci sayılabilirdir; regüler değildir ve @thm:metz-urysohn içinde sağlanmayan koşul budur.
+$q$ bölüm dönüşümü olsun ve $L_i = q(\mathbb{R} \times \{ i \})$ alın. Açık bir $O \subseteq \mathbb{R}$ için $q(O \times \{ i \})$ kümesinin ters görüntüsü $(O \times \{ i \}) \cup ((O \setminus \{ 0 \}) \times \{ 1 - i \})$ olur ve bu açıktır. Yani $q$, $O \times \{ i \}$ kümesini açık bir kümeye gönderir. O zaman $L_i$ açıktır ve $q$'nün $\mathbb{R} \times \{ i \}$ üzerine kısıtlaması $L_i$ üzerine sürekli açık bir birebir örten dönüşümdür, dolayısıyla homeomorfizmadır. Bu yüzden uzay yerel metriklenebilirdir ve her iki kopyadaki rasyonel aralıkların görüntüleri sayılabilir bir taban oluşturur. $q(0, 0)$ ve $q(0, 1)$ orijinlerinin ayrık komşulukları yoktur: komşuluklar $q((-\varepsilon, \varepsilon) \times \{ 0 \})$ ve $q((-\varepsilon', \varepsilon') \times \{ 1 \})$ kümelerini içerir ve ikisi de küçük $\delta > 0$ için $q(\delta, 0)$ noktasını içerir. Dolayısıyla uzay Hausdorff değildir ve metriklenebilir değildir. Bir $T_1$ uzayıdır ve ikinci sayılabilirdir; regüler değildir ve @thm:metz-urysohn içinde sağlanmayan koşul budur.
 :::
 
 ::: solution exr:metz-sup-metric

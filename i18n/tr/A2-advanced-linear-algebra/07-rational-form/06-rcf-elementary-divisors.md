@@ -55,7 +55,7 @@ $xI - J_k(\lambda)$ içinde ilk sütunu ve son satırı silin. Geriye kalanın k
 ::: corollary cor:rcf-jordan-again (Elemanter bölenlerden Jordan biçimi)
 $\chi_A$, $F$ üzerinde parçalanıyorsa, $A$'nın her elemanter böleni bir $\lambda$ özdeğeri için $(x - \lambda)^k$ biçimindedir ve şu benzerlik vardır:
 $$ A \sim \bigoplus J_k(\lambda), $$
-burada her $(x - \lambda)^k$ elemanter böleni için bir blok vardır. Jordan biçimi, blokların sırası dışında tektir.
+burada her $(x - \lambda)^k$ elemanter böleni için bir blok vardır. Jordan biçimi, blokların sırası farkıyla tektir.
 :::
 
 ::: proof

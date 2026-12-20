@@ -66,7 +66,7 @@ $U \ne \mathbb{C}$ basit bağlantılı olsun, $a \in U$ olsun ve $f$, taban nokt
 ::: exercise exr:rmt-quarter {level=4 source=bieberbach1916}
 Bu alıştırma Koebe çeyrek teoremini ispatlar.
 
-1. $g(z) = z + b_0 + \sum_{n \ge 1} b_n z^{-n}$, $\{ |z| > 1 \}$ üzerinde bire bir ve holomorf olsun. $|z| = r > 1$ çemberinin görüntüsü, alanı $\frac{1}{2i} \oint \bar g \, dg$ olan bir bölgeyi sınırlar. Bu alanın $\pi \big( r^2 - \sum_n n |b_n|^2 r^{-2n} \big)$ olduğunu gösterin ve $\sum_n n |b_n|^2 \le 1$ sonucunu çıkarın.
+1. $g(z) = z + b_0 + \sum_{n \ge 1} b_n z^{-n}$, $\{ |z| > 1 \}$ üzerinde birebir ve holomorf olsun. $|z| = r > 1$ çemberinin görüntüsü, alanı $\frac{1}{2i} \oint \bar g \, dg$ olan bir bölgeyi sınırlar. Bu alanın $\pi \big( r^2 - \sum_n n |b_n|^2 r^{-2n} \big)$ olduğunu gösterin ve $\sum_n n |b_n|^2 \le 1$ sonucunu çıkarın.
 2. $f(z) = z + a_2 z^2 + \dots$, $\mathbb{D}$ üzerinde yalınkat olsun. $h(z) = z \sqrt{f(z^2)/z^2}$ fonksiyonunun yalınkat olduğunu ve $h(-z) = -h(z)$ sağladığını, yani bir tek fonksiyon olduğunu gösterin; $|a_2| \le 2$ bulmak için madde 1'i $g(z) = 1/h(1/z)$ fonksiyonuna uygulayın.
 3. $w \notin f(\mathbb{D})$ olsun. Madde 2'yi $\frac{w f}{w - f}$ fonksiyonuna uygulayın ve $|w| \ge \frac14$ sonucunu çıkarın.
 :::

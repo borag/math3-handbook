@@ -44,9 +44,9 @@ $\wp$ fonksiyonu çifttir ve $\Lambda$ için mertebesi $2$ olan eliptik bir fonk
 :::
 
 ::: proof
-$\omega \mapsto -\omega$ dönüşümü $\Lambda \setminus \{ 0 \}$ kümesinin bire bir örten bir dönüşümüdür ve @eq:ell-wp serisi mutlak yakınsaktır, bu yüzden terimleri yeniden düzenlenebilir. $z$ yerine $-z$, $\omega$ yerine $-\omega$ yazmak her terimi kendisine çevirir, çünkü $(-z + \omega)^2 = (z - \omega)^2$. Böylece $\wp(-z) = \wp(z)$ olur ve türev alınca $\wp'(-z) = -\wp'(z)$ bulunur.
+$\omega \mapsto -\omega$ dönüşümü $\Lambda \setminus \{ 0 \}$ kümesinin birebir örten bir dönüşümüdür ve @eq:ell-wp serisi mutlak yakınsaktır, bu yüzden terimleri yeniden düzenlenebilir. $z$ yerine $-z$, $\omega$ yerine $-\omega$ yazmak her terimi kendisine çevirir, çünkü $(-z + \omega)^2 = (z - \omega)^2$. Böylece $\wp(-z) = \wp(z)$ olur ve türev alınca $\wp'(-z) = -\wp'(z)$ bulunur.
 
-$\omega \mapsto \omega - \omega_1$ dönüşümü $\Lambda$ kümesinin bire bir örten bir dönüşümüdür, bu yüzden @eq:ell-wp-prime eşitliğinden $\wp'(z + \omega_1) = \wp'(z)$ olur. Aynı biçimde $\wp'(z + \omega_2) = \wp'(z)$ olur, yani $\wp'$ eliptiktir.
+$\omega \mapsto \omega - \omega_1$ dönüşümü $\Lambda$ kümesinin birebir örten bir dönüşümüdür, bu yüzden @eq:ell-wp-prime eşitliğinden $\wp'(z + \omega_1) = \wp'(z)$ olur. Aynı biçimde $\wp'(z + \omega_2) = \wp'(z)$ olur, yani $\wp'$ eliptiktir.
 
 Sonra $\wp(z + \omega_1) - \wp(z)$ farkının türevi, bağlantılı olan $\mathbb{C} \setminus \Lambda$ kümesinde $0$'dır, dolayısıyla fark bir $c$ sabitidir. Kafes noktası olmayan $z = -\omega_1/2$ noktasında, $\wp$ çift olduğu için $c = \wp(\omega_1/2) - \wp(-\omega_1/2) = 0$ bulunur. Aynı akıl yürütme $\omega_2$ için de geçerlidir. Her temel paralelkenarda $\wp$ fonksiyonunun bir çift katlı kutbu, $\wp'$ fonksiyonunun bir üç katlı kutbu vardır, dolayısıyla mertebeleri $2$ ve $3$'tür.
 :::

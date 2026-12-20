@@ -53,7 +53,7 @@ Sonuç her cisim üzerinde geçerlidir. Erdős ve Kaplansky'ye ait genel ispat, 
 
 ## Koordinatlar
 
-Bir $(v_i)_{i \in I}$ tabanı her vektöre koordinatlar ailesini verir. $F^{(I)}$, sonlu destekli $(c_i)_{i \in I}$ ailelerinin kümesi olsun. Bu küme $F^I$'nın bir alt uzayıdır. $(c_i)$'yi $\sum c_i v_i$'ye götüren dönüşüm, $F^{(I)}$'dan $V$'ye doğrusaldır. Aile gerdiği için örten, bağımsız olduğu için bire birdir. Dolayısıyla bir izomorfizmadır (@def:isomorphism) ve $I$ ile indislenen tabanı olan her uzay, $F^{(I)}$'ın bir kopyasıdır. $I = \{1, \dots, n\}$ için $F^{(I)}$, $F^n$'dir ve bu, A1'deki koordinat dönüşümüdür.
+Bir $(v_i)_{i \in I}$ tabanı her vektöre koordinatlar ailesini verir. $F^{(I)}$, sonlu destekli $(c_i)_{i \in I}$ ailelerinin kümesi olsun. Bu küme $F^I$'nın bir alt uzayıdır. $(c_i)$'yi $\sum c_i v_i$'ye götüren dönüşüm, $F^{(I)}$'dan $V$'ye doğrusaldır. Aile gerdiği için örten, bağımsız olduğu için birebirdir. Dolayısıyla bir izomorfizmadır (@def:isomorphism) ve $I$ ile indislenen tabanı olan her uzay, $F^{(I)}$'ın bir kopyasıdır. $I = \{1, \dots, n\}$ için $F^{(I)}$, $F^n$'dir ve bu, A1'deki koordinat dönüşümüdür.
 
 ::: example ex:fld-polynomials-as-sequences (Sonlu destekli diziler olarak polinomlar)
 $I = \mathbb{N}$ için $F^{(\mathbb{N})}$ uzayı, belli bir yerden sonra sıfır olan dizilerin kümesidir. $(x^k)$ tabanının koordinat dönüşümü $a_0 + a_1x + \dots + a_nx^n$ polinomunu $(a_0, a_1, \dots, a_n, 0, 0, \dots)$ dizisine götürür. Demek ki $F[x]$, $F^{\mathbb{N}}$'in has alt uzayı olan $F^{(\mathbb{N})}$'dir.

@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:dfn-categoricity
 1. $0$ ile $1$ arasında hiçbir şey yoktur. $\forall x \, \forall y \, (x < y \to \exists z \, (x < z \wedge z < y))$ yoğunluk aksiyomu sağlanmaz.
 2. Evet, @thm:dfn-cantor gereğince. İkisi de $\mathrm{DLO}$'nun sayılabilir modelleridir.
-3. Bir yapı boş olmayan bir kümedir ve iki küme arasındaki her bire bir örten fonksiyon bir izomorfizmadır. Bu yüzden aynı sonsuz büyüklükteki iki model izomorftur. $\forall x \, \forall y \, (x = y)$ cümlesi bir elemanlı kümede doğru, iki elemanlı kümede yanlıştır; bu yüzden $T$ ne bu cümleye ne de onun değillemesine karar verir. Sağlanmayan hipotez, $T$'nin sonlu modelinin olmamasıdır.
+3. Bir yapı boş olmayan bir kümedir ve iki küme arasındaki her birebir örten fonksiyon bir izomorfizmadır. Bu yüzden aynı sonsuz büyüklükteki iki model izomorftur. $\forall x \, \forall y \, (x = y)$ cümlesi bir elemanlı kümede doğru, iki elemanlı kümede yanlıştır; bu yüzden $T$ ne bu cümleye ne de onun değillemesine karar verir. Sağlanmayan hipotez, $T$'nin sonlu modelinin olmamasıdır.
 :::
 
 ::: answer chk:dfn-ef-games
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:dfn-interpretations
 1. $a - b = -2$ olan $(a, b)$ ikilileri, yani $(0, 2), (1, 3), (2, 4)$ ve bu böyle sürer.
-2. Her karmaşık sayı, gerçek sayıların tek bir $(a, b)$ ikilisi için $a + i b$ biçimindedir. Bu yüzden $h$ dönüşümü $\mathbb{R}^2$ üzerinde bire birdir.
+2. Her karmaşık sayı, gerçek sayıların tek bir $(a, b)$ ikilisi için $a + i b$ biçimindedir. Bu yüzden $h$ dönüşümü $\mathbb{R}^2$ üzerinde birebirdir.
 3. $\delta$, $x_1 = x_1$ olsun ve sıralama için @ex:dfn-z-in-n içindeki formül kullanılsın. Çeviri şudur:
 $$
 \forall y_1 \, \forall y_2 \, \big( y_1 = y_1 \to \exists z_1 \, \exists z_2 \, ( z_1 = z_1 \wedge \exists w \, (\neg (w = w + w) \wedge y_1 + z_2 + w = y_2 + z_1) ) \big) .
@@ -48,7 +48,7 @@ $$
 :::
 
 ::: answer chk:dfn-ax-grothendieck
-1. $a < b$ ise $a^3 < b^3$ olur, dolayısıyla dönüşüm bire birdir. Ortak asal çarpanı olmayan $p, q$ tam sayıları için $(p / q)^3 = 2$ olsun. O zaman $p^3 = 2 q^3$ olur, yani $p$ çifttir, $8$ sayısı $2 q^3$'ü böler ve $q$ çifttir; bu bir çelişkidir. Demek ki $2$ görüntüde değildir. $\mathbb{Q}$ cebirsel olarak kapalı değildir, dolayısıyla $\mathrm{ACF}_0$'ın modeli değildir ve $\mathrm{ACF}_0$'dan bir cisme geçiş adımı başarısız olur.
+1. $a < b$ ise $a^3 < b^3$ olur, dolayısıyla dönüşüm birebirdir. Ortak asal çarpanı olmayan $p, q$ tam sayıları için $(p / q)^3 = 2$ olsun. O zaman $p^3 = 2 q^3$ olur, yani $p$ çifttir, $8$ sayısı $2 q^3$'ü böler ve $q$ çifttir; bu bir çelişkidir. Demek ki $2$ görüntüde değildir. $\mathbb{Q}$ cebirsel olarak kapalı değildir, dolayısıyla $\mathrm{ACF}_0$'ın modeli değildir ve $\mathrm{ACF}_0$'dan bir cisme geçiş adımı başarısız olur.
 2. Tek değişkenli ve derecesi en çok $2$ olan tek terimliler $1, x, x^2$'dir, bu yüzden
 $$
 \forall c_1 \, \forall c_2 \, \forall c_3 \, \big( \forall x \, \forall y \, (c_1 + c_2 x + c_3 x x = c_1 + c_2 y + c_3 y y \to x = y) \to \forall z \, \exists x \, (c_1 + c_2 x + c_3 x x = z) \big) .
@@ -88,7 +88,7 @@ $x \mapsto x + 1$ dönüşümü $(\mathbb{Z}, <)$'in bir otomorfizmasıdır. Çi
 :::
 
 ::: solution exr:dfn-infinite-sets
-$T$'nin bir modeli sonsuz bir kümedir. Aynı büyüklükteki iki küme arasında bire bir örten bir fonksiyon vardır ve boş dilde böyle bir fonksiyon bir izomorfizmadır. Dolayısıyla $T$ her sonsuz büyüklükte kategoriktir. $T$'nin bir modeli, $\mathbb{N}$, vardır ve sonlu modeli yoktur. Dil sayılabilir olduğundan @thm:dfn-vaught gereğince $T$ tamdır. @prop:dfn-complete-iff-equivalent gereğince $\operatorname{Th}(\mathbb{N}) = \operatorname{Cn}(T) = T$.
+$T$'nin bir modeli sonsuz bir kümedir. Aynı büyüklükteki iki küme arasında birebir örten bir fonksiyon vardır ve boş dilde böyle bir fonksiyon bir izomorfizmadır. Dolayısıyla $T$ her sonsuz büyüklükte kategoriktir. $T$'nin bir modeli, $\mathbb{N}$, vardır ve sonlu modeli yoktur. Dil sayılabilir olduğundan @thm:dfn-vaught gereğince $T$ tamdır. @prop:dfn-complete-iff-equivalent gereğince $\operatorname{Th}(\mathbb{N}) = \operatorname{Cn}(T) = T$.
 :::
 
 ::: solution exr:dfn-z-plus-z
@@ -100,7 +100,7 @@ $A = \{a_1, \dots, a_m\}$ olsun ve $a_i$'ler farklı olsun. $\Delta(x_1, \dots, 
 $$
 \sigma = \exists x_1 \cdots \exists x_m \, \Big( \textstyle\bigwedge_{i < j} \neg (x_i = x_j) \wedge \forall y \, \textstyle\bigvee_{i} y = x_i \wedge \Delta \Big) .
 $$
-$x_i = a_i$ ile $\mathfrak{A} \models \sigma$ olur. $\mathfrak{B} \models \sigma$ ise ve tanıklar $b_1, \dots, b_m$ ise $a_i \mapsto b_i$ bire bir örten bir fonksiyondur ve $\Delta$, bu fonksiyonun bağıntıları, fonksiyonları ve sabitleri koruduğunu söyler. Dolayısıyla $\mathfrak{B} \cong \mathfrak{A}$. $\operatorname{Th}(\mathfrak{A})$'nın her modeli $\sigma$'yı sağlar, yani $\mathfrak{A}$'ya izomorftur. $\mathfrak{B} \equiv \mathfrak{A}$ sonluysa $\mathfrak{B} \models \sigma$ olur ve $\mathfrak{B} \cong \mathfrak{A}$ olur.
+$x_i = a_i$ ile $\mathfrak{A} \models \sigma$ olur. $\mathfrak{B} \models \sigma$ ise ve tanıklar $b_1, \dots, b_m$ ise $a_i \mapsto b_i$ birebir örten bir fonksiyondur ve $\Delta$, bu fonksiyonun bağıntıları, fonksiyonları ve sabitleri koruduğunu söyler. Dolayısıyla $\mathfrak{B} \cong \mathfrak{A}$. $\operatorname{Th}(\mathfrak{A})$'nın her modeli $\sigma$'yı sağlar, yani $\mathfrak{A}$'ya izomorftur. $\mathfrak{B} \equiv \mathfrak{A}$ sonluysa $\mathfrak{B} \models \sigma$ olur ve $\mathfrak{B} \cong \mathfrak{A}$ olur.
 :::
 
 ::: solution exr:dfn-z-not-categorical
@@ -112,7 +112,7 @@ Program, Kopyalayan'ın kazandığı en büyük tur sayısının tablosunu yazd�
 :::
 
 ::: solution exr:dfn-embed-q
-$A$'yı $a_0, a_1, a_2, \dots$ diye sıralayın. $h(a_k)$'yı $k$ üzerinde özyinelemeyle tanımlayın. $\{(a_i, h(a_i)) : i < k\}$ eşlemesi sıralamayı korur. $\mathbb{Q}$ yoğundur ve uç noktaları yoktur, dolayısıyla $h(a_0), \dots, h(a_{k - 1})$'e göre konumu, $a_k$'nın $a_0, \dots, a_{k - 1}$'e göre konumuyla aynı olan bir $q$ rasyoneli vardır. Bu, @lem:dfn-extension ispatının ileri yarısıdır ve sağdaki sıralamanın yalnızca bu özelliklerini kullanır. $h(a_k) = q$ olsun. O zaman $h$ sıralamayı korur ve sıralama kesin olduğundan $h$ bire birdir.
+$A$'yı $a_0, a_1, a_2, \dots$ diye sıralayın. $h(a_k)$'yı $k$ üzerinde özyinelemeyle tanımlayın. $\{(a_i, h(a_i)) : i < k\}$ eşlemesi sıralamayı korur. $\mathbb{Q}$ yoğundur ve uç noktaları yoktur, dolayısıyla $h(a_0), \dots, h(a_{k - 1})$'e göre konumu, $a_k$'nın $a_0, \dots, a_{k - 1}$'e göre konumuyla aynı olan bir $q$ rasyoneli vardır. Bu, @lem:dfn-extension ispatının ileri yarısıdır ve sağdaki sıralamanın yalnızca bu özelliklerini kullanır. $h(a_k) = q$ olsun. O zaman $h$ sıralamayı korur ve sıralama kesin olduğundan $h$ birebirdir.
 :::
 
 ::: solution exr:dfn-dlo-completions
@@ -140,7 +140,7 @@ Alıştırma için $L_m$'e $0$ ve $m + 1$'i, $L_k$'ya $0$ ve $k + 1$'i ekleyin. 
 ::: solution exr:dfn-ax-frobenius
 1. $1 + 1 = 0$ cümlesi.
 2. $p$ karakteristiğinde $0 < i < p$ için $\binom{p}{i}$ binom katsayıları $0$'dır, dolayısıyla $(a - b)^p = a^p - b^p$. $a^p = b^p$ ise $(a - b)^p = 0$ olur ve bir cisimde kuvveti $0$ olan sıfırdan farklı eleman yoktur, yani $a = b$. Dönüşüm, tek değişkenli $p$ dereceli bir polinom dönüşümüdür. @lem:dfn-ax-closure gereğince örtendir, dolayısıyla $K_p$'nin her elemanı bir $p$-inci kuvvettir.
-3. Bire birlik madde 2'deki gibi sağlanır. $g$ ve $h \neq 0$ polinomları için $t = (g / h)^p$ olsun. O zaman $t \cdot h^p = g^p$ olur. Soldaki derece $1 + p \deg h$'dir ve $p$'ye bölününce kalan $1$ olur; sağdaki derece $p \deg g$'dir ve kalan $0$ olur. Bu bir çelişkidir.
+3. Birebirlik madde 2'deki gibi sağlanır. $g$ ve $h \neq 0$ polinomları için $t = (g / h)^p$ olsun. O zaman $t \cdot h^p = g^p$ olur. Soldaki derece $1 + p \deg h$'dir ve $p$'ye bölününce kalan $1$ olur; sağdaki derece $p \deg g$'dir ve kalan $0$ olur. Bu bir çelişkidir.
 :::
 
 ::: solution exr:dfn-vaught

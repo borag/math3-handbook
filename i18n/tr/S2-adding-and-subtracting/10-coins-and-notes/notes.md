@@ -12,7 +12,7 @@ Biliyor musunuz? 1202'de Fibonacci olarak da bilinen Pisalı Leonardo, Hesap Kit
 
 ## Buradan nereye
 
-Bölüm 11'de saati okuyacak, para ve uzunluklarda olduğu gibi sürelerle toplama ve çıkarma yapacaksınız. Bir sonraki kitapta aynı fiyattan birçok şey alacaksınız: tanesi 5 olan 4 kalem $4 \times 5 = 20$ eder. Parayı eşit olarak da paylaşacaksınız, bu da bölmedir. Daha sonra 2.50 gibi fiyatlar ondalık nokta ile gelir ve başka kitaplarda yüzdeyle karşılaşırsınız: indirimde yüzde 10 daha ucuz olan bir fiyat.
+Bölüm 11'de saati okuyacak, para ve uzunluklarda olduğu gibi sürelerle toplama ve çıkarma yapacaksınız. Bir sonraki kitapta aynı fiyattan birçok şey alacaksınız: tanesi 5 olan 4 kalem $4 \times 5 = 20$ eder. Parayı eşit olarak da paylaşacaksınız, bu da bölmedir. Daha sonra 2.50 gibi fiyatlar ondalık nokta ile gelir ve başka kitaplarda yüzdeyle karşılaşırsınız: indirimde $\%10$ daha ucuz olan bir fiyat.
 
 ## Çocukla birlikte okuyan yetişkin için
 

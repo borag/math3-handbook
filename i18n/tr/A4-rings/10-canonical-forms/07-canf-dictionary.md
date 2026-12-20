@@ -33,7 +33,7 @@ Sonlu değişmeli gruplarla operatörler arasındaki sözlük. Solda: $\mathbb{Z
 Son satır bir sayım verir. $p^n$ mertebeli bir değişmeli grup, $e_1 \geq e_2 \geq \dots$ ve $\sum e_i = n$ olan $\mathbb{Z}/p^{e_i}$ gruplarının direkt toplamıdır. Nilpotent bir $n \times n$ matris için $\chi = x^n$ olur ve elemanter bölenleri, $\sum e_i = n$ olan $x^{e_i}$ kuvvetleridir. Her iki tarafta da sınıflar, $n$'nin bölüntülerine karşılık gelir.
 
 ::: example ex:canf-dictionary (p'nin dördüncü kuvveti, boyut dört)
-$4$'ün bölüntüleri $4$, $3 + 1$, $2 + 2$, $2 + 1 + 1$ ve $1 + 1 + 1 + 1$'dir. Yani izomorfizmaya kadar $p^4$ mertebeli $5$ değişmeli grup vardır (@prop:fab-count-p-power):
+$4$'ün bölüntüleri $4$, $3 + 1$, $2 + 2$, $2 + 1 + 1$ ve $1 + 1 + 1 + 1$'dir. Yani izomorfizma farkıyla $p^4$ mertebeli $5$ değişmeli grup vardır (@prop:fab-count-p-power):
 $$ \mathbb{Z}/p^4, \quad \mathbb{Z}/p^3 \oplus \mathbb{Z}/p, \quad \mathbb{Z}/p^2 \oplus \mathbb{Z}/p^2, \quad \mathbb{Z}/p^2 \oplus (\mathbb{Z}/p)^2, \quad (\mathbb{Z}/p)^4 . $$
 Her cisim üzerinde, benzerliğe kadar $5$ nilpotent $4 \times 4$ matris vardır:
 $$ J_4(0), \quad J_3(0) \oplus J_1(0), \quad J_2(0) \oplus J_2(0), \quad J_2(0) \oplus J_1(0)^{\oplus 2}, \quad 0 . $$

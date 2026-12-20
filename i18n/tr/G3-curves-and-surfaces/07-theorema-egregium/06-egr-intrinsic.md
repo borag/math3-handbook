@@ -60,7 +60,7 @@ $U = \mathbb{R}^2$ alın, $E = G = 1$ ve $F = 0$ olsun. Koordinatları tam sayı
 $u > 0$ üzerinde $ds^2 = du^2 + u^2\,dv^2$ metriğinde @eq:egr-orthogonal gereğince $K = 0$ olur, çünkü $E_v = 0$ ve $G_u/\sqrt{EG} = 2u/u = 2$ sabittir. Bu, düzlemin kutupsal koordinatlardaki metriğidir. $v$ uzunluğu $2\pi\sin\alpha$ olan bir aralıkta değişirse, aynı formül yarı açısı $\alpha$ olan, köşesinden çıkan bir doğru boyunca kesilip açılmış bir koniyi anlatır. @fig:egr-opening içindeki resmin gösterdiği gibi koni ve düzlem yerel olarak izometriktir. Köşenin çevresinde ise farklıdırlar: koninin köşesi etrafındaki küçük bir çemberin uzunluğu $2\pi u$ değil, $2\pi\sin\alpha \cdot u$ olur. Bölüm 9 bu eksikliği Gauss-Bonnet teoremi ile ölçer.
 :::
 
-İçsel bakış açısı, bir yüzey üzerinde uzayı hiç kullanmadan hesap yapmanın yolunu verir ve Bölüm 8'in geodezikler için benimsediği bakış budur. Gauss onu 1827'de benimsedi, Riemann ise 1854'te onu herhangi bir boyuta taşıdı. G8'de bir Riemann manifoldu, izometrik koordinat değişimleriyle bu gibi soyut yüzeylerden ya da bunların yüksek boyutlu benzerlerinden yapıştırılmış bir uzaydır.
+İçsel bakış açısı, bir yüzey üzerinde uzayı hiç kullanmadan hesap yapmanın yolunu verir ve Bölüm 8'in jeodezikler için benimsediği bakış budur. Gauss onu 1827'de benimsedi, Riemann ise 1854'te onu herhangi bir boyuta taşıdı. G8'de bir Riemann manifoldu, izometrik koordinat değişimleriyle bu gibi soyut yüzeylerden ya da bunların yüksek boyutlu benzerlerinden yapıştırılmış bir uzaydır.
 
 ::: check chk:egr-intrinsic
 1. Bir bölgenin sınırının uzunluğu içsel midir? Bir $R$ bölgesinin toplam eğriliği $\iint_R K\,dA$ içsel midir?

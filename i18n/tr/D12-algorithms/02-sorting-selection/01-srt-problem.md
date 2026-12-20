@@ -20,7 +20,7 @@ Adım sayısının yanı sıra bir sıralama yönteminin iki özelliği uygulama
 Eşit anahtarlı kayıtlar çıktıda girdideki sırayla görünüyorsa sıralama yöntemine **kararlı sıralama** (stable sort) denir. Girdi dizisi dışında yalnızca $O(1)$ ek bellek kelimesi ya da özyinelemeli çağrıların yığıtı için $O(\log n)$ kelime kullanan bir algoritmaya **yerinde algoritma** (in-place algorithm) denir.
 :::
 
-Kararlılık, kayıtlar iki kez sıralandığında önemlidir. Bir sınıf listesini önce ada göre, sonra kararlı bir sıralamayla nota göre sıralayın. O zaman notları eşit olan öğrenciler alfabetik sırada kalır. @sec:srt-linear içindeki taban sıralaması bu fikri anahtarların her rakamı için kullanır. Bellek ise veriler makinenin belleğine zor sığdığında önemlidir. $n$ kayıtlık ikinci bir dizi isteyen bir yöntem o zaman işe yaramaz, yerinde bir yöntem ise çalışmayı sürdürür.
+Kararlılık, kayıtlar iki kez sıralandığında önemlidir. Bir sınıf listesini önce ada göre, sonra kararlı bir sıralamayla nota göre sıralayın. O zaman notları eşit olan öğrenciler alfabetik sırada kalır. @sec:srt-linear içindeki taban sıralaması bu fikri anahtarların her basamağı için kullanır. Bellek ise veriler makinenin belleğine zor sığdığında önemlidir. $n$ kayıtlık ikinci bir dizi isteyen bir yöntem o zaman işe yaramaz, yerinde bir yöntem ise çalışmayı sürdürür.
 
 ::: example ex:srt-stable-sorts
 Eklemeli sıralama (@alg:insertion-sort) kararlıdır ve yerindedir. Bir $x$ kaydını yalnızca daha büyük anahtarların önünden sola kaydırır, çünkü döngü $a_{j-1} \le x$ olan bir anahtarda durur. Bu yüzden bir kaydı eşit bir anahtarın önünden hiç geçirmez. İki ek kelime kullanır: $x$ ve $j$. Birleştirmeli sıralama (@alg:merge-sort), iki anahtar eşit olduğunda birleştirme sol yarıdaki kaydı alıyorsa kararlıdır. @lem:asy-merge de böyle yapar. Yerinde değildir: birleştirme, $n$ kayıtlık ikinci bir diziye yazar. @sec:srt-heapsort ve @sec:srt-quicksort içindeki yığın sıralaması ve hızlı sıralama yerindedir ama kararlı değildir.
@@ -47,7 +47,7 @@ $a_k > a_{k+1}$ olan iki komşu $a_k$ ve $a_{k+1}$'in yer değiştirmesi tek bir
 
 ::: proof
 1. Yukarıda gösterildiği gibi, komşuların her yer değiştirmesi inversiyon sayısını tam 1 değiştirir, artırır ya da azaltır. Çıktının inversiyonu yoktur, bu yüzden en az $\operatorname{inv}(a)$ yer değiştirme gerekir. Eklemeli sıralamayla ilgili ifade @prop:asy-insertion-cost önermesidir.
-2. $i < j$ için $X_{ij}$, $a_i > a_j$ olayının gösterge değişkeni (@def:indicator-variable) olsun. O zaman $\operatorname{inv}(a) = \sum_{i < j} X_{ij}$ olur. $i$ ve $j$ konumlarındaki anahtarları değiştirin. Bu, permütasyonlar üzerinde bir bire bir eşlemedir ve $a_i > a_j$ olanları $a_i < a_j$ olanlara götürür. Böylece $\mathbb{P}(a_i > a_j) = \frac12$ ve $\mathbb{E}[X_{ij}] = \frac12$ olur. Beklenen değerin doğrusallığına (@thm:linearity-expectation-finite) göre,
+2. $i < j$ için $X_{ij}$, $a_i > a_j$ olayının gösterge değişkeni (@def:indicator-variable) olsun. O zaman $\operatorname{inv}(a) = \sum_{i < j} X_{ij}$ olur. $i$ ve $j$ konumlarındaki anahtarları değiştirin. Bu, permütasyonlar üzerinde bir birebir eşlemedir ve $a_i > a_j$ olanları $a_i < a_j$ olanlara götürür. Böylece $\mathbb{P}(a_i > a_j) = \frac12$ ve $\mathbb{E}[X_{ij}] = \frac12$ olur. Beklenen değerin doğrusallığına (@thm:linearity-expectation-finite) göre,
 $$
 \mathbb{E}[\operatorname{inv}(a)] = \sum_{i < j} \mathbb{E}[X_{ij}] = \binom{n}{2} \cdot \frac12 = \frac{n(n-1)}{4} .
 $$

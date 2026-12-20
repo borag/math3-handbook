@@ -36,7 +36,7 @@ $x^7 - 3$ polinomunun $\mathbb{Q}$ üzerindeki Galois grubunun mertebesini ve t�
 :::
 
 ::: exercise exr:kumm-pythagorean-triples {level=2}
-1. İki dik kenarın sırası dışında, @prop:kumm-pythagorean önermesiyle $(5, 12, 13)$, $(8, 15, 17)$ ve $(20, 21, 29)$ üçlülerini veren aralarında asal $m, n$ sayılarını bulun.
+1. İki dik kenarın sırası farkıyla, @prop:kumm-pythagorean önermesiyle $(5, 12, 13)$, $(8, 15, 17)$ ve $(20, 21, 29)$ üçlülerini veren aralarında asal $m, n$ sayılarını bulun.
 2. $m, n$ aralarında asal ve $m - n$ tek ise $m^2 - n^2$, $2mn$ ve $m^2 + n^2$ sayılarının ortak çarpanı olmadığını gösterin.
 :::
 

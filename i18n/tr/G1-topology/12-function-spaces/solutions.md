@@ -54,7 +54,7 @@ Noktasal olarak evet: her $x \in [0, 1)$ için $x^n \to 0$ olur. Kompakt-açık 
 :::
 
 ::: solution exr:fsp-homotopy-plane
-$H((\cos s, \sin s), t) = (2 t + \cos s, \sin s)$ olsun. $H$ süreklidir, $H_0 = f$ ve $H_1 = g$ olur. Her $H_t$, $f$ çemberinin $(2 t, 0)$ vektörü kadar kaydırılmış hâlidir, bu yüzden her $H_t$ bire birdir.
+$H((\cos s, \sin s), t) = (2 t + \cos s, \sin s)$ olsun. $H$ süreklidir, $H_0 = f$ ve $H_1 = g$ olur. Her $H_t$, $f$ çemberinin $(2 t, 0)$ vektörü kadar kaydırılmış hâlidir, bu yüzden her $H_t$ birebirdir.
 :::
 
 ::: solution exr:fsp-pointwise-product

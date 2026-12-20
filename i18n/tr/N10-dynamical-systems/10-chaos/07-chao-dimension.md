@@ -14,7 +14,7 @@ $$ \dim_B X = \lim_{\varepsilon \to 0} \frac{\log N(\varepsilon)}{\log (1/\varep
 bu limite $X$'in **kutu sayma boyutu** (box-counting dimension) denir.
 :::
 
-İki not tanımı kullanışlı kılar. Birincisi, $\varepsilon$ büyüdükçe $N$ azalır. Bu yüzden $\varepsilon$'un $0 < r < 1$ için $r^k$ dizisinden geçmesine izin vermek yeterlidir. $r^{k+1} < \varepsilon \le r^k$ için oran, $k/(k+1)$ ve $(k+1)/k$ çarpanları dışında, iki uçtaki değerleri arasında kalır. İkincisi, $\varepsilon$ kenarlı bir küp, $\varepsilon \mathbb{Z}^d$ ızgarasının en çok $2^d$ küpüyle kesişir. Bu yüzden $X$ ile kesişen ızgara küplerinin sayısı $N(\varepsilon)$ ile $2^d N(\varepsilon)$ arasında kalır ve aynı limiti verir.
+İki not tanımı kullanışlı kılar. Birincisi, $\varepsilon$ büyüdükçe $N$ azalır. Bu yüzden $\varepsilon$'un $0 < r < 1$ için $r^k$ dizisinden geçmesine izin vermek yeterlidir. $r^{k+1} < \varepsilon \le r^k$ için oran, $k/(k+1)$ ve $(k+1)/k$ çarpanları farkıyla, iki uçtaki değerleri arasında kalır. İkincisi, $\varepsilon$ kenarlı bir küp, $\varepsilon \mathbb{Z}^d$ ızgarasının en çok $2^d$ küpüyle kesişir. Bu yüzden $X$ ile kesişen ızgara küplerinin sayısı $N(\varepsilon)$ ile $2^d N(\varepsilon)$ arasında kalır ve aynı limiti verir.
 
 ::: proposition prop:chao-box-cantor (Cantor kümesi)
 @def:cpt-cantor-set ile verilen ortadaki üçte birler Cantor kümesi $C$ için $\dim_B C = \log 2 / \log 3 = 0.6309$ olur.

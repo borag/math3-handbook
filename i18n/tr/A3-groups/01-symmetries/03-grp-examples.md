@@ -32,15 +32,15 @@ Bir saat olarak $\mathbb{Z}/12$ grubu. 7'ye 8 eklemek için 7'den saat yönünde
 
 Çarpma altında $\mathbb{Z}/n$, $n \geq 2$ için bir grup değildir: $[0]$ sınıfının tersi yoktur, çünkü $[0][b] = [0] \neq [1]$. Başka sınıfların da tersi olmayabilir. $\mathbb{Z}/6$ içinde $[2]$'nin tersi yoktur, çünkü $2b$ çifttir ve hiçbir zaman $6$'nın bir katından $1$ fazla olmaz. F1, hangi sınıfların tersi olduğunu buldu: $n$ ile aralarında asal olan sayıların sınıfları (@prop:inverse-mod-n).
 
-::: definition def:grp-units-mod-n (n modülünde birimler grubu)
-$n \geq 2$ olsun. $n$ modülünde **birimler grubu** (group of units)
+::: definition def:grp-units-mod-n (n modülünde tersinir elemanlar grubu)
+$n \geq 2$ olsun. $n$ modülünde **tersinir elemanlar grubu** (group of units)
 $$ U(n) = \{ [a] \in \mathbb{Z}/n : \gcd(a, n) = 1 \} $$
-kümesidir ve çarpımı $[a][b] = [ab]$ ile verilir. Elemanlarına $n$ modülündeki [birim]{.idx}ler denir.
+kümesidir ve çarpımı $[a][b] = [ab]$ ile verilir. Elemanlarına $n$ modülündeki [tersinir eleman]{.idx}lar denir.
 :::
 
 $\gcd(a, n) = 1$ koşulu, sınıfın $a$ temsilcisine bağlı değildir. Gerçekten, $a' = a + kn$ ise $a'$ ile $n$'nin bir ortak böleni $a$'yı da böler ve tersi de geçerlidir.
 
-::: proposition prop:grp-units-group (Birimler bir grup oluşturur)
+::: proposition prop:grp-units-group (Tersinir elemanlar bir grup oluşturur)
 $n \geq 2$ için $U(n)$, mertebesi $\varphi(n)$ olan bir değişmeli gruptur. Burada $\varphi$ Euler fonksiyonudur.
 :::
 
@@ -48,15 +48,15 @@ $n \geq 2$ için $U(n)$, mertebesi $\varphi(n)$ olan bir değişmeli gruptur. Bu
 @prop:inverse-mod-n gereğince $U(n)$, $n$ modülünde tersi olan $[a]$ sınıflarının kümesidir; tersi, $[a][x] = [1]$ eşitliğini sağlayan bir $[x]$ sınıfıdır. Kapalılık: $[a]$ ve $[b]$'nin tersleri $[x]$ ve $[y]$ ise $[ab][yx] = [a(by)x] = [ax] = [1]$ olur, yani $[ab]$'nin tersi vardır ve $U(n)$ içindedir. Birleşme ve değişme özellikleri temsilciler için geçerli olduğundan burada da geçerlidir. $[1]$ sınıfı $U(n)$ içindedir ve birim elemandır. $[a]$'nın tersi olan $[x]$'in tersi $[a]$'dır, bu yüzden $[x]$ de $U(n)$ içindedir. Son olarak $U(n)$ içindeki sınıflar, $1 \leq k \leq n$ ve $\gcd(k, n) = 1$ olan $k$ sayılarının sınıflarıdır. $n \geq 2$ olduğundan $n$ sayısının kendisi $n$ ile aralarında asal değildir, bu yüzden bu $k$ sayıları $n$ modülünde farklıdır ve $\varphi(n)$ tanedir (@def:euler-phi).
 :::
 
-Örneğin $U(10) = \{1, 3, 7, 9\}$, mertebesi $\varphi(10) = 4$'tür ve $3 \cdot 7 = 21 = 1$ olduğundan $3$ ile $7$ birbirinin tersidir. Bir $p$ asalı için sıfırdan farklı her sınıf bir birimdir ve $U(p)$'nin mertebesi $p - 1$'dir. @fig:grp-units-table içindeki resim, mertebesi $\varphi(15) = 8$ olan $U(15)$'in tablosunu gösterir.
+Örneğin $U(10) = \{1, 3, 7, 9\}$, mertebesi $\varphi(10) = 4$'tür ve $3 \cdot 7 = 21 = 1$ olduğundan $3$ ile $7$ birbirinin tersidir. Bir $p$ asalı için sıfırdan farklı her sınıf tersinir bir elemandır ve $U(p)$'nin mertebesi $p - 1$'dir. @fig:grp-units-table içindeki resim, mertebesi $\varphi(15) = 8$ olan $U(15)$'in tablosunu gösterir.
 
 ::: figure fig:grp-units-table {fig=a3-grp-units-table width=0.6}
-$U(15)$'in tablosu. $a$ satırı ile $b$ sütunundaki eleman, 15 modülünde $ab$'dir. Her satır ve her sütun her birimi bir kez içerir. $a$ satırındaki daire içine alınmış $1$, $a^{-1}$ sütunundadır; örneğin $2 \cdot 8 = 16 = 1$. Renkler elemanın mertebesini verir; mertebe @sec:grp-order kısmında tanımlanır: $1$ için gri, $2$ için mavi, $4$ için turuncu.
+$U(15)$'in tablosu. $a$ satırı ile $b$ sütunundaki eleman, 15 modülünde $ab$'dir. Her satır ve her sütun her tersinir elemanı bir kez içerir. $a$ satırındaki daire içine alınmış $1$, $a^{-1}$ sütunundadır; örneğin $2 \cdot 8 = 16 = 1$. Renkler elemanın mertebesini verir; mertebe @sec:grp-order kısmında tanımlanır: $1$ için gri, $2$ için mavi, $4$ için turuncu.
 :::
 
 ## Matrisler
 
-A1, matrisleri çarptı ve tersini aldı. Aynı boyuttaki tersinir matrisler, sayılar teorisi dışında en çok kullanılan grubu oluşturur.
+A1, matrisleri çarptı ve tersini aldı. Aynı boyuttaki tersinir matrisler, sayı teorisi dışında en çok kullanılan grubu oluşturur.
 
 ::: definition def:grp-general-linear (Genel doğrusal grup)
 $F$ bir cisim ve $n \geq 1$ olsun. Elemanları $F$ içinde olan tersinir $n \times n$ matrislerin kümesine, matris çarpımıyla birlikte, **genel doğrusal grup** (general linear group) denir ve bu grup $\mathrm{GL}_n(F)$ ile gösterilir.

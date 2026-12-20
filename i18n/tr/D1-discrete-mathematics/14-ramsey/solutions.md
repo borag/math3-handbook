@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:ram-numbers
 1. $R(3, 5) \le R(2, 5) + R(3, 4) \le 5 + 10 = 15$ ve $R(4, 5) \le R(3, 5) + R(4, 4) \le 15 + 20 = 35$.
 2. $\binom{8}{4} = 70$. Tablo $43 \le R(5, 5) \le 46$ verir.
-3. Bir $G$ çizgesinde ancak ve ancak tümleyeninde büyüklüğü $s$ olan bir bağımsız küme ya da büyüklüğü $t$ olan bir klik varsa büyüklüğü $s$ olan bir klik ya da büyüklüğü $t$ olan bir bağımsız küme vardır. Tümleyen alma, $n$ köşeli çizgeler üzerinde bire bir örten bir fonksiyondur.
+3. Bir $G$ çizgesinde ancak ve ancak tümleyeninde büyüklüğü $s$ olan bir bağımsız küme ya da büyüklüğü $t$ olan bir klik varsa büyüklüğü $s$ olan bir klik ya da büyüklüğü $t$ olan bir bağımsız küme vardır. Tümleyen alma, $n$ köşeli çizgeler üzerinde birebir örten bir fonksiyondur.
 :::
 
 ::: answer chk:ram-colors

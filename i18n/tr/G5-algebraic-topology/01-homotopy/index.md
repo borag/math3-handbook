@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eski bir şaka, bir topologun kahve fincanıyla çöreği ayırt edemediğini söyler. Fincan, tek delikli bir katı cisimdir; bu delik, sapının deliğidir. Fincanı yumuşak kilden yapın ve haznesini sapın içine doğru bastırın; fincan katı bir halkaya dönüşür. @fig:htpy-opening içindeki resim dört aşamayı gösteriyor. Şaka homeomorfizmayla ilgilidir, ama bu bölüm daha zayıf bir soru sorar. Uzayın bükülmesine ek olarak sıkıştırılmasına ve kalınlaştırılmasına da izin veririz. O zaman çok daha fazla uzay birbirine benzer. Katı bir halka, içindeki çembere büzülür. Bir disk de merkezine büzülür. Bu tür bir deformasyona kadar aynı olan iki uzayın homotopi tipi aynıdır.
+Eski bir şaka, bir topologun kahve fincanıyla çöreği ayırt edemediğini söyler. Fincan, tek delikli bir katı cisimdir; bu delik, sapının deliğidir. Fincanı yumuşak kilden yapın ve haznesini sapın içine doğru bastırın; fincan katı bir halkaya dönüşür. @fig:htpy-opening içindeki resim dört aşamayı gösteriyor. Şaka homeomorfizmayla ilgilidir, ama bu bölüm daha zayıf bir soru sorar. Uzayın bükülmesine ek olarak sıkıştırılmasına ve kalınlaştırılmasına da izin veririz. O zaman çok daha fazla uzay birbirine benzer. Katı bir halka, içindeki çembere büzülür. Bir disk de merkezine büzülür. Bu tür bir deformasyon farkıyla aynı olan iki uzayın homotopi tipi aynıdır.
 
 ::: figure fig:htpy-opening {fig=g5-htpy-opening width=0.95}
 Dört aşamada çöreğe dönüşen bir kahve fincanı, dikey bir kesitte. (a) Haznesi ve sapıyla fincan. (b) Hazne daha alçak ve daha geniş. (c) Hazne artık sapın yanında düz bir disk. (d) Disk sapın içine girmiş ve cisim bir halka. Her aşama bir sonrakine homeomorftur ve halka, içine çizilen çembere büzülür.

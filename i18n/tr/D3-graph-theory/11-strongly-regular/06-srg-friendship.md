@@ -34,7 +34,7 @@ $G$ sonlu bir dostluk çizgesi olsun. O zaman:
 
 ::: proof
 1. Bir 4-döngünün karşılıklı iki köşesinin iki ortak komşusu olurdu.
-2. $u$ ve $v$ komşu olmasın. $x \in N(u)$ için $x \ne v$ olduğundan, $x$ ile $v$'nin tek bir ortak komşusu $\phi(x)$ vardır ve $\phi(x) \in N(v)$ olur (@fig:srg-friendship-proof). $u \notin N(v)$ olduğundan $\phi(x) \ne u$ olur. $x \ne x'$ için $\phi(x) = \phi(x') = y$ olsaydı, $u$ ile $y$'nin $x$ ve $x'$ gibi iki ortak komşusu olurdu, bu ise yanlıştır. Demek ki $\phi$, $N(u)$ kümesinden $N(v)$ kümesine bire bir bir fonksiyondur ve $\deg u \le \deg v$ olur. Simetriden dolayı dereceler eşittir.
+2. $u$ ve $v$ komşu olmasın. $x \in N(u)$ için $x \ne v$ olduğundan, $x$ ile $v$'nin tek bir ortak komşusu $\phi(x)$ vardır ve $\phi(x) \in N(v)$ olur (@fig:srg-friendship-proof). $u \notin N(v)$ olduğundan $\phi(x) \ne u$ olur. $x \ne x'$ için $\phi(x) = \phi(x') = y$ olsaydı, $u$ ile $y$'nin $x$ ve $x'$ gibi iki ortak komşusu olurdu, bu ise yanlıştır. Demek ki $\phi$, $N(u)$ kümesinden $N(v)$ kümesine birebir bir fonksiyondur ve $\deg u \le \deg v$ olur. Simetriden dolayı dereceler eşittir.
 3. Madde 2 gereğince derece, $\bar G$ tümleyeninin her ayrıtı boyunca sabittir. $\bar G$ bağlantısız olsun; bir $X$ bileşeni ve geri kalan $Y$ olsun. $G$'de $X$'in her köşesi $Y$'nin her köşesine komşudur. İki tarafın da iki köşesi olsaydı $G$ bir 4-döngü içerirdi. Demek ki taraflardan biri tek bir köşedir ve bu köşe diğer bütün köşelere komşudur. Bu yüzden, öyle bir köşe yoksa $\bar G$ bağlantılıdır ve $G$ düzenlidir.
 :::
 

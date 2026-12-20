@@ -93,7 +93,7 @@ $[\forall x \, (\varphi \to \psi)]^1$ ve $[\forall x \, \varphi]^2$ varsayımlar
 1. $R(x, y)$'nin $x > y$ olarak okunduğu $\mathbb{N}$: her $y$ için $y + 1 > y$ vardır ve hiçbir $x$ için $x > x$ yoktur.
 2. $P = \{0\}$ ve $Q = \{1\}$ ile $\{0, 1\}$.
 3. $P = \{0\}$ ile $\{0, 1\}$.
-4. $f(0) = 0$ ve $n \geq 1$ için $f(n) = n - 1$ olan $\mathbb{N}$: her $x$ için $x = f(x + 1)$ olur ve $f(0) = f(1)$ iken $0 \neq 1$. Sonlu bir evrende evrene örten her fonksiyon bire birdir, bu yüzden karşı model sonsuz olmalıdır.
+4. $f(0) = 0$ ve $n \geq 1$ için $f(n) = n - 1$ olan $\mathbb{N}$: her $x$ için $x = f(x + 1)$ olur ve $f(0) = f(1)$ iken $0 \neq 1$. Sonlu bir evrende evrene örten her fonksiyon birebirdir, bu yüzden karşı model sonsuz olmalıdır.
 :::
 
 ::: solution exr:fnd-inverse-unique

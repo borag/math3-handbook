@@ -51,7 +51,7 @@ $\varphi(x, y) = (x, y^2)$, @ex:cvar-fold örneğindeki katlama olsun ve $E = [0
 :::
 
 ::: exercise exr:cvar-injective {level=3}
-$\varphi : U \to \mathbb{R}^n$ bir $C^1$ dönüşüm olsun ve $U$ açık kümesi üzerinde bire bir olsun. $\det D\varphi$ bazı noktalarda sıfır olsa bile @eq:cvar-cov eşitliğinin $\varphi(U)$ üzerinde her ölçülebilir $f \ge 0$ için geçerli olduğunu gösterin.
+$\varphi : U \to \mathbb{R}^n$ bir $C^1$ dönüşüm olsun ve $U$ açık kümesi üzerinde birebir olsun. $\det D\varphi$ bazı noktalarda sıfır olsa bile @eq:cvar-cov eşitliğinin $\varphi(U)$ üzerinde her ölçülebilir $f \ge 0$ için geçerli olduğunu gösterin.
 :::
 
 ::: exercise exr:cvar-sphere-uniform {level=3}

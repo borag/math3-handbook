@@ -13,11 +13,11 @@ $S^2$ küresinin alan formu $\sigma$, $H^2(S^2)$ uzayını gerer. $\mathbb{R}P^2
 $\pi \colon S^n \to \mathbb{R}P^n$ bölüm dönüşümü olsun. Bu, her noktanın iki ters görüntüsü olan (ikiye bir) bir yerel difeomorfizmadır ve $a(p) = -p$ için $\pi \circ a = \pi$ sağlanır. $S^n$ üzerindeki bir $\eta$ $k$-formu, $a^*\eta = \eta$ ise değişmezdir. $\pi \circ a = \pi$ olduğundan her $\pi^*\omega$ geri çekmesi değişmezdir. Tersine, her değişmez $\eta$ formu, $\mathbb{R}P^n$ üzerindeki tek bir $\omega$ formu için $\pi^*\omega$ biçimindedir. $[p]$ yakınında $\pi$'nin $p$ üzerinden bir yerel tersi ve $-p$ üzerinden bir yerel tersi vardır. $a^*\eta = \eta$ olduğundan $\eta$ ikisinden de aynı formu verir.
 
 ::: lemma lem:drc-invariant (Değişmez sınıflar)
-$\pi^* \colon H^k(\mathbb{R}P^n) \to H^k(S^n)$ dönüşümü bire birdir ve görüntüsü, $a^*c = c$ olan $c$ sınıflarının uzayıdır.
+$\pi^* \colon H^k(\mathbb{R}P^n) \to H^k(S^n)$ dönüşümü birebirdir ve görüntüsü, $a^*c = c$ olan $c$ sınıflarının uzayıdır.
 :::
 
 ::: proof
-$S^n$ üzerinde bir $\eta$ formu için $\pi^*\omega = d\eta$ olsun. O zaman $\pi^*\omega = a^*\pi^*\omega = d(a^*\eta)$ de olur, yani $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$ ile $\pi^*\omega = d\bar{\eta}$ bulunur. $\bar{\eta}$ formu değişmezdir, bu yüzden $\bar{\eta} = \pi^*\lambda$ olur. O zaman $\pi^*(\omega - d\lambda) = 0$ ve $\pi$ bir yerel difeomorfizma olduğundan $\omega = d\lambda$ çıkar. Demek ki $\pi^*$ bire birdir. Her $\pi^*[\omega]$ sınıfı değişmezdir. $a^*[\eta] = [\eta]$ ise $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$ kapalı ve değişmezdir ve $[\bar{\eta}] = [\eta]$ olur. Böylece $\pi^*\omega = \bar{\eta}$ olan $\omega$ formu için $[\eta] = \pi^*[\omega]$ bulunur.
+$S^n$ üzerinde bir $\eta$ formu için $\pi^*\omega = d\eta$ olsun. O zaman $\pi^*\omega = a^*\pi^*\omega = d(a^*\eta)$ de olur, yani $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$ ile $\pi^*\omega = d\bar{\eta}$ bulunur. $\bar{\eta}$ formu değişmezdir, bu yüzden $\bar{\eta} = \pi^*\lambda$ olur. O zaman $\pi^*(\omega - d\lambda) = 0$ ve $\pi$ bir yerel difeomorfizma olduğundan $\omega = d\lambda$ çıkar. Demek ki $\pi^*$ birebirdir. Her $\pi^*[\omega]$ sınıfı değişmezdir. $a^*[\eta] = [\eta]$ ise $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$ kapalı ve değişmezdir ve $[\bar{\eta}] = [\eta]$ olur. Böylece $\pi^*\omega = \bar{\eta}$ olan $\omega$ formu için $[\eta] = \pi^*[\omega]$ bulunur.
 :::
 
 ::: proposition prop:drc-projective (Projektif uzaylar)
@@ -41,7 +41,7 @@ $M$, boyutu $n \ge 1$ olan, sınırı olmayan, kompakt ve bağlantılı bir mani
 :::
 
 ::: proof
-1. Tam bir $n$-formun integrali $0$'dır (@prop:stk-exact-zero), bu yüzden dönüşüm iyi tanımlıdır. Doğrusaldır. Pozitif bir hacim formunun (@thm:stk-volume-form-orientable) integrali pozitiftir, bu yüzden dönüşüm örtendir. Bire bir olduğunu, yani integrali $0$ olan bir $n$-formun tam olduğunu ispatlamıyoruz. İspat, $M$'yi sonlu sayıda haritayla örter ve formun integralini tek bir haritaya taşır; bunun için $\mathbb{R}^n$ içinde kompakt destekli formlar için Poincaré lemması kullanılır [@lee2013, Bölüm 17].
+1. Tam bir $n$-formun integrali $0$'dır (@prop:stk-exact-zero), bu yüzden dönüşüm iyi tanımlıdır. Doğrusaldır. Pozitif bir hacim formunun (@thm:stk-volume-form-orientable) integrali pozitiftir, bu yüzden dönüşüm örtendir. Birebir olduğunu, yani integrali $0$ olan bir $n$-formun tam olduğunu ispatlamıyoruz. İspat, $M$'yi sonlu sayıda haritayla örter ve formun integralini tek bir haritaya taşır; bunun için $\mathbb{R}^n$ içinde kompakt destekli formlar için Poincaré lemması kullanılır [@lee2013, Bölüm 17].
 2. $\pi \colon \widetilde{M} \to M$ yönlendirme çift örtüsü (@def:stk-orientation-cover) ve $\tau$ her lifin iki noktasını değiştiren dönüşüm olsun. O zaman $\widetilde{M}$ kompakt ve yönlendirilmiştir ve $\tau$ yönlendirmesini ters çevirir. $\widetilde{M}$ bağlantılıdır: bir $C$ bileşeni $M$ üzerine gider, çünkü $\pi(C)$ hem açık hem kompakttır. $C \ne \widetilde{M}$ ise $C$ her lifle bir kez kesişir ve $M$'nin yönlendirmesinin sürekli bir seçimi olur; böyle bir seçim yoktur. $\omega$, $M$ üzerinde bir $n$-form olsun. $\pi \circ \tau = \pi$ olduğundan $\int_{\widetilde{M}} \pi^*\omega = \int_{\widetilde{M}} \tau^*\pi^*\omega = -\int_{\widetilde{M}} \pi^*\omega$ olur. Böylece integral $0$'dır ve madde 1 gereğince $\pi^*\omega$ tamdır. @lem:drc-invariant içindeki gibi $\tau$ üzerinden ortalama almak, $\omega$'nın tam olduğunu gösterir.
 :::
 

@@ -31,7 +31,7 @@ $\varepsilon$, $\operatorname{Gal}(\mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5, \dots)/
 :::
 
 ::: exercise exr:igal-lean {level=2 lean=true}
-Lean'de, bir Galois genişlemesinin bir ara cisminin kendi grubu tarafından belirlendiğini ispatlayın: sabitleyen alt grupları aynı olan iki ara cisim eşittir. Bu, her Galois genişlemesi için @thm:igal-fundamental teoreminin bire birlik yarısıdır. Mathlib, $L^{\operatorname{Gal}(L/F)} = F$ eşitliğini `InfiniteGalois.fixedField_fixingSubgroup` olarak ifade eder.
+Lean'de, bir Galois genişlemesinin bir ara cisminin kendi grubu tarafından belirlendiğini ispatlayın: sabitleyen alt grupları aynı olan iki ara cisim eşittir. Bu, her Galois genişlemesi için @thm:igal-fundamental teoreminin birebirlik yarısıdır. Mathlib, $L^{\operatorname{Gal}(L/F)} = F$ eşitliğini `InfiniteGalois.fixedField_fixingSubgroup` olarak ifade eder.
 
 ```lean
 import Mathlib.FieldTheory.Galois.Infinite
@@ -87,5 +87,5 @@ Krull'un makalesini [@krull1928] okuyun. Krull, Galois grubu üzerindeki topoloj
 :::
 
 ::: exercise exr:igal-steinitz {level=4 source=steinitz1910}
-Steinitz [@steinitz1910], $\mathbb{F}_p$'nin cebirsel genişlemelerini, $0 \leq k_\ell \leq \infty$ olan $\prod_\ell \ell^{k_\ell}$ biçimindeki formal çarpımlarla, bugün Steinitz sayıları denen nesnelerle anlatır. $\overline{\mathbb{F}}_p$'nin alt cisimlerinin Steinitz sayılarıyla bire bir karşılık geldiğini ve $F \subseteq F'$ bağıntısının ancak ve ancak $F$'nin her üssü en çok $F'$'nin karşılık gelen üssü kadarsa sağlandığını gösterin. $2^\infty \cdot 3$ Steinitz sayısına karşılık gelen, $\widehat{\mathbb{Z}} = \prod_\ell \mathbb{Z}_\ell$ içindeki kapalı alt grubu bulun. $\overline{\mathbb{F}}_p$'nin sayılamaz çoklukta alt cismi olduğunu çıkarın.
+Steinitz [@steinitz1910], $\mathbb{F}_p$'nin cebirsel genişlemelerini, $0 \leq k_\ell \leq \infty$ olan $\prod_\ell \ell^{k_\ell}$ biçimindeki formal çarpımlarla, bugün Steinitz sayıları denen nesnelerle anlatır. $\overline{\mathbb{F}}_p$'nin alt cisimlerinin Steinitz sayılarıyla birebir karşılık geldiğini ve $F \subseteq F'$ bağıntısının ancak ve ancak $F$'nin her üssü en çok $F'$'nin karşılık gelen üssü kadarsa sağlandığını gösterin. $2^\infty \cdot 3$ Steinitz sayısına karşılık gelen, $\widehat{\mathbb{Z}} = \prod_\ell \mathbb{Z}_\ell$ içindeki kapalı alt grubu bulun. $\overline{\mathbb{F}}_p$'nin sayılamaz çoklukta alt cismi olduğunu çıkarın.
 :::

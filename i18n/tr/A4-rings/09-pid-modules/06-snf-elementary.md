@@ -19,14 +19,14 @@ $i \neq j$ için $p_i^{e_i}$ ve $p_j^{e_j}$ elemanlarının ortak bir indirgenem
 :::
 
 ::: definition def:snf-elementary-divisors (Bir modülün elemanter bölenleri)
-$M$, değişmez çarpanları $d_1, \dots, d_t$ olan sonlu üreteçli bir $R$-modülü olsun. Her $d_i$'yi, bir tersinir eleman ile, hiçbir ikisi ilişkili olmayan indirgenemez elemanların $p^e$, $e \geq 1$, kuvvetlerinin çarpımı olarak yazın. Bütün $i$'ler birlikte ve tekrarlarıyla sayıldığında ortaya çıkan $p^e$ kuvvetlerine $M$ için **modülün elemanter bölenleri** (elementary divisors of a module) denir. Her biri bir tersinir elemana kadar tanımlıdır.
+$M$, değişmez çarpanları $d_1, \dots, d_t$ olan sonlu üreteçli bir $R$-modülü olsun. Her $d_i$'yi, bir tersinir eleman ile, hiçbir ikisi ilişkili olmayan indirgenemez elemanların $p^e$, $e \geq 1$, kuvvetlerinin çarpımı olarak yazın. Bütün $i$'ler birlikte ve tekrarlarıyla sayıldığında ortaya çıkan $p^e$ kuvvetlerine $M$ için **modülün elemanter bölenleri** (elementary divisors of a module) denir. Her biri bir tersinir eleman farkıyla tanımlıdır.
 :::
 
 ::: theorem thm:snf-elementary (Elemanter bölenler biçimi)
 $M$, bir $R$ esas ideal bölgesi üzerinde rankı $s$ olan sonlu üreteçli bir modül olsun.
 
 1. $M \cong R^s \oplus R/(q_1) \oplus \dots \oplus R/(q_l)$ olur. Burada $q_1, \dots, q_l$, $M$ modülünün elemanter bölenleridir.
-2. $q_1, \dots, q_l$, indirgenemez elemanların herhangi $p^e$, $e \geq 1$, kuvvetleri olsun. İlişkili elemanlara kadar her indirgenemez $p$ için, $q_j$'ler arasındaki $p$ kuvvetlerinin üslerini $a_1(p) \geq a_2(p) \geq \dots$ diye sıralayın. Listenin sonundan sonra $a_i(p) = 0$ olsun. $t$, bu listelerin en büyük uzunluğu olsun ve şunları tanımlayın:
+2. $q_1, \dots, q_l$, indirgenemez elemanların herhangi $p^e$, $e \geq 1$, kuvvetleri olsun. İlişkili elemanlar farkıyla her indirgenemez $p$ için, $q_j$'ler arasındaki $p$ kuvvetlerinin üslerini $a_1(p) \geq a_2(p) \geq \dots$ diye sıralayın. Listenin sonundan sonra $a_i(p) = 0$ olsun. $t$, bu listelerin en büyük uzunluğu olsun ve şunları tanımlayın:
 $$ d_{t + 1 - i} = \prod_p p^{a_i(p)} \qquad (1 \leq i \leq t) . $$
 O zaman $d_1 \mid d_2 \mid \dots \mid d_t$ olur, hiçbir $d_i$ tersinir değildir ve $R/(q_1) \oplus \dots \oplus R/(q_l) \cong R/(d_1) \oplus \dots \oplus R/(d_t)$ olur.
 :::
@@ -62,7 +62,7 @@ $720 = 2^4 \cdot 3^2 \cdot 5$ olduğundan, mertebesi $720$ olan bir değişmeli 
 Grup yalnızca ilk satırda devirlidir. @sec:snf-uniqueness bu on grubun hiçbir ikisinin izomorf olmadığını gösterir.
 :::
 
-$F[x]$ üzerinde elemanter bölenler indirgenemez polinomların kuvvetleridir. $\mathbb{C}$ üzerinde her indirgenemez polinom, bir tersinir elemana kadar $x - \lambda$ biçimindedir. Bu yüzden $V_A$'nın elemanter bölenleri $(x - \lambda)^e$ kuvvetleridir. Her biri $\lambda$ özdeğeri için $e$ boyutunda bir Jordan bloğu verir. Bölüm 10 Jordan biçimini bu yolla geri kazanır.
+$F[x]$ üzerinde elemanter bölenler indirgenemez polinomların kuvvetleridir. $\mathbb{C}$ üzerinde her indirgenemez polinom, bir tersinir eleman farkıyla $x - \lambda$ biçimindedir. Bu yüzden $V_A$'nın elemanter bölenleri $(x - \lambda)^e$ kuvvetleridir. Her biri $\lambda$ özdeğeri için $e$ boyutunda bir Jordan bloğu verir. Bölüm 10 Jordan biçimini bu yolla geri kazanır.
 
 ## Yapıyı hesaplamak
 

@@ -24,7 +24,7 @@ $f \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun.
 2. Bu, @thm:second-derivative-test-rn teoreminin 1. maddesidir.
 :::
 
-Hesse matrisi simetriktir, bu yüzden spektral teorem (@thm:spectral-real) gereğince gerçel özdeğerleri $\lambda_1 \le \dots \le \lambda_n$ olan özvektörlerden oluşan bir $q_1, \dots, q_n$ ortonormal tabanı vardır. Bu tabanda $d = \sum_k c_k q_k$ için $d^{\mathsf T} \nabla^2 f(x^*) d = \sum_k \lambda_k c_k^2$'dir. Dolayısıyla Hesse matrisi ancak ve ancak $\lambda_1 \ge 0$ ise pozitif yarı tanımlı, ancak ve ancak $\lambda_1 > 0$ ise pozitif tanımlıdır. $\lambda_1 < 0 < \lambda_n$ ise $f$, $x^*$ noktasından $q_1$ yönünde azalır, $q_n$ yönünde artar ve $x^*$ bir eyer noktasıdır.
+Hesse matrisi simetriktir, bu yüzden spektral teorem (@thm:spectral-real) gereğince gerçek özdeğerleri $\lambda_1 \le \dots \le \lambda_n$ olan özvektörlerden oluşan bir $q_1, \dots, q_n$ ortonormal tabanı vardır. Bu tabanda $d = \sum_k c_k q_k$ için $d^{\mathsf T} \nabla^2 f(x^*) d = \sum_k \lambda_k c_k^2$'dir. Dolayısıyla Hesse matrisi ancak ve ancak $\lambda_1 \ge 0$ ise pozitif yarı tanımlı, ancak ve ancak $\lambda_1 > 0$ ise pozitif tanımlıdır. $\lambda_1 < 0 < \lambda_n$ ise $f$, $x^*$ noktasından $q_1$ yönünde azalır, $q_n$ yönünde artar ve $x^*$ bir eyer noktasıdır.
 
 İki koşul arasında bir boşluk kalır: pozitif yarı tanımlı ama tekil bir Hesse matrisi. Orada test bir şey söylemez. $x = 0$ noktasında $x^4$, $-x^4$ ve $x^3$ fonksiyonlarının hepsinde $f' = 0$ ve $f'' = 0$'dır. Birincisinin kesin bir minimumu, ikincisinin kesin bir maksimumu vardır, üçüncüsünün ise hiçbiri yoktur. Karar için daha yüksek mertebeden türevler ya da doğrudan bir akıl yürütme gerekir.
 

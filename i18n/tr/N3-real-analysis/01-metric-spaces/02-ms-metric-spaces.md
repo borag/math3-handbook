@@ -22,10 +22,10 @@ Bir metriğe **uzaklık fonksiyonu** (distance function) da denir. Metrik bağla
 
 İlk örnekler @sec:ms-distances içindekilerdir. $d(x, y) = |x - y|$ ile $\mathbb{R}$ doğrusu bir metrik uzaydır ve $\mathbb{R}$'den metrik uzay olarak söz ettiğimizde bu metriği kastederiz. $d_1$, $d_2$ ya da $d_\infty$ ile $\mathbb{R}^n$ uzayı, @prop:ms-euclidean-triangle ve ondan önceki tartışma gereğince bir metrik uzaydır. Metrik belirtmeden $\mathbb{R}^n$'den metrik uzay olarak söz ettiğimizde $d_2$'yi kastederiz.
 
-::: example ex:ms-metric-from-injection (Bire bir fonksiyondan elde edilen metrik)
-$f \colon X \to \mathbb{R}$, bir $X$ kümesi üzerinde bire bir bir fonksiyon olsun (@def:injective) ve $d_f(x, y) = |f(x) - f(y)|$ olsun. Bu, $X$ üzerinde bir metriktir. Simetri ve üçgen eşitsizliği gerçek doğrudan gelir. Pozitiflik için bire birlik gerekir: $d_f(x, y) = 0$ demek $f(x) = f(y)$ demektir ve bu $x = y$ sonucunu zorunlu kılar.
+::: example ex:ms-metric-from-injection (Birebir fonksiyondan elde edilen metrik)
+$f \colon X \to \mathbb{R}$, bir $X$ kümesi üzerinde birebir bir fonksiyon olsun (@def:injective) ve $d_f(x, y) = |f(x) - f(y)|$ olsun. Bu, $X$ üzerinde bir metriktir. Simetri ve üçgen eşitsizliği gerçek doğrudan gelir. Pozitiflik için birebirlik gerekir: $d_f(x, y) = 0$ demek $f(x) = f(y)$ demektir ve bu $x = y$ sonucunu zorunlu kılar.
 
-Örneğin $d(x, y) = |\arctan x - \arctan y|$, $\mathbb{R}$ üzerinde bir metriktir. Bu metrikte her iki gerçek sayı arasındaki uzaklık $\pi$'den küçüktür ve $n$ ile $n + 1$ sayıları $n$ büyüdükçe birbirine gittikçe yaklaşır. Demek ki bir küme, “uzak” kavramları farklı olan iki metrik taşıyabilir. Bire birlik olmazsa ilk kural bozulur: $|x^2 - y^2|$, $x = 1$ ve $y = -1$ için 0'dır.
+Örneğin $d(x, y) = |\arctan x - \arctan y|$, $\mathbb{R}$ üzerinde bir metriktir. Bu metrikte her iki gerçek sayı arasındaki uzaklık $\pi$'den küçüktür ve $n$ ile $n + 1$ sayıları $n$ büyüdükçe birbirine gittikçe yaklaşır. Demek ki bir küme, “uzak” kavramları farklı olan iki metrik taşıyabilir. Birebirlik olmazsa ilk kural bozulur: $|x^2 - y^2|$, $x = 1$ ve $y = -1$ için 0'dır.
 :::
 
 ## Ayrık metrik

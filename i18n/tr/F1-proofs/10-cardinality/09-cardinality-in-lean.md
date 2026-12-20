@@ -8,11 +8,11 @@ reviewed_by: ""
 
 Bu kısım, Lean ve Mathlib'in bu bölümün sonuçlarını nasıl ifade ettiğini gösterir. @sec:functions-in-lean içindeki gibi, Lean'i çalıştırmadan da okuyabilirsiniz ve metin her satırı açıklar. Bütün kod parçaları Lean 4 ve Mathlib ile kontrol edildi.
 
-## Veri olarak bire bir örten fonksiyonlar
+## Veri olarak birebir örten fonksiyonlar
 
-Mathlib, `α` ve `β` tipleri arasındaki bire bir örten bir fonksiyonu `α ≃ β` tipinde bir denklik olarak yazar. Denklik dört şeyden oluşan bir pakettir: `α`'dan `β`'ya bir `toFun` fonksiyonu, geri dönen bir `invFun` fonksiyonu ve bu iki fonksiyonun birbirinin tersi olduğunu söyleyen `left_inv` ile `right_inv` ispatları. Bu, @thm:bijective-iff-inverse teoreminin uygulamada en yararlı biçimidir: iki kümenin eşgüçlü olduğunu göstermek için bir fonksiyon ve onun tersini verirsiniz, sonra iki eşitliği kontrol edersiniz.
+Mathlib, `α` ve `β` tipleri arasındaki birebir örten bir fonksiyonu `α ≃ β` tipinde bir denklik olarak yazar. Denklik dört şeyden oluşan bir pakettir: `α`'dan `β`'ya bir `toFun` fonksiyonu, geri dönen bir `invFun` fonksiyonu ve bu iki fonksiyonun birbirinin tersi olduğunu söyleyen `left_inv` ile `right_inv` ispatları. Bu, @thm:bijective-iff-inverse teoreminin uygulamada en yararlı biçimidir: iki kümenin eşgüçlü olduğunu göstermek için bir fonksiyon ve onun tersini verirsiniz, sonra iki eşitliği kontrol edersiniz.
 
-İşte @ex:card-even-numbers örneğindeki bire bir örten fonksiyon. Lean'de çift sayılar, elemanları bir sayı ile onun çift olduğunu söyleyen bir ispattan oluşan ikililer olan `{n : ℕ // Even n}` alt tipini oluşturur.
+İşte @ex:card-even-numbers örneğindeki birebir örten fonksiyon. Lean'de çift sayılar, elemanları bir sayı ile onun çift olduğunu söyleyen bir ispattan oluşan ikililer olan `{n : ℕ // Even n}` alt tipini oluşturur.
 
 ```lean
 def evenEquiv : ℕ ≃ {n : ℕ // Even n} where
@@ -33,7 +33,7 @@ def evenEquiv : ℕ ≃ {n : ℕ // Even n} where
 
 `toFun` fonksiyonu `n`'yi, `2 * n` ile $2n$'nin çift olduğunu söyleyen Mathlib ispatı `even_two_mul n`'nin ikilisine gönderir. Ters fonksiyon `invFun`, `m` ikilisinin `m.1` sayısını alır ve yarıya böler. `left_inv` ispatı $2n / 2 = n$ der ve @sec:functions-in-lean içindeki `omega` taktiği bunu ispatlar, çünkü doğal sayılarda 2'ye bölmeyi bilir. `right_inv` ispatı, bir çift $m$ sayısını yarıya bölüp iki katını almanın $m$'yi geri verdiğini göstermelidir. `obtain ⟨k, hk⟩ := m.2` satırı, $m$'nin çift olduğunu söyleyen ispatı, `hk : m.1 = k + k` olan bir $k$'ye açar. `ext` satırı ikililerin eşitliğini sayılarının eşitliğine indirger ve `omega`, `hk` ile bitirir. `evenEquiv.symm`, ters denkliğin adıdır.
 
-Mathlib'de hazır birçok denklik vardır. Örneğin `Equiv.intEquivNat : ℤ ≃ ℕ`, @ex:card-integers örneğindeki gibi tam sayılar ile doğal sayılar arasında bir bire bir örten fonksiyondur.
+Mathlib'de hazır birçok denklik vardır. Örneğin `Equiv.intEquivNat : ℤ ≃ ℕ`, @ex:card-integers örneğindeki gibi tam sayılar ile doğal sayılar arasında bir birebir örten fonksiyondur.
 
 ## Güvercin yuvası ilkesi
 
@@ -48,7 +48,7 @@ Lemma, `Fintype.card (Fin 4) < Fintype.card (Fin 5)` hipotezini ister. `simp` ta
 
 ## Sayılabilir kümeler
 
-Mathlib'in `Countable α` ifadesi, `α`'dan `ℕ`'ye bire bir bir fonksiyon olduğunu söyler. Bu, @prop:countable-iff-injection önermesindeki 2. maddedir. Bir `s : Set α` kümesi için ifade `s.Countable`'dır. Mathlib birçok sayılabilir tip bilir ve Lean, $\mathbb{Q}$'nun sayılabilir olduğunun ispatını (@thm:rationals-countable) kendisi bulur:
+Mathlib'in `Countable α` ifadesi, `α`'dan `ℕ`'ye birebir bir fonksiyon olduğunu söyler. Bu, @prop:countable-iff-injection önermesindeki 2. maddedir. Bir `s : Set α` kümesi için ifade `s.Countable`'dır. Mathlib birçok sayılabilir tip bilir ve Lean, $\mathbb{Q}$'nun sayılabilir olduğunun ispatını (@thm:rationals-countable) kendisi bulur:
 
 ```lean
 example : Countable ℚ := inferInstance
@@ -62,9 +62,9 @@ example {α : Type} (A B : Set α) (hA : A.Countable) (hB : B.Countable) :
   hA.union hB
 ```
 
-`inferInstance` sözcüğü, Lean'den olguyu tipler hakkındaki bilinen olgular listesinde aramasını ister. İkinci ispat @prop:card-pairing önermesini izler: `countable_iff_exists_injective`, hedefi “`ℕ`'ye bire bir bir fonksiyon var” hâline getirir ve `Nat.pairEquiv : ℕ × ℕ ≃ ℕ` eşlemesi bir tane verir. Üçüncü ispat, `Set.Countable.union` lemmasıyla @prop:card-union-two önermesidir.
+`inferInstance` sözcüğü, Lean'den olguyu tipler hakkındaki bilinen olgular listesinde aramasını ister. İkinci ispat @prop:card-pairing önermesini izler: `countable_iff_exists_injective`, hedefi “`ℕ`'ye birebir bir fonksiyon var” hâline getirir ve `Nat.pairEquiv : ℕ × ℕ ≃ ℕ` eşlemesi bir tane verir. Üçüncü ispat, `Set.Countable.union` lemmasıyla @prop:card-union-two önermesidir.
 
-Mathlib'in `Nat.pair` eşlemesi, @sec:countable-sets içindeki Cantor eşlemesi değildir. Izgarayı köşegenlerle değil, kare kabuklarla doldurur: `Nat.pair 3 4` değeri 19, `Nat.unpair 100` değeri `(0, 10)`'dur. İkisi de bire bir örten fonksiyonlardır ve `Nat.unpair_pair` lemması, `Nat.unpair`'in `Nat.pair`'i geri aldığını söyler.
+Mathlib'in `Nat.pair` eşlemesi, @sec:countable-sets içindeki Cantor eşlemesi değildir. Izgarayı köşegenlerle değil, kare kabuklarla doldurur: `Nat.pair 3 4` değeri 19, `Nat.unpair 100` değeri `(0, 10)`'dur. İkisi de birebir örten fonksiyonlardır ve `Nat.unpair_pair` lemması, `Nat.unpair`'in `Nat.pair`'i geri aldığını söyler.
 
 ## Köşegen yöntemi ve Cantor teoremi
 
@@ -127,7 +127,7 @@ example {α β : Type} (f : α → β) (g : β → α)
   Function.Embedding.schroeder_bernstein hf hg
 ```
 
-Mathlib'in ispatı $C$ kümesini, $C_n$ kümelerinin birleşimi olarak değil, kümeler üzerinde bir dönüşümün sabit noktası olarak bulur. Küme ve bire bir örten fonksiyon aynıdır: $C$ üzerinde $f$, geri kalanda $g$'nin tersi. Mathlib'de ayrıca @sec:continuum-choice içindeki kardinal sayılar `Cardinal` tipi olarak vardır. Orada Cantor teoremi `Cardinal.cantor`'dır ve her $\kappa$ kardinali için $\kappa < 2^\kappa$ der.
+Mathlib'in ispatı $C$ kümesini, $C_n$ kümelerinin birleşimi olarak değil, kümeler üzerinde bir dönüşümün sabit noktası olarak bulur. Küme ve birebir örten fonksiyon aynıdır: $C$ üzerinde $f$, geri kalanda $g$'nin tersi. Mathlib'de ayrıca @sec:continuum-choice içindeki kardinal sayılar `Cardinal` tipi olarak vardır. Orada Cantor teoremi `Cardinal.cantor`'dır ve her $\kappa$ kardinali için $\kappa < 2^\kappa$ der.
 
 ::: check chk:card-lean
 1. `evenEquiv` içinde `evenEquiv.symm ⟨10, by decide⟩` değeri nedir ve tanımın hangi satırı onu hesaplar?

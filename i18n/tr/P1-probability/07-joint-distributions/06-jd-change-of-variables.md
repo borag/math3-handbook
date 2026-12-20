@@ -12,7 +12,7 @@ Bir ok $(X, Y)$ noktasına saplanıyor. Burada $X$ ve $Y$ bağımsız ve standar
 
 Bu kısım, N2'nin Bölüm 11'indeki çift katlı integrallerde değişken değiştirmeyi kullanır. Formülü yazarız, doğrusal dönüşümler ve kutupsal koordinatlar için gerekçelendiririz ve ispat için N2'ye başvururuz. P1'de bundan sonraki hiçbir şey bu kısma bağlı değildir.
 
-$D$ ve $E$ düzlemin açık kümeleri olsun. $T : D \to E$, tersi $S : E \to D$ olan bir bire bir örten dönüşüm olsun. $S(u, v) = (x(u, v), y(u, v))$ yazın ve $T$ ile $S$'nin sürekli kısmi türevleri olduğunu varsayın. $S$'nin Jacobi determinantı şudur:
+$D$ ve $E$ düzlemin açık kümeleri olsun. $T : D \to E$, tersi $S : E \to D$ olan bir birebir örten dönüşüm olsun. $S(u, v) = (x(u, v), y(u, v))$ yazın ve $T$ ile $S$'nin sürekli kısmi türevleri olduğunu varsayın. $S$'nin Jacobi determinantı şudur:
 $$ J_S(u, v) = \frac{\partial x}{\partial u} \frac{\partial y}{\partial v} - \frac{\partial x}{\partial v} \frac{\partial y}{\partial u} . $$
 Bir noktanın yakınında $S$ doğrusal bir dönüşüme yakındır ve kenarları $du$ ile $dv$ olan küçük bir dikdörtgeni, alanı $|J_S(u, v)| \, du \, dv$ olan, neredeyse bir paralelkenara götürür.
 

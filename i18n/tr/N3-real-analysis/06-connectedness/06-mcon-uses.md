@@ -19,7 +19,7 @@ $h \colon X \to Y$ bir homeomorfizma olsun ve $p \in X$ alalım. O zaman $X \set
 :::
 
 ::: proof
-$h$'nin $X \setminus \{ p \}$ üzerindeki kısıtlaması, $Y \setminus \{ h(p) \}$ üzerine sürekli ve bire bir örten bir dönüşümdür. Tersi, $h^{-1}$'in kısıtlamasıdır ve o da süreklidir. Yani iki uzay homeomorftur. Bir $g$ homeomorfizması her $C$ bileşenini bir bileşenin üzerine gönderir: @thm:mcon-image gereğince $g(C)$ bağlantılıdır, bu yüzden bir $D$ bileşeninin içinde kalır. $g^{-1}(D)$ ise $C$'yi içeren bağlantılı bir kümedir, bu yüzden $C$'ye eşittir. Böylece $g$, iki uzayın bileşenleri arasında bire bir örten bir dönüşüm verir.
+$h$'nin $X \setminus \{ p \}$ üzerindeki kısıtlaması, $Y \setminus \{ h(p) \}$ üzerine sürekli ve birebir örten bir dönüşümdür. Tersi, $h^{-1}$'in kısıtlamasıdır ve o da süreklidir. Yani iki uzay homeomorftur. Bir $g$ homeomorfizması her $C$ bileşenini bir bileşenin üzerine gönderir: @thm:mcon-image gereğince $g(C)$ bağlantılıdır, bu yüzden bir $D$ bileşeninin içinde kalır. $g^{-1}(D)$ ise $C$'yi içeren bağlantılı bir kümedir, bu yüzden $C$'ye eşittir. Böylece $g$, iki uzayın bileşenleri arasında birebir örten bir dönüşüm verir.
 :::
 
 $X \setminus \{ p \}$ uzayının bileşen sayısı, $p$ noktasının bir homeomorfizmanın koruduğu bir özelliğidir. Yani homeomorf iki uzayda, her $k$ için, çıkarıldığında $k$ bileşen bırakan noktaların sayısı aynıdır.
@@ -51,7 +51,7 @@ Yani T'nin üçüncü dereceden bir noktası, X'in dördüncü dereceden bir nok
 T, O ve X harfleri; çıkarılan nokta boş olarak gösterilmiştir. Renkler kalan bileşenleri işaretler: T için üç, O için bir, X için dört.
 :::
 
-@exr:mcon-letters alıştırmasında bütün alfabe aynı yolla sınıflandırılır. Bazı çiftler için kesim noktalarından fazlası gerekir. I ve S harfleri homeomorftur: her biri $[0, 1]$ aralığının sürekli bir bire bir dönüşüm altındaki görüntüsüdür ve bu dönüşüm @thm:mcont-compact-bijection gereğince görüntüsü üzerine bir homeomorfizmadır. Yani ikisi de $[0, 1]$'e homeomorftur.
+@exr:mcon-letters alıştırmasında bütün alfabe aynı yolla sınıflandırılır. Bazı çiftler için kesim noktalarından fazlası gerekir. I ve S harfleri homeomorftur: her biri $[0, 1]$ aralığının sürekli bir birebir dönüşüm altındaki görüntüsüdür ve bu dönüşüm @thm:mcont-compact-bijection gereğince görüntüsü üzerine bir homeomorfizmadır. Yani ikisi de $[0, 1]$'e homeomorftur.
 
 ## Sabit noktalar ve sabit dönüşümler
 

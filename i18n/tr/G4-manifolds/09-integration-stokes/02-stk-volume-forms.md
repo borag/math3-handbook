@@ -57,7 +57,7 @@ $U^+$ üzerindeki $x \circ \pi$ ile $V^+$ üzerindeki $y \circ \pi$ haritaları,
 $M$ yönlendirilmişse $\widetilde{M}$, her yönlendirme için bir tane olmak üzere $M$'nin iki kopyasıdır. İlgi çekici olanlar öbür durumlardır.
 
 ::: example ex:stk-projective-cover ($\mathbb{R}P^2$'nin örtüsü)
-$o_p$, $T_pS^2$ uzayının dış yönlendirmesi olmak üzere $p \mapsto (\pi(p), d\pi_p(o_p))$ dönüşümü, $S^2$'den $\mathbb{R}P^2$'nin yönlendirme çift örtüsü üzerine bir difeomorfizmadır. Bu dönüşüm bire birdir, çünkü $a$ yönlendirmeyi değiştirir: $p$ ve $-p$ noktaları $\pi(p)$ noktasında iki farklı yönlendirme verir. Haritalarda dönüşüm $\pi$'nin kendisidir, dolayısıyla yerel bir difeomorfizmadır. Yani @def:stk-orientation-cover içindeki örtü küredir ve antipodal dönüşüm iki yaprağını değiştirir.
+$o_p$, $T_pS^2$ uzayının dış yönlendirmesi olmak üzere $p \mapsto (\pi(p), d\pi_p(o_p))$ dönüşümü, $S^2$'den $\mathbb{R}P^2$'nin yönlendirme çift örtüsü üzerine bir difeomorfizmadır. Bu dönüşüm birebirdir, çünkü $a$ yönlendirmeyi değiştirir: $p$ ve $-p$ noktaları $\pi(p)$ noktasında iki farklı yönlendirme verir. Haritalarda dönüşüm $\pi$'nin kendisidir, dolayısıyla yerel bir difeomorfizmadır. Yani @def:stk-orientation-cover içindeki örtü küredir ve antipodal dönüşüm iki yaprağını değiştirir.
 :::
 
 $E_1$ Möbius şeridi için örtü $S^1 \times \mathbb{R}$ silindiridir ve @fig:stk-double-cover içindeki resmin gösterdiği gibi şeridin çevresinde iki kez dolanır. Şeridin $[t, v]$ noktası, $(t, v)$ noktasında $(\partial_t, \partial_v)$ ile gelen yönlendirmeyle birlikte, ters yönlendirmeli $[t + 2\pi, -v]$ ile aynıdır. Dolayısıyla örtü, düzlemin $(t, v) \sim (t + 4\pi, v)$ bağıntısıyla bölümüdür.

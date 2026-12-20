@@ -44,7 +44,7 @@ reviewed_by: ""
 ::: answer chk:div-bases
 1. $45 = (101101)_2 = (140)_5$.
 2. $(2101)_3$: $2 \to 2 \cdot 3 + 1 = 7 \to 7 \cdot 3 + 0 = 21 \to 21 \cdot 3 + 1 = 64$. $(777)_8$: $7 \to 63 \to 511$.
-3. $2^{20} = (1 0 \dots 0)_2$ ve sonunda yirmi sıfır vardır, yani 21 rakamlıdır. $2^{20} = 4^{10}$ olduğundan 4 tabanında 11 rakamlıdır.
+3. $2^{20} = (1 0 \dots 0)_2$ ve sonunda yirmi sıfır vardır, yani 21 basamaklıdır. $2^{20} = 4^{10}$ olduğundan 4 tabanında 11 basamaklıdır.
 :::
 
 ## Alıştırmalar
@@ -123,7 +123,7 @@ theorem div_alg (a b : ℤ) (hb : 0 < b) :
 
 ::: hint exr:div-lame
 1. $n = 1$ için: $b \geq 1 = F_2$ ve $a > b$, bu yüzden $a \geq 2 = F_3$. Adım için, ilk bölme $a = qb + r$ geriye $(b, r)$ ikilisini bırakır ve bu ikili $n - 1$ bölme ister. Yani $b \geq F_{n+1}$ ve $r \geq F_n$ olur, $q \geq 1$ olduğundan $a \geq b + r$.
-2. $b$ sayısı $k$ rakamlıysa $F_{n+1} \leq b < 10^k$. $F_7 = 13 > 10$ ile başlayarak $F_{m+5} > 10 F_m$ eşitsizliğini tekrar tekrar uygulayıp $F_{5k+2} > 10^k$ olduğunu gösterin. Böylece $n + 1 < 5k + 2$.
+2. $b$ sayısı $k$ basamaklıysa $F_{n+1} \leq b < 10^k$. $F_7 = 13 > 10$ ile başlayarak $F_{m+5} > 10 F_m$ eşitsizliğini tekrar tekrar uygulayıp $F_{5k+2} > 10^k$ olduğunu gösterin. Böylece $n + 1 < 5k + 2$.
 :::
 
 ::: hint exr:div-all-solutions
@@ -139,7 +139,7 @@ theorem div_alg (a b : ℤ) (hb : 0 < b) :
 :::
 
 ::: hint exr:div-balanced-ternary
-Her $n$ tam sayısı, $d \in \{-1, 0, 1\}$ olmak üzere tek bir biçimde $n = 3q + d$ olarak yazılır. Varlığı $\lvert n \rvert$ üzerinde güçlü tümevarımla gösterin; $\lvert n \rvert \geq 2$ iken $\lvert q \rvert < \lvert n \rvert$ olur. $10 = 9 + 1$ sayısının rakamları $1, 0, 1$'dir, $-10$ sayısının rakamları $-1, 0, -1$'dir. Bir terazide 1 rakamı öbür kefedeki bir ağırlıktır, $-1$ rakamı ise nesnenin bulunduğu kefedeki bir ağırlıktır. 1, 3, 9 ve 27 gramlık ağırlıklarla 1 ile 40 arasındaki her tam sayı gramı tartabilirsiniz.
+Her $n$ tam sayısı, $d \in \{-1, 0, 1\}$ olmak üzere tek bir biçimde $n = 3q + d$ olarak yazılır. Varlığı $\lvert n \rvert$ üzerinde güçlü tümevarımla gösterin; $\lvert n \rvert \geq 2$ iken $\lvert q \rvert < \lvert n \rvert$ olur. $10 = 9 + 1$ sayısının basamakları $1, 0, 1$'dir, $-10$ sayısının basamakları $-1, 0, -1$'dir. Bir terazide 1 basamağı öbür kefedeki bir ağırlıktır, $-1$ basamağı ise nesnenin bulunduğu kefedeki bir ağırlıktır. 1, 3, 9 ve 27 gramlık ağırlıklarla 1 ile 40 arasındaki her tam sayı gramı tartabilirsiniz.
 :::
 
 ::: hint exr:div-lean-gcd

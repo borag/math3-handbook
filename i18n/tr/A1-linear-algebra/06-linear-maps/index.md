@@ -19,8 +19,8 @@ Bu bölümün dönüşümleri doğrusal dönüşümlerdir. Bunları matrisler ve
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - vektör uzayları arasındaki bir dönüşümün doğrusal olup olmadığına karar vermek ve polinom, matris ve dizi uzaylarında örnekler vermek;
-- bir doğrusal dönüşümün çekirdeğini ve görüntüsünü bulmak ve çekirdekten yola çıkarak dönüşümün bire bir olup olmadığına karar vermek;
-- rank-sıfırlık teoremini ifade etmek ve ispatlamak, bir dönüşümün bire bir ya da örten olup olamayacağına karar vermek için kullanmak;
+- bir doğrusal dönüşümün çekirdeğini ve görüntüsünü bulmak ve çekirdekten yola çıkarak dönüşümün birebir olup olmadığına karar vermek;
+- rank-sıfırlık teoremini ifade etmek ve ispatlamak, bir dönüşümün birebir ya da örten olup olamayacağına karar vermek için kullanmak;
 - bir doğrusal dönüşümün matrisini verilen tabanlarda sütun sütun yazmak ve bir bileşkenin matrisini bulmak;
 - bir uzayın tabanını değiştirmek ve bir operatörün yeni $P^{-1}AP$ matrisini hesaplamak;
 - hangi uzayların izomorf olduğunu söylemek ve yedi denk önermeli tersinir matris teoremini kullanmak;
@@ -28,4 +28,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 3'teki [[matrix|matrisleri]] dönüşüm olarak, [[matrix-product|çarpımı]] bileşke olarak ve [[inverse-matrix|tersi]] bilmeniz gerekir. Bölüm 4'ten [[vector-space|vektör uzaylarını]], özellikle $\mathbb{R}^n$'yi, $\mathcal{P}_n$ polinom uzaylarını ve $\mathbb{R}^{m \times n}$ matris uzaylarını, [[subspace|alt uzayları]] ve bir matrisin [[column-space|sütun uzayını]] ve [[null-space|sıfır uzayını]] bilmeniz gerekir. Bölüm 5'ten [[basis|tabanları]], [[dimension|boyutu]] ve [[coordinate-vector|koordinat vektörlerini]] bilmeniz gerekir. [[function>|Fonksiyonlar]] için bire bir ve örten sözcükleri, ispatlar üzerine yazılmış eşlik eden ciltten gelir ve bu bölüm bunları gerektiği yerde hatırlatır.
+Bölüm 3'teki [[matrix|matrisleri]] dönüşüm olarak, [[matrix-product|çarpımı]] bileşke olarak ve [[inverse-matrix|tersi]] bilmeniz gerekir. Bölüm 4'ten [[vector-space|vektör uzaylarını]], özellikle $\mathbb{R}^n$'yi, $\mathcal{P}_n$ polinom uzaylarını ve $\mathbb{R}^{m \times n}$ matris uzaylarını, [[subspace|alt uzayları]] ve bir matrisin [[column-space|sütun uzayını]] ve [[null-space|sıfır uzayını]] bilmeniz gerekir. Bölüm 5'ten [[basis|tabanları]], [[dimension|boyutu]] ve [[coordinate-vector|koordinat vektörlerini]] bilmeniz gerekir. [[function>|Fonksiyonlar]] için birebir ve örten sözcükleri, ispatlar üzerine yazılmış eşlik eden ciltten gelir ve bu bölüm bunları gerektiği yerde hatırlatır.
