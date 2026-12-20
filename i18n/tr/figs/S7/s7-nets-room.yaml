@@ -1,0 +1,10 @@
+# The labels of figs/S7/s7-nets-room.py in Turkish.
+'floor': 'taban'
+'not painted': 'boyanmaz'
+'front': 'ön'
+'back wall': 'arka'
+'left': 'sol'
+'right': 'sağ'
+'ceiling': 'tavan'
+'door': 'kapı'
+'window': 'pencere'

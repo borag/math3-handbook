@@ -1,0 +1,13 @@
+# The labels of figs/S9/s9-scl-opening.py in Turkish.
+'8 cm': '8 cm'
+'6 cm': '6 cm'
+'bed': 'yatak'
+'4 cm by 2 cm': '4 cm''ye 2 cm'
+'window': 'pencere'
+'door': 'kapı'
+'scale $1 : 50$': 'ölçek $1 : 50$'
+'1 cm on the plan is 50 cm in the room': 'plandaki 1 cm odada 50 cm'
+'room: $8 \times 50 = 400$ cm, $6 \times 50 = 300$ cm': 'oda: $8 \times 50 = 400$ cm, $6 \times 50 = 300$ cm'
+'so 4 m by 3 m': '4 m''ye 3 m'
+'bed: $4 \times 50 = 200$ cm, $2 \times 50 = 100$ cm': 'yatak: $4\times50=200$ cm, $2\times50=100$ cm'
+'so 2 m by 1 m': '2 m''ye 1 m'

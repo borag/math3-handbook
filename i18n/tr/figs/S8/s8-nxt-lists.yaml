@@ -1,0 +1,11 @@
+# The labels of figs/S8/s8-nxt-lists.py in Turkish.
+'Mon': 'Pzt'
+'today': 'bugün'
+'Tue': 'Sal'
+'Wed': 'Çar'
+'Thu': 'Per'
+'Fri': 'Cum'
+'Sat': 'Cmt'
+'Sun': 'Paz'
+'(a)~equal gaps': '(a)~eşit farklar'
+'(b)~gaps that grow': '(b)~büyüyen farklar'

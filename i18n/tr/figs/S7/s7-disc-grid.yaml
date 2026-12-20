@@ -1,0 +1,5 @@
+# The labels of figs/S7/s7-disc-grid.py in Turkish.
+'5 cm': '5 cm'
+'dark: whole squares': 'koyu: tam kareler'
+'light: more than half': 'açık: yarıdan çok'
+'white: less than half': 'beyaz: yarıdan az'

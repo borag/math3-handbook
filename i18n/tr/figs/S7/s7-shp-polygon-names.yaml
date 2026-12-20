@@ -1,0 +1,11 @@
+# The labels of figs/S7/s7-shp-polygon-names.py in Turkish.
+'triangle': 'üçgen'
+'3 sides': '3 kenar'
+'quadrilateral': 'dörtgen'
+'4 sides': '4 kenar'
+'pentagon': 'beşgen'
+'5 sides': '5 kenar'
+'hexagon': 'altıgen'
+'6 sides': '6 kenar'
+'octagon': 'sekizgen'
+'8 sides': '8 kenar'

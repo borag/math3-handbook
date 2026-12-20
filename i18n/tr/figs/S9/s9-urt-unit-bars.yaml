@@ -1,0 +1,5 @@
+# The labels of figs/S9/s9-urt-unit-bars.py in Turkish.
+'kg': 'kg'
+'price': 'fiyat'
+'(a)~$12 \div 3 = 4$ for 1 kg': '(a)~1 kg: $12 \div 3 = 4$'
+'(b)~$5 \times 4 = 20$ for 5 kg': '(b)~5 kg: $5 \times 4 = 20$'

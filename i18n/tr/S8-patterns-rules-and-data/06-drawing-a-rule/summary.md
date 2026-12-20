@@ -1,0 +1,16 @@
+---
+title: Özet
+source: content/S8-patterns-rules-and-data/06-drawing-a-rule/summary.md
+source_hash: "a6da568f"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+- Bölümün başında Kim, çubukların tablosunu, yani $3n + 1$ kuralını çizdi ve Ben noktaların bir doğru üzerinde durduğunu gördü.
+- Bir girdi-çıktı tablosunun her sütunu bir noktadır: girdi yatay çizgiye, çıktı dikey çizgiye göre yerleşir.
+- Bir ölçeğin aralıkları eşit olmalıdır. Çıktılar büyük olduğunda yukarı doğru 2, 5 ya da 10 gibi bir adım kullanın.
+- “$\times d$, sonra $+ c$” kuralında bir noktadan sonrakine geçerken 1 birim sağa gidilir ve $d$ birim yukarı çıkılır. Bu yüzden noktalar bir doğru üzerinde durur (@prop:drw-stairs). Doğru, dikey çizgiyi $c$'de keser.
+- Basamakları değişen kurallar, örneğin kare sayılar, kıvrılan noktalar verir.
+- Bir grafiği ileriye doğru okumak için girdiden doğruya kadar yukarı çıkın, sonra yana gidin. Geriye doğru okumak için çıktıdan yana gidin, sonra aşağı inin.
+- Aynı ızgaradaki iki kural, doğrularının kesiştiği yerde eşittir. Daha dik bir doğru daha hızlı yükselir ama daha aşağıdan başlayabilir.
+- Noktaları yalnızca aralarındaki girdiler anlamlıysa birleştirin.

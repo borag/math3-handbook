@@ -1,0 +1,43 @@
+---
+title: Gözü yanıltan grafikler
+source: content/S8-patterns-rules-and-data/09-which-graph/04-wgr-tricks.md
+source_hash: "a25ffcdc"
+translator: agent:tr-claude-sonnet-5-5-2026-12
+reviewed_by: ""
+---
+
+Bir grafik sayılarıyla doğruyu söyleyebilir ve yine de gözü aldatabilir. Kim, Ben ve Mai sınıf başkanı olmak istiyor. Kim 48 oy, Ben 50 oy, Mai 52 oy alıyor. Mai, @fig:wgr-cut içindeki iki sütun grafiğini çiziyor.
+
+::: figure fig:wgr-cut {fig=s8-wgr-cut width=1}
+Aynı oylar, 48, 50 ve 52, iki sütun grafiğinde. (a) Ölçek 0'dan başlıyor. (b) Ölçek 46'dan başlıyor, bu yüzden Mai'nin sütunu Kim'inkinin 3 katı yüksek görünüyor.
+:::
+
+(b) grafiğinde Kim'in sütunu 2 adım, Mai'nin sütunu 6 adım yüksekliğindedir. Mai'nin sütunu Kim'inkinin 3 katı yüksek görünür, sanki Mai açık farkla kazanmış gibi. Oysa 52 oy, 48 oydan yalnızca 4 fazladır. (a) grafiği gerçek hikâyeyi anlatır: üç sonuç birbirine yakındır.
+
+::: proposition prop:wgr-zero (Sütunlar sıfırdan karşılaştırılır)
+Ölçeği 0'dan başlayan ve adımları eşit olan bir sütun grafiğinde, iki kat uzun bir sütun, iki katı kadar miktarı gösterir.
+:::
+
+::: proof (Neden işe yarar)
+Adımlar 0'dan başlayarak eşitse, miktarın her birimi sütuna aynı uzunluğu ekler. Bu yüzden bir sütunun uzunluğu, miktar ile bir birimin uzunluğunun çarpımıdır. Miktar iki katına çıkınca uzunluk da iki katına çıkar. Ölçek 46'dan başlayınca her sütundan ilk 46 birim kesilir ve uzunluklar artık miktarları izlemez.
+:::
+
+Çizgi grafiği farklıdır. Çizgi grafiğini inişleri ve çıkışları için okursunuz, bu yüzden ölçeği ölçümlere yakın bir yerden başlayabilir. Bunu @sec:lgraph-scale içinde gördünüz. Ölçeğin altındaki zikzak, okuyucuya bir parçanın kesildiğini söyler. Sütun grafiğinde okuyucu uzunlukları karşılaştırır, bu yüzden ölçeği 0'dan başlatın.
+
+İkinci hile resimleri kullanır. Ben'in sınıfı 10 kg, Mai'nin sınıfı 20 kg kâğıt topluyor. @fig:wgr-picture içindeki (a) grafiğinde Mai'nin kutusu Ben'in kutusundan iki kat yüksek ve aynı zamanda iki kat geniştir.
+
+::: figure fig:wgr-picture {fig=s8-wgr-picture width=1}
+Ben'in sınıfı 10 kg, Mai'nin sınıfı 20 kg kâğıt topluyor. (a) Mai'nin kutusu iki kat yüksek ve iki kat geniş, bu yüzden 4 kat büyük görünüyor. (b) Adil bir şekil grafiği: her 10 kg için bir kutu.
+:::
+
+Bir dikdörtgenin alanı uzunluğu ile genişliğinin çarpımıdır (@sec:arect-length-times-width). İki kat yüksek ve iki kat geniş olunca alan $2 \times 2 = 4$ kat büyür. Böylece göz, iki kat değil 4 kat kâğıt görür. (b) grafiği adildir: her kutu 10 kg'dır ve Mai'nin 2 kutusu var.
+
+::: pitfall pit:wgr-steps (Adımları eşit olmayan bir ölçek)
+Sütunlara bakmadan önce ölçekteki sayılara bakın. Bazı grafiklerde sayılar 0, 5, 10, 50, 100 diye, aralarındaki boşluk aynı olacak biçimde gider. O zaman sütunlar miktarları izlemez. Bu hileyle @sec:wgr-story içindeki oyunda karşılaşırsınız.
+:::
+
+::: check chk:wgr-tricks
+1. İki dükkânın satışlarını gösteren bir sütun grafiğinin ölçeği 90'dan başlıyor. A dükkânı 95 oyuncak, B dükkânı 100 oyuncak sattı. B'nin sütunu kaç kat yüksek görünür? B kaç oyuncak fazla sattı?
+2. Bir afiş, 1 çocuk için bir madenî para, 3 çocuk için ise 3 kat geniş ve 3 kat yüksek bir madenî para gösteriyor. Büyük madenî para kaç kat büyük görünür?
+3. Sıcaklıkların çizgi grafiğinin ölçeği neden 30'dan başlayabilir?
+:::

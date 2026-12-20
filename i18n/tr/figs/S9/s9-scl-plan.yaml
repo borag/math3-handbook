@@ -1,0 +1,10 @@
+# The labels of figs/S9/s9-scl-plan.py in Turkish.
+'9 cm': '9 cm'
+'6 cm': '6 cm'
+'board 3 cm': 'tahta 3 cm'
+'door 1 cm': 'kapı 1 cm'
+'tables': 'masa'
+'scale $1 : 100$': 'ölçek $1 : 100$'
+'1 cm on the plan is 100 cm, which is 1 m': 'plandaki 1 cm, 100 cm yani 1 m'
+'room: 9 m by 6 m': 'oda: 9 m''ye 6 m'
+'board: 3 m, door: 1 m': 'tahta: 3 m, kapı: 1 m'

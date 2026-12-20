@@ -1,0 +1,6 @@
+# The labels of figs/S9/s9-spd-graph-steady.py in Turkish.
+'time (h)': 'süre (sa)'
+'distance (km)': 'yol (km)'
+'walk, 4 km/h': 'yaya 4 km/sa'
+'bike, 12 km/h': 'bisiklet, 12 km/sa'
+'scooter, 20 km/h': 'scooter, 20 km/sa'
