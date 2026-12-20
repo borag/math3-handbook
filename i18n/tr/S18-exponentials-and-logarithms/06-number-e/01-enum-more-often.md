@@ -12,7 +12,7 @@ Bir banka yıllık $r$ oranında faiz öder. Oran ondalık gösterimle yazılır
 
 Yılın her parçasında banka $\frac{r}{n}$ oranını öder. Böylece her parça tutarı $1 + \frac{r}{n}$ büyüme çarpanıyla çarpar ve $n$ parçadan sonra tutar $P\left(1 + \frac{r}{n}\right)^n$ olur.
 
-::: example ex:enum-six-percent (Yılda $\%6$, daha sık)
+::: example ex:enum-six-percent (Yılda %6, daha sık)
 1000'lik bir para yılda $\%6$ kazanıyor. Faiz bir kez, iki kez, 12 kez ve 365 kez eklendiğinde bir yıl sonraki tutarı bulun.
 
 Bir kez: $1000 \cdot 1.06 = 1060$. İki kez: $1000 \cdot 1.03^2 = 1060.90$. 12 kez: $1000 \cdot 1.005^{12} \approx 1061.68$. 365 kez: $1000 \cdot \left(1 + \frac{0.06}{365}\right)^{365} \approx 1061.83$. Her ek ödeme yarar sağlar ama 12 parçadan 365 parçaya geçişteki kazanç yalnızca 15 yüzde birdir.

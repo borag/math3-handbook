@@ -41,7 +41,7 @@ Yıllık $r$ oranlı faiz her an eklendiğinde buna **sürekli bileşik faiz** d
 $t$ yıl sonra para her yıl $e^r$ ile çarpılmıştır, bu yüzden kuvvetin kuvveti kuralına göre $\left(e^r\right)^t = e^{rt}$ olur. $P$ anaparası şu tutara dönüşür:
 $$ A = P e^{rt}. $$
 
-::: example ex:enum-ten-years ($\%5$ ile on yıl)
+::: example ex:enum-ten-years (%5 ile on yıl)
 1000'lik bir tutar 10 yıl boyunca yılda $\%5$ getiriyor. Yıllık, aylık ve sürekli bileşik faizi karşılaştırın.
 
 Yıllık: $1000 \cdot 1.05^{10} \approx 1628.89$. Aylık: $1000 \cdot \left(1 + \frac{0.05}{12}\right)^{120} \approx 1647.01$. Sürekli: $1000 \cdot e^{0.5} \approx 1648.72$. Aylık faiz sürekli faize şimdiden çok yakındır ve sürekli faiz, daha sık ödemelerin verebileceği en büyük tutardır (@fig:enum-continuous).

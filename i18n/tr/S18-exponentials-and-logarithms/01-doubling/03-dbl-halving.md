@@ -48,7 +48,7 @@ Her $n \ge 0$ doğal sayısı için $2^n \ge n + 1$ olur, dolayısıyla $\left(\
 
 $\frac{1}{n + 1}$ sınırı zayıftır ama ispat için yeterlidir. Gerçek değerler çok daha hızlı düşer: $\left(\frac12\right)^{10} = \frac{1}{1024}$ iken sınır yalnızca $\frac{1}{11}$ verir. @sec:dbl-linear aynı olguyu 0 ile 1 arasındaki her azalma çarpanı için ispatlar.
 
-::: pitfall pit:dbl-down-up ($\%20$ düşüş, sonra $\%20$ artış)
+::: pitfall pit:dbl-down-up (%20 düşüş, sonra %20 artış)
 100 olan bir fiyat $\%20$ düşüyor, sonra $\%20$ artıyor. Yine 100 mü olur? Hayır. Çarpanlar $0.8$ ve $1.2$'dir, bu yüzden fiyat $100 \cdot 0.8 \cdot 1.2 = 96$ olur. $\%20$'lik artış, daha düşük olan 80 fiyatının $\%20$'sidir. Bir $b$ azalma çarpanını geri almak için $\frac{1}{b}$ ile çarpın: burada $\frac{1}{0.8} = 1.25$, yani $\%25$ artış.
 :::
 
