@@ -1,7 +1,7 @@
 ---
 title: Tính compact
 source: content/F2-logic/04-propositional-completeness/05-psc-compactness.md
-source_hash: "2dd55ddd"
+source_hash: "f5450dc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chương 1 đã hỏi liệu một tập công thức vô hạn có thể không
 
 ::: definition def:psc-finitely-satisfiable (Khả thỏa hữu hạn)
 Một tập công thức $\Gamma$ là **khả thỏa hữu hạn** nếu mỗi tập con hữu hạn của $\Gamma$ đều thỏa được.
+:::
+
+::: lean def:psc-finitely-satisfiable
 :::
 
 Một tập thỏa được là khả thỏa hữu hạn, vì một phép gán thỏa $\Gamma$ thì thỏa mỗi tập con của $\Gamma$. Chiều đảo là nội dung của định lý.
@@ -26,13 +29,16 @@ Một tập thỏa được là khả thỏa hữu hạn, vì một phép gán t
 2. Nếu $\Gamma_0 \models \varphi$ với một $\Gamma_0 \subseteq \Gamma$ hữu hạn thì $\Gamma \models \varphi$, vì mỗi $v$ thỏa $\Gamma$ đều thỏa $\Gamma_0$. Ngược lại, cho $\Gamma \models \varphi$. Theo tính đầy đủ $\Gamma \vdash \varphi$, theo @prop:pnd-finite-assumptions $\Gamma_0 \vdash \varphi$ với một $\Gamma_0 \subseteq \Gamma$ hữu hạn, và theo tính đúng đắn $\Gamma_0 \models \varphi$.
 :::
 
+::: lean thm:psc-compactness
+:::
+
 **Định lý compact** là một phát biểu về chân trị. Nó không nhắc tới các phép suy dẫn, nhưng chứng minh của ta đi qua chúng, và kích thước hữu hạn của một phép suy dẫn là điều làm cho chứng minh chạy được. @sec:psc-konig cho một chứng minh thứ hai không dùng phép suy dẫn nào. Phần 2 nói rằng một hệ quả của một tập vô hạn luôn có một lý do hữu hạn. Phần 1 nói điều tương tự về tính không thỏa được: một tập không thỏa được có một tập con hữu hạn không thỏa được.
 
 ::: example ex:psc-chain (Một lý do hữu hạn)
 Cho $\Gamma = \{p_0\} \cup \{p_n \to p_{n + 1} : n \in \mathbb{N}\}$. Khi đó $\Gamma \models p_5$, và tập con hữu hạn $\{p_0, p_0 \to p_1, \dots, p_4 \to p_5\}$ đã cho $p_5$. Thêm các công thức $\neg p_n \vee \neg p_{n + 1}$ với mọi $n$. Tập mới không thỏa được, và tập con hữu hạn $\{p_0, p_0 \to p_1, \neg p_0 \vee \neg p_1\}$ không thỏa được.
 :::
 
-Định lý mang tên của một tính chất của các không gian. Trang bị cho tập mọi phép gán, tức là các hàm từ các biến vào $\{0, 1\}$, một tô pô: các tập mở là các hợp của những tập phép gán thỏa một công thức. Với tô pô này, phần 1 nói rằng không gian là compact theo nghĩa của N3. Chương 8 chứng minh định lý compact cho logic bậc nhất, nơi nó có những hệ quả mạnh về kích thước của các mô hình.
+Định lý mang tên của một tính chất của các không gian. Trang bị cho tập mọi phép gán, tức là các hàm từ các biến vào $\{0, 1\}$, một tôpô: các tập mở là các hợp của những tập phép gán thỏa một công thức. Với tôpô này, phần 1 nói rằng không gian là compact theo nghĩa của N3. Chương 8 chứng minh định lý compact cho logic bậc nhất, nơi nó có những hệ quả mạnh về kích thước của các mô hình.
 
 ## Dùng tính compact
 

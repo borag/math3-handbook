@@ -204,6 +204,11 @@ The coordinator decided the open items in #826. These pull requests apply the de
 - 2.17 closed curve: #867 (S23).
 - Still open: 2.4, 2.6, 2.8, 2.15 and 2.16 (registry forms and concepts, and "hệ số góc"), and the S14 terms, which the S14 translator applies as it translates.
 - hyperbolic: the registry terms hyperbolic-sine, hyperbolic-cosine and hyperbolic-distance-disc, and their uses in N1, N5 and G3 (with the label of n5-conf-types), change from "hypebolic" to "hyperbolic", the form of every other registry term (G2, G3, N5). The hyperbola keeps "hypebol" (section 1).
+- topology, topological: write "tôpô" as one word, never "tô pô". The registry terms in D.yaml (thứ tự tôpô, thuật toán sắp xếp tôpô, minor tôpô) and N.yaml (tính chất tôpô, đường cong sin của nhà tôpô, liên hợp tôpô, bắc cầu tôpô, trộn tôpô, tương đương tôpô địa phương, entropy tôpô), the chapter titles of D12 Ch6 and N10 Ch10, and all vi text use "tôpô". A new translation uses "tôpô" too.
+- eigenvalue: write "trị riêng", never "giá trị riêng", in all volumes (section 1). The N.yaml terms are "bài toán trị riêng" (eigenvalue-problem) and "trị riêng cộng hưởng" (resonant eigenvalues). "giá trị riêng" stays only where it is not an eigenvalue: "giá trị riêng lẻ" (an individual value, S21, S22), "its own value" (F6 Ch4, P3 Ch4) and "separate values" (F4 Ch4).
+- dominated and bounded convergence: the dominated convergence theorem is "định lý hội tụ bị trội" (short form "hội tụ bị trội"; the dominating function is "hàm trội"). The bounded convergence theorem (@cor:mct-bounded) is "định lý hội tụ bị chặn". Write "bị chặn đều" only where the English says "uniformly bounded".
+- quadrature rules: write "công thức hình thang", "công thức Simpson" and "công thức trung điểm" (registry trapezoidal-rule, simpson-rule and midpoint-rule, each with a comment that it is a quadrature rule; S.yaml midpoint-formula, the coordinates of a midpoint, has the same vi words), never "quy tắc ...". This holds for the ODE methods too: "công thức trung điểm hiện/ẩn" for the explicit and implicit midpoint rule. "quy tắc" stays for other rules, as "quy tắc tích" and "quy tắc Leibniz".
+- rate λ: the rate of a Poisson process, of its counting measure, of an exponential law and of a gamma law is "cường độ" (as "phân phối mũ với cường độ $\lambda$", "tham số cường độ"). The registry has no rate entry for the exponential law, so the coordinator chose one word for all of them; the registry records it as the P.yaml concept exponential-rate. "tốc độ" stays for the rate of convergence ("tốc độ $\frac{1}{\sqrt n}$"), an exponential rate of decay ("tốc độ mũ"), the rate function of large deviations ("hàm tốc độ"), the renewal rate $N_t/t$ in P3 Ch4, and speed.
 
 ## 5. Words outside the registry
 
@@ -402,7 +407,7 @@ G4 Chapter 2 chose these words. They are not registry concepts.
 | fibre | thớ |
 | zero section | lát cắt không |
 | pushforward | ánh xạ đẩy tới |
-| antipodal map | ánh xạ đối tâm |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
 | exotic sphere | mặt cầu lạ |
 | homotopy sphere | mặt cầu đồng luân |
 | homotopy equivalent | tương đương đồng luân |
@@ -450,7 +455,7 @@ G4 Chapter 4 chose these words. The registry gives hàm bướu, phân hoạch �
 | transversality | tính hoành |
 | parity, signed count | tính chẵn lẻ, số đếm có dấu |
 | smooth retract (noun) | co rút trơn |
-| antipodal map | ánh xạ đối tâm |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
 | trefoil, crossing (of a knot projection) | nút ba lá, điểm bắt chéo |
 | Whitney trick, double point | thủ thuật Whitney, điểm kép |
 | simplicial approximation | xấp xỉ đơn hình |
@@ -518,6 +523,52 @@ G4 Chapter 7 chose these words. The registry gives trường đối vectơ, tens
 | infinitesimal motion | chuyển động vô cùng bé |
 | curvature tensor, Levi-Civita connection | tensor độ cong, liên thông Levi-Civita |
 | has no closed form (an integral) | không có công thức tường minh |
+
+G4 Chapter 8 chose these words. The registry gives tensor thay phiên, phép nhân trong, dạng vi phân trên đa tạp, kéo lùi của một dạng, đạo hàm ngoài trên đa tạp, công thức Cartan and 1-dạng chính tắc. This chapter changed four registry labels in concepts/G.yaml: alternating tensor "tenxơ thay phiên" to "tensor thay phiên", interior product "tích trong" to "phép nhân trong" (so that "tích trong" stays the inner product), pullback of a form "kéo lùi của dạng bởi ánh xạ trơn" to "kéo lùi của một dạng", and tautological one-form "1-dạng tự nhiên" to "1-dạng chính tắc" (the old word stays as a form).
+
+| English | Vietnamese |
+|---|---|
+| antiderivation, derivation (of forms) | phản đạo hàm, đạo hàm |
+| top power, bit mask | lũy thừa cao nhất, mặt nạ bit |
+| minor, signed area, cross product | định thức con, diện tích có dấu, tích có hướng |
+| gradient, curl, divergence | gradient, rot, độ phân kỳ (as in N2) |
+| work form, flux form | dạng công, dạng thông lượng |
+| bump function, local operator, locality | hàm bướu, toán tử địa phương, tính địa phương |
+| antipodal map | ánh xạ xuyên tâm đối (as the registry "điểm xuyên tâm đối") |
+| closed loop, line integral, primitive, obstruction | vòng kín, tích phân đường, nguyên hàm, vật cản |
+| cone operator | toán tử nón |
+| homogeneous Maxwell equations | các phương trình Maxwell thuần nhất |
+| magnetic monopole, displacement current | đơn cực từ, dòng điện dịch |
+| gauge freedom, scalar potential | tự do chuẩn, thế vô hướng |
+| Minkowski metric | mêtric Minkowski |
+| separatrix | đường phân lưu (as in N10) |
+| canonical chart, canonical coordinates | bản đồ chính tắc, tọa độ chính tắc |
+| Liouville volume form, Hamiltonian field | dạng thể tích Liouville, trường Hamilton |
+| problem of Pfaff, derived expression | bài toán Pfaff, biểu thức dẫn xuất |
+| integral invariants, exterior calculus | bất biến tích phân, phép tính ngoài |
+
+G4 Chapter 9 (orientation, integration and Stokes's theorem) chose these words. The registry gives định hướng của không gian vectơ, định hướng của đa tạp, đa tạp định hướng được, tập bản đồ định hướng, dạng thể tích, bảo toàn định hướng, phủ kép định hướng, định hướng biên, định lý tách Jordan-Brouwer, tích phân của dạng vi phân, định lý Stokes trên đa tạp, dạng thể tích Riemann, độ phân kỳ trên đa tạp Riemann, toán tử Laplace-Beltrami, định lý divergence and rot (curl).
+
+| English | Vietnamese |
+|---|---|
+| orientation reversing, opposite orientation | đảo ngược định hướng, định hướng ngược |
+| positive / negative chart | bản đồ dương / âm |
+| boundary chart, interior chart | bản đồ biên, bản đồ phần trong |
+| edge (of a surface, of a Möbius band) | bờ (boundary stays biên) |
+| well defined | xác định tốt (as in G4 Chapters 1 to 8) |
+| outward / inward | hướng ra ngoài / hướng vào trong |
+| count modulo $2$, degree modulo $2$ | phép đếm modulo $2$, bậc modulo $2$ |
+| slice chart, regular value | bản đồ lát cắt, giá trị chính quy |
+| Klein bottle | chai Klein |
+| manifold with corners | đa tạp có góc |
+| retraction (onto the boundary) | phép co rút |
+| the dictionary (forms and vector calculus) | bảng đối chiếu |
+| quadrature rule, Gauss-Legendre rule | công thức cầu phương, công thức Gauss-Legendre |
+| bi-invariant metric | mêtric bất biến hai phía |
+| connection form, curvature form | dạng liên thông, dạng độ cong |
+| boundary component | thành phần biên |
+| cap (of a sphere) | chỏm cầu |
+| cardioid | đường hình tim |
 
 ### 5.5 Probability theory (P3)
 
@@ -647,6 +698,122 @@ P3 Chapter 5 chose these words. The registry gives tập liên tục, định l�
 | path (of a process), Donsker's theorem | quỹ đạo, định lý Donsker |
 | t statistic, level (of a test) | thống kê t, mức ý nghĩa |
 | bisection | phương pháp chia đôi |
+
+P3 Chapter 6 chose these words. The registry gives biến ngẫu nhiên phức, hàm đặc trưng, công thức nghịch đảo, định lý liên tục Lévy, phương pháp Cramér-Wold and định lý Bochner.
+
+| English | Vietnamese |
+|---|---|
+| bounded convergence theorem (@cor:mct-bounded) | định lý hội tụ bị chặn, as in N6; the dominated one is định lý hội tụ bị trội (section 4) |
+| empirical characteristic function | hàm đặc trưng thực nghiệm |
+| tail bound, Taylor bound | cận đuôi, cận Taylor |
+| rate $\lambda$ (exponential law) | cường độ $\lambda$, as in P3 Chapter 2 |
+| standard Cauchy | Cauchy chuẩn tắc |
+| fair sign, point mass | dấu cân đối, khối lượng điểm |
+| Pólya's criterion, Pólya's theorem | tiêu chuẩn Pólya, định lý Pólya |
+| midpoint rule, trapezoid rule, Simpson's rule | công thức trung điểm, công thức hình thang, công thức Simpson (as the registry) |
+| sine integral | tích phân sin |
+| lognormal law and its twin | phân phối lôga chuẩn và phân phối song sinh của nó |
+| analytic continuation, radius of convergence | thác triển giải tích, bán kính hội tụ |
+| stable law, infinitely divisible law | phân phối ổn định, phân phối khả phân vô hạn |
+| smoothing inequality, Berry-Esseen bound | bất đẳng thức làm trơn, cận Berry-Esseen |
+| mixture | hỗn hợp |
+
+P3 Chapter 7 chose these words. The registry gives mảng tam giác, điều kiện Lindeberg, điều kiện Lyapunov, định lý Lindeberg-Feller, vectơ Gauss, định lý Berry-Esseen, miền hấp dẫn, phân phối ổn định and phân phối khả phân vô hạn. The last two were "luật ổn định" and "luật khả phân vô hạn" in concepts/P.yaml; they follow the row "law (of a random variable) = phân phối" above.
+
+| English | Vietnamese |
+|---|---|
+| share (of the variance) | tỉ phần (của phương sai) |
+| heavy term, heavy array | số hạng nặng, mảng nặng |
+| fair signs, weighted signs | dấu cân đối, dấu có trọng số |
+| spread ($s_n$) | độ phân tán |
+| replacement method | phương pháp thay thế |
+| smoothing kernel | nhân làm trơn |
+| Lyapunov's ratio | tỉ số Lyapunov |
+| Pearson's chi-squared statistic | thống kê khi bình phương Pearson |
+| bivariate normal law | phân phối chuẩn hai chiều |
+| positive semidefinite | nửa xác định dương |
+| slowly varying factor | thừa số biến thiên chậm |
+| one-sided Lévy law | phân phối Lévy một phía |
+| martingale differences | hiệu martingale |
+| Stirling numbers of the first kind | số Stirling loại một |
+
+P3 Chapter 8 (large deviations and Cramér's theorem) chose these words. The registry gives hàm sinh tích lũy, biến đổi Legendre, hàm tốc độ, phép nghiêng mũ, định lý Cramér, nguyên lý độ lệch lớn, entropy tương đối, phương pháp kiểu and định lý Sanov.
+
+| English | Vietnamese |
+|---|---|
+| large deviations, rare event | độ lệch lớn, biến cố hiếm |
+| tilted law, tilt | phân phối nghiêng, phép nghiêng |
+| Chernoff bound, Hoeffding's inequality | cận Chernoff, bất đẳng thức Hoeffding |
+| sharp (bound), sharp in the exponent | chặt, chặt về số mũ |
+| convex conjugate, good rate function | liên hợp lồi, hàm tốc độ tốt |
+| essential infimum and supremum | cận dưới cốt yếu và cận trên cốt yếu |
+| endpoint, edge (of an interval) | đầu mút |
+| type, type class, alphabet | kiểu, lớp kiểu, bảng chữ cái |
+| empirical law, probability simplex | phân phối thực nghiệm, đơn hình xác suất |
+| conjugate distribution (Cramér) | phân phối liên hợp |
+| ruin probability, Cramér-Lundberg model, Lundberg's bound | xác suất phá sản, mô hình Cramér-Lundberg, cận Lundberg |
+| claim, premium, capital | khoản bồi thường, phí bảo hiểm, vốn |
+| Chernoff information, error (of a test) | thông tin Chernoff, sai lầm |
+| composite hypotheses | giả thuyết hợp |
+| geometric random variable | biến ngẫu nhiên hình học |
+| plain estimate, relative error | ước lượng thông thường, sai số tương đối |
+
+P3 Chapter 9 (conditional expectation) chose these words. The registry gives xác suất có điều kiện theo σ-đại số, độc lập có điều kiện, hạch xác suất, phân phối có điều kiện chính quy and phép phân rã độ đo.
+
+| English | Vietnamese |
+|---|---|
+| conditional expectation given $\mathcal{G}$, given $Y = y$ | kỳ vọng có điều kiện theo $\mathcal{G}$, khi biết $Y = y$ (as in P1 Chapter 8) |
+| $\mathcal{G}$-measurable | $\mathcal{G}$-đo được |
+| version | phiên bản |
+| tower rule | quy tắc tháp |
+| taking out what is known | lấy ra phần đã biết |
+| best guess in mean square | dự đoán tốt nhất theo bình phương trung bình |
+| root mean square error | căn sai số bình phương trung bình |
+| level of information | mức thông tin |
+| coarser partition, cell | phân hoạch thô hơn, ô |
+| dyadic interval | khoảng nhị phân |
+| paradox of Borel and Kolmogorov, great circle | nghịch lý Borel-Kolmogorov, đường tròn lớn |
+| coin with a random bias | đồng xu có độ lệch ngẫu nhiên |
+| prior, posterior | tiên nghiệm, hậu nghiệm |
+| rule of succession | quy tắc kế tiếp |
+| exchangeable | hoán đổi được |
+| Schur complement | phần bù Schur |
+| Kalman filter, Kalman gain, innovation | bộ lọc Kalman, hệ số Kalman, phần đổi mới |
+| prediction step, update step | bước dự đoán, bước cập nhật |
+| measurement noise, state noise | nhiễu đo, nhiễu trạng thái |
+| binned sample, bin | mẫu chia ô, ô |
+| affine | afin (as in P3 Chapter 8) |
+| strongly measurable | đo được mạnh |
+| in the wide sense (Doob) | theo nghĩa rộng |
+
+P3 Chapter 10 (martingales) chose these words. The registry gives bộ lọc, thích nghi, martingale, martingale dưới, martingale trên, khả đoán, phép biến đổi martingale, thời điểm dừng, σ-đại số của quá khứ, quá trình dừng, định lý dừng tùy chọn, phân tích Doob, bất đẳng thức cực đại Doob, bất đẳng thức $L^p$ của Doob and bất đẳng thức Azuma-Hoeffding.
+
+| English | Vietnamese |
+|---|---|
+| fair game | trò chơi công bằng |
+| fair walk, stopped walk | bước ngẫu nhiên công bằng, bước ngẫu nhiên dừng |
+| doubling strategy, betting strategy, betting system | chiến lược gấp đôi, chiến lược đặt cược, hệ thống đặt cược |
+| stake, round, gain | tiền cược, ván, lãi |
+| gambler, a casino of gamblers | con bạc, một sòng bạc đầy con bạc |
+| gambler's ruin, ruin probability | bài toán phá sản của con bạc, xác suất phá sản |
+| increment, bounded increments, bounded differences | số gia, số gia bị chặn, hiệu bị chặn |
+| compensator | quá trình bù |
+| natural filtration | bộ lọc tự nhiên |
+| hitting time, exit time | thời điểm chạm, thời điểm thoát |
+| Wald's identities | các đẳng thức Wald |
+| Pólya's urn | bình Pólya |
+| overlap (of a word) | độ chồng |
+| waiting time of a word | thời gian chờ một từ |
+| empty bins, bin | các hộp rỗng, hộp |
+| chromatic number, independence number | sắc số, số độc lập |
+| longest common subsequence | dãy con chung dài nhất |
+| McDiarmid's inequality, Hoeffding's lemma | bất đẳng thức McDiarmid, bổ đề Hoeffding |
+| running maximum | cực đại tích lũy |
+| predictable quadratic variation | biến phân bậc hai khả đoán |
+| drift, overshoot | độ trôi, phần vượt quá |
+| discrete stochastic integral | tích phân ngẫu nhiên rời rạc |
+| house edge, bold play | lợi thế của nhà cái, lối chơi táo bạo |
+| Doob's semi-martingale, lower semi-martingale | kept in English inside quotation marks |
 
 ### 5.6 Category theory (F6)
 
@@ -782,6 +949,66 @@ F6 Chapter 4 (The Yoneda lemma) chose these words. The registry gives tiền bó
 | respects (maps) | tương thích với |
 | Talk about it (exercise heading) | Cùng trao đổi, as in F6 Chapters 1 to 3 |
 
+F6 Chapter 5 (Limits and colimits) chose these words. The registry gives vật cuối, vật đầu (it first had đối tượng cuối, đối tượng đầu; F6 says vật for object), tích trong một phạm trù, đối tích, bộ cân bằng, bộ đối cân bằng (as in the table above; it first had cái cân bằng, đối cân bằng), hình vuông tích thớ, hình vuông đối tích thớ (with the forms tích thớ, đối tích thớ), biểu đồ trong một phạm trù, nón trên một biểu đồ, đối nón trên một biểu đồ, giới hạn của một biểu đồ, đối giới hạn của một biểu đồ, phạm trù đầy đủ, phạm trù đối đầy đủ, bảo toàn giới hạn, tạo giới hạn, phạm trù lọc and đối giới hạn lọc.
+
+| English | Vietnamese |
+|---|---|
+| pullback, fibre product, pushout | tích thớ, tích thớ, đối tích thớ |
+| to pull back (along $f$) | kéo lùi (theo $f$), as in G4 |
+| pasting lemma | bổ đề dán |
+| span, cospan | span, cospan (kept in English) |
+| shape (of a diagram), index category | hình dạng, phạm trù chỉ số |
+| apex, legs (of a cone) | đỉnh, cạnh |
+| limiting cone, terminal cone | nón giới hạn, nón cuối |
+| morphism of cones, isomorphism of cones | cấu xạ giữa các nón, đẳng cấu giữa các nón |
+| coproduct injection; subset inclusion | phép nhúng; phép bao hàm |
+| factor through, factorization | phân tích qua, phép phân tích |
+| compatible family | họ tương thích |
+| reflects, creates (limits) | phản ánh, tạo (giới hạn) |
+| constant functor, diagonal functor | hàm tử hằng, hàm tử đường chéo |
+| complete lattice, greatest lower bound | dàn đầy đủ, cận dưới lớn nhất |
+| tower, inverse limit, direct limit | tháp, giới hạn ngược, giới hạn thuận |
+| free product, amalgamated over $H$ | tích tự do, hợp nhất trên $H$ |
+| normal closure | bao đóng chuẩn tắc |
+| Prüfer group | nhóm Prüfer |
+| germ | mầm |
+| compactly generated | sinh compact |
+| restriction (of a function to an open set) | thu hẹp, as in the registry |
+| union-find | union-find (kept in English) |
+
+F6 Chapter 6 (Adjunctions) chose these words. The registry gives phép liên hợp, liên hợp trái, liên hợp phải, đơn vị của phép liên hợp, đối đơn vị của phép liên hợp, các đẳng thức tam giác, mũi tên phổ dụng, phạm trù con phản xạ, liên thông Galois (connection is liên thông, as in G4) and tương đương liên hợp.
+
+| English | Vietnamese |
+|---|---|
+| Hom-set | tập Hom |
+| transpose (under an adjunction) | chuyển vị |
+| free object, underlying set | vật tự do, tập nền |
+| monoid, free monoid, reduced word, empty word | vị nhóm, vị nhóm tự do, từ rút gọn, từ rỗng |
+| concatenation | phép ghép nối |
+| locally small, proper class | nhỏ địa phương, lớp thực sự |
+| inclusion functor | hàm tử bao hàm |
+| discrete functor, indiscrete functor | hàm tử rời rạc, hàm tử thô |
+| exponential (object), exponential law, currying | lũy thừa, luật mũ, phép currying |
+| unit of a ring (invertible element) | phần tử khả nghịch, to keep it apart from đơn vị of an adjunction |
+| group ring, Laurent polynomials | vành nhóm, đa thức Laurent |
+| commutator subgroup | nhóm con hoán tử |
+| direct image, inverse image | ảnh trực tiếp, nghịch ảnh, as in F6 Chapter 2 |
+| reflector, reflection | hàm tử phản xạ, phản xạ |
+| Hausdorff reflection, torsion-free quotient | phản xạ Hausdorff, thương không xoắn |
+| locally path-connected, locally compact Hausdorff | liên thông đường địa phương, Hausdorff compact địa phương |
+| lower adjoint, upper adjoint | liên hợp dưới, liên hợp trên |
+| closure operator, closed element, extensive | toán tử bao đóng, phần tử đóng, có tính mở rộng |
+| floor, ceiling | phần nguyên, phần nguyên trên |
+| opposite poset, order isomorphism, anti-isomorphic | tập sắp thứ tự đối, đẳng cấu thứ tự, phản đẳng cấu |
+| polarity | phép đối cực |
+| radical ideal, vanishing ideal, zero set | iđêan căn, iđêan triệt tiêu, tập không điểm |
+| fixed field, intermediate field | trường cố định, trường trung gian |
+| adjoint functor theorem, solution set condition | định lý hàm tử liên hợp, điều kiện tập nghiệm |
+| inverse equivalence, fixed objects | tương đương nghịch đảo, các vật cố định |
+| monad, Kan extension | đơn tử, mở rộng Kan |
+| quantifier, substitution, comprehension | lượng từ, phép thế, tiên đề tách |
+| cofinite topology, line with two origins | tôpô đối hữu hạn, đường thẳng có hai gốc |
+
 ### 5.7 Modules (A6)
 
 The A6 front matter chose these words. They are not registry concepts. When the A6 chapters make some of them registry concepts, the registry term rules.
@@ -913,3 +1140,119 @@ A6 Chapter 5 chose these words. The registry gives ánh xạ cân bằng, tích 
 | exact division | phép chia chính xác |
 | multilinear algebra, tensor algebra | đại số đa tuyến tính, đại số tensor |
 | left adjoint | liên hợp trái |
+
+A6 Chapter 6 (Hom and the tensor-Hom adjunction) chose these words. The registry gives môđun đối ngẫu, phép liên hợp tensor-Hom, môđun cảm sinh, thu hẹp vô hướng (restriction is always thu hẹp, never hạn chế) and trị riêng (not giá trị riêng).
+
+| English | Vietnamese |
+|---|---|
+| evaluation, evaluation map | phép thế giá trị, ánh xạ thế giá trị |
+| double dual | song đối ngẫu (as in A2) |
+| dual basis, dual map | cơ sở đối ngẫu, ánh xạ đối ngẫu |
+| matrix unit $E_{ij}$ | ma trận đơn vị cơ sở |
+| projectivity | tính xạ ảnh |
+| commutant (of a matrix) | tâm hóa tử |
+| invariant factors, elementary divisors | nhân tử bất biến, ước sơ cấp |
+| Sylvester equation | phương trình Sylvester |
+| induction (of representations), induced character | phép cảm sinh, đặc trưng cảm sinh |
+| character group | nhóm các đặc trưng (as in F6) |
+| Frobenius reciprocity | luật thuận nghịch Frobenius |
+| killed by $2$ | bị $2$ triệt tiêu |
+| coordinate maps | các ánh xạ tọa độ |
+| along (a ring map) | dọc theo |
+
+A6 Chapter 7 (injective and flat modules, localization) chose these words. The registry gives môđun nội xạ, môđun xạ ảnh, tích tensor của các môđun, vành các thương, tập nhân, phần tử xoắn, iđêan tối đại and bổ đề Zorn.
+
+| English | Vietnamese |
+|---|---|
+| divisible module | môđun chia được |
+| Prüfer group | nhóm Prüfer |
+| character module, character module test | môđun đặc trưng, tiêu chuẩn môđun đặc trưng |
+| flat module, flatness | môđun phẳng, tính phẳng |
+| localized module, localization | môđun địa phương hóa, địa phương hóa |
+| Baer's criterion | tiêu chuẩn Baer |
+| injective hull, essential extension | bao nội xạ, mở rộng cốt yếu |
+| injective resolution | giải thức nội xạ (as giải thức xạ ảnh in A6 Chapter 3) |
+| directed union | hợp định hướng (as tập định hướng) |
+| pushout | đối tích thớ (as in F6) |
+| local ring, local property, local to global | vành địa phương, tính chất địa phương, từ địa phương đến toàn cục |
+| Pontryagin duality | đối ngẫu Pontryagin |
+| well defined | xác định tốt (as in A6 Chapters 1 to 6) |
+| partial extension | phần mở rộng bộ phận |
+| transfinite induction | quy nạp siêu hạn |
+| support of a module | giá của một môđun |
+| tensoring keeps injective maps injective | phép lấy tích tensor bảo toàn các ánh xạ đơn ánh |
+
+A6 Chapter 8 (tensor, symmetric and exterior algebras) chose these words. The registry gives đại số tensor, đại số tự do, đại số đối xứng, iđêan Fitting, đại số Clifford, đại số ngoài, lũy thừa ngoài, ánh xạ thay phiên, dạng toàn phương, ma trận biểu diễn and linh hóa tử.
+
+| English | Vietnamese |
+|---|---|
+| tensor power, top power | lũy thừa tensor, lũy thừa cao nhất |
+| word, letter, empty word | từ, chữ cái, từ rỗng |
+| concatenation | phép ghép nối |
+| matrix units | ma trận đơn vị cơ sở (as in A2 and A6 Chapter 3) |
+| anticommute | phản giao hoán |
+| grading | phân bậc |
+| Hilbert series | chuỗi Hilbert |
+| adjugate, adjugate identity | ma trận phụ hợp, đẳng thức ma trận phụ hợp |
+| minor, $r \times r$ minor, ideal of minors | định thức con, định thức con cỡ $r \times r$, iđêan các định thức con |
+| kills (a module) | linh hóa |
+| onto | toàn ánh |
+| the sum telescopes | các số hạng ở giữa triệt tiêu nhau |
+| the transfer (from $\mathbb{Q}$) | phép chuyển (từ $\mathbb{Q}$) |
+| blade | lưỡi (written “các lưỡi (blade)” where it is defined) |
+| even part | phần chẵn |
+| central, central idempotent | nằm trong tâm, lũy đẳng nằm trong tâm |
+| universal enveloping algebra | đại số bao phổ dụng |
+| Koszul complex | phức Koszul |
+
+A6 Chapter 9 (chain conditions, length and the Krull-Schmidt theorem) chose these words. The registry gives môđun Artin, môđun có độ dài hữu hạn, độ dài của môđun, môđun không phân tích được, vành địa phương, định lý Krull-Schmidt, môđun Noether, vành Artin, dãy hợp thành, nhân tử hợp thành, dãy tương đương, vành tự đồng cấu and nhóm Prüfer.
+
+| English | Vietnamese |
+|---|---|
+| chain, ascending chain, descending chain | dây chuyền, dây chuyền tăng, dây chuyền giảm (as in A4) |
+| the chain stops | dây chuyền dừng |
+| chain condition | điều kiện dây chuyền |
+| left / right Noetherian, left / right Artinian | Noether trái / phải, Artin trái / phải |
+| factor (of a chain), simple factors | thương, các thương đơn |
+| refinement | dây chuyền làm mịn (as làm mịn in A3) |
+| Zassenhaus lemma for modules | bổ đề Zassenhaus cho môđun |
+| additive (length) | cộng tính |
+| Fitting's lemma, Fitting decomposition | bổ đề Fitting, phân tích Fitting |
+| decomposition, decompose | phân tích, cách phân tích |
+| split (a module into pieces) | tách thành |
+| pieces | các mảnh |
+| nilpotent or invertible | lũy linh hoặc khả nghịch |
+| non-unit | phần tử không khả nghịch |
+| exchange lemma, exchange argument | bổ đề trao đổi, lập luận trao đổi |
+| projection along $M'$ | phép chiếu dọc theo $M'$ |
+| cancellation | luật giản ước |
+| groups with operators | nhóm có toán tử |
+| Krull-Schmidt-Azumaya theorem | định lý Krull-Schmidt-Azumaya |
+| trial division | phép chia thử |
+
+A6 Chapter 10 (simple and semisimple modules) chose these words. The registry gives môđun đơn, bổ đề Schur, môđun nửa đơn, thành phần đẳng hình, đế, vành nửa đơn, toán tử nửa đơn, môđun của toán tử, đại số nhóm, môđun xạ ảnh and bổ đề Zorn.
+
+| English | Vietnamese |
+|---|---|
+| semisimplicity, not semisimple | tính nửa đơn, không nửa đơn |
+| isotypic decomposition | phân tích đẳng hình |
+| type (of a simple summand), of type $S$ | loại, thuộc loại $S$ |
+| copies (of a simple module) | bản sao |
+| complement, invariant complement | phần bù, phần bù bất biến |
+| splits, rings whose modules all split | chẻ ra, các vành mà mọi môđun đều chẻ ra |
+| chain (in Zorn's lemma) | xích (other chains stay dây chuyền) |
+| algebraically closed field | trường đóng đại số |
+| the converse fails | điều ngược lại sai |
+| opposite ring, two-sided ideal, center | vành đối, iđêan hai phía, tâm |
+| eigenvalue, eigenvector, eigenspace | trị riêng, vectơ riêng, không gian riêng |
+| matrix ring, column module | vành ma trận, môđun cột |
+| permutation module | môđun hoán vị |
+| block diagonal matrix | ma trận chéo khối |
+| squarefree, squarefree part | không có nhân tử bình phương, phần không có nhân tử bình phương |
+| Maschke's theorem, Artin-Wedderburn theorem | định lý Maschke, định lý Artin-Wedderburn |
+| complete reducibility | tính khả quy hoàn toàn |
+| intertwines | đan xen |
+| discrete Fourier transform | biến đổi Fourier rời rạc |
+| division algebra | đại số chia |
+| roots of unity | căn của đơn vị (as in A5) |
+| mod $n$ | modulo $n$ |

@@ -317,6 +317,17 @@
     en: [exponential distributions, exponential law]
   home: P1/06-continuous-distributions/02-cl-exponential
   prerequisites: [density, exponential-function]
+# The rate λ of an exponential law, of a gamma law and of a Poisson process. vi: "cường độ", never "tốc độ"
+# (docs/vi-terms-audit.md, section 4). "tốc độ" stays for a rate of convergence, "tốc độ mũ" and "hàm tốc độ".
+# No home yet: no English section prints the rate in bold.
+- id: exponential-rate
+  term:
+    en: rate of an exponential law
+    vi: cường độ
+  forms:
+    en: [rate of a Poisson process, rate of a gamma law]
+    vi: [cường độ của phân phối mũ, cường độ của quá trình Poisson, cường độ của phân phối gamma]
+  prerequisites: [exponential-distribution]
 - id: normal-distribution
   term:
     en: normal distribution
@@ -1154,7 +1165,7 @@
     en: Kullback-Leibler divergence
     vi: độ phân kỳ Kullback-Leibler
   forms:
-    en: [KL divergence, relative entropy, Kullback-Leibler divergences]
+    en: [KL divergence, Kullback-Leibler divergences]
   home: P2/04-maximum-likelihood/05-mle-consistency
   prerequisites: [expectation, density]
   mathlib: InformationTheory.klDiv
@@ -2345,3 +2356,341 @@
   home: P3/05-weak-convergence/07-wconv-slutsky
   prerequisites: [convergence-in-distribution, metric-space]
   mathlib: MeasureTheory.LevyProkhorov
+- id: complex-random-variable
+  term:
+    en: complex random variable
+    vi: biến ngẫu nhiên phức
+  forms:
+    en: [complex random variables]
+  home: P3/06-characteristic-functions/01-chf-why
+  prerequisites: [random-variable, expectation]
+- id: characteristic-function
+  term:
+    en: characteristic function
+    vi: hàm đặc trưng
+  forms:
+    en: [characteristic functions]
+  home: P3/06-characteristic-functions/02-chf-definition
+  prerequisites: [complex-random-variable, moment-generating-function]
+  mathlib: MeasureTheory.charFun
+- id: inversion-formula
+  term:
+    en: inversion formula
+    vi: công thức nghịch đảo
+  forms:
+    en: [inversion formulas, Lévy inversion formula]
+    vi: [công thức nghịch đảo Lévy]
+  home: P3/06-characteristic-functions/03-chf-inversion
+  prerequisites: [characteristic-function, lebesgue-integral]
+- id: levy-continuity-theorem
+  term:
+    en: Lévy's continuity theorem
+    vi: định lý liên tục Lévy
+  forms:
+    en: [Lévy continuity theorem, continuity theorem]
+    vi: [định lý liên tục]
+  home: P3/06-characteristic-functions/05-chf-levy
+  prerequisites: [characteristic-function, convergence-in-distribution, tight-family]
+  mathlib: MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun
+- id: cramer-wold-device
+  term:
+    en: Cramér-Wold device
+    vi: phương pháp Cramér-Wold
+  home: P3/06-characteristic-functions/08-chf-vectors
+  prerequisites: [characteristic-function, random-vector, convergence-in-distribution]
+- id: bochner-theorem
+  term:
+    en: Bochner's theorem
+    vi: định lý Bochner
+  forms:
+    en: [Bochner theorem]
+  home: P3/06-characteristic-functions/08-chf-vectors
+  prerequisites: [characteristic-function]
+- id: triangular-array
+  term:
+    en: triangular array
+    vi: mảng tam giác
+  forms:
+    en: [triangular arrays]
+  home: P3/07-lindeberg-feller/01-lind-arrays
+  prerequisites: [independent-random-variables, variance]
+- id: lindeberg-condition
+  term:
+    en: Lindeberg's condition
+    vi: điều kiện Lindeberg
+  forms:
+    en: [Lindeberg condition]
+  home: P3/07-lindeberg-feller/02-lind-condition
+  prerequisites: [triangular-array, variance]
+- id: lyapunov-condition
+  term:
+    en: Lyapunov's condition
+    vi: điều kiện Lyapunov
+  forms:
+    en: [Lyapunov condition]
+  home: P3/07-lindeberg-feller/02-lind-condition
+  prerequisites: [triangular-array, moment]
+- id: lindeberg-feller-theorem
+  term:
+    en: Lindeberg-Feller theorem
+    vi: định lý Lindeberg-Feller
+  home: P3/07-lindeberg-feller/03-lind-theorem
+  prerequisites: [lindeberg-condition, characteristic-function, convergence-in-distribution, standardized-sum]
+- id: gaussian-random-vector
+  term:
+    en: Gaussian vector
+    vi: vectơ Gauss
+  forms:
+    en: [Gaussian vectors, Gaussian random vector, Gaussian random vectors]
+  home: P3/07-lindeberg-feller/05-lind-multivariate
+  prerequisites: [random-vector, characteristic-function, positive-semidefinite, normal-distribution]
+  mathlib: ProbabilityTheory.multivariateGaussian
+- id: berry-esseen-theorem
+  term:
+    en: Berry-Esseen theorem
+    vi: định lý Berry-Esseen
+  home: P3/07-lindeberg-feller/06-lind-berry-esseen
+  prerequisites: [characteristic-function, distribution-function, standardized-sum]
+- id: stable-law
+  term:
+    en: stable law
+    vi: phân phối ổn định
+  forms:
+    en: [stable laws, stable distribution, stable distributions]
+  home: P3/07-lindeberg-feller/07-lind-stable
+  prerequisites: [characteristic-function, convergence-in-distribution]
+- id: domain-of-attraction
+  term:
+    en: domain of attraction
+    vi: miền hấp dẫn
+  forms:
+    en: [domains of attraction]
+  home: P3/07-lindeberg-feller/07-lind-stable
+  prerequisites: [stable-law, convergence-in-distribution]
+- id: infinitely-divisible-law
+  term:
+    en: infinitely divisible law
+    vi: phân phối khả phân vô hạn
+  forms:
+    en: [infinitely divisible laws, infinitely divisible distribution]
+  home: P3/07-lindeberg-feller/07-lind-stable
+  prerequisites: [characteristic-function, poisson-distribution]
+- id: cumulant-generating-function
+  term:
+    en: cumulant generating function
+    vi: hàm sinh tích lũy
+  forms:
+    en: [cumulant generating functions]
+  home: P3/08-large-deviations/02-ldev-legendre
+  prerequisites: [moment-generating-function, convex-function]
+  mathlib: ProbabilityTheory.cgf
+- id: legendre-transform
+  term:
+    en: Legendre transform
+    vi: biến đổi Legendre
+  forms:
+    en: [Legendre transforms]
+  home: P3/08-large-deviations/02-ldev-legendre
+  prerequisites: [convex-function, supremum]
+- id: rate-function
+  term:
+    en: rate function
+    vi: hàm tốc độ
+  forms:
+    en: [rate functions]
+  home: P3/08-large-deviations/02-ldev-legendre
+  prerequisites: [legendre-transform, cumulant-generating-function]
+- id: exponential-tilting
+  term:
+    en: exponential tilting
+    vi: phép nghiêng mũ
+  forms:
+    en: [tilted law, tilted laws, tilted measure]
+  home: P3/08-large-deviations/04-ldev-tilting
+  prerequisites: [change-of-probability, cumulant-generating-function]
+  mathlib: MeasureTheory.Measure.tilted
+- id: large-deviation-principle
+  term:
+    en: large deviation principle
+    vi: nguyên lý độ lệch lớn
+  forms:
+    en: [large deviation principles]
+  home: P3/08-large-deviations/05-ldev-cramer
+  prerequisites: [rate-function, distribution]
+- id: cramer-theorem
+  term:
+    en: Cramér's theorem
+    vi: định lý Cramér
+  home: P3/08-large-deviations/05-ldev-cramer
+  prerequisites: [large-deviation-principle, exponential-tilting, independent-random-variables]
+- id: relative-entropy
+  term:
+    en: relative entropy
+    vi: entropy tương đối
+  home: P3/08-large-deviations/06-ldev-sanov
+  prerequisites: [radon-nikodym-derivative, expectation]
+  mathlib: InformationTheory.klDiv
+- id: method-of-types
+  term:
+    en: method of types
+    vi: phương pháp kiểu
+  home: P3/08-large-deviations/06-ldev-sanov
+  prerequisites: [relative-entropy, multinomial-coefficient]
+- id: sanov-theorem
+  term:
+    en: Sanov's theorem
+    vi: định lý Sanov
+  home: P3/08-large-deviations/06-ldev-sanov
+  prerequisites: [relative-entropy, large-deviation-principle, method-of-types]
+- id: conditional-probability-given-sigma-algebra
+  term:
+    en: conditional probability given a σ-algebra
+    vi: xác suất có điều kiện theo σ-đại số
+  home: P3/09-conditional-expectations/04-cexp-probability
+  prerequisites: [conditional-expectation-sigma-algebra, conditional-probability]
+- id: conditional-independence
+  term:
+    en: conditionally independent
+    vi: độc lập có điều kiện
+  home: P3/09-conditional-expectations/05-cexp-conditional-independence
+  prerequisites: [conditional-probability-given-sigma-algebra, independent-sigma-algebras]
+  mathlib: ProbabilityTheory.CondIndep
+- id: probability-kernel
+  term:
+    en: probability kernel
+    vi: hạch xác suất
+  forms:
+    en: [probability kernels]
+  home: P3/09-conditional-expectations/06-cexp-regular
+  prerequisites: [probability-measure, measurable-function]
+  mathlib: ProbabilityTheory.Kernel
+- id: regular-conditional-distribution
+  term:
+    en: regular conditional law
+    vi: phân phối có điều kiện chính quy
+  forms:
+    en: [regular conditional laws, regular conditional distribution]
+  home: P3/09-conditional-expectations/06-cexp-regular
+  prerequisites: [probability-kernel, conditional-probability-given-sigma-algebra]
+  mathlib: ProbabilityTheory.condDistrib
+- id: disintegration-of-measure
+  term:
+    en: disintegration
+    vi: phép phân rã độ đo
+  home: P3/09-conditional-expectations/06-cexp-regular
+  prerequisites: [regular-conditional-distribution, product-measure]
+
+# P3 Probability Theory, Chapter 10
+- id: filtration
+  term:
+    en: filtration
+    vi: bộ lọc
+  forms:
+    en: [filtrations]
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [sigma-algebra]
+  mathlib: MeasureTheory.Filtration
+- id: adapted-process
+  term:
+    en: adapted
+    vi: thích nghi
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [filtration, random-variable]
+- id: martingale
+  term:
+    en: martingale
+    vi: martingale
+  forms:
+    en: [martingales]
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [adapted-process, conditional-expectation-sigma-algebra]
+  mathlib: MeasureTheory.Martingale
+- id: submartingale
+  term:
+    en: submartingale
+    vi: martingale dưới
+  forms:
+    en: [submartingales]
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [martingale]
+  mathlib: MeasureTheory.Submartingale
+- id: supermartingale
+  term:
+    en: supermartingale
+    vi: martingale trên
+  forms:
+    en: [supermartingales]
+  home: P3/10-martingales/02-mart-martingales
+  prerequisites: [martingale]
+  mathlib: MeasureTheory.Supermartingale
+- id: predictable-process
+  term:
+    en: predictable
+    vi: khả đoán
+  home: P3/10-martingales/03-mart-transforms
+  prerequisites: [filtration]
+- id: martingale-transform
+  term:
+    en: martingale transform
+    vi: phép biến đổi martingale
+  forms:
+    en: [martingale transforms]
+  home: P3/10-martingales/03-mart-transforms
+  prerequisites: [martingale, predictable-process]
+- id: stopping-time
+  term:
+    en: stopping time
+    vi: thời điểm dừng
+  forms:
+    en: [stopping times]
+  home: P3/10-martingales/04-mart-stopping
+  prerequisites: [filtration]
+  mathlib: MeasureTheory.IsStoppingTime
+- id: stopping-time-sigma-algebra
+  term:
+    en: σ-algebra of the past
+    vi: σ-đại số của quá khứ
+  home: P3/10-martingales/04-mart-stopping
+  prerequisites: [stopping-time, sigma-algebra]
+  mathlib: MeasureTheory.IsStoppingTime.measurableSpace
+- id: stopped-process
+  term:
+    en: stopped process
+    vi: quá trình dừng
+  forms:
+    en: [stopped processes]
+  home: P3/10-martingales/04-mart-stopping
+  prerequisites: [stopping-time, adapted-process]
+  mathlib: MeasureTheory.stoppedProcess
+- id: optional-stopping-theorem
+  term:
+    en: optional stopping theorem
+    vi: định lý dừng tùy chọn
+  home: P3/10-martingales/05-mart-optional-stopping
+  prerequisites: [martingale, stopping-time]
+- id: doob-decomposition
+  term:
+    en: Doob decomposition
+    vi: phân tích Doob
+  home: P3/10-martingales/07-mart-doob
+  prerequisites: [martingale, predictable-process]
+  mathlib: MeasureTheory.martingalePart
+- id: doob-maximal-inequality
+  term:
+    en: Doob's maximal inequality
+    vi: bất đẳng thức cực đại Doob
+  home: P3/10-martingales/07-mart-doob
+  prerequisites: [submartingale, kolmogorov-maximal-inequality]
+  mathlib: MeasureTheory.maximal_ineq
+- id: doob-lp-inequality
+  term:
+    en: Doob's $L^p$ inequality
+    vi: bất đẳng thức $L^p$ của Doob
+  home: P3/10-martingales/07-mart-doob
+  prerequisites: [doob-maximal-inequality]
+- id: azuma-hoeffding-inequality
+  term:
+    en: Azuma-Hoeffding inequality
+    vi: bất đẳng thức Azuma-Hoeffding
+  home: P3/10-martingales/08-mart-azuma
+  prerequisites: [martingale]

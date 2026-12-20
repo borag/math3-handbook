@@ -34,13 +34,19 @@ ALT = ("Two panels. In each, the vectors b1 = (2, 1) and b2 = (1, 1) are drawn f
 
 
 def panel(c, phi, col, name, ks, on, off):
-    c.axes(-R, R, -R, R, xlabel="x", ylabel="y", xticks=(), yticks=())
+    c.axes(-R, R, -R, R, xlabel="x", ylabel="y", xticks=(), yticks=(), zero="")
+    # The level line 0 runs through the origin into the lower left, so the 0 goes above left of it.
+    c.label((0, 0), "0", pos="above left", size="footnotesize", gap=2.6)
     for k in ks:
         pts = level(phi, k)
         if len(pts) > 1:
             c.path(pts, color=col if k in (0, 1) else "light", width=style.CTRL)
             if k in (0, 1):
-                c.label(pts[-1], f"{name} = {k}", pos="right", color=col, size="footnotesize")
+                # A line that ends at the left edge has its label below right of the end, clear of the line;
+                # the grey level lines run close to that label, so it gets a halo.
+                left = pts[-1][0] < 0
+                c.label(pts[-1], f"{name} = {k}", pos="below right" if left else "right", color=col,
+                        size="footnotesize", halo=left)
     c.arrow((0, 0), b1, color="ink", width=style.CURVE, label="b_1", pos=on)
     c.arrow((0, 0), b2, color="ink", width=style.CURVE, label="b_2", pos=off)
 
