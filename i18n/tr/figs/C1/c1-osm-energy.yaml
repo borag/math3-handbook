@@ -1,0 +1,7 @@
+# The labels of figs/C1/c1-osm-energy.py in Turkish.
+'$\text{periods}$': '$\text{periyot}$'
+'$\text{energy error}$': '$\text{enerji farkı}$'
+'$\text{Euler}$': '$\text{Euler}$'
+'$\text{RK4}$': '$\text{RK4}$'
+'$\text{trapezoidal}$': '$\text{yamuk}$'
+'$\text{symplectic Euler}$': '$\text{simplektik Euler}$'

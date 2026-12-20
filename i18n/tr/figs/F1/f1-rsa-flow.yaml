@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-rsa-flow.py in Turkish.
+'Alice': 'Alice'
+'open channel': 'açık kanal'
+'Bob': 'Bob'
+'public key $(n, e) = (3233, 17)$': 'açık anahtar $(n, e) = (3233, 17)$'
+'secret: $61, 53$ and $d = 2753$': 'gizli: $61, 53$ ve $d = 2753$'

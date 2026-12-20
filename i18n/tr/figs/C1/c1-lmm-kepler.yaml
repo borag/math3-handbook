@@ -1,0 +1,9 @@
+# The labels of figs/C1/c1-lmm-kepler.py in Turkish.
+'(a)~AB4, 100 steps per period': '(a)~AB4, periyotta 100 adım'
+'$\text{period}$': '$\text{periyot}$'
+'$\text{error}$': '$\text{hata}$'
+'$\text{AB4, 200}$': '$\text{AB4, 200}$'
+'$\text{PECE4, 200}$': '$\text{PECE4, 200}$'
+'$\text{AB4, 400}$': '$\text{AB4, 400}$'
+'$\text{PECE4, 400}$': '$\text{PECE4, 400}$'
+'(b)~largest error in each period': '(b)~her periyotta en büyük hata'

@@ -1,0 +1,4 @@
+# The labels of figs/D1/d1-five-color-kempe.py in Turkish.
+'(a)~the chain of $v_1$ in colors 1, 3': '(a)~$v_1$ köşesinin 1, 3 renkli zinciri'
+'(b)~swap 1 and 3 on it; $v$ gets 1': '(b)~onda 1 ile 3 değişir; $v$ 1 alır'
+'(c)~the chain reaches $v_3$ and fences $v_2$ in': '(c)~zincir $v_3$ köşesine ulaşır, $v_2$ kapanır'

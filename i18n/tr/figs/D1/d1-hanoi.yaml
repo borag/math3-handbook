@@ -1,0 +1,9 @@
+# The labels of figs/D1/d1-hanoi.py in Turkish.
+'start': 'ilk'
+'move 1: peg 1 to 3': 'hamle 1: çubuk 1→3'
+'move 2: peg 1 to 2': 'hamle 2: çubuk 1→2'
+'move 3: peg 3 to 2': 'hamle 3: çubuk 3→2'
+'move 4: peg 1 to 3': 'hamle 4: çubuk 1→3'
+'move 5: peg 2 to 1': 'hamle 5: çubuk 2→1'
+'move 6: peg 2 to 3': 'hamle 6: çubuk 2→3'
+'move 7: peg 1 to 3': 'hamle 7: çubuk 1→3'

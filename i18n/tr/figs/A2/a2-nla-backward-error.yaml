@@ -1,0 +1,6 @@
+# The labels of figs/A2/a2-nla-backward-error.py in Turkish.
+'inputs': 'girdi'
+'outputs': 'çıktı'
+'$\text{algorithm}$': '$\text{algoritma}$'
+'backward error': 'geri hata'
+'forward error': 'ileri hata'

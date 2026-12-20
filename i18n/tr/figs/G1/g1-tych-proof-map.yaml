@@ -1,0 +1,8 @@
+# The labels of figs/G1/g1-tych-proof-map.py in Turkish.
+'$\mathcal{U} \text{ on } X$': '$X \text{ üzerinde } \mathcal{U}$'
+'$p_i(\mathcal{U}) \text{ ultrafilters}$': '$p_i(\mathcal{U}) \text{ ultrafiltre}$'
+'$p_i(\mathcal{U}) \text{ converge}$': '$p_i(\mathcal{U}) \text{ yakınsar}$'
+'$\text{choose a limit } x_i$': '$x_i \text{ limitini seç}$'
+'choice of the limits': 'limitlerin seçimi'
+'$X \text{ compact}$': '$X \text{ kompakt}$'
+'ultrafilter lemma': 'ultrafiltre lemması'

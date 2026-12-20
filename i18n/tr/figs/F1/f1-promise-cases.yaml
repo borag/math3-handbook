@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-promise-cases.py in Turkish.
+'(a)~rain, umbrella': '(a)~yağış, şemsiye'
+'(b)~rain, no umbrella': '(b)~yağış, şemsiyesiz'
+'(c)~dry, umbrella': '(c)~kuru, şemsiye'
+'(d)~dry, no umbrella': '(d)~kuru, şemsiyesiz'

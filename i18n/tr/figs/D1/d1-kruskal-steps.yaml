@@ -1,0 +1,5 @@
+# The labels of figs/D1/d1-kruskal-steps.py in Turkish.
+'(a)~weights up to 2': '(a)~ağırlık $\le 2$'
+'(b)~weights up to 4': '(b)~ağırlık $\le 4$'
+'(c)~weights up to 6': '(c)~ağırlık $\le 6$'
+'(d)~all edges': '(d)~her ayrıt'

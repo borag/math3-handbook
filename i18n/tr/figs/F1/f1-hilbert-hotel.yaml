@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-hilbert-hotel.py in Turkish.
+'new guest': 'yeni misafir'
+'(a)~one new guest: $n$ moves to $n + 1$': '(a)~bir yeni misafir: $n$, $n + 1$''e geçer'
+'(b)~a bus of new guests: $n$ moves to $2n$': '(b)~bir otobüs dolusu misafir: $n$, $2n$''ye geçer'

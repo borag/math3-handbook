@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-even-odd-dots.py in Turkish.
+'$6 = 3 + 3$, even': '$6 = 3 + 3$, çift'
+'$7 = 3 + 3 + 1$, odd': '$7 = 3 + 3 + 1$, tek'
+'(a)~pairs, with one dot left or none': '(a)~ikililer; artan 1 nokta ya da 0'
+'the two spare dots make a pair': 'artan iki nokta bir ikili olur'
+'$7 + 5 = 12$, six pairs': '$7 + 5 = 12$, 6 ikili'
+'(b)~odd plus odd is even': '(b)~tek artı tek çifttir'

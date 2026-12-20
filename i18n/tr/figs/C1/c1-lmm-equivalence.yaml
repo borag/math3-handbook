@@ -1,0 +1,7 @@
+# The labels of figs/C1/c1-lmm-equivalence.py in Turkish.
+'consistent': 'tutarlı'
+'zero-stable': 'sıfır kararlı'
+'$\text{root condition}$': '$\text{kök koşulu}$'
+'convergent': 'yakınsak'
+'one-step form,': 'tek adım,'
+'$\lVert A \rVert \le 1,\ \text{Gronwall}$': '$\lVert A \rVert \le 1,\ \text{Gronwall}$'

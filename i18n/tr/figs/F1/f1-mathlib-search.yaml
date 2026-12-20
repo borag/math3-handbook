@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-mathlib-search.py in Turkish.
+'\shortstack{need: $a \mid b$ and $0 < b$ give $a \leq b$}': '\shortstack{gereken: $a \mid b$ ve $0 < b$ ise $a \leq b$}'
+'\shortstack{guess the name\\from the rules}': '\shortstack{adı kurallardan\\tahmin et}'
+'fails': 'olmazsa'
+'a name': 'bir ad'
+'\shortstack{ask \texttt{exact?}\\or \texttt{apply?}}': '\shortstack{\texttt{exact?} veya\\\texttt{apply?} ile sor}'
+'\shortstack{search the docs,\\Loogle, LeanSearch}': '\shortstack{belgelerde, Loogle''da,\\LeanSearch''te ara}'
+'\shortstack{test with \texttt{\#check}, then use it}': '\shortstack{\texttt{\#check} ile test et, sonra kullan}'
+'\texttt{Nat.le\_of\_dvd}?': '\texttt{Nat.le\_of\_dvd}?'

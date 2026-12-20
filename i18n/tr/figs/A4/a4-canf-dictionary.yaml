@@ -1,0 +1,11 @@
+# The labels of figs/A4/a4-canf-dictionary.py in Turkish.
+'$\text{over } \mathbb{Z}$': '$\mathbb{Z} \text{ üzerinde}$'
+'$\text{over } F[x]$': '$F[x] \text{ üzerinde}$'
+'$\text{structure theorem}$': '$\text{yapı teoremi}$'
+'$\text{elementary divisors}$': '$\text{elemanter bölenler}$'
+'$G \cong H \iff \text{same } d_i$': '$G \cong H \iff d_i \text{ aynı}$'
+'$\text{uniqueness}$': '$\text{teklik}$'
+'$A \sim B \iff \text{same } d_i$': '$A \sim B \iff d_i \text{ aynı}$'
+'$\text{exponent of } G = d_t$': '$G\text{''nin üssü} = d_t$'
+'$\text{annihilator}$': '$\text{sıfırlayan}$'
+'$\text{Chinese remainder}$': '$\text{Çin kalan teoremi}$'

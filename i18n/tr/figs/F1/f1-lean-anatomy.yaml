@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-lean-anatomy.py in Turkish.
+'keyword': 'anahtar'
+'\texttt{theorem}': '\texttt{theorem}'
+'name': 'ad'
+'\texttt{swap\_parts}': '\texttt{swap\_parts}'
+'hypotheses': 'hipotezler'
+'\texttt{(p q : Prop) (h : p $\wedge$ q)}': '\texttt{(p q : Prop) (h : p $\wedge$ q)}'
+'statement': 'önerme'
+'proof': 'ispat'

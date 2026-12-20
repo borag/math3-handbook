@@ -1,0 +1,8 @@
+# The labels of figs/F1/f1-proof-shapes.py in Turkish.
+'(a)~direct': '(a)~doğrudan'
+'(b)~contrapositive': '(b)~karşıt ters'
+'$\text{false}$': '$\text{yanlış}$'
+'(c)~contradiction': '(c)~çelişki'
+'$\text{case 1}$': '$\text{durum 1}$'
+'$\text{case 2}$': '$\text{durum 2}$'
+'(d)~cases': '(d)~durumlar'

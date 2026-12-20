@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-two-checks.py in Turkish.
+'what you mean': 'kastettiğiniz'
+'the statement': 'önerme'
+'the proof': 'ispat'
+'you write it': 'siz yazarsınız'
+'only you check this': 'bunu yalnız siz denetlersiniz'
+'proves': 'ispatlar'
+'a reader checks, with some trust': 'okur, az güvenle denetler'
+'Lean checks, with no trust': 'Lean, güvenmeden denetler'

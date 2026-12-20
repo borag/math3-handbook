@@ -2121,7 +2121,7 @@
   forms:
     en: [Jordan chains, chain basis, chain bases]
     vi: [cơ sở xích]
-    tr: [zincir bazı]
+    tr: [zincir tabanı]
   home: A2/06-jordan-form/03-jor-nilpotent
   prerequisites: [nilpotent-operator, eigenvector, basis]
 - id: jordan-block
@@ -2141,7 +2141,7 @@
   forms:
     en: [Jordan forms, Jordan matrix, Jordan matrices, Jordan basis, Jordan normal form]
     vi: [ma trận Jordan]
-    tr: [Jordan matrisi, Jordan bazı, Jordan normal biçimi]
+    tr: [Jordan matrisi, Jordan tabanı, Jordan normal biçimi]
   home: A2/06-jordan-form/04-jor-existence
   prerequisites: [jordan-block, generalized-eigenspace, similar-matrices, direct-sum]
 - id: real-jordan-form

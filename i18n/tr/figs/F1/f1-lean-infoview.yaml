@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-lean-infoview.py in Turkish.
+'(a)~at the start': '(a)~başlangıçta'
+'(b)~after rcases': '(b)~rcases sonrası'
+'(c)~after use k * l': '(c)~use k * l sonrası'

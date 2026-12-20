@@ -1531,7 +1531,7 @@
   term:
     en: filter base
     vi: cơ sở lọc
-    tr: filtre bazı
+    tr: filtre tabanı
   forms:
     en: [filter bases, base of a filter]
     vi: [các cơ sở lọc]

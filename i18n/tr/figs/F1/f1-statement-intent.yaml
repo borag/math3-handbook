@@ -1,0 +1,8 @@
+# The labels of figs/F1/f1-statement-intent.py in Turkish.
+'\texttt{theorem infinitely\_many\_primes :}': '\texttt{theorem infinitely\_many\_primes :}'
+'\texttt{$\exists$ p : $\mathbb{N}$, p.Prime}': '\texttt{$\exists$ p : $\mathbb{N}$, p.Prime}'
+'$\text{the proof: } 2$': '$\text{ispat: } 2$'
+'(a)~says: some prime exists': '(a)~der ki: bir asal var'
+'\texttt{theorem exists\_prime\_gt :}': '\texttt{theorem exists\_prime\_gt :}'
+'\texttt{$\forall$ n, $\exists$ p, n < p $\land$ p.Prime}': '\texttt{$\forall$ n, $\exists$ p, n < p $\land$ p.Prime}'
+'(b)~says: a prime above each $n$': '(b)~der ki: her $n$''den büyük asal var'

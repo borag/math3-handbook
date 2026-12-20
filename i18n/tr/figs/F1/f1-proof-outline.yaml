@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-proof-outline.py in Turkish.
+'$\forall n \; \exists p$: $p$ prime and $p > n$': '$\forall n \; \exists p$: $p$ asal ve $p > n$'
+'let $n \in \mathbb{N}$, $m = n! + 1$': '$n \in \mathbb{N}$, $m = n! + 1$ olsun'
+'$\exists p$: $p$ prime and $p > n$': '$\exists p$: $p$ asal ve $p > n$'
+'$m$ has a prime divisor $p$': '$m$''nin bir $p$ asal böleni var'
+'$p \mid n!$ and $p \mid m$': '$p \mid n!$ ve $p \mid m$'
+'suppose $p \leq n$': '$p \leq n$ varsayalım'

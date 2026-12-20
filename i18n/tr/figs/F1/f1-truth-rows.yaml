@@ -1,0 +1,11 @@
+# The labels of figs/F1/f1-truth-rows.py in Turkish.
+'$\mathsf{T}$': '$\mathsf{D}$'
+'$\mathsf{F}$': '$\mathsf{Y}$'
+'$\mathsf{TTT}$': '$\mathsf{DDD}$'
+'$\mathsf{TTF}$': '$\mathsf{DDY}$'
+'$\mathsf{TFT}$': '$\mathsf{DYD}$'
+'$\mathsf{TFF}$': '$\mathsf{DYY}$'
+'$\mathsf{FTT}$': '$\mathsf{YDD}$'
+'$\mathsf{FTF}$': '$\mathsf{YDY}$'
+'$\mathsf{FFT}$': '$\mathsf{YYD}$'
+'$\mathsf{FFF}$': '$\mathsf{YYY}$'

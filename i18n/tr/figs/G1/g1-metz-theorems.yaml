@@ -1,0 +1,10 @@
+# The labels of figs/G1/g1-metz-theorems.py in Turkish.
+'metrizable': 'metriklenebilir'
+'regular, countable basis': 'regüler, sayılabilir taban'
+'Urysohn': 'Urysohn'
+'regular, $\sigma$-locally finite basis': 'regüler, $\sigma$-yerel sonlu taban'
+'Nagata-Smirnov': 'Nagata-Smirnov'
+'regular, $\sigma$-discrete basis': 'regüler, $\sigma$-ayrık taban'
+'Bing': 'Bing'
+'paracompact Hausdorff, locally metrizable': 'parakompakt Hausdorff, yerel metriklenebilir'
+'Smirnov': 'Smirnov'

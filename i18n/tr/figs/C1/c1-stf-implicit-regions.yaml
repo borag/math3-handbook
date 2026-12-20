@@ -1,0 +1,5 @@
+# The labels of figs/C1/c1-stf-implicit-regions.py in Turkish.
+'(a)~implicit Euler': '(a)~kapalı Euler'
+'(b)~trapezoidal rule': '(b)~yamuk kuralı'
+'(c)~Gauss, 2 stages': '(c)~Gauss, 2 aşama'
+'(d)~Radau IIA, 2 stages': '(d)~Radau IIA, 2 aşama'

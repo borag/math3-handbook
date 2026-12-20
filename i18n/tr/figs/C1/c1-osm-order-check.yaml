@@ -1,0 +1,6 @@
+# The labels of figs/C1/c1-osm-order-check.py in Turkish.
+'$\text{error}$': '$\text{hata}$'
+'$\text{Euler, implicit Euler: } 1.00, 1.00$': '$\text{Euler, kapalı Euler: } 1.00, 1.00$'
+'$\text{Heun, trapezoidal: } 2.00, 2.00$': '$\text{Heun, yamuk: } 2.00, 2.00$'
+'$\text{Heun 3: } 2.96$': '$\text{Heun 3: } 2.96$'
+'$\text{RK4: } 4.00$': '$\text{RK4: } 4.00$'

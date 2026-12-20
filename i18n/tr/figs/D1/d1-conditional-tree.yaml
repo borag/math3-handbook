@@ -1,0 +1,10 @@
+# The labels of figs/D1/d1-conditional-tree.py in Turkish.
+'start': 'baş'
+'red': 'kırmızı'
+'blue': 'mavi'
+'red, red': 'kırmızı, kırmızı'
+'red, blue': 'kırmızı, mavi'
+'blue, red': 'mavi, kırmızı'
+'blue, blue': 'mavi, mavi'
+'first ball': '1. top'
+'second ball': '2. top'

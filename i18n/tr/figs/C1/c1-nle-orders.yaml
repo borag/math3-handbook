@@ -1,0 +1,8 @@
+# The labels of figs/C1/c1-nle-orders.py in Turkish.
+'$\text{evaluations}$': '$\text{hesaplama}$'
+'$\text{bisection}$': '$\text{yarılama}$'
+'$\text{regula falsi}$': '$\text{regula falsi}$'
+'$\text{Illinois}$': '$\text{Illinois}$'
+'$\text{secant}$': '$\text{kiriş}$'
+'$\text{Newton}$': '$\text{Newton}$'
+'$\text{Brent}$': '$\text{Brent}$'

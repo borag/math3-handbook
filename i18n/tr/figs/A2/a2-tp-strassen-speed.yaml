@@ -1,0 +1,7 @@
+# The labels of figs/A2/a2-tp-strassen-speed.py in Turkish.
+'time (s)': 'süre (s)'
+'school': 'okul'
+'Strassen': 'Strassen'
+'(a)~time of one product': '(a)~bir çarpımın süresi'
+'school time / Strassen time': 'okul / Strassen süresi'
+'(b)~the ratio; above 1 Strassen wins': '(b)~oran; 1''in üstünde Strassen önde'
