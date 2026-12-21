@@ -1,7 +1,7 @@
 ---
 title: Parakompakt uzaylar
 source: content/G1-topology/10-metrization/04-metz-paracompact.md
-source_hash: "ebcb334b"
+source_hash: "ab863050"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir metrik uzayın sayılabilir bir tabanı olmak zorunda değildir, bu yüzden 
 
 ::: definition def:metz-locally-finite (Yerel sonlu aile)
 Bir $X$ uzayının alt kümelerinden oluşan $(A_i)_{i \in I}$ ailesine, $X$'in her noktasının yalnızca sonlu sayıda $i$ için $A_i$ ile kesişen bir komşuluğu varsa **yerel sonlu** (locally finite) denir.
+:::
+
+::: lean def:metz-locally-finite
 :::
 
 Sonlu bir aile yerel sonludur. $\mathbb{R}$ içinde, $n \in \mathbb{Z}$ için $[n, n + 2]$ aralıkları yerel sonlu bir aile oluşturur: $x$ noktasının $(x - 1, x + 1)$ komşuluğu bunların en çok dördüyle kesişir. $n \ge 1$ için $[1/(n+1), 1/n]$ aralıkları $(0, 1]$ içinde yerel sonlu bir aile oluşturur, ama $[0, 1]$ içinde oluşturmaz, çünkü $0$'ın her komşuluğu bunların sonsuz çoğuyla kesişir (@fig:metz-locally-finite).
@@ -32,6 +35,9 @@ $$ \overline{\bigcup_i A_i} = \bigcup_i \overline{A_i} . $$
 $A_i$ ile kesişmeyen bir açık küme $\overline{A_i}$ ile de kesişmez. Her noktanın sonlu sayıda $A_i$ kümesiyle kesişen bir açık komşuluğu vardır, bu yüzden sonlu sayıda $\overline{A_i}$ kümesiyle kesişir. $\supseteq$ kapsaması, her $\overline{A_i}$ kümesi kapalı $\overline{\bigcup_i A_i}$ kümesinin içinde olduğu için doğrudur. $x \notin \bigcup_i \overline{A_i}$ olsun. Yalnızca $A_{i_1}, \dots, A_{i_k}$ ile kesişen bir açık $W \ni x$ alın. O zaman $W \setminus (\overline{A_{i_1}} \cup \dots \cup \overline{A_{i_k}})$, $x$'i içeren ve hiçbir $A_i$ ile kesişmeyen bir açık kümedir. Yani $x \notin \overline{\bigcup_i A_i}$ olur.
 :::
 
+::: lean lem:metz-closure-union
+:::
+
 $[0, 1]$ içinde $1/n$ noktaları yerel sonlu olmayan bir kapalı küme ailesi oluşturur ve birleşimleri kapalı değildir. Yani teorem bu koşulu gerektirir.
 
 ## İnceltmeler ve parakompaktlık
@@ -40,8 +46,14 @@ $[0, 1]$ içinde $1/n$ noktaları yerel sonlu olmayan bir kapalı küme ailesi o
 $\mathcal{U}$ ve $\mathcal{V}$, $X$'in örtüleri olsun. $\mathcal{V}$'nin her kümesi $\mathcal{U}$'nun bir kümesinin içinde yer alıyorsa $\mathcal{V}$, $\mathcal{U}$'nun bir *inceltmesidir* (refinement). Kümeleri açıksa ona açık inceltme denir.
 :::
 
+::: lean def:metz-refinement
+:::
+
 ::: definition def:metz-paracompact (Parakompakt uzay)
 $X$ uzayının her açık örtüsünün yerel sonlu bir açık inceltmesi varsa $X$ uzayına **parakompakt** (paracompact) denir.
+:::
+
+::: lean def:metz-paracompact
 :::
 
 Bazı kitaplar, aralarında Engelking de var, Hausdorff özelliğini tanıma koyar. Biz Mathlib gibi onu tanımın dışında tutarız ve ona ihtiyaç duyan teoremlere ekleriz. Bir alt örtü bir inceltmedir, bu yüzden kompakt bir uzay parakompakttır. Ayrık bir uzay parakompakttır: noktalarından oluşan örtü her örtüyü inceltir ve yerel sonludur.
@@ -66,10 +78,16 @@ Parakompakt bir Hausdorff uzayı normaldir.
 Normallik için, $x$ yerine $C$ ile ayrık kapalı bir $D$ kümesiyle aynı argümanı tekrarlayın. Her $y \in C$ için @prop:sax-regular-nbhd, $\overline{U_y} \cap D = \emptyset$ olan bir açık $U_y \ni y$ verir. Aynı adımlar, $\overline{W} \cap D = \emptyset$ olan bir açık $W \supseteq C$ verir.
 :::
 
+::: lean thm:metz-paracompact-normal
+:::
+
 Bölüm 7, normal bir uzayın sonlu açık örtüleri için birimin ayrışımlarını kurdu. Parakompaktlık bunları bütün açık örtüler için verir. $X \to [0, 1]$ sürekli fonksiyonlarından oluşan bir $(\varphi_i)_{i \in I}$ ailesi, $\operatorname{supp} \varphi_i$ destekleri yerel sonlu bir aile oluşturuyorsa ve her $x$ için $\sum_i \varphi_i(x) = 1$ ise bu aileye bir birimin ayrışımı denir. Her noktanın yakınında toplamın yalnızca sonlu sayıda terimi sıfırdan farklıdır, bu yüzden toplam sürekli bir fonksiyondur. Her $i$ için $\operatorname{supp} \varphi_i \subseteq U_i$ ise aile bir $(U_i)_{i \in I}$ açık örtüsüne bağlıdır.
 
 ::: theorem thm:metz-partition (Parakompakt uzaylarda birimin ayrışımları)
 $X$ parakompakt bir Hausdorff uzayı ve $(U_i)_{i \in I}$ bir açık örtü olsun. O zaman $(U_i)$ örtüsüne bağlı bir $(\varphi_i)_{i \in I}$ birimin ayrışımı vardır.
+:::
+
+::: lean thm:metz-partition
 :::
 
 İspat, @thm:ury-partition ispatını izler; sonlu örtüler için olan daraltma lemması yerine yerel sonlu örtüler için bir küçültme lemması kullanılır. Bunu @exr:metz-partition alıştırması istiyor. Bu biçimde birimin ayrışımları, bir manifold üzerindeki yerel nesneleri, örneğin teğet uzaylardaki metrikleri ya da bir denklemin yerel çözümlerini, global nesnelere yapıştırır.
@@ -100,6 +118,9 @@ Aile yerel sonludur. $x \in X$ olsun. $x \in V_{\alpha, n}$ olacak şekilde $\al
 (b) $i < n + j$ olsun ve $\beta < \gamma$ olsun (@fig:metz-rudin). $c$ ve $c'$, sırasıyla $\beta$ ve $\gamma$ için $i$ rankında merkezler olsun. 1. koşul gereğince $c' \notin U_\beta$ ve 3. koşul gereğince $B(c, 3 \cdot 2^{-i}) \subseteq U_\beta$ olur. Yani $d(c, c') \ge 3 \cdot 2^{-i}$ olur ve $B(c, 2^{-i})$ içindeki her noktanın $B(c', 2^{-i})$ içindeki her noktaya uzaklığı $2^{-i}$'den büyüktür. O zaman $V_{\beta, i}$ içindeki her noktanın $V_{\gamma, i}$ içindeki her noktaya uzaklığı $2^{-i}$'den büyüktür. $B(x, \varepsilon)$ içindeki iki noktanın uzaklığı $2 \varepsilon$ sayısından küçüktür ve $2 \varepsilon \le 2^{-i}$ olur. Yani $B(x, \varepsilon)$, en çok bir $\beta$ için $V_{\beta, i}$ ile kesişir.
 
 (a) ve (b) gereğince $B(x, \varepsilon)$, $1$'den $n + j - 1$'e kadar her $i$ için en çok bir küme ile kesişir ve başka hiçbiriyle kesişmez.
+:::
+
+::: lean thm:metz-stone
 :::
 
 ::: figure fig:metz-rudin {fig=g1-metz-rudin width=0.85}

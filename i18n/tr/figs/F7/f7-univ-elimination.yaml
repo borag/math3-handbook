@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-univ-elimination.py in Turkish.
+'proposition': 'önerme'
+'constructors': 'kurucular'
+'data, not an index': 'veri, indis değil'
+'eliminates into': 'elendiği yer'
+'none': 'yok'
+'every sort': 'her sıra'
+'$\mathrm{Prop}$ only': 'yalnız $\mathrm{Prop}$'
+'$\mathrm{val} : \alpha$': '$\mathrm{val} : \alpha$'

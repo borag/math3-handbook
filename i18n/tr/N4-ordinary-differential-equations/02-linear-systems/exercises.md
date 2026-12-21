@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/02-linear-systems/exercises.md
-source_hash: "9c69bf23"
+source_hash: "f0ab5397"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,4 +84,7 @@ Elemanları $[-2, 2]$ aralığında düzgün dağılan $25$ rastgele $2 \times 2
 
 ::: exercise exr:lsys-lean {level=2 lean=true}
 Mathlib ile Lean'de matris üsteli `NormedSpace.exp` ile gösterilir. `Matrix.exp_diagonal` kullanarak sıfır $2 \times 2$ matrisinin üstelinin birim matris olduğunu ve köşegen bir matrisin üstelinin üstellerden oluşan köşegen matris olduğunu ispatlayın. Sonra `Real.exp` ile $\operatorname{diag}(a, b)$ durumunu yazın.
+:::
+
+::: lean exr:lsys-lean
 :::

@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-pnp-oracles.py in Turkish.
+'oracle machine $M$': 'kâhinli makine $M$'
+'query tape: $w$': 'sorgu şeridi: $w$'
+'$B$, built in stages': '$B$: aşamalı inşa'
+'yes, no': 'evet, hayır'
+'one query settles': 'tek sorgu yeter'
+'an exponential run': 'üstel bir çalışma'
+'the witness hides': 'tanık saklanır'
+'among $2^n$ words': '$2^n$ kelime içinde'

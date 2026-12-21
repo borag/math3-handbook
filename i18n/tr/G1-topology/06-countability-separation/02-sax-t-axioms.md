@@ -1,7 +1,7 @@
 ---
 title: Ayrılma aksiyomları
 source: content/G1-topology/06-countability-separation/02-sax-t-axioms.md
-source_hash: "7e9b6b9a"
+source_hash: "0b65047b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Bölüm 5, bir Hausdorff uzayını iki noktanın ayrılmasıyla tanımladı (@de
 Bir $X$ uzayında birbirinden farklı her iki nokta için, bu noktalardan birini içeren ve diğerini içermeyen bir açık küme varsa $X$ uzayına **$T_0$ uzayı** ($T_0$ space) denir.
 :::
 
+::: lean def:sax-t0
+:::
+
 ::: definition def:sax-t1 ($T_1$ uzayı)
 Bir $X$ uzayında birbirinden farklı her $x$ ve $y$ noktası için $x$'i içeren ve $y$'yi içermeyen bir açık küme varsa $X$ uzayına **$T_1$ uzayı** ($T_1$ space) denir.
+:::
+
+::: lean def:sax-t1
 :::
 
 Bir $T_0$ uzayında bir açık küme iki noktayı birbirinden ayırır ama açık kümenin hangi noktayı içereceğini seçemeyiz. Bir $T_1$ uzayında seçebiliriz. Hausdorff uzayları $T_1$ uzaylarıdır. Aksiyomun sonraki biçimi en çok kullandığımız biçimdir.
@@ -26,14 +32,23 @@ Bir $X$ uzayı için şu önermeler denktir.
 3. $X$'in her sonlu alt kümesi kapalıdır.
 :::
 
+::: lean prop:sax-t1-closed
+:::
+
 İspat, @exr:sax-t1-closed-proof alıştırmasıdır. Daha güçlü aksiyomlar bir noktayı bir kapalı kümeden ya da iki kapalı kümeyi birbirinden ayırır.
 
 ::: definition def:sax-regular (Regüler uzay)
 Her $F$ kapalı kümesi ve her $x \notin F$ noktası için ayrık $U \supseteq F$ ve $V \ni x$ açık kümeleri varsa bir $X$ $T_1$ uzayına **regüler uzay** (regular space) denir.
 :::
 
+::: lean def:sax-regular
+:::
+
 ::: definition def:sax-normal (Normal uzay)
 Ayrık her iki $F$ ve $G$ kapalı kümesi için ayrık $U \supseteq F$ ve $V \supseteq G$ açık kümeleri varsa bir $X$ $T_1$ uzayına **normal uzay** (normal space) denir.
+:::
+
+::: lean def:sax-normal
 :::
 
 @prop:sax-t1-closed gereğince bir $T_1$ uzayının noktaları kapalı kümelerdir. Bu yüzden her normal uzay regülerdir ve her regüler uzay bir Hausdorff uzayıdır. Bazı kitaplar regüler uzaylara $T_3$ uzayı, normal uzaylara $T_4$ uzayı der. Diğerleri ve Mathlib, regüler ve normal tanımlarından $T_1$ koşulunu çıkarır. O zaman $T_3$ ve $T_4$, $T_1$ eklenmiş regüler ve normal anlamına gelir. $T_1$ olmadan aşikâr uzay normal olurdu, bu yüzden iki tanımda da $T_1$'i tutuyoruz. @fig:sax-ladder bu bölümün aksiyomları arasındaki gerektirmeleri gösterir.
@@ -64,6 +79,9 @@ $X$ bir $T_1$ uzayı olsun.
 
 ::: proof
 Madde 1'i ispatlıyoruz; madde 2'nin ispatı, $x$ yerine $F$ konarak aynıdır. $X$ regüler olsun ve $U$ açık olmak üzere $x \in U$ olsun. $X \setminus U$ kümesi kapalıdır ve $x$'i içermez, bu yüzden ayrık $W \supseteq X \setminus U$ ve $V \ni x$ açık kümeleri vardır. O zaman $V \subseteq X \setminus W$ olur ve $X \setminus W$ kapalıdır, bu yüzden $\overline{V} \subseteq X \setminus W \subseteq U$ olur. Tersine, $F$ kapalı ve $x \notin F$ olsun. Koşulu $U = X \setminus F$ için uygulayın. O zaman $V$ ve $X \setminus \overline{V}$ ayrık açık kümelerdir ve $x \in V$, $F \subseteq X \setminus \overline{V}$ olur.
+:::
+
+::: lean prop:sax-regular-nbhd
 :::
 
 ::: figure fig:sax-regular {fig=g1-sax-regular width=0.8}

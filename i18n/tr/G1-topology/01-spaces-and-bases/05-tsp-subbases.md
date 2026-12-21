@@ -1,7 +1,7 @@
 ---
 title: Alt tabanlar ve sıralama topolojileri
 source: content/G1-topology/01-spaces-and-bases/05-tsp-subbases.md
-source_hash: "4d33168c"
+source_hash: "b0bc23cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir tabanın kesişim kuralına uyması gerekir. Bir alt tabanın buna uyması g
 Bir $X$ kümesi üzerinde bir **alt taban** (subbasis), $X$'in alt kümelerinden oluşan bir $\mathcal{S}$ ailesidir. $\mathcal{S}$'nin ürettiği topoloji, $\mathcal{S}$'nin üyelerinin $k \ge 0$ için $S_1 \cap \dots \cap S_k$ biçimindeki sonlu kesişimlerinden oluşan $\mathcal{B}$ ailesinin ürettiği topolojidir. $k = 0$ için boş kesişim $X$'tir.
 :::
 
+::: lean def:tsp-subbasis
+:::
+
 ::: proposition prop:tsp-subbasis-generates (Alt tabanlar topoloji üretir)
 $\mathcal{S}$'nin üyelerinin sonlu kesişimlerinden oluşan $\mathcal{B}$ ailesi bir tabandır. Bu ailenin ürettiği topoloji, $X$ üzerinde $\mathcal{S}$'yi içeren en kaba topolojidir.
 :::
@@ -20,8 +23,14 @@ $\mathcal{S}$'nin üyelerinin sonlu kesişimlerinden oluşan $\mathcal{B}$ ailes
 Taban tanımındaki özellik 1 sağlanır, çünkü $X \in \mathcal{B}$. İki sonlu kesişimin kesişimi de bir sonlu kesişimdir, bu yüzden özellik 2 $B_3 = B_1 \cap B_2$ ile sağlanır. $\mathcal{S}$'yi içeren bir topoloji, üyelerinin her sonlu kesişimini ve bunların her birleşimini de içerir. @thm:tsp-basis-criterion gereğince bu birleşimler, üretilen topolojinin açık kümeleridir.
 :::
 
+::: lean prop:tsp-subbasis-generates
+:::
+
 ::: definition def:tsp-order-topology (Sıralama topolojisi)
 $X$, tam sıralaması $<$ olan ve en az iki noktası bulunan bir küme olsun. $X$ üzerindeki **sıralama topolojisi** (order topology), $a, b \in X$ için $(a, \to) = \{x : x > a\}$ ve $(\leftarrow, b) = \{x : x < b\}$ açık ışınlarından oluşan alt tabanın ürettiği topolojidir.
+:::
+
+::: lean def:tsp-order-topology
 :::
 
 Sonlu kesişimlerden oluşan taban; ışınları, $X$'i ve $(a, b)$ açık aralıklarını içerir. $X$'in bir en küçük elemanı $m$ varsa $[m, b) = (\leftarrow, b)$ aralıkları açıktır. $\mathbb{R}$ üzerinde açık aralıklar bir tabandır, bu yüzden sıralama topolojisi standart topolojidir. $\mathbb{Z}$ üzerinde her $\{n\} = (n - 1, n + 1)$ açıktır, bu yüzden sıralama topolojisi ayrıktır.

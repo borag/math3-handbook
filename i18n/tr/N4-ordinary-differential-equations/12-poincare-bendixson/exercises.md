@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/exercises.md
-source_hash: "f9264b91"
+source_hash: "f8f0e63f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ $a$ irrasyonel olsun ve $\{ t \}$, $t$ sayısının kesirli kısmını göstersi
 
 ::: exercise exr:pbt-lean {level=2 lean=true}
 Lean'de, $r(t) = 1$ sabit fonksiyonunun $r' = r(1 - r^2)$ denklemini çözdüğünü, alanın değeri için `norm_num` ve `hasDerivAt_const` kullanarak ispatlayın. Sonra, bir topolojik uzay üzerindeki $\varphi \colon \mathbb{R} \to \alpha \to \alpha$ akışının bir $\mathbf{p}$ sabit noktasının, Mathlib'in `omegaLimit atTop ϕ {p}` biçimindeki kendi $\omega$-limit kümesinde bulunduğunu ispatlayın.
+:::
+
+::: lean exr:pbt-lean
 :::
 
 ::: exercise exr:pbt-semistable {level=3}

@@ -174,6 +174,9 @@
 <path clip-rule="nonzero" d="M 209 0.08 L 226 0.08 L 226 13 L 209 13 Z M 209 0.08 "/>
 </clipPath>
 </defs>
+<path fill="#dfdfef" d="M 11.45 120.7 L 83.41 120.7 L 83.41 93.09 L 11.45 93.09 Z M 11.45 120.7 "/>
+<path fill="#c0c0df" d="M 11.45 120.7 L 47.43 120.7 L 47.43 65.52 L 11.45 65.52 Z M 11.45 120.7 "/>
+<path fill="#a0a0d0" d="M 11.45 120.7 L 29.45 120.7 L 29.45 10.32 L 11.45 10.32 Z M 11.45 120.7 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 14.03 -118.55 L 167.05 -118.55 " transform="matrix(0.999, 0, 0, -0.999, -2.562, 2.312)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.999, 0, 0, -0.999, 162.702, 120.695)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 14.03 -118.55 L 14.03 -2.58 " transform="matrix(0.999, 0, 0, -0.999, -2.562, 2.312)"/>
@@ -181,9 +184,6 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.999, -0.999, 0, 11.45, 6.441)"/>
 </g>
-<path fill="#dfdfef" d="M 11.45 120.7 L 83.41 120.7 L 83.41 93.09 L 11.45 93.09 Z M 11.45 120.7 "/>
-<path fill="#c0c0df" d="M 11.45 120.7 L 47.43 120.7 L 47.43 65.52 L 11.45 65.52 Z M 11.45 120.7 "/>
-<path fill="#a0a0d0" d="M 11.45 120.7 L 29.45 120.7 L 29.45 10.32 L 11.45 10.32 Z M 11.45 120.7 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 32.06 -120.05 L 32.06 -117.04 " transform="matrix(0.999, 0, 0, -0.999, -2.562, 2.312)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 50.06 -120.05 L 50.06 -117.04 " transform="matrix(0.999, 0, 0, -0.999, -2.562, 2.312)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 86.09 -120.05 L 86.09 -117.04 " transform="matrix(0.999, 0, 0, -0.999, -2.562, 2.312)"/>

@@ -258,6 +258,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-1" x="125.875" y="129.651"/>
 </g>
+<path fill="#f4e5da" d="M 222.73 71.52 L 361.17 71.52 L 361.17 54.21 L 222.73 54.21 Z M 222.73 71.52 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 228.62 -104.15 L 365.05 -104.15 " transform="matrix(0.998, 0, 0, -0.998, -5.371, 2.258)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.998, 0, 0, -0.998, 357.296, 106.167)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 228.62 -104.15 L 228.62 -2.58 " transform="matrix(0.998, 0, 0, -0.998, -5.371, 2.258)"/>
@@ -265,7 +266,6 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.998, -0.998, 0, 222.725, 6.383)"/>
 </g>
-<path fill="#f4e5da" d="M 222.73 71.52 L 361.17 71.52 L 361.17 54.21 L 222.73 54.21 Z M 222.73 71.52 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 242.51 -105.65 L 242.51 -102.64 " transform="matrix(0.998, 0, 0, -0.998, -5.371, 2.258)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 270.26 -105.65 L 270.26 -102.64 " transform="matrix(0.998, 0, 0, -0.998, -5.371, 2.258)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 297.98 -105.65 L 297.98 -102.64 " transform="matrix(0.998, 0, 0, -0.998, -5.371, 2.258)"/>

@@ -1,7 +1,7 @@
 ---
 title: Kompaktlığın diğer biçimleri
 source: content/G1-topology/05-compact-spaces/04-tcpt-variants.md
-source_hash: "4bb7d05b"
+source_hash: "cb17129b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Metrik uzaylar için N3, örtülerle kompaktlık ile dizilerle kompaktlığın d
 Bir $X$ topolojik uzayının her sonsuz alt kümesinin $X$ içinde bir yığılma noktası varsa $X$ uzayına **yığılma noktası kompakt** (limit point compact) denir.
 :::
 
+::: lean def:tcpt-limit-point-compact
+:::
+
 ::: definition def:tcpt-countably-compact (Sayılabilir kompakt uzay)
 Bir $X$ topolojik uzayının her sayılabilir açık örtüsünün sonlu bir alt örtüsü varsa $X$ uzayına **sayılabilir kompakt** (countably compact) denir.
+:::
+
+::: lean def:tcpt-countably-compact
 :::
 
 @def:cpt-sequentially-compact tanımındaki gibi, bir uzaydaki her dizinin yakınsak bir alt dizisi varsa uzay dizisel kompakttır; burada yakınsama @def:tsp-convergence anlamındadır.
@@ -32,6 +38,9 @@ $X$ bir topolojik uzay olsun.
 2. $A$, yığılma noktası olmayan sonsuz bir küme olsun. $A$'nın $b_1, b_2, \dots$ farklı noktalarını alın ve $B$ bunların kümesi olsun. O zaman $B$'nin de yığılma noktası yoktur, yani $B$ kapalıdır ve her $b_n$ için $V_n \cap B = \{ b_n \}$ olan açık bir $V_n$ kümesi vardır. $X \setminus B$ ve $V_1, V_2, \dots$ kümeleri sayılabilir bir açık örtü oluşturur ve bunun hiçbir sonlu parçası $B$'yi örtmez.
 3. $U_1, U_2, \dots$ sonlu alt örtüsü olmayan bir açık örtü olsun ve daha önceki gibi $x_n \notin U_1 \cup \dots \cup U_n$ seçin. Her nokta bir $U_N$ içindedir ve o zaman her $n \ge N$ için $x_n$'den farklıdır. Yani hiçbir nokta sonsuz sayıda terime eşit değildir ve $x_n$ noktalarının $A$ kümesi sonsuzdur. $x$, $A$'nın bir yığılma noktası olsun ve $x \in U_N$ olacak şekilde $N$ alın. $F = \{ x_1, \dots, x_{N - 1} \} \setminus \{ x \}$ sonlu kümesi kapalıdır, çünkü bir Hausdorff uzayında noktalar kapalıdır. Böylece $U_N \setminus F$, $x$ çevresinde açık bir kümedir ve $x$ dışında $A$'nın hiçbir noktasını içermez. Bu, $A$'nın bir yığılma noktası için mümkün değildir.
 4. @thm:cpt-sequential-equivalence teoremi ile madde 1 ve 2 gereğince yığılma noktası kompakt bir metrik uzayın dizisel kompakt olduğunu göstermek yeter. Bir dizi bir değeri sonsuz kez alıyorsa sabit bir alt dizisi vardır. Almıyorsa değerler kümesi sonsuzdur ve bir $x$ yığılma noktası vardır. Her $B(x, 1/k)$ yuvarı sonsuz sayıda terim içerir, bu yüzden $d(x_{n_k}, x) < 1/k$ olacak şekilde $n_1 < n_2 < \cdots$ seçebiliriz.
+:::
+
+::: lean thm:tcpt-variants
 :::
 
 @fig:tcpt-variants dört biçimi teoremin oklarıyla ve geçersiz olan her okun üzerinde bir örnekle gösteriyor. $Y = \{ a, b \}$ kümesine aşikâr topolojiyi verin ve $X = \mathbb{N} \times Y$ olsun. $X$'in boş olmayan her alt kümesinin bir yığılma noktası vardır: $(n, b)$ noktası, $(n, a)$ içeren her kümenin yığılma noktasıdır ve $(n, a)$ noktası, $(n, b)$ içeren her kümenin yığılma noktasıdır. Ama $\{ n \} \times Y$ kümeleri, sonlu alt örtüsü olmayan sayılabilir bir açık örtü oluşturur. Yani $X$ yığılma noktası kompakttır ama sayılabilir kompakt değildir. Madde 3, böyle bir örneğin bir Hausdorff uzayı olamayacağını gösterir.

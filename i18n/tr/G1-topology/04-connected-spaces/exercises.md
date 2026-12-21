@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/04-connected-spaces/exercises.md
-source_hash: "90b8932e"
+source_hash: "734ba2cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Mathlib'de bir `s` kümesi, `IsConnected s` sağlandığında bağlantılıdır.
 
 1. Bağlantılı bir kümenin sürekli bir dönüşüm altındaki görüntüsü bağlantılıdır.
 2. Her `i` için `s i`, `X i` uzayının bağlantılı bir alt kümesi olsun. O zaman `Set.univ.pi s` çarpım kümesi bağlantılıdır.
+:::
+
+::: lean exr:tcon-lean
 :::
 
 ::: exercise exr:tcon-products-proof {level=3}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.14pt" height="152.75pt" viewBox="0 0 272.14 152.75">
 <!-- figure s21-bay-tree from figs/S21/s21-bay-tree.py, function tree; fig:bay-tree -->
-<metadata id="m3-figure">{"name": "s21-bay-tree", "source": "figs/S21/s21-bay-tree.py", "function": "tree", "labels": ["fig:bay-tree"], "sha256": "fbcd4be73c34271f956fe74e030a9bb9741e6296a5c2f13faf4c66598fa93d98", "alt": "A tree that grows to the right. The root is 10 000 people. One branch, marked 1 percent, goes to 100 ill people, and the other, marked 99 percent, goes to 9900 healthy people. From the 100 ill people, a branch marked 90 percent goes to 90 positive and a branch marked 10 percent goes to 10 negative. From the 9900 healthy people, a branch marked 5 percent goes to 495 positive and a branch marked 95 percent goes to 9405 negative. The two positive leaves are marked."}</metadata>
+<metadata id="m3-figure">{"name": "s21-bay-tree", "source": "figs/S21/s21-bay-tree.py", "function": "tree", "labels": ["fig:bay-tree"], "sha256": "0672fde7c0f276e0434559cdc956ca8532584b8f2801a68e50f9df16580aee51", "alt": "A tree that grows to the right. The root is 10 000 people. One branch, marked 1 percent, goes to 100 ill people, and the other, marked 99 percent, goes to 9900 healthy people. From the 100 ill people, a branch marked 90 percent goes to 90 positive and a branch marked 10 percent goes to 10 negative. From the 9900 healthy people, a branch marked 5 percent goes to 495 positive and a branch marked 95 percent goes to 9405 negative. The two positive leaves are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,16 +120,16 @@
 <use xlink:href="#glyph-0-1" x="19.573" y="78.628"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="108.223" y="25.214"/>
-<use xlink:href="#glyph-1-1" x="112.379" y="25.214"/>
-<use xlink:href="#glyph-1-1" x="116.535" y="25.214"/>
+<use xlink:href="#glyph-1-0" x="87.221" y="26.174"/>
+<use xlink:href="#glyph-1-1" x="91.377" y="26.174"/>
+<use xlink:href="#glyph-1-1" x="95.534" y="26.174"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="122.926" y="25.214"/>
-<use xlink:href="#glyph-2-1" x="127.735" y="25.214"/>
-<use xlink:href="#glyph-2-2" x="131.819" y="25.214"/>
-<use xlink:href="#glyph-2-3" x="135.305" y="25.214"/>
-<use xlink:href="#glyph-2-1" x="138.13" y="25.214"/>
+<use xlink:href="#glyph-2-0" x="101.924" y="26.174"/>
+<use xlink:href="#glyph-2-1" x="106.733" y="26.174"/>
+<use xlink:href="#glyph-2-2" x="110.818" y="26.174"/>
+<use xlink:href="#glyph-2-3" x="114.304" y="26.174"/>
+<use xlink:href="#glyph-2-1" x="117.128" y="26.174"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="64.194" y="49.933"/>
@@ -174,22 +174,22 @@
 <use xlink:href="#glyph-3-5" x="256.636" y="55.07"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="101.954" y="133.396"/>
+<use xlink:href="#glyph-1-2" x="74.684" y="132.435"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="107.594" y="133.396"/>
-<use xlink:href="#glyph-1-1" x="111.75" y="133.396"/>
-<use xlink:href="#glyph-1-1" x="115.906" y="133.396"/>
+<use xlink:href="#glyph-1-2" x="80.324" y="132.435"/>
+<use xlink:href="#glyph-1-1" x="84.48" y="132.435"/>
+<use xlink:href="#glyph-1-1" x="88.636" y="132.435"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="122.303" y="133.396"/>
-<use xlink:href="#glyph-2-1" x="125.789" y="133.396"/>
-<use xlink:href="#glyph-2-4" x="129.874" y="133.396"/>
-<use xlink:href="#glyph-2-5" x="134.343" y="133.396"/>
-<use xlink:href="#glyph-2-6" x="136.703" y="133.396"/>
-<use xlink:href="#glyph-2-7" x="139.125" y="133.396"/>
-<use xlink:href="#glyph-2-5" x="143.701" y="133.396"/>
-<use xlink:href="#glyph-2-6" x="146.061" y="133.396"/>
+<use xlink:href="#glyph-2-2" x="95.033" y="132.435"/>
+<use xlink:href="#glyph-2-1" x="98.519" y="132.435"/>
+<use xlink:href="#glyph-2-4" x="102.604" y="132.435"/>
+<use xlink:href="#glyph-2-5" x="107.073" y="132.435"/>
+<use xlink:href="#glyph-2-6" x="109.432" y="132.435"/>
+<use xlink:href="#glyph-2-7" x="111.855" y="132.435"/>
+<use xlink:href="#glyph-2-5" x="116.431" y="132.435"/>
+<use xlink:href="#glyph-2-6" x="118.791" y="132.435"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="60.499" y="107.306"/>

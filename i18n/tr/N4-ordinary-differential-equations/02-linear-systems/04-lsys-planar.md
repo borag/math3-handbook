@@ -1,7 +1,7 @@
 ---
 title: Düzlemde doğrusal sistemler
 source: content/N4-ordinary-differential-equations/02-linear-systems/04-lsys-planar.md
-source_hash: "9e3a5642"
+source_hash: "cd78113e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\lambda_1$ ve $\lambda_2$, $A$'nın özdeğerleri olsun ve $\det A = \lambda_1 
 Özdeğerler gerçek ve $\lambda_1 < 0 < \lambda_2$ ise, $\mathbf{x}' = A\mathbf{x}$ sisteminin $\mathbf{0}$ denge noktası bir **eyer**dir (saddle).
 :::
 
+::: lean def:lsys-saddle
+:::
+
 Bir eyer için $\mathbf{v}_1$ ve $\mathbf{v}_2$ özvektörler olsun. $\mathbf{v}_1$ doğrusu üzerindeki çözümler $\mathbf{0}$'a gider, $\mathbf{v}_2$ doğrusu üzerindekiler ondan uzaklaşır. $\mathbf{x} = y_1 \mathbf{v}_1 + y_2 \mathbf{v}_2$ koordinatlarında çözümler $y_1 = c_1 e^{\lambda_1 t}$ ve $y_2 = c_2 e^{\lambda_2 t}$ olur. Bu yüzden $|y_1|^{\lambda_2} |y_2|^{-\lambda_1} = |c_1|^{\lambda_2} |c_2|^{-\lambda_1}$ her çözüm boyunca sabittir. İki doğrunun dışındaki yörüngeler hiperbole benzeyen eğrilerdir: $\mathbf{v}_1$ doğrusu boyunca gelir, $\mathbf{v}_2$ doğrusu boyunca ayrılırlar. @fig:lsys-saddle bunları gösteriyor.
 
 ::: figure fig:lsys-saddle {fig=n4-lsys-saddle width=0.55}
@@ -26,6 +29,9 @@ $A = \begin{bmatrix} 1 & 1 \\ 4 & 1 \end{bmatrix}$ ve özdeğerleri $3$ ile $-1$
 
 ::: definition def:lsys-node (Düğüm)
 Özdeğerler gerçek ve aynı işaretliyse $\mathbf{0}$ denge noktası bir **düğüm**dür (node). İkisi de negatifse kararlı düğüm, ikisi de pozitifse kararsız düğümdür. $\lambda_1 = \lambda_2$ olan bir düğüm, $A = \lambda_1 I$ ise [yıldız düğüm]{.idx}, değilse [dejenere düğüm]{.idx} olur.
+:::
+
+::: lean def:lsys-node
 :::
 
 $\lambda_1 < \lambda_2 < 0$ olan ve özvektörleri $\mathbf{v}_1$ ile $\mathbf{v}_2$ olan kararlı bir düğüm alın. $c_1 e^{\lambda_1 t}\mathbf{v}_1 + c_2 e^{\lambda_2 t}\mathbf{v}_2$ çözümünde iki terim de sönümlenir ve birincisi daha hızlı sönümlenir. $c_2 \ne 0$ ise şunu buluruz:
@@ -40,8 +46,14 @@ yani çözüm $\mathbf{0}$'a, daha yavaş sönümlenmenin özvektörü olan $\ma
 Özdeğerler $b \ne 0$ ve $a \ne 0$ olmak üzere $a \pm ib$ ise $\mathbf{0}$ denge noktası bir **odak**tır (focus) ya da spiral noktadır. $a < 0$ ise kararlı, $a > 0$ ise kararsızdır.
 :::
 
+::: lean def:lsys-focus
+:::
+
 ::: definition def:lsys-center (Merkez)
 Özdeğerler $b \ne 0$ için $\pm ib$ ise $\mathbf{0}$ denge noktası bir **merkez**dir (center).
+:::
+
+::: lean def:lsys-center
 :::
 
 @prop:lsys-real-pair gereğince, $(\mathbf{u}, \mathbf{w})$ tabanının koordinatlarında her çözüm, $e^{at}$ ile $b$ açısal hızlı bir dönmenin çarpımıdır. Bu koordinatlarda bir odağın yörüngeleri $r = r_0 e^{-(a/b)\theta}$ logaritmik spiralleridir ve bir merkezin yörüngeleri çemberlerdir. Asıl koordinatlarda çemberler elipse dönüşür ve spiraller bozulur; @fig:lsys-spirals içindeki resim bunu gösterir. Bir spiral yine de $\mathbf{0}$'ın etrafında sonsuz kez dolanır ve bir elips yine kapalı bir yörüngedir: bir merkezin her çözümü $2\pi/b$ periyoduyla periyodiktir.
@@ -73,6 +85,9 @@ $A$, $T = \operatorname{tr} A$ ve $D = \det A \ne 0$ olan gerçek bir $2 \times 
 
 ::: proof
 Özdeğerlerin çarpımı $D$, toplamı $T$'dir. $T^2/4 - D \ge 0$ ise @eq:lsys-eigen-td gereğince özdeğerler gerçektir. O zaman $D < 0$ zıt işaret, yani eyer demektir. $D > 0$ ise aynı işaret, yani bir düğüm demektir ve işareti $T$'nin işaretidir. Özdeğerler ancak ve ancak $D = T^2/4$ ise eşittir. $T^2/4 - D < 0$ ise $D > 0$'dır ve özdeğerler $b \ne 0$ için $T/2 \pm ib$ olur: $T \ne 0$ ise odak, $T = 0$ ise merkez, $T < 0$ iken kararlı. Bu durumlar $D \ne 0$ olan bütün $(T, D)$ noktalarını kapsar. Son önerme @cor:dyn-trace-det sonucudur. Bu önerme yukarıdaki betimlemelerden de çıkar, çünkü çözümler kararlı düğümler ve odaklar için $\mathbf{0}$'a yakınsar, eyerler, kararsız türler ve merkezler için yakınsamaz.
+:::
+
+::: lean thm:lsys-classification
 :::
 
 @fig:lsys-trace-det sınıflandırmayı çiziyor. $D = 0$ doğrusu ve $D = T^2/4$ parabolü düzlemi bölgelere ayırır ve pozitif $D$ ekseni merkezleri taşır.

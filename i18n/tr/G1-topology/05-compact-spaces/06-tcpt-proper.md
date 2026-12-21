@@ -1,7 +1,7 @@
 ---
 title: Has dönüşümler
 source: content/G1-topology/05-compact-spaces/06-tcpt-proper.md
-source_hash: "3c3169ee"
+source_hash: "4227594a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Sürekli bir dönüşüm kompakt kümeleri kompakt kümelere gönderir. Bazı d�
 
 ::: definition def:tcpt-proper (Has dönüşüm)
 Her $K \subseteq Y$ kompakt kümesi için $f^{-1}(K)$ kompakt ise, sürekli bir $f \colon X \to Y$ dönüşümüne **has dönüşüm** (proper map) denir.
+:::
+
+::: lean def:tcpt-proper
 :::
 
 Bazı örnekler:
@@ -31,6 +34,9 @@ $f \colon X \to Y$ has olsun ve $Y$ yerel kompakt bir Hausdorff uzayı olsun. O 
 
 ::: proof
 $C \subseteq X$ kapalı olsun ve $y$, $f(C)$ kümesinin kapanışında bir nokta olsun. $y \in U \subseteq K$ olacak biçimde $U$ açık ve $K$ kompakt alın. $C \cap f^{-1}(K)$ kümesi kompakt $f^{-1}(K)$ kümesi içinde kapalıdır, bu yüzden kompakttır. Görüntüsü $f(C) \cap K$ kompakttır, bu yüzden $Y$ içinde kapalıdır. $y$ noktasını içeren her $W$ açık kümesi, $y$ noktasını içeren $W \cap U$ açık kümesini verir. Bu küme $f(C)$ ile $K$ içinde bir noktada kesişir. Demek ki $y$, $f(C) \cap K$ kümesinin kapanışındadır ve bu kapanış $f(C) \cap K$ kümesinin kendisidir. Buradan $y \in f(C)$ olur ve $f(C)$ kapalıdır.
+:::
+
+::: lean prop:tcpt-proper-closed
 :::
 
 Bir nokta kompakt olduğundan, has bir dönüşümün $f^{-1}(y)$ lifleri kompakttır. Tersi doğru değildir. $\arctan \colon \mathbb{R} \to \mathbb{R}$ dönüşümü birebirdir, bu yüzden her lifin en çok bir noktası vardır, ama has değildir. Kapalı da değildir: görüntüsü $(-\pi/2, \pi/2)$ kapalı değildir. @exr:tcpt-closed-fibres alıştırması, lifleri kompakt olan kapalı bir dönüşümün has olduğunu gösterir. Yani güzel uzaylarda has dönüşümler, lifleri kompakt olan kapalı dönüşümlerdir.

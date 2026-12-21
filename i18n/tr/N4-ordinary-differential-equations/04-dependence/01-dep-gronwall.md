@@ -1,7 +1,7 @@
 ---
 title: Grönwall eşitsizliği
 source: content/N4-ordinary-differential-equations/04-dependence/01-dep-gronwall.md
-source_hash: "6845aad7"
+source_hash: "1a549222"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $$ w(t) \le C + \frac{\varepsilon}{L} + L \int_a^t u(s) \, ds + \varepsilon (t -
 @thm:dep-gronwall, $\alpha = C + \varepsilon/L$ sabiti ve $\beta = L$ ile $w(t) \le (C + \varepsilon/L) e^{L(t - a)}$ verir. $\varepsilon / L$ çıkarın.
 :::
 
+::: lean cor:dep-gronwall-affine
+:::
+
 Küçük bir $L$ için @eq:dep-gronwall-affine sınırı, $L = 0$ olduğunda varsayımın verdiği $C + \varepsilon (t - a)$ sınırına yakındır. Gerçekten de $L \to 0$ iken $(e^{Lx} - 1)/L \to x$ olur.
 
 ## Diferansiyel biçim
@@ -69,6 +72,9 @@ $u$, $[a, b]$ üzerinde türevlenebilir olsun ve $u'(t) \le \beta(t) u(t)$ sağl
 
 ::: proof
 $B(t) = \int_a^t \beta$ ile $e^{-B} u$ fonksiyonunun türevi $e^{-B}(u' - \beta u) \le 0$ olur. Böylece $e^{-B(t)} u(t) \le u(a)$ olur.
+:::
+
+::: lean prop:dep-gronwall-differential
 :::
 
 İntegral biçim $\beta \ge 0$ ister. $[0, 1]$ üzerinde $\beta = -1$ ve $\alpha = 1$ ile $u = \tfrac12$ sabiti $u(t) \le 1 - \int_0^t u = 1 - t/2$ eşitsizliğini sağlar. Teoremin sonucu $\tfrac12 \le e^{-t}$ olurdu ve bu $t = 1$ için yanlıştır. Diferansiyel biçim bu $u$ için uygulanmaz, çünkü $u' = 0$, $-u$'dan küçük ya da ona eşit değildir.

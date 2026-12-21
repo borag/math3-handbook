@@ -1,0 +1,8 @@
+# The labels of figs/F7/f7-tstr-canonicity.py in Turkish.
+'double 2': 'double 2'
+'Nat.succ': 'Nat.succ'
+'Nat.zero': 'Nat.zero'
+'numeral 4': 'sayı 4'
+'Nat.add (choice Nat p) 1': 'Nat.add (choice Nat p) 1'
+'choice Nat p': 'choice Nat p'
+'stuck: no rule for choice': 'takılı: choice kuralı yok'

@@ -1,7 +1,7 @@
 ---
 title: Bir denge noktasının indisi
 source: content/N4-ordinary-differential-equations/11-phase-plane/06-phpl-equilibrium-index.md
-source_hash: "74420b01"
+source_hash: "a99f58b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Yalıtılmış bir denge noktasının etrafındaki küçük bir çemberin, yarı
 
 ::: definition def:phpl-index-equilibrium (Bir denge noktasının indisi)
 $\mathbf{p}$, $\mathbf{f}$ için bir denge noktası olsun. $r_0 > 0$ öyle olsun ki $\mathbf{p}$ merkezli, yarıçapı $r_0$ olan kapalı daire $W$ içinde kalsın ve başka bir denge noktası içermesin. $\mathbf{p}$ **denge noktasının indisi** (index of an equilibrium) $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$ ile tanımlanır. Burada $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ ve $0 < r \le r_0$'dır.
+:::
+
+::: lean def:phpl-index-equilibrium
 :::
 
 @thm:phpl-index-homotopy teoreminin 1. maddesi gereğince, $H(s, \lambda) = \gamma_{r + \lambda(r' - r)}(s)$ alınırsa indis $r$'ye bağlı değildir. Aynı tanım, $\mathbf{f}(\mathbf{p}) \ne \mathbf{0}$ olan bir $\mathbf{p}$ noktasında, @cor:phpl-index-disc gereğince $0$ verir.

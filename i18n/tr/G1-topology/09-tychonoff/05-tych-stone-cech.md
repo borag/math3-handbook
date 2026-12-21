@@ -1,7 +1,7 @@
 ---
 title: Stone-Čech kompaktlaştırması
 source: content/G1-topology/09-tychonoff/05-tych-stone-cech.md
-source_hash: "b6fdfc74"
+source_hash: "4bef34d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:tych-stone-cech (Stone-Čech kompaktlaştırması)
 $X$ tam regüler bir uzay olsun. Görüntüsü yoğun olan bir $\iota \colon X \to \beta X$ gömmesiyle birlikte verilen ve aşağıdaki genişleme özelliğine sahip kompakt Hausdorff bir $\beta X$ uzayına $X$'in bir **Stone-Čech kompaktlaştırması** (Stone-Čech compactification) denir. Kompakt Hausdorff bir $K$ uzayına giden her sürekli $f \colon X \to K$ dönüşümü için, $\bar{f} \circ \iota = f$ olacak biçimde tek bir sürekli $\bar{f} \colon \beta X \to K$ dönüşümü vardır.
+:::
+
+::: lean def:tych-stone-cech
 :::
 
 ::: theorem thm:tych-stone-cech (Varlık ve teklik)
@@ -26,6 +29,9 @@ $f \colon X \to K$ sürekli olsun ve $K$ kompakt Hausdorff olsun. @thm:sax-compa
 $e_K(K)$ kümesi @thm:tcpt-image gereğince kompakttır, dolayısıyla @thm:tcpt-compact-closed gereğince küpte kapalıdır. Bu küme $\varphi(e(X))$'i içerir ve $\varphi$ süreklidir, bu yüzden $\varphi(\beta X)$'i de içerir. $\beta X$ üzerinde $\bar{f} = e_K^{-1} \circ \varphi$ alın. $e_K$ bir gömme olduğundan $\bar{f}$ süreklidir ve $\bar{f}(e(x)) = f(x)$ olur. Baştaki açıklama gereğince $\bar{f}$ tektir.
 
 Teklik. $\beta X$'in özelliğini $\iota'$ için, $\beta' X$'in özelliğini $\iota$ için uygulayın. Bu, $h \circ \iota = \iota'$ ve $k \circ \iota' = \iota$ olacak biçimde sürekli $h \colon \beta X \to \beta' X$ ve $k \colon \beta' X \to \beta X$ dönüşümlerini verir. O zaman $k \circ h$ ile birim dönüşüm yoğun $\iota(X)$ kümesi üzerinde çakışır, dolayısıyla açıklama gereğince $k \circ h$ birim dönüşümdür. Aynı biçimde $h \circ k$ birim dönüşümdür ve $h$ bir homeomorfizmadır.
+:::
+
+::: lean thm:tych-stone-cech
 :::
 
 E. Čech, $\beta X$'i 1937'de bu yolla, bir küpteki kapanış olarak kurdu [@cech1937]. Aynı yıl M. H. Stone onu kapalı kümeler ve Boole cebirleriyle çalışan farklı bir yöntemle buldu [@stone1937].

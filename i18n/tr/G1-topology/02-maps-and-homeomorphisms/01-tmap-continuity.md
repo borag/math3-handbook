@@ -1,7 +1,7 @@
 ---
 title: Süreklilik
 source: content/G1-topology/02-maps-and-homeomorphisms/01-tmap-continuity.md
-source_hash: "5a79cedf"
+source_hash: "23acac89"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bu bölüm boyunca $X$, $Y$ ve $Z$ topolojik uzaylardır (@def:tsp-topology) ve 
 
 ::: definition def:tmap-continuous (Sürekli dönüşüm)
 $Y$'nin her $V$ açık kümesi için $f^{-1}(V)$ kümesi $X$'te açık olduğunda, bir $f \colon X \to Y$ dönüşümüne **sürekli** (continuous) denir.
+:::
+
+::: lean def:tmap-continuous
 :::
 
 $X$ ve $Y$ metrik topolojileriyle birer metrik uzay olduğunda bu, açık kümelerle süreklilik üzerine olan @thm:mcont-open-preimage gereğince N3'ün sürekliliğidir. Yani N3'ün sürekli olduğunu ispatladığı her dönüşüm, örneğin $\mathbb{R}^n$ üzerinde koordinatların bir polinomu, burada da süreklidir.
@@ -24,6 +27,9 @@ N3 sürekliliği tek bir noktada da tanımlar. Yuvarların yerine komşuluklar (
 
 ::: definition def:tmap-continuous-at (Bir noktada süreklilik)
 $f(x)$'in her $V$ komşuluğu için $x$'in $f(U) \subseteq V$ koşulunu sağlayan bir $U$ komşuluğu varsa, bir $f \colon X \to Y$ dönüşümü $x \in X$ noktasında süreklidir.
+:::
+
+::: lean def:tmap-continuous-at
 :::
 
 ::: theorem thm:tmap-equivalent-forms (Süreklilik biçimleri)
@@ -43,6 +49,9 @@ $f \colon X \to Y$ dönüşümü için şu önermeler denktir.
 (3)'ten (1) çıkar. $V$, $Y$'de açık olsun ve $x \in f^{-1}(V)$ alalım. O zaman $V$, $f(x)$'in bir komşuluğudur, dolayısıyla $x$'in bir $U$ komşuluğu için $f(U) \subseteq V$ olur. $x \in O_x \subseteq U$ koşulunu sağlayan açık bir $O_x$ seçin. O zaman $O_x \subseteq f^{-1}(V)$ olur ve $f^{-1}(V)$, açık $O_x$ kümelerinin birleşimidir, dolayısıyla açıktır.
 
 (1)'den (4) çıkar, çünkü bir tabanın her üyesi açıktır. (4)'ten (1) çıkar: her açık $V$ kümesi, $\mathcal{B}$'nin üyelerinin bir birleşimidir, $V = \bigcup_i B_i$. Bu yüzden $f^{-1}(V) = \bigcup_i f^{-1}(B_i)$ açıktır.
+:::
+
+::: lean thm:tmap-equivalent-forms
 :::
 
 (4) biçimi, yalnızca birkaç açık kümeyi test etmemizin yeteceğini söyler. $f \colon X \to \mathbb{R}$ dönüşümü için açık aralıklar bir taban oluşturur, bu yüzden her $f^{-1}((a, b))$ açık olduğunda $f$ süreklidir. @exr:tmap-closure-image alıştırması bir biçim daha verir: $f$, ancak ve ancak her $A \subseteq X$ için $f(\overline{A}) \subseteq \overline{f(A)}$ olduğunda süreklidir (@def:tsp-closure).

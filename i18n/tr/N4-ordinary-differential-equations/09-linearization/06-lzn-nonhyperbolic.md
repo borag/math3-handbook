@@ -1,7 +1,7 @@
 ---
 title: Doğrusallaştırma başarısız olduğunda
 source: content/N4-ordinary-differential-equations/09-linearization/06-lzn-nonhyperbolic.md
-source_hash: "5f8bf405"
+source_hash: "3221675b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Yani $\varepsilon < 0$ için her çözüm $t \to \infty$ iken $\mathbf{0}$'a yak
 $\varepsilon x(x^2 + y^2)$ ve $\varepsilon y(x^2 + y^2)$ terimleri üçüncü derecedendir, bu yüzden türevleri $\mathbf{0}$ noktasında sıfırdır ve oradaki Jacobi matrisi gösterilen matristir. $r^2 = x^2 + y^2$ olsun. O zaman şu eşitlikler geçerlidir:
 $$ r r' = x x' + y y' = \varepsilon r^2 (x^2 + y^2) = \varepsilon r^4 , \qquad r^2 \theta' = x y' - y x' = x^2 + y^2 = r^2 , $$
 dolayısıyla $r > 0$ olan her yerde $r' = \varepsilon r^3$ ve $\theta' = 1$ olur. $r' = \varepsilon r^3$ denklemi değişkenlerine ayrılır: $(r^{-2})' = -2 r^{-3} r' = -2\varepsilon$, yani $r(t)^{-2} = r_0^{-2} - 2\varepsilon t$ olur ve bu @eq:lzn-center-radius denklemidir. $\varepsilon < 0$ için bu çözüm her $t \ge 0$ için tanımlıdır ve $0$'a yakınsar. $\varepsilon > 0$ için her $t \le 0$ için tanımlıdır, $t \to -\infty$ iken $0$'a yakınsar ve $t \to 1/(2\varepsilon r_0^2)$ iken sonsuza ıraksar. $\varepsilon = 0$ için sabittir.
+:::
+
+::: lean prop:lzn-center-fails
 :::
 
 Demek ki orijin $\varepsilon < 0$ için çekici, $\varepsilon > 0$ için itici ve $\varepsilon = 0$ için bir merkezdir. Bu üçü ikişer ikişer eşlenik değildir: bir eşleniklik, denge noktasına yakınsayan çözümleri yine denge noktasına yakınsayan çözümlere götürür. @fig:lzn-center-spiral iki spirali gösteriyor. Spiraller yavaştır: $\varepsilon < 0$ için uzaklık $t^{-1/2}$ gibi azalır, bu da her üstelden yavaştır. Bu yüzden @thm:lzn-attracting burada hiçbir $\mu > 0$ hızıyla geçerli olamaz.

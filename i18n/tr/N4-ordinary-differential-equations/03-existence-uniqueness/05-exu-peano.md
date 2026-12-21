@@ -1,7 +1,7 @@
 ---
 title: Teklik bozulduğunda
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/05-exu-peano.md
-source_hash: "d0807ba3"
+source_hash: "ee0938f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $\omega \colon [0, \infty) \to [0, \infty)$ sürekli ve artan olsun; $\omega(0) 
 $$ \int_0^{1} \frac{dr}{\omega(r)} = \infty . $$ {#eq:exu-osgood-integral}
 $\omega$ modüllü **Osgood koşulu** (Osgood condition) aşağıdaki eşitsizliktir. $\mathbf{f} \colon U \to \mathbb{R}^n$ dönüşümü bu eşitsizliği sağlıyorsa $\omega$ modülüyle Osgood koşulunu sağlar:
 $$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le \omega(\lVert \mathbf{x} - \mathbf{y} \rVert) \qquad \text{şu noktaların her biri için: } (t, \mathbf{x}), (t, \mathbf{y}) \in U . $$
+:::
+
+::: lean def:exu-osgood-condition
 :::
 
 Lipschitz koşulu, integralin $\int_0^1 dr/(Lr) = \infty$ olduğu $\omega(r) = Lr$ durumudur. $0 < r \le e^{-1}$ için $\omega(r) = r \log(1/r)$ ve $r > e^{-1}$ için $e^{-1}$ sabitiyle sürdürülen modül de @eq:exu-osgood-integral koşulunu sağlar, çünkü $\int_\varepsilon^{1/e} dr/(r \log(1/r)) = \log \log(1/\varepsilon)$ olur. Örnekteki $\omega(r) = 3r^{2/3}$ modülü sağlamaz: $\int_0^1 dr/(3r^{2/3}) = 1$. @fig:exu-osgood içindeki resim üç integrali karşılaştırır.

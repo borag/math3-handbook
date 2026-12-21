@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/02-maps-and-homeomorphisms/exercises.md
-source_hash: "034e6966"
+source_hash: "40a8e6c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Her dönüşümün açık olup olmadığını ve kapalı olup olmadığını bel
 
 ::: exercise exr:tmap-lean {level=2 lean=true}
 Mathlib'de `Continuous f`, topolojik uzaylar arasındaki bir `f : X → Y` dönüşümünün sürekli olduğunu söyler ve `IsClosed s`, `s` kümesinin kapalı olduğunu söyler. $f$'nin, ancak ve ancak her kapalı kümenin ters görüntüsü kapalı ise sürekli olduğunu ve iki sürekli dönüşümün bileşkesinin sürekli olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:tmap-lean
 :::
 
 ::: exercise exr:tmap-initial-proof {level=3}

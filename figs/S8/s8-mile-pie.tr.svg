@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="117.97pt" height="103.19pt" viewBox="0 0 117.97 103.19">
 <!-- figure s8-mile-pie from figs/S8/s8-mile.py, function pie; fig:s8-mile-pie -->
-<metadata id="m3-figure">{"name": "s8-mile-pie", "source": "figs/S8/s8-mile.py", "function": "pie", "labels": ["fig:s8-mile-pie"], "sha256": "78e1125b7ad7a5e4f20833d384c3bf2829ecace2088b8a4f293d21d8a3aba713"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mile-pie", "source": "figs/S8/s8-mile.py", "function": "pie", "labels": ["fig:s8-mile-pie"], "sha256": "5ae010decf53b4bff331c7ce2a9cc737e2e0f3c60e450be7d0198043aa08a73a"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,11 +89,11 @@
 <use xlink:href="#glyph-0-5" x="102.757" y="58.601"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="43.139" y="74.567"/>
-<use xlink:href="#glyph-0-7" x="47.212" y="74.567"/>
-<use xlink:href="#glyph-0-8" x="51.411" y="74.567"/>
-<use xlink:href="#glyph-0-9" x="54.764" y="74.567"/>
-<use xlink:href="#glyph-0-10" x="61.011" y="74.567"/>
+<use xlink:href="#glyph-0-6" x="39.342" y="72.092"/>
+<use xlink:href="#glyph-0-7" x="43.415" y="72.092"/>
+<use xlink:href="#glyph-0-8" x="47.614" y="72.092"/>
+<use xlink:href="#glyph-0-9" x="50.967" y="72.092"/>
+<use xlink:href="#glyph-0-10" x="57.214" y="72.092"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="3.905" y="38.16"/>

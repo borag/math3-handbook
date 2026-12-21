@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/10-lyapunov/exercises.md
-source_hash: "f653d16d"
+source_hash: "23ba5cf1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -99,6 +99,9 @@ Ters çevrilmiş van der Pol sistemi $x_1' = -x_2$, $x_2' = x_1 + (x_1^2 - 1) x_
 
 ::: exercise exr:lyap-lean {level=2 lean=true}
 $x, y \colon \mathbb{R} \to \mathbb{R}$, her `t` için `HasDerivAt x (-x t) t` ve `HasDerivAt y (-y t) t` olarak verilen $x' = -x$, $y' = -y$ denklemlerini çözsün. $V(t) = x(t)^2 + y(t)^2$ fonksiyonunun türevinin $-2 V(t)$ olduğunu ve $V$'nin antiton olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:lyap-lean
 :::
 
 ::: exercise exr:lyap-basin-exact {level=3}

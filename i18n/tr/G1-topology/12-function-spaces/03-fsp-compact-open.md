@@ -1,7 +1,7 @@
 ---
 title: Kompakt-açık topoloji
 source: content/G1-topology/12-function-spaces/03-fsp-compact-open.md
-source_hash: "b832d884"
+source_hash: "0173b550"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kompakt yakınsama topolojisi $Y$'nin metriğini kullanır. Sürekli dönüşüm
 $X$ ve $Y$ topolojik uzaylar olsun. $K \subseteq X$ kompakt ve $U \subseteq Y$ açık olmak üzere şu kümeyi tanımlayın:
 $$ V(K, U) = \{ f \in C(X, Y) : f(K) \subseteq U \} . $$
 Bu kümeleri alt taban kabul eden topolojiye $C(X, Y)$ üzerinde **kompakt-açık topoloji** (compact-open topology) denir.
+:::
+
+::: lean def:fsp-compact-open
 :::
 
 Bundan sonra, aksini söylemedikçe $C(X, Y)$ kompakt-açık topolojiye sahiptir. Tek noktalı bir küme kompakttır, bu yüzden $V(\{ x \}, U)$ kümeleri açıktır ve kompakt-açık topoloji, $C(X, Y)$ üzerindeki noktasal topolojiden daha incedir. @fig:fsp-opening içindeki resim bir $V(K, U)$ kümesini gösteriyor.
@@ -38,6 +41,9 @@ $Y$ bir Hausdorff uzayı ise $C(X, Y)$ de bir Hausdorff uzayıdır.
 
 ::: proof
 $f \ne g$ olsun, diyelim ki $f(x) \ne g(x)$. $f(x)$'i içeren $U$ ile $g(x)$'i içeren $U'$ ayrık açık kümelerini alın. O zaman $V(\{ x \}, U)$ ve $V(\{ x \}, U')$, $f$ ile $g$'yi içeren ayrık açık kümelerdir.
+:::
+
+::: lean prop:fsp-hausdorff
 :::
 
 $C(X, Y)$ üzerindeki noktasal topoloji de aynı ispatla Hausdorff'tur. Kompakt-açık topoloji $Y$'nin yapısından daha fazlasını korur: $Y$ regüler ise $C(X, Y)$ de regülerdir (@exr:fsp-regular).

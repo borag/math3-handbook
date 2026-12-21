@@ -1,7 +1,7 @@
 ---
 title: Yerine koyma
 source: content/N4-ordinary-differential-equations/01-first-order/04-foe-substitutions.md
-source_hash: "3638f48c"
+source_hash: "7688c12f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ y' = F\Big( \frac{y}{t} \Big) , $$ {#eq:foe-homogeneous}
 Denklem, $t \ne 0$ olan bir kümede ele alınır.
 :::
 
+::: lean def:foe-homogeneous
+:::
+
 $t$ ve $y$ aynı $\lambda \ne 0$ sayısıyla çarpıldığında sağ taraf değişmez. Bu yüzden eğim alanı orijinden çıkan her ışın boyunca aynıdır ve bir $(t, y) \mapsto (\lambda t, \lambda y)$ ölçeklemesi çözümleri çözümlere götürür. $M$ ve $N$'nin aynı $d$ dereceli homojen polinomlar olduğu bir $M + N y' = 0$ denklemi bu türdendir. Bunu görmek için $t^d$'ye bölün.
 
 ::: proposition prop:foe-homogeneous (v = y/t yerine koyması)
@@ -24,6 +27,9 @@ $$ t \, v' = F(v) - v . $$ {#eq:foe-homogeneous-v}
 
 ::: proof
 $y = tv$ eşitliğinden $y' = v + t v'$ elde ederiz. Dolayısıyla $y' = F(y/t)$ ancak ve ancak $v + t v' = F(v)$ ise geçerlidir.
+:::
+
+::: lean prop:foe-homogeneous
 :::
 
 ::: example ex:foe-homogeneous (Bir homojen denklem)
@@ -41,6 +47,9 @@ $n$, $n \ne 0$ ve $n \ne 1$ olan bir gerçek sayı olsun, $p$ ve $q$ da bir aral
 $$ y' + p(t) \, y = q(t) \, y^n $$ {#eq:foe-bernoulli}
 :::
 
+::: lean def:foe-bernoulli
+:::
+
 $n = 0$ ya da $n = 1$ için denklem doğrusaldır. Diğer $n$ değerleri için doğrusal değildir, ama $y^{1 - n}$ kuvveti doğrusal bir denklemi sağlar.
 
 ::: proposition prop:foe-bernoulli (w = y^{1-n} yerine koyması)
@@ -52,6 +61,9 @@ $$ w' + (1 - n) \, p(t) \, w = (1 - n) \, q(t) . $$ {#eq:foe-bernoulli-linear}
 Zincir kuralı $w' = (1 - n) y^{-n} y'$ verir. $y$, @eq:foe-bernoulli denklemini çözüyorsa şu olur:
 $$ w' = (1 - n) y^{-n} \big( q y^n - p y \big) = (1 - n) \big( q - p \, y^{1 - n} \big) = (1 - n) (q - p w) , $$
 Bu, @eq:foe-bernoulli-linear denklemidir. Tersine, $w$ @eq:foe-bernoulli-linear denklemini çözüyorsa $y = w^{1/(1 - n)}$ olur ve $y^{-n} \ne 0$ olduğundan, aynı hesap geriye doğru okunduğunda @eq:foe-bernoulli denklemini verir.
+:::
+
+::: lean prop:foe-bernoulli
 :::
 
 $n$ tam sayı ise aynı ispat negatif çözümler için ve $y \ne 0$ olan bir aralıktaki her çözüm için de geçerlidir. $n > 0$ ise $y = 0$ fonksiyonu da bir çözümdür ve yerine koyma onu görmez.
@@ -77,6 +89,9 @@ $q_0$, $q_1$ ve $q_2$ bir $J$ aralığında sürekli olsun. Şu denkleme bir **R
 $$ y' = q_0(t) + q_1(t) \, y + q_2(t) \, y^2 $$ {#eq:foe-riccati}
 :::
 
+::: lean def:foe-riccati
+:::
+
 $q_2 = 0$ için denklem doğrusaldır, $q_0 = 0$ için ise $n = 2$ olan bir Bernoulli denklemidir. Genel olarak çözümler için bir formül yoktur ve @fig:foe-opening içindeki $y' = y^2 - t$ denklemi buna bir örnektir. Ama iki yerine koyma denklemi doğrusal yapar.
 
 ::: theorem thm:foe-riccati-linear (Riccati denklemleri doğrusal olur)
@@ -96,6 +111,9 @@ Dolayısıyla $y$ ancak ve ancak $-v'/v^2 = (q_1 + 2 q_2 y_1)/v + q_2/v^2$ ise b
 2. $z = q_2 y = -u'/u$ olsun. O zaman $z' = -u''/u + (u'/u)^2 = -u''/u + z^2$ olur. Öte yandan $y$ ancak ve ancak şu eşitlik sağlanıyorsa bir çözümdür:
 $$ z' = q_2' y + q_2 y' = \frac{q_2'}{q_2} z + q_0 q_2 + q_1 z + z^2 . $$
 $z'$ için bulunan iki ifadeyi karşılaştıralım. $y$ fonksiyonu ancak ve ancak $-u''/u = (q_1 + q_2'/q_2) z + q_0 q_2$ ise bir çözümdür ve $z = -u'/u$ ile bu, @eq:foe-riccati-second denkleminin $-u$ ile bölünmüş hâlidir.
+:::
+
+::: lean thm:foe-riccati-linear
 :::
 
 Birinci madde, @eq:foe-riccati-known birinci mertebeden doğrusal bir denklem olduğu için bir çözümün diğer bütün çözümleri iki integral alarak verdiğini söyler. İkinci madde Riccati denklemlerini, Bölüm 5 ve 6'nın konusu olan ikinci mertebeden doğrusal denklemlere bağlar. $u$'nun sıfırları, $y$'nin sonsuza ıraksadığı noktalardır.

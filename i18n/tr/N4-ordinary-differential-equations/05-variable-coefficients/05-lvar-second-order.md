@@ -1,7 +1,7 @@
 ---
 title: İkinci mertebeden denklemler
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/05-lvar-second-order.md
-source_hash: "1131807b"
+source_hash: "7fae0c8f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $r_1$, $r_2$, @eq:lvar-indicial denkleminin kökleri olsun. @eq:lvar-euler-cauch
 $t = e^s$ ve $u(s) = y(e^s)$ alın. O zaman $u'(s) = t y'(t)$ ve $u''(s) = t^2 y''(t) + t y'(t)$ olur. Bu yüzden $t^2 y'' = u'' - u'$ ve @eq:lvar-euler-cauchy denklemi şu biçime gelir:
 $$ u'' + (a - 1) u' + b u = 0 . $$
 Karakteristik polinomu $\lambda^2 + (a - 1)\lambda + b$, @eq:lvar-indicial denkleminin polinomudur. @thm:lsys-order-n-basis gereğince üç durumda bir temel sistem sırasıyla $e^{r_1 s}, e^{r_2 s}$, ya da $e^{rs}, s e^{rs}$, ya da $e^{\alpha s}\cos \beta s, e^{\alpha s} \sin \beta s$ olur. $s = \ln t$ ile bunlar listedeki fonksiyonlardır. $u \mapsto y = u \circ \ln$ dönüşümü çözüm uzayları arasında doğrusal ve birebir örten bir dönüşümdür, bu yüzden bağımsız fonksiyonlar bağımsız kalır.
+:::
+
+::: lean prop:lvar-euler-cauchy
 :::
 
 $(-\infty, 0)$ üzerinde $t$ yerine $|t|$ alınarak aynı sonuç geçerlidir. $t = 0$ noktasında baş katsayı $t^2$ sıfırlanır ve çözümler böyle bir noktada neler olabileceğini gösterir. Orada pürüzsüz olabilirler: $t^2 y'' - 2ty' + 2y = 0$ için $t$ ve $t^2$ gibi. Sonsuza ıraksayabilirler: $t^{-1}$ gibi. Ya da sonsuz sık salınabilirler: üçüncü durumdaki gibi. Bölüm 6, düzgün tekil bir noktanın yakınında her denklemin bir Euler-Cauchy denklemine benzediğini gösterir.

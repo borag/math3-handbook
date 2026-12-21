@@ -1,7 +1,7 @@
 ---
 title: Periyodik yörüngeler ve limit çevrimler
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/01-pbt-cycles.md
-source_hash: "9f51f547"
+source_hash: "745f460b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Sistemin akışı $\varphi$'dir (@def:exu-flow). Bölüm 11, korunumlu sistemler
 @eq:pbt-system sisteminin bir $\mathbf{x}$ çözümü, $\mathbb{R}$ üzerinde tanımlıysa, sabit değilse ve her $t$ için $\mathbf{x}(t + T) = \mathbf{x}(t)$ olacak şekilde bir $T > 0$ varsa periyodiktir. Böyle $T$ sayılarının en küçüğü onun periyodudur ve yörüngesine **periyodik yörünge** (periodic orbit) ya da kapalı yörünge denir.
 :::
 
+::: lean def:pbt-periodic-orbit
+:::
+
 @exr:exu-periodic gereğince, sabit olmayan bir çözüm $t_1 < t_2$ olan iki zamanda aynı noktadan geçiyorsa periyodiktir ve bir en küçük periyot vardır. Akış gösteriminde, $\varphi_T(\boldsymbol{\xi}) = \boldsymbol{\xi}$ ve $0 < t < T$ için $\varphi_t(\boldsymbol{\xi}) \ne \boldsymbol{\xi}$ ise $\boldsymbol{\xi}$, periyodu $T$ olan bir periyodik yörünge üzerindedir. Mathlib'de bu, $\varphi_T$ dönüşümü için `Function.IsPeriodicPt` ile ifade edilir. Bir $\Gamma$ periyodik yörüngesi $[0, T]$ aralığının görüntüsüdür; teğeti $\mathbf{f}$ hiçbir yerde sıfır olmayan, $C^1$ sınıfından basit bir kapalı eğridir. @thm:phpl-orbit-encloses gereğince, $\mathbf{f}$ fonksiyonu $C^2$ sınıfındaysa ve iç bölge $W$ içinde kalıyorsa bu iç bölge bir denge noktası içerir.
 
 Bölüm 11'deki kapalı yörüngeler ailelerle gelir. Sarkaç ve Lotka-Volterra sistemi için her kapalı yörünge bir ilk integralin düzey eğrisidir ve yakındaki düzey eğrileri de kapalı yörüngelerdir. Aynısı doğrusal bir merkez için de geçerlidir. Gerçekten de bir $\mathbf{x}' = A\mathbf{x}$ doğrusal sisteminin yalıtılmış bir kapalı yörüngesi hiçbir zaman olamaz: $\mathbf{x}(t)$ periyodikse her $c > 0$ için $c\,\mathbf{x}(t)$ de periyodiktir.
 
 ::: definition def:pbt-limit-cycle (Limit çevrim)
 Bir $\Gamma$ periyodik yörüngesi, $\Gamma$'nın bir komşuluğu başka hiçbir periyodik yörünge içermiyorsa bir **limit çevrim**dir (limit cycle). Her $\boldsymbol{\xi} \in U$ için $t \to \infty$ iken $\operatorname{dist}(\varphi_t(\boldsymbol{\xi}), \Gamma) \to 0$ olacak şekilde bir $U$ komşuluğu varsa *çekicidir*; aynısı $t \to -\infty$ iken geçerliyse *iticidir*.
+:::
+
+::: lean def:pbt-limit-cycle
 :::
 
 ## Kutupsal biçimde bir limit çevrim

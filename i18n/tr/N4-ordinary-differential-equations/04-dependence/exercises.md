@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/04-dependence/exercises.md
-source_hash: "bc99d79e"
+source_hash: "5e46b41c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $f$, $\mathbb{R}$ üzerinde $C^2$ sınıfından olsun, $x(t; \xi)$, $x' = f(x)$,
 
 ::: exercise exr:dep-lean {level=2 lean=true}
 Lean'de Mathlib ile şunu ispatlayın: $[0, b]$ üzerinde $\lVert f(0) \rVert \le 1$ ve $\lVert f'(x) \rVert \le 2 \lVert f(x) \rVert$ koşullarını sağlayan bir $f$ fonksiyonu için $\lVert f(x) \rVert \le e^{2x}$ olur. Bunun için `norm_le_gronwallBound_of_norm_deriv_right_le` teoremini kullanın. Sonra `discrete_gronwall` teoreminden, $u_0 = 0$ olmak üzere $u_{n+1} \le (1 + h) u_n + C$ eşitsizliğinin $u_n \le nCe^{nh}$ verdiğini ispatlayın.
+:::
+
+::: lean exr:dep-lean
 :::
 
 ::: exercise exr:dep-gronwall-zero {level=3}

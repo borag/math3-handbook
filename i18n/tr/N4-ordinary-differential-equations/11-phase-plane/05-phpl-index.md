@@ -1,7 +1,7 @@
 ---
 title: Kapalı bir eğrinin indisi
 source: content/N4-ordinary-differential-equations/11-phase-plane/05-phpl-index.md
-source_hash: "0361138b"
+source_hash: "5febabd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $\theta$ ve $\tilde\theta$ böyle iki fonksiyon ise $(\theta - \tilde\theta)/(2\
 ::: definition def:phpl-index-curve (Bir eğrinin indisi)
 $\gamma$, $W$ içinde, $\mathbf{f}$ alanının sıfırının olmadığı kapalı bir eğri olsun. $\theta$, $u = \mathbf{f} \circ \gamma / \lVert \mathbf{f} \circ \gamma \rVert$ fonksiyonunun sürekli bir açısı olsun. $\gamma$ eğrisi için $\mathbf{f}$'ye göre **eğrinin indisi** (index of a curve) şu sayıdır:
 $$ I_{\mathbf{f}}(\gamma) = \frac{\theta(1) - \theta(0)}{2\pi} . $$ {#eq:phpl-index}
+:::
+
+::: lean def:phpl-index-curve
 :::
 
 $u(1) = u(0)$ olduğundan indis bir tam sayıdır. @lem:phpl-lift içindeki teklik gereğince $\theta_0$'ı $2\pi k$ kadar değiştirmek tüm $\theta$'ya $2\pi k$ ekler, yani indis buna bağlı değildir. Aynı tanım, $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ içindeki herhangi bir kapalı $\alpha$ eğrisinin orijin etrafındaki dolanım sayısını $u = \alpha / \lVert \alpha \rVert$ ile verir. Böylece $I_{\mathbf{f}}(\gamma)$, $\mathbf{f} \circ \gamma$ eğrisinin $\mathbf{0}$ etrafındaki dolanım sayısıdır. Bu eğri parçalı pürüzsüz olduğunda, @thm:winding-integer ispatına göre @def:winding-number içindeki [[winding-number]] $w(\mathbf{f} \circ \gamma, \mathbf{0})$ olur. @fig:phpl-index-curve, $\mathbf{f}(z) = z^2$ alanı ve birim çember için iki resmi de gösterir: $\gamma$ bir kez dönerken $\mathbf{f} \circ \gamma$ iki kez döner ve indis $2$'dir.

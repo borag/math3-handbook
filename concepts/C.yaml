@@ -3251,81 +3251,98 @@
   term:
     en: descent direction
     vi: hướng giảm
+    tr: iniş yönü
   forms:
     en: [descent directions]
     vi: [các hướng giảm]
+    tr: [iniş yönleri]
   home: C4/06-gradient-descent/01-gdes-descent
   prerequisites: [gradient-descent]
 - id: step-size
   term:
     en: step size
     vi: cỡ bước
+    tr: adım uzunluğu
   forms:
     en: [learning rate, step sizes]
     vi: [tốc độ học, các cỡ bước]
+    tr: [öğrenme oranı, adım uzunlukları]
   home: C4/06-gradient-descent/01-gdes-descent
   prerequisites: [gradient-descent]
 - id: first-order-method
   term:
     en: first-order method
     vi: phương pháp bậc nhất
+    tr: birinci mertebeden yöntem
   forms:
     en: [first-order methods]
     vi: [các phương pháp bậc nhất]
+    tr: [birinci mertebeden yöntemler]
   home: C4/06-gradient-descent/01-gdes-descent
   prerequisites: [gradient-descent]
 - id: sublinear-convergence
   term:
     en: sublinear convergence
     vi: hội tụ dưới tuyến tính
+    tr: alt doğrusal yakınsama
   forms:
     en: [sublinear rate]
     vi: [tốc độ dưới tuyến tính]
+    tr: [alt doğrusal hız]
   home: C4/06-gradient-descent/02-gdes-convex
   prerequisites: [order-of-convergence]
 - id: line-search
   term:
     en: line search
     vi: tìm kiếm theo đường
+    tr: doğru araması
   forms:
     en: [backtracking line search]
     vi: [tìm kiếm quay lui]
+    tr: [geri izlemeli doğru araması]
   home: C4/06-gradient-descent/05-gdes-line-search
   prerequisites: [step-size, descent-direction]
 - id: armijo-condition
   term:
     en: Armijo condition
     vi: điều kiện Armijo
+    tr: Armijo koşulu
   forms:
     en: [sufficient decrease condition]
     vi: [điều kiện giảm đủ]
+    tr: [yeterli azalma koşulu]
   home: C4/06-gradient-descent/05-gdes-line-search
   prerequisites: [line-search]
 - id: projected-gradient-method
   term:
     en: projected gradient method
     vi: phương pháp gradient chiếu
+    tr: izdüşümlü gradyan yöntemi
   home: C4/06-gradient-descent/06-gdes-projected
   prerequisites: [gradient-descent, convex-projection]
 - id: gradient-mapping
   term:
     en: gradient mapping
     vi: ánh xạ gradient
+    tr: gradyan dönüşümü
   home: C4/06-gradient-descent/06-gdes-projected
   prerequisites: [projected-gradient-method]
 - id: frank-wolfe-method
   term:
     en: Frank-Wolfe method
     vi: phương pháp Frank-Wolfe
+    tr: Frank-Wolfe yöntemi
   forms:
     en: [conditional gradient method]
     vi: [phương pháp gradient có điều kiện]
+    tr: [koşullu gradyan yöntemi]
   home: C4/06-gradient-descent/06-gdes-projected
   prerequisites: [first-order-method, linear-program]
 - id: coordinate-descent
   term:
     en: coordinate descent
     vi: hạ theo tọa độ
+    tr: koordinat inişi
   home: C4/06-gradient-descent/07-gdes-practice
   prerequisites: [gradient-descent]
 # C4 Chapter 7 Nesterov acceleration
@@ -3333,60 +3350,73 @@
   term:
     en: heavy ball method
     vi: phương pháp quả cầu nặng
+    tr: ağır top yöntemi
   forms:
     en: [momentum method, heavy ball]
     vi: [phương pháp động lượng, quả cầu nặng]
+    tr: [momentum yöntemi, ağır top]
   home: C4/07-acceleration/01-nest-heavy-ball
   prerequisites: [gradient-descent]
 - id: momentum-coefficient
   term:
     en: momentum
     vi: động lượng
+    tr: momentum
   forms:
     en: [momentum coefficient, momentum term]
     vi: [hệ số động lượng, số hạng động lượng]
+    tr: [momentum katsayısı, momentum terimi]
   home: C4/07-acceleration/01-nest-heavy-ball
   prerequisites: [heavy-ball-method]
 - id: lower-complexity-bound
   term:
     en: lower complexity bound
     vi: cận dưới độ phức tạp
+    tr: alt karmaşıklık sınırı
   forms:
     en: [lower complexity bounds]
     vi: [các cận dưới độ phức tạp]
+    tr: [alt karmaşıklık sınırları]
   home: C4/07-acceleration/02-nest-lower-bounds
   prerequisites: [first-order-method]
 - id: accelerated-gradient-method
   term:
     en: accelerated gradient method
     vi: phương pháp gradient tăng tốc
+    tr: hızlandırılmış gradyan yöntemi
   forms:
     en: [Nesterov's method, Nesterov's accelerated gradient method, accelerated gradient methods]
     vi: [phương pháp Nesterov, phương pháp gradient tăng tốc Nesterov]
+    tr: [Nesterov yöntemi, Nesterov hızlandırılmış gradyan yöntemi, hızlandırılmış gradyan yöntemleri]
   home: C4/07-acceleration/03-nest-method
   prerequisites: [gradient-descent, momentum-coefficient]
 - id: lyapunov-function-algorithm
   term:
     en: Lyapunov function of a method
     vi: hàm Lyapunov của một phương pháp
+    tr: yöntemin Lyapunov fonksiyonu
   forms:
     en: [Lyapunov function of the method]
     vi: [hàm Lyapunov của phương pháp]
+    tr: [bir yöntemin Lyapunov fonksiyonu]
   home: C4/07-acceleration/03-nest-method
   prerequisites: [first-order-method]
 - id: estimate-sequence
   term:
     en: estimate sequence
     vi: dãy ước lượng
+    tr: kestirim dizisi
   forms:
     en: [estimate sequences]
     vi: [các dãy ước lượng]
+    tr: [kestirim dizileri]
   home: C4/07-acceleration/04-nest-strong
   prerequisites: [accelerated-gradient-method]
 - id: adaptive-restart
   term:
     en: adaptive restart
     vi: khởi động lại thích nghi
+    tr: uyarlamalı yeniden başlatma
   forms:
     en: [adaptive restarting]
     vi: [phép khởi động lại thích nghi]
@@ -3398,15 +3428,18 @@
   term:
     en: one-hot encoding
     vi: mã hóa one-hot
+    tr: one-hot kodlama
   forms:
     en: [one-hot encodings]
     vi: [các mã hóa one-hot]
+    tr: [one-hot kodlamalar]
   home: C5/01-data-as-matrices/02-dmx-variables
   prerequisites: [data-matrix, indicator-variable]
 - id: standardized-data
   term:
     en: standardized data
     vi: dữ liệu chuẩn hóa
+    tr: standartlaştırılmış veri
   forms:
     vi: [dữ liệu đã chuẩn hóa]
   home: C5/01-data-as-matrices/03-dmx-scaling
@@ -3415,33 +3448,40 @@
   term:
     en: sample correlation matrix
     vi: ma trận tương quan mẫu
+    tr: örneklem korelasyon matrisi
   forms:
     en: [sample correlation matrices]
     vi: [các ma trận tương quan mẫu]
+    tr: [örneklem korelasyon matrisleri]
   home: C5/01-data-as-matrices/03-dmx-scaling
   prerequisites: [sample-covariance, correlation]
 - id: mahalanobis-distance
   term:
     en: Mahalanobis distance
     vi: khoảng cách Mahalanobis
+    tr: Mahalanobis uzaklığı
   forms:
     en: [Mahalanobis distances]
     vi: [các khoảng cách Mahalanobis]
+    tr: [Mahalanobis uzaklıkları]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [sample-covariance, positive-semidefinite]
 - id: whitening
   term:
     en: whitening
     vi: phép làm trắng
+    tr: beyazlatma
   forms:
     en: [whitened data]
     vi: [làm trắng, dữ liệu đã làm trắng]
+    tr: [beyazlatılmış veri]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [mahalanobis-distance, cholesky-factorization]
 - id: cosine-similarity
   term:
     en: cosine similarity
     vi: độ tương đồng cosin
+    tr: kosinüs benzerliği
   forms:
     vi: [tương đồng cosin]
   home: C5/01-data-as-matrices/04-dmx-distances
@@ -3450,181 +3490,219 @@
   term:
     en: dissimilarity matrix
     vi: ma trận bất tương đồng
+    tr: benzemezlik matrisi
   forms:
     en: [dissimilarity matrices, distance matrix of data]
     vi: [các ma trận bất tương đồng, ma trận khoảng cách của dữ liệu]
+    tr: [benzemezlik matrisleri, verinin uzaklık matrisi]
   home: C5/01-data-as-matrices/04-dmx-distances
   prerequisites: [data-matrix, euclidean-norm]
 - id: missing-data
   term:
     en: missing data
     vi: dữ liệu bị thiếu
+    tr: eksik veri
   forms:
     en: [missing values]
     vi: [giá trị bị thiếu, các giá trị bị thiếu]
+    tr: [eksik değerler]
   home: C5/01-data-as-matrices/05-dmx-missing
   prerequisites: [data-matrix]
 - id: curse-of-dimensionality
   term:
     en: curse of dimensionality
     vi: lời nguyền của số chiều
+    tr: boyut laneti
   home: C5/01-data-as-matrices/06-dmx-dimension
   prerequisites: [euclidean-norm]
 - id: principal-loading
   term:
     en: loading
     vi: vectơ tải
+    tr: yük
   forms:
     en: [loadings, loading vector]
     vi: [các vectơ tải]
+    tr: [yükler, yük vektörü]
   home: C5/03-pca/02-eym-svd
   prerequisites: [principal-direction, svd]
 - id: scree-plot
   term:
     en: scree plot
     vi: biểu đồ scree
+    tr: yamaç birikinti grafiği
   forms:
     en: [scree plots]
+    tr: [yamaç birikinti grafikleri, scree grafiği]
   home: C5/03-pca/03-eym-choose
   prerequisites: [explained-variance]
 - id: parallel-analysis
   term:
     en: parallel analysis
     vi: phân tích song song
+    tr: paralel analiz
   home: C5/03-pca/03-eym-choose
   prerequisites: [scree-plot, sample-covariance]
 - id: eckart-young-mirsky-theorem
   term:
     en: Eckart-Young-Mirsky theorem
     vi: định lý Eckart-Young-Mirsky
+    tr: Eckart-Young-Mirsky teoremi
   home: C5/03-pca/04-eym-milestone
   prerequisites: [low-rank-approximation, unitarily-invariant-norm, symmetric-gauge-function]
 - id: symmetric-gauge-function
   term:
     en: symmetric gauge function
     vi: hàm cỡ đối xứng
+    tr: simetrik ayar fonksiyonu
   forms:
     en: [symmetric gauge functions]
     vi: [các hàm cỡ đối xứng]
+    tr: [simetrik ayar fonksiyonları]
   home: C5/03-pca/04-eym-milestone
   prerequisites: [norm, unitarily-invariant-norm]
 - id: double-centring
   term:
     en: double centring
     vi: quy tâm kép
+    tr: çift merkezleme
   home: C5/03-pca/06-eym-mds
   prerequisites: [centred-data]
 - id: classical-mds
   term:
     en: classical multidimensional scaling
     vi: phép co giãn đa chiều cổ điển
+    tr: klasik çok boyutlu ölçekleme
   forms:
     en: [classical scaling, classical MDS]
     vi: [co giãn cổ điển]
+    tr: [klasik ölçekleme, klasik MDS]
   home: C5/03-pca/06-eym-mds
   prerequisites: [double-centring, spectral-decomposition, positive-semidefinite]
 - id: biplot
   term:
     en: biplot
     vi: biểu đồ kép
+    tr: biplot
   forms:
     en: [biplots]
+    tr: [biplotlar]
   home: C5/03-pca/07-eym-beyond
   prerequisites: [principal-score, principal-loading]
 - id: probabilistic-pca
   term:
     en: probabilistic principal component analysis
     vi: phân tích thành phần chính xác suất
+    tr: olasılıksal temel bileşenler analizi
   forms:
     en: [probabilistic PCA]
     vi: [PCA xác suất]
+    tr: [olasılıksal PCA]
   home: C5/03-pca/07-eym-beyond
   prerequisites: [principal-direction, multivariate-normal-distribution, maximum-likelihood-estimator]
 - id: newton-method-minimization
   term:
     en: Newton's method for minimization
     vi: phương pháp Newton cho bài toán cực tiểu
+    tr: minimizasyon için Newton yöntemi
   forms:
     en: [damped Newton method, Newton step]
     vi: [phương pháp Newton tắt dần, bước Newton]
+    tr: [sönümlü Newton yöntemi, Newton adımı]
   home: C4/08-newton-quasi-newton/01-qnwt-newton
   prerequisites: [newton-method, hessian-matrix]
 - id: newton-decrement
   term:
     en: Newton decrement
     vi: độ giảm Newton
+    tr: Newton azalması
   home: C4/08-newton-quasi-newton/02-qnwt-damped
   prerequisites: [newton-method-minimization]
 - id: trust-region-method
   term:
     en: trust region method
     vi: phương pháp vùng tin cậy
+    tr: güven bölgesi yöntemi
   forms:
     en: [trust region, trust region methods]
     vi: [vùng tin cậy, các phương pháp vùng tin cậy]
+    tr: [güven bölgesi, güven bölgesi yöntemleri]
   home: C4/08-newton-quasi-newton/03-qnwt-modified
   prerequisites: [newton-method-minimization]
 - id: secant-equation
   term:
     en: secant equation
     vi: phương trình cát tuyến
+    tr: kiriş denklemi
   home: C4/08-newton-quasi-newton/04-qnwt-bfgs
   prerequisites: [newton-method-minimization]
 - id: quasi-newton-method
   term:
     en: quasi-Newton method
     vi: phương pháp tựa Newton
+    tr: yarı Newton yöntemi
   forms:
     en: [quasi-Newton methods]
     vi: [các phương pháp tựa Newton]
+    tr: [yarı Newton yöntemleri, quasi-Newton yöntemi]
   home: C4/08-newton-quasi-newton/04-qnwt-bfgs
   prerequisites: [secant-equation]
 - id: bfgs-method
   term:
     en: BFGS method
     vi: phương pháp BFGS
+    tr: BFGS yöntemi
   forms:
     en: [BFGS update]
     vi: [cập nhật BFGS]
+    tr: [BFGS güncellemesi]
   home: C4/08-newton-quasi-newton/04-qnwt-bfgs
   prerequisites: [quasi-newton-method]
 - id: wolfe-conditions
   term:
     en: Wolfe conditions
     vi: điều kiện Wolfe
+    tr: Wolfe koşulları
   forms:
     en: [curvature condition]
     vi: [điều kiện độ cong]
+    tr: [eğrilik koşulu]
   home: C4/08-newton-quasi-newton/04-qnwt-bfgs
   prerequisites: [armijo-condition, line-search]
 - id: superlinear-rate
   term:
     en: superlinear convergence
     vi: hội tụ siêu tuyến tính
+    tr: süperlineer yakınsama
   forms:
     en: [superlinearly convergent]
     vi: [hội tụ với tốc độ siêu tuyến tính]
+    tr: [süperlineer yakınsak]
   home: C4/08-newton-quasi-newton/04-qnwt-bfgs
   prerequisites: [order-of-convergence]
 - id: limited-memory-bfgs
   term:
     en: L-BFGS
     vi: L-BFGS
+    tr: L-BFGS
   forms:
     en: [limited-memory BFGS]
     vi: [BFGS bộ nhớ hạn chế]
+    tr: [sınırlı bellekli BFGS]
   home: C4/08-newton-quasi-newton/05-qnwt-lbfgs
   prerequisites: [bfgs-method]
 - id: gauss-newton-method
   term:
     en: Gauss-Newton method
     vi: phương pháp Gauss-Newton
+    tr: Gauss-Newton yöntemi
   home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
   prerequisites: [jacobian-matrix, least-squares-solution]
 - id: levenberg-marquardt-method
   term:
     en: Levenberg-Marquardt method
     vi: phương pháp Levenberg-Marquardt
+    tr: Levenberg-Marquardt yöntemi
   home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
   prerequisites: [gauss-newton-method, trust-region-method]
 # C4 Chapter 9 Interior point methods
@@ -3632,81 +3710,98 @@
   term:
     en: quadratic penalty method
     vi: phương pháp phạt bậc hai
+    tr: karesel ceza yöntemi
   forms:
     en: [penalty method, penalty methods]
     vi: [phương pháp phạt]
+    tr: [ceza yöntemi, ceza yöntemleri]
   home: C4/09-interior-point/01-ipm-penalty
   prerequisites: [lagrange-multiplier, condition-number]
 - id: exact-penalty-function
   term:
     en: exact penalty function
     vi: hàm phạt chính xác
+    tr: kesin ceza fonksiyonu
   home: C4/09-interior-point/01-ipm-penalty
   prerequisites: [quadratic-penalty-method, lagrange-multiplier]
 - id: augmented-lagrangian
   term:
     en: augmented Lagrangian
     vi: hàm Lagrange tăng cường
+    tr: genişletilmiş Lagrange fonksiyonu
   forms:
     en: [method of multipliers]
     vi: [phương pháp nhân tử]
+    tr: [çarpanlar yöntemi]
   home: C4/09-interior-point/02-ipm-augmented
   prerequisites: [quadratic-penalty-method, lagrange-function, lagrange-dual-function]
 - id: logarithmic-barrier
   term:
     en: logarithmic barrier
     vi: hàm chắn logarit
+    tr: logaritmik engel
   forms:
     en: [log barrier, barrier method, barrier function]
     vi: [hàm chắn, phương pháp hàm chắn]
+    tr: [log engeli, engel yöntemi, engel fonksiyonu]
   home: C4/09-interior-point/03-ipm-barrier
   prerequisites: [convex-function, convex-optimization-problem]
 - id: central-path
   term:
     en: central path
     vi: đường trung tâm
+    tr: merkezî yol
   home: C4/09-interior-point/03-ipm-barrier
   prerequisites: [logarithmic-barrier, lagrange-dual-function, weak-duality]
 - id: self-concordant-function
   term:
     en: self-concordant
     vi: tự tương hợp
+    tr: öz-uyumlu
   forms:
     en: [self-concordant function, self-concordant functions]
     vi: [hàm tự tương hợp]
+    tr: [öz-uyumlu fonksiyon, öz-uyumlu fonksiyonlar]
   home: C4/09-interior-point/04-ipm-self-concordance
   prerequisites: [convex-function, newton-decrement, newton-method-minimization]
 - id: path-following-method
   term:
     en: path-following method
     vi: phương pháp bám đường
+    tr: yol izleme yöntemi
   home: C4/09-interior-point/05-ipm-path-following
   prerequisites: [central-path, linear-program, complementary-slackness]
 - id: primal-dual-interior-point-method
   term:
     en: primal-dual interior point method
     vi: phương pháp điểm trong gốc-đối ngẫu
+    tr: primal-dual iç nokta yöntemi
   forms:
     en: [interior point method, interior point methods]
     vi: [phương pháp điểm trong]
+    tr: [iç nokta yöntemi, iç nokta yöntemleri]
   home: C4/09-interior-point/06-ipm-primal-dual
   prerequisites: [path-following-method, cholesky-factorization]
 - id: semidefinite-program
   term:
     en: semidefinite program
     vi: quy hoạch nửa xác định
+    tr: yarı tanımlı program
   forms:
     en: [semidefinite programs, semidefinite programming, SDP]
     vi: [bài toán quy hoạch nửa xác định]
+    tr: [yarı tanımlı programlar, yarı tanımlı programlama, SDP]
   home: C4/09-interior-point/07-ipm-conic
   prerequisites: [positive-semidefinite, dual-cone, linear-program]
 - id: second-order-cone-program
   term:
     en: second-order cone program
     vi: quy hoạch nón bậc hai
+    tr: ikinci mertebeden koni programı
   forms:
     en: [second-order cone programs]
     vi: [bài toán quy hoạch nón bậc hai]
+    tr: [ikinci mertebeden koni programları]
   home: C4/09-interior-point/07-ipm-conic
   prerequisites: [convex-cone, dual-cone, linear-program]
 # C4 Chapter 10 Proximal methods
@@ -3714,75 +3809,90 @@
   term:
     en: subgradient method
     vi: phương pháp dưới gradient
+    tr: alt gradyan yöntemi
   home: C4/10-proximal-methods/01-prox-subgradient
   prerequisites: [subgradient, step-size, first-order-method]
 - id: proximal-operator
   term:
     en: proximal operator
     vi: toán tử gần kề
+    tr: proksimal operatör
   forms:
     en: [proximal map, prox]
     vi: [ánh xạ gần kề, prox]
+    tr: [proksimal dönüşüm, prox]
   home: C4/10-proximal-methods/02-prox-operator
   prerequisites: [subdifferential, convex-projection, indicator-function-set]
 - id: soft-thresholding
   term:
     en: soft thresholding
     vi: ngưỡng mềm
+    tr: yumuşak eşikleme
   home: C4/10-proximal-methods/02-prox-operator
   prerequisites: [proximal-operator]
 - id: nonexpansive-map
   term:
     en: nonexpansive
     vi: không giãn
+    tr: genişlemeyen
   forms:
     en: [nonexpansive map]
     vi: [ánh xạ không giãn]
+    tr: [genişlemeyen dönüşüm]
   home: C4/10-proximal-methods/03-prox-moreau
   prerequisites: [lipschitz-map]
 - id: firmly-nonexpansive-map
   term:
     en: firmly nonexpansive
     vi: không giãn chặt
+    tr: sıkıca genişlemeyen
   forms:
     en: [firmly nonexpansive map]
     vi: [ánh xạ không giãn chặt]
+    tr: [sıkıca genişlemeyen dönüşüm]
   home: C4/10-proximal-methods/03-prox-moreau
   prerequisites: [nonexpansive-map]
 - id: moreau-envelope
   term:
     en: Moreau envelope
     vi: bao Moreau
+    tr: Moreau zarfı
   home: C4/10-proximal-methods/03-prox-moreau
   prerequisites: [proximal-operator, l-smooth-function]
 - id: lasso
   term:
     en: lasso
     vi: lasso
+    tr: lasso
   home: C4/10-proximal-methods/04-prox-gradient
   prerequisites: [soft-thresholding]
 - id: proximal-gradient-method
   term:
     en: proximal gradient method
     vi: phương pháp gradient gần kề
+    tr: proksimal gradyan yöntemi
   forms:
     en: [ISTA, forward-backward splitting]
     vi: [ISTA, tách tiến-lùi]
+    tr: [ISTA, ileri-geri ayırma]
   home: C4/10-proximal-methods/04-prox-gradient
   prerequisites: [proximal-operator, l-smooth-function, projected-gradient-method]
 - id: fista
   term:
     en: FISTA
     vi: FISTA
+    tr: FISTA
   home: C4/10-proximal-methods/05-prox-fista
   prerequisites: [proximal-gradient-method, accelerated-gradient-method]
 - id: admm
   term:
     en: alternating direction method of multipliers
     vi: phương pháp nhân tử hướng luân phiên
+    tr: çarpanların alternatif yön yöntemi
   forms:
     en: [ADMM]
     vi: [ADMM]
+    tr: [ADMM]
   home: C4/10-proximal-methods/06-prox-admm
   prerequisites: [proximal-operator, lagrangian-saddle-point]
 # Chapter 2 Linear models in practice
@@ -3790,419 +3900,515 @@
   term:
     en: basis expansion
     vi: khai triển cơ sở
+    tr: taban açılımı
   forms:
     en: [basis expansions]
+    tr: [taban açılımları]
   home: C5/02-linear-models/03-linm-basis
   prerequisites: [linear-regression-model, design-matrix]
 - id: regression-spline
   term:
     en: regression spline
     vi: spline hồi quy
+    tr: "regresyon spline'ı"
   forms:
     en: [regression splines]
+    tr: ["regresyon spline'ları"]
   home: C5/02-linear-models/03-linm-basis
   prerequisites: [basis-expansion, cubic-spline]
 - id: b-spline-basis
   term:
     en: B-spline basis
     vi: cơ sở B-spline
+    tr: B-spline tabanı
   forms:
     en: [B-splines, B-spline]
+    tr: ["B-spline'lar", B-spline]
   home: C5/02-linear-models/03-linm-basis
   prerequisites: [regression-spline]
 - id: interaction-term
   term:
     en: interaction term
     vi: số hạng tương tác
+    tr: etkileşim terimi
   forms:
     en: [interaction terms]
+    tr: [etkileşim terimleri]
   home: C5/02-linear-models/04-linm-categorical
   prerequisites: [indicator-regressor, interaction-effect]
 - id: huber-loss
   term:
     en: Huber loss
     vi: hàm tổn thất Huber
+    tr: Huber kaybı
+  forms:
+    tr: [Huber kayıp fonksiyonu]
   home: C5/02-linear-models/06-linm-robust
   prerequisites: [convex-function, least-squares-estimator]
 - id: m-estimator
   term:
     en: M-estimator
     vi: ước lượng M
+    tr: M-kestirici
   forms:
     en: [M-estimators, M-estimation]
+    tr: [M-kestiriciler, M-kestirimi]
   home: C5/02-linear-models/06-linm-robust
   prerequisites: [huber-loss]
 - id: iteratively-reweighted-least-squares
   term:
     en: iteratively reweighted least squares
     vi: bình phương tối thiểu có trọng số lặp
+    tr: yinelemeli yeniden ağırlıklandırılmış en küçük kareler
   forms:
     en: [IRLS]
+    tr: [IRLS]
   home: C5/02-linear-models/06-linm-robust
   prerequisites: [weighted-least-squares, m-estimator]
 - id: breakdown-point
   term:
     en: breakdown point
     vi: điểm sụp đổ
+    tr: çöküş noktası
   forms:
     en: [breakdown points]
+    tr: [çöküş noktaları]
   home: C5/02-linear-models/06-linm-robust
   prerequisites: [outlier, median]
 - id: check-loss
   term:
     en: check loss
     vi: hàm tổn thất check
+    tr: kontrol kaybı
   forms:
     en: [pinball loss]
+    tr: [pinball kaybı]
   home: C5/02-linear-models/07-linm-quantile
   prerequisites: [sample-quantile]
 - id: quantile-regression
   term:
     en: quantile regression
     vi: hồi quy phân vị
+    tr: kantil regresyonu
   forms:
     en: [regression quantile, regression quantiles]
+    tr: [regresyon kantili, regresyon kantilleri]
   home: C5/02-linear-models/07-linm-quantile
   prerequisites: [check-loss, linear-program]
 - id: within-cluster-sum-of-squares
   term:
     en: within-cluster sum of squares
     vi: tổng bình phương trong cụm
+    tr: küme içi kareler toplamı
   forms:
     en: [within-cluster sums of squares]
     vi: [tổng bình phương trong các cụm]
+    tr: [küme içi kareler toplamları]
   home: C5/07-k-means/02-kmc-problem
   prerequisites: [partition, euclidean-distance, sample-mean]
 - id: k-means-problem
   term:
     en: k-means problem
     vi: bài toán k-means
+    tr: k-ortalamalar problemi
   forms:
     en: [k-means]
     vi: [k-means]
+    tr: [k-ortalamalar]
   home: C5/07-k-means/02-kmc-problem
   prerequisites: [within-cluster-sum-of-squares, partition]
 - id: voronoi-partition
   term:
     en: Voronoi partition
     vi: phân hoạch Voronoi
+    tr: Voronoi bölüntüsü
   forms:
     en: [Voronoi cell, Voronoi cells]
     vi: [ô Voronoi]
+    tr: [Voronoi hücresi, Voronoi hücreleri]
   home: C5/07-k-means/02-kmc-problem
   prerequisites: [euclidean-distance, convex-set, partition]
 - id: lloyds-algorithm
   term:
     en: Lloyd's algorithm
     vi: thuật toán Lloyd
+    tr: Lloyd algoritması
   home: C5/07-k-means/03-kmc-lloyd
   prerequisites: [k-means-problem, voronoi-partition, local-minimum]
 - id: k-means-plus-plus
   term:
     en: k-means++
     vi: k-means++
+    tr: k-ortalamalar++
+  forms:
+    tr: [k-means++]
   home: C5/07-k-means/04-kmc-plusplus
   prerequisites: [lloyds-algorithm, expected-value]
 - id: hierarchical-clustering
   term:
     en: hierarchical clustering
     vi: phân cụm phân cấp
+    tr: hiyerarşik kümeleme
   forms:
     en: [agglomerative clustering]
     vi: [phân cụm gộp]
+    tr: [birleştirici kümeleme]
   home: C5/07-k-means/05-kmc-hierarchical
   prerequisites: [partition, dissimilarity-matrix]
 - id: linkage-criterion
   term:
     en: linkage criterion
     vi: tiêu chí liên kết
+    tr: bağlantı ölçütü
   forms:
     en: [linkage criteria, single linkage, complete linkage, average linkage, Ward linkage]
     vi: [liên kết đơn, liên kết đầy đủ, liên kết trung bình, liên kết Ward]
+    tr: [bağlantı ölçütleri, tek bağlantı, tam bağlantı, ortalama bağlantı, Ward bağlantısı]
   home: C5/07-k-means/05-kmc-hierarchical
   prerequisites: [hierarchical-clustering, euclidean-distance, within-cluster-sum-of-squares, minimum-spanning-tree]
 - id: dendrogram
   term:
     en: dendrogram
     vi: biểu đồ cây
+    tr: dendrogram
   forms:
     en: [dendrograms]
     vi: [dendrogram]
+    tr: [dendrogramlar]
   home: C5/07-k-means/05-kmc-hierarchical
   prerequisites: [hierarchical-clustering, linkage-criterion]
 - id: silhouette-coefficient
   term:
     en: silhouette coefficient
     vi: hệ số silhouette
+    tr: siluet katsayısı
   forms:
     en: [silhouette, silhouettes]
     vi: [silhouette]
+    tr: [siluet, siluetler]
   home: C5/07-k-means/06-kmc-validity
   prerequisites: [partition, euclidean-distance]
 - id: gap-statistic
   term:
     en: gap statistic
     vi: thống kê khoảng cách
+    tr: boşluk istatistiği
   forms:
     en: [gap statistics]
     vi: [thống kê gap]
+    tr: [boşluk istatistikleri]
   home: C5/07-k-means/06-kmc-validity
   prerequisites: [within-cluster-sum-of-squares, k-means-problem]
 - id: adjusted-rand-index
   term:
     en: adjusted Rand index
     vi: chỉ số Rand hiệu chỉnh
+    tr: düzeltilmiş Rand indeksi
   home: C5/07-k-means/06-kmc-validity
   prerequisites: [partition, expected-value]
 - id: similarity-graph
   term:
     en: similarity graph
     vi: đồ thị tương tự
+    tr: benzerlik çizgesi
   forms:
     en: [similarity graphs]
+    tr: [benzerlik çizgeleri]
   home: C5/09-spectral-clustering/02-spc-graphs
   prerequisites: [simple-graph, vertex-degree, dissimilarity-matrix, euclidean-distance]
 - id: normalized-laplacian
   term:
     en: normalized Laplacian
     vi: ma trận Laplace chuẩn hóa
+    tr: normalleştirilmiş Laplasyen
   home: C5/09-spectral-clustering/03-spc-laplacians
   prerequisites: [graph-laplacian, similarity-graph, rayleigh-quotient]
 - id: random-walk-laplacian
   term:
     en: random walk Laplacian
     vi: ma trận Laplace bước ngẫu nhiên
+    tr: rastgele yürüyüş Laplasyeni
   home: C5/09-spectral-clustering/03-spc-laplacians
   prerequisites: [normalized-laplacian, markov-chain, simple-random-walk]
 - id: ratio-cut
   term:
     en: ratio cut
     vi: lát cắt tỉ lệ
+    tr: oran kesimi
   forms:
     en: [RatioCut]
     vi: [RatioCut]
+    tr: [RatioCut]
   home: C5/09-spectral-clustering/04-spc-cuts
   prerequisites: [graph-cut, partition, similarity-graph]
 - id: normalized-cut
   term:
     en: normalized cut
     vi: lát cắt chuẩn hóa
+    tr: normalleştirilmiş kesim
   forms:
     en: [Ncut]
     vi: [Ncut]
+    tr: [Ncut]
   home: C5/09-spectral-clustering/04-spc-cuts
   prerequisites: [ratio-cut, vertex-degree]
 - id: spectral-embedding
   term:
     en: spectral embedding
     vi: nhúng phổ
+    tr: spektral gömme
   home: C5/09-spectral-clustering/05-spc-algorithm
   prerequisites: [normalized-laplacian, eigenvector, orthonormal-basis]
 - id: spectral-clustering
   term:
     en: spectral clustering
     vi: phân cụm phổ
+    tr: spektral kümeleme
   home: C5/09-spectral-clustering/05-spc-algorithm
   prerequisites: [spectral-embedding, k-means-problem, similarity-graph, normalized-cut]
 - id: conductance
   term:
     en: conductance of a vertex set
     vi: độ dẫn của tập đỉnh
+    tr: köşe kümesinin iletkenliği
   forms:
     en: [conductance]
     vi: [độ dẫn]
+    tr: [iletkenlik]
   home: C5/09-spectral-clustering/07-spc-cheeger
   prerequisites: [graph-cut, vertex-degree, normalized-cut]
 - id: sweep-cut
   term:
     en: sweep cut
     vi: lát cắt quét
+    tr: tarama kesimi
   home: C5/09-spectral-clustering/07-spc-cheeger
   prerequisites: [conductance, eigenvector, normalized-laplacian]
 - id: mixture-model
   term:
     en: mixture model
     vi: mô hình hỗn hợp
+    tr: karışım modeli
   forms:
     en: [mixture models, finite mixture, finite mixtures]
     vi: [hỗn hợp hữu hạn]
+    tr: [karışım modelleri, sonlu karışım, sonlu karışımlar]
   home: C5/08-mixture-models/02-gmm-mixtures
   prerequisites: [density, random-variable, probability-mass-function]
 - id: latent-variable
   term:
     en: latent variable
     vi: biến ẩn
+    tr: örtük değişken
   forms:
     en: [latent variables, hidden variable, hidden variables]
+    tr: [örtük değişkenler, gizli değişken, gizli değişkenler]
   home: C5/08-mixture-models/02-gmm-mixtures
   prerequisites: [random-variable, mixture-model]
 - id: gaussian-mixture-model
   term:
     en: Gaussian mixture model
     vi: mô hình hỗn hợp Gauss
+    tr: Gauss karışım modeli
   forms:
     en: [Gaussian mixture models, Gaussian mixture, Gaussian mixtures]
     vi: [hỗn hợp Gauss]
+    tr: [Gauss karışım modelleri, Gauss karışımı, Gauss karışımları]
   home: C5/08-mixture-models/02-gmm-mixtures
   prerequisites: [mixture-model, multivariate-normal-distribution]
 - id: label-switching
   term:
     en: label switching
     vi: hoán đổi nhãn
+    tr: etiket değişimi
   home: C5/08-mixture-models/02-gmm-mixtures
   prerequisites: [mixture-model, identifiable-model]
 - id: responsibility-of-component
   term:
     en: responsibility
     vi: độ trách nhiệm
+    tr: sorumluluk
   forms:
     en: [responsibilities]
+    tr: [sorumluluklar]
   home: C5/08-mixture-models/02-gmm-mixtures
   prerequisites: [conditional-probability, mixture-model, latent-variable]
 - id: complete-data-likelihood
   term:
     en: complete-data likelihood
     vi: hợp lý của dữ liệu đầy đủ
+    tr: tam veri olabilirliği
   forms:
     en: [complete-data likelihoods, complete-data log-likelihood, complete-data log-likelihoods]
+    tr: [tam veri olabilirlikleri, tam veri log-olabilirliği, tam veri log-olabilirlikleri]
   home: C5/08-mixture-models/03-gmm-em
   prerequisites: [log-likelihood, latent-variable]
 - id: em-algorithm
   term:
     en: EM algorithm
     vi: thuật toán EM
+    tr: EM algoritması
   forms:
     en: [EM algorithms, expectation-maximization algorithm]
+    tr: [EM algoritmaları, beklenti-maksimizasyon algoritması]
   home: C5/08-mixture-models/03-gmm-em
   prerequisites: [maximum-likelihood-estimator, complete-data-likelihood, conditional-expectation]
 - id: evidence-lower-bound
   term:
     en: evidence lower bound
     vi: cận dưới của bằng chứng
+    tr: kanıt alt sınırı
   forms:
     en: [ELBO, evidence lower bounds]
     vi: [ELBO, các cận dưới của bằng chứng]
+    tr: [ELBO, kanıt alt sınırları]
   home: C5/08-mixture-models/03-gmm-em
   prerequisites: [log-likelihood, concave-function, kullback-leibler-divergence]
 - id: random-projection
   term:
     en: random projection
     vi: phép chiếu ngẫu nhiên
+    tr: rastgele izdüşüm
   home: C5/10-random-projections/01-jll-opening
   prerequisites: [linear-map, standard-normal-distribution, euclidean-distance]
 - id: sub-gaussian-random-variable
   term:
     en: sub-Gaussian random variable
     vi: biến ngẫu nhiên dưới Gauss
+    tr: alt Gauss rastgele değişken
   forms:
     en: [sub-Gaussian]
     vi: [dưới Gauss]
+    tr: [alt Gauss]
   home: C5/10-random-projections/02-jll-subgaussian
   prerequisites: [moment-generating-function, random-variable, normal-distribution]
 - id: johnson-lindenstrauss-lemma
   term:
     en: Johnson-Lindenstrauss lemma
     vi: bổ đề Johnson-Lindenstrauss
+    tr: Johnson-Lindenstrauss lemması
   home: C5/10-random-projections/04-jll-lemma
   prerequisites: [random-projection, chi-squared-distribution, euclidean-distance]
 - id: subspace-embedding
   term:
     en: subspace embedding
     vi: phép nhúng không gian con
+    tr: alt uzay gömmesi
   home: C5/10-random-projections/05-jll-subspace
   prerequisites: [subspace, epsilon-net, random-projection, singular-value]
 - id: sketch-and-solve
   term:
     en: sketch-and-solve
     vi: phác thảo rồi giải
+    tr: taslakla ve çöz
   forms:
     en: [sketching]
     vi: [phác thảo]
+    tr: [taslaklama]
   home: C5/10-random-projections/06-jll-sketch
   prerequisites: [subspace-embedding, least-squares-solution, residual]
 - id: feature-map
   term:
     en: feature map
     vi: ánh xạ đặc trưng
+    tr: öznitelik dönüşümü
   forms:
     en: [feature maps, feature space]
+    tr: [öznitelik dönüşümleri, öznitelik uzayı]
   home: C5/11-kernel-methods/01-krn-opening
   prerequisites: [inner-product-space]
 - id: kernel-trick
   term:
     en: kernel trick
     vi: thủ thuật hạch
+    tr: çekirdek hilesi
   home: C5/11-kernel-methods/01-krn-opening
   prerequisites: [feature-map, inner-product]
 - id: positive-definite-kernel
   term:
     en: positive definite kernel
     vi: hạch xác định dương
+    tr: pozitif tanımlı çekirdek
   forms:
     en: [positive definite kernels]
+    tr: [pozitif tanımlı çekirdekler]
   home: C5/11-kernel-methods/02-krn-kernels
   prerequisites: [symmetric-matrix, positive-semidefinite]
 - id: gaussian-kernel
   term:
     en: Gaussian kernel
     vi: hạch Gauss
+    tr: Gauss çekirdeği
   forms:
     en: [Gaussian kernels]
+    tr: [Gauss çekirdekleri]
   home: C5/11-kernel-methods/02-krn-kernels
   prerequisites: [positive-definite-kernel, exponential-function, euclidean-distance]
 - id: reproducing-kernel-hilbert-space
   term:
     en: reproducing kernel Hilbert space
     vi: không gian Hilbert hạch tái sinh
+    tr: yeniden üreten çekirdekli Hilbert uzayı
   forms:
     en: [reproducing kernel Hilbert spaces, RKHS]
+    tr: [yeniden üreten çekirdekli Hilbert uzayları, RKHS]
   home: C5/11-kernel-methods/03-krn-rkhs
   prerequisites: [positive-definite-kernel, inner-product-space, completion]
 - id: reproducing-property
   term:
     en: reproducing property
     vi: tính chất tái sinh
+    tr: yeniden üretme özelliği
   home: C5/11-kernel-methods/03-krn-rkhs
   prerequisites: [reproducing-kernel-hilbert-space]
 - id: representer-theorem
   term:
     en: representer theorem
     vi: định lý biểu diễn
+    tr: temsilci teoremi
   home: C5/11-kernel-methods/04-krn-representer
   prerequisites: [reproducing-kernel-hilbert-space, orthogonal-projection]
 - id: kernel-ridge-regression
   term:
     en: kernel ridge regression
     vi: hồi quy ridge hạch
+    tr: çekirdek ridge regresyonu
   home: C5/11-kernel-methods/04-krn-representer
   prerequisites: [representer-theorem, ridge-regression]
 - id: hinge-loss
   term:
     en: hinge loss
     vi: hàm mất mát bản lề
+    tr: menteşe kaybı
   forms:
     en: [hinge losses]
+    tr: [menteşe kayıpları]
   home: C5/11-kernel-methods/05-krn-svm
   prerequisites: [support-vector-machine]
 - id: soft-margin-svm
   term:
     en: soft-margin support vector machine
     vi: máy vectơ hỗ trợ lề mềm
+    tr: yumuşak marjinli destek vektör makinesi
   forms:
     en: [soft-margin support vector machines]
+    tr: [yumuşak marjinli destek vektör makineleri]
   home: C5/11-kernel-methods/05-krn-svm
   prerequisites: [support-vector-machine, hinge-loss, reproducing-kernel-hilbert-space]
 - id: kernel-pca
   term:
     en: kernel principal component analysis
     vi: phân tích thành phần chính hạch
+    tr: çekirdek temel bileşenler analizi
   forms:
     en: [kernel PCA, kernel principal components]
+    tr: [çekirdek PCA, çekirdek temel bileşenleri]
   home: C5/11-kernel-methods/06-krn-kpca
   prerequisites: [principal-direction, positive-definite-kernel, double-centring]
 - id: random-fourier-features
   term:
     en: random Fourier features
     vi: đặc trưng Fourier ngẫu nhiên
+    tr: rastgele Fourier öznitelikleri
   home: C5/11-kernel-methods/07-krn-random-features
   prerequisites: [gaussian-kernel, normal-distribution, uniform-distribution, expected-value]

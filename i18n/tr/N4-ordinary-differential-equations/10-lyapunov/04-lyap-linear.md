@@ -1,7 +1,7 @@
 ---
 title: Doğrusal sistemler ve Lyapunov denklemi
 source: content/N4-ordinary-differential-equations/10-lyapunov/04-lyap-linear.md
-source_hash: "f8550d67"
+source_hash: "6b30fab0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $$ \mathbf{g}(\mathbf{x}) = \int_0^1 \big( D\mathbf{f}(\mathbf{p} + s\mathbf{y})
 dolayısıyla $\overline{B}_r \subseteq W$ olan her $r > 0$ ve $\lVert \mathbf{y} \rVert \le r$ için $\lVert \mathbf{g}(\mathbf{x}) \rVert \le \omega(r) \lVert \mathbf{y} \rVert$ olur. Burada $\omega(r)$, $\overline{B}_r$ üzerinde $\lVert D\mathbf{f}(\mathbf{z}) - A \rVert$'nin en büyük değeridir. $D\mathbf{f}$ sürekli olduğundan $r \to 0$ iken $\omega(r) \to 0$ olur. Şimdi $\nabla V(\mathbf{x}) = 2P\mathbf{y}$ olur ve şu eşitsizlik elde edilir:
 $$ \dot V(\mathbf{x}) = 2 \mathbf{y}^{\mathsf T} P A \mathbf{y} + 2 \mathbf{y}^{\mathsf T} P \mathbf{g}(\mathbf{x}) = -\lVert \mathbf{y} \rVert^2 + 2 \mathbf{y}^{\mathsf T} P \mathbf{g}(\mathbf{x}) \le \big( -1 + 2 \lVert P \rVert \omega(r) \big) \lVert \mathbf{y} \rVert^2 , $$
 Burada $2 \mathbf{y}^{\mathsf T} P A \mathbf{y} = \mathbf{y}^{\mathsf T} (A^{\mathsf T} P + PA) \mathbf{y}$ eşitliği kullanıldı. $\overline{B}_\rho \subseteq W$ ve $\omega(\rho) < 1 / (4 \lVert P \rVert)$ olacak biçimde $\rho > 0$ seçin. O zaman $B_\rho$ üzerinde $\mathbf{p}$ dışında $\dot V \le -\frac12 \lVert \mathbf{y} \rVert^2 < 0$ olur ve @thm:lyap-asymptotic uygulanır.
+:::
+
+::: lean cor:lyap-linearization
 :::
 
 Sonuç, Bölüm 9 teoreminden daha fazlasını verir: azalma hızını verir (@exr:lyap-exponential) ve @prop:lyap-sublevel ile çekim havzasının içinde bir bölge verir.

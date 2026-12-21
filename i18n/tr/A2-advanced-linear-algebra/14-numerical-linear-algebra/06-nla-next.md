@@ -1,12 +1,12 @@
 ---
 title: Sonraki adım
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/06-nla-next.md
-source_hash: "a2a69bc6"
+source_hash: "2777496c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A2, cebir rafının ikinci basamağıdır ve pek çok cilt buradan başlar. @fig:nla-next-volumes içindeki resim, yol haritasında A2'yi ön koşulları arasında sayan dokuz cildi, öbür ön koşullarıyla birlikte gösteriyor.
+A2, cebir rafının ikinci basamağıdır ve pek çok cilt buradan başlar. @fig:nla-next-volumes içindeki resim, yol haritasında A2'yi ön koşulları arasında sayan on bir cildi, öbür ön koşullarıyla birlikte gösteriyor.
 
 ::: figure fig:nla-next-volumes {fig=a2-nla-next-volumes width=0.95}
 A2 üzerine kurulan ciltler; raflara göre gruplanmış, el kitabının yol haritası tablolarından alınarak çizilmiştir. Her cildin yanında öbür ön koşulları yer alır.

@@ -1,7 +1,7 @@
 ---
 title: Baire teoremi metrik uzayların ötesinde
 source: content/G1-topology/11-complete-baire/04-cplt-baire.md
-source_hash: "0e7868d0"
+source_hash: "fc34a69d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $X$ yerel kompakt bir Hausdorff uzayı olsun, $W$ kümesi $X$ içinde açık ols
 $X^*$ tek nokta kompaktlaştırması kompakt bir Hausdorff uzayıdır (@thm:tcpt-one-point). Bu yüzden @thm:sax-compact-normal gereğince normaldir ve noktaları kapalıdır. $W$ kümesi $X^*$ içinde açıktır. Öyleyse $X^*$ içinde, $x \in V$ olan ve $X^*$ içindeki kapanışı $W$ içinde kalan açık bir $V$ kümesi vardır. $V \subseteq W$ alabiliriz, böylece $V$ kümesi $X$ içinde açıktır. $V$'nin $X^*$ içindeki kapanışı kompakt bir uzayın kapalı alt kümesidir, bu yüzden kompakttır ve $X$ içinde yer alır. Dolayısıyla bu kapanış aynı zamanda $V$'nin $X$ içindeki kapanışıdır.
 :::
 
+::: lean lem:cplt-lch-closures
+:::
+
 ::: theorem thm:cplt-baire-lch (Yerel kompakt uzaylar için Baire teoremi)
 Her yerel kompakt Hausdorff uzayı bir Baire uzayıdır.
 :::
 
 ::: proof
 $U_1, U_2, \dots$, $X$'in yoğun açık kümeleri olsun ve $W$ boş olmayan açık bir küme olsun. $W$ içinde $\bigcap_n U_n$ kümesine ait bir nokta bulacağız. $U_1$ yoğun olduğundan $W \cap U_1$ kümesi açıktır ve boş değildir. @lem:cplt-lch-closures gereğince $\overline{V_1}$ kompakt ve $\overline{V_1} \subseteq W \cap U_1$ olacak şekilde boş olmayan açık bir $V_1$ kümesi vardır. $V_n$ verildiğinde $V_n \cap U_{n + 1}$ kümesi açıktır ve boş değildir. $\overline{V_{n + 1}} \subseteq V_n \cap U_{n + 1}$ olacak şekilde boş olmayan açık bir $V_{n + 1}$ seçeriz (@fig:cplt-baire-lch). $\overline{V_n}$ kapalı kümeleri boş değildir, iç içedir ve kompakt $\overline{V_1}$ kümesinde yer alır. Bunlardan oluşan sonlu bir ailenin kesişimi en küçük olandır ve boş değildir. Bu yüzden @thm:tcpt-fip gereğince ortak bir $p$ noktaları vardır. O zaman $p \in \overline{V_1} \subseteq W$ olur, her $n$ için $p \in \overline{V_{n + 1}} \subseteq U_{n + 1}$ olur ve $p \in U_1$ olur.
+:::
+
+::: lean thm:cplt-baire-lch
 :::
 
 ::: figure fig:cplt-baire-lch {fig=g1-cplt-baire-lch width=0.75}
@@ -36,6 +42,9 @@ Boş olmayan, sayılabilir, yerel kompakt bir Hausdorff uzayının bir yalıtıl
 
 ::: proof
 $X = \{ x_1, x_2, \dots \}$ olsun. $X$ bir Hausdorff uzayı olduğundan her nokta kapalıdır. Hiçbir nokta yalıtılmış değilse her $X \setminus \{ x_n \}$ kümesi açık ve yoğundur ve bunların kesişimi boştur. Bu, @thm:cplt-baire-lch ile çelişir. Bir $G$ grubu için bir $\{ g \}$ kümesi açıktır. Her $h \in G$ için $x \mapsto h g^{-1} x$ dönüşümü $G$'nin $g$'yi $h$'ye götüren bir homeomorfizmasıdır, dolayısıyla $\{ h \}$ açıktır.
+:::
+
+::: lean prop:cplt-countable-lch
 :::
 
 Demek ki hiç yalıtılmış noktası olmayan $\mathbb{Q}$ yerel kompakt değildir ve çemberin alt uzayı olarak aldığı topolojiyle $\mathbb{Q}/\mathbb{Z}$ grubu da yerel kompakt değildir. $\mathbb{Q}$ uzayı ayrıca bir Baire uzayı da değildir: yukarıdaki ispat ona olduğu gibi uygulanır.

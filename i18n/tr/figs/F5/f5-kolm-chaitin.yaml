@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-kolm-chaitin.py in Turkish.
+'$\text{more than half}$': '$\text{yarıdan fazla}$'
+'$T \text{ proves } C(x) > L \text{ only here}$': '$T \vdash C(x) > L \text{ yalnız burada}$'
+'$\text{true, unprovable in } T$': '$\text{doğru; } T \text{ ispatlayamaz}$'

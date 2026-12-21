@@ -1,7 +1,7 @@
 ---
 title: Lyapunov fonksiyonları
 source: content/N4-ordinary-differential-equations/10-lyapunov/02-lyap-functions.md
-source_hash: "f5c1c17c"
+source_hash: "b3dd0dfc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ sisteminin bir denge noktas
 
 1. $V(\mathbf{p}) = 0$ ve $\mathbf{x} \ne \mathbf{p}$ olan her $\mathbf{x} \in U$ için $V(\mathbf{x}) > 0$,
 2. her $\mathbf{x} \in U$ için $\dot V(\mathbf{x}) \le 0$.
+:::
+
+::: lean def:lyap-function
 :::
 
 Birinci koşul, $V$'nin $\mathbf{p}$'de $0$ değeriyle kesin bir minimumu olduğunu söyler. $\mathbf{p}$'de kesin minimumu olan bir fonksiyondan $\mathbf{p}$'deki değerini çıkardığımızda böyle bir $V$ elde ederiz ve $\dot V$ değişmez. $U$ kümesi küçük olabilir: yalnızca $\mathbf{p}$ yakınındaki davranış önemlidir.

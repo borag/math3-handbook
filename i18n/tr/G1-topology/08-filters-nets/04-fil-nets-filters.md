@@ -1,7 +1,7 @@
 ---
 title: Ağlar ve filtreler tek bir teoridir
 source: content/G1-topology/08-filters-nets/04-fil-nets-filters.md
-source_hash: "08e87fa2"
+source_hash: "3d8cf271"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Orijine doğru sarmal çizerek yaklaşan $x_n = (1/n) (\cos n, \sin n)$ dizisini
 3. Bu, madde 1 ve 2'den çıkar.
 
 4. Bu @exr:fil-nets-filters-proof alıştırmasıdır.
+:::
+
+::: lean thm:fil-nets-filters
 :::
 
 Demek ki iki dil aynı şeyleri söylüyor ve birindeki her teoremin diğerinde bir ispatı var. @fig:fil-correspondence aralarındaki iki dönüşümü çiziyor. Filtrelerden ağlara ve geri dönen dönüşüm, madde 2 gereğince aynı filtreyi verir. Ağlardan filtrelere ve geri dönen dönüşüm yeni indisli yeni bir ağ verir; bu ağın kuyruk filtresi aynıdır, dolayısıyla limitleri de aynıdır.

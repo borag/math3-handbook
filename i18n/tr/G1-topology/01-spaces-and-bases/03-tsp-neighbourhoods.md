@@ -1,7 +1,7 @@
 ---
 title: Komşuluklar ve diziler
 source: content/G1-topology/01-spaces-and-bases/03-tsp-neighbourhoods.md
-source_hash: "eef2694c"
+source_hash: "19c744b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bu kısımda $X$ bir topolojik uzaydır.
 
 ::: definition def:tsp-neighbourhood (Komşuluk)
 $x \in U \subseteq N$ koşulunu sağlayan bir $U$ açık kümesi varsa, bir $N \subseteq X$ kümesine $x$ noktası için bir **komşuluk** (neighbourhood) denir.
+:::
+
+::: lean def:tsp-neighbourhood
 :::
 
 @fig:tsp-neighbourhoods içindeki resimde olduğu gibi, bir komşuluğun açık olması gerekmez. Bir metrik uzayda $N$, ancak ve ancak bir $B(x, r)$ yuvarını içeriyorsa $x$ noktasının komşuluğudur.
@@ -33,6 +36,9 @@ $\mathcal{N}(x)$, $x$ noktasının komşuluklarının ailesi olsun. Bu ailenin d
 
 ::: definition def:tsp-convergence (Yakınsak dizi)
 $x$'in her $N$ komşuluğu için, her $n \ge n_0$ için $x_n \in N$ koşulunu sağlayan bir $n_0$ varsa, $X$ içindeki bir $(x_n)$ dizisi bir $x$ noktasına **yakınsar** (converges). O zaman $x$'e dizinin bir **limit**i denir ve $x_n \to x$ yazarız.
+:::
+
+::: lean def:tsp-convergence
 :::
 
 Bir metrik uzayda $x$ merkezli her yuvar bir komşuluktur ve her komşuluk bir yuvar içerir, dolayısıyla bu, @def:mtop-limit ile verilen yakınsamadır. Genel bir uzayda limitlerin tek olması gerekmez. Aşikâr topolojide her noktanın tek komşuluğu $X$'tir, bu yüzden her dizi her noktaya yakınsar. Sierpiński uzayında $1, 1, 1, \dots$ sabit dizisi hem $1$'e hem de $0$'a yakınsar.

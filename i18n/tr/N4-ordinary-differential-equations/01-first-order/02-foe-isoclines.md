@@ -1,7 +1,7 @@
 ---
 title: Yön alanları ve izoklinler
 source: content/N4-ordinary-differential-equations/01-first-order/02-foe-isoclines.md
-source_hash: "2a126a2a"
+source_hash: "6e2fbbf4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $y' = f(t, y)$ denkleminin [[direction-field]] her $(t, y)$ noktasında eğimi $
 $f$, düzlemin bir $U$ açık kümesinde tanımlı bir fonksiyon ve $c$ bir gerçek sayı olsun. $y' = f(t, y)$ denkleminin $c$ eğimli **izoklin**i (isocline) şu kümedir:
 $$ \{ (t, y) \in U : f(t, y) = c \} . $$
 $0$ eğimli izokline [sıfır eğimli eğri]{.idx} denir.
+:::
+
+::: lean def:foe-isocline
 :::
 
 Bir izoklin üzerinde alanın bütün parçaları paraleldir. Bu yüzden izoklin ve üzerinde birkaç paralel parça çizilir. Bir çözüm $c$ eğimli izoklini $c$ eğimiyle keser. Sıfır eğimli eğrinin bir noktasında çözümün teğeti yataydır. Sıfır eğimli eğrinin her bir yanında, $f$'nin sürekli olduğu ve o yanın bağlantılı olduğu yerde $f$'nin işareti sabittir. Bu yüzden çözümler bir yanda yükselir, öbür yanda alçalır.

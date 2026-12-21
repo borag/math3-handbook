@@ -1,7 +1,7 @@
 ---
 title: Limit kümeleri
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/02-pbt-limit-sets.md
-source_hash: "a9122cb1"
+source_hash: "fa4f77f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:pbt-omega-limit (Limit kümeleri)
 $\boldsymbol{\xi} \in W$, çözümü her $t \ge 0$ için var olan bir nokta olsun. **$\omega$-limit kümesi** (omega-limit set) $\omega(\boldsymbol{\xi})$, $t_k \to \infty$ olacak şekilde $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ koşulunu sağlayan zamanlar bulunan $\mathbf{q}$ noktalarının kümesidir. Çözüm her $t \le 0$ için var olduğunda, **$\alpha$-limit kümesi** (alpha-limit set) $\alpha(\boldsymbol{\xi})$, bazı $t_k \to -\infty$ zamanları için $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ olan $\mathbf{q}$ noktalarının kümesidir.
+:::
+
+::: lean def:pbt-omega-limit
 :::
 
 Bölüm 10, LaSalle ilkesini ispatlamak için $\omega$-limit kümesini kullandı. Adlar Yunan alfabesinin ilk ve son harflerinden gelir: uzak geçmiş için $\alpha$, uzak gelecek için $\omega$. $\boldsymbol{\xi}$ noktasının $\mathbf{f}$ için $\alpha$-limit kümesi, akışı $\varphi_{-t}$ olan ters alan $-\mathbf{f}$ için $\omega$-limit kümesidir. Bu yüzden $\omega$ hakkındaki her olgu $\alpha$ hakkında da bir olgu verir.
@@ -36,6 +39,9 @@ $\boldsymbol{\xi}$ noktasının çözümü her $t \ge 0$ için bir kompakt $K \s
 Bağlantılılık dışındaki her şey @lem:lyap-limit-set ile verilir. $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$ ve $\Omega = \omega(\boldsymbol{\xi})$ yazalım. $\Omega = A \cup B$ olsun; $A$, $B$ boş olmayan, kapalı ve ayrık olsun. İkisi de kompakttır, bu yüzden $d = \operatorname{dist}(A, B) > 0$ olur. $g(\mathbf{y}) = \operatorname{dist}(\mathbf{y}, A)$ olsun. Bu, $A$ üzerinde $g = 0$ ve $B$ üzerinde $g \ge d$ olan sürekli bir fonksiyondur.
 
 Çözüm, keyfî olarak geç zamanlarda hem $A$'nın hem $B$'nin yakınına gelir. Bu yüzden $g(\mathbf{x}(s_k)) < d/2$ ve $g(\mathbf{x}(t_k)) > d/2$ olacak şekilde $s_1 < t_1 < s_2 < t_2 < \cdots \to \infty$ zamanları vardır. Ara değer teoremi gereğince $g(\mathbf{x}(\tau_k)) = d/2$ olan bir $\tau_k \in (s_k, t_k)$ vardır. $\mathbf{x}(\tau_k)$ noktaları $K$ içindedir, bu yüzden bir alt dizi bir $\mathbf{q}$ noktasına yakınsar. O zaman $\mathbf{q} \in \Omega$ ve $g(\mathbf{q}) = d/2$ olur. Ama $A$ üzerinde $g = 0$, $B$ üzerinde $g \ge d$ olduğundan $\mathbf{q} \notin A \cup B = \Omega$ olur. Bu bir çelişkidir.
+:::
+
+::: lean thm:pbt-limit-set
 :::
 
 Kompaktlık önemlidir. @exr:pbt-connected alıştırmasında $|x| < 1$ şeridindeki bir çözüm, şeridin yukarısına ve aşağısına daha da uzanan giderek daha uzun halkalar çizerek dolanır. Onun $\omega$-limit kümesi $x = \pm 1$ doğru çiftidir ve bağlantılı değildir. Oradaki çözüm sınırlı değildir.

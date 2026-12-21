@@ -112,7 +112,7 @@ y3 := f.Sub(f.Neg(f.Mul(f.Add(lam, c.A1), x3)), f.Add(nu, c.A3))
 
 ## Aynı kural karmaşık sayılar üzerinde
 
-N5'te grup işlemiyle bir simitin toplaması olarak tanıştık. $z \mapsto (\wp(z), \wp'(z))$ dönüşümü $\mathbb{C}/\Lambda$ kümesini $y^2 = 4x^3 - g_2x - g_3$ eğrisinin üzerine gönderir (@prop:ell-torus-curve). $y = 2Y$ dönüşümü bir kısa biçim verir ve bir $m$ eğimi $\lambda = m/2$ olur. Böylece $\wp(z) \neq \wp(w)$ olmak üzere $x_1 = \wp(z)$ ve $x_2 = \wp(w)$ için @eq:glaw-short-add eşitliği şunu söyler:
+N5'te grup işlemiyle bir simidin toplaması olarak tanıştık. $z \mapsto (\wp(z), \wp'(z))$ dönüşümü $\mathbb{C}/\Lambda$ kümesini $y^2 = 4x^3 - g_2x - g_3$ eğrisinin üzerine gönderir (@prop:ell-torus-curve). $y = 2Y$ dönüşümü bir kısa biçim verir ve bir $m$ eğimi $\lambda = m/2$ olur. Böylece $\wp(z) \neq \wp(w)$ olmak üzere $x_1 = \wp(z)$ ve $x_2 = \wp(w)$ için @eq:glaw-short-add eşitliği şunu söyler:
 $$ x_3 = \frac{m^2}{4} - x_1 - x_2 , \qquad m = \frac{\wp'(z) - \wp'(w)}{\wp(z) - \wp(w)} , $$
 @thm:ell-addition gereğince $x_3 = \wp(z + w)$ olur. $y$'nin işareti de uyuşur: doğrunun üçüncü noktası $\Phi(-z - w)$ noktasıdır ve $\wp'$ tek fonksiyon olduğundan yansıması $\Phi(z + w)$ olur. Böylece dönüşüm $z + w$ değerini noktaların toplamına taşır (@eq:ell-group-law).
 

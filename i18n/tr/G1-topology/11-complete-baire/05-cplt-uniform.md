@@ -1,7 +1,7 @@
 ---
 title: Düzgün uzaylar
 source: content/G1-topology/11-complete-baire/05-cplt-uniform.md
-source_hash: "262fc276"
+source_hash: "57330efe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,8 +20,14 @@ $X \times X$ üzerinde aşağıdaki özelliklere sahip bir $\mathcal{U}$ [[set-f
 Bir düzgün yapıyla birlikte verilen $X$ kümesine **düzgün uzay** (uniform space) denir.
 :::
 
+::: lean def:cplt-uniform-space
+:::
+
 ::: definition def:cplt-entourage (Dolay)
 Bir $\mathcal{U}$ düzgün yapısının üyelerine onun **dolay**ları (entourage) denir. Bir $U$ dolayı ve $x \in X$ için $U[x] = \{ y : (x, y) \in U \}$ yazın.
+:::
+
+::: lean def:cplt-entourage
 :::
 
 $(x, y) \in U$ ifadesini “$x$ ve $y$ birbirine $U$-yakındır” diye okuyun. Koşul 3 üçgen eşitsizliğidir: $V$ büyüklüğündeki iki adım, toplamda en çok $U$ büyüklüğünde bir adım eder (@fig:cplt-entourage). Bir düzgün uzayın bir topolojisi vardır: bir $U$ dolayı için $U[x] \subseteq N$ oluyorsa $N$ kümesi $x$'in bir komşuluğudur. Aksiyomları @exr:cplt-uniform-topology alıştırması kontrol ediyor. Düzgün uzaylar arasındaki bir $f \colon X \to Y$ dönüşümü, $Y$'nin her $V$ dolayı için $\{ (x, x') : (f(x), f(x')) \in V \}$ kümesi $X$'in bir dolayı ise düzgün süreklidir.
@@ -36,6 +42,9 @@ $(X, d)$ bir metrik uzay olsun ve $U_\varepsilon = \{ (x, y) : d(x, y) < \vareps
 
 ::: proof
 $U_\varepsilon$ kümeleri bir filtre tabanı oluşturur, çünkü $U_\varepsilon \cap U_\delta = U_{\min(\varepsilon, \delta)}$ olur. Her biri $\Delta_X$'i içerir, her biri simetriktir ve üçgen eşitsizliği gereğince $U_{\varepsilon/2} \circ U_{\varepsilon/2} \subseteq U_\varepsilon$ olur. $U_\varepsilon[x]$ kümesi $B(x, \varepsilon)$ yuvarıdır, bu yüzden komşuluklar metriğin komşuluklarıdır. $f$ üzerindeki koşul şunu söyler: her $\varepsilon > 0$ için, $d(x, x') < \delta$ olduğunda $d(f(x), f(x')) < \varepsilon$ olacak şekilde bir $\delta > 0$ vardır. Bu, [[uniformly-continuous-map|düzgün süreklilik]]tir.
+:::
+
+::: lean prop:cplt-metric-uniform
 :::
 
 Denk metrikler farklı düzgün yapılar verebilir. $(0, 1)$ üzerinde, Kısım 1'deki $\rho$ metriği $h$ dönüşümünü düzgün sürekli yapar, olağan metrik yapmaz. Demek ki düzgün yapı topolojiden fazlasını, metrikten azını taşır.
@@ -56,6 +65,9 @@ Bir metrik uzaydaki $(x_n)$ dizisi, her $\varepsilon$ için bir $\{ x_n : n \ge 
 Bir $X$ düzgün uzayında her $U$ dolayı için $A \times A \subseteq U$ olan bir $A \in \mathcal{F}$ varsa $\mathcal{F}$ filtresine bir **Cauchy filtresi** (Cauchy filter) denir. Her Cauchy filtresi yakınsıyorsa $X$ uzayına tam denir.
 :::
 
+::: lean def:cplt-cauchy-filter
+:::
+
 Yakınsak bir filtre bir Cauchy filtresidir. $\mathcal{F} \to x$ olsun (@def:fil-filter-limit) ve $U$ bir dolay olsun. $V \circ V \subseteq U$ olan simetrik bir $V$ dolayı alın; örneğin $W \circ W \subseteq U$ olan bir $W$ için $W \cap W^{-1}$. O zaman $A = V[x]$, $x$'in bir komşuluğudur, dolayısıyla $A \in \mathcal{F}$ olur ve $A$'nın iki noktası $V \circ V$-yakındır.
 
 ::: proposition prop:cplt-metric-complete (Tamlığın iki anlamı)
@@ -64,6 +76,9 @@ Bir metrik uzay, ancak ve ancak her Cauchy dizisi yakınsıyorsa bir düzgün uz
 
 ::: proof
 Uzay bir düzgün uzay olarak tam olsun ve $(x_n)$ bir Cauchy dizisi olsun. Dizinin kuyrukları bir filtre tabanı oluşturur ve bu bazın filtresi bir Cauchy filtresidir. Filtre bir $x$ noktasına yakınsar, bu yüzden $x$ merkezli her yuvar bir kuyruk içerir ve $x_n \to x$ olur. Tersine, her Cauchy dizisi yakınsasın ve $\mathcal{F}$ bir Cauchy filtresi olsun. $A_n \times A_n \subseteq U_{1/n}$ olan $A_n \in \mathcal{F}$ kümelerini ve $x_n \in A_1 \cap \dots \cap A_n$ noktalarını seçin. $m \ge n$ için $x_m$ ve $x_n$ noktaları $A_n$ içindedir, bu yüzden $d(x_m, x_n) < 1/n$ olur ve bir $x$ için $x_n \to x$ olur. $A_n$'nin her noktasının $x_n$'e uzaklığı $1/n$'den küçüktür, dolayısıyla $A_n \subseteq B(x, 1/n + d(x_n, x))$ olur ve bu yuvar $\mathcal{F}$'ye aittir. Yarıçapı $0$'a gider, bu yüzden $x$ merkezli her yuvar $\mathcal{F}$'ye aittir ve $\mathcal{F} \to x$ olur.
+:::
+
+::: lean prop:cplt-metric-complete
 :::
 
 Demek ki bir topolojik grubun, metrik olmadan da kendi Cauchy filtreleri ve kendi tamlığı vardır. Toplama altında $\mathbb{Q}$ grubu tam değildir ve tamlaması $\mathbb{R}$'dir. Bir düzgün uzayın topolojisi @def:ury-completely-regular içindeki ayırma özelliğine sahiptir ve ancak ve ancak dolayların kesişimi $\Delta_X$ ise bir $T_1$ topolojisidir. Tersine, her tam regüler uzayın, topolojisini veren bir düzgün yapısı vardır [@engelking1989]. @fig:cplt-classes içindeki resim üç yapı türünü gösteriyor.

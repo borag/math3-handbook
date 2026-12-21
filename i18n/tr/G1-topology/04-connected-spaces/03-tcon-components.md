@@ -1,7 +1,7 @@
 ---
 title: Bileşenler ve yarı bileşenler
 source: content/G1-topology/04-connected-spaces/03-tcon-components.md
-source_hash: "6bc62cb7"
+source_hash: "5317ddd1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bağlantılı olmayan bir uzay parçalara ayrılır. Onu parçalamanın iki doğ
 
 ::: definition def:tcon-component (Bileşen)
 $X$ bir topolojik uzay ve $x \in X$ olsun. $X$'in $x$'i içeren bütün bağlantılı alt kümelerinin $C(x)$ birleşimine $x$'in **bileşen**i (component) denir.
+:::
+
+::: lean def:tcon-component
 :::
 
 ::: proposition prop:tcon-components-partition (Bileşenler)
@@ -24,10 +27,16 @@ $X$ bir topolojik uzay olsun.
 $C(x)$ kümesi, $x$'i içeren bağlantılı kümelerin birleşimidir, bu yüzden @thm:tcon-union gereğince bağlantılıdır ve bu kümelerin her birini içerir. Kapanışı @thm:tcon-closure gereğince bağlantılıdır ve $x$'i içerir, yani $\overline{C(x)} \subseteq C(x)$ olur ve $C(x)$ kapalıdır. $C(x)$ ve $C(y)$ kümelerinin ortak bir noktası varsa $C(x) \cup C(y)$ bağlantılıdır ve $x$ ile $y$'yi içerir. Dolayısıyla hem $C(x)$ içinde hem $C(y)$ içinde kalır ve $C(x) = C(y)$ olur. Madde 3'te bir bileşenin tümleyeni sonlu sayıda kapalı kümenin birleşimidir, bu yüzden kapalıdır.
 :::
 
+::: lean prop:tcon-components-partition
+:::
+
 Her bileşen tek bir noktaysa uzay tümüyle bağlantısızdır (@def:mcon-totally-disconnected). Rasyonel sayılar, Cantor kümesi ve Sorgenfrey doğrusu örneklerdir (@exr:tcon-q-cantor ve @exr:tcon-sorgenfrey).
 
 ::: definition def:tcon-quasi-component (Yarı bileşen)
 $X$ bir topolojik uzay ve $x \in X$ olsun. $X$'in $x$'i içeren bütün açık-kapalı alt kümelerinin $Q(x)$ kesişimine $x$'in **yarı bileşen**i (quasi-component) denir.
+:::
+
+::: lean def:tcon-quasi-component
 :::
 
 Hiçbir açık-kapalı küme $x$ ile $y$'den birini içerip ötekini içermiyorsa $y$ noktası $Q(x)$ içindedir. Hem açık hem kapalı bir küme $y$'yi içerip $x$'i içermiyorsa tümleyeni $x$'i içerir ve $y$'yi içermez. Yani bu bir denklik bağıntısıdır ve yarı bileşenler onun sınıflarıdır.
@@ -46,6 +55,9 @@ Madde 1 ve 2, @exr:tcon-quasi-proof alıştırmasıdır. Madde 3 için her $S_n$
 $W$, $p$'yi içeren açık-kapalı bir küme olsun. $W$ açık olduğu için $p$ merkezli bir dairedeki $X$ noktalarını içerir, dolayısıyla yeterince büyük her $n$ için $S_n$ ile kesişir. $W \cap S_n$ kümesi bağlantılı $S_n$ içinde açık-kapalıdır, yani $S_n$'ye eşittir. Böylece $W$, yeterince büyük her $n$ için $(1/n, 1)$ noktalarını ve $W$ kapalı olduğu için bunların limiti olan $q$'yu içerir. Demek ki $Q(p) = \{ p, q \}$.
 
 Madde 2 gereğince $C(p)$ bileşeni $\{ p, q \}$ içinde kalır. İki noktanın çevresinde ayrık daireler vardır, bu yüzden $\{ p, q \}$ bağlantılı değildir ve $C(p) = \{ p \}$ olur.
+:::
+
+::: lean prop:tcon-quasi
 :::
 
 @fig:tcon-quasi içindeki resim uzayı gösterir. $q$ noktası doğru parçalarının üst uçlarının, $p$ noktası ise alt uçlarının limitidir, bu yüzden hiçbir açık-kapalı küme onları ayıramaz. Yine de farklı bileşenlerdedirler.

@@ -1,7 +1,7 @@
 ---
 title: Açık ve kapalı dönüşümler
 source: content/G1-topology/02-maps-and-homeomorphisms/04-tmap-open-closed.md
-source_hash: "bf33a96e"
+source_hash: "1182fe28"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Sürekli bir dönüşüm açık kümeleri açık kümelere geri çeker. Açık k
 $X$'in her $U$ açık kümesi için $f(U)$, $Y$'de açık olduğunda bir $f \colon X \to Y$ dönüşümüne **açık dönüşüm** (open map) denir.
 :::
 
+::: lean def:tmap-open-map
+:::
+
 ::: definition def:tmap-closed-map (Kapalı dönüşüm)
 $X$'in her $F$ kapalı kümesi için $f(F)$, $Y$'de kapalı olduğunda bir $f \colon X \to Y$ dönüşümüne **kapalı dönüşüm** (closed map) denir.
+:::
+
+::: lean def:tmap-closed-map
 :::
 
 Görüntüler birleşimleri korur: $f(\bigcup_i U_i) = \bigcup_i f(U_i)$. Bu yüzden $X$'in bir tabanındaki her $B$ için $f(B)$ açıksa $f$ açıktır. Görüntüler kesişimleri ya da tümleyenleri korumaz; ters görüntülerde iki kavram örtüştüğü hâlde açık ve kapalı dönüşümlerin farklı olmasının nedeni budur.
@@ -24,6 +30,9 @@ Sürekli bir birebir örten $f \colon X \to Y$ dönüşümü için şunlar denkt
 
 ::: proof
 $g = f^{-1}$ tersi için her $U \subseteq X$ için $g^{-1}(U) = f(U)$ olur. Bu yüzden $g$, ancak ve ancak her açık $U$ için $f(U)$ açık ise, yani $f$ açık ise süreklidir. @thm:tmap-equivalent-forms içindeki (2) gereğince $g$, ancak ve ancak her kapalı $F$ için $f(F)$ kapalı ise, yani $f$ kapalı ise süreklidir.
+:::
+
+::: lean prop:tmap-open-bijection
 :::
 
 ::: example ex:tmap-projection (Düzlemin izdüşümü)

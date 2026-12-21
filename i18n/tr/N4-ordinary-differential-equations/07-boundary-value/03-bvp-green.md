@@ -1,7 +1,7 @@
 ---
 title: "Green fonksiyonu"
 source: content/N4-ordinary-differential-equations/07-boundary-value/03-bvp-green.md
-source_hash: "3c1b8fc1"
+source_hash: "1519b0ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Sıfırdan farklı $\gamma_a$, $\gamma_b$ verileri genelliği bozmaz: $w$, $B_a 
 ::: definition def:bvp-green (Green fonksiyonu)
 $Ly = 0$ homojen probleminin @eq:bvp-homogeneous-conditions koşullarıyla yalnızca $y = 0$ çözümünün olduğunu varsayın. $G$, $[a, b] \times [a, b]$ karesi üzerinde sürekli bir fonksiyon olsun. Her sürekli $g$ için $Ly = g$ probleminin @eq:bvp-homogeneous-conditions koşullarıyla çözümü şu ise, $G$'ye problemin bir **Green fonksiyonu** (Green's function) denir:
 $$ y(t) = \int_a^b G(t, s) \, g(s) \, ds . $$ {#eq:bvp-green-integral}
+:::
+
+::: lean def:bvp-green
 :::
 
 Böyle bir $G$ en çok bir tanedir. $G_1$ ve $G_2$ ikisi de bu özelliğe sahipse, sabit bir $t$ için $H(s) = G_1(t, s) - G_2(t, s)$ sürekli fonksiyonu her sürekli $g$ için $\int_a^b H g \, ds = 0$ sağlar. $g = H$ alınca $\int_a^b H^2 \, ds = 0$ olur, yani $H = 0$.
@@ -88,6 +91,9 @@ $$ G(t, s) = \frac{u\big( \min(t, s) \big) \, v\big( \max(t, s) \big)}{C} . $$
 $y = u$ ve $z = v$ için @eq:bvp-lagrange gereğince $P (u' v - u v')$ fonksiyonunun türevi $(Lu) v - u (Lv) = 0$ olur, yani $C$ sabittir. $P \ne 0$ ve $W \ne 0$ olduğundan $C \ne 0$ olur. $P$'ye bölününce $Ly = g$ denklemi $y'' + \frac{P'}{P} y' + \frac{Q}{P} y = \frac{g}{P}$ olur ve bu denklemin $u$, $v$, $W$ fonksiyonları aynıdır. @thm:bvp-green gereğince çözümü şudur:
 $$ y(t) = \int_a^b \frac{u(\min(t, s)) \, v(\max(t, s))}{W(s)} \, \frac{g(s)}{P(s)} \, ds , $$
 Burada $W(s) P(s) = C$ olur.
+:::
+
+::: lean prop:bvp-green-symmetric
 :::
 
 $g \mapsto y$ dönüşümü, çekirdeği sürekli olan $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ integral operatörüdür. @thm:asc-integral-operator gereğince $C[a, b]$ üzerinde bir kompakt operatördür ve önermeye göre simetriktir: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. Böylece $Ly = g$ sınır değer problemi $y = \mathcal{G} g$ ile denktir. $Ly + \lambda y = g$ problemi de @def:cmap-integral-equation tanımındaki türden bir [[integral-equation|integral denklemi]] olan $y + \lambda \mathcal{G} y = \mathcal{G} g$ olur. Bölüm 8, özdeğer teorisini bu operatör üzerine kurar.

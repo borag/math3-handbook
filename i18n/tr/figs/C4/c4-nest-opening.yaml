@@ -1,0 +1,4 @@
+# The labels of figs/C4/c4-nest-opening.py in Turkish.
+'$\text{gradient descent}$': '$\text{gradyan inişi}$'
+'$\text{constant momentum}$': '$\text{sabit momentum}$'
+'$\text{momentum } (t_k - 1)/t_{k+1}$': '$\text{momentum } (t_k - 1)/t_{k+1}$'

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/09-tychonoff/exercises.md
-source_hash: "1340924b"
+source_hash: "b692b7ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $[0, 1]$ aralığından, açık kümeleri $\varnothing$, $\{ 1 \}$ ve $\{ 0, 1 \
 
 ::: exercise exr:tych-lean {level=2 lean=true}
 Mathlib ile Lean'de, kompakt alt kümelerin çarpımı için Tychonoff teoremini ifade edin ve ispatlayın: her $i$ için $s_i \subseteq X_i$ kompaktsa $\prod_i s_i$ kümesi kompakttır. Sonra kompakt uzayların çarpımının kompakt bir uzay olduğunu gösterin ve ispatın kullandığı aksiyomları yazdırın.
+:::
+
+::: lean exr:tych-lean
 :::
 
 ::: exercise exr:tych-alexander-proof {level=3}

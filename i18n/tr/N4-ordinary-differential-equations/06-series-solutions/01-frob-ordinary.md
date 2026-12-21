@@ -1,7 +1,7 @@
 ---
 title: Kuvvet serisi çözümleri
 source: content/N4-ordinary-differential-equations/06-series-solutions/01-frob-ordinary.md
-source_hash: "2e8f0d77"
+source_hash: "0fda378c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Sağ taraf yalnızca $a_0, \dots, a_{k+1}$ katsayılarını içerir, bu yüzden 
 
 ::: definition def:frob-ordinary-point (Adi nokta)
 $p$ ve $q$, $t_0$ noktasında analitikse, yani $t - t_0$ cinsinden, yakınsaklık yarıçapı pozitif olan kuvvet serileriyle veriliyorsa, $t_0$ noktasına @eq:frob-second-order denkleminin **adi nokta**sı (ordinary point) denir. Adi olmayan noktaya tekil nokta denir.
+:::
+
+::: lean def:frob-ordinary-point
 :::
 
 Polinom katsayılı $P(t) y'' + Q(t) y' + R(t) y = 0$ denkleminde $P$'ye böleriz. $P(t_0) \ne 0$ olan bir nokta adidir, çünkü o zaman $Q/P$ ve $R/P$, $t_0$'da analitiktir ([[analytic-function]]). $P$'nin bir sıfırı genel olarak bir tekil noktadır. @ex:lvar-legendre örneğindeki Legendre denklemi $(1 - t^2) y'' - 2t y' + 2y = 0$ için $\pm 1$ noktaları tekildir ve diğer bütün noktalar adidir.

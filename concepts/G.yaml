@@ -5458,9 +5458,11 @@
   term:
     en: Lie group
     vi: nhóm Lie
+    tr: Lie grubu
   forms:
     en: [Lie groups]
     vi: [các nhóm Lie]
+    tr: [Lie grupları]
   home: G4/12-lie-groups/01-lgp-lie-groups
   prerequisites: [smooth-manifold, topological-group, smooth-map-of-manifolds]
   mathlib: LieGroup
@@ -5468,36 +5470,44 @@
   term:
     en: group of unit quaternions
     vi: nhóm các quaternion đơn vị
+    tr: birim kuaterniyonlar grubu
   forms:
     en: [unit quaternions, unit quaternion, unit quaternion group]
     vi: [các quaternion đơn vị, quaternion đơn vị]
+    tr: [birim kuaterniyonlar, birim kuaterniyon, birim kuaterniyon grubu]
   home: G4/12-lie-groups/01-lgp-lie-groups
   prerequisites: [lie-group, complex-number, vector-space]
 - id: matrix-lie-group
   term:
     en: matrix Lie group
     vi: nhóm Lie ma trận
+    tr: matris Lie grubu
   forms:
     en: [matrix Lie groups]
     vi: [các nhóm Lie ma trận]
+    tr: [matris Lie grupları]
   home: G4/12-lie-groups/02-lgp-matrix-groups
   prerequisites: [lie-group, general-linear-group, embedded-submanifold]
 - id: left-invariant-vector-field
   term:
     en: left-invariant vector field
     vi: trường vectơ bất biến trái
+    tr: sol değişmez vektör alanı
   forms:
     en: [left-invariant vector fields, left-invariant field, left-invariant fields]
     vi: [các trường vectơ bất biến trái, trường bất biến trái]
+    tr: [sol değişmez vektör alanları, sol değişmez alan, sol değişmez alanlar]
   home: G4/12-lie-groups/03-lgp-lie-algebra
   prerequisites: [lie-group, vector-field, related-vector-fields]
 - id: lie-algebra
   term:
     en: Lie algebra
     vi: đại số Lie
+    tr: Lie cebiri
   forms:
     en: [Lie algebras]
     vi: [các đại số Lie]
+    tr: [Lie cebirleri]
   home: G4/12-lie-groups/03-lgp-lie-algebra
   prerequisites: [vector-space, lie-bracket-vector-fields]
   mathlib: LieAlgebra
@@ -5505,9 +5515,11 @@
   term:
     en: Lie algebra of a Lie group
     vi: đại số Lie của một nhóm Lie
+    tr: Lie grubunun Lie cebiri
   forms:
     en: [Lie algebras of Lie groups, Lie algebra of the group]
     vi: [đại số Lie của nhóm]
+    tr: [Lie gruplarının Lie cebirleri, grubun Lie cebiri]
   home: G4/12-lie-groups/03-lgp-lie-algebra
   prerequisites: [lie-algebra, left-invariant-vector-field, tangent-space-manifold]
   mathlib: GroupLieAlgebra
@@ -5515,90 +5527,110 @@
   term:
     en: one-parameter subgroup
     vi: nhóm con một tham số
+    tr: tek parametreli alt grup
   forms:
     en: [one-parameter subgroups]
     vi: [các nhóm con một tham số]
+    tr: [tek parametreli alt gruplar]
   home: G4/12-lie-groups/04-lgp-exponential
   prerequisites: [lie-group, integral-curve-manifold]
 - id: lie-exponential-map
   term:
     en: exponential map of a Lie group
     vi: ánh xạ mũ của một nhóm Lie
+    tr: Lie grubunun üstel dönüşümü
   forms:
     en: [exponential maps of Lie groups, Lie group exponential]
     vi: [ánh xạ mũ của nhóm Lie]
+    tr: [Lie gruplarının üstel dönüşümleri, Lie grubu üsteli]
   home: G4/12-lie-groups/04-lgp-exponential
   prerequisites: [one-parameter-subgroup, lie-algebra-of-group, matrix-exponential]
 - id: rodrigues-formula
   term:
     en: Rodrigues' formula
     vi: công thức Rodrigues
+    tr: Rodrigues formülü
   forms:
     en: [Rodrigues formula, Rodrigues rotation formula]
     vi: [công thức quay Rodrigues]
+    tr: [Rodrigues dönme formülü]
   home: G4/12-lie-groups/04-lgp-exponential
   prerequisites: [lie-exponential-map, special-orthogonal-group, cross-product]
 - id: lie-group-homomorphism
   term:
     en: Lie group homomorphism
     vi: đồng cấu nhóm Lie
+    tr: Lie grubu homomorfizması
   forms:
     en: [Lie group homomorphisms, homomorphism of Lie groups]
     vi: [các đồng cấu nhóm Lie]
+    tr: [Lie grubu homomorfizmaları, Lie gruplarının homomorfizması]
   home: G4/12-lie-groups/05-lgp-closed-subgroups
   prerequisites: [lie-group, group-homomorphism]
 - id: closed-subgroup-theorem
   term:
     en: closed subgroup theorem
     vi: định lý nhóm con đóng
+    tr: kapalı alt grup teoremi
   forms:
     en: [Cartan's closed subgroup theorem, Cartan's theorem on closed subgroups]
     vi: [định lý nhóm con đóng của Cartan]
+    tr: ["Cartan'ın kapalı alt grup teoremi", "Cartan'ın kapalı alt gruplar teoremi"]
   home: G4/12-lie-groups/05-lgp-closed-subgroups
   prerequisites: [matrix-lie-group, lie-exponential-map, slice-chart]
 - id: lie-product-formula
   term:
     en: Lie product formula
     vi: công thức tích Lie
+    tr: Lie çarpım formülü
   forms:
     en: [Trotter product formula]
     vi: [công thức tích Trotter]
+    tr: [Trotter çarpım formülü]
   home: G4/12-lie-groups/05-lgp-closed-subgroups
   prerequisites: [matrix-exponential]
 - id: smooth-group-action
   term:
     en: smooth action
     vi: tác động trơn
+    tr: pürüzsüz etki
   forms:
     en: [smooth actions, smooth action of a Lie group, smooth group action]
     vi: [các tác động trơn, tác động trơn của nhóm Lie]
+    tr: [pürüzsüz etkiler, Lie grubunun pürüzsüz etkisi, pürüzsüz grup etkisi]
   home: G4/12-lie-groups/06-lgp-actions
   prerequisites: [lie-group, group-action]
 - id: smooth-homogeneous-space
   term:
     en: smooth homogeneous space
     vi: không gian thuần nhất trơn
+    tr: pürüzsüz homojen uzay
   forms:
     en: [smooth homogeneous spaces]
     vi: [các không gian thuần nhất trơn]
+    tr: [pürüzsüz homojen uzaylar]
   home: G4/12-lie-groups/06-lgp-actions
   prerequisites: [smooth-group-action, homogeneous-space, transitive-action]
 - id: infinitesimal-generator
   term:
     en: infinitesimal generator
     vi: phần tử sinh vô cùng bé
+    tr: infinitezimal üreteç
   forms:
     en: [infinitesimal generators, infinitesimal generator of an action]
     vi: [các phần tử sinh vô cùng bé]
+    tr: [infinitezimal üreteçler, etkinin infinitezimal üreteci]
   home: G4/12-lie-groups/06-lgp-actions
   prerequisites: [smooth-group-action, lie-exponential-map, vector-field]
 - id: spin-double-cover
   term:
     en: double cover of SO(3)
     vi: phủ kép của SO(3)
+    tr: "SO(3)'ün çift örtüsü"
   forms:
     en: [spin double cover, double cover of the rotation group]
     vi: [phủ kép spin]
+    tr: [spin çift örtüsü, dönme grubunun çift örtüsü]
   home: G4/12-lie-groups/07-lgp-su2-so3
   prerequisites: [unit-quaternion-group, lie-group-homomorphism, special-orthogonal-group]
 
@@ -5779,18 +5811,22 @@
   term:
     en: loop at a point
     vi: vòng tại một điểm
+    tr: bir noktadaki ilmek
   forms:
     en: [loops at a point]
     vi: [các vòng tại một điểm]
+    tr: [noktadaki ilmekler, ilmek, ilmekler]
   home: G5/02-fundamental-group/01-fgrp-examples
   prerequisites: [path-connected-space]
 - id: path-homotopy
   term:
     en: path homotopy
     vi: đồng luân đường
+    tr: yol homotopisi
   forms:
     en: [path homotopies, path homotopic, homotopic paths]
     vi: [các đồng luân đường, đồng luân đường với nhau]
+    tr: [yol homotopileri, yol homotop, homotop yollar]
   home: G5/02-fundamental-group/02-fgrp-path-homotopy
   prerequisites: [homotopy-rel, topological-loop]
   mathlib: Path.Homotopy
@@ -5798,9 +5834,11 @@
   term:
     en: fundamental group
     vi: nhóm cơ bản
+    tr: temel grup
   forms:
     en: [fundamental groups]
     vi: [các nhóm cơ bản]
+    tr: [temel gruplar]
   home: G5/02-fundamental-group/03-fgrp-group
   prerequisites: [path-homotopy, group]
   mathlib: FundamentalGroup
@@ -5808,9 +5846,11 @@
   term:
     en: change of basepoint
     vi: phép đổi điểm gốc
+    tr: taban noktası değişimi
   forms:
     en: [changes of basepoint]
     vi: [các phép đổi điểm gốc, đổi điểm gốc]
+    tr: [taban noktası değişimleri]
   home: G5/02-fundamental-group/03-fgrp-group
   prerequisites: [fundamental-group, group-isomorphism]
   mathlib: FundamentalGroup.fundamentalGroupMulEquivOfPath
@@ -5818,9 +5858,11 @@
   term:
     en: simply connected space
     vi: không gian đơn liên
+    tr: basit bağlantılı uzay
   forms:
     en: [simply connected spaces]
     vi: [các không gian đơn liên]
+    tr: [basit bağlantılı uzaylar]
   home: G5/02-fundamental-group/03-fgrp-group
   prerequisites: [fundamental-group]
   mathlib: SimplyConnectedSpace
@@ -5828,9 +5870,11 @@
   term:
     en: induced homomorphism
     vi: đồng cấu cảm sinh
+    tr: indüklenmiş homomorfizma
   forms:
     en: [induced homomorphisms]
     vi: [các đồng cấu cảm sinh]
+    tr: [indüklenmiş homomorfizmalar]
   home: G5/02-fundamental-group/04-fgrp-functor
   prerequisites: [fundamental-group, group-homomorphism]
   mathlib: FundamentalGroup.map
@@ -5838,9 +5882,11 @@
   term:
     en: degree of a loop
     vi: bậc của một vòng
+    tr: ilmeğin derecesi
   forms:
     en: [degrees of loops]
     vi: [bậc của vòng]
+    tr: [ilmeklerin dereceleri]
   home: G5/02-fundamental-group/05-fgrp-circle
   prerequisites: [topological-loop, path-homotopy]
   mathlib: AddCircle.windingNumber
@@ -5848,9 +5894,11 @@
   term:
     en: free product
     vi: tích tự do
+    tr: serbest çarpım
   forms:
     en: [free products, free product of groups]
     vi: [tích tự do của các nhóm]
+    tr: [serbest çarpımlar, grupların serbest çarpımı]
   home: G5/03-van-kampen/02-svk-free-product
   prerequisites: [group, free-group]
   mathlib: Monoid.Coprod
@@ -5858,9 +5906,11 @@
   term:
     en: amalgamated free product
     vi: tích tự do hỗn hợp
+    tr: birleştirilmiş serbest çarpım
   forms:
     en: [amalgamated free products, amalgamated product, amalgamated products]
     vi: [tích hỗn hợp]
+    tr: [birleştirilmiş serbest çarpımlar, birleştirilmiş çarpım, birleştirilmiş çarpımlar]
   home: G5/03-van-kampen/02-svk-free-product
   prerequisites: [free-product-of-groups, normal-closure, group-presentation]
   mathlib: Monoid.PushoutI
@@ -5868,63 +5918,77 @@
   term:
     en: Seifert-van Kampen theorem
     vi: định lý Seifert-van Kampen
+    tr: Seifert-van Kampen teoremi
   forms:
     en: [theorem of Seifert and van Kampen, van Kampen's theorem]
     vi: [định lý van Kampen]
+    tr: ["Seifert ile van Kampen'in teoremi", van Kampen teoremi]
   home: G5/03-van-kampen/03-svk-theorem
   prerequisites: [amalgamated-free-product, path-connected-space, lebesgue-number]
 - id: topological-graph
   term:
     en: topological graph
     vi: đồ thị tôpô
+    tr: topolojik çizge
   forms:
     en: [topological graphs]
     vi: [các đồ thị tôpô]
+    tr: [topolojik çizgeler]
   home: G5/03-van-kampen/04-svk-graphs
   prerequisites: [quotient-topology, path-connected-space]
 - id: maximal-tree-of-graph
   term:
     en: maximal tree of a graph
     vi: cây cực đại của đồ thị
+    tr: çizgenin maksimal ağacı
   forms:
     en: [maximal tree, maximal trees]
     vi: [cây cực đại]
+    tr: [maksimal ağaç, maksimal ağaçlar]
   home: G5/03-van-kampen/04-svk-graphs
   prerequisites: [topological-graph, path-connected-space]
 - id: bouquet-of-circles
   term:
     en: bouquet of circles
     vi: bó đường tròn
+    tr: çember buketi
   forms:
     en: [bouquets of circles, bouquet]
     vi: [các bó đường tròn]
+    tr: [çember buketleri, buket]
   home: G5/03-van-kampen/04-svk-graphs
   prerequisites: [wedge-sum]
 - id: cell-attachment
   term:
     en: attaching a cell
     vi: dán một ô
+    tr: hücre yapıştırma
   forms:
     en: [attaching cells, attached cell, attach a cell]
     vi: [dán ô]
+    tr: [hücre yapıştırmak, yapıştırılmış hücre, bir hücre yapıştırmak]
   home: G5/03-van-kampen/05-svk-cells
   prerequisites: [adjunction-space]
 - id: covering-space
   term:
     en: covering space
     vi: không gian phủ
+    tr: örtü uzayı
   forms:
     en: [covering spaces]
     vi: [các không gian phủ]
+    tr: [örtü uzayları]
   home: G5/04-covering-spaces/02-covr-lifting
   prerequisites: [covering-map]
 - id: covering-map
   term:
     en: covering map
     vi: ánh xạ phủ
+    tr: örtü dönüşümü
   forms:
     en: [covering maps]
     vi: [các ánh xạ phủ, phép phủ]
+    tr: [örtü dönüşümleri]
   home: G5/04-covering-spaces/02-covr-lifting
   prerequisites: [evenly-covered-set, homeomorphism]
   mathlib: IsCoveringMap
@@ -5932,9 +5996,11 @@
   term:
     en: evenly covered
     vi: được phủ đều
+    tr: düzgün örtülen
   forms:
     en: [evenly covered set, evenly covered sets]
     vi: [tập được phủ đều]
+    tr: [düzgün örtülen küme, düzgün örtülen kümeler]
   home: G5/04-covering-spaces/02-covr-lifting
   prerequisites: [homeomorphism, open-set]
   mathlib: IsEvenlyCovered
@@ -5942,18 +6008,22 @@
   term:
     en: lift of a map
     vi: phép nâng của một ánh xạ
+    tr: dönüşümün yükseltmesi
   forms:
     en: [lift, lifts, lifts of maps]
     vi: [phép nâng, các phép nâng]
+    tr: [yükseltme, yükseltmeler, dönüşümlerin yükseltmeleri]
   home: G5/04-covering-spaces/02-covr-lifting
   prerequisites: [covering-map]
 - id: homotopy-lifting-property
   term:
     en: homotopy lifting property
     vi: tính chất nâng đồng luân
+    tr: homotopi yükseltme özelliği
   forms:
     en: [homotopy lifting, lifting of homotopies]
     vi: [nâng đồng luân]
+    tr: [homotopi yükseltme, homotopilerin yükseltilmesi]
   home: G5/04-covering-spaces/02-covr-lifting
   prerequisites: [map-lift, homotopy]
   mathlib: IsCoveringMap.liftHomotopy
@@ -5961,9 +6031,11 @@
   term:
     en: path lifting property
     vi: tính chất nâng đường
+    tr: yol yükseltme özelliği
   forms:
     en: [path lifting, lifting of paths]
     vi: [nâng đường]
+    tr: [yol yükseltme, yolların yükseltilmesi]
   home: G5/04-covering-spaces/02-covr-lifting
   prerequisites: [homotopy-lifting-property, path-connected-space]
   mathlib: IsCoveringMap.liftPath
@@ -5971,9 +6043,11 @@
   term:
     en: lifting criterion
     vi: tiêu chuẩn nâng
+    tr: yükseltme ölçütü
   forms:
     en: [lifting criteria]
     vi: [tiêu chuẩn nâng ánh xạ]
+    tr: [yükseltme ölçütleri]
   home: G5/04-covering-spaces/03-covr-criterion
   prerequisites: [map-lift, induced-homomorphism, locally-path-connected]
   mathlib: IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le
@@ -5981,9 +6055,11 @@
   term:
     en: deck transformation
     vi: phép biến đổi phủ
+    tr: güverte dönüşümü
   forms:
     en: [deck transformations, deck group, deck groups]
     vi: [các phép biến đổi phủ, nhóm biến đổi phủ]
+    tr: [güverte dönüşümleri, güverte grubu, güverte grupları]
   home: G5/04-covering-spaces/04-covr-deck
   prerequisites: [covering-map, homeomorphism]
   mathlib: deck
@@ -5991,18 +6067,22 @@
   term:
     en: normal covering space
     vi: không gian phủ chuẩn tắc
+    tr: normal örtü uzayı
   forms:
     en: [normal covering spaces, normal covering, regular covering space]
     vi: [phủ chuẩn tắc]
+    tr: [normal örtü uzayları, normal örtü, düzenli örtü uzayı]
   home: G5/04-covering-spaces/04-covr-deck
   prerequisites: [deck-transformation, normal-subgroup]
 - id: covering-space-action
   term:
     en: covering space action
     vi: tác động phủ
+    tr: örtü uzayı etkisi
   forms:
     en: [covering space actions]
     vi: [các tác động phủ]
+    tr: [örtü uzayı etkileri]
   home: G5/04-covering-spaces/04-covr-deck
   prerequisites: [group-action, orbit-space, covering-map]
   mathlib: ProperlyDiscontinuousSMul
@@ -6010,126 +6090,154 @@
   term:
     en: universal cover
     vi: phủ phổ dụng
+    tr: evrensel örtü
   forms:
     en: [universal covers, universal covering space]
     vi: [không gian phủ phổ dụng]
+    tr: [evrensel örtüler, evrensel örtü uzayı]
   home: G5/04-covering-spaces/05-covr-classification
   prerequisites: [covering-space, simply-connected-space, semilocally-simply-connected]
 - id: semilocally-simply-connected
   term:
     en: semilocally simply connected
     vi: nửa địa phương đơn liên
+    tr: yarı yerel basit bağlantılı
   forms:
     en: [semilocally simply connected space, semilocally simply connected spaces]
     vi: [không gian nửa địa phương đơn liên]
+    tr: [yarı yerel basit bağlantılı uzay, yarı yerel basit bağlantılı uzaylar]
   home: G5/04-covering-spaces/05-covr-classification
   prerequisites: [simply-connected-space, fundamental-group]
 - id: lens-space
   term:
     en: lens space
     vi: không gian thấu kính
+    tr: mercek uzayı
   forms:
     en: [lens spaces]
     vi: [các không gian thấu kính]
+    tr: [mercek uzayları]
   home: G5/04-covering-spaces/04-covr-deck
   prerequisites: [covering-space-action, orbit-space]
 - id: cw-complex
   term:
     en: CW complex
     vi: phức CW
+    tr: CW kompleksi
   forms:
     en: [CW complexes, CW structure]
     vi: [các phức CW]
+    tr: [CW kompleksleri, CW yapısı]
   home: G5/05-cw-complexes-surfaces/02-cw-complexes
   prerequisites: [cell-attachment, final-topology, hausdorff-space]
 - id: cw-skeleton
   term:
     en: n-skeleton of a CW complex
     vi: khung n chiều của phức CW
+    tr: CW kompleksinin n-iskeleti
   forms:
     en: [$n$-skeleton, n-skeleton, $n$-skeleta, n-skeleta]
     vi: [khung n chiều, khung $n$ chiều]
+    tr: [$n$-iskelet, $n$-iskeleti, n-iskelet, $n$-iskeletler, n-iskeletler]
   home: G5/05-cw-complexes-surfaces/02-cw-complexes
   prerequisites: [cw-complex]
 - id: characteristic-map
   term:
     en: characteristic map
     vi: ánh xạ đặc trưng
+    tr: karakteristik dönüşüm
   forms:
     en: [characteristic maps]
     vi: [các ánh xạ đặc trưng]
+    tr: [karakteristik dönüşümler]
   home: G5/05-cw-complexes-surfaces/02-cw-complexes
   prerequisites: [cw-complex, cell-attachment]
 - id: attaching-map
   term:
     en: attaching map
     vi: ánh xạ dán
+    tr: yapıştırma dönüşümü
   forms:
     en: [attaching maps]
     vi: [các ánh xạ dán]
+    tr: [yapıştırma dönüşümleri]
   home: G5/05-cw-complexes-surfaces/02-cw-complexes
   prerequisites: [cw-complex, cell-attachment]
 - id: cw-subcomplex
   term:
     en: subcomplex of a CW complex
     vi: phức con của phức CW
+    tr: CW kompleksinin alt kompleksi
   forms:
     en: [subcomplex, subcomplexes]
     vi: [phức con]
+    tr: [alt kompleks, alt kompleksler]
   home: G5/05-cw-complexes-surfaces/02-cw-complexes
   prerequisites: [cw-complex]
 - id: complex-projective-space
   term:
     en: complex projective space
     vi: không gian xạ ảnh phức
+    tr: karmaşık projektif uzay
   forms:
     en: [complex projective spaces]
     vi: [các không gian xạ ảnh phức]
+    tr: [karmaşık projektif uzaylar]
   home: G5/05-cw-complexes-surfaces/02-cw-complexes
   prerequisites: [quotient-topology, cw-complex]
 - id: closed-manifold
   term:
     en: closed manifold
     vi: đa tạp đóng
+    tr: kapalı manifold
   forms:
     en: [closed manifolds, closed surface, closed surfaces]
     vi: [các đa tạp đóng, mặt đóng]
+    tr: [kapalı manifoldlar, kapalı yüzey, kapalı yüzeyler]
   home: G5/05-cw-complexes-surfaces/05-cw-surfaces
   prerequisites: [topological-manifold, top-compact-space]
 - id: klein-bottle
   term:
     en: Klein bottle
     vi: chai Klein
+    tr: Klein şişesi
   forms:
     en: [Klein bottles]
     vi: [các chai Klein]
+    tr: [Klein şişeleri]
   home: G5/05-cw-complexes-surfaces/05-cw-surfaces
   prerequisites: [quotient-topology, closed-manifold]
 - id: surface-word
   term:
     en: word of a polygon
     vi: từ của một đa giác
+    tr: çokgen kelimesi
   forms:
     en: [words of polygons, word of the polygon]
     vi: [các từ của đa giác]
+    tr: [çokgen kelimeleri, çokgenin kelimesi]
   home: G5/05-cw-complexes-surfaces/05-cw-surfaces
   prerequisites: [quotient-topology, closed-manifold]
 - id: connected-sum
   term:
     en: connected sum
     vi: tổng liên thông
+    tr: bağlantılı toplam
   forms:
     en: [connected sums]
     vi: [các tổng liên thông]
+    tr: [bağlantılı toplamlar]
   home: G5/05-cw-complexes-surfaces/05-cw-surfaces
   prerequisites: [closed-manifold, adjunction-space]
 - id: surface-classification-theorem
   term:
     en: classification theorem for surfaces
     vi: định lý phân loại mặt
+    tr: yüzeyler için sınıflandırma teoremi
   forms:
     en: [classification of closed surfaces]
     vi: [phân loại mặt]
+    tr: [kapalı yüzeylerin sınıflandırılması]
   home: G5/05-cw-complexes-surfaces/06-cw-classification
   prerequisites: [closed-manifold, surface-word, connected-sum]
 # G5 Algebraic Topology, Chapter 6: Simplicial and singular homology.
@@ -6137,279 +6245,341 @@
   term:
     en: chain complex of abelian groups
     vi: phức xích các nhóm abel
+    tr: değişmeli grupların zincir kompleksi
   forms:
     en: [chain complexes of abelian groups]
     vi: [các phức xích nhóm abel]
+    tr: [değişmeli grupların zincir kompleksleri]
   home: G5/06-singular-homology/02-shom-chain-complex
   prerequisites: [abelian-group]
 - id: boundary-homomorphism
   term:
     en: boundary homomorphism
     vi: đồng cấu biên
+    tr: sınır homomorfizması
   forms:
     en: [boundary homomorphisms]
     vi: [các đồng cấu biên]
+    tr: [sınır homomorfizmaları]
   home: G5/06-singular-homology/02-shom-chain-complex
   prerequisites: [chain-complex-abelian]
 - id: homology-group
   term:
     en: homology group of a chain complex
     vi: nhóm đồng điều của một phức xích
+    tr: zincir kompleksinin homoloji grubu
   forms:
     en: [homology group, homology groups]
     vi: [nhóm đồng điều, các nhóm đồng điều]
+    tr: [homoloji grubu, homoloji grupları]
   home: G5/06-singular-homology/02-shom-chain-complex
   prerequisites: [chain-complex-abelian, boundary-homomorphism]
 - id: chain-map
   term:
     en: chain map
     vi: ánh xạ xích
+    tr: zincir dönüşümü
   forms:
     en: [chain maps]
     vi: [các ánh xạ xích]
+    tr: [zincir dönüşümleri]
   home: G5/06-singular-homology/02-shom-chain-complex
   prerequisites: [chain-complex-abelian]
 - id: chain-homotopy
   term:
     en: chain homotopy
     vi: đồng luân xích
+    tr: zincir homotopisi
   forms:
     en: [chain homotopies, chain homotopic]
     vi: [các đồng luân xích]
+    tr: [zincir homotopileri, zincir homotop]
   home: G5/06-singular-homology/02-shom-chain-complex
   prerequisites: [chain-map]
 - id: standard-simplex
   term:
     en: standard simplex
     vi: đơn hình chuẩn
+    tr: standart simpleks
   forms:
     en: [standard simplices, standard n-simplex]
     vi: [các đơn hình chuẩn]
+    tr: [standart simpleksler, standart n-simpleks]
   home: G5/06-singular-homology/03-shom-simplicial
   prerequisites: []
 - id: simplicial-complex
   term:
     en: simplicial complex
     vi: phức đơn hình
+    tr: simpleksel kompleks
   forms:
     en: [simplicial complexes]
     vi: [các phức đơn hình]
+    tr: [simpleksel kompleksler]
   home: G5/06-singular-homology/03-shom-simplicial
   prerequisites: [standard-simplex]
 - id: delta-complex
   term:
     en: Delta complex
     vi: phức Delta
+    tr: Delta kompleksi
   forms:
     en: [Delta complexes]
     vi: [các phức Delta]
+    tr: [Delta kompleksleri]
   home: G5/06-singular-homology/03-shom-simplicial
   prerequisites: [standard-simplex, cw-complex]
 - id: simplicial-homology
   term:
     en: simplicial homology
     vi: đồng điều đơn hình
+    tr: simpleksel homoloji
   forms:
     en: [simplicial homology groups]
     vi: [các nhóm đồng điều đơn hình]
+    tr: [simpleksel homoloji grupları]
   home: G5/06-singular-homology/03-shom-simplicial
   prerequisites: [delta-complex, homology-group]
 - id: singular-simplex
   term:
     en: singular simplex
     vi: đơn hình kỳ dị
+    tr: tekil simpleks
   forms:
     en: [singular simplices, singular n-simplex]
     vi: [các đơn hình kỳ dị]
+    tr: [tekil simpleksler, tekil n-simpleks]
   home: G5/06-singular-homology/04-shom-singular
   prerequisites: [standard-simplex, continuous-map]
 - id: singular-chain
   term:
     en: singular chain
     vi: xích kỳ dị
+    tr: tekil zincir
   forms:
     en: [singular chains]
     vi: [các xích kỳ dị]
+    tr: [tekil zincirler]
   home: G5/06-singular-homology/04-shom-singular
   prerequisites: [singular-simplex, free-abelian-group]
 - id: singular-homology
   term:
     en: singular homology
     vi: đồng điều kỳ dị
+    tr: tekil homoloji
   forms:
     en: [singular homology groups]
     vi: [các nhóm đồng điều kỳ dị]
+    tr: [tekil homoloji grupları]
   home: G5/06-singular-homology/04-shom-singular
   prerequisites: [singular-chain, homology-group]
 - id: reduced-homology
   term:
     en: reduced homology
     vi: đồng điều rút gọn
+    tr: indirgenmiş homoloji
   forms:
     en: [reduced homology groups]
     vi: [các nhóm đồng điều rút gọn]
+    tr: [indirgenmiş homoloji grupları]
   home: G5/06-singular-homology/04-shom-singular
   prerequisites: [singular-homology]
 - id: hurewicz-homomorphism
   term:
     en: Hurewicz homomorphism
     vi: đồng cấu Hurewicz
+    tr: Hurewicz homomorfizması
   forms:
     en: [Hurewicz map]
     vi: [ánh xạ Hurewicz]
+    tr: [Hurewicz dönüşümü]
   home: G5/06-singular-homology/06-shom-hurewicz
   prerequisites: [fundamental-group, singular-homology, abelianization]
 - id: betti-number-space
   term:
     en: Betti number of a space
     vi: số Betti của một không gian
+    tr: uzayın Betti sayısı
   forms:
     en: [Betti numbers of a space]
     vi: [các số Betti của một không gian]
+    tr: [uzayın Betti sayıları]
   home: G5/06-singular-homology/07-shom-comparison
   prerequisites: [singular-homology, free-abelian-group]
 - id: long-exact-sequence-homology
   term:
     en: long exact sequence in homology
     vi: dãy khớp dài trong đồng điều
+    tr: homolojide uzun tam dizi
   forms:
     en: [long exact sequences in homology]
     vi: [các dãy khớp dài trong đồng điều]
+    tr: [homolojide uzun tam diziler]
   home: G5/07-exact-sequences-excision/02-exc-long-exact
   prerequisites: [exact-sequence, short-exact-sequence, chain-complex-abelian, homology-group]
 - id: relative-homology
   term:
     en: relative homology group
     vi: nhóm đồng điều tương đối
+    tr: bağıl homoloji grubu
   forms:
     en: [relative homology groups, relative homology]
     vi: [các nhóm đồng điều tương đối, đồng điều tương đối]
+    tr: [bağıl homoloji grupları, bağıl homoloji]
   home: G5/07-exact-sequences-excision/02-exc-long-exact
   prerequisites: [quotient-group, exact-sequence, singular-homology]
 - id: excision-theorem
   term:
     en: excision theorem
     vi: định lý cắt bỏ
+    tr: eksizyon teoremi
   forms:
     en: [excision]
     vi: [phép cắt bỏ]
+    tr: [eksizyon]
   home: G5/07-exact-sequences-excision/03-exc-excision
   prerequisites: [relative-homology]
 - id: good-pair
   term:
     en: good pair
     vi: cặp tốt
+    tr: iyi çift
   forms:
     en: [good pairs]
     vi: [các cặp tốt]
+    tr: [iyi çiftler]
   home: G5/07-exact-sequences-excision/03-exc-excision
   prerequisites: [deformation-retraction, quotient-topology, relative-homology]
 - id: barycentric-subdivision
   term:
     en: barycentric subdivision
     vi: phép chia trọng tâm
+    tr: barisentrik altbölüntü
   forms:
     en: [barycentric subdivisions]
     vi: [các phép chia trọng tâm]
+    tr: [barisentrik altbölüntüler]
   home: G5/07-exact-sequences-excision/03-exc-excision
   prerequisites: [lebesgue-number]
 - id: mayer-vietoris-homology
   term:
     en: Mayer-Vietoris sequence in homology
     vi: dãy Mayer-Vietoris trong đồng điều
+    tr: homolojide Mayer-Vietoris dizisi
   forms:
     en: [Mayer-Vietoris sequences in homology]
     vi: [các dãy Mayer-Vietoris trong đồng điều]
+    tr: [homolojide Mayer-Vietoris dizileri]
   home: G5/07-exact-sequences-excision/05-exc-mayer-vietoris
   prerequisites: [excision-theorem, long-exact-sequence-homology, open-cover]
 - id: local-homology
   term:
     en: local homology group
     vi: nhóm đồng điều địa phương
+    tr: yerel homoloji grubu
   forms:
     en: [local homology groups, local homology]
     vi: [các nhóm đồng điều địa phương, đồng điều địa phương]
+    tr: [yerel homoloji grupları, yerel homoloji]
   home: G5/07-exact-sequences-excision/06-exc-invariance
   prerequisites: [relative-homology, excision-theorem]
 - id: invariance-of-domain
   term:
     en: invariance of domain
     vi: định lý bất biến miền
+    tr: bölgenin değişmezliği
   forms:
     en: [invariance of domain theorem]
     vi: [bất biến miền]
+    tr: [bölgenin değişmezliği teoremi]
   home: G5/07-exact-sequences-excision/06-exc-invariance
   prerequisites: [topological-manifold, excision-theorem]
 - id: sphere-map-degree
   term:
     en: degree of a map of spheres
     vi: bậc của một ánh xạ giữa các mặt cầu
+    tr: küreler arası dönüşümün derecesi
   forms:
     en: [degrees of maps of spheres]
     vi: [các bậc của ánh xạ giữa các mặt cầu]
+    tr: [küreler arası dönüşümlerin dereceleri]
   home: G5/08-cellular-homology/02-cell-degree
   prerequisites: [singular-homology, loop-degree]
 - id: local-degree
   term:
     en: local degree
     vi: bậc địa phương
+    tr: yerel derece
   forms:
     en: [local degrees]
     vi: [các bậc địa phương]
+    tr: [yerel dereceler]
   home: G5/08-cellular-homology/02-cell-degree
   prerequisites: [sphere-map-degree]
 - id: cellular-chain-complex
   term:
     en: cellular chain complex
     vi: phức xích tế bào
+    tr: hücresel zincir kompleksi
   forms:
     en: [cellular chain complexes, cellular chains]
     vi: [các phức xích tế bào, các xích tế bào]
+    tr: [hücresel zincir kompleksleri, hücresel zincirler]
   home: G5/08-cellular-homology/03-cell-cellular
   prerequisites: [cw-complex, cw-skeleton, singular-homology, chain-complex, sphere-map-degree]
 - id: cellular-homology
   term:
     en: cellular homology
     vi: đồng điều tế bào
+    tr: hücresel homoloji
   forms:
     en: [cellular homology groups]
     vi: [các nhóm đồng điều tế bào]
+    tr: [hücresel homoloji grupları]
   home: G5/08-cellular-homology/03-cell-cellular
   prerequisites: [cellular-chain-complex, homology-group]
 - id: euler-characteristic-cw
   term:
     en: Euler characteristic of a CW complex
     vi: đặc trưng Euler của một phức CW
+    tr: CW kompleksinin Euler karakteristiği
   forms:
     en: [Euler characteristics of CW complexes]
     vi: [các đặc trưng Euler của phức CW]
+    tr: [CW komplekslerinin Euler karakteristikleri]
   home: G5/08-cellular-homology/05-cell-euler
   prerequisites: [cw-complex, euler-characteristic, betti-number-space, cellular-homology]
 - id: cellular-map
   term:
     en: cellular map
     vi: ánh xạ tế bào
+    tr: hücresel dönüşüm
   forms:
     en: [cellular maps]
     vi: [các ánh xạ tế bào]
+    tr: [hücresel dönüşümler]
   home: G5/08-cellular-homology/06-cell-approximation
   prerequisites: [cw-complex, cw-skeleton]
 - id: cellular-approximation-theorem
   term:
     en: cellular approximation theorem
     vi: định lý xấp xỉ tế bào
+    tr: hücresel yaklaşım teoremi
   forms:
     en: [cellular approximation]
     vi: [xấp xỉ tế bào]
+    tr: [hücresel yaklaşım]
   home: G5/08-cellular-homology/06-cell-approximation
   prerequisites: [cellular-map, homotopy, homotopy-extension-property]
 - id: tensor-product-abelian
   term:
     en: tensor product of abelian groups
     vi: tích tensor của các nhóm abel
+    tr: değişmeli grupların tensör çarpımı
   forms:
     en: [tensor products of abelian groups]
     vi: [tích tensor của hai nhóm abel]
+    tr: [değişmeli grupların tensör çarpımları]
   home: G5/09-cohomology/02-coh-coefficients
   prerequisites: [abelian-group, free-abelian-group, quotient-group, tensor-product]
   mathlib: TensorProduct
@@ -6417,27 +6587,33 @@
   term:
     en: homology with coefficients
     vi: đồng điều với hệ số
+    tr: katsayılı homoloji
   forms:
     en: [homology with coefficients in an abelian group]
     vi: [đồng điều với hệ số trong một nhóm abel]
+    tr: [değişmeli grup katsayılı homoloji]
   home: G5/09-cohomology/02-coh-coefficients
   prerequisites: [tensor-product-abelian, singular-homology]
 - id: free-resolution-abelian
   term:
     en: free resolution of an abelian group
     vi: giải thức tự do của một nhóm abel
+    tr: değişmeli grubun serbest çözülümü
   forms:
     en: [free resolutions of abelian groups]
     vi: [các giải thức tự do của nhóm abel]
+    tr: [değişmeli grupların serbest çözülümleri]
   home: G5/09-cohomology/03-coh-ext
   prerequisites: [free-abelian-group, exact-sequence]
 - id: ext-group
   term:
     en: Ext group
     vi: nhóm Ext
+    tr: Ext grubu
   forms:
     en: [Ext groups]
     vi: [các nhóm Ext]
+    tr: [Ext grupları]
   home: G5/09-cohomology/03-coh-ext
   prerequisites: [free-resolution-abelian, hom-space]
   mathlib: CategoryTheory.Abelian.Ext
@@ -6445,9 +6621,11 @@
   term:
     en: Tor group
     vi: nhóm Tor
+    tr: Tor grubu
   forms:
     en: [Tor groups]
     vi: [các nhóm Tor]
+    tr: [Tor grupları]
   home: G5/09-cohomology/03-coh-ext
   prerequisites: [free-resolution-abelian, tensor-product-abelian]
   mathlib: CategoryTheory.Tor
@@ -6455,95 +6633,116 @@
   term:
     en: cochain complex of abelian groups
     vi: phức đối xích các nhóm abel
+    tr: değişmeli grupların kozincir kompleksi
   forms:
     en: [cochain complexes of abelian groups]
     vi: [các phức đối xích nhóm abel]
+    tr: [değişmeli grupların kozincir kompleksleri]
   home: G5/09-cohomology/04-coh-cohomology
   prerequisites: [abelian-group, chain-complex-abelian]
 - id: cohomology-group
   term:
     en: cohomology group
     vi: nhóm đối đồng điều
+    tr: kohomoloji grubu
   forms:
     en: [cohomology groups]
     vi: [các nhóm đối đồng điều]
+    tr: [kohomoloji grupları]
   home: G5/09-cohomology/04-coh-cohomology
   prerequisites: [cochain-complex-abelian]
 - id: singular-cohomology
   term:
     en: singular cohomology
     vi: đối đồng điều kỳ dị
+    tr: tekil kohomoloji
   forms:
     en: [singular cohomology groups]
     vi: [các nhóm đối đồng điều kỳ dị]
+    tr: [tekil kohomoloji grupları]
   home: G5/09-cohomology/04-coh-cohomology
   prerequisites: [singular-homology, cohomology-group, hom-space]
 - id: universal-coefficient-theorem
   term:
     en: universal coefficient theorem
     vi: định lý hệ số phổ dụng
+    tr: evrensel katsayı teoremi
   forms:
     en: [universal coefficient theorem for cohomology]
     vi: [định lý hệ số phổ dụng cho đối đồng điều]
+    tr: [kohomoloji için evrensel katsayı teoremi]
   home: G5/09-cohomology/05-coh-uct
   prerequisites: [singular-cohomology, ext-group, split-exact-sequence]
 - id: cup-product
   term:
     en: cup product
     vi: tích cup
+    tr: kup çarpımı
   forms:
     en: [cup products]
     vi: [các tích cup]
+    tr: [kup çarpımları]
   home: G5/10-cup-products/02-cup-product
   prerequisites: [singular-cohomology, delta-complex]
 - id: cohomology-ring
   term:
     en: cohomology ring
     vi: vành đối đồng điều
+    tr: kohomoloji halkası
   forms:
     en: [cohomology rings]
     vi: [các vành đối đồng điều]
+    tr: [kohomoloji halkaları]
   home: G5/10-cup-products/02-cup-product
   prerequisites: [cup-product]
 - id: graded-commutative-ring
   term:
     en: graded commutative ring
     vi: vành giao hoán phân bậc
+    tr: dereceli değişmeli halka
   forms:
     en: [graded commutative rings]
     vi: [các vành giao hoán phân bậc]
+    tr: [dereceli değişmeli halkalar]
   home: G5/10-cup-products/02-cup-product
   prerequisites: [exterior-algebra, polynomial-ring]
 - id: cohomology-cross-product
   term:
     en: cross product in cohomology
     vi: tích chéo trong đối đồng điều
+    tr: kohomolojide çapraz çarpım
   forms:
     en: [cross products in cohomology]
     vi: [các tích chéo trong đối đồng điều]
+    tr: [kohomolojide çapraz çarpımlar]
   home: G5/10-cup-products/04-cup-kunneth
   prerequisites: [cup-product, product-topology]
 - id: kunneth-formula
   term:
     en: Künneth formula
     vi: công thức Künneth
+    tr: Künneth formülü
   forms:
     en: [Künneth theorem]
     vi: [định lý Künneth]
+    tr: [Künneth teoremi]
   home: G5/10-cup-products/04-cup-kunneth
   prerequisites: [cohomology-cross-product, cohomology-ring, cw-complex, tor-group]
 - id: borsuk-ulam-theorem
   term:
     en: Borsuk-Ulam theorem
     vi: định lý Borsuk-Ulam
+    tr: Borsuk-Ulam teoremi
   home: G5/10-cup-products/06-cup-borsuk-ulam
   prerequisites: [cohomology-ring, cw-complex]
 - id: hopf-invariant
   term:
     en: Hopf invariant
     vi: bất biến Hopf
+    tr: Hopf değişmezi
   forms:
     en: [Hopf invariants]
     vi: [các bất biến Hopf]
+    tr: [Hopf değişmezleri]
   home: G5/10-cup-products/07-cup-hopf
   prerequisites: [cup-product, attaching-map, cw-complex]

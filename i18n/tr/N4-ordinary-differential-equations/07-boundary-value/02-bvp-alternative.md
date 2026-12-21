@@ -1,7 +1,7 @@
 ---
 title: Alternatif
 source: content/N4-ordinary-differential-equations/07-boundary-value/02-bvp-alternative.md
-source_hash: "f9afab0f"
+source_hash: "0846fd7a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $g = 0$ için $y_p = 0$ olur. Bu yüzden homojen problemin çözümleri, $M c = 
 Homojen problemin yalnızca sıfır çözümü varsa, $M c = 0$ yalnızca $c = 0$ için sağlanır. Dolayısıyla $\det M \ne 0$ olur ve @eq:bvp-matrix sisteminin her sağ taraf için tek bir $c$ çözümü vardır. Bu birinci durumdur.
 
 Homojen problemin $z \ne 0$ olan bir çözümü varsa, $\det M = 0$ olur ve $M$'nin görüntü kümesi $\mathbb{R}^2$'nin boyutu en çok $1$ olan bir alt uzayıdır. $g = 0$ alın ve bu görüntü kümesinin dışında bir $(\gamma_1, \gamma_2)$ vektörü seçin. O zaman $y_p = 0$ olur ve @eq:bvp-matrix sisteminin çözümü yoktur. $y$, @eq:bvp-full problemini çözüyorsa, her $c$ için $L(y + c z) = g$ ve $B_j(y + c z) = B_j y = \gamma_j$ olur ve bu fonksiyonlar farklı $c$ değerleri için farklıdır. İki durum birbirini dışlar, çünkü birincisinde homojen problemin çözümü tektir.
+:::
+
+::: lean thm:bvp-alternative
 :::
 
 Bu iki duruma **sınır değer problemleri için Fredholm alternatifi** (Fredholm alternative for boundary value problems) denir. Ad integral denklemlerden gelir. Fredholm, N3, Bölüm 10'daki gibi bir $K$ integral operatörüyle verilen $f - \lambda K f = g$ denklemi için aynı önermeyi ispatlamıştı. Sonraki kısım, birinci durumdaki bir sınır değer probleminin böyle bir integral denklemine denk olduğunu gösterir.
@@ -62,6 +65,9 @@ Bu, koşulun gerekli olduğunu ispatlar.
 Karşıtı için $y_p$, $y_p(a) = y_p'(a) = 0$ olacak biçimde $y'' + q y = g$ denklemini çözsün. $z(a) = 0$ ve $z \ne 0$ olduğundan teklik $z'(a) \ne 0$ ve $z'(b) \ne 0$ verir. $w$, $w(a) = 1$, $w'(a) = 0$ olacak biçimde $w'' + q w = 0$ denklemini çözsün. $z$ ile Wronskiyeni $a$ noktasında $z(a) w'(a) - z'(a) w(a) = -z'(a) \ne 0$'dır. Dolayısıyla $z$, $w$ bir temel sistemdir ve $y'' + q y = g$ denkleminin çözümleri $y_p + c z + d w$ biçimindedir. $y(a) = 0$ koşulu $d = 0$ verir ve sonra $y(b) = y_p(b) + c z(b) = y_p(b)$ olur. Yani çözüm ancak ve ancak $y_p(b) = 0$ ise vardır. İspatın ilk kısmındaki hesap $y_p$'ye uygulanınca şunu verir:
 $$ \int_a^b g z \, dt = \big[ y_p' z - y_p z' \big]_a^b = -y_p(b) \, z'(b) , $$
 $z'(b) \ne 0$ olduğundan, $y_p(b) = 0$ eşitliği ancak ve ancak @eq:bvp-solvability sağlanıyorsa geçerlidir.
+:::
+
+::: lean prop:bvp-solvability
 :::
 
 ::: example ex:bvp-alternative (Bir telde rezonans)

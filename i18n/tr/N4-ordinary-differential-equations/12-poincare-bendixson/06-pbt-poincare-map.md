@@ -1,7 +1,7 @@
 ---
 title: Poincaré dönüşümü ve çevrimlerin kararlılığı
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/06-pbt-poincare-map.md
-source_hash: "d3467bf7"
+source_hash: "04b31f2d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Kapalı fonksiyon teoremi (@thm:implicit-function) gereğince $\mathbf{p}$ yakı
 $\Gamma$'nın $L$ üzerindeki **Poincaré dönüşümü** (Poincaré map) ya da dönüş dönüşümü, küçük $|s|$ için şu eşitlikle tanımlanan $P$ fonksiyonudur:
 $$ \varphi_{\tau(\mathbf{p} + s \mathbf{v})}(\mathbf{p} + s \mathbf{v}) = \mathbf{p} + P(s) \, \mathbf{v} . $$
 $\tau(\mathbf{p} + s \mathbf{v})$ sayısına *dönüş zamanı* denir.
+:::
+
+::: lean def:pbt-poincare-map
 :::
 
 $P$ fonksiyonu $C^1$ sınıfındandır ve $P(0) = 0$ olur. Küçük $s$ için $\tau$, çözümün $L$ ile karşılaştığı ilk $t > 0$ zamanıdır. Gerçekten de $\Gamma$ yörüngesi $L$ ile yalnızca $\mathbf{p}$ noktasında kesişir (@prop:pbt-one-crossing). Bu yüzden $\varepsilon \le t \le T - \varepsilon$ için $\varphi_t(\mathbf{p})$, $L$'den pozitif bir uzaklıkta kalır ve süreklilik nedeniyle $\mathbf{p}$'ye yakın $\boldsymbol{\eta}$ için $\varphi_t(\boldsymbol{\eta})$ de öyle kalır. $P$'nin sabit noktaları $L$'yi kesen periyodik yörüngelerdir ve $P^k(s)$ yinelemeleri bir çözümün ardışık kesişimleridir. @thm:pbt-monotone gereğince dönüşüm artandır: iki çözüm $L$ üzerindeki sıralarını değiştiremez.

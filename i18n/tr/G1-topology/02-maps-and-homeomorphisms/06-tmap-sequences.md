@@ -1,7 +1,7 @@
 ---
 title: Diziler ve süreklilik
 source: content/G1-topology/02-maps-and-homeomorphisms/06-tmap-sequences.md
-source_hash: "97add47b"
+source_hash: "6843fa7a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $f \colon X \to Y$ dönüşümü $x$ noktasında sürekli olsun ve $X$ içinde $
 
 ::: proof
 $V$, $f(x)$ noktasının bir komşuluğu olsun. $x$ noktasının öyle bir $U$ komşuluğu vardır ki $f(U) \subseteq V$ olur. Öyle bir $N$ vardır ki $n \ge N$ için $x_n \in U$ olur. O zaman $n \ge N$ için $f(x_n) \in V$ olur.
+:::
+
+::: lean prop:tmap-sequential
 :::
 
 Tersi bozulur. Tersin N3'teki ispatı, bir noktanın etrafındaki $1/n$ yarıçaplı yuvarları kullanır. Bunlar, noktaya doğru küçülen sayılabilir bir komşuluk ailesidir. Bazı uzaylarda böyle bir aile yoktur.

@@ -1,7 +1,7 @@
 ---
 title: n. mertebeden denklemler
 source: content/N4-ordinary-differential-equations/02-linear-systems/06-lsys-order-n.md
-source_hash: "5018aca4"
+source_hash: "45a7f46a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ $c^2 \ge 2\omega_0^2$ ise $a$, $(0, \infty)$ üzerinde azalır. $c = 0$ ve $\ome
 
 ::: proof
 $u = \omega^2$ ve $h(u) = (\omega_0^2 - u)^2 + c^2 u$ alın, böylece $a = h^{-1/2}$ olur. O zaman $h'(u) = 2(u - \omega_0^2) + c^2$ olur. Bu, $u = \omega_0^2 - c^2/2$ noktasında sıfırdır, öncesinde negatif, sonrasında pozitiftir. Bu nokta pozitifse $h$ minimumuna orada ulaşır ve $h = c^4/4 + c^2(\omega_0^2 - c^2/2) = c^2(\omega_0^2 - c^2/4)$ olur. Aksi hâlde $h$, $u > 0$ üzerinde artar. $c = 0$ durumu, $1$ yerine $\omega_0$ alınmış hâliyle @ex:lsys-undetermined örneğinin ikinci maddesidir.
+:::
+
+::: lean prop:lsys-resonance
 :::
 
 Küçük sürtünmede tepe, $\omega_0$'a yakındır ve yüksekliği yaklaşık $1/(c\omega_0)$'dır, bu yüzden sürtünmeyi yarıya indirmek tepeyi iki katına çıkarır. @fig:lsys-resonance eğrileri gösteriyor. Mühendisler köprüleri, binaları ve makineleri, karşılaştıkları kuvvetlerin frekansları tepelerden uzak kalacak biçimde tasarlar.

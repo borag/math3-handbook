@@ -1,0 +1,13 @@
+# The labels of figs/F7/f7-cic-opening.py in Turkish.
+'sort': 'sort'
+'var': 'var'
+'Chapter 2': 'Bölüm 2'
+'const': 'const'
+'new': 'yeni'
+'Chapter 7': 'Bölüm 7'
+'$\Pi x{:}A.B : \mathrm{Sort}\,(\mathrm{imax}(u, v))$': '$\Pi x{:}A.B : \mathrm{Sort}\,(\mathrm{imax}(u, v))$'
+'app': 'app'
+'conv': 'conv'
+'inductive': 'tümevarım'
+'Chapter 8': 'Bölüm 8'
+'$T,\ T.c,\ T.\mathrm{rec},\ \to_\iota$': '$T,\ T.c,\ T.\mathrm{rec},\ \to_\iota$'

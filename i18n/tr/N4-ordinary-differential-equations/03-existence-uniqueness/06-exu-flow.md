@@ -1,7 +1,7 @@
 ---
 title: Akış
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/06-exu-flow.md
-source_hash: "ccc6a030"
+source_hash: "193d4130"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu sistem $U = \mathbb{R} \times W$ üzerinde bir sistemdir ve sağ taraf orada 
 
 ::: definition def:exu-flow (Akış)
 $\boldsymbol{\xi} \in W$ için $J(\boldsymbol{\xi})$, @eq:exu-autonomous denkleminin $\mathbf{x}(0) = \boldsymbol{\xi}$ koşulunu sağlayan çözümünün maksimal aralığı olsun ve $\varphi_t(\boldsymbol{\xi})$, bu çözümün $t \in J(\boldsymbol{\xi})$ anındaki değeri olsun. $\boldsymbol{\xi} \in W$ ve $t \in J(\boldsymbol{\xi})$ olan ikililerin kümesi $\Omega$ üzerinde tanımlı $(t, \boldsymbol{\xi}) \mapsto \varphi_t(\boldsymbol{\xi})$ dönüşümüne @eq:exu-autonomous denklemine ait **akış** (flow) denir. $\varphi_t$ dönüşümüne zaman-$t$ dönüşümü denir.
+:::
+
+::: lean def:exu-flow
 :::
 
 Yani $t \mapsto \varphi_t(\boldsymbol{\xi})$, $\boldsymbol{\xi}$ noktasından geçen maksimal çözümdür ve $\boldsymbol{\xi} \mapsto \varphi_t(\boldsymbol{\xi})$ bütün noktaları $t$ süresi kadar hareket ettirir. Zaman-$t$ dönüşümü, $t \in J(\boldsymbol{\xi})$ olan $\boldsymbol{\xi}$ noktalarında tanımlıdır. Bütün çözümler her zaman için varsa $\Omega = \mathbb{R} \times W$ olur ve her $\varphi_t$, $W$'nin tamamında tanımlıdır.
@@ -87,6 +90,9 @@ Programın testleri, zaman-$t$ dönüşümü $t$ açısı kadar dönme olan $x' 
 $\boldsymbol{\xi} \in W$ noktasının maksimal çözümünün noktalarından oluşan $\{ \varphi_t(\boldsymbol{\xi}) : t \in J(\boldsymbol{\xi}) \}$ kümesine $\boldsymbol{\xi}$ noktasından geçen **yörünge** (orbit) denir. $t \ge 0$ ve $t \le 0$ olan kısımlara ileri ve geri yörünge denir.
 :::
 
+::: lean def:exu-orbit
+:::
+
 Yörünge zamanı unutur: çözümün grafiği değil, görüntüsüdür. Grafik $\mathbb{R} \times W$ içinde, yörünge $W$ içindedir. Düzlemde Bölüm 2'nin faz portreleri, zamanın yönü için bir okla birlikte yörüngeleri gösterir. $\mathbf{f}(\boldsymbol{\xi}) = \mathbf{0}$ olan bir $\boldsymbol{\xi}$ denge noktasının sabit bir çözümü vardır ve yörüngesi yalnızca $\boldsymbol{\xi}$ noktasından oluşur.
 
 ::: proposition prop:exu-orbits-disjoint (Yörüngeler kesişmez)
@@ -103,6 +109,9 @@ Bir portredeki yörüngelerin hiç kesişmemesinin nedeni bu önermedir. Bir ç�
 
 ::: definition def:exu-invariant (Değişmez küme)
 Bir $S \subseteq W$ kümesinin her noktasının yörüngesi $S$ içinde kalıyorsa, yani her $\boldsymbol{\xi} \in S$ ve $t \in J(\boldsymbol{\xi})$ için $\varphi_t(\boldsymbol{\xi}) \in S$ ise $S$'ye @eq:exu-autonomous için bir **değişmez küme** (invariant set) denir. Bu $t \ge 0$ için geçerliyse küme pozitif değişmezdir.
+:::
+
+::: lean def:exu-invariant
 :::
 
 Her yörünge değişmezdir, yörüngelerin her birleşimi de öyle. Bir denge noktası değişmezdir, çözümleri $t \to \infty$ iken ona yaklaşan noktaların kümesi de öyle. Yörüngeler eşit ya da ayrık olduğundan, bir değişmez kümenin tümleyeni de değişmezdir. Bölüm 2'deki doğrusal eyer için iki özdoğru değişmezdir ve aralarındaki dört açık bölge de değişmezdir. Bölüm 9 ve 11'deki iki popülasyonlu modeller için $x > 0$, $y > 0$ açık kadranı değişmezdir ve bu, popülasyonların pozitif kaldığını söyler. Pozitif değişmezlik daha zayıftır. Kenarının her noktasında alanın içeri doğru yöneldiği kapalı bir daire pozitif değişmezdir (@exr:exu-sublevel): çözümler içeri girebilir ama dışarı çıkamaz.

@@ -1,0 +1,11 @@
+# The labels of figs/F7/f7-dept-nbe.py in Turkish.
+'$\text{term}$': '$\text{terim}$'
+'$\text{value}$': '$\text{değer}$'
+'$\text{neutral}$': '$\text{nötr}$'
+'$\text{normal form}$': '$\text{normal biçim}$'
+'$\text{eval}$': '$\text{eval}$'
+'$\text{apply to fresh } x$': '$\text{yeni } x\text{''e uygula}$'
+'$\text{quote}$': '$\text{quote}$'
+'$(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$': '$(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$'
+'$\mathrm{succ}\,(\mathrm{succ}\,x)$': '$\mathrm{succ}\,(\mathrm{succ}\,x)$'
+'$\lambda x.\,\mathrm{succ}\,(\mathrm{succ}\,x)$': '$\lambda x.\,\mathrm{succ}\,(\mathrm{succ}\,x)$'

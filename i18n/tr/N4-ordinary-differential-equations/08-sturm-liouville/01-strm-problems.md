@@ -1,7 +1,7 @@
 ---
 title: Sturm-Liouville problemleri
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/01-strm-problems.md
-source_hash: "0bb5fd8f"
+source_hash: "62b0d5c3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ $$ \cos\alpha \; y(a) - \sin\alpha \; p(a) y'(a) = 0 , \qquad \cos\beta \; y(b) 
 Burada $0 \le \alpha < \pi$ ve $0 < \beta \le \pi$'dir. Problemin $y \ne 0$ olan bir çözümü varsa $\lambda$ sayısına özdeğer, bu çözüme de $\lambda$ için bir özfonksiyon denir.
 :::
 
+::: lean def:strm-problem
+:::
+
 $L y = -(p y')' + q y$ yazarız, böylece denklem $L y = \lambda w y$ olur. $p$ fonksiyonu sertlik, $q$ bir geri çağırıcı kuvvet, $w$ ise ağırlıktır, yani telin yoğunluğudur. $p = w = 1$, $q = 0$ ve $L y = -y''$ için bu, @def:bvp-eigenvalue tanımındaki problemdir. @eq:strm-conditions koşulları, $\gamma_a = \gamma_b = 0$ olan @eq:bvp-separated ayrık koşullarıdır ve her uçta tek bir açıyla yazılmıştır. Ayrık bir koşulun katsayı vektörü sıfır değildir, bu yüzden $[0, \pi)$ içinde tek bir $\alpha$ için $(\cos\alpha, -\sin\alpha)$ vektörünün bir katıdır. $b$ ucu için, @sec:strm-oscillation kısmında açıklanan bir nedenle, $\beta$ açısını $(0, \pi]$ içinde alırız. $y(a) = 0$ Dirichlet koşulu $\alpha = 0$, $y(b) = 0$ koşulu ise $\beta = \pi$ demektir. $y'(a) = 0$ ve $y'(b) = 0$ Neumann koşulları $\alpha = \beta = \frac{\pi}{2}$ demektir. $c > 0$ olmak üzere $p(b) y'(b) + c \, y(b) = 0$ koşulunda $\cot\beta = -c$ olur, yani $\beta$, $(\frac{\pi}{2}, \pi)$ içindedir.
 
 ::: definition def:strm-regular (Düzgün problem)
 $[a, b]$ sınırlı kapalı bir aralık, $p$ fonksiyonu $[a, b]$ üzerinde $p > 0$ olan $C^1$ sınıfından, $q$ ve $w$ fonksiyonları sürekli ve $[a, b]$ üzerinde $w > 0$ ise Sturm-Liouville problemine bir **düzgün Sturm-Liouville problemi** (regular Sturm-Liouville problem) denir. Aksi hâlde problem tekildir.
+:::
+
+::: lean def:strm-regular
 :::
 
 Düzgün bir problemin tekil noktası yoktur. $y'' + \frac{p'}{p} y' + \frac{\lambda w - q}{p} y = 0$ biçiminde katsayılar $[a, b]$ üzerinde süreklidir. Bu yüzden @thm:lvar-global gereğince her başlangıç değer problemi, $[a, b]$ aralığının tamamında $C^2$ sınıfından tek bir çözüme sahiptir. Bölümün geri kalanında, tekil olduğu söylenmedikçe her problem düzgündür.

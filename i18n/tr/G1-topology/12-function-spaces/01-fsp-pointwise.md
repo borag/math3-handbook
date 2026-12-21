@@ -1,7 +1,7 @@
 ---
 title: Noktasal yakınsama
 source: content/G1-topology/12-function-spaces/01-fsp-pointwise.md
-source_hash: "641af267"
+source_hash: "e77a7bbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $X$ bir küme, $Y$ bir topolojik uzay olsun. Bütün $X \to Y$ dönüşümlerini
 
 ::: definition def:fsp-pointwise (Noktasal yakınsama topolojisi)
 $Y^X$ üzerindeki çarpım topolojisine **noktasal yakınsama topolojisi** (topology of pointwise convergence) denir. Bu topolojinin alt taban açık kümeleri, $x \in X$ ve $U$, $Y$ içinde açık olmak üzere $\{ f : f(x) \in U \}$ kümeleridir. $X$ ve $Y$ uzay olduğunda, sürekli dönüşümlerin $C(X, Y)$ kümesi alt uzay topolojisine sahiptir.
+:::
+
+::: lean def:fsp-pointwise
 :::
 
 $f$'nin bir temel komşuluğu, sonlu sayıda $x_1, \dots, x_k$ noktasını ve $f(x_i)$'yi içeren $U_i$ açık kümelerini sabitler. Bu komşuluk, her $i$ için $g(x_i) \in U_i$ olan $g$ dönüşümlerini içerir. $g$'nin grafiği $k$ pencereden geçmelidir ve başka yerlerde serbesttir (@fig:fsp-pointwise).
@@ -22,6 +25,9 @@ Ad, bir sonraki önermeden gelir. Bu önerme, filtreler yerine ağlarla ifade ed
 
 ::: proposition prop:fsp-pointwise-product (Çarpımda yakınsama)
 $Y^X$ içindeki bir $(f_i)$ ağı, ancak ve ancak her $x \in X$ için $Y$ içinde $f_i(x) \to f(x)$ ise noktasal yakınsama topolojisinde $f$'ye yakınsar.
+:::
+
+::: lean prop:fsp-pointwise-product
 :::
 
 İspatı @exr:fsp-pointwise-product alıştırması istiyor. Sürekli dönüşümlerin noktasal limitleri sürekli olmak zorunda değildir, bu yüzden $C(X, Y)$ genel olarak $Y^X$'in kapalı bir alt kümesi değildir. $[0, 1]$ üzerindeki $f_n(x) = x^n$ dönüşümleri, N3'teki örnektir (@ex:nsp-two-failures). Bunlar, $[0, 1)$ üzerinde $0$, $1$ noktasında $1$ olan dönüşüme noktasal olarak yakınsar (@fig:fsp-power).

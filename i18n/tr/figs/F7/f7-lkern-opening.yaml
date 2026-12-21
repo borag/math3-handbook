@@ -1,0 +1,13 @@
+# The labels of figs/F7/f7-lkern-opening.py in Turkish.
+'source text': 'kaynak metin'
+'parser': 'ayrıştırıcı'
+'elaborator': 'ayrıntılandırıcı'
+'kernel': 'çekirdek'
+'environment': 'ortam'
+'tactics, simp, decide, type classes': 'taktikler, simp, decide, tip sınıfları'
+'declaration': 'bildirim'
+'no metavariables': 'metadeğişken yok'
+'trusted': 'güvenilen'
+'.olean file, export': '.olean, dışa aktarım'
+'independent checkers': 'bağımsız denetleyiciler'
+'yes or no': 'evet/hayır'

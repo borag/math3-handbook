@@ -1,0 +1,6 @@
+# The labels of figs/F7/f7-dept-pi.py in Turkish.
+'formation': 'oluşum'
+'introduction': 'giriş'
+'elimination': 'eleme'
+'computation': 'hesaplama'
+'$\text{when } x \text{ is not free in } B:$': '$B \text{ içinde } x \text{ serbest değilse:}$'

@@ -1,0 +1,10 @@
+# The labels of figs/F5/f5-pnp-opening.py in Turkish.
+'computability': 'hesaplanabilirlik'
+'complexity': 'karmaşıklık'
+'decidable sets': 'karar verilebilir kümeler'
+'c.e. sets': 'h.s. kümeler'
+'the halting set $K$': 'durma kümesi $K$'
+'many-one reductions': 'çok-bir indirgemeler'
+'reductions in polynomial time': 'polinom zamanlı indirgemeler'
+'NP': 'NP'
+'SAT': 'SAT'

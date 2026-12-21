@@ -4631,9 +4631,11 @@
   term:
     en: monad
     vi: đơn tử
+    tr: monad
   forms:
     en: [monads]
     vi: [các đơn tử]
+    tr: [monadlar]
   home: F6/08-monads/02-mnd-definition
   prerequisites: [functor, natural-transformation]
   mathlib: CategoryTheory.Monad
@@ -4641,9 +4643,11 @@
   term:
     en: comonad
     vi: đối đơn tử
+    tr: komonad
   forms:
     en: [comonads]
     vi: [các đối đơn tử]
+    tr: [komonadlar]
   home: F6/08-monads/02-mnd-definition
   prerequisites: [monad]
   mathlib: CategoryTheory.Comonad
@@ -4651,9 +4655,11 @@
   term:
     en: algebra for a monad
     vi: đại số trên một đơn tử
+    tr: monadın cebiri
   forms:
     en: [algebra, algebras, algebras for a monad, T-algebra]
     vi: [đại số, các đại số, các đại số trên một đơn tử]
+    tr: [cebir, cebirler, monadın cebirleri, T-cebiri]
   home: F6/08-monads/03-mnd-algebras
   prerequisites: [monad]
   mathlib: CategoryTheory.Monad.Algebra
@@ -4661,9 +4667,11 @@
   term:
     en: Kleisli category
     vi: phạm trù Kleisli
+    tr: Kleisli kategorisi
   forms:
     en: [Kleisli categories]
     vi: [các phạm trù Kleisli]
+    tr: [Kleisli kategorileri]
   home: F6/08-monads/04-mnd-kleisli
   prerequisites: [monad]
   mathlib: CategoryTheory.Kleisli
@@ -4671,9 +4679,11 @@
   term:
     en: Eilenberg-Moore category
     vi: phạm trù Eilenberg-Moore
+    tr: Eilenberg-Moore kategorisi
   forms:
     en: [Eilenberg-Moore categories]
     vi: [các phạm trù Eilenberg-Moore]
+    tr: [Eilenberg-Moore kategorileri]
   home: F6/08-monads/04-mnd-kleisli
   prerequisites: [monad-algebra]
   mathlib: CategoryTheory.Monad.Algebra
@@ -4681,9 +4691,11 @@
   term:
     en: comparison functor
     vi: hàm tử so sánh
+    tr: karşılaştırma funktörü
   forms:
     en: [comparison functors]
     vi: [các hàm tử so sánh]
+    tr: [karşılaştırma funktörleri]
   home: F6/08-monads/04-mnd-kleisli
   prerequisites: [eilenberg-moore-category, adjunction]
   mathlib: CategoryTheory.Monad.comparison
@@ -4691,9 +4703,11 @@
   term:
     en: split coequalizer
     vi: bộ đối cân bằng chẻ
+    tr: parçalanan koeşitleyici
   forms:
     en: [split coequalizers]
     vi: [các bộ đối cân bằng chẻ]
+    tr: [parçalanan koeşitleyiciler]
   home: F6/08-monads/05-mnd-beck
   prerequisites: [coequalizer, split-epimorphism]
   mathlib: CategoryTheory.IsSplitCoequalizer
@@ -4701,9 +4715,11 @@
   term:
     en: monadic functor
     vi: hàm tử đơn tử
+    tr: monadik funktör
   forms:
     en: [monadic, monadic functors]
     vi: [có tính đơn tử, các hàm tử đơn tử]
+    tr: [monadik, monadik funktörler]
   home: F6/08-monads/05-mnd-beck
   prerequisites: [comparison-functor, equivalence-of-categories]
   mathlib: CategoryTheory.MonadicRightAdjoint
@@ -4711,9 +4727,11 @@
   term:
     en: Beck's monadicity theorem
     vi: định lý đơn tử của Beck
+    tr: Beck monadiklik teoremi
   forms:
     en: [Beck's theorem, monadicity theorem]
     vi: [định lý Beck]
+    tr: [Beck teoremi, monadiklik teoremi]
   home: F6/08-monads/05-mnd-beck
   prerequisites: [monadic-functor, split-coequalizer, creates-limits]
   mathlib: CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers
@@ -4722,9 +4740,11 @@
   term:
     en: zero object
     vi: vật không
+    tr: sıfır nesnesi
   forms:
     en: [zero objects]
     vi: [các vật không]
+    tr: [sıfır nesneleri]
   home: F6/09-abelian-categories/01-abc-zero
   prerequisites: [initial-object, terminal-object]
   mathlib: CategoryTheory.Limits.HasZeroObject
@@ -4732,9 +4752,11 @@
   term:
     en: zero morphism
     vi: cấu xạ không
+    tr: sıfır morfizması
   forms:
     en: [zero morphisms, zero map]
     vi: [các cấu xạ không]
+    tr: [sıfır morfizmaları, sıfır dönüşümü]
   home: F6/09-abelian-categories/01-abc-zero
   prerequisites: [zero-object]
   mathlib: CategoryTheory.Limits.HasZeroMorphisms
@@ -4742,9 +4764,11 @@
   term:
     en: preadditive category
     vi: phạm trù tiền cộng tính
+    tr: ön toplamsal kategori
   forms:
     en: [preadditive categories, preadditive]
     vi: [các phạm trù tiền cộng tính]
+    tr: [ön toplamsal kategoriler, ön toplamsal]
   home: F6/09-abelian-categories/02-abc-additive
   prerequisites: [category, abelian-group]
   mathlib: CategoryTheory.Preadditive
@@ -4752,9 +4776,11 @@
   term:
     en: biproduct
     vi: song tích
+    tr: biçarpım
   forms:
     en: [biproducts]
     vi: [các song tích]
+    tr: [biçarpımlar]
   home: F6/09-abelian-categories/02-abc-additive
   prerequisites: [preadditive-category, categorical-product, coproduct]
   mathlib: CategoryTheory.Limits.biprod
@@ -4762,9 +4788,11 @@
   term:
     en: additive category
     vi: phạm trù cộng tính
+    tr: toplamsal kategori
   forms:
     en: [additive categories]
     vi: [các phạm trù cộng tính]
+    tr: [toplamsal kategoriler]
   home: F6/09-abelian-categories/02-abc-additive
   prerequisites: [preadditive-category, zero-object, biproduct]
   mathlib: CategoryTheory.Limits.HasFiniteBiproducts
@@ -4772,9 +4800,11 @@
   term:
     en: additive functor
     vi: hàm tử cộng tính
+    tr: toplamsal funktör
   forms:
     en: [additive functors]
     vi: [các hàm tử cộng tính]
+    tr: [toplamsal funktörler]
   home: F6/09-abelian-categories/02-abc-additive
   prerequisites: [preadditive-category, functor]
   mathlib: CategoryTheory.Functor.Additive
@@ -4782,9 +4812,11 @@
   term:
     en: kernel of a morphism
     vi: hạt nhân của cấu xạ
+    tr: morfizmanın çekirdeği
   forms:
     en: [kernels of morphisms]
     vi: [các hạt nhân của cấu xạ]
+    tr: [morfizmaların çekirdekleri]
   home: F6/09-abelian-categories/03-abc-kernels
   prerequisites: [zero-morphism, equalizer]
   mathlib: CategoryTheory.Limits.kernel
@@ -4792,9 +4824,11 @@
   term:
     en: cokernel
     vi: đối hạt nhân
+    tr: koçekirdek
   forms:
     en: [cokernels]
     vi: [các đối hạt nhân]
+    tr: [koçekirdekler]
   home: F6/09-abelian-categories/03-abc-kernels
   prerequisites: [zero-morphism, coequalizer]
   mathlib: CategoryTheory.Limits.cokernel
@@ -4802,9 +4836,11 @@
   term:
     en: coimage
     vi: đối ảnh
+    tr: koimge
   forms:
     en: [coimages]
     vi: [các đối ảnh]
+    tr: [koimgeler]
   home: F6/09-abelian-categories/04-abc-abelian
   prerequisites: [categorical-kernel, cokernel]
   mathlib: CategoryTheory.Abelian.coimage
@@ -4812,9 +4848,11 @@
   term:
     en: abelian category
     vi: phạm trù abel
+    tr: Abel kategorisi
   forms:
     en: [abelian categories]
     vi: [các phạm trù abel]
+    tr: [Abel kategorileri]
   home: F6/09-abelian-categories/04-abc-abelian
   prerequisites: [additive-category, categorical-kernel, cokernel, monomorphism, epimorphism]
   mathlib: CategoryTheory.Abelian
@@ -4822,9 +4860,11 @@
   term:
     en: left exact functor
     vi: hàm tử khớp trái
+    tr: soldan tam funktör
   forms:
     en: [left exact functors, left exact]
     vi: [các hàm tử khớp trái, khớp trái]
+    tr: [soldan tam funktörler, soldan tam]
   home: F6/09-abelian-categories/05-abc-exact
   prerequisites: [additive-functor, abelian-category, exact-sequence]
   mathlib: CategoryTheory.Limits.PreservesFiniteLimits
@@ -4832,9 +4872,11 @@
   term:
     en: right exact functor
     vi: hàm tử khớp phải
+    tr: sağdan tam funktör
   forms:
     en: [right exact functors, right exact]
     vi: [các hàm tử khớp phải, khớp phải]
+    tr: [sağdan tam funktörler, sağdan tam]
   home: F6/09-abelian-categories/05-abc-exact
   prerequisites: [additive-functor, abelian-category, exact-sequence]
   mathlib: CategoryTheory.Limits.PreservesFiniteColimits
@@ -4842,9 +4884,11 @@
   term:
     en: exact functor
     vi: hàm tử khớp
+    tr: iki yandan tam funktör
   forms:
     en: [exact functors]
     vi: [các hàm tử khớp]
+    tr: [iki yandan tam funktörler]
   home: F6/09-abelian-categories/05-abc-exact
   prerequisites: [left-exact-functor, right-exact-functor]
   mathlib: CategoryTheory.Functor.PreservesHomology
@@ -4852,18 +4896,22 @@
   term:
     en: diagram chase
     vi: săn biểu đồ
+    tr: diyagram takibi
   forms:
     en: [diagram chases, diagram chasing]
     vi: [các phép săn biểu đồ]
+    tr: [diyagram takipleri]
   home: F6/09-abelian-categories/06-abc-chase
   prerequisites: [abelian-category, exact-sequence, commutative-diagram]
 - id: freyd-mitchell-theorem
   term:
     en: Freyd-Mitchell embedding theorem
     vi: định lý nhúng Freyd-Mitchell
+    tr: Freyd-Mitchell gömme teoremi
   forms:
     en: [Freyd-Mitchell theorem, embedding theorem]
     vi: [định lý Freyd-Mitchell]
+    tr: [Freyd-Mitchell teoremi, gömme teoremi]
   home: F6/09-abelian-categories/07-abc-embedding
   prerequisites: [abelian-category, exact-functor, fully-faithful-functor, module]
   mathlib: CategoryTheory.Abelian.freyd_mitchell
@@ -4871,9 +4919,11 @@
   term:
     en: monoidal category
     vi: phạm trù monoidal
+    tr: monoidal kategori
   forms:
     en: [monoidal categories, monoidal structure, tensor product of objects]
     vi: [các phạm trù monoidal, cấu trúc monoidal]
+    tr: [monoidal kategoriler, monoidal yapı, nesnelerin tensör çarpımı]
   home: F6/10-monoidal-closed/02-mcc-monoidal
   prerequisites: [category, product-category, natural-isomorphism]
   mathlib: CategoryTheory.MonoidalCategory
@@ -4881,9 +4931,11 @@
   term:
     en: unit object
     vi: vật đơn vị
+    tr: birim nesne
   forms:
     en: [unit objects, monoidal unit]
     vi: [đơn vị monoidal]
+    tr: [birim nesneler, monoidal birim]
   home: F6/10-monoidal-closed/02-mcc-monoidal
   prerequisites: [monoidal-category]
   mathlib: CategoryTheory.MonoidalCategory.tensorUnit
@@ -4891,9 +4943,11 @@
   term:
     en: coherence theorem
     vi: định lý nhất quán
+    tr: tutarlılık teoremi
   forms:
     en: [coherence, Mac Lane's coherence theorem]
     vi: [định lý nhất quán của Mac Lane]
+    tr: [Mac Lane'in tutarlılık teoremi]
   home: F6/10-monoidal-closed/03-mcc-coherence
   prerequisites: [monoidal-category, commutative-diagram]
   mathlib: CategoryTheory.FreeMonoidalCategory
@@ -4901,9 +4955,11 @@
   term:
     en: monoidal functor
     vi: hàm tử monoidal
+    tr: monoidal funktör
   forms:
     en: [monoidal functors, lax monoidal functor, strong monoidal functor]
     vi: [các hàm tử monoidal, hàm tử monoidal lỏng, hàm tử monoidal mạnh]
+    tr: [monoidal funktörler, gevşek monoidal funktör, güçlü monoidal funktör]
   home: F6/10-monoidal-closed/03-mcc-coherence
   prerequisites: [monoidal-category, functor, natural-transformation]
   mathlib: CategoryTheory.Functor.Monoidal
@@ -4911,9 +4967,11 @@
   term:
     en: braided monoidal category
     vi: phạm trù monoidal bện
+    tr: örgülü monoidal kategori
   forms:
     en: [braided monoidal categories, braiding, braidings]
     vi: [các phạm trù monoidal bện, phép bện]
+    tr: [örgülü monoidal kategoriler, örgü, örgüler]
   home: F6/10-monoidal-closed/04-mcc-braided
   prerequisites: [monoidal-category]
   mathlib: CategoryTheory.BraidedCategory
@@ -4921,9 +4979,11 @@
   term:
     en: symmetric monoidal category
     vi: phạm trù monoidal đối xứng
+    tr: simetrik monoidal kategori
   forms:
     en: [symmetric monoidal categories]
     vi: [các phạm trù monoidal đối xứng]
+    tr: [simetrik monoidal kategoriler]
   home: F6/10-monoidal-closed/04-mcc-braided
   prerequisites: [braided-monoidal-category]
   mathlib: CategoryTheory.SymmetricCategory
@@ -4931,9 +4991,11 @@
   term:
     en: monoid object
     vi: vật vị nhóm
+    tr: monoid nesnesi
   forms:
     en: [monoid objects, monoid in a monoidal category]
     vi: [các vật vị nhóm]
+    tr: [monoid nesneleri, monoidal kategoride monoid]
   home: F6/10-monoidal-closed/05-mcc-monoid-objects
   prerequisites: [monoidal-category, monoid]
   mathlib: CategoryTheory.MonObj
@@ -4941,9 +5003,11 @@
   term:
     en: closed monoidal category
     vi: phạm trù monoidal đóng
+    tr: kapalı monoidal kategori
   forms:
     en: [closed monoidal categories, monoidal closed category, closed category]
     vi: [các phạm trù monoidal đóng]
+    tr: [kapalı monoidal kategoriler, monoidal kapalı kategori, kapalı kategori]
   home: F6/10-monoidal-closed/06-mcc-closed
   prerequisites: [monoidal-category, right-adjoint]
   mathlib: CategoryTheory.MonoidalClosed
@@ -4951,9 +5015,11 @@
   term:
     en: internal hom
     vi: hom trong
+    tr: iç hom
   forms:
     en: [internal homs, internal hom functor]
     vi: [hàm tử hom trong]
+    tr: [iç hom funktörü]
   home: F6/10-monoidal-closed/06-mcc-closed
   prerequisites: [closed-monoidal-category]
   mathlib: CategoryTheory.ihom
@@ -4961,9 +5027,11 @@
   term:
     en: cartesian closed category
     vi: phạm trù đóng Descartes
+    tr: Kartezyen kapalı kategori
   forms:
     en: [cartesian closed categories, cartesian closed]
     vi: [các phạm trù đóng Descartes]
+    tr: [Kartezyen kapalı kategoriler, Kartezyen kapalı]
   home: F6/10-monoidal-closed/06-mcc-closed
   prerequisites: [categorical-product, terminal-object, closed-monoidal-category]
   mathlib: CategoryTheory.CartesianMonoidalCategory
@@ -4971,9 +5039,11 @@
   term:
     en: exponential object
     vi: vật lũy thừa
+    tr: üstel nesne
   forms:
     en: [exponential objects]
     vi: [các vật lũy thừa]
+    tr: [üstel nesneler]
   home: F6/10-monoidal-closed/06-mcc-closed
   prerequisites: [cartesian-closed-category, evaluation-map]
   mathlib: CategoryTheory.ihom
@@ -4981,9 +5051,11 @@
   term:
     en: left Kan extension
     vi: mở rộng Kan trái
+    tr: sol Kan genişlemesi
   forms:
     en: [left Kan extensions]
     vi: [các mở rộng Kan trái]
+    tr: [sol Kan genişlemeleri]
   home: F6/11-kan-extensions/02-kan-definition
   prerequisites: [functor-category, natural-transformation, adjunction]
   mathlib: CategoryTheory.Functor.IsLeftKanExtension
@@ -4991,9 +5063,11 @@
   term:
     en: right Kan extension
     vi: mở rộng Kan phải
+    tr: sağ Kan genişlemesi
   forms:
     en: [right Kan extensions]
     vi: [các mở rộng Kan phải]
+    tr: [sağ Kan genişlemeleri]
   home: F6/11-kan-extensions/02-kan-definition
   prerequisites: [functor-category, natural-transformation, adjunction]
   mathlib: CategoryTheory.Functor.IsRightKanExtension
@@ -5001,9 +5075,11 @@
   term:
     en: pointwise Kan extension
     vi: mở rộng Kan theo điểm
+    tr: noktasal Kan genişlemesi
   forms:
     en: [pointwise Kan extensions]
     vi: [các mở rộng Kan theo điểm]
+    tr: [noktasal Kan genişlemeleri]
   home: F6/11-kan-extensions/03-kan-pointwise
   prerequisites: [left-kan-extension, comma-category, categorical-colimit, categorical-limit]
   mathlib: CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension
@@ -5011,6 +5087,7 @@
   term:
     en: density theorem
     vi: định lý trù mật
+    tr: yoğunluk teoremi
   forms:
     en: []
     vi: []
@@ -5021,9 +5098,11 @@
   term:
     en: coend
     vi: đối mút
+    tr: kouç
   forms:
     en: [coends]
     vi: [các đối mút]
+    tr: [kouçlar]
   home: F6/11-kan-extensions/06-kan-coends
   prerequisites: [functor-category, coequalizer, categorical-colimit]
   mathlib: CategoryTheory.Limits.coend
@@ -5032,9 +5111,11 @@
   term:
     en: category of open sets
     vi: phạm trù các tập mở
+    tr: açık kümeler kategorisi
   forms:
     en: [categories of open sets]
     vi: [phạm trù tập mở]
+    tr: [açık kümeler kategorileri]
   home: F6/12-sheaves/02-shv-presheaves
   prerequisites: [topological-space, top-open-set, preorder]
   mathlib: TopologicalSpace.Opens
@@ -5042,27 +5123,33 @@
   term:
     en: section of a presheaf
     vi: lát cắt của tiền bó
+    tr: ön demetin kesiti
   forms:
     en: [sections of a presheaf]
     vi: [các lát cắt của tiền bó]
+    tr: [ön demetin kesitleri, kesit, global kesit]
   home: F6/12-sheaves/02-shv-presheaves
   prerequisites: [presheaf, open-set-category]
 - id: restriction-map
   term:
     en: restriction map
     vi: ánh xạ thu hẹp
+    tr: kısıtlama dönüşümü
   forms:
     en: [restriction maps]
     vi: [các ánh xạ thu hẹp]
+    tr: [kısıtlama dönüşümleri]
   home: F6/12-sheaves/02-shv-presheaves
   prerequisites: [presheaf-section]
 - id: sheaf
   term:
     en: sheaf
     vi: bó
+    tr: demet
   forms:
     en: [sheaves, sheaf of sets, sheaves of sets]
     vi: [các bó]
+    tr: [demetler, kümeler demeti, kümeler demetleri]
   home: F6/12-sheaves/03-shv-sheaves
   prerequisites: [presheaf, open-cover, gluing-axiom]
   mathlib: TopCat.Sheaf
@@ -5070,9 +5157,11 @@
   term:
     en: gluing axiom
     vi: tiên đề dán
+    tr: yapıştırma aksiyomu
   forms:
     en: [gluing axioms]
     vi: [các tiên đề dán]
+    tr: [yapıştırma aksiyomları]
   home: F6/12-sheaves/03-shv-sheaves
   prerequisites: [presheaf-section, restriction-map, open-cover]
   mathlib: TopCat.Presheaf.IsSheafUniqueGluing
@@ -5080,9 +5169,11 @@
   term:
     en: stalk
     vi: thớ
+    tr: sap
   forms:
     en: [stalks]
     vi: [các thớ]
+    tr: [saplar]
   home: F6/12-sheaves/04-shv-stalks
   prerequisites: [presheaf, top-neighbourhood, filtered-colimit]
   mathlib: TopCat.Presheaf.stalk
@@ -5090,9 +5181,11 @@
   term:
     en: germ
     vi: mầm
+    tr: filiz
   forms:
     en: [germs]
     vi: [các mầm]
+    tr: [filizler]
   home: F6/12-sheaves/04-shv-stalks
   prerequisites: [stalk, presheaf-section]
   mathlib: TopCat.Presheaf.germ
@@ -5100,18 +5193,22 @@
   term:
     en: étalé space
     vi: không gian étalé
+    tr: étalé uzayı
   forms:
     en: [étalé spaces, etale space, etale spaces]
     vi: [các không gian étalé]
+    tr: [étalé uzayları, étalé uzay]
   home: F6/12-sheaves/05-shv-etale
   prerequisites: [stalk, germ, homeomorphism]
 - id: sheafification
   term:
     en: sheafification
     vi: bó hóa
+    tr: demetleştirme
   forms:
     en: [sheafifications, sheaf associated with a presheaf]
     vi: [bó liên kết với tiền bó]
+    tr: [demetleştirmeler, ön demete eşlik eden demet]
   home: F6/12-sheaves/06-shv-sheafification
   prerequisites: [sheaf, etale-space, reflective-subcategory]
   mathlib: TopCat.Presheaf.sheafify
@@ -5119,27 +5216,33 @@
   term:
     en: constant sheaf
     vi: bó hằng
+    tr: sabit demet
   forms:
     en: [constant sheaves]
     vi: [các bó hằng]
+    tr: [sabit demetler]
   home: F6/12-sheaves/05-shv-etale
   prerequisites: [etale-space, top-component]
 - id: locally-constant-sheaf
   term:
     en: locally constant sheaf
     vi: bó hằng địa phương
+    tr: yerel sabit demet
   forms:
     en: [locally constant sheaves]
     vi: [các bó hằng địa phương]
+    tr: [yerel sabit demetler]
   home: F6/12-sheaves/05-shv-etale
   prerequisites: [constant-sheaf, open-cover]
 - id: skyscraper-sheaf
   term:
     en: skyscraper sheaf
     vi: bó chọc trời
+    tr: gökdelen demeti
   forms:
     en: [skyscraper sheaves]
     vi: [các bó chọc trời]
+    tr: [gökdelen demetleri]
   home: F6/12-sheaves/06-shv-sheafification
   prerequisites: [sheaf, stalk]
   mathlib: skyscraperSheaf
@@ -5147,9 +5250,11 @@
   term:
     en: direct image of a sheaf
     vi: ảnh trực tiếp của bó
+    tr: demetin direkt görüntüsü
   forms:
     en: [direct image sheaf, direct images of sheaves]
     vi: [bó ảnh trực tiếp]
+    tr: [direkt görüntü demeti, demetlerin direkt görüntüleri]
   home: F6/12-sheaves/07-shv-images
   prerequisites: [sheaf, continuous-map]
   mathlib: TopCat.Presheaf.pushforward
@@ -5157,9 +5262,11 @@
   term:
     en: inverse image of a sheaf
     vi: ảnh ngược của bó
+    tr: demetin ters görüntüsü
   forms:
     en: [inverse image sheaf, inverse images of sheaves]
     vi: [bó ảnh ngược]
+    tr: [ters görüntü demeti, demetlerin ters görüntüleri]
   home: F6/12-sheaves/07-shv-images
   prerequisites: [direct-image-sheaf, sheafification, adjunction]
   mathlib: TopCat.Presheaf.pullback
@@ -5168,9 +5275,11 @@
   term:
     en: bundled category
     vi: phạm trù đóng gói
+    tr: paketli kategori
   forms:
     en: [bundled categories]
     vi: [các phạm trù đóng gói]
+    tr: [paketli kategoriler]
   home: F6/13-mathlib/02-ctml-bundled
   prerequisites: [category, concrete-category, bundled-structure]
   mathlib: CategoryTheory.Bundled
@@ -5914,42 +6023,51 @@
   term:
     en: System T
     vi: Hệ T
+    tr: T sistemi
   home: F7/08-inductive-types/01-indt-system-t
   prerequisites: [simply-typed-lambda-calculus, recursor]
 - id: eliminator
   term:
     en: eliminator
     vi: hàm khử
+    tr: eleyici
   forms:
     en: [eliminators]
     vi: [các hàm khử]
+    tr: [eleyiciler]
   home: F7/08-inductive-types/02-indt-declarations
   prerequisites: [inductive-type, constructor, recursor]
 - id: iota-reduction
   term:
     en: ι-reduction
     vi: phép ι-rút gọn
+    tr: ι-indirgeme
   forms:
     en: [ι-step, ι-steps]
     vi: [bước ι]
+    tr: [ι-adımı, ι-adımları]
   home: F7/08-inductive-types/03-indt-recursor
   prerequisites: [recursor, beta-reduction]
 - id: strict-positivity
   term:
     en: strictly positive
     vi: dương ngặt
+    tr: kesin pozitif
   forms:
     en: [strict positivity]
     vi: [tính dương ngặt]
+    tr: [kesin pozitiflik]
   home: F7/08-inductive-types/04-indt-positivity
   prerequisites: [inductive-type, constructor]
 - id: w-type
   term:
     en: W-type
     vi: kiểu W
+    tr: W-tipi
   forms:
     en: [W-types]
     vi: [các kiểu W]
+    tr: [W-tipleri]
   home: F7/08-inductive-types/05-indt-w-types
   prerequisites: [inductive-type, dependent-function-type, recursor]
   mathlib: WType
@@ -5957,305 +6075,367 @@
   term:
     en: inductive family
     vi: họ quy nạp
+    tr: tümevarımsal aile
   forms:
     en: [inductive families]
     vi: [các họ quy nạp]
+    tr: [tümevarımsal aileler]
   home: F7/08-inductive-types/06-indt-families
   prerequisites: [inductive-type, dependent-function-type]
 - id: cumulative-universe
   term:
     en: cumulative universe
     vi: vũ trụ tích lũy
+    tr: kümülatif evren
   forms:
     en: [cumulative universes, cumulativity]
     vi: [các vũ trụ tích lũy, tính tích lũy]
+    tr: [kümülatif evrenler, kümülatiflik]
   home: F7/10-universes/02-univ-hierarchy
   prerequisites: [universe-of-types]
 - id: level-expression
   term:
     en: level expression
     vi: biểu thức cấp
+    tr: düzey ifadesi
   forms:
     en: [level expressions]
     vi: [các biểu thức cấp]
+    tr: [düzey ifadeleri]
   home: F7/10-universes/03-univ-levels
   prerequisites: [universe-of-types]
 - id: universe-polymorphism
   term:
     en: universe polymorphism
     vi: tính đa hình vũ trụ
+    tr: evren çok biçimliliği
   forms:
     en: [universe polymorphic]
     vi: [đa hình vũ trụ]
+    tr: [evren çok biçimli]
   home: F7/10-universes/03-univ-levels
   prerequisites: [level-expression]
 - id: impredicative-universe
   term:
     en: impredicative universe
     vi: vũ trụ phi vị từ
+    tr: impredikatif evren
   home: F7/10-universes/04-univ-prop
   prerequisites: [universe-of-types, impredicative-encoding]
 - id: large-elimination
   term:
     en: large elimination
     vi: phép khử lớn
+    tr: büyük eleme
   home: F7/10-universes/04-univ-prop
   prerequisites: [eliminator, inductive-type]
 - id: girard-paradox
   term:
     en: Girard's paradox
     vi: nghịch lý Girard
+    tr: Girard paradoksu
   home: F7/10-universes/05-univ-girard-paradox
   prerequisites: [pure-type-system]
 - id: subsingleton-elimination
   term:
     en: subsingleton elimination
     vi: phép khử đơn tử
+    tr: alt tekil eleme
   home: F7/10-universes/06-univ-irrelevance
   prerequisites: [large-elimination, proof-irrelevance]
 - id: definitional-proof-irrelevance
   term:
     en: definitional proof irrelevance
     vi: tính không phân biệt chứng minh theo định nghĩa
+    tr: tanımsal ispat ilgisizliği
   home: F7/10-universes/06-univ-irrelevance
   prerequisites: [proof-irrelevance]
 - id: pi-type
   term:
     en: Π-type
     vi: kiểu Π
+    tr: Π-tipi
   forms:
     en: [Π-types]
+    tr: [Π-tipleri]
   home: F7/07-dependent-types/02-dept-pi
   prerequisites: [dependent-function-type, simply-typed-lambda-calculus]
 - id: sigma-type
   term:
     en: Σ-type
     vi: kiểu Σ
+    tr: Σ-tipi
   forms:
     en: [Σ-types]
+    tr: [Σ-tipleri]
   home: F7/07-dependent-types/03-dept-sigma
   prerequisites: [pi-type]
 - id: pure-type-system
   term:
     en: pure type system
     vi: hệ kiểu thuần
+    tr: saf tip sistemi
   forms:
     en: [pure type systems]
+    tr: [saf tip sistemleri]
   home: F7/07-dependent-types/04-dept-cube
   prerequisites: [pi-type]
 - id: lambda-cube
   term:
     en: λ-cube
     vi: khối lập phương λ
+    tr: λ-küpü
   home: F7/07-dependent-types/04-dept-cube
   prerequisites: [pure-type-system, system-f]
 - id: calculus-of-constructions
   term:
     en: calculus of constructions
     vi: phép tính các cấu trúc
+    tr: yapılar hesabı
   home: F7/07-dependent-types/05-dept-coc
   prerequisites: [lambda-cube]
 - id: conversion-rule
   term:
     en: conversion rule
     vi: quy tắc chuyển đổi
+    tr: çevrim kuralı
   home: F7/07-dependent-types/06-dept-checking
   prerequisites: [definitional-equality, pi-type]
 - id: bidirectional-type-checking
   term:
     en: bidirectional type checking
     vi: kiểm tra kiểu hai chiều
+    tr: iki yönlü tip denetimi
   home: F7/07-dependent-types/06-dept-checking
   prerequisites: [conversion-rule]
 - id: normalization-by-evaluation
   term:
     en: normalization by evaluation
     vi: chuẩn hóa bằng định giá
+    tr: değerlendirmeyle normalleştirme
   home: F7/07-dependent-types/06-dept-checking
   prerequisites: [conversion-rule]
 - id: calculus-of-inductive-constructions
   term:
     en: calculus of inductive constructions
     vi: phép tính các cấu trúc quy nạp
+    tr: tümevarımsal yapılar hesabı
   home: F7/09-inductive-constructions/01-cic-overview
   prerequisites: [calculus-of-constructions, inductive-type, universe-of-types]
 - id: typing-environment
   term:
     en: global environment
     vi: môi trường toàn cục
+    tr: global ortam
   forms:
     en: [global environments]
+    tr: [global ortamlar]
   home: F7/09-inductive-constructions/02-cic-rules
   prerequisites: [calculus-of-constructions, inductive-type]
 - id: mutual-inductive-type
   term:
     en: mutual inductive types
     vi: các kiểu quy nạp tương hỗ
+    tr: karşılıklı tümevarımsal tipler
   forms:
     en: [mutual inductive type]
     vi: [kiểu quy nạp tương hỗ]
+    tr: [karşılıklı tümevarımsal tip]
   home: F7/09-inductive-constructions/03-cic-inductives
   prerequisites: [inductive-family]
 - id: nested-inductive-type
   term:
     en: nested inductive type
     vi: kiểu quy nạp lồng
+    tr: iç içe tümevarımsal tip
   forms:
     en: [nested inductive types]
     vi: [các kiểu quy nạp lồng]
+    tr: [iç içe tümevarımsal tipler]
   home: F7/09-inductive-constructions/03-cic-inductives
   prerequisites: [inductive-type, strict-positivity]
 - id: guard-condition
   term:
     en: guard condition
     vi: điều kiện canh
+    tr: koruma koşulu
   forms:
     en: [guard conditions]
+    tr: [koruma koşulları]
   home: F7/09-inductive-constructions/04-cic-recursion
   prerequisites: [structural-recursion, recursor]
 - id: identity-type
   term:
     en: identity type
     vi: kiểu đồng nhất
+    tr: özdeşlik tipi
   forms:
     en: [identity types]
     vi: [các kiểu đồng nhất]
+    tr: [özdeşlik tipleri]
   home: F7/11-identity-types/02-idty-rules
   prerequisites: [inductive-family, definitional-equality]
 - id: path-induction
   term:
     en: path induction
     vi: quy nạp đường
+    tr: yol tümevarımı
   home: F7/11-identity-types/02-idty-rules
   prerequisites: [identity-type, eliminator]
 - id: transport-along-path
   term:
     en: transport along a path
     vi: vận chuyển dọc một đường
+    tr: yol boyunca taşıma
   home: F7/11-identity-types/03-idty-groupoid
   prerequisites: [identity-type, path-induction]
 - id: uniqueness-of-identity-proofs
   term:
     en: uniqueness of identity proofs
     vi: tính duy nhất của chứng minh đồng nhất
+    tr: özdeşlik ispatlarının tekliği
   forms:
     en: [UIP]
+    tr: [UIP]
   home: F7/11-identity-types/04-idty-uip
   prerequisites: [identity-type, proof-irrelevance]
 - id: axiom-k
   term:
     en: axiom K
     vi: tiên đề K
+    tr: K aksiyomu
   home: F7/11-identity-types/04-idty-uip
   prerequisites: [identity-type, path-induction]
 - id: groupoid-model
   term:
     en: groupoid model
     vi: mô hình grupoit
+    tr: grupoit modeli
   home: F7/11-identity-types/04-idty-uip
   prerequisites: [identity-type, uniqueness-of-identity-proofs]
 - id: contractible-type
   term:
     en: contractible type
     vi: kiểu co rút được
+    tr: büzülebilir tip
   forms:
     en: [contractible types]
     vi: [các kiểu co rút được]
+    tr: [büzülebilir tipler]
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [identity-type, sigma-type]
 - id: bi-invertible-map
   term:
     en: bi-invertible map
     vi: ánh xạ khả nghịch hai phía
+    tr: çift tersinir dönüşüm
   forms:
     en: [bi-invertible maps, bi-invertible]
+    tr: [çift tersinir dönüşümler, çift tersinir]
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [identity-type, function-extensionality]
 - id: univalence-axiom
   term:
     en: univalence axiom
     vi: tiên đề đơn trị
+    tr: univalence aksiyomu
   forms:
     en: [univalence]
+    tr: [univalence]
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [bi-invertible-map, identity-type]
 - id: homotopy-type-theory
   term:
     en: homotopy type theory
     vi: lý thuyết kiểu đồng luân
+    tr: homotopi tip teorisi
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [identity-type, univalence-axiom]
 - id: kernel-expression
   term:
     en: kernel expression
     vi: biểu thức của nhân kiểm tra
+    tr: çekirdek ifadesi
   forms:
     en: [kernel expressions]
+    tr: [çekirdek ifadeleri]
   home: F7/12-lean-kernel/02-lkern-expressions
   prerequisites: [proof-kernel, de-bruijn-index]
 - id: delta-reduction
   term:
     en: δ-reduction
     vi: phép δ-rút gọn
+    tr: δ-indirgeme
   home: F7/12-lean-kernel/03-lkern-checking
   prerequisites: [beta-reduction, definitional-equality]
 - id: zeta-reduction
   term:
     en: ζ-reduction
     vi: phép ζ-rút gọn
+    tr: ζ-indirgeme
   home: F7/12-lean-kernel/03-lkern-checking
   prerequisites: [beta-reduction, definitional-equality]
 - id: structure-eta
   term:
     en: η for structures
     vi: η cho cấu trúc
+    tr: yapılar için η
   home: F7/12-lean-kernel/03-lkern-checking
   prerequisites: [eta-reduction, structure-type, definitional-equality]
 - id: diaconescu-theorem
   term:
     en: Diaconescu's theorem
     vi: định lý Diaconescu
+    tr: Diaconescu teoremi
   home: F7/12-lean-kernel/05-lkern-axioms
   prerequisites: [axiom-of-choice, propositional-extensionality, function-extensionality]
 - id: axiom-dependency
   term:
     en: axioms of a declaration
     vi: các tiên đề của một khai báo
+    tr: bildirimin aksiyomları
   home: F7/12-lean-kernel/06-lkern-print-axioms
   prerequisites: [standard-axioms, proof-kernel]
 - id: independent-checker
   term:
     en: independent checker
     vi: trình kiểm tra độc lập
+    tr: bağımsız denetleyici
   forms:
     en: [independent checkers]
+    tr: [bağımsız denetleyiciler]
   home: F7/12-lean-kernel/06-lkern-print-axioms
   prerequisites: [proof-kernel, de-bruijn-criterion]
 - id: relative-consistency
   term:
     en: relative consistency
     vi: tính phi mâu thuẫn tương đối
+    tr: göreli tutarlılık
   forms:
     en: [relatively consistent]
     vi: [phi mâu thuẫn tương đối]
+    tr: [göreli tutarlı]
   home: F7/13-strength/01-tstr-ways
   prerequisites: [consistent-theory, peano-arithmetic]
 - id: consistency-strength
   term:
     en: consistency strength
     vi: độ mạnh phi mâu thuẫn
+    tr: tutarlılık gücü
   home: F7/13-strength/01-tstr-ways
   prerequisites: [relative-consistency, incompleteness-theorem]
 - id: canonicity
   term:
     en: canonicity
     vi: tính chính tắc
+    tr: kanoniklik
   home: F7/13-strength/02-tstr-canonicity
   prerequisites: [normal-form, inductive-type, definitional-equality]
 - id: set-model-of-type-theory
   term:
     en: set model
     vi: mô hình tập hợp
+    tr: küme modeli
   home: F7/13-strength/03-tstr-set-model
   prerequisites: [pi-type, typed-term, function]
 - id: many-one-reduction
@@ -6407,41 +6587,50 @@
   term:
     en: $\Sigma_1$ formula
     vi: công thức Σ₁
+    tr: $\Sigma_1$ formülü
   forms:
     en: [$\Sigma_1$ formulas, Σ₁ formula, Σ₁ formulas]
     vi: [các công thức Σ₁, công thức $\Sigma_1$, các công thức $\Sigma_1$]
+    tr: [$\Sigma_1$ formülleri, Σ₁ formülü, Σ₁ formülleri]
   home: F5/09-incompleteness-theorems/01-ginc-sigma-one
   prerequisites: [delta-zero-formula, standard-model-of-arithmetic]
 - id: sigma-one-completeness
   term:
     en: $\Sigma_1$-completeness
     vi: tính Σ₁-đầy đủ
+    tr: $\Sigma_1$-tamlık
   forms:
     en: [Σ₁-completeness]
     vi: [tính $\Sigma_1$-đầy đủ]
+    tr: [Σ₁-tamlık]
   home: F5/09-incompleteness-theorems/01-ginc-sigma-one
   prerequisites: [sigma-one-formula, robinson-arithmetic]
 - id: undecidable-theory
   term:
     en: undecidable theory
     vi: lý thuyết không quyết định được
+    tr: karar verilemez teori
   forms:
     en: [undecidable theories, undecidable]
     vi: [không quyết định được]
+    tr: [karar verilemez teoriler, karar verilemez]
   home: F5/09-incompleteness-theorems/05-ginc-undecidable
   prerequisites: [decidable-set, consistent-theory]
 - id: essentially-undecidable
   term:
     en: essentially undecidable
     vi: không quyết định được một cách cốt yếu
+    tr: özünde karar verilemez
   forms:
     en: [essentially undecidable theory, essential undecidability]
+    tr: [özünde karar verilemez teori, özünde karar verilemezlik]
   home: F5/09-incompleteness-theorems/05-ginc-undecidable
   prerequisites: [undecidable-theory, robinson-arithmetic]
 - id: lob-theorem
   term:
     en: Löb's theorem
     vi: định lý Löb
+    tr: Löb teoremi
   forms:
     en: [theorem of Löb]
   home: F5/09-incompleteness-theorems/06-ginc-second
@@ -6450,6 +6639,7 @@
   term:
     en: Tennenbaum's theorem
     vi: định lý Tennenbaum
+    tr: Tennenbaum teoremi
   forms:
     en: [theorem of Tennenbaum]
   home: F5/09-incompleteness-theorems/07-ginc-tennenbaum
@@ -6458,259 +6648,317 @@
   term:
     en: arithmetical hierarchy
     vi: phân cấp số học
+    tr: aritmetik hiyerarşi
   forms:
     en: [hierarchy of Kleene and Mostowski]
+    tr: [Kleene ve Mostowski hiyerarşisi]
   home: F5/10-arithmetical-hierarchy/01-ahier-classes
   prerequisites: [sigma-n-relation]
 - id: sigma-n-relation
   term:
     en: $\Sigma_n$ relation
     vi: quan hệ Σₙ
+    tr: $\Sigma_n$ bağıntısı
   forms:
     en: [$\Sigma_n$ relations, $\Sigma_n$ set, $\Sigma_n$ sets, $\Pi_n$ relation, $\Pi_n$ relations, $\Pi_n$ set, $\Pi_n$ sets, $\Delta_n$ relation, $\Delta_n$ relations, $\Delta_n$ set, $\Delta_n$ sets]
     vi: [quan hệ Πₙ, quan hệ Δₙ, tập Σₙ, tập Πₙ, tập Δₙ, quan hệ $\Sigma_n$, quan hệ $\Pi_n$, quan hệ $\Delta_n$, tập $\Sigma_n$, tập $\Pi_n$, tập $\Delta_n$]
+    tr: [$\Sigma_n$ bağıntıları, $\Sigma_n$ kümesi, $\Sigma_n$ kümeleri, $\Pi_n$ bağıntısı, $\Pi_n$ bağıntıları, $\Pi_n$ kümesi, $\Pi_n$ kümeleri, $\Delta_n$ bağıntısı, $\Delta_n$ bağıntıları, $\Delta_n$ kümesi, $\Delta_n$ kümeleri]
   home: F5/10-arithmetical-hierarchy/01-ahier-classes
   prerequisites: [delta-zero-formula, decidable-set, sigma-one-formula, prenex-normal-form]
 - id: arithmetical-set
   term:
     en: arithmetical set
     vi: tập số học
+    tr: aritmetik küme
   forms:
     en: [arithmetical sets, arithmetical relation, arithmetical relations, arithmetical]
     vi: [các tập số học]
+    tr: [aritmetik kümeler, aritmetik bağıntı, aritmetik bağıntılar, aritmetik]
   home: F5/10-arithmetical-hierarchy/01-ahier-classes
   prerequisites: [sigma-n-relation]
 - id: complete-set
   term:
     en: $\Gamma$-complete set
     vi: tập Γ-đầy đủ
+    tr: $\Gamma$-tam küme
   forms:
     en: [$\Gamma$-complete, $\Sigma_n$-complete, $\Pi_n$-complete]
     vi: [Γ-đầy đủ, tập $\Gamma$-đầy đủ, $\Gamma$-đầy đủ]
+    tr: [$\Gamma$-tam, $\Sigma_n$-tam, $\Pi_n$-tam]
   home: F5/10-arithmetical-hierarchy/02-ahier-index-sets
   prerequisites: [sigma-n-relation, many-one-reduction]
 - id: oracle-machine
   term:
     en: oracle machine
     vi: máy có lời sấm
+    tr: kâhinli makine
   forms:
     en: [oracle machines, oracle program, oracle programs, oracle register machine]
     vi: [chương trình có lời sấm]
+    tr: [kâhinli makineler, kâhinli program, kâhinli programlar, kâhinli yazmaç makinesi]
   home: F5/10-arithmetical-hierarchy/03-ahier-oracles
   prerequisites: [register-program, kleene-t-predicate]
 - id: turing-reducible
   term:
     en: Turing reducible
     vi: khả quy Turing
+    tr: Turing indirgenebilir
   forms:
     en: [Turing reduction, Turing reductions, Turing reducibility, computable in]
     vi: [phép quy Turing]
+    tr: [Turing indirgemesi, Turing indirgemeleri, Turing indirgenebilirlik]
   home: F5/10-arithmetical-hierarchy/03-ahier-oracles
   prerequisites: [oracle-machine, many-one-reduction]
 - id: use-principle
   term:
     en: use principle
     vi: nguyên lý sử dụng
+    tr: kullanım ilkesi
   home: F5/10-arithmetical-hierarchy/03-ahier-oracles
   prerequisites: [oracle-machine]
 - id: turing-jump
   term:
     en: Turing jump
     vi: bước nhảy Turing
+    tr: Turing sıçraması
   forms:
     en: [jump of a set, the jump]
     vi: [bước nhảy]
+    tr: [bir kümenin sıçraması, sıçrama]
   home: F5/10-arithmetical-hierarchy/04-ahier-jump
   prerequisites: [oracle-machine, halting-set, one-one-reduction]
 - id: limit-computable
   term:
     en: limit computable
     vi: tính được theo giới hạn
+    tr: limitte hesaplanabilir
   forms:
     en: [limit computable function, limit computable set, limiting recursive]
     vi: [hàm tính được theo giới hạn]
+    tr: [limitte hesaplanabilir fonksiyon, limitte hesaplanabilir küme]
   home: F5/10-arithmetical-hierarchy/06-ahier-limit
   prerequisites: [decidable-set, indicator-function]
 - id: many-one-degree
   term:
     en: m-degree
     vi: bậc m
+    tr: m-derecesi
   forms:
     en: [m-degrees, many-one degree, many-one degrees, m-equivalent]
     vi: [các bậc m, tương đương m]
+    tr: [m-dereceleri, çok-bir derecesi, çok-bir dereceleri, m-denk]
   home: F5/11-turing-degrees/01-tdeg-m-degrees
   prerequisites: [many-one-reduction]
 - id: productive-set
   term:
     en: productive
     vi: sản sinh
+    tr: üretken
   forms:
     en: [productive set, productive sets, productive function]
     vi: [tập sản sinh, hàm sản sinh]
+    tr: [üretken küme, üretken kümeler, üretken fonksiyon]
   home: F5/11-turing-degrees/02-tdeg-creative
   prerequisites: [computably-enumerable-set]
 - id: creative-set
   term:
     en: creative
     vi: sáng tạo
+    tr: yaratıcı
   forms:
     en: [creative set, creative sets]
     vi: [tập sáng tạo]
+    tr: [yaratıcı küme, yaratıcı kümeler]
   home: F5/11-turing-degrees/02-tdeg-creative
   prerequisites: [productive-set, halting-set]
 - id: simple-set
   term:
     en: simple
     vi: đơn
+    tr: basit
   forms:
     en: [simple set, simple sets]
     vi: [tập đơn]
+    tr: [basit küme, basit kümeler]
   home: F5/11-turing-degrees/04-tdeg-simple
   prerequisites: [computably-enumerable-set, creative-set]
 - id: turing-degree
   term:
     en: Turing degree
     vi: bậc Turing
+    tr: Turing derecesi
   forms:
     en: [Turing degrees, degree of unsolvability, c.e. degree, c.e. degrees]
     vi: [các bậc Turing, bậc khả liệt kê]
+    tr: [Turing dereceleri, çözülemezlik derecesi, h.s. derece, h.s. dereceler]
   home: F5/11-turing-degrees/05-tdeg-degrees
   prerequisites: [turing-reducible, turing-jump]
 - id: priority-method
   term:
     en: priority method
     vi: phương pháp ưu tiên
+    tr: öncelik yöntemi
   forms:
     en: [priority construction, priority argument]
     vi: [cách dựng ưu tiên]
+    tr: [öncelik inşası, öncelik argümanı]
   home: F5/11-turing-degrees/06-tdeg-friedberg-muchnik
   prerequisites: [turing-degree, computably-enumerable-set, use-principle]
 - id: finite-injury
   term:
     en: finite injury
     vi: tổn thương hữu hạn
+    tr: sonlu zarar
   forms:
     en: [finite-injury method, finite injury method]
     vi: [phương pháp tổn thương hữu hạn]
+    tr: [sonlu zarar yöntemi]
   home: F5/11-turing-degrees/06-tdeg-friedberg-muchnik
   prerequisites: [priority-method]
 - id: kolmogorov-complexity
   term:
     en: Kolmogorov complexity
     vi: độ phức tạp Kolmogorov
+    tr: Kolmogorov karmaşıklığı
   forms:
     en: [plain complexity, descriptional complexity]
     vi: [độ phức tạp mô tả]
+    tr: [sade karmaşıklık, betimsel karmaşıklık]
   home: F5/12-kolmogorov-complexity/01-kolm-descriptions
   prerequisites: [universal-turing-machine, computable-function]
 - id: invariance-theorem
   term:
     en: invariance theorem
     vi: định lý bất biến
+    tr: değişmezlik teoremi
   home: F5/12-kolmogorov-complexity/01-kolm-descriptions
   prerequisites: [kolmogorov-complexity]
 - id: incompressible-string
   term:
     en: incompressible string
     vi: chuỗi không nén được
+    tr: sıkıştırılamaz dizgi
   forms:
     en: [incompressible strings, incompressible, $c$-incompressible]
     vi: [không nén được]
+    tr: [sıkıştırılamaz dizgiler, sıkıştırılamaz, $c$-sıkıştırılamaz]
   home: F5/12-kolmogorov-complexity/02-kolm-incompressible
   prerequisites: [kolmogorov-complexity]
 - id: prefix-free-machine
   term:
     en: prefix-free machine
     vi: máy không tiền tố
+    tr: önek içermeyen makine
   forms:
     en: [prefix-free machines, self-delimiting machine]
     vi: [các máy không tiền tố]
+    tr: [önek içermeyen makineler, kendini sınırlayan makine]
   home: F5/12-kolmogorov-complexity/05-kolm-prefix
   prerequisites: [prefix-code, kolmogorov-complexity]
 - id: prefix-free-complexity
   term:
     en: prefix-free complexity
     vi: độ phức tạp không tiền tố
+    tr: önek içermeyen karmaşıklık
   forms:
     en: [prefix complexity, self-delimiting complexity]
+    tr: [önek karmaşıklığı, kendini sınırlayan karmaşıklık]
   home: F5/12-kolmogorov-complexity/05-kolm-prefix
   prerequisites: [prefix-free-machine, invariance-theorem]
 - id: chaitin-omega
   term:
     en: Chaitin's $\Omega$
     vi: số $\Omega$ của Chaitin
+    tr: Chaitin'in $\Omega$ sayısı
   forms:
     en: [halting probability, Chaitin's constant]
     vi: [xác suất dừng]
+    tr: [durma olasılığı, Chaitin sabiti]
   home: F5/12-kolmogorov-complexity/05-kolm-prefix
   prerequisites: [prefix-free-machine, halting-problem, kraft-inequality]
 - id: diophantine-set
   term:
     en: Diophantine set
     vi: tập Diophantus
+    tr: Diofant kümesi
   forms:
     en: [Diophantine relation, Diophantine sets, Diophantine relations]
     vi: [quan hệ Diophantus, các tập Diophantus]
+    tr: [Diofant bağıntısı, Diofant kümeleri, Diofant bağıntıları]
   home: F5/13-hilberts-tenth-problem/01-mrdp-problem
   prerequisites: [diophantine-equation]
 - id: mrdp-theorem
   term:
     en: MRDP theorem
     vi: định lý MRDP
+    tr: MRDP teoremi
   forms:
     en: [Matiyasevich's theorem, theorem of Matiyasevich, Robinson, Davis and Putnam]
     vi: [định lý Matiyasevich]
+    tr: [Matiyasevich teoremi]
   home: F5/13-hilberts-tenth-problem/02-mrdp-goal
   prerequisites: [diophantine-set, computably-enumerable-set]
 - id: universal-diophantine-equation
   term:
     en: universal Diophantine equation
     vi: phương trình Diophantus phổ dụng
+    tr: evrensel Diofant denklemi
   forms:
     en: [universal Diophantine equations]
+    tr: [evrensel Diofant denklemleri]
   home: F5/13-hilberts-tenth-problem/02-mrdp-goal
   prerequisites: [mrdp-theorem]
 - id: pell-sequence
   term:
     en: Pell sequence
     vi: dãy Pell
+    tr: Pell dizisi
   forms:
     en: [Pell sequences]
     vi: [các dãy Pell]
+    tr: [Pell dizileri]
   home: F5/13-hilberts-tenth-problem/03-mrdp-pell
   prerequisites: [pell-equation]
 - id: exponential-diophantine
   term:
     en: exponential Diophantine relation
     vi: quan hệ Diophantus mũ
+    tr: üstel Diofant bağıntısı
   forms:
     en: [exponential Diophantine, exponential Diophantine relations, exponential Diophantine set]
     vi: [Diophantus mũ]
+    tr: [üstel Diofant, üstel Diofant bağıntıları, üstel Diofant kümesi]
   home: F5/13-hilberts-tenth-problem/04-mrdp-exponential
   prerequisites: [diophantine-set]
 - id: time-complexity
   term:
     en: time complexity
     vi: độ phức tạp thời gian
+    tr: zaman karmaşıklığı
   forms:
     en: [running time, worst-case time]
     vi: [thời gian chạy]
+    tr: [en kötü durum süresi]
   home: F5/14-time/01-pnp-time
   prerequisites: [turing-machine-model]
 - id: cobham-edmonds-thesis
   term:
     en: Cobham-Edmonds thesis
     vi: luận đề Cobham-Edmonds
+    tr: Cobham-Edmonds tezi
   forms:
     en: [Cobham's thesis]
+    tr: [Cobham tezi]
   home: F5/14-time/02-pnp-invariance
   prerequisites: [time-complexity, church-turing-thesis]
 - id: bounded-halting-problem
   term:
     en: bounded halting problem
     vi: bài toán dừng bị chặn
+    tr: sınırlı durma problemi
   forms:
     en: [bounded halting]
     vi: [dừng bị chặn]
+    tr: [sınırlı durma]
   home: F5/14-time/03-pnp-feasible
   prerequisites: [halting-problem, time-complexity]

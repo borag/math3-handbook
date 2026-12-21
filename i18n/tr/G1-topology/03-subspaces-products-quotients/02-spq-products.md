@@ -1,7 +1,7 @@
 ---
 title: Çarpımlar
 source: content/G1-topology/03-subspaces-products-quotients/02-spq-products.md
-source_hash: "0ec14391"
+source_hash: "4f409d68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kümelerin ürettiği topoloji, $X \times Y$'nin çarpım topolojisidir. Çar
 
 ::: definition def:spq-product (Çarpım topolojisi)
 $(X_i)_{i \in I}$ topolojik uzayların bir ailesi olsun. $\prod_{i \in I} X_i$, her $i$ için $x_i \in X_i$ olan $x = (x_i)_{i \in I}$ ailelerinin kümesi olsun ve $p_j(x) = x_j$ izdüşümler olsun. $p_j$ izdüşümlerinin başlangıç topolojisine **çarpım topolojisi** (product topology) denir. Alt tabanı, $U_j$ kümesi $X_j$'de açık olmak üzere $p_j^{-1}(U_j)$ kümelerinin ailesidir.
+:::
+
+::: lean def:spq-product
 :::
 
 Alt taban kümelerinin sonlu bir kesişimi, her $U_i$'nin açık olduğu ve sonlu sayıda $i$ dışında $U_i = X_i$ olduğu bir $\prod_i U_i$ kümesidir. Bu kümeler bir taban oluşturur. Yani @fig:spq-product-basis içindeki (b) resminde olduğu gibi, bir temel açık küme sonlu sayıda koordinatı kısıtlar ve ötekileri serbest bırakır. İki çarpan için taban, $U \times V$ kümelerinin ailesidir, bu yüzden tanım yukarıdakiyle uyuşur.
@@ -28,12 +31,18 @@ Metrik uzaylarda çarpım topolojisi, çarpım metriğinin topolojisidir. $X \ti
 Bir $f \colon Z \to \prod_i X_i$ dönüşümü, ancak ve ancak her $f_i = p_i \circ f$ koordinatı sürekli ise süreklidir.
 :::
 
+::: lean thm:spq-product-universal
+:::
+
 Yani $\mathbb{R}^n$'ye giden bir dönüşüm, $n$ koordinatı sürekliyse süreklidir. $f \colon Z \to X$ ve $g \colon Z \to Y$ sürekliyse $z \mapsto (f(z), g(z))$ de süreklidir. $f \colon X \to X'$ ve $g \colon Y \to Y'$ sürekliyse $f \times g \colon (x, y) \mapsto (f(x), g(y))$ de süreklidir, çünkü koordinatları $f \circ p_1$ ve $g \circ p_2$'dir. $X \to X \times X$, $x \mapsto (x, x)$ köşegen dönüşümü bir gömmedir: görüntü üzerindeki tersi $p_1$'in kısıtlamasıdır.
 
 Kapanışlar ve izdüşümler de iyi davranır.
 
 ::: proposition prop:spq-product-closure (Çarpımda kapanışlar)
 $A_i \subseteq X_i$ alt kümeleri için $\prod_i A_i$ kümesinin çarpımdaki kapanışı $\prod_i \overline{A_i}$ kümesidir. Özel olarak, kapalı kümelerin çarpımı kapalıdır.
+:::
+
+::: lean prop:spq-product-closure
 :::
 
 @exr:spq-product-closure alıştırması bunu ispatlar. İzdüşümler açık kümeleri açık kümelere gönderir.
@@ -46,10 +55,16 @@ Her $p_j \colon \prod_i X_i \to X_j$ izdüşümü bir açık dönüşümdür.
 Görüntüler birleşimleri korur, bu yüzden bir $W = \prod_i U_i$ temel açık kümesini almak yeter. Bir $U_i$ boşsa $W$ boştur. Aksi hâlde $p_j(W) = U_j$ olur ve bu açıktır.
 :::
 
+::: lean prop:spq-projection-open
+:::
+
 İzdüşümlerin kapalı dönüşüm olması gerekmez: düzlemdeki $\{ xy = 1 \}$ kapalı kümesinin izdüşümü $\mathbb{R} \setminus \{ 0 \}$ kümesidir (@ex:tmap-projection). Bir çarpım üzerinde ikinci bir topoloji de doğaldır.
 
 ::: definition def:spq-box (Kutu topolojisi)
 $\prod_i X_i$ üzerinde **kutu topolojisi** (box topology), her $U_i$ kümesi $X_i$'de açık olmak üzere tüm $\prod_i U_i$ kümelerinin oluşturduğu tabana sahip topolojidir.
+:::
+
+::: lean def:spq-box
 :::
 
 Kutu topolojisi çarpım topolojisinden daha incedir ve $I$ sonluysa ikisi aynıdır. Sonsuz çarpımlarda kutu topolojisinin çok fazla açık kümesi vardır ve evrensel özellik bozulur. $\mathbb{R}^\omega$, $\mathbb{R}$'nin sayılabilir sonsuz sayıda kopyasının çarpımı, yani gerçek sayı dizilerinin kümesi olsun.

@@ -1,7 +1,7 @@
 ---
 title: Çözümlerin uzayı
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/02-lvar-solution-space.md
-source_hash: "29db6aca"
+source_hash: "6bd0bb76"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Bütün çözümleri bir arada yazmanın doğru yolu, $S$ için bir taban almakt
 
 ::: definition def:lvar-fundamental-matrix (Temel sistem ve temel matris)
 @eq:lvar-homogeneous denkleminin çözümlerinin $S$ uzayının bir $\mathbf{x}_1, \dots, \mathbf{x}_n$ tabanına **temel sistem** (fundamental system) denir. Sütunları $\mathbf{x}_1(t), \dots, \mathbf{x}_n(t)$ olan $X(t)$ matris fonksiyonuna **temel matris** (fundamental matrix) denir. $s \in J$ için, $X(s) = I$ olan temel matrise **esas matris çözüm** (principal matrix solution) denir ve $\Phi(t, s)$ ile gösterilir.
+:::
+
+::: lean def:lvar-fundamental-matrix
 :::
 
 Bir $X$ matris fonksiyonu, $X' = A(t) X$ matris denklemini ancak ve ancak her sütunu @eq:lvar-homogeneous denklemini çözüyorsa çözer. @thm:lvar-dimension gereğince, matris denkleminin bir $X$ çözümü, ancak ve ancak bir $t_0$ için $X(t_0)$ tersinir ise temel matristir ve bu durumda her $t \in J$ için $X(t)$ tersinirdir. $\Phi(t, s)$ matrisinin $k$. sütunu, $t = s$ anında $\mathbf{e}_k$ değerini alan çözümdür. Bu yüzden $\Phi(t, s)$, @thm:lvar-global gereğince vardır ve $\mathbf{x}(s) = \boldsymbol{\xi}$ olan çözüm

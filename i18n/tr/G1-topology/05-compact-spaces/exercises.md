@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/05-compact-spaces/exercises.md
-source_hash: "e49d1a3e"
+source_hash: "d2fe05ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $X \times Y$ kompakt olsun ve $Y$ boş olmasın. $X$'in kompakt olduğunu göste
 
 ::: exercise exr:tcpt-lean {level=2 lean=true}
 Lean'de Mathlib ile, kompakt bir uzayın kapalı bir alt kümesinin kompakt olduğunu ve bir Hausdorff uzayının kompakt bir alt kümesinin kapalı olduğunu ispatlayın. İfadeler, `[CompactSpace X]` altında `IsClosed s → IsCompact s` ve `[T2Space X]` altında `IsCompact s → IsClosed s` biçimindedir.
+:::
+
+::: lean exr:tcpt-lean
 :::
 
 ::: exercise exr:tcpt-omega-one-closed {level=3}

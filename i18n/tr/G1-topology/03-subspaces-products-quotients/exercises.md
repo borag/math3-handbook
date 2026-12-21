@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/03-subspaces-products-quotients/exercises.md
-source_hash: "f04b7a25"
+source_hash: "09762733"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Mathlib ile Lean'de, `X : ι → Type*` uzay ailesinin çarpımı, çarpım topo
 
 1. `f : Z → ∀ i, X i` dönüşümü, ancak ve ancak her `fun z => f z i` dönüşümü sürekli olduğunda süreklidir.
 2. `Quot.mk r : X → Quot r` dönüşümü süreklidir.
+:::
+
+::: lean exr:spq-lean
 :::
 
 ::: exercise exr:spq-quotient-universal {level=3}

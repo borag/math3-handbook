@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/10-metrization/exercises.md
-source_hash: "53dafaab"
+source_hash: "243ff020"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Parakompakt bir uzayın kapalı bir alt uzayının parakompakt olduğunu göster
 
 ::: exercise exr:metz-lean {level=2 lean=true}
 Mathlib ile Lean'de bu bölümün üç teoremini ifade edin ve ispatlayın: Urysohn metriklenebilirlik teoremi, metrik uzaylar için Stone teoremi ve Dieudonné teoremi. Mathlib'deki `T3Space`, @def:sax-regular anlamında regüler bir uzaydır. İspatların kullandığı aksiyomları yazdırın.
+:::
+
+::: lean exr:metz-lean
 :::
 
 ::: exercise exr:metz-partition {level=3}

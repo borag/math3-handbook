@@ -132,11 +132,11 @@
 <path clip-rule="nonzero" d="M 267 15 L 347.24 15 L 347.24 119 L 267 119 Z M 267 15 "/>
 </clipPath>
 </defs>
+<path fill="#e3dfef" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 36.14 -125.78 L 82.55 -125.78 L 82.55 -79.37 L 36.14 -79.37 Z M 36.14 -125.78 " transform="matrix(0.995, 0, 0, -0.995, -23.929, 4.993)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 36.14 -125.78 L 144.94 -125.78 " transform="matrix(0.995, 0, 0, -0.995, -23.929, 4.993)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.995, 0, 0, -0.995, 118.71, 130.116)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 36.14 -125.78 L 36.14 -16.98 " transform="matrix(0.995, 0, 0, -0.995, -23.929, 4.993)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.995, -0.995, 0, 12.026, 23.432)"/>
-<path fill="#e3dfef" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 36.14 -125.78 L 82.55 -125.78 L 82.55 -79.37 L 36.14 -79.37 Z M 36.14 -125.78 " transform="matrix(0.995, 0, 0, -0.995, -23.929, 4.993)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 82.55 -127.28 L 82.55 -124.27 " transform="matrix(0.995, 0, 0, -0.995, -23.929, 4.993)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 128.98 -127.28 L 128.98 -124.27 " transform="matrix(0.995, 0, 0, -0.995, -23.929, 4.993)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 34.67 -79.37 L 37.64 -79.37 " transform="matrix(0.995, 0, 0, -0.995, -23.929, 4.993)"/>

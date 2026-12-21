@@ -1,7 +1,7 @@
 ---
 title: Dizilerin yetersiz kaldığı yerler
 source: content/G1-topology/08-filters-nets/01-fil-sequences.md
-source_hash: "e9804836"
+source_hash: "0420d18c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Kapalı kümeleri bulmak için dizilerin yettiği uzaylara bir ad verilir.
 Bir $X$ uzayının bir $A$ kümesi, $A$'nın noktalarından oluşan her yakınsak dizinin her limitini içeriyorsa $A$ kümesine *dizisel kapalı* denir. $X$'in dizisel kapalı her kümesi kapalıysa $X$ uzayına **dizisel uzay** (sequential space) denir.
 :::
 
+::: lean def:fil-sequential-space
+:::
+
 Kapalı bir $A$ kümesi dizisel kapalıdır. Her terimi $A$ içinde olan bir dizi için $x_n \to x$ ve $x \notin A$ ise $X \setminus A$ açık kümesi $x$'in bir komşuluğudur ve hiçbir $x_n$ içermez. Demek ki dizisel bir uzayda kapalı kümeler tam olarak dizisel kapalı kümelerdir.
 
 ::: proposition prop:fil-first-countable-sequential (Birinci sayılabilir uzaylar diziseldir)
@@ -42,6 +45,9 @@ Her birinci sayılabilir uzay bir dizisel uzaydır.
 
 ::: proof
 $A$ dizisel kapalı bir küme olsun ve $x \in \overline{A}$ alalım. @thm:sax-sequence-lemma teoreminin 1. maddesi gereğince $A$'nın noktalarından oluşan bir dizi $x$'e yakınsar. Yani $x \in A$ olur ve $A = \overline{A}$ kapalıdır.
+:::
+
+::: lean prop:fil-first-countable-sequential
 :::
 
 Demek ki her metrik uzay dizisel bir uzaydır, Sorgenfrey doğrusu da öyle. Yukarıdaki iki uzay dizisel değildir. $\mathbb{R}_c$ içinde $[0, 1]$ kümesi dizisel kapalıdır ama kapalı değildir. $[0, \omega_1]$ içinde $[0, \omega_1)$ kümesi dizisel kapalıdır, çünkü @prop:fil-omega-one gereğince noktalarından oluşan hiçbir dizinin limiti $\omega_1$ değildir; ama bu küme kapalı değildir.

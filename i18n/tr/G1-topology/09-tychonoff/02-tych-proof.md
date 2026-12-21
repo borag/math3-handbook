@@ -1,7 +1,7 @@
 ---
 title: Ultrafiltrelerle bir ispat
 source: content/G1-topology/09-tychonoff/02-tych-proof.md
-source_hash: "92d38bef"
+source_hash: "3b74cb97"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\prod_i X_i$ üzerindeki bir $\mathcal{F}$ filtresi, ancak ve ancak her $i$ iç
 
 ::: proof
 Her $p_i$ süreklidir, bu yüzden $\mathcal{F} \to x$ ise @thm:fil-closure-filters teoreminin 2. maddesi gereğince $p_i(\mathcal{F}) \to x_i$ olur. Karşıt yön için $N$, $x$'in bir komşuluğu olsun. $N$, $x$'i içeren bir $B = \prod_i U_i$ temel açık kümesini içerir. Burada $\{ i_1, \dots, i_n \}$ sonlu kümesinin dışındaki $i$ için $U_i = X_i$ olur. Her $U_{i_k}$, $x_{i_k}$'nin bir komşuluğudur, bu yüzden $p_{i_k}(\mathcal{F})$ içindedir ve $p_{i_k}^{-1}(U_{i_k}) \in \mathcal{F}$ olur. Bu $n$ kümenin kesişimi $B$'dir, dolayısıyla $B \in \mathcal{F}$ ve sonra $N \in \mathcal{F}$ olur. Böylece $\mathcal{F} \to x$ olur.
+:::
+
+::: lean lem:tych-projection
 :::
 
 Temel açık kümelerin sonlu olması ispatın can alıcı noktasıdır: bir filtre sonlu kesişimler altında kapalıdır, sonsuz kesişimler altında değil. Kutu topolojisinde lemma geçersizdir, teorem de geçersizdir (@prop:tych-box).
@@ -49,6 +52,9 @@ Hausdorff uzaylarının bir çarpımı bir Hausdorff uzayıdır.
 
 ::: proof
 $\prod_i X_i$ içinde $x \ne y$ olsun. O zaman bir $i$ için $x_i \ne y_i$ olur. $X_i$ içinde $x_i$'yi içeren $U$ ve $y_i$'yi içeren $V$ ayrık açık kümelerini alın. $p_i^{-1}(U)$ ve $p_i^{-1}(V)$ kümeleri açıktır, ayrıktır ve sırasıyla $x$'i ve $y$'yi içerir.
+:::
+
+::: lean prop:tych-hausdorff-product
 :::
 
 Yani kompakt Hausdorff uzayları için ispat yalnızca ultrafiltre lemmasını kullanır. Bu, seçim aksiyomundan daha zayıf bir ilkedir ve Kısım 3, teoremin bu durumunun ona denk olduğunu belirtir.

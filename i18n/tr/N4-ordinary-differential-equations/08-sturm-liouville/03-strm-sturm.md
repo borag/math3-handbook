@@ -1,7 +1,7 @@
 ---
 title: Sturm teoremleri
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/03-strm-sturm.md
-source_hash: "f957ec7a"
+source_hash: "4187a5ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ $[0, 20]$ üzerinde $\sqrt{x} \, J_0$ (sürekli çizgi) ve $\sqrt{x} \, J_1$ (ke
 
 ::: definition def:strm-oscillatory (Salınımlı denklem)
 $[t_0, \infty)$ üzerindeki $(p y')' + Q y = 0$ denkleminin sıfırdan farklı bir $y$ çözümünün sonsuz sayıda sıfırı varsa bu denkleme **salınımlı denklem** (oscillatory equation) denir. Aksi hâlde denklem salınımsızdır.
+:::
+
+::: lean def:strm-oscillatory
 :::
 
 @thm:strm-separation gereğince, bir çözümün sonsuz sayıda sıfırı varsa her çözümün vardır, çünkü birinci çözümün her aralığında ikinci çözümün bir sıfırı bulunur. Salınımlı bir çözümün sıfırları sonsuza ıraksar, çünkü sınırlı bir aralıkta yalnızca sonlu sayıda sıfır bulunur. $Q \ge m > 0$ ve $p = 1$ ise denklem, aralıkları en çok $\pi / \sqrt{m}$ olduğundan @ex:strm-spacing gereğince salınımlıdır. Sınır durum Euler denklemidir.

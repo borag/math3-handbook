@@ -1,7 +1,7 @@
 ---
 title: Tietze genişleme teoremi
 source: content/G1-topology/07-urysohn-tietze/03-ury-tietze.md
-source_hash: "7788d599"
+source_hash: "6b63e6f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Geriye $F$'nin bir $x$ noktasında sürekli olduğunu göstermek kalır. $\varep
 $$ |F(y) - F(x)| \le |F(y) - S_N(y)| + |S_N(y) - S_N(x)| + |S_N(x) - F(x)| < \varepsilon . $$
 :::
 
+::: lean thm:ury-tietze
+:::
+
 @fig:ury-tietze-steps iki aralık üzerindeki bir fonksiyon için ilk üç kısmi toplamı gösteriyor. Her adım Urysohn lemmasını, hatanın büyük olduğu iki kapalı küme için bir kez kullanır.
 
 ::: figure fig:ury-tietze-steps {fig=g1-ury-tietze-steps width=0.95}
@@ -53,6 +56,9 @@ $A$, normal bir $X$ uzayında kapalı bir küme olsun ve $f \colon A \to \mathbb
 Önce ikinci iddiayı ispatlayalım. @thm:ury-tietze gereğince $f$'nin sürekli bir $G \colon X \to [-1, 1]$ genişlemesi vardır. $D = G^{-1}(\{ -1, 1 \})$ kümesi kapalıdır ve $A$ ile kesişmez, çünkü $A$ üzerinde $|G| = |f| < 1$ olur. $D$ boşsa $F = G$ alın. Değilse @thm:ury-urysohn teoremi $A$ üzerinde $\varphi = 1$ ve $D$ üzerinde $\varphi = 0$ olan sürekli bir $\varphi \colon X \to [0, 1]$ verir. $F = \varphi G$ alın. O zaman $A$ üzerinde $F = G = f$ olur. $D$'nin bir noktasında $F = 0$ olur. Başka bir noktada $|F| \le |G| < 1$ olur.
 
 Birinci iddia için $h \colon \mathbb{R} \to (-1, 1)$, $h(t) = t/(1 + |t|)$ homeomorfizması olsun. İkinci iddia gereğince $h \circ f$ fonksiyonunu $F' \colon X \to (-1, 1)$ olarak genişletin ve $F = h^{-1} \circ F'$ alın.
+:::
+
+::: lean thm:ury-tietze-unbounded
 :::
 
 $\mathbb{R}^n$'ye ya da bir $[0, 1]^J$ küpüne giden bir dönüşüm, @thm:spq-product-universal gereğince her seferinde bir koordinat olacak biçimde genişler. Her hedef işe yaramaz. Düzlemin kapalı bir kümesi olan $S^1$ çemberinin birim dönüşümünün, kapalı diskten $S^1$ üzerine sürekli bir genişlemesi yoktur. Bu olgunun ispatı cebirsel topolojinin araçlarını kullanır.

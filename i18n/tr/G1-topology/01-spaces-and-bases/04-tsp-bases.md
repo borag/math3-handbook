@@ -1,7 +1,7 @@
 ---
 title: Tabanlar
 source: content/G1-topology/01-spaces-and-bases/04-tsp-bases.md
-source_hash: "037d4303"
+source_hash: "a10b7662"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $X$ bir küme olsun. $X$ üzerindeki bir topoloji için bir **taban** (basis), $
 2. $B_1, B_2 \in \mathcal{B}$ için $x \in B_1 \cap B_2$ ise $x \in B_3 \subseteq B_1 \cap B_2$ koşulunu sağlayan bir $B_3 \in \mathcal{B}$ vardır.
 
 $\mathcal{B}$ ile üretilen topolojinin açık kümeleri, her $x \in U$ için $x \in B \subseteq U$ koşulunu sağlayan bir $B \in \mathcal{B}$ bulunan $U$ kümeleridir.
+:::
+
+::: lean def:tsp-basis
 :::
 
 Özellik 2, @fig:tsp-basis-criterion içindeki resimdir.
@@ -32,6 +35,9 @@ $\mathcal{B}$ ile üretilen topolojinin açık kümeleri, her $x \in U$ için $x
 Madde 1 için: boş küme hiç noktası olmadığından açıktır, $X$ de özellik 1 gereğince açıktır. Açık kümelerin birleşimi açıktır: birleşimin bir noktası kümelerden birinde yer alır ve o noktanın çevresindeki bir taban kümesi o kümenin içinde kalır. $U$ ve $V$ açık olsun ve $x \in U \cap V$ olsun. $x \in B_1 \subseteq U$ ve $x \in B_2 \subseteq V$ koşullarını sağlayan $B_1, B_2 \in \mathcal{B}$ seçin. Özellik 2, $x \in B_3 \subseteq U \cap V$ olan bir $B_3$ verir. Her $B \in \mathcal{B}$ açıktır, çünkü $B$'nin kendisi her noktası için işe yarar. Bu yüzden taban kümelerinin birleşimleri açıktır. Her açık $U$, noktaları çevresinde seçilen taban kümelerinin birleşimidir.
 
 Madde 2 için: $\mathcal{B}$, $\mathcal{T}$'yi üretiyorsa koşul tanımın kendisidir. Tersine, koşulun sağlandığını varsayalım. Koşul, $U = X$ ile özellik 1'i, $U = B_1 \cap B_2$ açık kümesiyle de özellik 2'yi verir. Koşul gereği her $U \in \mathcal{T}$, $\mathcal{B}$ ile üretilen topolojide açıktır. O topolojide açık olan her küme, $\mathcal{B} \subseteq \mathcal{T}$ üyelerinin birleşimidir, bu yüzden $\mathcal{T}$ içinde yer alır.
+:::
+
+::: lean thm:tsp-basis-criterion
 :::
 
 Bir metrik uzayın yuvarları topolojisinin bir tabanını oluşturur. Rasyonel $1/m$ yarıçaplı yuvarlar da öyledir. Uçları rasyonel olan açık aralıklar $\mathbb{R}$'nin sayılabilir bir tabanını oluşturur. $\{x\}$ kümeleri ayrık topolojinin bir tabanını oluşturur. Sonlu bir uzayda @sec:tsp-closed kısmındaki en küçük açık kümeler $U_x$ bir taban oluşturur, çünkü $x$'i içeren her açık $U$, $U_x$'i içerir.
@@ -87,6 +93,9 @@ $n$ nokta üzerindeki topolojilerin sayısı $T(n)$, 10 tabanında logaritma öl
 
 ::: definition def:tsp-finer (Daha ince topoloji)
 $\mathcal{T}$ ve $\mathcal{T}'$, $X$ üzerinde topolojiler olsun. $\mathcal{T} \subseteq \mathcal{T}'$ olduğunda $\mathcal{T}'$'ye $\mathcal{T}$'den **daha ince** (finer), $\mathcal{T}$'ye de $\mathcal{T}'$'den **daha kaba** (coarser) denir. Ayrıca $\mathcal{T} \ne \mathcal{T}'$ ise $\mathcal{T}'$'ye **kesin olarak daha ince** (strictly finer) denir.
+:::
+
+::: lean def:tsp-finer
 :::
 
 Ayrık topoloji $X$ üzerindeki en ince topolojidir, aşikâr topoloji ise en kabadır.

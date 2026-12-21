@@ -1,7 +1,7 @@
 ---
 title: Asimptotik kararlılık ve çekim havzaları
 source: content/N4-ordinary-differential-equations/10-lyapunov/03-lyap-asymptotic.md
-source_hash: "b4ad4971"
+source_hash: "6e8837f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Asimptotik kararlı bir denge noktası, bir yuvarın noktalarını çeker. Onun 
 
 ::: definition def:lyap-basin (Çekim havzası)
 $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin asimptotik kararlı bir denge noktası olsun. $\mathbf{p}$ noktasının **çekim havzası** (basin of attraction), çözümü $\varphi_t(\boldsymbol{\xi})$ her $t \ge 0$ için var olan ve $t \to \infty$ iken $\mathbf{p}$'ye yakınsayan $\boldsymbol{\xi} \in W$ noktalarının $\mathcal{A}(\mathbf{p})$ kümesidir.
+:::
+
+::: lean def:lyap-basin
 :::
 
 @def:lyap-asymptotic gereğince havza $B_\eta$ yuvarını içerir. Havza değişmez bir kümedir (@def:exu-invariant), çünkü aynı yörüngedeki iki noktanın geleceği, zamanda bir kayma farkıyla aynıdır. Akışın sürekliliği gereğince havza aynı zamanda açıktır (@exr:lyap-basin-open). $\mathcal{A}(\mathbf{p}) = W$ olduğunda $\mathbf{p}$ noktasının global olarak asimptotik kararlı olduğunu söyleriz. @ex:lyap-cubic-pair içinde orijin global olarak asimptotik kararlıdır, çünkü $V$ bütün $\mathbb{R}^2$ üzerinde kesindir ve her $V \le c$ dairesi kompakttır. Sıradaki önerme bu argümanı genel olarak verir.

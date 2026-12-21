@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.07pt" height="155.13pt" viewBox="0 0 379.07 155.13">
 <!-- figure p3-pexp-tilt from figs/P3/p3-pexp-tilt.py, function tilt; fig:pexp-tilt -->
-<metadata id="m3-figure">{"name": "p3-pexp-tilt", "source": "figs/P3/p3-pexp-tilt.py", "function": "tilt", "labels": ["fig:pexp-tilt"], "sha256": "9ffb1e74ed3e01c6f9d0b8f6d2733524df44f7ffc31ff8d3fb9db0683ca725ae"}</metadata>
+<metadata id="m3-figure">{"name": "p3-pexp-tilt", "source": "figs/P3/p3-pexp-tilt.py", "function": "tilt", "labels": ["fig:pexp-tilt"], "sha256": "9ffb1e74ed3e01c6f9d0b8f6d2733524df44f7ffc31ff8d3fb9db0683ca725ae", "alt": "Two panels. (a) Eleven dots for the density Z at H = 0, ..., 10 on a log scale, rising along a line from about 0.006 to about 29, crossing the dashed level 1 between 6 and 7. (b) Two sets of bars over 0 to 10: the binomial law with p = 1/2, centred at 5, and the binomial law with p = 0.7, centred at 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -237,10 +237,6 @@
 <use xlink:href="#glyph-3-11" x="129.474" y="146.861"/>
 <use xlink:href="#glyph-3-12" x="133.933" y="146.861"/>
 </g>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 220.34 -118.55 L 365.05 -118.55 " transform="matrix(0.994, 0, 0, -0.994, -2.294, 2.225)"/>
-<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0.994, 0, 0, -0.994, 359.174, 120.11)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 220.34 -118.55 L 220.34 -2.58 " transform="matrix(0.994, 0, 0, -0.994, -2.294, 2.225)"/>
-<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.994, -0.994, 0, 216.817, 6.336)"/>
 <path fill="#c4c7cc" d="M 218.39 120.11 L 223.19 120.11 L 223.19 119.74 L 218.39 119.74 Z M 218.39 120.11 "/>
 <path fill="#c4c7cc" d="M 231.7 120.11 L 236.49 120.11 L 236.49 116.5 L 231.7 116.5 Z M 231.7 120.11 "/>
 <path fill="#8080c0" d="M 237.03 120.11 L 241.79 120.11 L 241.79 120.05 L 237.03 120.05 Z M 237.03 120.11 "/>
@@ -262,6 +258,10 @@
 <path fill="#8080c0" d="M 343.36 120.11 L 348.15 120.11 L 348.15 75.52 L 343.36 75.52 Z M 343.36 120.11 "/>
 <path fill="#c4c7cc" d="M 351.33 120.11 L 356.12 120.11 L 356.12 119.74 L 351.33 119.74 Z M 351.33 120.11 "/>
 <path fill="#8080c0" d="M 356.66 120.11 L 361.43 120.11 L 361.43 109.71 L 356.66 109.71 Z M 356.66 120.11 "/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 220.34 -118.55 L 365.05 -118.55 " transform="matrix(0.994, 0, 0, -0.994, -2.294, 2.225)"/>
+<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0.994, 0, 0, -0.994, 359.174, 120.11)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 220.34 -118.55 L 220.34 -2.58 " transform="matrix(0.994, 0, 0, -0.994, -2.294, 2.225)"/>
+<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.994, -0.994, 0, 216.817, 6.336)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 227.03 -120.05 L 227.03 -117.04 " transform="matrix(0.994, 0, 0, -0.994, -2.294, 2.225)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 293.84 -120.05 L 293.84 -117.04 " transform="matrix(0.994, 0, 0, -0.994, -2.294, 2.225)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 360.68 -120.05 L 360.68 -117.04 " transform="matrix(0.994, 0, 0, -0.994, -2.294, 2.225)"/>

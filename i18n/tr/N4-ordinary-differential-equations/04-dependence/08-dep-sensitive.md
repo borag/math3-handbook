@@ -1,7 +1,7 @@
 ---
 title: Hassas bağımlılık
 source: content/N4-ordinary-differential-equations/04-dependence/08-dep-sensitive.md
-source_hash: "f474cfd1"
+source_hash: "94d2a221"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $xy$ içeren terimler $2\sigma xy + 2\rho xy - 2(\sigma + \rho) xy = 0$ eder ve 
 $\sigma x^2 + y^2 + \beta z^2 \le \beta(\sigma + \rho) z$ koşulunu sağlayan $E$ kümesi bir elipsoittir, dolayısıyla kompakttır ve $V$ bu kümede bir $M$ maksimum değeri alır. $E$'nin dışında $\frac{d}{dt}V < 0$ olur. $c = \max(V(\mathbf{x}(0)), M)$ olsun ve maksimal aralıkta bir $t > 0$ için $V(\mathbf{x}(t)) > c$ olduğunu varsayalım. $s$, $t$'den önce $V(\mathbf{x}(s)) = c$ olan son an olsun. $(s, t]$ üzerinde $V(\mathbf{x}) > c \ge M$ olur, yani $\mathbf{x}$, $E$'nin dışında kalır ve $V$ orada azalır. O zaman $V(\mathbf{x}(t)) < V(\mathbf{x}(s)) = c$ olur ki bu yanlıştır. Demek ki çözüm $\{V \le c\}$ kompakt kümesinde kalır ve @thm:exu-blowup gereğince her $t \ge 0$ için vardır.
 :::
 
+::: lean prop:dep-lorenz-bounded
+:::
+
 ::: figure fig:dep-lorenz {fig=n4-dep-lorenz width=0.55}
 Lorenz denklemlerinin $0 \le t \le 40$ için, çekicinin yakınındaki bir başlangıçtan çıkan ve $(x, z)$ düzleminde çizilen bir çözümü. Noktalar, çözümün sırayla çevresinde döndüğü, $z = 27$ olan $C_\pm$ denge noktalarını gösterir. Orijin üçüncü denge noktasıdır.
 :::
@@ -56,6 +59,9 @@ Resimdeki davranışın bir adı vardır.
 
 ::: definition def:dep-sensitive (Başlangıç koşullarına hassas bağımlılık)
 $A$, bir $\varphi$ akışının, üzerinde bütün çözümlerin $t \ge 0$ için var olduğu bir değişmez kümesi olsun. Şu özellikte bir $\delta > 0$ varsa akış $A$ üzerinde **başlangıç koşullarına hassas bağımlılık** (sensitive dependence on initial conditions) gösterir. Her $\boldsymbol{\xi} \in A$ ve her $\varepsilon > 0$ için, $\lVert \boldsymbol{\eta} - \boldsymbol{\xi} \rVert < \varepsilon$ olan bir $\boldsymbol{\eta} \in A$ noktası ile $\lVert \varphi_t(\boldsymbol{\eta}) - \varphi_t(\boldsymbol{\xi}) \rVert \ge \delta$ olan bir $t \ge 0$ anı vardır.
+:::
+
+::: lean def:dep-sensitive
 :::
 
 Tanım @prop:dep-flow-continuous ile çelişmez. Süreklilik önce $T$ anını sabitler, sonra küçük bir $\varepsilon$ ister. Hassas bağımlılık önce $\varepsilon$'u sabitler, sonra zamanın büyümesine izin verir. @eq:dep-two-starts gereğince tanımdaki $t$ anı en az $\tfrac1L \log(\delta/\varepsilon)$ kadardır, yani yalnızca duyarlığın logaritması gibi büyür.

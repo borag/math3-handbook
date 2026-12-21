@@ -1,7 +1,7 @@
 ---
 title: Kararlı ve kararsız manifoldlar
 source: content/N4-ordinary-differential-equations/09-linearization/05-lzn-stable-manifold.md
-source_hash: "3aab25e7"
+source_hash: "1de52be1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hartman-Grobman teoremi, çözümleri hiperbolik bir denge noktasına yakınsaya
 
 ::: definition def:lzn-stable-set (Kararlı ve kararsız kümeler)
 $\mathbf{p}$, @eq:lzn-system denkleminin bir denge noktası olsun. $\mathbf{p}$ noktasının **kararlı küme**si (stable set) $W^s(\mathbf{p})$, çözümü her $t \ge 0$ için var olan ve $t \to \infty$ iken $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ sağlayan $\boldsymbol{\xi} \in W$ noktalarının kümesidir. Aynı biçimde $t \le 0$ ve $t \to -\infty$ ile tanımlanan $W^u(\mathbf{p})$ kümesine **kararsız küme** (unstable set) denir. $\mathbf{p}$ noktasının bir $U$ komşuluğu için *yerel kararlı küme* $W^s_U(\mathbf{p})$, her $t \ge 0$ için $\varphi_t(\boldsymbol{\xi}) \in U$ olan $\boldsymbol{\xi} \in U$ noktalarının kümesidir.
+:::
+
+::: lean def:lzn-stable-set
 :::
 
 Her iki küme de değişmezdir: $\boldsymbol{\xi}$ ile birlikte onun bütün yörüngesini içerirler. $A$ hiperbolik olmak üzere $\mathbf{y}' = A\mathbf{y}$ doğrusal sistemi için $\mathbf{0}$ noktasının kararlı kümesi $E^s$, kararsız kümesi $E^u$'dur. Bir çukur için $W^s(\mathbf{p})$, @thm:lzn-attracting gereğince açık bir küme olan çekim havzasıdır. Bir eyer için ince bir kümedir. @eq:lzn-quadratic-saddle için bu küme $y = -x^2/3$ parabolüdür, kararsız küme ise $y$-eksenidir.

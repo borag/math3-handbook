@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/11-phase-plane/exercises.md
-source_hash: "73744f42"
+source_hash: "a960abd5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,6 +92,9 @@ Seçtiğiniz bir düzlemsel sistemin portresini, sıfır eğimli eğrileri ve ay
 
 ::: exercise exr:phpl-lean {level=2 lean=true}
 Sarkacın $H(x, y) = \frac12 y^2 - \cos x$ enerjisinin, $x' = y$, $y' = -\sin x$ sisteminin her çözümü boyunca $0$ türevine sahip olduğunu Lean'de `HasDerivAt` ve `ring` ile ispatlayın ve bunun $\mathbb{R}$ üzerinde tanımlı her çözüm boyunca sabit olduğunu çıkarın.
+:::
+
+::: lean exr:phpl-lean
 :::
 
 ::: exercise exr:phpl-lv-logistic {level=3}

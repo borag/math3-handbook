@@ -1,7 +1,7 @@
 ---
 title: Sayılabilirlik aksiyomları
 source: content/G1-topology/06-countability-separation/01-sax-countability.md
-source_hash: "a5a31aa3"
+source_hash: "95feb8e9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Bir metrik uzayda, bir $x$ noktası çevresindeki $B(x, 1/n)$ yuvarları sayıla
 Bir $x$ noktasının komşuluklarından oluşan bir $\mathcal{B}_x$ ailesi için $x$'in her komşuluğu $\mathcal{B}_x$'in bir kümesini içeriyorsa $\mathcal{B}_x$ ailesine $x$ noktasında bir komşuluk tabanı denir. $X$ uzayında her noktanın sayılabilir bir komşuluk tabanı varsa $X$ uzayına **birinci sayılabilir uzay** (first countable space) denir.
 :::
 
+::: lean def:sax-first-countable
+:::
+
 ::: definition def:sax-second-countable (İkinci sayılabilir uzay)
 Topolojisinin sayılabilir bir tabanı olan uzaya **ikinci sayılabilir uzay** (second countable space) denir (@def:tsp-basis).
+:::
+
+::: lean def:sax-second-countable
 :::
 
 Bir metrik uzay, $B(x, 1/n)$ yuvarlarıyla birinci sayılabilirdir. $\mathbb{R}^n$ uzayı ikinci sayılabilirdir: merkezleri ve yarıçapları rasyonel olan yuvarlar sayılabilir bir taban oluşturur. İkinci sayılabilir bir uzayın alt uzayı da ikinci sayılabilirdir, çünkü sayılabilir bir tabanın $B \cap A$ izleri $A$ alt uzayının bir tabanını oluşturur (@def:spq-subspace).
@@ -22,6 +28,9 @@ N3, sayılabilir yoğun bir alt kümesi olan metrik uzaya ayrılabilir demişti 
 
 ::: definition def:sax-lindelof (Lindelöf uzayı)
 $X$ uzayının her açık örtüsünün sayılabilir bir alt örtüsü varsa $X$ uzayına **Lindelöf uzayı** (Lindelöf space) denir.
+:::
+
+::: lean def:sax-lindelof
 :::
 
 Kompakt bir uzay Lindelöf uzayıdır, sayılabilir bir uzay da öyledir. Ayrık topolojili sayılamaz bir küme Lindelöf uzayı değildir: $\{ x \}$ kümelerinden oluşan örtünün sayılabilir bir alt örtüsü yoktur.
@@ -40,6 +49,9 @@ $X$ birinci sayılabilir bir uzay olsun.
 2. Sürekli bir dönüşüm limitleri korur (@prop:tmap-sequential). Tersine, $f$ limitleri korusun ve $F \subseteq Y$ kapalı olsun. $x \in \overline{f^{-1}(F)}$ alalım. Madde 1 gereğince $x_n \to x$ olacak biçimde $x_n \in f^{-1}(F)$ vardır. O zaman $f(x_n) \to f(x)$ olur ve madde 1'in ilk yarısı gereğince $f(x) \in \overline{F} = F$ bulunur. Demek ki $x \in f^{-1}(F)$ ve $f^{-1}(F)$ kapalıdır. @thm:tmap-equivalent-forms gereğince $f$ süreklidir.
 :::
 
+::: lean thm:sax-sequence-lemma
+:::
+
 @ex:tmap-cocountable örneğindeki sayılabilir tümleyenler doğrusu birinci sayılabilir değildir, çünkü madde 2 bu doğruda bozulur. Madde 1 de bozulur: $0$, $\mathbb{R} \setminus \{ 0 \}$ kümesinin kapanışındadır ve @prop:tsp-cocountable-sequences gereğince sıfırdan farklı noktalardan oluşan hiçbir dizi $0$'a yakınsamaz.
 
 ::: theorem thm:sax-second-countable (İkinci sayılabilir uzaylar)
@@ -49,6 +61,9 @@ $X$ birinci sayılabilir bir uzay olsun.
 
 ::: proof
 Madde 1, @exr:sax-second-countable-proof alıştırmasıdır. Madde 2 için ayrılabilir bir metrik uzay @exr:mtop-countable-base gereğince ikinci sayılabilirdir ve madde 1 diğer gerektirmeleri verir. Geriye, Lindelöf olan bir metrik uzayın ayrılabilir olduğunu göstermek kalır. Her $n \ge 1$ için $x \in X$ olmak üzere $B(x, 1/n)$ yuvarları $X$'i örter, dolayısıyla bunların sayılabilir tanesi $X$'i örter. $D_n$ bu yuvarların merkezlerinin kümesi, $D$ de tüm $D_n$ kümelerinin birleşimi olsun. O zaman $D$ sayılabilirdir. $y \in X$ ve $\varepsilon > 0$ olsun ve $1/n < \varepsilon$ olacak biçimde bir $n$ alalım. $c \in D_n$ olmak üzere bir $B(c, 1/n)$ yuvarı $y$'yi içerir, yani $d(c, y) < \varepsilon$ olur. Demek ki $D$ yoğundur.
+:::
+
+::: lean thm:sax-second-countable
 :::
 
 @ex:tsp-sorgenfrey örneğindeki $\mathbb{R}_{\ell}$ Sorgenfrey doğrusunun bir tabanı $[a, b)$ aralıklarıdır. Bu doğru, metrik olmadan madde 2'nin bozulduğunu gösterir.

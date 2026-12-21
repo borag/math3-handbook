@@ -1,7 +1,7 @@
 ---
 title: Alt uzaylar ve çarpımlar
 source: content/G1-topology/06-countability-separation/04-sax-products.md
-source_hash: "3fd62c75"
+source_hash: "f743583d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bu bölümün çoğu özelliği alt uzaylara ve çarpımlara geçer, ama çarpan
 
 ::: proof
 Birkaç maddeyi ispatlıyoruz; diğerleri benzerdir ve @exr:sax-subspace-regular ile @exr:sax-closed-subspace-normal alıştırmaları bunlardan ikisini ele alır. Regüler uzayların bir $X = \prod_i X_i$ çarpımı için $x \in U$ olsun ve $U$ açık olsun. O zaman $U$, $x$ çevresinde bir $\prod_i U_i$ temel kümesi içerir ve sonlu bir $J$ kümesinin dışındaki her $i$ için $U_i = X_i$ olur. Her $i \in J$ için $x_i \in V_i \subseteq \overline{V_i} \subseteq U_i$ olacak şekilde açık bir $V_i$ seçin ve $i \notin J$ için $V_i = X_i$ alın. @prop:spq-product-closure gereğince $\prod_i V_i$ kümesinin kapanışı $\prod_i \overline{V_i}$ olur ve bu küme $U$ içinde kalır. Demek ki @prop:sax-regular-nbhd gereğince $X$ regülerdir. Sayılabilir $\mathcal{B}_i$ tabanlarına sahip ikinci sayılabilir uzayların sayılabilir bir çarpımı için, sonlu sayıda $i$ için $B_i \in \mathcal{B}_i$ ve diğer bütün $i$ için $B_i = X_i$ olan $\prod_i B_i$ çarpımları sayılabilir bir taban oluşturur.
+:::
+
+::: lean prop:sax-products
 :::
 
 Ayrılabilirlik alt uzaylara geçmez; normallik ve Lindelöf özelliği de çarpımlara geçmez. Tek bir sayma argümanı üçünü birden gösterir. Bu argüman, kapalı ayrık bir kümenin alt kümelerini, sayılabilir yoğun bir kümenin alt kümeleriyle karşılaştırır.

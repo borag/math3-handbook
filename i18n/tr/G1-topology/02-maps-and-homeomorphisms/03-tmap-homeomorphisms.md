@@ -1,7 +1,7 @@
 ---
 title: Homeomorfizmalar
 source: content/G1-topology/02-maps-and-homeomorphisms/03-tmap-homeomorphisms.md
-source_hash: "2674a70c"
+source_hash: "150f45c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Topoloji açısından iki uzay, açık kümelerini eşleyen bir birebir örten d
 
 ::: definition def:tmap-homeomorphism (Homeomorfizma)
 $f$ ve tersi $f^{-1}$ sürekli olan birebir örten bir $f \colon X \to Y$ dönüşümüne **homeomorfizma** (homeomorphism) denir. Bu durumda $X$ ve $Y$ uzaylarına **homeomorf** (homeomorphic) denir ve $X \cong Y$ yazarız.
+:::
+
+::: lean def:tmap-homeomorphism
 :::
 
 Birebir örten bir $f$ dönüşümü, ancak ve ancak şu koşulu sağlıyorsa bir homeomorfizmadır: her $U \subseteq X$ için, $f(U)$ kümesi ancak ve ancak $U$ kümesi $X$ içinde açıksa $Y$ içinde açıktır. Çünkü $U$'nun $f^{-1}$ altındaki ters görüntüsü $f(U)$'dur. Yani $f$, $X$'in topolojisini $Y$'nin topolojisine taşır. Bir homeomorfizmanın tersi ve iki homeomorfizmanın bileşkesi, @prop:tmap-composition gereğince birer homeomorfizmadır; bu yüzden $\cong$ yansıyan, simetrik ve geçişkendir. Artık bir [[topological-property|topolojik özellik]], uzayların her homeomorfizmanın koruduğu bir özelliğidir: ayrık olmak, sayılabilir bir tabanı olmak ya da metriklenebilir olmak gibi.
@@ -53,6 +56,9 @@ $w$ dönüşümü $[0, 1)$'i çemberin çevresine bir kez sarar. $U = [0, \tfrac
 
 ::: definition def:tmap-embedding (Gömme)
 Birebir ve sürekli olan ve $f(X)$ üzerindeki alt uzay topolojisiyle $f \colon X \to f(X)$ birebir örten dönüşümü bir homeomorfizma olan bir $f \colon X \to Y$ dönüşümüne **gömme** (embedding) denir.
+:::
+
+::: lean def:tmap-embedding
 :::
 
 Bir $A \subseteq X$ alt kümesinin içerme dönüşümü bir gömmedir. Sürekli bir $g \colon \mathbb{R} \to \mathbb{R}$ için $x \mapsto (x, g(x))$ dönüşümü, $\mathbb{R}$'nin $g$'nin grafiği üzerine bir gömmesidir, çünkü tersi $(x, y) \mapsto x$ izdüşümünün kısıtlamasıdır. @ex:tmap-wrap örneğindeki $w$ dönüşümü birebir ve süreklidir, ama bir gömme değildir.

@@ -1,7 +1,7 @@
 ---
 title: Filtreler
 source: content/G1-topology/08-filters-nets/03-fil-filters.md
-source_hash: "dcdf748c"
+source_hash: "d6fbdca7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ F3'ten (@def:club-filter) hatırlayın: bir $X$ kümesi üzerinde filtre, $X$'in
 
 ::: definition def:fil-filter-base (Filtre tabanı)
 $X$ üzerinde bir **filtre tabanı** (filter base), $X$'in boş olmayan alt kümelerinden oluşan boş olmayan bir $\mathcal{B}$ ailesidir ve $\mathcal{B}$'nin iki üyesinin kesişimi $\mathcal{B}$'nin bir üyesini içerir. $\mathcal{B}$ tarafından *üretilen* filtre, $\mathcal{B}$'nin bir üyesini içeren $A \subseteq X$ kümelerinin ailesidir.
+:::
+
+::: lean def:fil-filter-base
 :::
 
 Üretilen aile bir filtredir. $X$'i içerir, $\emptyset$'i içermez, çünkü $\mathcal{B}$'nin üyeleri boş değildir. $B$'yi içeren bir kümenin üst kümesi de $B$'yi içerir. $B, B' \in \mathcal{B}$ için $A \supseteq B$ ve $A' \supseteq B'$ ise $A \cap A'$, $B \cap B'$'yi içerir ve $B \cap B'$ de $\mathcal{B}$'nin bir üyesini içerir. Şunlar filtre tabanlarıdır:
@@ -26,6 +29,9 @@ $X$ üzerinde bir **filtre tabanı** (filter base), $X$'in boş olmayan alt küm
 Bir $x$ noktasının **komşuluk filtresi** (neighbourhood filter), $x$'in komşuluklarının ailesi olan $\mathcal{N}(x)$'tir.
 :::
 
+::: lean def:fil-neighbourhood-filter
+:::
+
 Bu, @def:tsp-neighbourhood tanımındaki $\mathcal{N}(x)$ ailesinin 1'den 3'e kadar olan özellikleri sayesinde bir filtredir: her komşuluk $x$'i içerir, dolayısıyla hiçbiri boş değildir. $x$ etrafındaki açık kümeler, onu üreten bir filtre tabanı oluşturur. Bir metrik uzaydaki $B(x, 1/n)$ yuvarları gibi, $x$ noktasındaki bir komşuluk tabanı da öyledir. @fig:fil-neighbourhood-filter birkaç üyeyi çiziyor.
 
 ::: figure fig:fil-neighbourhood-filter {fig=g1-fil-neighbourhood-filter width=0.9}
@@ -34,6 +40,9 @@ Düzlemin bir $x$ noktasının komşuluk filtresinin üyeleri. (a) $x$ etrafınd
 
 ::: definition def:fil-filter-limit (Filtrenin limiti)
 $X$ üzerinde bir $\mathcal{F}$ filtresi, $\mathcal{N}(x) \subseteq \mathcal{F}$ olduğunda $x$'e **yakınsar** (converges) ve $\mathcal{F} \to x$ yazılır. Her komşuluğu $\mathcal{F}$'nin her üyesiyle kesişen bir $x$ noktasına, yani her $A \in \mathcal{F}$ için $x \in \overline{A}$ olan noktaya, $\mathcal{F}$'nin *kümelenme noktası* denir.
+:::
+
+::: lean def:fil-filter-limit
 :::
 
 Bir filtre, $x$'in her komşuluğu büyük olduğunda $x$'e yakınsar. Bir $\mathcal{B}$ filtre tabanı, filtresi $x$'e yakınsadığında, yani $x$'in her komşuluğu $\mathcal{B}$'nin bir üyesini içerdiğinde $x$'e yakınsar. Bir dizi ancak ve ancak kuyrukları $x$'e yakınsıyorsa $x$'e yakınsar: ikisi de her komşuluğun bir indisten itibaren bütün terimleri içerdiğini söyler. Tanımdan üç sonuç çıkar.
@@ -48,6 +57,9 @@ Bir $x$ noktası ancak ve ancak bir $\mathcal{G} \supseteq \mathcal{F}$ filtresi
 
 ::: proof
 $x$ bir kümelenme noktası olsun. $N \in \mathcal{N}(x)$ ve $A \in \mathcal{F}$ olmak üzere $N \cap A$ kümeleri boş değildir ve $(N \cap A) \cap (N' \cap A') = (N \cap N') \cap (A \cap A')$ yine bu biçimdedir. Yani bir filtre tabanı oluştururlar. Bu bazın $\mathcal{G}$ filtresi her $A = X \cap A$ kümesini ve her $N = N \cap X$ kümesini içerir, dolayısıyla $\mathcal{G} \supseteq \mathcal{F}$ ve $\mathcal{G} \to x$. Tersine, $\mathcal{G} \supseteq \mathcal{F}$ filtresi $x$'e yakınsıyorsa $x$, $\mathcal{G}$'nin bir kümelenme noktasıdır, dolayısıyla daha küçük olan $\mathcal{F}$ ailesinin de kümelenme noktasıdır.
+:::
+
+::: lean lem:fil-cluster-finer
 :::
 
 Bu, @thm:fil-cluster-subnet teoreminin filtre dilindeki hâlidir ve alt ağın yerini daha ince bir filtre alır. İspat daha kısadır, çünkü yeni bir indis kümesi gerektirmez.
@@ -72,6 +84,9 @@ Bu bir filtredir: $f^{-1}(Y) = X$, $f^{-1}(\emptyset) = \emptyset$ ve ters gör�
 2. $f$ dönüşümü, her $V \in \mathcal{N}(f(x))$ için $x$'in bir $U$ komşuluğunun $U \subseteq f^{-1}(V)$ sağlaması durumunda, yani $f^{-1}(V) \in \mathcal{N}(x)$ olduğunda $x$'te süreklidir. Bu, $\mathcal{N}(f(x)) \subseteq f(\mathcal{N}(x))$ demektir. $\mathcal{F} \supseteq \mathcal{N}(x)$ ise $f(\mathcal{F}) \supseteq f(\mathcal{N}(x)) \supseteq \mathcal{N}(f(x))$.
 
 3. $X$ bir Hausdorff uzayı olsun ve $\mathcal{F}$, $x$'e ve $y \ne x$ noktasına yakınsasın. $U \ni x$ ve $V \ni y$ ayrık açık kümeleri $\mathcal{F}$ içindedir ve $U \cap V = \emptyset$ de öyledir, bu ise yanlıştır. Tersine, hiçbir ayrık açık küme çifti $x \ne y$ noktalarını ayırmıyorsa, $N \in \mathcal{N}(x)$ ve $M \in \mathcal{N}(y)$ olmak üzere $N \cap M$ kümeleri boş değildir ve bir filtre tabanı oluşturur. Bu bazın filtresi $\mathcal{N}(x)$ ve $\mathcal{N}(y)$'yi içerir, dolayısıyla iki noktaya da yakınsar.
+:::
+
+::: lean thm:fil-closure-filters
 :::
 
 ## Mathlib'de filtreler

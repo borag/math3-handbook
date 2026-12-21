@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/exercises.md
-source_hash: "b312e9a7"
+source_hash: "9e4ceaf3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $y(0) = 1$ koşuluyla $y' = y^2 - t$ denkleminin çözümünü, patlayana kadar 
 
 ::: exercise exr:exu-lean {level=2 lean=true}
 Lean ve Mathlib'de `ODE_solution_unique` teoremi şunu söyler: $[a, b]$ üzerinde $\mathbf{x}' = \mathbf{v}(t, \mathbf{x})$ denkleminin $a$ noktasında aynı değeri alan iki çözümü, $\mathbf{v}(t, \cdot)$ fonksiyonu her iki çözümü de içeren bir küme üzerinde Lipschitz ise $[a, b]$ üzerinde çakışır. Bunu kullanarak, $f' = f$, $g' = g$ ve $f(0) = g(0)$ koşullarını sağlayan $f, g \colon \mathbb{R} \to \mathbb{R}$ fonksiyonlarının her $b$ için $[0, b]$ üzerinde çakıştığını ispatlayın. Sonra $f' = f$ ve $f(0) = 1$ koşullarını sağlayan bir fonksiyonun $[0, b]$ üzerinde $\exp$ olduğunu çıkarın.
+:::
+
+::: lean exr:exu-lean
 :::
 
 ::: exercise exr:exu-comparison {level=3}

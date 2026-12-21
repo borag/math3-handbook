@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/F5-computability/00-front/01-f5-how-to-use.md
-source_hash: "f942ebed"
+source_hash: "b84e3c9e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Herhangi bir programı okuyup durup durmadığını söyleyen bir program var mı? $x^3 + y^3 + z^3 = 33$ gibi herhangi bir denklemi alıp tam sayılarda çözümü olup olmadığını söyleyen bir yöntem var mı? Bir aritmetik cümlesini okuyup doğru olup olmadığını söyleyen bir makine var mı? Üç sorunun da cevabı hayırdır ve bu kitap bunu ispatlar. Hiçbir algoritmanın olmadığını ispatlamak için önce algoritmanın tam bir tanımına ihtiyacımız vardır. F2 Mantık, “hesaplanabilir”, “karar verilebilir” ve “listelenebilir” sözcüklerini gündelik anlamlarıyla kullandı ve bunlar hakkındaki bazı teoremleri ispatsız verdi. Bu kitap sözcükleri kesin hâle getirir, o teoremleri ispatlar ve hesaplamanın sınırlarına ilerler. @fig:f5-chapter-graph içindeki resim kitabın dört kesimini, her kesimdeki bölümleri ve kesimlerin birbirine nasıl dayandığını gösterir.
 
 ::: figure fig:f5-chapter-graph {fig=f5-front-chapter-graph width=0.95}
-Bu kitabın dört kesimi ve her kesimdeki bölümler. Bir kesimden ötekine giden ok, ikinci kesimin birinciyi kullandığını söyler. Başka okların zincirinden çıkan bir ok çizilmez, bu yüzden kesimler bir zincir oluşturur. Gölgeli Kesim I, sonraki her kesimin kullandığı hesaplama modellerini içerir. Kitabın çekirdeği Bölüm 1, 2, 4, 6, 7 ve 8'dir.
+Bu kitabın dört kesimi ve her kesimdeki bölümler. Bir kesimden ötekine giden ok, ikinci kesimin birinciyi kullandığını söyler. Başka okların zincirinden çıkan bir ok çizilmez, bu yüzden kesimler bir zincir oluşturur. Gölgeli Kesim I, sonraki her kesimin kullandığı hesaplama modellerini içerir. Kitabın çekirdeği Bölüm 1 ile 4 arası ve 6 ile 8 arasıdır.
 :::
 
 ## Neden okumalı
@@ -47,9 +47,9 @@ Her bölümün parçaları aynıdır.
 1. Bir resim ve bölümün çözdüğü bir problem.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
-4. Kısımlar. Her kısım tanımlar, tam ispatlı teoremler ve örnekler verir. Kitabın ispatsız verdiği bir teorem bunu söyler ve bir kaynak belirtir. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı gösterir.
+4. Kısımlar. Her kısım tanımlar, tam ispatlı teoremler ve örnekler verir. Kitabın ispatsız verdiği bir teorem bunu söyler ve bir kaynak belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Bunların çoğu simülatördür: bir yazmaç makinesi, bir Turing makinesi, özyinelemeli fonksiyonların bir değerlendiricisi, λ-terimlerinin bir indirgeyicisi. Her simülatör çalışmasını bir iz olarak, her satırda bir konfigürasyon olacak biçimde ve metindeki tablolarla aynı biçimde yazdırır. Diğerleri evrensel program, s-m-n teoremi ve bir makineden bir domino kümesine indirgeme gibi program dönüştürücüleridir. Programlar, kitabın kaynağındaki `examples/F5` klasöründedir ve metnin yazdırdığı her izi kontrol eden testlerle birlikte gelir. Kitaptaki resimlerin çoğu böyle bir programın çıktısından çizilmiştir.
-6. “Lean'de” adlı kutular. Kitabın bazı teoremleri Lean'de de ispatlanmıştır. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de kısmi özyinelemeli fonksiyonlar, Turing makineleri, durma problemi ve Rice teoremi vardır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Bölüm 12 bunları nasıl okuyacağınızı öğretir.
+6. Lean. Kitabın bazı teoremleri Lean'de de ispatlanmıştır. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de kısmi özyinelemeli fonksiyonlar, Turing makineleri, durma problemi ve Rice teoremi vardır. Her bölümün notları, Mathlib'in o bölümün konusundaki teoremlerini anar ve bir alıştırma Lean'de bir ispat ister. Bunları atlayabilirsiniz. F1, Bölüm 12 Lean'i nasıl okuyacağınızı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.
@@ -67,7 +67,7 @@ Her bölümün parçaları aynıdır.
 
 ## Gösterim
 
-$\mathbb{N}$'den $\mathbb{N}$'ye kısmi bir fonksiyon $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$ diye yazılır. $f$, $x$'te tanımlıysa $f(x)\!\downarrow$, değilse $f(x)\!\uparrow$ yazarız; iki taraf da tanımsızsa ya da ikisi de tanımlı ve eşitse $f(x) \simeq g(x)$ yazarız. İndisi $e$ olan program $\varphi_e$ kısmi fonksiyonunu hesaplar ve $W_e$ onun tanım kümesidir. $K$, $\{e : \varphi_e(e)\!\downarrow\}$ durma kümesidir. F1'deki eşleme $\langle x, y \rangle$ diye yazılır ve $\mu y$ en küçük sayı operatörüdür. $T(e, x, s)$ Kleene yüklemidir ve $U$ bir hesaplamanın çıktısını okuyan fonksiyondur. İndirgemeler $A \le_m B$, $A \le_1 B$ ve $A \le_T B$ biçimindedir ve $A'$, $A$'nın sıçramasıdır. Karar verilebilir kümelerin ve $K$'nin dereceleri $\mathbf{0}$ ve $\mathbf{0}'$'dür. Aritmetik hiyerarşinin sınıfları $\Sigma_n$, $\Pi_n$ ve $\Delta_n$'dir. λ-hesabında $\lambda x.M$ bir soyutlamadır, $M \to_\beta N$ bir indirgeme adımıdır, $M \twoheadrightarrow_\beta N$ bir adımlar dizisidir ve $c_n$, $n$'nin Church sayısıdır. Bölüm 12'de $C(x)$, bir $x$ dizgisinin sade Kolmogorov karmaşıklığı, $K(x)$ ise önek içermeyen karmaşıklığıdır; orada ikisi hiç karışmasın diye durma kümesi kalın $\mathbf{K}$ ile yazılır. “F2, Teorem 11.6” gibi bir gönderme, F2'deki numaralı bir önermeyi gösterir.
+$\mathbb{N}$'den $\mathbb{N}$'ye kısmi bir fonksiyon $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$ diye yazılır. $f$, $x$'te tanımlıysa $f(x)\!\downarrow$, değilse $f(x)\!\uparrow$ yazarız; iki taraf da tanımsızsa ya da ikisi de tanımlı ve eşitse $f(x) \simeq g(x)$ yazarız. İndisi $e$ olan program $\varphi_e$ kısmi fonksiyonunu hesaplar ve $W_e$ onun tanım kümesidir. $K$, $\{e : \varphi_e(e)\!\downarrow\}$ durma kümesidir. F1'deki eşleme $\pi(x, y)$ diye yazılır ve $\mu y$ en küçük sayı operatörüdür. $T(e, x, s)$ Kleene yüklemidir ve $U$ bir hesaplamanın çıktısını okuyan fonksiyondur. İndirgemeler $A \le_m B$, $A \le_1 B$ ve $A \le_T B$ biçimindedir ve $A'$, $A$'nın sıçramasıdır. Karar verilebilir kümelerin ve $K$'nin dereceleri $\mathbf{0}$ ve $\mathbf{0}'$'dür. Aritmetik hiyerarşinin sınıfları $\Sigma_n$, $\Pi_n$ ve $\Delta_n$'dir. λ-hesabında $\lambda x.M$ bir soyutlamadır, $M \to_\beta N$ bir indirgeme adımıdır, $M \twoheadrightarrow_\beta N$ bir adımlar dizisidir ve $c_n$, $n$'nin Church sayısıdır. Bölüm 12'de $C(x)$, bir $x$ dizgisinin sade Kolmogorov karmaşıklığı, $K(x)$ ise önek içermeyen karmaşıklığıdır; $x$ argümanı bunu $K$ durma kümesinden ayırır. Bölüm 14'te $t_M(n)$, bir $M$ makinesinin süresi, $A \le_p B$ ise polinom zamanda bir indirgemedir. “F2, Teorem 11.6” gibi bir gönderme, F2'deki numaralı bir önermeyi gösterir.
 
 ## Dört kesim
 
@@ -81,14 +81,14 @@ Kesim IV, yani Bölüm 12 ile 14 arası, teorisi uygular. Bölüm 12 bir dizgide
 
 ## Okuma yolları
 
-Kitabı sırayla okuyabilirsiniz. Bölüm 1, 2, 4, 6, 7 ve 8 çekirdektir ve çoğu yol onlarla başlar. Aşağıdaki yollar, hedefinize göre bölümler ekler.
+Kitabı sırayla okuyabilirsiniz. Bölüm 1 ile 4 arası ve 6 ile 8 arası çekirdektir ve çoğu yol onlarla başlar. Aşağıdaki yollar, hedefinize göre bölümler ekler. Bir yol, atladığı bir bölümden andığı sonuçları ifade edildikleri biçimiyle alabilir; her bölümün Ön koşullar kısmı bunları belirtir.
 
 - Eksikliğe: çekirdek, sonra Bölüm 9.
-- Dönüm noktasına: çekirdek, sonra Bölüm 3, 9 ve 13.
+- Dönüm noktasına: çekirdek, sonra Bölüm 9 ve 13.
 - Derecelere ve hiyerarşiye: çekirdek, sonra Bölüm 9, 10 ve 11.
 - Programcılar için: Bölüm 1, 2, 5, 6, 7, 12 ve 14.
 - D14 Hesaplama Karmaşıklığı'na: Bölüm 1, 2, 4, 6, 7, 10 ve 14.
-- F21 Algoritmik Rastgelelik'e: çekirdek, sonra Bölüm 10 ve 12.
-- Bir dönemlik ders: Bölüm 1, 2, 4 ve 6 ile 9 arası.
+- F21 Algoritmik Rastgelelik'e: çekirdek, sonra Bölüm 9, 10 ve 12.
+- Bir dönemlik ders: Bölüm 1 ile 4 arası ve 6 ile 9 arası.
 
 Başlığında “Bağlantı” sözcüğü olan bazı kısımlar bir bölümü bitirir. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar. Bu kitaplar sonlu otomatlar için D2 Kombinatorik, tipli terimler için F4 Biçimsel Matematik ve ordinaller için F3 Kümeler Teorisi'dir. Diğerleri Pell denklemi için T1 Temel Sayı Teorisi ve P ile NP sınıfları için D12 Algoritmalar'dır. Bunları atlayabilirsiniz ve sonraki hiçbir bölüm onlara ihtiyaç duymaz.

@@ -1,7 +1,7 @@
 ---
 title: Kompakt uzaylar
 source: content/G1-topology/05-compact-spaces/01-tcpt-covers.md
-source_hash: "9750d54d"
+source_hash: "43d7328c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:tcpt-compact (Kompakt uzay)
 Bir $X$ topolojik uzayının her açık örtüsünün sonlu bir alt örtüsü varsa $X$ uzayına **kompakt** (compact) denir. $X$'in bir $K$ alt kümesi, alt uzay olarak kompakt ise kompakttır.
+:::
+
+::: lean def:tcpt-compact
 :::
 
 Metrik uzay için bu, @def:cpt-compact tanımıdır. $X$'in bir $K$ alt kümesi ancak ve ancak şu durumda kompakttır: $X$'in açık kümelerinden oluşan ve birleşimi $K$'yi içeren her ailenin, birleşimi $K$'yi içeren sonlu bir parçası vardır. Gerçekten de $K$ alt uzayının açık kümeleri, $X$'te açık olan $U$ için $U \cap K$ kümeleridir (@def:spq-subspace). Bu yüzden, @prop:cpt-intrinsic önermesindeki gibi, bir alt kümenin kompaktlığı onu çevreleyen uzaya bağlı değildir.
@@ -34,6 +37,9 @@ Bir $X$ topolojik uzayı ancak ve ancak şu durumda kompakttır: $X$'in kapalı 
 
 ::: proof
 $\mathcal{F}$ kapalı kümelerden oluşan bir aile, $\mathcal{U}$ da bu kümelerin tümleyenlerinden oluşan aile olsun; tümleyenler açıktır. De Morgan kurallarına göre ancak ve ancak $\mathcal{U}$, $X$'i örterse $\bigcap \mathcal{F} = \varnothing$ olur. $\mathcal{F}$'nin sonlu bir parçasının kesişimi ancak ve ancak $\mathcal{U}$'nun karşılık gelen parçası $X$'i örterse boştur. Yani “her açık örtünün sonlu bir alt örtüsü vardır” önermesi, kesişimi boş olan her kapalı kümeler ailesinin kesişimi boş olan sonlu bir parçası olduğunu söyler. Bu, teoremin önermesinin karşıt tersidir.
+:::
+
+::: lean thm:tcpt-fip
 :::
 
 Örnek olarak, $\mathbb{R}$'nin $[n, \infty)$ kapalı kümelerinin sonlu kesişim özelliği vardır ve kesişimleri boştur. Bu, $\mathbb{R}$'nin kompakt olmadığının bir ispatı daha.

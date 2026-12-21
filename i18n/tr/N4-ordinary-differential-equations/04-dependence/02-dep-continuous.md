@@ -1,7 +1,7 @@
 ---
 title: Sürekli bağımlılık
 source: content/N4-ordinary-differential-equations/04-dependence/02-dep-continuous.md
-source_hash: "8afb37d7"
+source_hash: "5aefd911"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ u(s) \le u(t_0) + \int_{t_0}^{s} \big( L u(r) + \varepsilon \big) \, dr \qqua
 @cor:dep-gronwall-affine sonucu $[t_0, t]$ üzerinde uygulanınca $s = t$ için @eq:dep-continuous eşitsizliğini verir.
 
 $t < t_0$ için zamanı ters çevirin. $\tilde{\mathbf{x}}(s) = \mathbf{x}(-s)$ ve $\tilde{\mathbf{y}}(s) = \mathbf{y}(-s)$ dönüşümleri, $-J$ üzerinde $\tilde{\mathbf{x}}' = -\mathbf{f}(-s, \tilde{\mathbf{x}})$ ve $\tilde{\mathbf{y}}' = -\mathbf{g}(-s, \tilde{\mathbf{y}})$ denklemlerini çözer. Yeni sağ taraflar, yansıtılmış küme üzerinde aynı $L$ ve $\varepsilon$ ile aynı iki eşitsizliği sağlar. İspatın ilk kısmı, $-t > -t_0$ zamanında $e^{L(t_0 - t)}$ ile sınırı verir.
+:::
+
+::: lean thm:dep-continuous
 :::
 
 İki özel durum ayrıca anılmaya değer. $\mathbf{g} = \mathbf{f}$ ise $\varepsilon = 0$ alabiliriz ve aynı denklemin iki çözümü şu eşitsizliği sağlar:

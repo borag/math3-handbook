@@ -1,7 +1,7 @@
 ---
 title: Düzgün yakınsaklık ve kompakt kümelerde yakınsaklık
 source: content/G1-topology/12-function-spaces/02-fsp-uniform.md
-source_hash: "6d8b17bf"
+source_hash: "b2efd54b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Düzgün metrik, $\mathbb{R}$ üzerindeki dönüşümler için çok fazla şey i
 $X$ bir topolojik uzay, $(Y, d)$ bir metrik uzay olsun. $f \in Y^X$, bir $K \subseteq X$ kompakt kümesi ve $\varepsilon > 0$ için şu kümeyi tanımlayın:
 $$ B_K(f, \varepsilon) = \Bigl\{ g \in Y^X : \sup_{x \in K} d(f(x), g(x)) < \varepsilon \Bigr\} . $$
 $B_K(f, \varepsilon)$ kümelerini taban kabul eden topolojiye $Y^X$ üzerinde **kompakt yakınsama topolojisi** (topology of compact convergence) denir.
+:::
+
+::: lean def:fsp-compact-convergence
 :::
 
 Bu kümeler bir taban oluşturur. $g \in B_K(f, \varepsilon)$ ise $\delta = \varepsilon - \sup_K d(f, g) > 0$ olsun. O zaman üçgen eşitsizliğiyle $B_K(g, \delta) \subseteq B_K(f, \varepsilon)$ olur. Dolayısıyla $B_{K_1}(f_1, \varepsilon_1) \cap B_{K_2}(f_2, \varepsilon_2)$ içindeki bir $g$ için, $\delta_1$ ve $\delta_2$ sayılarını bu yolla bulunca, $B_{K_1 \cup K_2}(g, \min(\delta_1, \delta_2))$ kümesi kesişimin içinde kalır. Bir $f_i$ ağı bu topolojide ancak ve ancak her kompakt kümede $f$'ye düzgün yakınsıyorsa $f$'ye yakınsar. Böylece $f_n(x) = x/n$ dönüşümleri $0$'a yakınsar (@fig:fsp-compact).

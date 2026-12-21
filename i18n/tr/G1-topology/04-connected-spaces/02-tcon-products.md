@@ -1,7 +1,7 @@
 ---
 title: Çarpımlar
 source: content/G1-topology/04-connected-spaces/02-tcon-products.md
-source_hash: "0f751824"
+source_hash: "681cd948"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir $X_i$ boşsa çarpım boştur ve bağlantılıdır. Aksi durumda $X = \prod_
 *İki çarpan.* Bir $b \in X_2$ seçin. $x \in X_1$ için $T_x = (X_1 \times \{ b \}) \cup (\{ x \} \times X_2)$ kümesi, $(x, b)$ noktasında kesişen iki bağlantılı kümenin birleşimidir. Bunların her biri bir çarpanın homeomorf kopyasıdır, çünkü $y \mapsto (x, y)$ dönüşümü bir gömmedir. Böylece @thm:tcon-union gereğince $T_x$ bağlantılıdır. Bütün $T_x$ kümeleri $X_1 \times \{ b \}$ doğrusunu içerir ve birleşimleri $X_1 \times X_2$'dir. Böylece $X_1 \times X_2$ bağlantılıdır. Tümevarımla her sonlu çarpım bağlantılıdır.
 
 *Herhangi bir aile.* Bir $a \in X$ noktası seçin. Sonlu bir $F \subseteq I$ kümesi için $X_F$, her $i \notin F$ için $x_i = a_i$ olan $x \in X$ noktalarının kümesi olsun. Bu küme $\prod_{i \in F} X_i$ uzayının homeomorf kopyasıdır, bu yüzden bağlantılıdır ve $a$'yı içerir. @thm:tcon-union gereğince bütün $X_F$ kümelerinin $D$ birleşimi bağlantılıdır. Bir $\prod_i U_i$ temel açık kümesi, sonlu bir $F$ kümesindeki koordinatları kısıtlar ve $X_F$ ile kesişir, dolayısıyla $D$ ile de kesişir. Böylece $D$, $X$ içinde yoğundur ve @thm:tcon-closure gereğince $X = \overline{D}$ bağlantılıdır.
+:::
+
+::: lean thm:tcon-products
 :::
 
 Son adımda çarpım topolojisini kullandık: temel bir açık küme yalnızca sonlu sayıda koordinatı kısıtlar. @def:spq-box içindeki kutu topolojisinde bu bozulur, teorem de bozulur.

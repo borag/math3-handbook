@@ -1,0 +1,8 @@
+# The labels of figs/F7/f7-tstr-universes.py in Turkish.
+'two truth values': 'doğru ve yanlış'
+'the finite sets, no $\mathbb{N}$': 'sonlu kümeler, $\mathbb{N}$ yok'
+'closed under $\Pi$ and W-types': '$\Pi$ ve W-tiplerine kapalı'
+'$\kappa_0 < \kappa_1$ inaccessible': '$\kappa_0 < \kappa_1$ erişilemez'
+'$\texttt{Prop} = \{\emptyset, \{\emptyset\}\}$': '$\texttt{Prop} = \{\emptyset, \{\emptyset\}\}$'
+'$\texttt{Type 0} = V_{\kappa_0}$': '$\texttt{Type 0} = V_{\kappa_0}$'
+'$\texttt{Type 1} = V_{\kappa_1}$': '$\texttt{Type 1} = V_{\kappa_1}$'

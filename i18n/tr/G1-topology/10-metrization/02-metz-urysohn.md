@@ -1,7 +1,7 @@
 ---
 title: Urysohn metriklenebilirlik teoremi
 source: content/G1-topology/10-metrization/02-metz-urysohn.md
-source_hash: "93d3cdd2"
+source_hash: "f6c50f52"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Regüler ve ikinci sayılabilir bir $X$ uzayı $[0, 1]^{\mathbb{N}}$ içine göm
 $W$ açık ve $x \in W$ olsun. $x \in B' \subseteq W$ olacak şekilde bir $B' \in \mathcal{B}$ seçin. @prop:sax-regular-nbhd gereğince $x \in O$ ve $\overline{O} \subseteq B'$ olacak şekilde açık bir $O$ vardır. $x \in B \subseteq O$ olacak şekilde bir $B \in \mathcal{B}$ seçin. O zaman $\overline{B} \subseteq \overline{O} \subseteq B'$ olur, yani $(B, B')$ iyi bir ikilidir. Bu ikilinin $f_n$ fonksiyonu için $f_n(x) = 1$ olur, $B'$'nin dışında, dolayısıyla $W$'nin dışında da $f_n = 0$ olur. @lem:metz-embedding gereğince $F = (f_n)_n$ dönüşümü $X$'i $[0, 1]^{\mathbb{N}}$ içine gömer. Küp metriklenebilirdir, örneğin Kısım 3'teki $\sum_n 2^{-n} |s_n - t_n|$ metriğiyle. Her alt uzayı da metriklenebilirdir.
 :::
 
+::: lean thm:metz-urysohn
+:::
+
 @fig:metz-hilbert-cube içindeki resim ispatın iki adımını gösteriyor. @def:cpt-hilbert-cube ile tanımlanan $H$ Hilbert küpü $[0, 1]^{\mathbb{N}}$ küpüne homeomorftur, bu yüzden teorem $X$'i $H$'nin içine yerleştirir.
 
 ::: figure fig:metz-hilbert-cube {fig=g1-metz-hilbert-cube width=1.0}
@@ -48,6 +51,9 @@ Regüler bir $X$ uzayı için şu özellikler denktir.
 
 ::: proof
 Teorem, 1'in 3'ü gerektirdiğini gösterir. $[0, 1]^{\mathbb{N}}$ küpünün bir alt uzayı metriklenebilirdir. Küp @prop:sax-products gereğince ikinci sayılabilirdir ve her alt uzayı da öyledir, dolayısıyla ayrılabilirdir. Yani 3, 2'yi gerektirir. Ayrılabilir metriklenebilir bir uzay @prop:metz-necessary gereğince ikinci sayılabilirdir, yani 2, 1'i gerektirir.
+:::
+
+::: lean cor:metz-separable
 :::
 
 Demek ki regüler uzaylar arasında ikinci sayılabilir olanlar tam olarak ayrılabilir metriklenebilir olanlardır. Metriklenebilir bir uzayın ikinci sayılabilir olması gerekmez: sayılamaz bir ayrık uzay metriklenebilirdir ve noktaları, ayrık açık kümelerden oluşan sayılamaz bir aile oluşturur. Kısım 5, sayılabilirlik koşulunu teoremden kaldırır.

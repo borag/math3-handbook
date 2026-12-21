@@ -1,7 +1,7 @@
 ---
 title: Ultrafiltreler ve kompaktlık
 source: content/G1-topology/08-filters-nets/05-fil-ultrafilters.md
-source_hash: "0ac63ad7"
+source_hash: "39a58dec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,8 +22,14 @@ Bir ultrafiltre, kendi kümelenme noktalarının her birine yakınsar.
 $x$, $\mathcal{U}$'nun bir kümelenme noktası olsun ve $N$, $x$'in bir komşuluğu olsun. $N \notin \mathcal{U}$ ise $X \setminus N \in \mathcal{U}$ olur ve $N$ bu üyeyle kesişmez. Bu yanlıştır, dolayısıyla $N \in \mathcal{U}$ ve $\mathcal{U} \to x$.
 :::
 
+::: lean lem:fil-ultra-cluster
+:::
+
 ::: proposition prop:fil-image-ultrafilter (Ultrafiltrelerin görüntüleri)
 $f \colon X \to Y$ bir dönüşüm ve $\mathcal{U}$, $X$ üzerinde bir ultrafiltre olsun. O zaman $f(\mathcal{U})$, $Y$ üzerinde bir ultrafiltredir.
+:::
+
+::: lean prop:fil-image-ultrafilter
 :::
 
 İspat @exr:fil-image-ultra alıştırmasındadır. Bölüm 9, bu olguyu bir çarpımın faktörleri üzerine izdüşümleriyle birlikte kullanır.
@@ -32,6 +38,9 @@ Ultrafiltrelere karşılık gelen ağların bir adı vardır.
 
 ::: definition def:fil-universal-net (Evrensel ağ)
 Her $A \subseteq X$ için ya sonunda $A$ içinde ya da sonunda $X \setminus A$ içinde bulunan bir ağa $X$ içinde **evrensel ağ** (universal net) denir.
+:::
+
+::: lean def:fil-universal-net
 :::
 
 Bir ağ ancak ve ancak kuyruk filtresi bir ultrafiltreyse evrenseldir, çünkü kuyruk filtresi, ağın sonunda içinde bulunduğu kümeleri içerir. Bir indisten itibaren sabit olan her ağ evrenseldir. Evrensel bir dizi bir indisten itibaren sabittir (@exr:fil-universal-sequence), bu yüzden evrensel ağlar için daha büyük indis kümeleri gerekir. @lem:fil-ultra-cluster lemması ve @thm:fil-nets-filters teoreminin 1. maddesi gereğince, evrensel bir ağ kendi kümelenme noktalarının her birine yakınsar. J. L. Kelley 1950'de her ağın evrensel bir alt ağı olduğunu gösterdi [@kelley1950conv]; ispatı @exr:fil-universal-subnet alıştırması verir ve kuyruk filtresini içeren bir ultrafiltre alır.
@@ -56,6 +65,9 @@ Bir $X$ uzayı için şu önermeler denktir.
 (3)'ten (1) çıkar. Bu, @exr:fil-compact-proof alıştırmasıdır. Sonlu kesişim özelliğine sahip bir kapalı küme ailesinden başlar ve onun ürettiği filtreyi bir ultrafiltreye genişletir.
 :::
 
+::: lean thm:fil-compact-ultrafilters
+:::
+
 (3)'ten (1)'e geçiş ultrafiltrelerin varlığını, dolayısıyla seçim aksiyomunu kullanır. (1)'den (3)'e geçişte seçime gerek yoktur.
 
 *Kare kompakttır.* Önerme 3, $[0, 1]^2$'nin kompakt olduğunun bir ispatını verir. $\mathcal{U}$, kare üzerinde bir ultrafiltre olsun. Kareyi kenarı $\tfrac12$ olan dört kareye bölün; her küçük kare sol ve alt kenarlarını içersin, sağ ve üst kenarlarını içermesin, ama $[0, 1]^2$'nin dış kenarları üzerindeki noktalar kendi karelerinde kalsın. Dört parça ayrıktır ve kareyi örter, bu yüzden bunlardan tek biri $\mathcal{U}$ içindedir. Bu kareyi aynı biçimde dörde bölün ve böyle sürdürün. Seçilen karelerin kapanışları iç içe geçmiş kapalı karelerdir, kenarları $2^{-k}$'dır, bu yüzden tek bir $x$ noktasında kesişir. $B(x, r)$ yuvarı, $\sqrt{2} \cdot 2^{-k} < r$ olan her seçilmiş kareyi içerir, bu yüzden $\mathcal{U}$ içindedir ve $\mathcal{U} \to x$. @fig:fil-compact dört adımı gösteriyor.
@@ -74,6 +86,9 @@ Bir $X$ uzayı, ancak ve ancak $X$ içindeki her ağın yakınsak bir alt ağı 
 $X$ kompakt olsun ve $(x_d)$, $X$ içinde bir ağ olsun. @thm:fil-compact-ultrafilters teoremi gereğince kuyruk filtresinin bir $x$ kümelenme noktası vardır. @thm:fil-nets-filters teoreminin 1. maddesi gereğince $x$, ağın bir kümelenme noktasıdır ve @thm:fil-cluster-subnet teoremi $x$'e yakınsayan bir alt ağ verir.
 
 Tersine, her ağın yakınsak bir alt ağı olsun ve $\mathcal{F}$, $X$ üzerinde bir filtre olsun. $\mathcal{F}$'nin ağının yakınsak bir alt ağı vardır, bu yüzden @thm:fil-cluster-subnet teoremi gereğince bir $x$ kümelenme noktası vardır. @thm:fil-nets-filters teoreminin 1. ve 2. maddeleri gereğince $x$, $\mathcal{F}$'nin bir kümelenme noktasıdır. Demek ki her filtrenin bir kümelenme noktası vardır ve @thm:fil-compact-ultrafilters teoremi gereğince $X$ kompakttır.
+:::
+
+::: lean thm:fil-compact-nets
 :::
 
 Bunu @prop:tcpt-omega-one önermesiyle karşılaştırın: $[0, \omega_1)$ uzayı dizisel kompakttır ve kompakt değildir. İçindeki her dizinin yakınsak bir alt dizisi vardır, ama $(\alpha)_{\alpha < \omega_1}$ ağının $[0, \omega_1)$ içinde bir kümelenme noktası yoktur. Her $\beta < \omega_1$ için $\beta$'nın $[0, \beta + 1)$ komşuluğu, $\alpha > \beta$ olan hiçbir $x_\alpha$'yı içermez. Dolayısıyla ağın yakınsak bir alt ağı yoktur.

@@ -1375,46 +1375,57 @@
   term:
     en: Frobenius endomorphism
     vi: tự đồng cấu Frobenius
+    tr: Frobenius endomorfizması
   forms:
     en: [Frobenius endomorphisms]
+    tr: [Frobenius endomorfizmaları]
   home: T4/06-curves-finite-fields/02-ecff-frobenius
   prerequisites: [frobenius-automorphism, elliptic-curve-field, group-law-elliptic]
 - id: trace-of-frobenius
   term:
     en: trace of Frobenius
     vi: vết Frobenius
+    tr: Frobenius izi
   home: T4/06-curves-finite-fields/02-ecff-frobenius
   prerequisites: [frobenius-endomorphism]
 - id: hasse-bound
   term:
     en: Hasse's bound
     vi: chặn Hasse
+    tr: Hasse sınırı
   forms:
     en: [Hasse bound, Hasse's theorem]
+    tr: [Hasse teoremi]
   home: T4/06-curves-finite-fields/03-ecff-hasse
   prerequisites: [trace-of-frobenius, quadratic-form]
 - id: supersingular-curve
   term:
     en: supersingular elliptic curve
     vi: đường cong eliptic siêu kỳ dị
+    tr: süpertekil eliptik eğri
   forms:
     en: [supersingular elliptic curves, supersingular curve, supersingular curves]
+    tr: [süpertekil eliptik eğriler, süpertekil eğri, süpertekil eğriler]
   home: T4/06-curves-finite-fields/05-ecff-supersingular
   prerequisites: [trace-of-frobenius]
 - id: ordinary-curve
   term:
     en: ordinary elliptic curve
     vi: đường cong eliptic thường
+    tr: sıradan eliptik eğri
   forms:
     en: [ordinary elliptic curves, ordinary curve, ordinary curves]
+    tr: [sıradan eliptik eğriler, sıradan eğri, sıradan eğriler]
   home: T4/06-curves-finite-fields/05-ecff-supersingular
   prerequisites: [trace-of-frobenius]
 - id: curve-zeta-function
   term:
     en: zeta function of a curve
     vi: hàm zeta của một đường cong
+    tr: eğrinin zeta fonksiyonu
   forms:
     en: [zeta functions of curves, zeta function of a curve over a finite field]
+    tr: [eğrilerin zeta fonksiyonları, sonlu cisim üzerinde eğrinin zeta fonksiyonu]
   home: T4/06-curves-finite-fields/06-ecff-zeta
   prerequisites: [trace-of-frobenius, formal-power-series, riemann-zeta-function]
 # T4 Elliptic Curves, Chapter 7
@@ -1422,50 +1433,62 @@
   term:
     en: elliptic curve discrete logarithm problem
     vi: bài toán logarit rời rạc trên đường cong eliptic
+    tr: eliptik eğri ayrık logaritma problemi
   forms:
     en: [elliptic curve discrete logarithm, ECDLP]
     vi: [logarit rời rạc trên đường cong eliptic]
+    tr: [eliptik eğri ayrık logaritması, ECDLP]
   home: T4/07-cryptography/01-eccr-dlp
   prerequisites: [discrete-logarithm, group-law-elliptic]
 - id: elliptic-diffie-hellman
   term:
     en: elliptic curve Diffie-Hellman
     vi: trao đổi khóa Diffie-Hellman trên đường cong eliptic
+    tr: eliptik eğri Diffie-Hellman
   forms:
     en: [ECDH, elliptic curve Diffie-Hellman exchange]
+    tr: [ECDH, eliptik eğri Diffie-Hellman anahtar değişimi]
   home: T4/07-cryptography/01-eccr-dlp
   prerequisites: [diffie-hellman, elliptic-discrete-logarithm]
 - id: montgomery-ladder
   term:
     en: Montgomery ladder
     vi: thang Montgomery
+    tr: Montgomery merdiveni
   forms:
     en: [Montgomery's ladder]
+    tr: ["Montgomery'nin merdiveni"]
   home: T4/07-cryptography/02-eccr-scalar
   prerequisites: [modular-exponentiation, group-law-elliptic]
 - id: lenstra-ecm
   term:
     en: elliptic curve method
     vi: phương pháp đường cong eliptic
+    tr: eliptik eğri yöntemi
   forms:
     en: [Lenstra's elliptic curve method, elliptic curve factoring method]
     vi: [phương pháp đường cong eliptic của Lenstra]
+    tr: ["Lenstra'nın eliptik eğri yöntemi", eliptik eğri ile çarpanlara ayırma yöntemi]
   home: T4/07-cryptography/04-eccr-ecm
   prerequisites: [pollard-p-minus-one, smooth-number, group-law-elliptic, hasse-bound]
 - id: ecpp
   term:
     en: elliptic curve primality proving
     vi: chứng minh tính nguyên tố bằng đường cong eliptic
+    tr: eliptik eğri asallık ispatı
   forms:
     en: [ECPP, elliptic curve primality proof]
+    tr: [ECPP]
   home: T4/07-cryptography/05-eccr-ecpp
   prerequisites: [group-law-elliptic, lucas-primality-test, hasse-bound]
 - id: ecdsa
   term:
     en: elliptic curve digital signature algorithm
     vi: thuật toán chữ ký số trên đường cong eliptic
+    tr: eliptik eğri dijital imza algoritması
   forms:
     en: [ECDSA]
+    tr: [ECDSA]
   home: T4/07-cryptography/06-eccr-ecdsa
   prerequisites: [elliptic-discrete-logarithm, hash-function]
 # T4 Elliptic Curves, Chapter 8
@@ -1473,41 +1496,51 @@
   term:
     en: homothetic lattices
     vi: các dàn vị tự
+    tr: homotetik kafesler
   forms:
     en: [homothetic lattice, homothetic, homothety of lattices]
     vi: [dàn vị tự, vị tự]
+    tr: [homotetik kafes, homotetik, kafeslerin homotetisi]
   home: T4/08-complex-tori/02-ctor-uniformization
   prerequisites: [period-lattice]
 - id: periods-of-curve
   term:
     en: periods of an elliptic curve
     vi: các chu kỳ của một đường cong eliptic
+    tr: eliptik eğrinin periyotları
   forms:
     en: [period of an elliptic curve, period lattice of an elliptic curve, periods of the curve]
+    tr: [eliptik eğrinin periyodu, eliptik eğrinin periyot kafesi, eğrinin periyotları]
   home: T4/08-complex-tori/04-ctor-periods
   prerequisites: [elliptic-curve-field, period-lattice, elliptic-integral]
 - id: real-period
   term:
     en: real period
     vi: chu kỳ thực
+    tr: gerçek periyot
   forms:
     en: [real periods, real period of an elliptic curve]
+    tr: [gerçek periyotlar, eliptik eğrinin gerçek periyodu]
   home: T4/08-complex-tori/04-ctor-periods
   prerequisites: [periods-of-curve, arithmetic-geometric-mean]
 - id: abel-jacobi-map
   term:
     en: Abel-Jacobi map
     vi: ánh xạ Abel-Jacobi
+    tr: Abel-Jacobi dönüşümü
   forms:
     en: [Abel-Jacobi maps, elliptic logarithm]
+    tr: [Abel-Jacobi dönüşümleri, eliptik logaritma]
   home: T4/08-complex-tori/04-ctor-periods
   prerequisites: [periods-of-curve, complex-torus]
 - id: genus-one-curve
   term:
     en: curve of genus one
     vi: đường cong giống một
+    tr: cinsi bir olan eğri
   forms:
     en: [curves of genus one, genus-one curve, genus-one curves]
+    tr: [cinsi bir olan eğriler, bir cinsli eğri, bir cinsli eğriler]
   home: T4/08-complex-tori/07-ctor-link-g3
   prerequisites: [elliptic-curve-field, torus]
 
@@ -1516,125 +1549,155 @@
   term:
     en: isogeny
     vi: đẳng giống
+    tr: izojeni
   forms:
     en: [isogenies, isogenous, isogenous curves]
+    tr: [izojeniler, izojen, izojen eğriler]
   home: T4/09-isogenies/01-isog-isogenies
   prerequisites: [elliptic-curve-field, group-law-elliptic]
 - id: multiplication-by-n
   term:
     en: multiplication-by-n map
     vi: ánh xạ nhân với n
+    tr: n ile çarpma dönüşümü
   forms:
     en: [multiplication-by-n maps, multiplication by n]
+    tr: [n ile çarpma dönüşümleri, n ile çarpma]
   home: T4/09-isogenies/01-isog-isogenies
   prerequisites: [isogeny]
 - id: isogeny-degree
   term:
     en: degree of an isogeny
     vi: bậc của một đẳng giống
+    tr: izojeninin derecesi
   forms:
     en: [degrees of isogenies, separable isogeny, inseparable isogeny]
+    tr: [izojenilerin dereceleri, ayrılabilir izojeni, ayrılamaz izojeni]
   home: T4/09-isogenies/02-isog-degree
   prerequisites: [isogeny]
 - id: velu-formulas
   term:
     en: Vélu's formulas
     vi: công thức Vélu
+    tr: Vélu formülleri
   forms:
     en: [Velu's formulas, Vélu formulas]
+    tr: [Velu formülleri]
   home: T4/09-isogenies/03-isog-velu
   prerequisites: [isogeny, isogeny-degree]
 - id: dual-isogeny
   term:
     en: dual isogeny
     vi: đẳng giống đối ngẫu
+    tr: dual izojeni
   forms:
     en: [dual isogenies, dual of an isogeny]
+    tr: [dual izojeniler, izojeninin duali]
   home: T4/09-isogenies/04-isog-dual
   prerequisites: [isogeny-degree, multiplication-by-n]
 - id: curve-endomorphism-ring
   term:
     en: endomorphism ring of an elliptic curve
     vi: vành tự đồng cấu của một đường cong eliptic
+    tr: eliptik eğrinin endomorfizma halkası
   forms:
     en: [endomorphism rings of elliptic curves]
+    tr: [eliptik eğrilerin endomorfizma halkaları]
   home: T4/09-isogenies/05-isog-endomorphisms
   prerequisites: [dual-isogeny, frobenius-endomorphism]
 - id: weil-pairing
   term:
     en: Weil pairing
     vi: cặp ghép Weil
+    tr: Weil eşleşmesi
   forms:
     en: [Weil pairings]
+    tr: [Weil eşleşmeleri]
   home: T4/09-isogenies/06-isog-weil
   prerequisites: [torsion-point, dual-isogeny]
 - id: tate-module
   term:
     en: Tate module
     vi: môđun Tate
+    tr: Tate modülü
   forms:
     en: [Tate modules]
+    tr: [Tate modülleri]
   home: T4/09-isogenies/06-isog-weil
   prerequisites: [torsion-point, inverse-limit, weil-pairing]
 - id: complex-multiplication
   term:
     en: complex multiplication
     vi: phép nhân phức
+    tr: karmaşık çarpım
   forms:
     en: [CM]
     vi: [nhân phức]
+    tr: [CM, karmaşık çarpımı]
   home: T4/10-complex-multiplication/01-cmul-examples
   prerequisites: [curve-endomorphism-ring, j-invariant-weierstrass]
 - id: imaginary-quadratic-order
   term:
     en: order in an imaginary quadratic field
     vi: vành bậc hai ảo
+    tr: sanal kuadratik cisimde düzen
   forms:
     en: [orders in imaginary quadratic fields, imaginary quadratic order, imaginary quadratic orders]
     vi: [các vành bậc hai ảo]
+    tr: [sanal kuadratik cisimlerde düzenler, sanal kuadratik düzen, sanal kuadratik düzenler]
   home: T4/10-complex-multiplication/02-cmul-orders
   prerequisites: [quadratic-integer-ring, curve-endomorphism-ring]
 - id: binary-quadratic-form
   term:
     en: binary quadratic form
     vi: dạng toàn phương hai biến
+    tr: ikili kuadratik form
   forms:
     en: [binary quadratic forms]
     vi: [các dạng toàn phương hai biến]
+    tr: [ikili kuadratik formlar]
   home: T4/10-complex-multiplication/03-cmul-forms
   prerequisites: [quadratic-form, modular-group]
 - id: reduced-quadratic-form
   term:
     en: reduced binary quadratic form
     vi: dạng toàn phương rút gọn
+    tr: indirgenmiş ikili kuadratik form
   forms:
     en: [reduced binary quadratic forms, reduced quadratic form, reduced quadratic forms]
     vi: [các dạng toàn phương rút gọn, dạng rút gọn]
+    tr: [indirgenmiş ikili kuadratik formlar, indirgenmiş kuadratik form, indirgenmiş kuadratik formlar]
   home: T4/10-complex-multiplication/03-cmul-forms
   prerequisites: [binary-quadratic-form, modular-group]
 - id: form-class-number
   term:
     en: class number of a discriminant
     vi: số lớp của một biệt thức
+    tr: diskriminantın sınıf sayısı
   forms:
     en: [class numbers of discriminants]
+    tr: [diskriminantların sınıf sayıları]
   home: T4/10-complex-multiplication/03-cmul-forms
   prerequisites: [reduced-quadratic-form]
 - id: singular-modulus
   term:
     en: singular modulus
     vi: môđun kỳ dị
+    tr: tekil modül
   forms:
     en: [singular moduli]
     vi: [các môđun kỳ dị]
+    tr: [tekil modüller]
   home: T4/10-complex-multiplication/04-cmul-j-values
   prerequisites: [j-invariant, complex-multiplication, binary-quadratic-form]
 - id: hilbert-class-polynomial
   term:
     en: Hilbert class polynomial
     vi: đa thức lớp Hilbert
+    tr: Hilbert sınıf polinomu
   forms:
     en: [Hilbert class polynomials, class polynomial, class polynomials]
     vi: [các đa thức lớp Hilbert, đa thức lớp]
+    tr: [Hilbert sınıf polinomları, sınıf polinomu, sınıf polinomları]
   home: T4/10-complex-multiplication/05-cmul-integrality
   prerequisites: [singular-modulus, form-class-number]

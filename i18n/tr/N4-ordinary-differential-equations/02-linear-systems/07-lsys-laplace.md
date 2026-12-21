@@ -1,7 +1,7 @@
 ---
 title: Laplace dönüşümü
 source: content/N4-ordinary-differential-equations/02-linear-systems/07-lsys-laplace.md
-source_hash: "e9000aef"
+source_hash: "b1cac5ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir $f \colon [0, \infty) \to \mathbb{C}$ fonksiyonu için, her $t \ge 0$ için 
 ::: definition def:lsys-laplace (Laplace dönüşümü)
 $f$, $[0, \infty)$ üzerinde parçalı sürekli ve $\alpha$ üstel mertebesinden olsun. $f$'nin **Laplace dönüşümü** (Laplace transform) şu fonksiyondur:
 $$ F(s) = \mathcal{L}\{f\}(s) = \int_0^\infty e^{-st} f(t) \, dt \qquad (s > \alpha) . $$ {#eq:lsys-laplace}
+:::
+
+::: lean def:lsys-laplace
 :::
 
 Bu integral, bir [[improper-integral]] olarak $s > \alpha$ için mutlak yakınsar, çünkü $|e^{-st}f(t)| \le Me^{-(s - \alpha)t}$ ve $\int_0^\infty Me^{-(s - \alpha)t} \, dt = M/(s - \alpha)$. Aynı sınır $|F(s)| \le M/(s - \alpha)$ verir, dolayısıyla $s \to \infty$ iken $F(s) \to 0$ olur. Dönüşüm doğrusaldır: $\mathcal{L}\{af + bg\} = aF + bG$.

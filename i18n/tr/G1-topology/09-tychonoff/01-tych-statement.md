@@ -1,7 +1,7 @@
 ---
 title: İfade
 source: content/G1-topology/09-tychonoff/01-tych-statement.md
-source_hash: "b1cf306d"
+source_hash: "34bab00e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $(X_i)_{i \in I}$ uzayların bir ailesi olsun ve $\prod_{i \in I} X_i$ kümesine
 
 ::: theorem thm:tych-tychonoff (Tychonoff teoremi)
 Kompakt uzayların çarpımı kompakttır.
+:::
+
+::: lean thm:tych-tychonoff
 :::
 
 Kısım 2 ispatı verir. $X_i$ kümelerinden biri boşsa çarpım boştur ve dolayısıyla kompakttır. Öbür durumda çarpım boş değildir, ama bu bile seçim aksiyomunu gerektirir: $\prod_i X_i$ kümesinin bir noktası, $(X_i)$ ailesi için bir seçim fonksiyonudur.

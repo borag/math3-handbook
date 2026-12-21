@@ -1,7 +1,7 @@
 ---
 title: Nagata-Smirnov teoremi
 source: content/G1-topology/10-metrization/05-metz-nagata-smirnov.md
-source_hash: "6b4b8bcd"
+source_hash: "7dd3351e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Urysohn teoremi sayılabilir bir taban ister. Bir metrik uzayın tabanı sayıla
 
 ::: definition def:metz-sigma-locally-finite ($\sigma$-yerel sonlu aile)
 Bir uzayın alt kümelerinden oluşan bir aileye, sayılabilir sayıda yerel sonlu ailenin birleşimi olduğunda **σ-yerel sonlu** (σ-locally finite) denir.
+:::
+
+::: lean def:metz-sigma-locally-finite
 :::
 
 Sayılabilir bir $\{ A_1, A_2, \dots \}$ ailesi σ-yerel sonludur, çünkü tek kümeli her $\{ A_n \}$ ailesi yerel sonludur. Bu yüzden ikinci sayılabilir bir uzayın σ-yerel sonlu bir tabanı vardır.
@@ -50,6 +53,9 @@ Ayrık bir aile yerel sonludur. Bu yüzden Bing koşulu Nagata ve Smirnov koşul
 Her noktasının, alt uzay olarak metriklenebilir bir açık komşuluğu varsa uzaya *yerel metriklenebilir* denir.
 :::
 
+::: lean def:metz-locally-metrizable
+:::
+
 ::: theorem thm:metz-smirnov (Smirnov metriklenebilirlik teoremi)
 Parakompakt bir Hausdorff uzayı, ancak ve ancak yerel metriklenebilirse metriklenebilirdir.
 :::
@@ -58,6 +64,9 @@ Parakompakt bir Hausdorff uzayı, ancak ve ancak yerel metriklenebilirse metrikl
 Metriklenebilir bir uzay yerel metriklenebilirdir. Tersi için $X$ parakompakt Hausdorff ve yerel metriklenebilir olsun. Metriklenebilir açık kümeler $X$'i örter. $\mathcal{C}$ yerel sonlu bir açık inceltme olsun. Her $C \in \mathcal{C}$ metriklenebilir bir açık kümede yer alır, dolayısıyla metriklenebilirdir ve bir $d_C$ metriği vardır. $m \ge 1$ için $\mathcal{A}_m$, $C \in \mathcal{C}$ ve $y \in C$ olmak üzere bütün $B_C(y, 1/m)$ yuvarlarından oluşan, $X$'in örtüsü olsun. Bu yuvarlar $C$ içinde açıktır, dolayısıyla $X$ içinde açıktır. $\mathcal{D}_m$, $\mathcal{A}_m$'nin yerel sonlu bir açık inceltmesi ve $\mathcal{D}$ da $\mathcal{D}_m$ ailelerinin birleşimi olsun. O zaman $\mathcal{D}$ σ-yerel sonludur.
 
 $\mathcal{D}$ bir tabandır. $W$ açık olsun ve $x \in W$ alın. $\mathcal{C}$ içinde $x$'i içeren yalnızca sonlu sayıda $C_1, \dots, C_k$ kümesi vardır. Her $l$ için $W \cap C_l$ kümesi $C_l$ içinde açıktır, dolayısıyla $B_{C_l}(x, \varepsilon_l) \subseteq W$ olacak biçimde bir $\varepsilon_l > 0$ vardır. Bütün $l$ için $2/m < \varepsilon_l$ olacak biçimde $m$ seçin. $\mathcal{D}_m$ içinde $x$'i içeren bir $D$ vardır ve bir $C$ ile $y$ için $D \subseteq B_C(y, 1/m)$ olur. O zaman $x \in C$ olur, yani bir $l$ için $C = C_l$ ve $D \subseteq B_{C_l}(x, 2/m) \subseteq W$ elde edilir. @thm:metz-paracompact-normal gereğince $X$ normaldir, dolayısıyla regülerdir ve @thm:metz-nagata-smirnov onun metriklenebilir olduğunu gösterir.
+:::
+
+::: lean thm:metz-smirnov
 :::
 
 @fig:metz-theorems içindeki resim bu bölümdeki dört metriklenebilirlik teoremini bir araya getiriyor.

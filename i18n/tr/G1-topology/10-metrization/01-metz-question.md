@@ -1,7 +1,7 @@
 ---
 title: Metriklenebilirlik sorusu
 source: content/G1-topology/10-metrization/01-metz-question.md
-source_hash: "707f915f"
+source_hash: "97644cf4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm 1'de bir metrikten gelen topolojilerle gelmeyen topolojilerle karşıla�
 
 ::: definition def:metz-metrizable (Metriklenebilir uzay)
 $X$ üzerinde açık kümeleri tam olarak $\mathcal{T}$'nin kümeleri olan bir $d$ metriği varsa $(X, \mathcal{T})$ topolojik uzayına **metriklenebilir** (metrizable) denir. Böyle bir metrik $\mathcal{T}$ ile uyumludur.
+:::
+
+::: lean def:metz-metrizable
 :::
 
 Metriklenebilir bir uzayın uyumlu birçok metriği vardır. $d$ bunlardan biriyse $2d$ ve $\min(d, 1)$ de uyumlu metriklerdir, çünkü açık kümeleri aynıdır. Demek ki metrik fazladan bir yapıdır ve metriklenebilirlik topolojinin bir özelliğidir. Bir homeomorfizma uyumlu bir metriği uyumlu bir metriğe taşır, bu yüzden metriklenebilir bir uzaya homeomorf olan bir uzay da metriklenebilirdir.
@@ -31,6 +34,9 @@ Metriklenebilir bir $X$ uzayı Hausdorff, normal ve birinci sayılabilirdir. Ayr
 
 ::: proof
 Uyumlu bir $d$ metriği seçelim. $x \ne y$ için $r = d(x, y)$ alalım. $B(x, r/2)$ ve $B(y, r/2)$ yuvarları ayrıktır, dolayısıyla $X$ Hausdorff'tur. @thm:sax-metric-normal gereğince normaldir. $x$'i içeren her $U$ açık kümesi bir $B(x, r)$ yuvarını içerir, bu yüzden $2^{-n} < r$ olduğunda $B(x, 2^{-n})$ yuvarını da içerir. Böylece $B(x, 2^{-n})$ yuvarları $x$ noktasında sayılabilir bir komşuluk tabanı oluşturur. Son ifade @thm:sax-second-countable teoreminin 2. maddesidir.
+:::
+
+::: lean prop:metz-necessary
 :::
 
 @prop:metz-necessary önermesindeki her özellik bir test verir. Bunlardan birini sağlamayan bir uzay metriklenebilir değildir. @fig:metz-necessary içindeki resim böyle üç uzayın yerini gösteriyor.

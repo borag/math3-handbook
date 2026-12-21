@@ -1,7 +1,7 @@
 ---
 title: Sürekli dönüşümler kurmak
 source: content/G1-topology/02-maps-and-homeomorphisms/02-tmap-building.md
-source_hash: "79029c76"
+source_hash: "01e26d91"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $X \to Y$ biçimindeki her sabit dönüşüm ve $X$'in birim dönüşümü süre
 
 ::: proof
 Değeri $c$ olan bir sabit dönüşümün ters görüntüsü, $c \in V$ olup olmamasına göre $X$ ya da $\varnothing$ olur. Birim dönüşüm altında $V$'nin ters görüntüsü $V$'dir. $Z$'de açık bir $W$ için $(g \circ f)^{-1}(W) = f^{-1}(g^{-1}(W))$ olur. $g^{-1}(W)$ açıktır, bu yüzden $f$ altındaki ters görüntüsü de açıktır.
+:::
+
+::: lean prop:tmap-composition
 :::
 
 $X$'in bir $A$ alt kümesi için, $U$ kümesi $X$'te açık olmak üzere $U \cap A$ kümeleri $A$ üzerinde bir topoloji oluşturur. Bölüm 3 bu topolojiyi, alt uzay topolojisini inceler. Burada onu kısıtlamalar için kullanırız. $A \setminus (U \cap A) = (X \setminus U) \cap A$ olduğundan, $A$'nın kapalı kümeleri, $F$ kümesi $X$'te kapalı olmak üzere $F \cap A$ kümeleridir.
@@ -44,6 +47,9 @@ $\mathcal{S}$, $Y$'nin topolojisinin bir alt tabanı olsun. Bir $f \colon X \to 
 
 ::: proof
 Koşul gereklidir, çünkü her $S \in \mathcal{S}$ açıktır. Tersine, @prop:tsp-subbasis-generates gereğince $Y$'nin her açık kümesi, $\mathcal{S}$'nin üyelerinin sonlu kesişimlerinin birleşimidir. Ters görüntüler birleşimleri ve kesişimleri korur, bu yüzden bir açık kümenin ters görüntüsü açık kümelerin sonlu kesişimlerinin birleşimidir ve açıktır.
+:::
+
+::: lean prop:tmap-subbasis-test
 :::
 
 $(a, \infty)$ ve $(-\infty, b)$ açık ışınları $\mathbb{R}$'nin bir alt tabanını oluşturur. Bu yüzden bir $f \colon X \to \mathbb{R}$ dönüşümü, ancak ve ancak her $a$ ve $b$ için $\{ f > a \}$ ve $\{ f < b \}$ kümeleri açık ise süreklidir. @exr:tmap-subbasis-order alıştırması bu testi kullanır.

@@ -1,7 +1,7 @@
 ---
 title: Wronskiyen ve Abel formülü
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/03-lvar-wronskian.md
-source_hash: "383768a0"
+source_hash: "720ebd0c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\mathbf{x}_1, \dots, \mathbf{x}_n \colon J \to \mathbb{R}^n$ olan $n$ fonksiyon
 $$ W(t) = \det \big[ \mathbf{x}_1(t) \; \cdots \; \mathbf{x}_n(t) \big] . $$
 $C^{n-1}$ sınıfından $y_1, \dots, y_n \colon J \to \mathbb{R}$ olan $n$ fonksiyonun Wronskiyeni şudur:
 $$ W(y_1, \dots, y_n)(t) = \det \begin{bmatrix} y_1(t) & \cdots & y_n(t) \\ y_1'(t) & \cdots & y_n'(t) \\ \vdots & & \vdots \\ y_1^{(n-1)}(t) & \cdots & y_n^{(n-1)}(t) \end{bmatrix} . $$ {#eq:lvar-wronskian-scalar}
+:::
+
+::: lean def:lvar-wronskian
 :::
 
 İkinci biçim, eşlik sisteminin durumları olan $(y_k, y_k', \dots, y_k^{(n-1)})$ vektörleri için birinci biçimdir. İki fonksiyon için $W(y_1, y_2) = y_1 y_2' - y_1' y_2$ olur. $\mathbb{R}^n$ içindeki $n$ vektör için determinant, bu vektörlerin gerdiği kutunun işaretli hacmidir. Yani $W(t)$, $t$ anında çözüm vektörlerinin gerdiği kutunun işaretli hacmidir.
@@ -32,6 +35,9 @@ $$ W(y_1, \dots, y_n)(t) = W(y_1, \dots, y_n)(s) \exp \Big( -\int_s^t p_{n-1}(r)
 İlk ifade, determinantın satır satır türevini alan, Bölüm 4'teki @lem:dep-det lemmasıdır. İkinci ifade için $(y_k, \dots, y_k^{(n-1)})$ vektörleri eşlik sistemini çözer. Eşlik matrisinde köşegenin üstündeki elemanlar $1$'dir ve son satır $(-p_0, \dots, -p_{n-1})$'dir. Bu yüzden sıfırdan farklı tek köşegen elemanı $-p_{n-1}$'dir ve izi $-p_{n-1}$'e eşittir.
 :::
 
+::: lean thm:lvar-abel
+:::
+
 İkinci mertebeden $y'' + p(t) y' + q(t) y = 0$ denklemi için formül şöyle yazılır:
 $$ y_1 y_2' - y_1' y_2 = C \exp\Big( -\int p \Big) , $$ {#eq:lvar-abel-two}
 ve Abel formülü bu biçimde bulmuştur (@exr:lvar-abel-direct). $q$ katsayısı formülde görünmez. Özellikle $p = 0$ ise, örneğin $y'' + q(t) y = 0$ için, iki çözümün Wronskiyeni sabittir.
@@ -42,6 +48,9 @@ $\mathbf{x}_1, \dots, \mathbf{x}_n$, $J$ üzerinde @eq:lvar-homogeneous denklemi
 
 ::: proof
 @eq:lvar-abel içindeki üstel ifadenin sıfırı yoktur, bu yüzden bir $t$ için $W(t) = 0$ olması her yerde $W = 0$ olmasını gerektirir. @thm:lvar-dimension gereğince çözümler ancak ve ancak bir noktadaki değerleri $\mathbb{R}^n$ için bir taban ise, yani $W$ orada sıfır olmuyorsa bir tabandır. $n$. mertebeden bir denklem için bunu eşlik sistemine uygulayın.
+:::
+
+::: lean prop:lvar-wronskian-zero
 :::
 
 ::: example ex:lvar-airy-wronskian (Airy fonksiyonlarının Wronskiyeni)

@@ -1,7 +1,7 @@
 ---
 title: Kullanımlar
 source: content/G1-topology/09-tychonoff/04-tych-uses.md
-source_hash: "8846cb3f"
+source_hash: "8091d5d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Tychonoff teoremi, sonlu problemlerden oluşan bir ailenin yerine tek bir kompak
 Bir $J$ kümesi için, her $j \in J$ için bir kopya olmak üzere ayrık $\{ 0, 1 \}$ uzayının kopyalarının çarpımı olan $\{ 0, 1 \}^J$ uzayına **Cantor küpü** (Cantor cube) denir.
 :::
 
+::: lean def:tych-cantor-cube
+:::
+
 $\{ 0, 1 \}^J$ içindeki bir nokta bir $J \to \{ 0, 1 \}$ fonksiyonudur, yani $J$'nin bir alt kümesinin gösterge fonksiyonudur. Bir temel açık küme, $J$'nin sonlu sayıda noktasındaki değerleri sabitler.
 
 ::: theorem thm:tych-cantor-cube (Cantor küpleri)
 Her Cantor küpü kompakt bir Hausdorff uzayıdır. $\{ 0, 1 \}^{\mathbb{N}}$ küpü, $h(a) = \sum_{k \ge 0} 2 a_k 3^{-(k + 1)}$ dönüşümüyle Cantor kümesi $C$'ye homeomorftur.
+:::
+
+::: lean thm:tych-cantor-cube
 :::
 
 İlk ifade @thm:tych-tychonoff ve @prop:tych-hausdorff-product sonuçlarından çıkar. İkincisi için: @prop:cpt-cantor-digits gereğince $h$, $C$ üzerine birebir örten bir dönüşümdür. $h$ süreklidir, çünkü $a$'nın ilk $n$ koordinatı $h(a)$ değerini $3^{-n}$ hata payıyla belirler. Kompakt bir uzaydan bir Hausdorff uzayı üzerine giden sürekli birebir örten bir dönüşüm homeomorfizmadır (@thm:tcpt-homeomorphism). Ayrıntıları @exr:tych-cantor-set alıştırması istiyor, dönüşümü de @fig:tych-cantor-cube içindeki resim gösteriyor.
@@ -38,6 +44,9 @@ $G$ bir çizge ve $k \ge 1$ olsun. Her sonlu köşe kümesi üzerindeki alt çiz
 
 ::: proof
 $\{ 1, \dots, k \}$ kümesine ayrık topolojiyi verin. Tüm $V \to \{ 1, \dots, k \}$ dönüşümlerinin $X = \{ 1, \dots, k \}^V$ uzayı @thm:tych-tychonoff gereğince kompakttır. Sonlu bir $F$ köşe kümesi için $C_F$, $F$ üzerindeki kısıtlaması $F$ üzerindeki alt çizgenin bir boyaması olan dönüşümlerin kümesi olsun. $c \in C_F$ olup olmadığı yalnızca $v \in F$ olan sonlu sayıdaki $c(v)$ değerine bağlıdır. Bu yüzden $C_F$ temel açık kümelerin bir birleşimidir ve tümleyeni de öyledir: $C_F$ kapalıdır. Boş değildir, çünkü $F$ üzerindeki alt çizgenin bir boyaması, $F$ dışında herhangi değerler verilerek $V$'ye genişletilebilir. Sonlu $F_1, \dots, F_n$ kümeleri için $C_{F_1 \cup \dots \cup F_n} \subseteq C_{F_1} \cap \dots \cap C_{F_n}$ olur, dolayısıyla $C_F$ kümeleri sonlu kesişim özelliğine sahiptir. @thm:tcpt-fip gereğince bir $c$ hepsinin içindedir. Her $uv$ ayrıtı için $c \in C_{\{ u, v \}}$ olması $c(u) \ne c(v)$ verir. Yani $c$, $G$'nin bir $k$-boyamasıdır.
+:::
+
+::: lean thm:tych-de-bruijn-erdos
 :::
 
 @fig:tych-colouring içindeki resim, teoremin uygulandığı bir çizgeyi gösteriyor. Boyaması elle kolayca bulunur, ama sayılamaz çoklukta köşesi olan bir çizge için adım adım bir yöntem yoktur ve işi kompaktlık yapar.

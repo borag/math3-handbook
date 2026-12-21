@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/07-urysohn-tietze/exercises.md
-source_hash: "0ad70074"
+source_hash: "27a30cc1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Sorgenfrey doğrusunun tam regüler olduğunu gösterin. Bunun için bir $[a, b)
 
 ::: exercise exr:ury-lean {level=2 lean=true}
 Lean'de Mathlib ile, normal bir uzayın iki ayrık kapalı kümesinin ayrık açık kümeler içinde yer aldığını, Urysohn lemması `exists_continuous_zero_one_of_isClosed` ile ispatlayın. Bu lemma, birinci küme üzerinde $0$, ikinci küme üzerinde $1$ olan ve değerlerini $[0, 1]$ aralığında alan bir `f : C(X, ℝ)` fonksiyonu verir.
+:::
+
+::: lean exr:ury-lean
 :::
 
 ::: exercise exr:ury-manifold-proof {level=3}

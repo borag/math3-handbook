@@ -26,7 +26,7 @@ Bölüm 5, $\mathbb{F}_q$ cisimlerini ve onların kaydırma yazmaçlarını kurd
 
 ## F8 Model Teorisi ve F12 Matematik Tarihi
 
-Bölüm 11, karakteristiği ve aşkınlık derecesi aynı olan iki cebirsel kapalı cismin izomorf olduğunu ispatladı. F8 Model Teorisi bunu mantığın bir teoremine dönüştürür: verilen bir karakteristikteki cebirsel kapalı cisimlerin teorisi tamdır ve niceleyici eleme özelliğine sahiptir. F2 Mantık ve F3 Küme Teorisi de gerekir. F12 Matematik Tarihi, denklemlerin çözümünü Babil tabletlerinden el-Harezmi, Hayyam ve Cardano üzerinden Abel ve Galois'ya kadar izler. Bölüm 8 ve 9'un notları bu hikâyeyi kısaca anlatır. N5 ve G2 de gerekir.
+Bölüm 11, karakteristiği ve aşkınlık derecesi aynı olan iki cebirsel kapalı cismin izomorf olduğunu ispatladı. F8 Model Teorisi bunu mantığın bir teoremine dönüştürür: verilen bir karakteristikteki cebirsel kapalı cisimlerin teorisi tamdır ve niceleyici eleme özelliğine sahiptir. F2 Mantık ve F3 Kümeler Teorisi de gerekir. F12 Matematik Tarihi, denklemlerin çözümünü Babil tabletlerinden el-Harezmi, Hayyam ve Cardano üzerinden Abel ve Galois'ya kadar izler. Bölüm 8 ve 9'un notları bu hikâyeyi kısaca anlatır. N5 ve G2 de gerekir.
 
 ## Bu kitabın yanında
 

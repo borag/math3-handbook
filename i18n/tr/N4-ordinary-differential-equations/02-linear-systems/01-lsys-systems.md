@@ -1,7 +1,7 @@
 ---
 title: Sistemler ve yüksek mertebeden denklemler
 source: content/N4-ordinary-differential-equations/02-linear-systems/01-lsys-systems.md
-source_hash: "4092f1f2"
+source_hash: "01fa88ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Birinci mertebeden bir diferansiyel denklem sisteminde bir $t$ değişkenine ba�
 $A$ gerçek bir $n \times n$ matrisi olsun ve $\mathbf{b}$, bir $J$ aralığından $\mathbb{R}^n$'ye giden sürekli bir fonksiyon olsun.
 $$ \mathbf{x}'(t) = A\mathbf{x}(t) + \mathbf{b}(t) \qquad (t \in J) $$ {#eq:lsys-system}
 sistemine **sabit katsayılı doğrusal sistem** (linear system with constant coefficients) denir. Çözüm, her $t \in J$ için @eq:lsys-system denklemini sağlayan, türevlenebilir bir $\mathbf{x} \colon J \to \mathbb{R}^n$ fonksiyonudur. $\mathbf{b} = \mathbf{0}$ ise sistem homojendir ve $\mathbf{b}$ zorlama terimidir.
+:::
+
+::: lean def:lsys-linear-system
 :::
 
 Doğrusallıktan iki sonuç çıkar. $\mathbf{x}' = A\mathbf{x}$ homojen sisteminin çözümleri bir vektör uzayı oluşturur, çünkü çözümlerin bir $c\mathbf{x} + d\mathbf{y}$ bileşimi yine bir çözümdür. $\mathbf{x}_p$, @eq:lsys-system denkleminin bir çözümüyse, @eq:lsys-system denkleminin çözümleri tam olarak, $\mathbf{y}$ homojen sistemin bir çözümü olmak üzere $\mathbf{x}_p + \mathbf{y}$ fonksiyonlarıdır: @eq:lsys-system denkleminin iki çözümünün farkı $\mathbf{y}' = A\mathbf{y}$ denklemini çözer. Böylece iş iki parçaya ayrılır: homojen sistem ve bir özel çözüm. Bu, N1'de bir doğrusal denklem için yapılan ayrımın aynısıdır.

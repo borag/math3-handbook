@@ -1,7 +1,7 @@
 ---
 title: Doğrusallaştırma
 source: content/N4-ordinary-differential-equations/09-linearization/02-lzn-linearization.md
-source_hash: "3c4aa47b"
+source_hash: "e4bfc0e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Böylece $\mathbf{x} = \mathbf{p} + \mathbf{y}$, @eq:lzn-system denklemini ancak
 $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ sisteminin bir denge noktası olsun ve $\mathbf{f}$, $C^1$ sınıfından olsun. Şu doğrusal sisteme
 $$ \mathbf{y}' = A \mathbf{y} , \qquad A = D\mathbf{f}(\mathbf{p}) , $$ {#eq:lzn-linear}
 sistemin $\mathbf{p}$ noktasındaki **doğrusallaştırma**sı (linearization) denir.
+:::
+
+::: lean def:lzn-linearization
 :::
 
 Düzlemde doğrusallaştırmanın türü, @thm:lsys-classification ile $A$'nın izinden ve determinantından çıkar. Bölümün geri kalanı, bu türün $\mathbf{p}$ yakınında doğrusal olmayan sistemin de türü olup olmadığını sorar.

@@ -1,7 +1,7 @@
 ---
 title: Gradyan ve Hamilton sistemleri
 source: content/N4-ordinary-differential-equations/10-lyapunov/06-lyap-gradient-hamiltonian.md
-source_hash: "6b585581"
+source_hash: "43ae6cab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $V \colon W \to \mathbb{R}$, $W \subseteq \mathbb{R}^n$ açık kümesinde $C^2$ sınıfından olsun.
 $$ \mathbf{x}' = -\nabla V(\mathbf{x}) $$ {#eq:lyap-gradient}
 sistemine $V$'nin **gradyan sistemi** (gradient system) denir.
+:::
+
+::: lean def:lyap-gradient-system
 :::
 
 $-\nabla V$ alanı $C^1$ sınıfındandır, bu yüzden çözümler vardır ve tektir. Denge noktaları, [[gradient|gradyan]]ın sıfır olduğu kritik noktalardır, yani $V$'nin kritik noktalarıdır. @eq:lyap-vdot gereğince şu eşitlik geçerlidir:
@@ -34,6 +37,9 @@ $\mathbf{x}' = -\nabla V(\mathbf{x})$, $W$ üzerinde bir gradyan sistemi olsun.
 2. $W$ içinde $\mathbf{p}$ merkezli bir $B_r$ yuvarı seçin. Bu yuvar üzerinde $\mathbf{x} \ne \mathbf{p}$ için $V(\mathbf{x}) > V(\mathbf{p})$ ve $\nabla V(\mathbf{x}) \ne \mathbf{0}$ olsun. O zaman @eq:lyap-gradient-vdot gereğince $V - V(\mathbf{p})$, $B_r$ üzerinde $\mathbf{p}$ noktasında kesin bir Lyapunov fonksiyonudur. @thm:lyap-asymptotic uygulanır.
 
 3. $\mathbf{x}(t)$, $K$ kompakt kümesinde kalsın. @thm:lyap-lasalle ispatındaki gibi, $V(\mathbf{x}(t))$ bir $L$ limitine azalır, $\omega(\boldsymbol{\xi})$ üzerinde $V = L$ olur ve $\omega(\boldsymbol{\xi})$ değişmez olduğundan (@lem:lyap-limit-set) $\omega(\boldsymbol{\xi})$'nin her noktasında $\dot V = 0$ olur. @eq:lyap-gradient-vdot gereğince orada $\nabla V = \mathbf{0}$ olur.
+:::
+
+::: lean prop:lyap-gradient
 :::
 
 Bir $\mathbf{p}$ denge noktasındaki doğrusallaştırma $A = -D^2 V(\mathbf{p})$'dir, yani $V$'nin [[hessian-matrix|Hesse matrisi]]nin eksilisidir. Bu matris simetriktir (@prop:hessian-symmetric), bu yüzden özdeğerleri gerçektir. Dolayısıyla bir gradyan sisteminde, Hesse matrisinin tersinir olduğu bir denge noktasının yakınında spiral ve merkez bulunmaz. Hesse matrisi pozitif tanımlı olduğunda $\mathbf{p}$ kesin bir yerel minimumdur (@thm:second-derivative-test-rn) ve $A$'nın tüm özdeğerleri negatiftir.
@@ -62,6 +68,9 @@ $$ \mathbf{x}' = J \nabla H(\mathbf{x}) , \qquad \text{yani} \qquad \mathbf{u}' 
 sistemine $H$'nin **Hamilton sistemi** (Hamiltonian system) denir. $H$ fonksiyonu onun Hamiltoniyenidir.
 :::
 
+::: lean def:lyap-hamiltonian
+:::
+
 $x_1' = x_2$, $x_2' = -\sin x_1$ sarkacı, $m = 1$ ile $H = \frac12 x_2^2 + 1 - \cos x_1$ enerjisinin Hamilton sistemidir. Düzlemde $J \nabla H$, gradyanın dik açıyla döndürülmüş hâlidir, bu yüzden alan $H$'nin düzey eğrilerine teğettir.
 
 ::: proposition prop:lyap-hamiltonian (Hamilton sisteminin özellikleri)
@@ -77,6 +86,9 @@ $\mathbf{x}' = J \nabla H(\mathbf{x})$, $W$ üzerinde bir Hamilton sistemi olsun
 2. Bir yerel ekstremumda $\nabla H(\mathbf{p}) = \mathbf{0}$ olur, bu yüzden $\mathbf{p}$ bir denge noktasıdır. $\mathbf{p}$ kesin bir yerel minimum olsun. $\mathbf{p}$ merkezli bir $B_r$ yuvarı üzerinde $H - H(\mathbf{p})$ fonksiyonu $\mathbf{p}$ dışında pozitiftir ve çözümler boyunca türevi $0$'dır. Yani bir Lyapunov fonksiyonudur ve @thm:lyap-stability gereğince $\mathbf{p}$ kararlıdır. Kesin bir maksimum için, o da çözümler boyunca sabit olan $H(\mathbf{p}) - H$ kullanın.
 
 $\mathbf{p}$'nin asimptotik kararlı olduğunu, $B_\eta$ içinden başlayan her çözümün $\mathbf{p}$'ye yakınsadığını varsayalım. $\boldsymbol{\xi} \in B_\eta$ için $H(\boldsymbol{\xi}) = H(\varphi_t(\boldsymbol{\xi})) \to H(\mathbf{p})$ olur, yani $H(\boldsymbol{\xi}) = H(\mathbf{p})$ olur. $\mathbf{p}$'ye yakın $\boldsymbol{\xi} \ne \mathbf{p}$ için bu, kesin ekstremumla çelişir.
+:::
+
+::: lean prop:lyap-hamiltonian
 :::
 
 Önerme, doğrusallaştırmadan daha fazlasını söyler. Bir denge noktasında doğrusallaştırma $A = J \, D^2 H(\mathbf{p})$'dir. $m = 1$ için izi $0$'dır, bu yüzden özdeğerleri $\pm \lambda$ biçimindedir ve $\lambda$ gerçek ya da saf sanaldır. Hesse matrisi tanımlı olduğunda özdeğerler saf sanaldır ve doğrusallaştırma karar vermez (Kısım 10.1). $J \nabla H$'nin diverjansı da $0$'dır, bu yüzden @thm:dep-liouville gereğince her zaman-$t$ dönüşümünün türevinin determinantı $1$'dir: akış alanı korur.

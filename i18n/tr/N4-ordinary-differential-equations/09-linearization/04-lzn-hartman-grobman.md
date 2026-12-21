@@ -1,7 +1,7 @@
 ---
 title: Hartman-Grobman teoremi
 source: content/N4-ordinary-differential-equations/09-linearization/04-lzn-hartman-grobman.md
-source_hash: "abf1e948"
+source_hash: "a99fe6e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:lzn-hyperbolic (Hiperbolik denge noktası)
 @eq:lzn-system sisteminin bir $\mathbf{p}$ denge noktası için $D\mathbf{f}(\mathbf{p})$'nin hiçbir özdeğerinin gerçek kısmı $0$ değilse $\mathbf{p}$'ye **hiperbolik denge noktası** (hyperbolic equilibrium) denir.
+:::
+
+::: lean def:lzn-hyperbolic
 :::
 
 Yani düzlemde eyerler, düğümler ve odaklar hiperboliktir; merkezler ve sıfır özdeğeri bulunan denge noktaları hiperbolik değildir. $A = D\mathbf{f}(\mathbf{p})$ hiperbolik olsun. *Kararlı alt uzay* $E^s$, gerçek kısmı negatif olan özdeğerlerin genelleştirilmiş özuzaylarının (@def:jor-generalized-eigenspace) toplamıdır. *Kararsız alt uzay* $E^u$ ise gerçek kısmı pozitif olanların toplamıdır. Bir karmaşık özdeğer çifti için genelleştirilmiş özvektörlerin gerçek ve sanal kısımları alınır, böylece ikisi de gerçek alt uzaylardır. @thm:jor-decomposition gereğince bunlar $A$ altında değişmezdir ve
@@ -26,6 +29,9 @@ $E^s$ üzerinde $A$'nın bütün özdeğerlerinin gerçek kısmı negatiftir, bu
 $\varphi_t$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin akışı, $\psi_t$ ise $\mathbf{y}' = \mathbf{g}(\mathbf{y})$ denkleminin akışı olsun; denge noktaları $\mathbf{p}$ ve $\mathbf{q}$ olsun. $\mathbf{p}$ ve $\mathbf{q}$ yakınında bir **topolojik eşleniklik** (topological conjugacy), $\mathbf{p}$'nin açık bir $U$ komşuluğu ile $\mathbf{q}$'nun açık bir $V$ komşuluğu arasında, $\mathbf{h}(\mathbf{p}) = \mathbf{q}$ olan bir $\mathbf{h} \colon U \to V$ homeomorfizmasıdır ve şu koşulu sağlar:
 $$ \mathbf{h}(\varphi_t(\mathbf{x})) = \psi_t(\mathbf{h}(\mathbf{x})) $$ {#eq:lzn-conjugacy}
 Bu koşul, $0$ ile $t$ arasındaki her $s$ için $\varphi_s(\mathbf{x}) \in U$ olacak biçimdeki bütün $\mathbf{x} \in U$ ve $t$ için geçerlidir. Bu durumda iki denge noktası **topolojik eşlenik**tir.
+:::
+
+::: lean def:lzn-conjugate
 :::
 
 Koşul, $\mathbf{h}$'nin $U$ içindeki her yörünge parçasını $V$ içindeki bir yörünge parçasına, aynı zamanlarla götürdüğünü söyler. Yani $\mathbf{h}$ denge noktalarını denge noktalarına, periyodik yörüngeleri periyodik yörüngelere, $U$ içinde $\mathbf{p}$'ye yakınsayan bir çözümü de $\mathbf{q}$'ya yakınsayan bir çözüme götürür. Bir boyutta eşleniklik açıkça yazılabilir.

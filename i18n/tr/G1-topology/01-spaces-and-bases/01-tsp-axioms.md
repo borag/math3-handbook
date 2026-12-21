@@ -1,7 +1,7 @@
 ---
 title: Aksiyom olarak açık kümeler
 source: content/G1-topology/01-spaces-and-bases/01-tsp-axioms.md
-source_hash: "673165f5"
+source_hash: "39aa6452"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $X$ bir küme olsun. $X$ üzerinde bir **topoloji** (topology), $X$'in alt küme
 3. $\mathcal{T}$'nin iki üyesinin kesişimi $\mathcal{T}$ içindedir.
 
 Bir $(X, \mathcal{T})$ ikilisine **topolojik uzay** (topological space), $\mathcal{T}$'nin üyelerine de uzayın **açık küme**leri (open sets) denir.
+:::
+
+::: lean def:tsp-topology
 :::
 
 Tümevarımla, madde 3 sonlu sayıda açık kümenin kesişimini de verir. Topoloji açık olduğunda uzay için $X$ yazarız. @thm:mtop-open-set-algebra gereğince bir metrik uzayın açık kümeleri bir topoloji oluşturur: metriğin topolojisi. $\mathbb{R}$ üzerinde bu, standart topolojidir. Madde 3 sonsuz ailelere genişlemez: $\mathbb{R}$'de $(-1/n, 1/n)$ açık aralıklarının kesişimi $\{0\}$'dır ve bu küme açık değildir.

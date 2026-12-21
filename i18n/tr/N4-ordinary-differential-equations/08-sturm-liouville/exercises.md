@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/exercises.md
-source_hash: "6ac62e76"
+source_hash: "760652c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -97,6 +97,9 @@ $y(0) = y(2\pi)$ ve $y'(0) = y'(2\pi)$ ile $[0, 2\pi]$ üzerinde $-y'' = \lambda
 
 ::: exercise exr:strm-lean {level=2 lean=true}
 $y = \sin(n \pi t)$ fonksiyonu, Dirichlet koşullarıyla $[0, 1]$ üzerinde $-y'' = \lambda y$ denkleminin bir özfonksiyonudur. Lean'de `HasDerivAt` ile türevinin $n\pi \cos(n \pi t)$ olduğunu, $n\pi \cos(n\pi t)$ fonksiyonunun türevinin $-(n\pi)^2 \sin(n\pi t)$ olduğunu ve bir $n$ doğal sayısı için $\sin(n\pi \cdot 0) = \sin(n \pi \cdot 1) = 0$ olduğunu ispatlayın.
+:::
+
+::: lean exr:strm-lean
 :::
 
 ::: exercise exr:strm-picone {level=3}

@@ -1,0 +1,8 @@
+# The labels of figs/F5/f5-pnp-hierarchy.py in Turkish.
+'input $u$': 'girdi $u$'
+'write $z(u)$': '$z(u)$ yazın'
+'$D$: is $z(u) \in \mathrm{BH}_2$?': '$D$: $z(u) \in \mathrm{BH}_2$ mi?'
+'Loop: never halt': 'Döngü: hiç durma'
+'halt': 'dur'
+'at the code $u$ of $N$, on $1$: $z(u) \in \mathrm{BH}_2$, so $N$ halts on $u$, but $N$ loops': '$N$''nin $u$ kodunda, $1$ ise: $z(u) \in \mathrm{BH}_2$, yani $N$ $u$''da durur, ama döngüde'
+'on $0$: $N$ halts within $p(|u|) < 2^{|u|}$ steps, so $z(u) \in \mathrm{BH}_2$, but $D$ said no': '$0$ ise: $N$, $p(|u|) < 2^{|u|}$ adımda durur, yani $z(u) \in \mathrm{BH}_2$, ama $D$ hayır dedi'

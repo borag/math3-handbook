@@ -1,0 +1,4 @@
+# The labels of figs/F5/f5-ginc-halting-to-theory.py in Turkish.
+'list the theorems of T': 'teoremleri listele'
+'$\mathsf{Q} \vdash \kappa(\bar{e}) \text{ for each } e \in K$': '$\text{her } e \in K \text{ için } \mathsf{Q} \vdash \kappa(\bar{e})$'
+'$\text{always? then } K \text{ is decidable}$': '$\text{hep mi? } K \text{ karar verilebilir}$'

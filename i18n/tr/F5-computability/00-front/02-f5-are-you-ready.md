@@ -1,14 +1,14 @@
 ---
 title: Hazır mısınız?
 source: content/F5-computability/00-front/02-f5-are-you-ready.md
-source_hash: "adc25765"
+source_hash: "23179200"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bu test, bu kitabın F1 İspatlar ve F2 Mantık kitaplarından kullandığı becerileri denetler. 15 soru içerir. Soruları kalemle çözün, bilgisayar kullanmayın. Çoğu kişi için yaklaşık 45 dakika yeterlidir. Cevaplar kitabın sonunda, @sec:f5-answers içinde yer alır ve her cevap, beceriyi öğreten kısmı belirtir.
 
-12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yanlış yaptıysanız, bu kitapta o beceriyi isteyen bölüme geçmeden önce cevabın belirttiği kısmı okuyun. 1 ile 5 arasındaki sorular Bölüm 1'den itibaren gerekir. 6 ve 7. sorular Bölüm 7 ve 14 için gerekir. 8 ile 10 arasındaki sorular Bölüm 7 ile 9 arası için gerekir. 11 ile 15 arasındaki sorular Bölüm 9, 10 ve 13 için gerekir.
+12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yanlış yaptıysanız, bu kitapta o beceriyi isteyen bölüme geçmeden önce cevabın belirttiği kısmı okuyun. 1 ile 5 arasındaki sorular Bölüm 1'den itibaren gerekir. 6 ve 7. sorular Bölüm 1 ve 14 için gerekir. 8 ile 10 arasındaki sorular Bölüm 7 ile 9 arası için gerekir. 11 ile 15 arasındaki sorular Bölüm 9, 10 ve 13 için, 12 ve 13. sorular ayrıca Bölüm 1 ve 3 için gerekir.
 
 ## Tümevarım, özyineleme ve sayma
 

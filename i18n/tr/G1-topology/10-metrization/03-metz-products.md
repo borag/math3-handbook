@@ -1,7 +1,7 @@
 ---
 title: Metriklenebilir uzayların çarpımları
 source: content/G1-topology/10-metrization/03-metz-products.md
-source_hash: "1b6d7a26"
+source_hash: "9824e403"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Serinin terimleri en çok $2^{-n}$ olduğu için seri yakınsar ve $D(x, y) \le 
 $D$'nin her yuvarı, merkezini içeren bir temel açık küme içerir. $r > 0$ olsun ve $2^{1 - N} < r/2$ olacak biçimde $N$ seçelim. $y$, her $n < N$ için $d_n(x_n, y_n) < r/4$ koşulunu sağlasın. $n < N$ olan terimlerin toplamı $(r/4) \sum_n 2^{-n} = r/2$'den küçüktür. $n \ge N$ olan terimlerin toplamı da en çok $\sum_{n \ge N} 2^{-n} = 2^{1 - N} < r/2$ olur. Böylece $D(x, y) < r$ elde edilir. Bu $y$'lerin kümesi $x$'i içeren bir temel açık kümedir. $D$'nin her açık yuvarı, kendi noktalarını merkez alan yuvarların birleşimidir. Bu yüzden $D$'nin her açık kümesi çarpım topolojisinde açıktır.
 
 Her temel açık küme, her noktası için o noktayı merkez alan bir $D$ yuvarı içerir. $x \in \prod_n U_n$ olsun; burada $U_n$ açıktır ve sonlu bir $F$ kümesinin dışındaki $n$ için $U_n = X_n$ geçerlidir. $n \in F$ için $B_{d_n}(x_n, \varepsilon_n) \subseteq U_n$ olacak biçimde $0 < \varepsilon_n < 1$ seçelim ve $r$, $n \in F$ olan $2^{-n} \varepsilon_n$ sayılarının en küçüğü olsun. $D(x, y) < r$ ise $n \in F$ için $2^{-n} \min(d_n(x_n, y_n), 1) < 2^{-n} \varepsilon_n$ olur. $\varepsilon_n < 1$ olduğundan bu, $d_n(x_n, y_n) < \varepsilon_n$ verir, yani $y_n \in U_n$ olur. Böylece $B_D(x, r) \subseteq \prod_n U_n$ bulunur.
+:::
+
+::: lean thm:metz-countable-product
 :::
 
 @fig:metz-weights içindeki resim ağırlıkları gösteriyor. İlk birçok koordinatı aynı olan noktalar, sonraki koordinatları ne olursa olsun $D$'ye göre yakındır. Bu, çarpım topolojisinin bir metrik aracılığıyla görünüşüdür: bir temel açık küme sonlu sayıda koordinatı kısıtlar.

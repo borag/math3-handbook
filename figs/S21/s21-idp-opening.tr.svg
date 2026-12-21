@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.61pt" height="155.96pt" viewBox="0 0 239.61 155.96">
 <!-- figure s21-idp-opening from figs/S21/s21-idp-opening.py, function opening; fig:idp-opening -->
-<metadata id="m3-figure">{"name": "s21-idp-opening", "source": "figs/S21/s21-idp-opening.py", "function": "opening", "labels": ["fig:idp-opening"], "sha256": "a57c276cc63c5c962c9e767083a923ea03d30b1b9210549f17f4f4eee0edcc7c", "alt": "A graph against the number of rolls n, from 1 to 30. The upper dots, for one six with one die, rise fast and pass one half at n equal to 4. The lower dots, for a double six with two dice, rise slowly and pass the dashed line at one half only at n equal to 25. The dots for n equal to 4 and n equal to 24 are marked."}</metadata>
+<metadata id="m3-figure">{"name": "s21-idp-opening", "source": "figs/S21/s21-idp-opening.py", "function": "opening", "labels": ["fig:idp-opening"], "sha256": "1e0f6004564634095e3e33e0cab5d52c8dc82f9277a835e7a15e9cd49b7b79f6", "alt": "A graph against the number of rolls n, from 1 to 30. The upper dots, for one six with one die, rise fast and pass one half at n equal to 4. The lower dots, for a double six with two dice, rise slowly and pass the dashed line at one half only at n equal to 25. The dots for n equal to 4 and n equal to 24 are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,29 +210,29 @@
 <use xlink:href="#glyph-1-1" x="193.549" y="83.852"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="162.222" y="15.385"/>
-<use xlink:href="#glyph-3-1" x="164.737" y="15.385"/>
-<use xlink:href="#glyph-3-2" x="168.293" y="15.385"/>
+<use xlink:href="#glyph-3-0" x="160.609" y="16.998"/>
+<use xlink:href="#glyph-3-1" x="163.124" y="16.998"/>
+<use xlink:href="#glyph-3-2" x="166.681" y="16.998"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="174.357" y="15.385"/>
-<use xlink:href="#glyph-3-4" x="177.731" y="15.385"/>
-<use xlink:href="#glyph-3-5" x="181.367" y="15.385"/>
+<use xlink:href="#glyph-3-3" x="172.744" y="16.998"/>
+<use xlink:href="#glyph-3-4" x="176.118" y="16.998"/>
+<use xlink:href="#glyph-3-5" x="179.754" y="16.998"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="184.271" y="15.385"/>
-<use xlink:href="#glyph-3-4" x="188.298" y="15.385"/>
+<use xlink:href="#glyph-3-6" x="182.659" y="16.998"/>
+<use xlink:href="#glyph-3-4" x="186.685" y="16.998"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="193.916" y="15.385"/>
-<use xlink:href="#glyph-3-8" x="197.838" y="15.385"/>
-<use xlink:href="#glyph-3-5" x="199.995" y="15.385"/>
+<use xlink:href="#glyph-3-7" x="192.303" y="16.998"/>
+<use xlink:href="#glyph-3-8" x="196.225" y="16.998"/>
+<use xlink:href="#glyph-3-5" x="198.382" y="16.998"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="204.944" y="15.385"/>
-<use xlink:href="#glyph-3-9" x="208.581" y="15.385"/>
-<use xlink:href="#glyph-3-0" x="210.681" y="15.385"/>
-<use xlink:href="#glyph-3-10" x="213.196" y="15.385"/>
+<use xlink:href="#glyph-3-4" x="203.331" y="16.998"/>
+<use xlink:href="#glyph-3-9" x="206.968" y="16.998"/>
+<use xlink:href="#glyph-3-0" x="209.068" y="16.998"/>
+<use xlink:href="#glyph-3-10" x="211.583" y="16.998"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-8" x="130.586" y="103.966"/>

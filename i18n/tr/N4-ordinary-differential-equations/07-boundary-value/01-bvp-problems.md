@@ -1,7 +1,7 @@
 ---
 title: İki noktalı problemler
 source: content/N4-ordinary-differential-equations/07-boundary-value/01-bvp-problems.md
-source_hash: "9d622f8b"
+source_hash: "4a645e10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,10 +36,16 @@ $$ L y = y'' + p(t) y' + q(t) y = g(t) , \qquad a \le t \le b , $$ {#eq:bvp-line
 denklemi ile $B_1 y = \gamma_1$ ve $B_2 y = \gamma_2$ koşullarından oluşan probleme doğrusal bir **sınır değer problemi** (boundary value problem) denir. Burada $\gamma_1, \gamma_2$ sayılardır, her $B_j$, $y(a)$, $y'(a)$, $y(b)$, $y'(b)$ dört değerinin doğrusal bir formudur ve $B_1$, $B_2$ doğrusal bağımsızdır. Çözüm, $[a, b]$ üzerinde $C^2$ sınıfından olan ve denklemi ile iki koşulu da sağlayan bir $y$ fonksiyonudur. $g = 0$ ve $\gamma_1 = \gamma_2 = 0$ ise problem homojendir. Doğrusal olmayan bir sınır değer problemi, denklemin yerine $y'' = f(t, y, y')$ koyar.
 :::
 
+::: lean def:bvp-problem
+:::
+
 ::: definition def:bvp-separated (Ayrık sınır koşulları)
 Bir sınır değer probleminin koşullarından birincisi yalnızca $a$ ucunu, ikincisi yalnızca $b$ ucunu içeriyorsa, yani koşullar
 $$ \alpha_0 \, y(a) + \alpha_1 \, y'(a) = \gamma_a , \qquad \beta_0 \, y(b) + \beta_1 \, y'(b) = \gamma_b , $$ {#eq:bvp-separated}
 biçimindeyse ($(\alpha_0, \alpha_1) \ne (0, 0)$ ve $(\beta_0, \beta_1) \ne (0, 0)$ olmak üzere), bunlara **ayrık sınır koşulları** (separated boundary conditions) denir. $\alpha_1 = \beta_1 = 0$ ise uçlardaki değerleri belirleyen Dirichlet koşulları, $\alpha_0 = \beta_0 = 0$ ise eğimleri belirleyen Neumann koşulları olur.
+:::
+
+::: lean def:bvp-separated
 :::
 
 İki katsayısı da sıfırdan farklı olan diğer ayrık koşullara çoğunlukla Robin koşulları denir. Çubukta $h > 0$ olmak üzere $u'(1) + h u(1) = 0$ koşulu, ucun havaya sıcaklığıyla orantılı bir hızla ısı verdiğini söyler. $y(a) = y(b)$ ve $y'(a) = y'(b)$ periyodik koşulları ayrık değildir, çünkü her biri iki ucu da içerir. Bunlar, $a$ ile $b$'nin aynı nokta olduğu bir halkayı betimler.

@@ -1,0 +1,4 @@
+# The labels of figs/F7/f7-indt-acc.py in Turkish.
+'a node $n$ is $\mathrm{Acc.intro}\,n\,h$': '$n$ düğümü: $\mathrm{Acc.intro}\,n\,h$'
+'with one branch $h\,m\,p$ for each $m < n$': 'her $m < n$ için bir $h\,m\,p$ dalı'
+'a leaf $0$ has no branch': '$0$ yaprağının dalı yok'

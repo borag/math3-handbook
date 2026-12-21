@@ -1,0 +1,5 @@
+# The labels of figs/C4/c4-qnwt-opening.py in Turkish.
+'$\text{gradient descent}$': '$\text{gradyan inişi}$'
+'(a)~the two paths': '(a)~iki yol'
+'(b)~$\lVert \nabla f(x_k) \rVert$ against $k$': '(b)~$k$''ye göre $\lVert \nabla f(x_k) \rVert$'
+'$\text{Newton}$': '$\text{Newton}$'

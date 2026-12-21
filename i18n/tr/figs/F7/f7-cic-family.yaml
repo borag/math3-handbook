@@ -1,0 +1,10 @@
+# The labels of figs/F7/f7-cic-family.py in Turkish.
+'calculus of constructions': 'yapılar hesabı'
+'Coquand and Huet 1988': 'Coquand ve Huet 1988'
+'calculus of inductive constructions': 'tümevarımsal yapılar hesabı'
+'Coquand and Paulin 1990': 'Coquand ve Paulin 1990'
+'Coq': 'Coq'
+'cumulative universes, fix with a guard': 'kümülatif evrenler, korumalı fix'
+'Lean': 'Lean'
+'no cumulativity, recursors, proof irrelevance': 'kümülatifsiz, özyineleyici, ispat ilgisizliği'
+'inductive types, universes, global environment': 'tümevarımsal tipler, evrenler, global ortam'

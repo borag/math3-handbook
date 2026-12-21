@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/01-spaces-and-bases/exercises.md
-source_hash: "bc65c703"
+source_hash: "65da3043"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -102,4 +102,7 @@ Hausdorff, bir $X$ kümesinin her $x$ noktasına, komşuluklar adını verdiği 
 
 ::: exercise exr:tsp-lean {level=2 lean=true}
 Mathlib'de `IsOpen s`, `s` kümesinin açık olduğunu söyler, `nhds x`, `x` noktasının komşuluklarının ailesidir ve `closure s` kapanıştır. Bir kümenin, ancak ve ancak her noktasının bir komşuluğu ise açık olduğunu ve $\overline{A \cup B} = \overline{A} \cup \overline{B}$ olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:tsp-lean
 :::

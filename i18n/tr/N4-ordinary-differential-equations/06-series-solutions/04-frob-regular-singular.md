@@ -1,7 +1,7 @@
 ---
 title: Düzgün tekil noktalar
 source: content/N4-ordinary-differential-equations/06-series-solutions/04-frob-regular-singular.md
-source_hash: "6fd627c7"
+source_hash: "a1b25497"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Burada $\tilde p = t p$ ve $\tilde q = t^2 q$ analitiktir. Sabit $\tilde p$ ve $
 
 ::: definition def:frob-regular-singular (Düzgün ve düzgün olmayan tekil noktalar)
 $y'' + p(t) y' + q(t) y = 0$ denkleminin bir $t_0$ tekil noktasında $(t - t_0) p(t)$ ve $(t - t_0)^2 q(t)$ fonksiyonları analitikse, $t_0$ noktasına bir **düzgün tekil nokta** (regular singular point) denir. Düzgün olmayan bir tekil noktaya **düzgün olmayan tekil nokta** (irregular singular point) denir.
+:::
+
+::: lean def:frob-regular-singular
 :::
 
 $t_0 \ne 0$ olan bir düzgün tekil nokta için değişkeni $s = t - t_0$ ile kaydırır ve $s$ cinsinden @eq:frob-regular-form denklemini kullanırız. Bundan sonra nokta $0$'dır ve tilde işaretlerini bırakırız: bundan böyle $p$ ve $q$, @eq:frob-regular-form denkleminin analitik katsayılarını gösterir:
@@ -41,6 +44,9 @@ $k = 0$ için toplam boştur ve $a_0 \ne 0$ olduğundan $F(r) = 0$ olması gerek
 
 ::: definition def:frob-indicial (İndis denklemi)
 $p_0 = p(0)$ ve $q_0 = q(0)$ olmak üzere $F(r) = r(r - 1) + p_0 r + q_0 = 0$ ikinci dereceden denklemine @eq:frob-regular denkleminin $0$ noktasındaki **indis denklemi** (indicial equation) denir. Kökleri, $0$ noktasındaki üslerdir.
+:::
+
+::: lean def:frob-indicial
 :::
 
 @eq:frob-regular denkleminin indis denklemi, katsayıları $0$ noktasındaki değerlerinde dondurulmuş $t^2 y'' + p_0 t y' + q_0 y = 0$ Euler-Cauchy denkleminin @eq:lvar-indicial denklemidir. Dolayısıyla üsler, @eq:frob-regular denkleminin $0$ yakınında benzediği Euler-Cauchy denkleminin kuvvetlerini verir. Köklerin toplamı $1 - p_0$, çarpımı $q_0$'dır.

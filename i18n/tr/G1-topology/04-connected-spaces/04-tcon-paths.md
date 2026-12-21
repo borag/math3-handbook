@@ -1,7 +1,7 @@
 ---
 title: Yollar
 source: content/G1-topology/04-connected-spaces/04-tcon-paths.md
-source_hash: "71ad54a2"
+source_hash: "e5d14367"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ $X$ topolojik uzayında bir yol, $\gamma \colon [0, 1] \to X$ biçiminde sürekl
 $X$ topolojik uzayının herhangi iki noktası $X$ içindeki bir yolla birleştiriliyorsa $X$ uzayına **yol bağlantılı** (path-connected) denir.
 :::
 
+::: lean def:tcon-path-connected
+:::
+
 $\mathbb{R}^n$ içindeki her dışbükey alt küme, doğru parçalarıyla yol bağlantılıdır. Açık kümeleri $\varnothing$, $\{ 1 \}$ ve $\{ 0, 1 \}$ olan $\{ 0, 1 \}$ Sierpiński uzayı yol bağlantılıdır. $\gamma(0) = 0$ ve $t > 0$ için $\gamma(t) = 1$ ile verilen $\gamma$ dönüşümü süreklidir, çünkü $\gamma^{-1}(\{ 1 \}) = (0, 1]$ kümesi $[0, 1]$ içinde açıktır.
 
 ::: definition def:tcon-path-component (Yol bileşeni)
 $X$ bir topolojik uzay olsun. $x, y \in X$ için, $X$ içinde $x$ noktasını $y$ noktasına bağlayan bir yol varsa $x \simeq y$ yazın. Bu bağıntının her sınıfına $X$'in bir **yol bileşeni** (path component) denir.
+:::
+
+::: lean def:tcon-path-component
 :::
 
 Bu bağıntı bir denklik bağıntısıdır (@exr:tcon-path-relation). Sabit bir yol $x$ noktasını $x$ noktasına bağlar, $t \mapsto \gamma(1 - t)$ yolu $\gamma$ boyunca geri döner ve bir uç noktası ortak olan iki yol, yapıştırma lemmasıyla (@thm:tmap-pasting) birleşir.
@@ -28,6 +34,9 @@ Bu bağıntı bir denklik bağıntısıdır (@exr:tcon-path-relation). Sabit bir
 
 ::: proof
 Madde 1 için $X$ yol bağlantılı ve boş olmayan bir uzay olsun ve $a \in X$ seçelim. Her $x \in X$ için $a$ noktasını $x$ noktasına bağlayan bir $\gamma_x$ yolu vardır. $[0, 1]$ bağlantılı olduğundan, @thm:tcon-image gereğince bu yolun görüntüsü bağlantılıdır. Bütün bu görüntüler $a$ noktasını içerir ve birleşimleri $X$ uzayıdır. Dolayısıyla @thm:tcon-union gereğince $X$ bağlantılıdır. Bir yol bileşeni yol bağlantılı olduğundan madde 2 buradan çıkar. Madde 3 için $\gamma$, $X$ içinde $x$ noktasını $y$ noktasına bağlıyorsa $f \circ \gamma$ yolu $f(x)$ noktasını $f(y)$ noktasına bağlar.
+:::
+
+::: lean thm:tcon-paths
 :::
 
 Madde 1'in tersi bozulur. @fig:tcon-opening içindeki topoloğun sinüs eğrisi bağlantılıdır ama yol bağlantılı değildir (@prop:mcon-sine-curve). Yol bileşenleri $G$ grafiği ve $J$ doğru parçasıdır; tek bileşeni ise bütün uzaydır. $G$ yol bileşeni kapalı değildir. Demek ki bileşenlerin aksine yol bileşenlerinin kapalı olması gerekmez.

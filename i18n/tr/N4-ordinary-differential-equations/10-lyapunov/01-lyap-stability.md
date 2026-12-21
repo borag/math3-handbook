@@ -1,7 +1,7 @@
 ---
 title: Kararlı ve kararsız denge noktaları
 source: content/N4-ordinary-differential-equations/10-lyapunov/01-lyap-stability.md
-source_hash: "6fb3f28d"
+source_hash: "4b6ec4df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ \lVert \varphi_t(\boldsymbol{\xi}) - \mathbf{p} \rVert < \varepsilon \qquad \
 Kararlı olmayan bir denge noktasına **kararsız denge noktası** (unstable equilibrium) denir.
 :::
 
+::: lean def:lyap-stable
+:::
+
 Bazı kitaplar “Lyapunov anlamında kararlı” der. Tanım, küçük olsun büyük olsun her $\varepsilon$ için bir $\delta$ ister. Tanımı küçük $\varepsilon$ değerleri için kontrol etmek yeter, çünkü $\varepsilon$ için çalışan bir $\delta$ daha büyük her $\varepsilon$ için de çalışır. Kararsız olmak, bunun değillemesidir: öyle bir $\varepsilon > 0$ vardır ki her $B_\delta$ yuvarı, çözümü bir $t \ge 0$ anında $B_\varepsilon$ dışına çıkan ya da var olmayı bırakan bir nokta içerir. Diğer bütün çözümler yakında kalsa bile, dışarı çıkan tek bir çözüm yeter.
 
 ::: definition def:lyap-asymptotic (Asimptotik kararlı denge noktası)
 $\mathbf{p}$ kararlıysa ve her $\boldsymbol{\xi} \in B_\eta$ için $t \to \infty$ iken $\varphi_t(\boldsymbol{\xi})$, $\mathbf{p}$ noktasına yakınsayacak biçimde bir $\eta > 0$ varsa, $\mathbf{p}$ noktasına **asimptotik kararlı denge noktası** (asymptotically stable equilibrium) denir.
+:::
+
+::: lean def:lyap-asymptotic
 :::
 
 İkinci koşul tek başına, $\mathbf{p}$ noktasının yakınındaki noktaları çektiğini söyler. $\mathbf{x}' = A\mathbf{x}$ doğrusal sistemi için A1, her çözüm $\mathbf{0}$'a yakınsadığında sistemin kararlı olduğunu söylemişti (@def:stable). Bu bölümün diliyle bu, $\mathbf{0}$'ın asimptotik kararlı bir denge noktası olduğu anlamına gelir. @cor:jor-stability gereğince bu, ancak ve ancak $A$'nın her özdeğerinin gerçek kısmı negatifse gerçekleşir.

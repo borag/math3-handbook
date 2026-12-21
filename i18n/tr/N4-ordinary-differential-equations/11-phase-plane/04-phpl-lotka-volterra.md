@@ -1,7 +1,7 @@
 ---
 title: Avcılar ve av hayvanları
 source: content/N4-ordinary-differential-equations/11-phase-plane/04-phpl-lotka-volterra.md
-source_hash: "41044a7c"
+source_hash: "50eb4f27"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $a, b, c, d > 0$ olsun. $x, y \ge 0$ kapalı kadranı üzerinde tanımlı şu sisteme **Lotka-Volterra sistemi** (Lotka-Volterra system) denir:
 $$ x' = x (a - b y) , \qquad y' = y (-c + d x) $$ {#eq:phpl-lotka-volterra}
 Burada $x$ av nüfusunun büyüklüğü, $y$ ise avcı nüfusunun büyüklüğüdür.
+:::
+
+::: lean def:phpl-lotka-volterra
 :::
 
 Av, avcı yokken $a$ hızıyla çoğalır. Bir av ile bir avcının her karşılaşması, $xy$ ile orantılı bir hızla, avı azaltır ve avcıları besler. Av yokken avcılar $c$ hızıyla ölür. @sec:phpl-nullclines kısmındaki rekabet eden türlerde olduğu gibi eksenler değişmezdir, bu yüzden açık $Q$ kadranı da değişmezdir. Eksenler üzerinde çözümler açıkça yazılabilir: $y = 0$ ile $x = x_0 e^{at}$ ve $x = 0$ ile $y = y_0 e^{-ct}$. Yani orijin, eksenleri ayırıcı eğrileri olan bir eyerdir. $Q$ içindeki tek denge noktası $\mathbf{p} = (c/d, \, a/b)$ noktasıdır.
@@ -34,6 +37,9 @@ $\mathbf{x}$, $Q$ içindeki $\mathbf{q} \ne \mathbf{p}$ noktasından geçen bir 
 Dolayısıyla çözüm, $\{ y = a/b , \, x > c/d \}$ yarı doğrusundan ayrıldıktan sonra ona geri döner. Bu yarı doğru üzerinde $H(x, a/b) = \varphi(x) + \psi(a/b)$ olur ve $\varphi$, $x > c/d$ için kesin artandır, bu yüzden $h$ düzeyi yarı doğruyu tek noktada keser. Böylece çözüm aynı noktaya döner ve @exr:exu-periodic gereğince periyodiktir. Her bölgede düzey kümesi, bir yarı doğrudan diğerine giden tek bir yaydır, çünkü orada $y$ bu yay boyunca $x$'in monoton bir fonksiyonudur ve çözüm yayın tamamı boyunca ilerler. Yani yörünge, düzey eğrisinin tamamıdır.
 
 Ortalamalar için birinci denklemi $x$'e bölün: $(\log x)' = a - b y$. Bir periyot üzerinde integralini almak $0 = \log x(T) - \log x(0) = aT - b \int_0^T y \, dt$ verir. Aynı biçimde $(\log y)' = -c + d x$, $x$'in ortalamasını verir.
+:::
+
+::: lean thm:phpl-lotka-volterra
 :::
 
 Ortalamalar yörüngeye bağlı değildir. Büyük bir çevrim ile küçük bir çevrimin ortalama nüfusları aynıdır ve bunlar denge noktasının koordinatlarıdır.

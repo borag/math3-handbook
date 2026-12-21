@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/08-filters-nets/exercises.md
-source_hash: "16c98c34"
+source_hash: "ed75f6e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Evrensel bir dizinin bir indisten itibaren sabit olduğunu ispatlayın. (Dizi hi
 
 ::: exercise exr:fil-lean {level=2 lean=true}
 Bir Hausdorff uzayındaki bir dizinin en çok bir limiti olduğunu Lean'de `tendsto_nhds_unique` ile ispatlayın. Sonra, $s \in \mathcal{U}$ olan her $\mathcal{U}$ ultrafiltresi $s$'nin bir noktasına yakınsıyorsa $s$ kümesinin kompakt olduğunu `isCompact_iff_ultrafilter_le_nhds` ile ispatlayın.
+:::
+
+::: lean exr:fil-lean
 :::
 
 ::: exercise exr:fil-nets-filters-proof {level=3}

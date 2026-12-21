@@ -1,7 +1,7 @@
 ---
 title: Periyodik yörüngeleri dışlamak
 source: content/N4-ordinary-differential-equations/11-phase-plane/07-phpl-dulac.md
-source_hash: "c98e69e8"
+source_hash: "46c14191"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \frac{d}{dt} V(\mathbf{x}(t)) = \nabla V(\mathbf{x}(t)) \cdot \mathbf{x}'(t) 
 Bir $t_0$ için $\mathbf{x}'(t_0) = \mathbf{0}$ ise $\mathbf{x}(t_0)$ bir denge noktasıdır ve teklikten dolayı $\mathbf{x}$ sabittir. Yani denge noktası olmayan bir çözüm için türev her anda negatiftir ve $V(\mathbf{x}(t))$ kesin olarak azalır. Böyle bir çözümün bir $T > 0$ periyodu olsaydı $V(\mathbf{x}(T)) = V(\mathbf{x}(0))$ olurdu ve bu kesin azalmayla çelişirdi.
 :::
 
+::: lean prop:phpl-gradient-no-cycle
+:::
+
 İspat düzlemi kullanmaz ve sonuç $\mathbb{R}^n$ içinde de geçerlidir. Bir gradyan sistemini tanımak için N2'den şunu hatırlayın: yıldız biçimli bir açık küme üzerinde $C^1$ sınıfından bir alan, ancak ve ancak skaler rotasyoneli $0$ ise bir gradyandır (@prop:li-conservative-closed, @thm:poincare-lemma). Yani $W$ yıldız biçimliyse @eq:phpl-system sistemi, ancak ve ancak $W$ üzerinde $\partial f / \partial y = \partial g / \partial x$ ise bir gradyan sistemidir.
 
 ::: example ex:phpl-gradient (Bir gradyan sistemi ve bir korunumlu sistem)
@@ -38,6 +41,9 @@ Yani $\operatorname{div} \mathbf{f} = \partial f / \partial x + \partial g / \pa
 $D \subseteq W$ açık bir küme olsun ve $B \colon D \to \mathbb{R}$ fonksiyonu $C^1$ sınıfından olsun. Şu ifadeyi ele alın:
 $$ \operatorname{div} (B \mathbf{f}) = \frac{\partial (B f)}{\partial x} + \frac{\partial (B g)}{\partial y} $$
 Bu ifade $D$'nin her noktasında $\ge 0$ ya da her noktasında $\le 0$ ise ve $D$'nin boş olmayan hiçbir açık alt kümesinde özdeş olarak $0$ değilse $B$'ye $D$ üzerinde $\mathbf{f}$ için bir **Dulac fonksiyonu** (Dulac function) denir.
+:::
+
+::: lean def:phpl-dulac
 :::
 
 $B = 1$ sabiti, $\operatorname{div} \mathbf{f}$ burada tek işaretliyse $D$ üzerinde bir Dulac fonksiyonudur. Açık alt kümeler üzerindeki koşul, $\operatorname{div}(B \mathbf{f})$ ifadesinin bir eğri üzerinde ya da birkaç noktada sıfır olmasına izin verir.

@@ -1,0 +1,11 @@
+# The labels of figs/F7/f7-idty-lean.py in Turkish.
+'UIP and axiom K by definition': 'tanım gereği UIP ve K aksiyomu'
+'many terms': 'çok terim'
+'univalence': 'univalence'
+'$\mathrm{rf\mkern1mu l}$': '$\mathrm{rf\mkern1mu l}$'
+'$\mathrm{id}$': '$\mathrm{id}$'
+'$\mathrm{not}$': '$\mathrm{not}$'
+'$\mathrm{Bool} = \mathrm{Bool}$': '$\mathrm{Bool} = \mathrm{Bool}$'
+'$\mathrm{Bool} \simeq \mathrm{Bool}$': '$\mathrm{Bool} \simeq \mathrm{Bool}$'
+'$\mathrm{Prop}$': '$\mathrm{Prop}$'
+'$\mathrm{Type}\,u$': '$\mathrm{Type}\,u$'

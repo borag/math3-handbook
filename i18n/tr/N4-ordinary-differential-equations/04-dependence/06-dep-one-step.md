@@ -1,7 +1,7 @@
 ---
 title: Tek adımlı bir yöntemin hatası
 source: content/N4-ordinary-differential-equations/04-dependence/06-dep-one-step.md
-source_hash: "18d60111"
+source_hash: "35d26605"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \lVert \boldsymbol{\Phi}(t, \mathbf{u}, h) - \boldsymbol{\Phi}(t, \mathbf{v},
 ise $\boldsymbol{\Phi}$, $\Lambda$ sabitiyle bir Lipschitz koşulu sağlar.
 :::
 
+::: lean def:dep-increment
+:::
+
 $\mathbf{f}$, $L$ sabitiyle bir Lipschitz koşulu sağladığında, üç yöntemin her birinin artım fonksiyonu da sağlar. Euler yöntemi için $\Lambda = L$ olur. Heun yöntemi için üçgen eşitsizliği şunu verir:
 $$ \lVert \boldsymbol{\Phi}(t, \mathbf{u}, h) - \boldsymbol{\Phi}(t, \mathbf{v}, h) \rVert \le \tfrac12 L \lVert \mathbf{u} - \mathbf{v} \rVert + \tfrac12 L \big( \lVert \mathbf{u} - \mathbf{v} \rVert + hL \lVert \mathbf{u} - \mathbf{v} \rVert \big) , $$
 dolayısıyla $\Lambda = L(1 + \tfrac12 hL)$ olur. Runge-Kutta yönteminin dört eğimi için aynı hesap $\Lambda = L\big(1 + \tfrac12 hL + \tfrac16 h^2L^2 + \tfrac1{24} h^3L^3\big)$ verir (@exr:dep-rk4-lipschitz). $hL \le 1$ için ikisi de $2L$'den küçüktür.
@@ -34,6 +37,9 @@ $\mathbf{x}$, $[t_0, T]$ üzerindeki kesin çözüm olsun. Yerel hata, kesin ç�
 Yöntemin $t$ zamanında ve $h$ adımıyla yerel hatası şudur:
 $$ \boldsymbol{\tau}(t, h) = \mathbf{x}(t + h) - \mathbf{x}(t) - h \, \boldsymbol{\Phi}\big(t, \mathbf{x}(t), h\big) . $$ {#eq:dep-local-error}
 $C^p$ sınıfından her $\mathbf{f}$ için, her $t \in [t_0, T - h]$ ve her $h \in (0, h_0]$ için $\lVert \boldsymbol{\tau}(t, h) \rVert \le C h^{p+1}$ olacak şekilde $C$ ve $h_0 > 0$ sayıları varsa, yöntemin mertebesi $p$'dir.
+:::
+
+::: lean def:dep-order
 :::
 
 Üs $p$ değil, $p + 1$'dir. Bir yöntem $N = (T - t_0)/h$ adım atar ve büyüklüğü $h^{p+1}$ olan $N$ yerel hata toplanınca büyüklük $h^p$ olur. Aşağıdaki teorem bu sayımı kesinleştirir.
@@ -77,6 +83,9 @@ $$ e_k \le (1 + a)^k e_0 + b \big( 1 + (1 + a) + \dots + (1 + a)^{k-1} \big) = (
 Gerçekten de $k$'den $k + 1$'e geçiş bu sınırı $1 + a$ ile çarpar ve $b$ ekler, bu da $k + 1$ için sınırı verir. $1 + a \le e^a$ olduğundan $(1 + a)^k \le e^{ka}$ olur ve $(1 + a)^k$ büyüdükçe sağ taraf da büyür.
 :::
 
+::: lean prop:dep-discrete-gronwall
+:::
+
 Sınır, @eq:dep-gronwall-affine ile aynı biçimdedir; yalnızca $L(t - a)$ yerine $ka$ vardır. Sürekli sürüm, ayrık sürümden bir limitle çıkar ve ayrık sürüm yöntemler için kullanılan araçtır.
 
 ## Global hata
@@ -90,6 +99,9 @@ $$ \lVert \mathbf{y}_k - \mathbf{x}(t_k) \rVert \le e^{\Lambda(t_k - t_0)} \lVer
 $e_k = \lVert \mathbf{y}_k - \mathbf{x}(t_k) \rVert$ olsun. @eq:dep-local-error gereğince $\mathbf{x}(t_{k+1}) = \mathbf{x}(t_k) + h \boldsymbol{\Phi}(t_k, \mathbf{x}(t_k), h) + \boldsymbol{\tau}(t_k, h)$ olur. Bunu @eq:dep-one-step eşitliğinden çıkarın:
 $$ \mathbf{y}_{k+1} - \mathbf{x}(t_{k+1}) = \mathbf{y}_k - \mathbf{x}(t_k) + h \big( \boldsymbol{\Phi}(t_k, \mathbf{y}_k, h) - \boldsymbol{\Phi}(t_k, \mathbf{x}(t_k), h) \big) - \boldsymbol{\tau}(t_k, h) . $$
 Böylece $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$ olur. @prop:dep-discrete-gronwall önermesi $a = h\Lambda$ ve $b = Ch^{p+1}$ ile @eq:dep-global-error eşitsizliğini verir, çünkü $b/a = Ch^p/\Lambda$ ve $ka = \Lambda(t_k - t_0)$.
+:::
+
+::: lean thm:dep-global-error
 :::
 
 Başlangıç kesin olduğunda, $p$ mertebeden bir yöntemin sabit bir aralıkta global hatası en çok bir sabit çarpı $h^p$ kadardır. Adımı yarıya indirmek hatayı yaklaşık $2^p$ kat azaltır. Sabit, @thm:dep-continuous içindeki gibi $e^{\Lambda (T - t_0)}$ çarpanını içerir ve uzun bir aralıkta çok büyük olabilir. Teorem, hatayı küçük yapan adım hakkında bir şey söylemez. Adım küçüldüğünde hatanın nasıl azaldığını söyler.

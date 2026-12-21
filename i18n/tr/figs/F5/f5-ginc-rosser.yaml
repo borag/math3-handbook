@@ -1,0 +1,8 @@
+# The labels of figs/F5/f5-ginc-rosser.py in Turkish.
+'$\text{stage}$': '$\text{aşama}$'
+'$\text{empty}$': '$\text{boş}$'
+'$\text{nothing}$': '$\text{yok}$'
+'$\text{proof, output } 1$': '$\text{ispat, çıktı } 1$'
+'$\text{refutation, output } 0$': '$\text{çürütme, çıktı } 0$'
+'$\mathrm{inc}(0)$': '$\mathrm{inc}(0)$'
+'$\mathrm{dec}(0, 1)$': '$\mathrm{dec}(0, 1)$'

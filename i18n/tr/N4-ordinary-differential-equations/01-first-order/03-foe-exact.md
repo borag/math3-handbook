@@ -1,7 +1,7 @@
 ---
 title: Tam diferansiyel denklemler
 source: content/N4-ordinary-differential-equations/01-first-order/03-foe-exact.md
-source_hash: "ee591f48"
+source_hash: "a2c55014"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ F_t = M \qquad\text{ve}\qquad F_y = N \qquad \text{şu küme üzerinde: } U .
 Böyle bir $F$ fonksiyonuna denklemin bir potansiyeli denir.
 :::
 
+::: lean def:foe-exact
+:::
+
 N2'nin diliyle, $(M, N)$ alanı bir [[conservative-field]] ise denklem tamdır ve o zaman $F$ bu alanın bir [[potential-function]]dur (@def:conservative-field). Çözümler potansiyelin düzey eğrileri üzerinde yer alır.
 
 ::: proposition prop:foe-exact-levels (Tam denklemin çözümleri)
@@ -31,6 +34,9 @@ $M + N y' = 0$ denklemi, $F$ potansiyeliyle $U$ üzerinde tam olsun.
 
 ::: proof
 Birinci madde @eq:foe-chain eşitliğinden çıkar: $t \mapsto F(t, y(t))$ fonksiyonunun türevi $M + N y'$ olur ve bir aralıkta tanımlı fonksiyon ancak ve ancak türevi sıfırsa sabittir. İkinci madde için kapalı fonksiyon teoremini (@thm:implicit-function-two-variables) $G_y(t_0, y_0) = N(t_0, y_0) \ne 0$ olan $G = F - F(t_0, y_0)$ fonksiyonuna uygulayalım. Teorem, $I \ni t_0$ ve $K \ni y_0$ aralıklarını ve $I \times K$ içindeki düzey kümesi $\varphi$'nin grafiği olacak biçimde $C^1$ sınıfından bir $\varphi \colon I \to K$ fonksiyonunu verir. Birinci madde gereğince $\varphi$ bir çözümdür. $y$, $y(t_0) = y_0$ koşulunu sağlayan ikinci bir çözümse $t_0$ yakınındaki $t$ için $y(t) \in K$ olur ve birinci madde gereğince $F(t, y(t)) = F(t_0, y_0)$ olur. Dolayısıyla $t_0$ yakınında $y(t) = \varphi(t)$ olur.
+:::
+
+::: lean prop:foe-exact-levels
 :::
 
 Teklik ispatı hiçbir Lipschitz koşulu kullanmadı. Korunan bir nicelik olan potansiyeli kullandı. Bölüm 3 böyle bir fonksiyona ilk integral der ve sarkacın yörüngelerini bu yolla bulur.

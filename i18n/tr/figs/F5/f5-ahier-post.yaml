@@ -1,0 +1,9 @@
+# The labels of figs/F5/f5-ahier-post.py in Turkish.
+'$\text{decidable}$': '$\text{karar ver.}$'
+'$\text{c.e. in } \emptyset$': '$\emptyset\text{-h.s.}$'
+'$\text{c.e. in } \emptyset''$': '$\emptyset''\text{-h.s.}$'
+'$\text{c.e. in } \emptyset''''$': '$\emptyset''''\text{-h.s.}$'
+'$\text{use}$': '$\text{kullanım}$'
+'$\emptyset'' \text{ complete}$': '$\emptyset'' \text{ tam}$'
+'$\emptyset'''' \text{ complete}$': '$\emptyset'''' \text{ tam}$'
+'$\emptyset'''''' \text{ complete}$': '$\emptyset'''''' \text{ tam}$'

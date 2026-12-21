@@ -1,0 +1,11 @@
+# The labels of figs/F7/f7-tstr-two-ways.py in Turkish.
+'by normalization': 'normalleşmeyle'
+'$t \to^{*} t'' \text{ normal}, \ \vdash t'' : \bot$': '$t \to^{*} t'' \text{ normal}, \ \vdash t'' : \bot$'
+'$t'' = c\,\vec{a}, \ c \text{ a constructor of } \bot$': '$t'' = c\,\vec{a}, \ c \text{: } \bot \text{ kurucusu}$'
+'conditions 1 and 2': 'koşul 1 ve 2'
+'condition 3': 'koşul 3'
+'System T: proof in second-order arithmetic': 'T sistemi: 2. mertebe aritmetikte ispat'
+'by a model': 'modelle'
+'soundness': 'sağlamlık'
+'the model of $\bot$': '$\bot$ modeli'
+'Lean: proof in ZFC with inaccessibles': 'Lean: erişilemezli ZFC içinde ispat'

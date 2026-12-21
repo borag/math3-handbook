@@ -1,7 +1,7 @@
 ---
 title: Kapalı kümeler, kapanış ve iç
 source: content/G1-topology/01-spaces-and-bases/02-tsp-closed.md
-source_hash: "6879164f"
+source_hash: "2733d8ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,18 +12,30 @@ Bu kısımda $X$ bir topolojik uzaydır.
 $X \setminus F$ açık olduğunda bir $F \subseteq X$ kümesine $X$'in bir **kapalı küme**si (closed set) denir. Bu durumda $F$'ye **kapalı** da deriz.
 :::
 
+::: lean def:tsp-closed
+:::
+
 De Morgan yasalarından, boş küme ve $X$ kapalıdır, kapalı kümelerin her kesişimi kapalıdır ve kapalı kümelerin her sonlu birleşimi kapalıdır. Bir küme, ayrık bir uzaydaki her küme gibi hem açık hem kapalı olabilir ya da $\mathbb{R}$ içindeki $[0, 1)$ gibi ikisi de olmayabilir. Sonlu tümleyenler topolojisinde kapalı kümeler $X$ ve sonlu kümelerdir.
 
 ::: definition def:tsp-closure (Kapanış)
 Bir $A \subseteq X$ kümesinin **kapanış**ı (closure) $\overline{A}$, $A$'yı içeren bütün kapalı kümelerin kesişimidir.
 :::
 
+::: lean def:tsp-closure
+:::
+
 ::: definition def:tsp-interior (İç)
 $A$'nın **iç**i (interior) $\operatorname{int} A$, $A$'nın içinde kalan bütün açık kümelerin birleşimidir.
 :::
 
+::: lean def:tsp-interior
+:::
+
 ::: definition def:tsp-boundary (Sınır)
 $A$'nın **sınır**ı (boundary) $\partial A = \overline{A} \setminus \operatorname{int} A$ kümesidir.
+:::
+
+::: lean def:tsp-boundary
 :::
 
 Demek ki $\overline{A}$, $A$'yı içeren en küçük kapalı kümedir ve $\operatorname{int} A$, $A$'nın içinde kalan en büyük açık kümedir. Bir $F$ kümesi ancak ve ancak $\overline{F} = F$ ise kapalıdır, bir $U$ kümesi de ancak ve ancak $\operatorname{int} U = U$ ise açıktır. Tümleyen birini ötekine çevirir: $X \setminus \overline{A} = \operatorname{int}(X \setminus A)$, çünkü $A$'yı içeren bir $F$ kapalı kümesinin tümleyeni, $X \setminus A$ içinde kalan bir açık kümedir. @fig:tsp-closure-interior içindeki resim, düzlemin bir kümesi için bu üç kümeyi gösterir.
@@ -36,12 +48,18 @@ $A$ kümesi, merkezinden kenarına bir yarık çıkarılmış açık daire, üst
 $x$'i içeren her açık küme $A$'nın $x$'ten başka bir noktasını içerdiğinde, bir $x \in X$ noktasına $A$'nın bir **yığılma noktası** (limit point) denir.
 :::
 
+::: lean def:tsp-limit-point
+:::
+
 ::: proposition prop:tsp-closure-limit-points (Kapanış ve yığılma noktaları)
 Bir $x$ noktası, ancak ve ancak $x$'i içeren her açık küme $A$ ile kesişiyorsa $\overline{A}$ içindedir. Dolayısıyla $\overline{A}$, $A$ ile yığılma noktalarının kümesinin birleşimidir.
 :::
 
 ::: proof
 $x$ noktası, ancak ve ancak $A$'yı içeren bir $F$ kapalı kümesi $x$'i içermiyorsa, yani $U = X \setminus F$ açık kümesi $x$'i içerip $A$ ile kesişmiyorsa $\overline{A}$ içinde değildir. Bu, ilk iddiayı ispatlar. $x \in A$ ise ya da $x$ bir yığılma noktası ise $x$'i içeren her açık küme $A$ ile kesişir. Tersine, $x \in \overline{A}$ ve $x \notin A$ ise $x$'i içeren her açık küme $A$ ile $x$'ten başka bir noktada kesişir.
+:::
+
+::: lean prop:tsp-closure-limit-points
 :::
 
 Bir metrik uzayda bu, @thm:mtop-closure-limits ile verilen sonuçtur. Aşikâr topolojide boş olmayan her kümenin kapanışı $X$'tir. Sierpiński uzayında $\overline{\{1\}} = \{0, 1\}$'dir, çünkü $0$'ı içeren tek açık küme bütün uzaydır; ayrıca $\overline{\{0\}} = \{0\}$'dır.
@@ -57,6 +75,9 @@ Bir $X$ kümesi üzerinde bir **Kuratowski kapanış operatörü** (Kuratowski c
 4. $c(A \cup B) = c(A) \cup c(B)$.
 :::
 
+::: lean def:tsp-kuratowski
+:::
+
 ::: theorem thm:tsp-closure-axioms (Kapanış operatörleri ve topolojiler)
 1. Her topolojik uzayda $A \mapsto \overline{A}$ dönüşümü bir Kuratowski kapanış operatörüdür.
 2. $c$, $X$ üzerinde bir Kuratowski kapanış operatörü olsun. O zaman $c(F) = F$ koşulunu sağlayan $F$ kümeleri, $X$ üzerindeki tek bir topolojinin kapalı kümeleridir ve bu topolojideki kapanış $c$'dir.
@@ -68,6 +89,9 @@ Madde 1 için: boş küme kapalıdır, dolayısıyla kendi kapanışıdır. Öze
 Madde 2 için önce $c$ içermeleri korur: $A \subseteq B$ ise $c(B) = c(A \cup B) = c(A) \cup c(B) \supseteq c(A)$ olur. $\mathcal{F}$, $c(F) = F$ koşulunu sağlayan $F$ kümelerinin ailesi olsun. Bu aile özellik 1 gereğince $\varnothing$'yi, $X \subseteq c(X) \subseteq X$ olduğundan $X$'i içerir. Özellik 4 gereğince sonlu birleşimler altında kapalıdır. $F$, $\mathcal{F}$'nin $F_i$ üyelerinden oluşan bir ailenin kesişimi olsun. Her $i$ için $c(F) \subseteq c(F_i) = F_i$, dolayısıyla $c(F) \subseteq F$ olur; özellik 2 gereğince de $F \subseteq c(F)$ olur. De Morgan yasalarından, $\mathcal{F}$'nin üyelerinin tümleyenleri bir topoloji oluşturur ve $\mathcal{F}$ bu topolojinin kapalı kümeler ailesidir.
 
 Bu topolojide $c(A)$ özellik 3 gereğince kapalıdır ve $A$'yı içerir, bu yüzden $\overline{A} \subseteq c(A)$ olur. $A$'yı içeren her kapalı $F$ için $c(A) \subseteq c(F) = F$ olur, dolayısıyla $c(A) \subseteq \overline{A}$. Kapanışı $c$ olan bir topolojinin kapalı kümeleri $c(F) = F$ koşulunu sağlayan kümelerdir, bu yüzden o topoloji bu topolojidir.
+:::
+
+::: lean thm:tsp-closure-axioms
 :::
 
 Demek ki bir topoloji açık kümeleriyle, kapalı kümeleriyle ya da kapanış operatörüyle verilebilir.

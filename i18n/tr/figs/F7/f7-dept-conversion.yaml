@@ -1,0 +1,9 @@
+# The labels of figs/F7/f7-dept-conversion.py in Turkish.
+'expected type': 'beklenen tip'
+'term': 'terim'
+'$\text{normalize } (\beta)$': '$\text{indirge } (\beta)$'
+'$\text{infer}$': '$\text{çıkar}$'
+'equal up to bound names': 'bağlı ad farkıyla eşit'
+'$\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero})$': '$\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero})$'
+'$\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}$': '$\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}$'
+'$\mathrm{Vec}\,(\mathrm{succ}\, \mathrm{zero})$': '$\mathrm{Vec}\,(\mathrm{succ}\, \mathrm{zero})$'

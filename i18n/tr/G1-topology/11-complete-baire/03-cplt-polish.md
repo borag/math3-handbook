@@ -1,7 +1,7 @@
 ---
 title: Polonya uzayları
 source: content/G1-topology/11-complete-baire/03-cplt-polish.md
-source_hash: "f125f7ef"
+source_hash: "d4e900f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Analiz ve olasılık, $\mathbb{R}^n$, Cantor kümesi ve sürekli fonksiyonların
 [[separable-space|Ayrılabilir]] ve tam metriklenebilir bir uzaya **Polonya uzayı** (Polish space) denir.
 :::
 
+::: lean def:cplt-polish
+:::
+
 $\mathbb{R}^n$, $[0, 1]$, Cantor kümesi ve Hilbert küpü Polonya uzaylarıdır. $\mathbb{P}$ de öyledir, çünkü ayrılabilir bir metrik uzayın alt uzayı ayrılabilirdir. Bir Polonya uzayının kapalı ya da açık her alt uzayı Polonya uzayıdır. @thm:cplt-alexandrov gereğince her $G_\delta$ alt uzayı da öyledir. Polonya uzaylarının sayılabilir bir çarpımı Polonya uzayıdır (@exr:cplt-product-polish). @prop:metz-necessary gereğince bir Polonya uzayı ikinci sayılabilirdir. $\mathbb{Q}$ uzayı ayrılabilirdir ama Polonya uzayı değildir.
 
 ## Doğal sayı dizilerinin uzayı
 
 ::: definition def:cplt-baire-sequence-space (Dizilerin Baire uzayı)
 $\mathbb{N} = \{ 0, 1, 2, \dots \}$ ayrık uzayının sayılabilir sonsuz sayıda kopyasının çarpımı olan $\mathcal{N} = \mathbb{N}^{\mathbb{N}}$ uzayına **dizilerin Baire uzayı** (Baire space of sequences) denir. Noktaları, doğal sayıların $x = (x_0, x_1, x_2, \dots)$ dizileridir.
+:::
+
+::: lean def:cplt-baire-sequence-space
 :::
 
 Betimleyici küme teorisi $\mathcal{N}$ uzayına Baire uzayı der. Onu @def:baire-space içindeki Baire uzaylarından ayırmak için “dizilerin” sözünü ekleriz. $s = (s_0, \dots, s_{k - 1})$ sonlu dizisi için *silindir* $N_s$, $s$ ile başlayan $x \in \mathcal{N}$ noktalarının kümesidir. Silindirler çarpım topolojisinin temel açık kümeleridir ve aynı zamanda kapalıdır: $N_s$ kümesinin tümleyeni, uzunluğu $k$ olan ve $t \ne s$ koşulunu sağlayan $t$ dizileri için $N_t$ silindirlerinin birleşimidir. Sonlu diziler bir ağaç oluşturur ve $\mathcal{N}$ uzayının bir noktası bu ağacın sonsuz bir dalıdır (@fig:cplt-opening).
@@ -52,6 +58,9 @@ $d$, $X$ üzerinde tam ve uyumlu bir metrik olsun. $X$ uzayının boş olmayan h
 Bu gözlemle her $s$ sonlu dizisi için boş olmayan bir $F_s$ kapalı kümesi seçeriz. $F_{()} = X$ olsun. Uzunluğu $k$ olan $s$ için $F_s$ verildiğinde, $F_s = \bigcup_n F_{s n}$ yazın; her $F_{s n}$ boş olmayan, kapalı ve çapı en çok $2^{-k}$ olsun. Birleşimde sonlu sayıda terim varsa kümeleri tekrarlayın. $x \in \mathcal{N}$ için $F_{(x_0, \dots, x_k)}$ kümeleri iç içe, kapalı ve boş olmayandır ve çapları $0$'a gider. @thm:cmpl-cantor-intersection gereğince bu kümelerin tek bir ortak noktası vardır ve bu nokta $f(x)$'tir (@fig:cplt-polish-image).
 
 $x$ ve $y$, $k$ indisine kadar aynıysa $f(x)$ ve $f(y)$ noktaları $F_{(x_0, \dots, x_k)}$ içinde yer alır, yani $d(f(x), f(y)) \le 2^{-k}$ olur. Yani $f$ süreklidir. $p \in X$ olsun. $p \in F_{(n_0)}$ olacak biçimde $n_0$ seçin, sonra $p \in F_{(n_0, n_1)}$ olacak biçimde $n_1$ seçin ve böyle sürdürün. O zaman $p = f(n_0, n_1, \dots)$ olur, yani $f$ dönüşümü $X$ üzerine örtendir.
+:::
+
+::: lean thm:cplt-polish-image
 :::
 
 ::: figure fig:cplt-polish-image {fig=g1-cplt-polish-image width=0.95}

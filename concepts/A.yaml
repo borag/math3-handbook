@@ -5419,6 +5419,7 @@
   term:
     en: Jacobson radical
     vi: căn Jacobson
+    tr: Jacobson radikali
   home: A6/12-jacobson-radical/01-jrad-radical
   prerequisites: [simple-module, maximal-ideal]
   mathlib: Ring.jacobson
@@ -5426,18 +5427,22 @@
   term:
     en: nil ideal
     vi: iđêan nil
+    tr: nil ideal
   forms:
     en: [nil ideals, nil left ideal, nil left ideals]
     vi: [các iđêan nil]
+    tr: [nil idealler, nil sol ideal, nil sol idealler]
   home: A6/12-jacobson-radical/02-jrad-examples
   prerequisites: [nilpotent-element]
 - id: nilpotent-ideal
   term:
     en: nilpotent ideal
     vi: iđêan lũy linh
+    tr: nilpotent ideal
   forms:
     en: [nilpotent ideals, nilpotent left ideal, nilpotent left ideals]
     vi: [các iđêan lũy linh]
+    tr: [nilpotent idealler, nilpotent sol ideal, nilpotent sol idealler]
   home: A6/12-jacobson-radical/02-jrad-examples
   prerequisites: [nilpotent-element]
   mathlib: IsNilpotent
@@ -5445,6 +5450,7 @@
   term:
     en: Nakayama's lemma
     vi: bổ đề Nakayama
+    tr: Nakayama lemması
   home: A6/12-jacobson-radical/03-jrad-nakayama
   prerequisites: [jacobson-radical]
   mathlib: Submodule.FG.eq_bot_of_le_jacobson_smul
@@ -5452,18 +5458,22 @@
   term:
     en: primitive idempotent
     vi: lũy đẳng nguyên thủy
+    tr: ilkel idempotent
   forms:
     en: [primitive idempotents]
     vi: [các lũy đẳng nguyên thủy]
+    tr: [ilkel idempotentler]
   home: A6/12-jacobson-radical/06-jrad-idempotents
   prerequisites: [idempotent-element]
 - id: principal-indecomposable-module
   term:
     en: principal indecomposable module
     vi: môđun không phân tích được chính
+    tr: esas ayrışmaz modül
   forms:
     en: [principal indecomposable modules]
     vi: [các môđun không phân tích được chính]
+    tr: [esas ayrışmaz modüller]
   home: A6/12-jacobson-radical/06-jrad-idempotents
   prerequisites: [primitive-idempotent, projective-module]
 # A6 Modules, Chapter 13: Central simple algebras and the Brauer group.
@@ -5471,9 +5481,11 @@
   term:
     en: quaternion algebra
     vi: đại số quaternion
+    tr: kuaterniyon cebiri
   forms:
     en: [quaternion algebras]
     vi: [các đại số quaternion]
+    tr: [kuaterniyon cebirleri]
   home: A6/13-central-simple-algebras/01-csa-quaternions
   prerequisites: [clifford-algebra, quadratic-form]
   mathlib: QuaternionAlgebra
@@ -5481,6 +5493,7 @@
   term:
     en: norm of a quaternion
     vi: chuẩn của quaternion
+    tr: kuaterniyonun normu
   home: A6/13-central-simple-algebras/01-csa-quaternions
   prerequisites: [quaternion-algebra]
   mathlib: Quaternion.normSq
@@ -5488,9 +5501,11 @@
   term:
     en: central simple algebra
     vi: đại số đơn tâm
+    tr: merkezî basit cebir
   forms:
     en: [central simple algebras]
     vi: [các đại số đơn tâm]
+    tr: [merkezî basit cebirler]
   home: A6/13-central-simple-algebras/02-csa-central-simple
   prerequisites: [simple-ring, algebra-over-ring]
   mathlib: Algebra.IsCentral
@@ -5498,21 +5513,25 @@
   term:
     en: division algebra
     vi: đại số chia
+    tr: bölme cebiri
   forms:
     en: [division algebras, central division algebra, central division algebras]
     vi: [các đại số chia]
+    tr: [bölme cebirleri, merkezî bölme cebiri, merkezî bölme cebirleri]
   home: A6/13-central-simple-algebras/02-csa-central-simple
   prerequisites: [division-ring, algebra-over-ring]
 - id: skolem-noether-theorem
   term:
     en: Skolem-Noether theorem
     vi: định lý Skolem-Noether
+    tr: Skolem-Noether teoremi
   home: A6/13-central-simple-algebras/03-csa-skolem-noether
   prerequisites: [central-simple-algebra, inner-automorphism]
 - id: centralizer-of-subalgebra
   term:
     en: centralizer of a subalgebra
     vi: tâm hóa tử của đại số con
+    tr: alt cebirin merkezleyeni
   home: A6/13-central-simple-algebras/04-csa-centralizer
   prerequisites: [centralizer, algebra-over-ring]
   mathlib: Subalgebra.centralizer
@@ -5520,15 +5539,18 @@
   term:
     en: double centralizer theorem
     vi: định lý tâm hóa tử kép
+    tr: çift merkezleyen teoremi
   home: A6/13-central-simple-algebras/04-csa-centralizer
   prerequisites: [centralizer-of-subalgebra, skolem-noether-theorem]
 - id: brauer-equivalence
   term:
     en: Brauer equivalence
     vi: tương đương Brauer
+    tr: Brauer denkliği
   forms:
     en: [Brauer equivalent]
     vi: [tương đương Brauer với nhau]
+    tr: [Brauer denk]
   home: A6/13-central-simple-algebras/05-csa-brauer
   prerequisites: [central-simple-algebra, division-algebra]
   mathlib: IsBrauerEquivalent
@@ -5536,9 +5558,11 @@
   term:
     en: Brauer group
     vi: nhóm Brauer
+    tr: Brauer grubu
   forms:
     en: [Brauer groups]
     vi: [các nhóm Brauer]
+    tr: [Brauer grupları]
   home: A6/13-central-simple-algebras/05-csa-brauer
   prerequisites: [brauer-equivalence, tensor-product-algebras]
   mathlib: BrauerGroup
@@ -5546,6 +5570,7 @@
   term:
     en: Wedderburn's little theorem
     vi: định lý nhỏ Wedderburn
+    tr: Wedderburn'ün küçük teoremi
   home: A6/13-central-simple-algebras/06-csa-little-wedderburn
   prerequisites: [division-ring, finite-field, class-equation]
   mathlib: littleWedderburn
@@ -5553,15 +5578,18 @@
   term:
     en: splitting field of an algebra
     vi: trường phân rã của đại số
+    tr: cebirin parçalanma cismi
   home: A6/13-central-simple-algebras/07-csa-splitting
   prerequisites: [central-simple-algebra, field-extension]
 - id: morita-equivalence
   term:
     en: Morita equivalence
     vi: tương đương Morita
+    tr: Morita denkliği
   forms:
     en: [Morita equivalent]
     vi: [tương đương Morita với nhau]
+    tr: [Morita denk]
   home: A6/14-morita-equivalence/02-mrt-equivalences
   prerequisites: [left-module, equivalence-of-categories]
   mathlib: IsMoritaEquivalent
@@ -5569,9 +5597,11 @@
   term:
     en: generator of a module category
     vi: môđun sinh của phạm trù môđun
+    tr: modül kategorisinin üreteci
   forms:
     en: [generator of a module]
     vi: [môđun sinh của một môđun]
+    tr: [modülün üreteci]
   home: A6/14-morita-equivalence/03-mrt-progenerators
   prerequisites: [left-module, module-direct-sum]
   mathlib: CategoryTheory.IsSeparator
@@ -5579,27 +5609,33 @@
   term:
     en: progenerator
     vi: môđun sinh xạ ảnh
+    tr: proüreteç
   forms:
     en: [progenerators]
     vi: [môđun sinh xạ ảnh hữu hạn sinh]
+    tr: [proüreteçler]
   home: A6/14-morita-equivalence/03-mrt-progenerators
   prerequisites: [projective-module, module-generator]
 - id: basic-algebra
   term:
     en: basic algebra
     vi: đại số cơ bản
+    tr: temel cebir
   forms:
     en: [basic ring]
     vi: [vành cơ bản]
+    tr: [temel halka]
   home: A6/14-morita-equivalence/06-mrt-basic
   prerequisites: [principal-indecomposable-module, morita-equivalence]
 - id: group-representation
   term:
     en: representation of a group
     vi: biểu diễn của nhóm
+    tr: grubun temsili
   forms:
     en: [representation, representations, linear representation, linear representations, representations of a group]
     vi: [biểu diễn, biểu diễn tuyến tính]
+    tr: [temsil, temsiller, doğrusal temsil, doğrusal temsiller, grubun temsilleri, grup temsili]
   home: A8/01-representations-modules/01-rgal-opening
   prerequisites: [group, vector-space, general-linear-group, group-homomorphism]
   mathlib: Representation
@@ -5607,18 +5643,22 @@
   term:
     en: degree of a representation
     vi: bậc của biểu diễn
+    tr: temsilin derecesi
   forms:
     en: [degree of the representation, degrees of representations]
     vi: [bậc của một biểu diễn]
+    tr: [temsillerin dereceleri]
   home: A8/01-representations-modules/01-rgal-opening
   prerequisites: [group-representation]
 - id: trivial-representation
   term:
     en: trivial representation
     vi: biểu diễn tầm thường
+    tr: aşikâr temsil
   forms:
     en: [trivial representations]
     vi: [các biểu diễn tầm thường]
+    tr: [aşikâr temsiller]
   home: A8/01-representations-modules/02-rgal-examples
   prerequisites: [group-representation]
   mathlib: Representation.trivial
@@ -5626,18 +5666,22 @@
   term:
     en: sign representation
     vi: biểu diễn dấu
+    tr: işaret temsili
   forms:
     en: [sign representations]
     vi: [các biểu diễn dấu]
+    tr: [işaret temsilleri]
   home: A8/01-representations-modules/02-rgal-examples
   prerequisites: [group-representation, permutation-sign]
 - id: permutation-representation
   term:
     en: permutation representation
     vi: biểu diễn hoán vị
+    tr: permütasyon temsili
   forms:
     en: [permutation representations]
     vi: [các biểu diễn hoán vị]
+    tr: [permütasyon temsilleri]
   home: A8/01-representations-modules/02-rgal-examples
   prerequisites: [group-representation, group-action, permutation-matrix]
   mathlib: Representation.ofMulAction
@@ -5645,27 +5689,33 @@
   term:
     en: regular representation
     vi: biểu diễn chính quy
+    tr: düzenli temsil
   forms:
     en: [left regular representation, regular representations]
     vi: [biểu diễn chính quy trái]
+    tr: [sol düzenli temsil, düzenli temsiller]
   home: A8/01-representations-modules/02-rgal-examples
   prerequisites: [permutation-representation, group-algebra]
 - id: standard-representation-symmetric
   term:
     en: standard representation of a symmetric group
     vi: biểu diễn chuẩn của nhóm đối xứng
+    tr: simetrik grubun standart temsili
   forms:
     en: [standard representation, standard representations]
     vi: [biểu diễn chuẩn]
+    tr: [standart temsil, standart temsiller]
   home: A8/01-representations-modules/02-rgal-examples
   prerequisites: [permutation-representation, symmetric-group]
 - id: intertwining-map
   term:
     en: intertwining map
     vi: ánh xạ đan xen
+    tr: örgüleyen dönüşüm
   forms:
     en: [intertwining maps, intertwiner, intertwiners, G-linear map, G-linear maps]
     vi: [ánh xạ G-tuyến tính]
+    tr: [örgüleyen dönüşümler, örgüleyici, örgüleyiciler, G-doğrusal dönüşüm, G-doğrusal dönüşümler]
   home: A8/01-representations-modules/03-rgal-intertwiners
   prerequisites: [group-representation, linear-map]
   mathlib: Representation.IntertwiningMap
@@ -5673,27 +5723,33 @@
   term:
     en: equivalent representations
     vi: các biểu diễn tương đương
+    tr: denk temsiller
   forms:
     en: [equivalent representation, equivalence of representations]
     vi: [biểu diễn tương đương]
+    tr: [denk temsil, temsillerin denkliği]
   home: A8/01-representations-modules/03-rgal-intertwiners
   prerequisites: [intertwining-map]
 - id: subrepresentation
   term:
     en: subrepresentation
     vi: biểu diễn con
+    tr: alt temsil
   forms:
     en: [subrepresentations]
     vi: [các biểu diễn con]
+    tr: [alt temsiller]
   home: A8/01-representations-modules/03-rgal-intertwiners
   prerequisites: [group-representation]
 - id: irreducible-representation
   term:
     en: irreducible representation
     vi: biểu diễn bất khả quy
+    tr: indirgenemez temsil
   forms:
     en: [irreducible representations, irreducible]
     vi: [bất khả quy]
+    tr: [indirgenemez temsiller, indirgenemez]
   home: A8/01-representations-modules/03-rgal-intertwiners
   prerequisites: [subrepresentation]
   mathlib: Representation.IsIrreducible
@@ -5701,18 +5757,22 @@
   term:
     en: faithful representation
     vi: biểu diễn trung thành
+    tr: sadık temsil
   forms:
     en: [faithful representations]
     vi: [các biểu diễn trung thành]
+    tr: [sadık temsiller]
   home: A8/01-representations-modules/03-rgal-intertwiners
   prerequisites: [group-representation, group-kernel]
 - id: dual-representation
   term:
     en: dual representation
     vi: biểu diễn đối ngẫu
+    tr: dual temsil
   forms:
     en: [dual representations, contragredient representation]
     vi: [biểu diễn phản bộ]
+    tr: [dual temsiller, kontragredyen temsil]
   home: A8/01-representations-modules/05-rgal-constructions
   prerequisites: [group-representation, dual-space, dual-module]
   mathlib: Representation.dual
@@ -5720,9 +5780,11 @@
   term:
     en: tensor product of representations
     vi: tích tensor của các biểu diễn
+    tr: temsillerin tensör çarpımı
   forms:
     en: [tensor products of representations]
     vi: [tích tensor của hai biểu diễn]
+    tr: [temsillerin tensör çarpımları]
   home: A8/01-representations-modules/05-rgal-constructions
   prerequisites: [group-representation, tensor-product, kronecker-product]
   mathlib: Representation.tprod
@@ -5730,9 +5792,11 @@
   term:
     en: representation on a Hom space
     vi: biểu diễn trên không gian Hom
+    tr: Hom uzayı üzerinde temsil
   forms:
     en: [representations on Hom spaces]
     vi: [các biểu diễn trên không gian Hom]
+    tr: [Hom uzayları üzerinde temsiller]
   home: A8/01-representations-modules/05-rgal-constructions
   prerequisites: [group-representation, hom-space]
   mathlib: Representation.linHom
@@ -5740,9 +5804,11 @@
   term:
     en: invariant vectors of a representation
     vi: vectơ bất biến của biểu diễn
+    tr: temsilin değişmez vektörleri
   forms:
     en: [invariant vectors, invariant vector, fixed vectors, space of invariants]
     vi: [vectơ bất biến, không gian các bất biến]
+    tr: [değişmez vektörler, değişmez vektör, sabit vektörler, değişmezler uzayı]
   home: A8/01-representations-modules/06-rgal-invariants
   prerequisites: [group-representation, subrepresentation]
   mathlib: Representation.invariants
@@ -5750,18 +5816,22 @@
   term:
     en: linear character
     vi: đặc trưng tuyến tính
+    tr: doğrusal karakter
   forms:
     en: [linear characters, one-dimensional representation, one-dimensional representations]
     vi: [biểu diễn một chiều]
+    tr: [doğrusal karakterler, bir boyutlu temsil, bir boyutlu temsiller]
   home: A8/01-representations-modules/06-rgal-invariants
   prerequisites: [group-representation, group-homomorphism, abelianization]
 - id: group-character
   term:
     en: character of a representation
     vi: đặc trưng của biểu diễn
+    tr: temsilin karakteri
   forms:
     en: [character, characters, characters of representations]
     vi: [đặc trưng, các đặc trưng]
+    tr: [karakter, karakterler, temsillerin karakterleri]
   home: A8/03-characters-orthogonality/01-chor-opening
   prerequisites: [group-representation, trace]
   mathlib: Representation.character
@@ -5769,36 +5839,44 @@
   term:
     en: irreducible character
     vi: đặc trưng bất khả quy
+    tr: indirgenemez karakter
   forms:
     en: [irreducible characters]
     vi: [các đặc trưng bất khả quy]
+    tr: [indirgenemez karakterler]
   home: A8/03-characters-orthogonality/01-chor-opening
   prerequisites: [group-character, irreducible-representation]
 - id: class-function
   term:
     en: class function
     vi: hàm lớp
+    tr: sınıf fonksiyonu
   forms:
     en: [class functions]
     vi: [các hàm lớp]
+    tr: [sınıf fonksiyonları]
   home: A8/03-characters-orthogonality/02-chor-constructions
   prerequisites: [conjugacy-class, group-character]
 - id: character-inner-product
   term:
     en: inner product of characters
     vi: tích trong của các đặc trưng
+    tr: karakterlerin iç çarpımı
   forms:
     en: [inner product of class functions, inner products of characters]
     vi: [tích trong của các hàm lớp]
+    tr: [sınıf fonksiyonlarının iç çarpımı, karakterlerin iç çarpımları]
   home: A8/03-characters-orthogonality/03-chor-orthogonality
   prerequisites: [class-function, hermitian-inner-product]
 - id: orthogonality-relations
   term:
     en: orthogonality relations
     vi: hệ thức trực giao
+    tr: ortogonallik bağıntıları
   forms:
     en: [first orthogonality relation, row orthogonality]
     vi: [các hệ thức trực giao]
+    tr: [birinci ortogonallik bağıntısı, satır ortogonalliği]
   home: A8/03-characters-orthogonality/03-chor-orthogonality
   prerequisites: [character-inner-product, irreducible-character, schur-lemma]
   mathlib: FDRep.char_orthonormal
@@ -5806,45 +5884,55 @@
   term:
     en: regular character
     vi: đặc trưng chính quy
+    tr: düzenli karakter
   forms:
     en: [regular characters]
     vi: [các đặc trưng chính quy]
+    tr: [düzenli karakterler]
   home: A8/03-characters-orthogonality/04-chor-decompose
   prerequisites: [regular-representation, group-character]
 - id: class-sum
   term:
     en: class sum
     vi: tổng lớp
+    tr: sınıf toplamı
   forms:
     en: [class sums]
     vi: [các tổng lớp]
+    tr: [sınıf toplamları]
   home: A8/03-characters-orthogonality/06-chor-centre
   prerequisites: [conjugacy-class, group-algebra]
 - id: central-character
   term:
     en: central character
     vi: đặc trưng trung tâm
+    tr: merkezî karakter
   forms:
     en: [central characters]
     vi: [các đặc trưng trung tâm]
+    tr: [merkezî karakterler]
   home: A8/03-characters-orthogonality/06-chor-centre
   prerequisites: [class-sum, irreducible-character, schur-lemma]
 - id: virtual-character
   term:
     en: virtual character
     vi: đặc trưng ảo
+    tr: sanal karakter
   forms:
     en: [virtual characters, generalized character, generalized characters]
     vi: [các đặc trưng ảo]
+    tr: [sanal karakterler, genelleştirilmiş karakter, genelleştirilmiş karakterler]
   home: A8/03-characters-orthogonality/07-chor-virtual
   prerequisites: [group-character, irreducible-character]
 - id: completely-reducible-representation
   term:
     en: completely reducible representation
     vi: biểu diễn hoàn toàn khả quy
+    tr: tam indirgenebilir temsil
   forms:
     en: [completely reducible representations, completely reducible, complete reducibility]
     vi: [hoàn toàn khả quy, tính hoàn toàn khả quy]
+    tr: [tam indirgenebilir temsiller, tam indirgenebilir, tam indirgenebilirlik]
   home: A8/02-maschke/01-msk-opening
   prerequisites: [group-representation, subrepresentation, irreducible-representation, semisimple-module]
   mathlib: IsSemisimpleModule
@@ -5852,6 +5940,7 @@
   term:
     en: Maschke's theorem
     vi: định lý Maschke
+    tr: Maschke teoremi
   forms:
     en: [theorem of Maschke]
     vi: [định lý của Maschke]
@@ -5862,9 +5951,11 @@
   term:
     en: averaging operator
     vi: toán tử lấy trung bình
+    tr: ortalama alma operatörü
   forms:
     en: [averaging operators, averaging element, Reynolds operator]
     vi: [phần tử lấy trung bình, toán tử Reynolds]
+    tr: [ortalama alma operatörleri, ortalama alma elemanı, Reynolds operatörü]
   home: A8/02-maschke/03-msk-averaging
   prerequisites: [group-algebra, invariant-vectors, idempotent-element]
   mathlib: Representation.averageMap
@@ -5872,99 +5963,121 @@
   term:
     en: invariant inner product
     vi: tích trong bất biến
+    tr: değişmez iç çarpım
   forms:
     en: [invariant inner products, invariant Hermitian inner product]
     vi: [tích trong Hermite bất biến]
+    tr: [değişmez iç çarpımlar, değişmez Hermitsel iç çarpım]
   home: A8/02-maschke/04-msk-unitary
   prerequisites: [group-representation, hermitian-inner-product]
 - id: unitary-representation
   term:
     en: unitary representation
     vi: biểu diễn unita
+    tr: üniter temsil
   forms:
     en: [unitary representations]
     vi: [các biểu diễn unita]
+    tr: [üniter temsiller]
   home: A8/02-maschke/04-msk-unitary
   prerequisites: [group-representation, unitary-operator, invariant-inner-product]
 - id: unitary-trick
   term:
     en: unitary trick
     vi: thủ thuật unita
+    tr: üniter hile
   forms:
     en: [Weyl's unitary trick]
     vi: [thủ thuật unita của Weyl]
+    tr: [Weyl'in üniter hilesi]
   home: A8/02-maschke/04-msk-unitary
   prerequisites: [unitary-representation, invariant-inner-product]
 - id: group-fourier-transform
   term:
     en: Fourier transform on a finite group
     vi: biến đổi Fourier trên nhóm hữu hạn
+    tr: sonlu grup üzerinde Fourier dönüşümü
   forms:
     en: [Fourier transform of a function on a group, Fourier transform on finite groups]
     vi: [biến đổi Fourier trên các nhóm hữu hạn]
+    tr: [grup üzerinde bir fonksiyonun Fourier dönüşümü, sonlu gruplar üzerinde Fourier dönüşümü]
   home: A8/02-maschke/06-msk-group-algebra
   prerequisites: [group-algebra, irreducible-representation, discrete-fourier-transform]
 - id: character-table
   term:
     en: character table
     vi: bảng đặc trưng
+    tr: karakter tablosu
   forms:
     en: [character tables, table of characters]
     vi: [các bảng đặc trưng]
+    tr: [karakter tabloları]
   home: A8/04-character-tables/01-ctab-opening
   prerequisites: [irreducible-character, conjugacy-class]
 - id: column-orthogonality
   term:
     en: column orthogonality relation
     vi: hệ thức trực giao cột
+    tr: sütun ortogonallik bağıntısı
   forms:
     en: [second orthogonality relation, column orthogonality, column orthogonality relations]
     vi: [hệ thức trực giao thứ hai]
+    tr: [ikinci ortogonallik bağıntısı, sütun ortogonalliği, sütun ortogonallik bağıntıları]
   home: A8/04-character-tables/02-ctab-columns
   prerequisites: [character-table, orthogonality-relations, centralizer]
 - id: kernel-of-character
   term:
     en: kernel of a character
     vi: hạt nhân của đặc trưng
+    tr: karakterin çekirdeği
   forms:
     en: [kernels of characters, kernel of the character]
     vi: [hạt nhân của các đặc trưng]
+    tr: [karakterlerin çekirdekleri]
   home: A8/04-character-tables/03-ctab-kernels
   prerequisites: [group-character, normal-subgroup, kernel]
 - id: lifted-character
   term:
     en: lift of a character
     vi: nâng của đặc trưng
+    tr: karakterin yükseltmesi
   forms:
     en: [lifted character, lifted characters, lifts of characters]
     vi: [đặc trưng được nâng]
+    tr: [yükseltilmiş karakter, yükseltilmiş karakterler, karakterlerin yükseltmeleri]
   home: A8/04-character-tables/03-ctab-kernels
   prerequisites: [group-character, quotient-group]
 - id: class-algebra-constants
   term:
     en: class algebra constants
     vi: hằng số đại số lớp
+    tr: sınıf cebiri sabitleri
   forms:
     en: [class algebra constant, class multiplication constants]
     vi: [các hằng số đại số lớp]
+    tr: [sınıf cebiri sabiti, sınıf çarpım sabitleri]
   home: A8/04-character-tables/06-ctab-class-algebra
   prerequisites: [class-sum, central-character, character-table]
 - id: burnside-dixon-algorithm
   term:
     en: Burnside-Dixon algorithm
     vi: thuật toán Burnside-Dixon
+    tr: Burnside-Dixon algoritması
   forms:
     en: [algorithm of Burnside and Dixon, Dixon's algorithm]
     vi: [thuật toán Dixon]
+    tr: [Dixon algoritması]
   home: A8/04-character-tables/07-ctab-dixon
   prerequisites: [class-algebra-constants, eigenvector, finite-field]
 - id: restricted-representation
   term:
     en: restriction of a representation
     vi: thu hẹp của biểu diễn
+    tr: temsilin kısıtlaması
   forms:
     en: [restricted representation, restricted representations, restriction, restricted character, restricted characters]
     vi: [biểu diễn thu hẹp, đặc trưng thu hẹp]
+    tr: [kısıtlanmış temsil, kısıtlanmış temsiller, kısıtlama, kısıtlanmış karakter, kısıtlanmış karakterler]
   home: A8/05-induction-reciprocity/01-indr-opening
   prerequisites: [group-representation, subgroup, group-character]
   mathlib: Rep.resFunctor
@@ -5972,18 +6085,22 @@
   term:
     en: induced character
     vi: đặc trưng cảm sinh
+    tr: indüklenmiş karakter
   forms:
     en: [induced characters, induced class function]
     vi: [các đặc trưng cảm sinh]
+    tr: [indüklenmiş karakterler, indüklenmiş sınıf fonksiyonu]
   home: A8/05-induction-reciprocity/02-indr-induced
   prerequisites: [induced-module, group-character, class-function, coset]
 - id: frobenius-reciprocity
   term:
     en: Frobenius reciprocity
     vi: luật thuận nghịch Frobenius
+    tr: Frobenius karşılıklılığı
   forms:
     en: [reciprocity law of Frobenius, Frobenius reciprocity theorem]
     vi: [định lý thuận nghịch Frobenius]
+    tr: [Frobenius karşılıklılık yasası, Frobenius karşılıklılık teoremi]
   home: A8/05-induction-reciprocity/03-indr-reciprocity
   prerequisites: [induced-character, restricted-representation, character-inner-product]
   mathlib: Rep.indResAdjunction
@@ -5991,27 +6108,33 @@
   term:
     en: permutation character
     vi: đặc trưng hoán vị
+    tr: permütasyon karakteri
   forms:
     en: [permutation characters]
     vi: [các đặc trưng hoán vị]
+    tr: [permütasyon karakterleri]
   home: A8/05-induction-reciprocity/04-indr-permutation
   prerequisites: [permutation-representation, group-character, fixed-point-set]
 - id: permutation-rank
   term:
     en: rank of a transitive action
     vi: hạng của tác động bắc cầu
+    tr: geçişli etkinin rankı
   forms:
     en: [rank of an action, rank of the action, rank of a permutation group]
     vi: [hạng của tác động]
+    tr: [etkinin rankı, permütasyon grubunun rankı]
   home: A8/05-induction-reciprocity/04-indr-permutation
   prerequisites: [transitive-action, orbit, stabilizer]
 - id: doubly-transitive-action
   term:
     en: doubly transitive action
     vi: tác động bắc cầu kép
+    tr: iki kat geçişli etki
   forms:
     en: [2-transitive, doubly transitive, doubly transitive actions, doubly transitively]
     vi: [bắc cầu kép, 2-bắc cầu]
+    tr: [2-geçişli, iki kat geçişli, iki kat geçişli etkiler]
   home: A8/05-induction-reciprocity/04-indr-permutation
   prerequisites: [transitive-action, permutation-rank]
   mathlib: MulAction.IsMultiplyPretransitive
@@ -6019,6 +6142,7 @@
   term:
     en: Artin's induction theorem
     vi: định lý cảm sinh Artin
+    tr: Artin indüksiyon teoremi
   forms:
     en: [induction theorem of Artin]
     vi: [định lý cảm sinh của Artin]
@@ -6028,6 +6152,7 @@
   term:
     en: Brauer's induction theorem
     vi: định lý cảm sinh Brauer
+    tr: Brauer indüksiyon teoremi
   forms:
     en: [induction theorem of Brauer]
     vi: [định lý cảm sinh của Brauer]

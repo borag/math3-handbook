@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/09-linearization/exercises.md
-source_hash: "8c4926f3"
+source_hash: "eac89a3a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ $x' = x$, $y' = -y + x^2$ sistemini ele alın.
 
 ::: exercise exr:lzn-lean {level=2 lean=true}
 Sönümsüz sarkaç alanı $\mathbf{f}(x_1, x_2) = (x_2, -\sin x_1)$ biçimindedir. Lean'de `HasFDerivAt` ve `fderiv` kullanarak, bu alanın $(0, 0)$ noktasındaki türevinin $(y_1, y_2) \mapsto (y_2, -y_1)$ doğrusal dönüşümü, yani matrisi $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ olan dönüşüm olduğunu ispatlayın.
+:::
+
+::: lean exr:lzn-lean
 :::
 
 ::: exercise exr:lzn-quadratic-form {level=3}

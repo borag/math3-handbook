@@ -1,7 +1,7 @@
 ---
 title: Üstel matris sistemi çözer
 source: content/N4-ordinary-differential-equations/02-linear-systems/02-lsys-exponential.md
-source_hash: "125cf382"
+source_hash: "1e46143e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \frac{(A + B)^k}{k!} = \sum_{j = 0}^{k} \frac{A^j}{j!} \cdot \frac{B^{k - j}}
 ve $\sum_k (A + B)^k/k!$, $\sum_j A^j/j!$ ile $\sum_m B^m/m!$ serilerinin Cauchy çarpımıdır. İkisi de mutlak yakınsar. @thm:cauchy-product teoreminin ispatı, mutlak yakınsak matris serileri için, mutlak değer yerine norm ve $|xy| = |x||y|$ yerine $\lVert XY \rVert \le \lVert X \rVert \lVert Y \rVert$ alınarak hiç değişmeden işler. Böylece Cauchy çarpımı, toplamların çarpımı olan $e^A e^B$'ye yakınsar.
 :::
 
+::: lean lem:lsys-exp-commute
+:::
+
 Her $s$ ve $t$ için $sA$ ve $tA$ matrisleri değişmelidir, bu yüzden lemma şunu verir:
 $$ e^{(s + t)A} = e^{sA} e^{tA}, \qquad e^{tA} e^{-tA} = e^{0} = I . $$ {#eq:lsys-group}
 Demek ki her $e^{tA}$ tersinirdir ve tersi $e^{-tA}$'dır. $t \mapsto e^{tA}$ ailesi, sayılarda $e^{ta}$ gibi, zamanların toplamını matrislerin çarpımına çevirir. @pit:dyn-exp-sum, lemmanın $AB = BA$ olmadan geçersiz olduğunu göstermişti.
@@ -45,6 +48,9 @@ $$ \frac{e^{(t + h)A} - e^{tA}}{h} = e^{tA} \, \frac{e^{hA} - I}{h} = \frac{e^{h
 ve sağ taraflar $e^{tA}A$ ile $Ae^{tA}$ matrislerine yakınsar. Sabit $e^{tA}$ matrisiyle çarpma süreklidir, bu yüzden limitler vardır ve eşittir.
 :::
 
+::: lean prop:lsys-exp-derivative
+:::
+
 ## Varlık ve teklik
 
 ::: theorem thm:lsys-exp-solution ($\mathbf{x}' = A\mathbf{x}$ denkleminin çözümü)
@@ -59,6 +65,9 @@ fonksiyonu $\mathbf{x}' = A\mathbf{x}$ denklemini $\mathbb{R}$ üzerinde $\mathb
 $\mathbf{y}$, $J$ üzerinde $\mathbf{y}(t_0) = \mathbf{x}_0$ koşulunu sağlayan bir çözüm olsun ve $\mathbf{z}(t) = e^{-(t - t_0)A}\mathbf{y}(t)$ alalım. Çarpım kuralı, bir matris fonksiyonu ile bir vektör fonksiyonunun çarpımı için, çarpanlar sıraları korunarak geçerlidir, çünkü her eleman gerçek fonksiyonların çarpımlarının bir toplamıdır. Böylece şunu buluruz:
 $$ \mathbf{z}'(t) = -Ae^{-(t - t_0)A}\mathbf{y}(t) + e^{-(t - t_0)A}A\mathbf{y}(t) = \mathbf{0} , $$
 çünkü $A$, $e^{-(t - t_0)A}$ ile değişmelidir. $\mathbf{z}$'nin her elemanının $J$ aralığında türevi $0$'dır, bu yüzden $\mathbf{z}$ sabittir: $\mathbf{z}(t) = \mathbf{z}(t_0) = \mathbf{x}_0$. $e^{(t - t_0)A}$ ile çarpın: $\mathbf{y}(t) = \mathbf{x}(t)$.
+:::
+
+::: lean thm:lsys-exp-solution
 :::
 
 İspat, Picard-Lindelöf teoremine de bir Lipschitz sabitine de ihtiyaç duymaz ve bu teoremden daha fazlasını verir: çözüm bütün $t$ değerleri için vardır. Doğrusal olmayan bir sistem, $y' = y^2$ denkleminde olduğu gibi çözümlerini sonlu zamanda yitirebilir ve Bölüm 3 bunun ne zaman olduğunu inceler. Doğrusal bir sistem yitiremez: @eq:lsys-exp-bound gereğince $\lVert \mathbf{x}(t) \rVert \le e^{|t - t_0| \lVert A \rVert} \lVert \mathbf{x}_0 \rVert$ olur, yani bir çözüm en çok üstel hızla büyür.

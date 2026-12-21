@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/01-first-order/exercises.md
-source_hash: "f9148c32"
+source_hash: "f5b20c22"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -108,4 +108,7 @@ $-1 \le r \le 1$ için $y' = ry - y^3$ denkleminin çatallanma diyagramını iki
 2. $t = 0$ noktasındaki değeri $1$'dir.
 3. Her $c$ sabiti için $t \mapsto c \, e^{2t}$ fonksiyonu $y' = 2y$ denklemini çözer.
 4. $e^{-t} \cdot e^{t}$ çarpımının her $t$ için türevi $0$'dır. Bu, @prop:foe-integrating-factor içindeki $e^{-t}$ integrasyon çarpanının arkasındaki hesaptır.
+:::
+
+::: lean exr:foe-lean
 :::

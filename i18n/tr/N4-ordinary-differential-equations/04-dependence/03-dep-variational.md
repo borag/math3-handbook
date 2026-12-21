@@ -1,7 +1,7 @@
 ---
 title: Varyasyonel denklem
 source: content/N4-ordinary-differential-equations/04-dependence/03-dep-variational.md
-source_hash: "e67801b8"
+source_hash: "0e85f1fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Zincir kuralına (@thm:chain-rule-rn) göre sağ taraf $D_{\mathbf{x}} \mathbf{f
 $D_{\mathbf{x}} \mathbf{f}$, $U$ üzerinde sürekli olsun ve $\mathbf{x}$, $t_0 \in J$ olan bir $J$ açık aralığında $\mathbf{x}' = \mathbf{f}(t, \mathbf{x})$ denkleminin bir çözümü olsun. Şu doğrusal sisteme $\mathbf{x}$ boyunca **varyasyonel denklem** (variational equation) denir:
 $$ X' = A(t) X , \qquad A(t) = D_{\mathbf{x}} \mathbf{f}\big(t, \mathbf{x}(t)\big) , \qquad X(t_0) = I , $$ {#eq:dep-variational}
 burada $X(t)$, $n \times n$ boyutunda bir matristir.
+:::
+
+::: lean def:dep-variational
 :::
 
 $D_{\mathbf{x}} \mathbf{f}$ ve $\mathbf{x}$ sürekli olduğu için $A(t)$ matrisi $J$ üzerinde süreklidir. @eq:dep-variational sistemi, $X$'in $n^2$ elemanı için doğrusal bir sistemdir ve $a = 0$ ile $b = \lVert A(t) \rVert$ için @eq:exu-linear-growth büyüme koşulunu sağlar. Dolayısıyla @prop:exu-linear-growth gereğince $J$'nin tamamında tek bir çözümü vardır. Bu çözümün $j$. sütunu $\mathbf{v}(t) = X(t) \mathbf{e}_j$, $\mathbf{v}(t_0) = \mathbf{e}_j$ ile $\mathbf{v}' = A(t) \mathbf{v}$ sistemini çözer. $X(t) \mathbf{h}$ ise başlangıç değeri $\mathbf{h}$ olan aynı sistemi çözer.

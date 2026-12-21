@@ -1,7 +1,7 @@
 ---
 title: Periyodik katsayılar
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/06-lvar-floquet.md
-source_hash: "e461088d"
+source_hash: "5846ea27"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \Phi(t + T) = \Phi(t) M , \qquad M = \Phi(T) . $$ {#eq:lvar-shift}
 
 ::: definition def:lvar-monodromy (Monodromi matrisi)
 $M = \Phi(T, 0)$ matrisine, $T$-periyotlu @eq:lvar-homogeneous sisteminin **monodromi matrisi** (monodromy matrix) denir.
+:::
+
+::: lean def:lvar-monodromy
 :::
 
 $\mathbf{x}(0) = \boldsymbol{\xi}$ olan çözüm için $\mathbf{x}(T) = M\boldsymbol{\xi}$ olur ve @eq:lvar-shift gereğince her $k$ tam sayısı için $\mathbf{x}(kT) = M^k \boldsymbol{\xi}$ bulunur. Yani durumu her periyotta bir kez, $0, T, 2T, \dots$ anlarında kaydeden dönüşüm, $M$ doğrusal dönüşümüdür. $0 \le \tau < T$ olmak üzere $t = kT + \tau$ için $\mathbf{x}(t) = \Phi(\tau) M^k \boldsymbol{\xi}$ olur ve $\Phi(\tau)$ ile $\Phi(\tau)^{-1}$ matrisleri $[0, T]$ üzerinde sınırlıdır. Bu yüzden büyük $t$ için bütün çözümlerin davranışı, $M^k$ kuvvetlerinin davranışıdır.
@@ -68,6 +71,9 @@ $P(t)$ çarpanı sınırlıdır ve tersi de sınırlıdır; dolayısıyla çöz�
 Monodromi matrisinin her $\rho$ özdeğerine periyodik sistemin bir **Floquet çarpanı** (Floquet multiplier) denir. $e^{\mu T} = \rho$ olan bir $\mu$ karmaşık sayısına $\rho$'ya ait bir **Floquet üssü** (Floquet exponent) denir.
 :::
 
+::: lean def:lvar-floquet-multiplier
+:::
+
 Üsler yalnızca $2\pi i/T$'nin katları farkıyla belirlidir, ama gerçek kısımları $\frac1T \ln |\rho|$ belirlidir. $e^{TB} = M$ olduğundan @thm:lvar-floquet teoremindeki $B$ matrisinin özdeğerleri üslerdir. @eq:lvar-det-m gereğince çarpanların çarpımı $\exp \int_0^T \operatorname{tr} A$ olur; üslerin toplamı ise $2\pi i/T$'nin bir katı farkıyla $\frac1T \int_0^T \operatorname{tr} A$ olur.
 
 ::: proposition prop:lvar-floquet-solution (Floquet çözümleri)
@@ -78,6 +84,9 @@ yazılabilir; burada $\mathbf{p}$ periyodu $T$ olan bir fonksiyondur. Özellikle
 
 ::: proof
 @eq:lvar-shift gereğince $\mathbf{x}(t + T) = \Phi(t) M \mathbf{v} = \rho \Phi(t)\mathbf{v} = \rho \, \mathbf{x}(t)$. $\mathbf{p}(t) = e^{-\mu t}\mathbf{x}(t)$ olsun. Bu durumda $\mathbf{p}(t + T) = e^{-\mu t} e^{-\mu T} \rho \, \mathbf{x}(t) = \mathbf{p}(t)$. $\rho = -1$ için $\mathbf{x}(t + 2T) = \mathbf{x}(t)$ olur.
+:::
+
+::: lean prop:lvar-floquet-solution
 :::
 
 @fig:lvar-floquet, gerçek bir $\rho > 1$ çarpanına sahip bir Floquet çözümünü gösteriyor: periyodik bir fonksiyon çarpı büyüyen bir üstel.
@@ -98,6 +107,9 @@ $T$-periyotlu @eq:lvar-homogeneous sistemi için:
 
 ::: proof
 @def:lvar-monodromy tanımından sonraki açıklama gereğince bir çözüm, ancak ve ancak $M^k \boldsymbol{\xi}$ dizisi sınırlıysa (sırasıyla $\mathbf{0}$'a yakınsıyorsa) $[0, \infty)$ üzerinde sınırlıdır (sırasıyla $\mathbf{0}$'a yakınsar). Yani bütün çözümler, ancak ve ancak $M^k$ kuvvetleri sınırlıysa (sırasıyla $0$'a yakınsıyorsa) sınırlıdır (sırasıyla hepsi $\mathbf{0}$'a yakınsar). $M = S J S^{-1}$ yazın (@cor:jor-complex). @prop:jor-power gereğince $J_m(\rho)^k$ matrisinin elemanları, $0 \le j < m$ için $\binom{k}{j} \rho^{k-j}$'dir. $|\rho| < 1$ iken bunlar her $j$ için $0$'a yakınsar; bu, @cor:jor-stability sonucunun 2. maddesiyle birlikte madde 1'i verir. $|\rho| = 1$ iken $m = 1$ için sınırlı kalırlar, $m \ge 2$ için $k \rho^{k-1}$ elemanı sınırsızdır. $|\rho| > 1$ iken $\rho^k$ köşegen elemanları sınırsızdır. Bu, madde 2'yi verir. Madde 3 için, @prop:lvar-floquet-solution önermesindeki, $\mathbf{x}(kT) = \rho^k \mathbf{x}(0)$ olan çözümü alın.
+:::
+
+::: lean prop:lvar-multiplier-stability
 :::
 
 Sabit bir $A$ matrisi için çarpanlar, $A$'nın $\lambda$ özdeğerleri için $e^{T\lambda}$'dır ve ancak ve ancak $\operatorname{Re} \lambda < 0$ ise $|e^{T\lambda}| < 1$ olur. Dondurulmuş her $A(t)$ matrisinin özdeğerlerinin gerçek kısımları negatifse periyodik sistemin kararlı olduğu sonucuna varmak cazip gelir. Sonraki örnek bunun yanlış olduğunu gösterir.

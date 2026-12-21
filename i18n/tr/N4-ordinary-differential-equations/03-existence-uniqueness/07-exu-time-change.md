@@ -1,7 +1,7 @@
 ---
 title: Zaman değişimi ve ilk integraller
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/07-exu-time-change.md
-source_hash: "62d6c2a0"
+source_hash: "8de521ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Bu yüzden bir yörüngenin kapalı olup olmadığı ya da nereye gittiği gibi 
 ::: definition def:exu-first-integral (İlk integral)
 $C^1$ sınıfından bir $H \colon W \to \mathbb{R}$ fonksiyonu şu koşulu sağlıyorsa $H$'ye $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ için bir **ilk integral** (first integral) denir:
 $$ \nabla H(\mathbf{x}) \cdot \mathbf{f}(\mathbf{x}) = 0 \qquad \text{şu noktaların her biri için: } \mathbf{x} \in W . $$ {#eq:exu-first-integral}
+:::
+
+::: lean def:exu-first-integral
 :::
 
 Bir $\mathbf{x}$ çözümü için zincir kuralı $\frac{d}{dt} H(\mathbf{x}(t)) = \nabla H(\mathbf{x}(t)) \cdot \mathbf{x}'(t) = 0$ verir. Yani $H$ her çözüm boyunca sabittir ve her yörünge $H$'nin bir düzey kümesinde yer alır. Sabit bir fonksiyon da ilk integraldir ve hiçbir şey söylemez. Yararlı ilk integraller, düzey kümeleri düzlemde eğri, $\mathbb{R}^n$ içinde hiperyüzey olanlardır. Bölüm 1 bu fikre @sec:foe-exact kısmında rastlamıştı: tam diferansiyel denklemin, düzey kümeleri çözümler olan bir potansiyeli vardır. Mekanikte ilk integral çoğu zaman enerjidir.

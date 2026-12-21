@@ -1,7 +1,7 @@
 ---
 title: Prüfer açısı
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/04-strm-pruefer.md
-source_hash: "b5a85de5"
+source_hash: "23530f17"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\lambda$'yı sabitleyin ve $Q = \lambda w - q$ olsun. $(p y')' + Q y = 0$ denkl
 $y \ne 0$, $[a, b]$ üzerinde $(p y')' + Q y = 0$ denkleminin gerçek bir çözümü olsun. $[a, b]$ üzerinde sürekli olan ve şu eşitlikleri sağlayan $\rho > 0$ ve $\theta$ fonksiyon çiftine $y$'nin **Prüfer dönüşümü** (Prüfer transformation) denir:
 $$ y = \rho \sin\theta , \qquad p y' = \rho \cos\theta . $$ {#eq:strm-polar}
 $\theta$ fonksiyonuna $y$'nin Prüfer açısı denir.
+:::
+
+::: lean def:strm-pruefer
 :::
 
 Yarıçap $\rho = \sqrt{y^2 + (p y')^2}$'dir. Açı bir noktada $2\pi$'nin bir katı farkıyla belirlidir, sonra N2'deki kapalı bir eğrinin açısında olduğu gibi süreklilikle bütün $[a, b]$ üzerinde belirlenir. $\tan\theta = y / (p y')$ ifadesinin ya da $\theta = \operatorname{atan2}(y, p y')$ ifadesinin türevini almak şunu verir:

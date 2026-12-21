@@ -1,7 +1,7 @@
 ---
 title: Transversallar
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/03-pbt-transversals.md
-source_hash: "cf59835e"
+source_hash: "1964763a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Düzlem, teoriye tek bir olgu aracılığıyla girer: bir doğru parçasını ik
 
 ::: definition def:pbt-transversal (Transversal)
 $\mathbf{p} \in W$ olsun ve $\mathbf{v} \in \mathbb{R}^2$ bir birim vektör olsun. $a < b$ olmak üzere $L = \{ \mathbf{p} + s \mathbf{v} : a < s < b \}$ açık doğru parçasının kapanışı $\bar L$, $W$ içinde yer alıyorsa ve $\bar L$ üzerindeki hiçbir $\mathbf{x}$ noktasında $\mathbf{f}(\mathbf{x})$, $\mathbf{v}$'ye paralel değilse bu doğru parçasına **transversal** denir. Özel olarak $\mathbf{f}$'nin $\bar L$ üzerinde sıfırı yoktur.
+:::
+
+::: lean def:pbt-transversal
 :::
 
 $\mathbf{n}$, $\mathbf{v}$'nin bir birim normali olsun. $\mathbf{n} \cdot \mathbf{f}$ fonksiyonu süreklidir ve bağlantılı olan $\bar L$ doğru parçası üzerinde sıfır değeri almaz, dolayısıyla orada tek bir işarete sahiptir. $\mathbf{n}$'yi $\bar L$ üzerinde $\mathbf{n} \cdot \mathbf{f} > 0$ olacak biçimde seçeriz. $\{ \mathbf{n} \cdot (\mathbf{x} - \mathbf{p}) > 0 \}$ açık yarı düzlemine $L$'nin *artı tarafı*, diğerine *eksi tarafı* deriz. Bir çözüm boyunca $\frac{d}{dt} \, \mathbf{n} \cdot (\mathbf{x}(t) - \mathbf{p}) = \mathbf{n} \cdot \mathbf{f}(\mathbf{x}(t))$ olur ve bu, $\mathbf{x}(t) \in \bar L$ iken pozitiftir. Böylece $L$ ile kesişen her yörünge onu eksi taraftan artı tarafa doğru keser.

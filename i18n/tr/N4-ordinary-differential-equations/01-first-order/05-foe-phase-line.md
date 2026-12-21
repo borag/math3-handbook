@@ -1,7 +1,7 @@
 ---
 title: Otonom denklemler ve faz doğrusu
 source: content/N4-ordinary-differential-equations/01-first-order/05-foe-phase-line.md
-source_hash: "c6bb71bc"
+source_hash: "e2266565"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ $y' = ry(1 - y/K)$ lojistik denkleminin sağ tarafı $t$'ye bağlı değildir. B
 Sağ tarafı $t$'ye değil yalnızca $y$'ye bağlı olan $y' = f(y)$ denklemine **otonom denklem** (autonomous equation) denir. $f$'yi açık bir $I$ aralığında $C^1$ sınıfından alırız. Böylece $f$ yerel Lipschitz olur ve @thm:picard-lindelof, $\mathbb{R} \times I$ kümesinin her noktasından geçen tek bir çözüm verir.
 :::
 
+::: lean def:foe-autonomous
+:::
+
 $y$ otonom bir denklemin çözümüyse, her $t \mapsto y(t - s)$ kayması da çözümdür, çünkü $\frac{d}{dt} y(t - s) = f(y(t - s))$ olur. Dolayısıyla $y(t_0) = y_0$ koşulunu sağlayan çözümler, $y(0) = y_0$ koşulunu sağlayan çözümün kaymalarıdır ve başlangıç zamanı olarak $0$'ı incelemek yeterlidir.
 
 ::: definition def:foe-equilibrium (Denge noktası)
 $f(c) = 0$ olan bir $c \in I$ noktasına $y' = f(y)$ denkleminin **denge noktası** (equilibrium) denir. O zaman $y = c$ sabit fonksiyonu bir çözümdür; bu çözüme denge çözümü denir.
+:::
+
+::: lean def:foe-equilibrium
 :::
 
 ## Tek bir çözümün davranışı

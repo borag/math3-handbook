@@ -1,7 +1,7 @@
 ---
 title: $G_\delta$ kümeleri
 source: content/G1-topology/11-complete-baire/02-cplt-gdelta.md
-source_hash: "066e64d8"
+source_hash: "cd49830d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $x \in U$ için $d(x, F) > 0$ olur, çünkü $F$ kapalıdır. Bu yüzden $g(x) =
 $(x_n)$, $\rho$ için bir Cauchy dizisi olsun. Bu dizi $d$ için de bir Cauchy dizisidir, bu yüzden bir $x \in X$ için $x_n \to x$ olur. $g(x_n)$ sayıları $\mathbb{R}$'de bir Cauchy dizisi oluşturur, bu yüzden bir $M$ ile sınırlıdırlar. O zaman her $n$ için $d(x_n, F) \ge 1/M$ olur ve $d(\cdot, F)$ sürekli olduğundan $d(x, F) \ge 1/M$ olur. Yani $x \in U$ ve $U$ içinde $x_n \to x$ olur. İki metriğin yakınsak dizileri aynıdır, bu yüzden $\rho(x_n, x) \to 0$ olur.
 :::
 
+::: lean thm:cplt-open-subset
+:::
+
 $|g(x) - g(y)|$ terimi, $F$'ye yakın ve ondan farklı uzaklıklarda olan iki nokta için büyüktür. $U$'nun sınırına doğru giden bir dizi artık bir Cauchy dizisi değildir (@fig:cplt-open-subset).
 
 ::: figure fig:cplt-open-subset {fig=g1-cplt-open-subset width=0.9}
@@ -34,6 +37,9 @@ Tam metriklenebilir bir uzayın bir $G_\delta$ alt kümesi tam metriklenebilirdi
 $d$, $X$ üzerinde uyumlu tam bir metrik olsun ve $G = \bigcap_n U_n$ olsun; her $U_n$ açıktır. $U_n \ne X$ olduğunu varsayabiliriz; $F_n = X \setminus U_n$ olsun ve $G$ üzerinde $g_n(x) = 1/d(x, F_n)$ alalım. Şunu tanımlayın:
 $$ \rho(x, y) = d(x, y) + \sum_{n \ge 1} 2^{-n} \min \bigl( |g_n(x) - g_n(y)|, 1 \bigr) . $$
 @thm:metz-countable-product ve @thm:cplt-open-subset teoremlerindeki gibi, her $g_n$ fonksiyonu $G$ üzerinde sürekli olduğundan $\rho$, $G$ üzerinde $G$'nin topolojisini veren bir metriktir. $(x_k)$, $\rho$ için bir Cauchy dizisi olsun. Bu dizi $d$ için de Cauchy'dir, bu yüzden $X$ içinde $x_k \to x$ olur. Her $n$ için $g_n(x_k)$ sayıları bir Cauchy dizisi oluşturur, bu yüzden sınırlıdırlar ve daha önceki gibi $x \in U_n$ olur. Yani $x \in G$ ve $\rho(x_k, x) \to 0$ olur.
+:::
+
+::: lean thm:cplt-alexandrov
 :::
 
 Tersi her metrik uzayda geçerlidir.
@@ -54,6 +60,9 @@ Böylece $Y \subseteq \overline{Y} \cap \bigcap_n W_n$ olur. $x$ sağ tarafta ol
 
 ::: proof
 $\mathbb{P}$ kümesi, $q \in \mathbb{Q}$ için sayılabilir sayıda $\mathbb{R} \setminus \{ q \}$ açık kümesinin kesişimidir. @thm:cplt-alexandrov teoremini uygulayın.
+:::
+
+::: lean thm:cplt-irrationals
 :::
 
 ::: proposition prop:cplt-rationals (Rasyonel sayılar)

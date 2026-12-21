@@ -1,7 +1,7 @@
 ---
 title: Legendre denklemi
 source: content/N4-ordinary-differential-equations/06-series-solutions/02-frob-legendre.md
-source_hash: "9be248a7"
+source_hash: "71b89bda"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ ve $t = 1$ için ilk terim sıfırlanır. Böylece her $m$ için $y^{(m+1)}(1)$,
 
 ::: definition def:frob-legendre-poly (Legendre polinomları)
 $n = 0, 1, 2, \dots$ için @eq:frob-legendre denkleminin $\lambda = n(n + 1)$ ve $P_n(1) = 1$ olan polinom çözümlerine **Legendre polinomları** (Legendre polynomials) denir ve bunlar $P_n$ ile gösterilir.
+:::
+
+::: lean def:frob-legendre-poly
 :::
 
 İlk altısı şunlardır:
@@ -97,6 +100,9 @@ $$ \int_{-1}^{1} P_m(t) P_n(t) \, dt = 0 . $$
 @eq:frob-legendre-selfadjoint denklemini $P_m$ ile, $P_m$ için aynı denklemi $P_n$ ile çarpın ve çıkarın:
 $$ \big( (1 - t^2) P_n' \big)' P_m - \big( (1 - t^2) P_m' \big)' P_n = \big( m(m + 1) - n(n + 1) \big) P_m P_n . $$
 Sol taraf, çarpım kuralına göre $(1 - t^2)(P_n' P_m - P_m' P_n)$ ifadesinin türevidir. $[-1, 1]$ üzerinde integral alın. $1 - t^2$ çarpanı iki uçta da sıfırlanır, bu yüzden sol taraf $0$ verir. $m \ne n \ge 0$ için $m(m + 1) \ne n(n + 1)$ olduğundan $P_m P_n$'nin integrali $0$'dır.
+:::
+
+::: lean thm:frob-legendre-orthogonal
 :::
 
 Rodrigues formülü ve kısmi integrasyonla normlar bulunur:

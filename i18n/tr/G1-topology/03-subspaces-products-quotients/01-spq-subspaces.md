@@ -1,7 +1,7 @@
 ---
 title: Alt uzaylar
 source: content/G1-topology/03-subspaces-products-quotients/01-spq-subspaces.md
-source_hash: "ee20eaef"
+source_hash: "b68b940c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ N3, bir metrik uzayın her $Y$ alt kümesine kendi açık kümelerini verir ve b
 
 ::: definition def:spq-subspace (Alt uzay)
 $X$ bir topolojik uzay olsun ve $A \subseteq X$ olsun. $A$ üzerindeki **alt uzay topolojisi** (subspace topology), $U$ kümesi $X$ içinde açık olmak üzere $U \cap A$ kümelerinin ailesidir. Bu topolojiyle $A$, $X$'in bir alt uzayıdır.
+:::
+
+::: lean def:spq-subspace
 :::
 
 Bu kümeler $A$ üzerinde bir topoloji oluşturur. $\varnothing \cap A$ ve $X \cap A$ kümeleri $\varnothing$ ve $A$'dır. Birleşimler ve sonlu kesişimler için,
@@ -28,6 +31,9 @@ $\iota \colon A \to X$ içerme dönüşümü süreklidir, çünkü $\iota^{-1}(U
 
 ::: theorem thm:spq-subspace-universal (Bir alt uzaya giden dönüşümler)
 $A$, $\iota \colon A \to X$ içerme dönüşümüyle $X$'in bir alt uzayı olsun. Bir $g \colon Z \to A$ dönüşümü, ancak ve ancak $\iota \circ g \colon Z \to X$ sürekli ise süreklidir.
+:::
+
+::: lean thm:spq-subspace-universal
 :::
 
 Teorem, sürekli kullandığımız iki kural verir. $f \colon X \to Y$ sürekliyse ve $A \subseteq X$ ise $f|_A = f \circ \iota$ kısıtlaması süreklidir. $f(X) \subseteq B \subseteq Y$ ise, değer kümesi $B$'ye daraltılmış $f$ dönüşümü süreklidir, çünkü bu dönüşümün $B$'nin içerme dönüşümüyle bileşkesi $f$'dir. Örneğin $x \mapsto (\cos x, \sin x)$ dönüşümü, $\mathbb{R}$'den düzlemin $S^1$ alt uzayına süreklidir, çünkü koordinatları süreklidir.

@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F5-computability/07-reductions/notes.md
-source_hash: "ceb0614d"
+source_hash: "250d9940"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hilbert ve Ackermann birinci mertebeden mantık için karar problemini 1928'de o
 
 ## Buradan nereye
 
-Bölüm 8, $\mathrm{Tot}$ kümesinin listelenebilir olmadığını gösterir ve Rice teoremini özyineleme teoreminden yeniden ispatlar. Bölüm 11, çok-bir indirgemelerin yerine çok sayıda soru sorabilen indirgemeleri koyar. Bölüm 13, Hilbert'in onuncu probleminin çözülemez olduğunu ispatlar. Bölüm 14, bir indirgemenin süresini sınırlar ve NP içindeki problemler arasındaki indirgemeleri elde eder.
+Bölüm 8, $\mathrm{Tot}$ kümesinin listelenebilir olmadığını gösterir ve Rice teoremini özyineleme teoreminden yeniden ispatlar. Bölüm 11, çok-bir indirgemelerin yerine çok sayıda soru sorabilen indirgemeleri koyar. Bölüm 13, Hilbert'in onuncu probleminin çözülemez olduğunu ispatlar. Bölüm 14, bir indirgemenin süresini sınırlar ve NP içindeki her problemi sağlanabilirlik problemine indirger.
 
 ## Başka kitaplar
 

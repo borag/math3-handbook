@@ -1,7 +1,7 @@
 ---
 title: Sıfır eğimli eğriler ve bölgeler
 source: content/N4-ordinary-differential-equations/11-phase-plane/02-phpl-nullclines.md
-source_hash: "663e298b"
+source_hash: "7aebbf5c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Denge noktaları ve türleri, portreyi birkaç noktanın yakınında anlatır. S
 
 ::: definition def:phpl-nullcline (Sıfır eğimli eğri)
 @eq:phpl-system sistemi için $\{ f = 0 \}$ kümesine $x'$ değerinin **sıfır eğimli eğri**si (nullcline), $\{ g = 0 \}$ kümesine de $y'$ değerinin sıfır eğimli eğrisi denir.
+:::
+
+::: lean def:phpl-nullcline
 :::
 
 Denge noktaları, iki sıfır eğimli eğrinin kesiştiği noktalardır. $x'$ değerinin sıfır eğimli eğrisi üzerinde $(0, g)$ alanı düşeydir, $y'$ değerinin sıfır eğimli eğrisi üzerinde ise yataydır. Bölüm 1 aynı fikri tek bir denklem için kullanmıştı: orada eğimi $0$ olan izoklin, çözümlerin yatay olduğu eğridir.

@@ -1,0 +1,10 @@
+# The labels of figs/F7/f7-dept-modes.py in Turkish.
+'$\text{infer: the type comes out}$': '$\text{çıkarım: tip çıkar}$'
+'$\text{check: the type goes in}$': '$\text{denetim: tip verilir}$'
+'var': 'var'
+'ann': 'ann'
+'app': 'app'
+'snd': 'snd'
+'lam': 'lam'
+'pair': 'pair'
+'switch': 'switch'

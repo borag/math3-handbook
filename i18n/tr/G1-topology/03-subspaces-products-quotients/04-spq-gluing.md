@@ -1,7 +1,7 @@
 ---
 title: Uzayları yapıştırmak
 source: content/G1-topology/03-subspaces-products-quotients/04-spq-gluing.md
-source_hash: "cf4fc29d"
+source_hash: "d65dcf32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 $X$ ve $Y$, seçilmiş $x_0 \in X$ ve $y_0 \in Y$ noktalarıyla birer uzay olsun. $X \sqcup Y$'nin, $x_0$'ı $y_0$'a yapıştıran ve başka hiçbir şeyi yapıştırmayan bölüm uzayına $X$ ile $Y$'nin **kama toplamı** (wedge sum) denir ve $X \vee Y$ ile gösterilir.
 :::
 
+::: lean def:spq-wedge
+:::
+
 $S^1 \vee S^1$ kama toplamı, @fig:spq-wedge içindeki (a) resmindeki sekiz rakamıdır. Düzlemde merkezi $(-1, 0)$ ve $(1, 0)$ olan $1$ yarıçaplı çemberler yalnızca orijinde kesişir ve birleşimleri $S^1 \vee S^1$'in bir kopyasıdır. $S^1 \sqcup S^1$'den bu birleşim üzerine giden dönüşüm sürekli ve kapalıdır, çünkü iki kompakt kümenin ayrık birleşimi kompakttır. $n$ çemberin kama toplamı, tek bir noktada birleşen $n$ ilmekten oluşan bir demettir. Genel yapıştırma, bir uzayı bir dönüşüm boyunca başka bir uzaya ekler.
 
 ::: definition def:spq-adjunction (Yapıştırma uzayı)
 $X$ ve $Y$ birer uzay, $A \subseteq X$ kapalı ve $f \colon A \to Y$ sürekli olsun. $X \sqcup Y$'nin, her $a \in A$ için $a \sim f(a)$ olan en küçük denklik bağıntısına göre bölüm uzayına **yapıştırma uzayı** (adjunction space) denir ve $X \cup_f Y$ ile gösterilir.
+:::
+
+::: lean def:spq-adjunction
 :::
 
 Sınıflar, $y \in Y$ için $\{ y \} \cup f^{-1}(y)$ kümeleri ve $X \setminus A$'nın tek tek noktalarıdır. İki durumu zaten biliyoruz. $A = \{ x_0 \}$ ve $f(x_0) = y_0$ ise yapıştırma uzayı $X \vee Y$ kama toplamıdır. $Y$ tek bir nokta ise yapıştırma uzayı, büzülmüş $X/A$ uzayıdır. $A$ kapalı olduğundan, $Y$'den $X \cup_f Y$ içine giden dönüşüm bir gömmedir; bunu burada ispatlamıyoruz. Yani $Y$ yeni uzayın içinde durur ve $X \setminus A$ ona kenarı boyunca yapıştırılır. Örneğin $D^2$ dairesini, karmaşık gösterimle sınırının $z \mapsto z^2$ dönüşümü boyunca çembere eklemek, @sec:spq-quotients kısmındaki projektif düzlemi verir.

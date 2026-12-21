@@ -1,7 +1,7 @@
 ---
 title: Tuzak bölgeleri
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/05-pbt-trapping.md
-source_hash: "76c33694"
+source_hash: "434ff5a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:pbt-trapping (Tuzak bölgesi)
 @eq:pbt-system için bir **tuzak bölgesi** (trapping region), pozitif değişmez olan bir $K \subseteq W$ kompakt kümesidir: her $\boldsymbol{\xi} \in K$ ve $t \ge 0$ için $\varphi_t(\boldsymbol{\xi})$ vardır ve $K$ içinde kalır.
+:::
+
+::: lean def:pbt-trapping
 :::
 
 Sınırı kontrol etmek yeterlidir.

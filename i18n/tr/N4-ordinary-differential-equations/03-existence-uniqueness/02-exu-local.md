@@ -1,7 +1,7 @@
 ---
 title: Yerel varlık ve teklik
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/02-exu-local.md
-source_hash: "9a2153e2"
+source_hash: "c832b8cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $R$ kutusu kompakttır, bu yüzden @lem:exu-compact-lipschitz, $\mathbf{f}$ içi
 Sol taraf için, yansıtılmış kutu üzerinde $\mathbf{g}(s, \mathbf{y}) = -\mathbf{f}(2t_0 - s, \mathbf{y})$ olsun. Bu fonksiyonun aynı $M$ sınırı ve aynı $L$ sabiti vardır. Zincir kuralına göre, $[t_0 - h, t_0]$ üzerindeki bir $\mathbf{x}$ dönüşümü $\mathbf{f}$ için problemi ancak ve ancak $\mathbf{y}(s) = \mathbf{x}(2t_0 - s)$ fonksiyonu $[t_0, t_0 + h]$ üzerinde $\mathbf{y}' = \mathbf{g}(s, \mathbf{y})$, $\mathbf{y}(t_0) = \mathbf{x}_0$ problemini çözüyorsa çözer. Böylece $[t_0 - h, t_0]$ aralığında, değerleri yuvarın içinde olan tek bir $\mathbf{x}_-$ çözümü vardır.
 
 $\mathbf{x}$, $[t_0 - h, t_0]$ üzerinde $\mathbf{x}_-$, $[t_0, t_0 + h]$ üzerinde $\mathbf{x}_+$ olsun. İkisi de kendi aralıklarında @eq:exu-integral integral denklemini sağlar, bu yüzden $\mathbf{x}$ onu $[t_0 - h, t_0 + h]$ üzerinde sağlar. $\mathbf{x}$ süreklidir, dolayısıyla @lem:ode-integral-equation gereğince bir çözümdür. Bütün aralıkta tanımlı ve değerleri yuvarın içinde olan bir çözümün iki yarıya kısıtlamaları çözümdür ve bunlar $\mathbf{x}_-$ ile $\mathbf{x}_+$'dır. Yinelemeler N3'e göre her yarıda yakınsar, bu yüzden bütün aralıkta yakınsar.
+:::
+
+::: lean thm:exu-picard-lindelof
 :::
 
 $h \le r/M$ sınırının bir resmi vardır. Çözüm $\mathbf{x}_0$'da başlar ve kutuda kaldığı sürece $\lVert \mathbf{x}' \rVert \le M$ hızıyla hareket eder. $|t - t_0|$ süresinde en çok $M|t - t_0|$ yol alır, bu yüzden $|t - t_0| = r/M$ olmadan yuvardan çıkamaz. @fig:exu-picard-box içindeki resim bunu tek bir denklem için gösterir: çözüm, başlangıç noktası çevresindeki $\pm M$ eğimli koninin içinde kalır ve $r/M < a$ olduğunda koni kutudan yan kenarlarından çıkar.

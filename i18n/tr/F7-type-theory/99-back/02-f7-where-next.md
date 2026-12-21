@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/F7-type-theory/99-back/02-f7-where-next.md
-source_hash: "f311e193"
+source_hash: "ed4c1579"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ Bölüm 11 bir eşitliğin ispatını bir yol olarak okudu ve univalence aksiyom
 ## F24 Büyük Ölçekli Biçimselleştirme
 
 Bölüm 12 Lean'in çekirdeğini ve bir teoremin kullandığı aksiyomları okudu. F24 öbür uçla ilgilenir: büyük bir biçimsel matematik projesinin nasıl tasarlandığı, planlandığı ve denetlendiği; başlıca örnek Mathlib'dir. A10 Homolojik Cebir de gerekir.
+
+## F3 Kümeler Teorisi
+
+Bölüm 10 ve 13'ün Bağlantı kısımları ZFC'yi, kümülatif hiyerarşiyi ve erişilemez kardinalleri andı; Bölüm 13 de bu kitabın tip teorilerini küme teorileri arasına yerleştirdi. F3 bunları aksiyomlardan geliştirir: ordinaller ve kardinaller, seçim aksiyomu ve kümülatif hiyerarşi; bu hiyerarşide erişilemez bir kardinaldeki basamak ZFC'nin bir modelidir. Son bölümü kümeleri Lean'de okur.
 
 ## F6 Kategori Teorisi
 

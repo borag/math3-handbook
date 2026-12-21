@@ -1,7 +1,7 @@
 ---
 title: Bessel denklemi
 source: content/N4-ordinary-differential-equations/06-series-solutions/06-frob-bessel.md
-source_hash: "f11e101d"
+source_hash: "cf28f775"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $\Gamma(s + 1) = s \Gamma(s)$ olduğundan $(\nu + 1) \cdots (\nu + m)$ çarpım�
 Gerçek $\nu$ için $\nu$ mertebesinden birinci tür **Bessel fonksiyonu** (Bessel function) şudur:
 $$ J_\nu(x) = \sum_{m \ge 0} \frac{(-1)^m}{m! \, \Gamma(m + \nu + 1)} \Big( \frac{x}{2} \Big)^{2m + \nu} , \qquad x > 0 , $$ {#eq:frob-bessel-series}
 burada $m + \nu + 1$ sıfır ya da negatif bir tam sayı olduğunda $1/\Gamma(m + \nu + 1)$ değeri $0$ olarak okunur.
+:::
+
+::: lean def:frob-bessel
 :::
 
 $1/\Gamma$ için bu kabul limitle uyumludur, çünkü $s$, $0$'a ya da negatif bir tam sayıya yakınsarken $|\Gamma(s)| \to \infty$ olur. $\nu = 0$ ve $\nu = 1$ için

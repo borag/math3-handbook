@@ -1,7 +1,7 @@
 ---
 title: Tamlık topolojik bir özellik değildir
 source: content/G1-topology/11-complete-baire/01-cplt-recall.md
-source_hash: "c1627efa"
+source_hash: "e492ef72"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,12 +28,18 @@ $(0, 1)$ aralığı, $f(x) = 1/(x (1 - x))$ fonksiyonunun $\Gamma$ grafiği olar
 Bir $X$ topolojik uzayının tam olan uyumlu bir metriği varsa $X$'e **tam metriklenebilir** (completely metrizable) denir.
 :::
 
+::: lean def:cplt-completely-metrizable
+:::
+
 Tam metriklenebilir bir uzaya homeomorf olan bir uzay da tam metriklenebilirdir, bu yüzden bu bir topolojik özelliktir. Her tam metrik uzay tam metriklenebilirdir, $(0, 1)$ de öyledir. Tam metriklenebilir bir uzayın kapalı bir alt uzayı, @thm:cmpl-closed-subspace gereğince tam metriklenebilirdir. $\mathbb{Q}$ uzayı metriklenebilirdir ama tam metriklenebilir değildir (@prop:cplt-rationals).
 
 Baire özelliği topolojiktir. Bir kümenin $X$ içinde açık ve yoğun olması, uyumlu metriğin seçiminden bağımsızdır. Bu yüzden @thm:baire-category şunu verir.
 
 ::: corollary cor:cplt-baire (Tam metriklenebilir uzaylar Baire uzaylarıdır)
 Tam metriklenebilir bir uzayda yoğun açık kümelerin her sayılabilir kesişimi yoğundur.
+:::
+
+::: lean cor:cplt-baire
 :::
 
 ::: check chk:cplt-recall

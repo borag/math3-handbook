@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.32pt" height="132.26pt" viewBox="0 0 377.32 132.26">
 <!-- figure s21-rvr-spread from figs/S21/s21-rvr-spread.py, function spread; fig:rvr-spread -->
-<metadata id="m3-figure">{"name": "s21-rvr-spread", "source": "figs/S21/s21-rvr-spread.py", "function": "spread", "labels": ["fig:rvr-spread"], "sha256": "cefdde5af05db73e59060547e0d9d5201d78c84d1d5b9dd5a7984bf4c43fa748", "alt": "Three bar charts side by side, each with the wins from 0 to 20 on the horizontal axis and a dashed line at the mean 2. Game A: one bar of height 1 at 2, standard deviation 0. Game B: two bars of height one half at 0 and 4, standard deviation 2. Game C: a bar of height 0.9 at 0 and a bar of height 0.1 at 20, standard deviation 6."}</metadata>
+<metadata id="m3-figure">{"name": "s21-rvr-spread", "source": "figs/S21/s21-rvr-spread.py", "function": "spread", "labels": ["fig:rvr-spread"], "sha256": "adbc7d18d2a0c433fed064f43ce274da7208c9aa021bac4e889536fd283f20c7", "alt": "Three bar charts side by side, each with the wins from 0 to 20 on the horizontal axis and a dashed line at the mean 2. Game A: one bar of height 1 at 2, standard deviation 0. Game B: two bars of height one half at 0 and 4, standard deviation 2. Game C: a bar of height 0.9 at 0 and a bar of height 0.1 at 20, standard deviation 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -107,6 +107,7 @@
 <use xlink:href="#glyph-0-2" x="102.308" y="106.756"/>
 <use xlink:href="#glyph-0-0" x="105.994" y="106.756"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 21.06 18.09 L 16.38 18.09 C 15.84 18.09 15.39 18.54 15.39 19.09 L 15.39 24.91 C 15.39 25.46 15.84 25.9 16.38 25.9 L 21.06 25.9 C 21.61 25.9 22.05 25.46 22.05 24.91 L 22.05 19.09 C 22.05 18.54 21.61 18.09 21.06 18.09 Z M 21.06 18.09 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="16.877" y="24.399"/>
 </g>
@@ -160,11 +161,13 @@
 <use xlink:href="#glyph-0-2" x="233.782" y="106.756"/>
 <use xlink:href="#glyph-0-0" x="237.467" y="106.756"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 148.17 52.7 L 138.07 52.7 C 137.52 52.7 137.07 53.14 137.07 53.69 L 137.07 59.61 C 137.07 60.16 137.52 60.6 138.07 60.6 L 148.17 60.6 C 148.72 60.6 149.16 60.16 149.16 59.61 L 149.16 53.69 C 149.16 53.14 148.72 52.7 148.17 52.7 Z M 148.17 52.7 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="138.561" y="59.029"/>
 <use xlink:href="#glyph-0-3" x="142.246" y="59.029"/>
 <use xlink:href="#glyph-0-4" x="143.99" y="59.029"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 167.06 52.7 L 156.95 52.7 C 156.41 52.7 155.96 53.14 155.96 53.69 L 155.96 59.61 C 155.96 60.16 156.41 60.6 156.95 60.6 L 167.06 60.6 C 167.61 60.6 168.05 60.16 168.05 59.61 L 168.05 53.69 C 168.05 53.14 167.61 52.7 167.06 52.7 Z M 167.06 52.7 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="157.448" y="59.029"/>
 <use xlink:href="#glyph-0-3" x="161.133" y="59.029"/>
@@ -223,11 +226,13 @@
 <use xlink:href="#glyph-0-2" x="363.734" y="106.756"/>
 <use xlink:href="#glyph-0-0" x="367.419" y="106.756"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 279.42 24.93 L 269.31 24.93 C 268.77 24.93 268.32 25.38 268.32 25.93 L 268.32 31.84 C 268.32 32.39 268.77 32.84 269.31 32.84 L 279.42 32.84 C 279.96 32.84 280.41 32.39 280.41 31.84 L 280.41 25.93 C 280.41 25.38 279.96 24.93 279.42 24.93 Z M 279.42 24.93 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="269.809" y="31.255"/>
 <use xlink:href="#glyph-0-3" x="273.495" y="31.255"/>
 <use xlink:href="#glyph-0-5" x="275.239" y="31.255"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 372.47 80.45 L 362.37 80.45 C 361.82 80.45 361.38 80.9 361.38 81.45 L 361.38 87.35 C 361.38 87.9 361.82 88.34 362.37 88.34 L 372.47 88.34 C 373.02 88.34 373.46 87.9 373.46 87.35 L 373.46 81.45 C 373.46 80.9 373.02 80.45 372.47 80.45 Z M 372.47 80.45 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="362.862" y="86.775"/>
 <use xlink:href="#glyph-0-3" x="366.547" y="86.775"/>

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/06-countability-separation/exercises.md
-source_hash: "6e18846a"
+source_hash: "76c03025"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Normal bir uzayın kapalı bir alt uzayının normal olduğunu gösterin. Sonra,
 
 ::: exercise exr:sax-lean {level=2 lean=true}
 Mathlib ile Lean'de, bir $T_1$ uzayının her sonlu kümesinin kapalı olduğunu ve normal bir uzaya kapalı bir gömmesi olan bir uzayın normal olduğunu ispatlayın. İfadeler, `[T1Space X]` altında `s.Finite → IsClosed s` ve `[NormalSpace Y]` altında `f : X → Y` için `Topology.IsClosedEmbedding f → NormalSpace X` biçimindedir. Mathlib'deki `NormalSpace`, $T_1$ koşulunu içermez.
+:::
+
+::: lean exr:sax-lean
 :::
 
 ::: exercise exr:sax-well-ordered-1c {level=3}

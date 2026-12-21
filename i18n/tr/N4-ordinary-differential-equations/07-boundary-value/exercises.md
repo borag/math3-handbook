@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/07-boundary-value/exercises.md
-source_hash: "99c51ae3"
+source_hash: "7a0ace08"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ $[0, \pi]$ aralığında $y(0) = y(\pi) = 0$ ile $y'' + y = g$ problemini ele al
 $t = \frac12$ noktasında, @eq:bvp-green-tent formülündeki $G_0(\frac12, s)$ çadırı, $s \le \frac12$ için $\frac{s}{2}$, $s \ge \frac12$ için $\frac{1 - s}{2}$ değerini alır ve uç değerleri sıfır olan $-y'' = 1$ çözümü için $y(\frac12) = \frac18$ olur. Lean'de şunu ispatlayın:
 $$ \int_0^{1/2} \frac{s}{2} \, ds + \int_{1/2}^1 \frac{1 - s}{2} \, ds = \frac18 , $$
 Burada integraller `intervalIntegral` olarak yazılsın.
+:::
+
+::: lean exr:bvp-lean
 :::
 
 ::: exercise exr:bvp-periodic {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G1-topology/11-complete-baire/exercises.md
-source_hash: "9aa504e6"
+source_hash: "b1de3df1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Bir Baire uzayının açık bir alt uzayının Baire uzayı olduğunu gösterin.
 
 ::: exercise exr:cplt-lean {level=2 lean=true}
 Lean ve Mathlib ile, bir Baire uzayında yoğun açık kümelerin sayılabilir bir kesişiminin yoğun olduğunu ve bir Polonya uzayının bir $G_\delta$ alt kümesinin Polonya uzayı olduğunu ispatlayın. İspatların kullandığı aksiyomları yazdırın.
+:::
+
+::: lean exr:cplt-lean
 :::
 
 ::: exercise exr:cplt-uniform-topology {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/exercises.md
-source_hash: "0a1cab68"
+source_hash: "efb7811d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $a = 1$ ve $q = 0.05, 0.1, 0.2, 0.3, 0.5$ için Mathieu denkleminin $\Delta$ de�
 
 ::: exercise exr:lvar-lean {level=2 lean=true}
 Her gerçek $t$ için $\det \begin{bmatrix} e^t & e^{2t} \\ e^t & 2e^{2t} \end{bmatrix} = e^{3t}$ olduğunu Lean'de ispatlayın. Bu, @exr:lvar-wronskian-exp alıştırmasındaki Wronskiyendir.
+:::
+
+::: lean exr:lvar-lean
 :::
 
 ::: exercise exr:lvar-normal-form {level=3}

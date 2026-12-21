@@ -1,7 +1,7 @@
 ---
 title: Maksimal çözümler
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/03-exu-maximal.md
-source_hash: "aecbfd67"
+source_hash: "d3173ab5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $y(0) = 0.5$ olan $y' = y^2 - t$ denkleminin iki çözümü: biri $[-2, 0.5]$ ü
 
 ::: definition def:exu-maximal (Maksimal çözüm)
 $J$ üzerinde $\mathbf{x}$ ile aynı olan ve bir $\tilde J \supsetneq J$ aralığında tanımlı hiçbir çözüm yoksa, @eq:exu-system denkleminin $\mathbf{x} \colon J \to \mathbb{R}^n$ çözümüne **maksimal çözüm** (maximal solution) denir. Bu durumda çözümün tanımlı olduğu $J$ aralığına **maksimal aralık** (maximal interval) denir.
+:::
+
+::: lean def:exu-maximal
 :::
 
 Yani maksimal bir çözüm genişletilemez. Sonraki teorem, $U$'nun her noktasının tek bir maksimal çözümün grafiği üzerinde olduğunu ve bu noktadan geçen diğer her çözümün onun bir parçası olduğunu söyler.

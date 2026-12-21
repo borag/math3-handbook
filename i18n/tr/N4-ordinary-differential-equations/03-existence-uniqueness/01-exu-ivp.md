@@ -1,7 +1,7 @@
 ---
 title: Sistemler için başlangıç değer problemi
 source: content/N4-ordinary-differential-equations/03-existence-uniqueness/01-exu-ivp.md
-source_hash: "030a8b86"
+source_hash: "8d4bca7e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $U$'nun her noktasının bir $V \subseteq U$ komşuluğu ve şu koşulu sağlaya
 $$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \, \lVert \mathbf{x} - \mathbf{y} \rVert \qquad \text{şu noktaların her biri için: } (t, \mathbf{x}), (t, \mathbf{y}) \in V . $$
 :::
 
+::: lean def:exu-locally-lipschitz
+:::
+
 $L$ sabiti noktadan noktaya değişebilir. $\mathbb{R}^2$ üzerinde $f(t, x) = x^2$ fonksiyonu yerel Lipschitz'tir, çünkü $|x|, |y| \le R$ için $|x^2 - y^2| = |x + y| \, |x - y| \le 2R |x - y|$ olur. Ancak hiçbir $[a, b] \times \mathbb{R}$ şeridinde Lipschitz koşulunu sağlamaz. $f(t, x) = |x|^{2/3}$ fonksiyonu yerel Lipschitz değildir: bir $(t, 0)$ noktasının yakınında $|x|^{2/3}/|x| = |x|^{-1/3}$ oranı sınırsızdır. @sec:exu-peano bu fonksiyon için neyin ters gittiğini gösterir.
 
 Koşul bütün pürüzsüz sağ taraflar için geçerlidir. $U$ üzerinde bir $\mathbf{f}$ dönüşümü için, $(t, \mathbf{x})$ noktasında $\partial f_i/\partial x_j$ kısmi türevlerinden oluşan $n \times n$ matrisi $D_{\mathbf{x}}\mathbf{f}(t, \mathbf{x})$ ile gösteririz.
@@ -45,6 +48,9 @@ $\partial f_i / \partial x_j$ kısmi türevleri $U$ üzerinde var ve sürekli ol
 
 ::: proof
 $(t_0, \mathbf{x}_0) \in U$ olsun. $U$ açık olduğu için, $V = [t_0 - a, t_0 + a] \times \bar B$ kümesinin $U$ içinde kaldığı $a, r > 0$ sayıları vardır; burada $\bar B$, $\mathbf{x}_0$ merkezli $r$ yarıçaplı kapalı yuvardır. $V$ kapalı ve sınırlıdır, bu yüzden kompakttır (@thm:cpt-heine-borel). $(t, \mathbf{x}) \mapsto \lVert D_{\mathbf{x}}\mathbf{f}(t, \mathbf{x}) \rVert$ fonksiyonu süreklidir, bu yüzden $V$ üzerinde bir $L$ maksimumu vardır (@thm:mcont-extreme-value). $|t - t_0| \le a$ olan bir $t$ sabitleyelim. Kısmi türevleri sürekli olduğu için $\mathbf{x} \mapsto \mathbf{f}(t, \mathbf{x})$ dönüşümü $\bar B$ yuvarının bir komşuluğunda türevlenebilirdir ve yuvar dışbükeydir. @cor:chain-convex-lipschitz, $r$ yarıçaplı açık yuvara uygulanıp süreklilikle kapanışına genişletilince, $\mathbf{x}, \mathbf{y} \in \bar B$ için $\lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ verir. $V$'nin içi, bu sabitle $(t_0, \mathbf{x}_0)$ noktasının bir komşuluğudur.
+:::
+
+::: lean prop:exu-c1-lipschitz
 :::
 
 @eq:exu-pendulum sarkacında $D_{\mathbf{x}}\mathbf{f} = \begin{bmatrix} 0 & 1 \\ -\cos x_1 & 0 \end{bmatrix}$ olur ve Öklid normu için operatör normu en çok $1$'dir. Bu üst sınır, dışbükey olan bütün $\mathbb{R}^2$ üzerinde geçerlidir, bu yüzden sarkaç bütün düzlemde $L = 1$ ile bir Lipschitz koşulunu sağlar. Sürekli katsayılı bir $\mathbf{x}' = A(t)\mathbf{x} + \mathbf{b}(t)$ doğrusal sisteminde $D_{\mathbf{x}}\mathbf{f} = A(t)$ olur, bu yüzden her $[a, b] \times \mathbb{R}^n$ şeridinde bir Lipschitz koşulunu sağlar.

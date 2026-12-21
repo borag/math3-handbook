@@ -1,7 +1,7 @@
 ---
 title: Urysohn lemması
 source: content/G1-topology/07-urysohn-tietze/02-ury-lemma.md
-source_hash: "dc8b2ed9"
+source_hash: "fd235318"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \overline{U_{r^-}} \subseteq U_r \subseteq \overline{U_r} \subseteq U_{r^+} .
 $(U_r)_{r \in D}$ kümeleri @lem:ury-family lemmasının koşullarını sağlar, bu yüzden lemmadaki $f$ fonksiyonu süreklidir. $A \subseteq U_0$ üzerinde $f \le 0$ olur, yani $f = 0$ olur. $B$'nin bir noktası $U_1$ içinde değildir, bu yüzden orada $f \ge 1$ olur ve $f = 1$ olur.
 :::
 
+::: lean thm:ury-urysohn
+:::
+
 İspat her adımda bir seçim yapar, toplamda sayılabilir sayıda seçim. @fig:ury-dyadic, düzlemdeki iki disk için kümeleri birinci adımdan sonra ve üçüncü adımdan sonra gösteriyor.
 
 ::: figure fig:ury-dyadic {fig=g1-ury-dyadic width=0.95}
@@ -40,6 +43,9 @@ Lemmanın bir tersi vardır, bu yüzden Urysohn fonksiyonlarının varlığı no
 
 ::: proposition prop:ury-converse (Fonksiyonlar normallik verir)
 $X$ bir $T_1$ uzayı olsun ve herhangi iki ayrık kapalı $A$ ve $B$ kümesi için $A$ üzerinde $f = 0$ ve $B$ üzerinde $f = 1$ olan sürekli bir $f \colon X \to [0, 1]$ bulunsun. O zaman $X$ normaldir.
+:::
+
+::: lean prop:ury-converse
 :::
 
 İspat kısadır; @exr:ury-converse-proof alıştırması onu istiyor.

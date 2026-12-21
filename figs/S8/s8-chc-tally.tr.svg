@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.01pt" height="126.33pt" viewBox="0 0 249.01 126.33">
 <!-- figure s8-chc-tally from figs/S8/s8-chc-dice.py, function tally_graph; fig:chc-tally -->
-<metadata id="m3-figure">{"name": "s8-chc-tally", "source": "figs/S8/s8-chc-dice.py", "function": "tally_graph", "labels": ["fig:chc-tally"], "sha256": "2ef8fcc074b946e53b8af239009a9b5bd2d93948b5ca78c0a998b784d6423f6d"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-tally", "source": "figs/S8/s8-chc-dice.py", "function": "tally_graph", "labels": ["fig:chc-tally"], "sha256": "cf462268d99c40a31439447dd391b6ed57288c10c4a37ca057b0fc08b95983a2"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,41 +143,41 @@
 <use xlink:href="#glyph-0-5" x="43.506" y="106.231"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="43.736" y="57.707"/>
+<use xlink:href="#glyph-1-0" x="43.736" y="76.084"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="76.44" y="106.247"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="75.058" y="47.147"/>
-<use xlink:href="#glyph-1-1" x="78.283" y="47.147"/>
+<use xlink:href="#glyph-1-1" x="75.058" y="70.839"/>
+<use xlink:href="#glyph-1-1" x="78.283" y="70.839"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="109.402" y="106.247"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="108.02" y="52.434"/>
-<use xlink:href="#glyph-1-2" x="111.246" y="52.434"/>
+<use xlink:href="#glyph-1-1" x="108.02" y="73.468"/>
+<use xlink:href="#glyph-1-2" x="111.246" y="73.468"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="142.337" y="106.247"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="142.567" y="62.98"/>
+<use xlink:href="#glyph-1-3" x="142.567" y="78.742"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="175.3" y="106.254"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="173.917" y="41.888"/>
-<use xlink:href="#glyph-1-4" x="177.143" y="41.888"/>
+<use xlink:href="#glyph-1-1" x="173.917" y="68.223"/>
+<use xlink:href="#glyph-1-4" x="177.143" y="68.223"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="208.234" y="106.254"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="206.852" y="52.434"/>
-<use xlink:href="#glyph-1-2" x="210.077" y="52.434"/>
+<use xlink:href="#glyph-1-1" x="206.852" y="73.468"/>
+<use xlink:href="#glyph-1-2" x="210.077" y="73.468"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-2-0" x="237.027" y="47.401"/>

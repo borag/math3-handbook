@@ -1,7 +1,7 @@
 ---
 title: Korunumlu sistemler
 source: content/N4-ordinary-differential-equations/11-phase-plane/03-phpl-conservative.md
-source_hash: "90c997e1"
+source_hash: "c6a68495"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir doğru üzerindeki bir parçacık, yalnızca konumuna bağlı bir kuvvet his
 $I$ açık bir aralık ve $V \colon I \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun. $x'' = -V'(x)$ denklemi ya da
 $$ x' = y , \qquad y' = -V'(x) $$ {#eq:phpl-conservative}
 sistemine $W = I \times \mathbb{R}$ üzerinde bir **korunumlu sistem** (conservative system) denir, $V$ fonksiyonuna da sistemin **potansiyel enerji**si (potential energy) denir. $E(x, y) = \tfrac12 y^2 + V(x)$ fonksiyonu onun enerjisidir.
+:::
+
+::: lean def:phpl-conservative
 :::
 
 $I$ üzerindeki her sürekli $F$ kuvvetinin bir potansiyeli vardır: $V(x) = -\int_{x_0}^x F(s) \, ds$. Bu yüzden $F$ fonksiyonu $C^1$ sınıfından olan her $x'' = F(x)$ denklemi korunumlu bir sistemdir. $x'' = -\sin x$ sarkacı için $V = -\cos x$, $x'' = -x - x^3$ yayı için $V = \tfrac12 x^2 + \tfrac14 x^4$ olur.
@@ -30,6 +33,9 @@ $I$ üzerindeki her sürekli $F$ kuvvetinin bir potansiyeli vardır: $V(x) = -\i
 2. $u(t) = x(-t)$ ve $v(t) = -y(-t)$ olsun. O zaman $u'(t) = -x'(-t) = -y(-t) = v(t)$ ve $v'(t) = y'(-t) = -V'(x(-t)) = -V'(u(t))$.
 
 3. Alan, $y = 0$ ve $V'(x) = 0$ olduğu yerde sıfırdır. $(c, 0)$ noktasındaki Jacobi matrisi $\begin{pmatrix} 0 & 1 \\ -V''(c) & 0 \end{pmatrix}$ ve karakteristik polinomu $\lambda^2 + V''(c)$ olur. $V''(c) < 0$ ise kökleri gerçek ve zıt işaretlidir.
+:::
+
+::: lean thm:phpl-energy
 :::
 
 $V''(c) > 0$ olan bir $c$ noktasında doğrusal sistem bir merkezdir ve doğrusal tür hiçbir şeye karar vermez (@sec:phpl-portraits kısmındaki tarifin 2. adımı). Enerji karar verir. $E = e$ düzey kümesi, $V(x) \le e$ olan $x$ değerleri için $y = \pm\sqrt{2(e - V(x))}$ noktalarının kümesidir. Toplam enerjisi $e$ olan ve $V$'nin grafiği üzerinde yuvarlanan bir bilye düşünün. Bilye $V(x) \le e$ olan yerde hareket eder ve $V(x) = e$ olan yerde geri döner. İki dönüş noktası arasındaki bir kuyudaysa sonsuza kadar ileri geri yuvarlanır.

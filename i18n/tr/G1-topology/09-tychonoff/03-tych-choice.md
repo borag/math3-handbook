@@ -1,7 +1,7 @@
 ---
 title: Diğer ispatlar ve seçimin bedeli
 source: content/G1-topology/09-tychonoff/03-tych-choice.md
-source_hash: "64d34d5b"
+source_hash: "4aff6768"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $X_i$ içinde açık olan $U$ kümeleri için $p_i^{-1}(U)$ kümeleri, çarpım 
 
 ::: proof (@thm:tych-tychonoff için ikinci ispat)
 $\mathcal{C}$, $\prod_i X_i$ çarpımının alt taban kümeleriyle yapılmış bir örtüsü olsun. Her $i$ için $\mathcal{C}_i$, $p_i^{-1}(U) \in \mathcal{C}$ olacak biçimdeki açık $U \subseteq X_i$ kümelerinin ailesi olsun. Hiçbir $\mathcal{C}_i$'nin $X_i$'yi örtmediğini varsayın. O zaman her $i$ için, $\mathcal{C}_i$'nin hiçbir üyesinde olmayan bir $x_i \in X_i$ noktası seçin. $x = (x_i)$ noktası $\mathcal{C}$'nin hiçbir üyesinde yer almaz ve bu yanlıştır. Demek ki $\mathcal{C}_i$ ailelerinden biri $X_i$'yi örter. $X_i$ kompakt olduğundan $\mathcal{C}_i$'nin sonlu sayıda $U_1, \dots, U_n$ üyesi $X_i$'yi örter ve o zaman $p_i^{-1}(U_1), \dots, p_i^{-1}(U_n)$ çarpımı örter. @thm:tych-alexander gereğince çarpım kompakttır.
+:::
+
+::: lean thm:tych-alexander
 :::
 
 Burada seçim yine iki yerde devreye girer: Zorn lemmasında ve $x_i$ noktalarının seçiminde.

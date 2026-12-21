@@ -1,7 +1,7 @@
 ---
 title: Bölümler
 source: content/G1-topology/03-subspaces-products-quotients/03-spq-quotients.md
-source_hash: "78be1549"
+source_hash: "98316c8f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,16 +12,25 @@ $X$ kümesi üzerinde bir $\sim$ denklik bağıntısı, sınıflarından oluşan
 $X$, üzerinde bir $\sim$ denklik bağıntısı bulunan bir topolojik uzay olsun ve $q \colon X \to X/{\sim}$ bölüm dönüşümü olsun. $X/{\sim}$ üzerindeki **bölüm topolojisi** (quotient topology), $q$'nun varış topolojisidir: sınıflardan oluşan bir $V$ kümesi, ancak ve ancak $q^{-1}(V)$ kümesi $X$'te açıksa açıktır.
 :::
 
+::: lean def:spq-quotient
+:::
+
 $q^{-1}(V)$ kümesi, $V$ içindeki sınıfların birleşimidir. Yani $X/{\sim}$ uzayının bir açık kümesi, birleşimi $X$'te açık olan bir sınıf ailesidir. Çoğu zaman bir $Y$ uzayı ve ona giden bir dönüşüm zaten verilmiştir ve $Y$'nin böyle bir bölüm uzayı olup olmadığını bilmek isteriz.
 
 ::: definition def:spq-quotient-map (Bölüm dönüşümü)
 Her $V \subseteq Y$ için, $V$ kümesi ancak ve ancak $f^{-1}(V)$ kümesi $X$'te açık ise $Y$'de açık oluyorsa, topolojik uzaylar arasındaki örten bir $f \colon X \to Y$ dönüşümüne **bölüm dönüşümü** (quotient map) denir.
 :::
 
+::: lean def:spq-quotient-map
+:::
+
 Bir bölüm dönüşümü süreklidir ve $Y$, $f$'nin varış topolojisine sahiptir. $f$ bir bölüm dönüşümüyse ve $x \sim x'$, $f(x) = f(x')$ anlamına geliyorsa, $x$'in sınıfını $f(x)$'e gönderen $X/{\sim} \to Y$ birebir örten dönüşümü bir homeomorfizmadır. Yani $Y$, $X$'in “aynı görüntü” bağıntısına göre bölüm uzayıdır. Varış topolojisi evrensel özelliği de verir, bu kez sınıflar üzerinde sabit olan dönüşümler için.
 
 ::: theorem thm:spq-quotient-universal (Bölüm uzayından çıkan dönüşümler)
 $f \colon X \to Y$ bir bölüm dönüşümü olsun ve $g \colon X \to Z$ sürekli olsun, ayrıca her $f^{-1}(y)$ kümesi üzerinde sabit olsun. O zaman $h \circ f = g$ koşulunu sağlayan tek bir $h \colon Y \to Z$ dönüşümü vardır ve $h$ süreklidir. $g$ de bir bölüm dönüşümüyse ve ancak ve ancak $f(x) = f(x')$ ise $g(x) = g(x')$ oluyorsa, $h$ bir homeomorfizmadır.
+:::
+
+::: lean thm:spq-quotient-universal
 :::
 
 @exr:spq-quotient-universal alıştırması teoremi ispatlar. Teoremi kullanmak için bir dönüşümün bölüm dönüşümü olduğunu göstermenin yollarına ihtiyacımız var; sıradaki test birçok durumu kapsar.
@@ -32,6 +41,9 @@ Açık dönüşüm ya da kapalı dönüşüm olan sürekli bir $f \colon X \to Y
 
 ::: proof
 $f^{-1}(V)$ açık olsun. $f$ örten olduğu için $f(f^{-1}(V)) = V$ olur. $f$ açıksa $V$ açıktır. $f$ kapalıysa $f(X \setminus f^{-1}(V)) = Y \setminus V$ kapalıdır, dolayısıyla yine $V$ açıktır. Öteki yön, $f$ sürekli olduğu için geçerlidir.
+:::
+
+::: lean prop:spq-closed-surjection
 :::
 
 N3'te, kompakt bir $K$ metrik uzayından bir metrik uzaya giden sürekli bir dönüşüm kapalıdır. $K$'nin kapalı bir alt kümesi kompakttır (@prop:cpt-closed-subset), görüntüsü kompakttır (@thm:mcont-compact-image) ve kompakt kümeler kapalıdır (@prop:cpt-closed-bounded). Bölüm 5 aynısını genel olarak kompakt uzaylar için ispatlar.

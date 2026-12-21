@@ -1,7 +1,7 @@
 ---
 title: "y'' + λy = 0 özdeğer problemi"
 source: content/N4-ordinary-differential-equations/07-boundary-value/05-bvp-eigen.md
-source_hash: "2a5cb1a1"
+source_hash: "8e529323"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Uçları sabit, uzunluğu $L$ olan bir tel modlarla titreşir: modların her bir
 $[a, b]$ üzerinde $L y = y'' + p y' + q y$ olsun ve $B_1 y = B_2 y = 0$ homojen koşulları verilsin. Şu problemin $y \ne 0$ çözümüne sahip olduğu $\lambda$ sayılarını arayan probleme **özdeğer problemi** (eigenvalue problem) denir:
 $$ L y + \lambda y = 0 , \qquad B_1 y = B_2 y = 0 $$ {#eq:bvp-eigen-problem}
 Böyle bir $\lambda$ problemin bir özdeğeridir, böyle bir $y$ ise $\lambda$ için bir özfonksiyondur.
+:::
+
+::: lean def:bvp-eigenvalue
 :::
 
 $L y = y''$ ile problem $-y'' = \lambda y$ olur. Koşulları sağlayan fonksiyonlar üzerinde $y \mapsto -y''$ operatörü bir matrisin rolünü oynar ve tanım, A1'deki [[eigenvalue|özdeğer]] tanımıdır; yalnızca vektörlerin yerine fonksiyonlar vardır. @thm:bvp-alternative gereğince $\lambda$, ancak ve ancak bu koşullarla $L y + \lambda y = g$ problemi ikinci durumdaysa bir özdeğerdir. Yani özdeğerler, sınır değer probleminin çözümlerinin tek olmadığı $\lambda$ değerleridir.
@@ -36,6 +39,9 @@ Sınır terimi her durumda $0$'dır: birincide $y$ uçlarda sıfırdır, ikincid
 Şimdi $\mu > 0$ için $\lambda = \mu^2$ olsun. Bu durumda $y = c_1 \cos \mu t + c_2 \sin \mu t$ ve $y' = \mu (-c_1 \sin \mu t + c_2 \cos \mu t)$ olur. Dirichlet koşullarında $y(0) = 0$ bize $c_1 = 0$ verir. $c_2 \ne 0$ iken $y(L) = c_2 \sin \mu L = 0$ olması için $\mu L = n\pi$ gerekir. Neumann koşullarında $y'(0) = 0$ bize $c_2 = 0$ verir ve $y'(L) = -c_1 \mu \sin \mu L = 0$ için $\mu L = n \pi$ gerekir. Periyodik koşullarda iki denklem şudur:
 $$ c_1 (\cos \mu L - 1) + c_2 \sin \mu L = 0 , \qquad -c_1 \sin \mu L + c_2 (\cos \mu L - 1) = 0 . $$
 Bu sistemin determinantı $(\cos \mu L - 1)^2 + \sin^2 \mu L = 2 - 2 \cos \mu L$ değeridir. Bu değer ancak ve ancak $\mu L = 2n\pi$ ise $0$'dır. O zaman dört katsayının hepsi $0$ olur, dolayısıyla her $(c_1, c_2)$ ikilisi bir çözümdür.
+:::
+
+::: lean prop:bvp-dirichlet-eigen
 :::
 
 $y$ yerine karmaşık eşleniği $\bar y$ ile aynı kısmi integral, başka karmaşık özdeğer olmadığını gösterir. Dirichlet probleminde $\sin \frac{n\pi t}{L}$ özfonksiyonunun aralığın içinde tam olarak $n - 1$ sıfırı vardır. @fig:bvp-eigenfunctions içindeki resim bunu $L = 1$ için gösterir. Bölüm 8 bu sayımı, genel denklemler için Sturm yöntemleriyle ispatlar. Tel için $\lambda_n = (n\pi / L)^2$ değerleri, en düşük frekansın $n$ katı frekansları verir: bir telin üst sesleri, Bölüm 6'daki davulunkilerin aksine, temel sesin tam katlarıdır.

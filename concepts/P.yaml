@@ -3198,8 +3198,10 @@
   term:
     en: Markov kernel
     vi: hạch Markov
+    tr: Markov çekirdeği
   forms:
     en: [Markov kernels]
+    tr: [Markov çekirdekleri]
   home: P3/12-markov-processes/01-mkv-kernels
   prerequisites: [probability-kernel, markov-chain]
   mathlib: ProbabilityTheory.IsMarkovKernel
@@ -3207,12 +3209,14 @@
   term:
     en: canonical chain
     vi: xích chính tắc
+    tr: kanonik zincir
   home: P3/12-markov-processes/02-mkv-canonical
   prerequisites: [markov-kernel, product-sigma-algebra]
 - id: ionescu-tulcea-theorem
   term:
     en: Ionescu-Tulcea theorem
     vi: định lý Ionescu-Tulcea
+    tr: Ionescu-Tulcea teoremi
   home: P3/12-markov-processes/02-mkv-canonical
   prerequisites: [markov-kernel, product-sigma-algebra]
   mathlib: ProbabilityTheory.Kernel.traj
@@ -3220,74 +3224,91 @@
   term:
     en: strong Markov property
     vi: tính Markov mạnh
+    tr: güçlü Markov özelliği
   home: P3/12-markov-processes/03-mkv-strong-markov
   prerequisites: [canonical-markov-chain, stopping-time]
 - id: poisson-process
   term:
     en: Poisson process
     vi: quá trình Poisson
+    tr: Poisson süreci
   forms:
     en: [Poisson processes]
+    tr: [Poisson süreçleri]
   home: P3/12-markov-processes/04-mkv-poisson
   prerequisites: [poisson-distribution, exponential-distribution]
 - id: thinning-of-process
   term:
     en: thinning
     vi: phép tỉa
+    tr: seyreltme
   home: P3/12-markov-processes/05-mkv-poisson-operations
   prerequisites: [poisson-process]
 - id: q-matrix
   term:
     en: Q-matrix
     vi: ma trận Q
+    tr: Q-matrisi
   forms:
     en: [Q-matrices]
+    tr: [Q-matrisleri]
   home: P3/12-markov-processes/06-mkv-continuous-time
   prerequisites: [transition-matrix]
 - id: jump-chain
   term:
     en: jump chain
     vi: xích nhảy
+    tr: sıçrama zinciri
   forms:
     en: [jump chains]
+    tr: [sıçrama zincirleri]
   home: P3/12-markov-processes/06-mkv-continuous-time
   prerequisites: [q-matrix, markov-chain]
 - id: holding-time
   term:
     en: holding time
     vi: thời gian lưu
+    tr: kalma süresi
   forms:
     en: [holding times]
+    tr: [kalma süreleri]
   home: P3/12-markov-processes/06-mkv-continuous-time
   prerequisites: [jump-chain, exponential-distribution]
 - id: continuous-time-markov-chain
   term:
     en: Markov chain in continuous time
     vi: xích Markov thời gian liên tục
+    tr: sürekli zamanlı Markov zinciri
   forms:
     en: [Markov chains in continuous time]
+    tr: [sürekli zamanlı Markov zincirleri]
   home: P3/12-markov-processes/06-mkv-continuous-time
   prerequisites: [jump-chain, holding-time]
 - id: birth-death-chain
   term:
     en: birth and death chain
     vi: xích sinh tử
+    tr: doğum-ölüm zinciri
   forms:
     en: [birth and death chains]
+    tr: [doğum-ölüm zincirleri]
   home: P3/12-markov-processes/06-mkv-continuous-time
   prerequisites: [continuous-time-markov-chain]
 - id: mm1-queue
   term:
     en: M/M/1 queue
     vi: hàng đợi M/M/1
+    tr: M/M/1 kuyruğu
   home: P3/12-markov-processes/07-mkv-queue
   prerequisites: [birth-death-chain, poisson-process]
 - id: gaussian-process
   term:
     en: Gaussian process
     vi: quá trình Gauss
+    tr: Gauss süreci
   forms:
     en: [Gaussian processes]
+    tr: [Gauss süreçleri]
   home: P3/13-brownian-motion/02-brown-definition
   prerequisites: [gaussian-random-vector, covariance]
   mathlib: ProbabilityTheory.IsGaussianProcess
@@ -3295,6 +3316,7 @@
   term:
     en: Brownian motion
     vi: chuyển động Brown
+    tr: Brown hareketi
   home: P3/13-brownian-motion/02-brown-definition
   prerequisites: [gaussian-process, continuous-function]
   mathlib: ProbabilityTheory.IsBrownianReal
@@ -3302,25 +3324,32 @@
   term:
     en: Schauder functions
     vi: các hàm Schauder
+    tr: Schauder fonksiyonları
   forms:
     en: [Schauder function]
+    tr: [Schauder fonksiyonu]
   home: P3/13-brownian-motion/03-brown-levy
   prerequisites: [continuous-function, uniform-convergence]
 - id: wiener-measure
   term:
     en: Wiener measure
     vi: độ đo Wiener
+    tr: Wiener ölçüsü
   home: P3/13-brownian-motion/03-brown-levy
   prerequisites: [brownian-motion, image-measure]
 - id: brownian-scaling
   term:
     en: Brownian scaling
     vi: phép co giãn Brown
+    tr: Brown ölçeklemesi
   home: P3/13-brownian-motion/04-brown-invariance
   prerequisites: [brownian-motion]
 - id: quadratic-variation
   term:
     en: quadratic variation
     vi: biến phân bậc hai
+    tr: karesel değişim
+  forms:
+    tr: [kuadratik varyasyon]
   home: P3/13-brownian-motion/05-brown-paths
   prerequisites: [brownian-motion, total-variation]
