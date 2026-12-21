@@ -3627,3 +3627,582 @@
     vi: phương pháp Levenberg-Marquardt
   home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
   prerequisites: [gauss-newton-method, trust-region-method]
+# C4 Chapter 9 Interior point methods
+- id: quadratic-penalty-method
+  term:
+    en: quadratic penalty method
+    vi: phương pháp phạt bậc hai
+  forms:
+    en: [penalty method, penalty methods]
+    vi: [phương pháp phạt]
+  home: C4/09-interior-point/01-ipm-penalty
+  prerequisites: [lagrange-multiplier, condition-number]
+- id: exact-penalty-function
+  term:
+    en: exact penalty function
+    vi: hàm phạt chính xác
+  home: C4/09-interior-point/01-ipm-penalty
+  prerequisites: [quadratic-penalty-method, lagrange-multiplier]
+- id: augmented-lagrangian
+  term:
+    en: augmented Lagrangian
+    vi: hàm Lagrange tăng cường
+  forms:
+    en: [method of multipliers]
+    vi: [phương pháp nhân tử]
+  home: C4/09-interior-point/02-ipm-augmented
+  prerequisites: [quadratic-penalty-method, lagrange-function, lagrange-dual-function]
+- id: logarithmic-barrier
+  term:
+    en: logarithmic barrier
+    vi: hàm chắn logarit
+  forms:
+    en: [log barrier, barrier method, barrier function]
+    vi: [hàm chắn, phương pháp hàm chắn]
+  home: C4/09-interior-point/03-ipm-barrier
+  prerequisites: [convex-function, convex-optimization-problem]
+- id: central-path
+  term:
+    en: central path
+    vi: đường trung tâm
+  home: C4/09-interior-point/03-ipm-barrier
+  prerequisites: [logarithmic-barrier, lagrange-dual-function, weak-duality]
+- id: self-concordant-function
+  term:
+    en: self-concordant
+    vi: tự tương hợp
+  forms:
+    en: [self-concordant function, self-concordant functions]
+    vi: [hàm tự tương hợp]
+  home: C4/09-interior-point/04-ipm-self-concordance
+  prerequisites: [convex-function, newton-decrement, newton-method-minimization]
+- id: path-following-method
+  term:
+    en: path-following method
+    vi: phương pháp bám đường
+  home: C4/09-interior-point/05-ipm-path-following
+  prerequisites: [central-path, linear-program, complementary-slackness]
+- id: primal-dual-interior-point-method
+  term:
+    en: primal-dual interior point method
+    vi: phương pháp điểm trong gốc-đối ngẫu
+  forms:
+    en: [interior point method, interior point methods]
+    vi: [phương pháp điểm trong]
+  home: C4/09-interior-point/06-ipm-primal-dual
+  prerequisites: [path-following-method, cholesky-factorization]
+- id: semidefinite-program
+  term:
+    en: semidefinite program
+    vi: quy hoạch nửa xác định
+  forms:
+    en: [semidefinite programs, semidefinite programming, SDP]
+    vi: [bài toán quy hoạch nửa xác định]
+  home: C4/09-interior-point/07-ipm-conic
+  prerequisites: [positive-semidefinite, dual-cone, linear-program]
+- id: second-order-cone-program
+  term:
+    en: second-order cone program
+    vi: quy hoạch nón bậc hai
+  forms:
+    en: [second-order cone programs]
+    vi: [bài toán quy hoạch nón bậc hai]
+  home: C4/09-interior-point/07-ipm-conic
+  prerequisites: [convex-cone, dual-cone, linear-program]
+# C4 Chapter 10 Proximal methods
+- id: subgradient-method
+  term:
+    en: subgradient method
+    vi: phương pháp dưới gradient
+  home: C4/10-proximal-methods/01-prox-subgradient
+  prerequisites: [subgradient, step-size, first-order-method]
+- id: proximal-operator
+  term:
+    en: proximal operator
+    vi: toán tử gần kề
+  forms:
+    en: [proximal map, prox]
+    vi: [ánh xạ gần kề, prox]
+  home: C4/10-proximal-methods/02-prox-operator
+  prerequisites: [subdifferential, convex-projection, indicator-function-set]
+- id: soft-thresholding
+  term:
+    en: soft thresholding
+    vi: ngưỡng mềm
+  home: C4/10-proximal-methods/02-prox-operator
+  prerequisites: [proximal-operator]
+- id: nonexpansive-map
+  term:
+    en: nonexpansive
+    vi: không giãn
+  forms:
+    en: [nonexpansive map]
+    vi: [ánh xạ không giãn]
+  home: C4/10-proximal-methods/03-prox-moreau
+  prerequisites: [lipschitz-map]
+- id: firmly-nonexpansive-map
+  term:
+    en: firmly nonexpansive
+    vi: không giãn chặt
+  forms:
+    en: [firmly nonexpansive map]
+    vi: [ánh xạ không giãn chặt]
+  home: C4/10-proximal-methods/03-prox-moreau
+  prerequisites: [nonexpansive-map]
+- id: moreau-envelope
+  term:
+    en: Moreau envelope
+    vi: bao Moreau
+  home: C4/10-proximal-methods/03-prox-moreau
+  prerequisites: [proximal-operator, l-smooth-function]
+- id: lasso
+  term:
+    en: lasso
+    vi: lasso
+  home: C4/10-proximal-methods/04-prox-gradient
+  prerequisites: [soft-thresholding]
+- id: proximal-gradient-method
+  term:
+    en: proximal gradient method
+    vi: phương pháp gradient gần kề
+  forms:
+    en: [ISTA, forward-backward splitting]
+    vi: [ISTA, tách tiến-lùi]
+  home: C4/10-proximal-methods/04-prox-gradient
+  prerequisites: [proximal-operator, l-smooth-function, projected-gradient-method]
+- id: fista
+  term:
+    en: FISTA
+    vi: FISTA
+  home: C4/10-proximal-methods/05-prox-fista
+  prerequisites: [proximal-gradient-method, accelerated-gradient-method]
+- id: admm
+  term:
+    en: alternating direction method of multipliers
+    vi: phương pháp nhân tử hướng luân phiên
+  forms:
+    en: [ADMM]
+    vi: [ADMM]
+  home: C4/10-proximal-methods/06-prox-admm
+  prerequisites: [proximal-operator, lagrangian-saddle-point]
+# Chapter 2 Linear models in practice
+- id: basis-expansion
+  term:
+    en: basis expansion
+    vi: khai triển cơ sở
+  forms:
+    en: [basis expansions]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [linear-regression-model, design-matrix]
+- id: regression-spline
+  term:
+    en: regression spline
+    vi: spline hồi quy
+  forms:
+    en: [regression splines]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [basis-expansion, cubic-spline]
+- id: b-spline-basis
+  term:
+    en: B-spline basis
+    vi: cơ sở B-spline
+  forms:
+    en: [B-splines, B-spline]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [regression-spline]
+- id: interaction-term
+  term:
+    en: interaction term
+    vi: số hạng tương tác
+  forms:
+    en: [interaction terms]
+  home: C5/02-linear-models/04-linm-categorical
+  prerequisites: [indicator-regressor, interaction-effect]
+- id: huber-loss
+  term:
+    en: Huber loss
+    vi: hàm tổn thất Huber
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [convex-function, least-squares-estimator]
+- id: m-estimator
+  term:
+    en: M-estimator
+    vi: ước lượng M
+  forms:
+    en: [M-estimators, M-estimation]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [huber-loss]
+- id: iteratively-reweighted-least-squares
+  term:
+    en: iteratively reweighted least squares
+    vi: bình phương tối thiểu có trọng số lặp
+  forms:
+    en: [IRLS]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [weighted-least-squares, m-estimator]
+- id: breakdown-point
+  term:
+    en: breakdown point
+    vi: điểm sụp đổ
+  forms:
+    en: [breakdown points]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [outlier, median]
+- id: check-loss
+  term:
+    en: check loss
+    vi: hàm tổn thất check
+  forms:
+    en: [pinball loss]
+  home: C5/02-linear-models/07-linm-quantile
+  prerequisites: [sample-quantile]
+- id: quantile-regression
+  term:
+    en: quantile regression
+    vi: hồi quy phân vị
+  forms:
+    en: [regression quantile, regression quantiles]
+  home: C5/02-linear-models/07-linm-quantile
+  prerequisites: [check-loss, linear-program]
+- id: within-cluster-sum-of-squares
+  term:
+    en: within-cluster sum of squares
+    vi: tổng bình phương trong cụm
+  forms:
+    en: [within-cluster sums of squares]
+    vi: [tổng bình phương trong các cụm]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [partition, euclidean-distance, sample-mean]
+- id: k-means-problem
+  term:
+    en: k-means problem
+    vi: bài toán k-means
+  forms:
+    en: [k-means]
+    vi: [k-means]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [within-cluster-sum-of-squares, partition]
+- id: voronoi-partition
+  term:
+    en: Voronoi partition
+    vi: phân hoạch Voronoi
+  forms:
+    en: [Voronoi cell, Voronoi cells]
+    vi: [ô Voronoi]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [euclidean-distance, convex-set, partition]
+- id: lloyds-algorithm
+  term:
+    en: Lloyd's algorithm
+    vi: thuật toán Lloyd
+  home: C5/07-k-means/03-kmc-lloyd
+  prerequisites: [k-means-problem, voronoi-partition, local-minimum]
+- id: k-means-plus-plus
+  term:
+    en: k-means++
+    vi: k-means++
+  home: C5/07-k-means/04-kmc-plusplus
+  prerequisites: [lloyds-algorithm, expected-value]
+- id: hierarchical-clustering
+  term:
+    en: hierarchical clustering
+    vi: phân cụm phân cấp
+  forms:
+    en: [agglomerative clustering]
+    vi: [phân cụm gộp]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [partition, dissimilarity-matrix]
+- id: linkage-criterion
+  term:
+    en: linkage criterion
+    vi: tiêu chí liên kết
+  forms:
+    en: [linkage criteria, single linkage, complete linkage, average linkage, Ward linkage]
+    vi: [liên kết đơn, liên kết đầy đủ, liên kết trung bình, liên kết Ward]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [hierarchical-clustering, euclidean-distance, within-cluster-sum-of-squares, minimum-spanning-tree]
+- id: dendrogram
+  term:
+    en: dendrogram
+    vi: biểu đồ cây
+  forms:
+    en: [dendrograms]
+    vi: [dendrogram]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [hierarchical-clustering, linkage-criterion]
+- id: silhouette-coefficient
+  term:
+    en: silhouette coefficient
+    vi: hệ số silhouette
+  forms:
+    en: [silhouette, silhouettes]
+    vi: [silhouette]
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [partition, euclidean-distance]
+- id: gap-statistic
+  term:
+    en: gap statistic
+    vi: thống kê khoảng cách
+  forms:
+    en: [gap statistics]
+    vi: [thống kê gap]
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [within-cluster-sum-of-squares, k-means-problem]
+- id: adjusted-rand-index
+  term:
+    en: adjusted Rand index
+    vi: chỉ số Rand hiệu chỉnh
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [partition, expected-value]
+- id: similarity-graph
+  term:
+    en: similarity graph
+    vi: đồ thị tương tự
+  forms:
+    en: [similarity graphs]
+  home: C5/09-spectral-clustering/02-spc-graphs
+  prerequisites: [simple-graph, vertex-degree, dissimilarity-matrix, euclidean-distance]
+- id: normalized-laplacian
+  term:
+    en: normalized Laplacian
+    vi: ma trận Laplace chuẩn hóa
+  home: C5/09-spectral-clustering/03-spc-laplacians
+  prerequisites: [graph-laplacian, similarity-graph, rayleigh-quotient]
+- id: random-walk-laplacian
+  term:
+    en: random walk Laplacian
+    vi: ma trận Laplace bước ngẫu nhiên
+  home: C5/09-spectral-clustering/03-spc-laplacians
+  prerequisites: [normalized-laplacian, markov-chain, simple-random-walk]
+- id: ratio-cut
+  term:
+    en: ratio cut
+    vi: lát cắt tỉ lệ
+  forms:
+    en: [RatioCut]
+    vi: [RatioCut]
+  home: C5/09-spectral-clustering/04-spc-cuts
+  prerequisites: [graph-cut, partition, similarity-graph]
+- id: normalized-cut
+  term:
+    en: normalized cut
+    vi: lát cắt chuẩn hóa
+  forms:
+    en: [Ncut]
+    vi: [Ncut]
+  home: C5/09-spectral-clustering/04-spc-cuts
+  prerequisites: [ratio-cut, vertex-degree]
+- id: spectral-embedding
+  term:
+    en: spectral embedding
+    vi: nhúng phổ
+  home: C5/09-spectral-clustering/05-spc-algorithm
+  prerequisites: [normalized-laplacian, eigenvector, orthonormal-basis]
+- id: spectral-clustering
+  term:
+    en: spectral clustering
+    vi: phân cụm phổ
+  home: C5/09-spectral-clustering/05-spc-algorithm
+  prerequisites: [spectral-embedding, k-means-problem, similarity-graph, normalized-cut]
+- id: conductance
+  term:
+    en: conductance of a vertex set
+    vi: độ dẫn của tập đỉnh
+  forms:
+    en: [conductance]
+    vi: [độ dẫn]
+  home: C5/09-spectral-clustering/07-spc-cheeger
+  prerequisites: [graph-cut, vertex-degree, normalized-cut]
+- id: sweep-cut
+  term:
+    en: sweep cut
+    vi: lát cắt quét
+  home: C5/09-spectral-clustering/07-spc-cheeger
+  prerequisites: [conductance, eigenvector, normalized-laplacian]
+- id: mixture-model
+  term:
+    en: mixture model
+    vi: mô hình hỗn hợp
+  forms:
+    en: [mixture models, finite mixture, finite mixtures]
+    vi: [hỗn hợp hữu hạn]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [density, random-variable, probability-mass-function]
+- id: latent-variable
+  term:
+    en: latent variable
+    vi: biến ẩn
+  forms:
+    en: [latent variables, hidden variable, hidden variables]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [random-variable, mixture-model]
+- id: gaussian-mixture-model
+  term:
+    en: Gaussian mixture model
+    vi: mô hình hỗn hợp Gauss
+  forms:
+    en: [Gaussian mixture models, Gaussian mixture, Gaussian mixtures]
+    vi: [hỗn hợp Gauss]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [mixture-model, multivariate-normal-distribution]
+- id: label-switching
+  term:
+    en: label switching
+    vi: hoán đổi nhãn
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [mixture-model, identifiable-model]
+- id: responsibility-of-component
+  term:
+    en: responsibility
+    vi: độ trách nhiệm
+  forms:
+    en: [responsibilities]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [conditional-probability, mixture-model, latent-variable]
+- id: complete-data-likelihood
+  term:
+    en: complete-data likelihood
+    vi: hợp lý của dữ liệu đầy đủ
+  forms:
+    en: [complete-data likelihoods, complete-data log-likelihood, complete-data log-likelihoods]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [log-likelihood, latent-variable]
+- id: em-algorithm
+  term:
+    en: EM algorithm
+    vi: thuật toán EM
+  forms:
+    en: [EM algorithms, expectation-maximization algorithm]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [maximum-likelihood-estimator, complete-data-likelihood, conditional-expectation]
+- id: evidence-lower-bound
+  term:
+    en: evidence lower bound
+    vi: cận dưới của bằng chứng
+  forms:
+    en: [ELBO, evidence lower bounds]
+    vi: [ELBO, các cận dưới của bằng chứng]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [log-likelihood, concave-function, kullback-leibler-divergence]
+- id: random-projection
+  term:
+    en: random projection
+    vi: phép chiếu ngẫu nhiên
+  home: C5/10-random-projections/01-jll-opening
+  prerequisites: [linear-map, standard-normal-distribution, euclidean-distance]
+- id: sub-gaussian-random-variable
+  term:
+    en: sub-Gaussian random variable
+    vi: biến ngẫu nhiên dưới Gauss
+  forms:
+    en: [sub-Gaussian]
+    vi: [dưới Gauss]
+  home: C5/10-random-projections/02-jll-subgaussian
+  prerequisites: [moment-generating-function, random-variable, normal-distribution]
+- id: johnson-lindenstrauss-lemma
+  term:
+    en: Johnson-Lindenstrauss lemma
+    vi: bổ đề Johnson-Lindenstrauss
+  home: C5/10-random-projections/04-jll-lemma
+  prerequisites: [random-projection, chi-squared-distribution, euclidean-distance]
+- id: subspace-embedding
+  term:
+    en: subspace embedding
+    vi: phép nhúng không gian con
+  home: C5/10-random-projections/05-jll-subspace
+  prerequisites: [subspace, epsilon-net, random-projection, singular-value]
+- id: sketch-and-solve
+  term:
+    en: sketch-and-solve
+    vi: phác thảo rồi giải
+  forms:
+    en: [sketching]
+    vi: [phác thảo]
+  home: C5/10-random-projections/06-jll-sketch
+  prerequisites: [subspace-embedding, least-squares-solution, residual]
+- id: feature-map
+  term:
+    en: feature map
+    vi: ánh xạ đặc trưng
+  forms:
+    en: [feature maps, feature space]
+  home: C5/11-kernel-methods/01-krn-opening
+  prerequisites: [inner-product-space]
+- id: kernel-trick
+  term:
+    en: kernel trick
+    vi: thủ thuật hạch
+  home: C5/11-kernel-methods/01-krn-opening
+  prerequisites: [feature-map, inner-product]
+- id: positive-definite-kernel
+  term:
+    en: positive definite kernel
+    vi: hạch xác định dương
+  forms:
+    en: [positive definite kernels]
+  home: C5/11-kernel-methods/02-krn-kernels
+  prerequisites: [symmetric-matrix, positive-semidefinite]
+- id: gaussian-kernel
+  term:
+    en: Gaussian kernel
+    vi: hạch Gauss
+  forms:
+    en: [Gaussian kernels]
+  home: C5/11-kernel-methods/02-krn-kernels
+  prerequisites: [positive-definite-kernel, exponential-function, euclidean-distance]
+- id: reproducing-kernel-hilbert-space
+  term:
+    en: reproducing kernel Hilbert space
+    vi: không gian Hilbert hạch tái sinh
+  forms:
+    en: [reproducing kernel Hilbert spaces, RKHS]
+  home: C5/11-kernel-methods/03-krn-rkhs
+  prerequisites: [positive-definite-kernel, inner-product-space, completion]
+- id: reproducing-property
+  term:
+    en: reproducing property
+    vi: tính chất tái sinh
+  home: C5/11-kernel-methods/03-krn-rkhs
+  prerequisites: [reproducing-kernel-hilbert-space]
+- id: representer-theorem
+  term:
+    en: representer theorem
+    vi: định lý biểu diễn
+  home: C5/11-kernel-methods/04-krn-representer
+  prerequisites: [reproducing-kernel-hilbert-space, orthogonal-projection]
+- id: kernel-ridge-regression
+  term:
+    en: kernel ridge regression
+    vi: hồi quy ridge hạch
+  home: C5/11-kernel-methods/04-krn-representer
+  prerequisites: [representer-theorem, ridge-regression]
+- id: hinge-loss
+  term:
+    en: hinge loss
+    vi: hàm mất mát bản lề
+  forms:
+    en: [hinge losses]
+  home: C5/11-kernel-methods/05-krn-svm
+  prerequisites: [support-vector-machine]
+- id: soft-margin-svm
+  term:
+    en: soft-margin support vector machine
+    vi: máy vectơ hỗ trợ lề mềm
+  forms:
+    en: [soft-margin support vector machines]
+  home: C5/11-kernel-methods/05-krn-svm
+  prerequisites: [support-vector-machine, hinge-loss, reproducing-kernel-hilbert-space]
+- id: kernel-pca
+  term:
+    en: kernel principal component analysis
+    vi: phân tích thành phần chính hạch
+  forms:
+    en: [kernel PCA, kernel principal components]
+  home: C5/11-kernel-methods/06-krn-kpca
+  prerequisites: [principal-direction, positive-definite-kernel, double-centring]
+- id: random-fourier-features
+  term:
+    en: random Fourier features
+    vi: đặc trưng Fourier ngẫu nhiên
+  home: C5/11-kernel-methods/07-krn-random-features
+  prerequisites: [gaussian-kernel, normal-distribution, uniform-distribution, expected-value]

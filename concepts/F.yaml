@@ -4867,6 +4867,313 @@
   home: F6/09-abelian-categories/07-abc-embedding
   prerequisites: [abelian-category, exact-functor, fully-faithful-functor, module]
   mathlib: CategoryTheory.Abelian.freyd_mitchell
+- id: monoidal-category
+  term:
+    en: monoidal category
+    vi: phạm trù monoidal
+  forms:
+    en: [monoidal categories, monoidal structure, tensor product of objects]
+    vi: [các phạm trù monoidal, cấu trúc monoidal]
+  home: F6/10-monoidal-closed/02-mcc-monoidal
+  prerequisites: [category, product-category, natural-isomorphism]
+  mathlib: CategoryTheory.MonoidalCategory
+- id: monoidal-unit
+  term:
+    en: unit object
+    vi: vật đơn vị
+  forms:
+    en: [unit objects, monoidal unit]
+    vi: [đơn vị monoidal]
+  home: F6/10-monoidal-closed/02-mcc-monoidal
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.MonoidalCategory.tensorUnit
+- id: coherence-theorem
+  term:
+    en: coherence theorem
+    vi: định lý nhất quán
+  forms:
+    en: [coherence, Mac Lane's coherence theorem]
+    vi: [định lý nhất quán của Mac Lane]
+  home: F6/10-monoidal-closed/03-mcc-coherence
+  prerequisites: [monoidal-category, commutative-diagram]
+  mathlib: CategoryTheory.FreeMonoidalCategory
+- id: monoidal-functor
+  term:
+    en: monoidal functor
+    vi: hàm tử monoidal
+  forms:
+    en: [monoidal functors, lax monoidal functor, strong monoidal functor]
+    vi: [các hàm tử monoidal, hàm tử monoidal lỏng, hàm tử monoidal mạnh]
+  home: F6/10-monoidal-closed/03-mcc-coherence
+  prerequisites: [monoidal-category, functor, natural-transformation]
+  mathlib: CategoryTheory.Functor.Monoidal
+- id: braided-monoidal-category
+  term:
+    en: braided monoidal category
+    vi: phạm trù monoidal bện
+  forms:
+    en: [braided monoidal categories, braiding, braidings]
+    vi: [các phạm trù monoidal bện, phép bện]
+  home: F6/10-monoidal-closed/04-mcc-braided
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.BraidedCategory
+- id: symmetric-monoidal-category
+  term:
+    en: symmetric monoidal category
+    vi: phạm trù monoidal đối xứng
+  forms:
+    en: [symmetric monoidal categories]
+    vi: [các phạm trù monoidal đối xứng]
+  home: F6/10-monoidal-closed/04-mcc-braided
+  prerequisites: [braided-monoidal-category]
+  mathlib: CategoryTheory.SymmetricCategory
+- id: monoid-object
+  term:
+    en: monoid object
+    vi: vật vị nhóm
+  forms:
+    en: [monoid objects, monoid in a monoidal category]
+    vi: [các vật vị nhóm]
+  home: F6/10-monoidal-closed/05-mcc-monoid-objects
+  prerequisites: [monoidal-category, monoid]
+  mathlib: CategoryTheory.MonObj
+- id: closed-monoidal-category
+  term:
+    en: closed monoidal category
+    vi: phạm trù monoidal đóng
+  forms:
+    en: [closed monoidal categories, monoidal closed category, closed category]
+    vi: [các phạm trù monoidal đóng]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [monoidal-category, right-adjoint]
+  mathlib: CategoryTheory.MonoidalClosed
+- id: internal-hom
+  term:
+    en: internal hom
+    vi: hom trong
+  forms:
+    en: [internal homs, internal hom functor]
+    vi: [hàm tử hom trong]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [closed-monoidal-category]
+  mathlib: CategoryTheory.ihom
+- id: cartesian-closed-category
+  term:
+    en: cartesian closed category
+    vi: phạm trù đóng Descartes
+  forms:
+    en: [cartesian closed categories, cartesian closed]
+    vi: [các phạm trù đóng Descartes]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [categorical-product, terminal-object, closed-monoidal-category]
+  mathlib: CategoryTheory.CartesianMonoidalCategory
+- id: exponential-object
+  term:
+    en: exponential object
+    vi: vật lũy thừa
+  forms:
+    en: [exponential objects]
+    vi: [các vật lũy thừa]
+  home: F6/10-monoidal-closed/06-mcc-closed
+  prerequisites: [cartesian-closed-category, evaluation-map]
+  mathlib: CategoryTheory.ihom
+- id: left-kan-extension
+  term:
+    en: left Kan extension
+    vi: mở rộng Kan trái
+  forms:
+    en: [left Kan extensions]
+    vi: [các mở rộng Kan trái]
+  home: F6/11-kan-extensions/02-kan-definition
+  prerequisites: [functor-category, natural-transformation, adjunction]
+  mathlib: CategoryTheory.Functor.IsLeftKanExtension
+- id: right-kan-extension
+  term:
+    en: right Kan extension
+    vi: mở rộng Kan phải
+  forms:
+    en: [right Kan extensions]
+    vi: [các mở rộng Kan phải]
+  home: F6/11-kan-extensions/02-kan-definition
+  prerequisites: [functor-category, natural-transformation, adjunction]
+  mathlib: CategoryTheory.Functor.IsRightKanExtension
+- id: pointwise-kan-extension
+  term:
+    en: pointwise Kan extension
+    vi: mở rộng Kan theo điểm
+  forms:
+    en: [pointwise Kan extensions]
+    vi: [các mở rộng Kan theo điểm]
+  home: F6/11-kan-extensions/03-kan-pointwise
+  prerequisites: [left-kan-extension, comma-category, categorical-colimit, categorical-limit]
+  mathlib: CategoryTheory.Functor.LeftExtension.IsPointwiseLeftKanExtension
+- id: density-theorem
+  term:
+    en: density theorem
+    vi: định lý trù mật
+  forms:
+    en: []
+    vi: []
+  home: F6/11-kan-extensions/05-kan-density
+  prerequisites: [presheaf, yoneda-embedding, category-of-elements, categorical-colimit, cocomplete-category]
+  mathlib: CategoryTheory.Functor.Elements.isColimitYonedaCocone
+- id: coend
+  term:
+    en: coend
+    vi: đối mút
+  forms:
+    en: [coends]
+    vi: [các đối mút]
+  home: F6/11-kan-extensions/06-kan-coends
+  prerequisites: [functor-category, coequalizer, categorical-colimit]
+  mathlib: CategoryTheory.Limits.coend
+# F6 Chapter 12: Presheaves and sheaves on a topological space
+- id: open-set-category
+  term:
+    en: category of open sets
+    vi: phạm trù các tập mở
+  forms:
+    en: [categories of open sets]
+    vi: [phạm trù tập mở]
+  home: F6/12-sheaves/02-shv-presheaves
+  prerequisites: [topological-space, top-open-set, preorder]
+  mathlib: TopologicalSpace.Opens
+- id: presheaf-section
+  term:
+    en: section of a presheaf
+    vi: lát cắt của tiền bó
+  forms:
+    en: [sections of a presheaf]
+    vi: [các lát cắt của tiền bó]
+  home: F6/12-sheaves/02-shv-presheaves
+  prerequisites: [presheaf, open-set-category]
+- id: restriction-map
+  term:
+    en: restriction map
+    vi: ánh xạ thu hẹp
+  forms:
+    en: [restriction maps]
+    vi: [các ánh xạ thu hẹp]
+  home: F6/12-sheaves/02-shv-presheaves
+  prerequisites: [presheaf-section]
+- id: sheaf
+  term:
+    en: sheaf
+    vi: bó
+  forms:
+    en: [sheaves, sheaf of sets, sheaves of sets]
+    vi: [các bó]
+  home: F6/12-sheaves/03-shv-sheaves
+  prerequisites: [presheaf, open-cover, gluing-axiom]
+  mathlib: TopCat.Sheaf
+- id: gluing-axiom
+  term:
+    en: gluing axiom
+    vi: tiên đề dán
+  forms:
+    en: [gluing axioms]
+    vi: [các tiên đề dán]
+  home: F6/12-sheaves/03-shv-sheaves
+  prerequisites: [presheaf-section, restriction-map, open-cover]
+  mathlib: TopCat.Presheaf.IsSheafUniqueGluing
+- id: stalk
+  term:
+    en: stalk
+    vi: thớ
+  forms:
+    en: [stalks]
+    vi: [các thớ]
+  home: F6/12-sheaves/04-shv-stalks
+  prerequisites: [presheaf, top-neighbourhood, filtered-colimit]
+  mathlib: TopCat.Presheaf.stalk
+- id: germ
+  term:
+    en: germ
+    vi: mầm
+  forms:
+    en: [germs]
+    vi: [các mầm]
+  home: F6/12-sheaves/04-shv-stalks
+  prerequisites: [stalk, presheaf-section]
+  mathlib: TopCat.Presheaf.germ
+- id: etale-space
+  term:
+    en: étalé space
+    vi: không gian étalé
+  forms:
+    en: [étalé spaces, etale space, etale spaces]
+    vi: [các không gian étalé]
+  home: F6/12-sheaves/05-shv-etale
+  prerequisites: [stalk, germ, homeomorphism]
+- id: sheafification
+  term:
+    en: sheafification
+    vi: bó hóa
+  forms:
+    en: [sheafifications, sheaf associated with a presheaf]
+    vi: [bó liên kết với tiền bó]
+  home: F6/12-sheaves/06-shv-sheafification
+  prerequisites: [sheaf, etale-space, reflective-subcategory]
+  mathlib: TopCat.Presheaf.sheafify
+- id: constant-sheaf
+  term:
+    en: constant sheaf
+    vi: bó hằng
+  forms:
+    en: [constant sheaves]
+    vi: [các bó hằng]
+  home: F6/12-sheaves/05-shv-etale
+  prerequisites: [etale-space, top-component]
+- id: locally-constant-sheaf
+  term:
+    en: locally constant sheaf
+    vi: bó hằng địa phương
+  forms:
+    en: [locally constant sheaves]
+    vi: [các bó hằng địa phương]
+  home: F6/12-sheaves/05-shv-etale
+  prerequisites: [constant-sheaf, open-cover]
+- id: skyscraper-sheaf
+  term:
+    en: skyscraper sheaf
+    vi: bó chọc trời
+  forms:
+    en: [skyscraper sheaves]
+    vi: [các bó chọc trời]
+  home: F6/12-sheaves/06-shv-sheafification
+  prerequisites: [sheaf, stalk]
+  mathlib: skyscraperSheaf
+- id: direct-image-sheaf
+  term:
+    en: direct image of a sheaf
+    vi: ảnh trực tiếp của bó
+  forms:
+    en: [direct image sheaf, direct images of sheaves]
+    vi: [bó ảnh trực tiếp]
+  home: F6/12-sheaves/07-shv-images
+  prerequisites: [sheaf, continuous-map]
+  mathlib: TopCat.Presheaf.pushforward
+- id: inverse-image-sheaf
+  term:
+    en: inverse image of a sheaf
+    vi: ảnh ngược của bó
+  forms:
+    en: [inverse image sheaf, inverse images of sheaves]
+    vi: [bó ảnh ngược]
+  home: F6/12-sheaves/07-shv-images
+  prerequisites: [direct-image-sheaf, sheafification, adjunction]
+  mathlib: TopCat.Presheaf.pullback
+# F6 Chapter 13: Category theory in Mathlib
+- id: bundled-category
+  term:
+    en: bundled category
+    vi: phạm trù đóng gói
+  forms:
+    en: [bundled categories]
+    vi: [các phạm trù đóng gói]
+  home: F6/13-mathlib/02-ctml-bundled
+  prerequisites: [category, concrete-category, bundled-structure]
+  mathlib: CategoryTheory.Bundled
 # F5 Chapter 2: Turing machines
 - id: turing-machine-model
   term:
@@ -5878,6 +6185,79 @@
     vi: lý thuyết kiểu đồng luân
   home: F7/11-identity-types/06-idty-homotopy
   prerequisites: [identity-type, univalence-axiom]
+- id: kernel-expression
+  term:
+    en: kernel expression
+    vi: biểu thức của nhân kiểm tra
+  forms:
+    en: [kernel expressions]
+  home: F7/12-lean-kernel/02-lkern-expressions
+  prerequisites: [proof-kernel, de-bruijn-index]
+- id: delta-reduction
+  term:
+    en: δ-reduction
+    vi: phép δ-rút gọn
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [beta-reduction, definitional-equality]
+- id: zeta-reduction
+  term:
+    en: ζ-reduction
+    vi: phép ζ-rút gọn
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [beta-reduction, definitional-equality]
+- id: structure-eta
+  term:
+    en: η for structures
+    vi: η cho cấu trúc
+  home: F7/12-lean-kernel/03-lkern-checking
+  prerequisites: [eta-reduction, structure-type, definitional-equality]
+- id: diaconescu-theorem
+  term:
+    en: Diaconescu's theorem
+    vi: định lý Diaconescu
+  home: F7/12-lean-kernel/05-lkern-axioms
+  prerequisites: [axiom-of-choice, propositional-extensionality, function-extensionality]
+- id: axiom-dependency
+  term:
+    en: axioms of a declaration
+    vi: các tiên đề của một khai báo
+  home: F7/12-lean-kernel/06-lkern-print-axioms
+  prerequisites: [standard-axioms, proof-kernel]
+- id: independent-checker
+  term:
+    en: independent checker
+    vi: trình kiểm tra độc lập
+  forms:
+    en: [independent checkers]
+  home: F7/12-lean-kernel/06-lkern-print-axioms
+  prerequisites: [proof-kernel, de-bruijn-criterion]
+- id: relative-consistency
+  term:
+    en: relative consistency
+    vi: tính phi mâu thuẫn tương đối
+  forms:
+    en: [relatively consistent]
+    vi: [phi mâu thuẫn tương đối]
+  home: F7/13-strength/01-tstr-ways
+  prerequisites: [consistent-theory, peano-arithmetic]
+- id: consistency-strength
+  term:
+    en: consistency strength
+    vi: độ mạnh phi mâu thuẫn
+  home: F7/13-strength/01-tstr-ways
+  prerequisites: [relative-consistency, incompleteness-theorem]
+- id: canonicity
+  term:
+    en: canonicity
+    vi: tính chính tắc
+  home: F7/13-strength/02-tstr-canonicity
+  prerequisites: [normal-form, inductive-type, definitional-equality]
+- id: set-model-of-type-theory
+  term:
+    en: set model
+    vi: mô hình tập hợp
+  home: F7/13-strength/03-tstr-set-model
+  prerequisites: [pi-type, typed-term, function]
 - id: many-one-reduction
   term:
     en: many-one reduction
@@ -6264,3 +6644,73 @@
     vi: [xác suất dừng]
   home: F5/12-kolmogorov-complexity/05-kolm-prefix
   prerequisites: [prefix-free-machine, halting-problem, kraft-inequality]
+- id: diophantine-set
+  term:
+    en: Diophantine set
+    vi: tập Diophantus
+  forms:
+    en: [Diophantine relation, Diophantine sets, Diophantine relations]
+    vi: [quan hệ Diophantus, các tập Diophantus]
+  home: F5/13-hilberts-tenth-problem/01-mrdp-problem
+  prerequisites: [diophantine-equation]
+- id: mrdp-theorem
+  term:
+    en: MRDP theorem
+    vi: định lý MRDP
+  forms:
+    en: [Matiyasevich's theorem, theorem of Matiyasevich, Robinson, Davis and Putnam]
+    vi: [định lý Matiyasevich]
+  home: F5/13-hilberts-tenth-problem/02-mrdp-goal
+  prerequisites: [diophantine-set, computably-enumerable-set]
+- id: universal-diophantine-equation
+  term:
+    en: universal Diophantine equation
+    vi: phương trình Diophantus phổ dụng
+  forms:
+    en: [universal Diophantine equations]
+  home: F5/13-hilberts-tenth-problem/02-mrdp-goal
+  prerequisites: [mrdp-theorem]
+- id: pell-sequence
+  term:
+    en: Pell sequence
+    vi: dãy Pell
+  forms:
+    en: [Pell sequences]
+    vi: [các dãy Pell]
+  home: F5/13-hilberts-tenth-problem/03-mrdp-pell
+  prerequisites: [pell-equation]
+- id: exponential-diophantine
+  term:
+    en: exponential Diophantine relation
+    vi: quan hệ Diophantus mũ
+  forms:
+    en: [exponential Diophantine, exponential Diophantine relations, exponential Diophantine set]
+    vi: [Diophantus mũ]
+  home: F5/13-hilberts-tenth-problem/04-mrdp-exponential
+  prerequisites: [diophantine-set]
+- id: time-complexity
+  term:
+    en: time complexity
+    vi: độ phức tạp thời gian
+  forms:
+    en: [running time, worst-case time]
+    vi: [thời gian chạy]
+  home: F5/14-time/01-pnp-time
+  prerequisites: [turing-machine-model]
+- id: cobham-edmonds-thesis
+  term:
+    en: Cobham-Edmonds thesis
+    vi: luận đề Cobham-Edmonds
+  forms:
+    en: [Cobham's thesis]
+  home: F5/14-time/02-pnp-invariance
+  prerequisites: [time-complexity, church-turing-thesis]
+- id: bounded-halting-problem
+  term:
+    en: bounded halting problem
+    vi: bài toán dừng bị chặn
+  forms:
+    en: [bounded halting]
+    vi: [dừng bị chặn]
+  home: F5/14-time/03-pnp-feasible
+  prerequisites: [halting-problem, time-complexity]
