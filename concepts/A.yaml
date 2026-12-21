@@ -4680,3 +4680,529 @@
   home: A6/10-semisimple-modules/07-ssm-rings
   prerequisites: [semisimple-module, projective-module]
   mathlib: IsSemisimpleRing
+# A6 Modules, Chapter 11: Artinian rings and the Artin-Wedderburn theorem.
+- id: minimal-left-ideal
+  term:
+    en: minimal left ideal
+    vi: iđêan trái tối tiểu
+  forms:
+    en: [minimal left ideals]
+    vi: [các iđêan trái tối tiểu]
+  home: A6/11-artin-wedderburn/01-artw-matrix-rings
+  prerequisites: [simple-module]
+- id: simple-ring
+  term:
+    en: simple ring
+    vi: vành đơn
+  forms:
+    en: [simple rings]
+    vi: [các vành đơn]
+  home: A6/11-artin-wedderburn/01-artw-matrix-rings
+  prerequisites: [division-ring]
+  mathlib: IsSimpleRing
+- id: artin-wedderburn-theorem
+  term:
+    en: Artin-Wedderburn theorem
+    vi: định lý Artin-Wedderburn
+  home: A6/11-artin-wedderburn/04-artw-artin-wedderburn
+  prerequisites: [semisimple-ring, simple-ring]
+  mathlib: IsSemisimpleRing.exists_ringEquiv_pi_matrix_divisionRing
+- id: semisimple-algebra
+  term:
+    en: semisimple algebra
+    vi: đại số nửa đơn
+  forms:
+    en: [semisimple algebras]
+    vi: [các đại số nửa đơn]
+  home: A6/11-artin-wedderburn/04-artw-artin-wedderburn
+  prerequisites: [semisimple-ring]
+# A6 Modules, Chapter 12: The Jacobson radical and Nakayama's lemma.
+- id: jacobson-radical
+  term:
+    en: Jacobson radical
+    vi: căn Jacobson
+  home: A6/12-jacobson-radical/01-jrad-radical
+  prerequisites: [simple-module, maximal-ideal]
+  mathlib: Ring.jacobson
+- id: nil-ideal
+  term:
+    en: nil ideal
+    vi: iđêan nil
+  forms:
+    en: [nil ideals, nil left ideal, nil left ideals]
+    vi: [các iđêan nil]
+  home: A6/12-jacobson-radical/02-jrad-examples
+  prerequisites: [nilpotent-element]
+- id: nilpotent-ideal
+  term:
+    en: nilpotent ideal
+    vi: iđêan lũy linh
+  forms:
+    en: [nilpotent ideals, nilpotent left ideal, nilpotent left ideals]
+    vi: [các iđêan lũy linh]
+  home: A6/12-jacobson-radical/02-jrad-examples
+  prerequisites: [nilpotent-element]
+  mathlib: IsNilpotent
+- id: nakayama-lemma
+  term:
+    en: Nakayama's lemma
+    vi: bổ đề Nakayama
+  home: A6/12-jacobson-radical/03-jrad-nakayama
+  prerequisites: [jacobson-radical]
+  mathlib: Submodule.FG.eq_bot_of_le_jacobson_smul
+- id: primitive-idempotent
+  term:
+    en: primitive idempotent
+    vi: lũy đẳng nguyên thủy
+  forms:
+    en: [primitive idempotents]
+    vi: [các lũy đẳng nguyên thủy]
+  home: A6/12-jacobson-radical/06-jrad-idempotents
+  prerequisites: [idempotent-element]
+- id: principal-indecomposable-module
+  term:
+    en: principal indecomposable module
+    vi: môđun không phân tích được chính
+  forms:
+    en: [principal indecomposable modules]
+    vi: [các môđun không phân tích được chính]
+  home: A6/12-jacobson-radical/06-jrad-idempotents
+  prerequisites: [primitive-idempotent, projective-module]
+# A6 Modules, Chapter 13: Central simple algebras and the Brauer group.
+- id: quaternion-algebra
+  term:
+    en: quaternion algebra
+    vi: đại số quaternion
+  forms:
+    en: [quaternion algebras]
+    vi: [các đại số quaternion]
+  home: A6/13-central-simple-algebras/01-csa-quaternions
+  prerequisites: [clifford-algebra, quadratic-form]
+  mathlib: QuaternionAlgebra
+- id: quaternion-norm
+  term:
+    en: norm of a quaternion
+    vi: chuẩn của quaternion
+  home: A6/13-central-simple-algebras/01-csa-quaternions
+  prerequisites: [quaternion-algebra]
+  mathlib: Quaternion.normSq
+- id: central-simple-algebra
+  term:
+    en: central simple algebra
+    vi: đại số đơn tâm
+  forms:
+    en: [central simple algebras]
+    vi: [các đại số đơn tâm]
+  home: A6/13-central-simple-algebras/02-csa-central-simple
+  prerequisites: [simple-ring, algebra-over-ring]
+  mathlib: Algebra.IsCentral
+- id: division-algebra
+  term:
+    en: division algebra
+    vi: đại số chia
+  forms:
+    en: [division algebras, central division algebra, central division algebras]
+    vi: [các đại số chia]
+  home: A6/13-central-simple-algebras/02-csa-central-simple
+  prerequisites: [division-ring, algebra-over-ring]
+- id: skolem-noether-theorem
+  term:
+    en: Skolem-Noether theorem
+    vi: định lý Skolem-Noether
+  home: A6/13-central-simple-algebras/03-csa-skolem-noether
+  prerequisites: [central-simple-algebra, inner-automorphism]
+- id: centralizer-of-subalgebra
+  term:
+    en: centralizer of a subalgebra
+    vi: tâm hóa tử của đại số con
+  home: A6/13-central-simple-algebras/04-csa-centralizer
+  prerequisites: [centralizer, algebra-over-ring]
+  mathlib: Subalgebra.centralizer
+- id: double-centralizer-theorem
+  term:
+    en: double centralizer theorem
+    vi: định lý tâm hóa tử kép
+  home: A6/13-central-simple-algebras/04-csa-centralizer
+  prerequisites: [centralizer-of-subalgebra, skolem-noether-theorem]
+- id: brauer-equivalence
+  term:
+    en: Brauer equivalence
+    vi: tương đương Brauer
+  forms:
+    en: [Brauer equivalent]
+    vi: [tương đương Brauer với nhau]
+  home: A6/13-central-simple-algebras/05-csa-brauer
+  prerequisites: [central-simple-algebra, division-algebra]
+  mathlib: IsBrauerEquivalent
+- id: brauer-group
+  term:
+    en: Brauer group
+    vi: nhóm Brauer
+  forms:
+    en: [Brauer groups]
+    vi: [các nhóm Brauer]
+  home: A6/13-central-simple-algebras/05-csa-brauer
+  prerequisites: [brauer-equivalence, tensor-product-algebras]
+  mathlib: BrauerGroup
+- id: wedderburn-little-theorem
+  term:
+    en: Wedderburn's little theorem
+    vi: định lý nhỏ Wedderburn
+  home: A6/13-central-simple-algebras/06-csa-little-wedderburn
+  prerequisites: [division-ring, finite-field, class-equation]
+  mathlib: littleWedderburn
+- id: algebra-splitting-field
+  term:
+    en: splitting field of an algebra
+    vi: trường phân rã của đại số
+  home: A6/13-central-simple-algebras/07-csa-splitting
+  prerequisites: [central-simple-algebra, field-extension]
+- id: morita-equivalence
+  term:
+    en: Morita equivalence
+    vi: tương đương Morita
+  forms:
+    en: [Morita equivalent]
+    vi: [tương đương Morita với nhau]
+  home: A6/14-morita-equivalence/02-mrt-equivalences
+  prerequisites: [left-module, equivalence-of-categories]
+  mathlib: IsMoritaEquivalent
+- id: module-generator
+  term:
+    en: generator of a module category
+    vi: môđun sinh của phạm trù môđun
+  forms:
+    en: [generator of a module]
+    vi: [môđun sinh của một môđun]
+  home: A6/14-morita-equivalence/03-mrt-progenerators
+  prerequisites: [left-module, module-direct-sum]
+  mathlib: CategoryTheory.IsSeparator
+- id: progenerator
+  term:
+    en: progenerator
+    vi: môđun sinh xạ ảnh
+  forms:
+    en: [progenerators]
+    vi: [môđun sinh xạ ảnh hữu hạn sinh]
+  home: A6/14-morita-equivalence/03-mrt-progenerators
+  prerequisites: [projective-module, module-generator]
+- id: basic-algebra
+  term:
+    en: basic algebra
+    vi: đại số cơ bản
+  forms:
+    en: [basic ring]
+    vi: [vành cơ bản]
+  home: A6/14-morita-equivalence/06-mrt-basic
+  prerequisites: [principal-indecomposable-module, morita-equivalence]
+- id: group-representation
+  term:
+    en: representation of a group
+    vi: biểu diễn của nhóm
+  forms:
+    en: [representation, representations, linear representation, linear representations, representations of a group]
+    vi: [biểu diễn, biểu diễn tuyến tính]
+  home: A8/01-representations-modules/01-rgal-opening
+  prerequisites: [group, vector-space, general-linear-group, group-homomorphism]
+  mathlib: Representation
+- id: degree-of-representation
+  term:
+    en: degree of a representation
+    vi: bậc của biểu diễn
+  forms:
+    en: [degree of the representation, degrees of representations]
+    vi: [bậc của một biểu diễn]
+  home: A8/01-representations-modules/01-rgal-opening
+  prerequisites: [group-representation]
+- id: trivial-representation
+  term:
+    en: trivial representation
+    vi: biểu diễn tầm thường
+  forms:
+    en: [trivial representations]
+    vi: [các biểu diễn tầm thường]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [group-representation]
+  mathlib: Representation.trivial
+- id: sign-representation
+  term:
+    en: sign representation
+    vi: biểu diễn dấu
+  forms:
+    en: [sign representations]
+    vi: [các biểu diễn dấu]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [group-representation, permutation-sign]
+- id: permutation-representation
+  term:
+    en: permutation representation
+    vi: biểu diễn hoán vị
+  forms:
+    en: [permutation representations]
+    vi: [các biểu diễn hoán vị]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [group-representation, group-action, permutation-matrix]
+  mathlib: Representation.ofMulAction
+- id: regular-representation
+  term:
+    en: regular representation
+    vi: biểu diễn chính quy
+  forms:
+    en: [left regular representation, regular representations]
+    vi: [biểu diễn chính quy trái]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [permutation-representation, group-algebra]
+- id: standard-representation-symmetric
+  term:
+    en: standard representation of a symmetric group
+    vi: biểu diễn chuẩn của nhóm đối xứng
+  forms:
+    en: [standard representation, standard representations]
+    vi: [biểu diễn chuẩn]
+  home: A8/01-representations-modules/02-rgal-examples
+  prerequisites: [permutation-representation, symmetric-group]
+- id: intertwining-map
+  term:
+    en: intertwining map
+    vi: ánh xạ đan xen
+  forms:
+    en: [intertwining maps, intertwiner, intertwiners, G-linear map, G-linear maps]
+    vi: [ánh xạ G-tuyến tính]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [group-representation, linear-map]
+  mathlib: Representation.IntertwiningMap
+- id: equivalent-representations
+  term:
+    en: equivalent representations
+    vi: các biểu diễn tương đương
+  forms:
+    en: [equivalent representation, equivalence of representations]
+    vi: [biểu diễn tương đương]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [intertwining-map]
+- id: subrepresentation
+  term:
+    en: subrepresentation
+    vi: biểu diễn con
+  forms:
+    en: [subrepresentations]
+    vi: [các biểu diễn con]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [group-representation]
+- id: irreducible-representation
+  term:
+    en: irreducible representation
+    vi: biểu diễn bất khả quy
+  forms:
+    en: [irreducible representations, irreducible]
+    vi: [bất khả quy]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [subrepresentation]
+  mathlib: Representation.IsIrreducible
+- id: faithful-representation
+  term:
+    en: faithful representation
+    vi: biểu diễn trung thành
+  forms:
+    en: [faithful representations]
+    vi: [các biểu diễn trung thành]
+  home: A8/01-representations-modules/03-rgal-intertwiners
+  prerequisites: [group-representation, group-kernel]
+- id: dual-representation
+  term:
+    en: dual representation
+    vi: biểu diễn đối ngẫu
+  forms:
+    en: [dual representations, contragredient representation]
+    vi: [biểu diễn phản bộ]
+  home: A8/01-representations-modules/05-rgal-constructions
+  prerequisites: [group-representation, dual-space, dual-module]
+  mathlib: Representation.dual
+- id: tensor-product-representations
+  term:
+    en: tensor product of representations
+    vi: tích tenxơ của các biểu diễn
+  forms:
+    en: [tensor products of representations]
+    vi: [tích tenxơ của hai biểu diễn]
+  home: A8/01-representations-modules/05-rgal-constructions
+  prerequisites: [group-representation, tensor-product, kronecker-product]
+  mathlib: Representation.tprod
+- id: hom-representation
+  term:
+    en: representation on a Hom space
+    vi: biểu diễn trên không gian Hom
+  forms:
+    en: [representations on Hom spaces]
+    vi: [các biểu diễn trên không gian Hom]
+  home: A8/01-representations-modules/05-rgal-constructions
+  prerequisites: [group-representation, hom-space]
+  mathlib: Representation.linHom
+- id: invariant-vectors
+  term:
+    en: invariant vectors of a representation
+    vi: vectơ bất biến của biểu diễn
+  forms:
+    en: [invariant vectors, invariant vector, fixed vectors, space of invariants]
+    vi: [vectơ bất biến, không gian các bất biến]
+  home: A8/01-representations-modules/06-rgal-invariants
+  prerequisites: [group-representation, subrepresentation]
+  mathlib: Representation.invariants
+- id: linear-character
+  term:
+    en: linear character
+    vi: đặc trưng tuyến tính
+  forms:
+    en: [linear characters, one-dimensional representation, one-dimensional representations]
+    vi: [biểu diễn một chiều]
+  home: A8/01-representations-modules/06-rgal-invariants
+  prerequisites: [group-representation, group-homomorphism, abelianization]
+- id: group-character
+  term:
+    en: character of a representation
+    vi: đặc trưng của biểu diễn
+  forms:
+    en: [character, characters, characters of representations]
+    vi: [đặc trưng, các đặc trưng]
+  home: A8/03-characters-orthogonality/01-chor-opening
+  prerequisites: [group-representation, trace]
+  mathlib: Representation.character
+- id: irreducible-character
+  term:
+    en: irreducible character
+    vi: đặc trưng bất khả quy
+  forms:
+    en: [irreducible characters]
+    vi: [các đặc trưng bất khả quy]
+  home: A8/03-characters-orthogonality/01-chor-opening
+  prerequisites: [group-character, irreducible-representation]
+- id: class-function
+  term:
+    en: class function
+    vi: hàm lớp
+  forms:
+    en: [class functions]
+    vi: [các hàm lớp]
+  home: A8/03-characters-orthogonality/02-chor-constructions
+  prerequisites: [conjugacy-class, group-character]
+- id: character-inner-product
+  term:
+    en: inner product of characters
+    vi: tích trong của các đặc trưng
+  forms:
+    en: [inner product of class functions, inner products of characters]
+    vi: [tích trong của các hàm lớp]
+  home: A8/03-characters-orthogonality/03-chor-orthogonality
+  prerequisites: [class-function, hermitian-inner-product]
+- id: orthogonality-relations
+  term:
+    en: orthogonality relations
+    vi: hệ thức trực giao
+  forms:
+    en: [first orthogonality relation, row orthogonality]
+    vi: [các hệ thức trực giao]
+  home: A8/03-characters-orthogonality/03-chor-orthogonality
+  prerequisites: [character-inner-product, irreducible-character, schur-lemma]
+  mathlib: FDRep.char_orthonormal
+- id: regular-character
+  term:
+    en: regular character
+    vi: đặc trưng chính quy
+  forms:
+    en: [regular characters]
+    vi: [các đặc trưng chính quy]
+  home: A8/03-characters-orthogonality/04-chor-decompose
+  prerequisites: [regular-representation, group-character]
+- id: class-sum
+  term:
+    en: class sum
+    vi: tổng lớp
+  forms:
+    en: [class sums]
+    vi: [các tổng lớp]
+  home: A8/03-characters-orthogonality/06-chor-centre
+  prerequisites: [conjugacy-class, group-algebra]
+- id: central-character
+  term:
+    en: central character
+    vi: đặc trưng trung tâm
+  forms:
+    en: [central characters]
+    vi: [các đặc trưng trung tâm]
+  home: A8/03-characters-orthogonality/06-chor-centre
+  prerequisites: [class-sum, irreducible-character, schur-lemma]
+- id: virtual-character
+  term:
+    en: virtual character
+    vi: đặc trưng ảo
+  forms:
+    en: [virtual characters, generalized character, generalized characters]
+    vi: [các đặc trưng ảo]
+  home: A8/03-characters-orthogonality/07-chor-virtual
+  prerequisites: [group-character, irreducible-character]
+- id: completely-reducible-representation
+  term:
+    en: completely reducible representation
+    vi: biểu diễn hoàn toàn khả quy
+  forms:
+    en: [completely reducible representations, completely reducible, complete reducibility]
+    vi: [hoàn toàn khả quy, tính hoàn toàn khả quy]
+  home: A8/02-maschke/01-msk-opening
+  prerequisites: [group-representation, subrepresentation, irreducible-representation, semisimple-module]
+  mathlib: IsSemisimpleModule
+- id: maschke-theorem
+  term:
+    en: Maschke's theorem
+    vi: định lý Maschke
+  forms:
+    en: [theorem of Maschke]
+    vi: [định lý của Maschke]
+  home: A8/02-maschke/02-msk-maschke
+  prerequisites: [completely-reducible-representation, group-algebra, characteristic, projection-operator]
+  mathlib: MonoidAlgebra.Submodule.exists_isCompl
+- id: averaging-operator
+  term:
+    en: averaging operator
+    vi: toán tử lấy trung bình
+  forms:
+    en: [averaging operators, averaging element, Reynolds operator]
+    vi: [phần tử lấy trung bình, toán tử Reynolds]
+  home: A8/02-maschke/03-msk-averaging
+  prerequisites: [group-algebra, invariant-vectors, idempotent-element]
+  mathlib: Representation.averageMap
+- id: invariant-inner-product
+  term:
+    en: invariant inner product
+    vi: tích trong bất biến
+  forms:
+    en: [invariant inner products, invariant Hermitian inner product]
+    vi: [tích trong Hermite bất biến]
+  home: A8/02-maschke/04-msk-unitary
+  prerequisites: [group-representation, hermitian-inner-product]
+- id: unitary-representation
+  term:
+    en: unitary representation
+    vi: biểu diễn unita
+  forms:
+    en: [unitary representations]
+    vi: [các biểu diễn unita]
+  home: A8/02-maschke/04-msk-unitary
+  prerequisites: [group-representation, unitary-operator, invariant-inner-product]
+- id: unitary-trick
+  term:
+    en: unitary trick
+    vi: thủ thuật unita
+  forms:
+    en: [Weyl's unitary trick]
+    vi: [thủ thuật unita của Weyl]
+  home: A8/02-maschke/04-msk-unitary
+  prerequisites: [unitary-representation, invariant-inner-product]
+- id: group-fourier-transform
+  term:
+    en: Fourier transform on a finite group
+    vi: biến đổi Fourier trên nhóm hữu hạn
+  forms:
+    en: [Fourier transform of a function on a group, Fourier transform on finite groups]
+    vi: [biến đổi Fourier trên các nhóm hữu hạn]
+  home: A8/02-maschke/06-msk-group-algebra
+  prerequisites: [group-algebra, irreducible-representation, discrete-fourier-transform]

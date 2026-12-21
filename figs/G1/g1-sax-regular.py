@@ -38,12 +38,21 @@ def ellipse(e, n=120):
     return [(cx + a * np.cos(t), cy + b * np.sin(t)) for t in np.linspace(0, 2 * np.pi, n, endpoint=False)]
 
 
+def rounded(x0, y0, x1, y1, r, n=7):
+    """The corners of a rectangle with round corners of radius r, as the frame rounded_rect draws it."""
+    pts = []
+    for cx, cy, a0 in ((x1 - r, y0 + r, -90), (x1 - r, y1 - r, 0), (x0 + r, y1 - r, 90), (x0 + r, y0 + r, 180)):
+        for t in np.radians(np.linspace(a0, a0 + 90, n)):
+            pts.append((cx + r * np.cos(t), cy + r * np.sin(t)))
+    return pts
+
+
 def common(c):
     c.view(BOX[0] - 0.05, BOX[2] + 0.05, BOX[1] - 0.05, BOX[3] + 0.05)
     c.polygon(ellipse(F), fill=tint("accent", 0.6), color="accent", width=0.6)
     c.label(F[0], "F", pos="center", size="footnotesize", color="accent")
     c.path(ellipse(W), color="ink", width=0.7, dash="dashed", closed=True)
-    c.label((W[0][0] + 0.5, W[0][1] + 0.72), "W", pos="center", size="scriptsize")
+    c.label((W[0][0] + 0.56, W[0][1] + 0.8), "W", pos="center", size="scriptsize")
     c.point(X0, "x", pos="above", r=1.5)
 
 
@@ -53,8 +62,8 @@ def regular(a, b):
     a.rounded_rect(*BOX, r=0.15, color="muted", width=0.6)
     a.circle(X0, RV, color="ink", width=0.7, dash="dashed")
     a.label((X0[0], X0[1] - RV), "V", pos="below", size="scriptsize", gap=2)
-    b.rounded_rect(*BOX, r=0.15, color="muted", width=0.6, fill="white")
-    b.region([(BOX[0], BOX[1]), (BOX[2], BOX[1]), (BOX[2], BOX[3]), (BOX[0], BOX[3])], color="muted", k=0.75)
+    b.rounded_rect(*BOX, r=0.15, color="muted", width=0.6)
+    b.region(rounded(*BOX, 0.15), color="muted", k=0.75)
     common(b)
     b.circle(X0, RV, color="ink", width=0.9)
     b.label((X0[0], X0[1] - RV), r"\overline{V}", pos="below", size="scriptsize", gap=2)

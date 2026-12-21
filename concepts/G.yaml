@@ -4591,3 +4591,1070 @@
     vi: [các toán tử Laplace-Beltrami]
   home: G4/09-integration-stokes/07-stk-riemannian
   prerequisites: [riemannian-divergence, riemannian-gradient, laplacian]
+
+# G4 Manifolds, Chapter 10: De Rham cohomology.
+- id: de-rham-cohomology
+  term:
+    en: de Rham cohomology
+    vi: đối đồng điều de Rham
+  forms:
+    en: [de Rham group, de Rham groups, de Rham cohomology group]
+    vi: [nhóm de Rham, các nhóm de Rham]
+  home: G4/10-de-rham/01-drc-definition
+  prerequisites: [closed-form, exact-form, differential-form-on-manifold]
+- id: cohomology-class
+  term:
+    en: cohomology class
+    vi: lớp đối đồng điều
+  forms:
+    en: [cohomology classes, cohomologous]
+    vi: [các lớp đối đồng điều]
+  home: G4/10-de-rham/01-drc-definition
+  prerequisites: [de-rham-cohomology]
+- id: induced-map-cohomology
+  term:
+    en: induced map
+    vi: ánh xạ cảm sinh
+  forms:
+    en: [induced maps, induced map on cohomology]
+    vi: [các ánh xạ cảm sinh]
+  home: G4/10-de-rham/01-drc-definition
+  prerequisites: [de-rham-cohomology, pullback-of-form-manifold]
+- id: homotopy-operator
+  term:
+    en: homotopy operator
+    vi: toán tử đồng luân
+  forms:
+    en: [homotopy operators]
+    vi: [các toán tử đồng luân]
+  home: G4/10-de-rham/02-drc-homotopy
+  prerequisites: [differential-form-on-manifold, cartan-formula]
+- id: homotopy-invariance-de-rham
+  term:
+    en: homotopy invariance
+    vi: tính bất biến đồng luân
+  forms:
+    en: [homotopy invariance of de Rham cohomology]
+    vi: [bất biến đồng luân]
+  home: G4/10-de-rham/02-drc-homotopy
+  prerequisites: [homotopy-operator, smooth-homotopy, induced-map-cohomology]
+- id: mayer-vietoris-sequence
+  term:
+    en: Mayer-Vietoris sequence
+    vi: dãy Mayer-Vietoris
+  forms:
+    en: [Mayer-Vietoris sequences, Mayer-Vietoris]
+    vi: [các dãy Mayer-Vietoris]
+  home: G4/10-de-rham/03-drc-mayer-vietoris
+  prerequisites: [de-rham-cohomology, exact-sequence, connecting-homomorphism, partition-of-unity]
+- id: betti-number
+  term:
+    en: Betti number
+    vi: số Betti
+  forms:
+    en: [Betti numbers]
+    vi: [các số Betti]
+  home: G4/10-de-rham/04-drc-spheres-tori
+  prerequisites: [de-rham-cohomology]
+- id: euler-characteristic-of-manifold
+  term:
+    en: Euler characteristic of a manifold
+    vi: đặc trưng Euler của đa tạp
+  forms:
+    en: [Euler characteristics of manifolds]
+    vi: []
+  home: G4/10-de-rham/04-drc-spheres-tori
+  prerequisites: [betti-number, euler-characteristic]
+- id: degree-of-smooth-map
+  term:
+    en: degree of a smooth map
+    vi: bậc của ánh xạ trơn
+  forms:
+    en: [degrees of smooth maps, degree of a map, Brouwer degree]
+    vi: [bậc Brouwer]
+  home: G4/10-de-rham/06-drc-degree
+  prerequisites: [integral-of-form, orientable-manifold, regular-value, mod-2-degree, degree-of-circle-map]
+- id: hairy-ball-even-spheres
+  term:
+    en: hairy ball theorem for even spheres
+    vi: định lý quả cầu lông cho mặt cầu chẵn chiều
+  forms:
+    en: []
+    vi: []
+  home: G4/10-de-rham/06-drc-degree
+  prerequisites: [degree-of-smooth-map, hairy-ball-theorem]
+- id: good-cover
+  term:
+    en: good cover
+    vi: phủ tốt
+  forms:
+    en: [good covers]
+    vi: [các phủ tốt]
+  home: G4/10-de-rham/07-drc-de-rham-theorem
+  prerequisites: [de-rham-cohomology]
+- id: de-rham-theorem
+  term:
+    en: de Rham theorem
+    vi: định lý de Rham
+  forms:
+    en: [de Rham's theorem]
+    vi: []
+  home: G4/10-de-rham/07-drc-de-rham-theorem
+  prerequisites: [de-rham-cohomology, stokes-theorem-manifolds, homology-of-complex]
+- id: poincare-duality
+  term:
+    en: Poincaré duality
+    vi: đối ngẫu Poincaré
+  forms:
+    en: [Poincare duality]
+    vi: []
+  home: G4/10-de-rham/07-drc-de-rham-theorem
+  prerequisites: [de-rham-cohomology, integral-of-form, orientable-manifold]
+- id: distribution-on-manifold
+  term:
+    en: distribution on a manifold
+    vi: phân bố trên đa tạp
+  forms:
+    en: [distributions on a manifold, tangent distribution, tangent distributions, plane field, plane fields, field of planes]
+    vi: [các phân bố trên đa tạp]
+  home: G4/11-frobenius/01-frb-plane-fields
+  prerequisites: [tangent-bundle, vector-bundle, vector-field-on-manifold]
+- id: integral-manifold
+  term:
+    en: integral manifold
+    vi: đa tạp tích phân
+  forms:
+    en: [integral manifolds, integral surface, integral surfaces]
+    vi: [các đa tạp tích phân, mặt tích phân]
+  home: G4/11-frobenius/02-frb-involutive
+  prerequisites: [distribution-on-manifold, immersed-submanifold]
+- id: involutive-distribution
+  term:
+    en: involutive
+    vi: đối hợp
+  forms:
+    en: [involutive distribution, involutivity]
+    vi: [phân bố đối hợp, tính đối hợp]
+  home: G4/11-frobenius/02-frb-involutive
+  prerequisites: [distribution-on-manifold, lie-bracket-vector-fields]
+- id: integrable-distribution
+  term:
+    en: integrable distribution
+    vi: phân bố khả tích
+  forms:
+    en: [integrable distributions]
+    vi: [các phân bố khả tích]
+  home: G4/11-frobenius/02-frb-involutive
+  prerequisites: [distribution-on-manifold, integral-manifold]
+- id: contact-structure
+  term:
+    en: contact structure
+    vi: cấu trúc tiếp xúc
+  forms:
+    en: [contact form, contact forms, contact structures]
+    vi: [dạng tiếp xúc]
+  home: G4/11-frobenius/02-frb-involutive
+  prerequisites: [distribution-on-manifold, exterior-derivative-on-manifold]
+- id: frobenius-theorem
+  term:
+    en: Frobenius theorem
+    vi: định lý Frobenius
+  forms:
+    en: [theorem of Frobenius, Frobenius's theorem]
+    vi: []
+  home: G4/11-frobenius/03-frb-frobenius
+  prerequisites: [involutive-distribution, integrable-distribution, flow-box]
+- id: foliation
+  term:
+    en: foliation
+    vi: phân lá
+  forms:
+    en: [foliations]
+    vi: [các phân lá]
+  home: G4/11-frobenius/04-frb-foliations
+  prerequisites: [frobenius-theorem, immersed-submanifold]
+- id: leaf-of-foliation
+  term:
+    en: leaf of a foliation
+    vi: lá của phân lá
+  forms:
+    en: [leaves of a foliation, leaf of the foliation, leaves of the foliation]
+    vi: [các lá của phân lá]
+  home: G4/11-frobenius/04-frb-foliations
+  prerequisites: [foliation, integral-manifold]
+- id: reeb-foliation
+  term:
+    en: Reeb foliation
+    vi: phân lá Reeb
+  forms:
+    en: []
+    vi: []
+  home: G4/11-frobenius/04-frb-foliations
+  prerequisites: [foliation, leaf-of-foliation]
+- id: chow-theorem
+  term:
+    en: Chow's theorem
+    vi: định lý Chow
+  forms:
+    en: [Chow-Rashevsky theorem]
+    vi: [định lý Chow-Rashevsky]
+  home: G4/11-frobenius/06-frb-holonomy
+  prerequisites: [distribution-on-manifold, lie-bracket-vector-fields]
+
+# G4 Manifolds, Chapter 12: A first look at Lie groups.
+- id: lie-group
+  term:
+    en: Lie group
+    vi: nhóm Lie
+  forms:
+    en: [Lie groups]
+    vi: [các nhóm Lie]
+  home: G4/12-lie-groups/01-lgp-lie-groups
+  prerequisites: [smooth-manifold, topological-group, smooth-map-of-manifolds]
+  mathlib: LieGroup
+- id: unit-quaternion-group
+  term:
+    en: group of unit quaternions
+    vi: nhóm các quaternion đơn vị
+  forms:
+    en: [unit quaternions, unit quaternion, unit quaternion group]
+    vi: [các quaternion đơn vị, quaternion đơn vị]
+  home: G4/12-lie-groups/01-lgp-lie-groups
+  prerequisites: [lie-group, complex-number, vector-space]
+- id: matrix-lie-group
+  term:
+    en: matrix Lie group
+    vi: nhóm Lie ma trận
+  forms:
+    en: [matrix Lie groups]
+    vi: [các nhóm Lie ma trận]
+  home: G4/12-lie-groups/02-lgp-matrix-groups
+  prerequisites: [lie-group, general-linear-group, embedded-submanifold]
+- id: left-invariant-vector-field
+  term:
+    en: left-invariant vector field
+    vi: trường vectơ bất biến trái
+  forms:
+    en: [left-invariant vector fields, left-invariant field, left-invariant fields]
+    vi: [các trường vectơ bất biến trái, trường bất biến trái]
+  home: G4/12-lie-groups/03-lgp-lie-algebra
+  prerequisites: [lie-group, vector-field, related-vector-fields]
+- id: lie-algebra
+  term:
+    en: Lie algebra
+    vi: đại số Lie
+  forms:
+    en: [Lie algebras]
+    vi: [các đại số Lie]
+  home: G4/12-lie-groups/03-lgp-lie-algebra
+  prerequisites: [vector-space, lie-bracket-vector-fields]
+  mathlib: LieAlgebra
+- id: lie-algebra-of-group
+  term:
+    en: Lie algebra of a Lie group
+    vi: đại số Lie của một nhóm Lie
+  forms:
+    en: [Lie algebras of Lie groups, Lie algebra of the group]
+    vi: [đại số Lie của nhóm]
+  home: G4/12-lie-groups/03-lgp-lie-algebra
+  prerequisites: [lie-algebra, left-invariant-vector-field, tangent-space-manifold]
+  mathlib: GroupLieAlgebra
+- id: one-parameter-subgroup
+  term:
+    en: one-parameter subgroup
+    vi: nhóm con một tham số
+  forms:
+    en: [one-parameter subgroups]
+    vi: [các nhóm con một tham số]
+  home: G4/12-lie-groups/04-lgp-exponential
+  prerequisites: [lie-group, integral-curve-manifold]
+- id: lie-exponential-map
+  term:
+    en: exponential map of a Lie group
+    vi: ánh xạ mũ của một nhóm Lie
+  forms:
+    en: [exponential maps of Lie groups, Lie group exponential]
+    vi: [ánh xạ mũ của nhóm Lie]
+  home: G4/12-lie-groups/04-lgp-exponential
+  prerequisites: [one-parameter-subgroup, lie-algebra-of-group, matrix-exponential]
+- id: rodrigues-formula
+  term:
+    en: Rodrigues' formula
+    vi: công thức Rodrigues
+  forms:
+    en: [Rodrigues formula, Rodrigues rotation formula]
+    vi: [công thức quay Rodrigues]
+  home: G4/12-lie-groups/04-lgp-exponential
+  prerequisites: [lie-exponential-map, special-orthogonal-group, cross-product]
+- id: lie-group-homomorphism
+  term:
+    en: Lie group homomorphism
+    vi: đồng cấu nhóm Lie
+  forms:
+    en: [Lie group homomorphisms, homomorphism of Lie groups]
+    vi: [các đồng cấu nhóm Lie]
+  home: G4/12-lie-groups/05-lgp-closed-subgroups
+  prerequisites: [lie-group, group-homomorphism]
+- id: closed-subgroup-theorem
+  term:
+    en: closed subgroup theorem
+    vi: định lý nhóm con đóng
+  forms:
+    en: [Cartan's closed subgroup theorem, Cartan's theorem on closed subgroups]
+    vi: [định lý nhóm con đóng của Cartan]
+  home: G4/12-lie-groups/05-lgp-closed-subgroups
+  prerequisites: [matrix-lie-group, lie-exponential-map, slice-chart]
+- id: lie-product-formula
+  term:
+    en: Lie product formula
+    vi: công thức tích Lie
+  forms:
+    en: [Trotter product formula]
+    vi: [công thức tích Trotter]
+  home: G4/12-lie-groups/05-lgp-closed-subgroups
+  prerequisites: [matrix-exponential]
+- id: smooth-group-action
+  term:
+    en: smooth action
+    vi: tác động trơn
+  forms:
+    en: [smooth actions, smooth action of a Lie group, smooth group action]
+    vi: [các tác động trơn, tác động trơn của nhóm Lie]
+  home: G4/12-lie-groups/06-lgp-actions
+  prerequisites: [lie-group, group-action]
+- id: smooth-homogeneous-space
+  term:
+    en: smooth homogeneous space
+    vi: không gian thuần nhất trơn
+  forms:
+    en: [smooth homogeneous spaces]
+    vi: [các không gian thuần nhất trơn]
+  home: G4/12-lie-groups/06-lgp-actions
+  prerequisites: [smooth-group-action, homogeneous-space, transitive-action]
+- id: infinitesimal-generator
+  term:
+    en: infinitesimal generator
+    vi: phần tử sinh vô cùng bé
+  forms:
+    en: [infinitesimal generators, infinitesimal generator of an action]
+    vi: [các phần tử sinh vô cùng bé]
+  home: G4/12-lie-groups/06-lgp-actions
+  prerequisites: [smooth-group-action, lie-exponential-map, vector-field]
+- id: spin-double-cover
+  term:
+    en: double cover of SO(3)
+    vi: phủ kép của SO(3)
+  forms:
+    en: [spin double cover, double cover of the rotation group]
+    vi: [phủ kép spin]
+  home: G4/12-lie-groups/07-lgp-su2-so3
+  prerequisites: [unit-quaternion-group, lie-group-homomorphism, special-orthogonal-group]
+
+# G5 Algebraic Topology, Chapter 1: Homotopy and homotopy equivalence.
+- id: homotopy-rel
+  term:
+    en: homotopy relative to a subspace
+    vi: đồng luân tương đối với một không gian con
+  forms:
+    en: [homotopies relative to a subspace, homotopic relative to]
+    vi: [đồng luân tương đối]
+  home: G5/01-homotopy/02-htpy-classes
+  prerequisites: [homotopy, subspace-topology]
+  mathlib: ContinuousMap.HomotopyRel
+- id: homotopy-class-of-maps
+  term:
+    en: homotopy class
+    vi: lớp đồng luân
+  forms:
+    en: [homotopy classes]
+    vi: [các lớp đồng luân]
+  home: G5/01-homotopy/02-htpy-classes
+  prerequisites: [homotopy, equivalence-relation]
+  mathlib: ContinuousMap.Homotopic
+- id: nullhomotopic-map
+  term:
+    en: nullhomotopic map
+    vi: ánh xạ đồng luân không
+  forms:
+    en: [nullhomotopic maps, nullhomotopic]
+    vi: [đồng luân không]
+  home: G5/01-homotopy/02-htpy-classes
+  prerequisites: [homotopy]
+  mathlib: ContinuousMap.Nullhomotopic
+- id: homotopy-equivalence
+  term:
+    en: homotopy equivalence
+    vi: tương đương đồng luân
+  forms:
+    en: [homotopy equivalences, homotopy equivalent]
+    vi: [các tương đương đồng luân]
+  home: G5/01-homotopy/03-htpy-equivalence
+  prerequisites: [homotopy, composition]
+  mathlib: ContinuousMap.HomotopyEquiv
+- id: homotopy-type
+  term:
+    en: homotopy type
+    vi: kiểu đồng luân
+  forms:
+    en: [homotopy types]
+    vi: [các kiểu đồng luân]
+  home: G5/01-homotopy/03-htpy-equivalence
+  prerequisites: [homotopy-equivalence]
+- id: contractible-space
+  term:
+    en: contractible space
+    vi: không gian co rút được
+  forms:
+    en: [contractible spaces, contractible]
+    vi: [co rút được]
+  home: G5/01-homotopy/03-htpy-equivalence
+  prerequisites: [homotopy-equivalence, nullhomotopic-map]
+  mathlib: ContractibleSpace
+- id: topological-retraction
+  term:
+    en: retraction onto a subspace
+    vi: phép co rút lên một không gian con
+  forms:
+    en: [retractions onto a subspace]
+    vi: [các phép co rút lên không gian con]
+  home: G5/01-homotopy/04-htpy-retraction
+  prerequisites: [top-continuous-map, subspace-topology]
+- id: deformation-retraction
+  term:
+    en: deformation retraction
+    vi: phép co rút biến dạng
+  forms:
+    en: [deformation retractions, deformation retract]
+    vi: [các phép co rút biến dạng, co rút biến dạng]
+  home: G5/01-homotopy/04-htpy-retraction
+  prerequisites: [topological-retraction, homotopy-rel]
+- id: mapping-cylinder
+  term:
+    en: mapping cylinder
+    vi: trụ ánh xạ
+  forms:
+    en: [mapping cylinders]
+    vi: [các trụ ánh xạ]
+  home: G5/01-homotopy/05-htpy-cylinder
+  prerequisites: [adjunction-space, product-topology]
+- id: cone-on-space
+  term:
+    en: cone on a space
+    vi: nón trên một không gian
+  forms:
+    en: [cones on spaces]
+    vi: [nón trên không gian]
+  home: G5/01-homotopy/05-htpy-cylinder
+  prerequisites: [quotient-topology, product-topology]
+- id: suspension-of-space
+  term:
+    en: suspension of a space
+    vi: phép treo của một không gian
+  forms:
+    en: [suspensions of spaces]
+    vi: [phép treo]
+  home: G5/01-homotopy/05-htpy-cylinder
+  prerequisites: [quotient-topology, product-topology]
+- id: homotopy-extension-property
+  term:
+    en: homotopy extension property
+    vi: tính chất mở rộng đồng luân
+  forms:
+    en: [homotopy extension properties]
+    vi: []
+  home: G5/01-homotopy/06-htpy-extension
+  prerequisites: [homotopy, subspace-topology]
+- id: finite-topological-space
+  term:
+    en: finite topological space
+    vi: không gian tôpô hữu hạn
+  forms:
+    en: [finite topological spaces, finite space, finite spaces]
+    vi: [không gian hữu hạn]
+  home: G5/01-homotopy/07-htpy-finite
+  prerequisites: [topological-space, partial-order]
+- id: beat-point
+  term:
+    en: beat point
+    vi: điểm đập
+  forms:
+    en: [beat points, down beat point, up beat point]
+    vi: [các điểm đập, điểm beat, điểm đập dưới, điểm đập trên]
+  home: G5/01-homotopy/07-htpy-finite
+  prerequisites: [finite-topological-space]
+- id: minimal-finite-space
+  term:
+    en: minimal finite space
+    vi: không gian hữu hạn cực tiểu
+  forms:
+    en: [minimal finite spaces]
+    vi: [các không gian hữu hạn cực tiểu]
+  home: G5/01-homotopy/07-htpy-finite
+  prerequisites: [beat-point]
+
+# G5 Algebraic Topology, Chapter 2: The fundamental group.
+- id: topological-loop
+  term:
+    en: loop at a point
+    vi: vòng tại một điểm
+  forms:
+    en: [loops at a point]
+    vi: [các vòng tại một điểm]
+  home: G5/02-fundamental-group/01-fgrp-examples
+  prerequisites: [path-connected-space]
+- id: path-homotopy
+  term:
+    en: path homotopy
+    vi: đồng luân đường
+  forms:
+    en: [path homotopies, path homotopic, homotopic paths]
+    vi: [các đồng luân đường, đồng luân đường với nhau]
+  home: G5/02-fundamental-group/02-fgrp-path-homotopy
+  prerequisites: [homotopy-rel, topological-loop]
+  mathlib: Path.Homotopy
+- id: fundamental-group
+  term:
+    en: fundamental group
+    vi: nhóm cơ bản
+  forms:
+    en: [fundamental groups]
+    vi: [các nhóm cơ bản]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [path-homotopy, group]
+  mathlib: FundamentalGroup
+- id: basepoint-change
+  term:
+    en: change of basepoint
+    vi: phép đổi điểm gốc
+  forms:
+    en: [changes of basepoint]
+    vi: [các phép đổi điểm gốc, đổi điểm gốc]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [fundamental-group, group-isomorphism]
+  mathlib: FundamentalGroup.fundamentalGroupMulEquivOfPath
+- id: simply-connected-space
+  term:
+    en: simply connected space
+    vi: không gian đơn liên
+  forms:
+    en: [simply connected spaces]
+    vi: [các không gian đơn liên]
+  home: G5/02-fundamental-group/03-fgrp-group
+  prerequisites: [fundamental-group]
+  mathlib: SimplyConnectedSpace
+- id: induced-homomorphism
+  term:
+    en: induced homomorphism
+    vi: đồng cấu cảm sinh
+  forms:
+    en: [induced homomorphisms]
+    vi: [các đồng cấu cảm sinh]
+  home: G5/02-fundamental-group/04-fgrp-functor
+  prerequisites: [fundamental-group, group-homomorphism]
+  mathlib: FundamentalGroup.map
+- id: loop-degree
+  term:
+    en: degree of a loop
+    vi: bậc của một vòng
+  forms:
+    en: [degrees of loops]
+    vi: [bậc của vòng]
+  home: G5/02-fundamental-group/05-fgrp-circle
+  prerequisites: [topological-loop, path-homotopy]
+  mathlib: AddCircle.windingNumber
+- id: free-product-of-groups
+  term:
+    en: free product
+    vi: tích tự do
+  forms:
+    en: [free products, free product of groups]
+    vi: [tích tự do của các nhóm]
+  home: G5/03-van-kampen/02-svk-free-product
+  prerequisites: [group, free-group]
+  mathlib: Monoid.Coprod
+- id: amalgamated-free-product
+  term:
+    en: amalgamated free product
+    vi: tích tự do hỗn hợp
+  forms:
+    en: [amalgamated free products, amalgamated product, amalgamated products]
+    vi: [tích hỗn hợp]
+  home: G5/03-van-kampen/02-svk-free-product
+  prerequisites: [free-product-of-groups, normal-closure, group-presentation]
+  mathlib: Monoid.PushoutI
+- id: seifert-van-kampen-theorem
+  term:
+    en: Seifert-van Kampen theorem
+    vi: định lý Seifert-van Kampen
+  forms:
+    en: [theorem of Seifert and van Kampen, van Kampen's theorem]
+    vi: [định lý van Kampen]
+  home: G5/03-van-kampen/03-svk-theorem
+  prerequisites: [amalgamated-free-product, path-connected-space, lebesgue-number]
+- id: topological-graph
+  term:
+    en: topological graph
+    vi: đồ thị tôpô
+  forms:
+    en: [topological graphs]
+    vi: [các đồ thị tôpô]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [quotient-topology, path-connected-space]
+- id: maximal-tree-of-graph
+  term:
+    en: maximal tree of a graph
+    vi: cây cực đại của đồ thị
+  forms:
+    en: [maximal tree, maximal trees]
+    vi: [cây cực đại]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [topological-graph, path-connected-space]
+- id: bouquet-of-circles
+  term:
+    en: bouquet of circles
+    vi: bó đường tròn
+  forms:
+    en: [bouquets of circles, bouquet]
+    vi: [các bó đường tròn]
+  home: G5/03-van-kampen/04-svk-graphs
+  prerequisites: [wedge-sum]
+- id: cell-attachment
+  term:
+    en: attaching a cell
+    vi: dán một ô
+  forms:
+    en: [attaching cells, attached cell, attach a cell]
+    vi: [dán ô]
+  home: G5/03-van-kampen/05-svk-cells
+  prerequisites: [adjunction-space]
+- id: covering-space
+  term:
+    en: covering space
+    vi: không gian phủ
+  forms:
+    en: [covering spaces]
+    vi: [các không gian phủ]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [covering-map]
+- id: covering-map
+  term:
+    en: covering map
+    vi: ánh xạ phủ
+  forms:
+    en: [covering maps]
+    vi: [các ánh xạ phủ, phép phủ]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [evenly-covered-set, homeomorphism]
+  mathlib: IsCoveringMap
+- id: evenly-covered-set
+  term:
+    en: evenly covered
+    vi: được phủ đều
+  forms:
+    en: [evenly covered set, evenly covered sets]
+    vi: [tập được phủ đều]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [homeomorphism, open-set]
+  mathlib: IsEvenlyCovered
+- id: map-lift
+  term:
+    en: lift of a map
+    vi: phép nâng của một ánh xạ
+  forms:
+    en: [lift, lifts, lifts of maps]
+    vi: [phép nâng, các phép nâng]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [covering-map]
+- id: homotopy-lifting-property
+  term:
+    en: homotopy lifting property
+    vi: tính chất nâng đồng luân
+  forms:
+    en: [homotopy lifting, lifting of homotopies]
+    vi: [nâng đồng luân]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [map-lift, homotopy]
+  mathlib: IsCoveringMap.liftHomotopy
+- id: path-lifting-property
+  term:
+    en: path lifting property
+    vi: tính chất nâng đường
+  forms:
+    en: [path lifting, lifting of paths]
+    vi: [nâng đường]
+  home: G5/04-covering-spaces/02-covr-lifting
+  prerequisites: [homotopy-lifting-property, path-connected-space]
+  mathlib: IsCoveringMap.liftPath
+- id: lifting-criterion
+  term:
+    en: lifting criterion
+    vi: tiêu chuẩn nâng
+  forms:
+    en: [lifting criteria]
+    vi: [tiêu chuẩn nâng ánh xạ]
+  home: G5/04-covering-spaces/03-covr-criterion
+  prerequisites: [map-lift, induced-homomorphism, locally-path-connected]
+  mathlib: IsCoveringMap.existsUnique_continuousMap_lifts_of_range_le
+- id: deck-transformation
+  term:
+    en: deck transformation
+    vi: phép biến đổi phủ
+  forms:
+    en: [deck transformations, deck group, deck groups]
+    vi: [các phép biến đổi phủ, nhóm biến đổi phủ]
+  home: G5/04-covering-spaces/04-covr-deck
+  prerequisites: [covering-map, homeomorphism]
+  mathlib: deck
+- id: normal-covering
+  term:
+    en: normal covering space
+    vi: không gian phủ chuẩn tắc
+  forms:
+    en: [normal covering spaces, normal covering, regular covering space]
+    vi: [phủ chuẩn tắc]
+  home: G5/04-covering-spaces/04-covr-deck
+  prerequisites: [deck-transformation, normal-subgroup]
+- id: covering-space-action
+  term:
+    en: covering space action
+    vi: tác động phủ
+  forms:
+    en: [covering space actions]
+    vi: [các tác động phủ]
+  home: G5/04-covering-spaces/04-covr-deck
+  prerequisites: [group-action, orbit-space, covering-map]
+  mathlib: ProperlyDiscontinuousSMul
+- id: universal-cover
+  term:
+    en: universal cover
+    vi: phủ phổ dụng
+  forms:
+    en: [universal covers, universal covering space]
+    vi: [không gian phủ phổ dụng]
+  home: G5/04-covering-spaces/05-covr-classification
+  prerequisites: [covering-space, simply-connected-space, semilocally-simply-connected]
+- id: semilocally-simply-connected
+  term:
+    en: semilocally simply connected
+    vi: nửa địa phương đơn liên
+  forms:
+    en: [semilocally simply connected space, semilocally simply connected spaces]
+    vi: [không gian nửa địa phương đơn liên]
+  home: G5/04-covering-spaces/05-covr-classification
+  prerequisites: [simply-connected-space, fundamental-group]
+- id: lens-space
+  term:
+    en: lens space
+    vi: không gian thấu kính
+  forms:
+    en: [lens spaces]
+    vi: [các không gian thấu kính]
+  home: G5/04-covering-spaces/04-covr-deck
+  prerequisites: [covering-space-action, orbit-space]
+- id: cw-complex
+  term:
+    en: CW complex
+    vi: phức CW
+  forms:
+    en: [CW complexes, CW structure]
+    vi: [các phức CW]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cell-attachment, final-topology, hausdorff-space]
+- id: cw-skeleton
+  term:
+    en: n-skeleton of a CW complex
+    vi: khung n chiều của phức CW
+  forms:
+    en: [$n$-skeleton, n-skeleton, $n$-skeleta, n-skeleta]
+    vi: [khung n chiều, khung $n$ chiều]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex]
+- id: characteristic-map
+  term:
+    en: characteristic map
+    vi: ánh xạ đặc trưng
+  forms:
+    en: [characteristic maps]
+    vi: [các ánh xạ đặc trưng]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex, cell-attachment]
+- id: attaching-map
+  term:
+    en: attaching map
+    vi: ánh xạ dán
+  forms:
+    en: [attaching maps]
+    vi: [các ánh xạ dán]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex, cell-attachment]
+- id: cw-subcomplex
+  term:
+    en: subcomplex of a CW complex
+    vi: phức con của phức CW
+  forms:
+    en: [subcomplex, subcomplexes]
+    vi: [phức con]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [cw-complex]
+- id: complex-projective-space
+  term:
+    en: complex projective space
+    vi: không gian xạ ảnh phức
+  forms:
+    en: [complex projective spaces]
+    vi: [các không gian xạ ảnh phức]
+  home: G5/05-cw-complexes-surfaces/02-cw-complexes
+  prerequisites: [quotient-topology, cw-complex]
+- id: closed-manifold
+  term:
+    en: closed manifold
+    vi: đa tạp đóng
+  forms:
+    en: [closed manifolds, closed surface, closed surfaces]
+    vi: [các đa tạp đóng, mặt đóng]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [topological-manifold, top-compact-space]
+- id: klein-bottle
+  term:
+    en: Klein bottle
+    vi: chai Klein
+  forms:
+    en: [Klein bottles]
+    vi: [các chai Klein]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [quotient-topology, closed-manifold]
+- id: surface-word
+  term:
+    en: word of a polygon
+    vi: từ của một đa giác
+  forms:
+    en: [words of polygons, word of the polygon]
+    vi: [các từ của đa giác]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [quotient-topology, closed-manifold]
+- id: connected-sum
+  term:
+    en: connected sum
+    vi: tổng liên thông
+  forms:
+    en: [connected sums]
+    vi: [các tổng liên thông]
+  home: G5/05-cw-complexes-surfaces/05-cw-surfaces
+  prerequisites: [closed-manifold, adjunction-space]
+- id: surface-classification-theorem
+  term:
+    en: classification theorem for surfaces
+    vi: định lý phân loại mặt
+  forms:
+    en: [classification of closed surfaces]
+    vi: [phân loại mặt]
+  home: G5/05-cw-complexes-surfaces/06-cw-classification
+  prerequisites: [closed-manifold, surface-word, connected-sum]
+# G5 Algebraic Topology, Chapter 6: Simplicial and singular homology.
+- id: chain-complex-abelian
+  term:
+    en: chain complex of abelian groups
+    vi: phức xích các nhóm abel
+  forms:
+    en: [chain complexes of abelian groups]
+    vi: [các phức xích nhóm abel]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [abelian-group]
+- id: boundary-homomorphism
+  term:
+    en: boundary homomorphism
+    vi: đồng cấu biên
+  forms:
+    en: [boundary homomorphisms]
+    vi: [các đồng cấu biên]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [chain-complex-abelian]
+- id: homology-group
+  term:
+    en: homology group of a chain complex
+    vi: nhóm đồng điều của một phức xích
+  forms:
+    en: [homology group, homology groups]
+    vi: [nhóm đồng điều, các nhóm đồng điều]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [chain-complex-abelian, boundary-homomorphism]
+- id: chain-map
+  term:
+    en: chain map
+    vi: ánh xạ xích
+  forms:
+    en: [chain maps]
+    vi: [các ánh xạ xích]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [chain-complex-abelian]
+- id: chain-homotopy
+  term:
+    en: chain homotopy
+    vi: đồng luân xích
+  forms:
+    en: [chain homotopies, chain homotopic]
+    vi: [các đồng luân xích]
+  home: G5/06-singular-homology/02-shom-chain-complex
+  prerequisites: [chain-map]
+- id: standard-simplex
+  term:
+    en: standard simplex
+    vi: đơn hình chuẩn
+  forms:
+    en: [standard simplices, standard n-simplex]
+    vi: [các đơn hình chuẩn]
+  home: G5/06-singular-homology/03-shom-simplicial
+  prerequisites: []
+- id: simplicial-complex
+  term:
+    en: simplicial complex
+    vi: phức đơn hình
+  forms:
+    en: [simplicial complexes]
+    vi: [các phức đơn hình]
+  home: G5/06-singular-homology/03-shom-simplicial
+  prerequisites: [standard-simplex]
+- id: delta-complex
+  term:
+    en: Delta complex
+    vi: phức Delta
+  forms:
+    en: [Delta complexes]
+    vi: [các phức Delta]
+  home: G5/06-singular-homology/03-shom-simplicial
+  prerequisites: [standard-simplex, cw-complex]
+- id: simplicial-homology
+  term:
+    en: simplicial homology
+    vi: đồng điều đơn hình
+  forms:
+    en: [simplicial homology groups]
+    vi: [các nhóm đồng điều đơn hình]
+  home: G5/06-singular-homology/03-shom-simplicial
+  prerequisites: [delta-complex, homology-group]
+- id: singular-simplex
+  term:
+    en: singular simplex
+    vi: đơn hình kỳ dị
+  forms:
+    en: [singular simplices, singular n-simplex]
+    vi: [các đơn hình kỳ dị]
+  home: G5/06-singular-homology/04-shom-singular
+  prerequisites: [standard-simplex, continuous-map]
+- id: singular-chain
+  term:
+    en: singular chain
+    vi: xích kỳ dị
+  forms:
+    en: [singular chains]
+    vi: [các xích kỳ dị]
+  home: G5/06-singular-homology/04-shom-singular
+  prerequisites: [singular-simplex, free-abelian-group]
+- id: singular-homology
+  term:
+    en: singular homology
+    vi: đồng điều kỳ dị
+  forms:
+    en: [singular homology groups]
+    vi: [các nhóm đồng điều kỳ dị]
+  home: G5/06-singular-homology/04-shom-singular
+  prerequisites: [singular-chain, homology-group]
+- id: reduced-homology
+  term:
+    en: reduced homology
+    vi: đồng điều rút gọn
+  forms:
+    en: [reduced homology groups]
+    vi: [các nhóm đồng điều rút gọn]
+  home: G5/06-singular-homology/04-shom-singular
+  prerequisites: [singular-homology]
+- id: hurewicz-homomorphism
+  term:
+    en: Hurewicz homomorphism
+    vi: đồng cấu Hurewicz
+  forms:
+    en: [Hurewicz map]
+    vi: [ánh xạ Hurewicz]
+  home: G5/06-singular-homology/06-shom-hurewicz
+  prerequisites: [fundamental-group, singular-homology, abelianization]
+- id: betti-number-space
+  term:
+    en: Betti number of a space
+    vi: số Betti của một không gian
+  forms:
+    en: [Betti numbers of a space]
+    vi: [các số Betti của một không gian]
+  home: G5/06-singular-homology/07-shom-comparison
+  prerequisites: [singular-homology, free-abelian-group]
+- id: long-exact-sequence-homology
+  term:
+    en: long exact sequence in homology
+    vi: dãy khớp dài trong đồng điều
+  forms:
+    en: [long exact sequences in homology]
+    vi: [các dãy khớp dài trong đồng điều]
+  home: G5/07-exact-sequences-excision/02-exc-long-exact
+  prerequisites: [exact-sequence, short-exact-sequence, chain-complex-abelian, homology-group]
+- id: relative-homology
+  term:
+    en: relative homology group
+    vi: nhóm đồng điều tương đối
+  forms:
+    en: [relative homology groups, relative homology]
+    vi: [các nhóm đồng điều tương đối, đồng điều tương đối]
+  home: G5/07-exact-sequences-excision/02-exc-long-exact
+  prerequisites: [quotient-group, exact-sequence, singular-homology]
+- id: excision-theorem
+  term:
+    en: excision theorem
+    vi: định lý cắt bỏ
+  forms:
+    en: [excision]
+    vi: [phép cắt bỏ]
+  home: G5/07-exact-sequences-excision/03-exc-excision
+  prerequisites: [relative-homology]
+- id: good-pair
+  term:
+    en: good pair
+    vi: cặp tốt
+  forms:
+    en: [good pairs]
+    vi: [các cặp tốt]
+  home: G5/07-exact-sequences-excision/03-exc-excision
+  prerequisites: [deformation-retraction, quotient-topology, relative-homology]
+- id: barycentric-subdivision
+  term:
+    en: barycentric subdivision
+    vi: phép chia trọng tâm
+  forms:
+    en: [barycentric subdivisions]
+    vi: [các phép chia trọng tâm]
+  home: G5/07-exact-sequences-excision/03-exc-excision
+  prerequisites: [lebesgue-number]
+- id: mayer-vietoris-homology
+  term:
+    en: Mayer-Vietoris sequence in homology
+    vi: dãy Mayer-Vietoris trong đồng điều
+  forms:
+    en: [Mayer-Vietoris sequences in homology]
+    vi: [các dãy Mayer-Vietoris trong đồng điều]
+  home: G5/07-exact-sequences-excision/05-exc-mayer-vietoris
+  prerequisites: [excision-theorem, long-exact-sequence-homology, open-cover]
+- id: local-homology
+  term:
+    en: local homology group
+    vi: nhóm đồng điều địa phương
+  forms:
+    en: [local homology groups, local homology]
+    vi: [các nhóm đồng điều địa phương, đồng điều địa phương]
+  home: G5/07-exact-sequences-excision/06-exc-invariance
+  prerequisites: [relative-homology, excision-theorem]
+- id: invariance-of-domain
+  term:
+    en: invariance of domain
+    vi: định lý bất biến miền
+  forms:
+    en: [invariance of domain theorem]
+    vi: [bất biến miền]
+  home: G5/07-exact-sequences-excision/06-exc-invariance
+  prerequisites: [topological-manifold, excision-theorem]

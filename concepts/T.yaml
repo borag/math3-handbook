@@ -1039,3 +1039,388 @@
     en: [Mazur's theorem, theorem of Mazur]
   home: T4/03-torsion/06-tors-mazur
   prerequisites: [torsion-point, nagell-lutz-theorem]
+- id: mordell-theorem
+  term:
+    en: Mordell's theorem
+    vi: định lý Mordell
+  forms:
+    en: [theorem of Mordell]
+  home: T4/04-mordell/01-mord-statement
+  prerequisites: [elliptic-curve-field, group-law-elliptic, finitely-generated-group]
+- id: rank-of-elliptic-curve
+  term:
+    en: rank of an elliptic curve
+    vi: hạng của đường cong eliptic
+  forms:
+    en: [rank of the elliptic curve, ranks of elliptic curves]
+  home: T4/04-mordell/01-mord-statement
+  prerequisites: [mordell-theorem, abelian-rank]
+- id: naive-height
+  term:
+    en: naive height
+    vi: độ cao ngây thơ
+  forms:
+    en: [naive heights]
+  home: T4/04-mordell/02-mord-heights
+  prerequisites: [rational-point, group-law-elliptic]
+- id: descent-theorem
+  term:
+    en: descent theorem
+    vi: định lý xuống thang
+  home: T4/04-mordell/03-mord-descent
+  prerequisites: [abelian-group, finitely-generated-group, infinite-descent]
+- id: weak-mordell-theorem
+  term:
+    en: weak Mordell theorem
+    vi: định lý Mordell yếu
+  home: T4/04-mordell/05-mord-weak
+  prerequisites: [mordell-theorem, group-law-elliptic]
+- id: mordell-weil-group
+  term:
+    en: Mordell-Weil group
+    vi: nhóm Mordell-Weil
+  forms:
+    en: [Mordell-Weil groups]
+  home: T4/04-mordell/06-mord-general
+  prerequisites: [elliptic-curve-field, group-law-elliptic]
+- id: mordell-weil-theorem
+  term:
+    en: Mordell-Weil theorem
+    vi: định lý Mordell-Weil
+  home: T4/04-mordell/06-mord-general
+  prerequisites: [mordell-theorem, mordell-weil-group]
+- id: canonical-height
+  term:
+    en: canonical height
+    vi: độ cao chính tắc
+  forms:
+    en: [canonical heights, Néron-Tate height]
+  home: T4/04-mordell/07-mord-canonical
+  prerequisites: [naive-height, quadratic-form]
+# T4 Elliptic Curves, Chapter 5
+- id: complete-two-descent
+  term:
+    en: complete 2-descent
+    vi: phép xuống thang 2 đầy đủ
+  forms:
+    en: [complete 2-descents, complete two-descent]
+  home: T4/05-two-descent/02-tdsc-candidates
+  prerequisites: [group-law-elliptic, abelian-rank, infinite-descent]
+- id: two-covering
+  term:
+    en: 2-covering
+    vi: phủ cấp 2
+  forms:
+    en: [2-coverings]
+    vi: [các phủ cấp 2]
+  home: T4/05-two-descent/02-tdsc-candidates
+  prerequisites: [quadric, projective-space, elliptic-curve-field]
+- id: locally-soluble
+  term:
+    en: locally soluble
+    vi: giải được địa phương
+  forms:
+    en: [local solubility, everywhere locally soluble]
+  home: T4/05-two-descent/03-tdsc-local
+  prerequisites: [p-adic-number, hensel-lifting, two-covering]
+- id: hasse-principle
+  term:
+    en: Hasse principle
+    vi: nguyên lý Hasse
+  forms:
+    en: [local-global principle]
+    vi: [nguyên lý địa phương - toàn cục]
+  home: T4/05-two-descent/03-tdsc-local
+  prerequisites: [locally-soluble, rational-point]
+- id: descent-via-isogeny
+  term:
+    en: descent by 2-isogeny
+    vi: phép xuống thang qua đẳng giống bậc 2
+  forms:
+    en: [descent via 2-isogeny, 2-isogeny descent]
+  home: T4/05-two-descent/05-tdsc-isogeny
+  prerequisites: [complete-two-descent, group-homomorphism]
+- id: selmer-group
+  term:
+    en: Selmer group
+    vi: nhóm Selmer
+  forms:
+    en: [Selmer groups, 2-Selmer group]
+    vi: [các nhóm Selmer]
+  home: T4/05-two-descent/06-tdsc-selmer
+  prerequisites: [locally-soluble, complete-two-descent]
+- id: tate-shafarevich-group
+  term:
+    en: Tate-Shafarevich group
+    vi: nhóm Tate-Shafarevich
+  forms:
+    en: [Tate-Shafarevich groups, Shafarevich-Tate group]
+  home: T4/05-two-descent/06-tdsc-selmer
+  prerequisites: [selmer-group, quotient-group, hasse-principle]
+- id: frobenius-endomorphism
+  term:
+    en: Frobenius endomorphism
+    vi: tự đồng cấu Frobenius
+  forms:
+    en: [Frobenius endomorphisms]
+  home: T4/06-curves-finite-fields/02-ecff-frobenius
+  prerequisites: [frobenius-automorphism, elliptic-curve-field, group-law-elliptic]
+- id: trace-of-frobenius
+  term:
+    en: trace of Frobenius
+    vi: vết Frobenius
+  home: T4/06-curves-finite-fields/02-ecff-frobenius
+  prerequisites: [frobenius-endomorphism]
+- id: hasse-bound
+  term:
+    en: Hasse's bound
+    vi: chặn Hasse
+  forms:
+    en: [Hasse bound, Hasse's theorem]
+  home: T4/06-curves-finite-fields/03-ecff-hasse
+  prerequisites: [trace-of-frobenius, quadratic-form]
+- id: supersingular-curve
+  term:
+    en: supersingular elliptic curve
+    vi: đường cong eliptic siêu kỳ dị
+  forms:
+    en: [supersingular elliptic curves, supersingular curve, supersingular curves]
+  home: T4/06-curves-finite-fields/05-ecff-supersingular
+  prerequisites: [trace-of-frobenius]
+- id: ordinary-curve
+  term:
+    en: ordinary elliptic curve
+    vi: đường cong eliptic thường
+  forms:
+    en: [ordinary elliptic curves, ordinary curve, ordinary curves]
+  home: T4/06-curves-finite-fields/05-ecff-supersingular
+  prerequisites: [trace-of-frobenius]
+- id: curve-zeta-function
+  term:
+    en: zeta function of a curve
+    vi: hàm zeta của một đường cong
+  forms:
+    en: [zeta functions of curves, zeta function of a curve over a finite field]
+  home: T4/06-curves-finite-fields/06-ecff-zeta
+  prerequisites: [trace-of-frobenius, formal-power-series, riemann-zeta-function]
+# T4 Elliptic Curves, Chapter 7
+- id: elliptic-discrete-logarithm
+  term:
+    en: elliptic curve discrete logarithm problem
+    vi: bài toán logarit rời rạc trên đường cong eliptic
+  forms:
+    en: [elliptic curve discrete logarithm, ECDLP]
+    vi: [logarit rời rạc trên đường cong eliptic]
+  home: T4/07-cryptography/01-eccr-dlp
+  prerequisites: [discrete-logarithm, group-law-elliptic]
+- id: elliptic-diffie-hellman
+  term:
+    en: elliptic curve Diffie-Hellman
+    vi: trao đổi khóa Diffie-Hellman trên đường cong eliptic
+  forms:
+    en: [ECDH, elliptic curve Diffie-Hellman exchange]
+  home: T4/07-cryptography/01-eccr-dlp
+  prerequisites: [diffie-hellman, elliptic-discrete-logarithm]
+- id: montgomery-ladder
+  term:
+    en: Montgomery ladder
+    vi: thang Montgomery
+  forms:
+    en: [Montgomery's ladder]
+  home: T4/07-cryptography/02-eccr-scalar
+  prerequisites: [modular-exponentiation, group-law-elliptic]
+- id: lenstra-ecm
+  term:
+    en: elliptic curve method
+    vi: phương pháp đường cong eliptic
+  forms:
+    en: [Lenstra's elliptic curve method, elliptic curve factoring method]
+    vi: [phương pháp đường cong eliptic của Lenstra]
+  home: T4/07-cryptography/04-eccr-ecm
+  prerequisites: [pollard-p-minus-one, smooth-number, group-law-elliptic, hasse-bound]
+- id: ecpp
+  term:
+    en: elliptic curve primality proving
+    vi: chứng minh tính nguyên tố bằng đường cong eliptic
+  forms:
+    en: [ECPP, elliptic curve primality proof]
+  home: T4/07-cryptography/05-eccr-ecpp
+  prerequisites: [group-law-elliptic, lucas-primality-test, hasse-bound]
+- id: ecdsa
+  term:
+    en: elliptic curve digital signature algorithm
+    vi: thuật toán chữ ký số trên đường cong eliptic
+  forms:
+    en: [ECDSA]
+  home: T4/07-cryptography/06-eccr-ecdsa
+  prerequisites: [elliptic-discrete-logarithm, hash-function]
+# T4 Elliptic Curves, Chapter 8
+- id: homothetic-lattices
+  term:
+    en: homothetic lattices
+    vi: các dàn vị tự
+  forms:
+    en: [homothetic lattice, homothetic, homothety of lattices]
+    vi: [dàn vị tự, vị tự]
+  home: T4/08-complex-tori/02-ctor-uniformization
+  prerequisites: [period-lattice]
+- id: periods-of-curve
+  term:
+    en: periods of an elliptic curve
+    vi: các chu kỳ của một đường cong eliptic
+  forms:
+    en: [period of an elliptic curve, period lattice of an elliptic curve, periods of the curve]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [elliptic-curve-field, period-lattice, elliptic-integral]
+- id: real-period
+  term:
+    en: real period
+    vi: chu kỳ thực
+  forms:
+    en: [real periods, real period of an elliptic curve]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [periods-of-curve, arithmetic-geometric-mean]
+- id: abel-jacobi-map
+  term:
+    en: Abel-Jacobi map
+    vi: ánh xạ Abel-Jacobi
+  forms:
+    en: [Abel-Jacobi maps, elliptic logarithm]
+  home: T4/08-complex-tori/04-ctor-periods
+  prerequisites: [periods-of-curve, complex-torus]
+- id: genus-one-curve
+  term:
+    en: curve of genus one
+    vi: đường cong giống một
+  forms:
+    en: [curves of genus one, genus-one curve, genus-one curves]
+  home: T4/08-complex-tori/07-ctor-link-g3
+  prerequisites: [elliptic-curve-field, torus]
+
+# T4 Elliptic Curves, Chapter 9
+- id: isogeny
+  term:
+    en: isogeny
+    vi: đẳng giống
+  forms:
+    en: [isogenies, isogenous, isogenous curves]
+  home: T4/09-isogenies/01-isog-isogenies
+  prerequisites: [elliptic-curve-field, group-law-elliptic]
+- id: multiplication-by-n
+  term:
+    en: multiplication-by-n map
+    vi: ánh xạ nhân với n
+  forms:
+    en: [multiplication-by-n maps, multiplication by n]
+  home: T4/09-isogenies/01-isog-isogenies
+  prerequisites: [isogeny]
+- id: isogeny-degree
+  term:
+    en: degree of an isogeny
+    vi: bậc của một đẳng giống
+  forms:
+    en: [degrees of isogenies, separable isogeny, inseparable isogeny]
+  home: T4/09-isogenies/02-isog-degree
+  prerequisites: [isogeny]
+- id: velu-formulas
+  term:
+    en: Vélu's formulas
+    vi: công thức Vélu
+  forms:
+    en: [Velu's formulas, Vélu formulas]
+  home: T4/09-isogenies/03-isog-velu
+  prerequisites: [isogeny, isogeny-degree]
+- id: dual-isogeny
+  term:
+    en: dual isogeny
+    vi: đẳng giống đối ngẫu
+  forms:
+    en: [dual isogenies, dual of an isogeny]
+  home: T4/09-isogenies/04-isog-dual
+  prerequisites: [isogeny-degree, multiplication-by-n]
+- id: curve-endomorphism-ring
+  term:
+    en: endomorphism ring of an elliptic curve
+    vi: vành tự đồng cấu của một đường cong eliptic
+  forms:
+    en: [endomorphism rings of elliptic curves]
+  home: T4/09-isogenies/05-isog-endomorphisms
+  prerequisites: [dual-isogeny, frobenius-endomorphism]
+- id: weil-pairing
+  term:
+    en: Weil pairing
+    vi: cặp ghép Weil
+  forms:
+    en: [Weil pairings]
+  home: T4/09-isogenies/06-isog-weil
+  prerequisites: [torsion-point, dual-isogeny]
+- id: tate-module
+  term:
+    en: Tate module
+    vi: môđun Tate
+  forms:
+    en: [Tate modules]
+  home: T4/09-isogenies/06-isog-weil
+  prerequisites: [torsion-point, inverse-limit, weil-pairing]
+- id: complex-multiplication
+  term:
+    en: complex multiplication
+    vi: phép nhân phức
+  forms:
+    en: [CM]
+    vi: [nhân phức]
+  home: T4/10-complex-multiplication/01-cmul-examples
+  prerequisites: [curve-endomorphism-ring, j-invariant-weierstrass]
+- id: imaginary-quadratic-order
+  term:
+    en: order in an imaginary quadratic field
+    vi: vành bậc hai ảo
+  forms:
+    en: [orders in imaginary quadratic fields, imaginary quadratic order, imaginary quadratic orders]
+    vi: [các vành bậc hai ảo]
+  home: T4/10-complex-multiplication/02-cmul-orders
+  prerequisites: [quadratic-integer-ring, curve-endomorphism-ring]
+- id: binary-quadratic-form
+  term:
+    en: binary quadratic form
+    vi: dạng toàn phương hai biến
+  forms:
+    en: [binary quadratic forms]
+    vi: [các dạng toàn phương hai biến]
+  home: T4/10-complex-multiplication/03-cmul-forms
+  prerequisites: [quadratic-form, modular-group]
+- id: reduced-quadratic-form
+  term:
+    en: reduced binary quadratic form
+    vi: dạng toàn phương rút gọn
+  forms:
+    en: [reduced binary quadratic forms, reduced quadratic form, reduced quadratic forms]
+    vi: [các dạng toàn phương rút gọn, dạng rút gọn]
+  home: T4/10-complex-multiplication/03-cmul-forms
+  prerequisites: [binary-quadratic-form, modular-group]
+- id: form-class-number
+  term:
+    en: class number of a discriminant
+    vi: số lớp của một biệt thức
+  forms:
+    en: [class numbers of discriminants]
+  home: T4/10-complex-multiplication/03-cmul-forms
+  prerequisites: [reduced-quadratic-form]
+- id: singular-modulus
+  term:
+    en: singular modulus
+    vi: môđun kỳ dị
+  forms:
+    en: [singular moduli]
+    vi: [các môđun kỳ dị]
+  home: T4/10-complex-multiplication/04-cmul-j-values
+  prerequisites: [j-invariant, complex-multiplication, binary-quadratic-form]
+- id: hilbert-class-polynomial
+  term:
+    en: Hilbert class polynomial
+    vi: đa thức lớp Hilbert
+  forms:
+    en: [Hilbert class polynomials, class polynomial, class polynomials]
+    vi: [các đa thức lớp Hilbert, đa thức lớp]
+  home: T4/10-complex-multiplication/05-cmul-integrality
+  prerequisites: [singular-modulus, form-class-number]

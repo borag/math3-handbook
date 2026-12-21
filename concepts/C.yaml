@@ -1521,6 +1521,124 @@
     vi: LSQR
   home: C3/12-conjugate-gradients/07-cgm-normal
   prerequisites: [golub-kahan-bidiagonalization, least-squares-solution]
+# Chapter 13 Preconditioning
+- id: left-preconditioning
+  term:
+    en: left preconditioning
+    vi: tiền điều kiện trái
+  forms:
+    en: [left preconditioner, left preconditioned]
+    vi: [tiền điều kiện bên trái]
+  home: C3/13-preconditioning/02-pcd-forms
+  prerequisites: [preconditioner, gmres-method]
+- id: right-preconditioning
+  term:
+    en: right preconditioning
+    vi: tiền điều kiện phải
+  forms:
+    en: [right preconditioner, right preconditioned]
+    vi: [tiền điều kiện bên phải]
+  home: C3/13-preconditioning/02-pcd-forms
+  prerequisites: [preconditioner, gmres-method]
+- id: split-preconditioning
+  term:
+    en: split preconditioning
+    vi: tiền điều kiện tách
+  forms:
+    en: [split preconditioner, split preconditioned]
+    vi: [tiền điều kiện hai phía]
+  home: C3/13-preconditioning/02-pcd-forms
+  prerequisites: [preconditioner, cholesky-factorization]
+- id: flexible-gmres
+  term:
+    en: flexible GMRES
+    vi: GMRES linh hoạt
+  forms:
+    en: [FGMRES]
+    vi: [FGMRES]
+  home: C3/13-preconditioning/02-pcd-forms
+  prerequisites: [gmres-method, right-preconditioning]
+- id: spectral-equivalence
+  term:
+    en: spectral equivalence
+    vi: tương đương phổ
+  forms:
+    en: [spectrally equivalent]
+    vi: [tương đương về phổ]
+  home: C3/13-preconditioning/03-pcd-equivalence
+  prerequisites: [positive-definite, condition-number]
+- id: incomplete-cholesky
+  term:
+    en: incomplete Cholesky factorization
+    vi: phân tích Cholesky không đầy đủ
+  forms:
+    en: [IC(0), incomplete Cholesky]
+    vi: [IC(0), Cholesky không đầy đủ]
+  home: C3/13-preconditioning/04-pcd-incomplete
+  prerequisites: [cholesky-factorization, fill-in]
+- id: incomplete-lu
+  term:
+    en: incomplete LU factorization
+    vi: phân tích LU không đầy đủ
+  forms:
+    en: [ILU(0), ILUT, incomplete LU]
+    vi: [ILU(0), ILUT, LU không đầy đủ]
+  home: C3/13-preconditioning/04-pcd-incomplete
+  prerequisites: [lu-factorization, fill-in]
+- id: level-of-fill
+  term:
+    en: level of fill
+    vi: mức lấp đầy
+  forms:
+    en: [levels of fill, ILU(k)]
+    vi: [các mức lấp đầy, ILU(k)]
+  home: C3/13-preconditioning/04-pcd-incomplete
+  prerequisites: [incomplete-lu, matrix-graph]
+- id: modified-incomplete-cholesky
+  term:
+    en: modified incomplete Cholesky factorization
+    vi: phân tích Cholesky không đầy đủ cải biên
+  forms:
+    en: [MIC, modified incomplete Cholesky]
+    vi: [MIC, Cholesky không đầy đủ cải biên]
+  home: C3/13-preconditioning/04-pcd-incomplete
+  prerequisites: [incomplete-cholesky]
+- id: ssor-preconditioner
+  term:
+    en: SSOR preconditioner
+    vi: bộ tiền điều kiện SSOR
+  forms:
+    en: [SSOR preconditioners]
+    vi: [các bộ tiền điều kiện SSOR]
+  home: C3/13-preconditioning/05-pcd-splitting
+  prerequisites: [ssor-method, preconditioner]
+- id: polynomial-preconditioner
+  term:
+    en: polynomial preconditioner
+    vi: bộ tiền điều kiện đa thức
+  forms:
+    en: [polynomial preconditioners, Neumann preconditioner]
+    vi: [các bộ tiền điều kiện đa thức, bộ tiền điều kiện Neumann]
+  home: C3/13-preconditioning/05-pcd-splitting
+  prerequisites: [preconditioner, krylov-subspace]
+- id: sparse-approximate-inverse
+  term:
+    en: sparse approximate inverse
+    vi: nghịch đảo xấp xỉ thưa
+  forms:
+    en: [SPAI, sparse approximate inverses]
+    vi: [SPAI, các nghịch đảo xấp xỉ thưa]
+  home: C3/13-preconditioning/05-pcd-splitting
+  prerequisites: [sparse-matrix, least-squares-solution]
+- id: saddle-point-system
+  term:
+    en: saddle point system
+    vi: hệ điểm yên ngựa
+  forms:
+    en: [saddle point systems, saddle point matrix]
+    vi: [các hệ điểm yên ngựa, ma trận điểm yên ngựa]
+  home: C3/13-preconditioning/06-pcd-saddle
+  prerequisites: [schur-complement, minres-method]
 # Chapter 2 Floating point arithmetic and backward stability
 - id: fused-multiply-add
   term:
@@ -1668,7 +1786,7 @@
     vi: phép đưa về dạng hai đường chéo Golub-Kahan
   forms:
     en: [Golub-Kahan reduction, bidiagonalization]
-    vi: [phép rút gọn Golub-Kahan]
+    vi: [phép rút gọn Golub-Kahan, phép đưa về dạng hai đường chéo]
   home: C3/05-singular-value-decomposition/03-svdc-bidiagonal
   prerequisites: [bidiagonal-matrix, householder-reflection, svd]
 - id: numerical-rank
@@ -2614,3 +2732,681 @@
     vi: khối lập phương Klee-Minty
   home: C4/05-linear-programming/07-lpsx-applications
   prerequisites: [simplex-method]
+- id: descent-direction
+  term:
+    en: descent direction
+    vi: hướng giảm
+  forms:
+    en: [descent directions]
+    vi: [các hướng giảm]
+  home: C4/06-gradient-descent/01-gdes-descent
+  prerequisites: [gradient-descent]
+- id: step-size
+  term:
+    en: step size
+    vi: cỡ bước
+  forms:
+    en: [learning rate, step sizes]
+    vi: [tốc độ học, các cỡ bước]
+  home: C4/06-gradient-descent/01-gdes-descent
+  prerequisites: [gradient-descent]
+- id: first-order-method
+  term:
+    en: first-order method
+    vi: phương pháp bậc nhất
+  forms:
+    en: [first-order methods]
+    vi: [các phương pháp bậc nhất]
+  home: C4/06-gradient-descent/01-gdes-descent
+  prerequisites: [gradient-descent]
+- id: sublinear-convergence
+  term:
+    en: sublinear convergence
+    vi: hội tụ dưới tuyến tính
+  forms:
+    en: [sublinear rate]
+    vi: [tốc độ dưới tuyến tính]
+  home: C4/06-gradient-descent/02-gdes-convex
+  prerequisites: [order-of-convergence]
+- id: line-search
+  term:
+    en: line search
+    vi: tìm kiếm theo đường
+  forms:
+    en: [backtracking line search]
+    vi: [tìm kiếm quay lui]
+  home: C4/06-gradient-descent/05-gdes-line-search
+  prerequisites: [step-size, descent-direction]
+- id: armijo-condition
+  term:
+    en: Armijo condition
+    vi: điều kiện Armijo
+  forms:
+    en: [sufficient decrease condition]
+    vi: [điều kiện giảm đủ]
+  home: C4/06-gradient-descent/05-gdes-line-search
+  prerequisites: [line-search]
+- id: projected-gradient-method
+  term:
+    en: projected gradient method
+    vi: phương pháp gradient chiếu
+  home: C4/06-gradient-descent/06-gdes-projected
+  prerequisites: [gradient-descent, convex-projection]
+- id: gradient-mapping
+  term:
+    en: gradient mapping
+    vi: ánh xạ gradient
+  home: C4/06-gradient-descent/06-gdes-projected
+  prerequisites: [projected-gradient-method]
+- id: frank-wolfe-method
+  term:
+    en: Frank-Wolfe method
+    vi: phương pháp Frank-Wolfe
+  forms:
+    en: [conditional gradient method]
+    vi: [phương pháp gradient có điều kiện]
+  home: C4/06-gradient-descent/06-gdes-projected
+  prerequisites: [first-order-method, linear-program]
+- id: coordinate-descent
+  term:
+    en: coordinate descent
+    vi: hạ theo tọa độ
+  home: C4/06-gradient-descent/07-gdes-practice
+  prerequisites: [gradient-descent]
+# C4 Chapter 7 Nesterov acceleration
+- id: heavy-ball-method
+  term:
+    en: heavy ball method
+    vi: phương pháp quả cầu nặng
+  forms:
+    en: [momentum method, heavy ball]
+    vi: [phương pháp động lượng, quả cầu nặng]
+  home: C4/07-acceleration/01-nest-heavy-ball
+  prerequisites: [gradient-descent]
+- id: momentum-coefficient
+  term:
+    en: momentum
+    vi: động lượng
+  forms:
+    en: [momentum coefficient, momentum term]
+    vi: [hệ số động lượng, số hạng động lượng]
+  home: C4/07-acceleration/01-nest-heavy-ball
+  prerequisites: [heavy-ball-method]
+- id: lower-complexity-bound
+  term:
+    en: lower complexity bound
+    vi: cận dưới độ phức tạp
+  forms:
+    en: [lower complexity bounds]
+    vi: [các cận dưới độ phức tạp]
+  home: C4/07-acceleration/02-nest-lower-bounds
+  prerequisites: [first-order-method]
+- id: accelerated-gradient-method
+  term:
+    en: accelerated gradient method
+    vi: phương pháp gradient tăng tốc
+  forms:
+    en: [Nesterov's method, Nesterov's accelerated gradient method, accelerated gradient methods]
+    vi: [phương pháp Nesterov, phương pháp gradient tăng tốc Nesterov]
+  home: C4/07-acceleration/03-nest-method
+  prerequisites: [gradient-descent, momentum-coefficient]
+- id: lyapunov-function-algorithm
+  term:
+    en: Lyapunov function of a method
+    vi: hàm Lyapunov của một phương pháp
+  forms:
+    en: [Lyapunov function of the method]
+    vi: [hàm Lyapunov của phương pháp]
+  home: C4/07-acceleration/03-nest-method
+  prerequisites: [first-order-method]
+- id: estimate-sequence
+  term:
+    en: estimate sequence
+    vi: dãy ước lượng
+  forms:
+    en: [estimate sequences]
+    vi: [các dãy ước lượng]
+  home: C4/07-acceleration/04-nest-strong
+  prerequisites: [accelerated-gradient-method]
+- id: adaptive-restart
+  term:
+    en: adaptive restart
+    vi: khởi động lại thích nghi
+  forms:
+    en: [adaptive restarting]
+    vi: [phép khởi động lại thích nghi]
+  home: C4/07-acceleration/05-nest-restart
+  prerequisites: [accelerated-gradient-method]
+# C5 Data Analysis
+# Chapter 1 Data as matrices
+- id: one-hot-encoding
+  term:
+    en: one-hot encoding
+    vi: mã hóa one-hot
+  forms:
+    en: [one-hot encodings]
+    vi: [các mã hóa one-hot]
+  home: C5/01-data-as-matrices/02-dmx-variables
+  prerequisites: [data-matrix, indicator-variable]
+- id: standardized-data
+  term:
+    en: standardized data
+    vi: dữ liệu chuẩn hóa
+  forms:
+    vi: [dữ liệu đã chuẩn hóa]
+  home: C5/01-data-as-matrices/03-dmx-scaling
+  prerequisites: [centred-data, standard-deviation]
+- id: correlation-matrix-data
+  term:
+    en: sample correlation matrix
+    vi: ma trận tương quan mẫu
+  forms:
+    en: [sample correlation matrices]
+    vi: [các ma trận tương quan mẫu]
+  home: C5/01-data-as-matrices/03-dmx-scaling
+  prerequisites: [sample-covariance, correlation]
+- id: mahalanobis-distance
+  term:
+    en: Mahalanobis distance
+    vi: khoảng cách Mahalanobis
+  forms:
+    en: [Mahalanobis distances]
+    vi: [các khoảng cách Mahalanobis]
+  home: C5/01-data-as-matrices/04-dmx-distances
+  prerequisites: [sample-covariance, positive-semidefinite]
+- id: whitening
+  term:
+    en: whitening
+    vi: phép làm trắng
+  forms:
+    en: [whitened data]
+    vi: [làm trắng, dữ liệu đã làm trắng]
+  home: C5/01-data-as-matrices/04-dmx-distances
+  prerequisites: [mahalanobis-distance, cholesky-factorization]
+- id: cosine-similarity
+  term:
+    en: cosine similarity
+    vi: độ tương đồng cosin
+  forms:
+    vi: [tương đồng cosin]
+  home: C5/01-data-as-matrices/04-dmx-distances
+  prerequisites: [euclidean-norm]
+- id: dissimilarity-matrix
+  term:
+    en: dissimilarity matrix
+    vi: ma trận bất tương đồng
+  forms:
+    en: [dissimilarity matrices, distance matrix of data]
+    vi: [các ma trận bất tương đồng, ma trận khoảng cách của dữ liệu]
+  home: C5/01-data-as-matrices/04-dmx-distances
+  prerequisites: [data-matrix, euclidean-norm]
+- id: missing-data
+  term:
+    en: missing data
+    vi: dữ liệu bị thiếu
+  forms:
+    en: [missing values]
+    vi: [giá trị bị thiếu, các giá trị bị thiếu]
+  home: C5/01-data-as-matrices/05-dmx-missing
+  prerequisites: [data-matrix]
+- id: curse-of-dimensionality
+  term:
+    en: curse of dimensionality
+    vi: lời nguyền của số chiều
+  home: C5/01-data-as-matrices/06-dmx-dimension
+  prerequisites: [euclidean-norm]
+- id: principal-loading
+  term:
+    en: loading
+    vi: vectơ tải
+  forms:
+    en: [loadings, loading vector]
+    vi: [các vectơ tải]
+  home: C5/03-pca/02-eym-svd
+  prerequisites: [principal-direction, svd]
+- id: scree-plot
+  term:
+    en: scree plot
+    vi: biểu đồ scree
+  forms:
+    en: [scree plots]
+  home: C5/03-pca/03-eym-choose
+  prerequisites: [explained-variance]
+- id: parallel-analysis
+  term:
+    en: parallel analysis
+    vi: phân tích song song
+  home: C5/03-pca/03-eym-choose
+  prerequisites: [scree-plot, sample-covariance]
+- id: eckart-young-mirsky-theorem
+  term:
+    en: Eckart-Young-Mirsky theorem
+    vi: định lý Eckart-Young-Mirsky
+  home: C5/03-pca/04-eym-milestone
+  prerequisites: [low-rank-approximation, unitarily-invariant-norm, symmetric-gauge-function]
+- id: symmetric-gauge-function
+  term:
+    en: symmetric gauge function
+    vi: hàm cỡ đối xứng
+  forms:
+    en: [symmetric gauge functions]
+    vi: [các hàm cỡ đối xứng]
+  home: C5/03-pca/04-eym-milestone
+  prerequisites: [norm, unitarily-invariant-norm]
+- id: double-centring
+  term:
+    en: double centring
+    vi: quy tâm kép
+  home: C5/03-pca/06-eym-mds
+  prerequisites: [centred-data]
+- id: classical-mds
+  term:
+    en: classical multidimensional scaling
+    vi: phép co giãn đa chiều cổ điển
+  forms:
+    en: [classical scaling, classical MDS]
+    vi: [co giãn cổ điển]
+  home: C5/03-pca/06-eym-mds
+  prerequisites: [double-centring, spectral-decomposition, positive-semidefinite]
+- id: biplot
+  term:
+    en: biplot
+    vi: biểu đồ kép
+  forms:
+    en: [biplots]
+  home: C5/03-pca/07-eym-beyond
+  prerequisites: [principal-score, principal-loading]
+- id: probabilistic-pca
+  term:
+    en: probabilistic principal component analysis
+    vi: phân tích thành phần chính xác suất
+  forms:
+    en: [probabilistic PCA]
+    vi: [PCA xác suất]
+  home: C5/03-pca/07-eym-beyond
+  prerequisites: [principal-direction, multivariate-normal-distribution, maximum-likelihood-estimator]
+- id: newton-method-minimization
+  term:
+    en: Newton's method for minimization
+    vi: phương pháp Newton cho bài toán cực tiểu
+  forms:
+    en: [damped Newton method, Newton step]
+    vi: [phương pháp Newton tắt dần, bước Newton]
+  home: C4/08-newton-quasi-newton/01-qnwt-newton
+  prerequisites: [newton-method, hessian-matrix]
+- id: newton-decrement
+  term:
+    en: Newton decrement
+    vi: độ giảm Newton
+  home: C4/08-newton-quasi-newton/02-qnwt-damped
+  prerequisites: [newton-method-minimization]
+- id: trust-region-method
+  term:
+    en: trust region method
+    vi: phương pháp vùng tin cậy
+  forms:
+    en: [trust region, trust region methods]
+    vi: [vùng tin cậy, các phương pháp vùng tin cậy]
+  home: C4/08-newton-quasi-newton/03-qnwt-modified
+  prerequisites: [newton-method-minimization]
+- id: secant-equation
+  term:
+    en: secant equation
+    vi: phương trình cát tuyến
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [newton-method-minimization]
+- id: quasi-newton-method
+  term:
+    en: quasi-Newton method
+    vi: phương pháp tựa Newton
+  forms:
+    en: [quasi-Newton methods]
+    vi: [các phương pháp tựa Newton]
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [secant-equation]
+- id: bfgs-method
+  term:
+    en: BFGS method
+    vi: phương pháp BFGS
+  forms:
+    en: [BFGS update]
+    vi: [cập nhật BFGS]
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [quasi-newton-method]
+- id: wolfe-conditions
+  term:
+    en: Wolfe conditions
+    vi: điều kiện Wolfe
+  forms:
+    en: [curvature condition]
+    vi: [điều kiện độ cong]
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [armijo-condition, line-search]
+- id: superlinear-rate
+  term:
+    en: superlinear convergence
+    vi: hội tụ siêu tuyến tính
+  forms:
+    en: [superlinearly convergent]
+    vi: [hội tụ với tốc độ siêu tuyến tính]
+  home: C4/08-newton-quasi-newton/04-qnwt-bfgs
+  prerequisites: [order-of-convergence]
+- id: limited-memory-bfgs
+  term:
+    en: L-BFGS
+    vi: L-BFGS
+  forms:
+    en: [limited-memory BFGS]
+    vi: [BFGS bộ nhớ hạn chế]
+  home: C4/08-newton-quasi-newton/05-qnwt-lbfgs
+  prerequisites: [bfgs-method]
+- id: gauss-newton-method
+  term:
+    en: Gauss-Newton method
+    vi: phương pháp Gauss-Newton
+  home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
+  prerequisites: [jacobian-matrix, least-squares-solution]
+- id: levenberg-marquardt-method
+  term:
+    en: Levenberg-Marquardt method
+    vi: phương pháp Levenberg-Marquardt
+  home: C4/08-newton-quasi-newton/06-qnwt-gauss-newton
+  prerequisites: [gauss-newton-method, trust-region-method]
+# Chapter 2 Linear models in practice
+- id: basis-expansion
+  term:
+    en: basis expansion
+    vi: khai triển cơ sở
+  forms:
+    en: [basis expansions]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [linear-regression-model, design-matrix]
+- id: regression-spline
+  term:
+    en: regression spline
+    vi: spline hồi quy
+  forms:
+    en: [regression splines]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [basis-expansion, cubic-spline]
+- id: b-spline-basis
+  term:
+    en: B-spline basis
+    vi: cơ sở B-spline
+  forms:
+    en: [B-splines, B-spline]
+  home: C5/02-linear-models/03-linm-basis
+  prerequisites: [regression-spline]
+- id: interaction-term
+  term:
+    en: interaction term
+    vi: số hạng tương tác
+  forms:
+    en: [interaction terms]
+  home: C5/02-linear-models/04-linm-categorical
+  prerequisites: [indicator-regressor, interaction-effect]
+- id: huber-loss
+  term:
+    en: Huber loss
+    vi: hàm tổn thất Huber
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [convex-function, least-squares-estimator]
+- id: m-estimator
+  term:
+    en: M-estimator
+    vi: ước lượng M
+  forms:
+    en: [M-estimators, M-estimation]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [huber-loss]
+- id: iteratively-reweighted-least-squares
+  term:
+    en: iteratively reweighted least squares
+    vi: bình phương tối thiểu có trọng số lặp
+  forms:
+    en: [IRLS]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [weighted-least-squares, m-estimator]
+- id: breakdown-point
+  term:
+    en: breakdown point
+    vi: điểm sụp đổ
+  forms:
+    en: [breakdown points]
+  home: C5/02-linear-models/06-linm-robust
+  prerequisites: [outlier, median]
+- id: check-loss
+  term:
+    en: check loss
+    vi: hàm tổn thất check
+  forms:
+    en: [pinball loss]
+  home: C5/02-linear-models/07-linm-quantile
+  prerequisites: [sample-quantile]
+- id: quantile-regression
+  term:
+    en: quantile regression
+    vi: hồi quy phân vị
+  forms:
+    en: [regression quantile, regression quantiles]
+  home: C5/02-linear-models/07-linm-quantile
+  prerequisites: [check-loss, linear-program]
+- id: within-cluster-sum-of-squares
+  term:
+    en: within-cluster sum of squares
+    vi: tổng bình phương trong cụm
+  forms:
+    en: [within-cluster sums of squares]
+    vi: [tổng bình phương trong các cụm]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [partition, euclidean-distance, sample-mean]
+- id: k-means-problem
+  term:
+    en: k-means problem
+    vi: bài toán k-means
+  forms:
+    en: [k-means]
+    vi: [k-means]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [within-cluster-sum-of-squares, partition]
+- id: voronoi-partition
+  term:
+    en: Voronoi partition
+    vi: phân hoạch Voronoi
+  forms:
+    en: [Voronoi cell, Voronoi cells]
+    vi: [ô Voronoi]
+  home: C5/07-k-means/02-kmc-problem
+  prerequisites: [euclidean-distance, convex-set, partition]
+- id: lloyds-algorithm
+  term:
+    en: Lloyd's algorithm
+    vi: thuật toán Lloyd
+  home: C5/07-k-means/03-kmc-lloyd
+  prerequisites: [k-means-problem, voronoi-partition, local-minimum]
+- id: k-means-plus-plus
+  term:
+    en: k-means++
+    vi: k-means++
+  home: C5/07-k-means/04-kmc-plusplus
+  prerequisites: [lloyds-algorithm, expected-value]
+- id: hierarchical-clustering
+  term:
+    en: hierarchical clustering
+    vi: phân cụm phân cấp
+  forms:
+    en: [agglomerative clustering]
+    vi: [phân cụm gộp]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [partition, dissimilarity-matrix]
+- id: linkage-criterion
+  term:
+    en: linkage criterion
+    vi: tiêu chí liên kết
+  forms:
+    en: [linkage criteria, single linkage, complete linkage, average linkage, Ward linkage]
+    vi: [liên kết đơn, liên kết đầy đủ, liên kết trung bình, liên kết Ward]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [hierarchical-clustering, euclidean-distance, within-cluster-sum-of-squares, minimum-spanning-tree]
+- id: dendrogram
+  term:
+    en: dendrogram
+    vi: biểu đồ cây
+  forms:
+    en: [dendrograms]
+    vi: [dendrogram]
+  home: C5/07-k-means/05-kmc-hierarchical
+  prerequisites: [hierarchical-clustering, linkage-criterion]
+- id: silhouette-coefficient
+  term:
+    en: silhouette coefficient
+    vi: hệ số silhouette
+  forms:
+    en: [silhouette, silhouettes]
+    vi: [silhouette]
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [partition, euclidean-distance]
+- id: gap-statistic
+  term:
+    en: gap statistic
+    vi: thống kê khoảng cách
+  forms:
+    en: [gap statistics]
+    vi: [thống kê gap]
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [within-cluster-sum-of-squares, k-means-problem]
+- id: adjusted-rand-index
+  term:
+    en: adjusted Rand index
+    vi: chỉ số Rand hiệu chỉnh
+  home: C5/07-k-means/06-kmc-validity
+  prerequisites: [partition, expected-value]
+- id: similarity-graph
+  term:
+    en: similarity graph
+    vi: đồ thị tương tự
+  forms:
+    en: [similarity graphs]
+  home: C5/09-spectral-clustering/02-spc-graphs
+  prerequisites: [simple-graph, vertex-degree, dissimilarity-matrix, euclidean-distance]
+- id: normalized-laplacian
+  term:
+    en: normalized Laplacian
+    vi: ma trận Laplace chuẩn hóa
+  home: C5/09-spectral-clustering/03-spc-laplacians
+  prerequisites: [graph-laplacian, similarity-graph, rayleigh-quotient]
+- id: random-walk-laplacian
+  term:
+    en: random walk Laplacian
+    vi: ma trận Laplace bước ngẫu nhiên
+  home: C5/09-spectral-clustering/03-spc-laplacians
+  prerequisites: [normalized-laplacian, markov-chain, simple-random-walk]
+- id: ratio-cut
+  term:
+    en: ratio cut
+    vi: lát cắt tỉ lệ
+  forms:
+    en: [RatioCut]
+    vi: [RatioCut]
+  home: C5/09-spectral-clustering/04-spc-cuts
+  prerequisites: [graph-cut, partition, similarity-graph]
+- id: normalized-cut
+  term:
+    en: normalized cut
+    vi: lát cắt chuẩn hóa
+  forms:
+    en: [Ncut]
+    vi: [Ncut]
+  home: C5/09-spectral-clustering/04-spc-cuts
+  prerequisites: [ratio-cut, vertex-degree]
+- id: spectral-embedding
+  term:
+    en: spectral embedding
+    vi: nhúng phổ
+  home: C5/09-spectral-clustering/05-spc-algorithm
+  prerequisites: [normalized-laplacian, eigenvector, orthonormal-basis]
+- id: spectral-clustering
+  term:
+    en: spectral clustering
+    vi: phân cụm phổ
+  home: C5/09-spectral-clustering/05-spc-algorithm
+  prerequisites: [spectral-embedding, k-means-problem, similarity-graph, normalized-cut]
+- id: conductance
+  term:
+    en: conductance of a vertex set
+    vi: độ dẫn của tập đỉnh
+  forms:
+    en: [conductance]
+    vi: [độ dẫn]
+  home: C5/09-spectral-clustering/07-spc-cheeger
+  prerequisites: [graph-cut, vertex-degree, normalized-cut]
+- id: sweep-cut
+  term:
+    en: sweep cut
+    vi: lát cắt quét
+  home: C5/09-spectral-clustering/07-spc-cheeger
+  prerequisites: [conductance, eigenvector, normalized-laplacian]
+- id: mixture-model
+  term:
+    en: mixture model
+    vi: mô hình hỗn hợp
+  forms:
+    en: [mixture models, finite mixture, finite mixtures]
+    vi: [hỗn hợp hữu hạn]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [density, random-variable, probability-mass-function]
+- id: latent-variable
+  term:
+    en: latent variable
+    vi: biến ẩn
+  forms:
+    en: [latent variables, hidden variable, hidden variables]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [random-variable, mixture-model]
+- id: gaussian-mixture-model
+  term:
+    en: Gaussian mixture model
+    vi: mô hình hỗn hợp Gauss
+  forms:
+    en: [Gaussian mixture models, Gaussian mixture, Gaussian mixtures]
+    vi: [hỗn hợp Gauss]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [mixture-model, multivariate-normal-distribution]
+- id: label-switching
+  term:
+    en: label switching
+    vi: hoán đổi nhãn
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [mixture-model, identifiable-model]
+- id: responsibility-of-component
+  term:
+    en: responsibility
+    vi: độ trách nhiệm
+  forms:
+    en: [responsibilities]
+  home: C5/08-mixture-models/02-gmm-mixtures
+  prerequisites: [conditional-probability, mixture-model, latent-variable]
+- id: complete-data-likelihood
+  term:
+    en: complete-data likelihood
+    vi: hợp lý của dữ liệu đầy đủ
+  forms:
+    en: [complete-data likelihoods, complete-data log-likelihood, complete-data log-likelihoods]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [log-likelihood, latent-variable]
+- id: em-algorithm
+  term:
+    en: EM algorithm
+    vi: thuật toán EM
+  forms:
+    en: [EM algorithms, expectation-maximization algorithm]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [maximum-likelihood-estimator, complete-data-likelihood, conditional-expectation]
+- id: evidence-lower-bound
+  term:
+    en: evidence lower bound
+    vi: cận dưới của bằng chứng
+  forms:
+    en: [ELBO, evidence lower bounds]
+  home: C5/08-mixture-models/03-gmm-em
+  prerequisites: [log-likelihood, concave-function, kullback-leibler-divergence]
