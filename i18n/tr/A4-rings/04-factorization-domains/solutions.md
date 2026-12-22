@@ -153,7 +153,7 @@ $I \neq 0$ asal ideal olsun. $R$ bir PID olduğundan $I = (p)$ ve $p \neq 0$. O 
 1. $\theta$, $x^2 - x + 5$'in köküdür, bu yüzden $\theta + \bar\theta = 1$, $\theta\bar\theta = 5$ ve $N(\alpha) = \alpha\bar\alpha$ çarpımsaldır. $4N(a + b\theta) = (2a + b)^2 + 19b^2$ olduğundan $4$, $8$ ve $12$ değerleri $b = 0$ olmasını gerektirir ve o zaman $4a^2 = 4$, $8$ ya da $12$. Yani tersinir elemanlar $\pm 1$'dir ve hiçbir elemanın normu 2 ya da 3 değildir.
 2. $a$'yı $u$'ya bölün: $a = qu + r$ ve $r = 0$ ya da $\delta(r) < \delta(u)$. İkinci durumda $u$'nun seçimi gereğince $r$ sıfırdan farklı, tersinir olmayan bir eleman değildir, bu yüzden $r$ tersinirdir, yani $\pm 1$.
 3. Yani $R/(u)$'nun en çok $0$, $1$ ve $-1$ sınıfları vardır ve orada $1 \neq 0$. $2$'nin sınıfı bu üçünden biridir. $1$ değildir, bu yüzden ya $0$'dır ve $u \mid 2$, ya da $-1$'dir ve $u \mid 3$. 1. madde gereğince $2$ ve $3$ indirgenemezdir, çünkü bir has çarpanın normu 2 ya da 3 olurdu. Yani $u \sim 2$ ya da $u \sim 3$.
-4. $R = \mathbb{Z} \oplus \mathbb{Z}\theta$ ve $(2) = 2\mathbb{Z} \oplus 2\mathbb{Z}\theta$. Yani $R/(2)$'nin $a, b \in \{0, 1\}$ olan 4 tane $a + b\theta$ sınıfı vardır. Aynı biçimde $R/(3)$'ün 9 elemanı vardır. İkisinin de 3'ten fazla elemanı vardır, bu 3. kısımla çelişir. Yani hiçbir Öklid fonksiyonu yoktur.
+4. $R = \mathbb{Z} \oplus \mathbb{Z}\theta$ ve $(2) = 2\mathbb{Z} \oplus 2\mathbb{Z}\theta$. Yani $R/(2)$'nin $a, b \in \{0, 1\}$ olan 4 tane $a + b\theta$ sınıfı vardır. Aynı biçimde $R/(3)$'ün 9 elemanı vardır. İkisinin de 3'ten fazla elemanı vardır, bu 3. maddeyle çelişir. Yani hiçbir Öklid fonksiyonu yoktur.
 :::
 
 ::: solution exr:ufd-factor-compute

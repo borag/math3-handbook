@@ -105,7 +105,7 @@ Bir göz en az $k$ anahtar alırsa, bu ancak anahtarlardan bazı $k$ tanesinin h
 ::: solution exr:dst-treap
 1. En küçük öncelikli anahtar kök olmalıdır, çünkü her diğer düğümün daha küçük bir atası vardır. Köke göre daha küçük anahtarlar yine bir treap olan sol alt ağacı oluşturur ve aynısı sağ tarafta da geçerlidir. Tümevarımla tek bir treap vardır. Öncelik sırasına göre kurulan arama ağacının kökü aynıdır ve tümevarımla alt ağaçları da aynıdır.
 2. Önceliklerin sırası düzgün rastgele bir sıradır. Bu yüzden @prop:dst-random-bst-depth ispatı uygulanır. $j \ne i$ anahtarı, $1/(|i - j| + 1)$ olasılıkla $i$'nin atasıdır ve toplam, $j < i$ için $H_i - 1$, $j > i$ için $H_{n-i+1} - 1$'dir.
-3. Anahtarı yeni bir rastgele önceliğe sahip bir yaprak olarak ekleyin ve önceliği ebeveyninin önceliğinden küçük olduğu sürece onu yukarı doğru döndürün. @prop:dst-rotation gereğince anahtarların sırası korunur ve sonunda yığın sırası geçerli olur. 1. kısım gereğince sonuç, anahtarların ve önceliklerin tek treap'idir, bu yüzden biçimi rastgele bir arama ağacının biçimidir. Seidel ve Aragon, bir eklemenin beklenen değerde 2'den az döndürme yaptığını gösterir [@seidel1996].
+3. Anahtarı yeni bir rastgele önceliğe sahip bir yaprak olarak ekleyin ve önceliği ebeveyninin önceliğinden küçük olduğu sürece onu yukarı doğru döndürün. @prop:dst-rotation gereğince anahtarların sırası korunur ve sonunda yığın sırası geçerli olur. 1. madde gereğince sonuç, anahtarların ve önceliklerin tek treap'idir, bu yüzden biçimi rastgele bir arama ağacının biçimidir. Seidel ve Aragon, bir eklemenin beklenen değerde 2'den az döndürme yaptığını gösterir [@seidel1996].
 :::
 
 ::: solution exr:dst-avl-paper

@@ -78,7 +78,7 @@ $n \ge 1$, $0 < i \le n$ ve $0 \le j < 4n$ olsun. $x_i \equiv x_j \pmod{x_n}$ is
 :::
 
 ::: proof
-Önce, $a = 2$ ve $n = 1$ durumu dışında $2 x_{n - 1} < x_n$ olur. $n \ge 2$ için yineleme $x_n \ge (2a - 1) x_{n - 1} \ge 3 x_{n - 1}$ verir. $n = 1$ için $x_0 = 1$ ve $x_1 = a$ olur. O zaman $x_0 < \cdots < x_{n - 1}$ sayılarının kalanları $(0, x_n / 2)$ aralığında kalır, $x_n$'nin kalanı $0$'dır ve @prop:mrdp-congruences önermesinin 5. kısmına göre $x_{n + 1}, \dots, x_{2n}$ sayılarının kalanları $(x_n / 2, x_n)$ aralığındaki $x_n - x_{n - 1}, \dots, x_n - x_0$ olur. Dolayısıyla $x_0, \dots, x_{2n}$ sayıları $x_n$ modülünde ikişer ikişer denk değildir. $a = 2$ ve $n = 1$ için $x_0, x_1, x_2$ sayılarının kalanları $1, 0, 1$ olur ve tek çakışma $0$ ile $2$ indisleri arasındadır.
+Önce, $a = 2$ ve $n = 1$ durumu dışında $2 x_{n - 1} < x_n$ olur. $n \ge 2$ için yineleme $x_n \ge (2a - 1) x_{n - 1} \ge 3 x_{n - 1}$ verir. $n = 1$ için $x_0 = 1$ ve $x_1 = a$ olur. O zaman $x_0 < \cdots < x_{n - 1}$ sayılarının kalanları $(0, x_n / 2)$ aralığında kalır, $x_n$'nin kalanı $0$'dır ve @prop:mrdp-congruences önermesinin 5. maddesine göre $x_{n + 1}, \dots, x_{2n}$ sayılarının kalanları $(x_n / 2, x_n)$ aralığındaki $x_n - x_{n - 1}, \dots, x_n - x_0$ olur. Dolayısıyla $x_0, \dots, x_{2n}$ sayıları $x_n$ modülünde ikişer ikişer denk değildir. $a = 2$ ve $n = 1$ için $x_0, x_1, x_2$ sayılarının kalanları $1, 0, 1$ olur ve tek çakışma $0$ ile $2$ indisleri arasındadır.
 
 $j \le 2n$ ise bu, $j = i$ sonucunu verir, çünkü $0 < i \le n$ olduğundan $i$ bu çakışmanın dışında kalır. $2n < j < 4n$ ise madde 5 gereğince $x_j \equiv x_{4n - j}$ olur ve $0 < 4n - j < 2n$ olduğundan $4n - j = i$ bulunur.
 :::
