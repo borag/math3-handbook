@@ -7053,9 +7053,11 @@
   term:
     en: minimal primary decomposition
     vi: phân tích nguyên sơ tối tiểu
+    tr: minimal primer ayrışım
   forms:
     en: [irredundant primary decomposition, minimal primary decompositions]
     vi: [phân tích nguyên sơ không thừa, các phân tích nguyên sơ tối tiểu]
+    tr: [minimal primer ayrışımlar]
   home: A7/04-primary-decomposition/03-pdec-first-uniqueness
   prerequisites: [primary-ideal, radical-ideal]
   mathlib: Submodule.IsMinimalPrimaryDecomposition
@@ -7063,9 +7065,11 @@
   term:
     en: associated prime
     vi: iđêan nguyên tố liên kết
+    tr: ilişkili asal
   forms:
     en: [associated prime ideal, associated primes]
     vi: [nguyên tố liên kết, các iđêan nguyên tố liên kết]
+    tr: [ilişkili asal ideal, ilişkili asallar]
   home: A7/04-primary-decomposition/04-pdec-associated
   prerequisites: [prime-ideal, module-annihilator]
   mathlib: IsAssociatedPrime
@@ -7073,36 +7077,44 @@
   term:
     en: embedded prime
     vi: iđêan nguyên tố nhúng
+    tr: gömülü asal
   forms:
     en: [embedded component, embedded primes]
     vi: [thành phần nhúng, các iđêan nguyên tố nhúng]
+    tr: [gömülü bileşen, gömülü asallar]
   home: A7/04-primary-decomposition/05-pdec-embedded
   prerequisites: [minimal-primary-decomposition, minimal-prime-ideal]
 - id: isolated-component
   term:
     en: isolated primary component
     vi: thành phần nguyên sơ cô lập
+    tr: yalıtılmış primer bileşen
   forms:
     en: [isolated component, isolated primary components]
     vi: [thành phần cô lập, các thành phần nguyên sơ cô lập]
+    tr: [yalıtılmış bileşen, yalıtılmış primer bileşenler]
   home: A7/04-primary-decomposition/05-pdec-embedded
   prerequisites: [minimal-primary-decomposition, ring-localization]
 - id: symbolic-power
   term:
     en: symbolic power
     vi: lũy thừa ký hiệu
+    tr: sembolik kuvvet
   forms:
     en: [symbolic powers]
     vi: [các lũy thừa ký hiệu]
+    tr: [sembolik kuvvetler]
   home: A7/04-primary-decomposition/02-pdec-primary
   prerequisites: [primary-ideal, ring-localization]
 - id: primary-submodule
   term:
     en: primary submodule
     vi: môđun con nguyên sơ
+    tr: primer alt modül
   forms:
     en: [primary submodules]
     vi: [các môđun con nguyên sơ]
+    tr: [primer alt modüller]
   home: A7/04-primary-decomposition/06-pdec-modules
   prerequisites: [primary-ideal, module-annihilator]
   mathlib: Submodule.IsPrimary
@@ -7110,9 +7122,11 @@
   term:
     en: irreducible ideal
     vi: iđêan bất khả quy
+    tr: indirgenemez ideal
   forms:
     en: [irreducible submodule, irreducible ideals, irreducible submodules]
     vi: [môđun con bất khả quy, các iđêan bất khả quy, các môđun con bất khả quy]
+    tr: [indirgenemez alt modül, indirgenemez idealler, indirgenemez alt modüller]
   home: A7/04-primary-decomposition/06-pdec-modules
   prerequisites: [ideal, noetherian-module]
   mathlib: InfIrred
@@ -7120,9 +7134,11 @@
   term:
     en: integral element
     vi: phần tử nguyên
+    tr: tam eleman
   forms:
     en: [integral over, integral elements]
     vi: [nguyên trên, các phần tử nguyên]
+    tr: [üzerinde tam, tam elemanlar]
   home: A7/05-integral-extensions/02-intx-integral
   prerequisites: [subring, monic-polynomial]
   mathlib: IsIntegral
@@ -7130,9 +7146,11 @@
   term:
     en: integral extension
     vi: mở rộng nguyên
+    tr: tam genişleme
   forms:
     en: [integral extensions]
     vi: [các mở rộng nguyên]
+    tr: [tam genişlemeler]
   home: A7/05-integral-extensions/02-intx-integral
   prerequisites: [integral-element]
   mathlib: Algebra.IsIntegral
@@ -7140,9 +7158,11 @@
   term:
     en: finite algebra
     vi: đại số hữu hạn
+    tr: sonlu cebir
   forms:
     en: [module-finite algebra, finite algebras]
     vi: [đại số hữu hạn như môđun, các đại số hữu hạn]
+    tr: [modül olarak sonlu cebir, sonlu cebirler]
   home: A7/05-integral-extensions/02-intx-integral
   prerequisites: [algebra-over-ring, module]
   mathlib: Module.Finite
@@ -7150,9 +7170,11 @@
   term:
     en: integral closure
     vi: bao đóng nguyên
+    tr: tam kapanış
   forms:
     en: [integral closures]
     vi: [các bao đóng nguyên]
+    tr: [tam kapanışlar]
   home: A7/05-integral-extensions/03-intx-closure
   prerequisites: [integral-element, subring]
   mathlib: integralClosure
@@ -7160,9 +7182,11 @@
   term:
     en: integrally closed domain
     vi: miền đóng nguyên
+    tr: tam kapalı bölge
   forms:
     en: [normal domain, integrally closed domains]
     vi: [miền chuẩn tắc, các miền đóng nguyên]
+    tr: [tam kapalı bölgeler, normal bölge]
   home: A7/05-integral-extensions/03-intx-closure
   prerequisites: [integral-closure, field-of-fractions]
   mathlib: IsIntegrallyClosed
@@ -7170,6 +7194,7 @@
   term:
     en: lying over
     vi: tính nằm trên
+    tr: üstte bulunma
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [integral-extension, prime-ideal]
   mathlib: Ideal.LiesOver
@@ -7177,6 +7202,7 @@
   term:
     en: going up
     vi: tính đi lên
+    tr: yukarı çıkma
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
   mathlib: Algebra.HasGoingUp
@@ -7184,6 +7210,7 @@
   term:
     en: going down
     vi: tính đi xuống
+    tr: aşağı inme
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
   mathlib: Algebra.HasGoingDown
@@ -7191,15 +7218,18 @@
   term:
     en: incomparability
     vi: tính không so sánh được
+    tr: karşılaştırılamazlık
   home: A7/05-integral-extensions/04-intx-going-up
   prerequisites: [lying-over]
 - id: valuation-ring
   term:
     en: valuation ring
     vi: vành định giá
+    tr: değerleme halkası
   forms:
     en: [valuation rings]
     vi: [các vành định giá]
+    tr: [değerleme halkaları]
   home: A7/10-valuations-dedekind/02-dede-valuation
   prerequisites: [field-of-fractions, local-ring]
   mathlib: ValuationRing
@@ -7207,27 +7237,33 @@
   term:
     en: value group
     vi: nhóm giá trị
+    tr: değer grubu
   forms:
     en: [value groups]
     vi: [các nhóm giá trị]
+    tr: [değer grupları]
   home: A7/10-valuations-dedekind/02-dede-valuation
   prerequisites: [valuation-ring]
 - id: discrete-valuation
   term:
     en: discrete valuation
     vi: định giá rời rạc
+    tr: ayrık değerleme
   forms:
     en: [discrete valuations]
     vi: [các định giá rời rạc]
+    tr: [ayrık değerlemeler]
   home: A7/10-valuations-dedekind/02-dede-valuation
   prerequisites: [value-group]
 - id: discrete-valuation-ring
   term:
     en: discrete valuation ring
     vi: vành định giá rời rạc
+    tr: ayrık değerleme halkası
   forms:
     en: [DVR, DVRs, discrete valuation rings]
     vi: [DVR, các vành định giá rời rạc]
+    tr: [DVR, ayrık değerleme halkaları]
   home: A7/10-valuations-dedekind/03-dede-dvr
   prerequisites: [discrete-valuation, valuation-ring]
   mathlib: IsDiscreteValuationRing
@@ -7235,18 +7271,22 @@
   term:
     en: uniformizer
     vi: phần tử đơn trị hóa
+    tr: yerel üreteç
   forms:
     en: [uniformizing parameter, uniformizers]
     vi: [tham số đơn trị hóa, các phần tử đơn trị hóa]
+    tr: [yerel üreteçler]
   home: A7/10-valuations-dedekind/03-dede-dvr
   prerequisites: [discrete-valuation-ring]
 - id: dedekind-domain
   term:
     en: Dedekind domain
     vi: miền Dedekind
+    tr: Dedekind bölgesi
   forms:
     en: [Dedekind domains]
     vi: [các miền Dedekind]
+    tr: [Dedekind bölgeleri]
   home: A7/10-valuations-dedekind/04-dede-dedekind
   prerequisites: [noetherian-ring, integrally-closed-domain, krull-dimension]
   mathlib: IsDedekindDomain
@@ -7254,9 +7294,11 @@
   term:
     en: fractional ideal
     vi: iđêan phân
+    tr: kesirli ideal
   forms:
     en: [fractional ideals]
     vi: [các iđêan phân]
+    tr: [kesirli idealler]
   home: A7/10-valuations-dedekind/05-dede-fractional
   prerequisites: [field-of-fractions, ideal]
   mathlib: FractionalIdeal
@@ -7264,18 +7306,22 @@
   term:
     en: invertible ideal
     vi: iđêan khả nghịch
+    tr: tersinir ideal
   forms:
     en: [invertible ideals, invertible fractional ideal]
     vi: [các iđêan khả nghịch, iđêan phân khả nghịch]
+    tr: [tersinir idealler, tersinir kesirli ideal]
   home: A7/10-valuations-dedekind/05-dede-fractional
   prerequisites: [fractional-ideal, projective-module]
 - id: ideal-class-group
   term:
     en: ideal class group
     vi: nhóm lớp iđêan
+    tr: ideal sınıf grubu
   forms:
     en: [class group of a Dedekind domain, ideal class groups]
     vi: [nhóm lớp của một miền Dedekind, các nhóm lớp iđêan]
+    tr: [Dedekind bölgesinin sınıf grubu, ideal sınıf grupları]
   home: A7/10-valuations-dedekind/06-dede-class-group
   prerequisites: [dedekind-domain, fractional-ideal, quotient-group]
   mathlib: ClassGroup
@@ -7285,9 +7331,11 @@
   term:
     en: affine algebra
     vi: đại số afin
+    tr: afin cebir
   forms:
     en: [affine algebras, affine domain, affine domains]
     vi: [miền afin, đại số affine, miền affine]
+    tr: [afin cebirler, afin bölge, afin bölgeler]
   home: A7/06-nullstellensatz/02-nlst-zariski
   prerequisites: [multivariate-polynomial-ring, finite-algebra]
   mathlib: Algebra.FiniteType
@@ -7295,6 +7343,7 @@
   term:
     en: Zariski's lemma
     vi: bổ đề Zariski
+    tr: Zariski lemması
   home: A7/06-nullstellensatz/02-nlst-zariski
   prerequisites: [affine-algebra, integral-extension]
   mathlib: finite_of_finite_type_of_isJacobsonRing
@@ -7302,9 +7351,11 @@
   term:
     en: Hilbert's Nullstellensatz
     vi: định lý không điểm Hilbert
+    tr: "Hilbert Nullstellensatz'ı"
   forms:
     en: [Nullstellensatz, weak Nullstellensatz, strong Nullstellensatz]
     vi: [định lý không điểm, định lý không điểm yếu, định lý không điểm mạnh]
+    tr: [Nullstellensatz, zayıf Nullstellensatz, güçlü Nullstellensatz]
   home: A7/06-nullstellensatz/03-nlst-weak
   prerequisites: [zariski-lemma, affine-variety, algebraically-closed-field]
   mathlib: MvPolynomial.vanishingIdeal_zeroLocus_eq_radical
@@ -7312,21 +7363,25 @@
   term:
     en: Rabinowitsch trick
     vi: thủ thuật Rabinowitsch
+    tr: Rabinowitsch hilesi
   home: A7/06-nullstellensatz/04-nlst-strong
   prerequisites: [hilbert-nullstellensatz]
 - id: coordinate-ring
   term:
     en: coordinate ring
     vi: vành tọa độ
+    tr: koordinat halkası
   forms:
     en: [coordinate rings]
     vi: [các vành tọa độ]
+    tr: [koordinat halkaları]
   home: A7/06-nullstellensatz/04-nlst-strong
   prerequisites: [affine-variety, quotient-ring]
 - id: noether-normalization
   term:
     en: Noether normalization
     vi: chuẩn hóa Noether
+    tr: Noether normalleştirmesi
   home: A7/06-nullstellensatz/05-nlst-normalization
   prerequisites: [affine-algebra, finite-algebra, algebraically-independent]
   mathlib: exists_finite_inj_algHom_of_fg
@@ -7334,9 +7389,11 @@
   term:
     en: Jacobson ring
     vi: vành Jacobson
+    tr: Jacobson halkası
   forms:
     en: [Jacobson rings, Hilbert ring, Hilbert rings]
     vi: [các vành Jacobson]
+    tr: [Jacobson halkaları, Hilbert halkası, Hilbert halkaları]
   home: A7/06-nullstellensatz/07-nlst-jacobson
   prerequisites: [prime-ideal, maximal-ideal]
   mathlib: IsJacobsonRing
@@ -7346,9 +7403,11 @@
   term:
     en: prime avoidance lemma
     vi: bổ đề tránh nguyên tố
+    tr: asaldan kaçınma lemması
   forms:
     en: [prime avoidance]
     vi: [tránh nguyên tố]
+    tr: [asaldan kaçınma]
   home: A7/07-principal-ideal-theorem/02-kpit-avoidance
   prerequisites: [prime-ideal]
   mathlib: Ideal.subset_union_prime
@@ -7356,9 +7415,11 @@
   term:
     en: height of an ideal
     vi: độ cao của một iđêan
+    tr: idealin yüksekliği
   forms:
     en: [heights of ideals]
     vi: [độ cao của iđêan]
+    tr: [ideallerin yükseklikleri]
   home: A7/07-principal-ideal-theorem/02-kpit-avoidance
   prerequisites: [prime-height, minimal-prime-ideal]
   mathlib: Ideal.height
@@ -7366,9 +7427,11 @@
   term:
     en: Krull's principal ideal theorem
     vi: định lý iđêan chính Krull
+    tr: Krull esas ideal teoremi
   forms:
     en: [principal ideal theorem, Hauptidealsatz]
     vi: [định lý iđêan chính]
+    tr: [esas ideal teoremi]
   home: A7/07-principal-ideal-theorem/03-kpit-principal
   prerequisites: [ideal-height, principal-ideal, noetherian-ring]
   mathlib: Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes
@@ -7376,6 +7439,7 @@
   term:
     en: Krull's height theorem
     vi: định lý độ cao Krull
+    tr: Krull yükseklik teoremi
   home: A7/07-principal-ideal-theorem/04-kpit-height
   prerequisites: [krull-principal-ideal-theorem]
   mathlib: Ideal.height_le_spanFinrank
@@ -7385,8 +7449,10 @@
   term:
     en: $I$-adic topology
     vi: tôpô $I$-adic
+    tr: $I$-adik topoloji
   forms:
     en: [I-adic topology, adic topology]
+    tr: [I-adik topoloji, adik topoloji]
   home: A7/08-completion-artin-rees/02-acmp-topology
   prerequisites: [ideal]
   mathlib: Ideal.adicTopology
@@ -7394,8 +7460,10 @@
   term:
     en: stable $I$-filtration
     vi: bộ lọc $I$-ổn định
+    tr: kararlı $I$-filtrasyonu
   forms:
     en: [stable $I$-filtrations, stable I-filtration, stable I-filtrations, stable filtration, stable filtrations]
+    tr: [kararlı $I$-filtrasyonları, kararlı I-filtrasyonu, kararlı filtrasyon]
   home: A7/08-completion-artin-rees/02-acmp-topology
   prerequisites: [adic-topology]
   mathlib: Ideal.Filtration.Stable
@@ -7403,8 +7471,10 @@
   term:
     en: $I$-adic completion
     vi: đầy đủ hóa $I$-adic
+    tr: $I$-adik tamlama
   forms:
     en: [$I$-adic completions, I-adic completion, I-adic completions, adic completion, adic completions]
+    tr: [$I$-adik tamlamalar, I-adik tamlama, adik tamlama, adik tamlamalar]
   home: A7/08-completion-artin-rees/03-acmp-completion
   prerequisites: [adic-topology, inverse-limit]
   mathlib: AdicCompletion
@@ -7412,8 +7482,10 @@
   term:
     en: complete local ring
     vi: vành địa phương đầy đủ
+    tr: tam yerel halka
   forms:
     en: [complete local rings]
+    tr: [tam yerel halkalar]
   home: A7/08-completion-artin-rees/03-acmp-completion
   prerequisites: [adic-completion, local-ring]
   mathlib: IsAdicComplete
@@ -7421,8 +7493,10 @@
   term:
     en: Rees algebra
     vi: đại số Rees
+    tr: Rees cebiri
   forms:
     en: [Rees algebras]
+    tr: [Rees cebirleri]
   home: A7/08-completion-artin-rees/04-acmp-artin-rees
   prerequisites: [noetherian-ring, stable-filtration]
   mathlib: reesAlgebra
@@ -7430,6 +7504,7 @@
   term:
     en: Artin-Rees lemma
     vi: bổ đề Artin-Rees
+    tr: Artin-Rees lemması
   home: A7/08-completion-artin-rees/04-acmp-artin-rees
   prerequisites: [rees-algebra, noetherian-module]
   mathlib: Ideal.exists_pow_inf_eq_pow_smul
@@ -7437,6 +7512,7 @@
   term:
     en: Krull intersection theorem
     vi: định lý giao Krull
+    tr: Krull kesişim teoremi
   home: A7/08-completion-artin-rees/07-acmp-krull-intersection
   prerequisites: [artin-rees-lemma, nakayama-lemma]
   mathlib: Ideal.iInf_pow_smul_eq_bot_of_le_jacobson
@@ -7446,8 +7522,10 @@
   term:
     en: graded ring
     vi: vành phân bậc
+    tr: dereceli halka
   forms:
     en: [graded rings]
+    tr: [dereceli halkalar]
   home: A7/09-hilbert-samuel/02-hsam-graded
   prerequisites: [polynomial-ring]
   mathlib: GradedRing
@@ -7455,16 +7533,20 @@
   term:
     en: graded module
     vi: môđun phân bậc
+    tr: dereceli modül
   forms:
     en: [graded modules]
+    tr: [dereceli modüller]
   home: A7/09-hilbert-samuel/02-hsam-graded
   prerequisites: [graded-ring]
 - id: homogeneous-ideal
   term:
     en: homogeneous ideal
     vi: iđêan thuần nhất
+    tr: homojen ideal
   forms:
     en: [homogeneous ideals]
+    tr: [homojen idealler]
   home: A7/09-hilbert-samuel/02-hsam-graded
   prerequisites: [graded-ring]
   mathlib: Ideal.IsHomogeneous
@@ -7472,32 +7554,40 @@
   term:
     en: associated graded ring
     vi: vành phân bậc liên kết
+    tr: ilişkili dereceli halka
   forms:
     en: [associated graded rings]
+    tr: [ilişkili dereceli halkalar]
   home: A7/09-hilbert-samuel/02-hsam-graded
   prerequisites: [graded-ring]
 - id: hilbert-function
   term:
     en: Hilbert function
     vi: hàm Hilbert
+    tr: Hilbert fonksiyonu
   forms:
     en: [Hilbert functions]
+    tr: [Hilbert fonksiyonları]
   home: A7/09-hilbert-samuel/03-hsam-hilbert
   prerequisites: [graded-module, module-length]
 - id: hilbert-series
   term:
     en: Hilbert series
     vi: chuỗi Hilbert
+    tr: Hilbert serisi
   forms:
     en: [Hilbert-Poincaré series]
+    tr: [Hilbert-Poincaré serisi]
   home: A7/09-hilbert-samuel/03-hsam-hilbert
   prerequisites: [hilbert-function]
 - id: hilbert-polynomial
   term:
     en: Hilbert polynomial
     vi: đa thức Hilbert
+    tr: Hilbert polinomu
   forms:
     en: [Hilbert polynomials]
+    tr: [Hilbert polinomları]
   home: A7/09-hilbert-samuel/03-hsam-hilbert
   prerequisites: [hilbert-function]
   mathlib: Polynomial.hilbertPoly
@@ -7505,46 +7595,57 @@
   term:
     en: ideal of definition
     vi: iđêan định nghĩa
+    tr: tanım ideali
   forms:
     en: [ideals of definition]
+    tr: [tanım idealleri]
   home: A7/09-hilbert-samuel/04-hsam-samuel
   prerequisites: [local-ring]
 - id: hilbert-samuel-function
   term:
     en: Hilbert-Samuel function
     vi: hàm Hilbert-Samuel
+    tr: Hilbert-Samuel fonksiyonu
   forms:
     en: [Hilbert-Samuel functions]
+    tr: [Hilbert-Samuel fonksiyonları]
   home: A7/09-hilbert-samuel/04-hsam-samuel
   prerequisites: [ideal-of-definition, associated-graded-ring]
 - id: hilbert-samuel-polynomial
   term:
     en: Hilbert-Samuel polynomial
     vi: đa thức Hilbert-Samuel
+    tr: Hilbert-Samuel polinomu
   forms:
     en: [Hilbert-Samuel polynomials]
+    tr: [Hilbert-Samuel polinomları]
   home: A7/09-hilbert-samuel/04-hsam-samuel
   prerequisites: [hilbert-samuel-function]
 - id: dimension-theorem-local
   term:
     en: dimension theorem for local rings
     vi: định lý chiều cho vành địa phương
+    tr: yerel halkalar için boyut teoremi
   home: A7/09-hilbert-samuel/06-hsam-dimension
   prerequisites: [hilbert-samuel-polynomial, krull-dimension]
 - id: system-of-parameters
   term:
     en: system of parameters
     vi: hệ tham số
+    tr: parametre sistemi
   forms:
     en: [systems of parameters]
+    tr: [parametre sistemleri]
   home: A7/09-hilbert-samuel/07-hsam-parameters
   prerequisites: [ideal-of-definition, dimension-theorem-local]
 - id: local-multiplicity
   term:
     en: multiplicity of a local ring
     vi: bội của vành địa phương
+    tr: yerel halkanın katlılığı
   forms:
     en: [Hilbert-Samuel multiplicity]
+    tr: [Hilbert-Samuel katlılığı]
   home: A7/09-hilbert-samuel/08-hsam-multiplicity
   prerequisites: [hilbert-samuel-polynomial, dimension-theorem-local]
 
@@ -7553,9 +7654,11 @@
   term:
     en: Zariski cotangent space
     vi: không gian đối tiếp xúc Zariski
+    tr: Zariski kotanjant uzayı
   forms:
     en: [Zariski cotangent spaces]
     vi: [các không gian đối tiếp xúc Zariski]
+    tr: [Zariski kotanjant uzayları]
   home: A7/11-regular-local-rings/02-rlr-cotangent
   prerequisites: [local-ring, maximal-ideal]
   mathlib: IsLocalRing.CotangentSpace
@@ -7563,17 +7666,21 @@
   term:
     en: embedding dimension
     vi: chiều nhúng
+    tr: gömme boyutu
   forms:
     en: [embedding dimensions]
+    tr: [gömme boyutları]
   home: A7/11-regular-local-rings/02-rlr-cotangent
   prerequisites: [zariski-cotangent-space, noetherian-ring]
 - id: regular-local-ring
   term:
     en: regular local ring
     vi: vành địa phương chính quy
+    tr: düzenli yerel halka
   forms:
     en: [regular local rings]
     vi: [các vành địa phương chính quy]
+    tr: [düzenli yerel halkalar]
   home: A7/11-regular-local-rings/03-rlr-regular
   prerequisites: [embedding-dimension, krull-dimension]
   mathlib: IsRegularLocalRing
@@ -7581,24 +7688,29 @@
   term:
     en: regular system of parameters
     vi: hệ tham số chính quy
+    tr: düzenli parametre sistemi
   forms:
     en: [regular systems of parameters]
     vi: [các hệ tham số chính quy]
+    tr: [düzenli parametre sistemleri]
   home: A7/11-regular-local-rings/06-rlr-parameters
   prerequisites: [regular-local-ring]
 - id: jacobian-criterion
   term:
     en: Jacobian criterion
     vi: tiêu chuẩn Jacobi
+    tr: Jacobi ölçütü
   home: A7/11-regular-local-rings/07-rlr-jacobian
   prerequisites: [regular-local-ring, rank-of-matrix, formal-derivative]
 - id: regular-ring
   term:
     en: regular ring
     vi: vành chính quy
+    tr: düzenli halka
   forms:
     en: [regular rings]
     vi: [các vành chính quy]
+    tr: [düzenli halkalar]
   home: A7/11-regular-local-rings/08-rlr-regular-rings
   prerequisites: [regular-local-ring, ring-localization]
   mathlib: IsRegularRing
@@ -7608,9 +7720,11 @@
   term:
     en: flat ring homomorphism
     vi: đồng cấu vành phẳng
+    tr: düz halka homomorfizması
   forms:
     en: [flat ring homomorphisms, flat algebra, flat ring map, flat ring maps]
     vi: [đại số phẳng]
+    tr: [düz halka homomorfizmaları, düz cebir]
   home: A7/12-flatness/01-flt-opening
   prerequisites: [flat-module, ring-homomorphism]
   mathlib: RingHom.Flat
@@ -7618,14 +7732,17 @@
   term:
     en: trivial relation
     vi: hệ thức tầm thường
+    tr: aşikâr bağıntı
   forms:
     en: [trivial relations]
+    tr: [aşikâr bağıntılar]
   home: A7/12-flatness/03-flt-equational
   prerequisites: [module]
 - id: equational-criterion
   term:
     en: equational criterion for flatness
     vi: tiêu chuẩn phương trình cho tính phẳng
+    tr: düzlük için denklem ölçütü
   home: A7/12-flatness/03-flt-equational
   prerequisites: [flat-module, trivial-relation]
   mathlib: Module.Flat.iff_forall_isTrivialRelation
@@ -7633,18 +7750,22 @@
   term:
     en: locally free module
     vi: môđun tự do địa phương
+    tr: yerel serbest modül
   forms:
     en: [locally free modules]
     vi: [các môđun tự do địa phương]
+    tr: [yerel serbest modüller]
   home: A7/12-flatness/04-flt-local
   prerequisites: [free-module, localized-module]
 - id: faithfully-flat-module
   term:
     en: faithfully flat module
     vi: môđun phẳng trung thành
+    tr: sadık düz modül
   forms:
     en: [faithfully flat, faithfully flat modules]
     vi: [phẳng trung thành]
+    tr: [sadık düz, sadık düz modüller]
   home: A7/12-flatness/05-flt-faithful
   prerequisites: [flat-module, maximal-ideal]
   mathlib: Module.FaithfullyFlat
@@ -7654,93 +7775,113 @@
   term:
     en: monomial order
     vi: thứ tự đơn thức
+    tr: tek terimli sıralaması
   forms:
     en: [monomial orders, term order]
     vi: [các thứ tự đơn thức]
+    tr: [tek terimli sıralamaları]
   home: A7/13-groebner-bases/02-grob-orders
   prerequisites: [monomial-ideal]
 - id: leading-term
   term:
     en: leading term of a polynomial
     vi: hạng tử cao nhất của đa thức
+    tr: polinomun baş terimi
   forms:
     en: [leading terms of a polynomial]
     vi: [các hạng tử cao nhất của đa thức]
+    tr: [polinomun baş terimleri]
   home: A7/13-groebner-bases/02-grob-orders
   prerequisites: [monomial-order]
 - id: initial-ideal
   term:
     en: initial ideal
     vi: iđêan khởi đầu
+    tr: baş terim ideali
   forms:
     en: [initial ideals]
     vi: [các iđêan khởi đầu]
+    tr: [baş terim idealleri]
   home: A7/13-groebner-bases/02-grob-orders
   prerequisites: [leading-term, monomial-ideal]
 - id: multivariate-division
   term:
     en: division algorithm in several variables
     vi: thuật toán chia nhiều biến
+    tr: çok değişkenli bölme algoritması
   forms:
     en: [division in several variables]
     vi: [phép chia nhiều biến]
+    tr: [çok değişkenli bölme]
   home: A7/13-groebner-bases/03-grob-division
   prerequisites: [leading-term]
 - id: groebner-basis
   term:
     en: Gröbner basis
     vi: cơ sở Gröbner
+    tr: Gröbner tabanı
   forms:
     en: [Gröbner bases]
     vi: [các cơ sở Gröbner]
+    tr: [Gröbner tabanları]
   home: A7/13-groebner-bases/04-grob-bases
   prerequisites: [initial-ideal, noetherian-ring]
 - id: s-polynomial
   term:
     en: S-polynomial
     vi: S-đa thức
+    tr: S-polinomu
   forms:
     en: [S-polynomials]
     vi: [các S-đa thức]
+    tr: [S-polinomları]
   home: A7/13-groebner-bases/05-grob-buchberger
   prerequisites: [leading-term]
 - id: buchberger-criterion
   term:
     en: Buchberger's criterion
     vi: tiêu chuẩn Buchberger
+    tr: Buchberger ölçütü
   home: A7/13-groebner-bases/05-grob-buchberger
   prerequisites: [groebner-basis, s-polynomial, multivariate-division]
 - id: buchberger-algorithm
   term:
     en: Buchberger's algorithm
     vi: thuật toán Buchberger
+    tr: Buchberger algoritması
   home: A7/13-groebner-bases/05-grob-buchberger
   prerequisites: [buchberger-criterion]
 - id: reduced-groebner-basis
   term:
     en: reduced Gröbner basis
     vi: cơ sở Gröbner rút gọn
+    tr: indirgenmiş Gröbner tabanı
   forms:
     en: [reduced Gröbner bases]
     vi: [các cơ sở Gröbner rút gọn]
+    tr: [indirgenmiş Gröbner tabanları]
   home: A7/13-groebner-bases/05-grob-buchberger
   prerequisites: [groebner-basis]
 - id: elimination-ideal
   term:
     en: elimination ideal
     vi: iđêan khử
+    tr: yok etme ideali
   forms:
     en: [elimination ideals]
     vi: [các iđêan khử]
+    tr: [yok etme idealleri]
   home: A7/13-groebner-bases/06-grob-elimination
   prerequisites: [groebner-basis]
 - id: standard-monomial
   term:
     en: standard monomial
     vi: đơn thức chuẩn
+    tr: standart tek terimli
   forms:
     en: [standard monomials]
     vi: [các đơn thức chuẩn]
+    tr: [standart tek terimliler]
   home: A7/13-groebner-bases/07-grob-hilbert
   prerequisites: [initial-ideal]
 
@@ -8107,18 +8248,22 @@
   term:
     en: toral subalgebra
     vi: đại số con xuyến
+    tr: toral alt cebir
   forms:
     en: [toral subalgebras, maximal toral subalgebra, maximal toral subalgebras]
     vi: [các đại số con xuyến, đại số con xuyến tối đại, các đại số con xuyến tối đại]
+    tr: [toral alt cebirler, maksimal toral alt cebir, maksimal toral alt cebirler]
   home: A9/06-root-space-decomposition/02-rtsp-toral
   prerequisites: [semisimple-element-lie]
 - id: weight-of-module
   term:
     en: weight of a module
     vi: trọng của môđun
+    tr: modülün ağırlığı
   forms:
     en: [weight of the module, weights of a module, weights of the module]
     vi: [trọng của một môđun, các trọng của một môđun, các trọng của môđun]
+    tr: [modülün ağırlıkları]
   home: A9/06-root-space-decomposition/03-rtsp-weights
   prerequisites: [toral-subalgebra, lie-module, eigenvector]
   mathlib: LieModule.Weight
@@ -8126,9 +8271,11 @@
   term:
     en: weight space
     vi: không gian trọng
+    tr: ağırlık uzayı
   forms:
     en: [weight spaces]
     vi: [các không gian trọng]
+    tr: [ağırlık uzayları]
   home: A9/06-root-space-decomposition/03-rtsp-weights
   prerequisites: [weight-of-module]
   mathlib: LieModule.weightSpace
@@ -8136,9 +8283,11 @@
   term:
     en: Cartan subalgebra
     vi: đại số con Cartan
+    tr: Cartan alt cebiri
   forms:
     en: [Cartan subalgebras]
     vi: [các đại số con Cartan]
+    tr: [Cartan alt cebirleri]
   home: A9/06-root-space-decomposition/04-rtsp-cartan
   prerequisites: [nilpotent-lie-algebra, toral-subalgebra]
   mathlib: LieSubalgebra.IsCartanSubalgebra
@@ -8146,18 +8295,22 @@
   term:
     en: root of a Lie algebra
     vi: nghiệm của đại số Lie
+    tr: Lie cebirinin kökü
   forms:
     en: [root of the Lie algebra, roots of a Lie algebra, roots of the Lie algebra]
     vi: [nghiệm của một đại số Lie, các nghiệm của một đại số Lie, các nghiệm của đại số Lie]
+    tr: [Lie cebirinin kökleri]
   home: A9/06-root-space-decomposition/05-rtsp-decomposition
   prerequisites: [weight-of-module, toral-subalgebra, semisimple-lie-algebra]
 - id: root-space
   term:
     en: root space
     vi: không gian nghiệm
+    tr: kök uzayı
   forms:
     en: [root spaces]
     vi: [các không gian nghiệm]
+    tr: [kök uzayları]
   home: A9/06-root-space-decomposition/05-rtsp-decomposition
   prerequisites: [lie-algebra-root, weight-space]
   mathlib: LieAlgebra.rootSpace
@@ -8165,18 +8318,22 @@
   term:
     en: root space decomposition
     vi: phân tích không gian nghiệm
+    tr: kök uzayı ayrışımı
   forms:
     en: [root space decompositions]
     vi: [các phân tích không gian nghiệm]
+    tr: [kök uzayı ayrışımları]
   home: A9/06-root-space-decomposition/05-rtsp-decomposition
   prerequisites: [root-space, killing-form]
 - id: coroot
   term:
     en: coroot
     vi: đối nghiệm
+    tr: eş kök
   forms:
     en: [coroots]
     vi: [các đối nghiệm]
+    tr: [eş kökler]
   home: A9/06-root-space-decomposition/06-rtsp-sl2
   prerequisites: [lie-algebra-root, sl2-triple, killing-form]
   mathlib: LieAlgebra.IsKilling.coroot
@@ -8184,18 +8341,22 @@
   term:
     en: root string
     vi: dây nghiệm
+    tr: kök dizisi
   forms:
     en: [root strings]
     vi: [các dây nghiệm]
+    tr: [kök dizileri]
   home: A9/06-root-space-decomposition/07-rtsp-strings
   prerequisites: [lie-algebra-root, coroot]
 - id: root-system
   term:
     en: root system
     vi: hệ nghiệm
+    tr: kök sistemi
   forms:
     en: [root systems]
     vi: [các hệ nghiệm]
+    tr: [kök sistemleri]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [inner-product, householder-reflection]
   mathlib: RootPairing.IsRootSystem
@@ -8203,18 +8364,22 @@
   term:
     en: rank of a root system
     vi: hạng của hệ nghiệm
+    tr: kök sisteminin rankı
   forms:
     en: [rank of the root system, ranks of root systems]
     vi: [hạng của các hệ nghiệm, hạng của một hệ nghiệm]
+    tr: [kök sistemlerinin rankları]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [root-system, dimension]
 - id: dual-root-system
   term:
     en: dual root system
     vi: hệ nghiệm đối ngẫu
+    tr: dual kök sistemi
   forms:
     en: [dual root systems, dual of a root system]
     vi: [các hệ nghiệm đối ngẫu, đối ngẫu của một hệ nghiệm]
+    tr: [dual kök sistemleri, kök sisteminin duali]
   home: A9/07-root-systems/02-rsys-axioms
   prerequisites: [root-system, coroot]
   mathlib: RootPairing.flip
@@ -8222,9 +8387,11 @@
   term:
     en: base of a root system
     vi: cơ sở của hệ nghiệm
+    tr: kök sisteminin tabanı
   forms:
     en: [base of the root system, bases of a root system]
     vi: [cơ sở nghiệm, các cơ sở nghiệm]
+    tr: [kök sisteminin tabanları]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system, basis]
   mathlib: RootPairing.Base
@@ -8232,18 +8399,22 @@
   term:
     en: simple root
     vi: nghiệm đơn
+    tr: basit kök
   forms:
     en: [simple roots]
     vi: [các nghiệm đơn]
+    tr: [basit kökler]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system-base]
 - id: positive-root
   term:
     en: positive root
     vi: nghiệm dương
+    tr: pozitif kök
   forms:
     en: [positive roots, negative root, negative roots]
     vi: [các nghiệm dương, nghiệm âm, các nghiệm âm]
+    tr: [pozitif kökler, negatif kök, negatif kökler]
   home: A9/07-root-systems/05-rsys-bases
   prerequisites: [root-system-base]
   mathlib: RootPairing.Base.IsPos
@@ -8251,18 +8422,22 @@
   term:
     en: Weyl chamber
     vi: buồng Weyl
+    tr: Weyl odası
   forms:
     en: [Weyl chambers, fundamental chamber]
     vi: [các buồng Weyl, buồng cơ bản]
+    tr: [Weyl odaları, temel oda]
   home: A9/07-root-systems/06-rsys-chambers
   prerequisites: [root-system, root-system-base, equivalence-relation]
 - id: root-height
   term:
     en: height of a root
     vi: chiều cao của nghiệm
+    tr: kökün yüksekliği
   forms:
     en: [height of the root, heights of the roots]
     vi: [chiều cao của các nghiệm, chiều cao của một nghiệm]
+    tr: [köklerin yükseklikleri]
   home: A9/07-root-systems/07-rsys-heights
   prerequisites: [root-system-base, positive-root]
   mathlib: RootPairing.Base.height
@@ -8270,18 +8445,22 @@
   term:
     en: root lattice
     vi: dàn nghiệm
+    tr: kök kafesi
   forms:
     en: [root lattices]
     vi: [các dàn nghiệm]
+    tr: [kök kafesleri]
   home: A9/07-root-systems/07-rsys-heights
   prerequisites: [root-system-base]
 - id: irreducible-root-system
   term:
     en: irreducible root system
     vi: hệ nghiệm bất khả quy
+    tr: indirgenemez kök sistemi
   forms:
     en: [irreducible root systems]
     vi: [các hệ nghiệm bất khả quy]
+    tr: [indirgenemez kök sistemleri]
   home: A9/07-root-systems/08-rsys-irreducible
   prerequisites: [root-system]
   mathlib: RootPairing.IsIrreducible
@@ -8289,9 +8468,11 @@
   term:
     en: Weyl group
     vi: nhóm Weyl
+    tr: Weyl grubu
   forms:
     en: [Weyl groups]
     vi: [các nhóm Weyl]
+    tr: [Weyl grupları]
   home: A9/08-weyl-group/02-wgrp-definition
   prerequisites: [root-system]
   mathlib: RootPairing.weylGroup
@@ -8299,15 +8480,18 @@
   term:
     en: simple reflection
     vi: phép phản xạ đơn
+    tr: basit yansıma
   forms:
     en: [simple reflections]
     vi: [các phép phản xạ đơn]
+    tr: [basit yansımalar]
   home: A9/08-weyl-group/03-wgrp-simple
   prerequisites: [weyl-group, root-system-base]
 - id: weyl-group-length
   term:
     en: length in the Weyl group
     vi: độ dài trong nhóm Weyl
+    tr: Weyl grubunda uzunluk
   forms:
     vi: [độ dài, các độ dài]
   home: A9/08-weyl-group/04-wgrp-length
@@ -8316,6 +8500,7 @@
   term:
     en: longest element of the Weyl group
     vi: phần tử dài nhất của nhóm Weyl
+    tr: Weyl grubunun en uzun elemanı
   forms:
     vi: [phần tử dài nhất, các phần tử dài nhất]
   home: A9/08-weyl-group/06-wgrp-longest
@@ -8324,6 +8509,7 @@
   term:
     en: Coxeter number of a root system
     vi: số Coxeter của hệ nghiệm
+    tr: kök sisteminin Coxeter sayısı
   forms:
     vi: [số Coxeter, các số Coxeter, số Coxeter của một hệ nghiệm]
   home: A9/08-weyl-group/08-wgrp-orders
@@ -8333,9 +8519,11 @@
   term:
     en: Cartan matrix
     vi: ma trận Cartan
+    tr: Cartan matrisi
   forms:
     en: [Cartan matrices, Cartan matrix of a root system]
     vi: [các ma trận Cartan, ma trận Cartan của một hệ nghiệm]
+    tr: [Cartan matrisleri, kök sisteminin Cartan matrisi]
   home: A9/09-dynkin-classification/02-dynk-cartan-matrix
   prerequisites: [root-system-base, simple-root]
   mathlib: RootPairing.Base.cartanMatrix
@@ -8343,69 +8531,84 @@
   term:
     en: Coxeter graph
     vi: đồ thị Coxeter
+    tr: Coxeter çizgesi
   forms:
     en: [Coxeter graphs]
     vi: [các đồ thị Coxeter]
+    tr: [Coxeter çizgeleri]
   home: A9/09-dynkin-classification/03-dynk-diagrams
   prerequisites: [cartan-matrix]
 - id: dynkin-diagram
   term:
     en: Dynkin diagram
     vi: sơ đồ Dynkin
+    tr: Dynkin diyagramı
   forms:
     en: [Dynkin diagrams]
     vi: [các sơ đồ Dynkin]
+    tr: [Dynkin diyagramları]
   home: A9/09-dynkin-classification/03-dynk-diagrams
   prerequisites: [cartan-matrix, coxeter-graph]
 - id: admissible-set
   term:
     en: admissible set
     vi: tập chấp nhận được
+    tr: kabul edilebilir küme
   forms:
     en: [admissible sets, admissible sets of vectors]
     vi: [các tập chấp nhận được, tập vectơ chấp nhận được]
+    tr: [kabul edilebilir kümeler, kabul edilebilir vektör kümeleri]
   home: A9/09-dynkin-classification/04-dynk-admissible
   prerequisites: [coxeter-graph, inner-product]
 - id: highest-root
   term:
     en: highest root
     vi: nghiệm cao nhất
+    tr: en yüksek kök
   forms:
     en: [highest roots]
     vi: [các nghiệm cao nhất]
+    tr: [en yüksek kökler]
   home: A9/09-dynkin-classification/06-dynk-construction
   prerequisites: [irreducible-root-system, root-height]
 - id: serre-relations
   term:
     en: Serre relations
     vi: hệ thức Serre
+    tr: Serre bağıntıları
   forms:
     en: [Serre relation]
     vi: [các hệ thức Serre]
+    tr: [Serre bağıntısı]
   home: A9/09-dynkin-classification/07-dynk-isomorphism
   prerequisites: [cartan-matrix, lie-algebra-over-field]
 - id: serre-theorem-lie
   term:
     en: Serre's theorem on generators and relations
     vi: định lý Serre về phần tử sinh và hệ thức
+    tr: üreteçler ve bağıntılar üzerine Serre teoremi
   forms:
     en: [Serre's theorem on semisimple Lie algebras]
     vi: [định lý Serre về các đại số Lie nửa đơn]
+    tr: [yarı basit Lie cebirleri üzerine Serre teoremi]
   home: A9/09-dynkin-classification/07-dynk-isomorphism
   prerequisites: [serre-relations, semisimple-lie-algebra]
 - id: exceptional-lie-algebra
   term:
     en: exceptional Lie algebra
     vi: đại số Lie ngoại lệ
+    tr: istisnai Lie cebiri
   forms:
     en: [exceptional Lie algebras]
     vi: [các đại số Lie ngoại lệ]
+    tr: [istisnai Lie cebirleri]
   home: A9/09-dynkin-classification/08-dynk-classification
   prerequisites: [simple-lie-algebra, dynkin-diagram]
 - id: classification-simple-lie
   term:
     en: classification of simple Lie algebras
     vi: phân loại các đại số Lie đơn
+    tr: basit Lie cebirlerinin sınıflandırılması
   forms:
     en: [classification of the simple Lie algebras]
     vi: [phép phân loại các đại số Lie đơn]
@@ -8485,125 +8688,152 @@
   term:
     en: weight lattice
     vi: dàn trọng
+    tr: ağırlık kafesi
   forms:
     en: [weight lattices]
     vi: [các dàn trọng]
+    tr: [ağırlık kafesleri]
   home: A9/11-highest-weight-modules/02-hwm-weights
   prerequisites: [weight-of-module, coroot, root-lattice]
 - id: fundamental-weight
   term:
     en: fundamental weight
     vi: trọng cơ bản
+    tr: temel ağırlık
   forms:
     en: [fundamental weights]
     vi: [các trọng cơ bản]
+    tr: [temel ağırlıklar]
   home: A9/11-highest-weight-modules/02-hwm-weights
   prerequisites: [weight-lattice, root-system-base]
 - id: dominant-weight
   term:
     en: dominant weight
     vi: trọng trội
+    tr: baskın ağırlık
   forms:
     en: [dominant weights, dominant integral weight, dominant integral weights]
     vi: [các trọng trội]
+    tr: [baskın ağırlıklar, baskın tam ağırlık, baskın tam ağırlıklar]
   home: A9/11-highest-weight-modules/02-hwm-weights
   prerequisites: [weight-lattice, fundamental-weight, weyl-chamber]
 - id: highest-weight-vector
   term:
     en: highest weight vector
     vi: vectơ trọng cao nhất
+    tr: en yüksek ağırlık vektörü
   forms:
     en: [highest weight vectors, maximal vector, maximal vectors]
     vi: [các vectơ trọng cao nhất]
+    tr: [en yüksek ağırlık vektörleri, maksimal vektör, maksimal vektörler]
   home: A9/11-highest-weight-modules/03-hwm-highest
   prerequisites: [weight-space, root-space]
 - id: highest-weight-module
   term:
     en: highest weight module
     vi: môđun trọng cao nhất
+    tr: en yüksek ağırlık modülü
   forms:
     en: [highest weight modules]
     vi: [các môđun trọng cao nhất]
+    tr: [en yüksek ağırlık modülleri]
   home: A9/11-highest-weight-modules/03-hwm-highest
   prerequisites: [highest-weight-vector, universal-enveloping-algebra]
 - id: verma-module
   term:
     en: Verma module
     vi: môđun Verma
+    tr: Verma modülü
   forms:
     en: [Verma modules]
     vi: [các môđun Verma]
+    tr: [Verma modülleri]
   home: A9/11-highest-weight-modules/04-hwm-verma
   prerequisites: [highest-weight-module, extension-of-scalars, pbw-theorem]
 - id: kostant-partition-function
   term:
     en: Kostant partition function
     vi: hàm phân hoạch Kostant
+    tr: Kostant bölüntü fonksiyonu
   forms:
     en: [Kostant partition functions]
     vi: [các hàm phân hoạch Kostant]
+    tr: [Kostant bölüntü fonksiyonları]
   home: A9/11-highest-weight-modules/04-hwm-verma
   prerequisites: [lie-algebra-root, verma-module]
 - id: formal-character
   term:
     en: formal character
     vi: đặc trưng hình thức
+    tr: formel karakter
   forms:
     en: [formal characters]
     vi: [các đặc trưng hình thức]
+    tr: [formel karakterler]
   home: A9/12-weyl-character-formula/02-wchf-characters
   prerequisites: [highest-weight-module]
 - id: weyl-vector
   term:
     en: Weyl vector
     vi: vectơ Weyl
+    tr: Weyl vektörü
   forms:
     en: [Weyl vectors]
     vi: [các vectơ Weyl]
+    tr: [Weyl vektörleri]
   home: A9/12-weyl-character-formula/03-wchf-denominator
   prerequisites: [weight-lattice, weyl-group]
 - id: weyl-denominator
   term:
     en: Weyl denominator
     vi: mẫu thức Weyl
+    tr: Weyl paydası
   forms:
     en: [denominator identity]
     vi: [đồng nhất thức mẫu thức]
+    tr: [payda özdeşliği]
   home: A9/12-weyl-character-formula/03-wchf-denominator
   prerequisites: [weyl-vector, formal-character]
 - id: infinitesimal-character
   term:
     en: infinitesimal character
     vi: đặc trưng vô cùng bé
+    tr: sonsuz küçük karakter
   forms:
     en: [infinitesimal characters]
     vi: [các đặc trưng vô cùng bé]
+    tr: [sonsuz küçük karakterler]
   home: A9/12-weyl-character-formula/04-wchf-infinitesimal
   prerequisites: [verma-module]
 - id: harish-chandra-theorem
   term:
     en: "Harish-Chandra's theorem"
     vi: định lý Harish-Chandra
+    tr: Harish-Chandra teoremi
   home: A9/12-weyl-character-formula/04-wchf-infinitesimal
   prerequisites: [infinitesimal-character, weyl-vector]
 - id: freudenthal-formula
   term:
     en: "Freudenthal's formula"
     vi: công thức Freudenthal
+    tr: Freudenthal formülü
   forms:
     en: [Freudenthal multiplicity formula]
     vi: [công thức bội Freudenthal]
+    tr: [Freudenthal katlılık formülü]
   home: A9/12-weyl-character-formula/05-wchf-freudenthal
   prerequisites: [weyl-vector, casimir-element]
 - id: weyl-character-formula
   term:
     en: Weyl character formula
     vi: công thức đặc trưng Weyl
+    tr: Weyl karakter formülü
   home: A9/12-weyl-character-formula/06-wchf-character-formula
   prerequisites: [weyl-denominator, formal-character, verma-module]
 - id: weyl-dimension-formula
   term:
     en: Weyl dimension formula
     vi: công thức số chiều Weyl
+    tr: Weyl boyut formülü
   home: A9/12-weyl-character-formula/07-wchf-dimension
   prerequisites: [weyl-character-formula]

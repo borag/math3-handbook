@@ -5179,69 +5179,84 @@
   term:
     en: brachistochrone
     vi: đường đoản thời
+    tr: brakistokron
   forms:
     en: [brachistochrones, brachistochrone problem, curve of fastest descent]
     vi: [bài toán đường đoản thời, brachistochrone]
+    tr: [brakistokronlar, brakistokron problemi, en hızlı iniş eğrisi]
   home: C8/03-variational-principles/01-varp-opening
   prerequisites: [cycloid]
 - id: variation-fixed-ends
   term:
     en: variation with fixed ends
     vi: biến phân với hai đầu cố định
+    tr: uçları sabit varyasyon
   forms:
     en: [variations with fixed ends]
     vi: [các biến phân với hai đầu cố định]
+    tr: [uçları sabit varyasyonlar]
   home: C8/03-variational-principles/02-varp-first-variation
   prerequisites: [partial-derivative]
 - id: stationary-curve
   term:
     en: stationary curve
     vi: đường cong dừng
+    tr: durağan eğri
   forms:
     en: [stationary curves, extremal, extremals]
     vi: [các đường cong dừng]
+    tr: [durağan eğriler, ekstremal, ekstremaller]
   home: C8/03-variational-principles/02-varp-first-variation
   prerequisites: [variation-fixed-ends, critical-point]
 - id: euler-lagrange-equation
   term:
     en: Euler-Lagrange equation
     vi: phương trình Euler-Lagrange
+    tr: Euler-Lagrange denklemi
   forms:
     en: [Euler-Lagrange equations]
     vi: [các phương trình Euler-Lagrange]
+    tr: [Euler-Lagrange denklemleri]
   home: C8/03-variational-principles/03-varp-euler-lagrange
   prerequisites: [stationary-curve]
 - id: action-functional
   term:
     en: action functional
     vi: phiếm hàm tác dụng
+    tr: etki fonksiyoneli
   forms:
     en: [action integral]
     vi: [tích phân tác dụng]
+    tr: [etki integrali]
   home: C8/03-variational-principles/04-varp-hamilton
   prerequisites: [stationary-curve]
 - id: hamiltons-principle
   term:
     en: Hamilton's principle
     vi: nguyên lý Hamilton
+    tr: Hamilton ilkesi
   forms:
     en: [principle of stationary action]
     vi: [nguyên lý tác dụng dừng]
+    tr: [durağan etki ilkesi]
   home: C8/03-variational-principles/04-varp-hamilton
   prerequisites: [action-functional, euler-lagrange-equation]
 - id: jacobi-metric
   term:
     en: Jacobi metric
     vi: mêtric Jacobi
+    tr: Jacobi metriği
   forms:
     en: [Jacobi metrics]
     vi: [các mêtric Jacobi]
+    tr: [Jacobi metrikleri]
   home: C8/03-variational-principles/06-varp-geodesics
   prerequisites: [riemannian-metric, hamiltons-principle]
 - id: maupertuis-principle
   term:
     en: Maupertuis's principle
     vi: nguyên lý Maupertuis
+    tr: Maupertuis ilkesi
   forms:
     en: [principle of Maupertuis]
     vi: [nguyên lý của Maupertuis]
@@ -5251,100 +5266,124 @@
   term:
     en: Lagrange-Dirichlet theorem
     vi: định lý Lagrange-Dirichlet
+    tr: Lagrange-Dirichlet teoremi
   home: C8/04-small-oscillations/01-sosc-opening
   prerequisites: [natural-mechanical-system, lyapunov-function]
 - id: normal-mode
   term:
     en: normal mode
     vi: dao động chuẩn
+    tr: normal mod
   forms:
     en: [normal modes]
+    tr: [normal modlar]
   home: C8/04-small-oscillations/03-sosc-normal-modes
   prerequisites: [linearization, quadratic-form, positive-definite]
 - id: normal-frequency
   term:
     en: normal frequency
     vi: tần số chuẩn
+    tr: normal frekans
   forms:
     en: [normal frequencies, characteristic frequency, characteristic frequencies]
+    tr: [normal frekanslar, karakteristik frekans, karakteristik frekanslar]
   home: C8/04-small-oscillations/03-sosc-normal-modes
   prerequisites: [normal-mode]
 - id: zero-mode
   term:
     en: zero mode
     vi: dao động không
+    tr: sıfır mod
   forms:
     en: [zero modes]
+    tr: [sıfır modlar]
   home: C8/04-small-oscillations/03-sosc-normal-modes
   prerequisites: [normal-mode]
 - id: coupled-oscillators
   term:
     en: coupled oscillators
     vi: các dao động tử ghép
+    tr: bağlaşık salınıcılar
   forms:
     en: [coupled oscillator]
+    tr: [bağlaşık salınıcı]
   home: C8/04-small-oscillations/04-sosc-examples
   prerequisites: [normal-mode]
 - id: beats
   term:
     en: beats
     vi: hiện tượng phách
+    tr: vuru
+  forms:
+    tr: [vurular]
   home: C8/04-small-oscillations/04-sosc-examples
   prerequisites: [coupled-oscillators]
 - id: parametric-resonance
   term:
     en: parametric resonance
     vi: cộng hưởng tham số
+    tr: parametrik rezonans
   home: C8/04-small-oscillations/07-sosc-parametric
   prerequisites: [resonance, hill-equation, monodromy-matrix]
 - id: kapitza-pendulum
   term:
     en: Kapitza pendulum
     vi: con lắc Kapitza
+    tr: Kapitza sarkacı
   home: C8/04-small-oscillations/07-sosc-parametric
   prerequisites: [parametric-resonance, floquet-multiplier]
 - id: cyclic-coordinate
   term:
     en: cyclic coordinate
     vi: tọa độ cyclic
+    tr: döngüsel koordinat
   forms:
     en: [cyclic coordinates, ignorable coordinate]
+    tr: [döngüsel koordinatlar]
   home: C8/05-symmetry-noether/01-symn-opening
   prerequisites: [lagrangian-system, lagrange-equations]
 - id: tangent-lift
   term:
     en: tangent lift
     vi: nâng tiếp xúc
+    tr: teğet yükseltme
   forms:
     en: [tangent lifts]
+    tr: [teğet yükseltmeler]
   home: C8/05-symmetry-noether/02-symn-actions
   prerequisites: [tangent-bundle, differential-of-manifold-map]
 - id: symmetry-lagrangian-system
   term:
     en: symmetry of a Lagrangian system
     vi: đối xứng của hệ Lagrangian
+    tr: Lagrange sisteminin simetrisi
   forms:
     en: [symmetries of a Lagrangian system]
+    tr: [Lagrange sisteminin simetrileri]
   home: C8/05-symmetry-noether/02-symn-actions
   prerequisites: [tangent-lift, lagrangian-system, diffeomorphism]
 - id: noether-theorem
   term:
     en: Noether's theorem
     vi: định lý Noether
+    tr: Noether teoremi
   home: C8/05-symmetry-noether/03-symn-noether
   prerequisites: [symmetry-lagrangian-system, first-integral]
 - id: momentum-map
   term:
     en: momentum map
     vi: ánh xạ động lượng
+    tr: momentum dönüşümü
   forms:
     en: [momentum maps]
+    tr: [momentum dönüşümleri]
   home: C8/05-symmetry-noether/04-symn-momentum-map
   prerequisites: [noether-theorem, smooth-group-action, lie-algebra-of-group, dual-space]
 - id: routhian
   term:
     en: Routh's function
     vi: hàm Routh
+    tr: Routh fonksiyonu
   forms:
     en: [Routhian]
   home: C8/05-symmetry-noether/06-symn-routh
@@ -5353,157 +5392,193 @@
   term:
     en: mechanical similarity
     vi: đồng dạng cơ học
+    tr: mekanik benzerlik
   home: C8/05-symmetry-noether/07-symn-similarity
   prerequisites: [conservative-field, lagrange-equations]
 - id: virial-theorem
   term:
     en: virial theorem
     vi: định lý virial
+    tr: virial teoremi
   home: C8/05-symmetry-noether/07-symn-similarity
   prerequisites: [mechanical-similarity, angular-momentum]
 - id: rigid-body
   term:
     en: rigid body
     vi: vật rắn
+    tr: katı cisim
   forms:
     en: [rigid bodies]
+    tr: [katı cisimler]
   home: C8/06-rigid-bodies/01-rigb-opening
   prerequisites: [special-orthogonal-group, centre-of-mass]
 - id: body-frame
   term:
     en: body frame
     vi: hệ quy chiếu gắn với vật
+    tr: cisim çatısı
   forms:
     en: [body frames]
+    tr: [cisim çatıları]
   home: C8/06-rigid-bodies/01-rigb-opening
   prerequisites: [rigid-body, orthonormal-basis]
 - id: space-frame
   term:
     en: space frame
     vi: hệ quy chiếu không gian
+    tr: uzay çatısı
   forms:
     en: [space frames]
+    tr: [uzay çatıları]
   home: C8/06-rigid-bodies/01-rigb-opening
   prerequisites: [rigid-body, orthonormal-basis]
 - id: euler-angles
   term:
     en: Euler angles
     vi: góc Euler
+    tr: Euler açıları
   forms:
     en: [Euler angle]
+    tr: [Euler açısı]
   home: C8/06-rigid-bodies/01-rigb-opening
   prerequisites: [special-orthogonal-group, body-frame, space-frame]
 - id: angular-velocity
   term:
     en: angular velocity
     vi: vận tốc góc
+    tr: açısal hız
   forms:
     en: [angular velocities]
+    tr: [açısal hızlar]
   home: C8/06-rigid-bodies/02-rigb-angular-velocity
   prerequisites: [special-orthogonal-group, cross-product, body-frame, space-frame]
 - id: inertia-tensor
   term:
     en: inertia tensor
     vi: tensor quán tính
+    tr: eylemsizlik tensörü
   forms:
     en: [inertia tensors]
+    tr: [eylemsizlik tensörleri]
   home: C8/06-rigid-bodies/03-rigb-inertia
   prerequisites: [angular-velocity, moment-of-inertia]
 - id: principal-moments-of-inertia
   term:
     en: principal moment of inertia
     vi: mômen quán tính chính
+    tr: asal eylemsizlik momenti
   forms:
     en: [principal moments of inertia, principal moments]
+    tr: [asal eylemsizlik momentleri, asal momentler]
   home: C8/06-rigid-bodies/03-rigb-inertia
   prerequisites: [inertia-tensor, principal-axes]
 - id: euler-equations-rigid-body
   term:
     en: Euler's equations of a rigid body
     vi: phương trình Euler của vật rắn
+    tr: katı cismin Euler denklemleri
   home: C8/06-rigid-bodies/04-rigb-euler
   prerequisites: [inertia-tensor, angular-velocity, angular-momentum]
 - id: euler-poinsot-motion
   term:
     en: Euler-Poinsot motion
     vi: chuyển động Euler-Poinsot
+    tr: Euler-Poinsot hareketi
   home: C8/06-rigid-bodies/05-rigb-euler-poinsot
   prerequisites: [euler-equations-rigid-body]
 - id: polhode
   term:
     en: polhode
     vi: đường polhode
+    tr: polhod
   forms:
     en: [polhodes]
+    tr: [polhodlar]
   home: C8/06-rigid-bodies/05-rigb-euler-poinsot
   prerequisites: [euler-equations-rigid-body]
 - id: heavy-top
   term:
     en: heavy top
     vi: con quay nặng
+    tr: ağır topaç
   forms:
     en: [heavy tops, Lagrange top, Lagrange tops]
     vi: [các con quay nặng, con quay Lagrange, các con quay Lagrange]
+    tr: [ağır topaçlar, Lagrange topacı, Lagrange topaçları]
   home: C8/06-rigid-bodies/07-rigb-top
   prerequisites: [rigid-body, principal-moments-of-inertia]
 - id: phase-space
   term:
     en: phase space
     vi: không gian pha
+    tr: faz uzayı
   forms:
     en: [phase spaces]
+    tr: [faz uzayları]
   home: C8/07-hamiltonian-mechanics/04-hmec-symplectic
   prerequisites: [cotangent-bundle, symplectic-form, configuration-space]
 - id: conjugate-momentum
   term:
     en: conjugate momentum
     vi: động lượng liên hợp
+    tr: eşlenik momentum
   forms:
     en: [conjugate momenta, canonical momentum, canonical momenta]
+    tr: [eşlenik momentumlar, kanonik momentum, kanonik momentumlar]
   home: C8/07-hamiltonian-mechanics/01-hmec-opening
   prerequisites: [lagrangian-function, cotangent-bundle]
 - id: legendre-map
   term:
     en: Legendre map
     vi: ánh xạ Legendre
+    tr: Legendre dönüşümü
   forms:
     en: [Legendre maps, fiber derivative]
+    tr: [Legendre dönüşümleri, lif türevi]
   home: C8/07-hamiltonian-mechanics/01-hmec-opening
   prerequisites: [lagrangian-function, cotangent-bundle, conjugate-momentum]
 - id: hyperregular-lagrangian
   term:
     en: hyperregular Lagrangian
     vi: Lagrangian siêu chính quy
+    tr: hiperdüzenli Lagrange fonksiyonu
   forms:
     en: [hyperregular Lagrangians]
+    tr: [hiperdüzenli Lagrange fonksiyonları]
   home: C8/07-hamiltonian-mechanics/01-hmec-opening
   prerequisites: [legendre-map, local-diffeomorphism]
 - id: hamiltonian-function
   term:
     en: Hamiltonian function
     vi: hàm Hamilton
+    tr: Hamilton fonksiyonu
   forms:
     en: [Hamiltonian functions, Hamilton function]
+    tr: [Hamilton fonksiyonları]
   home: C8/07-hamiltonian-mechanics/03-hmec-equations
   prerequisites: [legendre-map, hyperregular-lagrangian]
 - id: hamilton-equations
   term:
     en: Hamilton's equations
     vi: phương trình Hamilton
+    tr: Hamilton denklemleri
   home: C8/07-hamiltonian-mechanics/03-hmec-equations
   prerequisites: [hamiltonian-function]
 - id: liouville-volume
   term:
     en: Liouville volume
     vi: thể tích Liouville
+    tr: Liouville hacmi
   forms:
     en: [Liouville volumes, Liouville measure]
+    tr: [Liouville hacimleri, Liouville ölçüsü]
   home: C8/07-hamiltonian-mechanics/05-hmec-liouville
   prerequisites: [phase-space, symplectic-form]
 - id: poincare-recurrence-theorem
   term:
     en: Poincaré's recurrence theorem
     vi: định lý hồi quy Poincaré
+    tr: Poincaré geri dönüş teoremi
   forms:
     en: [Poincaré recurrence theorem]
   home: C8/07-hamiltonian-mechanics/06-hmec-recurrence
@@ -5512,152 +5587,185 @@
   term:
     en: canonical transformation
     vi: phép biến đổi chính tắc
+    tr: kanonik dönüşüm
   forms:
     en: [canonical transformations, canonical map, canonical maps]
     vi: [các phép biến đổi chính tắc, ánh xạ chính tắc]
+    tr: [kanonik dönüşümler]
   home: C8/08-canonical-transformations/01-cano-opening
   prerequisites: [symplectic-form, hamiltonian-vector-field]
 - id: canonical-coordinates
   term:
     en: canonical coordinates
     vi: tọa độ chính tắc
+    tr: kanonik koordinatlar
   forms:
     en: [canonical coordinate]
+    tr: [kanonik koordinat]
   home: C8/08-canonical-transformations/01-cano-opening
   prerequisites: [canonical-transformation, symplectic-form]
 - id: poisson-bracket
   term:
     en: Poisson bracket
     vi: móc Poisson
+    tr: Poisson parantezi
   forms:
     en: [Poisson brackets]
     vi: [các móc Poisson]
+    tr: [Poisson parantezleri]
   home: C8/08-canonical-transformations/02-cano-poisson
   prerequisites: [hamiltonian-vector-field, lie-bracket-vector-fields]
 - id: poisson-theorem-integrals
   term:
     en: "Poisson's theorem"
     vi: định lý Poisson
+    tr: Poisson teoremi
   home: C8/08-canonical-transformations/03-cano-integrals
   prerequisites: [poisson-bracket, first-integral]
 - id: cotangent-lift
   term:
     en: cotangent lift
     vi: nâng đối tiếp xúc
+    tr: kotanjant yükseltme
   forms:
     en: [cotangent lifts]
     vi: [các nâng đối tiếp xúc]
+    tr: [kotanjant yükseltmeler]
   home: C8/08-canonical-transformations/04-cano-tests
   prerequisites: [cotangent-bundle, canonical-transformation]
 - id: symplectic-euler-method
   term:
     en: symplectic Euler method
     vi: phương pháp Euler symplectic
+    tr: simplektik Euler yöntemi
   forms:
     en: [symplectic Euler]
+    tr: [simplektik Euler]
   home: C8/08-canonical-transformations/06-cano-integrators
   prerequisites: [euler-method, symplectic-integrator]
 - id: stormer-verlet-method
   term:
     en: Störmer-Verlet method
     vi: phương pháp Störmer-Verlet
+    tr: Störmer-Verlet yöntemi
   forms:
     en: [Störmer-Verlet, Verlet method, leapfrog method]
+    tr: [Störmer-Verlet, Verlet yöntemi, sıçramalı yöntem]
   home: C8/08-canonical-transformations/06-cano-integrators
   prerequisites: [symplectic-euler-method]
 - id: symplectic-integrator
   term:
     en: symplectic integrator
     vi: phương pháp tích phân symplectic
+    tr: simplektik integratör
   forms:
     en: [symplectic integrators]
     vi: [các phương pháp tích phân symplectic]
+    tr: [simplektik integratörler]
   home: C8/08-canonical-transformations/06-cano-integrators
   prerequisites: [canonical-transformation, euler-method]
 - id: generating-function-canonical
   term:
     en: generating function of a canonical transformation
     vi: hàm sinh của phép biến đổi chính tắc
+    tr: kanonik dönüşümün üreteç fonksiyonu
   forms:
     en: [generating functions of canonical transformations]
     vi: [các hàm sinh của phép biến đổi chính tắc]
+    tr: [kanonik dönüşümlerin üreteç fonksiyonları]
   home: C8/09-hamilton-jacobi/01-hjac-opening
   prerequisites: [canonical-transformation]
 - id: hamilton-jacobi-equation
   term:
     en: Hamilton-Jacobi equation
     vi: phương trình Hamilton-Jacobi
+    tr: Hamilton-Jacobi denklemi
   forms:
     en: [Hamilton-Jacobi equations]
     vi: [các phương trình Hamilton-Jacobi]
+    tr: [Hamilton-Jacobi denklemleri]
   home: C8/09-hamilton-jacobi/02-hjac-equation
   prerequisites: [hamiltonian-function, generating-function-canonical]
 - id: complete-integral
   term:
     en: complete integral
     vi: tích phân đầy đủ
+    tr: tam integral
   forms:
     en: [complete integrals]
     vi: [các tích phân đầy đủ]
+    tr: [tam integraller]
   home: C8/09-hamilton-jacobi/02-hjac-equation
   prerequisites: [hamilton-jacobi-equation]
 - id: hamilton-principal-function
   term:
     en: "Hamilton's principal function"
     vi: hàm chính Hamilton
+    tr: "Hamilton'ın baş fonksiyonu"
   home: C8/09-hamilton-jacobi/03-hjac-principal-function
   prerequisites: [action-functional, hamilton-jacobi-equation]
 - id: hamilton-characteristic-function
   term:
     en: "Hamilton's characteristic function"
     vi: hàm đặc trưng Hamilton
+    tr: "Hamilton'ın karakteristik fonksiyonu"
   home: C8/09-hamilton-jacobi/03-hjac-principal-function
   prerequisites: [hamilton-principal-function]
 - id: separation-of-variables-hj
   term:
     en: additive separation of variables
     vi: tách biến cộng tính
+    tr: toplamsal değişken ayırma
   home: C8/09-hamilton-jacobi/04-hjac-separation
   prerequisites: [complete-integral]
 - id: delaunay-variables
   term:
     en: Delaunay variables
     vi: các biến Delaunay
+    tr: Delaunay değişkenleri
   forms:
     en: [Delaunay variable]
     vi: [biến Delaunay]
+    tr: [Delaunay değişkeni]
   home: C8/09-hamilton-jacobi/05-hjac-kepler
   prerequisites: [complete-integral, kepler-problem]
 - id: elliptic-coordinates
   term:
     en: elliptic coordinates
     vi: tọa độ eliptic
+    tr: eliptik koordinatlar
   forms:
     en: [elliptic coordinate]
+    tr: [eliptik koordinat]
   home: C8/09-hamilton-jacobi/06-hjac-two-centers
   prerequisites: [separation-of-variables-hj]
 - id: integrals-in-involution
   term:
     en: integrals in involution
     vi: các tích phân đầu giao hoán Poisson
+    tr: involüsyondaki integraller
   forms:
     en: [integral in involution]
     vi: [tích phân đầu giao hoán Poisson]
+    tr: [involüsyondaki integral]
   home: C8/10-liouville-arnold/01-larn-opening
   prerequisites: [first-integral, poisson-bracket]
 - id: liouville-integrable-system
   term:
     en: Liouville integrable system
     vi: hệ khả tích Liouville
+    tr: Liouville anlamında integrallenebilir sistem
   forms:
     en: [Liouville integrable systems, integrable Hamiltonian system, integrable Hamiltonian systems]
     vi: [các hệ khả tích Liouville]
+    tr: [Liouville anlamında integrallenebilir sistemler, integrallenebilir Hamilton sistemi, integrallenebilir Hamilton sistemleri]
   home: C8/10-liouville-arnold/01-larn-opening
   prerequisites: [integrals-in-involution, hamiltonian-system]
 - id: liouville-arnold-theorem
   term:
     en: Liouville-Arnold theorem
     vi: định lý Liouville-Arnold
+    tr: Liouville-Arnold teoremi
   forms:
     en: [theorem of Liouville and Arnold]
     vi: [định lý của Liouville và Arnold]
@@ -5667,45 +5775,55 @@
   term:
     en: invariant torus
     vi: xuyến bất biến
+    tr: değişmez tor
   forms:
     en: [invariant tori]
     vi: [các xuyến bất biến]
+    tr: [değişmez torlar]
   home: C8/10-liouville-arnold/05-larn-theorem
   prerequisites: [liouville-arnold-theorem]
 - id: quasi-periodic-motion
   term:
     en: quasi-periodic motion
     vi: chuyển động tựa tuần hoàn
+    tr: yarı periyodik hareket
   forms:
     en: [quasi-periodic motions]
     vi: [các chuyển động tựa tuần hoàn]
+    tr: [yarı periyodik hareketler]
   home: C8/10-liouville-arnold/05-larn-theorem
   prerequisites: [torus]
 - id: action-angle-variables
   term:
     en: action-angle variables
     vi: biến tác dụng-góc
+    tr: etki-açı değişkenleri
   forms:
     en: [action variables, angle variables]
     vi: [biến tác dụng, biến góc]
+    tr: [etki değişkenleri, açı değişkenleri]
   home: C8/10-liouville-arnold/07-larn-angles
   prerequisites: [liouville-arnold-theorem, symplectic-form]
 - id: resonant-torus
   term:
     en: resonant torus
     vi: xuyến cộng hưởng
+    tr: rezonanslı tor
   forms:
     en: [resonant tori]
     vi: [các xuyến cộng hưởng]
+    tr: [rezonanslı torlar]
   home: C8/10-liouville-arnold/08-larn-examples
   prerequisites: [invariant-torus]
 - id: frequency-map
   term:
     en: frequency map
     vi: ánh xạ tần số
+    tr: frekans dönüşümü
   forms:
     en: [frequency maps]
     vi: [các ánh xạ tần số]
+    tr: [frekans dönüşümleri]
   home: C8/10-liouville-arnold/08-larn-examples
   prerequisites: [action-angle-variables]
 # C9 Cryptography
@@ -5822,6 +5940,7 @@
   term:
     en: averaging principle
     vi: nguyên lý trung bình hóa
+    tr: ortalama alma ilkesi
   forms:
     en: [principle of averaging]
   home: C8/11-perturbation-kam/02-kam-averaging
@@ -5830,56 +5949,68 @@
   term:
     en: adiabatic invariant
     vi: bất biến đoạn nhiệt
+    tr: adyabatik değişmez
   forms:
     en: [adiabatic invariants]
     vi: [các bất biến đoạn nhiệt]
+    tr: [adyabatik değişmezler]
   home: C8/11-perturbation-kam/03-kam-adiabatic
   prerequisites: [action-angle-variables, averaging-principle]
 - id: small-divisors
   term:
     en: small divisors
     vi: mẫu số nhỏ
+    tr: küçük bölenler
   forms:
     en: [small denominators]
     vi: [các mẫu số nhỏ]
+    tr: [küçük paydalar]
   home: C8/11-perturbation-kam/04-kam-small-divisors
   prerequisites: [quasi-periodic-motion, resonant-torus]
 - id: diophantine-condition
   term:
     en: Diophantine condition
     vi: điều kiện Diophantus
+    tr: Diofant koşulu
   forms:
     en: [Diophantine conditions]
+    tr: [Diofant koşulları]
   home: C8/11-perturbation-kam/04-kam-small-divisors
   prerequisites: [small-divisors]
 - id: lindstedt-series
   term:
     en: Lindstedt series
     vi: chuỗi Lindstedt
+    tr: Lindstedt serisi
   home: C8/11-perturbation-kam/04-kam-small-divisors
   prerequisites: [small-divisors]
 - id: kolmogorov-nondegeneracy
   term:
     en: Kolmogorov nondegeneracy condition
     vi: điều kiện không suy biến Kolmogorov
+    tr: "Kolmogorov'un yozlaşmama koşulu"
   home: C8/11-perturbation-kam/05-kam-theorem
   prerequisites: [frequency-map]
 - id: kam-theorem
   term:
     en: KAM theorem
     vi: định lý KAM
+    tr: KAM teoremi
   forms:
     en: [Kolmogorov-Arnold-Moser theorem]
     vi: [định lý Kolmogorov-Arnold-Moser]
+    tr: [Kolmogorov-Arnold-Moser teoremi]
   home: C8/11-perturbation-kam/05-kam-theorem
   prerequisites: [invariant-torus, diophantine-condition, kolmogorov-nondegeneracy]
 - id: kicked-rotor
   term:
     en: kicked rotor
     vi: rôto bị kích
+    tr: darbeli döner
   forms:
     en: [kicked rotors]
     vi: [các rôto bị kích]
+    tr: [darbeli dönerler]
   home: C8/11-perturbation-kam/06-kam-standard-map
   prerequisites: [hamiltonian-function]
 

@@ -7354,9 +7354,11 @@
   term:
     en: divisor on a Riemann surface
     vi: ước trên mặt Riemann
+    tr: Riemann yüzeyi üzerinde bölen
   forms:
     en: [divisors on a Riemann surface]
     vi: [các ước trên mặt Riemann]
+    tr: [Riemann yüzeyi üzerinde bölenler]
   home: G6/05-divisors-line-bundles/02-divl-divisors
   prerequisites: [riemann-surface, meromorphic-function-surface]
   mathlib: none
@@ -7364,9 +7366,11 @@
   term:
     en: effective divisor
     vi: ước hữu hiệu
+    tr: efektif bölen
   forms:
     en: [effective divisors]
     vi: [các ước hữu hiệu]
+    tr: [efektif bölenler]
   home: G6/05-divisors-line-bundles/02-divl-divisors
   prerequisites: [divisor-on-riemann-surface]
   mathlib: none
@@ -7374,9 +7378,11 @@
   term:
     en: degree of a divisor
     vi: bậc của ước
+    tr: bölenin derecesi
   forms:
     en: [degrees of divisors]
     vi: [bậc của các ước]
+    tr: [bölenlerin dereceleri]
   home: G6/05-divisors-line-bundles/02-divl-divisors
   prerequisites: [divisor-on-riemann-surface]
   mathlib: none
@@ -7384,9 +7390,11 @@
   term:
     en: principal divisor
     vi: ước chính
+    tr: esas bölen
   forms:
     en: [principal divisors]
     vi: [các ước chính]
+    tr: [esas bölenler]
   home: G6/05-divisors-line-bundles/02-divl-divisors
   prerequisites: [divisor-on-riemann-surface, degree-of-divisor]
   mathlib: none
@@ -7394,9 +7402,11 @@
   term:
     en: linear equivalence of divisors
     vi: tương đương tuyến tính của các ước
+    tr: bölenlerin doğrusal denkliği
   forms:
     en: [linearly equivalent divisors]
     vi: [các ước tương đương tuyến tính]
+    tr: [doğrusal denk bölenler]
   home: G6/05-divisors-line-bundles/02-divl-divisors
   prerequisites: [principal-divisor, equivalence-relation]
   mathlib: none
@@ -7404,9 +7414,11 @@
   term:
     en: divisor class group
     vi: nhóm lớp ước
+    tr: bölen sınıfları grubu
   forms:
     en: [divisor class groups, Picard group of a Riemann surface]
     vi: [các nhóm lớp ước, nhóm Picard của mặt Riemann]
+    tr: [bölen sınıfları grupları, Riemann yüzeyinin Picard grubu]
   home: G6/05-divisors-line-bundles/02-divl-divisors
   prerequisites: [linear-equivalence-divisors, quotient-group]
   mathlib: none
@@ -7414,9 +7426,11 @@
   term:
     en: canonical divisor
     vi: ước chính tắc
+    tr: kanonik bölen
   forms:
     en: [canonical divisors]
     vi: [các ước chính tắc]
+    tr: [kanonik bölenler]
   home: G6/05-divisors-line-bundles/02-divl-divisors
   prerequisites: [linear-equivalence-divisors, meromorphic-differential]
   mathlib: none
@@ -7424,9 +7438,11 @@
   term:
     en: Riemann-Roch space
     vi: không gian Riemann-Roch
+    tr: Riemann-Roch uzayı
   forms:
     en: [Riemann-Roch spaces]
     vi: [các không gian Riemann-Roch]
+    tr: [Riemann-Roch uzayları]
   home: G6/05-divisors-line-bundles/03-divl-spaces
   prerequisites: [effective-divisor, principal-divisor, vector-space, dimension]
   mathlib: none
@@ -7434,9 +7450,11 @@
   term:
     en: holomorphic line bundle
     vi: phân thớ đường chỉnh hình
+    tr: holomorf doğru demeti
   forms:
     en: [holomorphic line bundles]
     vi: [các phân thớ đường chỉnh hình]
+    tr: [holomorf doğru demetleri]
   home: G6/05-divisors-line-bundles/04-divl-bundles
   prerequisites: [riemann-surface, vector-bundle, cocycle-condition]
   mathlib: none
@@ -7444,9 +7462,11 @@
   term:
     en: line bundle of a divisor
     vi: phân thớ đường của ước
+    tr: bölenin doğru demeti
   forms:
     en: [line bundles of divisors]
     vi: [các phân thớ đường của ước]
+    tr: [bölenlerin doğru demetleri]
   home: G6/05-divisors-line-bundles/04-divl-bundles
   prerequisites: [holomorphic-line-bundle, divisor-on-riemann-surface, riemann-roch-space]
   mathlib: none
@@ -7454,9 +7474,11 @@
   term:
     en: canonical bundle
     vi: phân thớ chính tắc
+    tr: kanonik demet
   forms:
     en: [canonical bundles, canonical bundle of a Riemann surface]
     vi: [các phân thớ chính tắc, phân thớ chính tắc của mặt Riemann]
+    tr: [kanonik demetler, Riemann yüzeyinin kanonik demeti]
   home: G6/05-divisors-line-bundles/04-divl-bundles
   prerequisites: [holomorphic-line-bundle, holomorphic-differential, canonical-divisor]
   mathlib: none
@@ -7464,9 +7486,11 @@
   term:
     en: degree of a line bundle
     vi: bậc của phân thớ đường
+    tr: doğru demetinin derecesi
   forms:
     en: [degrees of line bundles]
     vi: [bậc của các phân thớ đường]
+    tr: [doğru demetlerinin dereceleri]
   home: G6/05-divisors-line-bundles/05-divl-degree
   prerequisites: [line-bundle-of-divisor, degree-of-divisor]
   mathlib: none
@@ -7474,9 +7498,11 @@
   term:
     en: linear system of divisors
     vi: hệ tuyến tính các ước
+    tr: bölenlerin doğrusal sistemi
   forms:
     en: [linear systems of divisors, complete linear system, complete linear systems]
     vi: [các hệ tuyến tính các ước, hệ tuyến tính đầy đủ, các hệ tuyến tính đầy đủ]
+    tr: [bölenlerin doğrusal sistemleri, tam doğrusal sistem, tam doğrusal sistemler]
   home: G6/05-divisors-line-bundles/06-divl-linear-systems
   prerequisites: [riemann-roch-space, linear-equivalence-divisors, projective-space]
   mathlib: none
@@ -7484,9 +7510,11 @@
   term:
     en: base point of a linear system
     vi: điểm cơ sở của hệ tuyến tính
+    tr: doğrusal sistemin taban noktası
   forms:
     en: [base points of a linear system, base point of the linear system]
     vi: [các điểm cơ sở của hệ tuyến tính]
+    tr: [doğrusal sistemin taban noktaları]
   home: G6/05-divisors-line-bundles/06-divl-linear-systems
   prerequisites: [linear-system-divisors]
   mathlib: none
@@ -7494,6 +7522,7 @@
   term:
     en: Riemann's inequality
     vi: bất đẳng thức Riemann
+    tr: Riemann eşitsizliği
   forms:
     en: [Riemann inequality]
     vi: []
@@ -7504,9 +7533,11 @@
   term:
     en: Laurent tail divisor
     vi: ước đuôi Laurent
+    tr: Laurent kuyruk böleni
   forms:
     en: [Laurent tail divisors, Laurent tails]
     vi: [các ước đuôi Laurent, các đuôi Laurent]
+    tr: [Laurent kuyruk bölenleri, Laurent kuyrukları]
   home: G6/06-riemann-roch/03-rroc-laurent-tails
   prerequisites: [divisor-on-riemann-surface, laurent-series, quotient-space]
   mathlib: none
@@ -7514,6 +7545,7 @@
   term:
     en: first cohomology of a divisor
     vi: đối đồng điều thứ nhất của ước
+    tr: bölenin birinci kohomolojisi
   forms:
     en: [first cohomology of the divisor]
     vi: []
@@ -7524,9 +7556,11 @@
   term:
     en: Serre duality
     vi: đối ngẫu Serre
+    tr: Serre dualitesi
   forms:
     en: [Serre duality theorem]
     vi: [định lý đối ngẫu Serre]
+    tr: [Serre dualite teoremi]
   home: G6/06-riemann-roch/04-rroc-serre-duality
   prerequisites: [first-cohomology-divisor, residue-theorem-surface, dual-space, canonical-divisor]
   mathlib: none
@@ -7534,6 +7568,7 @@
   term:
     en: Riemann-Roch theorem
     vi: định lý Riemann-Roch
+    tr: Riemann-Roch teoremi
   forms:
     en: []
     vi: []
@@ -7544,9 +7579,11 @@
   term:
     en: Clifford's theorem on special divisors
     vi: định lý Clifford về các ước đặc biệt
+    tr: özel bölenler üzerine Clifford teoremi
   forms:
     en: [Clifford's bound for special divisors]
     vi: []
+    tr: [özel bölenler için Clifford sınırı]
   home: G6/06-riemann-roch/05-rroc-consequences
   prerequisites: [riemann-roch-theorem]
   mathlib: none
@@ -7554,9 +7591,11 @@
   term:
     en: Weierstrass gap
     vi: khoảng trống Weierstrass
+    tr: Weierstrass boşluğu
   forms:
     en: [Weierstrass gaps, gap sequence, gap sequences]
     vi: [các khoảng trống Weierstrass, dãy khoảng trống]
+    tr: [Weierstrass boşlukları, boşluk dizisi, boşluk dizileri]
   home: G6/06-riemann-roch/06-rroc-weierstrass
   prerequisites: [riemann-roch-space]
   mathlib: none
@@ -7564,9 +7603,11 @@
   term:
     en: Weierstrass point
     vi: điểm Weierstrass
+    tr: Weierstrass noktası
   forms:
     en: [Weierstrass points]
     vi: [các điểm Weierstrass]
+    tr: [Weierstrass noktaları]
   home: G6/06-riemann-roch/06-rroc-weierstrass
   prerequisites: [weierstrass-gap]
   mathlib: none
@@ -7574,9 +7615,11 @@
   term:
     en: canonical homology basis
     vi: cơ sở đồng điều chính tắc
+    tr: kanonik homoloji tabanı
   forms:
     en: [canonical homology bases]
     vi: [các cơ sở đồng điều chính tắc]
+    tr: [kanonik homoloji tabanları]
   home: G6/07-abel-jacobi/02-ajac-homology-basis
   prerequisites: [intersection-form]
   mathlib: none
@@ -7584,6 +7627,7 @@
   term:
     en: Riemann bilinear relations
     vi: các hệ thức song tuyến Riemann
+    tr: "Riemann'ın bilineer bağıntıları"
   forms:
     en: [Riemann's bilinear relations]
     vi: []
@@ -7594,9 +7638,11 @@
   term:
     en: period matrix
     vi: ma trận chu kỳ
+    tr: periyot matrisi
   forms:
     en: [period matrices]
     vi: [các ma trận chu kỳ]
+    tr: [periyot matrisleri]
   home: G6/07-abel-jacobi/03-ajac-bilinear
   prerequisites: [riemann-bilinear-relations]
   mathlib: none
@@ -7604,9 +7650,11 @@
   term:
     en: Jacobian of a compact Riemann surface
     vi: Jacobi của một mặt Riemann compact
+    tr: kompakt Riemann yüzeyinin Jacobi varyetesi
   forms:
     en: [Jacobian variety, Jacobians of compact Riemann surfaces]
     vi: [đa tạp Jacobi]
+    tr: [Jacobi varyetesi, kompakt Riemann yüzeylerinin Jacobi varyeteleri]
   home: G6/07-abel-jacobi/04-ajac-jacobian
   prerequisites: [period-matrix]
   mathlib: none
@@ -7614,9 +7662,11 @@
   term:
     en: Abel-Jacobi map of a Riemann surface
     vi: ánh xạ Abel-Jacobi của một mặt Riemann
+    tr: Riemann yüzeyinin Abel-Jacobi dönüşümü
   forms:
     en: [Abel-Jacobi maps of Riemann surfaces]
     vi: []
+    tr: [Riemann yüzeylerinin Abel-Jacobi dönüşümleri]
   home: G6/07-abel-jacobi/04-ajac-jacobian
   prerequisites: [jacobian-riemann-surface]
   mathlib: none
@@ -7624,6 +7674,7 @@
   term:
     en: Abel's theorem for compact Riemann surfaces
     vi: định lý Abel cho mặt Riemann compact
+    tr: kompakt Riemann yüzeyleri için Abel teoremi
   forms:
     en: []
     vi: []
@@ -7634,9 +7685,11 @@
   term:
     en: symmetric power of a surface
     vi: lũy thừa đối xứng của một mặt
+    tr: yüzeyin simetrik kuvveti
   forms:
     en: [symmetric powers of a surface]
     vi: []
+    tr: [yüzeyin simetrik kuvvetleri]
   home: G6/07-abel-jacobi/06-ajac-inversion
   prerequisites: [riemann-surface]
   mathlib: none
@@ -7644,6 +7697,7 @@
   term:
     en: Jacobi inversion theorem
     vi: định lý nghịch đảo Jacobi
+    tr: Jacobi ters çevirme teoremi
   forms:
     en: []
     vi: []
@@ -7654,9 +7708,11 @@
   term:
     en: Riemann theta function
     vi: hàm theta Riemann
+    tr: Riemann teta fonksiyonu
   forms:
     en: [Riemann theta functions]
     vi: [các hàm theta Riemann]
+    tr: [Riemann teta fonksiyonları]
   home: G6/07-abel-jacobi/07-ajac-theta
   prerequisites: [period-matrix]
   mathlib: none
@@ -7664,9 +7720,11 @@
   term:
     en: function field of a Riemann surface
     vi: trường hàm của một mặt Riemann
+    tr: Riemann yüzeyinin fonksiyon cismi
   forms:
     en: [function fields of Riemann surfaces, field of meromorphic functions]
     vi: [trường các hàm phân hình]
+    tr: [Riemann yüzeylerinin fonksiyon cisimleri, meromorf fonksiyonlar cismi]
   home: G6/08-algebraic-curves/02-acrv-function-field
   prerequisites: [meromorphic-function-surface]
   mathlib: none
@@ -7674,9 +7732,11 @@
   term:
     en: very ample divisor
     vi: ước rất dồi dào
+    tr: çok bol bölen
   forms:
     en: [very ample divisors]
     vi: [các ước rất dồi dào]
+    tr: [çok bol bölenler]
   home: G6/08-algebraic-curves/03-acrv-embedding
   prerequisites: [linear-system-divisors, base-point-linear-system]
   mathlib: none
@@ -7684,9 +7744,11 @@
   term:
     en: smooth projective algebraic curve
     vi: đường cong đại số xạ ảnh trơn
+    tr: pürüzsüz projektif cebirsel eğri
   forms:
     en: [smooth projective algebraic curves]
     vi: [các đường cong đại số xạ ảnh trơn]
+    tr: [pürüzsüz projektif cebirsel eğriler]
   home: G6/08-algebraic-curves/04-acrv-algebraic
   prerequisites: [complex-projective-space]
   mathlib: none
@@ -7694,9 +7756,11 @@
   term:
     en: canonical map of a Riemann surface
     vi: ánh xạ chính tắc của một mặt Riemann
+    tr: Riemann yüzeyinin kanonik dönüşümü
   forms:
     en: [canonical maps of Riemann surfaces, canonical curve, canonical curves]
     vi: [đường cong chính tắc]
+    tr: [Riemann yüzeylerinin kanonik dönüşümleri, kanonik eğri, kanonik eğriler]
   home: G6/08-algebraic-curves/06-acrv-canonical
   prerequisites: [canonical-divisor, linear-system-divisors]
   mathlib: none
@@ -7704,9 +7768,11 @@
   term:
     en: genus formula for plane curves
     vi: công thức giống cho đường cong phẳng
+    tr: düzlem eğrileri için cins formülü
   forms:
     en: [degree-genus formula]
     vi: []
+    tr: [derece-cins formülü]
   home: G6/08-algebraic-curves/06-acrv-canonical
   prerequisites: [canonical-divisor, projective-algebraic-curve]
   mathlib: none
@@ -7714,9 +7780,11 @@
   term:
     en: subharmonic function on a Riemann surface
     vi: hàm điều hòa dưới trên một mặt Riemann
+    tr: Riemann yüzeyi üzerinde alt harmonik fonksiyon
   forms:
     en: [subharmonic functions on a Riemann surface]
     vi: [các hàm điều hòa dưới trên một mặt Riemann]
+    tr: [Riemann yüzeyi üzerinde alt harmonik fonksiyonlar]
   home: G6/09-uniformization/02-unfm-subharmonic
   prerequisites: [harmonic-function, poisson-integral]
   mathlib: none
@@ -7724,9 +7792,11 @@
   term:
     en: Perron family on a Riemann surface
     vi: họ Perron trên một mặt Riemann
+    tr: Riemann yüzeyi üzerinde Perron ailesi
   forms:
     en: [Perron families on a Riemann surface, Perron's method on a Riemann surface]
     vi: [phương pháp Perron trên một mặt Riemann]
+    tr: [Riemann yüzeyi üzerinde Perron aileleri, Riemann yüzeyi üzerinde Perron yöntemi]
   home: G6/09-uniformization/03-unfm-perron
   prerequisites: [subharmonic-function-surface, harnack-inequality]
   mathlib: none
@@ -7734,9 +7804,11 @@
   term:
     en: Green's function of a Riemann surface
     vi: hàm Green của một mặt Riemann
+    tr: Riemann yüzeyinin Green fonksiyonu
   forms:
     en: [Green's functions of Riemann surfaces]
     vi: [các hàm Green của mặt Riemann]
+    tr: [Riemann yüzeylerinin Green fonksiyonları]
   home: G6/09-uniformization/04-unfm-green
   prerequisites: [perron-method-surface]
   mathlib: none
@@ -7744,9 +7816,11 @@
   term:
     en: uniformization theorem
     vi: định lý đơn trị hóa
+    tr: uniformizasyon teoremi
   forms:
     en: [uniformization theorem for Riemann surfaces]
     vi: [định lý đơn trị hóa cho mặt Riemann]
+    tr: [Riemann yüzeyleri için uniformizasyon teoremi]
   home: G6/09-uniformization/05-unfm-theorem
   prerequisites: [green-function-surface, riemann-mapping-theorem, simply-connected-space]
   mathlib: none
@@ -7754,9 +7828,11 @@
   term:
     en: hyperbolic Riemann surface
     vi: mặt Riemann hyperbolic
+    tr: hiperbolik Riemann yüzeyi
   forms:
     en: [hyperbolic Riemann surfaces]
     vi: [các mặt Riemann hyperbolic]
+    tr: [hiperbolik Riemann yüzeyleri]
   home: G6/09-uniformization/06-unfm-quotients
   prerequisites: [uniformization-theorem, universal-cover]
   mathlib: none
@@ -7764,9 +7840,11 @@
   term:
     en: conformal metric
     vi: mêtric bảo giác
+    tr: konform metrik
   forms:
     en: [conformal metrics]
     vi: [các mêtric bảo giác]
+    tr: [konform metrikler]
   home: G6/09-uniformization/07-unfm-metrics
   prerequisites: [conformal-map]
   mathlib: none
@@ -7774,9 +7852,11 @@
   term:
     en: Fuchsian group
     vi: nhóm Fuchs
+    tr: Fuchs grubu
   forms:
     en: [Fuchsian groups]
     vi: [các nhóm Fuchs]
+    tr: [Fuchs grupları]
   home: G6/10-fuchsian-groups/02-fuch-groups
   prerequisites: [discrete-isometry-group, mobius-transformation, hyperbolic-riemann-surface]
   mathlib: none
@@ -7784,9 +7864,11 @@
   term:
     en: elliptic point of the Fuchsian group
     vi: điểm eliptic của nhóm Fuchs
+    tr: Fuchs grubunun eliptik noktası
   forms:
     en: [elliptic points of Fuchsian groups, elliptic point of a Fuchsian group]
     vi: [các điểm eliptic của nhóm Fuchs]
+    tr: [Fuchs gruplarının eliptik noktaları]
   home: G6/10-fuchsian-groups/02-fuch-groups
   prerequisites: [fuchsian-group, stabilizer]
   mathlib: none
@@ -7794,9 +7876,11 @@
   term:
     en: Dirichlet domain
     vi: miền Dirichlet
+    tr: Dirichlet bölgesi
   forms:
     en: [Dirichlet domains]
     vi: [các miền Dirichlet]
+    tr: [Dirichlet bölgeleri]
   home: G6/10-fuchsian-groups/03-fuch-dirichlet
   prerequisites: [fuchsian-group, fundamental-domain]
   mathlib: none
@@ -7804,9 +7888,11 @@
   term:
     en: side pairing
     vi: phép ghép cạnh
+    tr: kenar eşleştirmesi
   forms:
     en: [side pairings]
     vi: [các phép ghép cạnh]
+    tr: [kenar eşleştirmeleri]
   home: G6/10-fuchsian-groups/03-fuch-dirichlet
   prerequisites: [dirichlet-domain]
   mathlib: none
@@ -7814,6 +7900,7 @@
   term:
     en: Poincaré's polygon theorem
     vi: định lý đa giác Poincaré
+    tr: Poincaré çokgen teoremi
   forms:
     en: [polygon theorem of Poincaré]
     vi: [định lý Poincaré về đa giác]
@@ -7824,9 +7911,11 @@
   term:
     en: triangle group
     vi: nhóm tam giác
+    tr: üçgen grubu
   forms:
     en: [triangle groups]
     vi: [các nhóm tam giác]
+    tr: [üçgen grupları]
   home: G6/10-fuchsian-groups/04-fuch-polygon
   prerequisites: [poincare-polygon-theorem]
   mathlib: none
@@ -7834,9 +7923,11 @@
   term:
     en: cusp of a Fuchsian group
     vi: điểm nhọn của nhóm Fuchs
+    tr: Fuchs grubunun sivri ucu
   forms:
     en: [cusps of Fuchsian groups]
     vi: [các điểm nhọn của nhóm Fuchs]
+    tr: [Fuchs gruplarının sivri uçları]
   home: G6/10-fuchsian-groups/05-fuch-area
   prerequisites: [fuchsian-group]
   mathlib: none
@@ -7844,9 +7935,11 @@
   term:
     en: signature of the Fuchsian group
     vi: ký hiệu của nhóm Fuchs
+    tr: Fuchs grubunun imzası
   forms:
     en: [signature of a Fuchsian group, signatures of Fuchsian groups]
     vi: [các ký hiệu của nhóm Fuchs]
+    tr: [Fuchs gruplarının imzaları]
   home: G6/10-fuchsian-groups/05-fuch-area
   prerequisites: [cusp-fuchsian-group, elliptic-point-fuchsian]
   mathlib: none
@@ -7854,9 +7947,11 @@
   term:
     en: modular curve
     vi: đường cong modula
+    tr: modüler eğri
   forms:
     en: [modular curves]
     vi: [các đường cong modula]
+    tr: [modüler eğriler]
   home: G6/10-fuchsian-groups/06-fuch-quotients
   prerequisites: [fuchsian-group, cusp-fuchsian-group, modular-group]
   mathlib: none
@@ -7864,9 +7959,11 @@
   term:
     en: moduli space of Riemann surfaces
     vi: không gian moduli các mặt Riemann
+    tr: Riemann yüzeylerinin modül uzayı
   forms:
     en: [moduli spaces of Riemann surfaces]
     vi: [các không gian moduli của mặt Riemann]
+    tr: [Riemann yüzeylerinin modül uzayları]
   home: G6/10-fuchsian-groups/07-fuch-moduli
   prerequisites: [riemann-surface]
   mathlib: none
@@ -7874,9 +7971,11 @@
   term:
     en: Teichmüller space
     vi: không gian Teichmüller
+    tr: Teichmüller uzayı
   forms:
     en: [Teichmüller spaces]
     vi: [các không gian Teichmüller]
+    tr: [Teichmüller uzayları]
   home: G6/10-fuchsian-groups/07-fuch-moduli
   prerequisites: [moduli-space-surfaces, homotopy]
   mathlib: none
