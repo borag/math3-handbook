@@ -12,9 +12,9 @@ Aleksandr Lyapunov, hareketin kararlılığının genel problemi üzerine doktor
 
 İkinci yöntemin arkasındaki fikir daha eskidir. Sürtünmesiz bir mekanik sistemin potansiyel enerjisinin minimumu, enerji korunduğu için kararlı bir denge noktasıdır. Bu, enerjinin $H$ olduğu @prop:lyap-hamiltonian durumudur. Lyapunov enerjinin yerine, işaretleri uygun olan herhangi bir fonksiyonu koydu.
 
-Kısım 10.7'deki teorem Nikolai Chetaev'in adını taşır. Chetaev, Lyapunov'un bütün denge noktasının yakınındaki koşulunu bir $G$ bölgesi üzerindeki bir koşulla değiştirdi. @cor:lyap-lasalle-asymptotic çoğu zaman Evgenii Barbashin ve Nikolai Krasovskii'nin adıyla anılır. Krasovskii ayrıca @exr:lyap-krasovskii içindeki $\lVert \mathbf{f} \rVert^2$ fonksiyonunu buldu.
+Kısım 10.7'deki teorem Nikolai Chetaev'in adını taşır. Chetaev, Lyapunov'un denge noktasının bütün bir komşuluğundaki koşulunu bir $G$ bölgesi üzerindeki bir koşulla değiştirdi. @cor:lyap-lasalle-asymptotic çoğu zaman Evgenii Barbashin ve Nikolai Krasovskii'nin adıyla anılır. Krasovskii ayrıca @exr:lyap-krasovskii içindeki $\lVert \mathbf{f} \rVert^2$ fonksiyonunu buldu.
 
-Joseph LaSalle değişmezlik ilkesini 1960'ta yayımladı [@lasalle1960]. Bunu çekim bölgelerini tahmin etmek için kullandı. İlke, sönümlü sarkaçta olduğu gibi sürtünmenin yalnızca bazı değişkenlere etki ettiği mekanik ve mühendislik problemlerinin çoğunda kesin Lyapunov fonksiyonu gereksinimini ortadan kaldırdı. @exr:lyap-lasalle-paper alıştırmasında onun makalesi okunur.
+Joseph LaSalle değişmezlik ilkesini 1960'ta yayımladı [@lasalle1960]. Bunu çekim bölgelerini tahmin etmek için kullandı. İlke, sönümlü sarkaçta olduğu gibi sürtünmenin yalnızca bazı değişkenlere etki ettiği birçok mekanik ve mühendislik probleminde kesin Lyapunov fonksiyonu gereksinimini ortadan kaldırdı. @exr:lyap-lasalle-paper alıştırmasında onun makalesi okunur.
 
 ## Buradan nereye
 

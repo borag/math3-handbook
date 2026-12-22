@@ -47,7 +47,7 @@ $[0, 1]$ aralığında $y' = -y$, $y(0) = 1$ üzerinde Heun yöntemi için şunl
 :::
 
 ::: exercise exr:dep-damped {level=2}
-$(x, x')$ için bir sistem olarak yazılan $x'' + cx' + kx = 0$ denklemi için $\det D\varphi_t$'yi bulun. Alanı $1$ olan bir başlangıç durumları dairesi, $c = 0.5$ olan akışla taşınıyor. $t = 4$ anında alanı nedir? Cevap $k$'ye bağlı mıdır?
+$(x, x')$ için bir sistem olarak yazılan $x'' + cx' + kx = 0$ denklemi için $\det D\varphi_t$'yi bulun. Alanı $1$ olan bir başlangıç durumları diski, $c = 0.5$ olan akışla taşınıyor. $t = 4$ anında alanı nedir? Cevap $k$'ye bağlı mıdır?
 :::
 
 ::: exercise exr:dep-second-variation {level=2}
@@ -55,7 +55,7 @@ $f$, $\mathbb{R}$ üzerinde $C^2$ sınıfından olsun, $x(t; \xi)$, $x' = f(x)$,
 :::
 
 ::: exercise exr:dep-order-compute {level=2 compute=true}
-@alg:dep-order (`Order` fonksiyonu) ile, sarkaç için klasik Runge-Kutta yönteminin $[0, 10]$ aralığında $(1, 0)$ noktasından başlayan mertebesini $n = 50, 100, 200, 400$ için ölçün. Sonra aynı yöntemin mertebesini $[0, 1]$ aralığında $y' = \sqrt{t}$, $y(0) = 0$ için ölçün ve sonucu açıklayın.
+@alg:dep-order (`Order` fonksiyonu) ile, sarkacın $[0, 10]$ aralığında $(1, 0)$ noktasından başlayan çözümü için klasik Runge-Kutta yönteminin mertebesini $n = 50, 100, 200, 400$ için ölçün. Sonra aynı yöntemin mertebesini $[0, 1]$ aralığında $y' = \sqrt{t}$, $y(0) = 0$ için ölçün ve sonucu açıklayın.
 :::
 
 ::: exercise exr:dep-lean {level=2 lean=true}

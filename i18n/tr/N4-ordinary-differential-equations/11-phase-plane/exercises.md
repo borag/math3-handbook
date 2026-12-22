@@ -31,7 +31,7 @@ $\gamma(s) = (\cos 2\pi s, \sin 2\pi s)$ birim çember olsun.
 :::
 
 ::: exercise exr:phpl-duffing-hand {level=2}
-Sönümsüz Duffing denklemini, $x' = y$, $y' = x - x^3$ sistemi olarak ele alın: $x'' = x - x^3$.
+Sönümsüz Duffing denklemini, yani $x'' = x - x^3$ denklemini, $x' = y$, $y' = x - x^3$ sistemi olarak ele alın.
 
 1. $V$ potansiyelini, denge noktalarını ve türlerini bulun, $V$'nin grafiğini çizin.
 2. @fig:phpl-potential içindeki gibi, enerji düzeylerinden yararlanarak faz portresini elle çizin. Hangi yörüngeler sekiz şeklini oluşturur ve $x$ eksenini nerede keser?
@@ -43,7 +43,7 @@ Sönümsüz Duffing denklemini, $x' = y$, $y' = x - x^3$ sistemi olarak ele alı
 $x' = x(4 - 2y)$, $y' = y(-3 + x)$ sistemini ele alın.
 
 1. Açık kadrandaki $\mathbf{p}$ denge noktasını ve @eq:phpl-lv-integral içindeki $H$ ilk integralini bulun.
-2. Her çevrim boyunca $x$ ve $y$ değerlerinin ortalamalarını bulun ve bunların neden çevrimye bağlı olmadığını açıklayın.
+2. Her çevrim boyunca $x$ ve $y$ değerlerinin ortalamalarını bulun ve bunların neden çevrime bağlı olmadığını açıklayın.
 3. $\mathbf{p}$ noktasındaki Jacobi matrisini ve özdeğerlerini bulun, küçük çevrimlerin periyodunu tahmin edin.
 4. Bir periyot boyunca $x'/x$ ortalamasının $0$ olduğunu gösterin ve bunu $y$ ortalaması için ikinci bir ispat vermekte kullanın.
 :::
@@ -133,7 +133,7 @@ $D = \{ \mathbf{x} : r_1 < \lVert \mathbf{x} - \mathbf{c} \rVert < r_2 \}$, $W$ 
 :::
 
 ::: exercise exr:phpl-hopf {level=3}
-Bu alıştırma @lem:phpl-hopf lemmasını Hopf yöntemiyle [@hopf1935] ispatlar. $\gamma \colon [0, 1] \to \mathbb{R}^2$ lemmadaki gibi olsun ve $1$ periyoduyla $\mathbb{R}$ üzerine genişletilsin. Parametreyi, $\gamma(0)$ noktası eğri üzerinde en küçük $y$ koordinatına sahip olacak biçimde seçin. O zaman $\gamma'(0)$ yataydır. $\gamma'(0)$ sağa baktığında saat yönünün tersi durumunu alın. $T = \{ (s, t) : 0 \le s \le t \le 1 \}$ olsun ve $F$ şöyle tanımlansın:
+Bu alıştırma @lem:phpl-hopf lemmasını Hopf yöntemiyle [@hopf1935] ispatlar. $\gamma \colon [0, 1] \to \mathbb{R}^2$ lemmadaki gibi olsun ve $1$ periyoduyla $\mathbb{R}$ üzerine genişletilsin. Parametreyi, $\gamma(0)$ noktası eğri üzerinde en küçük $y$ koordinatına sahip olacak biçimde seçin. O zaman $\gamma'(0)$ yataydır. $\gamma'(0)$'ın sağa baktığı, saat yönünün tersi durumunu alın. $T = \{ (s, t) : 0 \le s \le t \le 1 \}$ olsun ve $F$ şöyle tanımlansın:
 $$ F(s, t) = \frac{\gamma(t) - \gamma(s)}{\lVert \gamma(t) - \gamma(s) \rVert} \ \text{şu değerler için:} \ s < t , \ (s, t) \ne (0, 1) , \qquad F(s, s) = \frac{\gamma'(s)}{\lVert \gamma'(s) \rVert} , \qquad F(0, 1) = -\frac{\gamma'(0)}{\lVert \gamma'(0) \rVert} . $$
 
 1. $F \colon T \to S^1$ fonksiyonunun sürekli olduğunu gösterin.
@@ -148,7 +148,7 @@ Volterra'nın Nature'daki notu [@volterra1926], Birinci Dünya Savaşı sırası
 1. Notu okuyun ve av ile avcılar için yazdığı iki denklemi @def:phpl-lotka-volterra içindeki gösterimle yazın.
 2. Üç yasasını belirtin ve @thm:phpl-lotka-volterra teoreminin hangi kısımlarının ilk ikisini ispatladığını söyleyin.
 3. Balık avı her iki türü de sayılarıyla orantılı olarak, $0 < \varepsilon < a$ olmak üzere $\varepsilon$ hızıyla azaltır. Yeni sistemi yazın ve avın ortalamasının $c/d$ değerinden $(c + \varepsilon)/d$ değerine yükseldiğini, avcıların ortalamasının ise $a/b$ değerinden $(a - \varepsilon)/b$ değerine düştüğünü gösterin. Bu onun üçüncü yasasıdır.
-4. Madde 3'ten yararlanarak, balık avı azaldığında avcıların avlar içindeki payının neden arttığını açıklayın.
+4. Madde 3'ten yararlanarak, balık avı azaldığında avcıların tutulan balıklar içindeki payının neden arttığını açıklayın.
 :::
 
 ::: exercise exr:phpl-lotka-paper {level=4 source=lotka1925}
@@ -157,5 +157,5 @@ Lotka, kitabının sekizinci bölümünde [@lotka1925] bir konak ile bir asalağ
 1. Bölümü okuyun ve iki denklemini @def:phpl-lotka-volterra içindeki gösterimle yazın. Dört sabit konak ve asalak için ne anlama gelir?
 2. Lotka integral eğrilerini değişkenlerine ayırarak bulur. $\frac{dy}{dx} = \frac{y(-c + d x)}{x(a - b y)}$ denkleminden başlayarak @eq:phpl-lv-integral ifadesini bu yolla türetin.
 3. Küçük salınımların periyodunu $\mathbf{p}$ yakınındaki doğrusal denklemlerden bulur. Bunun $2\pi / \sqrt{a c}$ olduğunu gösterin.
-4. Bu periyodu @ex:phpl-lv-numbers içindeki periyotlarla karşılaştırın. Bir çevrimnün periyodu büyüklüğüne bağlı mıdır?
+4. Bu periyodu @ex:phpl-lv-numbers içindeki periyotlarla karşılaştırın. Bir çevrimin periyodu büyüklüğüne bağlı mıdır?
 :::

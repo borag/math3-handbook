@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $\nu \ge 0$ bir sabit olmak üzere şu denkleme $\nu$ mertebesinden **Bessel denklemi** (Bessel's equation) denir:
 $$ x^2 y'' + x y' + (x^2 - \nu^2) \, y = 0 , \qquad x > 0 , $$ {#eq:frob-bessel}
-Bu denklemde değişken için $x$ yazmak olağandır. Laplace operatörü kutupsal ya da silindirik koordinatlarda değişkenlerine ayrıldığında ortaya çıkar, örneğin @sec:frob-bessel-zeros kısmındaki titreşen davul için. $\mathbb{R}$ içindeki tek tekil noktası $0$'dır. @ex:frob-singular-kinds gereğince bu nokta düzgün bir tekil noktadır, indis polinomu $F(r) = r^2 - \nu^2$ ve üsleri $\pm \nu$'dür.
+Bu denklemde değişken için $x$ yazmak olağandır. Laplace operatörü kutupsal ya da silindirik koordinatlarda değişkenlerine ayrıldığında ortaya çıkar, örneğin @sec:frob-bessel-zeros kısmındaki titreşen davul için. $\mathbb{R}$ içindeki tek tekil noktası $0$'dır. @ex:frob-singular-kinds gereğince bu nokta bir düzgün tekil noktadır, indis polinomu $F(r) = r^2 - \nu^2$ ve üsleri $\pm \nu$'dür.
 
 ## Birinci tür Bessel fonksiyonları
 
@@ -47,7 +47,7 @@ $$ J_{-n}(x) = \sum_{l \ge 0} \frac{(-1)^{n + l}}{(n + l)! \, l!} \Big( \frac{x}
 
 Üsleri $\pm\nu$ bir tam sayı kadar farklı olan, yani $\nu = \frac12, \frac32, \dots$ olan tam sayı olmayan $\nu$ için teorem, logaritmasız iki bağımsız çözüm verir. Bu, @prop:frob-log-case önermesindeki $c = 0$ durumudur: tek indisli katsayılar sıfırdır ve tek olan $k = 2\nu$ adımında iki tarafta da $0$ vardır.
 
-$\nu = \frac12$ durumu basittir. @exr:lvar-normal-form, $x^{-1/2} \sin x$ ve $x^{-1/2} \cos x$ çözümlerini bulmuştu ve seri çarpanları verir.
+$\nu = \frac12$ durumu elemanterdir. @exr:lvar-normal-form, $x^{-1/2} \sin x$ ve $x^{-1/2} \cos x$ çözümlerini bulmuştu ve seri çarpanları verir.
 
 ::: proposition prop:frob-bessel-half (Yarım mertebeli Bessel fonksiyonları)
 $x > 0$ için

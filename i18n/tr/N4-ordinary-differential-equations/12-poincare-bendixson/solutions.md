@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pbt-trapping
-1. $r = 2$ çemberinde $r' = 2(1 - 4) < 0$ olur. Alan dairenin içine doğru kesin biçimde bakar ve @lem:pbt-boundary gereğince daire bir tuzak bölgesidir. Tek denge noktası $\mathbf{0}$'dır. Jacobi matrisi $\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}$, izi $2$ ve determinantı $2$ olduğundan nokta iter. Varsayımlar sağlanır ve teorem birim çemberi bulur.
+1. $r = 2$ çemberinde $r' = 2(1 - 4) < 0$ olur. Alan diskin içine doğru kesin biçimde bakar ve @lem:pbt-boundary gereğince disk bir tuzak bölgesidir. Tek denge noktası $\mathbf{0}$'dır. Jacobi matrisi $\begin{pmatrix} 1 & -1 \\ 1 & 1 \end{pmatrix}$, izi $2$ ve determinantı $2$ olduğundan nokta iter. Varsayımlar sağlanır ve teorem birim çemberi bulur.
 2. Halka hiçbir denge noktası içermez, dolayısıyla içindeki hiçbir çözümün limit kümesi denge noktası içeremez.
 3. $dE/dt = -x F(x) = -2 \cdot \big( \frac83 - 2 \big) = -\frac43$. Enerji azalır.
 :::
@@ -66,7 +66,7 @@ Bütün çözümler her $t$ için vardır. $\mathbf{0}$'ın her limit kümesi $\
 :::
 
 ::: solution exr:pbt-is-transversal
-1. $\mathbf{v} = (1, 0)$ ve $\mathbf{n} = (0, 1)$ ile $\mathbf{n} \cdot \mathbf{f}(s, 1) = -s - 1$ elde ederiz. Bunun $[-c, c]$ üzerinde sıfırı yoktur ancak ve ancak $c < 1$ ise. Yani doğru parçası $0 < c < 1$ için bir transversaldır.
+1. $\mathbf{v} = (1, 0)$ ve $\mathbf{n} = (0, 1)$ ile $\mathbf{n} \cdot \mathbf{f}(s, 1) = -s - 1$ elde ederiz. Bunun $[-c, c]$ üzerinde sıfırı, ancak ve ancak $c < 1$ ise yoktur. Yani doğru parçası $0 < c < 1$ için bir transversaldır.
 2. Burada $\mathbf{n} \cdot \mathbf{f}(s, 0) = -\sin s$ olur. İlk doğru parçasının kapanışı $(0, 0)$ denge noktasını içerir, dolayısıyla transversal değildir. $[\frac12, 1]$ üzerinde $\sin s > 0$ olduğundan ikincisi transversaldır.
 3. $\mathbf{f}(s, 0) = (0, -s)$ olur. $0 < a$ olmak üzere $[a, b]$ kapalı doğru parçası üzerinde alan hiçbir yerde $(1, 0)$'a paralel değildir ve $\mathbf{n} = (0, -1)$ ile $\mathbf{n} \cdot \mathbf{f} = s > 0$ olur. Yani yörüngeler $y > 0$ tarafından $y < 0$ tarafına, aşağı doğru geçer ve $\mathbf{0}$ çevresinde saat yönünde dolanır.
 :::
@@ -102,7 +102,7 @@ $\mathbf{f} = J \nabla H - \varepsilon H \nabla H$ yazalım. Burada $\nabla H = 
 ::: solution exr:pbt-torus
 1. $j < k$ olmak üzere $\{ j a \} = \{ k a \}$ ise $(k - j) a$ bir tam sayıdır ve $a$ rasyoneldir.
 2. $\{ k a \}$, $0 \le k \le N$, biçimindeki $N + 1$ sayı $[\frac{i}{N}, \frac{i + 1}{N})$ biçimindeki $N$ aralıkta yer alır. Dolayısıyla bunlardan ikisi, $j < k$ olmak üzere $\{ j a \}$ ve $\{ k a \}$, aynı aralıktadır. $m = k - j \ge 1$ olsun. O zaman $\{ m a \}$, $\{ k a \} - \{ j a \}$ ya da $1 + \{ k a \} - \{ j a \}$ değerine eşittir, dolayısıyla $[0, \frac1N)$ ya da $(1 - \frac1N, 1)$ aralığındadır. Madde 1 gereğince $0$ değildir.
-3. $\delta = \{ m a \} \in (0, \frac1N)$ olsun. $\{ i m a \} = i \delta$, $0 \le i < 1/\delta$, sayıları $[0, 1)$ aralığını $\delta$ boyutlu adımlarla dolaşır, dolayısıyla uzunluğu $\frac1N$ olan her aralık bunlardan birini içerir. $\{ m a \} = 1 - \delta$ ise $\{ i m a \} = 1 - i \delta$ sayıları aynı işi yapar. $N$ keyfi olduğundan küme yoğundur. $k \ge K$ için $\{ k a \}$ sayıları, 1 modülünde $\{ K a \} + \{ k a \}$ sayılarıdır, yani aynı kümenin bir dönmesidir ve bunlar da yoğundur. Şimdi $(u, v)$ simidin bir noktası ve $\boldsymbol{\xi} = (\theta_1, \theta_2)$ olsun. $\theta_1 + \tau \equiv u$ olacak biçimde $\tau \in [0, 1)$ alalım. $t = \tau + k$ anlarında çözüm $(u, \theta_2 + \tau a + k a)$ noktasındadır ve sonsuz sayıda $k$ için ikinci koordinat, 1 modülünde $v$'ye istenen kadar yaklaşır. Bu yüzden $(u, v) \in \omega(\boldsymbol{\xi})$.
+3. $\delta = \{ m a \} \in (0, \frac1N)$ olsun. $\{ i m a \} = i \delta$, $0 \le i < 1/\delta$, sayıları $[0, 1)$ aralığını $\delta$ boyutlu adımlarla dolaşır, dolayısıyla uzunluğu $\frac1N$ olan her aralık bunlardan birini içerir. $\{ m a \} = 1 - \delta$ ise $\{ i m a \} = 1 - i \delta$ sayıları aynı işi yapar. $N$ keyfî olduğundan küme yoğundur. $k \ge K$ için $\{ k a \}$ sayıları, 1 modülünde $\{ K a \} + \{ k a \}$ sayılarıdır, yani aynı kümenin bir dönmesidir ve bunlar da yoğundur. Şimdi $(u, v)$ simidin bir noktası ve $\boldsymbol{\xi} = (\theta_1, \theta_2)$ olsun. $\theta_1 + \tau \equiv u$ olacak biçimde $\tau \in [0, 1)$ alalım. $t = \tau + k$ anlarında çözüm $(u, \theta_2 + \tau a + k a)$ noktasındadır ve sonsuz sayıda $k$ için ikinci koordinat, 1 modülünde $v$'ye istenen kadar yaklaşır. Bu yüzden $(u, v) \in \omega(\boldsymbol{\xi})$.
 :::
 
 ::: solution exr:pbt-glycolysis-corners
@@ -129,7 +129,7 @@ Pozitif $x$ ekseni üzerinde @alg:pbt-poincare-map ile, $\mu \le 1$ için $0.004
 :::
 
 ::: solution exr:pbt-lean
-Radyal alan $r = 1$ noktasında sıfır olur ve bunu `norm_num` kontrol eder. Bir sabitin türevi $0$'dır, `hasDerivAt_const`, ve hedefi birinci teoremle yeniden yazmak ikincisini bitirir. Limit kümesi için `mem_omegaLimit_iff_frequently`, $\mathbf{p}$'nin her $n$ komşuluğu keyfi büyüklükteki $t$ için $\varphi_t(\{ \mathbf{p} \})$ kümesiyle kesişiyorsa $\mathbf{p}$'nin `omegaLimit atTop ϕ {p}` içinde olduğunu söyler. Burada her $t$ için $\varphi_t(\mathbf{p}) = \mathbf{p} \in n$ olur. Dosya Mathlib'e karşı kontrol edildi.
+Radyal alan $r = 1$ noktasında sıfır olur ve bunu `norm_num` kontrol eder. Bir sabitin türevi $0$'dır, `hasDerivAt_const`, ve hedefi birinci teoremle yeniden yazmak ikincisini bitirir. Limit kümesi için `mem_omegaLimit_iff_frequently`, $\mathbf{p}$'nin her $n$ komşuluğu keyfî büyüklükteki $t$ için $\varphi_t(\{ \mathbf{p} \})$ kümesiyle kesişiyorsa $\mathbf{p}$'nin `omegaLimit atTop ϕ {p}` içinde olduğunu söyler. Burada her $t$ için $\varphi_t(\mathbf{p}) = \mathbf{p} \in n$ olur. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib
@@ -156,7 +156,7 @@ theorem fixed_mem_omegaLimit {α : Type*} [TopologicalSpace α]
 :::
 
 ::: solution exr:pbt-semistable
-1. $r = 1$ için $r' = 0$ olur, dolayısıyla birim çember bir periyodik yörüngedir. $0 < r < 1$ için $r' > 0$ olur ve $r$, $\le 1$ olan bir limite artar. Bu limit $r(1 - r)^2$ ifadesinin bir sıfırı olmalıdır, yani $1$'dir. $r_0 > 1$ için $r \ge r_0$ olduğu sürece $r' \ge r_0 (r_0 - 1)^2 > 0$ olur, dolayısıyla $r$ sınırsız artar.
+1. $r = 1$ için $r' = 0$ olur, dolayısıyla birim çember bir periyodik yörüngedir. $0 < r < 1$ için $r' > 0$ olur ve $r$ artarak $\le 1$ olan bir limite yakınsar. Bu limit $r(1 - r)^2$ ifadesinin bir sıfırı olmalıdır, yani $1$'dir. $r_0 > 1$ için $r \ge r_0$ olduğu sürece $r' \ge r_0 (r_0 - 1)^2 > 0$ olur, dolayısıyla $r$ sınırsız artar.
 2. Burada $h(r) = (1 - r)^2$ ve $h'(1) = 0$ olur, dolayısıyla @exr:pbt-multiplier gereğince $P'(1) = e^0 = 1$ çıkar. $2h + r h' = 2(1 - r)^2 - 2r(1 - r)$ diverjansı $r = 1$ üzerinde sıfır olur ve @eq:pbt-multiplier de $1$ verir.
 3. Bu bir limit çevrimdir, çünkü $\frac12 < r < 2$ halkası başka periyodik yörünge içermez. Çekici değildir, çünkü dışından başlayan çözümler her sınırlı kümeyi terk eder. İtici de değildir, çünkü içinden başlayan çözümler ona yaklaşır.
 :::
@@ -164,7 +164,7 @@ theorem fixed_mem_omegaLimit {α : Type*} [TopologicalSpace α]
 ::: solution exr:pbt-omega-intersection
 $T_s = \{ \varphi_t(\boldsymbol{\xi}) : t \ge s \}$ yazalım.
 
-1. $t_k \to \infty$ olmak üzere $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ ise her $s$ için bu noktaların sonlu sayıdası dışındakilerin hepsi $T_s$ içindedir, dolayısıyla $\mathbf{q} \in \overline{T_s}$ olur. Tersine, her $k$ tam sayısı için $\mathbf{q} \in \overline{T_k}$ ise $|\varphi_{t_k}(\boldsymbol{\xi}) - \mathbf{q}| < 1/k$ olan bir $t_k \ge k$ vardır, dolayısıyla $\mathbf{q} \in \omega(\boldsymbol{\xi})$ olur.
+1. $t_k \to \infty$ olmak üzere $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ ise her $s$ için bu noktaların sonlu tanesi dışındakilerin hepsi $T_s$ içindedir, dolayısıyla $\mathbf{q} \in \overline{T_s}$ olur. Tersine, her $k$ tam sayısı için $\mathbf{q} \in \overline{T_k}$ ise $|\varphi_{t_k}(\boldsymbol{\xi}) - \mathbf{q}| < 1/k$ olan bir $t_k \ge k$ vardır, dolayısıyla $\mathbf{q} \in \omega(\boldsymbol{\xi})$ olur.
 2. Kapalı kümelerin kesişimi kapalıdır.
 3. $\varphi_s(\boldsymbol{\xi})$ çözümünün kuyrukları $T_{s + s'}$, $s' \ge 0$, kümeleridir. Kuyruklar azaldığından $u \ge s$ üzerinden $T_u$ kapanışlarının kesişimi, $u \ge 0$ üzerinden alınan kesişime eşittir.
 4. $\boldsymbol{\xi}$ çözümü her $t \le 0$ için $K$ içinde kalıyorsa $\alpha(\boldsymbol{\xi})$, $K$'nin boş olmayan, kompakt, bağlantılı ve değişmez bir alt kümesidir ve $t \to -\infty$ iken $\operatorname{dist}(\varphi_t(\boldsymbol{\xi}), \alpha(\boldsymbol{\xi})) \to 0$ olur. $\mathbf{y}' = -\mathbf{f}(\mathbf{y})$ denkleminin $\boldsymbol{\xi}$'den başlayan çözümü $\mathbf{y}(t) = \varphi_{-t}(\boldsymbol{\xi})$ olur ve bu çözüm $t \ge 0$ için $K$ içinde kalır. Onun $\omega$-limit kümesi $\alpha(\boldsymbol{\xi})$'dir ve iki alanın yörüngeleri aynı kümelerdir, dolayısıyla $-\mathbf{f}$ için @thm:pbt-limit-set ifadeyi verir.
@@ -172,7 +172,7 @@ $T_s = \{ \varphi_t(\boldsymbol{\xi}) : t \ge s \}$ yazalım.
 
 ::: solution exr:pbt-encloses
 1. Herhangi bir $\boldsymbol{\xi} \in K$ alın. Çözümü $K$ içinde kalır ve $\omega(\boldsymbol{\xi}) \subseteq K$ denge noktası içermez, dolayısıyla @thm:pbt-poincare-bendixson gereğince bir $\Gamma$ periyodik yörüngesidir.
-2. @thm:phpl-orbit-encloses gereğince $\Gamma$'nın içi, $K$ dışında kalan bir denge noktası içerir. $\{ r > b \}$ kümesi bağlantılı, sınırsız ve $\Gamma$ ile ayrıktır, dolayısıyla $\Gamma$'nın dışında yer alır. Yani denge noktası $r < a$ dairesindedir. Bu daire bağlantılıdır, $\Gamma$ ile ayrıktır ve $\Gamma$'nın içiyle kesişir, dolayısıyla $\Gamma$'nın içinde yer alır.
+2. @thm:phpl-orbit-encloses gereğince $\Gamma$'nın içi, $K$ dışında kalan bir denge noktası içerir. $\{ r > b \}$ kümesi bağlantılı, sınırsız ve $\Gamma$ ile ayrıktır, dolayısıyla $\Gamma$'nın dışında yer alır. Yani denge noktası $r < a$ diskindedir. Bu disk bağlantılıdır, $\Gamma$ ile ayrıktır ve $\Gamma$'nın içiyle kesişir, dolayısıyla $\Gamma$'nın içinde yer alır.
 3. $a'$ sayısını $a$'nın biraz altında, $b'$ sayısını $b$'nin biraz üstünde, diverjans $D = \{ a' < r < b' \}$ halkasında hâlâ negatif olacak biçimde seçin. $B = 1$ ile @exr:phpl-dulac-annulus gereğince $D$ en çok bir kapalı yörünge içerir. Madde 1 bir tane verir.
 :::
 

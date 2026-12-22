@@ -42,7 +42,7 @@ $\boldsymbol{\xi} \in \Omega$ ve $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$ o
 $\mathbf{q} \in \omega(\boldsymbol{\xi})$ olsun ve $\mathbf{x}(t_k) \to \mathbf{q}$ olsun. $\Omega$ kapalı olduğundan $\mathbf{q} \in \Omega$ olur ve süreklilikten $V(\mathbf{q}) = \lim v(t_k) = L$ elde edilir. Yani $\omega(\boldsymbol{\xi})$ üzerinde $V = L$ olur. @lem:lyap-limit-set gereğince her $s$ için $\varphi_s(\mathbf{q}) \in \omega(\boldsymbol{\xi})$, bu yüzden her $s$ için $V(\varphi_s(\mathbf{q})) = L$. Bu sabitin $s = 0$'daki türevi @eq:lyap-chain gereğince $\dot V(\mathbf{q}) = 0$'dır, yani $\mathbf{q} \in E$. Böylece $\omega(\boldsymbol{\xi})$, $E$'nin değişmez bir alt kümesidir ve $\omega(\boldsymbol{\xi}) \subseteq M$. @lem:lyap-limit-set gereğince $\mathbf{x}(t)$'den $\omega(\boldsymbol{\xi})$'ye olan uzaklık $0$'a yakınsar, daha büyük olan $M$ kümesine olan uzaklık da öyle.
 :::
 
-Teorem $V$'nin işaretinden hiçbir şey istemez ve $V$'nin herhangi bir yerde minimumu olması gerekmez. $\Omega$ kümesi çoğu zaman bir $\{ V \le c \}$ alt düzey kümesidir. Kompakt olduğunda bu küme, @prop:lyap-sublevel ispatının ilk kısmı gereğince pozitif değişmezdir. Kararlılık için teoremi bu biçimde kullanırız.
+Teorem $V$'nin işareti hakkında hiçbir koşul koymaz ve $V$'nin herhangi bir yerde minimumu olması gerekmez. $\Omega$ kümesi çoğu zaman bir $\{ V \le c \}$ alt düzey kümesidir. Kompakt olduğunda bu küme, @prop:lyap-sublevel ispatının ilk kısmı gereğince pozitif değişmezdir. Kararlılık için teoremi bu biçimde kullanırız.
 
 ::: corollary cor:lyap-lasalle-asymptotic (Kesin fonksiyon olmadan asimptotik kararlılık)
 $\mathbf{p}$ bir denge noktası olsun ve $V \colon U \to \mathbb{R}$, $\mathbf{p}$ noktasında bir Lyapunov fonksiyonu olsun. $Z = \{ \mathbf{x} \in U : \dot V(\mathbf{x}) = 0 \}$ kümesinde $\{ \mathbf{p} \}$ dışında hiçbir yörünge bulunmasın. O zaman $\mathbf{p}$ asimptotik kararlıdır.
@@ -77,7 +77,7 @@ $V = (x_1^2 + x_2^2 - 1)^2$ ve $\dot V = -4 x_2^2 (1 - r^2)^2$ ile @eq:lyap-lasa
 :::
 
 ::: check chk:lyap-lasalle
-1. $x_1' = x_2$, $x_2' = -x_1$ ve $V = x_1^2 + x_2^2$ için $V \le 1$ dairesinde $E$ ve $M$ kümelerini bulun. @thm:lyap-lasalle ne söylüyor?
+1. $x_1' = x_2$, $x_2' = -x_1$ ve $V = x_1^2 + x_2^2$ için $V \le 1$ diskinde $E$ ve $M$ kümelerini bulun. @thm:lyap-lasalle ne söylüyor?
 2. $x_1' = -x_1$, $x_2' = -2 x_2$ sisteminin herhangi bir $\boldsymbol{\xi}$ noktasından geçen çözümü için $\omega(\boldsymbol{\xi})$ kümesini bulun.
 3. Sönümlü yay $x_1' = x_2$, $x_2' = -x_1 - x_2$ ve $V = x_1^2 + x_2^2$ için $Z$ kümesini bulun ve @cor:lyap-lasalle-asymptotic koşulunu kontrol edin.
 :::

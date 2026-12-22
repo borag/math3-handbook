@@ -88,14 +88,14 @@ Bunu $(0, \infty)$ üzerinde $t^2 y'' + t y' + (t^2 - \nu^2) y = 0$ Bessel denkl
 $p$ ve $q$ fonksiyonları sürekli ve $T$ periyotlu olsun.
 
 1. $y'' + p y' + q y = 0$ denkleminin Floquet çarpanlarının çarpımının $\exp\big(-\int_0^T p\big)$ olduğunu gösterin. $\int_0^T p < 0$ ise denklemin sınırsız bir çözümü bulunduğu sonucunu çıkarın.
-2. $y = e^{-\gamma t} u$ dönüşümünün, sönümlü Mathieu denklemi $y'' + 2\gamma y' + (a - 2q \cos 2t) y = 0$ denklemini, $a$ yerine $a - \gamma^2$ alınmış Mathieu denklemine ($u$ için) çevirdiğini gösterin. Sönümlü denklemin Floquet çarpanlarını Mathieu denkleminin çarpanlarıyla ifade edin ve bütün çözümlerin $0$'a yakınsaması için koşulu bulun.
+2. $y = e^{-\gamma t} u$ dönüşümünün, sönümlü $y'' + 2\gamma y' + (a - 2q \cos 2t) y = 0$ Mathieu denklemini, $a$ yerine $a - \gamma^2$ alınmış Mathieu denklemine ($u$ için) çevirdiğini gösterin. Sönümlü denklemin Floquet çarpanlarını Mathieu denkleminin çarpanlarıyla ifade edin ve bütün çözümlerin $0$'a yakınsaması için koşulu bulun.
 :::
 
 ::: exercise exr:lvar-floquet-paper {level=4 source=floquet1883}
 Floquet, katsayıları $T$ periyotlu olan $n$. mertebeden tek bir denklemi ve bir periyodun bir temel çözüm sistemine uyguladığı doğrusal dönüşümü inceledi.
 
 1. $\det(M - \rho I) = 0$ denkleminin her $\rho$ kökü için $y(t + T) = \rho \, y(t)$ koşulunu sağlayan bir çözüm bulunduğunu ve $n$ kök birbirinden farklıysa her çözümün böyle $n$ çözümün toplamı olduğunu gösterin.
-2. $\rho = e^{\mu T}$, yalnızca bir özvektörü olan bir çift kök olsun. $y_1(t + T) = \rho y_1(t)$ ve $y_2(t + T) = \rho y_2(t) + y_1(t)$ koşullarını sağlayan $y_1$, $y_2$ çözümlerinin bulunduğunu ve $T$ periyotlu $p_1$, $p_2$ fonksiyonlarıyla $y_1 = e^{\mu t} p_1(t)$ ve $y_2 = e^{\mu t} \big( p_2(t) + \frac{t}{\rho T} p_1(t) \big)$ olduğunu gösterin.
+2. $\rho = e^{\mu T}$, yalnızca bir özvektörü olan bir çift katlı kök olsun. $y_1(t + T) = \rho y_1(t)$ ve $y_2(t + T) = \rho y_2(t) + y_1(t)$ koşullarını sağlayan $y_1$, $y_2$ çözümlerinin bulunduğunu ve $T$ periyotlu $p_1$, $p_2$ fonksiyonlarıyla $y_1 = e^{\mu t} p_1(t)$ ve $y_2 = e^{\mu t} \big( p_2(t) + \frac{t}{\rho T} p_1(t) \big)$ olduğunu gösterin.
 :::
 
 ::: exercise exr:lvar-hill-paper {level=4 source=hill1886}

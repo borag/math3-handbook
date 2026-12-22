@@ -56,7 +56,7 @@ $[0, 1]$ üzerinde $y(0) = 0$ ve $y'(1) + y(1) = 0$ ile $-((1 + t) y')' + t y = 
 
 Birinci özfonksiyonun $(a, b)$ içinde sıfırı yoktur, diğer her özfonksiyonun en az bir sıfırı vardır. Bu, en düşük özdeğer için bir test verir: $\lambda$ için $(a, b)$ içinde sıfırı olmayan bir özfonksiyon varsa $\lambda = \lambda_1$ olur. $q \ge 0$, $\alpha \in [0, \frac{\pi}{2}]$ ve $\beta \in [\frac{\pi}{2}, \pi]$ olan problemlerde, @exr:strm-lower-bound alıştırmasının gösterdiği gibi, bütün özdeğerler en az $0$'dır. Salınım teoremiyle birlikte bu, özdeğerlerin doğru üzerinde nerede olduğunu söyler.
 
-Ardışık özfonksiyonların sıfırları sırayla gelir: $y_k$'nin iki ardışık sıfırı arasında $y_{k + 1}$'in bir sıfırı bulunur. Dirichlet koşullarında $a$ ve $b$ uçları burada sıfır sayılır. Bu, @thm:strm-comparison teoreminden çıkar, çünkü $y_{k+1}$ daha büyük $\lambda_{k+1} w - q$ katsayılı denklemi çözer. Ayrıntıları @exr:strm-interlace-modes ister ve örüntüyü @fig:strm-eigenfunctions içindeki resim gösterir.
+Ardışık özfonksiyonların sıfırları iç içe geçer: $y_k$'nin iki ardışık sıfırı arasında $y_{k + 1}$'in bir sıfırı bulunur. Dirichlet koşullarında $a$ ve $b$ uçları burada sıfır sayılır. Bu, @thm:strm-comparison teoreminden çıkar, çünkü $y_{k+1}$ daha büyük $\lambda_{k+1} w - q$ katsayılı denklemi çözer. Ayrıntıları @exr:strm-interlace-modes ister ve örüntüyü @fig:strm-eigenfunctions içindeki resim gösterir.
 
 ::: check chk:strm-oscillation
 1. Halka probleminin beşinci özfonksiyonunun $(0, 1)$ içinde kaç sıfırı vardır?

@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dep-one-step
-1. Mertebe $2$'dir. @eq:dep-global-error ile sınır $10^2 = 100$ çarpanı kadar küçülür.
+1. Mertebe $2$'dir. @eq:dep-global-error ile sınır $10^2 = 100$ ile bölünür.
 2. $p = 1$, $C = 2$ ve $\Lambda = 2$ için @eq:dep-global-error sınırı $\frac{2h}{2}(e^2 - 1) = (e^2 - 1)h \approx 6.4h$ olur.
 3. $n$, $2n$ ve $4n$ adımlı çalıştırmaların son değerlerini karşılaştırır. Hata yaklaşık $\mathbf{C}h^p$ ise iki farkın oranı $2^p$ olur ve kesin çözüm sadeleşir.
 :::
@@ -69,7 +69,7 @@ $x(t) = \xi/(1 - t\xi)$ çözümü boyunca varyasyonel denklem $X' = 2x(t) X = \
 ::: solution exr:dep-divergence
 1. $\operatorname{div} = \partial y/\partial x + \partial(-x^3)/\partial y = 0$. Akış, her $x'' = g(x)$ denkleminde olduğu gibi alanı korur.
 2. $\operatorname{div} = (1 - y) + (-1 + x) = x - y$. Bu $0$ değildir, dolayısıyla akış alanı korumaz: $x > y$ olan noktalar yakınında alanlar büyür, $x < y$ olan noktalar yakınında küçülür.
-3. $\operatorname{div} = -1 - 2 = -3$. Alanlar $e^{-3t}$ çarpanı kadar küçülür.
+3. $\operatorname{div} = -1 - 2 = -3$. Alanlar $e^{-3t}$ çarpanıyla küçülür.
 :::
 
 ::: solution exr:dep-linear-lambda
@@ -106,7 +106,7 @@ $\Phi(t, y, h) = \tfrac12\big(-y - (y - hy)\big) = -y(1 - \tfrac12 h)$ olduğund
 :::
 
 ::: solution exr:dep-damped
-$x' = v$, $v' = -kx - cv$ sisteminin matrisi $\begin{bmatrix} 0 & 1 \\ -k & -c \end{bmatrix}$ olup izi $-c$'dir. @eq:dep-det-exp ile $\det D\varphi_t = e^{-ct}$ bulunur. Daire, her $k$ için $t = 4$ anında $e^{-0.5 \cdot 4} = e^{-2} \approx 0.135$ alana sahiptir. $k$ yay sabiti görüntünün biçimini değiştirir, alanını değiştirmez.
+$x' = v$, $v' = -kx - cv$ sisteminin matrisi $\begin{bmatrix} 0 & 1 \\ -k & -c \end{bmatrix}$ olup izi $-c$'dir. @eq:dep-det-exp ile $\det D\varphi_t = e^{-ct}$ bulunur. Disk, her $k$ için $t = 4$ anında $e^{-0.5 \cdot 4} = e^{-2} \approx 0.135$ alana sahiptir. $k$ yay sabiti görüntünün biçimini değiştirir, alanını değiştirmez.
 :::
 
 ::: solution exr:dep-second-variation
@@ -118,7 +118,7 @@ $x' = v$, $v' = -kx - cv$ sisteminin matrisi $\begin{bmatrix} 0 & 1 \\ -k & -c \
 :::
 
 ::: solution exr:dep-lean
-İlk önerme, $\delta = 1$, $K = 2$ ve $\varepsilon = 0$ ile Mathlib sınırıdır. `gronwallBound_ε0` sınırı $e^{2x}$ olarak hesaplar. İkincisi, $c_k = h$ ve $b_k = C$ sabit dizileriyle `discrete_gronwall` teoremini uygular. Dosya Mathlib'e karşı kontrol edildi.
+İlk önerme, $\delta = 1$, $K = 2$ ve $\varepsilon = 0$ ile Mathlib sınırıdır. `gronwallBound_ε0` sınırı $e^{2x}$ olarak hesaplar. İkincisi, $c_k = h$ ve $b_k = C$ sabit dizileriyle `discrete_gronwall` teoremini uygular. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 open Set Real
@@ -158,7 +158,7 @@ ve $1 + h_k \Lambda \le e^{h_k \Lambda}$ eşitsizliği iddiayı $k + 1$ için ve
 ::: solution exr:dep-gronwall-paper
 $M > 0$ için, $C = 0$, $L = M$ ve $\varepsilon = A$ ile @cor:dep-gronwall-affine sonucu şunu verir:
 $$ z(x) \le \frac{A}{M}\big(e^{M(x - x_0)} - 1\big) . $$
-$s \ge 0$ için $e^{s} - 1 = \int_0^s e^r \, dr \le s e^s$ olduğundan bu değer en çok $A (x - x_0) e^{M(x - x_0)} \le A h e^{Mh}$ olur; lemma budur. $M = 0$ için varsayım doğrudan $z(x) \le A(x - x_0) \le Ah$ verir. Sonucun verdiği sınır, $x = x_0 + h$ noktasında $(1 - e^{-Mh})/(Mh) < 1$ çarpanı kadar daha iyidir.
+$s \ge 0$ için $e^{s} - 1 = \int_0^s e^r \, dr \le s e^s$ olduğundan bu değer en çok $A (x - x_0) e^{M(x - x_0)} \le A h e^{Mh}$ olur; lemma budur. $M = 0$ için varsayım doğrudan $z(x) \le A(x - x_0) \le Ah$ verir. Sonucun verdiği sınır daha iyidir: $x = x_0 + h$ noktasında lemmanın sınırının $(1 - e^{-Mh})/(Mh) < 1$ katıdır.
 
 Bir parametre için $\mathbf{q} = (\mathbf{x}(t; \mu + \Delta\mu) - \mathbf{x}(t; \mu))/\Delta\mu$ olsun ve $\mathbf{z}$, @eq:dep-parameter-variational denklemini çözsün. İntegral denklemleri, @thm:dep-differentiable teoreminin ispatındaki Adım 1'de olduğu gibi, $\Delta\mu$ küçükken küçük olan bir terimle birbirinden ayrılır. Böylece $z = \lVert \mathbf{q} - \mathbf{z} \rVert$, küçük bir $A$ ile lemmanın varsayımını sağlar ve lemma onu tüm aralıkta küçük yapar. Dolayısıyla parametreye göre türev vardır ve varyasyonel denklemi çözer.
 :::

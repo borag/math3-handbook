@@ -33,7 +33,7 @@ $$ \theta' = \frac{\cos^2\theta}{p} + Q \sin^2\theta , \qquad \rho' = \Big( \fra
 2. Böyle bir noktada $\theta' = 1 / p > 0$ olur. Yani $\theta$ her $j \pi$ düzeyini yukarı doğru geçer ve bir kez üstüne çıktıktan sonra üstünde kalır.
 3. $\cos\alpha \, y(a) - \sin\alpha \, p(a) y'(a) = 0$ sınır koşulu $\rho \sin(\theta(a) - \alpha) = 0$ biçiminde okunur, yani $\theta(a) \equiv \alpha \pmod{\pi}$. Aynı biçimde $b$'deki koşul $\theta(b) \equiv \beta \pmod{\pi}$ olur.
 
-Problem için başlangıç açısını $\theta(a) = \alpha \in [0, \pi)$ olarak sabitleriz ve $Q = \lambda w - q$ için @eq:strm-pruefer denkleminin çözümüne $\theta(t, \lambda)$ deriz. $y(a) = \sin\alpha$ ve $p(a) y'(a) = \cos\alpha$ olan denklem çözümü $a$'daki koşulu sağlar ve $\theta(\cdot, \lambda)$ onun açısıdır. İkinci olguya göre $t > a$ için $\theta(t, \lambda) > 0$: $\alpha > 0$ ise açı $0$ düzeyine hiç inemez, $\alpha = 0$ ise hemen yükselir. Bu yüzden $\lambda$'nın bir özdeğer olması için gerek ve yeter koşul şudur:
+Problem için başlangıç açısını $\theta(a) = \alpha \in [0, \pi)$ olarak sabitleriz ve $Q = \lambda w - q$ için @eq:strm-pruefer denkleminin çözümüne $\theta(t, \lambda)$ deriz. Denklemin $y(a) = \sin\alpha$ ve $p(a) y'(a) = \cos\alpha$ olan $y$ çözümü $a$'daki koşulu sağlar ve $\theta(\cdot, \lambda)$ onun açısıdır. İkinci olguya göre $t > a$ için $\theta(t, \lambda) > 0$: $\alpha > 0$ ise açı $0$ düzeyine hiç inemez, $\alpha = 0$ ise hemen yükselir. Bu yüzden $\lambda$, ancak ve ancak şu eşitlik sağlanırsa bir özdeğerdir:
 $$ \theta(b, \lambda) = \beta + j \pi \quad \text{şu koşulu sağlayan bir tam sayı için: } j \ge 0 . $$ {#eq:strm-eigen-angle}
 $\beta$'yı $(0, \pi]$ içinde almamızın nedeni budur: o zaman $j \ge 0$ için $\beta + j\pi$, $(0, \infty)$ içinde $\equiv \beta \pmod \pi$ olan bütün değerleri tarar.
 
@@ -55,7 +55,7 @@ $$ \lim_{\lambda \to -\infty} \theta(b, \lambda) = 0 , \qquad \lim_{\lambda \to 
 :::
 
 ::: proof
-$\lambda$, @eq:strm-pruefer denkleminin sağ tarafına sürekli girdiği için süreklilik @prop:dep-parameters önermesinden gelir. $\lambda_1 < \lambda_2$ için @eq:strm-pruefer denkleminin sağ tarafları $f_1$ ve $f_2$, $(\lambda_2 - \lambda_1) w \sin^2\theta \ge 0$ kadar farklıdır, bu yüzden $\theta_i = \theta(\cdot, \lambda_i)$ olmak üzere @lem:strm-angle-comparison lemması gereğince $\theta_1 \le \theta_2$ olur. Kesinlik için $d = \theta_2 - \theta_1 \ge 0$ olsun ve $K$, $f_2$'nin $\theta$'ya göre türevinin sınırı olsun. O zaman şu eşitsizlik geçerlidir:
+$\lambda$, @eq:strm-pruefer denkleminin sağ tarafına sürekli girdiği için süreklilik @prop:dep-parameters önermesinden gelir. $\lambda_1 < \lambda_2$ için @eq:strm-pruefer denkleminin sağ tarafları $f_1$ ve $f_2$, $(\lambda_2 - \lambda_1) w \sin^2\theta \ge 0$ kadar farklıdır, bu yüzden $\theta_i = \theta(\cdot, \lambda_i)$ olmak üzere @lem:strm-angle-comparison lemması gereğince $\theta_1 \le \theta_2$ olur. Artışın kesin olduğunu göstermek için $d = \theta_2 - \theta_1 \ge 0$ olsun ve $K$, $f_2$'nin $\theta$'ya göre türevinin sınırı olsun. O zaman şu eşitsizlik geçerlidir:
 $$ d' = \big( f_2(t, \theta_2) - f_2(t, \theta_1) \big) + (\lambda_2 - \lambda_1) w \sin^2 \theta_1 \ge -K d + (\lambda_2 - \lambda_1) w \sin^2\theta_1 , $$
 Buradan $(e^{K t} d)' \ge (\lambda_2 - \lambda_1) e^{K t} w \sin^2\theta_1$ çıkar. Sağ taraf süreklidir, negatif değildir ve yalnızca $\theta_1$'in $\pi$'nin bir katı olduğu yerde $0$'dır; yukarıdaki ikinci olguya göre bu yalnızca yalıtılmış noktalarda olur. $a$'dan başlayarak integral alınınca $e^{K b} d(b) > 0$ bulunur.
 

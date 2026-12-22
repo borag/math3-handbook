@@ -38,7 +38,7 @@ ve $c(\theta) = 1 - \frac12 \sin^2 2\theta$, $[\frac12, 1]$ aralığında kalır
 $$ \theta' = 1 + \tfrac14 r^2 \sin 4\theta \ge 1 - \tfrac14 r^2 . $$
 $r = \frac12$ çemberinde $r' = \frac12 (1 - \frac14 c) > 0$ bulunur. $r = \frac32$ çemberinde ise $\frac94 c \ge \frac98$ olduğundan $r' = \frac32 (1 - \frac94 c) < 0$ bulunur. Yani alan, her iki çemberde de $K = \{ \frac12 \le r \le \frac32 \}$ kapalı halkasının içine kesin olarak bakar ve @lem:pbt-boundary gereğince $K$ bir tuzak bölgesidir. $K$ içinde $\theta' \ge 1 - \frac{9}{16} > 0$ olduğundan $K$ hiçbir denge noktası içermez. Her $\boldsymbol{\xi} \in K$ için $\omega(\boldsymbol{\xi})$ limit kümesi $K$ içindedir ve @thm:pbt-poincare-bendixson bunun bir periyodik yörünge olduğunu gösterir.
 
-Yalnızca bir tane vardır. Bir periyodik yörüngenin yarıçapının en küçük olduğu noktada $r' = 0$ olur, dolayısıyla $r^2 c(\theta) = 1$ ve $r \ge 1$ bulunur. En büyük olduğu noktada da $r^2 c(\theta) = 1$ olur ve $r \le \sqrt 2$ bulunur. Böylece $K$ içindeki her periyodik yörünge, diverjansı $2 - 3r^2$ olan ve negatif olduğu $D = \{ 0.9 < r < 1.5 \}$ halkasında yer alır. $B = 1$ Dulac fonksiyonuyla @exr:phpl-dulac-annulus gereğince $D$ halkası en çok bir kapalı yörünge içerir. Hesaplanan çevrimin periyodu $6.8513$'tür ve $|x| = 1.1470$ değerine ulaşır.
+Yalnızca bir tane vardır. Bir periyodik yörüngenin yarıçapının en küçük olduğu noktada $r' = 0$ olur, dolayısıyla $r^2 c(\theta) = 1$ ve $r \ge 1$ bulunur. En büyük olduğu noktada da $r^2 c(\theta) = 1$ olur ve $r \le \sqrt 2$ bulunur. Böylece $K$ içindeki her periyodik yörünge, $2 - 3r^2$ diverjansının negatif olduğu $D = \{ 0.9 < r < 1.5 \}$ halkasında yer alır. $B = 1$ Dulac fonksiyonuyla @exr:phpl-dulac-annulus gereğince $D$ halkası en çok bir kapalı yörünge içerir. Hesaplanan çevrimin periyodu $6.8513$'tür ve $|x| = 1.1470$ değerine ulaşır.
 :::
 
 ## İten denge noktaları
@@ -46,7 +46,7 @@ Yalnızca bir tane vardır. Bir periyodik yörüngenin yarıçapının en küç�
 Hiçbir limit kümesi onları içeremediği sürece, bir tuzak bölgesi denge noktaları içerebilir.
 
 ::: theorem thm:pbt-trapping (Bir tuzak bölgesinde çevrim)
-$K$, denge noktası olmayan bir nokta içeren bir tuzak bölgesi olsun ve $K$ içindeki her denge noktası itici olsun: Jacobi matrisinin iki özdeğerinin de reel kısmı pozitif olsun. O zaman $K$ bir periyodik yörünge içerir.
+$K$, denge noktası olmayan bir nokta içeren bir tuzak bölgesi olsun ve $K$ içindeki her denge noktası itici olsun: Jacobi matrisinin iki özdeğerinin de gerçek kısmı pozitif olsun. O zaman $K$ bir periyodik yörünge içerir.
 :::
 
 ::: proof
@@ -55,7 +55,7 @@ $$ |\boldsymbol{\xi} - \mathbf{p}| = |\varphi_{-t_k}(\varphi_{t_k}(\boldsymbol{\
 Bu durumda $\boldsymbol{\xi} = \mathbf{p}$ olur, bu bir çelişkidir. Dolayısıyla $\omega(\boldsymbol{\xi})$ hiçbir denge noktası içermez ve @thm:pbt-poincare-bendixson gereğince $K$ içinde bir periyodik yörüngedir.
 :::
 
-Düzlemde, $2 \times 2$ bir matrisin iki özdeğerinin de reel kısmı, ancak ve ancak izi ve determinantı pozitif olduğunda pozitiftir (@sec:lsys-planar). Teorem, kaç periyodik yörünge olduğu hakkında bir şey söylemez. @thm:phpl-orbit-encloses gereğince her biri bir denge noktasını çevreler.
+Düzlemde, $2 \times 2$ bir matrisin iki özdeğerinin de gerçek kısmı, ancak ve ancak izi ve determinantı pozitif olduğunda pozitiftir (@sec:lsys-planar). Teorem, kaç periyodik yörünge olduğu hakkında bir şey söylemez. @thm:phpl-orbit-encloses gereğince her biri bir denge noktasını çevreler.
 
 ::: example ex:pbt-glycolysis (Glikolizde salınımlar)
 Sel'kov'un, bir hücrede şekerin parçalanması olan glikolizin bir adımı için modeli şudur:
@@ -129,7 +129,7 @@ Liénard düzleminde $\mu = 1$ ve $\alpha = 4$ için @prop:pbt-van-der-pol ispat
 $\alpha \mapsto \beta$ dönüşümü, ispata ikinci bir bakış sağlar. Küçük $\alpha$ için yarım yörünge, $dE/dt = -x F(x) > 0$ olan $|x| < \sqrt 3$ şeridinde kalır, dolayısıyla $\beta > \alpha$ olur. Büyük $\alpha$ için ispat $\beta < \alpha$ verir. Dönüşüm süreklidir, bu yüzden bir $\alpha^*$ sabit noktası vardır ve $(0, \alpha^*)$ noktasından başlayan yarım yörünge, ayna görüntüsüyle birlikte kapalı bir yörüngedir. İspat yalnızca varlığı verir. Teklik, bu dönüşümün daha ince bir incelemesini ister ve @sec:pbt-poincare-map sonucu belirtir.
 
 ::: check chk:pbt-trapping
-1. $r \le 2$ kapalı dairesi @eq:pbt-polar için bir tuzak bölgesi midir? @thm:pbt-trapping teoreminin varsayımlarını sağlar mı?
+1. $r \le 2$ kapalı diski @eq:pbt-polar için bir tuzak bölgesi midir? @thm:pbt-trapping teoreminin varsayımlarını sağlar mı?
 2. @ex:pbt-annulus örneğindeki halka için, @thm:pbt-trapping kullanılmadan @thm:pbt-poincare-bendixson neden doğrudan uygulanır?
 3. $\mu = 1$ için Liénard düzleminde $(2, 0)$ noktasında $dE/dt$ değerini hesaplayın. Enerji artıyor mu?
 :::

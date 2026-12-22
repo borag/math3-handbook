@@ -102,7 +102,7 @@ Böylece $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$ olur. @prop:dep-discrete-g
 ::: lean thm:dep-global-error
 :::
 
-Başlangıç kesin olduğunda, $p$ mertebeden bir yöntemin sabit bir aralıkta global hatası en çok bir sabit çarpı $h^p$ kadardır. Adımı yarıya indirmek hatayı yaklaşık $2^p$ kat azaltır. Sabit, @thm:dep-continuous içindeki gibi $e^{\Lambda (T - t_0)}$ çarpanını içerir ve uzun bir aralıkta çok büyük olabilir.
+Başlangıç kesin olduğunda, $p$ mertebeden bir yöntemin sabit bir aralıkta global hatası en çok bir sabit çarpı $h^p$ kadardır. Adımı yarıya indirmek hatayı yaklaşık $2^p$ ile böler. Sabit, @thm:dep-continuous içindeki gibi $e^{\Lambda (T - t_0)}$ çarpanını içerir ve uzun bir aralıkta çok büyük olabilir.
 
 Global Lipschitz koşulu çoğu denklem için fazla güçlüdür, ama @lem:dep-near ispatı bunu ortadan kaldırır. $\mathbf{x}$'in grafiğinin etrafında $r$ yarıçaplı kompakt bir tüp ve onun üzerinde $\boldsymbol{\Phi}$ için bir $\Lambda$ sabiti alın. $\mathbf{y}_k$ noktaları tüpte kaldığı sürece ispat @eq:dep-global-error eşitsizliğini verir. Küçük $h$ için bu sınır $r$'den küçüktür, bu yüzden tümevarımla bütün noktalar tüpte kalır.
 

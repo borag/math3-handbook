@@ -55,7 +55,7 @@ $P'(0)$ sayısı $\mathbf{p}$ ya da $L$ seçimine bağlı değildir, çünkü @e
 
 ## Liénard teoremi
 
-Liénard 1928'de, van der Pol çevrimini de içeren bir denklem sınıfı için bu çevrimin tek olduğunu ispatladı. Sonucu ifade ediyoruz; [@hirsch2013, Bölüm 12], @sec:pbt-trapping kısmındaki $\alpha \mapsto \beta$ dönüşümünü @prop:pbt-van-der-pol önermesindeki gibi enerji tahminleriyle inceleyen bir ispat verir.
+Liénard 1928'de, van der Pol denklemini de içeren bir denklem sınıfı için çevrimin tek olduğunu ispatladı. Sonucu ifade ediyoruz; [@hirsch2013, Bölüm 12], @sec:pbt-trapping kısmındaki $\alpha \mapsto \beta$ dönüşümünü @prop:pbt-van-der-pol önermesindeki gibi enerji tahminleriyle inceleyen bir ispat verir.
 
 ::: proposition prop:pbt-lienard (Liénard teoremi)
 $x'' + g(x) x' + h(x) = 0$ denklemini ele alın. Burada $g$ ve $h$, $\mathbb{R}$ üzerinde $C^1$ sınıfındandır, $h$ tek fonksiyondur ve $x > 0$ için $h(x) > 0$ olur, $g$ ise çift fonksiyondur. $G(x) = \int_0^x g$ olsun ve $G$'nin tek bir pozitif sıfırı $a$ olduğunu, $(0, a)$ üzerinde $G < 0$ olduğunu, $(a, \infty)$ üzerinde $G$'nin pozitif ve artan olduğunu ve $G(x) \to \infty$ olduğunu varsayın. O zaman sistemin tek bir periyodik yörüngesi vardır ve bu yörünge, $\mathbf{0}$ denge noktası dışındaki her yörüngeyi çeker.

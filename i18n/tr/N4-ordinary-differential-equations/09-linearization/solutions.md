@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:lzn-stable-manifold
 1. Her çözüm $\mathbf{0}$'a yakınsar, yani $W^s(\mathbf{0}) = \mathbb{R}^2$. $\mathbf{0}$ dışındaki her çözüm $t \to -\infty$ iken sınırsızdır, yani $W^u(\mathbf{0}) = \{ \mathbf{0} \}$.
-2. @sec:lzn-hartman-grobman kısmındaki çözüm formülüne göre yalnızca $y_0 = -x_0^2/3$ olanlar.
+2. @sec:lzn-hartman-grobman kısmındaki çözüm formülüne göre tam olarak $y_0 = -x_0^2/3$ olanlar.
 3. $\mathbf{f}$'nin kararlı manifoldu, $-\mathbf{f}$'nin kararsız manifoldudur. $\mathbf{f}$ için ileri zamanda, kararlı manifoldun yakınındaki çözümler ondan uzaklaşır, bu yüzden küçük bir hata büyür. $-\mathbf{f}$ için ileri zamanda ise ona doğru hareket ederler, bu yüzden hata küçük kalır.
 :::
 
@@ -121,7 +121,7 @@ $x_0 = 0$ için bu $\operatorname{diag}(e^{-t}, e^t) = e^{tA}$ olur. $(1, 0)$ no
 :::
 
 ::: solution exr:lzn-lean
-İlk teorem türevi parçalardan kurar: birinci bileşen için `hasFDerivAt_snd`, ikinci bileşen için `Real.hasDerivAt_sin` ve `hasFDerivAt_fst` ile zincir kuralı `HasDerivAt.comp_hasFDerivAt`; burada $\cos 0 = 1$ çarpanı ortadan kaldırır. `HasFDerivAt.prodMk` iki bileşeni bir araya getirir. İkinci teorem `fderiv` ifadesini `HasFDerivAt.fderiv` ve `simp` ile hesaplar. Dosya Mathlib'e karşı kontrol edildi.
+İlk teorem türevi parçalardan kurar: birinci bileşen için `hasFDerivAt_snd`, ikinci bileşen için `Real.hasDerivAt_sin` ve `hasFDerivAt_fst` ile zincir kuralı `HasDerivAt.comp_hasFDerivAt`; burada $\cos 0 = 1$ çarpanı ortadan kaldırır. `HasFDerivAt.prodMk` iki bileşeni bir araya getirir. İkinci teorem `fderiv` ifadesini `HasFDerivAt.fderiv` ve `simp` ile hesaplar. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 open ContinuousLinearMap
@@ -154,7 +154,7 @@ $$ A^\mathsf{T} P + P A = \int_0^\infty \frac{d}{dt} \big( e^{tA^\mathsf{T}} e^{
 ::: solution exr:lzn-unstable-not-stable
 $E_+$, gerçek kısmı pozitif olan özdeğerlerin genelleştirilmiş özuzaylarının toplamı, $E_-$ ise diğerlerinin toplamı olsun; bunlar $A$ altında değişmez gerçek alt uzaylardır ve $\mathbb{R}^n = E_+ \oplus E_-$ (@thm:jor-decomposition). $\beta > 0$ en küçük pozitif gerçek kısım olsun. @lem:lzn-adapted, $E_+$ üzerinde $-A$'ya ve $E_-$ üzerinde $A$'ya uygulandığında, $E_+$ üzerinde $(A\mathbf{u}, \mathbf{u})_* \ge \frac34 \beta |\mathbf{u}|_*^2$ ve $E_-$ üzerinde $(A\mathbf{v}, \mathbf{v})_* \le \frac14 \beta |\mathbf{v}|_*^2$ olan iç çarpımlar verir. $\mathbb{R}^n$ üzerinde $|\mathbf{u} + \mathbf{v}|_*^2 = |\mathbf{u}|_*^2 + |\mathbf{v}|_*^2$ eşitliğini kullanın. $\mathbf{y} = \mathbf{x} - \mathbf{p} = \mathbf{u} + \mathbf{v}$ yazın ve $|\mathbf{y}|_* \le \delta$ için $\mathbf{r}(\mathbf{y})$'nin bileşenlerinin $|\cdot|_* \le \frac{\beta}{8} |\mathbf{y}|_*$ olacağı şekilde $\delta$ seçin. $V = |\mathbf{u}|_*^2 - |\mathbf{v}|_*^2$ için
 $$ V' \ge \tfrac32 \beta |\mathbf{u}|_*^2 - \tfrac12 \beta |\mathbf{v}|_*^2 - \tfrac{\beta}{2} |\mathbf{y}|_*^2 = \beta |\mathbf{u}|_*^2 - \beta |\mathbf{v}|_*^2 = \beta V $$
-olur ve bu, $|\mathbf{y}|_* \le \delta$ olduğu sürece geçerlidir. Keyfi küçük bir $\mathbf{y}_0 \in E_+$ başlangıcı alın. O zaman başlangıçta $V > 0$ olur ve $|\mathbf{y}|_* \le \delta$ olduğu sürece $V(t) \ge e^{\beta t} V(0)$. Orada $V \le |\mathbf{y}|_*^2 \le \delta^2$ olduğundan çözüm $|\mathbf{y}|_* \le \delta$ kümesini terk etmek zorundadır.
+olur ve bu, $|\mathbf{y}|_* \le \delta$ olduğu sürece geçerlidir. Keyfî küçük bir $\mathbf{y}_0 \in E_+$ başlangıcı alın. O zaman başlangıçta $V > 0$ olur ve $|\mathbf{y}|_* \le \delta$ olduğu sürece $V(t) \ge e^{\beta t} V(0)$. Orada $V \le |\mathbf{y}|_*^2 \le \delta^2$ olduğundan çözüm $|\mathbf{y}|_* \le \delta$ kümesini terk etmek zorundadır.
 :::
 
 ::: solution exr:lzn-sinks-conjugate
@@ -164,7 +164,7 @@ olur ve bu, $|\mathbf{y}|_* \le \delta$ olduğu sürece geçerlidir. Keyfi küç
 :::
 
 ::: solution exr:lzn-unstable-manifold
-1. $y = y_0 e^t$ ve $x = \big( x_0 - \frac{y_0^2}{3} \big) e^{-t} + \frac{y_0^2}{3} e^{2t}$. $t \to -\infty$ iken çözüm tam olarak $x_0 = y_0^2/3$ olduğunda $\mathbf{0}$'a gider: kararsız küme $x = y^2/3$ eğrisidir. $t \to \infty$ iken tam olarak $y_0 = 0$ olduğunda $\mathbf{0}$'a gider: kararlı küme $x$ eksenidir.
+1. $y = y_0 e^t$ ve $x = \big( x_0 - \frac{y_0^2}{3} \big) e^{-t} + \frac{y_0^2}{3} e^{2t}$. $t \to -\infty$ iken çözüm ancak ve ancak $x_0 = y_0^2/3$ ise $\mathbf{0}$'a yakınsar: kararsız küme $x = y^2/3$ eğrisidir. $t \to \infty$ iken ancak ve ancak $y_0 = 0$ ise $\mathbf{0}$'a yakınsar: kararlı küme $x$ eksenidir.
 2. Zamanı tersine çevirmek $x' = x - y^2$, $y' = -y$ verir ve $X = y$, $Y = x$ adları $X' = -X$, $Y' = Y - X^2$ verir. Bu, $\lambda = \mu = 1$, $g = 0$ ve $h = -X^2$ için @eq:lzn-planar-saddle denklemidir. $h$ fonksiyonu global olarak Lipschitz değildir, bu yüzden önerme, $4r \le \frac14$ olan $|\mathbf{z}| \le r$ karesi üzerinde $h \circ \boldsymbol{\pi}$ kesmesine ihtiyaç duyar; orada $h$'nin Lipschitz sabiti $2r$'dir. $\psi$ için formül $\psi(\xi) = \int_0^\infty e^{-s} \xi^2 e^{-2s} \, ds = \xi^2/3$ verir.
 3. $\mathbf{h}(x, y) = (x - y^2/3, y)$: $u = x - y^2/3$ ile $u' = -x + y^2 - \frac23 y^2 = -u$.
 :::
@@ -173,11 +173,11 @@ olur ve bu, $|\mathbf{y}|_* \le \delta$ olduğu sürece geçerlidir. Keyfi küç
 1. Lemma, $A$'nın tersinir olmasını ve modülü $1$ olan özdeğeri bulunmamasını, $\mathbf{F}$'nin de sınırlı, sürekli ve küçük sabitli Lipschitz olmasını ister. $\lambda$, $A$'nın bir özdeğeriyse $e^\lambda$, $e^A$'nın bir özdeğeridir (@thm:jor-decomposition, $A$'yı üçgen bloklara koyar) ve $\operatorname{Re}\lambda \ne 0$ iken $|e^\lambda| = e^{\operatorname{Re} \lambda} \ne 1$.
 2. $\mathbf{r}$ yerine, küçük bir yuvara radyal izdüşümle $\mathbf{r} \circ \boldsymbol{\pi}$ alın. Yeni alan, $A$'nınkine yakın bir sabitle global olarak Lipschitz'tir ve onun $1$ zamanlı dönüşümü $e^A \mathbf{x} + \mathbf{F}(\mathbf{x})$ olur; burada sabitlerin değişimiyle $\mathbf{F}(\mathbf{x}) = \int_0^1 e^{(1 - s)A} \mathbf{r}(\boldsymbol{\pi}(\varphi_s(\mathbf{x}))) \, ds$. $\mathbf{F}$ sınırlıdır ve yuvar küçükse Lipschitz sabiti, @thm:cmap-dependence gereğince küçüktür.
 3. $\mathbf{g}(u) = e^{-uA} \mathbf{h}(\varphi_u(\mathbf{x}))$ olmak üzere $\mathbf{H}(\varphi_t(\mathbf{x})) = \int_0^1 e^{-sA} \mathbf{h}(\varphi_{s + t}(\mathbf{x})) \, ds = e^{tA} \int_t^{t + 1} \mathbf{g}(u) \, du$. $\mathbf{h}(\varphi_{u + 1}(\mathbf{x})) = e^A \mathbf{h}(\varphi_u(\mathbf{x}))$ olduğundan $\mathbf{g}$'nin periyodu $1$'dir ve $[t, t + 1]$ üzerindeki integral, $[0, 1]$ üzerindeki integrale, yani $\mathbf{H}(\mathbf{x})$'e eşittir. $\mathbf{h} = I + \mathbf{u}$ ve $\mathbf{u}$ sınırlıysa $\mathbf{H} = I + \mathbf{U}$ olur; burada $\mathbf{U}(\mathbf{x}) = \int_0^1 e^{-sA} \big( \varphi_s(\mathbf{x}) - e^{sA}\mathbf{x} + \mathbf{u}(\varphi_s(\mathbf{x})) \big) ds$ sınırlıdır, çünkü sabitlerin değişimiyle $0 \le s \le 1$ için $\varphi_s(\mathbf{x}) - e^{sA}\mathbf{x}$ sınırlıdır. $\mathbf{H}$, $1$ zamanlı dönüşümleri de eşlenik kılar, yani teklik gereğince $\mathbf{H} = \mathbf{h}$.
-4. Hayır. $\mathbf{0}$'da türevlenebilir ve türevi $M$ tersinir olan bir eşlenik $\mathbf{h}$ dönüşümü olsaydı, $\mathbf{h}(e^{-t}\mathbf{y}) = e^{tB}\mathbf{h}(\mathbf{y})$ eşitliğinin $\mathbf{y} = \mathbf{0}$ noktasında türevi $M e^{-t} = e^{tB} M$ verirdi. O zaman $e^{tB} = e^{-t} I$ olurdu ve bu yanlıştır. Yani doğrusallaştırmanın özdeğerleri, pürüzsüz eşleniklik için değişmezdir ve bir düğümü bir odakla ancak topolojik eşleniklik özdeşleştirebilir.
+4. Hayır. $\mathbf{0}$'da türevlenebilir ve türevi $M$ tersinir olan bir $\mathbf{h}$ eşlenikliği olsaydı, $\mathbf{h}(e^{-t}\mathbf{y}) = e^{tB}\mathbf{h}(\mathbf{y})$ eşitliğinin $\mathbf{y} = \mathbf{0}$ noktasında türevi $M e^{-t} = e^{tB} M$ verirdi. O zaman $e^{tB} = e^{-t} I$ olurdu ve bu yanlıştır. Yani doğrusallaştırmanın özdeğerleri, pürüzsüz eşleniklik için değişmezdir ve bir düğümü bir odakla ancak topolojik eşleniklik özdeşleştirebilir.
 :::
 
 ::: solution exr:lzn-kermack-paper
 1. Sabit hızlarla denklemleri $\frac{dx}{dt} = -\kappa x y$, $\frac{dy}{dt} = \kappa x y - l y$ ve $\frac{dz}{dt} = l y$ olur. Bunlar, kesirler yerine sayılar için @eq:lzn-sir denklemleridir ve $\beta$ değeri $\kappa$ ile nüfusun çarpımına eşittir, $\gamma = l$ olur. Eşik yoğunluğu $l / \kappa$'dır ve $\rho = \gamma/\beta$'ya karşılık gelir.
-2. $I_0 \to 0$ için denklem $S_\infty - \rho \ln S_\infty = S_0 - \rho \ln S_0$ olur. $S = \rho(1 + u)$ yazın. O zaman $S - \rho \ln S = \rho \big( 1 + u - \ln(1 + u) \big) - \rho \ln \rho = \rho \big( 1 + \frac{u^2}{2} - \frac{u^3}{3} + \dots \big) - \rho\ln\rho$. İkinci mertebeye kadar bu, $u$ cinsinden çifttir, dolayısıyla $u_\infty \approx -u_0$ olur; yani küçük $n$ için $S_0 = \rho + n$ iken $S_\infty \approx \rho - n$.
+2. $I_0 \to 0$ için denklem $S_\infty - \rho \ln S_\infty = S_0 - \rho \ln S_0$ olur. $S = \rho(1 + u)$ yazın. O zaman $S - \rho \ln S = \rho \big( 1 + u - \ln(1 + u) \big) - \rho \ln \rho = \rho \big( 1 + \frac{u^2}{2} - \frac{u^3}{3} + \dots \big) - \rho\ln\rho$. İkinci mertebeye kadar bu, $u$'nun çift fonksiyonudur, dolayısıyla $u_\infty \approx -u_0$ olur; yani küçük $n$ için $S_0 = \rho + n$ iken $S_\infty \approx \rho - n$.
 3. $\int_0^\infty 890 \operatorname{sech}^2(0.2 t - 3.4) \, dt = \frac{890}{0.2} \big[ \tanh(0.2t - 3.4) \big]_0^\infty = 4450 (1 + \tanh 3.4) \approx 8890$.
 :::

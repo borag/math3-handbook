@@ -23,7 +23,7 @@ $$ \mathbf{c}(t) = X(t_0)^{-1} \boldsymbol{\xi} + \int_{t_0}^t X(s)^{-1} \mathbf
 ve $\mathbf{x}(t) = X(t) X(t_0)^{-1} \boldsymbol{\xi} + \int_{t_0}^t X(t) X(s)^{-1} \mathbf{b}(s) \, ds$, $\mathbf{x}(t_0) = \boldsymbol{\xi}$ olan bir çözümdür. @prop:lvar-principal gereğince $X(t) X(s)^{-1} = \Phi(t, s)$ olur ve bu @eq:lvar-variation formülünü verir. @thm:lvar-global gereğince bu tek çözümdür.
 :::
 
-Formülün iki parçası vardır. Birincisi olan $\Phi(t, t_0) \boldsymbol{\xi}$, aynı başlangıç değerine sahip homojen sistemin çözümüdür. İkincisi başlangıç değeri $\mathbf{0}$ olan çözümdür ve $\mathbf{b}$'ye göre doğrusaldır. Demek ki @eq:lvar-system denkleminin çözümleri, her türlü doğrusal denklemde olduğu gibi, homojen sistemin çözümleriyle bir özel çözümün toplamlarıdır.
+Formülün iki parçası vardır. Birincisi olan $\Phi(t, t_0) \boldsymbol{\xi}$, homojen sistemin aynı başlangıç değerine sahip çözümüdür. İkincisi başlangıç değeri $\mathbf{0}$ olan çözümdür ve $\mathbf{b}$'ye göre doğrusaldır. Demek ki @eq:lvar-system denkleminin çözümleri, her türlü doğrusal denklemde olduğu gibi, homojen sistemin çözümleriyle bir özel çözümün toplamlarıdır.
 
 İntegralin fiziksel bir yorumu vardır. Kısa bir $[s, s + \Delta s]$ zaman aralığında $\mathbf{b}$ zorlaması, bir itki gibi, duruma yaklaşık $\mathbf{b}(s) \Delta s$ ekler. Bundan sonra homojen sistem bu eklemeyi $t$ anında $\Phi(t, s) \mathbf{b}(s) \Delta s$ değerine taşır. Çözüm, bütün bu itkilere verilen tepkilerin toplamıdır. @fig:lvar-variation bu toplamı $y'' + y = 1$ için gösteriyor.
 

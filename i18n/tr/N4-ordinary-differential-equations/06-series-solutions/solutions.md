@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:frob-regular-singular
 1. $t^3 y'' + y = 0$ için tek tekil nokta $0$'dır ve $t^2 q(t) = \frac1t$ orada analitik değildir, bu yüzden $0$ düzgün olmayan bir tekil noktadır. İkinci denklemde $p = \frac{1}{t(1 - t)}$ ve $q = -\frac{1}{t^2 (1 - t)}$ olur, tekil noktalar $0$ ve $1$'dir. İkisi de düzgündür: $t p = \frac{1}{1 - t}$ ve $t^2 q = -\frac{1}{1 - t}$ fonksiyonları $0$'da analitiktir. $(t - 1) p = -\frac1t$ ve $(t - 1)^2 q = \frac{t - 1}{t^2}$ fonksiyonları $1$'de analitiktir.
-2. Burada $p_0 = 3$ ve $q_0 = 1$ olduğundan $F(r) = r(r - 1) + 3r + 1 = (r + 1)^2$ olur. $-1$ üssü çift köktür.
+2. Burada $p_0 = 3$ ve $q_0 = 1$ olduğundan $F(r) = r(r - 1) + 3r + 1 = (r + 1)^2$ olur. $-1$ üssü çift katlı köktür.
 3. Bir adi noktada @eq:frob-second-order denkleminin $t^2$ ile çarpımı $t^2 y'' + t \, (t p(t)) \, y' + t^2 q(t) \, y = 0$ olur. $t p(t)$ ve $t^2 q(t)$ katsayıları $0$'da sıfır olur, yani $p_0 = q_0 = 0$ ve $F(r) = r(r - 1)$ bulunur, kökler $0$ ve $1$'dir.
 :::
 
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:frob-airy-recurrence
-1. İndirgeme bağıntısı $a_2 = 0$ ile $a_{k+3} = \frac{a_k}{(k + 2)(k + 3)}$ olur. Bu yüzden indisi $3$ ile bölündüğünde $2$ kalan katsayılar $0$'dır. $y_1$ için $a_1 = 0$ ve $a_0 = 1$ başlangıcından her adım $k = 3m - 3$ için $\frac{1}{(3m - 1)(3m)}$ ile çarpılır. $y_2$ için $a_0 = 0$ ve $a_1 = 1$ başlangıcından her adım $k = 3m - 2$ için $\frac{1}{(3m)(3m + 1)}$ ile çarpılır.
+1. İndirgeme bağıntısı $a_2 = 0$ ile $a_{k+3} = \frac{a_k}{(k + 2)(k + 3)}$ olur. Bu yüzden indisi $3$ ile bölündüğünde $2$ kalan katsayılar $0$'dır. $y_1$ için $a_1 = 0$ ve $a_0 = 1$ başlangıcından her adım $k = 3m - 3$ için $\frac{1}{(3m - 1)(3m)}$ ile çarpar. $y_2$ için $a_0 = 0$ ve $a_1 = 1$ başlangıcından her adım $k = 3m - 2$ için $\frac{1}{(3m)(3m + 1)}$ ile çarpar.
 2. Ardışık sıfırdan farklı terimlerin oranı $\frac{|t|^3}{(3m - 1)(3m)}$ ya da $\frac{|t|^3}{(3m)(3m + 1)}$ olur ve her $t$ için $0$'a yakınsar.
 3. Kısmi toplamlar $y_1 \approx 1 + \frac16 + \frac{1}{180} = 1.172222$ ve $y_2 \approx 1 + \frac{1}{12} = 1.083333$ olur. $c_1 = 0.355028$ ve $c_2 = 0.258819$ ile toplam $0.135784$ bulunur ve bu, $\mathrm{Ai}(1)$'in $4.9 \cdot 10^{-4}$ üstündedir. İlk atılan terimler $c_1/12960$ ve $c_2/504$'tür.
 :::
@@ -123,7 +123,7 @@ Burada @ex:frob-legendre-zero örneğindeki seri kullanılmıştır. Bu, $-Q_1$'
 :::
 
 ::: solution exr:frob-lean
-`hasDerivAt_pow` önermesi, `HasDerivAt.const_mul`, `HasDerivAt.sub_const` ve `HasDerivAt.div_const` ile birlikte her noktada birinci türevi $3s$ olarak verir ve `HasDerivAt.deriv` bunu `deriv` hakkında bir önermeye çevirir. İkinci türev $3$, `simp` ile çıkar ve `ring`, $(1 - t^2) \cdot 3 - 2t \cdot 3t + 3(3t^2 - 1) = 0$ özdeşliğini kontrol eder. Dosya Mathlib'e karşı kontrol edildi.
+`hasDerivAt_pow` lemması, `HasDerivAt.const_mul`, `HasDerivAt.sub_const` ve `HasDerivAt.div_const` ile birlikte her noktada birinci türevi $3s$ olarak verir ve `HasDerivAt.deriv` bunu `deriv` hakkında bir ifadeye çevirir. İkinci türev $3$, `simp` ile çıkar ve `ring`, $(1 - t^2) \cdot 3 - 2t \cdot 3t + 3(3t^2 - 1) = 0$ özdeşliğini kontrol eder. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 open Real
@@ -194,7 +194,7 @@ $c_1 = \frac{1}{r + 1}$ ve $c_2 = \frac{1}{(r + 1)^2 (r + 2)}$ ifadelerinden $c_
 :::
 
 ::: solution exr:frob-watson-paper
-1. $\frac{dM}{dE} = 1 - e \cos E \ge 1 - e > 0$ olduğundan $M$, $E$'nin artan bir fonksiyonudur ve $\mathbb{R}$'yi $\mathbb{R}$'ye örter, artan bir $E(M)$ tersi vardır. Özdeşlikler $M(E)$ için geçerlidir: $M(E + 2\pi) = M(E) + 2\pi$, $M(-E) = -M(E)$, $M(0) = 0$ ve $M(\pi) = \pi$. Bu yüzden ters için de geçerlidir.
+1. $\frac{dM}{dE} = 1 - e \cos E \ge 1 - e > 0$ olduğundan $M$, $E$'nin artan bir fonksiyonudur ve $\mathbb{R}$'den $\mathbb{R}$'ye örtendir, artan bir $E(M)$ tersi vardır. Özdeşlikler $M(E)$ için geçerlidir: $M(E + 2\pi) = M(E) + 2\pi$, $M(-E) = -M(E)$, $M(0) = 0$ ve $M(\pi) = \pi$. Bu yüzden ters için de geçerlidir.
 2. Katsayılar $A_n = \frac{2}{\pi} \int_0^{\pi} (E - M) \sin(nM) \, dM$ ifadesidir. $\sin(nM)$'nin ters türevi olarak $-\frac{\cos(nM)}{n}$ ile kısmi integrasyon uygulayın. $E - M$, $M = 0$ ve $M = \pi$ noktalarında $0$ olduğundan sınır terimi sıfırlanır. Böylece şu bulunur:
 $$ A_n = \frac{2}{n\pi} \int_0^{\pi} \cos(nM) \, \frac{d(E - M)}{dM} \, dM = \frac{2}{n\pi} \int_0^{\pi} \cos(nM) \, dE - \frac{2}{n\pi} \int_0^{\pi} \cos(nM) \, dM . $$
 Son integral $0$'dır. İlkinde $E$'yi değişken alın: $nM = nE - ne \sin E$, dolayısıyla Bessel integrali gereğince bu integral $\pi J_n(ne)$ olur. Bu yüzden $A_n = \frac{2}{n} J_n(ne)$ olur. $E - M$ fonksiyonu sürekli ve parçalı pürüzsüzdür, dolayısıyla Fourier serisi ona yakınsar.

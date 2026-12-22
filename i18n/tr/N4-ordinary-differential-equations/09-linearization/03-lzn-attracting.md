@@ -14,7 +14,7 @@ Akla gelen ilk yol, $|\mathbf{y}(t)|^2$ değerinin azaldığını göstermektir.
 $$ \frac{d}{dt} |\mathbf{y}|^2 = 2 \, \mathbf{y} \cdot A \mathbf{y} , $$
 Bu ifade, bütün özdeğerler negatif olsa bile negatif olmak zorunda değildir. Şu matrisi ele alın:
 $$ A = \begin{pmatrix} -1 & 4 \\ 0 & -1 \end{pmatrix} $$
-Bu matrisin çift katlı özdeğeri $-1$'dir ve $\mathbf{y} \cdot A\mathbf{y} = -y_1^2 + 4 y_1 y_2 - y_2^2$ kuadratik formu köşegenin yakınında pozitiftir; örneğin $(1, 1)$ noktasında $2$'dir. $(0, 0.4)$ noktasından başlayan çözüm $\big( 1.6 \, t e^{-t}, 0.4 \, e^{-t} \big)$'dir. Bu çözüm $\mathbf{0}$'a yakınsar, ama $t = 1$ anında uzunluğu $0.607$'dir, yani başlangıçtakinin bir buçuk katı kadardır. @fig:lzn-adapted-norm içindeki sol panel, çözümün daireleri dışa doğru nasıl kestiğini gösteriyor. Çare, vektör alanının her yerde içe doğru baktığı farklı bir iç çarpımdır.
+Bu matrisin çift katlı özdeğeri $-1$'dir ve $\mathbf{y} \cdot A\mathbf{y} = -y_1^2 + 4 y_1 y_2 - y_2^2$ kuadratik formu köşegenin yakınında pozitiftir; örneğin $(1, 1)$ noktasında $2$'dir. $(0, 0.4)$ noktasından başlayan çözüm $\big( 1.6 \, t e^{-t}, 0.4 \, e^{-t} \big)$'dir. Bu çözüm $\mathbf{0}$'a yakınsar, ama $t = 1$ anında uzunluğu $0.607$'dir, yani başlangıçtakinin bir buçuk katı kadardır. @fig:lzn-adapted-norm içindeki sol panel, çözümün çemberleri dışa doğru nasıl kestiğini gösteriyor. Çare, vektör alanının her yerde içe doğru baktığı farklı bir iç çarpımdır.
 
 ::: lemma lem:lzn-adapted (Uyarlanmış bir iç çarpım)
 $A$ gerçek bir $n \times n$ matris olsun, $\alpha$, $A$'nın özdeğerlerinin gerçek kısımlarının en büyüğü olsun ve $\varepsilon > 0$ olsun. $\mathbb{R}^n$ üzerinde, $|\mathbf{y}|_* = (\mathbf{y}, \mathbf{y})_*^{1/2}$ normuyla birlikte, öyle bir $(\cdot, \cdot)_*$ iç çarpımı vardır ki
@@ -34,7 +34,7 @@ $|\mathbf{u}|^2 = |\mathbf{y}|_*^2$ olduğundan bu, @eq:lzn-adapted eşitsizliğ
 Yukarıdaki matris için $A$ zaten üst üçgendir ve $D = \operatorname{diag}(1, \frac14)$ için $D^{-1} A D = \begin{pmatrix} -1 & 1 \\ 0 & -1 \end{pmatrix}$ olur. Uyarlanmış norm $|\mathbf{y}|_*^2 = y_1^2 + 16 y_2^2$ ile verilir ve $\mathbf{u} = (y_1, 4y_2)$ için $(A\mathbf{y}, \mathbf{y})_* = -u_1^2 + u_1 u_2 - u_2^2 \le -\frac12 |\mathbf{u}|^2$ olur. Bu normun düzey kümeleri @fig:lzn-adapted-norm içindeki resmin sağındaki yassı elipslerdir ve her çözüm bunları içe doğru keser.
 
 ::: figure fig:lzn-adapted-norm {fig=n4-lzn-adapted-norm width=1.0}
-$A = \begin{pmatrix} -1 & 4 \\ 0 & -1 \end{pmatrix}$ için $\mathbf{y}' = A\mathbf{y}$ sistemi ve $(0, \pm 0.4)$ noktalarından başlayan çözümler. Solda: $\mathbf{0}$ merkezli daireler. Vurgu renkli yaylarda alan dışa doğru bakar ve çözümler geri dönmeden önce $0.45$ yarıçaplı daireden çıkar. Sağda: uyarlanmış normun $y_1^2 + 16 y_2^2 = c^2$ elipsleri; çözümler bunları yalnızca içe doğru keser.
+$A = \begin{pmatrix} -1 & 4 \\ 0 & -1 \end{pmatrix}$ için $\mathbf{y}' = A\mathbf{y}$ sistemi ve $(0, \pm 0.4)$ noktalarından başlayan çözümler. Solda: $\mathbf{0}$ merkezli çemberler. Vurgu renkli yaylarda alan dışa doğru bakar ve çözümler geri dönmeden önce $0.45$ yarıçaplı çemberin dışına çıkar. Sağda: uyarlanmış normun $y_1^2 + 16 y_2^2 = c^2$ elipsleri; çözümler bunları yalnızca içe doğru keser.
 :::
 
 ## Teorem
@@ -56,7 +56,7 @@ Böylece $|\mathbf{y}|_* \le \rho$ olan her $[0, t_1]$ aralığında $e^{2\mu t}
 
 Hız, doğrusal akışın hızı olan $-\alpha$'nın altındaki herhangi bir $\mu$ olabilir. Genel olarak hız $-\alpha$'nın kendisi olamaz: $A$ yukarıdaki matris olmak üzere $\mathbf{y}' = A\mathbf{y}$ için çözümler $e^{-t}$ gibi değil, $t e^{-t}$ gibi davranır. $A$, $\mathbb{C}$ üzerinde köşegenleştirilebilirse lemmanın ispatında $N = 0$ olur ve orada $\varepsilon$ değeri $0$ alınabilir. Farklı bir ispat, $|\mathbf{y}|_*^2$ yerine $\mathbf{y}^\mathsf{T} P \mathbf{y}$ kuadratik formunu kullanır; burada $P$ matrisi $A^\mathsf{T} P + P A = -I$ denklemini çözer. @exr:lzn-quadratic-form bunu yapar ve Bölüm 10 bunu Lyapunov fonksiyonları yöntemine dönüştürür.
 
-Örneklerde, rekabet eden türlerin $(3, 0)$ ve $(0, 2)$ denge noktaları komşularını $\mu < 1$ olan her hızla çeker; $c = \frac12$ için sarkacın alttaki $(0, 0)$ denge noktası ise $\mu < \frac14$ olan her hızla çeker. Rekabet eden türlerin $(0, 0)$ denge noktasının özdeğerleri $3$ ve $2$'dir ve zamanı tersine çevirmek karşıt ifadeyi verir.
+Örneklerde, rekabet eden türlerin $(3, 0)$ ve $(0, 2)$ denge noktaları komşularını $\mu < 1$ olan her hızla çeker; $c = \frac12$ için sarkacın alttaki $(0, 0)$ denge noktası ise $\mu < \frac14$ olan her hızla çeker. Rekabet eden türlerin $(0, 0)$ denge noktasının özdeğerleri $3$ ve $2$'dir ve zamanı tersine çevirmek bunun zıddı olan ifadeyi verir.
 
 ::: proposition prop:lzn-repelling (İten denge noktaları)
 $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ sisteminin bir denge noktası olsun ve $A = D\mathbf{f}(\mathbf{p})$ matrisinin her özdeğerinin gerçek kısmı pozitif olsun. $0 < \mu$ bu gerçek kısımların hepsinden küçük olsun. O zaman öyle $\delta > 0$ ve $C \ge 1$ vardır ki $|\boldsymbol{\xi} - \mathbf{p}| < \delta$ için $\varphi_t(\boldsymbol{\xi})$ çözümü bütün $t \le 0$ için vardır ve $t \le 0$ için $|\varphi_t(\boldsymbol{\xi}) - \mathbf{p}| \le C e^{\mu t} |\boldsymbol{\xi} - \mathbf{p}|$ olur. $\boldsymbol{\xi} \ne \mathbf{p}$ olan her çözüm, bir $t > 0$ anında $\mathbf{p}$ merkezli $\delta$ yarıçaplı yuvardan çıkar.
@@ -70,6 +70,6 @@ Bir eyerde olduğu gibi bir özdeğerin gerçek kısmı pozitif, bir başkasın�
 
 ::: check chk:lzn-attracting
 1. @thm:lzn-attracting, $x' = -x + y^2$, $y' = -2y + x^2$ sisteminin orijinine uygulanabilir mi? Hangi hızlarla?
-2. $A = \begin{pmatrix} -1 & 4 \\ 0 & -1 \end{pmatrix}$ için $t \ge 0$ için $|e^{tA} (0, 1)|$ ifadesinin en büyük değerini bulun.
+2. $A = \begin{pmatrix} -1 & 4 \\ 0 & -1 \end{pmatrix}$ matrisi ve $t \ge 0$ için $|e^{tA} (0, 1)|$ ifadesinin en büyük değerini bulun.
 3. @thm:lzn-attracting, @ex:lzn-predator-prey içindeki avcı-av sisteminin $(1, 1)$ denge noktası hakkında neden bir şey söylemiyor?
 :::

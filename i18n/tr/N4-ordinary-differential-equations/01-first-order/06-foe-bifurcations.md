@@ -48,7 +48,7 @@ Dolayısıyla $r_0$'ın bir yanında $c$ yakınında iki denge noktası vardır,
 :::
 
 ::: proof
-$f_r(r_0, c) \ne 0$ olduğundan, $r$ ile $y$'nin rolleri değiştirilerek uygulanan kapalı fonksiyon teoremi $c$ yakınında $f(\rho(y), y) = 0$ olan $C^2$ sınıfından bir $\rho$ fonksiyonu verir ve $(r_0, c)$ yakınındaki bütün sıfırlar bunlardır. Türev alalım:
+$f_r(r_0, c) \ne 0$ olduğundan, $r$ ile $y$'nin rollerinin yeri değiştirilerek uygulanan kapalı fonksiyon teoremi $c$ yakınında $f(\rho(y), y) = 0$ olan $C^2$ sınıfından bir $\rho$ fonksiyonu verir ve $(r_0, c)$ yakınındaki bütün sıfırlar bunlardır. Türev alalım:
 $$ f_r \rho' + f_y = 0 , \qquad f_{rr} \rho'^2 + 2 f_{ry} \rho' + f_r \rho'' + f_{yy} = 0 . $$
 $y = c$ noktasında $f_y(r_0, c) = 0$ olduğundan birincisi $\rho'(c) = 0$ verir, sonra ikincisi $f_r \rho''(c) + f_{yy} = 0$ verir. Böylece $\rho$'nun $c$ noktasında kesin bir yerel ekstremumu vardır. Bu bir minimumsa $r_0$'ın biraz üstündeki $r$ için $\rho(y) = r$ denkleminin $c$ yakınında iki çözümü vardır, $r < r_0$ için hiç çözümü yoktur. Bir maksimum bunun tersini verir.
 :::
@@ -69,7 +69,7 @@ $y' = ry + y^3$ denkleminde durum tersidir: $r < 0$ için $0$ çukuruna yaklaşa
 
 Şu denklemi ele alalım:
 $$ y' = r + y - y^3 . $$ {#eq:foe-hysteresis}
-Denge noktaları $r = y^3 - y$ eğrisi üzerindedir ve $f_y = 1 - 3y^2$ türevi $y = \pm 1/\sqrt3$ noktalarında sıfırdır; bu noktalarda $r = \mp 2/(3\sqrt3) = \mp 0.385$ olur. İki noktada da $f_{yy} = -6y \ne 0$ ve $f_r = 1$ olduğundan @prop:foe-saddle-node iki eyer-düğüm çatallanması olduğunu gösterir. $|r| < 0.385$ için üç denge noktası vardır: dıştaki ikisi çukur, ortadaki kaynaktır. $|r| > 0.385$ için bir çukur vardır. @fig:foe-hysteresis içindeki resim denge noktalarının eğrisini gösterir.
+Denge noktaları $r = y^3 - y$ eğrisi üzerindedir ve $f_y = 1 - 3y^2$ türevi $y = \pm 1/\sqrt3$ noktalarında sıfırdır; bu noktalarda $r = \mp 2/(3\sqrt3) = \mp 0.385$ olur. İki noktada da $f_{yy} = -6y \ne 0$ ve $f_r = 1$ olduğundan @prop:foe-saddle-node iki eyer-düğüm çatallanması olduğunu gösterir. $|r| < 0.385$ için üç denge noktası vardır: dıştaki ikisi çukur, ortadaki kaynaktır. $|r| > 0.385$ için tek bir çukur vardır. @fig:foe-hysteresis içindeki resim denge noktalarının eğrisini gösterir.
 
 ::: figure fig:foe-hysteresis {fig=n4-foe-hysteresis width=0.8}
 $y' = r + y - y^3$ denkleminin çatallanma diyagramı: $r = y^3 - y$ eğrisi; iki çukur kolu düz, ortadaki kaynak kolu kesikli çizgiyle. $r$ yavaşça artarken durum alt kolu $r = 0.385$ noktasındaki katlanmaya kadar izler ve $2/\sqrt3$'e sıçrar; $r$ yavaşça azalırken üst kolu $r = -0.385$'e kadar izler ve aşağı sıçrar.

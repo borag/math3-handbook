@@ -10,11 +10,11 @@ Poincaré-Bendixson teoremi, düzlemdeki bir sistemin sınırlı çözümlerinin
 
 ## Simit üzerinde bir akış
 
-$\mathbb{T}^2 = \mathbb{R}^2 / \mathbb{Z}^2$ simiti, karşılıklı kenarları yapıştırılmış $[0, 1]^2$ karesidir. Her iki değişkende $1$ periyotlu periyodik olan $\mathbb{R}^2$ üzerindeki bir alan, simit üzerinde bir akış tanımlar. Sabit alanı alın:
+$\mathbb{T}^2 = \mathbb{R}^2 / \mathbb{Z}^2$ simidi, karşılıklı kenarları yapıştırılmış $[0, 1]^2$ karesidir. Her iki değişkende $1$ periyotlu periyodik olan $\mathbb{R}^2$ üzerindeki bir alan, simit üzerinde bir akış tanımlar. Sabit alanı alın:
 $$ \theta_1' = 1 , \qquad \theta_2' = a , $$
 çözümleri $(\theta_1 + t, \theta_2 + a t)$ olup $1$ modülüne göre alınır. Bu akışın denge noktası yoktur. $a = p/q$ rasyonel ise her yörünge $q$ periyotludur. $a$ irrasyonel ise hiçbir yörünge periyodik değildir ve her yörünge simitte yoğundur. Yörüngenin $t = 0, 1, 2, \dots$ anlarındaki noktaları, $\theta_1 = \theta_1(0)$ çemberi üzerinde, $1$ modülüne göre $\theta_2(0) + k a$ yüksekliklerinde bulunur. @exr:pbt-torus gereğince bu yükseklikler $[0, 1]$ içinde yoğundur. Dolayısıyla her $\boldsymbol{\xi}$ için $\omega(\boldsymbol{\xi})$ bütün simittir. Bu, denge noktası içermeyen ve periyodik yörünge olmayan kompakt bir değişmez kümedir.
 
-@thm:pbt-monotone teoreminin ispatı burada çöker. $\theta_1 = 0$ çemberi, her yörüngenin birim zamanda bir kez kestiği bir transversaldır. Ama bir yörünge yayından ve bu çemberin bir parçasından oluşan kapalı bir eğri simiti ikiye ayırmaz. Bu yüzden yörünge çembere, önceki kesişimlerinin herhangi bir yanından geri dönebilir ve kesişim noktalarının monoton olması gerekmez.
+@thm:pbt-monotone teoreminin ispatı burada çöker. $\theta_1 = 0$ çemberi, her yörüngenin birim zamanda bir kez kestiği bir transversaldır. Ama bir yörünge yayından ve bu çemberin bir parçasından oluşan kapalı bir eğri simidi ikiye ayırmaz. Bu yüzden yörünge çembere, önceki kesişimlerinin herhangi bir yanından geri dönebilir ve kesişim noktalarının monoton olması gerekmez.
 
 ## Üç boyut
 
@@ -34,7 +34,7 @@ Bu, N4'ün son bölümüdür. Konularını sürdüren ciltler şunlardır.
 - N5, Bölüm 6'daki seri yöntemini karmaşık tanım bölgesinde sürdürür.
 
 ::: check chk:pbt-next
-1. $a = 2/3$ olan simit üzerindeki akışta her yörüngenin periyodu nedir ve $\omega(\boldsymbol{\xi})$ nedir?
+1. Simit üzerindeki, $a = 2/3$ olan akışta her yörüngenin periyodu nedir ve $\omega(\boldsymbol{\xi})$ nedir?
 2. @thm:pbt-poincare-bendixson teoreminin ispatının hangi adımı simit üzerinde çöker?
 3. Poincaré-Bendixson teoremi zorlanmış sarkaç için kaosu neden dışlamaz?
 :::

@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - Poincaré-Bendixson teoremini ifade etmek ve ispatlamak, denge noktası içeren limit kümelerini betimlemek;
 - tuzak bölgeleri kurmak ve bunları kullanarak van der Pol denkleminin ve Sel'kov'un glikoliz modelinin periyodik yörüngeleri olduğunu ispatlamak;
 - bir periyodik yörüngenin Poincaré dönüşümünü hesaplamak, türevini Floquet çarpanlarıyla ve diverjansla ilişkilendirmek ve bir limit çevrimin kararlılığına karar vermek;
-- teoremin benzerinin neden üç boyutta geçerli olmadığını açıklamak.
+- üç boyutta bu teoremin hiçbir benzerinin neden geçerli olmadığını açıklamak.
 
 ## Ön koşullar
 

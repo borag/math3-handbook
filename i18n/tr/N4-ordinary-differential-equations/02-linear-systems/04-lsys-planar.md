@@ -60,7 +60,7 @@ yani çözüm $\mathbf{0}$'a, daha yavaş sönümlenmenin özvektörü olan $\ma
 
 Dönme yönü doğrudan $A$'dan okunabilir. Kutupsal koordinatlarda bir çözümün açısı şu hızla değişir:
 $$ \theta' = \frac{x_1 x_2' - x_2 x_1'}{x_1^2 + x_2^2} = \frac{a_{21} x_1^2 + (a_{22} - a_{11}) x_1 x_2 - a_{12} x_2^2}{x_1^2 + x_2^2} . $$
-Paydaki kuadratik formun diskriminantı, bir sonraki kısmın gösterimiyle, $(a_{22} - a_{11})^2 + 4a_{12}a_{21} = T^2 - 4D$'dir ve bu, bir odak ile bir merkez için negatiftir. Yani form, $\mathbf{0}$ çıkarılmış bütün düzlemde tek bir işareti vardır: $(1, 0)$ noktasındaki değeri olan $a_{21}$'in işareti. $a_{21} > 0$ ise dönme saat yönünün tersinedir, $a_{21} < 0$ ise saat yönündedir.
+Paydaki kuadratik formun diskriminantı, bir sonraki alt başlığın gösterimiyle, $(a_{22} - a_{11})^2 + 4a_{12}a_{21} = T^2 - 4D$'dir ve bu, bir odak ile bir merkez için negatiftir. Yani formun, $\mathbf{0}$ çıkarılmış bütün düzlemde tek bir işareti vardır: $(1, 0)$ noktasındaki değeri olan $a_{21}$'in işareti. $a_{21} > 0$ ise dönme saat yönünün tersinedir, $a_{21} < 0$ ise saat yönündedir.
 
 ::: figure fig:lsys-spirals {fig=n4-lsys-spirals width=0.75}
 (a) @ex:lsys-spiral-exp içindeki kararlı odak $A = \begin{bmatrix} -1 & -4 \\ 1 & -1 \end{bmatrix}$, özdeğerleri $-1 \pm 2i$. $a_{21} = 1 > 0$ olduğundan yörüngeler saat yönünün tersine dönerek $\mathbf{0}$'a girer. (b) Özdeğerleri $\pm 2i$ olan merkez $A = \begin{bmatrix} 0 & 1 \\ -4 & 0 \end{bmatrix}$. Yörüngeler, saat yönünde dolanılan $4x_1^2 + x_2^2 = \text{sabit}$ elipsleridir.
@@ -84,7 +84,7 @@ $A$, $T = \operatorname{tr} A$ ve $D = \det A \ne 0$ olan gerçek bir $2 \times 
 :::
 
 ::: proof
-Özdeğerlerin çarpımı $D$, toplamı $T$'dir. $T^2/4 - D \ge 0$ ise @eq:lsys-eigen-td gereğince özdeğerler gerçektir. O zaman $D < 0$ zıt işaret, yani eyer demektir. $D > 0$ ise aynı işaret, yani bir düğüm demektir ve işareti $T$'nin işaretidir. Özdeğerler ancak ve ancak $D = T^2/4$ ise eşittir. $T^2/4 - D < 0$ ise $D > 0$'dır ve özdeğerler $b \ne 0$ için $T/2 \pm ib$ olur: $T \ne 0$ ise odak, $T = 0$ ise merkez, $T < 0$ iken kararlı. Bu durumlar $D \ne 0$ olan bütün $(T, D)$ noktalarını kapsar. Son önerme @cor:dyn-trace-det sonucudur. Bu önerme yukarıdaki betimlemelerden de çıkar, çünkü çözümler kararlı düğümler ve odaklar için $\mathbf{0}$'a yakınsar, eyerler, kararsız türler ve merkezler için yakınsamaz.
+Özdeğerlerin çarpımı $D$, toplamı $T$'dir. $T^2/4 - D \ge 0$ ise @eq:lsys-eigen-td gereğince özdeğerler gerçektir. O zaman $D < 0$ zıt işaret, yani eyer demektir. $D > 0$ ise aynı işaret, yani bir düğüm demektir ve işareti $T$'nin işaretidir. Özdeğerler ancak ve ancak $D = T^2/4$ ise eşittir. $T^2/4 - D < 0$ ise $D > 0$'dır ve özdeğerler $b \ne 0$ için $T/2 \pm ib$ olur: $T \ne 0$ ise odak, $T = 0$ ise merkez, $T < 0$ iken kararlı. Bu durumlar $D \ne 0$ olan bütün $(T, D)$ noktalarını kapsar. Son ifade @cor:dyn-trace-det sonucudur. Bu ifade yukarıdaki betimlemelerden de çıkar, çünkü çözümler kararlı düğümler ve odaklar için $\mathbf{0}$'a yakınsar, eyerler, kararsız türler ve merkezler için yakınsamaz.
 :::
 
 ::: lean thm:lsys-classification
@@ -100,7 +100,7 @@ Düzlemin açık bölgelerindeki bir nokta, $A$'nın elemanları biraz değişti
 
 ## Dejenere durumlar
 
-$D = 0$ ise $0$ bir özdeğerdir ve $A$'nın çekirdeği bir doğru ya da denge noktalarından oluşan bütün düzlemdir. $A = 0$ ise her nokta bir denge noktasıdır. $A \ne 0$ ve $T \ne 0$ ise diğer özdeğer, $\mathbf{v}$ özvektörüyle birlikte $T$'dir ve çözümler, $\mathbf{p}$ çekirdekte olmak üzere, $\mathbf{x}(t) = \mathbf{p} + c e^{Tt}\mathbf{v}$ biçimindedir. $T < 0$ ise denge noktaları doğrusuna doğru, $T > 0$ ise ondan uzağa, paralel doğrular üzerinde ilerler. $A \ne 0$ ve $T = D = 0$ ise $A^2 = 0$ olur, çözümler $\mathbf{x}_0 + tA\mathbf{x}_0$ biçimindedir ve resim @fig:lsys-jordan-shear içindeki kaymadır.
+$D = 0$ ise $0$ bir özdeğerdir ve $A$'nın çekirdeği, denge noktalarından oluşan bir doğru ya da bütün düzlemdir. $A = 0$ ise her nokta bir denge noktasıdır. $A \ne 0$ ve $T \ne 0$ ise diğer özdeğer, $\mathbf{v}$ özvektörüyle birlikte $T$'dir ve çözümler, $\mathbf{p}$ çekirdekte olmak üzere, $\mathbf{x}(t) = \mathbf{p} + c e^{Tt}\mathbf{v}$ biçimindedir. $T < 0$ ise denge noktaları doğrusuna doğru, $T > 0$ ise ondan uzağa, paralel doğrular üzerinde ilerler. $A \ne 0$ ve $T = D = 0$ ise $A^2 = 0$ olur, çözümler $\mathbf{x}_0 + tA\mathbf{x}_0$ biçimindedir ve resim @fig:lsys-jordan-shear içindeki kaymadır.
 
 ## Programla sınıflandırma
 

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:phpl-portraits
 1. Denge noktalarında $y = 0$ ve $x(x - 1) = 0$ olur, yani denge noktaları $(0, 0)$ ve $(1, 0)$'dır. Jacobi matrisi $\begin{pmatrix} 0 & 1 \\ -1 + 2x & 0 \end{pmatrix}$'tir. $(1, 0)$ noktasında özdeğerler $\pm 1$'dir, bu bir eyerdir. $(0, 0)$ noktasında özdeğerler $\pm i$'dir. Sistem $V = \frac12 x^2 - \frac13 x^3$ ile korunumludur ve $V''(0) = 1 > 0$ olduğundan @cor:phpl-minimum gereğince $(0, 0)$ bir merkezdir.
-2. Hayır. Çözüm $\mathbf{p}$ noktasından iki farklı zamanda geçiyorsa periyodiktir ve ikinci geçişten sonra birinci geçişten sonra çizdiği yayı yineler. Bu yüzden $\mathbf{p}$ yakınında yörünge, teğeti $\mathbf{f}(\mathbf{p})$ olan tek bir yaydır, kesişen iki yay değildir. Sekiz şekli ancak bir denge noktasından geçerek olur ve o zaman @fig:phpl-potential içindeki gibi üç yörüngeden oluşur.
+2. Hayır. Çözüm $\mathbf{p}$ noktasından iki farklı zamanda geçiyorsa periyodiktir ve ikinci geçişten sonra, birinci geçişin ardından çizdiği yayı yineler. Bu yüzden $\mathbf{p}$ yakınında yörünge, teğeti $\mathbf{f}(\mathbf{p})$ olan tek bir yaydır, kesişen iki yay değildir. Sekiz şekli ancak bir denge noktasından geçerek olur ve o zaman @fig:phpl-potential içindeki gibi üç yörüngeden oluşur.
 3. $\mathbf{f}(\frac12, 1) = (1, \frac12 - \frac18 - \frac14) = (1, \frac18)$, yani sağa ve biraz yukarıya doğru.
 :::
 
@@ -119,7 +119,7 @@ $a \to 0$ iken $e \to 0$ olur ve $x(\varphi) \to 0$ düzgün yakınsar, dolayıs
 :::
 
 ::: solution exr:phpl-lean
-$H(t) = \frac12 y(t)^2 - \cos x(t)$ yazın. Kuvvet kuralı ilk terimin türevini $2 y(t) \cdot (-\sin x(t)) / 2$ olarak, zincir kuralı $\cos x(t)$'nin türevini $-\sin x(t) \cdot y(t)$ olarak verir. Fark $0$'dır ve bunu `simp` ile `ring` kontrol eder. $\mathbb{R}$ üzerinde her yerde türevi $0$ olan bir fonksiyon sabittir, `is_const_of_deriv_eq_zero`. Dosya Mathlib'e karşı kontrol edildi.
+$H(t) = \frac12 y(t)^2 - \cos x(t)$ yazın. Kuvvet kuralı ilk terimin türevini $2 y(t) \cdot (-\sin x(t)) / 2$ olarak, zincir kuralı $\cos x(t)$'nin türevini $-\sin x(t) \cdot y(t)$ olarak verir. Fark $0$'dır ve bunu `simp` ile `ring` kontrol eder. $\mathbb{R}$ üzerinde her yerde türevi $0$ olan bir fonksiyon sabittir, `is_const_of_deriv_eq_zero`. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 open Real
@@ -153,7 +153,7 @@ Bu ifade $-d e (x - x^*)^2$'ye eşittir.
 ::: solution exr:phpl-fta
 1. $R > 1$ için $|z| = R$ üzerinde $|p(z) - z^n| \le \sum_{k < n} |a_k| R^k \le R^{n-1} \sum_{k < n} |a_k| < R^n = |z^n|$.
 2. Madde 1 gereğince $p$ ve $z^n$ alanları çember üzerinde hiçbir zaman zıt yönlere bakmaz, dolayısıyla @thm:phpl-index-homotopy teoreminin 2. maddesi gereğince aynı indise sahiptirler. $(R e^{i\varphi})^n$ vektörünün açısı $n\varphi$ olduğundan $z^n$'nin indisi $n$'dir.
-3. $n$ indisi $0$ değildir, dolayısıyla @cor:phpl-index-disc gereğince $p$'nin yarıçapı $R$ olan dairede bir sıfırı vardır.
+3. $n$ indisi $0$ değildir, dolayısıyla @cor:phpl-index-disc gereğince $p$'nin yarıçapı $R$ olan diskte bir sıfırı vardır.
 4. Sıfırlar $\pm i$'dir. Düzlemin bir dönüşümü olarak $z \mapsto p(z)$, $z_0$ noktasında $p'(z_0)$ ile çarpmanın Jacobi matrisine sahiptir ve determinantı $|p'(z_0)|^2 = |2 z_0|^2 = 4 > 0$'dır. Dolayısıyla her iki sıfırın indisi $+1$'dir ve toplamları $2$, büyük çemberin indisi $n = 2$'ye eşittir.
 :::
 
@@ -165,7 +165,7 @@ Bu ifade $-d e (x - x^*)^2$'ye eşittir.
 :::
 
 ::: solution exr:phpl-dulac-annulus
-1. $\Gamma \subset D$ bir kapalı yörünge olsun. $\lVert \mathbf{x} - \mathbf{c} \rVert \le r_1$ kapalı dairesi bağlantılıdır ve $\Gamma$ ile kesişmez, dolayısıyla $\Gamma$'nın içinde ya da dışında kalır. $\lVert \mathbf{x} - \mathbf{c} \rVert \ge r_2$ kümesi bağlantılı ve sınırsızdır ve $\Gamma$ ile kesişmez, dolayısıyla dışarıda kalır. Daire de dışarıda olsaydı $\Gamma$'nın içi $D$ içinde kalırdı ve @thm:phpl-dulac ispatı $\Gamma$'nın içinde bir çelişki verirdi. Demek ki daire içeridedir.
+1. $\Gamma \subset D$ bir kapalı yörünge olsun. $\lVert \mathbf{x} - \mathbf{c} \rVert \le r_1$ kapalı diski bağlantılıdır ve $\Gamma$ ile kesişmez, dolayısıyla $\Gamma$'nın içinde ya da dışında kalır. $\lVert \mathbf{x} - \mathbf{c} \rVert \ge r_2$ kümesi bağlantılı ve sınırsızdır ve $\Gamma$ ile kesişmez, dolayısıyla dışarıda kalır. Disk de dışarıda olsaydı $\Gamma$'nın içi $D$ içinde kalırdı ve @thm:phpl-dulac ispatı $\Gamma$'nın içinde bir çelişki verirdi. Demek ki disk içeridedir.
 2. $\Gamma_1 \ne \Gamma_2$, $D$ içindeki kapalı yörüngeler olsun. Bunlar ayrıktır ve 1. madde gereğince ikisi de deliği çevreler, dolayısıyla $D$ içinde bir halka $A$ sınırlarlar. $A$ üzerinde Green teoremi şunu verir:
 $$ \iint_A \operatorname{div}(B\mathbf{f}) \, dx \, dy = \pm \oint_{\Gamma_1} B (f \, dy - g \, dx) \pm \oint_{\Gamma_2} B (f \, dy - g \, dx) . $$
 Bir yörünge boyunca $dx = f \, dt$ ve $dy = g \, dt$ olduğundan $f \, dy - g \, dx = 0$ olur ve sağ taraf $0$'dır. Soldaki integrand tek bir işarete sahiptir ve $A$ açık kümesi üzerinde sıfır olmaz, dolayısıyla sol taraf $0$ değildir, bu da bir çelişkidir.
@@ -174,7 +174,7 @@ Bir yörünge boyunca $dx = f \, dt$ ve $dy = g \, dt$ olduğundan $f \, dy - g 
 
 ::: solution exr:phpl-hopf
 1. Köşegenin ve $(0, 1)$'in dışında $F$ süreklidir, çünkü $\gamma$, $[0, 1)$ üzerinde birebirdir ve dolayısıyla $\gamma(t) \ne \gamma(s)$ olur. $(s_0, s_0)$ noktası yakınında $\gamma(t) - \gamma(s) = \int_s^t \gamma'(u) \, du = (t - s)\big( \gamma'(s_0) + o(1) \big)$ olur, dolayısıyla $F(s, t) \to \gamma'(s_0)/\lVert \gamma'(s_0) \rVert$. $(0, 1)$ yakınında periyodu kullanın: $\gamma(t) - \gamma(s) = \gamma(t - 1) - \gamma(s) = (t - 1 - s)\big( \gamma'(0) + o(1) \big)$ ve $t - 1 - s < 0$ olduğundan $F \to -\gamma'(0)/\lVert \gamma'(0) \rVert$.
-2. Köşegen üzerinde $F(s, s) = \gamma'(s)/\lVert \gamma'(s) \rVert$ olur ve bunun dolanım sayısı $\gamma'$ ile aynıdır. $\alpha$ köşegen yolu, $\beta$ iki kenar boyunca giden yol olsun. $\alpha$'yı, sonra $\beta$'yı geriye doğru çalıştırın; bu, $T$ içinde kapalı bir $\sigma$ eğrisidir. $\lambda \sigma$, $0 \le \lambda \le 1$ homotopisi $T$ dışbükey kümesi içinde kalır ve sabit $(0, 0)$ eğrisinde biter. @thm:phpl-index-homotopy gereğince $F \circ \sigma$'nın $\mathbf{0}$ etrafındaki dolanım sayısı sabit bir eğrininki gibi $0$'dır. Dolayısıyla $\alpha$ boyunca ve $\beta$ boyunca açı değişimleri eşittir.
+2. Köşegen üzerinde $F(s, s) = \gamma'(s)/\lVert \gamma'(s) \rVert$ olur ve bunun dolanım sayısı $\gamma'$ ile aynıdır. $\alpha$ köşegen yolu, $\beta$ iki kenar boyunca giden yol olsun. Önce $\alpha$'yı, sonra ters yönde $\beta$'yı izleyin; bu, $T$ içinde kapalı bir $\sigma$ eğrisidir. $\lambda \sigma$, $0 \le \lambda \le 1$ homotopisi $T$ dışbükey kümesi içinde kalır ve sabit $(0, 0)$ eğrisinde biter. @thm:phpl-index-homotopy gereğince $F \circ \sigma$'nın $\mathbf{0}$ etrafındaki dolanım sayısı sabit bir eğrininki gibi $0$'dır. Dolayısıyla $\alpha$ boyunca ve $\beta$ boyunca açı değişimleri eşittir.
 3. $F(0, t)$, en alçak nokta $\gamma(0)$'dan $\gamma(t)$'ye giden yöndür, dolayısıyla ikinci koordinatı $\ge 0$'dır. $\gamma'(0)/\lVert \gamma'(0) \rVert = (1, 0)$ ile başlar ve $F(0, 1) = (-1, 0)$ ile biter. Kapalı üst yarı düzlemde kalan bu sürekli açı tam $\pi$ kadar değişir. İkinci kenarda $F(s, 1) = (\gamma(0) - \gamma(s))/\lVert \gamma(0) - \gamma(s) \rVert$ vektörünün ikinci koordinatı $\le 0$'dır ve $(-1, 0)$'dan $F(1, 1) = (1, 0)$'a gider: yine $\pi$ kadar değişim. Toplam $2\pi$'dir, dolayısıyla dolanım sayısı $1$'dir.
 4. $\gamma$ saat yönünde dönüyorsa $\tilde\gamma(s) = \gamma(1 - s)$ saat yönünün tersine döner ve dolanım sayısı $1$'dir. $\tilde\gamma'(s) = -\gamma'(1 - s)$, $\gamma'$'nın yönlerini $\pi$ kadar döndürülmüş ve geriye doğru geçtiğinden $\gamma'$'nın dolanım sayısı $-1$'dir.
 :::
@@ -183,7 +183,7 @@ Bir yörünge boyunca $dx = f \, dt$ ve $dy = g \, dt$ olduğundan $f \, dy - g 
 1. Volterra'nın denklemleri av için $x' = x(a - b y)$, avcılar için $y' = y(-c + d x)$'tir. Burada $a$ avın avcısız büyüme hızı, $c$ avcıların avsız ölüm hızı, $b$ ve $d$ de karşılaşma hızlarıdır.
 2. Periyodik çevrim yasası, nüfusların değişimlerinin periyodik olduğunu ve periyodun yalnızca sabitlere ve başlangıç değerlerine bağlı olduğunu söyler. Ortalamaların korunumu yasası, bir periyot üzerindeki ortalamaların başlangıç değerlerinden bağımsız olduğunu söyler. Bunlar, @thm:phpl-lotka-volterra teoreminin ilk önermesi ve @eq:phpl-lv-averages eşitlikleridir.
 3. Yeni sistem $x' = x(a - \varepsilon - b y)$, $y' = y(-c - \varepsilon + d x)$'tir, yine @def:phpl-lotka-volterra biçimindedir ve $a$ ile $c$ yerine $a - \varepsilon > 0$ ve $c + \varepsilon$ vardır. @eq:phpl-lv-averages gereğince ortalamalar $(c + \varepsilon)/d$ ve $(a - \varepsilon)/b$'dir.
-4. Savaş sırasında $\varepsilon$ daha küçüktü. Madde 3 gereğince avcıların ortalaması arttı ve avın ortalaması azaldı, dolayısıyla D'Ancona'nın bulduğu gibi avcıların avdaki payı arttı.
+4. Savaş sırasında $\varepsilon$ daha küçüktü. Madde 3 gereğince avcıların ortalaması arttı ve avın ortalaması azaldı, dolayısıyla D'Ancona'nın bulduğu gibi avcıların tutulan balıklar içindeki payı arttı.
 :::
 
 ::: solution exr:phpl-lotka-paper

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N1 ve N3, Picard ve Lindelöf teoremini iki biçimde ispatladı. N1 onu tek bir denklem için kısa bir aralıkta ispatladı (@thm:picard-lindelof), N3 ise sağ tarafın sınırlı ve Lipschitz olduğu bir kutuda bir sistem için ispatladı (@thm:cmap-picard-local). Her iki biçim de verinin başlangıç noktası çevresindeki bir kutuda verilmesini ister. Bu kitabın denklemleri başka kümelerde verilir: sarkaç bütün $\mathbb{R}^2$ üzerinde, bir popülasyon modeli bir kadranda, karekök içeren bir denklem bir yarı düzlemde. Bu kısım, bölümün tamamı için ortamı belirler.
+N1 ve N3, Picard ve Lindelöf teoremini iki biçimde ispatladı. N1 onu tek bir denklem için kısa bir aralıkta ispatladı (@thm:picard-lindelof), N3 ise sağ tarafın sınırlı ve Lipschitz olduğu bir kutuda bir sistem için ispatladı (@thm:cmap-picard-local). Her iki biçim de verinin başlangıç noktası çevresindeki bir kutuda verilmesini ister. Bu kitabın denklemleri başka kümelerde verilir: sarkaç bütün $\mathbb{R}^2$ üzerinde, bir nüfus modeli bir kadranda, karekök içeren bir denklem bir yarı düzlemde. Bu kısım, bölümün tamamı için ortamı belirler.
 
 ## Açık bir küme üzerinde sistemler
 

@@ -22,14 +22,14 @@ Her $\boldsymbol{\xi}$ için ve her doğrusal sistem için, tanımlı oldukları
 ::: exercise exr:pbt-is-transversal {level=1}
 1. Hangi $c > 0$ değerleri için $\{ (s, 1) : -c < s < c \}$ açık doğru parçası $x' = y$, $y' = -x - y$ sistemi için bir transversaldır?
 2. $\{ (s, 0) : 0 < s < 1 \}$ kümesi, $x' = y$, $y' = -\sin x$ sarkacı için bir transversal midir? $\{ (s, 0) : \frac12 < s < 1 \}$ kümesi bir transversal midir?
-3. @eq:pbt-van-der-pol için, kapanışı $\mathbf{0}$ noktasını içermeyen pozitif $x$ ekseninin her doğru parçasının bir transversal olduğunu gösterin ve yörüngelerin onu hangi yönde kestiğini bulun.
+3. @eq:pbt-van-der-pol için, pozitif $x$ ekseninin, kapanışı $\mathbf{0}$ noktasını içermeyen her doğru parçasının bir transversal olduğunu gösterin ve yörüngelerin onu hangi yönde kestiğini bulun.
 :::
 
 ::: exercise exr:pbt-annulus {level=2}
 $x' = x - y - x(x^2 + 2y^2)$, $y' = x + y - y(x^2 + 2y^2)$ sistemini ele alın.
 
 1. $r' = r \big( 1 - r^2 (1 + \sin^2 \theta) \big)$ ve $\theta' = 1$ olduğunu gösterin.
-2. Denge noktası içermeyen bir tuzak bölgesi olan $a \le r \le b$ dairesel halkasını bulun ve sistemin bir periyodik yörüngesi olduğu sonucuna varın.
+2. Denge noktası içermeyen bir tuzak bölgesi olan bir $a \le r \le b$ dairesel halkası bulun ve sistemin bir periyodik yörüngesi olduğu sonucuna varın.
 3. Her periyodik yörüngenin $1/\sqrt2 \le r \le 1$ dairesel halkasında yer aldığını gösterin.
 :::
 
@@ -62,14 +62,14 @@ $S$, $|x| < 1$ şeridi olsun, $\varepsilon > 0$ olsun, $H(x, y) = (1 - x^2)/(1 +
 $a$ irrasyonel olsun ve $\{ t \}$, $t$ sayısının kesirli kısmını göstersin.
 
 1. $k = 0, 1, 2, \dots$ için $\{ k a \}$ sayılarının birbirinden farklı olduğunu gösterin.
-2. $N \ge 1$ verilsin. Güvercin yuvası ilkesiyle $\{ 0 \cdot a \}, \dots, \{ N a \}$ sayılarından ikisinin birbirine $1/N$ kadar yakın olduğunu gösterin ve bir $m \ge 1$ için $\{ m a \}$ sayısının $(0, 1/N)$ ya da $(1 - 1/N, 1)$ aralığında olduğunu çıkarın.
+2. $N \ge 1$ verilsin. Güvercin yuvası ilkesiyle $\{ 0 \cdot a \}, \dots, \{ N a \}$ sayılarından ikisinin birbirine uzaklığının $1/N$'yi aşmadığını gösterin ve bir $m \ge 1$ için $\{ m a \}$ sayısının $(0, 1/N)$ ya da $(1 - 1/N, 1)$ aralığında olduğunu çıkarın.
 3. $k \ge 0$ için $\{ k a \}$ dizisinin $[0, 1]$ içinde yoğun olduğu sonucuna varın ve @sec:pbt-next kısmındaki akışın simit üzerindeki her yörüngesinin $\omega$-limit kümesinin bütün simit olduğunu gösterin.
 :::
 
 ::: exercise exr:pbt-glycolysis-corners {level=2}
 @ex:pbt-glycolysis örneğinde alan, $K$ beşgeninin sınırına bazı noktalarda teğettir.
 
-1. Bu noktaları bulun: $(0, 0)$, $(0, b/a)$ ve $(b, b/a)$ köşeleri ile sıfır eğimli eğri üzerindeki düşey kenarın üst ucu.
+1. Bu noktaları bulun: $(0, 0)$, $(0, b/a)$ ve $(b, b/a)$ köşeleri ile düşey kenarın sıfır eğimli eğri üzerindeki üst ucu.
 2. Bu noktaların her birinde, küçük $t \ge 0$ için çözümün $K$ içinde kaldığını gösterin, böylece @lem:pbt-boundary uygulanabilir. $(0, b/a)$ noktasında $x'$, $y'$, $y''$ ve $y'''$ değerlerini hesaplayın.
 3. $a = 0.08$ ve $b = 0.6$ için düşey kenarın $x \approx 7.97$ noktasında olduğunu gösterin. Burada $x + y = b + b/a$ doğrusu $y = x/(a + x^2)$ sıfır eğimli eğrisini keser.
 :::
@@ -110,7 +110,7 @@ $\boldsymbol{\xi}$ noktasının çözümü her $t \ge 0$ için var olsun.
 $\mathbf{f}$, $\mathbb{R}^2$ üzerinde $C^2$ sınıfından olsun ve $K = \{ a \le r \le b \}$ denge noktası içermeyen bir tuzak bölgesi olsun.
 
 1. $K$ kümesinin bir $\Gamma$ periyodik yörüngesi içerdiğini gösterin.
-2. $\Gamma$ yörüngesinin iç bölgesinin bir denge noktası içerdiğini ve $\Gamma$ yörüngesinin $r < a$ dairesini çevrelediğini gösterin.
+2. $\Gamma$ yörüngesinin iç bölgesinin bir denge noktası içerdiğini ve $\Gamma$ yörüngesinin $r < a$ diskini çevrelediğini gösterin.
 3. $K$ üzerinde $\operatorname{div} \mathbf{f} < 0$ ise $K$ kümesinin tek bir periyodik yörünge içerdiğini gösterin.
 :::
 

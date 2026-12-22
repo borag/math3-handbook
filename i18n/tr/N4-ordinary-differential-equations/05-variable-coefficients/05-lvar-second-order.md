@@ -60,16 +60,16 @@ Karakteristik polinomu $\lambda^2 + (a - 1)\lambda + b$, @eq:lvar-indicial denkl
 ::: lean prop:lvar-euler-cauchy
 :::
 
-$(-\infty, 0)$ üzerinde $t$ yerine $|t|$ alınarak aynı sonuç geçerlidir. $t = 0$ noktasında baş katsayı $t^2$ sıfırlanır ve çözümler böyle bir noktada neler olabileceğini gösterir. Orada pürüzsüz olabilirler: $t^2 y'' - 2ty' + 2y = 0$ için $t$ ve $t^2$ gibi. Sonsuza ıraksayabilirler: $t^{-1}$ gibi. Ya da sonsuz sık salınabilirler: üçüncü durumdaki gibi. Bölüm 6, düzgün tekil bir noktanın yakınında her denklemin bir Euler-Cauchy denklemine benzediğini gösterir.
+$(-\infty, 0)$ üzerinde $t$ yerine $|t|$ alınarak aynı sonuç geçerlidir. $t = 0$ noktasında baş katsayı $t^2$ sıfırlanır ve çözümler böyle bir noktada neler olabileceğini gösterir. Orada pürüzsüz olabilirler: $t^2 y'' - 2ty' + 2y = 0$ için $t$ ve $t^2$ gibi. Sonsuza ıraksayabilirler: $t^{-1}$ gibi. Ya da sonsuz kez salınabilirler: üçüncü durumdaki gibi. Bölüm 6, düzgün tekil bir noktanın yakınında her denklemin bir Euler-Cauchy denklemine benzediğini gösterir.
 
 ::: example ex:lvar-euler-double (Çift kök)
-$t^2 y'' - t y' + y = 0$ için @eq:lvar-indicial denklemi $r^2 - 2r + 1 = 0$ olur ve çift kökü $1$'dir. Çözümler $c_1 t + c_2 t \ln t$'dir. $y_1 = t$'den mertebe düşürme aynı sonucu verir: $p = -1/t$, $w = t$, $v' = t / t^2 = 1/t$ ve $y_2 = t \ln t$.
+$t^2 y'' - t y' + y = 0$ için @eq:lvar-indicial denklemi $r^2 - 2r + 1 = 0$ olur ve çift katlı kökü $1$'dir. Çözümler $c_1 t + c_2 t \ln t$'dir. $y_1 = t$'den mertebe düşürme aynı sonucu verir: $p = -1/t$, $w = t$, $v' = t / t^2 = 1/t$ ve $y_2 = t \ln t$.
 :::
 
 $t^2 y'' + t y' + y = 0$ için kökler $\pm i$'dir. $\cos(\ln t)$ ve $\sin(\ln t)$ çözümleri $\ln t$ cinsinden $2\pi$ periyoduyla salınır. @fig:lvar-euler-cauchy bunları $t$'ye ve $\ln t$'ye göre gösteriyor.
 
 ::: figure fig:lvar-euler-cauchy {fig=n4-lvar-euler-cauchy width=0.95}
-$t^2 y'' + t y' + y = 0$ denkleminin $\cos(\ln t)$ (sürekli çizgi) ve $\sin(\ln t)$ (kesikli çizgi) çözümleri. Solda: $t \in (0, 1.5]$ üzerinde; sıfırlar $t = 0$ noktasında, $e^{-k\pi}$ ve $e^{-k\pi - \pi/2}$ noktalarında yığılır. Sağda: aynı fonksiyonlar $\ln t \in [-12, 0.5]$ üzerinde; burada $\cos s$ ve $\sin s$ olurlar. Her iki panelde de iki fonksiyonun sıfırları sırayla gelir.
+$t^2 y'' + t y' + y = 0$ denkleminin $\cos(\ln t)$ (sürekli çizgi) ve $\sin(\ln t)$ (kesikli çizgi) çözümleri. Solda: $t \in (0, 1.5]$ üzerinde; $e^{-k\pi}$ ve $e^{-k\pi - \pi/2}$ noktalarındaki sıfırlar $t = 0$'da yığılır. Sağda: aynı fonksiyonlar $\ln t \in [-12, 0.5]$ üzerinde; burada $\cos s$ ve $\sin s$ olurlar. Her iki panelde de iki fonksiyonun sıfırları sırayla gelir.
 :::
 
 ## İki çözümün sıfırları sırayla gelir

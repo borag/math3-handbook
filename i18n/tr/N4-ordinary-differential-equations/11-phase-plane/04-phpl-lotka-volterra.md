@@ -19,7 +19,7 @@ Burada $x$ av nüfusunun büyüklüğü, $y$ ise avcı nüfusunun büyüklüğü
 
 Av, avcı yokken $a$ hızıyla çoğalır. Bir av ile bir avcının her karşılaşması, $xy$ ile orantılı bir hızla, avı azaltır ve avcıları besler. Av yokken avcılar $c$ hızıyla ölür. @sec:phpl-nullclines kısmındaki rekabet eden türlerde olduğu gibi eksenler değişmezdir, bu yüzden açık $Q$ kadranı da değişmezdir. Eksenler üzerinde çözümler açıkça yazılabilir: $y = 0$ ile $x = x_0 e^{at}$ ve $x = 0$ ile $y = y_0 e^{-ct}$. Yani orijin, eksenleri ayırıcı eğrileri olan bir eyerdir. $Q$ içindeki tek denge noktası $\mathbf{p} = (c/d, \, a/b)$ noktasıdır.
 
-@ex:exu-lotka-volterra-time-change içindeki, $1/(xy)$ çarpanlı zaman değişimi, $a = b = c = d = 1$ durumunda bir ilk integral bulur ve aynısı genel durumda da işe yarar. Şu fonksiyon olsun:
+@ex:exu-lotka-volterra-time-change içindeki, $1/(xy)$ çarpanlı zaman değişimi, $a = b = c = d = 1$ durumunda bir ilk integral bulur ve aynısı genel durumda da işe yarar. Şu fonksiyonu tanımlayalım:
 $$ H(x, y) = d x - c \log x + b y - a \log y . $$ {#eq:phpl-lv-integral}
 $Q$ içindeki bir çözüm boyunca şu eşitlik geçerlidir:
 $$ \frac{d}{dt} H = \Big( d - \frac{c}{x} \Big) x (a - b y) + \Big( b - \frac{a}{y} \Big) y (dx - c) = (dx - c)(a - by) + (by - a)(dx - c) = 0 . $$
@@ -51,7 +51,7 @@ $x_0 = 1.25$, $1.5$, $2$, $3$ ve $4$ için $(x_0, 2)$ noktalarından geçen $x' 
 :::
 
 ::: figure fig:phpl-populations {fig=n4-phpl-populations width=1.0}
-$x(0) = y(0) = 2$ olan çözüm için av $x(t)$ (vurgu renginde) ve avcılar $y(t)$ (koyu), $4.615$ periyotlu iki periyot boyunca. Kesikli çizgiler $1$ ve $2$ ortalamalarıdır. Avcıların her tepesi, avın bir tepesinden sonra gelir.
+$x(0) = y(0) = 2$ olan çözüm için av $x(t)$ (vurgu renginde) ve avcılar $y(t)$ (koyu), her biri $4.615$ olan iki periyot boyunca. Kesikli çizgiler $1$ ve $2$ ortalamalarıdır. Avcıların her tepesi, avın bir tepesinden sonra gelir.
 :::
 
 ## Balık avı

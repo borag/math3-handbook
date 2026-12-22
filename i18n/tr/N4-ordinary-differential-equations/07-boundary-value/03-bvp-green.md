@@ -45,7 +45,7 @@ $Lu = Lv = 0$ olduğundan bu, $Ly = A \, Lv + B \, Lu + g = g$ verir. $t = a$ i�
 Sabit bir $s$ için $t \mapsto G(t, s)$ fonksiyonu $[a, s]$ üzerinde $u$'nun, $[s, b]$ üzerinde $v$'nin bir katıdır. Bu, denklemi ve koşulları verir. Türevin $t = s$ noktasındaki sıçraması $\frac{u(s) v'(s) - u'(s) v(s)}{W(s)} = 1$ olur.
 :::
 
-@eq:lvar-green formülündeki sabitlerin değişimi çekirdeği $s > t$ için sıfırdır: $t$ anındaki bir başlangıç değer probleminin çözümü yalnızca $t$'den önceki kuvvete bağlıdır. Bir sınır değer probleminin Green fonksiyonu ise köşegenin hiçbir yanında sıfır değildir.
+@eq:lvar-green formülündeki sabitlerin değişimi çekirdeği $s > t$ için sıfırdır: bir başlangıç değer probleminin $t$ anındaki çözümü yalnızca $t$'den önceki kuvvete bağlıdır. Bir sınır değer probleminin Green fonksiyonu ise köşegenin hiçbir yanında sıfır değildir.
 
 Teoremin son cümlesi fiziksel bir yorum verir. $g$, $s$ civarında yoğunlaşmışsa ve $\int g = 1$ ise $y$, $G(\cdot, s)$'ye yakındır. Demek ki $G(\cdot, s)$, $s$ noktasındaki birim kaynağa verilen tepkidir.
 

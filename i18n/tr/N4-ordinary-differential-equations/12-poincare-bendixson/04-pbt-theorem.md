@@ -15,7 +15,7 @@ $\mathbf{f} \colon W \to \mathbb{R}^2$, $W \subseteq \mathbb{R}^2$ açık kümes
 ::: proof
 @thm:pbt-limit-set gereğince $\Omega = \omega(\boldsymbol{\xi})$ kümesi boş değildir, kompakttır, bağlantılıdır ve değişmezdir.
 
-*$\Omega$ bir periyodik yörünge içerir.* $\mathbf{y} \in \Omega$ alın. Çözümü her $t \in \mathbb{R}$ için $\Omega$ içinde kalır, bu yüzden $\omega(\mathbf{y})$ boş değildir ve $\Omega$ kapalı olduğundan $\omega(\mathbf{y}) \subseteq \Omega$ olur. $\mathbf{z} \in \omega(\mathbf{y})$ alın. $\mathbf{z}$ bir denge noktası değildir, bu yüzden bir $L$ transversalı üzerindedir. @lem:pbt-flow-box gereğince $\mathbf{y}$ noktasının çözümü $L$ ile keyfi derecede geç zamanlarda, $\mathbf{z}$'ye yakınsayan noktalarda kesişir. Bu noktalar $\mathbf{y}$'nin yörüngesinde, dolayısıyla $\Omega$ içindedir ve @prop:pbt-one-crossing gereğince $\Omega \cap L$ en çok bir nokta içerir. Demek ki $\mathbf{y}$'nin çözümü $\mathbf{z}$'den iki farklı zamanda geçer. Çözüm sabit değildir, bu yüzden periyodiktir (@exr:exu-periodic). Yörüngesine $\Gamma$ deyin. $\Gamma$, $\Omega$ içinde bir periyodik yörüngedir.
+*$\Omega$ bir periyodik yörünge içerir.* $\mathbf{y} \in \Omega$ alın. Çözümü her $t \in \mathbb{R}$ için $\Omega$ içinde kalır, bu yüzden $\omega(\mathbf{y})$ boş değildir ve $\Omega$ kapalı olduğundan $\omega(\mathbf{y}) \subseteq \Omega$ olur. $\mathbf{z} \in \omega(\mathbf{y})$ alın. $\mathbf{z}$ bir denge noktası değildir, bu yüzden bir $L$ transversalı üzerindedir. @lem:pbt-flow-box gereğince $\mathbf{y}$ noktasının çözümü $L$ ile keyfî derecede geç zamanlarda, $\mathbf{z}$'ye yakınsayan noktalarda kesişir. Bu noktalar $\mathbf{y}$'nin yörüngesinde, dolayısıyla $\Omega$ içindedir ve @prop:pbt-one-crossing gereğince $\Omega \cap L$ en çok bir nokta içerir. Demek ki $\mathbf{y}$'nin çözümü $\mathbf{z}$'den iki farklı zamanda geçer. Çözüm sabit değildir, bu yüzden periyodiktir (@exr:exu-periodic). Yörüngesine $\Gamma$ deyin. $\Gamma$, $\Omega$ içinde bir periyodik yörüngedir.
 
 *$\Omega = \Gamma$.* Öyle olmadığını varsayın. $\Gamma$ kümesi kompakttır, bu yüzden $\Omega$ içinde kapalıdır. $\Omega$ bağlantılı olduğundan $\Gamma$, $\Omega$ içinde açık değildir. Dolayısıyla $\mathbf{w}_k \in \Omega \setminus \Gamma$ ve $\mathbf{w}_k \to \mathbf{w} \in \Gamma$ olan noktalar vardır. $\mathbf{w}$ noktasından geçen bir $L$ transversalı ve $\mathbf{w}$ noktasında bir $\Psi$ akış kutusu alın. Büyük $k$ için $\mathbf{w}_k$ noktası kutunun içindedir, yani bir küçük $u$ için $\varphi_{u}(\mathbf{w}_k) \in L$ olur. Bu nokta $\Omega$ içindedir, çünkü $\Omega$ değişmezdir. $\mathbf{w}$ de değildir, çünkü $\mathbf{w}_k$ noktasının yörüngesi $\Gamma$ değildir ve farklı yörüngeler ayrıktır. Böylece $\Omega \cap L$ iki nokta içerir. Bu, @prop:pbt-one-crossing ile çelişir.
 :::
@@ -23,7 +23,7 @@ $\mathbf{f} \colon W \to \mathbb{R}^2$, $W \subseteq \mathbb{R}^2$ açık kümes
 @thm:pbt-limit-set gereğince $\varphi_t(\boldsymbol{\xi})$ noktasının $\Gamma = \omega(\boldsymbol{\xi})$ periyodik yörüngesine uzaklığı $0$'a yakınsar. Ya $\boldsymbol{\xi} \in \Gamma$ olur ya da çözüm $\Gamma$'ya doğru spiral çizer: çözümün, $\Gamma$ üzerindeki bir noktadan geçen bir transversalla kesişimleri, o noktaya yakınsayan monoton bir dizi oluşturur. İkinci durumda ardışık iki kesişim arasından başka hiçbir periyodik yörünge geçmez. Çünkü böyle bir yörünge aradaki doğru parçasını kesmek zorunda kalırdı ve çözüm onu geçemezdi. Dolayısıyla $\Gamma$'nın $\boldsymbol{\xi}$ tarafında, yakınında başka bir periyodik yörünge yoktur. @sec:pbt-poincare-map, çözümlerin ona ne kadar hızlı yaklaştığını ölçer. @fig:pbt-proof ispatın iki adımını gösteriyor.
 
 ::: figure fig:pbt-proof {fig=n4-pbt-proof panels=2 width=1.0}
-$\mu = 0.3$ için van der Pol sistemi üzerinde @thm:pbt-poincare-bendixson teoreminin ispatı. (a) $(0.1, 0)$ noktasından başlayan çözüm, pozitif $x$ ekseni üzerindeki $L$ transversalını, çevrimin kesişim noktasına (vurgu renginde) doğru artan noktalarda keser. (b) $(4, 0)$ noktasından başlayan çözüm onu aynı noktaya doğru azalan noktalarda keser. Her panelde limit kümesi $L$ ile bir kez kesişir.
+$\mu = 0.3$ için van der Pol sistemi üzerinde @thm:pbt-poincare-bendixson teoreminin ispatı. (a) $(0.1, 0)$ noktasından başlayan çözüm, pozitif $x$ ekseni üzerindeki $L$ transversalını, çevrimin (vurgu renginde) kesişim noktasına doğru artan noktalarda keser. (b) $(4, 0)$ noktasından başlayan çözüm onu aynı noktaya doğru azalan noktalarda keser. Her panelde limit kümesi $L$ ile bir kez kesişir.
 :::
 
 ## Denge noktaları içeren limit kümeleri
@@ -35,7 +35,7 @@ $\boldsymbol{\xi}$ noktasından başlayan çözüm, her $t \ge 0$ için bir $K \
 
 1. $\omega(\boldsymbol{\xi})$ tek bir denge noktasıdır.
 2. $\omega(\boldsymbol{\xi})$ bir periyodik yörüngedir.
-3. $\omega(\boldsymbol{\xi})$, sonlu sayıda denge noktasından ve $\alpha$-limit kümesi ile $\omega$-limit kümesi bu denge noktalarından biri olan $\Gamma$ yörüngelerinden oluşur.
+3. $\omega(\boldsymbol{\xi})$, sonlu sayıda denge noktasından ve $\alpha$-limit kümesi de $\omega$-limit kümesi de bu denge noktalarından biri olan $\Gamma$ yörüngelerinden oluşur.
 :::
 
 ::: proof

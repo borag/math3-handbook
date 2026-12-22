@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:pbt-cycles kısmındaki örnekler bu bölümün sorusunu akla getirir: $t \to \infty$ iken bir çözüm nereye gider? Düzlemde, çözüm sınırlı kaldığında cevap kısadır. Çözüm bir denge noktasına, bir kapalı yörüngeye ya da yörüngelerle birleşen bir denge noktaları zincirine gider. Soruyu kesinleştiren araç, çözümün keyfî olarak geç zamanlarda yakınına geri döndüğü noktaların kümesidir.
+@sec:pbt-cycles kısmındaki örnekler bu bölümün sorusunu akla getirir: $t \to \infty$ iken bir çözüm nereye gider? Düzlemde, çözüm sınırlı kaldığında cevap kısadır. Çözüm bir denge noktasına, bir kapalı yörüngeye ya da yörüngelerle birbirine bağlanan denge noktalarından oluşan bir zincire gider. Soruyu kesinleştiren araç, çözümün keyfî olarak geç zamanlarda yakınına geri döndüğü noktaların kümesidir.
 
 ## $\omega$-limit kümesi
 
 ::: definition def:pbt-omega-limit (Limit kümeleri)
-$\boldsymbol{\xi} \in W$, çözümü her $t \ge 0$ için var olan bir nokta olsun. **$\omega$-limit kümesi** (omega-limit set) $\omega(\boldsymbol{\xi})$, $t_k \to \infty$ olacak şekilde $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ koşulunu sağlayan zamanlar bulunan $\mathbf{q}$ noktalarının kümesidir. Çözüm her $t \le 0$ için var olduğunda, **$\alpha$-limit kümesi** (alpha-limit set) $\alpha(\boldsymbol{\xi})$, bazı $t_k \to -\infty$ zamanları için $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ olan $\mathbf{q}$ noktalarının kümesidir.
+$\boldsymbol{\xi} \in W$, çözümü her $t \ge 0$ için var olan bir nokta olsun. **$\omega$-limit kümesi** (omega-limit set) $\omega(\boldsymbol{\xi})$, $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ olacak şekilde $t_k \to \infty$ zamanlarının bulunduğu $\mathbf{q}$ noktalarının kümesidir. Çözüm her $t \le 0$ için var olduğunda, **$\alpha$-limit kümesi** (alpha-limit set) $\alpha(\boldsymbol{\xi})$, bazı $t_k \to -\infty$ zamanları için $\varphi_{t_k}(\boldsymbol{\xi}) \to \mathbf{q}$ olan $\mathbf{q}$ noktalarının kümesidir.
 :::
 
 ::: lean def:pbt-omega-limit

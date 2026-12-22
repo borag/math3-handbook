@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:bvp-which {level=1}
-Her problem için çözümün olmadığına, tek bir çözüm olduğuna ya da sonsuz sayıda çözüm olduğuna karar verin ve çözümleri bulun.
+Her problemin hiç çözümü mü olmadığına, tek bir çözümü mü, yoksa sonsuz sayıda çözümü mü olduğuna karar verin ve çözümleri bulun.
 
 1. $[0, \pi]$ aralığında $y'' + y = 0$, $y(0) = 0$ ve $y'(\pi) = 1$.
 2. $[0, \pi]$ aralığında $y'' + y = 0$, $y'(0) = 0$ ve $y'(\pi) = 1$.
@@ -76,7 +76,7 @@ $[0, \pi]$ aralığında $y(0) = y(\pi) = 0$ ile $y'' + y = g$ problemini ele al
 
 ::: exercise exr:bvp-compute {level=2 compute=true}
 1. @alg:bvp-shooting algoritmasını kendi Runge-Kutta çözücünüzle programlayın ya da Go paketi `bvp`'yi kullanın. $y'' = \frac32 y^2$, $y(0) = 4$, $y(1) = 1$ için $m$ değerini $-50$'den $0$'a $1$ adımlarla değiştirerek $F(m)$ değerini hesaplayın, işaret değişimlerini bulun ve her iki eğimi $8$ basamağa kadar bulun. Birincisini $4/(1 + t)^2$ kesin çözümüyle karşılaştırın.
-2. $[0, 1]$ aralığında $y(0) = y(1) = 0$ ile $-y'' + y = 1$ problemini @alg:bvp-tridiagonal algoritmasıyla $n = 10, 20, 40, 80$ için çözün. @exr:bvp-green-helmholtz alıştırmasındaki kesin çözümle karşılaştırın ve $n$ iki katına çıktığında hatanın yaklaşık $4$ kat azaldığını ve @thm:bvp-finite-difference teoremindeki sınırın altında kaldığını kontrol edin.
+2. $[0, 1]$ aralığında $y(0) = y(1) = 0$ ile $-y'' + y = 1$ problemini @alg:bvp-tridiagonal algoritmasıyla $n = 10, 20, 40, 80$ için çözün. @exr:bvp-green-helmholtz alıştırmasındaki kesin çözümle karşılaştırın ve $n$ iki katına çıktığında hatanın yaklaşık $4$'te birine indiğini ve @thm:bvp-finite-difference teoremindeki sınırın altında kaldığını kontrol edin.
 3. Aynı problemi atış yöntemiyle çözün ve iki yöntemi $t = \frac12$ noktasında karşılaştırın.
 :::
 
@@ -93,7 +93,7 @@ Burada integraller `intervalIntegral` olarak yazılsın.
 $[0, 2\pi]$ aralığında $y(0) = y(2\pi)$, $y'(0) = y'(2\pi)$ periyodik koşullarıyla $y'' + y = g$ problemini ele alın.
 
 1. Homojen problemin çözüm uzayının boyutunun $2$ olduğunu gösterin.
-2. Problemin çözümünün olması için gerek ve yeter koşulun $\int_0^{2\pi} g(t) \cos t \, dt = 0$ ve $\int_0^{2\pi} g(t) \sin t \, dt = 0$ olduğunu gösterin. $y_p(0) = y_p'(0) = 0$ olan $y_p(t) = \int_0^t \sin(t - s) g(s) \, ds$ çözümünü kullanın.
+2. Problemin ancak ve ancak $\int_0^{2\pi} g(t) \cos t \, dt = 0$ ve $\int_0^{2\pi} g(t) \sin t \, dt = 0$ ise çözümü olduğunu gösterin. $y_p(0) = y_p'(0) = 0$ olan $y_p(t) = \int_0^t \sin(t - s) g(s) \, ds$ çözümünü kullanın.
 3. $g = \cos 2t$ için bütün çözümleri bulun.
 :::
 

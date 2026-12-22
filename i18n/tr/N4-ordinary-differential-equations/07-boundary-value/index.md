@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - iki çözümden Green fonksiyonunu kurmak, çözümü verdiğini ispatlamak ve öz-eşlenik biçimdeki bir denklem için simetrik olduğunu göstermek;
 - maksimum ilkesini ispatlamak ve onu Green fonksiyonunun işaretini bulmak ve çözümleri karşılaştırmak için kullanmak;
 - Dirichlet, Neumann ve periyodik koşullarla $y'' + \lambda y = 0$ denkleminin özdeğerlerini ve özfonksiyonlarını bulmak ve bir fonksiyonu özfonksiyonlarla açmak;
-- $L(b - a)^2 < 8$ olduğunda $y'' = f(t, y)$ doğrusal olmayan probleminin tek bir çözümü olduğunu ispatlamak ve sınır değer problemlerini atışla ve hata sınırı veren sonlu farklarla çözmek.
+- $L(b - a)^2 < 8$ olduğunda $y'' = f(t, y)$ doğrusal olmayan probleminin tek bir çözümü olduğunu ispatlamak ve sınır değer problemlerini atışla ve bir hata sınırıyla birlikte sonlu farklarla çözmek.
 
 ## Ön koşullar
 

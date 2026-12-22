@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir davula ve bir tele vurun. Aynı perdede bile farklı ses verirler. Telin üst sesleri, en düşük frekansının iki, üç ve dört katındadır. Davulun üst sesleri ise en düşük frekansının $1.593$, $2.136$ ve $2.295$ katındadır. Bu sayılar, @fig:frob-opening içindeki fonksiyonların sıfırlarının oranlarıdır. Bu fonksiyonlar Bessel fonksiyonlarıdır. Bunlar, değişken katsayılı bir denklemin çözümleridir ve hiçbir elemanter fonksiyon bu denklemi çözmez.
 
 ::: figure fig:frob-opening {fig=n4-frob-opening width=1.0}
-Dairesel bir davulun üç modu, yukarıdan görünüşle: en düşük mod $J_0(j_{0,1} r)$ (solda), $J_1(j_{1,1} r) \cos\theta$ modu (ortada) ve $J_0(j_{0,2} r)$ modu (sağda), birim daire üzerinde. İki renk tonu, zarın bir anda durgun konumunun üstünde ve altında olduğu yerleri gösterir. Çizgiler, zarın durgun kaldığı düğüm çizgileridir. Sağdaki modun iç düğüm çemberinin yarıçapı $j_{0,1}/j_{0,2} = 0.4357$'dir.
+Dairesel bir davulun üç modu, yukarıdan görünüşle: en düşük mod $J_0(j_{0,1} r)$ (solda), $J_1(j_{1,1} r) \cos\theta$ modu (ortada) ve $J_0(j_{0,2} r)$ modu (sağda), birim disk üzerinde. İki renk tonu, zarın bir anda durgun konumunun üstünde ve altında olduğu yerleri gösterir. Çizgiler, zarın durgun kaldığı düğüm çizgileridir. Sağdaki modun iç düğüm çemberinin yarıçapı $j_{0,1}/j_{0,2} = 0.4357$'dir.
 :::
 
 Bu bölümde ikinci mertebeden doğrusal denklemleri kuvvet serileriyle çözeceksiniz. Bir adi noktada katsayılar analitiktir ve çözümler, katsayıları bir indirgeme bağıntısından çıkan kuvvet serileridir. Legendre, Hermite ve Airy denklemleri bu türdendir. İlk ikisinin, bir parametrenin özel değerleri için polinom çözümleri vardır.

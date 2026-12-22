@@ -118,14 +118,14 @@ $B = \begin{pmatrix} -1 & -4 \\ 4 & -1 \end{pmatrix}$ olsun ve $R(\theta)$, $\th
 $x' = -x + y^2$, $y' = y$ sistemini ele alın.
 
 1. Orijinin kararsız ve kararlı kümesini bulun.
-2. Zamanı ters çevirin ve $x$ ile $y$'nin adlarını değiştirin. Yeni sistemin @eq:lzn-planar-saddle biçiminde olduğunu ve kararlı kümesinin, eski sistemin kararsız kümesinin koordinatları değiştirilmiş hâli olduğunu gösterin. @prop:lzn-planar-saddle neden doğrudan uygulanamaz ve hangi kesme fonksiyonu onu uygulanabilir yapar?
+2. Zamanı ters çevirin ve $x$ ile $y$'nin adlarının yerini değiştirin. Yeni sistemin @eq:lzn-planar-saddle biçiminde olduğunu ve kararlı kümesinin, eski sistemin kararsız kümesinin koordinatlarının yeri değiştirilmiş hâli olduğunu gösterin. @prop:lzn-planar-saddle neden doğrudan uygulanamaz ve hangi kesme fonksiyonu onu uygulanabilir yapar?
 3. Doğrusallaştırmayla pürüzsüz bir eşleniklik bulun.
 :::
 
 ::: exercise exr:lzn-hartman-paper {level=4 source=hartman1960}
 Hartman'ın makalesi [@hartman1960], bugün Grobman'ın adıyla birlikte onun adını da taşıyan teoremi ispatlar. Makale önce, modülü $1$ olan özdeğeri bulunmayan bir $A$ matrisi ve Lipschitz sabiti küçük bir $\mathbf{F}$ pertürbasyonu için $\mathbb{R}^n$'nin $\mathbf{x} \mapsto A\mathbf{x} + \mathbf{F}(\mathbf{x})$ dönüşümleri üzerine bir lemma ispatlar, sonra diferansiyel denklemlere geçer.
 
-1. Lemmayı okuyun ve $A$ ile $\mathbf{F}$ üzerindeki varsayımlarını sıralayın. $\mathbf{y}' = A\mathbf{y}$ hiperbolik ise $e^{A}$ matrisinin modülü $1$ olan bir özdeğeri olmadığını gösterin.
+1. Lemmayı okuyun ve $A$ ile $\mathbf{F}$ üzerindeki varsayımlarını listeleyin. $\mathbf{y}' = A\mathbf{y}$ hiperbolik ise $e^{A}$ matrisinin modülü $1$ olan bir özdeğeri olmadığını gösterin.
 2. @sec:lzn-stable-manifold kısmındaki gibi bir kesme fonksiyonunun, $\mathbf{x}' = A\mathbf{x} + \mathbf{r}(\mathbf{x})$ sisteminin $1$ zamanlı dönüşümünü lemmanın uygulanabildiği bir dönüşüme nasıl çevirdiğini açıklayın.
 3. $\varphi_t$, $\mathbb{R}^n$ üzerinde bir akış olsun ve $\mathbf{h}$, $\mathbf{h} \circ \varphi_1 = e^{A} \circ \mathbf{h}$ sağlayan bir homeomorfizma olsun. $\mathbf{H}(\mathbf{x}) = \int_0^1 e^{-sA} \mathbf{h}(\varphi_s(\mathbf{x})) \, ds$ fonksiyonunun her $t$ için $\mathbf{H} \circ \varphi_t = e^{tA} \circ \mathbf{H}$ sağladığını gösterin. Sınırlı sürekli bir $\mathbf{u}$ ile $I + \mathbf{u}$ biçimindeki eşleniklik tek ise $\mathbf{H} = \mathbf{h}$ olduğunu gösterin.
 4. @eq:lzn-quadratic-saddle sisteminin doğrusallaştırmasıyla eşlenikliği pürüzsüzdür, @exr:lzn-sinks-conjugate içindeki eşleniklik ise değildir. İkincisi pürüzsüz bir eşleniklikle değiştirilebilir mi?
@@ -136,5 +136,5 @@ Kermack ve McKendrick [@kermack1927], duyarlı, enfekte ve çıkarılmış kişi
 
 1. Sabit hızlar durumunda $\frac{dx}{dt}$, $\frac{dy}{dt}$ ve $\frac{dz}{dt}$ için yazdıkları denklemleri bulun ve bunları @eq:lzn-sir ile ilişkilendirin. @ex:lzn-sir içindeki $\rho$ gösteriminde eşik yoğunlukları nedir?
 2. Başlangıç yoğunluğu eşiği küçük bir $n$ kadar aşarsa salgının bu yoğunluğu eşiğin yaklaşık aynı miktar altına indirdiğini gösterirler. Bunu, $I_0 \to 0$ ve küçük $n = S_0 - \rho$ için @exr:lzn-sir-threshold içindeki $S_\infty$ denkleminden türetin.
-3. 1905-06 Bombay vebasındaki haftalık ölümleri $\frac{dz}{dt} = 890 \operatorname{sech}^2(0.2 t - 3.4)$ ile uydururlar. $t = 0$ anından itibaren öngörülen toplam ölüm sayısını hesaplayın.
+3. 1905-06 Bombay vebasındaki haftalık ölümlere $\frac{dz}{dt} = 890 \operatorname{sech}^2(0.2 t - 3.4)$ eğrisini uydururlar. $t = 0$ anından itibaren öngörülen toplam ölüm sayısını hesaplayın.
 :::

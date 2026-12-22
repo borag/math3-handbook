@@ -46,7 +46,7 @@ Teklik ispatı hiçbir Lipschitz koşulu kullanmadı. Korunan bir nicelik olan p
 Denklem tam ve $F$ fonksiyonu $C^2$ sınıfındansa $M_y = F_{ty}$ ve $N_t = F_{yt}$ olur ve bu ikisi eşittir. Yıldız biçimli bir kümede bunun karşıtı da doğrudur.
 
 ::: theorem thm:foe-exact-test (Tamlık testi)
-$U$ düzlemin [[star-shaped]] olan bir açık kümesi olsun (örneğin bir daire ya da bir açık dikdörtgen) ve $M$ ile $N$ fonksiyonları $U$ üzerinde $C^1$ sınıfından olsun. $M + N y' = 0$ denklemi $U$ üzerinde ancak ve ancak şu eşitlik sağlanıyorsa tamdır:
+$U$ düzlemin [[star-shaped]] olan bir açık kümesi olsun (örneğin bir disk ya da bir açık dikdörtgen) ve $M$ ile $N$ fonksiyonları $U$ üzerinde $C^1$ sınıfından olsun. $M + N y' = 0$ denklemi $U$ üzerinde ancak ve ancak şu eşitlik sağlanıyorsa tamdır:
 $$ \frac{\partial M}{\partial y} = \frac{\partial N}{\partial t} \qquad \text{şu küme üzerinde: } U . $$ {#eq:foe-exact-test}
 :::
 
@@ -54,7 +54,7 @@ $$ \frac{\partial M}{\partial y} = \frac{\partial N}{\partial t} \qquad \text{ş
 Denklemin $F$ potansiyeliyle tam olduğunu varsayalım. O zaman $F_t = M$ ve $F_y = N$ fonksiyonları $C^1$ sınıfındandır, yani $F$ fonksiyonu $C^2$ sınıfındandır ve Schwarz teoremi (@thm:schwarz) $M_y = F_{ty} = F_{yt} = N_t$ eşitliğini verir. Tersine, @eq:foe-exact-test eşitliğinin geçerli olduğunu varsayalım. O zaman $(M, N)$, $U$ üzerinde bir [[closed-field]]dır (@def:closed-field). Poincaré lemmasına (@thm:poincare-lemma) göre yıldız biçimli bir kümedeki kapalı alan korunumludur. Alanın bir potansiyeli, denklemin de bir potansiyelidir.
 :::
 
-$(t_0, y_0)$ noktasını içeren bir dikdörtgen üzerinde potansiyel için daha basit bir formül vardır. Önce $M$ fonksiyonunu $(t_0, y_0)$ noktasından $(t, y_0)$ noktasına giden yatay doğru parçası boyunca, sonra $N$ fonksiyonunu $(t, y_0)$ noktasından $(t, y)$ noktasına giden düşey doğru parçası boyunca integralini alırız:
+$(t_0, y_0)$ noktasını içeren bir dikdörtgen üzerinde potansiyel için daha basit bir formül vardır. Önce $M$ fonksiyonunun $(t_0, y_0)$ noktasından $(t, y_0)$ noktasına giden yatay doğru parçası boyunca, sonra $N$ fonksiyonunun $(t, y_0)$ noktasından $(t, y)$ noktasına giden düşey doğru parçası boyunca integralini alırız:
 $$ F(t, y) = \int_{t_0}^{t} M(s, y_0) \, ds + \int_{y_0}^{y} N(t, s) \, ds . $$ {#eq:foe-rectangle-potential}
 @exr:foe-exact-test-proof alıştırmasında $F_t = M$ ve $F_y = N$ olduğu ispatlanır.
 
@@ -88,7 +88,7 @@ $M$ ve $N$ fonksiyonları bir $U$ açık dikdörtgeni üzerinde $C^1$ sınıfın
 ::: proof
 Birinci durumda $\mu$ fonksiyonu $y$'ye bağlı değildir ve $\mu' = p \mu$ olur. Dolayısıyla şunu buluruz:
 $$ (\mu M)_y = \mu M_y , \qquad (\mu N)_t = \mu' N + \mu N_t = \mu \big( (M_y - N_t) + N_t \big) = \mu M_y . $$
-İkisi eşittir ve dikdörtgen üzerinde @thm:foe-exact-test uygulanır. İkinci durum, $t$ ile $y$'nin rolleri değiştirilmiş aynı hesaptır: $(\mu M)_y = \mu' M + \mu M_y = \mu (N_t - M_y) + \mu M_y = \mu N_t = (\mu N)_t$.
+İkisi eşittir ve dikdörtgen üzerinde @thm:foe-exact-test uygulanır. İkinci durum, $t$ ile $y$'nin rollerinin yeri değiştirilmiş aynı hesaptır: $(\mu M)_y = \mu' M + \mu M_y = \mu (N_t - M_y) + \mu M_y = \mu N_t = (\mu N)_t$.
 :::
 
 ::: example ex:foe-linear-exact (Doğrusal denklemler)

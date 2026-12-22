@@ -22,7 +22,7 @@ Açı yalnızca $2\pi$ modülünde tanımlıdır, bu yüzden $(0, 0)$ ve $(2\pi,
 
 ## İki tür
 
-$x$ ve $y$, uygun birimlerle ölçülen iki popülasyonun büyüklükleri olsun. Her biri, öbürü yokken büyüklüğüyle orantılı olarak büyür ve değişim hızı iki büyüklüğe de bağlıdır. Bu türden iki model standarttır.
+$x$ ve $y$, uygun birimlerle ölçülen iki nüfusun büyüklükleri olsun. Her biri, öbürü yokken büyüklüğüyle orantılı olarak büyür ve değişim hızı iki büyüklüğe de bağlıdır. Bu türden iki model standarttır.
 
 ::: example ex:lzn-predator-prey (Avcı ve av)
 Lotka ve Volterra sisteminde
@@ -53,7 +53,7 @@ Düzlem sisteminin denge noktaları $I = 0$ olan noktalardır: enfekte kişi yok
 $$ \frac{dI}{dS} = \frac{\beta S I - \gamma I}{-\beta S I} = -1 + \frac{\rho}{S} , $$
 Dolayısıyla $S > 0$ için $I + S - \rho \ln S$ bir ilk integraldir. $\beta = 0.3$ ve $\gamma = 0.1$ (yani $\rho = \frac13$) ile $S = 0.99$, $I = 0.01$ başlangıcında enfekte oranı en yüksek değerine $S = \rho$ olduğu yerde ulaşır. Bu değer şudur:
 $$ I_{\max} = 1 - \rho \ln 0.99 - \rho + \rho \ln \rho = 0.3038 . $$
-Salgın, denge noktaları doğrusu üzerinde, $S_\infty - \rho \ln S_\infty = 1 - \rho \ln 0.99$ koşulunu sağlayan $S_\infty$ değerinde, yani $S_\infty = 0.0588$ noktasında biter. Dolayısıyla nüfusun yaklaşık $\%94$'ü bir noktada enfekte olur. @fig:lzn-sir bu çözümü ve bazı başka çözümleri gösteriyor.
+Salgın, denge noktaları doğrusu üzerinde, $S_\infty - \rho \ln S_\infty = 1 - \rho \ln 0.99$ koşulunu sağlayan $S_\infty$ değerinde, yani $S_\infty = 0.0588$ noktasında biter. Dolayısıyla nüfusun yaklaşık $\%94$'ü salgının bir anında enfekte olur. @fig:lzn-sir bu çözümü ve bazı başka çözümleri gösteriyor.
 :::
 
 ::: figure fig:lzn-sir {fig=n4-lzn-sir width=1.0}

@@ -12,7 +12,7 @@ Henri Poincaré'nin bir diferansiyel denklemin tanımladığı eğriler üzerine
 
 @thm:lzn-hartman-grobman, birbirinden bağımsız olarak D. M. Grobman [@grobman1959] tarafından Doklady'de yayımlanan kısa bir notta ve Philip Hartman [@hartman1960] tarafından bulundu. Hartman teoremi önce bir sabit nokta yakınındaki dönüşümler için, sonra akışlar için ispatladı. @exr:lzn-hartman-paper onun makalesini izler. Eberhard Hopf periyodik yörüngelerin doğuşu üzerine teoremi 1942'de, Poincaré ve A. A. Andronov'un düzlemsel durumlarından sonra, her boyuttaki sistemler için ispatladı. Makalesinin çevirisi, sonraki gelişmeler üzerine notlarla birlikte Marsden ve McCracken'ın kitabında [@marsden1976] yer alır.
 
-W. O. Kermack ve A. G. McKendrick [@kermack1927] SIR modelini 1927'de yazdı. Makaleleri, enfeksiyondan beri geçen süreye bağlı hızlara izin verir. Sabit hızlar durumunda eşik teoremini ispatlar. Bir salgın yalnızca duyarlı kişilerin yoğunluğu $\gamma / \beta$ değerini aştığında büyür. Sonra eşiğin altında, üstünde olanlar kadar kişi bırakır. Modeli, 1905-06 Bombay vebasındaki ölümlerle karşılaştırdılar (@exr:lzn-kermack-paper).
+W. O. Kermack ve A. G. McKendrick [@kermack1927] SIR modelini 1927'de yazdı. Makaleleri, enfeksiyondan beri geçen süreye bağlı hızlara izin verir. Sabit hızlar durumunda eşik teoremini ispatlar. Bir salgın ancak duyarlı kişilerin yoğunluğu $\gamma / \beta$ değerini aştığında büyür. Sonra bu yoğunluğu, başlangıçta eşiğin ne kadar üstündeyse eşiğin yaklaşık o kadar altına indirir. Modeli, 1905-06 Bombay vebasındaki ölümlerle karşılaştırdılar (@exr:lzn-kermack-paper).
 
 ## Buradan nereye
 

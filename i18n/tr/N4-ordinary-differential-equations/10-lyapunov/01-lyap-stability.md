@@ -30,10 +30,10 @@ $\mathbf{p}$ kararlıysa ve her $\boldsymbol{\xi} \in B_\eta$ için $t \to \inft
 
 İkinci koşul tek başına, $\mathbf{p}$ noktasının yakınındaki noktaları çektiğini söyler. $\mathbf{x}' = A\mathbf{x}$ doğrusal sistemi için A1, her çözüm $\mathbf{0}$'a yakınsadığında sistemin kararlı olduğunu söylemişti (@def:stable). Bu bölümün diliyle bu, $\mathbf{0}$'ın asimptotik kararlı bir denge noktası olduğu anlamına gelir. @cor:jor-stability gereğince bu, ancak ve ancak $A$'nın her özdeğerinin gerçek kısmı negatifse gerçekleşir.
 
-@fig:lyap-definitions üç durumu gösteriyor. Her panelde kesikli çemberin yarıçapı $\varepsilon$, taralı dairenin yarıçapı $\delta$'dır.
+@fig:lyap-definitions üç durumu gösteriyor. Her panelde kesikli çemberin yarıçapı $\varepsilon$, gölgeli diskin yarıçapı $\delta$'dır.
 
 ::: figure fig:lyap-definitions {fig=n4-lyap-definitions width=1.0}
-(a) $x_1' = x_2$, $x_2' = -4 x_1$ merkezi: yörüngeler $4 x_1^2 + x_2^2 = c$ elipsleridir ve yarıçapı $\delta = \varepsilon/2$ olan dairede başlayan bir çözüm, yarıçapı $\varepsilon$ olan dairede kalır. (b) $x_1' = -\frac14 x_1 + x_2$, $x_2' = -x_1 - \frac14 x_2$ kararlı odağı: çözüm $\mathbf{0}$'a yakın kalır ve ona yakınsar. (c) @ex:lyap-attract sistemi: orijin dışındaki her yörünge $(1, 0)$ denge noktasına yakınsar, ama onun hemen üstünde başlayan yörünge çemberin çevresinde bir kez dolanır.
+(a) $x_1' = x_2$, $x_2' = -4 x_1$ merkezi: yörüngeler $4 x_1^2 + x_2^2 = c$ elipsleridir ve yarıçapı $\delta = \varepsilon/2$ olan diskte başlayan bir çözüm, yarıçapı $\varepsilon$ olan diskte kalır. (b) $x_1' = -\frac14 x_1 + x_2$, $x_2' = -x_1 - \frac14 x_2$ kararlı odağı: çözüm $\mathbf{0}$'a yakın kalır ve ona yakınsar. (c) @ex:lyap-attract sistemi: orijin dışındaki her yörünge $(1, 0)$ denge noktasına yakınsar, ama onun hemen üstünde başlayan yörünge çemberin çevresinde bir kez dolanır.
 :::
 
 ## Doğrusal örnekler

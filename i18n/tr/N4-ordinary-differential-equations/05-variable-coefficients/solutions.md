@@ -162,7 +162,7 @@ $\nu = \frac12$ için bu $u'' + u = 0$ olur, dolayısıyla çözümler $y = t^{-
 :::
 
 ::: solution exr:lvar-floquet-paper
-1. $y_1, \dots, y_n$ bir temel sistem, $Y(t)$ de sütunları bunlar olan eşlik sisteminin matrisi olsun. O zaman @eq:lvar-shift eşitliğindeki gibi, tersinir bir $M$ matrisi için $Y(t + T) = Y(t) M$ olur. $M\mathbf{v} = \rho\mathbf{v}$ ise $y = \sum_k v_k y_k$ çözümü $y(t + T) = \rho\, y(t)$ sağlar. Kökler farklıysa özvektörler $\mathbb{C}^n$ için bir taban oluşturur ve onların verdiği $n$ çözüm bir temel sistem oluşturur.
+1. $y_1, \dots, y_n$ bir temel sistem, $Y(t)$ de eşlik sisteminin, sütunları bunlardan gelen matrisi olsun. O zaman @eq:lvar-shift eşitliğindeki gibi, tersinir bir $M$ matrisi için $Y(t + T) = Y(t) M$ olur. $M\mathbf{v} = \rho\mathbf{v}$ ise $y = \sum_k v_k y_k$ çözümü $y(t + T) = \rho\, y(t)$ sağlar. Kökler farklıysa özvektörler $\mathbb{C}^n$ için bir taban oluşturur ve onların verdiği $n$ çözüm bir temel sistem oluşturur.
 2. $M\mathbf{v}_1 = \rho \mathbf{v}_1$, $M\mathbf{v}_2 = \rho\mathbf{v}_2 + \mathbf{v}_1$ olan bir Jordan zinciri alın ve $y_1$, $y_2$ bunların verdiği çözümler olsun. O zaman $y_1(t + T) = \rho y_1(t)$ ve $y_2(t + T) = \rho y_2(t) + y_1(t)$ olur. @prop:lvar-floquet-solution gereğince $y_1 = e^{\mu t} p_1$ ve $p_1$'in periyodu $T$'dir. $p_2 = e^{-\mu t} y_2 - \frac{t}{\rho T} p_1$ olsun. O zaman
 $$ p_2(t + T) = \frac{1}{\rho} e^{-\mu t} \big( \rho y_2(t) + y_1(t) \big) - \frac{t + T}{\rho T} p_1(t) = e^{-\mu t} y_2(t) - \frac{t}{\rho T} p_1(t) = p_2(t) . $$
 Böylece $y_2 = e^{\mu t}\big( p_2 + \frac{t}{\rho T} p_1 \big)$ olur: periyodik bir fonksiyon artı $t$ çarpı periyodik bir fonksiyon, bunun $e^{\mu t}$ ile çarpımı.

@@ -49,7 +49,7 @@ $r_0 = 1$ için bu, birim çember $\Gamma$ üzerindeki $(\cos(t + \theta_0), \si
 @eq:pbt-polar sistemi. (a) İki yörünge birim çembere (vurgu renginde) spiral çizer; biri orijin yakınından, biri dışarıdan başlar. (b) Birkaç başlangıç yarıçapı için @eq:pbt-polar-solution içindeki $r(t)$ yarıçapı: $1$'e doğru artar ya da azalır.
 :::
 
-Aynı akıl yürütme, $C^1$ sınıfından herhangi bir $h$ fonksiyonu için $r' = r\,h(r)$, $\theta' = 1$ sisteminde de işler. $h$'nin $\rho > 0$ olan her sıfırı bir periyodik yörünge, yani $r = \rho$ çemberini verir. $h$, $\rho$ noktasında $+$'dan $-$'ye işaret değiştiriyorsa çemberi çeker, $-$'den $+$'ya değiştiriyorsa iter. $h$ işaretini koruyorsa bir yandan çeker, öbür yandan iter. Örneğin $r' = r(1 - r)(2 - r)$ sisteminin $r = 1$ üzerinde iten, $r = 2$ üzerinde çeken bir çemberi vardır.
+Aynı akıl yürütme, $C^1$ sınıfından herhangi bir $h$ fonksiyonu için $r' = r\,h(r)$, $\theta' = 1$ sisteminde de işler. $h$'nin $\rho > 0$ olan her sıfırı bir periyodik yörünge, yani $r = \rho$ çemberini verir. $h$, $\rho$ noktasında $+$'dan $-$'ye işaret değiştiriyorsa çember çeker, $-$'den $+$'ya değiştiriyorsa iter. $h$ işaretini koruyorsa çember bir yandan çeker, öbür yandan iter. Örneğin $r' = r(1 - r)(2 - r)$ sisteminin $r = 1$ üzerinde iten, $r = 2$ üzerinde çeken bir çemberi vardır.
 
 Bölüm 10, $x_1' = x_2$, $x_2' = -x_1 + x_2(1 - x_1^2 - x_2^2)$ sisteminin limit çevrimiyle LaSalle ilkesi aracılığıyla tanıştı (@ex:lyap-lasalle-circle). Bölüm 9 ise bir odak kararlılığını yitirdiğinde doğan küçük limit çevrimleri buldu (@thm:lzn-hopf). Bütün bu örneklerde çevrim bir çemberdir ya da çembere yakındır ve önceden bilinir. van der Pol denkleminde böyle değildir.
 

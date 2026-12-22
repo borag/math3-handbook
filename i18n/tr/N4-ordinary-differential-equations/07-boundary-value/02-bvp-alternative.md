@@ -22,7 +22,7 @@ Aşağıdaki iki durumdan biri ve yalnızca biri geçerlidir.
 :::
 
 ::: proof
-$y_1$, $y_2$; $L y = 0$ denkleminin $y_1(a) = 1$, $y_1'(a) = 0$ ve $y_2(a) = 0$, $y_2'(a) = 1$ koşullarını sağlayan çözümleri olsun. $y_p$ de $L y = g$ denkleminin $y_p(a) = y_p'(a) = 0$ koşullarını sağlayan çözümü olsun. @thm:lvar-global gereğince bunlar $[a, b]$ aralığının tamamında vardır. $L y = g$ denkleminin her çözümü, tek bir $(c_1, c_2)$ ikilisi için $y = y_p + c_1 y_1 + c_2 y_2$ biçimindedir; bu ikili $c_1 = y(a)$ ve $c_2 = y'(a)$'dır. $B_j$ formları doğrusal olduğundan, $y$'nin @eq:bvp-full problemini çözmesi için gerek ve yeter koşul şudur:
+$y_1$, $y_2$; $L y = 0$ denkleminin $y_1(a) = 1$, $y_1'(a) = 0$ ve $y_2(a) = 0$, $y_2'(a) = 1$ koşullarını sağlayan çözümleri olsun. $y_p$ de $L y = g$ denkleminin $y_p(a) = y_p'(a) = 0$ koşullarını sağlayan çözümü olsun. @thm:lvar-global gereğince bunlar $[a, b]$ aralığının tamamında vardır. $L y = g$ denkleminin her çözümü, tek bir $(c_1, c_2)$ ikilisi için $y = y_p + c_1 y_1 + c_2 y_2$ biçimindedir; bu ikili $c_1 = y(a)$ ve $c_2 = y'(a)$'dır. $B_j$ formları doğrusal olduğundan, $y$, ancak ve ancak şu eşitlik sağlanırsa @eq:bvp-full problemini çözer:
 $$ M \begin{pmatrix} c_1 \\ c_2 \end{pmatrix} = \begin{pmatrix} \gamma_1 - B_1 y_p \\ \gamma_2 - B_2 y_p \end{pmatrix} , \qquad M = \begin{pmatrix} B_1 y_1 & B_1 y_2 \\ B_2 y_1 & B_2 y_2 \end{pmatrix} . $$ {#eq:bvp-matrix}
 $g = 0$ için $y_p = 0$ olur. Bu yüzden homojen problemin çözümleri, $M c = 0$ olan $c_1 y_1 + c_2 y_2$ fonksiyonlarıdır ve $c \mapsto c_1 y_1 + c_2 y_2$ dönüşümü birebirdir.
 
@@ -43,7 +43,7 @@ Koşullar ayrık ise, homojen problemin çözümleri boyutu $0$ ya da $1$ olan b
 :::
 
 ::: proof
-$y$ ve $z$ homojen problemi çözsün. $(y(a), y'(a))$ ve $(z(a), z'(a))$ vektörlerinin ikisi de $\mathbb{R}^2$ içindeki $\alpha_0 x_0 + \alpha_1 x_1 = 0$ doğrusu üzerindedir. Dolayısıyla doğrusal bağımlıdırlar: ikisi birden $0$ olmayan $c, d$ sayıları için $c (y(a), y'(a)) + d (z(a), z'(a)) = 0$ olur. O zaman $c y + d z$, $w(a) = w'(a) = 0$ olacak biçimde $L w = 0$ denklemini çözer ve teklik gereğince (@thm:exu-picard-lindelof) $c y + d z = 0$ olur.
+$y$ ve $z$ homojen problemi çözsün. $(y(a), y'(a))$ ve $(z(a), z'(a))$ vektörlerinin ikisi de $\mathbb{R}^2$ içindeki $\alpha_0 x_0 + \alpha_1 x_1 = 0$ doğrusu üzerindedir. Dolayısıyla doğrusal bağımlıdırlar: en az biri $0$'dan farklı olan $c, d$ sayıları için $c (y(a), y'(a)) + d (z(a), z'(a)) = 0$ olur. O zaman $c y + d z$, $w(a) = w'(a) = 0$ olacak biçimde $L w = 0$ denklemini çözer ve teklik gereğince (@thm:exu-picard-lindelof) $c y + d z = 0$ olur.
 :::
 
 Ayrık olmayan koşullar için uzayın boyutu $2$ olabilir. $[0, 2\pi]$ üzerinde $y'' + y = 0$ denkleminde $y(0) = y(2\pi)$, $y'(0) = y'(2\pi)$ periyodik koşulları varsa, bütün $c_1 \cos t + c_2 \sin t$ çözümleri homojen problemin çözümüdür ve $M = 0$ olur.
@@ -53,7 +53,7 @@ Ayrık olmayan koşullar için uzayın boyutu $2$ olabilir. $[0, 2\pi]$ üzerind
 İkinci durumda teorem, bazı verilerin çözümü olmadığını söyler ama hangilerinin olmadığını söylemez. $y'$ terimi içermeyen bir denklemin Dirichlet problemi için cevap tek bir integraldir.
 
 ::: proposition prop:bvp-solvability (Çözülebilirlik koşulu)
-$q$ ve $g$ fonksiyonları $[a, b]$ üzerinde sürekli olsun ve $z \ne 0$, $z(a) = z(b) = 0$ olacak biçimde $z'' + q z = 0$ denklemini çözsün. O zaman $y'' + q y = g$, $y(a) = y(b) = 0$ probleminin çözümü olması için gerek ve yeter koşul şudur:
+$q$ ve $g$ fonksiyonları $[a, b]$ üzerinde sürekli olsun ve $z \ne 0$, $z(a) = z(b) = 0$ olacak biçimde $z'' + q z = 0$ denklemini çözsün. O zaman $y'' + q y = g$, $y(a) = y(b) = 0$ probleminin ancak ve ancak şu eşitlik sağlanırsa çözümü vardır:
 $$ \int_a^b g(t) \, z(t) \, dt = 0 . $$ {#eq:bvp-solvability}
 :::
 

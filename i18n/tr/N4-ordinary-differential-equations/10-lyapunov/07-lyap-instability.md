@@ -54,7 +54,7 @@ $V = uv$ ile ters sarkaç $u' = v$, $v' = \sin u$. $G$ bölgesi (gölgeli), $V >
 
 ## Lyapunov fonksiyonu arama
 
-Bir Lyapunov fonksiyonunu bulan genel bir yöntem yoktur. Uygulamada üç kaynaktan adaylar deneriz. Birincisi, yakındaki bir sistemin enerjisi ya da ilk integralidir. İkincisi, doğrusallaştırmanın Lyapunov denkleminden gelen kuadratik formdur (@cor:lyap-linearization). Üçüncüsü, @ex:lyap-find-quadratic içindeki gibi, $\dot V$'nin bir işarete sahip olması için serbest katsayılı terimlerin toplamı olarak seçilen bir fonksiyondur. Her aday çekim havzasında bir bölge verir ve bu bölgeler birbirinden çok farklı olabilir.
+Bir Lyapunov fonksiyonunu bulan genel bir yöntem yoktur. Uygulamada üç kaynaktan adaylar deneriz. Birincisi, yakındaki bir sistemin enerjisi ya da ilk integralidir. İkincisi, doğrusallaştırmanın Lyapunov denkleminden gelen kuadratik formdur (@cor:lyap-linearization). Üçüncüsü, @ex:lyap-find-quadratic içindeki gibi, serbest katsayılı terimlerin toplamıdır; katsayılar, $\dot V$ belirli bir işaret alacak biçimde seçilir. Her aday çekim havzasında bir bölge verir ve bu bölgeler birbirinden çok farklı olabilir.
 
 Sönümlü sarkaç $x_1' = x_2$, $x_2' = -\sin x_1 - \frac12 x_2$ için üç cevabımız var.
 

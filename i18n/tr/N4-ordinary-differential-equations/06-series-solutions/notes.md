@@ -22,7 +22,7 @@ Watson'ın 1922 tarihli kitabı Bessel fonksiyonlarının teorisini bir araya ge
 
 Bölüm 7, Legendre ve Bessel denklemlerini bir aralığın iki ucunda koşullarla ortaya koyar. Bölüm 8 ise @sec:frob-bessel-zeros kısmında kullanılan Sturm karşılaştırma teoremini ispatlar. Orada @thm:frob-legendre-orthogonal teoremindeki ve @exr:frob-hermite-orthogonal alıştırmasındaki ortogonallik, bir Sturm-Liouville probleminin özfonksiyonlarının ortogonalliğinin bir özel durumu olur ve $J_\nu$ fonksiyonunun sıfırları özdeğer olur.
 
-N5 aynı denklemleri karmaşık bir değişkenle ele alır. Adi bir noktadaki çözüm, tekil noktalardan kaçınan her yol boyunca genişletilebilir. @ex:frob-radius örneğindeki yarıçap, karmaşık düzlemde en yakın tekil noktaya olan uzaklıktır. Düzgün bir tekil noktanın etrafında dolanmak $t^r$ ifadesini $e^{2\pi i r}$ ile çarpar ve $\ln t$ ifadesine $2\pi i$'nin bir katını ekler. Bu, bu bölümdeki üsleri ve logaritmaları açıklar.
+N5 aynı denklemleri karmaşık bir değişkenle ele alır. Adi bir noktadaki çözüm, tekil noktalardan kaçınan her yol boyunca genişletilebilir. @ex:frob-radius örneğindeki yarıçap, karmaşık düzlemde en yakın tekil noktaya olan uzaklıktır. Bir düzgün tekil noktanın etrafında dolanmak $t^r$ ifadesini $e^{2\pi i r}$ ile çarpar ve $\ln t$ ifadesine $2\pi i$'nin bir katını ekler. Bu, bu bölümdeki üsleri ve logaritmaları açıklar.
 
 N9, Laplace, ısı ve dalga denklemlerini küresel ve silindirik koordinatlarda değişkenlerine ayırır. Bu, Legendre ve Bessel denklemlerini verir ve çözümleri $P_n$ ve $J_n(j_{n,k} r)$ fonksiyonlarıyla açar. N23, @eq:frob-airy-plus, @eq:frob-airy-minus ve @eq:frob-bessel-asymptotic asimptotik biçimlerini ispatlar ve düzgün olmayan bir tekil noktadaki ıraksak serileri ele alır.
 

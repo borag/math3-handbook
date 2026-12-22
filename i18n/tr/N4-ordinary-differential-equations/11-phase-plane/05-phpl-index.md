@@ -44,7 +44,7 @@ Son biçimde $df$ ve $dg$, $f$ ve $g$'nin $W$ üzerindeki diferansiyelleridir ve
 
 ## Değişmezlik
 
-Bir ağacın çevresinde tasmalı köpeğiyle yürüyen birini düşünün: tasma, kişinin ağaca uzaklığından kısaysa köpek ağacın çevresinde kişi kadar döner.
+Bir ağacın çevresinde tasmalı köpeğiyle yürüyen birini düşünün: tasma, kişinin ağaca uzaklığından kısaysa köpek ağacın çevresinde kişiyle aynı sayıda döner.
 
 ::: lemma lem:phpl-dog (Tasmalı köpek)
 $\alpha$ ve $\beta$, $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ içinde kapalı eğriler olsun ve her $s$ için $\lVert \beta(s) - \alpha(s) \rVert < \lVert \alpha(s) \rVert$ olsun. O zaman $\alpha$ ve $\beta$'nın $\mathbf{0}$ etrafındaki dolanım sayısı aynıdır.
@@ -68,7 +68,7 @@ Madde 1 için $F(s, \lambda) = \mathbf{f}(H(s, \lambda))$ alın. Madde 2 için $
 :::
 
 ::: corollary cor:phpl-index-disc (Sıfırdan farklı indis bir denge noktası ister)
-$\mathbf{c}$ merkezli, $r$ yarıçaplı kapalı daire $D$, $W$ içinde olsun ve $\gamma(s) = \mathbf{c} + r(\cos 2\pi s, \sin 2\pi s)$ onun sınırı olsun. $I_{\mathbf{f}}(\gamma) \ne 0$ ise $\mathbf{f}$'nin $D$ içinde bir sıfırı vardır.
+$\mathbf{c}$ merkezli, $r$ yarıçaplı kapalı disk $D$, $W$ içinde olsun ve $\gamma(s) = \mathbf{c} + r(\cos 2\pi s, \sin 2\pi s)$ onun sınırı olsun. $I_{\mathbf{f}}(\gamma) \ne 0$ ise $\mathbf{f}$'nin $D$ içinde bir sıfırı vardır.
 :::
 
 ::: proof
@@ -133,6 +133,6 @@ Birim çember üzerindeki $z^5$ alanı için alan, komşu noktalar arasında $5 
 
 ::: check chk:phpl-index
 1. Birim çemberin $\mathbf{f}(z) = \bar z$, yani $(x, -y)$ alanına göre indisi kaçtır?
-2. $\mathbf{f}$ alanının kapalı $D$ dairesinde sıfırı yok. Sınır çemberinin indisi kaçtır?
+2. $\mathbf{f}$ alanının kapalı $D$ diskinde sıfırı yok. Sınır çemberinin indisi kaçtır?
 3. $\mathbf{f}$ ve $\mathbf{g}$ alanları, kapalı bir $\gamma$ eğrisi üzerinde $\mathbf{f} \cdot \mathbf{g} > 0$ koşulunu sağlıyor. $I_{\mathbf{f}}(\gamma) = I_{\mathbf{g}}(\gamma)$ neden doğrudur?
 :::

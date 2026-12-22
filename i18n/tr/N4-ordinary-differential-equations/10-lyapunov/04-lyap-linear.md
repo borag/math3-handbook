@@ -31,7 +31,7 @@ $A$ gerçek bir $n \times n$ matris olsun. Aşağıdakiler denktir.
 
 1. $A$'nın her özdeğerinin gerçek kısmı negatiftir.
 2. Her simetrik pozitif tanımlı $Q$ için @eq:lyap-equation denkleminin tek bir $P$ çözümü vardır ve $P$ simetrik ve pozitif tanımlıdır.
-3. Bazı simetrik pozitif tanımlı $Q$ için @eq:lyap-equation denkleminin simetrik pozitif tanımlı bir $P$ çözümü vardır.
+3. En az bir simetrik pozitif tanımlı $Q$ için @eq:lyap-equation denkleminin simetrik pozitif tanımlı bir $P$ çözümü vardır.
 
 Bunlar geçerli olduğunda çözüm şudur:
 $$ P = \int_0^\infty e^{tA^{\mathsf T}} Q \, e^{tA} \, dt . $$ {#eq:lyap-integral}
@@ -57,7 +57,7 @@ $$ (\overline{\lambda} + \lambda) \, \mathbf{v}^* P \mathbf{v} = -\mathbf{v}^* Q
 Gerçek $\mathbf{a}$, $\mathbf{b}$ için $\mathbf{v} = \mathbf{a} + i\mathbf{b}$ ise simetrik gerçek $P$ için $\mathbf{v}^* P \mathbf{v} = \mathbf{a}^{\mathsf T} P \mathbf{a} + \mathbf{b}^{\mathsf T} P \mathbf{b}$ olur ve $\mathbf{v} \ne \mathbf{0}$ olduğundan bu pozitiftir. Aynısı $Q$ için de geçerlidir. Böylece $2 \operatorname{Re} \lambda = -\mathbf{v}^* Q \mathbf{v} / \mathbf{v}^* P \mathbf{v} < 0$ olur.
 :::
 
-3'ten 1'e adım daha fazlasını söyler: $A^{\mathsf T} P + PA$ negatif tanımlı olacak biçimde tek bir pozitif tanımlı $P$, özdeğerleri hesaplamadan hepsinin sol yarı düzlemde olduğunu belgeler. Gerçek kısmı pozitif bir özdeğeri olan bir matris için denklemin yine de bir çözümü olabilir, ama bu çözüm pozitif tanımlı değildir. $A = \operatorname{diag}(2, -1)$ eyeri ve $Q = I$ için çözüm $P = \operatorname{diag}(-\frac14, \frac12)$ olur. Bir merkez için çözüm tek değildir: $A$'nın özdeğerleri $\pm i\omega$ ise @eq:lyap-equation denkleminin sol tarafı bazı $P \ne 0$ için sıfır olur (@exr:lyap-sylvester).
+3'ten 1'e adım daha fazlasını söyler: $A^{\mathsf T} P + PA$ negatif tanımlı olacak biçimde bir tane pozitif tanımlı $P$ bulmak, özdeğerleri hesaplamadan hepsinin sol yarı düzlemde olduğunu belgeler. Gerçek kısmı pozitif bir özdeğeri olan bir matris için denklemin yine de bir çözümü olabilir, ama bu çözüm pozitif tanımlı değildir. $A = \operatorname{diag}(2, -1)$ eyeri ve $Q = I$ için çözüm $P = \operatorname{diag}(-\frac14, \frac12)$ olur. Bir merkez için çözüm tek değildir: $A$'nın özdeğerleri $\pm i\omega$ ise @eq:lyap-equation denkleminin sol tarafı bazı $P \ne 0$ için sıfır olur (@exr:lyap-sylvester).
 
 ## Yine doğrusallaştırma
 
@@ -87,7 +87,7 @@ $V = \mathbf{x}^{\mathsf T} P \mathbf{x}$ fonksiyonunun doğrusal olmayan alan b
 :::
 
 ::: figure fig:lyap-quadratic {fig=n4-lyap-quadratic width=1.0}
-$Q = I$ ile @eq:lyap-equation denkleminden elde edilen kuadratik Lyapunov fonksiyonları. Solda: $A = \begin{pmatrix} 0 & 1 \\ -2 & -3 \end{pmatrix}$ ve $c = 0.25$, $0.5$, $1$ ve $1.5$ için $\mathbf{x}^{\mathsf T} P \mathbf{x} = c$ elipsleri; $\mathbf{x}' = A\mathbf{x}$ yörüngeleri bunları içeriye doğru keser. Sağda: @ex:lyap-pendulum-quadratic örneğindeki sönümlü sarkaç. Onun $\dot V$ türevi $c < c_1 \approx 9.28$ olan elipslerde negatiftir ve $c = c_1$ elipsinin işaretli noktasında (vurgu renginde) sıfır olur.
+$Q = I$ ile @eq:lyap-equation denkleminden elde edilen kuadratik Lyapunov fonksiyonları. Solda: $A = \begin{pmatrix} 0 & 1 \\ -2 & -3 \end{pmatrix}$ ve $c = 0.25$, $0.5$, $1$ ve $1.5$ için $\mathbf{x}^{\mathsf T} P \mathbf{x} = c$ elipsleri; $\mathbf{x}' = A\mathbf{x}$ yörüngeleri bunları içeriye doğru keser. Sağda: @ex:lyap-pendulum-quadratic örneğindeki sönümlü sarkaç. Onun $\dot V$ türevi $c < c_1 \approx 9.28$ olan elipslerde negatiftir ve $c = c_1$ elipsinin (vurgu renginde) işaretli noktasında sıfır olur.
 :::
 
 ## Denklemi bir programla çözmek
@@ -98,7 +98,7 @@ $n = 2$ ya da $n = 3$ için bu, [[gaussian-elimination|Gauss yok etme yöntemini
 
 ::: algorithm alg:lyap-solve (Doğrusal bir sistem olarak Lyapunov denklemi)
 1. girdi: gerçek bir $n \times n$ matrisi $A$ ve simetrik bir $n \times n$ matrisi $Q$
-2. bilinmeyen $p_{kj}$'yi $k, j = 0$ ile $n - 1$ arasında $kn + j$ olarak numaralandırın
+2. bilinmeyen $p_{kj}$'yi $k, j = 0$'dan $n - 1$'e kadar olmak üzere $kn + j$ olarak numaralandırın
 3. her $(i, j)$ çifti için $(i, j)$ elemanının denklemini, $n^2 \times (n^2 + 1)$ boyutlu bir matrisin $in + j$ satırı olarak yazın. Her $k$ için $kn + j$ sütununa $a_{ki}$, $in + k$ sütununa $a_{kj}$ ekleyin ve son sütuna $-q_{ij}$ yazın
 4. [[partial-pivoting|kısmi pivotlamalı]] Gauss yok etme yöntemiyle çözün. Bir pivot en büyük katsayının $10^{-12}$ katından küçükse denklemin tek çözümünün olmadığını bildirin
 5. $(p_{ij} + p_{ji})/2$ elemanlarıyla $P$'yi döndürün

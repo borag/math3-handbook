@@ -42,7 +42,7 @@ $\mathbb{R}^2$ üzerinde $C^1$ sınıfından bir $(f_1, f_2)$ alanı, ancak ve a
 @ex:lyap-center-cubic içindeki $x_1' = x_2$, $x_2' = -x_1 - x_2^3$ sistemini $V = x_1^2 + x_2^2$ ve $\dot V = -2 x_2^4$ ile ele alın.
 
 1. $\mathbf{0}$'ın asimptotik kararlı olduğunu göstermek için @cor:lyap-lasalle-asymptotic sonucunu kullanın.
-2. Her çözümün $\mathbf{0}$'a yakınsadığını göstermek için @thm:lyap-lasalle teoremini $V \le c$ daireleriyle birlikte kullanın.
+2. Her çözümün $\mathbf{0}$'a yakınsadığını göstermek için @thm:lyap-lasalle teoremini $V \le c$ diskleriyle birlikte kullanın.
 3. Aynısını $V = \frac12 x_1^4 + x_2^2$ ile $x_1' = x_2$, $x_2' = -x_1^3 - x_2$ için yapın.
 :::
 
@@ -75,7 +75,7 @@ $\mathbf{p}$ asimptotik kararlı olsun ve $B_\eta$'dan başlayan her çözüm $\
 @ex:lyap-lasalle-circle örneğini, $r^2 = \xi_1^2 + \xi_2^2 \ge 2$ olan bir $\boldsymbol{\xi}$ noktası için tamamlayın.
 
 1. $r^2$'nin çözüm boyunca artmadığını ve en az $1$ kaldığını gösterin.
-2. $c = V(\boldsymbol{\xi})$ olsun. $\Omega = \{ V \le c \}$ kümesinin kapalı bir daire olduğunu gösterin ve bunun için $E$ ile $M$'yi bulun.
+2. $c = V(\boldsymbol{\xi})$ olsun. $\Omega = \{ V \le c \}$ kümesinin kapalı bir disk olduğunu gösterin ve bunun için $E$ ile $M$'yi bulun.
 3. Çözümün birim çembere yakınsadığı sonucuna varın.
 :::
 
@@ -154,7 +154,7 @@ Lyapunov'un tezi [@lyapunov1992] iki yöntem içerir. İkinci yöntem, bir harek
 LaSalle [@lasalle1960], boyunca $V$'nin artmadığı sınırlı bir çözümün, $\dot V = 0$ olan kümedeki en büyük değişmez kümeye yakınsadığını ispatlar.
 
 1. Bu teoremi bulun ve varsayımlarını @thm:lyap-lasalle içindeki gösterimle yazın.
-2. $\boldsymbol{\xi}$ noktasından geçen çözüm, $t \ge 0$ için $\dot V \le 0$ olan kompakt bir $K \subseteq U$ kümesinde kalsın. $\{ \varphi_t(\boldsymbol{\xi}) : t \ge 0 \}$ kümesinin kapanışı $\Omega$'nın kompakt ve pozitif değişmez olduğunu gösterin ve LaSalle'in sonucunu @thm:lyap-lasalle ile çıkarın.
+2. $\boldsymbol{\xi}$ noktasından geçen çözüm, $t \ge 0$ için $\dot V \le 0$ olan kompakt bir $K \subseteq U$ kümesinde kalsın. $\{ \varphi_t(\boldsymbol{\xi}) : t \ge 0 \}$ kümesinin kapanışı $\Omega$'nın kompakt ve pozitif değişmez olduğunu gösterin ve LaSalle'ın sonucunu @thm:lyap-lasalle ile çıkarın.
 3. Onun bir çekim bölgesini tahmin etmek için teoremi nasıl kullandığını açıklayın ve @prop:lyap-sublevel ile karşılaştırın.
 4. $E = \frac12 x_2^2 + \frac12 x_1^2 - \frac14 x_1^4$ olmak üzere $x_1' = x_2$, $x_2' = -x_1 + x_1^3 - x_2$ sistemini ele alın. $|x_1| < 1$ ve $E < \frac14$ olan her çözümün $\mathbf{0}$'a yakınsadığını gösterin.
 :::

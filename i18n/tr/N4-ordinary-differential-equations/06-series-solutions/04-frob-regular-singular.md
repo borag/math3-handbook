@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir tekil noktada çözümlerin analitik olması gerekmez. @prop:lvar-euler-cauchy önermesindeki $t^2 y'' + a t y' + b y = 0$ Euler-Cauchy denklemi, $t = 0$ noktasında neler olabileceğini gösterir: gerçek ya da karmaşık bir $r$ kuvvetiyle $t^r$ biçimindeki çözümler ve $t^r \ln t$ biçimindeki çözümler. Bu kısım, denklemin bir Euler-Cauchy denklemine yakın olduğu tekil noktaları ayırır ve olası kuvvetleri bulur.
+Bir tekil noktada çözümler analitik olmayabilir. @prop:lvar-euler-cauchy önermesindeki $t^2 y'' + a t y' + b y = 0$ Euler-Cauchy denklemi, $t = 0$ noktasında neler olabileceğini gösterir: gerçek ya da karmaşık bir $r$ kuvvetiyle $t^r$ biçimindeki çözümler ve $t^r \ln t$ biçimindeki çözümler. Bu kısım, denklemin bir Euler-Cauchy denklemine yakın olduğu tekil noktaları ayırır ve olası kuvvetleri bulur.
 
 ## Düzgün ve düzgün olmayan tekil noktalar
 
 @eq:frob-second-order denklemini $t^2$ ile çarpın. $t p(t)$ ve $t^2 q(t)$, $0$ noktasında analitikse denklemi şöyle yazabiliriz:
 $$ t^2 y'' + t \, \tilde p(t) \, y' + \tilde q(t) \, y = 0 , \qquad \tilde p(t) = \sum_m \tilde p_m t^m , \quad \tilde q(t) = \sum_m \tilde q_m t^m , $$ {#eq:frob-regular-form}
-Burada $\tilde p = t p$ ve $\tilde q = t^2 q$ analitiktir. Sabit $\tilde p$ ve $\tilde q$ için bu, Euler-Cauchy denklemidir. Genel durumda ise öbür terimler $0$ yakınında $t$ çarpanı kadar daha küçüktür.
+Burada $\tilde p = t p$ ve $\tilde q = t^2 q$ analitiktir. Sabit $\tilde p$ ve $\tilde q$ için bu, Euler-Cauchy denklemidir. Genel durumda ise öbür terimler $0$ yakınında bir $t$ çarpanı içerdikleri için daha küçüktür.
 
 ::: definition def:frob-regular-singular (Düzgün ve düzgün olmayan tekil noktalar)
 $y'' + p(t) y' + q(t) y = 0$ denkleminin bir $t_0$ tekil noktasında $(t - t_0) p(t)$ ve $(t - t_0)^2 q(t)$ fonksiyonları analitikse, $t_0$ noktasına bir **düzgün tekil nokta** (regular singular point) denir. Düzgün olmayan bir tekil noktaya **düzgün olmayan tekil nokta** (irregular singular point) denir.

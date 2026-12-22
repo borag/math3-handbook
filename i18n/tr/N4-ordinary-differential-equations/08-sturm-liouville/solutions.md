@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:strm-self-adjoint
-1. $\langle 1, t \rangle_w = \int_{-1}^1 t (1 + t^2) \, dt = 0$, çünkü integrant tek fonksiyondur.
+1. $\langle 1, t \rangle_w = \int_{-1}^1 t (1 + t^2) \, dt = 0$, çünkü integrand tek fonksiyondur.
 2. $y = t$ için $L y = -(t^2)' = -2t$ ve $z = 1$ için $L z = 0$'dır. Böylece $z L y - y L z = -2t$ olur ve $-\big( p (y' z - y z') \big)' = -(t^2)' = -2t$ bulunur.
 3. Hayır. @prop:strm-simple gereğince bir özdeğerin bütün özfonksiyonları tek bir fonksiyonun katlarıdır, oysa $\sin t$ ve $\cos t$ doğrusal bağımsızdır.
 :::
@@ -122,7 +122,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:strm-lean
-$t \mapsto n \pi t$ fonksiyonunun türevi `hasDerivAt_id` ve `HasDerivAt.const_mul` ile $n\pi$ bulunur. Zincir kuralı, `HasDerivAt.sin` ve `HasDerivAt.cos` biçiminde iki türevi verir ve `ring` biçimleri eşleştirir. $0$ ve $1$'deki değerler `Real.sin_zero` ve `Real.sin_nat_mul_pi` ile bulunur, bunları `simp` kendisi bulur. Dosya Mathlib'e karşı kontrol edildi.
+$t \mapsto n \pi t$ fonksiyonunun türevi `hasDerivAt_id` ve `HasDerivAt.const_mul` ile $n\pi$ bulunur. Zincir kuralı, `HasDerivAt.sin` ve `HasDerivAt.cos` biçiminde iki türevi verir ve `ring` biçimleri eşleştirir. $0$ ve $1$'deki değerler `Real.sin_zero` ve `Real.sin_nat_mul_pi` ile bulunur, bunları `simp` kendisi bulur. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 open Real
@@ -185,7 +185,7 @@ $$ F' = -Q_1 u^2 + p_1 u'^2 + Q_2 u^2 - p_2 \Big( \frac{2 u u' v'}{v} - \frac{u^
 
 ::: solution exr:strm-liouville-paper
 1. Onun denklemi $g \frac{\partial u}{\partial t} = \frac{\partial}{\partial x}\big( k \frac{\partial u}{\partial x} \big) - l u$ biçimindedir ve $x$'te $\frac{\partial u}{\partial x} - h u = 0$, $X$'te $\frac{\partial u}{\partial x} + H u = 0$ koşulları vardır. $V$ fonksiyonları, aynı (B) koşullarıyla onun (A) denklemini, $\frac{d}{dx}\big( k \frac{dV}{dx} \big) + (g r - l) V = 0$ denklemini çözer. Dolayısıyla $p = k$, $q = l$, $w = g$ ve $\lambda = r$'dir.
-2. $x$'te koşul $k V' = h k \, V$'dir, dolayısıyla $\cot\alpha = h k$ olur ve $0 \le h < \infty$ için $\alpha \in (0, \frac{\pi}{2}]$, $h = \infty$ için $\alpha = 0$'dır. $X$'te $k V' = -H k \, V$'dir, dolayısıyla $\cot\beta = -H k$ olur ve $\beta \in [\frac{\pi}{2}, \pi)$, $H = \infty$ için $\beta = \pi$'dir. Bunlar @exr:strm-lower-bound alıştırmasındaki açılardır ve onun özdeşliği $r \int g V^2 \ge \int l V^2$ verir. $l \ge 0$ her yerde $0$ değilse sağ taraf pozitiftir, çünkü $V$ fonksiyonunun yalnızca yalıtılmış sıfırları vardır.
+2. $x$'te koşul $k V' = h k \, V$'dir, dolayısıyla $\cot\alpha = h k$ olur ve $0 \le h < \infty$ için $\alpha \in (0, \frac{\pi}{2}]$, $h = \infty$ için $\alpha = 0$'dır. $X$'te $k V' = -H k \, V$'dir, dolayısıyla $\cot\beta = -H k$ olur ve $\beta \in [\frac{\pi}{2}, \pi)$, $H = \infty$ için $\beta = \pi$'dir. Bunlar @exr:strm-lower-bound alıştırmasındaki açılardır ve onun özdeşliği $r \int g V^2 \ge \int l V^2$ verir. $l \ge 0$ özdeş olarak $0$ değilse sağ taraf pozitiftir, çünkü $V$ fonksiyonunun yalnızca yalıtılmış sıfırları vardır.
 3. Eşit olmayan kökler, (C) içindeki fonksiyonun her kökte işaret değiştirdiği anlamına gelir. Bu bölümde bu, her düzeyin bir kez geçildiğini söyleyen @prop:strm-pruefer-monotone önermesindeki $\theta(b, \lambda)$ fonksiyonunun kesin artışıdır ve her özdeğerin tek bir özfonksiyonu olduğunu söyleyen @prop:strm-simple ile birlikte düşünülür.
 4. $u(x, t) = \sum_n A_n e^{-r_n t} V_n(x)$ ve $A_n = \int_x^X g f V_n \, dx / \int_x^X g V_n^2 \, dx$, yani $g$ ağırlığıyla ağırlıklı iç çarpım için katsayılar.
 :::

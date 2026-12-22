@@ -54,7 +54,7 @@ Tanım bir zaman değişimi altında değişmez: $H$, $\mathbf{f}$ için bir ilk
 $x_1' = x_2$, $x_2' = -\sin x_1$ sarkacının yörüngeleri, $H = \tfrac12 x_2^2 - \cos x_1$ fonksiyonunun düzey kümeleri olarak. $c = -0.8, -0.4, 0.2, 0.7$ düzeyleri için kapalı yörüngeler, $(0, 0)$ ve $(\pm 2\pi, 0)$ denge noktalarını (noktalar) çevreler. $c = 1$ düzeyi (vurgulu), $(\pm\pi, 0)$ denge noktalarını (boş daireler) birleştirir. $c = 1.6$ ve $c = 3$ düzeyleri, üstteki ve alttaki dönmelerdir. Oklar zamanın yönünü gösterir: üst yarı düzlemde sağa doğru.
 :::
 
-Bir düzey kümesindeki kapalı eğri henüz periyodik bir çözüm vermez. Yörünge eğrinin içinde yer alır ama eğriyi tam dolanmadan durabilir. Eğri hiçbir denge noktası içermiyorsa Bölüm 11 yörüngenin eğrinin tamamı olduğunu ispatlar. O zaman çözüm başlangıç noktasına geri döner ve @exr:exu-periodic geri dönen bir çözümün periyodik olduğunu gösterir.
+Bir düzey kümesindeki kapalı eğri henüz periyodik bir çözüm vermez. Yörünge eğrinin üzerinde yer alır ama eğriyi tam dolanmadan durabilir. Eğri hiçbir denge noktası içermiyorsa Bölüm 11 yörüngenin eğrinin tamamı olduğunu ispatlar. O zaman çözüm başlangıç noktasına geri döner ve @exr:exu-periodic geri dönen bir çözümün periyodik olduğunu gösterir.
 
 ::: example ex:exu-lotka-volterra-time-change (Bir zaman değişimi ilk integrali bulur)
 $W = \{ x > 0, \, y > 0 \}$ açık kadranında $x' = x(1 - y)$, $y' = y(x - 1)$ sistemi bir $x$ avı ile bir $y$ avcısının modelidir; Bölüm 11 bunu inceler. Alanı $xy > 0$ ile bölelim; bu, $g = 1/(xy)$ ile yapılan bir zaman değişimidir:

@@ -9,7 +9,7 @@ reviewed_by: ""
 Sürtünmeli bir sarkaç gitgide küçülen salınımlarla ileri geri gider ve aşağıda asılı hâlde durur. Denklemini çözemeyiz ama neden durduğunu görebiliriz: sürtünme enerji alır ve en az enerjili tek durum, en alttaki durgunluk hâlidir. @fig:lyap-opening bunu gösteriyor. Bu bölüm bu düşünceyi bir yönteme dönüştürür. Bir denge noktasının yakınında çözümler boyunca azalan bir fonksiyon, denge noktasının kararlı olduğunu ve çoğu zaman yakındaki çözümleri çektiğini ispatlar.
 
 ::: figure fig:lyap-opening {fig=n4-lyap-opening width=1.0}
-$(0, 1.9)$ noktasından başlayan sönümlü sarkaç $x_1' = x_2$, $x_2' = -\sin x_1 - \frac14 x_2$. Solda: yörünge (vurgu renginde) ve $E = \frac12 x_2^2 + 1 - \cos x_1$ enerjisinin $E = 0.25, 0.75, 1.25, 1.75$ düzey eğrileri. Sağda: çözüm boyunca $E$. $\dot E = -\frac14 x_2^2$ olduğundan enerji azalır ve yörünge $x_1$ eksenini her kestiğinde bir an için düzleşir.
+$(0, 1.9)$ noktasından başlayan sönümlü sarkaç $x_1' = x_2$, $x_2' = -\sin x_1 - \frac14 x_2$. Solda: yörünge (vurgu renginde) ve $E = \frac12 x_2^2 + 1 - \cos x_1$ enerjisinin $E = 0.25, 0.75, 1.25, 1.75$ düzey eğrileri. Sağda: çözüm boyunca $E$. $\dot E = -\frac14 x_2^2$ olduğundan enerji azalır ve grafiği, yörünge $x_1$ eksenini her kestiğinde bir an için yatay olur.
 :::
 
 Aleksandr Lyapunov bu tür fonksiyonları 1892 tarihli tezinde ortaya koydu [@lyapunov1992]. Bölüm 9, doğrusallaştırmanın özdeğerleri sanal eksenin dışında kaldığında kararlılığa doğrusallaştırmadan karar verir. Lyapunov yöntemi, özdeğerler sanal eksen üzerinde olduğunda da işe yarar ve yalnızca küçük komşuluklar değil, bir denge noktasının çekim havzası içinde kalan bölgeler de verir. LaSalle'ın değişmezlik ilkesi [@lasalle1960], fonksiyon sarkaçta olduğu gibi yalnızca zayıf biçimde azaldığında çekimi ispatlar.
@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir alt düzey kümesinden çekim havzası içinde kalan bir bölge bulmak ve havzayı bir ızgara üzerinde tahmin etmek;
 - $A^{\mathsf T} P + PA = -Q$ Lyapunov denklemini çözmek ve doğrusallaştırmadan asimptotik kararlılığı ispatlamak için kullanmak;
 - LaSalle'ın değişmezlik ilkesini ispatlamak ve $\dot V$ denge noktasından daha büyük bir küme üzerinde sıfır olduğunda kullanmak;
-- kararlılığa karar vermek için bir gradyan sisteminin $V$ fonksiyonunu ve bir Hamilton sisteminin $H$ Hamiltonyenini kullanmak;
+- kararlılığa karar vermek için bir gradyan sisteminin $V$ fonksiyonunu ve bir Hamilton sisteminin $H$ Hamiltoniyenini kullanmak;
 - Chetaev teoremiyle kararsızlığı ispatlamak.
 
 ## Ön koşullar

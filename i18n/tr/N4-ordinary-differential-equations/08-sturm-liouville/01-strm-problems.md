@@ -53,10 +53,10 @@ $$ \lambda_k = \frac14 + \Big( \frac{k\pi}{\ln 2} \Big)^2 , \qquad y_k(t) = \sqr
 
 @fig:strm-opening içindeki resim dört modu gösteriyor. Yoğunluk, sol uçta $1$ değerinden sağ uçta $\frac14$ değerine düşer ve modların sıfırları, $\sin k\pi t$ fonksiyonunun $\frac{j}{k}$ sıfırlarının solunda yer alır. Özdeğerler, yoğunlukları $1$ ve $\frac14$ olan düzgün tellerinkilerin arasında kalır: $k^2 \pi^2 < \lambda_k < 4 k^2 \pi^2$. @sec:strm-rayleigh, $\frac14$ ile $1$ arasındaki her yoğunluk için bu türden sınırların neden geçerli olduğunu açıklar.
 
-Örnek, bölümün genel olarak ispatlayacağı üç özelliği taşır. Özdeğerler gerçektir ve sonsuza ıraksayan artan bir dizi oluşturur. $k$. özfonksiyonun aralığın içinde $k - 1$ sıfırı vardır. Ve $\lambda_k$, $k^2$ gibi büyür: burada $\lambda_k / k^2 \to \pi^2 / (\ln 2)^2$ olur ve $\ln 2 = \int_0^1 \sqrt{w / p} \, dt$ eşitliği geçerlidir.
+Örnek, bölümün genel olarak ispatlayacağı üç özelliği taşır. Özdeğerler gerçektir ve sonsuza ıraksayan artan bir dizi oluşturur. $k$-ıncı özfonksiyonun aralığın içinde $k - 1$ sıfırı vardır. Ve $\lambda_k$, $k^2$ gibi büyür: burada $\lambda_k / k^2 \to \pi^2 / (\ln 2)^2$ olur ve $\ln 2 = \int_0^1 \sqrt{w / p} \, dt$ eşitliği geçerlidir.
 
 ::: check chk:strm-problems
 1. $y'' + 2 y' + \lambda y = 0$ denklemini Sturm-Liouville biçiminde yazın.
 2. $y'(a) = 0$ ve $y(b) = 0$ koşulları için $\alpha$ ve $\beta$ açılarını bulun.
-3. $[0, 1]$ üzerindeki $-(t y')' = \lambda y$ problemi düzgün müdür? $[1, 2]$ üzerinde midir?
+3. $[0, 1]$ üzerindeki $-(t y')' = \lambda y$ problemi düzgün müdür? Peki $[1, 2]$ üzerinde düzgün müdür?
 :::

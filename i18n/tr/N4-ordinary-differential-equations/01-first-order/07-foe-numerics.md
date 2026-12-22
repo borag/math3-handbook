@@ -21,7 +21,7 @@ Euler yöntemi bir adımın başındaki eğimi alır. Heun yöntemi, baştaki ve
 6. $y_0, y_1, \dots, y_n$ değerlerini döndürün
 :::
 
-Bu cildin Go paketi `rk`, $\mathbb{R}^n$ içindeki $y$ için üç yöntemi içerir. Bir alan, $t$'nin ve bir $y$ diliminin bir `Field` fonksiyonudur ve bir yöntem bir adım atar. 3 ile 5 arasındaki adımlar, `RK4` fonksiyonunun şu satırlarıdır.
+Bu cildin Go paketi `rk`, $\mathbb{R}^n$ içindeki $y$ için üç yöntemi içerir. Bir alan, $t$'nin ve bir $y$ diliminin bir `Field` fonksiyonudur ve bir yöntem bir adım atar. Algoritmanın 3., 4. ve 5. adımları, `RK4` fonksiyonunun şu satırlarıdır.
 
 ```go file=examples/N4/rk/rk.go region=rk4
 k1 := f(t, y)

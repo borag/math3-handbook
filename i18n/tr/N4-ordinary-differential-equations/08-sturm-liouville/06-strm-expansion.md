@@ -66,7 +66,7 @@ $$ \| f - S_N f \|_w \le \| f - S_N u \|_w \le \| f - u \|_w + \| u - S_N u \|_w
 Böylece $\| f - S_N f \|_w \to 0$ olur ve yukarıdaki formül $\sum_k c_k^2 = \| f \|_w^2$ eşitliğini verir.
 :::
 
-$\sum_k c_k \varphi_k$ serisine $f$'nin **özfonksiyon açılımı** (eigenfunction expansion) denir ve madde 2, bu açılım için Parseval özdeşliğidir. $[0, 1]$ üzerinde Dirichlet koşullarıyla $-y'' = \lambda y$ için $\varphi_k = \sqrt2 \sin k\pi t$ olur ve teorem, Bölüm 7'nin @ex:bvp-sine-series örneğinde varsaydığı Fourier sinüs serisinin yakınsamasını verir. Neumann koşullarıyla kosinüs serisini verir. Periyodik koşullar ayrık değildir ve özdeğerlerinin basit olması gerekmez, ama benzer bir ispat onlar için de işler. N8, Fourier serilerini kendi başına ele alır.
+$\sum_k c_k \varphi_k$ serisine $f$'nin **özfonksiyon açılımı** (eigenfunction expansion) denir ve madde 2, bu açılım için Parseval özdeşliğidir. $[0, 1]$ üzerinde Dirichlet koşullarıyla $-y'' = \lambda y$ için $\varphi_k = \sqrt2 \sin k\pi t$ olur ve teorem, Bölüm 7'nin @ex:bvp-sine-series örneğinde varsaydığı Fourier sinüs serisinin yakınsamasını verir. Neumann koşullarıyla kosinüs serisini verir. Periyodik koşullar ayrık değildir ve özdeğerleri basit olmayabilir, ama benzer bir ispat onlar için de işler. N8, Fourier serilerini kendi başına ele alır.
 
 ## Değişken telin açılımı
 

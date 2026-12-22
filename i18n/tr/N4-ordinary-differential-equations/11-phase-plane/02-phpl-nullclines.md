@@ -46,7 +46,7 @@ Alt bölgedeki bir yörünge sağ üste doğru hareket eder. $L$ bölgesine ya d
 :::
 
 ::: figure fig:phpl-nullclines {fig=n4-phpl-nullclines width=1.0}
-Rekabet eden türler için @eq:phpl-competition sisteminde $x'$ değerinin $x + 2y = 3$ sıfır eğimli eğrisi (kesikli) ve $y'$ değerinin $x + y = 2$ sıfır eğimli eğrisi (noktalı), dört bölgenin her birinde alanın yönünü gösteren oklarla. Gri yörüngeler $(3, 0)$ ve $(0, 2)$ düğümlerine gider. $(1, 1)$ eyerine giren ayırıcı eğriler (vurgu renginde) kadranı aralarında böler.
+Rekabet eden türler için @eq:phpl-competition sisteminde $x'$ değerinin $x + 2y = 3$ sıfır eğimli eğrisi (kesikli) ve $y'$ değerinin $x + y = 2$ sıfır eğimli eğrisi (noktalı), dört bölgenin her birinde alanın yönünü gösteren oklarla. Gri yörüngeler $(3, 0)$ ve $(0, 2)$ düğümlerine gider. $(1, 1)$ eyerine giren ayırıcı eğriler (vurgu renginde) kadranı bu iki düğüm arasında böler.
 :::
 
 İşaretler yörüngelerin ne kadar hızlı hareket ettiğini ya da ayırıcı eğrinin tam olarak nerede durduğunu söylemez. Ayırıcı eğriyi bir program bulur, @pit:phpl-grid-misses içindeki gibi.

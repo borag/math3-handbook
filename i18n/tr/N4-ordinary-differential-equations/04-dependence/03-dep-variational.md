@@ -23,7 +23,7 @@ burada $X(t)$, $n \times n$ boyutunda bir matristir.
 ::: lean def:dep-variational
 :::
 
-$D_{\mathbf{x}} \mathbf{f}$ ve $\mathbf{x}$ sürekli olduğu için $A(t)$ matrisi $J$ üzerinde süreklidir. @eq:dep-variational sistemi, $X$'in $n^2$ elemanı için doğrusal bir sistemdir ve $a = 0$ ile $b = \lVert A(t) \rVert$ için @eq:exu-linear-growth büyüme koşulunu sağlar. Dolayısıyla @prop:exu-linear-growth gereğince $J$'nin tamamında tek bir çözümü vardır. Bu çözümün $j$. sütunu $\mathbf{v}(t) = X(t) \mathbf{e}_j$, $\mathbf{v}(t_0) = \mathbf{e}_j$ ile $\mathbf{v}' = A(t) \mathbf{v}$ sistemini çözer. $X(t) \mathbf{h}$ ise başlangıç değeri $\mathbf{h}$ olan aynı sistemi çözer.
+$D_{\mathbf{x}} \mathbf{f}$ ve $\mathbf{x}$ sürekli olduğu için $A(t)$ matrisi $J$ üzerinde süreklidir. @eq:dep-variational sistemi, $X$'in $n^2$ elemanı için doğrusal bir sistemdir ve $a = 0$ ile $b = \lVert A(t) \rVert$ için @eq:exu-linear-growth büyüme koşulunu sağlar. Dolayısıyla @prop:exu-linear-growth gereğince $J$'nin tamamında tek bir çözümü vardır. Bu çözümün $j$. sütunu $\mathbf{v}(t) = X(t) \mathbf{e}_j$, $\mathbf{v}(t_0) = \mathbf{e}_j$ ile $\mathbf{v}' = A(t) \mathbf{v}$ sistemini çözer. $X(t) \mathbf{h}$ ise aynı sistemi $\mathbf{h}$ başlangıç değeriyle çözer.
 
 $\mathbf{v}' = A(t) \mathbf{v}$ sistemi, denklemin çözüm boyunca doğrusal kısmıdır. $\mathbf{y} = \mathbf{x} + \mathbf{v}$ ikinci bir çözümse şu eşitlik sağlanır:
 $$ \mathbf{v}' = \mathbf{f}(t, \mathbf{x} + \mathbf{v}) - \mathbf{f}(t, \mathbf{x}) = A(t) \mathbf{v} + \mathbf{r}(t) , $$
@@ -43,13 +43,13 @@ $$ \varphi_t(\xi) = \frac{\xi e^t}{1 - \xi + \xi e^t} , $$
 $$ \frac{\partial \varphi_t}{\partial \xi}(\xi) = \frac{e^t (1 - \xi + \xi e^t) - \xi e^t (e^t - 1)}{(1 - \xi + \xi e^t)^2} = \frac{e^t}{(1 - \xi + \xi e^t)^2} . $$
 Varyasyonel denklem $X' = (1 - 2x(t)) X$, $X(0) = 1$'dir ve çözümü $X(t) = \exp \int_0^t (1 - 2x(s)) \, ds$'dir. $\xi = \tfrac12$ için çözüm $x(t) = e^t/(1 + e^t)$'dir ve $\int_0^t (1 - 2x) = t - 2 \log(1 + e^t) + 2 \log 2$ olur. Böylece $X(t) = 4 e^t / (1 + e^t)^2$ bulunur. Bu, yukarıdaki formülün $\xi = \tfrac12$ için değeridir.
 
-Büyük $t$ için $X(t) \approx 4 e^{-t}$'dir. $\tfrac12$ yakınında başlayan iki çözüm $e^{-t}$ hızıyla birbirine yaklaşır, çünkü ikisi de $f'(1) = -1$ olan $1$ denge noktasına yaklaşır. $0$ denge noktasında varyasyonel denklem $X' = X$'tir ve $X(t) = e^t$ olur: yakındaki çözümler uzaklaşır.
+Büyük $t$ için $X(t) \approx 4 e^{-t}$'dir. $\tfrac12$ yakınında başlayan iki çözüm $e^{-t}$ hızıyla birbirine yaklaşır, çünkü ikisi de $f'(1) = -1$ olan $1$ denge noktasına yakınsar. $0$ denge noktasında varyasyonel denklem $X' = X$'tir ve $X(t) = e^t$ olur: yakındaki çözümler uzaklaşır.
 :::
 
 ::: example ex:dep-variational-velocity (Hız vektörü varyasyonel denklemi çözer)
 $\mathbf{f}$, $W$ üzerinde $C^1$ sınıfından ve otonom olsun, ayrıca $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$ olsun. Zincir kuralına göre şu eşitlik sağlanır:
 $$ \frac{d}{dt} \mathbf{f}(\mathbf{x}(t)) = D\mathbf{f}(\mathbf{x}(t)) \, \mathbf{x}'(t) = A(t) \, \mathbf{f}(\mathbf{x}(t)) . $$
-Böylece $\mathbf{v}(t) = \mathbf{f}(\mathbf{x}(t))$, başlangıç değeri $\mathbf{f}(\boldsymbol{\xi})$ olan doğrusal sistemi çözer ve $X(t) \mathbf{f}(\boldsymbol{\xi}) = \mathbf{f}(\varphi_t(\boldsymbol{\xi}))$ olur. Bunun bir nedeni vardır. Başlangıcın yörünge boyunca $\boldsymbol{\xi}$'den $\varphi_s(\boldsymbol{\xi})$'ye kaydırılması, çözümü yörünge boyunca aynı süre kadar kaydırır: $\varphi_t(\varphi_s(\boldsymbol{\xi})) = \varphi_{t + s}(\boldsymbol{\xi})$. $s = 0$'da $s$'ye göre türev, iki tarafta da hız vektörüdür.
+Böylece $\mathbf{v}(t) = \mathbf{f}(\mathbf{x}(t))$, doğrusal sistemi $\mathbf{f}(\boldsymbol{\xi})$ başlangıç değeriyle çözer ve $X(t) \mathbf{f}(\boldsymbol{\xi}) = \mathbf{f}(\varphi_t(\boldsymbol{\xi}))$ olur. Bunun bir nedeni vardır. Başlangıcın yörünge boyunca $\boldsymbol{\xi}$'den $\varphi_s(\boldsymbol{\xi})$'ye kaydırılması, çözümü yörünge boyunca aynı süre kadar kaydırır: $\varphi_t(\varphi_s(\boldsymbol{\xi})) = \varphi_{t + s}(\boldsymbol{\xi})$. $s = 0$'da $s$'ye göre türev, iki tarafta da hız vektörüdür.
 
 Yörünge $T$ periyoduyla periyodikse $\varphi_T(\boldsymbol{\xi}) = \boldsymbol{\xi}$ ve $X(T) \mathbf{f}(\boldsymbol{\xi}) = \mathbf{f}(\boldsymbol{\xi})$ olur. Yani $\mathbf{f}(\boldsymbol{\xi}) \ne \mathbf{0}$ ise $X(T)$ matrisinin bir özdeğeri $1$'dir. $X(T)$'nin diğer özdeğerleri, yakındaki yörüngelerin periyodik yörüngeye yaklaşıp yaklaşmadığını belirler ve Bölüm 11 bunları kullanır.
 :::
@@ -64,7 +64,7 @@ $$ \varphi_{1.5}(1, 0) \approx (0.167, -0.944) , \qquad X(1.5) \approx \begin{bm
 $X(1.5)$'in determinantı gösterilen bütün basamaklarda $1$'dir. @sec:dep-liouville bunun nedenini açıklar.
 :::
 
-@fig:dep-variational içindeki resim, $X(1.5)$ matrisinin ne anlama geldiğini gösterir. $(1, 0)$ çevresindeki bir başlangıç değerleri karesi, akış tarafından eğri bir bölgeye taşınır. $\mathbf{p} \mapsto \varphi_{1.5}(1, 0) + X(1.5)(\mathbf{p} - (1, 0))$ dönüşümü onu, eğri bölgeyi neredeyse tamamen örten bir paralelkenara taşır. Kenarı $0.6$ olan bir kare için iki görüntü kenarda en çok yaklaşık $0.11$ farklıdır. Boyutu yarıya inen bir kare için fark yaklaşık $4$ kat azalır, çünkü doğrusal bir yaklaşımın hatası ikinci mertebedendir.
+@fig:dep-variational içindeki resim, $X(1.5)$ matrisinin ne anlama geldiğini gösterir. $(1, 0)$ çevresindeki bir başlangıç değerleri karesi, akış tarafından eğri bir bölgeye taşınır. $\mathbf{p} \mapsto \varphi_{1.5}(1, 0) + X(1.5)(\mathbf{p} - (1, 0))$ dönüşümü onu, eğri bölgeyi neredeyse tamamen örten bir paralelkenara taşır. Kenarı $0.6$ olan bir kare için iki görüntü kenarda en çok yaklaşık $0.11$ farklıdır. Boyutu yarıya inen bir kare için fark yaklaşık dörtte birine düşer, çünkü doğrusal bir yaklaşımın hatası ikinci mertebedendir.
 
 ::: figure fig:dep-variational {fig=n4-dep-variational width=0.6}
 Sarkaç akışının $1.5$ anındaki hâli. $(1, 0)$ çevresindeki kenarı $0.6$ olan gri $Q$ karesi, merkezin yörüngesi (ince eğri) boyunca mavi $\varphi_{1.5}(Q)$ bölgesine taşınır. Kesikli paralelkenar, $Q$'nun varyasyonel denklemden gelen doğrusal yaklaşım altındaki görüntüsüdür. İki görüntü en çok yaklaşık $0.11$ farklıdır ve ikisinin de alanı karenin alanı olan $0.36$'dır.

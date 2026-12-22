@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lyap-lasalle
-1. Her yerde $\dot V = 0$ olduğu için $E$ bütün dairedir. $\mathbf{0}$ merkezli her çember bir yörüngedir, bu yüzden daire değişmezdir ve $M$ bütün dairedir. Teorem yalnızca çözümlerin daireye yakın kaldığını söyler, bunu zaten biliyorduk.
+1. Her yerde $\dot V = 0$ olduğu için $E$ bütün disktir. $\mathbf{0}$ merkezli her çember bir yörüngedir, bu yüzden disk değişmezdir ve $M$ bütün disktir. Teorem yalnızca çözümlerin diske yakın kaldığını söyler, bunu zaten biliyorduk.
 2. $\varphi_t(\boldsymbol{\xi}) = (\xi_1 e^{-t}, \xi_2 e^{-2t}) \to \mathbf{0}$, bu yüzden $\omega(\boldsymbol{\xi}) = \{ \mathbf{0} \}$.
 3. $\dot V = 2 x_1 x_2 + 2 x_2 (-x_1 - x_2) = -2 x_2^2$, bu yüzden $Z$, $x_1$ eksenidir. $Z$ içindeki bir yörüngede her $t$ için $x_2 = 0$ olur, dolayısıyla $x_2' = -x_1 = 0$. Böyle tek yörünge $\{ \mathbf{0} \}$'dır ve $\mathbf{0}$ asimptotik kararlıdır.
 :::
@@ -80,13 +80,13 @@ Bunu $-I$'ya eşitlemek $a = \frac12$, $b = \frac16$ ve $c = \frac13$ verir.
 
 ::: solution exr:lyap-cubic-friction
 1. $Z$, $x_1$ eksenidir. $Z$ içindeki bir yörüngede her $t$ için $x_2 = 0$ olur, bu yüzden $x_2' = -x_1 = 0$. Demek ki $Z$ içinde yalnızca $\{ \mathbf{0} \}$ vardır.
-2. Her $V \le c$ dairesi kompakttır ve @prop:lyap-sublevel gereğince pozitif değişmezdir. Onun $E$ kümesi, içindeki $x_1$ ekseni parçasıdır ve 1. maddedeki gibi $M = \{ \mathbf{0} \}$ olur. @thm:lyap-lasalle gereğince her çözüm $\mathbf{0}$'a yakınsar.
+2. Her $V \le c$ diski kompakttır ve @prop:lyap-sublevel gereğince pozitif değişmezdir. Onun $E$ kümesi, içindeki $x_1$ ekseni parçasıdır ve 1. maddedeki gibi $M = \{ \mathbf{0} \}$ olur. @thm:lyap-lasalle gereğince her çözüm $\mathbf{0}$'a yakınsar.
 3. $\dot V = 2 x_1^3 x_2 + 2 x_2 (-x_1^3 - x_2) = -2 x_2^2$. $\{ x_2 = 0 \}$ içindeki bir yörüngede $x_2' = -x_1^3 = 0$ olur, yani $x_1 = 0$. $V \le c$ kümeleri kompakttır ve 1. ile 2. maddelerdeki akıl yürütme aynen geçerlidir.
 :::
 
 ::: solution exr:lyap-basin-open
-1. $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ olduğu için $\varphi_T(\boldsymbol{\xi}) \in B_\eta$ olacak şekilde bir $T$ vardır. Akışın tanım kümesi açıktır ve akış üzerinde süreklidir, bu yüzden $\boldsymbol{\xi}$ merkezli, her $\boldsymbol{\zeta} \in B$ için $\varphi_T(\boldsymbol{\zeta})$ tanımlı ve $B_\eta$ içinde olan bir $B$ yuvarı vardır. O zaman $\varphi_t(\boldsymbol{\zeta}) = \varphi_{t - T}(\varphi_T(\boldsymbol{\zeta})) \to \mathbf{p}$, yani $B \subseteq \mathcal{A}(\mathbf{p})$.
-2. $t \mapsto \varphi_t(\boldsymbol{\xi})$, $0 \le t \le T$ yolu, $\boldsymbol{\xi}$'yi havza içindeki bir $B_\eta$ noktasına bağlar, çünkü havza değişmezdir. $B_\eta$ yuvarı yol bağlantılıdır. Demek ki havzanın herhangi iki noktası, havza içinde bir yolla bağlanır.
+1. $\varphi_t(\boldsymbol{\xi}) \to \mathbf{p}$ olduğu için $\varphi_T(\boldsymbol{\xi}) \in B_\eta$ olacak şekilde bir $T$ vardır. Akışın tanım kümesi açıktır ve akış bu küme üzerinde süreklidir, bu yüzden $\boldsymbol{\xi}$ merkezli, her $\boldsymbol{\zeta} \in B$ için $\varphi_T(\boldsymbol{\zeta})$ tanımlı ve $B_\eta$ içinde olan bir $B$ yuvarı vardır. O zaman $\varphi_t(\boldsymbol{\zeta}) = \varphi_{t - T}(\varphi_T(\boldsymbol{\zeta})) \to \mathbf{p}$, yani $B \subseteq \mathcal{A}(\mathbf{p})$.
+2. $t \mapsto \varphi_t(\boldsymbol{\xi})$, $0 \le t \le T$ yolu, $\boldsymbol{\xi}$'yi, havzanın içinden geçerek $B_\eta$'nın bir noktasına bağlar, çünkü havza değişmezdir. $B_\eta$ yuvarı yol bağlantılıdır. Demek ki havzanın herhangi iki noktası, havza içinde bir yolla bağlanır.
 3. Denge noktaları $0$ ve $\pm 1$'dir. Faz doğrusuna göre $\xi > 0$ olan çözümler $1$'e yakınsar, diğerleri yakınsamaz. Demek ki $\mathcal{A}(1) = (0, \infty)$.
 :::
 
@@ -105,7 +105,7 @@ Bunu $-I$'ya eşitlemek $a = \frac12$, $b = \frac16$ ve $c = \frac13$ verir.
 
 ::: solution exr:lyap-circle-outside
 1. $r^2 \ge 1$ iken $\frac{d}{dt} r^2 = 2 x_2^2 (1 - r^2) \le 0$. Birim çember değişmezdir, bu yüzden tekliğe göre dışındaki bir çözüm ona ulaşamaz. Demek ki $r^2$ artmaz ve $1$'in üstünde kalır.
-2. $c = (r^2 - 1)^2 \ge 1$ ve $V \le c$ ifadesi $r^2 \le 1 + \sqrt c$ demektir, yani kapalı bir daire. Kompakttır ve $\dot V \le 0$ olduğundan pozitif değişmezdir. $E$, birim çember ile dairenin içindeki $x_1$ ekseni parçasının birleşimidir. Eksen üzerinde yalnızca orijin bir yörüngedir, bu yüzden $M$, çember ile orijinin birleşimidir.
+2. $c = (r^2 - 1)^2 \ge 1$ ve $V \le c$ ifadesi $r^2 \le 1 + \sqrt c$ demektir, yani kapalı bir disk. Kompakttır ve $\dot V \le 0$ olduğundan pozitif değişmezdir. $E$, birim çember ile diskin içindeki $x_1$ ekseni parçasının birleşimidir. Eksen üzerinde yalnızca orijin bir yörüngedir, bu yüzden $M$, çember ile orijinin birleşimidir.
 3. Çözümün $M$'ye uzaklığı $0$'a yakınsar ve çözüm orijinden en az $1$ uzaklıkta kalır. Demek ki çembere uzaklığı $0$'a yakınsar.
 :::
 
@@ -124,7 +124,7 @@ Bunu $-I$'ya eşitlemek $a = \frac12$, $b = \frac16$ ve $c = \frac13$ verir.
 :::
 
 ::: solution exr:lyap-lean
-Zincir kuralıyla $V' = 2 x x' + 2 y y' = -2x^2 - 2y^2$. Lean'de `HasDerivAt.pow` ve `HasDerivAt.add` türevi verir, `ring` de biçimi eşler. $V$ fonksiyonunun türevi pozitif olmadığı için `antitone_of_hasDerivAt_nonpos` ile azalandır ve `show` işaret koşulunu yazdıktan sonra `nlinarith` onu kontrol eder. Dosya Mathlib'e karşı kontrol edildi.
+Zincir kuralıyla $V' = 2 x x' + 2 y y' = -2x^2 - 2y^2$. Lean'de `HasDerivAt.pow` ve `HasDerivAt.add` türevi verir, `ring` de biçimi eşler. $V$ fonksiyonunun türevi pozitif olmadığı için `antitone_of_hasDerivAt_nonpos` ile antitondur ve `show` işaret koşulunu yazdıktan sonra `nlinarith` onu kontrol eder. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 theorem lyap_deriv (x y : ℝ → ℝ) (t : ℝ)
@@ -156,7 +156,7 @@ theorem lyap_antitone (x y : ℝ → ℝ)
 ::: solution exr:lyap-sylvester
 1. $P = \begin{pmatrix} a & b \\ b & c \end{pmatrix}$ ile $L(P) = \begin{pmatrix} -2b & a - c \\ a - c & 2b \end{pmatrix}$. Bu ancak ve ancak $b = 0$ ve $a = c$ iken $0$'dır. $-I$'ya ancak $-2b = -1$ ve $2b = -1$ ise eşit olur, bu da imkânsızdır.
 2. $A^{\mathsf T} \mathbf{u} \mathbf{w}^{\mathsf T} = \lambda \mathbf{u} \mathbf{w}^{\mathsf T}$ ve $\mathbf{u} \mathbf{w}^{\mathsf T} A = \mathbf{u} (A^{\mathsf T} \mathbf{w})^{\mathsf T} = \mu \mathbf{u} \mathbf{w}^{\mathsf T}$.
-3. $A^{\mathsf T}$ ile $A$'nın özdeğerleri aynıdır. $\lambda + \mu = 0$ ise sıfırdan farklı $\mathbf{u} \mathbf{w}^{\mathsf T}$ matrisi, karmaşık matrislere genişletilmiş $L$'nin çekirdeğinde yer alır. Gerçek ve sanal kısımları çekirdekteki gerçek matrislerdir ve bunlardan biri $0$ değildir.
+3. $A^{\mathsf T}$ ile $A$'nın özdeğerleri aynıdır. $\lambda + \mu = 0$ ise sıfırdan farklı $\mathbf{u} \mathbf{w}^{\mathsf T}$ matrisi, karmaşık matrislere genişletilmiş $L$'nin çekirdeğinde yer alır. Gerçek ve sanal kısımları çekirdekteki gerçek matrislerdir ve bunların en az biri $0$ değildir.
 4. $A$ köşegenleştirilebilir ise $A^{\mathsf T}$ de öyledir ve özvektörlerinden oluşan bir $\mathbf{u}_1, \dots, \mathbf{u}_n$ tabanı vardır. $n^2$ tane $\mathbf{u}_i \mathbf{u}_j^{\mathsf T}$ matrisi, karmaşık $n \times n$ matrislerin bir tabanını oluşturur ve 2. madde gereğince bunlar $L$'nin $\lambda_i + \lambda_j$ özdeğerli özvektörleridir. Hiçbir toplam $0$ değilse $L$ karmaşık matrisler üzerinde ve dolayısıyla gerçek matrisler üzerinde tersinirdir.
 :::
 

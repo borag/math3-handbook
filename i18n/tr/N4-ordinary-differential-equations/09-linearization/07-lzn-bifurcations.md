@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1, $r$ parametreli $x' = f(x, r)$ denklemlerini inceledi ve faz doğrusunun değiştiği $r$ değerlerini buldu (@def:foe-bifurcation). Düzlemde de aynı sorular ortaya çıkar ve doğrusallaştırma nereye bakmamız gerektiğini söyler. Bu kısım, hiperbolik bir denge noktasının yakınında hiçbir şeyin olmadığını gösterir. Sonra bir denge noktasının hiperbolikliğini yitirmesinin iki en basit yolunu anlatır: bir özdeğer $0$'dan geçer ya da bir çift karmaşık özdeğer sanal ekseni keser.
+Bölüm 1, $r$ parametreli $x' = f(x, r)$ denklemlerini inceledi ve faz doğrusunun değiştiği $r$ değerlerini buldu (@def:foe-bifurcation). Düzlemde de aynı sorular ortaya çıkar ve doğrusallaştırma nereye bakmamız gerektiğini söyler. Bu kısım, hiperbolik bir denge noktasının yakınında hiçbir şeyin olmadığını gösterir. Sonra bir denge noktasının hiperbolikliğini yitirmesinin en basit iki yolunu anlatır: bir özdeğer $0$'dan geçer ya da bir çift karmaşık özdeğer sanal ekseni keser.
 
 ## Hiperbolik denge noktaları korunur
 

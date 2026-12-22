@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $e^{tA}\mathbf{x}_0$'ın, $\mathbf{x}(0) = \mathbf{x}_0$ koşuluyla $\mathbf{x}' = A\mathbf{x}$ sisteminin tek çözümü olduğunu ispatlamak;
 - $e^{tA}$'yı özvektörlerden, Jordan biçiminden ve Putzer yöntemiyle hesaplamak;
 - düzlemsel bir sistemin faz portresini çizmek ve türünü iz ile determinanttan okumak;
-- zorlamalı bir sistemi sabitlerin değişimi ile çözmek ve sistemin bir basamak kuvvete ve periyodik bir kuvvete tepkisini bulmak;
+- zorlanmış bir sistemi sabitlerin değişimi ile çözmek ve sistemin bir basamak kuvvete ve periyodik bir kuvvete tepkisini bulmak;
 - $n$. mertebeden bir doğrusal denklemin genel çözümünü yazmak, belirsiz katsayılar ile bir özel çözüm bulmak ve bir yayın rezonans eğrisini hesaplamak;
 - bir başlangıç değer problemini Laplace dönüşümü ile çözmek.
 

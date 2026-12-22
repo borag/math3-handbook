@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Son üç kısmın teoremleri hiperbolik bir denge noktası gerektirir. Bu kısım, bu varsayımın atılamayacağını gösterir. Doğrusallaştırmanın özdeğerleri sanal eksen üzerinde olduğunda, yüksek mertebeden terimler olanı belirler ve tek bir $A$ matrisi farklı davranışlarla uyumlu olabilir.
+Son üç kısmın teoremleri hiperbolik bir denge noktası gerektirir. Bu kısım, bu varsayımın atılamayacağını gösterir. Doğrusallaştırmanın özdeğerleri sanal eksen üzerinde olduğunda, yüksek mertebeden terimler olanı belirler ve aynı $A$ matrisi farklı davranışlarla uyumlu olabilir.
 
 ## Merkez olmayan bir merkez
 

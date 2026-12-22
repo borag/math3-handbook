@@ -45,7 +45,7 @@ $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin asimptotik kara
 ::: lean def:lyap-basin
 :::
 
-@def:lyap-asymptotic gereğince havza $B_\eta$ yuvarını içerir. Havza değişmez bir kümedir (@def:exu-invariant), çünkü aynı yörüngedeki iki noktanın geleceği, zamanda bir kayma farkıyla aynıdır. Akışın sürekliliği gereğince havza aynı zamanda açıktır (@exr:lyap-basin-open). $\mathcal{A}(\mathbf{p}) = W$ olduğunda $\mathbf{p}$ noktasının global olarak asimptotik kararlı olduğunu söyleriz. @ex:lyap-cubic-pair içinde orijin global olarak asimptotik kararlıdır, çünkü $V$ bütün $\mathbb{R}^2$ üzerinde kesindir ve her $V \le c$ dairesi kompakttır. Sıradaki önerme bu argümanı genel olarak verir.
+@def:lyap-asymptotic gereğince havza $B_\eta$ yuvarını içerir. Havza değişmez bir kümedir (@def:exu-invariant), çünkü aynı yörüngedeki iki noktanın geleceği, zamanda bir kayma farkıyla aynıdır. Akışın sürekliliği gereğince havza aynı zamanda açıktır (@exr:lyap-basin-open). $\mathcal{A}(\mathbf{p}) = W$ olduğunda $\mathbf{p}$ noktasının global olarak asimptotik kararlı olduğunu söyleriz. @ex:lyap-cubic-pair içinde orijin global olarak asimptotik kararlıdır, çünkü $V$ bütün $\mathbb{R}^2$ üzerinde kesindir ve her $V \le c$ diski kompakttır. Sıradaki önerme bu argümanı genel olarak verir.
 
 ::: proposition prop:lyap-sublevel (Alt düzey kümeleri havzanın içindedir)
 $\mathbf{p}$, $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin bir denge noktası, $V \colon U \to \mathbb{R}$ fonksiyonu $\mathbf{p}$ noktasında bir Lyapunov fonksiyonu ve $c > 0$ olsun. Şu kümenin kompakt olduğunu varsayın:
@@ -64,15 +64,15 @@ $\boldsymbol{\xi} \in \Omega_c$ ve $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$
 ::: example ex:lyap-basin (Sınırı bilinen bir havza)
 Şu sistemi alın:
 $$ x_1' = -x_1 + x_1^2 x_2 , \qquad x_2' = -x_2 . $$ {#eq:lyap-basin-system}
-$V = x_1^2 + x_2^2$ ile $\dot V = -2 x_1^2 + 2 x_1^3 x_2 - 2 x_2^2$ bulunur. Kutupsal koordinatlarda bu, $\dot V = 2 r^2 (r^2 \cos^3 s \sin s - 1)$ olur. $\cos^3 s \sin s$ ifadesinin en büyük değeri $s = \pi/6$ noktasında $3\sqrt3/16$'dır. Dolayısıyla $0 < r^2 < c^* = 16 / (3\sqrt3) \approx 3.079$ dairesi üzerinde $\dot V < 0$ olur. $c < c^*$ olan her kapalı $V \le c$ dairesi kompakttır, bu yüzden @prop:lyap-sublevel gereğince $V < c^*$ açık dairesi havzanın içindedir. Bu dairenin sınırında $\dot V$, $\pi/6$ ve $7\pi/6$ açılarında $0$ olur.
+$V = x_1^2 + x_2^2$ ile $\dot V = -2 x_1^2 + 2 x_1^3 x_2 - 2 x_2^2$ bulunur. Kutupsal koordinatlarda bu, $\dot V = 2 r^2 (r^2 \cos^3 s \sin s - 1)$ olur. $\cos^3 s \sin s$ ifadesinin en büyük değeri $s = \pi/6$ noktasında $3\sqrt3/16$'dır. Dolayısıyla $0 < r^2 < c^* = 16 / (3\sqrt3) \approx 3.079$ diski üzerinde $\dot V < 0$ olur. $c < c^*$ olan her kapalı $V \le c$ diski kompakttır, bu yüzden @prop:lyap-sublevel gereğince $V < c^*$ açık diski havzanın içindedir. Bu diskin sınırında $\dot V$, $\pi/6$ ve $7\pi/6$ açılarında $0$ olur.
 
 Burada havza tam olarak bilinir. İkinci denklem $x_2 = \xi_2 e^{-t}$ verir. $\xi_1 = 0$ ise her $t$ için $x_1 = 0$ olur. $\xi_1 \ne 0$ ise $u = 1/x_1$, $u' = u - \xi_2 e^{-t}$ doğrusal denklemini çözer ve çözüm $u(t) = C e^t + \frac12 \xi_2 e^{-t}$ olur; burada $C = 1/\xi_1 - \frac12 \xi_2$ olur. $1 - \frac12 \xi_1 \xi_2 > 0$ ise $u$'nun $t \ge 0$ için sıfırı yoktur ve $|u| \to \infty$ olur, yani $x_1 \to 0$ olur. $1 - \frac12 \xi_1 \xi_2 \le 0$ ise $x_1$ değeri $0$'a yakınsamaz ve $\xi_1 \xi_2 = 2$ olmadıkça sonlu zamanda patlar (@exr:lyap-basin-exact). Böylece $\mathcal{A}(\mathbf{0}) = \{ x_1 x_2 < 2 \}$ olur ve havzanın sınırı, iki yörüngeden oluşan $x_1 x_2 = 2$ hiperbolüdür.
 :::
 
-@fig:lyap-basin, dairenin havzanın küçük bir parçası olduğunu gösterir. Başka bir $V$, kesinlikle çekilen başka bir bölge verir ve bu tür bölgelerin birleşimi yine havzanın içindedir.
+@fig:lyap-basin, diskin havzanın küçük bir parçası olduğunu gösterir. Başka bir $V$, kesinlikle çekilen başka bir bölge verir ve bu tür bölgelerin birleşimi yine havzanın içindedir.
 
 ::: figure fig:lyap-basin {fig=n4-lyap-basin width=0.8}
-@eq:lyap-basin-system için orijinin $x_1 x_2 < 2$ havzası (gölgeli); sınırı, yörünge olan $x_1 x_2 = 2$ hiperbolünün iki kolu çizer. $V < c^*$ dairesi (vurgu renginde), @prop:lyap-sublevel ile elde edilen tahmindir; $\dot V$, kenarındaki işaretli iki noktada sıfır olur. Havzanın içinden başlayan yörüngeler $\mathbf{0}$'a yakınsar, dışından başlayanlar resmin dışına çıkar.
+@eq:lyap-basin-system için orijinin $x_1 x_2 < 2$ havzası (gölgeli); sınırını, yörünge olan $x_1 x_2 = 2$ hiperbolünün iki kolu çizer. $V < c^*$ diski (vurgu renginde), @prop:lyap-sublevel ile elde edilen tahmindir; $\dot V$, kenarındaki işaretli iki noktada sıfır olur. Havzanın içinden başlayan yörüngeler $\mathbf{0}$'a yakınsar, dışından başlayanlar resmin dışına çıkar.
 :::
 
 ## Bir programla havzalar
@@ -108,7 +108,7 @@ return false
 Paketin testi yöntemi, $[-4, 4]^2$ karesi üzerinde $41 \times 41$ noktalı bir ızgarayla, $T = 40$, $h = 0.01$, $r = 10^{-3}$ ve $R = 100$ değerleriyle @eq:lyap-basin-system üzerinde çalıştırır. $|x_1 x_2 - 2| \ge 0.1$ olan her ızgara noktası hiperbolün doğru tarafında kalır. Izgaranın çekilen olarak işaretlenen payı $0.6847$'dir. Karenin alanının havzaya düşen gerçek payı $1 - (28 - 12 \ln 2)/64 \approx 0.6925$'tir ve fark, hiperbole yakın ızgara noktalarından gelir.
 
 ::: check chk:lyap-asymptotic
-1. $V = x_1^2 + x_2^2$ fonksiyonu, $x_1' = -x_1$, $x_2' = -x_2 + x_1 x_2$ sistemi için bütün $\mathbb{R}^2$ üzerinde $\mathbf{0}$ noktasında bir kesin Lyapunov fonksiyonu mudur? Hangi daire üzerinde kesindir?
+1. $V = x_1^2 + x_2^2$ fonksiyonu, $x_1' = -x_1$, $x_2' = -x_2 + x_1 x_2$ sistemi için bütün $\mathbb{R}^2$ üzerinde $\mathbf{0}$ noktasında bir kesin Lyapunov fonksiyonu mudur? Hangi disk üzerinde kesindir?
 2. $x' = -x + x^3$ denkleminin $0$ denge noktası asimptotik kararlıdır. Havzasını bulun.
 3. Asimptotik kararlı bir denge noktasının havzası neden hiçbir zaman ikinci bir denge noktası içermez?
 :::

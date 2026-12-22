@@ -118,7 +118,7 @@ Yok etme $m_1 = 2$, $x_1 = \frac{1}{128}$; $c_1 = -\frac12$, $m_2 = \frac32$, $x
 :::
 
 ::: solution exr:bvp-lean
-İki integralin her biri $\frac{1}{16}$'dır. Birincisi için `intervalIntegral.integral_div` $\frac12$ çarpanını dışarı alır ve `integral_id` $\int_0^{1/2} s \, ds = \frac18$ verir. İkincisi için `intervalIntegral.integral_sub` $1 - s$'yi ayırır; bunun için iki fonksiyonun da integrallenebilir olması gerekir ve bu süreklilikten gelir; `intervalIntegral.integral_const` sabiti halleder. Sonra `norm_num` aritmetiği yapar. Dosya Mathlib'e karşı kontrol edildi.
+İki integralin her biri $\frac{1}{16}$'dır. Birincisi için `intervalIntegral.integral_div` $\frac12$ çarpanını dışarı alır ve `integral_id` $\int_0^{1/2} s \, ds = \frac18$ verir. İkincisi için `intervalIntegral.integral_sub` $1 - s$'yi ayırır; bunun için iki fonksiyonun da integrallenebilir olması gerekir ve bu süreklilikten gelir; `intervalIntegral.integral_const` sabiti halleder. Sonra `norm_num` aritmetiği yapar. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 theorem bvp_tent :
@@ -181,5 +181,5 @@ $z(0) = z(1) = 0$, $z$'nin $s$'de sürekli olması ve $z'(s^+) - z'(s^-) = -1$ s
 1. $c = \cosh \frac{\theta}{4}$ ve $x = (t - \frac12) \frac{\theta}{2}$ olsun. O zaman $u = -2 \ln \cosh x + 2 \ln c$, $u' = -\theta \tanh x$ ve $u'' = -\frac{\theta^2}{2} \cosh^{-2} x$ olur. Ayrıca $e^u = c^2 \cosh^{-2} x$ olduğundan $u'' + \lambda e^u = \cosh^{-2} x \big( \lambda c^2 - \frac{\theta^2}{2} \big)$ olur ve bu, $\theta^2 = 2 \lambda c^2$ olduğunda $0$'dır. $t = 0$ ve $t = 1$'de $\cosh x = c$ olduğundan $u = 0$.
 2. $0$'dan geçen $\frac{\theta}{\sqrt{2\lambda}}$ doğrusu, değerler ve eğimler uyuştuğunda dışbükey $\cosh \frac{\theta}{4}$ eğrisine değer: $\frac{\theta}{\sqrt{2\lambda}} = \cosh \frac{\theta}{4}$ ve $\frac{1}{\sqrt{2\lambda}} = \frac14 \sinh \frac{\theta}{4}$. Bölmek $\frac{\theta}{4} \tanh \frac{\theta}{4} = 1$ verir. Newton yöntemi $x = 1.199679$ verir, dolayısıyla $\theta_c = 4.798715$ ve $\lambda_c = \frac{\theta_c^2}{2 \cosh^2 x} = 3.513831$.
 3. $\sqrt{\lambda_c} = 1.874521$ olur ve bu Bratu'nun $1.8745$ değeridir. $u$, $[0, b]$ üzerinde $u'' + \lambda e^u = 0$ denklemini sağlıyorsa $w(\tau) = u(b\tau)$ için $w'' = b^2 u''$ olur, dolayısıyla $[0, 1]$ üzerinde $w'' + \lambda b^2 e^w = 0$. Çözümler $[0, b]$ üzerinde $\lambda b^2 \le \lambda_c$ için, yani $\lambda \le \frac{1.8745^2}{b^2}$ için vardır.
-4. $400$ adımla Newton yöntemi, $y = 0$'dan alt çözüme $u(\frac12) = 0.14054$ ile, $4 \sin \pi t$'den üst çözüme $u(\frac12) = 4.091$ ile yakınsar; bu, ızgaranın doğruluğu ölçüsünde tabloyla uyuşur.
+4. $400$ adımla Newton yöntemi, $y = 0$'dan $u(\frac12) = 0.14054$ olan alttaki çözüme, $4 \sin \pi t$'den $u(\frac12) = 4.091$ olan üstteki çözüme yakınsar; bu, ızgaranın doğruluğu ölçüsünde tabloyla uyuşur.
 :::

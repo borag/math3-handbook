@@ -19,7 +19,7 @@ Her denklemi $(p y')' - q y + \lambda w y = 0$ biçiminde yazın ve $p$, $q$ ile
 $[0, 1]$ üzerinde $y(0) = 0$ ve $y'(1) = 0$ ile $-y'' = \lambda y$ denklemini ele alın.
 
 1. Koşulların $\alpha$ ve $\beta$ açılarını bulun.
-2. Özdeğerleri ve özfonksiyonları bulun ve $k$-inci özfonksiyonun $(0, 1)$ içinde $k - 1$ sıfırı olduğunu kontrol edin.
+2. Özdeğerleri ve özfonksiyonları bulun ve $k$-ıncı özfonksiyonun $(0, 1)$ içinde $k - 1$ sıfırı olduğunu kontrol edin.
 3. $\lambda > 0$ için $y(0) = 0$, $y'(0) = 1$ olan çözümün $\theta(1, \lambda)$ Prüfer açısını bulun ve $\lambda_k$ değerinde bunun $\beta + (k - 1)\pi$'ye eşit olduğunu kontrol edin.
 :::
 
@@ -132,7 +132,7 @@ Dirichlet koşullarıyla $[0, 1]$ üzerinde $-y'' = \lambda y$ için Green fonks
 $y_k$ ve $y_{k + 1}$, Dirichlet koşullu düzgün bir problemin özfonksiyonları olsun.
 
 1. @thm:strm-comparison ile $y_k$ fonksiyonunun $[a, b]$ içindeki ardışık iki sıfırı arasında $y_{k + 1}$ fonksiyonunun bir sıfırı olduğunu gösterin.
-2. @thm:strm-oscillation teoremindeki sıfır sayılarını kullanarak, $y_k$ fonksiyonunun ardışık sıfırları arasındaki $k$ aralığın her birinde, uç noktalar dahil, $y_{k + 1}$ fonksiyonunun tek bir sıfırı olduğunu gösterin.
+2. @thm:strm-oscillation teoremindeki sıfır sayılarını kullanarak, $a$ ve $b$ uçları da sayıldığında $y_k$ fonksiyonunun ardışık sıfırları arasında kalan $k$ aralığın her birinde $y_{k + 1}$ fonksiyonunun tek bir sıfırı olduğunu gösterin.
 3. Bunu, @eq:strm-euler modlarının $2^{j/k} - 1$ sıfırları için $k = 2$ ve $k = 3$ ile kontrol edin.
 :::
 
@@ -146,10 +146,10 @@ Sturm, [@sturm1836] makalesinin XII numaralı kısmında $[x, X]$ üzerinde $\fr
 :::
 
 ::: exercise exr:strm-liouville-paper {level=4 source=liouville1836}
-Liouville, [@liouville1836] makalesine öz ısısı $g$, iletkenliği $k$ ve yayma katsayısı $l$ boyunca değişen bir çubuktaki ısıyla başlar.
+Liouville, [@liouville1836] makalesine öz ısısı $g$, iletkenliği $k$ ve yayma katsayısı $l$ noktadan noktaya değişen bir çubuktaki ısıyla başlar.
 
 1. Kısım I'i okuyun. Sıcaklık için denklemini, $x$ ve $X$ uçlarındaki koşullarını ve $V$ fonksiyonları için denklemini @def:strm-problem tanımındaki gösterimle yazın. Onun harflerinden hangileri $p$, $q$, $w$ ve $\lambda$'dır?
-2. $0 \le h, H \le \infty$ için koşullarının $\alpha$ ve $\beta$ açılarını bulun. $l \ge 0$ her yerde $0$ değilse parametresinin değerlerinin pozitif olduğunu göstermek için @exr:strm-lower-bound alıştırmasını ve ispatını kullanın.
+2. $0 \le h, H \le \infty$ için koşullarının $\alpha$ ve $\beta$ açılarını bulun. $l \ge 0$ özdeş olarak $0$ değilse parametresinin değerlerinin pozitif olduğunu göstermek için @exr:strm-lower-bound alıştırmasını ve ispatını kullanın.
 3. Bir dipnotta, parametre için kendi (C) denkleminin köklerinin Sturm'un ispatladığı gibi hepsinin birbirinden farklı olduğunu söyler. Bu bölümün hangi sonuçları buna karşılık gelir?
-4. Isı probleminin çözümünü, katsayıları ağırlıklı iç çarpımla verilen $V$ fonksiyonlarına göre bir seri olarak yazın.
+4. Onun ısı probleminin çözümünü $V$ fonksiyonlarına göre bir seri olarak yazın; katsayıları ağırlıklı iç çarpımla verin.
 :::

@@ -31,7 +31,7 @@ $f$, açık bir $I$ aralığında $C^1$ sınıfından olsun ve $y$, $y' = f(y)$ 
 
 1. $f(y_0) = 0$ ise $y$, $y_0$ sabitidir.
 2. $f(y_0) \ne 0$ ise her $t$ için $f(y(t))$'nin işareti $f(y_0)$'ın işaretiyle aynıdır ve $y$ kesin monotondur.
-3. $a < y_0 < b$ denge noktaları olsun ve $(a, b)$ üzerinde $f > 0$ olsun. O zaman $y$ her $t \in \mathbb{R}$ için vardır, artandır, $t \to \infty$ iken $y(t) \to b$ ve $t \to -\infty$ iken $y(t) \to a$ olur. $(a, b)$ üzerinde $f < 0$ ise $a$ ile $b$'nin rolleri değiştirilerek aynısı geçerlidir.
+3. $a < y_0 < b$ denge noktaları olsun ve $(a, b)$ üzerinde $f > 0$ olsun. O zaman $y$ her $t \in \mathbb{R}$ için vardır, artandır, $t \to \infty$ iken $y(t) \to b$ ve $t \to -\infty$ iken $y(t) \to a$ olur. $(a, b)$ üzerinde $f < 0$ ise $a$ ile $b$'nin rollerinin yeri değiştirilerek aynısı geçerlidir.
 :::
 
 ::: proof
@@ -75,7 +75,7 @@ $f'(c) < 0$ ise $y \to c$ iken $f(y)/(y - c) \to f'(c) < 0$ olur. Bu yüzden öy
 $f'(c) = 0$ olduğunda test hiçbir şey söylemez. $y' = -y^3$, $y' = y^3$ ve $y' = y^2$ denklemlerinin üçünde de $f'(0) = 0$'dır ve $0$ sırasıyla bir çukur, bir kaynak ve bir yarı kararlı denge noktasıdır. Bir çukurun yakınında $y' = f(y)$ denkleminin bir çözümü $y - c \approx C e^{f'(c) t}$ sağlar, dolayısıyla $-f'(c)$ sayısı yaklaşma hızıdır. $y' = -y^3$ için yaklaşma her üstel yaklaşmadan yavaştır: $y = 1/\sqrt{2t + 1}$ çözümü $t^{-1/2}$ gibi $0$'a yakınsar.
 
 ::: pitfall pit:foe-equilibrium-in-time
-Bir çözüm bir çukura sonlu zamanda ulaşmaz ve teorem bunu ispatlar: $c$'den geçen tek çözüm denge çözümüdür. Sayısal çözümlerin grafikleri çoğu zaman denge noktasına ulaşıyor gibi görünür, çünkü uzaklık çizginin kalınlığının altına düşer. “Çözüm $t = 3$ anında $c$'ye ulaşır” iddiası, $f$ fonksiyonu $c$ yakınında Lipschitz olduğu her durumda yanlıştır.
+Bir çözüm bir çukura sonlu zamanda ulaşmaz ve teorem bunu ispatlar: $c$'den geçen tek çözüm denge çözümüdür. Sayısal çözümlerin grafikleri çoğu zaman denge noktasına ulaşıyor gibi görünür, çünkü uzaklık çizginin kalınlığının altına düşer. “Çözüm $t = 3$ anında $c$'ye ulaşır” iddiası, $f$ fonksiyonunun $c$ yakınında Lipschitz olduğu her durumda yanlıştır.
 :::
 
 ## Avlanma

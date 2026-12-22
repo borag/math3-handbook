@@ -66,9 +66,9 @@ $$ e^{tN} = I + tN + \frac{t^2}{2}N^2 = \begin{bmatrix} 1 & t & t^2/2 \\ 0 & 1 &
 ::: solution exr:lsys-classify-five
 1. $T = 4$, $D = 3 < T^2/4 = 4$: özdeğerleri $1$ ve $3$ olan kararsız bir düğüm. Kararlı değildir.
 2. $T = 0$, $D = 9$: merkez, özdeğerler $\pm 3i$, $a_{21} = 3 > 0$ olduğu için saat yönünün tersine döner. Kararlıdır ama çözümler $\mathbf{0}$'a yakınsamaz: elipsler üzerinde dolanırlar.
-3. $T = -2$, $D = 2 > 1$: kararlı odak, özdeğerler $-1 \pm i$, $a_{21} = 1$ olduğu için saat yönünün tersine döner. Bütün çözümler $\mathbf{0}$'a yaklaşır.
+3. $T = -2$, $D = 2 > 1$: kararlı odak, özdeğerler $-1 \pm i$, $a_{21} = 1$ olduğu için saat yönünün tersine döner. Bütün çözümler $\mathbf{0}$'a yakınsar.
 4. $T = 2$, $D = -3$: eyer, özdeğerler $3$ ve $-1$. Kararlı değildir.
-5. $T = -4$, $D = 4 = T^2/4$: çift katlı özdeğer $-2$ ve $A \ne -2I$, dolayısıyla kararlı dejenere düğüm. Bütün çözümler $\mathbf{0}$'a yaklaşır.
+5. $T = -4$, $D = 4 = T^2/4$: çift katlı özdeğer $-2$ ve $A \ne -2I$, dolayısıyla kararlı dejenere düğüm. Bütün çözümler $\mathbf{0}$'a yakınsar.
 :::
 
 ::: solution exr:lsys-order-n-solve
@@ -147,7 +147,7 @@ Terimler $A^k/k! = P\operatorname{diag}((-1)^k, (-17)^k)P^{-1}/k!$'dir ve $17^k/
 :::
 
 ::: solution exr:lsys-atlas
-Bir program dört elemanı rastgele seçer, $T$ ve $D$'yi hesaplar ve $10^{-12}$ gibi küçük bir toleransla `Classify` çağırır. Çok sayıda matrisle yapılan denemelerde yaklaşık yarısı eyer, yaklaşık $\%32$'si odak ve yaklaşık $\%18$'i düğümdür. Eyerler için yarı oranı simetriden çıkar: bir matrisin iki satırını değiştirmek dağılımı korur ve $D$'nin işaretini değiştirir. Merkezler, yıldız ve dejenere düğümler ve $D = 0$ olan matrisler hiç görülmez, çünkü $T = 0$ ekseni, $D = T^2/4$ parabolü ya da $D = 0$ doğrusu üzerindedirler. Bunlar olasılığı sıfır olan kümelerdir ve rastgele bir matris onları ıskalar. Bu, @thm:lsys-classification teoreminden sonraki açıklamanın sayımla ilgili yüzüdür: sınır türleri küçük değişikliklerde kırılgandır.
+Bir program dört elemanı rastgele seçer, $T$ ve $D$'yi hesaplar ve $10^{-12}$ gibi küçük bir toleransla `Classify` çağırır. Çok sayıda matrisle yapılan denemelerde yaklaşık yarısı eyer, yaklaşık $\%32$'si odak ve yaklaşık $\%18$'i düğümdür. Eyerler için yarı oranı simetriden çıkar: bir matrisin iki satırının yerini değiştirmek dağılımı korur ve $D$'nin işaretini değiştirir. Merkezler, yıldız ve dejenere düğümler ve $D = 0$ olan matrisler hiç görülmez, çünkü $T = 0$ ekseni, $D = T^2/4$ parabolü ya da $D = 0$ doğrusu üzerindedirler. Bunlar olasılığı sıfır olan kümelerdir ve rastgele bir matris onları ıskalar. Bu, @thm:lsys-classification teoreminden sonraki açıklamanın sayımla ilgili yüzüdür: sınır türleri küçük değişikliklerde kırılgandır.
 :::
 
 ::: solution exr:lsys-lean

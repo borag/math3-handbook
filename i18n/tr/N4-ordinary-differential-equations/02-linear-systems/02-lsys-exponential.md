@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A1, bir kare matrisin üstelini $e^A = \sum_{k \ge 0} A^k/k!$ serisiyle tanımladı (@def:matrix-exponential) ve @thm:linear-ode içinde $e^{tA}\mathbf{x}_0$ fonksiyonunun, $\mathbf{x}(0) = \mathbf{x}_0$ koşulunu sağlayan ve $\mathbf{x}' = A\mathbf{x}$ denkleminin tek çözümü olduğunu ispatladı. Bu ispat eleman eleman yakınsamayı ve kuvvet serilerinin türevini kullandı. Bu kısım ispatı normlarla yeniden veriyor. Norm, kestirimleri kısa yapar ve aynı kestirimler Bölüm 4 ile Bölüm 5'te yeniden karşımıza çıkar.
+A1, bir kare matrisin üstelini $e^A = \sum_{k \ge 0} A^k/k!$ serisiyle tanımladı (@def:matrix-exponential) ve @thm:linear-ode içinde $e^{tA}\mathbf{x}_0$ fonksiyonunun, $\mathbf{x}' = A\mathbf{x}$ denkleminin $\mathbf{x}(0) = \mathbf{x}_0$ koşulunu sağlayan tek çözümü olduğunu ispatladı. Bu ispat eleman eleman yakınsamayı ve kuvvet serilerinin türevini kullandı. Bu kısım ispatı normlarla yeniden veriyor. Norm, kestirimleri kısa yapar ve aynı kestirimler Bölüm 4 ile Bölüm 5'te yeniden karşımıza çıkar.
 
 ## Operatör normunda yakınsama
 

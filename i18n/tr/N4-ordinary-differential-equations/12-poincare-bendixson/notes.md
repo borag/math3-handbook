@@ -14,7 +14,7 @@ Ivar Bendixson genel teoremi 1901'de ispatladı [@bendixson1901]. Sınırlı bir
 
 Balthasar van der Pol, 1926'da triyot osilatörünü inceledi [@vanderpol1926]. Denkleminin integral eğrilerini izoklinlerle çizdi ve parametrenin her değeri için tek bir kapalı eğri buldu. Bu eğrinin, çembere yakın bir biçimden, kendisinin gevşeme salınımları dediği yavaş evrelere ve sıçramalara doğru değişimini izledi. Bu tür salınımları kalp atışının modeli olarak da önerdi. Alfred Liénard iki yıl sonra, bugün onun adını taşıyan denklem sınıfı için kapalı eğrinin var olduğunu ve tek olduğunu ispatladı [@lienard1928]. @sec:pbt-trapping kısmında kullanılan $x$ ve $y = x' + F(x)$ düzleminde çalıştı.
 
-E. E. Sel'kov, mayalı özütlerde gözlenen ara ürün derişimlerinin salınımlarını açıklamak için 1968'de glikoliz modelini önerdi [@selkov1968]. Edward Lorenz 1963'te, bir konveksiyon modelinden çıkan üç denkleminin çözümlerinin ne periyodik ne de yakınsak olduğunu ve başlangıç durumundaki küçük farkların büyüdüğünü buldu [@lorenz1963]. Warwick Tucker 2002'de, bir bilgisayarın yardımıyla Lorenz çekicisinin var olduğunu ispatladı.
+E. E. Sel'kov, maya özütlerinde gözlenen ara ürün derişimlerinin salınımlarını açıklamak için 1968'de glikoliz modelini önerdi [@selkov1968]. Edward Lorenz 1963'te, bir konveksiyon modelinden çıkan üç denkleminin çözümlerinin ne periyodik ne de yakınsak olduğunu ve başlangıç durumundaki küçük farkların büyüdüğünü buldu [@lorenz1963]. Warwick Tucker 2002'de, bir bilgisayarın yardımıyla Lorenz çekicisinin var olduğunu ispatladı.
 
 ## Buradan nereye
 

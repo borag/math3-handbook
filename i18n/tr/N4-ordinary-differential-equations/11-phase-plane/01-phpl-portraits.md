@@ -38,7 +38,7 @@ Elle çizilen bir taslak ayırıcı eğrileri ancak kabaca gösterir. @fig:phpl-
 
 ## Bir programın çizdiği portre
 
-Bir program, portreyi birçok başlangıç noktasından yörünge izleyerek çizer. Her yörüngeyi bir zamanda durdurmalıdır. Pencereden çıkan bir yörünge artık önemli değildir ve bir denge noktasına yaklaşan yörünge giderek yavaşlar ve boşuna çok adım harcar.
+Bir program, portreyi birçok başlangıç noktasından yörünge izleyerek çizer. Her yörüngeyi belli bir zamanda durdurmalıdır. Pencereden çıkan bir yörünge artık önemli değildir ve bir denge noktasına yaklaşan yörünge giderek yavaşlar ve boşuna çok adım harcar.
 
 ::: algorithm alg:phpl-portrait (Bir ızgaradan faz portresi)
 1. girdi: $\mathbf{f}$ alanı, bir $[x_0, x_1] \times [y_0, y_1]$ penceresi, $n_x$, $n_y$ ızgara boyutları, bir $h > 0$ adımı, $N$ adım sayısı ve bir $\varepsilon > 0$ hızı

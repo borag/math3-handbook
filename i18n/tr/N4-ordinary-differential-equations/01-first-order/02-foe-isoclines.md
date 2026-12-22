@@ -19,7 +19,7 @@ $0$ eğimli izokline [sıfır eğimli eğri]{.idx} denir.
 Bir izoklin üzerinde alanın bütün parçaları paraleldir. Bu yüzden izoklin ve üzerinde birkaç paralel parça çizilir. Bir çözüm $c$ eğimli izoklini $c$ eğimiyle keser. Sıfır eğimli eğrinin bir noktasında çözümün teğeti yataydır. Sıfır eğimli eğrinin her bir yanında, $f$'nin sürekli olduğu ve o yanın bağlantılı olduğu yerde $f$'nin işareti sabittir. Bu yüzden çözümler bir yanda yükselir, öbür yanda alçalır.
 
 ::: example ex:foe-circles (Çember olan izoklinler)
-$y' = t^2 + y^2$ denklemi için $c > 0$ eğimli izoklin, orijin merkezli ve yarıçapı $\sqrt{c}$ olan çemberdir. Sıfır eğimli eğri yalnızca orijindir. @fig:foe-isoclines içindeki resim dört çemberi parçalarıyla birlikte gösterir. Eğimler orijin dışında pozitiftir, bu yüzden her çözüm artandır. Orijinin yakınında bir çözüm yataya yakındır, uzakta ise diktir. Alan $(t, y) \mapsto (-t, -y)$ dönüşümü altında değişmediği için orijinden geçen çözüm bir tek fonksiyondur. Bu çözüm resmin iki ucundan da çıkar. Bölüm 3, bu çözümün yalnızca sınırlı bir aralıkta var olduğunu gösterir.
+$y' = t^2 + y^2$ denklemi için $c > 0$ eğimli izoklin, orijin merkezli ve yarıçapı $\sqrt{c}$ olan çemberdir. Sıfır eğimli eğri yalnızca orijindir. @fig:foe-isoclines içindeki resim dört çemberi parçalarıyla birlikte gösterir. Eğimler orijin dışında pozitiftir, bu yüzden her çözüm artandır. Orijinin yakınında bir çözüm yataya yakındır, uzakta ise diktir. Alan $(t, y) \mapsto (-t, -y)$ dönüşümü altında değişmediği için orijinden geçen çözüm tek fonksiyondur. Bu çözüm resmin iki ucundan da çıkar. Bölüm 3, bu çözümün yalnızca sınırlı bir aralıkta var olduğunu gösterir.
 :::
 
 ::: figure fig:foe-isoclines {fig=n4-foe-isoclines width=0.5}

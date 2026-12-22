@@ -53,7 +53,7 @@ Açılış resmi $\boldsymbol{\xi} \approx (13.79, 12.95, 34.90)$ başlangıç n
 Açılış resmindeki, aralarında $10^{-8}$ uzaklık olan iki Lorenz çözümünün $\mathbb{R}^3$ içindeki $d(t)$ uzaklığı, logaritmik ölçekte. Kesikli çizgi, $d < 10^{-2}$ olan kısma uydurulan $0.88$ eğimli doğrudur. $18$ anından sonra uzaklık çekicinin büyüklüğündedir ve büyümeyi bırakır.
 :::
 
-@eq:dep-two-starts gereğince uzaklık en fazla $e^{Lt}$ gibi büyüyebilir; burada $L$, çekiciyi içeren bir bölgedeki Lipschitz sabitidir. Hesaplanan çözüm boyunca $\lVert D\mathbf{f} \rVert$ operatör normu yaklaşık $30$'a ulaşır, yani sınır görülen büyümeden çok daha fazlasına izin verir. Gerçek hız varyasyonel denklemden gelir. Çözüm boyunca $X(t)$ bir yönü ortalama olarak yaklaşık $e^{0.88t}$ kadar uzatırken, Liouville formülü gereğince $\det X(t) = e^{-41t/3}$ olur.
+@eq:dep-two-starts gereğince uzaklık en fazla $e^{Lt}$ gibi büyüyebilir; burada $L$, çekiciyi içeren bir bölgedeki Lipschitz sabitidir. Hesaplanan çözüm boyunca $\lVert D\mathbf{f} \rVert$ operatör normu yaklaşık $30$'a ulaşır, yani sınır görülen büyümeden çok daha fazlasına izin verir. Gerçek hız varyasyonel denklemden gelir. Çözüm boyunca $X(t)$ bir yönü ortalama olarak yaklaşık $e^{0.88t}$ çarpanıyla uzatırken, Liouville formülü gereğince $\det X(t) = e^{-41t/3}$ olur.
 
 Resimdeki davranışın bir adı vardır.
 

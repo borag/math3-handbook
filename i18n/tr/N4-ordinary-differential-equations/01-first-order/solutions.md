@@ -23,18 +23,18 @@ reviewed_by: ""
 ::: answer chk:foe-exact
 1. Burada $M = y \cos t + 2t$ ve $N = \sin t - 1$ olduğundan $M_y = \cos t = N_t$ olur ve denklem bütün düzlemde tamdır. Bir potansiyel $F = y \sin t + t^2 - y$'dir.
 2. Burada $M_y = 1$ ve $N_t = 2$ olduğundan $(N_t - M_y)/M = 1/y$ yalnızca $y$'ye bağlıdır ve @prop:foe-integrating-factor önermesinin 2. durumu $y > 0$ için $\mu = y$ verir. $y^2 + (2ty - y^2 e^y) y' = 0$ denklemi tamdır ve potansiyeli $F = t y^2 - (y^2 - 2y + 2) e^y$'dir.
-3. $y \mapsto F(t, y)$ fonksiyonu $-\infty$'dan $\infty$'a artan olduğundan, $F = 1$ düzeyi bütün doğru üzerinde $t$'nin bir fonksiyonunun grafiğidir. Bu grafik $F = 0$ olan orijinden geçmez. Orijinden uzakta $N = t^2 + 3y^2 > 0$ olduğundan, kapalı fonksiyon teoremi gereğince bu fonksiyon türevlenebilirdir ve her $t$ için denklemin çözümüdür.
+3. $y \mapsto F(t, y)$ fonksiyonu $-\infty$'dan $\infty$'a artan olduğundan, $F = 1$ düzeyi bütün doğru üzerinde $t$'nin bir fonksiyonunun grafiğidir. Bu grafik $F = 0$ olan orijinden geçmez. Orijinin dışında $N = t^2 + 3y^2 > 0$ olduğundan, kapalı fonksiyon teoremi gereğince bu fonksiyon türevlenebilirdir ve her $t$ için denklemin çözümüdür.
 :::
 
 ::: answer chk:foe-substitutions
 1. $v = y/t$ ile @eq:foe-homogeneous-v denklemi $t v' = 1$ olur, yani $v = \ln|t| + C$ ve $y = t \ln|t| + Ct$. Doğrusal bir denklem olarak $y' - y/t = 1$ denkleminin integrasyon çarpanı $1/t$'dir ve $(y/t)' = 1/t$ aynı cevabı verir.
 2. Bu, $n = 3$ olan bir Bernoulli denklemidir, dolayısıyla $w = y^{-2}$ değişkeni $w' - 2w = -2t$ denklemini sağlar.
-3. $y = 1$ için iki taraf da sıfırdır. Burada $q_1 + 2 q_2 y_1 = -2 + 2 = 0$ ve $q_2 = 1$ olduğundan @eq:foe-riccati-known denklemi $v' = -1$ olur, $v = C - t$ ve $y = 1 + 1/(C - t)$ bulunur. Denklem $y' = (y - 1)^2$'dir ve bunlar onun değişkenlerine ayrılabilen çözümleridir.
+3. $y = 1$ için iki taraf da sıfırdır. Burada $q_1 + 2 q_2 y_1 = -2 + 2 = 0$ ve $q_2 = 1$ olduğundan @eq:foe-riccati-known denklemi $v' = -1$ olur, $v = C - t$ ve $y = 1 + 1/(C - t)$ bulunur. Denklem $y' = (y - 1)^2$'dir ve bunlar onun değişkenlerine ayırmayla bulunan çözümleridir.
 :::
 
 ::: answer chk:foe-phase-line
 1. Denge noktaları $k\pi$'dir ($k$ bir tam sayı) ve $f'(k\pi) = \cos k\pi = (-1)^k$ olur. Yani $\pi$'nin çift katları kaynak, tek katları çukurdur. Oklar $(0, \pi)$ üzerinde yukarı, $(\pi, 2\pi)$ üzerinde aşağı bakar ve desen $2\pi$ periyodu ile tekrarlanır.
-2. Denge noktaları $0$ ve $1$'dir. $1$'de $f'(1) = -1$ olur, yani çukurdur. $0$'da $f'(0) = 0$ olur ve test sonuç vermez. $0$'ın yakınında iki yanında da $f = y^2(1 - y) > 0$ olduğundan, $0$'ın altındaki çözümler yukarı çıkıp $0$'a ulaşır, $0$'ın üstündeki çözümler yukarı çıkıp uzaklaşır: $0$ yarı kararlıdır.
+2. Denge noktaları $0$ ve $1$'dir. $1$'de $f'(1) = -1$ olur, yani çukurdur. $0$'da $f'(0) = 0$ olur ve test sonuç vermez. $0$'ın yakınında iki yanında da $f = y^2(1 - y) > 0$ olduğundan, $0$'ın altındaki çözümler artarak $0$'a yakınsar, $0$'ın üstündeki çözümler yukarı çıkıp uzaklaşır: $0$ yarı kararlıdır.
 3. Hayır. $0.1$ değeri $0.2$ kaynağının altındadır, bu yüzden nüfus azalır ve sonlu zamanda $0$'a ulaşır.
 :::
 

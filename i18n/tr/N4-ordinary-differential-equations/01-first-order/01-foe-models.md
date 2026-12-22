@@ -46,9 +46,9 @@ $v(0) = 0$ koşulundan $C = 0$ bulunur ve $v$ için çözülürse
 $$ v(t) = v_T \tanh \frac{g t}{v_T} . $$
 Kontrol doğrudandır: $v' = g \, (1 - \tanh^2(gt/v_T)) = g (1 - v^2/v_T^2)$. Hız, $v_T$ [limit hız]{.idx}ına doğru artar ve ona hiçbir zaman ulaşmaz. $v_T$ sabiti yine bir sabit çözümdür. Bu türden bir sabit çözüm bir dengedir ve @sec:foe-phase-line dengeleri genel olarak inceler.
 
-## Bir popülasyonun büyümesi
+## Bir nüfusun büyümesi
 
-Doğumları ve ölümleri büyüklüğüyle orantılı olan $y$ büyüklüğündeki bir popülasyon $y' = ry$ ile büyür. Besin sınırlıysa popülasyon büyüdükçe hız düşer ve en basit model [[logistic-equation]] olur:
+Doğumları ve ölümleri büyüklüğüyle orantılı olan $y$ büyüklüğündeki bir nüfus $y' = ry$ ile büyür. Besin sınırlıysa nüfus büyüdükçe hız düşer ve en basit model [[logistic-equation]] olur:
 $$ y' = r y \Big( 1 - \frac{y}{K} \Big) , $$ {#eq:foe-logistic}
 Burada $r > 0$ büyüme hızı ve $K > 0$ kapasitedir (@eq:ode-logistic). N1 bunu değişkenlere ayırma ile çözdü: $y(0) = y_0 > 0$ olan çözüm $y(t) = K / \big(1 + (K/y_0 - 1) e^{-rt}\big)$ biçimindedir (@eq:ode-logistic-solution). @sec:foe-substitutions bunu ikinci kez bir Bernoulli denklemi olarak çözer ve @sec:foe-phase-line davranışını formül olmadan okur.
 
@@ -60,7 +60,7 @@ Bir genel çözüm bazı çözümleri kaçırabilir. $y' = y^2$ için değişken
 Tek sabitli bir genel çözüm bütün çözümleri içermek zorunda değildir. Her $t$ için $f(t, c) = 0$ olan $y = c$ sabit çözümlerini ayrıca kontrol edin ve her çözümü aralığıyla birlikte verin. Bir Lipschitz koşulu altında her çözüm tek bir değerle belirlenir (@thm:picard-lindelof). Dolayısıyla sabit bir $t_0$ için her $y(t_0)$ başlangıç değerini tek bir kez alan bir formül, $t_0$ yakınındaki bütün çözümleri gerçekten verir.
 :::
 
-Dört modelin biçimi ortaktır. Değişim hızı bir kazanç ile bir kaybın toplamıdır ve her biri o anki duruma bağlıdır. Yalnızca düşen cisim ve popülasyon doğrusal olmayan bir $f$ ister. İlgi çeken modellerin çoğu doğrusal değildir ve bölümün geri kalanı onlar için yöntemleri verir.
+Dört modelin biçimi ortaktır. Değişim hızı bir kazanç ile bir kaybın toplamıdır ve her biri o anki duruma bağlıdır. Yalnızca düşen cisim ve nüfus doğrusal olmayan bir $f$ ister. İlgi çeken modellerin çoğu doğrusal değildir ve bölümün geri kalanı onlar için yöntemleri verir.
 
 ::: check chk:foe-models
 1. Dört modelden hangileri doğrusaldır, hangileri değişkenlerine ayrılabilirdir?

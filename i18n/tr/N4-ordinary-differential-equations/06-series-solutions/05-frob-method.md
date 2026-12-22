@@ -28,7 +28,7 @@ $K = M(|r| + 1)/\delta$ alınırsa indirgeme bağıntısı şunu verir:
 $$ |a_k| \le \frac{K}{k} \sum_{j=0}^{k-1} \rho^{-(k-j)} |a_j| , \qquad k \ge 1 . $$
 $c_0 = 1$ olsun ve $c_k$ değerlerini bu bağıntıyı eşitlikle alarak tanımlayın. Tümevarımla $|a_k| \le c_k$ olur. $C(t) = (1 - t/\rho)^{-K}$ fonksiyonu şu eşitliği sağlar:
 $$ t \, C'(t) = K \frac{t/\rho}{1 - t/\rho} \, C(t) = K \Big( \sum_{m \ge 1} \rho^{-m} t^m \Big) C(t) , $$
-ve $t^k$ katsayılarını karşılaştırmak, Taylor katsayılarının aynı $c_0$ ile $c_k$ değerleriyle aynı bağıntıyı sağladığını gösterir. Yani $\sum_k c_k t^k$, $(1 - t/\rho)^{-K}$ fonksiyonunun binom serisidir ve $|t| < \rho$ için yakınsar. Dolayısıyla $\sum_k a_k t^k$ de $|t| < \rho$ için yakınsar. $\rho < R$ keyfi olduğundan seri $|t| < R$ için yakınsar.
+ve $t^k$ katsayılarını karşılaştırmak, Taylor katsayılarının aynı $c_0$ ile $c_k$ değerleriyle aynı bağıntıyı sağladığını gösterir. Yani $\sum_k c_k t^k$, $(1 - t/\rho)^{-K}$ fonksiyonunun binom serisidir ve $|t| < \rho$ için yakınsar. Dolayısıyla $\sum_k a_k t^k$ de $|t| < \rho$ için yakınsar. $\rho < R$ keyfî olduğundan seri $|t| < R$ için yakınsar.
 
 Yakınsaklık yarıçapının içinde @eq:frob-frobenius-recurrence bağıntısına götüren hesap geçerlidir: $t^r h(t)$ terim terim türetilebilir ve $p$ ile $q$ ile olan çarpımlar Cauchy çarpımlarıdır. Bu yüzden $t^2 y'' + t p y' + q y$ ifadesinde her $t^{r+k}$ kuvvetinin katsayısı @eq:frob-frobenius-recurrence bağıntısının sol tarafıdır ve bu $0$'dır. İkinci durumda $y_1 / y_2 = t^{d} h_1(t) / h_2(t)$ olur ve burada $h_1(0) = h_2(0) = 1$'dir. $0$ yakınında bu oran $d > 0$ olmak üzere $t^d$ gibi davranır, yani sabit değildir ve iki çözüm doğrusal bağımsızdır.
 :::

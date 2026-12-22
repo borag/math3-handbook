@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok sistem periyodik bir kuvvetle sürülür: itilen bir salıncak, sallanan bir desteğe bağlı bir sarkaç, güneşin periyodik çekimi altındaki ay. Doğrusal yaklaşımda bunlar, periyodik bir matrisle $\mathbf{x}' = A(t)\mathbf{x}$ denklemine götürür. Floquet teoremi, böyle bir sistemin, periyodik bir koordinat değişimi aracılığıyla görülen sabit katsayılı bir sistem olduğunu söyler.
+Birçok sistem periyodik bir kuvvetle sürülür: çömelip kalkarak hızlandırılan bir salıncak, sallanan bir desteğe bağlı bir sarkaç, güneşin periyodik çekimi altındaki ay. Doğrusal yaklaşımda bunlar, periyodik bir matrisle $\mathbf{x}' = A(t)\mathbf{x}$ denklemine götürür. Floquet teoremi, böyle bir sistemin, periyodik bir koordinat değişimi aracılığıyla görülen sabit katsayılı bir sistem olduğunu söyler.
 
 Bu kısımda $A \colon \mathbb{R} \to \mathbb{R}^{n \times n}$ sürekli ve $T > 0$ periyotludur: her $t$ için $A(t + T) = A(t)$. $\Phi(0) = I$ olan esas matris çözümü $\Phi(t) = \Phi(t, 0)$ ile yazarız.
 
@@ -30,7 +30,7 @@ $$ \det M = \exp \int_0^T \operatorname{tr} A(t) \, dt . $$ {#eq:lvar-det-m}
 @fig:lvar-monodromy, @sec:lvar-hill kısmında incelenen bir Mathieu denklemi için $M$'yi gösteriyor. $\operatorname{tr} A = 0$ olduğundan $\det M = 1$ olur ve $M$, başlangıç değerlerinin çemberini aynı alana sahip bir elipse taşır.
 
 ::: figure fig:lvar-monodromy {fig=n4-lvar-monodromy width=0.6}
-Periyodu $\pi$ olan $y'' + (1 - 0.6 \cos 2t) y = 0$ denkleminin, $(y, y')$ düzleminde etki eden monodromi matrisi. Başlangıç değerlerinin birim çemberi (kesikli çizgi) elipse (sürekli çizgi) taşınır. İki doğru, köşegenlere yakın olan $M$'nin özvektörleridir. Çarpanları $-1.594$ ve $-0.627$'dir: bir yön uzar ve ters döner, öbür yön kısalır ve ters döner. Çarpanların çarpımı $1$'dir.
+Periyodu $\pi$ olan $y'' + (1 - 0.6 \cos 2t) y = 0$ denkleminin, $(y, y')$ düzleminde etki eden monodromi matrisi. Başlangıç değerlerinin birim çemberi (kesikli çizgi) elipse (sürekli çizgi) taşınır. İki doğru $M$'nin özvektörleridir ve köşegenlere yakındır. Çarpanları $-1.594$ ve $-0.627$'dir: bir yön uzar ve ters döner, öbür yön kısalır ve ters döner. Çarpanların çarpımı $1$'dir.
 :::
 
 ## Bir matrisin logaritması

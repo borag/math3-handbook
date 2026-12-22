@@ -36,7 +36,7 @@ $t = 0$ için bu $I$'dır ve $t = 0$'daki türevi $-I + \begin{bmatrix} 0 & -4 \
 
 ## Jordan biçimi
 
-$A$'nın çok az özvektörü varsa, A2 Jordan biçimini verir: $A = PJP^{-1}$. Burada $J$, $N$'nin köşegenin üstünde birlere sahip olduğu $\lambda I + N$ bloklarından oluşur. O zaman $e^{tA} = Pe^{tJ}P^{-1}$ olur ve $e^{tJ}$ blokların üstellerinden oluşur. $m$ boyutlu bir blok için @thm:jor-exp-block şunu verir:
+$A$'nın yeterli sayıda özvektörü yoksa, A2 Jordan biçimini verir: $A = PJP^{-1}$. Burada $J$, $N$'nin köşegenin üstünde birlere sahip olduğu $\lambda I + N$ bloklarından oluşur. O zaman $e^{tA} = Pe^{tJ}P^{-1}$ olur ve $e^{tJ}$ blokların üstellerinden oluşur. $m$ boyutlu bir blok için @thm:jor-exp-block şunu verir:
 $$ e^{t(\lambda I + N)} = e^{\lambda t} \Big( I + tN + \frac{t^2}{2!} N^2 + \dots + \frac{t^{m - 1}}{(m - 1)!} N^{m - 1} \Big) , $$ {#eq:lsys-jordan-exp}
 çünkü $\lambda I$, $N$ ile değişmelidir ve $N^m = 0$'dır. Yani $e^{tA}$'nın elemanları, $\lambda$ için en büyük bloğun boyutundan küçük $k$ ile $t^k e^{\lambda t}$ fonksiyonlarının bileşimleridir.
 

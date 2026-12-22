@@ -134,7 +134,7 @@ Bu sınır, @eq:bvp-max-bound eşitsizliğinin kesikli bir biçimidir ve $g$ yer
 $[0, 1]$ üzerinde $-y'' + (1 + t) y = g$ için, tam çözümü $y = \sin \pi t + t$ iken sonlu farklar yönteminin en büyük hatası; $h = 2^{-2}, \dots, 2^{-10}$ için, logaritmik ölçeklerde (noktalar). Kesikli çizgi, @thm:bvp-finite-difference teoremindeki $\frac{h^2 \pi^4}{96}$ sınırıdır. İkisinin de eğimi $2$'dir.
 :::
 
-@eq:bvp-bratu Bratu problemi için şema $y_{i-1} - 2 y_i + y_{i+1} + h^2 \lambda e^{y_i} = 0$'dır ve bu sistem için [[newton-method|Newton yöntemi]] her adımda bir üç köşegenli sistem çözer. $\lambda = 1$ ve $400$ adımla paketin `Bratu` fonksiyonu, @sec:bvp-nonlinear kısmındaki tabloda olduğu gibi, $y = 0$ başlangıcından alt çözümü, $4 \sin \pi t$ başlangıcından ise üst çözümü bulur.
+@eq:bvp-bratu Bratu problemi için şema $y_{i-1} - 2 y_i + y_{i+1} + h^2 \lambda e^{y_i} = 0$'dır ve bu sistem için [[newton-method|Newton yöntemi]] her adımda bir üç köşegenli sistem çözer. $\lambda = 1$ ve $400$ adımla paketin `Bratu` fonksiyonu, @sec:bvp-nonlinear kısmındaki tabloda olduğu gibi, $y = 0$ başlangıcından alttaki çözümü, $4 \sin \pi t$ başlangıcından ise üstteki çözümü bulur.
 
 ::: check chk:bvp-numerics
 1. $y(0) = 0$, $y(1) = 1$ ile $[0, 1]$ üzerinde doğrusal $y'' = y$ problemi için atış: $F(m)$'yi ve $m_0 = 0$, $m_1 = 1$'den ilk kiriş adımının verdiği eğimi bulun.

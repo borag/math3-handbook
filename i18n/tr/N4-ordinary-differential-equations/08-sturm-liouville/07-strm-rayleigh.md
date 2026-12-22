@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Simetrik bir matris için en küçük özdeğer, @thm:rayleigh gereğince Rayleigh bölümünün minimumudur. Rayleigh aynı fikri, sesle ilgili kitabındaki teller ve plakalar için kullandı. En düşük modun biçimine dair bir tahmin, onun frekansı için bir üst sınır verir ve iyi bir tahmin iyi bir sınır verir. Bu kısım ilkeyi Sturm-Liouville problemleri için ispatlar ve farklı katsayılı problemleri karşılaştırmak için kullanır.
 
-## Bölüm
+## Rayleigh bölümü
 
 $y(a) = y(b) = 0$ Dirichlet koşulları için, $[a, b]$ üzerinde sürekli, parçalı olarak $C^1$ sınıfından, $0$ olmayan ve $a$ ile $b$ noktalarında sıfır olan bir fonksiyona kabul edilebilir diyoruz. Böyle bir fonksiyonun Rayleigh bölümü şudur:
 $$ R[y] = \frac{\displaystyle \int_a^b \big( p \, y'^2 + q \, y^2 \big) \, dt}{\displaystyle \int_a^b w \, y^2 \, dt} . $$ {#eq:strm-rayleigh}
@@ -18,7 +18,7 @@ $\lambda$ özdeğerine sahip bir $\varphi$ özfonksiyonu için kısmi integrasyo
 Düzgün bir Sturm-Liouville problemi ele alalım.
 
 1. Dirichlet koşullarıyla, her kabul edilebilir $y$ için $R[y] \ge \lambda_1$ olur. Eşitlik tam olarak ilk özfonksiyon $\varphi_1$'in katlarında sağlanır.
-2. @eq:strm-conditions koşullarından herhangi biri için, $y \ne 0$ fonksiyonu $C^2$ sınıfından olsun, koşulları sağlasın ve $j < k$ için $\langle y, \varphi_j \rangle_w = 0$ olsun. O zaman $\int_a^b y \, L y \, dt \ge \lambda_k \| y \|_w^2$ olur. Eşitlik tam olarak $\varphi_k$'nin katlarında sağlanır.
+2. @eq:strm-conditions biçimindeki her koşul çifti için, $y \ne 0$ fonksiyonu $C^2$ sınıfından olsun, koşulları sağlasın ve $j < k$ için $\langle y, \varphi_j \rangle_w = 0$ olsun. O zaman $\int_a^b y \, L y \, dt \ge \lambda_k \| y \|_w^2$ olur. Eşitlik tam olarak $\varphi_k$'nin katlarında sağlanır.
 :::
 
 ::: proof

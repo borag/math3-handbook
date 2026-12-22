@@ -27,13 +27,13 @@ $y' = \sin y$ denkleminin faz doğrusunu $[-2\pi, 2\pi]$ üzerinde çizin. Her d
 :::
 
 ::: exercise exr:foe-cooling {level=1}
-Gece yarısı $20^\circ$ sıcaklıktaki bir odada $30^\circ$ sıcaklığında bir cisim bulunuyor. Bir saat sonra sıcaklığı $28^\circ$ oluyor. Ölüm anındaki sıcaklığı $37^\circ$ alarak ve Newton'un soğuma yasasını @eq:foe-cooling kullanarak ölüm zamanını tahmin edin.
+Gece yarısı $20^\circ$ sıcaklıktaki bir odada $30^\circ$ sıcaklığında bir ceset bulunuyor. Bir saat sonra sıcaklığı $28^\circ$ oluyor. Ölüm anındaki sıcaklığı $37^\circ$ alarak ve Newton'un soğuma yasasını @eq:foe-cooling kullanarak ölüm zamanını tahmin edin.
 :::
 
 ::: exercise exr:foe-solve-exact {level=2}
 Şu denklemi ele alın:
 $$ \big( y e^{ty} + 2t \big) + \big( t e^{ty} + 2y \big) y' = 0 $$
-Bu denklemin düzlemde tam olduğunu gösterin, @eq:foe-rectangle-potential ile bir potansiyel bulun ve $y(0) = 1$ olan çözümü kapalı biçimde bulun. Bu çözüm $t$'nin hangi aralığında bir fonksiyondur?
+Bu denklemin düzlemde tam olduğunu gösterin, @eq:foe-rectangle-potential ile bir potansiyel bulun ve $y(0) = 1$ olan çözümü kapalı bir denklemle, yani $F(t, y) = c$ biçiminde verin. Bu çözüm $t$'nin hangi aralığında bir fonksiyondur?
 :::
 
 ::: exercise exr:foe-mu-t {level=2}

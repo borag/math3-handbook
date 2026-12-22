@@ -19,7 +19,7 @@ sistemine $V$'nin **gradyan sistemi** (gradient system) denir.
 ::: lean def:lyap-gradient-system
 :::
 
-$-\nabla V$ alanı $C^1$ sınıfındandır, bu yüzden çözümler vardır ve tektir. Denge noktaları, [[gradient|gradyan]]ın sıfır olduğu kritik noktalardır, yani $V$'nin kritik noktalarıdır. @eq:lyap-vdot gereğince şu eşitlik geçerlidir:
+$-\nabla V$ alanı $C^1$ sınıfındandır, bu yüzden çözümler vardır ve tektir. Denge noktaları $V$'nin kritik noktalarıdır, yani [[gradient|gradyan]]ın sıfır olduğu noktalardır. @eq:lyap-vdot gereğince şu eşitlik geçerlidir:
 $$ \dot V = \nabla V \cdot (-\nabla V) = -\lVert \nabla V \rVert^2 , $$ {#eq:lyap-gradient-vdot}
 ve bu, denge noktası olmayan her noktada negatiftir. Bir regüler noktada alan, $V$'nin o noktadan geçen düzey kümesine ortogonaldir ve daha küçük değerlere doğru işaret eder.
 

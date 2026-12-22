@@ -9,7 +9,7 @@ reviewed_by: ""
 Yalıtılmış bir denge noktasının etrafındaki küçük bir çemberin, yarıçapa bağlı olmayan bir indisi vardır. Doğrusal türdeki denge noktaları için bu indis $+1$ ya da $-1$'dir ve büyük bir eğrinin indisi, içindeki denge noktalarının indislerinin toplamıdır. Kapalı bir yörüngenin indisinin $1$ olması ile birlikte bu, kapalı yörüngeleri dışlayan bir test verir.
 
 ::: definition def:phpl-index-equilibrium (Bir denge noktasının indisi)
-$\mathbf{p}$, $\mathbf{f}$ için bir denge noktası olsun. $r_0 > 0$ öyle olsun ki $\mathbf{p}$ merkezli, yarıçapı $r_0$ olan kapalı daire $W$ içinde kalsın ve başka bir denge noktası içermesin. $\mathbf{p}$ **denge noktasının indisi** (index of an equilibrium) $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$ ile tanımlanır. Burada $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ ve $0 < r \le r_0$'dır.
+$\mathbf{p}$, $\mathbf{f}$ için bir denge noktası olsun. $r_0 > 0$ öyle olsun ki $\mathbf{p}$ merkezli, yarıçapı $r_0$ olan kapalı disk $W$ içinde kalsın ve başka bir denge noktası içermesin. $\mathbf{p}$ **denge noktasının indisi** (index of an equilibrium) $I_{\mathbf{f}}(\mathbf{p}) = I_{\mathbf{f}}(\gamma_r)$ ile tanımlanır. Burada $\gamma_r(s) = \mathbf{p} + r(\cos 2\pi s, \sin 2\pi s)$ ve $0 < r \le r_0$'dır.
 :::
 
 ::: lean def:phpl-index-equilibrium
@@ -47,7 +47,7 @@ $$ I_{\mathbf{f}}(\gamma) = \sum_{j=1}^k I_{\mathbf{f}}(\mathbf{p}_j) . $$
 ::: proof
 $\mathbf{f} \ne \mathbf{0}$ olan $W_0$ kümesi üzerinde $\omega = (f \, dg - g \, df)/(f^2 + g^2)$ olsun; bu, @eq:phpl-index-integral içindeki formdur. Bu, @eq:green-angle-field içindeki $\mathbf{A}(\mathbf{f})$ alanının $\mathbf{f}$ ile bileşkesinin $d\mathbf{f}$ ile eşlenmesidir. $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ kümesinin her noktasının yakınında açı alanı, $C^\infty$ sınıfından bir $\Theta$ açı fonksiyonunun gradyanıdır. Bu yüzden $W_0$'ın her noktasının yakınında $\omega$ formu, $C^2$ sınıfından bir fonksiyon olan $\Theta \circ \mathbf{f}$'nin diferansiyelidir ve ikinci türevlerin simetrisinden dolayı skaler rotasyoneli $0$'dır.
 
-$r_j$ yarıçaplarını öyle küçük seçin ki $\mathbf{p}_j$ merkezli, yarıçapı $r_j$ olan kapalı $D_j$ daireleri $\gamma$'nın içinde kalsın ve ayrık olsun. $\gamma$ ile $\partial D_j$ çemberleri arasındaki $D$ bölgesi $W_0$ içindedir; onu içeren bir açık küme de $W_0$ içindedir, çünkü $\mathbf{f}$'nin sıfırları kapalı bir küme oluşturur. @thm:green-general gereğince şu eşitlik geçerlidir:
+$r_j$ yarıçaplarını öyle küçük seçin ki $\mathbf{p}_j$ merkezli, yarıçapı $r_j$ olan kapalı $D_j$ diskleri $\gamma$'nın içinde kalsın ve ayrık olsun. $\gamma$ ile $\partial D_j$ çemberleri arasındaki $D$ bölgesi $W_0$ içindedir; onu içeren bir açık küme de $W_0$ içindedir, çünkü $\mathbf{f}$'nin sıfırları kapalı bir küme oluşturur. @thm:green-general gereğince şu eşitlik geçerlidir:
 $$ \oint_\gamma \omega - \sum_{j=1}^k \oint_{\partial D_j} \omega = \iint_D 0 \, dA = 0 , $$
 Burada bütün eğriler saat yönünün tersine dolanılır. $2\pi$'ye bölün ve @eq:phpl-index-integral denklemini kullanın.
 :::
