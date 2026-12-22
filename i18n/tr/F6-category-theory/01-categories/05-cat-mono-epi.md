@@ -91,7 +91,7 @@ Yani $f = g$. @fig:cat-z-to-q bu savın iki yarısını çizer.
 :::
 
 ::: figure fig:cat-z-to-q {fig=f6-cat-z-to-q width=0.9}
-$\mathbb{Z} \to \mathbb{Q}$ dönüşümünün neden bir halka epimorfizması olduğu. Solda: $\mathbb{Q}$'den çıkan $f$ ve $g$, $i$ içerme dönüşümünden sonra aynıdır. Sağda: $3/4$ noktasındaki değer, $3$ ve $4$ noktalarındaki değerlerle belirlenir: $f(3/4) = f(3) f(4)^{-1}$. Program bu formülü, $q \mapsto (q, q)$ ile $\mathbb{Q} \times \mathbb{Q}$ içine giden homomorfizma için küçük kesirler üzerinde kontrol eder.
+$\mathbb{Z} \to \mathbb{Q}$ dönüşümünün neden bir halka epimorfizması olduğu. Solda: $\mathbb{Q}$'dan çıkan $f$ ve $g$, $i$ içerme dönüşümünden sonra aynıdır. Sağda: $3/4$ noktasındaki değer, $3$ ve $4$ noktalarındaki değerlerle belirlenir: $f(3/4) = f(3) f(4)^{-1}$. Program bu formülü, $q \mapsto (q, q)$ ile $\mathbb{Q} \times \mathbb{Q}$ içine giden homomorfizma için küçük kesirler üzerinde kontrol eder.
 :::
 
 Aynı ispat, bir $R$ tamlık bölgesinin her $S^{-1}R$ kesirler halkasının $R$'den bir epimorfizma aldığını gösterir (A4, @def:idom-ring-of-fractions). Topolojide yoğun bir alt küme, $\mathbb{Q}$ içindeki $\mathbb{Z}$'nin işini görür. Hausdorff uzaylarının ve sürekli dönüşümlerin kategorisini $\mathsf{Haus}$ ile gösterelim.

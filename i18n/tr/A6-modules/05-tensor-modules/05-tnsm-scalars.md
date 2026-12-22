@@ -30,7 +30,7 @@ $$ (\mathrm{id}_S \otimes f)(1 \otimes e_j) = 1 \otimes \sum_i a_{ij} e_i = \sum
 Yani $f$'nin baz değişiminin matrisi $\varphi(A) = [\varphi(a_{ij})]$ olur: baz değişimi $\varphi$'yi her elemana uygular. $\varphi$ bir halka homomorfizması olduğundan $\varphi(AB) = \varphi(A)\varphi(B)$ ve $\det \varphi(A) = \varphi(\det A)$ olur.
 
 ::: example ex:tnsm-base-change-matrix ($p$ modülünde bir tam sayı matrisi)
-$\mathbb{Z}$ üzerinde $A = \begin{bmatrix} 2 & 1 \\ 1 & 3 \end{bmatrix}$ olsun. Smith normal biçimi $\operatorname{diag}(1, 5)$'tir, bu yüzden eş çekirdeği $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/5$ olur. $\det A = 5$ olduğundan, $A$'nın $\mathbb{Q}$'ye ya da $p \neq 5$ için $\mathbb{F}_p$'ye baz değişimi tersinirdir. $\mathbb{F}_5$ üzerinde çekirdek $(1, 3)$ ile gerilir, çünkü $2 + 3$ ve $1 + 9$ sayıları $5$ modülünde $0$'dır.
+$\mathbb{Z}$ üzerinde $A = \begin{bmatrix} 2 & 1 \\ 1 & 3 \end{bmatrix}$ olsun. Smith normal biçimi $\operatorname{diag}(1, 5)$'tir, bu yüzden eş çekirdeği $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/5$ olur. $\det A = 5$ olduğundan, $A$'nın $\mathbb{Q}$'ya ya da $p \neq 5$ için $\mathbb{F}_p$'ye baz değişimi tersinirdir. $\mathbb{F}_5$ üzerinde çekirdek $(1, 3)$ ile gerilir, çünkü $2 + 3$ ve $1 + 9$ sayıları $5$ modülünde $0$'dır.
 
 Baz değişimi koçekirdekleri korur (@thm:tnsm-right-exact): @prop:tnsm-cyclic-groups ile $\varphi(A)$'nın eş çekirdeği $\mathbb{F}_p \otimes \mathbb{Z}/5 \cong \mathbb{Z}/\gcd(p, 5)$ olur. Bu, $p = 5$ için $\mathbb{F}_5$, diğer durumlarda $0$'dır. Baz değişimi çekirdekleri korumaz: $A$, $\mathbb{Z}$ üzerinde birebirdir ama $\mathbb{F}_5$ üzerinde değildir.
 :::
@@ -62,7 +62,7 @@ $p = 2, 3, 5$ için $\mathbb{Z}[i]/(p)$ içindeki $a + bi$ elemanları; $a$ yata
 @sec:tnsm-algebras bu çarpımı açıklar ve @sec:tnsm-fields, $\mathbb{F}_p$ yerine bir $L$ cismini koyar.
 
 ::: check chk:tnsm-scalars
-1. $\mathbb{Z}$-modülü $\mathbb{Z}/6 \oplus \mathbb{Z}$'nin $\mathbb{Q}$'ye ve $\mathbb{F}_3$'e baz değişimini bulun.
+1. $\mathbb{Z}$-modülü $\mathbb{Z}/6 \oplus \mathbb{Z}$'nin $\mathbb{Q}$'ya ve $\mathbb{F}_3$'e baz değişimini bulun.
 2. Hangi asal $p$ sayıları için $\begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$ matrisinin $\mathbb{F}_p$'ye baz değişimi tersinirdir?
 3. $\mathbb{Z}[i]/(5)$ içinde $2 + i$ ve $2 - i$ elemanlarının $\mathbb{F}_5 \times \mathbb{F}_5$ içindeki görüntülerini bulun ve çarpımlarının neden $0$ olduğunu açıklayın.
 :::

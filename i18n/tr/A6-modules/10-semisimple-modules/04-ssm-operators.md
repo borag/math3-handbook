@@ -34,7 +34,7 @@ Solda: $D = \operatorname{diag}(2, 3)$ birim karenin her noktasını bir dikdör
 
 İspat, çarpanlara ayırma gerektirmeyen bir test verir. $\mathbb{Q}$ üzerinde çalışırız. Sabit olmayan bir $p$ polinomunun türevi $p' \neq 0$ olur ve derecesi daha küçüktür, bu yüzden indirgenemez bir $p$ için $\gcd(p, p') = 1$'dir. $m = p_1^{e_1} \cdots p_r^{e_r}$ yazalım; burada $p_i$ farklı monik indirgenemez polinomlardır. Çarpım kuralı şunu verir:
 $$ m' = \sum_{i=1}^r e_i p_i' \, p_i^{e_i - 1} \prod_{j \neq i} p_j^{e_j} . $$ {#eq:ssm-derivative}
-Burada $p_i^{e_i - 1}$ her terimi böler. $i$. terim $p_i^{e_i}$ ile bölünmez, çünkü $\mathbb{Q}$'de $e_i \neq 0$ ve $p_i \nmid p_i'$ olur, öteki terimlerin hepsi ise bölünür. Bu yüzden $\gcd(m, m') = p_1^{e_1 - 1} \cdots p_r^{e_r - 1}$ olur ve $m / \gcd(m, m') = p_1 \cdots p_r$, $m$'nin kareden arınmış kısmıdır. Bu, A2'deki @prop:minp-squarefree önermesidir; kareden arınmış kısım da ek olarak elde edilir.
+Burada $p_i^{e_i - 1}$ her terimi böler. $i$. terim $p_i^{e_i}$ ile bölünmez, çünkü $\mathbb{Q}$'da $e_i \neq 0$ ve $p_i \nmid p_i'$ olur, öteki terimlerin hepsi ise bölünür. Bu yüzden $\gcd(m, m') = p_1^{e_1 - 1} \cdots p_r^{e_r - 1}$ olur ve $m / \gcd(m, m') = p_1 \cdots p_r$, $m$'nin kareden arınmış kısmıdır. Bu, A2'deki @prop:minp-squarefree önermesidir; kareden arınmış kısım da ek olarak elde edilir.
 
 ::: algorithm alg:ssm-test (Bir operatörün yarı basitliğini test etmek)
 Girdi: $\mathbb{Q}$ üzerinde $n \times n$ bir $A$ matrisi, $n \geq 1$. Çıktı: $m_A$, onun kareden arınmış kısmı $r$ ve $V_A$'nın yarı basit olup olmadığı.

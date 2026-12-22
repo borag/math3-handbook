@@ -70,7 +70,7 @@ $\mathbb{Q}$ uzayı tam metriklenebilir değildir.
 :::
 
 ::: proof
-Tam metriklenebilir olsaydı, @thm:cplt-gdelta-converse gereğince $\mathbb{R}$'nin bir $G_\delta$ kümesi olurdu. @prop:baire-rationals gereğince değildir. Doğrudan bir ispat @cor:cplt-baire sonucunu kullanır: $\mathbb{Q} \setminus \{ q \}$ kümeleri, kesişimi boş olan, $\mathbb{Q}$'nün sayılabilir çoklukta yoğun açık kümeleridir.
+Tam metriklenebilir olsaydı, @thm:cplt-gdelta-converse gereğince $\mathbb{R}$'nin bir $G_\delta$ kümesi olurdu. @prop:baire-rationals gereğince değildir. Doğrudan bir ispat @cor:cplt-baire sonucunu kullanır: $\mathbb{Q} \setminus \{ q \}$ kümeleri, kesişimi boş olan, $\mathbb{Q}$'nun sayılabilir çoklukta yoğun açık kümeleridir.
 :::
 
 ::: check chk:cplt-gdelta

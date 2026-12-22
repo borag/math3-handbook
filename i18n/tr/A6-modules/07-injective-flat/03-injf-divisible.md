@@ -67,11 +67,11 @@ for i := int64(0); i < pj; i++ {
 $\mathbb{Q}/\mathbb{Z}$ içinde $4$'e bölme. $4y = 1/2$ denkleminin dörtte bir tur arayla duran dört çözümü vardır: $1/8$, $3/8$, $5/8$ ve $7/8$. $4$ ile çarpmak her birini çember üzerinde dört kat uzağa götürür ve her biri $1/2$ üzerine düşer.
 :::
 
-Her bölünebilir grup, $\mathbb{Q}$'nün ve Prüfer gruplarının kopyalarının direkt toplamıdır ve her birinin kopya sayısı grup tarafından belirlenir [@rotman1995, Bölüm 10]. Bunu kullanmıyoruz ve @exr:injf-baer1940 bunu ispatlar.
+Her bölünebilir grup, $\mathbb{Q}$'nun ve Prüfer gruplarının kopyalarının direkt toplamıdır ve her birinin kopya sayısı grup tarafından belirlenir [@rotman1995, Bölüm 10]. Bunu kullanmıyoruz ve @exr:injf-baer1940 bunu ispatlar.
 
 ## Her modül bir injektif modülün içinde yer alır
 
-$\mathbb{Z}/n$ grubu, $1 \mapsto 1/n$ ile bölünebilir $\mathbb{Q}/\mathbb{Z}$ grubunun içinde yer alır ve $\mathbb{Z}$, $\mathbb{Q}$'nün içinde yer alır. Dolayısıyla her sonlu üreteçli değişmeli grup, bölünebilir ve bu yüzden injektif olan $\mathbb{Q}^r \oplus (\mathbb{Q}/\mathbb{Z})^s$ grubunun içinde yer alır. $\mathbb{Q}/\mathbb{Z}$'ye giden dönüşümler bunu her modül için yapar.
+$\mathbb{Z}/n$ grubu, $1 \mapsto 1/n$ ile bölünebilir $\mathbb{Q}/\mathbb{Z}$ grubunun içinde yer alır ve $\mathbb{Z}$, $\mathbb{Q}$'nun içinde yer alır. Dolayısıyla her sonlu üreteçli değişmeli grup, bölünebilir ve bu yüzden injektif olan $\mathbb{Q}^r \oplus (\mathbb{Q}/\mathbb{Z})^s$ grubunun içinde yer alır. $\mathbb{Q}/\mathbb{Z}$'ye giden dönüşümler bunu her modül için yapar.
 
 ::: definition def:injf-character-module (Karakter modülü)
 $R$ bir halka ve $M$ bir sol $R$-modül olsun. $M$'nin **karakter modülü** (character module) şu değişmeli gruptur:

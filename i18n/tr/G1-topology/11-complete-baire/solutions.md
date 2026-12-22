@@ -72,7 +72,7 @@ $(x^{(m)})$, $D$ için bir Cauchy dizisi olsun. $D \ge 2^{-n} \min(d_n, 1)$ oldu
 ::: solution exr:cplt-open-baire
 $V$, bir $X$ Baire uzayı içinde açık olsun ve $U_n$, $V$'nin yoğun açık kümeleri olsun. $W_n = U_n \cup (X \setminus \overline{V})$ alın. Her $W_n$ açıktır. Yoğundur: $V$ ile kesişen bir açık $O$ kümesi $U_n$ ile kesişir ve $V$ ile kesişmeyen bir açık küme $\overline{V}$ ile de kesişmez, dolayısıyla $W_n$ içinde kalır. Yani $\bigcap_n W_n$, $X$ içinde yoğundur. Boş olmayan her açık $O \subseteq V$ kümesi onunla kesişir ve $V$'nin $W_n$ içindeki noktaları $U_n$ içindedir. Dolayısıyla $\bigcap_n U_n$, $V$ içinde yoğundur.
 
-Kapalı bir alt uzayın Baire uzayı olması gerekmez. $X = (\mathbb{Q} \times \{ 0 \}) \cup (\mathbb{R} \times (0, 1))$ olsun. $D = \mathbb{R} \times (0, 1)$ açık kümesi tam metriklenebilirdir ve $X$ içinde yoğundur. $U_n$, $X$'in yoğun açık kümeleri ise $U_n \cap D$ kümeleri $D$ içinde yoğun ve açıktır, dolayısıyla kesişimleri $D$ içinde, bu yüzden $X$ içinde yoğundur. Yani $X$ bir Baire uzayıdır. $X$'in $\mathbb{Q} \times \{ 0 \}$ kapalı alt uzayı, Baire uzayı olmayan $\mathbb{Q}$'nün bir kopyasıdır.
+Kapalı bir alt uzayın Baire uzayı olması gerekmez. $X = (\mathbb{Q} \times \{ 0 \}) \cup (\mathbb{R} \times (0, 1))$ olsun. $D = \mathbb{R} \times (0, 1)$ açık kümesi tam metriklenebilirdir ve $X$ içinde yoğundur. $U_n$, $X$'in yoğun açık kümeleri ise $U_n \cap D$ kümeleri $D$ içinde yoğun ve açıktır, dolayısıyla kesişimleri $D$ içinde, bu yüzden $X$ içinde yoğundur. Yani $X$ bir Baire uzayıdır. $X$'in $\mathbb{Q} \times \{ 0 \}$ kapalı alt uzayı, Baire uzayı olmayan $\mathbb{Q}$'nun bir kopyasıdır.
 :::
 
 ::: solution exr:cplt-lean

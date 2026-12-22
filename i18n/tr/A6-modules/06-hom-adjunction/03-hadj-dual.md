@@ -19,7 +19,7 @@ Bir cisim üzerinde $M^*$ dual uzaydır ve $f^*$, A2'deki dual dönüşümdür (
 ::: example ex:hadj-duals (Dual modüller)
 1. $(R^n)^* \cong R^n$. @def:dual-basis içindeki gibi, $e_i^*(e_j) = \delta_{ij}$ olan $e_i^*$ formları $(R^n)^*$ için bir tabandır, çünkü bir form $e_1, \dots, e_n$ üzerindeki değerleriyle belirlenir (@prop:hadj-sums-products).
 2. $(\mathbb{Z}/n)^* = \operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/n, \mathbb{Z}) = 0$ (@ex:hadj-cyclic). Daha genel olarak $R$ bir tamlık bölgesi ve $M$ bir burulma modülü olsun. $m \in M$ için $am = 0$ olan bir $a \neq 0$ vardır, dolayısıyla $a\varphi(m) = 0$ ve $\varphi(m) = 0$ olur. Yani $M^* = 0$.
-3. $\mathbb{Z}$ üzerinde $\mathbb{Q}^* = 0$ (@ex:hadj-cyclic), oysa $\mathbb{Q}$'nün burulması yoktur.
+3. $\mathbb{Z}$ üzerinde $\mathbb{Q}^* = 0$ (@ex:hadj-cyclic), oysa $\mathbb{Q}$'nun burulması yoktur.
 4. $T$ sonlu olmak üzere $A \cong \mathbb{Z}^r \oplus T$ biçimindeki sonlu üreteçli bir değişmeli grup için $A^* \cong (\mathbb{Z}^r)^* \oplus T^* \cong \mathbb{Z}^r$.
 5. $R = \mathbb{Z}/6$ üzerinde $\mathbb{Z}/2$ modülü $2$ ile sıfırlanır, ama $(\mathbb{Z}/2)^* \cong \{0, 3\} \cong \mathbb{Z}/2$ (@prop:hadj-cyclic-hom). 2. madde $R$'nin tamlık bölgesi olmasını ister.
 :::

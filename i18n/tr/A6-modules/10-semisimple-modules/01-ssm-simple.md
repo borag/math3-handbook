@@ -66,7 +66,7 @@ Bir üreteç $m$ için $I = \operatorname{Ann}(m)$ olmak üzere $M \cong R/I$ ya
 :::
 
 ::: pitfall pit:ssm-no-simple-quotient (Basit bölümü olmayan bir modül)
-Sonuç, modülün devirli ya da en azından sonlu üreteçli olmasını ister. $\mathbb{Q}$ grubunun basit bölümü yoktur. $\mathbb{Q}$'nün bir bölümü bölünebilirdir: her $n \geq 1$ için her eleman, bir elemanın $n$ katıdır. Basit $\mathbb{Z}/p$ grupları bölünebilir değildir, çünkü $p \cdot \mathbb{Z}/p = 0$'dır. $\mathbb{Z}$ grubunda ise öbür kusur vardır: basit bölümleri vardır ama basit alt modülü yoktur, çünkü sıfırdan farklı her $n\mathbb{Z}$ alt grubu $\mathbb{Z}$'ye izomorftur.
+Sonuç, modülün devirli ya da en azından sonlu üreteçli olmasını ister. $\mathbb{Q}$ grubunun basit bölümü yoktur. $\mathbb{Q}$'nun bir bölümü bölünebilirdir: her $n \geq 1$ için her eleman, bir elemanın $n$ katıdır. Basit $\mathbb{Z}/p$ grupları bölünebilir değildir, çünkü $p \cdot \mathbb{Z}/p = 0$'dır. $\mathbb{Z}$ grubunda ise öbür kusur vardır: basit bölümleri vardır ama basit alt modülü yoktur, çünkü sıfırdan farklı her $n\mathbb{Z}$ alt grubu $\mathbb{Z}$'ye izomorftur.
 :::
 
 ::: check chk:ssm-simple

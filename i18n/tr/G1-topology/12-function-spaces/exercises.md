@@ -42,7 +42,7 @@ $C([0, 1], \mathbb{R})$ uzayının, noktasal topolojiyle $\mathbb{R}^{[0, 1]}$ i
 :::
 
 ::: exercise exr:fsp-eval-rationals {level=3}
-$C(\mathbb{Q}, \mathbb{R}) \times \mathbb{Q} \to \mathbb{R}$ değerlendirme dönüşümünün, kompakt-açık topoloji için $(0, 0)$ noktasında sürekli olmadığını gösterin. İpucu: $\mathbb{Q}$'nün kompakt bir alt kümesinin içi boştur.
+$C(\mathbb{Q}, \mathbb{R}) \times \mathbb{Q} \to \mathbb{R}$ değerlendirme dönüşümünün, kompakt-açık topoloji için $(0, 0)$ noktasında sürekli olmadığını gösterin. İpucu: $\mathbb{Q}$'nun kompakt bir alt kümesinin içi boştur.
 :::
 
 ::: exercise exr:fsp-metric-r {level=3}

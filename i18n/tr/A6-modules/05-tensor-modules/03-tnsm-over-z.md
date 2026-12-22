@@ -43,7 +43,7 @@ Saf tensörler için $q \otimes t = 0$ olduğunu göstermek yeter. $nt = 0$ olan
 $$ q \otimes t = \Bigl(n \cdot \frac{q}{n}\Bigr) \otimes t = \frac{q}{n} \otimes nt = \frac{q}{n} \otimes 0 = 0 . $$
 :::
 
-@fig:tnsm-torsion, $\frac12 \otimes 1$ için zinciri gösterir. İspat yalnızca şunu kullanır: her $n \geq 1$ için $\mathbb{Q}$'nün her elemanı, bir elemanın $n$ katıdır. Bu yüzden $\mathbb{R}$ ya da $\mathbb{Q}/\mathbb{Z}$ gibi bu özelliği olan her $D$ grubu için $D \otimes T = 0$ olduğunu gösterir. Bölüm 7 bu gruplara bölünebilir grup der.
+@fig:tnsm-torsion, $\frac12 \otimes 1$ için zinciri gösterir. İspat yalnızca şunu kullanır: her $n \geq 1$ için $\mathbb{Q}$'nun her elemanı, bir elemanın $n$ katıdır. Bu yüzden $\mathbb{R}$ ya da $\mathbb{Q}/\mathbb{Z}$ gibi bu özelliği olan her $D$ grubu için $D \otimes T = 0$ olduğunu gösterir. Bölüm 7 bu gruplara bölünebilir grup der.
 
 ::: figure fig:tnsm-torsion {fig=a6-tnsm-torsion width=0.95}
 $\mathbb{Q} \otimes \mathbb{Z}/n = 0$ neden olur? Üstte: $\mathbb{Q} \otimes \mathbb{Z}/3$ içinde $\frac12 \otimes 1$ tensörü dört hamleyle $0$'a eşit olur. Altta: $nt = 0$ olan $q \otimes t$ için aynı hamleler ve her hamlenin kullandığı kural.
@@ -55,7 +55,7 @@ $$ x \otimes \frac{c}{e} = \Bigl(e \cdot \frac{x}{e}\Bigr) \otimes \frac{c}{e} =
 Böylece her tensör bir $z$ için $z \otimes 1$ biçimindedir ve $\psi(z) = z \otimes 1$ örtendir. $\tilde\mu\psi(z) = z$ olduğundan $\psi$ bir izomorfizmadır ve tersi $\tilde\mu$'dür.
 :::
 
-$\mathbb{Z} \otimes \mathbb{Z}/3 \cong \mathbb{Z}/3$ içinde $1 \otimes 1 \neq 0$ olur, ama $\mathbb{Q} \otimes \mathbb{Z}/3$ içinde $1 \otimes 1 = 0$ olur. Demek ki $1 \otimes 1$'in $0$ olup olmaması $1$ elemanına değil, ilk çarpan $1$'i içeren modüle, yani $\mathbb{Z}$ ya da $\mathbb{Q}$'ye bağlıdır.
+$\mathbb{Z} \otimes \mathbb{Z}/3 \cong \mathbb{Z}/3$ içinde $1 \otimes 1 \neq 0$ olur, ama $\mathbb{Q} \otimes \mathbb{Z}/3$ içinde $1 \otimes 1 = 0$ olur. Demek ki $1 \otimes 1$'in $0$ olup olmaması $1$ elemanına değil, ilk çarpan $1$'i içeren modüle, yani $\mathbb{Z}$ ya da $\mathbb{Q}$'ya bağlıdır.
 
 ::: example ex:tnsm-2z ($2 \otimes 1$ tensörü)
 $\mathbb{Z} \otimes \mathbb{Z}/2$ içinde $2 \otimes 1 = 1 \otimes 2 = 1 \otimes 0 = 0$ olur. $2\mathbb{Z} \otimes \mathbb{Z}/2$ içinde bu geçerli olmaz, çünkü $1 \notin 2\mathbb{Z}$ ve $2 \otimes 1 \neq 0$ olur: $2\mathbb{Z} \times \mathbb{Z}/2$ üzerindeki $(2k, b) \mapsto kb \bmod 2$ dönüşümü dengelidir ve $(2, 1)$ ikilisini $1$'e gönderir.

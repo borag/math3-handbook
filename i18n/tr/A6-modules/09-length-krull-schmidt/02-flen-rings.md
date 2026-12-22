@@ -27,14 +27,14 @@ Yukarıdaki $R$ halkası sağ Noether'dir ve sol Noether değildir. Ne sol Artin
 :::
 
 ::: proof
-$\mathbb{Q}$'nün bir $B$ alt grubu için, $a = c = 0$ ve $b \in B$ olan matrislerin kümesi $L_B$ olsun. Soldan çarpma şunu verir:
+$\mathbb{Q}$'nun bir $B$ alt grubu için, $a = c = 0$ ve $b \in B$ olan matrislerin kümesi $L_B$ olsun. Soldan çarpma şunu verir:
 $$ \begin{bmatrix} a & b' \\ 0 & c \end{bmatrix} \begin{bmatrix} 0 & b \\ 0 & 0 \end{bmatrix} = \begin{bmatrix} 0 & ab \\ 0 & 0 \end{bmatrix} , $$
 ve $a \in \mathbb{Z}$ olduğundan $ab \in B$ olur. Demek ki $L_B$ bir sol idealdir. $\mathbb{Z} \subset \frac{1}{2}\mathbb{Z} \subset \frac{1}{4}\mathbb{Z} \subset \cdots$ zinciri sonsuza kadar yükselen sol idealler verir. $\mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset \cdots$ zinciri de sonsuza kadar alçalan sol idealler verir. Sonra, $a \in 2^k\mathbb{Z}$ olan matrisler bir $J_k$ sağ idealini oluşturur, çünkü bir çarpımın köşe elemanı $aa'$ olur. $J_0 \supset J_1 \supset \cdots$ zinciri durmaz.
 
-Şimdi $R$'nin sağ Noether olduğunu gösterelim. $P$, $c = 0$ olan matrislerin sağ ideali, $Q$ da $a = b = 0$ olanların sağ ideali olsun. O zaman $R = P \oplus Q$ olur. $Q$ üzerinde sağdan çarpma, $c$'nin $\mathbb{Q}$'nün elemanlarıyla çarpılmasıdır. Bu yüzden $Q$'nün alt modülleri $0$ ve $Q$'dür. $P$ içinde $a = 0$ olan matrisler bir $P_0$ alt modülü oluşturur. $P_0$'ın alt modülleri yine $0$ ve $P_0$'dır. $P/P_0 \cong \mathbb{Z}$ içinde sağdan çarpma, $a$'nın tam sayılarla çarpılmasıdır, bu yüzden alt modüller $\mathbb{Z}$'nin idealleridir. $Q$, $P_0$ ve $P/P_0$'ın hepsi Noether'dir. O hâlde $R$, iki kez kullanılan @prop:flen-extension gereğince Noether'dir.
+Şimdi $R$'nin sağ Noether olduğunu gösterelim. $P$, $c = 0$ olan matrislerin sağ ideali, $Q$ da $a = b = 0$ olanların sağ ideali olsun. O zaman $R = P \oplus Q$ olur. $Q$ üzerinde sağdan çarpma, $c$'nin $\mathbb{Q}$'nun elemanlarıyla çarpılmasıdır. Bu yüzden $Q$'nün alt modülleri $0$ ve $Q$'dür. $P$ içinde $a = 0$ olan matrisler bir $P_0$ alt modülü oluşturur. $P_0$'ın alt modülleri yine $0$ ve $P_0$'dır. $P/P_0 \cong \mathbb{Z}$ içinde sağdan çarpma, $a$'nın tam sayılarla çarpılmasıdır, bu yüzden alt modüller $\mathbb{Z}$'nin idealleridir. $Q$, $P_0$ ve $P/P_0$'ın hepsi Noether'dir. O hâlde $R$, iki kez kullanılan @prop:flen-extension gereğince Noether'dir.
 :::
 
-@fig:flen-left-right iki çeşit ideali gösteriyor. Sol idealler $b$'yi, uzun zincirleri olan $\mathbb{Z}$-modül $\mathbb{Q}$'nün bir elemanı olarak görür. Sağ idealler $b$'yi, basit olan $\mathbb{Q}$-modül $\mathbb{Q}$'nün bir elemanı olarak görür.
+@fig:flen-left-right iki çeşit ideali gösteriyor. Sol idealler $b$'yi, uzun zincirleri olan $\mathbb{Z}$-modül $\mathbb{Q}$'nun bir elemanı olarak görür. Sağ idealler $b$'yi, basit olan $\mathbb{Q}$-modül $\mathbb{Q}$'nun bir elemanı olarak görür.
 
 ::: figure fig:flen-left-right {fig=a6-flen-left-right width=0.9}
 $a \in \mathbb{Z}$ ve $b, c \in \mathbb{Q}$ olan üst üçgen matrislerin $R$ halkası. Solda: $B = \mathbb{Z}, \frac{1}{2}\mathbb{Z}, \frac{1}{4}\mathbb{Z}, \dots$ için $L_B$ sol idealleri sonsuza kadar yükselir, çünkü soldaki çarpan $b$'yi bir tam sayıyla çarpar. Sağda: $P$ sağ idealinin $P \supset P_0 \supset 0$ zinciri vardır. Burada $P/P_0 \cong \mathbb{Z}$ Noether'dir ve $P_0 \cong \mathbb{Q}$ basittir, çünkü sağdaki çarpan $b$'yi herhangi bir rasyonel sayıyla çarpar.

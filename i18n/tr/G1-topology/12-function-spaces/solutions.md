@@ -112,7 +112,7 @@ $h \in \mathbb{R}^{[0, 1]}$ olsun ve $W$, $h$'nin bir komşuluğu olsun. $W$, $x
 :::
 
 ::: solution exr:fsp-eval-rationals
-Önce, $\mathbb{Q}$'nün kompakt bir $K$ alt kümesinin içi boştur. $K$, $a < b$ için $(a, b) \cap \mathbb{Q}$ kümesini içerseydi, $(a, b)$ içinde bir irrasyonel $r$ ve $(a, b)$ içinde $q_n \to r$ olan rasyonel sayılar $q_n$ alırdık. $(q_n)$ dizisinin her alt dizisi $\mathbb{R}$ içinde $r$'ye yaklaşır, bu yüzden $\mathbb{Q}$ içinde limiti yoktur. Kompakt bir metrik uzay dizisel kompakt olduğundan bu bir çelişkidir.
+Önce, $\mathbb{Q}$'nun kompakt bir $K$ alt kümesinin içi boştur. $K$, $a < b$ için $(a, b) \cap \mathbb{Q}$ kümesini içerseydi, $(a, b)$ içinde bir irrasyonel $r$ ve $(a, b)$ içinde $q_n \to r$ olan rasyonel sayılar $q_n$ alırdık. $(q_n)$ dizisinin her alt dizisi $\mathbb{R}$ içinde $r$'ye yaklaşır, bu yüzden $\mathbb{Q}$ içinde limiti yoktur. Kompakt bir metrik uzay dizisel kompakt olduğundan bu bir çelişkidir.
 
 $0$, sıfır dönüşümünü de göstersin ve $\operatorname{ev}$ dönüşümünün $(0, 0)$ noktasında sürekli olduğunu varsayın. Sıfır dönüşümünün bir $W$ komşuluğu ve $\mathbb{Q}$ içinde $0 \in N$ olan bir açık $N$ vardır ve $\operatorname{ev}(W \times N) \subseteq (-1, 1)$ olur. Her $j$ için $0 \in U_j$ olacak şekilde $W = V(K_1, U_1) \cap \dots \cap V(K_m, U_m)$ alabiliriz. $K = K_1 \cup \dots \cup K_m$ olsun, bu kompakt bir kümedir. İçi boş olduğu için $N$ içinde $K$'de olmayan bir $q$ vardır. $K$ boşsa $g = 2$ alın. Aksi hâlde $K$ kapalıdır, dolayısıyla $d(q, K) > 0$ olur. Şu fonksiyonu tanımlayın:
 $$ g(x) = 2 \min \bigl( 1, d(x, K)/d(q, K) \bigr) . $$

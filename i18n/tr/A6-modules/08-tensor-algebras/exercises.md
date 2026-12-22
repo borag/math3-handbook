@@ -100,7 +100,7 @@ $M$, $n$ elemanla üretilen bir modül olsun.
 ::: exercise exr:talg-block-det {level=3}
 Değişmeli bir halka üzerinde $A$, $p \times p$; $B$, $p \times s$; $D$ de $s \times s$ boyutunda olsun. Şunu iki yolla gösterin:
 $$ \det \begin{bmatrix} A & B \\ 0 & D \end{bmatrix} = \det A \det D $$
-Bir yol @prop:talg-adjugate ispatındaki $\mathbb{Q}$'den aktarmadır, öbür yol @eq:talg-det-top eşitliğidir.
+Bir yol @prop:talg-adjugate ispatındaki $\mathbb{Q}$'dan aktarmadır, öbür yol @eq:talg-det-top eşitliğidir.
 :::
 
 ::: exercise exr:talg-wedge-rank {level=3}

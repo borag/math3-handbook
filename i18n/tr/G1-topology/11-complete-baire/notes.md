@@ -14,7 +14,7 @@ André Weil, 1937 tarihli bir kitapçıkta düzgün uzayları tanımladı [@weil
 
 ## Buradan nereye
 
-Betimleyici küme teorisi, Polonya uzaylarının Borel ve analitik alt kümelerini inceler ve @thm:cplt-polish-image onun ilk aracıdır: tüm Polonya uzayları hakkındaki bir soru çoğu zaman $\mathcal{N}$ ve onun ağacı hakkındaki bir soruya indirgenir [@kechris1995]. Olasılık teorisi, koşullu dağılımların iyi davrandığı Polonya uzayları üzerindeki ölçülerle çalışır. Fonksiyonel analizde Baire teoremi, tam metrik uzaylar olan Banach uzayları için açık dönüşüm teoremini ve kapalı grafik teoremini verir. Bir topolojik grubun düzgün yapısı onun tamlamasını verir; $p$-adik sayılar bu yolla $\mathbb{Q}$'yü, olağan olmayan bir düzgün yapıya göre tamlar. Bölüm 12, kompakt kümeler üzerinde düzgün yakınsaklığı kullanır. Bu, bir fonksiyon uzayındaki düzgün yapının yakınsamasıdır.
+Betimleyici küme teorisi, Polonya uzaylarının Borel ve analitik alt kümelerini inceler ve @thm:cplt-polish-image onun ilk aracıdır: tüm Polonya uzayları hakkındaki bir soru çoğu zaman $\mathcal{N}$ ve onun ağacı hakkındaki bir soruya indirgenir [@kechris1995]. Olasılık teorisi, koşullu dağılımların iyi davrandığı Polonya uzayları üzerindeki ölçülerle çalışır. Fonksiyonel analizde Baire teoremi, tam metrik uzaylar olan Banach uzayları için açık dönüşüm teoremini ve kapalı grafik teoremini verir. Bir topolojik grubun düzgün yapısı onun tamlamasını verir; $p$-adik sayılar bu yolla $\mathbb{Q}$'yu, olağan olmayan bir düzgün yapıya göre tamlar. Bölüm 12, kompakt kümeler üzerinde düzgün yakınsaklığı kullanır. Bu, bir fonksiyon uzayındaki düzgün yapının yakınsamasıdır.
 
 ## Başka kitaplar
 

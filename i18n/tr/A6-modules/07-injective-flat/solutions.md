@@ -134,7 +134,7 @@ example : ∀ (q : ℚ) (n : ℕ), n ≠ 0 → ∃ r : ℚ, n • r = q := by
 ::: solution exr:injf-hom-local
 1. $f/s = f'/s'$ ise bir $u \in S$ için $u(s'f - sf') = 0$. O zaman $u(s'f(m) - sf'(m)) = 0$, yani $f(m)/(st) = f'(m)/(s't)$. $v(t'm - tm') = 0$ ile $m/t = m'/t'$ ise $f$'yi uygulayın: $f(m)/(st) = f(m')/(st')$. Dönüşüm aynı biçimde doğrusaldır.
 2. İki taraf da $M$'de toplamsaldır ve $\theta$ sonlu toplamlara uyar, bu yüzden $M = R$ almak yeter. O zaman $f \mapsto f(1)$ ile $\operatorname{Hom}_R(R, N) \cong N$ ve aynı biçimde $\operatorname{Hom}_{S^{-1}R}(S^{-1}R, S^{-1}N) \cong S^{-1}N$. Bunlar altında $\theta$, $S^{-1}N$'nin birim dönüşümüdür.
-3. $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$, yani sol taraf $0$'dır. $S = \mathbb{Z} \setminus \{0\}$ için $S^{-1}\mathbb{Q} = \mathbb{Q}$, çünkü her $s$ zaten $\mathbb{Q}$ içinde tersinirdir. Bu yüzden sağ taraf $\operatorname{Hom}_{\mathbb{Q}}(\mathbb{Q}, \mathbb{Q}) \cong \mathbb{Q}$'dür.
+3. $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$, yani sol taraf $0$'dır. $S = \mathbb{Z} \setminus \{0\}$ için $S^{-1}\mathbb{Q} = \mathbb{Q}$, çünkü her $s$ zaten $\mathbb{Q}$ içinde tersinirdir. Bu yüzden sağ taraf $\operatorname{Hom}_{\mathbb{Q}}(\mathbb{Q}, \mathbb{Q}) \cong \mathbb{Q}$'dur.
 :::
 
 ::: solution exr:injf-flat-local
@@ -144,7 +144,7 @@ example : ∀ (q : ℚ) (n : ℕ), n ≠ 0 → ∃ r : ℚ, n • r = q := by
 :::
 
 ::: solution exr:injf-eckmannschopf1953
-1. $\mathbb{Q}$'nün sıfırdan farklı bir alt grubu, $a/b \neq 0$ olan bir eleman içerir ve o zaman $a = b \cdot a/b$ onun içinde sıfırdan farklı bir tam sayıdır. $\mathbb{Z}(p^\infty)$'nin sıfırdan farklı bir alt grubu, @prop:injf-prufer önermesinin 2. maddesi gereğince $H_1$'i içerir ve $H_1 \subseteq H_n$ olur; $H_n$, $\mathbb{Z}/p^n$'nin görüntüsüdür.
+1. $\mathbb{Q}$'nun sıfırdan farklı bir alt grubu, $a/b \neq 0$ olan bir eleman içerir ve o zaman $a = b \cdot a/b$ onun içinde sıfırdan farklı bir tam sayıdır. $\mathbb{Z}(p^\infty)$'nin sıfırdan farklı bir alt grubu, @prop:injf-prufer önermesinin 2. maddesi gereğince $H_1$'i içerir ve $H_1 \subseteq H_n$ olur; $H_n$, $\mathbb{Z}/p^n$'nin görüntüsüdür.
 2. $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$, bölünebilir olan $\mathbb{Z}(2^\infty) \oplus \mathbb{Z}(3^\infty)$ içindedir. Sıfırdan farklı bir alt grup, mertebesi $2$ ya da $3$ olan bir eleman içerir ve bu tür elemanlar yalnızca $H_1 \oplus H_1 \cong \mathbb{Z}/6$ içindedir. $\mathbb{Q}/\mathbb{Z}$'nin $\mathbb{Z}(5^\infty)$ alt grubu, $\mathbb{Z}/6$'nın görüntüsüyle $0$'da kesişir.
 3. $M$'nin esaslı olduğu bir alt modül zincirinin birleşimi yine böyledir, bu yüzden Zorn lemması $K$'yı verir. Yine Zorn lemmasıyla $L \cap K = 0$ olan maksimal bir $L \subseteq E$ seçin. O zaman $K \to E/L$ birebirdir ve $L$'nin seçimi gereğince görüntüsü esaslıdır. $E$ injektif olduğundan $K \to E$ içerme dönüşümü bir $h: E/L \to E$ dönüşümüne genişler. $h$'nin çekirdeği $K$'nın görüntüsüyle $0$'da kesişir, bu yüzden $h$ birebirdir. $h(E/L)$ görüntüsü $K$'yı içerir ve $M$ onun içinde esaslıdır. $K$'nın seçimi gereğince $h(E/L) = K$. Bu yüzden $E \to E/L \to K$, $K$ üzerinde birim dönüşümdür ve $K$, $E$'nin bir toplam terimidir. @exr:injf-products gereğince $K$ injektiftir.
 :::

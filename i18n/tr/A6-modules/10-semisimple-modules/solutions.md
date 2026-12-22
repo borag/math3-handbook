@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:ssm-semisimple
 1. $\mathbb{Z}/30 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3 \oplus \mathbb{Z}/5$ yarı basittir. $\mathbb{Z}/12$ yarı basit değildir, çünkü alt modülü $(3) \cong \mathbb{Z}/4$ yarı basit değildir (@prop:ssm-sub-quotient).
 2. $0 \oplus \mathbb{Z}/2$ ve köşegen $\{(0, 0), (1, 1)\}$.
-3. Hayır. Basit bir alt grubun mertebesi asaldır ve $\mathbb{Q}$'de $0$ dışında sonlu mertebeli eleman yoktur. Dolayısıyla $\mathbb{Q} \neq 0$, basit alt modüllerin toplamı değildir.
+3. Hayır. Basit bir alt grubun mertebesi asaldır ve $\mathbb{Q}$'da $0$ dışında sonlu mertebeli eleman yoktur. Dolayısıyla $\mathbb{Q} \neq 0$, basit alt modüllerin toplamı değildir.
 :::
 
 ::: answer chk:ssm-operators
@@ -67,7 +67,7 @@ $\operatorname{soc}(\mathbb{Z}/36) = (6) = (18) \oplus (12)$, bileşenlerinin me
 :::
 
 ::: solution exr:ssm-which-simple
-1. $\mathbb{Z}$ üzerinde $\mathbb{Q}$ basit değildir, çünkü $\mathbb{Z} \subset \mathbb{Q}$. $\mathbb{Q}$ üzerinde basittir ve endomorfizma halkası $\mathbb{Q}$'dür.
+1. $\mathbb{Z}$ üzerinde $\mathbb{Q}$ basit değildir, çünkü $\mathbb{Z} \subset \mathbb{Q}$. $\mathbb{Q}$ üzerinde basittir ve endomorfizma halkası $\mathbb{Q}$'dur.
 2. $k(t)$ üzerinde basittir ve endomorfizma halkası $k(t)$'dir. $k[t]$ üzerinde basit değildir, çünkü $k[t] \subset k(t)$.
 3. $x$, $x^2 - x + 1 = 0$ denklemini sağlar ve bu denklemin gerçek kökü yoktur. Dolayısıyla modül $\mathbb{R}[x]/(x^2 - x + 1) \cong \mathbb{C}$ olur, bu basittir ve endomorfizma halkası $\mathbb{C}$'dir.
 :::

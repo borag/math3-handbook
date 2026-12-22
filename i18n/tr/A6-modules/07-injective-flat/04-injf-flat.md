@@ -38,7 +38,7 @@ $R$ bir halka olsun.
 
 ## Esas ideal bölgesi üzerinde düz modüller
 
-$R$ bir tamlık bölgesi, $N$ bir $R$-modül olsun ve $r \neq 0$, $n \neq 0$ için $rn = 0$ olsun. $r$ ile çarpma $R$ üzerinde birebirdir. $N$ ile tensörlenince $N$ üzerinde $r$ ile çarpma olur ve bu dönüşüm $n$'yi sıfırlar. Yani bir bölge üzerinde düz bir modülün burulma elemanı yoktur. Bu, $\mathbb{Z}/2$'yi açıklar. $\mathbb{Q}$'nün düz olduğunu göstermek için sonlu üreteçli alt modüllere indirgeriz.
+$R$ bir tamlık bölgesi, $N$ bir $R$-modül olsun ve $r \neq 0$, $n \neq 0$ için $rn = 0$ olsun. $r$ ile çarpma $R$ üzerinde birebirdir. $N$ ile tensörlenince $N$ üzerinde $r$ ile çarpma olur ve bu dönüşüm $n$'yi sıfırlar. Yani bir bölge üzerinde düz bir modülün burulma elemanı yoktur. Bu, $\mathbb{Z}/2$'yi açıklar. $\mathbb{Q}$'nun düz olduğunu göstermek için sonlu üreteçli alt modüllere indirgeriz.
 
 ::: lemma lem:injf-finite (Sonlu üreteçli parçalardan düzlük)
 $N$ bir sol $R$-modül olsun ve $N$'nin her sonlu üreteçli alt modülü, $N$'nin düz bir alt modülü içinde yer alsın. O zaman $N$ düzdür.
@@ -64,7 +64,7 @@ $\mathbb{Z}$ üzerinde $\mathbb{Q}$ grubu düzdür ve injektiftir, ama projektif
 :::
 
 ::: proof
-$\mathbb{Q}$'nün burulması yoktur, bu yüzden @thm:injf-flat-torsion-free gereğince düzdür. Ayrıca bölünebilirdir, bu yüzden injektiftir (@ex:injf-divisible-groups). $\mathbb{Q}$'nün projektif olduğunu varsayalım. @thm:proj-equivalent gereğince, $(e_k)$ tabanlı serbest bir $F$ grubunun toplam terimidir. Bir $F \to \mathbb{Z}$ koordinat fonksiyonu, $\mathbb{Q}$ üzerinde sıfırdan farklıdır ve bu, sıfırdan farklı bir $\mathbb{Q} \to \mathbb{Z}$ homomorfizması verir. Ama $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$'dır (@ex:injf-first).
+$\mathbb{Q}$'nun burulması yoktur, bu yüzden @thm:injf-flat-torsion-free gereğince düzdür. Ayrıca bölünebilirdir, bu yüzden injektiftir (@ex:injf-divisible-groups). $\mathbb{Q}$'nun projektif olduğunu varsayalım. @thm:proj-equivalent gereğince, $(e_k)$ tabanlı serbest bir $F$ grubunun toplam terimidir. Bir $F \to \mathbb{Z}$ koordinat fonksiyonu, $\mathbb{Q}$ üzerinde sıfırdan farklıdır ve bu, sıfırdan farklı bir $\mathbb{Q} \to \mathbb{Z}$ homomorfizması verir. Ama $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$'dır (@ex:injf-first).
 :::
 
 @exr:proj-q-not-projective ikinci bir ispat vermişti. @thm:injf-flat-torsion-free gereğince tam sayı dizilerinin $\mathbb{Z}^{\mathbb{N}}$ grubu da düzdür. Bu grup serbest değildir (@thm:pidm-baer-specker), dolayısıyla projektif de değildir (@sec:injf-table).

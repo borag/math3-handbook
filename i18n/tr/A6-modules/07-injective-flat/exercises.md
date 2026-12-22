@@ -63,7 +63,7 @@ $p$ bir asal sayı olsun.
 
 1. $\lambda: \mathbb{Q} \to \mathbb{Q}_{(p)}$ dönüşümü birebir ve örten olduğu anlamında $\mathbb{Q}_{(p)} = \mathbb{Q}$ olduğunu ve her $q \neq p$ asal sayısı için $\mathbb{Z}(q^\infty)_{(p)} = 0$ olduğunu gösterin.
 2. $(\mathbb{Q}/\mathbb{Z})_{(p)} \cong \mathbb{Z}(p^\infty)$ olduğunu gösterin.
-3. @prop:injf-localization-exact önermesini kullanarak $\mathbb{Q}/(\mathbb{Z}_{(p)}) \cong \mathbb{Z}(p^\infty)$ olduğunu gösterin. Burada $\mathbb{Z}_{(p)}$, $\mathbb{Q}$'nün bir alt grubudur.
+3. @prop:injf-localization-exact önermesini kullanarak $\mathbb{Q}/(\mathbb{Z}_{(p)}) \cong \mathbb{Z}(p^\infty)$ olduğunu gösterin. Burada $\mathbb{Z}_{(p)}$, $\mathbb{Q}$'nun bir alt grubudur.
 :::
 
 ::: exercise exr:injf-zp-not-projective {level=2}
@@ -81,7 +81,7 @@ $p$ bir asal sayı olsun.
 :::
 
 ::: exercise exr:injf-lean {level=2 lean=true}
-Mathlib'de `n • r`, $r$'nin $n$ kopyasının toplamıdır ve `nsmul_eq_mul`, bir halkada `n • r = n * r` olduğunu söyler. $\mathbb{Q}$'nün bölünebilir olduğunu ispatlayın: $n \neq 0$ olmak üzere her $ny = q$ denkleminin bir çözümü vardır.
+Mathlib'de `n • r`, $r$'nin $n$ kopyasının toplamıdır ve `nsmul_eq_mul`, bir halkada `n • r = n * r` olduğunu söyler. $\mathbb{Q}$'nun bölünebilir olduğunu ispatlayın: $n \neq 0$ olmak üzere her $ny = q$ denkleminin bir çözümü vardır.
 
 ```lean
 example : ∀ (q : ℚ) (n : ℕ), n ≠ 0 → ∃ r : ℚ, n • r = q := by
@@ -116,7 +116,7 @@ $N$ bir değişmeli grup olsun.
 ::: exercise exr:injf-eckmannschopf1953 {level=4 source=eckmannschopf1953}
 $E$'nin bir $M$ alt modülü, $E$'nin sıfırdan farklı her alt modülü $M$ ile sıfırdan farklı bir elemanda kesiştiğinde esaslı (essential) alt modüldür. $M$'yi esaslı alt modül olarak içeren injektif bir $E$ modülü, $M$'nin injektif zarfıdır. Eckmann ve Schopf her modülün bir injektif zarfı olduğunu göstermiştir [@eckmannschopf1953].
 
-1. $\mathbb{Q}$'nün $\mathbb{Z}$'nin bir injektif zarfı olduğunu ve $\mathbb{Z}(p^\infty)$'nin, $1 \mapsto 1/p^n$ ile, $\mathbb{Z}/p^n$'nin bir injektif zarfı olduğunu gösterin.
+1. $\mathbb{Q}$'nun $\mathbb{Z}$'nin bir injektif zarfı olduğunu ve $\mathbb{Z}(p^\infty)$'nin, $1 \mapsto 1/p^n$ ile, $\mathbb{Z}/p^n$'nin bir injektif zarfı olduğunu gösterin.
 2. $\mathbb{Z}/6$'nın bir injektif zarfını bulun ve $1 \mapsto 1/6$ ile $\mathbb{Q}/\mathbb{Z}$'nin bir injektif zarf olmadığını gösterin.
 3. $E$ injektif olmak üzere $M \subseteq E$ olsun. Zorn lemmasını kullanarak $E$'nin $M$'nin bir injektif zarfını içerdiğini gösterin. İpucu: $E$ içinde $M \subseteq K$ olan ve $M$'nin $K$ içinde esaslı olduğu maksimal bir $K$ alın ve $K$'nin $E$'nin bir toplam terimi olduğunu gösterin.
 :::

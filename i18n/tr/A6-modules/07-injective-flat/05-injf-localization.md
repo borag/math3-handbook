@@ -87,7 +87,7 @@ $R$ bir değişmeli halka ve $S$ bir çarpımsal küme olsun. Doğrusal bir $f: 
 2. $f: A \to B$ birebir olsun. @thm:injf-localization-tensor ve $A \otimes S^{-1}R$'den $S^{-1}R \otimes A$'ya giden $a \otimes x \mapsto x \otimes a$ izomorfizması gereğince $f \otimes 1$ dönüşümü $S^{-1}f$ olur. 1. madde, $0 \to A \to B$ tam dizisiyle birlikte, $S^{-1}f$ dönüşümünün birebir olduğunu verir.
 :::
 
-Yani $\mathbb{Z}_{(p)}$, $\mathbb{Z}[1/2]$ ve $\mathbb{Q}$ düz $\mathbb{Z}$-modüllerdir ve hiçbiri projektif değildir (@prop:injf-q-not-projective, @exr:injf-zp-not-projective). Bu, @lem:injf-finite kullanılmadan $\mathbb{Q}$'nün düz olduğunun ikinci bir ispatını verir.
+Yani $\mathbb{Z}_{(p)}$, $\mathbb{Z}[1/2]$ ve $\mathbb{Q}$ düz $\mathbb{Z}$-modüllerdir ve hiçbiri projektif değildir (@prop:injf-q-not-projective, @exr:injf-zp-not-projective). Bu, @lem:injf-finite kullanılmadan $\mathbb{Q}$'nun düz olduğunun ikinci bir ispatını verir.
 
 ::: check chk:injf-localization
 1. $\lambda: \mathbb{Z}/18 \to (\mathbb{Z}/18)_{(3)}$ dönüşümünün çekirdeğini ve $(\mathbb{Z}/18)_{(3)}$ grubunu bulun.

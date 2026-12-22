@@ -84,5 +84,5 @@ Sonlu uzunluk gereklidir. Ayrışmaz $\mathbb{Z}$ modülünde $2$ ile çarpma ne
 ::: check chk:flen-fitting
 1. $\mathbb{Z}/12$ için, $2$ ile çarpmanın Fitting ayrışımını bulun.
 2. $\mathbb{Q}$ üzerinde $A = \begin{bmatrix} 0 & 1 \\ 0 & 1 \end{bmatrix}$ olsun. $n$'yi, $\ker A^n$'yi ve $A^n(\mathbb{Q}^2)$'yi bulun.
-3. $\mathbb{Q}$'nün, bir $\mathbb{Z}$-modülü olarak ayrışmaz olduğunu gösterin.
+3. $\mathbb{Q}$'nun, bir $\mathbb{Z}$-modülü olarak ayrışmaz olduğunu gösterin.
 :::

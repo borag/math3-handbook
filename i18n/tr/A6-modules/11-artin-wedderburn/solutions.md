@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:artw-q-m2q
-1. Basit modüller $\mathbb{Q}$ ve $\mathbb{Q}^2$'dir. $\mathbb{Q}$ üzerinde $M_2(\mathbb{Q})$ sıfır olarak etki eder, $\mathbb{Q}^2$ üzerinde $\mathbb{Q}$ sıfır olarak etki eder. İkisinin de endomorfizma halkası $\mathbb{Q}$'dür.
+1. Basit modüller $\mathbb{Q}$ ve $\mathbb{Q}^2$'dir. $\mathbb{Q}$ üzerinde $M_2(\mathbb{Q})$ sıfır olarak etki eder, $\mathbb{Q}^2$ üzerinde $\mathbb{Q}$ sıfır olarak etki eder. İkisinin de endomorfizma halkası $\mathbb{Q}$'dur.
 2. ${}_R R = \mathbb{Q} \oplus C_1 \oplus C_2$ ve $C_j$, $M_2(\mathbb{Q})$'nun sütunlarıdır, her biri $\mathbb{Q}^2$'ye izomorftur. Boyutlar $1 + 2 + 2 = 5$ verir.
 :::
 
