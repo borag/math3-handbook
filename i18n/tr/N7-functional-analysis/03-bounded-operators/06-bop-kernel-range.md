@@ -19,7 +19,7 @@ ve $R$ üzerinde $V^{-1} F = F'$ olur. Görüntü kümesi $L^2[0, 1]$ içinde yo
 :::
 
 ::: proof
-$f \in L^2[0, 1]$, dolayısıyla $f \in L^1[0, 1]$ olsun ve $F = V f$ alın. @thm:ldiff-ftc teoreminin 1. maddesi gereğince hemen her yerde $F' = f$ olur. Demek ki $F$ aynı teoremin 2. maddesini sağlar, mutlak süreklidir ve $F(0) = 0$, $F' \in L^2$ olur. Özel olarak $V f = 0$, hemen her yerde $f = 0$ verir, dolayısıyla $V$ birebirdir. Karşıt olarak $F \in R$ olsun. @thm:ldiff-ftc teoreminin 2. maddesi gereğince $F(x) = \int_0^x F' = V(F')(x)$ olur.
+$f \in L^2[0, 1]$, dolayısıyla $f \in L^1[0, 1]$ olsun ve $F = V f$ alın. @thm:ldiff-ftc teoreminin 1. maddesi gereğince hemen her yerde $F' = f$ olur. Demek ki $F$ aynı teoremin 2. maddesini sağlar, mutlak süreklidir ve $F(0) = 0$, $F' \in L^2$ olur. Özel olarak $V f = 0$, hemen her yerde $f = 0$ verir, dolayısıyla $V$ birebirdir. Tersine, $F \in R$ olsun. @thm:ldiff-ftc teoreminin 2. maddesi gereğince $F(x) = \int_0^x F' = V(F')(x)$ olur.
 
 Yoğunluk için $u \in L^2[0, 1]$ ve $\varepsilon > 0$ olsun. $u$'yu $0$ ile $\mathbb{R}$'ye genişletin. @thm:lsp-dense gereğince $[0, 1]$ üzerinde $\lVert u - g \rVert < \varepsilon$ olan sürekli bir $g$ vardır. $[0, 1]$ üzerindeki sürekli bir fonksiyon kırık doğruların düzgün limitidir, dolayısıyla $g$'yi bir kırık doğru alabiliriz. Sonra $[0, \delta]$ üzerinde $g$ yerine $(0, 0)$ noktasından $(\delta, g(\delta))$ noktasına giden doğru parçasını koyun. Bu, $g$'yi uzunluğu $\delta$ olan bir kümede en çok $2 \lVert g \rVert_\infty$ kadar, dolayısıyla $L^2$ içinde en çok $2 \lVert g \rVert_\infty \sqrt\delta$ kadar değiştirir. Yeni kırık doğru $R$ içindedir ve küçük bir $\delta$ için $u$'ya uzaklığı $2 \varepsilon$'dan küçüktür.
 

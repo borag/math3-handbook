@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$[0, 1]$ üzerinde $f(x) = x$ alın ve bu kitabın fonksiyonlar üzerinde etkiyen üç operatörünü uygulayın. Volterra operatörü $Vf = x^2/2$, çarpma operatörü $Mf = x^2$, telin operatörü ise $Kf = (x - x^3)/6$ verir. @fig:bop-opening içindeki resim bu dört fonksiyonu gösteriyor. $L^2[0, 1]$ içinde $f$ fonksiyonunun normu $1/\sqrt3$'tür; üç görüntünün normları ise $1/(2\sqrt5)$, $1/\sqrt5$ ve $\sqrt{2/945} \approx 0.0460$'tır.
+$[0, 1]$ üzerinde $f(x) = x$ alın ve bu kitabın fonksiyonlara etki eden üç operatörünü uygulayın. Volterra operatörü $Vf = x^2/2$, çarpma operatörü $Mf = x^2$, telin operatörü ise $Kf = (x - x^3)/6$ verir. @fig:bop-opening içindeki resim bu dört fonksiyonu gösteriyor. $L^2[0, 1]$ içinde $f$ fonksiyonunun normu $1/\sqrt3$'tür; üç görüntünün normları ise $1/(2\sqrt5)$, $1/\sqrt5$ ve $\sqrt{2/945} \approx 0.0460$'tır.
 
 ::: figure fig:bop-opening {fig=n7-bop-opening width=0.7}
 $[0, 1]$ üzerinde $f(x) = x$ fonksiyonu ve görüntüleri $Vf = x^2/2$, $Mf = x^2$ ve $Kf = (x - x^3)/6$. Her operatör $f$'yi $L^2[0, 1]$ normunda küçültür ve en küçük yapan $K$'dir.

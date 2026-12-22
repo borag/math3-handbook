@@ -58,7 +58,7 @@ $M \ne \{0\}$, bir $H$ Hilbert uzayının kapalı bir alt uzayı ve $P = P_M$ ol
 4. $x = z + m$ ayrışımında $z \in M^\perp$ ve $m \in M \subseteq (M^\perp)^\perp$ olur. Teoremin $M^\perp$ kapalı alt uzayı için verdiği teklik gereğince $P_{M^\perp} x = z = x - P x$ olur.
 :::
 
-Karşıt olarak, $Q^2 = Q$ ve $\langle Q x, y \rangle = \langle x, Q y \rangle$ koşullarını sağlayan sınırlı bir doğrusal $Q$ dönüşümü, kendi görüntü kümesi üzerine izdüşümdür. @exr:hilb-projection-char alıştırması bunu ispatlar ve $Q^2 = Q$ koşulunun tek başına yetmediğini gösterir.
+Tersine, $Q^2 = Q$ ve $\langle Q x, y \rangle = \langle x, Q y \rangle$ koşullarını sağlayan sınırlı bir doğrusal $Q$ dönüşümü, kendi görüntü kümesi üzerine izdüşümdür. @exr:hilb-projection-char alıştırması bunu ispatlar ve $Q^2 = Q$ koşulunun tek başına yetmediğini gösterir.
 
 ## İkinci tümleyen
 

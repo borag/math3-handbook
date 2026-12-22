@@ -89,7 +89,7 @@ $1/(x + y)$ çekirdeği pozitif ve simetriktir. Verilen integral gereğince $\in
 :::
 
 ::: solution exr:bop-mult-range
-1. $|g| \ge c$ ise $1/g \in L^\infty$ ve $M_{1/g} M_g = M_g M_{1/g} = I$ olur. Karşıt olarak $R = M_g^{-1}$ olsun. O zaman $\lVert f \rVert = \lVert R M_g f \rVert \le \lVert R \rVert \, \lVert M_g f \rVert$ olur. $0 < c < 1/\lVert R \rVert$ ve $A = \{ |g| < c \}$ olsun. $m(A) > 0$ ise $f = \mathbb{1}_A$, $\lVert M_g f \rVert \le c \lVert f \rVert < \lVert f \rVert / \lVert R \rVert$ verir; bu ise yanlıştır. Demek ki hemen her yerde $|g| \ge c$ olur.
+1. $|g| \ge c$ ise $1/g \in L^\infty$ ve $M_{1/g} M_g = M_g M_{1/g} = I$ olur. Tersine, $R = M_g^{-1}$ olsun. O zaman $\lVert f \rVert = \lVert R M_g f \rVert \le \lVert R \rVert \, \lVert M_g f \rVert$ olur. $0 < c < 1/\lVert R \rVert$ ve $A = \{ |g| < c \}$ olsun. $m(A) > 0$ ise $f = \mathbb{1}_A$, $\lVert M_g f \rVert \le c \lVert f \rVert < \lVert f \rVert / \lVert R \rVert$ verir; bu ise yanlıştır. Demek ki hemen her yerde $|g| \ge c$ olur.
 2. Hemen her yerde $g \ne 0$ ise $g f = 0$ olması hemen her yerde $f = 0$ olmasını zorunlu kılar. $Z = \{ g = 0 \}$ kümesinin ölçüsü pozitif ise $M_g \mathbb{1}_Z = 0$ olur. Yoğunluk için $A_n = \{ |g| \ge 1/n \}$ ve $u \in L^2[0, 1]$ olsun. O zaman $u \mathbb{1}_{A_n} = M_g (u \mathbb{1}_{A_n}/g)$ ve $|u \mathbb{1}_{A_n}/g| \le n |u|$ olur. $A_n$ kümeleri büyüyerek tam ölçülü bir kümeye gider, dolayısıyla monoton yakınsaklık gereğince $\lVert u - u \mathbb{1}_{A_n} \rVert \to 0$ olur.
 3. Görüntü kümesi $\{ u : u/(x - \frac12) \in L^2[0, 1] \}$'dir. Madde 2 gereğince yoğundur. $1/(x - \frac12)^2$, $\frac12$ yakınında integrallenebilir olmadığından $1$'i içermez. Bütün uzay olmayan yoğun bir alt uzay kapalı değildir.
 :::
@@ -123,8 +123,8 @@ $[1, \infty)$ üzerinde $x^{-1}$ fonksiyonunun normu $1$'dir. Üçgen eşitsizli
 :::
 
 ::: solution exr:bop-dual-c0-attain
-1. Yalnızca $a_1, \dots, a_n$ sıfırdan farklı olabiliyorsa, $a_1, \dots, a_n$'nin işaretleri ve ardından gelen sıfırlar $\lVert a \rVert_1$ verir. Karşıt olarak $\lVert x \rVert_\infty \le 1$ ve $\varphi_a(x) = \lVert a \rVert_1$ olsun. O zaman her terimi en az $0$ olan $\sum_k (|a_k| - a_k x_k) = 0$ olur, dolayısıyla $a_k \ne 0$ olan her yerde $|x_k| = 1$'dir. $x_k \to 0$ olduğundan yalnızca sonlu sayıda $a_k$ sıfırdan farklıdır.
-2. $|b_k| = \lVert b \rVert_\infty$ ise $x = (\operatorname{sgn} b_k) e_k$'de norma ulaşılır. Karşıt olarak $b \ne 0$, $\lVert x \rVert_1 \le 1$ ve $\varphi_b(x) = \lVert b \rVert_\infty$ olsun. O zaman $\lVert b \rVert_\infty \le \sum_k |b_k| |x_k| \le \lVert b \rVert_\infty \sum_k |x_k| \le \lVert b \rVert_\infty$ olur. Demek ki $x_k \ne 0$ olan her yerde $|b_k| = \lVert b \rVert_\infty$'dur ve bir $x_k \ne 0$ vardır.
+1. Yalnızca $a_1, \dots, a_n$ sıfırdan farklı olabiliyorsa, $a_1, \dots, a_n$'nin işaretleri ve ardından gelen sıfırlar $\lVert a \rVert_1$ verir. Tersine, $\lVert x \rVert_\infty \le 1$ ve $\varphi_a(x) = \lVert a \rVert_1$ olsun. O zaman her terimi en az $0$ olan $\sum_k (|a_k| - a_k x_k) = 0$ olur, dolayısıyla $a_k \ne 0$ olan her yerde $|x_k| = 1$'dir. $x_k \to 0$ olduğundan yalnızca sonlu sayıda $a_k$ sıfırdan farklıdır.
+2. $|b_k| = \lVert b \rVert_\infty$ ise $x = (\operatorname{sgn} b_k) e_k$'de norma ulaşılır. Tersine, $b \ne 0$, $\lVert x \rVert_1 \le 1$ ve $\varphi_b(x) = \lVert b \rVert_\infty$ olsun. O zaman $\lVert b \rVert_\infty \le \sum_k |b_k| |x_k| \le \lVert b \rVert_\infty \sum_k |x_k| \le \lVert b \rVert_\infty$ olur. Demek ki $x_k \ne 0$ olan her yerde $|b_k| = \lVert b \rVert_\infty$'dur ve bir $x_k \ne 0$ vardır.
 3. $b \ne 0$ için $x_k = \operatorname{sgn}(b_k) |b_k|^{q-1}/\lVert b \rVert_q^{q-1}$, yani @thm:bop-dual-ellp teoreminin ispatındaki test vektörü olsun. $(q - 1) p = q$ olduğundan $\lVert x \rVert_p = \lVert b \rVert_q^{q/p - q + 1} = 1$ ve $\varphi_b(x) = \lVert b \rVert_q^q/\lVert b \rVert_q^{q-1} = \lVert b \rVert_q$ olur.
 :::
 

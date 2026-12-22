@@ -34,7 +34,7 @@ $F$, $f$'den $g \colon X \to Y$'ye bir homotopi ve $x_0 \in X$ olsun. $h(t) = F(
 2. $g \colon Y \to X$, $g f \simeq \mathrm{id}_X$ ve $f g \simeq \mathrm{id}_Y$ koşullarını sağlasın. $x_1 = g f(x_0)$ olsun. 1. madde ve @eq:fgrp-functor gereğince bir $h$ yolu için $g_* f_* = (g f)_* = \beta_h$ olur; bu, @thm:fgrp-basepoint gereğince bir izomorfizmadır. Burada $f_*$, $x_0$'dan başlar ve $g_*$, $\pi_1(Y, f(x_0))$'dan $\pi_1(X, x_1)$'e gider. Demek ki $g_*$ örtendir. Aynı biçimde, $f_*$ şimdi $x_1$ noktasında olmak üzere $f_* g_* = (f g)_*$ bir izomorfizmadır, dolayısıyla $g_*$ birebirdir. Böylece $g_*$ bir izomorfizmadır ve $f_* = g_*^{-1} \beta_h$ de öyledir.
 :::
 
-2. maddede taban noktalarına dikkat etmek gerekir. $g$ dönüşümü $f(x_0)$'ı $x_0$'a geri göndermek zorunda değildir. Bu yüzden $g_*$ ile $f_*$'ın tersi farklı noktalarda yaşar ve $\beta_h$ onları birbirine bağlar.
+2\. maddede taban noktalarına dikkat etmek gerekir. $g$ dönüşümü $f(x_0)$'ı $x_0$'a geri göndermek zorunda değildir. Bu yüzden $g_*$ ile $f_*$'ın tersi farklı noktalarda yaşar ve $\beta_h$ onları birbirine bağlar.
 
 ::: corollary cor:fgrp-contractible (Büzülebilir uzaylar)
 Büzülebilir bir uzay basit bağlantılıdır.

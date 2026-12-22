@@ -53,6 +53,7 @@ Oyun için sekiz kart: 0.5 m, 0.35 kg, 2.5 L, 1200 m, 350 g, 50 cm, 2500 mL ve 1
 3. İki kart aynı miktarı gösteriyorsa nedenini söyleyin, örneğin “0.5 m, 50 cm eder, çünkü $0.5 \times 100 = 50$”. Sonra çifti alın ve bir kez daha oynayın.
 4. Göstermiyorsa kartları yeniden yüzü aşağı çevirin. Sıra bir sonraki oyuncuya geçer.
 5. Bütün kartlar bittiğinde en çok çifti olan oyuncu kazanır.
+
 Oyunu zorlaştırmak için 1.005 km ile 1005 m ya da 0.08 m ile 8 cm gibi üç basamaklı kartlar kullanın.
 
 ::: check chk:metric-stories
