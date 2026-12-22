@@ -1,7 +1,7 @@
 ---
 title: Kısıtlı yapılar
 source: content/D2-combinatorics/08-labelled-structures/04-lbl-restricted.md
-source_hash: "09056a0d"
+source_hash: "29c34cbd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ D(x) = \exp \Bigl( \log \frac{1}{1 - x} - x \Bigr) = \frac{\exp(-x)}{1 - x} .
 Düzensiz sıralama, uzunluğu 1 olan hiçbir devri olmayan bir permütasyondur. Bu yüzden $R = \{2, 3, \dots\}$ ve @prop:lbl-restricted-blocks önermesinin 1. maddesindeki toplam $\log \frac{1}{1 - x} - x$'tir. @lem:smb-exp-log lemmasının 1. maddesi üstel fonksiyonu bir çarpıma ayırır.
 :::
 
+::: lean cor:lbl-derangements-egf
+:::
+
 Bu, D1'deki @eq:gf-derangement-egf serisidir; orada sabit noktalardan bulunmuştu, burada ise devirlerden gelir. Tek uzunluklu devirler karekök içeren bir seri ve seriden daha kolay kullanılan bir indirgeme bağıntısı verir.
 
 ::: proposition prop:lbl-odd-cycles (Tek uzunluklu devirler)
@@ -73,6 +76,9 @@ Ayrıca birinci serideki $x^n/n!$ teriminin katsayısı $u^{\overline{n}} = u (u
 
 ::: proof
 İki seri, permütasyonların devirleri ve küme bölüntülerinin blokları için @thm:lbl-exponential-formula teoreminin 4. maddesidir. Birinci seri $F$, onun $x^n/n!$ teriminin katsayısı $f_n(u)$ olsun. @lem:smb-exp-log lemmasının 2. maddesi gereğince $F' = \frac{u}{1 - x} F$, yani $(1 - x) F' = u F$. $x^n/n!$ teriminin katsayıları $f_{n+1} - n f_n = u f_n$ verir; böylece $f_0 = 1$ ile $f_{n+1} = (u + n) f_n$ ve $f_n = u^{\overline{n}}$.
+:::
+
+::: lean thm:lbl-stirling-bgf
 :::
 
 Son iddia D1'deki @eq:ptn-rising eşitliğidir ve ikinci serideki $u^k$ teriminin katsayısı D1'deki @eq:gf-stirling-egf serisidir. İki değişkenli seri ortalamaları da verir. @thm:smb-mean-variance içindeki gibi, $[n]$ kümesinin bir permütasyonunun ortalama devir sayısı, $u^{\overline{n}}$ ifadesinin $u$'ya göre türevinin $u = 1$ noktasındaki değerinin $n!$'e bölümüdür. Bu, $1 + \frac12 + \dots + \frac1n$ harmonik sayısıdır; @exr:lbl-mean-cycles bunu göstermenizi ister.

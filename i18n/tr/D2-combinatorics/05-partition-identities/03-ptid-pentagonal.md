@@ -1,7 +1,7 @@
 ---
 title: Beşgen sayı teoremi
 source: content/D2-combinatorics/05-partition-identities/03-ptid-pentagonal.md
-source_hash: "963500d7"
+source_hash: "7a365a4d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Katsayıların çoğu 0'dır, geri kalanları $\pm 1$'dir ve işaretler çiftler
 $k \ge 1$ bir tam sayı olmak üzere, $k$ indeksli **beşgen sayı** (pentagonal number) $k(3k - 1)/2$ sayısıdır. Her $k$ tam sayısı için $k(3k - 1)/2$ sayıları genelleştirilmiş beşgen sayılardır.
 :::
 
+::: lean def:ptid-pentagonal-number
+:::
+
 Beşgen sayılar $1, 5, 12, 22, 35, \dots$ sayılarıdır. @fig:ptid-pentagonal-numbers içindeki iç içe beşgenlerdeki noktaları sayarlar. $k$ indeksli beşgenin her kenarında $k$ nokta vardır ve kendinden önceki beşgene $3k - 2$ yeni nokta ekler, bu yüzden toplam $1 + 4 + 7 + \dots + (3k - 2) = k(3k - 1)/2$ olur. $j \ge 1$ için $k = -j$ alındığında formül $j(3j + 1)/2$ verir, bu yüzden genelleştirilmiş beşgen sayılar
 $$ 0, 1, 2, 5, 7, 12, 15, 22, 26, 35, 40, \dots , $$
 sayılarıdır; bunlar $k = 0, 1, -1, 2, -2, 3, -3, \dots$ için alınan değerlerdir. Birbirinden farklı iki $k$ ve $j$ tam sayısı hiçbir zaman aynı değeri vermez: $k(3k - 1) = j(3j - 1)$ eşitliği $(k - j)(3k + 3j - 1) = 0$ demektir ve $3k + 3j - 1 \ne 0$'dır.
@@ -27,6 +30,9 @@ $1, 5, 12, 22$ beşgen sayıları, iç içe nokta beşgenleri olarak. Bütün be
 ::: theorem thm:ptid-pentagonal (Euler'in beşgen sayı teoremi)
 $q$ değişkenli formal kuvvet serileri olarak,
 $$ \prod_{j \ge 1} (1 - q^j) = \sum_{k = -\infty}^{\infty} (-1)^k q^{k(3k-1)/2} = 1 + \sum_{k \ge 1} (-1)^k \bigl( q^{k(3k-1)/2} + q^{k(3k+1)/2} \bigr) . $$ {#eq:ptid-pentagonal}
+:::
+
+::: lean thm:ptid-pentagonal
 :::
 
 Bu, **beşgen sayı teoremi**dir (pentagonal number theorem). $(q; q)_\infty$ içinde $q^n$'nin katsayısı, bir $k$ tam sayısı için $n = k(3k - 1)/2$ ise $(-1)^k$, diğer $n$ değerleri için 0'dır. Genelleştirilmiş beşgen sayılar birbirinden farklı olduğundan yalnızca tek bir $k$ ortaya çıkabilir. @eq:ptid-pentagonal eşitliğinin sağ tarafında, $q^n$'nin katsayısını yalnızca $|k| \le n$ olan terimler etkiler, bu yüzden toplam bir formal kuvvet serisidir.

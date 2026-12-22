@@ -1,7 +1,7 @@
 ---
 title: Düzlem ağaçları
 source: content/D2-combinatorics/12-lagrange-inversion/03-lgi-plane-trees.md
-source_hash: "0b367206"
+source_hash: "37e276a0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir düzlem ağacında her düğümün çocukları arasında bir sıra vardır. 
 
 ::: definition def:lgi-lukasiewicz-word (Łukasiewicz kelimesi)
 Bir düzlem ağacının **Łukasiewicz kelimesi** (Łukasiewicz word), düğümlerinin çocuk sayılarının önsırayla yazılmış dizisidir. Bir düzlem ağaçları dizisinin, yani bir [düzlem ormanı]{.idx}nın kelimesi, ağaçlarının kelimelerinin art arda yazılmasıdır.
+:::
+
+::: lean def:lgi-lukasiewicz-word
 :::
 
 $n$ düğümlü bir ağacın $n - 1$ ayrıtı vardır ve her ayrıt bir düğümü ebeveynine bağlar. Bu yüzden kelimesinin harflerinin toplamı $n - 1$'dir. @fig:lgi-lukasiewicz içindeki resim, dokuz düğümlü bir ağacı ve $3\,0\,2\,0\,1\,0\,1\,1\,0$ kelimesini gösterir. Kelimeyi soldan okuyun ve $j$ harften sonra okunması gereken alt ağaçların sayısını $p_j$ ile tutun. Başlangıçta $p_0 = 1$ olur, bu bütün ağaçtır. Bir $c$ harfi bir düğümü okur ve onun $c$ alt ağacını açar, bu yüzden $p_j = p_{j-1} + c_j - 1$ olur.
@@ -80,6 +83,9 @@ $m \ge 1$ için bir [m-li ağaç]{.idx}, her düğümün 0 ya da $m$ çocuğa sa
 ::: definition def:lgi-fuss-catalan (Fuss-Catalan sayıları)
 $m \ge 1$ ve $n \ge 0$ için **Fuss-Catalan sayısı** (Fuss-Catalan number) şudur:
 $$ C^{(m)}_n = \frac{1}{(m - 1) n + 1} \binom{mn}{n} . $$
+:::
+
+::: lean def:lgi-fuss-catalan
 :::
 
 $m = 2$ için bunlar Catalan sayıları $C_n$'dir. $m = 3$ için $1, 1, 3, 12, 55, 273, \dots$ olurlar.

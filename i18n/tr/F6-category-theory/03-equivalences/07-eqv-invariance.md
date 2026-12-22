@@ -1,7 +1,7 @@
 ---
 title: Bir denkliğin neyi koruduğu
 source: content/F6-category-theory/03-equivalences/07-eqv-invariance.md
-source_hash: "83a9eefe"
+source_hash: "0e8f5c00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $F \colon \mathcal{C} \to \mathcal{D}$ bir denkliğin parçası olsun ve $f \col
 1. Her funktör izomorfizmaları korur (@prop:fnt-preserves-iso) ve $F$ onları @lem:eqv-reflect gereğince yansıtır.
 2. $F(f)$ bir monomorfizma olsun ve $f \circ g = f \circ h$ olsun. O zaman $F(f) \circ F(g) = F(f) \circ F(h)$ olur, dolayısıyla $F(g) = F(h)$ olur. $F$ sadık olduğu için $g = h$ bulunur. Şimdi $f$ bir monomorfizma olsun ve $u, v \colon Z \to F(X)$ için $F(f) \circ u = F(f) \circ v$ sağlansın. Bir $\varphi \colon F(W) \to Z$ izomorfizması alın. $F$ tam olduğu için bazı $g, h \colon W \to X$ morfizmaları için $u \circ \varphi = F(g)$ ve $v \circ \varphi = F(h)$ olur. O zaman $F(f \circ g) = F(f \circ h)$ olur, dolayısıyla $f \circ g = f \circ h$ ve $g = h$ bulunur. Yani $u \circ \varphi = v \circ \varphi$ olur ve $\varphi$ bir izomorfizma olduğu için $u = v$ bulunur. Epimorfizmalar, düalite ilkesinden (@thm:cat-duality) çıkar, çünkü $F$ aynı zamanda bir $\mathcal{C}^{\mathrm{op}} \to \mathcal{D}^{\mathrm{op}}$ denkliğidir (@exr:eqv-opposite-equivalence).
 3. Her $W$ için $\mathcal{C}(X, W) \to \mathcal{D}(F(X), F(W))$ dönüşümü birebir örtendir. $\mathcal{D}$ içindeki her $Z$ nesnesi ve her $\varphi \colon F(W) \to Z$ izomorfizması için, $\varphi$ ile bileşke almak $\mathcal{D}(F(X), F(W)) \to \mathcal{D}(F(X), Z)$ dönüşümünü birebir örten yapar. Dolayısıyla bütün $\mathcal{C}(X, W)$ kümelerinin tek bir elemanı olduğunda bütün bu hom-kümelerinin de tek bir elemanı olur ve tersi de geçerlidir. Son nesneler düaliteden çıkar.
+:::
+
+::: lean prop:eqv-preserves
 :::
 
 Madde 2'nin ispatı ölçütün iki yarısını da kullandı: bir yön için sadıklığı, öbür yön için tamlığı ve $\varphi$ izomorfizmalarını, sadıklıkla birlikte.

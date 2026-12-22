@@ -1,7 +1,7 @@
 ---
 title: Karmaşık üstel fonksiyon
 source: content/N5-complex-analysis/02-complex-power-series/04-cps-exponential.md
-source_hash: "ba2aca49"
+source_hash: "d2e6907b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ N1, [[exponential-function|üstel fonksiyonu]] gerçek doğru üzerinde serisiyl
 ::: definition def:cps-exp (Karmaşık üstel fonksiyon)
 Şu eşitlikle tanımlanan $\exp \colon \mathbb{C} \to \mathbb{C}$ fonksiyonuna **karmaşık üstel fonksiyon** (complex exponential function) denir:
 $$ \exp z = e^z = \sum_{n=0}^{\infty} \frac{z^n}{n!} = 1 + z + \frac{z^2}{2} + \frac{z^3}{6} + \cdots . $$ {#eq:cps-exp-series}
+:::
+
+::: lean def:cps-exp
 :::
 
 Gerçek doğru üzerinde karmaşık üstel fonksiyon gerçek olanla aynıdır. @thm:cps-holomorphic gereğince $\mathbb{C}$ üzerinde holomorftur ve türev serisi serinin kendisidir:
@@ -27,6 +30,9 @@ Her karmaşık $z$ ve $w$ için $e^{z + w} = e^z e^w$ olur. Özel olarak $e^z \n
 İki seri de mutlak yakınsaktır, bu yüzden Cauchy çarpımları $e^z e^w$'ye yakınsar (@thm:cauchy-product). Çarpımın $n$. dereceden terimi, binom formülüyle şöyledir:
 $$ \sum_{k=0}^{n} \frac{z^k}{k!} \cdot \frac{w^{n-k}}{(n - k)!} = \frac{1}{n!} \sum_{k=0}^{n} \binom{n}{k} z^k w^{n-k} = \frac{(z + w)^n}{n!} . $$
 Demek ki Cauchy çarpımı $e^{z+w}$'nin serisidir. $w = -z$ için $e^z e^{-z} = e^0 = 1$ buluruz. Böylece $e^z \ne 0$ ve $e^{-z} = 1/e^z$ olur.
+:::
+
+::: lean thm:cps-exp-add
 :::
 
 @exr:cps-exp-unique, türevlerle ikinci bir ispat verir.
@@ -47,6 +53,9 @@ $$ e^{iy} = \sum_{k=0}^{\infty} \frac{(-1)^k y^{2k}}{(2k)!} + i \sum_{k=0}^{\inf
 Sonra @eq:cps-euler, @thm:cps-exp-add teoreminden çıkar. $\cos^2 y + \sin^2 y = 1$ olduğundan (@prop:sin-sq-add-cos-sq) $|e^{iy}| = 1$ ve $|e^{x+iy}| = e^x$ buluruz.
 :::
 
+::: lean prop:cps-euler-formula
+:::
+
 Böylece her $w \ne 0$ için, $w$'nin bir argümanı $\theta$ olmak üzere $w = |w| e^{i\theta}$ olur ve $e^{i\pi} = -1$ olur.
 
 @fig:cps-exp-grid, $e^z$'nin doğrulara ne yaptığını gösteriyor. Yatay bir $y = b$ doğrusu, $0$'dan çıkan ve $b$ açısını yapan ışına gider. Dikey bir $x = a$ doğrusu, yarıçapı $e^a$ olan çembere gider.
@@ -65,12 +74,18 @@ Her $z$ için $e^{z + 2\pi i} = e^z$ olur. Ayrıca ancak ve ancak bir $k$ tam sa
 @eq:cps-euler gereğince $e^{2\pi i} = \cos 2\pi + i \sin 2\pi = 1$ olur ve toplama kuralı $e^{z + 2\pi i} = e^z$ verir. $e^{x + iy} = 1$ olsun. O zaman $e^x = 1$, yani $x = 0$ olur ve $\cos y = 1$, $\sin y = 0$ olur. Sinüsün sıfırları $k\pi$ sayılarıdır (@prop:elem-periodic) ve $\cos k\pi = (-1)^k$ olduğundan $y = k\pi$ ve $k$ çifttir. Son iddia, $e^z = e^w$ ifadesinin $e^{z - w} = 1$ demek olmasından çıkar.
 :::
 
+::: lean thm:cps-exp-periodic
+:::
+
 ::: proposition prop:cps-exp-strip (Temel şerit)
 $S = \{ z : -\pi < \operatorname{Im} z \le \pi \}$ olsun. Üstel fonksiyon $S$'yi birebir olarak $\mathbb{C} \setminus \{0\}$ üzerine dönüştürür. Açık $-\pi < \operatorname{Im} z < \pi$ şeridini, $(-\infty, 0]$ ışını çıkarılmış düzlem üzerine dönüştürür.
 :::
 
 ::: proof
 @thm:cps-exp-add gereğince $0$ değeri hiçbir zaman alınmaz. $w \ne 0$ olsun ve $\theta \in (-\pi, \pi]$, $w$'nin [[principal-value-argument|esas argümanı]] olsun (@def:hol-argument). O zaman $z = \ln |w| + i\theta$ sayısı $S$'dedir ve $e^z = |w| e^{i\theta} = w$ olur. $z, z' \in S$ için $e^z = e^{z'}$ ise @thm:cps-exp-periodic gereğince $z - z' = 2\pi i k$ olur. $z$ ve $z'$'nün sanal kısımları $2\pi$'den az farklıdır, bu yüzden $k = 0$ olur. $\operatorname{Im} z = \pi$ doğrusunun görüntüsü açık $(-\infty, 0)$ ışınıdır, bu da ikinci iddiayı verir.
+:::
+
+::: lean prop:cps-exp-strip
 :::
 
 @fig:cps-exp-strip şeridi ve görüntüsünü gösteriyor. Şeritteki bir $a < \operatorname{Re} z < b$ dikdörtgeni, $e^a < |w| < e^b$ halkasına gider.

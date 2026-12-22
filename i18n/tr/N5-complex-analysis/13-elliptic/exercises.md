@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/13-elliptic/exercises.md
-source_hash: "7e220e55"
+source_hash: "ac422f57"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,4 +72,7 @@ $(x^2 + y^2)^2 = x^2 - y^2$ lemniskatının orijinden, orijine uzaklığı $r$ o
 
 ::: exercise exr:ell-lean {level=2 lean=true}
 Mathlib'de bir kafes bir `PeriodPair` olan `L` ile verilir ve `L.weierstrassP` ile `L.derivWeierstrassP` sırasıyla $\wp$ ve $\wp'$ fonksiyonlarıdır. @prop:ell-distinct-roots ispatındaki gibi $\wp$ fonksiyonunun çift olduğunu ve $\wp'(\frac{\omega_1}{2}) = 0$ olduğunu ispatlayın. `PeriodPair.weierstrassP_neg`, `PeriodPair.derivWeierstrassP_neg` ve `PeriodPair.derivWeierstrassP_add_coe` ifadelerini kullanın.
+:::
+
+::: lean exr:ell-lean
 :::

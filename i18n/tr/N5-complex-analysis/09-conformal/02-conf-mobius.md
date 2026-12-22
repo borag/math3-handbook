@@ -1,7 +1,7 @@
 ---
 title: Möbius dönüşümleri
 source: content/N5-complex-analysis/09-conformal/02-conf-mobius.md
-source_hash: "04adb638"
+source_hash: "a6266aa7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısımdaki dönüşümler, iki doğrusal polinomun oranıdır. Bunlar [[exte
 $a, b, c, d \in \mathbb{C}$ olsun ve $ad - bc \ne 0$ olsun. Bu katsayılarla verilen **Möbius dönüşümü** (Möbius transformation), şu eşitlikle tanımlanan $T \colon \hat{\mathbb{C}} \to \hat{\mathbb{C}}$ fonksiyonudur:
 $$ T(z) = \frac{az + b}{cz + d} . $$ {#eq:conf-mobius}
 $c \ne 0$ ise $T(-d/c) = \infty$ ve $T(\infty) = \frac{a}{c}$ alırız. $c = 0$ ise $T(\infty) = \infty$ alırız. $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ matrisi olan fonksiyonu $T_M$ ile yazarız.
+:::
+
+::: lean def:conf-mobius
 :::
 
 $ad - bc \ne 0$ koşulu, $M$'nin [[determinant]]ının $0$ olmadığını söyler. Bu koşul sabit fonksiyonları dışarıda bırakır: $ad = bc$ ise pay ve payda orantılıdır. $\infty$ ve $-d/c$ noktalarındaki değerler $T(z)$'nin limitleridir, bu yüzden $T$, $\hat{\mathbb{C}}$ üzerinde Bölüm 1'deki kiriş uzaklığına göre süreklidir. $cz + d \ne 0$ olan yerlerde şu eşitlik geçerlidir:

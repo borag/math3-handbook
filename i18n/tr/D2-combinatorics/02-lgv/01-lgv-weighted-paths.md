@@ -1,7 +1,7 @@
 ---
 title: Bir çizgede ağırlıklı yollar
 source: content/D2-combinatorics/02-lgv/01-lgv-weighted-paths.md
-source_hash: "3cba98b9"
+source_hash: "e012b15b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $R$, $\mathbb{Z}$ ya da polinomlar halkası gibi bir değişmeli halka olsun. Bi
 $G$, ağırlıkları $R$ değişmeli halkasında olan sonlu ve döngüsüz bir yönlü çizge olsun. Bir $P$ yolunun $w(P)$ [ağırlık]{.idx} değeri, ayrıtlarının ağırlıklarının çarpımıdır ve uzunluğu 0 olan bir yolun ağırlığı 1'dir. $u$ ve $v$ köşeleri için
 $$ m(u, v) = \sum_{P \colon u \to v} w(P) , $$
 olsun. Toplam, $u$'dan $v$'ye giden bütün yollar üzerinden alınır. $a_1, \dots, a_k$ kaynakları ve $b_1, \dots, b_k$ hedefleri için $M = \bigl( m(a_i, b_j) \bigr)_{i,j=1}^{k}$ ile verilen $k \times k$ matrise **yol matrisi** (path matrix) denir.
+:::
+
+::: lean def:lgv-path-matrix
 :::
 
 Bütün ağırlıklar 1 olduğunda $m(u, v)$, $u$'dan $v$'ye giden yolların sayısıdır. Değişken olan ağırlıklar, Bölüm 1'de ağırlıklı kümenin ağırlıklarının yaptığı gibi, bir yolun attığı adımları kaydeder.

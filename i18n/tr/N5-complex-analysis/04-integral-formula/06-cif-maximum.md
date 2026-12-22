@@ -1,7 +1,7 @@
 ---
 title: Maksimum modül ilkesi
 source: content/N5-complex-analysis/04-integral-formula/06-cif-maximum.md
-source_hash: "636fa2cb"
+source_hash: "491a714f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ |f(a)| \le \frac{1}{2\pi} \int_0^{2\pi} |f(a + re^{it})| \, dt \le |f(a)| . $
 Demek ki ortadaki integral $|f(a)|$ değerine eşittir. $|f(a)| - |f(a + re^{it})| \ge 0$ sürekli fonksiyonunun integrali $0$ olduğundan bu fonksiyon her $t$ için sıfırdır. Böylece her $C(a, r)$ çemberi üzerinde $|f| = |f(a)|$ olur. Yani $|f|$, $D(a, R)$ diski üzerinde sabittir ve @prop:hol-modulus-constant gereğince $f$ de bu disk üzerinde sabittir. @thm:cif-identity gereğince $f$, $U$ üzerinde sabittir.
 :::
 
+::: lean thm:cif-maximum-modulus
+:::
+
 Bu, **maksimum modül ilkesi**dir (maximum modulus principle). Sabit olmayan bir holomorf fonksiyonun bölgesinin içinde en büyük modülü yoktur. Sınırlı bir bölge için en büyük değerin nerede olduğunu söyler: sınırda.
 
 ::: corollary cor:cif-maximum-boundary (Maksimum sınırdadır)
@@ -28,6 +31,9 @@ $U$ sınırlı bir bölge olsun. $f$, $\bar U$ kapanışı üzerinde sürekli ve
 
 ::: proof
 $\bar U$ kapalı ve sınırlıdır, dolayısıyla kompakttır (@thm:cpt-heine-borel). $|f|$ en büyük değerini $\bar U$ içindeki bir $b$ noktasında alır (@thm:mcont-extreme-value). $b \in U$ ise $|f|$ fonksiyonunun $b$ noktasında yerel bir maksimumu vardır ve @thm:cif-maximum-modulus gereğince $f$, $U$ üzerinde sabittir. Süreklilikten dolayı $\bar U$ üzerinde de sabittir ve en büyük değer $\partial U$ üzerinde de alınır. $U$ sınırlı ve $\mathbb{C}$ bağlantılı olduğundan $\partial U$ boş değildir.
+:::
+
+::: lean cor:cif-maximum-boundary
 :::
 
 Demek ki sınırda geçerli olan bir üst sınır, içeride de geçerlidir: $\partial U$ üzerinde $|f| \le M$ ise $U$ üzerinde de $|f| \le M$ olur. Holomorf fonksiyonlar için eşitsizliklerin çoğu böyle ispatlanır. Bölüm 9'daki Schwarz lemmasından Bölüm 11'deki büyüme teoremlerine kadar bu yol izlenir.
@@ -50,6 +56,9 @@ $U$ bir bölge ve $f$, $U$ üzerinde holomorf olsun ve $U$ içinde sıfırı bul
 
 ::: proof
 $1/f$ fonksiyonu $U$ üzerinde holomorftur. $|1/f|$ fonksiyonunun yerel maksimumu, $|f|$ fonksiyonunun yerel minimumunun olduğu yerdedir. @thm:cif-maximum-modulus teoremini uygulayın.
+:::
+
+::: lean cor:cif-minimum-modulus
 :::
 
 Minimum modül ilkesi, @thm:cif-fta için ikinci bir ispat verir. $p$ sabit olmayan bir polinom olsun. $|z| \to \infty$ iken $|p(z)| \to \infty$ olduğundan, $|p|$ fonksiyonunun büyük bir kapalı disk üzerindeki en küçük değeri diskin içinde alınır. @cor:cif-minimum-modulus gereğince $p$ polinomunun orada bir sıfırı olmalıdır.

@@ -1,7 +1,7 @@
 ---
 title: Jeodezikler ve en kısa eğriler
 source: content/G3-curves-and-surfaces/08-geodesics/06-geo-shortest.md
-source_hash: "d1067e85"
+source_hash: "f26c9cfc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Köşeli eğrilere izin veriyoruz. Bir $\boldsymbol{\alpha} \colon [a, b] \to S$
 
 ::: definition def:geo-distance (İçsel uzaklık)
 $S$ bağlantılı bir yüzey olsun. $S$'nin iki noktası $\mathbf{p}$ ve $\mathbf{q}$ arasındaki **içsel uzaklık** (intrinsic distance) $d(\mathbf{p}, \mathbf{q})$, $S$ üzerinde $\mathbf{p}$'den $\mathbf{q}$'ya giden parçalı pürüzsüz eğrilerin uzunluklarının en büyük alt sınırıdır.
+:::
+
+::: lean def:geo-distance
 :::
 
 $S$ üzerindeki her eğri uzayda da bir eğridir, bu yüzden $d(\mathbf{p}, \mathbf{q}) \ge \lVert \mathbf{p} - \mathbf{q} \rVert$. Uzaklık yalnızca birinci temel forma bağlıdır, bu yüzden bir yerel izometri onu artırmaz ve bir izometri onu korur. En büyük alt sınıra ulaşılması gerekmez. Orijini çıkarılmış düzlemde $(-1, 0)$ ve $(1, 0)$ noktalarının uzaklığı $2$'dir ve bu yüzey üzerinde aralarındaki her eğri $2$'den uzundur.
@@ -43,6 +46,9 @@ Karşıtını ispatlamak için bir eğriyi deforme eder ve uzunluğunun nasıl d
 ::: definition def:geo-energy (Bir eğrinin enerjisi)
 Parçalı pürüzsüz bir $\boldsymbol{\alpha} \colon [a, b] \to S$ eğrisi için şu sayıya **eğrinin enerjisi** (energy) denir:
 $$ \mathcal{E}(\boldsymbol{\alpha}) = \frac12 \int_a^b \lVert \boldsymbol{\alpha}'(t) \rVert^2\,dt . $$ {#eq:geo-energy}
+:::
+
+::: lean def:geo-energy
 :::
 
 Cauchy-Schwarz eşitsizliğine göre $L(\boldsymbol{\alpha})^2 \le 2(b - a)\,\mathcal{E}(\boldsymbol{\alpha})$ olur ve eşitlik ancak ve ancak hız sabitse sağlanır (@exr:geo-energy-length). Enerji, uzunluğun aksine parametreye bağlıdır ve integrandında kök bulunmaması avantajına sahiptir. Onu alıştırmalarda kullanıyoruz. Burada uzunluğun kendisinin birinci varyasyonunu hesaplıyoruz.

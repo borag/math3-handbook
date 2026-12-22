@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F6-category-theory/03-equivalences/exercises.md
-source_hash: "f0c59d18"
+source_hash: "568e501d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -120,6 +120,9 @@ example {C D E : Type*} [Category C] [Category D] [Category E] (F : C ⥤ D) (G 
 ```
 
 Mathlib bunu `Functor.Faithful.comp` olarak içerir. `C ≌ D` ile yazılan `Equivalence` yapısı, funktörleri ve `unitIso` ile `counitIso` doğal izomorfizmalarını tutar.
+:::
+
+::: lean exr:eqv-lean-faithful
 :::
 
 ## Konuşalım

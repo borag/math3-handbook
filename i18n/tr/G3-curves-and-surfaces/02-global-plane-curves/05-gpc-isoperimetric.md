@@ -1,7 +1,7 @@
 ---
 title: İzoperimetrik eşitsizlik
 source: content/G3-curves-and-surfaces/02-global-plane-curves/05-gpc-isoperimetric.md
-source_hash: "929e5c11"
+source_hash: "5ca88413"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Schmidt'in karşılaştırma çemberi. Eğri $x = \pm r$ doğruları arasında k
 $A$ alanını sınırlayan, uzunluğu $L$ olan basit kapalı bir eğrinin [izoperimetrik oranı]{.idx} $Q = 4\pi A/L^2$ sayısıdır.
 :::
 
+::: lean def:gpc-isoperimetric-ratio
+:::
+
 Oran, rijit hareketler ve ölçeklemeler altında değişmez. @thm:gpc-isoperimetric gereğince $0 < Q \le 1$ olur ve $Q = 1$ yalnızca çember için geçerlidir. Yani $Q$, bir eğrinin ne kadar yuvarlak olduğunu ölçer. Kenarı $1$ olan karenin oranı $Q = 4\pi/16 = \pi/4 \approx 0.785$'tir. @thm:gpc-isoperimetric içindeki $L^2 \ge 4\pi A$ eşitsizliğine düzlemin **izoperimetrik eşitsizlik**i (isoperimetric inequality) denir. @fig:gpc-polygons düzgün çokgenlerin oranlarını gösterir.
 
 ::: proposition prop:gpc-polygons (Düzgün çokgenler)
@@ -61,6 +64,9 @@ Oran $n$ ile artar ve $1$'e yakınsar.
 Birim çembere içten çizilmiş düzgün $n$-geni alın. Bu çokgen, iki kenarı $1$ ve aralarındaki açı $2\pi/n$ olan $n$ üçgenden oluşur. Yani $A = \frac{n}{2}\sin(2\pi/n) = n\sin(\pi/n)\cos(\pi/n)$ ve her kenarın uzunluğu $2\sin(\pi/n)$ olduğundan $L = 2n\sin(\pi/n)$ olur. O zaman $Q_n = 4\pi n \sin\cos/(4n^2\sin^2) = \pi/(n\tan(\pi/n))$ olur.
 
 $x = \pi/n$ koyalım. Böylece $0 < x \le \pi/3$ için $Q_n = x/\tan x$ olur. $g(x) = \tan x/x$ fonksiyonunun türevi $(x - \sin x\cos x)/(x^2\cos^2 x)$'tir ve $\sin 2x < 2x$ olduğundan pozitiftir. Yani $g$ artandır ve $Q_n = 1/g(\pi/n)$, $n$ ile artar. $x \to 0$ iken $\tan x/x \to 1$ olur.
+:::
+
+::: lean prop:gpc-polygons
 :::
 
 ::: figure fig:gpc-polygons {fig=g3-gpc-polygons width=1.0}

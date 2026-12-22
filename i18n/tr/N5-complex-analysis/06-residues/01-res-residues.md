@@ -1,7 +1,7 @@
 ---
 title: Rezidüler
 source: content/N5-complex-analysis/06-residues/01-res-residues.md
-source_hash: "ab6dcb61"
+source_hash: "23926775"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bu seri, $0 < \rho < r$ olan her $C(a, \rho)$ çemberi üzerinde düzgün yakın
 ::: definition def:res-residue (Rezidü)
 $f$, $0 < |z - a| < r$ üzerinde holomorf olsun. Yani $a$, $f$'nin yalıtılmış bir tekil noktasıdır ya da $f$'nin holomorf olduğu bir noktadır. @eq:res-laurent serisinin $c_{-1}$ katsayısına $f$'nin $a$ noktasındaki **rezidü**sü (residue) denir. Bunu $\operatorname{Res}(f, a)$ ile gösteririz. $0 < \rho < r$ olan her $\rho$ için
 $$ \operatorname{Res}(f, a) = \frac{1}{2\pi i} \oint_{C(a, \rho)} f(z) \, dz . $$ {#eq:res-residue-integral}
+:::
+
+::: lean def:res-residue
 :::
 
 Rezidü yalnızca $f$'nin $a$ yakınındaki değerlerine bağlıdır ve doğrusaldır: $\operatorname{Res}(\alpha f + \beta g, a) = \alpha \operatorname{Res}(f, a) + \beta \operatorname{Res}(g, a)$. $f$, $a$ noktasında holomorfsa ya da orada kaldırılabilir tekil noktası varsa, $n < 0$ olan bütün katsayılar $0$'dır ve rezidü $0$'dır. $\frac{1}{z - a}$ fonksiyonunun $a$ noktasındaki rezidüsü $1$, $\frac{1}{(z - a)^2}$ fonksiyonunun rezidüsü ise $0$'dır. Demek ki mertebesi $2$ olan bir kutbun rezidüsü $0$ olabilir.
@@ -73,6 +76,9 @@ $|z| > R$ üzerinde holomorf olan bir fonksiyonun orada $f(z) = \sum_{n \in \mat
 ::: definition def:res-residue-infinity (Sonsuzdaki rezidü)
 $f$, $|z| > R$ üzerinde holomorf olsun. $f$'nin $\infty$ noktasındaki rezidüsü
 $$ \operatorname{Res}(f, \infty) = -\frac{1}{2\pi i} \oint_{C(0, \rho)} f(z) \, dz = -c_{-1} , \qquad \rho > R . $$ {#eq:res-residue-infinity}
+:::
+
+::: lean def:res-residue-infinity
 :::
 
 $z = 1/w$ değişken değiştirmesi $C(0, \rho)$ çemberini saat yönünde dönen $C(0, 1/\rho)$ çemberine götürür ve $dz = -dw/w^2$ olur. Buradan $\operatorname{Res}(f, \infty) = -\operatorname{Res}\big( f(1/w)/w^2, 0 \big)$ çıkar. Örneğin $\operatorname{Res}(\frac1z, \infty) = -1$'dir, oysa $\frac1z$ fonksiyonu Bölüm 5'teki anlamda $\infty$ noktasında holomorftur (@def:laur-infinity). $\deg Q \ge \deg P + 2$ olan bir $P/Q$ rasyonel fonksiyonu için büyük $|z|$ değerlerinde $|f(z)| \le K/|z|^2$ olur, dolayısıyla $c_{-1} = 0$ ve $\infty$ noktasındaki rezidüsü $0$'dır.

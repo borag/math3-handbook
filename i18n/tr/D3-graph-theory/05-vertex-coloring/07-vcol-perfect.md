@@ -1,7 +1,7 @@
 ---
 title: Mükemmel çizgeler ve kirişli çizgeler
 source: content/D3-graph-theory/05-vertex-coloring/07-vcol-perfect.md
-source_hash: "32eed60d"
+source_hash: "96260470"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Kısım 5.3 ve 5.4, $\chi(G)$ değerinin $\omega(G)$ değerinin çok üstünde o
 
 ::: definition def:vcol-perfect (Mükemmel çizge)
 $G$ çizgesinin her $H$ üretilmiş alt çizgesi için $\chi(H) = \omega(H)$ ise $G$ çizgesine **mükemmel çizge** (perfect graph) denir.
+:::
+
+::: lean def:vcol-perfect
 :::
 
 $K_4$ ile $C_5$ çizgelerinin ayrık birleşiminde $\chi = \omega = 4$ olur, ama bu çizge mükemmel değildir: üretilmiş alt çizgesi $C_5$ için $\chi = 3$ ve $\omega = 2$'dir. Hiçbir mükemmel çizge, $r \ge 2$ olmak üzere $C_{2r+1}$ tek uzunlukta döngüsünü üretilmiş alt çizge olarak içermez.
@@ -34,6 +37,9 @@ $G$ çizgesindeki bir $C$ döngüsünün [kiriş]{.idx}i, $C$ üzerinde ardış�
 
 ::: definition def:vcol-chordal (Kirişli çizge)
 İçindeki uzunluğu en az 4 olan her döngünün bir kirişi varsa çizgeye **kirişli çizge** (chordal graph) denir. Komşuları bir klik oluşturan $v$ köşesine **simpleksel köşe** (simplicial vertex) denir. $G$ çizgesinin **mükemmel eleme sıralaması** (perfect elimination order), her $v_i$ köşesinin $G[\{v_i, \dots, v_n\}]$ üretilmiş alt çizgesinde simpleksel olduğu bir $v_1, \dots, v_n$ köşe sıralamasıdır.
+:::
+
+::: lean def:vcol-chordal
 :::
 
 Yani mükemmel bir eleme sıralamasında, her köşenin sonraki komşuları bir klik oluşturur. Kirişli bir çizgenin her üretilmiş alt çizgesi kirişlidir. Ağaçlar ve tam çizgeler kirişlidir, 5.1 kısmındaki aralık çizgeleri de öyledir (@exr:vcol-interval-chordal). $n \ge 4$ için $C_n$ döngüsü kirişli değildir.

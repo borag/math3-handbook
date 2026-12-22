@@ -1,7 +1,7 @@
 ---
 title: İçsel ve dışsal
 source: content/G3-curves-and-surfaces/07-theorema-egregium/06-egr-intrinsic.md
-source_hash: "316df15b"
+source_hash: "1c9f638d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Theorema Egregium, bir yüzeyin niceliklerini iki türe ayırır. Bazıları yü
 
 ::: definition def:egr-intrinsic (İçsel özellik)
 Her regüler yüzey için bir nicelik verilmiş olsun; bu, yüzey üzerinde bir fonksiyon ya da her bölge için bir sayı olabilir. Her yerel izometri bu niceliği koruyorsa niceliğe **içsel özellik** (intrinsic property) denir. Yani $\boldsymbol{\varphi} \colon V \to \bar S$ bir yerel izometri ise, $\bar S$ yüzeyinin $\boldsymbol{\varphi}(\mathbf{p})$ noktasındaki niceliği, $S$ yüzeyinin $\mathbf{p}$ noktasındaki niceliğine eşittir. İçsel olmayan bir niceliğe [dışsal]{.idx} denir.
+:::
+
+::: lean def:egr-intrinsic
 :::
 
 @thm:ffm-isometry-criterion gereğince yerel izometri, karşılık gelen haritalarda $E$, $F$, $G$ değerlerini koruyan bir dönüşümdür. Dolayısıyla bir nicelik, her haritada $E$, $F$, $G$ ve bunların türevlerinden onu hesaplayan bir kural varsa ve bu kural bütün yüzeyler için aynıysa içseldir. Eğrilerin uzunlukları, eğriler arasındaki açılar ve bölgelerin alanları Bölüm 4 gereğince içseldir. Bir haritanın Christoffel sembolleri @prop:egr-christoffel-formulas gereğince, Gauss eğriliği ise @thm:egr-theorema-egregium gereğince içseldir. Bir niceliğin dışsal olduğunu göstermek için, o niceliğin farklı olduğu yerel izometrik tek bir yüzey çifti yeterlidir. Düzlem ve silindir, $\mathbf{N}$ normali, asli eğrilikler ve ortalama eğrilik için böyle bir çifttir.
@@ -42,6 +45,9 @@ Bir yüzeyin nicelikleri ve geldikleri veriler. İçsel olanlar (solda) $E$, $F$
 
 ::: definition def:egr-abstract-metric (Soyut yüzey)
 Bir metrikle verilen **soyut yüzey** (abstract surface), $U \subseteq \mathbb{R}^2$ açık kümesi ile $U$ üzerinde $E > 0$ ve $EG - F^2 > 0$ koşullarını sağlayan üç pürüzsüz $E$, $F$, $G$ fonksiyonundan oluşur. Metriği $ds^2 = E\,du^2 + 2F\,du\,dv + G\,dv^2$ olarak yazarız. $\mathbf{c}(t) = (u(t), v(t))$ eğrisinin uzunluğu, iki eğri arasındaki açı ve bir bölgenin alanı Bölüm 4'ün formülleriyle verilir. Christoffel sembolleri @eq:egr-christoffel-systems ile, Gauss eğriliği ise @eq:egr-brioschi ile verilir.
+:::
+
+::: lean def:egr-abstract-metric
 :::
 
 $\mathbf{x} \colon U \to S$ haritası olan bir regüler yüzey, $U$ üzerinde bir soyut yüzey verir ve ikisinin içsel nicelikleri aynıdır. Bir soyut yüzey, uzaydaki bir yüzeyden gelmek zorunda değildir. Geliyorsa, $\mathbf{x}_u \cdot \mathbf{x}_u = E$, $\mathbf{x}_u \cdot \mathbf{x}_v = F$, $\mathbf{x}_v \cdot \mathbf{x}_v = G$ olan $\mathbf{x}$ haritası, metriğin $\mathbb{R}^3$ içine izometrik bir dönüşümüdür. Verilen bir ikinci formla birlikte böyle bir dönüşümün ne zaman var olduğunu Bonnet teoremi söyler. İşte kitabın geri kalanında kullanılan üç soyut yüzey.

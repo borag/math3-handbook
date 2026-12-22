@@ -1,7 +1,7 @@
 ---
 title: Lemma
 source: content/D2-combinatorics/02-lgv/02-lgv-lemma.md
-source_hash: "14abc5b9"
+source_hash: "53e98024"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Yol matrisinin determinantı, permütasyonlar üzerinden alınan işaretli bir t
 $G$, kaynakları $a_1, \dots, a_k$ ve hedefleri $b_1, \dots, b_k$ olan sonlu, döngüsüz bir yönlü çizge olsun. $[k]$ kümesinin bir $\sigma$ permütasyonundan ve her $P_i$'nin $a_i$'den $b_{\sigma(i)}$'ye giden bir yol olduğu bir $\mathbf{P} = (P_1, \dots, P_k)$ listesinden oluşan $(\sigma, \mathbf{P})$ ikilisine **yol ailesi** (path family) denir. Ailenin işareti $\operatorname{sgn} \sigma$, ağırlığı ise $w(\mathbf{P}) = w(P_1) w(P_2) \cdots w(P_k)$ değeridir.
 :::
 
+::: lean def:lgv-path-family
+:::
+
 ::: definition def:lgv-nonintersecting (Kesişmeyen yol ailesi)
 Bir yol ailesinin hiçbir iki yolunun ortak köşesi yoksa bu aileye **kesişmeyen** (nonintersecting) aile denir. Ortak köşesi olan iki yol o köşede kesişir.
+:::
+
+::: lean def:lgv-nonintersecting
 :::
 
 Kesişen yollar birbirini kesebilir ya da birbirine yalnızca değebilir, ortak köşe bir yolun ucu da olabilir. @fig:lgv-opening içindeki resimde üç yol kesişmez, bu yüzden $\sigma$ birim permütasyon olmak üzere kesişmeyen bir aile oluştururlar.

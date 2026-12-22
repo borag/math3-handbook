@@ -1,7 +1,7 @@
 ---
 title: Dirac ve Ore
 source: content/D3-graph-theory/04-hamiltonicity/01-ham-ore.md
-source_hash: "8828588f"
+source_hash: "e013e1f8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ D1'de Hamilton döngüsü, bütün köşelerden geçen bir döngü olarak tanım
 
 ::: definition def:ham-hamiltonian-path (Hamilton yolları ve çizgeleri)
 $G$ çizgesinin bir **Hamilton yolu** (Hamiltonian path), $G$'nin her köşesini içeren bir yoldur. Hamilton döngüsü olan bir çizgeye **Hamilton çizgesi** (Hamiltonian graph), Hamilton yolu olan bir çizgeye **izlenebilir çizge** (traceable graph) denir.
+:::
+
+::: lean def:ham-hamiltonian-path
 :::
 
 Bir Hamilton çizgesi izlenebilirdir: döngünün bir ayrıtını silin. Bunun tersi doğru değildir. $P_n$ yolu izlenebilirdir ve $n \ge 3$ için hiç döngüsü yoktur. İki soru birbirine yakındır ve bir numara ikinci soruyu birinciye çevirir. $G \vee K_1$ *katılımı*, $G$ çizgesine, $G$'nin her köşesine komşu olan yeni bir $y$ köşesi eklenerek elde edilen çizgedir.

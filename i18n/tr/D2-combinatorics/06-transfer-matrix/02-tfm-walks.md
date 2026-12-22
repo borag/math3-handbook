@@ -1,7 +1,7 @@
 ---
 title: Yürüyüşler ve $I - xA$ matrisinin determinantı
 source: content/D2-combinatorics/06-transfer-matrix/02-tfm-walks.md
-source_hash: "74ddd07c"
+source_hash: "af5b79bc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \sum_{n \ge 0} A^n x^n = (I - xA)^{-1} . $$ {#eq:tfm-walk-gf}
 $S = \sum_n A^n x^n$ olsun. $(I - xA) S$ çarpımında $x^n$ katsayısı, $n \ge 1$ için $A^n - A \cdot A^{n-1} = 0$, $n = 0$ için $I$'dır. Demek ki $(I - xA) S = I$ ve aynı şekilde $S (I - xA) = I$.
 :::
 
+::: lean thm:tfm-walk-gf
+:::
+
 İspat, D1'deki geometrik serinin toplamıdır (@thm:geometric-series-formal); yalnız sayının yerinde bir matris vardır. Tersin elemanlarını bulmak için ek matrisi kullanırız. Ek matrisin A1'deki ispatı yalnızca elemanların toplamlarını ve çarpımlarını kullanır; bu yüzden determinantın tersi olduğu sürece @prop:adjugate kuvvet serisi matrisleri için de geçerlidir. $M_{(j,i)}$, $M$ matrisinden $j$. satır ve $i$. sütun silinerek elde edilen matris olsun.
 
 ::: proposition prop:tfm-cramer-entries (Elemanlar, determinantların oranı olarak)
@@ -34,6 +37,9 @@ $$ Q(x) = 1 - (\operatorname{tr} A) x + \dots + (-1)^m (\det A) x^m . $$
 
 ::: proof
 $I - xA$ matrisinin her elemanı $x$ cinsinden bir polinomdur, bu yüzden $Q$ bir polinomdur ve $x = 0$ için değeri $\det I = 1$'dir. Demek ki $Q$'nun kuvvet serileri arasında bir tersi vardır. $I - xA$ matrisinin ek matrisinin $(i, j)$ elemanı, $(j, i)$ elemanının kofaktörüdür. Bu da @eq:tfm-cramer-entries ifadesinin payıdır ve @prop:adjugate formülü verir. $I - xA$ matrisinin her elemanının derecesi en çok 1'dir, bu yüzden $m$ ya da $m - 1$ boyutlu bir determinantın derecesi en çok $m$ ya da $m - 1$'dir. Son olarak $x \ne 0$ için $I - xA = x (x^{-1} I - A)$ olduğundan $Q(x) = x^m \det(x^{-1} I - A) = x^m p_A(1/x)$'tir. $Q$'nun katsayıları, $p_A$'nın katsayılarının ters sırayla yazılmış hâlidir ve @prop:eig-charpoly-coefficients bunları verir.
+:::
+
+::: lean prop:tfm-cramer-entries
 :::
 
 Böylece her $(A^n)_{ij}$ dizisinin paydası $Q$ olan rasyonel bir üreteç fonksiyonu vardır ve @thm:gf-rational gereğince, $Q(x) = 1 - c_1 x - \dots - c_m x^m$ olmak üzere $n \ge m$ için $a_n = c_1 a_{n-1} + \dots + c_m a_{n-m}$ indirgeme bağıntısını sağlar. İki determinantın oranında pay ile paydanın ortak bir çarpanı olabilir; o zaman elemanın indirgeme bağıntısı daha kısadır.

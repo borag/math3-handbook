@@ -1,7 +1,7 @@
 ---
 title: Analitik devam
 source: content/N5-complex-analysis/12-gamma-zeta/01-gz-continuation.md
-source_hash: "cfc2cdc0"
+source_hash: "eccb4c71"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir holomorf fonksiyon çoğu zaman, düzlemin yalnızca bir kısmında anlamı 
 
 ::: definition def:gz-function-element (Fonksiyon elemanı)
 $D$ bir açık disk ve $f$, $D$ üzerinde holomorf olmak üzere $(f, D)$ ikilisine **fonksiyon elemanı** (function element) denir. $D \cap E \ne \emptyset$ ise ve $D \cap E$ üzerinde $f = g$ ise $(g, E)$ fonksiyon elemanına, $(f, D)$ elemanının bir **doğrudan analitik devam**ı (direct analytic continuation) denir.
+:::
+
+::: lean def:gz-function-element
 :::
 
 İki diskin kesişimi dışbükeydir, bu yüzden bağlantılıdır. [[identity-theorem]] (@thm:cif-identity) gereğince, $E$ diski ile $f$'nin $D \cap E$ içindeki küçük bir disk üzerindeki değerleri $g$'yi belirler. Dolayısıyla verilen bir $E$ için en fazla bir doğrudan devam vardır. Bu bağıntı simetriktir ama geçişken değildir: $(g, E)$, $(f, D)$ elemanını ve $(h, F)$, $(g, E)$ elemanını devam ettirebilir, buna karşın $D \cap F$ üzerinde $f \ne h$ olabilir. @ex:gz-log-chain örneğinde, logaritmanın doğrudan devamlarından oluşan bir zincir ilk diskine yeni değerlerle geri döner.

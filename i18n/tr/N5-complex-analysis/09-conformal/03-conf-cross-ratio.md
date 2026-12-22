@@ -1,7 +1,7 @@
 ---
 title: Çapraz oran
 source: content/N5-complex-analysis/09-conformal/03-conf-cross-ratio.md
-source_hash: "e70a77f1"
+source_hash: "fec5b1e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ farklı olsun ve $z \in \hat{\mathbb{C}}$ o
 $$ (z, z_1, z_2, z_3) = \frac{z - z_1}{z - z_3} : \frac{z_2 - z_1}{z_2 - z_3} . $$ {#eq:conf-cross-ratio}
 :::
 
+::: lean def:conf-cross-ratio
+:::
+
 Kitaplar dört noktayı farklı sırayla dizer. @def:conf-cross-ratio değeri, $z_1, z_2, z_3$'ü $0, 1, \infty$'ye gönderen dönüşüm altında $z$'nin görüntüsüdür ve her başka sıra, birbiriyle ilişkili altı değerden birini verir.
 
 ::: theorem thm:conf-cross-ratio (Çapraz oranın değişmezliği)
@@ -67,6 +70,9 @@ Gerçek eksene göre yansıma $z$'yi $\bar z$'ye gönderir ve gerçek ekseni sab
 ::: definition def:conf-symmetric-points (Simetrik noktalar)
 $C$, $\hat{\mathbb{C}}$ içinde $z_1, z_2, z_3$ farklı noktalarından geçen bir çember olsun. İki $z, z^*$ noktası şu eşitliği sağlıyorsa bu noktalara $C$'ye **göre simetrik** (symmetric with respect to) denir:
 $$ (z^*, z_1, z_2, z_3) = \overline{(z, z_1, z_2, z_3)} . $$ {#eq:conf-symmetric}
+:::
+
+::: lean def:conf-symmetric-points
 :::
 
 $C = \mathbb{R} \cup \{\infty\}$ için $z_1, z_2, z_3 = 0, 1, \infty$ alın. O zaman çapraz oran özdeşlik dönüşümüdür ve $z^* = \bar z$ olur. Genel olarak $S$, $C$'yi $\mathbb{R} \cup \{\infty\}$'ye dönüştürür ve $z, z^*$ ancak ve ancak $S(z^*) = \overline{S(z)}$ ise simetriktir. Tanım üç noktanın seçimine bağlı değildir, çünkü başka bir seçim $S$'yi, $\mathbb{R} \cup \{\infty\}$'yi sabit bırakan bir Möbius dönüşümüyle değiştirir ve böyle bir dönüşümün matrisi @prop:conf-three-points gereğince gerçektir. Merkezi $c$ ve yarıçapı $R$ olan bir çember için simetrik nokta

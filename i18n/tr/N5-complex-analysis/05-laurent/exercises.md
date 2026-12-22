@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/05-laurent/exercises.md
-source_hash: "b1a31f1c"
+source_hash: "8cf01696"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -111,4 +111,7 @@ $f$, $A(a; r, R)$ üzerinde holomorf olsun ve Laurent katsayıları $c_n$ olsun.
 
 ::: exercise exr:laur-lean {level=2 lean=true}
 Mathlib'de `Complex.differentiableOn_update_limUnder_of_bddAbove`, Riemann teoremidir. $f$, $s \setminus \{c\}$ üzerinde karmaşık türevlenebilir ise, $s$, $c$ noktasının bir komşuluğu ise ve $\|f\|$ orada sınırlı ise, $c$ noktasındaki değer olarak limiti verilen $f$ fonksiyonu $s$ üzerinde karmaşık türevlenebilirdir. Bunu, `Complex.sin_bound` sınırıyla birlikte kullanarak, $0$ noktasında bu değeri alan $\sin z / z$ fonksiyonunun birim disk üzerinde karmaşık türevlenebilir olduğunu gösterin.
+:::
+
+::: lean exr:laur-lean
 :::

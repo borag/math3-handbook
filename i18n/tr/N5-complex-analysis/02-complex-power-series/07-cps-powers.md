@@ -1,7 +1,7 @@
 ---
 title: Kuvvetler ve kökler
 source: content/N5-complex-analysis/02-complex-power-series/07-cps-powers.md
-source_hash: "95b26645"
+source_hash: "0a373ef5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $x > 0$ ve gerçek $a$ için N1, [[real-power]] kavramını $x^a = e^{a \ln x}$ 
 $L$, $U$ açık kümesi üzerinde logaritmanın bir dalı olsun ve $a \in \mathbb{C}$ olsun. $U$ üzerinde $z \mapsto e^{a L(z)}$ fonksiyonu, $z^a$ **karmaşık kuvvet** (complex power) ifadesinin bir dalıdır. $z \ne 0$ için **esas kuvvet** (principal power) şudur:
 $$ z^a = e^{a \operatorname{Log} z} . $$ {#eq:cps-principal-power}
 $\sqrt{0} = 0$ olmak üzere $\sqrt{z} = z^{1/2} = e^{\frac12 \operatorname{Log} z} = \sqrt{|z|} \, e^{i \operatorname{Arg}(z)/2}$ fonksiyonuna **esas karekök** (principal square root) denir.
+:::
+
+::: lean def:cps-power
 :::
 
 Kuvvetin $e^{aL(z)}$ dalı, holomorf fonksiyonların bileşkesi olarak $U$ üzerinde holomorftur ve zincir kuralı şunu verir:

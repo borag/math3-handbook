@@ -1,7 +1,7 @@
 ---
 title: Düzlem bölüntüleri ve eşkenar dörtgen döşemeleri
 source: content/D2-combinatorics/02-lgv/04-lgv-plane-partitions.md
-source_hash: "74a922b8"
+source_hash: "dae34108"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ D1'deki bir bölüntü, zayıf biçimde azalan bir sayı dizisidir. Bir düzlem 
 
 ::: definition def:lgv-plane-partition (Düzlem bölüntüsü)
 $a, b, c \ge 1$ olsun. $a \times b \times c$ kutusundaki bir **düzlem bölüntüsü** (plane partition), her satır boyunca ve her sütunda aşağı doğru zayıf biçimde azalan, yani $\pi_{ij} \ge \pi_{i,j+1}$ ve $\pi_{ij} \ge \pi_{i+1,j}$ koşullarını sağlayan, $0 \le \pi_{ij} \le c$ olan tam sayılardan oluşan $a \times b$ boyutlu bir $\pi = (\pi_{ij})$ dizilimidir. Bunların sayısını $\operatorname{PP}(a, b, c)$ ile yazarız.
+:::
+
+::: lean def:lgv-plane-partition
 :::
 
 Sıfırları atarsak $\pi$'nin her satırı, @def:integer-partition içindeki gibi, en çok $b$ parçalı ve her parçası en çok $c$ olan bir bölüntüdür. Bu yüzden $a = 1$ için sayı, bu tür bölüntülerin sayısıdır: $\operatorname{PP}(1, b, c) = \binom{b + c}{b}$ (@exr:lgv-one-row). $2 \times 3 \times 2$ kutusundaki bir düzlem bölüntüsü şu dizilimdir:

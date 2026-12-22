@@ -1,7 +1,7 @@
 ---
 title: Dönüşümlerin bir kataloğu
 source: content/N5-complex-analysis/09-conformal/07-conf-catalogue.md
-source_hash: "70ff2876"
+source_hash: "de435b61"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $J(z) = z + \frac1z$ **Joukowski dönüşümü** (Joukowski map) şu özellikler
 2. Birinci madde gereğince $J$, $|z| > 1$ üzerinde ve $0 < |z| < 1$ üzerinde birebirdir, çünkü orada $z \ne w$ için $zw = 1$ olamaz. Türevi $1 - \frac{1}{z^2}$ yalnızca $\pm 1$ noktalarında sıfır olur. $w \in \mathbb{C}$ olsun. $J(z) = w$ çözümleri, çarpımı $1$ olan $z^2 - wz + 1 = 0$ denkleminin kökleridir. Bir $e^{it}$ kökü birim çember üzerindeyse $w = 2 \cos t \in [-2, 2]$ olur. Demek ki $w \notin [-2, 2]$ için bir kök çemberin dışında, bir kök içindedir.
 3. $z = r e^{it}$ için $J(z) = (r + \frac1r) \cos t + i (r - \frac1r) \sin t$ olur. Bu yarı eksenlere sahip bir elipsin odakları $\pm c$ olur ve $c^2 = (r + \frac1r)^2 - (r - \frac1r)^2 = 4$ eder.
 4. $r < 1$ ve $-\pi < t < 0$ için hem $r - \frac1r$ hem $\sin t$ negatiftir, dolayısıyla $\operatorname{Im} J(z) > 0$ olur. 2. madde gereğince $\mathbb{H}$ kümesinin her noktasının $\mathbb{D}$ içinde tek bir ters görüntüsü vardır ve bu işaret kuralına göre o nokta alt yarıdadır.
+:::
+
+::: lean prop:conf-joukowski
 :::
 
 @fig:conf-joukowski çemberleri ve ışınları gösteriyor. $\arg z = t$ ışınları, aynı odaklara sahip $\frac{u^2}{4\cos^2 t} - \frac{v^2}{4\sin^2 t} = 1$ hiperbollerinin kollarına gider. $1$ noktasını içeren ve $-1$ noktasından geçen bir çember, $-2$ noktasında sivri uçlu kapalı bir eğriye gider. Bunlar @fig:conf-opening içindeki kanat profilleridir.

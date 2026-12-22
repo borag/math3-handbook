@@ -1,7 +1,7 @@
 ---
 title: Zeta fonksiyonu
 source: content/N5-complex-analysis/12-gamma-zeta/06-gz-zeta.md
-source_hash: "f9841c5f"
+source_hash: "34063499"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $n \ge 1$ için $n^{-s} = e^{-s \ln n}$ olsun. O zaman $|n^{-s}| = n^{-\sigma}$ 
 ::: definition def:gz-zeta (Riemann zeta fonksiyonu)
 $\operatorname{Re} s > 1$ için **Riemann zeta fonksiyonu** (Riemann zeta function) şöyle tanımlanır:
 $$ \zeta(s) = \sum_{n = 1}^{\infty} \frac{1}{n^s} . $$ {#eq:gz-zeta}
+:::
+
+::: lean def:gz-zeta
 :::
 
 $\sigma \ge \sigma_0 > 1$ olan her yarı düzlemde terimler $n^{-\sigma_0}$ ile sınırlıdır ve $\sum n^{-\sigma_0}$ yakınsar. M-testi (@prop:nsp-m-test) gereğince seri orada düzgün yakınsar. Bu nedenle @thm:cif-weierstrass gereğince $\zeta$, $\operatorname{Re} s > 1$ üzerinde holomorftur. Gerçek $s = \sigma$ için bu, N1'deki toplamdır ve [[harmonic-series]] ıraksadığından $\sigma \to 1^+$ iken $\zeta(\sigma) \to \infty$ olur. Bölüm 6'da $\zeta(2) = \frac{\pi^2}{6}$ hesaplandı (@prop:res-basel). Çift tam sayılardaki değerler @sec:gz-functional-equation kısmında hesaplanıyor.
@@ -33,6 +36,9 @@ $$ \prod_{p \le N} \frac{1}{1 - p^{-s}} = \sum_{n \in S_N} \frac{1}{n^s} , $$
 burada $S_N$, bütün asal çarpanları en çok $N$ olan $n \ge 1$ tam sayılarının kümesidir. Her $n \le N$ sayısı $S_N$ içindedir. Bu yüzden $\zeta(s)$ ile fark en çok $\sum_{n > N} n^{-\sigma}$ kadardır ve bu toplam $0$'a yakınsar.
 
 İkinci iddia için $|1 - p^{-s}| \le 1 + p^{-\sigma}$ olur ve aynı açılımla, yeterince büyük bir $M$ için $\prod_{p \le N} (1 + p^{-\sigma}) \le \sum_{n \le M} n^{-\sigma} \le \zeta(\sigma)$ elde edilir. Böylece @eq:gz-euler-product içindeki her kısmi çarpımın modülü en az $\frac{1}{\zeta(\sigma)}$ olur ve limit için de aynısı geçerlidir.
+:::
+
+::: lean thm:gz-euler-product
 :::
 
 @eq:gz-euler-product formülü, $\zeta$'nın **Euler çarpımı**dır (Euler product). Bu, asal çarpanlara tek biçimde ayrılmanın fonksiyonlar arasında bir özdeşlik olarak yazılmış biçimidir. @fig:gz-euler-product içindeki resim, $s = 2$ için kısmi çarpımları gösteriyor.
@@ -57,6 +63,9 @@ $$ \zeta(s) - \frac{1}{s - 1} = \sum_{n = 1}^{\infty} \int_n^{n + 1} \big( n^{-s
 @prop:cif-integral-holomorphic gereğince her terim bir tam fonksiyondur. $n \le x \le n + 1$ için şu eşitsizlik geçerlidir:
 $$ |n^{-s} - x^{-s}| = \Big| s \int_n^x u^{-s - 1} \, du \Big| \le \frac{|s|}{n^{\sigma + 1}} . $$
 Böylece $\sigma \ge \sigma_0 > 0$, $|s| \le R$ kümesinde $n$ indisli terim en çok $R n^{-\sigma_0 - 1}$ kadardır. M-testi gereğince seri orada düzgün yakınsar ve toplamı $\operatorname{Re} s > 0$ üzerinde holomorftur. Bu, devamı verir. $\frac{1}{s - 1}$ fonksiyonunun $1$'de rezidüsü $1$ olan basit bir kutbu vardır.
+:::
+
+::: lean thm:gz-zeta-continuation
 :::
 
 Devam için ikinci bir formül, alterne seriyi kullanır. $\operatorname{Re} s > 1$ için şu eşitlik geçerlidir:

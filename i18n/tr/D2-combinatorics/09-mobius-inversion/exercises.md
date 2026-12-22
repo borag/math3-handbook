@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/09-mobius-inversion/exercises.md
-source_hash: "e3ef9f18"
+source_hash: "bef48544"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $A_1, \dots, A_n$, sonlu bir $U$ kümesinin alt kümeleri olsun ve $S_j$, büyü
 1. @prop:mob-totient-sum ile $\varphi(360)$ değerini hesaplayın.
 2. $\sum_{d \mid n} \mu(d)^2 = 2^r$ olduğunu gösterin. Burada $r$, $n$'nin asal çarpanlarının sayısıdır.
 3. $g(n) = \sum_{d \mid n} \mu(d) \, \varphi(d)$ olsun. $a \ge 1$ için $g(p^a) = 2 - p$ olduğunu ve $\gcd(m, n) = 1$ iken $g(mn) = g(m) g(n)$ olduğunu gösterin.
+:::
+
+::: lean exr:mob-totient
 :::
 
 ::: exercise exr:mob-lyndon-six {level=2 compute=true}

@@ -1,7 +1,7 @@
 ---
 title: Dayanıklılık
 source: content/D3-graph-theory/04-hamiltonicity/04-ham-toughness.md
-source_hash: "37a5c1ae"
+source_hash: "a69eca6e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ t(G) = \min \frac{\lvert S \rvert}{c(G - S)} , $$
 sayısına **dayanıklılık** (toughness) denir; burada minimum, $c(G - S) \ge 2$ olan $S$ köşe kümeleri üzerinden alınır. Tam bir çizge için $t(K_n) = \infty$ alınır. $t(G) \ge t$ ise çizgeye *$t$-dayanıklı* denir.
 :::
 
+::: lean def:ham-toughness
+:::
+
 Yani herhangi bir $S$ kümesi çıkarıldığında en çok $\lvert S \rvert / t$ bileşen ya da tek bir bileşen kalıyorsa $G$ çizgesi $t$-dayanıklıdır. Bağlantılı olmayan bir çizgede $S$ boş küme alınarak $t(G) = 0$ bulunur. $G$ çizgesini ayıran ve $\lvert S \rvert = \kappa(G)$ olan bir $S$ kümesi $t(G) \le \kappa(G)/2$ verir.
 
 ::: theorem thm:ham-tough-necessary (Hamilton çizgeleri 1-dayanıklıdır)
@@ -22,6 +25,9 @@ Her Hamilton çizgesi 1-dayanıklıdır. Her izlenebilir çizge, her $S$ köşe 
 
 ::: proof
 $S$, $c(G - S) \ge 2$ olan bir köşe kümesi olsun. Bir Hamilton çizgesi bağlantılı olduğundan $S$ boş değildir ve @prop:conn-hamilton-components gereğince $c(G - S) \le \lvert S \rvert$ olur. Dolayısıyla $\lvert S \rvert / c(G - S) \ge 1$ bulunur. İzlenebilir bir çizge için bir Hamilton yolundan $S$'nin köşelerini çıkarın. Yol en çok $\lvert S \rvert + 1$ parçaya ayrılır ve $G - S$ çizgesinin her bileşeni bu parçalardan birini içerir.
+:::
+
+::: lean thm:ham-tough-necessary
 :::
 
 @fig:ham-toughness içindeki resim bu testi geçemeyen bir çizgeyi gösteriyor. Renkli iki köşesi $s$ ve $t$ çıkarılınca üç bileşen kalır, bu yüzden $t(G) \le 2/3$ olur ve $G$ çizgesinin Hamilton döngüsü yoktur. Ama bir Hamilton yolu vardır; bu, teoremin ikinci cümlesiyle uyumludur.

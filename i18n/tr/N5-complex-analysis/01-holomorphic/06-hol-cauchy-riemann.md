@@ -1,7 +1,7 @@
 ---
 title: Cauchy-Riemann denklemleri
 source: content/N5-complex-analysis/01-holomorphic/06-hol-cauchy-riemann.md
-source_hash: "f2e5b3aa"
+source_hash: "3bb5ce00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ denklemlerini sağlıyorsa $a$'da karmaşık türevlenebilirdir. Bu durumda $f'(
 $h = s + it$ sayısını $(s, t)$ vektörüyle özdeşleyelim. $f'(a) = c = p + iq$ var olsun. @prop:hol-linear-approximation gereğince $f(a + h) = f(a) + ch + o(|h|)$ olur ve $h \mapsto ch$ doğrusaldır. Demek ki $f$'nin $a$'da $h \mapsto ch$ tam türevi vardır ve matrisi @eq:hol-rotation-matrix eşitliğindeki matristir. @thm:jacobian-represents-derivative gereğince bu matrisin elemanları kısmi türevlerdir: $u_x = p = v_y$ ve $v_x = q = -u_y$.
 
 Tersine, tam türev var olsun ve @eq:hol-cauchy-riemann sağlansın. $p = u_x(a)$ ve $q = v_x(a)$ alalım. O zaman Jacobi matrisi $\begin{pmatrix} p & -q \\ q & p \end{pmatrix}$ olur, dolayısıyla tam türev $c = p + iq$ ile $h \mapsto ch$ dönüşümüdür. Tam türevin tanımı gereğince $|f(a + h) - f(a) - ch| / |h| \to 0$ olur ve bu da @eq:hol-linear-approximation eşitliğidir. Determinant $p^2 + q^2 = |c|^2$'dir.
+:::
+
+::: lean thm:hol-cauchy-riemann
 :::
 
 @eq:hol-cauchy-riemann denklemlerine **Cauchy-Riemann denklemleri** (Cauchy-Riemann equations) denir. Bu denklemler, gerçek türevin bir dönme ve bir ölçeklemeden oluştuğunu söyler. @fig:hol-small-square, bir $z_0$ noktasının yakınındaki küçük bir kare için bunun ne demek olduğunu gösterir: karenin $z^2$ altındaki görüntüsü, $f'(z_0)$'ın bir argümanı kadar döndürülmüş ve $|f'(z_0)|$ kadar ölçeklenmiş bir kareye yakındır.
@@ -53,6 +56,9 @@ Denklemler, $z = x + iy$ ve $\bar z = x - iy$ değişkenlerinde kısa bir biçim
 ::: definition def:hol-wirtinger (Wirtinger türevleri)
 $f_x$ ve $f_y$ kısmi türevleri olan bir $f$ fonksiyonu için **Wirtinger türevleri** (Wirtinger derivatives) şunlardır:
 $$ \frac{\partial f}{\partial z} = \frac12 \Big( \frac{\partial f}{\partial x} - i \frac{\partial f}{\partial y} \Big), \qquad \frac{\partial f}{\partial \bar z} = \frac12 \Big( \frac{\partial f}{\partial x} + i \frac{\partial f}{\partial y} \Big) . $$ {#eq:hol-wirtinger}
+:::
+
+::: lean def:hol-wirtinger
 :::
 
 $f = u + iv$ için $2\,\partial f / \partial \bar z$ ifadesinin gerçek kısmı $u_x - v_y$, sanal kısmı $u_y + v_x$'tir. Demek ki Cauchy-Riemann denklemleri tek bir karmaşık denklemdir:

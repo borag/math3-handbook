@@ -1,7 +1,7 @@
 ---
 title: İşaretli kümeler ve involüsyonlar
 source: content/D2-combinatorics/01-involutions/02-invol-signed-sets.md
-source_hash: "8f02d854"
+source_hash: "aed2f021"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \sum_{a \in A} \operatorname{sgn} a = \lvert A^+ \rvert - \lvert A^- \rvert ,
 burada $A^+$ ve $A^-$, işareti $1$ olan ve işareti $-1$ olan elemanlardır.
 :::
 
+::: lean def:invol-signed-set
+:::
+
 $[n]$ kümesinin alt kümelerinden oluşan işaretli bir kümede olağan işaret $(-1)^{\lvert S \rvert}$ olarak alınır. Bu işaretle $[n]$ kümesinin bütün alt kümelerinin işaretli toplamı $\sum_k (-1)^k \binom{n}{k}$ olur. @eq:bin-alternating gereğince bu toplam, $n \ge 1$ için $(1 - 1)^n = 0$'dır. İşaretli bir küme bir ağırlık da taşıyabilir. O zaman üreteç fonksiyonu $\sum_{a} \operatorname{sgn}(a)\, x^{w(a)}$ olur; bu, katsayıları pozitif ya da negatif olabilen tam sayılar olan bir seridir.
 
 ## İşareti değiştiren involüsyonlar
@@ -23,6 +26,9 @@ $[n]$ kümesinin alt kümelerinden oluşan işaretli bir kümede olağan işaret
 ::: definition def:invol-sign-reversing (İşaret değiştiren involüsyon)
 Her $a \in A$ için $\iota(\iota(a)) = a$ sağlayan bir $\iota: A \to A$ dönüşümüne $A$ kümesinin bir **involüsyon**u (involution) denir. $\iota(a) = a$ olan bir elemana $\iota$'nın bir [sabit nokta]{.idx}sı denir ve $\operatorname{Fix} \iota$ sabit noktaların kümesidir. $A$ işaretli bir küme olsun. Şu koşul sağlanıyorsa $\iota$'ya bir **işaret değiştiren involüsyon** (sign-reversing involution) denir:
 $$ \operatorname{sgn} \iota(a) = -\operatorname{sgn} a \qquad \text{şu elemanların her biri için: } a \notin \operatorname{Fix} \iota . $$
+:::
+
+::: lean def:invol-sign-reversing
 :::
 
 Bir involüsyon kendi tersi olduğu için bir eşlemedir. $A$ kümesini sabit noktalara ve $a \neq \iota(a)$ olan $\{a, \iota(a)\}$ ikililerine ayırır. $\iota$ işareti değiştirdiğinde her ikilide bir pozitif ve bir negatif eleman bulunur.
@@ -35,6 +41,9 @@ $A$ üzerinde bir ağırlık da varsa ve her $a$ için $w(\iota(a)) = w(a)$ ise,
 
 ::: proof
 $A \setminus \operatorname{Fix} \iota$ kümesi, $\{a, \iota(a)\}$ ikililerinin ayrık bir birleşimidir. Her ikilide iki işaret zıttır, bu yüzden ikili toplama $\operatorname{sgn} a + \operatorname{sgn} \iota(a) = 0$ katkısı yapar. Ağırlık varsa ikili $(\operatorname{sgn} a + \operatorname{sgn} \iota(a))\,x^{w(a)} = 0$ katkısı yapar, çünkü iki elemanın ağırlığı aynıdır. Yalnızca sabit noktalar kalır.
+:::
+
+::: lean thm:invol-signed-sum
 :::
 
 Teorem, cebirsel bir soruyu bir aramaya çevirir: alterne bir toplamı hesaplamak için, toplamın işaretle saydığı bir küme ve olabildiğince çok terimi birbirine götüren bir involüsyon bulun. İyi bir involüsyon az sayıda sabit nokta bırakır ve bunların hepsi aynı işaretlidir. İlk örnekte hiç sabit nokta yoktur.
@@ -54,6 +63,9 @@ $$ \sum_{k=0}^{m} (-1)^k \binom{n}{k} = (-1)^m \binom{n-1}{m} . $$ {#eq:invol-al
 $A$, $\lvert S \rvert \le m$ olan $S \subseteq [n]$ alt kümelerinin kümesi olsun ve işareti $(-1)^{\lvert S \rvert}$ olsun. Bu kümenin işaretli toplamı sol taraftır. Sonuç $A$ içinde kalıyorsa $n$'yi ekleyin ya da çıkarın:
 $$ \iota(S) = \begin{cases} S \triangle \{n\} & \text{eğer } \lvert S \triangle \{n\} \rvert \le m , \\ S & \text{değilse.} \end{cases} $$
 $\iota(S) = S \triangle \{n\} = T$ ise $T \triangle \{n\} = S$ kümesi $A$ içindedir, bu yüzden $\iota(T) = S$ olur. Demek ki $\iota$ bir involüsyondur ve sabit noktaları dışında eleman sayısını bir değiştirir. Bir $S$ kümesi ancak ve ancak $n$ eklenince $m + 1$ eleman oluşacaksa, yani $n \notin S$ ve $\lvert S \rvert = m$ ise sabittir. Bunlar $[n - 1]$ kümesinin $m$ elemanlı alt kümeleridir ve her birinin işareti $(-1)^m$'dir. Şimdi @thm:invol-signed-sum teoremini uygulayın.
+:::
+
+::: lean prop:invol-alternating-binomial
 :::
 
 @fig:invol-pairing içindeki resim ispatı $n = 4$ ve $m = 2$ için gösterir. $1 - 4 + 6 = 3$ toplamı, daire içine alınmış kümelerin sayısıdır.

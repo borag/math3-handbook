@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/05-partition-identities/exercises.md
-source_hash: "dedc1c0c"
+source_hash: "8599cf8e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $p_{\le k}(n)$, $n$'nin en çok $k$ parçalı bölüntülerinin sayısı olsun.
 1. $p_{\le 2}(n) = \lfloor n/2 \rfloor + 1$ olduğunu ispatlayın.
 2. @eq:ptid-at-most-k-parts ile $n \le 12$ için $p_{\le 3}(n)$ değerlerini hesaplayın.
 3. $n \le 12$ için $p_{\le 3}(n)$ değerinin $(n + 3)^2/12$ sayısına en yakın tam sayı olduğunu kontrol edin.
+:::
+
+::: lean exr:ptid-at-most-k
 :::
 
 ::: exercise exr:ptid-twice {level=2}

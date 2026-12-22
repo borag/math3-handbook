@@ -1,7 +1,7 @@
 ---
 title: Bir eğri boyunca açılar
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/01-lgb-angles.md
-source_hash: "03e6bc79"
+source_hash: "5ab5f153"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $$ \det B = (\mathbf{x}_u \cdot \mathbf{e}_1)(\mathbf{x}_v \cdot \mathbf{e}_2) -
 çünkü $\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{N}$'dir ve harita pozitiftir.
 :::
 
+::: lean lem:lgb-frame
+:::
+
 @eq:lgb-ab gereğince @eq:lgb-frame-curvature denkleminin sol tarafı yalnızca $E$, $F$ ve $G$'ye bağlıdır. Böylece lemma, $K$'nin yalnızca birinci temel forma bağlı olduğunun, yani Bölüm 7'deki Theorema Egregium'un ikinci bir ispatını verir. $E = G = \lambda^2$ ve $F = 0$ olan izotermal koordinatlarda @eq:lgb-ab, $a = -\lambda_v/\lambda$ ve $b = \lambda_u/\lambda$ verir ve @eq:lgb-frame-curvature şu olur:
 $$ K = -\frac{\Delta \log\lambda}{\lambda^2} , \qquad \Delta = \frac{\partial^2}{\partial u^2} + \frac{\partial^2}{\partial v^2} , $$ {#eq:lgb-isothermal}
 Bu, Bölüm 7'deki izotermal koordinatlarda $K$ için bulunan formüldür.
@@ -74,6 +77,9 @@ $$ \Big[ \frac{D\mathbf{w}}{dt} \Big] - \Big[ \frac{D\mathbf{v}}{dt} \Big] = \fr
 
 ::: proof
 Teoremi, tek bir pozitif haritanın görüntüsündeki bir eğri için ispatlıyoruz; @exr:lgb-angle-derivative alıştırması haritasız bir ispat veriyor. $\psi$, $\mathbf{v}$'nin $\mathbf{e}_1$'e göre bir açısı olsun. O zaman $\mathbf{N} \times \mathbf{v} = -\sin\psi \, \mathbf{e}_1 + \cos\psi \, \mathbf{e}_2$'dir ve toplam formülleri $\mathbf{w} = \cos(\psi + \varphi)\,\mathbf{e}_1 + \sin(\psi + \varphi)\,\mathbf{e}_2$ verir. Yani $\psi + \varphi$, $\mathbf{w}$'nin $\mathbf{e}_1$'e göre bir açısıdır. @eq:lgb-frame-derivative gereğince iki cebirsel değer $(\psi + \varphi)' + au' + bv'$ ve $\psi' + au' + bv'$'dür ve farkları $\varphi'$'dür.
+:::
+
+::: lean thm:lgb-angle-derivative
 :::
 
 $\mathbf{v}$ paralel ise teorem, $[D\mathbf{w}/dt]$ değerinin $\mathbf{w}$'nin paralel bir alana göre dönme hızı olduğunu söyler. $\mathbf{w}$ olarak yay uzunluğu $s$ olan bir eğrinin birim teğeti $\boldsymbol{\alpha}'$'yi alın ve $\varphi$, $\boldsymbol{\alpha}'$'nin $\mathbf{e}_1$'e göre bir açısı olsun. O zaman @eq:lgb-frame-derivative şunu verir:

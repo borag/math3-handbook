@@ -1,7 +1,7 @@
 ---
 title: Moore çizgeleri
 source: content/D3-graph-theory/11-strongly-regular/05-srg-moore.md
-source_hash: "d1676b2e"
+source_hash: "c20e8ecf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $v$ köşesinden görülen Petersen çizgesi. 3 komşusu ve onların öbür 6 ko
 
 ::: definition def:srg-moore-graph (Moore çizgesi)
 Çapı 2 ve çevresi 5 olan bir çizgeye **Moore çizgesi** (Moore graph) denir.
+:::
+
+::: lean def:srg-moore-graph
 :::
 
 ::: theorem thm:srg-moore-srg (Moore çizgeleri güçlü düzenlidir)

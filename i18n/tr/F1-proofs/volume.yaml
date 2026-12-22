@@ -3,7 +3,7 @@ title: İspatlar
 slug: proofs
 level: undergraduate
 year: 1
-budget: 350
+budget: 363
 prerequisites: [S24]
 lean_lib: F1
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-n-to-q
   - 12-lean-proofs
 source: content/F1-proofs/volume.yaml
-source_hash: "3622d078"
+source_hash: "6b7c84dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""

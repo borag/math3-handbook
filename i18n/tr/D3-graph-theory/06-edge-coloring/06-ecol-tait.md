@@ -1,7 +1,7 @@
 ---
 title: Tait boyamaları ve dört renk teoremi
 source: content/D3-graph-theory/06-edge-coloring/06-ecol-tait.md
-source_hash: "28d08d1a"
+source_hash: "ba4efa3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:ecol-tait-coloring (Tait boyaması)
 Bir kübik çizgenin üç renkle yapılan bir ayrıt boyamasına **Tait boyaması** (Tait coloring) denir.
+:::
+
+::: lean def:ecol-tait-coloring
 :::
 
 Bir kübik çizgenin ancak ve ancak birinci sınıf ise Tait boyaması vardır. Dolayısıyla @sec:ecol-classes içindeki snarklar, köprüsü olmayan ve Tait boyaması bulunmayan kübik çizgelerdir.

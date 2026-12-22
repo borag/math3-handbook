@@ -1,7 +1,7 @@
 ---
 title: Regüler yüzeyler
 source: content/G3-curves-and-surfaces/03-regular-surfaces/01-rsf-definition.md
-source_hash: "6c2727ef"
+source_hash: "6d779859"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,8 +24,14 @@ Her $\mathbf{p} \in S$ için, $\mathbf{p} \in V$ olan $\mathbb{R}^3$'ün bir $V$
 3. her $\mathbf{q} \in U$ için $d\mathbf{x}_{\mathbf{q}} \colon \mathbb{R}^2 \to \mathbb{R}^3$ diferansiyeli birebirdir.
 :::
 
+::: lean def:rsf-regular-surface
+:::
+
 ::: definition def:rsf-parametrization (Parametrizasyon ve koordinatlar)
 @def:rsf-regular-surface içindeki gibi bir $\mathbf{x}$ dönüşümüne $S$'nin bir **yüzey parametrizasyonu** (surface parametrization) denir. Buna **koordinat haritası** (coordinate chart) da denir. $\mathbf{x}(U) = V \cap S$ açık kümesi bir [koordinat komşuluğu]{.idx}dur ve $(u, v) = \mathbf{x}^{-1}(\mathbf{p})$, $\mathbf{p}$ noktasının koordinatlarıdır. Sabit bir $v_0$ için $u \mapsto \mathbf{x}(u, v_0)$ eğrisi bir [koordinat eğrisi]{.idx}dir, $v \mapsto \mathbf{x}(u_0, v)$ eğrisi de öyledir.
+:::
+
+::: lean def:rsf-parametrization
 :::
 
 @fig:rsf-opening içindeki resim bir simit üzerindeki bir koordinat komşuluğunu gösterir. $d\mathbf{x}_{\mathbf{q}}$'nun matrisi, sütunları $\mathbf{x}_u$ ve $\mathbf{x}_v$ olan $3 \times 2$ boyutlu [[jacobian-matrix|Jacobi matrisi]]dir. Bu matris, ancak ve ancak sütunlar doğrusal bağımsızsa, yani $\mathbf{x}_u \times \mathbf{x}_v \ne \mathbf{0}$ ise birebirdir. Demek ki koşul 3, $\mathbf{x}$'in N2 anlamında bir [[regular-surface-patch|regüler yüzey yaması]] olduğunu söyler: @def:normal-vector içindeki $\mathbf{x}_u \times \mathbf{x}_v$ normali hiçbir yerde $\mathbf{0}$ olmaz.
@@ -40,6 +46,9 @@ $U \subseteq \mathbb{R}^2$ açık olsun ve $\mathbf{x} \colon U \to \mathbb{R}^3
 
 ::: proof
 $\mathbf{p} \in \mathbf{x}(U)$ için $\mathbf{x}^{-1}(\mathbf{p}) = \mathbf{g}(\mathbf{p})$ olur. Yani $\mathbf{x}^{-1}$, $\mathbf{g}$'nin $\mathbf{x}(U)$ üzerine kısıtlamasıdır ve sürekli bir dönüşümün kısıtlaması süreklidir.
+:::
+
+::: lean lem:rsf-continuous-inverse
 :::
 
 ## Grafiklerle küre
@@ -82,6 +91,9 @@ $$ \mathbf{x}_u \cdot \mathbf{x}_v = 0 , \qquad \lVert \mathbf{x}_u \rVert = \lV
 Türevler şunlardır:
 $$ \mathbf{x}_u = \frac{2}{(1 + r^2)^2} \big( 1 - u^2 + v^2, \ -2uv, \ 2u \big) , \qquad \mathbf{x}_v = \frac{2}{(1 + r^2)^2} \big( -2uv, \ 1 + u^2 - v^2, \ 2v \big) . $$
 Parantez içindeki iki vektörün iç çarpımı $-2uv(1 - u^2 + v^2) - 2uv(1 + u^2 - v^2) + 4uv = 0$'dır. Birincisinin uzunluğunun karesi $(1 - u^2 + v^2)^2 + 4u^2v^2 + 4u^2 = (1 + u^2 + v^2)^2$'dir; ikincisininki de $u$ ile $v$ yer değiştirilince aynıdır. Bu, @eq:rsf-stereo-metric eşitliklerini verir. İki türev ortogonaldir ve $\mathbf{0}$ değildir, bu yüzden doğrusal bağımsızdır. İkinci harita, birincinin $z = 0$ düzlemine göre ayna görüntüsüdür.
+:::
+
+::: lean prop:rsf-stereographic
 :::
 
 ::: figure fig:rsf-stereographic {fig=g3-rsf-stereographic width=0.7}

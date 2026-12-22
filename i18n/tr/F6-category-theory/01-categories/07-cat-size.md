@@ -1,7 +1,7 @@
 ---
 title: Bir kategori ne kadar büyüktür?
 source: content/F6-category-theory/01-categories/07-cat-size.md
-source_hash: "e3b80361"
+source_hash: "942f65fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $\mathsf{Set}$ kategorisinin nesneleri bir küme oluşturmaz. Aynısı $\mathsf{
 $\mathsf{Set}$ kategorisinin nesneleri bütün kümelerdir ve hiçbir küme her kümeyi içermez (F3, @thm:zfc-no-universal-set). $\mathsf{Grp}$ için, her $S$ kümesi tek elemanlı $\{S\}$ kümesi üzerinde aşikâr bir grup verir. Bu gruplar bir küme oluştursaydı, onların altında yatan kümelerin birleşimi de bir küme olurdu. Bu birleşim, $S \in \{S\}$ olduğundan her $S$ kümesini içerirdi ve bu yine imkânsızdır. Öbür kategorilerde ispat aynıdır; yalnızca $\{S\}$ üzerindeki aşikâr halka, sıfır uzayı ve tek noktalı uzay kullanılır.
 :::
 
+::: lean prop:cat-no-set-of-sets
+:::
+
 Demek ki $\operatorname{ob} \mathsf{Set}$ bir öz sınıftır (F3, @def:zfc-class). Bir sınıf bir formülle verilir ve üyelerinden söz edebiliriz, ama onu bir kümede toplayamayız ya da kuvvet kümesini alamayız. Bu yüzden $\mathsf{Set}$ gibi bir kategori, bir grup gibi yapılı bir küme değildir. Bir hom-kümeleri ailesi olan bir nesneler sınıfıdır.
 
 ## Küçük ve yerel olarak küçük
 
 ::: definition def:cat-small (Küçük ve yerel olarak küçük kategoriler)
 Nesneleri bir küme oluşturan $\mathcal{C}$ kategorisine **küçük kategori** (small category) denir. Her $\mathcal{C}(X, Y)$ hom-kümesi bir küme ise $\mathcal{C}$ kategorisine **yerel olarak küçük kategori** (locally small category) denir. Küçük olmayan kategoriye *büyük* denir.
+:::
+
+::: lean def:cat-small
 :::
 
 @def:cat-category zaten her $\mathcal{C}(X, Y)$'nin bir küme olmasını ister, bu yüzden bu kitaptaki her kategori yerel olarak küçüktür. Hom-kümeleri olarak sınıflara izin veren kitaplar bizim kategorilerimize yerel olarak küçük der ve bunun önemli olduğu yerlerde bu sözcüğü ekler.

@@ -1,7 +1,7 @@
 ---
 title: Kontravaryant funktörler
 source: content/F6-category-theory/02-functors/02-fnt-contravariant.md
-source_hash: "75750f43"
+source_hash: "b5b0d15c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bazı yapılar okların yönünü tersine çevirir. Bir $T \colon V \to W$ doğr
 
 ::: definition def:fnt-contravariant (Kontravaryant funktör)
 $\mathcal{C}$'den $\mathcal{D}$'ye bir **kontravaryant funktör** (contravariant functor), bir $F \colon \mathcal{C}^{\mathrm{op}} \to \mathcal{D}$ funktörüdür.
+:::
+
+::: lean def:fnt-contravariant
 :::
 
 Açık yazılırsa, kontravaryant funktör her $X$ nesnesine bir $F(X)$ nesnesi, $\mathcal{C}$'nin her $f \colon X \to Y$ morfizmasına da bir $F(f) \colon F(Y) \to F(X)$ morfizması karşılık getirir. Bunlar şu koşulu sağlar:
@@ -48,6 +51,9 @@ $\mathcal{C}$ yerel olarak küçük olsun ve $X$, $\mathcal{C}$'nin bir nesnesi 
 
 1. $\operatorname{Hom}(X, -) \colon \mathcal{C} \to \mathsf{Set}$ **hom-funktörü** (hom-functor), $Y$'yi $\operatorname{Hom}(X, Y)$'ye, $g \colon Y \to Y'$'yi de $h \mapsto g \circ h$ dönüşümüne gönderir.
 2. $\operatorname{Hom}(-, X) \colon \mathcal{C}^{\mathrm{op}} \to \mathsf{Set}$ hom-funktörü, $Y$'yi $\operatorname{Hom}(Y, X)$'e, $f \colon Y' \to Y$'yi de $\operatorname{Hom}(Y, X)$'ten $\operatorname{Hom}(Y', X)$'e giden $h \mapsto h \circ f$ dönüşümüne gönderir.
+:::
+
+::: lean def:fnt-hom-functors
 :::
 
 Yasalar, $\mathcal{C}$'nin birleşme ve birim yasalarıdır: $(g' \circ g) \circ h = g' \circ (g \circ h)$ ve $1 \circ h = h$. Çizgi, değişkenin yerini gösterir.

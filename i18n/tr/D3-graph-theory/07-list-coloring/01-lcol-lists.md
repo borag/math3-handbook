@@ -1,7 +1,7 @@
 ---
 title: Listeler ve seçilebilirlik
 source: content/D3-graph-theory/07-list-coloring/01-lcol-lists.md
-source_hash: "92507351"
+source_hash: "2035e6dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ D1'deki bir boyama her köşeye $k$ renkten birini verir ve bütün köşeler ay
 $G$ bir çizge olsun. $G$'nin bir **liste ataması** (list assignment) $L$, her $v$ köşesine renklerden oluşan sonlu bir $L(v)$ kümesini, yani $v$'nin listesini verir. $L$'den bir **liste boyaması** (list coloring), ya da $L$-boyaması, her $v$ köşesi için $c(v) \in L(v)$ olan, $G$'nin bir uygun boyaması $c$'dir. $G$'nin bir $L$-boyaması varsa $G$'ye [$L$-boyanabilir]{.idx} denir.
 :::
 
+::: lean def:lcol-list-assignment
+:::
+
 Bütün listeler $\{1, \dots, k\}$ ise bir $L$-boyaması, $k$ renkle yapılmış bir uygun boyamadır. Listeler farklıysa onlardan bir boyama bulmak daha zor olabilir, çünkü iki komşu az sayıdaki renklerini paylaşmak zorunda kalabilir. Listeler ne olursa olsun hangi liste boyutlarının her zaman yeteceğini soruyoruz.
 
 ::: definition def:lcol-choosable (Seçilebilir çizge)
 $k \ge 1$ olsun. Her $v$ köşesi için $|L(v)| \ge k$ olan her $L$ liste ataması için $G$ $L$-boyanabilirse $G$ çizgesine **k-seçilebilir** (k-choosable) denir.
 :::
 
+::: lean def:lcol-choosable
+:::
+
 Boyutu tam olarak $k$ olan listeleri test etmek yeterlidir. Daha uzun bir liste, boyutu $k$ olan bir liste içerir ve kısa listelerden bir boyama, uzun listelerden de bir boyamadır. Aynı nedenle $k$-seçilebilir bir çizge $(k+1)$-seçilebilirdir de.
 
 ::: definition def:lcol-choice-number (Seçim sayısı)
 Bir $G$ çizgesinin **seçim sayısı** (choice number) $\operatorname{ch}(G)$, $G$'nin $k$-seçilebilir olduğu en küçük $k$'dir.
+:::
+
+::: lean def:lcol-choice-number
 :::
 
 Bazı kitaplar $\operatorname{ch}(G)$ için liste kromatik sayısı der ve $\chi_\ell(G)$ yazar. Seçim sayısı vardır; bunu sıradaki sonucun üst sınırı gösterir. Bölüm 5'ten hatırlayın: boyama sayısı $\operatorname{col}(G)$, köşelerin öyle bir sıralaması olduğu en küçük $k$'dir ki bu sırada her köşenin kendinden önce gelen komşularının sayısı $k$'den azdır.
@@ -37,6 +46,9 @@ $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 
 $k = \operatorname{ch}(G)$ olsun. $L(v) = \{1, \dots, k\}$ listelerinin boyutu $k$'dir, bu yüzden $G$'nin bir $L$-boyaması vardır. Bu, $k$ renkli bir uygun boyamadır ve $\chi(G) \le k$ olur.
 
 $k = \operatorname{col}(G)$ olsun ve köşelerin, her köşenin kendinden önce $k$'den az komşusunun bulunduğu bir sıralamasını alın. $L$, boyutu $k$ olan listeler olsun. Köşeleri bu sırayla boyayın ve her köşeye, listesinden önceki hiçbir komşusunun kullanmadığı bir renk verin. Önceki komşular en çok $k - 1$ renk kullanır, bu yüzden böyle bir renk vardır. Sonuç bir $L$-boyamasıdır. Son olarak, $\operatorname{col}(G) \le \Delta(G) + 1$ her sıralama için geçerlidir.
+:::
+
+::: lean prop:lcol-choice-bounds
 :::
 
 Üst sınır, @thm:greedy-bound içindeki gibi açgözlü boyamadır; yalnızca $1, \dots, k$ renkleri yerine listeler kullanılır. Açgözlü yöntem, listelerin hangi renkleri içerdiğine bakmaz. Bu yüzden her ağaç 2-seçilebilirdir, çünkü boyama sayısı 2'dir. Her düzlemsel çizge de 6-seçilebilirdir, çünkü düzlemsel bir çizgenin her alt çizgesinin derecesi en çok 5 olan bir köşesi vardır.

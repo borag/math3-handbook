@@ -1,7 +1,7 @@
 ---
 title: Konform ve alan koruyan dönüşümler
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/05-ffm-conformal.md
-source_hash: "8a17cdd1"
+source_hash: "7ee26042"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Dünya'nın düz bir kâğıt üzerindeki haritası, Bölüm 7'nin ispatladığ�
 $V \subseteq S$ açık olsun. Bir $\boldsymbol{\varphi} \colon V \to \bar S$ yerel difeomorfizması, $V$ üzerinde
 $$ \langle d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}_1), \, d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}_2) \rangle = \lambda(\mathbf{p})^2 \, \langle \mathbf{w}_1, \mathbf{w}_2 \rangle $$ {#eq:ffm-conformal}
 eşitliğini her $\mathbf{p} \in V$ ve $\mathbf{w}_1, \mathbf{w}_2 \in T_{\mathbf{p}}S$ için sağlayan pürüzsüz bir $\lambda > 0$ fonksiyonu varsa **konform** (conformal) dönüşümdür. $\lambda(\mathbf{p})$ sayısı, $\mathbf{p}$ noktasındaki [ölçek çarpanı]{.idx}dır.
+:::
+
+::: lean def:ffm-conformal
 :::
 
 Konform bir dönüşüm her noktada bütün teğet vektörleri aynı $\lambda$ çarpanıyla uzatır. $\lambda^2$ çarpanı @eq:ffm-angle içinde sadeleşir, bu yüzden konform bir dönüşüm eğrilerin açılarını korur. Tersine, düzlemler arasında bütün açıları koruyan doğrusal bir dönüşüm, bir doğrusal izometrinin katıdır (@exr:ffm-angle-linear). Yani konform dönüşümler, açıları koruyan yerel difeomorfizmalardır. Yerel bir izometri, $\lambda = 1$ ile konformdur.
@@ -62,6 +65,9 @@ Mercator haritasında limandan hedefe bir doğru çizen ve bu doğrunun düşeyl
 
 ::: definition def:ffm-equiareal (Alan koruyan dönüşüm)
 $V \subseteq S$ açık olsun. Bir $\boldsymbol{\varphi} \colon V \to \bar S$ yerel difeomorfizması, $\boldsymbol{\varphi}$'nin birebir olduğu bir açık kümede bulunan ve @def:ffm-area içindeki gibi olan her $R$ bölgesi için $A(\boldsymbol{\varphi}(R)) = A(R)$ ise **alan koruyan** (equiareal) dönüşümdür.
+:::
+
+::: lean def:ffm-equiareal
 :::
 
 $\mathbf{x}$ ve $\bar{\mathbf{x}} = \boldsymbol{\varphi} \circ \mathbf{x}$ haritaları alınırsa, dönüşüm ancak ve ancak şu eşitlik sağlanırsa alan koruyandır:

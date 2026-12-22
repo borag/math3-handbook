@@ -1,7 +1,7 @@
 ---
 title: Paralel yüzeyler
 source: content/G3-curves-and-surfaces/06-gauss-curvature/06-gcv-parallel.md
-source_hash: "3ea39050"
+source_hash: "38f8a2a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir yüzeyin her noktasını normali boyunca aynı $t$ uzaklığı kadar kaydır
 
 ::: definition def:gcv-parallel-surface (Paralel yüzey)
 $S$, birim normali $\mathbf{N}$ olan yönlendirilmiş bir yüzey olsun ve $t$ bir sayı olsun. $\mathbf{p} + t\,\mathbf{N}(\mathbf{p})$, $\mathbf{p} \in S$ noktalarının $S^t$ kümesine, $S$'nin $t$ uzaklığındaki **paralel yüzey** (parallel surface) denir. $S$'nin bir $\mathbf{x}$ haritası $\mathbf{x}^t = \mathbf{x} + t\,\mathbf{N}$ dönüşümünü verir.
+:::
+
+::: lean def:gcv-parallel-surface
 :::
 
 ::: proposition prop:gcv-parallel (Paralel bir yüzeyin eğrilikleri)
@@ -26,6 +29,9 @@ $\mathbf{N}_u = -W\mathbf{x}_u$ olduğundan $\mathbf{x}^t_u = (I - tW)\,\mathbf{
 
 Bu çarpan pozitif olan yerlerde $\mathbf{x}^t_u$ ve $\mathbf{x}^t_v$, $T_{\mathbf{p}}S$ içinde yer alır ve vektörel çarpımları $\mathbf{N}$'nin pozitif bir katıdır. Bu yüzden $\mathbf{x}^t$'nin harita normali $\mathbf{N}$'dir. Türevi $\mathbf{N}_u = -W\mathbf{x}_u = -W(I - tW)^{-1}\mathbf{x}^t_u$'dur ve $v$ için de aynısı geçerlidir. Böylece $\mathbf{x}^t$'nin şekil operatörü $W(I - tW)^{-1}$'dir. $W$'nin bir asli doğrultusu olan $\mathbf{e}_i$, bu operatörün $k_i/(1 - tk_i)$ özdeğerine ait bir özvektörüdür. Buradan $K^t = k_1k_2/((1 - tk_1)(1 - tk_2))$ olur ve şu bulunur:
 $$ H^t = \frac{1}{2}\Big( \frac{k_1}{1 - tk_1} + \frac{k_2}{1 - tk_2} \Big) = \frac{k_1 + k_2 - 2tk_1k_2}{2(1 - tk_1)(1 - tk_2)} = \frac{H - Kt}{1 - 2Ht + Kt^2} . $$
+:::
+
+::: lean prop:gcv-parallel
 :::
 
 Dışa doğru normali olan $r$ yarıçaplı küre için $k_i = -1/r$ olur ve paralel yüzeyin $k_i/(1 - tk_i)$ değeri $-1/(r + t)$'dir. Bu yüzey, $r + t$ yarıçaplı küredir.

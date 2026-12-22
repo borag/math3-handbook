@@ -1,7 +1,7 @@
 ---
 title: Morera teoremi ve limitler
 source: content/N5-complex-analysis/04-integral-formula/04-cif-morera.md
-source_hash: "755dc9f6"
+source_hash: "32e5785a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $U$ açık ve $f \colon U \to \mathbb{C}$ sürekli olsun. $U$ içindeki her kapa
 
 ::: proof
 Holomorflik her noktadaki bir özelliktir, bu yüzden bunu $U$ içindeki her $D$ diski üzerinde ispatlamak yeterlidir. Bir disk merkezine göre yıldız biçimlidir, bu yüzden @cor:cint-primitive-star gereğince $f$ fonksiyonunun $D$ üzerinde $F' = f$ olacak şekilde bir ilkeli $F$ vardır. O zaman $F$, $D$ üzerinde holomorftur ve @cor:cif-smooth gereğince türevi $f$ de holomorftur.
+:::
+
+::: lean thm:cif-morera
 :::
 
 Bu, **Morera teoremi**dir (Morera's theorem). Goursat teoremiyle birlikte şunu söyler: sürekli bir fonksiyon, ancak ve ancak küçük üçgenler üzerindeki integralleri sıfırsa holomorftur. Karmaşık türevlenebilirlikten farklı olarak bu koşul integraller hakkındadır ve integraller limit altında iyi davranır.
@@ -36,6 +39,9 @@ Geometrik serinin $1 + x + \dots + x^{n-1}$ kısmi toplamının $x \in [0, 1)$ i
 $U \subseteq \mathbb{C}$ açık olsun ve $f_n$ ile $f$, $U$ üzerinde fonksiyonlar olsun. $(f_n)$ dizisi $U$ içindeki her kompakt $K$ kümesi üzerinde $f$'ye düzgün yakınsıyorsa (@def:nsp-uniform-convergence), dizinin $U$ üzerinde $f$'ye yerel düzgün yakınsadığı söylenir; bu yakınsama türüne **yerel düzgün yakınsaklık** (locally uniform convergence) denir. Bir serinin kısmi toplamları yerel düzgün yakınsıyorsa seri yerel düzgün yakınsar.
 :::
 
+::: lean def:cif-locally-uniform
+:::
+
 Her nokta çevresindeki bir kapalı disk üzerinde düzgün yakınsaklığı denetlemek yeterlidir. $U$ içindeki kompakt bir $K$ kümesi, noktaları çevresindeki, kapanışları $U$ içinde kalan ve üzerlerinde dizinin düzgün yakınsadığı açık disklerle örtülür. Bunlardan sonlu tanesi $K$'yı örter ve sonlu sayıda küme üzerinde düzgün yakınsaklık, bunların birleşimi üzerinde düzgün yakınsaklıktır.
 
 ::: theorem thm:cif-weierstrass (Limitler üzerine Weierstrass teoremi)
@@ -52,6 +58,9 @@ $$ |f_n'(z) - f'(z)| \le \frac{\varepsilon_n}{\rho} \to 0 . $$
 Böylece $\bar D(a, \rho)$ üzerinde $f_n' \to f'$ düzgün yakınsar, dolayısıyla $U$ üzerinde yerel düzgün yakınsar. Bunu $f_n$ yerine $f_n'$ için uygulayın ve $k$ üzerinden tümevarım kullanın.
 :::
 
+::: lean thm:cif-weierstrass
+:::
+
 Teoremin gerçek doğruda bir benzeri yoktur. N3'teki Weierstrass teoremine (@thm:sw-weierstrass) göre $[-1, 1]$ üzerinde $|x|$ fonksiyonu polinomların düzgün limitidir ve $0$'da türevi yoktur. Gerçek türevlenebilir fonksiyonların düzgün limitleri hiçbir yerde türevlenemez olabilir. Holomorf fonksiyonlarda ise limit bütün yapıyı korur.
 
 ::: corollary cor:cif-series (Holomorf fonksiyonların serileri)
@@ -60,6 +69,9 @@ $f_n$ fonksiyonları $U$ üzerinde holomorf olsun ve $U$ içindeki her noktanın
 
 ::: proof
 M-testi gereğince seri böyle her disk üzerinde düzgün yakınsar, dolayısıyla yerel düzgün yakınsar. @thm:cif-weierstrass teoremini kısmi toplamlara uygulayın.
+:::
+
+::: lean cor:cif-series
 :::
 
 ::: example ex:cif-zeta (Zeta fonksiyonu)

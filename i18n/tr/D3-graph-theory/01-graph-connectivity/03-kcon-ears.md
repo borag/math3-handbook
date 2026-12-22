@@ -1,7 +1,7 @@
 ---
 title: 2-bağlantılı çizgeler ve kulaklar
 source: content/D3-graph-theory/01-graph-connectivity/03-kcon-ears.md
-source_hash: "25b26d5d"
+source_hash: "95a4bb24"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Whitney 2-bağlantılı çizgeleri iki biçimde betimledi: köşe çiftlerinden 
 
 ::: definition def:kcon-ear-decomposition (Kulak ayrışımı)
 Uçları $H$'nin birbirinden farklı iki köşesi olan ve öteki köşeleri ile ayrıtları $H$'de bulunmayan bir $G$ yoluna, $G$'nin $H$ alt çizgesi için bir [kulak]{.idx} denir. $G$'nin **kulak ayrışımı** (ear decomposition), $P_0$'ın bir döngü olduğu, $i \ge 1$ için her $P_i$'nin $P_0 \cup \dots \cup P_{i-1}$ alt çizgesinin bir kulağı olduğu ve $P_0 \cup \dots \cup P_k = G$ olan bir $P_0, P_1, \dots, P_k$ dizisidir.
+:::
+
+::: lean def:kcon-ear-decomposition
 :::
 
 Bir kulak, $H$'nin iki köşesi arasındaki tek bir ayrıt da olabilir. $H$'de tek bir köşesi olan ve $H$'de hiç ayrıtı bulunmayan bir $G$ döngüsüne $H$ için bir [kapalı kulak]{.idx} denir. Bir [kapalı kulak ayrışımı]{.idx}, $P_0$'dan sonra kulaklara ve kapalı kulaklara izin verir.

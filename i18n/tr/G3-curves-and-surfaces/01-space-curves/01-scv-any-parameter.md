@@ -1,7 +1,7 @@
 ---
 title: Herhangi bir parametrede eğrilik ve burulma
 source: content/G3-curves-and-surfaces/01-space-curves/01-scv-any-parameter.md
-source_hash: "786bfada"
+source_hash: "16739c05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \boldsymbol{\gamma}'' = v'\mathbf{T} + v\mathbf{T}' = v'\mathbf{T} + v^2\kapp
 Böylece $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = vv'\,\mathbf{T} \times \mathbf{T} + v^3\kappa\,\mathbf{T} \times \mathbf{N} = v^3\kappa\mathbf{B}$ olur, çünkü $\mathbf{T} \times \mathbf{T} = \mathbf{0}$. Bu vektör ancak ve ancak $\kappa = 0$ ise $\mathbf{0}$'dır. Aksi halde uzunluğu $v^3\kappa$, yönü $\mathbf{B}$'dir. Bu, $\kappa$'yı, $\mathbf{B}$'yi ve $\mathbf{N} = \mathbf{B} \times \mathbf{T}$'yi verir, çünkü $\mathbf{T}, \mathbf{N}, \mathbf{B}$ pozitif yönlü bir ortonormal tabandır. Bir kez daha türev alır ve yine @eq:scv-frenet-t eşitliğini kullanırız:
 $$ \boldsymbol{\gamma}''' = (v'' - v^3\kappa^2)\mathbf{T} + \big(v v'\kappa + (v^2\kappa)'\big)\mathbf{N} + v^3\kappa\tau\,\mathbf{B} . $$
 Sütunları $\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}'''$ olan determinant, $(\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'') \cdot \boldsymbol{\gamma}'''$ karma çarpımıdır (@prop:triple-product). $\boldsymbol{\gamma}'''$'nün yalnızca $\mathbf{B}$ bileşeni katkı verir ve çarpım $v^3\kappa \cdot v^3\kappa\tau = v^6\kappa^2\tau$ olur. $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = v^6\kappa^2$ ile bölmek $\tau$'yu verir.
+:::
+
+::: lean thm:scv-any-parameter
 :::
 
 İspat, formüllerin biçimini de açıklar. Hız vektörü $\mathbf{T}$ yönündedir. $\boldsymbol{\gamma}''$ ivmesinin teğetsel bir parçası vardır: $v'\mathbf{T}$. Bu parça yalnızca hızı değiştirir. Normal parçası $v^2\kappa\mathbf{N}$'dir. Bu, yarıçapı $1/\kappa$ olan bir virajı $v$ hızıyla alan bir arabanın merkezcil ivmesidir. $\boldsymbol{\gamma}'$ ve $\boldsymbol{\gamma}''$'nün düzlemi, eğrinin büküldüğü düzlemdir ve bu düzlemden yalnızca üçüncü türev çıkabilir.
@@ -63,6 +66,9 @@ Girdi: $\mathbf{d}_1 = \boldsymbol{\gamma}'(t)$, $\mathbf{d}_2 = \boldsymbol{\ga
 1. $v = \lVert \mathbf{d}_1 \rVert$ ve $\mathbf{c} = \mathbf{d}_1 \times \mathbf{d}_2$ olsun. $v \le \varepsilon$ ya da $\lVert \mathbf{c} \rVert \le \varepsilon v^2$ ise durun: çatı $t$ noktasında tanımlı değildir.
 2. $\mathbf{T} = \mathbf{d}_1/v$, $\mathbf{B} = \mathbf{c}/\lVert \mathbf{c} \rVert$ ve $\mathbf{N} = \mathbf{B} \times \mathbf{T}$ olsun.
 3. $\kappa = \lVert \mathbf{c} \rVert/v^3$ ve $\tau = (\mathbf{c} \cdot \mathbf{d}_3)/\lVert \mathbf{c} \rVert^2$ olsun; $\mathbf{T}, \mathbf{N}, \mathbf{B}, \kappa, \tau$ değerlerini döndürün.
+:::
+
+::: lean alg:scv-frame
 :::
 
 ```go file=examples/G3/frenet/frenet.go region=frame

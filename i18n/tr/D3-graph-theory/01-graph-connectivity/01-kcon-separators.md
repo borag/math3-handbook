@@ -1,7 +1,7 @@
 ---
 title: Ayırıcı kümeler ve bağlantılılık
 source: content/D3-graph-theory/01-graph-connectivity/01-kcon-separators.md
-source_hash: "c2e0d7f7"
+source_hash: "1ddcf916"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ $G$ çizgesinde her iki köşe bir yürüyüşle birleştirilebiliyorsa $G$ [[co
 $G - S$ çizgesinin birden fazla [[connected-component|bileşeni]] varsa $S \subseteq V(G)$ kümesine $G$'nin bir **ayırıcı küme** (separating set) denir. $S$'nin dışındaki $x$ ve $y$ köşeleri için, $x$ ve $y$ $G - S$'nin farklı bileşenlerinde bulunuyorsa $S$, $x$'i $y$'den [ayırır]{.idx}.
 :::
 
+::: lean def:kcon-separating-set
+:::
+
 $x$'i $y$'den ayıran bir küme, $x$'ten $y$'ye giden her yolu keser ve bunun tersi de doğrudur. $x$ ve $y$ komşuysa, diğer köşelerden oluşan hiçbir küme onları ayıramaz. @fig:kcon-opening içinde $\{d\}$ kümesi $a$'yı $e$'den, $\{a, c\}$ kümesi $b$'yi $d$'den ayırır.
 
 ::: definition def:kcon-connectivity (Bağlantılılık)
 $G - S$ bağlantısız olacak ya da yalnızca bir köşesi kalacak biçimdeki $S \subseteq V(G)$ kümelerinin en küçük boyutuna $G$ çizgesinin **bağlantılılık** (connectivity) sayısı denir ve bu sayı $\kappa(G)$ ile gösterilir.
 :::
 
+::: lean def:kcon-connectivity
+:::
+
 İkinci seçenek tam çizgeler için vardır. Hiçbir köşe kümesi $K_n$'yi bağlantısız yapmaz, çünkü $K_n - S$ yine bir tam çizgedir ve $n - 1$ köşe çıkınca $K_n$ tek köşeye iner. Bu yüzden $\kappa(K_n) = n - 1$ olur. Diğer her $G$ çizgesinde komşu olmayan iki köşe $x, y$ vardır ve $V(G) \setminus \{x, y\}$ onları ayırır. Böylece $\kappa(G) \le n - 2$ olur ve $\kappa(G)$, bir ayırıcı kümenin en küçük boyutudur.
 
 ::: definition def:kcon-k-connected (k-bağlantılı çizge)
 $G$ çizgesinin $k$'den fazla köşesi varsa ve $k$'den az köşeli her $S$ kümesi için $G - S$ bağlantılıysa $G$'ye bir **k-bağlantılı çizge** (k-connected graph) denir.
+:::
+
+::: lean def:kcon-k-connected
 :::
 
 Yani $G$ ancak ve ancak $\kappa(G) \ge k$ ise $k$-bağlantılıdır ve $\kappa(G)$, $G$'nin $k$-bağlantılı olduğu en büyük $k$'dir. Bir çizge, en az üç köşesi varsa ve çıkarılınca onu bağlantısız yapan bir köşesi yoksa 2-bağlantılıdır.
@@ -34,6 +43,9 @@ Kasabalar gibi yollar da kapanabilir. $\varnothing \ne X \ne V(G)$ olan bir $X$ 
 
 ::: definition def:kcon-edge-connectivity (Ayrıt bağlantılılığı)
 En az iki köşesi olan bir $G$ çizgesinin **ayrıt bağlantılılığı** (edge connectivity) $\kappa'(G)$, $G - F$ bağlantısız olacak biçimdeki $F$ ayrıt kümelerinin en küçük boyutudur. Bir çizge, en az iki köşesi varsa ve $k$'den az ayrıtlı her $F$ kümesi için $G - F$ bağlantılıysa bu çizgeye **k-ayrıt-bağlantılı çizge** (k-edge-connected graph) denir.
+:::
+
+::: lean def:kcon-edge-connectivity
 :::
 
 $G$'yi bağlantısız yapan en küçük $F$ kümesi bir ayrıt kesimidir: $X$, $G - F$'nin bir bileşeninin köşe kümesiyse $[X, \overline{X}] \subseteq F$ olur ve $F$'nin seçiminden dolayı eşitlik sağlanır. [[bridge|Köprü]], boyutu 1 olan bir ayrıt kesimidir. Bu yüzden en az iki köşeli bağlantılı bir çizge ancak ve ancak köprüsü yoksa 2-ayrıt-bağlantılıdır.
@@ -51,6 +63,9 @@ $$ \kappa(G) \le \kappa'(G) \le \delta(G) . $$ {#eq:kcon-whitney}
 İkinci eşitsizlik yukarıda gösterildi. Birincisi için $[X, \overline{X}]$, boyutu $k = \kappa'(G)$ olan bir ayrıt kesimi olsun. $X$'in her köşesi $\overline{X}$'in her köşesine komşuysa $a = \lvert X \rvert$ için $k = a(n - a)$ olur ve $a(n - a) - (n - 1) = (a - 1)(n - a - 1) \ge 0$ bulunur. Böylece $k \ge n - 1 \ge \kappa(G)$ olur.
 
 Aksi durumda, komşu olmayan $x \in X$ ve $y \in \overline{X}$ vardır. Kesimin her ayrıtı için bir köşe alarak bir $S$ kümesi kuralım. $x$'teki bir ayrıt için onun $\overline{X}$'teki ucunu, diğer her ayrıt için onun $X$'teki ucunu alın. Bu durumda $\lvert S \rvert \le k$ olur. $xy$ bir ayrıt olmadığı için ne $x$ ne de $y$, $S$'nin içindedir. $x$'ten $y$'ye giden bir yol kesimi $u \in X$ olan bir $uv$ ayrıtıyla geçer ve $u \ne x$ ise $u \in S$, $u = x$ ise $v \in S$ olur. Böylece $S$, $x$'i $y$'den ayırır ve $\kappa(G) \le \lvert S \rvert \le k$ olur.
+:::
+
+::: lean thm:kcon-whitney-inequality
 :::
 
 İki eşitsizlik de kesin olabilir. @fig:kcon-whitney-strict içindeki çizgede $v$ köşesi tek başına bir ayırıcı kümedir, yani $\kappa = 1$ olur. Her ayrıt kesiminin en az iki ayrıtı vardır, yani $\kappa' = 2$ ve $\delta = 3$ olur.

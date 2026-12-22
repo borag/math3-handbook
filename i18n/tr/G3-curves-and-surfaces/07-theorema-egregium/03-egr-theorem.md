@@ -1,7 +1,7 @@
 ---
 title: Theorema Egregium
 source: content/G3-curves-and-surfaces/07-theorema-egregium/03-egr-theorem.md
-source_hash: "878127b9"
+source_hash: "dee701ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ $$ K = -\frac{1}{2EG} \left[ E_{vv} + G_{uu} - \frac{E_v^2}{2E} - \frac{E_vG_v}{
 Öbür tarafta $W = \sqrt{EG}$ olsun. O zaman $W_v/W = \frac12(E_v/E + G_v/G)$ olur, dolayısıyla $(E_v/W)_v = \frac1W\big(E_{vv} - \frac{E_v^2}{2E} - \frac{E_vG_v}{2G}\big)$. Aynı biçimde $(G_u/W)_u = \frac1W\big(G_{uu} - \frac{E_uG_u}{2E} - \frac{G_u^2}{2G}\big)$ olur. Bunların toplamının $-1/(2W)$ ile çarpımı, yukarıdaki köşeli parantezin $-1/(2EG)$ ile çarpımıdır.
 :::
 
+::: lean thm:egr-orthogonal
+:::
+
 ::: theorem thm:egr-isothermal (İzotermal koordinatlarda K)
 $E = G = \lambda$ ve $F = 0$ ise
 $$ K = -\frac{\Delta (\log\lambda)}{2\lambda} , \qquad \Delta = \frac{\partial^2}{\partial u^2} + \frac{\partial^2}{\partial v^2} . $$ {#eq:egr-isothermal}
@@ -66,6 +69,9 @@ $$ K = -\frac{\Delta (\log\lambda)}{2\lambda} , \qquad \Delta = \frac{\partial^2
 
 ::: proof
 Burada $\sqrt{EG} = \lambda$, $E_v/\lambda = (\log\lambda)_v$ ve $G_u/\lambda = (\log\lambda)_u$ olur. Böylece @eq:egr-orthogonal, $K = -\frac{1}{2\lambda}\big( (\log\lambda)_{vv} + (\log\lambda)_{uu} \big)$ olur.
+:::
+
+::: lean thm:egr-isothermal
 :::
 
 @thm:ffm-isothermal-existence ile her noktanın izotermal koordinatlı bir haritası vardır, bu yüzden [[laplacian|Laplace operatörü]] formülü her yüzeyde uygulanır. Özellikle, bir izotermal haritada bir noktada ancak ve ancak $\Delta(\log\lambda) = 0$ ise $K = 0$ olur. Yani bunlar arasındaki düz metrikler [[harmonic-function|harmonik fonksiyonlar]]dan gelir.
@@ -86,6 +92,9 @@ Girdi: $U$ üzerinde $E$, $F$, $G$ fonksiyonları, bir $(u, v)$ noktası ve bir 
 1. $E$, $F$, $G$ fonksiyonlarını $i, j \in \{ -1, 0, 1 \}$ olmak üzere dokuz $(u + ih, v + jh)$ noktasında hesaplayın.
 2. Birinci türevleri merkezî farklarla, $E_{vv}$, $G_{uu}$ ve $F_{uv}$ türevlerini ise $(a_{+} - 2a_0 + a_{-})/h^2$ ve $(a_{++} - a_{+-} - a_{-+} + a_{--})/(4h^2)$ ikinci farklarıyla hesaplayın.
 3. @eq:egr-brioschi değerini döndürün.
+:::
+
+::: lean alg:egr-brioschi
 :::
 
 ```go file=examples/G3/surface/intrinsic.go region=brioschi

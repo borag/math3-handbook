@@ -1,7 +1,7 @@
 ---
 title: Kısmi sıralı kümeler
 source: content/D2-combinatorics/09-mobius-inversion/01-mob-posets.md
-source_hash: "6d6658ac"
+source_hash: "14f12a3f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ Bir $P$ kısmi sıralı kümesinin sıralamasını, F1'in $s \preceq t$ yazdığ
 Bir $P$ kısmi sıralı kümesindeki **zincir** (chain), her iki elemanı karşılaştırılabilir olan bir $C \subseteq P$ alt kümesidir: $s \le t$ ya da $t \le s$. $k + 1$ elemanlı sonlu bir zincirin uzunluğu $k$'dir. Bir zincire $P$'nin başka hiçbir elemanı, sonuç hâlâ zincir kalacak biçimde eklenemiyorsa zincir maksimaldir.
 :::
 
+::: lean def:mob-chain
+:::
+
 ::: definition def:mob-antichain (Antizincir)
 Bir $P$ kısmi sıralı kümesindeki **antizincir** (antichain), farklı hiçbir iki elemanı karşılaştırılabilir olmayan bir $A \subseteq P$ alt kümesidir.
+:::
+
+::: lean def:mob-antichain
 :::
 
 Sonlu bir zinciri $u_0 < u_1 < \dots < u_k$ diye yazarız. Uzunluğu elemanları değil adımları sayar. Bir zincir ile bir antizincir en çok bir elemanda kesişir, çünkü ikisinde de bulunan iki eleman hem karşılaştırılabilir hem de karşılaştırılamaz olurdu. @fig:mob-chains, 36'nın bölenlerindeki bir zinciri ve bir antizinciri gösteriyor.
@@ -38,8 +44,14 @@ $[n]$'nin alt kümelerinin en büyük antizincirinin büyüklüğü $\binom{n}{\
 $P$ bir kısmi sıralı küme olsun ve $P$'de $s \le t$ olsun. $s \le u \le t$ koşulunu sağlayan $u \in P$ elemanlarının $P$'nin sıralamasıyla birlikte oluşturduğu kümeye **aralık** (interval) denir ve bu küme $[s, t]$ ile gösterilir.
 :::
 
+::: lean def:mob-interval
+:::
+
 ::: definition def:mob-locally-finite (Yerel sonlu kısmi sıralı küme)
 Her aralığı sonlu bir küme olan kısmi sıralı kümeye **yerel sonlu** (locally finite) denir.
+:::
+
+::: lean def:mob-locally-finite
 :::
 
 Bir aralık uç noktalarını içerir ve $[s, s] = \{s\}$ olur. Her $[s, t]$ aralığı, en küçük elemanı $s$ ve en büyük elemanı $t$ olan bir kısmi sıralı kümedir. Her sonlu kısmi sıralı küme yerel sonludur; aşağıdaki üç sonsuz kısmi sıralı küme de öyledir.
@@ -56,6 +68,9 @@ $[n]$'nin alt kümeleri, $k$ büyüklüğündeki kümelerden oluşan düzeylere 
 
 ::: definition def:mob-graded (Dereceli kısmi sıralı küme)
 En küçük elemanı $\hat{0}$ olan sonlu bir $P$ kısmi sıralı kümesinin her maksimal zincirinin uzunluğu $n$ ise $P$, $n$ rankında **dereceli**dir (graded). Rank fonksiyonu $\rho$, her $t \in P$ için $[\hat{0}, t]$ aralığının bir maksimal zincirinin uzunluğunu verir.
+:::
+
+::: lean def:mob-graded
 :::
 
 Rank fonksiyonu iyi tanımlıdır. $t \in P$ olsun ve $u \ge t$ elemanlarının bir $D$ maksimal zincirini sabitleyin. $[\hat{0}, t]$'nin bir maksimal zincirini $D$ izlerse bu, $P$'nin bir maksimal zinciri olur. Bu yüzden uzunluğu $n$ eksi $D$'nin uzunluğudur ve bu, $[\hat{0}, t]$'nin her zinciri için aynıdır. Aynı akıl yürütme, $t$, $s$'yi her örttüğünde $\rho(t) = \rho(s) + 1$ olduğunu ve $\rho(\hat{0}) = 0$ olduğunu verir. Böylece bir elemanın rankını Hasse diyagramında, yukarı çıkan herhangi bir yol boyunca $\hat{0}$'ın kaç adım üstünde olduğu olarak okursunuz.

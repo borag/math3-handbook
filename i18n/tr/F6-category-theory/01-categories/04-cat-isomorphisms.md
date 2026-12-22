@@ -1,7 +1,7 @@
 ---
 title: Izomorfizmalar ve grupoitler
 source: content/F6-category-theory/01-categories/04-cat-isomorphisms.md
-source_hash: "b7bcc609"
+source_hash: "c24b22d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:cat-isomorphism (İzomorfizma)
 $\mathcal{C}$ bir kategori olsun. $g \circ f = 1_X$ ve $f \circ g = 1_Y$ olacak biçimde bir $g \colon Y \to X$ morfizması varsa $f \colon X \to Y$ morfizmasına *izomorfizma* denir. Böyle bir $g$, $f$'nin *tersidir*. Aralarında bir $X \to Y$ izomorfizması bulunan iki $X$ ve $Y$ nesnesine, yani bir **kategoride izomorfizma** ile birbirine bağlanan nesnelere, izomorf nesneler (isomorphic objects) denir ve $X \cong Y$ yazarız.
+:::
+
+::: lean def:cat-isomorphism
 :::
 
 İki denklem, bir üçgen çiftinin değişmeli olduğunu söyler: biri $X$'te, biri $Y$'de. İkisine de ihtiyaç vardır. $\mathsf{Set}$ içinde $f \colon \{0\} \to \{0, 1\}$ içerme dönüşümü ile $g \colon \{0, 1\} \to \{0\}$ sabit dönüşümü $g \circ f = 1_{\{0\}}$ eşitliğini sağlar, ama $f \circ g$ birim değildir.
@@ -25,6 +28,9 @@ $g$ ve $g'$, $f$'nin tersleri olsun. O zaman
 $$ g = g \circ 1_Y = g \circ (f \circ g') = (g \circ f) \circ g' = 1_X \circ g' = g' . $$
 :::
 
+::: lean prop:cat-inverse-unique
+:::
+
 İspat yalnızca aksiyomları kullanır, bu yüzden her kategoride geçerlidir. A3'teki, bir grup elemanının tek bir tersi olduğunu gösteren ispat, $\mathsf{B}G$ durumudur. Aynı türden bir hesap bileşkeler için kuralları verir.
 
 ::: proposition prop:cat-iso-compose (İzomorfizmaların bileşkeleri)
@@ -35,6 +41,9 @@ $f \colon X \to Y$ ve $g \colon Y \to Z$ izomorfizma olsun. O zaman $1_X$ bir iz
 Birim kendi tersidir, çünkü $1_X \circ 1_X = 1_X$. $f^{-1}$ için denklemler, $f$ için denklemlerin öbür yönden okunmasıdır. Bileşke için,
 $$ (f^{-1} \circ g^{-1}) \circ (g \circ f) = f^{-1} \circ (g^{-1} \circ g) \circ f = f^{-1} \circ f = 1_X , $$
 ve aynı biçimde $(g \circ f) \circ (f^{-1} \circ g^{-1}) = 1_Z$.
+:::
+
+::: lean prop:cat-iso-compose
 :::
 
 ## Önceki kitapların kategorilerinde izomorfizmalar
@@ -63,12 +72,18 @@ Bir ön sıralamanın kategorisinde ancak ve ancak $x \le y$ ve $y \le x$ ise $x
 $x \le y$ ve $y \le x$ ise iki okun bileşkeleri $x \to x$ ve $y \to y$ okları olur. İnce bir kategoride bunlar birimdir, dolayısıyla oklar birbirinin tersidir. Tersine, bir $x \to y$ izomorfizması ve tersi $x \le y$ ile $y \le x$ sonucunu verir. Bir kısmi sıralamada bu iki bağıntı ters simetri ile $x = y$ verir ve $x \to x$ yönündeki tek ok $1_x$'tir.
 :::
 
+::: lean prop:cat-poset-iso
+:::
+
 Böylece $12$'nin bölenlerinde tek izomorfizmalar $6$ birimdir. `TestDivisorsOf12` testi bunu `fincat` paketinin `Inverse` fonksiyonuyla kontrol eder. Bu fonksiyon ters yöndeki hom-kümesinde, @def:cat-isomorphism içindeki iki denklemi de sağlayan bir morfizma arar. $\mathbb{Z}$ üzerindeki bölünebilirlik ön sıralamasında $n$ ve $-n$ nesneleri izomorf nesnelerdir ve eşit değildir.
 
 ## Grupoitler
 
 ::: definition def:cat-groupoid (Grupoit)
 Her morfizmasının bir izomorfizma olduğu kategoriye **grupoit** (groupoid) denir.
+:::
+
+::: lean def:cat-groupoid
 :::
 
 ::: example ex:cat-groupoids (Grupoitler)

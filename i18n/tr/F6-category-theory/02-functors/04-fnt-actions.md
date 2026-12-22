@@ -1,7 +1,7 @@
 ---
 title: Grup etkileri funktör olarak
 source: content/F6-category-theory/02-functors/04-fnt-actions.md
-source_hash: "3ebbeb10"
+source_hash: "6ba79b4c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $G$ bir grup olsun. Bir $F \colon \mathsf{B}G \to \mathsf{Set}$ funktörü, $G$'
 
 ::: proof
 Bir funktörün yasaları $F(1) = 1_X$ ve $F(gh) = F(g) \circ F(h)$ eşitlikleridir. Bunlar $x$ üzerine uygulandığında $1 \cdot x = x$ ve $(gh) \cdot x = g \cdot (h \cdot x)$ olur. Bunlar bir etkinin iki aksiyomudur. Her $F(g)$ birebir örtendir ve tersi $F(g^{-1})$'dir. Bunu @prop:fnt-preserves-iso verir.
+:::
+
+::: lean prop:fnt-actions
 :::
 
 @fig:fnt-action, $S_3$'ün $\{1, 2, 3\}$ üzerindeki etkisini bu biçimde çiziyor. Funktör tek nesneyi üç noktalı kümeye, her elemanı da kendisi olan permütasyona gönderir.

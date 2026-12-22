@@ -1,7 +1,7 @@
 ---
 title: Permütasyon grupları
 source: content/D2-combinatorics/10-polya/01-pol-groups.md
-source_hash: "d638a6dc"
+source_hash: "3184d60c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ D1'de olduğu gibi, sonlu bir $X$ kümesinin [[permutation|permütasyonu]] bir $
 
 ::: definition def:pol-permutation-group (Permütasyon grubu)
 Sonlu bir $X$ kümesi üzerinde bir **permütasyon grubu** (permutation group), $X$'in permütasyonlarından oluşan ve her $g, h \in G$ için $g h \in G$ ve $g^{-1} \in G$ koşullarını sağlayan boş olmayan bir $G$ kümesidir.
+:::
+
+::: lean def:pol-permutation-group
 :::
 
 $g \in G$ ise $e = g g^{-1} \in G$ olur. Yani her permütasyon grubu birim permütasyonu içerir. Elemanlarının sayısı olan $\lvert G \rvert$ sayısı grubun mertebesidir. Dört örnek bölüm boyunca sürer.
@@ -54,6 +57,9 @@ $$ \lvert G \cdot y \rvert \cdot \lvert G_y \rvert = \lvert G \rvert . $$
 $g \cdot y = y$ ve $h \cdot y = y$ ise $(g h) \cdot y = g \cdot y = y$ ve $g^{-1} \cdot y = g^{-1} \cdot (g \cdot y) = y$ olur. Yani $G_y$ çarpım ve ters altında kapalıdır ve $e$'yi içerir.
 
 $G$'nin elemanlarını, yörüngenin $g \cdot y$ noktasına göre sınıflara ayırın. Yörüngede $z = g_0 \cdot y$ noktasını sabitleyin. $g \cdot y = z$ ise $(g_0^{-1} g) \cdot y = g_0^{-1} \cdot z = y$ olur. Yani $g_0^{-1} g \in G_y$ ve bir $h \in G_y$ için $g = g_0 h$ olur. Tersine, her $h \in G_y$ için $(g_0 h) \cdot y = g_0 \cdot y = z$ olur. $h \mapsto g_0 h$ dönüşümü birebir olduğundan, $G$'nin tam $\lvert G_y \rvert$ elemanı $y$'yi $z$'ye götürür. Yörüngenin $\lvert G \cdot y \rvert$ noktasının her biri bu kadar eleman alır ve $G$'nin her elemanı $y$'yi bu noktalardan birine götürür.
+:::
+
+::: lean thm:pol-orbit-stabilizer
 :::
 
 Teorem, bir küpün dönmeler grubunun mertebesini bulur. Bir dönme üst yüzü 6 yüzün her birine götürebilir, bu yüzden üst yüzün yörüngesinin 6 elemanı vardır. Üst yüzü yerinde tutan bir dönme alt yüzü de yerinde tutar, yani küpü düşey eksen etrafında $0$, $90$, $180$ ya da $270$ derece çevirir. Üst yüzün sabitleyeninin 4 elemanı vardır ve grubun $6 \cdot 4 = 24$ elemanı vardır.

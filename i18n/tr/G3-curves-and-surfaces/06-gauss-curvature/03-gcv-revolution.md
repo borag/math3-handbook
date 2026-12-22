@@ -1,7 +1,7 @@
 ---
 title: Dönel yüzeyler
 source: content/G3-curves-and-surfaces/06-gauss-curvature/03-gcv-revolution.md
-source_hash: "136a021d"
+source_hash: "1f1609ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Solda: yay uzunluğuyla verilen $\varphi(s) = 1.2 + 0.5\sin s$, $-\pi \le s \le 
 @def:ffm-area içindeki gibi, $R = \mathbf{x}(Q)$ bir haritada yer alan bir bölge olsun. Bu bölge için şu integrale **toplam eğrilik** (total curvature) denir:
 $$ \iint_R K \, dA = \iint_Q K\,\sqrt{EG - F^2} \, du \, dv . $$
 Tek bir haritanın içinde kalmayan bir bölgeyi ve kompakt bir yüzeyi, eğriler boyunca, her biri bir haritanın içinde kalan parçalara keseriz ve parçaların integrallerini toplarız.
+:::
+
+::: lean def:gcv-total-curvature
 :::
 
 İntegrali alınan ifade, $K$ ile @eq:ffm-area içindeki alan elemanının çarpımıdır, bu yüzden toplam eğrilik, alanda olduğu gibi, haritaya ya da kesime bağlı değildir. @prop:gcv-revolution içindeki yüzey için $a \le v \le b$ aralığında alan elemanı $\varphi\,du\,dv$'dir ve

@@ -1,7 +1,7 @@
 ---
 title: Örüntüler
 source: content/D2-combinatorics/03-permutation-statistics/06-pst-patterns.md
-source_hash: "43b38758"
+source_hash: "df748644"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $41532$ permütasyonunun 2, 3 ve 4 yerlerinde, göreli sırası küçük, büyü
 
 ::: definition def:pst-pattern (Örüntü)
 $p \in S_k$ ve $w \in S_n$ olsun. Her $a, b \in [k]$ için ancak ve ancak $p_a < p_b$ ise $w_{i_a} < w_{i_b}$ olacak biçimde $i_1 < i_2 < \dots < i_k$ yerleri varsa $w$, $p$ örüntüsünü içerir. Aksi hâlde $w$, $p$ örüntüsünden **kaçınır** (avoids). $p$ örüntüsünden kaçınan $w \in S_n$ permütasyonlarının kümesini $\operatorname{Av}_n(p)$ ile gösteririz.
+:::
+
+::: lean def:pst-pattern
 :::
 
 Yani $w$'nin bazı $k$ elemanı, @ex:pst-records örneğindeki anlamda standartlaştırılınca $p$ oluyorsa $w$, $p$ örüntüsünü içerir. Her $w$, $1$ örüntüsünü içerir ve $w$, $21$ örüntüsünden ancak birim permütasyonsa kaçınır. `examples/D2/permstat` içindeki `Contains(w, p)` fonksiyonu içermeyi arama yaparak test eder.

@@ -1,7 +1,7 @@
 ---
 title: Catalan nesneleri ve devir lemması
 source: content/D2-combinatorics/01-involutions/06-invol-catalan.md
-source_hash: "024e70fa"
+source_hash: "7de2f2d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ D1, Catalan sayılarını dört ailede buldu: ikili ağaçlar, Dyck yolları, pa
 $U$ ve $D$ harflerinden oluşan, her harften $n$ tane içeren ve her önekinde $U$ harfi sayısı $D$ harfi sayısından az olmayan bir kelimeye $n$ yarı uzunluklu bir **Dyck yolu** (Dyck path) denir. Düzlemde bir yol olarak bu kelime, $(0, 0)$ noktasından $(2n, 0)$ noktasına $U = (1, 1)$ ve $D = (1, -1)$ adımlarını kullanır ve yatay eksenin altına hiç inmez.
 :::
 
+::: lean def:invol-dyck-path
+:::
+
 Bu, @sec:catalan-numbers kısmındaki tanımdır. $2n$ uzunluğu için “$n$ yarı uzunluğu” deriz, böylece indeks $C_n$ ile uyuşur. @prop:gf-dyck-count gereğince $n$ yarı uzunluklu $C_n$ tane Dyck yolu vardır.
 
 ::: definition def:invol-plane-tree (Düzlem ağacı)
 Her köşenin çocuklarının soldan sağa bir sıraya konduğu bir [[rooted-tree|köklü ağaç]]a **düzlem ağacı** (plane tree) denir. Denk olarak, bir düzlem ağacı bir kök ile düzlem ağaçlarından oluşan sonlu bir $(T_1, \dots, T_k)$ listesidir, $k \ge 0$; bu ağaçlar sırayla kökün çocuklarının alt ağaçlarıdır.
 :::
 
+::: lean def:invol-plane-tree
+:::
+
 D1 bu ağaçlara sıralı ağaçlar demişti. Düzlem ağacı bir ikili ağaç değildir. Bir düzlem ağacında bir köşenin istediği sayıda çocuğu olabilir ve tek çocuk ne sol ne de sağ çocuktur. Ayrıtsız bir, tek ayrıtlı bir, iki ayrıtlı iki (bir yol ve iki çocuklu bir kök) ve üç ayrıtlı beş düzlem ağacı vardır.
 
 ::: definition def:invol-noncrossing-partition (Kesişmeyen bölüntü)
 $[n]$ kümesinin bloklara bir bölüntüsünde $a$ ve $c$ bir blokta, $b$ ve $d$ başka bir blokta olacak biçimde $a < b < c < d$ sayıları yoksa bu bölüntüye **kesişmeyen bölüntü** (noncrossing partition) denir.
+:::
+
+::: lean def:invol-noncrossing-partition
 :::
 
 $1, \dots, n$ noktalarını bir çember üzerine sırayla koyun ve her bloğu, noktalarının oluşturduğu çokgen olarak çizin. O zaman bölüntü ancak ve ancak bu çokgenlerden hiçbir ikisi kesişmiyorsa kesişmeyendir. $[4]$ kümesinin 15 bölüntüsünden yalnızca $\{1, 3\}, \{2, 4\}$ kesişendir ve @fig:invol-noncrossing içindeki resim diğer 14 bölüntüyü gösterir. Kesişmeyen bölüntüleri bir aile olarak ilk kez Kreweras [@kreweras1972] inceledi.
@@ -59,6 +68,9 @@ Madde 4'teki dönüşüm. $1, \dots, i$ elemanları, en küçük elemanı en ço
 Dolayısıyla şu okuma dönüşümü tersine çevirir. Açık blokların ve her birinde kalan yerin bir yığınını tutun. $i$. $D$ harfinde, hemen öncesindeki $U$ harflerinin sayısı $b$ olsun. $b > 0$ ise $i$, $b$ elemanlı yeni bir blok açar ve bu blok $b > 1$ ise yığının tepesine konur. $b = 0$ ise $i$, yığının tepesindeki bloğa katılır ve blok dolunca yığından çıkar. Önek koşulu, gerektiğinde yığının boş olmamasını sağlar. Okuma $i$'yi yalnızca tepedeki bloğa koyar, bu yüzden kesişme oluşturmaz. Gerçekten, $a, i \in B$ ve $a', d \in B'$ olmak üzere $a < a' < i < d$ olsaydı, $i$ geldiğinde $d$ hâlâ eksik olduğundan $B'$ yığında $B$'nin üstünde olurdu. Böylece her Dyck yolu tek bir kesişmeyen bölüntüden gelir.
 
 Artık dört ailenin hepsi Dyck yollarının büyüklüğündedir ve bu büyüklük @prop:gf-dyck-count gereğince $C_n$ olur.
+:::
+
+::: lean thm:invol-catalan-bijections
 :::
 
 @fig:invol-plane-tree-dyck içindeki resim, beş ayrıtlı bir ağaç için madde 1'deki dönüşümü gösterir. Her ayrıt eşlenmiş bir harf çifti verir: kendi $U$ harfi ve aynı yüksekliğe geri dönen $D$ harfi.
@@ -133,6 +145,9 @@ $$ C_n = \frac{1}{2n + 1} \binom{2n + 1}{n} = \frac{1}{n + 1} \binom{2n}{n} . $$
 $W$, $n + 1$ tane $U = +1$ ve $n$ tane $D = -1$ harfi içeren kelimelerin kümesi olsun. Böylece $\lvert W \rvert = \binom{2n+1}{n}$ olur ve her kelimenin toplamı 1'dir. $w \in W$, $0 \le r \le 2n$ ve $w$'nin $r$ kadar döndürmesi iyi olacak biçimdeki $(w, r)$ çiftlerini sayın. $k = 1$ için devir lemması gereğince her $w$ için böyle tek bir $r$ vardır, yani $\binom{2n+1}{n}$ çift vardır. Öte yandan, iyi bir $g$ kelimesi, $r$'nin $2n + 1$ değerinin her biri için tek bir kelimenin, yani $g$'nin $2n + 1 - r$ kadar döndürmesinin, $r$ kadar döndürmesidir. Dolayısıyla iyi kelimelerin sayısı $\binom{2n+1}{n}/(2n + 1)$ olur.
 
 İyi bir kelime $U$ ile başlar ve geri kalanı en az 1 yüksekliğinde kalıp 1 yüksekliğinde biter. Yani iyi kelimeler, $P$ bir $n$ yarı uzunluklu Dyck yolu olmak üzere $UP$ kelimeleridir. Son olarak $\frac{1}{2n+1}\binom{2n+1}{n} = \frac{(2n)!}{n!\,(n+1)!} = \frac{1}{n+1}\binom{2n}{n}$ olur.
+:::
+
+::: lean cor:invol-catalan-third-proof
 :::
 
 $a$ tane $+1$ ve $b$ tane $-1$ harfiyle yapılan aynı sayım, D1'deki [[ballot-problem|oy sayımı teoremi]]ni yeniden verir.

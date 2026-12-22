@@ -1,7 +1,7 @@
 ---
 title: İnişler ve majör indeks
 source: content/D2-combinatorics/03-permutation-statistics/03-pst-major-index.md
-source_hash: "e4c9d623"
+source_hash: "fcc14139"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,15 @@ Bir iniş, permütasyonun aşağı indiği bir yerdir. İniş sayısının dağ�
 $w_i > w_{i+1}$ olan bir $i \in [n - 1]$ yerine $w \in S_n$ permütasyonunun bir **iniş**i (descent) denir. $\operatorname{Des}(w)$ [iniş kümesi]{.idx} inişlerin kümesidir ve $\operatorname{des}(w) = |\operatorname{Des}(w)|$ olur. $w_i < w_{i+1}$ olan bir $i \in [n - 1]$ yeri bir [çıkış]{.idx}tır.
 :::
 
+::: lean def:pst-descent
+:::
+
 ::: definition def:pst-major-index (Majör indeks)
 $w$ permütasyonunun inişlerinin toplamına $w$'nin **majör indeks**i (major index) denir:
 $$ \operatorname{maj}(w) = \sum_{i \in \operatorname{Des}(w)} i . $$
+:::
+
+::: lean def:pst-major-index
 :::
 
 $w$ permütasyonunu, @fig:pst-major-index içindeki resimdeki gibi $(i, w_i)$ noktalarından geçen bir yol olarak çizin. İnişler inen adımlardır ve majör indeks onların yerlerini toplar. $w = 25317846$ için iniş kümesi $\{2, 3, 6\}$ olur, yani $\operatorname{des}(w) = 3$ ve $\operatorname{maj}(w) = 11$ bulunur. Burada $\operatorname{inv}(w) = 9$ olduğundan iki istatistik $w$ üzerinde farklıdır.
@@ -51,6 +57,9 @@ $n = 3$ ve $d = 1$ olan $v = 21$ için boşluklar $213$ (artış 0), $321$ (art�
 
 ::: definition def:pst-mahonian (Mahonian istatistik)
 Her $n$ için $S_n$ üzerinde $\operatorname{inv}$ ile aynı dağılımlı olan bir permütasyon istatistiğine **Mahonian istatistik** (Mahonian statistic) denir.
+:::
+
+::: lean def:pst-mahonian
 :::
 
 ::: corollary cor:pst-mahonian (Mahonian sayıları)

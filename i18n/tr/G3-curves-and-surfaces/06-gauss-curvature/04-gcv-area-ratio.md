@@ -1,7 +1,7 @@
 ---
 title: Gauss'un tanımı
 source: content/G3-curves-and-surfaces/06-gauss-curvature/04-gcv-area-ratio.md
-source_hash: "eb35fac8"
+source_hash: "12e36e32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Harita normaliyle alınan bir haritada $\mathbf{N}_u \times \mathbf{N}_v = K\,\m
 
 ::: proof
 $L$, $T_{\mathbf{p}}S$ düzleminin doğrusal bir dönüşümü olsun ve $\mathbf{e}_1$, $\mathbf{e}_2$ ortonormal tabanında matrisi $(l_{ij})$ olsun. O zaman $L\mathbf{e}_1 \times L\mathbf{e}_2 = (l_{11}l_{22} - l_{21}l_{12})\,\mathbf{e}_1 \times \mathbf{e}_2 = \det L\;\mathbf{e}_1 \times \mathbf{e}_2$. $L\mathbf{a} \times L\mathbf{b} = \det L\;\mathbf{a} \times \mathbf{b}$ eşitliğinin iki tarafı da $\mathbf{a}$, $\mathbf{b}$ bakımından çift doğrusal ve alternedir, bu yüzden bütün $\mathbf{a}, \mathbf{b} \in T_{\mathbf{p}}S$ için geçerlidir. Bunu $L = -W$, $\mathbf{a} = \mathbf{x}_u$ ve $\mathbf{b} = \mathbf{x}_v$ ile uygulayın. O zaman $L\mathbf{x}_u = \mathbf{N}_u$, $L\mathbf{x}_v = \mathbf{N}_v$ olur ve $2 \times 2$ bir matris için $\det(-W) = \det W = K$ olur.
+:::
+
+::: lean lem:gcv-normal-cross
 :::
 
 $S^2$ birim küresinin $\mathbf{y}$ noktasındaki dış normali $\mathbf{y}$'dir, dolayısıyla $\mathbf{N}(\mathbf{p})$ noktasındaki normali $\mathbf{N}(\mathbf{p})$'dir. Lemma gereğince $\langle \mathbf{N}_u \times \mathbf{N}_v, \mathbf{N} \rangle = K\,\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$. Yani $K > 0$ olan yerde Gauss dönüşümü yönlendirmeyi korur, $K < 0$ olan yerde ise tersine çevirir.

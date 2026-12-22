@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/02-lgv/exercises.md
-source_hash: "ddd795f3"
+source_hash: "5ca69fe3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $A_i = (-2i, 0)$ kaynaklarıyla ve $B_j = (2j + 2, 0)$ hedefleriyle $\det(C_{i+j
 
 ::: exercise exr:lgv-other-involution {level=3 lean=true}
 @thm:lgv-lemma teoremini başka bir involüsyonla ispatlayın. Bir topolojik sıra sabitleyin. İki yolun kesiştiği bir ailede $v$, bu sırada iki ya da daha fazla yol üzerinde bulunan ilk köşe olsun. $i < j$, $v$ köşesinden geçen yolların en küçük iki indisi olsun ve $P_i$ ile $P_j$'nin kuyruklarını $v$ köşesinde değiştirin. Bu dönüşümün ağırlığı koruyan ve işareti ters çeviren bir involüsyon olduğunu gösterin.
+:::
+
+::: lean exr:lgv-other-involution
 :::
 
 ::: exercise exr:lgv-macmahon-two {level=3 compute=true}

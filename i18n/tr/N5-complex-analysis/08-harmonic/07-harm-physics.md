@@ -1,7 +1,7 @@
 ---
 title: Düzlemde fizik
 source: content/N5-complex-analysis/08-harmonic/07-harm-physics.md
-source_hash: "260edf12"
+source_hash: "1bde637d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Harmonik fonksiyonlar denge durumlarını anlatır. Bu kısım düzlemde üç mo
 
 ::: definition def:harm-complex-potential (Karmaşık potansiyel)
 $\varphi$, bir $U$ bölgesinde harmonik olsun ve $\psi$, $\varphi$'nin bir harmonik eşleniği olsun. $\Phi = \varphi + i\psi$ holomorf fonksiyonuna, hız alanı $\nabla \varphi$ olan akışın **karmaşık potansiyel** (complex potential) denir. $\varphi$ fonksiyonu hız potansiyeli, $\psi$ ise akım fonksiyonudur.
+:::
+
+::: lean def:harm-complex-potential
 :::
 
 Karmaşık sayı olarak hız $v = \varphi_x + i\varphi_y$'dir. Cauchy-Riemann denklemleri $\Phi' = \varphi_x + i\psi_x = \varphi_x - i\varphi_y$ verir. Bu yüzden

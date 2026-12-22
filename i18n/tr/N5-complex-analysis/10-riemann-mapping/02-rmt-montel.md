@@ -1,7 +1,7 @@
 ---
 title: Montel teoremi
 source: content/N5-complex-analysis/10-riemann-mapping/02-rmt-montel.md
-source_hash: "56f9f666"
+source_hash: "a4069a95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $\mathbb{C}$ içinde her sınırlı dizinin yakınsak bir alt dizisi vardır. $C
 $U$ açık olsun. $U$ üzerindeki fonksiyonlardan oluşan bir $\mathcal{F}$ ailesi, her kompakt $K \subseteq U$ için, her $f \in \mathcal{F}$ ve her $z \in K$ için $|f(z)| \le M_K$ olacak şekilde bir $M_K$ sayısı varsa **yerel sınırlı aile** (locally bounded family) olarak adlandırılır.
 :::
 
+::: lean def:rmt-locally-bounded
+:::
+
 Her noktanın yakınında bir sınır istemek de aynı şeydir: her $a \in U$ için, $\mathcal{F}$ ailesinin bütün üyelerinin ortak bir sayıyla sınırlı olduğu bir $D(a, r)$ diski vardır. Gerçekten de kompakt bir küme, bu tür sonlu sayıda diskle örtülür. Bütün $U$ üzerinde ortak bir sayıyla sınırlı olan bir aile bir **yerel sınırlı aile**dir, ama bunun tersi geçerli değildir. $\mathbb{D}$ üzerindeki $\{ n z^n : n \ge 1 \}$ ailesi $\bar D(0, r)$ üzerinde $\max_n n r^n$ ile sınırlıdır ve $\mathbb{D}$ üzerinde sınırlı değildir.
 
 ::: definition def:rmt-normal-family (Normal aile)
 Bir $\mathcal{F} \subseteq H(U)$ ailesinin her dizisinin $U$ üzerinde yerel düzgün yakınsayan bir alt dizisi varsa, $\mathcal{F}$ bir **normal aile**dir (normal family).
+:::
+
+::: lean def:rmt-normal-family
 :::
 
 Limitin $\mathcal{F}$ içinde olması gerekmez, ama @thm:cif-weierstrass gereğince $H(U)$ içindedir. Metrik uzaylar diliyle, $\mathcal{F}$ ancak ve ancak $H(U)$ içindeki kapanışı kompakt ise normaldir. Bazı kitaplar yerel düzgün olarak $\infty$'a ıraksayan alt dizilere de izin verir. Biz vermiyoruz.
@@ -52,6 +58,9 @@ Yerel sınırlı bir $\mathcal{F} \subseteq H(U)$ ailesi normaldir. Yakınsak di
 $(f_k)$, $\mathcal{F}$ içinde bir dizi olsun ve $(K_n)$, $U$'nun bir tükenişi olsun. Kompakt $K_1$ kümesi üzerinde $f_k$ fonksiyonları ortak bir sayıyla sınırlıdır ve @prop:rmt-equicontinuous gereğince eş süreklidir. Bu durumda $K_1$ üzerindeki $\operatorname{Re} f_k$ gerçek kısımları $C(K_1)$ içinde sınırlı ve eş sürekli bir aile oluşturur. Bu yüzden Arzelà-Ascoli teoremi (@thm:asc-arzela-ascoli) gereğince bunların bir alt dizisi $K_1$ üzerinde düzgün yakınsar. Teoremi bu alt dizinin sanal kısımlarına yeniden uygulayın. Sonuçta $(f_k)$ dizisinin, $K_1$ üzerinde düzgün yakınsayan bir $(f_{1, k})$ alt dizisi elde edilir.
 
 Aynı yolla $(f_{1, k})$ dizisinin, $K_2$ üzerinde düzgün yakınsayan bir $(f_{2, k})$ alt dizisi vardır ve böyle sürer. $g_k = f_{k, k}$ köşegen dizisi $(f_k)$ dizisinin bir alt dizisidir ve @prop:asc-diagonal içindeki gibi, $n$ indisinden itibaren $(f_{n, k})$ dizisinin bir alt dizisidir. Böylece $(g_k)$ her $K_n$ üzerinde düzgün yakınsar. $U$'nun her kompakt alt kümesi bir $K_n$ içinde yer alır, bu yüzden $(g_k)$ yerel düzgün yakınsar. Limiti @thm:cif-weierstrass gereğince holomorftur.
+:::
+
+::: lean thm:rmt-montel
 :::
 
 @thm:rmt-montel ile verilen teoreme **Montel teoremi** (Montel's theorem) denir. Bir sınır bilindiğinde kompaktlığı kendiliğinden verir. Dönüşüm teoremindeki sınırlar diskten gelir: $\mathbb{D}$ içine giden dönüşümlerden oluşan bir aile $1$ ile sınırlıdır. Bunun tersi de geçerlidir: normal bir aile yerel sınırlıdır (@exr:rmt-montel-converse). Yani $H(U)$ içinde bir kümenin kapanışı ancak ve ancak küme yerel sınırlı ise kompakttır; tıpkı $\mathbb{C}^n$ içinde bir kümenin kapanışının ancak ve ancak küme sınırlı ise kompakt olması gibi.

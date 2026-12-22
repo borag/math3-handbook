@@ -1,7 +1,7 @@
 ---
 title: Fonksiyonel denklem
 source: content/N5-complex-analysis/12-gamma-zeta/07-gz-functional-equation.md
-source_hash: "2a02d451"
+source_hash: "851aeff3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,11 +15,17 @@ $t > 0$ için **teta fonksiyonu** (theta function) şöyle tanımlanır:
 $$ \theta(t) = \sum_{n = -\infty}^{\infty} e^{-\pi n^2 t} = 1 + 2 \sum_{n = 1}^{\infty} e^{-\pi n^2 t} . $$ {#eq:gz-theta}
 :::
 
+::: lean def:gz-theta
+:::
+
 Seri hızlı yakınsar ve aynı seri, $\operatorname{Re} t > 0$ yarı düzleminde $t$'nin holomorf bir fonksiyonunu tanımlar. Jacobi bunu $\tau = it$ değişkeniyle, $\operatorname{Im} \tau > 0$ için $\sum e^{\pi i n^2 \tau}$ biçiminde yazdı. $t \to \infty$ iken $\theta(t) \to 1$ olur. $t \to 0^+$ iken $\theta(t)$ büyür ve bir sonraki sonuç nasıl büyüdüğünü söyler.
 
 ::: proposition prop:gz-theta (Teta fonksiyonunun dönüşümü)
 Her $t > 0$ için şu eşitlik geçerlidir:
 $$ \theta\Big( \frac1t \Big) = \sqrt t \, \theta(t) . $$ {#eq:gz-theta-transform}
+:::
+
+::: lean prop:gz-theta
 :::
 
 İspat, Fourier analizinin N8'de ispatlanan Poisson toplam formülünü ve $e^{-\pi x^2}$ Gauss fonksiyonunun kendi Fourier dönüşümü olduğu gerçeğini kullanır. İkinci gerçek bir kontur integralidir ve ayrıntılar @exr:gz-theta-proof alıştırmasında veriliyor. @fig:gz-theta içindeki resim bu özdeşliği gösteriyor.
@@ -53,6 +59,9 @@ Sonra, @cor:gz-gamma-no-zeros gereğince $1/\Gamma$ bir tam fonksiyondur, bu yü
 @eq:gz-asymmetric için @eq:gz-functional-equation denklemini $\zeta(1 - s) = \pi^{1/2 - s} \, \Gamma(\frac s2) \, \zeta(s) / \Gamma(\frac{1 - s}{2})$ biçiminde yazın. $z = \frac{1 - s}{2}$ noktasında @eq:gz-reflection yansıma formülü $1/\Gamma(\frac{1 - s}{2}) = \Gamma(\frac{1 + s}{2}) \cos(\frac{\pi s}{2}) / \pi$ verir. Sonra $z = \frac s2$ noktasında @thm:gz-duplication, $\Gamma(\frac s2) \Gamma(\frac{s + 1}{2}) = 2^{1 - s} \sqrt\pi \, \Gamma(s)$ verir ve çarpanlar birleşerek @eq:gz-asymmetric denklemini oluşturur.
 :::
 
+::: lean thm:gz-functional-equation
+:::
+
 ## Tam sayılardaki değerler
 
 $s = 0$ noktasında $\Lambda(s) \sim -\frac1s$ ve $\Gamma(\frac s2) \sim \frac2s$ olur, bu yüzden $\zeta(0) = -\frac12$ bulunur. $k \ge 1$ için $s = -2k$ noktasında $1/\Gamma(\frac s2)$ fonksiyonunun basit bir sıfırı vardır ve $\Lambda(-2k) = \Lambda(1 + 2k)$ sonludur ve sıfır değildir. Bu yüzden $\zeta$ fonksiyonunun $-2, -4, -6$ noktalarında ve bütün negatif çift tam sayılarda basit sıfırları vardır. Bunlar aşikâr sıfırlardır. @fig:gz-zeta-real içindeki resim bunları gösteriyor.
@@ -74,6 +83,9 @@ $$ \zeta(-n) = (-1)^n \, \frac{B_{n + 1}}{n + 1} . $$
 
 ::: proof
 $n = 0$ için iki taraf da $-\frac12$ olur. $n \ge 2$ çift ise iki taraf da $0$ olur, çünkü @prop:laur-bernoulli gereğince $B_{n + 1} = 0$ olur. $n = 2k - 1$ tek ise @eq:gz-asymmetric denkleminde $s = 2k$ yazın. $\cos \pi k = (-1)^k$ ve $\Gamma(2k) = (2k - 1)!$ olduğundan @eq:gz-zeta-even, $\zeta(1 - 2k) = -\frac{B_{2k}}{2k}$ verir.
+:::
+
+::: lean prop:gz-zeta-bernoulli
 :::
 
 ## Diğer sıfırlar nerede yer alır

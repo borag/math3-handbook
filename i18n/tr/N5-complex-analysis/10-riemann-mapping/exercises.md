@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/10-riemann-mapping/exercises.md
-source_hash: "9b32eeba"
+source_hash: "c8e19462"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,4 +86,7 @@ $U$, bir Jordan eğrisi $J$'nin içi olsun ve $g \colon \mathbb{D} \to U$ konfor
 
 ::: exercise exr:rmt-lean {level=2 lean=true}
 Montel teoreminde kullanılan Arzelà-Ascoli teoreminin biçimini Lean ile Mathlib kullanarak ispatlayın. Kompakt bir uzay üzerinde, değerleri $\mathbb{C}$ içinde olan sınırlı sürekli fonksiyonlardan oluşan bir küme, her noktada $R$ ile sınırlı ve eş sürekli olsun. Kapanışının kompakt olduğunu gösterin. `BoundedContinuousFunction.arzela_ascoli` kullanın. Sonra, bir açık küme üzerindeki holomorf fonksiyonların yerel düzgün limitinin holomorf olduğunu `TendstoLocallyUniformlyOn.differentiableOn` ile gösterin.
+:::
+
+::: lean exr:rmt-lean
 :::

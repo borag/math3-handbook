@@ -1,7 +1,7 @@
 ---
 title: Eyer noktası sınırı
 source: content/D2-combinatorics/11-coefficient-asymptotics/04-acf-saddle-bound.md
-source_hash: "31f90b3c"
+source_hash: "ccb9333f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ a_n \le \frac{A(r)}{r^n} . $$ {#eq:acf-saddle-bound}
 
 ::: proof
 $A(r)$ serisinin bütün terimleri negatif değildir, bu yüzden terimlerden biri toplamdan büyük olamaz: $a_n r^n \le A(r)$.
+:::
+
+::: lean thm:acf-saddle-bound
 :::
 
 Sınır her $r$ için geçerlidir. En iyi sınır, $A(r)/r^n$ ifadesini ya da onun logaritması olan $\log A(r) - n \log r$ ifadesini en küçük yapar. Minimumda türev 0'dır ve bu şu denklemi verir:

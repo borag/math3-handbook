@@ -1,7 +1,7 @@
 ---
 title: Etiketli ağaçlar ve dönüşümler
 source: content/D2-combinatorics/08-labelled-structures/05-lbl-trees.md
-source_hash: "7d0db0fd"
+source_hash: "d91181f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Doğrudan bir eşleme, kök olarak yeni bir $n + 1$ köşesi ekler ve onu orman�
 $[n]$ kümesinin bir dönüşümü, bir $f \colon [n] \to [n]$ fonksiyonudur. Her $i$ için $i$'den $f(i)$'ye bir yay olan, $[n]$ üzerindeki yönlü çizgeye $f$'nin **fonksiyon çizgesi** (functional graph) denir. Bir $k \ge 1$ için $f^k(i) = i$ ise $i$ noktası devirlidir.
 :::
 
+::: lean def:lbl-mapping
+:::
+
 D1'deki fonksiyon sayımı gereğince $[n]$ kümesinin $n^n$ dönüşümü vardır. @fig:lbl-mapping, $[12]$ kümesinin bir dönüşümünün fonksiyon çizgesini çiziyor. Her köşeden tek bir yay çıkar. Bir $i$ noktasından başlayıp yayları izleyin: $i, f(i), f^2(i), \dots$ noktaları sonlu bir kümede yer alır, bu yüzden bunlardan ikisi eşittir ve o andan sonra yol bir devir üzerinde döner.
 
 ::: figure fig:lbl-mapping {fig=d2-lbl-mapping width=0.9}
@@ -60,6 +63,9 @@ $f$, $[n]$ kümesinin bir dönüşümü ve $Z$, onun devirli noktalarının küm
 $c \in Z$ için, $r(i) = c$ olan $i$ noktaları ve $i \ne c$ için $i$'den $f(i)$'ye giden yaylar, kökü $c$ olan bir ağaç oluşturur. Gerçekten, $i \ne c$ olan her böyle noktanın $c$'ye doğru tek bir yayı vardır ve $i$'den başlayan yol $c$'de biter. Böylece $f$, her devirli noktasının köklü bir ağaç taşıdığı bir devir kümesi, yani $f$'nin $Z$ üzerindeki devirlerini verir. Tersine, ağaçlardan oluşan devirlerin böyle bir kümesi $f$'yi geri verir: kök olmayan her noktayı ebeveynine, her kökü de kendi devri üzerindeki bir sonraki köke gönderin. Bu iki dönüşüm birbirinin tersidir. Yani $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$ ve seri $\exp \log \frac{1}{1 - T} = \frac{1}{1 - T}$'dir.
 
 Fonksiyon çizgesinin bir bileşeni, ağaçlardan oluşan tek bir devirdir. Yani bağlantılı dönüşümler $\operatorname{CYC}(\mathcal{T})$ sınıfını oluşturur ve serileri $\log \frac{1}{1 - T}$'dir.
+:::
+
+::: lean thm:lbl-mappings
 :::
 
 $n = 3$ için @eq:lbl-mappings eşitliği $3! \, [x^3] (T + T^2 + T^3) = 6 \bigl( \frac32 + 2 + 1 \bigr) = 27 = 3^3$ verir. $[n]$ kümesinin bağlantılı dönüşümlerinin sayısı $n \le 5$ için $1, 3, 17, 142, 1569$'dur. `examples/D2/labelled` içinde `Mappings` fonksiyonu $T$'yi $T \gets x \exp T$ yinelemesiyle, ardından $1/(1 - T)$ serisinin katsayılarını hesaplar. Test bunları $n \le 11$ için $n^n$ ile karşılaştırır.

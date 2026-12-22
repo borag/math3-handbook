@@ -1,7 +1,7 @@
 ---
 title: Riemann küresi
 source: content/N5-complex-analysis/01-holomorphic/04-hol-riemann-sphere.md
-source_hash: "d21f861b"
+source_hash: "516bc50f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $1/z$ fonksiyonu $0$ noktasında tanımlı değildir ve $z \to 0$ iken $|1/z|$ s
 
 ::: definition def:hol-extended-plane (Genişletilmiş düzlem)
 $\infty$ yeni bir nokta olmak üzere $\hat{\mathbb{C}} = \mathbb{C} \cup \{ \infty \}$ kümesine **genişletilmiş karmaşık düzlem** (extended complex plane) denir.
+:::
+
+::: lean def:hol-extended-plane
 :::
 
 Şu kuralları kullanırız: $z \in \mathbb{C}$ için $z + \infty = \infty$; $z \neq 0$ için $z \cdot \infty = \infty$ ve $z / 0 = \infty$; $z \in \mathbb{C}$ için $z / \infty = 0$. $\infty + \infty$, $0 \cdot \infty$, $0/0$ ve $\infty/\infty$ ifadeleri tanımsız kalır. Tek bir $\infty$ noktası vardır; bir $+\infty$ noktası ile bir $-\infty$ noktası yoktur: düzlemde her yön sonsuzdaki aynı noktaya gider.
@@ -30,12 +33,18 @@ $$ P(z) = \frac{1}{|z|^2 + 1} \big( 2x, \; 2y, \; |z|^2 - 1 \big) \qquad \text{�
 olan $P \colon \hat{\mathbb{C}} \to S$ dönüşümüne **stereografik izdüşüm** (stereographic projection) denir.
 :::
 
+::: lean def:hol-stereographic
+:::
+
 Formül, $N + t((x, y, 0) - N) = (tx, ty, 1 - t)$ doğrusundan gelir. Bu doğru, $t^2|z|^2 + (1 - t)^2 = 1$ olduğunda, yani $t = 0$ ve $t = 2/(|z|^2 + 1)$ için $S$ üzerindedir. $P$ dönüşümü, $\hat{\mathbb{C}}$'den $S$ üzerine birebir örtendir. Tersi $N$'yi $\infty$'a, $S$'nin $N$'den farklı bir $X$ noktasını
 $$ P^{-1}(X) = \frac{X_1 + i X_2}{1 - X_3} . $$ {#eq:hol-stereographic-inverse}
 noktasına gönderir. Birim çember sabit kalır, $\mathbb{D}$ diski $S$'nin alt yarısına gider ve $0$ güney kutbuna gider.
 
 ::: definition def:hol-riemann-sphere (Riemann küresi)
 $\chi(z, w) = |P(z) - P(w)|$ uzaklığıyla donatılmış $\hat{\mathbb{C}}$ genişletilmiş düzlemine **Riemann küresi** (Riemann sphere) denir. Bu uzaklık, görüntülerin $S$ üzerindeki Öklid uzaklığıdır. $\chi$ uzaklığına **kiriş uzaklığı** (chordal distance) denir.
+:::
+
+::: lean def:hol-riemann-sphere
 :::
 
 $P$ birebir olduğundan ve Öklid uzaklığı bir metrik olduğundan kiriş uzaklığı da bir metriktir. @eq:hol-stereographic ile yapılan bir hesap şunu verir:
@@ -48,6 +57,9 @@ $(\hat{\mathbb{C}}, \chi)$ metrik uzayı kompakttır.
 
 ::: proof
 Tanım gereği $P$, $(\hat{\mathbb{C}}, \chi)$ uzayından Öklid uzaklığına sahip $S$ üzerine bir [[isometry|izometridir]]. $S$ küresi $\mathbb{R}^3$ içinde kapalı ve sınırlıdır, bu yüzden Heine-Borel teoremine (@thm:cpt-heine-borel) göre kompakttır. İzometriler kompaktlığı korur.
+:::
+
+::: lean prop:hol-sphere-compact
 :::
 
 Böylece karmaşık sayıların her dizisinin, $\hat{\mathbb{C}}$ içinde bir karmaşık sayıya ya da $\infty$'a yakınsayan bir alt dizisi vardır. $z \to \infty$ iken $f(z) \to L$ limiti, $w \to 0$ iken $f(1/w) \to L$ demektir. $f(z) \to \infty$ ise $|f(z)| \to \infty$ demektir.

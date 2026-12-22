@@ -1,7 +1,7 @@
 ---
 title: Şekil operatöründen iki sayı
 source: content/G3-curves-and-surfaces/06-gauss-curvature/01-gcv-definitions.md
-source_hash: "f9601f09"
+source_hash: "083d9848"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ $S$, birim normal alanı $\mathbf{N}$ olan yönlendirilmiş bir regüler yüzey 
 $S$'nin $\mathbf{p}$ noktasındaki **Gauss eğriliği** (Gauss curvature) $K(\mathbf{p}) = \det W_{\mathbf{p}} = k_1 k_2$ sayısıdır.
 :::
 
+::: lean def:gcv-gauss-curvature
+:::
+
 ::: definition def:gcv-mean-curvature (Ortalama eğrilik)
 $S$'nin $\mathbf{p}$ noktasındaki **ortalama eğrilik** (mean curvature) $H(\mathbf{p}) = \frac{1}{2}\operatorname{tr} W_{\mathbf{p}} = \frac{1}{2}(k_1 + k_2)$ sayısıdır.
+:::
+
+::: lean def:gcv-mean-curvature
 :::
 
 Buna göre bir nokta, $K > 0$ ise eliptik, $K < 0$ ise hiperbolik, $K = 0$ ise parabolik ya da düzlemseldir (@def:gmap-point-types). $\mathbf{N}$ yerine $-\mathbf{N}$ aldığımızda şekil operatörü $-W_{\mathbf{p}}$ olur. $2 \times 2$ bir matrisin determinantı matris işaret değiştirdiğinde değişmez, iz ise değişir. Bu yüzden $K$ yönlendirmeye bağlı değildir ve yönlendirilmiş olsun ya da olmasın her regüler yüzeyde tanımlıdır. Ortalama eğrilik $\mathbf{N}$ ile birlikte işaret değiştirir ve normal seçmeden yalnızca $\lvert H \rvert$ tanımlıdır.
@@ -34,6 +40,9 @@ $$ K = \frac{eg - f^2}{EG - F^2} , \qquad H = \frac{eG - 2fF + gE}{2\,(EG - F^2)
 @thm:gmap-weingarten gereğince $W$'nin $\mathbf{x}_u$, $\mathbf{x}_v$ tabanındaki matrisi $M^{-1}B$'dir. Burada $M$, @eq:ffm-matrix ile, $B$ ise @eq:gmap-matrix ile verilir. $M^{-1}B$'nin determinantı $\det B/\det M = (eg - f^2)/(EG - F^2)$'dir. $M^{-1} = \frac{1}{EG - F^2}\begin{pmatrix} G & -F \\ -F & E \end{pmatrix}$ olduğundan $M^{-1}B$'nin köşegen elemanları $(Ge - Ff)/(EG - F^2)$ ve $(-Ff + Eg)/(EG - F^2)$'dir ve toplamları $H$ formülünün iki katıdır. Bu, @eq:gmap-det-trace eşitliğidir. Altı katsayı pürüzsüzdür ve $EG - F^2 > 0$'dır, bu yüzden $K$ ve $H$ pürüzsüzdür.
 :::
 
+::: lean thm:gcv-formulas
+:::
+
 Asli eğrilikler ikinci dereceden bir denklemin kökleridir, bu yüzden eşit oldukları yerlerde pürüzsüz olmaları gerekmez. Onları $K$ ve $H$'den geri bulabiliriz.
 
 ::: proposition prop:gcv-principal-from-kh (K ve H'den asli eğrilikler)
@@ -44,6 +53,9 @@ Dolayısıyla $k_1$ ve $k_2$, $S$ üzerinde sürekli fonksiyonlardır. $H^2 > K$
 
 ::: proof
 $W_{\mathbf{p}}$'nin [[characteristic-polynomial|karakteristik polinomu]] $\lambda^2 - (\operatorname{tr} W_{\mathbf{p}})\lambda + \det W_{\mathbf{p}} = \lambda^2 - 2H\lambda + K$'dir. Kökleri $k_1$ ve $k_2$'dir ve bunlar $H \pm \sqrt{H^2 - K}$'dir. Ayrıca $H^2 - K = \frac14 (k_1 + k_2)^2 - k_1k_2 = \frac14 (k_1 - k_2)^2 \ge 0$'dır ve bu ifade ancak ve ancak $k_1 = k_2$ ise, yani bir göbek noktasında $0$ olur (@def:gmap-umbilical). $H$ ve $K$ fonksiyonları @thm:gcv-formulas gereğince pürüzsüzdür, karekök $[0, \infty)$ üzerinde sürekli ve $(0, \infty)$ üzerinde pürüzsüzdür ve $H^2 > K$ kümesi açıktır.
+:::
+
+::: lean prop:gcv-principal-from-kh
 :::
 
 ::: example ex:gcv-basic (Beş yüzey)
@@ -66,6 +78,9 @@ Girdi: bir $\mathbf{x}$ haritası, bir $(u, v)$ noktası ve bir $h$ adımı.
 
 1. $E$, $F$, $G$ değerlerini @alg:ffm-coefficients ile, $e$, $f$, $g$ değerlerini @alg:gmap-principal ile hesaplayın.
 2. $K = (eg - f^2)/(EG - F^2)$ ve $H = (eG - 2fF + gE)/(2(EG - F^2))$ değerlerini döndürün.
+:::
+
+::: lean alg:gcv-curvatures
 :::
 
 ```go file=examples/G3/surface/curvature.go region=curvatures

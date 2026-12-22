@@ -1,7 +1,7 @@
 ---
 title: Sonlu cisim üzerindeki alt uzaylar
 source: content/D2-combinatorics/04-q-analogues/04-qan-subspaces.md
-source_hash: "9798a31a"
+source_hash: "84cf3ec5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ |\mathrm{GL}_n(\mathbb{F}_p)| = \prod_{i=0}^{n-1} (p^n - p^i) = p^{\binom{n}{
 Vektörleri birer birer seçin. $\mathbf{v}_1$ sıfırdan farklı herhangi bir vektör olabilir, yani $p^n - 1$ yolla seçilir. $\mathbf{v}_1, \dots, \mathbf{v}_i$ bağımsız olsun. Bunların germesi $i$ boyutludur, dolayısıyla @eq:qan-subspace-size gereğince $p^i$ vektör içerir. Dizi, $\mathbf{v}_{i+1}$ eklendikten sonra ancak ve ancak $\mathbf{v}_{i+1}$ germenin dışındaysa bağımsız kalır: dışarıdaysa @prop:add-vector kullanılır, içerideyse diğerlerinin bir bileşimidir. Yani önceki seçimler ne olursa olsun $\mathbf{v}_{i+1}$ için $p^n - p^i$ seçenek vardır. $i = 0, \dots, k - 1$ için seçenek sayılarını çarpın.
 
 Bir kare matris ancak ve ancak sütunları bir taban oluşturuyorsa tersinirdir. Bu yüzden tersinir matrisler, sütun sütun, sıralı tabanlarla eşleşir. @eq:qan-gl-order içindeki son biçim için $p^n - p^i = p^i (p - 1) [n - i]_p$ yazın ve $i$ üzerinden çarpın: $p^i$ çarpanları $p^{0 + 1 + \dots + (n - 1)}$ verir, $[n - i]_p$ çarpanları ise $[n]_p!$ verir.
+:::
+
+::: lean thm:qan-gl-order
 :::
 
 $n = 2$ için teorem $(p^2 - 1)(p^2 - p)$ tersinir matris verir. Bu sayı $p = 2$ için $6$, $p = 3$ için $48$'dir. Bir $F$ cismi üzerindeki tersinir $n \times n$ matrislerin kümesi, matris çarpımıyla birlikte A3'teki [genel doğrusal grup]{.idx} $\mathrm{GL}_n(F)$'dir.

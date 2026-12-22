@@ -1,7 +1,7 @@
 ---
 title: Euler yönlü çizgeleri ve de Bruijn dizileri
 source: content/D3-graph-theory/09-directed-graphs/06-dig-de-bruijn.md
-source_hash: "23215e9a"
+source_hash: "ea18e66b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısımda bir yönlü çizgede [ilmek]{.idx}ler, yani bir köşeden kendisine
 
 ::: definition def:dig-eulerian (Euler yönlü çizgesi)
 Bir $D$ yönlü çizgesinin [Euler devresi]{.idx}, $D$'nin her yayını yalnızca bir kez kullanan kapalı bir yönlü yürüyüştür. $D$'nin bir Euler devresi varsa $D$'ye bir **Euler yönlü çizgesi** (Eulerian directed graph) denir.
+:::
+
+::: lean def:dig-eulerian
 :::
 
 $D$'nin [altta yatan çizgesi]{.idx} yayların yönlerini unutur ve ilmekleri atar.
@@ -53,6 +56,9 @@ $0, 1, \dots, k - 1$ harflerinden oluşan $k \ge 2$ harflik bir alfabe ve $n \ge
 
 ::: definition def:dig-de-bruijn-graph (De Bruijn çizgesi ve de Bruijn dizisi)
 $k$ ve $n$ için bir **de Bruijn dizisi** (de Bruijn sequence), $k^n$ harfli devirli bir dizidir; uzunluğu $n$ olan her kelime, sonu dolanarak okunduğunda, ardışık $n$ harf olarak yalnızca bir kez görünür. $B(k, n)$ **de Bruijn çizgesi**nin (de Bruijn graph) köşeleri, uzunluğu $n - 1$ olan $k^{n-1}$ kelimedir. Uzunluğu $n$ olan her $a_1 a_2 \dots a_n$ kelimesi için, $a_1 \dots a_{n-1}$ köşesinden $a_2 \dots a_n$ köşesine giden bir yayı vardır.
+:::
+
+::: lean def:dig-de-bruijn-graph
 :::
 
 Yani bir yay, kuyruğunun ilk harfini atar ve sona bir harf ekler. Her köşenin çıkış derecesi $k$'dir, eklenen her harf için bir yay vardır. Giriş derecesi de $k$'dir, atılan her harf için bir yay vardır. Çizgenin $k^n$ yayı vardır, uzunluğu $n$ olan her kelime için bir tane. $0 \dots 0$ ve $(k-1) \dots (k-1)$ kelimelerinde ilmek vardır. @fig:dig-de-bruijn, $B(2, 3)$'ü gösteriyor.

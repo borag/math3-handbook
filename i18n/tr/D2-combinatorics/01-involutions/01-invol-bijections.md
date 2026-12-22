@@ -1,7 +1,7 @@
 ---
 title: Eşleme yoluyla ispatlara yeniden bakış
 source: content/D2-combinatorics/01-involutions/01-invol-bijections.md
-source_hash: "ee1455cb"
+source_hash: "261c846b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Bir üreteç fonksiyon, bütün bir sayı dizisini aynı anda kaydeder. Üreteç
 ::: definition def:invol-weighted-set (Ağırlıklı küme)
 Her $m$ için yalnızca sonlu sayıda $a \in A$ elemanının $w(a) = m$ sağladığı bir $w: A \to \{0, 1, 2, \dots\}$ fonksiyonuyla, yani [ağırlık]{.idx} ile birlikte verilen bir $A$ kümesine **ağırlıklı küme** (weighted set) denir. Bu kümenin [üreteç fonksiyon]{.idx}u şudur:
 $$ A(x) = \sum_{a \in A} x^{w(a)} = \sum_{m \ge 0} a_m x^m , \qquad a_m = \lvert \{ a \in A : w(a) = m \} \rvert . $$ {#eq:invol-weighted-gf}
+:::
+
+::: lean def:invol-weighted-set
 :::
 
 Bu koşul her $a_m$ katsayısını sonlu yapar, dolayısıyla $A(x)$, D1'deki anlamda bir [[formal-power-series|formal kuvvet serisi]] olur. İşte bildiğiniz üç ağırlıklı küme.

@@ -1,7 +1,7 @@
 ---
 title: İntegral formülü
 source: content/N5-complex-analysis/04-integral-formula/01-cif-formula.md
-source_hash: "2a6d0a03"
+source_hash: "1c2da256"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ g(\zeta) = \frac{f(\zeta) - f(z)}{\zeta - z} \quad (\zeta \neq z), \qquad g(z
 $g$ fonksiyonu @prop:hol-rules gereğince $D(a, R) \setminus \{z\}$ üzerinde holomorftur ve $f$ orada karmaşık türevlenebilir olduğu için $z$ noktasında süreklidir. @thm:cint-cauchy-disc, tek istisna noktası $p = z$ ile uygulanınca, $g$'nin $C(a, r)$ boyunca integrali $0$ olur. Dolayısıyla şunu buluruz:
 $$ \oint_{C(a, r)} \frac{f(\zeta)}{\zeta - z} \, d\zeta = f(z) \oint_{C(a, r)} \frac{d\zeta}{\zeta - z} = 2\pi i \, n\big(C(a, r), z\big) f(z) . $$
 $n(C(a, r), z)$ indisi, bağlantılı olan ve çemberi kesmeyen $D(a, r)$ diski üzerinde sabittir (@thm:cint-index-integer). Merkezde, @prop:cint-circle-powers gereğince $1$'dir. O hâlde $z$ noktasında da $1$'dir ve formül çıkar.
+:::
+
+::: lean thm:cif-integral-formula
 :::
 
 @eq:cif-formula formülüne **Cauchy integral formülü** (Cauchy's integral formula) denir. Bu, gerçek fonksiyonlarda karşılığı olmayan bir ifadedir. Bir aralıkta türevlenebilir bir fonksiyon iki uçtaki değerleriyle belirlenmez, ama bir diskte holomorf bir fonksiyon sınır çemberi üzerindeki değerleriyle belirlenir. Formülün çember üzerindeki değerlere verdiği ağırlıklar, @fig:cif-opening içindeki $1/|\zeta - z|$ modülleridir.
@@ -51,6 +54,9 @@ Aynısı $f$'nin gerçek kısmı $u$ ve sanal kısmı $v$ için de geçerlidir.
 
 ::: proof
 @eq:cif-formula formülünde $z = a$ koyun ve $d\zeta = i(\zeta - a) \, dt$ eşitliğini kullanın. Bir integralin gerçek ve sanal kısımları, gerçek ve sanal kısımların integralleridir.
+:::
+
+::: lean prop:cif-mean-value
 :::
 
 Demek ki bir çemberin merkezindeki değer, çember üzerindeki değerlerin ortalamasıdır. @fig:cif-mean-value, $e^z$ fonksiyonunun birim çember üzerindeki on iki değerini gösteriyor. Bunların ortalaması @eq:cif-mean-value için bir yamuk toplamıdır ve $e^0 = 1$ ile sekiz basamağa kadar uyuşur. Bu kadar az noktanın neden bu kadar çok basamak verdiğini @sec:cif-computing açıklar.

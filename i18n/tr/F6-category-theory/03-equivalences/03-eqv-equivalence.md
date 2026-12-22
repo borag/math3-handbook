@@ -1,7 +1,7 @@
 ---
 title: Denklikler
 source: content/F6-category-theory/03-equivalences/03-eqv-equivalence.md
-source_hash: "8169b5a9"
+source_hash: "deaba361"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kategorilerin izomorfizması $G \circ F = 1$ ve $F \circ G = 1$ eşitliklerini i
 $\mathcal{C}$ kategorisinden $\mathcal{D}$ kategorisine bir **kategorilerin denkliği** (equivalence of categories), bir $F \colon \mathcal{C} \to \mathcal{D}$ funktörü ile bir $G \colon \mathcal{D} \to \mathcal{C}$ funktöründen ve şu doğal izomorfizmalardan oluşur:
 $$ \eta \colon 1_{\mathcal{C}} \Rightarrow G \circ F , \qquad \varepsilon \colon F \circ G \Rightarrow 1_{\mathcal{D}} . $$
 O zaman $G$, $F$'nin ters denkliğidir. Böyle veriler varsa $\mathcal{C}$ ve $\mathcal{D}$ kategorileri denk kategorilerdir (equivalent categories) ve $\mathcal{C} \simeq \mathcal{D}$ yazarız.
+:::
+
+::: lean def:eqv-equivalence
 :::
 
 Yani $\mathcal{C}$'nin her $X$ nesnesi için bir $\eta_X \colon X \to G(F(X))$ izomorfizması vardır ve her $f \colon X \to X'$ morfizması için $G(F(f)) \circ \eta_X = \eta_{X'} \circ f$ karesi değişmelidir. Aynı biçimde, $\mathcal{D}$'nin her $Y$ nesnesi için $\varepsilon_Y \colon F(G(Y)) \to Y$ bir izomorfizmadır ve $Y$'ye göre doğaldır. Kategorilerin izomorfizması, $\eta$ ve $\varepsilon$'un birim olduğu bir denkliktir.
@@ -46,6 +49,9 @@ Sonlu boyutlu her $V$ uzayının sıralı bir $b^V = (b_1, \dots, b_n)$ tabanın
 $K^n$ uzaylarının tabanları standart olanlardır, bu yüzden $G(M(A)) = A$ ve $G \circ M = 1$ olur. Sonra $M(G(V)) = K^n$ olur, burada $n = \dim V$. $\varepsilon_V \colon K^n \to V$, bir izomorfizma olan $x \mapsto x_1 b^V_1 + \dots + x_n b^V_n$ dönüşümü olsun. Matrisi $A = G(T)$ olan bir $T \colon V \to W$ için hem $\varepsilon_W \circ M(A)$ hem de $T \circ \varepsilon_V$ dönüşümleri $e_j$ standart vektörünü $T(b^V_j) = \sum_i A_{ij} b^W_i$ vektörüne gönderir. Bu yüzden eşittirler, $\varepsilon$ doğaldır ve $M \circ G \Rightarrow 1$ doğal izomorfizmasıdır.
 :::
 
+::: lean thm:eqv-mat-vect
+:::
+
 İspat, sonlu boyutlu bütün uzayların tabanını aynı anda seçer. Bu uzaylar bir öz sınıf oluşturur, dolayısıyla bu, ZFC'nin sağlamadığı, bir sınıf üzerinde yapılan bir seçimdir. Kategoriler üzerine yazılan çoğu kitabın yaptığı gibi bu kitap da buna izin verir. Bir yol, global seçim aksiyomudur. Bir başka yol, sınıfın küme olduğu ve olağan seçim aksiyomunun geçerli olduğu bir $U$ evreninde çalışmaktır (@sec:cat-size). Uygulamada seçim bilinen seçimdir: bir doğrusal dönüşümle hesap yapmak için tabanlar seçin ve matrisle çalışın.
 
 ## Ön sıralamalar ve kısmi sıralı kümeler
@@ -70,6 +76,9 @@ $(F, G, \eta, \varepsilon)$, $\mathcal{C}$'den $\mathcal{D}$'ye bir denklikse $(
 Bir doğal izomorfizmanın tersi doğaldır (@thm:fnt-componentwise-iso). Dolayısıyla $\varepsilon^{-1} \colon 1_{\mathcal{D}} \Rightarrow F \circ G$ ve $\eta^{-1} \colon G \circ F \Rightarrow 1_{\mathcal{C}}$ doğal izomorfizmalardır; tanımın $F$ ile $G$'nin rolleri değişmiş olarak istediği de budur. Birim funktör için $G = 1$ alın ve $\eta$ ile $\varepsilon$ için birimleri kullanın.
 :::
 
+::: lean prop:eqv-inverse
+:::
+
 ::: proposition prop:eqv-compose (Denkliklerin bileşkesi)
 $(F, G, \eta, \varepsilon)$, $\mathcal{C}$'den $\mathcal{D}$'ye bir denklik ve $(F', G', \eta', \varepsilon')$, $\mathcal{D}$'den $\mathcal{E}$'ye bir denklik olsun. O zaman $F' \circ F$, $\mathcal{C}$'den $\mathcal{E}$'ye bir denkliktir ve ters denkliği $G \circ G'$'dür.
 :::
@@ -78,6 +87,9 @@ $(F, G, \eta, \varepsilon)$, $\mathcal{C}$'den $\mathcal{D}$'ye bir denklik ve $
 $\mathcal{C}$'deki $X$ için $\theta_X = G(\eta'_{F(X)}) \circ \eta_X \colon X \to G G' F' F (X)$ olsun. Bu, izomorfizmaların bileşkesidir, çünkü $G$ izomorfizmaları korur (@prop:fnt-preserves-iso). $f \colon X \to Y$ için, $\eta'$'nün $F(f)$'deki ve $\eta$'nın $f$'deki doğallığı şu eşitliği verir:
 $$ G G' F' F(f) \circ G(\eta'_{F(X)}) \circ \eta_X = G(\eta'_{F(Y)}) \circ G F(f) \circ \eta_X = G(\eta'_{F(Y)}) \circ \eta_Y \circ f . $$
 Demek ki $\theta$, $1_{\mathcal{C}} \Rightarrow (G \circ G') \circ (F' \circ F)$ doğal izomorfizmasıdır. Aynı biçimde $\varepsilon'_Z \circ F'(\varepsilon_{G'(Z)})$, $(F' \circ F) \circ (G \circ G') \Rightarrow 1_{\mathcal{E}}$ doğal izomorfizmasıdır.
+:::
+
+::: lean prop:eqv-compose
 :::
 
 Böylece $\simeq$ yansımalı, simetrik ve geçişkendir. Önerme ayrıca şunu söyler: $\mathrm{Mat}_K \simeq \mathsf{FinVect}_K$ denkliği ve bir ön sıralamanın sınıflarının kısmi sıralı kümesine denkliği, başka her denklikle birleştirilebilir.

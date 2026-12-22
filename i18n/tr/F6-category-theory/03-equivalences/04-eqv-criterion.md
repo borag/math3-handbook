@@ -1,7 +1,7 @@
 ---
 title: Bir ölçüt
 source: content/F6-category-theory/03-equivalences/04-eqv-criterion.md
-source_hash: "5a2b6bc2"
+source_hash: "1c06742c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Tanımı kontrol etmek için $G$ ters denkliğini ve her iki doğal izomorfizmay
 Bir $F \colon \mathcal{C} \to \mathcal{D}$ funktörü, $\mathcal{D}$'nin her $Y$ nesnesi $\mathcal{C}$'nin bir $X$ nesnesi için $F(X)$'e izomorf ise bu funktöre **özünde örten** (essentially surjective) denir.
 :::
 
+::: lean def:eqv-essentially-surjective
+:::
+
 Nesneler üzerinde örten bir funktör bu özelliğe sahiptir. Nesneler üzerinde örten olmayan $M \colon \mathrm{Mat}_K \to \mathsf{FinVect}_K$ funktörü de sahiptir: her $V$, $K^{\dim V}$'ye izomorftur. $\mathsf{FinSet}$'in $\{0, \dots, n - 1\}$ kümelerinden oluşan tam alt kategorisinin içerme funktörü de bu özelliğe sahiptir. $\mathsf{Ab}$'nin $\mathsf{Grp}$ içindeki içerme funktörü sahip değildir, çünkü hiçbir değişmeli grup $S_3$'e izomorf değildir.
 
 Tam sadık bir funktör izomorfizmaları da yansıtır.
@@ -24,6 +27,9 @@ $F$ tam sadık olsun ve $f \colon X \to X'$, $F(f)$ bir izomorfizma olacak biçi
 
 ::: proof
 $F$ tam olduğu için bir $g \colon X' \to X$ için $F(f)^{-1} = F(g)$ olur. O zaman $F(g \circ f) = 1_{F(X)} = F(1_X)$ ve $F$ sadık olduğundan $g \circ f = 1_X$ olur. Aynı biçimde $f \circ g = 1_{X'}$ elde edilir. İkinci iddia için, $F$ tam olduğundan $F(X) \to F(X')$ bir izomorfizması bir $f$ için $F(f)$'dir.
+:::
+
+::: lean lem:eqv-reflect
 :::
 
 ## Ölçüt
@@ -42,6 +48,9 @@ ve $F(G(1_Y)) = 1 = F(1_{G(Y)})$ olur. $F$ sadık olduğundan $G$ bir funktörd�
 $\mathcal{C}$'de $X$ için $\eta_X \colon X \to G(F(X))$, $F(\eta_X) = \varepsilon_{F(X)}^{-1}$ olan tek morfizma olsun. @lem:eqv-reflect gereğince bu bir izomorfizmadır. $f \colon X \to X'$ için $\varepsilon$'un $F(f)$ noktasındaki doğallığı şu eşitliği verir:
 $$ F(G(F(f)) \circ \eta_X) = F(G(F(f))) \circ \varepsilon_{F(X)}^{-1} = \varepsilon_{F(X')}^{-1} \circ F(f) = F(\eta_{X'} \circ f) . $$
 $F$ sadık olduğundan $G(F(f)) \circ \eta_X = \eta_{X'} \circ f$ olur ve $\eta$ doğaldır.
+:::
+
+::: lean thm:eqv-criterion
 :::
 
 ::: figure fig:eqv-criterion {fig=f6-eqv-criterion width=0.7}

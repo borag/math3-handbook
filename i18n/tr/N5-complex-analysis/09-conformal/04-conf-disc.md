@@ -1,7 +1,7 @@
 ---
 title: Disk ve yarı düzlem
 source: content/N5-complex-analysis/09-conformal/04-conf-disc.md
-source_hash: "e14e1396"
+source_hash: "2ae2a63a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,12 +15,18 @@ $\mathbb{D} = \{ z : |z| < 1 \}$ birim disk ve $\mathbb{H} = \{ z : \operatornam
 $$ C(z) = \frac{z - i}{z + i} , \qquad C^{-1}(w) = i \, \frac{1 + w}{1 - w} . $$ {#eq:conf-cayley}
 :::
 
+::: lean def:conf-cayley
+:::
+
 ::: proposition prop:conf-cayley (Yarı düzlemden diske)
 Cayley dönüşümü $\mathbb{H}$'yi $\mathbb{D}$'nin üzerine, $\mathbb{R} \cup \{\infty\}$'yi de birim çemberin üzerine taşır. Ayrıca $C(i) = 0$, $C(0) = -1$, $C(1) = -i$ ve $C(\infty) = 1$'dir.
 :::
 
 ::: proof
 $|C(z)| = \frac{|z - i|}{|z + i|}$ sayısı, ancak ve ancak $z$, $i$'ye $-i$'den daha yakın ise, yani $\operatorname{Im} z > 0$ ise $1$'den küçüktür. Ancak ve ancak $z$ gerçek ise $1$'e eşittir. $C$, $\hat{\mathbb{C}}$'nin birebir örten bir dönüşümüdür ve $C^{-1}$ aynı hesapla $\mathbb{D}$'yi $\mathbb{H}$'nin içine taşır. Bu yüzden $C$, $\mathbb{H}$'yi $\mathbb{D}$'nin üzerine taşır.
+:::
+
+::: lean prop:conf-cayley
 :::
 
 @fig:conf-cayley, $\mathbb{H}$ içindeki bir ızgaranın görüntüsünü gösteriyor. $\operatorname{Im} z = t$ yatay doğruları, $\mathbb{D}$ içinde birim çembere $1 = C(\infty)$ noktasında değen çemberlere gider. Düşey doğrular, birim çemberi dik açıyla kesen yaylara gider, çünkü bunlar $\mathbb{R}$'yi dik açıyla kesen doğruların parçalarıdır.
@@ -46,8 +52,14 @@ $$ \varphi_a'(0) = 1 - |a|^2 , \qquad \varphi_a'(a) = \frac{1}{1 - |a|^2} . $$ {
 @eq:conf-phi-identity gereğince, $|z| < 1$ iken $|\varphi_a(z)| < 1$ ve $|z| = 1$ iken $|\varphi_a(z)| = 1$'dir. Bir hesap $\varphi_{-a}(\varphi_a(z)) = z$ olduğunu gösterir. Yani $\varphi_{-a}$, $\varphi_a$'nın tersidir ve aynı nedenle $\mathbb{D}$'yi $\mathbb{D}$'nin içine taşır. Böylece $\varphi_a$, $\mathbb{D}$'nin birebir örten bir dönüşümüdür. @eq:conf-mobius-derivative gereğince $\varphi_a'(z) = \frac{1 - |a|^2}{(1 - \bar a z)^2}$'dir. Bu, @eq:conf-phi-derivative eşitliğini verir ve hiçbir zaman $0$ olmaz.
 :::
 
+::: lean prop:conf-phi
+:::
+
 ::: definition def:conf-disc-automorphism (Diskin otomorfizmaları)
 $\mathbb{D}$'yi $\mathbb{D}$'nin üzerine taşıyan bir konform dönüşüme **diskin otomorfizması** (automorphism of the disc) denir. $z \mapsto e^{i\theta} z$ dönmeleri, $\varphi_a$ dönüşümleri ve bunların bileşkeleri diskin otomorfizmalarıdır.
+:::
+
+::: lean def:conf-disc-automorphism
 :::
 
 Sonraki kısım, diskin her otomorfizmasının bir $\theta$ ve $a$ için $e^{i\theta} \varphi_a$ olduğunu ispatlar (@thm:conf-disc-automorphisms). Yani otomorfizmalar her noktayı her başka noktaya taşır: $\varphi_{-b} \circ \varphi_a$, $a$'yı $b$'ye gönderir. @fig:conf-disc-automorphism, $\varphi_a$'nın diski nasıl hareket ettirdiğini gösteriyor. $a$'ya yakın noktalar $0$'a gider ve yayılır, öbür taraftaki noktalar ise çembere yaklaşır.

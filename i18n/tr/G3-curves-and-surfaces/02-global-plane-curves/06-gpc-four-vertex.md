@@ -1,7 +1,7 @@
 ---
 title: Dört tepe noktası teoremi
 source: content/G3-curves-and-surfaces/02-global-plane-curves/06-gpc-four-vertex.md
-source_hash: "11dc1354"
+source_hash: "61636a79"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Kapalı bir eğri boyunca eğrilik bir en büyük ve bir en küçük değer alı
 
 ::: definition def:gpc-vertex (Tepe noktası)
 $C^3$ sınıfından regüler bir $\boldsymbol{\beta}$ düzlem eğrisinin **tepe noktası** (vertex), $\kappa_s'(s) = 0$ olan $\boldsymbol{\beta}(s)$ noktasıdır.
+:::
+
+::: lean def:gpc-vertex
 :::
 
 Herhangi bir regüler $t$ parametresinde $d\kappa_s/dt = (d\kappa_s/ds)\,(ds/dt)$ ve $ds/dt > 0$ olduğundan, tepe noktaları $d\kappa_s/dt$ türevinin sıfırlarıdır. Bir çemberde her nokta bir tepe noktasıdır. Kapalı bir eğrinin en az iki tepe noktası vardır: $\kappa_s$ en büyük ve en küçük değerini bu noktalarda alır (@thm:extreme-value).
@@ -31,6 +34,9 @@ $$ \int_0^L \kappa_s'(s)\,ds = 0 , \qquad \int_0^L \kappa_s'(s)\,\boldsymbol{\be
 Birinci integral $\kappa_s(L) - \kappa_s(0) = 0$ olur. İkincisi için kısmi integral alalım:
 $$ \int_0^L \kappa_s'\,\boldsymbol{\beta}\,ds = \big[ \kappa_s\boldsymbol{\beta} \big]_0^L - \int_0^L \kappa_s\,\mathbf{T}\,ds = -\int_0^L \kappa_s\,\mathbf{T}\,ds . $$
 $J$ doğrusal olduğu ve $J^2 = -I$ olduğu için $(J\mathbf{T})' = J\mathbf{T}' = \kappa_s J^2\mathbf{T} = -\kappa_s\mathbf{T}$ olur. Bu yüzden son integral $-\big[ J\mathbf{T} \big]_0^L = \mathbf{0}$ eder.
+:::
+
+::: lean lem:gpc-moment
 :::
 
 ## Ovaller

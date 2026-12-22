@@ -1,7 +1,7 @@
 ---
 title: Doğal dönüşümler
 source: content/F6-category-theory/02-functors/05-fnt-natural.md
-source_hash: "57ed0b13"
+source_hash: "26961e03"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kaynakları ve hedefleri aynı olan iki funktör, nesne nesne karşılaştırıl
 $F, G \colon \mathcal{C} \to \mathcal{D}$ birer funktör olsun. Bir **doğal dönüşüm** (natural transformation) $\alpha \colon F \Rightarrow G$, $\mathcal{C}$'nin her $X$ nesnesine $\mathcal{D}$'nin bir $\alpha_X \colon F(X) \to G(X)$ morfizmasını karşılık getirir. Bu karşılık getirme, $\mathcal{C}$'nin her $f \colon X \to Y$ morfizması için şu eşitliği sağlamalıdır:
 $$ G(f) \circ \alpha_X = \alpha_Y \circ F(f) . $$
 $\alpha_X$ morfizması, $\alpha$'nın $X$'teki bileşenidir. Bu eşitlik, $f$'nin doğallık karesidir.
+:::
+
+::: lean def:fnt-natural
 :::
 
 @fig:fnt-naturality içindeki resmin sol yarısı kareyi çizer. Önce sağa sonra aşağı gitmek ya da önce aşağı sonra sağa gitmek aynı $F(X) \to G(Y)$ morfizmasını verir. Bileşenler her seferinde tek bir nesne için seçilir ve kareler bu seçimleri birbirine bağlar.
@@ -32,6 +35,9 @@ $q_G \colon G \to G/G'$ bölüm dönüşümleri, $\mathsf{Grp}$'nin birim funkt�
 $f \colon G \to H$ bir homomorfizma ve $\bar f$ onun doğurduğu $gG' \mapsto f(g)H'$ dönüşümü olsun. O zaman her $g \in G$ için $\bar f(q_G(g)) = f(g) H' = q_H(f(g))$ olur.
 :::
 
+::: lean prop:fnt-abelianization-natural
+:::
+
 Doğallık güçlü bir koşuldur. $\mathsf{B}G$'nin birim funktöründen kendisine giden doğal dönüşümler, her $g$ için $g a = a g$ olan $a \in G$ elemanlarıdır. Yani $G$'nin merkezini oluştururlar. $S_3$ için tek bir tane vardır, o da birimdir. Dönüşüm ailelerinin çoğu doğal değildir.
 
 ## İkinci dual
@@ -46,6 +52,9 @@ $E_V$ dönüşümleri, $\mathsf{Vect}_K$'nin birim funktöründen ikinci dual fu
 $T \colon V \to W$ doğrusal, $v \in V$ ve $\varphi \in W^{*}$ olsun. O zaman şu eşitlik geçerlidir:
 $$ T''(E_V(v))(\varphi) = E_V(v)(T'(\varphi)) = (\varphi \circ T)(v) = \varphi(T v) = E_W(T v)(\varphi) . $$
 Yani $T'' \circ E_V = E_W \circ T$. İkinci iddia A2'deki teoremdir.
+:::
+
+::: lean thm:fnt-double-dual
 :::
 
 @fig:fnt-double-dual, bir $\mathbb{Q}^2 \to \mathbb{Q}^3$ dönüşümü için kareyi çizer. Program kareyi vektörler ve fonksiyoneller üzerinde kontrol eder.
@@ -66,6 +75,9 @@ $$ T'(\theta_V(T v)) = 2\, \theta_V(2v) = 4\, \theta_V(v) . $$
 Doğallık $4\, \theta_V(v) = \theta_V(v)$ verir, yani her $v$ için $\theta_V(v) = 0$ olur. O zaman $\theta_V$ bir izomorfizma değildir, bu bir çelişkidir.
 :::
 
+::: lean thm:fnt-no-natural-dual
+:::
+
 İspat tek bir uzay ve tek bir skaler kullanır. $B(v, w) = \theta_V(v)(w)$ çift doğrusal formu cinsinden doğallık, her $T$ izomorfizması için $B(Tv, Tw) = B(v, w)$ demektir ve $2$ skaleri $B$'yi $4$ ile çarpar. Bu, A2'deki $V \to V^{*}$ dönüşümünün “tabana bağlı olduğu” sözünün kesin biçimidir.
 
 ## Determinant
@@ -80,6 +92,9 @@ $\det_R \colon \mathrm{GL}_n(R) \to R^{\times}$ dönüşümleri, $\mathrm{GL}_n$
 Her $\det_R$, $\det(AB) = \det A \det B$ olduğundan bir grup homomorfizmasıdır ve $\det A \det A^{-1} = 1$ olduğundan değerlerini $R^{\times}$ içinde alır. Determinant, elemanların tam sayı katsayılı bir polinomudur, yani A1'deki permütasyonlar üzerinden toplamdır. Bir halka homomorfizması $f$ toplamları, çarpımları ve tam sayıları korur. Yani $f(\det A) = \det f(A)$ olur. Burada $f(A)$, $f$'yi elemanlara uygular.
 :::
 
+::: lean prop:fnt-determinant
+:::
+
 @fig:fnt-determinant, $f \colon \mathbb{Z} \to \mathbb{Z}/5$ için kareyi çizer.
 
 ::: figure fig:fnt-determinant {fig=f6-fnt-determinant width=0.6}
@@ -92,6 +107,9 @@ $f \colon \mathbb{Z} \to \mathbb{Z}/5$ indirgemesi için $\det \circ \mathrm{GL}
 Her $\alpha_X$ bileşeni bir izomorfizma olduğunda, $\alpha \colon F \Rightarrow G$ doğal dönüşümüne **doğal izomorfizma** (natural isomorphism) denir. O zaman $F \cong G$ yazarız.
 :::
 
+::: lean def:fnt-natural-iso
+:::
+
 İkinci dual dönüşümü, sonlu boyutlu uzaylarda bir doğal izomorfizmadır. Bir izomorfizma testi her seferinde tek bir nesne için yapılır ve terslerin doğal olması için ek bir iş gerekmez.
 
 ::: theorem thm:fnt-componentwise-iso (Doğal izomorfizmaların tersleri)
@@ -100,6 +118,9 @@ $\alpha \colon F \Rightarrow G$ bir doğal dönüşüm olsun. O zaman $\alpha$, 
 
 ::: proof
 Böyle bir $\beta$ varsa her $\alpha_X$'in tersi $\beta_X$'tir. Tersine, her $\alpha_X$ bir izomorfizma olsun ve $\beta_X = \alpha_X^{-1}$ alın. $f \colon X \to Y$ için $G(f) \circ \alpha_X = \alpha_Y \circ F(f)$ karesinin soldan $\alpha_Y^{-1}$ ile, sağdan $\alpha_X^{-1}$ ile bileşkesini alın. Bu $\alpha_Y^{-1} \circ G(f) = F(f) \circ \alpha_X^{-1}$ verir ve bu, $\beta$'nın doğallık karesidir.
+:::
+
+::: lean thm:fnt-componentwise-iso
 :::
 
 ## Doğal dönüşümleri listelemek

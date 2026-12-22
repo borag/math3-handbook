@@ -1,7 +1,7 @@
 ---
 title: İnversiyonlar ve Lehmer kodu
 source: content/D2-combinatorics/03-permutation-statistics/02-pst-inversions.md
-source_hash: "823c96a8"
+source_hash: "8cb985af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir inversiyon, yanlış sırada duran bir eleman çiftidir. A1, bir permütasyo
 
 ::: definition def:pst-inversion (İnversiyon)
 $i < j$ ve $w_i > w_j$ olan bir $(i, j)$ yer çiftine $w = w_1 \cdots w_n$ permütasyonunun bir **inversiyon**u (inversion) denir. $w$'nin inversiyon sayısını $\operatorname{inv}(w)$ ile yazarız.
+:::
+
+::: lean def:pst-inversion
 :::
 
 Birim permütasyonun hiç inversiyonu yoktur. $n (n - 1) \cdots 1$ permütasyonunda $\binom{n}{2}$ çiftin hepsi inversiyondur ve bu kadar çok inversiyonu olan tek permütasyon budur. @fig:pst-inversion-diagram içindeki resim, $w = 35142$ permütasyonunun inversiyonlarını iki biçimde gösterir. $w$'nin grafiğinde her inversiyon, soldaki noktası daha yüksekte olan bir nokta çiftidir. Yerlerden değerlere giden iplerde ise her inversiyon, A1'deki gibi (@def:permutation-sign) bir kesişmedir.
@@ -35,12 +38,18 @@ $a$ ve $b$, $w$'nin aynı devrinde yer alıyorsa bu devri $(a \; x_1 \cdots x_r 
 Her $w$, birim permütasyondan iki elemanın yer değiştirmeleriyle, örneğin bir sıralamayla elde edilir. İkinci eşitliğin iki tarafı da birim permütasyonda 1'dir ve her yer değiştirmede ikisi de işaret değiştirir. Dolayısıyla her $w$ için eşittirler.
 :::
 
+::: lean prop:pst-sign-inversions
+:::
+
 Önerme, $w$'nin işaretinin $n$ eksi devir sayısının paritesi olduğunu söyler; yani uzunluğu $\ell$ olan bir devir $(-1)^{\ell - 1}$ katkısı yapar. $w = 35142$ için devirler $(1 \; 3)(2 \; 5)(4)$'tür ve $5 - 3 = 2$ ile $\operatorname{inv}(w) = 6$ sayılarının ikisi de çifttir.
 
 ## Lehmer kodu
 
 ::: definition def:pst-lehmer-code (Lehmer kodu)
 $c_i$, $w_j < w_i$ olan $j > i$ yerlerinin sayısı olmak üzere, $L(w) = (c_1, \dots, c_n)$ dizisine $w \in S_n$ permütasyonunun **Lehmer kodu** (Lehmer code) denir.
+:::
+
+::: lean def:pst-lehmer-code
 :::
 
 Yani $c_i$, sol ucu $i$ yerinde olan inversiyonları sayar ve şu eşitlik vardır:

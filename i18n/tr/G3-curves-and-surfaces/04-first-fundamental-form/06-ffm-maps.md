@@ -1,7 +1,7 @@
 ---
 title: Dünya haritaları
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/06-ffm-maps.md
-source_hash: "15c1d0d0"
+source_hash: "241a82f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Bir harita, düzlemin bir açık kümesinden $S$'nin bir parçası üzerine bir 
 
 ::: definition def:ffm-isothermal (İzotermal koordinatlar)
 $U$ üzerinde $E = G$ ve $F = 0$ ise bir $\mathbf{x} \colon U \to S$ parametrizasyonunun koordinatlarına **izotermal koordinatlar** (isothermal coordinates) denir.
+:::
+
+::: lean def:ffm-isothermal
 :::
 
 Düzlemin $(u, v, 0)$ haritası alınırsa, @thm:ffm-conformal-criterion gereğince $\mathbf{x}$ koordinatları ancak ve ancak $\mathbf{x}^{-1}$, $\mathbf{x}(U)$ kümesinden $U$ üzerine konform bir dönüşüm ise izotermaldir. Stereografik harita, katenoit ve @ex:ffm-catenoid içindeki helikoit izotermal koordinatlara sahiptir. Kürede, $\varphi = 2\arctan e^{\psi} - \pi/2$ olan Mercator koordinatları $(\theta, \psi)$ izotermaldir ve $E = G = \cos^2\varphi$ olur. Boylam ve enlem izotermal değildir.

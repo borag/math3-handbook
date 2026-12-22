@@ -1,7 +1,7 @@
 ---
 title: Yalnızca birim permütasyonun kaldığı durum
 source: content/D2-combinatorics/02-lgv/03-lgv-noncrossing.md
-source_hash: "e17e16b0"
+source_hash: "fe86d358"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ ifadesi, biri $(0, 1)$'den $(k, n - k + 1)$'e, öteki $(1, 0)$'dan $(k + 1, n - 
 $A_1 = (0, 1)$, $A_2 = (1, 0)$, $B_1 = (k, n - k + 1)$ ve $B_2 = (k + 1, n - k)$ alın. İki liste de güneydoğu sırasındadır. Bir $A$ noktasından bir $B$ noktasına giden her yol $n$ adımlıdır ve @eq:lgv-lattice-count gereğince şunlar vardır:
 $$ m(A_1, B_1) = m(A_2, B_2) = \binom{n}{k} , \quad m(A_1, B_2) = \binom{n}{k+1} , \quad m(A_2, B_1) = \binom{n}{k-1} . $$
 Böylece @prop:lgv-two-paths sayıyı verir. Kesişmeyen bir çift, $A_1$'den çıkan $N^{n-k} E^k$ yolu ile $A_2$'den çıkan $E^k N^{n-k}$ yoludur. Birinci yolda $x \le k$ ve $y \ge 1$ olur. İkinci yol önce $y = 0$ boyunca, sonra $x = k + 1$ boyunca gider. Bu yüzden ortak noktaları yoktur ve sayı en az 1'dir.
+:::
+
+::: lean prop:lgv-log-concave-binomial
 :::
 
 @fig:lgv-two-paths içindeki resim iki tür çifti gösteriyor. İspat eşitsizlikten fazlasını verir: farkı sayar. Cebirle yapılan bir ispat $\binom{n}{k-1}\binom{n}{k+1} / \binom{n}{k}^2 = \frac{k (n - k)}{(k + 1)(n - k + 1)} < 1$ eşitsizliğini tek satırda yazar ama farkın neyi saydığını söylemez. Yollar sayarak bir ispat verir ve aynı yöntem, başka birçok dizinin log-içbükey olduğunu gösterir (@exr:lgv-log-concave).

@@ -1,7 +1,7 @@
 ---
 title: Bölüntülerin üreteç fonksiyonları
 source: content/D2-combinatorics/05-partition-identities/01-ptid-generating-functions.md
-source_hash: "0c4b3dc9"
+source_hash: "04fd8d0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Aynı akıl yürütme, parça parça ifade edilebilen her koşul için bir çarp
 $a$, bir değişken ya da $q$ ve başka değişkenlerden oluşan bir tek terimli olsun. $n \ge 0$ tam sayısı için **q-Pochhammer sembolü** (q-Pochhammer symbol) şudur:
 $$ (a; q)_n = (1 - a)(1 - aq)(1 - aq^2) \cdots (1 - aq^{n-1}) , $$ {#eq:ptid-q-pochhammer}
 burada $(a; q)_0 = 1$ alınır. $(a; q)_\infty = \prod_{i \ge 0} (1 - a q^i)$ sonsuz çarpımı, $q$'nun her kuvveti sonlu sayıda çarpandan geldiğinde tanımlıdır. $(q)_n = (q; q)_n = (1 - q)(1 - q^2) \cdots (1 - q^n)$ yazarız.
+:::
+
+::: lean def:ptid-q-pochhammer
 :::
 
 $(q)_k$ gösterimi Bölüm 4'teki gösterimdir. Orada @eq:qan-box-limit eşitliğinin paydasıydı. @def:qan-q-factorial tanımındaki $q$-faktöriyel $[n]_q! = (q)_n / (1 - q)^n$ olur. $(a; q)_\infty$ sonsuz çarpımı, $j \ge 1$ için $a = \pm q^j$ olduğunda ve $j \ge 1$ ile ikinci bir $x$ değişkeni için $a = x q^j$ olduğunda tanımlıdır. $a = 1$ ya da $a = q^{-1}$ için tanımlı değildir, çünkü o zaman bir çarpan 0 olur ya da negatif bir kuvvet taşır.
@@ -46,6 +49,9 @@ Tam $k$ parçalı bölüntülerin serisi $q^k / (q)_k$'dir.
 Eşlenik alma, $n$'nin bölüntüleri üzerinde, parça sayısını en büyük parçaya çeviren bir eşlemedir (@thm:conjugate-partition). Dolayısıyla iki sayı eşittir ve seri, parçaları en çok $k$ olan durum için @eq:gf-partitions-at-most serisidir. Tam $k$ parçalı bir bölüntünün ilk sütununda $k$ hücre vardır. Bu sütunu çıkarın; geriye $n - k$'nin en çok $k$ parçalı bir bölüntüsü kalır. Bu bir eşlemedir ve $q^k$ çarpanını verir.
 :::
 
+::: lean prop:ptid-at-most-k-parts
+:::
+
 Bölüm 4 aynı seriyi bir Gauss binom katsayısının limiti olarak (@cor:qan-box-limit) ve Euler çarpımlarında bir katsayı olarak (@thm:qan-euler-infinite) buldu. Tam $k$ farklı parçalı bölüntülerin serisi $q^{k(k+1)/2} / (q)_k$'dir (@eq:qan-distinct-by-parts): parçalardan $k, k - 1, \dots, 1$ merdivenini çıkarın. Aynı hamleyi başka merdivenlerle @sec:ptid-triple-product ve @sec:ptid-rogers-ramanujan kısımlarında yine kullanırız.
 
 ## Durfee karesi
@@ -54,6 +60,9 @@ Bir bölüntünün Ferrers diyagramı, sol üst köşesinde bir hücre karesiyle
 
 ::: definition def:ptid-durfee-square (Durfee karesi)
 $\lambda = (\lambda_1, \dots, \lambda_\ell)$ bir bölüntü olsun. Onun **Durfee karesi** (Durfee square), Ferrers diyagramının sol üst köşesindeki $d \times d$ hücrelik en büyük karedir. Kenarı $d$, $\lambda_i \ge i$ olan en büyük $i$'dir ve boş bölüntü için $d = 0$'dır.
+:::
+
+::: lean def:ptid-durfee-square
 :::
 
 Kenarı $i$ olan kare diyagrama ancak ve ancak ilk $i$ satırın her birinde en az $i$ hücre varsa, yani $\lambda_i \ge i$ ise sığar. $\lambda_i \ge i$ ise $\lambda_{i-1} \ge \lambda_i \ge i > i - 1$ olur, dolayısıyla $\lambda_i \ge i$ olan $i$ değerleri $1, \dots, d$ aralığını oluşturur. $\lambda'$ bölüntüsünün Durfee karesi, $\lambda$'nın Durfee karesinin yansımasıdır, yani ikisinin kenarı aynıdır.

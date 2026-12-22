@@ -1,7 +1,7 @@
 ---
 title: Goursat teoremi
 source: content/N5-complex-analysis/03-cauchy-theorem/04-cint-goursat.md
-source_hash: "a476828b"
+source_hash: "59df169e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Böylece her $n$ için $\eta \le d \, \ell \, \varepsilon_n$ olur. $T_n$ üçgen
 Madde 2. $p \notin T$ ise madde 1, $f$ fonksiyonuna $U \setminus \{p\}$ açık kümesi üzerinde uygulanır. $p$ bir köşe olsun, örneğin $p = z_0$. $0 < s < 1$ için $q = z_0 + s(z_1 - z_0)$ ve $r = z_0 + s(z_2 - z_0)$ olsun. $T$ üçgeni, $[z_0, q, r]$, $[q, z_1, z_2]$ ve $[q, z_2, r]$ üçgenlerinin birleşimidir ve iç kenarlar daha önceki gibi birbirini götürür. Son iki üçgen $p$ noktasını içermez, dolayısıyla integralleri $0$'dır. İlkinin çevre uzunluğu $s \ell$'dir. $M$, $|f|$'nin $T$ üzerindeki maksimumu olsun. O zaman her $s > 0$ için şu eşitsizlik geçerlidir:
 $$ \Big| \oint_{\partial T} f(z) \, dz \Big| = \Big| \oint_{[z_0, q, r, z_0]} f(z) \, dz \Big| \le M s \ell , $$
 bu yüzden integral $0$'dır. $p$, $T$ içinde ama köşe değilse $p$'den üç köşeye giden doğru parçaları $T$'yi $p$ köşesine sahip üç üçgene böler. Bunlardan bazıları doğru parçası olabilir. Sınırlarının toplamı $\partial T$'dir ve her birinin integrali $0$'dır.
+:::
+
+::: lean thm:cint-goursat
 :::
 
 @fig:cint-goursat iç içe üçgenleri gösteriyor. Kestirime yalnızca tek bir $z_0$ noktasındaki $f'(z_0)$ girer, ama $z_0$ önceden bilinmez.

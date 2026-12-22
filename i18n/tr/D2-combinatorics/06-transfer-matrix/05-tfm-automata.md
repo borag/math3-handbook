@@ -1,7 +1,7 @@
 ---
 title: Sonlu otomatlar ve örüntüler
 source: content/D2-combinatorics/06-transfer-matrix/05-tfm-automata.md
-source_hash: "5ec8fca6"
+source_hash: "ed114cb0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $q$ harfli sonlu bir $\Sigma$ alfabesi seçin. Dil, $\Sigma$ üzerindeki kelimel
 $\Sigma$ üzerinde bir **sonlu otomat** (finite automaton), durumların sonlu bir $S$ kümesinden, bir $s_0 \in S$ başlangıç durumundan, kabul durumlarının bir $F \subseteq S$ kümesinden ve geçişler olan bir $\delta : S \times \Sigma \to S$ fonksiyonundan oluşur. Otomat bir $a_1 a_2 \cdots a_n$ kelimesini $s_0$ durumundan başlayarak $s_i = \delta(s_{i-1}, a_i)$ durumları üzerinden okur ve $s_n \in F$ olduğunda kelimeyi kabul eder.
 :::
 
+::: lean def:tfm-automaton
+:::
+
 Bir otomatı, her $s$ durumu ve her $a$ harfi için $a$ ile etiketlenmiş bir $s \to \delta(s, a)$ ayrıtı olan yönlü bir çizge olarak çizeriz. Her durumdan her harf için bir tane olmak üzere $q$ ayrıt çıkar. Bu yüzden bir kelime, $s_0$ durumundan başlayan aynı uzunlukta bir yürüyüşle aynıdır. Bu tür otomatlara deterministik denir ve yalnızca bunları kullanırız.
 
 ::: definition def:tfm-regular-language (Düzenli dil)
 Bir dil, bir sonlu otomatın kabul ettiği kelimelerin kümesi olduğunda **düzenli dil** (regular language) adını alır.
+:::
+
+::: lean def:tfm-regular-language
 :::
 
 Yan yana iki 1 içermeyen kelimeler düzenli bir dil oluşturur. Bu dilin otomatının durumları, @fig:tfm-state-graph içindeki resimde görülen ve son harfi gösteren 0 ve 1 durumları ile üçüncü bir durumdur. 0 ve 1 kabul durumlarıdır; üçüncü durum kabul durumu değildir, otomat ilk 11 görüldüğünde bu duruma girer ve bir daha çıkmaz. Başlangıç durumu 0'dır, sanki kelime bir 0'dan sonra gelmiş gibi.
@@ -87,6 +93,9 @@ $w$'den kaçınan kelimeler, $0, \dots, k - 1$ durumlarında kalan ve 0'dan baş
 $w$, $k$ uzunluğunda bir kelime olsun. $w$'nin **korelasyon polinomu** (correlation polynomial) şudur:
 $$ c_w(x) = \sum_{i=0}^{k-1} c_i x^i , $$
 burada $w$'nin son $k - i$ harfi ilk $k - i$ harfi ise $c_i = 1$, değilse $c_i = 0$ olur.
+:::
+
+::: lean def:tfm-correlation-polynomial
 :::
 
 Yani $w$, sağa $i$ yer kaydırılmış kendi kopyasıyla üst üste geldikleri kısımda uyuşuyorsa $c_i = 1$ olur. Her zaman $c_0 = 1$ olur. 0110 için 3 yer kaydırılmış kopya 0 harfinde üst üste biner, dolayısıyla $c_{0110}(x) = 1 + x^3$ olur. 0101 için 2 yer kaydırılmış kopya 01'de üst üste biner, dolayısıyla $c_{0101}(x) = 1 + x^2$ olur. 0000 için her kaydırma uyar ve $c(x) = 1 + x + x^2 + x^3$ olur.

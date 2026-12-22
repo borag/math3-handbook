@@ -1,7 +1,7 @@
 ---
 title: Tek döngüler ve tek bileşenler
 source: content/D3-graph-theory/02-general-matchings/01-gmat-odd-components.md
-source_hash: "75c55e14"
+source_hash: "b5e8336e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $H$ çizgesinin tek sayıda köşesi olan bir [[connected-component|bileşen]]in
 $G$ çizgesinin bir $S$ köşe kümesi için $\operatorname{def}_G(S) = \operatorname{odd}(G - S) - \lvert S \rvert$ olsun. $G$'nin **eksiklik** (deficiency) değeri şudur:
 $$ \operatorname{def}(G) = \max_{S \subseteq V(G)} \bigl( \operatorname{odd}(G - S) - \lvert S \rvert \bigr) , $$
 burada $S$, boş küme dâhil bütün köşe kümelerini dolaşır.
+:::
+
+::: lean def:gmat-deficiency
 :::
 
 Boş küme $\operatorname{def}(G) \ge \operatorname{odd}(G) \ge 0$ verir. Tutte koşulu $\operatorname{def}(G) = 0$ olduğunu söyler.

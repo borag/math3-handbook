@@ -1,7 +1,7 @@
 ---
 title: Ters türevler
 source: content/N5-complex-analysis/03-cauchy-theorem/03-cint-primitives.md
-source_hash: "e56452ca"
+source_hash: "561f49f8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir aralıkta her sürekli fonksiyonun bir [[antiderivative|ters türevi]] vard�
 
 ::: definition def:cint-primitive (İlkel)
 $U \subseteq \mathbb{C}$ açık olsun ve $f \colon U \to \mathbb{C}$ sürekli olsun. $U$ üzerinde $F' = f$ olan holomorf bir $F \colon U \to \mathbb{C}$ fonksiyonuna $f$'nin $U$ üzerinde bir **ilkel**i (primitive) denir.
+:::
+
+::: lean def:cint-primitive
 :::
 
 Bir bölgede $f$'nin iki ilkeli bir sabitle farklıdır, çünkü farklarının türevi $0$'dır (@thm:hol-zero-derivative). Her polinomun $\mathbb{C}$ üzerinde bir ilkeli vardır. Her kuvvet serisinin de yakınsaklık diskinin içinde, terim terim integral alarak bulunan bir ilkeli vardır (@thm:cps-holomorphic). $n \ne -1$ tam sayısı için $z^{n+1}/(n+1)$ fonksiyonu $z^n$'nin bir ilkelidir: $n \ge 0$ için $\mathbb{C}$ üzerinde, $n \le -2$ için $\mathbb{C} \setminus \{0\}$ üzerinde. Bir bölgede logaritmanın bir dalı, orada $1/z$'nin bir ilkelidir (@def:cps-branch-log).
@@ -26,6 +29,9 @@ $$ \int_\gamma f(z) \, dz = F(\gamma(b)) - F(\gamma(a)) . $$ {#eq:cint-primitive
 $\gamma$'nın $C^1$ sınıfından olduğu bir $[t_{j-1}, t_j]$ parçasında zincir kuralı $\frac{d}{dt} F(\gamma(t)) = f(\gamma(t)) \gamma'(t)$ verir. Analizin temel teoremini gerçek ve sanal kısımlara uygularsak şunu buluruz:
 $$ \int_{t_{j-1}}^{t_j} f(\gamma(t)) \, \gamma'(t) \, dt = F(\gamma(t_j)) - F(\gamma(t_{j-1})) . $$
 $j$ üzerinden toplam teleskopik olarak sadeleşir ve $F(\gamma(b)) - F(\gamma(a))$ olur.
+:::
+
+::: lean thm:cint-primitive-integral
 :::
 
 Bu, N2'deki gradyan teoreminin (@thm:gradient-theorem) karmaşık biçimidir. Bu teoremle, $0$'dan $1 + i$'ye giden herhangi bir eğri boyunca $z^2$'nin integrali $\frac{(1 + i)^3}{3} = \frac{-2 + 2i}{3}$ olur.

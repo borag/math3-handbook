@@ -1,7 +1,7 @@
 ---
 title: T = x φ(T) biçimindeki denklemler
 source: content/D2-combinatorics/12-lagrange-inversion/01-lgi-equations.md
-source_hash: "c12a5468"
+source_hash: "cfd5988f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,10 +29,16 @@ burada bütün $j_i \ge 1$ olur ve sağ taraf yalnızca $t_1, \dots, t_{n-1}$ de
 2. $\phi(w) = w/F(w) = 1/(f_1 + f_2 w + f_3 w^2 + \dots)$ alalım. $f_1 \ne 0$ olduğu için bu bir formal kuvvet serisidir ve $F(w) = w/\phi(w)$ olur. $G(0) = 0$ olan bir $G$ serisi için $F(G) = x$ denklemi $G/\phi(G) = x$ olarak, yani $G = x \, \phi(G)$ olarak yazılır. 1. madde gereğince bunun tek bir çözümü vardır. Bu çözümün $g_1 = \phi_0 = 1/f_1$ katsayısı 0 değildir, bu yüzden aynı yolla $G$ için $G(H(x)) = x$ eşitliğini sağlayan bir $H$ serisi vardır. Bileşke, polinomlarda olduğu gibi birleşmelidir. Böylece $F = F(G(H)) = (F \circ G)(H) = H$ olur ve $G(F(x)) = G(H(x)) = x$ bulunur.
 :::
 
+::: lean thm:lgi-unique-solution
+:::
+
 İlk terimler $t_1 = \phi_0$, $t_2 = \phi_0 \phi_1$ ve $t_3 = \phi_0 \phi_1^2 + \phi_0^2 \phi_2$ olur. Katsayıların her çarpımı bir ağaçtır: $\phi_0 \phi_1^2$ üç düğümlü yoldur ve düğümlerinin çocuk sayıları 1, 1 ve 0'dır, $\phi_0^2 \phi_2$ ise iki yaprağı olan köktür. @sec:lgi-plane-trees kısmında bu okuma, Lagrange formülünün ikinci ispatı olur. $\phi_0 = 0$ ise tek çözüm $T = 0$'dır, çünkü bir ağacın bir yaprağa ihtiyacı vardır.
 
 ::: definition def:lgi-compositional-inverse (Bileşke tersi)
 $F$, $F(0) = 0$ olan bir formal kuvvet serisi olsun. $G(0) = 0$ olan ve $F(G(x)) = x$ eşitliğini sağlayan bir $G$ formal kuvvet serisine $F$'nin **bileşke tersi** (compositional inverse) denir.
+:::
+
+::: lean def:lgi-compositional-inverse
 :::
 
 @thm:lgi-unique-solution gereğince, $F(0) = 0$ olan bir $F$ serisinin ancak ve ancak $f_1 \ne 0$ ise bileşke tersi vardır ve bu ters tektir. $f_1 = 0$ ise $F(G)$ serisinde $x$ terimi yoktur, bu yüzden hiçbir $G$ işe yaramaz. 2. maddenin ispatı, $F(w) = w/\phi(w)$ serisinin tersini bulmanın ve $T = x \, \phi(T)$ denklemini çözmenin aynı iş olduğunu gösterir. Bundan sonra $\psi(w) = w/\phi(w)$ yazarız, böylece $T$, $\psi$'nin bileşke tersi olur.

@@ -1,7 +1,7 @@
 ---
 title: Kuvvet serileri holomorfturlar
 source: content/N5-complex-analysis/02-complex-power-series/03-cps-holomorphic.md
-source_hash: "b2304953"
+source_hash: "5de7593a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ \left| \frac{f(z + h) - f(z)}{h} - g(z) \right| \le \frac{|h|}{2} \sum_{n=2}^
 Sağdaki toplam sonludur, çünkü ikinci türev serisi $r < R$ noktasında mutlak yakınsar (@lem:cps-derived-radius). Bu yüzden sol taraf $h \to 0$ iken $0$'a yakınsar ve $f'(z) = g(z)$ olur.
 :::
 
+::: lean thm:cps-holomorphic
+:::
+
 Türev serisi yine $R$ yarıçaplı bir kuvvet serisidir. Bu yüzden teoremi istediğimiz kadar kez yeniden uygulayabiliriz.
 
 ::: corollary cor:cps-smooth (Bütün türevler)
@@ -63,6 +66,9 @@ $f(z) = \sum a_n (z - c)^n$ serisinin yarıçapı $R > 0$ olsun.
 Madde 2 için $d_n = a_n - b_n$ olsun ve bir $d_n$ değerinin $0$ olmadığını varsayalım. $m$, bu özelliği taşıyan en küçük $n$ olsun. $c$ yakınında şu eşitlik vardır:
 $$ f(z) - g(z) = (z - c)^m \, q(z) , \qquad q(z) = \sum_{n=m}^{\infty} d_n (z - c)^{n-m} . $$
 $q$ kuvvet serisinin yarıçapı pozitiftir, bu yüzden $q$, $c$ noktasında süreklidir ve $q(c) = d_m \ne 0$ olur. Dolayısıyla $c$ yakınındaki $z$ için $q(z) \ne 0$ olur. $c$ yakınında $z \ne c$ için $f(z) \ne g(z)$ buluruz. Bu, büyük $k$ için $f(z_k) = g(z_k)$ olmasıyla çelişir.
+:::
+
+::: lean prop:cps-coefficients
 :::
 
 Madde 2, N1'deki teklik teoreminden (@cor:ps-uniqueness) daha güçlüdür. Bölüm 4 bunu, özdeşlik teoremi olarak bölgelere genişletir.

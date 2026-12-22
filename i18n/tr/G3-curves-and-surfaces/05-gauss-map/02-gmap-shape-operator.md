@@ -1,7 +1,7 @@
 ---
 title: Şekil operatörü
 source: content/G3-curves-and-surfaces/05-gauss-map/02-gmap-shape-operator.md
-source_hash: "dc40eaa5"
+source_hash: "3461d197"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Gauss dönüşümünün diferansiyeli, her teğet düzlemi kendi içine göndere
 $S$, Gauss dönüşümü $\mathbf{N}$ olan yönlendirilmiş bir regüler yüzey olsun ve $\mathbf{p} \in S$ olsun. $S$ yüzeyinin $\mathbf{p}$ noktasındaki **şekil operatörü** (shape operator) şu doğrusal dönüşümdür:
 $$ W_{\mathbf{p}} = -d\mathbf{N}_{\mathbf{p}} \colon T_{\mathbf{p}}S \to T_{\mathbf{p}}S . $$
 Buna [Weingarten dönüşümü]{.idx} de denir. Bir haritada $W(\mathbf{x}_u) = -\mathbf{N}_u$ ve $W(\mathbf{x}_v) = -\mathbf{N}_v$ olur.
+:::
+
+::: lean def:gmap-shape-operator
 :::
 
 Yönlendirmeyi değiştirdiğimizde $\mathbf{N}$ ve $W_{\mathbf{p}}$ işaret değiştirir. Teğet düzlem, $\mathbb{R}^3$ uzayının iç çarpımını, yani Bölüm 4'teki birinci temel formu taşır. Bu iç çarpıma göre şekil operatörü [[self-adjoint-operator|öz-eşlenik]] bir operatördür (@def:cip-self-adjoint).
@@ -29,6 +32,9 @@ $$ \langle \mathbf{N}_v, \mathbf{x}_u \rangle + \langle \mathbf{N}, \mathbf{x}_{
 Harita pürüzsüzdür, bu yüzden @thm:schwarz ile $\mathbf{x}_{uv} = \mathbf{x}_{vu}$ olur. İki özdeşliği birbirinden çıkarın.
 :::
 
+::: lean thm:gmap-self-adjoint
+:::
+
 ## İkinci temel form
 
 Bir iç çarpım uzayındaki öz-eşlenik bir $W$ dönüşümü, $\mathbf{w} \mapsto \langle W\mathbf{w}, \mathbf{w} \rangle$ ile verilen [[quadratic-form|kuadratik form]]u (@def:quadratic-form) verir ve bu form dönüşümü belirler.
@@ -36,6 +42,9 @@ Bir iç çarpım uzayındaki öz-eşlenik bir $W$ dönüşümü, $\mathbf{w} \ma
 ::: definition def:gmap-second-form (İkinci temel form)
 $S$ yüzeyinin $\mathbf{p}$ noktasındaki **ikinci temel form**u (second fundamental form), $T_{\mathbf{p}}S$ üzerindeki şu kuadratik formdur:
 $$ II_{\mathbf{p}}(\mathbf{w}) = \langle W_{\mathbf{p}}(\mathbf{w}), \mathbf{w} \rangle = -\langle d\mathbf{N}_{\mathbf{p}}(\mathbf{w}), \mathbf{w} \rangle . $$
+:::
+
+::: lean def:gmap-second-form
 :::
 
 $W_{\mathbf{p}}$ gibi $II_{\mathbf{p}}$ formu da yönlendirmeyle birlikte işaret değiştirir. Birinci temel form $I_{\mathbf{p}}$ teğet vektörleri ölçer, $II_{\mathbf{p}}$ ise normalin bu vektörler boyunca nasıl döndüğünü ölçer. Bir haritada ikinci formun, birincisi gibi, üç katsayısı vardır.
@@ -50,6 +59,9 @@ $$ II_{\mathbf{p}}(a\,\mathbf{x}_u + b\,\mathbf{x}_v) = e\,a^2 + 2f\,ab + g\,b^2
 ::: proof
 $\langle \mathbf{N}, \mathbf{x}_u \rangle = 0$ özdeşliğinin $u$'ya göre türevi $\langle \mathbf{N}_u, \mathbf{x}_u \rangle + \langle \mathbf{N}, \mathbf{x}_{uu} \rangle = 0$ olur ve bu $e$'yi verir. $f$ için formüller @thm:gmap-self-adjoint ispatındaki özdeşliklerdir. $\langle \mathbf{N}, \mathbf{x}_v \rangle = 0$ özdeşliğinin $v$'ye göre türevi $g$'yi verir. Son olarak,
 $$ II(a\,\mathbf{x}_u + b\,\mathbf{x}_v) = -\langle a\,\mathbf{N}_u + b\,\mathbf{N}_v, \ a\,\mathbf{x}_u + b\,\mathbf{x}_v \rangle = e\,a^2 + 2f\,ab + g\,b^2 . $$
+:::
+
+::: lean lem:gmap-second-form-coefficients
 :::
 
 Gauss ikinci formu $D$, $D'$, $D''$ harfleriyle yazdı ve birçok kitap $L$, $M$, $N$ yazar. Biz do Carmo'yu izleyerek $e$, $f$, $g$ harflerini kullanıyoruz [@docarmo2016]. @eq:ffm-matrix ile verilen $M$ matrisi ve $B$ matrisi ikisi de simetriktir, ama yalnızca $M$ pozitif tanımlıdır.

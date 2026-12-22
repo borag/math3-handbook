@@ -1,7 +1,7 @@
 ---
 title: Çekirdekler ve yarı çekirdekler
 source: content/D3-graph-theory/09-directed-graphs/07-dig-kernels.md
-source_hash: "0ad4b2bd"
+source_hash: "697296c1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Uzunluğu 3 olan yönlü döngü, tek uzunlukta döngülerin dışarıda bırak�
 
 ::: definition def:dig-semi-kernel (Yarı çekirdek)
 Bir $D$ yönlü çizgesinde, dışındaki her köşenin $S$'ye uzunluğu en çok 2 olan bir yönlü yolla ulaştığı bağımsız bir $S$ kümesine **yarı çekirdek** (semi-kernel) denir.
+:::
+
+::: lean def:dig-semi-kernel
 :::
 
 Her çekirdek bir yarı çekirdektir. Chvátal ve Lovász yayları ters yönde kullandı: yollar $S$'den öbür köşelere gidiyordu. İki biçim aynı teoremdir; biri $D$'ye, öbürü bütün yayları ters çevrilmiş $D$'ye uygulanır.

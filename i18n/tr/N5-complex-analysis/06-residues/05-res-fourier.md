@@ -1,7 +1,7 @@
 ---
 title: Fourier integralleri
 source: content/N5-complex-analysis/06-residues/05-res-fourier.md
-source_hash: "ab8fdd72"
+source_hash: "bc4b5785"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ $$ e^{-z^2} = e^{-x^2 + b^2 - 2ibx} = e^{b^2} e^{-x^2} e^{-i\xi x} . $$
 Dikey kenarlarda $z = \pm R + it$ ve $t$, $0$ ile $b$ arasındadır; $|e^{-z^2}| = e^{-R^2 + t^2} \le e^{-R^2 + b^2}$ olur. Kenarların uzunluğu $|b|$ olduğundan integralleri $0$'a yakınsar. Üst kenar sağdan sola gider, dolayısıyla
 $$ \int_{-R}^{R} e^{-x^2} \, dx - e^{b^2} \int_{-R}^{R} e^{-x^2} e^{-i\xi x} \, dx \to 0 . $$
 İlk integral $\sqrt\pi$'ye yakınsar ve $e^{-b^2} = e^{-\xi^2/4}$'tür.
+:::
+
+::: lean prop:res-gaussian-fourier
 :::
 
 ::: figure fig:res-rectangle {fig=n5-res-rectangle width=0.6}

@@ -1,7 +1,7 @@
 ---
 title: Blaschke çarpımları
 source: content/N5-complex-analysis/11-entire/08-ent-blaschke.md
-source_hash: "c9861971"
+source_hash: "472e94ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ B(z) = e^{i\theta} \prod_{k=1}^{n} \frac{z - a_k}{1 - \bar a_k z} , \qquad a_
 $\mathbb{D} \setminus \{0\}$ içinde bir $a_1, a_2, \dots$ dizisi ve $m \ge 0$ için sonsuz **Blaschke çarpımı** (Blaschke product) şudur:
 $$ B(z) = z^m \prod_{n=1}^{\infty} \frac{|a_n|}{a_n} \, \frac{a_n - z}{1 - \bar a_n z} , $$ {#eq:ent-blaschke-infinite}
 bu tanım çarpımın yakınsadığı durumda geçerlidir.
+:::
+
+::: lean def:ent-blaschke
 :::
 
 Sonlu bir Blaschke çarpımı, $R > 1$ olmak üzere $D(0, R)$ diski üzerinde holomorftur, $a_k$ sıfırlarına sahiptir ve @prop:conf-phi gereğince çember üzerinde $|B| = 1$'dir. Maksimum modül ilkesine göre $\mathbb{D}$ üzerinde $|B| < 1$'dir. $n = 1$ için sonlu Blaschke çarpımları diskin otomorfizmalarıdır (@thm:conf-disc-automorphisms). @fig:ent-blaschke içindeki resim, üçüncü dereceden bir örneği gösteriyor.

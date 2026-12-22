@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/08-labelled-structures/exercises.md
-source_hash: "dc7e9c1b"
+source_hash: "86f3b5a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ reviewed_by: ""
 ::: exercise exr:lbl-involutions-small {level=1 lean=true}
 1. $[4]$ kümesinin 10 involüsyonunu, 2-devirlerinin sayısına göre gruplayarak listeleyin.
 2. @eq:lbl-involutions içindeki toplamla $n \le 6$ için $t_n$ değerlerini hesaplayın ve @prop:lbl-involutions içindeki indirgeme bağıntısını kontrol edin.
+:::
+
+::: lean exr:lbl-involutions-small
 :::
 
 ::: exercise exr:lbl-connected-small {level=1 compute=true}
@@ -41,6 +44,9 @@ $a_n$, $[n]$ kümesinin bütün devirlerinin uzunluğu en çok 3 olan permütasy
 1. $[n]$ kümesinin sabit noktası olmayan dönüşümlerini doğrudan sayın.
 2. @thm:lbl-mappings içinde 1 uzunluklu devirleri çıkararak bunların serisinin $\exp(-T(x))/(1 - T(x))$ olduğunu gösterin.
 3. Bu serinin $n \le 3$ için katsayılarını kontrol edin.
+:::
+
+::: lean exr:lbl-no-fixed-maps
 :::
 
 ::: exercise exr:lbl-zigzag-eight {level=2 compute=true}

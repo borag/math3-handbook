@@ -1,7 +1,7 @@
 ---
 title: Ayrıt örtüleri ve Gallai özdeşlikleri
 source: content/D3-graph-theory/02-general-matchings/07-gmat-gallai-identities.md
-source_hash: "d0167752"
+source_hash: "9f4f0be4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir eşleme, ortak ucu olmayan çok sayıda ayrıt ister. Dual soru, her köşey
 
 ::: definition def:gmat-edge-cover (Ayrıt örtüsü)
 $G$, yalıtılmış köşesi olmayan bir çizge olsun. $G$'nin **ayrıt örtüsü** (edge cover), $G$'nin her köşesinin $L$ içindeki bir ayrıtın ucu olduğu bir $L$ ayrıt kümesidir. Ayrıt örtüsü sayısı $\beta'(G)$, bir ayrıt örtüsünün en küçük büyüklüğüdür.
+:::
+
+::: lean def:gmat-edge-cover
 :::
 
 Yalnız köşesi olan bir çizgenin ayrıt örtüsü yoktur, bu yüzden tanım bu çizgeleri dışarıda bırakır. Bir ayrıt iki köşeyi örter, bu yüzden $\beta'(G) \ge n/2$ olur. Eşitlik ancak ve ancak $G$'nin bir mükemmel eşlemesi varsa sağlanır. $\alpha$, $\beta$, $\nu$ ve $\beta'$ sayıları iki çift oluşturur: biri köşeler için, biri ayrıtlar için.

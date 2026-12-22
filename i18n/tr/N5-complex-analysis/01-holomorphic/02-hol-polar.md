@@ -1,7 +1,7 @@
 ---
 title: Kutupsal biçim ve kökler
 source: content/N5-complex-analysis/01-holomorphic/02-hol-polar.md
-source_hash: "5e56a52e"
+source_hash: "935096ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ z = |z| (\cos\theta + i \sin\theta) $$ {#eq:hol-polar}
 eşitliğini sağlıyorsa $\theta$, $z$'nin bir argümanıdır; bu kavrama **karmaşık sayının argümanı** (argument of a complex number) denir. $z$'nin bütün argümanlarının kümesini $\arg z$ ile yazarız. @eq:hol-polar biçimi $z$'nin kutupsal biçimidir.
 :::
 
+::: lean def:hol-argument
+:::
+
 @prop:elem-circle gereğince birim çemberin $z/|z|$ noktası, tek bir $\theta \in [0, 2\pi)$ için $\cos\theta + i \sin\theta$ olur. Sinüs ve kosinüsün periyodu $2\pi$'dir ve daha küçük bir periyotları yoktur. Bu yüzden $\arg z$ kümesi $\theta + 2\pi\mathbb{Z}$'dir. Yani argüman tek bir açı değil, bir açılar kümesidir. $0$ sayısının argümanı yoktur. N2'nin [[polar-coordinates]] kavramında $|z|$ yarıçap $r$'dir ve her argüman, $z = (r\cos\theta, r\sin\theta)$ olacak şekilde bir $\theta$ açısıdır.
 
 ::: definition def:hol-principal-arg (Esas argüman)
 $z \neq 0$ sayısının $(-\pi, \pi]$ aralığındaki argümanına $z$'nin **esas argüman**ı (principal argument) denir ve bu sayı $\operatorname{Arg} z$ ile yazılır.
+:::
+
+::: lean def:hol-principal-arg
 :::
 
 Örneğin $\operatorname{Arg} i = \pi/2$, $\operatorname{Arg}(-1) = \pi$ ve $\operatorname{Arg}(1 - i) = -\pi/4$'tür, ayrıca $\arg(1 - i) = -\pi/4 + 2\pi\mathbb{Z}$'dir.
@@ -34,6 +40,9 @@ Yani $\theta + \varphi$, $zw$'nin bir argümanıdır ve küme olarak $\arg(zw) =
 
 ::: proof
 @eq:hol-product ile çarpımı açın. $(\cos\theta + i\sin\theta)(\cos\varphi + i\sin\varphi)$ çarpımının gerçek kısmı $\cos\theta\cos\varphi - \sin\theta\sin\varphi = \cos(\theta + \varphi)$, sanal kısmı $\sin\theta\cos\varphi + \cos\theta\sin\varphi = \sin(\theta + \varphi)$'dir. Bu, toplam formüllerinden gelir (@prop:elem-addition).
+:::
+
+::: lean prop:hol-polar-product
 :::
 
 Sabit bir $w \neq 0$ ile çarpma, düzlemin bir dönüşümüdür. @prop:hol-polar-product gereğince bu dönüşüm her noktayı $0$ çevresinde $w$'nin bir argümanı kadar döndürür ve $0$'a uzaklığını $|w|$ ile ölçekler. @fig:hol-multiplication dönüşümü $w = 1 + i$ için gösteriyor. A1'in diliyle, $w = c + di$ ile çarpma, matrisi
@@ -59,6 +68,9 @@ $$ z_k = |w|^{1/n} \Big( \cos\frac{\varphi + 2\pi k}{n} + i \sin\frac{\varphi + 
 Her $z_k$, @eq:hol-de-moivre gereğince denklemi sağlar. $k = 0, \dots, n - 1$ için $(\varphi + 2\pi k)/n$ argümanlarının farkı $2\pi$'den küçüktür, bu yüzden $z_k$ sayıları birbirinden farklıdır. Tersine, $z^n = w$ olsun ve $z = |z|(\cos\theta + i\sin\theta)$ yazalım. O zaman $|z|^n = |w|$'dir ve $n\theta$, $w$'nin bir argümanıdır, yani bir $m$ tam sayısı için $n\theta = \varphi + 2\pi m$'dir. $m = qn + k$ yazalım, burada $0 \le k < n$. O zaman $\theta$ ile $(\varphi + 2\pi k)/n$ arasındaki fark $2\pi q$'dur ve $z = z_k$ olur.
 :::
 
+::: lean prop:hol-roots
+:::
+
 Kökler, $0$ merkezli ve yarıçapı $|w|^{1/n}$ olan çember üzerinde, $n$ kenarlı düzgün bir çokgenin köşelerinde yer alır. @fig:hol-roots, $1 + i$ sayısının beşinci dereceden köklerini gösteriyor. $w = 1$ için $e_k = \cos(2\pi k/n) + i\sin(2\pi k/n)$ kökleri $n$. dereceden birim köklerdir. Herhangi bir $w$ sayısının kökleri $z_0 e_k$'dir.
 
 ::: figure fig:hol-roots {fig=n5-hol-roots width=0.4}
@@ -81,6 +93,9 @@ $\operatorname{Arg}$ fonksiyonu $\mathbb{C} \setminus (-\infty, 0]$ üzerinde s�
 $\operatorname{Re} z > 0$ sağ yarı düzleminde $\operatorname{Arg} z = \arctan(\operatorname{Im} z / \operatorname{Re} z)$'dir ve bu sürekli bir fonksiyondur. $\operatorname{Im} z > 0$ üst yarı düzleminde $\operatorname{Arg} z = \arccos(\operatorname{Re} z / |z|)$'dir, çünkü bu sayı $(0, \pi)$ içindedir, kosinüsü doğrudur ve sinüsü pozitiftir. Alt yarı düzlemde $\operatorname{Arg} z = -\arccos(\operatorname{Re} z / |z|)$'dir. Bu üç açık küme $\mathbb{C} \setminus (-\infty, 0]$ kümesini örter, bu yüzden $\operatorname{Arg}$ orada süreklidir. $x < 0$ için $x + i/n$ noktalarında $\operatorname{Arg} \to \pi$, $x - i/n$ noktalarında $\operatorname{Arg} \to -\pi$'dir.
 
 $\theta$, $\mathbb{C} \setminus \{0\}$ üzerinde sürekli olsun ve $\theta(z) \in \arg z$ sağlasın. $[0, 2\pi]$ üzerinde $g(t) = (\theta(\cos t + i \sin t) - t)/2\pi$ fonksiyonu süreklidir ve tam sayı değerleri alır, bu yüzden ara değer teoremi gereğince sabittir. Ama $\cos t + i\sin t$, $t = 0$ ve $t = 2\pi$ için aynı noktadır, dolayısıyla $g(2\pi) = g(0) - 1$ olur. Bu bir çelişkidir.
+:::
+
+::: lean prop:hol-arg-continuous
 :::
 
 İspatın ikinci kısmı, N2'deki dolanım sayısının yeni bir biçimidir: $0$ çevresinde bir kez dolanan bir noktayı izleyen açı $2\pi$ kadar artar (@def:winding-number). Bölüm 2, logaritma için aynı engelle karşılaşır ve Bölüm 3 bunu bir integrale dönüştürür.

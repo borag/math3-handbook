@@ -1,7 +1,7 @@
 ---
 title: Birinci temel form
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/01-ffm-definition.md
-source_hash: "293e4312"
+source_hash: "a560ecbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir yüzey, her teğet düzlemde $\mathbb{R}^3$ uzayının iç çarpımını mir
 
 ::: definition def:ffm-first-fundamental-form (Birinci temel form)
 $S$ regüler bir yüzey ve $\mathbf{p} \in S$ olsun. $S$ yüzeyinin $\mathbf{p}$ noktasındaki **birinci temel form**u (first fundamental form), $T_{\mathbf{p}}S$ üzerinde $I_{\mathbf{p}}(\mathbf{w}) = \langle \mathbf{w}, \mathbf{w} \rangle = \lVert \mathbf{w} \rVert^2$ ile verilen [[quadratic-form|kuadratik form]]dur.
+:::
+
+::: lean def:ffm-first-fundamental-form
 :::
 
 $I_{\mathbf{p}}$ formu, $T_{\mathbf{p}}S$ üzerindeki iç çarpımı $2\langle \mathbf{w}_1, \mathbf{w}_2 \rangle = I_{\mathbf{p}}(\mathbf{w}_1 + \mathbf{w}_2) - I_{\mathbf{p}}(\mathbf{w}_1) - I_{\mathbf{p}}(\mathbf{w}_2)$ eşitliğiyle belirler. İkisine de birinci temel form deriz.
@@ -52,6 +55,9 @@ Profil eğrisi birim hızlıysa $G = 1$ olur.
 
 ::: proof
 $\mathbf{x}_u = (-f\sin u, f\cos u, 0)$ ve $\mathbf{x}_v = (f'\cos u, f'\sin u, g')$ elde ederiz. Böylece $E = f^2$, $F = -ff'\sin u\cos u + ff'\sin u\cos u = 0$ ve $G = f'^2 + g'^2$ olur.
+:::
+
+::: lean prop:ffm-revolution
 :::
 
 Küre, $f = \cos v$, $g = \sin v$ durumudur. $f = A + R\cos v$ ve $g = R\sin v$ olan [[torus|simit]]te $E = (A + R\cos v)^2$, $F = 0$ ve $G = R^2$ olur.

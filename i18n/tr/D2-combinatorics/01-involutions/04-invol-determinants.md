@@ -1,7 +1,7 @@
 ---
 title: Determinantlar işaretli toplamlar olarak
 source: content/D2-combinatorics/01-involutions/04-invol-determinants.md
-source_hash: "d609e11c"
+source_hash: "7a04d293"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $\tau$, $u$ ile $v$'nin yerini değiştirsin. $T' = \iota(T)$ turnuvasında $\ta
 @thm:invol-signed-sum ve @eq:invol-tournament-sum gereğince çarpım, sabit noktalar, yani puanları farklı olan turnuvalar üzerindeki işaretli toplamdır. @lem:invol-distinct-scores gereğince bunlar geçişli turnuvalardır. Geçişli bir turnuvanın puanları, $[n]$ kümesinin tek bir $\sigma$ permütasyonu için $s_k = \sigma(k) - 1$ olur ve her $\sigma$ bir turnuva verir. $i$ oyuncusu $j$'yi ancak ve ancak $\sigma(i) > \sigma(j)$ ise yener. Böylece $i < j$ için küçük oyuncu ancak ve ancak $(i, j)$ çifti $\sigma$'nın bir inversiyonu ise kazanır ve $(-1)^{e(T)} = \operatorname{sgn} \sigma$ olur. Sabit noktalar üzerindeki toplam şudur:
 $$ \sum_{\sigma} \operatorname{sgn} \sigma \; x_1^{\sigma(1) - 1} \cdots x_n^{\sigma(n) - 1} = \det \bigl( x_i^{\,j-1} \bigr) $$
 burada son eşitlik @thm:det-formula gereğince geçerlidir.
+:::
+
+::: lean thm:invol-vandermonde-tournaments
 :::
 
 @fig:invol-tournament içindeki resim, $n = 4$ için involüsyonun eşlediği bir çifti gösterir. $[4]$ üzerindeki $2^6 = 64$ turnuvadan $4! = 24$ geçişli olan kalır, öbür 40 turnuva 20 çift hâlinde sadeleşir.

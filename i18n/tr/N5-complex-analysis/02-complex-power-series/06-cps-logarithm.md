@@ -1,7 +1,7 @@
 ---
 title: Logaritmalar
 source: content/N5-complex-analysis/02-complex-power-series/06-cps-logarithm.md
-source_hash: "9e05a24a"
+source_hash: "b8c09a21"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Gerçekten de $e^w = z$, $e^{\operatorname{Re} w} = |z|$ demektir ve $\operatorn
 
 ::: definition def:cps-branch-log (Logaritmanın dalı)
 $U \subseteq \mathbb{C} \setminus \{0\}$ açık bir küme olsun. Her $z \in U$ için $e^{L(z)} = z$ olan sürekli bir $L \colon U \to \mathbb{C}$ fonksiyonuna $U$ üzerinde **logaritmanın dalı** (branch of the logarithm) denir.
+:::
+
+::: lean def:cps-branch-log
 :::
 
 ## Dallar hakkında iki olgu
@@ -30,6 +33,9 @@ $h \to 0$ iken $L$'nin sürekliliğinden $w_h \to w$ olur. $(e^{w_h} - e^w)/(w_h
 2. $k(z) = (L_1(z) - L(z))/(2\pi i)$ fonksiyonu $U$ üzerinde süreklidir. $e^{L_1(z)} = e^{L(z)}$ olduğundan ve @thm:cps-exp-periodic gereğince değerleri tam sayıdır. Bağlantılı bir küme üzerinde tam sayı değerli sürekli bir fonksiyon sabittir (@prop:mcon-constant).
 :::
 
+::: lean thm:cps-branches
+:::
+
 Yani bir bölge üzerindeki bir dal, tek bir noktadaki değeriyle belirlenir.
 
 ## Esas logaritma
@@ -42,6 +48,9 @@ $$ \mathbb{C}^- = \mathbb{C} \setminus (-\infty, 0] , $$
 $\mathbb{C} \setminus \{0\}$ üzerinde
 $$ \operatorname{Log} z = \ln |z| + i \operatorname{Arg} z . $$ {#eq:cps-principal-log}
 ile verilen fonksiyona **esas logaritma** (principal logarithm) denir.
+:::
+
+::: lean def:cps-principal-log
 :::
 
 @eq:cps-all-logs gereğince, her $z \ne 0$ için $e^{\operatorname{Log} z} = z$ olur. $\ln |z|$ ve $\operatorname{Arg} z$ sürekli olduğundan, $\operatorname{Log}$ yarıklı düzlemde süreklidir. Yani $\mathbb{C}^-$ üzerinde logaritmanın bir dalıdır ve @thm:cps-branches gereğince orada holomorftur, türevi $1/z$'dir. Pozitif gerçek eksende doğal logaritmadır. @prop:cps-exp-strip içindeki şerit üzerinde üstel fonksiyonun tersidir: ancak ve ancak $-\pi < \operatorname{Im} w \le \pi$ ise $\operatorname{Log}(e^w) = w$ olur.
@@ -85,6 +94,9 @@ $$ g'(z) = \sum_{n=1}^{\infty} (-1)^{n+1} z^{n-1} = \frac{1}{1 + z} . $$
 Disk üzerinde $h(z) = (1 + z) e^{-g(z)}$ olsun. O zaman $h'(z) = e^{-g(z)} - (1 + z) g'(z) e^{-g(z)} = 0$ olur. Bir bölgede türevi $0$ olan fonksiyon sabittir (@thm:hol-zero-derivative), bu yüzden $h(z) = h(0) = 1$ ve $e^{g(z)} = 1 + z$ olur. Böylece $g(z)$, disk üzerinde $1 + z$'nin logaritmasının bir dalıdır.
 
 $|z| < 1$ için $1 + z$ noktası yarıklı düzlemde bulunur, bu yüzden $\operatorname{Log}(1 + z)$ ikinci böyle bir daldır. İkisi de $z = 0$'da sıfır olur, dolayısıyla @thm:cps-branches gereğince aynıdırlar.
+:::
+
+::: lean prop:cps-log-series
 :::
 
 $z$ yerine $-z$ konunca önerme, $|z| < 1$ için $-\operatorname{Log}(1 - z) = \sum_{n \ge 1} z^n/n$ eşitliğini verir.

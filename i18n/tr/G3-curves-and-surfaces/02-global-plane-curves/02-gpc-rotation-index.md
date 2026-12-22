@@ -1,7 +1,7 @@
 ---
 title: Dönme indeksi
 source: content/G3-curves-and-surfaces/02-global-plane-curves/02-gpc-rotation-index.md
-source_hash: "b26ef373"
+source_hash: "f5016346"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $C^k$ sınıfından kapalı bir regüler eğri $\boldsymbol{\gamma} : [a, b] \to
 $[a, b]$ üzerinde $C^1$ sınıfından kapalı bir regüler düzlem eğrisi $\boldsymbol{\gamma}$ için **dönme indeksi** (rotation index) şu tam sayıdır:
 $$ n_{\boldsymbol{\gamma}} = \frac{\theta(b) - \theta(a)}{2\pi} , $$
 burada $\theta$, $\boldsymbol{\gamma}$'nın bir açı fonksiyonudur.
+:::
+
+::: lean def:gpc-rotation-index
 :::
 
 ::: theorem thm:gpc-rotation-integer (Dönme indeksinin özellikleri)

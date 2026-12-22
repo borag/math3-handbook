@@ -1,7 +1,7 @@
 ---
 title: Laurent serisi
 source: content/N5-complex-analysis/05-laurent/01-laur-annulus.md
-source_hash: "73c9d89a"
+source_hash: "51d0e413"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,12 +15,18 @@ $a \in \mathbb{C}$ ve $0 \le r < R \le \infty$ olsun. Merkezi $a$, yarıçaplar�
 $$ A(a; r, R) = \{ z \in \mathbb{C} : r < |z - a| < R \} . $$
 :::
 
+::: lean def:laur-annulus
+:::
+
 $r = 0$ için dairesel halka, $D'(a, R) = D(a, R) \setminus \{a\}$ delinmiş diskidir. $R = \infty$ için kapalı $\bar D(a, r)$ diskinin dışıdır ve $A(a; 0, \infty)$, $a$ noktası çıkarılmış düzlemdir.
 
 ::: definition def:laur-laurent-series (Laurent serisi)
 Merkezi $a$ olan bir **Laurent serisi** (Laurent series) şu biçimde bir seridir:
 $$ \sum_{n = -\infty}^{\infty} c_n (z - a)^n $$ {#eq:laur-series}
 Burada $c_n$, $n \in \mathbb{Z}$ için karmaşık katsayılardır. $\sum_{n \ge 0} c_n (z - a)^n$ ve $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ serilerinin ikisi de yakınsadığında seri $z$ noktasında yakınsar ve toplamı bu iki toplamın toplamıdır.
+:::
+
+::: lean def:laur-laurent-series
 :::
 
 İki parça, serinin negatif olmayan kısmı ve negatif kısmıdır. $1/R = \limsup |c_n|^{1/n}$ ve $r = \limsup |c_{-n}|^{1/n}$ olsun; limsuplar $n \to \infty$ için alınır. Cauchy-Hadamard formülü (@thm:cps-cauchy-hadamard) gereğince negatif olmayan kısım $|z - a| < R$ için mutlak yakınsar ve $|z - a| > R$ için ıraksar. Negatif kısım, $w = 1/(z - a)$ ile $\sum_{n \ge 1} c_{-n} w^n$ kuvvet serisidir ve yarıçapı $1/r$'dir. Bu yüzden $|z - a| > r$ için mutlak yakınsar ve $|z - a| < r$ için ıraksar.
@@ -87,6 +93,9 @@ $$ |c_n| \le \frac{M(\rho)}{\rho^n} . $$ {#eq:laur-estimate}
 
 ::: proof
 Çemberin uzunluğu $2\pi\rho$'dur ve çember üzerinde $|f(\zeta) (\zeta - a)^{-n-1}| \le M(\rho) \rho^{-n-1}$'dir. @eq:laur-coefficients eşitliğine @thm:cint-estimate uzunluk kestirimini uygulayın.
+:::
+
+::: lean prop:laur-coefficients
 :::
 
 $n < 0$ için sınır $M(\rho) \rho^{|n|}$'dir. $\rho$ küçükken ve $M(\rho)$ sınırlı kalırken bu sınır küçüktür. Riemann teoreminin fikri budur; bu teorem @sec:laur-classification kısmındadır.

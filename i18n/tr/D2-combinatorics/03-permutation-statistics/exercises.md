@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/03-permutation-statistics/exercises.md
-source_hash: "a60bea49"
+source_hash: "6a046f57"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $31524$, $2413$ ve $54321$ permütasyonları için $\operatorname{inv}$, $\opera
 Her $w$ permütasyonu için $\operatorname{inv}(w^{-1}) = \operatorname{inv}(w)$ olduğunu, $w$'nin inversiyonları ile $w^{-1}$'in inversiyonları arasında bir eşleme kurarak gösterin. $w \mapsto w^{-1}$ dönüşümü, @fig:pst-inversion-diagram içindeki resimde $w$'nin grafiğine ne yapar?
 :::
 
+::: lean exr:pst-inverse-inversions
+:::
+
 ::: exercise exr:pst-average-inversions {level=2}
 $\operatorname{inv}(w)$ değerinin $w \in S_n$ üzerinden ortalamasının $n (n - 1)/4$ olduğunu iki yolla gösterin.
 
@@ -37,6 +40,9 @@ $\operatorname{inv}(w)$ değerinin $w \in S_n$ üzerinden ortalamasının $n (n 
 
 ::: exercise exr:pst-sign-sum {level=2 lean=true}
 @eq:pst-inversion-gf ve @eq:pst-macmahon eşitliklerinde $q = -1$ koyun. $n \ge 2$ için $[n]$ kümesinin çift permütasyonlarının sayısının tek permütasyonlarının sayısına eşit olduğunu ve majör indeksi çift olan permütasyonların sayısının majör indeksi tek olanların sayısına eşit olduğunu sonucunu çıkarın.
+:::
+
+::: lean exr:pst-sign-sum
 :::
 
 ::: exercise exr:pst-des-gf {level=2 compute=true}

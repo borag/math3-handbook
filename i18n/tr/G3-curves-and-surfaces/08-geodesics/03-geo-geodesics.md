@@ -1,7 +1,7 @@
 ---
 title: Jeodezikler ve denklemleri
 source: content/G3-curves-and-surfaces/08-geodesics/03-geo-geodesics.md
-source_hash: "c37d63bc"
+source_hash: "e1c17aa0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \frac{D\boldsymbol{\gamma}'}{dt} = \mathbf{0} \quad \text{şu değerlerin her
 $U$ açık kümesinde $E$, $F$, $G$ metriğine sahip soyut bir yüzeyde (@def:egr-abstract-metric), $U$ içindeki bir $(u(t), v(t))$ eğrisi, aşağıdaki @eq:geo-equations denklemlerini sağlıyorsa jeodeziktir.
 :::
 
+::: lean def:geo-geodesic
+:::
+
 @def:geo-covariant-derivative gereğince, $S \subseteq \mathbb{R}^3$ üzerindeki bir eğri, ancak ve ancak ivmesi $\boldsymbol{\gamma}''$ her $t$ için $S$'ye normal ise jeodeziktir. Sabit eğriler, hızı $\mathbf{0}$ olan jeodeziklerdir. Bir düzlemde $D\boldsymbol{\gamma}'/dt = \boldsymbol{\gamma}''$ olur, bu yüzden jeodezikler $\mathbf{p} + t\mathbf{w}$ eğrileridir, yani sabit hızlı doğrulardır. Birim kürenin $(\cos t, \sin t, 0)$ ekvatoru bir jeodeziktir, çünkü ivmesi $-\boldsymbol{\gamma}$ normaldir.
 
 ::: proposition prop:geo-constant-speed (Jeodezikler sabit hızlıdır)
@@ -24,6 +27,9 @@ Bir jeodezik sabit hızlıdır. Yönlendirilmiş bir yüzey üzerindeki regüler
 
 ::: proof
 @eq:geo-covariant-rules gereğince, bir jeodezik için $\langle \boldsymbol{\gamma}', \boldsymbol{\gamma}' \rangle' = 2\langle D\boldsymbol{\gamma}'/dt, \boldsymbol{\gamma}' \rangle = 0$ olur. İkinci önerme için $\boldsymbol{\gamma}$ eğrisinin sabit hızı $c > 0$ olsun ve $\boldsymbol{\alpha}(s) = \boldsymbol{\gamma}(s/c)$ onun yay uzunluğuyla yeniden parametrizasyonu olsun. O zaman karşılık gelen noktalarda $D\boldsymbol{\gamma}'/dt = c^2\,D\boldsymbol{\alpha}'/ds$ olur ve @eq:geo-split gereğince bu $c^2 \kappa_g\,\mathbf{N} \times \mathbf{T}$ eder. Bu ifade ancak ve ancak $\kappa_g = 0$ ise sıfırdır.
+:::
+
+::: lean prop:geo-constant-speed
 :::
 
 Hız koşulu gereklidir. $(\cos t^3, \sin t^3, 0)$ eğrisi ekvator boyunca gider ve ekvatorda $\kappa_g = 0$ olur, ama hızı $3t^2$ sabit değildir, bu yüzden jeodezik değildir. Jeodezik, $\kappa_g = 0$ olan bir eğri ile yay uzunluğuyla orantılı bir parametrenin birleşimidir.
@@ -38,6 +44,9 @@ $S$ üzerinde sabit hızlı bir $\boldsymbol{\gamma}$ eğrisi, ancak ve ancak e�
 Sabit hızı $c > 0$ olan bir eğri için $\boldsymbol{\gamma}'' = c^2\kappa\,\mathbf{n}$ olur, çünkü yay uzunluğuyla yeniden parametrizasyonunun ivmesi $\kappa\,\mathbf{n}$ olur. Bu yüzden $\boldsymbol{\gamma}''$ vektörü, ancak ve ancak $\kappa = 0$ ya da $\mathbf{n} = \pm\mathbf{N}$ ise $S$'ye normaldir. $c = 0$ için eğri sabittir ve iki taraf da doğrudur.
 :::
 
+::: lean prop:geo-principal-normal
+:::
+
 Bir [[surface-of-revolution|dönel yüzeyin]] yay uzunluğuyla orantılı parametreli her meridyeni bir jeodeziktir. Meridyen, eksenden geçen bir $P$ düzleminde yer alır ve $P$'ye göre yansıma yüzeyi kendine götürür ve meridyeni sabit bırakır. Bu yüzden $\mathbf{N}$ ve asal normal $P$ içinde yer alır ve $\mathbf{T}$'ye diktir, dolayısıyla $\mathbf{n} = \pm\mathbf{N}$ olur. Bir kürenin her büyük çemberinin asal normali, $\mathbf{N}$ boyunca merkeze doğrudur.
 
 ::: proposition prop:geo-equations (Jeodezik denklemleri)
@@ -48,6 +57,9 @@ Burada semboller $(u(t), v(t))$ noktasında alınır. Bunlara **jeodezik denklem
 
 ::: proof
 Hız $\boldsymbol{\gamma}' = u'\,\mathbf{x}_u + v'\,\mathbf{x}_v$ olur. @eq:geo-covariant-chart içinde $a = u'$ ve $b = v'$ yazın.
+:::
+
+::: lean prop:geo-equations
 :::
 
 @eq:geo-equations sistemi ikinci mertebedendir ve doğrusal değildir. Soyut bir yüzeyde jeodeziğin tanımı budur ve bu bölümde yalnızca @eq:geo-equations denklemlerini kullanan her sonuç soyut yüzeyler için de geçerlidir.
@@ -95,6 +107,9 @@ Yani kürenin jeodezikleri, sabit hızla gidilen büyük çemberler ve sabit eğ
 
 ::: proof
 $\mathbf{p}$ ve $\mathbf{w}/\lVert \mathbf{w} \rVert$ vektörleri ortonormaldir, bu yüzden eğri küre üzerinde yer alır. $t = 0$ anında doğru noktaya ve doğru hıza sahiptir ve $\boldsymbol{\gamma}'' = -\lVert \mathbf{w} \rVert^2\,\boldsymbol{\gamma}$ vektörü $\boldsymbol{\gamma}(t)$ noktasında küreye normaldir. Bu yüzden eğri bir jeodeziktir ve @thm:geo-existence gereğince bu özellikteki tek jeodeziktir. İzi, $\mathbf{p}$ ve $\mathbf{w}$ tarafından gerilen düzlemdeki büyük çemberdir.
+:::
+
+::: lean prop:geo-sphere
 :::
 
 Kürenin birbirinin tam karşısında olmayan iki noktasından tek bir büyük çember geçer. Bu çember, aralarında biri kısa biri uzun iki jeodezik yay verir ve ikisi de jeodeziktir. Yani bir jeodezik, uç noktaları arasındaki en kısa eğri olmak zorunda değildir. Birbirinin tam karşısındaki iki noktadan sonsuz sayıda büyük çember geçer.

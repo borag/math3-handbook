@@ -1,7 +1,7 @@
 ---
 title: Bir ağın eğriliği
 source: content/G3-curves-and-surfaces/06-gauss-curvature/07-gcv-discrete.md
-source_hash: "0b798911"
+source_hash: "969f40a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir iç köşe $\mathbf{x}_i$ çevresinde, $\mathbf{x}_i$ noktasındaki açılar
 
 ::: definition def:gcv-angle-defect (Açı eksikliği)
 Bir ağın $\mathbf{x}_i$ köşesindeki **açı eksikliği** (angle defect) $D_i = 2\pi - (\theta_1 + \cdots + \theta_m)$ sayısıdır. $A_i$, $\mathbf{x}_i$ köşesindeki üçgenlerin toplam alanının üçte biri olsun. $D_i/A_i$ oranı, $\mathbf{x}_i$ köşesindeki ayrık Gauss eğriliğidir.
+:::
+
+::: lean def:gcv-angle-defect
 :::
 
 @fig:gcv-angle-defect içindeki gibi, $\mathbf{x}_i$ köşesindeki üçgenleri bir ayrıt boyunca kesin ve her birinin kendi kenar uzunluklarını koruyarak düzleme serin. $D_i > 0$ ise aralarında bir boşluk kalır ve köşe bir koninin tepesidir. $D_i < 0$ ise üst üste biner ve köşe bir eyerdir. $D_i = 0$ ise kapanır ve üçgenler gerilmeden düz serilebilir.
@@ -53,6 +56,9 @@ Girdi: $\mathbf{x}_i$ köşeleri ve üçgenleri olan kapalı bir ağ.
 1. Her köşe için $D_i = 2\pi$, $A_i = 0$ ve $\mathbf{L}_i = \mathbf{0}$ olsun.
 2. Her üçgen ve üç köşesinden her biri $\mathbf{x}_l$ için, karşı ayrıt $\mathbf{x}_i\mathbf{x}_j$ olmak üzere: $\mathbf{x}_l$ noktasındaki $\theta$ açısını ve kotanjantını bulun. $D_l$ değerinden $\theta$ çıkarın, üçgenin alanının üçte birini $A_l$ değerine ekleyin, $\frac12\cot\theta\,(\mathbf{x}_j - \mathbf{x}_i)$ vektörünü $\mathbf{L}_i$ değerine ekleyin ve $\mathbf{L}_j$ değerinden çıkarın.
 3. $A_i$, $D_i$ ve $\mathbf{L}_i$ değerlerini döndürün. O zaman $D_i/A_i$, $K$ için, $\langle \mathbf{L}_i, \mathbf{N}_i \rangle/(2A_i)$ de $H$ için bir yaklaşımdır.
+:::
+
+::: lean alg:gcv-discrete
 :::
 
 Her açı, bir vektörel çarpımın normu ve bir iç çarpım ile `atan2` kullanılarak bulunur; bu yöntem küçük ve büyük açılar için hassastır.

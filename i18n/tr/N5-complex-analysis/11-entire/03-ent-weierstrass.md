@@ -1,7 +1,7 @@
 ---
 title: Weierstrass çarpanlara ayırma teoremi
 source: content/N5-complex-analysis/11-entire/03-ent-weierstrass.md
-source_hash: "319e5185"
+source_hash: "5b97aaab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Fikir, $1 - w$ ifadesini, logaritmasının ilk terimlerini yok eden bir üstel i
 ::: definition def:ent-elementary-factor (Temel çarpan)
 Şu tam fonksiyonlara **temel çarpan** (elementary factor) denir:
 $$ E_0(w) = 1 - w , \qquad E_p(w) = (1 - w) \exp \Big( w + \frac{w^2}{2} + \cdots + \frac{w^p}{p} \Big) \quad (p \ge 1) . $$
+:::
+
+::: lean def:ent-elementary-factor
 :::
 
 Her $E_p$ fonksiyonunun yalnızca bir sıfırı vardır: $w = 1$ noktasında, basit bir sıfır. $w = 0$ yakınında $E_p(w)$, $p + 1$ mertebesine kadar $1$'e yakındır; bunu ifade eden sınır kapalı diskin tamamında geçerlidir.

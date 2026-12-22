@@ -1,7 +1,7 @@
 ---
 title: Logaritmik türev
 source: content/N5-complex-analysis/07-argument-principle/01-argp-log-derivative.md
-source_hash: "4401fe55"
+source_hash: "5a3f95c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $f$'nin sıfırının olmadığı bir diskte, holomorf bir $g$ için $f = e^{g}$
 
 ::: definition def:argp-log-derivative (Logaritmik türev)
 $f$, $U$ açık kümesinde meromorf olsun (@def:laur-meromorphic) ve $U$'nun hiçbir bileşeninde özdeş olarak $0$ olmasın. $U$ üzerindeki $f'/f$ meromorf fonksiyonuna $f$'nin **logaritmik türev**i (logarithmic derivative) denir.
+:::
+
+::: lean def:argp-log-derivative
 :::
 
 $f'/f$ oranı, $f$'nin holomorf olduğu ve $0$ olmadığı her noktada holomorftur. Diğer tekil noktaları $f$'nin sıfırları ve kutupları arasında bulunur. Bunlar, her bileşende @prop:cif-zeros-isolated gereğince ve meromorf fonksiyonun tanımıyla, $U$ içinde yığılma noktası olmayan bir küme oluşturur.
@@ -36,6 +39,9 @@ $f$, $U$ üzerinde meromorf olsun ve $a \in U$ yakınında özdeş olarak $0$ ol
 Her durumda, $a$ merkezli bir disk üzerinde $f(z) = (z - a)^k g(z)$ yazılır. Burada $k \in \mathbb{Z}$, $g$ ise diskte sıfırı olmayan holomorf bir fonksiyondur. Mertebesi $m$ olan bir sıfır için bu, $k = m$ ile @prop:cif-factor sonucudur. Mertebesi $m$ olan bir kutup için bu, $k = -m$ ile @thm:laur-pole-order sonucudur. Üçüncü durumda $k = 0$ ve $g = f$ alınır. @eq:argp-log-rules gereğince
 $$ \frac{f'(z)}{f(z)} = \frac{k}{z - a} + \frac{g'(z)}{g(z)} , $$
 olur ve $g'/g$ disk üzerinde holomorftur. Böylece $\operatorname{Res}(f'/f, a) = k$ bulunur (@def:res-residue).
+:::
+
+::: lean prop:argp-log-derivative-residues
 :::
 
 ::: example ex:argp-log-derivative (Üç logaritmik türev)

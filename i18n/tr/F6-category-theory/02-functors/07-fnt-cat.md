@@ -1,7 +1,7 @@
 ---
 title: Kategoriler kategorisi
 source: content/F6-category-theory/02-functors/07-fnt-cat.md
-source_hash: "a4079537"
+source_hash: "4d018146"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ O zaman, bütün $X$ ve $Y$ için $F(X, -) = L_X$ ve $F(-, Y) = M_Y$ olan tek bi
 $\mathcal{C} \times \mathcal{D}$ içinde $(f, g) = (f, 1_{Y'}) \circ (1_X, g) = (1_{X'}, g) \circ (f, 1_Y)$ olur. Bu yüzden verilen kısıtlamalara sahip bir $F$ funktörü için $F(X, Y) = L_X(Y)$ ve $F(f, g) = L_{X'}(g) \circ M_Y(f)$ olmak zorundadır ve $F$ tektir. $F$'yi bu biçimde tanımlayın. O zaman $F(1_X, g) = L_X(g) \circ M_Y(1_X) = L_X(g)$ ve $F(f, 1_Y) = L_{X'}(1_Y) \circ M_Y(f) = M_Y(f)$ olur, yani $F$ verilen kısıtlamalara sahiptir ve $F(1_X, 1_Y) = 1$ olur. $f_1 \colon X \to X'$, $f_2 \colon X' \to X''$, $g_1 \colon Y \to Y'$ ve $g_2 \colon Y' \to Y''$ olmak üzere $(f_2, g_2) \circ (f_1, g_1)$ için şu eşitlik geçerlidir:
 $$ F(f_2, g_2) \circ F(f_1, g_1) = L_{X''}(g_2) \circ M_{Y'}(f_2) \circ L_{X'}(g_1) \circ M_Y(f_1) . $$
 $f_2$ ve $g_1$ için varsayım ortadaki çifti $L_{X''}(g_1) \circ M_Y(f_2)$ ile değiştirir. Sonra $L_{X''}$ ve $M_Y$ yasaları $L_{X''}(g_2 \circ g_1) \circ M_Y(f_2 \circ f_1) = F(f_2 \circ f_1, g_2 \circ g_1)$ eşitliğini verir.
+:::
+
+::: lean thm:fnt-bifunctor
 :::
 
 $\operatorname{Hom}$ için varsayım birleşme özelliğidir: sonradan $g$ ile ve önceden $f$ ile bileşke almak iki sırayla da yapılabilir. Teoremin doğal dönüşümler için bir eşi vardır. $F, G \colon \mathcal{C} \times \mathcal{D} \to \mathcal{E}$ birer funktör ve $\alpha_{X, Y} \colon F(X, Y) \to G(X, Y)$ bir morfizma ailesi olsun. $\alpha$, sabit her $Y$ için $X$'te doğal ve sabit her $X$ için $Y$'de doğalsa, $F \Rightarrow G$ dönüşümü olarak doğaldır. $(f, g)$ için kare, ispattaki çarpanlara ayırma sayesinde $(f, 1)$ karesi ile $(1, g)$ karesinin yan yana konmasıyla elde edilir. Böylece “her değişkende doğal” ile “doğal” aynı anlama gelir.

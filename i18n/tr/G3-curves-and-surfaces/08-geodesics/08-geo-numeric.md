@@ -1,7 +1,7 @@
 ---
 title: Bilgisayarla jeodezikler
 source: content/G3-curves-and-surfaces/08-geodesics/08-geo-numeric.md
-source_hash: "35af9496"
+source_hash: "3cf8e163"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Girdi: semboller, bir başlangıç durumu $\mathbf{y}_0 = (u_0, v_0, u_0', v_0')
 3. $\mathbf{y}_0, \dots, \mathbf{y}_n$ değerlerini döndürün.
 :::
 
+::: lean alg:geo-integrate
+:::
+
 Testler programı bildiğimiz cevaplarla karşılaştırır. Birim kürede, $(u, v) = (0, 0)$ noktasından $(\cos 0.7, \sin 0.7)$ birim hızıyla çıkan jeodezik, @prop:geo-sphere gereğince bir büyük çemberdir. $0 \le t \le 2.5$ aralığında $2500$ adımla uzaydaki en büyük hata $2.9 \times 10^{-14}$ olur. $A = 2$ ve $R = 0.8$ olan simit üzerinde, üç jeodeziğin Clairaut sabitleri $40$ süresi boyunca yaklaşık $10^{-14}$ hassasiyetle sabit kalır; @thm:geo-clairaut de bunu söyler. Metriğin farklarından elde edilen sembollerle, $5$ süresinden sonra bir jeodezik, tam sembollerle bulunandan $9.3 \times 10^{-7}$ uzakta biter.
 
 ## Atış
@@ -55,6 +58,9 @@ Girdi: semboller, haritada $(p_1, p_2)$ ve $(q_1, q_2)$ noktaları, bir ilk tahm
 2. $\lVert \mathbf{F}(\mathbf{w}) \rVert$ toleransın altındaysa ya da yinelemeler bittiyse $\mathbf{w}$ ve $\lVert \mathbf{F}(\mathbf{w}) \rVert$ değerlerini döndürün.
 3. $j = 1, 2$ için, $\mathbf{F}'(\mathbf{w})$ matrisi $J$'nin $j$-inci sütununu $(\mathbf{F}(\mathbf{w} + \delta\mathbf{e}_j) - \mathbf{F}(\mathbf{w} - \delta\mathbf{e}_j))/(2\delta)$ olarak oluşturun.
 4. $\mathbf{w}$ yerine $\mathbf{w} - J^{-1}\mathbf{F}(\mathbf{w})$ yazın ve adım 1'e gidin.
+:::
+
+::: lean alg:geo-shooting
 :::
 
 Programın `Shoot` fonksiyonu bu adımları yapar. Test, $A = 2$ ve $R = 0.8$ olan simit üzerinde $\mathbf{p} = \mathbf{x}(0, 0.3)$ noktasından $\mathbf{q} = \mathbf{x}(1.5, 2.0)$ noktasına, $400$ adım ve $\delta = 10^{-6}$ ile atış yapar. $\mathbf{w} = (1.5, 1.7)$ tahmini kötüdür ve ilk Newton adımı $(0.0147, 14.32)$ noktasına fırlar, ama yedi adımdan sonra $\mathbf{w} = (0.687829470, 3.442596155)$ değerinde durur ve jeodezik haritada $\mathbf{q}$ noktasını $6.7 \times 10^{-15}$ ile ıskalar. Uzunluğu, $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$ hızına eşittir. @fig:geo-shooting içindeki resim denemeleri ve ıskayı gösterir. Son adımlarda doğru basamak sayısı her adımda yaklaşık iki katına çıkar; Newton yöntemi basit bir kökün yakınında bunu vaat eder.
@@ -75,6 +81,9 @@ Girdi: semboller, türeviyle birlikte bir $c(t) = (u(t), v(t))$ eğrisi, $c(0)$ 
 1. $\mathbf{f}(t, 0, a, b) = (1, 0, r_1, r_2)$ olsun. Burada $r_k = -\sum_{i, j} \Gamma^k_{ij}(c(t))\,c_i'(t)\,w_j$ ve $w = (a, b)$.
 2. $\mathbf{y}' = \mathbf{f}(\mathbf{y})$ sistemini $(0, 0, a_0, b_0)$ noktasından @alg:geo-integrate ile $T$ süresi ve $n$ adımla çözün.
 3. $\mathbf{y}_n$'nin son iki bileşenini döndürün.
+:::
+
+::: lean alg:geo-transport
 :::
 
 Test, $\mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ birim vektörünü birim kürenin enlem çemberleri etrafında $4000$ adımla taşır ve sonucu @eq:geo-latitude-rotation ile karşılaştırır. $v_0 = 0.3$, $\pi/6$ ve $1.2$ için hata en çok $2.2 \times 10^{-13}$ olur. $v_0 = \pi/6$ için vektör kendisinin negatifi olarak geri gelir.

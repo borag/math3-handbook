@@ -1,7 +1,7 @@
 ---
 title: Normal eğrilik
 source: content/G3-curves-and-surfaces/05-gauss-map/03-gmap-normal-curvature.md
-source_hash: "375dee3b"
+source_hash: "1bac6342"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu bölümde $\mathbf{N}$ yüzeyin normalidir. Bu yüzden bir eğrinin asal norm
 İvmenin yüzeyin normali yönündeki bileşenine, $\boldsymbol{\alpha}$ eğrisinin $\mathbf{p}$ noktasındaki **normal eğrilik** (normal curvature) denir:
 $$ k_n = \langle \boldsymbol{\alpha}''(0), \mathbf{N}(\mathbf{p}) \rangle = \kappa \cos\theta , $$ {#eq:gmap-kn}
 Burada $\theta$, $\mathbf{n}$ ile $\mathbf{N}(\mathbf{p})$ arasındaki açıdır. $\kappa = 0$ olduğunda $k_n = 0$ olur.
+:::
+
+::: lean def:gmap-normal-curvature
 :::
 
 Normal eğrilik, eğrinin $\mathbf{T}$ doğrultusunda yandan görülen eğriliğidir: ivmesi $\mathbf{N}$ doğrusu üzerine izdüşürülür. $\boldsymbol{\alpha}''$ vektörünün kalan kısmı teğet düzlemde yer alır ve Bölüm 8 onu jeodezik eğrilik olarak inceler. $\mathbf{N}$ gibi $k_n$ sayısı da yönlendirmeyle birlikte işaret değiştirir.
@@ -36,6 +39,9 @@ $$ \langle \mathbf{o} - \mathbf{c}, \mathbf{n} \rangle = \frac{\cos\theta}{k_n} 
 Yani $\mathbf{o} - \mathbf{c}$, çemberin düzlemiyle ortogonaldir. Çemberin her $\mathbf{q}$ noktası için $\lVert \mathbf{q} - \mathbf{o} \rVert^2 = \rho^2 + \lVert \mathbf{c} - \mathbf{o} \rVert^2$ olur ve
 $$ \lVert \mathbf{c} - \mathbf{o} \rVert^2 = \frac{1}{\kappa^2} - \frac{2\cos\theta}{\kappa k_n} + \frac{1}{k_n^2} = \frac{1}{k_n^2} - \frac{1}{\kappa^2} , $$
 yine $\cos\theta = k_n/\kappa$ olduğundan. Böylece $\lVert \mathbf{q} - \mathbf{o} \rVert^2 = R^2$ elde edilir.
+:::
+
+::: lean thm:gmap-meusnier
 :::
 
 Teoremdeki küre, $\mathbf{p}$ noktasında $\mathbf{T}$ doğrultusundaki Meusnier küresidir. İfadenin her iki kısmına da çoğu zaman **Meusnier teoremi** (Meusnier's theorem) denir. Bir eğrinin eğrilik yarıçapı $1/\kappa = \cos\theta / k_n$, $\theta = 0$ olduğunda, yani oskülatör düzlemi $\mathbf{N}$'yi içerdiğinde en büyüktür. $\mathbf{N}$'den $\theta$ açısı kadar yatık olan bir düzlem yüzeyi, $1/\cos\theta$ çarpanı kadar daha fazla bükülen bir eğri boyunca keser.

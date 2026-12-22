@@ -1,7 +1,7 @@
 ---
 title: Yüzeyler üzerindeki çizgeler
 source: content/D3-graph-theory/12-kuratowski/07-kur-heawood.md
-source_hash: "c428bb9e"
+source_hash: "78b36a98"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir çizgeyi düzlemde çizin ve bir $v$ köşesindeki ayrıtlara saat yönünü
 
 ::: definition def:kur-rotation-system (Döndürme sistemi)
 Bir $G$ çizgesinin **döndürme sistemi** (rotation system), her $v$ köşesi için $N(v)$'nin bir devirli sırasının seçilmesidir. [Dart]{.idx}, yönü olan bir ayrıttır; $uv$ ayrıtı için $(u, v)$ gibi. $(u, v)$'den sonraki dart $(v, w)$'dir; burada $w$, $v$ köşesindeki devirli sırada $u$'yu izler. Bu kurala göre dartlardan oluşan bir devire **yüz yürüyüşü** (face walk) denir. Yüz yürüyüşlerinin sayısına $f$ diyoruz.
+:::
+
+::: lean def:kur-rotation-system
 :::
 
 Bu kural dartların bir permütasyonudur: $(v, w)$'den önceki dart $(u, v)$'dir; burada $u$, $v$ köşesinde $w$'den önce gelir. Bu yüzden her dart tek bir yüz yürüyüşünde yer alır. @alg:kur-faces bu kuralı izler.

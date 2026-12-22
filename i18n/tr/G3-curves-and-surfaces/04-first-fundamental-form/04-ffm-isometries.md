@@ -1,7 +1,7 @@
 ---
 title: İzometriler
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/04-ffm-isometries.md
-source_hash: "0ee5bf50"
+source_hash: "981a3e09"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ \langle d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}_1), \, d\boldsymbol{\va
 koşulunu sağlıyorsa bir **izometri** (isometry) olarak adlandırılır. Bu durumda $S$ ve $\bar S$ [izometrik]{.idx} yüzeylerdir.
 :::
 
+::: lean def:ffm-isometry
+:::
+
 @sec:ffm-definition içindeki kutuplaşma özdeşliği gereğince, @eq:ffm-isometry koşulu ancak ve ancak her $\mathbf{w}$ için $\lVert d\boldsymbol{\varphi}_{\mathbf{p}}(\mathbf{w}) \rVert = \lVert \mathbf{w} \rVert$ ise sağlanır. $\mathbb{R}^3$ uzayının bir rijit hareketinin $S$ yüzeyine kısıtlaması, görüntüsü üzerine bir izometridir, çünkü diferansiyeli bir [[orthogonal-matrix|ortogonal matris]]in kısıtlamasıdır. Silindir, başka izometrilerin de bulunduğunu ve bir yerel tanıma ihtiyacımız olduğunu gösterir.
 
 ::: definition def:ffm-local-isometry (Yerel izometri)
 $V \subseteq S$ açık kümesinin bir $\boldsymbol{\varphi} \colon V \to \bar S$ pürüzsüz dönüşümü, her $\mathbf{p} \in V$ için @eq:ffm-isometry koşulunu sağlıyorsa bir **yerel izometri** (local isometry) olarak adlandırılır. $S$ yüzeyinin her noktasının, üzerinde bir $\boldsymbol{\varphi} \colon V \to \bar S$ yerel izometrisi bulunan açık bir $V$ komşuluğu varsa $S$ yüzeyi $\bar S$ yüzeyine **yerel izometrik**tir (locally isometric).
+:::
+
+::: lean def:ffm-local-isometry
 :::
 
 Uzunlukları koruyan bir doğrusal dönüşüm birebirdir. Bu yüzden bir yerel izometrinin diferansiyeli her noktada bir izomorfizmadır ve @thm:rsf-inverse-function gereğince her noktanın, dönüşümün $\bar S$ yüzeyinin bir açık kümesi üzerine difeomorfik olarak götürdüğü açık bir komşuluğu vardır. Bu komşulukta dönüşüm bir izometridir. Yerel bir izometri her eğrinin uzunluğunu korur, çünkü @def:ffm-length içinde $\lVert (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})' \rVert = \lVert d\boldsymbol{\varphi}(\boldsymbol{\alpha}') \rVert = \lVert \boldsymbol{\alpha}' \rVert$ olur. @eq:ffm-angle gereğince eğrilerin açılarını da korur.
@@ -72,6 +78,9 @@ $$ \mathbf{h}_u = (\sinh v\cos u, \ \sinh v\sin u, \ 1) = \mathbf{c}_v , \qquad 
 $a = \cos t$ ve $b = \sin t$ olsun. O zaman $\mathbf{x}_u = a\,\mathbf{c}_u + b\,\mathbf{c}_v$ ve $\mathbf{x}_v = a\,\mathbf{c}_v - b\,\mathbf{c}_u$ olur. Katenoitte $\lVert \mathbf{c}_u \rVert^2 = \lVert \mathbf{c}_v \rVert^2 = \cosh^2 v$ ve $\langle \mathbf{c}_u, \mathbf{c}_v \rangle = 0$ olur. Böylece şunu buluruz:
 $$ E = (a^2 + b^2)\cosh^2 v , \qquad F = (ab - ab) \cosh^2 v = 0 , \qquad G = (a^2 + b^2)\cosh^2 v , $$
 ve $a^2 + b^2 = 1$ olur. O zaman $EG - F^2 = \cosh^4 v > 0$ olduğundan @eq:ffm-gram gereğince $\mathbf{x}_t$ regülerdir.
+:::
+
+::: lean prop:ffm-helicoid-catenoid
 :::
 
 @fig:ffm-helicoid-catenoid ailenin beş yüzeyini gösteriyor. $t$, $0$'dan $\pi/2$'ye giderken $\mathbf{x}_t(u, v)$ noktası bir elips üzerinde $\mathbf{c}(u, v)$ noktasından $\mathbf{h}(u, v)$ noktasına hareket eder. $0 < u < 2\pi$ parametreleri, bir meridyeni çıkarılmış katenoidi ve helikoidin bir turunu verir. Aradaki yüzeylerde katenoidin kapalı paralelleri açılır ve meridyenler burularak helikoidin doğrularına dönüşür. Bölüm 11, ailenin bütün yüzeylerinin minimal yüzey olduğunu gösterir.

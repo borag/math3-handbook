@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F6-category-theory/01-categories/exercises.md
-source_hash: "c7f744d3"
+source_hash: "cb038bf6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ example {C : Type*} [Category C] {X Y Z : C} (f : X ⟶ Y) [IsIso f] (g h : Z �
 ```
 
 Bu önerme, kitabın $g \circ f$ gösteriminde @def:cat-mono-epi içindeki iki sadeleştirme kuralından hangisini verir?
+:::
+
+::: lean exr:cat-lean-iso-mono
 :::
 
 ::: exercise exr:cat-mono-divisible {level=3}

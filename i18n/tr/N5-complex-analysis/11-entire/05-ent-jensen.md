@@ -1,7 +1,7 @@
 ---
 title: Jensen formülü
 source: content/N5-complex-analysis/11-entire/05-ent-jensen.md
-source_hash: "36c2dd49"
+source_hash: "9ba9ecfe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \log |f(0)| + \sum_{k=1}^{N} \log \frac{r}{|a_k|} = \frac{1}{2\pi} \int_0^{2\
 $g = f / (\beta_{a_1} \cdots \beta_{a_N})$ olsun. $f$'nin diskteki her sıfırı bir $\beta_{a_k}$ çarpanının sıfırıyla sadeleşir, bu yüzden $g$'nin orada kaldırılabilir tekil noktaları vardır (@prop:cif-factor). $\beta_{a_k}$ çarpanlarının kutupları, $g$'nin $\bar D(0, r)$ dışında sıfırlarını verir. Çember kompakttır, bu yüzden $R > r$ olan bir $D(0, R)$ diskinde $g$ holomorftur ve sıfırı yoktur. @cor:cint-log-simply-connected gereğince orada $g = e^{h}$ olur ve $\log |g| = \operatorname{Re} h$ harmoniktir. Harmonik fonksiyonlar için ortalama değer teoremi (@thm:harm-mean-value) gereğince şu eşitlik geçerlidir:
 $$ \log |g(0)| = \frac{1}{2\pi} \int_0^{2\pi} \log |g(re^{it})| \, dt = \frac{1}{2\pi} \int_0^{2\pi} \log |f(re^{it})| \, dt , $$
 çünkü çember üzerinde $|\beta_{a_k}| = 1$'dir. Merkezde $|\beta_{a_k}(0)| = |a_k|/r$ olduğundan $\log |g(0)| = \log |f(0)| + \sum_k \log \frac{r}{|a_k|}$ bulunur.
+:::
+
+::: lean thm:ent-jensen
 :::
 
 @eq:ent-jensen ile verilen **Jensen formülü** (Jensen's formula), $f$'nin çember üzerinde sıfırları olduğunda da geçerlidir. Bu durumda integral has olmayan bir integraldir ama yakınsar (@exr:ent-jensen-proof). Diskte sıfırı olmayan bir $f$ için formül, harmonik $\log |f|$ fonksiyonunun ortalama değer özelliğidir. Her sıfır, sol tarafa $\log(r/|a_k|)$ pozitif terimini ekler.

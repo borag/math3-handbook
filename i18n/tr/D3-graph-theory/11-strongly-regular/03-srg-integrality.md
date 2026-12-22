@@ -1,7 +1,7 @@
 ---
 title: Tam sayılık koşulu
 source: content/D3-graph-theory/11-strongly-regular/03-srg-integrality.md
-source_hash: "f26bea51"
+source_hash: "340025c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $f = g$ olsun. O zaman $2k + (n - 1)(a - c) = 0$ olur, yani $a - c = -2k/(n - 1)
 
 ::: definition def:srg-conference-graph (Konferans çizgesi)
 Bir $c \ge 1$ için $(4c + 1, 2c, c - 1, c)$ parametreli güçlü düzenli bir çizgeye **konferans çizgesi** (conference graph) denir.
+:::
+
+::: lean def:srg-conference-graph
 :::
 
 $C_5$ döngü çizgesi, $c = 1$ olan konferans çizgesidir ve özdeğerleri $\frac12(-1 \pm \sqrt5)$ irrasyoneldir. @sec:srg-paley kısmında, $p \equiv 1 \pmod 4$ olan her $p$ asalı için bir konferans çizgesi kurulur. @sec:srg-eigenvalues kısmındaki tabloda yer alan diğer bütün çizgelerin özdeğerleri, teoremin dediği gibi tam sayıdır.

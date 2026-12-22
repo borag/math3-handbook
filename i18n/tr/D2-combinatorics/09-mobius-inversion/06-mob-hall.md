@@ -1,7 +1,7 @@
 ---
 title: Hall teoremi ve kolyeler
 source: content/D2-combinatorics/09-mobius-inversion/06-mob-hall.md
-source_hash: "8f5ebdcf"
+source_hash: "bab96f17"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $0 < 1 < \dots < k - 1$ olacak biçimde $k$ harfli bir alfabe seçin. Bölüm 7'
 
 ::: definition def:mob-lyndon (İlkel kelimeler ve Lyndon kelimeleri)
 $n \ge 1$ uzunluklu bir $w$ kelimesi, daha kısa bir $u$ kelimesinin $m \ge 2$ için $u^m = u u \cdots u$ kuvveti değilse ilkeldir. Bir ilkel kelimenin döndürme farkıyla sınıfına **ilkel kolye** (primitive necklace) denir. Sözlük sırasında kendi diğer döndürmelerinin her birinden küçük olan ilkel kelimeye **Lyndon kelimesi** (Lyndon word) denir.
+:::
+
+::: lean def:mob-lyndon
 :::
 
 $0001$, $0011$ ve $0111$ kelimeleri Lyndon kelimeleridir. $0101 = (01)^2$ kelimesi ilkel değildir. $0010$ ilkeldir ama Lyndon kelimesi değildir, çünkü $0001$ döndürmesi ondan küçüktür. @fig:mob-lyndon içindeki resim, 4 uzunluklu ikili kolyeleri gösterir.

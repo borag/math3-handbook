@@ -1,7 +1,7 @@
 ---
 title: Burnside lemması
 source: content/D2-combinatorics/10-polya/02-pol-burnside.md
-source_hash: "a44b01ff"
+source_hash: "fc630490"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \frac{1}{\lvert G \rvert} \sum_{g \in G} \operatorname{fix}(g) . $$ {#eq:pol-
 $g \in G$, $y \in Y$ ve $g \cdot y = y$ olan $(g, y)$ ikililerini sayın. Sabit bir $g$ için bunlardan $\operatorname{fix}(g)$ tane vardır, bu yüzden ikililerin sayısı $\sum_g \operatorname{fix}(g)$ olur. Sabit bir $y$ için $\lvert G_y \rvert$ tane vardır. @thm:pol-orbit-stabilizer gereğince $\lvert G_y \rvert = \lvert G \rvert / \lvert G \cdot y \rvert$ olur. Bir $O$ yörüngesinin $y$ noktaları üzerinden toplayın: her terim $\lvert G \rvert / \lvert O \rvert$ değerindedir ve $\lvert O \rvert$ terim vardır, bu yüzden yörüngenin katkısı $\lvert G \rvert$ olur. Dolayısıyla ikililerin sayısı, $\lvert G \rvert$ ile yörünge sayısının çarpımıdır.
 :::
 
+::: lean thm:pol-burnside
+:::
+
 Lemmanın diliyle, yörünge sayısı $G$'nin bir elemanının sabit nokta sayısının ortalamasıdır. @fig:pol-necklace-orbits içindeki kolyeler için $e$ çevirmesi 16 kelimenin hepsini sabitler, $\rho^2$ çevirmesi $0000$, $0101$, $1010$ ve $1111$ olan 4 kelimeyi sabitler, $\rho$ ve $\rho^3$ ise her biri $0000$ ve $1111$'i sabitler. Ortalama $(16 + 2 + 4 + 2)/4 = 6$ olur.
 
 Boyamalar için sabit noktaları saymak kolaydır.
@@ -33,6 +36,9 @@ $g$, $X$ üzerinde $c(g)$ devri olan bir permütasyon olsun ve $K$, $k$ renkten 
 @eq:pol-colouring-action gereğince $g \cdot f = f$, $f \circ g^{-1} = f$ demektir ve bu $f \circ g = f$ ile aynıdır. Yani her $x$ için $f(g(x)) = f(x)$ olur ve $f$, $x$'in devri olan $x, g(x), g^2(x), \dots$ üzerinde aynı değeri alır. Tersine, devirler üzerinde sabit olan bir boyama $f(g(x)) = f(x)$ koşulunu sağlar. Devirler üzerinde sabit olan bir boyama, $c(g)$ devrin her birine birer renk seçmek demektir.
 :::
 
+::: lean lem:pol-fixed-colourings
+:::
+
 Böylece $X$'in $k$ renkle $G$'ye göre boyamalarının sayısı şudur:
 $$ \frac{1}{\lvert G \rvert} \sum_{g \in G} k^{c(g)} . $$ {#eq:pol-colour-count}
 Küp için, düşey eksen etrafında $90$ derecelik bir dönmenin devirleri $\{\text{üst}\}$, $\{\text{alt}\}$ ve 4 yan yüzdür, bu yüzden bu dönme iki renkli 64 boyamadan $2^3 = 8$ tanesini sabitler. @sec:pol-cycle-index kısmında 24 dönmenin hepsinin devirleri bulunur ve ortalama 10 çıkar.
@@ -41,6 +47,9 @@ Küp için, düşey eksen etrafında $90$ derecelik bir dönmenin devirleri $\{\
 
 ::: definition def:pol-necklace (Kolye)
 $n$ boncuklu ve $k$ renkli bir **kolye** (necklace), $\{0, 1, \dots, n - 1\}$ yerlerinin $k$ renkle boyamalarının $C_n$ devirli grubu altındaki bir yörüngesidir.
+:::
+
+::: lean def:pol-necklace
 :::
 
 Yerlerin bir boyaması $n$ uzunluğunda bir kelimedir, bu yüzden bir kolye, D1 ve Bölüm 7'deki gibi çevirme farkıyla bir kelimedir. $\rho^r$ çevirmesi $i$'yi $i + r$'ye gönderir, bu yüzden $i$'den geçen devri $n$ modunda $i + \{0, r, 2r, \dots\}$ kümesidir. @fig:pol-fixed-points içindeki resim bu devirleri $n = 6$ için gösterir.
@@ -72,6 +81,9 @@ $p$ bir asal ve $k \ge 1$ olsun. O zaman $N_k(p) = (k^p - k)/p + k$ olur ve $p$,
 $p$'nin bölenleri $1$ ve $p$'dir ve $\varphi(p) = p - 1$'dir. Böylece $p \, N_k(p) = k^p + (p - 1) k$ olur, bu da formülü verir. $N_k(p)$ bir tam sayı olduğundan $p$, $k^p - k$'yı böler.
 :::
 
+::: lean cor:pol-fermat
+:::
+
 İspat aynı zamanda kolyeleri de sayar. $k$ sabit kelimenin her biri her çevirmeyle sabitlenir. Diğer her kelime için yörüngesinin büyüklüğü @thm:pol-orbit-stabilizer gereğince $p$'yi böler ve 1 değildir. Böylece diğer $k^p - k$ kelime $p$ büyüklüğünde yörüngelere ayrılır. [[fermat-little-theorem|Fermat'nın küçük teoreminin]] kolyelerle yapılan bu ispatı 1956'da S. W. Golomb tarafından yayımlandı.
 
 ## Bilezikler
@@ -80,6 +92,9 @@ Bir ipe dizilmiş boncuklardan oluşan bir kolye ters de çevrilebilir. Ters çe
 
 ::: definition def:pol-bracelet (Bilezik)
 $n$ boncuklu ve $k$ renkli bir **bilezik** (bracelet), $\{0, 1, \dots, n - 1\}$ yerlerinin $k$ renkle boyamalarının $D_n$ dihedral grubu altındaki bir yörüngesidir.
+:::
+
+::: lean def:pol-bracelet
 :::
 
 Her bilezik ya tek bir kolyedir ya da birbirinin ayna görüntüsü olan iki kolyenin birleşimidir. @fig:pol-bracelets içindeki resim, 6 boncuklu en küçük ikili örneği gösterir.

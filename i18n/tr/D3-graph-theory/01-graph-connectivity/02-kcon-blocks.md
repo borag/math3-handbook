@@ -1,7 +1,7 @@
 ---
 title: Kesim köşeleri ve bloklar
 source: content/D3-graph-theory/01-graph-connectivity/02-kcon-blocks.md
-source_hash: "2c7c0224"
+source_hash: "9d544b8a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ reviewed_by: ""
 $G - v$ çizgesinin bileşen sayısı $G$'ninkinden fazlaysa $G$ çizgesinin $v$ köşesine bir **kesim köşesi** (cut vertex) denir.
 :::
 
+::: lean def:kcon-cut-vertex
+:::
+
 Kesim köşesi, [[bridge|köprü]]nün (@def:bridge) köşe biçimidir. $uv$ bir köprüyse ve $\deg u \ge 2$ ise $u$ bir kesim köşesidir. Ancak bir köşeyi ortak kullanan iki üçgenin bir kesim köşesi vardır ve hiç köprüsü yoktur.
 
 ::: definition def:kcon-block (Blok)
 $G$ çizgesinin, kendi kesim köşesi olmayan maksimal bağlantılı bir $B$ alt çizgesine $G$'nin bir **blok** (block) denir. Maksimal demek, $G$'nin kesim köşesi olmayan ve $B$'yi içeren daha büyük bir bağlantılı alt çizgesi yoktur demektir.
+:::
+
+::: lean def:kcon-block
 :::
 
 En az üç köşeli bir blok 2-bağlantılıdır, iki köşeli bir blok bir köprüdür, tek köşeli bir blok da yalıtılmış bir köşedir. @fig:kcon-blocks beş bloklu bir çizgeyi gösteriyor.
@@ -46,6 +52,9 @@ Tersi için $v$ bir kesim köşesi olsun ve $x$ ile $y$, $v$'nin $G - v$ çizges
 
 ::: definition def:kcon-block-graph (Blok-kesim köşesi ağacı)
 $G$ çizgesinin **blok-kesim köşesi ağacı** (block-cutvertex tree), $G$'nin blokları ile kesim köşeleri üzerindeki iki parçalı çizgedir. Bir $B$ bloku ile bir $c$ kesim köşesi arasında, $c \in B$ olduğunda bir ayrıt vardır.
+:::
+
+::: lean def:kcon-block-graph
 :::
 
 ::: theorem thm:kcon-block-tree (Bloklar bir ağaç oluşturur)

@@ -1,7 +1,7 @@
 ---
 title: Daraltma ve 3-bağlantılı çizgeler
 source: content/D3-graph-theory/01-graph-connectivity/04-kcon-three-connected.md
-source_hash: "9d53d7c7"
+source_hash: "ba9ce16e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kulak ayrışımı, 2-bağlantılı bir çizgeyi bir döngüden kurar. 3-bağlan
 
 ::: definition def:kcon-contraction (Bir ayrıtın daraltılması)
 $e = xy$, bir $G$ çizgesinin bir ayrıtı olsun. $e$'nin **daraltma** (contraction) işlemi $G/e$ çizgesini verir. Bu işlem $x$ ve $y$ köşelerini siler, yeni bir $v_e$ köşesi ekler ve $v_e$'yi, $G$'de $x$'e ya da $y$'ye komşu olan her köşeye bağlar.
+:::
+
+::: lean def:kcon-contraction
 :::
 
 Böylece $G/e$ çizgesinin $n - 1$ köşesi ve $m - 1 - t$ ayrıtı olur. Burada $t$, $G$'nin $e$'yi içeren üçgenlerinin sayısıdır. Daraltma iki bileşeni birleştirmez, bu yüzden $G$ bağlantılı ise $G/e$ de bağlantılıdır. $G/e$ çizgesinin $v_e$ içermeyen bir $S$ köşe kümesi, aynı zamanda $G$'nin de bir köşe kümesidir ve $(G - S)/e = G/e - S$ olur.
@@ -64,6 +67,9 @@ Karşıt yön için $G_i$ 3-bağlantılı olsun ve $H = G_{i+1}$, $H/xy = G_i$ o
 
 ::: definition def:kcon-wheel (Tekerlek)
 $n \ge 3$ için $W_n$ **tekerlek** (wheel) çizgesi, [dış döngü]{.idx} adı verilen $C_n$ döngüsüne, [merkez]{.idx} adı verilen bir köşe daha eklenerek elde edilir. Merkez dış döngünün bütün köşelerine komşudur. Merkezdeki ayrıtlara [kol]{.idx} denir.
+:::
+
+::: lean def:kcon-wheel
 :::
 
 $W_3$ tekerleği $K_4$'tür ve @fig:kcon-contraction içindeki ortadaki çizge $W_4$'tür. Her tekerlek 3-bağlantılıdır: merkez çıkarılınca bir döngü kalır ve merkez bütün diğer köşelere bağlıdır. $n \ge 4$ için $W_n$'nin bir dış döngü ayrıtının daraltılması $W_{n-1}$'i verir. Bir kolun daraltılmasıyla elde edilen çizge 3-bağlantılı değildir.

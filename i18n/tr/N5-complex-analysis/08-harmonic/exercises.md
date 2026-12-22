@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/08-harmonic/exercises.md
-source_hash: "ddb03f5f"
+source_hash: "ce34c45b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -102,4 +102,7 @@ $u$, delinmiş $D'(0, 1)$ diski üzerinde harmonik ve sınırlı olsun.
 
 ::: exercise exr:harm-lean {level=2 lean=true}
 Mathlib ortalama değer özelliğini `InnerProductSpace.HarmonicOnNhd.circleAverage_eq` ile ifade eder. $f$, `closedBall c |R|` kümesinin bir komşuluğunda harmonik ise `circleAverage f c R = f c` olur. Bunu kullanarak, böyle bir komşulukta harmonik olan iki $u$ ve $w$ fonksiyonu için $u - w$ fonksiyonunun çember ortalamasının $u(c) - w(c)$ olduğunu gösterin.
+:::
+
+::: lean exr:harm-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: q-tam sayılar ve q-faktöriyeller
 source: content/D2-combinatorics/04-q-analogues/01-qan-integers.md
-source_hash: "fb1bead3"
+source_hash: "79e50fb7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ [n]_q = 1 + q + q^2 + \dots + q^{n-1} , $$ {#eq:qan-q-integer}
 ve $[0]_q = 0$.
 :::
 
+::: lean def:qan-q-integer
+:::
+
 Yani $[1]_q = 1$, $[2]_q = 1 + q$ ve $[3]_q = 1 + q + q^2$. $q = 1$ noktasında $n$ terimin her biri 1 olduğu için $[n]_1 = n$ olur. $q \ne 1$ için geometrik dizinin toplamı şunu verir:
 $$ [n]_q = \frac{1 - q^n}{1 - q} = \frac{q^n - 1}{q - 1} . $$ {#eq:qan-q-integer-quotient}
 Oran $q = 1$ noktasında $0/0$ biçimindedir, @eq:qan-q-integer toplamının ise orada bir sorunu yoktur. Bu yüzden $[n]_q$'yu toplamla tanımlarız ve oranı $q \ne 1$ için kullanırız.
@@ -36,6 +39,9 @@ $q = 2$ noktasında @eq:qan-q-integer-quotient oranı $2^n - 1$, bir $p$ asalın
 $n \ge 0$ tam sayısı için **q-faktöriyel** (q-factorial) şu çarpımdır:
 $$ [n]_q! = [1]_q \, [2]_q \cdots [n]_q , $$ {#eq:qan-q-factorial}
 ve $[0]_q! = 1$.
+:::
+
+::: lean def:qan-q-factorial
 :::
 
 İlk değerler şunlardır:

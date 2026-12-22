@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/01-involutions/exercises.md
-source_hash: "fb27bd94"
+source_hash: "ca9f38f4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $n \ge 1$ için $\sum_{k} (-1)^k k!\, S(n, k) = (-1)^n$ eşitliğini ispatlayın
 
 ::: exercise exr:invol-ring-weights {level=3 lean=true}
 $\iota$, sonlu bir $A$ kümesinin bir involüsyonu olsun ve $g: A \to R$, değişmeli bir halkaya giden, her $a \notin \operatorname{Fix} \iota$ için $g(\iota(a)) = -g(a)$ olan bir fonksiyon olsun. $\sum_{a \in A} g(a) = \sum_{a \in \operatorname{Fix} \iota} g(a)$ olduğunu ispatlayın. @thm:invol-signed-sum teoreminin ve ağırlıklı biçiminin neden bunun özel durumları olduğunu açıklayın.
+:::
+
+::: lean exr:invol-ring-weights
 :::
 
 ::: exercise exr:invol-tournaments-small {level=3 compute=true}

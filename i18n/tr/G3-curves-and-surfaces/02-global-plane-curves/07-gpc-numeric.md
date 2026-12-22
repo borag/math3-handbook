@@ -1,7 +1,7 @@
 ---
 title: Bilgisayarla düzlem eğrileri
 source: content/G3-curves-and-surfaces/02-global-plane-curves/07-gpc-numeric.md
-source_hash: "f3865aaf"
+source_hash: "29ac3dda"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Girdi: kapalı bir çokgenin $\mathbf{p}_0, \dots, \mathbf{p}_{n-1}$ köşeleri;
 2. $\theta_0$, ilk kenarın $(-\pi, \pi]$ içindeki açısı olsun ve $i = 1, \dots, n - 1$ için $\theta_i = \theta_{i-1} + \varepsilon_i$ alın. O zaman $\theta_i$, $\mathbf{p}_i$'den $\mathbf{p}_{i+1}$'e giden kenarın bir açısıdır.
 3. $\mathbf{p}_i$ noktasındaki işaretli eğriliği $k_i = \varepsilon_i / \big( \tfrac12(\lVert \mathbf{a} \rVert + \lVert \mathbf{b} \rVert) \big)$ ile tahmin edin; bu, birim uzunluk başına dönmedir.
 4. $\theta_0, \dots, \theta_{n-1}$ ve $k_0, \dots, k_{n-1}$ değerlerini döndürün.
+:::
+
+::: lean alg:gpc-angle
 :::
 
 ```go file=examples/G3/planecurve/planecurve.go region=angle
@@ -72,6 +75,9 @@ Adım 2, @thm:gpc-lifting içindeki yükseltmenin ayrık biçimidir. Örnekleme 
 Girdi: kapalı bir çokgenin köşeleri. $\varepsilon_i$ dönme açılarını @alg:gpc-angle algoritmasındaki gibi hesaplayın ve $\frac{1}{2\pi}\sum_{i=0}^{n-1} \varepsilon_i$ değerini ve ona en yakın tam sayıyı döndürün.
 :::
 
+::: lean alg:gpc-rotation-index
+:::
+
 ```go file=examples/G3/planecurve/planecurve.go region=rotation
 // RotationIndex returns the sum of the turning angles divided by 2 pi, and the nearest integer. For a closed
 // polygon the sum is an integer multiple of 2 pi, so the two agree up to rounding.
@@ -99,6 +105,9 @@ Girdi: kapalı basit bir çokgenin köşeleri.
 1. İşaretli alanı hesaplayın: $A = \frac12 \sum_{i=0}^{n-1} (x_i y_{i+1} - x_{i+1} y_i)$.
 2. Uzunluğu hesaplayın: $L = \sum_{i=0}^{n-1} \lVert \mathbf{p}_{i+1} - \mathbf{p}_i \rVert$.
 3. $Q = 4\pi\lvert A \rvert/L^2$ değerini döndürün.
+:::
+
+::: lean alg:gpc-isoperimetric
 :::
 
 ```go file=examples/G3/planecurve/planecurve.go region=iso

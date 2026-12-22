@@ -1,7 +1,7 @@
 ---
 title: Teoremin sınırları
 source: content/D3-graph-theory/07-list-coloring/05-lcol-voigt.md
-source_hash: "9d08e55a"
+source_hash: "a854f2b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Düzlemsel iki parçalı bir çizgenin üçgeni yoktur, bu yüzden 4-seçilebili
 
 ::: definition def:lcol-orientation (Yönlendirme)
 $V(G)$ üzerinde, $G$'nin her $uv$ ayrıtı için $uv$ ve $vu$ yaylarından tek birini içeren ve başka yay içermeyen bir $D$ yönlü çizgesine $G$'nin bir **yönlendirme**si (orientation) denir. $D$ içinde $v$ köşesinin çıkış derecesini $\deg^{+}_D(v)$ ile yazarız.
+:::
+
+::: lean def:lcol-orientation
 :::
 
 @prop:lcol-choice-bounds içindeki $\operatorname{ch}(G) \le \operatorname{col}(G)$ sınırı köşelerin bir sırasını kullanır ve her köşe yalnızca kendinden öncekileri görür. Yönlendirme daha genel bir araçtır. Her ayrıtı sonraki uçtan önceki uca doğru yönlendirin. O zaman $\deg^{+}_D(v)$, $v$'nin kendinden önceki komşularının sayısıdır ve $\deg^{+}_D(v) + 1$ boyutlu listeler yeter. Bir sıradan elde edilen yönlendirmede yönlü döngü yoktur. Alon ve Tarsi, yönlü döngülere izin veren bir koşul buldu [@alon1992].

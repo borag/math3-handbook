@@ -1,7 +1,7 @@
 ---
 title: Kutupsal koordinatlarda eğrilik
 source: content/G3-curves-and-surfaces/08-geodesics/07-geo-polar-curvature.md
-source_hash: "2a0af51a"
+source_hash: "8bca906f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ C(r) = 2\pi r - \frac{\pi}{3}\,K(\mathbf{p})\,r^3 + O(r^4) , \qquad K(\mathbf
 
 ::: proof
 @eq:geo-g-taylor ifadesini $0 \le \theta \le 2\pi$ üzerinde $\rho = r$ alarak integre edin ve @eq:geo-circle-length kullanın.
+:::
+
+::: lean thm:geo-circumference
 :::
 
 Yüzeydeki bir böcek $K(\mathbf{p})$ değerini bir iple ölçebilir. $\mathbf{p}$ noktasından her yönde $r$ uzaklığı kadar yürür, noktaları işaretler ve bu noktalardan geçen kapalı eğrinin uzunluğunu ölçer. Eğri $2\pi r$'den kısaysa eğrilik pozitiftir, uzunsa eğrilik negatiftir. Bu, $K$'nin içsel olduğunun bir kanıtı daha olur ve hiçbir haritaya ihtiyaç duymaz. Aynı şekilde $r$ yarıçaplı jeodezik diskin alanı $\pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ olur (@exr:geo-area-proof). @fig:geo-circumference içindeki resim, sabit eğrilikli üç yüzeyi karşılaştırır.

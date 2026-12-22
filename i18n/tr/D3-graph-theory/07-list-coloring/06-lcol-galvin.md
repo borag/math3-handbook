@@ -1,7 +1,7 @@
 ---
 title: Çekirdekler ve Galvin teoremi
 source: content/D3-graph-theory/07-list-coloring/06-lcol-galvin.md
-source_hash: "3691b649"
+source_hash: "cc3eccdf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,8 +17,14 @@ Bir $D$ yönlü çizgesinde şu iki özelliğe sahip bir $K$ köşe kümesine **
 - $K$'nin dışındaki her köşe, başı $K$'de olan bir yayın kuyruğudur.
 :::
 
+::: lean def:lcol-kernel
+:::
+
 ::: definition def:lcol-kernel-perfect (Çekirdek-mükemmel yönlü çizge)
 Her $S$ köşe kümesi için, $S$'nin ürettiği $D[S]$ alt çizgesinin bir çekirdeği varsa $D$ yönlü çizgesine **çekirdek-mükemmel** (kernel-perfect) denir.
+:::
+
+::: lean def:lcol-kernel-perfect
 :::
 
 Her yönlü çizgenin bir çekirdeği olmak zorunda değildir. @fig:lcol-kernel yönlü üçgeni gösteriyor. Bir çekirdek, köşelerinden en çok birini içerebilir, çünkü her iki köşe bir yayla birleşir. Ama tek bir köşe, işaret ettiği köşeden yay almaz. İkinci çizgenin iki çekirdeği vardır. Yönlü döngüsü olmayan bir yönlü çizge çekirdek-mükemmeldir (@exr:lcol-acyclic-kernel). Bölüm 9 turnuvaları inceler. Turnuvada her iki köşe bir yayla birleşir. Orada çekirdek, diğer her köşeden yay alan tek bir köşedir, bu yüzden çoğu turnuvanın çekirdeği yoktur.
@@ -63,6 +69,9 @@ $K$ bir eşlemedir, bu yüzden ayrıtlarından hiçbir ikisi bir uç paylaşmaz 
 
 ::: definition def:lcol-list-chromatic-index (Liste kromatik indeksi)
 Bir $G$ çizgesinin **liste kromatik indeksi** (list chromatic index) $\operatorname{ch}'(G)$, ayrıtlara büyüklüğü $k$ olan her liste ataması için ayrıtların kendi listelerinden uygun bir boyaması bulunan en küçük $k$ sayısıdır. Böylece $\operatorname{ch}'(G) = \operatorname{ch}(L(G))$.
+:::
+
+::: lean def:lcol-list-chromatic-index
 :::
 
 Eşit listeler $\operatorname{ch}'(G) \ge \chi'(G) \ge \Delta(G)$ olduğunu gösterir.

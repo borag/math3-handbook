@@ -1,7 +1,7 @@
 ---
 title: Dönel yüzeyler, regle yüzeyler ve tüpler
 source: content/G3-curves-and-surfaces/03-regular-surfaces/06-rsf-gallery.md
-source_hash: "9566f7e7"
+source_hash: "a84f6e6f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ \mathbf{x}(t, v) = \boldsymbol{\alpha}(t) + v\,\mathbf{w}(t) . $$ {#eq:rsf-ru
 $v \mapsto \boldsymbol{\alpha}(t) + v\,\mathbf{w}(t)$ doğrularına [ana doğru]{.idx}lar, $\boldsymbol{\alpha}$ eğrisine ise bir [dayanak eğrisi]{.idx} denir.
 :::
 
+::: lean def:rsf-ruled-surface
+:::
+
 @eq:rsf-ruled eşitliğinden $\mathbf{x}_t = \boldsymbol{\alpha}' + v\,\mathbf{w}'$ ve $\mathbf{x}_v = \mathbf{w}$ olur. Bu yüzden dönüşüm, şu koşulun sağlandığı yerlerde regülerdir:
 $$ \mathbf{x}_t \times \mathbf{x}_v = \boldsymbol{\alpha}' \times \mathbf{w} + v\,\mathbf{w}' \times \mathbf{w} \ne \mathbf{0} . $$ {#eq:rsf-ruled-normal}
 
@@ -47,6 +50,9 @@ Bir yüzey birden fazla doğru ailesi içerebilir.
 Regüler bir yüzeyin her noktasından, noktanın yakınındaki açık parçaları yüzeyde kalan iki farklı doğru geçiyorsa bu yüzeye **çift regle yüzey** (doubly ruled surface) denir.
 :::
 
+::: lean def:rsf-doubly-ruled
+:::
+
 ::: proposition prop:rsf-hyperboloid-ruled (Hiperboloit çift regle yüzeydir)
 $S \colon x^2 + y^2 - z^2 = 1$ hiperboloidinin her $\mathbf{p}$ noktasından, $S$ içinde kalan tam iki doğru geçer. $\boldsymbol{\alpha}(t) = (\cos t, \sin t, 0)$ ile bu doğrular $\boldsymbol{\alpha}(t) + v\,\big( \boldsymbol{\alpha}'(t) \pm \mathbf{e}_3 \big)$ doğrularıdır.
 :::
@@ -59,6 +65,9 @@ Bu, her $s$ için ancak ve ancak iki parantez de $0$ ise sağlanır. $d_3 = 0$ i
 İkinci iddia için $\boldsymbol{\alpha}(t) + v\,(\boldsymbol{\alpha}' \pm \mathbf{e}_3) = (\cos t - v\sin t, \ \sin t + v\cos t, \ \pm v)$ noktası için $x^2 + y^2 = 1 + v^2 = 1 + z^2$ olur, yani bu doğrular $S$ içindedir. Bu noktanın ilk iki koordinatı, $(1, v)$ vektörünün $t$ açısı kadar döndürülmüş hâlidir. $\mathbf{p} \in S$ ve $v = \pm p_3$ olsun. $(1, v)$ ve $(p_1, p_2)$ vektörlerinin uzunlukları aynıdır, ikisi de $\sqrt{1 + p_3^2}$'dir, bu yüzden bir $t$ açısı kadar dönme birini ötekine götürür. O zaman $\mathbf{p}$, her işaret için bu $t$ ile verilen doğrunun üzerindedir. İki doğrunun doğrultuları $\boldsymbol{\alpha}' \pm \mathbf{e}_3$'tür, dolayısıyla farklıdırlar.
 :::
 
+::: lean prop:rsf-hyperboloid-ruled
+:::
+
 @fig:rsf-ruled içindeki resim hiperboloit üzerindeki iki aileyi, helikoit ve bir tüple birlikte gösterir. $z = xy$ hiperbolik paraboloidi de çift regle yüzeydir (@exr:rsf-saddle-ruled). Bir düzlem ise her noktasından geçen ve her doğrultuda olan bir doğru içerir.
 
 ## Tüpler
@@ -68,6 +77,9 @@ $\boldsymbol{\beta}$, yay uzunluğuyla parametrelenmiş ve eğriliği $\kappa > 
 ::: definition def:rsf-tube (Tüp)
 $\boldsymbol{\beta}$ etrafındaki $r$ yarıçaplı **tüp** (tube), şu dönüşümün görüntüsüdür:
 $$ \mathbf{x}(s, \theta) = \boldsymbol{\beta}(s) + r\,\big( \cos\theta\,\mathbf{N}(s) + \sin\theta\,\mathbf{B}(s) \big) . $$ {#eq:rsf-tube}
+:::
+
+::: lean def:rsf-tube
 :::
 
 $\mathbf{n} = \cos\theta\,\mathbf{N} + \sin\theta\,\mathbf{B}$ ve $\mathbf{e} = -\sin\theta\,\mathbf{N} + \cos\theta\,\mathbf{B}$ olsun. @eq:cur-frenet Frenet denklemleri şunu verir:

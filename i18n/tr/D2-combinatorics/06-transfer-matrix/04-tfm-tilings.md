@@ -1,7 +1,7 @@
 ---
 title: Domino döşemeleri
 source: content/D2-combinatorics/06-transfer-matrix/04-tfm-tilings.md
-source_hash: "b6a34fcf"
+source_hash: "2f570566"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölümün girişi, bir şeridin dominolarla döşemelerini sormuştu. Bu kısı
 
 ::: definition def:tfm-domino-tiling (Domino döşemesi)
 Domino, $1 \times 2$ ya da $2 \times 1$ birim karelik bir dikdörtgendir. $m$ satır ve $n$ sütun birim kareden oluşan bir tahtanın **domino döşemesi** (domino tiling), tahtanın her karesini bir kez örten bir domino kümesidir. Her domino, tahtanın bir kenarı ortak olan iki karesi üzerinde durur.
+:::
+
+::: lean def:tfm-domino-tiling
 :::
 
 Bir döşeme, D1'in eşlemeler üzerine alıştırmalarında olduğu gibi, köşeleri kareler olan ızgara çizgesinin bir [[perfect-matching|mükemmel eşlemesidir]]. $mn$ tek ise tahtanın döşemesi yoktur, çünkü her domino iki kareyi örter.
@@ -26,6 +29,9 @@ $2 \times n$ bir şeridin domino döşemelerinin sayısı $F_{n+1}$ Fibonacci sa
 
 ::: proof
 0 durumundan bir sütun, 0 durumuna dönen bir dik domino ya da 3 durumuna giden iki yatay dominodur. 3 durumundan sütun doludur ve sonraki durum 0'dır. 1 ve 2 durumlarına 0'dan ulaşılamaz. Yani 0 ve 3 durumları üzerindeki transfer matrisi, @sec:tfm-walks kısmındaki Fibonacci matrisidir ve orada bulduğumuz ters matris gereğince bu matrisin $n$. kuvvetinin $(0, 0)$ elemanı $F_{n+1}$'dir.
+:::
+
+::: lean prop:tfm-domino-2n
 :::
 
 Bu, @exr:rec-domino-strip alıştırmasındaki $d_n$ sayısıdır; burada yürüyüşler olarak bulundu.

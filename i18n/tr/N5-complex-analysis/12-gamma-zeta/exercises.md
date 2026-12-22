@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/12-gamma-zeta/exercises.md
-source_hash: "cd7e5c71"
+source_hash: "f2b1a90f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Mathlib yansıma formülünü `Complex.Gamma_mul_Gamma_one_sub` ile ifade eder: 
 1. $\Gamma(\frac12)^2 = \pi$ eşitliğini bu lemmadan Lean'de ispatlayın.
 2. Gerçek gama fonksiyonu için $\Gamma(\frac14) \Gamma(\frac34) = \pi \sqrt 2$ eşitliğini `Real.Gamma_mul_Gamma_one_sub` ile ispatlayın.
 3. Lemmada $s \notin \mathbb{Z}$ varsayımı yoktur. Mathlib'de $\Gamma(-n) = 0$ ve $\frac{\pi}{0} = 0$ olduğu için lemmanın yine de doğru olduğunu açıklayın.
+:::
+
+::: lean exr:gz-lean
 :::
 
 ::: exercise exr:gz-monodromy-proof {level=3}

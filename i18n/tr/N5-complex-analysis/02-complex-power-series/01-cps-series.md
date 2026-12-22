@@ -1,7 +1,7 @@
 ---
 title: Karmaşık fonksiyonların serileri
 source: content/N5-complex-analysis/02-complex-power-series/01-cps-series.md
-source_hash: "e2d32cd8"
+source_hash: "33164024"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Her $f_n$ fonksiyonu $E$ üzerinde sürekliyse $f$ de $E$ üzerinde süreklidir.
 
 ::: proof
 Her $z$ için seri, $\sum M_n$ ile karşılaştırılarak mutlak yakınsar. $\sum f_k(z)$ serisinin $n$ terimden sonraki kuyruğunun modülü en çok $\sum_{k > n} M_k$ olur. Bu, @eq:cps-m-test eşitsizliğini verir. Sağ taraf $z$'ye bağlı değildir ve $0$'a yakınsar, bu yüzden yakınsaklık düzgündür. Son iddia @thm:nsp-uniform-limit sonucundan çıkar.
+:::
+
+::: lean prop:cps-m-test
 :::
 
 M-testi mutlak sınırlar ister. Yalnızca terimleri birbirini götürdüğü için düzgün yakınsayan bir seriyi göremez. @exr:cps-fejer böyle bir seri verir. Ancak kuvvet serileri için M-testi ana araçtır.

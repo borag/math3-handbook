@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/02-complex-power-series/exercises.md
-source_hash: "513faab9"
+source_hash: "348b5763"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Her sayıyı $x + iy$ biçiminde, hem tam değeriyle hem de üç ondalık basama
 1. Lean ve Mathlib ile `Complex.exp_periodic` ve `Function.Periodic.int_mul` kullanarak her $n$ tam sayısı için $e^{z + 2\pi i n} = e^z$ önermesini yazın ve ispatlayın.
 2. `Complex.exp_eq_one_iff` önermesini bulun ve @thm:cps-exp-periodic teoremiyle karşılaştırın.
 3. `Complex.log_exp` önermesini bulun. Hangi varsayım @prop:cps-exp-strip önermesindeki şeride karşılık gelir?
+:::
+
+::: lean exr:cps-lean
 :::
 
 ::: exercise exr:cps-holomorphic-recentering {level=3}

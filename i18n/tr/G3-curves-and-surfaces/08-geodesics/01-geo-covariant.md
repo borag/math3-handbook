@@ -1,7 +1,7 @@
 ---
 title: Kovaryant türev
 source: content/G3-curves-and-surfaces/08-geodesics/01-geo-covariant.md
-source_hash: "9273603b"
+source_hash: "f7cc2eab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bu bölümde $S$ bir regüler yüzeydir ve parçalı pürüzsüz olduğunu söyl
 ::: definition def:geo-covariant-derivative (Kovaryant türev)
 $\mathbf{w}$, bir $\boldsymbol{\alpha} \colon I \to S$ eğrisi boyunca bir teğet alan olsun ve $\mathbf{N}$, $S$'nin $\boldsymbol{\alpha}$ üzerindeki noktalarında bir birim normali olsun. $\mathbf{w}'(t)$ vektörünün $T_{\boldsymbol{\alpha}(t)}S$ üzerine şu ortogonal izdüşümüne $\mathbf{w}$ alanının **kovaryant türev** (covariant derivative) denir:
 $$ \frac{D\mathbf{w}}{dt} = \mathbf{w}' - \langle \mathbf{w}', \mathbf{N} \rangle \, \mathbf{N} . $$ {#eq:geo-covariant}
+:::
+
+::: lean def:geo-covariant-derivative
 :::
 
 İzdüşüm $\mathbf{N}$'nin işaretine bağlı değildir, bu yüzden $S$'nin bir yönlendirmesine ihtiyacımız yoktur. Bir düzlemde normal sabittir ve $\langle \mathbf{w}, \mathbf{N} \rangle = 0$ olduğundan $\langle \mathbf{w}', \mathbf{N} \rangle = 0$ ve $D\mathbf{w}/dt = \mathbf{w}'$ olur. Eğri bir yüzeyde ikisi farklıdır. Birim kürenin $\boldsymbol{\alpha}(t) = (\cos t, \sin t, 0)$ ekvatoru boyunca hız vektörünün türevi $\boldsymbol{\alpha}'' = -\boldsymbol{\alpha}$ olur. Bu normaldir, dolayısıyla $D\boldsymbol{\alpha}'/dt = \mathbf{0}$ çıkar. Ekvator, küreden bakıldığında dönmez, oysa uzayda döner.
@@ -31,6 +34,9 @@ olur; Christoffel sembolleri $(u(t), v(t))$ noktasında alınır. Yani $D\mathbf
 Zincir kuralına göre $(\mathbf{x}_u)' = u'\,\mathbf{x}_{uu} + v'\,\mathbf{x}_{uv}$ ve $(\mathbf{x}_v)' = u'\,\mathbf{x}_{uv} + v'\,\mathbf{x}_{vv}$ olur. Buradan
 $$ \mathbf{w}' = a'\,\mathbf{x}_u + b'\,\mathbf{x}_v + a u'\,\mathbf{x}_{uu} + (a v' + b u')\,\mathbf{x}_{uv} + b v'\,\mathbf{x}_{vv} . $$
 İkinci türevleri @eq:egr-frame ile değiştirin. $\mathbf{N}$ içeren terimler $\mathbf{w}'$'nin normal parçasıdır ve izdüşüm onları siler. Geriye kalan terimler @eq:geo-covariant-chart olur. Semboller, @prop:egr-christoffel-formulas gereğince yalnızca $E$, $F$, $G$'ye ve bunların birinci türevlerine bağlıdır.
+:::
+
+::: lean thm:geo-covariant-intrinsic
 :::
 
 Bölüm 7'deki indis gösterimiyle $x^1 = u$, $x^2 = v$ ve $\mathbf{w} = w^1\mathbf{x}_u + w^2\mathbf{x}_v$ yazın. O zaman @eq:geo-covariant-chart şöyle okunur:
@@ -52,10 +58,16 @@ $$ \frac{D(\mathbf{v} + \mathbf{w})}{dt} = \frac{D\mathbf{v}}{dt} + \frac{D\math
 $T_{\boldsymbol{\alpha}(t)}S$ üzerine izdüşüm doğrusaldır, bu yüzden ilk kural $(\mathbf{v} + \mathbf{w})' = \mathbf{v}' + \mathbf{w}'$ eşitliğinden çıkar. İkincisi $(f\mathbf{w})' = f'\mathbf{w} + f\mathbf{w}'$ eşitliğinden çıkar, çünkü $f'\mathbf{w}$ teğettir. Üçüncü için $\langle \mathbf{v}, \mathbf{w} \rangle' = \langle \mathbf{v}', \mathbf{w} \rangle + \langle \mathbf{v}, \mathbf{w}' \rangle$ olur. $\mathbf{w}$ vektörü teğettir, bu yüzden $\langle \mathbf{v}', \mathbf{w} \rangle = \langle D\mathbf{v}/dt, \mathbf{w} \rangle$ ve aynı biçimde $\langle \mathbf{v}, \mathbf{w}' \rangle = \langle \mathbf{v}, D\mathbf{w}/dt \rangle$ olur.
 :::
 
+::: lean prop:geo-covariant-rules
+:::
+
 ## Paralel alanlar ve paralel taşıma
 
 ::: definition def:geo-parallel-field (Paralel alan)
 $\boldsymbol{\alpha}$ boyunca bir $\mathbf{w}$ teğet alanı için her $t$'de $D\mathbf{w}/dt = \mathbf{0}$ ise $\mathbf{w}$'ye **paralel alan** (parallel field) denir; kısaca $\mathbf{w}$ paraleldir de deriz.
+:::
+
+::: lean def:geo-parallel-field
 :::
 
 Paralel bir alan yalnızca normal yönde değişir, bu yüzden yüzeydeki bir böcek onu sabit görür. Bir düzlemde paralel alanlar sabit alanlardır. Kürenin ekvatorunun hız vektörü ekvator boyunca paraleldir. @eq:geo-covariant-chart gereğince, $\mathbf{w} = a\,\mathbf{x}_u + b\,\mathbf{x}_v$ alanı ancak ve ancak şu eşitlikler sağlanıyorsa paraleldir:
@@ -74,12 +86,18 @@ $\boldsymbol{\alpha} \colon [t_0, t_1] \to S$ bir eğri olsun ve $\mathbf{w}_0 \
 $\boldsymbol{\alpha} \colon [t_0, t_1] \to S$, $\mathbf{p} = \boldsymbol{\alpha}(t_0)$ noktasından $\mathbf{q} = \boldsymbol{\alpha}(t_1)$ noktasına giden bir eğri olsun. $\boldsymbol{\alpha}$ boyunca **paralel taşıma** (parallel transport), $\mathbf{w}_0$'ı $\mathbf{w}(t_1)$'e gönderen $P_{\boldsymbol{\alpha}} \colon T_{\mathbf{p}}S \to T_{\mathbf{q}}S$ dönüşümüdür; burada $\mathbf{w}$, $\mathbf{w}(t_0) = \mathbf{w}_0$ olan paralel alandır. Parçalı pürüzsüz bir eğri için her pürüzsüz parça boyunca sırayla taşıyın.
 :::
 
+::: lean def:geo-parallel-transport
+:::
+
 ::: theorem thm:geo-transport-isometry (Taşıma iç çarpımları korur)
 $P_{\boldsymbol{\alpha}}$ paralel taşıması, $T_{\mathbf{p}}S$'den $T_{\mathbf{q}}S$ üzerine doğrusal bir izometridir.
 :::
 
 ::: proof
 $\mathbf{v}$ ve $\mathbf{w}$ paralelse, @eq:geo-covariant-rules gereğince her $c$ sayısı için $c\mathbf{v} + \mathbf{w}$ de paraleldir. Teklikten dolayı bu, başlangıç değeri $c\mathbf{v}_0 + \mathbf{w}_0$ olan paralel alandır, yani $P_{\boldsymbol{\alpha}}$ doğrusaldır. @eq:geo-covariant-rules içindeki üçüncü kurala göre $\langle \mathbf{v}, \mathbf{w} \rangle' = 0$ olur, bu yüzden $\langle \mathbf{v}(t_1), \mathbf{w}(t_1) \rangle = \langle \mathbf{v}_0, \mathbf{w}_0 \rangle$ çıkar. İç çarpımları koruyan doğrusal bir dönüşüm birebirdir ve $T_{\mathbf{p}}S$ ile $T_{\mathbf{q}}S$ aynı boyuta sahiptir, bu yüzden $P_{\boldsymbol{\alpha}}$ örtendir.
+:::
+
+::: lean thm:geo-transport-isometry
 :::
 
 Yani paralel bir alan uzunluğunu korur ve iki paralel alan arasındaki açı da korunur. Bir düzlemde $\mathbf{p}$'den $\mathbf{q}$'ya giden her eğri boyunca taşıma birim dönüşümdür. Eğri bir yüzeyde taşıma eğriye bağlıdır ve kapalı bir eğri boyunca taşıma bir vektörü döndürebilir.

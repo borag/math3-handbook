@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/04-integral-formula/exercises.md
-source_hash: "0fe56454"
+source_hash: "c1e95a74"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ $f(z) = 1/(1 - z - z^2)$ fonksiyonunun Taylor katsayıları $a_n = F_{n + 1}$ il
 
 ::: exercise exr:cif-lean {level=2 lean=true}
 Liouville teoremini Lean'de Mathlib ile ispatlayın: her $z$ için $\|f(z)\| \le M$ olan bir $f \colon \mathbb{C} \to \mathbb{C}$ tam fonksiyonu sabittir. Sonra, derecesi pozitif olan karmaşık bir polinom için cebirin temel teoremini yazın ve onu Mathlib'deki `Complex.exists_root` lemmasıyla ispatlayın.
+:::
+
+::: lean exr:cif-lean
 :::
 
 ::: exercise exr:cif-mean-square {level=3}

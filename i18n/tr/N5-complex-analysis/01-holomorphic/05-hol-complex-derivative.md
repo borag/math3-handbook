@@ -1,7 +1,7 @@
 ---
 title: Karmaşık türevler
 source: content/N5-complex-analysis/01-holomorphic/05-hol-complex-derivative.md
-source_hash: "15506cf4"
+source_hash: "84ca8531"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} $$ {#eq:hol-difference-quoti
 limiti varsa $f$ fonksiyonuna $a$ noktasında **karmaşık türevlenebilir** (complex differentiable) denir. Burada $h$, $a + h \in U$ olacak biçimde $h \neq 0$ karmaşık sayılarını dolaşır. $f'(a)$ sayısına $f$ fonksiyonunun $a$ noktasındaki **karmaşık türev**i (complex derivative) denir.
 :::
 
+::: lean def:hol-complex-differentiable
+:::
+
 N1'deki gibi, tanım bölme içermeyen bir biçimde de yazılabilir.
 
 ::: proposition prop:hol-linear-approximation (Doğrusal yaklaşımla türevlenebilirlik)
@@ -26,6 +29,9 @@ ve $r(0) = 0$ ise $a$ noktasında karmaşık türevlenebilirdir ve $f'(a) = c$ o
 
 ::: proof
 Limit verilmişse $h \neq 0$ için $r(h) = (f(a + h) - f(a))/h - c$ alın. Tersine, @eq:hol-linear-approximation ile $(f(a + h) - f(a))/h = c + r(h) \to c$ olur. O zaman $f(a + h) - f(a) = (c + r(h)) h \to 0$ elde edilir.
+:::
+
+::: lean prop:hol-linear-approximation
 :::
 
 Yani $a$ yakınında $f$ fonksiyonu, $z \mapsto f(a) + c(z - a)$ dönüşümüne yakındır. @sec:hol-polar kısmına göre, $c \neq 0$ olduğunda bu dönüşüm $c$ sayısının bir argümanı kadar döndürür ve $|c|$ kadar ölçekler. Karmaşık türev, $f$ fonksiyonunun $a$ yakınında bir dönme ve bir ölçekleme gibi görünmesini ister ve gücü buradan gelir.
@@ -42,6 +48,9 @@ $f$ fonksiyonu $a$ noktasında, $g$ fonksiyonu $f(a)$ noktasında karmaşık tü
 N1'in toplam, çarpım ve bölüm için ispatları (@thm:derivative-rules) ile zincir kuralı ispatı (@thm:chain-rule), yalnızca cisim işlemlerini, $f$ ve $g$ fonksiyonlarının $a$ noktasındaki sürekliliğini ve limit kurallarını kullanır. Bunların hepsi karmaşık sayılar için de geçerlidir, bu yüzden ispatlar kelimesi kelimesine aktarılır. Zincir kuralında @eq:hol-linear-approximation biçimi, $0$ olabilen $f(a + h) - f(a)$ ifadesine bölmeyi önler.
 :::
 
+::: lean prop:hol-rules
+:::
+
 Sabit fonksiyonların türevi $0$'dır ve $z' = 1$'dir. Bu yüzden çarpım kuralı ve tümevarım, $n \ge 1$ için $(z^n)' = n z^{n - 1}$ verir. Karmaşık katsayılı her $p(z) = \sum_{k=0}^{n} c_k z^k$ polinomu her noktada karmaşık türevlenebilirdir ve $p'(z) = \sum_{k=1}^{n} k c_k z^{k - 1}$ olur. Bir $p/q$ rasyonel fonksiyonu, $q \neq 0$ olan her noktada karmaşık türevlenebilirdir. Örneğin $z \neq 0$ için $(1/z)' = -1/z^2$ olur.
 
 ## Karmaşık türevi olmayan bir fonksiyon
@@ -54,6 +63,9 @@ $f(z) = \bar z$ fonksiyonu hiçbir noktada karmaşık türevlenebilir değildir.
 
 ::: proof
 Fark bölümü $(\overline{a + h} - \bar a)/h = \bar h / h$ olur. Gerçek $h$ için bu $1$, saf sanal $h$ için $-1$ olur. Bu yüzden $h \to 0$ iken limiti yoktur.
+:::
+
+::: lean prop:hol-conjugate-nowhere
 :::
 
 Aynı test, $\operatorname{Re} z$, $\operatorname{Im} z$ ve $|z|$ fonksiyonlarının hiçbir yerde karmaşık türevi olmadığını gösterir: gerçek yönde ve sanal yönde fark bölümlerinin limitleri farklıdır. Nedeni geometriktir. @fig:hol-conjugate küçük bir kareyi ve onun $z \mapsto \bar z$ altındaki görüntüsünü gösterir. Görüntü yansıtılmış bir karedir ve köşeleri ters yönde dizilir. $z \mapsto cz$ dönüşümü döndürür ve ölçekler, ama asla yansıtmaz.

@@ -1,7 +1,7 @@
 ---
 title: İşaretli eğrilik ve açı fonksiyonu
 source: content/G3-curves-and-surfaces/02-global-plane-curves/01-gpc-signed.md
-source_hash: "6a64a725"
+source_hash: "2b5a9eac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $\boldsymbol{\beta}$, $C^2$ sınıfından birim hızlı bir düzlem eğrisi olsu
 ::: definition def:gpc-signed-curvature (İşaretli eğrilik)
 Şu koşulu sağlayan $\kappa_s$ fonksiyonuna, $C^2$ sınıfından birim hızlı bir $\boldsymbol{\beta}$ düzlem eğrisinin **işaretli eğrilik**i (signed curvature) denir:
 $$ \mathbf{T}'(s) = \kappa_s(s)\, J\mathbf{T}(s) , \qquad \text{yani,} \qquad \kappa_s = \mathbf{T}' \cdot J\mathbf{T} = \det(\mathbf{T}, \mathbf{T}') . $$ {#eq:gpc-signed}
+:::
+
+::: lean def:gpc-signed-curvature
 :::
 
 Eğrilik $\kappa = \lVert \mathbf{T}' \rVert = \lvert \kappa_s \rvert$ ile verilir. İşaret, eğrinin hangi tarafa döndüğünü söyler: eğri sola, saat yönünün tersine döndüğünde $\kappa_s > 0$, sağa döndüğünde $\kappa_s < 0$ olur. N2 bu fonksiyon için $k$ yazmıştı (@eq:cur-signed-curvature). $\kappa_s \ne 0$ olan yerlerde asal normal, $\kappa_s$'nin işaretiyle $\mathbf{N} = \pm J\mathbf{T}$ olur. $J\mathbf{T}$ normali her yerde süreklidir, eğrinin bir büküm noktası olup $\mathbf{N}$'nin sıçradığı yerde de.
@@ -52,6 +55,9 @@ Bir düzlem eğrisinin birim teğeti, $S^1$ birim çemberinin bir noktasıdır. 
 $K \subseteq \mathbb{R}^m$ olsun ve $\boldsymbol{\varphi} : K \to S^1$ sürekli olsun. $\boldsymbol{\varphi}$'nin bir **açı fonksiyonu** (angle function), her $\mathbf{p} \in K$ için $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$ olan sürekli bir $\theta : K \to \mathbb{R}$ fonksiyonudur. Regüler bir düzlem eğrisinin açı fonksiyonu, onun birim teğetinin açı fonksiyonudur.
 :::
 
+::: lean def:gpc-angle-function
+:::
+
 Açı fonksiyonlarının var olduğunun ispatında, $\mathbf{u} \cdot \mathbf{w} > 0$ olan iki birim vektör $\mathbf{u}$ ve $\mathbf{w}$ hakkında küçük bir olgu kullanılır. Şunu tanımlayın:
 $$ \operatorname{ang}(\mathbf{u}, \mathbf{w}) = \arcsin \det(\mathbf{u}, \mathbf{w}) \in (-\pi/2, \pi/2) . $$ {#eq:gpc-ang}
 $\mathbf{u}$ ve $J\mathbf{u}$ vektörleri bir ortonormal taban oluşturur ve $\mathbf{w} = (\mathbf{u} \cdot \mathbf{w})\mathbf{u} + \det(\mathbf{u}, \mathbf{w})\,J\mathbf{u}$ olur. $\delta = \operatorname{ang}(\mathbf{u}, \mathbf{w})$ için ikinci katsayı $\sin\delta$'dır, birinci katsayı ise $1 - \sin^2\delta$'nın pozitif kökü olan $\cos\delta$'dır. $\mathbf{e}(\alpha + \delta) = \cos\delta\,\mathbf{e}(\alpha) + \sin\delta\,J\mathbf{e}(\alpha)$ olduğundan
@@ -70,6 +76,9 @@ $$ \theta(\mathbf{p}) = \theta_0 + \sum_{k=1}^{n} \operatorname{ang}\big(\boldsy
 @eq:gpc-ang-step ve $k$ üzerinden tümevarımla $\boldsymbol{\varphi}(\mathbf{p}_k) = \mathbf{e}(\theta_0 + \text{ilk } k \text{ terim})$ olur, dolayısıyla $\boldsymbol{\varphi}(\mathbf{p}) = \mathbf{e}(\theta(\mathbf{p}))$ olur. Her $\mathbf{p}_k$, $\mathbf{p}$'ye sürekli bağlıdır ve komşu değerlerin her ikilisinin iç çarpımı pozitiftir, bu yüzden her terim $\mathbf{p}$'nin sürekli bir fonksiyonudur. $\mathbf{p} = \mathbf{p}_0$ için bütün terimler $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$'dır, dolayısıyla $\theta(\mathbf{p}_0) = \theta_0$ olur.
 :::
 
+::: lean thm:gpc-lifting
+:::
+
 $[a, b]$ üzerinde regüler bir eğri için teoremi $K = [a, b]$ ile kullanırız. Aynı eğrinin iki açı fonksiyonu bir $2\pi k$ sabitiyle farklıdır, çünkü teklik gereğince her biri $a$'daki değeriyle belirlenir. Açık bir aralıkta da açı fonksiyonları vardır: onları artan bir kompakt aralıklar dizisi üzerinde kurun, teklik gereğince bunlar uyuşur. @sec:gpc-rotation-index kısmı teoremi bir dikdörtgen üzerinde, @sec:gpc-turning-tangents kısmı ise bir üçgen üzerinde kullanır.
 
 ::: proposition prop:gpc-angle-derivative (Açı, eğriliğin hızıyla değişir)
@@ -78,6 +87,9 @@ $\boldsymbol{\beta}$, $C^2$ sınıfından birim hızlı bir düzlem eğrisi ve $
 
 ::: proof
 $s_1$'i sabitleyin. $s_1$'e yakın $s$ için $\mathbf{T}(s_1) \cdot \mathbf{T}(s) > 0$ olur ve @eq:gpc-ang-step gereğince orada $\theta(s_1) + \operatorname{ang}(\mathbf{T}(s_1), \mathbf{T}(s))$ bir açı fonksiyonudur. Bu fonksiyon $s_1$'de $\theta$ ile uyuşur, bu yüzden teklik gereğince $s_1$ civarında $\theta$'ya eşittir. Arksinüsün türevi $1/\sqrt{1 - y^2}$'dir ve $s = s_1$'de $\det(\mathbf{T}(s_1), \mathbf{T}(s)) = 0$'dır. Böylece $\theta'(s_1) = \det(\mathbf{T}(s_1), \mathbf{T}'(s_1)) = \kappa_s(s_1)$ olur ve $\kappa_s$ süreklidir.
+:::
+
+::: lean prop:gpc-angle-derivative
 :::
 
 ## Eğriliğinden eğriler
@@ -94,6 +106,9 @@ Bu durumda $\boldsymbol{\beta}$, işaretli eğriliği $\kappa$ olan, $C^2$ sın�
 Analizin temel teoremine göre $\boldsymbol{\beta}' = \mathbf{e}(\theta)$ olur, bunun uzunluğu $1$'dir ve $\mathbf{T}' = \theta'\,J\mathbf{e}(\theta) = \kappa\,J\mathbf{T}$ olur. Böylece $\boldsymbol{\beta}$'nın işaretli eğriliği $\kappa$'dır ve $s_0$'daki değerler doğrudur.
 
 $\tilde{\boldsymbol{\beta}}$, işaretli eğriliği $\kappa$ olan başka bir birim hızlı eğri olsun ve $\tilde\theta$ onun bir açı fonksiyonu olsun. @prop:gpc-angle-derivative gereğince $\tilde\theta' = \kappa = \theta'$ olur, dolayısıyla bir $c$ sabiti için $\tilde\theta = \theta + c$ olur. $R$, $c$ kadar dönme olsun; yani $R\,\mathbf{e}(\alpha) = \mathbf{e}(\alpha + c)$ olsun. Bu durumda $\tilde{\mathbf{T}} = \mathbf{e}(\theta + c) = R\mathbf{T}$ olur, bu yüzden $\tilde{\boldsymbol{\beta}} - R\boldsymbol{\beta}$ farkının türevi $\mathbf{0}$'dır ve fark bir $\mathbf{b}$ sabitidir. $\mathbf{x} \mapsto R\mathbf{x} + \mathbf{b}$ dönüşümü bir yön koruyan rijit harekettir (@def:scv-rigid-motion).
+:::
+
+::: lean thm:gpc-plane-fundamental
 :::
 
 ::: example ex:gpc-clothoid (Euler spirali)

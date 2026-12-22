@@ -1,7 +1,7 @@
 ---
 title: Gauss binom katsayıları
 source: content/D2-combinatorics/04-q-analogues/02-qan-gaussian-binomial.md
-source_hash: "2b949753"
+source_hash: "1ece0e32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\binom{n}{k}$ binom katsayısı $n!/(k!\,(n - k)!)$ ile verilir. Her faktöriye
 $0 \le k \le n$ tam sayıları için **Gauss binom katsayısı** (Gaussian binomial coefficient) şudur:
 $$ \binom{n}{k}_q = \frac{[n]_q!}{[k]_q! \, [n - k]_q!} . $$ {#eq:qan-gaussian}
 $k < 0$ ya da $k > n$ için $\binom{n}{k}_q = 0$ alırız.
+:::
+
+::: lean def:qan-gaussian-binomial
 :::
 
 Gauss binom katsayılarına $q$-binom katsayıları ya da Gauss polinomları da denir. Tanım gereği bunlar polinomların oranlarıdır. Örneğin,
@@ -63,6 +66,9 @@ $q = 1$ için $[n]_1 = n$, $[n]_1! = n!$ ve $\binom{n}{k}_1 = \binom{n}{k}$.
 İlk ikisi terim terim sağlanır. Üçüncüsü için, @prop:qan-polynomial gereğince $\binom{n}{k}_q$ polinomunun katsayılarının toplamı $|W(n, k)| = \binom{n}{k}$'dir.
 :::
 
+::: lean cor:qan-q-to-one
+:::
+
 ## q-Pascal kuralları
 
 $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ Pascal kuralının iki $q$-analogu vardır. Bunlar $q$'nun kuvvetinde ayrılır, $q = 1$ için ise aynıdır.
@@ -75,6 +81,9 @@ $$ \binom{n}{k}_q = q^{n-k} \binom{n-1}{k-1}_q + \binom{n-1}{k}_q . $$ {#eq:qan-
 
 ::: proof
 $u \in W(n, k)$ kelimelerini son harflerine göre ayırın. $u_n = 1$ ise son harf hiçbir inversiyonda yer almaz ve $u_1 \cdots u_{n-1}$, aynı sayıda inversiyonu olan, $W(n - 1, k - 1)$ içindeki herhangi bir kelimedir. $u_n = 0$ ise son harf $k$ tane birin her biriyle bir inversiyon oluşturur ve $u_1 \cdots u_{n-1}$, $W(n - 1, k)$ içindeki herhangi bir kelimedir. İki türün üzerinde $q^{\operatorname{inv}(u)}$ toplamını alın ve @thm:qan-inversions-of-words teoremini kullanın: bu, @eq:qan-pascal-1 eşitliğini verir. Bunun yerine ilk harfe göre ayırın. İlk harf 1 ise $n - k$ tane sıfırın her biriyle bir inversiyon oluşturur, ilk harf 0 ise hiçbir inversiyonda yer almaz. Bu da @eq:qan-pascal-2 eşitliğini verir.
+:::
+
+::: lean thm:qan-pascal
 :::
 
 Cebirle de bir ispat vardır. @eq:qan-pascal-1 eşitliğinin sağ tarafından $[n - 1]_q! / ([k]_q! \, [n - k]_q!)$ ortak çarpanını dışarı alın. Geriye kalan $[k]_q + q^k [n - k]_q$ ifadesi, @eq:qan-q-add gereğince $[n]_q$'dur. @eq:qan-pascal-2 için $[n]_q = [n - k]_q + q^{n-k} [k]_q$ eşitliğini kullanın. Kurallardan herhangi biri, $\binom{n}{0}_q = \binom{n}{n}_q = 1$ sınır değerleriyle birlikte, bütün Gauss binom katsayılarını $n$ üzerinden tümevarımla belirler.

@@ -1,7 +1,7 @@
 ---
 title: Kapanış
 source: content/D3-graph-theory/04-hamiltonicity/02-ham-closure.md
-source_hash: "e9e15537"
+source_hash: "7e9ea0c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Demek ki böyle ayrıtları ekleyebiliriz ve sonra, böyle bir çift kaldığı 
 
 ::: definition def:ham-closure (Kapanış)
 $G$'nin $n$ köşesi olsun. Komşu olmayan ve o anki çizgedeki dereceleri için $\deg(u) + \deg(v) \ge n$ olan iki $u$, $v$ köşesi arasına, böyle bir çift kaldığı sürece bir $uv$ ayrıtı ekleyin. Sonuçta elde edilen çizgeye **çizgenin kapanışı** (closure of a graph) denir; $G$'nin kapanışı $\operatorname{cl}(G)$ ile gösterilir.
+:::
+
+::: lean def:ham-closure
 :::
 
 Tanım, ayrıtların ekleniş sırasının seçimine bağlıdır. Sonraki önerme, sonucun bu seçime bağlı olmadığını gösterir.

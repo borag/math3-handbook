@@ -1,7 +1,7 @@
 ---
 title: Kutuplar ve meromorf fonksiyonlar
 source: content/N5-complex-analysis/05-laurent/04-laur-poles.md
-source_hash: "3144ed0a"
+source_hash: "2130d61e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir kutupta esas kısım, $1/(z - a)$ cinsinden bir polinomdur. Bu polinomun der
 
 ::: definition def:laur-order (Kutbun mertebesi)
 $f$ fonksiyonunun $a$ noktasında bir kutbu olsun. @eq:laur-punctured içinde $c_{-m} \ne 0$ olacak şekildeki en büyük $m \ge 1$ sayısına $f$ fonksiyonunun $a$ noktasındaki **kutbun mertebesi** (order of a pole) denir. Mertebesi $1$ olan kutba **basit kutup** (simple pole) denir. Mertebesi $2$ olan kutba çift katlı kutup denir.
+:::
+
+::: lean def:laur-order
 :::
 
 ::: theorem thm:laur-pole-order (Kutuplar ve mertebeleri)
@@ -27,6 +30,9 @@ $a$ noktası, $D'(a, r)$ üzerinde holomorf olan $f$ fonksiyonunun bir yalıtıl
 2. $a$ noktası mertebesi $m$ olan bir kutup ise, madde 1 ve süreklilik sayesinde $D(a, s)$ üzerinde $|g(z)| \ge |g(a)|/2$ olacak şekilde bir $s > 0$ vardır. O zaman $|f(z)| \ge \frac{|g(a)|}{2 |z - a|^m} \to \infty$ olur. Tersine, $|f(z)| \to \infty$ olsun. O zaman bir $D'(a, s)$ üzerinde $|f| \ge 1$ olur, dolayısıyla $h = 1/f$ orada holomorftur ve $|h| \le 1$ sağlar. @thm:laur-riemann-removable gereğince $h$, $D(a, s)$ üzerine genişler. $h(z) \to 0$ olduğundan $h(a) = 0$ olur. $h$ fonksiyonunun başka sıfırı yoktur, bu yüzden özdeş olarak $0$ değildir. @prop:cif-factor gereğince $h(z) = (z - a)^m k(z)$ yazılır. Burada $m \ge 1$ olup $k$, $D(a, s)$ üzerinde holomorftur ve $k(a) \ne 0$ sağlar. $h$ fonksiyonu $D'(a, s)$ üzerinde sıfır almadığından $k$ da almaz, bu yüzden $1/k$ fonksiyonu $D(a, s)$ üzerinde holomorftur. O zaman $f = (1/k)/(z - a)^m$ olur ve madde 1, $a$ noktasının mertebesi $m$ olan bir kutup olduğunu gösterir.
 :::
 
+::: lean thm:laur-pole-order
+:::
+
 Madde 2'nin ispatı, $f$ fonksiyonunun kutuplarının $1/f$ fonksiyonunun sıfırlarıyla nasıl eşleştiğini de gösterir.
 
 ::: proposition prop:laur-reciprocal (Çarpmaya göre tersin kutupları ve sıfırları)
@@ -35,6 +41,9 @@ $m \ge 1$ olsun. $f$ fonksiyonunun $a$ noktasında mertebesi $m$ olan bir kutbu 
 
 ::: proof
 @thm:laur-pole-order içindeki gibi $f = g/(z - a)^m$ ise, $a$ yakınında $1/f = (z - a)^m/g$ olur ve orada $g \ne 0$'dır. $(z - a)^m/g$ fonksiyonunun $a$ noktasındaki $m$'den küçük mertebeli türevleri sıfırdır ve $m$. mertebeden türevi $m!/g(a) \ne 0$'dır. İkinci önerme için @prop:cif-factor ile $h = (z - a)^m k$ yazın ve $g = 1/k$ alarak @thm:laur-pole-order teoremindeki madde 1'i uygulayın.
+:::
+
+::: lean prop:laur-reciprocal
 :::
 
 @fig:laur-pole iki mertebe için büyümeyi gösteriyor. mertebesi $m$ olan bir kutba giden bir ışın boyunca $|f(z)|$, $|c_{-m}|/|z - a|^m$ gibi davranır. Bu yüzden logaritmik ölçekte grafiği, eğimi $-m$ olan bir doğruya yakındır.
@@ -63,6 +72,9 @@ Bölüm 6 bu formülü pek çok kez kullanır.
 
 ::: definition def:laur-meromorphic (Meromorf fonksiyon)
 $U$ açık bir küme olsun. $U$ içinde yığılma noktası olmayan bir $P \subseteq U$ kümesi için $f$ fonksiyonu $U \setminus P$ üzerinde holomorfsa ve $P$ kümesinin her noktasında bir kutba sahipse, $f$ fonksiyonuna $U$ üzerinde **meromorf** (meromorphic) denir.
+:::
+
+::: lean def:laur-meromorphic
 :::
 
 $P$ kümesinin $U$ içinde yığılma noktası olmadığından $U \setminus P$ kümesi açıktır. Her holomorf fonksiyon, $P$ boş olmak üzere meromorftur. @eq:laur-quotient gereğince, $g$ ve $h$ fonksiyonları bir $U$ bölgesi üzerinde holomorfsa ve $h$ özdeş olarak $0$ değilse, kaldırılabilir tekil noktalarını çıkardıktan sonra $g/h$ fonksiyonu $U$ üzerinde meromorftur. Kutupları, $h$ fonksiyonunun sıfırları arasındadır ve bunların @prop:cif-zeros-isolated gereğince $U$ içinde yığılma noktası yoktur. Rasyonel fonksiyonlar, $\tan z = \sin z/\cos z$ ve $\cot z$, $\mathbb{C}$ üzerinde meromorftur. Meromorf fonksiyonların toplamları, çarpımları ve türevleri, kaldırılabilir tekil noktaları çıkardıktan sonra meromorftur.

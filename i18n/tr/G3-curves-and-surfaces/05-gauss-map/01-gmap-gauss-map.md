@@ -1,7 +1,7 @@
 ---
 title: Gauss dönüşümü
 source: content/G3-curves-and-surfaces/05-gauss-map/01-gmap-gauss-map.md
-source_hash: "093214d1"
+source_hash: "fdebfe75"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $S$, birim normal alanı $\mathbf{N}$ olan yönlendirilmiş bir regüler yüzey 
 
 ::: definition def:gmap-gauss-map (Gauss dönüşümü)
 Yönlendirilmiş $S$ yüzeyinin **Gauss dönüşümü** (Gauss map), her $\mathbf{p}$ noktasını birim normali $\mathbf{N}(\mathbf{p})$'ye götüren $\mathbf{N} \colon S \to S^2$ dönüşümüdür.
+:::
+
+::: lean def:gmap-gauss-map
 :::
 
 Gauss dönüşümü pürüzsüzdür. Yönlendirmeyle uyumlu bir $\mathbf{x}$ haritasında, @eq:rsf-chart-normal gereğince $\mathbf{N} \circ \mathbf{x} = \mathbf{x}_u \times \mathbf{x}_v / \lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$ olur. Pay pürüzsüzdür, payda ise pürüzsüz ve pozitiftir. Yönlendirilemeyen bir yüzeyin de her haritada, işaret farkıyla tanımlı bir Gauss dönüşümü vardır ve bu bölümün bütün sonuçları yereldir. Bu yüzden tek bir haritanın görüntüsü üzerinde, $\mathbf{N} = \mathbf{x}_u \times \mathbf{x}_v / \lVert \mathbf{x}_u \times \mathbf{x}_v \rVert$ normaliyle çalışırız ve ona harita normali deriz. Bir haritada $\mathbf{N}(\mathbf{x}(u, v))$ yerine $\mathbf{N}(u, v)$, kısmi türevleri için de $\mathbf{N}_u$, $\mathbf{N}_v$ yazarız.

@@ -1,7 +1,7 @@
 ---
 title: Bir haritanın çatısı ve Christoffel sembolleri
 source: content/G3-curves-and-surfaces/07-theorema-egregium/01-egr-christoffel.md
-source_hash: "21aecb4d"
+source_hash: "28056942"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\langle \mathbf{N}, \mathbf{N} \rangle = 1$ olduğundan $\mathbf{N}$'nin türev
 $\mathbf{x} \colon U \to S$, harita normali $\mathbf{N}$ olan bir harita olsun. $\mathbf{x}$ haritasının **Christoffel sembolleri** (Christoffel symbols), $k = 1, 2$ ve $ij = 11, 12, 22$ için $U$ üzerinde tanımlı olan ve şu eşitlikleri sağlayan altı $\Gamma^k_{ij}$ fonksiyonudur:
 $$ \begin{aligned} \mathbf{x}_{uu} &= \Gamma^1_{11}\,\mathbf{x}_u + \Gamma^2_{11}\,\mathbf{x}_v + e\,\mathbf{N} , \\ \mathbf{x}_{uv} &= \Gamma^1_{12}\,\mathbf{x}_u + \Gamma^2_{12}\,\mathbf{x}_v + f\,\mathbf{N} , \\ \mathbf{x}_{vv} &= \Gamma^1_{22}\,\mathbf{x}_u + \Gamma^2_{22}\,\mathbf{x}_v + g\,\mathbf{N} . \end{aligned} $$ {#eq:egr-frame}
 $\mathbf{x}_{vu} = \mathbf{x}_{uv}$ olduğundan $\Gamma^k_{21} = \Gamma^k_{12}$ de yazarız.
+:::
+
+::: lean def:egr-christoffel
 :::
 
 $1$ indisi $u$'yu, $2$ indisi $v$'yi temsil eder. Böylece $\Gamma^k_{ij}$, $i$-inci taban vektörünün $j$-inci yöndeki türevinde $k$-ıncı taban vektörünün katsayısıdır. @eq:egr-frame ve @eq:gmap-weingarten birlikte bütün çatının türevlerini verir. Bunlar [Gauss-Weingarten denklemleri]{.idx}dir ve Frenet denklemlerinin yerini alırlar. @fig:egr-frame içindeki resim, bir koordinat eğrisi boyunca çatıyı gösterir.
@@ -43,6 +46,9 @@ $$ \langle \mathbf{x}_{uu}, \mathbf{x}_v \rangle = F_u - \tfrac12 E_v , \qquad \
 Bu, @eq:egr-christoffel-systems sistemlerini verir. Her sistemin determinantı $EG - F^2 > 0$'dır. $F = 0$ olduğunda her sistem, her birinde bir bilinmeyen olan iki denkleme ayrılır ve çözümleri @eq:egr-christoffel-orthogonal ile verilenlerdir.
 :::
 
+::: lean prop:egr-christoffel-formulas
+:::
+
 ::: example ex:egr-polar (Kutupsal koordinatlarda düzlem)
 $r > 0$ için $\mathbf{x}(r, \theta) = (r\cos\theta, r\sin\theta, 0)$ haritasında $E = 1$, $F = 0$, $G = r^2$'dir. @eq:egr-christoffel-orthogonal ile sıfır olmayan semboller yalnızca şunlardır:
 $$ \Gamma^1_{22} = -r , \qquad \Gamma^2_{12} = \frac1r . $$
@@ -67,6 +73,9 @@ Girdi: $U$ üzerinde $E$, $F$, $G$ fonksiyonları, bir $(u, v)$ noktası ve bir 
 1. $E$, $F$, $G$'nin altı birinci türevini $(u, v)$ noktasında, $h$ adımıyla merkezî farklarla hesaplayın.
 2. Her $ij = 11, 12, 22$ için @eq:egr-christoffel-systems sistemlerinin sağ taraflarını oluşturun ve $M$ matrisli sistemi Cramer kuralıyla çözün.
 3. Altı sembolü döndürün.
+:::
+
+::: lean alg:egr-christoffel
 :::
 
 ```go file=examples/G3/surface/intrinsic.go region=christoffel

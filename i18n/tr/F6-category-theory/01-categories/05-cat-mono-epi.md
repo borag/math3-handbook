@@ -1,7 +1,7 @@
 ---
 title: Monomorfizmalar ve epimorfizmalar
 source: content/F6-category-theory/01-categories/05-cat-mono-epi.md
-source_hash: "5e719234"
+source_hash: "c7b519d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\mathcal{C}$ bir kategori olsun.
 
 1. Her $W$ nesnesi ve tüm $g, h \colon W \to X$ için $m \circ g = m \circ h$ ifadesi $g = h$ sonucunu veriyorsa, $m \colon X \to Y$ morfizmasına **monomorfizma** (monomorphism) denir.
 2. Her $Z$ nesnesi ve tüm $g, h \colon Y \to Z$ için $g \circ e = h \circ e$ ifadesi $g = h$ sonucunu veriyorsa, $e \colon X \to Y$ morfizmasına **epimorfizma** (epimorphism) denir.
+:::
+
+::: lean def:cat-mono-epi
 :::
 
 $m$ için *mono* ya da *monik*, $e$ için *epi* ya da *epik* de deriz. Monomorfizma soldan, epimorfizma sağdan sadeleşir (@fig:cat-mono-epi).
@@ -67,6 +70,9 @@ Tersi için $m$ bir monomorfizma olsun ve $X$ içinde $x \neq x'$ olsun. Bir tes
 O zaman $g \neq h$ olur, dolayısıyla $m \circ g \neq m \circ h$. Bu iki dönüşüm $T$'nin üretecini $m(x)$ ve $m(x')$ noktalarına gönderir ve bu değerle belirlenirler. Demek ki $m(x) \neq m(x')$.
 :::
 
+::: lean thm:cat-mono-concrete
+:::
+
 Epimorfizmalar için böyle tek tip bir ispat yoktur ve cevaplar değişir. $\mathsf{Set}$ içinde epimorfizma örtendir: $e \colon X \to Y$ dönüşümü $y$ noktasını kaçırıyorsa, $y$'de $1$ ve başka her yerde $0$ olan $g \colon Y \to \{0, 1\}$ dönüşümü ile sabit $h = 0$ dönüşümü $g \circ e = h \circ e$ eşitliğini sağlar ama $g \neq h$ olur. Aynı fikir $\mathsf{Vect}_K$ içinde $Y \to Y / e(X)$ bölüm dönüşümü ve sıfır dönüşümüyle, $\mathsf{Ab}$ içinde de $Y \to Y/e(X)$ ile işler. $\mathsf{Top}$ içinde hedef $\{0, 1\}$ aşikâr topolojiyle donatılarak işler, çünkü aşikâr bir uzaya giden her dönüşüm süreklidir. $\mathsf{Ring}$ içinde işlemez.
 
 ::: theorem thm:cat-epi-ring (Z'nin Q içine kapsanması bir epimorfizmadır)
@@ -81,6 +87,9 @@ $$ f(m/n) = f(m) f(n)^{-1} = g(m) g(n)^{-1} = g(m/n) $$
 Yani $f = g$. @fig:cat-z-to-q bu savın iki yarısını çizer.
 :::
 
+::: lean thm:cat-epi-ring
+:::
+
 ::: figure fig:cat-z-to-q {fig=f6-cat-z-to-q width=0.9}
 $\mathbb{Z} \to \mathbb{Q}$ dönüşümünün neden bir halka epimorfizması olduğu. Solda: $\mathbb{Q}$'den çıkan $f$ ve $g$, $i$ içerme dönüşümünden sonra aynıdır. Sağda: $3/4$ noktasındaki değer, $3$ ve $4$ noktalarındaki değerlerle belirlenir: $f(3/4) = f(3) f(4)^{-1}$. Program bu formülü, $q \mapsto (q, q)$ ile $\mathbb{Q} \times \mathbb{Q}$ içine giden homomorfizma için küçük kesirler üzerinde kontrol eder.
 :::
@@ -93,6 +102,9 @@ $\mathsf{Haus}$ içinde, görüntüsü $Y$ içinde yoğun olan sürekli bir $e \
 
 ::: proof
 $Z$ Hausdorff olmak üzere $g, h \colon Y \to Z$ ve $g \circ e = h \circ e$ olsun. $E = \{y : g(y) = h(y)\}$ alın. $y \notin E$ ise $g(y) \neq h(y)$ noktalarının ayrık $U$ ve $V$ açık komşulukları vardır. $W = g^{-1}(U) \cap h^{-1}(V)$ kümesi açıktır, $y$'yi içerir ve $E$ ile kesişmez. Yani $E$ kapalıdır. $E$, yoğun olan $e(X)$'i içerir, bu yüzden $E = Y$ ve $g = h$ olur.
+:::
+
+::: lean prop:cat-epi-hausdorff
 :::
 
 $\mathsf{Top}$ içinde aynı $\mathbb{Q} \to \mathbb{R}$ içerme dönüşümü, yukarıdaki aşikâr $\{0, 1\}$ uzayı yüzünden bir epimorfizma değildir. Bir morfizmanın epi olup olmadığı kategoriye bağlıdır. Daha küçük bir kategoride daha az test oku $g$, $h$ vardır, bu yüzden sadeleştirme daha kolaydır.
@@ -115,12 +127,18 @@ $$ g_2(h)(\infty) = \sigma(g_1(h)(K)) = \sigma(hK) = hK \neq \infty = g_1(h)(\in
 Böylece $g_1 \neq g_2$ ve $f$ bir epimorfizma değildir.
 :::
 
+::: lean thm:cat-epi-grp
+:::
+
 ## Parçalanan monomorfizmalar ve parçalanan epimorfizmalar
 
 Sol tersi olan bir fonksiyon birebirdir, sağ tersi olan bir fonksiyon örtendir. Bu olguların ok biçimleri mono ve epiden daha güçlüdür.
 
 ::: definition def:cat-split (Parçalanan monomorfizma ve parçalanan epimorfizma)
 $r \circ m = 1_X$ olacak biçimde bir $r \colon Y \to X$ varsa $m \colon X \to Y$ morfizmasına **parçalanan monomorfizma** (split monomorphism) denir. O zaman $r$, $m$'nin bir *retraksiyonu*dur. $e \circ s = 1_Y$ olacak biçimde bir $s \colon Y \to X$ varsa $e \colon X \to Y$ morfizmasına **parçalanan epimorfizma** (split epimorphism) denir. O zaman $s$, $e$'nin bir *kesiti*dir.
+:::
+
+::: lean def:cat-split
 :::
 
 Parçalanan bir monomorfizma bir monomorfizmadır: $m \circ g = m \circ h$ ifadesinin iki yanını $r$ ile bileşke alırsak $g = h$ buluruz. Aynı biçimde parçalanan bir epimorfizma bir epimorfizmadır. Tanımda $r$, kesiti $m$ olan parçalanan bir epimorfizmadır. `fincat` içindeki `Retraction` ve `Section` fonksiyonları $r$ ya da $s$ için ters yöndeki hom-kümesini tarar.
@@ -144,6 +162,9 @@ $m \colon X \to Y$ birebir olsun ve $x_0 \in X$ seçin. $y$ görüntüde ise $r(
 Seçim aksiyomunu (F3, @def:zfc-choice) kabul edin ve $e \colon X \to Y$ örten olsun. $e^{-1}(y)$ lifleri, boş olmayan kümelerden oluşan bir küme oluşturur. Bir seçim fonksiyonu $s(y) \in e^{-1}(y)$ seçer ve o zaman $e \circ s = 1_Y$ olur. Tersine, $\mathcal{F}$ boş olmayan kümelerden oluşan bir küme olsun. $X = \{(A, a) : A \in \mathcal{F}, a \in A\}$ ve $e(A, a) = A$ alın. O zaman $e \colon X \to \mathcal{F}$ örtendir. Bir $s$ kesiti için $s(A) = (A, a)$ ve $a \in A$ olur ve $A \mapsto a$ bir seçim fonksiyonudur.
 :::
 
+::: lean prop:cat-split-choice
+:::
+
 Monomorfizmalar için istisna boş kümedir: $\varnothing \to \{0\}$ dönüşümü birebirdir ama $\{0\} \to \varnothing$ dönüşümü yoktur.
 
 ## Mono ve parçalanan epi birlikte
@@ -158,6 +179,9 @@ $f \colon X \to Y$ bir monomorfizma ve parçalanan bir epimorfizma olsun. O zama
 $s$ bir kesit olsun, yani $f \circ s = 1_Y$. O zaman şu eşitlik geçerlidir:
 $$ f \circ (s \circ f) = (f \circ s) \circ f = f = f \circ 1_X . $$
 $f$ bir monomorfizma olduğu için $s \circ f = 1_X$. Demek ki $s$, $f$'nin tersidir. İkinci önermenin ispatı, her bileşke ters çevrilerek aynıdır.
+:::
+
+::: lean thm:cat-split-iso
 :::
 
 İspatın son cümlesi, konusu @sec:cat-constructions olan düalitenin ilk örneğidir.

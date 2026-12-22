@@ -1,7 +1,7 @@
 ---
 title: Sınırlar ve dejenerelik
 source: content/D3-graph-theory/05-vertex-coloring/01-vcol-degeneracy.md
-source_hash: "f3abd9f9"
+source_hash: "8656e740"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Açgözlü algoritma her köşeye, kendinden önceki komşularının kullanmadı
 
 ::: definition def:vcol-degenerate (Dejenere çizge ve boyama sayısı)
 $d \ge 0$ olsun. $G$ çizgesinin en az bir köşeli her alt çizgesinin derecesi en çok $d$ olan bir köşesi varsa $G$ çizgesi $d$-dejeneredir. Bu çizgeye $d$ sınırlı **dejenere çizge** (degenerate graph) denir. $G$'nin [dejenerelik]{.idx} değeri, $G$'nin $d$-dejenere olduğu en küçük $d$ sayısıdır. **Boyama sayısı** (coloring number) $\operatorname{col}(G)$, $G$'nin köşeleri için her köşenin kendinden önce $k$'den az komşusunun olduğu bir sıranın bulunduğu en küçük $k$ sayısıdır.
+:::
+
+::: lean def:vcol-degenerate
 :::
 
 Bir orman 1-dejeneredir, çünkü ayrıtı olan her ormanda bir yaprak vardır. $d$-düzenli bir çizge $(d-1)$-dejenere değildir, çünkü bütün çizgenin en küçük derecesi $d$'dir. Tanımda yalnızca [[induced-subgraph|üretilmiş alt çizgeleri]] test etmek yeter: bir $H$ alt çizgesinin dereceleri, $G[V(H)]$'nin derecelerine eşittir ya da onlardan küçüktür. Yani dejenerelik, $G$'nin üretilmiş alt çizgeleri $H$ üzerinde $\delta(H)$'nin en büyük değeridir.
@@ -91,6 +94,9 @@ Bazı çizgeler için iyi bir sıra kromatik sayının kesin değerini verir. İ
 
 ::: definition def:vcol-interval (Aralık çizgesi)
 **Aralık çizgesi** (interval graph), köşeleri gerçek doğrunun $[a_v, b_v]$ kapalı aralıkları olan ve iki aralığı kesiştiğinde komşu sayılan çizgedir.
+:::
+
+::: lean def:vcol-interval
 :::
 
 Zaman bakımından çakışan iki ders farklı salonlar ister, bu yüzden gereken en az salon sayısı aralık çizgesinin kromatik sayısıdır.

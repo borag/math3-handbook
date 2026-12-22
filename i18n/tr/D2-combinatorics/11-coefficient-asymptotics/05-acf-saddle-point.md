@@ -1,7 +1,7 @@
 ---
 title: Eyer noktası yöntemi
 source: content/D2-combinatorics/11-coefficient-asymptotics/05-acf-saddle-point.md
-source_hash: "d458bf33"
+source_hash: "1e977540"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $n! \sim \sqrt{2\pi n} \, (n/e)^n$.
 $A(z) = e^z$ için $a(r) = b(r) = r$ ve $r_n = n$ olur ve @eq:acf-cauchy şöyle yazılır:
 $$ \frac{1}{n!} = \frac{e^n}{n^n} \cdot \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{n g(\theta)} \, d\theta , \qquad g(\theta) = e^{i\theta} - 1 - i\theta . $$
 Taylor formülüne göre $g(\theta) = -\theta^2/2 + E(\theta)$ ve $\lvert E(\theta) \rvert \le \lvert \theta \rvert^3 / 6$ olur. $g$'nin gerçek kısmı $\lvert \theta \rvert \le \pi$ için $\cos\theta - 1 \le -2\theta^2/\pi^2$ sağlar. İntegrali $\lvert \theta \rvert = \delta = n^{-2/5}$ noktasında bölün. $\lvert \theta \rvert \le \delta$ için $n \lvert E(\theta) \rvert \le n^{-1/5}/6$ olur, bu yüzden integrand $e^{-n\theta^2/2} \bigl(1 + O(n^{-1/5})\bigr)$ biçimindedir. Standart normal dağılımın $x$'in ötesindeki kütlesi için $e^{-x^2/2}$ sınırı, burada $x = \delta \sqrt n = n^{1/10}$ ile, şunu verir: $e^{-n\theta^2/2}$ ifadesinin $\lvert \theta \rvert \le \delta$ üzerindeki integrali ile $\sqrt{2\pi/n}$ arasındaki fark $2\sqrt{2\pi/n} \, e^{-n^{1/5}/2}$'den küçüktür. $\delta \le \lvert \theta \rvert \le \pi$ için integrand en çok $e^{-2 n^{1/5}/\pi^2}$ olur ve bu $o(1/\sqrt n)$'dir. Böylece integral $\sqrt{2\pi/n} \, (1 + o(1))$ olur ve $1/n! \sim e^n / \bigl(n^n \sqrt{2\pi n}\bigr)$ bulunur.
+:::
+
+::: lean cor:acf-stirling
 :::
 
 N1 aynı formülü Wallis çarpımıyla ispatlar (@thm:stirling). Burada formül, genel bir yöntemin en basit durumudur. @fig:acf-gaussian içindeki resim integrandı ve onun Gauss eğrisini gösterir. $n! \ge (n/e)^n$ eyer noktası sınırı, formülün $\sqrt{2\pi n}$ çarpanı olmayan hâlidir ve $n!/\bigl(\sqrt{2\pi n}(n/e)^n\bigr)$ oranı $n = 5$ için $1.0168$, $n = 10$ için $1.0084$'tür.

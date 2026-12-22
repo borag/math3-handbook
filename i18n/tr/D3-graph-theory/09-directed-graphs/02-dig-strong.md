@@ -1,7 +1,7 @@
 ---
 title: Güçlü bağlantılılık
 source: content/D3-graph-theory/09-directed-graphs/02-dig-strong.md
-source_hash: "23f919f4"
+source_hash: "10320df1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Bir çizgede $u$ köşesi ancak ve ancak $v$ köşesi $u$'ya ulaşıyorsa $v$'ye
 Her köşesi diğer her köşesine ulaşan yönlü çizgeye **güçlü bağlantılı** (strongly connected) ya da [güçlü]{.idx} denir.
 :::
 
+::: lean def:dig-strongly-connected
+:::
+
 $u$ köşesi $v$ köşesine ulaşıyorsa ve $v$ köşesi $u$ köşesine ulaşıyorsa $u \sim v$ yazın. Bu bağıntı yansıyan ve simetriktir. Geçişkendir de, çünkü $u$ köşesinden $v$ köşesine ve $v$ köşesinden $w$ köşesine giden yollar, $u$ köşesinden $w$ köşesine bir yol içeren bir yürüyüş oluşturur. Yani $\sim$ bir denklik bağıntısıdır.
 
 ::: definition def:dig-strong-component (Güçlü bileşen)
 $D$ yönlü çizgesinin **güçlü bileşen**leri (strong component), $D$'nin $\sim$ bağıntısının sınıflarıyla üretilmiş alt çizgeleridir.
+:::
+
+::: lean def:dig-strong-component
 :::
 
 Her güçlü bileşen güçlüdür. Bir sınıfın iki köşesi arasındaki bir yol sınıfın içinde kalır, çünkü yol üzerindeki her köşe iki uca da ulaşır ve iki uçtan da ulaşılır. Hiçbir yönlü döngü üzerinde olmayan bir köşe, tek başına bir güçlü bileşendir.
@@ -26,12 +32,18 @@ Her güçlü bileşen güçlüdür. Bir sınıfın iki köşesi arasındaki bir 
 $D$ yönlü çizgesinin **yoğunlaştırma**sı (condensation), $D$'nin her güçlü bileşeni için bir köşe içerir. $C \ne C'$ ise ve $D$'de $C$'nin bir köşesinden $C'$'nin bir köşesine bir yay varsa, $C$ bileşeninden $C'$ bileşenine bir yay vardır.
 :::
 
+::: lean def:dig-condensation
+:::
+
 ::: theorem thm:dig-condensation (Yoğunlaştırma döngüsüzdür)
 Her yönlü çizgenin yoğunlaştırması bir yönlü döngüsüz çizgedir.
 :::
 
 ::: proof
 Yoğunlaştırmada, $k \ge 2$ olmak üzere bir $C_1, C_2, \dots, C_k, C_1$ yönlü döngüsü olduğunu varsayalım. $u \in C_1$ ve $v \in C_2$ alın. $C_1$'den $C_2$'ye giden yay ve bileşenlerin içindeki yollar, $u$'dan $v$'ye bir yürüyüş verir. Döngü boyunca devam etmek, $v$'den $u$'ya geri dönen bir yürüyüş verir. Yani $u \sim v$ olur ve $C_1 = C_2$ çıkar, bu bir çelişkidir.
+:::
+
+::: lean thm:dig-condensation
 :::
 
 Yani her yönlü çizge, @fig:dig-condensation içindeki gibi, güçlü bileşenlerden oluşan bir yönlü döngüsüz çizgedir. @thm:dig-topological-order gereğince yoğunlaştırmanın, hiçbir yayın girmediği bir kaynak bileşeni ve hiçbir yayın çıkmadığı bir kuyu bileşeni vardır. Bir yönlü çizge ancak ve ancak yoğunlaştırmasının tek bir köşesi varsa güçlüdür.
@@ -106,6 +118,9 @@ Bir kentin yolları iki yönlüdür. Hepsini tek yönlü yapıp yine de her yerd
 
 ::: definition def:dig-strong-orientation (Güçlü yönlendirme)
 $G$ çizgesinin **güçlü yönlendirme**si (strong orientation), $G$'nin güçlü bağlantılı olan bir yönlendirmesidir (@def:lcol-orientation).
+:::
+
+::: lean def:dig-strong-orientation
 :::
 
 ::: theorem thm:dig-robbins (Robbins teoremi)

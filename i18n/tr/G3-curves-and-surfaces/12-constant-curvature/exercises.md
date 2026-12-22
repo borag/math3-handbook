@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G3-curves-and-surfaces/12-constant-curvature/exercises.md
-source_hash: "f037588d"
+source_hash: "fce532a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -113,6 +113,9 @@ example (a b c d : ℝ) (ha : 0 < a) (ha' : a < Real.pi) (hb : 0 < b) (hb' : b <
 ```
 
 Üst sınır hangi hipotezleri kullanır, alt sınır hangilerini?
+:::
+
+::: lean exr:ccs-lean
 :::
 
 ::: exercise exr:ccs-minding-source {level=4 source=minding1839}

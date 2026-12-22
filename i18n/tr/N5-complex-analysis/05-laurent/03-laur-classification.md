@@ -1,7 +1,7 @@
 ---
 title: Yalıtılmış tekil noktalar
 source: content/N5-complex-analysis/05-laurent/03-laur-classification.md
-source_hash: "572a44f6"
+source_hash: "40b090fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,17 @@ $\sin z / z$, $1/z^2$ ya da $e^{1/z}$ gibi bir fonksiyon $0$ yakınında holomor
 $f$, $r > 0$ olmak üzere $D'(a, r) = \{ 0 < |z - a| < r \}$ delinmiş diski üzerinde holomorf olsun. O zaman $a$ noktasına $f$'nin bir **yalıtılmış tekil nokta**sı (isolated singularity) denir. Fonksiyon $a$'da tanımlı olabilir ya da olmayabilir ve oradaki değerin önemi yoktur.
 :::
 
+::: lean def:laur-isolated
+:::
+
 $A(a; 0, r)$ halkasıyla @thm:laur-laurent gereğince fonksiyonun bir Laurent serisi vardır:
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (0 < |z - a| < r) . $$ {#eq:laur-punctured}
 
 ::: definition def:laur-principal-part (Esas kısım)
 @eq:laur-punctured serisinin negatif kısmı olan $\sum_{n \ge 1} c_{-n} (z - a)^{-n}$ toplamına $f$'nin $a$ yalıtılmış tekil noktasındaki **esas kısım**ı (principal part) denir.
+:::
+
+::: lean def:laur-principal-part
 :::
 
 @def:laur-laurent-series sonrasındaki tartışmada $r = 0$ alınırsa, @eq:laur-punctured serisinin negatif kısmının $|z - a| > 0$ için yakınsadığı görülür. Yani esas kısım $P(z)$, $\mathbb{C} \setminus \{a\}$ üzerinde holomorftur ve $f - P$, $D'(a, r)$ üzerinde bir kuvvet serisinin toplamıdır. $a$'da $c_0$ değeri verilirse $f - P$ fonksiyonu bütün $D(a, r)$ diski üzerinde holomorf olur. $f$'nin $a$'daki bütün kötü davranışı esas kısımda toplanır ve aşağıdaki üç tür yalnızca bu kısımda birbirinden ayrılır.
@@ -27,12 +33,21 @@ $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (0 < |z - a| < r) . $$
 $f$'nin $a$ yalıtılmış tekil noktası, $D(a, r)$ üzerinde holomorf olan ve $D'(a, r)$ üzerinde $g = f$ koşulunu sağlayan bir $g$ fonksiyonu varsa bu noktaya bir **kaldırılabilir tekil nokta** (removable singularity) denir.
 :::
 
+::: lean def:laur-removable
+:::
+
 ::: definition def:laur-pole (Kutup)
 $f$'nin $a$ yalıtılmış tekil noktası, $f$'nin $a$'daki esas kısmında sıfırdan farklı en az bir ve yalnızca sonlu sayıda terim varsa bu noktaya bir **kutup** (pole) denir.
 :::
 
+::: lean def:laur-pole
+:::
+
 ::: definition def:laur-essential (Esaslı tekil nokta)
 $f$'nin $a$ yalıtılmış tekil noktası, $f$'nin $a$'daki esas kısmında sıfırdan farklı sonsuz sayıda terim varsa bu noktaya bir **esaslı tekil nokta** (essential singularity) denir.
+:::
+
+::: lean def:laur-essential
 :::
 
 Bir tekil nokta, ancak ve ancak esas kısmı $0$ ise kaldırılabilirdir. Esas kısım $0$ ise $g(a) = c_0$ olmak üzere $g = f - P$ genişlemedir. Bir $g$ genişlemesi varsa, $g$'nin $a$ çevresindeki Taylor serisi $D'(a, r)$ üzerinde $f$'ye yakınsar. Bu yüzden @prop:laur-uniqueness gereğince bu seri Laurent serisidir ve negatif kuvvet içermez. Böylece her yalıtılmış tekil nokta üç türden yalnızca birine aittir.
@@ -61,6 +76,9 @@ $a$, $f$'nin bir yalıtılmış tekil noktası olsun. Bir $s > 0$ için $0 < |z 
 Genel biçimi ispatlayalım. Küçük $\rho > 0$ için $M(\rho)$, $|f|$'nin $C(a, \rho)$ üzerindeki en büyük değeri olsun. Varsayım, $\rho \to 0$ iken $\rho \, M(\rho) \to 0$ olduğunu söyler. $n \ge 1$ için @prop:laur-coefficients şunu verir:
 $$ |c_{-n}| \le M(\rho) \, \rho^{n} = \rho M(\rho) \cdot \rho^{n - 1} \le \rho M(\rho) \quad (\rho \le 1) . $$
 Sağ taraf $0$'a yakınsar ve $c_{-n}$, $\rho$'ya bağlı değildir. Bu yüzden her $n \ge 1$ için $c_{-n} = 0$ olur ve esas kısım $0$'dır. Sınırlı bir fonksiyon $|(z - a) f(z)| \le M |z - a| \to 0$ koşulunu sağlar.
+:::
+
+::: lean thm:laur-riemann-removable
 :::
 
 Teoremin kullanışlı bir biçimi vardır. $f$, $D'(a, r)$ üzerinde holomorf olsun ve $a$'da sürekli olsun ya da yalnızca $a$ yakınında sınırlı olsun. O zaman $f$, $D(a, r)$ üzerinde holomorf bir fonksiyona genişler ve genişleme $a$'da analitiktir. $a$'daki türevler üzerine hiçbir koşul gerekmez.

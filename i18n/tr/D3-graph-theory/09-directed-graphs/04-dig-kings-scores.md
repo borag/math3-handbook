@@ -1,7 +1,7 @@
 ---
 title: Krallar ve puanlar
 source: content/D3-graph-theory/09-directed-graphs/04-dig-kings-scores.md
-source_hash: "80e2c9b6"
+source_hash: "b0def948"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir turnuva oyuncularını sıralar ama çoğu zaman hiçbir sıralama adil değ
 
 ::: definition def:dig-king (Kral)
 Bir $T$ turnuvasında diğer her köşeye uzunluğu en çok 2 olan bir yönlü yolla ulaşan bir $v$ köşesine $T$'nin bir **kral**ı (king) denir. Yani her $w \ne v$ için ya $v \to w$ ya da bir $x$ köşesi için $v \to x \to w$ olur.
+:::
+
+::: lean def:dig-king
 :::
 
 H. G. Landau 1953'te tavukların gagalama sırasını inceledi [@landau1953]. En çok galibiyeti olan tavuğun her zaman bir kral olduğunu fark etti.
@@ -34,6 +37,9 @@ Altı köşeli bir turnuva. $v$ kralının puanı en büyük olan 3'tür. $a$, $
 
 ::: definition def:dig-score-sequence (Puan dizisi)
 $n$ köşeli bir turnuvanın **puan dizisi** (score sequence), puanlarının artan sırayla yazılmış listesidir: $s_1 \le s_2 \le \dots \le s_n$.
+:::
+
+::: lean def:dig-score-sequence
 :::
 
 Puanlar basit bir gerekli koşulu sağlar. Herhangi $k$ köşe kendi aralarında $\binom{k}{2}$ oyun oynar ve bu oyunların her biri bu $k$ köşeden birine bir puan verir. Bu yüzden en küçük $k$ puanın toplamı en az $\binom{k}{2}$'dir. Landau bu koşulun yeterli olduğunu ispatladı.

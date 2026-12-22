@@ -1,7 +1,7 @@
 ---
 title: Yönlü çizgeler ve artırıcı yollar
 source: content/D3-graph-theory/01-graph-connectivity/06-kcon-directed.md
-source_hash: "9a3e9ed4"
+source_hash: "9579030a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Göring'in Menger teoreminin ispatı kısadır ama yolların nasıl bulunacağı
 
 ::: definition def:kcon-directed-graph (Yönlü çizge)
 Köşelerden oluşan sonlu bir $V(D)$ kümesi ile, her biri farklı iki köşenin $uv$ diye yazılan sıralı bir $(u, v)$ ikilisi olan [yay]{.idx}ların bir $A(D)$ kümesinden oluşan $D$ yapısına **yönlü çizge** (directed graph) denir. $uv$ yayı, [kuyruk]{.idx} denen $u$ köşesinden [baş]{.idx} denen $v$ köşesine gider. Bir $v$ köşesinin **çıkış derecesi** (out-degree) $\deg^{+}(v)$, kuyruğu $v$ olan yayların sayısıdır; başı $v$ olan yayların sayısına da $v$'nin **giriş derecesi** (in-degree) denir ve $\deg^{-}(v)$ ile gösterilir.
+:::
+
+::: lean def:kcon-directed-graph
 :::
 
 Her yayın bir kuyruğu ve bir başı vardır, bu yüzden şu eşitlik geçerlidir:
@@ -38,6 +41,9 @@ $k$ üzerinden tümevarım kullanın. $k \ge 1$ olsun ve $s$'den başlayıp $F$'
 
 ::: definition def:kcon-residual-graph (Artık çizge)
 $F$, $D$'de bir birim akış olsun. $D_F$ **artık çizge**sinin (residual graph) köşeleri $D$'nin köşeleridir ve $D$'nin her $uv$ yayı için bir yayı vardır: $uv \notin F$ ise $uv$ yayı, $uv \in F$ ise ters çevrilmiş $vu$ yayı. $F$ için bir [artırıcı yol]{.idx}, $D_F$'de $s$'den $t$'ye bir yönlü yoldur.
+:::
+
+::: lean def:kcon-residual-graph
 :::
 
 $D_F$'nin her yayı, geldiği $D$ yayını saklar. Bir artırıcı yoldaki ters çevrilmiş yay, $F$'nin bir yolunun $uv$ yayını bıraktığı ve başka bir güzergâha geçtiği anlamına gelir.

@@ -1,7 +1,7 @@
 ---
 title: Özyinelemeli sınıflar
 source: content/D2-combinatorics/07-symbolic-method/04-smb-recursive.md
-source_hash: "b0fee51c"
+source_hash: "13bbe41d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $$ S = x + \frac{S^2}{1 - S} , \qquad \text{yani,} \qquad 2S^2 - (1 + x) S + x =
 Bu denklemin, yukarıdaki gibi, sabit terimi 0 olan tek bir çözümü vardır. $S = x(1 + R)/2$ koyun. O zaman madde 1 gereğince şu eşitlik geçerlidir:
 $$ 2S^2 - (1 + x) S + x = \frac{x}{2} \bigl( x(1 + R)^2 - (1 + x)(1 + R) + 2 \bigr) = \frac{x}{2} \bigl( xR^2 + xR + 1 - R \bigr) = 0 $$
 Böylece $S = x(1 + R)/2$ bulunur. $x^{n+1}$'in katsayısı, $n \ge 1$ için $s_n = r_n/2$ verir.
+:::
+
+::: lean prop:smb-schroeder
 :::
 
 Madde 2'deki ağaçlar, $n + 1$ harfli bir kelimenin parantezlemeleridir. Burada bir parantez, ikiden başlayarak istenen sayıda terim içerebilir. Üç harf için bunlar $abc$, $(ab)c$ ve $a(bc)$ olur, yani $s_2 = 3$. E. Schröder onları 1870'te saydı ve $s_n$ sayıları, [küçük Schröder sayıları]{.idx} olan $1, 1, 3, 11, 45, 197, 903, 4279, 20\,793, 103\,049$ sayılarıdır. Sonuncusu, on harf için olanı, notların anlattığı gibi Plutarkhos'un bir metninde yer alır.

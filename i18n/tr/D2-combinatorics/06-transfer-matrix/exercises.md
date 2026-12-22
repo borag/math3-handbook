@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/06-transfer-matrix/exercises.md
-source_hash: "4b5f9a92"
+source_hash: "80e5812f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Uzunluğu $n$ olan bir devirli kelime, $a_n$ harfinin de $a_1$ harfine komşu sa
 
 1. Durumları 0, 1 ve 2 olan, yani o âna kadar okunan sayının 3'e bölümünden kalan olan ve 3'ün katlarını kabul eden bir sonlu otomat kurun.
 2. Bu otomatın kabul ettiği, uzunluğu $n$ olan kelimelerin sayısının çift $n$ için $(2^n + 2)/3$, tek $n$ için $(2^n + 1)/3$ olduğunu gösterin.
+:::
+
+::: lean exr:tfm-multiples-of-three
 :::
 
 ::: exercise exr:tfm-short-patterns {level=2}

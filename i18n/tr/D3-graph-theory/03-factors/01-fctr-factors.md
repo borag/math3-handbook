@@ -1,7 +1,7 @@
 ---
 title: Faktörler ve faktörizasyonlar
 source: content/D3-graph-theory/03-factors/01-fctr-factors.md
-source_hash: "85d6b2b9"
+source_hash: "8d5df4c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ Mükemmel eşleme, her köşenin derecesinin 1 olduğu bir kapsayan alt çizgedi
 $G$ çizgesinin bir **faktör**ü (factor), $G$'nin kapsayan bir alt çizgesidir, yani $V(H) = V(G)$ olan bir $H$ alt çizgesidir.
 :::
 
+::: lean def:fctr-factor
+:::
+
 Bir faktör ayrıt kümesiyle belirlenir ve ikisini çoğu zaman aynı sayarız.
 
 ::: definition def:fctr-k-factor ($k$-faktör)
 $k \ge 0$ olsun. $G$'nin bir **k-faktör**ü (k-factor), $G$'nin her köşesinin derecesinin $k$ olduğu bir faktörüdür.
 :::
 
+::: lean def:fctr-k-factor
+:::
+
 Bir 1-faktörün ayrıtları bir mükemmel eşleme oluşturur ve her mükemmel eşleme bir 1-faktörün ayrıt kümesidir. Bir 2-faktör, birlikte bütün köşelerden geçen ayrık döngülerin bir kümesidir. Hamilton döngüsü, yalnızca bir döngüden oluşan bir 2-faktördür. $n$ köşeli bir çizgenin bir $k$-faktörünün $kn/2$ ayrıtı vardır, bu yüzden $kn$ çifttir. Özellikle köşe sayısı tek olan bir çizgenin 1-faktörü yoktur.
 
 ::: definition def:fctr-factorization (Faktörizasyon)
 $G$'nin bir *faktörizasyonu*, ayrıt kümeleri $E(G)$'yi bölüntüleyen, $G$'nin faktörlerinden oluşan bir kümedir. 1-faktörlerden oluşan bir faktörizasyona **1-faktörizasyon** (1-factorization), 2-faktörlerden oluşan bir faktörizasyona **2-faktörizasyon** (2-factorization) denir. Bir çizgenin 1-faktörizasyonu ya da 2-faktörizasyonu varsa çizgeye sırasıyla *1-faktörize edilebilir* ya da *2-faktörize edilebilir* denir.
+:::
+
+::: lean def:fctr-factorization
 :::
 
 Bir $k$-faktörizasyonu olan çizge düzenlidir ve derecesi $k$'nin katıdır. $r$-düzenli bir çizgenin 1-faktörizasyonu, $r$ renkli bir ayrıt boyamayla aynı şeydir: her renk sınıfı bir mükemmel eşlemedir. Bu yüzden $r$-düzenli bir $G$ çizgesi ancak ve ancak $\chi'(G) = r$ ise 1-faktörize edilebilir. Bölüm 6 ayrıt boyamaları bu açıdan inceler.

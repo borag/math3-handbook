@@ -1,7 +1,7 @@
 ---
 title: Bir eğrinin indisi
 source: content/N5-complex-analysis/03-cauchy-theorem/06-cint-index.md
-source_hash: "84217759"
+source_hash: "d7c6fc27"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $1/(z - a)$ fonksiyonunun kapalı bir eğri boyunca integrali, $2\pi i$ ile bir 
 ::: definition def:cint-index (Kapalı eğrinin indisi)
 $\gamma$ kapalı ve parçalı pürüzsüz bir eğri olsun ve $a \in \mathbb{C} \setminus \gamma^*$ olsun. $\gamma$ eğrisinin $a$ noktasına göre **indis**i (index of a closed curve) şudur:
 $$ n(\gamma, a) = \frac{1}{2\pi i} \oint_\gamma \frac{dz}{z - a} . $$ {#eq:cint-index}
+:::
+
+::: lean def:cint-index
 :::
 
 @prop:cint-circle-powers gereğince $n(C(a, r), a) = 1$ olur. Bir $k$ tam sayısı için $[0, 2\pi]$ üzerinde $a + r e^{ikt}$ eğrisinin $a$ noktasına göre indisi $k$'dır. Ters eğrinin indisi ters işaretlidir. Birleştirilmiş kapalı bir eğrinin indisi, @prop:cint-reparametrization gereğince indislerin toplamıdır.

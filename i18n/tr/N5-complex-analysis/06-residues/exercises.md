@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/06-residues/exercises.md
-source_hash: "c984d27f"
+source_hash: "150e4e83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -134,4 +134,7 @@ Mathlib, @prop:res-basel sonucunu `hasSum_zeta_two : HasSum (fun n : ℕ => 1 / 
 1. Bu ifadede $n = 0$ terimi toplamı neden değiştirmez?
 2. Lemmayı kullanarak `∑' n : ℕ, 1 / (n : ℝ) ^ 2 = π ^ 2 / 6` eşitliğini ispatlayın.
 3. Toplamı $1$'den başlatan, $n$ yerine $n + 1$ içeren biçimi ispatlayın.
+:::
+
+::: lean exr:res-lean
 :::

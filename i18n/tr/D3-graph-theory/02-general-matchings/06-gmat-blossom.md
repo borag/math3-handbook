@@ -1,7 +1,7 @@
 ---
 title: Edmonds'ın çiçek algoritması
 source: content/D3-graph-theory/02-general-matchings/06-gmat-blossom.md
-source_hash: "7efa4390"
+source_hash: "90c4e9b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Son durum, iki parçalı aramanın hiç karşılaşmadığı durumdur. İki par�
 
 ::: definition def:gmat-blossom (Çiçek)
 $M$, $G$'nin bir eşlemesi olsun. $M$ için bir **çiçek** (blossom), $M$ içinde $(\lvert B \rvert - 1)/2$ ayrıtı bulunan, $G$'nin tek uzunlukta bir $B$ döngüsüdür. Çiçeğin tabanı, $B$'nin bu ayrıtların örtmediği tek köşesidir. $G/B$ çizgesi, $G$'den $B$'nin tek bir $v_B$ köşesine daraltılmasıyla elde edilir; ilmekler ve paralel ayrıtlar silinir. $M/B$ ise $M$'nin $B$'nin ayrıtları olmadan kalan hâlidir.
+:::
+
+::: lean def:gmat-blossom
 :::
 
 Yukarıdaki son durumda tek uzunluktaki döngü, tabanı $b$ olan bir çiçektir ve kökten $b$'ye giden ağaç yolu onun sapıdır. $G/B$ içinde $v_B$ köşesi $b$'nin yerini alır, bu yüzden orman bir alterne orman olarak kalır ve $v_B$ çifttir. @fig:gmat-blossom, bir çiçekle karşılaşan bir aramayı gösteriyor.

@@ -1,7 +1,7 @@
 ---
 title: q-binom teoremi
 source: content/D2-combinatorics/04-q-analogues/05-qan-binomial-theorem.md
-source_hash: "a002b426"
+source_hash: "75819d10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $q + q^2 + q^3$ katsayısı $q \binom{3}{2}_q$'dur ve $q^3 = q^3 \binom{3}{3}_q$
 ::: theorem thm:qan-q-binomial-theorem (q-binom teoremi)
 Her $n \ge 0$ için şu eşitlik geçerlidir:
 $$ \prod_{i=0}^{n-1} (1 + q^i x) = \sum_{k=0}^{n} q^{\binom{k}{2}} \binom{n}{k}_q x^k . $$ {#eq:qan-q-binomial}
+:::
+
+::: lean thm:qan-q-binomial-theorem
 :::
 
 Bu özdeşliğe **q-binom teoremi** (q-binomial theorem) denir. $q = 1$ için bu, $(1 + x)^n = \sum_k \binom{n}{k} x^k$ binom teoremidir (@prop:bin-expansion). İki ispat veriyoruz: biri bir $q$-Pascal kuralını kullanan tümevarım ispatı, öbürü bölüntüleri sayan bir ispat.

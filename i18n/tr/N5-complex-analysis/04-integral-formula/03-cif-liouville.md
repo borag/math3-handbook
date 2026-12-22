@@ -1,7 +1,7 @@
 ---
 title: Cauchy kestirimleri ve Liouville teoremi
 source: content/N5-complex-analysis/04-integral-formula/03-cif-liouville.md
-source_hash: "f85363da"
+source_hash: "b5df766c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ |f^{(n)}(a)| \le \frac{n! \, M_r}{r^n} , \qquad |a_n| \le \frac{M_r}{r^n} . $
 
 ::: proof
 Çember üzerinde $|f(\zeta)/(\zeta - a)^{n + 1}| \le M_r / r^{n + 1}$ olur ve çemberin uzunluğu $2\pi r$'dir. @eq:cint-estimate uzunluk kestirimini @eq:cif-coefficients formülüne uygularsak $|a_n| \le \frac{1}{2\pi} \cdot 2\pi r \cdot M_r / r^{n + 1} = M_r / r^n$ elde ederiz. $n!$ ile çarpın.
+:::
+
+::: lean thm:cif-estimates
 :::
 
 Bu sınırlara **Cauchy kestirimleri** (Cauchy's estimates) denir. Yarıçapı $r$ olan bir disk üzerinde $M$ ile sınırlı bir fonksiyonun Taylor katsayılarının en az $M r^{-n}$ kadar hızlı azaldığını söylerler. Gerçek bir fonksiyon bir aralıkta küçük olduğu hâlde çok büyük türevlere sahip olabilir: $\varepsilon \sin(x/\varepsilon^2)$ fonksiyonunun büyüklüğü en çok $\varepsilon$'dur ama $0$'daki türevi $1/\varepsilon$'dur. Holomorf fonksiyonlarda bu olamaz.
@@ -39,6 +42,9 @@ Sınırlı bir tam fonksiyon sabittir.
 
 ::: proof
 Her $z$ için $|f(z)| \le M$ olsun. Her $a$ ve her $R > 0$ için $n = 1$ ile @eq:cif-estimates, $|f'(a)| \le M/R$ verir. $R \to \infty$ alın: o zaman $f'(a) = 0$ olur. Böylece $\mathbb{C}$ üzerinde $f' = 0$ olur ve @thm:hol-zero-derivative gereğince $f$ sabittir.
+:::
+
+::: lean thm:cif-liouville
 :::
 
 Bu, **Liouville teoremi**dir (Liouville's theorem). Gerçek fonksiyonlar için geçerli değildir: $\sin x$ ve $1/(1 + x^2)$ fonksiyonları $\mathbb{R}$ üzerinde sınırlıdır ve her mertebeden türevleri vardır. Karmaşık düzlemde $|\sin(iy)| = \sinh |y|$ sınırsızdır ve $1/(1 + z^2)$ tam fonksiyon değildir. $\mathbb{R}$ üzerinde sınırlı ve sabit olmayan bir fonksiyonun bütün $\mathbb{C}$ üzerine holomorf bir genişlemesi olamaz.
@@ -67,6 +73,9 @@ $$ |p(z)| \ge |c_n| |z|^n - \big( |c_{n-1}| + \dots + |c_0| \big) |z|^{n-1} = |z
 burada $S = |c_{n-1}| + \dots + |c_0|$'dır. Böylece $|z| \ge R = \max(1, 2S/|c_n|)$ iken $|p(z)| \ge |c_n| |z|^n / 2$ olur ve orada $|f(z)| \le 2/|c_n|$ olur. Kompakt $\bar D(0, R)$ diski üzerinde sürekli $f$ fonksiyonu da sınırlıdır (@thm:mcont-extreme-value). Demek ki $f$ sınırlı bir tam fonksiyondur ve @thm:cif-liouville gereğince sabittir. O zaman $p$ sabit olur ve bu, $n \ge 1$ ile $c_n \neq 0$ koşullarıyla çelişir.
 
 Çarpanlara ayırma için $z_1$ bir kök olsun. $z - z_1$'e bölmek, derecesi $n - 1$ ve baş katsayısı aynı olan bir $q$ ile $p(z) = (z - z_1) q(z)$ verir. $n$ üzerinden tümevarım ispatı tamamlar.
+:::
+
+::: lean thm:cif-fta
 :::
 
 İspat, $p$'nin sonsuzdaki büyüklüğünü gösterir ve köklerin nerede olduğu hakkında hiçbir şey söylemez. Bölüm 7, bir eğrinin içindeki kökleri argüman ilkesiyle sayar ve Rouché teoremiyle bulur.

@@ -1,7 +1,7 @@
 ---
 title: Weierstrass-Enneper formülleri
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/04-msf-weierstrass.md
-source_hash: "7b23afb6"
+source_hash: "6a758a5b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Karmaşık katsayılı ve $f \ne 0$ olan iki $f$ ve $g$ polinomuna **Weierstrass
 $$ \phi_1 = \tfrac12 f \, (1 - g^2) , \qquad \phi_2 = \tfrac{i}{2} f \, (1 + g^2) , \qquad \phi_3 = f g . $$ {#eq:msf-weierstrass}
 :::
 
+::: lean def:msf-weierstrass-data
+:::
+
 ::: theorem thm:msf-weierstrass (Weierstrass-Enneper formülleri)
 $(f, g)$ Weierstrass verisi ve $\mathbf{x}$ onun yüzeyi olsun. O zaman
 $$ E = G = \lambda^2 = \tfrac14 \lvert f \rvert^2 \big( 1 + \lvert g \rvert^2 \big)^2 , \qquad F = 0 . $$
@@ -47,6 +50,9 @@ $$ \sum_k n_k \phi_k = f \big( (1 - g^2)\operatorname{Re} g + i(1 + g^2)\operato
 Bu toplamın gerçek ve sanal kısımları $\langle \mathbf{n}, \mathbf{x}_u \rangle$ ve $-\langle \mathbf{n}, \mathbf{x}_v \rangle$'dir. Yani $\mathbf{n}$ yüzeye normaldir ve $\lVert \mathbf{n} \rVert = 1 + \lvert g \rvert^2$. İşaret için, $\mathbf{x}_u \times \mathbf{x}_v$ vektörünün üçüncü koordinatı
 $$ \operatorname{Re}\phi_2 \operatorname{Im}\phi_1 - \operatorname{Re}\phi_1 \operatorname{Im}\phi_2 = \operatorname{Im}\big( \phi_1 \bar\phi_2 \big) = \tfrac14 \lvert f \rvert^2 \big( \lvert g \rvert^4 - 1 \big) = \lambda^2 \, \frac{\lvert g \rvert^2 - 1}{1 + \lvert g \rvert^2} , $$
 ve bu, $\lambda^2 \mathbf{n}/\lVert \mathbf{n} \rVert$ vektörünün üçüncü koordinatıdır. Bu, $\lvert g \rvert \ne 1$ olan yerlerde işareti belirler. $g$ sabit değilse bu noktalar yoğundur ve işaret süreklilikle her yerde geçerlidir. $g$ sabitse yüzey bir düzlemde yatar ve $\mathbf{x}_u \times \mathbf{x}_v$'nin doğrudan hesabı işareti verir.
+:::
+
+::: lean thm:msf-weierstrass
 :::
 
 @eq:msf-normal normali, @eq:rsf-stereo-inverse gereğince stereografik izdüşümü @eq:rsf-stereo ile $g(z)$ olan birim küre noktasıdır. Yani $g$, stereografik haritada okunan Gauss dönüşümüdür ve $f$ yüzeyin büyüklüğünü belirler.
@@ -69,6 +75,9 @@ Girdi: $f$ ve $g$ polinomlarının katsayıları, bir $(u, v)$ noktası ve bir $
 1. @eq:msf-weierstrass eşitliğindeki $\phi_1$, $\phi_2$, $\phi_3$ polinomlarını oluşturun.
 2. $\Phi_1$, $\Phi_2$, $\Phi_3$ polinomlarını bulmak için her birinde $c_n z^n$ yerine $c_n z^{n+1}/(n + 1)$ yazın.
 3. Her polinomu Horner algoritması ile hesaplayarak $k = 1, 2, 3$ için $\operatorname{Re}\big( e^{it} \Phi_k(u + iv) \big)$ değerlerini döndürün.
+:::
+
+::: lean alg:msf-weierstrass
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=weierstrass
@@ -128,6 +137,9 @@ ve $\Delta x^*_k = \partial_u\partial_v x_k - \partial_v\partial_u x_k = 0$. $\m
 Normal için $\phi = \mathbf{a} + i\mathbf{b}$ yazın; burada $\mathbf{a} = \mathbf{x}_u$ ve $\mathbf{b} = -\mathbf{x}_v$ gerçek vektörlerdir. Vektörel çarpım, aynı formülle karmaşık vektörlere genişletildiğinde $\phi \times \bar\phi = -2i \, \mathbf{a} \times \mathbf{b}$ verir, dolayısıyla
 $$ \mathbf{x}_u \times \mathbf{x}_v = -\mathbf{a} \times \mathbf{b} = -\tfrac{i}{2} \, \phi \times \bar\phi . $$
 $\phi_t = e^{it}\phi$ için $e^{it} e^{-it} = 1$ çarpanı düşer, dolayısıyla $\mathbf{x}_{t,u} \times \mathbf{x}_{t,v} = \mathbf{x}_u \times \mathbf{x}_v$. Son iddia @thm:ffm-isometry-criterion teoreminden çıkar.
+:::
+
+::: lean prop:msf-associate-family
 :::
 
 Polinom verisi için eşlenik yüzey $(if, g)$ verisinin yüzeyidir ve $\mathbf{x}_t$, $(e^{it} f, g)$ verisinin yüzeyidir. $\mathbf{c}(u, v) = (\cosh v\cos u, \cosh v\sin u, v)$ katenoidi için @eq:msf-phi sayıları

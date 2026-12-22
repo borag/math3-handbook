@@ -1,7 +1,7 @@
 ---
 title: Holomorf fonksiyonlar analitiktir
 source: content/N5-complex-analysis/04-integral-formula/02-cif-taylor.md
-source_hash: "dc8e85d1"
+source_hash: "0ffb1aea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ f(z) = \frac{1}{2\pi i} \oint_{C(a, r)} \sum_{n = 0}^{\infty} \frac{f(\zeta) 
 Burada $a_n(r)$, @eq:cif-coefficients integralinin $C(a, r)$ üzerindeki değeridir. Böylece $D(a, r)$ üzerinde $f$, bir kuvvet serisinin toplamıdır ve @prop:cps-coefficients gereğince katsayıları $a_n(r) = f^{(n)}(a)/n!$ olur. Bu $r$'ye bağlı değildir, bu yüzden tek bir seri $D(a, R)$ içindeki bütün $z$ için yeterlidir.
 :::
 
+::: lean thm:cif-analytic
+:::
+
 Karmaşık analizi gerçek analizden ayıran teorem budur. Gerçek bir fonksiyonda, her noktada bir türevin olması ikinci bir türevi vermez. Hatta bütün türevleri olan bir fonksiyon bile Taylor serisinin toplamı olmak zorunda değildir (@ex:ps-flat). Karmaşık bir fonksiyonda ise açık bir kümenin her noktasında bir karmaşık türevin olması bütün türevleri verir.
 
 ::: corollary cor:cif-smooth (Her mertebeden türevler)
@@ -33,6 +36,9 @@ Açık bir $U$ kümesi üzerinde holomorf bir fonksiyonun $U$ üzerinde her mert
 
 ::: proof
 Her noktanın yakınında $f$ bir kuvvet serisidir ve bir kuvvet serisinin kendi diskinde her mertebeden türevi vardır (@cor:cps-smooth). $u$ ve $v$'nin kısmi türevleri, $f' = u_x + i v_x = v_y - i u_y$ eşitliğinden, @thm:hol-cauchy-riemann teoreminin $f'$, $f''$ ve diğerlerine yeniden uygulanmasıyla elde edilir. Böylece hepsi süreklidir ve @cor:hol-harmonic-parts ek varsayımı olmadan uygulanır.
+:::
+
+::: lean cor:cif-smooth
 :::
 
 Demek ki holomorf ve analitik sözcükleri, açık kümeler üzerinde aynı fonksiyonları adlandırır. Bir yönü @cor:cps-analytic-holomorphic, öbür yönü @thm:cif-analytic verir.

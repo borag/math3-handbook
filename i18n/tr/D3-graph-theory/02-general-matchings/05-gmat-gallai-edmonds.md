@@ -1,7 +1,7 @@
 ---
 title: Gallai-Edmonds yapı teoremi
 source: content/D3-graph-theory/02-general-matchings/05-gmat-gallai-edmonds.md
-source_hash: "9887dc69"
+source_hash: "af864e08"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir çizgenin birçok en büyük eşlemesi ve birçok engeli olabilir. Gallai ve
 
 ::: definition def:gmat-gallai-edmonds-sets (Gallai-Edmonds kümeleri)
 $G$ bir çizge olsun. $D(G)$ kümesi, $G$'nin bir en büyük eşlemesinin dışarıda bıraktığı köşeleri içerir. $A(G)$ kümesi, $D(G)$ dışında olup $D(G)$ içinde komşusu bulunan köşeleri içerir. $C(G)$ kümesi geri kalan bütün köşeleri içerir. $D(G), A(G), C(G)$ bölüntüsüne $G$'nin **Gallai-Edmonds ayrışımı** (Gallai-Edmonds decomposition) denir.
+:::
+
+::: lean def:gmat-gallai-edmonds-sets
 :::
 
 Çizge belli olduğunda $D$, $A$ ve $C$ yazarız. $G[D]$'nin bileşen sayısına $c(D)$ deriz. $G$'nin mükemmel eşlemesi varsa $D = A = \emptyset$ ve $C = V(G)$ olur. $G$ faktör-kritik ise $D = V(G)$ olur. $A$ ya da $C$ içindeki bir köşe, her en büyük eşleme tarafından örtülür. @fig:gmat-gallai-edmonds üç kümeyi gösteriyor.

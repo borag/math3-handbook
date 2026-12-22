@@ -1,7 +1,7 @@
 ---
 title: Ölçekleme farkıyla kafesler ve modüler grup
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "e4a8ea18"
+source_hash: "d2810b4b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Farklı $\tau$ değerleri benzer kafesler verebilir, çünkü bir kafesin birço
 ::: definition def:ell-modular-group (Modüler grup)
 **Modüler grup** (modular group) $\mathrm{SL}_2(\mathbb{Z})$, girdileri tam sayı olan ve $ad - bc = 1$ koşulunu sağlayan $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ biçimindeki $2 \times 2$ matrislerin grubudur. Bu grup, $\mathbb{H}$ üzerinde şu Möbius dönüşümleriyle etki eder (@def:conf-mobius):
 $$ g \tau = \frac{a \tau + b}{c \tau + d} , \qquad \operatorname{Im} (g\tau) = \frac{\operatorname{Im} \tau}{|c\tau + d|^2} . $$ {#eq:ell-modular-action}
+:::
+
+::: lean def:ell-modular-group
 :::
 
 Sanal kısım formülü, $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ eşitliğinden ve $ad - bc = 1$ koşulundan çıkar. Böylece $g$, $\mathbb{H}$'yi kendi içine dönüştürür ve @thm:conf-mobius-group gereğince etki çarpımlara uyar. $\pm I$ matrisleri özdeşlik olarak etki eder. İki eleman özel bir rol oynar:
@@ -62,6 +65,9 @@ Modüler grubun $F$ temel bölgesi; $T(F) = F + 1$ ve $T^{-1}(F) = F - 1$ görü
 Bir $\Lambda$ kafesinin **j-değişmezi** (j-invariant) şöyle tanımlanır:
 $$ j(\Lambda) = 1728 \, \frac{g_2^3}{g_2^3 - 27 g_3^2} , $$ {#eq:ell-j}
 ve $\tau \in \mathbb{H}$ için $j(\tau) = j(\Lambda_\tau)$ yazarız.
+:::
+
+::: lean def:ell-j-invariant
 :::
 
 Payda, @prop:ell-distinct-roots gereğince $0$ değildir. Böylece $j(c\Lambda) = j(\Lambda)$ olur ve @prop:ell-similar-lattices gereğince $g \in \mathrm{SL}_2(\mathbb{Z})$ için $j(g\tau) = j(\tau)$ olur. $j$ fonksiyonu $\mathbb{H}$ üzerinde holomorftur. $G_k(\tau) = \sum (m + n\tau)^{-k}$ serileri $\mathbb{H}$ içindeki her kompakt kümede düzgün yakınsar, çünkü $\Lambda_\tau$ kafesinin @eq:ell-height yüksekliğinin orada pozitif bir alt sınırı vardır. @thm:cif-weierstrass gereğince toplamlar holomorftur.

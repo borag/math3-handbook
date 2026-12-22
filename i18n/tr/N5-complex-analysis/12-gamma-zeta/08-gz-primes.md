@@ -1,7 +1,7 @@
 ---
 title: Sıfırlar ve asallar
 source: content/N5-complex-analysis/12-gamma-zeta/08-gz-primes.md
-source_hash: "1184dd4d"
+source_hash: "63d8bf4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,11 +30,17 @@ $$ |P(\sigma)| \le \frac{8}{(\sigma - 1)^3} \cdot C^4 (\sigma - 1)^4 \cdot C' = 
 ve bu ifade $\sigma \to 1^+$ iken $0$'a yakınsar. Bu, $|P(\sigma)| \ge 1$ ile çelişir.
 :::
 
+::: lean thm:gz-no-zeros-line
+:::
+
 ## Asal sayı teoremi
 
 ::: theorem thm:gz-prime-number (Asal sayı teoremi)
 $x \to \infty$ iken şu bağıntı geçerlidir:
 $$ \pi(x) \sim \frac{x}{\ln x} , \quad \text{yani,} \quad \lim_{x \to \infty} \frac{\pi(x) \ln x}{x} = 1 . $$
+:::
+
+::: lean thm:gz-prime-number
 :::
 
 Hadamard [@hadamard1896] ve de la Vallée Poussin [@vallee1896] bunu 1896'da birbirinden bağımsız olarak ispatladı. Her iki ispat da @thm:gz-no-zeros-line sonucuna, $\operatorname{Re} s = 1$ doğrusu yakınında $\zeta$ için bazı sınırlara ve $\zeta'(s)/\zeta(s)$ fonksiyonunun bir kontur integraline dayanır. Analitik sayı teorisi cildi eksiksiz bir ispat verir. $x = 10^6$ için $\pi(x) = 78498$ ve $x / \ln x \approx 72382$ olur, yani oran $1.08$'dir. Oran $1$'e yavaş yakınsar.

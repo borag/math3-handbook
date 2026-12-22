@@ -1,7 +1,7 @@
 ---
 title: Poisson çekirdeği
 source: content/N5-complex-analysis/08-harmonic/03-harm-poisson.md
-source_hash: "fed9410d"
+source_hash: "62ab3468"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $c_n$ integrallerini bu toplamda yerine koyun ve toplamı integralin içinde al�
 ::: definition def:harm-poisson-kernel (Poisson çekirdeği)
 $0 \le r < 1$ ve $t \in \mathbb{R}$ için **Poisson çekirdeği** (Poisson kernel) şudur:
 $$ P_r(t) = \sum_{n \in \mathbb{Z}} r^{|n|} e^{int} = \frac{1 - r^2}{1 - 2r\cos t + r^2} . $$ {#eq:harm-kernel}
+:::
+
+::: lean def:harm-poisson-kernel
 :::
 
 Seri mutlak yakınsar, çünkü $|r^{|n|} e^{int}| = r^{|n|}$ olur. $w = re^{it}$ için seri $1 + 2 \operatorname{Re} \sum_{n \ge 1} w^n = \operatorname{Re} \frac{1 + w}{1 - w}$ olur. Payı ve paydayı $1 - \bar w$ ile çarpın:
@@ -38,6 +41,9 @@ $0 \le r < 1$ olsun.
 2. Seri $t$'ye göre düzgün yakınsar, bu yüzden terim terim integral alabiliriz. Yalnızca $n = 0$ teriminin integrali sıfırdan farklıdır.
 
 3. $\delta \le |t| \le \pi$ için $1 - 2r\cos t + r^2 = (1 - r)^2 + 2r(1 - \cos t) \ge 2r(1 - \cos \delta)$ olur. Bu yüzden $P_r(t) \le (1 - r^2)/(2r(1 - \cos \delta))$ olur ve bu ifade $0$'a yakınsar.
+:::
+
+::: lean prop:harm-kernel-properties
 :::
 
 @fig:harm-poisson-kernel çekirdeği gösteriyor. $r \to 1$ iken çekirdek ortalamasını $1$ olarak korur ve kütlesini $t = 0$ yakınında toplar. Bu durumda $P_r$ ile alınan integraller $t = 0$ noktasındaki değeri seçer. Sonraki kısmın içeriği budur.
@@ -63,6 +69,9 @@ $$ u(re^{i\theta}) = \sum_{n \in \mathbb{Z}} \frac{1}{2\pi} \int_0^{2\pi} r^{|n|
 $P_r(\theta - t)$ serisi $t$'ye göre düzgün yakınsar ve $u$ çember üzerinde sınırlıdır, bu yüzden toplam ile integralin yeri değiştirilebilir.
 :::
 
+::: lean thm:harm-poisson-formula
+:::
+
 $r = 0$ için çekirdek $1$'dir ve formül ortalama değer özelliğidir. $r > 0$ için formül, $e^{i\theta}$ yakınındaki değerlere daha çok, uzaktaki değerlere daha az ağırlık verir.
 
 @eq:harm-poisson eşitliğinin sağ tarafı, çember üzerindeki her sürekli fonksiyon için anlamlıdır. Birim çember üzerindeki sürekli bir fonksiyonu, $\mathbb{R}$ üzerinde $2\pi$ periyotlu sürekli bir $g$ fonksiyonu olarak yazarız; böylece $g(t)$, $e^{it}$ noktasındaki değerdir.
@@ -70,6 +79,9 @@ $r = 0$ için çekirdek $1$'dir ve formül ortalama değer özelliğidir. $r > 0
 ::: definition def:harm-poisson-integral (Poisson integrali)
 $g$, $\mathbb{R}$ üzerinde $2\pi$ periyotlu sürekli bir fonksiyon olsun. $\mathbb{D}$ üzerindeki şu fonksiyona $g$'nin **Poisson integrali** (Poisson integral) denir:
 $$ P[g](re^{i\theta}) = \frac{1}{2\pi} \int_0^{2\pi} P_r(\theta - t) \, g(t) \, dt . $$
+:::
+
+::: lean def:harm-poisson-integral
 :::
 
 Demek ki @thm:harm-poisson-formula, $g(t) = u(e^{it})$ için $u = P[g]$ olduğunu söyler. @eq:harm-kernel-complex gereğince Poisson integrali bir gerçek kısımdır:

@@ -1,7 +1,7 @@
 ---
 title: Parametre değişimi
 source: content/G3-curves-and-surfaces/03-regular-surfaces/03-rsf-change-of-parameters.md
-source_hash: "af9e55d6"
+source_hash: "742e7951"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,10 +62,16 @@ O zaman $\mathbf{x}(U_1) = \mathbf{y}(V_1)$ olur ve bu küme $S$'de açıktır, 
 $A$, $S$ regüler yüzeyinin bir açık kümesi olsun. Her $\mathbf{x} \colon U \to S$ haritası için $f \circ \mathbf{x}$ fonksiyonu $\mathbf{x}^{-1}(A)$ açık kümesi üzerinde pürüzsüzse, $f \colon A \to \mathbb{R}$ fonksiyonuna **yüzey üzerinde pürüzsüz fonksiyon** (smooth function on the surface) denir.
 :::
 
+::: lean def:rsf-smooth-function
+:::
+
 @thm:rsf-change-of-parameters gereğince her noktanın çevresinde tek bir haritayı kontrol etmek yeter: $\mathbf{y}$ başka bir harita ise noktanın yakınında $f \circ \mathbf{y} = (f \circ \mathbf{x}) \circ \mathbf{h}$ olur ve bu, pürüzsüz dönüşümlerin bileşkesidir. $f$, $\mathbb{R}^3$'ün bir açık kümesi üzerindeki pürüzsüz bir $\tilde f$ fonksiyonunun $A$'ya kısıtlaması ise $f \circ \mathbf{x} = \tilde f \circ \mathbf{x}$ pürüzsüzdür. Yani $x$, $y$, $z$ koordinat fonksiyonları, yükseklik ve $S$ dışındaki bir noktaya uzaklık, $S$ üzerinde pürüzsüz fonksiyonlardır. Tersine, @lem:rsf-smooth-inverse, pürüzsüz bir $f$ fonksiyonunun her noktanın yakınında $(f \circ \mathbf{x}) \circ \mathbf{G}$ pürüzsüz fonksiyonunun kısıtlaması olduğunu gösterir.
 
 ::: definition def:rsf-smooth-map (Yüzeyler arası pürüzsüz dönüşüm)
 $S_1$ ve $S_2$ regüler yüzeyler, $A$ da $S_1$'de açık olsun. $S_1$'in her $\mathbf{x}$ haritası ve $S_2$'nin her $\mathbf{y}$ haritası için $\mathbf{y}^{-1} \circ \boldsymbol{\varphi} \circ \mathbf{x}$ dönüşümü tanımlı olduğu yerde pürüzsüzse, sürekli bir $\boldsymbol{\varphi} \colon A \to S_2$ dönüşümüne **yüzeyler arası pürüzsüz dönüşüm** (smooth map of surfaces) denir. $\boldsymbol{\varphi}$, $A$'dan $S_2$'nin bir açık kümesi üzerine birebir örten bir dönüşümse ve tersi de pürüzsüzse, buna **yüzey difeomorfizması** (surface diffeomorphism) denir.
+:::
+
+::: lean def:rsf-smooth-map
 :::
 
 $\mathbf{y}^{-1} \circ \boldsymbol{\varphi} \circ \mathbf{x}$ dönüşümü, $\boldsymbol{\varphi}$'nin [yerel gösterim]{.idx}idir. $\boldsymbol{\varphi}$ sürekli olduğundan bu dönüşüm $\mathbb{R}^2$'nin bir açık kümesi üzerinde tanımlıdır. Yine her noktanın çevresinde bir harita çifti yeter. Fonksiyonlarda olduğu gibi, $\boldsymbol{\Phi}$, $\mathbb{R}^3$'ün bir açık kümesinden $\mathbb{R}^3$'e giden ve $S_1$'i $S_2$'ye taşıyan pürüzsüz bir dönüşüm olsun. Bunun $S_1$'e kısıtlaması pürüzsüzdür, çünkü her noktanın yakınında $\mathbf{y}^{-1} \circ \boldsymbol{\Phi} \circ \mathbf{x} = \mathbf{G} \circ \boldsymbol{\Phi} \circ \mathbf{x}$ olur.

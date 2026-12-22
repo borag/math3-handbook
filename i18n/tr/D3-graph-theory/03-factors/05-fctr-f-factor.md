@@ -1,7 +1,7 @@
 ---
 title: Tutte'nin f-faktör teoremi
 source: content/D3-graph-theory/03-factors/05-fctr-f-factor.md
-source_hash: "90843267"
+source_hash: "ef728db4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $k$-faktör, her köşede aynı dereceyi ister. Çoğu zaman her köşenin k
 
 ::: definition def:fctr-f-factor ($f$-faktör)
 $G$ bir çizge ve $f$, $V(G)$ kümesinden negatif olmayan tam sayılara giden bir fonksiyon olsun. $G$'nin, her $v$ köşesi için $\deg_H(v) = f(v)$ koşulunu sağlayan bir $H$ faktörüne $G$'nin bir **f-faktör**ü (f-factor) denir.
+:::
+
+::: lean def:fctr-f-factor
 :::
 
 Bir $k$-faktör, bütün $v$ köşeleri için $f(v) = k$ olan bir $f$-faktördür. Bir $v$ için $f(v) > \deg_G(v)$ ise $f$-faktör yoktur. Aksi hâlde Tutte'nin düzeneği $G$'yi şöyle bir $G_f$ çizgesine dönüştürür.

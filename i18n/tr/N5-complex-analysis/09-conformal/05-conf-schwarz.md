@@ -1,7 +1,7 @@
 ---
 title: Schwarz lemması
 source: content/N5-complex-analysis/09-conformal/05-conf-schwarz.md
-source_hash: "17dd6aef"
+source_hash: "919e1215"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Sıfırdan farklı bir $z_0$ için $|f(z_0)| = |z_0|$ ise ya da $|f'(0)| = 1$ is
 @thm:cif-analytic gereğince $\mathbb{D}$ üzerinde $f(z) = \sum_{n \ge 1} c_n z^n$ yazılır. $f(0) = 0$ olduğundan sabit terim yoktur. Bu yüzden $g(z) = \sum_{n \ge 1} c_n z^{n-1}$ fonksiyonu $\mathbb{D}$ üzerinde holomorftur. Burada $z \ne 0$ için $g(z) = \frac{f(z)}{z}$ ve $g(0) = c_1 = f'(0)$ olur. $0 < r < 1$ alın. $|f| < 1$ olduğundan $|z| = r$ çemberi üzerinde $|g(z)| < \frac{1}{r}$ olur. @cor:cif-maximum-boundary ile aynı sınır $|z| \le r$ kapalı diskinde de geçerlidir. $z$'yi sabitleyin ve $r \to 1$ yapın: o zaman $|g(z)| \le 1$ olur ve bu, @eq:conf-schwarz eşitsizliğidir.
 
 Sıfırdan farklı bir $z_0$ için $|f(z_0)| = |z_0|$ ise ya da $|f'(0)| = 1$ ise, $|g|$ en büyük değeri olan $1$'i $\mathbb{D}$ içindeki bir noktada alır. Maksimum modül ilkesine (@thm:cif-maximum-modulus) göre $g$ modülü $1$ olan bir sabittir. Böylece $g = e^{i\theta}$ ve $f(z) = e^{i\theta} z$ olur.
+:::
+
+::: lean thm:conf-schwarz-lemma
 :::
 
 @thm:conf-schwarz-lemma ile verilen sonuca **Schwarz lemması** (Schwarz lemma) denir. @fig:conf-schwarz bunu diski kendi içine götüren bir dönüşüm için gösteriyor: her $|z| = r$ çemberi, aynı çemberin içinde kalan bir eğriye gider.
@@ -61,6 +64,9 @@ Yukarıdaki **Schwarz-Pick lemması** (Schwarz-Pick lemma), $\rho(z, w) = \big| 
 ::: definition def:conf-hyperbolic-distance (Hiperbolik uzaklık)
 $\mathbb{D}$ üzerindeki **hiperbolik uzaklık** (hyperbolic distance) şudur:
 $$ d(z, w) = \log \frac{1 + \rho(z, w)}{1 - \rho(z, w)} = 2 \operatorname{artanh} \rho(z, w) , \qquad \rho(z, w) = \left| \frac{z - w}{1 - \bar w z} \right| . $$ {#eq:conf-hyperbolic-distance}
+:::
+
+::: lean def:conf-hyperbolic-distance
 :::
 
 $0 \le r < 1$ için $d(0, r) = \log \frac{1 + r}{1 - r}$ bulunur ve bu, $r \to 1$ iken sonsuza ıraksar. Yani birim çember, diskin her noktasından sonsuz uzaktadır. Aynı sayı, $[0, r]$ doğru parçasının hiperbolik uzunluğu olan $\int_0^r \frac{2 \, dt}{1 - t^2}$ integralidir. $d(z, w)$'nin, $z$'den $w$'ye giden bir eğrinin en küçük hiperbolik uzunluğu $\int_\gamma \frac{2 |dz|}{1 - |z|^2}$ olduğu ve $d$'nin $\mathbb{D}$ üzerinde bir [[metric]] olduğu gösterilebilir. Bu bilgileri ispatsız kullanırız.

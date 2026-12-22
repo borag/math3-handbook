@@ -1,7 +1,7 @@
 ---
 title: Grafikler ve seviye kümeleri
 source: content/G3-curves-and-surfaces/03-regular-surfaces/02-rsf-graphs-levels.md
-source_hash: "9818a48f"
+source_hash: "c6a68ba9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $U \subseteq \mathbb{R}^2$ açık olsun ve $f \colon U \to \mathbb{R}$ pürüzs�
 
 ::: proof
 Grafik, $\mathbb{R}^3$ içindeki $V = U \times \mathbb{R}$ açık kümesi için $V \cap S$ kümesidir ve $\mathbf{x}$, $U$'yu bunun üzerine gönderir. $\mathbf{x}$ dönüşümü pürüzsüzdür. $\mathbf{g}(x, y, z) = (x, y)$ izdüşümü $V$ üzerinde süreklidir ve $\mathbf{x}$'i geri alır, bu yüzden @lem:rsf-continuous-inverse koşul 2'yi verir. Son olarak $\mathbf{x}_u = (1, 0, f_u)$ ve $\mathbf{x}_v = (0, 1, f_v)$ doğrusal bağımsızdır, çünkü ilk iki koordinatlarından oluşan vektörler öyledir.
+:::
+
+::: lean thm:rsf-graph
 :::
 
 Aynısı, öbür koordinat düzlemleri üzerindeki $x = f(y, z)$ ve $y = f(x, z)$ grafikleri için de geçerlidir. $z = x^2 + y^2$ paraboloidi ve $z = xy$ eyeri tek haritalı regüler yüzeylerdir.

@@ -1,7 +1,7 @@
 ---
 title: Alterne permütasyonlar
 source: content/D2-combinatorics/08-labelled-structures/06-lbl-alternating.md
-source_hash: "2bd77279"
+source_hash: "9cd1c0a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $[n]$ kümesinin tek satırlı gösterimle yazılmış bir $w = w_1 w_2 \cdots w_n$ permütasyonu
 $$ w_1 < w_2 > w_3 < w_4 > \cdots , $$
 koşulunu sağlıyorsa, yani tek $i$ için $w_i < w_{i+1}$ ve çift $i$ için $w_i > w_{i+1}$ ise bu permütasyona **alterne permütasyon** (alternating permutation) ya da yukarı-aşağı permütasyon denir. $[n]$ kümesinin alterne permütasyonlarının sayısına **Euler zikzak sayısı** (Euler zigzag number) denir ve $E_n$ ile gösterilir; $E_0 = E_1 = 1$.
+:::
+
+::: lean def:lbl-alternating
 :::
 
 $w_1 > w_2 < w_3 > \cdots$ ise permütasyon aşağı-yukarıdır. $w_i \mapsto n + 1 - w_i$ dönüşümü yukarı-aşağı permütasyonları aşağı-yukarı permütasyonlara çevirir, bu yüzden her türden $E_n$ tane vardır. $n \ge 2$ için hiçbir permütasyon iki türden birden değildir. İlk değerler şunlardır:

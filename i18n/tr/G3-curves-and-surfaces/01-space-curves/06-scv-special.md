@@ -1,7 +1,7 @@
 ---
 title: Özel eğriler
 source: content/G3-curves-and-surfaces/01-space-curves/06-scv-special.md
-source_hash: "e605efa4"
+source_hash: "f508098f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Doğal denklemler, eğri sınıflarını $\kappa$ ve $\tau$ üzerindeki koşulla
 
 ::: definition def:scv-spherical-curve (Küresel eğri)
 İzi, $r > 0$ olmak üzere $\lVert \mathbf{x} - \mathbf{c} \rVert = r$ küresi üzerinde bulunan eğriye **küresel eğri** (spherical curve) denir.
+:::
+
+::: lean def:scv-spherical-curve
 :::
 
 Bir küre üzerindeki çemberin eğriliği sabittir ve en az $1/r$'dir. Büyük çemberin eğriliği $1/r$'dir. Diğer küresel eğrilerde eğrilik değişir ve burulmanın buna uyması gerekir. Eğrilik yarıçapı için $\rho = 1/\kappa$ yazın. $\tau \ne 0$ olan yerlerde $\sigma = 1/\tau$ yazın.
@@ -48,6 +51,9 @@ Yarıçapı $2$ olan küre üzerinde Viviani eğrisi. $t = 1.2$ noktasından $\r
 Her noktada $\mathbf{T} \cdot \mathbf{u} = c$ olacak şekilde bir $\mathbf{u}$ birim vektörü ve bir $c$ sabiti varsa eğriye **genel helis** (generalized helix) denir: teğet, sabit bir yönle sabit açı yapar.
 :::
 
+::: lean def:scv-generalized-helix
+:::
+
 Ekseni $\mathbf{u}$ olan dairesel helis bir genel helistir. Bir başka örnek, ekseni $\mathbf{u}$ olan herhangi bir silindir üzerinde sarılan ve sabit açıyla yükselen eğridir. Lancret bu eğriler için testi 1802'de ifade etti; test 1806'da yayımlandı [@lancret1806].
 
 ::: theorem thm:scv-lancret (Lancret teoremi)
@@ -68,6 +74,9 @@ $(3t - t^3, 3t^2, 3t + t^3)$ eğrisinde her noktada $\kappa = \tau$ olur (@exr:s
 $\kappa > 0$ olan bir $\boldsymbol{\beta}$ eğrisi için, $a \ne 0$ olan bir $a$ fonksiyonu ve $\bar\kappa > 0$ olan, $\bar{\boldsymbol{\beta}}(s)$ noktasındaki asal normali $\pm\mathbf{N}(s)$ olan ikinci bir regüler $\bar{\boldsymbol{\beta}} = \boldsymbol{\beta} + a\mathbf{N}$ eğrisi varsa $\boldsymbol{\beta}$'ya **Bertrand eğrisi** (Bertrand curve) denir. $\bar{\boldsymbol{\beta}}$ eğrisine $\boldsymbol{\beta}$'nın bir [Bertrand eşi]{.idx} denir.
 :::
 
+::: lean def:scv-bertrand-curve
+:::
+
 İki eğri asal normal doğrularını paylaşır. Bertrand 1850'de hangi eğrilerin eşi olduğunu buldu [@bertrand1850]. $\bar{\boldsymbol{\beta}}' = (1 - a\kappa)\mathbf{T} + a'\mathbf{N} + a\tau\mathbf{B}$ vektörü $\mathbf{N}$'ye ortogonal olmak zorunda olduğundan $a$ fonksiyonu sabittir. Yani eşler arasındaki uzaklık sabittir. @exr:scv-bertrand alıştırması, $\tau \ne 0$ olan bir eğrinin, ancak ve ancak $a\kappa + b\tau = 1$ olacak şekilde $a \ne 0$ ve $b$ sabitleri varsa Bertrand eğrisi olduğunu gösterir. Her dairesel helis bir Bertrand eğrisidir ve sonsuz sayıda eşi vardır.
 
 ## İnvolütler ve evolütler
@@ -78,10 +87,16 @@ Bir ipi bir eğriye sarın ve gergin tutarak açın. İpin ucu bir involüt çiz
 $\boldsymbol{\beta}$ birim hızlı bir eğri ve $c$ bir sabit olsun. $\boldsymbol{\iota}(s) = \boldsymbol{\beta}(s) + (c - s)\mathbf{T}(s)$ eğrisine $\boldsymbol{\beta}$'nın bir **involüt**ü (involute) denir.
 :::
 
+::: lean def:scv-involute
+:::
+
 İpin $\boldsymbol{\beta}(s)$ temas noktasından itibaren uzunluğu $c - s$'dir, bu yüzden ucu $\boldsymbol{\iota}(s)$ noktasındadır. $\boldsymbol{\iota}' = \mathbf{T} + (c - s)\kappa\mathbf{N} - \mathbf{T} = (c - s)\kappa\mathbf{N}$ olduğundan involüt, $\boldsymbol{\beta}$'nın her teğet doğrusunu dik açıyla keser. $c = 0$ için $(\cos s, \sin s)$ birim çemberinin involütü $(\cos s + s\sin s, \, \sin s - s\cos s)$'dir. Bu, @fig:scv-involute içindeki sol panelde görülür.
 
 ::: definition def:scv-evolute (Evolüt)
 $\boldsymbol{\beta}$, $\kappa > 0$ olan düzlemsel birim hızlı bir eğri olsun. Eğrilik merkezlerinin oluşturduğu $\mathbf{e}(s) = \boldsymbol{\beta}(s) + \rho(s)\mathbf{N}(s)$ eğrisine $\boldsymbol{\beta}$'nın **evolüt**ü (evolute) denir.
+:::
+
+::: lean def:scv-evolute
 :::
 
 ::: proposition prop:scv-evolute-centres (Evolüt)
@@ -90,6 +105,9 @@ $\boldsymbol{\beta}$, bir aralıkta $\kappa > 0$ ve $\kappa' \ne 0$ olan düzlem
 
 ::: proof
 Düzlemsel bir eğri için $\mathbf{N}' = -\kappa\mathbf{T}$ olduğundan $\mathbf{e}' = \mathbf{T} + \rho'\mathbf{N} - \rho\kappa\mathbf{T} = \rho'\mathbf{N}$ olur. $\rho' = -\kappa'/\kappa^2 \ne 0$ olduğundan $\rho'$'nün işareti değişmez ve $\mathbf{e}$ regülerdir; uzunluğu $\int_{s_1}^{s_2} \lvert\rho'\rvert = \lvert \rho(s_2) - \rho(s_1) \rvert$'dir. $\rho' > 0$ olsun; diğer durum işaretler değiştirilerek aynı biçimde yapılır. $\mathbf{e}$'nin $s_1$'den itibaren yay uzunluğu $u = \rho - \rho(s_1)$'dir ve birim teğeti $\mathbf{N}$'dir. $\mathbf{e}$'nin $c = -\rho(s_1)$ sabitiyle involütü $\mathbf{e} + (c - u)\mathbf{N} = \mathbf{e} - \rho\mathbf{N} = \boldsymbol{\beta}$'dır.
+:::
+
+::: lean prop:scv-evolute-centres
 :::
 
 Demek ki evolüt, bütün normal doğruların teğet olduğu eğridir ve eğri, evolütünden açılan bir ipin ucudur. Evolütün, $\kappa' = 0$ olan yerde, yani eğrinin bir tepe noktasında bir sivri noktası vardır. $x = t$ ile parametrize edilen $y = x^2/2$ parabolü için eğrilik merkezi $(-t^3, \, 1 + 3t^2/2)$'dir (@exr:scv-evolute-parabola). Bu, sivri noktası $t = 0$ tepe noktasında olan bir yarı kübik paraboldür. Bu, @fig:scv-involute içindeki sağ panelde görülür.

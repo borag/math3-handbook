@@ -1,7 +1,7 @@
 ---
 title: Sonsuz çarpımlar
 source: content/N5-complex-analysis/11-entire/01-ent-products.md
-source_hash: "a2c4dd6b"
+source_hash: "d3711e58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Sonsuz sayıda sayının çarpımı, bir seri gibi, sonlu çarpımların limitid
 $p_1, p_2, \dots$ karmaşık sayılar olsun. Yalnızca sonlu sayıda $p_n$ sıfırsa ve son sıfır çarpanın ötesindeki bir $n_0$ için $\prod_{n = n_0}^{N} p_n$ kısmi çarpımlarının $N \to \infty$ iken bir $Q \ne 0$ limiti varsa, $\prod_{n=1}^{\infty} p_n$ **sonsuz çarpım**ı (infinite product) *yakınsar* denir. Bu durumda çarpımın değeri şudur:
 $$ \prod_{n=1}^{\infty} p_n = \lim_{N \to \infty} P_N , \qquad P_N = \prod_{n=1}^{N} p_n , $$
 ve bu değer $p_1 \cdots p_{n_0 - 1} Q$'ya eşittir. Aksi durumda çarpım ıraksar.
+:::
+
+::: lean def:ent-infinite-product
 :::
 
 Yakınsak bir çarpımın değeri, ancak ve ancak çarpanlarından biri $0$ ise $0$'dır. Tanım, $n_0$ seçiminden bağımsızdır. Çarpım yakınsarsa büyük $n$ için $p_n = P_n/P_{n-1} \to Q/Q = 1$ olur. Bu yüzden çarpanları $a_n \to 0$ olmak üzere $p_n = 1 + a_n$ biçiminde yazarız.

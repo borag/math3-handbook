@@ -1,7 +1,7 @@
 ---
 title: Rasyonel üreteç fonksiyonlar
 source: content/D2-combinatorics/06-transfer-matrix/01-tfm-rational.md
-source_hash: "55652b7b"
+source_hash: "10f2c410"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bazı sayımlar, $n$'nin kalan sınıfına bağlı olan $n$ polinomlarıdır. $n
 
 ::: definition def:tfm-quasipolynomial (Yarı polinom)
 $n \ge 0$ tam sayılarından karmaşık sayılara giden bir $f$ fonksiyonu, bir $N \ge 1$ tam sayısı ve $n \equiv i \pmod N$ olduğunda $f(n) = f_i(n)$ olacak şekilde $f_0, \dots, f_{N-1}$ polinomları varsa **yarı polinom** (quasipolynomial) olarak adlandırılır. $N$ sayısı $f$'nin bir periyodudur ve $f_i$ polinomlarının en büyük derecesi $f$'nin derecesidir.
+:::
+
+::: lean def:tfm-quasipolynomial
 :::
 
 $(-1)^n$ ya da bir $\zeta$ birim kökü için $\zeta^n$ gibi periyodik bir fonksiyon, derecesi 0 olan bir yarı polinomdur. Bunların polinomlarla çarpımları, örneğin $n (-1)^n$, ve bu tür çarpımların toplamları da öyledir. Sonraki teorem, bir rasyonel fonksiyonun verebileceği bütün örneklerin bunlar olduğunu söyler.

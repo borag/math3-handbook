@@ -1,7 +1,7 @@
 ---
 title: Vizing teoremi
 source: content/D3-graph-theory/06-edge-coloring/03-ecol-vizing.md
-source_hash: "130478d9"
+source_hash: "423a43a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ V. G. Vizing 1964'te her basit çizgenin $\chi'(G) \le \Delta(G) + 1$ eşitsizli
 
 ::: definition def:ecol-fan (Vizing yelpazesi)
 $c$, $G$ çizgesinin kısmi bir ayrıt boyaması olsun ve $uv_0$ renksiz bir ayrıt olsun. $u$ köşesinde bir **Vizing yelpazesi** (Vizing fan), $u$'nun farklı komşularından oluşan bir $v_0, v_1, \dots, v_k$ dizisidir. Bu dizide $1 \le i \le k$ için $uv_i$ ayrıtının bir rengi vardır ve bu renk $v_{i-1}$ köşesinde boştur. Yelpaze, $u$'nun hiçbir komşusu sona eklenemiyorsa *maksimal*dir.
+:::
+
+::: lean def:ecol-fan
 :::
 
 @fig:ecol-fan, $k = 2$ olan bir yelpazeyi gösteriyor. Maksimal bir yelpaze bulmak kolaydır. $v_0$ ile başlayın. Yelpazede henüz bulunmayan bir $w$ için $uw$ ayrıtının rengi son köşede boşsa, $w$'yi ekleyin. Bunu sürdürün.
@@ -63,6 +66,9 @@ Her basit $G$ çizgesi için $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$ sağlan�
 
 ::: proof
 Alt sınır @eq:col-index-lower ile verilir. Üst sınır için hiç renkli ayrıt olmadan başlayın ve her ayrıt için bir kez @thm:ecol-misra-gries uygulayın.
+:::
+
+::: lean thm:ecol-vizing
 :::
 
 İspat basit bir çizge ister: yelpaze, $u$'nun farklı komşularını kullanır ve her birine bir ayrıt gider. @sec:ecol-multigraphs, çoklu çizgelerin daha çok renge ihtiyaç duyabileceğini gösterir.

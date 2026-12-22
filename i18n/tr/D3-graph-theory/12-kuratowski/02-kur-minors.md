@@ -1,7 +1,7 @@
 ---
 title: Altbölüntüler ve minörler
 source: content/D3-graph-theory/12-kuratowski/02-kur-minors.md
-source_hash: "f926ec7d"
+source_hash: "c122c40d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Düzlemsel olmayan bir çizge içeren çizge de düzlemsel değildir. “İçerm
 
 ::: definition def:kur-subdivision (Altbölüntü ve topolojik minör)
 Bir $H$ çizgesinin her $uv$ ayrıtını $u$'dan $v$'ye giden bir yolla değiştirerek elde edilen çizgeye $H$'nin bir **altbölüntü**sü (subdivision) denir. Yolların iç köşeleri yenidir ve farklı yolların ortak bir iç köşesi yoktur. $H$'nin her köşesine altbölüntünün bir [dal köşesi]{.idx} denir. $G$'nin, $H$'nin bir altbölüntüsü olan bir alt çizgesi varsa, $H$ çizgesine $G$'nin bir **topolojik minör**ü (topological minor) denir.
+:::
+
+::: lean def:kur-subdivision
 :::
 
 Uzunluğu 1 olan bir yola izin verilir, bu yüzden $H$ kendisinin bir altbölüntüsüdür. Her yolu tek bir yay olarak okursak, $H$'nin bir altbölüntüsünün çizimi $H$'nin bir çizimidir. Bu yüzden düzlemsel olmayan bir topolojik minörü olan çizge düzlemsel değildir. $G$'nin bir [Kuratowski alt çizgesi]{.idx}, $K_5$'in ya da $K_{3,3}$'ün bir altbölüntüsü olan alt çizgesidir. @fig:kur-subdivision içindeki resim, Petersen çizgesinde böyle bir alt çizgeyi gösteriyor.
@@ -26,6 +29,9 @@ $H$'nin bir altbölüntüsünde dal köşelerinin dereceleri $H$'dekilerle aynı
 
 ::: definition def:kur-minor (Minör)
 $G$'nin, $H$'nin her $h$ köşesi için bir tane olmak üzere, şu iki özelliği olan ayrık $V_h$ köşe kümeleri varsa $H$ çizgesine $G$'nin bir **minör**ü (minor) denir. Her $G[V_h]$ bağlantılıdır ve $H$'nin her $hk$ ayrıtı için $G$'nin bir ayrıtı $V_h$'yi $V_k$'ye bağlar. Her $V_h$ kümesine bir [dal kümesi]{.idx} denir.
+:::
+
+::: lean def:kur-minor
 :::
 
 Her dal kümesinin içindeki bütün ayrıtları daraltın, öbür köşeleri silin ve $H$'nin gerek duymadığı ayrıtları silin. Sonuç $H$'dir. Tersine, bir silme ve daraltma dizisi (@def:kcon-contraction) bir minör verir ve bu minörün dal kümeleri birleşen köşelerin kümeleridir. Bir minörün minörü de bir minördür: dal kümelerinin birleşimini alın.

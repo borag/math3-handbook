@@ -1,7 +1,7 @@
 ---
 title: Birinci sınıf ve ikinci sınıf
 source: content/D3-graph-theory/06-edge-coloring/04-ecol-classes.md
-source_hash: "3865d7b1"
+source_hash: "45fcac3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Vizing teoremine göre $\chi'(G)$ iki değerden birini alır. Bu durum basit çi
 En az bir ayrıtı olan basit bir $G$ çizgesi, $\chi'(G) = \Delta(G)$ ise **birinci sınıf** (class one), $\chi'(G) = \Delta(G) + 1$ ise **ikinci sınıf** (class two) çizgedir.
 :::
 
+::: lean def:ecol-class
+:::
+
 İki parçalı çizgeler @thm:ecol-konig gereğince birinci sınıftır. @prop:col-round-robin gereğince $K_n$, $n$ çift ise birinci sınıf, $n$ tek ise ikinci sınıftır. Tek uzunlukta döngüler ikinci sınıftır. $r$-düzenli bir çizge, ancak ve ancak 1-faktörizasyonu varsa birinci sınıftır, çünkü $r$ renkli bir ayrıt boyamasının her renk sınıfı o zaman bir mükemmel eşlemedir.
 
 ## Fazla ayrıt
@@ -20,6 +23,9 @@ En az bir ayrıtı olan basit bir $G$ çizgesi, $\chi'(G) = \Delta(G)$ ise **bir
 
 ::: definition def:ecol-overfull (Aşırı dolu çizge)
 $n$ köşeli ve $m$ ayrıtlı bir $G$ çizgesi, $m > \Delta(G) \lfloor n/2 \rfloor$ ise **aşırı dolu çizge** (overfull graph) olarak adlandırılır.
+:::
+
+::: lean def:ecol-overfull
 :::
 
 Aşırı dolu bir çizgenin köşe sayısı tektir, çünkü çift $n$ için derecelerin toplamı $2m \le \Delta n$ verir.
@@ -62,6 +68,9 @@ Köprüsü olan kübik bir çizgenin 1-faktörizasyonu yoktur (@prop:fctr-bridge
 
 ::: definition def:ecol-snark (Snark)
 Köprüsü olmayan ve ikinci sınıf olan kübik bir çizgeye **snark** denir.
+:::
+
+::: lean def:ecol-snark
 :::
 
 Petersen çizgesi en küçük snarktır. Bazı yazarlar, daha küçük snarklardan bariz yollarla elde edilenleri dışlamak için çevrenin en az 5 olmasını ve daha fazla bağlantılılık da ister. J. Petersen çizgesini 1898'de bu amaçla buldu [@petersen1898]. Köprüsüz bir kübik çizgenin üç ayrık mükemmel eşlemesi olması gerekmediğini gösterdi, oysa onun teoremine göre (@thm:match-petersen) bir tane vardır. On yıllar boyunca az sayıda snark biliniyordu. R. Isaacs 1975'te sonsuz aileler kurdu [@isaacs1975] ve M. Gardner 1976'da bunlara, Lewis Carroll'ın bir şiirindeki bulunması zor yaratığın adını verdi.

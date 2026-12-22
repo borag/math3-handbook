@@ -1,7 +1,7 @@
 ---
 title: Büyük kromatik sayılı üçgensiz çizgeler
 source: content/D3-graph-theory/05-vertex-coloring/03-vcol-mycielski.md
-source_hash: "ec359fce"
+source_hash: "b9740d6a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Klik sınırı $\chi(G) \ge \omega(G)$ birçok çizge için kesindir ve $\chi(G)
 Bir döngü içeren $G$ çizgesinin **çevre** (girth) değeri $g(G)$, $G$ içindeki en kısa döngünün uzunluğudur. Bir ormanın çevresi $\infty$ olarak alınır.
 :::
 
+::: lean def:vcol-girth
+:::
+
 Buna göre bir çizge ancak ve ancak çevresi en az 4 ise üçgensizdir. Petersen çizgesinin çevresi 5'tir, $Q_3$ küpünün ve $K_{3,3}$ çizgesinin çevresi 4'tür, $n \ge 3$ için $K_n$ çizgesinin çevresi 3'tür. `examples/D3/coloring` içindeki `Girth` programı her $s$ köşesinden bir genişlik öncelikli arama yapar. Ağaca ait olmayan bir $vw$ ayrıtı, uzunluğu en çok $\operatorname{dist}(s, v) + \operatorname{dist}(s, w) + 1$ olan bir döngü kapatır. Bu değerlerin bütün $s$ ve $vw$ üzerindeki en küçüğü çevredir.
 
 ## Mycielski yapısı
@@ -20,6 +23,9 @@ J. Mycielski 1955'te, kromatik sayıyı bir artıran ve çizgeyi üçgensiz tuta
 
 ::: definition def:vcol-mycielskian (Mycielski çizgesi)
 $G$, köşeleri $v_1, \dots, v_n$ olan bir çizge olsun. **Mycielski çizgesi** (Mycielski graph) $M(G)$'nin köşeleri $v_1, \dots, v_n$, yeni köşeler $u_1, \dots, u_n$ ve bir köşe daha olan $w$'dir. Ayrıtları, $G$'nin ayrıtları, $G$'nin her $v_i v_j$ ayrıtı için bir $u_i v_j$ ayrıtı ve bütün $i$ için $u_i w$ ayrıtlarıdır.
+:::
+
+::: lean def:vcol-mycielskian
 :::
 
 $u_i$ köşesi $v_i$'nin bir kopyasıdır: $v_1, \dots, v_n$ arasında $v_i$ ile aynı komşulara sahiptir. Kopyalar ikişer ikişer komşu değildir ve merkez $w$ hepsine komşudur. Böylece $M(G)$'nin $2n + 1$ köşesi ve $3m + n$ ayrıtı vardır. @fig:vcol-mycielski, $M(C_5)$ çizgesini üç katmanda çizer.

@@ -1,7 +1,7 @@
 ---
 title: Grafikler ve yerel biçim
 source: content/G3-curves-and-surfaces/06-gauss-curvature/02-gcv-graphs.md
-source_hash: "6cea7f50"
+source_hash: "0d325618"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $h$'nin bir [[critical-point-rn|kritik noktasında]] $K$, $h$'nin [[hessian-matr
 
 ::: proof
 $\mathbf{x}_u = (1, 0, h_u)$ ve $\mathbf{x}_v = (0, 1, h_v)$ ifadelerinden $E = 1 + h_u^2$, $F = h_uh_v$, $G = 1 + h_v^2$ ve $EG - F^2 = 1 + h_u^2 + h_v^2 = w^2$ buluruz. @exr:gmap-graph ile $e = h_{uu}/w$, $f = h_{uv}/w$ ve $g = h_{vv}/w$ olur. Bunları @eq:gcv-formulas içine koyun. Bir kritik noktada $h_u = h_v = 0$ ve $w = 1$ olur.
+:::
+
+::: lean prop:gcv-graph
 :::
 
 @fig:gcv-graph içindeki resim, $h(x, y) = x^2/2 - y^2/2 + x^3/3$ fonksiyonunun grafiğini gösterir. Hesse matrisi $\operatorname{diag}(1 + 2x, -1)$ olduğu için $K = -(1 + 2x)/w^4$ olur. Orijin, $K = -1$ olan bir kritik noktadır. Yüzey orada teğet düzlemi $z = 0$'ı keser ve orijinin yakınında $h$'nin seviye eğrileri, ikinci dereceden kısmının seviye eğrilerine benzer.

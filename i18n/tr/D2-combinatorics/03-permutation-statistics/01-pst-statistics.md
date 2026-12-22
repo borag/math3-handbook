@@ -1,7 +1,7 @@
 ---
 title: İstatistikler ve dağılımları
 source: content/D2-combinatorics/03-permutation-statistics/01-pst-statistics.md
-source_hash: "3d144813"
+source_hash: "02474ebe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $[n]$ kümesinin bir $w$ permütasyonunu tek satırlı gösterimle yazarız: $w_
 Her $[n]$ kümesinin her $w$ permütasyonuna negatif olmayan bir $\operatorname{st}(w)$ tam sayısı karşılık getiren bir $\operatorname{st}$ fonksiyonuna **permütasyon istatistiği** (permutation statistic) denir. Bu istatistiğin $S_n$ üzerindeki dağılımı, $k = 0, 1, 2, \dots$ için $|\{w \in S_n : \operatorname{st}(w) = k\}|$ sayılarının listesidir. Üreteç polinomu ise şudur:
 $$ \sum_{w \in S_n} q^{\operatorname{st}(w)} = \sum_{k \ge 0} |\{w \in S_n : \operatorname{st}(w) = k\}| \, q^k . $$ {#eq:pst-gen-poly}
 İki istatistiğin üreteç polinomları aynıysa bu istatistikler $S_n$ üzerinde [aynı dağılımlı]{.idx}dır.
+:::
+
+::: lean def:pst-statistic
 :::
 
 Üç istatistik devirlerden ve değerlerden gelir:

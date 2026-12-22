@@ -1,7 +1,7 @@
 ---
 title: Insidans cebiri
 source: content/D2-combinatorics/09-mobius-inversion/03-mob-incidence-algebra.md
-source_hash: "eae517c4"
+source_hash: "ba065be3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $P$ yerel sonlu bir kısmi sıralı küme olsun. $P$ içindeki her $s \le t$ iki
 $$ (f g)(s, t) = \sum_{s \le u \le t} f(s, u) \, g(u, t) . $$ {#eq:mob-convolution}
 :::
 
+::: lean def:mob-incidence-algebra
+:::
+
 @eq:mob-convolution içindeki toplam, sonlu olan $[s, t]$ aralığı üzerinden alınır, bu yüzden $f g$ yine $I(P)$ içindedir. Evrişim birleşmelidir: $(f g) h$ ve $f (g h)$ ikisi de $(s, t)$ noktasında, $s \le u \le v \le t$ koşulunu sağlayan ikililer üzerinden $f(s, u) g(u, v) h(v, t)$ toplamını verir. Evrişimin toplama üzerine dağılma özelliği vardır ve evrişim genel olarak değişmeli değildir. Şu fonksiyon
 $$ \delta(s, t) = \begin{cases} 1 & \text{eğer } s = t, \\ 0 & \text{eğer } s < t \end{cases} $$
 her $f$ için $\delta f = f \delta = f$ eşitliğini sağlar, bu yüzden $I(P)$'nin birim elemanıdır.
@@ -25,6 +28,9 @@ Sonlu bir kısmi sıralı küme için elemanları, $s_i < s_j$ olduğunda $i < j
 
 ::: definition def:mob-zeta (Zeta fonksiyonu)
 Yerel sonlu bir $P$ kısmi sıralı kümesinin **zeta fonksiyonu** (zeta function), her $s \le t$ için $\zeta(s, t) = 1$ olan $\zeta \in I(P)$ fonksiyonudur.
+:::
+
+::: lean def:mob-zeta
 :::
 
 $\zeta$ matrisi, sıralamanın izin verdiği her yerde 1 içerir. Kuvvetleri zincirleri sayar. $s$'den $t$'ye $k$ uzunluğunda bir çoklu zincir, tekrarlara izin verilen $s = u_0 \le u_1 \le \dots \le u_k = t$ dizisidir.
@@ -40,6 +46,9 @@ Yerel sonlu bir kısmi sıralı kümede $s \le t$ olsun ve $k \ge 1$ olsun.
 @eq:mob-convolution ve $k$ üzerinden tümevarımla, $f^k(s, t)$, $s$'den $t$'ye $k$ uzunluğundaki çoklu zincirler üzerinden $f(u_0, u_1) f(u_1, u_2) \cdots f(u_{k-1}, u_k)$ çarpımlarının toplamıdır. $f = \zeta$ için her terim 1'dir. $f = \zeta - \delta$ için, bütün adımlar kesin ise her terim 1, değilse 0'dır. $s \le u \le t$ biçimindeki 2 uzunluğundaki bir çoklu zincir, $u \in [s, t]$ seçimidir.
 :::
 
+::: lean prop:mob-zeta-powers
+:::
+
 ## Tersinir fonksiyonlar
 
 ::: theorem thm:mob-incidence-inverse (Tersinir fonksiyonlar)
@@ -51,6 +60,9 @@ $$ g(s, t) = -\frac{1}{f(s, s)} \sum_{s < u \le t} f(s, u) \, g(u, t) \quad \tex
 $f g = \delta$ ise $f(s, s) g(s, s) = (f g)(s, s) = 1$ olur, yani $f(s, s) \ne 0$.
 
 Şimdi her $s$ için $f(s, s) \ne 0$ olsun. $g(s, t)$'yi, $[s, t]$ aralığının eleman sayısı üzerinden tümevarımla @eq:mob-inverse ile tanımlayın. Sağ taraf yalnızca $[u, t] \subset [s, t]$ olan $g(u, t)$ değerlerini kullanır ve bunlar zaten tanımlıdır. @eq:mob-inverse denklemi $s < t$ için $(f g)(s, t) = 0$ olduğunu, $g(s, s) = 1/f(s, s)$ ise $(f g)(s, s) = 1$ olduğunu söyler. Yani $f g = \delta$. Aynı biçimde, soldan kurulan bir indirgeme bağıntısı $h f = \delta$ olan bir $h$ verir. O zaman $h = h (f g) = (h f) g = g$ olur, yani $g$ iki yanlı bir terstir. $g'$ başka bir ters ise $g' = g' (f g) = (g' f) g = g$ olur.
+:::
+
+::: lean thm:mob-incidence-inverse
 :::
 
 Sonlu bir kısmi sıralı küme için teorem, A1'deki bir olgunun yeni bir görünüşüdür: üst üçgen bir matris ancak ve ancak köşegeninde sıfır yoksa tersinirdir ve ters yine üst üçgendir. Yeni olan, tersin sıfırlarının yerlerinin aynı olması, dolayısıyla $I(P)$ içinde bulunması ve formülün sonsuz kısmi sıralı kümelerde de işlemesidir.

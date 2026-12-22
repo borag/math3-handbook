@@ -1,7 +1,7 @@
 ---
 title: Rasyonel ve meromorf fonksiyonlar
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "49a6588b"
+source_hash: "8766ae3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Büyüme hızı, @eq:acf-shape ifadesinin ilk parçasıdır. Rasyonel bir fonksi
 
 ::: definition def:acf-dominant-singularity (Baskın tekillik)
 $A(z) = \sum a_n z^n$ serisinin yakınsaklık yarıçapı $R$ olsun ve $0 < R < \infty$ olsun. $A$ için bir **baskın tekillik** (dominant singularity), $\lvert \zeta \rvert = R$ olan ve $A$'nın $\zeta$ çevresindeki hiçbir diskte analitik bir fonksiyona genişletilemediği bir $\zeta$ noktasıdır.
+:::
+
+::: lean def:acf-dominant-singularity
 :::
 
 En sade biçimde yazılmış bir $P/Q$ rasyonel fonksiyonu için tekillikler $Q$'nun kökleridir. Bunlar $A$'nın [kutup]{.idx}larıdır ve baskın olanlar mutlak değeri en küçük olan köklerdir. Katsayıları negatif olmayan bir seri için $R$'nin kendisi, @thm:acf-pringsheim gereğince bir baskın tekilliktir.
@@ -77,6 +80,9 @@ $[n]$ kümesinin [[derangement|düzensiz sıralamalarının]] sayısı olan $D_n
 
 ::: proof
 @cor:lbl-derangements-egf gereğince $\sum D_n z^n/n! = e^{-z}/(1 - z)$ olur. Bu fonksiyon $z = 1$ dışında analitiktir ve orada $(1 - z) A(z) \to e^{-1}$ olur. @thm:acf-meromorphic her $R' > 1$ ile uygulanır. İkinci iddia için $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$ olduğundan $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert \le n!/(n + 1)! = 1/(n + 1)$ olur. Bu da $n \ge 1$ için $\tfrac12$'den küçüktür.
+:::
+
+::: lean prop:acf-derangements
 :::
 
 Bu örnekler bölümün ikinci ilkesini gösterir. Baskın tekilliğin yeri @eq:acf-shape içindeki $K$ değerini verir, doğası ise $n^\beta$ çarpanını verir: basit bir kutup $n^0$, $m$ mertebeli bir kutup $n^{m-1}$ verir. @sec:acf-singularity, bir karekökün $n^{-3/2}$ verdiğini gösterir. $e^z$ gibi hiç tekilliğin olmadığı durumlarda, sonraki iki kısım onun yerine bir eyer noktası koyar.

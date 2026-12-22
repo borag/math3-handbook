@@ -1,7 +1,7 @@
 ---
 title: Paley çizgeleri
 source: content/D3-graph-theory/11-strongly-regular/04-srg-paley.md
-source_hash: "075e0d07"
+source_hash: "5257f13b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $p = 13$ için kareler $1, 4, 9, 3, 12, 10$'dur, bunlar $1, \dots, 6$ sayıları
 
 ::: definition def:srg-paley-graph (Paley çizgesi)
 $p$, $p \equiv 1 \pmod 4$ olan bir asal olsun. Köşeleri $p$ modülündeki kalanlar olan ve $x - y$ sıfırdan farklı bir kare olduğunda $x$ ile $y$ köşelerini komşu yapan çizgeye **Paley çizgesi** (Paley graph) denir ve bu çizge $P(p)$ ile gösterilir.
+:::
+
+::: lean def:srg-paley-graph
 :::
 
 $-1$ bir kare olduğundan, $y - x = (-1)(x - y)$ ancak ve ancak $x - y$ kare ise karedir, dolayısıyla kural simetriktir. Her köşenin $(p - 1)/2$ komşusu vardır. $P(5)$ çizgesi $C_5$'tir, çünkü 5 modülünde kareler $1$ ve $4$'tür. @fig:srg-paley içindeki resim $P(13)$ çizgesini gösteriyor.

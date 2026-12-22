@@ -1,7 +1,7 @@
 ---
 title: Funktörler
 source: content/F6-category-theory/02-functors/01-fnt-functors.md
-source_hash: "b888f7ed"
+source_hash: "ff1274e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $\mathcal{C}$ ve $\mathcal{D}$ birer kategori olsun. Bir **funktör** (functor) 
 2. $\mathcal{C}$ kategorisinin her $f \colon X \to Y$ morfizmasına, $\mathcal{D}$ kategorisinin bir $F(f) \colon F(X) \to F(Y)$ morfizmasını.
 
 Bunlar her $X$ nesnesi için $F(1_X) = 1_{F(X)}$ olacak biçimde ve $g \circ f$ tanımlı olduğunda $F(g \circ f) = F(g) \circ F(f)$ olacak biçimde atanır.
+:::
+
+::: lean def:fnt-functor
 :::
 
 Çoğu zaman $F(X)$ ve $F(f)$ yerine $FX$ ve $Ff$ yazarız. İki yasa, $F$'nin $\mathcal{C}$ kategorisinin her değişmeli diyagramını $\mathcal{D}$ kategorisinin bir değişmeli diyagramına götürdüğünü söyler. $h = g \circ f$ üçgeni, $F(h) = F(g) \circ F(f)$ üçgenine gider.
@@ -63,6 +66,9 @@ $F \colon \mathcal{C} \to \mathcal{D}$ bir funktör olsun. $f \colon X \to Y$, $
 
 ::: proof
 $F(f^{-1}) \circ F(f) = F(f^{-1} \circ f) = F(1_X) = 1_{F(X)}$ olur ve aynı biçimde $F(f) \circ F(f^{-1}) = 1_{F(Y)}$ olur.
+:::
+
+::: lean prop:fnt-preserves-iso
 :::
 
 Bu önerme, iki nesnenin izomorf olmadığını göstermek için hızlı bir testtir. $\mathbb{R}$ ve $\mathbb{R} \setminus \{0\}$ uzayları homeomorf değildir, çünkü $\pi_0$ onları $1$ ve $2$ elemanlı kümelere gönderir. $S_3$ ve $\mathbb{Z}/6$ grupları izomorf değildir, çünkü değişmelileştirme onları $\mathbb{Z}/2$ ve $\mathbb{Z}/6$'ya gönderir. Bölüm sonundaki Lean alıştırması bu önermeyi Mathlib'de ispatlar.

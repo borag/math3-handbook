@@ -1,7 +1,7 @@
 ---
 title: Hilbert teoremi
 source: content/G3-curves-and-surfaces/12-constant-curvature/05-ccs-hilbert.md
-source_hash: "e8f4d858"
+source_hash: "37b47394"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:ccs-complete (Tam yüzey)
 Bağlantılı bir regüler yüzey $S$, ya da bağlantılı bir soyut yüzey, birim hızlı her $\gamma \colon (a, b) \to S$ jeodeziği, tüm $\mathbb{R}$ üzerinde tanımlı bir jeodeziğin kısıtlaması olduğunda bu yüzeye **tam yüzey** (complete surface) denir.
+:::
+
+::: lean def:ccs-complete
 :::
 
 Düzlem, küre ve silindir tamdır. @thm:ccs-hyperbolic-geodesics gereğince hiperbolik düzlem de tamdır. Orijini çıkarılmış düzlem tam değildir: $t \mapsto (t, 0)$, $t < 0$ jeodeziği $t = 0$ noktasının ötesine sürdürülemez. Psödoküre tam değildir, çünkü bir meridyen sonlu bir uzunluktan sonra kenara ulaşır. Bağlantılı bir yüzeyin iki noktası $p$ ve $q$ için [içsel uzaklık]{.idx} $d(p, q)$, $S$ üzerinde $p$'den $q$'ya giden parçalı regüler eğrilerin uzunluklarının en büyük alt sınırıdır. Bu uzaklık $S$'yi bir metrik uzay yapar.
@@ -43,6 +46,9 @@ $K < 0$ olan bir noktada iki asimptotik doğrultu vardır (@def:gmap-asymptotic)
 
 ::: definition def:ccs-chebyshev-net (Chebyshev ağı)
 Bir $\mathbf{x}$ haritasının koordinat eğrileri $E_v = 0$ ve $G_u = 0$ ise bu eğrilere **Chebyshev ağı** (Chebyshev net) denir.
+:::
+
+::: lean def:ccs-chebyshev-net
 :::
 
 $\mathbf{x}(u_1, v)$'den $\mathbf{x}(u_2, v)$'ye giden koordinat eğrisinin uzunluğu $\int_{u_1}^{u_2} \sqrt{E}\,du$'dur ve bir Chebyshev ağında $v$'ye bağlı değildir. Böylece her koordinat dörtgeninin karşılıklı kenarları aynı uzunluktadır, tıpkı bir balık ağında ya da esnemeyen ipliklerden bir kumaşta olduğu gibi. Yeni parametreler $\bar u = \int \sqrt{E}\,du$ ve $\bar v = \int \sqrt{G}\,dv$ koordinat eğrileri üzerinde yay uzunluğunu ölçer. Bu parametrelerde şu eşitlikler geçerlidir:
@@ -80,6 +86,9 @@ $$ \begin{vmatrix} F_{uv} & 0 & F_u \\ F_v & 1 & c \\ 0 & c & 1 \end{vmatrix} = 
 $(EG - F^2)^2 = s^4$'e bölün.
 :::
 
+::: lean thm:ccs-sine-gordon
+:::
+
 $x = u + v$ ve $t = u - v$ değişkenlerinde denklem $\theta_{xx} - \theta_{tt} = \sin\theta$ olur. $\sin\theta$ yerine $\theta$ olsaydı bu, fizikteki Klein-Gordon denklemi olurdu ve ad buna yapılmış bir şakadır. Denklem örneğin bükülmüş bir tel üzerindeki bir sarkaç dizisini betimler.
 
 Tersi de doğrudur. $\theta$, basit bağlantılı bir açık küme üzerinde $0 < \theta < \pi$ olacak biçimde @eq:ccs-sine-gordon denklemini sağlasın. $e = g = 0$ ve $f = \sin\theta$ ile @eq:ccs-chebyshev-metric katsayılarını alın. Gauss denklemi sağlanır, çünkü iki tarafı da $-1$'dir. Codazzi-Mainardi denklemleri de @thm:ccs-chebyshev teoreminin ispatındaki hesabın tersten okunmasıyla sağlanır. O zaman Bonnet teoremi (@thm:egr-bonnet) bu katsayılara sahip bir yüzey verir ve bu yüzeyin eğriliği $-1$'dir. Dolayısıyla $K = -1$ olan yüzeyler ile $0 < \theta < \pi$ olan sine-Gordon çözümleri, rijit hareketler farkıyla birbirine karşılık gelir.
@@ -108,6 +117,9 @@ ve $A < 2\pi$ olur.
 Alan elemanı, @eq:ccs-sine-gordon gereğince $\sqrt{EG - F^2} = \sin\theta = \theta_{uv}$'dir. Böylece şu bulunur:
 $$ A = \int_{v_1}^{v_2} \int_{u_1}^{u_2} \theta_{uv}\,du\,dv = \int_{v_1}^{v_2} \big( \theta_v(u_2, v) - \theta_v(u_1, v) \big)\,dv , $$
 ve bu, verilen toplamdır. $\theta$'nın her değeri $(0, \pi)$ içindedir, bu yüzden $\theta(u_2, v_2) + \theta(u_1, v_1) < 2\pi$ ve $\theta(u_1, v_2) + \theta(u_2, v_1) > 0$ olur. Dolayısıyla $A < 2\pi$.
+:::
+
+::: lean prop:ccs-net-area
 :::
 
 Sınır, $R$'nin büyüklüğüne bağlı değildir. Ağın büyük bir karesinin alanı $2\pi$'den küçüktür. Oysa hiperbolik düzlemde $r$ yarıçaplı bir dairenin alanı, @eq:ccs-polar-metric gereğince $2\pi(\cosh r - 1)$'dir. @fig:ccs-net-area içindeki resim ikisini karşılaştırıyor. Hilbert'in ispatı bunu bir çelişkiye dönüştürür.
@@ -158,6 +170,9 @@ Girdi: $0 \le i, j \le n$ için $a_i = \theta(u_0 + ih, v_0)$ ve $b_j = \theta(u
 3. $\theta_{ij}$ ızgarasını döndürün.
 :::
 
+::: lean alg:ccs-goursat
+:::
+
 Sol taraf eksi sağ taraf, $h^2$'ye bölündüğünde $\theta_{uv} - \sin\theta$ ifadesinin hücre merkezindeki bir fark oranıdır, bu yüzden yöntemin hatası $h^2$ mertebesindedir.
 
 ```go file=examples/G3/sinegordon/sinegordon.go region=goursat
@@ -201,6 +216,9 @@ Girdi: $h$ adımlı ve $0 < \theta_{ij} < \pi$ olan bir $\theta_{ij}$ ızgarası
 2. Çatıyı ilk satır boyunca @eq:ccs-frame ve orta nokta yöntemiyle integre edin; her adımın ortasındaki $\theta$ ve $\theta_u$ değerlerini ızgaradan alın.
 3. İlk satırın her noktasından, çatıyı aynı biçimde $v$ yönünde sütun boyunca yukarı integre edin.
 4. $\mathbf{x}_{ij}$ noktalarını döndürün.
+:::
+
+::: lean alg:ccs-surface
 :::
 
 ```go file=examples/G3/sinegordon/sinegordon.go region=surface

@@ -1,7 +1,7 @@
 ---
 title: Dostluk teoremi
 source: content/D3-graph-theory/11-strongly-regular/06-srg-friendship.md
-source_hash: "96d3c022"
+source_hash: "3294ddd0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:srg-windmill (Yel değirmeni çizgesi)
 $m \ge 1$ için, tek bir ortak köşesi (merkezi) olan ve başka ortak köşesi bulunmayan $m$ üçgenden oluşan çizgeye $m$ kanatlı **yel değirmeni çizgesi** (windmill graph) denir. Bu çizgenin $2m + 1$ köşesi vardır.
+:::
+
+::: lean def:srg-windmill
 :::
 
 Her yel değirmeni bir dostluk çizgesidir (@fig:srg-windmill). Aynı kanadın iki köşesinin ortak komşusu kanadın üçüncü köşesidir. Farklı kanatlardaki iki köşenin ortak komşusu merkezdir. Merkezin ve başka bir $x$ köşesinin ortak komşusu, $x$'in kanadındaki diğer köşedir.

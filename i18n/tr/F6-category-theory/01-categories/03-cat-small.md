@@ -1,7 +1,7 @@
 ---
 title: Yazabileceğiniz küçük kategoriler
 source: content/F6-category-theory/01-categories/03-cat-small.md
-source_hash: "b7eb077f"
+source_hash: "546286e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Monoid, terslerin istenmediği bir gruptur. Tanımı burada sabitliyoruz.
 
 ::: definition def:cat-monoid (Monoid)
 Birleşmeli bir $M \times M \to M$ çarpımı ve her $m \in M$ için $1 m = m = m 1$ koşulunu sağlayan bir $1 \in M$ elemanı bulunan bir $M$ kümesine **monoid** denir. Bir $\varphi \colon M \to N$ monoid homomorfizması $\varphi(mn) = \varphi(m) \varphi(n)$ ve $\varphi(1) = 1$ koşullarını sağlar.
+:::
+
+::: lean def:cat-monoid
 :::
 
 $(\mathbb{N}, +, 0)$ ve $(\mathbb{Z}, \cdot, 1)$ monoid örnekleridir. Başka örnekler şunlardır: bir alfabe üzerindeki kelimeler (birleştirme işlemiyle ve $1$ olarak boş kelimeyle), bir kümenin $X \to X$ dönüşümleri (bileşke işlemiyle) ve bir cisim üzerindeki $n \times n$ matrisler (matris çarpımıyla). Her grup bir monoiddir.
@@ -61,6 +64,9 @@ Bu kontrolle paket monoidleri de sayar. `Monoids` fonksiyonu, $0$ birim olmak ü
 Bir $P$ kümesi üzerinde **ön sıralama** (preorder), yansımalı ve geçişken bir $\le$ bağıntısıdır. Kısmi sıralama, ayrıca ters simetrik olan bir ön sıralamadır (F1).
 :::
 
+::: lean def:cat-preorder
+:::
+
 $\mathbb{Z}$ üzerindeki “böler” bağıntısı bir ön sıralamadır ama kısmi sıralama değildir, çünkü $2$ sayısı $-2$ sayısını böler ve $-2$ sayısı $2$ sayısını böler. $\mathbb{C}$ üzerindeki $|x| \le |y|$ bağıntısı başka bir örnektir.
 
 ::: example ex:cat-preorder-category (Bir ön sıralamanın kategorisi)
@@ -75,6 +81,9 @@ $\mathcal{C}$, nesneleri bir $P$ kümesi oluşturan ince bir kategori olsun. $\m
 
 ::: proof
 $1_X$ birimi $X \le X$ verir. $X \le Y$ ve $Y \le Z$ ise bir $X \to Y$ morfizması ile bir $Y \to Z$ morfizmasının bileşkesi bir $X \to Z$ morfizmasıdır, yani $X \le Z$ olur. $\mathcal{C}$ ince olduğundan, $X \le Y$ olan her çift için bir $X \to Y$ morfizması vardır, diğer çiftler için yoktur. Bu, ön sıralamanın kategorisidir.
+:::
+
+::: lean prop:cat-thin
 :::
 
 İnce bir kategoride her diyagram değişmelidir, çünkü uçları aynı olan iki yolun bileşkelerinin uçları da aynıdır. Bu yüzden bir kısmi sıralamadaki diyagramlar yalnızca hangi okların var olduğunu söyler. @fig:cat-opening içindeki (d) panelinde yalnızca varlığın önemli olmasının nedeni budur.
@@ -148,6 +157,9 @@ for g := 0; g < m; g++ {
 $K$ bir cisim olsun. $\mathrm{Mat}_K$ **matrisler kategorisi** (category of matrices), nesneleri $0, 1, 2, \dots$ doğal sayıları olan kategoridir. Bir $A \colon m \to n$ morfizması, $K$ üzerinde $n \times m$ boyutlu bir matristir. $A \colon m \to n$ ile $B \colon n \to p$ morfizmalarının bileşkesi $BA$ çarpımıdır ve $n$ nesnesinin birimi $I_n$ birim matrisidir.
 :::
 
+::: lean def:cat-matrices
+:::
+
 Aksiyomlar, matris çarpımının birleşmeliliği ve $I_n A = A = A I_m$ eşitliğidir (A1). Boyutların sırası, bir $A \colon m \to n$ matrisi $K^m \to K^n$ sütunları üzerinde etki edecek biçimde seçilmiştir ve $B \circ A$ bileşkesi bu sırayla $BA$ çarpımıdır. Her boyutta $0$ satırlı ya da $0$ sütunlu tek bir matris vardır: boş matris. Bu yüzden $0$ nesnesinden her nesneye ve her nesneden $0$ nesnesine tek bir morfizma gider. $\mathrm{Mat}_K$ kategorisinde nesneler uzay değil sayıdır, morfizmalar da dönüşüm değil sayı tablolarıdır. Bölüm 3, $\mathrm{Mat}_K$ ile $K$ üzerindeki sonlu boyutlu uzaylar kategorisinin, kategorilerin görebildiği her özellikte aynı olduğunu gösterir.
 
 ## Ayrık ve sonlu kategoriler
@@ -156,6 +168,9 @@ Monoidin öbür ucunda, olabildiğince az morfizması olan bir kategori vardır.
 
 ::: definition def:cat-discrete (Ayrık kategori)
 Tek morfizmaları birimler olan kategoriye **ayrık kategori** (discrete category) denir. Her $S$ kümesi, nesneleri $S$ olan ve hom-kümeleri $x$'ten $x$'e $\{1_x\}$, $x$'ten $y \neq x$'e $\varnothing$ olan ayrık kategoriyi verir.
+:::
+
+::: lean def:cat-discrete
 :::
 
 Ayrık kategori, eşitlik ön sıralamasının kategorisidir. En küçük örneklerin adları vardır ve @fig:cat-finite bunları çizer.

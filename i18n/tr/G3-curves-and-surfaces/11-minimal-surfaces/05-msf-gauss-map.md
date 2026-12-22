@@ -1,7 +1,7 @@
 ---
 title: Minimal yüzeyin Gauss dönüşümü
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/05-msf-gauss-map.md
-source_hash: "93c151a3"
+source_hash: "a3860a3f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Minimal bir yüzeyin her noktasında $K = -k_1^2 \le 0$ olur ve $K = 0$ eşitli�
 $k_2 = -k_1$ olduğundan $K = k_1 k_2 = -k_1^2$ bulunur. Bu, ancak ve ancak $k_1 = k_2 = 0$ ise $0$ olur ve bu düzlemsel noktanın tanımıdır.
 :::
 
+::: lean prop:msf-nonpositive
+:::
+
 ::: theorem thm:msf-gauss-map-conformal (Gauss dönüşümü konformdur)
 $S$ minimal bir yüzey olsun. O zaman her $\mathbf{a}, \mathbf{b} \in T_{\mathbf{p}}S$ için
 $$ \langle dN_{\mathbf{p}}(\mathbf{a}), dN_{\mathbf{p}}(\mathbf{b}) \rangle = -K(\mathbf{p}) \, \langle \mathbf{a}, \mathbf{b} \rangle . $$ {#eq:msf-gauss-conformal}
@@ -30,6 +33,9 @@ Yani $K \ne 0$ olan her noktanın yakınında Gauss dönüşümü, $S$'den birim
 $\mathbf{e}_1$, $\mathbf{e}_2$, asli doğrultulardan oluşan ortonormal bir taban olsun ve $dN_{\mathbf{p}}(\mathbf{e}_1) = -k_1\mathbf{e}_1$, $dN_{\mathbf{p}}(\mathbf{e}_2) = k_1\mathbf{e}_2$ olsun. $\mathbf{a} = a_1\mathbf{e}_1 + a_2\mathbf{e}_2$ ve $\mathbf{b} = b_1\mathbf{e}_1 + b_2\mathbf{e}_2$ için
 $$ \langle dN_{\mathbf{p}}(\mathbf{a}), dN_{\mathbf{p}}(\mathbf{b}) \rangle = \langle -k_1 a_1\mathbf{e}_1 + k_1 a_2\mathbf{e}_2, \ -k_1 b_1\mathbf{e}_1 + k_1 b_2\mathbf{e}_2 \rangle = k_1^2 (a_1 b_1 + a_2 b_2) . $$
 @prop:msf-nonpositive gereğince $k_1^2 = -K$ olur. $K \ne 0$ olan yerlerde $dN_{\mathbf{p}}$ tersinirdir, bu yüzden @thm:rsf-inverse-function gereğince $N$ orada yerel bir difeomorfizmadır ve @eq:msf-gauss-conformal, @def:ffm-conformal tanımındaki koşuldur.
+:::
+
+::: lean thm:msf-gauss-map-conformal
 :::
 
 Kısmi bir karşıt da doğrudur. Her $\mathbf{a}$ için $\lvert dN_{\mathbf{p}}(\mathbf{a}) \rvert = \mu \lvert \mathbf{a} \rvert$ ve $\mu > 0$ ise $k_1^2 = k_2^2 = \mu^2$ olur, yani $k_2 = -k_1$ ya da $k_2 = k_1$ bulunur. Gauss dönüşümü konform olan bir yüzey ya minimaldir ya da yalnızca göbek noktalarından oluşur ve küre, ikinci türden bir yüzeydir.

@@ -1,7 +1,7 @@
 ---
 title: İzotermal koordinatlar
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/03-msf-isothermal.md
-source_hash: "6b351a39"
+source_hash: "161310ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Dolayısıyla $\mathbf{x}$, ancak ve ancak üç koordinat fonksiyonu [[harmonic-
 $\langle \mathbf{x}_u, \mathbf{x}_u \rangle = \langle \mathbf{x}_v, \mathbf{x}_v \rangle$ eşitliğinin $u$'ya göre, $\langle \mathbf{x}_u, \mathbf{x}_v \rangle = 0$ eşitliğinin $v$'ye göre türevini alın:
 $$ \langle \mathbf{x}_{uu}, \mathbf{x}_u \rangle = \langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle , \qquad \langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle + \langle \mathbf{x}_u, \mathbf{x}_{vv} \rangle = 0 . $$
 Bu ikisi birlikte $\langle \mathbf{x}_{uu} + \mathbf{x}_{vv}, \mathbf{x}_u \rangle = 0$ verir. Aynı biçimde $\langle \mathbf{x}_{uu} + \mathbf{x}_{vv}, \mathbf{x}_v \rangle = 0$ olur. Yani $\Delta\mathbf{x}$, $N$'nin bir katıdır ve bu kat $\langle \Delta\mathbf{x}, N \rangle = e + g$ değeridir. $E = G = \lambda^2$ ve $F = 0$ olduğunda @eq:msf-mean, $H = (e + g)/(2\lambda^2)$ olduğunu söyler. Bu da @eq:msf-laplace eşitliğini verir. $\lambda \ne 0$ olduğundan $H = 0$ ancak ve ancak $\Delta\mathbf{x} = \mathbf{0}$ ise geçerlidir.
+:::
+
+::: lean thm:msf-harmonic
 :::
 
 Teorem, Enneper yüzeyinin minimal olduğunun ikinci bir ispatını verir: koordinatları $u - u^3/3 + uv^2$, $v - v^3/3 + vu^2$ ve $u^2 - v^2$ harmoniktir. Ayrıca @prop:ffm-helicoid-catenoid önermesindeki hikâyenin ikinci kısmını da verir.

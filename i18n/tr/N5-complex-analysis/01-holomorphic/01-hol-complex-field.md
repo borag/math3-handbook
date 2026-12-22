@@ -1,7 +1,7 @@
 ---
 title: Karmaşık sayılar cismi
 source: content/N5-complex-analysis/01-holomorphic/01-hol-complex-field.md
-source_hash: "bc080133"
+source_hash: "2f9d545b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ (a, b) + (c, d) = (a + c, \; b + d), \qquad (a, b)(c, d) = (ac - bd, \; ad + 
 $\mathbb{C}$'nin bir elemanına karmaşık sayı denir.
 :::
 
+::: lean def:hol-complex-field
+:::
+
 @eq:hol-product gereğince $(a, 0)$ çiftleri $a$ gerçek sayıları gibi toplanır ve çarpılır. Bu yüzden $(a, 0)$ yerine $a$ yazarız ve $\mathbb{R}$, $\mathbb{C}$'nin bir alt kümesi olur. $(0, 1)$ çiftini $i$ ile yazarız. O zaman @eq:hol-product, $i^2 = (0, 1)(0, 1) = (-1, 0) = -1$ ve $(a, b) = a + bi$ eşitliklerini verir. Çarpmak için parantezleri açarız ve $i^2$ yerine $-1$ yazarız. $z = a + bi$ için $a = \operatorname{Re} z$ sayısına gerçek kısım, $b = \operatorname{Im} z$ sayısına sanal kısım deriz. İkisi de gerçek sayıdır. Gerçek kısmı $0$ olan sayıya saf sanal denir.
 
 ::: theorem thm:hol-field (Karmaşık sayılar bir cisim oluşturur)
@@ -25,6 +28,9 @@ $$ \frac{1}{z} = \frac{a - bi}{a^2 + b^2} . $$ {#eq:hol-inverse}
 
 ::: proof
 Toplam, $\mathbb{R}^2$'deki vektörlerin toplamıdır. Bu yüzden birleşmeli ve değişmelidir; $0 = (0, 0)$ ve $-(a, b) = (-a, -b)$ olur. Çarpım değişmelidir, çünkü $(a, b)$ ile $(c, d)$ yer değiştirince $ac - bd$ ve $ad + bc$ değişmez. $1 = (1, 0)$ sayısı etkisiz elemandır. Birleşme ve dağılma özellikleri, altı gerçek değişkenli polinomlar arasındaki özdeşliklerdir; iki tarafı açar ve karşılaştırırız. Örneğin $((a + bi)(c + di))(e + fi)$ ve $(a + bi)((c + di)(e + fi))$ ifadelerinin ikisinin de gerçek kısmı $ace - bde - adf - bcf$'dir. $z \neq 0$ için $a^2 + b^2 > 0$ ve $(a + bi)(a - bi) = a^2 + b^2$ olduğundan @eq:hol-inverse bir terstir.
+:::
+
+::: lean thm:hol-field
 :::
 
 ::: example ex:hol-quotient (Bir bölüm)
@@ -38,11 +44,17 @@ $$ \frac{2 + 3i}{1 - i} = \frac{(2 + 3i)(1 + i)}{(1 - i)(1 + i)} = \frac{-1 + 5i
 $z = a + bi$ için $\bar z = a - bi$ sayısı $z$'nin eşleniğidir. $z \mapsto \bar z$ dönüşümüne **karmaşık eşlenik alma** (complex conjugation) denir.
 :::
 
+::: lean def:hol-conjugate
+:::
+
 Eşlenik alma, $\mathbb{R}^2$'nin gerçek eksene göre yansımasıdır. Toplamları ve çarpımları korur: @eq:hol-product gereğince $\overline{z + w} = \bar z + \bar w$ ve $\overline{zw} = \bar z \, \bar w$. Kendi tersidir ve yalnızca gerçek sayıları sabit bırakır. Gerçek ve sanal kısımlar şöyledir:
 $$ \operatorname{Re} z = \frac{z + \bar z}{2}, \qquad \operatorname{Im} z = \frac{z - \bar z}{2i} . $$ {#eq:hol-re-im}
 
 ::: definition def:hol-modulus (Modül)
 $z = a + bi$ için $|z| = \sqrt{a^2 + b^2}$ gerçek sayısına **karmaşık sayının modülü** (modulus of a complex number) denir.
+:::
+
+::: lean def:hol-modulus
 :::
 
 Modül, $(a, b)$ vektörünün Öklid uzunluğudur ve $|z - w|$, düzlemdeki $z$ ve $w$ noktalarının uzaklığıdır. Gerçek bir sayı için modül, N1'deki [[absolute-value]] ile aynıdır. @thm:hol-field ispatı şu kuralı gösterdi:
@@ -64,6 +76,9 @@ $$ |z + w|^2 = (z + w)(\bar z + \bar w) = |z|^2 + 2 \operatorname{Re}(z \bar w) 
 burada eşitsizlik madde 2 ve 3'ten gelir. Sağ taraf $(|z| + |w|)^2$'dir. İkinci eşitsizlik, birinci eşitsizliğin $z = (z - w) + w$ ve $w = (w - z) + z$ için uygulanmasından çıkar.
 :::
 
+::: lean thm:hol-triangle
+:::
+
 Madde 4'ün ispatındaki özdeşlik kosinüs teoremidir, çünkü $\operatorname{Re}(z \bar w)$, $\mathbb{R}^2$'nin $z$ ve $w$ vektörlerinin standart iç çarpımıdır.
 
 ## Sıralama yok
@@ -76,6 +91,9 @@ $\mathbb{C}$ üzerinde onu sıralı cisim yapan hiçbir sıralama yoktur.
 
 ::: proof
 Sıralı bir cisimde her kare en az $0$'dır ve $1 = 1^2 > 0$'dır. Böylece $-1 = i^2 \ge 0$ olur ve $1$ eklersek $0 \ge 1$ buluruz. Bu yanlıştır.
+:::
+
+::: lean prop:hol-no-order
 :::
 
 Bu yüzden bu kitaptaki her eşitsizlik gerçek sayılar arasındadır: modüller, gerçek kısımlar, sanal kısımlar ya da argümanlar.

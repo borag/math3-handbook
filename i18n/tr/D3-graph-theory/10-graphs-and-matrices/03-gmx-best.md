@@ -1,7 +1,7 @@
 ---
 title: Köklü yönlü ağaçlar ve Euler devreleri
 source: content/D3-graph-theory/10-graphs-and-matrices/03-gmx-best.md
-source_hash: "7fa50235"
+source_hash: "31550639"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısımda bir $D$ yönlü çizgesinin ilmekleri ve başlangıcı ile bitişi 
 
 ::: definition def:gmx-arborescence (Köklü yönlü ağaç)
 $r$, bir $D$ yönlü çizgesinin bir köşesi olsun. $D$'nin $r$'ye yönelen bir **köklü yönlü ağaç**ı (arborescence), $D$'nin yaylarından oluşan ve yönlü döngü içermeyen bir $T$ kümesidir. $r \ne v$ olan her $v$ köşesi, $T$'nin tek bir yayının başlangıcıdır ve $r$ hiçbirinin başlangıcı değildir. Bu kümelerin sayısını $\tau_r(D)$ ile yazarız.
+:::
+
+::: lean def:gmx-arborescence
 :::
 
 $r$'den farklı her $v$ köşesinden başlayarak, $T$'nin yayları köşe tekrarı olmayan bir yönlü yol verir, bu yüzden yol $r$'de biter. Demek ki $T$, altta yatan çizgenin bir kapsayan ağacıdır ve her yay $r$'ye doğru yönlendirilmiştir. Bir ilmek yönlü bir döngüdür, bu yüzden hiçbir zaman $T$'de yer almaz.

@@ -1,7 +1,7 @@
 ---
 title: Yasaklı iki parçalı çizgeler
 source: content/D3-graph-theory/08-turan/05-tur-bipartite.md
-source_hash: "74853368"
+source_hash: "d551e8a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $\mathbb{F}_p$ üzerindeki [projektif düzlem]{.idx}in noktaları, $\mathbb{F}_p
 
 ::: definition def:tur-polarity-graph (Kutupluluk çizgesi)
 $p$ bir asal olsun. Köşeleri $\mathbb{F}_p$ üzerindeki projektif düzlemin $p^2 + p + 1$ noktası olan ve iki farklı $x$ ile $y$ noktasının $x \cdot y = 0$ olduğunda komşu olduğu çizgeye **kutupluluk çizgesi** (polarity graph) denir ve $\operatorname{ER}_p$ ile gösterilir.
+:::
+
+::: lean def:tur-polarity-graph
 :::
 
 $x \cdot x = 0$ olan bir $x$ noktası kendisine komşu olurdu ve bu ilmekleri dışarıda bırakırız. Bu noktalara [mutlak nokta]{.idx} denir. @fig:tur-polarity, $\operatorname{ER}_3$'ü gösteriyor.

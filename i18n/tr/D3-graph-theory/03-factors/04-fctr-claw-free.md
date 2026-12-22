@@ -1,7 +1,7 @@
 ---
 title: Pençesiz çizgeler
 source: content/D3-graph-theory/03-factors/04-fctr-claw-free.md
-source_hash: "ea8dcea0"
+source_hash: "d8dd91e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $K_{1,3}$ yıldızına *pençe* denir: bir $s$ merkezi ve onun üç komşusu $a$
 
 ::: definition def:fctr-claw-free (Pençesiz çizge)
 $G$ çizgesinin hiçbir üretilmiş alt çizgesi pençe değilse $G$'ye **pençesiz çizge** (claw-free graph) denir. Denk olarak, $G$'nin hiçbir köşesinin ikişer ikişer komşu olmayan üç komşusu yoktur.
+:::
+
+::: lean def:fctr-claw-free
 :::
 
 @fig:fctr-claw içindeki resim bir pençeyi ve pençesiz bir çizgeyi gösteriyor. Pençesiz bir çizgenin üretilmiş bir alt çizgesi de pençesizdir, çünkü alt çizgenin üretilmiş bir pençesi aynı zamanda $G$'nin de üretilmiş bir pençesidir.

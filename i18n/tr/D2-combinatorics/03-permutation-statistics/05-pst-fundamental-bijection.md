@@ -1,7 +1,7 @@
 ---
 title: Aşımlar ve temel eşleme
 source: content/D2-combinatorics/03-permutation-statistics/05-pst-fundamental-bijection.md
-source_hash: "5c5a2390"
+source_hash: "f7596198"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:pst-excedance (Aşım)
 $w_i > i$ olan bir $i$ yerine $w \in S_n$ permütasyonunun bir **aşım**ı (excedance) denir. $w$'nin aşım sayısını $\operatorname{exc}(w)$ ile gösteririz. $w_i < i$ olan bir $i$ yeri bir [eksiklik]{.idx}tir.
+:::
+
+::: lean def:pst-excedance
 :::
 
 $w$'nin devirlerinde bir aşım, yukarı çıkan bir $i \to w(i)$ adımıdır, bir eksiklik ise aşağı inen bir adımdır. Uzunluğu $\ell \ge 2$ olan bir devirde en az bir yukarı ve bir aşağı adım vardır, bir sabit noktada ise ikisi de yoktur. $n = 3$ için birim permütasyonun hiç aşımı yoktur, $132$, $213$, $321$ ve $312$ permütasyonlarının birer aşımı vardır, $231$ permütasyonunun ise iki aşımı vardır: $w_1 = 2 > 1$ ve $w_2 = 3 > 2$. Böylece $\operatorname{exc}$ istatistiğinin $S_3$ üzerindeki dağılımı $1, 4, 1$, yani @sec:pst-eulerian kısmındaki $A(3, k)$ satırıdır. Ayrıca $w^{-1}(w_i) = i > w_i$ olduğundan, $i$ ancak ve ancak $w_i$, $w^{-1}$'in bir aşımı ise $w$'nin bir eksikliğidir. Yani $w$'nin eksiklik sayısı $\operatorname{exc}(w^{-1})$'dir.

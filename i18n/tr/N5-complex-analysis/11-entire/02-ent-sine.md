@@ -1,7 +1,7 @@
 ---
 title: Sinüs çarpımı
 source: content/N5-complex-analysis/11-entire/02-ent-sine.md
-source_hash: "04d7ceeb"
+source_hash: "9e0f052f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ h'(z) = -\sum_{n \in \mathbb{Z}} \frac{1}{(z - n)^2} . $$
 Bölüm 6, gerçek $a$ için $\sum_{n \in \mathbb{Z}} (n + a)^{-2} = \pi^2/\sin^2 \pi a$ eşitliğini ispatladı (@eq:res-shifted-squares). İspat yalnızca $a$'nın tam sayı olmadığını kullanır, bu yüzden formül her $a \in \mathbb{C} \setminus \mathbb{Z}$ için geçerlidir. $a = -z$ ile $h'(z) = -\pi^2/\sin^2 \pi z$ bulunur ve bu, $\pi \cot \pi z$ fonksiyonunun türevidir. Böylece $\pi \cot \pi z - h(z)$, $\mathbb{C} \setminus \mathbb{Z}$ bölgesinde sabittir (@thm:hol-zero-derivative). İki fonksiyon da tek fonksiyondur, bu yüzden $c$ sabiti $c = -c$ eşitliğini sağlar ve $c = 0$ olur.
 :::
 
+::: lean prop:ent-cotangent
+:::
+
 @fig:ent-cotangent içindeki resim, kısmi toplamları gösteriyor. Yavaş yakınsarlar: $\sum_{n > N} \frac{2x}{x^2 - n^2}$ kuyruğu $-\frac{2x}{N}$'ye yakındır.
 
 ::: figure fig:ent-cotangent {fig=n5-ent-cotangent width=0.56}
@@ -44,6 +47,9 @@ $$ \frac{S'(z)}{S(z)} = \frac{1}{z} + \sum_{n=1}^{\infty} \frac{-2z/n^2}{1 - z^2
 $\mathbb{C} \setminus \mathbb{Z}$ üzerinde $q = S/\sin \pi z$ olsun. O zaman şu eşitlik geçerlidir:
 $$ q' = q \Big( \frac{S'}{S} - \frac{\pi \cos \pi z}{\sin \pi z} \Big) = 0 , $$
 dolayısıyla $q$ bu bölgede bir $c$ sabitidir. $z \to 0$ iken $S(z)/(\pi z)$ ve $\sin(\pi z)/(\pi z)$ ikisi de $1$'e yakınsar, bu yüzden $c = 1$ olur. Böylece tam sayıların dışında $S = \sin \pi z$ olur ve tam sayılarda iki taraf da $0$'dır.
+:::
+
+::: lean thm:ent-sine-product
 :::
 
 ## Wallis ve Euler

@@ -1,7 +1,7 @@
 ---
 title: Özdeğerler
 source: content/D3-graph-theory/11-strongly-regular/02-srg-eigenvalues.md
-source_hash: "879a0ac3"
+source_hash: "e74f0a71"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ A^2 = kI + aA + c(J - I - A) . $$ {#eq:srg-matrix}
 
 ::: proof
 $A^2$ matrisinin $(u, v)$ konumundaki elemanı, $u$ köşesinden $v$ köşesine uzunluğu 2 olan yürüyüşlerin sayısıdır. $u = v$ için bu sayı $u$ köşesinin derecesidir. $u \ne v$ için bu sayı, $u$ ve $v$ köşelerinin ortak komşularının sayısıdır. $J - I - A$ matrisi, çizgenin tümleyeninin komşuluk matrisidir. Bu yüzden sağ tarafta $(u, u)$ konumundaki eleman $k$, komşu bir çiftin konumundaki eleman $a$, komşu olmayan bir çiftin konumundaki eleman $c$'dir. Dolayısıyla iki taraf ancak ve ancak @def:srg-strongly-regular içindeki üç koşul sağlanıyorsa eşittir.
+:::
+
+::: lean thm:srg-matrix-equation
 :::
 
 $G$ çizgesi $k$-düzenli olduğundan $A\mathbf 1 = k\mathbf 1$ olur ve $k$ bir özdeğerdir. Öbür özdeğerleri denklem belirler.

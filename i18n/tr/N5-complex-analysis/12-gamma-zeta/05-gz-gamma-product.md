@@ -1,7 +1,7 @@
 ---
 title: Çarpımlar ve yansıma formülü
 source: content/N5-complex-analysis/12-gamma-zeta/05-gz-gamma-product.md
-source_hash: "2a6b535d"
+source_hash: "1b4c59da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,12 +28,18 @@ $$ \frac{1}{G_n(z)} = z \, e^{z (H_n - \ln n)} \prod_{k = 1}^{n} \Big( 1 + \frac
 $R > 0$ sabitleyin. $k \ge 2R$ ve $|z| \le R$ için $(1 + \frac{z}{k}) e^{-z/k}$ çarpanı, esas logaritma $h_k(z) = \operatorname{Log}(1 + \frac zk) - \frac zk$ ile $e^{h_k(z)}$ biçimindedir ve $|h_k(z)| \le \frac{|z|^2}{k^2}$ olur. M-testi (@prop:nsp-m-test) gereğince $h_k$ fonksiyonlarının toplamı $|z| \le R$ üzerinde düzgün yakınsar, bu yüzden $k \ge 2R$ olan çarpanların çarpımı düzgün yakınsar. Sonlu sayıdaki diğer çarpanlar, polinomlarla üstel fonksiyonların çarpımıdır. $H_n - \ln n \to \gamma$ olduğundan (@cor:euler-constant), $\frac{1}{G_n}$ dizisi $\mathbb{C}$ üzerinde yerel düzgün olarak @eq:gz-weierstrass eşitliğinin sağ tarafı $E(z)$'ye yakınsar. @thm:cif-weierstrass gereğince $E$ bir tam fonksiyondur. $\operatorname{Re} z > 0$ üzerinde $E \Gamma = 1$ olur, bu yüzden özdeşlik teoremi gereğince $\Gamma$'nın bütün tanım kümesinde $E \Gamma = 1$ olur. Bu, @eq:gz-weierstrass eşitliğini verir ve @eq:gz-gauss her $z$ için ondan çıkar.
 :::
 
+::: lean thm:gz-gamma-product
+:::
+
 ::: corollary cor:gz-gamma-no-zeros (Gama fonksiyonunun sıfırı yoktur)
 Her $z \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$ için $\Gamma(z) \ne 0$ olur. Böylece $\frac{1}{\Gamma}$, sıfırları $0, -1, -2, \dots$ noktalarındaki basit sıfırlar olan bir [[entire-function]] olur.
 :::
 
 ::: proof
 $\Gamma$'nın tanım kümesinde $E \Gamma = 1$ olduğundan orada $\Gamma$'nın sıfırı yoktur. $E$'nin sıfırları, çarpanların $-k$ sıfırlarıdır ve her biri basittir.
+:::
+
+::: lean cor:gz-gamma-no-zeros
 :::
 
 ## Yansıma formülü
@@ -47,6 +53,9 @@ $$ \Gamma(z) \, \Gamma(1 - z) = \frac{\pi}{\sin \pi z} . $$ {#eq:gz-reflection}
 İki taraf da $\mathbb{C} \setminus \mathbb{Z}$ bölgesinde holomorftur, bu yüzden özdeşlik teoremi gereğince @eq:gz-reflection eşitliğini $0 < z = a < 1$ için ispatlamak yeter. Fubini teoremi ve iç integralde $s = tx$ yerine koyma şunu verir:
 $$ \Gamma(a) \Gamma(1 - a) = \int_0^\infty \int_0^\infty t^{-a} s^{a - 1} e^{-s - t} \, ds \, dt = \int_0^\infty x^{a - 1} \int_0^\infty e^{-t(1 + x)} \, dt \, dx = \int_0^\infty \frac{x^{a - 1}}{1 + x} \, dx . $$
 Son integral, @prop:res-keyhole içindeki anahtar deliği konturu gereğince $\frac{\pi}{\sin \pi a}$ değerine eşittir.
+:::
+
+::: lean thm:gz-reflection
 :::
 
 @fig:gz-reflection içindeki resim iki tarafı gerçek doğru üzerinde karşılaştırıyor. $z = \frac12$ için formül yine $\Gamma(\frac12)^2 = \pi$ verir. Yansıma formülü sayesinde $\Gamma$ fonksiyonunun $\operatorname{Re} z < \frac12$ üzerindeki değerleri, $\operatorname{Re} z > \frac12$ üzerindeki değerlerinden elde edilir. Aşağıdaki program bunu kullanır.
@@ -72,11 +81,17 @@ $$ \frac{\Gamma(z) \Gamma(z + \frac12)}{\Gamma(2z)} = \lim_{n \to \infty} \frac{
 burada $C$, ilk kesrin limitidir ve $z$'ye bağlı değildir. $z = \frac12$ için sol taraf $\Gamma(\frac12) = \sqrt\pi$ olur, bu yüzden $C = 2\sqrt\pi$ bulunur.
 :::
 
+::: lean thm:gz-duplication
+:::
+
 ## Beta fonksiyonu
 
 ::: definition def:gz-beta (Beta fonksiyonu)
 $\operatorname{Re} a > 0$ ve $\operatorname{Re} b > 0$ için **beta fonksiyonu** (beta function) şöyle tanımlanır:
 $$ B(a, b) = \int_0^1 t^{a - 1} (1 - t)^{b - 1} \, dt . $$
+:::
+
+::: lean def:gz-beta
 :::
 
 ::: proposition prop:gz-beta-gamma (Beta ve gama)
@@ -86,6 +101,9 @@ $$ B(a, b) = \frac{\Gamma(a) \, \Gamma(b)}{\Gamma(a + b)} . $$
 
 ::: proof
 $\Gamma(a) \Gamma(b)$ çarpımını $(0, \infty)^2$ üzerinde bir çift katlı integral olarak yazın ve $u > 0$, $0 < v < 1$ ve Jacobi determinantı $u$ olacak şekilde $s = uv$, $t = u(1 - v)$ yerine koyun. İntegral, $\int_0^\infty u^{a + b - 1} e^{-u} \, du = \Gamma(a + b)$ ile $B(a, b)$ çarpımına ayrılır. Ayrıntılar @exr:gz-beta alıştırmasında isteniyor.
+:::
+
+::: lean prop:gz-beta-gamma
 :::
 
 $a = b = \frac12$ için önerme $\int_0^1 \frac{dt}{\sqrt{t(1 - t)}} = \Gamma(\frac12)^2 = \pi$ verir.

@@ -1,7 +1,7 @@
 ---
 title: Tam fonksiyonun mertebesi
 source: content/N5-complex-analysis/11-entire/06-ent-order.md
-source_hash: "6c4fc86d"
+source_hash: "302b7a01"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Bir $f$ tam fonksiyonu için şu koşulu sağlayan bir $\lambda \ge 0$ varsa, $f$'ye **sonlu mertebe**li denir:
 $$ M(r) \le e^{r^{\lambda}} \qquad \text{büyük değerler için: } r . $$
 Böyle bütün $\lambda$ sayılarının infimumu olan $\rho$ sayısına, $f$ için **tam fonksiyonun mertebesi** (order of an entire function) denir. Böyle bir $\lambda$ yoksa $f$ fonksiyonunun mertebesi $\rho = \infty$'dur.
+:::
+
+::: lean def:ent-order
 :::
 
 Sabit olmayan bir $f$ için [[liouville-theorem]] gereğince $M(r) \to \infty$ olur ve mertebe şu formülle verilir:
@@ -49,6 +52,9 @@ Jensen formülü, sonlu mertebeli bir fonksiyonun sıfırlarını sınırlar.
 
 ::: definition def:ent-exponent-convergence (Yakınsaklık üssü)
 $|a_n| \to \infty$ olacak şekilde $a_1, a_2, \dots$ sıfırdan farklı karmaşık sayılar olsun. Dizinin **yakınsaklık üssü** (exponent of convergence) $\lambda$, $\sum_n |a_n|^{-s} < \infty$ koşulunu sağlayan $s > 0$ sayılarının infimumudur. Böyle bir $s$ yoksa $\infty$, dizi sonluysa $0$ olur.
+:::
+
+::: lean def:ent-exponent-convergence
 :::
 
 $\sin z$ fonksiyonunun sıfırlarının, yani $k \ne 0$ için $k\pi$ noktalarının yakınsaklık üssü $1$'dir. $\cos \sqrt{z}$ fonksiyonunun $((k + \frac{1}{2})\pi)^2$ sıfırlarının üssü $\frac{1}{2}$'dir, çünkü $\sum k^{-2s}$ serisi ancak ve ancak $s > \frac{1}{2}$ ise yakınsar. $\log n$ sayılarının üssü $\infty$'dur.

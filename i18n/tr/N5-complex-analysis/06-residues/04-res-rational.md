@@ -1,7 +1,7 @@
 ---
 title: Doğru üzerinde rasyonel fonksiyonlar
 source: content/N5-complex-analysis/06-residues/04-res-rational.md
-source_hash: "64f0f2dd"
+source_hash: "951834fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $f$, bütün büyük $R$ değerleri için $S_R$ üzerinde sürekli olsun ve $M(R
 
 ::: proof
 $S_R$'nin uzunluğu $\pi R$'dir. [[length-estimate|Uzunluk kestirimi]] (@thm:cint-estimate) gereğince $\big| \int_{S_R} f \, dz \big| \le \pi R M(R)$ bulunur.
+:::
+
+::: lean prop:res-arc-estimate
 :::
 
 @fig:res-half-circle, bu sınırı $f(z) = \frac{1}{1 + z^4}$ için integralin gerçek büyüklüğüyle karşılaştırır. $R > 1$ olmak üzere $S_R$ üzerinde $|1 + z^4| \ge R^4 - 1$ olur. Bu yüzden $M(R) \le \frac{1}{R^4 - 1}$ ve $\frac{\pi R}{R^4 - 1}$ sınırı $R^{-3}$ gibi azalır.
@@ -63,6 +66,9 @@ Limit yoksa esas değer tanımsızdır.
 2. $f$, $[a, b]$ üzerinde bir $c \in (a, b)$ noktası dışında sürekli olsun. Limit varsa, $f$'nin $[a, b]$ üzerindeki esas değeri şudur:
 $$ \operatorname{PV} \int_a^b f(x) \, dx = \lim_{\varepsilon \to 0^+} \Big( \int_a^{c - \varepsilon} f(x) \, dx + \int_{c + \varepsilon}^{b} f(x) \, dx \Big) , $$
 Limit yoksa esas değer tanımsızdır.
+:::
+
+::: lean def:res-principal-value
 :::
 
 İkisi de bir **Cauchy esas değeri** (Cauchy principal value) tanımıdır. N1 anlamındaki has olmayan integral (@def:improper-integral), iki ucun birbirinden bağımsız hareket etmesine izin verir. Bu integral yakınsaksa esas değer vardır ve değeri aynıdır. Tersi yanlıştır. $\frac{x}{1 + x^2}$ fonksiyonu tektir, bu yüzden $\int_{-R}^{R} = 0$ ve esas değer $0$'dır. Ama $\int_0^R \frac{x \, dx}{1 + x^2} = \frac12 \ln(1 + R^2) \to \infty$ olur. Aynı biçimde $\operatorname{PV} \int_{-1}^{1} \frac{dx}{x} = 0$ iken $\int_0^1 \frac{dx}{x}$ ıraksar.

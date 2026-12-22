@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G3-curves-and-surfaces/05-gauss-map/exercises.md
-source_hash: "c5c9ae55"
+source_hash: "11358ca8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -141,4 +141,7 @@ example (a b c k₁ k₂ θ : ℝ) :
         + (k₁ * Real.cos (θ + Real.pi / 2) ^ 2 + k₂ * Real.sin (θ + Real.pi / 2) ^ 2) = k₁ + k₂ := by
   sorry
 ```
+:::
+
+::: lean exr:gmap-lean
 :::

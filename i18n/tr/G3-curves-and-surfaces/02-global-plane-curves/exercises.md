@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G3-curves-and-surfaces/02-global-plane-curves/exercises.md
-source_hash: "bd665b36"
+source_hash: "bce84591"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -102,6 +102,9 @@ example : (∫ s in (0:ℝ)..2 * π, cos s) = 0 ∧ (∫ s in (0:ℝ)..2 * π, s
 ```
 
 İlk iki integral @eq:gpc-rebuild ile nasıl ilişkilidir?
+:::
+
+::: lean exr:gpc-lean
 :::
 
 ::: exercise exr:gpc-hopf-paper {level=4 source=hopf1935}

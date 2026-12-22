@@ -1,7 +1,7 @@
 ---
 title: Alanın birinci varyasyonu
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/01-msf-variation.md
-source_hash: "93d85348"
+source_hash: "d6d1b8f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $D \subseteq U$, kapanışı $\overline D$ kümesi $U$ içinde kalan sınırlı 
 $$ \mathbf{x}^t(u, v) = \mathbf{x}(u, v) + t \, \varphi(u, v) \, N(u, v) , \qquad (u, v) \in \overline D , \quad t \in (-\varepsilon, \varepsilon) . $$ {#eq:msf-variation}
 Bu varyasyonun alan fonksiyonu şudur:
 $$ A(t) = \iint_D \lVert \mathbf{x}^t_u \times \mathbf{x}^t_v \rVert \, du \, dv . $$
+:::
+
+::: lean def:msf-normal-variation
 :::
 
 $t = 0$ için $\mathbf{x}^0$ dönüşümü $\mathbf{x}$'tir ve $A(0)$, @def:ffm-area gereğince $\mathbf{x}(D)$ kümesinin alanıdır. $D$'nin sınırı yakınında $\varphi = 0$ ise, bütün $\mathbf{x}^t$ dönüşümleri aynı sınır eğrisine sahiptir. Tel çerçevesi sabit olan bir sabun zarında de durum böyledir. Bu türden bir varyasyon @fig:msf-variation içindeki resimde görülüyor.
@@ -54,6 +57,9 @@ $$ \Big\lvert A(t) - A(0) + 2t \iint_D H \varphi \sqrt{EG - F^2} \, du \, dv \Bi
 Burada $C'$ bir sabittir. $t$'ye bölün ve $t \to 0$ için limite geçin.
 :::
 
+::: lean thm:msf-first-variation
+:::
+
 ::: example ex:msf-sphere-variation (Büyüyen bir küre)
 Orijin merkezli $r$ yarıçaplı kürede dış normali $N = \mathbf{x}/r$ ve $\varphi = 1$ alın. O zaman $N_u = \mathbf{x}_u / r$ olur, dolayısıyla $e = -E/r$, $f = -F/r$, $g = -G/r$ ve $H = -1/r$ bulunur. $\mathbf{x}^t = (1 + t/r)\mathbf{x}$ varyasyonu, yarıçapı $r + t$ olan küredir. Formül $A'(0) = -2 \cdot (-1/r) \cdot 4\pi r^2 = 8\pi r$ verir. Bu da $4\pi(r + t)^2$ ifadesinin $t = 0$'daki türevidir.
 :::
@@ -64,6 +70,9 @@ Orijin merkezli $r$ yarıçaplı kürede dış normali $N = \mathbf{x}/r$ ve $\v
 
 ::: definition def:msf-minimal-surface (Minimal yüzey)
 Ortalama eğriliği her noktada $0$ olan bir regüler yüzeye **minimal yüzey** (minimal surface) denir. Tanım kümesinde $H = 0$ olan bir $\mathbf{x}$ parametrizasyonuna minimal denir.
+:::
+
+::: lean def:msf-minimal-surface
 :::
 
 $H = 0$ koşulu birim normalin seçimine bağlı değildir, bu yüzden bütün regüler yüzeylerde, yönlendirilebilir olmayanlarda da tanımlıdır. Ad, bir sonraki teoremden gelir: minimal yüzeyler alanın kritik noktalarıdır. Bunların çoğu kendi sınırları için en küçük alana sahip değildir (@sec:msf-plateau), yani burada “minimal” sözü “kritik” anlamına gelir.
@@ -91,6 +100,9 @@ $$ (1 + h_y^2) \, h_{xx} - 2 h_x h_y \, h_{xy} + (1 + h_x^2) \, h_{yy} = 0 . $$ 
 
 ::: proof
 $\mathbf{x}(x, y) = (x, y, h)$ haritasında $\mathbf{x}_x = (1, 0, h_x)$ ve $\mathbf{x}_y = (0, 1, h_y)$ olur. Böylece $E = 1 + h_x^2$, $F = h_x h_y$, $G = 1 + h_y^2$ ve $EG - F^2 = W^2$ bulunur; $\mathbf{x}_x \times \mathbf{x}_y = (-h_x, -h_y, 1)$ ise $N$'yi verir. İkinci türevler $(0, 0, h_{xx})$, $(0, 0, h_{xy})$ ve $(0, 0, h_{yy})$ olduğundan, @lem:gmap-second-form-coefficients gereğince $e = h_{xx}/W$, $f = h_{xy}/W$ ve $g = h_{yy}/W$ olur. Bunları @eq:msf-mean eşitliğine koyun.
+:::
+
+::: lean prop:msf-minimal-equation
 :::
 
 @eq:msf-minimal-equation denklemine **minimal yüzey denklemi** (minimal surface equation) denir. Sol tarafı $M$ aynı zamanda $W^3 \operatorname{div}(\nabla h / W)$ ifadesidir; Lagrange'ın alanın kritik olması koşulu olarak bulduğu biçim budur (@exr:msf-graph-equation). $h = a + bx + cy$ biçimindeki afin fonksiyonlar denklemi sağlar ve grafikleri düzlemlerdir. Lagrange başka çözüm bulamadı; düzlem olmayan ilk çözümleri Meusnier buldu: @sec:msf-examples kısmındaki katenoit ve helikoit.

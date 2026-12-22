@@ -1,7 +1,7 @@
 ---
 title: Yönlendirme
 source: content/G3-curves-and-surfaces/03-regular-surfaces/05-rsf-orientation.md
-source_hash: "40daec06"
+source_hash: "3dee7e30"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ reviewed_by: ""
 $S$ bir regüler yüzey ve $A$, $S$'nin bir açık kümesi olsun. Her $\mathbf{p} \in A$ için $\mathbf{N}(\mathbf{p})$ vektörü $T_{\mathbf{p}}S$'ye ortogonal bir birim vektör olacak biçimdeki sürekli bir $\mathbf{N} \colon A \to \mathbb{R}^3$ dönüşümüne $A$ üzerinde bir **birim normal alan** (unit normal field) denir.
 :::
 
+::: lean def:rsf-unit-normal-field
+:::
+
 ::: definition def:rsf-orientable (Yönlendirilebilir yüzey)
 $S$ regüler yüzeyinin tamamında bir birim normal alan varsa $S$'ye **yönlendirilebilir** (orientable) denir. Böyle bir alanın seçimi $S$'nin bir [yönlendirme]{.idx}sidir ve yönlendirmesi olan bir yüzey [yönlendirilmiş yüzey]{.idx}dir.
+:::
+
+::: lean def:rsf-orientable
 :::
 
 Her $\mathbf{x} \colon U \to S$ haritası, $\mathbf{x}(U)$ üzerinde bir birim normal alan verir:
@@ -40,6 +46,9 @@ $\mathbb{R}^3$'ün bir açık kümesi üzerinde pürüzsüz bir $F$ fonksiyonunu
 
 ::: proof
 $\mathbf{N}$ süreklidir, çünkü $\nabla F$ süreklidir ve $S$ üzerinde sıfır olmaz. @cor:rsf-level-tangent gereğince $\mathbf{N}(\mathbf{p})$, $T_{\mathbf{p}}S$'ye ortogonaldir.
+:::
+
+::: lean prop:rsf-level-orientable
 :::
 
 ::: example ex:rsf-sphere-orientation (Kürenin iki yönlendirmesi)

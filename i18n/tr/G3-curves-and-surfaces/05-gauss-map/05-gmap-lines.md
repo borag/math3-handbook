@@ -1,7 +1,7 @@
 ---
 title: Eğrilik çizgileri ve asimptotik eğriler
 source: content/G3-curves-and-surfaces/05-gauss-map/05-gmap-lines.md
-source_hash: "a025694f"
+source_hash: "ad19ab96"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ reviewed_by: ""
 $S$ üzerinde, her noktadaki teğeti bir asli doğrultu olan regüler bağlantılı eğriye **eğrilik çizgisi** (line of curvature) denir.
 :::
 
+::: lean def:gmap-line-of-curvature
+:::
+
 Düzlemde ve kürede her doğrultu asli olduğu için her eğri bir eğrilik çizgisidir. Silindirde eğrilik çizgileri, silindirin doğruları ve enlem çemberleridir. @exr:gmap-revolution-lines alıştırmasında her dönel yüzeyin meridyenlerinin ve paralellerinin eğrilik çizgisi olduğu gösterilir. Rodrigues, asli doğrultulardan söz etmeyen bir test buldu.
 
 ::: theorem thm:gmap-rodrigues (Rodrigues)
 $S$ üzerindeki bir $\boldsymbol{\alpha}$ regüler eğrisi, ancak ve ancak bir $\lambda$ fonksiyonu için
 $$ (\mathbf{N} \circ \boldsymbol{\alpha})'(t) = \lambda(t)\, \boldsymbol{\alpha}'(t) $$
 ise bir eğrilik çizgisidir. O zaman $-\lambda(t)$, $\boldsymbol{\alpha}'(t)$ doğrultusundaki asli eğriliktir.
+:::
+
+::: lean thm:gmap-rodrigues
 :::
 
 İspat @exr:gmap-rodrigues-proof ile verilir. Bir eğrilik çizgisi boyunca, yüzeyin yakın noktalardaki normal doğruları birinci mertebeden kesişir (@exr:gmap-rodrigues-proof). Göbek noktası olmayan bir noktanın yakınında iki asli doğrultu, birbirine ortogonal iki pürüzsüz doğru alanı oluşturur. Bu yüzden yüzey, @fig:gmap-lines-curvature içindeki elipsoitte olduğu gibi, dik açıyla kesişen iki eğrilik çizgisi ailesi taşır. Göbek noktasında aileler tekil bir örüntüyle buluşur.
@@ -34,6 +40,9 @@ Yarı eksenleri $1.5$, $1.1$ ve $0.7$ olan elipsoidin eğrilik çizgileri. Bunla
 $\mathbf{T} \in T_{\mathbf{p}}S$ birim vektörü, $II_{\mathbf{p}}(\mathbf{T}) = 0$ ise $S$'nin $\mathbf{p}$ noktasındaki bir **asimptotik doğrultu**dur (asymptotic direction). $S$ üzerinde, her noktadaki teğeti bir asimptotik doğrultu olan regüler bağlantılı eğriye **asimptotik eğri** (asymptotic curve) denir.
 :::
 
+::: lean def:gmap-asymptotic
+:::
+
 ::: proposition prop:gmap-asymptotic (Asimptotik doğrultular)
 $k_1 \ge k_2$, $\mathbf{p}$ noktasındaki asli eğrilikler ve $\mathbf{e}_1$, $\mathbf{e}_2$ asli doğrultular olsun.
 
@@ -43,6 +52,9 @@ $k_1 \ge k_2$, $\mathbf{p}$ noktasındaki asli eğrilikler ve $\mathbf{e}_1$, $\
 
 ::: proof
 Madde 1, @eq:gmap-euler eşitliğinden gelir: $k_1$ ve $k_2$ aynı işaretliyse $k_1\cos^2\theta + k_2\sin^2\theta = 0$ denkleminin çözümü yoktur, aksi hâlde denklem $\tan^2\theta = -k_1/k_2$ demektir. Madde 2 için: eğrinin normal eğriliği @eq:gmap-kn-second gereğince $II(\mathbf{T})$'dir ve yay uzunluğu parametresinde bu değer $\langle \boldsymbol{\alpha}'', \mathbf{N} \rangle = \kappa\cos\theta$ olur. $\kappa \ne 0$ olan yerlerde bu değer ancak ve ancak asli normal $\mathbf{n}$, $T_{\mathbf{p}}S$ içindeyse, yani $\mathbf{T}$ ile $\mathbf{n}$'nin düzlemi $T_{\mathbf{p}}S$ ise sıfırdır. Bir doğru parçasında $\boldsymbol{\alpha}'' = \mathbf{0}$ olur.
+:::
+
+::: lean prop:gmap-asymptotic
 :::
 
 Dolayısıyla $z = xy$ eyerinin, hiperbolik paraboloidin ve tek kanatlı hiperboloidin (@prop:rsf-hyperboloid-ruled) doğruları asimptotik eğrilerdir. $z = xy$ için $(x, y, xy)$ haritasında $\mathbf{x}_{xx} = \mathbf{x}_{yy} = \mathbf{0}$ olur, yani her noktada $e = g = 0$'dır ve asimptotik eğriler tam da bu iki doğru ailesidir. @fig:gmap-asymptotic içindeki resim bunları ve yanında simidin iç yarısının asimptotik eğrilerini gösterir; bu eğriler doğru değildir.
@@ -59,6 +71,9 @@ $W_{\mathbf{p}}$'nin determinantı $k_1 k_2$'dir. Yönlendirme değişince $W_{\
 $S$'nin bir $\mathbf{p}$ noktası, $\det W_{\mathbf{p}} > 0$ ise **eliptik nokta** (elliptic point), $\det W_{\mathbf{p}} < 0$ ise **hiperbolik nokta** (hyperbolic point), $\det W_{\mathbf{p}} = 0$ ve $W_{\mathbf{p}} \ne 0$ ise **parabolik nokta** (parabolic point), $W_{\mathbf{p}} = 0$ ise **düzlemsel nokta** (planar point) olarak adlandırılır.
 :::
 
+::: lean def:gmap-point-types
+:::
+
 Kürenin bütün noktaları eliptiktir, paraboloidin tepe noktası da öyle. $z = xy$ eyerinin orijini hiperboliktir. Silindirin bütün noktaları parabolik, düzlemin bütün noktaları düzlemseldir. @prop:gmap-height gereğince düzlemsel nokta, yüzeyin teğet düzlemiyle ikinci mertebeden çakıştığı noktadır. Düzlemsel bir nokta bir düzlem üzerinde olmak zorunda değildir: @fig:gmap-monkey içindeki $z = x^3 - 3xy^2$ maymun eyerinin orijinde bütün ikinci türevleri $0$'dır. $(r\cos\phi, r\sin\phi)$ noktasındaki Hesse matrisinin determinantı $-36 r^2$'dir, yani diğer bütün noktaları hiperboliktir.
 
 ::: figure fig:gmap-monkey {fig=g3-gmap-monkey width=0.9}
@@ -71,6 +86,9 @@ Dört tür noktaya ikinci temel formun dört resmi eşlik eder.
 
 ::: definition def:gmap-dupin (Dupin göstergesi)
 $S$'nin $\mathbf{p}$ noktasındaki **Dupin göstergesi** (Dupin indicatrix), $II_{\mathbf{p}}(\mathbf{w}) = \pm 1$ koşulunu sağlayan $\mathbf{w} \in T_{\mathbf{p}}S$ vektörlerinin kümesidir.
+:::
+
+::: lean def:gmap-dupin
 :::
 
 ::: proposition prop:gmap-dupin (Göstergenin biçimi)
@@ -86,6 +104,9 @@ $k_n(\mathbf{T}) \ne 0$ olan bir $\mathbf{T}$ birim vektörü için gösterge, $
 
 ::: proof
 @thm:gmap-euler ile $II(\xi\mathbf{e}_1 + \eta\mathbf{e}_2) = k_1\xi^2 + k_2\eta^2$ olur. Eliptik bir noktada $k_1$ ve $k_2$ aynı işaretlidir, bu yüzden iki denklemden birinin çözümü yoktur, diğeri bir elipstir. Hiperbolik bir noktada iki denklem, asimptotları $k_1\xi^2 + k_2\eta^2 = 0$ olan hiperboller verir. Bunlar @prop:gmap-asymptotic içindeki asimptotik doğrultulardır. Parabolik bir noktada, diyelim $k_2 = 0 \ne k_1$, küme $\xi = \pm 1/\sqrt{\lvert k_1 \rvert}$ olur. Düzlemsel bir noktada $II = 0$'dır. Son olarak $II(r\mathbf{T}) = r^2 k_n(\mathbf{T})$ ve bu, $r = 1/\sqrt{\lvert k_n(\mathbf{T}) \rvert}$ için $\pm 1$'dir.
+:::
+
+::: lean prop:gmap-dupin
 :::
 
 Göstergenin doğrudan bir anlamı vardır. @eq:gmap-height gereğince, $T_{\mathbf{p}}S$'ye paralel ve küçük bir $\varepsilon$ yüksekliğindeki düzlem, $S$'yi $\mathbf{p}$ yakınında $\frac12 II_{\mathbf{p}}(\mathbf{w}) = \varepsilon$ kümesine yakın bir eğri boyunca keser. Bu, göstergenin $\sqrt{2\lvert\varepsilon\rvert}$ ile ölçeklenmiş hâlidir: $\varepsilon > 0$ iken $+1$'li kısım, $\varepsilon < 0$ iken $-1$'li kısımdır. Yani gösterge, @fig:gmap-dupin içindeki resimde olduğu gibi, yüzeyin teğet düzlemine paralel ince dilimlerinin biçimidir.

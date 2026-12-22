@@ -1,7 +1,7 @@
 ---
 title: Sinüs, kosinüs ve akrabaları
 source: content/N5-complex-analysis/02-complex-power-series/05-cps-trigonometric.md
-source_hash: "3a5cac2a"
+source_hash: "dfa23dbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ N1 içindeki sinüs ve kosinüs serilerinin yakınsaklık yarıçapı sonsuzdur,
 $\mathbb{C}$ üzerinde
 $$ \sin z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k+1}}{(2k + 1)!} , \qquad \cos z = \sum_{k=0}^{\infty} \frac{(-1)^k z^{2k}}{(2k)!} . $$ {#eq:cps-sin-cos}
 ile verilen fonksiyonlara **karmaşık sinüs** (complex sine) ve **karmaşık kosinüs** (complex cosine) denir. Karmaşık hiperbolik sinüs ve kosinüs $\sinh z = (e^z - e^{-z})/2$ ve $\cosh z = (e^z + e^{-z})/2$ ile tanımlanır.
+:::
+
+::: lean def:cps-sin-cos
 :::
 
 @eq:cps-sin-cos içindeki seriler, @prop:cps-euler-formula ispatındaki gibi $e^{iz}$ serisinin tek ve çift dereceli kısımlarıdır, ama bu kez $z$ karmaşıktır. Bu yüzden her karmaşık $z$ için şu eşitlikler geçerlidir:
@@ -48,6 +51,9 @@ $k$ tam sayı olmak üzere, $\sin z$ fonksiyonunun $\mathbb{C}$ içindeki sıfı
 
 ::: proof
 @eq:cps-sin-modulus gereğince $\sin(x + iy) = 0$ olması $\sin^2 x + \sinh^2 y = 0$ demektir. İki terim de $\ge 0$ olduğundan $\sinh y = 0$ ve $\sin x = 0$ olur. Birincisi $y = 0$ verir, ikincisi ise @prop:elem-periodic gereğince $x = k\pi$ verir. Kosinüs için @eq:cps-addition gereğince $\cos z = \sin(\pi/2 - z)$ olur, bu yüzden sıfırları $\pi/2 - k\pi$ sayılarıdır.
+:::
+
+::: lean prop:cps-trig-zeros
 :::
 
 ## Tanjant ve hiperbolik fonksiyonlar

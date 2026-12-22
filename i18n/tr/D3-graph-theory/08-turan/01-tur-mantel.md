@@ -1,7 +1,7 @@
 ---
 title: Mantel teoremi
 source: content/D3-graph-theory/08-turan/01-tur-mantel.md
-source_hash: "e3d4bbe9"
+source_hash: "71b5a6a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ reviewed_by: ""
 $H$ bir çizge olsun. $G$ çizgesinin hiçbir alt çizgesi $H$'ye izomorf değilse $G$ çizgesine [$H$ içermeyen]{.idx} çizge denir. $n$ köşeli ve $H$ içermeyen bir çizgenin sahip olabileceği en büyük ayrıt sayısına **ekstremal sayı** (extremal number) denir ve $\operatorname{ex}(n, H)$ ile gösterilir. $n$ köşeli ve $\operatorname{ex}(n, H)$ ayrıtlı, $H$ içermeyen bir çizgeye $H$ için bir [ekstremal çizge]{.idx} denir.
 :::
 
+::: lean def:tur-extremal-number
+:::
+
 Burada “alt çizge”, üretilmiş alt çizge demek değildir. Bir çizgede $ab$, $bc$, $cd$, $da$ ayrıtlarına sahip dört köşe $a, b, c, d$ varsa, $ac$ ve $bd$ ayrıt olsun ya da olmasın, bu çizge $C_4$ içerir. $n$ köşeli her çizgenin en çok $\binom{n}{2}$ ayrıtı vardır, bu yüzden $\operatorname{ex}(n, H) \le \binom{n}{2}$ olur. $H$'nin $n$'den çok köşesi varsa eşitlik sağlanır.
 
 ## Üç ispat
 
 ::: theorem thm:tur-mantel (Mantel teoremi)
 $n$ köşeli ve üçgeni olmayan bir çizgenin en çok $\lfloor n^2/4 \rfloor$ ayrıtı vardır. Üçgeni olmayan ve $\lfloor n^2/4 \rfloor$ ayrıtlı tek çizge $K_{\lfloor n/2 \rfloor, \lceil n/2 \rceil}$'dir. Yani $\operatorname{ex}(n, K_3) = \lfloor n^2/4 \rfloor$.
+:::
+
+::: lean thm:tur-mantel
 :::
 
 İlk ispat, bir ayrıtın iki ucuna bakar. $uv$, üçgeni olmayan bir çizgenin ayrıtıysa, @fig:tur-mantel içinde görüldüğü gibi hiçbir köşe hem $u$'ya hem $v$'ye komşu değildir. Böylece $N(u)$ ve $N(v)$ komşulukları ayrıktır ve $\deg u + \deg v \le n$ olur.

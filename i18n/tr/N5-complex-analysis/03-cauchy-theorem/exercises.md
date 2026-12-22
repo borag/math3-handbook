@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/03-cauchy-theorem/exercises.md
-source_hash: "8e4428b4"
+source_hash: "5293bf19"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ Mathlib, $C(c, R)$ üzerindeki integrali `∮ z in C(c, R), f z` biçiminde yaza
 1. Her $c \in \mathbb{C}$ için $\oint_{C(c, 1)} \frac{dz}{z - c} = 2\pi i$ olduğunu `circleIntegral.integral_sub_center_inv` ile ispatlayın.
 2. $\oint_{C(c, R)} (z - c)^2 \, dz = 0$ olduğunu, üssü tam sayı alarak `circleIntegral.integral_sub_zpow_of_ne` ile ispatlayın.
 3. İkinci lemma $R$ üzerinde neden hiçbir koşul istemez?
+:::
+
+::: lean exr:cint-lean
 :::
 
 ::: exercise exr:cint-goursat-rectangle {level=3}

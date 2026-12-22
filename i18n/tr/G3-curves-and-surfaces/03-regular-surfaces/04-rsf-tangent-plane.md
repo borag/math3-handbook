@@ -1,7 +1,7 @@
 ---
 title: Teğet düzlem ve diferansiyel
 source: content/G3-curves-and-surfaces/03-regular-surfaces/04-rsf-tangent-plane.md
-source_hash: "72250610"
+source_hash: "d00b9eac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bütün değerleri bir $S$ yüzeyinde olan pürüzsüz bir $\boldsymbol{\alpha} 
 
 ::: definition def:rsf-tangent-plane (Teğet düzlem)
 $S$ regüler bir yüzey ve $\mathbf{p} \in S$ olsun. $\mathbf{w} \in \mathbb{R}^3$ vektörü, $S$ üzerinde $\boldsymbol{\alpha}(0) = \mathbf{p}$ olan bir $\boldsymbol{\alpha}$ eğrisi için $\mathbf{w} = \boldsymbol{\alpha}'(0)$ ise $S$'nin $\mathbf{p}$ noktasındaki bir [teğet vektör]{.idx}üdür. $\mathbf{p}$ noktasındaki teğet vektörlerin kümesine **teğet düzlem** (tangent plane) denir ve $T_{\mathbf{p}}S$ ile gösterilir.
+:::
+
+::: lean def:rsf-tangent-plane
 :::
 
 Bu, N2'deki [[tangent-space-level-set|teğet uzay]] (@def:tangent-space-level-set) kavramıdır. Yalnızca $C^1$ sınıfından eğrilerin yerine pürüzsüz eğriler kullanılır. Sıradaki teorem, “düzlem” adının doğru olduğunu gösterir.
@@ -30,6 +33,9 @@ $$ \boldsymbol{\alpha}'(0) = u'(0)\,\mathbf{x}_u(\mathbf{q}) + v'(0)\,\mathbf{x}
 $T_{\mathbf{p}}S$ tanımı bir haritadan söz etmez, dolayısıyla düzlem her harita için aynıdır.
 :::
 
+::: lean thm:rsf-tangent-plane
+:::
+
 @fig:rsf-tangent-plane içindeki resim, bir yüzey üzerindeki bir eğriyi ve onun teğet düzlemdeki hız vektörünü gösterir. İspattaki $\boldsymbol{\beta} = (u(t), v(t))$ eğrisi, $\boldsymbol{\alpha}$ eğrisinin koordinatlardaki hâlidir. @eq:rsf-velocity ise bu eğrinin hız vektörünün, $T_{\mathbf{p}}S$'nin $\mathbf{x}_u$, $\mathbf{x}_v$ tabanındaki koordinatlarının $(u'(0), v'(0))$ olduğunu söyler. $\mathbf{p} + T_{\mathbf{p}}S$ afin düzlemi, $S$'ye $\mathbf{p}$ noktasında değen düzlemdir. Bu, N2'de bir grafiğin [[tangent-plane|teğet düzlemi]] ve bir yama için @def:surf-tangent-plane içindeki düzlemdir.
 
 ::: figure fig:rsf-tangent-plane {fig=g3-rsf-tangent-plane width=0.75}
@@ -44,6 +50,9 @@ $\mathbf{p}$ noktası yakınında $z = (x^2 - y^2)/2$ eyeri, üzerinde $\mathbf{
 $S$ üzerinde $\mathbf{p}$'den geçen bir $\boldsymbol{\alpha}$ eğrisi için her $t$'de $F(\boldsymbol{\alpha}(t)) = c$ olduğundan $\nabla F(\mathbf{p}) \cdot \boldsymbol{\alpha}'(0) = 0$ olur. Yani $T_{\mathbf{p}}S \subseteq \nabla F(\mathbf{p})^\perp$. $\nabla F(\mathbf{p}) \ne \mathbf{0}$ olduğundan ikisi de düzlemdir, bu yüzden eşittirler. Bu sonuç @prop:tangent-space-kernel önermesinde de vardır.
 :::
 
+::: lean cor:rsf-level-tangent
+:::
+
 $T_{\mathbf{p}}S$'ye ortogonal bir birim vektöre, $S$'nin $\mathbf{p}$ noktasındaki bir [birim normal]{.idx}i denir. İki tane vardır ve bir haritada şunlardır:
 $$ \pm \frac{\mathbf{x}_u \times \mathbf{x}_v}{\lVert \mathbf{x}_u \times \mathbf{x}_v \rVert} . $$ {#eq:rsf-unit-normal}
 Bir seviye kümesi için bunlar $\pm \nabla F/\lVert \nabla F \rVert$ olur. $S^2$ küresinde $\mathbf{p}$ noktasındaki birim normaller $\pm\mathbf{p}$'dir, çünkü $\nabla(x^2 + y^2 + z^2) = 2\mathbf{p}$ ve $T_{\mathbf{p}}S^2 = \mathbf{p}^\perp$.
@@ -54,6 +63,9 @@ Bir seviye kümesi için bunlar $\pm \nabla F/\lVert \nabla F \rVert$ olur. $S^2
 $\boldsymbol{\varphi} \colon A \to S_2$, regüler bir $S_1$ yüzeyinin açık bir $A$ kümesi üzerinde pürüzsüz bir dönüşüm ve $\mathbf{p} \in A$ olsun. $S_1$ üzerinde $\boldsymbol{\alpha}(0) = \mathbf{p}$ olan her $\boldsymbol{\alpha}$ eğrisi için
 $$ d\boldsymbol{\varphi}_{\mathbf{p}}(\boldsymbol{\alpha}'(0)) = (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})'(0) $$
 koşulunu sağlayan $d\boldsymbol{\varphi}_{\mathbf{p}} \colon T_{\mathbf{p}}S_1 \to T_{\boldsymbol{\varphi}(\mathbf{p})}S_2$ dönüşümüne $\mathbf{p}$ noktasında **dönüşümün diferansiyeli** (differential of the map) denir.
+:::
+
+::: lean def:rsf-differential
 :::
 
 ::: proposition prop:rsf-differential (Diferansiyel doğrusaldır)

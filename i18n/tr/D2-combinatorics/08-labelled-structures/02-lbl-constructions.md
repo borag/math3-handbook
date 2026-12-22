@@ -1,7 +1,7 @@
 ---
 title: Etiketli yapılar
 source: content/D2-combinatorics/08-labelled-structures/02-lbl-constructions.md
-source_hash: "b6abc1a1"
+source_hash: "6a073f11"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 7'deki çarpım iki nesneyi yan yana koyar. Etiketli nesnelerde bu, iki 
 
 ::: definition def:lbl-labelled-product (Etiketli çarpım)
 $\mathcal{A}$ ve $\mathcal{B}$ etiketli sınıflar olsun ve $\alpha \in \mathcal{A}_k$, $\beta \in \mathcal{B}_m$ olsun. $\alpha$ ile $\beta$'nın bir etiketli çarpımı, $(\iota_S(\alpha), \iota_T(\beta))$ ikilisidir; burada $S$ ve $T$, $[k + m]$ kümesini $\lvert S \rvert = k$ ve $\lvert T \rvert = m$ olan iki kümeye ayırır. $\mathcal{A}$ ve $\mathcal{B}$ nesnelerinin bütün etiketli çarpımlarından oluşan ve büyüklüğü $k + m$ alınan $\mathcal{A} \star \mathcal{B}$ sınıfına **etiketli çarpım** (labelled product) denir.
+:::
+
+::: lean def:lbl-labelled-product
 :::
 
 $\alpha$ ile $\beta$'nın bir etiketli çarpımı $[k + m]$ üzerinde bir nesnedir, bu yüzden $\mathcal{A} \star \mathcal{B}$ bir etiketli sınıftır. @fig:lbl-relabel, büyüklüğü 3 olan bir devirli permütasyon ile büyüklüğü 2 olan bir ayrıtın çarpımlarından birini gösteriyor.
@@ -27,6 +30,9 @@ $$ c_n = \sum_{k=0}^{n} \binom{n}{k} a_k b_{n-k} . $$ {#eq:lbl-product}
 
 ::: proof
 Bir etiketli çarpım, ilk parçasının etiket kümesi olarak $S$'yi, iki parçasının indirgemeleri olarak da $\alpha$ ile $\beta$'yı belirler. Bu yüzden farklı $(\alpha, \beta, S)$ üçlüleri farklı çarpımlar verir. $\lvert \alpha \rvert = k$ ve $\lvert \beta \rvert = n - k$ için $S$'nin $\binom{n}{k}$ seçimi vardır ve bu, @eq:lbl-product eşitliğini verir. @prop:gf-binomial-convolution gereğince $c_n$ dizisinin üstel üreteç fonksiyonu $A(x) B(x)$'tir.
+:::
+
+::: lean thm:lbl-product
 :::
 
 Çarpım izomorfizma farkıyla birleşmeli olmalıdır. $k$ nesnenin çarpımı etiketleri sabit bir sırayla $k$ kümeye paylaştırır ve $k$ sınıfın çarpımının serisi $A_1(x) \cdots A_k(x)$'tir. Kavanozların sınıfı $\mathcal{U}$ ile çarpım, üzerinde hiçbir yapı olmayan bir etiket kümesi ekler. Örneğin bir permütasyon, bir etiket kümesi üzerindeki bir düzensiz sıralama ile sabit noktalardan oluşan bir kavanozdur, yani $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. Bu, D1'in düzensiz sıralamalar için kullandığı $1/(1 - x) = D(x) \exp x$ denklemidir.

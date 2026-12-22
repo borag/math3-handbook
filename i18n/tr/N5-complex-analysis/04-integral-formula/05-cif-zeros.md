@@ -1,7 +1,7 @@
 ---
 title: Sıfırlar ve özdeşlik teoremi
 source: content/N5-complex-analysis/04-integral-formula/05-cif-zeros.md
-source_hash: "29db30fb"
+source_hash: "2b7520b1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $f$, $a$ yakınında holomorf olsun ve $f(a) = 0$ olsun. @thm:cif-analytic gere�
 $f$, $U$ açık kümesi üzerinde holomorf olsun, $a \in U$ olsun ve $f$, $a$ merkezli hiçbir disk üzerinde özdeş olarak $0$ olmasın. $f^{(m)}(a) \neq 0$ olacak şekildeki en küçük $m \ge 0$ sayısına $f$'nin $a$ noktasındaki **sıfırın mertebesi** (order of a zero) denir. Mertebesi $1$ olan sıfıra basit sıfır denir. $m \ge 1$ olduğunda $f$'nin $a$ noktasında mertebesi $m$ olan bir sıfırı vardır deriz.
 :::
 
+::: lean def:cif-order-of-zero
+:::
+
 ::: proposition prop:cif-factor (Bir sıfırı dışarı çıkarmak)
 $f$, $U$ üzerinde holomorf olsun ve $a$ noktasında mertebesi $m$ olan bir sıfıra sahip olsun. O zaman $f(z) = (z - a)^m g(z)$ olur; burada $g$, $U$ üzerinde holomorftur ve $g(a) \neq 0$ olur. $f$'nin $a$ dışında sıfırı olmayan bir $D(a, r)$ diski vardır.
 :::
 
 ::: proof
 $a$ yakınında $f(z) = \sum_{n \ge m} a_n (z - a)^n = (z - a)^m \sum_{k \ge 0} a_{m + k} (z - a)^k$ olur ve $a_m \neq 0$'dır. $z \neq a$ için $g(z) = f(z)/(z - a)^m$ ve $g(a) = a_m$ alalım. O zaman $g$, $U \setminus \{a\}$ üzerinde holomorftur ve $a$ yakınında $\sum_k a_{m + k} (z - a)^k$ kuvvet serisine eşittir, dolayısıyla $a$ noktasında da holomorftur. $g$ sürekli olduğundan ve $g(a) \neq 0$ olduğundan, $g$'nin bir $D(a, r)$ diski üzerinde sıfırı yoktur ve orada $f(z) = 0$ yalnızca $z = a$ için olur.
+:::
+
+::: lean prop:cif-factor
 :::
 
 Örneğin $\sin z$, $0$ noktasında basit bir sıfıra sahiptir, çünkü $\sin' 0 = 1$'dir. $1 - \cos z = z^2/2 - z^4/24 + \dots$ ise mertebesi $2$ olan bir sıfıra sahiptir. $z^3 \sin z$ fonksiyonunun $0$ noktasında mertebesi $4$ olan bir sıfırı vardır, çünkü çarpımlarda mertebeler toplanır.
@@ -40,6 +46,9 @@ $A$, bütün $n \ge 0$ için $f^{(n)}(a) = 0$ olan $a \in U$ noktalarının küm
 $c \in U$ sıfırların bir yığılma noktası olsaydı, süreklilikten $f(c) = 0$ olurdu ve $c$ mertebesi sonlu bir sıfır olurdu. @prop:cif-factor gereğince, $c$ merkezli ve içinde başka sıfır bulunmayan bir disk vardır; bu bir çelişkidir.
 :::
 
+::: lean prop:cif-zeros-isolated
+:::
+
 Dolayısıyla bir bölge üzerindeki sıfır olmayan bir holomorf fonksiyonun her $K \subseteq U$ kompakt kümesinde yalnızca sonlu çoklukta sıfırı vardır: sonsuz çoklukta sıfır olsaydı, @thm:cpt-sequential-equivalence gereğince $K$ içinde bir yığılma noktası olurdu. $U$ sayılabilir çoklukta kompakt kümenin birleşimi olduğundan, bütün sıfırların kümesi sayılabilirdir.
 
 ## Özdeşlik teoremi
@@ -50,6 +59,9 @@ $U$ bir bölge olsun ve $f$ ile $g$, $U$ üzerinde holomorf olsun. $f = g$ eşit
 
 ::: proof
 $f - g$ fonksiyonunun sıfırları $E$'yi içerir, dolayısıyla $U$ içinde bir yığılma noktaları vardır. @prop:cif-zeros-isolated gereğince, $f - g$ özdeş olarak $0$'dır.
+:::
+
+::: lean thm:cif-identity
 :::
 
 Buna **özdeşlik teoremi** (identity theorem) denir. Bir bölge üzerindeki holomorf fonksiyon, bir doğru parçası üzerindeki, küçük bir disk üzerindeki ya da limiti bölgede olan, birbirinden farklı noktalardan oluşan yakınsak bir dizi üzerindeki değerleriyle belirlenir. Özellikle $\mathbb{R}$ üzerindeki her fonksiyonun, $\mathbb{R}$'yi içeren bir bölgeye en çok bir holomorf genişlemesi vardır. Bu yüzden Bölüm 2'deki $e^z$, $\sin z$ ve $\cos z$, gerçek fonksiyonların olası tek genişlemeleridir.

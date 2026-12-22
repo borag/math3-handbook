@@ -1,7 +1,7 @@
 ---
 title: Devir indeksi
 source: content/D2-combinatorics/10-polya/03-pol-cycle-index.md
-source_hash: "ec7e18d7"
+source_hash: "1cd239bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $g$, $n$ elemanlı bir $X$ kümesinin permütasyonu olsun. D1'den bildiğimiz gi
 ::: definition def:pol-cycle-index (Devir indeksi)
 $G$, $n$ elemanlı bir küme üzerinde bir permütasyon grubu olsun ve $p_1, p_2, \dots, p_n$ değişkenler olsun. $G$'nin **devir indeksi** (cycle index) şu polinomdur:
 $$ Z(G) = \frac{1}{\lvert G \rvert} \sum_{g \in G} p_1^{m_1(g)} p_2^{m_2(g)} \cdots p_n^{m_n(g)} . $$
+:::
+
+::: lean def:pol-cycle-index
 :::
 
 Her eleman, $c(g)$ dereceli bir tek terim verir. $p_j$ değişkenine $j$ ağırlığı verilirse bu terimin ağırlığı $n$'dir. Birim permütasyon $p_1^n$ verir. Katsayılar pozitif rasyonel sayılardır ve toplamları 1'dir. Bütün $p_j = k$ alınırsa her tek terim $k^{c(g)}$ olur. Böylece @eq:pol-colour-count şunu söyler: $X$ kümesinin $k$ renkle $G$'ye göre boyamalarının sayısı, $Z(G)$'nin $p_1 = p_2 = \dots = k$ noktasındaki değeridir.
@@ -57,6 +60,9 @@ burada toplam, $\sum_j j \, m_j = n$ olan devir tipleri $m$ üzerinden alınır.
 
 ::: proof
 Boş parantezlerden bir örüntü yazın: bir yeri olan $m_1$ parantez, sonra iki yeri olan $m_2$ parantez ve böyle devam eder. $n$ yeri $1, \dots, n$ sayılarıyla $n!$ sıradan biriyle doldurun ve her parantezi bir devir olarak okuyun. Devir tipi $m$ olan her permütasyon bu yolla elde edilir. Her biri $z_m$ kez elde edilir: uzunluğu $j$ olan her devir $j$ yerinden herhangi birinden başlayabilir ve uzunluğu $j$ olan $m_j$ devir $m_j!$ sıradan herhangi biriyle gelebilir.
+:::
+
+::: lean lem:pol-cycle-type-count
 :::
 
 $n = 3$ için devir tipleri $(3, 0, 0)$, $(1, 1, 0)$ ve $(0, 0, 1)$'dir ve $z_m$ değerleri $6$, $2$ ve $3$'tür. Böylece şunlar elde edilir:

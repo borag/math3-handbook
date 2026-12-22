@@ -1,7 +1,7 @@
 ---
 title: Bölüntüler arasındaki eşlemeler
 source: content/D2-combinatorics/05-partition-identities/02-ptid-bijections.md
-source_hash: "3afca531"
+source_hash: "d4b1dcb6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Yani her $n$ için, $n$'nin hiçbir parçası $k$ ya da daha çok kez geçmeyen 
 
 ::: proof
 Pay olan $(q^k; q^k)_\infty$, $k$'nin katları $m$ üzerinden $1 - q^m$ çarpanlarının çarpımıdır. Bunlar $(q; q)_\infty$ içindeki $k \mid j$ olan çarpanları sadeleştirir ve $k \nmid j$ olan çarpanlar kalır. Solda her çarpan $(1 - q^{kj})/(1 - q^j) = 1 + q^j + \dots + q^{(k-1)j}$ olur ve $j$ parçasının $0, 1, \dots, k - 1$ kez geçmesine izin verir. Sağda parçalar $k$'ye bölünmeyen sayılardır ve sayıları üzerinde bir sınır yoktur.
+:::
+
+::: lean prop:ptid-k-regular
 :::
 
 Glaisher dönüşümü, bir parçanın kopya sayısını $k$ tabanında yazar. Her pozitif $b$ tam sayısı, $k \nmid a$ olan tek bir $a$ ve tek bir $i \ge 0$ için $a k^i$ biçimindedir: bölüm tam sayı olduğu sürece $b$'yi $k$'ye bölün. Her $c \ge 0$ sayısının, $0 \le c_i < k$ basamaklarıyla, tek bir $c = c_0 + c_1 k + c_2 k^2 + \dots$ açılımı vardır.
@@ -87,6 +90,9 @@ Her hücre tek bir gamada bulunur, bu yüzden $S(\lambda)$, $n$'nin bir bölünt
 Sonra, $S$ birebirdir. $S(\lambda)$'nın tek bir $d_1$ parçası varsa $\lambda$, $d_1$ parçalı $1 + \dots + 1$'dir. Aksi hâlde $(d_3, d_4, \dots) = S(\lambda^-)$, tümevarımla $\lambda^-$'yi belirler. O zaman $m_1 = d_2 - (\ell_3 - 1)$ olur, burada $\ell_3 - 1$, $\lambda^-$'nin parça sayısıdır ve $\lambda$'nın 1'e eşit $d_1 - d_2 - 1 = \ell - \ell_3$ parçası vardır. Bu sayılar $\lambda$'yı belirler. @thm:odd-equals-distinct gereğince iki sınıf aynı büyüklükte sonlu kümelerdir, bu yüzden birebir $S$ dönüşümü bir eşlemedir.
 
 Koşular için şuna dikkat edin: $d_1 - d_2 - 1$, $\lambda$'nın 1 parçalarının sayısıdır ve $d_2 - d_3 - 1 = m_1 - m_2 = (\lambda_1 - \lambda_2)/2$. Yani $d_1$'den sonra ancak ve ancak 1 bir parça ise, $d_2$'den sonra da ancak ve ancak $\lambda_1 > \lambda_2$ ise bir boşluk vardır. Koşu sayısı, boşluk sayısının 1 fazlasıdır. Tümevarımla $S(\lambda^-)$'nın öbek sayısı $\lambda^-$'nin farklı parça sayısıdır ve $\lambda^-$'nin farklı parçaları, $\lambda_2, \dots, \lambda_{\ell_3}$ farklı parçalarının 2 eksiğidir. İki boşluğu eklemek 1 parçasını ve $\lambda_2$'den farklı olduğunda $\lambda_1$ parçasını sayar. $\ell_3 \le 1$ olan durumlarda görüntüde en çok iki parça vardır ve aynı biçimde çıkar.
+:::
+
+::: lean thm:ptid-sylvester
 :::
 
 Birebirlik ispatı, bir eşleme elde etmek için @thm:odd-equals-distinct içindeki sayımı kullandı. @exr:ptid-sylvester-bijection ters dönüşümü doğrudan kurar, böylece teorem o sayımın ikinci bir ispatını verir. `Sylvester` fonksiyonu özyinelemeli anlatımı izler:

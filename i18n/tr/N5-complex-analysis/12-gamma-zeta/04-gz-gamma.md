@@ -1,7 +1,7 @@
 ---
 title: Gama fonksiyonu
 source: content/N5-complex-analysis/12-gamma-zeta/04-gz-gamma.md
-source_hash: "f6c143bc"
+source_hash: "1542ad5a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \int_{1/n}^{n} t^{z} e^{-t} \, dt = \Big[ -t^{z} e^{-t} \Big]_{1/n}^{n} + z \
 ve $\operatorname{Re} z > 0$ için sınır terimleri $0$'a yakınsar. Bu, $\Gamma(z + 1) = z \Gamma(z)$ eşitliğidir. $\ln t$ gerçek olduğundan $t^{z - 1}$'in eşleniği $t^{\bar z - 1}$'dir. Bu da son özdeşliği verir.
 :::
 
+::: lean prop:gz-gamma-holomorphic
+:::
+
 $\Gamma(\frac12)$ değeri Gauss integralinden gelir (@thm:gaussian-integral). $t = u^2$ yerine koyma şunu verir:
 $$ \Gamma\big( \tfrac12 \big) = \int_0^\infty t^{-1/2} e^{-t} \, dt = 2 \int_0^\infty e^{-u^2} \, du = \sqrt\pi . $$ {#eq:gz-gamma-half}
 
@@ -38,6 +41,9 @@ $$ \Gamma(z) = \frac{\Gamma(z + n + 1)}{z (z + 1) \cdots (z + n)} , \qquad \oper
 
 ::: proof
 Her $n \ge 0$ için @eq:gz-gamma-shift eşitliğinin sağ tarafı, $\operatorname{Re} z > -n - 1$ yarı düzleminden $0, -1, \dots, -n$ noktaları çıkarılarak elde edilen kümede holomorftur. $\Gamma(z + 1) = z \Gamma(z)$ eşitliği $n + 1$ kez uygulanınca, bu taraf $\operatorname{Re} z > 0$ üzerinde $\Gamma$'ya eşit olur. $n$ ve $n + 1$ için formüller ortak tanım kümesinde, özdeşlik teoremi gereğince uyuşur, çünkü bu küme bağlantılıdır ve sağ yarı düzlemi içerir. Böylece birlikte $\mathbb{C} \setminus \{0, -1, -2, \dots\}$ üzerinde tek bir holomorf fonksiyon tanımlarlar. $\Gamma(z + 1) = z \Gamma(z)$ özdeşliği sağ yarı düzlemde geçerlidir, bu yüzden bütün bağlantılı tanım kümesinde geçerlidir. Başka her devam, özdeşlik teoremi gereğince bununla uyuşur.
+:::
+
+::: lean thm:gz-gamma-continuation
 :::
 
 Teorem, yarı düzlemin sınırını geçmek için bir fonksiyonel denklem kullanır. İntegral $\operatorname{Re} z \le 0$ için ıraksar, bu yüzden orada bir bilgi vermez, ama denklem verir.

@@ -1,7 +1,7 @@
 ---
 title: Kategoriler ve değişmeli diyagramlar
 source: content/F6-category-theory/01-categories/02-cat-definition.md
-source_hash: "6709861a"
+source_hash: "0ad983a0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Bu veriler iki aksiyomu sağlar.
 Ayrıca her morfizmanın bir kaynağı ve bir hedefi olsun diye, farklı $(X, Y)$ ikilileri için $\mathcal{C}(X, Y)$ kümelerinin ayrık olmasını isteriz.
 :::
 
+::: lean def:cat-category
+:::
+
 $\mathcal{C}(X, Y)$ kümesi, $X$'ten $Y$'ye **hom-kümesi**dir (hom-set). Birçok kitap onu $\operatorname{Hom}(X, Y)$ diye yazar ve kategori açık değilse onun adını alt indis olarak ekler. Morfizmalara *ok* da denir. Bu bölümdeki kategorilerin çoğunda morfizmalar bir tür dönüşümdür. Nesnelerin sınıfı, bütün kümelerin sınıfı gibi, bir küme olamayacak kadar büyük olabilir. @sec:cat-size bu noktaya geri döner.
 
 $g \circ f$ bileşkesi yalnızca $f$'nin hedefi $g$'nin kaynağı olduğunda tanımlıdır. Fonksiyonlardaki gibi “$f$'ten sonra $g$” diye okunur: önce $f$, sonra $g$. $g \circ f$ için $gf$ de yazarız. Mathlib ters sırayı yazar: onun `f ≫ g` ifadesi bizim $g \circ f$ ifademizdir.
@@ -36,6 +39,9 @@ Aksiyomlar morfizmalar arasındaki denklemlerdir ve bu tür denklemleri en iyi r
 
 ::: definition def:cat-commutative-diagram (Değişmeli diyagram)
 Bir kategorideki diyagram, nesnelerden ve aralarındaki morfizmalardan oluşan, nokta ve ok olarak çizilen bir kümedir. **Değişmeli diyagram** (commutative diagram), aynı başlangıç ve aynı bitişe sahip her iki ok yolunun bileşkesinin aynı olduğu bir diyagramdır.
+:::
+
+::: lean def:cat-commutative-diagram
 :::
 
 Bir diyagram değişmeli diyagramsa diyagramın *değişmeli olduğunu* söyleriz. $f \colon X \to Y$, $g \colon Y \to Z$ ve $h \colon X \to Z$ içeren bir üçgen, $h = g \circ f$ olduğunda değişmelidir. $f \colon A \to B$, $g \colon B \to D$, $u \colon A \to C$ ve $v \colon C \to D$ içeren bir kare, $g \circ f = v \circ u$ olduğunda değişmelidir. Bir nesnedeki sıfır uzunluklu yol onun birimidir. Bu yüzden değişmeli bir diyagramdaki bir $e \colon X \to X$ döngüsü, döngünün dışarıda tutulduğu söylenmedikçe $1_X$ olmalıdır.
@@ -77,6 +83,9 @@ $X$ bir kategorinin nesnesi olsun. $e \colon X \to X$ ve $e' \colon X \to X$ iki
 
 ::: proof
 İkisinin bileşkesini alın: $e'$ bir birim olduğu için $e' \circ e = e$, $e$ bir birim olduğu için $e' \circ e = e'$. Demek ki $e = e'$.
+:::
+
+::: lean prop:cat-identity-unique
 :::
 
 Bu, bir grubun tek bir birimi olduğunun ispatıdır ve yalnızca okları kullanır. Bu kitapta her kategoride aynı anda geçerli olan ilk ispattır.

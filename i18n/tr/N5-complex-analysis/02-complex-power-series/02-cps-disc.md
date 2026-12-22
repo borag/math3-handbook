@@ -1,7 +1,7 @@
 ---
 title: Yakınsaklık diski
 source: content/N5-complex-analysis/02-complex-power-series/02-cps-disc.md
-source_hash: "ef8bc9ac"
+source_hash: "12a4d383"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $|z| > R$ olsun. O zaman $1/|z| < \rho$ olur, dolayısıyla sonsuz sayıda $n$ i
 
 ::: definition def:cps-disc-of-convergence (Yakınsaklık diski)
 @thm:cps-cauchy-hadamard içindeki $R \in [0, \infty]$ sayısı, @eq:cps-power-series kuvvet serisinin [[radius-of-convergence|yakınsaklık yarıçapıdır]]. $D(c, R) = \{ z : |z - c| < R \}$ açık diskine, bu serinin **yakınsaklık diski** (disc of convergence) denir. $R = \infty$ ise yakınsaklık diski bütün düzlemdir, $R = 0$ ise boştur. $|z - c| = R$ çemberine yakınsaklık çemberi denir.
+:::
+
+::: lean def:cps-disc-of-convergence
 :::
 
 Teorem, yakınsaklık çemberi üzerindeki noktalar hakkında bir şey söylemez (@ex:cps-boundary). Katsayıların oranları yakınsıyorsa, üst limit olmadan yarıçapı verirler. Büyük $n$ için $a_n \ne 0$ ise ve $|a_n/a_{n+1}| \to L$ ise, N1'deki argümanın aynısıyla $R = L$ olur (@prop:ps-ratio-radius).

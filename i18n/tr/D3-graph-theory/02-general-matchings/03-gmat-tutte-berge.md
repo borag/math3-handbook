@@ -1,7 +1,7 @@
 ---
 title: Tutte-Berge formülü
 source: content/D3-graph-theory/02-general-matchings/03-gmat-tutte-berge.md
-source_hash: "761907e2"
+source_hash: "90aaa4b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \nu(G) = \frac{n - \operatorname{def}(G)}{2} = \min_{S \subseteq V(G)} \frac{
 
 ::: definition def:gmat-barrier (Engel)
 $\operatorname{odd}(G - S) - \lvert S \rvert = \operatorname{def}(G)$ koşulunu sağlayan bir $S$ köşe kümesine $G$ çizgesi için bir **engel** (barrier) denir.
+:::
+
+::: lean def:gmat-barrier
 :::
 
 Bir çizgenin birçok engeli olabilir. $G$'nin mükemmel eşlemesi varsa boş küme bir engeldir. Tek uzunlukta bir döngü için de boş küme bir engeldir, çünkü geriye bir tek bileşen bırakır ve $\nu = (n - 1)/2$ olur. @fig:gmat-barrier üç köşeli bir engeli gösteriyor.

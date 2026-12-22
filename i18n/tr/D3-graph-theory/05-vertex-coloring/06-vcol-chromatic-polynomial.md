@@ -1,7 +1,7 @@
 ---
 title: Kromatik polinom
 source: content/D3-graph-theory/05-vertex-coloring/06-vcol-chromatic-polynomial.md
-source_hash: "24fc733a"
+source_hash: "9e8a363c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ G. D. Birkhoff, 1912'de bir haritanın $k$ renkle uygun boyamalarını saydı [@
 
 ::: definition def:vcol-chromatic-polynomial (Kromatik polinom)
 $G$ bir çizge ve $k \ge 0$ bir tam sayı olsun. O zaman $P(G, k)$, $G$ çizgesinin $\{1, \dots, k\}$ kümesindeki renklerle uygun boyamalarının sayısıdır. $k$ rengin hepsinin kullanılması gerekmez.
+:::
+
+::: lean def:vcol-chromatic-polynomial
 :::
 
 Demek ki $\chi(G)$, $P(G, k) > 0$ olan en küçük $k$ sayısıdır. Hiç ayrıtı olmayan $\overline{K_n}$ çizgesi için $P(\overline{K_n}, k) = k^n$ olur. $K_n$ için köşeler sırayla farklı renkler alır, yani

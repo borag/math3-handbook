@@ -1,7 +1,7 @@
 ---
 title: Kategorilerin izomorfizmaları
 source: content/F6-category-theory/03-equivalences/02-eqv-isomorphism.md
-source_hash: "f6f7759c"
+source_hash: "2045e972"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Bir $F \colon \mathcal{C} \to \mathcal{D}$ funktörü için $G \circ F = 1_{\mathcal{C}}$ ve $F \circ G = 1_{\mathcal{D}}$ olacak şekilde bir $G \colon \mathcal{D} \to \mathcal{C}$ funktörü varsa, $F$ funktörüne **kategorilerin izomorfizması** (isomorphism of categories) denir. O zaman $\mathcal{C}$ ve $\mathcal{D}$ izomorftur ve $\mathcal{C} \cong \mathcal{D}$ yazarız.
 :::
 
+::: lean def:eqv-isomorphism
+:::
+
 Tanım, $\mathsf{Cat}$ yalnızca küçük kategorileri içerse de, $\mathsf{Ab}$ gibi büyük kategoriler için de anlamlıdır. Eşitlikler funktörlerin eşitlikleridir: her nesne için $G(F(X)) = X$ ve her morfizma için $G(F(f)) = f$.
 
 ::: proposition prop:eqv-iso-bijective (İzomorfizmalar birebir örtendir)
@@ -24,6 +27,9 @@ Bir $F \colon \mathcal{C} \to \mathcal{D}$ funktörü ancak ve ancak nesneler ü
 $G$ bir ters ise $G$, $F$'nin nesneler üzerindeki ters dönüşümüdür ve $f \mapsto F(f)$ dönüşümünün her hom-kümesi üzerinde tersi $g \mapsto G(g)$'dir. Tersine, $F$ nesneler üzerinde birebir örten ve tam sadık olsun. $G$, nesneler üzerindeki ters dönüşüm olsun. $\mathcal{D}$ içindeki $g \colon Y \to Y'$ için $G(g)$, $F(f) = g$ olan tek $f \colon G(Y) \to G(Y')$ morfizması olsun. O zaman $F(G(g' \circ g)) = g' \circ g = F(G(g') \circ G(g))$ olur ve $F$ sadık olduğundan $G(g' \circ g) = G(g') \circ G(g)$ bulunur. Aynı biçimde $G(1_Y) = 1_{G(Y)}$ olur. Böylece $G$ bir funktördür ve her iki bileşke de yapı gereğince birim funktördür.
 :::
 
+::: lean prop:eqv-iso-bijective
+:::
+
 ## Örnekler
 
 ::: proposition prop:eqv-ab-zmod (Değişmeli gruplar Z-modüllerdir)
@@ -32,6 +38,9 @@ $\mathsf{Ab}$ ve $\mathsf{Mod}_{\mathbb{Z}}$ kategorileri izomorftur.
 
 ::: proof
 Bir $A$ değişmeli grubu, tek bir skaler çarpma ile bir $\mathbb{Z}$-modüldür: $n > 0$ için $n a = a + \dots + a$ ($n$ terim), $0 a = 0$ ve $(-n) a = -(n a)$. Gerçekten, modül aksiyomları $1 a = a$ ve $(m + n) a = m a + n a$ eşitliklerini zorunlu kılar ve bunlar tümevarımla her $n$ için $n a$'yı belirler. Tersine, bu çarpma aksiyomları sağlar; örneğin $n(a + b) = n a + n b$ eşitliği $A$ değişmeli olduğu için geçerlidir. Demek ki $A$'yı bu modüle gönderen kural, değişmeli gruplardan $\mathbb{Z}$-modüllere birebir örten bir fonksiyondur ve tersi unutkan dönüşümdür. Bir grup homomorfizması $f$, $n$ üzerinden tümevarımla $f(n a) = n f(a)$ eşitliğini sağlar, dolayısıyla $\mathbb{Z}$-doğrusaldır. Bir $\mathbb{Z}$-doğrusal dönüşüm de bir homomorfizmadır. Böylece hom-kümeleri eşittir ve @prop:eqv-iso-bijective uygulanır.
+:::
+
+::: lean prop:eqv-ab-zmod
 :::
 
 ::: example ex:eqv-isomorphisms (Kategorilerin başka izomorfizmaları)
@@ -51,6 +60,9 @@ $\mathrm{Mat}_K$ ve $\mathsf{FinVect}_K$ kategorileri izomorf değildir.
 
 ::: proof
 $\mathrm{Mat}_K$ içinde iki izomorf nesne eşittir, çünkü tersinir bir matris karedir. $\mathsf{FinVect}_K$ içinde $K$ ve $K^2$'nin alt kümesi $\{(x, x) : x \in K\}$ uzayları farklı ve izomorftur. Bir $F \colon \mathsf{FinVect}_K \to \mathrm{Mat}_K$ kategorilerin izomorfizması olsaydı, bunları $\mathrm{Mat}_K$'nin @prop:fnt-preserves-iso gereğince izomorf olan iki farklı nesnesine gönderirdi. Bu imkânsızdır.
+:::
+
+::: lean prop:eqv-mat-not-iso
 :::
 
 Aynı sav, $\mathsf{FinSet}$'in $\{0, \dots, n - 1\}$ kümelerinin oluşturduğu tam alt kategorisine izomorf olmadığını da gösterir. Her iki durumda da fark, kopya sayısından kaynaklanır: bir kategori bir nesnenin birçok izomorf kopyasını tutar, öbürü tek bir kopyasını tutar. Sonraki kısım, bu farkı yok sayan bir eşitlik kavramı verir.

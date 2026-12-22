@@ -1,7 +1,7 @@
 ---
 title: Çoklu kümeler, kümeler ve devirler
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "f362e5c4"
+source_hash: "5e5327cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $A$ ve $B$, sabit terimi 0 olan formal kuvvet serileri olsun.
 
 ::: definition def:smb-multiset (Çoklu küme yapısı)
 $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. $\mathcal{B}$'nin nesnelerinden oluşan sonlu çoklu kümelerin $\operatorname{MSET}(\mathcal{B})$ sınıfına **çoklu küme yapısı** (multiset construction) denir. Böyle bir çoklu küme, her $\beta \in \mathcal{B}$ için bir $m_\beta \ge 0$ katlılığı seçmektir, öyle ki yalnızca sonlu sayıda $m_\beta$ sıfırdan farklıdır. Çoklu kümenin büyüklüğü $\sum_\beta m_\beta \lvert \beta \rvert$ toplamıdır.
+:::
+
+::: lean def:smb-multiset
 :::
 
 Bir çoklu küme, D1'deki anlamıyla bir [[multiset-selection|çoklu küme]]dir: bir nesnenin tekrar edebildiği ve sıranın önemli olmadığı bir topluluk. @fig:smb-multiset içindeki resim, ağaçlardan oluşan bir çoklu kümeyi gösterir.
@@ -100,11 +103,17 @@ return eulerTransform(c) // n a_n = c_1 a_{n-1} + ... + c_n a_0
 $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. Bir alt kümenin büyüklüğü elemanlarının büyüklüklerinin toplamı alınarak, $\mathcal{B}$'nin sonlu alt kümelerinin $\operatorname{PSET}(\mathcal{B})$ sınıfına **kuvvet kümesi yapısı** (powerset construction) denir.
 :::
 
+::: lean def:smb-powerset
+:::
+
 Bir alt küme, her $m_\beta \in \{0, 1\}$ olan bir çoklu kümedir. Böylece $\beta$'nın çarpanı $1 + x^{\lvert \beta \rvert}$ olur ve aynı ispat sonraki teoremi verir. Bunu kontrol etmeniz @exr:smb-powerset-proof alıştırmasında istenir.
 
 ::: theorem thm:smb-powerset (Kuvvet kümesi yapısı)
 $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. O zaman şu eşitlik geçerlidir:
 $$ \operatorname{PSET}(\mathcal{B})(x) = \prod_{n \ge 1} (1 + x^n)^{b_n} = \exp \Bigl( \sum_{k \ge 1} \frac{(-1)^{k-1}}{k} B(x^k) \Bigr) . $$ {#eq:smb-powerset}
+:::
+
+::: lean thm:smb-powerset
 :::
 
 $\mathcal{B} = \mathcal{I}$ için bu, parçaları farklı olan bölüntülerin $\prod_n (1 + x^n)$ serisidir (@eq:gf-distinct-product). Sözlüğün diliyle, parçaları tek sayı olan bölüntülerle parçaları farklı olan bölüntülerin aynı sayıda olduğunu söyleyen Euler teoremi (@thm:odd-equals-distinct), tek sayıların $\operatorname{MSET}$'inin ve bütün pozitif tam sayıların $\operatorname{PSET}$'inin izomorf sınıflar olduğunu söyler.

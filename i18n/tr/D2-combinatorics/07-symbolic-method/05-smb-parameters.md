@@ -1,7 +1,7 @@
 ---
 title: Parametreler
 source: content/D2-combinatorics/07-symbolic-method/05-smb-parameters.md
-source_hash: "8f1442b1"
+source_hash: "677632db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Büyüklüğe göre yapılan bir sayım, kaç nesne olduğunu söyler. Çoğu za
 ::: definition def:smb-bgf (İki değişkenli üreteç fonksiyon)
 $\mathcal{A}$ bir sınıf olsun ve $\chi$, $\mathcal{A}$'dan $k \ge 0$ tam sayılarına giden bir fonksiyon, yani bir parametre olsun. $a_{n,k}$, büyüklüğü $n$ ve $\chi = k$ olan nesnelerin sayısı olsun. $\mathcal{A}$ ve $\chi$ için **iki değişkenli üreteç fonksiyon** (bivariate generating function) şudur:
 $$ A(x, u) = \sum_{\alpha \in \mathcal{A}} x^{\lvert \alpha \rvert} u^{\chi(\alpha)} = \sum_{n, k \ge 0} a_{n,k} \, x^n u^k . $$ {#eq:smb-bgf}
+:::
+
+::: lean def:smb-bgf
 :::
 
 Büyüklüğü $n$ olan nesnelerin sayısı sonludur, bu yüzden $x^n$'nin katsayısı bir $A_n(u) = \sum_k a_{n,k} u^k$ polinomudur ve $A(x, 1) = A(x)$ olur. $A(x, u)$'yu bulmak için $\chi$'nin saydığı parçaları işaretleyin. Böyle her parça, $x$'inin yanında $u$ ağırlığını alır. $\chi$ bir toplamın, bir çarpımın ya da bir dizinin bileşenleri üzerinde toplanıyorsa, @thm:smb-sum-product ve @thm:smb-sequence ispatları $x^{\lvert \alpha \rvert}$ yerine $x^{\lvert \alpha \rvert} u^{\chi(\alpha)}$ konularak aynen sürer.

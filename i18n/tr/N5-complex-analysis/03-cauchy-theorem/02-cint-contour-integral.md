@@ -1,7 +1,7 @@
 ---
 title: Kontur integralleri
 source: content/N5-complex-analysis/03-cauchy-theorem/02-cint-contour-integral.md
-source_hash: "b5f27241"
+source_hash: "569b843a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir fonksiyonun bir eğri boyunca integrali, her $f(z)$ değerini eğri üzerind
 $\gamma \colon [a, b] \to \mathbb{C}$ parçalı pürüzsüz bir eğri olsun ve $f$, izi $\gamma^*$ üzerinde sürekli bir karmaşık fonksiyon olsun. $f$ fonksiyonunun $\gamma$ boyunca **kontur integrali** (contour integral) şudur:
 $$ \int_\gamma f(z) \, dz = \int_a^b f(\gamma(t)) \, \gamma'(t) \, dt . $$ {#eq:cint-contour-integral}
 $g = g_1 + i g_2$ karmaşık fonksiyonunun $[a, b]$ üzerindeki integrali $\int_a^b g = \int_a^b g_1 + i \int_a^b g_2$ olarak tanımlanır. $\gamma$ yalnızca $[t_{j-1}, t_j]$ parçalarında pürüzsüzse sağ taraf, parçalar üzerindeki integrallerin toplamıdır. $\gamma$ kapalı olduğunda $\oint_\gamma f(z) \, dz$ de yazarız.
+:::
+
+::: lean def:cint-contour-integral
 :::
 
 İntegrand her parçada süreklidir, bu yüzden integral vardır. Analizin temel teoremi, bir aralık üzerindeki karmaşık fonksiyonlar için gerçek ve sanal kısımlara ayrı ayrı uygulanarak geçerlidir.
@@ -48,6 +51,9 @@ $$ i r^{n+1} \int_0^{2\pi} e^{i(n+1)t} \, dt = i r^{n+1} \int_0^{2\pi} \big( \co
 $n = -1$ için integrand $1$'dir ve integral $2\pi i$ olur. $n \ne -1$ için $(n+1)t$'nin kosinüsü ve sinüsü $|n+1|$ tam periyot dolaşır ve her iki integral de $0$ olur.
 :::
 
+::: lean prop:cint-circle-powers
+:::
+
 Değer yarıçapa bağlı değildir. @fig:cint-circle-powers sonucu ve ayrıca $c + r$ noktasından $c + r e^{it}$ noktasına olan yay boyunca integrali, $t$ ile hareket eden bir nokta olarak gösterir.
 
 ::: figure fig:cint-circle-powers {fig=n5-cint-circle-powers width=0.85}
@@ -72,6 +78,9 @@ $$ |I| = w I = \int_a^b w g(t) \, dt = \int_a^b \operatorname{Re} \big( w g(t) \
 Üçüncü adım geçerlidir, çünkü $wI$ gerçektir, dolayısıyla integralin sanal kısmı $0$'dır.
 :::
 
+::: lean lem:cint-modulus-integral
+:::
+
 ::: theorem thm:cint-estimate (Uzunluk kestirimi)
 $\gamma$ parçalı pürüzsüz bir eğri olsun ve $f$, $\gamma^*$ üzerinde sürekli olsun; her $z \in \gamma^*$ için $|f(z)| \le M$ olsun. O zaman
 $$ \Big| \int_\gamma f(z) \, dz \Big| \le M \, L(\gamma) . $$ {#eq:cint-estimate}
@@ -80,6 +89,9 @@ $$ \Big| \int_\gamma f(z) \, dz \Big| \le M \, L(\gamma) . $$ {#eq:cint-estimate
 ::: proof
 Her parçada @lem:cint-modulus-integral kullanılarak şunu buluruz:
 $$ \Big| \int_\gamma f(z) \, dz \Big| \le \int_a^b |f(\gamma(t))| \, |\gamma'(t)| \, dt \le M \int_a^b |\gamma'(t)| \, dt = M \, L(\gamma) . $$
+:::
+
+::: lean thm:cint-estimate
 :::
 
 @eq:cint-estimate eşitsizliğine **uzunluk kestirimi** (length estimate) deriz. $M$ için en iyi seçim, kompakt $\gamma^*$ kümesi üzerinde $|f|$ fonksiyonunun maksimumudur; bu maksimum @thm:mcont-extreme-value gereğince vardır.

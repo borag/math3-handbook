@@ -1,7 +1,7 @@
 ---
 title: H(U) uzayı
 source: content/N5-complex-analysis/10-riemann-mapping/01-rmt-space.md
-source_hash: "03abb252"
+source_hash: "12204fe6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Montel teoremi, holomorf fonksiyonların kompakt kümeleri hakkında bir ifadedi
 
 ::: definition def:rmt-exhaustion (Kompakt kümelerle tükeniş)
 $U$ açık kümesinin bir *tükenişi* (exhaustion), birleşimi $U$ olan ve her $K_n$'nin $K_{n+1}$'in içinde kaldığı $K_1, K_2, \dots$ kompakt kümeler dizisidir.
+:::
+
+::: lean def:rmt-exhaustion
 :::
 
 $\mathbb{C}$'den farklı her $U$ açık kümesinin bir tükenişi vardır. Şöyle tanımlayın:

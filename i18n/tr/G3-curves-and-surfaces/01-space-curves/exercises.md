@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G3-curves-and-surfaces/01-space-curves/exercises.md
-source_hash: "d81404b5"
+source_hash: "5677e135"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ example (T N : Fin 3 → ℝ) (hT : T ⬝ᵥ T = 1) (hN : N ⬝ᵥ N = 1) (hTN :
 ```
 
 Üçüncü iddiayı A1'in hangi özdeşliği verir?
+:::
+
+::: lean exr:scv-lean
 :::
 
 ::: exercise exr:scv-frenet-paper {level=4 source=frenet1852}

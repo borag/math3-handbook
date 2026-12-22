@@ -1,7 +1,7 @@
 ---
 title: Funktör kategorileri
 source: content/F6-category-theory/02-functors/06-fnt-functor-categories.md
-source_hash: "11a7f22f"
+source_hash: "01614dbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $1_F$ birim dönüşümünün bileşenleri $1_{F(X)}$ morfizmalarıdır.
 
 ::: definition def:fnt-functor-category (Funktör kategorisi)
 $\mathcal{C}$ küçük, $\mathcal{D}$ yerel olarak küçük olsun. $[\mathcal{C}, \mathcal{D}]$ **funktör kategorisi**nin (functor category) nesneleri $\mathcal{C} \to \mathcal{D}$ funktörleridir, morfizmaları doğal dönüşümlerdir. Bileşke dikey bileşke, birimler birim dönüşümlerdir.
+:::
+
+::: lean def:fnt-functor-category
 :::
 
 Bir kategorinin yasaları bileşen bileşen sağlanır, çünkü $\mathcal{D}$'de sağlanırlar. Büyüklük koşulları her hom-kümesini bir küme yapar. Bir doğal dönüşüm, $\mathcal{C}$'nin nesneler kümesiyle indekslenmiş bir morfizma ailesidir. Bu yüzden $F$'den $G$'ye dönüşümler, $\mathcal{D}(F(X), G(X))$ kümelerinin çarpımının bir alt kümesini oluşturur. @thm:fnt-componentwise-iso gereğince $[\mathcal{C}, \mathcal{D}]$'nin izomorfizmaları doğal izomorfizmalardır.
@@ -37,6 +40,9 @@ $$ K(\alpha_X) \circ \beta_{F(X)} = \beta_{G(X)} \circ H(\alpha_X) . $$
 
 ::: definition def:fnt-horizontal (Yatay bileşke)
 $\alpha \colon F \Rightarrow G$ ve $\beta \colon H \Rightarrow K$ dönüşümlerinin **yatay bileşke**si (horizontal composition), bileşenleri $(\beta \ast \alpha)_X = K(\alpha_X) \circ \beta_{F(X)}$ olan $\beta \ast \alpha \colon H \circ F \Rightarrow K \circ G$ doğal dönüşümüdür.
+:::
+
+::: lean def:fnt-horizontal
 :::
 
 Bu dönüşüm doğaldır: $f \colon X \to Y$ için $\beta \ast \alpha$'nın karesi, $K$ altındaki $\alpha$ karesine ve $F(f)$ üzerindeki $\beta$ karesine ayrılır. İki özel durumun kendi adları vardır. Bir $H$ funktörü ve $\alpha \colon F \Rightarrow G$ için $H\alpha = 1_H \ast \alpha$ kılçıklamasının bileşenleri $H(\alpha_X)$'tir. $\beta \colon H \Rightarrow K$ ve bir $F$ funktörü için $\beta F = \beta \ast 1_F$ kılçıklamasının bileşenleri $\beta_{F(X)}$'tir. Tanım $\beta \ast \alpha = K\alpha \circ \beta F$ der.
@@ -62,6 +68,9 @@ $$ (\delta \circ \gamma) \ast (\beta \circ \alpha) = (\delta \ast \beta) \circ (
 İki taraf da $I \circ F$'den $K \circ H$'ye gider. Bir $X$ nesnesinde sol taraf şudur:
 $$ K(\beta_X \circ \alpha_X) \circ \delta_{F(X)} \circ \gamma_{F(X)} = K(\beta_X) \circ K(\alpha_X) \circ \delta_{F(X)} \circ \gamma_{F(X)} . $$
 Sağ taraf $K(\beta_X) \circ \delta_{G(X)} \circ J(\alpha_X) \circ \gamma_{F(X)}$'tir. $\delta$'nın $\alpha_X$ için doğallık karesi $K(\alpha_X) \circ \delta_{F(X)} = \delta_{G(X)} \circ J(\alpha_X)$ olduğundan iki taraf eşittir.
+:::
+
+::: lean thm:fnt-interchange
 :::
 
 Yasa şunu söyler: funktörlerden ve doğal dönüşümlerden oluşan bir diyagramın parçalarının bileşkesi hangi sırayla alınırsa alınsın, tek bir bileşkesi vardır. Kategoriler, funktörler ve doğal dönüşümler üç düzeyli bir yapı, yani bir 2-kategori oluşturur. Bölüm 13 bu yapıyla Mathlib içinde yeniden karşılaşır.

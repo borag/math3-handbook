@@ -1,7 +1,7 @@
 ---
 title: Bilgisayarla yüzeyler
 source: content/G3-curves-and-surfaces/03-regular-surfaces/07-rsf-numeric.md
-source_hash: "987416ce"
+source_hash: "94a688b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Girdi: bir $\mathbf{x}$ haritası, bir $(u, v)$ noktası, bir $h$ adımı ve bir
 2. $\mathbf{c} = \mathbf{x}_u \times \mathbf{x}_v$ vektörünü ve $a = \lVert \mathbf{c} \rVert$ alan elemanını hesaplayın.
 3. $a \le \epsilon$ ise haritanın $(u, v)$ noktasında bu toleransla regüler olmadığını bildirin. Aksi hâlde $\mathbf{c}/a$ ve $a$ değerlerini döndürün.
 4. Bir dikdörtgeni test etmek için adım 1 ve 2'yi bir nokta ızgarasında çalıştırın ve en küçük $a$ değerini, bu değerin oluştuğu noktayla birlikte döndürün.
+:::
+
+::: lean alg:rsf-surface
 :::
 
 ```go file=examples/G3/surface/surface.go region=normal
@@ -59,6 +62,9 @@ Girdi: bir $\mathbf{x}$ haritası, bir $[u_0, u_1] \times [v_0, v_1]$ dikdörtge
 1. Eşit aralıklı $(n_u + 1)(n_v + 1)$ noktalık ızgara üzerinde $\mathbf{p}_{ij} = \mathbf{x}(u_i, v_j)$ olsun.
 2. Her hücreyi $\mathbf{p}_{ij}\mathbf{p}_{i+1,j}\mathbf{p}_{i+1,j+1}$ ve $\mathbf{p}_{ij}\mathbf{p}_{i+1,j+1}\mathbf{p}_{i,j+1}$ üçgenlerine kesin.
 3. Üçgen alanlarının $\tfrac12 \lVert (\mathbf{b} - \mathbf{a}) \times (\mathbf{c} - \mathbf{a}) \rVert$ toplamını döndürün.
+:::
+
+::: lean alg:rsf-mesh
 :::
 
 ```go file=examples/G3/surface/surface.go region=mesh

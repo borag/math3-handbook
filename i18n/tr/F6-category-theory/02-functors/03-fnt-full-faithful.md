@@ -1,7 +1,7 @@
 ---
 title: Sadık ve tam funktörler
 source: content/F6-category-theory/02-functors/03-fnt-full-faithful.md
-source_hash: "030bcc9f"
+source_hash: "c2196cef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $F \colon \mathcal{C} \to \mathcal{D}$ funktörüne
 3. bu dönüşümlerin her biri birebir örten ise **tam sadık funktör** (fully faithful functor) denir.
 :::
 
+::: lean def:fnt-full-faithful
+:::
+
 Koşullar hom-kümelerinin dönüşümleri üzerindedir ve her seferinde tek bir nesne çiftine bakılır. Sadık bir funktör iki farklı nesneyi tek bir nesneye gönderebilir. Tam bir funktör de nesneleri kaçırabilir. Bu yüzden sadık bir funktörün, $\mathcal{C}$'nin bütün morfizmaları üzerinde birebir olması gerekmez.
 
 ::: example ex:fnt-full-faithful (Sadık ve tam)
@@ -35,6 +38,9 @@ Koşullar hom-kümelerinin dönüşümleri üzerindedir ve her seferinde tek bir
 Bir $\mathcal{C}$ kategorisi ile bir $U \colon \mathcal{C} \to \mathsf{Set}$ sadık funktöründen oluşan ikiliye **somut kategori** (concrete category) denir.
 :::
 
+::: lean def:fnt-concrete
+:::
+
 Somut bir kategoride $X$'ten $Y$'ye giden morfizmalar, $U$ aracılığıyla, $U(X)$'ten $U(Y)$'ye giden dönüşümlerin bir kısmıdır. Bu, Bölüm 1'deki “yapılı kümeler” ifadesini kesinleştirir (@ex:cat-concrete). @exr:cat-freyd-outline alıştırmasının madde 2'sindeki yapıya göre her küçük kategori somuttur. Freyd, noktalı uzayların homotopi kategorisinin somut olmadığını ispatlamıştır [@freyd1970].
 
 ## Matrisler ve vektör uzayları
@@ -47,6 +53,9 @@ $n$'yi $K^n$'ye, $m \times n$ boyutlu bir $A$ matrisini de $K^n$'den $K^m$'ye gi
 
 ::: proof
 Birim matris birim dönüşümü verir ve $(BA)x = B(Ax)$ olur, bu yüzden kural bir funktördür. Bir $T \colon K^n \to K^m$ doğrusal dönüşümü, tek bir $A$ matrisi için $x \mapsto Ax$ biçimindedir: sütunları $T(e_1), \dots, T(e_n)$ olan matris (A1, @thm:matrix-of-map; ispatı her $K$ cismi üzerinde geçerlidir). Böylece hom-kümelerinin her dönüşümü birebir örtendir.
+:::
+
+::: lean prop:fnt-mat-vect
 :::
 
 Bu funktör kategorilerin bir izomorfizması değildir. Derecesi $n$'den küçük polinomlar gibi, boyutu $n$ olup $K^n$ olmayan bir uzay hiçbir nesnenin görüntüsü değildir. Ama sonlu boyutlu her uzay bir görüntüye izomorftur ve Bölüm 3 bunun $\mathrm{Mat}_K$ ile sonlu boyutlu uzayları denk yapmaya yettiğini gösterir.

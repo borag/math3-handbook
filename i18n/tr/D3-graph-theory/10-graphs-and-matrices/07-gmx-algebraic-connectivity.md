@@ -1,7 +1,7 @@
 ---
 title: Cebirsel bağlantılılık
 source: content/D3-graph-theory/10-graphs-and-matrices/07-gmx-algebraic-connectivity.md
-source_hash: "3104cc0a"
+source_hash: "e363d5c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mu_1$ Laplace özdeğeri her zaman 0'dır ve ancak ve ancak $G$ bağlantılı 
 
 ::: definition def:gmx-algebraic-connectivity (Cebirsel bağlantılılık)
 $G$ çizgesinin **cebirsel bağlantılılık** (algebraic connectivity) değeri, en küçük ikinci Laplace özdeğeri olan $\mu_2$'dir. $G$'nin bir **Fiedler vektörü** (Fiedler vector), $L$'nin $\mu_2$ için özvektörüdür.
+:::
+
+::: lean def:gmx-algebraic-connectivity
 :::
 
 @thm:laplacian-components gereğince, $L$'nin 0 özdeğerinin katlılığı $G$'nin bileşen sayısıdır. Yani ancak ve ancak $G$ bağlantılı ise $\mu_2 > 0$ olur. $\mathbf{1}$ vektörü $\mu_1 = 0$ için bir özvektördür, bu yüzden $\mathbf{1}/\sqrt n$ vektörünü $L$'nin özvektörlerinden oluşan bir ortonormal tabanın ilk vektörü olarak alabiliriz. Diğerleri, $\mathbf{1}$'e ortogonal vektörlerin uzayını gerer. @eq:gmx-rayleigh-sum içindeki gibi, özdeğerlerin sırası ters çevrilerek şunu elde ederiz:

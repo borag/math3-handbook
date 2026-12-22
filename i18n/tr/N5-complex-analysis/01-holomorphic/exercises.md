@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/01-holomorphic/exercises.md
-source_hash: "1a032edb"
+source_hash: "ac04a0b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Mathlib'de bir $z$ karmaşık sayısının @def:hol-modulus tanımındaki modül
 3. @exr:hol-parallelogram alıştırmasındaki paralelkenar kuralı.
 
 Mathlib lemmalarını `exact?` ile ya da belgelerde bulun.
+:::
+
+::: lean exr:hol-lean
 :::
 
 ::: exercise exr:hol-cr-polar {level=3}

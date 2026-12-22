@@ -1,7 +1,7 @@
 ---
 title: Plateau problemi
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/06-msf-plateau.md
-source_hash: "2b3c1515"
+source_hash: "a414f509"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Plateau bu türden birçok deney yaptı ve 1873'te yayımladı [@plateau1873]. O
 
 ::: definition def:msf-plateau-problem (Plateau problemi)
 $\mathbb{R}^3$ içinde verilen basit bir kapalı $\Gamma$ eğrisi için sınırı $\Gamma$ olan ve daire tipinde bir minimal yüzey arayan probleme **Plateau problemi** (Plateau's problem) denir.
+:::
+
+::: lean def:msf-plateau-problem
 :::
 
 Bir düzlemdeki eğri için cevap, eğrinin içinde kalan düzlem bölgesidir. Uzay eğrileri için genel bir formül bilinmiyor. Douglas ve Radó problemi 1930 ve 1931'de şu biçimde çözdü [@douglas1931; @rado1930].
@@ -38,6 +41,9 @@ Girdi: yarıçapı $1$ olan iki halkanın yarı uzaklığı $c > 0$.
 1. $t\tanh t = 1$ denkleminin $[0.5, 2]$ içindeki $t^*$ kökünü ikiye bölme yöntemiyle bulun ve $c^* = t^*/\cosh t^*$ alın.
 2. $c > c^*$ ise halkaları birleştiren bir katenoit olmadığını bildirin.
 3. Değilse @eq:msf-rings denkleminin $t_1 \le t^* \le t_2$ köklerini $[0, t^*]$ ve $[t^*, 50]$ aralıklarında ikiye bölme yöntemiyle bulun ve $a_1 = c/t_1$ ile $a_2 = c/t_2$ değerlerini döndürün.
+:::
+
+::: lean alg:msf-catenoid
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=catenoid
@@ -119,6 +125,9 @@ Girdi: $d$ adımlı $(n + 1) \times (n + 1)$ noktalık bir ızgaranın sınırı
 1. Her taramada iç noktaları sırayla dolaşın ve $h_{ij}$ değerini komşuların güncel değerleriyle @eq:msf-relax denkleminin sağ tarafı ile değiştirin.
 2. Taramada bir değerin en büyük değişimini kaydedin.
 3. Izgarayı ve değişimlerin listesini döndürün.
+:::
+
+::: lean alg:msf-relax
 :::
 
 ```go file=examples/G3/minimal/minimal.go region=relax

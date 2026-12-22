@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G3-curves-and-surfaces/03-regular-surfaces/exercises.md
-source_hash: "7a89e169"
+source_hash: "c1fa7e05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ example (u v : ℝ) :
 ```
 
 $t$ sabitken elde edilen doğru, @prop:rsf-hyperboloid-ruled içindeki ana doğrulardan hangisidir?
+:::
+
+::: lean exr:rsf-lean
 :::
 
 ::: exercise exr:rsf-two-orientations {level=3}

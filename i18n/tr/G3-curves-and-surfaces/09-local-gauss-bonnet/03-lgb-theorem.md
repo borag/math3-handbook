@@ -1,7 +1,7 @@
 ---
 title: Yerel Gauss-Bonnet teoremi
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/03-lgb-theorem.md
-source_hash: "22f0e063"
+source_hash: "b73ebf52"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $\mathbf{x}(0, 0) = (0, 0, 1)$ noktasında harita normali $(0, 0, 1)$'dir, yani 
 @eq:lgb-isothermal eşitliğinden önceki açıklamaya göre $a\,du + b\,dv = -(\log\lambda)_v\,du + (\log\lambda)_u\,dv$ olur. Birim çember üzerinde, $u = \cos t$, $v = \sin t$ ile bu, $\log\lambda$'nın dışa doğru yarıçap boyunca türevinin $dt$ ile çarpımıdır. $\log\lambda = \log 2 - \log(1 + r^2)$ olduğundan bu türev $r = 1$ için $-2r/(1 + r^2) = -1$'dir. Böylece $\oint a\,du + b\,dv = -2\pi$.
 
 @eq:lgb-kappa-g gereğince $\kappa_g$'nin integrali $2\pi - 2\pi = 0$'dır. Ekvator bir büyük çemberdir, dolayısıyla jeodeziktir. Gerçekten de $z = 0$ düzlemine göre simetri $R$'yi alt yarıya götürür ve ekvatoru korur, bu yüzden her noktada $\kappa_g = 0$'dır. Birim kürede $K = 1$'dir ve $\iint_R K\,dA$, yarım kürenin alanı olan $2\pi$'dir.
+:::
+
+::: lean prop:lgb-hemisphere
 :::
 
 Aynı hesap her $z \ge \sin v_0$ kalotu için de işler. Sınırının jeodezik eğriliği @ex:lgb-latitude içindeki sabit $\tan v_0$, uzunluğu $2\pi\cos v_0$'dır. Böylece $\oint \kappa_g\,ds = 2\pi\sin v_0$ olur ve kalotun alanı $2\pi(1 - \sin v_0)$'dır. Toplam $2\pi$'dir. @exr:lgb-latitude-region alıştırması ayrıntıları istiyor. @fig:lgb-opening içindeki resim üç köşeli bir bölgeyi gösteriyor ve bir sonraki kısım bu tür bölgeleri ele alır.

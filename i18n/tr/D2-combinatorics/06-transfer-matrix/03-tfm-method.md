@@ -1,7 +1,7 @@
 ---
 title: Transfer matrisi yöntemi
 source: content/D2-combinatorics/06-transfer-matrix/03-tfm-method.md
-source_hash: "75dc3667"
+source_hash: "f10db5c6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Ayrıtların bir yönü ve bir ağırlığı olmasına izin veriyoruz. Ağırlı
 Durumları $1, \dots, m$ olan ağırlıklı yönlü bir çizgenin **transfer matrisi** (transfer matrix), $a_{ij}$ elemanı $i$'den $j$'ye giden ayrıtların ağırlıklarının toplamı olan $m \times m$ boyutlu $A$ matrisidir.
 :::
 
+::: lean def:tfm-transfer-matrix
+:::
+
 Her ağırlık 1 olduğunda $a_{ij}$, $i$'den $j$'ye giden ayrıtların sayısıdır. A1'deki bir çizge için her ayrıt, her yöne bir tane olmak üzere iki yönlü ayrıttır ve transfer matrisi komşuluk matrisidir.
 
 ::: theorem thm:tfm-transfer (Transfer matrisi teoremi)
@@ -26,6 +29,9 @@ ve başlangıcı işaretlenmiş, uzunluğu $n \ge 1$ olan kapalı yürüyüşler
 
 ::: proof
 İlk iddia, @thm:walks gibi, $n$ üzerinden tümevarımla ispatlanır. $i$'den $j$'ye giden uzunluğu $n + 1$ olan bir yürüyüş, $i$'den bir $l$'ye giden uzunluğu $n$ olan bir yürüyüş ile $l$'den $j$'ye giden bir ayrıttan oluşur. Ağırlığı, bunların ağırlıklarının çarpımıdır. Sabit bir $l$ için bu ağırlıkların toplamı, dağılma özelliğine göre $W_{il}(n) \, a_{lj}$ olur. Bu yüzden $W_{ij}(n + 1) = \sum_l W_{il}(n) a_{lj}$ olur ve bu, $A^n A$ matrisinin $(i, j)$ elemanıdır. Geri kalanı @prop:tfm-cramer-entries ve @thm:tfm-cycle-trace ile gelir.
+:::
+
+::: lean thm:tfm-transfer
 :::
 
 Bir nesne kümesini üç adımda sayan yönteme **transfer matrisi yöntemi** (transfer matrix method) denir. Önce durumları seçin: boyutu $n$ olan her nesne durum çizgesinde uzunluğu $n$ olan bir yürüyüş olsun ve her yürüyüş bir nesne olsun. Sonra, başka bir parametreyi kaydeden bir ağırlıkla transfer matrisini yazın. Son olarak üreteç fonksiyonu @thm:tfm-transfer ile okuyun. Nesneler çoğu zaman bir $S$ durum kümesinde başlayıp bir $T$ kümesinde biten yürüyüşlerdir. O zaman üreteç fonksiyon, $(I - xA)^{-1}$ matrisinin $i \in S$ ve $j \in T$ olan $(i, j)$ elemanlarının toplamıdır. Bu, $\mathbf{u}^{\mathsf T} (I - xA)^{-1} \mathbf{v}$ ifadesidir. Burada sıfır ve birlerden oluşan $\mathbf{u}$ ve $\mathbf{v}$ vektörleri $S$ ve $T$'yi işaretler.

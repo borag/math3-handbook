@@ -1,7 +1,7 @@
 ---
 title: Asli eğrilikler
 source: content/G3-curves-and-surfaces/05-gauss-map/04-gmap-principal.md
-source_hash: "b4e4169e"
+source_hash: "ecb88886"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $T_{\mathbf{p}}S$ için bir ortonormal taban seçin. @thm:gmap-self-adjoint gere
 
 ::: definition def:gmap-principal-curvatures (Asli eğrilikler ve asli doğrultular)
 $W_{\mathbf{p}}$ şekil operatörünün $k_1 \ge k_2$ özdeğerlerine $S$ yüzeyinin $\mathbf{p}$ noktasındaki **asli eğrilik** (principal curvature) denir. $W_{\mathbf{p}}$ operatörünün bir birim özvektörüne $S$ yüzeyinin $\mathbf{p}$ noktasındaki **asli doğrultu** (principal direction) denir.
+:::
+
+::: lean def:gmap-principal-curvatures
 :::
 
 Asli eğrilikler yönlendirmeyle birlikte işaret değiştirir ve bu durumda $k_1$ ile $k_2$ adlarını değiş tokuş eder. $k_1 > k_2$ ise işaret farkıyla iki asli doğrultu vardır: $\pm\mathbf{e}_1$ ve $\pm\mathbf{e}_2$. Bu doğrultular ortogonaldir. $k_1 = k_2$ ise $T_{\mathbf{p}}S$ uzayının her birim vektörü bir asli doğrultudur.
@@ -32,6 +35,9 @@ $$ k_n(\theta) = II_{\mathbf{p}}(\mathbf{T}) = k_1 \cos^2\theta + k_2 \sin^2\the
 $W\mathbf{T} = k_1\cos\theta\,\mathbf{e}_1 + k_2\sin\theta\,\mathbf{e}_2$ olduğundan $\langle W\mathbf{T}, \mathbf{T} \rangle = k_1\cos^2\theta + k_2\sin^2\theta$ bulunur. Bu ifade $k_2 + (k_1 - k_2)\cos^2\theta$ biçimindedir, $k_2$ ile $k_1$ arasında kalır ve her iki değeri de alır.
 :::
 
+::: lean thm:gmap-euler
+:::
+
 Son ifade, öz-eşlenik $W_{\mathbf{p}}$ dönüşümü için [[rayleigh-quotient|Rayleigh]] teoremidir de (@thm:rayleigh). $\cos^2\theta = (1 + \cos 2\theta)/2$ yazılırsa formül şu olur:
 $$ k_n(\theta) = \frac{k_1 + k_2}{2} + \frac{k_1 - k_2}{2} \cos 2\theta . $$
 Yani normal eğrilik, $(k_1 + k_2)/2$ ortalama değeri çevresinde, genliği $(k_1 - k_2)/2$ olan ve periyodu $\pi$ olan bir dalgadır. $\theta$ ve $\theta + \pi/2$ gibi iki ortogonal doğrultunun normal eğrilikleri toplamı $k_1 + k_2$ eder. Bütün doğrultular üzerinden $k_n$ değerinin ortalaması $(k_1 + k_2)/2$ olur. @fig:gmap-euler içindeki resim dalgayı iki nokta için çizer.
@@ -46,6 +52,9 @@ Euler bu formülü 1767'de, Berlin Akademisi'nin 1760 yılı bildirilerinde yay�
 
 ::: definition def:gmap-umbilical (Göbek noktası)
 $S$ yüzeyinin bir $\mathbf{p}$ noktası, $k_1 = k_2$ olduğunda bir **göbek noktası** (umbilical point) olur. O zaman $k = k_1 = k_2$ olmak üzere $W_{\mathbf{p}} = k\,\mathrm{id}$ olur ve $\mathbf{p}$ noktasındaki bütün normal kesitlerin eğriliği $\lvert k \rvert$ olur.
+:::
+
+::: lean def:gmap-umbilical
 :::
 
 Bir düzlemin bütün noktaları $k = 0$ ile göbek noktasıdır. $r$ yarıçaplı bir kürenin bütün noktaları $k = \pm 1/r$ ile göbek noktasıdır. Silindirin göbek noktası yoktur. Üç ekseni farklı bir elipsoidin tam dört göbek noktası vardır (@exr:gmap-ellipsoid-umbilics); bir sonraki kısımda @fig:gmap-lines-curvature içindeki resim onları gösterir. Göbek noktasından başka noktası olmayan bağlantılı yüzeyler yalnızca düzlem ve küredir.

@@ -1,7 +1,7 @@
 ---
 title: Tutte matrisi
 source: content/D3-graph-theory/10-graphs-and-matrices/04-gmx-tutte-matrix.md
-source_hash: "58b09487"
+source_hash: "7fdf420d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 2, en büyük eşlemeleri çiçek algoritmasıyla buldu. Bir determinant
 
 ::: definition def:gmx-tutte-matrix (Tutte matrisi)
 $G$, köşeleri $1, \dots, n$ olan bir çizge olsun ve $i < j$ olan her $ij$ ayrıtı için bir $x_{ij}$ değişkeni alın. $i < j$ olan her $ij$ ayrıtı için $(i, j)$ konumunda $x_{ij}$, $(j, i)$ konumunda $-x_{ij}$, diğer her konumda $0$ bulunan $n \times n$ $T(G)$ matrisine **Tutte matrisi** (Tutte matrix) denir.
+:::
+
+::: lean def:gmx-tutte-matrix
 :::
 
 Matris çarpık simetriktir: $T^{\mathsf T} = -T$. Determinantı, $x_{ij}$ değişkenlerinde tam sayı katsayılı bir polinomdur. @exr:gmat-tutte-matrix, Tutte'un aşağıdaki teoremini istemişti [@tutte1947]. Onu burada ispatlıyoruz.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/09-conformal/exercises.md
-source_hash: "6a916b4f"
+source_hash: "44b059c3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -135,4 +135,7 @@ Mathlib, Schwarz lemmasını `Complex.norm_le_norm_of_mapsTo_ball` ile ifade ede
 1. @thm:conf-schwarz-lemma teoremini $R = 1$ için Lean'de ifade edin ve bu lemmayla ispatlayın.
 2. $f$'nin açık diski kapalı diske götürmesi neden yeterlidir?
 3. `Complex.norm_deriv_le_one_of_mapsTo_ball` ile $|f'(0)| \le 1$ önermesini ifade edin ve ispatlayın.
+:::
+
+::: lean exr:conf-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: Turán teoremi
 source: content/D3-graph-theory/08-turan/02-tur-turan.md
-source_hash: "25140718"
+source_hash: "3d0d17a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Mantel'in ekstremal çizgesi iki parçalıdır. $K_{r+1}$'den kaçınmak için $
 Köşe kümesi, farklı parçalardaki her iki köşe komşu olacak biçimde parça adı verilen bağımsız kümelere bölünebilen bir çizgeye **tam çok parçalı çizge** (complete multipartite graph) denir. $r$ parçası varsa buna [tam $r$ parçalı çizge]{.idx} denir. Parça büyüklükleri $n_1, \dots, n_r$ ise çizgeyi $K_{n_1, \dots, n_r}$ ile yazarız.
 :::
 
+::: lean def:tur-complete-multipartite
+:::
+
 ::: definition def:tur-turan-graph (Turán çizgesi)
 $n \ge 0$ ve $r \ge 1$ olsun. Parça büyüklükleri en çok 1 farklı olan, $n$ köşeli tam $r$ parçalı çizgeye **Turán çizgesi** (Turán graph) denir ve $T_r(n)$ ile gösterilir. Ayrıt sayısı $t_r(n)$'dir.
+:::
+
+::: lean def:tur-turan-graph
 :::
 
 $n = qr + s$ yazın, burada $0 \le s < r$. O zaman $T_r(n)$'nin büyüklüğü $q + 1$ olan $s$ parçası ve büyüklüğü $q$ olan $r - s$ parçası vardır. $n < r$ ise bazı parçalar boştur ve $T_r(n) = K_n$ olur. @fig:tur-turan-graph on köşeli üç Turán çizgesini gösteriyor. $T_2(n)$ çizgesi, Mantel'in $K_{\lfloor n/2 \rfloor, \lceil n/2 \rceil}$ çizgesidir.
@@ -38,10 +44,16 @@ $n = qr + s$ yazın, burada $0 \le s < r$. O zaman $T_r(n)$'nin büyüklüğü $
 3. İki parçanın büyüklükleri $a \ge b + 2$ olsun. Büyüklüğü $a$ olan parçadan bir köşeyi büyüklüğü $b$ olan parçaya taşıyın. Köşe $b$ komşu kaybeder ve $a - 1$ komşu kazanır. Böylece ayrıt sayısı $a - 1 - b \ge 1$ kadar artar. Demek ki en çok ayrıta sahip tam $r$ parçalı bir çizgenin parça büyüklükleri en çok 1 farklıdır. Bu büyüklükleri $n$ ve $r$ belirler, dolayısıyla çizge $T_r(n)$'dir.
 :::
 
+::: lean prop:tur-edge-count
+:::
+
 ## Turán teoremi
 
 ::: theorem thm:tur-turan (Turán teoremi)
 $r \ge 1$ olsun. $K_{r+1}$ içermeyen $n$ köşeli bir çizgenin en çok $t_r(n)$ ayrıtı vardır. Yani $\operatorname{ex}(n, K_{r+1}) = t_r(n) \le \left(1 - \frac{1}{r}\right) \frac{n^2}{2}$ olur.
+:::
+
+::: lean thm:tur-turan
 :::
 
 $r = 2$ için bu, Mantel teoremidir, çünkü $t_2(n) = \lfloor n^2/4 \rfloor$.
@@ -62,6 +74,9 @@ $$ e(G) \le \binom{r}{2} + (n - r)(r - 1) + t_r(n - r) . $$
 $u$ ve $v$, bir $G$ çizgesinin komşu olmayan iki köşesi olsun. $u$'nun $v$'ye **Zykov simetrileştirmesi** (Zykov symmetrization), $u$'daki bütün ayrıtları kaldırır ve $u$'yu $v$'nin her komşusuna bağlar. Böylece $u$ ve $v$'nin komşuları aynı olur.
 :::
 
+::: lean def:tur-symmetrization
+:::
+
 @fig:tur-symmetrization bir adımı gösteriyor. İki olgu bu adımı yararlı kılar. Birincisi, $u$ $v$'nin komşusu olmadığı için adım ayrıt sayısını $\deg v - \deg u$ kadar değiştirir. İkincisi, yeni bir klik oluşturmaz. Yeni çizgenin $u$'yu içeren bir kliği $v$'yi içermez, çünkü $u$ ve $v$ komşu değildir. $u$ yerine $v$ koyarsak $G$'de aynı büyüklükte bir klik elde ederiz.
 
 ::: figure fig:tur-symmetrization {fig=d3-tur-symmetrization width=0.75}
@@ -80,6 +95,9 @@ $$ (\deg y - \deg x) + (\deg y - \deg z + 1) \ge 1 , $$
 bu da yine bir çelişkidir.
 
 Demek ki bağıntının sınıfları bağımsız kümelerdir ve farklı sınıflardaki her iki köşe komşudur: $G$ tam çok parçalıdır. $K_{r+1}$ içermediği için en çok $r$ parçası vardır. @prop:tur-edge-count gereğince bu çizge $T_r(n)$'dir. Bu, Turán teoremini yeniden ispatlar ve $K_{r+1}$ içermeyen, $t_r(n)$ ayrıtlı her çizgenin $T_r(n)$ olduğunu gösterir.
+:::
+
+::: lean thm:tur-turan-unique
 :::
 
 Adımları $K_{r+1}$ içermeyen herhangi bir çizge üzerinde uygularsak ispat bir algoritma olur. Her adım en az bir ayrıt eklediği için döngü en çok $\binom{n}{2}$ adımdan sonra durur.

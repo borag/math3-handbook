@@ -1,7 +1,7 @@
 ---
 title: Yerel görünüm ve açık dönüşüm teoremi
 source: content/N5-complex-analysis/07-argument-principle/04-argp-open-mapping.md
-source_hash: "e8bf6f19"
+source_hash: "147e7787"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $U$ bir bölge, $f$ de $U$ üzerinde holomorf ve sabit olmayan bir fonksiyon ols
 $a \in V$ olsun. $f - f(a)$, $a$ çevresindeki bir disk üzerinde $0$ olsaydı, @thm:cif-identity gereğince $f$, $U$ üzerinde sabit olurdu. Bu yüzden $f - f(a)$ fonksiyonunun $a$'da mertebesi sonlu bir $m \ge 1$ olan sıfırı vardır. @thm:argp-local-form teoreminden $\varepsilon$ ve $\delta$ değerlerini alın; $\varepsilon$ öyle küçük olsun ki $D(a, \varepsilon) \subseteq V$ olsun. $D(f(a), \delta)$ içindeki her $w$'nin $D(a, \varepsilon)$ içinde bir ters görüntüsü vardır, dolayısıyla $D(f(a), \delta) \subseteq f(V)$ olur.
 :::
 
+::: lean thm:argp-open-mapping
+:::
+
 @thm:argp-open-mapping teoremine **holomorf fonksiyonlar için açık dönüşüm teoremi** (open mapping theorem for holomorphic functions) deriz. @fig:argp-open, ispatın verdiği görüntü diskini gösteriyor.
 
 ::: figure fig:argp-open {fig=n5-argp-open width=1}
@@ -51,6 +54,9 @@ Teorem, maksimum modül ilkesini yeniden verir (@thm:cif-maximum-modulus). $|f|$
 
 ::: definition def:argp-univalent (Yalınkat fonksiyon)
 Bir $U$ açık kümesi üzerinde **yalınkat fonksiyon** (univalent function), birebir olan holomorf bir $f \colon U \to \mathbb{C}$ fonksiyonudur.
+:::
+
+::: lean def:argp-univalent
 :::
 
 ::: proposition prop:argp-univalent-derivative (Yalınkat bir fonksiyonun türevi)

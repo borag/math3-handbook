@@ -1,7 +1,7 @@
 ---
 title: Alan
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/03-ffm-area.md
-source_hash: "62a45248"
+source_hash: "fa8c13ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Bir simit üzerinde, parametrelerin bir $Q$ dikdörtgeninin görüntüsü olan $
 ::: definition def:ffm-area (Bir bölgenin alanı)
 $\mathbf{x} \colon U \to S$ bir harita olsun ve $Q \subseteq U$, üzerinde çift katlı integrallerin tanımlı olduğu kapalı ve sınırlı bir bölge olsun. $R = \mathbf{x}(Q)$ bölgesinin alanı şudur:
 $$ A(R) = \iint_Q \sqrt{EG - F^2} \, du \, dv . $$ {#eq:ffm-area}
+:::
+
+::: lean def:ffm-area
 :::
 
 ::: theorem thm:ffm-area-invariant (Alan haritaya bağlı değildir)

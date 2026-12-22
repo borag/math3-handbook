@@ -1,7 +1,7 @@
 ---
 title: Hankel determinantları
 source: content/D2-combinatorics/02-lgv/05-lgv-hankel.md
-source_hash: "cc448537"
+source_hash: "7f42d6bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:lgv-hankel-determinant (Hankel determinantı)
 $\mu_0, \mu_1, \mu_2, \dots$ bir sayı dizisi olsun ve $n \ge 1$, $s \ge 0$ olsun. $n$ mertebeli ve $s$ kaydırmalı Hankel matrisi, $n \times n$ boyutlu $(\mu_{i+j+s})_{i,j=0}^{n-1}$ matrisidir. Bu matrisin determinantına dizinin bir **Hankel determinantı** (Hankel determinant) denir. Kaydırma 0 olduğunda $H_n = \det(\mu_{i+j})_{i,j=0}^{n-1}$ yazarız.
+:::
+
+::: lean def:lgv-hankel-determinant
 :::
 
 Burada satırları ve sütunları 0'dan başlayarak numaralandırıyoruz, böylece köşedeki eleman $\mu_0$ olur. $1, 1, 2, 5, 14, 42, \dots$ Catalan sayıları için kaydırması 0 olan ilk üç Hankel determinantı şöyledir:
@@ -32,6 +35,9 @@ $$ \det(C_{i+j})_{i,j=0}^{n-1} = 1 \qquad \text{ve} \qquad \det(C_{i+j+1})_{i,j=
 Yollar kesişmez, bu yüzden $y_0, \dots, y_{n-1}$ olan $n$ yükseklik, $\{0, 2, \dots, 2n - 2\}$ kümesinden alınmış farklı çift sayılardır. Böyle $n$ sayı vardır, bu yüzden her biri bir kez görülür. $2n - 2$ yüksekliğine yalnızca $\min(i, \sigma(i)) = n - 1$ olan bir yol ulaşabilir, dolayısıyla $\sigma(n - 1) = n - 1$ ve $y_{n-1} = 2n - 2$ olur. Sonra $2n - 4$ yüksekliği için $i \ne n - 1$ olmak üzere $\min(i, \sigma(i)) \ge n - 2$ gerekir, dolayısıyla $\sigma(n - 2) = n - 2$ ve $y_{n-2} = 2n - 4$ olur. Bu biçimde aşağı inildiğinde $\sigma = \mathrm{id}$ ve her $i$ için $y_i = 2i$ bulunur.
 
 $(-2i, 0)$ noktasından $(0, 2i)$ noktasına $2i$ adımda giden bir yol yalnızca $U$ adımlarını, $(0, 2i)$ noktasından $(2i, 0)$ noktasına giden bir yol yalnızca $D$ adımlarını kullanmak zorundadır. Demek ki $P_i$, $U^{2i} D^{2i}$ çadırıdır. Çadırlar kesişmez, çünkü $P_i$, apsisi $x$ olan düşey doğru üzerinde $2i - \lvert x \rvert$ yüksekliğindedir. Böylece işareti $+1$ ve ağırlığı 1 olan tek bir kesişmeyen aile vardır ve determinant 1'dir.
+:::
+
+::: lean thm:lgv-catalan-hankel
 :::
 
 @fig:lgv-hankel-dyck içindeki resim, $n = 4$ için çadırlardan oluşan aileyi gösteriyor. Buradaki adımlar E ve N adımları değildir, bu yüzden @lem:lgv-crossing uygulanamaz. Onun yerini $x = 0$ doğrusu üzerindeki yüksekliklerin sayımı alır: $\sigma = \mathrm{id}$ sonucunu ve aileyi tek bir akıl yürütmede verir.

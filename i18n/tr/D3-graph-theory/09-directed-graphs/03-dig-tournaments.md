@@ -1,7 +1,7 @@
 ---
 title: Turnuvalar ve Hamilton yolları
 source: content/D3-graph-theory/09-directed-graphs/03-dig-tournaments.md
-source_hash: "d892e462"
+source_hash: "e1afc820"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Lig usulü bir turnuva, herhangi iki köşe arasında tek bir yay bulunan bir y�
 $K_n$ tam çizgesinin bir yönlendirmesine **turnuva** (tournament) denir. Bir $v$ köşesinin [puan]{.idx}ı $s(v)$, onun çıkış derecesidir, yani $v$'nin yendiği köşelerin sayısıdır.
 :::
 
+::: lean def:dig-tournament
+:::
+
 $n$ köşeli bir turnuvada $\binom{n}{2}$ yay vardır, bu yüzden @prop:dig-degree-sum gereğince puanların toplamı $\binom{n}{2}$ eder. $n$ elemanlı sabit bir köşe kümesi üzerinde, her galip seçimi için bir tane olmak üzere $2^{\binom{n}{2}}$ turnuva vardır.
 
 ## Geçişli turnuvalar
 
 ::: definition def:dig-transitive-tournament (Geçişli turnuva)
 $u \to v$ ve $v \to w$ olduğunda $u \to w$ olan bir turnuvaya **geçişli turnuva** (transitive tournament) denir. Burada $u \to v$, $uv$'nin bir yay olduğu anlamına gelir.
+:::
+
+::: lean def:dig-transitive-tournament
 :::
 
 Bir $v_1, \dots, v_n$ doğrusal sıralaması bir geçişli turnuva verir: $i < j$ iken $v_i \to v_j$. Aşağıdaki önerme, her geçişli turnuvanın bu yolla ortaya çıktığını söyler.

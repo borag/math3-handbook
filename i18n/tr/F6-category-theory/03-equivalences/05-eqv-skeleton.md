@@ -1,7 +1,7 @@
 ---
 title: İskeletler
 source: content/F6-category-theory/03-equivalences/05-eqv-skeleton.md
-source_hash: "f24dddb5"
+source_hash: "0726c2dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:eqv-skeleton (İskeletsel kategori, iskelet)
 Herhangi iki izomorf nesnesi eşit olan bir kategoriye **iskeletsel kategori** (skeletal category) denir. Bir $\mathcal{C}$ kategorisinin **iskelet**i (skeleton), $\mathcal{C}$'nin iskeletsel olan ve $\mathcal{C}$'nin her nesnesine izomorf bir nesne içeren bir tam alt kategorisi $\mathcal{S}$'dir.
+:::
+
+::: lean def:eqv-skeleton
 :::
 
 Yani bir iskelet, $\mathcal{C}$'nin izomorf nesnelerinin her sınıfından tek bir nesne içerir ve $\mathcal{C}$'nin bu nesneler arasındaki bütün morfizmalarını içerir.
@@ -35,6 +38,9 @@ Nesnelerin izomorfluğu, @prop:cat-iso-compose gereğince bir denklik bağıntı
 $\mathcal{S}$ herhangi bir iskelet olsun. $\mathcal{S}$ bir tam alt kategori olduğundan, $I$ içerme funktörü tam sadıktır ve $\mathcal{C}$'nin her nesnesi $\mathcal{S}$'nin bir nesnesine izomorftur. @thm:eqv-criterion gereğince $I$ bir denkliktir.
 
 $\mathcal{S}'$, içerme funktörü $I'$ olan ikinci bir iskelet olsun. @prop:eqv-inverse ve @prop:eqv-compose gereğince, $I$ ile $I'$'nün bir ters denkliğinin bileşkesi olan bir $F \colon \mathcal{S} \to \mathcal{S}'$ denkliği vardır. @thm:eqv-criterion gereğince $F$ tam sadıktır ve $\mathcal{S}'$'nün her nesnesi bir $F(X)$'e izomorftur. $\mathcal{S}'$ iskeletsel olduğundan bu nesne $F(X)$'e eşittir. Yani $F$ nesneler üzerinde örtendir. $F(X) = F(X')$ ise @lem:eqv-reflect gereğince $X \cong X'$ olur. $\mathcal{S}$ iskeletsel olduğundan $X = X'$ bulunur. Yani $F$ nesneler üzerinde birebir örtendir ve @prop:eqv-iso-bijective gereğince bir izomorfizmadır.
+:::
+
+::: lean thm:eqv-skeleton
 :::
 
 Aynı sav genel bir olguyu ispatlar: iki iskeletsel kategori arasındaki bir denklik bir izomorfizmadır. O zaman @exr:eqv-skeletons-iso, iki kategorinin ancak ve ancak iskeletleri izomorf olduğunda denk olduğunu gösterir. Yani denklik farkıyla bir kategori bir iskeletiyle belirlenir ve bir iskelet de izomorfizma farkıyla belirlenir. @fig:eqv-skeleton sonlu kümelerin bir iskeletini gösteriyor.

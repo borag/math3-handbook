@@ -1,7 +1,7 @@
 ---
 title: Uzunluklar ve açılar
 source: content/G3-curves-and-surfaces/04-first-fundamental-form/02-ffm-lengths-angles.md
-source_hash: "52484ab4"
+source_hash: "6765f661"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\boldsymbol{\alpha}(t) = \mathbf{x}(u(t), v(t))$, $a \le t \le b$, bir haritan�
 $\boldsymbol{\alpha}$ eğrisinin $S$ üzerindeki uzunluğu, onun $\mathbb{R}^3$ içindeki [[arc-length|yay uzunluğu]]dur:
 $$ L(\boldsymbol{\alpha}) = \int_a^b \lVert \boldsymbol{\alpha}'(t) \rVert \, dt = \int_a^b \sqrt{E\,u'^2 + 2F\,u'v' + G\,v'^2} \, dt , $$ {#eq:ffm-length}
 burada $E$, $F$, $G$ değerleri $(u(t), v(t))$ noktasında alınır.
+:::
+
+::: lean def:ffm-length
 :::
 
 İlk integral bir haritadan söz etmez, bu yüzden ikinci integral eğriyi içeren her haritada aynı sayıyı verir. Bir haritanın görüntüsünden çıkan eğri parçalara bölünür ve parçaların uzunlukları toplanır. Kürenin $\theta = \theta_0$ meridyeninin $\varphi_0$ enleminden $\varphi_1$ enlemine kadar olan parçası için @eq:ffm-sphere şunu verir: $\int_{\varphi_0}^{\varphi_1} \sqrt{G}\,d\varphi = \varphi_1 - \varphi_0$. $\varphi = \varphi_0$ paraleli için uzunluk, boylam değişiminin $\cos\varphi_0$ katıdır.
@@ -66,6 +69,9 @@ Girdi: bir $\mathbf{x}$ haritası, $[a, b]$ üzerinde bir $t \mapsto (u(t), v(t)
 1. Bir $(u, v)$ noktasında, @alg:rsf-surface içindeki gibi merkezi farklarla $\mathbf{x}_u$ ve $\mathbf{x}_v$ vektörlerini hesaplayın ve $E = \mathbf{x}_u \cdot \mathbf{x}_u$, $F = \mathbf{x}_u \cdot \mathbf{x}_v$, $G = \mathbf{x}_v \cdot \mathbf{x}_v$ değerlerini döndürün.
 2. $[a, b]$ aralığının $n$ eşit adımının $t_i$ orta noktaları için merkezi farklarla $u'(t_i)$, $v'(t_i)$ değerlerini ve $\sqrt{E u'^2 + 2F u'v' + G v'^2}$ hızını hesaplayın.
 3. Hızların toplamının $(b - a)/n$ katını döndürün.
+:::
+
+::: lean alg:ffm-coefficients
 :::
 
 ```go file=examples/G3/surface/form.go region=coefficients

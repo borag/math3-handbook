@@ -1,7 +1,7 @@
 ---
 title: Düzlem bir metrik uzay olarak
 source: content/N5-complex-analysis/01-holomorphic/03-hol-plane-topology.md
-source_hash: "6086075c"
+source_hash: "92ce2786"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Karmaşık analizin fonksiyonları açık kümeler üzerinde yaşar ve teoremler
 
 ::: definition def:hol-region (Bölge)
 Boş olmayan, açık ve [[connected-set|bağlantılı]] bir $U \subseteq \mathbb{C}$ kümesine **bölge** (region) denir.
+:::
+
+::: lean def:hol-region
 :::
 
 Düzlem, $\mathbb{D}$ diski, $\operatorname{Re} z > 0$ yarı düzlemi, $1 < |z| < 2$ dairesel halkası ve $\mathbb{C} \setminus (-\infty, 0]$ yarıklı düzlemi birer bölgedir. $\{ z : |z| \neq 1 \}$ kümesi açıktır ama bölge değildir: $\mathbb{D}$ ve $\{|z| > 1\}$ açık kümeleri onu ayırır. Birçok kitap bölgeye “domain” der. Bir bölgede herhangi bir noktadan başka herhangi bir noktaya doğru parçaları boyunca yürüyebiliriz.

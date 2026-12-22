@@ -1,7 +1,7 @@
 ---
 title: Yarı standart tablolar
 source: content/D2-combinatorics/02-lgv/06-lgv-tableaux.md
-source_hash: "54138be3"
+source_hash: "db3644d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\lambda = (\lambda_1, \dots, \lambda_k)$, $\lambda_1 \ge \dots \ge \lambda_k \g
 
 ::: definition def:lgv-semistandard-tableau (Yarı standart tablo)
 $\lambda$, $k$ parçalı bir bölüntü olsun ve $n \ge 1$ olsun. $\lambda$'nın Young diyagramının hücrelerinin $\{1, \dots, n\}$ içindeki sayılarla doldurulmasından oluşan bir $T$ dolgusuna, elemanları en çok $n$ olan $\lambda$ biçimli bir **yarı standart tablo** (semistandard tableau) denir. Sayılar her satır boyunca zayıf biçimde, her sütun boyunca kesin biçimde artar: $T(i, j) \le T(i, j + 1)$ ve $T(i, j) < T(i + 1, j)$.
+:::
+
+::: lean def:lgv-semistandard-tableau
 :::
 
 $(2, 1)$ biçimi ve $n = 2$ için iki tablo vardır: üstte $1\,1$, altta $2$ olan tablo ve üstte $1\,2$, altta $2$ olan tablo. Bir sütunun elemanları birbirinden farklıdır, bu yüzden uzunluğu $n$'den büyük olan bir sütun doldurulamaz. $k > n$ ise hiç tablo yoktur.

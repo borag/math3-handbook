@@ -1,7 +1,7 @@
 ---
 title: Dönel yüzeylerde jeodezikler
 source: content/G3-curves-and-surfaces/08-geodesics/04-geo-clairaut.md
-source_hash: "5d1616ad"
+source_hash: "51fe02bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ 2\varphi\varphi' v'\,u'^2 + 2\varphi^2 u'u'' + G' v'^3 + 2G\,v'v'' = 0 . $$
 Birinci denkleme göre $\varphi^2 u'' = -2\varphi\varphi'\,u'v'$ olduğundan ikinci terim $-4\varphi\varphi'\,u'^2 v'$ olur ve şu elde edilir:
 $$ 2G\,v' \Big( v'' - \frac{\varphi\varphi'}{G}\,u'^2 + \frac{G'}{2G}\,v'^2 \Big) = 0 . $$
 Parantez, ikinci denklemin sol tarafıdır. Yani ikinci denklem $v' \ne 0$ olan yerlerde sağlanır. Bir aralıkta $v' = 0$ ise eğri orada bir paraleldir. Aksi hâlde $v' \ne 0$ olan noktalar yoğundur ve süreklilikle ikinci denklem her yerde sağlanır.
+:::
+
+::: lean thm:geo-clairaut
 :::
 
 Bir meridyende $u' = 0$ olduğundan $c = 0$ olur. Birim hızlı bir $v = v_0$ paralelinde $\theta = 0$ ve $c = \varphi(v_0)$ sabittir, ama @eq:geo-kg-lines içinde gösterildiği gibi bu paralel yalnızca $\varphi'(v_0) = 0$ olduğunda jeodeziktir. Karşıtın paralelleri dışlamasının nedeni budur. $r = 1$ olan silindirde Clairaut bağıntısı $\theta$'nın sabit olduğunu söyler: jeodezikler @prop:geo-cylinder içindeki helislerdir.

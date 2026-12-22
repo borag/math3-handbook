@@ -1,7 +1,7 @@
 ---
 title: Güçlü düzenli çizgeler
 source: content/D3-graph-theory/11-strongly-regular/01-srg-definition.md
-source_hash: "d41e00fc"
+source_hash: "db22c52d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $G$, $n$ köşeli, ne tam çizge ne de ayrıtsız olan bir çizge olsun. Aşağ�
 1. her köşenin derecesi $k$'dır;
 2. komşu olan her iki köşenin tam $a$ ortak komşusu vardır;
 3. komşu olmayan, birbirinden farklı her iki köşenin tam $c$ ortak komşusu vardır.
+:::
+
+::: lean def:srg-strongly-regular
 :::
 
 $K_n$ çizgesini ve tümleyenini hariç tutarız, çünkü bunlar için $a$ ile $c$ değerlerinden biri anlamsızdır.
@@ -44,6 +47,9 @@ $(n, k, a, c)$ parametreli bir güçlü düzenli çizgenin tümleyeni, $(n, n - 
 $\bar G$ tümleyeni $(n - k - 1)$-düzenlidir ve ne tam çizgedir ne de ayrıtsızdır. $u$ ve $v$ birbirinden farklı olsun. $u$ ile $v$'nin $\bar G$ içindeki bir ortak komşusu, $u$ ve $v$'den farklı olup $N(u) \cup N(v)$ kümesinin dışında kalan bir köşedir. $u$ ve $v$, $\bar G$ içinde komşuysa $N(u) \cup N(v)$ kümesinin $2k - c$ elemanı vardır, bunların hiçbiri $u$ ya da $v$ değildir ve $n - 2 - (2k - c)$ köşe kalır. $u$ ve $v$, $G$ içinde komşuysa $N(u) \cup N(v)$ kümesinin $2k - a$ elemanı vardır, bunlardan ikisi $u$ ve $v$'dir ve $n - 2 - (2k - a - 2)$ köşe kalır.
 :::
 
+::: lean prop:srg-complement
+:::
+
 Petersen çizgesinden, olması gerektiği gibi, $T(5)$ çizgesinin parametreleri olan $(10, 6, 3, 4)$ elde edilir. Dört parametre birbirinden bağımsız değildir.
 
 ::: theorem thm:srg-parameter-relation (Parametre bağıntısı)
@@ -53,6 +59,9 @@ $$ k(k - a - 1) = (n - k - 1)c . $$ {#eq:srg-relation}
 
 ::: proof
 Bir $v$ köşesi seçin. $N$ onun $k$ komşusunun kümesi, $M$ ise $v$'ye komşu olmayan öbür $n - k - 1$ köşenin kümesi olsun. $N$ ile $M$ arasındaki ayrıtları iki yolla sayarız (@fig:srg-double-count). Bir $w \in N$ köşesinin $k$ komşusu vardır: $v$; $N$ içinde $a$ köşe, çünkü bunlar $v$ ile $w$'nin ortak komşularıdır; kalan $k - a - 1$ komşu da $M$ içindedir. Bir $x \in M$ köşesinin $N$ içinde tam $c$ komşusu vardır: bunlar $v$ ile $x$'in ortak komşularıdır. Böylece ayrıt sayısı $k(k - a - 1) = (n - k - 1)c$ olur.
+:::
+
+::: lean thm:srg-parameter-relation
 :::
 
 ::: figure fig:srg-double-count {fig=d3-srg-double-count width=0.55}

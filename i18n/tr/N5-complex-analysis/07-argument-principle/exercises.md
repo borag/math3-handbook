@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/07-argument-principle/exercises.md
-source_hash: "5896c6fc"
+source_hash: "61c7b5d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,4 +92,7 @@ $f(z) = e^{z} - 5z^2$ olsun. Modülü $20$'nin altında olan sıfırları $-0.37
 
 ::: exercise exr:argp-lean {level=2 lean=true}
 Sabit olmayan bir $f \colon \mathbb{C} \to \mathbb{C}$ tam fonksiyonunun görüntü kümesinin açık olduğunu Lean ve Mathlib ile ispatlayın. `Set.univ` üzerinde `AnalyticOnNhd.is_constant_or_isOpen` kullanın.
+:::
+
+::: lean exr:argp-lean
 :::

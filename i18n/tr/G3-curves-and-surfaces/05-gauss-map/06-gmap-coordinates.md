@@ -1,7 +1,7 @@
 ---
 title: Koordinatlarda formlar
 source: content/G3-curves-and-surfaces/05-gauss-map/06-gmap-coordinates.md
-source_hash: "00da90db"
+source_hash: "bb904d2c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ a_{11} = \frac{fF - eG}{EG - F^2} , \quad a_{12} = \frac{gF - fG}{EG - F^2} ,
 $$ -e = \langle \mathbf{N}_u, \mathbf{x}_u \rangle = a_{11}E + a_{21}F , \qquad -f = \langle \mathbf{N}_u, \mathbf{x}_v \rangle = a_{11}F + a_{21}G , $$
 $$ -f = \langle \mathbf{N}_v, \mathbf{x}_u \rangle = a_{12}E + a_{22}F , \qquad -g = \langle \mathbf{N}_v, \mathbf{x}_v \rangle = a_{12}F + a_{22}G . $$
 Bu dört denklem $MA = -B$ demektir. $M$ matrisi tersinirdir ve $M^{-1} = \frac{1}{EG - F^2}\begin{pmatrix} G & -F \\ -F & E \end{pmatrix}$ olur. $-M^{-1}B$ çarpımı açıkça yazılınca dört eleman bulunur.
+:::
+
+::: lean thm:gmap-weingarten
 :::
 
 $W_{\mathbf{p}}$ dönüşümünün $M^{-1}B$ matrisinin simetrik olması gerekmez. Dönüşüm yine de koordinatların $M$ iç çarpımına göre öz-eşleniktir, bunu @thm:gmap-self-adjoint söyler.
@@ -73,6 +76,9 @@ Girdi: bir $\mathbf{x}$ haritası, bir $(u, v)$ noktası ve bir $h$ adımı.
 2. $\mathbf{x}_{uu}$, $\mathbf{x}_{uv}$, $\mathbf{x}_{vv}$ vektörlerini $h$ adımlı merkezî farklarla, $e$, $f$, $g$ değerlerini de @eq:gmap-efg ile hesaplayın.
 3. $m = (eG - 2fF + gE)/(2(EG - F^2))$ ve $d = (eg - f^2)/(EG - F^2)$ olsun; bunlar $M^{-1}B$ matrisinin izinin yarısı ve determinantıdır. $k_{1,2} = m \pm \sqrt{\max(m^2 - d, 0)}$ değerlerini döndürün.
 4. $k_1$ doğrultusu için $B - k_1 M$ matrisinin daha büyük satırını $(r, s)$ olarak alın; $(B - k_1M)\binom{a}{b} = \mathbf{0}$ denkleminin çözümü $(a, b) = (s, -r)$ olur. Bir göbek noktasında iki satır da sıfırdır ve her doğrultu asli doğrultudur. $a\,\mathbf{x}_u + b\,\mathbf{x}_v$ vektörünü uzunluğu $1$ olacak biçimde ölçeklenmiş olarak ve bu vektörün $\mathbf{N}$ ile vektörel çarpımını döndürün.
+:::
+
+::: lean alg:gmap-principal
 :::
 
 ```go file=examples/G3/surface/shape.go region=second

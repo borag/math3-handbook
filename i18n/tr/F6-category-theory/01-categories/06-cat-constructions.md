@@ -1,7 +1,7 @@
 ---
 title: Eskilerden yeni kategoriler
 source: content/F6-category-theory/01-categories/06-cat-constructions.md
-source_hash: "4440b0d2"
+source_hash: "17f9d9a1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Grupların alt grupları, çarpımları ve bölüm grupları vardır ve her yap�
 
 ::: definition def:cat-opposite (Karşıt kategori)
 $\mathcal{C}$ bir kategori olsun. $\mathcal{C}$'nin **karşıt kategori**si (opposite category) $\mathcal{C}^{\mathrm{op}}$, $\mathcal{C}$ ile aynı nesnelere ve $\mathcal{C}^{\mathrm{op}}(X, Y) = \mathcal{C}(Y, X)$ hom-kümelerine sahiptir. $f \colon X \to Y$ ile verilen $\mathcal{C}^{\mathrm{op}}$ morfizmasını $f^{\mathrm{op}} \colon Y \to X$ diye yazın. Bileşke $f^{\mathrm{op}} \circ g^{\mathrm{op}} = (g \circ f)^{\mathrm{op}}$ olur ve $X$'in birimi $1_X^{\mathrm{op}}$ olur.
+:::
+
+::: lean def:cat-opposite
 :::
 
 $\mathcal{C}^{\mathrm{op}}$'nin aksiyomları, $\mathcal{C}$'nin aksiyomlarının geriye doğru okunmuş hâlidir. Örneğin $\mathcal{C}^{\mathrm{op}}$ içinde birleşme özelliği şudur:
@@ -61,6 +64,9 @@ Bu kural **düalite ilkesi**dir (duality principle). Bu yüzden yalnızca bir ka
 $\mathcal{C}$ ve $\mathcal{D}$ birer kategori olsun. $\mathcal{C} \times \mathcal{D}$ **çarpım kategorisi** (product category), nesne olarak $\mathcal{C}$ içinde $X$ ve $\mathcal{D}$ içinde $Y$ olan $(X, Y)$ ikililerine, $(X, Y) \to (X', Y')$ morfizmaları olarak da $\mathcal{C}$ içinde $f \colon X \to X'$ ve $\mathcal{D}$ içinde $g \colon Y \to Y'$ olan $(f, g)$ ikililerine sahiptir. Bileşke ve birimler her koordinatta alınır: $(f', g') \circ (f, g) = (f' \circ f, g' \circ g)$ ve $1_{(X, Y)} = (1_X, 1_Y)$.
 :::
 
+::: lean def:cat-product-category
+:::
+
 ::: example ex:cat-product-category (Çarpım kategorileri)
 1. $P$ ve $Q$ ön sıralamaları için $P \times Q$ çarpımı, $p \le p'$ ve $q \le q'$ olduğunda $(p, q) \le (p', q')$ olan ön sıralamanın kategorisidir.
 2. $\mathsf{2} \times \mathsf{2}$ kategorisinin dört nesnesi vardır: $(0, 0)$, $(0, 1)$, $(1, 0)$ ve $(1, 1)$. Ayrıca $9$ morfizması vardır. Bu, değişmeli bir karedir: $(0, 0)$'dan $(1, 1)$'e giden iki yol tek bir morfizma verir. Yani bir $\mathcal{C}$ kategorisindeki değişmeli bir kare, $\mathsf{2} \times \mathsf{2}$'nin $\mathcal{C}$ içindeki bir resmidir.
@@ -74,6 +80,9 @@ $X$ ile indekslenmiş bir küme ailesi, bir $p \colon A \to X$ fonksiyonuyla bir
 
 ::: definition def:cat-slice (Dilim kategorisi)
 $X$, bir $\mathcal{C}$ kategorisinin bir nesnesi olsun. $\mathcal{C}/X$ **dilim kategorisi** (slice category), nesne olarak $\mathcal{C}$'nin $p \colon A \to X$ morfizmalarına sahiptir. $p \colon A \to X$'ten $q \colon B \to X$'e bir morfizma, $q \circ f = p$ koşulunu sağlayan, $\mathcal{C}$'nin bir $f \colon A \to B$ morfizmasıdır. Bileşke ve birimler $\mathcal{C}$'ninkilerdir.
+:::
+
+::: lean def:cat-slice
 :::
 
 $q \circ f = p$ koşulu bir üçgenin değişmeli olduğunu söyler (@fig:cat-slice, (a) paneli). $f$ ve $f'$, $\mathcal{C}/X$ içinde sırasıyla $p$'den $q$'ya ve $q$'dan $r$'ye giden morfizmalarsa $r \circ (f' \circ f) = (r \circ f') \circ f = q \circ f = p$ olur, yani bileşke yine $\mathcal{C}/X$'in bir morfizmasıdır.
@@ -95,6 +104,9 @@ Dilim kategorisinde $1_X \colon X \to X$ nesnesi vardır ve her $p \colon A \to 
 
 ::: definition def:cat-subcategory (Alt kategori ve tam alt kategori)
 Bir $\mathcal{C}$ kategorisinin **alt kategori**si (subcategory) $\mathcal{D}$, $\mathcal{C}$'nin nesnelerinden oluşan bir sınıf ve bunların her $X$, $Y$ çifti için bir $\mathcal{D}(X, Y) \subseteq \mathcal{C}(X, Y)$ alt kümesidir. Bunlar tek bir koşulu sağlamalıdır: $\mathcal{D}$, nesnelerinin birimlerini ve bileşkesi alınabilen morfizmalarının bileşkelerini içerir. $\mathcal{D}$'nin bütün $X$ ve $Y$ nesneleri için $\mathcal{D}(X, Y) = \mathcal{C}(X, Y)$ olduğunda **tam alt kategori**dir (full subcategory).
+:::
+
+::: lean def:cat-subcategory
 :::
 
 Alt kategori, $\mathcal{C}$'nin bileşkesine sahip bir kategoridir. Tam alt kategori yalnızca nesneleriyle belirlenir.

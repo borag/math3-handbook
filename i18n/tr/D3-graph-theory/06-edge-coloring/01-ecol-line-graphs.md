@@ -1,7 +1,7 @@
 ---
 title: Ayrıt boyamalar ve ayrıt çizgeleri
 source: content/D3-graph-theory/06-edge-coloring/01-ecol-line-graphs.md
-source_hash: "8540637a"
+source_hash: "a01a3858"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir $G$ çizgesinin ayrıt boyaması, başka bir çizgenin köşe boyamasıdır.
 
 ::: definition def:ecol-line-graph (Ayrıt çizgesi)
 $G$, en az bir ayrıtı olan bir çizge olsun. Köşeleri $G$'nin ayrıtları olan ve iki köşesi, bu iki ayrıtın ortak bir ucu olduğunda komşu olan $L(G)$ çizgesine $G$'nin **ayrıt çizgesi** (line graph) denir.
+:::
+
+::: lean def:ecol-line-graph
 :::
 
 @fig:ecol-line-graph boğa çizgesini ve onun ayrıt çizgesini gösteriyor. Boğa çizgesinde bir üçgen vardır ve ayrıt çizgesinde de bir üçgen vardır. $G$'nin her $v$ köşesi, $L(G)$ içinde bir klik verir. Bu klik, $v$'deki $d(v)$ ayrıttan oluşur. $G$'nin bir $uv$ ayrıtının $L(G)$ içinde $d(u) + d(v) - 2$ komşusu vardır. Çünkü $u$ ya da $v$ üzerindeki diğer her ayrıt onunla bir uç paylaşır ve hiçbir ayrıt onunla iki ucu birden paylaşmaz.
@@ -30,6 +33,9 @@ $G$, en az bir ayrıtı olan bir çizge olsun. $G$'nin ayrıtları üzerinde tan
 İki koşul da ortak ucu olan iki ayrıta farklı renkler verildiğini söyler.
 :::
 
+::: lean thm:ecol-line-chromatic
+:::
+
 Böylece D1'in ve Bölüm 5'in köşe boyamaları hakkındaki sonuçları ayrıt çizgelerine uygulanır. İlki açgözlü sınırdır.
 
 ::: proposition prop:ecol-greedy-bound (Ayrıtlar için açgözlü sınır)
@@ -38,6 +44,9 @@ En az bir ayrıtı olan her $G$ çizgesi için $\Delta(G) \le \chi'(G) \le 2\Del
 
 ::: proof
 En büyük dereceli bir köşedeki $\Delta(G)$ ayrıt $L(G)$ içinde bir klik oluşturur, bu yüzden farklı renkler gerektirir. Üst sınır için, $L(G)$'nin her $uv$ köşesinin derecesi $d(u) + d(v) - 2 \le 2\Delta(G) - 2$'dir. @thm:greedy-bound gereğince, $L(G)$'nin açgözlü boyaması en çok $\Delta(L(G)) + 1 \le 2\Delta(G) - 1$ renk kullanır.
+:::
+
+::: lean prop:ecol-greedy-bound
 :::
 
 Üst sınır gerçeğin çok uzağındadır. $L(G)$'nin bir kliği, ikişer ikişer bir uç paylaşan ayrıtlardan oluşan bir kümedir. Böyle bir küme ya tek bir köşede bulunur ya da bir üçgen oluşturur. Bunu @exr:ecol-line-k4 ile göstereceksiniz. Bu yüzden $\Delta(G) \ge 3$ olduğunda $\omega(L(G)) = \Delta(G)$ olur. O zaman Vizing teoremi, bir ayrıt çizgesi $H$ için $\chi(H) \le \omega(H) + 1$ olduğunu söyler. Genel çizgeler için Bölüm 5, $\chi$ değerinin $\omega$ değerinin çok üstünde olabildiğini gösterdi.

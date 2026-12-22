@@ -1,7 +1,7 @@
 ---
 title: Homotopi
 source: content/N5-complex-analysis/03-cauchy-theorem/07-cint-homotopy.md
-source_hash: "54f25338"
+source_hash: "7a1b0072"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Doğrusal bir değişken değiştirmesinden sonra, tüm kapalı eğrileri $[0, 1
 $U \subseteq \mathbb{C}$ açık olsun ve $\gamma_0, \gamma_1 \colon [0, 1] \to U$ sürekli kapalı eğriler olsun. Her $s, t \in [0, 1]$ için şu koşulları sağlayan sürekli bir $H \colon [0, 1] \times [0, 1] \to U$ dönüşümüne, $U$ içinde $\gamma_0$'dan $\gamma_1$'e bir **kapalı eğrilerin homotopisi** (homotopy of closed curves) denir:
 $$ H(s, 0) = \gamma_0(s) , \qquad H(s, 1) = \gamma_1(s) , \qquad H(0, t) = H(1, t) $$
 Böyle bir dönüşüm varsa $\gamma_0$ ve $\gamma_1$, $U$ içinde homotopiktir. $U$ içinde sabit bir eğriye homotopik olan kapalı eğriye, $U$ içinde sıfır-homotopik denir.
+:::
+
+::: lean def:cint-homotopy
 :::
 
 Her $t$ için $\gamma_t(s) = H(s, t)$ eğrisi kapalıdır. $t$, $0$'dan $1$'e giderken bu eğriler $U$ içinde $\gamma_0$'dan $\gamma_1$'e doğru hareket eder. Eğrilerin yalnızca sürekli olması yeter. Bu yüzden aşağıdaki ispat onları çokgenlerle değiştirir.
@@ -64,6 +67,9 @@ Homotopi teoremi @ex:cint-estimate örneğini tamamlar. $R_1, R_2 > 1$ için $C(
 $U$ içindeki her kapalı eğri $U$ içinde sıfır-homotopik ise $U$ bölgesine **basit bağlantılı bölge** (simply connected region) denir.
 :::
 
+::: lean def:cint-simply-connected
+:::
+
 Her yıldız biçimli bölge basit bağlantılıdır. $U$, $c$ noktasına göre yıldız biçimliyse ve $\gamma$, $U$ içinde kapalı bir eğriyse, $H(s, t) = (1 - t) \gamma(s) + t c$ noktası $\gamma(s)$ ile $c$ arasındaki doğru parçası üzerindedir, dolayısıyla $U$ içindedir. Bu; diskleri, yarı düzlemleri, dışbükey bölgeleri ve yarıklı düzlem $\mathbb{C} \setminus (-\infty, 0]$'yı kapsar. Basit bağlantılı bir bölgenin, sürekli ve sürekli tersi olan bir dönüşümle görüntüsü yine basit bağlantılıdır: homotopiyi dönüşümle bileştirin.
 
 ::: theorem thm:cint-simply-connected (Basit bağlantılı bölgeler için Cauchy teoremi)
@@ -88,6 +94,9 @@ $U$ basit bağlantılı bir bölge ve $f$, $U$ üzerinde sıfırı olmayan holom
 Bölüm 4, holomorf bir fonksiyonun türevinin holomorf olduğunu ispatlar (@thm:cif-derivative-formula) ve bu ispat bu sonucu kullanmaz. Bu yüzden $f'/f$, $U$ üzerinde holomorftur ve @thm:cint-simply-connected gereğince bir $G$ ilkeline sahiptir. O zaman şunu buluruz:
 $$ \big( f e^{-G} \big)' = f' e^{-G} - f G' e^{-G} = \big( f' - f \cdot \tfrac{f'}{f} \big) e^{-G} = 0 . $$
 Bir bölgede türevi $0$ olan fonksiyon sabittir (@thm:hol-zero-derivative), bu yüzden $c \ne 0$ için $f e^{-G} = c$ olur. Üstel fonksiyon $0$ dışındaki her değeri alır (Bölüm 2), dolayısıyla bir $b$ için $c = e^b$ olur. O zaman $g = G + b$ için $e^g = f$ olur. $h = e^{g/m}$ alalım. O zaman $h^m = e^{g} = f$ olur.
+:::
+
+::: lean cor:cint-log-simply-connected
 :::
 
 $f$'nin bir $g$ logaritması, eklenen bir $2\pi i k$ sabiti farkıyla tektir, çünkü bir bölgede $e^{g_1 - g_2} = 1$ olması $g_1 - g_2$'nin $2\pi i \mathbb{Z}$ değerli sürekli bir fonksiyon olmasını gerektirir (@prop:mcon-constant). $\mathbb{C} \setminus \{0\}$ üzerinde $z$ fonksiyonunun logaritması yoktur (@prop:cps-no-global-log). Bu da $\mathbb{C} \setminus \{0\}$'ın basit bağlantılı olmadığının bir başka ispatıdır.

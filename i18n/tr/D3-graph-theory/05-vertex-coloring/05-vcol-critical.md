@@ -1,7 +1,7 @@
 ---
 title: Kritik çizgeler
 source: content/D3-graph-theory/05-vertex-coloring/05-vcol-critical.md
-source_hash: "379903bf"
+source_hash: "7afa368c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\chi(G) = k$ olan bir çizgeden, kromatik sayı $k$ kaldığı sürece ayrıtla
 
 ::: definition def:vcol-critical (Kritik çizge)
 $k \ge 1$ olsun. $\chi(G) = k$ ise ve $G$'nin her öz alt çizgesi $H$ için $\chi(H) < k$ ise $G$ çizgesine $k$-kritik çizge, yani $k$ renkli **kritik çizge** (critical graph) denir.
+:::
+
+::: lean def:vcol-critical
 :::
 
 1-kritik çizge $K_1$, 2-kritik çizge $K_2$'dir. 3-kritik bir çizge @thm:col-two-colorable gereğince tek uzunlukta bir döngü içerir, bu yüzden tek uzunlukta bir döngüdür. $k \ge 4$ için böyle bir liste bilinmiyor. $K_k$ çizgesi $k$-kritiktir ve @fig:vcol-critical üç tane 4-kritik çizgeyi gösteriyor.

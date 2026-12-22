@@ -1,7 +1,7 @@
 ---
 title: Tutte teoremi
 source: content/D3-graph-theory/02-general-matchings/02-gmat-tutte.md
-source_hash: "3f258ac1"
+source_hash: "6421c7fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ D1, Tutte teoremini ifade etti ve koşulunun gerekli olduğunu ispatladı. Burad
 
 ::: theorem thm:gmat-tutte (Tutte teoremi)
 Bir $G$ çizgesinin ancak ve ancak $G$'nin köşelerinden oluşan her $S$ kümesi için $\operatorname{odd}(G - S) \le \lvert S \rvert$ ise mükemmel eşlemesi vardır.
+:::
+
+::: lean thm:gmat-tutte
 :::
 
 İspat, mükemmel eşleme ortaya çıkmadığı sürece $G$'ye ayrıt ekler. Ayrıtlar koşulun bozulmasına yardım etmez. $e$ ayrıtı, $G - S$'nin iki bileşenini birleştirsin. O zaman iki tek bileşen bir çift bileşen olur, bir tek ve bir çift bileşen bir tek bileşen olur ya da iki çift bileşen bir çift bileşen olur. Yani her $S$ için $\operatorname{odd}(G + e - S) \le \operatorname{odd}(G - S)$ olur.
@@ -62,6 +65,9 @@ $G$, parçaları $X$ ve $Y$ olan iki parçalı bir çizge olsun ve her $T \subse
 $T = X$ kümesi $\lvert Y \rvert \ge \lvert X \rvert$ verir. $X$'e $\lvert Y \rvert - \lvert X \rvert$ yeni köşe ekleyin ve her biri $Y$'nin tamamına komşu olsun. Hall koşulu hâlâ geçerlidir, çünkü yeni bir köşe içeren bir kümenin komşuları $Y$'nin tamamıdır. Böylece $\lvert X \rvert = \lvert Y \rvert$ varsayabiliriz. $H$, $G$'ye $Y$'nin köşeleri arasındaki bütün ayrıtların eklenmesiyle elde edilen çizge olsun ve $S$, $H$'nin köşelerinin bir kümesi olsun.
 
 $H - S$ içinde $Y - S$'nin köşeleri tek bir bileşende yer alır. Diğer her bileşen, $N(x) \subseteq S$ olan tek bir $x \in X - S$ köşesidir. $T$ bu köşelerin kümesi olsun. O zaman $N(T) \subseteq S \cap Y$ olur ve Hall koşulu $\lvert T \rvert \le \lvert S \rvert$ verir. Yani $\operatorname{odd}(H - S) \le \lvert S \rvert + 1$ olur. $H$'nin $2 \lvert X \rvert$ köşesi vardır, bu yüzden @prop:gmat-deficiency-parity, $\operatorname{odd}(H - S) \le \lvert S \rvert$ verir. @thm:gmat-tutte ile $H$'nin mükemmel eşlemesi vardır. $X$'in hiçbir köşesi $X$ içinde eşlenmez, bu yüzden $X$'in $\lvert X \rvert$ köşesi $Y$'nin tamamını kullanır. Yani $Y$ içindeki hiçbir ayrıt kullanılmaz ve eşleme $G$ içinde yer alır.
+:::
+
+::: lean prop:gmat-hall-from-tutte
 :::
 
 ::: check chk:gmat-tutte

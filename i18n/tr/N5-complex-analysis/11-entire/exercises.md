@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/11-entire/exercises.md
-source_hash: "9b384e34"
+source_hash: "279262fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ $G(z) = z \prod_{n \ge 1} (1 + \frac{z}{n}) e^{-z/n}$ olsun.
 
 ::: exercise exr:ent-lean-euler {level=2 lean=true}
 Mathlib sinüs çarpımını `Complex.tendsto_euler_sin_prod` olarak ifade eder: her karmaşık $z$ için $\pi z \prod_{j < n} (1 - z^2/(j + 1)^2)$ kısmi çarpımları $\sin \pi z$ değerine yakınsar. Bunu genel bir $z$ için Lean'de yazın. Sonra $z = \frac{1}{2}$ noktasında kısmi çarpımların $1$ değerine yakınsadığını çıkarın.
+:::
+
+::: lean exr:ent-lean-euler
 :::
 
 ::: exercise exr:ent-weierstrass-proof {level=3}

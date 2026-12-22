@@ -1,7 +1,7 @@
 ---
 title: Sabit eğrilikli dönel yüzeyler
 source: content/G3-curves-and-surfaces/12-constant-curvature/01-ccs-revolution.md
-source_hash: "53689c6e"
+source_hash: "d22d56b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $S$, profili $(\varphi, \psi)$ bir aralıkta yay uzunluğuyla parametrize edilmi
 $\varphi > 0$ olduğundan $A = B = 0$ durumu ortaya çıkmaz.
 :::
 
+::: lean thm:ccs-revolution
+:::
+
 ## Eğrilik 1 ve eğrilik 0
 
 $K = 1$ ve $C = 1$ için profil $(\cos s, \sin s)$ olur ve $S$, kutupları çıkarılmış birim küredir. $C < 1$ için $\lvert \varphi' \rvert = C\lvert \sin s \rvert < 1$ olur ve $(-\pi/2, \pi/2)$ üzerindeki profil iki ucunda da eksene ulaşır. Orada eksenle sıfırdan farklı bir açı yapar, çünkü $s = \pm\pi/2$ için $\boldsymbol{\beta}' = (\mp C, \sqrt{1 - C^2})$ olur. Yüzey, bir koninin köşelerine benzeyen iki köşesi olan bir [iğ]{.idx}dir. $C > 1$ için profil yalnızca $\lvert \sin s \rvert \le 1/C$ olan yerlerde vardır. İki uçta $\psi' = 0$ olur, yani teğet düzlem yataydır ve profil $\lvert \varphi' \rvert \le 1$ ile devam edemez. Yüzey bir [şişkinlik]{.idx}tir, yani yarıçapı $\sqrt{C^2 - 1}$ olan iki çember arasında bir fıçıdır. @fig:ccs-revolution içindeki resim bir iğ ile bir şişkinliği gösterir. Yalnızca $C = 1$ köşesiz ve kenarsız kompakt bir yüzey verir ve @sec:ccs-liebmann kısmındaki Liebmann teoremi bunun bir rastlantı olmadığını söyler.
@@ -66,6 +69,9 @@ $$ \boldsymbol{\beta}(v) = \Big( \sin v, \ \cos v + \log\tan\frac{v}{2} \Big) , 
 Bu eğrinin $\pi/2 < v < \pi$ olan parçasının $z$ ekseni etrafındaki dönel yüzeyine **psödoküre** (pseudosphere) denir.
 :::
 
+::: lean def:ccs-pseudosphere
+:::
+
 Traktriste $\boldsymbol{\beta}(\pi/2) = (1, 0)$ olur ve $\boldsymbol{\beta}(v) = (x, z)$ iken $\boldsymbol{\beta}(\pi - v) = (x, -z)$ olur. Yani iki yarısı $x$ eksenine göre birbirinin yansımasıdır. Hızı şudur:
 $$ \boldsymbol{\beta}'(v) = \Big( \cos v, \ -\sin v + \frac{1}{\sin v} \Big) = \frac{\cos v}{\sin v}\,(\sin v, \cos v) , $$
 ve bu hız $v = \pi/2$ noktasında $\mathbf{0}$ olur. Eğri orada bir sivri uca sahiptir. Ad, Latince *trahere* (sürüklemek) sözcüğünden gelir. Düzlemde uzunluğu $1$ olan bir ipin ucundaki ağırlık, $z$ ekseni boyunca yürüyen bir elle sürüklenirse bir traktris boyunca hareket eder, çünkü ip her zaman izlediği yola teğettir. @fig:ccs-tractrix içindeki resim bu özelliği gösterir.
@@ -78,6 +84,9 @@ ve bu hız $v = \pi/2$ noktasında $\mathbf{0}$ olur. Eğri orada bir sivri uca 
 ::: proof
 1. Teğet doğru $\boldsymbol{\beta}(v) + \lambda\,(\sin v, \cos v)$ biçimindedir. $x = 0$ eksenini $\lambda = -1$ için keser ve $(\sin v, \cos v)$ bir birim vektördür.
 2. $\pi/2 < v < \pi$ için $\lVert \boldsymbol{\beta}' \rVert = -\cos v/\sin v = ds/dv$ olur. Yani $s$, $v$ ile birlikte artar, $v = \pi/2$ için $0$'dan $v = \pi$ için $\infty$'a gider ve bir yay uzunluğudur. O zaman $\varphi = \sin v = e^{-s}$ olur ve @prop:gcv-revolution gereğince $K = -\varphi''/\varphi = -1$ bulunur.
+:::
+
+::: lean prop:ccs-pseudosphere
 :::
 
 ::: figure fig:ccs-tractrix {fig=g3-ccs-tractrix width=0.8}

@@ -1,7 +1,7 @@
 ---
 title: Menger teoremi
 source: content/D3-graph-theory/01-graph-connectivity/05-kcon-menger.md
-source_hash: "0a75072b"
+source_hash: "38127911"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:kcon-disjoint-paths (Ayrık yollar)
 Bir $x$ köşesinden bir $y$ köşesine giden yollar, hiçbir ikisi $x$ ve $y$ dışında ortak köşe paylaşmıyorsa bu yollara **iç ayrık yollar** (internally disjoint paths) denir. $A, B \subseteq V(G)$ kümeleri için bir [$A$-$B$ yolu]{.idx}, ilk köşesi $A$ içindeki tek köşesi ve son köşesi $B$ içindeki tek köşesi olan bir yoldur. Her $A$-$B$ yolunun $X$ içinde bir köşesi varsa, bir $X$ köşe kümesi [$A$'yı $B$'den ayırır]{.idx}.
+:::
+
+::: lean def:kcon-disjoint-paths
 :::
 
 $A \cap B$ içindeki tek bir köşe, uzunluğu 0 olan bir $A$-$B$ yoludur. $A$'dan $B$'ye giden bir yürüyüş bir $A$-$B$ yolu içerir: onu bir yola kısaltın, sonra $A$ içindeki son köşesinden $B$ içindeki sonraki köşeye kadar olan parçayı alın.

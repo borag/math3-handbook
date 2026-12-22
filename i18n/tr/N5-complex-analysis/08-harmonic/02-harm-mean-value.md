@@ -1,7 +1,7 @@
 ---
 title: Ortalama değer özelliği
 source: content/N5-complex-analysis/08-harmonic/02-harm-mean-value.md
-source_hash: "9b26b4ec"
+source_hash: "ced58aff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $U$ açık kümesi üzerinde sürekli bir $u \colon U \to \mathbb{R}$ fonksiyonu
 $$ u(a) = \frac{1}{2\pi} \int_0^{2\pi} u(a + re^{it}) \, dt \qquad \text{şu değerler için: } 0 < r < \rho_a . $$ {#eq:harm-mean}
 :::
 
+::: lean def:harm-mean-value-property
+:::
+
 Tanım ortalamayı yalnızca küçük çemberlerde ister. Harmonik fonksiyonlarda bu, iç bölgeleriyle birlikte $U$ içinde kalan bütün çemberlerde geçerlidir.
 
 ::: theorem thm:harm-mean-value (Harmonik fonksiyonlar için ortalama değer teoremi)
@@ -23,6 +26,9 @@ $u$, $U$ açık kümesi üzerinde harmonik olsun ve $\bar D(a, r) \subseteq U$ o
 
 ::: proof
 Kapalı disk kompakttır ve $U$ açıktır, bu yüzden bir $R > r$ için $D(a, R) \subseteq U$ olur. @thm:harm-conjugate-exists gereğince $D(a, R)$ üzerinde $\operatorname{Re} f = u$ olan holomorf bir $f$ vardır. @eq:cif-mean-value eşitliğinde gerçek kısımları alın.
+:::
+
+::: lean thm:harm-mean-value
 :::
 
 @fig:harm-mean-value, harmonik bir fonksiyonun bir çember üzerindeki değerlerini gösterir. Değerler merkezdeki değerin hem üstünde hem altında yer alır ve üstteki ve alttaki alanlar eşittir.
@@ -56,6 +62,9 @@ $E$, $U$ içinde $u = M$ olan bir komşuluğa sahip noktaların kümesi olsun. $
 
 ::: definition def:harm-dirichlet-problem (Dirichlet problemi)
 $U$ sınırlı bir bölge ve $g \colon \partial U \to \mathbb{R}$ sürekli olsun. $U$ ve $g$ için **Dirichlet problemi** (Dirichlet problem), $\bar U$ üzerinde sürekli, $U$ üzerinde harmonik ve $\partial U$ üzerinde $g$'ye eşit olan bir $u$ fonksiyonu arar.
+:::
+
+::: lean def:harm-dirichlet-problem
 :::
 
 Fizikte $g$, bir levhanın kenarında sabit tutulan bir sıcaklıktır ve $u$ içerideki durağan sıcaklıktır. Ya da $g$, yük içermeyen bir bölgenin sınırındaki elektrik potansiyelidir ve $u$ içerideki potansiyeldir. @sec:harm-physics bu modellere geri döner.

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal diferansiyel denklemler
 source: content/G3-curves-and-surfaces/01-space-curves/04-scv-linear-ode.md
-source_hash: "360f7575"
+source_hash: "c52f3ff6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Sağ tarafı doğrusal olmayan bir denklemde çözüm, aralığın sonuna varmad
 
 ::: theorem thm:scv-picard-lindelof (Sistemler için Picard ve Lindelöf)
 $U \subseteq \mathbb{R}^n$ açık, $J$ açık bir aralık ve $\mathbf{f} : J \times U \to \mathbb{R}^n$ sürekli olsun. Her $s \in J$ ve $\mathbf{x}, \mathbf{y} \in U$ için $\lVert \mathbf{f}(s, \mathbf{x}) - \mathbf{f}(s, \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ olsun. Her $s_0 \in J$ ve $X_0 \in U$ için, $h > 0$ olmak üzere bir $[s_0 - h, s_0 + h]$ aralığı vardır ve bu aralıkta $X' = \mathbf{f}(s, X)$, $X(s_0) = X_0$ probleminin tek bir çözümü bulunur. $\mathbf{f}$, $k \ge 1$ için $C^k$ sınıfındaysa çözüm, $s$, $s_0$ ve $X_0$ değişkenlerinin birlikte $C^k$ fonksiyonudur.
+:::
+
+::: lean thm:scv-picard-lindelof
 :::
 
 İlk iddianın ispatı, mutlak değerlerin yerine vektör uzunlukları konarak ve yukarıdaki Adım 3 sınırlarıyla @thm:picard-lindelof teoreminin ispatıdır. İkinci iddia, yani başlangıç değerlerine pürüzsüz bağlılık, daha fazla emek ister. N4 bunu ispatlar. Bu kitap teoremi Bölüm 8'de kullanır. Orada jeodezikler doğrusal olmayan bir sistemi çözer ve pürüzsüz bağlılık üstel dönüşümü pürüzsüz yapar. Mathlib'de teoremin varsayımı `IsPicardLindelof` yapısıdır.

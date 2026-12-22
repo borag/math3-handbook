@@ -1,7 +1,7 @@
 ---
 title: Örnekler
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/02-msf-examples.md
-source_hash: "234263d4"
+source_hash: "0a82300f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $\mathbf{x}_u = (-\rho\sin u, \rho\cos u, 0)$ ve $\mathbf{x}_z = (\rho'\cos u, \
 $$ H = \frac{eG + gE}{2EG} = \frac{-\rho w^2 + \rho''\rho^2}{2 w \rho^2 w^2} = \frac{\rho\rho'' - 1 - \rho'^2}{2\rho w^3} . $$
 :::
 
+::: lean lem:msf-revolution-mean
+:::
+
 Demek ki dönel grafik ancak ve ancak $\rho\rho'' = 1 + \rho'^2$ ise minimaldir. $\rho = a\cosh((z - b)/a)$ zincir eğrisi bu denklemi sağlar, çünkü
 $$ \rho\rho'' = a\cosh\frac{z - b}{a} \cdot \frac1a \cosh\frac{z - b}{a} = \cosh^2\frac{z - b}{a} = 1 + \sinh^2\frac{z - b}{a} = 1 + \rho'^2 . $$
 Dolayısıyla katenoit minimaldir. Bir parçası @fig:msf-catenoid içindeki resimdedir.
@@ -47,6 +50,9 @@ Profil, $I$ açık aralığındaki $s$ için $r > 0$ olan birim hızlı bir $(r(
 **Adım 2: $J$, $I$ içinde kapalıdır.** $\beta \in I$, $J$'nin bir aralığının ucu olsun. Aralıkta Adım 1 gereğince $\lvert z' \rvert = a/r$ olur ve $r$, $\beta$ yakınında sınırlıdır. Süreklilikten $\lvert z'(\beta) \rvert = a/r(\beta) > 0$ bulunur ve $\beta \in J$ olur. Bu, açık $J$ kümesinin bir aralığının ucu için imkânsızdır.
 
 **Adım 3.** $I$ aralığı bağlantılıdır, dolayısıyla $J = I$ ya da $J = \emptyset$ olur. $J = \emptyset$ ise $z$ sabittir ve yüzey eksene dik bir düzlemin parçasıdır. $J = I$ ise $z$, $I$ üzerinde monotondur, profil bir aralık üzerinde tek bir grafiktir ve tek bir $z_0$ noktasında Adım 1, bunun tek bir zincir eğrisi olduğunu gösterir.
+:::
+
+::: lean thm:msf-catenoid
 :::
 
 ## Helikoit
@@ -74,6 +80,9 @@ Scherk 1835'te @eq:msf-minimal-equation denkleminin $h(x, y) = f(x) + g(y)$ biç
 $$ h(x, y) = \log\frac{\cos y}{\cos x} , \qquad \lvert x \rvert < \frac{\pi}{2} , \quad \lvert y \rvert < \frac{\pi}{2} . $$ {#eq:msf-scherk}
 :::
 
+::: lean def:msf-scherk
+:::
+
 Burada $h_x = \tan x$, $h_y = -\tan y$, $h_{xx} = 1/\cos^2 x$, $h_{yy} = -1/\cos^2 y$ ve $h_{xy} = 0$ olur. Böylece @eq:msf-minimal-equation denkleminin sol tarafı şudur:
 $$ \frac{1 + \tan^2 y}{\cos^2 x} - \frac{1 + \tan^2 x}{\cos^2 y} = \frac{1}{\cos^2 y\cos^2 x} - \frac{1}{\cos^2 x\cos^2 y} = 0 , $$
 dolayısıyla yüzey minimaldir. Yükseklik $x = \pm\pi/2$ kenarlarında $+\infty$'a, $y = \pm\pi/2$ kenarlarında $-\infty$'a ıraksar. Aynı formül, bir satranç tahtasının $\cos x\cos y > 0$ olan her karesi üzerinde bir grafik tanımlar. Bu grafikler, karelerin köşelerindeki düşey doğrularla birlikte, @fig:msf-scherk içindeki resimde olduğu gibi iki yönde tekrarlanan tek bir regüler minimal yüzey oluşturur.
@@ -88,6 +97,9 @@ Solda: kare üzerinde, $\pm 2$ yüksekliklerinde kesilmiş @eq:msf-scherk Scherk
 Şu dönüşümün görüntüsüne **Enneper yüzeyi** (Enneper's surface) denir:
 $$ \mathbf{x}(u, v) = \Big( u - \frac{u^3}{3} + uv^2, \ v - \frac{v^3}{3} + vu^2, \ u^2 - v^2 \Big) , \qquad (u, v) \in \mathbb{R}^2 , $$
 bu, @eq:rsf-enneper eşitliğindeki dönüşümdür.
+:::
+
+::: lean def:msf-enneper
 :::
 
 Türevleri $\mathbf{x}_u = (1 - u^2 + v^2, \ 2uv, \ 2u)$ ve $\mathbf{x}_v = (2uv, \ 1 - v^2 + u^2, \ -2v)$ olur. Kısa bir hesap $E = G = (1 + u^2 + v^2)^2$ ve $F = 0$ verir, yani harita izotermaldir. İkinci türevler şunlardır:

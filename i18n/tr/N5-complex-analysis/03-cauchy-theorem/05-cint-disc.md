@@ -1,7 +1,7 @@
 ---
 title: Disk içinde Cauchy teoremi
 source: content/N5-complex-analysis/03-cauchy-theorem/05-cint-disc.md
-source_hash: "cbe98251"
+source_hash: "3cd7b4a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \oint_\gamma f(z) \, dz = 0 $$ {#eq:cint-cauchy}
 
 ::: proof
 $T \subseteq U$, köşelerinden biri $c$ olan bir üçgen olsun. @thm:cint-goursat gereğince, iki biçiminden hangisi söz konusuysa, $\oint_{\partial T} f = 0$ olur. Böylece @cor:cint-primitive-star sonucu $F(z) = \int_{[c, z]} f(w) \, dw$ ilkelini verir. Sonra @eq:cint-cauchy, @thm:cint-primitive-integral teoreminden çıkar.
+:::
+
+::: lean thm:cint-cauchy-disc
 :::
 
 Bu, ilk biçimiyle **Cauchy teoremi**dir (Cauchy's theorem). @fig:cint-star yıldız biçimli bir kümeyi ve ilkeli tanımlayan, merkezden çıkan doğru parçalarını gösteriyor. Bir disk merkezine göre, dışbükey bir küme de her noktasına göre yıldız biçimlidir.

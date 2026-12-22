@@ -1,7 +1,7 @@
 ---
 title: Hadamard çarpanlara ayırma teoremi
 source: content/N5-complex-analysis/11-entire/07-ent-hadamard.md
-source_hash: "395fa8ec"
+source_hash: "c5d8bf97"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Weierstrass teoremindeki $e^{g}$ çarpanı, sıfırı olmayan herhangi bir tam f
 
 ::: definition def:ent-genus (Cins)
 $a_1, a_2, \dots$, $|a_n| \to \infty$ olan sıfırdan farklı karmaşık sayılar olsun ve yakınsaklık üssü sonlu olsun. Dizinin [cins]{.idx}i, $\sum_n |a_n|^{-(p + 1)} < \infty$ koşulunu sağlayan en küçük $p \ge 0$ tam sayısıdır. Bu $p$ için $\prod_n E_p(z/a_n)$ çarpımı, dizinin [kanonik çarpım]{.idx}ıdır.
+:::
+
+::: lean def:ent-genus
 :::
 
 Tüm $p_n = p$ alınarak @thm:ent-weierstrass uygulanırsa kanonik çarpım yakınsar ve tamdır. $\lambda$ yakınsaklık üssü ise $p \le \lambda \le p + 1$ olur. $\sin \pi z$ fonksiyonunun $0$ dışındaki sıfırlarının cinsi $1$, $\cos \sqrt{z}$ fonksiyonunun sıfırlarının cinsi $0$'dır.

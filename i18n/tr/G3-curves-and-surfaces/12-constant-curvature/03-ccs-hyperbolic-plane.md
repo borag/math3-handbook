@@ -1,7 +1,7 @@
 ---
 title: Hiperbolik düzlem
 source: content/G3-curves-and-surfaces/12-constant-curvature/03-ccs-hyperbolic-plane.md
-source_hash: "5ca4e22c"
+source_hash: "aed77945"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Açık yarı düzlem $\{ (u, v) : v > 0 \}$ üzerinde şu birinci temel formla v
 $$ E = G = \frac{1}{v^2} , \qquad F = 0 , \qquad ds^2 = \frac{du^2 + dv^2}{v^2} . $$ {#eq:ccs-hyperbolic-metric}
 :::
 
+::: lean def:ccs-hyperbolic-plane
+:::
+
 $\boldsymbol{\alpha}(t) = (u(t), v(t))$, $a \le t \le b$ eğrisinin uzunluğu $\int_a^b \sqrt{u'^2 + v'^2}\,/\,v\;dt$ ifadesidir. Bu uzunluk, $1/v$ ağırlığıyla alınmış Öklid uzunluğudur, bu yüzden $u$ ekseninin yakınında uzunluklar sınırsız büyür. Bir $R$ bölgesinin alanı $\iint_R du\,dv/v^2$ ifadesidir. Metrik her noktada Öklid metriğinin bir katıdır, bu yüzden $\mathbb{H}$ içindeki iki eğrinin açısı, onların Öklid açısıdır. Karmaşık sayılar bir formülü kısalttığında bir noktayı $z = u + iv$ diye yazarız.
 
 ::: theorem thm:ccs-hyperbolic-curvature (Hiperbolik düzlemin eğriliği ve izometrileri)
@@ -25,6 +28,9 @@ Hiperbolik düzlemin her noktasında Gauss eğriliği $K = -1$'dir. $\mathbb{H}$
 Koordinatlar $\lambda = 1/v^2$ ile izotermaldir. @thm:egr-isothermal gereğince
 $$ K = -\frac{\Delta \log\lambda}{2\lambda} = -\frac{v^2}{2}\,\frac{\partial^2}{\partial v^2}(-2\log v) = -\frac{v^2}{2} \cdot \frac{2}{v^2} = -1 . $$
 Bu dönüşümlerin her biri $\mathbb{H}$'nin kendi üzerine bir difeomorfizmasıdır, bu yüzden @thm:ffm-isometry-criterion gereğince her birinin $\lvert dz \rvert / v$ ifadesini koruduğunu göstermek yeter. Bir öteleme ve yansıma, $\lvert dz \rvert$ ve $v$'yi korur. Bir homoteti ikisini de $c$ ile çarpar. Evirme $w = z/\lvert z \rvert^2 = 1/\bar z$ olduğundan $\lvert dw \rvert = \lvert dz \rvert/\lvert z \rvert^2$ ve $\operatorname{Im} w = v/\lvert z \rvert^2$ olur, oran da $\lvert dz \rvert/v$ kalır.
+:::
+
+::: lean thm:ccs-hyperbolic-curvature
 :::
 
 ## Jeodezikler
@@ -50,6 +56,9 @@ Jeodezik, merkezi $(a, 0)$ ve yarıçapı $r = 1/\lvert c \rvert$ olan yarı çe
 Bir $q$ noktasından düşey doğrultuda bir düşey yarı doğru geçer. Başka her doğrultuda, $q$'dan geçen ve doğrultuya ortogonal olan doğru $u$ eksenini tek bir $(a, 0)$ noktasında keser. Bu merkezli ve $q$'dan geçen yarı çember, $q$'da bu teğete sahip olan eğrilerin tek örneğidir. Bu ilk değerlere sahip jeodezik (@thm:geo-existence) eğrilerden biri boyunca uzanır, dolayısıyla bu eğri boyunca uzanır. $u = a + r\cos\phi$, $v = r\sin\phi$ yazımındaki $\phi$ açısında uzunluk elemanı $d\phi/\sin\phi$'dir ve bunun integrali $\phi = 0$ ve $\phi = \pi$ noktalarında ıraksar. Bu yüzden bir yarı çember üzerindeki jeodezik, uçlardan birine ulaşmak için sonsuz zamana ihtiyaç duyar ve her $t$ için tanımlıdır.
 :::
 
+::: lean thm:ccs-hyperbolic-geodesics
+:::
+
 @fig:ccs-half-plane içindeki resim bir noktadan geçen jeodezikleri gösteriyor. $\mathbb{H}$'nin her iki noktası tek bir jeodezik üzerinde yer alır. Bir $\gamma$ jeodeziğinin dışındaki bir noktadan, $\gamma$'yı kesmeyen sonsuz sayıda jeodezik geçer. Yani Öklid'in paralellik aksiyomu $\mathbb{H}$'de sağlanmaz, düzlem geometrisinin diğer aksiyomları sağlanır. Bu, Beltrami'nin 1868'de bulduğu Öklid dışı geometri modelidir [@beltrami1868]. $(0, v_1)$ ve $(0, v_2)$ noktalarının uzaklığı $\lvert \log(v_2/v_1) \rvert$'dir (@exr:ccs-distance).
 
 ## Üçgenler
@@ -62,6 +71,9 @@ $\mathbb{H}$ içinde açıları $\alpha$, $\beta$, $\gamma$ olan bir $T$ jeodezi
 
 ::: proof
 Yarı düzlem tek bir haritadır ve $T$ onun içinde basit bir bölgedir. @thm:lgb-angle-sum gereğince $\alpha + \beta + \gamma = \pi + \iint_T K\,dA = \pi - \operatorname{area}(T)$ olur.
+:::
+
+::: lean prop:ccs-hyperbolic-area
 :::
 
 ::: figure fig:ccs-half-plane {fig=g3-ccs-half-plane width=1.0}

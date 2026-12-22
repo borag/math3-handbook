@@ -1,7 +1,7 @@
 ---
 title: Holomorf fonksiyonlar
 source: content/N5-complex-analysis/01-holomorphic/07-hol-holomorphic.md
-source_hash: "1e1ada96"
+source_hash: "6c45dc01"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Bir noktadaki karmaşık türev pek az şey söyler: $|z|^2$ fonksiyonunun $0$'d
 $U \subseteq \mathbb{C}$ açık olsun. Bir $f \colon U \to \mathbb{C}$ fonksiyonu, $U$'nun her noktasında karmaşık türevlenebilir ise $f$'ye $U$ üzerinde **holomorf fonksiyon** (holomorphic function) denir. $U$ üzerindeki holomorf fonksiyonların kümesini $H(U)$ ile yazarız. Bir fonksiyon, bir $D(a, r)$ diski üzerinde holomorf ise $a$ noktasında holomorftur.
 :::
 
+::: lean def:hol-holomorphic
+:::
+
 ::: definition def:hol-entire (Tam fonksiyon)
 Bütün $\mathbb{C}$ üzerinde holomorf olan bir fonksiyona **tam fonksiyon** (entire function) denir.
+:::
+
+::: lean def:hol-entire
 :::
 
 Polinomlar tam fonksiyondur ve $p/q$ rasyonel fonksiyonu, $q \neq 0$ olan açık küme üzerinde holomorftur. @ex:hol-exponential-cr örneğindeki fonksiyon bir tam fonksiyondur. @prop:hol-rules gereğince, holomorf fonksiyonların toplamları, çarpımları ve bileşkeleri holomorftur. Paydasının sıfırı olmayan bölümler de holomorftur. Böylece $H(U)$ bir halkadır ve $\mathbb{C}$ üzerinde bir vektör uzayıdır. @sec:hol-complex-derivative gereğince, $\bar z$, $\operatorname{Re} z$ ve $|z|$ fonksiyonları hiçbir açık küme üzerinde holomorf değildir.
@@ -28,6 +34,9 @@ $U$ bir bölge olsun ve $f \in H(U)$, $U$ üzerinde $f' = 0$ olsun. O zaman $f$ 
 
 ::: proof
 $f = u + iv$ yazalım. @thm:hol-cauchy-riemann gereğince $u_x + i v_x = f' = 0$ ve $v_y - i u_y = f' = 0$ olur, dolayısıyla $u$ ve $v$'nin dört kısmi türevinin hepsi $U$ üzerinde sıfırdır. $[p, q]$, $U$ içinde gerçek eksene paralel bir doğru parçası olsun. Bu parça üzerinde $u$, türevi $u_x = 0$ olan bir $x$ fonksiyonudur. Bu yüzden N1'deki ortalama değer teoremi gereğince $u(p) = u(q)$ olur. Aynısı $v$ için de geçerlidir. Sanal eksene paralel doğru parçaları için $u_y = v_y = 0$ kullanırız. @prop:hol-region-polygonal gereğince, $U$'nun herhangi iki noktası bu türden doğru parçalarından oluşan bir yolla birleştirilir. Böylece $f$ her iki noktada da aynı değeri alır.
+:::
+
+::: lean thm:hol-zero-derivative
 :::
 
 Bölge olması önemlidir: @ex:hol-not-region örneğindeki fonksiyon için $f' = 0$ olduğu hâlde fonksiyon sabit değildir. @thm:hol-zero-derivative teoreminin birçok sonucu vardır, çünkü bir holomorf fonksiyon üzerindeki birçok koşul türevinin sıfır olmasını zorunlu kılar.

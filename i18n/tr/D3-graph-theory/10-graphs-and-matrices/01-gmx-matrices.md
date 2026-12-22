@@ -1,7 +1,7 @@
 ---
 title: Bir çizgenin matrisleri
 source: content/D3-graph-theory/10-graphs-and-matrices/01-gmx-matrices.md
-source_hash: "81609a9b"
+source_hash: "5c8b92e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $A$ ve $L$ matrisleri simetriktir. Bu yüzden özdeğerleri gerçektir (@thm:sym
 
 ::: definition def:gmx-spectrum (Çizgenin spektrumu)
 Bir $G$ çizgesinin **spektrum**u (spectrum), komşuluk matrisinin özdeğerlerinin, her biri katlılığı kadar yazılarak oluşturulan $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_n$ listesidir. Laplace spektrumu, $L$'nin özdeğerlerinin $\mu_1 \le \mu_2 \le \dots \le \mu_n$ listesidir.
+:::
+
+::: lean def:gmx-spectrum
 :::
 
 Köşeleri yeniden numaralamak, bir permütasyon matrisi $P$ için $A$ yerine $P^{\mathsf T}AP$ koyar ve bu matrisin özdeğerleri aynıdır. Yani spektrum yalnızca çizgeye bağlıdır. Özdeğerlerin toplamı izdir ve $A^k$'nin özdeğerleri $\lambda_i^k$ sayılarıdır. Bu yüzden @eq:gmx-traces şunu verir:
@@ -62,6 +65,9 @@ Altı çizgenin spektrumu; her biri $-3$ ile $4$ arasındaki bir doğru üzerind
 
 ::: definition def:gmx-cospectral (Eşspektrumlu çizgeler)
 Spektrumları aynı olan iki çizge **eşspektrumlu**dur (cospectral).
+:::
+
+::: lean def:gmx-cospectral
 :::
 
 İzomorf çizgeler eşspektrumludur. Tersi geçerli değildir. @prop:gmx-spectra-examples gereğince $K_{1,4}$ yıldızının spektrumu $2, 0, 0, 0, -2$'dir. $C_4$ döngüsünün özdeğerleri $2, 0, 0, -2$'dir ve yalıtılmış bir köşe 0 özdeğerini ekler. Yani $K_{1,4}$ ile fazladan bir köşeli $C_4$, @fig:gmx-cospectral içinde görüldüğü gibi eşspektrumludur. Bunlardan biri bağlantılı, öbürü değildir ve dereceleri farklıdır. Yani spektrum bir çizgenin bağlantılı olup olmadığını söylemez. Ama $n$'yi, $m$'yi ve üçgen sayısını söyler. İki çizgenin Laplace spektrumları farklıdır: yıldız için $0, 1, 1, 1, 5$, öbür çizge için $0, 0, 2, 2, 4$. @thm:laplacian-components gereğince iki sıfır, iki bileşeni gösterir.

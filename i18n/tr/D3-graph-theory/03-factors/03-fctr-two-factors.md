@@ -1,7 +1,7 @@
 ---
 title: 2-faktörler
 source: content/D3-graph-theory/03-factors/03-fctr-two-factors.md
-source_hash: "48659195"
+source_hash: "53f30396"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ En iyi 2-faktörizasyon yalnızca Hamilton döngülerini kullanır.
 
 ::: definition def:fctr-hamiltonian-decomposition (Hamilton ayrışımı)
 Bir çizgenin **Hamilton ayrışımı** (Hamiltonian decomposition), her 2-faktörün bir Hamilton döngüsü olduğu bir 2-faktörizasyondur.
+:::
+
+::: lean def:fctr-hamiltonian-decomposition
 :::
 
 $K_{2k+1}$ tam çizgesi $2k$-düzenlidir ve Walecki 1880'lerde onun bir Hamilton ayrışımını buldu. $2k$ köşeyi bir çemberin üzerine, bir $\infty$ köşesini de merkeze yerleştirin. Çemberin içinden geçen paralel kirişlerden oluşan ve $\infty$ üzerinden kapanan bir zikzak bir Hamilton döngüsüdür. @fig:fctr-walecki içindeki gibi, bu döngünün $k$ dönmüş hâli her ayrıtı bir kez kullanır.

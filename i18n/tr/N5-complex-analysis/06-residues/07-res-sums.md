@@ -1,7 +1,7 @@
 ---
 title: Serilerin toplamları
 source: content/N5-complex-analysis/06-residues/07-res-sums.md
-source_hash: "b2406877"
+source_hash: "b54b1941"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ \sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 
 ::: proof
 @thm:res-series-sum teoremini, tek kutbu $0$ olan $f(z) = \frac{1}{z^2}$ fonksiyonuna uygulayın. @sec:res-residues kısmında @eq:res-cot-series serisinden bulunduğu gibi, $\frac{\pi \cot \pi z}{z^2}$ fonksiyonunun $0$'daki rezidüsü $-\frac{\pi^2}{3}$'tür. Böylece $\sum_{n \ne 0} \frac{1}{n^2} = \frac{\pi^2}{3}$ olur ve $n$ ile $-n$ için terimler eşittir.
+:::
+
+::: lean prop:res-basel
 :::
 
 @fig:res-basel serinin ne kadar yavaş yakınsadığını gösteriyor. $N$ terimden sonraki hata $\sum_{n > N} \frac{1}{n^2}$'dir ve N1'deki integral testi gereğince $\frac{1}{N + 1}$ ile $\frac{1}{N}$ arasındadır. Rezidü hesabı limiti hemen verir.

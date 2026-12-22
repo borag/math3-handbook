@@ -1,7 +1,7 @@
 ---
 title: Düaliteler
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
-source_hash: "b69b9119"
+source_hash: "ed52b416"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ En yararlı denkliklerin bazıları okları ters çevirir. Bir uzay ve onun dual
 $\mathcal{C}$ ile $\mathcal{D}$ arasında bir $\mathcal{C}^{\mathrm{op}} \simeq \mathcal{D}$ kategorilerin denkliğine **düal denklik** (dual equivalence) denir. O zaman $\mathcal{C}$ ve $\mathcal{D}$ düal denk (dually equivalent) kategorilerdir.
 :::
 
+::: lean def:eqv-dual
+:::
+
 Açık yazılırsa düal denklik, $1_{\mathcal{C}} \cong G \circ F$ ve $1_{\mathcal{D}} \cong F \circ G$ doğal izomorfizmalarıyla birlikte $F \colon \mathcal{C} \to \mathcal{D}$ ve $G \colon \mathcal{D} \to \mathcal{C}$ kontravaryant funktörlerinden oluşan bir çifttir. İki kontravaryant funktörün bileşkesi kovaryanttır, bu yüzden iki bileşke de olağan anlamda funktördür. Ölçüte göre bir kontravaryant funktör ancak ve ancak her $\mathcal{C}(X, Y) \to \mathcal{D}(F(Y), F(X))$ dönüşümü birebir örten ise ve $\mathcal{D}$'nin her nesnesi bir $F(X)$ ile izomorf ise bir düal denkliğin parçasıdır.
 
 ## Sonlu boyutlu uzaylar
@@ -24,6 +27,9 @@ $V \mapsto V^{*}$, $T \mapsto T'$ funktörü, $\mathsf{FinVect}_K$'nin kendisiyl
 
 ::: proof
 $D \colon \mathsf{FinVect}_K^{\mathrm{op}} \to \mathsf{FinVect}_K$ dual uzay funktörü olsun ve ters aday olarak, öbür yönde kontravaryant bir funktör diye okunan $D$'nin kendisini alalım. İki bileşke de $V$'yi $V^{**}$'ye ve $T$'yi $T''$'ye gönderir. $E_V \colon V \to V^{**}$ değerlendirme dönüşümleri @thm:fnt-double-dual gereğince doğaldır ve sonlu boyutta izomorfizmadır (A2, @thm:dual-double-dual). Dolayısıyla $E$, $\mathsf{FinVect}_K$ üzerindeki funktörler için $1 \Rightarrow D \circ D^{\mathrm{op}}$ doğal izomorfizmasıdır. Karşıt kategoride okunursa $E_V^{-1}$ tersleri, $\mathsf{FinVect}_K^{\mathrm{op}}$ üzerinde $1 \Rightarrow D^{\mathrm{op}} \circ D$ doğal izomorfizmasını verir. @fig:eqv-dual-vect, $E$'nin doğallık karesini gösterir.
+:::
+
+::: lean thm:eqv-dual-vect
 :::
 
 Doğrusal cebirin iki yönü burada buluşur. Bölüm 2, $\mathbb{Q}$ üzerinde hiçbir $V \to V^{*}$ izomorfizma ailesinin doğal olmadığını gösterdi (@thm:fnt-no-natural-dual). Teorem farklı bir şey söyler: kategori kendi karşıtına denktir ve denklik dual uzay funktörüdür. Bir $U \subseteq V$ alt uzayı bir $V^{*} \to U^{*}$ bölüm dönüşümüne gider, birebir bir dönüşüm örten bir dönüşüme gider ve $T$'nin çekirdeği $T'$'nin eş çekirdeğine karşılık gelir.
@@ -48,6 +54,9 @@ $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}$, $X \mapsto \mathcal{P
 *Her sonlu Boole cebiri bir kuvvet kümesidir.* $B$ sonlu olsun. Bir atom, $B \setminus \{0\}$ kümesinin minimal bir elemanıdır. $A$ atomların kümesi ve $h(b) = \{a \in A : a \le b\}$ olsun. Bir $a$ atomu ve herhangi bir $b$ için $a \wedge b \le a$ olduğundan $a \wedge b$ elemanı $0$ ya da $a$'dır. $a \wedge b = 0$ ise $a = a \wedge (b \vee b') = a \wedge b'$ olur. Yani $a$, $b$'nin ya da $b'$'nin altındadır ve $b \wedge b' = 0$ olduğundan ikisinin birden altında değildir. Dolayısıyla $h(b') = A \setminus h(b)$. Ayrıca ancak ve ancak $a \le b$ ve $a \le c$ ise $a \le b \wedge c$ olur, bu yüzden $h(b \wedge c) = h(b) \cap h(c)$. De Morgan yasasıyla $h$, $\vee$'yu da korur ve $h(0) = \varnothing$, $h(1) = A$'dır. Böylece $h$, $B \to \mathcal{P}(A)$ homomorfizmasıdır.
 
 $B$ sonlu olduğundan, $b \ne 0$ olan her elemanın altında bir atom vardır. $b \ne c$ ise $b \wedge c' \ne 0$ ya da $c \wedge b' \ne 0$ olur, yoksa $b \le c \le b$ olurdu. $b \wedge c'$'nin altındaki bir atom $h(b)$ içindedir ve $h(c)$ içinde değildir, bu yüzden $h$ birebirdir. $S \subseteq A$ için $s$, $S$'nin birleşimi (join) olsun. $a \wedge t$ elemanı $0$'dır ya da hem $a$'ya hem $t$'ye eşittir, bu yüzden $S$ içinde olmayan bir $a$ atomu her $t \in S$ ile $0$'da kesişir. Dağılma özelliğiyle $a \wedge s = 0$ olur ve $h(s) = S$'dir. Böylece $h$, $B \cong \mathcal{P}(A)$ izomorfizmasıdır ve $\mathcal{P}$ her nesneye izomorfizma farkıyla ulaşır.
+:::
+
+::: lean thm:eqv-boolean
 :::
 
 Demek ki sonlu bir Boole cebirinin $2^n$ elemanı vardır ve bir $\mathcal{P}(X) \to \mathcal{P}(Y)$ homomorfizması tek bir $Y \to X$ dönüşümünün ters görüntüsüdür. Bunlardan $|X|^{|Y|}$ tane vardır. @fig:eqv-boolean bir tanesini gösterir.

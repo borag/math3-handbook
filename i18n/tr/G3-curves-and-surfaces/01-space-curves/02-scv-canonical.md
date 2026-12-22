@@ -1,7 +1,7 @@
 ---
 title: Yerel kanonik form
 source: content/G3-curves-and-surfaces/01-space-curves/02-scv-canonical.md
-source_hash: "92f98d24"
+source_hash: "b14a6a0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir eğri, noktalarından birinin yakınında nasıl görünür? Noktadaki Frene
 
 ::: definition def:scv-osculating-plane (Çatının düzlemleri)
 $\boldsymbol{\beta}$, $\kappa(s) > 0$ olan bir birim hızlı eğri olsun ve $\mathbf{T}, \mathbf{N}, \mathbf{B}$ onun $s$ noktasındaki çatısı olsun. $\boldsymbol{\beta}(s)$ noktasından geçen ve $\mathbf{T}$ ile $\mathbf{N}$ tarafından gerilen düzleme eğrinin $s$ noktasındaki **oskülatör düzlem**i (osculating plane) denir. $\boldsymbol{\beta}(s)$ noktasından geçen ve $\mathbf{N}$ ile $\mathbf{B}$ tarafından gerilen düzleme eğrinin **normal düzlem**i (normal plane), $\boldsymbol{\beta}(s)$ noktasından geçen ve $\mathbf{T}$ ile $\mathbf{B}$ tarafından gerilen düzleme de **rektifiyan düzlem**i (rectifying plane) denir.
+:::
+
+::: lean def:scv-osculating-plane
 :::
 
 Yani oskülatör düzlem, $(\mathbf{x} - \boldsymbol{\beta}(s)) \cdot \mathbf{B} = 0$ olan $\mathbf{x}$ noktalarının kümesidir. Normal düzlemin normal vektörü $\mathbf{T}$, rektifiyan düzlemin normal vektörü $\mathbf{N}$'dir. N2'deki oskülatör çember (@def:osculating-circle) oskülatör düzlemde yer alır. Herhangi bir parametreyle verilen bir eğri için @eq:scv-frame-any, $t$ noktasındaki oskülatör düzlemin $\boldsymbol{\gamma}(t)$ noktasından geçen, $\boldsymbol{\gamma}'(t)$ ile $\boldsymbol{\gamma}''(t)$ tarafından gerilen ve normal vektörü $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}''$ olan düzlem olduğunu gösterir.

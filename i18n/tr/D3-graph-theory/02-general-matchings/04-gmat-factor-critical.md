@@ -1,7 +1,7 @@
 ---
 title: Faktör-kritik çizgeler
 source: content/D3-graph-theory/02-general-matchings/04-gmat-factor-critical.md
-source_hash: "ef582a32"
+source_hash: "cead8956"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ reviewed_by: ""
 $G$ çizgesinin her $v$ köşesi için $G - v$ çizgesinin bir mükemmel eşlemesi varsa $G$ çizgesine **faktör-kritik** (factor-critical) denir.
 :::
 
+::: lean def:gmat-factor-critical
+:::
+
 $K_1$ çizgesi, tek uzunlukta döngüler ve $K_{2k+1}$ tam çizgeleri faktör-kritiktir. Faktör-kritik bir çizgenin köşe sayısı tektir. Çizge aynı zamanda bağlantılıdır. $G$ çizgesinin $K$ ve $L$ gibi iki bileşeni olsaydı, $v \in K$ için $G - v$ çizgesinde $\lvert L \rvert$ çift olurdu, $u \in L$ için $G - u$ çizgesinde ise $\lvert L \rvert$ tek olurdu. En az iki köşesi olan bir iki parçalı çizge faktör-kritik değildir: küçük parçadan bir köşe çıkarılınca büyüklükleri farklı iki parça kalır.
 
 Kulaklar, Bölüm 1'de 2-bağlantılı çizgeleri betimledikleri gibi bu çizgeleri de betimler. @def:kcon-ear-decomposition içindeki tanımı hatırlayın: bir $H$ alt çizgesinin kulağı, iki ucu $H$ içinde, iç köşeleri $H$ dışında olan bir yoldur. $H$ için kapalı kulak, $H$ içinde tek bir köşesi olan bir döngüdür.
 
 ::: definition def:gmat-odd-ear (Tek kulak ayrışımı)
 $G$ çizgesinin **tek kulak ayrışımı** (odd ear decomposition), birleşimi $G$ olan $P_0, P_1, \dots, P_k$ alt çizge dizisidir. Burada $P_0$ tek bir köşedir ve $i \ge 1$ olan her $P_i$, $P_0 \cup \dots \cup P_{i-1}$ için ayrıt sayısı tek olan bir kulak ya da kapalı kulaktır.
+:::
+
+::: lean def:gmat-odd-ear
 :::
 
 $\ell$ ayrıtlı bir kulak $\ell - 1$ yeni köşe getirir, bu sayı çifttir. Bu yüzden tek kulak ayrışımı olan bir çizgenin köşe sayısı tektir ve ayrışımda $P_0$'dan sonra $m - n + 1$ kulak vardır. @fig:gmat-odd-ears dört kulaklı bir tek kulak ayrışımını gösteriyor.

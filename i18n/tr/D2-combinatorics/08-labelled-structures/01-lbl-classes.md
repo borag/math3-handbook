@@ -1,7 +1,7 @@
 ---
 title: Etiketli sınıflar
 source: content/D2-combinatorics/08-labelled-structures/01-lbl-classes.md
-source_hash: "ae37726e"
+source_hash: "ad49b462"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bölüm 7'de bir nesnenin atomlarının hepsi birbirinin aynısıydı: etiketsiz
 ::: definition def:lbl-labelled-class (Etiketli sınıf)
 $n$ büyüklüğünde bir etiketli nesne, $[n] = \{1, \dots, n\}$ kümesi üzerinde, her etiket bir kez kullanılarak kurulmuş bir nesnedir. $n$ büyüklüğündeki nesneleri $n$ büyüklüğünde etiketli nesneler olan bir kombinatoryal sınıfa **etiketli sınıf** (labelled class) denir. Bu sınıfın üstel üreteç fonksiyonu şudur:
 $$ A(x) = \sum_{\alpha \in \mathcal{A}} \frac{x^{\lvert \alpha \rvert}}{\lvert \alpha \rvert !} = \sum_{n \ge 0} a_n \frac{x^n}{n!} . $$ {#eq:lbl-class-egf}
+:::
+
+::: lean def:lbl-labelled-class
 :::
 
 Burada “$[n]$ üzerinde kurulmuş” sözü örneklerdeki anlamdadır: köşe kümesi $[n]$ olan bir çizge, $1, \dots, n$ sayılarının her birini bir kez kullanan bir kelime, $[n]$ kümesinin bir bölüntüsü. Bu bölümde her sınıf etiketli ve her seri üsteldir, bu yüzden şapka koymadan $A(x)$ yazarız. [[exponential-generating-function|Üstel üreteç fonksiyon]] D1'dekinin aynısıdır; yeni olan yalnızca bakış açısıdır. Bölüm 7'deki gibi bu, nesneler üzerinden bir toplamdır ve $n$ büyüklüğündeki her nesne $x^n/n!$ terimini verir.

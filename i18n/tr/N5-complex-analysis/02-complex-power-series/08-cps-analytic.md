@@ -1,7 +1,7 @@
 ---
 title: Analitik fonksiyonlar
 source: content/N5-complex-analysis/02-complex-power-series/08-cps-analytic.md
-source_hash: "25ad0dcc"
+source_hash: "958e8534"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ N1, bir noktanın yakınında bir kuvvet serisinin toplamı olan gerçek bir fon
 $U \subseteq \mathbb{C}$ açık olsun. Bir $r > 0$ sayısı ve $a_n$ karmaşık sayıları için aşağıdaki eşitlik sağlanıyorsa $f : U \to \mathbb{C}$ fonksiyonuna $c \in U$ noktasında **analitik** denir:
 $$ f(z) = \sum_{n=0}^{\infty} a_n (z - c)^n \qquad \text{şu değerler için: } |z - c| < r . $$
 $U$'nun her noktasında analitik olan $f$'ye $U$ üzerinde **karmaşık değişkenli analitik fonksiyon** (analytic function of a complex variable) denir.
+:::
+
+::: lean def:cps-analytic
 :::
 
 @prop:cps-coefficients gereğince $c$ noktasındaki katsayılar $a_n = f^{(n)}(c)/n!$ olur. Yani her noktadaki seri, $f$'nin o noktadaki Taylor serisidir.
@@ -29,6 +32,9 @@ $$ \sum_{n=0}^{\infty} \sum_{k=0}^{\infty} u_{n,k} = \sum_{k=0}^{\infty} \sum_{n
 $|u_{n,k}| \ge 0$ terimleri için her yinelemeli toplam, sonlu $F$ kümeleri üzerindeki $\sum_{(n,k) \in F} |u_{n,k}|$ sonlu toplamlarının $S$ supremumuna eşittir. $A$ ve $B$ sol ve sağ taraf olsun, $\varepsilon > 0$ alalım. $\sum_{F} |u_{n,k}| > S - \varepsilon$ olacak biçimde sonlu bir $F$ kümesi seçelim. O zaman $A - \sum_F u_{n,k}$, $F$ dışındaki terimlerin yinelemeli toplamıdır. Bu yüzden modülü en çok $S - \sum_F |u_{n,k}| < \varepsilon$ olur. Aynısı $B$ için de geçerlidir, dolayısıyla $|A - B| < 2\varepsilon$ ve $A = B$ bulunur.
 :::
 
+::: lean lem:cps-double-series
+:::
+
 ::: theorem thm:cps-recentering (Kuvvet serisi kendi diskinde analitiktir)
 $f(z) = \sum_{n=0}^{\infty} a_n (z - c)^n$ serisinin yarıçapı $R > 0$ olsun ve $|b - c| = r < R$ olsun. O zaman
 $$ f(z) = \sum_{k=0}^{\infty} b_k (z - b)^k \quad \text{şu durumda: } |z - b| < R - r , \qquad b_k = \sum_{n=k}^{\infty} \binom{n}{k} a_n (b - c)^{n-k} = \frac{f^{(k)}(b)}{k!} . $$ {#eq:cps-recentering}
@@ -41,6 +47,9 @@ $$ a_n (z - c)^n = a_n \big( (z - b) + (b - c) \big)^n = \sum_{k=0}^{n} \binom{n
 $k \le n$ için $u_{n,k} = \binom{n}{k} a_n (b - c)^{n-k} (z - b)^k$, $k > n$ için $u_{n,k} = 0$ yazalım. O zaman
 $$ \sum_n \sum_k |u_{n,k}| = \sum_n |a_n| (r + s)^n < \infty , $$
 çünkü $r + s < R$ ve seri kendi diskinin içinde mutlak yakınsar (@thm:cps-cauchy-hadamard). @lem:cps-double-series ile önce $n$ üzerinden toplayabiliriz. Bu, $f(z) = \sum_k b_k (z - b)^k$ sonucunu verir. $b_k$ için seri, çift serinin bir parçası olarak mutlak yakınsar. Yeni serinin yarıçapı en az $R - r$ olduğundan @prop:cps-coefficients, $b_k = f^{(k)}(b)/k!$ sonucunu verir.
+:::
+
+::: lean thm:cps-recentering
 :::
 
 $b$ etrafındaki gerçek yarıçap $R - r$'den büyük olabilir. @fig:cps-recentering, $c = 0$, $R = 1$ ve $b = -1/2$ ile $f(z) = 1/(1 - z)$ durumunu gösteriyor. Burada
@@ -65,6 +74,9 @@ $$ \frac{1}{g(z)} = \frac{1}{b_0} \sum_{m=0}^{\infty} u(z)^m . $$
 Her $u^m$, katsayılarının modülleri en çok $v^m$'nin katsayılarının modülleri kadar olan bir kuvvet serisidir. $\sum_m v(|z - c|)^m < \infty$ olduğundan @lem:cps-double-series, $z - c$ kuvvetlerini toplamamıza izin verir. Bu, $1/g$ için bir kuvvet serisi verir. Sonra $f/g = f \cdot (1/g)$ olur.
 :::
 
+::: lean prop:cps-analytic-operations
+:::
+
 Dolayısıyla rasyonel fonksiyonlar paydanın $0$ olmadığı yerlerde analitiktir. $e^z$, $\sin z$ ve $\cos z$ ise @thm:cps-recentering ile $\mathbb{C}$ üzerinde analitiktir.
 
 ::: example ex:cps-log-analytic (Esas logaritma analitiktir)
@@ -79,6 +91,9 @@ Bir $U$ açık kümesi üzerinde analitik olan fonksiyon $U$ üzerinde holomorft
 
 ::: proof
 @thm:cps-holomorphic ile $f$, her $c \in U$ noktasında karmaşık türevlenebilirdir ve $f'$, $c$ yakınında türev serisidir; bu da yine $c$ etrafında bir kuvvet serisidir. Tümevarım ve @prop:cps-coefficients gerisini verir.
+:::
+
+::: lean cor:cps-analytic-holomorphic
 :::
 
 Bölüm 4 bunun tersini ispatlar. Gerçek doğruda tersi geçersizdir (@pit:cps-real-series).

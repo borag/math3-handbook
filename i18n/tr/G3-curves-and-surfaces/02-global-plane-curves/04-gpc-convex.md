@@ -1,7 +1,7 @@
 ---
 title: Dışbükey eğriler ve toplam eğrilik
 source: content/G3-curves-and-surfaces/02-global-plane-curves/04-gpc-convex.md
-source_hash: "7c20dd61"
+source_hash: "a18f24b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir elips her zaman aynı yana kıvrılır. Böbrek biçimli bir eğri uzunluğu
 
 ::: definition def:gpc-convex-curve (Dışbükey eğri)
 Basit kapalı regüler bir düzlem eğrisinin her noktası için eğri, o noktadaki teğet doğrunun sınırladığı iki kapalı yarı düzlemden birinde kalıyorsa bu eğriye **dışbükey eğri** (convex curve) denir.
+:::
+
+::: lean def:gpc-convex-curve
 :::
 
 Çember dışbükeydir, çünkü bütün çember her teğet doğrunun merkezin bulunduğu tarafında kalır. Yay uzunluğuyla verilen bir $\boldsymbol{\beta}$ eğrisi ve sabit bir $s$ parametresi için, $\boldsymbol{\beta}(u)$ noktasından $\boldsymbol{\beta}(s)$ noktasındaki teğet doğruya işaretli uzaklık [yükseklik fonksiyonu]{.idx} olur:
@@ -42,6 +45,9 @@ Solda: bir noktadaki teğet doğrusuyla bir oval; bütün eğri tek yandadır. O
 $C^2$ sınıfından ve $L$ uzunluğunda kapalı regüler bir $\boldsymbol{\beta}$ eğrisinin, düzlemde ya da uzayda, $\int_0^L \kappa(s)\,ds$ değerine **toplam eğrilik**i (total curvature) denir. Burada $\kappa \ge 0$ eğrinin eğriliğidir.
 :::
 
+::: lean def:gpc-total-curvature
+:::
+
 Bir düzlem eğrisi için $\kappa = \lvert \kappa_s \rvert$ olur ve toplam eğrilik, her dönüşün pozitif sayıldığı teğetin toplam dönmesidir.
 
 ::: corollary cor:gpc-plane-total (Düzlem eğrilerinin toplam eğriliği)
@@ -58,6 +64,9 @@ Uzaydaki bir eğri için eğriliğin işareti yoktur ve dönme indeksinin bir an
 
 ::: definition def:gpc-tangent-indicatrix (Teğet göstergesi)
 $\mathbb{R}^3$ içindeki birim hızlı bir $\boldsymbol{\beta}$ eğrisinin **teğet göstergesi** (tangent indicatrix), birim küre $S^2$ üzerindeki $\mathbf{T} = \boldsymbol{\beta}'$ eğrisidir. @fig:gpc-indicatrix bir örnek gösteriyor.
+:::
+
+::: lean def:gpc-tangent-indicatrix
 :::
 
 $\boldsymbol{\beta}$ kapalı ve $C^2$ sınıfındansa gösterge $C^1$ sınıfından kapalı bir eğridir ve uzunluğu $\int_0^L \lVert \mathbf{T}' \rVert\,ds = \int_0^L \kappa\,ds$, yani $\boldsymbol{\beta}$'nın toplam eğriliğidir. $\kappa = 0$ olan yerlerde durabilir, bu yüzden regüler olması gerekmez. Fenchel teoreminin ispatı, küre üzerindeki eğriler hakkında iki olguya ihtiyaç duyar.

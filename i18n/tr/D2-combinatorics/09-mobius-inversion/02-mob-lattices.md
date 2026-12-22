@@ -1,7 +1,7 @@
 ---
 title: Kafesler
 source: content/D2-combinatorics/09-mobius-inversion/02-mob-lattices.md
-source_hash: "48dd8bd4"
+source_hash: "0a5924b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir kümenin alt kümelerinde iki $S$ ve $T$ kümesinin ikisinin de üstünde ka
 
 ::: definition def:mob-lattice (Kafes)
 Her $s, t$ eleman çiftinin bir [[least-upper-bound|en küçük üst sınırı]] $s \vee t$, yani birleşimi (join), ve bir [[greatest-lower-bound|en büyük alt sınırı]] $s \wedge t$, yani kesişimi (meet), olan bir $L$ kısmi sıralı kümesine **kafes** (lattice) denir.
+:::
+
+::: lean def:mob-lattice
 :::
 
 F1'e göre bir en küçük üst sınır varsa tektir. Bu yüzden $s \vee t$ ve $s \wedge t$ iyi tanımlıdır. Tümevarımla $L$'nin boş olmayan her sonlu alt kümesinin bir birleşimi ve bir kesişimi vardır. Dolayısıyla sonlu bir kafesin bir en küçük elemanı $\hat{0}$ vardır: bütün elemanlarının kesişimidir. Bir de en büyük elemanı $\hat{1}$ vardır. Bir kafesin her aralığı yine aynı kesişim ve birleşim işlemleriyle bir kafestir.
@@ -42,6 +45,9 @@ Dördüncü kafes, @fig:mob-opening içindeki kafestir.
 
 ::: definition def:mob-partition-lattice (Bölüntü kafesi)
 $\sigma$ ve $\tau$, $[n]$ kümesinin küme bölüntüleri olsun. $\sigma$'nın her bloğu $\tau$'nun bir bloğunun içinde kalıyorsa $\sigma$, $\tau$'yu inceltir ve $\sigma \le \tau$ yazılır. $[n]$'nin küme bölüntüleri, inceltme ile sıralanınca **bölüntü kafesi** (partition lattice) $\Pi_n$'yi oluşturur.
+:::
+
+::: lean def:mob-partition-lattice
 :::
 
 İnceltme bir kısmi sıralamadır. $\Pi_n$'nin en küçük elemanı $\hat{0}$, $n$ tek elemanlı bloktan oluşan bölüntüdür. En büyük eleman $\hat{1}$, tek bloklu bölüntüdür. $\sigma \wedge \tau$ kesişiminin blokları, $\sigma$'nın bir bloğu ile $\tau$'nun bir bloğunun boş olmayan kesişimleridir. $\sigma \vee \tau$ birleşimi, $i = i_0, i_1, \dots, i_m = j$ dizisinde her iki komşu $\sigma$'nın ya da $\tau$'nun aynı bloğundaysa $i$ ile $j$'yi aynı bloğa koyar. Demek ki $\Pi_n$ bir kafestir. Eleman sayısı, D1'deki [[bell-number|Bell sayısına]] eşittir. Kafes derecelidir ve $k$ bloklu bir bölüntünün rankı $n - k$'dır. Rankı $n - k$ olan $S(n, k)$ eleman vardır.

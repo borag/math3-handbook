@@ -1,7 +1,7 @@
 ---
 title: Üstel dönüşüm
 source: content/G3-curves-and-surfaces/08-geodesics/05-geo-exponential.md
-source_hash: "3ca5f664"
+source_hash: "c126121a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\mathbf{p}$ noktasından jeodezikler her yöne doğru çıkar. Bunların her bi
 ::: definition def:geo-exponential-map (Üstel dönüşüm)
 $\mathbf{p} \in S$ olsun. $\boldsymbol{\gamma}_{\mathbf{w}}(0) = \mathbf{p}$ ve $\boldsymbol{\gamma}_{\mathbf{w}}'(0) = \mathbf{w}$ koşullarını sağlayan $\boldsymbol{\gamma}_{\mathbf{w}}$ jeodeziğinin $[0, 1]$ üzerinde tanımlı olduğu her $\mathbf{w} \in T_{\mathbf{p}}S$ için $\mathbf{p}$ noktasındaki **üstel dönüşüm** (exponential map) şöyle tanımlanır:
 $$ \exp_{\mathbf{p}}(\mathbf{w}) = \boldsymbol{\gamma}_{\mathbf{w}}(1) . $$ {#eq:geo-exp}
+:::
+
+::: lean def:geo-exponential-map
 :::
 
 @thm:geo-existence teoreminin 4. maddesine göre $\exp_{\mathbf{p}}(t\mathbf{w}) = \boldsymbol{\gamma}_{t\mathbf{w}}(1) = \boldsymbol{\gamma}_{\mathbf{w}}(t)$ olur. Yani $\mathbf{0}$ ile $\mathbf{w}$ arasındaki doğru parçasının görüntüsü, $\mathbf{p}$ noktasından $\mathbf{w}$ başlangıç hızıyla çıkan jeodeziğin $1$ zamanına kadar olan parçasıdır. Jeodeziğin hızı sabit ve $\lVert \mathbf{w} \rVert$ olduğu için bu parçanın uzunluğu $\lVert \mathbf{w} \rVert$'dir. Dönüşüm, teğet düzlemi radyal doğruları germeden yüzeyin üzerine yatırır.

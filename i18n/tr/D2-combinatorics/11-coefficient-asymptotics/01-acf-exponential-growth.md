@@ -1,7 +1,7 @@
 ---
 title: Üstel büyüme
 source: content/D2-combinatorics/11-coefficient-asymptotics/01-acf-exponential-growth.md
-source_hash: "9f01d922"
+source_hash: "d90b6ad5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Gerçek ya da karmaşık sayılardan oluşan bir $(a_n)$ dizisi ve bir $K \ge 0$
 2. sonsuz sayıda $n$ için $\lvert a_n \rvert \ge (K - \varepsilon)^n$.
 
 $\lvert a_n \rvert^{1/n}$ sayıları sınırsızsa büyüme hızı $\infty$'dur.
+:::
+
+::: lean def:acf-growth-rate
 :::
 
 Her dizinin tek bir büyüme hızı vardır: bu, $\lvert a_n \rvert^{1/n}$ dizisinin alt dizilerinin limitlerinin en büyüğüdür, yani N1'deki üst limittir. $\lvert a_n \rvert^{1/n}$ dizisinin limiti varsa büyüme hızı bu limittir. Diziyi her $(1 + \varepsilon)^n$ çarpanından daha az değiştiren bir çarpan büyüme hızında kaybolur: $n^{3/n} \to 1$ olduğu için $n^3 2^n$ ve $2^n / n$ dizilerinin ikisinin de büyüme hızı 2'dir. Yani büyüme hızı, @eq:acf-shape içindeki $K$'yi görür, başka bir şeyi görmez.

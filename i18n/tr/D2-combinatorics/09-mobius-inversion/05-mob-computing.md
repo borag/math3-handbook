@@ -1,7 +1,7 @@
 ---
 title: Möbius fonksiyonlarını hesaplamak
 source: content/D2-combinatorics/09-mobius-inversion/05-mob-computing.md
-source_hash: "65b0bc76"
+source_hash: "5760feff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ burada çarpım, $n$'yi bölen asallar üzerinden alınır.
 $k \in [n]$ sayılarını, $n$'nin bir böleni olan $d = n/\gcd(k, n)$ değerine göre ayırın. $k = (n/d) j$ yazın. O zaman ancak ve ancak $1 \le j \le d$ ve $\gcd(j, d) = 1$ ise $\gcd(k, n) = n/d$ olur. Yani $d$'nin bu değerini veren $\varphi(d)$ tane $k$ sayısı vardır ve $d \mid n$ üzerinden $\varphi(d)$ toplamı $n$ eder.
 
 $f = \varphi$ ve $g(n) = n$ ile @eq:mob-classical gereğince $\varphi(n) = \sum_{d \mid n} \mu(n/d) \, d$ olur. $d \mapsto n/d$ değişikliğinden sonra bu, ilk formüldür. Toplama yalnızca karesiz $d$'ler katkı verir ve $\mu(d)/d$, $p \mid d$ asalları üzerinden $-1/p$ sayılarının çarpımıdır. Dolayısıyla karesiz bölenler üzerinden $\mu(d)/d$ toplamı, $\prod_{p \mid n} (1 - 1/p)$ çarpımını açar.
+:::
+
+::: lean prop:mob-totient-sum
 :::
 
 ## Alt uzaylar

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/04-q-analogues/exercises.md
-source_hash: "b51ba47a"
+source_hash: "2f4919dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ $P_n(x) = \prod_{i=0}^{n-1} (1 + q^i x)$ olsun. $P_n(x) = (1 + x) \, P_{n-1}(qx)
 ::: exercise exr:qan-alternating-sum {level=3 lean=true}
 1. $n \ge 1$ için $\sum_{k=0}^{n} (-1)^k q^{\binom{k}{2}} \binom{n}{k}_q = 0$ olduğunu gösterin.
 2. Tek $n$ için $\sum_{k=0}^{n} (-1)^k \binom{n}{k}_q = 0$ olduğunu gösterin. Toplamı $n = 2$ ve $n = 4$ için hesaplayın.
+:::
+
+::: lean exr:qan-alternating-sum
 :::
 
 ::: exercise exr:qan-euler-products {level=3}

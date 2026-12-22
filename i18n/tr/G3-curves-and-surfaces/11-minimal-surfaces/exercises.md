@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/exercises.md
-source_hash: "a5b58d60"
+source_hash: "9c05c51d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -149,4 +149,7 @@ example (a z : ℝ) (ha : a ≠ 0) :
 ```
 
 Birinci kısım, $\rho'' = \cosh(z/a)/a$ olduğundan, açılmış $\rho\rho''$ ifadesidir. Mathlib'de harmonik fonksiyonlar `InnerProductSpace.HarmonicOnNhd` olarak da bulunur. @thm:msf-harmonic teoreminin Mathlib'deki bir ifadesi bunun dışında neye ihtiyaç duyar?
+:::
+
+::: lean exr:msf-lean
 :::

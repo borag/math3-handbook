@@ -1,7 +1,7 @@
 ---
 title: Jeodezik eğrilik
 source: content/G3-curves-and-surfaces/08-geodesics/02-geo-geodesic-curvature.md
-source_hash: "0d3a6f21"
+source_hash: "e3f5bed6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \kappa_g = \langle \boldsymbol{\alpha}'', \mathbf{N} \times \mathbf{T} \rangl
 Herhangi bir parametreli regüler eğri için bir noktadaki $\kappa_g$, eğrinin aynı yöndeki yay uzunluğu yeniden parametrizasyonunun o noktadaki jeodezik eğriliğidir.
 :::
 
+::: lean def:geo-geodesic-curvature
+:::
+
 $\mathbf{N} = (0, 0, 1)$ normaline sahip bir düzlemde $\mathbf{N} \times \mathbf{T}$ vektörü $J\mathbf{T}$'dir ve $\kappa_g$, @def:gpc-signed-curvature içindeki işaretli eğrilik $\kappa_s$ olur. Yani jeodezik eğriliğin, $\kappa_s$ gibi bir işareti vardır. $\mathbf{N}$'yi ya da eğrinin yönünü değiştirirsek işareti değişir.
 
 ::: theorem thm:geo-curvature-split (Eğrilik iki kısma ayrılır)
@@ -30,6 +33,9 @@ Jeodezik eğrilik yalnızca birinci temel forma ve yönlendirmeye bağlıdır: y
 $\langle \mathbf{T}, \mathbf{T} \rangle = 1$ olduğundan türev $\langle \boldsymbol{\alpha}'', \mathbf{T} \rangle = 0$ verir. Böylece $\boldsymbol{\alpha}''$, ortonormal tabanın diğer iki vektörünün bir bileşimidir. Katsayılar $\langle \boldsymbol{\alpha}'', \mathbf{N} \rangle = k_n$ (@eq:gmap-kn) ve $\langle \boldsymbol{\alpha}'', \mathbf{N} \times \mathbf{T} \rangle = \kappa_g$ olur. Teğet düzleme izdüşüm $\mathbf{N}$'li terimi kaldırır ve ikinci formülü verir. Üçüncü formül Pisagor teoremidir, çünkü $\kappa = \lVert \boldsymbol{\alpha}'' \rVert$.
 
 Son iddia için ikinci formül $\kappa_g = \langle D\boldsymbol{\alpha}'/ds, \mathbf{N} \times \mathbf{T} \rangle$ verir. $\mathbf{N}$ ile aynı yönlendirmeye sahip bir $\mathbf{x}$ haritasında $\mathbf{N} \times \mathbf{T}$ vektörü, $\langle \mathbf{w}, \mathbf{T} \rangle = 0$ olan ve $(\mathbf{T}, \mathbf{w})$ çiftinin $\mathbf{x}_u$, $\mathbf{x}_v$ tabanında pozitif determinanta sahip olduğu birim teğet vektör $\mathbf{w}$'dir. Dolayısıyla bu tabandaki katsayıları yalnızca $E$, $F$, $G$'ye ve $\mathbf{T}$'nin katsayılarına bağlıdır. $D\boldsymbol{\alpha}'/ds$ vektörünün katsayıları, @thm:geo-covariant-intrinsic gereğince yalnızca $E$, $F$, $G$'ye bağlıdır. Yönlendirmeyi koruyan bir $\boldsymbol{\varphi}$ yerel izometrisi, $\mathbf{x}$ haritasını aynı $E$, $F$, $G$'ye ve görüntünün yönlendirmesine sahip $\boldsymbol{\varphi} \circ \mathbf{x}$ haritasına götürür. Bu yüzden katsayıları değiştirmez.
+:::
+
+::: lean thm:geo-curvature-split
 :::
 
 Demek ki $S$ üzerindeki bir eğrinin $\kappa\,\mathbf{n}$ eğrilik vektörünün yüzeyi çaprazlayan bir kısmı ve yüzey boyunca uzanan bir kısmı vardır. Birinci kısım, @thm:gmap-meusnier gereğince aynı teğete sahip bütün eğriler için aynıdır. İkinci kısım, yüzey üzerindeki bir böceğin hissettiği dönmedir ve yalnızca ikincisi içseldir.

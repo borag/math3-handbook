@@ -1,7 +1,7 @@
 ---
 title: Laurent serilerini hesaplamak
 source: content/N5-complex-analysis/05-laurent/02-laur-examples.md
-source_hash: "247ba810"
+source_hash: "ffc08498"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ $$ \frac{z}{e^z - 1} + \frac{z}{2} = \frac{z}{2} \cdot \frac{e^z + 1}{e^z - 1} .
 $z$ yerine $-z$ yazın ve kesrin payını ve paydasını $-e^z$ ile çarpın. Sağ taraf değişmez, yani çift bir fonksiyondur. Serisinde tek kuvvet yoktur ve katsayıları, $n = 1$ dışında, @eq:laur-bernoulli katsayılarıdır. Bu yüzden her tek $n \ge 3$ için $B_n = 0$.
 
 4. Madde 3'teki çift fonksiyonda $z = 2iw$ alın. $e^{2iw} + 1 = 2 e^{iw} \cos w$ ve $e^{2iw} - 1 = 2i e^{iw} \sin w$ olduğundan (@eq:cps-sin-cos-exp), fonksiyon $iw \cos w / (i \sin w) = w \cot w$ olur. Serisi, $|2iw| < 2\pi$, yani $|w| < \pi$ için $\sum_k B_{2k} (2iw)^{2k}/(2k)!$ olur. $w$'ye bölün.
+:::
+
+::: lean prop:laur-bernoulli
 :::
 
 Madde 2 sayıları birer birer hesaplar. $n = 2$ için $1 - \frac32 + 3B_2 = 0$ verir, yani $B_2 = \frac16$. $n = 4$ için $B_4 = -\frac{1}{30}$, sonra $B_6 = \frac{1}{42}$ bulunur. Böylece $\cot z$ fonksiyonunun $0 < |z| < \pi$ delinmiş diski üzerindeki Laurent serisi @eq:laur-cot elde edilir. Sayı teorisinde aynı sayılar $1^m + 2^m + \dots + N^m$ toplamlarını verir ve Bölüm 12 bunlardan $\sum 1/n^{2k}$ toplamlarını bulur.

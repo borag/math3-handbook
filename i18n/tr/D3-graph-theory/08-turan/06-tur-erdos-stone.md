@@ -1,7 +1,7 @@
 ---
 title: Erdős-Stone teoremi
 source: content/D3-graph-theory/08-turan/06-tur-erdos-stone.md
-source_hash: "1a528cf5"
+source_hash: "08fff0d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $\operatorname{ex}(n, H) / \binom{n}{2}$ oranı, $n$ köşeli ve $H$ içermeyen 
 ::: definition def:tur-turan-density (Turán yoğunluğu)
 Bir $H$ çizgesinin **Turán yoğunluğu** (Turán density) şudur:
 $$ \pi(H) = \lim_{n \to \infty} \frac{\operatorname{ex}(n, H)}{\binom{n}{2}} . $$
+:::
+
+::: lean def:tur-turan-density
 :::
 
 @thm:tur-erdos-simonovits ile, ayrıtı olan her $H$ için $\pi(H) = 1 - \frac{1}{\chi(H) - 1}$ olur. Yani $\pi(K_3) = \pi(C_5) = \pi(\text{Petersen çizgesi}) = \frac{1}{2}$, $\pi(K_4) = \frac{2}{3}$ ve iki parçalı $H$ için $\pi(H) = 0$'dır. Olabilecek tek yoğunluklar $1 - 1/r$ değerleridir. @fig:tur-erdos-stone üç çizge için yoğunlukları gösterir.
