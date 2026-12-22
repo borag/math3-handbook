@@ -10,7 +10,7 @@ Eğilmiş bir tel, masanın neresine koyarsak koyalım ve nasıl çevirirsek çe
 
 ## Uzayın rijit hareketleri
 
-S12, düzlemin bir dönüşümüne, her iki noktanın uzaklığını koruyorsa rijit hareket demişti (@def:mov-rigid). Aynı tanım uzayda da çalışır: $M : \mathbb{R}^3 \to \mathbb{R}^3$ dönüşümü, her $\mathbf{x}, \mathbf{y}$ için $\lVert M(\mathbf{x}) - M(\mathbf{y}) \rVert = \lVert \mathbf{x} - \mathbf{y} \rVert$ eşitliğini sağlıyorsa bir rijit harekettir. Dönmeler, ötelemeler ve düzlemlere göre yansımalar rijit harekettir. Bunların her bileşkesi de öyledir.
+S12, düzlemin bir dönüşümüne, herhangi iki noktanın uzaklığını koruyorsa rijit hareket demişti (@def:mov-rigid). Aynı tanım uzayda da çalışır: $M : \mathbb{R}^3 \to \mathbb{R}^3$ dönüşümü, her $\mathbf{x}, \mathbf{y}$ için $\lVert M(\mathbf{x}) - M(\mathbf{y}) \rVert = \lVert \mathbf{x} - \mathbf{y} \rVert$ eşitliğini sağlıyorsa bir rijit harekettir. Dönmeler, ötelemeler ve düzlemlere göre yansımalar rijit harekettir. Bunların her bileşkesi de öyledir.
 
 ::: proposition prop:scv-rigid-form (Rijit hareketin biçimi)
 Bir $M : \mathbb{R}^3 \to \mathbb{R}^3$ dönüşümü, ancak ve ancak bir ortogonal $Q$ matrisi ve bir $\mathbf{b}$ vektörü için $M(\mathbf{x}) = Q\mathbf{x} + \mathbf{b}$ ise bir rijit harekettir. $Q$ matrisi ve $\mathbf{b}$ vektörü tektir.

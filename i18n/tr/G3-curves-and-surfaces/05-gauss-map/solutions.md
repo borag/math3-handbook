@@ -41,9 +41,9 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:gmap-cylinder
-1. $(x, y, z)$ noktasındaki normal, silindirin doğrularına ve çemberlere ortogonaldir, bu yüzden dışa bakan $(x, y, 0)/r$ birim vektörüdür. Görüntüsü $(\cos u, \sin u, 0)$ noktalarının kümesidir, yani ekvatordur.
-2. Çember boyunca normal noktayla birlikte döner: $d\mathbf{N}_{\mathbf{p}}((-y, x, 0)/r) = (-y, x, 0)/r^2$. Doğru boyunca normal sabittir, bu yüzden $d\mathbf{N}_{\mathbf{p}}(0, 0, 1) = \mathbf{0}$. $d\mathbf{N}_{\mathbf{p}}$ dönüşümünün görüntüsü bir doğrudur, yani rankı $1$'dir.
-3. $W = -d\mathbf{N}$ operatörünün paralel üzerinde özdeğeri $-1/r$, doğru üzerinde $0$'dır. Böylece doğru boyunca $k_1 = 0$, paralel boyunca $k_2 = -1/r$ olur ve Euler formülü gereğince paralelle $\theta$ açısı yapan doğrultuda $k_n = -\cos^2\theta/r$ bulunur.
+1. $(x, y, z)$ noktasındaki normal, silindirin ana doğrularına ve çemberlere ortogonaldir, bu yüzden dışa bakan $(x, y, 0)/r$ birim vektörüdür. Görüntüsü $(\cos u, \sin u, 0)$ noktalarının kümesidir, yani ekvatordur.
+2. Çember boyunca normal noktayla birlikte döner: $d\mathbf{N}_{\mathbf{p}}((-y, x, 0)/r) = (-y, x, 0)/r^2$. Ana doğru boyunca normal sabittir, bu yüzden $d\mathbf{N}_{\mathbf{p}}(0, 0, 1) = \mathbf{0}$. $d\mathbf{N}_{\mathbf{p}}$ dönüşümünün görüntüsü bir doğrudur, yani rankı $1$'dir.
+3. $W = -d\mathbf{N}$ operatörünün paralel üzerinde özdeğeri $-1/r$, ana doğru üzerinde $0$'dır. Böylece ana doğru boyunca $k_1 = 0$, paralel boyunca $k_2 = -1/r$ olur ve Euler formülü gereğince paralelle $\theta$ açısı yapan doğrultuda $k_n = -\cos^2\theta/r$ bulunur.
 :::
 
 ::: solution exr:gmap-graph
@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:gmap-sphere-radius
 1. $\mathbf{p} - \mathbf{c}$ vektörü $\mathbf{p}$ noktasında $S$'ye ortogonaldir ve uzunluğu $r$'dir, bu yüzden $\mathbf{N}(\mathbf{p}) = (\mathbf{p} - \mathbf{c})/r$. Bu, bir afin dönüşümün kısıtlamasıdır, dolayısıyla $d\mathbf{N}_{\mathbf{p}} = \frac{1}{r}\,\mathrm{id}$ ve $W_{\mathbf{p}} = -\frac{1}{r}\,\mathrm{id}$. Her vektör, $-1/r$ özdeğerine sahip bir özvektördür.
-2. @eq:gmap-kn ile $\kappa\cos\theta = -1/r$, yani $\kappa = 1/(r\lvert\cos\theta\rvert) \ge 1/r$. $S$ üzerindeki bir çemberin $\kappa = 1/r$ olması için $\lvert\cos\theta\rvert = 1$ gerekir, yani çemberin düzlemi $\mathbf{c}$'den geçen normal doğruyu içermelidir. Bunlar büyük çemberlerdir.
+2. @eq:gmap-kn ile $\kappa\cos\theta = -1/r$, yani $\kappa = 1/(r\lvert\cos\theta\rvert) \ge 1/r$. $S$ üzerindeki bir çemberde $\lvert\cos\theta\rvert = 1$ olduğunda, yani çemberin düzlemi $\mathbf{c}$'den geçen normal doğruyu içerdiğinde $\kappa = 1/r$ olur. Bunlar büyük çemberlerdir.
 :::
 
 ::: solution exr:gmap-torus-meridian
@@ -72,7 +72,7 @@ reviewed_by: ""
 ::: solution exr:gmap-all-parabolic
 1. @exr:gmap-graph ile $e = h''/w \ne 0$ ve $f = g = 0$. Bu yüzden $eg - f^2 = 0$ ve $B \ne 0$ olur, yani her nokta paraboliktir.
 2. $\mathbf{x}_u = v(-\sin u, \cos u, 0)$ ve $\mathbf{x}_v = (\cos u, \sin u, 1)$ için $\mathbf{x}_u \times \mathbf{x}_v = v(\cos u, \sin u, -1)$ olur ve uzunluğu $v\sqrt2$'dir. İkinci türevler $\mathbf{x}_{uu} = -v(\cos u, \sin u, 0)$, $\mathbf{x}_{uv} = (-\sin u, \cos u, 0)$ ve $\mathbf{x}_{vv} = \mathbf{0}$'dır. Böylece $e = -v/\sqrt2$ ve $f = g = 0$ olur, yani her nokta paraboliktir.
-3. Her iki durumda da @eq:gmap-asymptotic-equation denklemi $e\,u'^2 = 0$ ve $e \ne 0$ olur, bu yüzden $u$ sabittir. Asimptotik eğriler, $v \mapsto (u_0, v, h(u_0))$ doğruları ile koninin $v \mapsto v(\cos u_0, \sin u_0, 1)$ doğrularıdır.
+3. Her iki durumda da @eq:gmap-asymptotic-equation denklemi $e\,u'^2 = 0$ ve $e \ne 0$ olur, bu yüzden $u$ sabittir. Asimptotik eğriler, $v \mapsto (u_0, v, h(u_0))$ doğruları ile koninin $v \mapsto v(\cos u_0, \sin u_0, 1)$ ana doğrularıdır.
 :::
 
 ::: solution exr:gmap-meusnier-circle

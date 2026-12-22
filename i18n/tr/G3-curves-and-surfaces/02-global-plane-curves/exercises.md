@@ -32,7 +32,7 @@ $M(\mathbf{x}) = Q\mathbf{x} + \mathbf{b}$ düzlemin bir rijit hareketi olsun ve
 
 ::: exercise exr:gpc-rectangle-ratio {level=2}
 1. Kenarları $a$ ve $b$ olan bir dikdörtgenin izoperimetrik oranının $\pi ab/(a + b)^2$ olduğunu ve bu oranın kare için en büyük olduğunu gösterin.
-2. Uzunluğu $L$ olan ve $A$ alanını sınırlayan bir kapalı eğrinin, yarıçapı $\sqrt{A/\pi}$'den küçük hiçbir dairenin içinde yer almadığını ve yarıçapı $L/2$ olan bir dairenin içinde yer aldığını gösterin.
+2. Uzunluğu $L$ olan ve $A$ alanını sınırlayan bir kapalı eğrinin, yarıçapı $\sqrt{A/\pi}$'den küçük hiçbir diskin içinde yer almadığını ve yarıçapı $L/2$ olan bir diskin içinde yer aldığını gösterin.
 :::
 
 ::: exercise exr:gpc-closed-condition {level=2}
@@ -112,7 +112,7 @@ Hopf'un Umlaufsatz üzerine makalesinin Nr. 1 ve Nr. 2 bölümlerini okuyun [@ho
 :::
 
 ::: exercise exr:gpc-whitney-paper {level=4 source=whitney1937}
-Whitney'in makalesini okuyun [@whitney1937]. Kendi kendini yalnızca basit kesişimlerle kesen eğriler hakkındaki Teorem 1'ini ve Teorem 2'sini ifade edin ve Teorem 2'nin @thm:gpc-hopf teoremini nasıl verdiğini açıklayın. Teorem 2'yi sekiz şeklinde ve @ex:gpc-index-examples örneğindeki limaçonda kontrol edin.
+Whitney'nin makalesini okuyun [@whitney1937]. Kendi kendini yalnızca basit kesişimlerle kesen eğriler hakkındaki Teorem 1'ini ve Teorem 2'sini ifade edin ve Teorem 2'nin @thm:gpc-hopf teoremini nasıl verdiğini açıklayın. Teorem 2'yi sekiz şeklinde ve @ex:gpc-index-examples örneğindeki limaçonda kontrol edin.
 :::
 
 ::: exercise exr:gpc-hurwitz-paper {level=4 source=hurwitz1902}
@@ -120,5 +120,5 @@ Hurwitz'in makalesinin Nr. 2 ve Nr. 6 bölümlerini okuyun [@hurwitz1902]. $L^2$
 :::
 
 ::: exercise exr:gpc-four-vertex-survey {level=4 source=deturck2006}
-DeTurck, Gluck, Pomerleano ve Vick'in derlemesinin [@deturck2006] Kısım 1 ile 3 arasını okuyun. Osserman'ın dört tepe noktası teoreminin ispatını açıklayın: eğri, kendisini içine alan en küçük çemberle neden en az iki noktada ya da bir yay boyunca kesişir ve her parça neden iki tepe noktası verir? Bir çember kullanmasını, @thm:gpc-four-vertex ispatındaki bir doğrunun kullanımıyla karşılaştırın.
+DeTurck, Gluck, Pomerleano ve Vick'in derlemesinin [@deturck2006] 1-3. kısımlarını okuyun. Dört tepe noktası teoremi için Osserman'ın verdiği ispatı açıklayın: eğri, kendisini içine alan en küçük çemberle neden en az iki noktada ya da bir yay boyunca kesişir ve her parça neden iki tepe noktası verir? Bir çember kullanmasını, @thm:gpc-four-vertex ispatındaki bir doğrunun kullanımıyla karşılaştırın.
 :::

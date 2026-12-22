@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemde sabit hızla giden bir doğrunun ivmesi sıfırdır. Bir yüzeyde ise ivmenin teğet bileşeni olmamasını isteriz, böylece eğri yüzeyden bakıldığında dönmez. Bu eğriler jeodeziklerdir. Denklemlerini bir haritada yazarız, her noktadan her doğrultuda tek bir jeodezik geçtiğini ispatlarız ve en basit yüzeylerin jeodeziklerini buluruz.
+Düzlemde sabit hızla giden bir doğrunun ivmesi sıfırdır. Bir yüzeyde ise ivmenin teğet bileşeni olmamasını isteriz, böylece eğri yüzeyden bakıldığında dönmez. Bu eğriler jeodeziklerdir. Denklemlerini bir haritada yazarız, her noktadan her yönde tek bir jeodezik geçtiğini ispatlarız ve en basit yüzeylerin jeodeziklerini buluruz.
 
 ## Tanım ve denklemler
 
@@ -81,7 +81,7 @@ $\mathbf{p} \in S$ ve $\mathbf{w} \in T_{\mathbf{p}}S$ olsun. $\boldsymbol{\gamm
 ::: theorem thm:geo-existence (Jeodezikler vardır ve tektir)
 $S$ regüler ya da soyut bir yüzey olsun.
 
-1. Her $\mathbf{p} \in S$ ve $\mathbf{w} \in T_{\mathbf{p}}S$ için, $\boldsymbol{\gamma}(0) = \mathbf{p}$ ve $\boldsymbol{\gamma}'(0) = \mathbf{w}$ olan bir $\varepsilon > 0$ ve bir $\boldsymbol{\gamma} \colon (-\varepsilon, \varepsilon) \to S$ jeodeziği vardır.
+1. Her $\mathbf{p} \in S$ ve $\mathbf{w} \in T_{\mathbf{p}}S$ için, bir $\varepsilon > 0$ sayısı ve $\boldsymbol{\gamma}(0) = \mathbf{p}$, $\boldsymbol{\gamma}'(0) = \mathbf{w}$ olan bir $\boldsymbol{\gamma} \colon (-\varepsilon, \varepsilon) \to S$ jeodeziği vardır.
 2. $t = 0$ anında aynı noktaya ve aynı hıza sahip iki jeodezik, aralıklarının kesişiminde çakışır. Bu yüzden böyle bir $\boldsymbol{\gamma}_{\mathbf{w}}$ jeodeziğinin tanımlı olduğu en büyük bir $I_{\mathbf{w}} \ni 0$ açık aralığı vardır.
 3. Her $\mathbf{p}$ noktasının bir $V$ komşuluğu ve öyle $\delta > 0$ ile $\varepsilon > 0$ sayıları vardır ki, her $\mathbf{q} \in V$, $\lVert \mathbf{w} \rVert < \delta$ olan her $\mathbf{w} \in T_{\mathbf{q}}S$ ve $\lvert t \rvert < \varepsilon$ için $\boldsymbol{\gamma}_{\mathbf{w}}(t)$ tanımlıdır. Bir haritada bu, $t$'nin, $\mathbf{q}$ noktasının ve $\mathbf{w}$'nin birlikte pürüzsüz bir fonksiyonudur.
 4. Her $\lambda$ sayısı için, iki tarafın tanımlı olduğu yerde $\boldsymbol{\gamma}_{\lambda\mathbf{w}}(t) = \boldsymbol{\gamma}_{\mathbf{w}}(\lambda t)$ olur.

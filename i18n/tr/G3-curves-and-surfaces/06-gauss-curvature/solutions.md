@@ -35,7 +35,7 @@ reviewed_by: ""
 
 ::: answer chk:gcv-parallel
 1. Silindirde $k_1 = -1/r$ ve $k_2 = 0$'dır, yani $K = 0$ ve $H = -1/(2r)$. @eq:gcv-parallel ile $K^t = 0$ ve $t > -r$ için $H^t = H/(1 - 2Ht) = -1/(2(r + t))$ olur. Paralel yüzey, aynı eksen üzerinde yarıçapı $r + t$ olan silindirdir.
-2. $\iint H\,dA = -4\pi r$ ve $\iint K\,dA = 4\pi$ ile @eq:gcv-steiner-volume $V(t) = 4\pi r^2t + 4\pi rt^2 + \frac{4\pi}{3}t^3 = \frac{4\pi}{3}\big((r + t)^3 - r^3\big)$ verir. Kürenin normal doğruları dışında kesişmediğinden bu, her $t > 0$ için kabuğun hacmidir.
+2. $\iint H\,dA = -4\pi r$ ve $\iint K\,dA = 4\pi$ ile @eq:gcv-steiner-volume $V(t) = 4\pi r^2t + 4\pi rt^2 + \frac{4\pi}{3}t^3 = \frac{4\pi}{3}\big((r + t)^3 - r^3\big)$ verir. Kürenin normal doğruları kürenin dışında kesişmediğinden bu, her $t > 0$ için kabuğun hacmidir.
 :::
 
 ::: answer chk:gcv-discrete
@@ -99,21 +99,21 @@ reviewed_by: ""
 ::: solution exr:gcv-local-shape-proof
 1. $f_u = \langle \mathbf{x}_u, \mathbf{N}(\mathbf{p}) \rangle$ ve $f_v = \langle \mathbf{x}_v, \mathbf{N}(\mathbf{p}) \rangle$ değerleri $(u_0, v_0)$ noktasında $0$'dır. İkinci türevler $\langle \mathbf{x}_{uu}, \mathbf{N}(\mathbf{p}) \rangle$ ve benzerleridir; bunlar $(u_0, v_0)$ noktasında $e$, $f$ ve $g$'dir.
 2. $\det B = \det M \det(M^{-1}B) = (EG - F^2)\,K(\mathbf{p})$. $K(\mathbf{p}) > 0$ ise $eg > f^2 \ge 0$, bu yüzden $B$ tanımlıdır; $e > 0$ iken pozitif, $e < 0$ iken negatiftir. $M^{-1}B$'nin özdeğerleri, $B$ ile aynı işaretli tanımlı olan $M^{-1/2}BM^{-1/2}$'nin özdeğerleridir. Yani $2H = k_1 + k_2$, $e$'nin işaretini taşır.
-3. $K(\mathbf{p}) > 0$ ve $H(\mathbf{p}) > 0$ ise @thm:second-derivative-test-rn ile $f$'nin kesin bir yerel minimumu vardır. Yani $(u_0, v_0)$ yakınında, $(u_0, v_0)$ dışında $f > 0$'dır ve bu noktalar $P$'nin $\mathbf{N}(\mathbf{p})$'nin gösterdiği tarafında kalır. Harita, $(u_0, v_0)$'ın bir komşuluğunu $S$ içindeki $\mathbf{p}$'nin bir komşuluğuna taşır. $H(\mathbf{p}) < 0$ durumu bir maksimumla aynıdır. $K(\mathbf{p}) < 0$ ise $\det B < 0$'dır, yani $(u_0, v_0)$, $f$'nin bir eyer noktasıdır ve $f$ onun yakınında iki işareti de alır.
+3. $K(\mathbf{p}) > 0$ ve $H(\mathbf{p}) > 0$ ise @thm:second-derivative-test-rn ile $f$'nin kesin bir yerel minimumu vardır. Yani $(u_0, v_0)$ yakınında, $(u_0, v_0)$ dışında $f > 0$'dır ve bu noktalar $P$'nin $\mathbf{N}(\mathbf{p})$'nin gösterdiği tarafında kalır. Harita, $(u_0, v_0)$'ın bir komşuluğunu $\mathbf{p}$'nin $S$ içindeki bir komşuluğu üzerine taşır. $H(\mathbf{p}) < 0$ durumu bir maksimumla aynıdır. $K(\mathbf{p}) < 0$ ise $\det B < 0$'dır, yani $(u_0, v_0)$, $f$'nin bir eyer noktasıdır ve $f$ onun yakınında iki işareti de alır.
 :::
 
 ::: solution exr:gcv-total-at-least
 1. $\mathbf{N}$'nin $\mathbf{p}$'deki diferansiyeli $-W_{\mathbf{p}}$'dir ve determinantı $K(\mathbf{p}) \ne 0$'dır. Haritalardaki ters fonksiyon teoremi @thm:rsf-inverse-function gereğince $\mathbf{N}$, $\mathbf{p}$ yakınında bir difeomorfizmadır.
 2. Madde 1 gereğince $\mathbf{N}(S)$'nin her noktasının $\mathbf{N}(S)$ içinde bir komşuluğu vardır, yani $\mathbf{N}(S)$ açıktır. Kompakt bir kümenin sürekli görüntüsü olduğundan kompakttır ve kapalıdır. $S^2$ bağlantılı ve $\mathbf{N}(S)$ boş olmadığından $\mathbf{N}(S) = S^2$.
-3. Her noktanın, $\mathbf{N}$'nin birebir olduğu bir komşuluğu vardır ve kompaktlıktan dolayı bunların sonlu tanesi $S$'yi örter. $S$'yi eğriler boyunca, her biri bu komşuluklardan birinin içinde kalan $R_1, \ldots, R_m$ parçalarına kesin. @thm:change-of-variables ve @exr:gcv-area-ratio-proof alıştırmasının 1. maddesi ile $\iint_{R_k} K\,dA$, $\mathbf{N}(R_k)$'nin alanıdır. $\mathbf{N}(R_k)$ kümeleri $S^2$'yi örter, bu yüzden alanlarının toplamı en az $4\pi$'dir.
+3. Her noktanın, $\mathbf{N}$'nin birebir olduğu bir komşuluğu vardır ve kompaktlıktan dolayı bunlardan sonlu sayıda komşuluk $S$'yi örter. $S$'yi eğriler boyunca, her biri bu komşuluklardan birinin içinde kalan $R_1, \ldots, R_m$ parçalarına kesin. @thm:change-of-variables ve @exr:gcv-area-ratio-proof alıştırmasının 1. maddesi ile $\iint_{R_k} K\,dA$, $\mathbf{N}(R_k)$'nin alanıdır. $\mathbf{N}(R_k)$ kümeleri $S^2$'yi örter, bu yüzden alanlarının toplamı en az $4\pi$'dir.
 4. @prop:gcv-graph ile $K = 4/(1 + 4x^2 + 4y^2)^2 > 0$. $(-2x, -2y, 1)/w$ normali $(x, y)$'yi belirler, yani $\mathbf{N}$ birebirdir ve görüntüsü $S^2$'nin açık üst yarısıdır. Böylece toplam eğrilik $2\pi$'dir. Burada madde 2 bozulur: paraboloit kompakt değildir ve Gauss görüntüsü kapalı değildir.
 :::
 
 ::: solution exr:gcv-steiner-polyhedron
 1. $P$ dışbükey olduğundan, $P_t$ içinde $P$'nin dışındaki her $\mathbf{q}$ noktasının $P$ içinde tek bir en yakın $\mathbf{q}'$ noktası vardır. $\mathbf{q}'$ bir yüzün içindeyse $\mathbf{q}$ bu yüzün üzerindeki prizmadadır. $\mathbf{q}'$ bir ayrıtın içindeyse $\mathbf{q} - \mathbf{q}'$ ayrıta ortogonaldir ve iki yüzün normalleri arasında kalır, yani $\mathbf{q}$ kamadadır. $\mathbf{q}'$ bir köşeyse $\mathbf{q}$, köşeden çıkan bütün ayrıtlarla geniş ya da dik açı yapan yönler konisinin içinde, köşe merkezli yarıçapı $t$ olan yuvardadır.
 2. $e$ ayrıtındaki iki yüzün normalleri $\pi - \beta_e$ açısı yapar. Kama, yarıçapı $t$ ve uzunluğu $\ell_e$ olan silindirin bunlar arasındaki parçasıdır ve hacmi $\frac{\pi - \beta_e}{2\pi}\,\pi t^2\ell_e$'dir.
-3. Hacmi $0$ olan bir küme dışında, her $\mathbf{d}$ yönü tek bir köşenin, madde 1'deki konisinde yer alır. Bu köşe, $P$ üzerinde $\langle \mathbf{x}, \mathbf{d} \rangle$ fonksiyonunun en büyük değerini aldığı köşedir. Böylece köşe parçaları tek bir merkeze taşınınca hacmi $\frac{4\pi}{3}t^3$ olan, yarıçapı $t$ bir yuvarı doldurur. $P$'nin, prizmaların, kamaların ve köşe parçalarının hacimlerinin toplamı formülü verir.
-4. Birim küpte $V = 1$, $A = 6$ ve $\beta_e = \pi/2$ olan, uzunluğu $1$ olan on iki ayrıt vardır. Yani $\operatorname{vol}(P_t) = 1 + 6t + 3\pi t^2 + \frac{4\pi}{3}t^3$. @eq:gcv-steiner-volume içinde $t^2$'nin katsayısı $-\iint H\,dA$, $\frac12\sum_e\ell_e(\pi - \beta_e)$ olur: bir çokyüzlünün ortalama eğriliği ayrıtlarının üzerindedir. $4\pi$ toplam eğriliği köşelerinin üzerindedir ve her köşenin alanı, birim küredeki parçasının alanı olan $D_i$'dir.
+3. Hacmi $0$ olan bir küme dışında, her $\mathbf{d}$ yönü tek bir köşenin, madde 1'deki konisinde yer alır. Bu köşe, $P$ üzerinde $\langle \mathbf{x}, \mathbf{d} \rangle$ fonksiyonunun en büyük değerini aldığı köşedir. Böylece köşe parçaları tek bir merkeze taşınınca yarıçapı $t$, hacmi $\frac{4\pi}{3}t^3$ olan bir yuvarı doldurur. $P$'nin, prizmaların, kamaların ve köşe parçalarının hacimlerinin toplamı formülü verir.
+4. Birim küpte $V = 1$, $A = 6$ ve $\beta_e = \pi/2$ olan, uzunluğu $1$ olan on iki ayrıt vardır. Yani $\operatorname{vol}(P_t) = 1 + 6t + 3\pi t^2 + \frac{4\pi}{3}t^3$. @eq:gcv-steiner-volume içinde $t^2$'nin katsayısı $-\iint H\,dA$, $\frac12\sum_e\ell_e(\pi - \beta_e)$ olur: bir çokyüzlünün ortalama eğriliği ayrıtlarının üzerindedir. $4\pi$ toplam eğriliği köşelerinin üzerindedir ve her köşeye, birim küredeki parçasının alanı olan $D_i$ düşer.
 :::
 
 ::: solution exr:gcv-gauss1827
@@ -125,7 +125,7 @@ reviewed_by: ""
 ::: solution exr:gcv-steiner1840
 1. $k_i = -1/r_i$ ile $(1 + h/r)(1 + h/r_1) = (1 - hk_1)(1 - hk_2) = 1 - 2Hh + Kh^2$, bu da @eq:gcv-parallel-area içindeki $h$ uzaklığındaki çarpandır.
 2. Küpün, dış açısı $\pi/2$ olan, uzunluğu $1$ olan on iki ayrıtı vardır, bu yüzden $k = 6\pi$. Sekiz köşesinin kutupsal katı açıları $4\pi/8 = \pi/2$'dir, bu yüzden $e = 4\pi$ ve $B = 6 + 6\pi h + 4\pi h^2$. Bu, @exr:gcv-steiner-polyhedron içindeki hacim olan $1 + 6h + 3\pi h^2 + \frac{4\pi}{3}h^3$'ün türevidir.
-3. $H = 0$ iken @eq:gcv-steiner-area ile $A(S^h) = A(S) + h^2\iint K\,dA$ olur ve paralel yüzeyler regülerdir. $K = -k_1^2 \le 0$ olduğundan $A(S^h) \le A(S)$, yani $S$ paralel yüzeyleri arasında en büyük alana sahiptir. Formül $h$'ye göre çifttir, bu yüzden $h$ ve $-h$ için alanlar eşittir.
+3. $H = 0$ iken @eq:gcv-steiner-area ile $A(S^h) = A(S) + h^2\iint K\,dA$ olur; bu, paralel yüzeyler regüler olduğu sürece geçerlidir. $K = -k_1^2 \le 0$ olduğundan $A(S^h) \le A(S)$, yani $S$ paralel yüzeyleri arasında en büyük alana sahiptir. Formül $h$'ye göre çifttir, bu yüzden $h$ ve $-h$ için alanlar eşittir.
 :::
 
 ::: solution exr:gcv-meyer2003
@@ -135,9 +135,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:gcv-torus-mesh-compute
-1. @sec:gcv-discrete içindeki tablo yeniden çıkar; hatalar $n$ iki katına çıkınca yaklaşık $4$ kat azalır. Her ağda $K$'deki en büyük hata, $\lvert K \rvert$'nin en büyük olduğu iç ekvatorda, $v = \pi$'dedir.
+1. @sec:gcv-discrete içindeki tablo yeniden çıkar; hatalar $n$ iki katına çıkınca yaklaşık dörtte birine iner. Her ağda $K$'deki en büyük hata, $\lvert K \rvert$'nin en büyük olduğu iç ekvatorda, $v = \pi$'dedir.
 2. Dört üçgenli köşelerin en büyük hatası $n = 32$, $64$ ve $128$ için $0.521$'dir. Sekiz üçgenli köşelerde $0.28$, $0.265$ ve $0.262$'dir. İkisi de $0$'a yakınsamaz.
-3. En büyük hatalar $0.0171$, $0.00441$ ve $0.00111$'dir, düzenli ağdakilerle aynıdır. $D_i + D_j$ ve $A_i + A_j$ toplamları, küçük bir bölgenin toplam eğriliğinin ve alanının parçalarıdır. Köşegenlerinin yönü değişen ağ, bölgenin eğriliğinin fazlasını bir tür köşeye, azını öbür türe verir ama hiçbirini kaybetmez. Yani ayrık eğrilik ortalamada doğru, tek tek köşelerde yanlıştır ve simit üzerindeki toplam bütün ağlarda $0$ kalır.
+3. En büyük hatalar $0.0171$, $0.00441$ ve $0.00111$'dir, düzenli ağdakilerle aynıdır. $D_i + D_j$ ve $A_i + A_j$ toplamları, küçük bir bölgenin toplam eğriliğinin ve alanının parçalarıdır. Köşegenlerinin yönü değişen ağ, bölgenin eğriliğinden bir tür köşeye gereğinden fazla, öbür türe gereğinden az pay verir ama hiçbirini kaybetmez. Yani ayrık eğrilik ortalamada doğru, tek tek köşelerde yanlıştır ve simit üzerindeki toplam bütün ağlarda $0$ kalır.
 :::
 
 ::: solution exr:gcv-lean

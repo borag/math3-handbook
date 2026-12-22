@@ -39,7 +39,7 @@ $E = G = \lambda$, $F = 0$ için Christoffel sembolleri $\Gamma^1_{11} = -\Gamma
 $$ u'' - \frac{2u'v'}{v} = 0 , \qquad v'' + \frac{u'^2 - v'^2}{v} = 0 . $$ {#eq:ccs-hyperbolic-geodesics}
 
 ::: theorem thm:ccs-hyperbolic-geodesics (Hiperbolik düzlemin jeodezikleri)
-$\mathbb{H}$'nin birim hızlı jeodezikleri, $u = a$ düşey yarı doğruları boyunca ve $(u - a)^2 + v^2 = r^2$, $v > 0$ yarı çemberleri boyunca uzanır. Her noktadan her doğrultuda bu eğrilerden tek bir tanesi geçer ve bu eğri üzerindeki birim hızlı jeodezik her $t \in \mathbb{R}$ için tanımlıdır.
+$\mathbb{H}$'nin birim hızlı jeodezikleri, $u = a$ düşey yarı doğruları boyunca ve $(u - a)^2 + v^2 = r^2$, $v > 0$ yarım çemberleri boyunca uzanır. Her noktadan her doğrultuda bu eğrilerden tek bir tanesi geçer ve bu eğri üzerindeki birim hızlı jeodezik her $t \in \mathbb{R}$ için tanımlıdır.
 :::
 
 ::: proof
@@ -51,15 +51,15 @@ $c \ne 0$ ise $a = u + v'/(cv)$ olsun. İkinci denkleme göre $vv'' - v'^2 = -u'
 $$ a' = u' + \frac{vv'' - v'^2}{cv^2} = cv^2 - \frac{c^2v^4}{cv^2} = 0 . $$
 Böylece $a$ sabittir, $u - a = -v'/(cv)$ ve
 $$ (u - a)^2 + v^2 = \frac{v'^2 + c^2v^4}{c^2v^2} = \frac{v'^2 + u'^2}{c^2v^2} = \frac{1}{c^2} . $$
-Jeodezik, merkezi $(a, 0)$ ve yarıçapı $r = 1/\lvert c \rvert$ olan yarı çember boyunca uzanır ve $u' \ne 0$ olduğundan $u$ monotondur.
+Jeodezik, merkezi $(a, 0)$ ve yarıçapı $r = 1/\lvert c \rvert$ olan yarım çember boyunca uzanır ve $u' \ne 0$ olduğundan $u$ monotondur.
 
-Bir $q$ noktasından düşey doğrultuda bir düşey yarı doğru geçer. Başka her doğrultuda, $q$'dan geçen ve doğrultuya ortogonal olan doğru $u$ eksenini tek bir $(a, 0)$ noktasında keser. Bu merkezli ve $q$'dan geçen yarı çember, $q$'da bu teğete sahip olan eğrilerin tek örneğidir. Bu ilk değerlere sahip jeodezik (@thm:geo-existence) eğrilerden biri boyunca uzanır, dolayısıyla bu eğri boyunca uzanır. $u = a + r\cos\phi$, $v = r\sin\phi$ yazımındaki $\phi$ açısında uzunluk elemanı $d\phi/\sin\phi$'dir ve bunun integrali $\phi = 0$ ve $\phi = \pi$ noktalarında ıraksar. Bu yüzden bir yarı çember üzerindeki jeodezik, uçlardan birine ulaşmak için sonsuz zamana ihtiyaç duyar ve her $t$ için tanımlıdır.
+Bir $q$ noktasından düşey doğrultuda bir düşey yarı doğru geçer. Başka her doğrultuda, $q$'dan geçen ve doğrultuya ortogonal olan doğru $u$ eksenini tek bir $(a, 0)$ noktasında keser. Bu merkezli ve $q$'dan geçen yarım çember, bu eğriler arasında $q$'da bu teğete sahip olan tek eğridir. Bu ilk değerlere sahip jeodezik (@thm:geo-existence) eğrilerden biri boyunca uzanır, dolayısıyla bu eğri boyunca uzanır. $u = a + r\cos\phi$, $v = r\sin\phi$ yazımındaki $\phi$ açısında uzunluk elemanı $d\phi/\sin\phi$'dir ve bunun integrali $\phi = 0$ ve $\phi = \pi$ noktalarında ıraksar. Bu yüzden bir yarım çember üzerindeki jeodezik, uçlardan birine ulaşmak için sonsuz zamana ihtiyaç duyar ve her $t$ için tanımlıdır.
 :::
 
 ::: lean thm:ccs-hyperbolic-geodesics
 :::
 
-@fig:ccs-half-plane içindeki resim bir noktadan geçen jeodezikleri gösteriyor. $\mathbb{H}$'nin her iki noktası tek bir jeodezik üzerinde yer alır. Bir $\gamma$ jeodeziğinin dışındaki bir noktadan, $\gamma$'yı kesmeyen sonsuz sayıda jeodezik geçer. Yani Öklid'in paralellik aksiyomu $\mathbb{H}$'de sağlanmaz, düzlem geometrisinin diğer aksiyomları sağlanır. Bu, Beltrami'nin 1868'de bulduğu Öklid dışı geometri modelidir [@beltrami1868]. $(0, v_1)$ ve $(0, v_2)$ noktalarının uzaklığı $\lvert \log(v_2/v_1) \rvert$'dir (@exr:ccs-distance).
+@fig:ccs-half-plane içindeki resim bir noktadan geçen jeodezikleri gösteriyor. $\mathbb{H}$'nin herhangi iki noktası tek bir jeodezik üzerinde yer alır. Bir $\gamma$ jeodeziğinin dışındaki bir noktadan, $\gamma$'yı kesmeyen sonsuz sayıda jeodezik geçer. Yani Öklid'in paralellik aksiyomu $\mathbb{H}$'de sağlanmaz, düzlem geometrisinin diğer aksiyomları sağlanır. Bu, Beltrami'nin 1868'de bulduğu Öklid dışı geometri modelidir [@beltrami1868]. $(0, v_1)$ ve $(0, v_2)$ noktalarının uzaklığı $\lvert \log(v_2/v_1) \rvert$'dir (@exr:ccs-distance).
 
 ## Üçgenler
 
@@ -77,7 +77,7 @@ Yarı düzlem tek bir haritadır ve $T$ onun içinde basit bir bölgedir. @thm:l
 :::
 
 ::: figure fig:ccs-half-plane {fig=g3-ccs-half-plane width=1.0}
-Solda: $\mathbb{H}$'nin $(0, 1)$ noktasından geçen, yönleri birbirinden $15^\circ$ ayrı jeodezikleri. Sağda: açıları $\alpha$, $\beta$, $\gamma$ olan bir jeodezik üçgen ve $u = \pm 1$ doğruları arasında $u^2 + v^2 = 1$ yarı çemberinin üstündeki bölge. Bu bölgenin alanı $\pi$'dir.
+Solda: $\mathbb{H}$'nin $(0, 1)$ noktasından geçen, yönleri birbirinden $15^\circ$ ayrı jeodezikleri. Sağda: açıları $\alpha$, $\beta$, $\gamma$ olan bir jeodezik üçgen ve $u = \pm 1$ doğruları arasında $u^2 + v^2 = 1$ yarım çemberinin üstündeki bölge. Bu bölgenin alanı $\pi$'dir.
 :::
 
 Üç köşe $u$ eksenine giderken açılar $0$'a, alan da $\pi$'ye yakınsar. Kenarları yalnızca $u$ ekseninde ve sonsuzda buluşan, @fig:ccs-half-plane içindeki resimdeki $\lvert u \rvert < 1$, $v > \sqrt{1 - u^2}$ bölgesi için şu bulunur:
@@ -92,7 +92,7 @@ $\mathbf{x}(s, \theta)$, @prop:ccs-pseudosphere önermesindeki, metriği $ds^2 +
 $\mathbb{H}$'nin $v > 1$ bölgesinden psödoküre üzerine giden $\Phi(u, v) = \mathbf{x}(\log v, u)$ dönüşümü bir yerel izometridir ve $\Phi(u + 2\pi, v) = \Phi(u, v)$ olur. $0 \le u < 2\pi$, $v > 1$ şeridini psödoküre üzerine birebir götürür. Düşey doğrular meridyenlere, $v = \text{sabit}$ yatay doğruları paralellere, $v = 1$ doğrusu ise kenara gider.
 :::
 
-Böylece psödokürenin jeodezikleri, $\mathbb{H}$'nin jeodezik parçalarının $v > 1$ içindeki görüntüleridir. Yarıçapı $r > 1$ olan bir yarı çember, kenardan ayrılan, $s = \log r$ paralel çizgisine kadar tırmanan ve kenara geri dönen bir jeodezik verir. @fig:ccs-pseudosphere-map içindeki resim şeridi, bir üçgeni ve bunların görüntülerini gösteriyor. Yalnızca meridyenler sonsuza kadar tırmanır.
+Böylece psödokürenin jeodezikleri, $\mathbb{H}$'nin jeodeziklerinin $v > 1$ içindeki parçalarının görüntüleridir. Yarıçapı $r > 1$ olan bir yarım çember, kenardan ayrılan, $s = \log r$ paraleline kadar tırmanan ve kenara geri dönen bir jeodezik verir. @fig:ccs-pseudosphere-map içindeki resim şeridi, bir üçgeni ve bunların görüntülerini gösteriyor. Yalnızca meridyenler sonsuza kadar tırmanır.
 
 ::: figure fig:ccs-pseudosphere-map {fig=g3-ccs-pseudosphere-map width=1.0}
 Solda: yarı düzlemin $0 \le u \le 2\pi$, $1 \le v \le 5$ şeridi, koordinat çizgileri ve bir jeodezik üçgen. Sağda: bunların $\Phi$ altında psödoküre üzerindeki görüntüleri. Üçgenin açıları ve alanı iki resimde de aynıdır.

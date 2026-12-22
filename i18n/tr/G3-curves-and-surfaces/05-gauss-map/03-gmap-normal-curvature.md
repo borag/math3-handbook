@@ -10,7 +10,7 @@ Yüzey üzerindeki bir eğri iki nedenle bükülür. Eğri, bir enlem çemberini
 
 ## Bir eğrinin normal eğriliği
 
-Bu bölümde $\mathbf{N}$ yüzeyin normalidir. Bu yüzden bir eğrinin asal normaline $\mathbf{n}$ diyoruz, yani Bölüm 1'deki Frenet çatısında $\mathbf{N}$ denen vektöre. $\boldsymbol{\alpha}$, $S$ üzerinde yay uzunluğu ile parametrelenmiş bir eğri olsun. $\boldsymbol{\alpha}(0) = \mathbf{p}$ ve birim teğet $\mathbf{T} = \boldsymbol{\alpha}'(0)$ olsun. Eğrinin [[curvature|eğriliği]] olan $\kappa$ sıfırdan farklı olduğu yerde $\boldsymbol{\alpha}'' = \kappa\,\mathbf{n}$ olur.
+Bu bölümde $\mathbf{N}$ yüzeyin normalidir. Bu yüzden bir eğrinin asal normaline $\mathbf{n}$ diyoruz, yani Bölüm 1'deki Frenet çatısında $\mathbf{N}$ denen vektöre. $\boldsymbol{\alpha}$, $S$ üzerinde yay uzunluğu ile parametrelenmiş bir eğri olsun. $\boldsymbol{\alpha}(0) = \mathbf{p}$ ve birim teğet $\mathbf{T} = \boldsymbol{\alpha}'(0)$ olsun. Eğrinin [[curvature|eğriliği]] $\kappa$'nın sıfırdan farklı olduğu yerde $\boldsymbol{\alpha}'' = \kappa\,\mathbf{n}$ olur.
 
 ::: definition def:gmap-normal-curvature (Normal eğrilik)
 İvmenin yüzeyin normali yönündeki bileşenine, $\boldsymbol{\alpha}$ eğrisinin $\mathbf{p}$ noktasındaki **normal eğrilik** (normal curvature) denir:
@@ -44,7 +44,7 @@ yine $\cos\theta = k_n/\kappa$ olduğundan. Böylece $\lVert \mathbf{q} - \mathb
 ::: lean thm:gmap-meusnier
 :::
 
-Teoremdeki küre, $\mathbf{p}$ noktasında $\mathbf{T}$ doğrultusundaki Meusnier küresidir. İfadenin her iki kısmına da çoğu zaman **Meusnier teoremi** (Meusnier's theorem) denir. Bir eğrinin eğrilik yarıçapı $1/\kappa = \cos\theta / k_n$, $\theta = 0$ olduğunda, yani oskülatör düzlemi $\mathbf{N}$'yi içerdiğinde en büyüktür. $\mathbf{N}$'den $\theta$ açısı kadar yatık olan bir düzlem yüzeyi, $1/\cos\theta$ çarpanı kadar daha fazla bükülen bir eğri boyunca keser.
+Teoremdeki küre, $\mathbf{p}$ noktasında $\mathbf{T}$ doğrultusundaki Meusnier küresidir. İfadenin iki yarısına da çoğu zaman **Meusnier teoremi** (Meusnier's theorem) denir. Bir eğrinin eğrilik yarıçapı $1/\kappa = \cos\theta / k_n$, $\theta = 0$ olduğunda, yani oskülatör düzlemi $\mathbf{N}$'yi içerdiğinde en büyüktür. $\mathbf{N}$'den $\theta$ açısı kadar yatık olan bir düzlem yüzeyi, eğriliği normal kesitinkinin $1/\cos\theta$ katı olan, yani daha fazla bükülen bir eğri boyunca keser.
 
 ::: figure fig:gmap-meusnier {fig=g3-gmap-meusnier width=1.0}
 $z = x^2/2 + y^2/5$ paraboloidinde en alçak nokta $\mathbf{p}$'de, $\mathbf{T} = (1, 0, 0)$ doğrultusunda ve $k_n = 1$ iken Meusnier teoremi. Solda: teğet doğrudan geçen ve $\mathbf{N}$'den $0^\circ$, $35^\circ$ ve $60^\circ$ açı yapan düzlemlerin kesitleri ve oskülatör çemberleri (kesikli çizgi); çemberler $\mathbf{p} + \mathbf{N}$ merkezli $1$ yarıçaplı küre üzerindedir. Sağda: $\mathbf{T}$ boyunca bakış; çemberler kürenin bir büyük çemberinin kirişleridir.

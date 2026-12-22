@@ -75,7 +75,7 @@ Girdi: bir $\mathbf{x}$ haritası, bir $(u, v)$ noktası ve bir $h$ adımı.
 1. $E$, $F$, $G$ değerlerini @alg:ffm-coefficients ile, harita normali $\mathbf{N}$ vektörünü de hesaplayın.
 2. $\mathbf{x}_{uu}$, $\mathbf{x}_{uv}$, $\mathbf{x}_{vv}$ vektörlerini $h$ adımlı merkezî farklarla, $e$, $f$, $g$ değerlerini de @eq:gmap-efg ile hesaplayın.
 3. $m = (eG - 2fF + gE)/(2(EG - F^2))$ ve $d = (eg - f^2)/(EG - F^2)$ olsun; bunlar $M^{-1}B$ matrisinin izinin yarısı ve determinantıdır. $k_{1,2} = m \pm \sqrt{\max(m^2 - d, 0)}$ değerlerini döndürün.
-4. $k_1$ doğrultusu için $B - k_1 M$ matrisinin daha büyük satırını $(r, s)$ olarak alın; $(B - k_1M)\binom{a}{b} = \mathbf{0}$ denkleminin çözümü $(a, b) = (s, -r)$ olur. Bir göbek noktasında iki satır da sıfırdır ve her doğrultu asli doğrultudur. $a\,\mathbf{x}_u + b\,\mathbf{x}_v$ vektörünü uzunluğu $1$ olacak biçimde ölçeklenmiş olarak ve bu vektörün $\mathbf{N}$ ile vektörel çarpımını döndürün.
+4. $k_1$ doğrultusu için $B - k_1 M$ matrisinin daha büyük satırını $(r, s)$ olarak alın; $(B - k_1M)\binom{a}{b} = \mathbf{0}$ denkleminin çözümü $(a, b) = (s, -r)$ olur. Bir göbek noktasında iki satır da sıfırdır ve her doğrultu asli doğrultudur. $a\,\mathbf{x}_u + b\,\mathbf{x}_v$ vektörünü uzunluğu $1$ olacak biçimde ölçekleyin; onu ve $\mathbf{N}$ ile vektörel çarpımını döndürün.
 :::
 
 ::: lean alg:gmap-principal
@@ -127,7 +127,7 @@ func Principal(x Patch, u, v, h float64) (k1, k2 float64, d1, d2 Vec) {
 }
 ```
 
-$\max(m^2 - d, 0)$ terimi, $m^2 - d = ((k_1 - k_2)/2)^2$ değerinin $0$'a yakın olduğu bir göbek noktası civarında yuvarlamadan doğan küçük negatif bir sayıya karşı önlem alır. İkinci farkların hatası formülden gelen $h^2$ mertebesinde ve yuvarlamadan gelen $10^{-16}/h^2$ mertebesindedir, bu yüzden $h = 10^{-4}$ ikisini yaklaşık $10^{-8}$ düzeyinde dengeler. Paketin testleri birim küreyi ($k_1 = k_2 = -1$) ve yarıçapı $2$ olan silindiri ($0$ ve $-1/2$, ilk doğrultu silindirin doğrusu) kontrol eder. Ayrıca @eq:gmap-torus simidini beş $v$ değerinde, $z = xy$ eyerini ($\pm 1$) ve yarı eksenleri $3$, $2$, $1$ olan elipsoidin bir göbek noktasını kontrol eder. Hepsi $10^{-5}$ ya da daha iyi bir hassasiyetle uyuşur.
+$\max(m^2 - d, 0)$ terimi, $m^2 - d = ((k_1 - k_2)/2)^2$ değerinin $0$'a yakın olduğu bir göbek noktası civarında yuvarlamadan doğan küçük negatif bir sayıya karşı önlem alır. İkinci farkların hatası formülden gelen $h^2$ mertebesinde ve yuvarlamadan gelen $10^{-16}/h^2$ mertebesindedir, bu yüzden $h = 10^{-4}$ ikisini yaklaşık $10^{-8}$ düzeyinde dengeler. Paketin testleri birim küreyi ($k_1 = k_2 = -1$) ve yarıçapı $2$ olan silindiri ($0$ ve $-1/2$, ilk doğrultu silindirin ana doğrusu) kontrol eder. Ayrıca @eq:gmap-torus simidini beş $v$ değerinde, $z = xy$ eyerini ($\pm 1$) ve yarı eksenleri $3$, $2$, $1$ olan elipsoidin bir göbek noktasını kontrol eder. Hepsi $10^{-5}$ ya da daha iyi bir hassasiyetle uyuşur.
 
 ::: check chk:gmap-coordinates
 1. $\mathbf{x}(u, v) = (r\cos u, r\sin u, v)$ silindirinin asli eğriliklerini, @eq:gmap-principal-equation denklemini ve $E$, $F$, $G$ ile $e$, $f$, $g$ değerlerini kullanarak bulun.

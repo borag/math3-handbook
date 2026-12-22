@@ -116,7 +116,7 @@ Paketin testleri, $(u, v)$ içinde $n \times n/2$ noktalık ızgaralar üzerinde
 | 64 | 0.00441 | 0.00173 |
 | 128 | 0.00111 | 0.000437 |
 
-$n$ iki katına çıktığında her hata yaklaşık $4$ kat azalır, yani hata $1/n^2$ mertebesindedir. Köşegenler bir satranç tahtasının kareleri gibi sırayla yön değiştirdiğinde köşelerin dört ya da sekiz üçgeni olur ve hatalar her $n$ için $K$ için $0.52$, $H$ için $0.4$ civarında kalır. @fig:gcv-convergence içindeki resim her iki durumu gösterir.
+$n$ iki katına çıktığında her hata yaklaşık dörtte birine iner, yani hata $1/n^2$ mertebesindedir. Köşegenler bir satranç tahtasının kareleri gibi sırayla yön değiştirdiğinde köşelerin dört ya da sekiz üçgeni olur ve hatalar her $n$ için $K$ için $0.52$, $H$ için $0.4$ civarında kalır. @fig:gcv-convergence içindeki resim her iki durumu gösterir.
 
 ::: figure fig:gcv-convergence {fig=g3-gcv-convergence width=0.7}
 Simit ağlarında ayrık eğriliklerin en büyük hataları, ızgara adımı sayısı $n$'ye karşı, logaritmik ölçeklerde. Dolu noktalar: bütün köşegenler aynı yönde. Boş noktalar: yönü değişen köşegenler. Düz çizgiler: $K$ hatası; kesikli çizgiler: $H$ hatası.

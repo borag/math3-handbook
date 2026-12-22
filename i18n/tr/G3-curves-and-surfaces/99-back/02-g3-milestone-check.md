@@ -40,4 +40,4 @@ Bu kontrol, kitabın dönüm noktasını sınar: kompakt yönlendirilmiş bir y�
 
 ## Nereden başlamalı
 
-13 ile 15 arasındaki sorular da içinde olmak üzere 12 ya da daha fazla soruyu doğru yaptıysanız dönüm noktasına ulaştınız demektir ve @sec:g3-where-next içindeki ciltlere hazırsınız. Bir soruyu yanlış yaptıysanız cevabında belirtilen kısımları okuyun ve soruyu yeniden çözün. Bir gruptan iki ya da daha fazla soruyu yanlış yaptıysanız o kesimin bölümlerini, düzey 2'deki alıştırmalarıyla birlikte yeniden okuyun.
+13, 14 ve 15 numaralı sorular da içinde olmak üzere 12 ya da daha fazla soruyu doğru yaptıysanız dönüm noktasına ulaştınız demektir ve @sec:g3-where-next içindeki ciltlere hazırsınız. Bir soruyu yanlış yaptıysanız cevabında belirtilen kısımları okuyun ve soruyu yeniden çözün. Bir gruptan iki ya da daha fazla soruyu yanlış yaptıysanız o kesimin bölümlerini, düzey 2'deki alıştırmalarıyla birlikte yeniden okuyun.

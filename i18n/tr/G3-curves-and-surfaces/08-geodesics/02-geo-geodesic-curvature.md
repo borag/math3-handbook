@@ -38,9 +38,9 @@ Son iddia için ikinci formül $\kappa_g = \langle D\boldsymbol{\alpha}'/ds, \ma
 ::: lean thm:geo-curvature-split
 :::
 
-Demek ki $S$ üzerindeki bir eğrinin $\kappa\,\mathbf{n}$ eğrilik vektörünün yüzeyi çaprazlayan bir kısmı ve yüzey boyunca uzanan bir kısmı vardır. Birinci kısım, @thm:gmap-meusnier gereğince aynı teğete sahip bütün eğriler için aynıdır. İkinci kısım, yüzey üzerindeki bir böceğin hissettiği dönmedir ve yalnızca ikincisi içseldir.
+Demek ki $S$ üzerindeki bir eğrinin $\kappa\,\mathbf{n}$ eğrilik vektörünün yüzeye dik bir kısmı ve yüzey boyunca uzanan bir kısmı vardır. Birinci kısım, @thm:gmap-meusnier gereğince aynı teğete sahip bütün eğriler için aynıdır. İkinci kısım, yüzey üzerindeki bir böceğin hissettiği dönmedir ve yalnızca ikincisi içseldir.
 
-Dış normali $\mathbf{N}(\mathbf{p}) = \mathbf{p}$ olan birim küre üzerinde, $d\mathbf{N}_{\mathbf{p}}$ birim dönüşüm olduğundan @eq:gmap-kn-second gereğince her eğrinin $k_n = -1$'dir. $v = v_0$ enlem çemberinin yarıçapı $\cos v_0$ olduğundan $\kappa = 1/\cos v_0$ olur. @eq:geo-split gereğince $\kappa_g^2 = \kappa^2 - 1 = \tan^2 v_0$. Jeodezik eğrilik ekvatorda $0$'dır, kutba yakın yerde büyüktür. Orada çember küçüktür ve küreden bakıldığında hızla döner.
+Dış normali $\mathbf{N}(\mathbf{p}) = \mathbf{p}$ olan birim küre üzerinde, $d\mathbf{N}_{\mathbf{p}}$ birim dönüşüm olduğundan @eq:gmap-kn-second gereğince her eğride $k_n = -1$ olur. $v = v_0$ enlem çemberinin yarıçapı $\cos v_0$ olduğundan $\kappa = 1/\cos v_0$ olur. @eq:geo-split gereğince $\kappa_g^2 = \kappa^2 - 1 = \tan^2 v_0$. Jeodezik eğrilik ekvatorda $0$'dır, kutba yakın yerde büyüktür. Orada çember küçüktür ve küreden bakıldığında hızla döner.
 
 ## Liouville formülü
 

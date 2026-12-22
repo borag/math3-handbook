@@ -15,7 +15,7 @@ $\mathbf{x}(u, v) = (\cos v\cos u, \cos v\sin u, \sin v)$, @ex:geo-transport-lat
 :::
 
 ::: exercise exr:geo-torus-kg {level=1}
-$\mathbf{x}(u, v) = ((A + R\cos v)\cos u, (A + R\cos v)\sin u, R\sin v)$, $A > R > 0$ olmak üzere simidin haritası ve bu haritanın normali olsun.
+$\mathbf{x}(u, v) = ((A + R\cos v)\cos u, (A + R\cos v)\sin u, R\sin v)$, $A > R > 0$ olmak üzere simidin haritası olsun; normal olarak harita normalini alın.
 
 1. $v = v_0$ paralelinin $\kappa_g$ değerini bulmak için @eq:geo-kg-lines denklemini kullanın.
 2. Hangi paraleller jeodeziktir?
@@ -26,7 +26,7 @@ $\mathbf{x}(u, v) = ((A + R\cos v)\cos u, (A + R\cos v)\sin u, R\sin v)$, $A > R
 $\mathbf{x}(u, z) = (\cos u, \sin u, z)$ silindirin haritası olsun.
 
 1. Bu haritanın sekiz Christoffel sembolünün hepsinin sıfır olduğunu gösterin.
-2. Haritadaki herhangi bir eğri boyunca $a\,\mathbf{x}_u + b\,\mathbf{x}_z$ teğet alanının ancak ve ancak $a$ ile $b$ sabitse paralel olduğunu gösterin. $z = 0$ çemberi boyunca bir tur taşımanın her vektörü kendisine geri getirdiğini sonuçlandırın.
+2. Haritadaki herhangi bir eğri boyunca $a\,\mathbf{x}_u + b\,\mathbf{x}_z$ teğet alanının ancak ve ancak $a$ ile $b$ sabitse paralel olduğunu gösterin. $z = 0$ çemberi boyunca bir tur taşımanın her vektörü kendisine geri getirdiğini çıkarın.
 3. $(\cos t, \sin t, t)$ helisi boyunca teğet alanının paralel olduğunu ve $\mathbf{x}_z$ alanının da paralel olduğunu gösterin.
 :::
 
@@ -42,7 +42,7 @@ $x^2 + y^2 = 1$ silindiri üzerinde $\mathbf{p} = (1, 0, 0)$ ve $\mathbf{q} = (1
 Birim küre üzerinde $\mathbf{n} = (0, 0, 1)$, $\mathbf{a} = (1, 0, 0)$ ve $\mathbf{b} = (0, 1, 0)$ olsun. Bu köşelere sahip $T$ jeodezik üçgeni, her biri $\pi/2$ uzunluğunda üç büyük çember yayına ve üç dik açıya sahiptir.
 
 1. Bir jeodezik boyunca teğet alanı paraleldir. Bir jeodezik boyunca paralel taşımanın vektör ile teğet arasındaki açıyı koruduğunu göstermek için @thm:geo-transport-isometry teoremini kullanın.
-2. $\mathbf{n}$ noktasındaki $(1, 0, 0)$ vektörünü önce $\mathbf{n}$ ile $\mathbf{a}$ arasındaki yay boyunca, sonra $\mathbf{a}$ ile $\mathbf{b}$ arasındaki yay boyunca, sonra $\mathbf{b}$ ile $\mathbf{n}$ arasındaki yay boyunca taşıyın. Sonucun $(0, 1, 0)$ olduğunu gösterin.
+2. $\mathbf{n}$ noktasındaki $(1, 0, 0)$ vektörünü önce $\mathbf{n}$ noktasından $\mathbf{a}$ noktasına, sonra $\mathbf{a}$ noktasından $\mathbf{b}$ noktasına, sonra $\mathbf{b}$ noktasından $\mathbf{n}$ noktasına giden yay boyunca taşıyın. Sonucun $(0, 1, 0)$ olduğunu gösterin.
 3. Vektör hangi açıyla dönmüştür? Bunu $T$'nin alanıyla karşılaştırın.
 :::
 
@@ -50,7 +50,7 @@ Birim küre üzerinde $\mathbf{n} = (0, 0, 1)$, $\mathbf{a} = (1, 0, 0)$ ve $\ma
 $0 < \alpha < \pi/2$ olsun ve $\mathbf{x}(u, v) = (v\sin\alpha\cos u, v\sin\alpha\sin u, v\cos\alpha)$, $v > 0$, yarı açısı $\alpha$ olan, @exr:ffm-cone içindeki koni olsun.
 
 1. @eq:geo-clairaut-integral denklemini bu koni için yazın. Birim hızlı ve koninin doğrularından biri olmayan bir jeodeziğin $c \ne 0$ olduğunu ve tepe noktasından en az $\lvert c \rvert/\sin\alpha$ uzaklıkta kaldığını gösterin.
-2. $\psi = u\sin\alpha$ olsun. Metriğin $dv^2 + v^2\,d\psi^2$ biçimine, yani kutupsal koordinatlardaki düzlem metriğine dönüştüğünü gösterin. Koninin doğrularından biri olmayan her jeodeziğin, $\psi_0$ ve $d > 0$ sabitleri için $v\cos(\psi - \psi_0) = d$ eşitliğini ve $\lvert \psi - \psi_0 \rvert < \pi/2$ koşulunu sağladığını sonuçlandırın.
+2. $\psi = u\sin\alpha$ olsun. Metriğin $dv^2 + v^2\,d\psi^2$ biçimine, yani kutupsal koordinatlardaki düzlem metriğine dönüştüğünü gösterin. Koninin doğrularından biri olmayan her jeodeziğin, $\psi_0$ ve $d > 0$ sabitleri için $v\cos(\psi - \psi_0) = d$ eşitliğini ve $\lvert \psi - \psi_0 \rvert < \pi/2$ koşulunu sağladığını çıkarın.
 3. Madde 2'deki jeodeziğin ancak ve ancak $\sin\alpha < 1/2$ ise kendisiyle kesiştiğini gösterin. Kendisiyle kaç kez kesişir?
 :::
 
@@ -67,13 +67,13 @@ $v > 0$ yarı düzleminde $E = G = 1/v^2$ ve $F = 0$ olsun; bu, @ex:egr-half-pla
 
 1. @eq:geo-equations denklemini yazmak için @exr:egr-half-plane-symbols alıştırmasındaki sembolleri kullanın. $(u_0, e^t)$ eğrisinin birim hızlı bir jeodezik olduğunu gösterin.
 2. $u'/v^2$ ifadesinin her jeodezik boyunca sabit olduğunu gösterin.
-3. $a \in \mathbb{R}$ ve $R > 0$ için $(a + R\tanh t, R/\cosh t)$ eğrisinin birim hızlı bir jeodezik olduğunu ve izinin merkezi $u$ ekseni üzerinde olan bir yarım çember olduğunu gösterin. @thm:geo-existence teoremiyle her jeodeziğin dikey bir yarı doğru ya da böyle bir yarım çember üzerinde ilerlediğini sonuçlandırın.
+3. $a \in \mathbb{R}$ ve $R > 0$ için $(a + R\tanh t, R/\cosh t)$ eğrisinin birim hızlı bir jeodezik olduğunu ve izinin merkezi $u$ ekseni üzerinde olan bir yarım çember olduğunu gösterin. @thm:geo-existence teoremiyle her jeodeziğin düşey bir yarım doğru ya da böyle bir yarım çember üzerinde ilerlediğini çıkarın.
 :::
 
 ::: exercise exr:geo-area-proof {level=3}
 $A(r)$, $\exp_{\mathbf{p}}(B_r(\mathbf{0}))$ jeodezik diskinin alanı olsun; burada $r$, disk $\mathbf{p}$ noktasının bir normal komşuluğunda kalacak kadar küçüktür.
 
-1. $A(r) = \int_0^{2\pi}\!\int_0^r g(\rho, \theta)\,d\rho\,d\theta$ olduğunu gösterin; $g$, @thm:geo-jacobi-polar içindeki gibidir. Kutupsal haritanın dışarıda bıraktığı ışının alanı değiştirmediğini açıklayın.
+1. $A(r) = \int_0^{2\pi}\!\int_0^r g(\rho, \theta)\,d\rho\,d\theta$ olduğunu gösterin; $g$, @thm:geo-jacobi-polar içindeki gibidir. Kutupsal haritanın dışarıda bıraktığı ışının alanı neden değiştirmediğini açıklayın.
 2. $A(r) = \pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ olduğunu göstermek için @eq:geo-g-taylor denklemini kullanın. $A'(r)$ ifadesini @eq:geo-circumference ile karşılaştırın.
 3. Birim kürede $A(r) = 2\pi(1 - \cos r)$ olur. Madde 2'deki formülü bununla kontrol edin.
 :::
@@ -90,7 +90,7 @@ $\boldsymbol{\gamma}$, @sec:geo-clairaut içindeki gibi bir dönel yüzey üzeri
 $\mathbf{p}$ ve $\mathbf{q}$, $\langle \mathbf{p}, \mathbf{q} \rangle = \cos r$, $0 < r < \pi$ olan birim küre noktaları olsun ve $\boldsymbol{\alpha} \colon [a, b] \to S$, $\mathbf{p}$ noktasından $\mathbf{q}$ noktasına giden parçalı pürüzsüz bir eğri olsun. $\psi(t) = \arccos\langle \boldsymbol{\alpha}(t), \mathbf{p} \rangle$ olsun.
 
 1. $0 < \psi < \pi$ olan yerde, $\mathbf{p}$ vektörüne ortogonal bir $\mathbf{e}(t)$ birim vektörüyle $\boldsymbol{\alpha} = \cos\psi\,\mathbf{p} + \sin\psi\,\mathbf{e}$ yazın. $\lVert \boldsymbol{\alpha}' \rVert^2 = \psi'^2 + \sin^2\psi\,\lVert \mathbf{e}' \rVert^2$ olduğunu gösterin.
-2. $L(\boldsymbol{\alpha}) \ge r$ olduğunu sonuçlandırın. $\psi = 0$ ya da $\psi = \pi$ olan anlara dikkat edin.
+2. $L(\boldsymbol{\alpha}) \ge r$ olduğunu çıkarın. $\psi = 0$ ya da $\psi = \pi$ olan anlara dikkat edin.
 3. $L(\boldsymbol{\alpha}) = r$ eşitliğinin yalnızca $\boldsymbol{\alpha}$ eğrisi $\mathbf{p}$ ve $\mathbf{q}$ noktalarından geçen büyük çemberin kısa yayı boyunca bir kez ilerlediğinde geçerli olduğunu gösterin. $r = \pi$ için ne değişir?
 :::
 
@@ -106,7 +106,7 @@ Aralık 1733'te Paris Akademisi'nde okunan bir bildiride [@clairaut1733] Clairau
 Gauss, Disquisitiones'in 15. maddesinde [@gauss1827] şunu ispatlar. Eğri bir yüzey üzerinde aynı noktadan eşit uzunlukta sonsuz sayıda en kısa çizgi çizilirse, uçlarını birleştiren çizgi her birine diktir. Hesap içermeyen bir ispat da ekler. $AB$ ve $AB'$, $A$ noktasında küçük bir açı yapan, aynı uzunlukta en kısa çizgiler olsun ve $BB'$ ile $BA$ arasındaki $B$ açısı $\pi/2 - \omega$ olsun, $\omega > 0$. $BA$ üzerinde $BC = BB'/\sin\omega$ olacak şekilde $C$ noktasını alın ve küçük $BB'C$ üçgenini düzlemsel sayın.
 
 1. Gauss'un teoreminin @thm:geo-gauss-lemma teoreminin bir parçası olduğunu gösterin.
-2. Bu verilerle bir düzlem $BB'C$ üçgeninde $CB' = BC\cos\omega$ olduğunu gösterin. $A$ noktasından $C$ noktasına ve oradan $B'$ noktasına giden yolun uzunluğunun $AB' - BC(1 - \cos\omega)$ olduğunu, bunun da bir çelişki olduğunu sonuçlandırın. Hangi adım tam değildir ve argüman küçük üçgenler için neden yine de ikna edicidir?
+2. Bu verilerle bir düzlem $BB'C$ üçgeninde $CB' = BC\cos\omega$ olduğunu gösterin. $A$ noktasından $C$ noktasına ve oradan $B'$ noktasına giden yolun uzunluğunun $AB' - BC(1 - \cos\omega)$ olduğunu, bunun da bir çelişki olduğunu çıkarın. Hangi adım tam değildir ve argüman küçük üçgenler için neden yine de ikna edicidir?
 3. Gauss, 19. maddede metriği $dp^2 + m^2\,dq^2$ biçiminde yazar; burada $p$, bir noktadan çıkan en kısa çizgiler boyunca uzunluk, $q$ ise bu çizgilerin o noktadaki açısıdır. $p = 0$ iken $m = 0$ ve $\partial m/\partial p = 1$ olmak üzere eğrilik ölçüsünü $k = -\frac{1}{m}\frac{\partial^2 m}{\partial p^2}$ bulur. Bunu @thm:geo-jacobi-polar ile karşılaştırın ve $\int_0^P k\,m\,dp = 1 - \frac{\partial m}{\partial p}(P, q)$ olduğunu gösterin. Gauss bu integrali 20. maddede bir jeodezik üçgenin eğriliği için kullanır ve Bölüm 9 bunu daha ileri götürür.
 :::
 
@@ -114,7 +114,7 @@ Gauss, Disquisitiones'in 15. maddesinde [@gauss1827] şunu ispatlar. Eğri bir y
 1848'de Bertrand, $K$ eğriliğinin içsel olduğunu gösteren kısa bir ispat verdi [@bertrand1848]. Kısa bir ipin bir ucunu yüzeyin bir $O$ noktasına sabitler ve ipi yüzeyde gergin tutarak döndürür. Öbür uç, yüzey bükülürken uzunluğu değişmeyen bir eğri çizer ve bu uzunluğu hesaplar. Diguet [@diguet1848] ve Puiseux [@puiseux1848] aynı ciltte başka ispatlar verdi. $k_1$, $k_2$, $O$ noktasındaki asli eğrilikler olsun, $\omega$, birinci asli doğrultuyla yapılan açı olsun ve $s$ ipin uzunluğu olsun. $s^4$ mertebesindeki terimleri ihmal edin.
 
 1. $\omega$ yönündeki radyal jeodeziğin $O$ noktasındaki eğriliği $\lvert k_n(\omega) \rvert$ olur; Euler formülü @thm:gmap-euler gereğince $k_n(\omega) = k_1\cos^2\omega + k_2\sin^2\omega$ değerindedir. Nedenini açıklayın. Eğrinin $O$ noktasındaki teğet düzleme izdüşümünün kutupsal yarıçapının $\rho(\omega) = s - k_n(\omega)^2 s^3/6$ olduğunu gösterin.
-2. Eğri, teğet düzlemin $h(\omega) = k_n(\omega)s^2/2$ yüksekliğinde bulunur. Uzunluğunun $\int_0^{2\pi} \big( \rho + h_\omega^2/(2s) \big)\,d\omega = 2\pi s - \frac{\pi}{3}k_1k_2\,s^3$ olduğunu gösterin.
+2. Eğri, teğet düzlemin $h(\omega) = k_n(\omega)s^2/2$ kadar üstünde bulunur. Uzunluğunun $\int_0^{2\pi} \big( \rho + h_\omega^2/(2s) \big)\,d\omega = 2\pi s - \frac{\pi}{3}k_1k_2\,s^3$ olduğunu gösterin.
 3. Birim kürede eğri, uzunluğu $2\pi\sin s$ olan bir çemberdir. @eq:geo-circumference denklemindeki $\frac{3}{\pi}(2\pi s - C(s))/s^3$ tahmininin orada $s^2/20 + O(s^4)$ hatasına sahip olduğunu gösterin.
 :::
 
@@ -122,7 +122,7 @@ Gauss, Disquisitiones'in 15. maddesinde [@gauss1827] şunu ispatlar. Eğri bir y
 @sec:geo-numeric içindeki gibi, $A = 2$, $R = 0.8$ simidi ve haritada $\mathbf{p} = (0, 0.3)$ ile $\mathbf{q} = (1.5, 2.0)$ noktalarıyla, `examples/G3/geodesic` paketindeki `TorusSymbols`, `Shoot` ve `Geodesic` fonksiyonlarını kullanın.
 
 1. Haritanın $(1.5, 2.0 - 2\pi)$ ve $(1.5 - 2\pi, 2.0)$ noktaları, simit üzerinde $\mathbf{q}$ ile aynı noktayı verir. $\mathbf{p}$ noktasından her birine, $\mathbf{w}$ tahmini hedef eksi $\mathbf{p}$ olacak şekilde ve $400$ adımla atış yapın. Newton yönteminin adımlarını, $\mathbf{w}$ değerini ve jeodeziğin uzunluğunu bildirin.
-2. $\mathbf{q}$ hedefi ve $(1.5, 1.7)$ tahmini için $\mathbf{w}$ değerini $n = 25, 50, 100, 200, 400$ adımla hesaplayın ve $n = 800$ için bulunan değerle karşılaştırın. $n$ iki katına çıkınca hatanın $16$'ya yakın bir çarpanla düştüğünü gösterin. Neden?
+2. $\mathbf{q}$ hedefi ve $(1.5, 1.7)$ tahmini için $\mathbf{w}$ değerini $n = 25, 50, 100, 200, 400$ adımla hesaplayın ve $n = 800$ için bulunan değerle karşılaştırın. $n$ iki katına çıkınca hatanın $16$'ya yakın bir sayıya bölündüğünü gösterin. Neden?
 3. Testteki jeodezik boyunca başlangıçta @eq:geo-clairaut-integral denklemindeki Clairaut sabitini hesaplayın ve `Geodesic` fonksiyonunun döndürdüğü noktalarda sabit kaldığını kontrol edin.
 :::
 

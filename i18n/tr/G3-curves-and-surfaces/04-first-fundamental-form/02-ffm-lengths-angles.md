@@ -27,12 +27,12 @@ burada $E$, $F$, $G$ değerleri $(u(t), v(t))$ noktasında alınır.
 
 $\mathbf{w}_i = a_i\,\mathbf{x}_u + b_i\,\mathbf{x}_v$ olan iki teğet vektörün iç çarpımı şudur:
 $$ \langle \mathbf{w}_1, \mathbf{w}_2 \rangle = E\,a_1 a_2 + F\,(a_1 b_2 + a_2 b_1) + G\,b_1 b_2 . $$ {#eq:ffm-inner}
-$S$ üzerinde $\mathbf{p}$ noktasından $\mathbf{w}_1$ ve $\mathbf{w}_2$ hızlarıyla geçen iki regüler eğri, şu eşitliği sağlayan $\vartheta \in [0, \pi]$ [[angle|açısı]] ile kesişir:
+$S$ üzerinde $\mathbf{p}$ noktasından $\mathbf{w}_1$ ve $\mathbf{w}_2$ hız vektörleriyle geçen iki regüler eğri, şu eşitliği sağlayan $\vartheta \in [0, \pi]$ [[angle|açısı]] ile kesişir:
 $$ \cos\vartheta = \frac{\langle \mathbf{w}_1, \mathbf{w}_2 \rangle}{\lVert \mathbf{w}_1 \rVert \, \lVert \mathbf{w}_2 \rVert} . $$ {#eq:ffm-angle}
-@fig:ffm-angles bu açıyı teğet düzlemde gösteriyor. $v = \text{sabit}$ ve $u = \text{sabit}$ koordinat eğrilerinin hızları $\mathbf{x}_u$ ve $\mathbf{x}_v$'dir. Bu yüzden $\cos\vartheta = F/\sqrt{EG}$ olan açıyla kesişirler ve ancak ve ancak $F = 0$ ise her noktada [[orthogonal|ortogonal]]dırlar. @sec:ffm-definition içindeki bütün haritalarda $F = 0$'dır. Bir dönel yüzeyde meridyenler ve paraleller dik açıyla kesişir.
+@fig:ffm-angles bu açıyı teğet düzlemde gösteriyor. $v = \text{sabit}$ ve $u = \text{sabit}$ koordinat eğrilerinin hız vektörleri $\mathbf{x}_u$ ve $\mathbf{x}_v$'dir. Bu yüzden $\cos\vartheta = F/\sqrt{EG}$ olan açıyla kesişirler ve ancak ve ancak $F = 0$ ise her noktada [[orthogonal|ortogonal]]dırlar. @sec:ffm-definition içindeki bütün haritalarda $F = 0$'dır. Bir dönel yüzeyde meridyenler ve paraleller dik açıyla kesişir.
 
 ::: figure fig:ffm-angles {fig=g3-ffm-angles width=0.75}
-Bir yüzey üzerinde $\mathbf{p}$ noktasından geçen iki eğri, bunların $T_{\mathbf{p}}S$ teğet düzlemindeki $\mathbf{w}_1$, $\mathbf{w}_2$ hızları ve aralarındaki $\vartheta$ açısı.
+Bir yüzey üzerinde $\mathbf{p}$ noktasından geçen iki eğri, bunların $T_{\mathbf{p}}S$ teğet düzlemindeki $\mathbf{w}_1$, $\mathbf{w}_2$ hız vektörleri ve aralarındaki $\vartheta$ açısı.
 :::
 
 ## Loksodromlar
@@ -46,7 +46,7 @@ ya da onun ayna görüntüsü $\theta = \theta_0 - \tan\beta\,\psi(\varphi)$.
 :::
 
 ::: proof
-Eğri bir paralel değildir, bu yüzden enlemi parametre olarak kullanabiliriz: $\varphi \mapsto (\theta(\varphi), \varphi)$. Hız vektörü $\theta'\,\mathbf{x}_\theta + \mathbf{x}_\varphi$ olur ve noktadan geçen meridyenin hızı $\mathbf{x}_\varphi$'dir. @eq:ffm-sphere ve @eq:ffm-angle ile
+Eğri bir paralel değildir, bu yüzden enlemi parametre olarak kullanabiliriz: $\varphi \mapsto (\theta(\varphi), \varphi)$. Hız vektörü $\theta'\,\mathbf{x}_\theta + \mathbf{x}_\varphi$ olur ve noktadan geçen meridyenin hız vektörü $\mathbf{x}_\varphi$'dir. @eq:ffm-sphere ve @eq:ffm-angle ile
 $$ \cos\beta = \frac{1}{\sqrt{\cos^2\varphi\,\theta'^2 + 1}} , \qquad \text{yani} \qquad \cos\varphi \, \lvert \theta' \rvert = \tan\beta . $$
 $\theta'$ fonksiyonu süreklidir ve hiçbir zaman $0$ olmaz, bu yüzden işareti sabittir. $+$ işaretiyle $\theta' = \tan\beta / \cos\varphi$ buluruz. $\psi$'nin türevi şudur:
 $$ \psi'(\varphi) = \frac{1}{2\sin(\pi/4 + \varphi/2)\cos(\pi/4 + \varphi/2)} = \frac{1}{\sin(\pi/2 + \varphi)} = \frac{1}{\cos\varphi} , $$
@@ -66,8 +66,8 @@ $E$, $F$, $G$ için kapalı bir form yoksa bir program bunları haritadan, sonra
 ::: algorithm alg:ffm-coefficients (Katsayılar ve uzunluklar)
 Girdi: bir $\mathbf{x}$ haritası, $[a, b]$ üzerinde bir $t \mapsto (u(t), v(t))$ eğrisi, bir $n$ adım sayısı ve bir $h$ adımı.
 
-1. Bir $(u, v)$ noktasında, @alg:rsf-surface içindeki gibi merkezi farklarla $\mathbf{x}_u$ ve $\mathbf{x}_v$ vektörlerini hesaplayın ve $E = \mathbf{x}_u \cdot \mathbf{x}_u$, $F = \mathbf{x}_u \cdot \mathbf{x}_v$, $G = \mathbf{x}_v \cdot \mathbf{x}_v$ değerlerini döndürün.
-2. $[a, b]$ aralığının $n$ eşit adımının $t_i$ orta noktaları için merkezi farklarla $u'(t_i)$, $v'(t_i)$ değerlerini ve $\sqrt{E u'^2 + 2F u'v' + G v'^2}$ hızını hesaplayın.
+1. Bir $(u, v)$ noktasında, @alg:rsf-surface içindeki gibi merkezî farklarla $\mathbf{x}_u$ ve $\mathbf{x}_v$ vektörlerini hesaplayın ve $E = \mathbf{x}_u \cdot \mathbf{x}_u$, $F = \mathbf{x}_u \cdot \mathbf{x}_v$, $G = \mathbf{x}_v \cdot \mathbf{x}_v$ değerlerini döndürün.
+2. $[a, b]$ aralığının $n$ eşit adımının $t_i$ orta noktaları için merkezî farklarla $u'(t_i)$, $v'(t_i)$ değerlerini ve $\sqrt{E u'^2 + 2F u'v' + G v'^2}$ hızını hesaplayın.
 3. Hızların toplamının $(b - a)/n$ katını döndürün.
 :::
 

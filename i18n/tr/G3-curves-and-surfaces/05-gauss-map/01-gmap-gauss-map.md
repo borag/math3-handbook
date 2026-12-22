@@ -25,14 +25,14 @@ Gauss dönüşümü pürüzsüzdür. Yönlendirmeyle uyumlu bir $\mathbf{x}$ har
 
 1. $\mathbf{p}_0$ noktasından geçen ve birim normali $\mathbf{a}$ olan bir düzlemde her noktada $\mathbf{N} = \mathbf{a}$ olur. Gauss dönüşümünün görüntüsü tek bir noktadır.
 2. $\mathbf{0}$ merkezli $r$ yarıçaplı kürenin birim normalleri $\pm\mathbf{p}/r$'dir. Dışa doğru $\mathbf{N}(\mathbf{p}) = \mathbf{p}/r$ normaliyle Gauss dönüşümü, $S^2$ üzerine $1/r$ ile bir ölçeklemedir. İçe doğru normalle bu ölçeklemeyi antipodal dönüşüm izler.
-3. $x^2 + y^2 = 1$ silindirinin dışa doğru normali $\mathbf{N}(x, y, z) = (x, y, 0)$'dır. Bütün silindir $S^2$'nin ekvatoruna gider ve silindirin her doğrusu tek bir noktaya gider.
+3. $x^2 + y^2 = 1$ silindirinin dışa doğru normali $\mathbf{N}(x, y, z) = (x, y, 0)$'dır. Bütün silindir $S^2$'nin ekvatoru üzerine gider ve silindirin her ana doğrusu tek bir noktaya gider.
 4. $z = (x^2 + y^2)/2$ paraboloidinde, $(x, y) \mapsto (x, y, (x^2 + y^2)/2)$ haritasıyla $\mathbf{x}_x \times \mathbf{x}_y = (-x, -y, 1)$ olur. Böylece $\mathbf{N} = (-x, -y, 1)/\sqrt{1 + x^2 + y^2}$ ve görüntü, $S^2$'nin açık üst yarım küresi $z > 0$'dır.
 5. $z = xy$ eyerinde $\mathbf{x}_x \times \mathbf{x}_y = (-y, -x, 1)$ olduğundan $\mathbf{N} = (-y, -x, 1)/\sqrt{1 + x^2 + y^2}$ olur. Görüntü yine açık üst yarım küredir.
 
 Paraboloidin ve eyerin görüntüsü aynıdır ama aynı biçimde eşlenmezler. Orijin çevresinde küçük bir $t \mapsto (\varepsilon\cos t, \varepsilon\sin t)$ ilmeği alın. Paraboloitte $\mathbf{N}$'nin ilk iki koordinatı $(-\cos t, -\sin t)$'nin pozitif bir katıdır. Bu, $\pi$ açısı kadar döndürülmüş ilmektir ve kuzey kutbu çevresinde, ilmeğin kendisi gibi, saat yönünün tersine dolanır. Eyerde ise $(-\sin t, -\cos t)$'nin pozitif bir katıdır ve saat yönünde dolanır. Demek ki paraboloidin Gauss dönüşümü küçük ilmeklerin dönme yönünü korur, eyerinki ise ters çevirir. @fig:gmap-images içindeki resim üç görüntüyü gösterir.
 
 ::: figure fig:gmap-images {fig=g3-gmap-images width=1.0}
-Üstte: bir paralel ve bir doğrusu işaretli bir silindir, bir paraboloit ve bir eyer. Her birinde orijin çevresinde küçük bir ilmek var. Altta: Gauss görüntüleri. Silindir ekvatora, doğru ise tek bir noktaya gider. Paraboloidin ve eyerin $x^2 + y^2 \le 1$ diski bir kalotun üzerine gider. Görüntü ilmeği paraboloit için aynı yönde, eyer için ters yönde döner.
+Üstte: bir paralel ve bir ana doğrusu işaretli bir silindir, bir paraboloit ve bir eyer. Her birinde orijin çevresinde küçük bir ilmek var. Altta: Gauss görüntüleri. Silindir ekvatorun üzerine, ana doğru ise tek bir noktaya gider. Paraboloidin ve eyerin $x^2 + y^2 \le 1$ diski bir kalotun üzerine gider. Görüntü ilmeği paraboloit için aynı yönde, eyer için ters yönde döner.
 :::
 
 ## Gauss dönüşümünün diferansiyeli
@@ -41,7 +41,7 @@ Paraboloidin ve eyerin görüntüsü aynıdır ama aynı biçimde eşlenmezler. 
 $$ 2 \, \langle d\mathbf{N}_{\mathbf{p}}(\mathbf{w}), \mathbf{N}(\mathbf{p}) \rangle = 0 . $$
 Demek ki $d\mathbf{N}_{\mathbf{p}}(\mathbf{w})$, $\mathbf{N}(\mathbf{p})$'ye diktir ve $d\mathbf{N}_{\mathbf{p}}$, $T_{\mathbf{p}}S$ düzlemini kendi içine götüren doğrusal bir dönüşümdür. Bir haritada, koordinat eğrileri boyunca zincir kuralı gereğince $d\mathbf{N}_{\mathbf{p}}(\mathbf{x}_u) = \mathbf{N}_u$ ve $d\mathbf{N}_{\mathbf{p}}(\mathbf{x}_v) = \mathbf{N}_v$ olur.
 
-Örneklerde düzlemde $d\mathbf{N} = 0$'dır, dışa doğru normalli kürede $d\mathbf{N} = \frac{1}{r}\,\mathrm{id}$'dir. Silindirde $d\mathbf{N}$, $\mathbf{N}$ doğrular boyunca sabit olduğundan, düşey $(0, 0, 1)$ yönünü $\mathbf{0}$'a götürür. Yatay birim teğet $(-y, x, 0)$'ı kendisine götürür, çünkü $t \mapsto (\cos t, \sin t, z_0)$ paraleli boyunca normal $(\cos t, \sin t, 0)$'dır ve hızı noktanın hızıyla aynıdır. Düzlem bükülmez, küre her doğrultuda aynı biçimde bükülür, silindir ise yalnızca bir doğrultuda bükülür. $d\mathbf{N}_{\mathbf{p}}$ doğrusal dönüşümü bunların hepsini kaydeder.
+Örneklerde düzlemde $d\mathbf{N} = 0$'dır, dışa doğru normalli kürede $d\mathbf{N} = \frac{1}{r}\,\mathrm{id}$'dir. Silindirde $d\mathbf{N}$, $\mathbf{N}$ ana doğrular boyunca sabit olduğundan, düşey $(0, 0, 1)$ yönünü $\mathbf{0}$'a götürür. Yatay birim teğet $(-y, x, 0)$'ı kendisine götürür, çünkü $t \mapsto (\cos t, \sin t, z_0)$ paraleli boyunca normal $(\cos t, \sin t, 0)$'dır ve hızı noktanın hızıyla aynıdır. Düzlem bükülmez, küre her doğrultuda aynı biçimde bükülür, silindir ise yalnızca bir doğrultuda bükülür. $d\mathbf{N}_{\mathbf{p}}$ doğrusal dönüşümü bunların hepsini kaydeder.
 
 ::: check chk:gmap-gauss-map
 1. $z = 2x - y + 3$ düzleminin, $z$ koordinatı pozitif olan normale göre Gauss dönüşümünü bulun.

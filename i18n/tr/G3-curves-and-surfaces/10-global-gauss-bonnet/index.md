@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - Euler karakteristiğinin üçgenlemeye bağlı olmadığını çıkarmak ve eğrilik işareti ile kapalı jeodezikler için sonuçlar çıkarmak;
 - bir yüzeyin cinsini Euler karakteristiğiyle ilişkilendirmek ve kompakt yönlendirilebilir yüzeylerin sınıflandırmasını ifade etmek;
 - bir vektör alanının yalıtılmış bir sıfırının indeksini hesaplamak, Poincaré-Hopf teoremini ve tüylü top teoremini ispatlamak;
-- Descartes teoremini ve ayrık Gauss-Bonnet teoremini ispatlamak ve cinsi $0$ ile $3$ arasındaki ağlarda bunları bilgisayarla kontrol etmek.
+- Descartes teoremini ve ayrık Gauss-Bonnet teoremini ispatlamak ve cinsi $0$'dan $3$'e kadar (ikisi dahil) olan ağlarda bunları bilgisayarla kontrol etmek.
 
 ## Ön koşullar
 

@@ -20,7 +20,7 @@ $$ \cos\theta = \varphi\,u' , \qquad r\cos\theta = \varphi^2 u' . $$ {#eq:geo-cl
 ::: theorem thm:geo-clairaut (Clairaut bağıntısı)
 $\boldsymbol{\gamma}$, dönel yüzey üzerinde birim hızlı bir jeodezik olsun. O zaman
 $$ r\cos\theta = \varphi^2 u' = c $$ {#eq:geo-clairaut-integral}
-$\boldsymbol{\gamma}$ boyunca sabittir. Bu eşitliğe **Clairaut bağıntısı** (Clairaut's relation) denir. Tersine, $\varphi^2 u'$ sabit olan ve $t$'nin hiçbir aralığında paralel olmayan birim hızlı bir eğri jeodeziktir.
+$\boldsymbol{\gamma}$ boyunca sabittir. Bu eşitliğe **Clairaut bağıntısı** (Clairaut's relation) denir. Tersine, $\varphi^2 u'$ değeri sabit olan ve $t$'nin hiçbir aralığında bir paralel üzerinde kalmayan birim hızlı bir eğri jeodeziktir.
 :::
 
 ::: proof

@@ -28,7 +28,7 @@ $V \subseteq S$ açık kümesinin bir $\boldsymbol{\varphi} \colon V \to \bar S$
 ::: lean def:ffm-local-isometry
 :::
 
-Uzunlukları koruyan bir doğrusal dönüşüm birebirdir. Bu yüzden bir yerel izometrinin diferansiyeli her noktada bir izomorfizmadır ve @thm:rsf-inverse-function gereğince her noktanın, dönüşümün $\bar S$ yüzeyinin bir açık kümesi üzerine difeomorfik olarak götürdüğü açık bir komşuluğu vardır. Bu komşulukta dönüşüm bir izometridir. Yerel bir izometri her eğrinin uzunluğunu korur, çünkü @def:ffm-length içinde $\lVert (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})' \rVert = \lVert d\boldsymbol{\varphi}(\boldsymbol{\alpha}') \rVert = \lVert \boldsymbol{\alpha}' \rVert$ olur. @eq:ffm-angle gereğince eğrilerin açılarını da korur.
+Uzunlukları koruyan bir doğrusal dönüşüm birebirdir. Bu yüzden bir yerel izometrinin diferansiyeli her noktada bir izomorfizmadır ve @thm:rsf-inverse-function gereğince her noktanın, dönüşümün $\bar S$ yüzeyinin bir açık kümesi üzerine difeomorf olarak götürdüğü açık bir komşuluğu vardır. Bu komşulukta dönüşüm bir izometridir. Yerel bir izometri her eğrinin uzunluğunu korur, çünkü @def:ffm-length içinde $\lVert (\boldsymbol{\varphi} \circ \boldsymbol{\alpha})' \rVert = \lVert d\boldsymbol{\varphi}(\boldsymbol{\alpha}') \rVert = \lVert \boldsymbol{\alpha}' \rVert$ olur. @eq:ffm-angle gereğince eğrilerin açılarını da korur.
 
 ## Haritalarda ölçüt
 

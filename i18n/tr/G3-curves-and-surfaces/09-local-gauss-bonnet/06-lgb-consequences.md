@@ -28,7 +28,7 @@ ama $P$ üzerinde $K \le 0$ olduğundan integral en çok $0$'dır.
 @fig:lgb-digon içindeki resim bu karşıtlığı gösteriyor. Önerme, $K \le 0$ olan yerde bir noktadan çıkan iki jeodeziğin bir daha asla buluşmadığını söylemez. Silindirde, bir noktadan geçen düşey doğru ve bir helis, helis bir kez dolandıktan sonra yeniden buluşur (@exr:lgb-cylinder-geodesics). Ama iki yay basit bir bölgeyi sınırlamaz: oluşturdukları eğri silindirin çevresini dolanır.
 
 ::: figure fig:lgb-digon {fig=g3-lgb-digon width=1.0}
-(a) Kürede kuzey kutbundan çıkan iki jeodezik güney kutbunda yeniden buluşur ve bir küresel ikigen sınırlar; burada $K > 0$. (b) $K < 0$ olan $z = \frac12(x^2 - y^2)$ eyerinde bir noktadan çıkan jeodezikler birbirinden uzaklaşır ve hiçbir ikisi yakınında yeniden buluşmaz.
+(a) Kürede kuzey kutbundan çıkan iki jeodezik güney kutbunda yeniden buluşur ve bir küresel ikigen sınırlar; burada $K > 0$. (b) $K < 0$ olan $z = \frac12(x^2 - y^2)$ eyerinde bir noktadan çıkan jeodezikler birbirinden uzaklaşır ve hiçbir ikisi bu noktanın yakınında yeniden buluşmaz.
 :::
 
 Aynı gerekçe, köşesiz ya da tek köşeli kapalı bir jeodezik için de işler.
@@ -41,7 +41,7 @@ $S$, her noktasında $K \le 0$ olan yönlendirilmiş bir yüzey olsun. O zaman $
 Köşe yoksa @thm:lgb-gauss-bonnet $\iint_R K\,dA = 2\pi$ verir. Dış açısı $\theta \in (-\pi, \pi)$ olan tek köşe varsa $\iint_R K\,dA = 2\pi - \theta > \pi$ verir. İkisi de pozitiftir.
 :::
 
-Kapalı jeodezikler $K < 0$ olan yerde de bulunur. Katenoidin boğazı ve $x^2 + y^2 - z^2 = 1$ hiperboloidinin bel çemberi kapalı jeodeziklerdir ve iki yüzeyde de $K < 0$'dır. Sonuç, böyle bir eğrinin basit bir bölgeyi sınırlamadığını söyler: eğri boğazı dolanır ve yüzeyin bu eğrinin içinde kalan bir dairesi yoktur. Bölüm 10 bunu bütün yüzeyin biçimi hakkında bir ifadeye dönüştürür.
+Kapalı jeodezikler $K < 0$ olan yerde de bulunur. Katenoidin boğazı ve $x^2 + y^2 - z^2 = 1$ hiperboloidinin bel çemberi kapalı jeodeziklerdir ve iki yüzeyde de $K < 0$'dır. Sonuç, böyle bir eğrinin basit bir bölgeyi sınırlamadığını söyler: eğri boğazı dolanır ve yüzeyin bu eğrinin içinde kalan bir diski yoktur. Bölüm 10 bunu bütün yüzeyin biçimi hakkında bir ifadeye dönüştürür.
 
 $K \le 0$ olan bir yüzeyde @thm:lgb-angle-sum ayrıca, bir jeodezik üçgenin açılarının toplamının en çok $\pi$ olduğunu söyler. Yani böyle bir yüzeyin basit bir bölgesinin içindeki geometri en çok düzlem kadar yuvarlaktır: üçgenler incedir ve bir noktadan çıkan jeodezikler yeniden bir araya gelmez.
 

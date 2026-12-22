@@ -17,7 +17,7 @@ $S$ üzerinde, her noktadaki teğeti bir asli doğrultu olan regüler bağlantı
 ::: lean def:gmap-line-of-curvature
 :::
 
-Düzlemde ve kürede her doğrultu asli olduğu için her eğri bir eğrilik çizgisidir. Silindirde eğrilik çizgileri, silindirin doğruları ve enlem çemberleridir. @exr:gmap-revolution-lines alıştırmasında her dönel yüzeyin meridyenlerinin ve paralellerinin eğrilik çizgisi olduğu gösterilir. Rodrigues, asli doğrultulardan söz etmeyen bir test buldu.
+Düzlemde ve kürede her doğrultu asli olduğu için her eğri bir eğrilik çizgisidir. Silindirde eğrilik çizgileri, silindirin ana doğruları ve enlem çemberleridir. @exr:gmap-revolution-lines alıştırmasında her dönel yüzeyin meridyenlerinin ve paralellerinin eğrilik çizgisi olduğu gösterilir. Rodrigues, asli doğrultulardan söz etmeyen bir test buldu.
 
 ::: theorem thm:gmap-rodrigues (Rodrigues)
 $S$ üzerindeki bir $\boldsymbol{\alpha}$ regüler eğrisi, ancak ve ancak bir $\lambda$ fonksiyonu için
@@ -46,18 +46,18 @@ $\mathbf{T} \in T_{\mathbf{p}}S$ birim vektörü, $II_{\mathbf{p}}(\mathbf{T}) =
 ::: proposition prop:gmap-asymptotic (Asimptotik doğrultular)
 $k_1 \ge k_2$, $\mathbf{p}$ noktasındaki asli eğrilikler ve $\mathbf{e}_1$, $\mathbf{e}_2$ asli doğrultular olsun.
 
-1. $k_1 k_2 > 0$ ise $\mathbf{p}$ noktasında asimptotik doğrultu yoktur. $k_1 k_2 < 0$ ise iki asimptotik doğru vardır; bunlar $\mathbf{e}_1$ ile $\pm\theta_0$ açısı yapar, burada $\tan^2\theta_0 = -k_1/k_2$'dir. Asli doğrultular aralarındaki açıları ikiye böler. $k_1$, $k_2$'den yalnızca biri $0$ ise onun asli doğrultusu tek asimptotik doğrudur. $k_1 = k_2 = 0$ ise bütün doğrultular asimptotiktir.
+1. $k_1 k_2 > 0$ ise $\mathbf{p}$ noktasında asimptotik doğrultu yoktur. $k_1 k_2 < 0$ ise iki asimptotik doğru vardır; bunlar $\mathbf{e}_1$ ile $\pm\theta_0$ açısı yapar, burada $\tan^2\theta_0 = -k_1/k_2$'dir. Asli doğrultular aralarındaki açıları ikiye böler. $k_1$, $k_2$'den tam olarak biri $0$ ise onun asli doğrultusu tek asimptotik doğrudur. $k_1 = k_2 = 0$ ise bütün doğrultular asimptotiktir.
 2. $S$ üzerindeki bir regüler eğri, ancak ve ancak her noktada $\langle \boldsymbol{\alpha}'', \mathbf{N} \rangle = 0$ ise bir asimptotik eğridir. Eğriliğin $0$ olmadığı yerlerde bu, eğrinin oskülatör düzleminin $S$'nin teğet düzlemi olduğunu söyler. $S$ üzerindeki her doğru parçası bir asimptotik eğridir.
 :::
 
 ::: proof
-Madde 1, @eq:gmap-euler eşitliğinden gelir: $k_1$ ve $k_2$ aynı işaretliyse $k_1\cos^2\theta + k_2\sin^2\theta = 0$ denkleminin çözümü yoktur, aksi hâlde denklem $\tan^2\theta = -k_1/k_2$ demektir. Madde 2 için: eğrinin normal eğriliği @eq:gmap-kn-second gereğince $II(\mathbf{T})$'dir ve yay uzunluğu parametresinde bu değer $\langle \boldsymbol{\alpha}'', \mathbf{N} \rangle = \kappa\cos\theta$ olur. $\kappa \ne 0$ olan yerlerde bu değer ancak ve ancak asli normal $\mathbf{n}$, $T_{\mathbf{p}}S$ içindeyse, yani $\mathbf{T}$ ile $\mathbf{n}$'nin düzlemi $T_{\mathbf{p}}S$ ise sıfırdır. Bir doğru parçasında $\boldsymbol{\alpha}'' = \mathbf{0}$ olur.
+Madde 1, @eq:gmap-euler eşitliğinden gelir: $k_1$ ve $k_2$ aynı işaretliyse $k_1\cos^2\theta + k_2\sin^2\theta = 0$ denkleminin çözümü yoktur, aksi hâlde denklem $\tan^2\theta = -k_1/k_2$ demektir. Madde 2 için: eğrinin normal eğriliği @eq:gmap-kn-second gereğince $II(\mathbf{T})$'dir ve yay uzunluğu parametresinde bu değer $\langle \boldsymbol{\alpha}'', \mathbf{N} \rangle = \kappa\cos\theta$ olur. $\kappa \ne 0$ olan yerlerde bu değer ancak ve ancak asal normal $\mathbf{n}$, $T_{\mathbf{p}}S$ içindeyse, yani $\mathbf{T}$ ile $\mathbf{n}$'nin düzlemi $T_{\mathbf{p}}S$ ise sıfırdır. Bir doğru parçasında $\boldsymbol{\alpha}'' = \mathbf{0}$ olur.
 :::
 
 ::: lean prop:gmap-asymptotic
 :::
 
-Dolayısıyla $z = xy$ eyerinin, hiperbolik paraboloidin ve tek kanatlı hiperboloidin (@prop:rsf-hyperboloid-ruled) doğruları asimptotik eğrilerdir. $z = xy$ için $(x, y, xy)$ haritasında $\mathbf{x}_{xx} = \mathbf{x}_{yy} = \mathbf{0}$ olur, yani her noktada $e = g = 0$'dır ve asimptotik eğriler tam da bu iki doğru ailesidir. @fig:gmap-asymptotic içindeki resim bunları ve yanında simidin iç yarısının asimptotik eğrilerini gösterir; bu eğriler doğru değildir.
+Dolayısıyla $z = xy$ eyerinin, hiperbolik paraboloidin ve tek kanatlı hiperboloidin (@prop:rsf-hyperboloid-ruled) ana doğruları asimptotik eğrilerdir. $z = xy$ için $(x, y, xy)$ haritasında $\mathbf{x}_{xx} = \mathbf{x}_{yy} = \mathbf{0}$ olur, yani her noktada $e = g = 0$'dır ve asimptotik eğriler tam da bu iki ana doğru ailesidir. @fig:gmap-asymptotic içindeki resim bunları ve yanında simidin iç yarısının asimptotik eğrilerini gösterir; bunlar düz doğrular değildir.
 
 ::: figure fig:gmap-asymptotic {fig=g3-gmap-asymptotic width=1.0}
 Solda: $z = xy$ eyeri ve asimptotik eğrileri, yani $x = \text{sabit}$ ve $y = \text{sabit}$ doğruları. Sağda: $A = 2$ ve $R = 0.8$ olan simit ve iç yarısının asimptotik eğrileri. Bunlar $du/dv = \pm\sqrt{R/(-\cos v\,(A + R\cos v))}$ denklemini sağlar. Üst ve alt çember arasında uzanırlar ve bu çemberlere teğet olarak değerler. Dış yarıda asimptotik doğrultu yoktur.
@@ -112,7 +112,7 @@ $k_n(\mathbf{T}) \ne 0$ olan bir $\mathbf{T}$ birim vektörü için gösterge, $
 Göstergenin doğrudan bir anlamı vardır. @eq:gmap-height gereğince, $T_{\mathbf{p}}S$'ye paralel ve küçük bir $\varepsilon$ yüksekliğindeki düzlem, $S$'yi $\mathbf{p}$ yakınında $\frac12 II_{\mathbf{p}}(\mathbf{w}) = \varepsilon$ kümesine yakın bir eğri boyunca keser. Bu, göstergenin $\sqrt{2\lvert\varepsilon\rvert}$ ile ölçeklenmiş hâlidir: $\varepsilon > 0$ iken $+1$'li kısım, $\varepsilon < 0$ iken $-1$'li kısımdır. Yani gösterge, @fig:gmap-dupin içindeki resimde olduğu gibi, yüzeyin teğet düzlemine paralel ince dilimlerinin biçimidir.
 
 ::: figure fig:gmap-dupin {fig=g3-gmap-dupin width=1.0}
-Asli koordinatlarda Dupin göstergesi $k_1\xi^2 + k_2\eta^2 = \pm 1$. (a) $k_1 = 2$, $k_2 = 1$ olan eliptik bir nokta. (b) $k_1 = 1$, $k_2 = -2$ olan hiperbolik bir nokta, asimptotik doğrultular kesikli. (c) $k_1 = 1$, $k_2 = 0$ olan parabolik bir nokta. (d) Maymun eyerinin düzlemsel noktası: gösterge boştur ve dilimleri bunun yerine $x^3 - 3xy^2 = \pm 1$ kübik eğrileri tanımlar.
+Asli koordinatlarda Dupin göstergesi $k_1\xi^2 + k_2\eta^2 = \pm 1$. (a) $k_1 = 2$, $k_2 = 1$ olan eliptik bir nokta. (b) $k_1 = 1$, $k_2 = -2$ olan hiperbolik bir nokta, asimptotik doğrultular kesikli. (c) $k_1 = 1$, $k_2 = 0$ olan parabolik bir nokta. (d) Maymun eyerinin düzlemsel noktası: gösterge boştur ve dilimleri bunun yerine $x^3 - 3xy^2 = \pm 1$ kübik eğrileri betimler.
 :::
 
 ::: check chk:gmap-lines

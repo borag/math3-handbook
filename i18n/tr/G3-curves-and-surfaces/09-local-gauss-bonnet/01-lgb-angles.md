@@ -90,10 +90,10 @@ $$ \psi' = -(a u' + b v') . $$ {#eq:lgb-parallel}
 ::: example ex:lgb-latitude (Kürenin enlem çemberleri)
 $\mathbf{x}(u, v) = (\cos v\cos u, \ \cos v\sin u, \ \sin v)$, boylamı $u$ ve enlemi $v$ olan birim küre olsun; $-\pi/2 < v < \pi/2$. Harita normali dışa doğru normal olan $\mathbf{x}$'tir ve $E = \cos^2 v$, $F = 0$, $G = 1$'dir. @eq:lgb-ab gereğince $a = \sin v$ ve $b = 0$'dır. $\mathbf{e}_1$ çatı vektörü doğuyu, $\mathbf{e}_2$ ise kuzeyi gösterir.
 
-$v = v_0$ enlem çembersini birim hızla doğuya doğru geçin; bu durumda $u = s/\cos v_0$'dır. Teğeti $\mathbf{e}_1$'dir, bu yüzden $\varphi = 0$'dır ve @eq:lgb-kappa-g, $\kappa_g = \sin v_0/\cos v_0 = \tan v_0$ verir. Ekvator bir jeodeziktir ve diğer enlem çemberleri daha yakın kutba doğru döner. Enlem dairesi boyunca paralel bir alan için @eq:lgb-parallel gereğince $\psi' = -\sin v_0 \, u'$'dür. Enlem dairesinin çevresinde bir tur sonra, yani $u$, $0$'dan $2\pi$'ye giderken, doğu yönüne göre açısı $-2\pi\sin v_0$ kadar değişmiştir. Kuzey yarım kürede paralel bir alan doğu yönüne göre sağa döner, ekvatorda ise dönmez.
+$v = v_0$ enlem çemberini birim hızla doğuya doğru geçin; bu durumda $u = s/\cos v_0$'dır. Teğeti $\mathbf{e}_1$'dir, bu yüzden $\varphi = 0$'dır ve @eq:lgb-kappa-g, $\kappa_g = \sin v_0/\cos v_0 = \tan v_0$ verir. Ekvator bir jeodeziktir ve diğer enlem çemberleri daha yakın kutba doğru döner. Enlem çemberi boyunca paralel bir alan için @eq:lgb-parallel gereğince $\psi' = -\sin v_0 \, u'$'dür. Enlem çemberinin çevresinde bir tur sonra, yani $u$, $0$'dan $2\pi$'ye giderken, doğu yönüne göre açısı $-2\pi\sin v_0$ kadar değişmiştir. Kuzey yarım kürede paralel bir alan doğu yönüne göre sağa döner, ekvatorda ise dönmez.
 :::
 
-Bölüm 8, paralel bir alanın bir enlem çembersinin çevresindeki aynı dönüşünü, küreye o çember boyunca değen koniden bulur. @sec:lgb-holonomy kısmında $2\pi\sin v_0$ değerinin, $2\pi$ eksi enlem çembersinin kuzeyindeki kalotun alanı olduğunu göreceğiz.
+Bölüm 8, paralel bir alanın bir enlem çemberinin çevresindeki aynı dönüşünü, küreye o çember boyunca değen koniden bulur. @sec:lgb-holonomy kısmında $2\pi\sin v_0$ değerinin, $2\pi$ eksi enlem çemberinin kuzeyindeki kalotun alanı olduğunu göreceğiz.
 
 ::: check chk:lgb-angles
 1. $\mathbf{x}(r, \theta) = (r\cos\theta, \ r\sin\theta, \ 0)$, kutupsal koordinatlarda düzlem olsun; $r > 0$. $\mathbf{e}_1$, $\mathbf{e}_2$, $a$ ve $b$'yi bulun.

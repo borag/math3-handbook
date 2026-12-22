@@ -25,17 +25,17 @@ $$ \exp_{\mathbf{p}}(\mathbf{w}) = \cos\lVert \mathbf{w} \rVert\,\mathbf{p} + \s
 Bu dönüşüm bütün $T_{\mathbf{p}}S^2$ üzerinde tanımlıdır. Yarıçapı $\pi$ olan açık yuvarı, $-\mathbf{p}$ noktası çıkarılmış küreye birebir örten biçimde gönderir ve $\lVert \mathbf{w} \rVert = \pi$ çemberinin tamamını $-\mathbf{p}$ noktasına gönderir.
 
 ::: theorem thm:geo-exp-diffeo (Üstel dönüşüm bir yerel difeomorfizmadır)
-$\exp_{\mathbf{p}}$ dönüşümünün $\mathbf{0}$ noktasındaki diferansiyeli $T_{\mathbf{p}}S$ uzayının birim dönüşümüdür. Öyle bir $\varepsilon > 0$ vardır ki $\exp_{\mathbf{p}}$, $T_{\mathbf{p}}S$ içindeki $B_\varepsilon(\mathbf{0})$ yuvarını $S$ içindeki bir açık kümeye difeomorfik olarak gönderir.
+$\exp_{\mathbf{p}}$ dönüşümünün $\mathbf{0}$ noktasındaki diferansiyeli $T_{\mathbf{p}}S$ uzayının birim dönüşümüdür. Öyle bir $\varepsilon > 0$ vardır ki $\exp_{\mathbf{p}}$, $T_{\mathbf{p}}S$ içindeki $B_\varepsilon(\mathbf{0})$ yuvarını $S$ içindeki bir açık kümeye difeomorf olarak gönderir.
 :::
 
 ::: proof
-$\mathbf{w} \in T_{\mathbf{p}}S$ için $t \mapsto t\mathbf{w}$ eğrisinin $t = 0$ anındaki hızı $\mathbf{w}$'dir. Bu eğrinin görüntüsü olan $\exp_{\mathbf{p}}(t\mathbf{w}) = \boldsymbol{\gamma}_{\mathbf{w}}(t)$ eğrisinin hızı da $\mathbf{w}$'dir. Yani $d(\exp_{\mathbf{p}})_{\mathbf{0}}(\mathbf{w}) = \mathbf{w}$ olur. $T_{\mathbf{p}}S$ düzlemi regüler bir yüzeydir ve birim dönüşüm bir izomorfizmadır. Yüzeyler için ters fonksiyon teoremine (@thm:rsf-inverse-function) göre $\exp_{\mathbf{p}}$, $\mathbf{0}$ noktasını içeren bir $W$ açık kümesini $S$ içindeki bir açık kümeye difeomorfik olarak gönderir. $B_\varepsilon(\mathbf{0}) \subseteq W$ olacak biçimde $\varepsilon$ seçin. Soyut yüzey için haritada N2'nin ters fonksiyon teoremini kullanın.
+$\mathbf{w} \in T_{\mathbf{p}}S$ için $t \mapsto t\mathbf{w}$ eğrisinin $t = 0$ anındaki hızı $\mathbf{w}$'dir. Bu eğrinin görüntüsü olan $\exp_{\mathbf{p}}(t\mathbf{w}) = \boldsymbol{\gamma}_{\mathbf{w}}(t)$ eğrisinin hızı da $\mathbf{w}$'dir. Yani $d(\exp_{\mathbf{p}})_{\mathbf{0}}(\mathbf{w}) = \mathbf{w}$ olur. $T_{\mathbf{p}}S$ düzlemi regüler bir yüzeydir ve birim dönüşüm bir izomorfizmadır. Yüzeyler için ters fonksiyon teoremine (@thm:rsf-inverse-function) göre $\exp_{\mathbf{p}}$, $\mathbf{0}$ noktasını içeren bir $W$ açık kümesini $S$ içindeki bir açık kümeye difeomorf olarak gönderir. $B_\varepsilon(\mathbf{0}) \subseteq W$ olacak biçimde $\varepsilon$ seçin. Soyut yüzey için haritada N2'nin ters fonksiyon teoremini kullanın.
 :::
 
 ## Normal komşuluklar ve kutupsal koordinatlar
 
 ::: definition def:geo-normal-neighbourhood (Normal komşuluk ve jeodezik çember)
-$\exp_{\mathbf{p}}$, $B_\varepsilon(\mathbf{0})$ yuvarını bir $V$ açık kümesine difeomorfik olarak gönderiyorsa $V$ kümesine $\mathbf{p}$ noktasının $\varepsilon$ yarıçaplı bir **normal komşuluk** (normal neighbourhood) denir. $0 < r < \varepsilon$ için $\lVert \mathbf{w} \rVert = r$ çemberinin görüntüsüne $\mathbf{p}$ çevresindeki $r$ yarıçaplı **jeodezik çember** (geodesic circle) denir. $\lVert \mathbf{v} \rVert = 1$ ve $0 \le t < \varepsilon$ olmak üzere $t \mapsto \exp_{\mathbf{p}}(t\mathbf{v})$ eğrilerine ise **radyal jeodezikler** (radial geodesics) denir.
+$\exp_{\mathbf{p}}$, $B_\varepsilon(\mathbf{0})$ yuvarını bir $V$ açık kümesine difeomorf olarak gönderiyorsa $V$ kümesine $\mathbf{p}$ noktasının $\varepsilon$ yarıçaplı bir **normal komşuluk** (normal neighbourhood) denir. $0 < r < \varepsilon$ için $\lVert \mathbf{w} \rVert = r$ çemberinin görüntüsüne $\mathbf{p}$ çevresindeki $r$ yarıçaplı **jeodezik çember** (geodesic circle) denir. $\lVert \mathbf{v} \rVert = 1$ ve $0 \le t < \varepsilon$ olmak üzere $t \mapsto \exp_{\mathbf{p}}(t\mathbf{v})$ eğrilerine ise **radyal jeodezikler** (radial geodesics) denir.
 :::
 
 Kürede her $\varepsilon \le \pi$ bir normal komşuluk verir ve kuzey kutbu çevresindeki jeodezik çemberler enlem çemberleridir. @prop:geo-cylinder içindeki silindirde $\exp_{\mathbf{p}}$, düzlemin bir ötelenmesinden sonra açma dönüşümüdür. Bu dönüşüm $B_\varepsilon(\mathbf{0})$ üzerinde ancak ve ancak yuvardaki hiçbir iki noktanın farkı $(2\pi, 0)$ değilse, yani $\varepsilon \le \pi$ ise birebirdir. Silindirde $\mathbf{p}$ çevresinde yarıçapı $r > \pi$ olan bir jeodezik çember kendi üzerine biner.
@@ -48,7 +48,7 @@ $$ \mathbf{x}(\rho, \theta) = \exp_{\mathbf{p}}(\rho\cos\theta\,\mathbf{e}_1 + \
 $0 < \rho < \varepsilon$, $\theta_0 < \theta < \theta_0 + 2\pi$ kümelerinin her biri üzerinde $\mathbf{x}$ bir haritadır. Görüntüsü, $V$ kümesinden $\mathbf{p}$ noktasının ve $\theta_0$ yönündeki radyal jeodeziğin çıkarılmasıyla elde edilen kümedir.
 :::
 
-Harita olma özelliği şu nedenle geçerlidir: $\mathbf{x}$, bu kümeyi bir yarıçapı çıkarılmış $B_\varepsilon(\mathbf{0})$ yuvarına gönderen düzlemin kutupsal koordinatlarının, $\exp_{\mathbf{p}}$ difeomorfizmasıyla bileşkesidir. $\rho$-çizgileri birim hızlı radyal jeodeziklerdir, $\theta$-çizgileri ise jeodezik çemberlerdir. Düzlemin kutupsal koordinatları $\mathbf{0}$ noktasında bozulduğu için $\mathbf{p}$ noktasının kendisi görüntüde yer almaz.
+Harita olma özelliği şu nedenle geçerlidir: $\mathbf{x}$, düzlemin, bu kümeyi bir yarıçapı çıkarılmış $B_\varepsilon(\mathbf{0})$ yuvarı üzerine difeomorf olarak gönderen kutupsal koordinatlarının, $\exp_{\mathbf{p}}$ difeomorfizmasıyla bileşkesidir. $\rho$-çizgileri birim hızlı radyal jeodeziklerdir, $\theta$-çizgileri ise jeodezik çemberlerdir. Düzlemin kutupsal koordinatları $\mathbf{0}$ noktasında bozulduğu için $\mathbf{p}$ noktasının kendisi görüntüde yer almaz.
 
 Sıradaki teoreme **Gauss lemması** (lemma of Gauss) denir. Bu teorem, radyal jeodeziklerin jeodezik çemberleri dik açıyla kestiğini söyler. @fig:geo-gauss-lemma içindeki resim bunu, çemberlerin uzayda yuvarlak olmadığı bir eyer üzerinde gösterir.
 
@@ -71,7 +71,7 @@ $z = 0.4(x^2 - y^2)$ eyerinde orijin çevresindeki jeodezik kutupsal koordinatla
 
 $G$ fonksiyonu, $\mathbf{p}$ yakınındaki yüzey hakkındaki bütün bilgiyi taşır. $r$ yarıçaplı jeodezik çemberin uzunluğu şudur:
 $$ C(r) = \int_0^{2\pi} \sqrt{G(r, \theta)}\,d\theta , $$ {#eq:geo-circle-length}
-Ayrıca @sec:geo-polar-curvature, $\sqrt{G}$ fonksiyonunun $\rho$'ya göre, katsayısı Gauss eğriliği olan bir diferansiyel denklemi sağladığını gösterir. Kuzey kutbu çevresindeki kürede $\rho$, bir meridyen boyunca kutba olan $\pi/2 - v$ uzaklığıdır ve $\theta$ boylamdır, dolayısıyla $\sqrt{G} = \sin\rho$ ve $C(r) = 2\pi\sin r$ olur.
+Ayrıca @sec:geo-polar-curvature, $\sqrt{G}$ fonksiyonunun $\rho$'ya göre, katsayısı Gauss eğriliği olan bir diferansiyel denklemi sağladığını gösterir. Kürede, kuzey kutbu çevresinde, $\rho$, bir meridyen boyunca kutba olan $\pi/2 - v$ uzaklığıdır ve $\theta$ boylamdır, dolayısıyla $\sqrt{G} = \sin\rho$ ve $C(r) = 2\pi\sin r$ olur.
 
 ::: check chk:geo-exponential
 1. Düzlem için $\exp_{\mathbf{p}}$ nedir ve jeodezik kutupsal koordinatlar nelerdir?

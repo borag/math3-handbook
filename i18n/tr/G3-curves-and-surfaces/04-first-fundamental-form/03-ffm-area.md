@@ -29,7 +29,7 @@ $\bar{\mathbf{x}} \colon \bar U \to S$ ikinci bir harita ve $\bar Q \subseteq \b
 :::
 
 ::: proof
-Parametre değişimi $\boldsymbol{\phi} = \mathbf{x}^{-1} \circ \bar{\mathbf{x}}$, @thm:rsf-change-of-parameters gereğince, $\bar Q$'yu içeren bir açık kümeyi $Q$'yu içeren bir açık kümeye taşıyan bir difeomorfizmadır ve $\boldsymbol{\phi}(\bar Q) = Q$ olur. @eq:ffm-change gereğince
+Parametre değişimi $\boldsymbol{\phi} = \mathbf{x}^{-1} \circ \bar{\mathbf{x}}$, @thm:rsf-change-of-parameters gereğince, $\bar Q$'yu içeren bir açık kümeyi $Q$'yu içeren bir açık küme üzerine taşıyan bir difeomorfizmadır ve $\boldsymbol{\phi}(\bar Q) = Q$ olur. @eq:ffm-change gereğince
 $$ \sqrt{\bar E \bar G - \bar F^2} = \big( \sqrt{EG - F^2} \circ \boldsymbol{\phi} \big) \, \lvert \det D\boldsymbol{\phi} \rvert . $$
 Değişken değiştirme teoremi (@thm:change-of-variables), sağ tarafın $\bar Q$ üzerindeki integralini $\sqrt{EG - F^2}$ ifadesinin $Q$ üzerindeki integraline dönüştürür.
 :::

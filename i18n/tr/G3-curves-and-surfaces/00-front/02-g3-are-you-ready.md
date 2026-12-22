@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın N2 Çok Değişkenli Analiz, A1 Doğrusal Cebir ve A2 İleri Doğrusal Cebir kitaplarından kullandığı becerileri kontrol eder. 15 sorudan oluşur. Soruları kalemle çözün, bilgisayar kullanmayın. Çoğu kişi için yaklaşık 60 dakika gerekir. Cevaplar kitabın sonunda, @sec:g3-answers kısmındadır ve her cevap, beceriyi öğreten N2, A1 ya da A2 kısmının adını verir.
 
-12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, cevabında adı geçen kısmı, bu kitabın o beceriye ihtiyaç duyan bölümüne gelmeden önce okuyun. 1 ile 3 arasındaki sorular Bölüm 1, 2 ve 8 için gereklidir. 4 ile 6 arasındaki sorular Bölüm 3'ten itibaren gereklidir. 7 ve 8 numaralı sorular Bölüm 4, 6 ve 10 için, 9 ve 10 numaralı sorular Bölüm 2, 9 ve 10 için gereklidir. 11 ile 15 arasındaki sorular Bölüm 1, 5 ve 6 için gereklidir.
+12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, cevabında adı geçen kısmı, bu kitabın o beceriye ihtiyaç duyan bölümüne gelmeden önce okuyun. 1'den 3'e kadar olan sorular Bölüm 1, 2 ve 8 için gereklidir. 4'ten 6'ya kadar olan sorular Bölüm 3'ten itibaren gereklidir. 7 ve 8 numaralı sorular Bölüm 4, 6 ve 10 için, 9 ve 10 numaralı sorular Bölüm 2, 9 ve 10 için gereklidir. 11'den 15'e kadar olan sorular Bölüm 1, 5 ve 6 için gereklidir.
 
 ## Eğriler
 
@@ -34,5 +34,5 @@ Bu test, bu kitabın N2 Çok Değişkenli Analiz, A1 Doğrusal Cebir ve A2 İler
 11. $\mathbf{u} = (1, 2, 0)$ ve $\mathbf{v} = (0, 1, 3)$ için $\lVert \mathbf{u} \times \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 \lVert \mathbf{v} \rVert^2 - (\mathbf{u} \cdot \mathbf{v})^2$ eşitliğini iki tarafı da hesaplayarak ispatlayın. Sol taraf neyi ölçer?
 12. $Q$, $z$ ekseni etrafında $\theta$ açısıyla dönmenin matrisi olsun. $Q$'yu yazın ve $Q^{\mathsf{T}} Q = I$ ile $\det Q = 1$ olduğunu kontrol edin. Determinantı $-1$ olan $3 \times 3$ boyutunda bir ortogonal matris verin.
 13. $\begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ matrisinin özdeğerlerini ve özvektörlerden oluşan bir ortonormal tabanı bulun.
-14. $T$, reel bir iç çarpım uzayında öz-eşlenik bir operatör olsun ve $\lambda \ne \mu$ için $T\mathbf{v} = \lambda\mathbf{v}$ ile $T\mathbf{w} = \mu\mathbf{w}$ olsun. $\langle \mathbf{v}, \mathbf{w} \rangle = 0$ olduğunu ispatlayın.
+14. $T$, gerçek bir iç çarpım uzayında öz-eşlenik bir operatör olsun ve $\lambda \ne \mu$ için $T\mathbf{v} = \lambda\mathbf{v}$ ile $T\mathbf{w} = \mu\mathbf{w}$ olsun. $\langle \mathbf{v}, \mathbf{w} \rangle = 0$ olduğunu ispatlayın.
 15. $q(x, y) = x^2 + 4xy + y^2$ kuadratik formunun imzasını bulun. Bu form pozitif tanımlı mıdır?

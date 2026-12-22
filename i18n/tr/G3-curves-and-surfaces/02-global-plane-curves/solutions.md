@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:gpc-limacon-index
-Karmaşık gösterimde $\boldsymbol{\gamma} = be^{it} + \frac12(e^{2it} + 1)$ olur, bu yüzden $\boldsymbol{\gamma}' = ie^{it}(b + e^{it})$ bulunur. $b = 2$ için $2 + e^{it}$ çarpanı, $2$ merkezli $1$ yarıçaplı dairenin içindedir ve esas argümanı sürekli olup uçlarda eşit değerler alır. $ie^{it}$ çarpanı bir kez döner, bu yüzden indeks $1$'dir. $b = \frac12$ için $\boldsymbol{\gamma}' = ie^{2it}(1 + \frac12 e^{-it})$ ifadesi, @ex:gpc-index-examples örneğindeki gibi $2$ verir.
+Karmaşık gösterimde $\boldsymbol{\gamma} = be^{it} + \frac12(e^{2it} + 1)$ olur, bu yüzden $\boldsymbol{\gamma}' = ie^{it}(b + e^{it})$ bulunur. $b = 2$ için $2 + e^{it}$ çarpanı, $2$ merkezli $1$ yarıçaplı diskin içindedir ve esas argümanı sürekli olup uçlarda eşit değerler alır. $ie^{it}$ çarpanı bir kez döner, bu yüzden indeks $1$'dir. $b = \frac12$ için $\boldsymbol{\gamma}' = ie^{2it}(1 + \frac12 e^{-it})$ ifadesi, @ex:gpc-index-examples örneğindeki gibi $2$ verir.
 
 Teğet, $y' = 0$ olan yerde yataydır. Burada $y = b\sin t + \frac12\sin 2t$ olduğundan $y' = 2\cos^2 t + b\cos t - 1$ ve $\cos t = (-b \pm \sqrt{b^2 + 8})/4$ bulunur. $b = 2$ için yalnızca $\cos t = (\sqrt3 - 1)/2 \approx 0.366$ mümkündür ve bu, $t \approx \pm 1.196$ noktalarında gerçekleşir. $b = \frac12$ için $0.593$ ve $-0.843$ köklerinin ikisi de mümkündür ve bunlar $t \approx \pm 0.936$ ile $t \approx \pm 2.574$ olan dört noktadadır.
 :::
@@ -69,14 +69,14 @@ Teğet, $y' = 0$ olan yerde yataydır. Burada $y = b\sin t + \frac12\sin 2t$ old
 :::
 
 ::: solution exr:gpc-reflection-sign
-1. $Q$'nun ilk sütunu bir $\mathbf{e}(\alpha)$ birim vektörüdür, ikinci sütunu ona ortogonal bir birim vektördür, yani $\pm J\mathbf{e}(\alpha)$. Bu yüzden $Q$, $\det Q = 1$ olan $R_\alpha$ dönmesidir ya da $S = \operatorname{diag}(1, -1)$ ile $\det Q = -1$ olan $R_\alpha S$'dir. Dönmeler, kendisi de bir dönme olan $J$ ile değişimlidir ve doğrudan hesapla $SJ = -JS$ olur. Bu yüzden $QJ = (\det Q)\,JQ$ olur.
+1. $Q$'nun ilk sütunu bir $\mathbf{e}(\alpha)$ birim vektörüdür, ikinci sütunu ona ortogonal bir birim vektördür, yani $\pm J\mathbf{e}(\alpha)$. Bu yüzden $Q$, $\det Q = 1$ olan $R_\alpha$ dönmesidir ya da $S = \operatorname{diag}(1, -1)$ ile $\det Q = -1$ olan $R_\alpha S$'dir. Dönmeler, kendisi de bir dönme olan $J$ ile değişmelidir ve doğrudan hesapla $SJ = -JS$ olur. Bu yüzden $QJ = (\det Q)\,JQ$ olur.
 2. $\tilde{\mathbf{T}} = Q\mathbf{T}$ ve $\tilde{\mathbf{T}}' = Q\mathbf{T}' = \kappa_s QJ\mathbf{T} = (\det Q)\kappa_s\,JQ\mathbf{T} = (\det Q)\kappa_s\,J\tilde{\mathbf{T}}$ olur.
 3. $Q = R_\alpha S$ için $Q\mathbf{e}(\theta) = \mathbf{e}(\alpha - \theta)$ olur. Bu yüzden $\theta$ eğrinin bir açı fonksiyonuysa, $\alpha - \theta$ onun yansımasının bir açı fonksiyonudur ve değişimi $-(\theta(b) - \theta(a))$ olur. Bu argüman yalnızca $C^1$ sınıfını gerektirir.
 :::
 
 ::: solution exr:gpc-rectangle-ratio
 1. $A = ab$ ve $L = 2(a + b)$ olduğundan $Q = 4\pi ab/4(a + b)^2 = \pi ab/(a + b)^2$ bulunur. $4ab \le (a + b)^2$ olduğundan ve eşitlik yalnızca $a = b$ için sağlandığından, en büyük oran karededir: $\pi/4$.
-2. Bir daire dışbükeydir, bu yüzden eğri $R$ yarıçaplı kapalı bir dairenin içindeyse, sınırladığı bölge de dairenin içindedir ve $A \le \pi R^2$ olur. Eğrinin her noktası, eğrinin sabit bir $\mathbf{p}$ noktasına en çok $L/2$ uzunluğunda bir yayla bağlanır ve kiriş yaydan uzun değildir. Bu yüzden eğri, $\mathbf{p}$ merkezli $L/2$ yarıçaplı dairenin içindedir.
+2. Bir disk dışbükeydir, bu yüzden eğri $R$ yarıçaplı kapalı bir diskin içindeyse, sınırladığı bölge de diskin içindedir ve $A \le \pi R^2$ olur. Eğrinin her noktası, eğrinin sabit bir $\mathbf{p}$ noktasına en çok $L/2$ uzunluğunda bir yayla bağlanır ve kiriş yaydan uzun değildir. Bu yüzden eğri, $\mathbf{p}$ merkezli $L/2$ yarıçaplı diskin içindedir.
 :::
 
 ::: solution exr:gpc-closed-condition
@@ -100,7 +100,7 @@ Teğet, $y' = 0$ olan yerde yataydır. Burada $y = b\sin t + \frac12\sin 2t$ old
 
 ::: solution exr:gpc-epicycle-proof
 1. $\boldsymbol{\gamma}' = ie^{it} + iak\,e^{ikt}$ olduğundan $\lVert \boldsymbol{\gamma}' \rVert \ge \lvert 1 - a\lvert k \rvert \rvert > 0$ bulunur.
-2. $a\lvert k \rvert < 1$ ise $\boldsymbol{\gamma}' = ie^{it}\big(1 + ak\,e^{i(k-1)t}\big)$ yazın. İkinci çarpan, $1$ merkezli $a\lvert k \rvert < 1$ yarıçaplı dairenin içinde, sağ yarı düzlemdedir; bu yüzden esas argümanı süreklidir ve başlangıç değerine geri döner. Bir çarpımın açısı açıların toplamıdır, bu yüzden indeks $ie^{it}$'nin indeksidir, yani $1$'dir. $a\lvert k \rvert > 1$ ise $\boldsymbol{\gamma}' = iak\,e^{ikt}\big(1 + e^{i(1-k)t}/(ak)\big)$ yazın. İkinci çarpan yine $1$ merkezli $1/(a\lvert k \rvert) < 1$ yarıçaplı dairenin içinde kalır ve $iak\,e^{ikt}$ çarpanının açı fonksiyonu $kt + c$'dir. Bu yüzden indeks $k$'dir.
+2. $a\lvert k \rvert < 1$ ise $\boldsymbol{\gamma}' = ie^{it}\big(1 + ak\,e^{i(k-1)t}\big)$ yazın. İkinci çarpan, $1$ merkezli $a\lvert k \rvert < 1$ yarıçaplı diskin içinde, sağ yarı düzlemdedir; bu yüzden esas argümanı süreklidir ve başlangıç değerine geri döner. Bir çarpımın açısı açıların toplamıdır, bu yüzden indeks $ie^{it}$'nin indeksidir, yani $1$'dir. $a\lvert k \rvert > 1$ ise $\boldsymbol{\gamma}' = iak\,e^{ikt}\big(1 + e^{i(1-k)t}/(ak)\big)$ yazın. İkinci çarpan yine $1$ merkezli $1/(a\lvert k \rvert) < 1$ yarıçaplı diskin içinde kalır ve $iak\,e^{ikt}$ çarpanının açı fonksiyonu $kt + c$'dir. Bu yüzden indeks $k$'dir.
 3. Karmaşık eşleniği $e^{it} + 0.4\,e^{-2it}$ olur; burada $k = -2$ ve $a\lvert k \rvert = 0.8 < 1$ olduğundan indeks $1$'dir. Karmaşık eşlenik alma gerçek eksene göre yansımadır, bu yüzden @exr:gpc-reflection-sign gereğince eğrinin indeksi $-1$'dir.
 :::
 

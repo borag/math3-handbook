@@ -59,7 +59,7 @@ Bu alıştırma, @prop:egr-same-k-not-isometric önermesini Bölüm 6'nın form�
 
 1. $S_1$ yüzeyi $h(x, y) = \frac12\log(x^2 + y^2)$ fonksiyonunun grafiğidir. $r = \sqrt{x^2 + y^2}$ üzerindeki noktalarda $K = -1/(1 + r^2)^2$ olduğunu göstermek için @prop:gcv-graph kullanın.
 2. Helikoit haritası $\mathbf{y}$ için $e = g = 0$ ve $f = -1/\sqrt{1 + u^2}$ olduğunu gösterin ve @thm:gcv-formulas ile $K$'yi bulun.
-3. $v = 0$ eğrisinin $u = 1$ ile $u = 2$ arasındaki uzunluğunu her iki yüzeyde bulun. $\sqrt{1 + u^2}/u$ fonksiyonunun bir ters türevi $\sqrt{1 + u^2} - \operatorname{arsinh}(1/u)$ ifadesidir. @prop:egr-same-k-not-isometric ispatı, bir yerel izometrinin bu eğriyi helikoidin, $u$ için aynı aralığa sahip bir $v = b$ eğrisine götüreceğini gösterir. Bu neden imkânsızdır?
+3. $v = 0$ eğrisinin $u = 1$ ile $u = 2$ arasındaki uzunluğunu her iki yüzeyde bulun. $\sqrt{1 + u^2}/u$ fonksiyonunun bir ters türevi $\sqrt{1 + u^2} - \operatorname{arsinh}(1/u)$ ifadesidir. @prop:egr-same-k-not-isometric ispatı, bir yerel izometrinin bu eğriyi helikoidin, $u$ için aynı aralığa sahip bir $v = b$ eğrisi üzerine götüreceğini gösterir. Bu neden imkânsızdır?
 :::
 
 ::: exercise exr:egr-isothermal-gauss {level=3}
@@ -110,7 +110,7 @@ burada alt indisler kısmi türevlerdir. 12. maddede şu sonuca varır: eğri bi
 :::
 
 ::: exercise exr:egr-brioschi1852 {level=4 source=brioschi1852}
-Brioschi, Tortolini'ye yazdığı ve 1852'de basılan bir mektupta [@brioschi1852] determinantların özellikleri üzerinde çalıştığını yazar. İki determinantın çarpımı hakkındaki teoremin, asli eğrilik yarıçaplarının $1/(R_1R_2)$ çarpmaya göre tersi için Gauss'un ifadesini verdiğini görmüştür. Şu bağıntıdan başlar:
+Brioschi, Tortolini'ye yazdığı ve 1852'de basılan bir mektupta [@brioschi1852] determinantların özellikleri üzerinde çalıştığını yazar. İki determinantın çarpımı hakkındaki teoremin, asli eğrilik yarıçaplarının çarpımının tersi olan $1/(R_1R_2)$ için Gauss'un ifadesini verdiğini görmüştür. Şu bağıntıdan başlar:
 $$ \frac{1}{R_1R_2} = \frac{DD_1 - D'^2}{(EG - F^2)^2} , $$
 burada $D$, $D'$ ve $D_1$, sırasıyla $\mathbf{x}_{uu}$, $\mathbf{x}_{uv}$ ve $\mathbf{x}_{vv}$ satırlarına sahip determinantlardır; her birini $\mathbf{x}_u$ ve $\mathbf{x}_v$ satırları izler.
 
@@ -129,7 +129,7 @@ $$ \begin{aligned} e_v - f_u &= \frac{E_v}{2}\Big( \frac{e}{E} + \frac{g}{G} \Bi
 :::
 
 ::: exercise exr:egr-bonnet1867 {level=4 source=bonnet1867}
-Bonnet'nin, verilen bir yüzeye bükülebilen yüzeyler üzerine incelemesinin ikinci kısmı 1867'de yayımlandı [@bonnet1867]. Bu kısımda, iki formun Gauss ve Codazzi-Mainardi denklemlerini sağladığında bir yüzeyi uzaydaki konumuna kadar belirlediğini ispatlar. Bu alıştırma, birinci formu düzlemin birinci formu olan ve ikinci formunda $f = g = 0$ olan yüzeyleri bulur.
+Bonnet'nin, verilen bir yüzeye bükülebilen yüzeyler üzerine incelemesinin ikinci kısmı 1867'de yayımlandı [@bonnet1867]. Bu kısımda, iki formun Gauss ve Codazzi-Mainardi denklemlerini sağladığında bir yüzeyi uzaydaki konumu farkıyla belirlediğini ispatlar. Bu alıştırma, birinci formu düzlemin birinci formu olan ve ikinci formunda $f = g = 0$ olan yüzeyleri bulur.
 
 1. Bir disk üzerinde $E = G = 1$, $F = 0$, $f = g = 0$ ve $e = e(u, v)$ olsun. @eq:egr-gauss denkleminin geçerli olduğunu ve @eq:egr-codazzi denkleminin ancak ve ancak $e$ yalnızca $u$'ya bağlıysa geçerli olduğunu gösterin.
 2. $e = c$, $c \ne 0$ sabiti olsun. @eq:egr-frame-system sistemini yazın. $\mathbf{x}_v$ vektörünün sabit bir birim vektör olduğunu ve $\mathbf{x}_u$ vektörünün $\mathbf{x}_{uuu} = -c^2\mathbf{x}_u$ denklemini sağladığını gösterin. Yüzeyin $1/\lvert c \rvert$ yarıçaplı bir silindirin parçası olduğunu çıkarın.

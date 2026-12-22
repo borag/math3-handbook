@@ -60,18 +60,18 @@ Yani yüzeyin düzlemsel noktaları $g'$ fonksiyonunun sıfırlarıdır. $(f, z)
 ## Enneper yüzeyinin toplam eğriliği
 
 ::: proposition prop:msf-enneper-total (Enneper yüzeyinin toplam eğriliği)
-$D_R$, @ex:msf-enneper-data örneğindeki haritada $u^2 + v^2 \le R^2$ dairesi olsun. O zaman şu eşitlik geçerlidir:
+$D_R$, @ex:msf-enneper-data örneğindeki haritada $u^2 + v^2 \le R^2$ diski olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_{D_R} K \, dA = -\frac{4\pi R^2}{1 + R^2} , $$
-ve bu değer $R \to \infty$ iken $-4\pi$'ye yakınsar. Gauss dönüşümü $D_R$'yi, alanı $4\pi R^2/(1 + R^2)$ olan bir küresel kalotun üzerine birebir gönderir, yüzeyin tamamını ise kuzey kutbu çıkarılmış küreye gönderir.
+ve bu değer $R \to \infty$ iken $-4\pi$'ye yakınsar. Gauss dönüşümü $D_R$'yi, alanı $4\pi R^2/(1 + R^2)$ olan bir küresel kalotun üzerine birebir gönderir, yüzeyin tamamını ise kuzey kutbu çıkarılmış kürenin üzerine gönderir.
 :::
 
 ::: proof
 $f = 1$, $g = z$ ve $r^2 = u^2 + v^2$ için @eq:msf-curvature, $K = -16/(1 + r^2)^4$ verir ve $dA = \lambda^2 \, du \, dv$ ile $\lambda^2 = (1 + r^2)^2/4$ olur. Kutupsal koordinatlarda şu bulunur:
 $$ \iint_{D_R} K \, dA = -\int_0^{2\pi} \!\! \int_0^R \frac{4 r}{(1 + r^2)^2} \, dr \, d\theta = -8\pi \Big[ -\frac{1}{2(1 + r^2)} \Big]_0^R = -\frac{4\pi R^2}{1 + R^2} . $$
-@eq:msf-normal gereğince $N$, $r = R$ çemberini küre üzerinde yüksekliği $(R^2 - 1)/(R^2 + 1)$ olan çembere, $D_R$ dairesini de bunun altında kalan kalota gönderir. @ex:ffm-cap gereğince bu kalotun alanı $2\pi \big( 1 + (R^2 - 1)/(R^2 + 1) \big) = 4\pi R^2/(1 + R^2)$ olur.
+@eq:msf-normal gereğince $N$, $r = R$ çemberini küre üzerinde yüksekliği $(R^2 - 1)/(R^2 + 1)$ olan çembere, $D_R$ diskini de bunun altında kalan kalota gönderir. @ex:ffm-cap gereğince bu kalotun alanı $2\pi \big( 1 + (R^2 - 1)/(R^2 + 1) \big) = 4\pi R^2/(1 + R^2)$ olur.
 :::
 
-Yani dairenin toplam eğriliği, Gauss görüntüsünün alanının eksi işaretlisidir; @thm:gcv-area-ratio da yönlendirmeyi ters çeviren bir Gauss dönüşümü için bunu öngörür. Yüzeyin bir parçası ve görüntüsü @fig:msf-gauss-map içindeki resimdedir. Enneper yüzeyinin tamamının toplam eğriliği, kürenin alanı olan $-4\pi$'dir. Osserman 1964'te, toplam eğriliği sonlu olan tam bir minimal yüzeyin toplam eğriliğinin, bir $m \ge 0$ tam sayısı için $-4\pi m$ olduğunu ispatladı. Ayrıca bu yüzeyin Gauss dönüşümünün, stereografik haritada okunduğunda, $m$ dereceli rasyonel bir fonksiyon olduğunu da ispatladı [@osserman1964].
+Yani diskin toplam eğriliği, Gauss görüntüsünün alanının eksi işaretlisidir; @thm:gcv-area-ratio da yönlendirmeyi ters çeviren bir Gauss dönüşümü için bunu öngörür. Yüzeyin bir parçası ve görüntüsü @fig:msf-gauss-map içindeki resimdedir. Enneper yüzeyinin tamamının toplam eğriliği $-4\pi$'dir; bunun mutlak değeri kürenin alanıdır. Osserman 1964'te, toplam eğriliği sonlu olan tam bir minimal yüzeyin toplam eğriliğinin, bir $m \ge 0$ tam sayısı için $-4\pi m$ olduğunu ispatladı. Ayrıca bu yüzeyin Gauss dönüşümünün, stereografik haritada okunduğunda, $m$ dereceli rasyonel bir fonksiyon olduğunu da ispatladı [@osserman1964].
 
 ::: figure fig:msf-gauss-map {fig=g3-msf-gauss-map width=1.0}
 Solda: @ex:msf-enneper-data örneğindeki haritada $r \le 1.2$ için Enneper yüzeyi, $r = 0.4$, $0.8$, $1.2$ çemberleri ve altı ışınla birlikte. Sağda: Gauss dönüşümü altındaki görüntü, kürenin bir kalotu. Çemberler ve ışınlar enlem çemberlerine ve meridyenlere gider ve hâlâ dik açıyla kesişirler.
@@ -80,5 +80,5 @@ Solda: @ex:msf-enneper-data örneğindeki haritada $r \le 1.2$ için Enneper yü
 ::: check chk:msf-gauss-map
 1. @ex:msf-enneper-data örneğindeki haritada Enneper yüzeyinin orijinindeki $K$ değerini bulun.
 2. Helikoidin Gauss dönüşümü neden birebir olmaz?
-3. Hangi $R$ için Enneper yüzeyinin $D_R$ dairesinin toplam eğriliği $-2\pi$ olur?
+3. Hangi $R$ için Enneper yüzeyinin $D_R$ diskinin toplam eğriliği $-2\pi$ olur?
 :::

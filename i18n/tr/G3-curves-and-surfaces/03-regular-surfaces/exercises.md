@@ -36,7 +36,7 @@ $C$, $x^2 + y^2 = 1$ silindiri olsun. $(0, 2\pi) \times \mathbb{R}$ üzerinde $\
 $\mathbf{a}$ bir nokta ve $\mathbf{w}$, bir $I$ aralığında $\mathbf{w} \times \mathbf{w}' \ne \mathbf{0}$ koşulunu sağlayan pürüzsüz bir eğri olsun. $t \in I$ ve $v > 0$ için $\mathbf{x}(t, v) = \mathbf{a} + v\,\mathbf{w}(t)$ olsun.
 
 1. $\mathbf{x}$ dönüşümünün regüler olduğunu ve $\mathbf{x}(t, v)$ noktasındaki teğet düzleminin $v$'ye bağlı olmadığını gösterin.
-2. Afin teğet düzlem $\mathbf{p} + T_{\mathbf{p}}S$ düzleminin $\mathbf{a}$ tepe noktasını içerdiğini gösterin.
+2. $\mathbf{p} + T_{\mathbf{p}}S$ afin teğet düzleminin $\mathbf{a}$ tepe noktasını içerdiğini gösterin.
 3. Her iki olguyu da $x^2 + y^2 = z^2$, $z > 0$ konisi üzerinde @cor:rsf-level-tangent ile kontrol edin.
 :::
 
@@ -69,7 +69,7 @@ $P$, $z = 0$ düzlemi, yani regüler bir yüzey olsun.
 $\mathbf{x}$, @eq:rsf-enneper içindeki Enneper yaması olsun.
 
 1. $\mathbf{x}_u \cdot \mathbf{x}_v = 0$ ve $\lVert \mathbf{x}_u \rVert = \lVert \mathbf{x}_v \rVert = 1 + u^2 + v^2$ olduğunu gösterin. Yani alan elemanı $(1 + u^2 + v^2)^2$ olur.
-2. $u^2 = 3(1 + v^2)$ olduğunda $\mathbf{x}(u, v) = \mathbf{x}(-u, v)$ olduğunu gösterin. Yani $\mathbf{x}$ dönüşümü, yarıçapı $\sqrt3$'ten büyük bir daire üzerinde birebir değildir.
+2. $u^2 = 3(1 + v^2)$ olduğunda $\mathbf{x}(u, v) = \mathbf{x}(-u, v)$ olduğunu gösterin. Yani $\mathbf{x}$ dönüşümü, yarıçapı $\sqrt3$'ten büyük bir disk üzerinde birebir değildir.
 3. $s = 1.5, 1.6, 1.7, 1.75, 2$ için $[-s, s]^2$ kareleri üzerinde, $80 \times 80$ ızgara ve $\delta = 0.5$ ile `MinSeparation` kullanın. Değer nerede düşer ve neden orada?
 :::
 
@@ -102,7 +102,7 @@ $S = \{ z = \lvert x \rvert \}$ kümesinin regüler bir yüzey olmadığını g�
 :::
 
 ::: exercise exr:rsf-compact-normals {level=3}
-$S$ kompakt bir regüler yüzey ve $\mathbf{w}$ bir birim vektör olsun. $\mathbf{p} \cdot \mathbf{w}$ değerinin en büyük olduğu $\mathbf{p}$ noktasında $T_{\mathbf{p}}S = \mathbf{w}^\perp$ olduğunu gösterin. Buradan her birim vektörün, $S$ yüzeyinin bir noktasındaki normali olduğu sonucunu çıkarın.
+$S$ kompakt bir regüler yüzey ve $\mathbf{w}$ bir birim vektör olsun. $\mathbf{p} \cdot \mathbf{w}$ değerinin en büyük olduğu $\mathbf{p}$ noktasında $T_{\mathbf{p}}S = \mathbf{w}^\perp$ olduğunu gösterin. Buradan her birim vektörün, bir noktada $S$ yüzeyinin normali olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:rsf-mobius-surface {level=3}

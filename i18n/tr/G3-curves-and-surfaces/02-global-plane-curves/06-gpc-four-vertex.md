@@ -79,7 +79,7 @@ Demek ki işaret en az dört kez değişir ve her değişim ayrı bir tepe nokta
 :::
 
 ::: figure fig:gpc-four-vertex {fig=g3-gpc-four-vertex width=1.0}
-$(2\cos t, \sin t)$ elipsi ve $r = \frac12 + \cos t$ limaçonu, her biri işaretli eğriliğiyle birlikte $t$'nin bir fonksiyonu olarak. Noktalar tepe noktalarını gösterir. Elipsin dört tepe noktası vardır. Limaçonda $\kappa_s > 0$ ama dönme indeksi $2$'dir ve yalnızca iki tepe noktası vardır.
+$(2\cos t, \sin t)$ elipsi ve $r = \frac12 + \cos t$ limaçonu, her biri, $t$'nin fonksiyonu olarak çizilen işaretli eğriliğiyle birlikte. Noktalar tepe noktalarını gösterir. Elipsin dört tepe noktası vardır. Limaçonda $\kappa_s > 0$ ama dönme indeksi $2$'dir ve yalnızca iki tepe noktası vardır.
 :::
 
 İndeksin $1$ olması varsayımı atılamaz. $b > 0$ olmak üzere $\boldsymbol{\gamma}(t) = (b + \cos t)(\cos t, \sin t)$ limaçonunun hızı $(b^2 + 1 + 2b\cos t)^{1/2}$ olduğundan $b \ne 1$ için regülerdir. Kutupsal koordinatlarda bir $r(t)$ eğrisi için işaretli eğrilik $(r^2 + 2r'^2 - r r'')/(r^2 + r'^2)^{3/2}$ olduğundan (@exr:gpc-limacon-vertices), burada eğrilik şudur:

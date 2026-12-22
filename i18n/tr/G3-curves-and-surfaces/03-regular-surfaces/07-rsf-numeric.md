@@ -46,9 +46,9 @@ func Normal(x Patch, u, v, h, eps float64) (Vec, float64, bool) {
 }
 ```
 
-Bir ızgara testi regülerliği ispatlayamaz, çünkü $a$ ızgara noktalarının arasında sıfır olabilir. Test, bir haritanın tekilliğe yakın olduğu yerleri bulur ve bu bölümün formüllerini kontrol eder. Boylam ve enlemle verilen küre haritası için testler $\mathbf{N} = \mathbf{p}$ ve $a = \cos v$ değerlerini $10^{-8}$ doğrulukla bulur ve üçüncü sonuç kutuplarda yanlıştır. $A = 2$ ve $R = 0.8$ olan simit için $60 \times 60$ ızgarada en küçük alan elemanı, @prop:rsf-revolution önermesinin söylediği gibi, iç çember olan $v = \pi$ üzerinde $R(A - R) = 0.96$ olur.
+Bir ızgara testi regülerliği ispatlayamaz, çünkü $a$ ızgara noktalarının arasında sıfır olabilir. Test, bir haritanın tekilliğe yakın olduğu yerleri bulur ve bu bölümün formüllerini kontrol eder. Boylam ve enlemle verilen küre haritası için testler $\mathbf{N} = \mathbf{p}$ ve $a = \cos v$ değerlerini $10^{-8}$ doğrulukla bulur ve üçüncü sonuç kutuplarda `false` olur. $A = 2$ ve $R = 0.8$ olan simit için $60 \times 60$ ızgarada en küçük alan elemanı, @prop:rsf-revolution önermesinin söylediği gibi, iç çember olan $v = \pi$ üzerinde $R(A - R) = 0.96$ olur.
 
-Regülerlik, birebir bir harita vermez. [Enneper yüzeyi]{.idx}
+Bir haritanın regüler olması, birebir olmasını gerektirmez. [Enneper yüzeyi]{.idx}
 $$ \mathbf{x}(u, v) = \Big( u - \frac{u^3}{3} + uv^2, \ v - \frac{v^3}{3} + vu^2, \ u^2 - v^2 \Big) $$ {#eq:rsf-enneper}
 için alan elemanı $(1 + u^2 + v^2)^2 \ge 1$ olur ve test en küçük değer olan $1$'i orijinde bulur. Ama büyük karelerde yüzey kendisiyle kesişir. Paketin `MinSeparation` fonksiyonu, parametreleri en az $0.5$ uzaklıkta olan iki ızgara noktasının görüntüleri arasındaki en küçük uzaklığı bulur. Bu değer $[-1, 1]^2$ üzerinde $0.49$, $[-2.5, 2.5]^2$ üzerinde $0.005$'tir. @exr:rsf-enneper alıştırmasında kendi kendini kesmenin nerede başladığını bulursunuz.
 

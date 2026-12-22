@@ -18,10 +18,10 @@ Bir kürenin hiçbir açık kümesi düzlemin bir açık kümesine yerel olarak 
 Yarıçapı $r$ olan kürenin her noktasında $K = 1/r^2$ olur ve düzlemde $K = 0$ olur. Yerel bir izometri, @thm:egr-theorema-egregium gereğince $K$'yi korurdu. $\boldsymbol{\varphi}$ her noktada her teğet vektörün uzunluğunu korusaydı, kutuplama özdeşliği gereğince yerel bir izometri olurdu.
 :::
 
-@prop:ffm-tissot önermesinin diliyle, kürenin bir haritası bir açık kümenin her noktasında $\sigma_1 = \sigma_2 = 1$ olamaz. $\sigma_1 = \sigma_2$ olabilir, o zaman harita konformdur. $\sigma_1\sigma_2 = 1$ de olabilir, o zaman alanları korur. Ayrıca bir eğri ailesi boyunca uzunlukları da koruyabilir. @fig:egr-maps içindeki resim, bir kutup kalotunun her türden birer olmak üzere üç haritasını gösterir. Bir yerküre yapımcısı, kâğıt oturmadan önce küreyi dilimlere kesmelidir; portakalı soyarken de böyle yaparız (@fig:egr-orange).
+@prop:ffm-tissot önermesinin diliyle, kürenin bir haritasında, bir açık kümenin her noktasında $\sigma_1 = \sigma_2 = 1$ olamaz. $\sigma_1 = \sigma_2$ olabilir, o zaman harita konformdur. $\sigma_1\sigma_2 = 1$ de olabilir, o zaman alanları korur. Ayrıca bir eğri ailesi boyunca uzunlukları da koruyabilir. @fig:egr-maps içindeki resim, bir kutup kalotunun her türden birer olmak üzere üç haritasını gösterir. Bir yerküre yapımcısı, kâğıt oturmadan önce küreyi dilimlere kesmelidir; portakalı soyarken de böyle yaparız (@fig:egr-orange).
 
 ::: figure fig:egr-maps {fig=g3-egr-maps width=1.0}
-Birim kürenin $15^\circ$ enleminin üstündeki, merkezi kuzey kutbu olan kalotun üç haritası. Her harita, küre üzerindeki eşit boyutlu küçük daireleri (beş enlemde çizilmiş) gösterilen elipslere götürür. Solda: stereografik izdüşüm açıları korur ve daireleri kenara doğru büyür. Ortada: Lambert izdüşümü alanları korur ve elipslerinin alanı aynıdır. Sağda: azimutal eşit uzaklıklı harita meridyenler boyunca uzunlukları korur ve elipsleri paraleller boyunca uzar.
+Birim kürenin $15^\circ$ enleminin üstündeki, merkezi kuzey kutbu olan kalotun üç haritası. Her harita, küre üzerindeki eşit boyutlu küçük çemberleri (beş enlemde çizilmiş) gösterilen elipslere götürür. Solda: stereografik izdüşüm açıları korur ve çemberleri kenara doğru büyür. Ortada: Lambert izdüşümü alanları korur ve elipslerinin alanı aynıdır. Sağda: azimutal eşit uzaklıklı harita meridyenler boyunca uzunlukları korur ve elipsleri paraleller boyunca uzar.
 :::
 
 ::: figure fig:egr-orange {fig=g3-egr-orange width=1.0}

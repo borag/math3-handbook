@@ -10,7 +10,7 @@ Yerel bir izometri, Theorema Egregium (@thm:egr-theorema-egregium) gereğince Ga
 
 ## Kutupsal koordinatlarda metrik
 
-$p \in S$ olsun ve $\varepsilon > 0$ o kadar küçük olsun ki $\exp_p$, $T_pS$ içindeki $\varepsilon$ yarıçaplı açık $B_\varepsilon$ dairesini $S$'nin açık bir kümesi üzerine difeomorfizma olarak taşısın (@thm:geo-exp-diffeo). $T_pS$ için bir $\mathbf{e}_1, \mathbf{e}_2$ ortonormal tabanı, @def:geo-polar-coordinates tanımındaki jeodezik kutupsal koordinatları verir:
+$p \in S$ olsun ve $\varepsilon > 0$ o kadar küçük olsun ki $\exp_p$, $T_pS$ içindeki $\varepsilon$ yarıçaplı açık $B_\varepsilon$ diskini $S$'nin açık bir kümesi üzerine difeomorfizma olarak taşısın (@thm:geo-exp-diffeo). $T_pS$ için bir $\mathbf{e}_1, \mathbf{e}_2$ ortonormal tabanı, @def:geo-polar-coordinates tanımındaki jeodezik kutupsal koordinatları verir:
 $$ \mathbf{x}(\rho, \theta) = \exp_p(\rho\cos\theta\,\mathbf{e}_1 + \rho\sin\theta\,\mathbf{e}_2) , \qquad 0 < \rho < \varepsilon . $$
 Bu koordinatlarda $E = 1$ ve $F = 0$ olur ve @thm:geo-jacobi-polar gereğince $g = \sqrt{G}$ fonksiyonu şunu sağlar:
 $$ g_{\rho\rho} + K g = 0 , \qquad g \to 0 \ \text{ ve } \ g_\rho \to 1 \ \text{ olur, şu limitte: } \rho \to 0 . $$ {#eq:ccs-jacobi}
@@ -25,7 +25,7 @@ $S$ ve $\bar S$, aynı sabit Gauss eğriliği $K$'ye sahip regüler yüzeyler ol
 :::
 
 ::: proof
-$\varepsilon > 0$ sayısını, $\exp_p$ ve $\exp_{\bar p}$, $T_pS$ ve $T_{\bar p}\bar S$ içindeki $B_\varepsilon$ daireleri üzerinde difeomorfizma olacak biçimde seçin. $V = \exp_p(B_\varepsilon)$, $\bar V = \exp_{\bar p}(B_\varepsilon)$ olsun ve şu dönüşümü tanımlayalım:
+$\varepsilon > 0$ sayısını, $\exp_p$ ve $\exp_{\bar p}$, $T_pS$ ve $T_{\bar p}\bar S$ içindeki $B_\varepsilon$ diskleri üzerinde difeomorfizma olacak biçimde seçin. $V = \exp_p(B_\varepsilon)$, $\bar V = \exp_{\bar p}(B_\varepsilon)$ olsun ve şu dönüşümü tanımlayalım:
 $$ \psi = \exp_{\bar p} \circ L \circ \exp_p^{-1} \colon V \to \bar V . $$
 $L$, $B_\varepsilon$'u $B_\varepsilon$ üzerine taşır, bu yüzden $\psi$, $V$'den $\bar V$ üzerine bir difeomorfizmadır ve $\psi(p) = \bar p$ olur. $\exp_p$'nin $\mathbf{0}$ noktasındaki diferansiyeli birim dönüşümdür, $\exp_{\bar p}$'nin diferansiyeli de öyledir. Dolayısıyla $d\psi_p = L$ olur ve bu iç çarpımları korur.
 
@@ -37,7 +37,7 @@ $\bar S = S$ ve $\bar p = p$ alın. O zaman $L$, $T_pS$'nin herhangi bir dönmes
 Teorem yereldir. Silindir ve düzlemin $K = 0$ değeri vardır, ama silindir kapalı jeodezikler içerir, düzlem içermez. Bu yüzden izometrik değildirler. Teorem küçük parçaların izometrilerini verir ve sonraki örnek bunlardan bazılarını yazar.
 
 ::: example ex:ccs-spindle (İğler ve şişkinlikler kürenin parçalarıdır)
-@sec:ccs-revolution kısmındaki iğ ve şişkinliğin $E = 1$, $F = 0$ ve $G = C^2\cos^2 s$ olan @eq:ccs-chart haritası vardır. $\boldsymbol{\sigma}(s, \lambda) = (\cos s\cos\lambda, \ \cos s\sin\lambda, \ \sin s)$, enlemi $s$ ve boylamı $\lambda$ olan birim küre olsun; bunda $E = 1$, $F = 0$ ve $G = \cos^2 s$ olur. $(s, \theta) \mapsto \boldsymbol{\sigma}(s, C\theta)$ dönüşümünde $d\lambda = C\,d\theta$ olduğundan, kürenin $ds^2 + \cos^2 s\,d\lambda^2$ metriğini $ds^2 + C^2\cos^2 s\,d\theta^2$ metriğine taşır. Bu yüzden dönel yüzeyden küreye giden ve $\mathbf{x}(s, \theta)$ noktasını $\boldsymbol{\sigma}(s, C\theta)$ noktasına gönderen dönüşüm, uzunluğu $2\pi$'den küçük bir aralıktaki $\theta$ için yerel bir izometridir. $C < 1$ olan bir iğ, açısı $2\pi C$ olan bir küresel ikigendir ve iki kenarı birleşecek biçimde bükülmüştür. $C > 1$ olan bir şişkinlik, $\lvert \sin s \rvert \le 1/C$ şeridinin, uzunluğu $2\pi C$ olan bir boylam aralığı üzerindeki parçasından gelir ve bu parça küreyi birden çok kez dolanır.
+@sec:ccs-revolution kısmındaki iğ ve şişkinliğin $E = 1$, $F = 0$ ve $G = C^2\cos^2 s$ olan @eq:ccs-chart haritası vardır. $\boldsymbol{\sigma}(s, \lambda) = (\cos s\cos\lambda, \ \cos s\sin\lambda, \ \sin s)$, enlemi $s$ ve boylamı $\lambda$ olan birim küre olsun; bunda $E = 1$, $F = 0$ ve $G = \cos^2 s$ olur. $(s, \theta) \mapsto \boldsymbol{\sigma}(s, C\theta)$ dönüşümünde $d\lambda = C\,d\theta$ olduğundan, kürenin $ds^2 + \cos^2 s\,d\lambda^2$ metriğini $ds^2 + C^2\cos^2 s\,d\theta^2$ metriğine taşır. Bu yüzden dönel yüzeyden küreye giden ve $\mathbf{x}(s, \theta)$ noktasını $\boldsymbol{\sigma}(s, C\theta)$ noktasına gönderen dönüşüm, uzunluğu $2\pi$'den küçük bir aralıktaki $\theta$ için yerel bir izometridir. $C < 1$ olan bir iğ, açısı $2\pi C$ olan bir küresel ikigendir ve iki kenarı birleşecek biçimde bükülmüştür. $C > 1$ olan bir şişkinlik, $\lvert \sin s \rvert \le 1/C$ şeridinin, uzunluğu $2\pi C$ olan bir boylam aralığı üzerindeki parçasından gelir ve bu parça kürenin çevresinde bir turdan fazla dolanır.
 :::
 
 Aynı fikir, düzlemin bir daire diliminden koniyi verir. @exr:ccs-minding-explicit ise $K = -1$ olan yüzeyleri, sonraki kısımdaki hiperbolik düzlemin parçaları olarak yazar.

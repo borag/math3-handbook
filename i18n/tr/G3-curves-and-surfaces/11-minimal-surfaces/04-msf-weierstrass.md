@@ -55,7 +55,7 @@ ve bu, $\lambda^2 \mathbf{n}/\lVert \mathbf{n} \rVert$ vektörünün üçüncü 
 ::: lean thm:msf-weierstrass
 :::
 
-@eq:msf-normal normali, @eq:rsf-stereo-inverse gereğince stereografik izdüşümü @eq:rsf-stereo ile $g(z)$ olan birim küre noktasıdır. Yani $g$, stereografik haritada okunan Gauss dönüşümüdür ve $f$ yüzeyin büyüklüğünü belirler.
+@eq:msf-normal normali, @eq:rsf-stereo-inverse gereğince, birim kürenin @eq:rsf-stereo stereografik izdüşümü $g(z)$ olan noktasıdır. Yani $g$, stereografik haritada okunan Gauss dönüşümüdür ve $f$ yüzeyin büyüklüğünü belirler.
 
 ::: example ex:msf-enneper-data ($f = 1$, $g = z$ ile Enneper yüzeyi)
 $f = 1$ ve $g = z$ için türevler $\phi = \big( \frac12(1 - z^2), \frac{i}{2}(1 + z^2), z \big)$'dir, dolayısıyla şunlar bulunur:
@@ -124,7 +124,7 @@ Testler sonucu, $(1, z)$ verisi için @def:msf-enneper ile karşılaştırır. $
 @alg:msf-weierstrass algoritmasındaki $t$ açısı her $\phi_k$'yi $e^{it}$ ile çarpar. Bu, @eq:msf-isotropic eşitliğindeki her iki toplamı korur, dolayısıyla aynı $\lambda$ ile yeni bir minimal yüzey verir. $t = \pi/2$ olan yüzey [eşlenik yüzey]{.idx}dir ve bütün aileye **ilişkili aile** (associate family) denir. Bu aile yalnızca polinom verisi için değil, her minimal yüzey için vardır.
 
 ::: proposition prop:msf-associate-family (İlişkili aile)
-$\mathbf{x} \colon B \to \mathbb{R}^3$, açık bir $B$ dairesi üzerinde izotermal koordinatlı minimal bir harita olsun. O zaman $B$ üzerinde, @eq:msf-phi gösteriminde $\phi^* = i\phi$ olan, bir öteleme farkıyla tek olan minimal bir $\mathbf{x}^*$ haritası vardır. Her $t$ için
+$\mathbf{x} \colon B \to \mathbb{R}^3$, açık bir $B$ diski üzerinde izotermal koordinatlı minimal bir harita olsun. O zaman $B$ üzerinde, @eq:msf-phi gösteriminde $\phi^* = i\phi$ olan, bir öteleme farkıyla tek olan minimal bir $\mathbf{x}^*$ haritası vardır. Her $t$ için
 $$ \mathbf{x}_t = \cos t \, \mathbf{x} + \sin t \, \mathbf{x}^* $$
 dönüşümü minimaldir ve izotermaldir, $\mathbf{x}$ ile aynı $\lambda$'ya sahiptir ve aynı birim normal $N(u, v)$'ye sahiptir. Yani $\mathbf{x}(u, v) \mapsto \mathbf{x}_t(u, v)$ dönüşümleri yerel izometrilerdir.
 :::

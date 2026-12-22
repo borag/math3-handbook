@@ -86,14 +86,14 @@ $S^2$ üzerinde $h(x, y, z) = z$ olsun. O zaman $dh_{\mathbf{p}}(\mathbf{w}) = w
 
 ## Yüzeylerde ters fonksiyon teoremi
 
-Pürüzsüz bir $\boldsymbol{\varphi}$ dönüşümü, $S_1$'in $\mathbf{p}$ noktasını içeren açık bir $A_1$ kümesini $S_2$'nin açık bir kümesi üzerine difeomorfik olarak taşıyorsa, $\mathbf{p}$ noktasında bir yerel difeomorfizmadır. Bu, N2'deki [[local-diffeomorphism|yerel difeomorfizmalar]] kavramını $\mathbb{R}^n$'nin açık kümelerinden yüzeylere taşır.
+Pürüzsüz bir $\boldsymbol{\varphi}$ dönüşümü, $S_1$'in $\mathbf{p}$ noktasını içeren açık bir $A_1$ kümesini $S_2$'nin açık bir kümesi üzerine difeomorf olarak taşıyorsa, $\mathbf{p}$ noktasında bir yerel difeomorfizmadır. Bu, N2'deki [[local-diffeomorphism|yerel difeomorfizmalar]] kavramını $\mathbb{R}^n$'nin açık kümelerinden yüzeylere taşır.
 
 ::: theorem thm:rsf-inverse-function (Yüzeylerde ters fonksiyon teoremi)
 $\boldsymbol{\varphi} \colon A \to S_2$, $S_1$'in açık bir $A$ kümesi üzerinde pürüzsüz olsun ve $d\boldsymbol{\varphi}_{\mathbf{p}}$ bir izomorfizma olsun. O zaman $\boldsymbol{\varphi}$, $\mathbf{p}$ noktasında bir yerel difeomorfizmadır.
 :::
 
 ::: proof
-$\mathbf{p}$ noktasındaki $\mathbf{x}$ ve $\boldsymbol{\varphi}(\mathbf{p})$ noktasındaki $\mathbf{y}$ haritalarında, yerel gösterim $\boldsymbol{\psi}$'nin $\mathbf{q} = \mathbf{x}^{-1}(\mathbf{p})$ noktasındaki Jacobi matrisi @prop:rsf-differential gereğince tersinirdir. N2'deki ters fonksiyon teoremine göre $\boldsymbol{\psi}$, $\mathbf{q}$ noktasını içeren açık bir $U_1$ kümesini açık bir $V_1$ kümesi üzerine difeomorfik olarak taşır. O zaman $\boldsymbol{\varphi} = \mathbf{y} \circ \boldsymbol{\psi} \circ \mathbf{x}^{-1}$, $S_1$'in açık $\mathbf{x}(U_1)$ kümesini $S_2$'nin açık $\mathbf{y}(V_1)$ kümesi üzerine taşır. Tersi olan $\mathbf{x} \circ \boldsymbol{\psi}^{-1} \circ \mathbf{y}^{-1}$ pürüzsüzdür, çünkü yerel gösterimi $\boldsymbol{\psi}^{-1}$'dir.
+$\mathbf{p}$ noktasındaki $\mathbf{x}$ ve $\boldsymbol{\varphi}(\mathbf{p})$ noktasındaki $\mathbf{y}$ haritalarında, yerel gösterim $\boldsymbol{\psi}$'nin $\mathbf{q} = \mathbf{x}^{-1}(\mathbf{p})$ noktasındaki Jacobi matrisi @prop:rsf-differential gereğince tersinirdir. N2'deki ters fonksiyon teoremine göre $\boldsymbol{\psi}$, $\mathbf{q}$ noktasını içeren açık bir $U_1$ kümesini açık bir $V_1$ kümesi üzerine difeomorf olarak taşır. O zaman $\boldsymbol{\varphi} = \mathbf{y} \circ \boldsymbol{\psi} \circ \mathbf{x}^{-1}$, $S_1$'in açık $\mathbf{x}(U_1)$ kümesini $S_2$'nin açık $\mathbf{y}(V_1)$ kümesi üzerine taşır. Tersi olan $\mathbf{x} \circ \boldsymbol{\psi}^{-1} \circ \mathbf{y}^{-1}$ pürüzsüzdür, çünkü yerel gösterimi $\boldsymbol{\psi}^{-1}$'dir.
 :::
 
 ::: check chk:rsf-tangent-plane

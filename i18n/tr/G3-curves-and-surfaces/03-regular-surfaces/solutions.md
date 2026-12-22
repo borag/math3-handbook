@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:rsf-definition
-1. $\mathbb{R}^2$ üzerindeki $\mathbf{x}(u, v) = (u, v, 0)$ dönüşümü pürüzsüzdür, tersi $(x, y, z) \mapsto (x, y)$ izdüşümünün kısıtlamasıdır ve $\mathbf{x}_u \times \mathbf{x}_v = \mathbf{e}_3 \ne \mathbf{0}$. $\mathbb{R}^3$'ün düzlemle kesişimi açık birim daire olan açık kümeleri, $V \cap \{ z = 0 \} = \{ x^2 + y^2 < 1, \ z = 0 \}$ olan $V$ açık kümeleridir; örneğin açık birim yuvar ve $x^2 + y^2 < 1$ dolu silindiri.
+1. $\mathbb{R}^2$ üzerindeki $\mathbf{x}(u, v) = (u, v, 0)$ dönüşümü pürüzsüzdür, tersi $(x, y, z) \mapsto (x, y)$ izdüşümünün kısıtlamasıdır ve $\mathbf{x}_u \times \mathbf{x}_v = \mathbf{e}_3 \ne \mathbf{0}$. $\mathbb{R}^3$'ün düzlemle kesişimi açık birim disk olan açık kümeleri, $V \cap \{ z = 0 \} = \{ x^2 + y^2 < 1, \ z = 0 \}$ olan $V$ açık kümeleridir; örneğin açık birim yuvar ve $x^2 + y^2 < 1$ dolu silindiri.
 2. Burada $1 - z = \frac95$ olduğundan $\pi_{\mathbf{n}}(\mathbf{p}) = (0, \frac13)$. @eq:rsf-stereo-inverse içinde $u = 0$ ve $v = \frac13$ için $u^2 + v^2 + 1 = \frac{10}{9}$ ve $\frac{9}{10}(0, \frac23, -\frac89) = (0, \frac35, -\frac45)$ bulunur.
 3. $\mathbf{x}_u \times \mathbf{x}_v = (3u^2, 0, 0) \times (0, 1, 0) = (0, 0, 3u^2)$ ve bu, $u = 0$ doğrusu üzerinde $\mathbf{0}$ olur. Yani diferansiyel üzerindeki koşul orada bozulur. Düzlem yine de regüler bir yüzeydir, çünkü tanım her noktanın çevresinde bir harita olmasını ister ve $(u, v, 0)$ böyle bir haritadır.
 :::
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:rsf-change-of-parameters
 1. Güney kutbundan alınan haritanın tersi $\pi_{-\mathbf{n}}(x, y, z) = (x, y)/(1 + z)$'dir. $r^2 = u^2 + v^2 > 0$ olmak üzere $\mathbf{p} = \pi_{\mathbf{n}}^{-1}(u, v)$ için $1 + z = 2r^2/(r^2 + 1)$ bulunur, dolayısıyla $\pi_{-\mathbf{n}}(\mathbf{p}) = \frac{(2u, 2v)}{r^2 + 1} \cdot \frac{r^2 + 1}{2r^2} = \frac{(u, v)}{r^2}$.
-2. $f \circ \mathbf{x}(u, v) = (u^2 + v^2 - 1)/(u^2 + v^2 + 1)$ ifadesi, paydası en az $1$ olan iki polinomun oranıdır, bu yüzden pürüzsüzdür. $\mathbf{n}$ noktasında güney kutbundan alınan harita $(1 - r^2)/(1 + r^2)$ verir ve bu da pürüzsüzdür.
+2. $f \circ \mathbf{x}(u, v) = (u^2 + v^2 - 1)/(u^2 + v^2 + 1)$ ifadesi, iki polinomun, paydası en az $1$ olan bir oranıdır, bu yüzden pürüzsüzdür. $\mathbf{n}$ noktasında güney kutbundan alınan harita $(1 - r^2)/(1 + r^2)$ verir ve bu da pürüzsüzdür.
 3. Süreklilik, $\boldsymbol{\varphi}^{-1}(\mathbf{y}(V))$ kümesini $S_1$ içinde açık yapar. Böylece yerel gösterim, pürüzsüzlüğün anlam taşıdığı $\mathbb{R}^2$ içindeki bir açık kümede tanımlıdır.
 :::
 
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:rsf-orientation
 1. $\mathbf{N}(x, y, z) = (x, y, 0)$. Bu alan süreklidir, silindir üzerinde uzunluğu $1$'dir ve $F = x^2 + y^2$ için $\nabla F / \lVert \nabla F \rVert$ ifadesidir.
 2. $\mathbf{x}_u \times \mathbf{x}_v = (1, 0, f_u) \times (0, 1, f_v) = (-f_u, -f_v, 1)$. Üçüncü koordinatı pozitiftir, yani harita normali yukarı bakar.
-3. Yol bağlantılı olan bir daire üzerinde, $\mathbf{N} = \pm\mathbf{N}_{\mathbf{x}}$ içindeki işaret bütün noktalarda aynıdır. İki parçalı bir açık kümede işaret bu parçalarda farklı olabilir ve $u$ ile $v$'nin tek bir yer değiştirmesi ikisini birden düzeltmez. Bu yer değiştirme bir daireyi yine bir daireye gönderir.
+3. Bir disk yol bağlantılıdır, bu yüzden onun üzerinde $\mathbf{N} = \pm\mathbf{N}_{\mathbf{x}}$ içindeki işaret bütün noktalarda aynıdır. İki parçalı bir açık kümede işaret bu parçalarda farklı olabilir ve $u$ ile $v$'nin tek bir yer değiştirmesi ikisini birden düzeltmez. Bu yer değiştirme bir diski yine bir diske gönderir.
 :::
 
 ::: answer chk:rsf-gallery
@@ -53,7 +53,7 @@ reviewed_by: ""
 
 ::: solution exr:rsf-ellipsoid
 1. $\mathbf{x}_u = (-a\cos v\sin u, \ b\cos v\cos u, \ 0)$ ve $\mathbf{x}_v = (-a\sin v\cos u, \ -b\sin v\sin u, \ c\cos v)$. Vektörel çarpımın koordinatları $bc\cos^2 v\cos u$, $ac\cos^2 v\sin u$ ve $ab\cos v\sin v$'dir, yani verilen vektördür. $U$ üzerinde $\cos v > 0$. Parantezin ilk iki koordinatı yalnızca $\cos v = 0$ ise birlikte $0$ olur, dolayısıyla parantez $\mathbf{0}$ değildir.
-2. $L$ doğrusal ve tersinirdir ve $S^2$'yi $E$ üzerine gönderir. Yani $L \circ \mathbf{y}$ pürüzsüzdür, diferansiyeli $L \circ d\mathbf{y}$'nin rankı $2$'dir ve tersi $\mathbf{y}^{-1} \circ L^{-1}$ süreklidir. $L^{-1}$ sürekli olduğundan $L(\mathbf{y}(V))$ görüntüsü $E$ içinde açıktır. $L$ ile bileşke alınan iki stereografik harita $E$'yi $(0, 0, c)$ ve $(0, 0, -c)$ noktaları hariç örter.
+2. $L$ doğrusal ve tersinirdir ve $S^2$'yi $E$ üzerine gönderir. Yani $L \circ \mathbf{y}$ pürüzsüzdür, diferansiyeli $L \circ d\mathbf{y}$'nin rankı $2$'dir ve tersi $\mathbf{y}^{-1} \circ L^{-1}$ süreklidir. $L^{-1}$ sürekli olduğundan $L(\mathbf{y}(V))$ görüntüsü $E$ içinde açıktır. $L$ ile bileşke alınan iki stereografik haritadan biri $E$'yi $(0, 0, c)$ noktası dışında, öteki $(0, 0, -c)$ noktası dışında örter; ikisi birlikte $E$'nin tamamını örter.
 :::
 
 ::: solution exr:rsf-graph-tangent

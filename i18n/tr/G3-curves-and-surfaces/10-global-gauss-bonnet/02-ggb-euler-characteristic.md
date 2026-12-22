@@ -11,7 +11,7 @@ Bir küpün köşelerini, ayrıtlarını ve yüzlerini sayın: $8$, $12$ ve $6$.
 ## Tanım
 
 ::: definition def:ggb-euler-characteristic (Euler karakteristiği)
-$\mathcal{T}$, $V$ köşesi, $E$ ayrıtı ve $F$ üçgeni olan bir $R$ regüler bölgesinin üçgenlemesi olsun. $\mathcal{T}$ üçgenlemesinin **Euler karakteristiği** (Euler characteristic) şu tam sayıdır:
+$\mathcal{T}$, bir $R$ regüler bölgesinin $V$ köşesi, $E$ ayrıtı ve $F$ üçgeni olan bir üçgenlemesi olsun. $\mathcal{T}$ üçgenlemesinin **Euler karakteristiği** (Euler characteristic) şu tam sayıdır:
 $$ \chi(\mathcal{T}) = V - E + F . $$ {#eq:ggb-chi}
 :::
 

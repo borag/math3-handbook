@@ -10,7 +10,7 @@ Artık bir uzay eğrisinin eğriliğini ve burulmasını, bir düzlem eğrisinin
 
 ## G8 Riemann Geometrisi
 
-G8, Bölüm 7'nin önerdiği gibi yüzeyin çevresindeki $\mathbb{R}^3$ uzayını bırakır ve yalnızca metriği tutar. Herhangi bir boyuttaki bir manifold üzerinde bir Riemann metriği birinci temel formun yerini alır ve Bölüm 8'deki kovaryant türev Levi-Civita bağlantısı olur. Gauss eğriliği eğrilik tensörü ve kesit eğriliği olur. Jeodezikler, üstel dönüşüm ve Bölüm 12'deki Hopf ve Rinow teoremi her boyutta yeniden karşımıza çıkar. @sec:geo-polar-curvature, $K$'yi küçük bir jeodezik çemberin çevresiyle ölçtü. G8'de küçük bir topun hacmi skaler eğriliği aynı biçimde ölçer. Bonnet ile Myers'in ve Cartan ile Hadamard'ın karşılaştırma teoremleri, Bölüm 12'de sabit eğrilikli yüzeyler için bulunan sonuçları genişletir. G8 için G3 ve G4 gerekir.
+G8, Bölüm 7'nin önerdiği gibi yüzeyin çevresindeki $\mathbb{R}^3$ uzayını bırakır ve yalnızca metriği tutar. Herhangi bir boyuttaki bir manifold üzerinde bir Riemann metriği birinci temel formun yerini alır ve Bölüm 8'deki kovaryant türev Levi-Civita bağlantısı olur. Gauss eğriliği eğrilik tensörü ve kesit eğriliği olur. Jeodezikler, üstel dönüşüm ve Bölüm 12'deki Hopf ve Rinow teoremi her boyutta yeniden karşımıza çıkar. @sec:geo-polar-curvature, $K$'yi küçük bir jeodezik çemberin çevresiyle ölçtü. G8'de küçük bir yuvarın hacmi skaler eğriliği aynı biçimde ölçer. Bonnet ile Myers'in ve Cartan ile Hadamard'ın karşılaştırma teoremleri, Bölüm 12'de sabit eğrilikli yüzeyler için bulunan sonuçları genişletir. G8 için G3 ve G4 gerekir.
 
 ## G4 Manifoldlar
 
@@ -22,7 +22,7 @@ Bölüm 10, $\chi$'nin üçgenlemeye bağlı olmadığını Gauss-Bonnet teoremi
 
 ## G11 Karakteristik Sınıflar
 
-Gauss-Bonnet teoreminin, çift boyutlu her kompakt yönlendirilmiş Riemann manifoldu için bir biçimi vardır. Bu, Chern-Gauss-Bonnet teoremidir. Eğrilikteki bir polinomun integrali olan Pfaffian, $\chi$'nin sabit bir katıdır. G11, Euler sınıfını ve Chern ile Pontryagin sınıflarını bir bağlantının eğriliğinden kurar ve bunların integrallerinin metriğe bağlı olmadığını gösterir. G11 için G5 ve G8 gerekir.
+Gauss-Bonnet teoreminin, boyutu çift sayı olan her kompakt yönlendirilmiş Riemann manifoldu için bir biçimi vardır. Bu, Chern-Gauss-Bonnet teoremidir. Eğriliğin bir polinomu olan Pfaffian'ın integrali, $\chi$'nin sabit bir katıdır. G11, Euler sınıfını ve Chern ile Pontryagin sınıflarını bir bağlantının eğriliğinden kurar ve bunların integrallerinin metriğe bağlı olmadığını gösterir. G11 için G5 ve G8 gerekir.
 
 ## N5 Karmaşık Analiz ve G6 Riemann Yüzeyleri
 

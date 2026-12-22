@@ -45,7 +45,7 @@ $\varphi > 0$ olduğundan $A = B = 0$ durumu ortaya çıkmaz.
 
 $K = 1$ ve $C = 1$ için profil $(\cos s, \sin s)$ olur ve $S$, kutupları çıkarılmış birim küredir. $C < 1$ için $\lvert \varphi' \rvert = C\lvert \sin s \rvert < 1$ olur ve $(-\pi/2, \pi/2)$ üzerindeki profil iki ucunda da eksene ulaşır. Orada eksenle sıfırdan farklı bir açı yapar, çünkü $s = \pm\pi/2$ için $\boldsymbol{\beta}' = (\mp C, \sqrt{1 - C^2})$ olur. Yüzey, bir koninin köşelerine benzeyen iki köşesi olan bir [iğ]{.idx}dir. $C > 1$ için profil yalnızca $\lvert \sin s \rvert \le 1/C$ olan yerlerde vardır. İki uçta $\psi' = 0$ olur, yani teğet düzlem yataydır ve profil $\lvert \varphi' \rvert \le 1$ ile devam edemez. Yüzey bir [şişkinlik]{.idx}tir, yani yarıçapı $\sqrt{C^2 - 1}$ olan iki çember arasında bir fıçıdır. @fig:ccs-revolution içindeki resim bir iğ ile bir şişkinliği gösterir. Yalnızca $C = 1$ köşesiz ve kenarsız kompakt bir yüzey verir ve @sec:ccs-liebmann kısmındaki Liebmann teoremi bunun bir rastlantı olmadığını söyler.
 
-$K = 0$ için profil bir doğrudur. $a = 0$ için silindiri, $0 < \lvert a \rvert < 1$ için bir koniyi, $\lvert a \rvert = 1$ için bir düzlem halkasını verir.
+$K = 0$ için profil bir doğrudur. $a = 0$ için silindiri, $0 < \lvert a \rvert < 1$ için bir koniyi, $\lvert a \rvert = 1$ için düzlemde bir dairesel halkayı verir.
 
 ## Eğrilik $-1$
 
@@ -72,9 +72,9 @@ Bu eğrinin $\pi/2 < v < \pi$ olan parçasının $z$ ekseni etrafındaki dönel 
 ::: lean def:ccs-pseudosphere
 :::
 
-Traktriste $\boldsymbol{\beta}(\pi/2) = (1, 0)$ olur ve $\boldsymbol{\beta}(v) = (x, z)$ iken $\boldsymbol{\beta}(\pi - v) = (x, -z)$ olur. Yani iki yarısı $x$ eksenine göre birbirinin yansımasıdır. Hızı şudur:
+Traktriste $\boldsymbol{\beta}(\pi/2) = (1, 0)$ olur ve $\boldsymbol{\beta}(v) = (x, z)$ iken $\boldsymbol{\beta}(\pi - v) = (x, -z)$ olur. Yani iki yarısı $x$ eksenine göre birbirinin yansımasıdır. Hız vektörü şudur:
 $$ \boldsymbol{\beta}'(v) = \Big( \cos v, \ -\sin v + \frac{1}{\sin v} \Big) = \frac{\cos v}{\sin v}\,(\sin v, \cos v) , $$
-ve bu hız $v = \pi/2$ noktasında $\mathbf{0}$ olur. Eğri orada bir sivri uca sahiptir. Ad, Latince *trahere* (sürüklemek) sözcüğünden gelir. Düzlemde uzunluğu $1$ olan bir ipin ucundaki ağırlık, $z$ ekseni boyunca yürüyen bir elle sürüklenirse bir traktris boyunca hareket eder, çünkü ip her zaman izlediği yola teğettir. @fig:ccs-tractrix içindeki resim bu özelliği gösterir.
+ve bu vektör $v = \pi/2$ noktasında $\mathbf{0}$ olur. Eğri orada bir sivri uca sahiptir. Ad, Latince *trahere* (sürüklemek) sözcüğünden gelir. Düzlemde uzunluğu $1$ olan bir ipin ucundaki ağırlık, $z$ ekseni boyunca yürüyen bir elle sürüklenirse bir traktris boyunca hareket eder, çünkü ip her zaman ağırlığın izlediği yola teğettir. @fig:ccs-tractrix içindeki resim bu özelliği gösterir.
 
 ::: proposition prop:ccs-pseudosphere (Psödoküre)
 1. $v \ne \pi/2$ için traktrisin $\boldsymbol{\beta}(v)$ noktasındaki teğet doğrusu, $z$ eksenini $\boldsymbol{\beta}(v)$ noktasına $1$ uzaklıkta keser.

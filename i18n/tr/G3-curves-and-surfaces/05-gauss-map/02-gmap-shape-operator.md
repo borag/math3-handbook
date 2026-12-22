@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gauss dönüşümünün diferansiyeli, her teğet düzlemi kendi içine gönderen bir doğrusal dönüşümdür. İşaret değiştirildiğinde bu dönüşüm bu bölümün ana nesnesi olur. İşareti, normaline doğru eğilen bir yüzey pozitif sayılar alacak biçimde seçilir.
+Gauss dönüşümünün diferansiyeli, her teğet düzlemi kendi içine gönderen bir doğrusal dönüşümdür. İşaret değiştirildiğinde bu dönüşüm bu bölümün ana nesnesi olur. İşareti, normaline doğru bükülen bir yüzey pozitif sayılar alacak biçimde seçilir.
 
 ## Şekil operatörü öz-eşleniktir
 
@@ -84,7 +84,7 @@ Yani ikinci mertebeye kadar yüzey, teğet düzlemi üzerinde $\frac{1}{2} II_{\
 ::: example ex:gmap-forms (Düzlem, küre, silindir ve eyer)
 1. Bir düzlemde $\mathbf{N}$ sabittir, bu yüzden $W = 0$ ve $II = 0$ olur.
 2. Dışa doğru normalli $r$ yarıçaplı kürede $d\mathbf{N} = \frac{1}{r}\,\mathrm{id}$ olur, bu yüzden $W = -\frac{1}{r}\,\mathrm{id}$ ve $II(\mathbf{w}) = -\lVert \mathbf{w} \rVert^2/r$ olur. İçe doğru normalle $II(\mathbf{w}) = \lVert \mathbf{w} \rVert^2/r$ olur. @eq:rsf-spherical haritasında harita normali $\mathbf{x}_\theta \times \mathbf{x}_\varphi = \cos\varphi\,\mathbf{x}$, yani dışa doğru normaldir ve birim kürede $e = -\cos^2\varphi$, $f = 0$, $g = -1$ olur.
-3. $\mathbf{x}(u, v) = (r\cos u, r\sin u, v)$ silindirinde $\mathbf{x}_u \times \mathbf{x}_v = (r\cos u, r\sin u, 0)$ olur, bu yüzden $\mathbf{N} = (\cos u, \sin u, 0)$ dışa doğrudur. $\mathbf{x}_{uu} = (-r\cos u, -r\sin u, 0)$ ve $\mathbf{x}_{uv} = \mathbf{x}_{vv} = \mathbf{0}$ olduğundan $e = -r$ ve $f = g = 0$ bulunur. $\mathbf{x}_u/r$ birim vektörü için $II = -1/r$ olur, doğruların doğrultusu olan $\mathbf{x}_v$ için ise $II = 0$ olur.
+3. $\mathbf{x}(u, v) = (r\cos u, r\sin u, v)$ silindirinde $\mathbf{x}_u \times \mathbf{x}_v = (r\cos u, r\sin u, 0)$ olur, bu yüzden $\mathbf{N} = (\cos u, \sin u, 0)$ dışa doğrudur. $\mathbf{x}_{uu} = (-r\cos u, -r\sin u, 0)$ ve $\mathbf{x}_{uv} = \mathbf{x}_{vv} = \mathbf{0}$ olduğundan $e = -r$ ve $f = g = 0$ bulunur. $\mathbf{x}_u/r$ birim vektörü için $II = -1/r$ olur, ana doğruların doğrultusu olan $\mathbf{x}_v$ için ise $II = 0$ olur.
 4. Orijindeki $z = xy$ eyeri, $h = xy$ ile @prop:gmap-height içindeki konumdadır. Hesse matrisinin elemanları $0, 1, 1, 0$'dır, bu yüzden $II_{\mathbf{0}}(a, b, 0) = 2ab$ olur. Bu form $a = b$ köşegeninde pozitif, $a = -b$ köşegeninde negatiftir.
 :::
 

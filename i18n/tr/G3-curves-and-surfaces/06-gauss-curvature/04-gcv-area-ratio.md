@@ -10,7 +10,7 @@ Gauss işe şekil operatöründen başlamadı. Bir yüzeyin $R$ bölgesinin norm
 
 ## Gauss görüntüsünün alanı
 
-::: lemma lem:gcv-normal-cross (Normal türevlerin vektörel çarpımı)
+::: lemma lem:gcv-normal-cross (Normalin türevlerinin vektörel çarpımı)
 Harita normaliyle alınan bir haritada $\mathbf{N}_u \times \mathbf{N}_v = K\,\mathbf{x}_u \times \mathbf{x}_v$ olur.
 :::
 
@@ -39,14 +39,14 @@ $m_n$ ve $M_n$, $\lvert K \circ \mathbf{x} \rvert$ fonksiyonunun $Q_n$ üzerinde
 Aynı hesap, $\mathbf{N}$'nin birebir olduğu bir bölgede toplam eğrilik $\iint_R K\,dA$'nın, $\mathbf{N}(R)$'nin işaretli alanı olduğunu gösterir: $K > 0$ olan yerde artı, $K < 0$ olan yerde eksi. Gauss'un tanımı budur [@gauss1827, Madde 6]. @fig:gcv-area-ratio içindeki resim simidin iki küçük bölgesini ve görüntülerini gösterir.
 
 ::: figure fig:gcv-area-ratio {fig=g3-gcv-area-ratio width=1.0}
-Solda: $A = 2$ ve $R = 0.8$ olan simidin iki küçük bölgesi, biri dış yarıda, biri iç yarıda. Sağda: bunların birim küre üzerindeki Gauss dönüşümü altındaki görüntüleri. Her alan oranı, bölgenin merkezindeki $\lvert K \rvert$ değerinden en çok $\%3$ farklıdır. Dış bölgenin görüntüsü yönlendirmeyi korur, iç bölgenin görüntüsü ise tersine çevirir.
+Solda: $A = 2$ ve $R = 0.8$ olan simidin iki küçük bölgesi, biri dış yarıda, biri iç yarıda. Sağda: bunların Gauss dönüşümü altında birim küre üzerindeki görüntüleri. Her alan oranı, bölgenin merkezindeki $\lvert K \rvert$ değerinden en çok $\%3$ farklıdır. Dış bölgenin görüntüsü yönlendirmeyi korur, iç bölgenin görüntüsü ise tersine çevirir.
 :::
 
 ## Alan olarak toplam eğrilik
 
 Dış normalli $r$ yarıçaplı kürenin Gauss dönüşümü $\mathbf{p} \mapsto \mathbf{p}/r$ dönüşümüdür ve $S^2$ üzerine birebirdir. Yani her kürenin toplam eğriliği $S^2$'nin alanıdır, yani $4\pi$. Bu, $K = 1/r^2$ ile $4\pi r^2$ alanının çarpımıyla uyumludur.
 
-Simitte $\mathbf{N}(u, v) = (\cos v\cos u, \cos v\sin u, \sin v)$ Gauss dönüşümü, dış yarıyı iki kutbu çıkarılmış $S^2$ üzerine birebir olarak gönderir. Görüntünün alanı $4\pi$'dir ve yönlendirme korunur. İç yarı aynı kümeye gönderilir ve yönlendirme tersine çevrilir. Bu, @prop:gcv-torus-total sonucunu açıklar: simit küreyi zıt işaretlerle iki kez örter.
+Simitte $\mathbf{N}(u, v) = (\cos v\cos u, \cos v\sin u, \sin v)$ Gauss dönüşümü, dış yarıyı iki kutbu çıkarılmış $S^2$ üzerine birebir olarak gönderir. Görüntünün alanı $4\pi$'dir ve yönlendirme korunur. İç yarı aynı küme üzerine gönderilir ve yönlendirme tersine çevrilir. Bu, @prop:gcv-torus-total sonucunu açıklar: simit küreyi zıt işaretlerle iki kez örter.
 
 Bir silindir ya da koni, $S^2$'nin alanı $0$ olan bir eğrisi üzerine gönderilir ve bütün noktalarında $K = 0$'dır. Genel olarak, $K = 0$ olan yerde lemma $\mathbf{N}_u \times \mathbf{N}_v = \mathbf{0}$ verir. Orada Gauss dönüşümü yerel bir difeomorfizma değildir ve @fig:gmap-opening içindeki gibi bir parabolik çemberin yakınında yüzeyi katlar.
 

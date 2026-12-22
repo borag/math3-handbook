@@ -26,7 +26,7 @@ $\boldsymbol{\beta}$ birim hızlı olsun ve pozitif yönlendirilmiş sınır ola
 $$ \bar y(s) = \sqrt{r^2 - x(s)^2} \ \text{ eğer } 0 \le s \le s_1 , \qquad \bar y(s) = -\sqrt{r^2 - x(s)^2} \ \text{ eğer } s_1 \le s \le L . $$
 $\bar{\boldsymbol{\alpha}}(s) = (x(s), \bar y(s))$ noktası çember üzerindedir. @fig:gpc-schmidt ile gösterildiği gibi, $\boldsymbol{\beta}$ sağ doğrudan sol doğruya giderken üst yarıdadır, geri dönerken alt yarıdadır. $F(x) = \int_{-r}^x \sqrt{r^2 - u^2}\,du$ fonksiyonunun türevi $F' = \sqrt{r^2 - x^2}$ olduğundan zincir kuralı şunu verir:
 $$ -\int_0^{s_1} \bar y\,x'\,ds = -\big( F(x(s_1)) - F(x(0)) \big) = F(r) - F(-r) = \frac{\pi r^2}{2} , $$
-bu da yarım dairenin alanıdır. Aynı biçimde $[s_1, L]$ üzerindeki integral de $\pi r^2/2$ olur. Yani $-\int_0^L \bar y\,x'\,ds = \pi r^2$ olur. Bu adım $x$'in monoton olmasını gerektirmez.
+bu da yarım diskin alanıdır. Aynı biçimde $[s_1, L]$ üzerindeki integral de $\pi r^2/2$ olur. Yani $-\int_0^L \bar y\,x'\,ds = \pi r^2$ olur. Bu adım $x$'in monoton olmasını gerektirmez.
 
 Bunu @eq:gpc-area ile toplayalım:
 $$ A + \pi r^2 = \int_0^L \big( x\,y' - \bar y\,x' \big)\,ds = \int_0^L (x, -\bar y) \cdot (y', x')\,ds . $$

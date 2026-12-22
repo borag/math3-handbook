@@ -56,8 +56,8 @@ $w = u + iv$ olsun ve $\mathbf{c}$, @exr:msf-catenoid-harmonic alıştırmasınd
 $h$, $V$ açık kümesi üzerinde pürüzsüz olsun. $p = h_x$, $q = h_y$, $W = \sqrt{1 + p^2 + q^2}$ olsun ve $M$, @eq:msf-minimal-equation denkleminin sol tarafı olsun.
 
 1. $W^3 \big( \partial_x(p/W) + \partial_y(q/W) \big) = M$ olduğunu gösterin.
-2. $D$, $\overline D \subseteq V$ olan bir daire olsun. $\psi$ pürüzsüz olsun ve $D$'nin sınırı yakınında $0$ olsun. $J(s) = \iint_D \sqrt{1 + (h_x + s\psi_x)^2 + (h_y + s\psi_y)^2} \, dx \, dy$ olsun. $J'(0) = -\iint_D \psi \operatorname{div}(\nabla h / W) \, dx \, dy$ olduğunu gösterin.
-3. Bu tür bütün $\psi$ için $J'(0) = 0$ olmasının, ancak ve ancak $h$'nin $D$ üzerindeki grafiğinin minimal olmasına denk olduğunu çıkarın. @cor:msf-critical ile karşılaştırın: bu alıştırma hangi varyasyonları kullanıyor?
+2. $D$, $\overline D \subseteq V$ olan bir disk olsun. $\psi$ pürüzsüz olsun ve $D$'nin sınırı yakınında $0$ olsun. $J(s) = \iint_D \sqrt{1 + (h_x + s\psi_x)^2 + (h_y + s\psi_y)^2} \, dx \, dy$ olsun. $J'(0) = -\iint_D \psi \operatorname{div}(\nabla h / W) \, dx \, dy$ olduğunu gösterin.
+3. Bu tür bütün $\psi$ için $J'(0) = 0$ olmasının, $h$'nin $D$ üzerindeki grafiğinin minimal olmasına denk olduğunu çıkarın. @cor:msf-critical ile karşılaştırın: bu alıştırma hangi varyasyonları kullanıyor?
 :::
 
 ::: exercise exr:msf-catenoid-proof {level=3}
@@ -66,7 +66,7 @@ Bu alıştırma, çözümlerin tekliğini kullanmadan @thm:msf-catenoid teoremin
 1. $\rho > 0$, bir aralıkta $\rho\rho'' = 1 + \rho'^2$ denklemini çözsün. $\rho/\sqrt{1 + \rho'^2}$ ifadesinin sabit olduğunu gösterin.
 2. Sabite $a$ deyin. $a > 0$ olduğunu ve aralıkta $\rho' = \pm\sqrt{\rho^2 - a^2}/a$ olduğunu gösterin.
 3. $\rho = a$ eşitliğinin en çok bir noktada sağlandığını gösterin. Bu noktanın her iki yanında değişkenleri ayırın ve bütün aralıkta $\rho = a\cosh((z - b)/a)$ olduğunu gösterin.
-4. $z = 0$ düzleminin ve bir katenoidin, ispatın Adım 2'sini kullanmayan bir akıl yürütmeyle, bağlantılı tek bir minimal dönel yüzey olarak birleştirilemeyeceğini gösterin.
+4. İspatın Adım 2'sini kullanmayan bir akıl yürütmeyle, $z = 0$ düzlemi ile bir katenoidin bağlantılı tek bir minimal dönel yüzey olarak birleştirilemeyeceğini gösterin.
 :::
 
 ::: exercise exr:msf-no-compact-proof {level=3}
@@ -88,11 +88,11 @@ $\mathbf{x}$, $(f, g)$ Weierstrass verisine sahip yüzey olsun ve @sec:msf-gauss
 :::
 
 ::: exercise exr:msf-associate-isometry {level=3}
-$\mathbf{x}$, bir açık daire üzerinde izotermal koordinatlı ve @eq:msf-phi sayıları $\phi$ olan minimal bir harita olsun. $\mathbf{x}_t$, @prop:msf-associate-family önermesindeki gibi onun ilişkili ailesi olsun. $\mathbf{x}$'in ikinci temel formunun katsayılarını $e$, $f$, $g$ ile, $\mathbf{x}_t$'nin katsayılarını $e_t$, $f_t$, $g_t$ ile gösterin.
+$\mathbf{x}$, bir açık disk üzerinde izotermal koordinatlı ve @eq:msf-phi sayıları $\phi$ olan minimal bir harita olsun. $\mathbf{x}_t$, @prop:msf-associate-family önermesindeki gibi onun ilişkili ailesi olsun. $\mathbf{x}$'in ikinci temel formunun katsayılarını $e$, $f$, $g$ ile, $\mathbf{x}_t$'nin katsayılarını $e_t$, $f_t$, $g_t$ ile gösterin.
 
 1. $\langle \partial_u \phi, N \rangle = e - if$ olduğunu ve $g = -e$ olduğunu gösterin.
 2. $e_t - if_t = e^{it}(e - if)$ olduğunu çıkarın. Eşlenik yüzey için, yani $t = \pi/2$ için, $e_{\pi/2} = f$ ve $f_{\pi/2} = -e$ olduğunu gösterin.
-3. $\mathbf{x}$'in eğrilik çizgilerinin eşlenik yüzeyin asimptotik eğrileri olduğunu ve bunun tersini gösterin.
+3. $\mathbf{x}$'in eğrilik çizgilerinin eşlenik yüzeyin asimptotik eğrileri olduğunu ve bunun karşıtını gösterin.
 4. Madde 3'ü @eq:ffm-family eşitliğindeki katenoit ve helikoit için kontrol edin: helikoidin hangi eğrileri katenoidin meridyenlerine ve paralellerine karşılık gelir?
 :::
 
@@ -113,10 +113,10 @@ Meusnier 1785'te katenoidin ve helikoidin minimal olduğunu gösterdi [@meusnier
 :::
 
 ::: exercise exr:msf-douglas-source {level=4 source=douglas1931}
-Douglas 1931'de Plateau problemini, alandan daha basit bir fonksiyoneli minimize ederek çözdü [@douglas1931]. Kapalı daireden $\mathbb{R}^3$'e giden bir $\mathbf{x}$ dönüşümü için $D(\mathbf{x}) = \frac12 \iint (\lVert \mathbf{x}_u \rVert^2 + \lVert \mathbf{x}_v \rVert^2) \, du \, dv$ olsun.
+Douglas 1931'de Plateau problemini, alandan daha basit bir fonksiyoneli minimize ederek çözdü [@douglas1931]. Kapalı diskten $\mathbb{R}^3$'e giden bir $\mathbf{x}$ dönüşümü için $D(\mathbf{x}) = \frac12 \iint (\lVert \mathbf{x}_u \rVert^2 + \lVert \mathbf{x}_v \rVert^2) \, du \, dv$ olsun.
 
 1. $A(\mathbf{x}) \le D(\mathbf{x})$ olduğunu ve eşitliğin ancak ve ancak hemen her yerde $E = G$ ve $F = 0$ ise sağlandığını gösterin.
-2. Dairenin her konform difeomorfizması $m$ için $D(\mathbf{x} \circ m) = D(\mathbf{x})$ olduğunu, alanın ise bütün difeomorfizmalar için aynı olduğunu gösterin.
+2. Diskin her konform difeomorfizması $m$ için $D(\mathbf{x} \circ m) = D(\mathbf{x})$ olduğunu, alanın ise bütün difeomorfizmalar için aynı olduğunu gösterin.
 3. Douglas çemberin üç noktasının görüntülerini sabitler. Madde 2'deki değişmezliğin neden böyle bir koşulu gerektirdiğini ve her yüzeyin izotermal koordinatları varsa $D$'nin minimize edenlerinin neden izotermal olduğunu açıklayın.
 :::
 

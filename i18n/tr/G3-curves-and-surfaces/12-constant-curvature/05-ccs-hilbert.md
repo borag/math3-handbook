@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Tam yüzeyler
 
 ::: definition def:ccs-complete (Tam yüzey)
-Bağlantılı bir regüler yüzey $S$, ya da bağlantılı bir soyut yüzey, birim hızlı her $\gamma \colon (a, b) \to S$ jeodeziği, tüm $\mathbb{R}$ üzerinde tanımlı bir jeodeziğin kısıtlaması olduğunda bu yüzeye **tam yüzey** (complete surface) denir.
+Birim hızlı her $\gamma \colon (a, b) \to S$ jeodeziği tüm $\mathbb{R}$ üzerinde tanımlı bir jeodeziğin kısıtlaması olan bağlantılı bir regüler $S$ yüzeyine ya da bağlantılı bir soyut yüzeye **tam yüzey** (complete surface) denir.
 :::
 
 ::: lean def:ccs-complete
@@ -62,7 +62,7 @@ $S$ için $K = -1$ olsun. O zaman $S$'nin her noktasının yakınında, @eq:ccs-
 ::: proof
 @lem:ccs-special-charts lemmasındaki gibi $e = g = 0$ olan bir harita alalım ve $D = EG - F^2$ diyelim. O zaman $-1 = K = -f^2/D$ olduğundan $f^2 = D$ olur. $f$'nin işareti bağlantılı bir harita üzerinde değişmez ve normali $f = \sqrt{D}$ olacak biçimde seçeriz.
 
-Önce, $(\log\sqrt{D})_u = \Gamma^1_{11} + \Gamma^2_{12}$ ve $(\log\sqrt{D})_v = \Gamma^1_{12} + \Gamma^2_{22}$ olduğunu gösterelim. $\mathbf{n} = \mathbf{x}_u \times \mathbf{x}_v$ olsun, yani $\lVert \mathbf{n} \rVert^2 = D$. $\mathbf{n}_u = \mathbf{x}_{uu} \times \mathbf{x}_v + \mathbf{x}_u \times \mathbf{x}_{uv}$ ifadesinde $\mathbf{x}_{uu} = \Gamma^1_{11}\mathbf{x}_u + \Gamma^2_{11}\mathbf{x}_v + e\mathbf{N}$ ve $\mathbf{x}_{uv} = \Gamma^1_{12}\mathbf{x}_u + \Gamma^2_{12}\mathbf{x}_v + f\mathbf{N}$ yazalım. $\mathbf{N}$ içeren terimler $S$'ye teğet olan vektörlerle vektörel çarpımdan gelir, bu yüzden $\mathbf{n}$'ye ortogonaldir ve $\mathbf{n}_u \cdot \mathbf{n} = (\Gamma^1_{11} + \Gamma^2_{12})D$ olur. Böylece $D_u = 2(\Gamma^1_{11} + \Gamma^2_{12})D$ elde edilir ve $v$'ye göre türev de aynıdır.
+Önce, $(\log\sqrt{D})_u = \Gamma^1_{11} + \Gamma^2_{12}$ ve $(\log\sqrt{D})_v = \Gamma^1_{12} + \Gamma^2_{22}$ olduğunu gösterelim. $\mathbf{n} = \mathbf{x}_u \times \mathbf{x}_v$ olsun, yani $\lVert \mathbf{n} \rVert^2 = D$. $\mathbf{n}_u = \mathbf{x}_{uu} \times \mathbf{x}_v + \mathbf{x}_u \times \mathbf{x}_{uv}$ ifadesinde $\mathbf{x}_{uu} = \Gamma^1_{11}\mathbf{x}_u + \Gamma^2_{11}\mathbf{x}_v + e\mathbf{N}$ ve $\mathbf{x}_{uv} = \Gamma^1_{12}\mathbf{x}_u + \Gamma^2_{12}\mathbf{x}_v + f\mathbf{N}$ yazalım. $\mathbf{N}$ içeren terimler $S$'ye teğettir, bu yüzden $\mathbf{n}$'ye ortogonaldir ve $\mathbf{n}_u \cdot \mathbf{n} = (\Gamma^1_{11} + \Gamma^2_{12})D$ olur. Böylece $D_u = 2(\Gamma^1_{11} + \Gamma^2_{12})D$ elde edilir ve $v$'ye göre türev de aynıdır.
 
 Codazzi-Mainardi denklemleri (@thm:egr-codazzi) şunlardır:
 $$ e_v - f_u = e\Gamma^1_{12} + f(\Gamma^2_{12} - \Gamma^1_{11}) - g\Gamma^2_{11} , \qquad f_v - g_u = e\Gamma^1_{22} + f(\Gamma^2_{22} - \Gamma^1_{12}) - g\Gamma^2_{12} . $$
@@ -122,10 +122,10 @@ ve bu, verilen toplamdır. $\theta$'nın her değeri $(0, \pi)$ içindedir, bu y
 ::: lean prop:ccs-net-area
 :::
 
-Sınır, $R$'nin büyüklüğüne bağlı değildir. Ağın büyük bir karesinin alanı $2\pi$'den küçüktür. Oysa hiperbolik düzlemde $r$ yarıçaplı bir dairenin alanı, @eq:ccs-polar-metric gereğince $2\pi(\cosh r - 1)$'dir. @fig:ccs-net-area içindeki resim ikisini karşılaştırıyor. Hilbert'in ispatı bunu bir çelişkiye dönüştürür.
+Sınır, $R$'nin büyüklüğüne bağlı değildir. Ağın büyük bir karesinin alanı $2\pi$'den küçüktür. Oysa hiperbolik düzlemde $r$ yarıçaplı bir diskin alanı, @eq:ccs-polar-metric gereğince $2\pi(\cosh r - 1)$'dir. @fig:ccs-net-area içindeki resim ikisini karşılaştırıyor. Hilbert'in ispatı bunu bir çelişkiye dönüştürür.
 
 ::: figure fig:ccs-net-area {fig=g3-ccs-net-area width=0.8}
-Kink'in ağında $[-L, 0]^2$ karesinin alanı, $\pi - 8\arctan e^{-L} + 4\arctan e^{-2L}$, $\pi$'nin altında ve @prop:ccs-net-area önermesindeki $2\pi$ sınırının altında kalır. $r$ yarıçaplı bir hiperbolik dairenin alanı $2\pi(\cosh r - 1)$, $r = \operatorname{arcosh} 2 \approx 1.32$ noktasında $2\pi$'yi aşar.
+Kink'in ağında $[-L, 0]^2$ karesinin alanı, $\pi - 8\arctan e^{-L} + 4\arctan e^{-2L}$, $\pi$'nin altında ve @prop:ccs-net-area önermesindeki $2\pi$ sınırının altında kalır. $r$ yarıçaplı bir hiperbolik diskin alanı $2\pi(\cosh r - 1)$, $r = \operatorname{arcosh} 2 \approx 1.32$ noktasında $2\pi$'yi aşar.
 :::
 
 ## Teorem
@@ -133,7 +133,7 @@ Kink'in ağında $[-L, 0]^2$ karesinin alanı, $\pi - 8\arctan e^{-L} + 4\arctan
 İspat bir olguya daha ihtiyaç duyar ve biz bunu ispatsız veriyoruz. Olgu, uzayda $K = -1$ olan tam bir düzlemin asimptotik eğrilerinin tek bir global harita oluşturduğunu söyler.
 
 ::: lemma lem:ccs-global-net (Global asimptotik ağ)
-$S'$, $K = -1$ eğrilikli tam bir metriğe sahip $\mathbb{R}^2$ düzlemi olsun ve $\boldsymbol{\psi} \colon S' \to \mathbb{R}^3$ pürüzsüz olsun ve her noktanın yakınında görüntüsüne yerel bir izometri olsun. O zaman $\boldsymbol{\psi} \circ \mathbf{x}$'in @eq:ccs-chebyshev-metric katsayılarına ve $e = g = 0$ değerine sahip olduğu bir $\mathbf{x} \colon \mathbb{R}^2 \to S'$ difeomorfizması vardır.
+$S'$, $K = -1$ eğrilikli tam bir metriğe sahip $\mathbb{R}^2$ düzlemi olsun ve $\boldsymbol{\psi} \colon S' \to \mathbb{R}^3$ pürüzsüz olsun ve her noktanın yakınında görüntüsü üzerine bir yerel izometri olsun. O zaman $\boldsymbol{\psi} \circ \mathbf{x}$'in @eq:ccs-chebyshev-metric katsayılarına ve $e = g = 0$ değerine sahip olduğu bir $\mathbf{x} \colon \mathbb{R}^2 \to S'$ difeomorfizması vardır.
 :::
 
 İspatın fikri şudur: bir noktadan başlayın, bir asimptotik eğri boyunca $u$ uzunluğu kadar, sonra öbür asimptotik eğri boyunca $v$ uzunluğu kadar ilerleyin. Chebyshev özelliği ve tamlık bunu $\mathbb{R}^2$'nin iyi tanımlı bir yerel difeomorfizması yapar ve bir örtü akıl yürütmesi bunun birebir olduğunu gösterir [@docarmo2016, Kısım 5-11].
@@ -147,16 +147,16 @@ $S$'nin böyle bir yüzey olduğunu varsayalım ve $p \in S$ olsun.
 
 *Adım 1.* @thm:ccs-hadamard gereğince $\exp_p \colon T_pS \to S$ bir yerel difeomorfizmadır. $T_pS$ düzlemine $\langle \mathbf{a}, \mathbf{b} \rangle_q = \langle d(\exp_p)_q\mathbf{a}, d(\exp_p)_q\mathbf{b} \rangle$ birinci temel formunu verin ve bu soyut yüzeye $S'$ deyin. O zaman $\exp_p$, $S'$'nün $S$ içine yerel bir izometrisidir, bu yüzden Theorema Egregium gereğince $S'$ için $K = -1$ olur. $\mathbf{0}$'dan geçen $t \mapsto t\mathbf{w}$ doğruları $S$'nin jeodeziklerine gider, yani $S'$'nün jeodezikleridir ve her $t$ için tanımlıdır. @thm:ccs-hopf-rinow teoremindeki Koşul 3 gereğince $S'$ tamdır.
 
-*Adım 2.* $S'$'nün $\mathbf{0}$ noktasındaki üstel dönüşümü düzlemin birim dönüşümüdür, bu yüzden $T_pS$ üzerindeki kutupsal koordinatlar, her $\rho > 0$ için $S'$'nün jeodezik kutupsal koordinatlarıdır. @eq:ccs-polar-metric gereğince $\sqrt{G} = \sinh\rho$ olur ve $\rho < r$ dairesinin alanı şudur:
+*Adım 2.* $S'$'nün $\mathbf{0}$ noktasındaki üstel dönüşümü düzlemin birim dönüşümüdür, bu yüzden $T_pS$ üzerindeki kutupsal koordinatlar, her $\rho > 0$ için $S'$'nün jeodezik kutupsal koordinatlarıdır. @eq:ccs-polar-metric gereğince $\sqrt{G} = \sinh\rho$ olur ve $\rho < r$ diskinin alanı şudur:
 $$ \int_0^{2\pi} \int_0^r \sinh\rho\,d\rho\,d\theta = 2\pi(\cosh r - 1) . $$
 Bu, $r > \operatorname{arcosh} 2$ için $2\pi$'den büyüktür.
 
 *Adım 3.* $\boldsymbol{\psi} = \exp_p \colon S' \to S \subseteq \mathbb{R}^3$ dönüşümü @lem:ccs-global-net lemmasının hipotezlerini sağlar. Dolayısıyla, açısı $\theta$ tüm $\mathbb{R}^2$ üzerinde $0 < \theta < \pi$ ile @eq:ccs-sine-gordon denklemini sağlayan bir $\mathbf{x} \colon \mathbb{R}^2 \to S'$ difeomorfizması vardır.
 
-*Adım 4.* $r > \operatorname{arcosh} 2$ olsun. $\rho \le r$ kapalı dairesi kompakttır, bu yüzden $\mathbf{x}$ altındaki ters görüntüsü kompakttır ve bir $R = [-n, n]^2$ karesinin içinde kalır. O zaman $\mathbf{x}(R)$'nin alanı $2\pi$'den büyüktür ve bu, @prop:ccs-net-area ile çelişir.
+*Adım 4.* $r > \operatorname{arcosh} 2$ olsun. $\rho \le r$ kapalı diski kompakttır, bu yüzden $\mathbf{x}$ altındaki ters görüntüsü kompakttır ve bir $R = [-n, n]^2$ karesinin içinde kalır. O zaman $\mathbf{x}(R)$'nin alanı $2\pi$'den büyüktür ve bu, @prop:ccs-net-area ile çelişir.
 :::
 
-İspat $S$'yi yalnızca Adım 3'teki $\boldsymbol{\psi}$ dönüşümü aracılığıyla kullanır. Dolayısıyla, bir eğriliği olacak kadar pürüzsüz ise, tüm hiperbolik düzlemin $\mathbb{R}^3$ içine birinci temel formu koruyan hiçbir dönüşümü yoktur. Uzayda $K = -1$ olan her yüzey tam değildir ve psödoküre ile @fig:ccs-sine-gordon içindeki resimdeki yüzeyler tamlığın nerede bozulduğunu gösterir. Ağın açısı bir eğri üzerinde $0$ ya da $\pi$ değerine ulaşır ve orada yüzeyin bir kenarı vardır.
+İspat $S$'yi yalnızca Adım 3'teki $\boldsymbol{\psi}$ dönüşümü aracılığıyla kullanır. Dolayısıyla tüm hiperbolik düzlemden $\mathbb{R}^3$ içine giden ve bir eğriliği olacak kadar pürüzsüz olan hiçbir dönüşüm birinci temel formu korumaz. Uzayda $K = -1$ olan hiçbir yüzey tam değildir ve psödoküre ile @fig:ccs-sine-gordon içindeki resimdeki yüzeyler tamlığın nerede bozulduğunu gösterir. Ağın açısı bir eğri üzerinde $0$ ya da $\pi$ değerine ulaşır ve orada yüzeyin bir kenarı vardır.
 
 ## Bilgisayarla yüzeyler
 
@@ -173,7 +173,7 @@ Girdi: $0 \le i, j \le n$ için $a_i = \theta(u_0 + ih, v_0)$ ve $b_j = \theta(u
 ::: lean alg:ccs-goursat
 :::
 
-Sol taraf eksi sağ taraf, $h^2$'ye bölündüğünde $\theta_{uv} - \sin\theta$ ifadesinin hücre merkezindeki bir fark oranıdır, bu yüzden yöntemin hatası $h^2$ mertebesindedir.
+Sol taraf eksi sağ taraf, $h^2$'ye bölündüğünde $\theta_{uv} - \sin\theta$ ifadesinin hücre merkezindeki bir fark bölümüdür, bu yüzden yöntemin hatası $h^2$ mertebesindedir.
 
 ```go file=examples/G3/sinegordon/sinegordon.go region=goursat
 // Goursat solves theta_uv = sin theta on the grid of (n+1) x (n+1) points (u0 + i h, v0 + j h), from the
@@ -263,5 +263,5 @@ Solda: $v = 0$ doğrusu boyunca $\theta = 4\arctan e^{u + v}$ kink'i. Ortada: @a
 ::: check chk:ccs-hilbert
 1. @thm:ccs-hopf-rinow koşullarından hangisi orijini çıkarılmış düzlem için sağlanmaz?
 2. @thm:ccs-chebyshev teoremindeki gibi bir haritanın $\theta$ açısı neden sabit olamaz?
-3. @thm:ccs-hilbert ispatındaki Adım 4'te, dairenin ters görüntüsü neden bir $[-n, n]^2$ karesinin içinde kalır?
+3. @thm:ccs-hilbert ispatındaki Adım 4'te, diskin ters görüntüsü neden bir $[-n, n]^2$ karesinin içinde kalır?
 :::

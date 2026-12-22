@@ -13,7 +13,7 @@ Bu bölümde $S$ bir regüler yüzeydir ve parçalı pürüzsüz olduğunu söyl
 ## Türevin teğet parçası
 
 ::: definition def:geo-covariant-derivative (Kovaryant türev)
-$\mathbf{w}$, bir $\boldsymbol{\alpha} \colon I \to S$ eğrisi boyunca bir teğet alan olsun ve $\mathbf{N}$, $S$'nin $\boldsymbol{\alpha}$ üzerindeki noktalarında bir birim normali olsun. $\mathbf{w}'(t)$ vektörünün $T_{\boldsymbol{\alpha}(t)}S$ üzerine şu ortogonal izdüşümüne $\mathbf{w}$ alanının **kovaryant türev** (covariant derivative) denir:
+$\mathbf{w}$, bir $\boldsymbol{\alpha} \colon I \to S$ eğrisi boyunca bir teğet alan olsun ve $\mathbf{N}$, $S$'nin $\boldsymbol{\alpha}$ üzerindeki noktalarında bir birim normali olsun. $\mathbf{w}'(t)$ vektörünün $T_{\boldsymbol{\alpha}(t)}S$ üzerine şu ortogonal izdüşümüne $\mathbf{w}$ alanının **kovaryant türev**i (covariant derivative) denir:
 $$ \frac{D\mathbf{w}}{dt} = \mathbf{w}' - \langle \mathbf{w}', \mathbf{N} \rangle \, \mathbf{N} . $$ {#eq:geo-covariant}
 :::
 

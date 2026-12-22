@@ -20,7 +20,7 @@ kapalı üçgeni olsun. Bu üçgen üzerinde $\boldsymbol{\psi} : \Delta \to S^1
 $$ \boldsymbol{\psi}(s_1, s_2) = \begin{cases} \mathbf{T}(s_1) & \text{eğer } s_1 = s_2 , \\ -\mathbf{T}(0) & \text{eğer } (s_1, s_2) = (0, L) , \\ \dfrac{\boldsymbol{\beta}(s_2) - \boldsymbol{\beta}(s_1)}{\lVert \boldsymbol{\beta}(s_2) - \boldsymbol{\beta}(s_1) \rVert} & \text{aksi hâlde.} \end{cases} $$ {#eq:gpc-secant}
 Üçüncü durumda $0 < s_2 - s_1 < L$ olur. Eğri basit olduğu için payda $0$ değildir.
 
-::: lemma lem:gpc-secant (Sekant dönüşümü süreklidir)
+::: lemma lem:gpc-secant (Kesen dönüşümü süreklidir)
 $C^1$ sınıfından basit kapalı regüler bir düzlem eğrisi için $\boldsymbol{\psi}$ dönüşümü $\Delta$ üzerinde süreklidir.
 :::
 

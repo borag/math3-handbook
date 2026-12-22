@@ -44,7 +44,7 @@ $$ C(r) = 2\pi r - \frac{\pi}{3}\,K(\mathbf{p})\,r^3 + O(r^4) , \qquad K(\mathbf
 ::: lean thm:geo-circumference
 :::
 
-Yüzeydeki bir böcek $K(\mathbf{p})$ değerini bir iple ölçebilir. $\mathbf{p}$ noktasından her yönde $r$ uzaklığı kadar yürür, noktaları işaretler ve bu noktalardan geçen kapalı eğrinin uzunluğunu ölçer. Eğri $2\pi r$'den kısaysa eğrilik pozitiftir, uzunsa eğrilik negatiftir. Bu, $K$'nin içsel olduğunun bir kanıtı daha olur ve hiçbir haritaya ihtiyaç duymaz. Aynı şekilde $r$ yarıçaplı jeodezik diskin alanı $\pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ olur (@exr:geo-area-proof). @fig:geo-circumference içindeki resim, sabit eğrilikli üç yüzeyi karşılaştırır.
+Yüzeydeki bir böcek $K(\mathbf{p})$ değerini bir iple ölçebilir. $\mathbf{p}$ noktasından her yönde $r$ uzaklığı kadar yürür, noktaları işaretler ve bu noktalardan geçen kapalı eğrinin uzunluğunu ölçer. Eğri $2\pi r$'den kısaysa eğrilik pozitiftir, uzunsa eğrilik negatiftir. Bu, $K$'nin içsel olduğunun bir ispatı daha olur ve hiçbir haritaya ihtiyaç duymaz. Aynı şekilde $r$ yarıçaplı jeodezik diskin alanı $\pi r^2 - \frac{\pi}{12}K(\mathbf{p})\,r^4 + O(r^5)$ olur (@exr:geo-area-proof). @fig:geo-circumference içindeki resim, sabit eğrilikli üç yüzeyi karşılaştırır.
 
 ::: figure fig:geo-circumference {fig=g3-geo-circumference width=0.75}
 $r$ yarıçaplı bir jeodezik çemberin uzunluğunun, düzlemdeki bir çemberin uzunluğuna oranı $C(r)/(2\pi r)$; sabit eğrilikleri $K = 1$, $0$ ve $-1$ olan yüzeylerde. Oranlar $\sin r/r$, $1$ ve $\sinh r/r$'dir. Kesikli eğriler, @eq:geo-circumference içindeki ilk terimler $1 - Kr^2/6$'dır. Bilgisayar @eq:geo-jacobi denklemini Runge-Kutta yöntemiyle çözdü ve kapalı biçimleri $10^{-10}$ duyarlılıkla kontrol etti.

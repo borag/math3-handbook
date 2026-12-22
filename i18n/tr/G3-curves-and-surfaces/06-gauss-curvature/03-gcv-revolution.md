@@ -60,10 +60,10 @@ Birim küre için $[-\pi/2, \pi/2]$ üzerinde $\varphi(v) = \cos v$ olur ve topl
 @fig:gcv-torus içindeki resim iki yarıyı ve $\cos v$ yoğunluğunu gösterir. Simidin toplam eğriliği $A$'ya ya da $R$'ye bağlı değildir, kürenin toplam eğriliği de yarıçapa bağlı değildir. Bölüm 10, her kompakt yüzeyin toplam eğriliğinin, yalnızca topolojisine bağlı bir tam sayının $2\pi$ katı olduğunu ispatlar: küre için $2$, simit için $0$.
 
 ::: figure fig:gcv-torus {fig=g3-gcv-torus width=1.0}
-Solda: $A = 2$ ve $R = 0.8$ olan simit; dış yarı ($K > 0$) ve iç yarı ($K < 0$) iki renkle gösterilmiştir. Sağda: $v$'nin fonksiyonu olarak $K$ (düz çizgi) ve $K\,dA$ yoğunluğu $\cos v$ (taralı). Eksenin üstündeki ve altındaki taralı alanlar eşittir, bu yüzden toplam eğrilik $0$'dır.
+Solda: $A = 2$ ve $R = 0.8$ olan simit; dış yarı ($K > 0$) ve iç yarı ($K < 0$) iki renkle gösterilmiştir. Sağda: $v$'nin fonksiyonu olarak $K$ (düz çizgi) ve $K\,dA$ yoğunluğu $\cos v$ (gölgeli). Eksenin üstündeki ve altındaki gölgeli alanlar eşittir, bu yüzden toplam eğrilik $0$'dır.
 :::
 
 ::: check chk:gcv-revolution
 1. Birim kürenin $v_0$ enleminin üstündeki kalotunun toplam eğriliğini bulmak için @eq:gcv-revolution-total formülünü kullanın ve sonucu @ex:ffm-cap içindeki alanıyla karşılaştırın.
-2. @fig:gcv-revolution-profiles içindeki yüzeyde $K$ en büyük nerededir ve orada değeri nedir?
+2. @fig:gcv-revolution-profiles içindeki yüzeyde $K$ en büyük değerini nerede alır ve bu değer nedir?
 :::

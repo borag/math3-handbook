@@ -19,7 +19,7 @@ Bölümün ikinci yarısı globaldir. Liebmann teoremi, sabit eğriliğe sahip k
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - $1$, $0$ ya da $-1$ sabit eğriliğine sahip bütün dönel yüzeyleri bulmak, traktrisi ve psödoküreyi hesaplamak;
-- Minding teoremini jeodezik kutupsal koordinatlarla ispatlamak ve aynı sabit eğriliğe sahip yüzeyler arasında açık yerel izometriler yazmak;
+- Minding teoremini jeodezik kutupsal koordinatlarla ispatlamak ve aynı sabit eğriliğe sahip yüzeyler arasında yerel izometrileri açık formüllerle yazmak;
 - hiperbolik yarı düzlemin eğriliğini, jeodeziklerini ve üçgenlerinin alanlarını hesaplamak ve psödokürenin bu düzleme dönüşümünü kurmak;
 - Hilbert lemmasını, Liebmann teoremini ve $K > 0$ ile sabit ortalama eğriliğe sahip kompakt bir yüzeyin küre olduğu teoremini ispatlamak;
 - $K = -1$ olan bir yüzeyin asimptotik eğrilerinin, açısı sine-Gordon denklemini çözen bir Chebyshev ağı oluşturduğunu ve ağın her dörtgeninin alanının $2\pi$'den küçük olduğunu ispatlamak;

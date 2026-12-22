@@ -12,7 +12,7 @@ Birinci temel form, bir yüzey üzerindeki karıncaya nasıl ölçüm yapacağı
 Solda: yuvarlak bir tepe, iki çemberin noktalarındaki birim normalleri ve en dik eğimin çemberi (kesikli çizgi). Sağda: Gauss dönüşümü her noktayı, normalinin birim küre üzerindeki ucuna gönderir. Görüntü bir kalottur ve en dik eğimin çemberi, dönüşümün geri kıvrıldığı kenara gider.
 :::
 
-Yüzeyden küreye giden bu dönüşüm Gauss dönüşümüdür. Bir noktadaki diferansiyeli, işaret farkıyla, şekil operatörüdür: teğet düzlemin öz-eşlenik bir doğrusal dönüşümü. Onun kuadratik formu da ikinci temel formdur. İkinci form, yüzey üzerindeki her eğrinin normal eğriliğini yalnızca teğetinden verir; bu, Meusnier teoremidir. Sonra doğrusal cebirin spektral teoremi ortogonal doğrultularda iki asli eğrilik verir ve Euler formülü diğer bütün normal eğrilikleri bunlardan verir. Bu parçalardan eğrilik çizgileri ve asimptotik eğriler, göbek noktaları, dört çeşit nokta ve Dupin göstergesi çıkar. Son kısım hepsini bir haritada ve bilgisayarla hesaplar.
+Yüzeyden küreye giden bu dönüşüm Gauss dönüşümüdür. Bir noktadaki diferansiyeli, işareti değiştirilince, şekil operatörüdür: teğet düzlemin öz-eşlenik bir doğrusal dönüşümü. Onun kuadratik formu da ikinci temel formdur. İkinci form, yüzey üzerindeki her eğrinin normal eğriliğini yalnızca teğetinden verir; bu, Meusnier teoremidir. Sonra doğrusal cebirin spektral teoremi ortogonal doğrultularda iki asli eğrilik verir ve Euler formülü diğer bütün normal eğrilikleri bunlardan verir. Bu parçalardan eğrilik çizgileri ve asimptotik eğriler, göbek noktaları, dört çeşit nokta ve Dupin göstergesi çıkar. Son kısım hepsini bir haritada ve bilgisayarla hesaplar.
 
 ## Hedefler
 

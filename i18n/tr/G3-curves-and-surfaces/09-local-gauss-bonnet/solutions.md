@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:lgb-consequences
 1. Hayır. @thm:lgb-angle-sum gereğince toplam $\pi + \iint K\,dA$'dır ve üçgen üzerinde $K < 0$ ve alan pozitif olduğundan integral negatiftir.
-2. Bel çemberi hiperboloidi dolanır ve basit bir bölgenin sınırı değildir. Hiperboloit, çemberin içinde bir daire değildir.
+2. Bel çemberi hiperboloidi dolanır ve basit bir bölgenin sınırı değildir. Hiperboloit, çemberin içinde bir disk değildir.
 3. @prop:lgb-small-loop gereğince $K(\mathbf{p}) \approx -0.003/0.01 = -0.3$ bulunur.
 :::
 
@@ -80,7 +80,7 @@ O zaman $\pi - A \approx 2.87765$ olur, bu da $164.88^\circ$'dir.
 ::: solution exr:lgb-latitude-region
 1. Normal $\mathbf{x}$'tir, teğet $\mathbf{e}_1$'dir (doğu) ve $\mathbf{N} \times \mathbf{e}_1 = \mathbf{e}_2$ kuzeyi, yani kalotun içini gösterir. Böylece kalot solda kalır. Sınırda $\kappa_g = \tan v_0$ ve uzunluk $2\pi\cos v_0$'dır, bu yüzden $\oint \kappa_g\,ds = 2\pi\sin v_0$ olur. Kalotta $K = 1$ ve alan $2\pi(1 - \sin v_0)$'dır. Toplam $2\pi$'dir.
 2. Ters çevrilmiş eğri $\boldsymbol{\beta}(s) = \boldsymbol{\alpha}(-s)$ için $\boldsymbol{\beta}' = -\boldsymbol{\alpha}'$ ve $\boldsymbol{\beta}'' = \boldsymbol{\alpha}''$ olur, bu yüzden jeodezik eğriliği $\boldsymbol{\beta}'' \cdot (\mathbf{N} \times \boldsymbol{\beta}')$ ifadesi $-\tan v_0$'dır. Güney kalotu onun solunda kalır ve alanı $2\pi(1 + \sin v_0)$'dır. Toplam $-2\pi\sin v_0 + 2\pi(1 + \sin v_0) = 2\pi$'dir.
-3. Güney kutbundan alınan stereografik harita (@prop:rsf-stereographic); bu haritada kalot orijin etrafında bir dairedir. Güney kalotu için kuzey kutbundan alınan harita kullanılır.
+3. Güney kutbundan alınan stereografik harita (@prop:rsf-stereographic); bu haritada kalot orijin etrafında bir disktir. Güney kalotu için kuzey kutbundan alınan harita kullanılır.
 :::
 
 ::: solution exr:lgb-paris
@@ -98,7 +98,7 @@ O zaman $\pi - A \approx 2.87765$ olur, bu da $164.88^\circ$'dir.
 :::
 
 ::: solution exr:lgb-annulus
-İpucu. 1. @exr:lgb-latitude-region gereğince $\oint \kappa_g\,ds$, alt çemberde $2\pi\sin v_1$, üst çemberde $-2\pi\sin v_2$'dir. Bölgenin alanı $2\pi(\sin v_2 - \sin v_1)$'dir. Toplam $0$'dır. 2. Her kesim her yönde bir kez dolaşılır, bu yüzden kesimler boyunca $\kappa_g$ integralleri birbirini götürür. Kesimlerin dört ucunun her birinde $R_1$ ve $R_2$'nin iç açıları toplamda $\pi$ eder, bu yüzden dış açıları toplamda $2\pi - \pi = \pi$ eder. İki teoremi toplamak $4\pi = \oint_{\partial Z} \kappa_g\,ds + \iint_Z K\,dA + 4\pi$ verir. Bölüm 10 bunu, daire için teoremle birlikte Euler karakteristiğini içeren tek bir formülde toplar.
+İpucu. 1. @exr:lgb-latitude-region gereğince $\oint \kappa_g\,ds$, alt çemberde $2\pi\sin v_1$, üst çemberde $-2\pi\sin v_2$'dir. Kuşağın alanı $2\pi(\sin v_2 - \sin v_1)$'dir. Toplam $0$'dır. 2. Her kesim her yönde bir kez dolaşılır, bu yüzden kesimler boyunca $\kappa_g$ integralleri birbirini götürür. Kesimlerin dört ucunun her birinde $R_1$ ve $R_2$'nin iç açıları toplamda $\pi$ eder, bu yüzden dış açıları toplamda $2\pi - \pi = \pi$ eder. İki teoremi toplamak $4\pi = \oint_{\partial Z} \kappa_g\,ds + \iint_Z K\,dA + 4\pi$ verir. Bölüm 10 bunu, disk için teoremle birlikte Euler karakteristiğini içeren tek bir formülde toplar.
 :::
 
 ::: solution exr:lgb-holonomy-per-area
@@ -106,11 +106,11 @@ O zaman $\pi - A \approx 2.87765$ olur, bu da $164.88^\circ$'dir.
 :::
 
 ::: solution exr:lgb-gauss1827
-Kaynak: [@gauss1827] içindeki 20. ve 26. ile 29. maddeler. 1. @thm:gcv-area-ratio gereğince küçük bir bölgenin $\mathbf{N}$ altındaki görüntüsünün işaretli alanı, bölgenin alanının yaklaşık $K$ katıdır ve ince bir bölüntü üzerinde toplamak $\iint K\,dA$ verir. 2. $n = 3$ için @thm:lgb-angle-sum, açı toplamı eksi $\pi$ değerinin $\iint_T K\,dA$ olduğunu söyler; en kısa çizgiler jeodezik olduğundan bu, Gauss'un ifadesidir. 3. Kürede fazlalık, alanın $r^2$'ye oranıdır ve kenarları yaklaşık $\ell$ olan bir üçgenin alanı $\ell^2$ mertebesindedir. Kenarları $100$ km olan bir eşkenar üçgenin alanı $\frac{\sqrt3}{4}\,100^2 \approx 4330$ km$^2$'dir, bu yüzden fazlalık $4330/6371^2 \approx 1.067 \cdot 10^{-4}$, yaklaşık $22''$'dir.
+Kaynak: [@gauss1827] içindeki 20. madde ve 26-29. maddeler. 1. @thm:gcv-area-ratio gereğince küçük bir bölgenin $\mathbf{N}$ altındaki görüntüsünün işaretli alanı, bölgenin alanının yaklaşık $K$ katıdır ve ince bir bölüntü üzerinde toplamak $\iint K\,dA$ verir. 2. $n = 3$ için @thm:lgb-angle-sum, açı toplamı eksi $\pi$ değerinin $\iint_T K\,dA$ olduğunu söyler; en kısa çizgiler jeodezik olduğundan bu, Gauss'un ifadesidir. 3. Kürede fazlalık, alanın $r^2$'ye oranıdır ve kenarları yaklaşık $\ell$ olan bir üçgenin alanı $\ell^2$ mertebesindedir. Kenarları $100$ km olan bir eşkenar üçgenin alanı $\frac{\sqrt3}{4}\,100^2 \approx 4330$ km$^2$'dir, bu yüzden fazlalık $4330/6371^2 \approx 1.067 \cdot 10^{-4}$, yaklaşık $22''$'dir.
 :::
 
 ::: solution exr:lgb-bonnet1848
-Kaynak: [@bonnet1848]. 1. Bir dairenin geometrisine ve pürüzsüz bir sınıra sahip bir parça, köşesiz basit bir bölgedir ve integral eğrilik $\iint K\,dA$'dır. 2. $\theta$ dış açılı bir köşede, köşeyi teğetin $\theta$ kadar döndüğü küçük bir yayla değiştirin. Yay, $\oint \kappa_g\,ds$ değerine yaklaşık $\theta$ ekler ve alandaki değişim $0$'a yakınsar. Limitte Bonnet'nin formülü köşeli @eq:lgb-gauss-bonnet olur ve bir jeodezik üçgen için @thm:lgb-angle-sum verir. 3. @exr:lgb-annulus alıştırmasındaki kuşak için toplam $2\pi$ değil, $0$'dır.
+Kaynak: [@bonnet1848]. 1. Bir diskin geometrisine ve pürüzsüz bir sınıra sahip bir parça, köşesiz basit bir bölgedir ve integral eğrilik $\iint K\,dA$'dır. 2. $\theta$ dış açılı bir köşede, köşeyi teğetin $\theta$ kadar döndüğü küçük bir yayla değiştirin. Yay, $\oint \kappa_g\,ds$ değerine yaklaşık $\theta$ ekler ve alandaki değişim $0$'a yakınsar. Limitte Bonnet'nin formülü köşeli @eq:lgb-gauss-bonnet olur ve bir jeodezik üçgen için @thm:lgb-angle-sum verir. 3. @exr:lgb-annulus alıştırmasındaki kuşak için toplam $2\pi$ değil, $0$'dır.
 :::
 
 ::: solution exr:lgb-foucault1851

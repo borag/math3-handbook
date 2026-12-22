@@ -62,7 +62,7 @@ Regüler bir yüzeyin her noktası, izotermal koordinatlara sahip bir parametriz
 
 Teoremi genel durumda ispatlamıyoruz. Teorem, Beltrami denklemi adı verilen bir kısmi diferansiyel denklemin çözülmesini gerektirir ve ispat bu kitabın ötesinde analiz kullanır. Bölüm 11 teoremi, çözümün açık olduğu minimal yüzeyler için ispatlar. Gauss, 1822'de analitik yüzeyler için izotermal koordinatları karmaşık sayılarla buldu (@exr:ffm-gauss1825).
 
-Teoremin dönüşümler için bir sonucu vardır. $\mathbf{p} \in S$ ve $\bar{\mathbf{p}} \in \bar S$ olsun ve aynı daire üzerinde $\mathbf{x}$ ile $\bar{\mathbf{x}}$ izotermal haritaları bulunsun. O zaman $\bar{\mathbf{x}} \circ \mathbf{x}^{-1}$ konformdur. Bu, @thm:ffm-conformal-criterion ile $\mu^2 = \bar E / E$ alınarak görülür. Yani herhangi iki regüler yüzey birbirine yerel olarak konformdur. Uzunluklarda durum tersinedir: Bölüm 7, bir yerel izometrinin korumak zorunda olduğu bir sayı bulur. Bu sayı Gauss eğriliğidir.
+Teoremin dönüşümler için bir sonucu vardır. $\mathbf{p} \in S$ ve $\bar{\mathbf{p}} \in \bar S$ olsun ve aynı disk üzerinde $\mathbf{x}$ ile $\bar{\mathbf{x}}$ izotermal haritaları bulunsun. O zaman $\bar{\mathbf{x}} \circ \mathbf{x}^{-1}$ konformdur. Bu, @thm:ffm-conformal-criterion ile $\mu^2 = \bar E / E$ alınarak görülür. Yani herhangi iki regüler yüzey birbirine yerel olarak konformdur. Uzunluklarda durum tersinedir: Bölüm 7, bir yerel izometrinin korumak zorunda olduğu bir sayı bulur. Bu sayı Gauss eğriliğidir.
 
 ::: check chk:ffm-maps
 1. Düzlemin $(u, v) \mapsto (2u, v)$ dönüşümünün tekil değerleri nelerdir? Tissot göstergesini çizin.

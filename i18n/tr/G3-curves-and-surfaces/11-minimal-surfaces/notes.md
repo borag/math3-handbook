@@ -16,7 +16,7 @@ Osserman'ın 1964 tarihli makalesi, tam minimal yüzeylerin global teorisini ba�
 
 ## Buradan nereye
 
-Varyasyon hesabı cildi, alanın ikinci varyasyonunu hesaplar ve kararlı minimal yüzeyleri inceler. İki halka arasındaki katenoit bunların ilk örneğidir. Aynı cilt Plateau probleminin varlık kısmını da ispatlar. Karmaşık analiz cildi, Weierstrass-Enneper formüllerini holomorf ve meromorf verilerle verir. Bu verilerde $g$ kutuplara sahip olabilir ve yüzeyler kulplara ve uçlara sahip olabilir. Geometrik akışlar cildi, bir yüzeyi normali boyunca $H$ hızıyla hareket ettiren ortalama eğrilik akışını inceler. @eq:msf-first-variation gereğince bu akış alanı olabildiğince hızlı azaltır ve minimal yüzeyler onun durağan noktalarıdır. Daha yüksek boyutlarda, Riemann manifoldlarının minimal altmanifoldları hacmin kritik noktalarıdır ve pozitif kütle teoreminin ve Willmore sanısının ispatlarında yer alırlar.
+Varyasyonlar hesabı cildi, alanın ikinci varyasyonunu hesaplar ve kararlı minimal yüzeyleri inceler. İki halka arasındaki katenoit bunların ilk örneğidir. Aynı cilt Plateau probleminin varlık kısmını da ispatlar. Karmaşık analiz cildi, Weierstrass-Enneper formüllerini holomorf ve meromorf verilerle verir. Bu verilerde $g$ kutuplara sahip olabilir ve yüzeyler kulplara ve uçlara sahip olabilir. Geometrik akışlar cildi, bir yüzeyi normali boyunca $H$ hızıyla hareket ettiren ortalama eğrilik akışını inceler. @eq:msf-first-variation gereğince bu akış alanı olabildiğince hızlı azaltır ve minimal yüzeyler onun durağan noktalarıdır. Daha yüksek boyutlarda, Riemann manifoldlarının minimal altmanifoldları hacmin kritik noktalarıdır ve pozitif kütle teoreminin ve Willmore sanısının ispatlarında yer alırlar.
 
 ## Başka kitaplar
 

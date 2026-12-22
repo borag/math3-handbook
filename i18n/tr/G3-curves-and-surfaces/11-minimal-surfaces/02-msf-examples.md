@@ -14,7 +14,7 @@ Bir düzlemde $N$ sabittir, dolayısıyla her noktada $dN_p = 0$ ve $H = 0$ olur
 
 ## Katenoit
 
-$a > 0$ olmak üzere $r = a\cosh(z/a)$ zincir eğrisinin $z$ ekseni etrafında döndürülmesiyle oluşan dönel yüzeye **katenoit** (catenoid) denir. @ex:ffm-catenoid örneğinde $a = 1$ alınır ve izotermal harita $\mathbf{c}(u, v) = (\cosh v\cos u, \cosh v\sin u, v)$ verilir. Katenoidin minimal olduğunu ve bu türden başka yüzey olmadığını görmek için, profili $r = \rho(z)$ grafiği olan bir dönel yüzey için $H$ değerini hesaplarız:
+$a > 0$ olmak üzere $r = a\cosh(z/a)$ zincir eğrisinin $z$ ekseni etrafında döndürülmesiyle oluşan dönel yüzeye **katenoit** (catenoid) denir. @ex:ffm-catenoid örneğinde $a = 1$ alınır ve izotermal harita $\mathbf{c}(u, v) = (\cosh v\cos u, \cosh v\sin u, v)$ verilir. Katenoidin minimal olduğunu ve bu türden başka hiçbir yüzeyin minimal olmadığını görmek için, profili $r = \rho(z)$ grafiği olan bir dönel yüzey için $H$ değerini hesaplarız:
 $$ \mathbf{x}(u, z) = \big( \rho(z)\cos u, \ \rho(z)\sin u, \ z \big) , \qquad \rho > 0 . $$ {#eq:msf-revolution}
 
 ::: lemma lem:msf-revolution-mean (Dönel yüzeyin ortalama eğriliği)
@@ -49,7 +49,7 @@ Profil, $I$ açık aralığındaki $s$ için $r > 0$ olan birim hızlı bir $(r(
 
 **Adım 2: $J$, $I$ içinde kapalıdır.** $\beta \in I$, $J$'nin bir aralığının ucu olsun. Aralıkta Adım 1 gereğince $\lvert z' \rvert = a/r$ olur ve $r$, $\beta$ yakınında sınırlıdır. Süreklilikten $\lvert z'(\beta) \rvert = a/r(\beta) > 0$ bulunur ve $\beta \in J$ olur. Bu, açık $J$ kümesinin bir aralığının ucu için imkânsızdır.
 
-**Adım 3.** $I$ aralığı bağlantılıdır, dolayısıyla $J = I$ ya da $J = \emptyset$ olur. $J = \emptyset$ ise $z$ sabittir ve yüzey eksene dik bir düzlemin parçasıdır. $J = I$ ise $z$, $I$ üzerinde monotondur, profil bir aralık üzerinde tek bir grafiktir ve tek bir $z_0$ noktasında Adım 1, bunun tek bir zincir eğrisi olduğunu gösterir.
+**Adım 3.** $I$ aralığı bağlantılıdır, dolayısıyla $J = I$ ya da $J = \emptyset$ olur. $J = \emptyset$ ise $z$ sabittir ve yüzey eksene dik bir düzlemin parçasıdır. $J = I$ ise $z$, $I$ üzerinde monotondur, profil bir aralık üzerinde tek bir grafiktir ve bir $z_0$ noktasında uygulanan Adım 1, bunun tek bir zincir eğrisi olduğunu gösterir.
 :::
 
 ::: lean thm:msf-catenoid
@@ -60,7 +60,7 @@ Profil, $I$ açık aralığındaki $s$ için $r > 0$ olan birim hızlı bir $(r(
 Yatay bir doğrunun $z$ ekseni etrafında sabit hızla dönerken sabit hızla yükselmesiyle taradığı yüzeye **helikoit** (helicoid) denir. @ex:rsf-ruled örneğinde helikoit, $c \ne 0$ olmak üzere $(v\cos u, v\sin u, cu)$ regle yüzeyidir ve @eq:ffm-family, $c = 1$ durumunu $\mathbf{h}(u, v) = (\sinh v\sin u, -\sinh v\cos u, u)$ izotermal haritasında kullanır. Helikoit minimaldir: @exr:msf-helicoid regle haritada $H = 0$ hesaplar, @sec:msf-isothermal ise ikinci bir ispat verir. İki dönüşü @fig:msf-helicoid içindeki resimdedir.
 
 ::: figure fig:msf-helicoid {fig=g3-msf-helicoid width=0.55}
-$0 \le u \le 4\pi$ ve $\lvert v \rvert \le 1.2$ için $(v\cos u, v\sin u, u/4)$ helikoidi, ana doğruları ve iki helisiyle. Her doğru eksenle dik açıyla kesişir.
+$0 \le u \le 4\pi$ ve $\lvert v \rvert \le 1.2$ için $(v\cos u, v\sin u, u/4)$ helikoidi, ana doğruları ve iki helisiyle. Her ana doğru eksenle dik açıyla kesişir.
 :::
 
 Helikoit bir [[ruled-surface|regle yüzey]]dir ve düzlemin dışındaki tek regle minimal yüzeydir.
@@ -104,7 +104,7 @@ bu, @eq:rsf-enneper eşitliğindeki dönüşümdür.
 
 Türevleri $\mathbf{x}_u = (1 - u^2 + v^2, \ 2uv, \ 2u)$ ve $\mathbf{x}_v = (2uv, \ 1 - v^2 + u^2, \ -2v)$ olur. Kısa bir hesap $E = G = (1 + u^2 + v^2)^2$ ve $F = 0$ verir, yani harita izotermaldir. İkinci türevler şunlardır:
 $$ \mathbf{x}_{uu} = (-2u, \ 2v, \ 2) , \qquad \mathbf{x}_{vv} = (2u, \ -2v, \ -2) = -\mathbf{x}_{uu} . $$
-Böylece $g = -e$ ve @eq:msf-mean gereğince $H = (e + g)/(2E) = 0$ bulunur. Enneper yüzeyi minimaldir ama @def:rsf-regular-surface anlamında regüler bir yüzey değildir. Dönüşüm $u^2 + v^2 < 3$ dairesinde birebirdir ve bu dairenin dışında kendini keser. Birebir olan bir parça ve daha büyük bir parça @fig:msf-enneper içindeki resimdedir.
+Böylece $g = -e$ ve @eq:msf-mean gereğince $H = (e + g)/(2E) = 0$ bulunur. Enneper yüzeyi minimaldir ama @def:rsf-regular-surface anlamında regüler bir yüzey değildir. Dönüşüm $u^2 + v^2 < 3$ diskinde birebirdir ve bu diskin dışında kendini keser. Birebir olan bir parça ve daha büyük bir parça @fig:msf-enneper içindeki resimdedir.
 
 ::: figure fig:msf-enneper {fig=g3-msf-enneper width=1.0}
 Solda: birebir olan $u^2 + v^2 \le 1.5^2$ için Enneper yüzeyi. Sağda: $u^2 + v^2 \le 2.4^2$ parçası. Burada yüzey, iki siyah eğri boyunca kendinden geçer.
@@ -112,6 +112,6 @@ Solda: birebir olan $u^2 + v^2 \le 1.5^2$ için Enneper yüzeyi. Sağda: $u^2 + 
 
 ::: check chk:msf-examples
 1. $x^2 + y^2 = 1$ silindiri neden minimal değildir? Onun $H$ değerini bulun.
-2. $r = a\cosh(z/a)$ katenoidi hangi $a$ için $r = 2$, $z = 0$ çemberinden geçer? $r = 2$, $z = 1$ çemberinden geçer?
+2. $r = a\cosh(z/a)$ katenoidi hangi $a$ için $r = 2$, $z = 0$ çemberinden geçer? Peki $r = 2$, $z = 1$ çemberinden?
 3. @eq:msf-scherk Scherk fonksiyonu için $h(x, y) + h(y, x)$ değerini bulun.
 :::

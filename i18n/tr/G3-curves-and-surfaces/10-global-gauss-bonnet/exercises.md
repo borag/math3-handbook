@@ -70,11 +70,11 @@ Dışbükey bir $P$ çokyüzlüsü için Descartes teoremini (@thm:ggb-descartes
 :::
 
 ::: exercise exr:ggb-refinement {level=3}
-$\mathcal{T}$, $V$ köşeli, $E$ ayrıtlı ve $F$ üçgenli bir regüler bölgenin üçgenlemesi olsun.
+$\mathcal{T}$, bir regüler bölgenin $V$ köşeli, $E$ ayrıtlı ve $F$ üçgenli bir üçgenlemesi olsun.
 
-1. $\mathcal{T}$'nin barisentrik altbölümü her ayrıtın ve her üçgenin içine bir köşe ekler ve her üçgeni altıya böler. $V'$, $E'$ ve $F'$ değerlerini bulun ve $\chi$'nin değişmediğini gösterin.
-2. Orta nokta altbölümü her ayrıtın içine bir köşe ekler ve kenarları üzerindeki yeni köşeleri birleştirerek her üçgeni dörde böler. Aynısını yapın.
-3. Barisentrik altbölümün @thm:ggb-refinement teoremindeki hareketlerin bir sonucu olduğunu gösterin. Orta nokta altbölümü de böyle bir sonuç müdür?
+1. $\mathcal{T}$'nin barisentrik altbölüntüsü her ayrıtın ve her üçgenin içine bir köşe ekler ve her üçgeni altıya böler. $V'$, $E'$ ve $F'$ değerlerini bulun ve $\chi$'nin değişmediğini gösterin.
+2. Orta nokta altbölüntüsü her ayrıtın içine bir köşe ekler ve kenarları üzerindeki yeni köşeleri birleştirerek her üçgeni dörde böler. Aynısını yapın.
+3. Barisentrik altbölüntünün @thm:ggb-refinement teoremindeki hareketlerin bir sonucu olduğunu gösterin. Orta nokta altbölüntüsü de böyle bir sonuç müdür?
 :::
 
 ::: exercise exr:ggb-closed-geodesics-sharp {level=3}
@@ -102,11 +102,11 @@ Düzlemi karmaşık sayılarla, $z = x + iy$, bir alanı da karmaşık bir fonks
 :::
 
 ::: exercise exr:ggb-bonnet1848 {level=4 source=bonnet1848}
-Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde [@bonnet1848] Gauss'un jeodezik üçgenler üzerindeki teoremini, bir yüzey üzerindeki herhangi bir kapalı eğriyle sınırlanan bir bölgeye genişletir. Sınırın jeodezik eğriliğini, yani eğrinin teğet düzlemde görülen eğriliğini kullanır. Bu eğriliğin sınır boyunca integrali ile bölgenin integral eğriliğinin toplamının, daire tipindeki bir bölge için $2\pi$ olduğunu bulur.
+Bonnet, yüzeylerin genel teorisi üzerine 1848 tarihli makalesinde [@bonnet1848] Gauss'un jeodezik üçgenler üzerindeki teoremini, bir yüzey üzerindeki herhangi bir kapalı eğriyle sınırlanan bir bölgeye genişletir. Sınırın jeodezik eğriliğini, yani eğrinin teğet düzlemde görülen eğriliğini kullanır. Bu eğriliğin sınır boyunca integrali ile bölgenin integral eğriliğinin toplamının, disk tipindeki bir bölge için $2\pi$ olduğunu bulur.
 
 1. Bonnet'nin ifadesini @thm:lgb-gauss-bonnet teoremindeki gösterimle yazın. Köşelerin bu ifadedeki rolü nedir?
 2. Bundan Gauss'un, bir jeodezik üçgenin açılarının toplamının $\pi$ artı integral eğrilik olduğunu söyleyen teoremini çıkarın.
-3. Bonnet daire tipindeki bölgeleri ele alır. İki kapalı eğri arasındaki bir şerit için ve kompakt bir yüzey için hangi terim eklenmelidir? @thm:ggb-gauss-bonnet-region ile karşılaştırın.
+3. Bonnet disk tipindeki bölgeleri ele alır. İki kapalı eğri arasındaki bir şerit için ve kompakt bir yüzey için hangi terim eklenmelidir? @thm:ggb-gauss-bonnet-region ile karşılaştırın.
 :::
 
 ::: exercise exr:ggb-poincare1885 {level=4 source=poincare1885}
@@ -122,7 +122,7 @@ Hopf, “Vektorfelder in n-dimensionalen Mannigfaltigkeiten” adlı makalesinde
 
 1. $\mathbb{R}^4$ içindeki $x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1$ küresi üzerinde $\mathbf{w}(\mathbf{x}) = (-x_2, x_1, -x_4, x_3)$ alanının teğet olduğunu ve sıfırı olmadığını gösterin. Hopf teoremi bu kürenin Euler karakteristiği hakkında ne söyler?
 2. $x_1^2 + x_2^2 = 1$ çemberi üzerinde sıfırı olmayan bir alan bulun ve aynı fikrin $S^2$ üzerinde neden başarısız olduğunu açıklayın.
-3. $n$ boyutlu kürenin Euler karakteristiğinin $1 + (-1)^n$ olduğunu bilerek, tüylü top teoreminin çift boyutlu kürelerde neden geçerli, tek boyutlu kürelerde neden geçersiz olduğunu açıklayın.
+3. $n$ boyutlu kürenin Euler karakteristiğinin $1 + (-1)^n$ olduğunu bilerek, tüylü top teoreminin boyutu çift sayı olan kürelerde neden geçerli, boyutu tek sayı olan kürelerde neden geçersiz olduğunu açıklayın.
 :::
 
 ::: exercise exr:ggb-rado1925 {level=4 source=rado1925}

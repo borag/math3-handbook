@@ -62,7 +62,7 @@ $S$, $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$ elipsoidi olsun. $\mathbf{p} \mapsto \mat
 :::
 
 ::: example ex:ggb-torus-check (Simit)
-Dönel simit için @sec:ggb-triangulations kısmındaki ızgara için $\chi = 0$'dır, bu yüzden $\iint K\,dA = 0$ olur. Bu, Bölüm 6'nın $\int_0^{2\pi} \cos v\,dv = 0$ integralinden bulduğu @prop:gcv-torus-total önermesidir. Simidin $K > 0$ olan dış yarısının ve $K < 0$ olan iç yarısının toplam eğrilikleri $4\pi$ ve $-4\pi$'dir.
+Dönel simitte @sec:ggb-triangulations kısmındaki ızgara için $\chi = 0$'dır, bu yüzden $\iint K\,dA = 0$ olur. Bu, Bölüm 6'nın $\int_0^{2\pi} \cos v\,dv = 0$ integralinden bulduğu @prop:gcv-torus-total önermesidir. Simidin $K > 0$ olan dış yarısının ve $K < 0$ olan iç yarısının toplam eğrilikleri $4\pi$ ve $-4\pi$'dir.
 :::
 
 ::: example ex:ggb-region-worked (Çözümlü örnek: bir şerit ve bir kalot)

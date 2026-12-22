@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yüzey, her noktanın yakınında teğet düzlemi üzerinde bir grafiktir (@prop:rsf-local-graph). Bu yüzden bir grafik için olan formüller, bir noktanın yakınındaki bütün yüzeyleri tanımlar ve yüksekliğin bir kritik noktasında kısa bir biçim alır.
+Bir yüzey, her noktanın yakınında teğet düzlemi üzerinde bir grafiktir (@prop:rsf-local-graph). Bu yüzden bir grafiğin formülleri, her yüzeyi bir noktanın yakınında betimler ve yüksekliğin bir kritik noktasında kısa bir biçim alır.
 
 ## Bir grafiğin eğrilikleri
 
@@ -54,7 +54,7 @@ $K(\mathbf{p}) < 0$ ise özdeğerlerin işaretleri zıttır ve Hesse matrisi bel
 
 Teorem $K(\mathbf{p}) = 0$ iken hiçbir şey söylemez ve bütün durumlar ortaya çıkar. $z = x^4 + y^4$ yüzeyinin orijinde düzlemsel noktası vardır ve yüzey teğet düzleminin üstünde kalır. $z = y^2 + x^3$ yüzeyinin orada parabolik noktası vardır ve $x$ ekseni üzerinde iki işareti de alır. @fig:gmap-monkey içindeki $z = x^3 - 3xy^2$ maymun eyerinin düzlemsel bir noktası vardır ve altı sektörde iki işareti de alır. @fig:gcv-three-shapes içindeki silindir tek bir tarafta kalır ve teğet düzlemine bütün bir doğru boyunca değer.
 
-$K > 0$ olan bir $S$ noktası eliptiktir ve onun yakınında $S$ bir kalot gibi görünür. Yani her noktasında $K > 0$ olan bir yüzey, küre gibi her noktada aynı yöne bükülür. Her noktasında $K < 0$ olan bir yüzey, her noktada bir eyerdir. Hiç kalot içermez, bu yüzden hiçbir noktada bir düzleme tek taraftan değemez.
+$S$'nin $K > 0$ olan bir noktası eliptiktir ve onun yakınında $S$ bir kalot gibi görünür. Yani her noktasında $K > 0$ olan bir yüzey, küre gibi her noktada aynı yöne bükülür. Her noktasında $K < 0$ olan bir yüzey, her noktada bir eyerdir. Hiç kalot içermez, bu yüzden hiçbir noktada bir düzleme tek taraftan değemez.
 
 ::: check chk:gcv-graphs
 1. $z = x^2 + xy + 2y^2$ grafiğinin orijindeki $K$ ve $H$ değerlerini bulun ve orijinin yakınında teğet düzleminin hangi tarafında kaldığına karar verin.

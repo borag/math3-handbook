@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-N2, yay uzunluğuyla verilen bir eğri için Frenet çatısını, eğriliği ve burulmayı tanımladı (@def:frenet-frame ve @def:torsion). Çoğu eğri yay uzunluğuyla verilmez. Helis bir istisnadır. Burgulu kübik $(t, t^2, t^3)$ için bile yay uzunluğu, kapalı bir biçimi olmayan bir integraldir. Bu yüzden eğrinin geldiği parametrede çalışan formüllere ihtiyacımız var. N2 herhangi bir parametrede eğriliği buldu (@prop:curvature-plane-formula) ve burulmayı bir alıştırmaya bıraktı. Bu kısım iki formülü çatıyla birlikte ispatlar.
+N2, yay uzunluğuyla verilen bir eğri için Frenet çatısını, eğriliği ve burulmayı tanımladı (@def:frenet-frame ve @def:torsion). Çoğu eğri yay uzunluğuyla verilmez. Helis bir istisnadır. Burulmuş kübik $(t, t^2, t^3)$ için bile yay uzunluğu, kapalı bir biçimi olmayan bir integraldir. Bu yüzden eğrinin geldiği parametrede çalışan formüllere ihtiyacımız var. N2 herhangi bir parametrede eğriliği buldu (@prop:curvature-plane-formula) ve burulmayı bir alıştırmaya bıraktı. Bu kısım iki formülü çatıyla birlikte ispatlar.
 
 ## Kurulum
 
@@ -26,7 +26,7 @@ $$ \kappa = \frac{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVer
 ::: proof
 $\boldsymbol{\gamma}' = v\mathbf{T}$ olduğundan, çarpım kuralı ve @eq:scv-frenet-t şunu verir:
 $$ \boldsymbol{\gamma}'' = v'\mathbf{T} + v\mathbf{T}' = v'\mathbf{T} + v^2\kappa\mathbf{N} . $$
-Böylece $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = vv'\,\mathbf{T} \times \mathbf{T} + v^3\kappa\,\mathbf{T} \times \mathbf{N} = v^3\kappa\mathbf{B}$ olur, çünkü $\mathbf{T} \times \mathbf{T} = \mathbf{0}$. Bu vektör ancak ve ancak $\kappa = 0$ ise $\mathbf{0}$'dır. Aksi halde uzunluğu $v^3\kappa$, yönü $\mathbf{B}$'dir. Bu, $\kappa$'yı, $\mathbf{B}$'yi ve $\mathbf{N} = \mathbf{B} \times \mathbf{T}$'yi verir, çünkü $\mathbf{T}, \mathbf{N}, \mathbf{B}$ pozitif yönlü bir ortonormal tabandır. Bir kez daha türev alır ve yine @eq:scv-frenet-t eşitliğini kullanırız:
+Böylece $\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = vv'\,\mathbf{T} \times \mathbf{T} + v^3\kappa\,\mathbf{T} \times \mathbf{N} = v^3\kappa\mathbf{B}$ olur, çünkü $\mathbf{T} \times \mathbf{T} = \mathbf{0}$. Bu vektör ancak ve ancak $\kappa = 0$ ise $\mathbf{0}$'dır. Aksi hâlde uzunluğu $v^3\kappa$, yönü $\mathbf{B}$'dir. Bu, $\kappa$'yı, $\mathbf{B}$'yi ve $\mathbf{N} = \mathbf{B} \times \mathbf{T}$'yi verir, çünkü $\mathbf{T}, \mathbf{N}, \mathbf{B}$ pozitif yönlü bir ortonormal tabandır. Bir kez daha türev alır ve yine @eq:scv-frenet-t eşitliğini kullanırız:
 $$ \boldsymbol{\gamma}''' = (v'' - v^3\kappa^2)\mathbf{T} + \big(v v'\kappa + (v^2\kappa)'\big)\mathbf{N} + v^3\kappa\tau\,\mathbf{B} . $$
 Sütunları $\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}'''$ olan determinant, $(\boldsymbol{\gamma}' \times \boldsymbol{\gamma}'') \cdot \boldsymbol{\gamma}'''$ karma çarpımıdır (@prop:triple-product). $\boldsymbol{\gamma}'''$'nün yalnızca $\mathbf{B}$ bileşeni katkı verir ve çarpım $v^3\kappa \cdot v^3\kappa\tau = v^6\kappa^2\tau$ olur. $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = v^6\kappa^2$ ile bölmek $\tau$'yu verir.
 :::
@@ -38,7 +38,7 @@ Sütunları $\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}'''
 
 ## Örnekler
 
-::: example ex:scv-twisted-cubic (Burgulu kübik)
+::: example ex:scv-twisted-cubic (Burulmuş kübik)
 $\boldsymbol{\gamma}(t) = (t, t^2, t^3)$ için şunlar bulunur:
 $$ \boldsymbol{\gamma}' = (1, 2t, 3t^2) , \qquad \boldsymbol{\gamma}'' = (0, 2, 6t) , \qquad \boldsymbol{\gamma}''' = (0, 0, 6) , \qquad \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' = (6t^2, -6t, 2) . $$
 Böylece $\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert^2 = 4(9t^4 + 9t^2 + 1)$ ve $\det(\boldsymbol{\gamma}', \boldsymbol{\gamma}'', \boldsymbol{\gamma}''') = 12$ olur. @thm:scv-any-parameter gereğince şunlar elde edilir:

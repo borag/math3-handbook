@@ -128,7 +128,7 @@ Yarı eksenleri $a = 3$, $b = 2$, $c = 1$ olan elipsoit için `examples/G3/surfa
 
 1. $k_1 k_2$ değerini, bütün ızgara noktalarında $K = 1/\big(a^2b^2c^2\,(x^2/a^4 + y^2/b^4 + z^2/c^4)^2\big)$ ile karşılaştırın. Bu formülü Bölüm 6 ispatlar.
 2. $k_1 - k_2$ değerinin en küçük olduğu ızgara noktasını bulun ve onu @exr:gmap-ellipsoid-umbilics içindeki göbek noktalarıyla karşılaştırın.
-3. Izgarada $k_2$'nin en küçük ve $k_1$'in en büyük değerini bulun. Sınırları, eksenlerin uçlarındaki normal kesitlerle açıklayın.
+3. Izgarada $k_2$'nin en küçük ve $k_1$'in en büyük değerini bulun. Bu limit değerleri, eksenlerin uçlarındaki normal kesitlerle açıklayın.
 :::
 
 ::: exercise exr:gmap-lean {level=2 lean=true}

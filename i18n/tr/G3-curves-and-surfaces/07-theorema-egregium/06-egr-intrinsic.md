@@ -59,7 +59,7 @@ Bölüm 12 bu soyut yüzeye hiperbolik düzlem der ve oradaki Hilbert teoremi, u
 :::
 
 ::: example ex:egr-flat-torus (Düz simit)
-$U = \mathbb{R}^2$ alın, $E = G = 1$ ve $F = 0$ olsun. Koordinatları tam sayı koordinatlı bir vektörle farklı olan iki noktanın aynı nokta olduğunu kabul edin. Metrik bu kaymalar altında değişmez, bu yüzden uzunluklar, açılar, alanlar ve $K$ bölüm uzayında, yani karşılıklı kenarları yapıştırılmış birim karede anlamlıdır. $E$, $F$, $G$ sabit olduğundan bütün Christoffel sembolleri $0$ ve $K = 0$ olur. Bölüm uzayı kompakttır. @cor:gcv-no-compact-nonpositive gereğince, hiçbir kompakt regüler yüzeyin her noktasında $K \le 0$ olamaz. Yani metrik olabilecek en yalın metrik olduğu hâlde, uzayda hiçbir regüler yüzey düz simide izometrik değildir. @eq:gmap-torus içindeki dönel simit aynı uzaydır ama başka bir metrikle: dışta $K > 0$, içte $K < 0$ değerine sahiptir.
+$U = \mathbb{R}^2$ alın, $E = G = 1$ ve $F = 0$ olsun. Koordinatları tam sayı koordinatlı bir vektörle farklı olan iki noktanın aynı nokta olduğunu kabul edin. Metrik bu kaydırmalar altında değişmez, bu yüzden uzunluklar, açılar, alanlar ve $K$ bölüm uzayında, yani karşılıklı kenarları yapıştırılmış birim karede anlamlıdır. $E$, $F$, $G$ sabit olduğundan bütün Christoffel sembolleri $0$ ve $K = 0$ olur. Bölüm uzayı kompakttır. @cor:gcv-no-compact-nonpositive gereğince, hiçbir kompakt regüler yüzeyin her noktasında $K \le 0$ olamaz. Yani metrik olabilecek en yalın metrik olduğu hâlde, uzayda hiçbir regüler yüzey düz simide izometrik değildir. @eq:gmap-torus içindeki dönel simit aynı uzaydır ama başka bir metrikle: dışta $K > 0$, içte $K < 0$ değerine sahiptir.
 :::
 
 ::: example ex:egr-cone-metric (İki bakımdan düz olan bir metrik)

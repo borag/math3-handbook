@@ -48,7 +48,7 @@ $C^2$ sınıfından ve $L$ uzunluğunda kapalı regüler bir $\boldsymbol{\beta}
 ::: lean def:gpc-total-curvature
 :::
 
-Bir düzlem eğrisi için $\kappa = \lvert \kappa_s \rvert$ olur ve toplam eğrilik, her dönüşün pozitif sayıldığı teğetin toplam dönmesidir.
+Bir düzlem eğrisi için $\kappa = \lvert \kappa_s \rvert$ olur ve toplam eğrilik, teğetin, her dönüşün pozitif sayıldığı toplam dönmesidir.
 
 ::: corollary cor:gpc-plane-total (Düzlem eğrilerinin toplam eğriliği)
 Dönme indeksi $n$ olan, $C^2$ sınıfından kapalı regüler bir düzlem eğrisinin toplam eğriliği en az $2\pi\lvert n \rvert$'dir. Basit kapalı bir eğrinin toplam eğriliği en az $2\pi$'dir ve eşitlik ancak ve ancak eğri dışbükey ise sağlanır.

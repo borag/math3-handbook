@@ -35,7 +35,7 @@ Bir $S$ regüler yüzeyi ancak ve ancak, iki harita arasındaki her parametre de
 ::: proof
 Atlasın bu özelliğe sahip olduğunu varsayalım. $\mathbf{x}(U)$ üzerinde $\mathbf{N} = \mathbf{N}_{\mathbf{x}}$ olsun. $\mathbf{p}$ aynı zamanda $\mathbf{y}(V)$ içindeyse, @eq:rsf-change-normal, $\det(D\mathbf{h}) > 0$ olmak üzere $\mathbf{y}_{\bar u} \times \mathbf{y}_{\bar v} = \det(D\mathbf{h})\,\mathbf{x}_u \times \mathbf{x}_v$ verir, dolayısıyla $\mathbf{N}_{\mathbf{y}}(\mathbf{p}) = \mathbf{N}_{\mathbf{x}}(\mathbf{p})$ olur. Böylece $\mathbf{N}$, $S$ üzerinde iyi tanımlıdır ve süreklidir, çünkü her noktanın yakınında bir harita normalidir.
 
-Tersine, $\mathbf{N}$, $S$ üzerinde bir birim normal alan olsun. Tanım kümesi $U$ açık bir daire olan bütün $\mathbf{x} \colon U \to S$ haritalarını alın. Bunlar $S$'yi örter, çünkü bir haritanın küçük bir daireye kısıtlaması da bir haritadır. Açık daire yol bağlantılı olduğundan $\mathbf{x}(U)$ üzerinde $\mathbf{N} = \pm\mathbf{N}_{\mathbf{x}}$ olur. İşaret $-$ ise, yansıtılmış daire üzerinde $\mathbf{x}(u, v)$'yi $\mathbf{x}(v, u)$ ile değiştirin. Bu, $\mathbf{x}_u \times \mathbf{x}_v$'nin işaretini değiştirir. Artık atlasın her haritası için $\mathbf{N}_{\mathbf{x}} = \mathbf{N}$ olur ve @eq:rsf-change-normal, her parametre değişimi için $\det(D\mathbf{h}) > 0$ olduğunu gösterir.
+Tersine, $\mathbf{N}$, $S$ üzerinde bir birim normal alan olsun. Tanım kümesi $U$ açık bir disk olan bütün $\mathbf{x} \colon U \to S$ haritalarını alın. Bunlar $S$'yi örter, çünkü bir haritanın küçük bir diske kısıtlaması da bir haritadır. Disk yol bağlantılı olduğundan $\mathbf{x}(U)$ üzerinde $\mathbf{N} = \pm\mathbf{N}_{\mathbf{x}}$ olur. İşaret $-$ ise, yansıtılmış disk üzerinde $\mathbf{x}(u, v)$'yi $\mathbf{x}(v, u)$ ile değiştirin. Bu, $\mathbf{x}_u \times \mathbf{x}_v$'nin işaretini değiştirir. Artık atlasın her haritası için $\mathbf{N}_{\mathbf{x}} = \mathbf{N}$ olur ve @eq:rsf-change-normal, her parametre değişimi için $\det(D\mathbf{h}) > 0$ olduğunu gösterir.
 :::
 
 Tek haritalı bir yüzey yönlendirilebilirdir, örneğin bir grafik. Ortak kısmı yol bağlantılı olan iki haritalı bir yüzey de öyledir. Parametre değişiminin Jacobi determinantı süreklidir ve $0$ değildir, dolayısıyla tek bir işareti vardır ve haritalardan birinde $u$ ile $v$'nin yer değiştirmesi onu pozitif yapar. @ex:rsf-sphere-orientation örneği bunu küre için gösterir. Her seviye kümesi de yönlendirilebilirdir.
@@ -72,5 +72,5 @@ Açık Möbius şeridi $\mathbb{R}^3$'te kapalı bir küme değildir ve kompakt 
 ::: check chk:rsf-orientation
 1. $x^2 + y^2 = 1$ silindiri üzerinde bir birim normal alan verin.
 2. $\mathbf{x}(u, v) = (u, v, f(u, v))$ haritasının yukarı doğru normali verdiğini gösterin.
-3. @thm:rsf-orientable-atlas ispatı neden bütün açık kümeler üzerindeki haritaları değil de daireler üzerindeki haritaları kullanır?
+3. @thm:rsf-orientable-atlas ispatı neden bütün açık kümeler üzerindeki haritaları değil de diskler üzerindeki haritaları kullanır?
 :::

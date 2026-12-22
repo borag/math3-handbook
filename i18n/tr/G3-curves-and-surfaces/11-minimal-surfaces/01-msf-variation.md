@@ -75,14 +75,14 @@ Ortalama eğriliği her noktada $0$ olan bir regüler yüzeye **minimal yüzey**
 ::: lean def:msf-minimal-surface
 :::
 
-$H = 0$ koşulu birim normalin seçimine bağlı değildir, bu yüzden bütün regüler yüzeylerde, yönlendirilebilir olmayanlarda da tanımlıdır. Ad, bir sonraki teoremden gelir: minimal yüzeyler alanın kritik noktalarıdır. Bunların çoğu kendi sınırları için en küçük alana sahip değildir (@sec:msf-plateau), yani burada “minimal” sözü “kritik” anlamına gelir.
+$H = 0$ koşulu birim normalin seçimine bağlı değildir, bu yüzden bütün regüler yüzeylerde, yönlendirilebilir olmayanlarda da tanımlıdır. Ad, bir sonraki teoremden gelir: minimal yüzeyler alanın kritik noktalarıdır. Bunların birçoğu kendi sınırları için en küçük alana sahip değildir (@sec:msf-plateau), yani burada “minimal” sözü “kritik” anlamına gelir.
 
 ::: corollary cor:msf-critical (Alan için kritik)
 Bir $\mathbf{x} \colon U \to S$ parametrizasyonu, ancak ve ancak her $\mathbf{x}(\overline D)$ bölgesinin, $D$'nin sınırında $0$ olan bir $\varphi$ fonksiyonuyla elde edilen her normal varyasyonu için $A'(0) = 0$ ise minimaldir.
 :::
 
 ::: proof
-$H = 0$ ise @eq:msf-first-variation, $A'(0) = 0$ verir. Şimdi $H(u_0, v_0) \ne 0$ olsun. Merkezi $(u_0, v_0)$ ve yarıçapı $\rho$ olan, $\overline D \subseteq U$ koşulunu sağlayan bir $D$ dairesi seçin ve $\varphi = H \cdot (\rho^2 - (u - u_0)^2 - (v - v_0)^2)$ alın. O zaman sınır çemberinde $\varphi = 0$ olur ve
+$H = 0$ ise @eq:msf-first-variation, $A'(0) = 0$ verir. Şimdi $H(u_0, v_0) \ne 0$ olsun. Merkezi $(u_0, v_0)$ ve yarıçapı $\rho$ olan, $\overline D \subseteq U$ koşulunu sağlayan bir $D$ diski seçin ve $\varphi = H \cdot (\rho^2 - (u - u_0)^2 - (v - v_0)^2)$ alın. O zaman sınır çemberinde $\varphi = 0$ olur ve
 $$ A'(0) = -2 \iint_D H^2 \big( \rho^2 - (u - u_0)^2 - (v - v_0)^2 \big) \sqrt{EG - F^2} \, du \, dv < 0 , $$
 çünkü integrali alınan fonksiyon süreklidir, $D$ üzerinde en az $0$'dır ve merkez yakınında pozitiftir.
 :::

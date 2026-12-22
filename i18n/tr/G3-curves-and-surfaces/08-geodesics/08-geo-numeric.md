@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-En basit yüzeyler dışında, jeodezik denklemlerin kapalı biçimde bir çözümü yoktur. Bir bilgisayar bunları adım adım çözer ve aynı yöntem vektörleri paralel taşıma ile taşır. Daha zor problem, verilen iki nokta arasında bir jeodezik bulmaktır. Bunu atış yöntemiyle çözeriz: hedefe varana kadar başlangıç hızını değiştiririz.
+En basit yüzeyler dışında, jeodezik denklemlerinin kapalı biçimde bir çözümü yoktur. Bir bilgisayar bunları adım adım çözer ve aynı yöntem vektörleri paralel taşıma ile taşır. Daha zor problem, verilen iki nokta arasında bir jeodezik bulmaktır. Bunu atış yöntemiyle çözeriz: hedefe varana kadar başlangıç hızını değiştiririz.
 
 ## Denklemleri integre etmek
 

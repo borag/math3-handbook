@@ -18,7 +18,7 @@ Bir kâğıt dikdörtgen (solda), gerilmeden bir silindir parçasına (ortada) v
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- bir haritanın çatısında $\mathbf{x}_u$, $\mathbf{x}_v$ ve $\mathbf{N}$ türevlerini yazmak ve Christoffel sembollerini $E$, $F$, $G$ ile hesaplamak;
+- bir haritanın çatısında $\mathbf{x}_u$, $\mathbf{x}_v$ ve $\mathbf{N}$ vektörlerinin türevlerini yazmak ve Christoffel sembollerini $E$, $F$, $G$ ile hesaplamak;
 - karışık türevlerin eşitliğinden Gauss denklemini ve Codazzi-Mainardi denklemlerini elde etmek;
 - Theorema Egregium'u ispatlamak, $K$ değerini Brioschi formülüyle ve bu formülün ortogonal ve izotermal koordinatlar için biçimleriyle $E$, $F$, $G$ üzerinden hesaplamak;
 - kürenin bir parçasından düzleme uzunlukları koruyan hiçbir dönüşümün olmadığını ispatlamak ve karşılıklı noktalarda aynı $K$ değerine sahip olduğu hâlde izometrik olmayan iki yüzey vermek;

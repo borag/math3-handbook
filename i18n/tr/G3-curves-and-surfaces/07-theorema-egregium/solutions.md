@@ -42,13 +42,13 @@ reviewed_by: ""
 
 ::: solution exr:egr-sphere-symbols
 1. $\mathbf{x}_u = r\cos v\,(-\sin u, \cos u, 0)$ ve $\mathbf{x}_v = r(-\sin v\cos u, -\sin v\sin u, \cos v)$ olduğundan $E = r^2\cos^2 v$, $F = 0$, $G = r^2$ olur. Türevlerden yalnızca $E_v = -2r^2\sin v\cos v$ sıfır değildir. @eq:egr-christoffel-orthogonal denklemlerine göre $\Gamma^2_{11} = -E_v/(2G) = \sin v\cos v$ ve $\Gamma^1_{12} = E_v/(2E) = -\tan v$ olur, öbür dört sembol $0$'dır.
-2. @eq:egr-gauss denkleminin sol tarafı şudur: $-(\sin v\cos v)_v + (-\tan v)\sin v\cos v = -\cos^2 v + \sin^2 v - \sin^2 v = -\cos^2 v$ olur. Yani $-\cos^2 v = -r^2\cos^2 v\,K$ ve $K = 1/r^2$ bulunur.
+2. @eq:egr-gauss denkleminin sol tarafı $-(\sin v\cos v)_v + (-\tan v)\sin v\cos v = -\cos^2 v + \sin^2 v - \sin^2 v = -\cos^2 v$ olur. Yani $-\cos^2 v = -r^2\cos^2 v\,K$ ve $K = 1/r^2$ bulunur.
 3. $\sqrt{EG} = r^2\cos v$, $E_v/\sqrt{EG} = -2\sin v$ ve $G_u = 0$ olur. Bu yüzden $K = -\frac{1}{2r^2\cos v}(-2\cos v) = 1/r^2$.
 :::
 
 ::: solution exr:egr-half-plane-symbols
 1. Burada $\lambda = v^{-2}$, $\lambda_u = 0$ ve $\lambda_v/\lambda = -2/v$ olur. @chk:egr-christoffel sonucuna göre $\Gamma^2_{11} = 1/v$, $\Gamma^1_{12} = -1/v$, $\Gamma^2_{22} = -1/v$ ve $\Gamma^1_{11} = \Gamma^2_{12} = \Gamma^1_{22} = 0$ bulunur.
-2. @eq:egr-gauss denkleminin sol tarafı şudur: $-(1/v)_v + (-1/v)(1/v) - (1/v)(-1/v) = 1/v^2$ olur. Yani $1/v^2 = -K/v^2$ ve $K = -1$.
+2. @eq:egr-gauss denkleminin sol tarafı $-(1/v)_v + (-1/v)(1/v) - (1/v)(-1/v) = 1/v^2$ olur. Yani $1/v^2 = -K/v^2$ ve $K = -1$.
 3. $E = 1$, $F = 0$ ve $\sqrt G = e^u$ ile @chk:egr-intrinsic sonucu $K = -e^u/e^u = -1$ verir. $w = e^{-u}$ ise $dw = -w\,du$ olur, yani $du^2 = dw^2/w^2$ ve $e^{2u} = 1/w^2$. Metrik $(dw^2 + dv^2)/w^2$ olur ve $u$, $\mathbb{R}$'nin tamamını tararken $w$, $(0, \infty)$'un tamamını tarar.
 :::
 
@@ -170,7 +170,7 @@ Bunlar $3(h/v)^2$ ile uyuşur. $(u, v) \mapsto (cu, cv)$ dönüşümü $E$ ve $G
 | $10^{-5}$ | $2.0 \cdot 10^{-6}$ | $5.1 \cdot 10^{-6}$ | $9.4 \cdot 10^{-4}$ |
 | $10^{-7}$ | $3.4 \cdot 10^{-6}$ | $3.2 \cdot 10^{-4}$ | $5.5 \cdot 10^{-3}$ |
 
-En iyi çift $h_1 = h_2 = 10^{-3}$'tür. `Induced`, $\mathbf{x}_u$ ve $\mathbf{x}_v$ değerlerini merkezî farklarla hesaplar; bu yüzden metrikte, noktayla düzgün biçimde değişen $h_1^2$ mertebesinde bir hata ve değişmeyen $\varepsilon/h_1$ mertebesinde bir yuvarlama hatası vardır. `BrioschiK` içindeki ikinci farklar ikinci parçayı $h_2^2$'ye böler, bu yüzden $\varepsilon/(h_1h_2^2)$ mertebesinde bir hata ortaya çıkar ve iki adım da küçüldükçe bu hata büyür. $h_2 = 10^{-2}$ için ikinci farkların $h_2^2$ hatası bundan daha büyüktür. @alg:gcv-curvatures algoritmasındaki şekil operatörü haritanın yalnızca iki türevini alır ve bu noktada $4.9 \cdot 10^{-9}$ hata verir. İndüklenmiş bir metriğin `BrioschiK` değeri ise fiilen haritanın üç türevini alır ve bu nedenle doğruluk kaybeder.
+En iyi çift $h_1 = h_2 = 10^{-3}$'tür. `Induced`, $\mathbf{x}_u$ ve $\mathbf{x}_v$ değerlerini merkezî farklarla hesaplar; bu yüzden metrikte, noktayla pürüzsüz biçimde değişen $h_1^2$ mertebesinde bir hata ve pürüzsüz biçimde değişmeyen $\varepsilon/h_1$ mertebesinde bir yuvarlama hatası vardır. `BrioschiK` içindeki ikinci farklar ikinci parçayı $h_2^2$'ye böler, bu yüzden $\varepsilon/(h_1h_2^2)$ mertebesinde bir hata ortaya çıkar ve iki adım da küçüldükçe bu hata büyür. $h_2 = 10^{-2}$ için ikinci farkların $h_2^2$ hatası bundan daha büyüktür. @alg:gcv-curvatures algoritmasındaki şekil operatörü haritanın yalnızca iki türevini alır ve bu noktada $4.9 \cdot 10^{-9}$ hata verir. İndüklenmiş bir metriğin `BrioschiK` değeri ise fiilen haritanın üç türevini alır ve bu nedenle doğruluk kaybeder.
 :::
 
 ::: solution exr:egr-lean

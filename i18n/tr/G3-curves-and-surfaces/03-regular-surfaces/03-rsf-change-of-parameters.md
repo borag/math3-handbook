@@ -41,7 +41,7 @@ $$ \mathbf{y}_{\bar u} = \frac{\partial u}{\partial \bar u}\,\mathbf{x}_u + \fra
 burada $(u, v) = \mathbf{h}(\bar u, \bar v)$'dir, tıpkı N2'deki @lem:surf-normal-reparametrization içindeki gibi.
 
 ::: figure fig:rsf-change {fig=g3-rsf-change width=1.0}
-Kürenin kuzey kutbundan (sol tanım kümesi) ve güney kutbundan (sağ tanım kümesi) alınan iki stereografik harita ve aralarındaki küre. Aynı renkteki eğrilerin görüntüsü aynıdır: solda yarıçapı $\rho$ olan çember, sağda yarıçapı $1/\rho$ olan çember. Haritaların görüntüleri, iki kutbu çıkarılmış kürede çakışır. Parametre değişimi, orijini çıkarılmış düzlemi kendi üzerine $\mathbf{h}(\bar u, \bar v) = (\bar u, \bar v)/(\bar u^2 + \bar v^2)$ ile taşır.
+Kürenin kuzey kutbundan (sol tanım kümesi) ve güney kutbundan (sağ tanım kümesi) alınan iki stereografik harita ve aralarındaki küre. Aynı renkteki eğrilerin görüntüsü aynıdır: solda yarıçapı $\rho$ olan çember, sağda yarıçapı $1/\rho$ olan çember. Haritaların görüntülerinin ortak kısmı, iki kutbu çıkarılmış küredir. Parametre değişimi, orijini çıkarılmış düzlemi kendi üzerine $\mathbf{h}(\bar u, \bar v) = (\bar u, \bar v)/(\bar u^2 + \bar v^2)$ ile taşır.
 :::
 
 Aynı lemma, zaten bildiğimiz bir yüzeye giden bir dönüşüm için koşul 2'nin kendiliğinden sağlandığını gösterir.
@@ -51,7 +51,7 @@ $S$ regüler bir yüzey, $U \subseteq \mathbb{R}^2$ açık ve $\mathbf{x} \colon
 :::
 
 ::: proof
-$\mathbf{q} \in U$ ve $\mathbf{p} = \mathbf{x}(\mathbf{q})$ olsun. $\mathbf{p}$ noktasında bir $\mathbf{y} \colon V \to S$ haritası ve onun için @lem:rsf-smooth-inverse içindeki $W$, $\mathbf{G}$'yi alalım. $\mathbf{q}$ yakınında $\mathbf{k} = \mathbf{G} \circ \mathbf{x}$ pürüzsüzdür ve $\mathbf{y} \circ \mathbf{k} = \mathbf{x}$ olur. Zincir kuralına göre $d\mathbf{x} = d\mathbf{y} \circ d\mathbf{k}$ ve $d\mathbf{x}$ birebir olduğundan $2 \times 2$ boyutlu $D\mathbf{k}(\mathbf{q})$ matrisi tersinirdir. Ters fonksiyon teoremine göre $\mathbf{k}$, $\mathbf{q}$'yu içeren bir $U_1$ açık kümesini bir $V_1$ açık kümesi üzerine difeomorfik olarak taşır.
+$\mathbf{q} \in U$ ve $\mathbf{p} = \mathbf{x}(\mathbf{q})$ olsun. $\mathbf{p}$ noktasında bir $\mathbf{y} \colon V \to S$ haritası ve onun için @lem:rsf-smooth-inverse içindeki $W$, $\mathbf{G}$'yi alalım. $\mathbf{q}$ yakınında $\mathbf{k} = \mathbf{G} \circ \mathbf{x}$ pürüzsüzdür ve $\mathbf{y} \circ \mathbf{k} = \mathbf{x}$ olur. Zincir kuralına göre $d\mathbf{x} = d\mathbf{y} \circ d\mathbf{k}$ ve $d\mathbf{x}$ birebir olduğundan $2 \times 2$ boyutlu $D\mathbf{k}(\mathbf{q})$ matrisi tersinirdir. Ters fonksiyon teoremine göre $\mathbf{k}$, $\mathbf{q}$'yu içeren bir $U_1$ açık kümesini bir $V_1$ açık kümesi üzerine difeomorf olarak taşır.
 
 O zaman $\mathbf{x}(U_1) = \mathbf{y}(V_1)$ olur ve bu küme $S$'de açıktır, çünkü $\mathbf{y}$, $S$'nin bir açık kümesi üzerine homeomorfizmadır. Böylece $\mathbf{x}(U)$, $S$'nin açık kümelerinin birleşimidir ve açıktır. $\mathbf{x}(U_1)$ üzerinde $\mathbf{x}$'in tersi $\mathbf{k}^{-1} \circ \mathbf{y}^{-1}$'dir, çünkü $\mathbf{x}$ birebirdir. Bu sürekli olduğundan $\mathbf{x}^{-1}$ her noktanın yakınında süreklidir.
 :::

@@ -50,7 +50,7 @@ $$ \begin{aligned} e_v - f_u &= e\,\Gamma^1_{12} + f\,(\Gamma^2_{12} - \Gamma^1_
 :::
 
 ::: proof
-$\mathbf{N}$ vektörü yalnızca @eq:egr-frame terimlerinde ve $e_v\mathbf{N}$, $f_u\mathbf{N}$ terimlerinde görünür, çünkü $\mathbf{N}_u$ ve $\mathbf{N}_v$ teğettir. $(\mathbf{x}_{uu})_v$ ifadesinde katsayısı $\Gamma^1_{11} f + \Gamma^2_{11} g + e_v$, $(\mathbf{x}_{uv})_u$ ifadesinde ise $\Gamma^1_{12} e + \Gamma^2_{12} f + f_u$ olur. Bunlar eşittir ve bu, @eq:egr-codazzi denkleminin birinci satırı şudur:dır. @eq:egr-mixed denkleminin ikincisinde
+$\mathbf{N}$ vektörü yalnızca @eq:egr-frame terimlerinde ve $e_v\mathbf{N}$, $f_u\mathbf{N}$ terimlerinde görünür, çünkü $\mathbf{N}_u$ ve $\mathbf{N}_v$ teğettir. $(\mathbf{x}_{uu})_v$ ifadesinde katsayısı $\Gamma^1_{11} f + \Gamma^2_{11} g + e_v$, $(\mathbf{x}_{uv})_u$ ifadesinde ise $\Gamma^1_{12} e + \Gamma^2_{12} f + f_u$ olur. Bunlar eşittir ve bu, @eq:egr-codazzi denkleminin birinci satırıdır. @eq:egr-mixed denkleminin ikincisinde
 $$ (\mathbf{x}_{uv})_v = (\Gamma^1_{12})_v\,\mathbf{x}_u + \Gamma^1_{12}\,\mathbf{x}_{uv} + (\Gamma^2_{12})_v\,\mathbf{x}_v + \Gamma^2_{12}\,\mathbf{x}_{vv} + f_v\,\mathbf{N} + f\,\mathbf{N}_v , $$
 $$ (\mathbf{x}_{vv})_u = (\Gamma^1_{22})_u\,\mathbf{x}_u + \Gamma^1_{22}\,\mathbf{x}_{uu} + (\Gamma^2_{22})_u\,\mathbf{x}_v + \Gamma^2_{22}\,\mathbf{x}_{uv} + g_u\,\mathbf{N} + g\,\mathbf{N}_u . $$
 $\mathbf{N}$ katsayıları $\Gamma^1_{12} f + \Gamma^2_{12} g + f_v$ ve $\Gamma^1_{22} e + \Gamma^2_{22} f + g_u$ olur ve bunlar eşittir. Bu, ikinci satırdır.

@@ -34,7 +34,7 @@ Düzlemde $K = 0$ ve $\kappa_g$ işaretli eğriliktir. Teorem, $C^2$ sınıfınd
 ## Yarım küre
 
 ::: proposition prop:lgb-hemisphere (Yarım küre)
-$R$, dışa bakan normalli birim küre $S^2$'nin üst yarısı $z \ge 0$ olsun. $\mathbf{x}(u, v) = (2u, \ 2v, \ 1 - u^2 - v^2)/(1 + u^2 + v^2)$, @prop:rsf-stereographic içindeki güney kutbundan alınan harita olsun. O zaman $R$, birim daire $D$ için $\mathbf{x}(D)$ basit bölgesidir. Sınırı boyunca, yani yukarıdan bakıldığında saat yönünün tersine dolanılan ekvator boyunca:
+$R$, dışa bakan normalli birim küre $S^2$'nin üst yarısı $z \ge 0$ olsun. $\mathbf{x}(u, v) = (2u, \ 2v, \ 1 - u^2 - v^2)/(1 + u^2 + v^2)$, @prop:rsf-stereographic içindeki güney kutbundan alınan harita olsun. O zaman $R$, birim disk $D$ için $\mathbf{x}(D)$ basit bölgesidir. Sınırı boyunca, yani yukarıdan bakıldığında saat yönünün tersine dolanılan ekvator boyunca:
 
 1. teğetin $\mathbf{e}_1$'e göre açısı $2\pi$ kadar döner ve $\oint a\,du + b\,dv = -2\pi$ olur;
 2. jeodezik eğrilik $0$'dır ve $\iint_R K\,dA = 2\pi$ olur.
@@ -57,6 +57,6 @@ Aynı hesap her $z \ge \sin v_0$ kalotu için de işler. Sınırının jeodezik 
 
 ::: check chk:lgb-theorem
 1. Birim kürenin basit bir bölgesinin pürüzsüz bir sınırı var ve $\oint \kappa_g\,ds = \pi$. Alanı kaçtır?
-2. Düzlemde yarıçapı $r$ olan bir dairenin sınırının eğriliği sabit $1/r$'dir. @eq:lgb-gauss-bonnet eşitliğini kontrol edin.
+2. Düzlemde yarıçapı $r$ olan bir diskin sınırının eğriliği sabit $1/r$'dir. @eq:lgb-gauss-bonnet eşitliğini kontrol edin.
 3. Pürüzsüz sınırlı basit bir bölge, $K \le 0$ olan bir yüzey üzerinde yer alıyor. $\oint \kappa_g\,ds \ge 2\pi$ olduğunu gösterin.
 :::

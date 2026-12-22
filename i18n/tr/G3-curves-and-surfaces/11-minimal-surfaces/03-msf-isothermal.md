@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İzotermal koordinatlarda ortalama eğrilik bir Laplace operatörüdür. Bu kısım, izotermal koordinatlarda verilen bir yüzeyin, ancak ve ancak üç koordinat fonksiyonu harmonik olduğunda minimal olduğunu ispatlar. Her minimal yüzeyin izotermal koordinatları olduğunu da ispatlar. Bu, Bölüm 4'ün açık bıraktığı @thm:ffm-isothermal-existence durumudur. Ayrıca hiçbir kompakt yüzeyin minimal olmadığı sonucunu çıkarır.
+İzotermal koordinatlarda ortalama eğrilik bir Laplace operatörüdür. Bu kısım, izotermal koordinatlarda verilen bir yüzeyin, ancak ve ancak üç koordinat fonksiyonu harmonik olduğunda minimal olduğunu ispatlar. Her minimal yüzeyin izotermal koordinatları olduğunu da ispatlar. Bu, @thm:ffm-isothermal-existence teoreminin Bölüm 4'te açık bırakılan durumudur. Ayrıca hiçbir kompakt yüzeyin minimal olmadığı sonucunu çıkarır.
 
 ## Haritanın Laplace operatörü
 
@@ -44,13 +44,13 @@ Minimal bir yüzeyin her noktası, izotermal koordinatlara sahip bir parametriza
 :::
 
 ::: proof
-**Adım 1: bir grafik.** $\mathbf{p} \in S$ olsun. $\mathbb{R}^3$'ün bir dönmesi $H$'yi ve izotermal koordinatları korur. Bu yüzden @prop:rsf-local-graph gereğince $\mathbf{p}$'nin $S$ içindeki bir komşuluğunu, açık bir $B$ dairesi üzerinde tanımlı pürüzsüz bir $h$ fonksiyonunun grafiği olarak alabiliriz. $p = h_x$, $q = h_y$, $W = \sqrt{1 + p^2 + q^2}$ yazın ve $M$, @eq:msf-minimal-equation denkleminin sol tarafı olsun. @prop:msf-minimal-equation gereğince $B$ üzerinde $M = 0$ olur.
+**Adım 1: bir grafik.** $\mathbf{p} \in S$ olsun. $\mathbb{R}^3$'ün bir dönmesi $H$'yi ve izotermal koordinatları korur. Bu yüzden @prop:rsf-local-graph gereğince $\mathbf{p}$'nin $S$ içindeki bir komşuluğunu, açık bir $B$ diski üzerinde tanımlı pürüzsüz bir $h$ fonksiyonunun grafiği olarak alabiliriz. $p = h_x$, $q = h_y$, $W = \sqrt{1 + p^2 + q^2}$ yazın ve $M$, @eq:msf-minimal-equation denkleminin sol tarafı olsun. @prop:msf-minimal-equation gereğince $B$ üzerinde $M = 0$ olur.
 
 **Adım 2: iki kapalı alan.** $r = h_{xx}$, $s = h_{xy}$ ve $t = h_{yy}$ ile zincir kuralı şunu verir:
 $$ \frac{\partial}{\partial y} \frac{1 + p^2}{W} - \frac{\partial}{\partial x} \frac{pq}{W} = \frac{ps - qr}{W} - \frac{(1 + p^2)(ps + qt) - pq(pr + qs)}{W^3} = -\frac{qM}{W^3} . $$ {#eq:msf-closed}
 İkinci eşitlik için $(ps - qr)(1 + p^2 + q^2)$ çarpımını açın ve terimleri toplayın. Aynı biçimde
 $$ \frac{\partial}{\partial y} \frac{pq}{W} - \frac{\partial}{\partial x} \frac{1 + q^2}{W} = \frac{pM}{W^3} . $$
-$M = 0$ olduğundan $\big( (1 + p^2)/W, \, pq/W \big)$ ve $\big( pq/W, \, (1 + q^2)/W \big)$ alanları $B$ dairesi üzerinde kapalıdır. @thm:poincare-lemma gereğince bunların $F_1$ ve $F_2$ potansiyelleri vardır:
+$M = 0$ olduğundan $\big( (1 + p^2)/W, \, pq/W \big)$ ve $\big( pq/W, \, (1 + q^2)/W \big)$ alanları $B$ diski üzerinde kapalıdır. @thm:poincare-lemma gereğince bunların $F_1$ ve $F_2$ potansiyelleri vardır:
 $$ \nabla F_1 = \Big( \frac{1 + p^2}{W}, \ \frac{pq}{W} \Big) , \qquad \nabla F_2 = \Big( \frac{pq}{W}, \ \frac{1 + q^2}{W} \Big) . $$
 
 **Adım 3: yeni koordinatlar.** $\boldsymbol{\psi}(x, y) = (x + F_1, \ y + F_2)$ olsun. $\mathbf{y}(x, y) = (x, y, h)$ grafik haritasının birinci temel form matrisi şudur:

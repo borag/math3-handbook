@@ -39,8 +39,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:msf-plateau
-1. Çemberin içindeki düzlem bölgesi. İki çember tek bir kapalı eğri değildir ve onları birleştiren zarlar, yani katenoitler, daire türünden değil dairesel halka türündendir.
-2. $c = 0.6$ için geniş katenoidin $a = 0.745071$ değeri ve $6.99964$ alanı vardır. Bu alan, iki dairenin $2\pi \approx 6.28319$ alanından büyüktür. Yani dairelerin alanı daha küçüktür.
+1. Çemberin içindeki düzlem bölgesi. İki çember tek bir kapalı eğri değildir ve onları birleştiren zarlar, yani katenoitler, disk tipinde değil, dairesel halka tipindedir.
+2. $c = 0.6$ için geniş katenoidin $a = 0.745071$ değeri ve $6.99964$ alanı vardır. Bu alan, iki diskin $2\pi \approx 6.28319$ alanından büyüktür. Yani disklerin alanı daha küçüktür.
 3. O zaman $p = q = 0$ ve $d^2 h_{xy} = 0$ olur, yani $A = C = 1$ ve @eq:msf-relax denklemi $\frac14(h_{i+1,j} + h_{i-1,j} + h_{i,j+1} + h_{i,j-1})$ verir.
 :::
 
@@ -108,14 +108,14 @@ reviewed_by: ""
 1. $g' = \alpha + i\beta$ yazın. @eq:msf-polynomial gereğince $(\operatorname{Re} g, \operatorname{Im} g)$ dönüşümünün kısmi türev matrisi $\begin{pmatrix} \alpha & -\beta \\ \beta & \alpha \end{pmatrix}$ olur ve bu, $\lvert g' \rvert$ çarpı bir dönmedir.
 2. @eq:rsf-stereo-metric gereğince $\boldsymbol{\sigma}$ uzunlukları $2/(1 + \lvert w \rvert^2)$ ile çarpar ve açıları korur. $N \circ \mathbf{x} = \boldsymbol{\sigma} \circ g$ bileşkesi uzunlukları $\nu = 2\lvert g' \rvert/(1 + \lvert g \rvert^2)$ ile çarpar. $\mathbf{x}$ haritasında $E = G = \lambda^2$ ve $F = 0$ olduğundan, harita uzunlukları $\lambda$ ile çarpar.
 3. $\mathbf{a} = a_1\mathbf{x}_u + a_2\mathbf{x}_v$ için $dN(\mathbf{a}) = a_1(N \circ \mathbf{x})_u + a_2(N \circ \mathbf{x})_v$ olur. Böylece $\langle dN(\mathbf{a}), dN(\mathbf{b}) \rangle = \nu^2 (a_1 b_1 + a_2 b_2) = (\nu/\lambda)^2 \langle \mathbf{a}, \mathbf{b} \rangle$ bulunur. İç çarpımları $\mu^2$ ile çarpan doğrusal bir dönüşümün determinantı $\pm\mu^2$'dir. Gauss eğriliği $\det dN$'dir ve Madde 4, işaretin $-$ olduğunu gösterir; yani $K = -(\nu/\lambda)^2$ olur. Bu, @eq:msf-gauss-conformal ve @eq:msf-curvature eşitliklerini verir.
-4. Bir hesap $\boldsymbol{\sigma}_u \times \boldsymbol{\sigma}_v = -\frac{4}{(1 + r^2)^2} \boldsymbol{\sigma}$ verir. $g$ dönüşümü düzlemin yönünü korur, çünkü determinantı $\alpha^2 + \beta^2 > 0$'dır. Böylece $(N \circ \mathbf{x})_u \times (N \circ \mathbf{x})_v$ vektörü $\boldsymbol{\sigma}(g) = N$'nin negatif bir katıdır, oysa $\mathbf{x}_u \times \mathbf{x}_v = \lambda^2 N$ olur.
+4. Bir hesap $\boldsymbol{\sigma}_u \times \boldsymbol{\sigma}_v = -\frac{4}{(1 + r^2)^2} \boldsymbol{\sigma}$ verir. $g$ dönüşümü düzlemin yönlendirmesini korur, çünkü determinantı $\alpha^2 + \beta^2 > 0$'dır. Böylece $(N \circ \mathbf{x})_u \times (N \circ \mathbf{x})_v$ vektörü $\boldsymbol{\sigma}(g) = N$'nin negatif bir katıdır, oysa $\mathbf{x}_u \times \mathbf{x}_v = \lambda^2 N$ olur.
 :::
 
 ::: solution exr:msf-associate-isometry
 1. $\partial_u \phi = \mathbf{x}_{uu} - i\mathbf{x}_{uv}$ olduğundan $\langle \partial_u \phi, N \rangle = e - if$ olur. @thm:msf-harmonic gereğince $\mathbf{x}_{uu} + \mathbf{x}_{vv} = \mathbf{0}$ olduğundan $g = \langle \mathbf{x}_{vv}, N \rangle = -e$ bulunur.
 2. $\mathbf{x}_t$ haritası için $\phi_t = e^{it}\phi$ olur ve @prop:msf-associate-family gereğince normal aynı $N$'dir. Böylece $e_t - if_t = \langle \partial_u \phi_t, N \rangle = e^{it}(e - if)$ olur. $t = \pi/2$ için bu $i(e - if) = f + ie$ olur, yani $e_{\pi/2} = f$ ve $f_{\pi/2} = -e$ bulunur.
 3. $E = G$ olduğundan, $\mathbf{x}_u$ ile $\theta$ açısı yapan doğrultunun normal eğriliği $(e\cos 2\theta + f\sin 2\theta)/\lambda^2$ olur. Bu, $-e\sin 2\theta + f\cos 2\theta = 0$ olan yerde ekstremdir. Eşlenik yüzey için normal eğrilik $(f\cos 2\theta - e\sin 2\theta)/\lambda^2$ olur ve aynı $\theta$ için $0$'dır. Yani $\mathbf{x}$'in asli doğrultuları, eşlenik yüzeyin asimptotik doğrultularıdır. Eşlenik yüzeyin eşleniği $-\mathbf{x}$'tir ve bu, karşıtını verir.
-4. $u = \text{sabit}$ meridyenleri ve $v = \text{sabit}$ paralelleri katenoidin eğrilik çizgileridir. $\mathbf{h}$ helikoidi üzerinde $u = \text{sabit}$ eğrileri doğrular, $v = \text{sabit}$ eğrileri helislerdir. $\mathbf{h}$ için $e = g = 0$ olduğundan ikisi de asimptotik eğrilerdir.
+4. $u = \text{sabit}$ meridyenleri ve $v = \text{sabit}$ paralelleri katenoidin eğrilik çizgileridir. $\mathbf{h}$ helikoidi üzerinde $u = \text{sabit}$ eğrileri ana doğrular, $v = \text{sabit}$ eğrileri helislerdir. $\mathbf{h}$ için $e = g = 0$ olduğundan ikisi de asimptotik eğrilerdir.
 :::
 
 ::: solution exr:msf-lagrange-source
@@ -133,7 +133,7 @@ reviewed_by: ""
 ::: solution exr:msf-douglas-source
 1. $\sqrt{EG - F^2} \le \sqrt{EG} \le \frac12(E + G)$ olur; birinci adımda eşitlik ancak ve ancak $F = 0$ ise, ikincisinde ancak ve ancak $E = G$ ise geçerlidir. İntegral alın.
 2. $m$ dönüşümü $\mu$ çarpanıyla konformsa, $\mathbf{x} \circ m$ için $E + G$, $\mathbf{x}$'in $m$ noktasındaki $E + G$ değerinin $\mu^2$ katıdır ve $\mu^2$, $m$'nin Jacobi determinantıdır. Değişken değiştirme $D(\mathbf{x} \circ m) = D(\mathbf{x})$ verir. Alan, aynı değişken değiştirmeyle bütün difeomorfizmalar altında değişmezdir.
-3. Dairenin konform difeomorfizmaları, üç gerçek parametreli ve kompakt olmayan bir grup oluşturur. Bir $\mathbf{x} \circ m_k$ dizisi aynı enerjiye sahip olup daire içinde sabit bir dönüşüme çökebilir. Üç noktanın görüntülerini sabitlemek bu serbestliği ortadan kaldırır. $\mathbf{x}_0$, $D$'yi minimize ediyorsa ve $\mathbf{y}$ herhangi bir rakipse, $\mathbf{y}$'yi izotermal olacak biçimde yeniden parametrize edin. O zaman $A(\mathbf{x}_0) \le D(\mathbf{x}_0) \le D(\mathbf{y}) = A(\mathbf{y})$ olur. Bunu $\mathbf{x}_0$'ın kendisinin izotermal bir yeniden parametrizasyonuna uygulamak $D(\mathbf{x}_0) = A(\mathbf{x}_0)$ verir, yani Madde 1 gereğince $\mathbf{x}_0$ izotermaldir.
+3. Diskin konform difeomorfizmaları, üç gerçek parametreli ve kompakt olmayan bir grup oluşturur. Bir $\mathbf{x} \circ m_k$ dizisi aynı enerjiye sahip olup diskin içinde sabit bir dönüşüme çökebilir. Üç noktanın görüntülerini sabitlemek bu serbestliği ortadan kaldırır. $\mathbf{x}_0$, $D$'yi minimize ediyorsa ve $\mathbf{y}$ herhangi bir rakipse, $\mathbf{y}$'yi izotermal olacak biçimde yeniden parametrize edin. O zaman $A(\mathbf{x}_0) \le D(\mathbf{x}_0) \le D(\mathbf{y}) = A(\mathbf{y})$ olur. Bunu $\mathbf{x}_0$'ın kendisinin izotermal bir yeniden parametrizasyonuna uygulamak $D(\mathbf{x}_0) = A(\mathbf{x}_0)$ verir, yani Madde 1 gereğince $\mathbf{x}_0$ izotermaldir.
 :::
 
 ::: solution exr:msf-costa-source

@@ -96,7 +96,7 @@ $\mathbf{y} = \boldsymbol{\beta} - \mathbf{c}$ olsun. @thm:scv-spherical ispatı
 :::
 
 ::: solution exr:scv-exp-skew
-Serinin devriği, $K^{\mathsf T} = -K$ serisidir, bu yüzden $\exp(K)^{\mathsf T} = \exp(-K)$. $K$ ve $-K$ değiştirilebilir olduğundan $\exp(K)\exp(-K) = \exp(0) = I$ (@exr:dyn-exp-sum). Demek ki $\exp(K)$ ortogonaldir. $t \mapsto \det\exp(tK)$ fonksiyonu $[0, 1]$ üzerinde süreklidir, $\pm 1$ değerlerini alır ve $t = 0$'da $1$'dir, bu yüzden $t = 1$'de de $1$'dir. Serinin terim terim türevi alınabilir, bu da $F' = K\exp((s - s_0)K)F_0 = KF$ verir.
+Serinin devriği, $K^{\mathsf T} = -K$ matrisinin serisidir, bu yüzden $\exp(K)^{\mathsf T} = \exp(-K)$. $K$ ve $-K$ değişmeli olduğundan $\exp(K)\exp(-K) = \exp(0) = I$ (@exr:dyn-exp-sum). Demek ki $\exp(K)$ ortogonaldir. $t \mapsto \det\exp(tK)$ fonksiyonu $[0, 1]$ üzerinde süreklidir, $\pm 1$ değerlerini alır ve $t = 0$'da $1$'dir, bu yüzden $t = 1$'de de $1$'dir. Serinin terim terim türevi alınabilir, bu da $F' = K\exp((s - s_0)K)F_0 = KF$ verir.
 
 Sabit $\kappa$ ve $\tau$ için $\omega = \sqrt{\kappa^2 + \tau^2}$ olsun. O zaman $K^3 = -\omega^2 K$ olur ve seri şu toplama yakınsar:
 $$ \exp(uK) = I + \frac{\sin\omega u}{\omega}K + \frac{1 - \cos\omega u}{\omega^2}K^2 . $$

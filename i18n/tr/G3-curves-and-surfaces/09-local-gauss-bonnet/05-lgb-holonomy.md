@@ -51,7 +51,7 @@ Kısmın başındaki yürüyüş için üçgen, birim kürenin sekizde biridir v
 1851'de Léon Foucault, Paris'te uzun bir telden ağır bir top astı ve onu salınıma bıraktı [@foucault1851]. Bu türden bir sarkaca **Foucault sarkacı** (Foucault pendulum) denir. Saatler boyunca salınım düzlemi zemine göre, yukarıdan bakıldığında saat yönünde, yavaşça döndü. Dünya sarkacın altında döner ve dönme hızını bir enlem boyunca paralel taşıma açıklar.
 
 ::: proposition prop:lgb-foucault (Bir enlem çevresinde taşıma)
-$\mathbf{w}$, birim kürenin $v = v_0$ enlemi boyunca, doğuya doğru bir kez geçilen bir paralel alan olsun. Doğu yönü $\mathbf{e}_1$'e göre açısı, boylamın radyanı başına $\sin v_0$ sabit hızıyla azalır ve bir tur sonunda $2\pi\sin v_0$ kadar azalmıştır.
+$\mathbf{w}$, birim kürenin doğuya doğru bir kez geçilen $v = v_0$ enlemi boyunca bir paralel alan olsun. Doğu yönü $\mathbf{e}_1$'e göre açısı, boylamın radyanı başına $\sin v_0$ sabit hızıyla azalır ve bir tur sonunda $2\pi\sin v_0$ kadar azalmıştır.
 :::
 
 ::: proof
@@ -146,5 +146,5 @@ Testler, algoritmayı birim kürenin enlemlerinde ve bir simidin $\mathbf{x}(u, 
 ::: check chk:lgb-holonomy
 1. Birim kürenin $z \ge \frac12$ kalotunun sınırının holonomi açısını bulun.
 2. Bir silindirde bir vektör $v = \text{sabit}$ çemberi boyunca taşınıyor. Ne kadar döner? @thm:lgb-holonomy neden uygulanmaz?
-3. Dünya'da bir Foucault sarkacı nerede tam bir dönüş için iki gün alır?
+3. Bir Foucault sarkacı Dünya'nın neresinde tam bir dönüşü iki günde tamamlar?
 :::

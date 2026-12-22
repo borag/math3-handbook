@@ -67,7 +67,7 @@ burada $y = h\omega$'dır. Böylece her adım çatıyı yaklaşık $1 - (h\omega
 Solda: $0 \le s \le 8\pi$ için $\kappa = 2 + \cos s$ ve $\tau = \sin s$ olan eğri, $4000$ adım ve onarımla yeniden kurulmuştur. Noktalar $s = 2\pi k$ değerlerini işaretler. Sağda: $h = 0.4$, $0.2$ ve $0.1$ adımları için onarımsız çatının sürüklenmesi, logaritmik ölçekte.
 :::
 
-Resmin $\kappa$ ve $\tau$ fonksiyonlarının periyodu $2\pi$'dir. @cor:scv-periodic gereğince eğrinin her periyot üzerindeki parçası, kendinden önceki parçanın tek bir yön koruyan rijit hareket $M$ altındaki görüntüsüdür. Eğri kapanmaz: bir periyottan sonra orijinde değil, $(1.41, 0.90, 0.91)$ noktasındadır. İşaretli noktalar tek bir vida hareketinin $\mathbf{0}, M(\mathbf{0}), M^2(\mathbf{0}), \dots$ yörüngesidir, bu yüzden dairesel bir helis üzerinde yer alırlar.
+Resmin $\kappa$ ve $\tau$ fonksiyonlarının periyodu $2\pi$'dir. @cor:scv-periodic gereğince eğrinin her periyot üzerindeki parçası, kendinden önceki parçanın her periyotta aynı olan yön koruyan bir $M$ rijit hareketi altındaki görüntüsüdür. Eğri kapanmaz: bir periyottan sonra orijinde değil, $(1.41, 0.90, 0.91)$ noktasındadır. İşaretli noktalar tek bir vida hareketinin $\mathbf{0}, M(\mathbf{0}), M^2(\mathbf{0}), \dots$ yörüngesidir, bu yüzden dairesel bir helis üzerinde yer alırlar.
 
 Onarılmış bir çatı ortonormal kalır, ama konumdaki hata yine $h^4$ gibi büyür. Onarım bir hata türünü ortadan kaldırır. Yöntemi daha doğru yapmaz. Başka yöntemler çatıyı kendi yapıları sayesinde ortonormal tutar. Örneğin çatıyı $\exp(hK)$ dönme matrisleriyle (@def:matrix-exponential) ilerletirler. $K$ çarpık simetrik olduğu için bu matrisler determinantı $1$ olan ortogonal matrislerdir (@exr:scv-exp-skew).
 

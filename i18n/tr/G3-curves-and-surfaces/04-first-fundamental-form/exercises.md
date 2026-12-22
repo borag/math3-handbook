@@ -23,11 +23,11 @@ $0 < \alpha < \pi/2$ olsun ve $C$, tepe noktasındaki yarım açısı $\alpha$ o
 
 1. $E$, $F$, $G$'yi bulun.
 2. $\bar{\mathbf{x}}(r, \theta) = (r\cos(\theta\sin\alpha), \ r\sin(\theta\sin\alpha), \ 0)$ olsun. $\bar{\mathbf{x}}$'in aynı katsayılara sahip olduğunu gösterin ve $C$'nin düzleme yerel izometrik olduğu sonucunu çıkarın.
-3. $C$'den köşeden geçen doğrularından biri çıkarıldığında elde edilen kümenin bu izometri altındaki görüntüsünü tanımlayın. Kâğıttan bir koniyi bir doğrusu boyunca kesip düzleştirirseniz ne elde edersiniz?
+3. $C$'den ana doğrularından biri çıkarıldığında elde edilen kümenin bu izometri altındaki görüntüsünü tanımlayın. Kâğıttan bir koniyi bir ana doğrusu boyunca kesip düzleştirirseniz ne elde edersiniz?
 :::
 
 ::: exercise exr:ffm-meridians {level=2}
-1. Birim kürenin $\theta = \theta_1$ ve $\theta = \theta_2$ meridyenleri, $0 < \theta_2 - \theta_1 \le \pi$ olmak üzere, kuzey kutbunda kesişir. Bu meridyenlerin orada $\mathbb{R}^3$ içindeki eğriler olarak hızlarını hesaplayın ve $\theta_2 - \theta_1$ açısıyla kesiştiklerini gösterin.
+1. Birim kürenin $\theta = \theta_1$ ve $\theta = \theta_2$ meridyenleri, $0 < \theta_2 - \theta_1 \le \pi$ olmak üzere, kuzey kutbunda kesişir. Bu meridyenlerin orada $\mathbb{R}^3$ içindeki eğriler olarak hız vektörlerini hesaplayın ve $\theta_2 - \theta_1$ açısıyla kesiştiklerini gösterin.
 2. Bu açıyı neden @eq:rsf-spherical haritasında @eq:ffm-angle ile bulamazsınız?
 3. @eq:ffm-loxodrome ile verilen loksodrom paralelleri hangi açıyla keser?
 :::
@@ -43,7 +43,7 @@ $S$, birim hızlı ve $f > 0$ olan bir $(f(s), g(s))$, $c \le s \le d$, profil e
 $Y = \psi(\varphi)$, Mercator haritasındaki yükseklik olsun.
 
 1. $\varphi = 2\arctan e^{Y} - \pi/2$ olduğunu gösterin ve $30^\circ$, $60^\circ$ ve $80^\circ$ enlemleri için $Y$'yi bulun.
-2. Grönland yaklaşık $72^\circ$ enlemindedir. Harita, aynı büyüklükte ve ekvatorda bulunan bir ülkeye göre alanını kaç kat büyütür?
+2. Grönland yaklaşık $72^\circ$ enlemindedir. Harita, aynı büyüklükte ve ekvatorda bulunan bir ülkeye göre alanını kaç katına çıkarır?
 3. Bir gemi sabit bir rotayla $\theta = 0$, $\varphi = 0$ noktasından $\theta = 90^\circ$, $\varphi = 60^\circ$ noktasına gidiyor. Rotanın meridyenlerle yaptığı $\beta$ açısını ve yarıçapı $6371$ km olan bir küre üzerinde yolun uzunluğunu bulun.
 :::
 
@@ -70,13 +70,13 @@ $S^2$ üzerindeki bir çember, $S^2$ ile $a^2 + b^2 + c^2 > d^2$ olan bir $ax + 
 ::: exercise exr:ffm-sphere-plane {level=3}
 1. Konform dönüşümlerin bileşkesinin konform olduğunu ve ölçek çarpanlarının çarpıldığını gösterin.
 2. Düzlemden, orijini çıkarılmış düzlem üzerine $\boldsymbol{\epsilon}(X, Y) = e^{Y}(\cos X, \sin X)$ dönüşümünün, ölçek çarpanı $e^{Y}$ olan konform bir dönüşüm olduğunu gösterin.
-3. $\boldsymbol{\epsilon}$ ile Mercator izdüşümünün bileşkesinin, yarım meridyen $C$ çıkarılmış küre üzerinde $\pi_{\mathbf{n}}$ stereografik izdüşümü olduğunu gösterin. $\pi_{\mathbf{n}}$'nin bir noktası çıkarılmış küreden düzlem üzerine konform bir dönüşüm olduğu ve iki kutbu da çıkarılmış küreyi bir noktası çıkarılmış düzlem üzerine götürdüğü sonucunu çıkarın.
+3. $\boldsymbol{\epsilon}$ ile Mercator izdüşümünün bileşkesinin, yarım meridyen $C$ çıkarılmış küre üzerinde $\pi_{\mathbf{n}}$ stereografik izdüşümü olduğunu gösterin. $\pi_{\mathbf{n}}$ dönüşümünün, bir noktası çıkarılmış küreden düzlem üzerine konform bir dönüşüm olduğu ve iki kutbu da çıkarılmış küreyi bir noktası çıkarılmış düzlem üzerine götürdüğü sonucunu çıkarın.
 :::
 
 ::: exercise exr:ffm-mercator-1569 {level=4}
-Gerardus Mercator, 1569'da denizciler için dünya haritasını yayımladı. Paralelleri, loksodromlar doğru olacak biçimde aralıkladı. Bunu integral hesabı kullanmadan ve $\psi$ formülü olmadan yaptı. 1599'da Edward Wright, aralığı küçük adımlarla enlemlerin sekantlarını toplayarak hesapladı.
+Gerardus Mercator, 1569'da denizciler için dünya haritasını yayımladı. Paralelleri, loksodromlar birer doğru olacak biçimde aralıkladı. Bunu analiz kullanmadan ve $\psi$ formülü olmadan yaptı. 1599'da Edward Wright, aralığı küçük adımlarla enlemlerin sekantlarını toplayarak hesapladı.
 
-1. $\Delta \sum_{k=1}^{n} \sec(k\Delta)$ toplamının neden $\psi(n\Delta)$ değerine yaklaşık olarak eşit olduğunu ve loksodromların doğru olması koşulunun neden $\psi' = \sec\varphi$ olmasını gerektirdiğini açıklayın.
+1. $\Delta \sum_{k=1}^{n} \sec(k\Delta)$ toplamının neden $\psi(n\Delta)$ değerine yaklaşık olarak eşit olduğunu ve loksodromların birer doğru olması koşulunun neden $\psi' = \sec\varphi$ olmasını gerektirdiğini açıklayın.
 2. Toplamı $\Delta = 1^\circ$ ile $60^\circ$'ye kadar hesaplayın. Bir de $k\Delta$ yerine orta noktalar $(k - \frac12)\Delta$ ile hesaplayın. İkisini de $\psi(60^\circ)$ ile karşılaştırın.
 :::
 
@@ -85,7 +85,7 @@ Lambert, 1772'de Dünya ve gök haritalarının çizimi üzerine notlarını yay
 
 1. Küreden düzlem içine $(\theta, \varphi) \mapsto (\theta, \sin\varphi)$ dönüşümünün alan koruyan olduğunu gösterin ve bunu @thm:ffm-archimedes ile ilişkilendirin.
 2. Boylamı $\theta$ ve kuzey kutbundan uzaklığı $\varepsilon$ olan noktanın görüntüsünün kutupsal koordinatları $(\rho(\varepsilon), \theta)$ olsun. Dönüşümün ancak ve ancak $\rho\rho' = \sin\varepsilon$ ise, yani Lambert'in denklemi sağlanırsa alan koruyan olduğunu ve $\rho = 2\sin(\varepsilon/2)$ olduğunu gösterin.
-3. Güney kutbu çıkarılmış kürenin yarıçapı $2$ olan açık daire üzerine gittiğini gösterin ve alanı kontrol edin.
+3. Güney kutbu çıkarılmış kürenin yarıçapı $2$ olan açık disk üzerine gittiğini gösterin ve alanı kontrol edin.
 :::
 
 ::: exercise exr:ffm-gauss1825 {level=4 source=gauss1825}

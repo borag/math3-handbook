@@ -19,7 +19,7 @@ $S$ bağlantılı bir yüzey olsun. $S$'nin iki noktası $\mathbf{p}$ ve $\mathb
 ::: lean def:geo-distance
 :::
 
-$S$ üzerindeki her eğri uzayda da bir eğridir, bu yüzden $d(\mathbf{p}, \mathbf{q}) \ge \lVert \mathbf{p} - \mathbf{q} \rVert$. Uzaklık yalnızca birinci temel forma bağlıdır, bu yüzden bir yerel izometri onu artırmaz ve bir izometri onu korur. En büyük alt sınıra ulaşılması gerekmez. Orijini çıkarılmış düzlemde $(-1, 0)$ ve $(1, 0)$ noktalarının uzaklığı $2$'dir ve bu yüzey üzerinde aralarındaki her eğri $2$'den uzundur.
+$S$ üzerindeki her eğri uzayda da bir eğridir, bu yüzden $d(\mathbf{p}, \mathbf{q}) \ge \lVert \mathbf{p} - \mathbf{q} \rVert$. Uzaklık yalnızca birinci temel forma bağlıdır, bu yüzden bir yerel izometri onu artırmaz ve bir izometri onu korur. En büyük alt sınıra ulaşılmayabilir. Orijini çıkarılmış düzlemde $(-1, 0)$ ve $(1, 0)$ noktalarının uzaklığı $2$'dir ve bu yüzey üzerinde aralarındaki her eğri $2$'den uzundur.
 
 ::: theorem thm:geo-locally-shortest (Radyal jeodezikler en kısa eğrilerdir)
 $V$, $\mathbf{p}$ noktasının yarıçapı $\varepsilon$ olan bir normal komşuluğu olsun ve $0 < \lVert \mathbf{w} \rVert = r < \varepsilon$ için $\mathbf{q} = \exp_{\mathbf{p}}(\mathbf{w})$ olsun. $\mathbf{p}$'den $\mathbf{q}$'ya giden $\boldsymbol{\gamma}(t) = \exp_{\mathbf{p}}(t\mathbf{w}/r)$, $0 \le t \le r$, radyal jeodeziğinin uzunluğu $r$'dir. $S$ üzerinde $\mathbf{p}$'den $\mathbf{q}$'ya giden her parçalı pürüzsüz eğrinin uzunluğu en az $r$'dir. Uzunluk $r$ ise eğri $\boldsymbol{\gamma}$ boyunca ilerler ve parametresi, $\boldsymbol{\gamma}$'nın parametresinin monoton bir fonksiyonudur. Özel olarak $d(\mathbf{p}, \mathbf{q}) = r$.
@@ -37,7 +37,7 @@ Uzunluk $r$ ise bütün eşitsizlikler eşitliktir. Eğrinin $[a, a_0]$ üzerind
 Şimdi $\boldsymbol{\alpha}$ eğrisi $V$'den çıksın ve $r < r' < \varepsilon$ olsun. $\exp_{\mathbf{p}}(\overline{B}_{r'}(\mathbf{0}))$ kümesi kompakttır, bu yüzden $S$ içinde kapalıdır ve $\exp_{\mathbf{p}}(B_{r'}(\mathbf{0}))$ açık kümesini içerir. $t_1$, $\boldsymbol{\alpha}(t_1) \notin \exp_{\mathbf{p}}(B_{r'}(\mathbf{0}))$ olan ilk an olsun. O zaman $\boldsymbol{\alpha}(t_1)$ noktası yarıçapı $r'$ olan jeodezik çember üzerindedir ve ilk duruma göre $\boldsymbol{\alpha}$'nın $[a, t_1]$ üzerindeki kısmının uzunluğu en az $r' > r$'dir.
 :::
 
-Demek ki bir jeodezik, yeterince yakın olan her iki noktası arasında en kısa eğridir. Küre üzerinde her $\varepsilon \le \pi$ bir normal komşuluk verir. Bu yüzden $r < \pi$ uzaklığındaki iki nokta arasında büyük çemberin kısa yayı, parametre farkıyla, aralarındaki tek en kısa eğridir. @exr:geo-sphere-shortest bunu başka bir yolla ispatlar.
+Demek ki bir jeodezik, yeterince yakın olan herhangi iki noktası arasında en kısa eğridir. Küre üzerinde her $\varepsilon \le \pi$ bir normal komşuluk verir. Bu yüzden $r < \pi$ uzaklığındaki iki nokta arasında büyük çemberin kısa yayı, parametre farkıyla, aralarındaki tek en kısa eğridir. @exr:geo-sphere-shortest bunu başka bir yolla ispatlar.
 
 ## Birinci varyasyon
 
@@ -83,7 +83,7 @@ $f \colon [a, b] \to \mathbb{R}$ pürüzsüz olsun, her $(t_{i-1}, t_i)$ üzerin
 Şimdi bir $t_j$ köşesi seçin. $\mathbf{P}$, $t_j$ yakınında $\boldsymbol{\alpha}$ boyunca $\mathbf{P}(t_j) = \Delta\boldsymbol{\alpha}'(t_j)$ olan paralel alan olsun ve $g$, $g(t_j) = 1$ olan, $t_j$ çevresinde başka hiçbir $t_i$ içermeyen küçük bir aralığın dışında sıfır olan pürüzsüz bir fonksiyon olsun. $\mathbf{W} = g\,\mathbf{P}$ ile @eq:geo-first-variation içindeki integral ilk adım gereğince $0$'dır ve toplam $\lVert \Delta\boldsymbol{\alpha}'(t_j) \rVert^2$ olur. Demek ki $\boldsymbol{\alpha}'$ için $t_j$'de sıçrama yoktur. $t_j$'deki iki parça, $t_j$'de aynı noktaya ve aynı hıza sahip jeodeziklerdir, bu yüzden @thm:geo-existence gereğince tek bir jeodeziğin parçalarıdır.
 :::
 
-Sabit hız koşulu hiçbir şeye mal olmaz: en kısa uzunluktaki bir eğri, uzunluğunu değiştirmeyen yay uzunluğu parametresiyle yeniden parametrize edilebilir. Dolayısıyla her en kısa eğri bir jeodezik boyunca ilerler. Bir en kısa eğri, noktası çıkarılmış düzlemin gösterdiği gibi var olmak zorunda değildir ve kürenin iki zıt noktasının gösterdiği gibi tek olmak zorunda değildir. G8'deki Hopf-Rinow teoremi varlık için bir koşul verir: her jeodezik bütün $t$ değerleri için tanımlıysa herhangi iki nokta en kısa bir jeodezikle birleştirilir.
+Sabit hız koşulu hiçbir şeye mal olmaz: en kısa uzunluktaki bir eğri, uzunluğunu değiştirmeyen yay uzunluğu parametresiyle yeniden parametrize edilebilir. Dolayısıyla her en kısa eğri bir jeodezik boyunca ilerler. Bir en kısa eğri, bir noktası çıkarılmış düzlemin gösterdiği gibi var olmak zorunda değildir ve kürenin iki zıt noktasının gösterdiği gibi tek olmak zorunda değildir. G8'deki Hopf-Rinow teoremi varlık için bir koşul verir: her jeodezik bütün $t$ değerleri için tanımlıysa herhangi iki nokta en kısa bir jeodezikle birleştirilir.
 
 ::: check chk:geo-shortest
 1. Birim küre üzerinde $d(\mathbf{p}, -\mathbf{p})$ kaçtır? $\mathbf{p}$ ile $-\mathbf{p}$ noktalarını kaç en kısa eğri birleştirir?

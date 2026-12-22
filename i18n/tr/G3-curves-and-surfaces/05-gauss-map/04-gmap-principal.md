@@ -21,14 +21,14 @@ $W_{\mathbf{p}}$ şekil operatörünün $k_1 \ge k_2$ özdeğerlerine $S$ yüzey
 
 Asli eğrilikler yönlendirmeyle birlikte işaret değiştirir ve bu durumda $k_1$ ile $k_2$ adlarını değiş tokuş eder. $k_1 > k_2$ ise işaret farkıyla iki asli doğrultu vardır: $\pm\mathbf{e}_1$ ve $\pm\mathbf{e}_2$. Bu doğrultular ortogonaldir. $k_1 = k_2$ ise $T_{\mathbf{p}}S$ uzayının her birim vektörü bir asli doğrultudur.
 
-Dış normalli birim kürede @ex:gmap-forms gereğince $W = -\mathrm{id}$ olur, dolayısıyla $k_1 = k_2 = -1$ bulunur. Dış normalli $r$ yarıçaplı silindirde, doğruların doğrultusu olan $(0, 0, 1)$ doğrultusunun özdeğeri $0$, yatay doğrultunun özdeğeri $-1/r$ olur, yani $k_1 = 0$ ve $k_2 = -1/r$ olur. $z = xy$ eyerinin orijinde, $W$ operatörünün $(1, 0, 0)$, $(0, 1, 0)$ tabanındaki matrisinin elemanları $0, 1, 1, 0$ olur. Böylece $(1, 1, 0)/\sqrt{2}$ doğrultusunda $k_1 = 1$, $(1, -1, 0)/\sqrt{2}$ doğrultusunda $k_2 = -1$ olur.
+Dış normalli birim kürede @ex:gmap-forms gereğince $W = -\mathrm{id}$ olur, dolayısıyla $k_1 = k_2 = -1$ bulunur. Dış normalli $r$ yarıçaplı silindirde, ana doğruların doğrultusu olan $(0, 0, 1)$ doğrultusunun özdeğeri $0$, yatay doğrultunun özdeğeri $-1/r$ olur, yani $k_1 = 0$ ve $k_2 = -1/r$ olur. $z = xy$ eyeri için orijinde $W$ operatörünün $(1, 0, 0)$, $(0, 1, 0)$ tabanındaki matrisinin elemanları $0, 1, 1, 0$ olur. Böylece $(1, 1, 0)/\sqrt{2}$ doğrultusunda $k_1 = 1$, $(1, -1, 0)/\sqrt{2}$ doğrultusunda $k_2 = -1$ olur.
 
 ## Euler formülü
 
 ::: theorem thm:gmap-euler (Euler formülü)
 $\mathbf{e}_1$, $\mathbf{e}_2$, $\mathbf{p}$ noktasında $k_1$, $k_2$ asli eğriliklerine karşılık gelen ortonormal asli doğrultular olsun. $\mathbf{T} = \cos\theta\,\mathbf{e}_1 + \sin\theta\,\mathbf{e}_2$ birim vektörünün normal eğriliği şudur:
 $$ k_n(\theta) = II_{\mathbf{p}}(\mathbf{T}) = k_1 \cos^2\theta + k_2 \sin^2\theta . $$ {#eq:gmap-euler}
-Özellikle $k_1$, $\mathbf{p}$ noktasındaki en büyük normal eğrilik, $k_2$ ise en küçük normal eğriliktir.
+Özel olarak $k_1$, $\mathbf{p}$ noktasındaki en büyük normal eğrilik, $k_2$ ise en küçük normal eğriliktir.
 :::
 
 ::: proof
@@ -63,7 +63,7 @@ Bir düzlemin bütün noktaları $k = 0$ ile göbek noktasıdır. $r$ yarıçapl
 Bağlantılı bir regüler $S$ yüzeyinin bütün noktaları göbek noktasıysa $S$ bir düzlemin ya da bir kürenin içinde kalır.
 :::
 
-İspat @exr:gmap-umbilical-proof ile verilir. Bir haritada $\mathbf{N}_u = -k\,\mathbf{x}_u$ ve $\mathbf{N}_v = -k\,\mathbf{x}_v$ olur ve karışık kısmi türevlerin eşitliği $k$ sayısının sabit olmasını gerektirir. $k = 0$ ise normal sabittir ve harita bir düzlemde yer alır. $k \ne 0$ ise $\mathbf{x} + \mathbf{N}/k$ noktası sabittir ve harita bu noktanın çevresindeki bir küre üzerinde yer alır. Bağlantılılık, sonucu bir haritadan $S$ yüzeyinin tamamına taşır.
+İspat @exr:gmap-umbilical-proof ile verilir. Bir haritada $\mathbf{N}_u = -k\,\mathbf{x}_u$ ve $\mathbf{N}_v = -k\,\mathbf{x}_v$ olur ve karışık kısmi türevlerin eşitliği $k$ sayısının sabit olmasını gerektirir. $k = 0$ ise normal sabittir ve harita bir düzlemde yer alır. $k \ne 0$ ise $\mathbf{x} + \mathbf{N}/k$ noktası sabittir ve harita merkezi bu nokta olan bir küre üzerinde yer alır. Bağlantılılık, sonucu bir haritadan $S$ yüzeyinin tamamına taşır.
 
 ::: check chk:gmap-principal
 1. $k_1 = 3$ ve $k_2 = 1$ olan bir noktada, $\mathbf{e}_1$ ile $60^\circ$ açı yapan doğrultuda normal eğriliği ve $k_n = 2$ olduğu doğrultuları bulun.

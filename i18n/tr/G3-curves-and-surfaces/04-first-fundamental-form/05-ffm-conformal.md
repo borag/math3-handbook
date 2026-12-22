@@ -87,7 +87,7 @@ Dönüşüm her noktayı $z$ ekseninden yatay olarak uzaklaştırıp $Z$ üzerin
 Paraleller $1/\cos\varphi$ çarpanıyla uzar, meridyenler $\cos\varphi$ çarpanıyla kısalır ve iki etki birbirini götürür. @fig:ffm-archimedes kürenin bir kuşağını ve görüntüsünü gösteriyor. $z_0 < z_1$ yükseklikleri arasındaki kuşak, yüksekliği $z_1 - z_0$ ve alanı $2\pi (z_1 - z_0)$ olan, silindirin bir bandına gider. Bu, @ex:ffm-cap kuralını ispatlar ve $z_0 = -1$, $z_1 = 1$ ile bütün küre için $4\pi$ verir. Arşimet her iki olguyu da *Küre ve Silindir Üzerine* adlı eserinde ispatladı. @sec:ffm-isometries ile düzleme açıldığında dönüşüm, Lambert'in alan koruyan dünya haritası olur (@exr:ffm-lambert).
 
 ::: figure fig:ffm-archimedes {fig=g3-ffm-archimedes width=0.7}
-$Z$ silindirinin içindeki birim küre. Her nokta eksenden yatay olarak uzaklaşıp silindire taşınır. Kürenin taralı kuşağı ile silindir üzerindeki aynı yükseklikteki bandın alanları eşittir.
+$Z$ silindirinin içindeki birim küre. Her nokta eksenden yatay olarak uzaklaşıp silindire taşınır. Kürenin gölgeli kuşağı ile silindir üzerindeki aynı yükseklikteki bandın alanları eşittir.
 :::
 
 ## İkisi birden

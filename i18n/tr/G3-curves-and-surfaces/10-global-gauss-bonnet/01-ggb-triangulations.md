@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yerel Gauss-Bonnet teoremi basit bölge için geçerlidir: tek bir sınır eğrisi olan ve içi tek bir haritada yer alan bir bölge. Küre basit bölge değildir, simit çevresindeki bir şerit de değildir. Bunlara ulaşmak için onları parçalara keseriz. Her parça, üç köşesi olan basit bir bölgedir. Bölüm boyunca $S$, Gauss dönüşümü $\mathbf{N}$ olan yönlendirilmiş bir yüzeydir.
+Yerel Gauss-Bonnet teoremi basit bölge için geçerlidir: tek bir sınır eğrisi olan ve bu eğri, içiyle birlikte tek bir haritada yer alan bir bölge. Küre basit bölge değildir, simit çevresindeki bir şerit de değildir. Bunlara ulaşmak için onları parçalara keseriz. Her parça, üç köşesi olan basit bir bölgedir. Bölüm boyunca $S$, Gauss dönüşümü $\mathbf{N}$ olan yönlendirilmiş bir yüzeydir.
 
 ## Regüler bölgeler
 
@@ -14,7 +14,7 @@ Yerel Gauss-Bonnet teoremi basit bölge için geçerlidir: tek bir sınır eğri
 $S$ içindeki sınırı sonlu sayıda ayrık basit kapalı eğrinin birleşimi olan ve bu eğrilerin her biri bir eğrisel çokgen (@def:lgb-curvilinear-polygon) olan bir $R \subseteq S$ [[compact-set|kompakt kümesine]] $S$'nin bir **regüler bölge**si (regular region) denir. Sınır boş olabilir.
 :::
 
-Kompakt bir yüzey, sınırı boş olan bir regüler bölgedir. Basit bölge, tek sınır eğrisi olan bir regüler bölgedir. Bir kürenin iki enlemi arasındaki kapalı şerit iki sınır eğrisi olan bir regüler bölgedir, iki küçük dairesi çıkarılmış bir simit de öyledir. Kapalı bir yarı düzlem regüler bölge değildir, çünkü kompakt değildir.
+Kompakt bir yüzey, sınırı boş olan bir regüler bölgedir. Basit bölge, tek sınır eğrisi olan bir regüler bölgedir. Bir kürenin iki enlemi arasındaki kapalı şerit iki sınır eğrisi olan bir regüler bölgedir, iki küçük diski çıkarılmış bir simit de öyledir. Kapalı bir yarı düzlem regüler bölge değildir, çünkü kompakt değildir.
 
 Her sınır eğrisini, $R$ solunda kalacak biçimde yönlendiririz, @def:lgb-simple-region tanımındaki gibi: bir kenarın her noktasında $\mathbf{N} \times \boldsymbol{\alpha}'$ vektörü $R$'nin içine doğru bakar. Bu yönlendirmeyle eğriler, $R$'nin [pozitif yönlendirilmiş sınır]{.idx}ını oluşturur. Birim kürenin iki enlemi arasındaki şeritte, dış normalle, alt enlem doğuya, üst enlem batıya doğru ilerler.
 
@@ -39,7 +39,7 @@ Ortak ayrıtı olan iki üçgen, her biri pozitif yönlendirilmiş sınırını 
 Üçgenlemeler vardır ve istediğimiz kadar ince yapılabilirler. Teorem topolojik yüzeyler için 1925'te Radó tarafından ispatlandı [@rado1925]. Pürüzsüz bir yüzeyin regüler bölgesi için, bizim yaptığımız gibi, ayrıtların pürüzsüz eğriler olması da istenebilir. Teoremi söyleriz ama ispatlamayız.
 
 ::: theorem thm:ggb-triangulations-exist (Üçgenlemeler vardır)
-$R$, $S$'nin bir regüler bölgesi olsun ve $\{W_j\}$, $S$'nin $R$'yi örten açık kümelerinden oluşan bir aile olsun. $P$, $R$'nin sınırında olmayan noktalarından oluşan sonlu bir küme olsun. O zaman $R$'nin öyle bir üçgenlemesi vardır ki her üçgen $W_j$ kümelerinden birinde yer alır ve $R$'nin bir sınır eğrisinin her köşesi bir köşedir. Aynı üçgenlemede $P$'nin her noktası bir üçgenin içindedir, bir ayrıtın üzerinde değildir.
+$R$, $S$'nin bir regüler bölgesi olsun ve $\{W_j\}$, $S$'nin $R$'yi örten açık kümelerinden oluşan bir aile olsun. $P$, $R$'nin sınırında olmayan noktalarından oluşan sonlu bir küme olsun. O zaman $R$'nin öyle bir üçgenlemesi vardır ki her üçgen $W_j$ kümelerinden birinde yer alır ve $R$'nin bir sınır eğrisinin her köşesi üçgenlemenin de bir köşesidir. Aynı üçgenlemede $P$'nin her noktası bir üçgenin içindedir, bir ayrıtın üzerinde değildir.
 :::
 
 ## İki örnek
@@ -65,7 +65,7 @@ Yedi köşeli simit. $14$ üçgen, üçgen kafesin bir şeridi üzerinde yer al�
 :::
 
 ::: check chk:ggb-triangulations
-1. $z = 0$ düzleminde $x^2 + y^2 \le 1$ kapalı dairesi bir regüler bölge midir? Kapalı $[0, 1]^2$ karesi bir regüler bölge midir?
+1. $z = 0$ düzleminde $x^2 + y^2 \le 1$ kapalı diski bir regüler bölge midir? Kapalı $[0, 1]^2$ karesi bir regüler bölge midir?
 2. Köşeleri $\pm\mathbf{e}_1$, $\pm\mathbf{e}_2$, $\pm\mathbf{e}_3$ olan sekizyüzlü $S^2$ üzerine izdüşürülür. Sekiz üçgeni anlatın.
 3. $m = n = 2$ olan simit ızgarası neden koşul 2'yi sağlamaz?
 :::

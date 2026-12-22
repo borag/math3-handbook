@@ -10,12 +10,12 @@ Sabunlu suya daldırılan bir tel çerçeve, üzerinde bir zarla çıkar ve bu z
 
 ## Sabun zarları
 
-Bir sabun zarının yüzey gerilimi, zarın içinde birim uzunluk başına düşen ve her yönde aynı olan bir kuvvettir. Zarın enerjisi bu gerilimle alanının çarpımıdır. Dengede alan, çerçeveyi sabit tutan her küçük deformasyon için kritiktir, bu yüzden zar @cor:msf-critical gereğince minimaldir. Açık bir zarın iki yanındaki basınç aynıdır. Bir sabun köpüğünün içindeki basınç daha yüksektir ve köpüğün ortalama eğriliği sabittir, ama $0$ değildir.
+Bir sabun zarının yüzey gerilimi, zarın içinde birim uzunluk başına düşen ve her yönde aynı olan bir kuvvettir. Zarın enerjisi bu gerilimle alanının çarpımıdır. Dengede alan, çerçeveyi sabit tutan her küçük deformasyon için kritiktir, bu yüzden zar @cor:msf-critical gereğince minimaldir. Açık bir zarın iki yanındaki basınç aynıdır. Bir sabun baloncuğunun içindeki basınç daha yüksektir ve baloncuğun ortalama eğriliği sabittir, ama $0$ değildir.
 
 Plateau bu türden birçok deney yaptı ve 1873'te yayımladı [@plateau1873]. Onun adını taşıyan soru daha eskidir; Lagrange bu soruyu grafikler için sormuştu.
 
 ::: definition def:msf-plateau-problem (Plateau problemi)
-$\mathbb{R}^3$ içinde verilen basit bir kapalı $\Gamma$ eğrisi için sınırı $\Gamma$ olan ve daire tipinde bir minimal yüzey arayan probleme **Plateau problemi** (Plateau's problem) denir.
+$\mathbb{R}^3$ içinde verilen basit bir kapalı $\Gamma$ eğrisi için sınırı $\Gamma$ olan ve disk tipinde bir minimal yüzey arayan probleme **Plateau problemi** (Plateau's problem) denir.
 :::
 
 ::: lean def:msf-plateau-problem
@@ -24,10 +24,10 @@ $\mathbb{R}^3$ içinde verilen basit bir kapalı $\Gamma$ eğrisi için sınır�
 Bir düzlemdeki eğri için cevap, eğrinin içinde kalan düzlem bölgesidir. Uzay eğrileri için genel bir formül bilinmiyor. Douglas ve Radó problemi 1930 ve 1931'de şu biçimde çözdü [@douglas1931; @rado1930].
 
 ::: theorem thm:msf-douglas-rado (Douglas ve Radó)
-$\Gamma$, $\mathbb{R}^3$ içinde sonlu uzunlukta basit bir kapalı eğri olsun. Kapalı birim daireden $\mathbb{R}^3$'e giden ve birim çemberi $\Gamma$ üzerine birebir gönderen sürekli bir $\mathbf{x}$ dönüşümü vardır. Koordinatları açık dairede harmoniktir ve orada $E = G$ ve $F = 0$ olur. Daireden giden ve sınırı $\Gamma$ olan bu türden bütün dönüşümler arasında en küçük alan bu dönüşümündür.
+$\Gamma$, $\mathbb{R}^3$ içinde sonlu uzunlukta basit bir kapalı eğri olsun. Kapalı birim diskten $\mathbb{R}^3$'e giden ve birim çemberi $\Gamma$ üzerine birebir gönderen sürekli bir $\mathbf{x}$ dönüşümü vardır. Koordinatları açık diskte harmoniktir ve orada $E = G$ ve $F = 0$ olur. Diskten giden ve sınırı $\Gamma$ olan bu türden bütün dönüşümler arasında en küçük alan bu dönüşümündür.
 :::
 
-Dönüşüm, açık dairenin $E = G = 0$ olan yalıtılmış noktalarında regüler olmayabilir. @eq:msf-laplace gereğince bu noktalar dışında bir minimal yüzeydir. Sonraki çalışmalar, en küçük alanlı bir çözümün dairenin içinde böyle noktalar taşımadığını gösterdi. Douglas'ın ispatı alan yerine $\frac12 \iint (\lVert \mathbf{x}_u \rVert^2 + \lVert \mathbf{x}_v \rVert^2) \, du \, dv$ enerjisini minimize eder ve @exr:msf-douglas-source alıştırması bunun nedenini açıklar.
+Dönüşüm, açık diskin $E = G = 0$ olan yalıtılmış noktalarında regüler olmayabilir. @eq:msf-laplace gereğince bu noktalar dışında bir minimal yüzeydir. Sonraki çalışmalar, en küçük alanlı bir çözümün diskin içinde böyle noktalar taşımadığını gösterdi. Douglas'ın ispatı alan yerine $\frac12 \iint (\lVert \mathbf{x}_u \rVert^2 + \lVert \mathbf{x}_v \rVert^2) \, du \, dv$ enerjisini minimize eder ve @exr:msf-douglas-source alıştırması bunun nedenini açıklar.
 
 ## İki halka
 
@@ -95,10 +95,10 @@ func CatenoidArea(a, c float64) float64 {
 
 Testler $t^* = 1.199679$ ve $c^* = 0.662743$ değerlerini bulur. $c = 0.5$ için $a_1 = 0.848338$ ve $a_2 = 0.235095$ bulurlar ve merkezî farklar her iki katenoitte de $\lvert H \rvert < 10^{-5}$ verir. Halkalar arasındaki parçanın alanı $\pi a(2c + a\sinh(2c/a))$'dır, çünkü @eq:msf-revolution haritasında $\sqrt{EG - F^2} = a\cosh^2(z/a)$ olur. $c = 0.5$ için geniş katenoidin alanı $5.9918$, dar olanın alanı $6.8457$'dir.
 
-İki katenoit de minimaldir, ama yalnızca geniş olan bir sabun zarı olabilir. Zar, her halkada bir tane olmak üzere alanı $2\pi$ olan iki düz daire de olabilir. Üç alan @fig:msf-catenoid-break içindeki resimde görülür. $c$, $c_G \approx 0.5277$'nin altındayken geniş katenoidin alanı dairelerinkinden azdır. $c_G$ ile $c^*$ arasında kritik ve kararlıdır, ama iki dairenin alanı daha azdır. Halkalar $c^*$'ı aşacak kadar açıldığında zar belinde incelir ve kopar, geriye iki daire kalır.
+İki katenoit de minimaldir, ama yalnızca geniş olan bir sabun zarı olabilir. Zar, her halkada bir tane olmak üzere alanı $2\pi$ olan iki düz disk de olabilir. Üç alan @fig:msf-catenoid-break içindeki resimde görülür. $c$, $c_G \approx 0.5277$'nin altındayken geniş katenoidin alanı disklerinkinden azdır. $c_G$ ile $c^*$ arasında geniş katenoit kritik ve kararlıdır, ama iki diskin alanı daha azdır. Halkalar $c^*$'ı aşacak kadar açıldığında zar belinde incelir ve kopar, geriye iki disk kalır.
 
 ::: figure fig:msf-catenoid-break {fig=g3-msf-catenoid-break width=0.7}
-Geniş katenoidin, dar katenoidin ve iki dairenin alanları, halkaların yarı uzaklığı $c$'ye göre. Geniş katenoit $c < c_G \approx 0.5277$ için en küçük alana sahiptir. İki katenoit $c^* \approx 0.6627$'de birleşir ve bunun ötesinde yalnızca daireler kalır.
+Geniş katenoidin, dar katenoidin ve iki diskin alanları, halkaların yarı uzaklığı $c$'ye göre. Geniş katenoit $c < c_G \approx 0.5277$ için en küçük alana sahiptir. İki katenoit $c^* \approx 0.6627$'de birleşir ve bunun ötesinde yalnızca diskler kalır.
 :::
 
 ## Bernstein teoremi
@@ -109,7 +109,7 @@ Bütün düzlemdeki harmonik fonksiyonlar, $x^2 - y^2$ ya da $e^x\cos y$ gibi, b
 $h$, grafiği minimal olan ve bütün $\mathbb{R}^2$ üzerinde tanımlı pürüzsüz bir fonksiyon olsun. O zaman $h$ afindir ve grafik bir düzlemdir.
 :::
 
-Bernstein bunu 1915'te ispatladı [@bernstein1915]. **Bernstein teoremi** (Bernstein's theorem) bütün düzlemi gerektirir. Scherk yüzeyi, $(-\pi/2, \pi/2)^2$ üzerinde bir düzlem olmayan bir minimal grafiktir. Aynı soru daha yüksek boyutlarda, $\mathbb{R}^n$ üzerindeki bir minimal grafiğin bir hiperdüzlem olup olmadığını sorar. Cevap $n \le 7$ için evettir ve Bombieri, De Giorgi ve Giusti 1969'da $n \ge 8$ için hayır olduğunu gösterdi [@bombieri1969].
+Bernstein bunu 1915'te ispatladı [@bernstein1915]. **Bernstein teoremi** (Bernstein's theorem) bütün düzlemi gerektirir. Scherk yüzeyi, $(-\pi/2, \pi/2)^2$ üzerinde bir düzlem olmayan bir minimal grafiktir. Aynı soru daha yüksek boyutlarda, bütün $\mathbb{R}^n$ üzerindeki bir minimal grafiğin bir hiperdüzlem olup olmadığını sorar. Cevap $n \le 7$ için evettir ve Bombieri, De Giorgi ve Giusti 1969'da $n \ge 8$ için hayır olduğunu gösterdi [@bombieri1969].
 
 Gömülü olan ve toplam eğriliği sonlu olan tam minimal yüzeyler için düzlem ve katenoit iki yüzyıl boyunca bilinen tek örnekti. Costa 1984'te üç uçlu, cinsi bir olan yeni bir örnek buldu [@costa1984] ve Hoffman ile Meeks onun kendisiyle kesişmediğini ispatladı [@hoffman1985]. O zamandan beri böyle birçok yüzey bulundu ve @exr:msf-costa-source alıştırması Costa yüzeyinin toplam eğriliğini hesaplar.
 
@@ -166,7 +166,7 @@ $[-1.2, 1.2]^2$ karesinde $n = 8$, $16$ ve $32$ için, Scherk yüzeyi karşısı
 :::
 
 ::: check chk:msf-plateau
-1. Plateau problemi bir düzlemdeki çember için ne verir? Paralel düzlemlerdeki iki çember için cevap daire tipinde midir?
-2. $c = 0.6$ için hangisinin alanı daha küçüktür: geniş katenoidin mi, iki dairenin mi?
+1. Plateau problemi bir düzlemdeki çember için ne verir? Paralel düzlemlerdeki iki çember için cevap disk tipinde midir?
+2. $c = 0.6$ için hangisinin alanı daha küçüktür: geniş katenoidin mi, iki diskin mi?
 3. $h$ noktanın yakınında sabit olduğunda @eq:msf-relax neden dört komşunun ortalamasına indirgenir?
 :::

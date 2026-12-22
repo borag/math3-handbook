@@ -11,7 +11,7 @@ Bir yüzeyin her noktasını normali boyunca aynı $t$ uzaklığı kadar kaydır
 ## Paralel bir yüzeyin eğrilikleri
 
 ::: definition def:gcv-parallel-surface (Paralel yüzey)
-$S$, birim normali $\mathbf{N}$ olan yönlendirilmiş bir yüzey olsun ve $t$ bir sayı olsun. $\mathbf{p} + t\,\mathbf{N}(\mathbf{p})$, $\mathbf{p} \in S$ noktalarının $S^t$ kümesine, $S$'nin $t$ uzaklığındaki **paralel yüzey** (parallel surface) denir. $S$'nin bir $\mathbf{x}$ haritası $\mathbf{x}^t = \mathbf{x} + t\,\mathbf{N}$ dönüşümünü verir.
+$S$, birim normali $\mathbf{N}$ olan yönlendirilmiş bir yüzey olsun ve $t$ bir sayı olsun. $\mathbf{p} + t\,\mathbf{N}(\mathbf{p})$, $\mathbf{p} \in S$ noktalarının $S^t$ kümesine, $S$ için $t$ uzaklığındaki **paralel yüzey** (parallel surface) denir. $S$'nin bir $\mathbf{x}$ haritası $\mathbf{x}^t = \mathbf{x} + t\,\mathbf{N}$ dönüşümünü verir.
 :::
 
 ::: lean def:gcv-parallel-surface
@@ -39,7 +39,7 @@ Dışa doğru normali olan $r$ yarıçaplı küre için $k_i = -1/r$ olur ve par
 $1 - tk_i$ çarpanı, $t = 1/k_i$ için, yani asli eğriliğin merkezi olan $\mathbf{p} + \mathbf{N}/k_i$ noktasında sıfır olur. Bu merkezler $S$'nin [odak kümesi]{.idx}ni oluşturur ve paralel yüzeyler bu kümeyle kesiştikleri yerde tekildir. Aynı durum düzlemde de olur: birim normali $\mathbf{n}$ ve işaretli eğriliği $\kappa$ olan bir $\boldsymbol{\alpha}$ eğrisi için $(\boldsymbol{\alpha} + t\mathbf{n})' = (1 - t\kappa)\,\boldsymbol{\alpha}'$ olur ve paralel eğrilerinin evolütü üzerinde sivri uçları vardır; @fig:gcv-parallel içindeki resim bunu gösterir.
 
 ::: figure fig:gcv-parallel {fig=g3-gcv-parallel width=0.62}
-Yarı eksenleri $2$ ve $1.4$ olan bir elips (kalın), içe doğru normali boyunca $-0.5$, $0.5$ ve $1.7$ uzaklıklarındaki paralel eğrileri (ince) ve evolütü, yani eğrilik merkezlerinin eğrisi (kesikli). $1.7$ uzaklığındaki eğrinin, $1 - t\kappa = 0$ olan evolüt üzerinde dört sivri ucu vardır.
+Yarı eksenleri $2$ ve $1.4$ olan bir elips (kalın), içe doğru normali boyunca $-0.5$, $0.5$ ve $1.7$ uzaklıklarındaki paralel eğrileri (ince) ve evolütü, yani eğrilik merkezlerinin eğrisi (kesikli). $1.7$ uzaklığındaki eğrinin evolüt üzerinde, $1 - t\kappa = 0$ olan noktalarda dört sivri ucu vardır.
 :::
 
 ## Steiner formülü

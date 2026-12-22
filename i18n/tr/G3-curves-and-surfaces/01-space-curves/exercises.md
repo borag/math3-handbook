@@ -51,7 +51,7 @@ $K$, $K^{\mathsf T} = -K$ koşulunu sağlayan gerçek bir $3 \times 3$ matris ol
 :::
 
 ::: exercise exr:scv-cylinder {level=3}
-$\boldsymbol{\beta}$, $\mathbf{T} \cdot \mathbf{u} = \cos\theta$, $0 < \theta < \pi$ koşulunu sağlayan birim hızlı bir genel helis olsun. $\boldsymbol{\beta}_\perp = \boldsymbol{\beta} - (\boldsymbol{\beta} \cdot \mathbf{u})\mathbf{u}$, bu eğrinin $\mathbf{u}$'ya dik düzleme izdüşümü olsun. $\boldsymbol{\beta}_\perp$'nin hızının $\sin\theta$, eğriliğinin $\kappa/\sin^2\theta$ olduğunu gösterin. Bir genel helisin, bir düzlem eğrisi üzerindeki silindirde bulunduğunu ve $\kappa$ sabit olduğunda dairesel helis olduğu sonucunu çıkarın.
+$\boldsymbol{\beta}$, $\mathbf{T} \cdot \mathbf{u} = \cos\theta$, $0 < \theta < \pi$ koşulunu sağlayan birim hızlı bir genel helis olsun. $\boldsymbol{\beta}_\perp = \boldsymbol{\beta} - (\boldsymbol{\beta} \cdot \mathbf{u})\mathbf{u}$, bu eğrinin $\mathbf{u}$'ya dik düzleme izdüşümü olsun. $\boldsymbol{\beta}_\perp$'nin hızının $\sin\theta$, eğriliğinin $\kappa/\sin^2\theta$ olduğunu gösterin. Bir genel helisin, bir düzlem eğrisi üzerindeki silindirde bulunduğu ve $\kappa$ sabit olduğunda dairesel helis olduğu sonucunu çıkarın.
 :::
 
 ::: exercise exr:scv-osculating-sphere {level=3}

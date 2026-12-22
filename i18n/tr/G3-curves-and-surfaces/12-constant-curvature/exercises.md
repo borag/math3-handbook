@@ -21,7 +21,7 @@ $\pi/2 < v < \pi$ için $\mathbf{x}(v, \lambda) = \big( \sin v\cos\lambda, \ \si
 :::
 
 ::: exercise exr:ccs-pseudosphere-area {level=1}
-1. Psödoküre alanının $2\pi$ olduğunu gösterin.
+1. Psödokürenin alanının $2\pi$ olduğunu gösterin.
 2. Psödoküre ve eksen bir dönel cisim sınırlar. Bu cismin hacminin $\pi/3$ olduğunu gösterin.
 3. Her iki sayıyı yarıçapı $1$ olan bir yarım kürenin sayılarıyla karşılaştırın.
 :::
@@ -30,7 +30,7 @@ $\pi/2 < v < \pi$ için $\mathbf{x}(v, \lambda) = \big( \sin v\cos\lambda, \ \si
 Bu alıştırma, @thm:ccs-hyperbolic-geodesics teoreminin ispatını kullanmadan $\mathbb{H}$'nin jeodeziklerini izometrilerinden bulur.
 
 1. $u = 0$, $v = e^t$ çiftinin @eq:ccs-hyperbolic-geodesics denklemini sağladığını gösterin.
-2. $z \mapsto z/\lvert z \rvert^2$ evirmesinin $u = 1$ yarı doğrusunu $\lvert z - \frac12 \rvert = \frac12$, $v > 0$ yarım çemberine gönderdiğini gösterin.
+2. $z \mapsto z/\lvert z \rvert^2$ evirmesinin $u = 1$ yarı doğrusunu $\lvert z - \frac12 \rvert = \frac12$, $v > 0$ yarım çemberi üzerine gönderdiğini gösterin.
 3. Bir izometri jeodezikleri jeodeziklere gönderir. Bunu ve @thm:ccs-hyperbolic-curvature teoremindeki izometrileri kullanarak $(u - a)^2 + v^2 = r^2$, $v > 0$ biçimindeki her yarım çemberin bir jeodezik taşıdığını gösterin.
 :::
 
@@ -59,7 +59,7 @@ $T$, köşeleri $A = (0, 1)$, $B = (0, 2)$ ve $C = (1, 1)$ olan, $\mathbb{H}$ i�
 Bu alıştırma, @thm:ccs-revolution teoremindeki $K = -1$ olan yüzeyleri, @thm:ccs-minding teoreminin gerektirdiği gibi $\mathbb{H}$ parçaları olarak yazar.
 
 1. Hiperboloit türünün metriği $ds^2 + C^2\cosh^2 s\,d\theta^2$ biçimindedir. $t = C\theta$ ve $z = e^t(\tanh s + i\operatorname{sech} s)$ olsun. $\lvert dz \rvert^2/v^2 = ds^2 + \cosh^2 s\,dt^2$ olduğunu gösterin. Yani $(s, \theta) \mapsto z$ dönüşümü, $\mathbb{H}$ içine bir yerel izometridir.
-2. Meridyenlerin ve paralellerin görüntülerini tanımlayın. Dönüşümün $0 \le \theta < 2\pi$ üzerinde birebir olduğunu ve $z \mapsto e^{2\pi C}z$ homotetisinin $\theta = 0$ ve $\theta = 2\pi$ görüntülerini özdeşleştirdiğini gösterin.
+2. Meridyenlerin ve paralellerin görüntülerini betimleyin. Dönüşümün $0 \le \theta < 2\pi$ üzerinde birebir olduğunu ve $z \mapsto e^{2\pi C}z$ homotetisinin $\theta = 0$ ve $\theta = 2\pi$ görüntülerini özdeşleştirdiğini gösterin.
 3. Koni türünün metriği $ds^2 + C^2\sinh^2 s\,d\theta^2$ biçimindedir. $(0, 1)$ noktası etrafında jeodezik kutupsal koordinatlarla $\mathbb{H}$ içine bir yerel izometri bulun. Hangi $C$ için bu dönüşüm $0 \le \theta < 2\pi$ üzerinde birebir olur?
 :::
 
@@ -123,15 +123,15 @@ Minding'in 1839 tarihli makalesini [@minding1839] ve sabit eğrilikli yüzeyler 
 :::
 
 ::: exercise exr:ccs-beltrami-source {level=4 source=beltrami1868}
-Beltrami'nin 1868 tarihli denemesini [@beltrami1868] okuyun. Her jeodeziğin bir kiriş olduğu $u^2 + v^2 < a^2$ dairesinde koordinatlar kullanır ve bir jeodezikten $\delta$ uzaklıktaki bir nokta için Lobaçevski'nin paralellik açısı $\Delta$ değerini $\tan\frac{\Delta}{2} = e^{-\delta/R}$ olarak bulur.
+Beltrami'nin 1868 tarihli denemesini [@beltrami1868] okuyun. Her jeodeziğin bir kiriş olduğu $u^2 + v^2 < a^2$ diskinde koordinatlar kullanır ve bir jeodezikten $\delta$ uzaklıktaki bir nokta için Lobaçevski'nin paralellik açısı $\Delta$ değerini $\tan\frac{\Delta}{2} = e^{-\delta/R}$ olarak bulur.
 
 1. $R = 1$ alın. $\mathbb{H}$ içinde $\gamma$, $u^2 + v^2 = 1$ yarım çemberi olsun ve $P = (0, e^\delta)$, $\delta > 0$ olsun. $P$ noktasının $\gamma$ jeodeziğine düşey doğru boyunca uzaklığının $\delta$ olduğunu gösterin.
 2. $P$ noktasından geçen ve $\gamma$ jeodeziğinin $(1, 0)$ ucuna giden jeodeziği bulun ve bunun düşey doğruyla $\tan\Delta\sinh\delta = 1$ olan $\Delta$ açısını yaptığını gösterin. Bunun Beltrami'nin formülü olduğunu gösterin.
-3. Beltrami, traktrisin dönel yüzeyinin yalnızca dairesinin bir parçasına karşılık geldiğini ve yüzeyin her noktasının bu parçanın sonsuz sayıda noktasına karşılık geldiğini söyler. Her iki iddiayı @ex:ccs-pseudosphere-map ile açıklayın.
+3. Beltrami, traktrisin dönel yüzeyinin diskinin yalnızca bir parçasına karşılık geldiğini ve yüzeyin her noktasının bu parçanın sonsuz sayıda noktasına karşılık geldiğini söyler. Her iki iddiayı @ex:ccs-pseudosphere-map ile açıklayın.
 :::
 
 ::: exercise exr:ccs-liebmann-source {level=4 source=liebmann1899}
-Liebmann kendi teoremine kürenin yeni bir özelliği dedi [@liebmann1899]. Minding, bir kürenin bükülüp bükülemeyeceğini, yani her ikisi birbirine izometrik olan bir yüzeyler ailesi boyunca deforme edilip edilemeyeceğini sormuştu.
+Liebmann kendi teoremine kürenin yeni bir özelliği dedi [@liebmann1899]. Minding, bir kürenin bükülüp bükülemeyeceğini, yani herhangi ikisi birbirine izometrik olan bir yüzeyler ailesi boyunca deforme edilip edilemeyeceğini sormuştu.
 
 1. @thm:ccs-liebmann ile yarıçapı $1$ olan bir kürenin bükülemeyeceğini gösterin. İspat Bölüm 7'nin hangi teoremini kullanır?
 2. Bir küre parçasının, @ex:ccs-spindle örneğindeki iğler ve şişkinliklerle bükülebileceğini gösterin.

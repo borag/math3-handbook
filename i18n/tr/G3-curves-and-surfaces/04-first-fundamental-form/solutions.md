@@ -57,7 +57,7 @@ Parametre olarak enlem alınırsa $\theta' = \tan\beta/\cos\varphi$ olur ve @eq:
 ::: solution exr:ffm-cone
 1. $\mathbf{x}_r = (\sin\alpha\cos\theta, \sin\alpha\sin\theta, \cos\alpha)$ bir birim vektördür ve $\mathbf{x}_\theta = r\sin\alpha\,(-\sin\theta, \cos\theta, 0)$ ona ortogonaldir. Bu yüzden $E = 1$, $F = 0$ ve $G = r^2\sin^2\alpha$ olur.
 2. $s = \sin\alpha$ olsun. O zaman $\bar{\mathbf{x}}_r = (\cos s\theta, \sin s\theta, 0)$ ve $\bar{\mathbf{x}}_\theta = rs\,(-\sin s\theta, \cos s\theta, 0)$ olur, dolayısıyla $\bar E = 1$, $\bar F = 0$ ve $\bar G = r^2 s^2$ bulunur. $U = (0, \infty) \times (\theta_0, \theta_0 + 2\pi)$ üzerinde iki dönüşüm de haritadır, çünkü $s < 1$ olması $\bar{\mathbf{x}}$'i birebir tutar. @thm:ffm-isometry-criterion gereğince $\bar{\mathbf{x}} \circ \mathbf{x}^{-1}$, $\mathbf{x}(U)$ kümesini $\bar{\mathbf{x}}(U)$ üzerine götüren bir izometridir. $C$'nin her noktası böyle bir kümede bulunur.
-3. Görüntü, düzlemin orijindeki açısı $2\pi\sin\alpha$ olan açık daire dilimidir. Köşeden geçen bir doğrusu boyunca kesilen kâğıt koni, bu açıyla bir daire dilimi olarak düz yatar ve köşeye olan uzaklık korunur.
+3. Görüntü, düzlemin orijindeki açısı $2\pi\sin\alpha$ olan açık daire dilimidir. Bir ana doğrusu boyunca kesilen kâğıt koni, bu açıyla bir daire dilimi olarak düz yatar ve tepe noktasına olan uzaklık korunur.
 :::
 
 ::: solution exr:ffm-meridians
@@ -86,7 +86,7 @@ Parametre olarak enlem alınırsa $\theta' = \tan\beta/\cos\varphi$ olur ve @eq:
 ::: solution exr:ffm-angle-linear
 $\mathbf{e}_1 + \mathbf{e}_2$ ve $\mathbf{e}_1 - \mathbf{e}_2$ vektörleri ortogonaldir, bu yüzden $0 = \langle L\mathbf{e}_1 + L\mathbf{e}_2, L\mathbf{e}_1 - L\mathbf{e}_2 \rangle = \lVert L\mathbf{e}_1 \rVert^2 - \lVert L\mathbf{e}_2 \rVert^2$ olur. $\lambda = \lVert L\mathbf{e}_1 \rVert = \lVert L\mathbf{e}_2 \rVert > 0$ olsun. $L\mathbf{e}_1 \perp L\mathbf{e}_2$ olduğundan $\mathbf{w}_i = a_i\mathbf{e}_1 + b_i\mathbf{e}_2$ için $\langle L\mathbf{w}_1, L\mathbf{w}_2 \rangle = \lambda^2(a_1a_2 + b_1b_2) = \lambda^2\langle \mathbf{w}_1, \mathbf{w}_2 \rangle$ elde ederiz.
 
-$\boldsymbol{\varphi}$ eğrilerin açılarını korusun. $\mathbf{p}$ noktasındaki her teğet vektör bir eğrinin hız vektörüdür, bu yüzden $d\boldsymbol{\varphi}_{\mathbf{p}}$ ortogonal vektörleri ortogonal vektörlere götürür. Birinci kısım gereğince @eq:ffm-conformal bir $\lambda(\mathbf{p})$ ile geçerlidir. Bir haritada $\lambda^2 = \lVert d\boldsymbol{\varphi}(\mathbf{x}_u) \rVert^2 / E$ pürüzsüzdür, bu yüzden $\boldsymbol{\varphi}$ konformdur.
+$\boldsymbol{\varphi}$ eğrilerin açılarını korusun. $\mathbf{p}$ noktasındaki her teğet vektör bir eğrinin hız vektörüdür, bu yüzden $d\boldsymbol{\varphi}_{\mathbf{p}}$ ortogonal vektörleri ortogonal vektörlere götürür. İlk paragraf gereğince @eq:ffm-conformal bir $\lambda(\mathbf{p})$ ile geçerlidir. Bir haritada $\lambda^2 = \lVert d\boldsymbol{\varphi}(\mathbf{x}_u) \rVert^2 / E$ pürüzsüzdür, bu yüzden $\boldsymbol{\varphi}$ konformdur.
 :::
 
 ::: solution exr:ffm-stereo-circles
@@ -110,7 +110,7 @@ $$ \frac{a^2 + b^2}{(c - d)^2} + \frac{c + d}{c - d} = \frac{a^2 + b^2 + c^2 - d
 ::: solution exr:ffm-lambert
 1. Düzlemin $\bar{\mathbf{x}}(\theta, \varphi) = (\theta, \sin\varphi, 0)$ haritası için $\bar E = 1$, $\bar F = 0$ ve $\bar G = \cos^2\varphi$ olur. Bu yüzden @eq:ffm-sphere gereğince $\bar E\bar G - \bar F^2 = \cos^2\varphi = EG - F^2$ olur ve @eq:ffm-equiareal sağlanır. Dönüşüm, @thm:ffm-archimedes içindeki izdüşümün ardından @sec:ffm-isometries içindeki silindirin düzlem üzerine yerel izometrisinin uygulanmasıdır.
 2. Kutba olan $\varepsilon = \pi/2 - \varphi$ uzaklığıyla kürenin haritası $(\sin\varepsilon\cos\theta, \sin\varepsilon\sin\theta, \cos\varepsilon)$ olur ve $E = \sin^2\varepsilon$, $F = 0$, $G = 1$ bulunur. Görüntü haritası $\rho(\varepsilon)(\cos\theta, \sin\theta, 0)$ için $\bar E = \rho^2$, $\bar F = 0$, $\bar G = \rho'^2$ olur. Bu yüzden @eq:ffm-equiareal, $\rho^2\rho'^2 = \sin^2\varepsilon$ der, yani artan $\rho$ için $\rho\rho' = \sin\varepsilon$ olur. $\rho(0) = 0$ ile bu, $\frac12\rho^2 = 1 - \cos\varepsilon = 2\sin^2(\varepsilon/2)$ verir, dolayısıyla $\rho = 2\sin(\varepsilon/2)$ olur.
-3. $\varepsilon$, $[0, \pi)$ aralığında değişirken $\rho$, $[0, 2)$ aralığında değişir. Yarıçapı $2$ olan dairenin alanı $4\pi$'dir, bu da kürenin alanıdır.
+3. $\varepsilon$, $[0, \pi)$ aralığında değişirken $\rho$, $[0, 2)$ aralığında değişir. Yarıçapı $2$ olan diskin alanı $4\pi$'dir, bu da kürenin alanıdır.
 :::
 
 ::: solution exr:ffm-gauss1825
@@ -129,8 +129,8 @@ $$ \frac{a^2 + b^2}{(c - d)^2} + \frac{c + d}{c - d} = \frac{a^2 + b^2 + c^2 - d
 | $100$ | $5.168 \cdot 10^{-4}$ | $5.168 \cdot 10^{-4}$ | $-2.584 \cdot 10^{-3}$ | $4.04 \cdot 10^{-8}$ |
 | $200$ | $1.292 \cdot 10^{-4}$ | $1.292 \cdot 10^{-4}$ | $-6.460 \cdot 10^{-4}$ | $2.52 \cdot 10^{-9}$ |
 
-Ağ hataları, orta nokta hatalarının $-4.99$ ile $-5.00$ katıdır. $\cos\varphi$ integrandı $\theta$'ya bağlı değildir ve $\varphi$ yönündeki orta nokta toplamı, $h = \pi/n$ ile $h/\sin(h/2) = 2 + h^2/12 + \dots$ olur. Bu yüzden orta nokta hatası $4\pi h^2/24 + \dots = \pi^3/(6n^2) + \dots$ olur.
-2. Birleşim, $1/n^2$ mertebesindeki terimleri yok eder. Hatası her ikiye katlamada $16$ kat düşer, yani $1/n^4$ mertebesindedir.
+Ağ hataları, orta nokta hatalarının $-4.99$ ile $-5.00$ arasındaki katlarıdır. $\cos\varphi$ integrandı $\theta$'ya bağlı değildir ve $\varphi$ yönündeki orta nokta toplamı, $h = \pi/n$ ile $h/\sin(h/2) = 2 + h^2/12 + \dots$ olur. Bu yüzden orta nokta hatası $4\pi h^2/24 + \dots = \pi^3/(6n^2) + \dots$ olur.
+2. Birleşim, $1/n^2$ mertebesindeki terimleri yok eder. Hatası her ikiye katlamada on altıda birine iner, yani $1/n^4$ mertebesindedir.
 3. Simitte $R(A + R\cos v)$ integrandı $u$'ya bağlı değildir ve bir tam periyodun eşit aralıklı orta noktalarında $\cos v$ toplamı $0$ olur. Bu yüzden orta nokta toplamı integrale eşittir ve hatalar yalnızca farklardan ve yuvarlamadan gelir.
 
 :::
