@@ -10208,9 +10208,11 @@
   term:
     en: tempered distribution
     vi: phân bố ôn hòa
+    tr: temperli distribüsyon
   forms:
     en: [tempered distributions]
     vi: [các phân bố ôn hòa]
+    tr: [temperli distribüsyonlar]
   home: N8/08-tempered-distributions/02-tdis-definition
   prerequisites: [schwartz-space]
   mathlib: TemperedDistribution
@@ -10218,9 +10220,11 @@
   term:
     en: function of temperate growth
     vi: hàm tăng ôn hòa
+    tr: yavaş artan fonksiyon
   forms:
     en: [functions of temperate growth, slowly increasing function, slowly increasing functions]
     vi: [các hàm tăng ôn hòa, hàm tăng chậm]
+    tr: [yavaş artan fonksiyonlar]
   home: N8/08-tempered-distributions/02-tdis-definition
   prerequisites: [schwartz-space, multi-index]
   mathlib: Function.HasTemperateGrowth
@@ -10228,9 +10232,11 @@
   term:
     en: Fourier transform of a tempered distribution
     vi: biến đổi Fourier của phân bố ôn hòa
+    tr: temperli distribüsyonun Fourier dönüşümü
   forms:
     en: [Fourier transforms of tempered distributions]
     vi: [các biến đổi Fourier của phân bố ôn hòa]
+    tr: [temperli distribüsyonların Fourier dönüşümleri]
   home: N8/08-tempered-distributions/04-tdis-fourier
   prerequisites: [tempered-distribution, fourier-transform, fourier-inversion-formula]
   mathlib: TemperedDistribution.fourier_apply
@@ -10238,9 +10244,11 @@
   term:
     en: Dirac comb
     vi: lược Dirac
+    tr: Dirac tarağı
   forms:
     en: [Dirac combs]
     vi: [các lược Dirac]
+    tr: [Dirac tarakları]
   home: N8/08-tempered-distributions/06-tdis-comb
   prerequisites: [tempered-distribution, period-lattice]
   mathlib: none
@@ -10248,9 +10256,11 @@
   term:
     en: periodic distribution
     vi: phân bố tuần hoàn
+    tr: periyodik distribüsyon
   forms:
     en: [periodic distributions]
     vi: [các phân bố tuần hoàn]
+    tr: [periyodik distribüsyonlar]
   home: N8/08-tempered-distributions/06-tdis-comb
   prerequisites: [tempered-distribution, fourier-coefficient]
   mathlib: none
@@ -10258,9 +10268,11 @@
   term:
     en: Sobolev space
     vi: không gian Sobolev
+    tr: Sobolev uzayı
   forms:
     en: [Sobolev spaces]
     vi: [các không gian Sobolev]
+    tr: [Sobolev uzayları]
   home: N8/08-tempered-distributions/07-tdis-sobolev
   prerequisites: [fourier-transform-distribution, lp-space, hilbert-space]
   mathlib: TemperedDistribution.MemSobolev
@@ -10269,9 +10281,11 @@
   term:
     en: spherical mean
     vi: trung bình cầu
+    tr: küresel ortalama
   forms:
     en: [spherical means]
     vi: [các trung bình cầu]
+    tr: [küresel ortalamalar]
   home: N9/03-laplace-equation/02-plp-mean-values
   prerequisites: [continuous-map, lebesgue-measure]
   mathlib: none
@@ -10279,6 +10293,7 @@
   term:
     en: strong maximum principle for harmonic functions
     vi: nguyên lý cực đại mạnh cho hàm điều hòa
+    tr: harmonik fonksiyonlar için güçlü maksimum ilkesi
   home: N9/03-laplace-equation/03-plp-maximum
   prerequisites: [harmonic-function, spherical-mean]
   mathlib: none
@@ -10286,9 +10301,11 @@
   term:
     en: Hopf's boundary point lemma
     vi: bổ đề điểm biên của Hopf
+    tr: "Hopf'un sınır noktası lemması"
   forms:
     en: [Hopf's lemma]
     vi: [bổ đề Hopf]
+    tr: [Hopf lemması]
   home: N9/03-laplace-equation/04-plp-hopf
   prerequisites: [harmonic-function]
   mathlib: none
@@ -10296,9 +10313,11 @@
   term:
     en: Neumann problem for the Laplace equation
     vi: bài toán Neumann cho phương trình Laplace
+    tr: Laplace denklemi için Neumann problemi
   forms:
     en: [Neumann problem]
     vi: [bài toán Neumann]
+    tr: [Neumann problemi]
   home: N9/03-laplace-equation/04-plp-hopf
   prerequisites: [harmonic-function, hopf-boundary-lemma]
   mathlib: none
@@ -10306,6 +10325,7 @@
   term:
     en: Weyl's lemma for the Laplacian
     vi: bổ đề Weyl cho toán tử Laplace
+    tr: Laplace operatörü için Weyl lemması
   home: N9/03-laplace-equation/07-plp-weyl
   prerequisites: [harmonic-function, spherical-mean, mollifier, locally-integrable-function]
   mathlib: none
@@ -10313,9 +10333,11 @@
   term:
     en: subharmonic function
     vi: hàm điều hòa dưới
+    tr: alt harmonik fonksiyon
   forms:
     en: [subharmonic functions, subharmonic]
     vi: [các hàm điều hòa dưới, điều hòa dưới]
+    tr: [alt harmonik fonksiyonlar, alt harmonik]
   home: N9/03-laplace-equation/08-plp-subharmonic
   prerequisites: [spherical-mean, harmonic-function]
   mathlib: none
@@ -10323,9 +10345,11 @@
   term:
     en: harmonic lift
     vi: nâng điều hòa
+    tr: harmonik yükseltme
   forms:
     en: [harmonic lifts]
     vi: [các nâng điều hòa]
+    tr: [harmonik yükseltmeler]
   home: N9/03-laplace-equation/08-plp-subharmonic
   prerequisites: [subharmonic-function, dirichlet-problem]
   mathlib: none
@@ -10333,9 +10357,11 @@
   term:
     en: transport equation
     vi: phương trình vận chuyển
+    tr: taşıma denklemi
   forms:
     en: [transport equations]
     vi: [các phương trình vận chuyển]
+    tr: [taşıma denklemleri]
   home: N9/02-transport-characteristics/01-pfo-opening
   prerequisites: [directional-derivative, vector-field]
   mathlib: none
@@ -10343,9 +10369,11 @@
   term:
     en: characteristic curve
     vi: đường cong đặc trưng
+    tr: karakteristik eğri
   forms:
     en: [characteristic curves]
     vi: [các đường cong đặc trưng]
+    tr: [karakteristik eğriler]
   home: N9/02-transport-characteristics/02-pfo-flow
   prerequisites: [transport-equation, vector-field]
   mathlib: none
@@ -10353,6 +10381,7 @@
   term:
     en: method of characteristics
     vi: phương pháp đường đặc trưng
+    tr: karakteristikler yöntemi
   home: N9/02-transport-characteristics/02-pfo-flow
   prerequisites: [characteristic-curve-pde, ode-flow]
   mathlib: none
@@ -10360,9 +10389,11 @@
   term:
     en: noncharacteristic
     vi: không đặc trưng
+    tr: karakteristik olmayan
   forms:
     en: [noncharacteristic data]
     vi: [dữ kiện không đặc trưng]
+    tr: [karakteristik olmayan veri]
   home: N9/02-transport-characteristics/03-pfo-quasilinear
   prerequisites: [characteristic-curve-pde]
   mathlib: none
@@ -10370,9 +10401,11 @@
   term:
     en: gradient catastrophe
     vi: thảm họa gradient
+    tr: gradyan patlaması
   forms:
     en: [gradient catastrophes]
     vi: [các thảm họa gradient]
+    tr: [gradyan patlamaları]
   home: N9/02-transport-characteristics/04-pfo-breaking
   prerequisites: [method-of-characteristics]
   mathlib: none
@@ -10380,9 +10413,11 @@
   term:
     en: Courant number
     vi: số Courant
+    tr: Courant sayısı
   forms:
     en: [Courant numbers]
     vi: [các số Courant]
+    tr: [Courant sayıları]
   home: N9/02-transport-characteristics/08-pfo-upwind
   prerequisites: [transport-equation]
   mathlib: none
@@ -10390,9 +10425,11 @@
   term:
     en: upwind scheme
     vi: lược đồ ngược gió
+    tr: rüzgâr yönlü şema
   forms:
     en: [upwind schemes]
     vi: [các lược đồ ngược gió]
+    tr: [rüzgâr yönlü şemalar]
   home: N9/02-transport-characteristics/08-pfo-upwind
   prerequisites: [transport-equation, courant-number]
   mathlib: none
@@ -10401,6 +10438,7 @@
   term:
     en: order of a partial differential equation
     vi: cấp của phương trình đạo hàm riêng
+    tr: kısmi diferansiyel denklemin mertebesi
   home: N9/01-examples-classification/01-pcl-opening
   prerequisites: [partial-derivative, multi-index]
   mathlib: none
@@ -10408,9 +10446,11 @@
   term:
     en: quasilinear equation
     vi: phương trình tựa tuyến tính
+    tr: kuazi doğrusal denklem
   forms:
     en: [quasilinear equations]
     vi: [các phương trình tựa tuyến tính]
+    tr: [kuazi doğrusal denklemler]
   home: N9/01-examples-classification/01-pcl-opening
   prerequisites: [order-of-pde]
   mathlib: none
@@ -10418,9 +10458,11 @@
   term:
     en: elliptic equation
     vi: phương trình eliptic
+    tr: eliptik denklem
   forms:
     en: [elliptic equations]
     vi: [các phương trình eliptic]
+    tr: [eliptik denklemler]
   home: N9/01-examples-classification/03-pcl-two-variables
   prerequisites: [order-of-pde, quadratic-form]
   mathlib: none
@@ -10428,9 +10470,11 @@
   term:
     en: parabolic equation
     vi: phương trình parabolic
+    tr: parabolik denklem
   forms:
     en: [parabolic equations]
     vi: [các phương trình parabolic]
+    tr: [parabolik denklemler]
   home: N9/01-examples-classification/03-pcl-two-variables
   prerequisites: [order-of-pde, quadratic-form]
   mathlib: none
@@ -10438,9 +10482,11 @@
   term:
     en: hyperbolic equation
     vi: phương trình hyperbolic
+    tr: hiperbolik denklem
   forms:
     en: [hyperbolic equations]
     vi: [các phương trình hyperbolic]
+    tr: [hiperbolik denklemler]
   home: N9/01-examples-classification/03-pcl-two-variables
   prerequisites: [order-of-pde, quadratic-form]
   mathlib: none
@@ -10448,9 +10494,11 @@
   term:
     en: principal symbol
     vi: ký hiệu chính
+    tr: baş sembol
   forms:
     en: [principal symbols]
     vi: [các ký hiệu chính]
+    tr: [baş semboller]
   home: N9/01-examples-classification/04-pcl-principal-symbol
   prerequisites: [order-of-pde, multi-index]
   mathlib: none
@@ -10458,9 +10506,11 @@
   term:
     en: characteristic surface
     vi: mặt đặc trưng
+    tr: karakteristik yüzey
   forms:
     en: [characteristic surfaces]
     vi: [các mặt đặc trưng]
+    tr: [karakteristik yüzeyler]
   home: N9/01-examples-classification/04-pcl-principal-symbol
   prerequisites: [principal-symbol]
   mathlib: none
@@ -10468,9 +10518,11 @@
   term:
     en: Cauchy problem
     vi: bài toán Cauchy
+    tr: Cauchy problemi
   forms:
     en: [Cauchy problems]
     vi: [các bài toán Cauchy]
+    tr: [Cauchy problemleri]
   home: N9/01-examples-classification/05-pcl-well-posed
   prerequisites: [order-of-pde, initial-value-problem]
   mathlib: none
@@ -10478,9 +10530,11 @@
   term:
     en: well-posed problem
     vi: bài toán đặt chỉnh
+    tr: iyi konulmuş problem
   forms:
     en: [well-posed problems]
     vi: [các bài toán đặt chỉnh]
+    tr: [iyi konulmuş problemler]
   home: N9/01-examples-classification/05-pcl-well-posed
   prerequisites: [cauchy-problem, metric-space]
   mathlib: none
@@ -10488,6 +10542,7 @@
   term:
     en: Cauchy-Kovalevskaya theorem
     vi: định lý Cauchy-Kovalevskaya
+    tr: Cauchy-Kovalevskaya teoremi
   home: N9/01-examples-classification/06-pcl-kovalevskaya
   prerequisites: [cauchy-problem, characteristic-surface, holomorphic-function]
   mathlib: none
@@ -10495,9 +10550,11 @@
   term:
     en: locally compact abelian group
     vi: nhóm abel compact địa phương
+    tr: yerel kompakt değişmeli grup
   forms:
     en: [locally compact abelian groups, LCA group, LCA groups]
     vi: [các nhóm abel compact địa phương, nhóm LCA]
+    tr: [yerel kompakt değişmeli gruplar, LCA grubu, LCA grupları]
   home: N8/10-pontryagin-duality/02-pont-lca
   prerequisites: [topological-group, locally-compact]
   mathlib: none
@@ -10505,9 +10562,11 @@
   term:
     en: circle group
     vi: nhóm đường tròn
+    tr: çember grubu
   forms:
     en: [circle groups]
     vi: [các nhóm đường tròn]
+    tr: [çember grupları]
   home: N8/10-pontryagin-duality/02-pont-lca
   prerequisites: [topological-group]
   mathlib: Circle
@@ -10515,9 +10574,11 @@
   term:
     en: Pontryagin dual
     vi: đối ngẫu Pontryagin
+    tr: Pontryagin duali
   forms:
     en: [Pontryagin duals]
     vi: [các đối ngẫu Pontryagin]
+    tr: [Pontryagin dualleri]
   home: N8/10-pontryagin-duality/03-pont-dual
   prerequisites: [lca-group, circle-group, compact-open-topology]
   mathlib: PontryaginDual
@@ -10525,9 +10586,11 @@
   term:
     en: Fourier transform on LCA groups
     vi: biến đổi Fourier trên nhóm abel compact địa phương
+    tr: LCA grupları üzerinde Fourier dönüşümü
   forms:
     en: [Fourier transform on a locally compact abelian group, Fourier transforms on locally compact abelian groups]
     vi: [các biến đổi Fourier trên nhóm abel compact địa phương]
+    tr: [yerel kompakt değişmeli grup üzerinde Fourier dönüşümü, yerel kompakt değişmeli gruplar üzerinde Fourier dönüşümleri]
   home: N8/10-pontryagin-duality/04-pont-fourier
   prerequisites: [lca-group, dual-group, haar-measure]
   mathlib: none
@@ -10535,9 +10598,11 @@
   term:
     en: positive definite function
     vi: hàm xác định dương
+    tr: pozitif tanımlı fonksiyon
   forms:
     en: [positive definite functions]
     vi: [các hàm xác định dương]
+    tr: [pozitif tanımlı fonksiyonlar]
   home: N8/10-pontryagin-duality/05-pont-positive-definite
   prerequisites: [lca-group]
   mathlib: none
@@ -10545,6 +10610,7 @@
   term:
     en: Pontryagin duality theorem
     vi: định lý đối ngẫu Pontryagin
+    tr: Pontryagin dualite teoremi
   forms:
     en: [Pontryagin's duality theorem]
     vi: [định lý đối ngẫu của Pontryagin]
@@ -10556,9 +10622,11 @@
   term:
     en: character of a finite abelian group
     vi: đặc trưng của nhóm abel hữu hạn
+    tr: sonlu değişmeli grubun karakteri
   forms:
     en: [characters of a finite abelian group]
     vi: [các đặc trưng của nhóm abel hữu hạn]
+    tr: [sonlu değişmeli grubun karakterleri]
   home: N8/09-finite-abelian-groups/02-fagr-characters
   prerequisites: [root-of-unity]
   mathlib: AddChar
@@ -10566,9 +10634,11 @@
   term:
     en: dual of a finite abelian group
     vi: nhóm đối ngẫu của nhóm abel hữu hạn
+    tr: sonlu değişmeli grubun duali
   forms:
     en: [duals of finite abelian groups, dual group of a finite abelian group, dual groups of finite abelian groups]
     vi: [các nhóm đối ngẫu của nhóm abel hữu hạn]
+    tr: [sonlu değişmeli grupların dualleri, sonlu değişmeli grubun dual grubu, sonlu değişmeli grupların dual grupları]
   home: N8/09-finite-abelian-groups/03-fagr-fourier
   prerequisites: [finite-abelian-character]
   mathlib: none
@@ -10576,9 +10646,11 @@
   term:
     en: Fourier transform on finite abelian groups
     vi: biến đổi Fourier trên nhóm abel hữu hạn
+    tr: sonlu değişmeli gruplar üzerinde Fourier dönüşümü
   forms:
     en: [Fourier transform on a finite abelian group, Fourier transforms on finite abelian groups]
     vi: [các biến đổi Fourier trên nhóm abel hữu hạn]
+    tr: [sonlu değişmeli grup üzerinde Fourier dönüşümü, sonlu değişmeli gruplar üzerinde Fourier dönüşümleri]
   home: N8/09-finite-abelian-groups/03-fagr-fourier
   prerequisites: [finite-abelian-character, finite-dual-group]
   mathlib: none
@@ -10586,9 +10658,11 @@
   term:
     en: Dirichlet character
     vi: đặc trưng Dirichlet
+    tr: Dirichlet karakteri
   forms:
     en: [Dirichlet characters]
     vi: [các đặc trưng Dirichlet]
+    tr: [Dirichlet karakterleri]
   home: N8/09-finite-abelian-groups/04-fagr-dirichlet
   prerequisites: [finite-abelian-character]
   mathlib: DirichletCharacter
@@ -10596,9 +10670,11 @@
   term:
     en: Walsh-Hadamard transform
     vi: biến đổi Walsh-Hadamard
+    tr: Walsh-Hadamard dönüşümü
   forms:
     en: [Walsh-Hadamard transforms]
     vi: [các biến đổi Walsh-Hadamard]
+    tr: [Walsh-Hadamard dönüşümleri]
   home: N8/09-finite-abelian-groups/05-fagr-uses
   prerequisites: [fourier-transform-finite-abelian]
   mathlib: none
@@ -10606,9 +10682,11 @@
   term:
     en: Cooley-Tukey algorithm
     vi: thuật toán Cooley-Tukey
+    tr: Cooley-Tukey algoritması
   forms:
     en: [Cooley-Tukey algorithms]
     vi: [các thuật toán Cooley-Tukey]
+    tr: [Cooley-Tukey algoritmaları]
   home: N8/09-finite-abelian-groups/06-fagr-fft
   prerequisites: [discrete-fourier-transform]
   mathlib: none
@@ -10618,9 +10696,11 @@
   term:
     en: Heisenberg uncertainty principle
     vi: nguyên lý bất định Heisenberg
+    tr: Heisenberg belirsizlik ilkesi
   forms:
     en: ["Heisenberg's inequality", "Heisenberg's uncertainty principle"]
     vi: [bất đẳng thức Heisenberg]
+    tr: [Heisenberg eşitsizliği]
   home: N8/11-uncertainty/02-uncp-heisenberg
   prerequisites: [fourier-transform, plancherel-theorem, schwartz-space]
   mathlib: none
@@ -10628,9 +10708,11 @@
   term:
     en: "Hardy's uncertainty principle"
     vi: nguyên lý bất định Hardy
+    tr: Hardy belirsizlik ilkesi
   forms:
     en: ["Hardy's theorem on Gaussian bounds"]
     vi: []
+    tr: [Gauss sınırları üzerine Hardy teoremi]
   home: N8/11-uncertainty/04-uncp-hardy
   prerequisites: [fourier-transform, entire-function]
   mathlib: none
@@ -10638,9 +10720,11 @@
   term:
     en: entire function of exponential type
     vi: hàm nguyên kiểu mũ
+    tr: üstel tipte tam fonksiyon
   forms:
     en: [entire functions of exponential type, exponential type, exponential types]
     vi: [các hàm nguyên kiểu mũ, kiểu mũ]
+    tr: [üstel tipte tam fonksiyonlar, üstel tip, üstel tipler]
   home: N8/11-uncertainty/05-uncp-paley-wiener
   prerequisites: [entire-function]
   mathlib: none
@@ -10648,6 +10732,7 @@
   term:
     en: Paley-Wiener theorem
     vi: định lý Paley-Wiener
+    tr: Paley-Wiener teoremi
   forms:
     en: []
     vi: []
@@ -10658,9 +10743,11 @@
   term:
     en: short-time Fourier transform
     vi: biến đổi Fourier thời gian ngắn
+    tr: kısa zamanlı Fourier dönüşümü
   forms:
     en: [short-time Fourier transforms]
     vi: [các biến đổi Fourier thời gian ngắn]
+    tr: [kısa zamanlı Fourier dönüşümleri]
   home: N8/11-uncertainty/07-uncp-gabor
   prerequisites: [fourier-transform, plancherel-theorem]
   mathlib: none
@@ -10830,9 +10917,11 @@
   term:
     en: similarity solution
     vi: nghiệm tự đồng dạng
+    tr: benzerlik çözümü
   forms:
     en: [similarity solutions]
     vi: [các nghiệm tự đồng dạng]
+    tr: [benzerlik çözümleri]
   home: N9/05-heat-equation/01-pht-opening
   prerequisites: [heat-equation]
   mathlib: none
@@ -10840,9 +10929,11 @@
   term:
     en: infinite speed of propagation
     vi: tốc độ lan truyền vô hạn
+    tr: sonsuz yayılma hızı
   forms:
     en: [infinite speed]
     vi: [tốc độ vô hạn]
+    tr: [sonsuz hız]
   home: N9/05-heat-equation/02-pht-cauchy
   prerequisites: [heat-equation, cauchy-problem]
   mathlib: none
@@ -10850,6 +10941,7 @@
   term:
     en: Duhamel's principle
     vi: nguyên lý Duhamel
+    tr: Duhamel ilkesi
   home: N9/05-heat-equation/03-pht-duhamel
   prerequisites: [heat-equation, cauchy-problem]
   mathlib: none
@@ -10857,9 +10949,11 @@
   term:
     en: space-time cylinder
     vi: hình trụ không-thời gian
+    tr: uzay-zaman silindiri
   forms:
     en: [space-time cylinders]
     vi: [các hình trụ không-thời gian]
+    tr: [uzay-zaman silindirleri]
   home: N9/05-heat-equation/05-pht-maximum
   prerequisites: [heat-equation]
   mathlib: none
@@ -10867,9 +10961,11 @@
   term:
     en: parabolic boundary
     vi: biên parabolic
+    tr: parabolik sınır
   forms:
     en: [parabolic boundaries]
     vi: [các biên parabolic]
+    tr: [parabolik sınırlar]
   home: N9/05-heat-equation/05-pht-maximum
   prerequisites: [space-time-cylinder]
   mathlib: none
@@ -10877,6 +10973,7 @@
   term:
     en: Tychonoff's example
     vi: ví dụ của Tychonoff
+    tr: Tychonoff örneği
   home: N9/05-heat-equation/07-pht-tychonoff
   prerequisites: [heat-equation, cauchy-problem]
   mathlib: none
@@ -10884,9 +10981,11 @@
   term:
     en: smoothing effect
     vi: hiệu ứng làm trơn
+    tr: pürüzsüzleştirme etkisi
   forms:
     en: [smoothing effects]
     vi: [các hiệu ứng làm trơn]
+    tr: [pürüzsüzleştirme etkileri]
   home: N9/05-heat-equation/08-pht-smoothing
   prerequisites: [heat-equation]
   mathlib: none
@@ -10895,9 +10994,11 @@
   term:
     en: eikonal equation
     vi: phương trình eikonal
+    tr: eikonal denklemi
   forms:
     en: [eikonal equations]
     vi: [các phương trình eikonal]
+    tr: [eikonal denklemleri]
   home: N9/09-hamilton-jacobi-equation/01-phj-opening
   prerequisites: [gradient]
   mathlib: none
@@ -10905,9 +11006,11 @@
   term:
     en: characteristic strip
     vi: dải đặc trưng
+    tr: karakteristik şerit
   forms:
     en: [characteristic strips]
     vi: [các dải đặc trưng]
+    tr: [karakteristik şeritler]
   home: N9/09-hamilton-jacobi-equation/02-phj-characteristics
   prerequisites: [method-of-characteristics]
   mathlib: none
@@ -10915,9 +11018,11 @@
   term:
     en: envelope of solutions
     vi: bao hình của nghiệm
+    tr: çözümlerin zarfı
   forms:
     en: [envelopes of solutions]
     vi: [các bao hình của nghiệm]
+    tr: [çözümlerin zarfları]
   home: N9/09-hamilton-jacobi-equation/03-phj-envelopes
   prerequisites: [method-of-characteristics]
   mathlib: none
@@ -10925,6 +11030,7 @@
   term:
     en: Cauchy problem for the Hamilton-Jacobi equation
     vi: bài toán Cauchy cho phương trình Hamilton-Jacobi
+    tr: Hamilton-Jacobi denklemi için Cauchy problemi
   home: N9/09-hamilton-jacobi-equation/05-phj-hamilton
   prerequisites: [cauchy-problem, characteristic-strip]
   mathlib: none
@@ -10932,6 +11038,7 @@
   term:
     en: Hopf-Lax formula
     vi: công thức Hopf-Lax
+    tr: Hopf-Lax formülü
   home: N9/09-hamilton-jacobi-equation/07-phj-hopf-lax
   prerequisites: [cauchy-problem-hamilton-jacobi, convex-function-rn]
   mathlib: none
@@ -10939,9 +11046,11 @@
   term:
     en: semiconcave function
     vi: hàm nửa lõm
+    tr: yarı içbükey fonksiyon
   forms:
     en: [semiconcave, semiconcave functions]
     vi: [nửa lõm, các hàm nửa lõm]
+    tr: [yarı içbükey, yarı içbükey fonksiyonlar]
   home: N9/09-hamilton-jacobi-equation/08-phj-uniqueness
   prerequisites: [convex-function-rn]
   mathlib: none
@@ -10950,9 +11059,11 @@
   term:
     en: Newtonian potential
     vi: thế vị Newton
+    tr: Newton potansiyeli
   forms:
     en: [Newtonian potentials]
     vi: [các thế vị Newton]
+    tr: [Newton potansiyelleri]
   home: N9/04-green-poisson/01-pgn-opening
   prerequisites: [locally-integrable-function, laplacian]
   mathlib: none
@@ -10960,6 +11071,7 @@
   term:
     en: "Poisson's equation"
     vi: phương trình Poisson
+    tr: Poisson denklemi
   forms:
     en: [Poisson equation]
     vi: [phương trình của Poisson]
@@ -10970,9 +11082,11 @@
   term:
     en: "Green's function of the Laplacian"
     vi: hàm Green của toán tử Laplace
+    tr: Laplace operatörünün Green fonksiyonu
   forms:
     en: ["Green's functions of the Laplacian"]
     vi: [các hàm Green của toán tử Laplace]
+    tr: [Laplace operatörünün Green fonksiyonları]
   home: N9/04-green-poisson/02-pgn-representation
   prerequisites: [dirichlet-problem, harmonic-function]
   mathlib: none
@@ -10980,9 +11094,11 @@
   term:
     en: method of images
     vi: phương pháp ảnh
+    tr: görüntüler yöntemi
   forms:
     en: [image method]
     vi: [phương pháp ảnh điện]
+    tr: [görüntü yöntemi]
   home: N9/04-green-poisson/03-pgn-half-space
   prerequisites: [greens-function-laplacian]
   mathlib: none
@@ -10990,9 +11106,11 @@
   term:
     en: Poisson kernel for the ball
     vi: nhân Poisson của hình cầu
+    tr: yuvar için Poisson çekirdeği
   forms:
     en: [Poisson kernels for balls]
     vi: [các nhân Poisson của hình cầu]
+    tr: [yuvarlar için Poisson çekirdekleri]
   home: N9/04-green-poisson/04-pgn-ball
   prerequisites: [greens-function-laplacian, dirichlet-problem]
   mathlib: none
@@ -11000,9 +11118,11 @@
   term:
     en: Kelvin transform
     vi: biến đổi Kelvin
+    tr: Kelvin dönüşümü
   forms:
     en: [Kelvin transforms]
     vi: [phép biến đổi Kelvin]
+    tr: [Kelvin dönüşümleri]
   home: N9/04-green-poisson/05-pgn-consequences
   prerequisites: [harmonic-function]
   mathlib: none
@@ -11010,6 +11130,7 @@
   term:
     en: "Perron's method"
     vi: phương pháp Perron
+    tr: Perron yöntemi
   forms:
     en: [Perron method]
     vi: [phương pháp của Perron]
@@ -11020,9 +11141,11 @@
   term:
     en: regular boundary point
     vi: điểm biên chính quy
+    tr: düzenli sınır noktası
   forms:
     en: [regular boundary points]
     vi: [các điểm biên chính quy]
+    tr: [düzenli sınır noktaları]
   home: N9/04-green-poisson/06-pgn-perron
   prerequisites: [perron-method]
   mathlib: none
@@ -11030,6 +11153,7 @@
   term:
     en: "d'Alembert's formula"
     vi: "công thức d'Alembert"
+    tr: "d'Alembert formülü"
   forms:
     en: ["d'Alembert formula"]
     vi: ["công thức của d'Alembert"]
@@ -11040,9 +11164,11 @@
   term:
     en: domain of dependence
     vi: miền phụ thuộc
+    tr: bağımlılık bölgesi
   forms:
     en: [domains of dependence]
     vi: [các miền phụ thuộc]
+    tr: [bağımlılık bölgeleri]
   home: N9/06-wave-equation/02-pwv-dalembert
   prerequisites: [dalembert-formula]
   mathlib: none
@@ -11050,9 +11176,11 @@
   term:
     en: range of influence
     vi: miền ảnh hưởng
+    tr: etki bölgesi
   forms:
     en: [ranges of influence]
     vi: [các miền ảnh hưởng]
+    tr: [etki bölgeleri]
   home: N9/06-wave-equation/02-pwv-dalembert
   prerequisites: [domain-of-dependence]
   mathlib: none
@@ -11060,6 +11188,7 @@
   term:
     en: "Kirchhoff's formula"
     vi: công thức Kirchhoff
+    tr: Kirchhoff formülü
   forms:
     en: [Kirchhoff formula]
     vi: [công thức của Kirchhoff]
@@ -11070,6 +11199,7 @@
   term:
     en: "Poisson's formula for the wave equation"
     vi: công thức Poisson cho phương trình sóng
+    tr: dalga denklemi için Poisson formülü
   forms:
     en: [Poisson formula for the wave equation]
     vi: [công thức của Poisson cho phương trình sóng]
@@ -11080,9 +11210,11 @@
   term:
     en: method of descent
     vi: phương pháp hạ chiều
+    tr: boyut indirme yöntemi
   forms:
     en: [Hadamard descent]
     vi: [hạ chiều]
+    tr: [Hadamard boyut indirmesi]
   home: N9/06-wave-equation/06-pwv-poisson
   prerequisites: [kirchhoff-formula]
   mathlib: none
@@ -11090,6 +11222,7 @@
   term:
     en: "Huygens' principle"
     vi: nguyên lý Huygens
+    tr: Huygens ilkesi
   forms:
     en: ["Huygens's principle"]
     vi: [nguyên lý của Huygens]
@@ -11100,9 +11233,11 @@
   term:
     en: retarded potential
     vi: thế trễ
+    tr: gecikmeli potansiyel
   forms:
     en: [retarded potentials]
     vi: [các thế trễ]
+    tr: [gecikmeli potansiyeller]
   home: N9/06-wave-equation/08-pwv-sources
   prerequisites: [kirchhoff-formula, duhamel-principle]
   mathlib: none
@@ -11112,9 +11247,11 @@
   term:
     en: energy method
     vi: phương pháp năng lượng
+    tr: enerji yöntemi
   forms:
     en: [energy methods]
     vi: [các phương pháp năng lượng]
+    tr: [enerji yöntemleri]
   home: N9/08-energy-methods/01-pne-opening
   prerequisites: [divergence-theorem]
   mathlib: none
@@ -11122,9 +11259,11 @@
   term:
     en: Dirichlet integral
     vi: tích phân Dirichlet
+    tr: Dirichlet integrali
   forms:
     en: [Dirichlet integrals]
     vi: [các tích phân Dirichlet]
+    tr: [Dirichlet integralleri]
   home: N9/08-energy-methods/02-pne-laplace
   prerequisites: [gradient]
   mathlib: none
@@ -11132,6 +11271,7 @@
   term:
     en: "Dirichlet's principle for the Laplace equation"
     vi: nguyên lý Dirichlet cho phương trình Laplace
+    tr: Laplace denklemi için Dirichlet ilkesi
   home: N9/08-energy-methods/02-pne-laplace
   prerequisites: [dirichlet-integral, harmonic-function]
   mathlib: none
@@ -11139,6 +11279,7 @@
   term:
     en: energy of a wave
     vi: năng lượng của sóng
+    tr: dalganın enerjisi
   forms:
     en: [energy of the wave]
     vi: [năng lượng của một sóng]
@@ -11149,6 +11290,7 @@
   term:
     en: finite speed of propagation
     vi: tốc độ lan truyền hữu hạn
+    tr: sonlu yayılma hızı
   forms:
     en: [finite propagation speed]
     vi: [vận tốc lan truyền hữu hạn]
@@ -11159,6 +11301,7 @@
   term:
     en: backward uniqueness
     vi: tính duy nhất ngược thời gian
+    tr: geriye doğru teklik
   home: N9/08-energy-methods/07-pne-backward
   prerequisites: [heat-equation]
   mathlib: none
@@ -11166,6 +11309,7 @@
   term:
     en: equipartition of energy
     vi: sự chia đều năng lượng
+    tr: enerjinin eş bölüşümü
   home: N9/08-energy-methods/08-pne-damping
   prerequisites: [wave-energy]
   mathlib: none
@@ -11173,9 +11317,11 @@
   term:
     en: Crank-Nicolson scheme
     vi: lược đồ Crank-Nicolson
+    tr: Crank-Nicolson şeması
   forms:
     en: [Crank-Nicolson schemes]
     vi: [các lược đồ Crank-Nicolson]
+    tr: [Crank-Nicolson şemaları]
   home: N9/08-energy-methods/09-pne-schemes
   prerequisites: [heat-equation]
   mathlib: none
@@ -11185,30 +11331,36 @@
   term:
     en: heat kernel
     vi: nhân nhiệt
+    tr: ısı çekirdeği
   forms:
     en: [heat kernels]
     vi: [các nhân nhiệt]
+    tr: [ısı çekirdekleri]
   home: N8/12-applications-to-differential-equations/02-fpde-heat
   prerequisites: [heat-equation, fourier-transform]
 - id: wave-equation
   term:
     en: wave equation
     vi: phương trình sóng
+    tr: dalga denklemi
   home: N8/12-applications-to-differential-equations/03-fpde-wave
   prerequisites: [laplacian, fourier-transform-distribution]
 - id: poisson-kernel-half-plane
   term:
     en: Poisson kernel for the half-plane
     vi: nhân Poisson cho nửa mặt phẳng
+    tr: yarı düzlem için Poisson çekirdeği
   home: N8/12-applications-to-differential-equations/04-fpde-half-plane
   prerequisites: [poisson-kernel, fourier-transform]
 - id: fourier-multiplier
   term:
     en: Fourier multiplier
     vi: nhân tử Fourier
+    tr: Fourier çarpanı
   forms:
     en: [Fourier multipliers]
     vi: [các nhân tử Fourier]
+    tr: [Fourier çarpanları]
   home: N8/12-applications-to-differential-equations/05-fpde-multipliers
   prerequisites: [fourier-transform-distribution, temperate-growth]
   mathlib: TemperedDistribution.fourierMultiplierCLM
@@ -11216,6 +11368,7 @@
   term:
     en: free Schrödinger equation
     vi: phương trình Schrödinger tự do
+    tr: serbest Schrödinger denklemi
   home: N8/12-applications-to-differential-equations/06-fpde-schrodinger
   prerequisites: [laplacian, fourier-multiplier]
 
@@ -11224,9 +11377,11 @@
   term:
     en: separation of variables
     vi: phương pháp tách biến
+    tr: değişkenlerine ayırma
   forms:
     en: [separate the variables, separated solution, separated solutions]
     vi: [tách biến, nghiệm tách biến]
+    tr: [ayrılmış çözüm, ayrılmış çözümler]
   home: N9/07-separation-eigenfunctions/01-psv-rod
   prerequisites: [heat-equation, wave-equation, sturm-liouville-problem]
   mathlib: none
@@ -11234,9 +11389,11 @@
   term:
     en: nodal set
     vi: tập nút
+    tr: düğüm kümesi
   forms:
     en: [nodal sets]
     vi: [các tập nút]
+    tr: [düğüm kümeleri]
   home: N9/07-separation-eigenfunctions/02-psv-rectangles
   prerequisites: [separation-of-variables-pde, laplacian]
   mathlib: none
@@ -11244,9 +11401,11 @@
   term:
     en: spherical harmonic
     vi: hàm điều hòa cầu
+    tr: küresel harmonik
   forms:
     en: [spherical harmonics]
     vi: [các hàm điều hòa cầu]
+    tr: [küresel harmonikler]
   home: N9/07-separation-eigenfunctions/04-psv-sphere
   prerequisites: [harmonic-function, homogeneous-function, legendre-polynomial-ode]
   mathlib: none
@@ -11254,9 +11413,11 @@
   term:
     en: energy space
     vi: không gian năng lượng
+    tr: enerji uzayı
   forms:
     en: [energy spaces]
     vi: [các không gian năng lượng]
+    tr: [enerji uzayları]
   home: N9/07-separation-eigenfunctions/05-psv-general
   prerequisites: [hilbert-space, test-function-space, mollifier]
   mathlib: none
@@ -11264,9 +11425,11 @@
   term:
     en: "Poincaré's inequality for zero boundary values"
     vi: bất đẳng thức Poincaré với giá trị biên bằng không
+    tr: sıfır sınır değerleri için Poincaré eşitsizliği
   forms:
     en: ["Poincaré's inequality"]
     vi: [bất đẳng thức Poincaré]
+    tr: [Poincaré eşitsizliği]
   home: N9/07-separation-eigenfunctions/05-psv-general
   prerequisites: [energy-space]
   mathlib: none
@@ -11274,9 +11437,11 @@
   term:
     en: Dirichlet eigenvalue
     vi: trị riêng Dirichlet
+    tr: Dirichlet özdeğeri
   forms:
     en: [Dirichlet eigenvalues]
     vi: [các trị riêng Dirichlet]
+    tr: [Dirichlet özdeğerleri]
   home: N9/07-separation-eigenfunctions/05-psv-general
   prerequisites: [energy-space, poincare-inequality-zero, compact-operator, complete-orthonormal-system]
   mathlib: none
@@ -11284,6 +11449,7 @@
   term:
     en: domain monotonicity
     vi: tính đơn điệu theo miền
+    tr: bölgeye göre monotonluk
   forms:
     en: [monotonicity in the domain]
     vi: [đơn điệu theo miền]
@@ -11294,6 +11460,7 @@
   term:
     en: "Weyl's law"
     vi: luật Weyl
+    tr: Weyl yasası
   forms:
     en: ["Weyl law"]
     vi: [định luật Weyl]
@@ -11304,9 +11471,11 @@
   term:
     en: forward fundamental solution
     vi: nghiệm cơ bản tiến
+    tr: ileri temel çözüm
   forms:
     en: [forward fundamental solutions]
     vi: [các nghiệm cơ bản tiến]
+    tr: [ileri temel çözümler]
   home: N9/11-fourier-fundamental/02-pfs-heat
   prerequisites: [pde-fundamental-solution]
   mathlib: none
@@ -11314,9 +11483,11 @@
   term:
     en: Helmholtz equation
     vi: phương trình Helmholtz
+    tr: Helmholtz denklemi
   forms:
     en: [Helmholtz equations]
     vi: [các phương trình Helmholtz]
+    tr: [Helmholtz denklemleri]
   home: N9/11-fourier-fundamental/04-pfs-helmholtz
   prerequisites: [wave-equation]
   mathlib: none
@@ -11324,9 +11495,11 @@
   term:
     en: "Sommerfeld's radiation condition"
     vi: điều kiện bức xạ Sommerfeld
+    tr: Sommerfeld ışıma koşulu
   forms:
     en: ["Sommerfeld's condition", radiation condition]
     vi: [điều kiện Sommerfeld, điều kiện bức xạ]
+    tr: [Sommerfeld koşulu, ışıma koşulu]
   home: N9/11-fourier-fundamental/04-pfs-helmholtz
   prerequisites: [helmholtz-equation]
   mathlib: none
@@ -11334,6 +11507,7 @@
   term:
     en: Malgrange-Ehrenpreis theorem
     vi: định lý Malgrange-Ehrenpreis
+    tr: Malgrange-Ehrenpreis teoremi
   forms:
     en: [theorem of Malgrange and Ehrenpreis]
     vi: [định lý của Malgrange và Ehrenpreis]
@@ -11344,9 +11518,11 @@
   term:
     en: hypoelliptic operator
     vi: toán tử hypoelliptic
+    tr: hipoeliptik operatör
   forms:
     en: [hypoelliptic, hypoelliptic operators]
     vi: [hypoelliptic]
+    tr: [hipoeliptik, hipoeliptik operatörler]
   home: N9/11-fourier-fundamental/06-pfs-regularity
   prerequisites: [pde-fundamental-solution]
   mathlib: none
@@ -11354,9 +11530,11 @@
   term:
     en: dispersion relation
     vi: hệ thức tán sắc
+    tr: dağılma bağıntısı
   forms:
     en: [dispersion relations]
     vi: [các hệ thức tán sắc]
+    tr: [dağılma bağıntıları]
   home: N9/11-fourier-fundamental/07-pfs-dispersion
   prerequisites: []
   mathlib: none
@@ -11364,6 +11542,7 @@
   term:
     en: Klein-Gordon equation
     vi: phương trình Klein-Gordon
+    tr: Klein-Gordon denklemi
   forms:
     en: [Klein-Gordon]
     vi: [Klein-Gordon]
@@ -11375,9 +11554,11 @@
   term:
     en: scalar conservation law
     vi: luật bảo toàn vô hướng
+    tr: skaler korunum yasası
   forms:
     en: [scalar conservation laws]
     vi: [các luật bảo toàn vô hướng]
+    tr: [skaler korunum yasaları]
   home: N9/10-conservation-laws/01-pcs-opening
   prerequisites: [partial-derivative, method-of-characteristics]
   mathlib: none
@@ -11385,6 +11566,7 @@
   term:
     en: "Burgers' equation"
     vi: phương trình Burgers
+    tr: Burgers denklemi
   home: N9/10-conservation-laws/01-pcs-opening
   prerequisites: [scalar-conservation-law]
   mathlib: none
@@ -11392,9 +11574,11 @@
   term:
     en: integral solution
     vi: nghiệm tích phân
+    tr: integral çözümü
   forms:
     en: [integral solutions]
     vi: [các nghiệm tích phân]
+    tr: [integral çözümleri]
   home: N9/10-conservation-laws/02-pcs-integral
   prerequisites: [scalar-conservation-law]
   mathlib: none
@@ -11402,6 +11586,7 @@
   term:
     en: Rankine-Hugoniot condition
     vi: điều kiện Rankine-Hugoniot
+    tr: Rankine-Hugoniot koşulu
   home: N9/10-conservation-laws/02-pcs-integral
   prerequisites: [integral-solution]
   mathlib: none
@@ -11409,9 +11594,11 @@
   term:
     en: rarefaction wave
     vi: sóng loãng
+    tr: seyrelme dalgası
   forms:
     en: [rarefaction waves]
     vi: [các sóng loãng]
+    tr: [seyrelme dalgaları]
   home: N9/10-conservation-laws/03-pcs-nonunique
   prerequisites: [integral-solution, convex-function]
   mathlib: none
@@ -11419,6 +11606,7 @@
   term:
     en: entropy condition
     vi: điều kiện entropy
+    tr: entropi koşulu
   home: N9/10-conservation-laws/03-pcs-nonunique
   prerequisites: [rankine-hugoniot-condition]
   mathlib: none
@@ -11426,9 +11614,11 @@
   term:
     en: shock
     vi: sóng xung kích
+    tr: şok
   forms:
     en: [shocks, shock wave, shock waves]
     vi: [các sóng xung kích]
+    tr: [şoklar, şok dalgası, şok dalgaları]
   home: N9/10-conservation-laws/03-pcs-nonunique
   prerequisites: [rankine-hugoniot-condition, entropy-condition]
   mathlib: none
@@ -11436,9 +11626,11 @@
   term:
     en: entropy solution
     vi: nghiệm entropy
+    tr: entropi çözümü
   forms:
     en: [entropy solutions]
     vi: [các nghiệm entropy]
+    tr: [entropi çözümleri]
   home: N9/10-conservation-laws/04-pcs-entropy
   prerequisites: [integral-solution, entropy-condition]
   mathlib: none
@@ -11446,6 +11638,7 @@
   term:
     en: Lax-Oleinik formula
     vi: công thức Lax-Oleinik
+    tr: Lax-Oleinik formülü
   home: N9/10-conservation-laws/06-pcs-lax-oleinik
   prerequisites: [entropy-solution, hopf-lax-formula]
   mathlib: none
@@ -11453,9 +11646,11 @@
   term:
     en: Riemann problem
     vi: bài toán Riemann
+    tr: Riemann problemi
   forms:
     en: [Riemann problems]
     vi: [các bài toán Riemann]
+    tr: [Riemann problemleri]
   home: N9/10-conservation-laws/07-pcs-riemann
   prerequisites: [entropy-solution, rarefaction-wave, shock-wave]
   mathlib: none
@@ -11463,6 +11658,7 @@
   term:
     en: Cole-Hopf transformation
     vi: phép biến đổi Cole-Hopf
+    tr: Cole-Hopf dönüşümü
   home: N9/10-conservation-laws/08-pcs-burgers
   prerequisites: [burgers-equation, heat-equation]
   mathlib: none
@@ -11470,6 +11666,7 @@
   term:
     en: Godunov scheme
     vi: lược đồ Godunov
+    tr: Godunov şeması
   home: N9/10-conservation-laws/09-pcs-godunov
   prerequisites: [riemann-problem, upwind-scheme]
   mathlib: none
