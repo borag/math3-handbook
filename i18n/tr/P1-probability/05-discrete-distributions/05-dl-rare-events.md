@@ -37,11 +37,11 @@ Yardım hattı için $\lambda = 3$ çağrı/dakikadır. İki dakikadaki çağrı
 
 ## At tekmeleri
 
-Bölümün başındaki Bortkiewicz verilerine dönün [@bortkiewicz1898]. Bir ordu birliğinde binlerce asker vardı ve her birinin bir yılda ölümcül bir tekme yeme şansı küçüktü. Askerler yaklaşık olarak bağımsız idiyse bir birlik-yılındaki ölüm sayısı Poisson dağılımına yakın olması beklenir. Tablo, 200 birlik-yılının sayımlarını veriyor.
+Bölümün başındaki Bortkiewicz verilerine dönün [@bortkiewicz1898]. Bir kolorduda binlerce asker vardı ve her birinin bir yılda ölümcül bir tekme yeme şansı küçüktü. Askerler yaklaşık olarak bağımsız idiyse bir kolordu-yılındaki ölüm sayısı Poisson dağılımına yakın olması beklenir. Tablo, 200 kolordu-yılının sayımlarını veriyor.
 
 | ölüm sayısı $k$ | 0 | 1 | 2 | 3 | 4 | toplam |
 |---|---|---|---|---|---|---|
-| birlik-yılı | 109 | 65 | 22 | 3 | 1 | 200 |
+| kolordu-yılı | 109 | 65 | 22 | 3 | 1 | 200 |
 
 Bir Poisson dağılımı uydurmak için parametresini örneklem ortalamasına eşit alırız, çünkü $\mathbb{E}[X] = \lambda$ olur (@thm:poisson-mean-variance). Aşağıdaki program, bir sayım tablosunun gözlem sayısını, örneklem ortalamasını ve örneklem varyansını hesaplar.
 
@@ -58,7 +58,7 @@ variance = s2/float64(n) - mean*mean
 
 Toplam ölüm sayısı $65 + 2 \cdot 22 + 3 \cdot 3 + 4 \cdot 1 = 122$ olduğundan ortalama $122 / 200 = 0.61$'dir. Kareler toplamı $65 + 4 \cdot 22 + 9 \cdot 3 + 16 \cdot 1 = 196$ olduğundan örneklem varyansı $196 / 200 - 0.61^2 = 0.6079$'dur. Ortalama ve varyans, Poisson dağılımının gerektirdiği gibi neredeyse eşittir.
 
-Şimdi $\operatorname{Poisson}(0.61)$ dağılımının 200 birlik-yılı için öngördüğü sayımları hesaplayalım. Son hücre $m - 1$ ve üstündeki bütün değerleri toplar, böylece öngörülen sayımların toplamı 200 olur.
+Şimdi $\operatorname{Poisson}(0.61)$ dağılımının 200 kolordu-yılı için öngördüğü sayımları hesaplayalım. Son hücre $m - 1$ ve üstündeki bütün değerleri toplar, böylece öngörülen sayımların toplamı 200 olur.
 
 ```go file=examples/P1/horsekick/horsekick.go region=expected
 rest := float64(n)
@@ -79,11 +79,11 @@ Uyum her hücrede yakındır. Bir istatistik dersi bunu, hücreler üzerinden $(
 Bu uyum, tekmelerin bağımsız olduğunu ispatlamaz. Verilerin, çok sayıda bağımsız küçük şanstan oluşan bir modelle uyumlu olduğunu ve onları anlatmak için ortalamanın yeterli olduğunu gösterir. Bortkiewicz'in kitabının adı, “küçük sayılar yasası”, bunu anlatır.
 
 ::: pitfall pit:dl-fit-not-proof (İyi bir uyum bir mekanizma değildir)
-Ortalaması 0.61 olan ve çok sayıda bağımsız küçük şansa dayanan birçok model neredeyse aynı dağılımı verir. Bu yüzden Poisson uyumu, her askerin aynı şansa sahip olup olmadığını ya da şansların birlikten birliğe değişip küçük kalıp kalmadığını söyleyemez. Uyumun dışladığı şey güçlü kümelenmedir: o durumda varyans ortalamayı aşardı.
+Ortalaması 0.61 olan ve çok sayıda bağımsız küçük şansa dayanan birçok model neredeyse aynı dağılımı verir. Bu yüzden Poisson uyumu, her askerin aynı şansa sahip olup olmadığını ya da şansların kolordudan kolorduya değişip küçük kalıp kalmadığını söyleyemez. Uyumun dışladığı şey güçlü kümelenmedir: o durumda varyans ortalamayı aşardı.
 :::
 
 ::: check chk:dl-rare-events
 1. Uzun bir metindeki yanlışlar, dilim modelindeki gibi sayfa başına 0.5 hızıyla gelir. 4 sayfada hiç yanlış olmama olasılığını ve bu sayfalardaki ortalama yanlış sayısını bulun.
 2. Dilim modelinde $[0, 1]$ ve $[1, 2]$ aralıklarındaki sayımların neden bağımsız olduğunu, $[0, 2]$ ve $[1, 3]$ aralıklarındaki sayımların ise neden bağımsız olmadığını açıklayın.
-3. Uydurulan $\operatorname{Poisson}(0.61)$ dağılımını kullanarak en az 2 ölüm olan birlik-yılı sayısını öngörün. Verilerle karşılaştırın.
+3. Uydurulan $\operatorname{Poisson}(0.61)$ dağılımını kullanarak en az 2 ölüm olan kolordu-yılı sayısını öngörün. Verilerle karşılaştırın.
 :::

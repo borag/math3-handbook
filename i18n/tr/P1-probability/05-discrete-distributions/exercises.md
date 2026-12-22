@@ -100,7 +100,7 @@ Bu alıştırma `examples/P1/horsekick` paketini kullanır.
 
 1. `Deaths` tablosunda `Fit` ve `Expected` fonksiyonlarını çalıştırın ve @sec:dl-rare-events kısmındaki sayıları kontrol edin.
 2. $0$, $1$, $2$ ve “3 ya da daha çok” hücreleri üzerinde $(\text{gözlenen} - \text{öngörülen})^2 / \text{öngörülen}$ toplamını hesaplayan bir fonksiyon yazın.
-3. $\operatorname{Poisson}(0.61)$ dağılımından 200 birlik-yılından oluşan 10 000 tablo simüle edin, her birine yeniden bir Poisson dağılımı uydurun ve toplamını hesaplayın. Toplamların hangi oranı gerçek verinin 0.32 değerine eşit ya da ondan büyüktür? Bu oran uyum hakkında ne söyler?
+3. $\operatorname{Poisson}(0.61)$ dağılımından 200 kolordu-yılından oluşan 10 000 tablo simüle edin, her birine yeniden bir Poisson dağılımı uydurun ve toplamını hesaplayın. Toplamların hangi oranı gerçek verinin 0.32 değerine eşit ya da ondan büyüktür? Bu oran uyum hakkında ne söyler?
 :::
 
 ::: exercise exr:dl-poisson-sum {level=3}
@@ -136,11 +136,11 @@ $X \sim \operatorname{Bin}(n, p)$ olsun.
 :::
 
 ::: exercise exr:dl-horse-kicks-corps {level=4 source=bortkiewicz1898}
-Bortkiewicz 10 ordu birliğinin 20 yıllık verilerini birleştirdi [@bortkiewicz1898]. Birliklerin riskleri farklı olsaydı, bir birlik-yılının sayımı Poisson dağılımlarının bir karışımı olurdu.
+Bortkiewicz 10 kolordunun 20 yıllık verilerini birleştirdi [@bortkiewicz1898]. Kolorduların riskleri farklı olsaydı, bir kolordu-yılının sayımı Poisson dağılımlarının bir karışımı olurdu.
 
 1. $\Lambda$, $\lambda_1, \ldots, \lambda_m$ değerlerini $w_1, \ldots, w_m$ olasılıklarıyla alan rastgele bir hız olsun. $\Lambda = \lambda_j$ verildiğinde $X$, $\operatorname{Poisson}(\lambda_j)$ olsun. $\mathbb{E}[X] = \mathbb{E}[\Lambda]$ ve $\operatorname{Var}(X) = \mathbb{E}[\Lambda] + \operatorname{Var}(\Lambda)$ olduğunu gösterin.
-2. Verinin örneklem ortalaması 0.61, örneklem varyansı 0.6079'dur. Madde 1, birlikler arasındaki risk yayılımı hakkında ne düşündürüyor?
-3. Bortkiewicz'in birliğe ve yıla göre tablosunu kitapta ya da sonraki bir çalışmada bulun. Her birliğe bir Poisson dağılımı uydurun ve birliklerin farklı olup olmadığını tartışın. Tam bir cevap için bir istatistik dersindeki bir test gerekir; bu yüzden gerekçenizi ve sınırlarını yazın.
+2. Verinin örneklem ortalaması 0.61, örneklem varyansı 0.6079'dur. Madde 1, kolordular arasındaki risk yayılımı hakkında ne düşündürüyor?
+3. Bortkiewicz'in kolorduya ve yıla göre tablosunu kitapta ya da sonraki bir çalışmada bulun. Her kolorduya bir Poisson dağılımı uydurun ve kolorduların farklı olup olmadığını tartışın. Tam bir cevap için bir istatistik dersindeki bir test gerekir; bu yüzden gerekçenizi ve sınırlarını yazın.
 :::
 
 ## Konuşalım

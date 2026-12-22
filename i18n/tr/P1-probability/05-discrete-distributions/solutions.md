@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:dl-rare-events
 1. Dört sayfa uzunluğu 4 olan bir aralıktır, bu yüzden hata sayısı $\operatorname{Poisson}(2)$ dağılımına sahiptir. Hiç hata olmama olasılığı $e^{-2} \approx 0.135$, beklenen değer 2'dir.
 2. $[0, 1]$ ve $[1, 2]$ aralıkları, sondaki bir dilim farkıyla, ayrık dilim kümeleri kullanır. $[0, 2]$ ve $[1, 3]$ aralıkları ise $[1, 2]$ aralığının dilimlerini paylaşır. $[1, 2]$ içinde çok sayıda olay olursa iki sayım da büyük olur. Örneğin iki sayımın da 0 olma olasılığı limitte $e^{-3\lambda}$'dır, ama iki olasılığın çarpımı $e^{-4\lambda}$'dır.
-3. $200 \big(1 - e^{-0.61}(1 + 0.61)\big) \approx 25.0$. Veride böyle $22 + 3 + 1 = 26$ birlik-yılı vardır.
+3. $200 \big(1 - e^{-0.61}(1 + 0.61)\big) \approx 25.0$. Veride böyle $22 + 3 + 1 = 26$ kolordu-yılı vardır.
 :::
 
 ::: answer chk:dl-table
@@ -154,6 +154,6 @@ Mathlib'deki ifade $p_n \in [0, 1]$ ya da $r > 0$ koşulunu istemez. Limit, ger�
 
 ::: hint exr:dl-horse-kicks-corps
 1. Her $j$ için @thm:poisson-mean-variance formüllerine göre $\mathbb{E}[X] = \sum_j w_j \lambda_j$ ve $\mathbb{E}[X(X - 1)] = \sum_j w_j \lambda_j^2$. Bölüm 8, koşullu varyansla genel formülü verir.
-2. Madde 1, $\operatorname{Var}(X) \ge \mathbb{E}[X]$ verir. Örneklem varyansı ortalamanın biraz altındadır, bu yüzden veri risklerde bir yayılma olduğuna dair bir işaret göstermez. 200 birlik-yılla küçük bir yayılma dışarıda bırakılamaz.
+2. Madde 1, $\operatorname{Var}(X) \ge \mathbb{E}[X]$ verir. Örneklem varyansı ortalamanın biraz altındadır, bu yüzden veri risklerde bir yayılma olduğuna dair bir işaret göstermez. 200 kolordu-yılla küçük bir yayılma dışarıda bırakılamaz.
 3. Her biri 20 yıllık 10 ortalamayı karşılaştırın. Ortak 0.61 hızı altında her ortalamanın varyansı, @thm:poisson-mean-variance ve bağımsız değerlerin ortalamasının varyansı (Bölüm 7) gereğince $0.61/20$'dir. 10 ortalamanın bundan daha çok yayılıp yayılmadığını sorun.
 :::
