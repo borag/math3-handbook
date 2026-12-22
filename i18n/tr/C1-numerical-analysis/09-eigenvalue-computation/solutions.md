@@ -101,7 +101,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:evc-jordan-3
-1. $x^{3} - \varepsilon$, dolayısıyla özdeğerler 1'in üç küp kökünün $\varepsilon^{1/3}$ katıdır.
+1. $x^{3} - \varepsilon$, dolayısıyla özdeğerler 1'in üç küpkökünün $\varepsilon^{1/3}$ katıdır.
 2. Büyüklükleri $10^{-3}$'tür ve sınır $(3 \cdot 10^{-9})^{1/3} \approx 1.44 \cdot 10^{-3}$'tür.
 3. Bu kez karakteristik polinom $x(x^{2} - \varepsilon)$'dir, dolayısıyla özdeğerler $0$ ve $\pm \sqrt{\varepsilon} \approx \pm 3.2 \cdot 10^{-5}$'tir. Köşe elemanı, bir değişim için en kötü yerdir.
 :::

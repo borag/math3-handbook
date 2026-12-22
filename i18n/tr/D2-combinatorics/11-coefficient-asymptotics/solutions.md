@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:acf-poles
 1. İlk fonksiyon için $\rho = 1/2$ basit köktür ve $Q_1(1/2) = (1 - 1/2)^2 = 1/4$ olur, bu yüzden $a_n \sim 4 \cdot 2^n$. Kesin değer $2^{n+2} - n - 3$'tür. İkincisi için $m = 2$ ve $Q_1 = 1$ olur, bu yüzden $a_n \sim n 2^n$; kesin değer $(n + 1) 2^n$'dir.
 2. Seri $1/(1 - 2x) - 2/(1 - x)$ biçimindedir. $1/2$ basit kökü $2^n$ verir, mutlak değeri daha büyük olan 1 kökü ise $-2$ terimini verir.
-3. $1/(1 - x^3)$ için 1'in üç küp kökünün üçü de baskındır. İkinci fonksiyon için yalnızca $1/2$ baskındır.
+3. $1/(1 - x^3)$ için 1'in üç küpkökünün üçü de baskındır. İkinci fonksiyon için yalnızca $1/2$ baskındır.
 :::
 
 ::: answer chk:acf-saddle-bound

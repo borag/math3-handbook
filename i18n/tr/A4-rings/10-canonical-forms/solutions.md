@@ -121,7 +121,7 @@ Büyüklüklerin toplamı $16 = 2^4$'tür. Tersinir sınıflar $I$, $J_2(1)$ ve 
 1. $m = x^2 + 1$. $\mathbb{Q}$ ve $\mathbb{R}$ üzerinde indirgenemezdir, bu yüzden matris orada köşegenleştirilebilir değildir. $\mathbb{C}$ üzerinde $m = (x - i)(x + i)$ olur ve matris köşegenleştirilebilirdir.
 2. $m = (x - 1)^2$, bu yüzden hiçbir cisim üzerinde köşegenleştirilebilir değildir.
 3. $m_A$, $x^3 - x = x(x - 1)(x + 1)$'i böler. $\mathbb{Q}$ içinde üç kök birbirinden farklıdır, bu yüzden $A$ üç cismin hepsinde köşegenleştirilebilirdir. $2$ elemanlı cisim üzerinde $x^3 - x = x(x + 1)^2$ olur ve $A = J_2(1)$ için $A^2 = I$, dolayısıyla $A^3 = A$, ama köşegenleştirilebilir değildir.
-4. $e_1$ devirli bir vektördür, bu yüzden $m = \chi = x^3 - 1 = (x - 1)(x^2 + x + 1)$. $x^2 + x + 1$ çarpanı $\mathbb{Q}$ ve $\mathbb{R}$ üzerinde indirgenemezdir, bu yüzden matris orada köşegenleştirilebilir değildir. $\mathbb{C}$ üzerinde $1$'in üç küp kökü farklıdır ve matris köşegenleştirilebilirdir.
+4. $e_1$ devirli bir vektördür, bu yüzden $m = \chi = x^3 - 1 = (x - 1)(x^2 + x + 1)$. $x^2 + x + 1$ çarpanı $\mathbb{Q}$ ve $\mathbb{R}$ üzerinde indirgenemezdir, bu yüzden matris orada köşegenleştirilebilir değildir. $\mathbb{C}$ üzerinde $1$'in üç küpkökü farklıdır ve matris köşegenleştirilebilirdir.
 :::
 
 ::: solution exr:canf-presentation-dimension

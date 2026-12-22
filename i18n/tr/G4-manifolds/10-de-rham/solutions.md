@@ -67,7 +67,7 @@ Yerel olarak $\theta \circ \gamma(t) = 2t + c$ olur, yani $\gamma^* d\theta = 2 
 :::
 
 ::: solution exr:drc-circle-cube
-$F$'nin kaldırması $\theta \mapsto 3\theta$'dır; yani $F^*d\theta = 3 \, d\theta$ ve $\int_{S^1} F^*d\theta = 6\pi = 3 \int_{S^1} d\theta$. Böylece $\deg F = 3$. $1$'in ters görüntüleri, birimin üç küp köküdür. Her birinde kaldırmanın türevi $3 > 0$'dır; yani her biri $+1$ sayılır ve toplam $3$ olur.
+$F$'nin kaldırması $\theta \mapsto 3\theta$'dır; yani $F^*d\theta = 3 \, d\theta$ ve $\int_{S^1} F^*d\theta = 6\pi = 3 \int_{S^1} d\theta$. Böylece $\deg F = 3$. $1$'in ters görüntüleri, birimin üç küpköküdür. Her birinde kaldırmanın türevi $3 > 0$'dır; yani her biri $+1$ sayılır ve toplam $3$ olur.
 :::
 
 ::: solution exr:drc-punctured-plane

@@ -67,7 +67,7 @@ $f(x) = 1/x - a$ için Newton yöntemi, bölme içermeyen $x_{n + 1} = x_n (2 - 
 Newton yönteminin bir köke yakınsadığı başlangıç noktalarının kümesine o kökün çekim havzası denir. Karmaşık düzlemde havzalar karmaşık biçimler alabilir. @fig:nle-newton-basins içindeki resim bunu $z^3 = 1$ için gösterir.
 
 ::: figure fig:nle-newton-basins {fig=c1-nle-newton-basins width=0.6}
-$z \leftarrow z - (z^3 - 1)/(3 z^2)$ Newton yöntemi için 1'in üç küp kökünün havzaları, her kök için bir renk tonu. Resim, $120^\circ$ dönme simetrisine sahiptir. İki havzanın buluştuğu her çizginin yakınında, her ölçekte üç ton da görünür.
+$z \leftarrow z - (z^3 - 1)/(3 z^2)$ Newton yöntemi için 1'in üç küpkökünün havzaları, her kök için bir renk tonu. Resim, $120^\circ$ dönme simetrisine sahiptir. İki havzanın buluştuğu her çizginin yakınında, her ölçekte üç ton da görünür.
 :::
 
 ## Katlı kökler

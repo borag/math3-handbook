@@ -23,7 +23,7 @@ Her sayıyı $a + bi$ biçiminde yazın.
 ::: exercise exr:hol-polar-roots {level=1}
 1. $1 - \sqrt3 i$ ve $-5$ sayılarını kutupsal biçimde yazın ve esas argümanlarını verin.
 2. @eq:hol-de-moivre ile $(1 - \sqrt3 i)^{6}$ değerini hesaplayın.
-3. $i$ sayısının üç küp kökünü $a + bi$ biçiminde ve $z^4 = -16$ denkleminin dört çözümünü bulun.
+3. $i$ sayısının üç küpkökünü $a + bi$ biçiminde ve $z^4 = -16$ denkleminin dört çözümünü bulun.
 :::
 
 ::: exercise exr:hol-cr-check {level=1}

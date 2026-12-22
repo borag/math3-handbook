@@ -99,7 +99,7 @@ Tablo, $T$ serbestlik derecesi $k$ olan t dağılımına sahip olduğunda $P(T >
 
 ## Ki-kare dağılımının noktaları
 
-Tablo, $W$ serbestlik derecesi $k$ olan ki-kare dağılımına sahip olduğunda $P(W \le x) = p$ olacak biçimdeki $x$ noktasını verir. Satır $k$, sütun ise alt kuyruk olasılığı $p$'dir. Bu yüzden $\chi^2_{k,\alpha}$ üst noktası $p = 1 - \alpha$ sütunundadır. Örneğin $\chi^2_{1, 0.05} = 3.841$ ve bu $1.960^2$'dir. $k > 100$ için küp kök yaklaşımını kullanın: $x \approx k \bigl(1 - \frac{2}{9k} + z \sqrt{\frac{2}{9k}}\bigr)^3$. Burada $z$, $\Phi(z) = p$ olan normal noktadır. $k = 100$ için son satırın her değerine 0.05'ten daha yakındır ve $k$ büyüdükçe daha da iyileşir.
+Tablo, $W$ serbestlik derecesi $k$ olan ki-kare dağılımına sahip olduğunda $P(W \le x) = p$ olacak biçimdeki $x$ noktasını verir. Satır $k$, sütun ise alt kuyruk olasılığı $p$'dir. Bu yüzden $\chi^2_{k,\alpha}$ üst noktası $p = 1 - \alpha$ sütunundadır. Örneğin $\chi^2_{1, 0.05} = 3.841$ ve bu $1.960^2$'dir. $k > 100$ için küpkök yaklaşımını kullanın: $x \approx k \bigl(1 - \frac{2}{9k} + z \sqrt{\frac{2}{9k}}\bigr)^3$. Burada $z$, $\Phi(z) = p$ olan normal noktadır. $k = 100$ için son satırın her değerine 0.05'ten daha yakındır ve $k$ büyüdükçe daha da iyileşir.
 
 | $k$ | 0.005 | 0.01 | 0.025 | 0.05 | 0.10 | 0.90 | 0.95 | 0.975 | 0.99 | 0.995 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

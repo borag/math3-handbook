@@ -62,7 +62,7 @@ Kapalı bir eğri için ilk iki terim birbirini götürür ve integral, argüman
 
 $|z| > \max_j |z_j|$ için @eq:argp-polynomial-log içindeki her terim bir geometrik seridir:
 $$ \frac{p'(z)}{p(z)} = \sum_{j = 1}^{n} \frac{1}{z} \cdot \frac{1}{1 - z_j/z} = \sum_{k = 0}^{\infty} \frac{s_k}{z^{k + 1}} , \qquad s_k = \sum_{j = 1}^{n} z_j^k . $$ {#eq:argp-power-series}
-Yani $p'/p$'nin $\infty$'daki Laurent katsayıları, köklerin $s_k$ kuvvet toplamlarıdır. $s_0 = n$ katsayısı kökleri sayar. $p(z) = z^3 - 1$ için $p'/p = 3z^2/(z^3 - 1) = 3 z^{-1} (1 - z^{-3})^{-1} = 3 z^{-1} + 3 z^{-4} + \dots$ elde ederiz, dolayısıyla $s_0 = 3$, $s_1 = s_2 = 0$ ve $s_3 = 3$ olur. Kökler birimin küp kökleridir ve her birinin küpü $1$'dir. @sec:argp-counting, aynı toplamları polinom olmayan bir fonksiyonun sıfırları için hesaplar.
+Yani $p'/p$'nin $\infty$'daki Laurent katsayıları, köklerin $s_k$ kuvvet toplamlarıdır. $s_0 = n$ katsayısı kökleri sayar. $p(z) = z^3 - 1$ için $p'/p = 3z^2/(z^3 - 1) = 3 z^{-1} (1 - z^{-3})^{-1} = 3 z^{-1} + 3 z^{-4} + \dots$ elde ederiz, dolayısıyla $s_0 = 3$, $s_1 = s_2 = 0$ ve $s_3 = 3$ olur. Kökler birimin küpkökleridir ve her birinin küpü $1$'dir. @sec:argp-counting, aynı toplamları polinom olmayan bir fonksiyonun sıfırları için hesaplar.
 
 ::: check chk:argp-log-derivative
 1. $f(z) = (z - 2)^3 e^{z}/(z + 1)$ fonksiyonunun logaritmik türevini ve rezidülerini bulun.

@@ -102,6 +102,6 @@ $\theta$, $\mathbb{C} \setminus \{0\}$ üzerinde sürekli olsun ve $\theta(z) \i
 
 ::: check chk:hol-polar
 1. $-\sqrt3 + i$, $-2i$ ve $-1 - i$ sayılarının kutupsal biçimini ve esas argümanını bulun.
-2. $-8$ sayısının üç küp kökünü bulun.
+2. $-8$ sayısının üç küpkökünü bulun.
 3. $n \ge 2$ için $n$. dereceden birim köklerin toplamının $0$ olduğunu gösterin.
 :::

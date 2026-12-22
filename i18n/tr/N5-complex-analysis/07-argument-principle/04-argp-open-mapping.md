@@ -26,7 +26,7 @@ Madde 2. $f - f(a)$ fonksiyonunun ve $m \ge 2$ için $f'$ fonksiyonunun sıfırl
 Demek ki $\zeta = \varphi(z)$ koordinatında dönüşüm $\zeta \mapsto f(a) + \zeta^m$ olur. @fig:argp-local-form, $w = z^3$ fonksiyonunu gösteriyor: $0$'daki $2\pi/3$ açılı üç daire diliminin her biri, bir yarıçapı çıkarılmış diske dönüşür ve $0$'dan farklı her $w_0$'ın her dilimde bir ters görüntüsü vardır.
 
 ::: figure fig:argp-local-form {fig=n5-argp-local-form width=1}
-(a) $2\pi/3$ açılı üç daire dilimine bölünmüş birim disk ve $w_0 = \frac12 e^{0.6 i}$ sayısının üç küp kökü $z_1$, $z_2$, $z_3$. (b) $w = z^3$ fonksiyonunun diski. Her dilim, kesikli yarıçap çıkarılmış diske dönüşür, bu yüzden $0$'dan farklı her $w_0$'ın üç ters görüntüsü vardır.
+(a) $2\pi/3$ açılı üç daire dilimine bölünmüş birim disk ve $w_0 = \frac12 e^{0.6 i}$ sayısının üç küpkökü $z_1$, $z_2$, $z_3$. (b) $w = z^3$ fonksiyonunun diski. Her dilim, kesikli yarıçap çıkarılmış diske dönüşür, bu yüzden $0$'dan farklı her $w_0$'ın üç ters görüntüsü vardır.
 :::
 
 ## Açık dönüşüm teoremi

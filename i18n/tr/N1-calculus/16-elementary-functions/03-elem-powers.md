@@ -51,7 +51,7 @@ $$ \log_a y = \frac{\ln y}{\ln a} . $$
 Örneğin $\log_2 10 = 2.302585/0.693147 = 3.321928$ olur, yani $2^{3.321928} = 10$.
 
 ::: pitfall pit:elem-negative-base
-$a^x$ burada yalnızca $a > 0$ için tanımlıdır. Negatif tabanda kurallar bozulur. $-8$ sayısının gerçek küp kökü $-2$'dir, ama @prop:power-rules önermesinin 3. maddesi $(-8)^{1/3} = (-8)^{2/6} = ((-8)^2)^{1/6} = 64^{1/6} = 2$ sonucunu verirdi. Negatif tabanda kastettiğiniz kökü $\sqrt[3]{-8}$ gibi yazın ve üs kurallarını kullanmayın.
+$a^x$ burada yalnızca $a > 0$ için tanımlıdır. Negatif tabanda kurallar bozulur. $-8$ sayısının gerçek küpkökü $-2$'dir, ama @prop:power-rules önermesinin 3. maddesi $(-8)^{1/3} = (-8)^{2/6} = ((-8)^2)^{1/6} = 64^{1/6} = 2$ sonucunu verirdi. Negatif tabanda kastettiğiniz kökü $\sqrt[3]{-8}$ gibi yazın ve üs kurallarını kullanmayın.
 :::
 
 ## Üstel fonksiyonu hesaplamak

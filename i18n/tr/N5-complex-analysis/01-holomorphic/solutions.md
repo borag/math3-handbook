@@ -73,7 +73,7 @@ reviewed_by: ""
 ::: solution exr:hol-polar-roots
 1. $1 - \sqrt3 i = 2(\cos(-\frac\pi3) + i \sin(-\frac\pi3))$ ve $\operatorname{Arg} = -\frac\pi3$. $-5 = 5(\cos\pi + i \sin\pi)$ ve $\operatorname{Arg} = \pi$.
 2. $(1 - \sqrt3 i)^6 = 2^6 (\cos(-2\pi) + i \sin(-2\pi)) = 64$.
-3. $i = \cos\frac\pi2 + i \sin\frac\pi2$, bu yüzden küp köklerin argümanları $\frac\pi6$, $\frac{5\pi}{6}$ ve $\frac{3\pi}{2}$'dir. Bunlar $\frac{\sqrt3}{2} + \frac i2$, $-\frac{\sqrt3}{2} + \frac i2$ ve $-i$'dir. Sonra $-16 = 16(\cos\pi + i \sin\pi)$, bu yüzden dördüncü dereceden kökler $2(\cos(\frac\pi4 + \frac{k\pi}{2}) + i \sin(\frac\pi4 + \frac{k\pi}{2}))$'dir. Bunlar $\pm\sqrt2 \pm \sqrt2 i$ olan dört sayıdır.
+3. $i = \cos\frac\pi2 + i \sin\frac\pi2$, bu yüzden küpköklerin argümanları $\frac\pi6$, $\frac{5\pi}{6}$ ve $\frac{3\pi}{2}$'dir. Bunlar $\frac{\sqrt3}{2} + \frac i2$, $-\frac{\sqrt3}{2} + \frac i2$ ve $-i$'dir. Sonra $-16 = 16(\cos\pi + i \sin\pi)$, bu yüzden dördüncü dereceden kökler $2(\cos(\frac\pi4 + \frac{k\pi}{2}) + i \sin(\frac\pi4 + \frac{k\pi}{2}))$'dir. Bunlar $\pm\sqrt2 \pm \sqrt2 i$ olan dört sayıdır.
 :::
 
 ::: solution exr:hol-cr-check

@@ -64,7 +64,7 @@ AM2 yamuk yöntemidir: $\rho(\zeta) = \zeta - 1$ ve $\sigma(\zeta) = \frac{1}{2}
 
 ::: solution exr:lmm-consistency-three
 1. $\rho(\zeta) = \zeta^{2} - 1$ ve $\sigma(\zeta) = 2 \zeta^{2}$: $\rho(1) = 0$ ve $\rho'(1) = 2 = \sigma(1)$, yani tutarlıdır. $\pm 1$ kökleri basittir, dolayısıyla sıfır kararlıdır.
-2. $\rho(\zeta) = \zeta^{3} - 1$ ve $\sigma(\zeta) = 3 \zeta$: $\rho'(1) = 3 = \sigma(1)$ olduğundan tutarlıdır. Kökler 1'in üç küp köküdür, hepsi basit ve çember üzerindedir, dolayısıyla sıfır kararlıdır. $C_2 = \frac{9}{2} - 3 \ne 0$ olduğundan mertebesi 1'dir.
+2. $\rho(\zeta) = \zeta^{3} - 1$ ve $\sigma(\zeta) = 3 \zeta$: $\rho'(1) = 3 = \sigma(1)$ olduğundan tutarlıdır. Kökler 1'in üç küpköküdür, hepsi basit ve çember üzerindedir, dolayısıyla sıfır kararlıdır. $C_2 = \frac{9}{2} - 3 \ne 0$ olduğundan mertebesi 1'dir.
 3. $\rho(\zeta) = (\zeta - 1)^{2}$ ve $\sigma(\zeta) = \zeta - 1$: $\rho(1) = 0$ ve $\rho'(1) = 0 = \sigma(1)$, yani tutarlıdır. 1 çift katlı kökü kök koşulunu bozar, dolayısıyla sıfır kararlı değildir ve @thm:lmm-equivalence gereğince yakınsamaz.
 :::
 
