@@ -53,7 +53,7 @@ Bir ilişkinin $(x, y)$ noktaları orijinden geçen bir doğru üzerinde dursun 
 :::
 
 ::: proof
-Doğru düşey eksen değildir, bu yüzden $x = 1$ üzerindeki düşey doğruyu bir noktada keser. Bu noktaya $(1, k)$ deyin. @prop:prp-line uyarınca $y = k \times x$ grafiği, $(0, 0)$ ve $(1, k)$ noktalarından geçen bir doğrudur. Verilen iki noktadan yalnızca bir doğru geçer. Bu yüzden ilişkinin doğrusu $y = k \times x$ grafiğidir ve her ikilide $y = k \times x$ olur. @prop:prp-equation uyarınca $y$, $x$ ile orantılıdır.
+Doğru düşey eksen değildir, bu yüzden $x = 1$ üzerindeki düşey doğruyu tek bir noktada keser. Bu noktaya $(1, k)$ deyin. @prop:prp-line uyarınca $y = k \times x$ grafiği, $(0, 0)$ ve $(1, k)$ noktalarından geçen bir doğrudur. Verilen iki noktadan yalnızca bir doğru geçer. Bu yüzden ilişkinin doğrusu $y = k \times x$ grafiğidir ve her ikilide $y = k \times x$ olur. @prop:prp-equation uyarınca $y$, $x$ ile orantılıdır.
 :::
 
 ::: pitfall pit:prp-straight-not-enough (Bir doğru olması yetmez)

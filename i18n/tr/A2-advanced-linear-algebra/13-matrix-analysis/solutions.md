@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:man-gershgorin-compute
-1. Satır disklerinin merkezleri $4$, $1$ ve $0.5$, yarıçapları $2$, $0.2$ ve $0.2$'dir. Ayrıktırlar, bu yüzden her biri bir özdeğer içerir. Sütun disklerinin yarıçapları $0.1$, $2.2$ ve $0.1$'dir. İkincisi üçüncüyü içerir, bu yüzden sütun diskleri merkezi $4$ ve yarıçapı $0.1$ olan diskte bir özdeğer, diğerlerinin birleşiminde iki özdeğer verir.
+1. Satır disklerinin merkezleri $4$, $1$ ve $0.5$, yarıçapları $2$, $0.2$ ve $0.2$'dir. Ayrıktırlar, bu yüzden her biri tek bir özdeğer içerir. Sütun disklerinin yarıçapları $0.1$, $2.2$ ve $0.1$'dir. İkincisi üçüncüyü içerir, bu yüzden sütun diskleri merkezi $4$ ve yarıçapı $0.1$ olan diskte bir özdeğer, diğerlerinin birleşiminde iki özdeğer verir.
 2. Matris gerçektir, bu yüzden gerçek olmayan özdeğerleri $\lambda$ ve $\overline{\lambda}$ çiftleri hâlinde gelir. Merkezi gerçek olan bir disk gerçek eksene göre simetriktir. Gerçek olmayan bir $\lambda$ içerseydi $\overline{\lambda}$'yı da içerirdi, bu da iki özdeğer eder.
 3. $S^{-1} A S$ matrisinin $(i, j)$ elemanı $a_{ij} s_j / s_i$'dir. Yarıçaplar $2/10 = 0.2$, $0.1 \cdot 10 + 0.1 = 1.1$ ve $0.2$ olur. Merkezi $4$ ve yarıçapı $0.2$ olan ilk disk, ikincisi $2.1$'de bittiği için başka hiçbir diski kesmez. Bu yüzden en büyük özdeğer $[3.8, 4.2]$ içindedir. Değeri $4.065$'tir.
 :::

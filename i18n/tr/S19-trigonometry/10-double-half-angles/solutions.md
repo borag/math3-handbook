@@ -147,7 +147,7 @@ $\sin a$ ile çarpın: çarpım $\frac34\sin a - \sin^3 a = \frac14\left(3\sin a
 :::
 
 ::: hint exr:dha-cubic
-(a) için $3 \cdot 140^\circ$ ve $3 \cdot 260^\circ$ değerlerini bulun. (b) için $140^\circ = 200^\circ - 60^\circ$ ve $260^\circ = 200^\circ + 60^\circ$ yazın.
+\(a) için $3 \cdot 140^\circ$ ve $3 \cdot 260^\circ$ değerlerini bulun. (b) için $140^\circ = 200^\circ - 60^\circ$ ve $260^\circ = 200^\circ + 60^\circ$ yazın.
 :::
 
 ::: solution exr:dha-cubic
@@ -159,7 +159,7 @@ $$ \cos 140^\circ + \cos 260^\circ = 2\cos 200^\circ \cos 60^\circ = \cos 200^\c
 :::
 
 ::: hint exr:dha-golden-again
-(b) için iki denklemin toplamı $c + d = 2c^2 - 2d^2 = 2(c - d)(c + d)$ olur. $c$ ve $d$ pozitiftir.
+\(b) için iki denklemin toplamı $c + d = 2c^2 - 2d^2 = 2(c - d)(c + d)$ olur. $c$ ve $d$ pozitiftir.
 :::
 
 ::: solution exr:dha-golden-again
@@ -171,7 +171,7 @@ $$ \cos 140^\circ + \cos 260^\circ = 2\cos 200^\circ \cos 60^\circ = \cos 200^\c
 :::
 
 ::: hint exr:dha-nested-roots
-(a) için $2\cos^2\frac{x}{2} = 1 + \cos x$ eşitliğini ve $0 \le \frac{x}{2} \le \frac{\pi}{2}$ için $\cos\frac{x}{2}$'nin işaretini kullanın.
+\(a) için $2\cos^2\frac{x}{2} = 1 + \cos x$ eşitliğini ve $0 \le \frac{x}{2} \le \frac{\pi}{2}$ için $\cos\frac{x}{2}$'nin işaretini kullanın.
 :::
 
 ::: solution exr:dha-nested-roots
@@ -183,7 +183,7 @@ $$ \cos 140^\circ + \cos 260^\circ = 2\cos 200^\circ \cos 60^\circ = \cos 200^\c
 :::
 
 ::: hint exr:dha-viete
-(a) için $n$ üzerinden tümevarım kullanın ve $y = \frac{x}{2^n}$ ile $\sin y = 2\sin\frac{y}{2}\cos\frac{y}{2}$ yazın. (b) için kosinüsler $\cos\frac{\pi}{4}$, $\cos\frac{\pi}{8}$ ve böyle devam eder.
+\(a) için $n$ üzerinden tümevarım kullanın ve $y = \frac{x}{2^n}$ ile $\sin y = 2\sin\frac{y}{2}\cos\frac{y}{2}$ yazın. (b) için kosinüsler $\cos\frac{\pi}{4}$, $\cos\frac{\pi}{8}$ ve böyle devam eder.
 :::
 
 ::: solution exr:dha-viete

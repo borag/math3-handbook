@@ -15,7 +15,7 @@ $\sqrt{6} + \sqrt{8}$ ve $\sqrt{3} + \sqrt{12}$ sayılarından hangisi daha büy
 :::
 
 ::: exercise exr:ieq-abs-solve {level=1}
-(a) $|x - 4| < 3$, (b) $|5 - 2x| \le 1$, (c) $|x + 2| \ge 4$, (d) $|3x| > 6$ eşitsizliklerini çözün. Her cevabı bir sayı doğrusu üzerinde gösterin.
+\(a) $|x - 4| < 3$, (b) $|5 - 2x| \le 1$, (c) $|x + 2| \ge 4$, (d) $|3x| > 6$ eşitsizliklerini çözün. Her cevabı bir sayı doğrusu üzerinde gösterin.
 :::
 
 ::: exercise exr:ieq-intervals {level=1}

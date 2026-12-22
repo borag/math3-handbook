@@ -41,7 +41,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:dbc-table
-(a) Tablo, $n = 9$, $k = 3$ ve $\lambda = 1$ olan bir sistemin geliş matrisidir. @prop:dbc-design içindeki üçüncü denkleme göre $r = \lambda (n - 1)/(k - 1) = 4$. Doğrudan: bir $p$ sütunu seçin. Diğer 8 sütunun her biri $p$ ile bir satır paylaşır ve $p$ sütununda 1 olan her satır bunlardan 2'sine hizmet eder, bu yüzden böyle $8/2 = 4$ satır vardır.
+(a) Tablo, $n = 9$, $k = 3$ ve $\lambda = 1$ olan bir sistemin geliş matrisidir. @prop:dbc-design içindeki üçüncü denkleme göre $r = \lambda (n - 1)/(k - 1) = 4$. Doğrudan: bir $p$ sütunu seçin. Diğer 8 sütunun her biri $p$ ile tek bir satır paylaşır ve $p$ sütununda 1 olan her satır bunlardan 2'sine hizmet eder, bu yüzden böyle $8/2 = 4$ satır vardır.
 
 (b) $(x, y)$ noktasını $3x + y$ olarak numaralandırın. Satırlar şu doğrulardır: $\{0, 1, 2\}$, $\{3, 4, 5\}$, $\{6, 7, 8\}$ ($x$ sabit), $\{0, 3, 6\}$, $\{1, 4, 7\}$, $\{2, 5, 8\}$ ($y$ sabit), $\{0, 4, 8\}$, $\{1, 5, 6\}$, $\{2, 3, 7\}$ ($(1, 1)$ yönü) ve $\{0, 5, 7\}$, $\{1, 3, 8\}$, $\{2, 4, 6\}$ ($(1, 2)$ yönü). Her satırda üç noktasına 1 yazın. examples/D11/doublecount içindeki `TestGrid` testi aynı tabloyu kurar ve her sütun ikilisinin tek bir satır paylaştığını kontrol eder.
 :::
@@ -156,7 +156,7 @@ Değiştirme $s$ toplamını korur ve $\sum x_i^2$ değerini pozitif bir tam say
 ::: solution exr:dbc-bipartite-c4
 Parçalar $L$ ve $R$ olsun, her birinin $n$ köşesi olsun ve $e$ ayrıt sayısı olsun. Ortası $R$ içinde olan kirazları sayın. Uçları $L$ içindedir ve $L$'nin her köşe ikilisi bunlardan en çok birinin ucudur, bu yüzden $\sum_{v \in R} \binom{\deg(v)}{2} \le \binom{n}{2}$. $R$ içindeki derecelerin toplamı $e$'dir ve ortalaması $d = e/n$'dir. @lem:dbc-convex gereğince $n \binom{d}{2} \le \binom{n}{2}$, yani $d^2 - d - (n - 1) \le 0$. Böylece $d \le \frac12 (1 + \sqrt{4n - 3})$ ve $e = nd \le \frac{n}{2} (1 + \sqrt{4n - 3})$.
 
-Fano düzlemi için $n = 7$, $\frac72 (1 + 5) = 21$ verir. Geliş çizgesinin 21 ayrıtı vardır, tablodaki her 1 için bir ayrıt. İki doğru bir noktada kesişir, bu yüzden doğrular tarafındaki iki köşenin bir ortak komşusu vardır ve çizgede 4 uzunluğunda döngü yoktur.
+Fano düzlemi için $n = 7$, $\frac72 (1 + 5) = 21$ verir. Geliş çizgesinin 21 ayrıtı vardır, tablodaki her 1 için bir ayrıt. İki doğru tek bir noktada kesişir, bu yüzden doğrular tarafındaki iki köşenin yalnız bir ortak komşusu vardır ve çizgede 4 uzunluğunda döngü yoktur.
 :::
 
 ::: solution exr:dbc-max-cyclic

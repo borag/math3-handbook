@@ -26,7 +26,7 @@ Her kural yalnızca $\alpha - \beta$'yı ve tek bir sayının, $\alpha - \beta$'
 Lex'te $x > y^{100}$'dür. Dereceli bir sıralama önce dereceleri karşılaştırır, dolayısıyla orada $y^{100} > x$'tir. İki değişkende grlex ve grevlex eşittir: eşit dereceler için $\alpha - \beta$'nın bileşenleri $a, -a$'dır ve iki kural da $a > 0$ olup olmadığını sorar. Üç değişkenden başlayarak bunlar farklıdır. $x$'in daha büyük kuvveti $xz$'de olduğundan grlex'te $xz > y^2$'dir. $z$'nin daha küçük kuvveti $y^2$'de olduğundan grevlex'te $y^2 > xz$'dir. @fig:grob-orders bunu gösterir.
 
 ::: figure fig:grob-orders {fig=a7-grob-orders width=0.95}
-(a) ve (b)'de $x^ay^b$ tek terimlisi $(a, b)$'de çizilmiştir ve sayılar en küçük tek terimliden yukarı doğru sayar. (a) $x$ ve $y$'ye göre derecesi en çok $3$ olan on tek terimli üzerinde lex. (b) Aynı tek terimliler üzerinde grlex; bu, orada grevlex'e eşittir. (c) ve (d) $x, y, z$'nin derecesi $2$ olan altı tek terimlisi, grlex'te ve grevlex'te. Vurgu, yer değiştiren $xz$ ve $y^2$'yi işaretler.
+\(a) ve (b)'de $x^ay^b$ tek terimlisi $(a, b)$'de çizilmiştir ve sayılar en küçük tek terimliden yukarı doğru sayar. (a) $x$ ve $y$'ye göre derecesi en çok $3$ olan on tek terimli üzerinde lex. (b) Aynı tek terimliler üzerinde grlex; bu, orada grevlex'e eşittir. (c) ve (d) $x, y, z$'nin derecesi $2$ olan altı tek terimlisi, grlex'te ve grevlex'te. Vurgu, yer değiştiren $xz$ ve $y^2$'yi işaretler.
 :::
 
 ::: proposition prop:grob-well-ordered (Bir tek terimli sıralaması bir iyi sıralamadır)

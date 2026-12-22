@@ -39,7 +39,7 @@ Her birinin en çok $w$ noktası olan, birbirinden farklı, sayıları $w! \, (r
 :::
 
 ::: exercise exr:kkc-sunflower-graph {level=2}
-$r \ge 2$ olsun. $2 (r - 1)^2$'den çok ayrıtı olan bir çizgenin ikişer ikişer ayrık $r$ ayrıtı ya da bir köşede $r$ ayrıtı olduğunu @thm:kkc-erdos-rado teoremini kullanmadan ispatlayın. $K_{r-1, r-1}$'de ikisinin de bulunmadığını gösterin.
+$r \ge 2$ olsun. $2 (r - 1)^2$'den çok ayrıtı olan bir çizgenin ikişer ikişer ayrık $r$ ayrıtı ya da aynı köşede $r$ ayrıtı olduğunu @thm:kkc-erdos-rado teoremini kullanmadan ispatlayın. $K_{r-1, r-1}$'de ikisinin de bulunmadığını gösterin.
 :::
 
 ::: exercise exr:kkc-fixed-set {level=2}
@@ -68,7 +68,7 @@ $n \ge 2$ olsun ve $\mathcal{F}$, $[n]$ üzerindeki, Hamilton yolu olan çizgele
 :::
 
 ::: exercise exr:kkc-partite-matching {level=3}
-$k \ge 2$ ve $n \ge 1$ olsun. $V_1, \dots, V_k$, her birinde $n$ nokta olan ayrık kümeler ve $X = V_1 \times \dots \times V_k$, her birinin her parçada bir noktası olan olanaklı ayrıtlar olsun. $\mathcal{F}$, mükemmel eşlemesi olan ayrıt kümelerinin yukarı kümesi olsun. $p_c(\mathcal{F}) \le 16 (e/n)^{k-1} \big( \lfloor \log_2 n \rfloor + 1 \big)$ olduğunu ispatlayın.
+$k \ge 2$ ve $n \ge 1$ olsun. $V_1, \dots, V_k$, her birinde $n$ nokta olan ayrık kümeler ve $X = V_1 \times \dots \times V_k$, her birinin her parçada tek bir noktası olan olanaklı ayrıtlar olsun. $\mathcal{F}$, mükemmel eşlemesi olan ayrıt kümelerinin yukarı kümesi olsun. $p_c(\mathcal{F}) \le 16 (e/n)^{k-1} \big( \lfloor \log_2 n \rfloor + 1 \big)$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:kkc-epsilon {level=4}

@@ -93,7 +93,7 @@ Alan modelinde dört parça vardır: $2 \times 4 = 8$, $2 \times \frac{1}{2} = 1
 :::
 
 ::: hint exr:mul-missing
-(a) için hangi sayının 2 katı 8'dir, hangi sayının 3 katı 15'tir?
+\(a) için hangi sayının 2 katı 8'dir, hangi sayının 3 katı 15'tir?
 :::
 
 ::: solution exr:mul-missing

@@ -109,7 +109,7 @@ Burada $\mathbf{p} - \mathbf{a} = (5, -1)$ ve $\mathbf{d} = (1, 1)$ olduğundan 
 :::
 
 ::: hint exr:line-two-ships
-(a) için iki yol için iki farklı parametre kullanın. (c) için $t$ anında gemi 1'den gemi 2'ye giden vektöre bakın. Bu vektör iki sabit vektör için $\mathbf{w}_0 + t\mathbf{v}$ biçimindedir, dolayısıyla ucu bir doğru üzerinde hareket eder ve bu doğrunun orijine en yakın noktasını istersiniz.
+\(a) için iki yol için iki farklı parametre kullanın. (c) için $t$ anında gemi 1'den gemi 2'ye giden vektöre bakın. Bu vektör iki sabit vektör için $\mathbf{w}_0 + t\mathbf{v}$ biçimindedir, dolayısıyla ucu bir doğru üzerinde hareket eder ve bu doğrunun orijine en yakın noktasını istersiniz.
 :::
 
 ::: solution exr:line-two-ships
@@ -129,7 +129,7 @@ $(x, y)$ noktasının birinci doğruya uzaklığı $|3x + 4y - 12| / 5$, $x$ eks
 :::
 
 ::: hint exr:line-triangle-area
-(b) için $AB$ doğrusunun normali $(u_2, -u_1)$'dir. @eq:distance-point-line formülünü $|\mathbf{n} \cdot (\mathbf{c} - \mathbf{a})| / \lVert \mathbf{n} \rVert$ biçiminde kullanın.
+\(b) için $AB$ doğrusunun normali $(u_2, -u_1)$'dir. @eq:distance-point-line formülünü $|\mathbf{n} \cdot (\mathbf{c} - \mathbf{a})| / \lVert \mathbf{n} \rVert$ biçiminde kullanın.
 :::
 
 ::: solution exr:line-triangle-area

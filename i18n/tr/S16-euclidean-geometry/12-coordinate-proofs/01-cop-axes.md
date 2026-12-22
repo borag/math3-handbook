@@ -42,7 +42,7 @@ Herhangi $a$ ve $b$ sayıları için koordinatları $(a, b)$ olan tek bir nokta 
 $v_a$ doğrusu ve $y$ ekseni, ikisi de $x$ eksenine diktir. Bu yüzden ya $v_a$ doğrusu $y$ eksenidir ($a = 0$ iken), ya da iki doğru paraleldir (@cor:pll-corresponding-parallel). $h_b$ doğrusu $y$ eksenine diktir. Birinci durumda $h_b$, tanımı gereği $v_a$ doğrusuna diktir. İkinci durumda $h_b$, $v_a$ doğrusunu keser ve ona diktir; bu, paralellik aksiyomunu kullanan @cor:pll-perp-to-parallel sonucundan çıkar. İki doğru farklıdır, bu yüzden tek bir $P$ noktasında kesişirler (@thm:prf-lines-meet-once). @lem:cop-vertical gereği $P$ noktasının koordinatları $(a, b)$'dir ve bu koordinatlara sahip her nokta iki doğru üzerinde de bulunur, yani $P$ noktasıdır.
 :::
 
-Böylece koordinatlar, düzlemin noktalarını gerçek sayı çiftleriyle eşler: her nokta bir çiftle, her çift bir noktayla. Teorem, Bölüm 7'nin hazır aldığı ikinci bilgiyi de verir: her yatay doğru her düşey doğruya diktir.
+Böylece koordinatlar, düzlemin noktalarını gerçek sayı çiftleriyle eşler: her nokta tek bir çiftle, her çift tek bir noktayla. Teorem, Bölüm 7'nin hazır aldığı ikinci bilgiyi de verir: her yatay doğru her düşey doğruya diktir.
 
 ## Uzaklıklar
 

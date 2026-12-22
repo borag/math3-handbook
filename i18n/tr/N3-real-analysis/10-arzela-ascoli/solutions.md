@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:asc-equicontinuous
-1. Evet. Sabit fonksiyonlar için $|f(x) - f(x')| = 0$ olur, bu yüzden her $\delta$ her $\varepsilon$ için yeter ve aile düzgün eş süreklidir. Aile sınırlı değildir, bir noktada bile değildir, çünkü sabitler bütün gerçek değerleri alır.
+1. Evet. Sabit fonksiyonlar için $|f(x) - f(x')| = 0$ olur, bu yüzden her $\delta$ her $\varepsilon$ için yeter ve aile düzgün eş süreklidir. Aile sınırlı değildir, tek bir noktada bile değildir, çünkü sabitler bütün gerçek değerleri alır.
 2. Birinci aile için evet, çünkü $|cx - cx'| \le 3|x - x'|$ ve $\delta = \varepsilon/3$ bütün $c$ değerleri için yeter. İkinci aile $0$'da eş sürekli değildir. Her $\delta > 0$ için $x = \delta/2$ noktası ve $c = 4\varepsilon/\delta$ değeri $|cx - c \cdot 0| = 2\varepsilon$ verir.
 3. Her $n$ için $|x/n - x'/n| \le |x - x'|$ olur, bu yüzden $\delta = \varepsilon$ bütün aileye yeter. $f_1(x) = x$ fonksiyonu $\mathbb{R}$ üzerinde sınırlı değildir.
 :::

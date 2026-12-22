@@ -107,7 +107,7 @@ Bölüm, $n - k + 1 > k$ olduğunda, yani $k < \frac{n + 1}{2}$ olduğunda 1'den
 :::
 
 ::: hint exr:pas-squares
-(b) şıkkında, (a) şıkkındaki denklemleri $m = 2, \dots, n$ için toplayın ve $1^2 = 1$'i ayrıca ele alın.
+\(b) şıkkında, (a) şıkkındaki denklemleri $m = 2, \dots, n$ için toplayın ve $1^2 = 1$'i ayrıca ele alın.
 :::
 
 ::: solution exr:pas-squares
@@ -122,7 +122,7 @@ $$ 2 \cdot \frac{(n + 1) n (n - 1)}{6} + \frac{(n + 1) n}{2} = \frac{n (n + 1)}{
 :::
 
 ::: hint exr:pas-fibonacci
-(b) şıkkında, $i < 0$ ya da $i > m$ olduğunda $\binom{m}{i} = 0$ olsun. O zaman Pascal kuralının bütün $i$ tam sayıları ve bütün $m \ge 1$ için doğru olduğunu kontrol edin. Kuralı $f(n)$'nin her terimine uygulayın.
+\(b) şıkkında, $i < 0$ ya da $i > m$ olduğunda $\binom{m}{i} = 0$ olsun. O zaman Pascal kuralının bütün $i$ tam sayıları ve bütün $m \ge 1$ için doğru olduğunu kontrol edin. Kuralı $f(n)$'nin her terimine uygulayın.
 :::
 
 ::: solution exr:pas-fibonacci

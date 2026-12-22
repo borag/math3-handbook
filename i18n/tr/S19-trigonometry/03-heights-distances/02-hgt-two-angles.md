@@ -43,7 +43,7 @@ $$ h = \frac{15 \tan 28^\circ \tan 40^\circ}{\tan 40^\circ - \tan 28^\circ} \app
 Nehrin genişliği $FB = \frac{h}{\tan 40^\circ} \approx 25.95$ m'dir. Bu adımda $h$'nin yuvarlanmış değerini değil, tam değerini kullandık.
 :::
 
-## Bir noktadan iki açı
+## Aynı noktadan iki açı
 
 Bazen iki açı tek bir noktadan, biri ötekinin üstünde duran iki nesneye bakılarak ölçülür.
 

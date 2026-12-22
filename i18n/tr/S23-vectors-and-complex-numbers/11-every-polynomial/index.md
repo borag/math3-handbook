@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$y = x^3 - x + 1$ fonksiyonunun gerçek grafiği $x$ eksenini bir kez keser, bu yüzden $x^3 - x + 1 = 0$ denkleminin bir gerçek çözümü vardır. Karmaşık sayılar üzerinde üç çözümü vardır (@fig:fta-opening). Bu bölüm, bu sayının bir rastlantı olmadığını gösterir: kökleri dikkatle sayarsak, $n$. dereceden bir polinomun $n$ karmaşık kökü vardır.
+$y = x^3 - x + 1$ fonksiyonunun gerçek grafiği $x$ eksenini bir kez keser, bu yüzden $x^3 - x + 1 = 0$ denkleminin tek bir gerçek çözümü vardır. Karmaşık sayılar üzerinde üç çözümü vardır (@fig:fta-opening). Bu bölüm, bu sayının bir rastlantı olmadığını gösterir: kökleri dikkatle sayarsak, $n$. dereceden bir polinomun $n$ karmaşık kökü vardır.
 
 ::: figure fig:fta-opening {fig=s23-fta-opening width=0.95}
 (a) $y = x^3 - x + 1$ grafiği $x$ eksenini $-1.32$ yakınındaki tek bir noktada keser. (b) Karmaşık düzlemde polinomun üç kökü vardır: gerçek kök ve $0.66 \pm 0.56\,i$ yakınındaki iki eşlenik kök.

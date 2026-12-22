@@ -47,7 +47,7 @@ $F_n$ Fibonacci sayıları olmak üzere, her $n \ge 1$ için $F_n < 2^n$ olduğu
 :::
 
 ::: exercise exr:dmn-lines {level=2}
-Düzlemde, hiçbir ikisi paralel olmayan ve hiçbir üçü bir noktadan geçmeyen $n$ doğru çizin. Bu doğruların düzlemi $1 + \frac{n(n + 1)}{2}$ bölgeye ayırdığını gösterin. Adımda, eski doğruların yeni doğruyu kaç parçaya ayırdığını sayın.
+Düzlemde, hiçbir ikisi paralel olmayan ve hiçbir üçü aynı noktadan geçmeyen $n$ doğru çizin. Bu doğruların düzlemi $1 + \frac{n(n + 1)}{2}$ bölgeye ayırdığını gösterin. Adımda, eski doğruların yeni doğruyu kaç parçaya ayırdığını sayın.
 :::
 
 ::: exercise exr:dmn-coins {level=2}

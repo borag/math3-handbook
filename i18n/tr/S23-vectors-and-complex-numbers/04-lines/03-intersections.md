@@ -36,7 +36,7 @@ Yukarıdaki kutu, teoremi Lean ispat asistanının ifade ettiği biçimde göste
 @fig:line-three-cases içindeki resim üç durumu gösteriyor. (b) durumunda, doğrular aynı olsun ya da olmasın, onlara paralel diyoruz.
 
 ::: figure fig:line-three-cases {fig=s23-line-three-cases width=0.95}
-Düzlemde iki doğru. (a) Doğrultular paralel değildir ve doğrular bir noktada kesişir. (b) Doğrultular paraleldir ve doğruların ortak noktası yoktur. (c) Doğrultular paraleldir ve iki denklem tek bir doğru verir.
+Düzlemde iki doğru. (a) Doğrultular paralel değildir ve doğrular tek bir noktada kesişir. (b) Doğrultular paraleldir ve doğruların ortak noktası yoktur. (c) Doğrultular paraleldir ve iki denklem tek bir doğru verir.
 :::
 
 ## Buluşma noktasını bulmak
@@ -46,7 +46,7 @@ Bileşenlerle yazıldığında @eq:lines-meet, $t$ ve $s$ bilinmeyenli iki denkl
 ::: example ex:line-meet
 $\ell_1$: $\mathbf{r} = (1, 1) + t(2, 1)$ ve $\ell_2$: $\mathbf{r} = (7, 1) + s(-1, 1)$ doğrularının kesişme noktasını bulun.
 
-$(2, 1)$ ve $(-1, 1)$ doğrultuları paralel değildir, bu yüzden doğrular bir noktada kesişir. @eq:lines-meet denklemi bileşenlerle şöyledir:
+$(2, 1)$ ve $(-1, 1)$ doğrultuları paralel değildir, bu yüzden doğrular tek bir noktada kesişir. @eq:lines-meet denklemi bileşenlerle şöyledir:
 $$ 1 + 2t = 7 - s, \qquad 1 + t = 1 + s. $$
 İkinci denklem $s = t$ verir. Sonra birinci denklem $1 + 2t = 7 - t$ verir, yani $t = 2$ ve $s = 2$. Nokta $(1, 1) + 2(2, 1) = (5, 3)$ olur. Kontrol: $(7, 1) + 2(-1, 1) = (5, 3)$. @fig:line-meet içindeki resim iki doğruyu gösteriyor. İkisi de kesişme noktasına parametre değeri 2 ile ulaşır.
 :::

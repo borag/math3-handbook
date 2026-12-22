@@ -42,7 +42,7 @@ Adım 4: sonuç. @prop:mgf-normal gereğince $e^{t^2/2}$, standart normal dağı
 $Z_n$'nin moment üreten fonksiyonunun logaritması ve $\frac{t^2}{2}$ limiti (kesikli çizgi). (a) Eşit olasılıklı işaretler, $n = 1, 4, 16$; $t = 2$ noktasında değerler $1.325$, $1.735$ ve $1.922$, limit ise 2. (b) Ortalaması 1 olan üstel değişkenler, $n = 4, 16, 64$; $t = 1.5$ noktasında değerler $2.545$, $1.520$ ve $1.289$, limit ise $1.125$. (b) eğrileri, moment üreten fonksiyonun sonsuz olduğu $t = \sqrt n$ noktasında biter.
 :::
 
-(a) eğrileri limitin altındadır, (b) eğrileri ise üstündedir. Açılımın sonraki terimleri ikisini de açıklar. $M_Y$ fonksiyonunun logaritmasını bir mertebe daha açın. $\mathbb{E}[Y^3] = \gamma$ olmak üzere şu açılımlar vardır:
+\(a) eğrileri limitin altındadır, (b) eğrileri ise üstündedir. Açılımın sonraki terimleri ikisini de açıklar. $M_Y$ fonksiyonunun logaritmasını bir mertebe daha açın. $\mathbb{E}[Y^3] = \gamma$ olmak üzere şu açılımlar vardır:
 $$ \ln M_Y(s) = \frac{s^2}{2} + \frac{\gamma s^3}{6} + O(s^4) , \qquad \ln M_{Z_n}(t) = n \ln M_Y\Big(\frac{t}{\sqrt n}\Big) = \frac{t^2}{2} + \frac{\gamma t^3}{6\sqrt n} + O\Big(\frac{t^4}{n}\Big) . $$
 İşaret için $\gamma = 0$ olur ve ilk düzeltme $-\frac{t^4}{12n}$'dir, yani $\frac1n$ mertebesindedir. Üstel dağılım için $\gamma = 2$ olur ve $\frac{t^3}{3\sqrt n}$ düzeltmesi $\frac{1}{\sqrt n}$ mertebesindedir. $t = 1.5$ ve $n = 64$ için bu düzeltme $0.14$'tür, resimdeki fark ise $0.16$'dır. @sec:clt-statement kısmındaki $\frac{\gamma}{\sqrt n}$ çarpıklığı, bir açılımın ikinci terimi olarak yeniden ortaya çıkar.
 

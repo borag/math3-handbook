@@ -43,7 +43,7 @@ Her $\sigma \in G$, $\alpha_i$ elemanlarını permüte eder. Bu yüzden $g$'nin 
 
 Her koşulun bir kullanımı vardır. (a) koşulu, Galois genişlemelerinin nasıl kurulduğunu gösterir: kökleri farklı bir polinom alın ve bu kökleri ekleyin. (c) koşulu bir sayımdır ve örneklerde kontrol etmesi en kolay olandır. (d) koşulu, her otomorfizmanın sabit bıraktığı bir elemanın $K$ içinde olduğunu söyler. Bir sayının rasyonel olduğu böyle ispatlanır. Karakteristik 0'da her genişleme ayrılabilirdir, bu yüzden orada “Galois” demek “normal” demektir.
 
-(d) ⇒ (b) ispatı, teoremin söylediğinden fazlasını verir ve bunu sık kullanırız.
+\(d) ⇒ (b) ispatı, teoremin söylediğinden fazlasını verir ve bunu sık kullanırız.
 
 ::: proposition prop:ftgt-orbit-minpoly (Yörüngelerden minimal polinomlar)
 $L/K$, grubu $G$ olan bir Galois genişlemesi olsun ve $\alpha \in L$ olsun. O zaman
@@ -75,7 +75,7 @@ $L/K$ Galois olsun ve $E$ bir ara cisim olsun. O zaman $L/E$ Galois'dır ve $\op
 :::
 
 ::: proof
-(a) koşuluna göre $L$, $K$ üzerinde ayrılabilir bir $f \in K[x]$ polinomunun parçalanma cismidir. O zaman $L$, $E$ üzerinde de $f$'nin kökleriyle üretilir, yani $f$'nin $E$ üzerindeki parçalanma cismidir. Böylece (a) koşuluna göre $L/E$ Galois'dır ve (c) koşuluna göre $\lvert\operatorname{Gal}(L/E)\rvert = [L : E]$. $E$'yi sabit bırakan bir otomorfizma $K$'yı da sabit bırakır, bu yüzden $\operatorname{Gal}(L/E) \subseteq \operatorname{Gal}(L/K)$.
+\(a) koşuluna göre $L$, $K$ üzerinde ayrılabilir bir $f \in K[x]$ polinomunun parçalanma cismidir. O zaman $L$, $E$ üzerinde de $f$'nin kökleriyle üretilir, yani $f$'nin $E$ üzerindeki parçalanma cismidir. Böylece (a) koşuluna göre $L/E$ Galois'dır ve (c) koşuluna göre $\lvert\operatorname{Gal}(L/E)\rvert = [L : E]$. $E$'yi sabit bırakan bir otomorfizma $K$'yı da sabit bırakır, bu yüzden $\operatorname{Gal}(L/E) \subseteq \operatorname{Gal}(L/K)$.
 :::
 
 $E$ cisminin kendisinin $K$ üzerinde Galois olması gerekmez: $\mathbb{Q}(\sqrt[3]{2})$, $\mathbb{Q}$'nun Galois genişlemesi olan $\mathbb{Q}(\sqrt[3]{2}, \omega)$ içinde yer alır. Hangi ara cisimlerin $K$ üzerinde Galois olduğu, temel teoremin 3. maddesinin konusudur.
@@ -88,6 +88,6 @@ Her sonlu ayrılabilir $L/K$ genişlemesi bir Galois genişlemesi içinde yer al
 
 ::: check chk:ftgt-galois
 1. $\mathbb{Q}(\sqrt 2, i)/\mathbb{Q}$ Galois mıdır? Parçalanma cismi olduğu bir polinom verin.
-2. (d) koşulunu ve $\sigma \colon \sqrt 2 \mapsto -\sqrt 2$, $\sqrt 3 \mapsto \sqrt 3$ otomorfizmasını kullanarak $\sqrt 2 + \sqrt 3 + \sqrt 6$ sayısının rasyonel olmadığını gösterin.
+2. \(d) koşulunu ve $\sigma \colon \sqrt 2 \mapsto -\sqrt 2$, $\sqrt 3 \mapsto \sqrt 3$ otomorfizmasını kullanarak $\sqrt 2 + \sqrt 3 + \sqrt 6$ sayısının rasyonel olmadığını gösterin.
 3. $\theta = \sqrt[3]{2}$ olmak üzere, $\omega\theta$ sayısının $\mathbb{Q}$ üzerindeki minimal polinomunu $S_3$ altındaki yörüngesinden bulun.
 :::

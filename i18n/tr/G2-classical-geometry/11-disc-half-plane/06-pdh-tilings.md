@@ -61,7 +61,7 @@ Karolarının alanı $(p - 2)\pi - 2\pi p / q$'dur ve bir karonun merkezinden k�
 :::
 
 ::: proof
-Bir köşedeki $q$ açı eşittir ve toplamları $2\pi$'dir, bu yüzden bir karonun her açısı $2\pi/q$'dur. Bir karoyu, bir köşeden çıkan köşegenlerle $p - 2$ üçgene ayırın. Üçgenlerin açıları karonun açılarını oluşturur, bu yüzden @thm:pdh-area-defect gereğince
+Bir köşedeki $q$ açı eşittir ve toplamları $2\pi$'dir, bu yüzden bir karonun her açısı $2\pi/q$'dur. Bir karoyu, aynı köşeden çıkan köşegenlerle $p - 2$ üçgene ayırın. Üçgenlerin açıları karonun açılarını oluşturur, bu yüzden @thm:pdh-area-defect gereğince
 $$\operatorname{area} = (p - 2)\pi - p \cdot \frac{2\pi}{q},$$
 olur ve bu, ancak ve ancak $1/p + 1/q < 1/2$ ise pozitiftir.
 

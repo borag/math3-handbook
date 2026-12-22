@@ -58,7 +58,7 @@ $\theta_{2,2,2} = K_{2,3}$ çizgesi 2-seçilebilirdir.
 ::: proof
 $x$ ve $y$ derecesi 3 olan iki köşe olsun, $w_1, w_2, w_3$ da her biri $x$ ve $y$'ye komşu olan orta köşeler olsun. Bütün listeler 2 boyutlu olsun.
 
-Önce $L(x)$ ve $L(y)$ listelerinin ortak bir $\alpha$ rengi olduğunu varsayın. Komşu olmayan $x$ ve $y$ köşelerinin ikisine de $\alpha$'yı verin. O zaman her $w_i$ için bir renk engellenmiştir ve listesinde başka bir renk vardır.
+Önce $L(x)$ ve $L(y)$ listelerinin ortak bir $\alpha$ rengi olduğunu varsayın. Komşu olmayan $x$ ve $y$ köşelerinin ikisine de $\alpha$'yı verin. O zaman her $w_i$ için yalnız bir renk engellenmiştir ve listesinde başka bir renk vardır.
 
 Şimdi $L(x)$ ve $L(y)$ listelerinin ayrık olduğunu varsayın. $\sigma \in L(x)$ ve $\tau \in L(y)$ olan dört $(\sigma, \tau)$ ikilisi vardır ve her ikilide $\sigma \ne \tau$'dur. $x$ köşesi $\sigma$'yı, $y$ köşesi $\tau$'yu alırsa, bir $w_i$ orta köşesi tam olarak $L(w_i) = \{\sigma, \tau\}$ olduğunda sıkışır. $L(x)$ ve $L(y)$ ayrık olduğu için $L(w_i)$ kümesi $(\sigma, \tau)$ ikilisini belirler, bu yüzden her orta köşe en çok bir ikili için sıkışır. Üç orta köşe dört ikiliden en çok üçünü engeller. Hiçbir orta köşenin engellemediği bir ikili seçin, sonra her $w_i$'ye boş bir renk verin.
 :::

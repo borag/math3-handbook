@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:ctab-columns
 1. $1 + 1 + 0 + 1 + 1 = 4$. Merkezleyen, $4$ elemanı olan $\langle (1\ 2\ 3\ 4) \rangle$ grubunu içerir, dolayısıyla merkezleyen bu devirli gruptur.
-2. Birinci sütun $|G| = \sum_\chi \chi(1)^2$ verir ve her biri en az $1$ olan $r$ terim vardır. Bütün dereceler ancak ve ancak $|G| = r$ ise, yani her sınıfın bir elemanı varsa, yani $G$ değişmeli ise $1$'dir.
+2. Birinci sütun $|G| = \sum_\chi \chi(1)^2$ verir ve her biri en az $1$ olan $r$ terim vardır. Bütün dereceler ancak ve ancak $|G| = r$ ise, yani her sınıfın tek bir elemanı varsa, yani $G$ değişmeli ise $1$'dir.
 3. Aralarında aşikâr karakterin $1$ derecesi bulunan ve kareleri toplamı $8$ olan beş derece aranır. Grup değişmeli değildir, çünkü değişmeli olsaydı $8$ sınıfı olurdu. Demek ki derecelerin en az biri $1$'den farklıdır ve tek seçenek $1, 1, 1, 1, 2$'dir.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:ctab-class-algebra
 1. $\chi(t)^2\overline{\chi(1)}/\chi(1)$'in üç satır üzerinden toplamı $1 + 1 + 0 = 2$'dir, dolayısıyla $a_{tt1} = \frac{9}{6} \cdot 2 = 3$'tür. Gerçekten de transpozisyonlarla $xy = 1$, $y = x$ demektir ve üç seçenek vardır.
-2. İki transpozisyonun çarpımı bir çift permütasyondur, $(1\ 2\ 3\ 4)$ ise bir tek permütasyondur. Formül de $0$ verir.
+2. İki transpozisyonun çarpımı bir çift permütasyondur, $(1\ 2\ 3\ 4)$ ise tek permütasyondur. Formül de $0$ verir.
 3. $A_4$'ün $4$ sınıfı vardır, dolayısıyla $4 \cdot 12 = 48$ ikili vardır.
 :::
 
@@ -68,7 +68,7 @@ $C_2 \times C_2 = \{1, a, b, ab\}$ olsun. $C_2$'nin karakterleri $1$ ve $\vareps
 | $1 \times \varepsilon$ | $1$ | $1$ | $-1$ | $-1$ |
 | $\varepsilon \times \varepsilon$ | $1$ | $-1$ | $-1$ | $1$ |
 
-Her sınıfın bir elemanı vardır. Farklı iki satır iki yerde aynı, iki yerde farklıdır, dolayısıyla iç çarpımları $\frac{1}{4}(1 + 1 - 1 - 1) = 0$'dır ve her satırın normu $1$'dir. Aynısı sütunlar için de geçerlidir ve her sütunun kareler toplamı $4 = |C_G(g)|$'dir. Çekirdekler $G$, $\{1, b\}$, $\{1, a\}$ ve $\{1, ab\}$'dir. Kesişimleri bunlara $1$'i ekler. Demek ki normal alt gruplar $1$, mertebesi $2$ olan üç alt grup ve $G$'dir. Değişmeli bir gruptan beklendiği gibi bunlar bütün alt gruplardır.
+Her sınıfın tek bir elemanı vardır. Farklı iki satır iki yerde aynı, iki yerde farklıdır, dolayısıyla iç çarpımları $\frac{1}{4}(1 + 1 - 1 - 1) = 0$'dır ve her satırın normu $1$'dir. Aynısı sütunlar için de geçerlidir ve her sütunun kareler toplamı $4 = |C_G(g)|$'dir. Çekirdekler $G$, $\{1, b\}$, $\{1, a\}$ ve $\{1, ab\}$'dir. Kesişimleri bunlara $1$'i ekler. Demek ki normal alt gruplar $1$, mertebesi $2$ olan üç alt grup ve $G$'dir. Değişmeli bir gruptan beklendiği gibi bunlar bütün alt gruplardır.
 :::
 
 ::: solution exr:ctab-centralizers
@@ -120,7 +120,7 @@ $C_2 \times S_3$ için dereceler iki kez $1, 1, 2$, yani $1, 1, 1, 1, 2, 2$'dir.
 
 ::: solution exr:ctab-s4-products
 1. $|C_t| = 6$ ile çarpan $36/24 = 3/2$'dir. $\sum_\chi \chi(t)^2\overline{\chi(g)}/\chi(1)$ toplamlarının beş satır üzerinden değerleri şunlardır: $g = 1$'de $1 + 1 + 0 + 1 + 1 = 4$; $(1\ 2)(3\ 4)$'te $1 + 1 + 0 - \frac{1}{3} - \frac{1}{3} = \frac{4}{3}$; $(1\ 2\ 3)$'te $1 + 1 + 0 + 0 + 0 = 2$; $(1\ 2)$'de ve $(1\ 2\ 3\ 4)$'te, terimler çiftler hâlinde birbirini götürdüğünden, $0$. Demek ki $z_tz_t = 6z_1 + 2z_{(1\,2)(3\,4)} + 3z_{(1\,2\,3)}$ olur.
-2. $36$ çarpımın $6$'sı $x^2 = 1$'dir. Bir ortak noktası olan iki transpozisyon bir $3$-devir verir; böyle $24$ sıralı ikili vardır, $8$ tane $3$-devrin her biri için $3$ ikili. Ayrık iki transpozisyon, iki transpozisyonun $3$ çarpımından birini verir; $6$ sıralı ikili vardır, her çarpım için $2$ ikili. Gerçekten de $6 + 24 + 6 = 36$'dır.
+2. $36$ çarpımın $6$'sı $x^2 = 1$'dir. Tek bir ortak noktası olan iki transpozisyon bir $3$-devir verir; böyle $24$ sıralı ikili vardır, $8$ tane $3$-devrin her biri için $3$ ikili. Ayrık iki transpozisyon, iki transpozisyonun $3$ çarpımından birini verir; $6$ sıralı ikili vardır, her çarpım için $2$ ikili. Gerçekten de $6 + 24 + 6 = 36$'dır.
 3. Çarpan $6 \cdot 8/24 = 2$'dir ve $\chi(t)\chi(c)\overline{\chi((1\,2\,3\,4))}/\chi(1)$ üzerinden toplam $1 + (-1)(1)(-1) + 0 + 0 + 0 = 2$'dir. Demek ki $4$ ikili vardır. $x = (a\ b)$ ile $y = x(1\ 2\ 3\ 4)$ bir $3$-devir olmalıdır; bu, $a, b$ devirde komşu iken olur: $x = (1\ 2), (2\ 3), (3\ 4), (1\ 4)$.
 :::
 

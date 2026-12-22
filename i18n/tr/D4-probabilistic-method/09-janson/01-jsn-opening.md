@@ -27,7 +27,7 @@ $n \ge 3$ olmak üzere $\Omega$, $K_n$'nin köşelerinin $\binom{n}{2}$ ikilisin
 $$ \Delta = 3 (n - 3) \binom{n}{3} p^5 = 3 (n - 3) p^2 \mu . $$ {#eq:jsn-triangle-delta}
 :::
 
-Bir ortak köşesi olan iki üçlü bağımsız olaylar verir, çünkü ortak bir ikilileri yoktur. @fig:jsn-pairs bu iki tür üçgen çiftini gösteriyor. $n = 6$ için $20$ üçlü ve farklı üçlülerden oluşan $380$ sıralı çift vardır: $180$ çiftin ortak bir ayrıtı, $180$ çiftin ortak tek bir köşesi vardır ve $20$ çift ayrıktır.
+Yalnız bir ortak köşesi olan iki üçlü bağımsız olaylar verir, çünkü ortak bir ikilileri yoktur. @fig:jsn-pairs bu iki tür üçgen çiftini gösteriyor. $n = 6$ için $20$ üçlü ve farklı üçlülerden oluşan $380$ sıralı çift vardır: $180$ çiftin ortak bir ayrıtı, $180$ çiftin ortak tek bir köşesi vardır ve $20$ çift ayrıktır.
 
 ::: figure fig:jsn-pairs {fig=d4-jsn-pairs width=1}
 $K_n$ içindeki iki tür üçgen çifti. (a) $123$ ve $234$ üçgenlerinin ortak ayrıtı $23$'tür. İkisi birden $p^5$ olasılıkla bulunur ve çift $\Delta$'ya katılır. (b) $123$ ve $345$ üçgenlerinin ortak köşesi $3$'tür, ama ortak ayrıtları yoktur. Bağımsızdırlar, ikisinin birden bulunması olasılığı $p^6$'dır ve çift $\Delta$'ya katılmaz.

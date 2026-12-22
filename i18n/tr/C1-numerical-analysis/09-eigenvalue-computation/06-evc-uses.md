@@ -37,7 +37,7 @@ Yani `Roots`, $C$ üzerinde `Eig` çağırır. Yöntem başlangıç değerlerine
 
 QR algoritması $C$ için geriye doğru kararlıdır: hesaplanan kökler, $\lVert E \rVert$ değeri $u \lVert C \rVert$ mertebesinde olan bir $C + E$ matrisinin kesin özdeğerleridir. Genel bir $E$ eşlik biçimini bozar, bu yüzden bu henüz $p$ hakkında bir ifade değildir. Edelman ve Murakami, hesaplanan köklerin birinci mertebede yakın bir polinomun kesin kökleri olduğunu gösterdi [@edelmanmurakami1995]. $C$ dengelenmişse bu polinomun katsayılarındaki hatalar, katsayıların büyüklüğünün $u$ katı mertebesindedir. Böylece yöntem, köklerin koşulunun izin verdiği kadar doğrudur. @eq:flp-wilkinson ile verilen Wilkinson polinomu için bu doğruluk, Bölüm 1'deki gibi kötüdür (@exr:evc-roots-compute).
 
-Chebyshev tabanında verilmiş bir $p = \sum_k a_k T_k$ polinomunu monom tabanına dönüştürmek kötü koşullu bir işlemdir. Good'un meslektaş matrisi aynı işi Chebyshev tabanında yapar: bu matris, Chebyshev polinomlarının Jacobi matrisinin bir satırına rankı bir olan bir değişiklik eklenerek elde edilir [@good1961]. Özdeğerleri $p$'nin kökleridir ve $[-1, 1]$ üzerindeki bir fonksiyonun gerçek kökleri, Chebyshev interpolasyon polinomundan (Bölüm 4) bu yolla bulunur [@trefethen2019, Bölüm 18].
+Chebyshev tabanında verilmiş bir $p = \sum_k a_k T_k$ polinomunu monom tabanına dönüştürmek kötü koşullu bir işlemdir. Good'un meslektaş matrisi aynı işi Chebyshev tabanında yapar: bu matris, Chebyshev polinomlarının Jacobi matrisinin tek bir satırına rankı bir olan bir değişiklik eklenerek elde edilir [@good1961]. Özdeğerleri $p$'nin kökleridir ve $[-1, 1]$ üzerindeki bir fonksiyonun gerçek kökleri, Chebyshev interpolasyon polinomundan (Bölüm 4) bu yolla bulunur [@trefethen2019, Bölüm 18].
 
 ## Gauss düğümleri
 

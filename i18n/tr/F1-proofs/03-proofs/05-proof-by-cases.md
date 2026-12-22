@@ -47,7 +47,7 @@ Demek ki hiçbir kare $4j + 2$ veya $4j + 3$ biçiminde değildir. Örneğin $4 
 
 ## Tüketme yoluyla ispat
 
-Durum sayısı sonluysa her birini kontrol edebilirsiniz. Her durumun bir nesne ya da küçük bir nesne grubu olduğu ve her birini hesapla kontrol ettiğimiz, durumlara ayırarak yapılan ispata **tüketme yoluyla ispat** (proof by exhaustion) denir.
+Durum sayısı sonluysa her birini kontrol edebilirsiniz. Her durumun tek bir nesne ya da küçük bir nesne grubu olduğu ve her birini hesapla kontrol ettiğimiz, durumlara ayırarak yapılan ispata **tüketme yoluyla ispat** (proof by exhaustion) denir.
 
 ::: example ex:pf-last-digit (Bir karenin son basamağı)
 İddia: hiçbir tam sayının karesi 2, 3, 7 veya 8 basamağıyla bitmez.

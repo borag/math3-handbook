@@ -145,7 +145,7 @@ $q \ge 2$ olmak üzere $\sqrt{n} = \frac{p}{q}$ olduğunu en sade biçimde varsa
 :::
 
 ::: hint exr:surd-sum-not-one
-(b) için $\sqrt{2} + \sqrt{3} = r$ sayısının rasyonel olduğunu varsayın ve iki tarafın karesini alın. Bu, $\sqrt{6}$ hakkında ne söylüyor?
+\(b) için $\sqrt{2} + \sqrt{3} = r$ sayısının rasyonel olduğunu varsayın ve iki tarafın karesini alın. Bu, $\sqrt{6}$ hakkında ne söylüyor?
 :::
 
 ::: solution exr:surd-sum-not-one
@@ -157,7 +157,7 @@ $q \ge 2$ olmak üzere $\sqrt{n} = \frac{p}{q}$ olduğunu en sade biçimde varsa
 :::
 
 ::: hint exr:surd-nested
-(b) için $\left(a - \sqrt{b}\right)^2 = a^2 + b - 2a\sqrt{b}$ açılımını yapın ve $7 - 4\sqrt{3}$ ile karşılaştırın: $a\sqrt{b} = 2\sqrt{3}$ deneyin.
+\(b) için $\left(a - \sqrt{b}\right)^2 = a^2 + b - 2a\sqrt{b}$ açılımını yapın ve $7 - 4\sqrt{3}$ ile karşılaştırın: $a\sqrt{b} = 2\sqrt{3}$ deneyin.
 :::
 
 ::: solution exr:surd-nested

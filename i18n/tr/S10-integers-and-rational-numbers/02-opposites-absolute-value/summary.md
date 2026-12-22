@@ -13,7 +13,7 @@ reviewed_by: ""
 - Bir sayının mutlak değeri, onun 0'a uzaklığıdır. Bunu $\lvert a \rvert$ diye yazarız. Böylece $\lvert -5 \rvert = \lvert 5 \rvert = 5$ olur.
 - Bir mutlak değer asla negatif değildir ve yalnızca 0 sayısı için 0'dır. Bir sayı ile ters işaretli sayısının mutlak değerleri aynıdır.
 - İki negatif sayıdan mutlak değeri büyük olan daha küçüktür. İki pozitif sayıdan mutlak değeri büyük olan daha büyüktür.
-- $\lvert x \rvert = 3$ sorusunun iki cevabı vardır: $3$ ve $-3$. $\lvert x \rvert = 0$ sorusunun bir cevabı vardır, $\lvert x \rvert = -2$ sorusunun ise hiç cevabı yoktur.
+- $\lvert x \rvert = 3$ sorusunun iki cevabı vardır: $3$ ve $-3$. $\lvert x \rvert = 0$ sorusunun yalnız bir cevabı vardır, $\lvert x \rvert = -2$ sorusunun ise hiç cevabı yoktur.
 - $\lvert x \rvert \le 3$ koşulunu sağlayan sayılar, $-3$'ten $3$'e kadar olan doğru parçasını doldurur. Bir hatanın mutlak değeri, bir tahminin ya da ölçümün gerçek değerden ne kadar uzakta olduğunu gösterir.
 
 ## Semboller

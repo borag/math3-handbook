@@ -62,7 +62,7 @@ $G$ bağlantılıysa blok-kesim köşesi çizgesi bir [[tree|ağaç]]tır.
 :::
 
 ::: proof
-Çizge bağlantılıdır. $B$ ile $B'$ iki blok, $x \in B$ ve $y \in B'$ olsun ve $G$'de $x$'ten $y$'ye bir yol alalım. Yolun her ayrıtı bir blokta bulunur. Yol bir bloktan başka bir bloka geçerken iki blok geçiş köşesini ortak kullanır. Bu köşe, @prop:kcon-blocks-meet gereğince bir kesim köşesidir ve iki bloka da komşudur. Böylece yol boyunca sıralanan bloklar ve bu kesim köşeleri, $B$'den $B'$'ye bir yürüyüş oluşturur. Çizgenin döngüsü olmadığı @exr:kcon-block-tree alıştırmasında ispatlanır.
+Çizge bağlantılıdır. $B$ ile $B'$ iki blok, $x \in B$ ve $y \in B'$ olsun ve $G$'de $x$'ten $y$'ye bir yol alalım. Yolun her ayrıtı tek bir blokta bulunur. Yol bir bloktan başka bir bloka geçerken iki blok geçiş köşesini ortak kullanır. Bu köşe, @prop:kcon-blocks-meet gereğince bir kesim köşesidir ve iki bloka da komşudur. Böylece yol boyunca sıralanan bloklar ve bu kesim köşeleri, $B$'den $B'$'ye bir yürüyüş oluşturur. Çizgenin döngüsü olmadığı @exr:kcon-block-tree alıştırmasında ispatlanır.
 :::
 
 @fig:kcon-block-tree, @fig:kcon-blocks içindeki çizgenin ağacını gösteriyor. @prop:kcon-blocks-meet gereğince bir kesim köşesinin ağaçtaki derecesi en az 2'dir, dolayısıyla ağacın yaprakları bloklardır. Bir [yaprak blok]{.idx} tek bir kesim köşesi içerir. En az iki köşesi olan bir [[tree|ağaç]]ın en az iki [[leaf|yaprağı]] vardır (@prop:tree-two-leaves). Bu yüzden kesim köşesi olan bağlantılı bir çizgenin en az iki yaprak bloku vardır.

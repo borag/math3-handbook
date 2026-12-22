@@ -136,7 +136,7 @@ Gerçek kısımlarda aynı dört terim vardır, sanal kısımlarda da öyle.
 :::
 
 ::: hint exr:cx-sqrt-general
-(a) için iki gerçek denklem $x^2 - y^2 = a$ ve $2xy = b$'dir. $(x^2 + y^2)^2 = (x^2 - y^2)^2 + (2xy)^2$ ifadesini hesaplayın.
+\(a) için iki gerçek denklem $x^2 - y^2 = a$ ve $2xy = b$'dir. $(x^2 + y^2)^2 = (x^2 - y^2)^2 + (2xy)^2$ ifadesini hesaplayın.
 :::
 
 ::: solution exr:cx-sqrt-general
@@ -158,7 +158,7 @@ $z^2 - 3z + (3 - i) = \left(z - \frac{3}{2}\right)^2 - \frac{9}{4} + 3 - i$, bu 
 :::
 
 ::: hint exr:cx-depress
-(c) için yalnızca $y^2$ içeren terimleri açın. Bunlar $\left(y - \frac{b}{3}\right)^3$ ifadesinden ve $b\left(y - \frac{b}{3}\right)^2$ ifadesinden gelir.
+\(c) için yalnızca $y^2$ içeren terimleri açın. Bunlar $\left(y - \frac{b}{3}\right)^3$ ifadesinden ve $b\left(y - \frac{b}{3}\right)^2$ ifadesinden gelir.
 :::
 
 ::: solution exr:cx-depress

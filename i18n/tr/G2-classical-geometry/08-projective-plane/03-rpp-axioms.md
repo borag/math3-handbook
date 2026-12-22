@@ -37,7 +37,7 @@ $A$, $B$, $C$, $D$, P3'teki dört nokta olsun. Önce $AB$ doğrusunun bir üçü
 
 $\ell$ üzerindeki bir $P$ noktası için $XP$ doğrusu $m$'yi tek bir $P'$ noktasında keser. $m$'den $\ell$'ye uygulanan aynı kural $P \mapsto P'$ dönüşümünü geri alır, bu yüzden bu dönüşüm $\ell$'den $m$'ye birebir örtendir. Demek ki bütün doğruların nokta sayısı aynıdır, $n + 1$'dir ve ilk adım gereğince $n + 1 \ge 3$ olur.
 
-(1) $P$ bir nokta olsun. $AB$, $AC$, $BC$ doğrularından biri $P$'yi içermez: üçü de $P$'yi içerseydi $AB$ ve $AC$ doğruları $A$ ve $P$'yi paylaşırdı, yani $P = A$ olurdu ve aynı biçimde $P = B$ olurdu. $\ell$ böyle bir doğru olsun. $P$'den geçen her doğru $\ell$'yi bir noktada keser ve $\ell$ üzerindeki her $Q$ noktası $PQ$ doğrusunu verir. Böylece $P$'den geçen doğrular, $\ell$ üzerindeki $n + 1$ nokta ile eşleşir.
+(1) $P$ bir nokta olsun. $AB$, $AC$, $BC$ doğrularından biri $P$'yi içermez: üçü de $P$'yi içerseydi $AB$ ve $AC$ doğruları $A$ ve $P$'yi paylaşırdı, yani $P = A$ olurdu ve aynı biçimde $P = B$ olurdu. $\ell$ böyle bir doğru olsun. $P$'den geçen her doğru $\ell$'yi tek bir noktada keser ve $\ell$ üzerindeki her $Q$ noktası $PQ$ doğrusunu verir. Böylece $P$'den geçen doğrular, $\ell$ üzerindeki $n + 1$ nokta ile eşleşir.
 
 (2) $P$ dışındaki her nokta, $P$'den geçen $n + 1$ doğrudan tam olarak birinin üzerindedir ve bu doğruların her biri $P$ dışında $n$ nokta içerir. Bu yüzden $1 + (n + 1)n = n^2 + n + 1$ nokta vardır.
 

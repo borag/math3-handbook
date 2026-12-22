@@ -76,7 +76,7 @@ Dağılma özelliği, harflerde olduğu gibi, kareköklü ifadeler içeren topla
 (d) $\left(\sqrt{5} - \sqrt{2}\right)\left(\sqrt{5} + \sqrt{2}\right) = 5 + \sqrt{10} - \sqrt{10} - 2 = 3$.
 :::
 
-(d) şıkkında kareköklü ifadeler birbirini götürür ve bir doğal sayı kalır. Bir sonraki kısmın fikri budur.
+\(d) şıkkında kareköklü ifadeler birbirini götürür ve bir doğal sayı kalır. Bir sonraki kısmın fikri budur.
 
 ## Köklerin toplamı, toplamın kökü değildir
 

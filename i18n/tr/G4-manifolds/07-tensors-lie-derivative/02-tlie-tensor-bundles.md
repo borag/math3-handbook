@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir kovektör bir teğet vektör alır ve doğrusal olarak bir sayı verir. Bir iç çarpım iki vektör alır ve her birinde doğrusaldır. Bu kısım, her vektörde doğrusal olan $k$ vektörlü fonksiyonları $M$ üzerinde vektör demetleri olarak toplar ve tensör alanlarını bu demetlerin kesitleri olarak tanımlar.
+Bir kovektör tek bir teğet vektör alır ve doğrusal olarak bir sayı verir. Bir iç çarpım iki vektör alır ve her birinde doğrusaldır. Bu kısım, her vektörde doğrusal olan $k$ vektörlü fonksiyonları $M$ üzerinde vektör demetleri olarak toplar ve tensör alanlarını bu demetlerin kesitleri olarak tanımlar.
 
 ## Bir vektör uzayında kovaryant tensörler
 

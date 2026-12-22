@@ -38,7 +38,7 @@ Düzlemde $u, v \in \mathbb{Z}$ olmak üzere $u e_1 + v e_2$ noktalarından geç
 ::: lean def:lgv-lozenge-tiling
 :::
 
-Bir eşkenar dörtgenin iki kenarı üç vektörden ikisine paraleldir, dolayısıyla üç tür eşkenar dörtgen vardır. $e_1 + e_2 + e_3 = 0$ olduğuna dikkat edin. Bu yüzden bir eşkenar dörtgenin kısa köşegeni üçüncü vektöre paraleldir ve her birim üçgenin üç yönün her birinde bir kenarı vardır. $(1, 1, 1)$ yönünden bakan göz, her yığının üstünü ve $+x$ ile $+y$ boyunca bakan yüzleri görür. Küp olmayan yerlerde tabanı ve iki arka duvarı görür. Bu yüzler, @fig:lgv-lozenges içindeki gibi $H(a, b, c)$'nin bir eşkenar dörtgen döşemesini oluşturur. $ab$ üst yüz, $+x$ boyunca bakan $bc$ yüz ve $+y$ boyunca bakan $ca$ yüz vardır.
+Bir eşkenar dörtgenin iki kenarı üç vektörden ikisine paraleldir, dolayısıyla üç tür eşkenar dörtgen vardır. $e_1 + e_2 + e_3 = 0$ olduğuna dikkat edin. Bu yüzden bir eşkenar dörtgenin kısa köşegeni üçüncü vektöre paraleldir ve her birim üçgenin üç yönün her birinde birer kenarı vardır. $(1, 1, 1)$ yönünden bakan göz, her yığının üstünü ve $+x$ ile $+y$ boyunca bakan yüzleri görür. Küp olmayan yerlerde tabanı ve iki arka duvarı görür. Bu yüzler, @fig:lgv-lozenges içindeki gibi $H(a, b, c)$'nin bir eşkenar dörtgen döşemesini oluşturur. $ab$ üst yüz, $+x$ boyunca bakan $bc$ yüz ve $+y$ boyunca bakan $ca$ yüz vardır.
 
 ::: figure fig:lgv-lozenges {fig=d2-lgv-lozenges width=0.62}
 $\pi$ düzlem bölüntüsü, $H(2, 3, 2)$ altıgeninin bir eşkenar dörtgen döşemesi olarak. Her türün eşkenar dörtgenleri ayrı renktedir. Yığınların üstleri ve taban aynı renkteki eşkenar dörtgenleri verir.

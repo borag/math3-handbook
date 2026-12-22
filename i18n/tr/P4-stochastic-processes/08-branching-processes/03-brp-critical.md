@@ -50,7 +50,7 @@ $s = 0$ ile @lem:brp-iterates gereğince $\frac{1}{n \, \mathbb{P}(Z_n > 0)} = \
 (a) İki kritik dağılım için $n \, \mathbb{P}(Z_n > 0)$ çarpımı. $2/\sigma^2$'ye yakınsar; bu, geometrik dağılım için 1, $p_0 = p_2 = \frac12$ dağılımı için 2'dir. (b) Simüle edilmiş 20 000 soyda $p_0 = p_2 = \frac12$ dağılımı: $n = 100$'de hayatta olan soyların $Z_{100}/50$ değerleri, $e^{-x}$ yoğunluğuyla. 5 ile 7 arasındaki altı değer resmin dışında kalır.
 :::
 
-(b) panelinde, simüle edilmiş 20 000 soyun $407$'si $n = 100$'de hayattadır. Kesin $0.01879$ olasılığı, $19$ standart sapmayla, $376$ öngörür. Ortalama büyüklükleri $58.7$'dir ve kesin ortalama $1/0.01879 = 53.2$'dir. Demek ki $n = 100$'deki bütün nüfus kurucuların yaklaşık yüzde ikisinden gelir.
+\(b) panelinde, simüle edilmiş 20 000 soyun $407$'si $n = 100$'de hayattadır. Kesin $0.01879$ olasılığı, $19$ standart sapmayla, $376$ öngörür. Ortalama büyüklükleri $58.7$'dir ve kesin ortalama $1/0.01879 = 53.2$'dir. Demek ki $n = 100$'deki bütün nüfus kurucuların yaklaşık yüzde ikisinden gelir.
 
 Lemma yalnızca $s = 0$ için değil, bütün $s$'ler için geçerlidir, dolayısıyla ortalamadan fazlasını verir. Büyüklüğün limit dağılımını verir.
 

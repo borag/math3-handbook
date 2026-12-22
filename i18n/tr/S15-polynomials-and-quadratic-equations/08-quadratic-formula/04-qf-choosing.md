@@ -38,7 +38,7 @@ Her denklemi hızlı bir yöntemle çözün.
 (e) $-4x^2 + 10x - 2 = 0$. $-2$'ye bölün: $2x^2 - 5x + 1 = 0$. Şimdi $D = 25 - 8 = 17$ ve $x = \frac{5 \pm \sqrt{17}}{4}$.
 :::
 
-(c) için formül de işe yarardı: $D = 1 + 48 = 49$ ve $x = \frac{1 \pm 7}{2}$. İki yöntem de aynı sonucu verir, vermesi de gerekir. Çarpanlara ayırma daha hızlıydı, çünkü $-4$, $3$ ikilisini hemen gördük.
+\(c) için formül de işe yarardı: $D = 1 + 48 = 49$ ve $x = \frac{1 \pm 7}{2}$. İki yöntem de aynı sonucu verir, vermesi de gerekir. Çarpanlara ayırma daha hızlıydı, çünkü $-4$, $3$ ikilisini hemen gördük.
 
 ::: pitfall pit:qf-search-long
 Bir çarpanlara ayırma aramak uzun sürebilir. Kısa bir denemeden sonra hiçbir çarpan çifti çıkmazsa durun ve formülü kullanın. Bu kısmın devamı, diskriminantın aramanın başarılı olup olmayacağını önceden söylediğini gösterir.
@@ -46,7 +46,7 @@ Bir çarpanlara ayırma aramak uzun sürebilir. Kısa bir denemeden sonra hiçbi
 
 ## Kökler ne zaman kesirdir?
 
-(c) içindeki kökler tam sayıdır, (d) ve (e) içindeki kökler ise karekök içerir. Bunu ne belirler? Katsayıları tam sayı olan denklemlerde cevap yine diskriminanttır.
+\(c) içindeki kökler tam sayıdır, (d) ve (e) içindeki kökler ise karekök içerir. Bunu ne belirler? Katsayıları tam sayı olan denklemlerde cevap yine diskriminanttır.
 
 $q \ne 0$ olmak üzere iki tam sayının $\frac{p}{q}$ kesri olan sayıya *rasyonel* denir. *Tam kare*, bir tam sayının karesidir: $0, 1, 4, 9, 16, \dots$. Önce karekökler hakkında bir bilgiye ihtiyacımız var. Bu bilgi Bölüm 2'deki @exr:surd-whole-or-surd alıştırmasıdır ve burada kısa bir ispatını veriyoruz.
 

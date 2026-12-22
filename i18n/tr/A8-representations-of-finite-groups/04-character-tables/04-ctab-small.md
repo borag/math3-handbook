@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Devirli gruplar ve direkt çarpımlar
 
-$G = C_n = \langle g \rangle$ ve $\zeta = e^{2\pi i/n}$ olsun. Her sınıfın bir elemanı vardır ve @thm:rgal-abelian-degree-one gereğince $n$ indirgenemez karakterin hepsi doğrusaldır. Bir doğrusal karakter $g$'deki değeriyle belirlidir; bu değer bir $n$. birim köküdür. Demek ki karakterler $j = 0, \dots, n - 1$ için $\chi_j(g^k) = \zeta^{jk}$'dir ve tablo $(\zeta^{jk})_{j,k}$ matrisidir. Ağırlıklı tablosu $U = n^{-1/2}(\zeta^{jk})$, ayrık Fourier dönüşümünün matrisidir.
+$G = C_n = \langle g \rangle$ ve $\zeta = e^{2\pi i/n}$ olsun. Her sınıfın tek bir elemanı vardır ve @thm:rgal-abelian-degree-one gereğince $n$ indirgenemez karakterin hepsi doğrusaldır. Bir doğrusal karakter $g$'deki değeriyle belirlidir; bu değer bir $n$. birim köküdür. Demek ki karakterler $j = 0, \dots, n - 1$ için $\chi_j(g^k) = \zeta^{jk}$'dir ve tablo $(\zeta^{jk})_{j,k}$ matrisidir. Ağırlıklı tablosu $U = n^{-1/2}(\zeta^{jk})$, ayrık Fourier dönüşümünün matrisidir.
 
 İki grubun çarpımının tablosu, tabloların bir çarpımıdır. $G$'nin $\chi$ ve $H$'nin $\psi$ karakterleri için $\chi \times \psi$, $G \times H$ üzerindeki $(g, h) \mapsto \chi(g)\psi(h)$ fonksiyonu olsun.
 

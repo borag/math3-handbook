@@ -161,7 +161,7 @@ theorem henonInv_henon (a b : ℝ) (hb : b ≠ 0) (p : ℝ × ℝ) :
 :::
 
 ::: solution exr:hors-cones
-$L_n(p) = Df^{-n}(f^n(p))\, C^s$ olsun. $f^{n+1}(p)$ noktasındaki (S) koşulu $L_{n+1}(p) \subset L_n(p)$ verir. Her $L_n(p)$, $C^s$ içindeki doğruların kapalı bir birleşimidir ve her doğru $\{ v_2 = 1 \}$ ile bir noktada kesişir, bu yüzden $E^s_p = \bigcap_n L_n(p)$ bir doğru içerir. $v \in E^s_p$ için $Df^n(p) v \in C^s$ olur ve (S) koşulunu $n$ kez uygulamak $\lvert v_2 \rvert \ge \mu^n \lvert (Df^n(p) v)_2 \rvert$ verir, dolayısıyla $\lVert Df^n(p) v \rVert \le \mu^{-n} \lVert v \rVert$ olur. $E^s_p$ iki bağımsız vektör içerseydi doğrusallık her $w$ için $Df^n(p) w \to 0$ verirdi; özel olarak $e_1 = (1, 0) \in C^u$ için de. Oysa (U) koşulu $\lVert Df^n(p) e_1 \rVert \ge \mu^n$ verir. Son olarak $Df(p) L_n(p) = L_{n-1}(f(p))$ olduğundan $Df(p) E^s_p = E^s_{f(p)}$ olur.
+$L_n(p) = Df^{-n}(f^n(p))\, C^s$ olsun. $f^{n+1}(p)$ noktasındaki (S) koşulu $L_{n+1}(p) \subset L_n(p)$ verir. Her $L_n(p)$, $C^s$ içindeki doğruların kapalı bir birleşimidir ve her doğru $\{ v_2 = 1 \}$ ile tek bir noktada kesişir, bu yüzden $E^s_p = \bigcap_n L_n(p)$ bir doğru içerir. $v \in E^s_p$ için $Df^n(p) v \in C^s$ olur ve (S) koşulunu $n$ kez uygulamak $\lvert v_2 \rvert \ge \mu^n \lvert (Df^n(p) v)_2 \rvert$ verir, dolayısıyla $\lVert Df^n(p) v \rVert \le \mu^{-n} \lVert v \rVert$ olur. $E^s_p$ iki bağımsız vektör içerseydi doğrusallık her $w$ için $Df^n(p) w \to 0$ verirdi; özel olarak $e_1 = (1, 0) \in C^u$ için de. Oysa (U) koşulu $\lVert Df^n(p) e_1 \rVert \ge \mu^n$ verir. Son olarak $Df(p) L_n(p) = L_{n-1}(f(p))$ olduğundan $Df(p) E^s_p = E^s_{f(p)}$ olur.
 :::
 
 ::: solution exr:hors-henon-bound

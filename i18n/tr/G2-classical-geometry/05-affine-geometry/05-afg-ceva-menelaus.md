@@ -34,7 +34,7 @@ $$ \frac{\overline{BP}}{\overline{PC}} \cdot \frac{\overline{CQ}}{\overline{QA}}
 Bir köşeden ve karşı kenar doğrusunun bir noktasından geçen doğruya, örneğin @fig:afg-ceva içindeki $AP$ doğrusuna, [Ceva doğrusu]{.idx} denir.
 
 ::: theorem thm:afg-ceva (Ceva teoremi)
-$AP$, $BQ$, $CR$ Ceva doğruları ancak ve ancak @eq:afg-ratio-product çarpımı $1$ ise bir noktadan geçer ya da paraleldir.
+$AP$, $BQ$, $CR$ Ceva doğruları ancak ve ancak @eq:afg-ratio-product çarpımı $1$ ise aynı noktadan geçer ya da paraleldir.
 :::
 
 ::: proof
@@ -90,7 +90,7 @@ Bu kısımdaki önermeler yalnızca doğruları, orta noktaları ve paralel doğ
 İskenderiyeli Menelaus teoremini yaklaşık $100$ yılında ispatladı [@heath1921], Giovanni Ceva kendi teoremini 1678'de [@ceva1678], Pierre Varignon ise kendi teoremini 1731'de ispatladı [@varignon1731].
 
 ::: check chk:afg-ceva-menelaus
-1. $P$, $BC$'nin orta noktası ve $Q$, $CA$ üzerinde $\overline{CQ}/\overline{QA} = 2$ olan nokta olsun. $AB$ üzerindeki hangi $R$ noktası için $AP$, $BQ$, $CR$ bir noktada kesişir?
+1. $P$, $BC$'nin orta noktası ve $Q$, $CA$ üzerinde $\overline{CQ}/\overline{QA} = 2$ olan nokta olsun. $AB$ üzerindeki hangi $R$ noktası için $AP$, $BQ$, $CR$ aynı noktada kesişir?
 2. $AB$ doğrusunun hangi $R$ noktası için madde 1'deki $P$, $Q$, $R$ aynı doğru üzerindedir?
 3. $(1 : 1 : -2)$ noktası iyi tanımlı mıdır? $(1 : 1 : -1)$ noktası?
 :::

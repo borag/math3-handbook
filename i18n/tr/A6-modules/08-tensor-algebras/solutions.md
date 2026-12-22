@@ -87,7 +87,7 @@ $\pi: R^n \to M$ dönüşümü $e_i$'yi $i$. üretece götürsün. @thm:talg-pol
 ::: solution exr:talg-fitting-generators
 1. $2a + xb = 0$ olsun. O zaman $x$, $2a$'yı böler ve $x$, tek türlü çarpanlama bölgesi $\mathbb{Z}[x]$ içinde asaldır, bu yüzden $a = xg$. Sonra $b = -2g$ ve $(a, b) = -g(-x, 2)$.
 2. $(-x, 2)$ sütunuyla: $0$, $(2, x)$ ve $R$. $R/(2, x) \cong \mathbb{Z}/2$ olduğundan $\operatorname{Fitt}_1(I) \neq R$ ve $I$ için iki üreteç gerekir.
-3. $R/I$'nın bir üreteci ve $\begin{bmatrix} 2 & x \end{bmatrix}$ matrisi vardır. Yani $\operatorname{Fitt}_0 = (2, x)$ ve $\operatorname{Fitt}_1 = R$.
+3. $R/I$'nın tek bir üreteci ve $\begin{bmatrix} 2 & x \end{bmatrix}$ matrisi vardır. Yani $\operatorname{Fitt}_0 = (2, x)$ ve $\operatorname{Fitt}_1 = R$.
 :::
 
 ::: solution exr:talg-cayley-hamilton-two

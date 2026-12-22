@@ -12,7 +12,7 @@ Bir $K$ cismi üzerindeki bir polinomun $K$ içinde kökü olmayabilir. Bölüm 
 2. $x^2 - 2$ polinomunun $\mathbb{Q}$ içinde kökü yoktur. $\mathbb{Q}(\sqrt 2)$ içinde $(x - \sqrt 2)(x + \sqrt 2)$ olarak çarpanlarına ayrılır.
 3. $x^2 + x + 1$ polinomunun $\mathbb{F}_2$ içinde kökü yoktur, çünkü 0'da da 1'de de değeri 1'dir. $\alpha^2 = \alpha + 1$ olan $\mathbb{F}_4 = \mathbb{F}_2(\alpha)$ içinde $(x - \alpha)(x - \alpha - 1)$ olarak çarpanlarına ayrılır. Gerçekten $\alpha + (\alpha + 1) = 1$ ve $\alpha(\alpha + 1) = \alpha^2 + \alpha = 1$ olur. Bunlar katsayılardır, çünkü $\mathbb{F}_2$ içinde $-1 = 1$'dir.
 
-Her durumda bir kök yetti. Cisim ikinci dereceden bir polinomun bir kökünü içerdiğinde, öbür kök, işareti değiştirilmiş $x$ katsayısından birinci kökün çıkarılmasıdır. Yani cisim iki kökü de içerir.
+Her durumda tek bir kök yetti. Cisim ikinci dereceden bir polinomun bir kökünü içerdiğinde, öbür kök, işareti değiştirilmiş $x$ katsayısından birinci kökün çıkarılmasıdır. Yani cisim iki kökü de içerir.
 
 ::: definition def:splf-splits (Bir polinomun parçalanması)
 $L/K$ bir genişleme ve $f \in K[x]$, derecesi $n \geq 1$ olan bir polinom olsun.
@@ -41,7 +41,7 @@ Aynısı diğer iki kök için de geçerlidir. $x$'in sınıfını $\omega\theta
 Üç kökü de içeren bir cisim $\theta$'yı ve $\omega = \omega\theta/\theta$'yı içerir, dolayısıyla $\mathbb{Q}(\theta, \omega)$'yı içerir. Bu cismin $\mathbb{Q}$ üzerindeki derecesi 6'dır (@ex:fext-cbrt2-omega). Yani açılıştaki sorunun cevabı 6'dır, bu da bir kökün derecesinin iki katıdır.
 
 ::: pitfall pit:splf-one-root (Bir kök bütün kökleri vermez)
-İkinci dereceden bir polinomda bir kök diğerini verir. Üçüncü dereceden bir polinomda vermeyebilir: $\mathbb{Q}(\sqrt[3]{2})$, $x^3 - 2$'nin bir kökünü içerir ve iki kökünü içermez. Bazı üçüncü dereceden polinomlarda bir kök yeter. @ex:splf-cubic-one-root, $x^3 - 3x + 1$ polinomunun her kökünün, başka herhangi bir kökün polinomu olduğunu gösterir.
+İkinci dereceden bir polinomda bir kök diğerini verir. Üçüncü dereceden bir polinomda vermeyebilir: $\mathbb{Q}(\sqrt[3]{2})$, $x^3 - 2$'nin yalnız bir kökünü içerir ve öbür ikisini içermez. Bazı üçüncü dereceden polinomlarda tek bir kök yeter. @ex:splf-cubic-one-root, $x^3 - 3x + 1$ polinomunun her kökünün, başka herhangi bir kökün polinomu olduğunu gösterir.
 :::
 
 ::: check chk:splf-roots

@@ -20,7 +20,7 @@ Geliş matrisindeki 1'ler, $p \in S$ olan $(S, p)$ ikilileridir. Bunları satır
 $$ \sum_{S} \lvert S \rvert = \sum_{p} r(p) , $$ {#eq:dbc-rows-columns}
 burada $r(p)$, $p$'yi içeren kümelerin sayısıdır. Bu, “içinde bulunur” bağıntısı için @thm:double-counting teoremidir. D1 Bölüm 9'daki el sıkışma lemması (@thm:handshake), kümelerin bir çizgenin ayrıtları olduğu özel durumdur: her ayrıtın iki noktası vardır ve $r(v)$, $v$'nin derecesidir.
 
-Bir tablo 1'lerin ikililerini de sayabilir. Bir satırda $p$ ve $q$ sütunlarındaki iki 1, o satırın kümesinin hem $p$'yi hem $q$'yu içerdiğini söyler. $k$ tane 1 içeren bir satırda böyle $\binom{k}{2}$ ikili vardır. $p, q$ sütun ikilisinde ise bu noktaların ikisini birden içeren küme sayısı kadar böyle ikili vardır. Yani
+Bir tablo 1'lerin ikililerini de sayabilir. Aynı satırda $p$ ve $q$ sütunlarındaki iki 1, o satırın kümesinin hem $p$'yi hem $q$'yu içerdiğini söyler. $k$ tane 1 içeren bir satırda böyle $\binom{k}{2}$ ikili vardır. $p, q$ sütun ikilisinde ise bu noktaların ikisini birden içeren küme sayısı kadar böyle ikili vardır. Yani
 $$ \sum_{S} \binom{\lvert S \rvert}{2} = \sum_{\{p, q\}} \lambda(p, q) , $$ {#eq:dbc-pairs}
 burada sağdaki toplam, farklı noktaların ikilileri üzerinden alınır ve $\lambda(p, q)$, hem $p$'yi hem $q$'yu içeren kümelerin sayısıdır. İki kez saydığımız küme, $p \ne q$ ikisi de $S$ içinde olan $(S, p, q)$ üçlülerinin kümesidir. Burada $p$ ile $q$'nun sırası önemli değildir.
 

@@ -12,8 +12,8 @@ Lan'ın annesi 3 kutu yumurta alıyor ve her kutuda 6 yumurta var. Bir kek için
 Lan'ın annesinin yumurtaları. 1. adım: aldığı yumurtalar için 6'şarlı 3 eşit parçadan oluşan bir şerit. 2. adım: aynı şerit, kullandığı 7 yumurtaya ve kalan yumurtalara bölünmüş.
 :::
 
-- 1. adım. 6 yumurtalık 3 kutu alıyor, yani $3 \times 6 = 18$ yumurta.
-- 2. adım. 18 yumurtanın 7'sini kullanıyor, yani $18 - 7 = 11$ yumurta kalır.
+- 1\. adım. 6 yumurtalık 3 kutu alıyor, yani $3 \times 6 = 18$ yumurta.
+- 2\. adım. 18 yumurtanın 7'sini kullanıyor, yani $18 - 7 = 11$ yumurta kalır.
 
 ::: proposition prop:tws-hidden (Önce gizli sayıyı bulun)
 İki adımlı bir hikâyede birinci adım, hikâyenin vermediği bir sayıyı bulur. İkinci adım, soruyu cevaplamak için bu sayıyı kullanır.

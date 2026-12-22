@@ -19,7 +19,7 @@ $a + bi$ biçiminde hesaplayın.
 :::
 
 ::: exercise exr:moivre-exp-convert {level=1}
-(a) ile (d) arasındaki sayıları esas argümanla üstel biçimde yazın, (e) ve (f) sayılarını $a + bi$ biçiminde yazın.
+\(a) ile (d) arasındaki sayıları esas argümanla üstel biçimde yazın, (e) ve (f) sayılarını $a + bi$ biçiminde yazın.
 
 (a) $5$ (b) $-4$ (c) $3i$ (d) $\sqrt{3} - i$ (e) $2e^{-i\pi/3}$ (f) $\sqrt{2}\,e^{3\pi i/4}$
 :::

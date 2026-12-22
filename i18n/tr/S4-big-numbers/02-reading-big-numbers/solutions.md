@@ -93,7 +93,7 @@ Sayının altı rakamı vardır ve yüz binler basamağındaki rakamı 4'tür. B
 :::
 
 ::: hint exr:grp-cards
-(c) için ilk rakam 5'ten küçük olmalıdır. Hangi kartlar başa gelebilir?
+\(c) için ilk rakam 5'ten küçük olmalıdır. Hangi kartlar başa gelebilir?
 :::
 
 ::: solution exr:grp-cards

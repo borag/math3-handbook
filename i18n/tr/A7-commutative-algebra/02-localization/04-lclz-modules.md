@@ -12,7 +12,7 @@ A6, modülleri herhangi bir değişmeli halka üzerinde yerelleştirdi. Bir $A$-
 2. Yerelleştirme tam dizileri tam tutar (A6, @prop:injf-localization-exact).
 3. Dolayısıyla $S^{-1}A$ düz bir $A$-modüldür.
 
-1. olgunun halkalar için bir biçimi vardır. $\varphi : A \to B$ bir halka homomorfizması ve $T = \varphi(S)$ olsun. O zaman $B$'nin bir $A$-modül olarak yerelleştirmesi olan $S^{-1}B$, $T^{-1}B$ halkasıdır. $S^{-1}A \otimes_A B \to T^{-1}B$, $(a/s) \otimes b \mapsto \varphi(a)b/\varphi(s)$ izomorfizması çarpımları korur, dolayısıyla bir halka izomorfizmasıdır. $B = A/I$ için şunu verir:
+1\. olgunun halkalar için bir biçimi vardır. $\varphi : A \to B$ bir halka homomorfizması ve $T = \varphi(S)$ olsun. O zaman $B$'nin bir $A$-modül olarak yerelleştirmesi olan $S^{-1}B$, $T^{-1}B$ halkasıdır. $S^{-1}A \otimes_A B \to T^{-1}B$, $(a/s) \otimes b \mapsto \varphi(a)b/\varphi(s)$ izomorfizması çarpımları korur, dolayısıyla bir halka izomorfizmasıdır. $B = A/I$ için şunu verir:
 $$ S^{-1}(A/I) \cong S^{-1}A / S^{-1}I , \qquad (A/I)_{\mathfrak{p}} \cong A_{\mathfrak{p}} / IA_{\mathfrak{p}} . $$ {#eq:lclz-quotient}
 Yani yerelleştirmek ve bir bölüme geçmek hangi sırayla olursa olsun yapılabilir.
 

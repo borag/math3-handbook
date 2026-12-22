@@ -52,7 +52,7 @@ Tekrar tekrar yarıya bölünen bir birim kare. Boyalı parçaların alanları $
 (e) $x \ne 0$ için $\frac{1}{x^{-5}} = \frac{1}{\frac{1}{x^5}} = x^5$.
 :::
 
-(d) şıkkı kısa bir yol gösterir: negatif üslü bir kesir, çarpmaya göre tersinin pozitif üslü hâlidir: $a, b \ne 0$ için $\left(\frac{a}{b}\right)^{-n} = \left(\frac{b}{a}\right)^n$. (e) şıkkı, negatif üslü bir çarpanın paydadan paya geçebildiğini ve üssün işaretinin değiştiğini gösterir.
+\(d) şıkkı kısa bir yol gösterir: negatif üslü bir kesir, çarpmaya göre tersinin pozitif üslü hâlidir: $a, b \ne 0$ için $\left(\frac{a}{b}\right)^{-n} = \left(\frac{b}{a}\right)^n$. (e) şıkkı, negatif üslü bir çarpanın paydadan paya geçebildiğini ve üssün işaretinin değiştiğini gösterir.
 
 ::: pitfall pit:exp-negative-sign ($2^{-3}$ negatif bir sayı mıdır?)
 Hayır. Eksi işareti üssün içindedir, sayının önünde değildir. $2^{-3} = \frac{1}{8}$ pozitiftir ve $-8$ ya da $-6$ değildir. Pozitif bir taban, her üs için pozitif bir kuvvet verir.

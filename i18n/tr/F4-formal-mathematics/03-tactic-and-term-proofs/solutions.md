@@ -356,7 +356,7 @@ theorem F4.bernoulli (x : ℝ) (hx : -1 ≤ x) (n : ℕ) : 1 + n * x ≤ (1 + x)
 :::
 
 ::: hint exr:tac-diaconescu
-(a) için hem `U u` hem de `V v` ifadesini ayırın. `u = True` ve `v = False` ise `u ≠ v` olur. Diğer her durumda `p` geçerlidir. (b) için `U = V` olduktan sonra, `Classical.choose`'un iki terimi yalnızca bir ispatta farklıdır ve bir önermenin iki ispatı eşittir.
+\(a) için hem `U u` hem de `V v` ifadesini ayırın. `u = True` ve `v = False` ise `u ≠ v` olur. Diğer her durumda `p` geçerlidir. (b) için `U = V` olduktan sonra, `Classical.choose`'un iki terimi yalnızca bir ispatta farklıdır ve bir önermenin iki ispatı eşittir.
 :::
 
 ::: solution exr:tac-diaconescu
@@ -396,7 +396,7 @@ theorem F4.em' (p : Prop) : p ∨ ¬p := by
 'F4.em'' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-(b) maddesinde `rw [hpred]`, bütün `eU` ve `eV` ispatları hakkındaki `h₀` önermesinde `U`'yu `V` yapar. Bundan sonra iki taraf da `V`'nin, `∃ x, V x` önermesinin iki ispatıyla alınmış `Classical.choose` değeridir ve `rfl`, ispatların tanımsal eşitliğiyle hedefi kapatır. (c) için: `u ≠ v` ise `p` geçersizdir, çünkü `p`, `u = v` sonucunu verir. Lean'in `Classical.em` için kendi ispatı da aynı planı izler.
+\(b) maddesinde `rw [hpred]`, bütün `eU` ve `eV` ispatları hakkındaki `h₀` önermesinde `U`'yu `V` yapar. Bundan sonra iki taraf da `V`'nin, `∃ x, V x` önermesinin iki ispatıyla alınmış `Classical.choose` değeridir ve `rfl`, ispatların tanımsal eşitliğiyle hedefi kapatır. (c) için: `u ≠ v` ise `p` geçersizdir, çünkü `p`, `u = v` sonucunu verir. Lean'in `Classical.em` için kendi ispatı da aynı planı izler.
 :::
 
 ::: solution exr:tac-native-decide

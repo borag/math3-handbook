@@ -45,7 +45,7 @@ Kararlılık yöntemin yan etkisi değil, asıl amacıdır. 4. satır $i = n - 1
 
 ## Taban sıralaması
 
-$b$ tabanında $d$ basamaklı bir anahtar, $0 \le x_t < b$ basamaklarıyla $x = x_{d-1} b^{d-1} + \dots + x_1 b + x_0$ biçimindedir. Anahtar $\{0, \dots, b^d - 1\}$ kümesindedir. $d$ büyük olduğunda bu aralık, sayarak sıralama için fazla büyüktür. Bunun yerine **taban sıralaması** (radix sort) her seferinde bir basamağa göre sıralar ve en önemsiz basamak olan son basamakla başlar. Bu sıra ters görünür ama her geçiş kararlı olduğu için önceki geçişlerin işini korur.
+$b$ tabanında $d$ basamaklı bir anahtar, $0 \le x_t < b$ basamaklarıyla $x = x_{d-1} b^{d-1} + \dots + x_1 b + x_0$ biçimindedir. Anahtar $\{0, \dots, b^d - 1\}$ kümesindedir. $d$ büyük olduğunda bu aralık, sayarak sıralama için fazla büyüktür. Bunun yerine **taban sıralaması** (radix sort) her seferinde tek bir basamağa göre sıralar ve en önemsiz basamak olan son basamakla başlar. Bu sıra ters görünür ama her geçiş kararlı olduğu için önceki geçişlerin işini korur.
 
 ::: algorithm alg:srt-radix-sort (Taban sıralaması)
 1. $b$ tabanında $d$ basamaklı anahtarları olan kayıtlar verilsin

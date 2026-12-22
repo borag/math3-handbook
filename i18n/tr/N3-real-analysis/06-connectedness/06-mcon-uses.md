@@ -37,7 +37,7 @@ $\mathbb{R}$ doğrusu ile $\mathbb{R}^2$ düzlemi homeomorf değildir. $\mathbb{
 Bu akıl yürütme $\mathbb{R}^2$ ile $\mathbb{R}^3$'ü ayırt etmez, çünkü ikisinin de kesim noktası yoktur. Bunların homeomorf olmadığı Brouwer'in bir teoremidir ve ispatı cebirsel topolojinin araçlarını gerektirir.
 
 ::: example ex:mcon-intervals-circle (Aralıklar ve çember)
-1. $[0, 1]$, $[0, 1)$ ve $(0, 1)$ aralıkları ikişer ikişer homeomorf değildir. $(0, 1)$'in her noktası bir kesim noktasıdır. $[0, 1)$ aralığında kesim noktası olmayan bir nokta vardır, $0$ noktası. $[0, 1]$ aralığında ise iki tane vardır, $0$ ve $1$ noktaları.
+1. $[0, 1]$, $[0, 1)$ ve $(0, 1)$ aralıkları ikişer ikişer homeomorf değildir. $(0, 1)$'in her noktası bir kesim noktasıdır. $[0, 1)$ aralığında kesim noktası olmayan tek bir nokta vardır, $0$ noktası. $[0, 1]$ aralığında ise iki tane vardır, $0$ ve $1$ noktaları.
 2. $S$ çemberinin kesim noktası yoktur. $p = (\cos s, \sin s)$ ise $S \setminus \{ p \}$, $(s, s + 2\pi)$ aralığının $t \mapsto (\cos t, \sin t)$ dönüşümü altındaki görüntüsüdür, bu yüzden bağlantılıdır. Birden fazla noktası olan her aralığın kesim noktaları vardır, bu yüzden $S$ hiçbir aralığa homeomorf değildir. Bu, @exr:mcont-circle-interval alıştırmasının sonucudur.
 :::
 
@@ -47,7 +47,7 @@ Büyük harfleri, @fig:mcon-letters içindeki gibi, düzlemde doğru parçaları
 
 ::: example ex:mcon-letters (T, O ve X harfleri)
 1. T harfinde, üç kolun birleştiği nokta çıkarılırsa üç bileşen kalır. Başka herhangi bir nokta çıkarılırsa en çok iki bileşen kalır.
-2. O harfinde, yani çemberde, herhangi bir nokta çıkarılırsa bir bileşen kalır.
+2. O harfinde, yani çemberde, herhangi bir nokta çıkarılırsa tek bir bileşen kalır.
 3. X harfinde, kesişim noktası çıkarılırsa dört bileşen kalır.
 
 Yani T'nin üçüncü dereceden bir noktası, X'in dördüncü dereceden bir noktası vardır ve O'nun kesim noktası yoktur. @prop:mcon-cut-points gereğince bu üç harften hiçbir ikisi homeomorf değildir.

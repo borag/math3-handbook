@@ -68,7 +68,7 @@ Her bölümün parçaları aynıdır.
 
 Her tanım için bir resim çizin. $L$'ye yakınsayan bir dizi, $L - \varepsilon$ ile $L + \varepsilon$ arasındaki şeride girer ve orada kalır. $a$'da sürekli bir fonksiyon, $a$ çevresindeki küçük bir aralığı $f(a)$ çevresindeki bir şeridin içine gönderir. Bir alt toplam, bir grafiğin altındaki bir merdivendir. Kitaptaki ispatların çoğu böyle bir resimden başlar ve her bölümün resimleri onu sizin için çizer.
 
-Her teoremi, geçersiz kaldığı bir örnekle test edin. Uç değer teoremi kapalı ve sınırlı bir aralık ve sürekli bir fonksiyon gerektirir. En büyük değeri olmayan, $(0, 1)$ üzerinde bir fonksiyon ve $[0, 1]$ üzerinde bir sıçraması olan bir fonksiyon bulun. Bir teoremin her varsayımı, onsuz teoremi bozan bir fonksiyon bulunduğu için oradadır ve bölüm çoğunlukla o fonksiyonu gösterir.
+Her teoremi, geçersiz kaldığı bir örnekle test edin. Uç değer teoremi kapalı ve sınırlı bir aralık ve sürekli bir fonksiyon gerektirir. En büyük değeri olmayan, $(0, 1)$ üzerinde bir fonksiyon ve $[0, 1]$ üzerinde tek bir sıçraması olan bir fonksiyon bulun. Bir teoremin her varsayımı, onsuz teoremi bozan bir fonksiyon bulunduğu için oradadır ve bölüm çoğunlukla o fonksiyonu gösterir.
 
 ## Gösterim
 

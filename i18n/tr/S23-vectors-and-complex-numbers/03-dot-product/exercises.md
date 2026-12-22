@@ -41,7 +41,7 @@ $\lVert \mathbf{u} \rVert = 3$, $\lVert \mathbf{v} \rVert = 2$ ve $\mathbf{u} \c
 
 (a) $(\mathbf{u} + \mathbf{v}) \cdot (\mathbf{u} - \mathbf{v})$; (b) $\lVert \mathbf{u} + \mathbf{v} \rVert$; (c) $(2\mathbf{u} - \mathbf{v}) \cdot (\mathbf{u} + 3\mathbf{v})$.
 
-(c) şıkkının her adımı için @prop:dot-rules önermesindeki kuralı belirtin.
+\(c) şıkkının her adımı için @prop:dot-rules önermesindeki kuralı belirtin.
 :::
 
 ::: exercise exr:dot-triangle-angles {level=2}

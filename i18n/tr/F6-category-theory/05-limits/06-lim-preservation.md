@@ -88,7 +88,7 @@ eşitliği bütün $i$ için geçerlidir, dolayısıyla $h(xy) = h(x) h(y)$ olur
 
 Aynı ispat, $\mathsf{Ab}$, $\mathsf{Ring}$, $\mathsf{CRing}$ ve $\mathsf{Mod}_R$'den $\mathsf{Set}$'e giden unutkan funktörlerin limitleri yarattığını gösterir. @lem:lim-creates-preserves gereğince bu kategorilerin bütün limitleri vardır, çünkü $\mathsf{Set}$'in vardır. Unutkan funktörler kolimitleri korumaz.
 
-1. $\mathsf{Grp}$'nin başlangıç nesnesi aşikâr gruptur. Altta yatan kümesinin bir elemanı vardır, $\mathsf{Set}$'in başlangıç nesnesi ise boş kümedir.
+1. $\mathsf{Grp}$'nin başlangıç nesnesi aşikâr gruptur. Altta yatan kümesinin tek bir elemanı vardır, $\mathsf{Set}$'in başlangıç nesnesi ise boş kümedir.
 2. @sec:lim-products kısmında görüldüğü gibi $\mathbb{Z}/2 \ast \mathbb{Z}/2$ koçarpımı sonsuzdur. Büyüklüğü $2$ olan iki kümenin ayrık birleşiminin $4$ elemanı vardır. Dolayısıyla $U$, ikili koçarpımları korumaz.
 3. $\mathsf{Ab} \to \mathsf{Grp}$ içerme funktörü limitleri korur, çünkü değişmeli grupların bir çarpımı ya da eşitleyicisi değişmelidir. Koçarpımları korumaz: $\mathbb{Z} \oplus \mathbb{Z}$ değişmelidir, $\mathbb{Z} \ast \mathbb{Z}$ değişmeli değildir.
 

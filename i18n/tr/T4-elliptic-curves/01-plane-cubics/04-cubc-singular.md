@@ -90,7 +90,7 @@ $2 = 0$ olan bir cisim üzerinde her $y^2 = f(x)$ eğrisi tekildir. Orada $f_y =
 
 Paketin `SingularPoints` fonksiyonu bunu yapar. Testi, ilk eğri için $\mathbb{F}_3$ üzerinde $[2 : 0 : 1]$ noktasını, üçüncü eğri için $\mathbb{F}_2$ üzerinde $[1 : 0 : 1]$ noktasını bulur; dördüncü eğri için $\mathbb{F}_2$ üzerinde hiç nokta bulmaz. $y^2 = f(x)$ eğrileri ve tek sayı olan $p$ asalları için hiçbir nokta kaçmaz, çünkü $\mathbb{F}_p$ üzerinde bir kübiğin katlı kökü $\mathbb{F}_p$ içindedir (@exr:cubc-weierstrass-smooth-proof).
 
-Diskriminant gerçek noktaların biçimini de verir. Gerçek noktalar $f(x) \geq 0$ kümesinin üzerindedir. Üç gerçek kök varsa $\Delta(f) > 0$ olur ve bu küme $[\alpha_1, \alpha_2] \cup [\alpha_3, \infty)$ kümesidir: bir oval ve sınırsız bir parça. Bir gerçek kök $\alpha$ ve $\beta$, $\bar\beta$ kökleri varsa $(\beta - \bar\beta)^2$ çarpanı negatiftir, yani $\Delta(f) < 0$ olur ve eğri tek parçadır (@fig:cubc-shapes).
+Diskriminant gerçek noktaların biçimini de verir. Gerçek noktalar $f(x) \geq 0$ kümesinin üzerindedir. Üç gerçek kök varsa $\Delta(f) > 0$ olur ve bu küme $[\alpha_1, \alpha_2] \cup [\alpha_3, \infty)$ kümesidir: bir oval ve sınırsız bir parça. Tek bir gerçek kök $\alpha$ ve $\beta$, $\bar\beta$ kökleri varsa $(\beta - \bar\beta)^2$ çarpanı negatiftir, yani $\Delta(f) < 0$ olur ve eğri tek parçadır (@fig:cubc-shapes).
 
 ::: figure fig:cubc-shapes {fig=t4-cubc-shapes width=1}
 Sürekli kullandığımız dört eğrinin gerçek noktaları. $\Delta < 0$ olan ilk ikisi tek parçadır. $\Delta > 0$ olan üçüncü ve dördüncü eğrilerin bir ovali ve sınırsız bir parçası vardır. Dördüncü eğri, $y = -1/2$ doğrusuna göre simetrik olan $(y + 1/2)^2 = x^3 - x + 1/4$ biçiminde çizilmiştir.

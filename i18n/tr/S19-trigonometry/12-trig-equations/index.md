@@ -15,7 +15,7 @@ $$ \cos\frac{2\pi(t - 3)}{12.4} = -\frac{0.7}{1.9} . $$
 Bir gün boyunca suyun $d(t)$ derinliği ve $d = 2$ doğrusu. Dört kez kesişirler. İlk iki zaman arasında ve son iki zaman arasında derinlik 2 m'den azdır.
 :::
 
-Bölüm 11'deki arkkosinüs, bu denklemin bir çözümünü verir. Ama grafik doğruyla bir günde dört kez kesişir, grafiği sürdürürsek sonsuz kez kesişir. Bu bölümde, çözümlerden birinden yola çıkarak bütün çözümleri bulmayı öğreneceğiz.
+Bölüm 11'deki arkkosinüs, bu denklemin yalnız bir çözümünü verir. Ama grafik doğruyla bir günde dört kez kesişir, grafiği sürdürürsek sonsuz kez kesişir. Bu bölümde, çözümlerden birinden yola çıkarak bütün çözümleri bulmayı öğreneceğiz.
 
 ::: note {for=teachers}
 Kısım 1, $\sin x = a$, $\cos x = a$ ve $\tan x = a$ denklemlerinin bütün çözümlerini Bölüm 11'deki esas değerlerden bulur. Kısım 2, bir aralıktaki çözümleri seçer ve gelgit problemini çözer. Kısım 3, daha zor denklemleri cebir ve özdeşliklerle temel denklemlere dönüştürür ve 0 olabilen bir ifadeye bölmeye karşı uyarır. Kısım 4, $a\sin x + b\cos x = c$ denklemini iki yolla çözer. Öğrencilerden, hesaplamadan önce grafiği ve doğruyu çizmelerini isteyin; ön bölüm de bunu önerir. Çizim, her periyotta kaç çözüm bekleyeceklerini söyler.

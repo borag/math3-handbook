@@ -59,7 +59,7 @@ $p(z) = z^3 - z^2 + z - 1$ polinomunu çarpanlarına ayırın.
 
 $p(1) = 1 - 1 + 1 - 1 = 0$ olduğundan $1$ bir köktür ve $z - 1$ bir çarpandır. Terimleri gruplayın: $p(z) = z^2(z - 1) + (z - 1) = (z - 1)(z^2 + 1)$. $z^2 + 1$'in kökleri $i$ ve $-i$'dir. Bu yüzden şu eşitlik vardır:
 $$ z^3 - z^2 + z - 1 = (z - 1)(z - i)(z + i). $$
-Bu gerçek katsayılı polinomun bir gerçek kökü ve gerçek olmayan iki kökü vardır.
+Bu gerçek katsayılı polinomun tek bir gerçek kökü ve gerçek olmayan iki kökü vardır.
 :::
 
 ::: pitfall pit:fta-factor-sign ($-c$ kökünün çarpanı)

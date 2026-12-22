@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:fctr-two-factors
 1. $0 \to 1 \to 2 \to 3 \to 4 \to 5 \to 0$ yayları, $H$'nin $\{0^+ 1^-, 1^+ 2^-, \dots, 5^+ 0^-\}$ mükemmel eşlemesini verir. Bunun 2-faktörü $0\,1\,2\,3\,4\,5$ altıgenidir.
-2. Her döngünün Euler devresi döngüyü dolaşır. O zaman her $u^+$ ve her $u^-$ köşesinin $H$'de bir ayrıtı olur, yani $H$'nin kendisi bir mükemmel eşlemedir. İspat $G$'yi döndürür.
+2. Her döngünün Euler devresi döngüyü dolaşır. O zaman her $u^+$ ve her $u^-$ köşesinin $H$'de tek bir ayrıtı olur, yani $H$'nin kendisi bir mükemmel eşlemedir. İspat $G$'yi döndürür.
 3. $C_1 = 6, 1, 2, 0, 3, 5, 4, 6$. Bu, @fig:fctr-walecki içindeki ortadaki döngüdür ve $1\,2$, $2\,0$, $0\,3$, $3\,5$ ve $5\,4$ kirişlerini içerir.
 :::
 

@@ -19,7 +19,7 @@ Her satırında 5 olan 3 satırlı bir dizilimin, her sütununda 3 olan 5 sütun
 :::
 
 ::: proof (Neden işe yarar)
-Her sandalye bir satırda ve bir sütundadır. Satırlara göre saydığınızda her sandalyeyi bir kez sayarsınız. Sütunlara göre saydığınızda da her sandalyeyi bir kez sayarsınız. Bu yüzden iki sayım da sandalye sayısını verir.
+Her sandalye yalnız bir satırda ve yalnız bir sütundadır. Satırlara göre saydığınızda her sandalyeyi bir kez sayarsınız. Sütunlara göre saydığınızda da her sandalyeyi bir kez sayarsınız. Bu yüzden iki sayım da sandalye sayısını verir.
 :::
 
 Bölüm 4 bunun her çarpma için geçerli olduğunu gösterir. Şimdilik bunu daha kolay olan sayımı seçmek için kullanın. Her satırında 10 olan 4 satır için satırlara göre onar onar sayın: 10, 20, 30, 40. Bu, her sütununda 4 olan 10 sütunu saymaktan daha hızlıdır.

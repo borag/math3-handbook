@@ -134,7 +134,7 @@ $|G| = p_1^{a_1} \cdots p_k^{a_k}$ ve $e_j \leq a_j$ olmak üzere $d = p_1^{e_1}
 
 ::: solution exr:solv-burnside-proof
 1. $z$'nin merkezleyeni $Q$'yu içerir, bu yüzden $z$'nin sınıfının büyüklüğü $[G : C_G(z)]$, $[G : Q] = p^a$'yı böler.
-2. Sınıfın bir elemanı varsa $z \in Z(G)$ olur, yani $Z(G) \neq \{e\}$. Ya $Z(G) \neq G$ olur ve $\{e\}$ ile $G$ dışında bir normal alt grup elde ederiz, ya da $G$ mertebesi asal olmayan değişmeli bir gruptur. İki durumda da $G$ basit değildir. Sınıfın $p^k > 1$ elemanı varsa lemma uygulanır.
+2. Sınıfın tek bir elemanı varsa $z \in Z(G)$ olur, yani $Z(G) \neq \{e\}$. Ya $Z(G) \neq G$ olur ve $\{e\}$ ile $G$ dışında bir normal alt grup elde ederiz, ya da $G$ mertebesi asal olmayan değişmeli bir gruptur. İki durumda da $G$ basit değildir. Sınıfın $p^k > 1$ elemanı varsa lemma uygulanır.
 3. $|G|$ üzerinden tümevarım. $a = 0$ ya da $b = 0$ ise $G$ bir $p$-grubu ya da bir $q$-grubudur ve nilpotenttir, dolayısıyla çözülebilirdir. Aksi hâlde $G$, 2. maddeye göre basit değildir, bu yüzden $\{e\}$ ve $G$ dışında bir normal alt grubu $N$ vardır. $N$ ve $G/N$ gruplarının ikisinin de mertebeleri $p^{a'} q^{b'}$ biçiminde ve daha küçüktür, bu yüzden tümevarımla çözülebilirdirler ve @thm:solv-closure teoreminin 3. maddesine göre $G$ çözülebilirdir.
 :::
 

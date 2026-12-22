@@ -30,7 +30,7 @@ Yükseltme $\psi$'yi de tersler: $\omega$'nın $O$'dan $P = \psi(z)$'ye integral
 
 ## Gerçek periyot
 
-Şimdi $a_i$ gerçek olsun, böylece $f(X) = 4X^3 - g_2X - g_3$ gerçek olur. $\Delta > 0$ ise $f$'nin kökleri $e_1 > e_2 > e_3$ olur ve gerçek noktalar ya $X \geq e_1$ (içinde $O$ bulunan dal) ya da $e_3 \leq X \leq e_2$ (oval) koşulunu sağlar. $\Delta < 0$ ise $f$'nin bir gerçek kökü $e_1$ ve eşlenik kökleri $e_2$, $e_3$ vardır ve gerçek noktalar $X \geq e_1$ koşulunu sağlar. Bu, @prop:glaw-real-components önermesinin $X$, $Y$ koordinatlarındaki hâlidir.
+Şimdi $a_i$ gerçek olsun, böylece $f(X) = 4X^3 - g_2X - g_3$ gerçek olur. $\Delta > 0$ ise $f$'nin kökleri $e_1 > e_2 > e_3$ olur ve gerçek noktalar ya $X \geq e_1$ (içinde $O$ bulunan dal) ya da $e_3 \leq X \leq e_2$ (oval) koşulunu sağlar. $\Delta < 0$ ise $f$'nin tek bir gerçek kökü $e_1$ ve eşlenik kökleri $e_2$, $e_3$ vardır ve gerçek noktalar $X \geq e_1$ koşulunu sağlar. Bu, @prop:glaw-real-components önermesinin $X$, $Y$ koordinatlarındaki hâlidir.
 
 ::: definition def:ctor-real-period (Gerçek periyot)
 $E$, $\mathbb{R}$ üzerinde bir eliptik eğri olsun. $E$'nin **gerçek periyot** (real period) olarak adlandırılan sayısı şudur:

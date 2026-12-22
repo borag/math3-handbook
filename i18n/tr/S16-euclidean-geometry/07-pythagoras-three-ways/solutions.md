@@ -143,7 +143,7 @@ Küçük karenin her kenarı, bir uzun dik kenar $b$'nin, sonraki üçgenin kıs
 :::
 
 ::: hint exr:pyt-parallelogram-law
-(a) için $A = (0, 0)$, $B = (p, 0)$ ve $D = (q, r)$ alın. (b) için kenarortayı orta noktanın ötesine kendi uzunluğu kadar uzatın.
+\(a) için $A = (0, 0)$, $B = (p, 0)$ ve $D = (q, r)$ alın. (b) için kenarortayı orta noktanın ötesine kendi uzunluğu kadar uzatın.
 :::
 
 ::: solution exr:pyt-parallelogram-law
@@ -184,7 +184,7 @@ Uzunluğu $s$ olan bir doğru parçası üzerindeki yarım dairenin alanı $\tfr
 :::
 
 ::: hint exr:pyt-even-leg
-(b) için $x$ ve $y$ ikisi de tek sayıysa, $x^2 + y^2$ sayısının 4'e bölümünden kalan nedir?
+\(b) için $x$ ve $y$ ikisi de tek sayıysa, $x^2 + y^2$ sayısının 4'e bölümünden kalan nedir?
 :::
 
 ::: solution exr:pyt-even-leg

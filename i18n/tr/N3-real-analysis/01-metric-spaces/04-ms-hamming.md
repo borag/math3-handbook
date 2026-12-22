@@ -144,7 +144,7 @@ $$ |C| \cdot \sum_{i=0}^{e} \binom{n}{i} \le 2^n . $$
 :::
 
 ::: proof
-Her $c$ kod kelimesi için $S_c$, $d_H(c, u) \le e$ olan $u$ kelimelerinin kümesi olsun. $c$'ye $i$ uzaklıktaki bir kelime ondan $i$ yerden oluşan bir kümede farklıdır ve $i$ yerden oluşan her küme böyle bir kelime verir. Yani $S_c$ kümesinde $\sum_{i=0}^{e} \binom{n}{i}$ kelime vardır. Farklı kod kelimeleri için $S_c$ kümeleri ayrıktır: $S_c \cap S_{c'}$ içinde bir $u$ kelimesi olsaydı $d_H(c, c') \le d_H(c, u) + d_H(u, c') \le 2e$ olurdu. Böylece kümeler birlikte $\{0, 1\}^n$ içinden $|C| \sum_{i \le e} \binom{n}{i}$ farklı kelime içerir ve $\{0, 1\}^n$'de $2^n$ kelime vardır.
+Her $c$ kod kelimesi için $S_c$, $d_H(c, u) \le e$ olan $u$ kelimelerinin kümesi olsun. $c$'ye $i$ uzaklıktaki bir kelime ondan $i$ yerden oluşan bir kümede farklıdır ve $i$ yerden oluşan her küme böyle tek bir kelime verir. Yani $S_c$ kümesinde $\sum_{i=0}^{e} \binom{n}{i}$ kelime vardır. Farklı kod kelimeleri için $S_c$ kümeleri ayrıktır: $S_c \cap S_{c'}$ içinde bir $u$ kelimesi olsaydı $d_H(c, c') \le d_H(c, u) + d_H(u, c') \le 2e$ olurdu. Böylece kümeler birlikte $\{0, 1\}^n$ içinden $|C| \sum_{i \le e} \binom{n}{i}$ farklı kelime içerir ve $\{0, 1\}^n$'de $2^n$ kelime vardır.
 :::
 
 Tek hata için, yani $e = 1$ için, sınır $|C|(n + 1) \le 2^n$ olur, yani $n = 7$ için $|C| \le 16$. Sınıra ulaşan koda mükemmel denir: o zaman $S_c$ kümeleri tüm kelimeleri örter ve alınan her kelime tek bir kod kelimesine en çok $e$ uzaklıktadır. Hamming, 7 uzunluğunda 16 kelimeli mükemmel bir kod buldu [@hamming1950]; bu kod @exr:ms-hamming-perfect alıştırmasında kontrol edilir.

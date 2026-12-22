@@ -21,12 +21,12 @@ Doğru üzerinde $6 \times 100 = 600$ ve $6 \times 200 = 1200$'dür. 936 sayıs�
 Daha yakın bir tahmin için 936'ya yakın, 6 ile yapılan bir çarpım arayın. $6 \times 150 = 900$ olduğundan her sınıf yaklaşık 150 elma alır. Kâğıt üzerinde, Bölüm 6'daki gibi, $936 \div 6 = 156$ bulunur.
 
 ::: example ex:est4-quotient (Önce tahmin edin, sonra bölün)
-(a) $1236 \div 4$ ve (b) $9072 \div 36$ işlemlerini tahmin edin. Sonra kesin bölümlerle kontrol edin: $1236 \div 4 = 309$ ve $9072 \div 36 = 252$.
+\(a) $1236 \div 4$ ve (b) $9072 \div 36$ işlemlerini tahmin edin. Sonra kesin bölümlerle kontrol edin: $1236 \div 4 = 309$ ve $9072 \div 36 = 252$.
 
 *Cevap.* (a) $4 \times 300 = 1200$ ve bu sayı 1236'ya yakındır. Bölüm yaklaşık 300'dür ve 309 uyar. (b) 9072 sayısı 9000'e yakındır ve $36 \times 250 = 9000$'dür, çünkü $4 \times 250 = 1000$ ve 36 sayısı $9 \times 4$'tür. Bölüm yaklaşık 250'dir ve 252 uyar.
 :::
 
-(b) işleminde böleni yuvarlak bir sayıya da çevirebilirsiniz: 36 sayısı 40'a yakındır ve $9000 \div 40$ işleminin sonucu 200'den biraz fazladır. İki tahmin de bölümün 3 basamaklı olduğunu gösterir.
+\(b) işleminde böleni yuvarlak bir sayıya da çevirebilirsiniz: 36 sayısı 40'a yakındır ve $9000 \div 40$ işleminin sonucu 200'den biraz fazladır. İki tahmin de bölümün 3 basamaklı olduğunu gösterir.
 
 ## Kaç basamaklı?
 

@@ -31,7 +31,7 @@ $V$ içindeki $u$ ve $v$ için şunlar denktir: (1) $u + W = v + W$; (2) $u$, $v
 :::
 
 ::: proof
-(1) doğruysa $u = u + 0$, $u + W = v + W$ içindedir ve bu (2)'dir. (2) doğruysa $W$'de bir $w$ için $u = v + w$ olur ve $u - v = w$ olur, bu da (3)'tür. (3) doğruysa $u + W$, $u$'nun $\sim$ bağıntısına göre sınıfıdır, $v + W$, $v$'nin sınıfıdır ve $u \sim v$ olur. Dolayısıyla sınıflar eşittir (@thm:equivalence-partition). Bir denklik bağıntısının sınıfları ya eşittir ya da ayrıktır ve her $v$, kendi sınıfı $v + W$ içindedir.
+\(1) doğruysa $u = u + 0$, $u + W = v + W$ içindedir ve bu (2)'dir. (2) doğruysa $W$'de bir $w$ için $u = v + w$ olur ve $u - v = w$ olur, bu da (3)'tür. (3) doğruysa $u + W$, $u$'nun $\sim$ bağıntısına göre sınıfıdır, $v + W$, $v$'nin sınıfıdır ve $u \sim v$ olur. Dolayısıyla sınıflar eşittir (@thm:equivalence-partition). Bir denklik bağıntısının sınıfları ya eşittir ya da ayrıktır ve her $v$, kendi sınıfı $v + W$ içindedir.
 :::
 
 ::: lean prop:quo-coset-equal

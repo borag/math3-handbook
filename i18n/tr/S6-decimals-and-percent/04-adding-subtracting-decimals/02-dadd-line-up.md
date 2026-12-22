@@ -26,7 +26,7 @@ Kâğıt üzerinde tabloyu çizmeyiz ama sütunlarını koruruz. @fig:dadd-line-
 2.35 + 1.4 işlemini sütunlara yazmanın iki yolu. (a) Son rakamlar alt alta ve toplam 2.49. Bu yanlış. (b) Noktalar alt alta, 1.4 sayısı 1.40 diye yazılmış ve toplam 3.75.
 :::
 
-(a) içinde 1.4 sayısının 4 onda biri 2.35 sayısının 5 yüzde birinin altında, 1 birliği de 3 onda birinin altında durur. Bunlar farklı büyüklükte parçalardır, bu yüzden 2.49 toplamı yanlıştır. (b) içinde her rakam aynı basamaktaki bir rakamın altında durur ve 3.75 toplamı doğrudur.
+\(a) içinde 1.4 sayısının 4 onda biri 2.35 sayısının 5 yüzde birinin altında, 1 birliği de 3 onda birinin altında durur. Bunlar farklı büyüklükte parçalardır, bu yüzden 2.49 toplamı yanlıştır. (b) içinde her rakam aynı basamaktaki bir rakamın altında durur ve 3.75 toplamı doğrudur.
 
 ::: proposition prop:dadd-line-up (Noktaları alt alta getirin)
 İki ondalık gösterimi alt alta toplamak ya da çıkarmak için sayıları noktalar alt alta gelecek biçimde yazın. O zaman her sütunda tek bir basamağın rakamları bulunur ve sütunları doğal sayılardaki gibi toplarız ya da çıkarırız. Sonucun noktası da öbür noktaların altına gelir.

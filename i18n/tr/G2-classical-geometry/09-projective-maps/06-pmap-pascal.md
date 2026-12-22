@@ -61,15 +61,15 @@ Bir elips üzerindeki altı nokta için Pascal teoremi. $ABCDEF$ altıgeni kendi
 Bir $[l]$ doğrusu, $C_S$ üzerindeki bir $[p]$ noktası için $l = Sp$ ise $C_S$'ye teğettir. $p = S^{-1}l$ olduğundan bu, $l^{\mathsf T} S^{-1} l = 0$ demektir. Yani $C_S$'nin teğet doğruları, dual düzlemin $C_{S^{-1}}$ koniğini oluşturur. Pascal teoreminin duali artık kendi başına bir teoremdir; @fig:pmap-brianchon içindeki resim onu gösterir.
 
 ::: theorem thm:pmap-brianchon (Brianchon teoremi)
-$a_1, \dots, a_6$, bir projektif koniğin altı farklı teğet doğrusu olsun ve $a_7 = a_1$ olmak üzere $V_i = a_i \cap a_{i+1}$ alınsın. O zaman $V_1V_4$, $V_2V_5$ ve $V_3V_6$ doğruları bir noktadan geçer.
+$a_1, \dots, a_6$, bir projektif koniğin altı farklı teğet doğrusu olsun ve $a_7 = a_1$ olmak üzere $V_i = a_i \cap a_{i+1}$ alınsın. O zaman $V_1V_4$, $V_2V_5$ ve $V_3V_6$ doğruları aynı noktadan geçer.
 :::
 
 ::: proof
-$a_1, \dots, a_6$ doğruları, dual düzlemin $C_{S^{-1}}$ koniğinin altı noktasıdır. Orada $a_1 a_2 \cdots a_6$ altıgenine @thm:pmap-pascal teoremini uygulayın. Bu altıgenin kenarları $V_i$ noktalarıdır. Karşılıklı kenarların kesişimleri $V_1V_4$, $V_2V_5$ ve $V_3V_6$ doğrularıdır ve bunlar dual düzlemin bir doğrusu üzerindedir. Yani bir noktadan geçerler.
+$a_1, \dots, a_6$ doğruları, dual düzlemin $C_{S^{-1}}$ koniğinin altı noktasıdır. Orada $a_1 a_2 \cdots a_6$ altıgenine @thm:pmap-pascal teoremini uygulayın. Bu altıgenin kenarları $V_i$ noktalarıdır. Karşılıklı kenarların kesişimleri $V_1V_4$, $V_2V_5$ ve $V_3V_6$ doğrularıdır ve bunlar dual düzlemin aynı doğrusu üzerindedir. Yani aynı noktadan geçerler.
 :::
 
 ::: figure fig:pmap-brianchon {fig=g2-pmap-brianchon width=0.6}
-Brianchon teoremi. Bir elipsin altı teğet doğrusu, köşeleri $V_1, \dots, V_6$ olan bir altıgen oluşturur. Üç köşegen $V_1V_4$, $V_2V_5$ ve $V_3V_6$ bir noktada kesişir.
+Brianchon teoremi. Bir elipsin altı teğet doğrusu, köşeleri $V_1, \dots, V_6$ olan bir altıgen oluşturur. Üç köşegen $V_1V_4$, $V_2V_5$ ve $V_3V_6$ aynı noktada kesişir.
 :::
 
 Brianchon teoremini 1806'da Pascal'ın şeklinin kutupsal dönüşümünü alarak buldu [@brianchon1806]. Bu, Pascal'dan 150 yıldan fazla sonraydı ve dualitenin ilk kullanımlarından biriydi.

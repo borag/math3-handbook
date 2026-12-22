@@ -43,7 +43,7 @@ Sonra, böyle en az bir sayı vardır. Alanı $a$ olan bir kare çizin. Kenarı 
 İspatın ikinci kısmı geometriden bir bilgi alır: her alan için bir kare vardır ve kenarının bir uzunluğu vardır. @fig:sqr-exists aynı bilgiyi $y = x^2$ grafiğiyle gösteriyor. $x$, 0'dan 8'e giderken eğri boşluksuz olarak 0'dan 64'e yükselir. Bu yüzden eğri, 40 yüksekliğindeki doğruyu bir noktada keser. İspatın ilk kısmı bu doğruyu yalnızca bir kez kestiğini söyler. Sonraki bir kitap “boşluksuz” bilgisini sayı doğrusunun özelliklerinden ispatlar.
 
 ::: figure fig:sqr-exists {fig=s12-sqr-exists width=0.6}
-$x \ge 0$ için $y = x^2$ eğrisi boşluksuz olarak yükselir. $y = 40$ doğrusunu bir noktada keser. Bu nokta, 6 ile 7 arasında bir sayı olan $\sqrt{40}$'ın üzerindedir.
+$x \ge 0$ için $y = x^2$ eğrisi boşluksuz olarak yükselir. $y = 40$ doğrusunu tek bir noktada keser. Bu nokta, 6 ile 7 arasında bir sayı olan $\sqrt{40}$'ın üzerindedir.
 :::
 
 İspat, $\sqrt{a}$ sayısının bir doğal sayı ya da bir kesir olduğunu söylemez. Çoğu zaman ikisi de değildir. Bölüm 8, $\sqrt{2}$ sayısının bir kesir olmadığını ispatlar (@thm:irr-root-two).

@@ -25,7 +25,7 @@ $E_\lambda$ bir sıfır uzayı olduğu için $\mathbb{R}^n$'nin bir alt uzayıd�
 ::: example ex:eig-eigenspaces-b ($B$ matrisinin özuzayları)
 Yukarıdaki $B$ matrisi için @prop:eig-charpoly-coefficients şunu verir: $\operatorname{tr} B = 6$, 2 boyutlu esas minörler $3, 3, 3$ olup toplamları 9'dur ve $\det B = 4$'tür. Böylece $p_B(\lambda) = \lambda^3 - 6\lambda^2 + 9\lambda - 4 = (\lambda - 1)^2(\lambda - 4)$ olur ve özdeğerler 1 ile 4'tür.
 
-$\lambda = 1$ için $B - I$ matrisinin üç satırı da $(1, 1, 1)$'dir. İndirgenmiş basamak biçiminde bir pivot ve $(1, 1, 1)$ satırı vardır, bu yüzden $y$ ve $z$ serbesttir. Temel çözümler $(-1, 1, 0)$ ve $(-1, 0, 1)$'dir ve
+$\lambda = 1$ için $B - I$ matrisinin üç satırı da $(1, 1, 1)$'dir. İndirgenmiş basamak biçiminde tek bir pivot ve $(1, 1, 1)$ satırı vardır, bu yüzden $y$ ve $z$ serbesttir. Temel çözümler $(-1, 1, 0)$ ve $(-1, 0, 1)$'dir ve
 $$ E_1 = \operatorname{span}\{(-1, 1, 0), (-1, 0, 1)\} , $$
 yani $x + y + z = 0$ düzlemi; boyutu 2'dir.
 

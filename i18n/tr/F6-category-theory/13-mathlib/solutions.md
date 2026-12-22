@@ -127,7 +127,7 @@ Bir eleman üzerinde: $\eta_{UG}$, $g$'yi $G$ kümesi üzerindeki serbest grubun
 :::
 
 ::: solution exr:ctml-yoneda
-`F = yoneda.obj X'` için teorem `(yoneda.obj X ⟶ yoneda.obj X') ≃ (X ⟶ X')` verir. Fonksiyon, `𝟙 X : unop (op X) ⟶ X` ile `η ↦ η.app (op X) (𝟙 X)`'tir. `X = 1` ve `X' = 2` ile `Fin 3` için sağ taraf `1 ⟶ 2`'nin bir elemanı vardır. Solda, bir doğal dönüşümün her `op W`'de bir bileşeni vardır; bu, `W ⟶ 1`'den `W ⟶ 2`'ye bir fonksiyondur. `W ≤ 1` için iki tipin de bir elemanı vardır, `W = 2` için birincisi boştur, bu yüzden tek bir dönüşüm vardır. İki tarafın da bir elemanı vardır.
+`F = yoneda.obj X'` için teorem `(yoneda.obj X ⟶ yoneda.obj X') ≃ (X ⟶ X')` verir. Fonksiyon, `𝟙 X : unop (op X) ⟶ X` ile `η ↦ η.app (op X) (𝟙 X)`'tir. `X = 1` ve `X' = 2` ile `Fin 3` için sağ taraf `1 ⟶ 2`'nin tek bir elemanı vardır. Solda, bir doğal dönüşümün her `op W`'de bir bileşeni vardır; bu, `W ⟶ 1`'den `W ⟶ 2`'ye bir fonksiyondur. `W ≤ 1` için iki tipin de tek bir elemanı vardır, `W = 2` için birincisi boştur, bu yüzden tek bir dönüşüm vardır. İki tarafın da tek bir elemanı vardır.
 :::
 
 ::: solution exr:ctml-design

@@ -40,7 +40,7 @@ Leo bir raptiyeyi masaya düşürüyor. Raptiye ya ucu yukarı bakacak biçimde 
 (a) Üç parçalı bir çark. Kırmızı (R) dairenin yarısıdır, mavi (B) ve yeşil (G) dörtte birer parçadır. Üç renk eş olasılıklı değildir. (b) Aynı çark, kırmızı yarısı iki çeyreğe bölünmüş hâliyle. Şimdi dairenin dört eşit parçası vardır ve dört parça eş olasılıklı çıktılardır.
 :::
 
-(a) içindeki çarkın üç rengi eş olasılıklı değildir: kırmızının olabilirliği mavininkinin iki katıdır. Ama kırmızı yarıyı (b) içindeki gibi iki çeyreğe bölebiliriz. O zaman dört çeyrek dört eş olasılıklı çıktıdır ve kırmızı bunlardan ikisini alır. Bu yöntem, parçaları dairenin basit kesirleri olan her çarkta işe yarar.
+\(a) içindeki çarkın üç rengi eş olasılıklı değildir: kırmızının olabilirliği mavininkinin iki katıdır. Ama kırmızı yarıyı (b) içindeki gibi iki çeyreğe bölebiliriz. O zaman dört çeyrek dört eş olasılıklı çıktıdır ve kırmızı bunlardan ikisini alır. Bu yöntem, parçaları dairenin basit kesirleri olan her çarkta işe yarar.
 
 ::: example ex:prb-spinner-cut (Bir çarkı eşit parçalara bölmek)
 Bir çarkın üç parçası var: sarı dairenin $\tfrac{1}{2}$'i, beyaz $\tfrac{1}{3}$'i ve siyah $\tfrac{1}{6}$'idir. Bu çark için eş olasılıklı çıktılar bulun.

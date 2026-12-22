@@ -66,6 +66,6 @@ $t_h \prec (a, b)$ ve $[a, b] \prec T_h$ olduğundan sınırlar @eq:rmk-formulas
 
 ::: check chk:rmk-theorem
 1. $C_c(\mathbb{R})$ üzerinde $\Lambda f = f(0)$ olsun. @eq:rmk-formulas eşitliğinden $\mu((-1, 1))$ ve $\mu((0, 1))$ değerlerini bulun.
-2. (2) iddiasında $f + g \le 1$ neden doğrudur?
+2. \(2) iddiasında $f + g \le 1$ neden doğrudur?
 3. $C_c(\mathbb{R})$ üzerinde $\Lambda f = \int f \, dx$, $f(x) = \max(0, 1 - |x|)$ ve (5) iddiasında $N = 2$ alın. $K_0$, $K_1$, $K_2$ kümelerini ve $\Lambda f$ için iki sınırı bulun.
 :::

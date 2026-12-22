@@ -21,7 +21,7 @@ Bir $U$ alt modülü için $U^\perp$ ortogonal tümleyeni bir alt modüldür ve 
 ::: lemma lem:ytab-submodule (Alt modül teoremi)
 $t$, şekli $\lambda$ olan bir Young tablosu olsun.
 
-1. $\mu$, $n$'nin bir bölüntüsü, $s$ de şekli $\mu$ olan bir Young tablosu olsun. $s$'nin bir satırındaki iki sayı $t$'nin bir sütununda birlikte bulunuyorsa $\kappa_t\{s\} = 0$ olur. $\mu = \lambda$ ise ve $s$'nin aynı satırındaki sayıların hiçbir ikisi $t$'nin aynı sütununda bulunmuyorsa $\kappa_t\{s\} = \pm e_t$ olur.
+1. $\mu$, $n$'nin bir bölüntüsü, $s$ de şekli $\mu$ olan bir Young tablosu olsun. $s$'nin bir satırındaki iki sayı $t$'nin aynı sütununda bulunuyorsa $\kappa_t\{s\} = 0$ olur. $\mu = \lambda$ ise ve $s$'nin aynı satırındaki sayıların hiçbir ikisi $t$'nin aynı sütununda bulunmuyorsa $\kappa_t\{s\} = \pm e_t$ olur.
 2. Her $u \in M^\lambda$ için $\kappa_t u$, $e_t$'nin bir katıdır.
 3. $M^\lambda$'nın her $U$ alt modülü ya $S^\lambda$'yı içerir ya da $(S^\lambda)^\perp$'in içindedir.
 :::

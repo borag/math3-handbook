@@ -147,7 +147,7 @@ $r$: $e$ yazılışı, $r$'nin, yarıçapı $e$ olan en küçük katlılık oldu
 | $(64, 4)$ | 1: 45, 2: 47, 3: 48, 5: 49, 38: 50 | 50.14 |
 | $(255, 32)$ | 1: 144, 2: 153, 3: 157, 4: 159, 5: 160, 6: 161, 7: 162, 10: 163, 14: 164, 27: 165, 322: 166 | 166.09 |
 
-Dört durumun hepsinde son yarıçap, sınırın altındaki en büyük tam sayıdır, dolayısıyla daha büyük bir $r$ gerekmez. $(16, 2)$ için 12 sayısının kendisine izin yoktur. 1 tohumuyla, 11 hata için listenin bir elemanı vardır; bu, gönderilen $3 + 6x$ polinomudur ve burada 3 ve 6, elemanların `gf` paketindeki numaralarıdır. Bunu `TestEleven` fonksiyonu yapar.
+Dört durumun hepsinde son yarıçap, sınırın altındaki en büyük tam sayıdır, dolayısıyla daha büyük bir $r$ gerekmez. $(16, 2)$ için 12 sayısının kendisine izin yoktur. 1 tohumuyla, 11 hata için listenin tek bir elemanı vardır; bu, gönderilen $3 + 6x$ polinomudur ve burada 3 ve 6, elemanların `gf` paketindeki numaralarıdır. Bunu `TestEleven` fonksiyonu yapar.
 :::
 
 ::: solution exr:ldec-paper

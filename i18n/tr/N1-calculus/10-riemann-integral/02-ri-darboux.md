@@ -14,7 +14,7 @@ $$ a = x_0 < x_1 < x_2 < \dots < x_n = b . $$
 $k = 1, \dots, n$ için $[x_{k-1}, x_k]$ aralıkları $P$'nin parçalarıdır ve $\Delta x_k = x_k - x_{k-1}$, $k$-inci parçanın genişliğidir.
 :::
 
-Genişlikler pozitiftir ve toplamları aralığın uzunluğuna eşittir: toplam teleskopik olduğu için $\Delta x_1 + \dots + \Delta x_n = b - a$ olur. Parçalar $[a, b]$ aralığını örter ve birbirine komşu iki parça bir uç noktayı paylaşır.
+Genişlikler pozitiftir ve toplamları aralığın uzunluğuna eşittir: toplam teleskopik olduğu için $\Delta x_1 + \dots + \Delta x_n = b - a$ olur. Parçalar $[a, b]$ aralığını örter ve birbirine komşu iki parça tek bir uç noktayı paylaşır.
 
 $f$ sınırlı olduğu için her parçada $\{f(x) : x_{k-1} \le x \le x_k\}$ değerler kümesi sınırlıdır. Tamlık özelliğiyle (@def:reals-supremum) bu kümenin bir infimumu ve bir supremumu vardır. Şöyle yazarız:
 $$ m_k = \inf \{ f(x) : x \in [x_{k-1}, x_k] \} , \qquad M_k = \sup \{ f(x) : x \in [x_{k-1}, x_k] \} . $$

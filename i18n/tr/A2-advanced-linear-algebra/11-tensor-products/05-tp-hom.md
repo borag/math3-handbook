@@ -70,7 +70,7 @@ Koordinatlarda daralma, tekrarlanan bir indis üzerinden toplamdır: $\operatorn
 Kutular ve iplerle tensörler. (a) $V^{*} \otimes W$ içinde bir tensör olarak $T : V \to W$ dönüşümü: girişte $V$ ipi, çıkışta $W$ ipi. (b) $ST$ bileşkesi: $T$'nin $W$ ipi $S$'ye girer, bu da $T$'nin $W$ yuvasını $S$'nin $W^{*}$ yuvasıyla daraltır. (c) $T \in \operatorname{End}(V)$ dönüşümünün izi: çıkış ipi giriş ipine bağlanır, serbest ip kalmaz ve sonuç bir sayıdır.
 :::
 
-(c) resmi, $S : W \to V$ ve $T : V \to W$ için $\operatorname{tr}(ST) = \operatorname{tr}(TS)$ eşitliğinin bir ispatını verir: ikisi de iki kutudan geçen kapalı halkadır ve yalnızca başlangıç noktaları farklıdır. @exr:tp-trace-cyclic alıştırması aynı ispatı sembollerle istiyor.
+\(c) resmi, $S : W \to V$ ve $T : V \to W$ için $\operatorname{tr}(ST) = \operatorname{tr}(TS)$ eşitliğinin bir ispatını verir: ikisi de iki kutudan geçen kapalı halkadır ve yalnızca başlangıç noktaları farklıdır. @exr:tp-trace-cyclic alıştırması aynı ispatı sembollerle istiyor.
 
 ::: check chk:tp-hom
 1. Standart tabanla $V = W = F^2$ için $\Phi(\varepsilon_1 \otimes e_2 + \varepsilon_2 \otimes e_2)$ hangi matristir?

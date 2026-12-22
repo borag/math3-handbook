@@ -78,7 +78,7 @@ yani $I_m = I_n$.
 $\mathbb{Z}$'de esas ideallerin bir zinciri durur, çünkü her kesin adım üreteci 1'den büyük bir sayıya böler. @fig:ufd-chain böyle bir zinciri gösteriyor.
 
 ::: figure fig:ufd-chain {fig=a4-ufd-chain width=0.9}
-$\mathbb{Z}$'nin $(360) \subset (120) \subset (40) \subset (20) \subset (10) \subset (5) \subset (1)$ esas ideal zinciri. Her adım üreteci sağda gösterilen bir asala böler. Her satır, idealin 360'a kadar olan pozitif elemanlarını işaretler, bu yüzden her satırda bir üsttekinden daha çok işaret vardır. Zincir altı adımdan sonra $(1) = \mathbb{Z}$ ile durur. Bu altı adım, $360 = 2^3 \cdot 3^2 \cdot 5$ sayısının asal çarpanlarının her birine karşılık gelir.
+$\mathbb{Z}$'nin $(360) \subset (120) \subset (40) \subset (20) \subset (10) \subset (5) \subset (1)$ esas ideal zinciri. Her adım üreteci sağda gösterilen tek bir asala böler. Her satır, idealin 360'a kadar olan pozitif elemanlarını işaretler, bu yüzden her satırda bir üsttekinden daha çok işaret vardır. Zincir altı adımdan sonra $(1) = \mathbb{Z}$ ile durur. Bu altı adım, $360 = 2^3 \cdot 3^2 \cdot 5$ sayısının asal çarpanlarının her birine karşılık gelir.
 :::
 
 ## Bir PID bir UFD'dir

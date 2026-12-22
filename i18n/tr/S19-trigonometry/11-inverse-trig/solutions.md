@@ -109,7 +109,7 @@ Eğim 1: $\frac{\pi}{4} = 45^\circ$. Eğim $-1$: $\pi - \frac{\pi}{4} = \frac{3\
 :::
 
 ::: hint exr:atr-three-squares-again
-(a) için önce $\arctan\frac12$ ile $\arctan\frac13$ değerlerini toplayın. (b) için $\arctan 2 = \frac{\pi}{2} - \arctan\frac12$ yazın.
+\(a) için önce $\arctan\frac12$ ile $\arctan\frac13$ değerlerini toplayın. (b) için $\arctan 2 = \frac{\pi}{2} - \arctan\frac12$ yazın.
 :::
 
 ::: solution exr:atr-three-squares-again
@@ -161,7 +161,7 @@ $a = \arctan x$ ve $b = \arctan y$ olsun. İkisi de $\left(0, \frac{\pi}{2}\righ
 :::
 
 ::: hint exr:atr-telescoping
-(a) için @thm:atr-arctan-sum teoremini $x = \frac1n$ ve $y = -\frac{1}{n + 1}$ ile kullanın. (b) için her terimi bir fark olarak yazın.
+\(a) için @thm:atr-arctan-sum teoremini $x = \frac1n$ ve $y = -\frac{1}{n + 1}$ ile kullanın. (b) için her terimi bir fark olarak yazın.
 :::
 
 ::: solution exr:atr-telescoping

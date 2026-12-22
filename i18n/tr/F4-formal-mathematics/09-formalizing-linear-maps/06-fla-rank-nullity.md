@@ -98,7 +98,7 @@ Adımları A1 ile karşılaştırarak okuyalım.
 A2, Bölüm 2 bir uzayın bir alt uzaya göre $V/U$ bölüm uzayını kurar ve onun hakkında iki olguyu ispatlar. Birincisi @thm:quo-dimension ile verilen $\dim V/U + \dim U = \dim V$ boyut formülüdür. İkincisi @thm:quo-first-isomorphism ile verilen birinci izomorfizma teoremidir: $V/\ker T$, $T$'nin görüntüsüne izomorftur. Bu iki olguyla rank-sıfırlık teoremi kısa bir hesaptır ve @fig:fla-quotient-proof içindeki resim onun fikrini gösterir.
 
 ::: figure fig:fla-quotient-proof {fig=f4-fla-quotient-proof width=1.0}
-Bölüm uzayıyla ispat. Solda: $\mathbf{v} + \ker T$ yan kümelerine, yani çekirdeğe paralel düzlemlere bölünmüş $V$. Ortada: her yan küme için bir nokta içeren $V \mathbin{/} \ker T$ bölüm uzayı. Sağda: $T$'nin görüntüsü. Bölüm dönüşümü her düzlemi bir noktaya götürür ve `LinearMap.quotKerEquivRange T`, bölüm uzayının noktalarını birebir olarak görüntü üzerine götürür.
+Bölüm uzayıyla ispat. Solda: $\mathbf{v} + \ker T$ yan kümelerine, yani çekirdeğe paralel düzlemlere bölünmüş $V$. Ortada: her yan küme için bir nokta içeren $V \mathbin{/} \ker T$ bölüm uzayı. Sağda: $T$'nin görüntüsü. Bölüm dönüşümü her düzlemi tek bir noktaya götürür ve `LinearMap.quotKerEquivRange T`, bölüm uzayının noktalarını birebir olarak görüntü üzerine götürür.
 :::
 
 ```lean

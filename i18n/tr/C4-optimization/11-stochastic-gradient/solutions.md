@@ -25,7 +25,7 @@ $RG/\sqrt{K} = 10/\sqrt{K}$ sınırı, $\alpha = R/(G\sqrt{K}) = 10^{-4}$ adım�
 :::
 
 ::: answer chk:sgd-minibatch
-İadeli seçimde varyans $\sigma^2/b = 1$'dir. İadesiz seçimde $1 \cdot \frac{5 - 2}{5 - 1} = 0.75$'tir ve $b = 5$ için $0$'dır, çünkü yığın toplamın tamamıdır. $b = n = 1000$ için bir adım vardır, dolayısıyla $q = (1 - 0.1)^2 = 0.81$ olur. Gürültü kısmı $\frac{0.1 \sigma^2}{1000 \cdot 1.9} \cdot 0.19 = 10^{-5} \sigma^2$'dir, bu yüzden hata gradyan inişinin bir adımının hatasıdır: @fig:sgd-minibatch içinde $0.81 \cdot 9.2187 = 7.467$.
+İadeli seçimde varyans $\sigma^2/b = 1$'dir. İadesiz seçimde $1 \cdot \frac{5 - 2}{5 - 1} = 0.75$'tir ve $b = 5$ için $0$'dır, çünkü yığın toplamın tamamıdır. $b = n = 1000$ için tek bir adım vardır, dolayısıyla $q = (1 - 0.1)^2 = 0.81$ olur. Gürültü kısmı $\frac{0.1 \sigma^2}{1000 \cdot 1.9} \cdot 0.19 = 10^{-5} \sigma^2$'dir, bu yüzden hata gradyan inişinin bir adımının hatasıdır: @fig:sgd-minibatch içinde $0.81 \cdot 9.2187 = 7.467$.
 :::
 
 ::: answer chk:sgd-svrg

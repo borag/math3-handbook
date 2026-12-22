@@ -15,7 +15,7 @@ Kim'in sınıfının meyve çetele tablosu: elma 7, muz 5, portakal 3, üzüm 6.
 Şimdi sayıları görmek kolay. Elma satırında 7 çizgi var: beşlik bir grup ve 2 çizgi daha. Yedi çocuk elma istiyor ve bu en çok istenen meyve.
 
 ::: proposition prop:pic-tally-total (Satırların toplamı bütün cevapları verir)
-Bir çetele tablosunda her cevap, bir satıra bir çizgi çizer. Bu yüzden bütün satırların sayılarını toplarsanız cevapların sayısını bulursunuz.
+Bir çetele tablosunda her cevap, yalnız bir satıra bir çizgi çizer. Bu yüzden bütün satırların sayılarını toplarsanız cevapların sayısını bulursunuz.
 :::
 
 ::: proof (Neden işe yarar)

@@ -11,7 +11,7 @@ Bir cetvel bir doğru üzerine sayılar koyar ve iki işaret arasındaki uzaklı
 ::: definition def:prf-axiom-ruler (Aksiyom 2: cetvel)
 (a) Herhangi iki $A$ ve $B$ noktasına, $A$'dan $B$'ye uzaklık olan bir $AB \ge 0$ sayısı karşılık gelir. Bu sayı için $AB = BA$ olur ve $AB = 0$ yalnızca $A = B$ iken olur.
 
-(b) Her doğrunun noktaları gerçek sayılarla eşlenebilir: her nokta bir sayıyla, her sayı bir noktayla eşleşir. Eşleme şöyledir: doğrunun, sayıları $p$ ve $q$ olan herhangi iki $P$ ve $Q$ noktası için şu eşitlik sağlanır:
+(b) Her doğrunun noktaları gerçek sayılarla eşlenebilir: her nokta tek bir sayıyla, her sayı tek bir noktayla eşleşir. Eşleme şöyledir: doğrunun, sayıları $p$ ve $q$ olan herhangi iki $P$ ve $Q$ noktası için şu eşitlik sağlanır:
 $$ PQ = |p - q|. $$
 
 (c) Bir doğrunun farklı iki $A$ ve $B$ noktası için eşleme öyle seçilebilir ki $A$ noktasının sayısı 0, $B$ noktasının sayısı pozitif olur.

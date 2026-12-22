@@ -24,7 +24,7 @@ Kedi dönüşümünün, $n = 1, \ldots, 20$ için $N_n = |\det(I - A^n)|$ sayıl
 
 ## Zeta fonksiyonu {#sec:lef-link-zeta link=N10}
 
-Artin ve Mazur bir dönüşümün sayılarını bir fonksiyonda topladı [@artin1965]; bu, @def:symb-zeta tanımındaki $\zeta_f(t) = \exp \big( \sum_{n \ge 1} N_n t^n / n \big)$ zeta fonksiyonudur. Kedi dönüşümü için $\sum_n \lambda^n t^n / n = - \log(1 - \lambda t)$'dir, dolayısıyla
+Artin ve Mazur bir dönüşümün sayılarını tek bir fonksiyonda topladı [@artin1965]; bu, @def:symb-zeta tanımındaki $\zeta_f(t) = \exp \big( \sum_{n \ge 1} N_n t^n / n \big)$ zeta fonksiyonudur. Kedi dönüşümü için $\sum_n \lambda^n t^n / n = - \log(1 - \lambda t)$'dir, dolayısıyla
 $$ \zeta_{f_A}(t) = \frac{(1 - t)^2}{(1 - \lambda t)(1 - \lambda^{-1} t)} = \frac{(1 - t)^2}{1 - 3 t + t^2} . $$
 Bu, @thm:symb-zeta teoremindeki sonlu tipte bir alt kaydırmanın zeta fonksiyonu gibi, rasyonel bir fonksiyondur.
 

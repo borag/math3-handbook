@@ -37,7 +37,7 @@ $x = \frac{\sqrt[n]{a}}{\sqrt[n]{b}}$ olsun. O zaman $\left(\frac{u}{v}\right)^n
 Bunlar, S15'teki @prop:surd-product ve @prop:surd-quotient önermelerinin her derece için geçerli hâlidir. Onları orada olduğu gibi, kökün içinden tam bir kuvveti dışarı almak için kullanırız.
 
 ::: example ex:rtx-simplify
-(a) $\sqrt[3]{54}$, (b) $\sqrt[4]{48}$, (c) $\sqrt[3]{-250}$ ve (d) $\sqrt[3]{16} + \sqrt[3]{54}$ ifadelerini sadeleştirin.
+\(a) $\sqrt[3]{54}$, (b) $\sqrt[4]{48}$, (c) $\sqrt[3]{-250}$ ve (d) $\sqrt[3]{16} + \sqrt[3]{54}$ ifadelerini sadeleştirin.
 
 (a) $54 = 27 \cdot 2$ olduğundan $\sqrt[3]{54} = \sqrt[3]{27} \cdot \sqrt[3]{2} = 3\sqrt[3]{2}$ olur.
 

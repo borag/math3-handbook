@@ -108,7 +108,7 @@ Hepsi birlikte, yüksek olasılıkla, $k_-$'den az köşeli bileşenlerin dış�
 @fig:gnp-giant, @thm:gnp-giant teoremini örneklerle karşılaştırıyor.
 
 ::: figure fig:gnp-giant {fig=d4-gnp-giant width=1}
-$n = 1000$ ve $n = 10\,000$ için, $G(n, c/n)$'nin en büyük bileşenindeki köşelerin oranı, $c$'ye göre; her $c$'de 2026 tohumlu bir örnekten. $\beta(c)$ eğrisi mürekkep rengindedir. Oran, $c = 1$'in altında 0'a yakındır; üstünde ise örnekler $\beta(c)$'yi izler, büyük $n$ için daha yakından.
+$n = 1000$ ve $n = 10\,000$ için, $G(n, c/n)$'nin en büyük bileşenindeki köşelerin oranı, $c$'ye göre; her $c$'de 2026 tohumlu tek bir örnekten. $\beta(c)$ eğrisi mürekkep rengindedir. Oran, $c = 1$'in altında 0'a yakındır; üstünde ise örnekler $\beta(c)$'yi izler, büyük $n$ için daha yakından.
 :::
 
 Adım 3'ün başka bir ispatı serpme yöntemini kullanır: $G(n, p)$'yi, $G(n, p_1)$ ile ondan bağımsız ve $p_2$'si küçük bir $G(n, p_2)$'nin birleşimi olarak alın. $G(n, p_2)$'nin az sayıdaki ek ayrıtı, $G(n, p_1)$'in herhangi iki büyük bileşenini birleştirir. @exr:gnp-sprinkling bunu ayrıntısıyla yapar.

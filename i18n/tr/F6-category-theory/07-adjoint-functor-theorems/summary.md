@@ -12,7 +12,7 @@ reviewed_by: ""
 - Genel eşlenik funktör teoremi: tam bir kategoriden çıkan bir funktörün bir sol eşleniği, ancak ve ancak funktör limitleri koruyorsa ve çözüm kümesi koşulunu sağlıyorsa vardır (@thm:aft-general). Kısmi sıralı kümeler için bu, @alg:aft-poset içindeki formüldür.
 - Üretilen nesnelerin büyüklüğü için bir sınır, çözüm kümelerini verir. Bu, serbest grupları, değişmelileştirmeleri ve serbest modülleri verir (@prop:aft-free-group, @prop:aft-abelianization). Yoğun bir $D$ kümesi olan bir Hausdorff uzayı üzerindeki $2^{2^{|D|}}$ sınırı da Stone-Čech kompaktlaştırmasını verir (@prop:aft-stone-cech).
 - Koayırıcı kümesi olan, tam ve iyi kuvvetli bir kategorinin başlangıç nesnesi vardır (@lem:aft-special-initial). Özel eşlenik funktör teoremi bundan çıkar: böyle bir kategoriden çıkan bir funktörün bir sol eşleniği, ancak ve ancak funktör limitleri koruyorsa vardır (@thm:aft-special). $[0, 1]$ aralığı kompakt Hausdorff uzaylarının bir koayırıcısıdır, grupların ise koayırıcı kümesi yoktur (@prop:aft-grp-no-coseparator).
-- Tam bir kategori üzerinde $\mathsf{Set}$'e giden bir funktör, ancak ve ancak limitleri koruyorsa ve bir noktada çözüm kümesi varsa temsil edilebilirdir (@thm:aft-representable).
+- Tam bir kategori üzerinde $\mathsf{Set}$'e giden bir funktör, ancak ve ancak limitleri koruyorsa ve tek bir noktada çözüm kümesi varsa temsil edilebilirdir (@thm:aft-representable).
 
 ## Semboller
 

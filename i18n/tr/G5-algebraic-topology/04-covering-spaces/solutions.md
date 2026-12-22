@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:covr-classification
 1. Bu uzayın her yol bileşeni ya doğru parçasıdır ya da eğridir ve ikisi de büzülebilirdir. Bir ilmek tek bir yol bileşeni içindedir, bu yüzden her ilmek sıfıra homotoptur ve uzay yarı yerel basit bağlantılıdır. Doğru parçasının noktalarında yerel yol bağlantılı değildir.
-2. $\mathbb{Z}/6$ grubu değişmelidir ve $1$, $2$, $3$ ve $6$ mertebelerinin her birinden bir alt grubu vardır. Demek ki sırasıyla $6$, $3$, $2$ ve $1$ yapraklı dört örtü uzayı vardır: $S^3$, $L(2, 1) = \mathbb{R}P^3$, $L(3, 1)$ ve $L(6, 1)$'in kendisi.
+2. $\mathbb{Z}/6$ grubu değişmelidir ve $1$, $2$, $3$ ve $6$ mertebelerinin her birinden tek bir alt grubu vardır. Demek ki sırasıyla $6$, $3$, $2$ ve $1$ yapraklı dört örtü uzayı vardır: $S^3$, $L(2, 1) = \mathbb{R}P^3$, $L(3, 1)$ ve $L(6, 1)$'in kendisi.
 3. Şekilde $6 \mathbb{Z}$, $0$ ile $2 \mathbb{Z}$ arasında durur. Örtü uzayı $z \mapsto z^6$ ile çemberdir ve $2 \mathbb{Z}$'nin örtü uzayına dönüşümü $z \mapsto z^3$'tür, çünkü $(z^3)^2 = z^6$ olur.
 :::
 
@@ -88,7 +88,7 @@ $S_3$'ün geçişli bir alt grubu $A_3$ ya da $S_3$'tür. $c = (1\ 2\ 3)$ olsun.
 :::
 
 ::: solution exr:covr-lens-higher
-$k \cdot z = z$ ve $z_j \ne 0$ ise $\zeta^{k r_j} = 1$ olur, bu yüzden $m$, $k r_j$'yi, dolayısıyla $k$'yi böler. Demek ki etki serbesttir ve @lem:covr-finite-free gereğince bir örtü uzayı etkisidir. $n \ge 2$ için $S^{2 n - 1}$ küresi basit bağlantılıdır (@prop:fgrp-sphere), bu yüzden @thm:covr-orbit, $\mathbb{Z}/m$ grubunu verir. Mertebesi $m$ olan devirli bir grubun, $m$'nin her $d$ böleni için bir alt grubu vardır ve grup değişmelidir. @thm:covr-classification gereğince, izomorfizma farkıyla, $m$'nin her pozitif böleni için bir yol bağlantılı örtü uzayı vardır.
+$k \cdot z = z$ ve $z_j \ne 0$ ise $\zeta^{k r_j} = 1$ olur, bu yüzden $m$, $k r_j$'yi, dolayısıyla $k$'yi böler. Demek ki etki serbesttir ve @lem:covr-finite-free gereğince bir örtü uzayı etkisidir. $n \ge 2$ için $S^{2 n - 1}$ küresi basit bağlantılıdır (@prop:fgrp-sphere), bu yüzden @thm:covr-orbit, $\mathbb{Z}/m$ grubunu verir. Mertebesi $m$ olan devirli bir grubun, $m$'nin her $d$ böleni için tek bir alt grubu vardır ve grup değişmelidir. @thm:covr-classification gereğince, izomorfizma farkıyla, $m$'nin her pozitif böleni için tek bir yol bağlantılı örtü uzayı vardır.
 :::
 
 ::: solution exr:covr-torus-klein

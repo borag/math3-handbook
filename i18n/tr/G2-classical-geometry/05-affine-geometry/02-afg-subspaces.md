@@ -72,7 +72,7 @@ Böylece $\dim(S \vee T) = \dim D$ olur. Bu değer, $Q - P \in W + U$ ise $\dim 
 :::
 
 ::: corollary cor:afg-lines-planes (Doğrular ve düzlemler)
-1. Bir afin düzlemdeki iki doğru eşittir, paraleldir ya da bir noktada kesişir.
+1. Bir afin düzlemdeki iki doğru eşittir, paraleldir ya da tek bir noktada kesişir.
 2. Boyutu $3$ olan bir afin uzaydaki iki düzlem eşittir, paraleldir ya da bir doğruda kesişir.
 3. Boyutu $3$ olan bir afin uzayda, kesişmeyen ve paralel olmayan iki doğru bütün uzayı gerer.
 :::

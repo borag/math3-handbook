@@ -12,9 +12,9 @@ reviewed_by: ""
 4. $(x, y, z)$ vektörünün uzunluğu, Pisagor bağıntısı iki kez uygulanarak bulunur: $\sqrt{x^2 + y^2 + z^2}$.
 5. İç çarpımın üç terimi vardır: $u_1 v_1 + u_2 v_2 + u_3 v_3$. Açı formülü ve diklik testi düzlemdekilerle aynıdır.
 6. Uzayda bir doğru $\mathbf{r} = \mathbf{a} + t\mathbf{d}$ biçimindedir ve üç parametrik denklemi vardır.
-7. Uzayda iki doğru ya bir noktada kesişir, ya paraleldir ya da aykırıdır, yani paralel değildir ve ortak noktaları yoktur.
+7. Uzayda iki doğru ya tek bir noktada kesişir, ya paraleldir ya da aykırıdır, yani paralel değildir ve ortak noktaları yoktur.
 8. $A$ noktasından geçen ve normal vektörü $\mathbf{n}$ olan düzlem $\mathbf{n} \cdot (\mathbf{r} - \mathbf{a}) = 0$ ya da $n_1 x + n_2 y + n_3 z = c$ ile verilir. Uzayda birinci dereceden bir denklem bir düzlemi anlatır.
-9. $\mathbf{n} \cdot \mathbf{d} \ne 0$ ise bir doğru düzlemi bir noktada keser. Aksi hâlde doğru ya düzlemin içindedir ya da düzlemi hiç kesmez.
+9. $\mathbf{n} \cdot \mathbf{d} \ne 0$ ise bir doğru düzlemi tek bir noktada keser. Aksi hâlde doğru ya düzlemin içindedir ya da düzlemi hiç kesmez.
 10. $P$ noktasının $\mathbf{n} \cdot \mathbf{r} = c$ düzlemine uzaklığı $|\mathbf{n} \cdot \mathbf{p} - c| / \lVert \mathbf{n} \rVert$ olur.
 
 ## Semboller

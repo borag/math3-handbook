@@ -32,7 +32,7 @@ Uzunluğu 3 olan yönlü döngü, uzunluğu tek sayı olan döngülerin dışar�
 
 ## Yarı çekirdekler
 
-Çekirdek, dışındaki her köşenin $K$'ye bir adımda ulaşmasını ister. İki adıma izin verirsek her yönlü çizgede böyle bir küme vardır. V. Chvátal ve L. Lovász bunu bir sayfalık bir makalede ispatladı [@chvatal1974].
+Çekirdek, dışındaki her köşenin $K$'ye tek bir adımda ulaşmasını ister. İki adıma izin verirsek her yönlü çizgede böyle bir küme vardır. V. Chvátal ve L. Lovász bunu bir sayfalık bir makalede ispatladı [@chvatal1974].
 
 ::: definition def:dig-semi-kernel (Yarı çekirdek)
 Bir $D$ yönlü çizgesinde, dışındaki her köşenin $S$'ye uzunluğu en çok 2 olan bir yönlü yolla ulaştığı bağımsız bir $S$ kümesine **yarı çekirdek** (semi-kernel) denir.

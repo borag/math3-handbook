@@ -59,7 +59,7 @@ Denklemi çözmeden, denklemin iki pozitif kökü mü, iki negatif kökü mü, i
 
 (a) $x^2 - 9x + 13 = 0$ (b) $2x^2 + 7x + 4 = 0$ (c) $5x^2 - 2x - 9 = 0$ (d) $x^2 + 2x + 5 = 0$
 
-(c) için hangi kök 0'dan daha uzaktır?
+\(c) için hangi kök 0'dan daha uzaktır?
 :::
 
 ::: exercise exr:vieta-rectangle {level=2}

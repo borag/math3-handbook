@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:nfo-domain-sum {level=1}
-(a) $\sqrt{x - 1} + \ln (5 - x)$, (b) $\frac{1}{x} \cdot \sqrt{x + 4}$, (c) $e^x \ln x$ fonksiyonlarının her birinin tanım kümesini bulun.
+\(a) $\sqrt{x - 1} + \ln (5 - x)$, (b) $\frac{1}{x} \cdot \sqrt{x + 4}$, (c) $e^x \ln x$ fonksiyonlarının her birinin tanım kümesini bulun.
 :::
 
 ::: exercise exr:nfo-parity {level=1}
@@ -47,7 +47,7 @@ $\frac{x^2 - 3x + 2}{x^2 - 1}$ fonksiyonunun boşluklarını ve düşey asimptot
 :::
 
 ::: exercise exr:nfo-domain-hard {level=2}
-(a) $\frac{\sqrt{4 - x^2}}{\ln (x + 1)}$, (b) $\ln (e^x - 2)$, (c) $\sqrt{x - \lfloor x \rfloor}$ fonksiyonlarının her birinin tanım kümesini bulun.
+\(a) $\frac{\sqrt{4 - x^2}}{\ln (x + 1)}$, (b) $\ln (e^x - 2)$, (c) $\sqrt{x - \lfloor x \rfloor}$ fonksiyonlarının her birinin tanım kümesini bulun.
 :::
 
 ::: exercise exr:nfo-riders {level=2}

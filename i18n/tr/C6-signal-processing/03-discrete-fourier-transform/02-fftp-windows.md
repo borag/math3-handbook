@@ -43,7 +43,7 @@ $$ \lvert X[k] \rvert = \lvert A \rvert\, \frac{\lvert \sin \pi p \rvert}{\lvert
 
 Tek sayı olan $N = 2m + 1$ için @eq:fftp-kernel içindeki oran, N8'in $m$. mertebeden [[dirichlet-kernel|Dirichlet çekirdeği]]dir. Bir kutunun üzerinde duran bir ton yalnız bir eleman verir; iki kutunun arasındaki bir ton ise her kutuda bir değer verir. Bu etkiye **spektral sızıntı** (spectral leakage) denir. @eq:fftp-leak gereğince sızan değerler yalnızca $\frac{1}{\lvert k - p \rvert}$ gibi azalır. 440 Hz'lik kaydımızda 100. kutu, 340 Hz'den daha uzakta olduğu hâlde, hâlâ $0.0066$ genliğini gösterir.
 
-(a) maddesi gereğince yayılma, pencerenin tonun frekansına taşınmış $\hat w$ dönüşümüdür. Demek ki dönüşümü daha iyi olan bir pencere daha az sızdırır. $\lvert \hat w \rvert$'nin ortadaki tümseği onun [ana lob]{.idx}u, daha küçük tümsekler [yan lob]{.idx}larıdır. Kosinüs pencereleri için yeni toplamlar gerekmez.
+\(a) maddesi gereğince yayılma, pencerenin tonun frekansına taşınmış $\hat w$ dönüşümüdür. Demek ki dönüşümü daha iyi olan bir pencere daha az sızdırır. $\lvert \hat w \rvert$'nin ortadaki tümseği onun [ana lob]{.idx}u, daha küçük tümsekler [yan lob]{.idx}larıdır. Kosinüs pencereleri için yeni toplamlar gerekmez.
 
 ::: proposition prop:fftp-cosine-windows (Kosinüs pencereleri)
 $2J < N$ olmak üzere, $0 \le n < N$ için $w[n] = a_0 - a_1 \cos \frac{2\pi n}{N} + a_2 \cos \frac{4\pi n}{N} - \dots + (-1)^J a_J \cos \frac{2\pi J n}{N}$ olsun.

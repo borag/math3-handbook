@@ -51,7 +51,7 @@ Bir öteleme $(2, 3)$ noktasını $(7, 4)$ noktasına götürüyor. Ne kadar sa�
 :::
 
 ::: exercise exr:pog-halfway {level=2}
-(a) $(1, 6)$ ile $(7, 6)$ arasındaki ve (b) $(3, 0)$ ile $(3, 5)$ arasındaki orta noktayı bulun.
+\(a) $(1, 6)$ ile $(7, 6)$ arasındaki ve (b) $(3, 0)$ ile $(3, 5)$ arasındaki orta noktayı bulun.
 :::
 
 ::: exercise exr:pog-same-height {level=2}

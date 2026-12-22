@@ -25,7 +25,7 @@ Birbirinden farklı iki $[p]$ ve $[q]$ noktası 2 boyutlu bir alt uzay gerer. Bu
 $z \neq 0$ olan bir $[x : y : z]$ noktası $[x/z : y/z : 1]$ noktasına eşittir. Bu yüzden $(x, y) \mapsto [x : y : 1]$ dönüşümü, $K^2$ kümesinden $z \neq 0$ olan noktalara, yani afin haritaya giden birebir örten bir dönüşümdür; afin haritayı $K^2$ ile özdeşleriz. Diğer noktalar $Z = 0$ doğrusunu, yani sonsuzdaki doğruyu oluşturur. Bu doğrunun $[x : y : 0]$ noktaları sonsuzdaki noktalardır (@fig:cubc-chart).
 
 ::: figure fig:cubc-chart {fig=t4-cubc-chart width=0.8}
-$\mathbb{R}^3$ uzayının $y = 0$ düzlemiyle kesiti. Orijinden geçen her doğru projektif düzlemin bir noktasıdır. Yatay olmayan bir doğru $z = 1$ haritasını bir noktada keser; örneğin $[1 : 0 : 2] = (1/2, 0)$ ve $[-3 : 0 : 2] = (-3/2, 0)$. Yatay $z = 0$ doğrusu haritayı hiçbir yerde kesmez: o, sonsuzdaki $[1 : 0 : 0]$ noktasıdır. Birim çember her doğruyu zıt iki noktada keser.
+$\mathbb{R}^3$ uzayının $y = 0$ düzlemiyle kesiti. Orijinden geçen her doğru projektif düzlemin bir noktasıdır. Yatay olmayan bir doğru $z = 1$ haritasını tek bir noktada keser; örneğin $[1 : 0 : 2] = (1/2, 0)$ ve $[-3 : 0 : 2] = (-3/2, 0)$. Yatay $z = 0$ doğrusu haritayı hiçbir yerde kesmez: o, sonsuzdaki $[1 : 0 : 0]$ noktasıdır. Birim çember her doğruyu zıt iki noktada keser.
 :::
 
 $ax + by + c = 0$ afin doğrusu $aX + bY + cZ = 0$ olur ve sonsuzda tek bir $[b : -a : 0]$ noktası vardır. Bu nokta yalnızca doğrunun yönüne bağlıdır, bu yüzden paralel doğrular sonsuzda kesişir. Bütün düşey doğrular $[0 : 1 : 0]$ noktasından geçer.

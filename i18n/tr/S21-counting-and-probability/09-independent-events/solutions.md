@@ -118,7 +118,7 @@ $p = 0.6$ ve $q = 0.4$ olsun. 3 oyunda: $p^3 = 0.216$. 4 oyunda: A ilk üç oyun
 :::
 
 ::: hint exr:idp-mutual-n
-(a) için, içinde $A_1^{c}$ bulunan bir olay grubu alın ve gruptaki diğerlerinin kesişimine $B$ deyin. Sonra $P(A_1^{c} \cap B) = P(B) - P(A_1 \cap B)$ eşitliğini kullanın. (b) için (a)'yı her seferinde bir olaya uygulayın.
+\(a) için, içinde $A_1^{c}$ bulunan bir olay grubu alın ve gruptaki diğerlerinin kesişimine $B$ deyin. Sonra $P(A_1^{c} \cap B) = P(B) - P(A_1 \cap B)$ eşitliğini kullanın. (b) için (a)'yı her seferinde bir olaya uygulayın.
 :::
 
 ::: solution exr:idp-mutual-n

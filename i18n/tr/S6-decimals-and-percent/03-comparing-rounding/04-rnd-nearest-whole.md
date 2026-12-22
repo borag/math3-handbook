@@ -42,6 +42,6 @@ Kim, 2.47 sayısını en yakın doğal sayıya yuvarlıyor. Önce 2.5'e yuvarlı
 
 ::: check chk:rnd-whole
 1. En yakın doğal sayıya yuvarlayın: 5.6, 5.06, 19.5 ve 0.38.
-2. Bir ondalık basamaklı hangi sayılar 8'e yuvarlanır?
+2. Yalnız bir ondalık basamağı olan hangi sayılar 8'e yuvarlanır?
 3. Lan, 9 yukarı yuvarlandığı için $3.49 \approx 4$ olduğunu söylüyor. Haklı mı? Açıklayın.
 :::

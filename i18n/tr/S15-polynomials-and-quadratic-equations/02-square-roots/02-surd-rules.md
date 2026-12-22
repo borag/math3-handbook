@@ -82,7 +82,7 @@ $x = \frac{\sqrt{a}}{\sqrt{b}}$ olsun. $b > 0$ olduğu için $\sqrt{b} > 0$ olur
 (d) $\sqrt{0.0002} = \sqrt{\dfrac{2}{10\,000}} = \dfrac{\sqrt{2}}{100} \approx 0.0141$.
 :::
 
-(d) şıkkı kuralın bir kullanımını gösterir: 10'un üssü çift olan bir kuvveti, kökten üssü yarıya inmiş bir 10 kuvveti olarak çıkar. Aynı biçimde $\sqrt{2\,000\,000} = \sqrt{2 \cdot 10^6} = 10^3\sqrt{2} \approx 1414$ olur.
+\(d) şıkkı kuralın bir kullanımını gösterir: 10'un üssü çift olan bir kuvveti, kökten üssü yarıya inmiş bir 10 kuvveti olarak çıkar. Aynı biçimde $\sqrt{2\,000\,000} = \sqrt{2 \cdot 10^6} = 10^3\sqrt{2} \approx 1414$ olur.
 
 ## Kuvvetlerin kökleri
 

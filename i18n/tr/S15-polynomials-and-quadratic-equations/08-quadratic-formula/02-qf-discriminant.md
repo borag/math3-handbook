@@ -47,7 +47,7 @@ Her denklemin kaç kökü var? Çözmeyin.
 (d) $3x^2 + 5x - 7 = 0$: $D = 25 + 84 = 109 > 0$. İki kök.
 :::
 
-(d) şıkkında $\sqrt{109}$'u hesaplamadık. İşaretlere bir bakış yeter: $a$ ile $c$ ters işaretliyse $-4ac$ pozitiftir, dolayısıyla $D = b^2 - 4ac > 0$ olur. $a$ ile $c$'nin ters işaretli olduğu her denklemin iki kökü vardır. @fig:qf-three-cases üç durumu grafiklerle gösteriyor.
+\(d) şıkkında $\sqrt{109}$'u hesaplamadık. İşaretlere bir bakış yeter: $a$ ile $c$ ters işaretliyse $-4ac$ pozitiftir, dolayısıyla $D = b^2 - 4ac > 0$ olur. $a$ ile $c$'nin ters işaretli olduğu her denklemin iki kökü vardır. @fig:qf-three-cases üç durumu grafiklerle gösteriyor.
 
 ::: figure fig:qf-three-cases {fig=s15-qf-three-cases width=1}
 $a = 1$ ve $b = -4$ olan üç grafik. (a) $D = 4 > 0$ olan $y = x^2 - 4x + 3$, $x$ eksenini 1 ve 3'te iki kez keser. (b) $D = 0$ olan $y = x^2 - 4x + 4$, eksene 2'de bir kez değer. (c) $D = -4 < 0$ olan $y = x^2 - 4x + 5$, eksenin üstünde kalır.

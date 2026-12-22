@@ -65,7 +65,7 @@ Grafikleri çizin ve her fonksiyonun tanım kümesini ve görüntü kümesini ya
 
 (a) $y = \arcsin\frac{x}{2}$ (b) $y = \arccos x - \frac{\pi}{2}$ (c) $y = 2\arctan x$
 
-(b) şıkkında grafiği arksinüsün grafiğiyle karşılaştırın. Sonucu @thm:atr-complement ile açıklayın.
+\(b) şıkkında grafiği arksinüsün grafiğiyle karşılaştırın. Sonucu @thm:atr-complement ile açıklayın.
 :::
 
 ::: exercise exr:atr-solve {level=2}

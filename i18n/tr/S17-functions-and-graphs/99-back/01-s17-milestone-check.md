@@ -12,7 +12,7 @@ Bu kontrol, kitabın son testidir. 15 sorusu vardır ve her bölümden en az bir
 
 1. $f(x) = \frac{\sqrt{x - 1}}{x - 3}$ fonksiyonunun en geniş tanım kümesini bulun. $g(x) = x^2 - 4x + 1$ fonksiyonunun görüntü kümesini bulun.
 2. $y = x^2$ grafiği 3 birim sağa öteleniyor, düşey olarak 2 çarpanıyla uzatılıyor, sonra 1 birim aşağı öteleniyor. Yeni grafiğin denklemini yazın. Hangi hareketler $y = \sqrt x$ grafiğini $y = -\sqrt{x + 2} + 1$ grafiğine dönüştürür?
-3. Her fonksiyon çift fonksiyon mu, tek fonksiyon mu, yoksa hiçbiri mi? (a) $x^4 - 3x^2$ (b) $\frac{x}{x^2 + 1}$ (c) $(x + 1)^2$. (c) fonksiyonunu bir çift fonksiyon ile bir tek fonksiyonun toplamı olarak yazın.
+3. Her fonksiyon çift fonksiyon mu, tek fonksiyon mu, yoksa hiçbiri mi? (a) $x^4 - 3x^2$ (b) $\frac{x}{x^2 + 1}$ (c) $(x + 1)^2$. (c) fonksiyonunu bir çift fonksiyon ile tek fonksiyonun toplamı olarak yazın.
 4. $|2x - 3| = x + 3$ denklemini çözün. $y = |x - 1| + |x + 2|$ grafiğinin kabaca çizimini yapın ve en küçük değerini bulun.
 5. $f(x) = x^2 + 1$ ve $g(x) = \sqrt{x - 1}$ olsun. $f(g(x))$ ve $g(f(x))$ ifadelerini tanım kümeleriyle birlikte bulun. $f$ ve $g$ birbirinin ters fonksiyonu mudur?
 6. $f(x) = \frac{2x + 1}{x - 3}$ fonksiyonunun birebir olduğunu gösterin ve tersini bulun. $f$ ve tersinin tanım kümesini ve görüntü kümesini verin.

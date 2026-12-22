@@ -13,7 +13,7 @@ Farklı iki doğru en fazla bir noktada kesişir. Bir doğru ile bir parabol, K�
 ::: theorem thm:sys-line-parabola (Bir doğru ve bir parabol)
 $a \ne 0$ olsun. $y = mx + n$ doğrusu ile $y = ax^2 + bx + c$ parabolünün ortak nokta sayısı,
 $$ ax^2 + (b - m)x + (c - n) = 0 $$
-denkleminin kök sayısı kadardır. Bu denklemin diskriminantı $D = (b - m)^2 - 4a(c - n)$ olsun. $D > 0$ ise iki ortak nokta vardır. $D = 0$ ise bir ortak nokta vardır. $D < 0$ ise ortak nokta yoktur.
+denkleminin kök sayısı kadardır. Bu denklemin diskriminantı $D = (b - m)^2 - 4a(c - n)$ olsun. $D > 0$ ise iki ortak nokta vardır. $D = 0$ ise tek bir ortak nokta vardır. $D < 0$ ise ortak nokta yoktur.
 :::
 
 ::: proof
@@ -36,12 +36,12 @@ $y = 2x - 5$ için birleşik denklem $x^2 - 6x + 10 = 0$ olur. Burada $D = 36 - 
 $y = x^2 - 4x + 5$ parabolü ve eğimi 2 olan üç paralel doğru. $y = 2x - 3$ doğrusu parabolü $(2, 1)$ ve $(4, 5)$ noktalarında keser. $y = 2x - 4$ doğrusu parabole $(3, 2)$ noktasında değer. $y = 2x - 5$ doğrusu parabolün altından geçer.
 :::
 
-Eğimi 2 olan bütün doğruları aynı anda inceleyebiliriz. $y = 2x + n$ doğrusu için birleşik denklem $x^2 - 6x + (5 - n) = 0$ olur. İndirgenmiş diskriminantı $D' = 9 - (5 - n) = n + 4$'tür. Buna göre doğru, parabolle $n > -4$ iken iki noktada, $n = -4$ iken bir noktada kesişir, $n < -4$ iken hiç kesişmez. Doğruyu yukarı öteledikçe ortak nokta sayısı 0'dan 1'e, 1'den 2'ye çıkar.
+Eğimi 2 olan bütün doğruları aynı anda inceleyebiliriz. $y = 2x + n$ doğrusu için birleşik denklem $x^2 - 6x + (5 - n) = 0$ olur. İndirgenmiş diskriminantı $D' = 9 - (5 - n) = n + 4$'tür. Buna göre doğru, parabolle $n > -4$ iken iki noktada, $n = -4$ iken tek bir noktada kesişir, $n < -4$ iken hiç kesişmez. Doğruyu yukarı öteledikçe ortak nokta sayısı 0'dan 1'e, 1'den 2'ye çıkar.
 
 ::: example ex:sys-lines-origin
 Orijinden geçen hangi doğrular $y = x^2 + 1$ parabolüyle kesişir?
 
-Orijinden geçen ve düşey olmayan bir doğrunun denklemi $y = kx$'tir. Birleşik denklem $x^2 - kx + 1 = 0$ olur ve $D = k^2 - 4$'tür. Bu yüzden $y = kx$ doğrusu, $k^2 > 4$ iken, yani $k > 2$ ya da $k < -2$ iken parabolle iki noktada kesişir. $k = 2$ ya da $k = -2$ iken bir noktada kesişir. $-2 < k < 2$ için ortak nokta yoktur. $x = 0$ düşey doğrusu parabolle $(0, 1)$ noktasında kesişir (@fig:sys-lines-origin).
+Orijinden geçen ve düşey olmayan bir doğrunun denklemi $y = kx$'tir. Birleşik denklem $x^2 - kx + 1 = 0$ olur ve $D = k^2 - 4$'tür. Bu yüzden $y = kx$ doğrusu, $k^2 > 4$ iken, yani $k > 2$ ya da $k < -2$ iken parabolle iki noktada kesişir. $k = 2$ ya da $k = -2$ iken tek bir noktada kesişir. $-2 < k < 2$ için ortak nokta yoktur. $x = 0$ düşey doğrusu parabolle $(0, 1)$ noktasında kesişir (@fig:sys-lines-origin).
 :::
 
 ::: figure fig:sys-lines-origin {fig=s15-sys-lines-origin width=0.8}
@@ -67,6 +67,6 @@ Bir öğrenci, $y = 2x - 5$ doğrusunun $y = x^2 - 4x + 5$ parabolüyle kesişip
 ::: check chk:sys-how-many
 1. $y = x^2 - 3x + 4$ parabolü ile şu doğruların kaç ortak noktası vardır: (a) $y = x$ (b) $y = 2x - 2$ (c) $y = -x + 2$?
 2. $n$ hangi sayılar olduğunda $y = n$ doğrusu $y = x^2 - 6x + 11$ parabolüyle iki noktada kesişir?
-3. $y = -2x$ doğrusu ile $y = x^2 + 1$ parabolünün bir ortak noktası olduğunu gösterin ve bu noktayı bulun.
+3. $y = -2x$ doğrusu ile $y = x^2 + 1$ parabolünün tek bir ortak noktası olduğunu gösterin ve bu noktayı bulun.
 4. Bir doğru ile bir parabolün tam olarak üç ortak noktası olabilir mi? Açıklayın.
 :::

@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:jll-subspace
 1. $v$ yerine $cv$ konduğunda @eq:jll-embedding koşulunun bütün tarafları $c^2$ ile çarpılır. Dolayısıyla eşitsizlik, $v / \lVert v \rVert$ için geçerliyse $v \ne 0$ için de geçerlidir; $v = 0$ için de geçerlidir.
-2. İki nokta birbirinden 2 uzaklığındadır. $\rho \le 2$ için bir $\rho$-ağı iki noktayı da içermelidir, $\rho > 2$ için ise bir nokta yeter. $1 + 2/\rho$ sınırı ancak ve ancak $\rho \le 2$ ise en az 2'dir.
+2. İki nokta birbirinden 2 uzaklığındadır. $\rho \le 2$ için bir $\rho$-ağı iki noktayı da içermelidir, $\rho > 2$ için ise tek bir nokta yeter. $1 + 2/\rho$ sınırı ancak ve ancak $\rho \le 2$ ise en az 2'dir.
 3. $GU$'nun $i$ numaralı satırı $g_i^{\mathsf T} U$'dur; burada $g_i$, $G$'nin $i$ numaralı satırıdır. Onun $j$ numaralı elemanı $g_i^{\mathsf T} u_j$'dir ve @thm:normal-affine gereğince varyansı $\lVert u_j \rVert^2 = 1$ olan bir normal değişkendir. Aynı satırın iki elemanının kovaryansı $u_j^{\mathsf T} u_l = 0$'dır ve elemanları korelasyonsuz olan, birlikte normal dağılımlı bir vektörün elemanları bağımsızdır. Farklı satırlar bağımsızdır.
 :::
 

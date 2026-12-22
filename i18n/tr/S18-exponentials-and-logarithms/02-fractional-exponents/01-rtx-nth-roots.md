@@ -68,7 +68,7 @@ $y = x^4$ grafiği ile $y = 2$, $y = 0$ ve $y = -1$ doğruları. Bu doğrular gr
 :::
 
 ::: example ex:rtx-nth-equations
-(a) $x^4 = 81$, (b) $x^5 + 32 = 0$, (c) $x^6 = -64$ ve (d) $3x^4 = 48$ denklemlerini çözün.
+\(a) $x^4 = 81$, (b) $x^5 + 32 = 0$, (c) $x^6 = -64$ ve (d) $3x^4 = 48$ denklemlerini çözün.
 
 (a) 4 çifttir ve $81 > 0$ olur, bu yüzden $x = 3$ ya da $x = -3$.
 

@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:coh-circle-maps
-1. $S^2$ küresi basit bağlantılıdır, dolayısıyla @prop:coh-h1-hom gereğince $H^1(S^2) \cong \operatorname{Hom}(\pi_1(S^2), \mathbb{Z}) = 0$'dır. @thm:coh-circle-maps gereğince $[S^2, S^1]$ kümesinin bir elemanı vardır.
+1. $S^2$ küresi basit bağlantılıdır, dolayısıyla @prop:coh-h1-hom gereğince $H^1(S^2) \cong \operatorname{Hom}(\pi_1(S^2), \mathbb{Z}) = 0$'dır. @thm:coh-circle-maps gereğince $[S^2, S^1]$ kümesinin tek bir elemanı vardır.
 2. Dönüşüm @eq:coh-torus-map ile verilen $f_{3, -1}$'dir. $a$ boyunca dolanımı $3$, $b$ boyunca dolanımı $-1$'dir, dolayısıyla $\Theta[f]$, $a$ üzerinde $3$, $b$ üzerinde $-1$ değerini alan sınıftır.
 3. $H^1(S^1 \vee S^1) \cong \mathbb{Z}^2$'dir, dolayısıyla her tam sayı ikilisi için bir tane olmak üzere sayılabilir sonsuzlukta sınıf vardır. Bir sınıf, dönüşümün iki çember üzerindeki dereceleriyle verilir.
 :::

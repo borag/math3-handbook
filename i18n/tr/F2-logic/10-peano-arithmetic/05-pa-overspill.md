@@ -38,7 +38,7 @@ Başlangıç dilimi olarak standart kısım. $0, 1, 2, \dots$ sayıları solda s
 
 ## Taşmayla eleman bulmak
 
-Taşma, sonlu olguların bir ailesini standart olmayan bir elemana dönüştürür. Sonlu olgular çoğunlukla doğru $\Sigma_1$ cümleleridir ve @prop:pa-delta-zero-absolute gereğince $\mathsf{PA}$'nın her modelinde sağlanır.
+Taşma, sonlu olguların bir ailesini standart olmayan tek bir elemana dönüştürür. Sonlu olgular çoğunlukla doğru $\Sigma_1$ cümleleridir ve @prop:pa-delta-zero-absolute gereğince $\mathsf{PA}$'nın her modelinde sağlanır.
 
 ::: proposition prop:pa-divisible-element (Bütün standart sayılara bölünen bir eleman)
 $\mathfrak{M}$, $\mathsf{PA}$'nın standart olmayan bir modeli olsun. Her $n \geq 1$ için $\bar{n}^{\mathfrak{M}}$ sayısının böldüğü, standart olmayan bir $d \in M$ vardır.

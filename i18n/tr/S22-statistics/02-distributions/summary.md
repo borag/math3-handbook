@@ -15,7 +15,7 @@ reviewed_by: ""
 7. Her $i$ için $y_i = a + b x_i$ ise $\bar{y} = a + b \bar{x}$ olur.
 8. Ağırlıklı bir ortalamada her değer ağırlığıyla çarpılır. İki grubun birlikte ortalaması, grup ortalamalarının grupların büyüklükleriyle ağırlıklandırılmış ortalamasıdır.
 9. Ortanca, $\sum |x_i - c|$ uzaklık toplamını en küçük yapar.
-10. Bir değerdeki $d$ kadar bir değişiklik, ortalamayı $\frac{d}{n}$ kadar değiştirir. Ortanca dirençlidir, ortalama değildir. Uzun bir kuyruk ortalamayı kendine doğru çeker, ama bu kuralın istisnaları vardır.
+10. Tek bir değerdeki $d$ kadar bir değişiklik, ortalamayı $\frac{d}{n}$ kadar değiştirir. Ortanca dirençlidir, ortalama değildir. Uzun bir kuyruk ortalamayı kendine doğru çeker, ama bu kuralın istisnaları vardır.
 11. Çarpık bir listenin tipik değeri için ortancayı, toplamlarla ilgili sorular için ortalamayı verin.
 
 ## Semboller

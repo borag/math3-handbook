@@ -25,10 +25,10 @@ $\Pi^*$ içinde P1 aksiyomu, $\Pi$'nin birbirinden farklı iki doğrusunun tek b
 Buna **projektif dualite** (projective duality) denir. Bir teoremin ispatı, dual teoremini de hiçbir ek çaba olmadan ispatlar.
 
 ::: example ex:rpp-dual-statements (Dual önermeler)
-1. P3'ün duali şudur: hiçbir üçü bir noktadan geçmeyen dört doğru vardır.
+1. P3'ün duali şudur: hiçbir üçü aynı noktadan geçmeyen dört doğru vardır.
 2. @thm:rpp-counts teoreminde madde 1, her doğrunun $n + 1$ noktası olduğu önermesinin dualidir. Madde 3, madde 2'nin dualidir.
 3. Tam dörtgen, hiçbir üçü doğrusal olmayan dört nokta ve bunları ikişer ikişer birleştiren altı doğrudur. Duali tam dörtkenardır: hiçbir üçü noktadaş olmayan dört doğru ve bunların ikişer ikişer kesiştiği altı nokta.
-4. “$P$, $Q$, $R$ noktaları bir doğru üzerinde yer alır” önermesinin duali “$p$, $q$, $r$ doğruları bir noktadan geçer” önermesidir.
+4. “$P$, $Q$, $R$ noktaları aynı doğru üzerinde yer alır” önermesinin duali “$p$, $q$, $r$ doğruları aynı noktadan geçer” önermesidir.
 :::
 
 ## $\mathbf{P}^2(F)$'nin duali

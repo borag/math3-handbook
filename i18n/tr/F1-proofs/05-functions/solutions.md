@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:fun-which-functions
 1. Hayır. $x = 0$ için değer $-1 \notin \mathbb{N}$.
-2. Evet. Her tam sayının bir mutlak değeri vardır ve bu değer $\mathbb{N}$ içindedir.
+2. Evet. Her tam sayının tek bir mutlak değeri vardır ve bu değer $\mathbb{N}$ içindedir.
 3. Hayır. Kural $x = 2$ ve $x = -2$ için değer vermez.
 4. Hayır. Kardeşi olmayan bir kişi değer almaz, iki kardeşi olan kişi ise iki değer alır.
 5. Evet. $\{1, 2, 3\}$ kümesinin boş olmayan her alt kümesinin tek bir en küçük elemanı vardır.

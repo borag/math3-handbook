@@ -44,7 +44,7 @@ burada toplam artık bütün $\Lambda$ üzerinden alınır ve @prop:ell-lattice-
 ## Periyodiklik
 
 ::: theorem thm:ell-wp-elliptic (℘ eliptiktir)
-$\wp$ bir çift fonksiyondur ve $\Lambda$ için mertebesi $2$ olan eliptik bir fonksiyondur. Türevi $\wp'$ bir tek fonksiyondur ve $\Lambda$ için mertebesi $3$ olan eliptik bir fonksiyondur.
+$\wp$ bir çift fonksiyondur ve $\Lambda$ için mertebesi $2$ olan eliptik bir fonksiyondur. Türevi $\wp'$ tek fonksiyondur ve $\Lambda$ için mertebesi $3$ olan eliptik bir fonksiyondur.
 :::
 
 ::: proof
@@ -52,7 +52,7 @@ $\omega \mapsto -\omega$ dönüşümü $\Lambda \setminus \{ 0 \}$ kümesinin bi
 
 $\omega \mapsto \omega - \omega_1$ dönüşümü $\Lambda$ kümesinin birebir örten bir dönüşümüdür, bu yüzden @eq:ell-wp-prime eşitliğinden $\wp'(z + \omega_1) = \wp'(z)$ olur. Aynı biçimde $\wp'(z + \omega_2) = \wp'(z)$ olur, yani $\wp'$ eliptiktir.
 
-Sonra $\wp(z + \omega_1) - \wp(z)$ farkının türevi, bağlantılı olan $\mathbb{C} \setminus \Lambda$ kümesinde $0$'dır, dolayısıyla fark bir $c$ sabitidir. Kafes noktası olmayan $z = -\omega_1/2$ noktasında, $\wp$ çift olduğu için $c = \wp(\omega_1/2) - \wp(-\omega_1/2) = 0$ bulunur. Aynı akıl yürütme $\omega_2$ için de geçerlidir. Her temel paralelkenarda $\wp$ fonksiyonunun bir çift katlı kutbu, $\wp'$ fonksiyonunun bir üç katlı kutbu vardır, dolayısıyla mertebeleri $2$ ve $3$'tür.
+Sonra $\wp(z + \omega_1) - \wp(z)$ farkının türevi, bağlantılı olan $\mathbb{C} \setminus \Lambda$ kümesinde $0$'dır, dolayısıyla fark bir $c$ sabitidir. Kafes noktası olmayan $z = -\omega_1/2$ noktasında, $\wp$ çift olduğu için $c = \wp(\omega_1/2) - \wp(-\omega_1/2) = 0$ bulunur. Aynı akıl yürütme $\omega_2$ için de geçerlidir. Her temel paralelkenarda $\wp$ fonksiyonunun yalnız bir çift katlı kutbu, $\wp'$ fonksiyonunun yalnız bir üç katlı kutbu vardır, dolayısıyla mertebeleri $2$ ve $3$'tür.
 :::
 
 ::: lean thm:ell-wp-elliptic

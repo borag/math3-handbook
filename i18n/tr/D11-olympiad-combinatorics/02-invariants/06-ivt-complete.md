@@ -28,7 +28,7 @@ Soldan sağa tarayın. Sırayla $k = 1, 2, \dots, n - 2$ için, $k$ lambası yan
 Sayım için tarama daha fazlasını gösterir. Hepsinin sönük olduğu durumdan ulaşılan durum, yalnızca $n - 2$ hamleden hangilerinin tek sayıda kez yapıldığına bağlıdır, çünkü hamlelerin sırası önemli değildir. Farklı seçimler farklı durumlar verir, çünkü bir durumdan başlayan tarama seçimi geri bulur: $k$ lambası $k$. adımda ancak ve ancak $k$. hamle seçilmişse yanıktır. Dolayısıyla ulaşılabilir $2^{n-2}$ durum vardır.
 :::
 
-Değişmez 4 değer alır, bu yüzden $2^n$ durumu her biri $2^{n-2}$ durumdan oluşan 4 sınıfa böler ve her sınıf bir bileşendir.
+Değişmez 4 değer alır, bu yüzden $2^n$ durumu her biri $2^{n-2}$ durumdan oluşan 4 sınıfa böler ve her sınıf tek bir bileşendir.
 
 ## 8 bulmacası
 

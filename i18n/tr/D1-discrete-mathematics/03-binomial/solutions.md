@@ -68,12 +68,12 @@ reviewed_by: ""
 
 ::: solution exr:bin-vandermonde-two-ways
 1. @prop:bin-expansion ile $(1+x)^m (1+x)^n = \bigl(\sum_i \binom{m}{i} x^i\bigr)\bigl(\sum_l \binom{n}{l} x^l\bigr)$. Bu çarpımda $x^k$'nin katsayısı, $i + l = k$ olan $(i, l)$ ikililerini toplar, yani $\sum_j \binom{m}{j}\binom{n}{k-j}$ olur. $(1 + x)^{m+n}$ ifadesinde $x^k$'nin katsayısı $\binom{m+n}{k}$'dir. Eşit iki polinomun katsayıları eşittir.
-2. İki taraf da $(0, 0)$ noktasından $(k, m + n - k)$ noktasına giden kafes yollarını sayar. Böyle her yol, $m$ adım sonra $x + y = m$ doğrusunu bir $(j, m - j)$ noktasında keser. Oraya $\binom{m}{j}$ yolla varır, sonra $k - j$ tanesi E olan $n$ adım daha atar, bunu $\binom{n}{k-j}$ yolla yapar. Yolların toplam sayısı $\binom{m+n}{k}$'dir.
+2. İki taraf da $(0, 0)$ noktasından $(k, m + n - k)$ noktasına giden kafes yollarını sayar. Böyle her yol, $m$ adım sonra $x + y = m$ doğrusunu tek bir $(j, m - j)$ noktasında keser. Oraya $\binom{m}{j}$ yolla varır, sonra $k - j$ tanesi E olan $n$ adım daha atar, bunu $\binom{n}{k-j}$ yolla yapar. Yolların toplam sayısı $\binom{m+n}{k}$'dir.
 3. Simetriden $\binom{n}{j} = \binom{n}{n-j}$, bu yüzden toplam $\sum_j \binom{m}{j}\binom{n}{n-j} = \binom{m+n}{n} = \binom{m+n}{m}$ olur; bu da @thm:vandermonde ile $k = n$ için elde edilir.
 :::
 
 ::: solution exr:bin-sum-squares
-1. $(0, 0)$ noktasından $(n, n)$ noktasına giden her yol, $n$ adım sonra $x + y = n$ doğrusunu bir $(j, n - j)$ noktasında keser. $(0, 0)$ noktasından $(j, n - j)$ noktasına $\binom{n}{j}$ yol, oradan $(n, n)$ noktasına $\binom{n}{n - j} = \binom{n}{j}$ yol vardır. Yani $\binom{2n}{n} = \sum_j \binom{n}{j}^2$.
+1. $(0, 0)$ noktasından $(n, n)$ noktasına giden her yol, $n$ adım sonra $x + y = n$ doğrusunu tek bir $(j, n - j)$ noktasında keser. $(0, 0)$ noktasından $(j, n - j)$ noktasına $\binom{n}{j}$ yol, oradan $(n, n)$ noktasına $\binom{n}{n - j} = \binom{n}{j}$ yol vardır. Yani $\binom{2n}{n} = \sum_j \binom{n}{j}^2$.
 2. $S = \sum_j j \binom{n}{j}^2$ olsun. $j$ yerine $n - j$ yazın: simetriden $S = \sum_j (n - j)\binom{n}{j}^2$. İki biçimi toplayın: $2S = n \sum_j \binom{n}{j}^2 = n \binom{2n}{n}$.
 :::
 

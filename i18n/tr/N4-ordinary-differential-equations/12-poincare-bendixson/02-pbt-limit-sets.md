@@ -54,7 +54,7 @@ Kompaktlık önemlidir. @exr:pbt-connected alıştırmasında $|x| < 1$ şeridin
 Üç $\omega$-limit kümesi (vurgu renginde). (a) Kararlı bir odak: bir nokta. (b) @ex:pbt-polar içindeki limit çevrim. (c) $\varepsilon = 0.1$ için @eq:pbt-saddle-cycle sisteminde $(\pi/2, 1.2)$ noktasından başlayan çözüm karenin sınırına doğru dışa dolanır; sınır dört eyerden ve dört yörüngeden oluşan bir çevrimdir.
 :::
 
-(c) panelindeki sistem şudur:
+\(c) panelindeki sistem şudur:
 $$ \mathbf{x}' = J \nabla H - \varepsilon H \nabla H , \qquad H(x, y) = \sin x \sin y , \qquad J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} , $$ {#eq:pbt-saddle-cycle}
 Burada $\varepsilon > 0$'dır. İlk kısmı $H$'yi sabit tutan bir Hamilton sistemidir. İkinci kısmı $H > 0$ olan yerlerde $H$'yi aşağı iter:
 $$ \frac{d}{dt} H(\mathbf{x}) = \nabla H \cdot J \nabla H - \varepsilon H \lVert \nabla H \rVert^2 = -\varepsilon H \lVert \nabla H \rVert^2 , $$

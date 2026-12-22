@@ -56,7 +56,7 @@ $n = 4$ için: $1 \cdot 4 + 2 \cdot 6 + 3 \cdot 4 + 4 \cdot 1 = 32 = 4 \cdot 2^3
 
 Artık bölümün başındaki soruyu cevaplayabiliriz. $x = 10$ ile @cor:bnt-special gereğince şu eşitlik vardır:
 $$ 11^n = (1 + 10)^n = \binom{n}{0} + \binom{n}{1} 10 + \binom{n}{2} 10^2 + \dots + \binom{n}{n} 10^n. $$
-Yani $11^n$ sayısı, soldan okunan “rakamları” $\binom{n}{n}, \dots, \binom{n}{1}, \binom{n}{0}$ olan sayıdır. $n \le 4$ için bütün katsayılar 10'dan küçüktür, bu yüzden gerçek rakamlardır ve $11^4 = 14641$ olur. 5. satırda 10 sayıları bir basamağa sığmaz ve eldeyi aktarmamız gerekir:
+Yani $11^n$ sayısı, soldan okunan “rakamları” $\binom{n}{n}, \dots, \binom{n}{1}, \binom{n}{0}$ olan sayıdır. $n \le 4$ için bütün katsayılar 10'dan küçüktür, bu yüzden gerçek rakamlardır ve $11^4 = 14641$ olur. 5. satırda 10 sayıları tek bir basamağa sığmaz ve eldeyi aktarmamız gerekir:
 $$ 11^5 = 1 \cdot 10^5 + 5 \cdot 10^4 + 10 \cdot 10^3 + 10 \cdot 10^2 + 5 \cdot 10 + 1 = 161\,051. $$
 Örüntü bozulmaz. Eldeler onu gizler.
 

@@ -57,7 +57,7 @@ $a > 0$ için üç durum: (a) $D > 0$, iki $x$-kesişimi; (b) $D = 0$, tepe nokt
 $a < 0$ için üç durum: (a) $D > 0$, iki $x$-kesişimi; (b) $D = 0$, tepe noktası $x$ ekseni üzerinde; (c) $D < 0$, parabolün tamamı $x$ ekseninin altında.
 :::
 
-(c) resimleri, polinomun değerleri hakkında bir şey söyler. $a > 0$ ve $D < 0$ ise grafik $x$ ekseninin üstündedir, yani değerlerin hepsi pozitiftir. Bunu ispatlayalım.
+\(c) resimleri, polinomun değerleri hakkında bir şey söyler. $a > 0$ ve $D < 0$ ise grafik $x$ ekseninin üstündedir, yani değerlerin hepsi pozitiftir. Bunu ispatlayalım.
 
 ::: proposition prop:par-sign (Kökü olmayan polinom)
 $a \ne 0$ ve $D = b^2 - 4ac < 0$ olsun. O zaman her $x$ için $ax^2 + bx + c$ sayısı $a$ ile aynı işaretlidir.

@@ -11,7 +11,7 @@ Aşağıdaki çizgelerin her biri için $\nu$ değerini, eksikliği ve bir engel
 
 1. $K_{1,4}$ yıldızı.
 2. 7 köşeli $P_7$ yolu.
-3. Bir ayrıtla birleştirilmiş iki üçgen.
+3. Tek bir ayrıtla birleştirilmiş iki üçgen.
 4. @fig:gmat-opening içindeki çizge.
 5. $K_{2,5}$ tam iki parçalı çizgesi.
 :::

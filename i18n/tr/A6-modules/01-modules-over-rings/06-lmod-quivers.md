@@ -59,7 +59,7 @@ $Q$ içinde bir yol, $t(a_j) = s(a_{j+1})$ koşulunu sağlayan $a_1, \dots, a_m$
 ::: example ex:lmod-path-algebras (Üç yol cebiri)
 1. $A_2$ için yollar $e_1$, $e_2$ ve $a$'dır. Çarpımlar $e_i^2 = e_i$, $e_1e_2 = e_2e_1 = 0$, $ae_1 = e_2a = a$ olur ve diğer bütün çarpımlar $0$'dır. $e_1 \mapsto E_{11}$, $e_2 \mapsto E_{22}$ ve $a \mapsto E_{21}$ dönüşümü, $kA_2$ ile, $T_2(k)$ halkasının bir kopyası olan $2 \times 2$ alt üçgen matrisler halkası arasında bir izomorfizma verir.
 2. Döngü sadağı için yollar $e, x, x^2, \dots$ olur ve $kQ = k[x]$'tir.
-3. Bir köşesi ve $x$, $y$ adlı iki döngüsü olan sadak için yollar $x$ ve $y$ harfleriyle yazılan kelimelerdir ve $kQ$, $k\langle x, y\rangle$ serbest cebiridir. Modülleri, birbiriyle değişmeli olmak zorunda olmayan iki matrisi olan vektör uzaylarıdır. @sec:lmod-concrete içindeki $k[x, y]$-modülleri, bu cebirin $xy - yx$ ile üretilen iki yanlı ideale göre bölüm halkası üzerindeki modüllerdir.
+3. Tek bir köşesi ve $x$, $y$ adlı iki döngüsü olan sadak için yollar $x$ ve $y$ harfleriyle yazılan kelimelerdir ve $kQ$, $k\langle x, y\rangle$ serbest cebiridir. Modülleri, birbiriyle değişmeli olmak zorunda olmayan iki matrisi olan vektör uzaylarıdır. @sec:lmod-concrete içindeki $k[x, y]$-modülleri, bu cebirin $xy - yx$ ile üretilen iki yanlı ideale göre bölüm halkası üzerindeki modüllerdir.
 :::
 
 ::: proposition prop:lmod-quiver-modules (Temsiller modüllerdir)

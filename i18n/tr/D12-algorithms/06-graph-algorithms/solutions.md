@@ -139,7 +139,7 @@ Her iki yöntemde de düşük numara, alt ağacın ağaç ayrıtları ve bir ayr
 :::
 
 ::: solution exr:gra-sharir-paper
-Bir program döngüsü, akış çizgesinin bir döngüsüdür. Blokları birbirine ulaşır, bu yüzden bir güçlü bileşende bulunurlar. 1 (giriş), 2 (dış test), 3 (iç test), 4 (iç gövde), 5 (dış gövdenin sonu) ve 6 (çıkış) bloklarını $12, 23, 34, 43, 35, 52, 26$ atlamalarıyla alın. Bileşenler $\{1\}$, $\{2, 3, 4, 5\}$ ve $\{6\}$'dır, bu yüzden iki döngü de tek bir bileşende yer alır. Dış teste geri giden $52$ atlamasını kaldırın ve bileşenleri yeniden bulun. O zaman $\{3, 4\}$ bir bileşendir ve iç döngüdür. @alg:gra-kosaraju gibi, Sharir'in algoritması da ikincisi ters çizge üzerinde olmak üzere iki derinlik öncelikli arama yapar.
+Bir program döngüsü, akış çizgesinin bir döngüsüdür. Blokları birbirine ulaşır, bu yüzden aynı güçlü bileşende bulunurlar. 1 (giriş), 2 (dış test), 3 (iç test), 4 (iç gövde), 5 (dış gövdenin sonu) ve 6 (çıkış) bloklarını $12, 23, 34, 43, 35, 52, 26$ atlamalarıyla alın. Bileşenler $\{1\}$, $\{2, 3, 4, 5\}$ ve $\{6\}$'dır, bu yüzden iki döngü de aynı bileşende yer alır. Dış teste geri giden $52$ atlamasını kaldırın ve bileşenleri yeniden bulun. O zaman $\{3, 4\}$ bir bileşendir ve iç döngüdür. @alg:gra-kosaraju gibi, Sharir'in algoritması da ikincisi ters çizge üzerinde olmak üzere iki derinlik öncelikli arama yapar.
 :::
 
 ::: solution exr:gra-bellman-routing

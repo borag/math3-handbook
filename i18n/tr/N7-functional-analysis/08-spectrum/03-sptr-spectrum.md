@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Kısım 8.1, $T$'nin özdeğeri olmadığı hâlde, $z - T$'nin sınırlı bir tersi olmayan $z$ sayıları buldu. Bu kısım böyle sayıların hepsini bir kümede toplar ve kümenin kompakt olduğunu gösterir. Bu kısımda $X \ne \{0\}$ karmaşık bir Banach uzayıdır ve $T \in B(X)$'tir.
+Kısım 8.1, $T$'nin özdeğeri olmadığı hâlde, $z - T$'nin sınırlı bir tersi olmayan $z$ sayıları buldu. Bu kısım böyle sayıların hepsini tek bir kümede toplar ve kümenin kompakt olduğunu gösterir. Bu kısımda $X \ne \{0\}$ karmaşık bir Banach uzayıdır ve $T \in B(X)$'tir.
 
 ## Rezolvent ve spektrum
 

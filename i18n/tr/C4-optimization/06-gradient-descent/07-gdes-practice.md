@@ -47,7 +47,7 @@ burada $c$ makul büyüklükte bir sabittir. $Ax = b$ için geriye doğru kararl
 
 Her adımda tek bir koordinatı değiştiren yönteme **koordinat inişi** (coordinate descent) denir: bu yöntem bir $i$ indisi seçer ve $x$'i $e_i$ boyunca hareket ettirir [@wright2015]. $A$ simetrik pozitif tanımlı olmak üzere $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ kuadratik fonksiyonu için $e_i$ boyunca minimum açıkça bulunur. $g_i = \partial f / \partial x_i = (Ax - b)_i$ alın. O zaman $f(x - s e_i) = f(x) - s g_i + \frac12 s^2 A_{ii}$ olur; bu ifade en küçük değerini $s = g_i / A_{ii}$ için alır ve şu eşitlik geçerlidir:
 $$ f\Bigl( x - \frac{g_i}{A_{ii}} e_i \Bigr) = f(x) - \frac{g_i^2}{2 A_{ii}} . $$ {#eq:gdes-coordinate-decrease}
-Adım için $A$'nın bir satırı yeter, bu yüzden $n$ koordinat adımı, yani bir tarama, yaklaşık bir gradyan adımı kadar maliyetlidir.
+Adım için $A$'nın tek bir satırı yeter, bu yüzden $n$ koordinat adımı, yani bir tarama, yaklaşık bir gradyan adımı kadar maliyetlidir.
 
 ::: algorithm alg:gdes-coordinate (Kuadratik bir fonksiyon üzerinde koordinat inişi)
 Girdi: simetrik pozitif tanımlı bir $n \times n$ boyutlu $A$ matrisi, bir $b$ vektörü, bir $x_0$ başlangıç noktası, $N$ adım sayısı ve bir sıra (devirli ya da rastgele).

@@ -35,7 +35,7 @@ Bir birimden başlayarak her uzunluğu veren çizimleri sıralayın: (a) $\sqrt5
 :::
 
 ::: exercise exr:cns-angles {level=1}
-(a) $60^\circ$, (b) $30^\circ$, (c) $15^\circ$, (d) $45^\circ$, (e) $75^\circ$ ve (f) $22.5^\circ$ açılarının nasıl çizileceğini anlatın. Bu bölümün hangi çizimlerini kullandığınızı belirtin.
+\(a) $60^\circ$, (b) $30^\circ$, (c) $15^\circ$, (d) $45^\circ$, (e) $75^\circ$ ve (f) $22.5^\circ$ açılarının nasıl çizileceğini anlatın. Bu bölümün hangi çizimlerini kullandığınızı belirtin.
 :::
 
 ::: exercise exr:cns-touching {level=2}

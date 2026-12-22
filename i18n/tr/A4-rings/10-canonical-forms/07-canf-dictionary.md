@@ -24,7 +24,7 @@ A3, sonlu üreteçli değişmeli gruplar için yapı teoremini ispatladı (@thm:
 | $G$'nin elemanter bölenleri | $T$'nin elemanter bölenleri |
 | $p^n$ mertebeli gruplar | $q = x$ olan nilpotent $n \times n$ matrisler |
 
-Her satır, birer ispattan gelir. $G = \bigoplus \mathbb{Z}/(d_i)$ grubunun mertebesi $d_1 \cdots d_t$'dir ve @thm:canf-cayley-hamilton gereğince $\chi_T = d_1 \cdots d_s$'dir. $G$'nin üssü $d_t$'dir (@prop:fab-exponent-element) ve $m_T = d_s$'dir. İki ifade de @prop:snf-annihilator ile elde edilir. A2'nin primer bileşenleri (@thm:minp-primary-decomposition) $p$-kısımlarıdır, çünkü ikisi de @prop:snf-crt-split içinde bir indirgenemez elemana karşılık gelen toplam terimidir. @fig:canf-dictionary içindeki resim iki sütunu yan yana koyar.
+Satırların her biri tek bir ispattan gelir. $G = \bigoplus \mathbb{Z}/(d_i)$ grubunun mertebesi $d_1 \cdots d_t$'dir ve @thm:canf-cayley-hamilton gereğince $\chi_T = d_1 \cdots d_s$'dir. $G$'nin üssü $d_t$'dir (@prop:fab-exponent-element) ve $m_T = d_s$'dir. İki ifade de @prop:snf-annihilator ile elde edilir. A2'nin primer bileşenleri (@thm:minp-primary-decomposition) $p$-kısımlarıdır, çünkü ikisi de @prop:snf-crt-split içinde bir indirgenemez elemana karşılık gelen toplam terimidir. @fig:canf-dictionary içindeki resim iki sütunu yan yana koyar.
 
 ::: figure fig:canf-dictionary {fig=a4-canf-dictionary width=0.95}
 Sonlu değişmeli gruplarla operatörler arasındaki sözlük. Solda: $\mathbb{Z}$ için kavramlar. Sağda: bunların $F[x]$ için karşılıkları. Ortadaki sütun, satırın iki tarafını da ispatlayan, Bölüm 9'daki sonucun adını verir.

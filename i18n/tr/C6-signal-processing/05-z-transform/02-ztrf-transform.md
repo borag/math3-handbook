@@ -78,7 +78,7 @@ $x$ ve $y$'nin dönüşümleri $X$ ve $Y$, boş olmayan bölgeleri $A_x$ ve $A_y
 :::
 
 ::: proof
-(a) maddesi @exr:ztrf-shift alıştırmasıdır. (b) için $\sum_n c^n x[n] z^{-n} = \sum_n x[n] (z/c)^{-n}$'dir. (d) maddesi mutlak yakınsak iki toplamı toplar.
+\(a) maddesi @exr:ztrf-shift alıştırmasıdır. (b) için $\sum_n c^n x[n] z^{-n} = \sum_n x[n] (z/c)^{-n}$'dir. (d) maddesi mutlak yakınsak iki toplamı toplar.
 
 (c) Bir Laurent serisinin dairesel halkası üzerinde terim terim türevi alınabilir, dolayısıyla $-zX'(z) = \sum_n n\, x[n] z^{-n}$'dir. $n^{1/n} \to 1$ olduğundan $n$ çarpanı @eq:ztrf-radii içindeki $r$ ve $R$ sayılarını değiştirmez.
 
@@ -87,9 +87,9 @@ $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big)
 Demek ki içteki toplam her $n$ için sonludur ve sıranın mutlak değer çizgileri olmadan aynı biçimde değiştirilmesi $X(z) Y(z)$'yi verir.
 :::
 
-(e) maddesi, @eq:ltis-product-rule eşitliğinin çember üzerinde yaptığı gibi, bir evrişimi bir çarpıma çevirir, ama büyüyen sinyaller için de işler.
+\(e) maddesi, @eq:ltis-product-rule eşitliğinin çember üzerinde yaptığı gibi, bir evrişimi bir çarpıma çevirir, ama büyüyen sinyaller için de işler.
 
-(d) ve (e)'deki bölgeler kesişimden büyük olabilir. Bölgesi $|z| > 2$ olmak üzere $n \ge 0$ için $x[n] = 2^n$ ve $y = \delta - 2S\delta$ olsun. O zaman $X(z) Y(z) = \frac{1}{1 - 2/z} \cdot \big( 1 - \frac2z \big) = 1$'dir, dolayısıyla $x * y = \delta$'dır ve bölgesi $\mathbb{C} \setminus \{0\}$'ın bütünüdür. $Y$'nin sıfırı $X$'in kutbunu kaldırmıştır.
+\(d) ve (e)'deki bölgeler kesişimden büyük olabilir. Bölgesi $|z| > 2$ olmak üzere $n \ge 0$ için $x[n] = 2^n$ ve $y = \delta - 2S\delta$ olsun. O zaman $X(z) Y(z) = \frac{1}{1 - 2/z} \cdot \big( 1 - \frac2z \big) = 1$'dir, dolayısıyla $x * y = \delta$'dır ve bölgesi $\mathbb{C} \setminus \{0\}$'ın bütünüdür. $Y$'nin sıfırı $X$'in kutbunu kaldırmıştır.
 
 ## Sinyale geri dönüş
 

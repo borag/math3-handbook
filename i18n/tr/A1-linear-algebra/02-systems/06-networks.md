@@ -69,7 +69,7 @@ Atomları kontrol edin: her yanda 3 karbon, 8 hidrojen ve 10 oksijen var. Denkle
 Go paketinin testi, bu kısımdaki üç sistemin indirgenmiş biçimlerini hem kesin aritmetikle hem de kayan noktalı aritmetikle kontrol eder.
 
 ::: pitfall pit:sign-convention
-Bir devredeki ya da bir ağdaki her okun yönü, çözmeden önce yapılan bir seçimdir ve denklemler ona uymalıdır. Negatif çıkan bir akım hata değildir; ters yönde akar. Bir okun yönünü yarı yolda, bir denklemde değiştirip diğerlerinde değiştirmemek hatadır.
+Bir devredeki ya da bir ağdaki her okun yönü, çözmeden önce yapılan bir seçimdir ve denklemler ona uymalıdır. Negatif çıkan bir akım hata değildir; ters yönde akar. Bir okun yönünü yarı yolda, yalnız bir denklemde değiştirip diğerlerinde değiştirmemek hatadır.
 :::
 
 ::: pitfall pit:negative-balance

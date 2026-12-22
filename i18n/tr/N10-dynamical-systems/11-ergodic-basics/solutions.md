@@ -88,7 +88,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:erg-kac-two-state
-1. İlk dönüş $1 - a$ olasılıkla bir adım sürer. $k \ge 2$ için zincir ikinci duruma gitmeli, orada $k - 2$ adım kalmalı ve geri dönmelidir. Olasılık $a (1 - b)^{k-2} b$'dir.
+1. İlk dönüş $1 - a$ olasılıkla tek bir adım sürer. $k \ge 2$ için zincir ikinci duruma gitmeli, orada $k - 2$ adım kalmalı ve geri dönmelidir. Olasılık $a (1 - b)^{k-2} b$'dir.
 2. Ortalama $(1 - a) + a \sum_{k \ge 2} k (1 - b)^{k-2} b = (1 - a) + a(1 + 1/b) = 1 + a/b$'dir. $q_1 = b/(a + b)$ olduğundan bu, $(a + b)/b = 1/q_1$'dir.
 :::
 

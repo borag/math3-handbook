@@ -28,7 +28,7 @@ Bölüm 8 ile 10 arası yalnızca sayılarla, tablolarla ve resimlerle çalış�
 
 ### Konik denklemlerindeki işaretler
 
-$\frac{x^2}{9} + \frac{y^2}{4} = 1$ ve $\frac{x^2}{9} - \frac{y^2}{4} = 1$ denklemleri bir işaretle ayrılır ve eğrilerin biçimi farklıdır: biri elips, öbürü hiperboldür. Bir ötelemeden sonra kaybolan bir işaret merkezi yanlış yere taşır. Bölüm 4 tam kareye tamamlamayı belirli bir sırayla yapar ve her merkezi yerine koyarak kontrol eder. Öğrencilerden denklemden eğrinin iki noktasını bulmalarını ve bu noktaların çizimin üzerinde olduğunu kontrol etmelerini isteyin.
+$\frac{x^2}{9} + \frac{y^2}{4} = 1$ ve $\frac{x^2}{9} - \frac{y^2}{4} = 1$ denklemleri tek bir işaretle ayrılır ve eğrilerin biçimi farklıdır: biri elips, öbürü hiperboldür. Bir ötelemeden sonra kaybolan bir işaret merkezi yanlış yere taşır. Bölüm 4 tam kareye tamamlamayı belirli bir sırayla yapar ve her merkezi yerine koyarak kontrol eder. Öğrencilerden denklemden eğrinin iki noktasını bulmalarını ve bu noktaların çizimin üzerinde olduğunu kontrol etmelerini isteyin.
 
 ### Yarıçapı negatif olan kutupsal eğri noktaları
 

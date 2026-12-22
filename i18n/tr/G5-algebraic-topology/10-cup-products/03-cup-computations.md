@@ -29,10 +29,10 @@ $$ (a^* + c^*) \smile (b^* + c^*) = \sigma^* , \qquad (b^* + c^*) \smile (a^* + 
 ve iki kare için $0$ verir. $\sigma^*(\sigma - \tau) = 1$ olduğundan $[\sigma^*] = \gamma$'dır. $\delta c^* = - \sigma^* - \tau^*$ olduğundan $\tau^*$'ın sınıfı $- \gamma$'dır.
 :::
 
-$(\alpha \smile \beta)[T] = 1$ değerinin bir resmi vardır. $A'$ ve $B'$ eğrileri bir noktada, $\sigma$ üçgeninde kesişir; orada $\alpha$, $a$ ön ayrıtını, $\beta$ ise $b$ arka ayrıtını okur (@fig:cup-intersection). Bölüm 11 bunu kesinleştirir: kup çarpımı eğrilerin kesişiminin dualidir.
+$(\alpha \smile \beta)[T] = 1$ değerinin bir resmi vardır. $A'$ ve $B'$ eğrileri tek bir noktada, $\sigma$ üçgeninde kesişir; orada $\alpha$, $a$ ön ayrıtını, $\beta$ ise $b$ arka ayrıtını okur (@fig:cup-intersection). Bölüm 11 bunu kesinleştirir: kup çarpımı eğrilerin kesişiminin dualidir.
 
 ::: figure fig:cup-intersection {fig=g5-cup-intersection width=0.85}
-Bir kesişim olarak simit üzerinde kup çarpımı. (a) Kare üzerinde, bir noktada kesişen $A'$ ve $B'$ eğrileri. (b) Aynı eğriler uzaydaki simit üzerinde, yani bir noktadan geçen meridyen ve boylam. $(\alpha \smile \beta)[T] = 1$ sayısı o noktayı sayar.
+Bir kesişim olarak simit üzerinde kup çarpımı. (a) Kare üzerinde, tek bir noktada kesişen $A'$ ve $B'$ eğrileri. (b) Aynı eğriler uzaydaki simit üzerinde, yani aynı noktadan geçen meridyen ve boylam. $(\alpha \smile \beta)[T] = 1$ sayısı o noktayı sayar.
 :::
 
 ## Projektif düzlem ve Klein şişesi
@@ -46,7 +46,7 @@ $$ (a^* + c^*) \smile (a^* + c^*) = 0 \cdot \sigma^* + 1 \cdot \tau^* = \tau^* ,
 :::
 
 ::: figure fig:cup-rp2 {fig=g5-cup-rp2 width=0.85}
-$\mathbb{R}P^2$ üzerinde $\alpha^2$ karesi. (a) Bir eğri olarak çizilmiş $a^* + c^*$ koçevrimiyle Delta kompleksi. (b) Kenarının antipodal noktaları yapıştırılmış bir disk olarak projektif düzlem. $\alpha$ sınıfı bir projektif doğrunun dualidir ve iki projektif doğru bir noktada kesişir. Demek ki $2$ modülünde $\alpha^2 \ne 0$'dır.
+$\mathbb{R}P^2$ üzerinde $\alpha^2$ karesi. (a) Bir eğri olarak çizilmiş $a^* + c^*$ koçevrimiyle Delta kompleksi. (b) Kenarının antipodal noktaları yapıştırılmış bir disk olarak projektif düzlem. $\alpha$ sınıfı bir projektif doğrunun dualidir ve iki projektif doğru tek bir noktada kesişir. Demek ki $2$ modülünde $\alpha^2 \ne 0$'dır.
 :::
 
 ::: example ex:cup-klein (Klein şişesi)
@@ -84,7 +84,7 @@ $$ q \colon M_g \to T_1 \vee \cdots \vee T_g $$
 bölüm dönüşümünü verir; bu, $a_i$ ve $b_i$ ilmekleri üzerinde birim dönüşümdür (@fig:cup-genus-two).
 
 ::: figure fig:cup-genus-two {fig=g5-cup-genus-two width=0.95}
-Cinsi $2$ olan $M_2$ yüzeyi. (a) $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ kelimesiyle sekizgen ve onu $P_1$ ve $P_2$'ye kesen köşegen. (b) Yüzey üzerinde, @fig:cup-torus-delta içinde $A'$ ve $B'$'nün $\alpha$ ve $\beta$'yı temsil ettiği gibi, $\alpha_1, \beta_1, \alpha_2, \beta_2$ sınıflarını temsil eden eğriler. $\alpha_i$ ve $\beta_i$'nin eğrileri bir noktada kesişir ve farklı kulpların eğrileri kesişmez. Demek ki $\alpha_i \beta_i$ üreteçtir ve iki farklı eğrinin öteki çarpımları $0$'dır.
+Cinsi $2$ olan $M_2$ yüzeyi. (a) $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ kelimesiyle sekizgen ve onu $P_1$ ve $P_2$'ye kesen köşegen. (b) Yüzey üzerinde, @fig:cup-torus-delta içinde $A'$ ve $B'$'nün $\alpha$ ve $\beta$'yı temsil ettiği gibi, $\alpha_1, \beta_1, \alpha_2, \beta_2$ sınıflarını temsil eden eğriler. $\alpha_i$ ve $\beta_i$'nin eğrileri tek bir noktada kesişir ve farklı kulpların eğrileri kesişmez. Demek ki $\alpha_i \beta_i$ üreteçtir ve iki farklı eğrinin öteki çarpımları $0$'dır.
 :::
 
 ::: proposition prop:cup-surfaces (Bir yüzeyin halkası)

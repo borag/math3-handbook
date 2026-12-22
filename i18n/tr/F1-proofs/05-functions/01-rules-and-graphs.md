@@ -19,7 +19,7 @@ $$ f \colon \{-2, -1, 0, 1, 2\} \to \{0, 1, 2, 3, 4\}, \qquad x \mapsto x^2 . $$
 Bu kitapta “dönüşüm” ve “gönderim” sözcükleri de “fonksiyon” ile aynı anlama gelir.
 
 ::: example ex:fun-first-functions (Çeşit çeşit fonksiyonlar)
-1. $f \colon \mathbb{R} \to \mathbb{R}$, $f(x) = 2x + 1$. Her gerçek sayı $x$, bir gerçek sayı olan $2x + 1$'i verir.
+1. $f \colon \mathbb{R} \to \mathbb{R}$, $f(x) = 2x + 1$. Her gerçek sayı $x$, tek bir gerçek sayı verir: $2x + 1$.
 2. $g \colon \mathbb{Z} \to \{0, 1\}$; burada çift $n$ için $g(n) = 0$, tek $n$ için $g(n) = 1$'dir. Kural iki durumda verilir ve durumlar çakışmaz.
 3. $L \colon W \to \mathbb{N}$; burada $W$ İngilizce sözcüklerin kümesidir ve $L(w)$, $w$'nin harf sayısıdır. Yani $L(\text{set}) = 3$.
 4. $s \colon \mathcal{P}(\{1, 2, 3\}) \to \{0, 1, 2, 3\}$, $s(S) = \lvert S \rvert$. Girdiler kümedir, çıktılar sayıdır.

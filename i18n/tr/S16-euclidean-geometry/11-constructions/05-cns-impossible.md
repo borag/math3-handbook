@@ -34,7 +34,7 @@ Bu teoremleri bu kitapta ispatlamıyoruz. @thm:cns-impossible teoreminin ispatı
 $$ x^3 - 3x - 1 = 0 . $$
 Bu üçüncü derece denklemin kesirler arasında kökü yoktur (@exr:cns-no-fraction), bu yüzden (a)'ya göre $x$ çizilebilir bir uzunluk değildir.
 
-(b) kısmı hiçbir açının üçe bölünemeyeceğini söylemez. $90^\circ$'lik bir açı bölünebilir: üçte biri olan $30^\circ$, eşkenar üçgenin açısının yarısıdır. $180^\circ$'lik ve $45^\circ$'lik açılar da üçe bölünebilir. Teorem, her açı için işleyen tek bir çizim olmadığını söyler, çünkü çizim $60^\circ$ için başarısız olur.
+\(b) kısmı hiçbir açının üçe bölünemeyeceğini söylemez. $90^\circ$'lik bir açı bölünebilir: üçte biri olan $30^\circ$, eşkenar üçgenin açısının yarısıdır. $180^\circ$'lik ve $45^\circ$'lik açılar da üçe bölünebilir. Teorem, her açı için işleyen tek bir çizim olmadığını söyler, çünkü çizim $60^\circ$ için başarısız olur.
 
 ::: pitfall pit:cns-impossible-meaning (“İmkânsız” ne demek)
 “Kimse bir açıyı üçe bölemez” sözü, “henüz kimse bir yol bulamadı” demek değildir. Bu, kesin kurallarla ispatlanmış bir teoremdir: işaretsiz bir cetvel, pergel ve sonlu sayıda adım. Her yıl insanlar matematik bölümlerine “üçe bölme” çizimleri gönderir. Her biri bir kuralı bozar: cetvelde bir işaret kullanır, sonsuz sayıda adım kullanır ya da üçte birine yalnızca yakın bir açı verir. Milyonda bir hata payıyla doğru olan bir çizim yine de kesin değildir ve yanlış bir iddianın kesin ispatı yoktur. Böyle bir çizimi kontrol etmeden önce ölçün: hata çoğu zaman gözle görülür.

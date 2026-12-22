@@ -79,7 +79,7 @@ $a^2 = b^2$ ise $(a - b)(a + b) = 0$ olur, yani $b = \pm a$. $a \neq 0$ için $a
 :::
 
 ::: solution exr:form-jacobi-minors
-İlk $k - 1$ adımın onarım gerektirmediğini varsayın. Bu adımlar önceki satırların katlarını sonraki satırlara ekledi, sütunlar için de aynısı yapıldı. Böyle adımlar her öncü esas minörü korur ve sol üstteki $k \times k$ bloğu $\operatorname{diag}(d_1, \dots, d_k)$ köşegen matrisi yapmıştır. Böylece $D_k = d_1 \cdots d_k$ ve $d_k = D_k/D_{k-1} \neq 0$ olur. Demek ki $k$. adım da onarım gerektirmez. Şimdi ancak ve ancak $D_k$ ile $D_{k-1}$ zıt işaretliyse $d_k < 0$ olur, bu yüzden $n_-$ işaret değişimlerinin sayısıdır. Örnekte $D_1 = 2$, $D_2 = -3$ ve $D_3 = -11$ olur. $1, 2, -3, -11$ dizisinin bir işaret değişimi vardır ve pivotlar $2$, $-\frac32$ ve $\frac{11}{3}$'tür. İmza $(2, 1)$'dir.
+İlk $k - 1$ adımın onarım gerektirmediğini varsayın. Bu adımlar önceki satırların katlarını sonraki satırlara ekledi, sütunlar için de aynısı yapıldı. Böyle adımlar her öncü esas minörü korur ve sol üstteki $k \times k$ bloğu $\operatorname{diag}(d_1, \dots, d_k)$ köşegen matrisi yapmıştır. Böylece $D_k = d_1 \cdots d_k$ ve $d_k = D_k/D_{k-1} \neq 0$ olur. Demek ki $k$. adım da onarım gerektirmez. Şimdi ancak ve ancak $D_k$ ile $D_{k-1}$ zıt işaretliyse $d_k < 0$ olur, bu yüzden $n_-$ işaret değişimlerinin sayısıdır. Örnekte $D_1 = 2$, $D_2 = -3$ ve $D_3 = -11$ olur. $1, 2, -3, -11$ dizisinin tek bir işaret değişimi vardır ve pivotlar $2$, $-\frac32$ ve $\frac{11}{3}$'tür. İmza $(2, 1)$'dir.
 :::
 
 ::: solution exr:form-parabola
@@ -91,7 +91,7 @@ $B(e_1, e_2) = 1$ olduğundan ilk çift $e_1 = (1, 0, 0, 0)$, $f_1 = (0, 1, 0, 0
 :::
 
 ::: solution exr:form-count-conic
-Program bütün $p^2$ ikili üzerinde döngü kurar. İlk sayım $p = 3, 7, 11, 19, \dots$ için $p + 1$, $p = 5, 13, 17, 29, \dots$ için $p - 1$'dir, yani $p - (-1)^{(p-1)/2}$'dir. İkinci sayım, $p$ 4'e bölündüğünde kalan 3 ise 1, kalan 1 ise $2p - 1$'dir. İkinci durumda $-1 = s^2$ olur ve $x^2 + y^2 = (x - sy)(x + sy)$ ifadesi 0'dan geçen iki doğru üzerinde sıfırdır, bu iki doğrunun bir ortak noktası vardır. $(-1, 0)$ noktasından geçen $t$ eğimli bir doğru, $1 + t^2 = 0$ olmadıkça eğriyi bir noktada daha keser. Böylece $p$ eğimin her biri için eğrinin bir noktası vardır; buna $(-1, 0)$ noktasının kendisi eklenir ve her izotrop eğim için bir nokta çıkarılır.
+Program bütün $p^2$ ikili üzerinde döngü kurar. İlk sayım $p = 3, 7, 11, 19, \dots$ için $p + 1$, $p = 5, 13, 17, 29, \dots$ için $p - 1$'dir, yani $p - (-1)^{(p-1)/2}$'dir. İkinci sayım, $p$ 4'e bölündüğünde kalan 3 ise 1, kalan 1 ise $2p - 1$'dir. İkinci durumda $-1 = s^2$ olur ve $x^2 + y^2 = (x - sy)(x + sy)$ ifadesi 0'dan geçen iki doğru üzerinde sıfırdır, bu iki doğrunun tek bir ortak noktası vardır. $(-1, 0)$ noktasından geçen $t$ eğimli bir doğru, $1 + t^2 = 0$ olmadıkça eğriyi bir noktada daha keser. Böylece $p$ eğimin her biri için eğrinin bir noktası vardır; buna $(-1, 0)$ noktasının kendisi eklenir ve her izotrop eğim için bir nokta çıkarılır.
 :::
 
 ::: hint exr:form-signature-stable

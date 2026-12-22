@@ -66,7 +66,7 @@ Doğrudan bir hesap da aynı sonucu verir: $\varphi_N$'nin diferansiyeli $(-y, x
 (a) $S^2$ üzerindeki $Z$ dönme alanı, $-50°$, $-20°$, $10°$ ve $35°$ enlemlerindeki dört enlem çemberi boyunca. (b) Bunların $\varphi_N$ haritası altındaki görüntüleri: aynı renklerle, $(-u^2, u^1)$ alanıyla orijin etrafındaki çemberler. $v$ enlemindeki çemberin yarıçapı $\cos v/(1 - \sin v)$'dir.
 :::
 
-Aynı hesap, $N$ noktasından geçen ekseni sabit bırakan her dönme için işler ve diğer dönmeler için işlemez. $x$ ekseni etrafındaki dönme alanı için $\varphi_N$ altındaki ileri itme, $(\pm 1, 0)$ noktalarında sıfırları olan bir düzlem alanıdır. Bu noktalar, $(\pm 1, 0, 0)$ sabit noktalarının görüntüleridir. Eğrileri bu sıfırların çevresindeki çemberler ve bir doğrudur; @exr:vff-stereographic-x alıştırması bunu göstermenizi ister.
+Aynı hesap, $N$ noktasından geçen ekseni sabit bırakan her dönme için işler ve diğer dönmeler için işlemez. $x$ ekseni etrafındaki dönme alanı için $\varphi_N$ altındaki ileri itme, $(\pm 1, 0)$ noktalarında sıfırları olan bir düzlem alanıdır. Bu noktalar, $(\pm 1, 0, 0)$ sabit noktalarının görüntüleridir. Eğrileri bu sıfırların çevresindeki çemberler ve tek bir doğrudur; @exr:vff-stereographic-x alıştırması bunu göstermenizi ister.
 
 ::: check chk:vff-related
 1. $\mathbb{R}$ üzerinde $F(x) = 2x$ olsun. $F_*(d/dx)$ ve $F_*(x \, d/dx)$ alanlarını bulun.

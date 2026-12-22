@@ -25,7 +25,7 @@ Harry'nin soldan sağa bir satırda $n$ parası var ve her biri tura (H) ya da y
 Bu, Bath'te yapılan olimpiyatın 5. problemiydi [@imo2019] ve Bath Bankası adıyla anılıyordu. H sayısı bir monovaryant değildir: bir adım tek bir parayı çevirir ve H sayısı 1 artar ya da 1 azalır. @fig:mono-bath-graph, $n = 3$ için sekiz başlangıcın hepsini gösteriyor. En uzun koşu THH'den başlar ve 6 adım sürer.
 
 ::: figure fig:mono-bath-graph {fig=d11-mono-bath-graph}
-$n = 3$ için paraların durum çizgesi. Her konfigürasyondan sonrakine giden bir ok çıkar ve oklar TTT'de biter. Konfigürasyonlar, adım sayılarına $L$ göre 0'dan 6'ya kadar sütunlar hâlinde dizilmiştir.
+$n = 3$ için paraların durum çizgesi. Her konfigürasyondan sonrakine giden tek bir ok çıkar ve oklar TTT'de biter. Konfigürasyonlar, adım sayılarına $L$ göre 0'dan 6'ya kadar sütunlar hâlinde dizilmiştir.
 :::
 
 Durum çizgesi, bütün okları TTT'ye bakan bir ağaçtır. Bu, sürecin $n = 3$ için durduğunu ispatlar. Genel $n$ için son paraya bakarız.

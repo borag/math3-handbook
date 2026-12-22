@@ -45,8 +45,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:itm-preconditioning
-1. O zaman $M^{-1} A = I$ tek bir özdeğere sahiptir, bu yüzden bir adım yeter. Ama bu adım $z_0 = A^{-1} b$ hesaplar, yani asıl problemin kendisidir.
-2. $D^{-1} A = I$, bu yüzden $\hat{\kappa} = 1$ ve bir adım yeter.
+1. O zaman $M^{-1} A = I$ tek bir özdeğere sahiptir, bu yüzden tek bir adım yeter. Ama bu adım $z_0 = A^{-1} b$ hesaplar, yani asıl problemin kendisidir.
+2. $D^{-1} A = I$, bu yüzden $\hat{\kappa} = 1$ ve tek bir adım yeter.
 3. Uzunluğu $10^{6}$ olan yaklaşık 51 vektör, yani $51 \cdot 8 \cdot 10^{6}$ bayt, yaklaşık 400 megabayt. Tek bir vektör için bu 8 megabayttır.
 :::
 

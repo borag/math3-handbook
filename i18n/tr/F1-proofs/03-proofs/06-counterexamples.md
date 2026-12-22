@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir arkadaşınız şöyle diyor: “Her tek sayı asaldır.” Siz de “Peki 9?” diye cevap veriyorsunuz. Cevabınız konuyu çözer. 9 sayısı tek sayıdır ve $9 = 3 \cdot 3$ asal değildir. Bu türden tek bir nesne, “her” içeren bir önermenin yanlış olduğunu göstermeye yeter.
 
-Bunun nedeni @sec:negating-quantifiers kısmındaki yer değiştirme kuralıdır. $\forall x \, P(x)$ önermesinin değillemesi $\exists x \, \neg P(x)$ olur. “Vardır” içeren bir önermeyi ispatlamak için bir tanık verirsiniz. Bu yüzden $\forall x \, P(x)$ önermesini çürütmek için, $P(a)$ yanlış olan bir $a$ nesnesi verirsiniz. Böyle bir nesneye karşı örnek denir.
+Bunun nedeni @sec:negating-quantifiers kısmındaki yer değiştirme kuralıdır. $\forall x \, P(x)$ önermesinin değillemesi $\exists x \, \neg P(x)$ olur. “Vardır” içeren bir önermeyi ispatlamak için bir tanık verirsiniz. Bu yüzden $\forall x \, P(x)$ önermesini çürütmek için, $P(a)$ yanlış olan bir $a$ nesnesi vermeniz yeter. Böyle bir nesneye karşı örnek denir.
 
 “Her $x$ için, $P(x)$ ise $Q(x)$” biçimindeki bir önermenin değillemesi, “$P(x)$ doğru ve $Q(x)$ yanlış olan bir $x$ vardır” biçimindedir. Bu yüzden bir karşı örnek, hipotezi sağlamalı ve hükmü sağlamamalıdır. “Her tek sayı asaldır” için 9 sayısı tek sayıdır ve asal değildir. 4 sayısı bir karşı örnek değildir: asal değildir ama tek de değildir.
 

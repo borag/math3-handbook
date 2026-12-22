@@ -45,7 +45,7 @@ $F$ üzerindeki $(x_1, y_1)$ ve $(x_2, y_2)$ noktalarından geçen doğrunun den
 $$ (y_2 - y_1)(x - x_1) - (x_2 - x_1)(y - y_1) = 0 , $$
 bu denklem $a, b, c \in F$ olmak üzere $ax + by = c$ biçimindedir. Merkezi $F$ üzerindeki bir $(p, q)$ noktası olan ve yarıçapı $F$ üzerindeki iki nokta arasındaki uzaklık olan bir çemberde $r^2 \in F$ olur. Onun $x^2 + y^2 - 2px - 2qy + (p^2 + q^2 - r^2) = 0$ denkleminin katsayıları $F$'dedir. Şimdi @fig:rcc-moves içindeki üç durumu ele alalım.
 
-Bir noktada kesişen iki doğru, katsayıları $F$'de olan iki doğrusal denklem verir. Cramer kuralı bunları $F$ içinde çözer, bu yüzden nokta $F$ üzerindedir ve $d = 1$ yeter.
+Tek bir noktada kesişen iki doğru, katsayıları $F$'de olan iki doğrusal denklem verir. Cramer kuralı bunları $F$ içinde çözer, bu yüzden nokta $F$ üzerindedir ve $d = 1$ yeter.
 
 $ax + by = c$ doğrusu ve bir çember. $b \neq 0$ olsun; $a \neq 0$ durumu, $x$ ile $y$ yer değiştirince aynıdır. $y = (c - ax)/b$ ifadesini çemberin denkleminde yerine koyun. Bu, $A, B, C \in F$ ve $A = 1 + a^2/b^2 \neq 0$ olmak üzere $Ax^2 + Bx + C = 0$ verir. Gerçek bir çözüm şudur:
 $$ x = \frac{-B \pm \sqrt d}{2A}, \qquad d = B^2 - 4AC \geq 0 , $$

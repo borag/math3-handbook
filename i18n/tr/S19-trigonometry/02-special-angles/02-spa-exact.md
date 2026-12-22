@@ -23,10 +23,10 @@ Tam değerleri bulun.
 
 (c) $\dfrac{\sin 60^\circ}{1 + \cos 60^\circ} = \dfrac{\sqrt3 / 2}{3/2} = \dfrac{\sqrt3}{3}$.
 
-(c) şıkkının cevabı $\tan 30^\circ$ değeridir. Bu, @exr:rtt-half-tangent ile verilen $\tan \frac{A}{2} = \frac{\sin A}{1 + \cos A}$ kuralının $A = 60^\circ$ için sonucudur.
+\(c) şıkkının cevabı $\tan 30^\circ$ değeridir. Bu, @exr:rtt-half-tangent ile verilen $\tan \frac{A}{2} = \frac{\sin A}{1 + \cos A}$ kuralının $A = 60^\circ$ için sonucudur.
 :::
 
-(a) ve (c) şıklarında olduğu gibi, cevaplar çoğu zaman sorulardan daha sadedir. (a) şıkkının neden 1 verdiğini Bölüm 9 açıklar.
+\(a) ve (c) şıklarında olduğu gibi, cevaplar çoğu zaman sorulardan daha sadedir. (a) şıkkının neden 1 verdiğini Bölüm 9 açıklar.
 
 ## Paydayı rasyonel yapmak
 

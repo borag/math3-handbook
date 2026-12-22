@@ -32,7 +32,7 @@ $$ \frac{1}{n + 1} \, q^{(h_q(e/n) - h_q(\rho) + \varepsilon) n} . $$
 Şimdi $e/n \to \rho$ olur ve $h_q$ süreklidir. Büyük $n$ için $h_q(e/n) \ge h_q(\rho) - \varepsilon/4$ ve $n + 1 \le q^{\varepsilon n/4}$'tür ve ortalama en az $q^{\varepsilon n/2}$'dir.
 :::
 
-İki sonuç bir sayıda buluşur. $1 - h_q(\rho)$ oranına, konumların $\rho$ kesrine kadar hata için **listeyle çözme kapasitesi** (list decoding capacity) denir.
+İki sonuç tek bir sayıda buluşur. $1 - h_q(\rho)$ oranına, konumların $\rho$ kesrine kadar hata için **listeyle çözme kapasitesi** (list decoding capacity) denir.
 
 ::: example ex:ldec-capacity (Bitlerin beşte biri yanlış)
 $q = 2$ ve $\rho = 0.2$ olsun. Listeyle çözme kapasitesi $1 - h(0.2) \approx 0.278$'dir. Konumların $0.2$ kesrine kadar hatayı yalnızca bir yanıtla düzeltmek için bir kodun göreli uzaklığının $0.4$'ten büyük olması gerekir. @prop:ldec-elias-bassalygo gereğince böyle kodların oranları limitte en çok $1 - h(J_2(0.4)) \approx 0.150$'dir. Demek ki listeler oranın neredeyse iki katına izin verir.

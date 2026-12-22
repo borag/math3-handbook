@@ -56,7 +56,7 @@ $$ x^n - 1 = (x - 1)\left(x^{n-1} + x^{n-2} + \cdots + x + 1\right). $$
 (a) $n = 2, 3, 4, 5$ için $y = x^n - 1$ grafiklerinin hepsi $(1, 0)$ noktasından geçer, dolayısıyla $x - 1$ her birinin çarpanıdır. (b) $y = x^n + 1$ grafikleri: tek $n$ için $(-1, 0)$ noktasından geçerler, çift $n$ için $x$ ekseninin üstünde kalırlar.
 :::
 
-(a) şıkkındaki formülü çarparak kontrol ederiz. $(x - 1)\left(x^{n-1} + \cdots + x + 1\right)$ çarpımı $\left(x^n + x^{n-1} + \cdots + x\right) - \left(x^{n-1} + \cdots + x + 1\right)$ olur ve $x^n - 1$ dışında bütün terimler birbirini götürür.
+\(a) şıkkındaki formülü çarparak kontrol ederiz. $(x - 1)\left(x^{n-1} + \cdots + x + 1\right)$ çarpımı $\left(x^n + x^{n-1} + \cdots + x\right) - \left(x^{n-1} + \cdots + x + 1\right)$ olur ve $x^n - 1$ dışında bütün terimler birbirini götürür.
 
 ## Birkaç kök
 

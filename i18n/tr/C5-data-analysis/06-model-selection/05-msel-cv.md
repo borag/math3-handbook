@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Çapraz doğrulama eğitim verisinin bir parçasını dışarıda tutar, geri kalanına uydurur ve uyumu dışarıda tutulan parça üzerinde ölçer. P2 bunu her seferinde bir satırla yaptı (@def:ols-loocv). Bu kısım daha büyük parçaları dışarıda tutar ve @thm:ols-loocv-shortcut kısayolunu cezalı uyumlara genişletir.
+Çapraz doğrulama eğitim verisinin bir parçasını dışarıda tutar, geri kalanına uydurur ve uyumu dışarıda tutulan parça üzerinde ölçer. P2 bunu her seferinde tek bir satırla yaptı (@def:ols-loocv). Bu kısım daha büyük parçaları dışarıda tutar ve @thm:ols-loocv-shortcut kısayolunu cezalı uyumlara genişletir.
 
 ## k-katlı çapraz doğrulama
 
@@ -18,7 +18,7 @@ $$ \operatorname{CV} = \frac{1}{n} \sum_{i=1}^n L\big(y_i, \hat f^{-\kappa(i)}(x
 ::: lean def:msel-kfold
 :::
 
-$k = n$ ile her kat bir satırdır ve CV, P2'nin birini dışarıda bırakan hatasıdır. Her uyum $n(k-1)/k$ satır kullanır; bu yüzden CV, elimizdekinden daha az satıra yapılan bir uyumun test hatasını kestirir. $k = 5$ ya da $k = 10$ ile bu yanlılık küçüktür ve $k$ uyumun maliyeti $n$ uyumunkinden azdır.
+$k = n$ ile her kat tek bir satırdır ve CV, P2'nin birini dışarıda bırakan hatasıdır. Her uyum $n(k-1)/k$ satır kullanır; bu yüzden CV, elimizdekinden daha az satıra yapılan bir uyumun test hatasını kestirir. $k = 5$ ya da $k = 10$ ile bu yanlılık küçüktür ve $k$ uyumun maliyeti $n$ uyumunkinden azdır.
 
 ::: algorithm alg:msel-kfold (k-katlı çapraz doğrulama)
 Girdi: veri, katların sayısı $k$, bir tohum ve bir uydurma kuralı.

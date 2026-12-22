@@ -35,7 +35,7 @@ $[1 : 0 : 1]$ ve $[0 : 1 : 1]$ noktalarından geçen doğru $[1 : 0 : 1] \times 
 :::
 
 ::: theorem thm:rpp-collinear-det (Doğrusal noktalar)
-$\mathbf{P}^2(F)$'nin $[u]$, $[v]$, $[w]$ noktaları ancak ve ancak satırları $u$, $v$, $w$ olan [[determinant]] $0$ ise bir doğru üzerindedir. Dual olarak, $[l]$, $[m]$, $[n]$ doğruları ancak ve ancak satırları $l$, $m$, $n$ olan determinant $0$ ise bir noktadan geçer.
+$\mathbf{P}^2(F)$'nin $[u]$, $[v]$, $[w]$ noktaları ancak ve ancak satırları $u$, $v$, $w$ olan [[determinant]] $0$ ise aynı doğru üzerindedir. Dual olarak, $[l]$, $[m]$, $[n]$ doğruları ancak ve ancak satırları $l$, $m$, $n$ olan determinant $0$ ise aynı noktadan geçer.
 :::
 
 ::: proof

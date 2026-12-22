@@ -23,7 +23,7 @@ Ad, iki sayının ne olduğunu söyler. $x$'in önündeki sayı eğimdir, sonda 
 
 $y = 3 - 2x$ denklemi eğim-kesişim biçiminde yazılmamıştır ama onu bu biçime getirebiliriz: $y = -2x + 3$. $x = 4$ denklemi bu biçime getirilemez. Doğrusu düşeydir ve Kısım 3 bunu ele alır.
 
-## Düşey olmayan her doğrunun böyle bir denklemi vardır
+## Düşey olmayan her doğrunun böyle tek bir denklemi vardır
 
 Bölüm 2, her $y = mx + b$ denkleminin bir doğru verdiğini gösterdi. Şimdi ters yöne gidiyoruz: doğrudan denkleme.
 

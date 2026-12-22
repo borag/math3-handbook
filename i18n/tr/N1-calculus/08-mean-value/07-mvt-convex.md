@@ -52,7 +52,7 @@ $f$, açık bir $I$ aralığında türevlenebilir olsun.
 Madde 3, dışbükey bir grafiğin teğet doğrularının üstünde kaldığını söyler, @fig:mvt-convex-tangent içindeki gibi.
 
 ::: figure fig:mvt-convex-tangent {fig=n1-convex-tangent width=0.8}
-@fig:mvt-convex-chord içindeki dışbükey fonksiyon ve $-1$, $1$ ve $3$ noktalarındaki teğet doğruları, renkli çizilmiştir. Her teğet doğru grafiğin altında kalır ve ona bir noktada dokunur.
+@fig:mvt-convex-chord içindeki dışbükey fonksiyon ve $-1$, $1$ ve $3$ noktalarındaki teğet doğruları, renkli çizilmiştir. Her teğet doğru grafiğin altında kalır ve ona tek bir noktada dokunur.
 :::
 
 Madde 2 birçok fonksiyonun dışbükeylik durumunu belirler. $x^2$ ve $x^4$ fonksiyonları $\mathbb{R}$ üzerinde dışbükeydir, çünkü $2 \ge 0$ ve $12x^2 \ge 0$. $1/x$ fonksiyonu $(0, \infty)$ üzerinde dışbükeydir, çünkü $(1/x)'' = 2/x^3 > 0$; $(-\infty, 0)$ üzerinde ise içbükeydir. $\sqrt x$ fonksiyonu $(0, \infty)$ üzerinde içbükeydir, çünkü $(\sqrt x)'' = -\tfrac14 x^{-3/2} < 0$. $|x|$ fonksiyonu üçgen eşitsizliği sayesinde dışbükeydir ama 0'da türevi yoktur. Yani @def:convex-function tanımı bu testten daha geneldir.

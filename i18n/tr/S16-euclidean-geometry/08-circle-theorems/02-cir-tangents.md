@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@cor:cir-line-twice gereği bir doğru, bir çemberi iki noktada keser, bir noktada keser ya da hiç kesmez. Bu üç durumun adları vardır.
+@cor:cir-line-twice gereği bir doğru, bir çemberi iki noktada keser, tek bir noktada keser ya da hiç kesmez. Bu üç durumun adları vardır.
 
 ::: definition def:cir-tangent (Kesen ve teğet)
 Bir çemberi iki noktada kesen doğruya çemberin **kesen**i denir. Bir çemberle tek bir ortak noktası olan doğruya **çembere teğet** denir. Ortak noktaya değme noktası denir ve doğrunun çembere orada değdiğini söyleriz.

@@ -45,7 +45,7 @@ $m > n$ için bu adımların toplamı $|a_m - a_n| \leq c_E(4^{-n-1} + 4^{-n-2} 
 *(d) maddesi.* Bunun için naif yükseklik üzerinde yaklaşık bir paralelkenar kuralı gerekir: $h(P + Q) + h(P - Q) - 2h(P) - 2h(Q)$ sınırlıdır. İspatı, $x(P + Q) + x(P - Q)$ ve $x(P + Q)\,x(P - Q)$ için $x(P)$ ve $x(Q)$ cinsinden verilen formüllerde, @thm:mord-height-lemmas teoremindeki gibi basamakları saymaya dayanır. Burada vermiyoruz ve [@silverman2009, Kısım VIII.9] kaynağına başvuruyoruz. Kuralı kabul edersek, $P$ ve $Q$ yerine $2^nP$ ve $2^nQ$ alın, $4^n$'ye bölün ve $n \to \infty$ yapın. Sınırlı hata kaybolur ve tam kural çıkar. $Q = P$ ile $n$ üzerine tümevarım $\hat{h}(nP) = n^2\hat{h}(P)$ verir. $\langle P, Q \rangle$ ifadesinin çift doğrusallığı, aynı kaynakta verilen cebirsel bir argümanla tam kuraldan çıkar.
 :::
 
-(d) gereğince $\hat{h}$, $E(\mathbb{Q}) \otimes \mathbb{R} \cong \mathbb{R}^r$ üzerinde pozitif yarı tanımlı bir kuadratik forma genişler. Aslında orada pozitif tanımlıdır; bunu ispatlamadığımız ek bir sonuçtur [@silverman2009, Kısım VIII.9]. $P_1, \dots, P_r$ noktaları burulma alt grubu modülünde $E(\mathbb{Q})$'yu üretiyorsa, $(\tfrac12\langle P_i, P_j \rangle)$ matrisinin determinantı $E$'nin *regülatörü*dür. $\tfrac12$ çarpanı köşegen elemanları $\hat{h}(P_i)$ yapar, bu yüzden 37a için regülatör $0.0511$'dir. Regülatör, rasyonel noktalar kafesinin hacmini ölçer ve Birch ve Swinnerton-Dyer sanısında yer alır.
+\(d) gereğince $\hat{h}$, $E(\mathbb{Q}) \otimes \mathbb{R} \cong \mathbb{R}^r$ üzerinde pozitif yarı tanımlı bir kuadratik forma genişler. Aslında orada pozitif tanımlıdır; bunu ispatlamadığımız ek bir sonuçtur [@silverman2009, Kısım VIII.9]. $P_1, \dots, P_r$ noktaları burulma alt grubu modülünde $E(\mathbb{Q})$'yu üretiyorsa, $(\tfrac12\langle P_i, P_j \rangle)$ matrisinin determinantı $E$'nin *regülatörü*dür. $\tfrac12$ çarpanı köşegen elemanları $\hat{h}(P_i)$ yapar, bu yüzden 37a için regülatör $0.0511$'dir. Regülatör, rasyonel noktalar kafesinin hacmini ölçer ve Birch ve Swinnerton-Dyer sanısında yer alır.
 
 Bazı kitaplar naif yüksekliği yarıya böler, çünkü $x$'in $E$ üzerinde bir fonksiyon olarak derecesi 2'dir. Onların kanonik yüksekliği bizimkinin yarısıdır; kondüktörü 37 olan eğri için $0.0256$'dır.
 
@@ -115,7 +115,7 @@ Yakınsama düzensizdir. Değerler üç adım boyunca $0.051101$ civarında kal�
 $y^2 + y = x^3 - x$ üzerinde $P = (0, 0)$ için ve $0 \le n \le 12$ aralığında $h(2^nP)/4^n$ değerleri; limit $\hat{h}(P) = 0.0511114$. $n = 4$'ten itibaren her değerin limitten uzaklığı en çok $1.1 \times 10^{-5}$'tir.
 :::
 
-(d) maddesi, @fig:mord-height-growth içindeki parabolü açıklar: $h(nP) = \hat{h}(nP) + O(1) = 0.0511\,n^2 + O(1)$ ve hata $c_E/3$ ile sınırlıdır.
+\(d) maddesi, @fig:mord-height-growth içindeki parabolü açıklar: $h(nP) = \hat{h}(nP) + O(1) = 0.0511\,n^2 + O(1)$ ve hata $c_E/3$ ile sınırlıdır.
 
 ::: check chk:mord-canonical
 1. @prop:mord-canonical-quadratic önermesini ve tabloyu kullanarak kondüktörü 37 olan eğri üzerinde $\hat{h}(2P)$ ve $\hat{h}(3P)$ değerlerini bulun.

@@ -30,7 +30,7 @@ Adım 3. Satırlar arasındaki farka bakın. Fark, bir sütundan sonrakine geçe
 
 ## Grafik yöntemi
 
-$3x + 4 = x + 10$ denkleminin her iki tarafını da birer doğru olarak çizebiliriz. Ana için $(x, 3x + 4)$ noktalarını, Ben için $(x, x + 10)$ noktalarını alın. Her nokta kümesi, @fig:bot-graph içindeki gibi bir doğru üzerinde durur. İki doğru bir noktada kesişir.
+$3x + 4 = x + 10$ denkleminin her iki tarafını da birer doğru olarak çizebiliriz. Ana için $(x, 3x + 4)$ noktalarını, Ben için $(x, x + 10)$ noktalarını alın. Her nokta kümesi, @fig:bot-graph içindeki gibi bir doğru üzerinde durur. İki doğru tek bir noktada kesişir.
 
 ::: figure fig:bot-graph {fig=s11-bot-graph width=0.7}
 $y = 3x + 4$ ve $y = x + 10$ doğruları $(3, 13)$ noktasında kesişir. $x = 3$ çözümünü okumak için kesişme noktasından $x$ eksenine bir doğru indirin.

@@ -53,7 +53,7 @@ Bir kategorinin $I$ nesnesine, $I$'dan her nesneye tek bir morfizma varsa *başl
 :::
 
 ::: exercise exr:cat-monoids-three {level=2 compute=true}
-Üç elemanlı bütün monoidleri izomorfizma farkıyla elle bulun; yani bir nesnesi ve üç morfizması olan kategorileri. $1$, $a$ ve $b$ elemanlarını kullanın ve durumları tersinir elemanların alt grubuna göre ayırın. Listenizi `fincat.Monoids(3)` ile bulunan $7$ monoid ile karşılaştırın. Sonra `fincat.Monoids(4)` çalıştırın ve mertebesi $4$ olan monoidleri sayın.
+Üç elemanlı bütün monoidleri izomorfizma farkıyla elle bulun; yani tek bir nesnesi ve üç morfizması olan kategorileri. $1$, $a$ ve $b$ elemanlarını kullanın ve durumları tersinir elemanların alt grubuna göre ayırın. Listenizi `fincat.Monoids(3)` ile bulunan $7$ monoid ile karşılaştırın. Sonra `fincat.Monoids(4)` çalıştırın ve mertebesi $4$ olan monoidleri sayın.
 :::
 
 ::: exercise exr:cat-lean-iso-mono {level=2 lean=true}

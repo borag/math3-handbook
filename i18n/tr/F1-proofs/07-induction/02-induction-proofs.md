@@ -80,7 +80,7 @@ $$ (1 + x)^{k+1} = (1 + x)^k (1 + x) \geq (1 + kx)(1 + x) = 1 + (k + 1)x + kx^2 
 Son adımda $kx^2 \geq 0$ kullanılır. Bu, $k + 1$ için iddiadır.
 :::
 
-İspat, $x \geq -1$ varsayımını bir yerde kullanır: bir eşitsizliği $1 + x$ ile çarparken. Bu varsayım olmadan önerme yanlış olabilir: $x = -3$ ve $n = 5$ için sol taraf $(-2)^5 = -32$, sağ taraf $1 - 15 = -14$'tür.
+İspat, $x \geq -1$ varsayımını yalnız bir yerde kullanır: bir eşitsizliği $1 + x$ ile çarparken. Bu varsayım olmadan önerme yanlış olabilir: $x = -3$ ve $n = 5$ için sol taraf $(-2)^5 = -32$, sağ taraf $1 - 15 = -14$'tür.
 
 ## Bölünebilme
 

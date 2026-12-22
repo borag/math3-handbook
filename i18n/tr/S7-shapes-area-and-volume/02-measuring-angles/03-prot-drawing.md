@@ -42,7 +42,7 @@ Bir açıyı tahmin etmek için şunu sorun: dik açıdan küçük mü, büyük 
 
 ## Doğru açıdan büyük açılar
 
-Bir noktadan çıkan iki kol iki açı oluşturur: içeride küçük bir açı, dışarıda büyük bir açı. @fig:prot-reflex içindeki (a) resminde iç açı $60^\circ$'dir. İki açı bir tam dönüş yapar, bu yüzden dış açı $360 - 60 = 300$ derecedir. $180^\circ$'den büyük ve $360^\circ$'den küçük açıya içbükey açı denir.
+Aynı noktadan çıkan iki kol iki açı oluşturur: içeride küçük bir açı, dışarıda büyük bir açı. @fig:prot-reflex içindeki (a) resminde iç açı $60^\circ$'dir. İki açı bir tam dönüş yapar, bu yüzden dış açı $360 - 60 = 300$ derecedir. $180^\circ$'den büyük ve $360^\circ$'den küçük açıya içbükey açı denir.
 
 ::: figure fig:prot-reflex {fig=s7-prot-reflex width=0.95}
 (a) Kollar içeride $60^\circ$, dışarıda $300^\circ$ oluşturur. (b) $250^\circ$ çizmek için $110^\circ$ çizin ve açıyı dışarıda işaretleyin.

@@ -91,7 +91,7 @@ $PQRS$ paralelkenarında $\angle P = 58^\circ$, $PQ = 9$, $QR = 5$ ve köşegenl
 
 ## Paralel doğrular arasındaki uzaklık değişmez
 
-(a) özelliğinin iki paralel doğru için kullanışlı bir biçimi vardır.
+\(a) özelliğinin iki paralel doğru için kullanışlı bir biçimi vardır.
 
 ::: corollary cor:pgm-parallel-segments (Paralel doğrular arasındaki paralel doğru parçaları)
 $\ell$ ve $m$ paralel doğrular olsun. İki paralel doğru $\ell$'yi $A$ ve $B$ noktalarında, $m$'yi $D$ ve $C$ noktalarında kesiyorsa $AD = BC$ olur. Özellikle, bir ucu $\ell$ üzerinde, öbür ucu $m$ üzerinde olan ve $\ell$'ye dik olan bütün doğru parçalarının uzunluğu aynıdır.

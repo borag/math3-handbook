@@ -133,5 +133,5 @@ $\tilde{g}$, $g$'nin $\tilde{x}_0$'dan başlayan yükseltmesi, yani $\tilde{x}_1
 ::: check chk:covr-lifting
 1. $p \colon \tilde{X} \to X$ bir örtü dönüşümü ve $A \subseteq X$ bir alt uzay olsun. $p^{-1}(A) \to A$ kısıtlaması bir örtü dönüşümü müdür?
 2. $z \mapsto z^3$ dönüşümü için @eq:covr-fiber-action etkisiyle $1 \cdot [\omega_1]$, $1 \cdot [\omega_2]$ ve $1 \cdot [\omega_3]$'ü hesaplayın.
-3. Yol bağlantılı uzayların, $X$ basit bağlantılı olmak üzere, bir $p \colon \tilde{X} \to X$ örtü dönüşümünün bir yaprağı olduğunu göstermek için @prop:covr-sheets önermesini kullanın.
+3. Yol bağlantılı uzayların, $X$ basit bağlantılı olmak üzere, bir $p \colon \tilde{X} \to X$ örtü dönüşümünün tek bir yaprağı olduğunu göstermek için @prop:covr-sheets önermesini kullanın.
 :::

@@ -49,7 +49,7 @@ $A = L$ ve $A = R$ kümeleri $g$ ile sabit kalır. Toplamları $1 + \dots + p = 
 
 Şimdi $A$, bunlardan başka herhangi bir $p$ elemanlı küme olsun. Böylece $B = A \cap L$'nin $0 < t < p$ olacak biçimde $t$ elemanı vardır. $g$'nin her uygulaması $A$'nın toplamını $p$ modülünde $t$ kadar değiştirir: $B$'nin $t$ elemanının her biri 1 artar, yalnız $p$ elemanı 1 olur ve bu $1 - p \equiv 1$ değişimidir. Bu yüzden $A, g(A), \dots, g^{p-1}(A)$ kümelerinin toplamları, $\sigma$, $A$'nın toplamı olmak üzere $p$ modülünde $\sigma, \sigma + t, \dots, \sigma + (p - 1) t$ olur. $p$ asal ve $0 < t < p$ olduğu için bu $p$ sayının $p$ modülündeki kalanları farklıdır. Böylece $p$ kümenin hepsi farklıdır, $A$'nın yörüngesinin tam $p$ elemanı vardır ve bunlardan tek biri $p$ ile bölünen bir toplama sahiptir.
 
-Böylece $L$ ve $R$ dışındaki $\binom{2p}{p} - 2$ küme $p$ kümelik yörüngelere ayrılır, her yörüngede bir iyi küme vardır ve iki sabit küme de iyidir. Bu, formülü verir.
+Böylece $L$ ve $R$ dışındaki $\binom{2p}{p} - 2$ küme $p$ kümelik yörüngelere ayrılır, her yörüngede tek bir iyi küme vardır ve iki sabit küme de iyidir. Bu, formülü verir.
 :::
 
 @fig:bij-rotation, $p = 3$ durumunu gösteriyor. $\binom{6}{3} = 20$ küme, 3'er kümelik 6 yörünge ve iki sabit küme oluşturur ve $8$ kümenin toplamı 3 ile bölünür.

@@ -61,7 +61,7 @@ Parçalanma cismi $\mathbb{Q}(\zeta)$ cismidir, çünkü diğer kökler $\zeta$'
 
 ## Üç gerçek köklü bir kübik
 
-::: example ex:splf-cubic-one-root (Kökleri bir kökün polinomları olan bir kübik)
+::: example ex:splf-cubic-one-root (Kökleri tek bir kökün polinomları olan bir kübik)
 $f = x^3 - 3x + 1$ olsun. $f(1) = -1$ ve $f(-1) = 3$ olduğundan rasyonel kökü yoktur, bu yüzden $\mathbb{Q}$ üzerinde indirgenemezdir. $x = 2\cos\phi$ koyalım. $\cos 3\phi = 4\cos^3\phi - 3\cos\phi$ özdeşliği şunu verir:
 $$ f(2\cos\phi) = 2\cos 3\phi + 1 , $$
 ve bu ifade $\cos 3\phi = -1/2$ olduğunda sıfır olur. Böylece kökler şunlardır:

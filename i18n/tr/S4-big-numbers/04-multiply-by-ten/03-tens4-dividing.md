@@ -37,7 +37,7 @@ Okulda şimdi 4500 kurşun kalem var. Kalemleri 100'lük paketlere koyuyor. Kaç
 :::
 
 ::: example ex:tens4-divide (10'a, 100'e ve 1000'e bölme)
-(a) $6300 \div 10$'u, (b) $6300 \div 100$'ü ve (c) $72\,000 \div 1000$'i bulun.
+\(a) $6300 \div 10$'u, (b) $6300 \div 100$'ü ve (c) $72\,000 \div 1000$'i bulun.
 
 *Cevap.* (a) Bir 0 düşer: 630. Kontrol edin: $630 \times 10 = 6300$. (b) İki sıfır düşer: 63. Kontrol edin: $63 \times 100 = 6300$. (c) Üç sıfır düşer: 72. Kontrol edin: $72 \times 1000 = 72\,000$.
 :::

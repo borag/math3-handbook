@@ -46,7 +46,7 @@ $a$, $b$'den küçük değilse aynısı çıkarma için de doğrudur; bu durumda
 @fig:dadd-tenths-line içindeki sayı doğrusunda $\frac{a}{10}$, onda bir uzunluğunda $a$ adımdır ve $\frac{b}{10}$ aynı büyüklükte $b$ adım daha demektir. Birlikte $a + b$ adım eder, bu yüzden toplam $\frac{a + b}{10}$ olur. Yüzde birler için her onda biri 10 daha küçük adıma bölün ve aynı biçimde sayın. $a$ adımdan $b$ adım çıkarmak $a - b$ adım bırakır.
 :::
 
-Demek ki noktadan sonra bir rakamı olan iki ondalık gösterimi toplamak için kaçar onda bir olduklarını toplayabilir, sonra cevabı yine onda birlerle yazabiliriz. 13 onda bir 1.3'tür, 25 onda bir 2.5'tir.
+Demek ki noktadan sonra yalnız bir rakamı olan iki ondalık gösterimi toplamak için kaçar onda bir olduklarını toplayabilir, sonra cevabı yine onda birlerle yazabiliriz. 13 onda bir 1.3'tür, 25 onda bir 2.5'tir.
 
 ::: pitfall pit:dadd-point-seven (On üç onda bir 0.13 değildir)
 Bazı okurlar $0.6 + 0.7 = 0.13$ yazar. “6 artı 7 on üç” diye görürler ve 13'ü noktadan sonra yazarlar. Oysa 13 onda bir, 1 bütün olan 10 onda birden fazladır. Yani toplam 1'den büyüktür. 0.13 cevabı 13 yüzde birdir ve 0.6'dan küçüktür. Toplam, topladığınız sayılardan birinden küçük olamaz.

@@ -87,7 +87,7 @@ $1 \le m \le n$ ve $n \ge 2$ olmak üzere $G = K_{m,n}$ olsun ve parçaları $A$
 [[hypercube-graph|Küp]] $Q_d$ ve [[petersen-graph|Petersen çizgesi]] için eşitsizlik $\kappa(Q_d) \le d$ ve $\kappa \le 3$ verir. İkisinde de eşitlik vardır. Kısım 5 bunu Petersen çizgesi için, @exr:kcon-cube ise $Q_d$ için ispatlar. Bir makine her $S$ kümesini büyüklük sırasıyla deneyebilir, ama bu yaklaşık $2^n$ test gerektirir.
 
 ::: check chk:kcon-separators
-1. İki üçgenin bir köşeyi paylaşmasıyla oluşan çizgenin $\kappa$ ve $\kappa'$ değerlerini bulun.
+1. İki üçgenin tek bir köşeyi paylaşmasıyla oluşan çizgenin $\kappa$ ve $\kappa'$ değerlerini bulun.
 2. İki köşeli kümeleri deneyerek $\kappa(Q_3)$ değerini bulun: böyle hiçbir küme $Q_3$'ü neden bağlantısız yapmaz?
 3. $k$-bağlantılı bir çizgenin neden en az $k + 1$ köşesi ve en az $k(k + 1)/2$ ayrıtı vardır?
 :::

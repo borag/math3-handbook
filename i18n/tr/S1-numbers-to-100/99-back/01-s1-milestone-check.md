@@ -37,7 +37,7 @@ Yüzlük tablonun üç satırı. Dört kutuda sayı yok.
 13. @fig:s1-mile-shapes içindeki şekillere bakın. Her şeklin adını söyleyin. Kaç kenarı ve kaç köşesi olduğunu söyleyin.
 
 ::: figure fig:s1-mile-shapes {fig=s1-mile-shapes width=0.98}
-(a) ile (d) arasında dört düzlemsel şekil.
+\(a) ile (d) arasında dört düzlemsel şekil.
 :::
 
 14. @fig:s1-mile-measure içinde, bir kurdelenin altında ataşlar uç uca duruyor. Kurdele kaç ataş uzunluğundadır?

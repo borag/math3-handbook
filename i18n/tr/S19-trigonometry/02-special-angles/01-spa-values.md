@@ -16,7 +16,7 @@ $30^\circ$, $45^\circ$ ve $60^\circ$ açıları bu bölümün **özel açı**lar
 (a) Bir köşegen, kenarı 1 olan bir kareyi iki dik üçgene ayırır. Her birinin iki açısı $45^\circ$, dik kenarları 1 ve hipotenüsü $\sqrt2$'dir. (b) Bir yükseklik, kenarı 2 olan bir eşkenar üçgeni iki dik üçgene ayırır. Her birinin açıları $30^\circ$ ve $60^\circ$, hipotenüsü 2, dik kenarları 1 ve $\sqrt3$'tür.
 :::
 
-(a) resminde Pisagor bağıntısı köşegeni $\sqrt{1 + 1} = \sqrt2$ olarak verir. (b) resminde bir eşkenar üçgenin yüksekliği tabanı orta noktasında keser (@cor:cgr-isosceles-half), bu yüzden kısa dik kenar 1'dir. Pisagor bağıntısı yüksekliği $\sqrt{4 - 1} = \sqrt3$ olarak verir. Yarım üçgenin tepesindeki açı $60^\circ$'nin yarısıdır ve kısa dik kenar 1 onun karşısında bulunur. Bunlar, $s = 1$ için @prop:pyt-special içindeki bilgilerdir.
+\(a) resminde Pisagor bağıntısı köşegeni $\sqrt{1 + 1} = \sqrt2$ olarak verir. (b) resminde bir eşkenar üçgenin yüksekliği tabanı orta noktasında keser (@cor:cgr-isosceles-half), bu yüzden kısa dik kenar 1'dir. Pisagor bağıntısı yüksekliği $\sqrt{4 - 1} = \sqrt3$ olarak verir. Yarım üçgenin tepesindeki açı $60^\circ$'nin yarısıdır ve kısa dik kenar 1 onun karşısında bulunur. Bunlar, $s = 1$ için @prop:pyt-special içindeki bilgilerdir.
 
 ::: proposition prop:spa-values (Özel açıların oranları)
 $$ \sin 30^\circ = \frac12, \qquad \cos 30^\circ = \frac{\sqrt3}{2}, \qquad \tan 30^\circ = \frac{1}{\sqrt3} = \frac{\sqrt3}{3}, $$

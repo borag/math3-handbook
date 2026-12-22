@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Pürüzsüz bir dönüşüm eğrileri eğrilere taşır, bu yüzden teğet vektörleri de teğet vektörlere taşımalıdır. Türetmelerle bu bir satırda yapılır. Bu kısımda pürüzsüz bir dönüşümün diferansiyelini tanımlıyoruz, zincir kuralını ispatlıyoruz, sonra haritalarla her teğet uzaya koordinatlar yerleştiriyoruz. Sonuç şudur: $\dim T_pM = n$ ve bu koordinatlarda diferansiyel, N2'deki Jacobi matrisidir.
+Pürüzsüz bir dönüşüm eğrileri eğrilere taşır, bu yüzden teğet vektörleri de teğet vektörlere taşımalıdır. Türetmelerle bu tek bir satırda yapılır. Bu kısımda pürüzsüz bir dönüşümün diferansiyelini tanımlıyoruz, zincir kuralını ispatlıyoruz, sonra haritalarla her teğet uzaya koordinatlar yerleştiriyoruz. Sonuç şudur: $\dim T_pM = n$ ve bu koordinatlarda diferansiyel, N2'deki Jacobi matrisidir.
 
 ## Diferansiyel
 

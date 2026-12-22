@@ -44,7 +44,7 @@ Son olarak @lem:boot-normal-scale içinde $u = \frac{x}{\sigma}$ ve $c = \frac{\
 İspat, $\frac{1}{\sqrt n}$ mertebesinde bir uzaklık verir. Bu, normal yaklaşımın hatasıyla aynı mertebedir. Daha ince bir analiz, çarpık dağılımlarda studentlaştırılmış ortalamanın bootstrap'inin normal yaklaşımdan daha iyi olduğunu gösterir. Bu, @fig:boot-coverage içindeki bootstrap-t aralığının kapsamasıyla uyumludur. Bunu ispatlamıyoruz. @fig:boot-consistency, üstel örneklemler için iki fonksiyonu karşılaştırır.
 
 ::: figure fig:boot-consistency {fig=p2-boot-consistency width=0.82}
-Ortalaması 1 olan üstel dağılım için $\sqrt n(\bar X_n - 1)$ değerinin gerçek dağılım fonksiyonu (siyah) ve bir örneklemden $B = 4000$ ile elde edilen bootstrap dağılım fonksiyonu (mavi); $n = 10$, 50 ve 250 için. En büyük dikey uzaklıklar yaklaşık 0.065, 0.038 ve 0.010'dur.
+Ortalaması 1 olan üstel dağılım için $\sqrt n(\bar X_n - 1)$ değerinin gerçek dağılım fonksiyonu (siyah) ve tek bir örneklemden $B = 4000$ ile elde edilen bootstrap dağılım fonksiyonu (mavi); $n = 10$, 50 ve 250 için. En büyük dikey uzaklıklar yaklaşık 0.065, 0.038 ve 0.010'dur.
 :::
 
 ## Maksimum

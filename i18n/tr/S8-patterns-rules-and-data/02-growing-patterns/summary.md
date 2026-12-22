@@ -12,4 +12,4 @@ reviewed_by: ""
 - Bir örüntü birden fazla biçimde görülebilir. Kibrit çöpünden $n$ karelik bir sıra için $1 + 3 \times n$ çöp gerekir (@prop:grw-sticks).
 - Kare sayılar 1, 4, 9, 16 diye gider ve aralarındaki farklar tek sayılardır (@prop:grw-square-gaps).
 - Üçgensel sayılar 1, 3, 6, 10 diye gider ve $n$ satırlı olanı $n \times (n + 1) \div 2$'dir (@prop:grw-triangle).
-- 10. adım, 5. adımın iki katı değildir (@pit:grw-double).
+- 10\. adım, 5. adımın iki katı değildir (@pit:grw-double).

@@ -36,7 +36,7 @@ $\mathsf{2}$ kategorisi üzerindeki bir $P$ ön demeti, temsil edilebilir ön de
 Üç örnek aşağıdadır.
 
 1. *$\mathsf{2}$ üzerindeki ön demetler.* $\mathsf{2}$ üzerindeki bir ön demet bir $P(1) \to P(0)$ fonksiyonudur. @fig:kan-density içindeki gibi, $P(1)$'in her elemanı için $\mathsf{y}(1)$'in bir kopyasından ve $P(0)$'ın her elemanı için $\mathsf{y}(0)$'ın bir kopyasından yapıştırılır.
-2. *Çizgeler.* $s, t \colon 0 \to 1$ iki morfizması olan kategori için ön demetler yönlü çizgelerdir. Temsil edilebilir $\mathsf{y}(0)$ bir köşedir, $\mathsf{y}(1)$ ise iki farklı ucu olan bir ayrıttır. Teorem her çizgeyi, her köşe için bir köşeden ve her ayrıt için bir ayrıttan, kaynak ve hedef fonksiyonları boyunca yapıştırarak kurar.
+2. *Çizgeler.* $s, t \colon 0 \to 1$ iki morfizması olan kategori için ön demetler yönlü çizgelerdir. Temsil edilebilir $\mathsf{y}(0)$ tek bir köşedir, $\mathsf{y}(1)$ ise iki farklı ucu olan tek bir ayrıttır. Teorem her çizgeyi, her köşe için bir köşeden ve her ayrıt için bir ayrıttan, kaynak ve hedef fonksiyonları boyunca yapıştırarak kurar.
 3. *Gruplar.* Bir $G$ grubu için $\mathsf{B}G$ üzerindeki bir ön demet bir $X$ sağ $G$-kümesidir ve $\mathsf{y}(\ast)$, kendi üzerinde sağdan etki eden $G$'dir. $\operatorname{el}(X)$'in bir nesnesi bir $x$ elemanıdır ve bir $x' \to x$ morfizması $x g = x'$ olan bir $g$'dir. Demek ki $X$, her eleman için $G$'nin bir kopyasından yapıştırılır ve bir $x G$ yörüngesi, $x$'in sabitleyeni farkıyla $G$'dir.
 
 ## Yoneda gömmesi boyunca genişletme
@@ -78,6 +78,6 @@ Sinir, G5'in simpleksel yöntemlerinin başlangıç noktasıdır.
 
 ::: check chk:kan-density
 1. $P$, $\mathsf{2}$ üzerinde $P(1) = \{a, a'\}$ ve $P(0) = \{b\}$ olan ön demet olsun. $\operatorname{el}(P)$'nin nesnelerini ve birim olmayan morfizmalarını listeleyin.
-2. $P$, bir köşesi ve bir ilmeği olan çizge olsun. @fig:kan-yoneda-extension içindeki $F$ için $(\operatorname{Lan}_{\mathsf{y}} F)(P)$'yi açıklayın.
+2. $P$, yalnız bir köşesi ve bir ilmeği olan çizge olsun. @fig:kan-yoneda-extension içindeki $F$ için $(\operatorname{Lan}_{\mathsf{y}} F)(P)$'yi açıklayın.
 3. @fig:kan-yoneda-extension içindeki $F$ çizge funktörü için, $R(X)$'in bir $x$ köşesinden kendisine giden ayrıtlarını açıklayın.
 :::

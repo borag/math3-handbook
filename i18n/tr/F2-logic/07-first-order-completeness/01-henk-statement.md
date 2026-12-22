@@ -17,9 +17,9 @@ $T$, $\mathcal{L}$ içinde bir teori (@def:fnd-consistent-theory) ve $\sigma$ da
 
 İki biçim aynı şeyi söyler. (B)'yi varsayın ve $T \models \sigma$ olsun. $T \nvdash \sigma$ ise @sec:fnd-theories kısmında teorilere taşınan @prop:psc-consistent-iff olguları gereğince $T \cup \{\neg \sigma\}$ tutarlıdır. (B) gereğince bu teorinin bir $\mathfrak{A}$ modeli vardır. O zaman $\mathfrak{A} \models T$ ve $\mathfrak{A} \models \neg \sigma$ olur. Bu, $T \models \sigma$ ile çelişir. Demek ki $T \vdash \sigma$. Tersine, (A)'yı varsayın ve $T$'nin modeli olmasın. O zaman hiç model olmadığı için $T$'nin her modeli $\bot$'un da modelidir, yani $T \models \bot$. (A) gereğince $T \vdash \bot$ olur ve $T$ tutarsızdır. Bu, (B)'nin karşıt tersidir.
 
-(A) biçimi serbest değişkenli formülleri de kapsar. $\varphi$'nin serbest değişkenleri $x_1, \dots, x_n$ ise $T \models \varphi$ ancak ve ancak $T \models \forall x_1 \cdots \forall x_n \, \varphi$ ise doğrudur, çünkü aksiyomlar cümledir ve $\forall$ için olan madde bütün değerleri tarar. Ayrıca @prop:fnd-closure $n$ kez kullanılınca $T \vdash \varphi$ ancak ve ancak $T \vdash \forall x_1 \cdots \forall x_n \, \varphi$ ise doğrudur. Böylece cümleler için (A), formüller için de (A)'yı verir.
+\(A) biçimi serbest değişkenli formülleri de kapsar. $\varphi$'nin serbest değişkenleri $x_1, \dots, x_n$ ise $T \models \varphi$ ancak ve ancak $T \models \forall x_1 \cdots \forall x_n \, \varphi$ ise doğrudur, çünkü aksiyomlar cümledir ve $\forall$ için olan madde bütün değerleri tarar. Ayrıca @prop:fnd-closure $n$ kez kullanılınca $T \vdash \varphi$ ancak ve ancak $T \vdash \forall x_1 \cdots \forall x_n \, \varphi$ ise doğrudur. Böylece cümleler için (A), formüller için de (A)'yı verir.
 
-(A) biçimi, Gödel'in 1930'da kendi dönemindeki bir aksiyom ve kural sistemi için ifade ettiği biçimiyle Gödel'in tamlık teoremidir [@godel1930]. (B) biçimi model varlığı teoremidir ve ispatlayacağımız biçim budur. Sağlamlıkla birlikte iki yön, @fig:henk-two-directions içindeki resimde görüldüğü gibi, $\vdash$ ile $\models$ bağıntılarının aynı bağıntı olduğunu söyler.
+\(A) biçimi, Gödel'in 1930'da kendi dönemindeki bir aksiyom ve kural sistemi için ifade ettiği biçimiyle Gödel'in tamlık teoremidir [@godel1930]. (B) biçimi model varlığı teoremidir ve ispatlayacağımız biçim budur. Sağlamlıkla birlikte iki yön, @fig:henk-two-directions içindeki resimde görüldüğü gibi, $\vdash$ ile $\models$ bağıntılarının aynı bağıntı olduğunu söyler.
 
 ::: figure fig:henk-two-directions {fig=f2-henk-two-directions width=0.85}
 $T \vdash \sigma$ (türetimler, sonlu ağaçlar) ve $T \models \sigma$ (bütün modellerde doğruluk) bağıntıları. Sağlamlık soldan sağa gider (Bölüm 6), tamlık ise sağdan sola gider (bu bölüm). Alt satır (B) biçimi ve onun karşıtıdır: bir teori ancak ve ancak bir modeli varsa tutarlıdır. Orada tamlık soldan sağa, sağlamlık sağdan sola gider.
@@ -43,7 +43,7 @@ Adım 2 ve 4, Bölüm 4'ü tekrarlar. Adım 1 ve 3 yenidir ve Bölüm 6'nın $\e
 İspat bize, verilen bir sonucun türetimini nasıl bulacağımızı söylemez. Bölüm 4'ün ispatında olduğu gibi, hiçbir türetim yoksa bir karşı modelin var olduğunu gösterir. @sec:henk-consequences kısmı bu noktaya döner: teorem, türetim varsa başarıya ulaşan bir türetim araması verir, ama hiçbir arama türetimin olmadığı durumları da ayrıca saptayamaz.
 
 ::: check chk:henk-statement
-1. (B) biçimini kullanarak $\{\forall x \, P(x), \exists x \, \neg P(x)\}$ teorisinin tutarsız olduğunu, türetim yazmadan gösterin.
+1. \(B) biçimini kullanarak $\{\forall x \, P(x), \exists x \, \neg P(x)\}$ teorisinin tutarsız olduğunu, türetim yazmadan gösterin.
 2. Bir $T$ teorisinin iki elemanlı bir modeli ve üç elemanlı bir modeli vardır. $T$, $\forall x \, \forall y \, (x = y)$ cümlesini türetebilir mi? $T$ bunun değillemesini türetebilir mi?
 3. Bir $c$ sabiti, bir tekli $f$ fonksiyon sembolü ve bir tekli $P$ bağıntı sembolü olan dilde $\{\exists x \, P(x)\} \cup \{\neg P(t) : t \text{ kapalı terim}\}$ teorisi için adım 1'i atlarsak planın hangi adımı bozulur?
 :::

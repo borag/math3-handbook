@@ -16,7 +16,7 @@ Yatay bir sayı doğrusu çizin; pozitif sayılar 0'ın sağında olsun. Bu doğ
 
 ## Bir noktanın koordinatları
 
-Düzlemde bir $A$ noktası alın. $A$'dan geçen düşey bir doğru çizin. Bu doğru $x$ eksenini bir sayıda keser; bu sayıya $a$ deyin. $A$'dan geçen yatay bir doğru çizin. Bu doğru $y$ eksenini bir sayıda keser; bu sayıya $b$ deyin. Bunu $A(a, b)$ ya da $A = (a, b)$ diye yazarız. $a$ sayısı $A$'nın birinci koordinatı, $b$ sayısı da ikinci koordinatıdır. Orijin $(0, 0)$ noktasıdır.
+Düzlemde bir $A$ noktası alın. $A$'dan geçen düşey bir doğru çizin. Bu doğru $x$ eksenini tek bir sayıda keser; bu sayıya $a$ deyin. $A$'dan geçen yatay bir doğru çizin. Bu doğru $y$ eksenini tek bir sayıda keser; bu sayıya $b$ deyin. Bunu $A(a, b)$ ya da $A = (a, b)$ diye yazarız. $a$ sayısı $A$'nın birinci koordinatı, $b$ sayısı da ikinci koordinatıdır. Orijin $(0, 0)$ noktasıdır.
 
 @fig:quad-plot, $A(-2, 3)$ noktasını gösteriyor. $A$'dan geçen düşey doğru $x$ eksenini $-2$'de, $A$'dan geçen yatay doğru da $y$ eksenini 3'te keser. Birinci koordinat, noktanın sağa ya da sola ne kadar uzakta olduğunu söyler. İkinci koordinat, ne kadar yukarıda ya da aşağıda olduğunu söyler.
 

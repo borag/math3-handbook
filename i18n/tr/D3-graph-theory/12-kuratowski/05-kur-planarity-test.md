@@ -99,7 +99,7 @@ $G$'nin bir çiziminde $H$ üzerinde aynı yüzler varsa $H$'nin çizimine iyi d
 
 Doğrudan yazılmış bir program, her turda parçacıkları yeniden bulur. $m \le 3n - 6$ olduğundan $O(n)$ tur vardır ve her tur bağlanma noktalarını yüzlerle karşılaştırmak için $O(n^2)$ adım alır, bu yüzden test $O(n^3)$ adımda çalışır. Daha iyi bir kayıt tutma $O(n^2)$ verir. J. Hopcroft ve R. Tarjan, $O(n)$ adımda çalışan bir test buldu [@hopcroft1974].
 
-Bir çizge ancak ve ancak her bloğu düzlemselse düzlemseldir. Gerçekten de bir $x$ köşesini paylaşan iki çizim, @lem:kur-three-connected-reduction ispatındaki gibi yapıştırılabilir. Bu yüzden `Embed` fonksiyonu çizgeyi bloklara ayırır, testi her blokta çalıştırır ve çizimleri kesim köşelerinde birleştirir.
+Bir çizge ancak ve ancak her bloğu düzlemselse düzlemseldir. Gerçekten de yalnız bir $x$ köşesini paylaşan iki çizim, @lem:kur-three-connected-reduction ispatındaki gibi yapıştırılabilir. Bu yüzden `Embed` fonksiyonu çizgeyi bloklara ayırır, testi her blokta çalıştırır ve çizimleri kesim köşelerinde birleştirir.
 
 ## “Düzlemsel değil” cevabı için sertifika
 

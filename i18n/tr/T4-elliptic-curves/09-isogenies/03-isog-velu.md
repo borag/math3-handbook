@@ -15,7 +15,7 @@ $$ X(P) = x(P) + \sum_{T \in G,\ T \neq O} \bigl(x(P + T) - x(T)\bigr) . $$ {#eq
 $x(T)$ sabitleri, fonksiyonun $O$ yakınındaki açılımının $x$'inkiyle aynı biçimde başlamasını sağlar. Toplama formülleri bu fonksiyonu $x(P)$'nin rasyonel bir fonksiyonuna dönüştürür. Bu, Vélu'nun şu teoremini verir [@velu1971].
 
 ::: theorem thm:isog-velu (Vélu formülleri)
-$E$, @eq:isog-curve eğrisi ve $G$, $E(\overline{K})$ grubunun sonlu bir alt grubu olsun. $S$ kümesi, $Q \in G$, $Q \neq O$ olmak üzere her $\{Q, -Q\}$ çiftinden bir nokta içersin. $Q = (x_Q, y_Q) \in S$ için
+$E$, @eq:isog-curve eğrisi ve $G$, $E(\overline{K})$ grubunun sonlu bir alt grubu olsun. $S$ kümesi, $Q \in G$, $Q \neq O$ olmak üzere her $\{Q, -Q\}$ çiftinden tek bir nokta içersin. $Q = (x_Q, y_Q) \in S$ için
 $$ g_Q = f'(x_Q) , \qquad v_Q = \begin{cases} g_Q & \text{eğer } 2Q = O , \\ 2g_Q & \text{aksi hâlde} , \end{cases} \qquad u_Q = 4f(x_Q) , $$
 alın ve $v = \sum_{Q \in S} v_Q$ ile $w = \sum_{Q \in S}(u_Q + x_Qv_Q)$ olsun. O zaman
 $$ E' : \ y^2 = x^3 + a_2x^2 + (a_4 - 5v)x + (a_6 - 4a_2v - 7w) $$ {#eq:isog-velu-curve}

@@ -57,7 +57,7 @@ Sabit olmayan bir fonksiyonun $\nabla f(x) \ne 0$ olan bir noktası vardır ve o
 :::
 
 ::: solution exr:ncvx-pl-example
-$\lvert \sin x \rvert \le \lvert x \rvert$ olduğundan $f(x) \le x^2 + 3x^2 = 4x^2$'dir. $f'(x) = 2x + 3 \sin 2x$ türevi bir tek fonksiyondur, bu yüzden $x \ge 0$ olsun.
+$\lvert \sin x \rvert \le \lvert x \rvert$ olduğundan $f(x) \le x^2 + 3x^2 = 4x^2$'dir. $f'(x) = 2x + 3 \sin 2x$ türevi tek fonksiyondur, bu yüzden $x \ge 0$ olsun.
 
 1. $0 \le x \le \pi/2$ için $\sin 2x \ge 0$'dır, dolayısıyla $f'(x) \ge 2x \ge x/2$ olur.
 2. $\pi/2 \le x \le 2$ için $u = 2x - \pi \in [0, 4 - \pi]$ alın. O zaman $\sin 2x = -\sin u \ge -u$'dur, dolayısıyla $f'(x) \ge 2x - 3(2x - \pi) = 3\pi - 4x$ olur. $3\pi - 4x \ge x/2$ eşitsizliği de $x \le 2\pi/3 \approx 2.094$ için, dolayısıyla bütün aralıkta geçerlidir.

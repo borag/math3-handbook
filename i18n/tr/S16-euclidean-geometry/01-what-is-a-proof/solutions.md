@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:prf-why
-1. Evet, doğrulardan hiçbir üçü bir noktadan geçmediği sürece 16.
+1. Evet, doğrulardan hiçbir üçü aynı noktadan geçmediği sürece 16.
 2. $41^2 + 41 + 41 = 41 \cdot 43 = 1763$. Bu bir asal sayı değildir.
 3. Hayır: bir ölçüm gerekçeler listesinde yoktur. Evet: bir tanım bir gerekçedir.
 :::
@@ -158,7 +158,7 @@ $AB$ doğrusu üzerine $A$ 0'da ve $B$ $b > 0$'da olacak şekilde bir cetvel koy
 :::
 
 ::: hint exr:prf-four-point-model
-(b) şıkkında noktadan geçen doğruları sıralayın. Noktadan geçen bir doğru, ikinci noktası verilen doğru üzerinde değilse verilen doğruyu kesmez.
+\(b) şıkkında noktadan geçen doğruları sıralayın. Noktadan geçen bir doğru, ikinci noktası verilen doğru üzerinde değilse verilen doğruyu kesmez.
 :::
 
 ::: solution exr:prf-four-point-model

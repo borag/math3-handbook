@@ -26,7 +26,7 @@ Kâğıttan dik üçgenin dört kopyasını kesin. Sonra kenarı $a + b$ olan ik
 Aynı dört dik üçgenle kenarı $a + b$ olan iki kare. (a) Üçgenler dört köşede durur ve ortada kenarı $c$ olan bir şekil bırakır. (b) Üçgenler $a$ ile $b$ kenarlı iki dikdörtgen oluşturur ve kenarı $a$ olan bir kare ile kenarı $b$ olan bir kare bırakır.
 :::
 
-(a) şeklinde büyük karenin her kenarı $a$ uzunluğunda bir parçaya ve $b$ uzunluğunda bir parçaya bölünür. Karenin çevresinde dolaşırken parçalar hep aynı sırayla gelir. Dört üçgen köşelere oturur ve hipotenüsleri ortada dört kenarı $c$ uzunluğunda olan bir şekil oluşturur. (b) şeklinde üçgenler iki köşede iki dikdörtgen oluşturur. Geriye kenarı $a$ olan bir kare ile kenarı $b$ olan bir kare kalır.
+\(a) şeklinde büyük karenin her kenarı $a$ uzunluğunda bir parçaya ve $b$ uzunluğunda bir parçaya bölünür. Karenin çevresinde dolaşırken parçalar hep aynı sırayla gelir. Dört üçgen köşelere oturur ve hipotenüsleri ortada dört kenarı $c$ uzunluğunda olan bir şekil oluşturur. (b) şeklinde üçgenler iki köşede iki dikdörtgen oluşturur. Geriye kenarı $a$ olan bir kare ile kenarı $b$ olan bir kare kalır.
 
 ::: proof
 İki büyük karenin alanı aynıdır: $(a + b)^2$. Her birinde alanı aynı olan dört üçgen vardır. Dört üçgeni ikisinden de çıkarın. (a) şeklinde iç şekil kalır. (b) şeklinde alanları $a^2$ ve $b^2$ olan iki kare kalır. Eşit alanlardan eşit alanlar çıkarılırsa eşit alanlar kalır. Demek ki (a) şeklindeki iç şeklin alanı $a^2 + b^2$'dir.

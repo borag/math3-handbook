@@ -39,7 +39,7 @@ $100 = 10 \times 10$ olduğu için 100 ile çarpmak, @fig:tens4-machine içindek
 Bunu Bölüm 1'de gördünüz. Bin tane bin bir milyondur: $1000 \times 1000 = 1\,000\,000$. 1000'deki 1 sola doğru üç basamak kayar, binler basamağından milyonlar basamağına.
 
 ::: example ex:tens4-hundred-times (100 ile çarpma ve 1000 ile çarpma)
-(a) $125 \times 100$'ü, (b) $52 \times 1000$'i ve (c) $100 \times 80$'i bulun.
+\(a) $125 \times 100$'ü, (b) $52 \times 1000$'i ve (c) $100 \times 80$'i bulun.
 
 *Cevap.* (a) Rakamlar sola doğru iki basamak kayar: $12\,500$. (b) Rakamlar sola doğru üç basamak kayar: $52\,000$. (c) $100 \times 80$, $80 \times 100$ ile aynıdır. 8 ve 0 rakamları iki basamak kayar: 8000.
 :::

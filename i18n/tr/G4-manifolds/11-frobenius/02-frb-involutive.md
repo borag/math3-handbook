@@ -55,7 +55,7 @@ $X$ ve $Y$, $\ker\theta$ içinde olsun. @eq:dfm-invariant-formula değişmez for
 $$ d\theta(X, Y) = X\big( \theta(Y) \big) - Y\big( \theta(X) \big) - \theta([X, Y]) = -\theta([X, Y]) . $$
 olur. $\ker\theta_p$ içindeki her vektör, $\ker\theta$ içindeki bir alanın $p$'deki değeridir. Bu alan, @eq:frb-kernel-frame çatısının sabit katsayılı bir bileşimidir. Demek ki $\ker\theta$ ancak ve ancak her $p$ için $d\theta_p$, $\ker\theta_p \times \ker\theta_p$ üzerinde sıfır oluyorsa involütiftir.
 
-Gerisi bir noktadaki doğrusal cebirdir. $T_pM$ için, $e_1, \dots, e_{n-1}$ elemanları $\ker\theta_p$ içinde olan bir $e_1, \dots, e_n$ tabanı seçin ve $e^1, \dots, e^n$ dual tabanı, $\theta_p = e^n$ olacak şekilde ölçekleyin. Şöyle yazın:
+Gerisi tek bir noktadaki doğrusal cebirdir. $T_pM$ için, $e_1, \dots, e_{n-1}$ elemanları $\ker\theta_p$ içinde olan bir $e_1, \dots, e_n$ tabanı seçin ve $e^1, \dots, e^n$ dual tabanı, $\theta_p = e^n$ olacak şekilde ölçekleyin. Şöyle yazın:
 $$ d\theta_p = \sum_{i < j < n} c_{ij} \, e^i \wedge e^j + \sum_{i < n} b_i \, e^i \wedge e^n . $$
 O zaman $d\theta_p$, ancak ve ancak bütün $c_{ij} = 0$ ise $\ker\theta_p$ üzerinde sıfır olur. Ayrıca $\theta_p \wedge d\theta_p = \sum_{i < j < n} c_{ij} \, e^n \wedge e^i \wedge e^j$ olur ve bu $3$-kovektörler bağımsızdır. Yani $p$ noktasında ancak ve ancak bütün $c_{ij} = 0$ ise $\theta \wedge d\theta = 0$ olur. O zaman $\beta = \sum b_i e^i$ ile $d\theta = \beta \wedge \theta$ olur ve taban yerine yerel çatı kullanmak $\beta$'yı pürüzsüz yapar. Tersine, $d\theta = \beta \wedge \theta$ ise $\theta \wedge d\theta = 0$ olur.
 :::

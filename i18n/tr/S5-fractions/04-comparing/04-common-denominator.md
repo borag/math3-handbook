@@ -37,8 +37,8 @@ Fikir şudur: parçaları yeniden kesip daha küçük eşit parçalar elde ederi
 Aynı büyüklükte iki kare. Her biri 28 eşit küçük dikdörtgene kesilmiştir. (a) 4 sütunun 3'ü boyalıdır: 21 küçük dikdörtgen. (b) 7 satırın 5'i boyalıdır: 20 küçük dikdörtgen.
 :::
 
-- (a) şeklinde 4 sütunun 3'ü boyalıdır. Bu $\frac{3}{4}$ kesridir. Her sütunda 7 küçük dikdörtgen vardır, bu yüzden boyalı kısım $3 \times 7 = 21$ küçük dikdörtgendir: $\frac{3}{4} = \frac{21}{28}$.
-- (b) şeklinde 7 satırın 5'i boyalıdır. Bu $\frac{5}{7}$ kesridir. Her satırda 4 küçük dikdörtgen vardır, bu yüzden boyalı kısım $5 \times 4 = 20$ küçük dikdörtgendir: $\frac{5}{7} = \frac{20}{28}$.
+- \(a) şeklinde 4 sütunun 3'ü boyalıdır. Bu $\frac{3}{4}$ kesridir. Her sütunda 7 küçük dikdörtgen vardır, bu yüzden boyalı kısım $3 \times 7 = 21$ küçük dikdörtgendir: $\frac{3}{4} = \frac{21}{28}$.
+- \(b) şeklinde 7 satırın 5'i boyalıdır. Bu $\frac{5}{7}$ kesridir. Her satırda 4 küçük dikdörtgen vardır, bu yüzden boyalı kısım $5 \times 4 = 20$ küçük dikdörtgendir: $\frac{5}{7} = \frac{20}{28}$.
 
 21, 20'den büyüktür. Yani $\frac{3}{4} > \frac{5}{7}$. A sürahisinde daha çok meyve suyu var. Fark bir küçük dikdörtgendir, yani bir sürahinin $\frac{1}{28}$ kadarıdır. Göz bunu bu yüzden göremedi. Kim'in “büyük sayılar, büyük kesir” fikri yanlış cevap verdi.
 

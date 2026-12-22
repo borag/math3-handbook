@@ -72,7 +72,7 @@ $R = \mathbb{F}_2[C_4]$ ve $R' = \mathbb{F}_2[C_2 \times C_2]$ olsun; burada $C_
 
 ::: exercise exr:jrad-commutative-artinian {level=3}
 1. Değişmeli bir Artin halkasının yerel halkaların sonlu bir çarpımı olduğunu gösterin. (İpucu: $R/J(R)$'nin idempotentlerini kaldırın.)
-2. $R = k[x]/(x^2(x - 1))$ halkasını yerel halkaların çarpımı olarak yazın. $R/J(R)$'nin $x$ idempotentinden başlayın ve onu @alg:jrad-lift algoritmasının bir adımıyla kaldırın.
+2. $R = k[x]/(x^2(x - 1))$ halkasını yerel halkaların çarpımı olarak yazın. $R/J(R)$'nin $x$ idempotentinden başlayın ve onu @alg:jrad-lift algoritmasının tek bir adımıyla kaldırın.
 :::
 
 ::: exercise exr:jrad-lift-conjugate {level=3}

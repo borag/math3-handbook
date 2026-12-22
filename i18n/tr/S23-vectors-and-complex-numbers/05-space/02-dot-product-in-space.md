@@ -27,7 +27,7 @@ $$ \cos\theta = \frac{\mathbf{u} \cdot \mathbf{v}}{\lVert \mathbf{u} \rVert \, \
 :::
 
 ::: proof
-$\overrightarrow{OU} = \mathbf{u}$ ve $\overrightarrow{OV} = \mathbf{v}$ olsun. $O$, $U$ ve $V$ bir doğru üzerinde değilse aynı düzlemde bulunurlar ve $O$ noktasındaki açısı $\theta$ olan bir üçgen oluştururlar. Geometriden kosinüs teoremi şunu verir:
+$\overrightarrow{OU} = \mathbf{u}$ ve $\overrightarrow{OV} = \mathbf{v}$ olsun. $O$, $U$ ve $V$ aynı doğru üzerinde değilse aynı düzlemde bulunurlar ve $O$ noktasındaki açısı $\theta$ olan bir üçgen oluştururlar. Geometriden kosinüs teoremi şunu verir:
 $$ UV^2 = OU^2 + OV^2 - 2 \cdot OU \cdot OV \cos\theta. $$
 İç çarpımın kurallarına göre $UV^2 = \lVert \mathbf{v} - \mathbf{u} \rVert^2 = (\mathbf{v} - \mathbf{u}) \cdot (\mathbf{v} - \mathbf{u}) = \lVert \mathbf{u} \rVert^2 + \lVert \mathbf{v} \rVert^2 - 2\,\mathbf{u} \cdot \mathbf{v}$. İki denklemi karşılaştırın: $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$. $O$, $U$ ve $V$ bir doğru üzerindeyse $k \ne 0$ için $\mathbf{v} = k\mathbf{u}$ olur ve $\theta$, $k > 0$ için $0^\circ$, $k < 0$ için $180^\circ$ olur. O zaman @eq:space-angle eşitliğinin iki tarafı da $k / |k| = \pm 1$ olur. Son olarak, $\theta = 90^\circ$ olur ancak ve ancak $\cos\theta = 0$ ise, yani $\mathbf{u} \cdot \mathbf{v} = 0$ ise.
 :::

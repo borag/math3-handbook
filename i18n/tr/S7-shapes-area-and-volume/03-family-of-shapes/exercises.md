@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:shp-names {level=1}
-(a) 3 kenarlı, (b) 4 kenarlı, (c) 5 kenarlı, (d) 6 kenarlı ve (e) 8 kenarlı bir çokgenin adını yazın. Her birinin kaç köşesi var?
+\(a) 3 kenarlı, (b) 4 kenarlı, (c) 5 kenarlı, (d) 6 kenarlı ve (e) 8 kenarlı bir çokgenin adını yazın. Her birinin kaç köşesi var?
 :::
 
 ::: exercise exr:shp-sort-practice {level=1}

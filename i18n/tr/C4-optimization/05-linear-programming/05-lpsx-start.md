@@ -89,7 +89,7 @@ if t.Value().Sign() > 0 { // no x ≥ 0 has Ax = b
 @eq:lpsx-diet-standard diyet probleminde birinci aşama, yapay değişkenlerin $4$, $3$ ve $6$ olduğu ve toplamın $13$ olduğu $x = 0$ noktasında başlar. Dantzig kuralı $x_2$'yi tabana alır ve oran testi onu üçüncü satırın karşılandığı $x_2 = 2$ değerinde durdurur. İki pivot daha toplamı önce $\frac15$'e, sonra $0$'a indirir ve $(\frac32, \frac32)$ köşesine gelinir. İkinci aşama burada, @fig:lpsx-tableau içindeki ikinci tabloyla başlar ve bir pivot $(1, 2)$ noktasını verir. @fig:lpsx-phase-one yolu gösterir. `TestDietTwoPhase` testi pivot sayılarını, $3$ ve $1$'i kontrol eder.
 
 ::: figure fig:lpsx-phase-one {fig=c4-lpsx-phase-one width=0.75}
-Diyet probleminde iki aşamalı yöntem. Birinci aşama orijinden $(0, 2)$'ye, $(\frac65, \frac85)$'e ve $(\frac32, \frac32)$'e gider ve yapay değişkenlerin toplamı $13$'ten $3$'e, $\frac15$'e ve $0$'a düşer. İlk üç nokta bölgenin dışındadır. İkinci aşama sonra bir pivotla optimal köşe $(1, 2)$'ye ulaşır.
+Diyet probleminde iki aşamalı yöntem. Birinci aşama orijinden $(0, 2)$'ye, $(\frac65, \frac85)$'e ve $(\frac32, \frac32)$'e gider ve yapay değişkenlerin toplamı $13$'ten $3$'e, $\frac15$'e ve $0$'a düşer. İlk üç nokta bölgenin dışındadır. İkinci aşama sonra tek bir pivotla optimal köşe $(1, 2)$'ye ulaşır.
 :::
 
 Şimdi Bölüm 1'deki bütçeyi diyet problemine dördüncü satır olarak ekleyin: $3x_1 + 2x_2 + s_4 = 6$. Birinci aşama üç pivottan sonra $w^* = 1$ ile biter ve çarpanları şunu verir:

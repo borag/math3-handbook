@@ -22,7 +22,7 @@ Bir doğru parçasının [[length|uzunluğu]] vardır. Onu S2, Bölüm 9'daki gi
 
 @fig:pla-opening içindeki denizin kıyısı bitmez. Matematikte **doğru**, iki yönde de sonsuza kadar giden düz bir yoldur. Uçları yoktur, bu yüzden uzunluğu da yoktur. Bir doğrunun yalnızca bir parçasını çizebiliriz. Bu yüzden bir parça çizer ve her uca bir ok başı koyarız. Ok başları şunu söyler: “Bu devam ediyor.” Bir doğruyu üzerindeki iki noktayla adlandırırız, bu yüzden C ve D'den geçen doğru CD doğrusudur.
 
-Deniz fenerinin ışık huzmesi bu ikisinin arasındadır. Lambadan başlar ve bir yönde devam eder. Bir noktadan başlayıp bir yönde sonsuza kadar giden düz yola **ışın** denir. Onu tek bir ok başıyla çizeriz. Bir ışını başlangıç noktasıyla ve üzerindeki bir noktayla adlandırırız ve başlangıç noktasını önce yazarız. @fig:pla-three-kinds üç çeşit düz yolu gösteriyor.
+Deniz fenerinin ışık huzmesi bu ikisinin arasındadır. Lambadan başlar ve bir yönde devam eder. Bir noktadan başlayıp yalnız bir yönde sonsuza kadar giden düz yola **ışın** denir. Onu tek bir ok başıyla çizeriz. Bir ışını başlangıç noktasıyla ve üzerindeki bir noktayla adlandırırız ve başlangıç noktasını önce yazarız. @fig:pla-three-kinds üç çeşit düz yolu gösteriyor.
 
 ::: figure fig:pla-three-kinds {fig=s7-pla-three-kinds width=0.85}
 (a) AB doğru parçası iki ucunda da biter. (b) CD doğrusu iki noktanın ötesine de devam eder. (c) EF ışını E'den başlar ve F'nin ötesine devam eder.

@@ -106,7 +106,7 @@ F4.Sol.FibersStatement.{u_1, u_2, u_3} (K : Type u_1) (V : Type u_2) (W : Type u
   [Module K V] [AddCommGroup W] [Module K W] : Prop
 ```
 
-(b) şıkkında sonlu boyutluluk hipotezleri bir koşullu önermenin öncülleri olarak görünür, çünkü `Prop` tipinde bir tanım `:=` işaretinden sonra tip sınıfı örneği argümanı alamaz. Başka bir yol, onları `variable` satırına koymaktır.
+\(b) şıkkında sonlu boyutluluk hipotezleri bir koşullu önermenin öncülleri olarak görünür, çünkü `Prop` tipinde bir tanım `:=` işaretinden sonra tip sınıfı örneği argümanı alamaz. Başka bir yol, onları `variable` satırına koymaktır.
 :::
 
 ::: solution exr:fla-read-statement

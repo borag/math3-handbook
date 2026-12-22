@@ -68,7 +68,7 @@ Tanımlar, her tür önermenin ispatının ne yapması gerektiğini söyler.
 
 1. $\exists x \, P(x)$ önermesini ispatlamak için tanım kümesinden bir $a$ nesnesi bulun ve $P(a)$'nın doğru olduğunu gösterin. $a$'ya tanık deriz. $\exists n \in \mathbb{N}, \; n^2 = 49$ için tanık 7'dir.
 2. Sonsuz bir tanım kümesinde $\forall x \, P(x)$ önermesini ispatlamak için nesneleri tek tek kontrol edemezsiniz. Tanım kümesinden keyfî bir $a$ nesnesi alırsınız, yani tanım kümesinde olmasından başka hiçbir şey varsaymadığınız bir nesne. Sonra $P(a)$'yı, böyle her $a$ için işleyen gerekçelerle ispatlarsınız. @ex:quant-number-statements örneğindeki madde 4 bu türden bir ispattır.
-3. $\forall x \, P(x)$ önermesinin yanlış olduğunu göstermek için $P(a)$'nın yanlış olduğu bir $a$ nesnesi verin. Böyle bir $a$, okul cebirindeki gibi bir karşı örnektir. @ex:quant-number-statements örneğindeki madde 5, $\tfrac12$ karşı örneğini kullandı.
+3. $\forall x \, P(x)$ önermesinin yanlış olduğunu göstermek için $P(a)$'nın yanlış olduğu bir $a$ nesnesi vermeniz yeter. Böyle bir $a$, okul cebirindeki gibi bir karşı örnektir. @ex:quant-number-statements örneğindeki madde 5, $\tfrac12$ karşı örneğini kullandı.
 4. $\exists x \, P(x)$ önermesinin yanlış olduğunu göstermek için her $a$ için $P(a)$'nın yanlış olduğunu göstermelisiniz. Bu “her” içeren bir önermedir ve nedenini @sec:negating-quantifiers açıklar.
 
 Kaç tane olursa olsun, örnekler sonsuz bir tanım kümesinde “her” içeren bir önermeyi hiçbir zaman ispatlamaz. $n^2 + n + 41$ polinomu $n = 0, 1, 2, \dots, 39$ için bir asal sayı verir, ama $n = 40$ için vermez ve Bölüm 3 bu hikâyeyi anlatır.

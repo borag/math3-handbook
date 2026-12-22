@@ -10,7 +10,7 @@ Tuan'ın 20 parası var ve her hafta 5 biriktiriyor. Lan'ın 12 parası var ve o
 
 ## Üç durum
 
-@fig:tcs-three-cases, bir düzlemdeki iki doğrunun durabileceği üç biçimi gösteriyor. Doğrular bir noktada kesişebilir. Paralel olabilir ve ortak noktaları olmaz. Ya da iki denklem aynı doğruyu verebilir, o zaman doğrunun her noktası ortaktır.
+@fig:tcs-three-cases, bir düzlemdeki iki doğrunun durabileceği üç biçimi gösteriyor. Doğrular tek bir noktada kesişebilir. Paralel olabilir ve ortak noktaları olmaz. Ya da iki denklem aynı doğruyu verebilir, o zaman doğrunun her noktası ortaktır.
 
 ::: figure fig:tcs-three-cases {fig=s14-tcs-three-cases width=0.95}
 Üç sistem. Solda: $y = x + 1$ ve $y = -x + 3$ doğruları $(1, 2)$ noktasında kesişir, tek çözüm vardır. Ortada: $y = \tfrac{1}{2}x + 2$ ve $y = \tfrac{1}{2}x - 1$ paraleldir, çözüm yoktur. Sağda: $x + 2y = 2$ ve $2x + 4y = 4$ aynı doğruyu verir, sonsuz çoklukta çözüm vardır.

@@ -89,7 +89,7 @@ Bu bir karşı örnektir. $(x - 1)(x - 2)(x - 3) \cdots (x - 100)$ polinomunun $
 :::
 
 ::: pitfall pit:rft-exactly-n
-Teorem “en fazla $n$ kök” der, “tam $n$ kök” demez. $x^3 + x$ kübiğinin bir gerçek kökü vardır, $x^2 + 1$ ikinci dereceden polinomunun hiç kökü yoktur. Derecesi $n$ olan bir polinomun $n$'den az kökü olabilir, bu yüzden $n$'den az kök içeren bir liste eksiksiz olabilir. Ama $n$ kök bulduğunuzda başka kök yoktur.
+Teorem “en fazla $n$ kök” der, “tam $n$ kök” demez. $x^3 + x$ kübiğinin tek bir gerçek kökü vardır, $x^2 + 1$ ikinci dereceden polinomunun hiç kökü yoktur. Derecesi $n$ olan bir polinomun $n$'den az kökü olabilir, bu yüzden $n$'den az kök içeren bir liste eksiksiz olabilir. Ama $n$ kök bulduğunuzda başka kök yoktur.
 :::
 
 ::: check chk:rft-at-most-n

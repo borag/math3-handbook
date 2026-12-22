@@ -34,7 +34,7 @@ ve başlangıcı işaretlenmiş, uzunluğu $n \ge 1$ olan kapalı yürüyüşler
 ::: lean thm:tfm-transfer
 :::
 
-Bir nesne kümesini üç adımda sayan yönteme **transfer matrisi yöntemi** (transfer matrix method) denir. Önce durumları seçin: boyutu $n$ olan her nesne durum çizgesinde uzunluğu $n$ olan bir yürüyüş olsun ve her yürüyüş bir nesne olsun. Sonra, başka bir parametreyi kaydeden bir ağırlıkla transfer matrisini yazın. Son olarak üreteç fonksiyonu @thm:tfm-transfer ile okuyun. Nesneler çoğu zaman bir $S$ durum kümesinde başlayıp bir $T$ kümesinde biten yürüyüşlerdir. O zaman üreteç fonksiyon, $(I - xA)^{-1}$ matrisinin $i \in S$ ve $j \in T$ olan $(i, j)$ elemanlarının toplamıdır. Bu, $\mathbf{u}^{\mathsf T} (I - xA)^{-1} \mathbf{v}$ ifadesidir. Burada sıfır ve birlerden oluşan $\mathbf{u}$ ve $\mathbf{v}$ vektörleri $S$ ve $T$'yi işaretler.
+Bir nesne kümesini üç adımda sayan yönteme **transfer matrisi yöntemi** (transfer matrix method) denir. Önce durumları seçin: boyutu $n$ olan her nesne durum çizgesinde uzunluğu $n$ olan bir yürüyüş olsun ve her yürüyüş tek bir nesne olsun. Sonra, başka bir parametreyi kaydeden bir ağırlıkla transfer matrisini yazın. Son olarak üreteç fonksiyonu @thm:tfm-transfer ile okuyun. Nesneler çoğu zaman bir $S$ durum kümesinde başlayıp bir $T$ kümesinde biten yürüyüşlerdir. O zaman üreteç fonksiyon, $(I - xA)^{-1}$ matrisinin $i \in S$ ve $j \in T$ olan $(i, j)$ elemanlarının toplamıdır. Bu, $\mathbf{u}^{\mathsf T} (I - xA)^{-1} \mathbf{v}$ ifadesidir. Burada sıfır ve birlerden oluşan $\mathbf{u}$ ve $\mathbf{v}$ vektörleri $S$ ve $T$'yi işaretler.
 
 ## Yan yana iki 1 içermeyen kelimeler
 
@@ -62,7 +62,7 @@ Solda: $C_5$ döngüsünün, işaretli $v_1$ köşesinden başlayan, üç renkle
 $$ Q(x) = \bigl(1 - (q - 1)x\bigr)(1 + x)^{q-1} , \qquad \frac{-x Q'(x)}{Q(x)} = \frac{(q - 1)x}{1 - (q - 1)x} - \frac{(q - 1)x}{1 + x} . $$
 $x^n$'nin katsayısı, $C_n$ için uygun boyamaların sayısını verir:
 $$ \operatorname{tr}(A^n) = (q - 1)^n + (-1)^n (q - 1) . $$ {#eq:tfm-cycle-colourings}
-$q = 3$ ve $n = 5$ için bu $32 - 2 = 30$ eder. Bir yol ile bir döngü bir ayrıtla farklıdır ve $(-1)^n (q - 1)$ terimi, kapatan ayrıt için yapılan düzeltmedir.
+$q = 3$ ve $n = 5$ için bu $32 - 2 = 30$ eder. Bir yol ile bir döngü yalnız bir ayrıtla farklıdır ve $(-1)^n (q - 1)$ terimi, kapatan ayrıt için yapılan düzeltmedir.
 
 ## Öbeklerinin uzunluğu tek sayı olan kelimeler
 

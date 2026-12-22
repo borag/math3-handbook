@@ -146,7 +146,7 @@ for it := 0; it < 10; it++ {
 }
 ```
 
-Üretim kodları daha da ileri gider. Üç aşamalı Radau IIA'nın $A$ matrisinin bir gerçek özdeğeri ve bir karmaşık özdeğer çifti vardır. Taban değişimi, $I - h A \otimes J$'yi boyutu $n$ olan bir gerçek ve bir karmaşık sisteme ayırır. Bunun maliyeti, boyutu $3 n$ olan tam sistemin maliyetinin yaklaşık beşte biridir [@hairer1996, Kısım IV.8]. `Radau` fonksiyonumuz adım uzunluğunu adım ikileme ile kontrol eder: bir adımı iki yarım adımla karşılaştırır ve aradaki farkın $2^{5} - 1$'e bölümü hatayı kestirir. Bu basit ve güvenlidir, ama kabul edilen her adım için üç adıma mal olur. Robertson problemi için bağıl toleransı $10^{-6}$ alırsak @fig:stf-robertson içindeki resimde görülen 23 adımı atar.
+Üretim kodları daha da ileri gider. Üç aşamalı Radau IIA'nın $A$ matrisinin tek bir gerçek özdeğeri ve bir karmaşık özdeğer çifti vardır. Taban değişimi, $I - h A \otimes J$'yi boyutu $n$ olan bir gerçek ve bir karmaşık sisteme ayırır. Bunun maliyeti, boyutu $3 n$ olan tam sistemin maliyetinin yaklaşık beşte biridir [@hairer1996, Kısım IV.8]. `Radau` fonksiyonumuz adım uzunluğunu adım ikileme ile kontrol eder: bir adımı iki yarım adımla karşılaştırır ve aradaki farkın $2^{5} - 1$'e bölümü hatayı kestirir. Bu basit ve güvenlidir, ama kabul edilen her adım için üç adıma mal olur. Robertson problemi için bağıl toleransı $10^{-6}$ alırsak @fig:stf-robertson içindeki resimde görülen 23 adımı atar.
 
 ::: check chk:stf-implicit-rk
 1. $s = 1$ ve $c_1 = \theta$ düğümlü kolokasyon yönteminin tablosunu bulun.

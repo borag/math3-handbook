@@ -91,7 +91,7 @@ $100/y$ yakıt tüketiminin 1000 libre cinsinden ağırlık üzerine regresyon k
 
 ## Konuşalım
 
-1. 10. dereceden polinomun $R^2$'si kübik spline'ınkinden yüksektir. Hangisini rapor ederdiniz ve neden?
+1. 10\. dereceden polinomun $R^2$'si kübik spline'ınkinden yüksektir. Hangisini rapor ederdiniz ve neden?
 2. Bir meslektaşınız, Cook uzaklığı en büyük olan beş otomobili çıkarıp yeniden uyduruyor. Bu ne zaman dürüsttür, ne zaman değildir?
 3. Huber kestiricisi normal modelde etkinliğin $\%5$'inden vazgeçer. Bu ne zaman iyi bir bedeldir?
 4. Bir otomobil dergisi hangi otomobillerin “ağırlığına göre kötü” olduğunu söylemek istiyor. En küçük kareler doğrusunu mu, Huber doğrusunu mu, yoksa 0.1 regresyon kantilini mi kullanmalıdır?

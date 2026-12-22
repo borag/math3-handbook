@@ -94,7 +94,7 @@ Değişiklik yapılmazsa algoritma, @thm:grd-rado-edmonds ispatındaki gibi bir 
 
 ::: solution exr:grd-uniform-transversal
 1. Büyüklüğü en çok $k$ olan bir kümenin alt kümelerinin büyüklüğü en çok $k$'dir. $|I| < |J| \le k$ ise $J \setminus I$'nın herhangi bir elemanı eklenebilir. Rank $r(A) = \min(|A|, k)$'dır.
-2. Kısmi bir transversal, $E$ ile $\{1, \dots, k\}$ arasındaki iki parçalı çizgenin bir eşlemesinin kapsadığı eleman kümesidir. Bunun bir alt kümesi, eşlemenin bir parçası tarafından kapsanır. $I$ ve $J$, $M_I$ ve $M_J$ eşlemeleriyle kapsansın ve $|I| < |J|$ olsun. $M_I \triangle M_J$ simetrik farkı, ayrıtları sırayla değişen yollardan ve döngülerden oluşur. $|M_J| > |M_I|$ olduğundan bir yolun $M_J$'den bir ayrıtı $M_I$'den fazladır. Uçları farklı taraflardadır ve $E$ içindeki $e$ ucu $M_J$ ile kapsanır ama $M_I$ ile kapsanmaz, yani $e \in J \setminus I$'dır. Yolun ayrıtlarını $M_I$ içinde değiştirmek, $I \cup \{e\}$'i kapsayan bir eşleme verir.
+2. Kısmi bir transversal, $E$ ile $\{1, \dots, k\}$ arasındaki iki parçalı çizgenin bir eşlemesinin kapsadığı eleman kümesidir. Bunun bir alt kümesi, eşlemenin bir parçası tarafından kapsanır. $I$ ve $J$, $M_I$ ve $M_J$ eşlemeleriyle kapsansın ve $|I| < |J|$ olsun. $M_I \triangle M_J$ simetrik farkı, ayrıtları sırayla değişen yollardan ve döngülerden oluşur. $|M_J| > |M_I|$ olduğundan bir yolda $M_J$ ayrıtlarının sayısı $M_I$ ayrıtlarının sayısından bir fazladır. Bu yolun uçları farklı taraflardadır ve $E$ içindeki $e$ ucu $M_J$ ile kapsanır ama $M_I$ ile kapsanmaz, yani $e \in J \setminus I$'dır. Yolun ayrıtlarını $M_I$ içinde değiştirmek, $I \cup \{e\}$'i kapsayan bir eşleme verir.
 :::
 
 ::: solution exr:grd-unit-jobs

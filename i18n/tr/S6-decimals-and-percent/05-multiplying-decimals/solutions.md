@@ -97,7 +97,7 @@ $0.5 \times 0.5 = 0.25$ ve bu, 0.5'ten küçüktür. 0 ile 1 arasındaki bir say
 :::
 
 ::: hint exr:dmul-missing
-(b) şıkkında iki onda birin rakamları çarpılınca 12 eder.
+\(b) şıkkında iki onda birin rakamları çarpılınca 12 eder.
 :::
 
 ::: solution exr:dmul-missing

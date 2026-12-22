@@ -117,7 +117,7 @@ Aile yerel sonludur. $x \in X$ olsun. $x \in V_{\alpha, n}$ olacak şekilde $\al
 
 (b) $i < n + j$ olsun ve $\beta < \gamma$ olsun (@fig:metz-rudin). $c$ ve $c'$, sırasıyla $\beta$ ve $\gamma$ için $i$ rankında merkezler olsun. 1. koşul gereğince $c' \notin U_\beta$ ve 3. koşul gereğince $B(c, 3 \cdot 2^{-i}) \subseteq U_\beta$ olur. Yani $d(c, c') \ge 3 \cdot 2^{-i}$ olur ve $B(c, 2^{-i})$ içindeki her noktanın $B(c', 2^{-i})$ içindeki her noktaya uzaklığı $2^{-i}$'den büyüktür. O zaman $V_{\beta, i}$ içindeki her noktanın $V_{\gamma, i}$ içindeki her noktaya uzaklığı $2^{-i}$'den büyüktür. $B(x, \varepsilon)$ içindeki iki noktanın uzaklığı $2 \varepsilon$ sayısından küçüktür ve $2 \varepsilon \le 2^{-i}$ olur. Yani $B(x, \varepsilon)$, en çok bir $\beta$ için $V_{\beta, i}$ ile kesişir.
 
-(a) ve (b) gereğince $B(x, \varepsilon)$, $1$'den $n + j - 1$'e kadar her $i$ için en çok bir küme ile kesişir ve başka hiçbiriyle kesişmez.
+\(a) ve (b) gereğince $B(x, \varepsilon)$, $1$'den $n + j - 1$'e kadar her $i$ için en çok bir küme ile kesişir ve başka hiçbiriyle kesişmez.
 :::
 
 ::: lean thm:metz-stone

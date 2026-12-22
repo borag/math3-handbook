@@ -46,7 +46,7 @@ $\angle AOB$ bir açı ve $P \ne O$ bir nokta olsun. $OA$ ve $OB$ doğruları i�
 Demek ki bir açının içinde, ayaklar kolların üzerine düştüğü sürece, açıortay iki koldan eşit uzaklıktaki noktaların geometrik yeridir.
 
 ::: remark rem:iso-feet (Ayaklar ne zaman kolların üzerine düşer)
-(b) içindeki ayaklarla ilgili koşul yalnızca geniş açılar için gereklidir. $\angle AOB \le 90^\circ$ ise ve $P$ onun iç bölgesindeyse, iki ayak da kolların üzerine düşer. İspatını @exr:iso-feet-on-arms ister. Geniş bir açı için, iç bölgede $OA$ koluna yakın ve uzakta bir $P$ noktası alın. Bu noktanın $OB$ doğrusu üzerindeki ayağı, $OB$ ışınının zıt ışını üzerine düşebilir. O zaman $P$ noktası, açıortay üzerinde olmadan iki doğrudan eşit uzaklıkta olabilir.
+\(b) içindeki ayaklarla ilgili koşul yalnızca geniş açılar için gereklidir. $\angle AOB \le 90^\circ$ ise ve $P$ onun iç bölgesindeyse, iki ayak da kolların üzerine düşer. İspatını @exr:iso-feet-on-arms ister. Geniş bir açı için, iç bölgede $OA$ koluna yakın ve uzakta bir $P$ noktası alın. Bu noktanın $OB$ doğrusu üzerindeki ayağı, $OB$ ışınının zıt ışını üzerine düşebilir. O zaman $P$ noktası, açıortay üzerinde olmadan iki doğrudan eşit uzaklıkta olabilir.
 :::
 
 Uzaklıkları ışınlara değil de $OA$ ve $OB$ doğrularının tamamına ölçersek, geometrik yer daha büyük olur. $O$'da kesişen iki doğru dört açı oluşturur ve iki doğrudan eşit uzaklıktaki noktalar, bu dört açıyı ikiye bölen iki doğrunun noktalarıdır. Bu iki açıortay doğrusu birbirine diktir, çünkü bir açının yarısı ile bütünlerinin yarısının toplamı $90^\circ$'dir.
@@ -74,5 +74,5 @@ $\triangle ABC$ üçgeninde $\angle B$ ve $\angle C$ açılarının açıortayla
 ::: check chk:iso-angle-bisector
 1. $P$ noktası $\angle AOB$ açısının açıortayı üzerindedir ve $OA$ doğrusuna 4 cm uzaktadır. $OB$ doğrusuna uzaklığı kaçtır?
 2. $\angle AOB = 70^\circ$ açısının içindeki bir $P$ noktası her koldan 3 cm uzaktadır. $\angle AOP$ kaçtır?
-3. (a) şıkkının ispatı neden Bölüm 3'teki iç açılar toplamına ihtiyaç duyar?
+3. \(a) şıkkının ispatı neden Bölüm 3'teki iç açılar toplamına ihtiyaç duyar?
 :::

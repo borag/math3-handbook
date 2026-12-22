@@ -78,7 +78,7 @@ $q = 1 - p$ alalım: $\mathbb{E}[N] = \sum_{k \ge 0} q^k = \frac1p$ ve $\mathbb{
 
 ::: solution exr:pexp-typewriter
 1. $2^k \le n < 2^{k + 1}$ için $|X_n|^p = X_n$, uzunluğu $2^{-k}$ olan bir aralığın gösterge fonksiyonudur, bu yüzden $\mathbb{E}|X_n|^p = 2^{-k} \to 0$.
-2. Her blok $[0, 1)$ aralığını örter, bu yüzden her nokta her bloktaki bir aralıkta yer alır ve $\sup_n X_n = 1$. Baskın yakınsaklık teoremi hemen hemen kesin yakınsamayı varsayar ve ortalamaların yakınsadığı sonucunu verir. Hemen hemen kesin yakınsamayı hiçbir zaman ispatlamaz.
+2. Her blok $[0, 1)$ aralığını örter, bu yüzden her nokta her bloktaki tek bir aralıkta yer alır ve $\sup_n X_n = 1$. Baskın yakınsaklık teoremi hemen hemen kesin yakınsamayı varsayar ve ortalamaların yakınsadığı sonucunu verir. Hemen hemen kesin yakınsamayı hiçbir zaman ispatlamaz.
 3. $n_k = 2^{k + 1} - 1 = 2^k + (2^k - 1)$, $[1 - 2^{-k}, 1)$ aralığının gösterge fonksiyonudur. $\omega < 1$ için $2^{-k} < 1 - \omega$ olur olmaz bu aralık $\omega$'yı içermez.
 :::
 

@@ -33,7 +33,7 @@ $f$'nin yükseltmeleri, $k \in \mathbb{Z}$ için $F + k$ biçimindedir. Bir $F$ 
 @fig:rotn-lift içindeki resim, $F(x) = x + 0.2 + 0.1 \sin 2\pi x$ yükseltmesini gösteriyor. Grafiği, $x + 0.2$ grafiğinin periyodik bir dalgalanmayla değişmiş hâlidir. $F(x) - x$ yer değiştirmesi değerlerini $[0.1, 0.3]$ aralığında alır. Dönüşüm her noktayı ileri taşır, en az bir turun $0.1$'i, en çok $0.3$'ü kadar.
 
 ::: figure fig:rotn-lift {fig=n10-rotn-lift panels=2 width=1.0}
-Bir çember homeomorfizması ve yükseltmesi. (a) $[0, 2]$ üzerinde $F(x) = x + 0.2 + 0.1 \sin 2\pi x$ yükseltmesi ve kesik çizgiyle $y = x$ doğrusu. $F'(x) \ge 1 - 0.2\pi = 0.37$ olduğundan artandır ve $F(x + 1) = F(x) + 1$ olur. (b) Çember üzerindeki $f$ dönüşümü, $[0, 1)$ üzerinde $F(x) \bmod 1$ olarak çizilmiştir. $F$'nin $1$'i geçtiği $x = 0.8720$ noktasında bir sıçrama vardır.
+Bir çember homeomorfizması ve yükseltmesi. (a) $[0, 2]$ üzerinde $F(x) = x + 0.2 + 0.1 \sin 2\pi x$ yükseltmesi ve kesik çizgiyle $y = x$ doğrusu. $F'(x) \ge 1 - 0.2\pi = 0.37$ olduğundan artandır ve $F(x + 1) = F(x) + 1$ olur. (b) Çember üzerindeki $f$ dönüşümü, $[0, 1)$ üzerinde $F(x) \bmod 1$ olarak çizilmiştir. $F$'nin $1$'i geçtiği $x = 0.8720$ noktasında tek bir sıçrama vardır.
 :::
 
 Yükseltmesi $x + \alpha$ olan her $R_\alpha$ dönmesi bir çember homeomorfizmasıdır. $2\pi |b| \le 1$ olduğunda yükseltmesi $x + a + b \sin 2\pi x$ olan dönüşüm de öyledir. $1 + 2\pi b \cos 2\pi x$ türevi $\ge 0$ olur ve uzunluğu $1$ olan her aralıkta en çok bir noktada sıfırlanır, bu yüzden yükseltme artandır. Türevlenebilir olan ve tersi de türevlenebilir olan bir çember homeomorfizmasına *çember difeomorfizması* (circle diffeomorphism) denir. Yükseltmesi her yerde $F' > 0$ koşulunu sağlar.

@@ -49,7 +49,7 @@ Her çizimde 3 düz kenar olmalı ve bunlar 3 köşede boşluk kalmadan birleşm
 :::
 
 ::: solution exr:which-triangles
-(b) şeklinde boşluk var, bu yüzden kapalı değildir. (c) şeklinin bir kenarı yuvarlaktır, oysa üçgenin kenarları düzdür. (e) şeklinin 4 kenarı var.
+\(b) şeklinde boşluk var, bu yüzden kapalı değildir. (c) şeklinin bir kenarı yuvarlaktır, oysa üçgenin kenarları düzdür. (e) şeklinin 4 kenarı var.
 :::
 
 ::: solution exr:dot-rectangle

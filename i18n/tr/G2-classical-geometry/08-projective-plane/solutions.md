@@ -65,7 +65,7 @@ $31$ nokta ve $31$ doğru vardır. Her doğruda $6$ nokta vardır ve düzlemin n
 :::
 
 ::: solution exr:rpp-dual-pappus
-$L \ne M$ iki nokta olsun ve $o$, $LM$ doğrusu olsun. $a_1$, $a_2$, $a_3$, $L$'den geçen birbirinden farklı doğrular, $b_1$, $b_2$, $b_3$ de $M$'den geçen birbirinden farklı doğrular olsun ve hepsi $o$'dan farklı olsun. $i \ne j$ için $c_{ij}$, $a_i \cap b_j$ ve $a_j \cap b_i$ noktalarından geçen doğru olsun. O zaman $c_{12}$, $c_{13}$, $c_{23}$ doğruları bir noktadan geçer. Bu, $\mathbf{P}^2(F)$ içinde geçerlidir, çünkü $\mathbf{P}^2(F)$'nin duali $\mathbf{P}^2(F)$'dir.
+$L \ne M$ iki nokta olsun ve $o$, $LM$ doğrusu olsun. $a_1$, $a_2$, $a_3$, $L$'den geçen birbirinden farklı doğrular, $b_1$, $b_2$, $b_3$ de $M$'den geçen birbirinden farklı doğrular olsun ve hepsi $o$'dan farklı olsun. $i \ne j$ için $c_{ij}$, $a_i \cap b_j$ ve $a_j \cap b_i$ noktalarından geçen doğru olsun. O zaman $c_{12}$, $c_{13}$, $c_{23}$ doğruları aynı noktadan geçer. Bu, $\mathbf{P}^2(F)$ içinde geçerlidir, çünkü $\mathbf{P}^2(F)$'nin duali $\mathbf{P}^2(F)$'dir.
 :::
 
 ::: solution exr:rpp-order-two

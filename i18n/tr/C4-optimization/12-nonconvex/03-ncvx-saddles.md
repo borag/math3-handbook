@@ -43,7 +43,7 @@ bu bölümün modelidir (@fig:ncvx-opening).
 1. Gradyan $x = 0$ ve $y(y^2 - 1) = 0$ olduğunda sıfırdır. $0$'da Hesse matrisi $\operatorname{diag}(1, -1)$'dir, dolayısıyla $0$ bir kesin eyer noktasıdır. $(0, \pm 1)$'de $\operatorname{diag}(1, 2)$'dir. $-\frac12 y^2 + \frac14 y^4 = \frac14 (y^2 - 1)^2 - \frac14$ olduğundan $f \ge -\frac14$'tür ve eşitlik yalnızca $(0, \pm 1)$'de geçerlidir.
 2. $S$ üzerinde Hesse matrisinin özdeğerleri $1$ ve $3y^2 - 1 \in [-1, 8]$'dir, dolayısıyla gradyan dışbükey $S$ kümesinde $L = 8$ ile Lipschitz'dir. $t = \frac18$ ile bir adım $(x, y)$'yi $(\frac78 x, \varphi(y))$'ye götürür; burada
 $$ \varphi(y) = y - \frac{y^3 - y}{8} = \frac{y (9 - y^2)}{8} . $$
-$\varphi$ bir tek fonksiyondur ve $[-\sqrt3, \sqrt3]$ üzerinde $\varphi'(y) = (9 - 3y^2)/8 \ge 0$'dır. Dolayısıyla $\varphi$ orada artandır ve $\lvert \varphi(y) \rvert \le \varphi(\sqrt3) = 3\sqrt3/4 < \sqrt3$ olur.
+$\varphi$ tek fonksiyondur ve $[-\sqrt3, \sqrt3]$ üzerinde $\varphi'(y) = (9 - 3y^2)/8 \ge 0$'dır. Dolayısıyla $\varphi$ orada artandır ve $\lvert \varphi(y) \rvert \le \varphi(\sqrt3) = 3\sqrt3/4 < \sqrt3$ olur.
 3. Birinci koordinat $(\frac78)^k x_0 \to 0$'dır. $\varphi$'nin sabit noktaları $y(1 - y^2) = 0$'ın çözümleridir, yani $0$ ve $\pm 1$'dir. $0 < y < 1$ olsun. O zaman $\varphi(y) - y = y(1 - y^2)/8 > 0$ ve $\varphi(y) < \varphi(1) = 1$'dir, dolayısıyla $y_k$ dizisi artar ve $1$'in altında kalır. Limiti $(0, 1]$ içinde bir sabit noktadır, dolayısıyla $1$'dir. $1 < y_0 \le \sqrt3$ için aynı akıl yürütme $y_k$'nin $1$'e azaldığını gösterir. Negatif $y_0$ için sonuç simetriden çıkar ve $y_0 = 0$ her $k$ için $y_k = 0$ verir.
 :::
 

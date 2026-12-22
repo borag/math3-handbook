@@ -88,7 +88,7 @@ reviewed_by: ""
 ::: solution exr:gf-change
 1. @prop:gf-change gereğince $\frac{1}{(1 - x^2)(1 - x^3)}$.
 2. $1 + x^2 + x^4 + \dots$ serisini $1 + x^3 + x^6 + \dots$ ile çarpın ve aynı kuvvetleri toplayın: $c_0, \dots, c_{12} = 1, 0, 1, 1, 1, 1, 2, 1, 2, 2, 2, 2, 3$.
-3. 3 sentlik madenî paraların sayısına $e$ deyin. Kalan $n - 3e$ tutarı 2 sentlik madenî paralarla ödenmelidir. Bu, $n - 3e$ çiftse ve en az 0 ise bir yolla, aksi hâlde hiçbir yolla mümkündür.
+3. 3 sentlik madenî paraların sayısına $e$ deyin. Kalan $n - 3e$ tutarı 2 sentlik madenî paralarla ödenmelidir. Bu, $n - 3e$ çiftse ve en az 0 ise tek bir yolla, aksi hâlde hiçbir yolla mümkündür.
 4. 9 yol. 10 sentlik madenî paraların sayısı 0, 1 ya da 2'dir. Her seçim için kalan $r = 20, 10$ ya da $0$ tutarı 1 ve 5 sentlik madenî paralarla $\lfloor r/5 \rfloor + 1$ yolla ödenir. Bu da $5 + 3 + 1 = 9$ verir.
 :::
 

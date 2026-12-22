@@ -69,7 +69,7 @@ Hiç elemanı olmayan kümeye **boş küme** (empty set) denir ve $\varnothing$ 
 Bir küme, başka bir kümenin elemanı olabilir. $\{1, \{1, 2\}\}$ kümesinin iki elemanı vardır: 1 sayısı ve $\{1, 2\}$ kümesi. 2 sayısı bunlardan biri değildir, bir elemanın elemanı olsa da. İçinde daha küçük bir kutu bulunan bir kutu burada yardımcı olur. Küçük kutu, ne tutarsa tutsun, büyük kutuda tek bir şey sayılır.
 
 ::: pitfall pit:sets-empty-in-set
-$\varnothing$ ve $\{\varnothing\}$ kümeleri farklıdır. Birincinin hiç elemanı yoktur. İkincinin bir elemanı vardır, o da boş kümedir: boş bir kutu tutan bir kutudur. Yani $\lvert \varnothing \rvert = 0$ ve $\lvert \{\varnothing\} \rvert = 1$. Aynı biçimde $1$ ve $\{1\}$ farklı nesnelerdir: birincisi bir sayı, ikincisi tek elemanlı bir kümedir.
+$\varnothing$ ve $\{\varnothing\}$ kümeleri farklıdır. Birincinin hiç elemanı yoktur. İkincinin tek bir elemanı vardır, o da boş kümedir: boş bir kutu tutan bir kutudur. Yani $\lvert \varnothing \rvert = 0$ ve $\lvert \{\varnothing\} \rvert = 1$. Aynı biçimde $1$ ve $\{1\}$ farklı nesnelerdir: birincisi bir sayı, ikincisi tek elemanlı bir kümedir.
 :::
 
 ::: check chk:sets-elements

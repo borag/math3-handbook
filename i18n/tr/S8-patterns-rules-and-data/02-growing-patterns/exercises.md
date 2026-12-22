@@ -78,5 +78,5 @@ Karolardan, 10. adımında 52 karo olan büyüyen bir örüntü yapın. 1, 2 ve 
 
 - Bu bölümden bir örüntü seçin. Onu nasıl görüyorsunuz? Bir arkadaşınız onu başka türlü görüyor mu?
 - Büyüyen bir örüntüde aynı kalan parçayı neden her adımda eklemek gerekir?
-- 10. adım neden 5. adımın iki katı değildir? Kibrit çöpleri ya da karolarla açıklayın.
+- 10\. adım neden 5. adımın iki katı değildir? Kibrit çöpleri ya da karolarla açıklayın.
 - Evde madenî paralar ya da düğmelerle büyüyen bir örüntü kurun. Ailenize 10. adım için kaç madenî para gerektiğini sorun.

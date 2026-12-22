@@ -41,7 +41,7 @@ $i$'yi sabitleyin; $J_i$, $S_j \cap S_i = \emptyset$ olan $j \ne i$'lerin kümes
 (a) 3'e 3'lük bir ızgaranın 9 noktası ve 6 ayrıtı, $E_1, \dots, E_6$: üst satır, alt satır, yanlardaki iki sütun, köşegen ve orta satır. (b) “$E_i$ tek renklidir” olaylarının, @lem:lll-variables ile verilen bağımlılık çizgesi. Çizge her satırı iki sütunla ve köşegenle, köşegeni de iki sütunla birleştirir. Köşegenin $A_5$ olayı (vurgu renginde) en büyük dereceye, 5'e sahiptir.
 :::
 
-@lem:lll-variables lemmasının çizgesinde gerekenden çok ayrıt olabilir. $E_1$ ve $E_3$ ayrıtlarının bir ortak noktası vardır ve $\mathbb{P}(A_1 \cap A_3) = 2 \cdot 2^{-5} = 1/16 = \mathbb{P}(A_1) \, \mathbb{P}(A_3)$ olur. Demek ki $A_1$ ve $A_3$ bağımsızdır, ama lemma onları birleştirir. Yerel lemma her bağımlılık çizgesini kabul eder ve değişkenlerden gelen çizge, kontrol edilmesi en kolay olandır.
+@lem:lll-variables lemmasının çizgesinde gerekenden çok ayrıt olabilir. $E_1$ ve $E_3$ ayrıtlarının yalnız bir ortak noktası vardır ve $\mathbb{P}(A_1 \cap A_3) = 2 \cdot 2^{-5} = 1/16 = \mathbb{P}(A_1) \, \mathbb{P}(A_3)$ olur. Demek ki $A_1$ ve $A_3$ bağımsızdır, ama lemma onları birleştirir. Yerel lemma her bağımlılık çizgesini kabul eder ve değişkenlerden gelen çizge, kontrol edilmesi en kolay olandır.
 
 ## Blokların halkası
 

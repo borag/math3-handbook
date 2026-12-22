@@ -58,9 +58,9 @@ Bir mum yakıldığında 20 cm boyundadır. Her saat 2 cm kısalır.
 İki ok diyagramı. (a) “Girdinin karesini alın” kuralı: her girdiden tam olarak bir ok çıkar. $-2$ ve 2 girdileri 4 çıktısını paylaşır. (b) “Karesi girdi olan bir sayı”: 4 girdisinden iki ok çıkar, biri 2'ye, biri $-2$'ye (kesikli). Bu, her girdi için bir çıktı veren bir kural değildir.
 :::
 
-(a) resminde her girdiden tam olarak bir ok çıkar, bu yüzden “girdinin karesini alın” bir kuraldır. İki ok 4 çıktısında biter, çünkü $(-2)^{2} = 4$ ve $2^{2} = 4$. Buna izin vardır. Koşul girdilerle ilgilidir: hiçbir girdinin iki çıktısı olamaz. Bir çıktı birçok girdiden gelebilir.
+\(a) resminde her girdiden tam olarak bir ok çıkar, bu yüzden “girdinin karesini alın” bir kuraldır. İki ok 4 çıktısında biter, çünkü $(-2)^{2} = 4$ ve $2^{2} = 4$. Buna izin vardır. Koşul girdilerle ilgilidir: hiçbir girdinin iki çıktısı olamaz. Bir çıktı birçok girdiden gelebilir.
 
-(b) resminde karesi girdi olan bir sayı istiyoruz. 4 girdisi için hem 2'nin hem $-2$'nin karesi 4'tür. Yani 4 girdisinden iki ok çıkar. Bu anlatım hangi çıktıyı alacağımızı söylemez. Bizim anlamımızda bir kural değildir.
+\(b) resminde karesi girdi olan bir sayı istiyoruz. 4 girdisi için hem 2'nin hem $-2$'nin karesi 4'tür. Yani 4 girdisinden iki ok çıkar. Bu anlatım hangi çıktıyı alacağımızı söylemez. Bizim anlamımızda bir kural değildir.
 
 ::: proposition prop:fn-two-outputs (Bir girdinin iki çıktısı olan tablo)
 Bir tabloda aynı girdiye ve farklı çıktılara sahip iki sütun olsun. O zaman her girdi için bir çıktı veren hiçbir kural bu tabloyu vermez.

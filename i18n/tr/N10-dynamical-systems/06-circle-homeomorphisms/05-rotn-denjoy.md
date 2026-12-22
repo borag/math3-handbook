@@ -51,7 +51,7 @@ buluruz. Bu, her en yakın dönüş zamanı $q$ için geçerlidir. Bunlardan son
 
 Denjoy teoremindeki $h$ eşlenikliği bir homeomorfizmadır ama pürüzsüz olmayabilir. Arnold, $f$ bir dönmeye yakın analitik bir dönüşümse ve $\rho$ bir Diofant koşulunu sağlıyorsa $h$'nin analitik olduğunu gösterdi. Bu koşul, $\rho$'yu paydası küçük kesirlerden uzak tutar. Herman global bir sürüm ispatladı: hemen her $\rho$ için pürüzsüz bir $f$, $R_\rho$'ya pürüzsüz biçimde eşleniktir [@arnold1961; @herman1979]. Öbür irrasyonel $\rho$ değerleri için eşleniklik pürüzsüz olmayabilir ve hatta mutlak sürekli bile olmayabilir.
 
-Denjoy teoreminin sonucu, bir noktada difeomorfizma olmayan $f_{\omega, 1}$ gibi Arnold dönüşümlerine de genişler. Yoccoz, kritik noktanın yakınındaki çarpıtmayı daha ince inceleyerek bunların da gezgin aralığı olmadığını ispatladı [@demelo1993]. Böylece $0 \le K \le 1$ için, Arnold ailesinin, dönme sayısı irrasyonel olan her üyesi bir dönmeye eşleniktir ve her yörünge yoğundur.
+Denjoy teoreminin sonucu, tek bir noktada difeomorfizma olmayan $f_{\omega, 1}$ gibi Arnold dönüşümlerine de genişler. Yoccoz, kritik noktanın yakınındaki çarpıtmayı daha ince inceleyerek bunların da gezgin aralığı olmadığını ispatladı [@demelo1993]. Böylece $0 \le K \le 1$ için, Arnold ailesinin, dönme sayısı irrasyonel olan her üyesi bir dönmeye eşleniktir ve her yörünge yoğundur.
 
 ::: check chk:rotn-denjoy
 1. $K = \frac12$ olan $F_{\omega, K}$ Arnold dönüşümü için $\log F'$ fonksiyonunun $V$ değişimini hesaplayın.

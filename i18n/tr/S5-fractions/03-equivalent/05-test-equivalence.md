@@ -18,8 +18,8 @@ Bazen paydalardan hiçbiri ötekinin katı olmaz. $\frac{2}{3}$ ve $\frac{3}{5}$
 3 sütunlu ve 5 satırlı, her biri 15 eşit parçalı iki eşit dikdörtgen. (a) 3 sütunun 2'si boyalı: 10 parça, $\frac{2}{3} = \frac{10}{15}$. (b) 5 satırın 3'ü boyalı: 9 parça, $\frac{3}{5} = \frac{9}{15}$.
 :::
 
-- (a) şeklinde 3 sütunun 2'si boyalıdır, yani boyalı kısım $\frac{2}{3}$'dir. Her sütunda 5 parça vardır, bu yüzden boyalı kısım $2 \times 5 = 10$ parçadır: $\frac{2}{3} = \frac{10}{15}$.
-- (b) şeklinde 5 satırın 3'ü boyalıdır, yani boyalı kısım $\frac{3}{5}$'tür. Her satırda 3 parça vardır, bu yüzden boyalı kısım $3 \times 3 = 9$ parçadır: $\frac{3}{5} = \frac{9}{15}$.
+- \(a) şeklinde 3 sütunun 2'si boyalıdır, yani boyalı kısım $\frac{2}{3}$'dir. Her sütunda 5 parça vardır, bu yüzden boyalı kısım $2 \times 5 = 10$ parçadır: $\frac{2}{3} = \frac{10}{15}$.
+- \(b) şeklinde 5 satırın 3'ü boyalıdır, yani boyalı kısım $\frac{3}{5}$'tür. Her satırda 3 parça vardır, bu yüzden boyalı kısım $3 \times 3 = 9$ parçadır: $\frac{3}{5} = \frac{9}{15}$.
 
 On beşte on, on beşte dokuza eşit değildir. Demek ki $\frac{2}{3}$ ve $\frac{3}{5}$ denk değildir. Birbirine yakındırlar ama bir parça kadar, yani $\frac{1}{15}$ kadar farklıdırlar. Bölüm 4'te aynı fikri, iki kesirden hangisinin büyük olduğunu söylemek için kullanacaksınız.
 

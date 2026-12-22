@@ -40,7 +40,7 @@ Her dizinin $n$. terimi için bir formül bulun.
 
 ## Bir dizinin grafiği
 
-Bir dizi bir fonksiyondur, bu yüzden bir grafiği vardır. $(a_n)$ dizisinin grafiği, $(n, a_n)$ noktalarının kümesidir. Her doğal sayı $n$ için bir nokta vardır, bu yüzden grafik bir doğru ya da eğri değil, ayrı ayrı noktalardan oluşan bir sıradır.
+Bir dizi bir fonksiyondur, bu yüzden bir grafiği vardır. $(a_n)$ dizisinin grafiği, $(n, a_n)$ noktalarının kümesidir. Her doğal sayı $n$ için tek bir nokta vardır, bu yüzden grafik bir doğru ya da eğri değil, ayrı ayrı noktalardan oluşan bir sıradır.
 
 ::: example ex:npt-dots
 $a_n = n^2 - 6n + 10$ dizisini $n = 1, \dots, 7$ için çizin.

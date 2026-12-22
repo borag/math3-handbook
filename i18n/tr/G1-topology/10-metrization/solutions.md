@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:metz-paracompact
 1. $\mathbb{R}$ içinde değil: $0$'ın her komşuluğu bütün aralıklarla kesişir. $\mathbb{R} \setminus \{ 0 \}$ içinde kümeler $(-1/n, 1/n) \setminus \{ 0 \}$'dır ve $x$'in $|x|/2$ yarıçaplı komşuluğu $n$ için olan kümeyle yalnızca $1/n > |x|/2$ iken kesişir. Dolayısıyla aile orada yerel sonludur.
 2. Evet. Bir noktayı merkez alan $1$ yarıçaplı disk yalnızca merkezleri $2$'den küçük uzaklıkta olan disklerle kesişir ve $\mathbb{Z}^2$ içinde böyle sonlu sayıda merkez vardır.
-3. (b) maddesi, $\beta \ne \gamma$ olan iki indis için, bir indisin merkezinin öbürünün kümesi dışında kalmasını ister. Sıralamayla, sonraki $\gamma$ indisinin $c'$ merkezi $U_\beta$ içinde değildir, çünkü $\gamma$ onun en küçük indisidir.
+3. \(b) maddesi, $\beta \ne \gamma$ olan iki indis için, bir indisin merkezinin öbürünün kümesi dışında kalmasını ister. Sıralamayla, sonraki $\gamma$ indisinin $c'$ merkezi $U_\beta$ içinde değildir, çünkü $\gamma$ onun en küçük indisidir.
 :::
 
 ::: answer chk:metz-nagata-smirnov

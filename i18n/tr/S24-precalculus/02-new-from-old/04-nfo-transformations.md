@@ -15,7 +15,7 @@ $$ g(x) = a f(b(x - c)) + d. $$
 İçteki $b(x - c)$, $x$'in doğrusal bir fonksiyonudur. Dıştaki $a u + d$ ise $u = f(\cdot)$ değerinin doğrusal bir fonksiyonudur. Yani $g$, üç fonksiyonun zinciridir: önce doğrusal, sonra $f$, sonra doğrusal.
 
 ::: proposition prop:nfo-move (Her noktanın gittiği nokta)
-$(u, v)$, $f$'nin grafiğinin bir noktası ise $\left(c + \frac{u}{b},\ a v + d\right)$, $g$'nin grafiğinin bir noktasıdır. $g$'nin grafiğinin her noktası, bu yolla $f$'nin grafiğinin bir noktasından gelir.
+$(u, v)$, $f$'nin grafiğinin bir noktası ise $\left(c + \frac{u}{b},\ a v + d\right)$, $g$'nin grafiğinin bir noktasıdır. $g$'nin grafiğinin her noktası, bu yolla $f$'nin grafiğinin tek bir noktasından gelir.
 :::
 
 ::: proof

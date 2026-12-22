@@ -127,7 +127,7 @@ Kaba kuvvetle bir sayım, her turnuva için oyuncuların $5! = 120$ sırasını 
 ::: solution exr:ogr-k4-free
 $n$ üzerinden üçer üçer tümevarım kullanın. $n \le 3$ için bir çizgenin en çok $\binom{n}{2} \le n^2/3$ ayrıtı vardır. $n \ge 4$ olsun. Çizgenin üçgeni yoksa @prop:ogr-triangle en çok $n^2/4$ ayrıt verir. Aksi hâlde bir $T$ üçgeni alın. Başka hiçbir köşe $T$'nin üç köşesine birden birleşik değildir, çünkü bu bir $K_4$ yapardı. Bu yüzden $T$'yi geri kalanla en çok $2(n - 3)$ ayrıt birleştirir ve $T$'nin içinde 3 ayrıt vardır. Geri kalanda $K_4$ yoktur ve en çok $(n - 3)^2/3$ ayrıt vardır. Toplamda
 $$ e \le \frac{(n - 3)^2}{3} + 2(n - 3) + 3 = \frac{n^2 - 6n + 9 + 6n - 18 + 9}{3} = \frac{n^2}{3} . $$
-$n = 3k$ için köşeleri $k$'şer köşeli üç kümeye bölün ve farklı kümelerdeki herhangi iki köşeyi birleştirin. Bir $K_4$ için bir kümede iki köşe gerekirdi. Çizgenin $3k^2 = n^2/3$ ayrıtı vardır.
+$n = 3k$ için köşeleri $k$'şer köşeli üç kümeye bölün ve farklı kümelerdeki herhangi iki köşeyi birleştirin. Bir $K_4$ için aynı kümede iki köşe gerekirdi. Çizgenin $3k^2 = n^2/3$ ayrıtı vardır.
 :::
 
 ::: solution exr:ogr-cards-general

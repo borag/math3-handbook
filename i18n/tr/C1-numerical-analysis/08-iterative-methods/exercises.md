@@ -57,8 +57,8 @@ $A = \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix}$ ve $\omega = 2$ olsun.
 ::: exercise exr:itm-descent-identity {level=2}
 $A$ simetrik pozitif tanımlı olsun.
 
-1. En dik iniş yönteminin $x^{*}$'a ancak ve ancak başlangıç hatası $e_0$, $A$'nın bir özvektörü ise bir adımda ulaştığını gösterin.
-2. $c > 0$ olmak üzere $A = cI$ için her başlangıcın $x^{*}$'a bir adımda ulaştığını ve diğer her $A$ için bazı başlangıçların ulaşmadığını gösterin.
+1. En dik iniş yönteminin $x^{*}$'a ancak ve ancak başlangıç hatası $e_0$, $A$'nın bir özvektörü ise tek bir adımda ulaştığını gösterin.
+2. $c > 0$ olmak üzere $A = cI$ için her başlangıcın $x^{*}$'a tek bir adımda ulaştığını ve diğer her $A$ için bazı başlangıçların ulaşmadığını gösterin.
 3. $A = \operatorname{diag}(1, 4)$ ve $b = 0$ için en dik iniş yönteminin hiç bitmediği bir başlangıç bulun.
 :::
 

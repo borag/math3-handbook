@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:practice-sides {fig=s1-practice-sides width=0.89}
-(a) ile (e) arasında beş düzlemsel şekil.
+\(a) ile (e) arasında beş düzlemsel şekil.
 :::
 
 ::: exercise exr:room-shapes {level=1}

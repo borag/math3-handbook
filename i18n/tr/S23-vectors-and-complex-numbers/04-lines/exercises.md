@@ -45,7 +45,7 @@ $\mathbf{r} = (1, 0) + t(1, 2)$ ve $\mathbf{r} = (0, 5) + s(1, -1)$ doğruların
 :::
 
 ::: exercise exr:line-same-or-not {level=2}
-$\ell$ doğrusu $\mathbf{r} = (1, 1) + t(2, -1)$ olsun. Her doğru için $\ell$ ile aynı mı, $\ell$'ye paralel ve farklı mı, yoksa $\ell$ ile bir noktada mı kesişiyor, karar verin.
+$\ell$ doğrusu $\mathbf{r} = (1, 1) + t(2, -1)$ olsun. Her doğru için $\ell$ ile aynı mı, $\ell$'ye paralel ve farklı mı, yoksa $\ell$ ile tek bir noktada mı kesişiyor, karar verin.
 
 (a) $\mathbf{r} = (5, -1) + s(-4, 2)$
 
@@ -115,7 +115,7 @@ bu doğru $AB$'nin orta noktasından geçer ve $AB$'ye diktir. Bu doğruyu $A = 
 :::
 
 ::: exercise exr:bisectors-meet {level=4 source=coxeter1967}
-$ABC$ üçgeninin üç kenarının orta dikmelerinin bir $M$ noktasından geçtiğini ve merkezi $M$ olan, $A$'dan geçen çemberin $B$ ve $C$'den de geçtiğini ispatlayın. $A = (0, 0)$, $B = (4, 0)$ ve $C = (0, 2)$ için $M$'yi bulun.
+$ABC$ üçgeninin üç kenarının orta dikmelerinin aynı $M$ noktasından geçtiğini ve merkezi $M$ olan, $A$'dan geçen çemberin $B$ ve $C$'den de geçtiğini ispatlayın. $A = (0, 0)$, $B = (4, 0)$ ve $C = (0, 2)$ için $M$'yi bulun.
 :::
 
 ## Konuşalım

@@ -126,7 +126,7 @@ $\cos x\cos 2x\cos 4x = \frac18$ denklemini çözün.
 
 ## Konuşalım
 
-1. Bir hesap makinesi $\sin x = 0.3$ denkleminin bir çözümünü verir. Diğer çözümlerin nerede olduğunu ve her periyotta neden iki çözüm bulunduğunu bir çizimle açıklayın.
+1. Bir hesap makinesi $\sin x = 0.3$ denkleminin yalnız bir çözümünü verir. Diğer çözümlerin nerede olduğunu ve her periyotta neden iki çözüm bulunduğunu bir çizimle açıklayın.
 2. @ex:teq-factor içinde $\sin x$ ile bölmek yerine bu çarpanı dışarı aldık. Farkı açıklayın ve bölmenin çözüm kaybettirdiği başka bir denklem verin.
 3. Bir öğrenci $\sin x = \frac12$ denkleminin çözümlerini $x = \frac{\pi}{6} + k\pi$ diye yazıyor. Bu listedeki hangi sayılar çözüm değildir? Doğru tek bir formül bulun.
 4. Proje. $\cos x = x$ denkleminin çözümü için bir formül yoktur. $y = \cos x$ ve $y = x$ grafiklerini çizin ve tek bir çözüm olduğunu gösterin. Hesap makinesini radyan kipinde açıp bir sayı girin ve kosinüs tuşuna birçok kez basın. Ne görüyorsunuz? Sonucu çiziminizle karşılaştırın.

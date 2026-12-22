@@ -89,10 +89,10 @@ Grup $(\mathbb{Z}/13\mathbb{Z})^\times$'dir. Bu grup 12 mertebeli devirlidir ve 
 
 @prop:cycl-periods-fixed gereğince $e$ dereceli alt cisim, $f = 12/e$ uzunluklu bir periyotla üretilir:
 
-- 6. derece: $\zeta + \zeta^{12}$, $H = \{1, 12\}$ üzerinde;
-- 4. derece: $\zeta + \zeta^3 + \zeta^9$, $\{1, 3, 9\}$ üzerinde;
-- 3. derece: $\zeta + \zeta^5 + \zeta^8 + \zeta^{12}$, $\{1, 5, 8, 12\}$ üzerinde;
-- 2. derece: $a = 1, 3, 4, 9, 10, 12$ kareleri üzerinden $\zeta^a$ toplamı.
+- 6\. derece: $\zeta + \zeta^{12}$, $H = \{1, 12\}$ üzerinde;
+- 4\. derece: $\zeta + \zeta^3 + \zeta^9$, $\{1, 3, 9\}$ üzerinde;
+- 3\. derece: $\zeta + \zeta^5 + \zeta^8 + \zeta^{12}$, $\{1, 5, 8, 12\}$ üzerinde;
+- 2\. derece: $a = 1, 3, 4, 9, 10, 12$ kareleri üzerinden $\zeta^a$ toplamı.
 
 $13 \equiv 1 \pmod 4$ olduğundan $p^* = 13$ ve kuadratik alt cisim, @prop:cycl-quadratic-subfield gereğince $\mathbb{Q}(\sqrt{13})$'tür.
 :::

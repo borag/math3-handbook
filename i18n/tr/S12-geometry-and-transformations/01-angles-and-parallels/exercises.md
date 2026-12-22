@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:apl-three-lines {level=1}
-@fig:apl-ex-angles (a)'da üç doğru bir noktadan geçiyor. $x$ değerini bulun ve kullandığınız bilgiyi söyleyin.
+@fig:apl-ex-angles (a)'da üç doğru aynı noktadan geçiyor. $x$ değerini bulun ve kullandığınız bilgiyi söyleyin.
 :::
 
 ::: figure fig:apl-ex-angles {fig=s12-apl-ex-angles width=0.95}

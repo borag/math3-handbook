@@ -90,7 +90,7 @@ Değiştirerek yalnızca araba 1 numaralı kapının arkasındaysa kaybedersiniz
 :::
 
 ::: hint exr:bay-raise
-(a) için payların toplamı paydayı verir. (b) için @thm:cnd-swap teoremindeki eşitliği $P(A_j) \cdot P(B)$'ye bölün.
+\(a) için payların toplamı paydayı verir. (b) için @thm:cnd-swap teoremindeki eşitliği $P(A_j) \cdot P(B)$'ye bölün.
 :::
 
 ::: solution exr:bay-raise

@@ -105,7 +105,7 @@ Bu bölümün ana örneği şudur:
 
 $$ \begin{aligned} x + y + z &= 6 \\ 2x + y - z &= 1 \\ x - y + 2z &= 5 \end{aligned} $$ {#eq:three-by-three}
 
-Satır resminde her denklem uzayda bir düzlemdir. Bölüm 1'deki gibi [[normal-vector>|normal vektörleri]] $(1, 1, 1)$, $(2, 1, -1)$ ve $(1, -1, 2)$'dir. İki düzlem bir doğruda kesişir ve üçüncü düzlem bu doğruyu bir noktada keser. Bölümün açılış resmi @fig:systems-opening, üç düzlemi ve kesiştikleri $(1, 2, 3)$ noktasını çiziyor. Kontrol edin: $1 + 2 + 3 = 6$, $2 + 2 - 3 = 1$ ve $1 - 2 + 6 = 5$.
+Satır resminde her denklem uzayda bir düzlemdir. Bölüm 1'deki gibi [[normal-vector>|normal vektörleri]] $(1, 1, 1)$, $(2, 1, -1)$ ve $(1, -1, 2)$'dir. İki düzlem bir doğruda kesişir ve üçüncü düzlem bu doğruyu tek bir noktada keser. Bölümün açılış resmi @fig:systems-opening, üç düzlemi ve kesiştikleri $(1, 2, 3)$ noktasını çiziyor. Kontrol edin: $1 + 2 + 3 = 6$, $2 + 2 - 3 = 1$ ve $1 - 2 + 6 = 5$.
 
 Sütun resminde $\mathbb{R}^3$ içinde üç sütun vardır ve aynı üç sayı onların ağırlıklarıdır:
 
@@ -121,7 +121,7 @@ Satır resmi, bir sistemin tek bir çözümü olması gerekmediğini hemen göst
 İki bilinmeyenli iki denklem. (a) $x + y = 3$ ve $x - y = 1$ tek bir $(2, 1)$ noktasında kesişir. (b) $x + y = 3$ ve $x + y = 1$ paraleldir: hiçbir nokta ikisinin de üzerinde değildir. (c) $x + y = 3$ ve $2x + 2y = 6$ aynı doğrudur ve üzerindeki her nokta bir çözümdür.
 :::
 
-(b) durumunda sol taraflar eşit, sağ taraflar eşit değildir. Bu yüzden bir çözüm $3 = 1$ olmasını gerektirirdi. (c) durumunda ikinci denklem birincinin iki katıdır, yani hiçbir şey eklemez ve çözüm kümesi bütün bir doğrudur. Uzayda üç düzlemin kesişmesi için daha çok yol vardır. @fig:planes-meet üç sonucu gösteriyor. (c) durumuna bir kez daha bakmaya değer: üç düzlemin hiçbir ikisi paralel değildir, yine de hiçbir nokta üçünün de üzerinde değildir. İlk iki denklem, $z = 3$ ve $x = 1$, $x + z = 4$ olmasını zorunlu kılar ve üçüncü denklem $x + z = 5$ ister.
+\(b) durumunda sol taraflar eşit, sağ taraflar eşit değildir. Bu yüzden bir çözüm $3 = 1$ olmasını gerektirirdi. (c) durumunda ikinci denklem birincinin iki katıdır, yani hiçbir şey eklemez ve çözüm kümesi bütün bir doğrudur. Uzayda üç düzlemin kesişmesi için daha çok yol vardır. @fig:planes-meet üç sonucu gösteriyor. (c) durumuna bir kez daha bakmaya değer: üç düzlemin hiçbir ikisi paralel değildir, yine de hiçbir nokta üçünün de üzerinde değildir. İlk iki denklem, $z = 3$ ve $x = 1$, $x + z = 4$ olmasını zorunlu kılar ve üçüncü denklem $x + z = 5$ ister.
 
 ::: figure fig:planes-meet {fig=a1-planes-meet width=0.9}
 Uzayda üç düzlem. (a) @eq:three-by-three sisteminin düzlemleri tek bir noktada kesişir. (b) $z = 3$, $x = 1$ ve $x + z = 4$ düzlemleri bütün bir doğruyu paylaşır. (c) $z = 3$, $x = 1$ ve $x + z = 5$ düzlemleri ikişer ikişer üç paralel doğruda kesişir ve hiçbir nokta üçünün de üzerinde değildir.

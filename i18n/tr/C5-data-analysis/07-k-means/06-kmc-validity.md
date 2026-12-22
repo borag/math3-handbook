@@ -93,7 +93,7 @@ Burada $I$ iki bölüntüde de birlikte olan çiftleri, $R$ ve $K$ ise bölünt�
 
 $k = 3$ ile k-ortalamalar, yanlış yerleştirilen 29 kuş dışında, üç penguen türünü $\operatorname{ARI} = 0.7928$ ile bulur. $k = 2$ ile indeks 0.6551'dir, çünkü Adelie ve Chinstrap kuşları aynı kümeyi paylaşır. İris çiçekleri için üç kümedeki kesimlerin indeksleri tek bağlantıda 0.5638, tam bağlantıda 0.6423'tür. Ortalama bağlantınınki 0.7592, Ward bağlantısınınki 0.7312, k-ortalamalarınki 0.7302'dir.
 
-İndeks, bir sınıflar kümesiyle uyuşmayı ölçer. İndeksi düşük olan bir kümeleme yine de, sınıfların kaydetmediği gerçek bir yapıyı, örneğin kuşların cinsiyetini, bulabilir.
+İndeks, tek bir sınıflar kümesiyle uyuşmayı ölçer. İndeksi düşük olan bir kümeleme yine de, sınıfların kaydetmediği gerçek bir yapıyı, örneğin kuşların cinsiyetini, bulabilir.
 
 ::: check chk:kmc-validity
 1. Bir noktanın kümesinin öteki noktalarına ortalama uzaklığı 2, en yakın öteki kümeye ortalama uzaklığı 3'tür. Siluetini bulun.

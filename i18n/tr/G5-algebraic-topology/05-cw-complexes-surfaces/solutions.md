@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:cw-examples
 1. $0$-hücreler olarak $1$'in üç küpkökünü alın. Aralarındaki üç açık yay $1$-hücrelerdir, bu yüzden üç $1$-hücreye ihtiyaç vardır. Alterne sayım $3 - 3 = 0$'dır.
 2. $x = \frac12$ için formül $h(\frac12) = (\sin(\pi / 2), \cos(\pi / 2)) = (1, 0)$ verir. $(0, 1)$ kuzey kutbu $h(0)$'dır ve $D^1$'in iki $\pm 1$ ucu $(0, -1)$ güney kutbuna gider.
-3. Uçlar iki noktadaysa sonuç, $I$'ya homeomorf bir yaydır. İki uç da bir $p$ noktasındaysa sonuç, $p$'den geçen bir çember ile yalıtılmış bir nokta olarak öteki noktadır.
+3. Uçlar iki noktadaysa sonuç, $I$'ya homeomorf bir yaydır. İki uç da aynı $p$ noktasındaysa sonuç, $p$'den geçen bir çember ile yalıtılmış bir nokta olarak öteki noktadır.
 :::
 
 ::: answer chk:cw-complexes
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:cw-properties
 1. $0$, $1$, $2$ köşeleri ve $(-1, 0)$, $(0, 1)$, $(1, 2)$, $(2, 3)$ açık ayrıtları. Bunlar $7$ hücredir; @thm:cw-compact-finite teoreminin söylediği gibi sonlu bir sayıdır.
-2. $A$, $I$'ya homeomorftur, bu yüzden büzülebilirdir. $X/A$ bölüm uzayının bir köşesi, yani $A$'nın görüntüsü, ve bir ayrıtı vardır, bu yüzden bir çemberdir. Önerme, $X \to X/A$ bölüm dönüşümünün bir homotopi denkliği olduğunu söyler.
+2. $A$, $I$'ya homeomorftur, bu yüzden büzülebilirdir. $X/A$ bölüm uzayının tek bir köşesi, yani $A$'nın görüntüsü, ve tek bir ayrıtı vardır, bu yüzden bir çemberdir. Önerme, $X \to X/A$ bölüm dönüşümünün bir homotopi denkliği olduğunu söyler.
 3. $s(e_1) = e_2$'dir, bu yüzden $F(e_1, \frac12) = (\frac12 e_1 + \frac12 e_2) / |\frac12 e_1 + \frac12 e_2| = (e_1 + e_2)/\sqrt{2}$ olur.
 :::
 
@@ -90,7 +90,7 @@ Bölüm dönüşümü ve homeomorfizma örten olduğundan bu dönüşüm örtend
 :::
 
 ::: solution exr:cw-name-words
-$a b c d a^{-1} b^{-1} c^{-1} d^{-1}$ kelimesinin bir köşe sınıfı vardır, bu yüzden $\chi = 1 - 4 + 1 = -2$ olur. Yönlendirilebilirdir, bu yüzden $M_2$'dir. $a b c a^{-1} c b$ kelimesi için $V = 2$'dir, bu yüzden $\chi = 2 - 3 + 1 = 0$ olur. $b$ ve $c$ çiftleri bükülmüştür, bu yüzden $N_2$, yani Klein şişesidir. $a b a c b c$ kelimesinin bir köşe sınıfı vardır, bu yüzden $\chi = 1 - 3 + 1 = -1$ olur. Üç çiftin hepsi bükülmüştür, bu yüzden $N_3$'tür. `Classify`; `M_2`, `N_2` ve `N_3` döndürür.
+$a b c d a^{-1} b^{-1} c^{-1} d^{-1}$ kelimesinin tek bir köşe sınıfı vardır, bu yüzden $\chi = 1 - 4 + 1 = -2$ olur. Yönlendirilebilirdir, bu yüzden $M_2$'dir. $a b c a^{-1} c b$ kelimesi için $V = 2$'dir, bu yüzden $\chi = 2 - 3 + 1 = 0$ olur. $b$ ve $c$ çiftleri bükülmüştür, bu yüzden $N_2$, yani Klein şişesidir. $a b a c b c$ kelimesinin tek bir köşe sınıfı vardır, bu yüzden $\chi = 1 - 3 + 1 = -1$ olur. Üç çiftin hepsi bükülmüştür, bu yüzden $N_3$'tür. `Classify`; `M_2`, `N_2` ve `N_3` döndürür.
 :::
 
 ::: solution exr:cw-rpn-subcomplexes
@@ -145,8 +145,8 @@ Madde 1 ve 2. Önce $T^2 \# N_h \cong T^2 \# \mathbb{R}P^2 \# N_{h-1}$ olur. @pr
 :::
 
 ::: solution exr:cw-dehn1907
-1. $x x$, $x x y y$ ve $H_g$'nin bir sınıfı olduğundan $x x H_g$ ve $x x y y H_g$ kelimelerinin her birinin bir köşe sınıfı vardır. Demek ki $\chi(x x H_g) = 1 - (1 + 2g) + 1 = 1 - 2g$ ve $\chi(x x y y H_g) = 1 - (2 + 2g) + 1 = -2g$ olur. İki kelime de yönlendirilebilir değildir. @thm:cw-classification gereğince bunlar $N_{2g+1}$ ve $N_{2g+2}$'dir. Demek ki tek sayı olan bir $h$ sayısı $g = (h - 1)/2$ ile birinci biçimi, çift sayı olan bir $h$ sayısı $g = (h - 2)/2$ ile ikinci biçimi gerektirir. Biçimlerin $\chi$'leri farklı olduğundan başka hiçbir biçim $N_h$ vermez.
-2. Her kelimenin bir köşesi vardır, bu yüzden bütün harfler üreteçtir. Gruplar $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ ve $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$'dir. Değişmelileştirmede komütatörler sıfır olur ve bağıntılar $2x = 0$ ve $2(x + y) = 0$ olur. $x + y$, $y$, $c_i$, $d_i$ tabanıyla değişmelileştirmeler, @prop:cw-surface-groups önermesinin söylediği gibi, $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ ve $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$'dir.
+1. $x x$, $x x y y$ ve $H_g$'nin tek bir sınıfı olduğundan $x x H_g$ ve $x x y y H_g$ kelimelerinin her birinin tek bir köşe sınıfı vardır. Demek ki $\chi(x x H_g) = 1 - (1 + 2g) + 1 = 1 - 2g$ ve $\chi(x x y y H_g) = 1 - (2 + 2g) + 1 = -2g$ olur. İki kelime de yönlendirilebilir değildir. @thm:cw-classification gereğince bunlar $N_{2g+1}$ ve $N_{2g+2}$'dir. Demek ki tek sayı olan bir $h$ sayısı $g = (h - 1)/2$ ile birinci biçimi, çift sayı olan bir $h$ sayısı $g = (h - 2)/2$ ile ikinci biçimi gerektirir. Biçimlerin $\chi$'leri farklı olduğundan başka hiçbir biçim $N_h$ vermez.
+2. Her kelimenin tek bir köşesi vardır, bu yüzden bütün harfler üreteçtir. Gruplar $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ ve $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$'dir. Değişmelileştirmede komütatörler sıfır olur ve bağıntılar $2x = 0$ ve $2(x + y) = 0$ olur. $x + y$, $y$, $c_i$, $d_i$ tabanıyla değişmelileştirmeler, @prop:cw-surface-groups önermesinin söylediği gibi, $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ ve $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$'dir.
 3. @prop:cw-sum-words gereğince $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$ olur. @lem:cw-twisted gereğince, @fig:cw-normal-form ile ilgili açıklamadaki gibi, $X_{x x y y} \cong K$ olur. Demek ki yüzey $K \# M_g$'dir.
 :::
 

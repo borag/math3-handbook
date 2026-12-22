@@ -36,7 +36,7 @@ Kuralı görmenin ikinci bir yolu var. @fig:cutm-tri-right içindeki (a) resmind
 (a) Bir dik üçgen, bir dikdörtgenin yarısıdır. (b) Tabanının tamamı dikdörtgenin alt kenarında olan ve üst köşesi üst kenara değen her üçgen, dikdörtgenin yarısıdır.
 :::
 
-(b) resminde üçgenin tabanı dikdörtgenin alt kenarının tamamıdır ve üst köşesi üst kenara değer. Yükseklik dikdörtgeni iki küçük dikdörtgene ayırır. Her birinde üçgen bir yarıyı kaplar (boyalı parça) ve öbür yarıyı boş bırakır (aynı numaralı beyaz parça). Yani üçgen yine dikdörtgenin yarısıdır, $12\ \text{cm}^2$.
+\(b) resminde üçgenin tabanı dikdörtgenin alt kenarının tamamıdır ve üst köşesi üst kenara değer. Yükseklik dikdörtgeni iki küçük dikdörtgene ayırır. Her birinde üçgen bir yarıyı kaplar (boyalı parça) ve öbür yarıyı boş bırakır (aynı numaralı beyaz parça). Yani üçgen yine dikdörtgenin yarısıdır, $12\ \text{cm}^2$.
 
 ## Yükseklik dışarıda olduğunda
 
@@ -46,7 +46,7 @@ Geniş açılı bir üçgende yükseklik üçgenin dışına düşebilir. Kural 
 (a) Tabanı 4 cm olan ve 3 cm'lik yüksekliği dışarıda kalan geniş açılı bir ABC üçgeni. (b) ABC üçgeni, büyük AHC dik üçgeninden küçük BHC dik üçgeni çıkarılınca kalan parçadır.
 :::
 
-(b) resminde büyük AHC dik üçgeninin tabanı 7 cm, yüksekliği 3 cm'dir. Alanı $7 \times 3 \div 2 = 10.5\ \text{cm}^2$'dir. Küçük BHC dik üçgeninin tabanı 3 cm, yüksekliği 3 cm'dir, yani alanı $3 \times 3 \div 2 = 4.5\ \text{cm}^2$'dir. Onu çıkarın: $10.5 - 4.5 = 6\ \text{cm}^2$. Kural da aynı sonucu verir: $4 \times 3 \div 2 = 6\ \text{cm}^2$.
+\(b) resminde büyük AHC dik üçgeninin tabanı 7 cm, yüksekliği 3 cm'dir. Alanı $7 \times 3 \div 2 = 10.5\ \text{cm}^2$'dir. Küçük BHC dik üçgeninin tabanı 3 cm, yüksekliği 3 cm'dir, yani alanı $3 \times 3 \div 2 = 4.5\ \text{cm}^2$'dir. Onu çıkarın: $10.5 - 4.5 = 6\ \text{cm}^2$. Kural da aynı sonucu verir: $4 \times 3 \div 2 = 6\ \text{cm}^2$.
 
 ::: example ex:cutm-bed-b (B tarhı)
 @fig:cutm-opening içindeki B tarhı, tabanı 4 m ve yüksekliği 3 m olan bir üçgendir. Alanı $4 \times 3 \div 2 = 6\ \text{m}^2$'dir. Bu yüzden 6 torba kompost gerekir.

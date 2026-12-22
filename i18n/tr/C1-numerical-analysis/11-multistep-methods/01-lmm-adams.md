@@ -91,7 +91,7 @@ Kapalı bir yöntem her adımda bir çözücü gerektirir. İyi bir başlangıç
 3. C (düzelt): bilinmeyen $f_{n + k}$ yerine $f^{P}$ ile AMp'den $y^{C}$.
 4. E (değerlendir): $f_{n + k} = f(t_{n + k}, y^{C})$, sonraki adımlar için değer.
 
-Bu PECE düzeni, düzeltici denklemi için öngörücüden başlayan bir sabit nokta adımıdır. Açıktır ve adım başına $f$'nin iki değerlendirmesine mal olur. Değerler kesin ise öngörücünün hatası $O(h^{p + 1})$'dir. O zaman $f^{P}$, kesin değerden $O(h^{p + 1})$ kadar farklıdır ve düzeltici onu $h \beta_k$ çarpanıyla kullanır. Böylece $y^{C}$, düzeltici denklemin çözümünden $O(h^{p + 2})$ kadar farklıdır ve çift $p$ mertebesine ve neredeyse düzeltici kadar hataya sahip olur.
+Bu PECE düzeni, düzeltici denklemi için öngörücüden başlayan tek bir sabit nokta adımıdır. Açıktır ve adım başına $f$'nin iki değerlendirmesine mal olur. Değerler kesin ise öngörücünün hatası $O(h^{p + 1})$'dir. O zaman $f^{P}$, kesin değerden $O(h^{p + 1})$ kadar farklıdır ve düzeltici onu $h \beta_k$ çarpanıyla kullanır. Böylece $y^{C}$, düzeltici denklemin çözümünden $O(h^{p + 2})$ kadar farklıdır ve çift $p$ mertebesine ve neredeyse düzeltici kadar hataya sahip olur.
 
 ```go file=examples/C1/multistep/multistep.go region=pece
 yp := append([]float64(nil), ys[m-1]...) // P: y^P = y_{m-1} + h sum beta*_j f_{m-p+j}

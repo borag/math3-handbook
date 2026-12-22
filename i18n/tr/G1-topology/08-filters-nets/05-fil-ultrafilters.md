@@ -9,7 +9,7 @@ reviewed_by: ""
 F3'te $X$ kümesi üzerinde bir ultrafiltre, her $A \subseteq X$ için $A$ ya da $X \setminus A$ kümesini içeren bir $\mathcal{U}$ filtresidir (@def:club-ultrafilter). Bu, maksimal bir filtreyle aynı şeydir ve içerdiği her birleşimin bir parçasını da içerir: $A \cup B \in \mathcal{U}$ ise $A \in \mathcal{U}$ ya da $B \in \mathcal{U}$ olur (@prop:club-ultrafilter-char). Tümevarımla, $X = A_1 \cup \dots \cup A_k$ ise $\mathcal{U}$ bu $A_i$ kümelerinden birini içerir. Seçim aksiyomu varsayılırsa, Zorn lemması gereğince her filtre bir ultrafiltrenin içinde kalır (@thm:club-ultrafilter-exists). $a$ noktasındaki esas ultrafiltre, $a$'yı içeren kümelerin ailesidir. Bu aile $a$'ya yakınsar, çünkü $a$'nın her komşuluğu $a$'yı içerir. @fig:fil-ultrafilter, bir ultrafiltrenin yaptığı seçimleri gösteriyor.
 
 ::: figure fig:fil-ultrafilter {fig=g1-fil-ultrafilter width=1.0}
-Kare üzerinde bir $\mathcal{U}$ ultrafiltresi, karenin ikiye her bölünüşünde bir tarafı alır. (a) Sol yarıyı alır. (b) Bir diskin dışını alır. (c) Alt kısmı alır. (d) Aldığı üç küme, $\mathcal{U}$'nun boş olmayan bir kümesinde kesişir.
+Kare üzerinde bir $\mathcal{U}$ ultrafiltresi, karenin ikiye her bölünüşünde yalnız bir tarafı alır. (a) Sol yarıyı alır. (b) Bir diskin dışını alır. (c) Alt kısmı alır. (d) Aldığı üç küme, $\mathcal{U}$'nun boş olmayan bir kümesinde kesişir.
 :::
 
 ## Ultrafiltreler kümelenme noktalarına yakınsar

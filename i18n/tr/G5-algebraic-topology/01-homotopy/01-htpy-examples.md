@@ -15,7 +15,7 @@ Tırnaksız (sans serif) bir yazı tipinin büyük harflerini düzlemde doğru p
 G5'teki her yeni değişmez önce altı uzayda hesaplanır. Her biri, kenarları yapıştırılmış bir çokgen ya da disktir, bu yüzden parçaları azdır.
 
 1. $S^1$ çemberi: $[0, 1]$ aralığında $0$ ile $1$ yapıştırılır (@prop:spq-circle).
-2. $S^1 \vee S^1$ sekiz şekli: iki çember bir noktada yapıştırılır (@def:spq-wedge).
+2. $S^1 \vee S^1$ sekiz şekli: iki çember tek bir noktada yapıştırılır (@def:spq-wedge).
 3. $S^n = \{ x \in \mathbb{R}^{n+1} : |x| = 1 \}$ küreleri. $n \ge 1$ için $S^n$, $\mathbb{R}^n$'nin tek nokta kompaktlaştırmasıdır (@prop:tcpt-sphere). Her $S^n$, $D^{n+1} = \{ x \in \mathbb{R}^{n+1} : |x| \le 1 \}$ kapalı diskinin sınırıdır.
 4. $T^2$ simidi: $a b a^{-1} b^{-1}$ kelimesiyle verilen kare.
 5. $\mathbb{R}P^2$ projektif düzlemi: $abab$ kelimesiyle verilen kare. Aynı zamanda sınırında $aa$ kelimesi olan $D^2$ diskidir: her sınır noktası $z$, $-z$ ile yapıştırılır.

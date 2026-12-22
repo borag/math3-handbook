@@ -27,7 +27,7 @@ Küme modelinde bağımlı bir tip. $A$ tipi üç elemanlı bir kümedir ve her 
 
 ## Basit tipler için sağlamlık
 
-Basit tipli hesap için modelin, $o$ temel tipine karşılık gelen bir $X$ kümesine ihtiyacı vardır. O zaman $[\![o]\!] = X$ olur ve $[\![A \to B]\!]$, $[\![A]\!]$ kümesinden $[\![B]\!]$ kümesine giden bütün fonksiyonların kümesidir. $\Gamma$ için bir $\rho$ ortamı, $\Gamma$ içindeki her $x : A$ değişkenine bir $\rho(x) \in [\![A]\!]$ elemanı verir. Bir terimin değeri şudur:
+Basit tipli hesap için modelin, $o$ temel tipine karşılık gelen yalnız bir $X$ kümesine ihtiyacı vardır. O zaman $[\![o]\!] = X$ olur ve $[\![A \to B]\!]$, $[\![A]\!]$ kümesinden $[\![B]\!]$ kümesine giden bütün fonksiyonların kümesidir. $\Gamma$ için bir $\rho$ ortamı, $\Gamma$ içindeki her $x : A$ değişkenine bir $\rho(x) \in [\![A]\!]$ elemanı verir. Bir terimin değeri şudur:
 $$ [\![x]\!]\rho = \rho(x) , \qquad [\![\lambda x{:}A.\,M]\!]\rho = \bigl( a \mapsto [\![M]\!]\rho[x \mapsto a] \bigr) , \qquad [\![M\,N]\!]\rho = [\![M]\!]\rho\,\bigl([\![N]\!]\rho\bigr) . $$ {#eq:tstr-stlc-value}
 
 ::: theorem thm:tstr-set-model (Küme modelinin sağlamlığı)

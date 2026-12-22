@@ -96,7 +96,7 @@ Kod kelimelerinin bir biçimi vardır. $0000000$ ve $1111111$ dışında, üç t
 Hamming kodunun üç tane 1 içeren yedi kod kelimesi. Noktalar 1 ile 7 arasındaki yerlerdir ve çember dahil her doğru bir kod kelimesinin üç yerini tutar. Renkli kenar, 1, 2 ve 3. yerlerde 1'leri olan $1110000$ kod kelimesidir.
 :::
 
-İki farklı kod kelimesi en az üç yerde birbirinden ayrılır (@exr:hamming-distance). Bir hata, bir kod kelimesini ondan bir yerde, diğer her kod kelimesinden en az iki yerde ayrılan bir kelimeye taşır. Dolayısıyla en yakın kod kelimesi doğru olandır ve sendrom onu bulur. İki hata kod için fazladır: o zaman sendrom iki farklı sütunun toplamıdır, bu toplam sıfır değildir ve 6. adım üçüncü bir biti değiştirir.
+İki farklı kod kelimesi en az üç yerde birbirinden ayrılır (@exr:hamming-distance). Bir hata, bir kod kelimesini ondan tek bir yerde, diğer her kod kelimesinden en az iki yerde ayrılan bir kelimeye taşır. Dolayısıyla en yakın kod kelimesi doğru olandır ve sendrom onu bulur. İki hata kod için fazladır: o zaman sendrom iki farklı sütunun toplamıdır, bu toplam sıfır değildir ve 6. adım üçüncü bir biti değiştirir.
 
 Bu kitabın Lean kütüphanesi cisim kurallarını bir tanım olarak yazar ve her Mathlib `Field` yapısının bunlara uyduğunu ispatlar. $\mathbb{F}_2$'yi `ZMod 2` olarak yazar, $H$'yi sütun numaralarının ikilik basamaklarıyla tanımlar ve @alg:hamming arkasındaki olguları ispatlar. Kod bir alt uzaydır. $j$. yerde hatası olan bir kod kelimesinin sendromu $j$. sütundur. Yedi sütun farklıdır ve sıfırdan farklıdır. Lean son iki olguyu bütün durumları hesaplayarak kontrol eder.
 

@@ -9,7 +9,7 @@ reviewed_by: ""
 Petersen çizgesinin her köşesinde üç ayrıt vardır, bu yüzden bir ayrıt boyama için en az üç renk gerekir. Üç renk yetmez. @fig:ecol-opening dört renkli bir boyamayı gösteriyor ve dördüncü renk yalnızca iki ayrıtta var. Bir arama, dört renkle bundan daha iyisinin yapılamadığını gösterir.
 
 ::: figure fig:ecol-opening {fig=d3-ecol-opening width=0.42}
-Petersen çizgesi ve dört renkle bir ayrıt boyama. Bir köşedeki hiçbir iki ayrıt aynı renkte değildir. Dördüncü renk iki ayrıttadır ve bir arama, bir ayrıtın yetmediğini gösterir.
+Petersen çizgesi ve dört renkle bir ayrıt boyama. Bir köşedeki hiçbir iki ayrıt aynı renkte değildir. Dördüncü renk iki ayrıttadır ve bir arama, tek bir ayrıtın yetmediğini gösterir.
 :::
 
 D1, [[chromatic-index|kromatik indeks]] $\chi'(G)$ kavramını tanımladı ve Vizing teoremini verdi: her çizge için $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$ olur. Böylece her çizge iki sınıftan birindedir ve zor olan ikinci sınıftır. Bu bölüm Vizing teoremini bir algoritmayla ispatlar, iki parçalı çizgelerin birinci sınıfta olduğunu söyleyen Kőnig teoremini ispatlar ve ikinci sınıfta olan çizgeler bulur. Çoklu çizgeler daha çok renk ister ve Shannon sınırı kaç renk gerektiğini söyler. Bölüm, üç renkli ayrıt boyamalarla dört renk teoremi arasındaki Tait bağlantısıyla sona erer.

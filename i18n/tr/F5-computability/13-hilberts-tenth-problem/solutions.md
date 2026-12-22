@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mrdp-exponential
-1. (7) denklemi: (5)'teki $b \equiv 1 \pmod{4y}$ koşulundan $t \equiv j \pmod{4y}$ çıkar. (6) denklemi: (5)'teki $b \equiv a \pmod u$ koşulundan $s \equiv x_j \pmod u$ çıkar.
+1. \(7) denklemi: (5)'teki $b \equiv 1 \pmod{4y}$ koşulundan $t \equiv j \pmod{4y}$ çıkar. (6) denklemi: (5)'teki $b \equiv a \pmod u$ koşulundan $s \equiv x_j \pmod u$ çıkar.
 2. Evet: $5 = 101_2$ ve $13 = 1101_2$. Gerçekten de $\binom{13}{5} = 1287$ tek sayıdır.
 3. $\binom{n}{i}$ basamakları tabandan küçük olmalıdır, yoksa elde onları karıştırır ve bu sayılar $2^n$'ye kadar çıkabilir.
 :::

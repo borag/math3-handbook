@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:cmpl-function-spaces
 1. Evet. $m > n$ için $d_2(x^{(n)}, x^{(m)})^2 = \sum_{k=n+1}^m 1/k^2 < 1/n$ olur. Limit, $\ell^2$ içinde bulunan $(1/k)$ dizisidir.
 2. $d_1(f_n, 0) = \tfrac{1}{n+1}$ ve $d_\infty(f_n, 0) = 1$ olur. Yani $(f_n)$, $d_1$ için $0$'a yakınsar ve bu uzaklık için bir Cauchy dizisidir. $d_\infty$ için değildir: $d_\infty(f_n, f_{2n}) = \max_x (x^n - x^{2n}) = \tfrac14$.
-3. Tek noktalı bir küme üzerindeki sınırlı bir fonksiyon bir gerçek sayıdır ve $d_\infty$ iki sayı arasındaki uzaklıktır. Bu yüzden $B(X)$, $\mathbb{R}$'nin bir kopyasıdır.
+3. Tek noktalı bir küme üzerindeki sınırlı bir fonksiyon tek bir gerçek sayıdır ve $d_\infty$ iki sayı arasındaki uzaklıktır. Bu yüzden $B(X)$, $\mathbb{R}$'nin bir kopyasıdır.
 :::
 
 ::: answer chk:cmpl-nested

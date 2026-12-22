@@ -12,7 +12,7 @@ Bir grafik sayılarıyla doğruyu söyleyebilir ve yine de gözü aldatabilir. K
 Aynı oylar, 48, 50 ve 52, iki sütun grafiğinde. (a) Ölçek 0'dan başlıyor. (b) Ölçek 46'dan başlıyor, bu yüzden Mai'nin sütunu Kim'inkinin 3 katı yüksek görünüyor.
 :::
 
-(b) grafiğinde Kim'in sütunu 2 adım, Mai'nin sütunu 6 adım yüksekliğindedir. Mai'nin sütunu Kim'inkinin 3 katı yüksek görünür, sanki Mai açık farkla kazanmış gibi. Oysa 52 oy, 48 oydan yalnızca 4 fazladır. (a) grafiği gerçek hikâyeyi anlatır: üç sonuç birbirine yakındır.
+\(b) grafiğinde Kim'in sütunu 2 adım, Mai'nin sütunu 6 adım yüksekliğindedir. Mai'nin sütunu Kim'inkinin 3 katı yüksek görünür, sanki Mai açık farkla kazanmış gibi. Oysa 52 oy, 48 oydan yalnızca 4 fazladır. (a) grafiği gerçek hikâyeyi anlatır: üç sonuç birbirine yakındır.
 
 ::: proposition prop:wgr-zero (Sütunlar sıfırdan karşılaştırılır)
 Ölçeği 0'dan başlayan ve adımları eşit olan bir sütun grafiğinde, iki kat uzun bir sütun, iki katı kadar miktarı gösterir.

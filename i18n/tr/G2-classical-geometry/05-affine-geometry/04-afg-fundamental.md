@@ -22,7 +22,7 @@ $f^{-1}$ de doğruları doğruların üzerine taşır: $P'$, $Q'$ bir $m$ doğru
 
 $S$ bir afin alt uzay ise $f(S)$ kümesi, $X, Y \in S$ için $f(X)$ ve $f(Y)$ noktalarından geçen doğruyu içerir, çünkü bu doğru $XY$ doğrusunun görüntüsüdür. Yani $f(S)$ bir afin alt uzaydır. $\dim S_i = i$ olan $S_0 \subset S_1 \subset \dots \subset S_k = S$ afin alt uzay zincirini alın. Görüntüler birbirinden farklı afin alt uzaylardan oluşan bir zincir oluşturur ve $f(S_0)$ bir noktadır, dolayısıyla $\dim f(S) \ge k$ olur. Aynısı $f^{-1}$ için de geçerlidir, bu yüzden $\dim f(S) = \dim S$ olur. Özellikle $f$ düzlemleri düzlemlerin üzerine taşır.
 
-@cor:afg-lines-planes gereğince, birbirinden farklı iki doğru ancak ve ancak bir düzlemde bulunuyor ve kesişmiyorsa paraleldir. $f$ bu iki özelliği de korur, dolayısıyla paralel doğruları paralel doğruların üzerine taşır.
+@cor:afg-lines-planes gereğince, birbirinden farklı iki doğru ancak ve ancak aynı düzlemde bulunuyor ve kesişmiyorsa paraleldir. $f$ bu iki özelliği de korur, dolayısıyla paralel doğruları paralel doğruların üzerine taşır.
 
 ## Adım 2: dönüşüm toplamsaldır
 

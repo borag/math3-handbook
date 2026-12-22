@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:ivt-complete
 1. 2 ve 3 numaralı lambalar 2 ve 0 sınıflarındadır, bu yüzden $c_0 = 1$, $c_1 = 0$, $c_2 = 1$ olur ve $c_0 + c_1$ tek sayıdır: duruma ulaşılamaz. 1, 2, 4, 5 numaralı lambalar $c_0 = 0$, $c_1 = 2$, $c_2 = 2$ verir, bu yüzden iki toplam da çifttir ve $\{1, 2, 3\}$ ile $\{3, 4, 5\}$ üzerindeki hamleler duruma ulaştırır.
-2. Satır toplamları $(r_1, r_2)$, $(2, 0)$, $(1, 1)$ ya da $(0, 2)$'dir ve sütun toplamları da aynı üç seçenekten biridir. $3 \cdot 3 = 9$ ikilinin her biri bir sınıftır.
+2. Satır toplamları $(r_1, r_2)$, $(2, 0)$, $(1, 1)$ ya da $(0, 2)$'dir ve sütun toplamları da aynı üç seçenekten biridir. $3 \cdot 3 = 9$ ikilinin her biri tek bir sınıftır.
 3. Hayır. Listede tek inversiyon $(8, 7)$ vardır ve boşluk köşesindedir, bu yüzden $\operatorname{inv} + d = 1$ tek sayıdır.
 :::
 

@@ -19,7 +19,7 @@ Bu bölüm, tablonun ne kadarını içerdiğini gösterir. Bölüm 3 gereğince 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - küçük bir grubun karakter tablosunu doğrusal karakterlerden, permütasyon karakterlerinden ve ortogonallik bağıntılarından satır satır kurmak;
-- merkezleyenlerin mertebelerini sütunlardan okumak ve bir satırı eksik bir tabloyu tamamlamak;
+- merkezleyenlerin mertebelerini sütunlardan okumak ve tek bir satırı eksik bir tabloyu tamamlamak;
 - normal alt grupları, merkezi ve komütatör alt grubunu tablodan okumak ve grubun basit olup olmadığına karar vermek;
 - devirli ve dihedral grupların, direkt çarpımların, $A_4$'ün ve altın oranla birlikte $A_5$'in tablolarını yazmak;
 - sınıf cebiri sabitlerini hesaplamak ve birbiriyle değişmeli ikilileri tablodan saymak;

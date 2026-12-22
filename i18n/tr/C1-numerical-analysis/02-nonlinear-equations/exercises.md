@@ -52,7 +52,7 @@ $x^2 + y^2 = 2$, $x = y$ denklem sistemini $(2, 0)$ noktasından başlayarak sis
 :::
 
 ::: exercise exr:nle-cost-digits {level=2}
-Bir başlangıç değerinde bir doğru basamak var ve 16 basamak istiyoruz. $f'$ hesabı $f$ hesabının $\theta = 0.25$ katına mal olduğunda ve $\theta = 1$ katına mal olduğunda, Newton yönteminin ve kiriş yönteminin adım sayısını ve maliyetini sayın. @eq:nle-cost ile karşılaştırın.
+Bir başlangıç değerinde yalnız bir doğru basamak var ve 16 basamak istiyoruz. $f'$ hesabı $f$ hesabının $\theta = 0.25$ katına mal olduğunda ve $\theta = 1$ katına mal olduğunda, Newton yönteminin ve kiriş yönteminin adım sayısını ve maliyetini sayın. @eq:nle-cost ile karşılaştırın.
 :::
 
 ::: exercise exr:nle-secant-full {level=3}

@@ -93,7 +93,7 @@ $12.6 \div 0.7 = 126 \div 7 = 18$ parça. Kontrol edin: $18 \times 0.7 = 12.6$.
 :::
 
 ::: hint exr:ddiv-runners
-(a) için 52.5 dakikayı 10 eşit parçaya paylaştırın. (b) için 1 saatin içine kaç tane 0.6 saat sığdığını sorun ya da önce 0.1 saatteki yolu bulun.
+\(a) için 52.5 dakikayı 10 eşit parçaya paylaştırın. (b) için 1 saatin içine kaç tane 0.6 saat sığdığını sorun ya da önce 0.1 saatteki yolu bulun.
 :::
 
 ::: solution exr:ddiv-runners

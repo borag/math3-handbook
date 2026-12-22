@@ -14,7 +14,7 @@ Kâğıttan bir üçgenin üç katı. Her kat bir köşeden geçer ve karşı ke
 
 Paralel olmayan iki doğru her zaman kesişir. Üç doğru ise genellikle kesişmez: ikisi kesişir, üçüncü doğru bu noktayı kaçırır. Demek ki katların arkasında bir neden var. Bir çizim, bir kurşun kalem çizgisinin kalınlığı kadar bir hata payıyla, noktayı tek bir üçgen için gösterebilir. Her üçgen için gösteremez.
 
-Bir üçgenin bu türden dört noktası vardır ve her biri aynı türden bir soruyu cevaplar. Üç kenarın orta dikmeleri bir noktada kesişir, açıortaylar bir noktada kesişir, köşelerden karşı kenarların orta noktalarına giden doğrular da bir noktada kesişir. Kâğıdın katları dördüncü durumdur. Her ispat önceki bir bölümden bir teorem kullanır: Bölüm 4'teki geometrik yerleri, Bölüm 5'teki orta taban teoremini ve Bölüm 6'daki benzer üçgenleri. @sec:ctr-orthocentre kısmında katların sorusunu cevaplıyoruz, @sec:ctr-euler-line kısmında da dört noktadan üçünün her zaman bir doğru üzerinde olduğunu buluyoruz.
+Bir üçgenin bu türden dört noktası vardır ve her biri aynı türden bir soruyu cevaplar. Üç kenarın orta dikmeleri tek bir noktada kesişir, açıortaylar tek bir noktada kesişir, köşelerden karşı kenarların orta noktalarına giden doğrular da tek bir noktada kesişir. Kâğıdın katları dördüncü durumdur. Her ispat önceki bir bölümden bir teorem kullanır: Bölüm 4'teki geometrik yerleri, Bölüm 5'teki orta taban teoremini ve Bölüm 6'daki benzer üçgenleri. @sec:ctr-orthocentre kısmında katların sorusunu cevaplıyoruz, @sec:ctr-euler-line kısmında da dört noktadan üçünün her zaman bir doğru üzerinde olduğunu buluyoruz.
 
 ## Hedefler
 

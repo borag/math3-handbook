@@ -83,7 +83,7 @@ Basit bir değişmeli grup $S$, asal mertebeli devirli bir gruptur. $S$'nin her 
 
 ::: solution exr:jh-series-compute
 1. Sayılar $D_4$ için 7, $A_4$ için 3 ve $\mathbb{Z}/2 \times \mathbb{Z}/6$ için 9'dur.
-2. $D_4$'ün indeksi 2 olan üç alt grubu vardır: $\langle r \rangle$ ve iki Klein dörtlü grubu $\{e, r^2, s, r^2 s\}$ ile $\{e, r^2, rs, r^3 s\}$. Her biri normaldir. Devirli $\langle r \rangle$ grubunun indeksi 2 olan bir alt grubu, her Klein dörtlü grubunun ise indeksi 2 olan üç alt grubu vardır. Böylece $1 + 3 + 3 = 7$ seri vardır.
+2. $D_4$'ün indeksi 2 olan üç alt grubu vardır: $\langle r \rangle$ ve iki Klein dörtlü grubu $\{e, r^2, s, r^2 s\}$ ile $\{e, r^2, rs, r^3 s\}$. Her biri normaldir. Devirli $\langle r \rangle$ grubunun indeksi 2 olan tek bir alt grubu, her Klein dörtlü grubunun ise indeksi 2 olan üç alt grubu vardır. Böylece $1 + 3 + 3 = 7$ seri vardır.
 3. Her seride çarpanların mertebeleri $2, 2, 3$ ya da $2, 3, 2$ ya da $3, 2, 2$'dir.
 :::
 

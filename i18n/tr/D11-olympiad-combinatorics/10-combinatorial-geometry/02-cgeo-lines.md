@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemdeki doğrular, hiçbir ikisi paralel olmadığında ve hiçbir üçü bir noktadan geçmediğinde genel konumdadır. D1, bu tür doğruların bölgelerini saymıştı: genel konumdaki $n$ doğru düzlemi $1 + \frac{n(n+1)}{2}$ bölgeye ayırır (@prop:lines-regions). Bazı bölgeler sınırlıdır, diğerleri sonsuza uzanır. Her bölge, bütün doğruların belirli taraflarında kalan noktaların kümesidir. Bu yüzden açık yarı düzlemlerin kesişimidir ve dışbükeydir.
+Düzlemdeki doğrular, hiçbir ikisi paralel olmadığında ve hiçbir üçü aynı noktadan geçmediğinde genel konumdadır. D1, bu tür doğruların bölgelerini saymıştı: genel konumdaki $n$ doğru düzlemi $1 + \frac{n(n+1)}{2}$ bölgeye ayırır (@prop:lines-regions). Bazı bölgeler sınırlıdır, diğerleri sonsuza uzanır. Her bölge, bütün doğruların belirli taraflarında kalan noktaların kümesidir. Bu yüzden açık yarı düzlemlerin kesişimidir ve dışbükeydir.
 
 ## Sınırlı bölgeler
 
@@ -76,7 +76,7 @@ Kırmızı noktalar dolu, mavi noktalar boş noktalarla gösterilmiştir. Solda:
 
 ::: check chk:cgeo-lines
 1. Genel konumdaki 5 doğru düzlemi kaç bölgeye ayırır? Bunlardan kaçı sınırlıdır?
-2. Üç doğru bir noktadan geçiyor ve hiçbir ikisi paralel değil. Kaç bölge vardır ve kaçı sınırlıdır?
+2. Üç doğru aynı noktadan geçiyor ve hiçbir ikisi paralel değil. Kaç bölge vardır ve kaçı sınırlıdır?
 3. Bir çember üzerinde iki kırmızı ve üç mavi nokta var ve renkler tek bir yer dışında dönüşümlü. İyi bir küme kaç doğru gerektirir?
 4. @lem:cgeo-strip içindeki ispatta, $\varepsilon$ başka bir noktanın $AB$ doğrusuna uzaklığından büyükse ne ters gider?
 :::

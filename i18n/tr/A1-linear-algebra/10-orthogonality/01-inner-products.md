@@ -94,7 +94,7 @@ $$ \cos \theta = \frac{1/2}{1 \cdot (1/\sqrt3)} = \frac{\sqrt3}{2}, \qquad \thet
 ::: example ex:orth-make-orthogonal (Bir polinomu 1'e ortogonal yapmak)
 Derecesi en çok 2 olan polinomlar üzerinde $\langle p, q \rangle = \int_{-1}^{1} p(x) q(x) \, dx$ iç çarpımını kullanın. @ex:orth-functions içindeki ispat $[-1, 1]$ üzerinde de çalışır. $x^2 - c$, 1 sabitine hangi $c$ sayısı için ortogonaldir? Şu gerekir:
 $$ \langle x^2 - c, 1 \rangle = \int_{-1}^{1} (x^2 - c) \, dx = \tfrac23 - 2c = 0, $$
-yani $c = \tfrac13$. $x^2 - \tfrac13$, $x$'e de ortogonal mi? $x^3 - \tfrac13 x$ çarpımı bir tek fonksiyondur, bu yüzden $[-1, 1]$ üzerindeki integrali 0'dır. Ayrıca $\langle 1, x \rangle = \int_{-1}^1 x \, dx = 0$. Demek ki $1$, $x$ ve $x^2 - \tfrac13$ birbirine ortogonaldir. @exr:orth-legendre bu listeyi sürdürür.
+yani $c = \tfrac13$. $x^2 - \tfrac13$, $x$'e de ortogonal mi? $x^3 - \tfrac13 x$ çarpımı tek fonksiyondur, bu yüzden $[-1, 1]$ üzerindeki integrali 0'dır. Ayrıca $\langle 1, x \rangle = \int_{-1}^1 x \, dx = 0$. Demek ki $1$, $x$ ve $x^2 - \tfrac13$ birbirine ortogonaldir. @exr:orth-legendre bu listeyi sürdürür.
 :::
 
 ::: pitfall pit:orth-depends-on-product

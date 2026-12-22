@@ -16,7 +16,7 @@ Ben ile Lan iki sınava giriyor. Lan birinci sınavda 20 sorudan 17 soruyu doğr
 İki yüzlük kare. (a) 20 soruluk bir sınav için kare, 5 hücreli 20 bloğa bölünmüştür. 17 blok boyalıdır: 85 hücre. (b) 25 soruluk bir sınav için kare, 4 hücreli 25 bloğa bölünmüştür. 21 blok boyalıdır: 84 hücre.
 :::
 
-(a) karesinde her soru 5 hücrelik bir bloktur, çünkü $100 \div 20 = 5$. Lan'ın 17 doğru cevabı $17 \times 5 = 85$ hücreyi doldurur. Yani Lan'ın puanı %85'tir. (b) karesinde her soru 4 hücrelik bir bloktur, çünkü $100 \div 25 = 4$. Ben'in 21 doğru cevabı $21 \times 4 = 84$ hücreyi doldurur. Yani Ben'in puanı %84'tür.
+\(a) karesinde her soru 5 hücrelik bir bloktur, çünkü $100 \div 20 = 5$. Lan'ın 17 doğru cevabı $17 \times 5 = 85$ hücreyi doldurur. Yani Lan'ın puanı %85'tir. (b) karesinde her soru 4 hücrelik bir bloktur, çünkü $100 \div 25 = 4$. Ben'in 21 doğru cevabı $21 \times 4 = 84$ hücreyi doldurur. Yani Ben'in puanı %84'tür.
 
 Lan'ın doğru sayısı daha az ama yüzdesi biraz daha yüksek. Sınavında soru sayısı daha az olduğu için her cevap sınavın daha büyük bir parçasını oluşturuyordu.
 

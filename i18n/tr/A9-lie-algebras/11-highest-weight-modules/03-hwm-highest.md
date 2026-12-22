@@ -106,7 +106,7 @@ $$ W \subseteq \bigoplus_{\mu \neq \lambda} V_\mu . $$
 $V'$, bütün $W \neq V$ alt modüllerinin toplamı olsun. Aynı direkt toplamın içindedir, dolayısıyla $v \notin V'$ ve $V' \neq V$'dir. Demek ki $V'$ biricik maksimal alt modüldür ve $V/V'$ biricik indirgenemez bölüm modülüdür.
 :::
 
-2. ve 3. iddialara göre $V$'nin en yüksek ağırlığı, @eq:hwm-order sıralamasına göre en büyük ağırlıktır. Demek ki $V$, $\lambda$'yı belirler; $v$'yi de bir çarpan farkıyla belirler.
+2\. ve 3. iddialara göre $V$'nin en yüksek ağırlığı, @eq:hwm-order sıralamasına göre en büyük ağırlıktır. Demek ki $V$, $\lambda$'yı belirler; $v$'yi de bir çarpan farkıyla belirler.
 
 Sonlu boyutta Weyl teoremi daha fazlasını verir.
 

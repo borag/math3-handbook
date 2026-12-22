@@ -35,7 +35,7 @@ Nesneleri bir küme oluşturan $\mathcal{C}$ kategorisine **küçük kategori** 
 @def:cat-category zaten her $\mathcal{C}(X, Y)$'nin bir küme olmasını ister, bu yüzden bu kitaptaki her kategori yerel olarak küçüktür. Hom-kümeleri olarak sınıflara izin veren kitaplar bizim kategorilerimize yerel olarak küçük der ve bunun önemli olduğu yerlerde bu sözcüğü ekler.
 
 ::: example ex:cat-size (Büyüklükler)
-1. @sec:cat-small içindeki kategoriler küçüktür: $\mathsf{B}M$'nin bir nesnesi vardır, bir ön sıralamanın kategorisinin nesneleri onun elemanlarıdır ve $\mathrm{Mat}_K$'nin nesneleri $0, 1, 2, \dots$ sayılarıdır.
+1. @sec:cat-small içindeki kategoriler küçüktür: $\mathsf{B}M$'nin tek bir nesnesi vardır, bir ön sıralamanın kategorisinin nesneleri onun elemanlarıdır ve $\mathrm{Mat}_K$'nin nesneleri $0, 1, 2, \dots$ sayılarıdır.
 2. $\mathsf{Set}$, $\mathsf{Grp}$, $\mathsf{Ring}$, $\mathsf{Vect}_K$, $\mathsf{Mod}_R$ ve $\mathsf{Top}$ büyük ve yerel olarak küçüktür. $X$ ve $Y$ kümeleri için $X \to Y$ fonksiyonları, $X \times Y$ kümesinin kuvvet kümesinin bir alt kümesini, yani bir küme oluşturur. Homomorfizmalar ve sürekli dönüşümler de onun alt kümeleridir.
 3. $\mathsf{FinSet}$ büyüktür, çünkü tek elemanlı her $\{S\}$ kümesi sonlu bir kümedir. $\{0, 1, \dots, n - 1\}$ sonlu kümeleri ve aralarındaki bütün dönüşümler, $\mathsf{FinSet}$'in küçük bir tam alt kategorisini oluşturur. Bölüm 3, bu alt kategorinin $\mathsf{FinSet}$ ile aynı biçime sahip olduğunu gösterir.
 4. $\mathcal{C}$ küçükse $\mathcal{C}^{\mathrm{op}}$, küçük bir $\mathcal{D}$ için $\mathcal{C} \times \mathcal{D}$, $\mathcal{C}/X$ dilimleri ve $\mathcal{C}$'nin her alt kategorisi küçüktür.

@@ -74,7 +74,7 @@ $p_n = \lambda / n$ için $(1 - \lambda/n)^n \to e^{-\lambda}$ limiti, analiz de
 $\operatorname{Bin}(n, 2/n)$ binom dağılımları $\operatorname{Poisson}(2)$ dağılımına yaklaşır. (a) $k = 0, \ldots, 7$ için olasılıklar: $\operatorname{Poisson}(2)$ (çubuklar) ve $n = 10$ ile $n = 50$ için $\operatorname{Bin}(n, 2/n)$ (noktalar). (b) $\frac12 \sum_k |\mathbb{P}(X_n = k) - \mathbb{P}(X = k)|$ uzaklığının $n$'ye göre değişimi, logaritmik ölçeklerle. Uzaklık $1/n$ gibi azalır.
 :::
 
-(b) panelindeki uzaklık $n = 10$ için 0.052, $n = 50$ için 0.0093 ve $n = 500$ için 0.0009'dur. 1960'ta Lucien Le Cam her $n$ için geçerli bir sınır ispatladı: uzaklık en çok $n p_n^2$'dir [@lecam1960]. Bunu burada ispatlamıyoruz.
+\(b) panelindeki uzaklık $n = 10$ için 0.052, $n = 50$ için 0.0093 ve $n = 500$ için 0.0009'dur. 1960'ta Lucien Le Cam her $n$ için geçerli bir sınır ispatladı: uzaklık en çok $n p_n^2$'dir [@lecam1960]. Bunu burada ispatlamıyoruz.
 
 ::: example ex:dl-typos (Örnek: bir sayfadaki hatalar)
 2000 karakterlik sayfada hata sayısı $X$, $\operatorname{Bin}(2000, 0.001)$ dağılımına sahiptir ve $\operatorname{Poisson}(2)$ iyi bir yaklaşımdır. $k = 0, 1, 2, 3, 4, 5$ için Poisson olasılıkları şunlardır:

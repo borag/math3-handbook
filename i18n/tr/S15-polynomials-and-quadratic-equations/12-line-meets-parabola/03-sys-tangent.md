@@ -10,7 +10,7 @@ Kısım 2'de $y = 2x - 4$ doğrusu, $y = x^2 - 4x + 5$ parabolüyle tek bir nokt
 
 ## Tanım
 
-$y = ax^2 + bx + c$ parabolünün ekseni düşey bir doğrudur (@def:par-vertex). Eksene paralel doğrular düşey doğrulardır ve @prop:sys-vertical gereği her biri parabolle bir noktada kesişir. Bu doğruları saymıyoruz. @fig:sys-vertical, böyle bir doğruyu istediğimiz türden bir doğruyla karşılaştırıyor.
+$y = ax^2 + bx + c$ parabolünün ekseni düşey bir doğrudur (@def:par-vertex). Eksene paralel doğrular düşey doğrulardır ve @prop:sys-vertical gereği her biri parabolle tek bir noktada kesişir. Bu doğruları saymıyoruz. @fig:sys-vertical, böyle bir doğruyu istediğimiz türden bir doğruyla karşılaştırıyor.
 
 ::: definition def:sys-tangent (Teğet)
 $a \ne 0$ olsun. $y = ax^2 + bx + c$ parabolünün **teğet**i, düşey olmayan ve parabolle tek bir ortak noktası olan bir doğrudur. Ortak nokta değme noktasıdır ve doğrunun parabole bu noktada değdiğini söyleriz.
@@ -92,7 +92,7 @@ Birinci yöntem. $(t, t^2)$ noktasındaki teğet $y = 2tx - t^2$'dir. Bu teğet 
 $(0, -1)$ noktasından $y = x^2$ parabolüne iki teğet gider. Parabole $(1, 1)$ ve $(-1, 1)$ noktalarında değerler ve eğimleri $2$ ile $-2$'dir.
 :::
 
-::: pitfall pit:sys-vertical-tangent (Bir ortak nokta yetmez)
+::: pitfall pit:sys-vertical-tangent (Tek bir ortak nokta yetmez)
 $x = 2$ doğrusu $y = x^2$ parabolüyle yalnızca $(2, 4)$ noktasında kesişir. Yine de teğet değildir: düşeydir ve parabolü keser. Bir parabol için “tek bir ortak nokta”, teğeti yalnızca düşey olmayan doğrular için tanımlar. Başka eğriler için bu sözler teğeti vermez. $y = 3x - 2$ doğrusu $y = x^3$ grafiğine $(1, 1)$ noktasında değer ve grafikle $(-2, -8)$ noktasında yeniden kesişir. Sonraki ciltler böyle eğrilerin teğetini başka bir yolla tanımlar.
 :::
 

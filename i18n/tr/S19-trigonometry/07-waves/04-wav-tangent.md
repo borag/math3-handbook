@@ -36,7 +36,7 @@ Demek ki tanjant, sinüsün iki katı sıklıkta kendini tekrar eder. Grafiğini
 (b) $r = \sqrt{1 + m^2}$ ve $Q = \left(\frac{1}{r}, \frac{m}{r}\right)$ olsun. Uzaklık formülüyle $OQ = \frac{\sqrt{1 + m^2}}{r} = 1$ olur. Yani $Q$ birim çember üzerindedir ve birinci koordinatı pozitiftir. @prop:wav-range önermesinin ispatındaki gibi, $-\frac{\pi}{2} < t < \frac{\pi}{2}$ olan bir $t$ sayısı için $Q = P(t)$ olur. O zaman $\tan t = \frac{m/r}{1/r} = m$ olur. (a) şıkkına göre aralıktaki iki farklı sayının tanjantları farklıdır, bu yüzden $t$ tektir.
 :::
 
-(b) şıkkı @prop:uci-slope önermesinden de çıkar: orijinden geçen $y = mx$ doğrusunun $-\frac{\pi}{2}$ ile $\frac{\pi}{2}$ arasında bir eğim açısı $t$ vardır ve eğimi $m$, $\tan t$'ye eşittir. Yani tanjantın değerleri, sinüsün ve kosinüsün değerlerinden farklı olarak, bütün sayı doğrusunu doldurur.
+\(b) şıkkı @prop:uci-slope önermesinden de çıkar: orijinden geçen $y = mx$ doğrusunun $-\frac{\pi}{2}$ ile $\frac{\pi}{2}$ arasında bir eğim açısı $t$ vardır ve eğimi $m$, $\tan t$'ye eşittir. Yani tanjantın değerleri, sinüsün ve kosinüsün değerlerinden farklı olarak, bütün sayı doğrusunu doldurur.
 
 Derece cinsinden (a) şıkkı, tanjantın $(-90^\circ, 90^\circ)$ aralığında arttığını söyler. Bölüm 9'da bu, bu aralıktaki iki açıyı tanjantlarıyla karşılaştırmamızı sağlar.
 

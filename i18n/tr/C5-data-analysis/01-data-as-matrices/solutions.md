@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:dmx-plots
 1. $6 \cdot 5/2 = 15$.
-2. Her eksen kendi açıklığına ölçeklenmiştir, bu yüzden bir sütunun $t$ değeri sonraki eksende $1 - t$ olur. Bütün çizgiler, eksenlerin tam ortasındaki bir noktada kesişir.
+2. Her eksen kendi açıklığına ölçeklenmiştir, bu yüzden bir sütunun $t$ değeri sonraki eksende $1 - t$ olur. Bütün çizgiler, eksenlerin tam ortasındaki tek bir noktada kesişir.
 3. Evet. $\{-1, 1\}^3$ kümesinin her köşesinin yakınına bir bulut koyun; bir grup $x y z = 1$ olan köşelerde, öteki grup $x y z = -1$ olan köşelerde olsun. Her koordinat düzlemi iki grubu da karenin dört köşesinin hepsinde gösterir; uzayda ise bir grubun her köşesi öteki gruba en az 2 uzaklığındadır.
 :::
 

@@ -57,7 +57,7 @@ $D$, $\mathcal{G}_{24}$'ün bir dodekadı olsun. Bir oktadın $D$ ile 2, 4 ya da
 :::
 
 ::: exercise exr:asm-seven-unique {level=3}
-Herhangi iki $S(2, 3, 7)$ Steiner sisteminin izomorf olduğunu ispatlayın. Bir noktadan geçen üç blokla başlayın.
+Herhangi iki $S(2, 3, 7)$ Steiner sisteminin izomorf olduğunu ispatlayın. Aynı noktadan geçen üç blokla başlayın.
 :::
 
 ::: exercise exr:asm-plane-code {level=3}

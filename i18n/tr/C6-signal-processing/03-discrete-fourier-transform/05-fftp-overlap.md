@@ -78,6 +78,6 @@ Bedeli bir gecikmedir. $y[jB]$ değeri ancak $j$ bloğunun bütünü geldikten s
 
 ::: check chk:fftp-overlap
 1. Bir filtrenin 3 katsayısı vardır ve $B = 4$'tür. Hangi $y[n]$ çıktıları iki bloktan katkı alır?
-2. 4. adımda $L = B$ kullanırsanız ne bozulur?
+2. 4\. adımda $L = B$ kullanırsanız ne bozulur?
 3. $129$ katsayı ve $L = 4096$ için, saniyede 8000 örnekle gecikme ne kadardır?
 :::

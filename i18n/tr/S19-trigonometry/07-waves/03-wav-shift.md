@@ -33,7 +33,7 @@ $A \ne 0$ ve $B > 0$ olmak üzere $f(x) = A\sin\big(B(x - h)\big) + D$ olsun. O 
 ::: proof
 $g(x) = A\sin Bx$ olsun, böylece $f(x) = g(x - h) + D$ olur. (a) için, bir $p > 0$ sayısının $f$'nin periyodu olması, her $x$ için $g(x - h + p) = g(x - h)$ olmasıyla aynıdır. $x - h$ bütün gerçek sayıları dolaştığından bu, $p$'nin $g$'nin periyodu olduğunu söyler. Demek ki $f$ ve $g$'nin periyotları aynıdır ve en küçüğünü @thm:wav-stretch verir.
 
-(b) için, @thm:wav-stretch gereğince $g$'nin değerleri $[-|A|, |A|]$ aralığını doldurur. $D$ eklemek her değeri $D$ kadar yukarı öteler. (c) buradan çıkar: $\frac{(D + |A|) + (D - |A|)}{2} = D$. (d) için $f(h) = A\sin 0 + D = D$ olur. $h < x < h + \frac{\pi}{B}$ için $B(x - h)$ sayısı 0 ile $\pi$ arasındadır. Bu yüzden $\sin B(x - h) > 0$ olur ve $A > 0$ iken $f(x) > D$ olur. Grafik $h$ noktasında orta çizgi üzerindedir ve $h$'nin sağında onun üstündedir.
+\(b) için, @thm:wav-stretch gereğince $g$'nin değerleri $[-|A|, |A|]$ aralığını doldurur. $D$ eklemek her değeri $D$ kadar yukarı öteler. (c) buradan çıkar: $\frac{(D + |A|) + (D - |A|)}{2} = D$. (d) için $f(h) = A\sin 0 + D = D$ olur. $h < x < h + \frac{\pi}{B}$ için $B(x - h)$ sayısı 0 ile $\pi$ arasındadır. Bu yüzden $\sin B(x - h) > 0$ olur ve $A > 0$ iken $f(x) > D$ olur. Grafik $h$ noktasında orta çizgi üzerindedir ve $h$'nin sağında onun üstündedir.
 :::
 
 Faz kayması tek değildir. $h$ ve $h + \frac{2\pi}{B}$ sayıları aynı fonksiyonu verir, çünkü $\sin$ fonksiyonunun periyodu $2\pi$'dir. Genellikle $|h|$ değeri en küçük olan faz kaymasını seçeriz.

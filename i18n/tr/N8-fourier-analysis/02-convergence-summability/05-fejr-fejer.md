@@ -47,7 +47,7 @@ Madde 4. Madde 3, $F_N \ge 0$ olduğunu gösterir; ortalama, madde 2'deki $e^{i0
 @fig:fejr-fejer içindeki resim iki çekirdeği karşılaştırıyor.
 
 ::: figure fig:fejr-fejer {fig=n8-fejr-fejer width=0.95}
-(a) $N = 5$ ve (b) $N = 10$ için $D_N$ Dirichlet çekirdeği (ince) ve $F_N$ Fejér çekirdeği (kalın). Tepeler $2N + 1$ ve $N + 1$'dir. Fejér çekirdeği pozitiftir ve $0$'dan uzakta küçüktür.
+\(a) $N = 5$ ve (b) $N = 10$ için $D_N$ Dirichlet çekirdeği (ince) ve $F_N$ Fejér çekirdeği (kalın). Tepeler $2N + 1$ ve $N + 1$'dir. Fejér çekirdeği pozitiftir ve $0$'dan uzakta küçüktür.
 :::
 
 ## Teorem

@@ -65,7 +65,7 @@ $$\angle AOD + \angle DOB = (180^\circ - \angle AOX) + (180^\circ - \angle XOB) 
 ve $\angle ACB = 180^\circ - \tfrac{1}{2}\angle AOB$ olur.
 
 ::: figure fig:cir-far-side {fig=s16-cir-far-side width=0.42}
-(b) kısmı: $C$ ve $O$, $AB$'nin zıt yanlarındadır. $CO$ doğru parçası $AB$'yi $X$'te keser ve $\angle ACB = \tfrac{1}{2}\angle AOD + \tfrac{1}{2}\angle DOB$ olur.
+\(b) kısmı: $C$ ve $O$, $AB$'nin zıt yanlarındadır. $CO$ doğru parçası $AB$'yi $X$'te keser ve $\angle ACB = \tfrac{1}{2}\angle AOD + \tfrac{1}{2}\angle DOB$ olur.
 :::
 
 ::: pitfall pit:cir-one-case (Tek bir şekil için ispat)
@@ -82,7 +82,7 @@ $O$ noktası $AB$ doğrusu üzerindeyse $AB$ kirişi bir çaptır ve teorem uygu
 (b) Tersine, $\angle ACB = 90^\circ$ ise $C$, çapı $AB$ olan çemberin üzerindedir.
 :::
 
-(a) kısmını @fig:cir-same-arc (b), sonraki sonucu ise @fig:cir-same-arc (a) gösterir.
+\(a) kısmını @fig:cir-same-arc (b), sonraki sonucu ise @fig:cir-same-arc (a) gösterir.
 
 ::: figure fig:cir-same-arc {fig=s16-cir-same-arc width=0.85}
 (a) $C$ ve $D$'deki açılar aynı $AB$ yayına dayanır, bu yüzden eşittir. (b) Yarım çemberdeki açı: $AB$ bir çaptır ve $\angle ACB = 90^\circ$'dir.
@@ -94,7 +94,7 @@ $O$ noktası $AB$ doğrusu üzerindeyse $AB$ kirişi bir çaptır ve teorem uygu
 (b) $M$, $AB$'nin orta noktası olsun. Cetvel aksiyomu gereği, $MC$ ışınının zıttı olan ışın üzerinde $ME = MC$ olan bir $E$ noktası vardır. $ACBE$ dörtgeninin $AB$ ve $CE$ köşegenleri $M$'de birbirini ikiye böler; bu yüzden @thm:pgm-tests (c) gereği bu dörtgen bir paralelkenardır. Bir dik açısı olan paralelkenarın dört açısı da diktir (@thm:pgm-properties); yani $ACBE$ bir dikdörtgendir. @thm:pgm-rectangle-rhombus (a) gereği köşegenleri eşittir: $CE = AB$. Böylece $MC = \tfrac{1}{2}CE = \tfrac{1}{2}AB = MA$ olur ve $C$, merkezi $M$, yarıçapı $MA$ olan çemberin üzerindedir.
 :::
 
-(b) kısmı, bir dik üçgenin hipotenüsünün orta noktasının üç köşeye eşit uzaklıkta olduğunu söyler. Bir marangoz, yarım çember biçimindeki bir kesimi gönyeyle dener. Gönyenin köşesi kesime girer ve iki kolu kesimin iki ucundan geçer. (b) kısmına göre köşe, bu iki ucu çap kabul eden çemberin üzerindedir. Köşe eğrinin her yerine değiyorsa kesim gerçek bir yarım çemberdir.
+\(b) kısmı, bir dik üçgenin hipotenüsünün orta noktasının üç köşeye eşit uzaklıkta olduğunu söyler. Bir marangoz, yarım çember biçimindeki bir kesimi gönyeyle dener. Gönyenin köşesi kesime girer ve iki kolu kesimin iki ucundan geçer. (b) kısmına göre köşe, bu iki ucu çap kabul eden çemberin üzerindedir. Köşe eğrinin her yerine değiyorsa kesim gerçek bir yarım çemberdir.
 
 ::: corollary cor:cir-same-arc (Aynı yaya dayanan açılar)
 $A$, $B$, $C$ ve $D$ bir çemberin dört noktası olsun ve $C$ ile $D$, $AB$ doğrusunun aynı yanında olsun. O zaman $\angle ACB = \angle ADB$ olur.

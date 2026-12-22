@@ -19,7 +19,7 @@ $$a^{m/n} = \left(\sqrt[n]{a}\right)^m = \sqrt[n]{a^m}.$$
 $n = 1$ için bu, S15'teki $a^m$ kuvvetidir. $m = 1$ için ise Kısım 3'teki $a^{1/n}$ olur. Tanımdaki iki biçim @prop:rtx-power-root gereği eşittir. Her $a^{m/n}$ kuvveti pozitiftir.
 
 ::: example ex:rtx-compute
-(a) $8^{2/3}$, (b) $27^{-4/3}$, (c) $\left(\frac{1}{16}\right)^{3/4}$ ve (d) $32^{0.4}$ değerlerini hesaplayın.
+\(a) $8^{2/3}$, (b) $27^{-4/3}$, (c) $\left(\frac{1}{16}\right)^{3/4}$ ve (d) $32^{0.4}$ değerlerini hesaplayın.
 
 (a) $8^{2/3} = \left(\sqrt[3]{8}\right)^2 = 2^2 = 4$.
 

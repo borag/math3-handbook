@@ -153,7 +153,7 @@ $2\sin^2 x\cos^2 x$ ifadesini $\sin 2x$ ile yazın.
 :::
 
 ::: hint exr:teq-cos-product
-(b) şıkkında, @exr:dha-cos-product içindeki gibi $2\sin u\cos u = \sin 2u$ özdeşliğini üç kez kullanın.
+\(b) şıkkında, @exr:dha-cos-product içindeki gibi $2\sin u\cos u = \sin 2u$ özdeşliğini üç kez kullanın.
 :::
 
 ::: solution exr:teq-cos-product

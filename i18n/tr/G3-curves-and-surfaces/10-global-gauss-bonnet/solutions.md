@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:ggb-triangulations
 1. İkisi de öyledir. Disk kompakttır ve düzlemdeki sınırı birim çemberdir, yani köşesi olmayan tek bir basit kapalı eğridir. Kare kompakttır ve sınırı, dört pürüzsüz kenarı ve dört köşesi olan tek bir basit kapalı eğridir. Her köşenin dış açısı $\frac{\pi}{2}$'dir.
 2. İşaretlerin her seçimi için köşeleri $\pm\mathbf{e}_1$, $\pm\mathbf{e}_2$, $\pm\mathbf{e}_3$ olan yüz, $S^2$'nin bir sekizde birlik bölgedeki parçasına gider, örneğin $x, y, z \ge 0$. Kenarları büyük çemberlerin dörtte biridir, her açı $\frac{\pi}{2}$'dir ve alanı $\frac{4\pi}{8} = \frac{\pi}{2}$'dir.
-3. $m = 2$ olduğunda bir sıradaki dikdörtgenlerin iki alt ayrıtı, aynı iki köşeyi birleştiren farklı ayrıtlardır. Bu ayrıtları içeren iki üçgen iki köşede de buluşur ve @exr:ggb-torus-grid alıştırmasının gösterdiği gibi koşul 2 bozulur.
+3. $m = 2$ olduğunda aynı sıradaki dikdörtgenlerin iki alt ayrıtı, aynı iki köşeyi birleştiren farklı ayrıtlardır. Bu ayrıtları içeren iki üçgen iki köşede de buluşur ve @exr:ggb-torus-grid alıştırmasının gösterdiği gibi koşul 2 bozulur.
 :::
 
 ::: answer chk:ggb-euler-characteristic
@@ -77,7 +77,7 @@ Gauss-Bonnet aynı değerleri verir. Yarı, tek bir jeodezik sınır eğrisi ola
 ::: solution exr:ggb-torus-grid
 1. Karenin ızgara noktaları simit üzerinde $mn$ köşe verir, çünkü sağ kenardaki noktalar sol kenardakilerle, üst kenardakiler de alt kenardakilerle aynıdır. Her küçük kare alt ayrıtını ve sol ayrıtını katar, bu yüzden $E = 2mn$ ve $F = mn$ olur. Böylece $V - E + F = 0$ bulunur.
 2. Köşegenler $mn$ ayrıt ekler ve her kareyi ikiye böler, bu yüzden $V = mn$, $E = 3mn$, $F = 2mn$ olur ve yine $V - E + F = 0$ bulunur.
-3. Önce, koşul 2 aynı iki $\mathbf{p}$ ve $\mathbf{q}$ köşesini birleştiren iki farklı $e \ne e'$ ayrıtına izin vermez. İzin verdiğini varsayın. $T$, $e$'yi ve $T'$, $e'$'yi içersin. Bir üçgenin köşe çiftlerinin her biri için bir ayrıtı vardır, bu yüzden $T \ne T'$ olur. $T \cap T'$ kümesi $\mathbf{p}$ ve $\mathbf{q}$'yu içerir, bu yüzden koşul 2'ye göre uçları $\mathbf{p}$ ve $\mathbf{q}$ olan, her ikisine de ait tek bir ayrıttır. $T$ içinde bu ayrıt $e$, $T'$ içinde $e'$'dür, yani $e = e'$ olur ve bu bir çelişkidir.
+3. Önce, koşul 2 aynı iki $\mathbf{p}$ ve $\mathbf{q}$ köşesini birleştiren iki farklı $e \ne e'$ ayrıtına izin vermez. İzin verdiğini varsayın. $T$, $e$'yi ve $T'$, $e'$'yi içersin. Bir üçgenin köşe çiftlerinin her biri için tek bir ayrıtı vardır, bu yüzden $T \ne T'$ olur. $T \cap T'$ kümesi $\mathbf{p}$ ve $\mathbf{q}$'yu içerir, bu yüzden koşul 2'ye göre uçları $\mathbf{p}$ ve $\mathbf{q}$ olan, her ikisine de ait tek bir ayrıttır. $T$ içinde bu ayrıt $e$, $T'$ içinde $e'$'dür, yani $e = e'$ olur ve bu bir çelişkidir.
 
 $m = 2$ için $[0, \pi] \times [v_j, v_{j+1}]$ dikdörtgeninin alt ayrıtı ile $[\pi, 2\pi] \times [v_j, v_{j+1}]$ dikdörtgeninin alt ayrıtı, $(0, v_j)$ ve $(\pi, v_j)$ noktalarının görüntülerini birleştirir. Bunlar farklı ayrıtlardır, bu yüzden koşul 2 bozulur. $n = 2$ durumu sol ayrıtlarla aynıdır.
 

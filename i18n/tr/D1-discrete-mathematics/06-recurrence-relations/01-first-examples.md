@@ -42,7 +42,7 @@ Her $n \ge 1$ için $L_n = L_{n-1} + n$ olur. Dolayısıyla her $n \ge 0$ için 
 :::
 
 ::: proof
-Genel konumdaki $n$ doğruyu alın ve sonuncusunu kaldırın. Kalan $n - 1$ doğru genel konumdadır ve $L_{n-1}$ bölge oluşturur. Şimdi son doğruyu yeniden çizin. Bu doğru, öteki doğruların her birini bir noktada keser ve bu $n - 1$ nokta birbirinden farklıdır, çünkü hiçbir üç doğru aynı noktadan geçmez. Noktalar son doğruyu $n$ parçaya böler: iki yarı doğru ve $n - 2$ doğru parçası. Her parça, $n - 1$ doğrunun oluşturduğu bir bölgeden geçer ve onu ikiye böler. Böylece son doğru tam $n$ bölge ekler. Formül tümevarımla çıkar, çünkü $1 + \frac{(n-1)n}{2} + n = 1 + \frac{n(n+1)}{2}$.
+Genel konumdaki $n$ doğruyu alın ve sonuncusunu kaldırın. Kalan $n - 1$ doğru genel konumdadır ve $L_{n-1}$ bölge oluşturur. Şimdi son doğruyu yeniden çizin. Bu doğru, öteki doğruların her birini tek bir noktada keser ve bu $n - 1$ nokta birbirinden farklıdır, çünkü hiçbir üç doğru aynı noktadan geçmez. Noktalar son doğruyu $n$ parçaya böler: iki yarı doğru ve $n - 2$ doğru parçası. Her parça, $n - 1$ doğrunun oluşturduğu bir bölgeden geçer ve onu ikiye böler. Böylece son doğru tam $n$ bölge ekler. Formül tümevarımla çıkar, çünkü $1 + \frac{(n-1)n}{2} + n = 1 + \frac{n(n+1)}{2}$.
 :::
 
 ::: lean prop:lines-regions

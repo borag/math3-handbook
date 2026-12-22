@@ -106,7 +106,7 @@ $u$'da $\gamma_1, \dots, \gamma_k$ renkleri $u$'daki ayrıtlarda kalır ve $d$ e
 :::
 
 ::: solution exr:ecol-parity-lemma
-$M$ bir renk sınıfı olsun. Her köşe üç renkle de buluşur, bu yüzden $M$ bir mükemmel eşlemedir. $M$'nin $S$ içindeki ayrıtları $S$'nin çift sayıda köşesini örter ve $S$'nin geri kalan her köşesi, $S$'den çıkan bir $M$ ayrıtıyla buluşur. Bu yüzden $S$'den çıkan $M$ ayrıtlarının sayısı, $|S|$ eksi bir çift sayıdır.
+$M$ bir renk sınıfı olsun. Her köşe üç renkle de buluşur, bu yüzden $M$ bir mükemmel eşlemedir. $M$'nin $S$ içindeki ayrıtları $S$'nin çift sayıda köşesini örter ve $S$'nin geri kalan her köşesi, $S$'den çıkan tek bir $M$ ayrıtıyla buluşur. Bu yüzden $S$'den çıkan $M$ ayrıtlarının sayısı, $|S|$ eksi bir çift sayıdır.
 
 $e$ bir köprü olsun ve $S$, $G - e$'nin bir bileşeninin köşe kümesi olsun. Bu durumda $S$'den çıkan tek ayrıt $e$'dir. Onun rengi bu kesimde bir kez, diğer iki renk 0 kez görünür. Bu sayıların paritesi farklıdır ve bu, alıştırmanın ilk yarısıyla çelişir.
 :::

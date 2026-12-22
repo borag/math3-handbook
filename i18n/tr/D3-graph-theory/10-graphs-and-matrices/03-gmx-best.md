@@ -87,6 +87,6 @@ $k = 2$ için bu $2^{2^{n-1} - n}$'dir; Bölüm 9'daki de Bruijn sayımıdır. $
 
 ::: check chk:gmx-best
 1. $n$ köşeli yönlü döngü için $\tau_r$ değerini bulun ve onun için @eq:gmx-best denklemini kontrol edin.
-2. Bir köşedeki iki ilmek bir yönlü çizge oluşturur. Euler devrelerini @eq:gmx-best ile sayın.
+2. Tek bir köşedeki iki ilmek bir yönlü çizge oluşturur. Euler devrelerini @eq:gmx-best ile sayın.
 3. Bir yönlü çizgede 1'den 2'ye iki yay ve 2'den 1'e iki yay var. $\tau_1$ ve $\operatorname{ec}$ değerlerini bulun ve devreleri listeleyin.
 :::

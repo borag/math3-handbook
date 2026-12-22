@@ -9,7 +9,7 @@ reviewed_by: ""
 Altı oyuncu bir turnuvada buluşuyor ve herhangi iki oyuncu, berabere bitmeyen bir oyun oynuyor. @fig:ogr-opening her oyunu kazanandan kaybedene giden bir okla çiziyor. Bütün oyuncuları, her oyuncu listedeki bir sonrakini yenmiş olacak biçimde her zaman sıralayabilir miyiz? Resimde 4, 0, 1, 2, 3, 5 listesi işe yarıyor. Rédei 1934'te her turnuva için böyle bir listenin var olduğunu ispatladı. İspat, bir programın çalıştırabileceği kısa bir tümevarımdır.
 
 ::: figure fig:ogr-opening {fig=d11-ogr-opening}
-Altı oyunculu bir turnuva. Herhangi iki oyuncu arasında kazanandan kaybedene giden bir ok vardır. Renkli oklar, altı oyuncunun hepsinden geçen bir yol oluşturur: $4 \to 0 \to 1 \to 2 \to 3 \to 5$. Bu yolda her oyuncu bir sonrakini yenmiştir.
+Altı oyunculu bir turnuva. Herhangi iki oyuncu arasında kazanandan kaybedene giden tek bir ok vardır. Renkli oklar, altı oyuncunun hepsinden geçen bir yol oluşturur: $4 \to 0 \to 1 \to 2 \to 3 \to 5$. Bu yolda her oyuncu bir sonrakini yenmiştir.
 :::
 
 Bu bölümdeki problemlerin çoğu çizgelerden söz etmez. Birbirini tanıyan insanlardan, karşılaşan oyunculardan, konular hakkındaki mektuplardan ve eldeki kartlardan söz eder. İlk adım köşeleri ve ayrıtları seçmektir. Bu adımdan sonra D1'in araçları devreye girer: el sıkışma lemması, Euler teoremi, Hall teoremi ve Ramsey teoremi. İkinci adım, bu araçları olimpiyat problemlerinin gerektirdiği gibi, önceki bölümlerdeki bir sayma fikriyle, bir tümevarımla ya da bir ekstremal seçimle kullanmaktır.

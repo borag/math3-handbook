@@ -53,7 +53,7 @@ Bölümün açılışındaki gibi $p(z) = z^3 - z + 1/2$ ve $\gamma = C(0, 3/2)$
 Bu örnekteki düşünce, bir sonraki kısımdaki Rouché teoreminin ispatıdır.
 
 ::: pitfall
-Argüman ilkesi sıfırları mertebeleriyle sayar. $z^2$ fonksiyonunun $0$'da bir sıfırı vardır, ama $\frac{1}{2\pi i} \oint_{C(0, 1)} \frac{2z}{z^2} \, dz = 2$ olur. İlke ayrıca $f$'nin eğri üzerinde ne sıfırı ne de kutbu olmasını ister: $C(0, 1)$ üzerinde $f(z) = z - 1$ için integral yoktur.
+Argüman ilkesi sıfırları mertebeleriyle sayar. $z^2$ fonksiyonunun $0$'da tek bir sıfırı vardır, ama $\frac{1}{2\pi i} \oint_{C(0, 1)} \frac{2z}{z^2} \, dz = 2$ olur. İlke ayrıca $f$'nin eğri üzerinde ne sıfırı ne de kutbu olmasını ister: $C(0, 1)$ üzerinde $f(z) = z - 1$ için integral yoktur.
 :::
 
 ::: check chk:argp-principle

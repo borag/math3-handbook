@@ -85,7 +85,7 @@ $w$, $E$ harfli ve $X_w$ yüzeyinin $V$ köşesi olan bir çokgen kelimesi ve $e
 ::: proof
 Madde 1 için @thm:cell-boundary-formula teoremini @sec:cell-cellular kısmındaki yerel derecelerle uygulayın. $x$ ayrıtının içindeki bir noktanın, çokgenin $x$ harfini taşıyan iki kenarının her birinde bir ters görüntüsü vardır. Her birinin yakınında yapıştırma dönüşümü ayrıt boyunca, $x$ harfi için ileri, $x^{-1}$ için geri gider. Bu $+1$ ve $-1$ yerel derecelerini verir, dolayısıyla $x$'in katsayısı iki üssün toplamıdır. $x \ldots x$ olarak geçen bir harf için $2$, $x^{-1} \ldots x^{-1}$ olarak geçen bir harf için $-2$ ve bükülmemiş bir harf için $0$'dır.
 
-Çokgenin sınırı bütün köşelerden ve ayrıtlardan geçen kapalı bir yol olduğundan $1$-iskelet bağlantılı bir çizgedir. Demek ki $H_0 \cong \mathbb{Z}$'dir ve $d_1$'in rankı $V - 1$'dir. Onun $K$ çekirdeğinin rankı $E - V + 1$'dir. $\mathbb{Z}^E / K$, $\mathbb{Z}^V$ serbest Abel grubuna gömüldüğünden $K$, $\mathbb{Z}^E$'nin bir direkt toplam terimidir.
+Çokgenin sınırı bütün köşelerden ve ayrıtlardan geçen tek bir kapalı yol olduğundan $1$-iskelet bağlantılı bir çizgedir. Demek ki $H_0 \cong \mathbb{Z}$'dir ve $d_1$'in rankı $V - 1$'dir. Onun $K$ çekirdeğinin rankı $E - V + 1$'dir. $\mathbb{Z}^E / K$, $\mathbb{Z}^V$ serbest Abel grubuna gömüldüğünden $K$, $\mathbb{Z}^E$'nin bir direkt toplam terimidir.
 
 $w$ yönlendirilebilir ise $d_2 = 0$'dır. Demek ki $H_2 = \ker d_2 = \mathbb{Z} e$'dir ve @thm:cell-cellular-singular ispatındaki birebir $j_2$ dönüşümü bir üreteci $e$'ye gönderir. Ayrıca $H_1 = K \cong \mathbb{Z}^{E - V + 1}$'dir.
 

@@ -63,7 +63,7 @@ $(\mathbb{Z}, <)$ değildir: $\exists y \, (x_1 < y \wedge y < x_2)$ formülü $
 :::
 
 ::: solution exr:lsk-finite-filters
-$G$, $I$ üzerinde bir öz filtre olsun. Sonlu sayıda üyesi vardır, bu yüzden hepsinin kesişimi $X$, $G$'dedir ve $G$ öz olduğundan $X \neq \emptyset$ olur. $X$'in her üst kümesi $G$'dedir ve $G$'nin her üyesi $X$'i içerir. Demek ki $G$, $X$'in esas filtresidir. Tersine, boş olmayan her $X$ bir öz filtre verir. Böylece $2^n - 1$ öz filtre vardır ve $G$ ancak ve ancak $X$'in bir elemanı varsa bir ultrafiltredir, bu da $n$ ultrafiltre verir. $I = \{0, 1, 2\}$ için yedi filtre, $\{0\}$, $\{1\}$, $\{2\}$, $\{0, 1\}$, $\{0, 2\}$, $\{1, 2\}$ ve $I$ kümelerinin filtreleridir. İlk üçü ultrafiltredir.
+$G$, $I$ üzerinde bir öz filtre olsun. Sonlu sayıda üyesi vardır, bu yüzden hepsinin kesişimi $X$, $G$'dedir ve $G$ öz olduğundan $X \neq \emptyset$ olur. $X$'in her üst kümesi $G$'dedir ve $G$'nin her üyesi $X$'i içerir. Demek ki $G$, $X$'in esas filtresidir. Tersine, boş olmayan her $X$ bir öz filtre verir. Böylece $2^n - 1$ öz filtre vardır ve $G$ ancak ve ancak $X$'in tek bir elemanı varsa bir ultrafiltredir, bu da $n$ ultrafiltre verir. $I = \{0, 1, 2\}$ için yedi filtre, $\{0\}$, $\{1\}$, $\{2\}$, $\{0, 1\}$, $\{0, 2\}$, $\{1, 2\}$ ve $I$ kümelerinin filtreleridir. İlk üçü ultrafiltredir.
 :::
 
 ::: solution exr:lsk-finite-ultrapower

@@ -29,7 +29,7 @@ Bu denklemin $k$ için iki çözümü $k$ ve $\frac1k$'dır. Bunlar $p$ ve $q$ n
 ::: theorem thm:conf-types (Möbius dönüşümlerinin türleri)
 $T$, determinantı $1$ ve izi $\tau$ olan bir matrisle verilen, birim dönüşümden farklı bir Möbius dönüşümü olsun. O zaman $T$ aşağıdaki türlerden tam olarak birindendir.
 
-1. Parabolik: $\tau^2 = 4$. O zaman $T$'nin bir sabit noktası vardır ve $T$ bir ötelemeyle eşleniktir.
+1. Parabolik: $\tau^2 = 4$. O zaman $T$'nin tek bir sabit noktası vardır ve $T$ bir ötelemeyle eşleniktir.
 2. Eliptik: $\tau^2$ gerçektir ve $0 \le \tau^2 < 4$. O zaman çarpan $0 < \alpha < 2\pi$ olmak üzere $k = e^{i\alpha}$ olur ve $T$ bir dönmeyle eşleniktir.
 3. Hiperbolik: $\tau^2$ gerçektir ve $\tau^2 > 4$. O zaman $k$ çarpanı gerçek ve pozitiftir ve $T$ bir ölçeklemeyle eşleniktir.
 4. Loksodromik: $\tau^2$, $[0, \infty)$ içinde değildir. O zaman $|k| \ne 1$ olur, $k$ pozitif bir sayı değildir ve $T$, bir dönmeyle birleşmiş bir ölçeklemeyle eşleniktir.

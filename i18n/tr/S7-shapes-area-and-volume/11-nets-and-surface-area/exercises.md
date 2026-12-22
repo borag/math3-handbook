@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:nets-count {level=1}
-(a) Uçları 10 kenarlı olan bir prizmanın ve (b) tabanı 6 kenarlı olan bir piramidin yüz, köşe ve ayrıt sayısını bulun. Her cevabı Euler formülüyle kontrol edin.
+\(a) Uçları 10 kenarlı olan bir prizmanın ve (b) tabanı 6 kenarlı olan bir piramidin yüz, köşe ve ayrıt sayısını bulun. Her cevabı Euler formülüyle kontrol edin.
 :::
 
 ::: exercise exr:nets-which-fold {level=1}

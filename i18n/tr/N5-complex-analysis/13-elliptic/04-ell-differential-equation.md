@@ -45,7 +45,7 @@ Dolayısıyla $e_1 + e_2 + e_3 = 0$ olur ve $\Delta = g_2^3 - 27 g_3^2$ diskrimi
 :::
 
 ::: proof
-$u$ bir yarım periyot olsun, yani $2u \in \Lambda$ ve $u \notin \Lambda$. O zaman $-u \equiv u$ olur ve $\wp'$ eliptik bir tek fonksiyon olduğundan $\wp'(u) = \wp'(-u) = -\wp'(u)$ elde edilir. Yani $\wp'(u) = 0$. Üç yarım periyot birbirine denk değildir. $\wp'$ fonksiyonunun mertebesi $3$ olduğundan, @thm:ell-zeros-poles gereğince bir temel paralelkenarda tam üç sıfırı vardır. Dolayısıyla bunlar bütün sıfırlarıdır ve her biri basittir.
+$u$ bir yarım periyot olsun, yani $2u \in \Lambda$ ve $u \notin \Lambda$. O zaman $-u \equiv u$ olur ve $\wp'$ eliptik tek fonksiyon olduğundan $\wp'(u) = \wp'(-u) = -\wp'(u)$ elde edilir. Yani $\wp'(u) = 0$. Üç yarım periyot birbirine denk değildir. $\wp'$ fonksiyonunun mertebesi $3$ olduğundan, @thm:ell-zeros-poles gereğince bir temel paralelkenarda tam üç sıfırı vardır. Dolayısıyla bunlar bütün sıfırlarıdır ve her biri basittir.
 
 $\wp - e_1$ fonksiyonu $\frac{\omega_1}{2}$ noktasında sıfır olur ve türevi $\wp'$ de öyle. Yani $\frac{\omega_1}{2}$ en az $2$ mertebeden bir sıfırdır. $\wp - e_1$ fonksiyonunun mertebesi $2$ olduğundan, @thm:ell-zeros-poles gereğince bir temel paralelkenarda başka sıfırı yoktur. Özellikle $\wp(\frac{\omega_1 + \omega_2}{2}) \ne e_1$ ve $\wp(\frac{\omega_2}{2}) \ne e_1$ olur. Aynı akıl yürütme $e_2$ için de uygulanırsa $e_2 \ne e_3$ görülür.
 

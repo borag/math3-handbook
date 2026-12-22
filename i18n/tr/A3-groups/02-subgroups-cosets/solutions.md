@@ -59,7 +59,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:cos-subgroups-z8
-@thm:cos-cyclic-subgroups gereğince her bölen için bir alt grup vardır. $\mathbb{Z}/8$ içinde: $\{0\}$, $\langle 4 \rangle = \{0, 4\}$, $\langle 2 \rangle = \{0, 2, 4, 6\}$ ve $\langle 1 \rangle$, dört elemanlı bir zincir. $\mathbb{Z}/10$ içinde: $\{0\}$, $\langle 5 \rangle = \{0, 5\}$, $\langle 2 \rangle = \{0, 2, 4, 6, 8\}$ ve $\langle 1 \rangle$. Kafesi bir elmastır: 1 ile 10 arasındaki 2 ve 5 bölenleri gibi, $\langle 5 \rangle$ ve $\langle 2 \rangle$ da $\{0\}$ ile $\mathbb{Z}/10$ arasında yan yana durur.
+@thm:cos-cyclic-subgroups gereğince her bölen için tek bir alt grup vardır. $\mathbb{Z}/8$ içinde: $\{0\}$, $\langle 4 \rangle = \{0, 4\}$, $\langle 2 \rangle = \{0, 2, 4, 6\}$ ve $\langle 1 \rangle$, dört elemanlı bir zincir. $\mathbb{Z}/10$ içinde: $\{0\}$, $\langle 5 \rangle = \{0, 5\}$, $\langle 2 \rangle = \{0, 2, 4, 6, 8\}$ ve $\langle 1 \rangle$. Kafesi bir elmastır: 1 ile 10 arasındaki 2 ve 5 bölenleri gibi, $\langle 5 \rangle$ ve $\langle 2 \rangle$ da $\{0\}$ ile $\mathbb{Z}/10$ arasında yan yana durur.
 :::
 
 ::: solution exr:cos-cosets-4z

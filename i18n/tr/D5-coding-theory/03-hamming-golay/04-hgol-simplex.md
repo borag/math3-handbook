@@ -19,7 +19,7 @@ $r \ge 2$ için, $\mathbb{F}_q$ üzerinde boyutu $r$ olan simpleks kodu, $n = (q
 :::
 
 ::: proof
-$a \ne 0$ olsun. $aH$'nin ağırlığı, $a \cdot h_j \ne 0$ olan $h_j$ sütunlarının sayısıdır. $a \cdot v = 0$ olan $v \in \mathbb{F}_q^r$ vektörleri, boyutu $r - 1$ olan bir alt uzay oluşturur. Demek ki $a \cdot v \ne 0$ olan $q^r - q^{r-1} = q^{r-1}(q - 1)$ tane $v$ vektörü vardır. Bunların hiçbiri sıfır değildir ve $v$ ile birlikte $v$'nin sıfırdan farklı her katı da bu özelliği taşır. Demek ki bunlar, her birinde $q - 1$ vektör olan $q^{r-1}$ tam sınıf oluşturur. Her sınıfın $H$'de bir sütunu vardır, dolayısıyla ağırlık $q^{r-1}$'dir.
+$a \ne 0$ olsun. $aH$'nin ağırlığı, $a \cdot h_j \ne 0$ olan $h_j$ sütunlarının sayısıdır. $a \cdot v = 0$ olan $v \in \mathbb{F}_q^r$ vektörleri, boyutu $r - 1$ olan bir alt uzay oluşturur. Demek ki $a \cdot v \ne 0$ olan $q^r - q^{r-1} = q^{r-1}(q - 1)$ tane $v$ vektörü vardır. Bunların hiçbiri sıfır değildir ve $v$ ile birlikte $v$'nin sıfırdan farklı her katı da bu özelliği taşır. Demek ki bunlar, her birinde $q - 1$ vektör olan $q^{r-1}$ tam sınıf oluşturur. Her sınıfın $H$'de tek bir sütunu vardır, dolayısıyla ağırlık $q^{r-1}$'dir.
 
 $H$'nin rankı $r$'dir, dolayısıyla boyut $r$'dir. İki kod kelimesinin uzaklığı, sıfırdan farklı bir kod kelimesi olan farklarının ağırlığıdır.
 :::

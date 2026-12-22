@@ -37,7 +37,7 @@ Kuralı başka kesimlerle kontrol edebilirsiniz. @fig:cutm-trap-split içindeki 
 (a) Bir köşegen yamuğu iki üçgene böler. (b) Yamuğu yarı yüksekliğinden kesin, üst parçayı çevirip sağ uca koyun: parçalar 10 cm uzunluğunda ve 2 cm yüksekliğinde bir paralelkenar oluşturur.
 :::
 
-(b) resminde yamuğu yarı yüksekliğinden, tabanın 2 cm yukarısından kesin. Üst parçayı kesiğin sağ ucu çevresinde yarım dönüş çevirin. Üst parça, alt parçanın sağ ucuna oturur. Yeni şekil, tabanı $7 + 3 = 10$ cm ve yüksekliği eski yüksekliğin yarısı olan 2 cm olan bir paralelkenardır. Alanı $10 \times 2 = 20\ \text{cm}^2$ olur. Bu yol yalnızca bir yamuk ister ve kuralı $(a + b) \times (h \div 2)$ olarak gösterir.
+\(b) resminde yamuğu yarı yüksekliğinden, tabanın 2 cm yukarısından kesin. Üst parçayı kesiğin sağ ucu çevresinde yarım dönüş çevirin. Üst parça, alt parçanın sağ ucuna oturur. Yeni şekil, tabanı $7 + 3 = 10$ cm ve yüksekliği eski yüksekliğin yarısı olan 2 cm olan bir paralelkenardır. Alanı $10 \times 2 = 20\ \text{cm}^2$ olur. Bu yol yalnızca bir yamuk ister ve kuralı $(a + b) \times (h \div 2)$ olarak gösterir.
 
 ::: example ex:cutm-bed-c (C tarhı)
 @fig:cutm-opening içindeki C tarhının paralel kenarları 5 m ve 3 m, yüksekliği 3 m'dir. Alanı $(5 + 3) \times 3 \div 2 = 8 \times 3 \div 2 = 12\ \text{m}^2$ olur. Böylece üç tarh için $12 + 6 + 12 = 30$ torba kompost gerekir.

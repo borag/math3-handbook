@@ -44,7 +44,7 @@ Girdi: $n \ge 1$ ve $\mathbb{Z}/n$'nin $g_1, \dots, g_r$ elemanları. Çıktı: 
 3. $a/s$ ile $b/t$'yi karşılaştırmak için $at - bs \in K$ olup olmadığını test edin.
 :::
 
-3. adım @eq:lclz-equivalence koşuludur: bir $u \in S$ için $u(at - bs) = 0$ olması, $at - bs \in K$ olduğunu söyler. $S$ sonlu bir kümenin içinde büyüdüğünden 1. adımın döngüsü durur.
+3\. adım @eq:lclz-equivalence koşuludur: bir $u \in S$ için $u(at - bs) = 0$ olması, $at - bs \in K$ olduğunu söyler. $S$ sonlu bir kümenin içinde büyüdüğünden 1. adımın döngüsü durur.
 
 ```go file=examples/A7/localize/localize.go region=fraction
 r := &Ring{N: n, S: make([]bool, n), Killed: make([]bool, n)}

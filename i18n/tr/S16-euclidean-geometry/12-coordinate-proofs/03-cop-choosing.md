@@ -80,7 +80,7 @@ ve aynısı $y$ koordinatları için de geçerlidir. @lem:cop-same-steps ile $PQ
 Bölüm 5, Varignon teoremini (@thm:pgm-varignon) dışbükey bir dörtgen için ispatladı ve ispat doğruların taraflarını dikkatle kullandı. Analitik ispat böyle bir dikkat gerektirmez: ok ucu biçimindeki içbükey bir dörtgen için de, kendini kesen bir dörtgen için de geçerlidir (@fig:cop-varignon). $P$, $Q$, $R$ üzerindeki koşul yalnızca özel bir durumda sağlanmaz ve bu durumu @exr:cop-varignon-line bulur. Koordinatların bir gücü budur: bir hesap, bir doğru üzerindeki noktaların sırasına ya da bir doğrunun taraflarına bağlı değildir. @sec:cop-compare aynı olgunun durumları gizleyebileceğini de gösterir.
 
 ::: figure fig:cop-varignon {fig=s16-cop-varignon width=0.8}
-(a) ok ucu biçiminde, yani $C$ köşesindeki açısı $180^\circ$'den büyük olan bir dörtgenin ve (b) kendini kesen bir dörtgenin kenarlarının $P$, $Q$, $R$, $S$ orta noktaları. İkisinde de $PQRS$, kenarları kesikli çizgiyle gösterilen $AC$ ve $BD$ köşegenlerine paralel olan bir paralelkenardır.
+\(a) ok ucu biçiminde, yani $C$ köşesindeki açısı $180^\circ$'den büyük olan bir dörtgenin ve (b) kendini kesen bir dörtgenin kenarlarının $P$, $Q$, $R$, $S$ orta noktaları. İkisinde de $PQRS$, kenarları kesikli çizgiyle gösterilen $AC$ ve $BD$ köşegenlerine paralel olan bir paralelkenardır.
 :::
 
 ## Bir kenarortayın uzunluğu

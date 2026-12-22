@@ -42,7 +42,7 @@ $f(x) = e^x \cos 4x$ ve $\sigma = 0.5$ alın. 50 tasarım noktası $x_i = 2u_i -
 $f(x) = e^x \cos 4x$ ve $\sigma = 0.5$ ile simüle veriler, 2 tohumundan 50 nokta. Solda: simüle edilmiş bir yanıt (tohum 3), gerçek (kesikli) ve 5 dereceli uyum. Sağda: 0 ile 12 arası dereceler için yanlılığın karesi, varyans ve toplamları; $[-1, 1]$'in 201 noktası üzerinden ortalama, logaritmik ölçekte. Toplam 5. derecede en küçüktür.
 :::
 
-0. derecede yanlılığın karesi 1.02, varyans 0.005'tir. 5. derecede yanlılığın karesi 0.0019, varyans 0.038'dir ve bunların 0.040 olan toplamı en küçüktür. 12. derecede varyans 0.399'dur. $d$ derecesinin 50 tasarım noktası üzerinden ortalama varyansı, aşağıdaki soruların ikincisinin gösterdiği gibi, tam olarak $\sigma^2 (d + 1)/50$'dir. $d \ge 1$ için ızgara daha çoğunu verir, çünkü $[-1, 1]$'in uçlarına ulaşır; orada noktalar seyrektir ve polinomlar savrulur.
+0\. derecede yanlılığın karesi 1.02, varyans 0.005'tir. 5. derecede yanlılığın karesi 0.0019, varyans 0.038'dir ve bunların 0.040 olan toplamı en küçüktür. 12. derecede varyans 0.399'dur. $d$ derecesinin 50 tasarım noktası üzerinden ortalama varyansı, aşağıdaki soruların ikincisinin gösterdiği gibi, tam olarak $\sigma^2 (d + 1)/50$'dir. $d \ge 1$ için ızgara daha çoğunu verir, çünkü $[-1, 1]$'in uçlarına ulaşır; orada noktalar seyrektir ve polinomlar savrulur.
 
 Sabiti cezalandırılmayan ridge regresyonu, $1, x, \dots, x^{12}$ kuvvetleri üzerinde aynı ödünleşimi sürekli bir ağırlıkla yapar. $\lambda = 0$'da 12 dereceli uyumdur. $k = -40, \dots, 12$ olmak üzere $\lambda = 10^{k/4}$ değerleri arasında toplam $\lambda = 0.01$'de en küçüktür; orada yanlılığın karesi 0.0053, varyans 0.051, toplam 0.057'dir. $\lambda = 1$'de yanlılığın karesi 0.17, varyans 0.022'dir.
 

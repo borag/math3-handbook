@@ -46,7 +46,7 @@ $1 \le p \le \infty$, $g, h \in \ell^1$ ve $x \in \ell^p$ olsun.
 (d) $p = 1$ ile (a) gereğince $g * h \in \ell^1$'dir. Her $n$ için iki taraf da, iki farklı sırayla toplanmış $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$ iki katlı toplamıdır. Büyüklüklerin toplamı en çok $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$'dur. Demek ki sayma ölçüsü için @thm:fub-fubini iki sıraya da izin verir.
 :::
 
-(a) maddesi, toplamlarla yazılmış @prop:lsp-young-convolution önermesidir. (d) gereğince arka arkaya iki filtre, darbe yanıtı $g * h$ olan tek bir filtredir ve (b) gereğince sıraları önemli değildir.
+\(a) maddesi, toplamlarla yazılmış @prop:lsp-young-convolution önermesidir. (d) gereğince arka arkaya iki filtre, darbe yanıtı $g * h$ olan tek bir filtredir ve (b) gereğince sıraları önemli değildir.
 
 ::: pitfall pit:ltis-associativity (Birleşme özelliğini sağlamayan üç sinyal)
 $\mathbf 1$ sabit $1$ sinyali, $d = \delta - S\delta$, $x[n] - x[n-1]$ farkının yanıtı ve $u$, $n \ge 0$ için $u[n] = 1$ ve $n < 0$ için $u[n] = 0$ olan [birim basamak]{.idx} olsun. O zaman $\mathbf 1 * d = \mathbf 1 - S \mathbf 1 = 0$'dır, dolayısıyla $(\mathbf 1 * d) * u = 0$ olur. Ama $d * u = u - Su = \delta$'dır, dolayısıyla $\mathbf 1 * (d * u) = \mathbf 1$ olur. Dört çarpımın hepsi vardır, çünkü her toplamda $0$'dan farklı en çok iki terim bulunur. Kural bozulur, çünkü iki katlı toplam mutlak yakınsamaz. $\mathbf 1 * u$ çarpımı ise hiç yoktur.

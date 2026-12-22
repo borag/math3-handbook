@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:same-practice-strips {fig=s5-same-practice-strips width=0.95}
-(a) ile (c) arasında üç şerit. Her şeritte bazı parçalar boyalı, bazı parçalar taralıdır.
+\(a) ile (c) arasında üç şerit. Her şeritte bazı parçalar boyalı, bazı parçalar taralıdır.
 :::
 
 ::: exercise exr:same-add {level=1}

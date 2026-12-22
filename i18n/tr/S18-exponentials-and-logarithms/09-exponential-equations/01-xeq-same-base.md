@@ -42,7 +42,7 @@ $y = 4^{x + 1}$ ve $y = 8^x$ eğrileri tek bir noktada, $(2, 64)$ noktasında ke
 :::
 
 ::: example ex:xeq-roots
-(a) $9^x = \frac{1}{27}$ ve (b) $25^x = 5\sqrt{5}$ denklemlerini çözün.
+\(a) $9^x = \frac{1}{27}$ ve (b) $25^x = 5\sqrt{5}$ denklemlerini çözün.
 
 (a) $9^x = 3^{2x}$ ve $\frac{1}{27} = 3^{-3}$. Böylece $2x = -3$ ve $x = -\frac{3}{2}$.
 

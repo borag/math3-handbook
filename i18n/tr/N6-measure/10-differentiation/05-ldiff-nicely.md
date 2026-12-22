@@ -24,7 +24,7 @@ $$ \Big| \frac{1}{m(E_k)} \int_{E_k} f \, dm - f(x) \Big| \le \frac{1}{\kappa \,
 ve sağ taraf @eq:ldiff-lebesgue-point gereğince $0$'a yakınsar.
 :::
 
-$\mathbb{R}$ üzerinde, $h_k \to 0$ olmak üzere $(x, x + h_k]$ ve $(x - h_k, x]$ aralıkları $r_k = 2h_k$ ve $\kappa = \frac14$ ile $x$'e iyi biçimde büzülür. Dyadik aralıklar da öyledir: her $k$ için $x$ bir $I_k = (j 2^{-k}, (j + 1) 2^{-k}]$ aralığındadır ve $I_k \subseteq B(x, 2^{1-k})$ ile $m(I_k) = \frac14 m(B(x, 2^{1-k}))$ olur. $[0, 1]$ üzerinde integrallenebilir bir $g$ ile $\nu = g \cdot m$ için, @fig:radn-ratios içindeki $\nu(I_k) / m(I_k)$ dyadik oranları bu yüzden $g$'nin her Lebesgue noktasında, yani hemen her yerde, $g(x)$'e yakınsar. @sec:radn-theorem kısmında verilen söz budur.
+$\mathbb{R}$ üzerinde, $h_k \to 0$ olmak üzere $(x, x + h_k]$ ve $(x - h_k, x]$ aralıkları $r_k = 2h_k$ ve $\kappa = \frac14$ ile $x$'e iyi biçimde büzülür. Dyadik aralıklar da öyledir: her $k$ için $x$ tek bir $I_k = (j 2^{-k}, (j + 1) 2^{-k}]$ aralığındadır ve $I_k \subseteq B(x, 2^{1-k})$ ile $m(I_k) = \frac14 m(B(x, 2^{1-k}))$ olur. $[0, 1]$ üzerinde integrallenebilir bir $g$ ile $\nu = g \cdot m$ için, @fig:radn-ratios içindeki $\nu(I_k) / m(I_k)$ dyadik oranları bu yüzden $g$'nin her Lebesgue noktasında, yani hemen her yerde, $g(x)$'e yakınsar. @sec:radn-theorem kısmında verilen söz budur.
 
 $\mathbb{R}^2$ içinde $[0, h]^2$ kareleri $h \to 0$ iken $0$ köşesine iyi biçimde büzülür. İnce dikdörtgenler ise iyi biçimde büzülmez; @fig:ldiff-nicely içindeki resim bunu gösterir. $m(E_k) \ge \kappa \, m(B(x, r_k))$ koşulu, kümelerin yuvardan çok daha ince olmasını engeller.
 

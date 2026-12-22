@@ -99,7 +99,7 @@ $a^2 + 2ab + b^2$ biçimindeki bir polinom bir karedir. O zaman onu $(a + b)^2$ 
 (c) $x^2 + 6x + 10$ bir tam kare değildir ama bir kareye 1 eklenmiş hâlidir: $x^2 + 6x + 10 = (x + 3)^2 + 1$. Bu yüzden değeri hiçbir zaman 1'den küçük olmaz.
 :::
 
-(c) şıkkı, Bölüm 7'deki yöntem olan tam kareye tamamlamaya ilk bakıştır. $x^2 + px + q$ ifadesinin tam kare olup olmadığını anlamak için $q$'yu $\left(\frac{p}{2}\right)^2$ ile karşılaştırın. $x^2 + 6x + 9$ için 6'nın yarısı 3'tür ve $3^2 = 9$'dur.
+\(c) şıkkı, Bölüm 7'deki yöntem olan tam kareye tamamlamaya ilk bakıştır. $x^2 + px + q$ ifadesinin tam kare olup olmadığını anlamak için $q$'yu $\left(\frac{p}{2}\right)^2$ ile karşılaştırın. $x^2 + 6x + 9$ için 6'nın yarısı 3'tür ve $3^2 = 9$'dur.
 
 ## Ardışık kareler
 

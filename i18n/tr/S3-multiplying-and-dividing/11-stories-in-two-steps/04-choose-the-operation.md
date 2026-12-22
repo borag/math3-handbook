@@ -17,7 +17,7 @@ Bir adım için dört şerit. (a) ve (c) şeritlerinde bütün bilinmiyor. (b) �
 :::
 
 ::: proof (Neden işe yarar)
-(a) şeridinde iki parça bütünü doldurur, bu yüzden bütün onların toplamıdır (@prop:bar-whole). (b) şeridinde eksik parça, bilinen parça çıkarılmış bütündür (@prop:bar-part). (c) ve (d) şeritleri eşit parçalı şeritlerdir, bu yüzden çarparsınız ya da bölersiniz (@prop:tws-equal-parts).
+\(a) şeridinde iki parça bütünü doldurur, bu yüzden bütün onların toplamıdır (@prop:bar-whole). (b) şeridinde eksik parça, bilinen parça çıkarılmış bütündür (@prop:bar-part). (c) ve (d) şeritleri eşit parçalı şeritlerdir, bu yüzden çarparsınız ya da bölersiniz (@prop:tws-equal-parts).
 :::
 
 ::: example ex:tws-minibus (İki adım ve bir kalan)

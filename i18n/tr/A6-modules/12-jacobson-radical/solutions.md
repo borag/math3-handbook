@@ -38,7 +38,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:jrad-idempotents
-1. Burada $n = 3^2 - 3 = 6$ ve $\mathbb{Z}/36$ içinde $n^2 = 0$, bu yüzden bir adım yeter: $3 \cdot 9 - 2 \cdot 27 = -27 = 9$. Kontrol: $81 = 9$ ve $9 \equiv 3 \pmod 6$.
+1. Burada $n = 3^2 - 3 = 6$ ve $\mathbb{Z}/36$ içinde $n^2 = 0$, bu yüzden tek bir adım yeter: $3 \cdot 9 - 2 \cdot 27 = -27 = 9$. Kontrol: $81 = 9$ ve $9 \equiv 3 \pmod 6$.
 2. $a^2 = E_{11} + E_{12}$, bu yüzden $a$ bir idempotenttir. $T_2(k)a = k(E_{11} + E_{12})$, bu da $kE_{11} = T_2(k)E_{11}$ değildir. Yine de izomorftur: $y \mapsto ya$ ve $z \mapsto zE_{11}$ birbirinin tersi dönüşümlerdir, çünkü $aE_{11} = E_{11}$ ve $E_{11}a = a$.
 3. Bunlar $9\mathbb{Z}/72 \cong \mathbb{Z}/8$ (tepesi $\mathbb{Z}/2$) ve $64\mathbb{Z}/72 = 8\mathbb{Z}/72 \cong \mathbb{Z}/9$'dur (tepesi $\mathbb{Z}/3$).
 :::
@@ -105,7 +105,7 @@ $\mathbb{Q}[x]$ için: $f \in J$ ise, @thm:jrad-characterizations içindeki 4. k
 
 ::: solution exr:jrad-commutative-artinian
 1. $J = J(R)$ nilpotenttir (@thm:jrad-artinian-nilpotent) ve $k_i$ cisimleri için $R/J \cong k_1 \times \dots \times k_r$ (@thm:jrad-semisimple-quotient, @thm:artw-commutative). @prop:jrad-lift-orthogonal gereğince $k_i$'lerin birimleri tam ortogonal $e_i$ idempotentlerine kaldırılır ve $R \cong Re_1 \times \dots \times Re_r$. $Re_i$'nin bir maksimal ideali asaldır, bu yüzden nilpotent $Je_i$ idealini içerir. $Re_i/Je_i \cong k_i$ bir cisim olduğundan tek maksimal ideal $Je_i$'dir ve $Re_i$ yereldir.
-2. Maksimal idealler $(x)$ ve $(x - 1)$'dir, bu yüzden $J = (x^2 - x)$ ve $x$, $J$ modülünde bir idempotenttir. Burada $n = x^2 - x$ için $n^2 = x^2(x - 1)^2 = 0$, bu yüzden bir adım yeter. $R$ içinde $x^3 = x^2$ olduğundan adım $e = 3x^2 - 2x^3 = x^2$ verir. O zaman $e \equiv 0 \pmod{x^2}$ ve $e \equiv 1 \pmod{x - 1}$, bu yüzden $R \cong R(1 - e) \times Re \cong k[x]/(x^2) \times k$.
+2. Maksimal idealler $(x)$ ve $(x - 1)$'dir, bu yüzden $J = (x^2 - x)$ ve $x$, $J$ modülünde bir idempotenttir. Burada $n = x^2 - x$ için $n^2 = x^2(x - 1)^2 = 0$, bu yüzden tek bir adım yeter. $R$ içinde $x^3 = x^2$ olduğundan adım $e = 3x^2 - 2x^3 = x^2$ verir. O zaman $e \equiv 0 \pmod{x^2}$ ve $e \equiv 1 \pmod{x - 1}$, bu yüzden $R \cong R(1 - e) \times Re \cong k[x]/(x^2) \times k$.
 :::
 
 ::: solution exr:jrad-lift-conjugate

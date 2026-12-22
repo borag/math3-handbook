@@ -18,7 +18,7 @@ Doğru hâlinde iki kural. (a) Taksi ücreti: başlangıçta 12 ve her kilometre
 
 Bir doğrunun dikliğinin bir sayısı vardır: eğim. Kitap, S12'deki benzer üçgenlerle, bir doğrunun eğiminin her yerde aynı olduğunu ispatlar. Sonra eğimi, bir doğrunun denklemini grafiğinden, bir noktasından ve eğiminden ya da iki noktasından bulmak için kullanır. Ayrıca iki doğrunun ne zaman paralel olduğunu ve ne zaman dik açıyla kesiştiğini denklemlerinden anlamayı öğretir.
 
-Paralel olmayan iki doğru bir noktada kesişir. Bu nokta iki denklemi aynı anda sağlar. Kitabın ortasında onu üç yolla bulmayı öğrenirsiniz: grafikten, yerine koyma yöntemiyle ve yok etme yöntemiyle. Bu yöntemlerle “kaç saatlik konuşmadan sonra ikinci telefon tarifesi birincisinden pahalı olur?” gibi soruları cevaplayabilirsiniz.
+Paralel olmayan iki doğru tek bir noktada kesişir. Bu nokta iki denklemi aynı anda sağlar. Kitabın ortasında onu üç yolla bulmayı öğrenirsiniz: grafikten, yerine koyma yöntemiyle ve yok etme yöntemiyle. Bu yöntemlerle “kaç saatlik konuşmadan sonra ikinci telefon tarifesi birincisinden pahalı olur?” gibi soruları cevaplayabilirsiniz.
 
 Son bölümler doğruları gerçek verilerle kullanır. Bir nokta bulutunun içinden geçen doğru bir eğilimi anlatabilir ve yeni değerleri tahmin edebilir. Bir doğru düzlemi iki parçaya da ayırabilir. Bir yanındaki noktalar “en çok” ya da “en az” içeren bir soruyu cevaplar.
 

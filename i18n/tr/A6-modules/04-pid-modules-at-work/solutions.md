@@ -145,6 +145,6 @@ Bir tam sayı çözümü her $N$ modülünde bir çözümdür. Tersine, $D = PAQ
 ::: solution exr:pidm-sandpile
 1. $v$ köşesi $\deg v$ çip kaybeder ve $q$ dışındaki her komşusundan bir çip alır, yani $\deg v - \beta_v$ çip. Böylece $c$, $c - \beta$ olur. $c$ kalıcıysa $c + \beta$'nın kararlılaştırılması her köşeyi bir kez ateşler ve $c + \beta - \beta = c$ ile biter.
 2. $v \neq q$ köşesini ateşlemek, $c$'den $L_q$'nun $v$ sütununu çıkarır; $q$'ya gönderilen çip $c$ içinde değildir.
-3. $(1, 0, 1)$ konfigürasyonunun bir boş köşesi vardır, bu yüzden @exr:pidm-cycle-four gereğince kalıcıdır ve $(1, 0, 1) = L_q(1, 1, 1)$. $\varphi(c) = c_1 + 2c_2 + 3c_3$ dönüşümü $(2, -1, 0)$, $(-1, 2, -1)$, $(0, -1, 2)$ sütunlarını $4$ modülünde sıfırlar ve $(1, 0, 1)$, $(0, 1, 1)$, $(1, 1, 1)$, $(1, 1, 0)$ üzerinde $0, 1, 2, 3$ değerlerini alır.
+3. $(1, 0, 1)$ konfigürasyonunun tek bir boş köşesi vardır, bu yüzden @exr:pidm-cycle-four gereğince kalıcıdır ve $(1, 0, 1) = L_q(1, 1, 1)$. $\varphi(c) = c_1 + 2c_2 + 3c_3$ dönüşümü $(2, -1, 0)$, $(-1, 2, -1)$, $(0, -1, 2)$ sütunlarını $4$ modülünde sıfırlar ve $(1, 0, 1)$, $(0, 1, 1)$, $(1, 1, 1)$, $(1, 1, 0)$ üzerinde $0, 1, 2, 3$ değerlerini alır.
 4. $K_3$ üzerinde $c \mapsto c_1 + 2c_2 \bmod 3$, $L_q$'nun sütunlarını sıfırlar ve @chk:pidm-critical içindeki $(1, 1)$, $(0, 1)$, $(1, 0)$ kalıcı konfigürasyonları üzerinde $0, 2, 1$ değerlerini alır; her yan kümede bir tane.
 :::

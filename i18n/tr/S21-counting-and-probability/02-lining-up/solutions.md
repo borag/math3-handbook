@@ -100,7 +100,7 @@ Her oturma düzenini, erkeklerden biri olan Tom en üstteki sandalyede oturacak 
 ::: solution exr:pmn-zeros
 $n!$ sayısının sonundaki sıfırların sayısı, 10 çarpanlarının sayısıdır. Her 10 çarpanı bir 2 ve bir 5 çarpanı ister ve $n!$ içinde 2 çarpanları 5 çarpanlarından fazladır. Bu yüzden 5 çarpanlarını sayarız.
 
-1'den 20'ye kadar 5, 10, 15 ve 20 sayılarının her birinde bir 5 çarpanı vardır. Böylece $20!$ sayısı 4 sıfırla biter. Gerçekten $20! = 2\,432\,902\,008\,176\,640\,000$.
+1'den 20'ye kadar 5, 10, 15 ve 20 sayılarının her birinde tek bir 5 çarpanı vardır. Böylece $20!$ sayısı 4 sıfırla biter. Gerçekten $20! = 2\,432\,902\,008\,176\,640\,000$.
 
 1'den 100'e kadar 5'in 20 tane katı vardır ve 25'in 4 tane katı birer 5 çarpanı daha verir. Böylece $100!$ sayısı $20 + 4 = 24$ sıfırla biter.
 :::

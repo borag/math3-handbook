@@ -69,7 +69,7 @@ Bir parabolün $x$-kesişimleri $-2$ ve $4$ ve parabol $(0, -16)$ noktasından g
 
 (a) $(-1, 0)$, $(1, 4)$, $(2, 3)$ (b) $(0, -2)$, $(1, 1)$, $(3, 1)$
 
-(b) şıkkında önce noktalardan ikisiyle ekseni bulun ve cevabınızı kontrol etmek için onu kullanın.
+\(b) şıkkında önce noktalardan ikisiyle ekseni bulun ve cevabınızı kontrol etmek için onu kullanın.
 :::
 
 ::: exercise exr:par-move {level=2}

@@ -87,7 +87,7 @@ Her payda üzerinde testi uygulayın. Ondalık gösterim yalnızca payda 2'lerin
 :::
 
 ::: hint exr:rep-thirteen
-(a) için @prop:rep-repeat sonucunu kullanın. (b) için kalanları yazarak ilerleyin ve biri yeniden geldiğinde durun.
+\(a) için @prop:rep-repeat sonucunu kullanın. (b) için kalanları yazarak ilerleyin ve biri yeniden geldiğinde durun.
 :::
 
 ::: solution exr:rep-thirteen

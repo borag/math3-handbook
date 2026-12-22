@@ -34,7 +34,7 @@ $x[0], \dots, x[N-1]$, dönüşümü @eq:fftp-dft ile verilen $X$ olan bir kayı
 
 ## Daha çok nokta ya da daha uzun bir kayıt
 
-(b) maddesi gereğince [[zero-padding|sıfır doldurma]] aynı eğrinin daha çok noktasını hesaplar. 3072 sıfırla uzunluk 4096 olur ve kutular arasındaki uzaklık dörtte birine iner. Şimdi en büyük eleman, $439.45$ Hz'e karşılık gelen 225. kutudadır. Eski değerler, her dördüncü kutuda, hâlâ yerindedir.
+\(b) maddesi gereğince [[zero-padding|sıfır doldurma]] aynı eğrinin daha çok noktasını hesaplar. 3072 sıfırla uzunluk 4096 olur ve kutular arasındaki uzaklık dörtte birine iner. Şimdi en büyük eleman, $439.45$ Hz'e karşılık gelen 225. kutudadır. Eski değerler, her dördüncü kutuda, hâlâ yerindedir.
 
 Yeni noktalar, eğrinin zaten kaynaştırmış olduğu tonları ayırmaz. İkisi de genliği 1 olan $\cos(2\pi \nu n/F)$ biçiminde, 440 ve 442 Hz'lik iki ton alın. 1024 örnekte aralarındaki uzaklık $0.26$ kutudur. $\lvert \hat x \rvert$ eğrisinin $441.0$ Hz'de yalnız bir yüksek maksimumu vardır ve kaç sıfır eklenirse eklensin ikincisi ortaya çıkmaz. 4096 örneklik bir kayıt yarım saniye sürer ve orada iki tonun arasındaki uzaklık $1.02$ kutudur. Bunun eğrisinin $439.7$ ve $442.3$ Hz'de iki yüksek maksimumu vardır.
 

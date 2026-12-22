@@ -53,6 +53,6 @@ Test kümesi 2. dereceyi seçti. Ama bir modeli seçmiş olan bir test kümesi, 
 
 ::: check chk:msel-opening
 1. Bir model her otomobili eğitim otomobillerinin ortalama yakıt ekonomisiyle öngörür. Eğitim hatası doğrununkinden büyük müdür, küçük müdür?
-2. 12. derecenin eğitim hatası neden 11. derecenin eğitim hatasını aşamaz?
+2. 12\. derecenin eğitim hatası neden 11. derecenin eğitim hatasını aşamaz?
 3. 200 beygir gücünün üzerindeki on test otomobili test kümesinden çıkarılıyor. O zaman 12. derecenin kazanmasını bekler miydiniz?
 :::

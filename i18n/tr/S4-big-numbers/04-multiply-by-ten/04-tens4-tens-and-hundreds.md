@@ -27,7 +27,7 @@ $30 \times 400$ gibi sıfırla biten iki sayıyı çarpmak için sıfırların �
 :::
 
 ::: example ex:tens4-multiples (Onluklar çarpı yüzlükler)
-(a) $20 \times 300$'ü, (b) $60 \times 700$'ü ve (c) $200 \times 3000$'i bulun.
+\(a) $20 \times 300$'ü, (b) $60 \times 700$'ü ve (c) $200 \times 3000$'i bulun.
 
 *Cevap.* (a) $2 \times 3 = 6$ ve üç sıfır: 6000. (b) $6 \times 7 = 42$ ve üç sıfır: $42\,000$. (c) $2 \times 3 = 6$ ve beş sıfır: $600\,000$.
 :::

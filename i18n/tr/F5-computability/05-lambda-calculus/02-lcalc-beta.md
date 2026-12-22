@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir terim, soyutlamalarını argümanlarına birer birer uygulayarak hesap yapar.
 
 ::: definition def:lcalc-beta (β-indirgeme)
-$(\lambda x.\, M) N$ biçimindeki terime **redeks** (redex) denir ve onun sonucu $M[N/x]$'tir. Bir $P$ terimi, içindeki bir redeks sonucuyla değiştirilerek $Q$ elde edildiğinde bir adımda $Q$'ya indirgenir ve bu $P \to_\beta Q$ ile yazılır. **β-indirgeme** (β-reduction) $P \twoheadrightarrow_\beta Q$, $\to_\beta$ bağıntısının yansıyan ve geçişken kapanışıdır: $Q$'ya $P$'den sıfır ya da daha çok adımda ulaşılır. β-çevrim $P =_\beta Q$, $\to_\beta$ bağıntısını içeren en küçük denklik bağıntısıdır.
+$(\lambda x.\, M) N$ biçimindeki terime **redeks** (redex) denir ve onun sonucu $M[N/x]$'tir. Bir $P$ terimi, içindeki tek bir redeks sonucuyla değiştirilerek $Q$ elde edildiğinde bir adımda $Q$'ya indirgenir ve bu $P \to_\beta Q$ ile yazılır. **β-indirgeme** (β-reduction) $P \twoheadrightarrow_\beta Q$, $\to_\beta$ bağıntısının yansıyan ve geçişken kapanışıdır: $Q$'ya $P$'den sıfır ya da daha çok adımda ulaşılır. β-çevrim $P =_\beta Q$, $\to_\beta$ bağıntısını içeren en küçük denklik bağıntısıdır.
 :::
 
 Redeks $P$ içinde her yerde olabilir, bir $\lambda$'nın altında bile. Böylece $(\lambda x.\, x x) a \to_\beta a a$ olur ve $(\lambda x y.\, x) a b \to_\beta (\lambda y.\, a) b \to_\beta a$ $2$ adımda gerçekleşir.

@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cgal-quartics
-1. Burada $a = c = 0$, $b = 4$ ve $d = 2$, bu yüzden @thm:cgal-quartic gereğince $R = x^3 - 4x^2 - 8x + 32 = (x - 4)(x^2 - 8)$ ve $\Delta = \Delta(R) = (4 - 2\sqrt2)^2(4 + 2\sqrt2)^2(4\sqrt2)^2 = 64 \cdot 32 = 2048$. Dördüncü dereceden polinom, 2 için Eisenstein ölçütüyle indirgenemezdir. $R$ kübiğinin bir rasyonel kökü vardır: $t = 4$. O zaman $t^2 - 4d = 8$ ve $8 \cdot 2048 = 128^2$, ayrıca $a^2 - 4(b - t) = 0$ olur. İkisi de iyidir, bu yüzden @prop:cgal-c4-d4 gereğince $G = C_4$.
+1. Burada $a = c = 0$, $b = 4$ ve $d = 2$, bu yüzden @thm:cgal-quartic gereğince $R = x^3 - 4x^2 - 8x + 32 = (x - 4)(x^2 - 8)$ ve $\Delta = \Delta(R) = (4 - 2\sqrt2)^2(4 + 2\sqrt2)^2(4\sqrt2)^2 = 64 \cdot 32 = 2048$. Dördüncü dereceden polinom, 2 için Eisenstein ölçütüyle indirgenemezdir. $R$ kübiğinin tek bir rasyonel kökü vardır: $t = 4$. O zaman $t^2 - 4d = 8$ ve $8 \cdot 2048 = 128^2$, ayrıca $a^2 - 4(b - t) = 0$ olur. İkisi de iyidir, bu yüzden @prop:cgal-c4-d4 gereğince $G = C_4$.
 2. Kökler $\pm\beta, \pm\gamma$ olup $\beta^2 + \gamma^2 = -b$. $\beta$'yı $-\beta$ ile eşleştirince $\theta = -\beta^2 - \gamma^2 = b$ bulunur ve bu, $R$'nin $K$'deki bir köküdür. Yani $R$'nin $K$'de bir kökü vardır ve @thm:cgal-quartic, $G$'yi $V_4$ içine ya da $D_4$'ün bir eşleniğinin içine yerleştirir.
 3. Eşleniklik farkıyla beş geçişli alt grup şunlardır: $S_4$, $A_4$, $D_4$, $C_4$ ve $V_4$. Bir 4-devir tek permütasyondur, bu yüzden $D_4$ ve $C_4$, $A_4$'ün içinde değildir. $A_4$'ün içinde olanlar $A_4$ ve $V_4$'tür.
 :::
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cgal-x3-3x-3
-Burada $p = -3$ ve $q = 3$, bu yüzden $\Delta = 108 - 243 = -135 = -15 \cdot 3^2$. Kübik polinom 3 için Eisenstein ölçütüyle indirgenemezdir. Diskriminant bir kare değildir, bu yüzden $\mathbb{Q}$ üzerindeki grup $S_3$'tür. $\Delta < 0$ olduğu için bir gerçek kök vardır.
+Burada $p = -3$ ve $q = 3$, bu yüzden $\Delta = 108 - 243 = -135 = -15 \cdot 3^2$. Kübik polinom 3 için Eisenstein ölçütüyle indirgenemezdir. Diskriminant bir kare değildir, bu yüzden $\mathbb{Q}$ üzerindeki grup $S_3$'tür. $\Delta < 0$ olduğu için tek bir gerçek kök vardır.
 
 $K = \mathbb{Q}(\sqrt{-15})$ üzerinde kübik polinom indirgenemez kalır, çünkü $K$'deki bir kök $\mathbb{Q}$ üzerinde en çok 2. dereceden olurdu. Şimdi $\Delta = (3\sqrt{-15})^2$, $K$'de bir karedir, bu yüzden $K$ üzerindeki grup $A_3$'tür.
 :::

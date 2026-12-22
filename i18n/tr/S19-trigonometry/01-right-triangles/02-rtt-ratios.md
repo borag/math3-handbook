@@ -68,9 +68,9 @@ Her $A$ dar açısı için:
 ::: proof
 $A$ açısına sahip, dik kenarları $a$ ve $b$, hipotenüsü $c$ olan bir dik üçgen alın. Üç uzunluk da pozitiftir, bu yüzden üç oran da pozitiftir. Pisagor bağıntısı (@thm:pyt-similar) gereği $c^2 = a^2 + b^2 > a^2$, dolayısıyla $c > a$ ve $\sin A = \frac{a}{c} < 1$. Aynı biçimde $c > b$ ve $\cos A < 1$. Bu, (a) maddesini ispatlar.
 
-(b) için $\dfrac{\sin A}{\cos A} = \dfrac{a/c}{b/c} = \dfrac{a}{b} = \tan A$.
+\(b) için $\dfrac{\sin A}{\cos A} = \dfrac{a/c}{b/c} = \dfrac{a}{b} = \tan A$.
 
-(c) için yine Pisagor bağıntısı gereği $\sin^2 A + \cos^2 A = \dfrac{a^2}{c^2} + \dfrac{b^2}{c^2} = \dfrac{a^2 + b^2}{c^2} = 1$.
+\(c) için yine Pisagor bağıntısı gereği $\sin^2 A + \cos^2 A = \dfrac{a^2}{c^2} + \dfrac{b^2}{c^2} = \dfrac{a^2 + b^2}{c^2} = 1$.
 :::
 
 Tanjantın bir üst sınırı yoktur: $\tan 80^\circ \approx 5.67$ ve $90^\circ$'ye yakın bir açının tanjantı daha da büyüktür. (c) eşitliği, @fig:rtt-unit içindeki hipotenüsü 1 olan üçgen için Pisagor bağıntısıdır. Bölüm 8 bunu bütün açılar için ispatlar.
@@ -82,7 +82,7 @@ Tanjantın bir üst sınırı yoktur: $\tan 80^\circ \approx 5.67$ ve $90^\circ$
 ::: example ex:rtt-from-sine (Sinüsten kosinüse ve tanjanta)
 Bir $A$ dar açısı için $\sin A = \frac{5}{13}$. $\cos A$ ve $\tan A$ değerlerini bulun.
 
-(c) gereği $\cos^2 A = 1 - \frac{25}{169} = \frac{144}{169}$. Kosinüs pozitiftir, bu yüzden $\cos A = \frac{12}{13}$. (b) gereği $\tan A = \frac{5/13}{12/13} = \frac{5}{12}$.
+\(c) gereği $\cos^2 A = 1 - \frac{25}{169} = \frac{144}{169}$. Kosinüs pozitiftir, bu yüzden $\cos A = \frac{12}{13}$. (b) gereği $\tan A = \frac{5/13}{12/13} = \frac{5}{12}$.
 
 İkinci bir yol: karşı kenarı 5, hipotenüsü 13 olan bir dik üçgen çizin. Pisagor bağıntısı komşu kenarı $\sqrt{169 - 25} = 12$ olarak verir ve tanımlar aynı cevapları verir.
 :::

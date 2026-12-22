@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:shom-comparison
 1. @eq:shom-euler gereğince Euler karakteristiği $V - E = b_0 - b_1$'dir ve @thm:shom-h0 gereğince $b_0 = k$'dir. Demek ki $b_1 = E - V + k$ ve $n \ge 2$ için $b_n = 0$'dır.
-2. Kompleksin bir köşesi vardır, dolayısıyla bağlantılıdır ve $b_0 = 1$'dir. O zaman $1 - 3 + 2 = 0 = 1 - 1 + b_2$ olur, dolayısıyla $b_2 = 0$'dır.
+2. Kompleksin tek bir köşesi vardır, dolayısıyla bağlantılıdır ve $b_0 = 1$'dir. O zaman $1 - 3 + 2 = 0 = 1 - 1 + b_2$ olur, dolayısıyla $b_2 = 0$'dır.
 3. Tablo $(b_0, b_1, b_2)$ için $S^2$'de $(1, 0, 1)$, $T^2$'de $(1, 2, 1)$, $\mathbb{R}P^2$'de $\mathbb{Z}/2$ burulmasıyla $(1, 0, 0)$ ve $K$'de $\mathbb{Z}/2$ burulmasıyla $(1, 1, 0)$ verir. Bunların hiçbir ikisi aynı değildir.
 :::
 

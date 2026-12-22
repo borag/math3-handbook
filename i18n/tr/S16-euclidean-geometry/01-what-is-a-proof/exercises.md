@@ -107,7 +107,7 @@ $A$ ve $B$, bir $\ell$ doğrusunun aynı tarafındadır ve $B$ ile $C$ farklı t
 :::
 
 ::: exercise exr:prf-regions-formula {level=3}
-Bir çember üzerine $n$ nokta koyun ve her iki noktayı bir doğruyla birleştirin; bu doğruların hiçbir üçü bir noktadan geçmesin. Bölge sayısının şuna eşit olduğunu gösterin:
+Bir çember üzerine $n$ nokta koyun ve her iki noktayı bir doğruyla birleştirin; bu doğruların hiçbir üçü aynı noktadan geçmesin. Bölge sayısının şuna eşit olduğunu gösterin:
 $$ 1 + \binom{n}{2} + \binom{n}{4}, $$
 burada $\binom{n}{2} = \frac{n(n - 1)}{2}$ doğru sayısı, $\binom{n}{4}$ ise noktalardan 4 tanesini seçme yollarının sayısıdır. Formülü $n = 1$'den $6$'ya kadar kontrol edin ve $n = 7$ için bölge sayısını bulun.
 :::

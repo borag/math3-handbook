@@ -60,7 +60,7 @@ $\varphi(v) = A + R\cos v$ ve $\psi(v) = R\sin v$ ile verilen, $A > R > 0$ olan 
 
 $c = 0$ ise jeodezik bir meridyen çemberidir. $c < A - R$ ise her yerde $r > c$ olur ve @eq:geo-clairaut-speeds ile $v'^2 \ge ((A - R)^2 - c^2)/(R^2(A + R)^2) > 0$ bulunur. Yani $v$ monotondur ve hızı alttan sınırlıdır; jeodezik tüpün çevresine defalarca, delikten geçerek ve dışarıdan dolanır. $A - R < c < A + R$ ise jeodezik, $\varphi(v) = c$ olan iki paralel arasında, $r \ge c$ olan dış kısımda kalır. Bu paralellerde $\varphi' = -R\sin v \ne 0$ olduğundan, @eq:geo-turning ile jeodezik her birinde geri döner. İkisi arasında salınır ve iç ekvatora hiç ulaşmaz. $c = A + R$ ise jeodezik dış ekvatordur. $c = A - R$ ise jeodezik iç ekvatordur ya da ona hiç ulaşmaz: iç ekvatora değen bir jeodezik orada ona teğet olurdu ve teklik gereğince ekvatorun kendisi olurdu.
 
-Bölümün başındaki @fig:geo-opening içindeki resim, $A = 2$ ve $R = 0.8$ olan simitte bir noktadan on iki yönde çıkan her iki türü de gösterir. Paralelin yönüne yakın başlayanların $c$ değeri $r$'ye yakındır ve dış kısımda salınırlar. Meridyenin yönüne yakın başlayanların $c$ değeri küçüktür ve delikten geçerek dolanırlar.
+Bölümün başındaki @fig:geo-opening içindeki resim, $A = 2$ ve $R = 0.8$ olan simitte aynı noktadan on iki yönde çıkan her iki türü de gösterir. Paralelin yönüne yakın başlayanların $c$ değeri $r$'ye yakındır ve dış kısımda salınırlar. Meridyenin yönüne yakın başlayanların $c$ değeri küçüktür ve delikten geçerek dolanırlar.
 
 ::: check chk:geo-clairaut
 1. Birim kürenin bir jeodeziğinin Clairaut sabiti $c = 1/2$'dir. Ulaştığı en yüksek enlem nedir? Hangi büyük çemberdir?

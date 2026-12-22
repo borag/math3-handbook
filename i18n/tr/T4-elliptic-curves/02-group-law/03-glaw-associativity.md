@@ -20,7 +20,7 @@ $$ (P + Q) * R = P * (Q + R) . $$ {#eq:glaw-assoc-star}
 
 ## Formlar ve noktalar
 
-$d$ dereceli bir *form*, $x, y, z$ değişkenlerinde $d$ dereceli bir homojen polinomdur. $K$ üzerinde $d$ dereceli formlar, 0 ile birlikte, bir $S_d$ vektör uzayı oluşturur ve $\dim S_1 = 3$, $\dim S_2 = 6$, $\dim S_3 = 10$ olur. Bir noktada sıfır olmak bir doğrusal koşuldur. $P_1, \dots, P_n$ noktaları için, hepsinde sıfır olan $d$ dereceli formların uzayını $S_d(P_1, \dots, P_n)$ ile gösterin. Bu uzayın boyutu en az $\dim S_d - n$'dir.
+$d$ dereceli bir *form*, $x, y, z$ değişkenlerinde $d$ dereceli bir homojen polinomdur. $K$ üzerinde $d$ dereceli formlar, 0 ile birlikte, bir $S_d$ vektör uzayı oluşturur ve $\dim S_1 = 3$, $\dim S_2 = 6$, $\dim S_3 = 10$ olur. Bir noktada sıfır olmak tek bir doğrusal koşuldur. $P_1, \dots, P_n$ noktaları için, hepsinde sıfır olan $d$ dereceli formların uzayını $S_d(P_1, \dots, P_n)$ ile gösterin. Bu uzayın boyutu en az $\dim S_d - n$'dir.
 
 ::: lemma lem:glaw-line-divides (Bir doğru üzerinde çok sıfırı olan form)
 $L$ sıfırdan farklı bir doğrusal form olsun ve $G$, $L = 0$ doğrusunun $d + 1$ farklı noktasında sıfır olan $d$ dereceli bir form olsun. O zaman $d - 1$ dereceli bir $H$ formu için $G = L \cdot H$ olur.

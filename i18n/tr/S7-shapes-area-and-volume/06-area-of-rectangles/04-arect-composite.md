@@ -16,13 +16,13 @@ Dikdörtgenler gibi daha basit şekillerden oluşan şekle **bileşik şekil** d
 Aynı L'nin alanını bulmanın üç yolu. (a) Yatay kesin. (b) Düşey kesin. (c) Kesik çizgili köşeyi büyük dikdörtgenden çıkarın.
 :::
 
-(a) resminde yatay bir kesim, altta 9 m'ye 3 m'lik bir dikdörtgen ve üstte 4 m'ye 4 m'lik bir dikdörtgen verir. Üst parçanın yan kenarındaki 4 m nereden geliyor? L'nin yüksekliği 7 m, alt parçanın yüksekliği 3 m'dir, bu yüzden üst parçanın yüksekliği $7 - 3 = 4$ m'dir. Alan $9 \times 3 + 4 \times 4 = 27 + 16 = 43\ \text{m}^2$ olur.
+\(a) resminde yatay bir kesim, altta 9 m'ye 3 m'lik bir dikdörtgen ve üstte 4 m'ye 4 m'lik bir dikdörtgen verir. Üst parçanın yan kenarındaki 4 m nereden geliyor? L'nin yüksekliği 7 m, alt parçanın yüksekliği 3 m'dir, bu yüzden üst parçanın yüksekliği $7 - 3 = 4$ m'dir. Alan $9 \times 3 + 4 \times 4 = 27 + 16 = 43\ \text{m}^2$ olur.
 
-(b) resminde düşey bir kesim, 4 m'ye 7 m'lik bir dikdörtgen ve 5 m'ye 3 m'lik bir dikdörtgen verir. 5 m, $9 - 4$ işleminden gelir. Alan $28 + 15 = 43\ \text{m}^2$ olur. İki kesim de aynı alanı verir. Böyle olması gerekir, çünkü şekil aynıdır.
+\(b) resminde düşey bir kesim, 4 m'ye 7 m'lik bir dikdörtgen ve 5 m'ye 3 m'lik bir dikdörtgen verir. 5 m, $9 - 4$ işleminden gelir. Alan $28 + 15 = 43\ \text{m}^2$ olur. İki kesim de aynı alanı verir. Böyle olması gerekir, çünkü şekil aynıdır.
 
 ## Bir parçayı çıkarın
 
-(c) resminde L'yi kesmeyiz. Onu, bir köşesi çıkarılmış 9 m'ye 7 m'lik büyük bir dikdörtgen olarak görürüz. Köşenin genişliği $9 - 4 = 5$ m, yüksekliği $7 - 3 = 4$ m'dir. Bu durumda L'nin alanı $9 \times 7 - 5 \times 4 = 63 - 20 = 43\ \text{m}^2$ olur. Yine 43 buluruz.
+\(c) resminde L'yi kesmeyiz. Onu, bir köşesi çıkarılmış 9 m'ye 7 m'lik büyük bir dikdörtgen olarak görürüz. Köşenin genişliği $9 - 4 = 5$ m, yüksekliği $7 - 3 = 4$ m'dir. Bu durumda L'nin alanı $9 \times 7 - 5 \times 4 = 63 - 20 = 43\ \text{m}^2$ olur. Yine 43 buluruz.
 
 ::: proposition prop:arect-take-away (Bir parçayı çıkarın)
 Bir şekil, bir parçası çıkarılmış daha büyük bir şekilse, alanı, büyük şeklin alanı eksi parçanın alanıdır.

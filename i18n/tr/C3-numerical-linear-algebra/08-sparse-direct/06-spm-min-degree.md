@@ -40,7 +40,7 @@ $A$, $n \ge 3$ mertebeli simetrik pozitif tanımlı bir matris olsun. Köşegeni
 8 mertebeli ok matrisi. (a) Yoğun satır ve sütun önce: $L$ doludur, 36 sıfır olmayan elemanı vardır ve bunların 21'i dolgudur (vurgulu). Yok etme ağacı $1, 2, \dots, 8$ yoludur. (b) Yoğun satır ve sütun sonda: $L$, $A$'nın 15 sıfır olmayan elemanına sahiptir ve dolgu yoktur. Yok etme ağacı bir yıldızdır ve 8, diğer her köşenin ebeveynidir.
 :::
 
-(a) resmindeki yol hiçbir paralel işe izin vermez. (b) resmindeki yıldız ilk yedi sütunun aynı anda hesaplanmasına izin verir. Bir ağaçta en küçük derece dolgu oluşturmaz: bir yaprağın derecesi 1'dir ve çıkarılması bir ağaç bırakır. Izgarada her sıralama dolgu oluşturur ve en küçük derece bir sezgisel yöntemdir. $30 \times 30$ ızgarada 10 351 sıfır olmayan eleman verir. Bu, dört sıralamamız arasındaki en azdır (@fig:spm-orderings). $100 \times 100$ ızgarada 221 032 sıfır olmayan eleman ve 15 328 720 flop verir. Bu da yine dördünün en iyisidir.
+\(a) resmindeki yol hiçbir paralel işe izin vermez. (b) resmindeki yıldız ilk yedi sütunun aynı anda hesaplanmasına izin verir. Bir ağaçta en küçük derece dolgu oluşturmaz: bir yaprağın derecesi 1'dir ve çıkarılması bir ağaç bırakır. Izgarada her sıralama dolgu oluşturur ve en küçük derece bir sezgisel yöntemdir. $30 \times 30$ ızgarada 10 351 sıfır olmayan eleman verir. Bu, dört sıralamamız arasındaki en azdır (@fig:spm-orderings). $100 \times 100$ ızgarada 221 032 sıfır olmayan eleman ve 15 328 720 flop verir. Bu da yine dördünün en iyisidir.
 
 ## Bölüm çizgeleri ve yaklaşık dereceler
 

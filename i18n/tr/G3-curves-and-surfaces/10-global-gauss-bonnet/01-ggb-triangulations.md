@@ -26,7 +26,7 @@ $S$'nin bir üçgeni, sınırı üç köşeli olan basit bir bölgedir. Üç ken
 Bir $R$ regüler bölgesinin **üçgenleme**si (triangulation), $S$'nin $T_1, \dots, T_F$ üçgenlerinden oluşan ve şu koşulları sağlayan sonlu bir $\mathcal{T}$ kümesidir:
 
 1. üçgenlerin birleşimi $R$'dir;
-2. iki farklı üçgen ayrıktır, ya da her birinin bir köşesinde buluşurlar, ya da her birinin bir ayrıtında, iki ucuyla birlikte buluşurlar;
+2. iki farklı üçgen ayrıktır, ya da her birinin tek bir köşesinde buluşurlar, ya da her birinin tek bir ayrıtında, iki ucuyla birlikte buluşurlar;
 3. $R$'nin sınırında bulunan bir ayrıt tek bir üçgenin ayrıtıdır, her öteki ayrıt tam iki üçgenin ayrıtıdır.
 
 Üçgenlemenin köşeleri ve ayrıtları, üçgenlerinin köşeleri ve ayrıtlarıdır. Köşe, ayrıt ve üçgen sayılarını $V$, $E$ ve $F$ ile yazarız.
@@ -44,7 +44,7 @@ $R$, $S$'nin bir regüler bölgesi olsun ve $\{W_j\}$, $S$'nin $R$'yi örten aç
 
 ## İki örnek
 
-Küre. $\Delta$, merkezi orijinde olan düzgün bir dörtyüzlü olsun ve yüzeyini orijinden birim küre $S^2$'ye, $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ile izdüşürelim. $\Delta$'nın bir ayrıtı orijinden geçen bir düzlemde yer alır, bu yüzden bir büyük çember yayına gider. Dört yüz, her birinin alanı $\pi$, yani kürenin dörtte biri olan dört üçgene gider. Her biri, yüzünün merkezinin görüntüsünde merkezlenen açık bir yarım kürede yer alır. Orijinden o merkezdeki teğet düzleme izdüşüm, onu içeren bir haritadır. İki üçgen bir ayrıtta buluşur, bu yüzden dört üçgen $S^2$'nin şu sayılarla bir üçgenlemesini oluşturur:
+Küre. $\Delta$, merkezi orijinde olan düzgün bir dörtyüzlü olsun ve yüzeyini orijinden birim küre $S^2$'ye, $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ile izdüşürelim. $\Delta$'nın bir ayrıtı orijinden geçen bir düzlemde yer alır, bu yüzden bir büyük çember yayına gider. Dört yüz, her birinin alanı $\pi$, yani kürenin dörtte biri olan dört üçgene gider. Her biri, yüzünün merkezinin görüntüsünde merkezlenen açık bir yarım kürede yer alır. Orijinden o merkezdeki teğet düzleme izdüşüm, onu içeren bir haritadır. İki üçgen tek bir ayrıtta buluşur, bu yüzden dört üçgen $S^2$'nin şu sayılarla bir üçgenlemesini oluşturur:
 $$ V = 4 , \qquad E = 6 , \qquad F = 4 . $$
 Aynı izdüşüm, üçgen yüzlü her dışbükey çokyüzlü için, ve yüzleri üçgenlere kesildikten sonra her dışbükey çokyüzlü için çalışır. Sekizyüzlü, $6$, $12$ ve $8$ olan bir $S^2$ üçgenlemesi verir, yirmiyüzlü ise $12$, $30$ ve $20$ olanı verir.
 

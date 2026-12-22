@@ -90,7 +90,7 @@ $G$'nin en az üç köşesi olduğunu varsayabiliriz. $G$ bir $T$ düzlem üçge
 :::
 
 ::: solution exr:lcol-many-sides
-Her $A_i$'den bir renk içeren $k^k$ küme vardır ve bunlar büyük tarafın listeleridir. Küçük tarafın bir boyaması $c(a_i) \in A_i$ seçer ve $\{c(a_1), \dots, c(a_k)\}$ kümesi, büyük taraftaki bir $b$ köşesinin listesidir. $L(b)$'nin bütün renkleri $b$'nin komşularında kullanılır, bu yüzden $b$'nin rengi kalmaz.
+Her $A_i$'den birer renk içeren $k^k$ küme vardır ve bunlar büyük tarafın listeleridir. Küçük tarafın bir boyaması $c(a_i) \in A_i$ seçer ve $\{c(a_1), \dots, c(a_k)\}$ kümesi, büyük taraftaki bir $b$ köşesinin listesidir. $L(b)$'nin bütün renkleri $b$'nin komşularında kullanılır, bu yüzden $b$'nin rengi kalmaz.
 :::
 
 ::: solution exr:lcol-thomassen-paper

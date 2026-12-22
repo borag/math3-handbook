@@ -59,7 +59,7 @@ $$ x^2 + bx + c = \left(x + \frac{b}{2}\right)^2 + c - \frac{b^2}{4}. $$ {#eq:cs
 
 (d) $x^2 - x + 1$. $-1$'in yarısı $-\frac{1}{2}$'dir ve $\left(-\frac{1}{2}\right)^2 = \frac{1}{4}$. Demek ki $x^2 - x + 1 = \left(x - \frac{1}{2}\right)^2 + \frac{3}{4}$.
 
-(b) için kontrol: $(x - 5)^2 - 22 = x^2 - 10x + 25 - 22 = x^2 - 10x + 3$.
+\(b) için kontrol: $(x - 5)^2 - 22 = x^2 - 10x + 25 - 22 = x^2 - 10x + 3$.
 :::
 
 $b$ tek sayı olduğunda şeritlerin genişliği $\frac{b}{2}$ olur ve bu bir tam sayı değildir. Resim değişmez (@fig:cs-odd). Köşe, kenarı $\frac{5}{2}$ ve alanı $\frac{25}{4} = 6\frac{1}{4}$ olan bir karedir ve onu altı birim kare ile bir birim karenin dörtte biri doldurur.

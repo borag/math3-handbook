@@ -200,7 +200,7 @@ Satırlar `diagonal` ispatındakilerdir; yalnızca `ℕ` yerine `α` yazılmış
 :::
 
 ::: hint exr:card-algebraic-countable
-1. $k$ üzerinden tümevarım. Birinci dereceden bir polinomun bir kökü vardır. $k + 1$. dereceden $p$ polinomunun bir $r$ kökü varsa diğer kökler $q$'nun kökleridir.
+1. $k$ üzerinden tümevarım. Birinci dereceden bir polinomun tek bir kökü vardır. $k + 1$. dereceden $p$ polinomunun bir $r$ kökü varsa diğer kökler $q$'nun kökleridir.
 2. $p \neq 0$ olan her polinom için gerçek köklerinin kümesi sonludur. Polinomlar sayılabilir bir küme oluşturur, bu yüzden cebirsel sayılar sonlu kümelerin sayılabilir birleşimidir.
 3. Her $\lvert c_i \rvert \leq N$ ve $k \leq N$ olduğu için yüksekliği $N$ olan en çok $N (2N + 1)^{N + 1}$ polinom vardır. Önce yüksekliği 1, sonra 2 olan polinomların köklerini ve böyle devam ederek listeleyin, tekrarları atlayın. Bu, seçim kullanmaz.
 4. En küçük yükseklik, $x$ ve $-x$ için 2'dir. Yükseklik 3, $\pm 2x$, $\pm x \pm 1$ ve $\pm x^2$ verir. Kökler $0$, $1$ ve $-1$'dir.

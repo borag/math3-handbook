@@ -11,11 +11,11 @@ Bir çift koninin yarı açısı $20^\circ$'dir. Tepe noktasından geçmeyen bir
 :::
 
 ::: exercise exr:con-ellipse-parts {level=1}
-(a) $\frac{x^2}{16} + \frac{y^2}{7} = 1$ ve (b) $25x^2 + 4y^2 = 100$ için tepe noktalarını, yedek eksenin uçlarını, iki eksenin uzunluklarını ve odakları bulun. İki eğriyi de çizin.
+\(a) $\frac{x^2}{16} + \frac{y^2}{7} = 1$ ve (b) $25x^2 + 4y^2 = 100$ için tepe noktalarını, yedek eksenin uçlarını, iki eksenin uzunluklarını ve odakları bulun. İki eğriyi de çizin.
 :::
 
 ::: exercise exr:con-hyperbola-parts {level=1}
-(a) $\frac{x^2}{9} - \frac{y^2}{7} = 1$ ve (b) $4y^2 - x^2 = 16$ için tepe noktalarını, odakları ve asimptotları bulun. İki eğriyi de kutularıyla birlikte çizin.
+\(a) $\frac{x^2}{9} - \frac{y^2}{7} = 1$ ve (b) $4y^2 - x^2 = 16$ için tepe noktalarını, odakları ve asimptotları bulun. İki eğriyi de kutularıyla birlikte çizin.
 :::
 
 ::: exercise exr:con-ellipse-data {level=1}

@@ -26,7 +26,7 @@ $k \ge 2$ ve $\varepsilon_i = \pm 1$ olmak üzere, her harfin tam olarak iki kez
 
 Üç aşikâr durumda iki kelime aynı yüzeyi verir. $w$'nin devirli bir kaydırması yalnızca işaretli köşeyi değiştirir. $w^{-1}$ ters kelimesi, saat yönünde okunan aynı çokgendir, dolayısıyla ters çevrilmiş çokgendir. Harflerin adlarını değiştirmek ya da bir harf için $x$ ile $x^{-1}$'in yerlerini değiştirmek yalnızca etiketleri değiştirir.
 
-Yapıştırma, çokgenlerin köşelerini sınıflara ayırır. Her harf, kenarlarının iki başlangıcını ve iki bitişini yapıştırır. $V$ sınıfların sayısı, $E$ harflerin sayısı ve $F$ kelimelerin sayısı olsun. $\chi(w) = V - E + F$ sayısı ailenin *Euler karakteristiğidir*. Simidin $a b a^{-1} b^{-1}$ karesinin bir köşe sınıfı vardır, bu yüzden $\chi = 1 - 2 + 1 = 0$ olur. $\mathbb{R}P^2$'nin $a a$ diski için $\chi = 1 - 1 + 1 = 1$'dir. $\mathbb{R}P^2$'nin $a b a b$ karesinin iki sınıfı vardır (@sec:svk-surfaces), bu yüzden yine $\chi = 2 - 2 + 1 = 1$ olur.
+Yapıştırma, çokgenlerin köşelerini sınıflara ayırır. Her harf, kenarlarının iki başlangıcını ve iki bitişini yapıştırır. $V$ sınıfların sayısı, $E$ harflerin sayısı ve $F$ kelimelerin sayısı olsun. $\chi(w) = V - E + F$ sayısı ailenin *Euler karakteristiğidir*. Simidin $a b a^{-1} b^{-1}$ karesinin tek bir köşe sınıfı vardır, bu yüzden $\chi = 1 - 2 + 1 = 0$ olur. $\mathbb{R}P^2$'nin $a a$ diski için $\chi = 1 - 1 + 1 = 1$'dir. $\mathbb{R}P^2$'nin $a b a b$ karesinin iki sınıfı vardır (@sec:svk-surfaces), bu yüzden yine $\chi = 2 - 2 + 1 = 1$ olur.
 
 ::: proposition prop:cw-word-surface (Bir kelimenin yüzeyi)
 $W$ bir kelime ailesi olsun. O zaman $X_W$ kompakt bir Hausdorff uzayıdır ve $V$ tane $0$-hücresi, $E$ tane $1$-hücresi ve $F$ tane $2$-hücresi olan sonlu bir CW kompleksidir. $X_W$'nin her noktasının, bir açık diske homeomorf bir açık komşuluğu vardır. Demek ki $X_W$, $2$ boyutlu bir kapalı manifolddur ve $W$'nin tek bir kelimesi varsa kapalı bir yüzeydir.
@@ -139,7 +139,7 @@ $$ a b c b a c \ \to \ z z \, b c b \, c^{-1} , \qquad b c^{-1} z z \, b c \ \to
 İlk adım $A = b c b$ ve $B = c$ ile $a$ çiftini kullanır. İkincisi $A = c^{-1} z z$ ve $B = c$ ile $b$ çiftini kullanır. Üçüncüsü $A = z z$ ve $B = y y$ ile $c^{-1}$ çiftini kullanır. $y^{-1}$'i $y$ diye adlandırmak $x x z z y y$'yi verir; bu, bir ad değişikliği daha yapılınca $N_3$'tür.
 :::
 
-@fig:cw-crosscaps beş altıgeni gösterir. Demek ki bir çapraz başlıkla birlikte bir kulp, üç çapraz başlıktır. Yüzeyler listesinde karışık bir türün bulunmamasının nedeni budur. Her adım $\chi$'yi korur: bütün altıgenlerin bir köşe sınıfı ve üç harfi vardır, bu yüzden $\chi = 1 - 3 + 1 = -1$ olur.
+@fig:cw-crosscaps beş altıgeni gösterir. Demek ki bir çapraz başlıkla birlikte bir kulp, üç çapraz başlıktır. Yüzeyler listesinde karışık bir türün bulunmamasının nedeni budur. Her adım $\chi$'yi korur: bütün altıgenlerin tek bir köşe sınıfı ve üç harfi vardır, bu yüzden $\chi = 1 - 3 + 1 = -1$ olur.
 
 ::: figure fig:cw-crosscaps {fig=g5-cw-crosscaps width=1}
 Bir kulp ve bir çapraz başlıktan üç çapraz başlığa. Her altıgen, altındaki kelimenin yüzeyidir ve her ok, @lem:cw-twisted lemmasının bir hamlesidir. (a) $T^2 \# \mathbb{R}P^2$'nin $c c a b a^{-1} b^{-1}$ kelimesi. (b) $c a b c b a$ kelimesi. (c) $z z b c b c^{-1}$. (d) $y y c^{-1} z z c^{-1}$. (e) $x x z z y^{-1} y^{-1}$, üç çapraz başlık.

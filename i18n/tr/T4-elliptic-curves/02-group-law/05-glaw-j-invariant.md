@@ -66,7 +66,7 @@ Bu, N5'in j-değişmezidir. @sec:glaw-formulas kısmındaki gibi $a = -g_2/4$ ve
 Sürekli kullandığımız eğrilerin $j$ değerleri $0$, $1728$ ve $110592/37$'dir (@fig:glaw-j-line). $y^2 + xy = x^3 - 1$ eğrisinin $j$ değeri ise $-1/431$'dir.
 
 ::: figure fig:glaw-j-line {fig=t4-glaw-j-line width=0.95}
-j-doğrusu. $\mathbb{C}$ üzerindeki her eliptik eğri bir $j$ noktası verir ve izomorf eğriler aynı noktayı verir. 0 ve 1728 değerleri işaretlidir: 0'da $y^2 = x^3 + 1$ ile $y^2 = x^3 - 2$ eğrileri, 1728'de $y^2 = x^3 - x$ eğrisi, $110592/37$'de kondüktörü 37 olan eğri.
+j-doğrusu. $\mathbb{C}$ üzerindeki her eliptik eğri tek bir $j$ noktası verir ve izomorf eğriler aynı noktayı verir. 0 ve 1728 değerleri işaretlidir: 0'da $y^2 = x^3 + 1$ ile $y^2 = x^3 - 2$ eğrileri, 1728'de $y^2 = x^3 - x$ eğrisi, $110592/37$'de kondüktörü 37 olan eğri.
 :::
 
 ::: theorem thm:glaw-j-classifies (j-değişmezi, cebirsel kapalı cisim üzerindeki eğrileri sınıflandırır)

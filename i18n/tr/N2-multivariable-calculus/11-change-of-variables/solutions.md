@@ -69,7 +69,7 @@ $$ \iint_T (x + y) \, dA = 3 \int_0^1 \int_0^1 3(u + v) \, du \, dv = 9 \cdot 1 
 ::: solution exr:cov-triangle
 Doğrusal dönüşümün tersi $x = \frac{u + v}{2}$, $y = \frac{v - u}{2}$ olup determinantı $\frac12$'dir. $x \ge 0$, $y \ge 0$ ve $x + y \le 1$ koşulları $u \ge -v$, $u \le v$ ve $v \le 1$ olur. Böylece $T$'nin $x + y \ge \delta$ olan $T_\delta$ parçası, $\delta \le v \le 1$, $-v \le u \le v$ yamuğunun görüntüsüdür ve bu yamukta integrand $e^{u/v}$ süreklidir. @eq:cov-linear-integral ve Fubini teoremi gereğince şunu buluruz:
 $$ \iint_{T_\delta} e^{(x - y)/(x + y)} \, dA = \frac12 \int_\delta^1 \int_{-v}^{v} e^{u/v} \, du \, dv = \frac12 \int_\delta^1 v \big( e - e^{-1} \big) \, dv = \frac{e - e^{-1}}{4} \big( 1 - \delta^2 \big) . $$
-$T$'nin geri kalanı alanı $\delta^2/2$ olan bir üçgendir ve orada integrand $e^{-1}$ ile $e$ arasındadır, dolayısıyla katkısı 0'a yakınsar. Fonksiyon sınırlı ve bir nokta dışında sürekli olduğundan @thm:mult-integrable-content-zero ile $T$ üzerinde integrallenebilirdir. Böylece integral $\frac{e - e^{-1}}{4} \approx 0.588$ olur.
+$T$'nin geri kalanı alanı $\delta^2/2$ olan bir üçgendir ve orada integrand $e^{-1}$ ile $e$ arasındadır, dolayısıyla katkısı 0'a yakınsar. Fonksiyon sınırlı ve tek bir nokta dışında sürekli olduğundan @thm:mult-integrable-content-zero ile $T$ üzerinde integrallenebilirdir. Böylece integral $\frac{e - e^{-1}}{4} \approx 0.588$ olur.
 :::
 
 ::: solution exr:cov-rotated-square

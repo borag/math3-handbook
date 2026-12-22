@@ -35,7 +35,7 @@ $ABCD$ bir paralelkenar olsun.
 @fig:pgm-family üç durumu gösteriyor.
 
 ::: figure fig:pgm-family {fig=s16-pgm-family width=0.87}
-(a) Dikdörtgenin köşegenleri eşittir; (b) eşkenar dörtgenin köşegenleri diktir ve her biri iki açıyı ikiye böler; (c) karenin köşegenleri eşit ve diktir.
+\(a) Dikdörtgenin köşegenleri eşittir; (b) eşkenar dörtgenin köşegenleri diktir ve her biri iki açıyı ikiye böler; (c) karenin köşegenleri eşit ve diktir.
 :::
 
 ::: proof

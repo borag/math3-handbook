@@ -29,7 +29,7 @@ Kosinüs teoremine göre $a^2 = 64 + 25 - 80 \cos 110^\circ \approx 89 + 27.36 =
 
 ## İki kenar ve birinin karşısındaki açı
 
-KKA diye bir eşlik kuralı yoktur ve nedeni @fig:law-ssa içinde görülür. $A$ açısı ile $b = CA$ ve $a = CB$ kenarları verilsin. $A$ açısını çizin ve bir kenarı üzerinde $A$'dan $b$ uzaklıkta $C$ noktasını işaretleyin. $B$ noktası açının öbür kenarı üzerindedir ve $C$'ye $a$ uzaklıktadır. Yani $B$, merkezi $C$ ve yarıçapı $a$ olan çember üzerindedir. Bu çember açının kenarını iki noktada, bir noktada ya da hiç kesmeyebilir.
+KKA diye bir eşlik kuralı yoktur ve nedeni @fig:law-ssa içinde görülür. $A$ açısı ile $b = CA$ ve $a = CB$ kenarları verilsin. $A$ açısını çizin ve bir kenarı üzerinde $A$'dan $b$ uzaklıkta $C$ noktasını işaretleyin. $B$ noktası açının öbür kenarı üzerindedir ve $C$'ye $a$ uzaklıktadır. Yani $B$, merkezi $C$ ve yarıçapı $a$ olan çember üzerindedir. Bu çember açının kenarını iki noktada, tek bir noktada ya da hiç kesmeyebilir.
 
 ::: figure fig:law-ssa {fig=s19-law-ssa width=0.9}
 $A = 30^\circ$ açısı, $b = CA = 10$ ve $a = 6$. $C$'den inen yükseklik 5'tir. Merkezi $C$, yarıçapı 6 olan çember açının öbür kenarını $B_1$ ve $B_2$ noktalarında keser, yani bu elemanlara sahip iki üçgen vardır.

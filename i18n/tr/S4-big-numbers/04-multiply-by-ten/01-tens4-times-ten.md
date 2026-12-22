@@ -39,7 +39,7 @@ Her basamak, sağındaki basamağın 10 katı değerindedir. Bu yüzden bir basa
 “Sayının sonuna bir 0 yazın” kuralı bu yüzden doğru cevabı verir. 0 kendi başına sayıyı büyütmez. Sayı, her rakam daha büyük bir basamağa kaydığı için büyür.
 
 ::: example ex:tens4-ten-times (10 ile çarpma)
-(a) $72 \times 10$'u, (b) $407 \times 10$'u ve (c) $1250 \times 10$'u bulun.
+\(a) $72 \times 10$'u, (b) $407 \times 10$'u ve (c) $1250 \times 10$'u bulun.
 
 *Cevap.* (a) 7 onluk 7 yüzlüğe, 2 birlik 2 onluğa dönüşür: 720. (b) Her rakam bir basamak sola kayar, 0 da: 4 binlik, 0 yüzlük, 7 onluk ve 0 birlik, yani 4070. (c) 1, 2, 5 ve 0 rakamları bir basamak sola kayar ve birler basamağını yeni bir 0 doldurur: $12\,500$.
 :::

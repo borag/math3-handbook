@@ -46,7 +46,7 @@ IMO 1993 solitaire oyunu. Solda: her hücrenin $(x + y) \bmod 3$ rengiyle $6 \ti
 
 ## Dört satırlı bir tahtada at
 
-At, bir yönde iki hücre, öteki yönde bir hücre gider. Bir tahtanın kapalı at turu, her hücreyi at hamleleriyle bir kez ziyaret eder ve bir hamle daha yaparak başladığı yere döner. Satranç tahtası boyamasında bir at hamlesi $x + y$ değerini 1 ya da 3 değiştirir, bu yüzden rengi hep değiştirir. Dolayısıyla bir boyama bir koşul verir. Sonraki ispat iki boyamayı birlikte kullanır.
+At, bir yönde iki hücre, öteki yönde bir hücre gider. Bir tahtanın kapalı at turu, her hücreyi at hamleleriyle bir kez ziyaret eder ve bir hamle daha yaparak başladığı yere döner. Satranç tahtası boyamasında bir at hamlesi $x + y$ değerini 1 ya da 3 değiştirir, bu yüzden rengi hep değiştirir. Dolayısıyla bir boyama tek bir koşul verir. Sonraki ispat iki boyamayı birlikte kullanır.
 
 ::: proposition prop:tile-knight (Dört satırda kapalı tur yoktur)
 Hiçbir $n \ge 1$ için $4 \times n$ boyutlu tahtanın kapalı bir at turu yoktur.

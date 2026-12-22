@@ -133,7 +133,7 @@ Toplam $8! = 40\,320$ oturma düzeni vardır, bu yüzden $40\,320 - 26\,496 = 13
 :::
 
 ::: hint exr:inx-parity
-(a) için, $n$ değerindeki @thm:inx-derange toplamı, $n - 1$ değerindeki toplamla bir terim fazlasının toplamıdır. (b) için (a)'yı ve $n$ üzerinde tümevarımı kullanın.
+\(a) için, $n$ değerindeki @thm:inx-derange toplamı, $n - 1$ değerindeki toplamla bir terim fazlasının toplamıdır. (b) için (a)'yı ve $n$ üzerinde tümevarımı kullanın.
 :::
 
 ::: solution exr:inx-parity

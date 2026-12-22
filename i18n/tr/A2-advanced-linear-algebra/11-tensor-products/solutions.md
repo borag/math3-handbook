@@ -146,7 +146,7 @@ example : Module.finrank ℚ ((Fin 2 → ℚ) ⊗[ℚ] (Fin 3 → ℚ)) = 6 := b
   rw [Module.finrank_tensorProduct, Module.finrank_fin_fun, Module.finrank_fin_fun]
 ```
 İlk yeniden yazımdan sonra hedef `finrank ℚ (Fin 2 → ℚ) * finrank ℚ (Fin 3 → ℚ) = 6` olur ve diğer iki yeniden yazım onu `2 * 3 = 6` biçimine getirir; `rw` bunu hesaplayarak kapatır.
-2. @eq:tp-dimension boyut formülünü bir durumda kontrol eder. $e_i \otimes f_j$ tabanını adlandırmaz; Mathlib'de bu taban `Module.Basis.tensorProduct` adını taşır.
+2. @eq:tp-dimension boyut formülünü tek bir durumda kontrol eder. $e_i \otimes f_j$ tabanını adlandırmaz; Mathlib'de bu taban `Module.Basis.tensorProduct` adını taşır.
 :::
 
 ::: hint exr:tp-lean-trace

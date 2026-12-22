@@ -28,7 +28,7 @@ Yani bu kitapta bir açı her zaman doğru açıdan küçüktür: kolları aynı
 (d) $OA$ ve $OB$ zıt ışınlarsa ve $C$ noktası $AB$ doğrusu üzerinde değilse $\angle AOC + \angle COB = 180^\circ$ olur.
 :::
 
-(b) kısmı açıölçerin ta kendisidir: açıölçeri $OA$ boyunca, doğrunun bir tarafına yerleştirirseniz ölçeğin her sayısı bir ışın verir. (c) kısmı açıların toplanmasıdır. (d) kısmı, bir doğru üzerindeki açıların toplamının $180^\circ$ olduğunu söyler; bu açı çiftine bir ad verelim.
+\(b) kısmı açıölçerin ta kendisidir: açıölçeri $OA$ boyunca, doğrunun bir tarafına yerleştirirseniz ölçeğin her sayısı bir ışın verir. (c) kısmı açıların toplanmasıdır. (d) kısmı, bir doğru üzerindeki açıların toplamının $180^\circ$ olduğunu söyler; bu açı çiftine bir ad verelim.
 
 ::: definition def:prf-linear-pair (Komşu bütünler açılar)
 $OA$ ve $OB$ zıt ışınlarsa ve $C$ noktası $AB$ doğrusu üzerinde değilse, $\angle AOC$ ve $\angle COB$ açıları **komşu bütünler açılar**dır.

@@ -19,7 +19,7 @@ Bütün kısım boyunca iki olgu kullanılır.
 1. $Y$ indirgenemez ise $\overline{Y}$ kapanışı da indirgenemezdir. Gerçekten, $F_1$ ve $F_2$ kapalı olmak üzere $\overline{Y} = F_1 \cup F_2$ olsun. O zaman $Y = (Y \cap F_1) \cup (Y \cap F_2)$'dir, dolayısıyla $Y$ örneğin $F_1$'in içindedir ve o zaman $\overline{Y} \subseteq F_1$'dir.
 2. İndirgenemez alt kümelerin boş olmayan bir $(Y_j)$ zincirinin birleşimi indirgenemezdir. $F_1$ ve $F_2$ kapalı olmak üzere $\bigcup_j Y_j \subseteq F_1 \cup F_2$ olsun. Her $Y_j$, $F_1$'in ya da $F_2$'nin içindedir. Bir $Y_k \not\subseteq F_1$ ise her $Y_j \supseteq Y_k$, $F_2$'nin içindedir ve her $Y_j \subseteq Y_k$ de öyledir. Dolayısıyla birleşim $F_1$'in ya da $F_2$'nin içindedir.
 
-2. olgu ve Zorn lemması gereğince her indirgenemez alt küme bir indirgenemez bileşenin içindedir, dolayısıyla $X$ bileşenlerinin birleşimidir. 1. olgu gereğince her bileşen kapalıdır.
+2\. olgu ve Zorn lemması gereğince her indirgenemez alt küme bir indirgenemez bileşenin içindedir, dolayısıyla $X$ bileşenlerinin birleşimidir. 1. olgu gereğince her bileşen kapalıdır.
 
 ::: definition def:prsp-generic-point (Jenerik nokta)
 $Z$, bir topolojik uzayın kapalı bir alt kümesi olsun. Bir $z \in Z$ noktası için $\{z\}$'nin kapanışı $Z$ ise $z$'ye $Z$'nin bir **jenerik nokta**sı (generic point) denir.

@@ -105,7 +105,7 @@ $y = \frac{1}{1 + e^{-x}}$ eşitliğinden $1 + e^{-x} = \frac{1}{y}$ bulunur, bu
 :::
 
 ::: hint exr:twf-ceiling
-(a) için $n = \lfloor -x \rfloor$ olsun ve $n \le -x < n + 1$ yazın. $-1$ ile çarpın. (b) için $20(k - 1) < w \le 20k$ olan bir $w$ ağırlığı $k$ blok başlatır.
+\(a) için $n = \lfloor -x \rfloor$ olsun ve $n \le -x < n + 1$ yazın. $-1$ ile çarpın. (b) için $20(k - 1) < w \le 20k$ olan bir $w$ ağırlığı $k$ blok başlatır.
 :::
 
 ::: solution exr:twf-ceiling

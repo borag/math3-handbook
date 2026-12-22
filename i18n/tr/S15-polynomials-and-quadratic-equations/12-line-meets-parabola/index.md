@@ -27,7 +27,7 @@ Kısım 1, biri birinci dereceden, biri ikinci dereceden iki denklemli sistemler
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. biri birinci dereceden, biri ikinci dereceden iki denklemli bir sistemi yerine koyma yöntemiyle çözmek ve çözümleri her iki denklemde kontrol etmek;
-2. bir doğrunun bir parabolle iki noktada mı, bir noktada mı kesiştiğini yoksa hiç kesişmediğini diskriminantla söylemek;
+2. bir doğrunun bir parabolle iki noktada mı, tek bir noktada mı kesiştiğini yoksa hiç kesişmediğini diskriminantla söylemek;
 3. bir parabolün verilen bir noktadaki teğetini ve verilen bir noktadan geçen teğetleri bulmak;
 4. $x + y$ ve $xy$ cinsinden simetrik sistemleri Vieta formülleriyle çözmek;
 5. iki parabolün ve bir doğru ile $x^2 + y^2 = r^2$ çemberinin ortak noktalarını bulmak.

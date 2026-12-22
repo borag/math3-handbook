@@ -131,7 +131,7 @@ $X$, $7$ modülünde $\{ i, i+1, i+3 \}$ ve $\{ i, i+2, i+3 \}$ üçgenleriyle @
 ::: exercise exr:shom-genus-two {level=3}
 $M_2$ yüzeyi, $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ kelimesiyle sekizgendir.
 
-1. Sekizgeni, bir köşeden çıkan köşegenlerle $6$ üçgene bölün. Bir köşesi, $9$ ayrıtı ve $6$ üçgeni olan sonucun, her üçgenin köşelerinin uygun bir sırası için bir Delta kompleksi olduğunu gösterin.
+1. Sekizgeni, aynı köşeden çıkan köşegenlerle $6$ üçgene bölün. Bir köşesi, $9$ ayrıtı ve $6$ üçgeni olan sonucun, her üçgenin köşelerinin uygun bir sırası için bir Delta kompleksi olduğunu gösterin.
 2. Simpleksel homolojisini hesaplayın.
 3. $\chi = -2$ olduğunu kontrol edin ve @sec:shom-comparison kısmındaki tabloyla karşılaştırın.
 :::

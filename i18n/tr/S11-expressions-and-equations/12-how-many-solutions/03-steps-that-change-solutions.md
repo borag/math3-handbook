@@ -53,7 +53,7 @@ $(x^2 + 1) \cdot x = (x^2 + 1) \cdot 5$ denklemini çözün. $x^2 + 1$ ifadesi h
 $x = 3$ denkleminin iki tarafının da karesini alınca $x^2 = 9$ elde edersiniz. Bölüm 5'te $x^2 = 9$ denkleminin çözüm kümesini bulmuştunuz: $\{-3, 3\}$. @fig:how-square iki çözüm kümesini de işaretliyor. Bu adım $-3$ çözümünü ekledi.
 
 ::: figure fig:how-square {fig=s11-how-square width=0.85}
-$x = 3$ denkleminin bir çözümü vardır. İki tarafın da karesi alındıktan sonra $x^2 = 9$ denkleminin iki çözümü olur. Daire içine alınan $-3$ noktası yenidir.
+$x = 3$ denkleminin tek bir çözümü vardır. İki tarafın da karesi alındıktan sonra $x^2 = 9$ denkleminin iki çözümü olur. Daire içine alınan $-3$ noktası yenidir.
 :::
 
 Kare almak bütün eski çözümleri korur. Sonraki önerme bunu söyler. Burada $A$ ve $B$ bir denklemin iki tarafıdır.
@@ -72,7 +72,7 @@ $A = B$ denkleminin bir çözümünü alın. Bu sayı için $A$ ve $B$ aynı de�
 Geri dönüş işe yaramaz. $A^2 = B^2$ eşitliğinden yalnızca $A = B$ ya da $A = -B$ olduğunu bilirsiniz, çünkü bir sayı ile onun ters işaretlisinin kareleri aynıdır. $A = -B$ eşitliğini sağlayan sayılar yeni çözümlerdir. @fig:how-parabola bunu grafikler üzerinde gösteriyor.
 
 ::: figure fig:how-parabola {fig=s11-how-parabola width=0.8}
-(a) $y = x$ doğrusu $y = 3$ doğrusunu tek noktada keser, bu yüzden $x = 3$ denkleminin bir çözümü vardır. (b) $y = x^2$ eğrisi $y = 9$ doğrusunu iki noktada keser, bu yüzden $x^2 = 9$ denkleminin iki çözümü vardır.
+(a) $y = x$ doğrusu $y = 3$ doğrusunu tek noktada keser, bu yüzden $x = 3$ denkleminin yalnız bir çözümü vardır. (b) $y = x^2$ eğrisi $y = 9$ doğrusunu iki noktada keser, bu yüzden $x^2 = 9$ denkleminin iki çözümü vardır.
 :::
 
 ::: example ex:how-square-check (Kare alma, sonra kontrol)

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Aralık bölüntüleme
 
-Şimdi salonun birçok odası var ve her isteğe bir oda verilmelidir. Aynı odadaki iki istek uyumlu olmalıdır. Kaç oda gerekir? Bir aralık kümesinin derinliği, zamanın aynı bir noktasını içeren aralıkların en büyük sayısıdır. $d$ aralık $t$ zamanını içeriyorsa bu aralıklar $d$ farklı oda ister, yani en az derinlik kadar oda gerekir. @fig:grd-opening içindeki aralıkların derinliği 4'tür: $3, 5, 6, 7$ numaralı aralıkların hepsi $6.5$ zamanını içerir. Açgözlü bir kural bu sınıra ulaşır.
+Şimdi salonun birçok odası var ve her isteğe bir oda verilmelidir. Aynı odadaki iki istek uyumlu olmalıdır. Kaç oda gerekir? Bir aralık kümesinin derinliği, zamanın aynı noktasını içeren aralıkların en büyük sayısıdır. $d$ aralık $t$ zamanını içeriyorsa bu aralıklar $d$ farklı oda ister, yani en az derinlik kadar oda gerekir. @fig:grd-opening içindeki aralıkların derinliği 4'tür: $3, 5, 6, 7$ numaralı aralıkların hepsi $6.5$ zamanını içerir. Açgözlü bir kural bu sınıra ulaşır.
 
 ::: algorithm alg:grd-interval-partitioning (Aralık bölüntüleme)
 Girdi: $[s_1, f_1), \dots, [s_n, f_n)$ aralıkları.

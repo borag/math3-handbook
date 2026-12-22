@@ -30,7 +30,7 @@ Kim, $98\,765$ ile $102\,345$'i karşılaştırıyor. İlk rakamlara, 9 ile 1'e 
 
 ## Rakam sayısı aynıysa soldan karşılaştırın
 
-Lan ile Ben uzun bir yürüyüşte adımlarını sayıyor. Lan'ın $346\,012$ adımı, Ben'in $345\,678$ adımı var. İki sayının da altı rakamı var. @fig:s4-grp-compare içindeki gibi, onları bir tabloya alt alta yazın.
+Lan ile Ben uzun bir yürüyüşte adımlarını sayıyor. Lan'ın $346\,012$ adımı, Ben'in $345\,678$ adımı var. İki sayının da altı rakamı var. @fig:s4-grp-compare içindeki gibi, onları aynı tabloya alt alta yazın.
 
 ::: figure fig:s4-grp-compare {fig=s4-grp-compare width=1}
 Lan'ın $346\,012$ sayısı, Ben'in $345\,678$ sayısının üstünde. Soldan bakınca yüz binlikler aynı, on binlikler de aynı. Aynı olmayan ilk basamak binliklerdir: 6, 5'ten büyüktür.

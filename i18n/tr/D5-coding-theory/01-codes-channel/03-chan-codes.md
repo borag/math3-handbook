@@ -101,7 +101,7 @@ $C$'nin en küçük uzaklığı $d$ olsun. $2t + e \le d - 1$ olmak üzere, bir 
 $d_S(u, v)$, $u$ ile $v$'nin, silinmeyen $n - e$ konumdan oluşan $S$ içinde farklı olduğu konumları saysın. $c \ne c'$ kod kelimelerinin farklı olduğu konumların en çok $e$ tanesi $S$'nin dışındadır, dolayısıyla $d_S(c, c') \ge d - e \ge 2t + 1$. $d_S$ uzaklığı üçgen eşitsizliğini sağlar, bu yüzden @thm:chan-correct-detect teoreminin 2. maddesinin ispatı $d_S$ için de geçerlidir.
 :::
 
-Hamming kodu iki silintiyi ya da bir hatayı düzeltir, ama birlikte gelen bir silinti ile bir hatayı bazı durumlarda düzeltemez. $0000000$'ı gönderin, 1. biti silin ve 2. biti çevirin. Alınan $?100000$ kelimesi, silinmeyen konumlarda $0000000$'dan bir yerde ve $1110000$'dan bir yerde farklıdır. Paketin `NearestErasures` fonksiyonu bu biçimde çözer.
+Hamming kodu iki silintiyi ya da bir hatayı düzeltir, ama birlikte gelen bir silinti ile bir hatayı bazı durumlarda düzeltemez. $0000000$'ı gönderin, 1. biti silin ve 2. biti çevirin. Alınan $?100000$ kelimesi, silinmeyen konumlarda $0000000$'dan ve $1110000$'dan yalnız birer yerde farklıdır. Paketin `NearestErasures` fonksiyonu bu biçimde çözer.
 
 ::: check chk:chan-codes
 1. @sec:chan-opening kısmındaki $(6, 8, 3)$ kodunun oranını, en küçük uzaklığını ve göreli uzaklığını bulun.

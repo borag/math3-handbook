@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:practice-clocks {fig=s1-practice-clocks width=0.99}
-(a) ile (f) arasında altı saat.
+\(a) ile (f) arasında altı saat.
 :::
 
 ::: exercise exr:longer-shorter-words {level=1}

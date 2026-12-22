@@ -54,7 +54,7 @@ $z = a + bi$ olsun. (a) @prop:cx-conj-rules önermesinin (b) maddesi gereğince 
 ::: lean prop:plane-modulus-rules
 :::
 
-(c) kuralı iş kazandırır. Üssü açmadan $|(1 + 2i)^4| = |1 + 2i|^4 = (\sqrt{5})^4 = 25$. Kontrol edin: $(1 + 2i)^2 = -3 + 4i$ ve $(-3 + 4i)^2 = -7 - 24i$, ayrıca $\sqrt{49 + 576} = 25$. (d) kuralına göre $\left|\frac{3 + 4i}{5 - 12i}\right| = \frac{5}{13}$.
+\(c) kuralı iş kazandırır. Üssü açmadan $|(1 + 2i)^4| = |1 + 2i|^4 = (\sqrt{5})^4 = 25$. Kontrol edin: $(1 + 2i)^2 = -3 + 4i$ ve $(-3 + 4i)^2 = -7 - 24i$, ayrıca $\sqrt{49 + 576} = 25$. (d) kuralına göre $\left|\frac{3 + 4i}{5 - 12i}\right| = \frac{5}{13}$.
 
 ::: example ex:plane-sqrt
 $8 - 6i$ sayısının kareköklerini bulun.

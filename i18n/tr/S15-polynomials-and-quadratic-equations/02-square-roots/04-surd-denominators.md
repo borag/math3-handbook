@@ -75,7 +75,7 @@ $p + q\sqrt{r}$ paydasını rasyonel yapmak için payı ve paydayı onun eşleni
 (d) $\dfrac{1 + \sqrt{2}}{1 - \sqrt{2}} = \dfrac{\left(1 + \sqrt{2}\right)^2}{1 - 2} = -\left(3 + 2\sqrt{2}\right) = -3 - 2\sqrt{2}$.
 :::
 
-(a) şıkkını ondalık sayılarla kontrol edelim. Sol taraf $\frac{1}{0.7320508} \approx 1.3660$, sağ taraf $\frac{2.7320508}{2} \approx 1.3660$ eder. İkisi uyuşuyor.
+\(a) şıkkını ondalık sayılarla kontrol edelim. Sol taraf $\frac{1}{0.7320508} \approx 1.3660$, sağ taraf $\frac{2.7320508}{2} \approx 1.3660$ eder. İkisi uyuşuyor.
 
 ::: pitfall pit:surd-conjugate-sign (Payda her zaman pozitif mi olur?)
 Hayır, bu bir hata da değildir. @ex:surd-conjugate (d) örneğinde yeni payda $1 - 2 = -1$ olur. Negatif payda sorun değildir; işaretini öne alırız. Kaçınılacak hata, işareti yalnızca paydada değiştirmektir: pay da aynı eşlenikle çarpılmalıdır.

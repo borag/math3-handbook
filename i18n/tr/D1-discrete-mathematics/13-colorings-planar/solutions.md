@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:col-colorings
-1. $\chi(C_6) = 2$. Döngü boyunca $1, 2, 1, 2, 1, 2$ renkleri bir 2-boyama verir ve döngünün bir ayrıtı vardır, bu yüzden bir renk yetmez.
+1. $\chi(C_6) = 2$. Döngü boyunca $1, 2, 1, 2, 1, 2$ renkleri bir 2-boyama verir ve döngünün bir ayrıtı vardır, bu yüzden tek bir renk yetmez.
 2. $\omega(K_{3,4}) = 2$, çünkü çizgenin ayrıtları var ama üçgeni yok. $\alpha(K_{3,4}) = 4$: bir parçanın her köşesi öbür parçanın her köşesine bağlıdır, bu yüzden bir bağımsız küme tek bir parçanın içinde kalır ve büyük parçanın 4 köşesi vardır.
 3. $\chi(G) \ge 10/3$ verir, yani $\chi(G) \ge 4$.
 :::

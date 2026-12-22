@@ -52,12 +52,12 @@ Yani “sonraki terimi bulun” bilmecesinin hiçbir zaman tek bir doğru cevab�
 
 ## Bir dairenin bölgeleri
 
-İşte geometriden gelen, kesin görünen ama yanlış çıkan bir örüntü. Bir çember üzerine $n$ nokta koyun ve her nokta çiftini bir doğru parçasıyla, yani bir kirişle birleştirin. Noktaları, çemberin içinde hiçbir üç kiriş bir noktadan geçmeyecek biçimde yerleştirin. Sonra kirişlerin daireyi böldüğü bölgeleri sayın.
+İşte geometriden gelen, kesin görünen ama yanlış çıkan bir örüntü. Bir çember üzerine $n$ nokta koyun ve her nokta çiftini bir doğru parçasıyla, yani bir kirişle birleştirin. Noktaları, çemberin içinde hiçbir üç kiriş aynı noktadan geçmeyecek biçimde yerleştirin. Sonra kirişlerin daireyi böldüğü bölgeleri sayın.
 
 Bir nokta 1 bölge, iki nokta 2 bölge verir. 3, 4 ve 5 nokta için @fig:npt-circles 4, 8 ve 16 bölge gösteriyor. $1, 2, 4, 8, 16$ sayıları 2'nin kuvvetleridir ve çoğu okuyucu altı nokta için 32 tahmin eder. Ama altı nokta 31 bölge verir. “Sayı iki katına çıkar” kuralı yanlıştır ve altı noktalı çember bu kurala bir [[counterexample]]tir.
 
 ::: figure fig:npt-circles {fig=s20-npt-circles width=1}
-Bir çember üzerindeki noktalar ve aralarındaki bütün kirişler. Hiçbir üç kiriş bir noktada kesişmez. 3, 4, 5 ve 6 nokta için 4, 8, 16 ve 31 bölge vardır.
+Bir çember üzerindeki noktalar ve aralarındaki bütün kirişler. Hiçbir üç kiriş aynı noktada kesişmez. 3, 4, 5 ve 6 nokta için 4, 8, 16 ve 31 bölge vardır.
 :::
 
 Gerçek sayının bir formülü vardır. Her kiriş ve iki kirişin her kesişimi bir bölge ekler ve bu şunu verir:

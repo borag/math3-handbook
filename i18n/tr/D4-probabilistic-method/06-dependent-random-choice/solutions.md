@@ -73,7 +73,7 @@ $A$'yı birebir bir dönüşümle $U$'nun içine gönderin ve $b_1, \dots, b_b$'
 
 $S$ boş değilse $S$'nin hiçbir köşesi $N(S)$'de değildir, çünkü hiçbir köşe kendisiyle komşu değildir. $S$'nin köşeleri kullanılmıştır, bu yüzden kullanılmış köşelerden en çok $a + j - 1 - \lvert S \rvert \le a + j - 2$ tanesi $N(S)$'dedir. $j \le b$ olduğundan bu, $a + b - 1$'den küçüktür ve $N(S)$'nin kullanılmamış bir köşesi vardır. $S$ boşsa $N(S) = V(G)$'dir. $R$ kümesi ve ortak komşuları ayrıktır, dolayısıyla $G$'nin en az $r + a + b - 1 \ge a + b > a + j - 1$ köşesi vardır. Yine kullanılmamış bir köşe vardır. İspatın geri kalanı değişmez.
 
-Örnek için $a = b = r = 1$ ile $H = K_2$ olsun; o zaman $a + b - 2 = 0$ olur. $G$'nin bir köşesi olsun ve ayrıtı olmasın; $U = V(G)$ olsun. O zaman $\lvert U \rvert \ge \max(a, r)$ olur ve $U$'nun her köşesinin en az 0 ortak komşusu vardır. Ama $G$'nin ayrıtı yoktur, dolayısıyla $K_2$'yi içermez.
+Örnek için $a = b = r = 1$ ile $H = K_2$ olsun; o zaman $a + b - 2 = 0$ olur. $G$'nin tek bir köşesi olsun ve ayrıtı olmasın; $U = V(G)$ olsun. O zaman $\lvert U \rvert \ge \max(a, r)$ olur ve $U$'nun her köşesinin en az 0 ortak komşusu vardır. Ama $G$'nin ayrıtı yoktur, dolayısıyla $K_2$'yi içermez.
 :::
 
 ::: solution exr:drch-kst-compare

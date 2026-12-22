@@ -128,7 +128,7 @@ Burada $m^2 - m = m(m - 1) = \frac{k^2}{(k^2 - 1)^2} > 0$. Yani küme, merkezi $
 :::
 
 ::: hint exr:plane-unit-circle
-(a) için $|z|^2 = z\overline{z}$ kullanın. (b) için, $\overline{w} = -w$ olan bir $w$ sayısının gerçek kısmı $\frac{w + \overline{w}}{2} = 0$'dır. (c) için, $1$'den $z$'ye ve $-1$'den $z$'ye giden oklar $z - 1$ ve $z + 1$ sayılarının vektörleridir.
+\(a) için $|z|^2 = z\overline{z}$ kullanın. (b) için, $\overline{w} = -w$ olan bir $w$ sayısının gerçek kısmı $\frac{w + \overline{w}}{2} = 0$'dır. (c) için, $1$'den $z$'ye ve $-1$'den $z$'ye giden oklar $z - 1$ ve $z + 1$ sayılarının vektörleridir.
 :::
 
 ::: solution exr:plane-unit-circle
@@ -142,7 +142,7 @@ Bu yüzden $\operatorname{Re} w = \frac{w + \overline{w}}{2} = 0$. Ayrıca $z \n
 :::
 
 ::: hint exr:plane-square-turn
-(a) için, birinci köşeden ikinci köşeye giden oku @ex:plane-square örneğindeki gibi her iki yönde $90^\circ$ döndürün. (b) için dörtgenin her kenarını bir sonraki kenarla karşılaştırın.
+\(a) için, birinci köşeden ikinci köşeye giden oku @ex:plane-square örneğindeki gibi her iki yönde $90^\circ$ döndürün. (b) için dörtgenin her kenarını bir sonraki kenarla karşılaştırın.
 :::
 
 ::: solution exr:plane-square-turn

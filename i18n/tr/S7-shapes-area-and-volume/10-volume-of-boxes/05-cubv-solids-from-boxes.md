@@ -15,9 +15,9 @@ Bölüm 6'da bir [[composite-shape|bileşik şekil]]in alanını, onu dikdörtge
 ::: example ex:cubv-two-cuts (Bir cisim, iki kesim)
 @fig:cubv-composite içindeki cisim 5 cm uzunluğunda ve 3 cm genişliğindedir. Sol parçası 4 cm yüksekliğinde, sağ parçası 2 cm yüksekliğindedir.
 
-(a) kesimi enine gider ve 2 cm yükseklikte yapılır. Alttaki kutu $5 \times 3 \times 2 = 30\ \text{cm}^3$ eder. Üstteki kutu $2 \times 3 \times 2 = 12\ \text{cm}^3$ eder. Toplam $30 + 12 = 42\ \text{cm}^3$ olur.
+\(a) kesimi enine gider ve 2 cm yükseklikte yapılır. Alttaki kutu $5 \times 3 \times 2 = 30\ \text{cm}^3$ eder. Üstteki kutu $2 \times 3 \times 2 = 12\ \text{cm}^3$ eder. Toplam $30 + 12 = 42\ \text{cm}^3$ olur.
 
-(b) kesimi dikine gider. Soldaki kutu $2 \times 3 \times 4 = 24\ \text{cm}^3$ eder. Sağdaki kutu $3 \times 3 \times 2 = 18\ \text{cm}^3$ eder. Toplam $24 + 18 = 42\ \text{cm}^3$ olur.
+\(b) kesimi dikine gider. Soldaki kutu $2 \times 3 \times 4 = 24\ \text{cm}^3$ eder. Sağdaki kutu $3 \times 3 \times 2 = 18\ \text{cm}^3$ eder. Toplam $24 + 18 = 42\ \text{cm}^3$ olur.
 
 İki kesim de aynı hacmi verir, çünkü küpler aynıdır. İki kutu üst üste binmemelidir, yoksa bazı küpler iki kez sayılır.
 :::

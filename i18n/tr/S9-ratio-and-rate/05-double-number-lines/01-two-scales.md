@@ -20,7 +20,7 @@ Son cümle, resmi işleten kuraldır. Bisikletlinin üstteki doğrusunda 4 saat,
 (a) Her 2 saatte 10 km için bir çift sayı doğrusu. Üstteki doğrudaki her 2 saatlik adım, alttaki doğrudaki 10 km'lik bir adımın üstündedir ve 4 saat, 20 km'nin üstündedir. (b) Aynı sayılar kötü çizilmiş. Kilometrelerin 0'ı saatlerin 0'ının altında değildir ve adımlar eşit değildir, bu yüzden resim bir oran göstermez.
 :::
 
-(b) resminde 10 sayısı 2'nin biraz sağında, 20 sayısı ise 4'ün solunda duruyor. Resimde hiçbir şey 4 saatin 20 km ile eşleştiğini söylemiyor. 4 saatten dik aşağı okuyan biri 20 ile 30 arasında bir sayı bulur ve bu yanlıştır. Çift sayı doğrusu özenle çizilmelidir, yoksa yanlış cevaplar verir.
+\(b) resminde 10 sayısı 2'nin biraz sağında, 20 sayısı ise 4'ün solunda duruyor. Resimde hiçbir şey 4 saatin 20 km ile eşleştiğini söylemiyor. 4 saatten dik aşağı okuyan biri 20 ile 30 arasında bir sayı bulur ve bu yanlıştır. Çift sayı doğrusu özenle çizilmelidir, yoksa yanlış cevaplar verir.
 
 ## Nasıl çizilir
 

@@ -50,7 +50,7 @@ $(1, 2)$, $(2, 3)$, $(3, 4)$ ve $(4, 1)$ hücrelerindeki birler farklı satırla
 Teorem şunu söyler: hiçbir ikisi aynı sırada olmayan birlerin en büyük sayısı, bütün birleri içeren sıraların en küçük sayısına eşittir. Bu, en büyük bir paketlemenin en küçük bir örtüye eşit olduğu birçok teoremin ilkidir. Bir başkası, sonraki bir ciltte yer alan, ağlarda akışlar ve kesimler hakkındaki teoremdir.
 
 ::: pitfall pit:match-konig-bipartite (Kőnig iki parçalı bir çizge ister)
-$K_3$ üçgeninde bir eşlemenin bir ayrıtı vardır ama bir köşe örtüsü için iki köşe gerekir. Üçgenin $X$ ve $Y$ tarafları olmadığı için yukarıdaki ispat bozulur. İki parçalı olmayan çizgeler için @sec:tutte-theorem farklı bir koşul verir.
+$K_3$ üçgeninde bir eşlemenin yalnız bir ayrıtı vardır ama bir köşe örtüsü için iki köşe gerekir. Üçgenin $X$ ve $Y$ tarafları olmadığı için yukarıdaki ispat bozulur. İki parçalı olmayan çizgeler için @sec:tutte-theorem farklı bir koşul verir.
 :::
 
 ::: check chk:match-konig

@@ -32,9 +32,9 @@ Eşit parçalar aynı büyüklükte olmalıdır. Aynı biçimde de olmaları ger
 Aynı büyüklükte dört kare, her birinin yarısı boyalı. (a) Sol yarı. (b) Üst yarı. (c) Köşeden köşeye bir kesimin altındaki üçgen. (d) Satranç tahtasındaki gibi 16 küçük karenin 8'i.
 :::
 
-- (a) ve (b) resimlerinde yarımlar dikdörtgendir. Her dikdörtgen karenin yarısıdır.
-- (c) resminde yarım bir üçgendir. Bu tür iki üçgen kareyi kaplar.
-- (d) resmindeki karede 16 eşit küçük kare var ve 8'i boyalı. Boyalı kısım 16 küçük karenin 8'idir. Bu, öbür 8 küçük karenin miktarıyla aynıdır, bu yüzden yarımdır.
+- \(a) ve (b) resimlerinde yarımlar dikdörtgendir. Her dikdörtgen karenin yarısıdır.
+- \(c) resminde yarım bir üçgendir. Bu tür iki üçgen kareyi kaplar.
+- \(d) resmindeki karede 16 eşit küçük kare var ve 8'i boyalı. Boyalı kısım 16 küçük karenin 8'idir. Bu, öbür 8 küçük karenin miktarıyla aynıdır, bu yüzden yarımdır.
 
 Yani dört boyalı kısmın biçimi farklıdır ama her biri aynı karenin yarısıdır. Hepsinin büyüklüğü aynıdır. Yarım, ne kadar olduğuyla ilgilidir, biçimle ilgili değildir.
 

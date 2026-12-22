@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:sets-elements
 1. $\{-2, -1, 0, 1, 2\}$ ve $\{0, 1, 4\}$: beş sayının kareleri $4, 1, 0, 1, 4$'tür ve bir küme bunların her birini bir kez yazar.
-2. İki, bir ve iki. $\{\{1, 2\}\}$ kümesinin bir elemanı vardır: $\{1, 2\}$ kümesi. $\{\varnothing, \{\varnothing\}\}$ kümesinin iki farklı elemanı vardır: $\varnothing$ ve $\{\varnothing\}$.
+2. İki, bir ve iki. $\{\{1, 2\}\}$ kümesinin tek bir elemanı vardır: $\{1, 2\}$ kümesi. $\{\varnothing, \{\varnothing\}\}$ kümesinin iki farklı elemanı vardır: $\varnothing$ ve $\{\varnothing\}$.
 3. Hayır: elemanlar $\{1\}$ ve $2$'dir ve 1 sayısı bunlardan hiçbiri değildir. Evet: $\{1\}$ bir elemandır.
 :::
 

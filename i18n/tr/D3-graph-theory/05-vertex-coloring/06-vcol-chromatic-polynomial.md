@@ -38,7 +38,7 @@ $e = uv$ olsun. $G - e$ çizgesinin uygun boyamaları iki gruba ayrılır. Birin
 Sağdaki çizgelerin ayrıtı daha azdır. Ayrıtı olmayan bir çizgenin $k^n$ boyaması vardır, bu yüzden ayrıtlar üzerinden tümevarım, $P(G, k)$'nin $k$'de bir polinom olduğunu gösterir. @fig:vcol-deletion-contraction içinde özyineleme $C_4$'e uygulanıyor.
 
 ::: figure fig:vcol-deletion-contraction {fig=d3-vcol-deletion-contraction width=0.9}
-(a) $e = uv$ ayrıtlı $C_4$ döngü çizgesi için silme ve daraltma. (b) $C_4 - e$ çizgesi, $k (k - 1)^3$ uygun boyaması olan bir yoldur. (c) $C_4 / e$ çizgesi, $k (k - 1) (k - 2)$ uygun boyaması olan bir üçgendir.
+\(a) $e = uv$ ayrıtlı $C_4$ döngü çizgesi için silme ve daraltma. (b) $C_4 - e$ çizgesi, $k (k - 1)^3$ uygun boyaması olan bir yoldur. (c) $C_4 / e$ çizgesi, $k (k - 1) (k - 2)$ uygun boyaması olan bir üçgendir.
 :::
 
 ::: example ex:vcol-four-cycle (4-döngü)

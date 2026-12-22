@@ -27,14 +27,14 @@ $0 < c < 1$, $p = c/n$ ve $\alpha = c - 1 - \ln c$ olsun. O zaman $\alpha > 0$'d
 
 İspat önce iki döngülü bileşenleri dışlar, sonra en çok bir döngülü hiçbir bileşenin büyük olmadığını gösterir. 1'e yakın $c$ için ikinci adım, kümenin içindeki ikililerin ayrıt olmamasını gerektirir; birinci adım bunu olanaklı kılar.
 
-Bir teta çizgesi, iç köşeleri ayrık üç yolla birleştirilen iki köşedir. Sekiz biçimli bir çizge, bir ortak köşesi olan iki döngüdür. Bir halter çizgesi, ayrık iki döngü ve onları birleştiren bir yoldur.
+Bir teta çizgesi, iç köşeleri ayrık üç yolla birleştirilen iki köşedir. Sekiz biçimli bir çizge, yalnız bir ortak köşesi olan iki döngüdür. Bir halter çizgesi, ayrık iki döngü ve onları birleştiren bir yoldur.
 
-::: lemma lem:gnp-two-cycles (Bir bileşende iki döngü) {lean="none: a structural lemma on connected graphs with long case analysis"}
+::: lemma lem:gnp-two-cycles (Aynı bileşende iki döngü) {lean="none: a structural lemma on connected graphs with long case analysis"}
 $F$, $e_F \ge v_F + 1$ olan bağlantılı bir çizge olsun. O zaman $F$ bir teta çizgesi, sekiz biçimli bir çizge ya da bir halter çizgesi içerir. Bunların $k$ köşeli olan her birinin $k + 1$ ayrıtı vardır ve köşeleri, $v_1 v_2, \dots, v_{k - 1} v_k$ ayrıt olacak ve öteki iki ayrıt bazı $a, b$ için $v_1 v_a$ ve $v_k v_b$ olacak biçimde $v_1, \dots, v_k$ olarak listelenebilir.
 :::
 
 ::: proof
-$F$'nin bir $T$ kapsayan ağacı, $F$'nin $f_1, f_2$ ayrıtlarını içermez. $C_i$, $T + f_i$'nin döngüsü olsun; $f_2$, $C_2$ üzerindedir ama $C_1$ üzerinde değildir. $C_1$ ile $C_2$ ayrıksa aralarındaki en kısa bir yol bir halter çizgesi verir. Bir ortak köşeleri varsa sekiz biçimli bir çizge oluştururlar. Öteki durumda $C_2$'yi $f_2$'den her iki yönde, $C_1$ ile karşılaşana kadar izleyin; bu yol ve $C_1$ bir teta çizgesi oluşturur.
+$F$'nin bir $T$ kapsayan ağacı, $F$'nin $f_1, f_2$ ayrıtlarını içermez. $C_i$, $T + f_i$'nin döngüsü olsun; $f_2$, $C_2$ üzerindedir ama $C_1$ üzerinde değildir. $C_1$ ile $C_2$ ayrıksa aralarındaki en kısa bir yol bir halter çizgesi verir. Yalnız bir ortak köşeleri varsa sekiz biçimli bir çizge oluştururlar. Öteki durumda $C_2$'yi $f_2$'den her iki yönde, $C_1$ ile karşılaşana kadar izleyin; bu yol ve $C_1$ bir teta çizgesi oluşturur.
 
 Uzunlukları $a$ ve $b$ olan döngülerden oluşan sekiz biçimli bir çizgenin $a + b - 1$ köşesi ve $a + b$ ayrıtı vardır. Bir halter ya da teta çizgesi, sırasıyla iki döngüye ya da bir döngüye, $l$ ayrıtlı ve $l - 1$ yeni köşeli bir yol ekler. Demek ki her biçimin ayrıt sayısı köşe sayısından bir fazladır. Ortak köşesi $x$ olan sekiz biçimli bir çizgede liste için birinci döngüde $x$'in yanından başlayın, döngüyü $x$'e kadar dolaşın, sonra ikinci döngüyü dolaşın. Kalan ayrıtlar $v_1 x$ ve $v_k x$'tir. Bir halter çizgesi için birinci döngüde yolun $x$ ucunun yanından başlayın, $x$'e kadar dolaşın, yol boyunca gidin ve ikinci döngüyü dolaşın. Bir teta çizgesinin uçları $x, y$, yolları $P_1, P_2, P_3$ olsun; burada yalnızca $P_3$ tek bir ayrıttan oluşabilir. $P_3$'ün içini $y$'den başlayarak, sonra $x$'i, $P_1$'in içini, $y$'yi ve $P_2$'nin içini listeleyin. Kalan ayrıtlar $v_1 y$ ve $v_k x$'tir.
 :::

@@ -65,7 +65,7 @@ Bir maksimal ağacın $V - 1$ ayrıtı vardır, dolayısıyla $E - V + 1$ ayrıt
 @fig:svk-maximal-tree içindeki çizgenin $7 - 5 + 1 = 3$ serbest üreteci vardır. $4$ köşeli tam çizgede $E = 6$ ve $V = 4$'tür, dolayısıyla grubu $F_3$'tür. Teta çizgesinde $E = 3$ ve $V = 2$'dir ve grubu, @ex:svk-figure-eight ile uyumlu olarak $F_2$'dir.
 
 ::: definition def:svk-bouquet (Çember buketi)
-Bir $J$ kümesiyle indekslenmiş $\bigvee_{j \in J} S^1$ kama toplamına **çember buketi** (bouquet of circles) denir. Çizge olarak bir köşesi ve her $j \in J$ için, iki ucu da bu köşede olan bir ayrıtı vardır.
+Bir $J$ kümesiyle indekslenmiş $\bigvee_{j \in J} S^1$ kama toplamına **çember buketi** (bouquet of circles) denir. Çizge olarak tek bir köşesi ve her $j \in J$ için, iki ucu da bu köşede olan bir ayrıtı vardır.
 :::
 
 Buketin grubu, tek köşeli ağaçla @thm:svk-graph-free ya da @prop:svk-wedge gereğince $F(J)$'dir. @prop:htpy-graph-wedge ispatı, @lem:htpy-graph-hep aynı anda bütün ayrıtlar üzerinde ve @exr:svk-tree-contractible ile kullanılarak, sonsuz bağlantılı bir $X$ çizgesi için de geçerlidir: $X$'in homotopi tipi, $T$'nin dışındaki ayrıtlar üzerindeki $X / T$ buketininkidir.

@@ -149,7 +149,7 @@ Köşegen, alttaki bir $P$ köşesinden, alttaki karşı $Q$ köşesinin üstün
 :::
 
 ::: hint exr:rtt-half-tangent
-(b) için (a)'dan $CD$'yi bulun ve $CD + DB = a$ eşitliğini kullanın. Sonra $A$'daki açısı $\frac{A}{2}$ olan $ACD$ dik üçgenini kullanın.
+\(b) için (a)'dan $CD$'yi bulun ve $CD + DB = a$ eşitliğini kullanın. Sonra $A$'daki açısı $\frac{A}{2}$ olan $ACD$ dik üçgenini kullanın.
 :::
 
 ::: solution exr:rtt-half-tangent

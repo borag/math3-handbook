@@ -62,7 +62,7 @@ $$ S_5 = \frac{1 - (-3)^5}{1 - (-3)} = \frac{1 + 243}{4} = 61. $$
 $$ S_n = \frac{1 - \left(-\frac12\right)^n}{1 + \frac12} = \frac23\left(1 - \left(-\frac12\right)^n\right). $$
 :::
 
-(b) için toplamlar $1, 0.5, 0.75, 0.625, 0.6875, \dots$ olur. $\frac23$'nin bir sağına, bir soluna sıçrarlar ve her sıçrama bir önceki sıçramanın yarısıdır. Böylece $\frac23$'ye iki yandan yaklaşırlar.
+\(b) için toplamlar $1, 0.5, 0.75, 0.625, 0.6875, \dots$ olur. $\frac23$'nin bir sağına, bir soluna sıçrarlar ve her sıçrama bir önceki sıçramanın yarısıdır. Böylece $\frac23$'ye iki yandan yaklaşırlar.
 
 ## Bir dizinin bir parçası
 

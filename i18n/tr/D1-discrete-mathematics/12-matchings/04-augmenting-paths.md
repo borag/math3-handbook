@@ -34,7 +34,7 @@ $P$ bir $M$ eşlemesi için bir artırıcı yol ise, $M \mathbin{\triangle} E(P)
 :::
 
 ::: proof
-Değişim, $P$ üzerindeki $k$ tane $M$ ayrıtını çıkarır ve $P$ yolunun öbür $k + 1$ ayrıtını ekler, böylece büyüklük bir artar. $P$ yolunun bir iç köşesi, $P$ yolunun $M$ içindeki bir ayrıtıyla örtülüyordu; değişimden sonra $P$ yolunun o köşedeki öbür ayrıtıyla örtülür. $P$ yolunun iki ucu serbestti; değişimden sonra her biri $P$ yolunun bir ayrıtıyla örtülür. $P$ dışındaki bir köşe, varsa $M$ ayrıtını korur ve bu ayrıt $P$ yoluna değmez. Bu yüzden hiçbir köşe yeni kümenin iki ayrıtının ucu olmaz.
+Değişim, $P$ üzerindeki $k$ tane $M$ ayrıtını çıkarır ve $P$ yolunun öbür $k + 1$ ayrıtını ekler, böylece büyüklük bir artar. $P$ yolunun bir iç köşesi, $P$ yolunun $M$ içindeki bir ayrıtıyla örtülüyordu; değişimden sonra $P$ yolunun o köşedeki öbür ayrıtıyla örtülür. $P$ yolunun iki ucu serbestti; değişimden sonra her biri $P$ yolunun tek bir ayrıtıyla örtülür. $P$ dışındaki bir köşe, varsa $M$ ayrıtını korur ve bu ayrıt $P$ yoluna değmez. Bu yüzden hiçbir köşe yeni kümenin iki ayrıtının ucu olmaz.
 :::
 
 ::: lean prop:match-switch

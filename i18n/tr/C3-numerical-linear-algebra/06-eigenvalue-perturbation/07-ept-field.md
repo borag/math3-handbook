@@ -96,7 +96,7 @@ Alt sınır için $M = \sup_k \lVert A^k \rVert < \infty$ olsun. $\lvert z \rver
 (a) Satırları $(0.9, 5)$ ve $(0, 0.8)$ olan $A$ için $\lVert A^k \rVert$. Değer $k = 6$'da $13.48$'e yükselir, sonra azalır. Kesikli eğri $0.9^{k}$'dır, yani spektral yarıçapın hızıdır. Kesikli doğru $K(A) = 8.61$'dir. (b) Spektral apsisi $-0.1$ olan $B = A - I$ için $\lVert e^{tB} \rVert$. Eğri $\omega(B) = 2.35$ eğimiyle başlar (siyah doğru parçası) ve $t = 6.9$ civarında $12.5$ ile tepe yapar.
 :::
 
-(a) panelinde @thm:ept-kreiss sınırları $8.61 \le 13.48 \le 46.8$ olarak okunur. Özdeğerler 13 katlık bir büyümeyi düşündürmez. Değerler alanı $\lVert e^{tB} \rVert$ değerinin başlangıcını öngörür, sözde spektrumlar ise büyüklüğünü sınırlar.
+\(a) panelinde @thm:ept-kreiss sınırları $8.61 \le 13.48 \le 46.8$ olarak okunur. Özdeğerler 13 katlık bir büyümeyi düşündürmez. Değerler alanı $\lVert e^{tB} \rVert$ değerinin başlangıcını öngörür, sözde spektrumlar ise büyüklüğünü sınırlar.
 
 ::: check chk:ept-field
 1. $A = \operatorname{diag}(1, i)$ için $W(A)$ ve $\omega(A)$ değerlerini bulun.

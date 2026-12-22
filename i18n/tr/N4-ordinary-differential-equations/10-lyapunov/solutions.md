@@ -149,7 +149,7 @@ theorem lyap_antitone (x y : ℝ → ℝ)
 1. $u' = -x_1' / x_1^2 = (x_1 - x_1^2 x_2) / x_1^2 = u - x_2$ ve $x_2 = \xi_2 e^{-t}$. $C e^t + \frac12 \xi_2 e^{-t}$ fonksiyonu bu doğrusal denklemi çözer ve $u(0) = 1/\xi_1$ koşulu $C$'yi belirler.
 2. $\xi_1 \xi_2 < 2$ olsun. O zaman $C = (2 - \xi_1 \xi_2) / (2 \xi_1) \ne 0$. $u$'nun bir sıfırı için $e^{2t} = -\xi_2 / (2C) = \xi_1 \xi_2 / (\xi_1 \xi_2 - 2)$ gerekir. $0 \le \xi_1 \xi_2 < 2$ için sağ taraf pozitif değildir; $\xi_1 \xi_2 < 0$ için $(0, 1)$ içindedir ve bu $t < 0$ verir. Demek ki $u$'nun $t \ge 0$ için sıfırı yoktur ve $|u| \ge |C| e^t - \frac12 |\xi_2| \to \infty$. Dolayısıyla $x_1 = 1/u \to 0$. $\xi_1 = 0$ için her $t$ için $x_1 = 0$.
 3. Şimdi $C$ ve $\xi_1$ ters işaretlidir ve $\frac12 \xi_2$, $\xi_1$ ile aynı işaretlidir. Bu yüzden $u$'nun $e^{2t} = -\xi_2 / (2C) = \xi_1 \xi_2 / (\xi_1 \xi_2 - 2)$ olan yerde bir sıfırı vardır ve $x_1 = 1/u$ orada $\pm\infty$'a ıraksar.
-4. $C = 0$, yani $x_1 = \xi_1 e^t$ ve $x_2 = \xi_2 e^{-t}$; her $t$ için $x_1 x_2 = 2$. Hiperbolün her kolu bir yörüngedir ve onun üzerinde $x_1 \to \pm\infty$.
+4. $C = 0$, yani $x_1 = \xi_1 e^t$ ve $x_2 = \xi_2 e^{-t}$; her $t$ için $x_1 x_2 = 2$. Hiperbolün her kolu tek bir yörüngedir ve onun üzerinde $x_1 \to \pm\infty$.
 5. Madde 2 ile 4 arası $\mathcal{A}(\mathbf{0}) = \{ x_1 x_2 < 2 \}$ verir. $\Omega_{c^*}$ üzerinde $x_1^2 + x_2^2 \le c^*$, bu yüzden $|x_1 x_2| \le \frac12 c^* = 8/(3\sqrt3) \approx 1.54 < 2$.
 :::
 

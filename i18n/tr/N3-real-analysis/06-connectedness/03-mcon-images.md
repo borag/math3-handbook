@@ -72,7 +72,7 @@ $g \colon B \to \{ 0, 1 \}$ sürekli bir dönüşüm olsun. $A$ boşsa $B$ de bo
 
 Bağlantılı bir kümeye yığılma noktaları eklemek onu bağlantılı tutar. $(0, 1)$ aralığı bu yolla $(0, 1]$, $[0, 1)$ ve $[0, 1]$ aralıklarını verir. Daha az uysal bir durum, $0 < x \le 1$ için $\sin(1/x)$ fonksiyonunun $G$ grafiğidir. @ex:mcon-images gereğince bu bir bağlantılı kümedir ve kapanışı da öyledir. @sec:mcon-paths kısmında, bu kapanışta hiçbir sürekli eğrinin birleştirmediği iki nokta bulunduğu gösterilir.
 
-Bağlantılı bir kümenin içi parçalara ayrılabilir. Düzlemde bir noktada birbirine değen iki kapalı disk, bağlantılı bir birleşim oluşturur. Ama birleşimin içi, ortak noktası olmayan iki açık diskten oluşur (@exr:mcon-closure-interior).
+Bağlantılı bir kümenin içi parçalara ayrılabilir. Düzlemde tek bir noktada birbirine değen iki kapalı disk, bağlantılı bir birleşim oluşturur. Ama birleşimin içi, ortak noktası olmayan iki açık diskten oluşur (@exr:mcon-closure-interior).
 
 ::: check chk:mcon-images
 1. $\{ (x, y) \in \mathbb{R}^2 : y = x^2 \} \cup \{ (x, 0) : x \in \mathbb{R} \}$ kümesinin bir ayrışımı olmadığını gösterin.

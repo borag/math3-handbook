@@ -21,7 +21,7 @@ bölümü bütün bu ikililer için aynıdır. Bu, $\ell$ doğrusunun eğimidir.
 :::
 
 ::: proof
-(a) şıkkı @lem:cop-vertical lemmasıdır.
+\(a) şıkkı @lem:cop-vertical lemmasıdır.
 
 (b) Önce $\ell$ doğrusunun her düşey $v$ doğrusunu tek bir noktada kestiğini gösterelim. $\ell \ne v$ olduğu için $\ell$, $v$ doğrusunu en fazla bir kez keser (@thm:prf-lines-meet-once). $\ell$ ile $v$'nin paralel olduğunu varsayalım. $x$ ekseni $v$ doğrusuna diktir, bu yüzden @cor:pll-perp-to-parallel gereği $\ell$ doğrusunu keser ve ona diktir. O zaman $\ell$ düşeydir, bu ise yanlıştır. Demek ki $\ell$, $v$ doğrusunu keser. Böylece her $x$ sayısı için $\ell$ doğrusunun $x$ koordinatı bu sayı olan tek bir noktası vardır ve $\ell$ üzerindeki iki farklı noktanın $x$ koordinatları farklıdır.
 

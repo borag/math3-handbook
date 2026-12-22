@@ -40,7 +40,7 @@ $A = \{ 1 < |z| < 2 \}$ olsun. @thm:rmt-simply-connected teoremini kullanmadan, 
 :::
 
 ::: exercise exr:rmt-conformal-radius {level=2}
-(a) $\{ 0 < \operatorname{Im} z < \pi \}$ şeridinin $\frac{i\pi}{2}$ noktasındaki ve (b) $\{ \operatorname{Re} z > 0, \operatorname{Im} z > 0 \}$ çeyrek düzleminin $1 + i$ noktasındaki Riemann dönüşümünü ve konform yarıçapını bulun. @eq:rmt-conformal-radius içindeki sınırları kontrol edin.
+\(a) $\{ 0 < \operatorname{Im} z < \pi \}$ şeridinin $\frac{i\pi}{2}$ noktasındaki ve (b) $\{ \operatorname{Re} z > 0, \operatorname{Im} z > 0 \}$ çeyrek düzleminin $1 + i$ noktasındaki Riemann dönüşümünü ve konform yarıçapını bulun. @eq:rmt-conformal-radius içindeki sınırları kontrol edin.
 :::
 
 ::: exercise exr:rmt-real-symmetric {level=2}
@@ -67,7 +67,7 @@ $U \ne \mathbb{C}$ basit bağlantılı olsun, $a \in U$ olsun ve $f$, taban nokt
 Bu alıştırma Koebe çeyrek teoremini ispatlar.
 
 1. $g(z) = z + b_0 + \sum_{n \ge 1} b_n z^{-n}$, $\{ |z| > 1 \}$ üzerinde birebir ve holomorf olsun. $|z| = r > 1$ çemberinin görüntüsü, alanı $\frac{1}{2i} \oint \bar g \, dg$ olan bir bölgeyi sınırlar. Bu alanın $\pi \big( r^2 - \sum_n n |b_n|^2 r^{-2n} \big)$ olduğunu gösterin ve $\sum_n n |b_n|^2 \le 1$ sonucunu çıkarın.
-2. $f(z) = z + a_2 z^2 + \dots$, $\mathbb{D}$ üzerinde yalınkat olsun. $h(z) = z \sqrt{f(z^2)/z^2}$ fonksiyonunun yalınkat olduğunu ve $h(-z) = -h(z)$ sağladığını, yani bir tek fonksiyon olduğunu gösterin; $|a_2| \le 2$ bulmak için madde 1'i $g(z) = 1/h(1/z)$ fonksiyonuna uygulayın.
+2. $f(z) = z + a_2 z^2 + \dots$, $\mathbb{D}$ üzerinde yalınkat olsun. $h(z) = z \sqrt{f(z^2)/z^2}$ fonksiyonunun yalınkat olduğunu ve $h(-z) = -h(z)$ sağladığını, yani tek fonksiyon olduğunu gösterin; $|a_2| \le 2$ bulmak için madde 1'i $g(z) = 1/h(1/z)$ fonksiyonuna uygulayın.
 3. $w \notin f(\mathbb{D})$ olsun. Madde 2'yi $\frac{w f}{w - f}$ fonksiyonuna uygulayın ve $|w| \ge \frac14$ sonucunu çıkarın.
 :::
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:eqr-opening içindeki iki sürahiye dönelim. A sürahisinde her 3 bardak suya karşılık 2 bardak şurup var. B sürahisinde her 5 bardak suya karşılık 3 bardak şurup var. Oranlardan hiçbiri ötekinin ölçeklenmiş bir kopyası değildir: $3 \div 2 = 1.5$ ama $3 \times 1.5 = 4.5$ ve bu 5 değildir. Yani karışımlar aynı değildir. Hangisi daha koyu? Bu kısım her karışım için bir sayı verir. Böylece iki karışımı, iki sayıyı karşılaştırır gibi karşılaştırabiliriz.
+@fig:eqr-opening içindeki iki sürahiye dönelim. A sürahisinde her 3 bardak suya karşılık 2 bardak şurup var. B sürahisinde her 5 bardak suya karşılık 3 bardak şurup var. Oranlardan hiçbiri ötekinin ölçeklenmiş bir kopyası değildir: $3 \div 2 = 1.5$ ama $3 \times 1.5 = 4.5$ ve bu 5 değildir. Yani karışımlar aynı değildir. Hangisi daha koyu? Bu kısım her karışım için tek bir sayı verir. Böylece iki karışımı, iki sayıyı karşılaştırır gibi karşılaştırabiliriz.
 
 ## Her oran için bir sayı
 

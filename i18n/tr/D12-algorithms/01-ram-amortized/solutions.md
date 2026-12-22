@@ -114,7 +114,7 @@ Bölmesiz bir itme ya da çekme 1 maliyetlidir ve $\Phi$'yi en çok 4 değiştir
 :::
 
 ::: solution exr:amz-random-search
-Arama, $x$ tutan bir yere ve rastgele sırada $x$ tutan $k$ yerin hepsinden önce gelen, $x$ içermeyen her yere bakar. $x$ içermeyen bir yere ve $x$ tutan $k$ yere bakın. Bu $k + 1$ yerin her biri aralarında ilk gelen olmaya eşit olasılıklıdır, bu yüzden bu yer $1/(k+1)$ olasılıkla ilk gelir. Beklenen değerin doğrusallığı ile ortalama her liste için $1 + (n - k)/(k+1) = (n+1)/(k+1)$ olur. Soldan doğrusal arama, $x$ son $k$ yeri doldurduğunda en kötü durumda $n - k + 1$ yere bakar. $k = 1$ için rastgele aramanın her listede ortalaması $(n+1)/2$'dir, doğrusal aramanın en kötü durumu ise $n$'dir.
+Arama, $x$ tutan tek bir yere ve rastgele sırada $x$ tutan $k$ yerin hepsinden önce gelen, $x$ içermeyen her yere bakar. $x$ içermeyen bir yere ve $x$ tutan $k$ yere bakın. Bu $k + 1$ yerin her biri aralarında ilk gelen olmaya eşit olasılıklıdır, bu yüzden bu yer $1/(k+1)$ olasılıkla ilk gelir. Beklenen değerin doğrusallığı ile ortalama her liste için $1 + (n - k)/(k+1) = (n+1)/(k+1)$ olur. Soldan doğrusal arama, $x$ son $k$ yeri doldurduğunda en kötü durumda $n - k + 1$ yere bakar. $k = 1$ için rastgele aramanın her listede ortalaması $(n+1)/2$'dir, doğrusal aramanın en kötü durumu ise $n$'dir.
 :::
 
 ::: solution exr:amz-records-cycles

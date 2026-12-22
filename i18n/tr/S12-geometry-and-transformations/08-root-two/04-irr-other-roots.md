@@ -33,7 +33,7 @@ Böylece $\sqrt{1}, \sqrt{2}, \ldots, \sqrt{20}$ kökleri arasında yalnızca $\
 
 ## Toplamlar ve çarpımlar
 
-Bir irrasyonel sayıdan başka birçok irrasyonel sayı yapabiliriz.
+Tek bir irrasyonel sayıdan yola çıkarak başka birçok irrasyonel sayı yapabiliriz.
 
 ::: proposition prop:irr-sum (Rasyonel artı irrasyonel)
 $r$ bir rasyonel sayı ve $x$ bir irrasyonel sayı olsun. O zaman $r + x$ irrasyoneldir ve $r \ne 0$ için $r \cdot x$ irrasyoneldir.

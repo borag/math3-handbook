@@ -126,7 +126,7 @@ for len(stack) > 0 {
 $D_k$ çizgesinin birçok Euler devresi vardır, dolayısıyla birçok de Bruijn dizisi vardır. $k = 3$ için $000$ ile başlayan iki dizi vardır: $00010111$ ve $00011101$. N. G. de Bruijn bunları 1946'da saydı [@debruijn1946] ve @exr:cons-de-bruijn-count onun sayısını ister.
 
 ::: check chk:cons-induction
-1. $G_4$'ü yazın ve ilk kelimesiyle son kelimesinin bir yerde farklı olduğunu kontrol edin.
+1. $G_4$'ü yazın ve ilk kelimesiyle son kelimesinin yalnız bir yerde farklı olduğunu kontrol edin.
 2. $110$ kelimesinin $G_3$ içindeki yerini, 0'dan sayarak bulun.
 3. $D_2$'yi çizin. Kaç köşesi ve kaç oku var, hangi oklar ilmektir?
 4. $0011$'in 2. mertebeden bir de Bruijn dizisi olduğunu ve $0101$'in olmadığını kontrol edin.

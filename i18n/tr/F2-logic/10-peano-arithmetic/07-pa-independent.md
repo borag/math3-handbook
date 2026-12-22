@@ -83,7 +83,7 @@ $\mathsf{PA}$'nın sayılabilir bir modeline $\mathbb{N}$ evreni verilebilir. O 
 $\mathfrak{M}$, evreni $\mathbb{N}$ olan ve $\mathsf{PA}$'nın standart olmayan bir modeli olsun. O zaman ne $+^{\mathfrak{M}}$ ne de $\cdot^{\mathfrak{M}}$ hesaplanabilirdir [@kaye1991].
 :::
 
-Yani standart olmayan modellerin var olduğunu ispatlayabiliriz ama onlardan birini bir program olarak yazamayız. İspat, hiçbir programın karar veremediği bir kümeyi standart olmayan bir elemana kodlamak için taşmayı kullanır. F5 hesaplanabilir fonksiyonları tanımlar.
+Yani standart olmayan modellerin var olduğunu ispatlayabiliriz ama onlardan birini bir program olarak yazamayız. İspat, hiçbir programın karar veremediği bir kümeyi standart olmayan tek bir elemana kodlamak için taşmayı kullanır. F5 hesaplanabilir fonksiyonları tanımlar.
 
 Bu sonuçlar $\mathsf{PA}$'yı orta bir konumda bırakır. Pratikte karşılaşılan aritmetik yasalarını ispatlar ve her sınırlı cümleye karar verir. Ama her cümleye karar vermez. Goodstein teoremi ve Paris-Harrington teoremi doğrudur ve $\mathsf{PA}$ içinde ispatlanamaz. Bölüm 11, bunun bu aksiyomlara özgü bir kusur olmadığını gösterir. Doğru aksiyomlardan oluşan ve bir programın listeleyebildiği her küme, doğru bir cümleyi ispatsız bırakır.
 

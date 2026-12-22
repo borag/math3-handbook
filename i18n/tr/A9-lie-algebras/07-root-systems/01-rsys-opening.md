@@ -16,7 +16,7 @@ Bölüm 6'da üç cebirin kökleri bir düzlemdeki vektörlerdi.
 - $\mathfrak{sl}_3$'ün altı kökü vardır; bunlar düzgün bir altıgenin köşeleridir (@ex:rtsp-hexagon). Bu, $A_2$ adlı (b) resmidir.
 - $\mathfrak{so}_5$'in eksenler üzerinde dört kısa kökü ve köşegenler üzerinde dört uzun kökü vardır (@ex:rtsp-so5). Bu, $B_2$ adlı (c) resmidir.
 
-(d) resminin adı $G_2$'dir. On iki vektörü, @exr:rtsp-g2 alıştırmasında dizilerle yapılan bir hesaptan çıktı. Onlar için bir Lie cebiri kurmadık; bunu Bölüm 9 yapar. Onu bir vektör kümesi olarak şimdi inceleyebiliriz.
+\(d) resminin adı $G_2$'dir. On iki vektörü, @exr:rtsp-g2 alıştırmasında dizilerle yapılan bir hesaptan çıktı. Onlar için bir Lie cebiri kurmadık; bunu Bölüm 9 yapar. Onu bir vektör kümesi olarak şimdi inceleyebiliriz.
 
 ## Aynalar
 

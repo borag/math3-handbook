@@ -18,10 +18,10 @@ Kareli kâğıtta, köşeleri karelerin köşelerinde olan bir şeklin kenarlar�
 
 Üçgenle büyük kare arasında üç açık renkli dik üçgen vardır. Kenarları çizgiler boyunca gider, bu yüzden tabanlarını ve yüksekliklerini saymak kolaydır. Alttaki üçgenin tabanı 4, yüksekliği 1'dir, yani $4 \times 1 \div 2 = 2$ kare eder. Sağdaki $1 \times 4 \div 2 = 2$ kare, sol üstteki $3 \times 3 \div 2 = 4.5$ kare eder. Hepsi birlikte 8.5 kare yapar. Böylece üçgen $16 - 8.5 = 7.5$ karedir.
 
-(b) resminde şeklin çevresindeki dikdörtgen 5'e 4'lüktür, yani 20 karedir. Dört köşe üçgeni 2, 1.5, 2 ve 1.5 karedir, birlikte 7 kare eder. Şeklin alanı $20 - 7 = 13$ karedir.
+\(b) resminde şeklin çevresindeki dikdörtgen 5'e 4'lüktür, yani 20 karedir. Dört köşe üçgeni 2, 1.5, 2 ve 1.5 karedir, birlikte 7 kare eder. Şeklin alanı $20 - 7 = 13$ karedir.
 
 ::: example ex:cutm-grid-check (Bir kuralla kontrol edin)
-(b) resminde şeklin her kenarı ya 4 kare yana ve 1 kare yukarı ya da 1 kare yana ve 3 kare yukarı gider. Karşılıklı kenarlar aynı yöne gittiği için bu şekil bir paralelkenardır (Bölüm 1). Ama tabanı ve yüksekliği çizgiler boyunca değildir, bu yüzden taban çarpı yükseklik kuralını kullanmak zordur. Çevresindeki dikdörtgen ise hiç ölçmeden alanı verir.
+\(b) resminde şeklin her kenarı ya 4 kare yana ve 1 kare yukarı ya da 1 kare yana ve 3 kare yukarı gider. Karşılıklı kenarlar aynı yöne gittiği için bu şekil bir paralelkenardır (Bölüm 1). Ama tabanı ve yüksekliği çizgiler boyunca değildir, bu yüzden taban çarpı yükseklik kuralını kullanmak zordur. Çevresindeki dikdörtgen ise hiç ölçmeden alanı verir.
 :::
 
 ## Parçalara kesin

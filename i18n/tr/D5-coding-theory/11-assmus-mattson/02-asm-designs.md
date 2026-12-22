@@ -19,7 +19,7 @@ Bir $t$-$(v, k, 1)$ tasarımına $S(t, k, v)$ **Steiner sistemi** (Steiner syste
 ::: example ex:asm-first (İlk tasarımlar)
 1. @prop:asm-fano gereğince yedi doğru bir $2$-$(7, 3, 1)$ tasarımı, yani bir $S(2, 3, 7)$ Steiner sistemi oluşturur.
 2. $X$'in $k$ elemanlı bütün alt kümeleri, her $t \le k$ için, $\lambda = \binom{v-t}{k-t}$ ile bir $t$-$(v, k, \lambda)$ tasarımı oluşturur.
-3. Doğrular bir 3-tasarımı değildir: 123 kümesi bir doğrudadır, 124 kümesi ise hiçbir doğruda değildir.
+3. Doğrular bir 3-tasarımı değildir: 123 kümesi tek bir doğrudadır, 124 kümesi ise hiçbir doğruda değildir.
 :::
 
 ## Daha küçük kümeler

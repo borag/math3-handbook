@@ -34,7 +34,7 @@ Her $R$ çokgensel bölgesine, bölgenin alanı olan bir $\operatorname{area}(R)
 (d) Kenarları $a$ ve $b$ olan bir dikdörtgenin bölgesinin alanı $ab$'dir.
 :::
 
-(d) özelliği $a = b = 1$ için birim karenin alanının 1 olduğunu söyler. Aksiyom 2'deki cetvel santimetreyle ölçüyorsa birim kare bir santimetrekaredir ve alanlar cm² olarak çıkar. (c) özelliği hemen istenen sayıda parçaya genişler: parçaları birer birer ayırın. (b) özelliği yalnızca üçgenlerden söz eder. Eş iki çokgenin alanları da eşittir, çünkü aynı üçgenlere kesim ikisi için de işe yarar ve karşılıklı üçgenler eştir.
+\(d) özelliği $a = b = 1$ için birim karenin alanının 1 olduğunu söyler. Aksiyom 2'deki cetvel santimetreyle ölçüyorsa birim kare bir santimetrekaredir ve alanlar cm² olarak çıkar. (c) özelliği hemen istenen sayıda parçaya genişler: parçaları birer birer ayırın. (b) özelliği yalnızca üçgenlerden söz eder. Eş iki çokgenin alanları da eşittir, çünkü aynı üçgenlere kesim ikisi için de işe yarar ve karşılıklı üçgenler eştir.
 
 Aksiyomu dikkatle okuyun. Bir bölgenin alanının nasıl bulunacağını söylemez. Her bölgenin bir alanı, yani tek bir sayısı olduğunu ve dört kuralın geçerli olduğunu söyler. Bu yüzden @fig:ara-regions içindeki (a) ve (b) aynı toplamı vermelidir. Bu bir tehlike midir? Bir bölgenin iki kesimi iki farklı toplam verebilir mi, öyle ki böyle bir sayı hiç olmasın? @sec:ara-polygons içindeki @rem:ara-safe bu soruya döner.
 
@@ -47,7 +47,7 @@ Bir $S$ çokgensel bölgesi, çakışmayan $R$ ve $T$ çokgensel bölgelerinden 
 :::
 
 ::: proof
-(c) ile $\operatorname{area}(S) = \operatorname{area}(R) + \operatorname{area}(T)$ olur ve (a) ile $\operatorname{area}(T) \ge 0$ olur.
+\(c) ile $\operatorname{area}(S) = \operatorname{area}(R) + \operatorname{area}(T)$ olur ve (a) ile $\operatorname{area}(T) \ge 0$ olur.
 :::
 
 ## Dikdörtgen neden bir aksiyomdur

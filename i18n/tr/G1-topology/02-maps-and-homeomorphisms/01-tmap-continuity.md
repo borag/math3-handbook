@@ -54,7 +54,7 @@ $f \colon X \to Y$ dönüşümü için şu önermeler denktir.
 ::: lean thm:tmap-equivalent-forms
 :::
 
-(4) biçimi, yalnızca birkaç açık kümeyi test etmemizin yeteceğini söyler. $f \colon X \to \mathbb{R}$ dönüşümü için açık aralıklar bir taban oluşturur, bu yüzden her $f^{-1}((a, b))$ açık olduğunda $f$ süreklidir. @exr:tmap-closure-image alıştırması bir biçim daha verir: $f$, ancak ve ancak her $A \subseteq X$ için $f(\overline{A}) \subseteq \overline{f(A)}$ olduğunda süreklidir (@def:tsp-closure).
+\(4) biçimi, yalnızca birkaç açık kümeyi test etmemizin yeteceğini söyler. $f \colon X \to \mathbb{R}$ dönüşümü için açık aralıklar bir taban oluşturur, bu yüzden her $f^{-1}((a, b))$ açık olduğunda $f$ süreklidir. @exr:tmap-closure-image alıştırması bir biçim daha verir: $f$, ancak ve ancak her $A \subseteq X$ için $f(\overline{A}) \subseteq \overline{f(A)}$ olduğunda süreklidir (@def:tsp-closure).
 
 ::: check chk:tmap-continuity
 1. $X = \{ a, b \}$ kümesinin açık kümeleri $\varnothing$, $\{ a \}$ ve $X$ olsun. $X \to \mathbb{R}$ dönüşümlerinden hangileri süreklidir?

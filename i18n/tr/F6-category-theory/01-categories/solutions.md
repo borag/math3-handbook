@@ -47,7 +47,7 @@ reviewed_by: ""
 
 ::: answer chk:cat-size
 1. Evet. $\mathbb{R}$'nin açık kümeleri $\mathbb{R}$'nin kuvvet kümesinin elemanlarıdır, bu yüzden bir küme oluştururlar.
-2. Evet. Her monoid $M$ için $\mathsf{B}M$'nin bir nesnesi vardır.
+2. Evet. Her monoid $M$ için $\mathsf{B}M$'nin tek bir nesnesi vardır.
 3. $V \to W$ doğrusal dönüşümleri, $V \to W$ fonksiyonları kümesinin bir alt kümesini oluşturur.
 :::
 

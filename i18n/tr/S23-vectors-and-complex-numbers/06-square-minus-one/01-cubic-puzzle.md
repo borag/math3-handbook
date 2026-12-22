@@ -27,7 +27,7 @@ $t$'nin iki değeri $\frac{9}{2} + \frac{7}{2} = 8$ ve $\frac{9}{2} - \frac{7}{2
 :::
 
 ::: figure fig:cx-cubic-line {fig=s23-cx-cubic-line width=0.9}
-$x^3 = px + q$ denkleminin çözümleri, $y = x^3$ grafiğinin $y = px + q$ doğrusuyla kesiştiği noktaların $x$ değerleridir. (a) $x^3 = 6x + 9$ için bir nokta vardır ve @eq:cx-cardano formülünde karekökün altındaki sayı $\frac{49}{4}$'tür. (b) $x^3 = 15x + 4$ için üç nokta vardır ve karekökün altındaki sayı $-121$'dir.
+$x^3 = px + q$ denkleminin çözümleri, $y = x^3$ grafiğinin $y = px + q$ doğrusuyla kesiştiği noktaların $x$ değerleridir. (a) $x^3 = 6x + 9$ için tek bir nokta vardır ve @eq:cx-cardano formülünde karekökün altındaki sayı $\frac{49}{4}$'tür. (b) $x^3 = 15x + 4$ için üç nokta vardır ve karekökün altındaki sayı $-121$'dir.
 :::
 
 ## Bombelli'nin denklemi

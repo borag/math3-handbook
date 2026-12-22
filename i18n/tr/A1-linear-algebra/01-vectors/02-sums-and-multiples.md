@@ -12,7 +12,7 @@ $\mathbf{u} = (2, 1)$ hareketini yapın, sonra $\mathbf{v} = (1, 3)$ hareketini 
 $\mathbf{u} = (2, 1)$ ve $\mathbf{v} = (1, 3)$ için paralelkenar kuralı. (a)'da $\mathbf{v}$'nin kuyruğu $\mathbf{u}$'nun ucundadır. (b)'de sıra tersinedir. İki yol da $(3, 4)$ noktasında biter. (c)'de iki yol bir paralelkenarın kenarlarıdır ve köşegeni $\mathbf{u} + \mathbf{v}$'dir.
 :::
 
-Şimdi $\mathbf{v}$ hareketini iki kez yapın. $2 \cdot 1 = 2$ doğuya ve $2 \cdot 3 = 6$ kuzeye gidersiniz: ok yönünü korur ve uzunluğu iki katına çıkar. $\mathbf{v}$ hareketini geriye doğru yapmak $(-1, -3)$ verir. İki hareket de her elemanı bir sayıyla çarpar.
+Şimdi $\mathbf{v}$ hareketini iki kez yapın. $2 \cdot 1 = 2$ doğuya ve $2 \cdot 3 = 6$ kuzeye gidersiniz: ok yönünü korur ve uzunluğu iki katına çıkar. $\mathbf{v}$ hareketini geriye doğru yapmak $(-1, -3)$ verir. İki hareket de her elemanı aynı sayıyla çarpar.
 
 ::: definition def:sum-and-multiple (Toplam ve skaler kat)
 $\mathbf{u} = (u_1, \dots, u_n)$ ve $\mathbf{v} = (v_1, \dots, v_n)$, $\mathbb{R}^n$ içinde iki vektör ve $c$ bir gerçek sayı olsun. $\mathbf{u}$ ile $\mathbf{v}$'nin toplamı ve $\mathbf{v}$'nin $c$ ile **skaler kat**ı (scalar multiple) şu vektörlerdir:

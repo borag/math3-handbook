@@ -70,9 +70,9 @@ Böylece $t_0 = \left(1 + \sqrt{3}\right) + \left(1 - \sqrt{3}\right) = 2$ olur,
 
 ## Bir kök mü, üç kök mü
 
-Formül bir kök verir. Diğerlerini çarpan teoremi verir: $t - t_0$ ile bölün ve ikinci dereceden bir denklemi çözün. $D > 0$ için ikinci dereceden polinomun gerçek kökü yoktur.
+Formül tek bir kök verir. Diğerlerini çarpan teoremi verir: $t - t_0$ ile bölün ve ikinci dereceden bir denklemi çözün. $D > 0$ için ikinci dereceden polinomun gerçek kökü yoktur.
 
-::: proposition prop:rrt-one-root (Pozitif bir D bir gerçek kök verir)
+::: proposition prop:rrt-one-root (Pozitif bir D tek bir gerçek kök verir)
 $D > 0$ ise @thm:rrt-cardano içindeki $t_0$ sayısı, $t^3 + pt + q$ polinomunun tek gerçek köküdür.
 :::
 
@@ -100,7 +100,7 @@ kök formülü de $-2 \pm \sqrt{3}$ köklerini verir. Yani $f$'nin üç gerçek 
 
 @ex:rrt-monic içindeki $x^3 - 3x + 1$ kübiğinin de $D = \frac{1}{4} - 1 = -\frac{3}{4} < 0$ olur. Üç gerçek kökü irrasyoneldir, bu yüzden arama hiçbir şey bulmaz ve formül uygulanamaz. S23'te karmaşık sayılar $\sqrt{-121}$ ifadesine bir anlam verir ve formül yeniden işler. @exr:rrt-negative-d ile bunu $x^3 - 15x - 4$ için deneyebilirsiniz.
 
-::: pitfall pit:rrt-one-formula-root (Formül bir kök verir)
+::: pitfall pit:rrt-one-formula-root (Formül tek bir kök verir)
 $f(t) = t^3 - 12t - 16$ olsun. Burada $D = 64 - 64 = 0$ olur ve formül $t_0 = \sqrt[3]{8} + \sqrt[3]{8} = 4$ verir. Burada durmak kolaydır. Ama çarpan teoremi şunu verir:
 $$ t^3 - 12t - 16 = (t - 4)\left(t^2 + 4t + 4\right) = (t - 4)(t + 2)^2, $$
 yani $-2$ de bir köktür. Formülden sonra her zaman $t - t_0$ ile bölün ve ikinci dereceden çarpana bakın.

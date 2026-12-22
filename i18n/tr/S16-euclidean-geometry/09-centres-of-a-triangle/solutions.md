@@ -131,7 +131,7 @@ $P$ noktası $C$ değildir: aksi hâlde $\angle ACB = 90^\circ$ olurdu. $P$'nin 
 :::
 
 ::: solution exr:ctr-student-gap
-(b) kısmı, $I$'nın $AB$ ve $AC$ doğruları üzerindeki dikme ayaklarının $AB$ ve $AC$ ışınları üzerinde olmasını ve $A$'dan farklı olmasını ister. Geniş bir açı için bu sağlanmayabilir. @rem:iso-feet, iç bölgede bir kola yakın olan ve diğer doğru üzerindeki dikme ayağı zıt ışına düşen bir noktayı anlatır; bu nokta iki doğruya eşit uzaklıktadır ama açıortay üzerinde değildir. Metin köşeleri $\angle A$ dar açı olacak biçimde adlandırır ve (b) kısmını yalnızca o köşede kullanır. Öbür iki köşede böyle bir koşulu olmayan (a) kısmını kullanır.
+\(b) kısmı, $I$'nın $AB$ ve $AC$ doğruları üzerindeki dikme ayaklarının $AB$ ve $AC$ ışınları üzerinde olmasını ve $A$'dan farklı olmasını ister. Geniş bir açı için bu sağlanmayabilir. @rem:iso-feet, iç bölgede bir kola yakın olan ve diğer doğru üzerindeki dikme ayağı zıt ışına düşen bir noktayı anlatır; bu nokta iki doğruya eşit uzaklıktadır ama açıortay üzerinde değildir. Metin köşeleri $\angle A$ dar açı olacak biçimde adlandırır ve (b) kısmını yalnızca o köşede kullanır. Öbür iki köşede böyle bir koşulu olmayan (a) kısmını kullanır.
 :::
 
 ::: solution exr:ctr-circumcentre-position
@@ -171,7 +171,7 @@ $P$ noktası üçgeni $PBC$, $PCA$ ve $PAB$ üçgenlerine ayırır; bunların $a
 :::
 
 ::: hint exr:ctr-nine-point
-(a) kısmında $FL$, $AH$'ye paraleldir ve $AH$, $BC$'ye diktir. (e) kısmında $AK = \tfrac{1}{2} AH = OD$.
+\(a) kısmında $FL$, $AH$'ye paraleldir ve $AH$, $BC$'ye diktir. (e) kısmında $AK = \tfrac{1}{2} AH = OD$.
 :::
 
 ::: solution exr:ctr-nine-point

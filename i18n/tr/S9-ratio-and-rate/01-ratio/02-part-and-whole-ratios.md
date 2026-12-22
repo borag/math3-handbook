@@ -12,7 +12,7 @@ Mai bir duvar için yeşil boya karıştırıyor. Her 3 kutu sarı boya için 2 
 Mavi ve sarıdan, $2 : 3$ oranıyla yapılan yeşil boya. (a) Şeritler: 2 kutu mavi ve 3 kutu sarı, 5 kutu yeşil boya yapar. (b) Aynı 5 kutu tek bir şeritte: 5 eşit parçanın 2'si mavidir.
 :::
 
-(a) resmindeki iki şerit toplam 5 eşit kutu yapar. Bunları (b) resmindeki gibi tek bir şeritte birleştirin: şerit, yeşil boyanın tamamıdır. 5 eşit parçasının 2'si mavidir. Demek ki mavi boya, yeşil boyanın $\tfrac{2}{5}$'sidir. Sarı boya ise $\tfrac{3}{5}$'üdür.
+\(a) resmindeki iki şerit toplam 5 eşit kutu yapar. Bunları (b) resmindeki gibi tek bir şeritte birleştirin: şerit, yeşil boyanın tamamıdır. 5 eşit parçasının 2'si mavidir. Demek ki mavi boya, yeşil boyanın $\tfrac{2}{5}$'sidir. Sarı boya ise $\tfrac{3}{5}$'üdür.
 
 ## İki çeşit oran
 

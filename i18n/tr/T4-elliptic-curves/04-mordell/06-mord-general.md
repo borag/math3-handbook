@@ -46,7 +46,7 @@ $K$ bir sayı cismi ve $E$, $K$ üzerinde bir eliptik eğri olsun.
 (b) $E(K)$ grubu sonlu üreteçlidir.
 :::
 
-(a) maddesi zayıf Mordell-Weil teoremidir, (b) maddesi ise **Mordell-Weil teoremi** (Mordell-Weil theorem) olarak bilinir. İkisi de [@silverman2009, Kısım VIII.1 ve VIII.6] içinde ispatlanır. (b)'nin ispatı, iniş teoremini $K$'nın bütün mutlak değerlerini kullanan bir yükseklikle işletir. (a)'nın ispatı, $K(E[m])$ sayı cisimlerinin sınıf grubuna ve tersinir elemanlarına ihtiyaç duyar.
+\(a) maddesi zayıf Mordell-Weil teoremidir, (b) maddesi ise **Mordell-Weil teoremi** (Mordell-Weil theorem) olarak bilinir. İkisi de [@silverman2009, Kısım VIII.1 ve VIII.6] içinde ispatlanır. (b)'nin ispatı, iniş teoremini $K$'nın bütün mutlak değerlerini kullanan bir yükseklikle işletir. (a)'nın ispatı, $K(E[m])$ sayı cisimlerinin sınıf grubuna ve tersinir elemanlarına ihtiyaç duyar.
 
 $E(K)$ grubuna, $E$'nin $K$ üzerindeki **Mordell-Weil grubu** (Mordell-Weil group) denir. @thm:fab-structure gereğince bu grup $\mathbb{Z}^r \times E(K)_{\mathrm{tors}}$ biçimindedir ve $r$, $E$'nin $K$ üzerindeki rankıdır. Grup cisme bağlıdır. @ex:mord-x3-minus-2x örneğindeki $y^2 = x^3 - 2x$ eğrisinin $\mathbb{Q}$ üzerinde rankı 1'dir. $\mathbb{Q}(i)$ üzerinde yeni noktaları vardır. Örneğin $(-2, 2i)$ noktası, $(2, 2)$ noktasının $(x, y) \mapsto (-x, iy)$ altındaki görüntüsüdür.
 

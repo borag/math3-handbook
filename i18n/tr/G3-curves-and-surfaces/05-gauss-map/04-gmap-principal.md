@@ -63,7 +63,7 @@ Bir düzlemin bütün noktaları $k = 0$ ile göbek noktasıdır. $r$ yarıçapl
 Bağlantılı bir regüler $S$ yüzeyinin bütün noktaları göbek noktasıysa $S$ bir düzlemin ya da bir kürenin içinde kalır.
 :::
 
-İspat @exr:gmap-umbilical-proof ile verilir. Bir haritada $\mathbf{N}_u = -k\,\mathbf{x}_u$ ve $\mathbf{N}_v = -k\,\mathbf{x}_v$ olur ve karışık kısmi türevlerin eşitliği $k$ sayısının sabit olmasını gerektirir. $k = 0$ ise normal sabittir ve harita bir düzlemde yer alır. $k \ne 0$ ise $\mathbf{x} + \mathbf{N}/k$ noktası sabittir ve harita merkezi bu nokta olan bir küre üzerinde yer alır. Bağlantılılık, sonucu bir haritadan $S$ yüzeyinin tamamına taşır.
+İspat @exr:gmap-umbilical-proof ile verilir. Bir haritada $\mathbf{N}_u = -k\,\mathbf{x}_u$ ve $\mathbf{N}_v = -k\,\mathbf{x}_v$ olur ve karışık kısmi türevlerin eşitliği $k$ sayısının sabit olmasını gerektirir. $k = 0$ ise normal sabittir ve harita bir düzlemde yer alır. $k \ne 0$ ise $\mathbf{x} + \mathbf{N}/k$ noktası sabittir ve harita merkezi bu nokta olan bir küre üzerinde yer alır. Bağlantılılık, sonucu tek bir haritadan $S$ yüzeyinin tamamına taşır.
 
 ::: check chk:gmap-principal
 1. $k_1 = 3$ ve $k_2 = 1$ olan bir noktada, $\mathbf{e}_1$ ile $60^\circ$ açı yapan doğrultuda normal eğriliği ve $k_n = 2$ olduğu doğrultuları bulun.

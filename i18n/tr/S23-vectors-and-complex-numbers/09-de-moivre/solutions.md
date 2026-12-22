@@ -110,7 +110,7 @@ $z = e^{i\theta}$ olsun. Binom teoremi ve @thm:moivre-formula gereğince $(1 + z
 :::
 
 ::: hint exr:moivre-chebyshev
-(a) için $z + z^{-1}$ ile $z^n + z^{-n}$ ifadelerini çarpın. (b) için tümevarım kullanın; adımda $n$ ve $n - 1$ olmak üzere iki durumu kullanın.
+\(a) için $z + z^{-1}$ ile $z^n + z^{-n}$ ifadelerini çarpın. (b) için tümevarım kullanın; adımda $n$ ve $n - 1$ olmak üzere iki durumu kullanın.
 :::
 
 ::: solution exr:moivre-chebyshev

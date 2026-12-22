@@ -15,7 +15,7 @@ $P_3$, $v_1 v_2 v_3$ yolu olsun. $M(P_3)$ çizgesini çizin, köşelerini ve ayr
 :::
 
 ::: exercise exr:vcol-poly-small {level=1 compute=true}
-$K_4 - e$ çizgesinin ve bir köşeyi paylaşan iki üçgenden oluşan [papyon]{.idx} çizgesinin kromatik polinomlarını silme ve daraltma ile hesaplayın. İki sonucu da `examples/D3/coloring` içindeki `ChromaticPolynomial` ile kontrol edin.
+$K_4 - e$ çizgesinin ve yalnız bir köşeyi paylaşan iki üçgenden oluşan [papyon]{.idx} çizgesinin kromatik polinomlarını silme ve daraltma ile hesaplayın. İki sonucu da `examples/D3/coloring` içindeki `ChromaticPolynomial` ile kontrol edin.
 :::
 
 ::: exercise exr:vcol-petersen-girth {level=2}

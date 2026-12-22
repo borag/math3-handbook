@@ -21,7 +21,7 @@ $n \geq 3$ için 3-devirler $A_n$'yi üretir.
 :::
 
 ::: proof
-3-devirler $A_n$ içindedir. Tersine, $\sigma \in A_n$ olsun. @prop:alt-transpositions-generate ve @prop:alt-sign-hom gereğince $\sigma$, çift sayıda transpozisyonun çarpımıdır. Bunları soldan başlayarak ikişerli gruplayın. Çarpanları eşit olan bir çift $e$'dir, bir ortak noktası olan bir çift 3-devirdir ve ayrık transpozisyonlardan oluşan bir çift, yukarıdaki iki kurala göre iki 3-devrin çarpımıdır. Böylece $\sigma$, 3-devirlerin çarpımıdır.
+3-devirler $A_n$ içindedir. Tersine, $\sigma \in A_n$ olsun. @prop:alt-transpositions-generate ve @prop:alt-sign-hom gereğince $\sigma$, çift sayıda transpozisyonun çarpımıdır. Bunları soldan başlayarak ikişerli gruplayın. Çarpanları eşit olan bir çift $e$'dir, tek bir ortak noktası olan bir çift 3-devirdir ve ayrık transpozisyonlardan oluşan bir çift, yukarıdaki iki kurala göre iki 3-devrin çarpımıdır. Böylece $\sigma$, 3-devirlerin çarpımıdır.
 :::
 
 @exr:alt-three-cycles-proof daha az sayıda 3-devrin yettiğini gösterir: $k = 3, \dots, n$ için $(1\ 2\ k)$ biçimindeki $n - 2$ devir $A_n$'yi üretir.

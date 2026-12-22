@@ -17,7 +17,7 @@ Bu ifadeye **cebirin temel teoremi** denir. Kısım 3, bu teoremin neden doğru 
 ::: lean thm:fta-fundamental
 :::
 
-Teorem bir kök verir. Sonra çarpan teoremi bütün kökleri verir.
+Teorem tek bir kök verir. Sonra çarpan teoremi bütün kökleri verir.
 
 ::: corollary cor:fta-linear-factors (Birinci dereceden çarpanlar)
 $p$, karmaşık katsayılı, derecesi $n \ge 1$ ve baş katsayısı $a_n$ olan bir polinom olsun. O zaman, hepsi farklı olmak zorunda olmayan öyle $z_1, z_2, \dots, z_n$ karmaşık sayıları vardır ki şu eşitlik sağlanır:

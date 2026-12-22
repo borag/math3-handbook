@@ -48,7 +48,7 @@ Mathlib'de `GaloisConnection l u`, bütün `a` ve `b` için `l a ≤ b ↔ a ≤
 :::
 
 ::: proof
-@prop:ctml-preorder-thin gereğince `l a ⟶ b` tipinin, `l a ≤ b` olduğunda bir elemanı vardır, öbür durumda hiç elemanı yoktur. `a ⟶ u b` tipinin, `a ≤ u b` olduğunda bir elemanı vardır, öbür durumda hiç elemanı yoktur. Galois bağlantısı gereğince iki koşul denktir, bu yüzden iki tip arasında birebir örten bir fonksiyon vardır. `Adjunction.mkOfHomEquiv`'in doğallık eşitlikleri, bir ön sıralamanın kaynağı ve hedefi aynı olan iki morfizmasını karşılaştırır, bu yüzden sağlanırlar. Mathlib `gc.adjunction`'ı bu yolla kurar.
+@prop:ctml-preorder-thin gereğince `l a ⟶ b` tipinin, `l a ≤ b` olduğunda tek bir elemanı vardır, öbür durumda hiç elemanı yoktur. `a ⟶ u b` tipinin, `a ≤ u b` olduğunda tek bir elemanı vardır, öbür durumda hiç elemanı yoktur. Galois bağlantısı gereğince iki koşul denktir, bu yüzden iki tip arasında birebir örten bir fonksiyon vardır. `Adjunction.mkOfHomEquiv`'in doğallık eşitlikleri, bir ön sıralamanın kaynağı ve hedefi aynı olan iki morfizmasını karşılaştırır, bu yüzden sağlanırlar. Mathlib `gc.adjunction`'ı bu yolla kurar.
 :::
 
 ::: lean thm:ctml-galois-adjunction

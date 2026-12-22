@@ -63,10 +63,10 @@ Her $t$ gerçek sayısı için:
 :::
 
 ::: proof
-(a) ile (d) arasındaki kurallar @thm:uci-symmetry kurallarıdır; (e) kuralı ise @prop:uci-quarter önermesidir. Yalnızca $180^\circ = \pi$ ve $90^\circ = \frac{\pi}{2}$ yazılır.
+\(a) ile (d) arasındaki kurallar @thm:uci-symmetry kurallarıdır; (e) kuralı ise @prop:uci-quarter önermesidir. Yalnızca $180^\circ = \pi$ ve $90^\circ = \frac{\pi}{2}$ yazılır.
 :::
 
-(a) kuralı, sinüsün tek fonksiyon (@def:eo-odd), kosinüsün çift fonksiyon (@def:eo-even) olduğunu söyler. Tanım kümeleri olan bütün gerçek sayılar kümesi simetriktir. Bölüm 7 bu gerçekleri grafikler üzerinde gösterir.
+\(a) kuralı, sinüsün tek fonksiyon (@def:eo-odd), kosinüsün çift fonksiyon (@def:eo-even) olduğunu söyler. Tanım kümeleri olan bütün gerçek sayılar kümesi simetriktir. Bölüm 7 bu gerçekleri grafikler üzerinde gösterir.
 
 ::: proposition prop:rad-turn (Bir dönüş noktaları çember boyunca hareket ettirir)
 $O$ etrafında $\varphi$ açısı kadar dönme, bütün $t$ ve $\varphi$ gerçek sayıları için $P(t)$ noktasını $P(t + \varphi)$ noktasına götürür.
@@ -83,7 +83,7 @@ Radyan kipinde bir hesap makinesi $\sin 1 \approx 0.841$ ve $\cos 1 \approx 0.54
 ::: example ex:rad-order (Hangisi en büyük?)
 $\sin 1$, $\sin 2$ ve $\sin 3$ değerlerini hesap makinesi olmadan sıralayın.
 
-(b) kuralına göre $\sin 2 = \sin(\pi - 2)$ ve $\sin 3 = \sin(\pi - 3)$ olur; burada $\pi - 2 \approx 1.14$ ve $\pi - 3 \approx 0.14$'tür. 0.14, 1 ve 1.14 sayılarının üçü de 0 ile $\frac{\pi}{2}$ arasındadır. @prop:rtt-increasing önermesine göre sinüs orada artandır. Yani $\sin 3 < \sin 1 < \sin 2$. Hesap makinesi $0.141 < 0.841 < 0.909$ verir.
+\(b) kuralına göre $\sin 2 = \sin(\pi - 2)$ ve $\sin 3 = \sin(\pi - 3)$ olur; burada $\pi - 2 \approx 1.14$ ve $\pi - 3 \approx 0.14$'tür. 0.14, 1 ve 1.14 sayılarının üçü de 0 ile $\frac{\pi}{2}$ arasındadır. @prop:rtt-increasing önermesine göre sinüs orada artandır. Yani $\sin 3 < \sin 1 < \sin 2$. Hesap makinesi $0.141 < 0.841 < 0.909$ verir.
 :::
 
 ::: pitfall pit:rad-pi-180 ($\pi$ sayısı 180 değildir)

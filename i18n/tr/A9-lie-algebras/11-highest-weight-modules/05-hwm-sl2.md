@@ -22,7 +22,7 @@ $$ hv_i = (\lambda - 2i)v_i, \qquad fv_i = (i + 1)v_{i+1}, \qquad ev_i = (\lambd
 ::: proof
 1. @prop:hwm-verma-free gereğince $f^iv_\lambda$ vektörleri bir tabandır; $v_i$'ler de öyledir. $v_0 = v_\lambda$ vektörü, ağırlığı $\lambda$ olan bir ilkel vektördür. Demek ki formüller, @thm:sltw-classification teoreminin @eq:sltw-action formülleridir.
 
-2. 1. maddeye göre $M(\lambda)$, @prop:sltw-infinite önermesindeki modüldür ve bu $\lambda$'lar için indirgenemezdir.
+2. 1\. maddeye göre $M(\lambda)$, @prop:sltw-infinite önermesindeki modüldür ve bu $\lambda$'lar için indirgenemezdir.
 
 3. $ev_i$ formülündeki $m - i + 1$ çarpanı ancak ve ancak $i = m + 1$ ise $0$'dır. Demek ki $ev_{m+1} = 0$'dır ve $v_{m+1}$'in ağırlığı $m - 2(m + 1) = -m - 2$'dir. @prop:hwm-verma-universal gereğince şu homomorfizma vardır:
 $$ \varphi : M(-m - 2) \to M(m), \qquad v_{-m-2} \mapsto v_{m+1} . $$

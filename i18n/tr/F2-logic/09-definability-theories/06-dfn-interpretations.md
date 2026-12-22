@@ -37,7 +37,7 @@ ile tanımlanır; bu, $(x_1 - x_2)(y_1 - y_2) = (x_1 y_1 + x_2 y_2) - (x_1 y_2 +
 :::
 
 ::: figure fig:dfn-interpretation {fig=f2-dfn-interpretation width=0.9}
-$(\mathbb{N}, +, \cdot)$ içinde yorumlanan tam sayılar. Tanım kümesi, doğal sayıların $(a, b)$ çiftlerinin kümesidir ve $\varepsilon$ formülü, burada $x_1 + y_2 = x_2 + y_1$, çiftleri köşegenler boyunca gruplar. Her köşegen bir sınıftır ve $h$ onu ucuna yazılan $a - b$ sayısına gönderir.
+$(\mathbb{N}, +, \cdot)$ içinde yorumlanan tam sayılar. Tanım kümesi, doğal sayıların $(a, b)$ çiftlerinin kümesidir ve $\varepsilon$ formülü, burada $x_1 + y_2 = x_2 + y_1$, çiftleri köşegenler boyunca gruplar. Her köşegen tek bir sınıftır ve $h$ onu ucuna yazılan $a - b$ sayısına gönderir.
 :::
 
 ::: example ex:dfn-q-in-z (Tam sayılarda rasyonel sayılar)

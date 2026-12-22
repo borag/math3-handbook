@@ -12,7 +12,7 @@ Bölümün girişinde bir örüntü verilmişti: 1, 2, 4, 8, 16. Her sayı kendi
 Çember üzerinde altı nokta. (a) Genel konumdaki noktalar 31 bölge verir. (b) Düzgün altıgenin köşelerinde üç doğru merkezde kesişir ve yalnızca 30 bölge vardır.
 :::
 
-(a) çiziminde hiçbir üç doğru bir noktadan geçmez ve 31 bölge vardır. (b) çiziminde üç uzun doğru merkezden geçer ve ortadaki küçük bir bölge kaybolur: 30 bölge. İki çizim de 32 vermez. Genel konumdaki 7 nokta için 57 bölge vardır, bu da 64'ten çok uzaktır. Gerçek kural @exr:prf-regions-formula alıştırmasında bulunur.
+\(a) çiziminde hiçbir üç doğru aynı noktadan geçmez ve 31 bölge vardır. (b) çiziminde üç uzun doğru merkezden geçer ve ortadaki küçük bir bölge kaybolur: 30 bölge. İki çizim de 32 vermez. Genel konumdaki 7 nokta için 57 bölge vardır, bu da 64'ten çok uzaktır. Gerçek kural @exr:prf-regions-formula alıştırmasında bulunur.
 
 Bu örnek iki şey öğretir. Birincisi, beş durumda doğru olan bir örüntü altıncı durumda yanlış çıkabilir. İkincisi, bir çizim, biz fark etmeden özel bir durumu gösterebilir. (b) çizimindeki altıgen güzel bir seçim gibi görünür, oysa farklı sonuç veren tek seçim odur.
 
@@ -49,7 +49,7 @@ Bu kitabın bazı teoremlerine, örneğin üçgenin iç açıları toplamına, z
 :::
 
 ::: check chk:prf-why
-1. Çember üzerinde 5 nokta çizin, doğrulardan hiçbir üçü bir noktadan geçmesin, ve bölgeleri sayın. 16 buluyor musunuz?
+1. Çember üzerinde 5 nokta çizin, doğrulardan hiçbir üçü aynı noktadan geçmesin, ve bölgeleri sayın. 16 buluyor musunuz?
 2. $n = 41$ için $n^2 + n + 41$ ifadesini hesaplayın. Bir asal sayı mı?
 3. “Ölçtüm” bir ispatta gerekçe midir? “Orta noktanın tanımı budur” gerekçe midir?
 :::

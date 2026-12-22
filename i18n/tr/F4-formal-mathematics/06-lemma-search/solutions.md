@@ -74,7 +74,7 @@ example (s t : Finset ℕ) (h : s ⊆ t) : s.card ≤ t.card := Finset.card_le_c
 example (a b : ℝ) : min a b ≤ a := Std.min_le_left
 ```
 
-(j) şıkkının cevabı Mathlib'de değil, Lean'in temel kütüphanesindeki `Std` ad alanındadır. Arama içe aktarılan tüm adları dener.
+\(j) şıkkının cevabı Mathlib'de değil, Lean'in temel kütüphanesindeki `Std` ad alanındadır. Arama içe aktarılan tüm adları dener.
 :::
 
 ::: solution exr:srch-loogle-five
@@ -88,7 +88,7 @@ example (a b : ℝ) : min a b ≤ a := Std.min_le_left
 | (d) | `|?a - ?b| = |?b - ?a|` | 118 | `abs_sub_comm` |
 | (e) | `?a ∣ ?b → 0 < ?b → ?a ≤ ?b` | 60 | `Nat.le_of_dvd`, `Int.le_of_dvd` |
 
-(b) şıkkında lemmanın $0 < x$ ve $0 < y$ hipotezleri vardır ve kalıp bunlardan söz etmez. (e) şıkkında kalıp, hipotezler başka sırayla geldiğinde de lemmayı bulur, çünkü Loogle bir hipotezi önermenin herhangi bir yerinde eşleştirir.
+\(b) şıkkında lemmanın $0 < x$ ve $0 < y$ hipotezleri vardır ve kalıp bunlardan söz etmez. (e) şıkkında kalıp, hipotezler başka sırayla geldiğinde de lemmayı bulur, çünkü Loogle bir hipotezi önermenin herhangi bir yerinde eşleştirir.
 :::
 
 ::: solution exr:srch-guess-family
@@ -106,7 +106,7 @@ Real.exp_le_exp {x y : ℝ} : Real.exp x ≤ Real.exp y ↔ x ≤ y
 Real.exp_lt_exp {x y : ℝ} : Real.exp x < Real.exp y ↔ x < y
 ```
 
-(a) şıkkında kesin biçim `lt` ekler ve hipotezi adın dışında tutar. (c) ve (d) şıklarında `↔`, sol tarafının adını taşır.
+\(a) şıkkında kesin biçim `lt` ekler ve hipotezi adın dışında tutar. (c) ve (d) şıklarında `↔`, sol tarafının adını taşır.
 :::
 
 ::: solution exr:srch-rw-choose

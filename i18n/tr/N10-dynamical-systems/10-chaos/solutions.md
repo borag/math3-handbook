@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:chao-definition
 1. Hayır. Her yörünge yoğun olduğu için geçişlidir (@thm:orb-irrational-rotation), ama periyodik noktası yoktur ve bir izometri olduğundan başlangıç koşullarına hassas bağımlılığı da yoktur.
-2. $T \circ T$ dört monoton parçaya sahiptir. Her parça eğimi $\pm 4$ olacak biçimde $[0, 1]$ üzerine gönderilir, bu yüzden her parçada bir sabit nokta vardır: $0$, $\frac25$, $\frac23$ ve $\frac45$. $\frac25$ ve $\frac45$ noktaları bir $2$-çevrim oluşturur.
+2. $T \circ T$ dört monoton parçaya sahiptir. Her parça eğimi $\pm 4$ olacak biçimde $[0, 1]$ üzerine gönderilir, bu yüzden her parçada tek bir sabit nokta vardır: $0$, $\frac25$, $\frac23$ ve $\frac45$. $\frac25$ ve $\frac45$ noktaları bir $2$-çevrim oluşturur.
 3. İspat, her $x$ için $x$'ten uzak bütün bir periyodik yörünge ister, çünkü $p$ ile bilinmeyen bir $m - k$ için $f^{m-k}(q)$ karşılaştırılır. Aynı yörüngenin iki farklı noktası bunu sağlamaz.
 :::
 

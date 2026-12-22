@@ -55,7 +55,7 @@ $x = -3$ için: (a) $-9$ (b) $9$ (c) $-27 - 18 = -45$ (d) $-\frac{2}{3}$ (e) $\f
 
 $x = 2$ için: (a) $-4$ (b) $4$ (c) $8 - 8 = 0$ (d) $1$ (e) $\frac{1}{4}$.
 
-(d) ve (e) şıkları birbirinden farklıdır: $2x^{-1}$ ifadesinde üs yalnızca $x$'e aittir.
+\(d) ve (e) şıkları birbirinden farklıdır: $2x^{-1}$ ifadesinde üs yalnızca $x$'e aittir.
 :::
 
 ::: solution exr:exp-sci-write
@@ -149,7 +149,7 @@ $2S$ içinde $S$'nin her terimi iki katına çıkar, bu yüzden $2S = 2 + 2^2 + 
 :::
 
 ::: hint exr:exp-monotone
-(a) için $a^k$, 1'den büyük $k$ tane çarpanın çarpımıdır. (b) için $\frac{1}{a} > 1$ eşitsizliğini ve (a) şıkkını kullanın.
+\(a) için $a^k$, 1'den büyük $k$ tane çarpanın çarpımıdır. (b) için $\frac{1}{a} > 1$ eşitsizliğini ve (a) şıkkını kullanın.
 :::
 
 ::: solution exr:exp-monotone
@@ -165,5 +165,5 @@ $m = 1$ ve $n = -1$ değerlerini deneyin. İkinci kısım için önce $2^1 \cdot
 :::
 
 ::: hint exr:exp-sand-reckoner
-(a) için 1 m içine 0.5 mm'lik 2000 ayrıt sığar. Ayrıtı $e$ olan bir küpün hacmi $e^3$'tür ve $(2 \times 10^3)^3 = 8 \times 10^9$. (b) için büyük küpün metreküp cinsinden hacmini (a) şıkkının cevabıyla çarpın. Yaklaşık $2 \times 10^{50}$ bulmalısınız; bu, $10^{63}$'ten çok daha azdır: Arşimet, bizim küpümüzden daha büyük bir evren düşünmüştü.
+\(a) için 1 m içine 0.5 mm'lik 2000 ayrıt sığar. Ayrıtı $e$ olan bir küpün hacmi $e^3$'tür ve $(2 \times 10^3)^3 = 8 \times 10^9$. (b) için büyük küpün metreküp cinsinden hacmini (a) şıkkının cevabıyla çarpın. Yaklaşık $2 \times 10^{50}$ bulmalısınız; bu, $10^{63}$'ten çok daha azdır: Arşimet, bizim küpümüzden daha büyük bir evren düşünmüştü.
 :::

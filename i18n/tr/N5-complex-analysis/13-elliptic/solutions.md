@@ -123,7 +123,7 @@ Program, $z = 0.3 + 0.2i$ ve $n = 200$ için şunları verir: $\wp(z) \approx 2.
 :::
 
 ::: solution exr:ell-lean
-$\wp$ fonksiyonunun çift olduğunu `PeriodPair.weierstrassP_neg` verir. Yarım periyot için $\wp'$ bir tek fonksiyondur ve $\omega_1$ periyoduna sahiptir, yani $\wp'(\frac{\omega_1}{2}) = \wp'(-\frac{\omega_1}{2} + \omega_1) = \wp'(-\frac{\omega_1}{2}) = -\wp'(\frac{\omega_1}{2})$. Aşağıdaki ispat Mathlib ile kontrol edildi.
+$\wp$ fonksiyonunun çift olduğunu `PeriodPair.weierstrassP_neg` verir. Yarım periyot için $\wp'$ tek fonksiyondur ve $\omega_1$ periyoduna sahiptir, yani $\wp'(\frac{\omega_1}{2}) = \wp'(-\frac{\omega_1}{2} + \omega_1) = \wp'(-\frac{\omega_1}{2}) = -\wp'(\frac{\omega_1}{2})$. Aşağıdaki ispat Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Elliptic.Weierstrass

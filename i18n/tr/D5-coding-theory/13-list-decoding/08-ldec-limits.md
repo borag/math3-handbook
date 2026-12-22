@@ -22,10 +22,10 @@ $$ \bigl( f(\gamma^{jm}), f(\gamma^{jm+1}), \dots, f(\gamma^{jm+m-1}) \bigr) , \
 burada alfabe $\mathbb{F}_q^m$'dir (@fig:ldec-folded).
 
 ::: figure fig:ldec-folded {fig=d5-ldec-folded width=0.8}
-$\mathbb{F}_{17}$ üzerinde $m = 4$ ve $n = 16$ ile katlama. Ardışık dört değer bir harf olur. Bir sütundaki dört hata şimdi bir yanlış harftir.
+$\mathbb{F}_{17}$ üzerinde $m = 4$ ve $n = 16$ ile katlama. Ardışık dört değer tek bir harf olur. Aynı sütundaki dört hata şimdi yalnız bir yanlış harftir.
 :::
 
-Oran değişmez. Bir çözücü, bir sütundaki değerlerin birbiriyle ilişkili olmasını kullanabilir: bunlar $f(x), f(\gamma x), f(\gamma^2 x), \dots$'in bir noktadaki değerleridir.
+Oran değişmez. Bir çözücü, aynı sütundaki değerlerin birbiriyle ilişkili olmasını kullanabilir: bunlar $f(x), f(\gamma x), f(\gamma^2 x), \dots$'in aynı noktadaki değerleridir.
 
 ::: proposition prop:ldec-folded (Guruswami ve Rudra, ispatsız)
 $0 < R < 1$ ve $\varepsilon > 0$ olsun. Oranı en az $R$ olan ve konumların $1 - R - \varepsilon$ kesrine kadar hatadan listeyle çözülen bir katlanmış Reed-Solomon kodları ailesi vardır. Süre, listenin büyüklüğü ve alfabenin büyüklüğü uzunluğa göre polinomdur.

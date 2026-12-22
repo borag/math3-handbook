@@ -115,8 +115,8 @@ $G = \operatorname{Gal}(L/\mathbb{Q})$, beş kökün permütasyonlarından oluş
 
 Yani $[L : \mathbb{Q}] = 120$ olur. Bir kökün cismi olan $\mathbb{Q}(\alpha_1)$ 5. derecedendir ve $L$ bundan çok daha büyüktür. $L$'nin her elemanı köklerin bir polinomudur ve $\mathbb{Q}$ üzerinde $\alpha_1$'i içeren bir kök kulesi yoktur. $\alpha_1$'i içeren bir kök genişlemesi, bir Galois kök genişlemesinin içinde yer alırdı (@prop:kumm-radical-galois-closure). Bu genişleme de $f$'nin her kökünü, dolayısıyla $L$'yi içerirdi.
 
-::: pitfall pit:quin-one-real-root (Bir gerçek kök yetmez)
-Argüman, gerçek olmayan kök sayısının tam iki olmasını ister. $x^5 - x - 1$ polinomunun bir gerçek kökü ve iki eşlenik çifti vardır, bu yüzden eşlenik alma iki transpozisyonun çarpımıdır. Grubu yine de $S_5$'tir, ama ispat başka bir araç gerektirir: bir asal modülünde indirgeme (@thm:cgal-dedekind, @exr:quin-x5-x-1).
+::: pitfall pit:quin-one-real-root (Tek bir gerçek kök yetmez)
+Argüman, gerçek olmayan kök sayısının tam iki olmasını ister. $x^5 - x - 1$ polinomunun tek bir gerçek kökü ve iki eşlenik çifti vardır, bu yüzden eşlenik alma iki transpozisyonun çarpımıdır. Grubu yine de $S_5$'tir, ama ispat başka bir araç gerektirir: bir asal modülünde indirgeme (@thm:cgal-dedekind, @exr:quin-x5-x-1).
 :::
 
 ::: check chk:quin-example

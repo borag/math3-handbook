@@ -38,7 +38,7 @@ $\omega \in \mathbb{R}$ için $e_\omega[n] = e^{i\omega n}$ olsun ve $h \in \ell
 (c) $h$ gerçekse $\hat h(-\omega) = \overline{\hat h(\omega)}$ olur. $\hat h(\omega) = \lvert \hat h(\omega) \rvert\, e^{i\theta}$ yazın. $\cos \omega n$ girdisi $\lvert \hat h(\omega) \rvert \cos(\omega n + \theta)$ çıktısını verir.
 :::
 
-(a) maddesi tek satırdır: $\sum_k h[k]\, e^{i\omega(n-k)} = e^{i\omega n} \sum_k h[k]\, e^{-ik\omega}$. @exr:ltis-eigenvectors öteki iki maddeyi ister. Demek ki bütün kararlı filtrelerin özvektörleri olarak tonlar ortaktır ve özdeğerler frekans yanıtını oluşturur. Sonlu durum @prop:fagr-circulant önermesidir. $\ell^2$ üzerinde kaydırmanın özvektörü yoktur, çünkü $e_\omega$'nın enerjisi sonsuzdur.
+\(a) maddesi tek satırdır: $\sum_k h[k]\, e^{i\omega(n-k)} = e^{i\omega n} \sum_k h[k]\, e^{-ik\omega}$. @exr:ltis-eigenvectors öteki iki maddeyi ister. Demek ki bütün kararlı filtrelerin özvektörleri olarak tonlar ortaktır ve özdeğerler frekans yanıtını oluşturur. Sonlu durum @prop:fagr-circulant önermesidir. $\ell^2$ üzerinde kaydırmanın özvektörü yoktur, çünkü $e_\omega$'nın enerjisi sonsuzdur.
 
 ::: example ex:ltis-recursion-response (Özyinelemeli yumuşatıcı)
 $n \ge 0$ için $h[n] = 0.1 \cdot 0.9^n$ olduğunda, oranı $0.9\, e^{-i\omega}$ olan geometrik seri, @eq:ltis-recursion-factor ile uyumlu olarak $\hat h(\omega) = \frac{0.1}{1 - 0.9\, e^{-i\omega}}$ verir. Demek ki $\lvert \hat h(\omega) \rvert^2 = \frac{0.01}{1.81 - 1.8 \cos \omega}$'dır. $h$'nin enerjisi $\frac{0.01}{1 - 0.81} = \frac{1}{19}$'dur; bu aynı zamanda $\lvert \hat h \rvert^2$'nin bir periyot üzerindeki ortalamasıdır.

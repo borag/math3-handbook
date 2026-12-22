@@ -108,7 +108,7 @@ $x \in X(c)$ için $\tilde{x} \colon y(c) \to X$, $\tilde{x}_c(1_c) = x$ olan do
 ::: lean thm:mcc-presheaf-ccc
 :::
 
-Bir nesnesi ve bir morfizması olan $\mathcal{C}$ için bu yine $\mathsf{Set}$'tir. Kategori olarak bir $H$ grubu için bir ön demet, $H$'nin bir küme üzerindeki bir $x \mapsto x h$ sağ etkisidir. $h \cdot x = x h^{-1}$ kuralı onu bir sol etkiye çevirir, dolayısıyla ön demetler $H$-kümeleridir. İki $H$-kümesinin üsteli, aralarındaki bütün fonksiyonların kümesidir ve $h$, bir $f$ fonksiyonu üzerinde $x \mapsto h f(h^{-1} x)$ ile etki eder.
+Yalnız bir nesnesi ve bir morfizması olan $\mathcal{C}$ için bu yine $\mathsf{Set}$'tir. Kategori olarak bir $H$ grubu için bir ön demet, $H$'nin bir küme üzerindeki bir $x \mapsto x h$ sağ etkisidir. $h \cdot x = x h^{-1}$ kuralı onu bir sol etkiye çevirir, dolayısıyla ön demetler $H$-kümeleridir. İki $H$-kümesinin üsteli, aralarındaki bütün fonksiyonların kümesidir ve $h$, bir $f$ fonksiyonu üzerinde $x \mapsto h f(h^{-1} x)$ ile etki eder.
 
 ## Uzaylar
 

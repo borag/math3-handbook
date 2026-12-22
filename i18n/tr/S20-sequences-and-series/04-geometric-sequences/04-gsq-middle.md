@@ -20,7 +20,7 @@ $a, b, c$ oranı $r$ olan ardışık terimlerse $b = ar$ ve $c = ar^2$ olur, bu 
 
 $\sqrt{ac}$ sayısı, S17'den bildiğiniz $a$ ile $c$ sayılarının [[geometric-mean|geometrik ortalaması]]dır. Yani terimleri pozitif olan bir geometrik dizide her terim, komşularının geometrik ortalamasıdır. Ad buradan gelir. Bu sayı, $a$ çarpı $c$ boyutlarındaki bir dikdörtgenle aynı alana sahip karenin kenarıdır: 4 çarpı 9 boyutlarındaki dikdörtgenin ve 6 çarpı 6 boyutlarındaki karenin alanı da 36'dır.
 
-Öklid'in *Elemanlar* adlı eserinin VIII. kitabı, iki kare sayı arasında bir orta orantılı sayı bulunduğunu ispatlar [@joyce1996viii11]. Bizim sözlerimizle: $c$ ve $d$ doğal sayıları için $c^2$, $cd$, $d^2$ sayıları oranı $\frac{d}{c}$ olan bir geometrik dizi oluşturur.
+Öklid'in *Elemanlar* adlı eserinin VIII. kitabı, iki kare sayı arasında tek bir orta orantılı sayı bulunduğunu ispatlar [@joyce1996viii11]. Bizim sözlerimizle: $c$ ve $d$ doğal sayıları için $c^2$, $cd$, $d^2$ sayıları oranı $\frac{d}{c}$ olan bir geometrik dizi oluşturur.
 
 ::: pitfall pit:gsq-opposite (İki işaret, ortalama yok)
 $-2, b, 8$ biçiminde bir geometrik dizi yoktur. Bunun için $b^2 = -16$ olmalıdır. Dıştaki terimlerin işareti aynıysa iki tane orta terim vardır: $2, b, 8$ için hem $b = 4$ hem $b = -4$ uygundur.

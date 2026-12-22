@@ -7,11 +7,11 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:fdx-focus-read {level=1}
-(a) $y = \frac{x^2}{12}$, (b) $y^2 = -8x$ ve (c) $x^2 = 2y$ parabollerinin odağını ve doğrultmanını bulun. Her parabolü, odağıyla aynı seviyedeki iki noktayla birlikte çizin.
+\(a) $y = \frac{x^2}{12}$, (b) $y^2 = -8x$ ve (c) $x^2 = 2y$ parabollerinin odağını ve doğrultmanını bulun. Her parabolü, odağıyla aynı seviyedeki iki noktayla birlikte çizin.
 :::
 
 ::: exercise exr:fdx-from-data {level=1}
-(a) odağı $(0, 3)$ ve doğrultmanı $y = -3$ olan parabolün denklemini, (b) odağı $(2, 1)$ ve doğrultmanı $y = -3$ olan parabolün denklemini bulun.
+\(a) odağı $(0, 3)$ ve doğrultmanı $y = -3$ olan parabolün denklemini, (b) odağı $(2, 1)$ ve doğrultmanı $y = -3$ olan parabolün denklemini bulun.
 :::
 
 ::: exercise exr:fdx-vertex-form {level=1}
@@ -19,7 +19,7 @@ $y = x^2 - 4x + 7$ parabolünün tepe noktasını, odağını ve doğrultmanın�
 :::
 
 ::: exercise exr:fdx-ecc-read {level=1}
-(a) $\frac{x^2}{169} + \frac{y^2}{144} = 1$ ve (b) $\frac{x^2}{9} - \frac{y^2}{16} = 1$ eğrilerinin dış merkezliğini, odaklarını ve doğrultmanlarını bulun.
+\(a) $\frac{x^2}{169} + \frac{y^2}{144} = 1$ ve (b) $\frac{x^2}{9} - \frac{y^2}{16} = 1$ eğrilerinin dış merkezliğini, odaklarını ve doğrultmanlarını bulun.
 :::
 
 ::: exercise exr:fdx-name-e {level=1}

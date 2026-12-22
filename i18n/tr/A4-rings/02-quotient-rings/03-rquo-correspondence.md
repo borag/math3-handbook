@@ -91,7 +91,7 @@ ifadesinde $ss' \in S$ ve parantez $I$ içindedir. $\psi : S \to R/I$ dönüşü
 ::: example ex:rquo-second-z5 ($\mathbb{Z}[i]/(2 + i)$ üzerine ikinci bir bakış)
 $R = \mathbb{Z}[i]$, $S = \mathbb{Z}$ ve $I = (2 + i)$ olsun. Her $a + bi$, $b(2 + i) + (a - 2b)$'ye eşittir, bu yüzden $S + I = R$ olur.
 
-Şimdi $S \cap I$'yı bulun. Bu küme $5 = (2 + i)(2 - i)$'i içerir. Tersine, $n$, $I$ içinde bir tam sayı olsun, yani $n = (2 + i)(c + di)$ olsun. Mutlak değerin karesini alın: $n^2 = 5(c^2 + d^2)$. Yani 5, $n^2$'yi böler ve 5 asal olduğu için $n$'yi böler. Böylece $S \cap I = 5\mathbb{Z}$ olur ve $\mathbb{Z}/5 \cong \mathbb{Z}[i]/(2 + i)$ bulunur. @fig:rquo-opening içinde her sınıf, gerçek eksenle $\mathbb{Z}$'nin 5 modülündeki bir sınıfında kesişir.
+Şimdi $S \cap I$'yı bulun. Bu küme $5 = (2 + i)(2 - i)$'i içerir. Tersine, $n$, $I$ içinde bir tam sayı olsun, yani $n = (2 + i)(c + di)$ olsun. Mutlak değerin karesini alın: $n^2 = 5(c^2 + d^2)$. Yani 5, $n^2$'yi böler ve 5 asal olduğu için $n$'yi böler. Böylece $S \cap I = 5\mathbb{Z}$ olur ve $\mathbb{Z}/5 \cong \mathbb{Z}[i]/(2 + i)$ bulunur. @fig:rquo-opening içinde her sınıf, gerçek eksenle $\mathbb{Z}$'nin 5 modülündeki tek bir sınıfında kesişir.
 :::
 
 ::: check chk:rquo-correspondence

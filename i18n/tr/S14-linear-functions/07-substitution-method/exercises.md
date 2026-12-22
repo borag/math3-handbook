@@ -113,6 +113,6 @@ $y = mx + b$, $px + qy = r$ sistemini düşünün. Burada $q \neq 0$ olsun. Yeri
 ## Konuşalım
 
 - Bu bölümdeki kurdeleyle yerine koyma yöntemini bir arkadaşınıza öğretin. $y$'nin yerine neden $2x + 1$ konabileceğini açıklayın.
-- 1. adımda hangi denklemi ve hangi bilinmeyeni kullanacağınıza nasıl karar verirsiniz? Seçimin işi çok kısalttığı bir sistem verin.
+- 1\. adımda hangi denklemi ve hangi bilinmeyeni kullanacağınıza nasıl karar verirsiniz? Seçimin işi çok kısalttığı bir sistem verin.
 - Yerine koyma $x = 0$ ile, $0 = 0$ ile ya da $-6 = 1$ ile bitebilir. Her sonuç, sistem ve iki doğru hakkında ne söyler?
 - Küçük proje: bir niceliği başka bir niceliğe göre veren beş hikâye yazın. Yaşlar, biletler ya da bir tarlanın kenarları gibi konular seçebilirsiniz. Her birini yerine koyma yöntemiyle çözün ve hikâyeleri bir arkadaşınızla değiştirin.

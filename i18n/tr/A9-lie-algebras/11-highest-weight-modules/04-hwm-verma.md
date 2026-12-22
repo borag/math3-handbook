@@ -38,7 +38,7 @@ $\lambda \in H^*$ olsun ve $y_1, \dots, y_N$, $\mathfrak{n}^-$'nin @sec:hwm-high
 ::: proof
 1. $U(\mathfrak{g})$'nin @eq:hwm-pbw-order ile verilen tabanında her eleman bir $y^aw$ çarpımıdır; burada $w = h_1^{b_1} \cdots x_N^{c_N}$, $U(\mathfrak{b})$'nin bir PBW tabanını tarar. Demek ki $U(\mathfrak{g})$'nin her elemanı, hemen hemen hepsi $0$ olan biricik $w_a \in U(\mathfrak{b})$'lerle bir $\sum_a y^aw_a$ toplamıdır. İddia budur.
 
-2. 1. maddeye göre $U(\mathfrak{g}) = \bigoplus_a y^aU(\mathfrak{b})$'dir ve $w \mapsto y^aw$, $U(\mathfrak{b}) \to y^aU(\mathfrak{b})$ sağ modüllerinin bir izomorfizmasıdır. @prop:tnsm-direct-sums ve @prop:tnsm-unit gereğince
+2. 1\. maddeye göre $U(\mathfrak{g}) = \bigoplus_a y^aU(\mathfrak{b})$'dir ve $w \mapsto y^aw$, $U(\mathfrak{b}) \to y^aU(\mathfrak{b})$ sağ modüllerinin bir izomorfizmasıdır. @prop:tnsm-direct-sums ve @prop:tnsm-unit gereğince
 $$ M(\lambda) \cong \bigoplus_a \bigl(U(\mathfrak{b}) \otimes_{U(\mathfrak{b})} \mathbb{C}_\lambda\bigr) \cong \bigoplus_a \mathbb{C}, $$
 burada $y^a \otimes 1$, $a$ toplam terimindeki $1$ sayısına karşılık gelir. Demek ki $y^a \otimes 1 = y^av_\lambda$ vektörleri $M(\lambda)$'nın bir tabanıdır. $U(\mathfrak{n}^-) \to M(\lambda)$, $u \mapsto uv_\lambda$ dönüşümü $y^a$ PBW tabanını bu tabana götürür, dolayısıyla birebir örtendir.
 

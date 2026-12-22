@@ -85,7 +85,7 @@ for s := 0; s < n*n; s++ {
 }
 ```
 
-`torus` paketi $A$'nın $N$ modülündeki mertebesini ve Pisano periyodunu da hesaplar; testleri, $3 \le N \le 120$ için bu üç değerin aynı olduğunu kontrol eder. $5 \times 5$ noktalık ızgarada $0$ sabit noktası bir yörüngedir, diğer $24$ nokta uzunluğu $2$ olan iki yörünge ve uzunluğu $10$ olan iki yörünge oluşturur, yani periyot $10$'dur. $101 \times 101$ piksellik bir resim $25$ adımda geri döner, $100 \times 100$ piksellik bir resim ise ancak $150$ adımdan sonra geri döner.
+`torus` paketi $A$'nın $N$ modülündeki mertebesini ve Pisano periyodunu da hesaplar; testleri, $3 \le N \le 120$ için bu üç değerin aynı olduğunu kontrol eder. $5 \times 5$ noktalık ızgarada $0$ sabit noktası tek başına bir yörüngedir, diğer $24$ nokta uzunluğu $2$ olan iki yörünge ve uzunluğu $10$ olan iki yörünge oluşturur, yani periyot $10$'dur. $101 \times 101$ piksellik bir resim $25$ adımda geri döner, $100 \times 100$ piksellik bir resim ise ancak $150$ adımdan sonra geri döner.
 
 ::: figure fig:sst-cat-periods {fig=n10-sst-cat-periods width=0.7}
 Kedi dönüşümünün $N \times N$ noktalık ızgaradaki periyodu, @alg:sst-cat-period algoritmasıyla $N = 2, \ldots, 120$ için hesaplanmış ve $3N$ doğrusuyla (kesik çizgi) birlikte çizilmiştir. Periyot hiçbir zaman $3N$'yi aşmaz ve yalnızca $N = 10$ ve $N = 50$ için $3N$'ye eşittir. Çok daha küçük olabilir: $N = 101$ için $25$, $N = 144$ için $12$.

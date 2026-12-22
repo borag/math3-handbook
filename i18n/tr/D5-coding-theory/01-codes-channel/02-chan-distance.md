@@ -27,7 +27,7 @@ $$ d(x, z) \le |D(x, y) \cup D(y, z)| \le |D(x, y)| + |D(y, z)| = d(x, y) + d(y,
 
 Bu üç özelliğe sahip bir uzaklığa metrik, bir metriği olan bir kümeye de metrik uzay denir. Demek ki $A^n$, Hamming uzaklığıyla birlikte, $q^n$ noktalı bir metrik uzaydır. 3. madde üçgen eşitsizliğidir. N3 (Gerçek Analiz) aynı metriği bir örnek olarak kullanır.
 
-D1'in $Q_n$ [[hypercube-graph|hiperküpünün]] köşeleri uzunluğu $n$ olan ikili kelimelerdir ve bir yerde farklı olan iki kelime arasında bir ayrıt vardır.
+D1'in $Q_n$ [[hypercube-graph|hiperküpünün]] köşeleri uzunluğu $n$ olan ikili kelimelerdir ve yalnız bir yerde farklı olan iki kelime arasında bir ayrıt vardır.
 
 ::: example ex:chan-cube (Küpte uzaklık)
 $Q_n$'nin iki $x$ ve $y$ köşesinin [[graph-distance|uzaklığı]] $d(x, y)$'dir. $D(x, y)$'nin konumlarını birer birer çevirmek, $x$'ten $y$'ye $d(x, y)$ ayrıtlı bir yoldur. Her ayrıt $d(\cdot, y)$'yi 1 değiştirir, bu yüzden $x$'ten $y$'ye giden her yolun en az $d(x, y)$ ayrıtı vardır. @fig:chan-cube içindeki resimde $000$ ve $111$, aralarındaki uzaklık 3 olan karşılıklı köşelerdir.

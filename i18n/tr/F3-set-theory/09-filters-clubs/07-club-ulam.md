@@ -36,7 +36,7 @@ Bu, *Ulam matrisi*dir ve @fig:club-ulam-matrix içindeki resimde gösterilmişti
 :::
 
 ::: figure fig:club-ulam-matrix {fig=f3-club-ulam-matrix width=0.8}
-Ulam matrisi: her $n \in \omega$ için bir satır ve her $\alpha < \omega_1$ için bir sütun. Bir satırdaki $A_{\alpha, n}$ kümeleri ikişer ikişer ayrıktır. Bir sütundaki kümeler $\beta > \alpha$ olan bütün $\beta$'ları örter. $U$ her sütundan bir küme seçerse, renkli gösterilen seçimlerden ikisi aynı satırdadır.
+Ulam matrisi: her $n \in \omega$ için bir satır ve her $\alpha < \omega_1$ için bir sütun. Aynı satırdaki $A_{\alpha, n}$ kümeleri ikişer ikişer ayrıktır. Aynı sütundaki kümeler $\beta > \alpha$ olan bütün $\beta$'ları örter. $U$ her sütundan birer küme seçerse, renkli gösterilen seçimlerden ikisi aynı satırdadır.
 :::
 
 Demek ki $\omega_1$ üzerindeki club filtresi bir ultrafiltre değildir: @thm:club-club-filter gereğince sayılabilir kesişimler altında kapalıdır ve hiçbir sayılabilir küme içermez. Ulam matrisi daha fazlasını ispatlar. Sabit bir $\alpha$ için $\bigcup_n A_{\alpha, n}$ birleşimi bir kuyruk içerir, bu yüzden durağandır ve Kısım 9.5 gereğince bir $A_{\alpha, n}$ durağandır. Bu $n$'lerin en küçüğünü $n_\alpha$ alın. @prop:cho-countable-union gereğince $\omega_1$ sayılabilir kümelerin sayılabilir bir birleşimi değildir, bu yüzden sayılamaz çoklukta $\alpha$ aynı $n_\alpha$ değerine sahiptir. Bunların $A_{\alpha, n}$ kümeleri ikişer ikişer ayrık ve durağandır. Böylece $\omega_1$, $\aleph_1$ tane ikişer ikişer ayrık durağan kümenin ve arta kalan bir kümenin birleşimidir.

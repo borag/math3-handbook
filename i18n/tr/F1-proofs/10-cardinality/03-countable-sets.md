@@ -55,7 +55,7 @@ Bir $A$ kümesi için aşağıdakiler denktir.
 (3)'ten (2) çıkar. $A$ boş ise boş fonksiyon birebirdir. Değilse $g \colon \mathbb{N} \to A$ örten olsun. $a \in A$ için $g^{-1}(\{a\})$, $\mathbb{N}$'nin boş olmayan bir alt kümesidir, dolayısıyla @thm:well-ordering gereğince bir en küçük elemanı vardır. $f(a)$ bu en küçük eleman olsun. O zaman her $a \in A$ için $g(f(a)) = a$ olur. Yani $g$, $f$'nin bir sol tersidir ve @prop:left-inverse-injective gereğince $f$ birebirdir.
 :::
 
-(3) biçimi liste biçimidir: $g(0), g(1), g(2), \dots$, $A$'nın elemanlarının her birinin en az bir kez göründüğü bir listedir. İspatın son adımı tekrarları kaldırır: her elemanı listedeki ilk yerinde tutar. “İlk yer” seçimi bir kuraldır, bu yüzden ispat seçim aksiyomuna ihtiyaç duymaz.
+\(3) biçimi liste biçimidir: $g(0), g(1), g(2), \dots$, $A$'nın elemanlarının her birinin en az bir kez göründüğü bir listedir. İspatın son adımı tekrarları kaldırır: her elemanı listedeki ilk yerinde tutar. “İlk yer” seçimi bir kuraldır, bu yüzden ispat seçim aksiyomuna ihtiyaç duymaz.
 
 ::: corollary cor:card-subset-countable (Sayılabilir kümelerin alt kümeleri)
 Sayılabilir bir kümenin her alt kümesi sayılabilirdir.

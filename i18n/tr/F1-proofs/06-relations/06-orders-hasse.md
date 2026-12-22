@@ -56,7 +56,7 @@ Bir Hasse diyagramını okumak için şu kuralı kullanın: $a \preceq b$ ancak 
 :::
 
 ::: example ex:rel-hasse-subsets (Üç elemanlı bir kümenin alt kümeleri)
-$\{1, 2, 3\}$ kümesinin sekiz alt kümesini kapsamaya göre sıralayın. Bir $T$ alt kümesi $S$'yi ancak ve ancak $T$, $S$'ye bir eleman eklenerek elde ediliyorsa örter. @fig:hasse-subsets içindeki resim Hasse diyagramını gösterir. Bu, @fig:power-set-cube içindeki küptür ve boş küme en altta olacak biçimde çizilmiştir. $\varnothing$'dan $\{1, 2, 3\}$'e giden her yol üç elemanı bir sırayla ekler, bu yüzden böyle $3! = 6$ yol vardır.
+$\{1, 2, 3\}$ kümesinin sekiz alt kümesini kapsamaya göre sıralayın. Bir $T$ alt kümesi $S$'yi ancak ve ancak $T$, $S$'ye yalnız bir eleman eklenerek elde ediliyorsa örter. @fig:hasse-subsets içindeki resim Hasse diyagramını gösterir. Bu, @fig:power-set-cube içindeki küptür ve boş küme en altta olacak biçimde çizilmiştir. $\varnothing$'dan $\{1, 2, 3\}$'e giden her yol üç elemanı bir sırayla ekler, bu yüzden böyle $3! = 6$ yol vardır.
 :::
 
 ::: figure fig:hasse-subsets {fig=f1-hasse-subsets width=0.45}

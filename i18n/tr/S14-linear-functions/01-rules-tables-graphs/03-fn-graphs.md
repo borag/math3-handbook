@@ -12,7 +12,7 @@ Bir tablo, bir girdi ve çıktısından oluşan birkaç ikiliyi gösterir. Her i
 (a) $x = 0$ ile 4 arasında $y = 3x + 1$ fonksiyonunun noktaları. Kesikli çizgiyle gösterilen her adım 1 sağa ve 3 yukarı gider. (b) $x = 0$ ile 4 arasında $y = x^{2}$ alanının noktaları. Adımlar 1 sağa ve 1, 3, 5, 7 yukarı gider.
 :::
 
-(a) resminde noktalar eşit basamaklı bir merdiven gibi yükselir ve düz bir sıra gibi görünür. (b) resminde basamaklar gittikçe yükselir ve nokta sırası yukarı doğru kıvrılır. Resimlerdeki bu fark, @sec:fn-steps içinde gördüğümüz tablolardaki farktır.
+\(a) resminde noktalar eşit basamaklı bir merdiven gibi yükselir ve düz bir sıra gibi görünür. (b) resminde basamaklar gittikçe yükselir ve nokta sırası yukarı doğru kıvrılır. Resimlerdeki bu fark, @sec:fn-steps içinde gördüğümüz tablolardaki farktır.
 
 ## Grafik üzerindeki noktalar
 

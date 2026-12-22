@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:cmp-practice-strips {fig=s5-cmp-practice-strips width=0.95}
-(a) ile (c) arasında üç şerit çifti. Her çiftteki iki şeridin uzunluğu aynıdır.
+\(a) ile (c) arasında üç şerit çifti. Her çiftteki iki şeridin uzunluğu aynıdır.
 :::
 
 ::: exercise exr:cmp-same-den {level=1}

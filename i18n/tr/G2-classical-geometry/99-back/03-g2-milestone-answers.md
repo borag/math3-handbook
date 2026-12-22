@@ -17,7 +17,7 @@ Bunlar @sec:g2-milestone-check kısmındaki soruların cevaplarıdır. Her cevab
 
 ## Afin geometri ve konikler
 
-5. Evet. Çarpım $2 \cdot (1/2) \cdot 1 = 1$ olduğundan, Ceva teoremine göre üç doğru bir noktada kesişir. Barisentrik koordinatlarda $P = (0 : 1 : 2)$, $Q = (1 : 0 : 2)$ ve $R = (1 : 1 : 0)$'dır. $AP$, $BQ$ ve $CR$ doğruları sırasıyla $(x : 1 : 2)$, $(1 : y : 2)$ ve $(1 : 1 : z)$ noktalarını içerir, bu yüzden $(1 : 1 : 2) = (A + B + 2C)/4$ noktasında kesişirler. (@sec:afg-ceva-menelaus.)
+5. Evet. Çarpım $2 \cdot (1/2) \cdot 1 = 1$ olduğundan, Ceva teoremine göre üç doğru aynı noktada kesişir. Barisentrik koordinatlarda $P = (0 : 1 : 2)$, $Q = (1 : 0 : 2)$ ve $R = (1 : 1 : 0)$'dır. $AP$, $BQ$ ve $CR$ doğruları sırasıyla $(x : 1 : 2)$, $(1 : y : 2)$ ve $(1 : 1 : z)$ noktalarını içerir, bu yüzden $(1 : 1 : 2) = (A + B + 2C)/4$ noktasında kesişirler. (@sec:afg-ceva-menelaus.)
 6. Formun matrisinin satırları $(1, 2)$ ve $(2, 1)$'dir. $(1, 1)$ üzerinde özdeğer $3$, $(1, -1)$ üzerinde özdeğer $-1$'dir. Döndürülmüş koordinatlarda $u = (x + y)/\sqrt{2}$ ve $v = (x - y)/\sqrt{2}$ için denklem $3u^2 - v^2 = 1$ olur. Bu, eksenleri $y = x$ ve $y = -x$ olan bir hiperboldür. Hiperbol için $a \ge b$ gerekmediğinden bu, Öklid normal biçimidir. $u' = \sqrt{3}\, u$ ölçeklemesi afin normal biçimi $u'^2 - v^2 = 1$ verir. (@sec:cnq-euclidean ve @sec:cnq-affine.)
 
 ## Küre ve projektif düzlem

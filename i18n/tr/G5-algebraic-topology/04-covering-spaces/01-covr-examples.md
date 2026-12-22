@@ -37,7 +37,7 @@ $n \ge 1$ olsun. $\mathbb{R}P^n$ projektif uzayı, $x \mapsto -x$ ile etki eden 
 :::
 
 ::: figure fig:covr-sphere-rp2 {fig=g5-covr-sphere-rp2 width=0.85}
-Projektif düzlemin üzerindeki küre. (a) Üç antipodal nokta çiftiyle $S^2$ küresi; her çift, merkezden geçen kesikli bir doğru parçasıyla birleştirilmiştir. Her çift $\mathbb{R}P^2$'nin bir noktasıdır. Kuzey kutbunun çevresindeki küçük bir $V$ kalotu ile karşıt $-V$ kalotu boyalıdır ve $p$ her birini homeomorfizmayla $\mathbb{R}P^2$'nin aynı açık kümesi üzerine gönderir. (b) Kuzey kutbundan güney kutbuna giden yarım büyük çember. Bu, $S^2$'de bir yoldur ve $\mathbb{R}P^2$'deki görüntüsü, bir ilmeğe yükselmeyen bir ilmektir.
+Projektif düzlemin üzerindeki küre. (a) Üç antipodal nokta çiftiyle $S^2$ küresi; her çift, merkezden geçen kesikli bir doğru parçasıyla birleştirilmiştir. Her çift $\mathbb{R}P^2$'nin tek bir noktasıdır. Kuzey kutbunun çevresindeki küçük bir $V$ kalotu ile karşıt $-V$ kalotu boyalıdır ve $p$ her birini homeomorfizmayla $\mathbb{R}P^2$'nin aynı açık kümesi üzerine gönderir. (b) Kuzey kutbundan güney kutbuna giden yarım büyük çember. Bu, $S^2$'de bir yoldur ve $\mathbb{R}P^2$'deki görüntüsü, bir ilmeğe yükselmeyen bir ilmektir.
 :::
 
 ::: example ex:covr-tree (Sekiz şeklinin üzerindeki ağaç)

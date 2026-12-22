@@ -43,7 +43,7 @@ Sistemi toplam ve çarpım yardımıyla çözün.
 :::
 
 ::: exercise exr:sys-n {level=2}
-$y = 2x + n$ doğrusu, $y = x^2$ parabolüyle hangi $n$ sayıları için iki noktada, hangileri için bir noktada kesişir, hangileri için hiç kesişmez? Bir nokta durumunda bu noktayı bulun.
+$y = 2x + n$ doğrusu, $y = x^2$ parabolüyle hangi $n$ sayıları için iki noktada, hangileri için tek bir noktada kesişir, hangileri için hiç kesişmez? Tek bir nokta durumunda bu noktayı bulun.
 :::
 
 ::: exercise exr:sys-k-origin {level=2}

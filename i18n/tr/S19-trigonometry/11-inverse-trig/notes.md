@@ -14,7 +14,7 @@ William Jones 1706'da John Machin'in @eq:atr-machin formülünü, Machin'in hesa
 
 ## Buradan nereye
 
-Bölüm 12, $\sin x = 0.3$ gibi denklemleri çözer. Arksinüs bir çözüm verir, bu çözüm esas değerdir. Sinüsün periyotları da bütün öbür çözümleri verir. N1'de arktanjantın basit bir türevi vardır: $\frac{1}{1 + x^2}$. N1 bu türevden $\arctan x = x - \frac{x^3}{3} + \frac{x^5}{5} - \cdots$ serisini bulur ve Machin formülüyle birlikte bu seri $\pi$ sayısını hesaplar.
+Bölüm 12, $\sin x = 0.3$ gibi denklemleri çözer. Arksinüs tek bir çözüm verir, bu çözüm esas değerdir. Sinüsün periyotları da bütün öbür çözümleri verir. N1'de arktanjantın basit bir türevi vardır: $\frac{1}{1 + x^2}$. N1 bu türevden $\arctan x = x - \frac{x^3}{3} + \frac{x^5}{5} - \cdots$ serisini bulur ve Machin formülüyle birlikte bu seri $\pi$ sayısını hesaplar.
 
 ## Başka kitaplar
 

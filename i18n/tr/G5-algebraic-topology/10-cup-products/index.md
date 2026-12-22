@@ -9,7 +9,7 @@ reviewed_by: ""
 Kozincirler fonksiyonlardır ve bu bölüm onları çarpar. Bu çarpım bir uzayın kohomolojisini bir halka yapar ve bu halka, grupları aynı olan uzayları birbirinden ayırabilir. Simit üzerinde $1$ dereceli iki sınıfın çarpımı iki eğrinin kesiştiği noktaları sayar, $S^1 \vee S^1 \vee S^2$ kama toplamı üzerinde ise böyle çarpımların hepsi $0$'dır (@fig:cup-opening).
 
 ::: figure fig:cup-opening {fig=g5-cup-opening width=0.9}
-(a) Bir noktada kesişen $a$ ve $b$ eğrileriyle $T^2$ simidi. (b) İki çember ile bir kürenin $W = S^1 \vee S^1 \vee S^2$ kama toplamı, $a$ ve $b$ çemberleriyle. İki uzayın da bir $0$-hücresi, iki $1$-hücresi ve bir $2$-hücresi vardır ve homoloji ve kohomoloji grupları aynıdır.
+(a) Tek bir noktada kesişen $a$ ve $b$ eğrileriyle $T^2$ simidi. (b) İki çember ile bir kürenin $W = S^1 \vee S^1 \vee S^2$ kama toplamı, $a$ ve $b$ çemberleriyle. İki uzayın da bir $0$-hücresi, iki $1$-hücresi ve bir $2$-hücresi vardır ve homoloji ve kohomoloji grupları aynıdır.
 :::
 
 Kısım 10.1 soruyu ortaya koyar. Kısım 10.2 kup çarpımını bir simpleksin ön yüzü ve arka yüzüyle tanımlar ve kurallarını ispatlar. Kısım 10.3 yüzeylerin, $\mathbb{R}P^2$'nin ve kama toplamlarının halkalarını hesaplar. Kısım 10.4 çarpımlar için Künneth formülünü ispatlar. Kısım 10.5 projektif uzayların halkalarını bulur. Kısım 10.6, $\mathbb{R}P^n$'nin halkasını kullanarak Borsuk-Ulam teoremini ispatlar ve Kısım 10.7 Hopf değişmezini tanımlar.

@@ -93,7 +93,7 @@ $\mathbf{u}$, $\mathbf{v}$ ve $\mathbf{w}$ birer vektör olsun. O zaman
 Uç uca üç ok. (a) İlk ikisini gruplayın: kesikli ok $\mathbf{u} + \mathbf{v}$'dir. (b) Son ikisini gruplayın: kesikli ok $\mathbf{v} + \mathbf{w}$'dir. İki durumda da toplam $P$'den $Q$'ya gider.
 :::
 
-(b) sayesinde parantezleri bırakıp $\mathbf{u} + \mathbf{v} + \mathbf{w}$ yazabiliriz. (a) ile (b) birlikte, çok sayıda vektörün toplamının terimlerin sırasına bağlı olmadığını söyler. Oklardan oluşan bir yol için üçgen kuralı genişler: $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD} = \overrightarrow{AD}$ ve bu, kaç adım olursa olsun böyle sürer.
+\(b) sayesinde parantezleri bırakıp $\mathbf{u} + \mathbf{v} + \mathbf{w}$ yazabiliriz. (a) ile (b) birlikte, çok sayıda vektörün toplamının terimlerin sırasına bağlı olmadığını söyler. Oklardan oluşan bir yol için üçgen kuralı genişler: $\overrightarrow{AB} + \overrightarrow{BC} + \overrightarrow{CD} = \overrightarrow{AD}$ ve bu, kaç adım olursa olsun böyle sürer.
 
 ## Ters vektörler ve farklar
 

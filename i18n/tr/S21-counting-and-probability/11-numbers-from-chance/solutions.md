@@ -139,7 +139,7 @@ $n = 3$ için 123, 132, 213, 231, 312 ve 321 sıralamalarının rekor sayıları
 :::
 
 ::: hint exr:rvr-chebyshev
-(a) için her çıktıda $X$ ile $a I_A$'yı karşılaştırın; burada $A$, $X \ge a$ olayıdır.
+\(a) için her çıktıda $X$ ile $a I_A$'yı karşılaştırın; burada $A$, $X \ge a$ olayıdır.
 :::
 
 ::: solution exr:rvr-chebyshev

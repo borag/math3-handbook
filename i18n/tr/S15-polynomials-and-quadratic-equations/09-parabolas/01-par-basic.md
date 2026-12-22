@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her $x$ sayısı için bir $y$ sayısı veren kurala fonksiyon denir. $y = 2x + 1$ kuralı, grafiği bir doğru olan bir fonksiyondur. Bu bölümde kuralın içinde bir kare var.
+Her $x$ sayısı için tek bir $y$ sayısı veren kurala fonksiyon denir. $y = 2x + 1$ kuralı, grafiği bir doğru olan bir fonksiyondur. Bu bölümde kuralın içinde bir kare var.
 
 ::: definition def:par-quadratic-function (İkinci dereceden fonksiyon)
 $a$, $b$, $c$ sayıları ve $a \ne 0$ olmak üzere $f(x) = ax^2 + bx + c$ kuralına **ikinci dereceden fonksiyon** denir. Grafiği, $y = ax^2 + bx + c$ eşitliğini sağlayan bütün $(x, y)$ noktalarının kümesidir.

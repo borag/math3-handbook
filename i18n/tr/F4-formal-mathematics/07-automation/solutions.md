@@ -148,7 +148,7 @@ example (n : ℕ) (h : ((n : ℝ) - 1) ^ 2 = 0) : n = 1 := by
   exact_mod_cast this
 ```
 
-(c) için $n = 0$, `ℕ` içinde $0 - 1 = 0$ verir, yani sol taraf $0$, sağ taraf $-1$'dir. (d) içinde `nlinarith` denklemi `ℝ` üzerinde iki eşitsizlikten ispatlar ve `exact_mod_cast` zorlamayı kaldırır.
+\(c) için $n = 0$, `ℕ` içinde $0 - 1 = 0$ verir, yani sol taraf $0$, sağ taraf $-1$'dir. (d) içinde `nlinarith` denklemi `ℝ` üzerinde iki eşitsizlikten ispatlar ve `exact_mod_cast` zorlamayı kaldırır.
 :::
 
 ::: solution exr:auto-gcongr
@@ -343,5 +343,5 @@ Terimler $a, f(a), f^2(a), f^3(a), f^4(a), f^5(a)$'dir ve başlangıçta her bir
 4. $f^5(a) = a$ hipotezi $\{a, f^2(a), f^3(a), f^5(a)\}$ sınıfını oluşturur.
 5. Kongrüans: $f^2(a)$ ve $a$ aynı sınıftadır, bu yüzden $f^3(a)$ ve $f(a)$ da öyledir. Artık altı terimin hepsi tek sınıftadır, yani $f(a) = a$.
 
-Sağlamlık: adımlar üzerinde tümevarımla, bir sınıfın herhangi iki teriminin hipotezlerle ve dört kuralla eşit olduğunu ispatlarız. Başlangıçta her sınıfın bir terimi vardır ve $t = t$ yansımayla geçerlidir. Bir $s = t$ hipoteziyle yapılan birleştirme, $s$'nin sınıfıyla $t$'nin sınıfını birleştirir. İlk sınıftan $u$ ve ikinci sınıftan $v$ için tümevarımla $u = s$ ve $t = v$ geçerlidir ve $u = v$ geçişkenlikle çıkar. Kongrüansla yapılan birleştirme, $f(s)$'nin ve $f(t)$'nin sınıflarını birleştirir, burada $s = t$ tümevarımla geçerlidir; kongrüans $f(s) = f(t)$ verir ve gerisi öncekiyle aynıdır. Simetri, denklemleri öbür yönde verir.
+Sağlamlık: adımlar üzerinde tümevarımla, bir sınıfın herhangi iki teriminin hipotezlerle ve dört kuralla eşit olduğunu ispatlarız. Başlangıçta her sınıfın tek bir terimi vardır ve $t = t$ yansımayla geçerlidir. Bir $s = t$ hipoteziyle yapılan birleştirme, $s$'nin sınıfıyla $t$'nin sınıfını birleştirir. İlk sınıftan $u$ ve ikinci sınıftan $v$ için tümevarımla $u = s$ ve $t = v$ geçerlidir ve $u = v$ geçişkenlikle çıkar. Kongrüansla yapılan birleştirme, $f(s)$'nin ve $f(t)$'nin sınıflarını birleştirir, burada $s = t$ tümevarımla geçerlidir; kongrüans $f(s) = f(t)$ verir ve gerisi öncekiyle aynıdır. Simetri, denklemleri öbür yönde verir.
 :::

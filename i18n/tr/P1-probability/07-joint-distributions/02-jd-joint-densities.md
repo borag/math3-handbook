@@ -42,7 +42,7 @@ $$ p_X(x) = \sum_{y \in S_2} p_{X,Y}(x, y) , \qquad p_Y(y) = \sum_{x \in S_1} p_
 :::
 
 ::: proof
-$\{X = x\}$ olayı, $y \in S_2$ için sayılabilir çoklukta $\{X = x, Y = y\}$ olaylarının ayrık birleşimidir, çünkü $Y$, $S_2$'den bir değer alır. Sayılabilir toplamsallık birinci formülü verir. İkincisi, rollerin yer değiştirmesiyle aynı biçimde elde edilir.
+$\{X = x\}$ olayı, $y \in S_2$ için sayılabilir çoklukta $\{X = x, Y = y\}$ olaylarının ayrık birleşimidir, çünkü $Y$, $S_2$'den tek bir değer alır. Sayılabilir toplamsallık birinci formülü verir. İkincisi, rollerin yer değiştirmesiyle aynı biçimde elde edilir.
 :::
 
 ::: lean prop:jd-marginal-pmf

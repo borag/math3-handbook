@@ -87,7 +87,7 @@ Aynı adımlar $3(x + 2) - x = 2x + 1$ denklemini $0x = -5$ biçimine getirir; b
 $x^2 = 4$ denklemi birinci dereceden değildir, çünkü $x$'in karesini içerir. Bölüm 5'teki hiçbir hamle onu $ax = b$ biçimine getiremez ve teorem uygulanmaz. İki çözümü vardır: $-2$ ve $2$. Birinci dereceden bir denklemin ise tam olarak iki çözümü olamaz.
 :::
 
-Son cümle teoremden çıkar. Birinci dereceden bir denklem $ax = b$ biçimine getirilebilir. $ax = b$ denkleminin ise bir çözümü vardır, hiç çözümü yoktur ya da her sayı çözümdür. Bu yüzden iki ya da üç çözümü olamaz.
+Son cümle teoremden çıkar. Birinci dereceden bir denklem $ax = b$ biçimine getirilebilir. $ax = b$ denkleminin ise ya tek bir çözümü vardır, ya hiç çözümü yoktur ya da her sayı çözümdür. Bu yüzden iki ya da üç çözümü olamaz.
 
 ::: pitfall pit:how-collect-first (Karar vermeden önce toplayın)
 $3x + 2 = x + 2x + 2$ denkleminde iki taraf farklı görünür. Ama sağdaki benzer terimleri toplayın: $x + 2x = 3x$. O zaman denklem $3x + 2 = 3x + 2$ olur; bu bir özdeşliktir. Kaç çözümü olduğuna karar vermeden önce denklemi $ax = b$ biçimine getirin.

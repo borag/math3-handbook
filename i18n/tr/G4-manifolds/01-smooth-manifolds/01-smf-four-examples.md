@@ -30,7 +30,7 @@ Gerçek projektif düzlem $\mathbb{R}P^2$, $\mathbb{R}^3$ içinde $0$'dan geçen
 
 Koordinatlar, doğruların kestiği bir düzlemden gelir. $0$'dan geçen ve $z = 0$ düzleminde olmayan bir doğru, $z = 1$ düzlemiyle tek bir $(s, t, 1)$ noktasında kesişir ve $(s, t)$ o doğrunun koordinatlarıdır. $z \ne 0$ olmak üzere $(x, y, z)$'den geçen doğru $(x/z, y/z)$ koordinatlarını alır. $z = 0$ düzlemindeki doğruların bu dönüşümde koordinatı yoktur. Onlar $x = 1$ düzleminden ya da $y = 1$ düzleminden koordinat alır (@fig:smf-projective). Her doğru bu üç düzlemden en az biriyle kesişir, bu yüzden üç dönüşüm $\mathbb{R}P^2$'yi örter.
 
-@fig:smf-opening (c) içindeki disk, aşağıdan bakılan $z \le 0$ alt yarım küresidir. $0$'dan geçen her doğru kapalı alt yarım küreyle kesişir: doğru yatay değilse bir noktada, yatay ise ekvatorun iki karşıt noktasında. Demek ki $\mathbb{R}P^2$, karşıt sınır noktaları yapıştırılmış kapalı disktir.
+@fig:smf-opening (c) içindeki disk, aşağıdan bakılan $z \le 0$ alt yarım küresidir. $0$'dan geçen her doğru kapalı alt yarım küreyle kesişir: doğru yatay değilse tek bir noktada, yatay ise ekvatorun iki karşıt noktasında. Demek ki $\mathbb{R}P^2$, karşıt sınır noktaları yapıştırılmış kapalı disktir.
 
 ## Dönme grubu
 

@@ -92,7 +92,7 @@ Bir dik vardır. @fig:apl-perps (b)'deki gibi $l$ üzerinde bir $A$ noktası ve 
 Yalnızca bir tane vardır. $P$'den geçen ve $l$'ye dik olan iki farklı doğru @cor:apl-two-perpendiculars uyarınca paralel olurdu. Ama onlar $P$'de kesişir ve paralel doğrular hiç kesişmez.
 :::
 
-İspat genel bir bilgi gösterir: iki paralel doğrudan birini kesen bir doğru öbürünü de keser. Kesmeseydi, bir noktadan öbür doğruya iki paralel olurdu.
+İspat genel bir bilgi gösterir: iki paralel doğrudan birini kesen bir doğru öbürünü de keser. Kesmeseydi, aynı noktadan öbür doğruya iki paralel olurdu.
 
 ::: corollary cor:apl-parallel-transitive (Bir doğruya iki paralel)
 $a \parallel c$ ve $b \parallel c$ ise ve $a$ ile $b$ farklı doğrularsa $a \parallel b$.

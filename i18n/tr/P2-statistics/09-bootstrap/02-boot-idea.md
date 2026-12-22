@@ -28,13 +28,13 @@ Aynı sayımlara $(m_1, \dots, m_n)$ sahip iki yeniden örneklemi aynı sayın. 
 :::
 
 ::: proof
-Bir yeniden örneklem, $m_1 + \dots + m_n = n$ olan $m_i \ge 0$ tam sayılarından oluşan bir vektördür. Onu $n$ yıldız ve $n - 1$ çubuktan oluşan bir sıra olarak yazın: $m_1$ yıldız, bir çubuk, $m_2$ yıldız, bir çubuk ve böyle devam eder. Her vektör $2n - 1$ sembolden oluşan bir sıra verir ve $n$ yıldızlı her sıra bir vektör verir. Bir sıra, $n$ yıldızının $2n - 1$ yer arasındaki yerleriyle belirlenir, bu yüzden $\binom{2n-1}{n}$ sıra vardır.
+Bir yeniden örneklem, $m_1 + \dots + m_n = n$ olan $m_i \ge 0$ tam sayılarından oluşan bir vektördür. Onu $n$ yıldız ve $n - 1$ çubuktan oluşan bir sıra olarak yazın: $m_1$ yıldız, bir çubuk, $m_2$ yıldız, bir çubuk ve böyle devam eder. Her vektör $2n - 1$ sembolden oluşan tek bir sıra verir ve $n$ yıldızlı her sıra tek bir vektör verir. Bir sıra, $n$ yıldızının $2n - 1$ yer arasındaki yerleriyle belirlenir, bu yüzden $\binom{2n-1}{n}$ sıra vardır.
 :::
 
 $n = 3$ için 10, $n = 10$ için 92 378 ve $n = 20$ için yaklaşık $6.9 \cdot 10^{10}$ ayrı yeniden örneklem vardır. En olası yeniden örneklem, bütün sayımları 1 olan verinin kendisidir, ama onun bile olasılığı küçüktür: $\frac{n!}{n^n}$, yani $n = 10$ için $0.00036$.
 
 ::: example ex:boot-three-points (Üç noktanın bütün yeniden örneklemleri)
-$\bar x = 3$ ve $\hat\sigma^2 = \frac{4 + 1 + 9}{3} = \frac{14}{3}$ olan 1, 2, 6 verisini alın. @eq:boot-multinomial ile 1, 2, 6 yeniden örnekleminin olasılığı $\frac{3!}{27} = \frac{6}{27}$'dir. Sayımları herhangi bir sırayla 2, 1, 0 olan bir yeniden örneklemin olasılığı $\frac{3}{27}$, bir değeri üç kez içeren bir yeniden örneklemin olasılığı $\frac{1}{27}$'dir. @fig:boot-exact-n3 on yeniden örneklem ortalamasını gösteriyor. $\bar x^*$'ın bootstrap dağılımının ortalaması şudur:
+$\bar x = 3$ ve $\hat\sigma^2 = \frac{4 + 1 + 9}{3} = \frac{14}{3}$ olan 1, 2, 6 verisini alın. @eq:boot-multinomial ile 1, 2, 6 yeniden örnekleminin olasılığı $\frac{3!}{27} = \frac{6}{27}$'dir. Sayımları herhangi bir sırayla 2, 1, 0 olan bir yeniden örneklemin olasılığı $\frac{3}{27}$, aynı değeri üç kez içeren bir yeniden örneklemin olasılığı $\frac{1}{27}$'dir. @fig:boot-exact-n3 on yeniden örneklem ortalamasını gösteriyor. $\bar x^*$'ın bootstrap dağılımının ortalaması şudur:
 $$ E^* \bar X^* = \tfrac{1}{27}\big( 1 + 2 + 6 \big) + \tfrac{3}{27}\big( \tfrac43 + \tfrac53 + \tfrac83 + \tfrac{10}{3} + \tfrac{13}{3} + \tfrac{14}{3} \big) + \tfrac{6}{27} \cdot 3 = 3 $$
 Varyansı ise $\frac{14}{9} = \frac{\hat\sigma^2}{3}$'tür. Bu bir rastlantı değildir: $X_j^*$ değişkenleri $P^*$ altında ortalaması $\bar x$ ve varyansı $\hat\sigma^2$ olan b.a.d. değişkenlerdir, bu yüzden her veri kümesi için $E^* \bar X^* = \bar x$ ve $\operatorname{Var}^* \bar X^* = \frac{\hat\sigma^2}{n}$ olur.
 :::

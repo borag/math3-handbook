@@ -71,7 +71,7 @@ $X$, sonlu bir simpleksel kompleksin bağlantılı bir retraktı olsun.
 :::
 
 ::: exercise exr:lef-klein {level=2}
-$K$ Klein şişesi, yani bir köşesi olan, $a b a b^{-1}$ kelimesiyle kare olsun.
+$K$ Klein şişesi, yani tek bir köşesi olan, $a b a b^{-1}$ kelimesiyle kare olsun.
 
 1. $H_1(K; \mathbb{Q}) \cong \mathbb{Q}$'yu $t$ ile çarpan bir $f$ dönüşümü için $L(f) = 1 - t$ olduğunu gösterin.
 2. Karenin, $x$ koordinatı $a$ boyunca olmak üzere, $(x, y) \mapsto (x + \frac{1}{2}, y)$ dönüşümü, $K$'nin bir dönüşümünü indükler. Bunun sabit noktası olmadığını gösterin ve $t$'yi bulun.

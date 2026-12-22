@@ -58,7 +58,7 @@ Bir ordinale izomorf olan doğrusal sıralama bir iyi sıralamadır, bu yüzden 
 Sonlu $\beta = n$ için, $F(n, \omega)$ içindeki bir fonksiyon, son bileşenden geriye doğru karşılaştırılan $(k_0, \dots, k_{n - 1})$ doğal sayı listesidir. Yani $\omega^n$, bu sıralamadaki $\mathbb{N}^n$ kümesinin tipidir. @fig:oar-finite-support içindeki resim $\omega^3$'ü gösterir. $\beta = \omega$ için $F(\omega, \omega)$ kümesi, belli bir konumdan itibaren $0$ olan doğal sayı dizilerini içerir ve tipi $\omega^\omega$'dır.
 
 ::: figure fig:oar-finite-support {fig=f3-oar-finite-support width=0.95}
-$\omega^3$ ordinali, $(k_0, k_1, k_2)$ doğal sayı listeleri olarak gösterilmiştir. Karşılaştırma önce $k_2$ ile, sonra $k_1$ ile, sonra $k_0$ ile yapılır. Her blok $k_2$'nin bir değerine ait listeleri içerir. Bir blokta her satır $k_1$'in bir değerine ait listeleri içerir. Bir satır boyunca $k_0$ artar. Yalnızca ilk değerler çizilmiştir.
+$\omega^3$ ordinali, $(k_0, k_1, k_2)$ doğal sayı listeleri olarak gösterilmiştir. Karşılaştırma önce $k_2$ ile, sonra $k_1$ ile, sonra $k_0$ ile yapılır. Her blok $k_2$'nin tek bir değerine ait listeleri içerir. Bir blokta her satır $k_1$'in tek bir değerine ait listeleri içerir. Bir satır boyunca $k_0$ artar. Yalnızca ilk değerler çizilmiştir.
 :::
 
 ## Üs alma yasaları

@@ -57,7 +57,7 @@ $f \colon \{a\} \to H$ olsun ve $f(a) = h$ olsun. $\langle h \rangle$ alt grubu 
 :::
 
 ::: solution exr:aft-subobjects-count
-$\mathbb{Z}/12$'nin alt nesneleri alt gruplarıdır. Devirli bir grubun mertebesinin her böleni için bir alt grubu vardır, bu yüzden $6$ alt nesne vardır: mertebeleri $1, 2, 3, 4, 6, 12$ olan alt gruplar.
+$\mathbb{Z}/12$'nin alt nesneleri alt gruplarıdır. Devirli bir grubun mertebesinin her böleni için tek bir alt grubu vardır, bu yüzden $6$ alt nesne vardır: mertebeleri $1, 2, 3, 4, 6, 12$ olan alt gruplar.
 
 $2$ noktalı aşikâr topolojili $X$ uzayı için bir alt nesne, alt uzay topolojisini içeren bir topolojiyle verilmiş bir $A$ alt kümesidir. Alt uzay topolojisi aşikârdır. Boş kümenin $1$ topolojisi, $2$ tek elemanlı kümenin her birinin $1$ topolojisi, $X$'in kendisinin ise $4$ topolojisi vardır: aşikâr, ayrık ve iki Sierpiński topolojisi. Böylece $7$ alt nesne vardır.
 :::

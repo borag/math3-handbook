@@ -41,7 +41,7 @@ $$ g_+ = \max\Big(0, 1 - \frac{d_+}{\varepsilon}\Big) , \qquad g_- = \min\Big(1,
 Uzaklık fonksiyonları süreklidir ve bunların periyodu $1$'dir. O zaman $g_- \le \chi \le g_+$ olur, $E$'ye uzaklığı en az $\varepsilon$ olan yerde $g_+ = 0$'dır ve $[a + \varepsilon, b - \varepsilon]$ üzerinde $g_- = 1$'dir. Demek ki $I(g_+) \le b - a + 2\varepsilon$ ve $I(g_-) \ge b - a - 2\varepsilon$ olur. Monotonluk gereğince $\operatorname{av}_N(g_-) \le \frac1N \# \{ n \le N : x_n \in E \} \le \operatorname{av}_N(g_+)$ olur. $N \to \infty$ alıp $g_\pm$ için (2)'yi kullanınca, ortadaki terimin her yığılma noktası $[b - a - 2\varepsilon, b - a + 2\varepsilon]$ içindedir. $\varepsilon$ keyfî olduğundan oran $b - a$'ya yakınsar.
 :::
 
-(1) ile (3)'ün denkliğine **Weyl ölçütü** (Weyl's criterion) denir [@weyl1916]. Bu ölçüt sonsuz sayıda aralığın yerine sayılabilir çoklukta toplam koyar ve her toplam cebirle kestirilebilir.
+\(1) ile (3)'ün denkliğine **Weyl ölçütü** (Weyl's criterion) denir [@weyl1916]. Bu ölçüt sonsuz sayıda aralığın yerine sayılabilir çoklukta toplam koyar ve her toplam cebirle kestirilebilir.
 
 ## Bir sayının katları
 

@@ -28,7 +28,7 @@ Basamak büyüdükçe yuvarlanmış sayı daha sade olur ve kesin sayıdan daha 
 (a) $24\,873$, $20\,000$ ile $30\,000$ arasındadır ve $20\,000$'e daha yakındır. (b) $658\,300$, $600\,000$ ile $700\,000$ arasındadır ve $700\,000$'e daha yakındır. (c) $3\,040\,500$, $3\,000\,000$ ile $4\,000\,000$ arasındadır ve $3\,000\,000$'e daha yakındır.
 :::
 
-(a) resminde $24\,873$ ortadaki $25\,000$'den öncedir. Bu yüzden en yakın on binliğe yuvarlanınca $20\,000$ olur. (b) resminde $658\,300$ ortadaki $650\,000$'i geçmiştir. On binler basamağındaki rakam 5'tir, bu yüzden en yakın yüz binliğe yukarı yuvarlanıp $700\,000$ olur. (c) resminde $3\,040\,500$'ün yüz binler basamağındaki rakam 0'dır, bu yüzden en yakın milyona aşağı yuvarlanıp $3\,000\,000$ olur.
+\(a) resminde $24\,873$ ortadaki $25\,000$'den öncedir. Bu yüzden en yakın on binliğe yuvarlanınca $20\,000$ olur. (b) resminde $658\,300$ ortadaki $650\,000$'i geçmiştir. On binler basamağındaki rakam 5'tir, bu yüzden en yakın yüz binliğe yukarı yuvarlanıp $700\,000$ olur. (c) resminde $3\,040\,500$'ün yüz binler basamağındaki rakam 0'dır, bu yüzden en yakın milyona aşağı yuvarlanıp $3\,000\,000$ olur.
 
 ::: example ex:rnd4-city (Bir şehir)
 Bir şehirde $3\,040\,500$ kişi yaşıyor. Bu sayıyı en yakın yüz binliğe ve en yakın on binliğe yuvarlayın.

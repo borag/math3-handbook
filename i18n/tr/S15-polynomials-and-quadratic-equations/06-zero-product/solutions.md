@@ -129,7 +129,7 @@ $x^4 - 10x^2 + 9 = (x^2 - 1)(x^2 - 9) = (x - 1)(x + 1)(x - 3)(x + 3) = 0$ denkle
 :::
 
 ::: hint exr:zp-throw-model
-(a) şıkkında bütün terimleri bir tarafa alın ve 5'e bölün. (b) şıkkında top $t = 0$ anında ve (a) şıkkındaki zamanda geri döndüğünde aynı 0 yüksekliğindedir.
+\(a) şıkkında bütün terimleri bir tarafa alın ve 5'e bölün. (b) şıkkında top $t = 0$ anında ve (a) şıkkındaki zamanda geri döndüğünde aynı 0 yüksekliğindedir.
 :::
 
 ::: solution exr:zp-throw-model
@@ -157,7 +157,7 @@ Bu, @prop:zp-at-most-two ile çelişmez. Açtığımızda denklemde $x^4$ terimi
 :::
 
 ::: hint exr:zp-clock
-(b) şıkkında saatteki on iki saatin her birinin karesini alın. (c) şıkkında ispatın @thm:zp-zero-product teoremini kullanan adımını bulun.
+\(b) şıkkında saatteki on iki saatin her birinin karesini alın. (c) şıkkında ispatın @thm:zp-zero-product teoremini kullanan adımını bulun.
 :::
 
 ::: solution exr:zp-clock
@@ -169,7 +169,7 @@ Bu, @prop:zp-at-most-two ile çelişmez. Açtığımızda denklemde $x^4$ terimi
 :::
 
 ::: hint exr:zp-babylonian
-(b) şıkkında kareköke $m$ deyin, böylece $m^2 = \frac{d^2}{4} + A$ olur. O zaman $x + d = m + \frac{d}{2}$ olur ve iki kare farkını kullanabilirsiniz.
+\(b) şıkkında kareköke $m$ deyin, böylece $m^2 = \frac{d^2}{4} + A$ olur. O zaman $x + d = m + \frac{d}{2}$ olur ve iki kare farkını kullanabilirsiniz.
 :::
 
 ::: solution exr:zp-babylonian

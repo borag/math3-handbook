@@ -66,7 +66,7 @@ reviewed_by: ""
 ::: solution exr:lbl-cycles-three
 1. $A = \exp(x + x^2/2 + x^3/3)$, bu yüzden @lem:smb-exp-log gereğince $A' = (1 + x + x^2) A$. $x^n/n!$'in katsayısı indirgeme bağıntısını verir.
 2. $1, 1, 2, 6, 18, 66, 276, 1212$.
-3. $[5]$ kümesinin bir 4-devir içeren bir permütasyonunun bir sabit noktası vardır, bu yüzden bunlardan $5 \cdot 3! = 30$ tane vardır; ayrıca $4! = 24$ tane 5-devir vardır. Böylece $a_5 = 120 - 30 - 24 = 66$.
+3. $[5]$ kümesinin bir 4-devir içeren bir permütasyonunun tek bir sabit noktası vardır, bu yüzden bunlardan $5 \cdot 3! = 30$ tane vardır; ayrıca $4! = 24$ tane 5-devir vardır. Böylece $a_5 = 120 - 30 - 24 = 66$.
 :::
 
 ::: solution exr:lbl-blocks-two-three

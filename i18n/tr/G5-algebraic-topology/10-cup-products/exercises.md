@@ -151,6 +151,6 @@ Whitney, köşeleri sıralı bir simpleksel kompleks üzerindeki kozincirlerin �
 Hopf değişmezini iki noktanın ters görüntülerinin bağlanma sayılarıyla tanımladı.
 
 1. $h^{-1}([1 : 0])$ ve $h^{-1}([0 : 1])$'in $S^3$'teki $C_1 = \{ (\lambda, 0) \}$ ve $C_2 = \{ (0, \lambda) \}$ çemberleri olduğunu gösterin.
-2. $(0, -1) \in \mathbb{C}^2$'den stereografik izdüşüm, $C_2$'nin o nokta dışındaki kısmını bir doğruya, $C_1$'i ise bir çembere gönderir. Doğrunun, çemberin sınırladığı bir diskle bir noktada kesiştiğini gösterin.
+2. $(0, -1) \in \mathbb{C}^2$'den stereografik izdüşüm, $C_2$'nin o nokta dışındaki kısmını bir doğruya, $C_1$'i ise bir çembere gönderir. Doğrunun, çemberin sınırladığı bir diskle tek bir noktada kesiştiğini gösterin.
 3. $S^3 \setminus C_1$'in $C_2$ üzerine bir deformasyon retraksiyonu olduğunu gösterin ve $C_2$'nin, $C_1$'in tümleyeninde bir noktaya büzülemeyeceği sonucunu çıkarın.
 :::

@@ -49,7 +49,7 @@ $$ x^n = \sum_{k=1}^{n} A(n, k) \binom{x + k - 1}{n} . $$ {#eq:pst-worpitzky}
 
 Bir $f$ kelimesi için $w(f)$, $1, \dots, n$ yerlerini harflerinin sırasıyla, eşit harfleri olan yerleri artan sırada dizen permütasyon olsun. Böylece $f(w_1) \le f(w_2) \le \dots \le f(w_n)$ olur. $w_i > w_{i+1}$ bir iniş ise $f(w_i)$ ve $f(w_{i+1})$ harfleri eşit olamaz, çünkü eşit harflerin yerleri sırasını korur. Böylece şu koşullar sağlanır:
 $$ f(w_1) \le f(w_2) \le \dots \le f(w_n), \quad \text{ve } f(w_i) < f(w_{i+1}) \text{, şu permütasyonun her } i \text{ inişi için: } w . $$ {#eq:pst-compatible}
-Tersine, her $w$ permütasyonu için, $[x]$ içinde $w$'nin inişlerinde $a_i < a_{i+1}$ olan her $a_1 \le \dots \le a_n$ dizisi bir kelime verir: $f(w_i) = a_i$; bu kelime için $w(f) = w$ olur.
+Tersine, her $w$ permütasyonu için, $[x]$ içinde $w$'nin inişlerinde $a_i < a_{i+1}$ olan her $a_1 \le \dots \le a_n$ dizisi tek bir kelime verir: $f(w_i) = a_i$; bu kelime için $w(f) = w$ olur.
 
 $d$ inişli bir $w$ sabitleyin. $a_i$'den $w$'nin $i$ yerinden önceki inişlerinin sayısını çıkarın. Bu, @eq:pst-compatible dizilerini $1 \le b_1 \le \dots \le b_n \le x - d$ dizilerine çevirir ve tersi de geçerlidir. @thm:stars-and-bars gereğince bunlar, $[x - d]$ kümesinin $n$ büyüklüğündeki çoklu kümeleri olarak $\binom{x - d + n - 1}{n}$ tanedir ve $x \le d$ olduğunda bu binom katsayısı 0'dır. Böylece şu eşitlik vardır:
 $$ x^n = \sum_{w \in S_n} \binom{x - \operatorname{des}(w) + n - 1}{n} = \sum_{k=1}^{n} A(n, k) \binom{x + n - k}{n} . $$

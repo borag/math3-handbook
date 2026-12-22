@@ -41,7 +41,7 @@ $K_{-1}$ bazilikası, yani $|f^{40}(z)| = 2$ eğrisinin içi. Dolu noktalar: $0 
 
 Periyot $3$ için $f^3(0) = 0$ olmasını isteriz. $0$'ın yörüngesi $c$, $c^2 + c$, $(c^2 + c)^2 + c$ noktalarıdır ve şu eşitlik vardır:
 $$ (c^2 + c)^2 + c = c\,(c^3 + 2c^2 + c + 1) . $$
-$c = 0$ kökü bir sabit nokta verir. Üçüncü dereceden polinomun bir gerçek kökü ve birbirinin eşleniği iki karmaşık kökü vardır. Go paketi bunları Newton yöntemiyle $c = -0.1226 \pm 0.7449 i$ ve $c = -1.7549$ olarak bulur. İlk ikisi tavşanlardır, üçüncüsü ise @sec:jul-mandelbrot kısmında gerçek sayı doğrusu üzerinde karşılaşacağımız uçaktır.
+$c = 0$ kökü bir sabit nokta verir. Üçüncü dereceden polinomun tek bir gerçek kökü ve birbirinin eşleniği iki karmaşık kökü vardır. Go paketi bunları Newton yöntemiyle $c = -0.1226 \pm 0.7449 i$ ve $c = -1.7549$ olarak bulur. İlk ikisi tavşanlardır, üçüncüsü ise @sec:jul-mandelbrot kısmında gerçek sayı doğrusu üzerinde karşılaşacağımız uçaktır.
 
 @fig:jul-rabbit içindeki resim, $\operatorname{Im} c > 0$ olan tavşanı gösterir. $0 \to c \to c^2 + c \to 0$ çevrimi süperçekendir ve baş ile iki kulak olmak üzere üç açık bölge şu sabit noktada buluşur:
 $$ \alpha = \tfrac12 - \sqrt{\tfrac14 - c} = -0.276338 + 0.479728 i . $$

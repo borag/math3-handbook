@@ -39,7 +39,7 @@ $P$'den $Q$'ya dört yol, $Q$'dan $R$'ye üç yol, $P$'den $R$'ye doğrudan iki 
 :::
 
 ::: exercise exr:mpr-divisors-count {level=2}
-(a) $360 = 2^3 \cdot 3^2 \cdot 5$ sayısının, (b) $10^6$ sayısının kaç pozitif böleni vardır? 360'ın bölenlerinden kaçı tek sayıdır?
+\(a) $360 = 2^3 \cdot 3^2 \cdot 5$ sayısının, (b) $10^6$ sayısının kaç pozitif böleni vardır? 360'ın bölenlerinden kaçı tek sayıdır?
 :::
 
 ::: exercise exr:mpr-flags {level=2}

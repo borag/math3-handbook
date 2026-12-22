@@ -60,7 +60,7 @@ Her satır aynı örüntüyü verir. Ama üç satır bir ispat değildir. Bölü
 (a) $C$ köşesindeki açı dardır. $C$ köşesinde birleşen kenarlar üzerindeki karelerin alanları 10 ve 16'dır, üçüncü kenar üzerindeki karenin alanı 18'dir. (b) $C$ köşesindeki açı geniştir. Alanlar 5, 16 ve 29'dur.
 :::
 
-(a) için $10 + 16 = 26$ olur ve bu 18'den büyüktür. (b) için $5 + 16 = 21$ olur ve bu 29'dan küçüktür. Demek ki örüntü her üçgen için doğru değildir. Örüntü için dik açı gerekir. @sec:pyth-converse bu iki üçgene geri dönüyor.
+\(a) için $10 + 16 = 26$ olur ve bu 18'den büyüktür. (b) için $5 + 16 = 21$ olur ve bu 29'dan küçüktür. Demek ki örüntü her üçgen için doğru değildir. Örüntü için dik açı gerekir. @sec:pyth-converse bu iki üçgene geri dönüyor.
 
 ::: check chk:pyth-squares
 1. $PQR$ dik üçgeninin dik açısı $Q$ köşesindedir. Hipotenüs hangi kenardır? Dik kenarlar hangileridir?

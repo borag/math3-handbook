@@ -40,7 +40,7 @@ $N \ge 1$ olsun. $\Gamma_0(N)$ için ağırlığı 2 olan bir **modüler form** 
 Bunlar bir $M_2(\Gamma_0(N))$ karmaşık vektör uzayı oluşturur.
 :::
 
-(b) koşulu $f$'yi her sivri ucun yakınında denetler: $\gamma$, $\infty$'u $\gamma\infty = a/c$ sivri ucuna taşır, bu yüzden $\infty$ yakınındaki $j(\gamma, \tau)^{-2}f(\gamma\tau)$, $a/c$ yakınındaki $f$'yi betimler. $T \in \Gamma_0(N)$ ve $j(T, \tau) = 1$ olduğundan (a) koşulu $f(\tau + 1) = f(\tau)$ verir. $q = e^{2\pi i\tau}$ alın; bu, $\mathbb{H}$'yi $0 < |q| < 1$ delinmiş diski üzerine dönüştürür ve $\tau$ ile $\tau + 1$'i özdeşleştirir. Demek ki delinmiş disk üzerinde holomorf bir $\tilde{f}$ fonksiyonu için $f(\tau) = \tilde{f}(q)$ olur. $\gamma = I$ ile (b) gereğince $\tilde{f}$, $q = 0$ yakınında sınırlıdır ve N5'teki, kaldırılabilir tekil noktalar hakkındaki Riemann teoremi onu 0'a genişletir. Taylor serisi $q$-açılımını verir:
+\(b) koşulu $f$'yi her sivri ucun yakınında denetler: $\gamma$, $\infty$'u $\gamma\infty = a/c$ sivri ucuna taşır, bu yüzden $\infty$ yakınındaki $j(\gamma, \tau)^{-2}f(\gamma\tau)$, $a/c$ yakınındaki $f$'yi betimler. $T \in \Gamma_0(N)$ ve $j(T, \tau) = 1$ olduğundan (a) koşulu $f(\tau + 1) = f(\tau)$ verir. $q = e^{2\pi i\tau}$ alın; bu, $\mathbb{H}$'yi $0 < |q| < 1$ delinmiş diski üzerine dönüştürür ve $\tau$ ile $\tau + 1$'i özdeşleştirir. Demek ki delinmiş disk üzerinde holomorf bir $\tilde{f}$ fonksiyonu için $f(\tau) = \tilde{f}(q)$ olur. $\gamma = I$ ile (b) gereğince $\tilde{f}$, $q = 0$ yakınında sınırlıdır ve N5'teki, kaldırılabilir tekil noktalar hakkındaki Riemann teoremi onu 0'a genişletir. Taylor serisi $q$-açılımını verir:
 $$ f(\tau) = \sum_{n \ge 0} b_n q^n , $$ {#eq:bsdm-q-expansion}
 bu açılım her $\tau \in \mathbb{H}$ için yakınsar.
 

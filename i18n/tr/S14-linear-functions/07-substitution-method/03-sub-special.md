@@ -67,7 +67,7 @@ Demek ki her $(x, 2x + 3)$ ikilisi bir çözümdür: örneğin $(0, 3)$, $(1, 5)
 Durum 3'te cevabı yazmak için ikilileri bir harfle verin: “bütün $(x, 2x + 3)$ ikilileri”. “Sonsuz çoklukta” sözcükleri hangi ikililer olduğunu söylemez.
 
 ::: example ex:sub-zero-answer (Örnek olmayan bir durum: x = 0)
-$y = x + 2$, $3x + y = 2$ sistemini çözün. Yerine koyma $3x + (x + 2) = 2$ verir, yani $4x = 0$ ve $x = 0$ olur. Sonra $y = 2$ çıkar. Bu sistemin bir çözümü vardır: $(0, 2)$. $4x = 0$ denklemi özel bir durum değildir: $x$'in katsayısı 4'tür, 0 değil. 0 sayısı burada başka herhangi bir sayı gibi bir çözümdür.
+$y = x + 2$, $3x + y = 2$ sistemini çözün. Yerine koyma $3x + (x + 2) = 2$ verir, yani $4x = 0$ ve $x = 0$ olur. Sonra $y = 2$ çıkar. Bu sistemin tek bir çözümü vardır: $(0, 2)$. $4x = 0$ denklemi özel bir durum değildir: $x$'in katsayısı 4'tür, 0 değil. 0 sayısı burada başka herhangi bir sayı gibi bir çözümdür.
 :::
 
 ::: pitfall pit:sub-zero (0 = 0 eşitliğini x = 0 diye okumak)

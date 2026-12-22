@@ -82,7 +82,7 @@ $x^4 + 1$ polinomunun $p < 50$ asalları modülünde çarpanlarına ayrılması.
 $$ (x^2 - i)(x^2 + i) , \qquad (x^2 + \sqrt 2 x + 1)(x^2 - \sqrt 2 x + 1) , \qquad (x^2 + \sqrt{-2} x - 1)(x^2 - \sqrt{-2} x - 1) . $$
 Bunlar $\sqrt{-1}$, $\sqrt 2$ ya da $\sqrt{-2}$ ister. Bunların hiçbiri rasyonel değildir, bu yüzden $x^4 + 1$ polinomu $\mathbb{Q}$ üzerinde indirgenemezdir. Ama her asal modülünde bunlardan biri vardır. A5, Galois teorisiyle genel bir biçimini ispatlar: Galois grubu bütün köklerden geçen bir devir içermeyen, $\mathbb{Q}$ üzerindeki bir polinom, diskriminantını bölmeyen her asal modülünde indirgenebilirdir. $x^4 + 1$ için Galois grubunun dört elemanı vardır ve mertebesi 4 olan hiçbir eleman yoktur.
 
-Aynısı, $\sqrt 2 + \sqrt 3$ kökünü taşıyan $x^4 - 10x^2 + 1$ polinomu için de olur (@exr:irrt-biquadratic). Buna karşılık $x^5 - x - 1$ polinomu $3$ modülünde indirgenemezdir, yani bu polinom için bir asal sayı yeter.
+Aynısı, $\sqrt 2 + \sqrt 3$ kökünü taşıyan $x^4 - 10x^2 + 1$ polinomu için de olur (@exr:irrt-biquadratic). Buna karşılık $x^5 - x - 1$ polinomu $3$ modülünde indirgenemezdir, yani bu polinom için tek bir asal sayı yeter.
 
 ::: check chk:irrt-x4-plus-1
 1. $x^4 + 1$ polinomunun $11$ modülünde, ispatın verdiği çarpanlara ayrılışını bulun.

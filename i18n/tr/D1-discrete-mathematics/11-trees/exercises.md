@@ -54,7 +54,7 @@ $G$, $n$ köşeli, $m$ ayrıtlı ve $c$ bileşenli bir çizge olsun.
 Bağlantılı bir çizgenin $v$ köşesinin dış merkezliği, bütün $u$ köşeleri üzerinden en büyük $d(v, u)$ uzaklığıdır. Merkez, dış merkezliği en küçük olan köşelerin kümesidir.
 
 1. $T$, en az 3 köşeli bir ağaç olsun ve $T'$, $T$'den bütün yapraklar çıkarılarak elde edilen ağaç olsun. $T$ ile $T'$'nin merkezlerinin aynı olduğunu gösterin.
-2. Bir ağacın merkezinin bir köşe ya da iki komşu köşe olduğunu çıkarın.
+2. Bir ağacın merkezinin tek bir köşe ya da iki komşu köşe olduğunu çıkarın.
 3. Merkezi üç köşeden oluşan bağlantılı bir çizge verin.
 :::
 

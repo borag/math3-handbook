@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:logi-kneading
-1. $RRR\ldots$ daha büyüktür: ortak kısım $RR$'de iki $R$ harfi vardır ve $L < R$. $RLLL\ldots$ daha büyüktür: ortak kısım $RLL$'de bir $R$ harfi vardır, bu yüzden dördüncü harflerin sırası ters döner.
+1. $RRR\ldots$ daha büyüktür: ortak kısım $RR$'de iki $R$ harfi vardır ve $L < R$. $RLLL\ldots$ daha büyüktür: ortak kısım $RLL$'de tek bir $R$ harfi vardır, bu yüzden dördüncü harflerin sırası ters döner.
 2. @thm:logi-global ispatı, $f_\mu$ dönüşümünün $I = [\frac12, \frac{\mu}{4}]$ aralığını kendi içine gönderdiğini gösterir, yani her $k$ için $f_\mu^k(\frac12) \ge \frac12$. Bir $k \ge 1$ için eşitlik, $\frac12$ noktasını sabit nokta olmayan bir çevrime koyardı, çünkü $f_\mu(\frac12) = \frac{\mu}{4} > \frac12$. $\mu \le 3$ için bütün yörüngeler sabit noktalara yakınsar, bu yüzden böyle bir çevrim yoktur. Dolayısıyla her harf $R$'dir.
 3. $W_3 = RLRRRLR$ içinde beş $R$ harfi vardır, bu yüzden $x = L$ ve $W_4 = RLRRRLR\,L\,RLRRRLR$.
 :::

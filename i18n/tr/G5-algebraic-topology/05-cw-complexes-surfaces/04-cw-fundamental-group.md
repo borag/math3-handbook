@@ -75,7 +75,7 @@ $X$, boyutu en çok $1$ olan bağlantılı bir CW kompleksi ve $T$ bir maksimal 
 :::
 
 ::: proof
-$T$ ağacı bir alt çizgedir, bu yüzden bir alt komplekstir. @exr:svk-tree-contractible gereğince, sonlu olduğunda da @lem:htpy-tree gereğince, büzülebilirdir. @prop:cw-quotient-contractible gereğince $X \to X/T$ bölüm dönüşümü bir homotopi denkliğidir. Ağaç bütün köşeleri içerir, bu yüzden $X/T$'nin bir köşesi vardır ve $T$'nin dışındaki her ayrıt, bu köşeden geçen bir çember olur (@prop:spq-circle).
+$T$ ağacı bir alt çizgedir, bu yüzden bir alt komplekstir. @exr:svk-tree-contractible gereğince, sonlu olduğunda da @lem:htpy-tree gereğince, büzülebilirdir. @prop:cw-quotient-contractible gereğince $X \to X/T$ bölüm dönüşümü bir homotopi denkliğidir. Ağaç bütün köşeleri içerir, bu yüzden $X/T$'nin tek bir köşesi vardır ve $T$'nin dışındaki her ayrıt, bu köşeden geçen bir çember olur (@prop:spq-circle).
 :::
 
 Bu, @def:svk-bouquet tanımından sonraki açıklamadır; artık homotopi genişleme özelliği aynı anda bütün ayrıtlar için ispatlanmıştır. $V$ köşeli ve $E$ ayrıtlı sonlu bir çizge için buketin, @cor:svk-graph-rank sonucundaki gibi, $E - V + 1$ çemberi vardır. $F_2$'nin Cayley çizgesi bir ağaçtır, bu yüzden büzülebilirdir ve buket bir noktadır.

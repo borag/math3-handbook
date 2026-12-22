@@ -12,7 +12,7 @@ Kartlardaki üç denklemi alın: $2x + 3 = 5$, $2x + 3 = 2x + 5$ ve $2(x + 3) = 
 Her denklemin iki tarafı için $x = -1$ ile $3$ arasında değer tabloları. Çerçeveli sütunlar, iki tarafın aynı değeri verdiği sütunlardır. (a) Yalnızca bir sütun uyuşur. (b) Hiçbir sütun uyuşmaz. (c) Her sütun uyuşur.
 :::
 
-(a) tablosunda iki satır yalnızca $x = 1$ için aynı değeri verir. (b) tablosunda alt satır her zaman üst satırdan $2$ fazladır. (c) tablosunda iki satır aynı satırdır. Bir tablo yalnızca birkaç sayıyı dener, bu yüzden cevabı sezdirir ama ispatlamaz. Bu kısımda her durumu her sayı için ispatlıyoruz.
+\(a) tablosunda iki satır yalnızca $x = 1$ için aynı değeri verir. (b) tablosunda alt satır her zaman üst satırdan $2$ fazladır. (c) tablosunda iki satır aynı satırdır. Bir tablo yalnızca birkaç sayıyı dener, bu yüzden cevabı sezdirir ama ispatlamaz. Bu kısımda her durumu her sayı için ispatlıyoruz.
 
 ## Tek çözüm ve çözüm olmaması
 

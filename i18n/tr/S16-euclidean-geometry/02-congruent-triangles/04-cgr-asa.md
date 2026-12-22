@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir üçgenin iki açısının ortak bir kenarı vardır. $ABC$ üçgeninde $A$ ve $B$ köşelerindeki açıların ikisinin de bir kolu $AB$ kenarıdır. Bu kenara $\angle A$ ve $\angle B$ açılarının **aradaki kenar**ı deriz.
 
-Bir üçgenin bir kenarını ve bu kenarın iki ucundaki açıları bildiğinizi varsayın. Kenarı çizin ve iki ucuna, kenarın aynı tarafında kalacak biçimde iki açıyı çizin. İki serbest kol bir noktada kesişir, bu nokta üçüncü köşedir. Yani yine veriler üçgeni belirliyor gibi görünür. Bu kez bunu KAK kuralından ispatlayabiliriz.
+Bir üçgenin bir kenarını ve bu kenarın iki ucundaki açıları bildiğinizi varsayın. Kenarı çizin ve iki ucuna, kenarın aynı tarafında kalacak biçimde iki açıyı çizin. İki serbest kol tek bir noktada kesişir, bu nokta üçüncü köşedir. Yani yine veriler üçgeni belirliyor gibi görünür. Bu kez bunu KAK kuralından ispatlayabiliriz.
 
 ::: theorem thm:cgr-asa (AKA)
 $ABC$ ve $DEF$ üçgenlerinde şu eşitlikler olsun:

@@ -18,7 +18,7 @@ $$ Q^{[u,v]}(x, y) = \sum_{i \ge u, \, j \ge v} \binom{i}{u} \binom{j}{v} q_{ij}
 Demek ki $Q^{[u,v]}(a, b)$, $Q(x + a, y + b)$'deki $x^u y^v$'nin katsayısıdır.
 :::
 
-Bir değişkende $g^{[u]} = \sum_i \binom{i}{u} g_i x^{i-u}$, $g^{(u)}$ bildiğimiz $u$. türev olmak üzere, $u! \, g^{[u]} = g^{(u)}$ eşitliğini sağlar. $F$'de $u! = 0$ ise $g^{(u)}$ her zaman 0'dır, ama $g^{[u]}$'nun 0 olması gerekmez. $\mathbb{F}_2$ üzerinde $g = x^2$ bir örnektir. Formal türev (@def:sepn-formal-derivative) $2x = 0$'dır ve ikinci türev de 0'dır. Ama $g^{[2]} = 1$'dir ve bu, 0 kökünün katlılığının 2 olduğunu, daha büyük olmadığını gösterir.
+Tek değişkenli durumda $g^{[u]} = \sum_i \binom{i}{u} g_i x^{i-u}$, $g^{(u)}$ bildiğimiz $u$. türev olmak üzere, $u! \, g^{[u]} = g^{(u)}$ eşitliğini sağlar. $F$'de $u! = 0$ ise $g^{(u)}$ her zaman 0'dır, ama $g^{[u]}$'nun 0 olması gerekmez. $\mathbb{F}_2$ üzerinde $g = x^2$ bir örnektir. Formal türev (@def:sepn-formal-derivative) $2x = 0$'dır ve ikinci türev de 0'dır. Ama $g^{[2]} = 1$'dir ve bu, 0 kökünün katlılığının 2 olduğunu, daha büyük olmadığını gösterir.
 
 ::: definition def:ldec-multiplicity (Bir noktadaki katlılık)
 $Q \ne 0$ olan bir $Q \in F[x, y]$ alın. $Q$'nun $(a, b) \in F^2$ noktasındaki katlılığı, $Q(x + a, y + b)$'deki $x^u y^v$ tek terimlilerinin $u + v$ toplam derecelerinin en küçüğüdür. Buna **bir noktadaki katlılık** (multiplicity at a point) denir.

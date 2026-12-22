@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-On katsayıyı $1000$ satırlık veriye en küçük karelerle uydurun. Fonksiyon, her satır için bir terim olmak üzere $1000$ terimin ortalamasıdır ve Bölüm 6'daki gradyan inişi her adımda bütün bu terimlerin gradyanlarını hesaplar. Bunun yerine rastgele bir satır alın ve onun teriminin gradyanı boyunca, maliyetin binde biriyle bir adım atın.
+On katsayıyı $1000$ satırlık veriye en küçük karelerle uydurun. Fonksiyon, her satır için bir terim olmak üzere $1000$ terimin ortalamasıdır ve Bölüm 6'daki gradyan inişi her adımda bütün bu terimlerin gradyanlarını hesaplar. Bunun yerine rastgele tek bir satır alın ve onun teriminin gradyanı boyunca, maliyetin binde biriyle bir adım atın.
 
 @fig:sgd-opening içindeki resim, $1000$ satırlı ve $10$ bilinmeyenli bir problemde iki yöntemi aynı iş miktarı için karşılaştırır. Veri üzerinden bir geçiş sonunda gradyan inişi bir adım atmıştır ve $f(x) - f^*$ farkı $0.156$'dır. Rastgele satırlı yöntem $1000$ adım atmıştır ve farkı $0.0042$'dir, yani neredeyse kırk kat küçüktür. Bundan sonra rastgele yöntem iyileşmeyi bırakır ve yaklaşık $25$ geçişten sonra gradyan inişi onun altına iner.
 

@@ -152,7 +152,7 @@ Stereografik görüntünün üçüncü koordinatı için $X_3 = x_3/(1 - x_4)$ y
 
 1. Güney kutbu üzerindeki lif $(0, e^{it})$, yani $(0, 0, \cos t, \sin t)$ noktalarıdır ve görüntüleri $(0, 0, \cos t/(1 - \sin t))$'dir. Görüntü $X_3 = 0$ düzlemini yalnızca $t = -\pi/2$'de, $D$ içinde bulunan orijinde keser. $t = \pi/2$ noktası izdüşümün kutbudur.
 2. $r = \sqrt{1 + |a|^2}$ ve $a \ne 0$ olsun. Lif üzerinde $x_3 = \cos t/r$ ve $x_4 = \sin t/r$'dir, bu yüzden ancak ve ancak $\cos t = 0$ ise $X_3 = 0$ olur. $t = \pi/2$'de $z_1 = ia/r$ noktası, eksenden $(|a|/r)/(1 - 1/r) = |a|/(r - 1)$ uzaklıkta bir noktaya izdüşer. $r < 1 + |a|$ olduğundan bu uzaklık $1$'den büyüktür. $t = -\pi/2$'de uzaklık $|a|/(r + 1) < 1$'dir. Yani iki noktadan tam olarak biri $D$ içindedir.
-3. $t = -\pi/2$'de $dx_3/dt = -\sin t/r = 1/r$ ve $x_3 = 0$'dır, bu yüzden $dX_3/dt = (1/r)/(1 + 1/r) \ne 0$. Lif düzlemi, dolayısıyla $D$ diskini, bir noktada transversal olarak keser ve düzlemle diğer kesişimi kapalı diskin dışındadır. Böylece $D$ ile kesişimlerin işaretli sayısı $\pm 1$'dir ve bağlanma sayısı $\pm 1$'dir. 1. madde gereğince güney kutbu üzerindeki lif için de aynısı geçerlidir.
+3. $t = -\pi/2$'de $dx_3/dt = -\sin t/r = 1/r$ ve $x_3 = 0$'dır, bu yüzden $dX_3/dt = (1/r)/(1 + 1/r) \ne 0$. Lif düzlemi, dolayısıyla $D$ diskini, tek bir noktada transversal olarak keser ve düzlemle diğer kesişimi kapalı diskin dışındadır. Böylece $D$ ile kesişimlerin işaretli sayısı $\pm 1$'dir ve bağlanma sayısı $\pm 1$'dir. 1. madde gereğince güney kutbu üzerindeki lif için de aynısı geçerlidir.
 :::
 
 ::: solution exr:sie-whitney

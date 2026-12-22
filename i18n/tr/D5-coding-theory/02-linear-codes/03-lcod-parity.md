@@ -31,7 +31,7 @@ $k \ge 1$ olan genel bir kod için, $[\, I_k \mid A \,]$ biçimine ulaşmak üze
 
 ::: example ex:lcod-check-examples (Üç denetim matrisi)
 1. @ex:lcod-systematic örneğinde $A$ matrisinin satırları 101, 110, 111 ve 011'dir. $\mathbb{F}_2$'de işaretin etkisi yoktur, dolayısıyla $H = [\, A^{\mathsf T} \mid I_3 \,]$'ün sütunları bu dört kelime ile 100, 010 ve 001'dir: $\mathbb{F}_2^3$'ün sıfırdan farklı yedi vektörü, @eq:hamming-matrix içindekinden başka bir sırayla.
-2. Uzunluğu $n$ olan çift ağırlık kodunun, bir satırlı $[\, 1 \ 1 \cdots 1 \,]$ denetim matrisi vardır.
+2. Uzunluğu $n$ olan çift ağırlık kodunun, tek satırlı $[\, 1 \ 1 \cdots 1 \,]$ denetim matrisi vardır.
 3. @ex:lcod-first örneğindeki tetrakod için $G = \begin{bmatrix} 1 & 0 & 1 & 1 \\ 0 & 1 & 1 & 2 \end{bmatrix}$'dir. Burada işaret önemlidir: $\mathbb{F}_3$'te $-1 = 2$ ve $-2 = 1$'dir, dolayısıyla
 $$ H = \begin{bmatrix} 2 & 2 & 1 & 0 \\ 2 & 1 & 0 & 1 \end{bmatrix} . $$ {#eq:lcod-tetracode-check}
 :::

@@ -12,7 +12,7 @@ Küre ve simit birer yüzeydir, ama hiçbiri, N2'deki anlamda birebir ve tersi s
 Simidin bir koordinat haritası. Parametrelerin $U$ dikdörtgeni (solda), simidin açık bir parçası olan $\mathbf{x}(U)$ üzerine (sağda) eşlenir. $U$'nun ızgara çizgileri koordinat eğrilerine dönüşür.
 :::
 
-Tanım, bir yüzey üzerinde hesap yapmayı mümkün kılar. İki harita birbirinden pürüzsüz bir parametre değişimiyle farklıdır, bu yüzden bir yüzey üzerindeki fonksiyon, her noktanın çevresinde bir haritada pürüzsüzse pürüzsüzdür. Her noktanın bir teğet düzlemi vardır: noktadan geçen eğrilerin hız vektörleri. Pürüzsüz bir dönüşümün teğet düzlemler arasında bir diferansiyeli vardır. Yönlendirme, birim normalin sürekli bir seçimidir ve Möbius şeridinde böyle bir seçim yoktur. Bölüm; dönel yüzeylerden, regle yüzeylerden ve tüplerden oluşan bir galeriyle ve bilgisayarla ağlar ve normaller üzerine bir kısımla biter. Sonraki bölümler uzunlukları, alanları ve eğriliği burada tanımlanan yüzeyler üzerinde ölçer.
+Tanım, bir yüzey üzerinde hesap yapmayı mümkün kılar. İki harita birbirinden pürüzsüz bir parametre değişimiyle farklıdır, bu yüzden bir yüzey üzerindeki fonksiyon, her noktanın çevresinde tek bir haritada pürüzsüzse pürüzsüzdür. Her noktanın bir teğet düzlemi vardır: noktadan geçen eğrilerin hız vektörleri. Pürüzsüz bir dönüşümün teğet düzlemler arasında bir diferansiyeli vardır. Yönlendirme, birim normalin sürekli bir seçimidir ve Möbius şeridinde böyle bir seçim yoktur. Bölüm; dönel yüzeylerden, regle yüzeylerden ve tüplerden oluşan bir galeriyle ve bilgisayarla ağlar ve normaller üzerine bir kısımla biter. Sonraki bölümler uzunlukları, alanları ve eğriliği burada tanımlanan yüzeyler üzerinde ölçer.
 
 ## Hedefler
 

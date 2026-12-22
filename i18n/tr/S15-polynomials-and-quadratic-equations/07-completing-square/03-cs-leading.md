@@ -57,10 +57,10 @@ $b^2 - 4ac$ sayısı bu cildin geri kalanında tekrar tekrar karşımıza çıka
 
 (c) $2x^2 + 3x - 2 = 2\left(x^2 + \frac{3}{2}x\right) - 2 = 2\left[\left(x + \frac{3}{4}\right)^2 - \frac{9}{16}\right] - 2 = 2\left(x + \frac{3}{4}\right)^2 - \frac{25}{8}$.
 
-(c) sonucunu @prop:cs-general-form formülleriyle kontrol edin: $h = -\frac{3}{4}$ ve $k = -2 - \frac{9}{8} = -\frac{25}{8}$.
+\(c) sonucunu @prop:cs-general-form formülleriyle kontrol edin: $h = -\frac{3}{4}$ ve $k = -2 - \frac{9}{8} = -\frac{25}{8}$.
 :::
 
-(b) örneğinde baş katsayı $-1$'dir. Parantezin önündeki eksi işareti içerideki her terimin işaretini değiştirir, bu yüzden $-\left[(x - 2)^2 - 4\right] = -(x - 2)^2 + 4$.
+\(b) örneğinde baş katsayı $-1$'dir. Parantezin önündeki eksi işareti içerideki her terimin işaretini değiştirir, bu yüzden $-\left[(x - 2)^2 - 4\right] = -(x - 2)^2 + 4$.
 
 ::: pitfall pit:cs-forget-a
 $a$'yı dışarı aldıktan sonra, parantezin içinde çıkardığımız $\left(\frac{b}{2a}\right)^2$ sayısı dışarıda $a$ ile çarpılır. (a) örneğinde $3\left[(x - 2)^2 - 4\right] + 7$ ifadesi $3(x - 2)^2 - 12 + 7$ eder, $3(x - 2)^2 - 4 + 7$ değil. $x = 0$ denemesi hatayı bulur: polinom 7 verir, yanlış biçim ise $3 \cdot 4 + 3 = 15$ verir.

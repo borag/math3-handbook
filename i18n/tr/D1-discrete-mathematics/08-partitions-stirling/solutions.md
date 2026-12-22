@@ -41,7 +41,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:ptn-small-stirling
-1. İki bloklu: $1 \mid 234$, $134 \mid 2$, $124 \mid 3$, $123 \mid 4$, $12 \mid 34$, $13 \mid 24$ ve $14 \mid 23$. Üç bloklu: $12 \mid 3 \mid 4$, $13 \mid 2 \mid 4$, $14 \mid 2 \mid 3$, $1 \mid 23 \mid 4$, $1 \mid 24 \mid 3$ ve $1 \mid 2 \mid 34$. Üç bloklu her bölüntünün iki elemanlı bir bloğu vardır ve onu $\binom{4}{2} = 6$ yolla seçeriz.
+1. İki bloklu: $1 \mid 234$, $134 \mid 2$, $124 \mid 3$, $123 \mid 4$, $12 \mid 34$, $13 \mid 24$ ve $14 \mid 23$. Üç bloklu: $12 \mid 3 \mid 4$, $13 \mid 2 \mid 4$, $14 \mid 2 \mid 3$, $1 \mid 23 \mid 4$, $1 \mid 24 \mid 3$ ve $1 \mid 2 \mid 34$. Üç bloklu her bölüntünün iki elemanlı tek bir bloğu vardır ve onu $\binom{4}{2} = 6$ yolla seçeriz.
 2. 7\. satır $1, 63, 301, 350, 140, 21, 1$ olduğuna göre @eq:ptn-second-rule şunları verir: $S(8, 2) = 2 \cdot 63 + 1 = 127$, $S(8, 3) = 3 \cdot 301 + 63 = 966$, $S(8, 4) = 4 \cdot 350 + 301 = 1701$, $S(8, 5) = 5 \cdot 140 + 350 = 1050$, $S(8, 6) = 6 \cdot 21 + 140 = 266$, $S(8, 7) = 7 + 21 = 28$ ve $S(8, 1) = S(8, 8) = 1$. Toplam $1 + 127 + 966 + 1701 + 1050 + 266 + 28 + 1 = 4140$'tır.
 :::
 
@@ -74,7 +74,7 @@ $x^{\underline{k}}$'nin katsayısı $S(n - 1, k - 1) + k \, S(n - 1, k)$'dir ve 
 
 ::: solution exr:ptn-one-cycle
 1. @eq:ptn-first-rule gereğince $c(n, 1) = (n - 1) \, c(n - 1, 1) + c(n - 1, 0)$ ve $n \ge 2$ için $c(n - 1, 0) = 0$. $c(1, 1) = 1$ ile tümevarım $c(n, 1) = (n - 1)!$ verir. Doğrudan saymak için tek devri standart biçimde $(1 \; a_2 \; \cdots \; a_n)$ yazın. $a_2, \dots, a_n$ elemanları $2, \dots, n$'nin herhangi bir sıralamasıdır, bu yüzden $(n - 1)!$ devir vardır.
-2. $n - 1$ devirli bir permütasyonun uzunluğu 2 olan bir devri ve $n - 2$ sabit noktası vardır. Permütasyon, 2-devrinin iki elemanıyla belirlenir, bu yüzden $\binom{n}{2}$ tane vardır. Aynı biçimde $n - 1$ bloklu bir bölüntünün iki elemanlı bir bloğu ve bir elemanlı $n - 2$ bloğu vardır, bu yüzden $S(n, n - 1) = \binom{n}{2}$.
+2. $n - 1$ devirli bir permütasyonun uzunluğu 2 olan tek bir devri ve $n - 2$ sabit noktası vardır. Permütasyon, 2-devrinin iki elemanıyla belirlenir, bu yüzden $\binom{n}{2}$ tane vardır. Aynı biçimde $n - 1$ bloklu bir bölüntünün iki elemanlı tek bir bloğu ve bir elemanlı $n - 2$ bloğu vardır, bu yüzden $S(n, n - 1) = \binom{n}{2}$.
 3. $n - 2$ devirli bir permütasyonun devir uzunlukları toplamı $n$ eder, bu yüzden bir 3-devri ya da iki 2-devri vardır ve başka yerlerde sabit noktalar bulunur. Bir 3-devri: 3 elemanını ve $2! = 2$ devirli sıradan birini seçin, bu $2\binom{n}{3}$ verir. İki 2-devri: 4 eleman ve onları ikişerli eşleştirmenin 3 yolundan birini seçin, bu $3\binom{n}{4}$ verir.
 :::
 

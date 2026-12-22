@@ -52,7 +52,7 @@ $|X|$ uzayı, her $x \in X_n$ için bir $n$-hücresi olan bir CW kompleksidir. $
 
 Sıralı bir $\mathcal{K}$ simpleksel kompleksi bir Delta kompleksidir. $X_n$, onun $n$ boyutlu simplekslerinin kümesi olsun. Her simpleksi $v_0 < \cdots < v_n$ olmak üzere $[v_0, \ldots, v_n]$ diye yazın ve $d_i$, $v_i$'yi atlasın. $i < j$ için @eq:shom-delta-identity özdeşliğinin iki tarafı da $v_i$ ve $v_j$'yi atlar. $|X|$ uzayı, $v_k$ yerine $e_{v_k}$ okunmak üzere, $[x, t] \mapsto [v_0, \ldots, v_n](t)$ dönüşümüyle $|\mathcal{K}|$'ye homeomorftur.
 
-Çemberin, bir $v$ köşesi ve $d_0 e = d_1 e = v$ olan bir $e$ ayrıtıyla bir Delta kompleksi yapısı vardır. Uzayı, iki ucu yapıştırılmış $\Delta^1$'dir ve bu $S^1$'dir. Bir simpleksel kompleksin çember için üç köşeye ihtiyacı vardır.
+Çemberin, tek bir $v$ köşesi ve $d_0 e = d_1 e = v$ olan bir $e$ ayrıtıyla bir Delta kompleksi yapısı vardır. Uzayı, iki ucu yapıştırılmış $\Delta^1$'dir ve bu $S^1$'dir. Bir simpleksel kompleksin çember için üç köşeye ihtiyacı vardır.
 
 ## Simpleksel homoloji
 

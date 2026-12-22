@@ -30,7 +30,7 @@ Bunlar kitabın başındaki testin cevaplarıdır. Her cevaptan sonra, parantez 
 
 Bunlar @sec:s13-milestone-check için cevaplardır. Her cevaptan sonra parantez, bu kitapta yeniden okunacak kısmı gösterir.
 
-1. (b) sorusu bir istatistiksel sorudur, çünkü öğrenciler farklı saatlerde uyur ve çok sayıda cevap toplarız. (a) sorusunun tek bir cevabı vardır. En sevilen renk nitel veri, ayakkabı numarası nicel veridir. (@sec:ask-questions ve @sec:ask-kinds.)
+1. \(b) sorusu bir istatistiksel sorudur, çünkü öğrenciler farklı saatlerde uyur ve çok sayıda cevap toplarız. (a) sorusunun tek bir cevabı vardır. En sevilen renk nitel veri, ayakkabı numarası nicel veridir. (@sec:ask-questions ve @sec:ask-kinds.)
 2. Sıralı hâli: 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 3, 6. Nokta grafiğinde 0'ın üstünde üç, 1'in üstünde beş, 2'nin üstünde iki, 3'ün üstünde bir ve 6'nın üstünde bir nokta vardır. Veri sağa çarpık veridir: 1'de toplanır ve 6'ya doğru uzun bir kuyruğu vardır. (@sec:dph-dot-plots ve @sec:dph-shape.)
 3. Toplam 18'dir, bu yüzden aritmetik ortalama $18 \div 12 = 1.5$'tir. Altıncı ve yedinci değerler 1 ve 1'dir, bu yüzden ortanca 1'dir. Tepe değer 1'dir. Veriyi en iyi ortanca ya da tepe değer anlatır. 6 değeri aritmetik ortalamayı yukarı çeker ve 12 öğrencinin 8'inin evcil hayvan sayısı 1.5'ten azdır. (@sec:mid-mean, @sec:mid-median ve @sec:mid-outliers.)
 4. Açıklık $16 - 3 = 13$'tür. Ortanca $(8 + 9) \div 2 = 8.5$'tir. Alt yarı olan 3, 5, 6, 8 için $Q_1 = 5.5$, üst yarı olan 9, 11, 14, 16 için $Q_3 = 12.5$'tir. Çeyrekler açıklığı $12.5 - 5.5 = 7$'dir. (@sec:spr-range, @sec:spr-quartiles ve @sec:spr-iqr.)

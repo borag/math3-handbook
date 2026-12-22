@@ -12,7 +12,7 @@ Bir market 3 kg portakalı 12'ye satıyor. Leo 5 kg istiyor. Ne öder? “3 kg i
 3 kg için 12 olan portakallar. (a) 12'lik fiyatı, her kilogram için bir tane olmak üzere 3 eşit kutuya bölün: 1 kg için $12 \div 3 = 4$. (b) O zaman 5 kg, 4'lük 5 kutudur: 5 kg için $5 \times 4 = 20$.
 :::
 
-(a) resminde fiyat şeridi, her kilogram için bir kutu olacak biçimde 3 eşit kutuya bölünmüştür. Her kutu $12 \div 3 = 4$ eder. Demek ki 1 kg, 4 eder. (b) resminde 5 kg, böyle 5 kutudur ve $5 \times 4 = 20$. Leo 20 öder.
+\(a) resminde fiyat şeridi, her kilogram için bir kutu olacak biçimde 3 eşit kutuya bölünmüştür. Her kutu $12 \div 3 = 4$ eder. Demek ki 1 kg, 4 eder. (b) resminde 5 kg, böyle 5 kutudur ve $5 \times 4 = 20$. Leo 20 öder.
 
 ## Birim oran
 

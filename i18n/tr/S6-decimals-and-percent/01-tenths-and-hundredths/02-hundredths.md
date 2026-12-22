@@ -18,13 +18,13 @@ Bir kare alın ve ona bir bütün deyin. Onu 10 eşit sütuna bölün. Her sütu
 
 Bir bütünün 100 eşit parçasından birine **yüzde bir** denir. Yüzde biri $\frac{1}{100}$ ya da 0.01 olarak yazarız. Yüzde birler, ondalık noktadan sonraki ikinci basamakta yer alır. Yani 0.01 sayısında 0 bütün, 0 onda bir ve 1 yüzde bir vardır.
 
-(b) karesinde bir sütun boyalıdır. Sütunda 10 hücre vardır, bu yüzden bir onda bir, 10 yüzde birdir: $0.1 = \frac{10}{100}$.
+\(b) karesinde bir sütun boyalıdır. Sütunda 10 hücre vardır, bu yüzden bir onda bir, 10 yüzde birdir: $0.1 = \frac{10}{100}$.
 
-(c) karesinde 3 sütun ve 5 hücre daha boyalıdır. Bu sayıyı 0.35 diye yazarız. 3 onda birler basamağındaki rakam, 5 ise yüzde birler basamağındaki rakamdır. 0.35 sayısını “sıfır nokta üç beş” diye okuruz. “Sıfır nokta otuz beş” demeyiz.
+\(c) karesinde 3 sütun ve 5 hücre daha boyalıdır. Bu sayıyı 0.35 diye yazarız. 3 onda birler basamağındaki rakam, 5 ise yüzde birler basamağındaki rakamdır. 0.35 sayısını “sıfır nokta üç beş” diye okuruz. “Sıfır nokta otuz beş” demeyiz.
 
 ## Aynı hücreleri saymanın iki yolu
 
-(c) karesinde kaç yüzde bir boyalıdır? @fig:tenth-count içindeki resme bakın. Hücreleri sayarız.
+\(c) karesinde kaç yüzde bir boyalıdır? @fig:tenth-count içindeki resme bakın. Hücreleri sayarız.
 
 ::: figure fig:tenth-count {fig=s6-tenth-count width=0.9}
 3 tam sütunu ve 5 hücre daha boyalı olan bir yüzlük kare. Tam sütunlar 10, 20, 30 diye sayılır. Fazladan hücreler 31'den 35'e kadar sayılır.

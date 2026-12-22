@@ -18,7 +18,7 @@ Bir şekli üzerine oturttuğumuz kenara **taban** denir. Tabanı çoğu zaman s
 İki farklı taban seçilen bir paralelkenar. (a) Taban AB 6 cm'dir ve ona ait yükseklik 4 cm'dir. (b) Taban AD 5 cm'dir ve ona ait yükseklik 4.8 cm'dir.
 :::
 
-(b) resminde AD kenarını taban olarak seçiyoruz. Bu kenar 5 cm uzunluğundadır. Şimdi yükseklik B'den AD doğrusuna iner ve ona dik açıyla değer. Yükseklik 4.8 cm'dir. Sayfayı AD altta olacak biçimde çevirin. Bu çizginin de (a) resmindeki gibi yükseklik olduğunu görürsünüz. Demek ki bir paralelkenarın iki yüksekliği vardır, paralel kenar çiftlerinin her biri için bir tane. Her tabanın kendi yüksekliği vardır. Bir tabanı her zaman kendi yüksekliğiyle birlikte kullanın.
+\(b) resminde AD kenarını taban olarak seçiyoruz. Bu kenar 5 cm uzunluğundadır. Şimdi yükseklik B'den AD doğrusuna iner ve ona dik açıyla değer. Yükseklik 4.8 cm'dir. Sayfayı AD altta olacak biçimde çevirin. Bu çizginin de (a) resmindeki gibi yükseklik olduğunu görürsünüz. Demek ki bir paralelkenarın iki yüksekliği vardır, paralel kenar çiftlerinin her biri için bir tane. Her tabanın kendi yüksekliği vardır. Bir tabanı her zaman kendi yüksekliğiyle birlikte kullanın.
 
 ## Gönyeyle bir yükseklik çizin
 

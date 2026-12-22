@@ -76,7 +76,7 @@ Bir okul gezisinde her yetişkine 8 çocuk düşüyor. Yetişkin sayısına $a$,
 
 ## Konuşalım
 
-- 100. adımı bulmak istediğinizde harfli bir kural neden bir adım kuralından daha iyidir?
+- 100\. adımı bulmak istediğinizde harfli bir kural neden bir adım kuralından daha iyidir?
 - $n = 5$ için $3n$'nin neden 35 değil 15 olduğunu bir arkadaşınıza açıklayın.
 - “$5c$, 5 kedi demektir” sözünde yanlış olan ne? Bunu nasıl daha iyi söylersiniz?
 - Evde bir örüntü bulun, örneğin masaların çevresindeki sandalyeler ya da hayvanların bacakları, ve onun kuralını bir harfle yazın.

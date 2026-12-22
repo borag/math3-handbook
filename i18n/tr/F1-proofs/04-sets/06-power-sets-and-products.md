@@ -38,7 +38,7 @@ $A = \{a_1, a_2, \dots, a_n\}$ yazalım ve bütün $a_i$ farklı olsun. $A$'nın
 Bölüm 7, okulda öğrenilen sayma kuralına dayanmayan bir tümevarım ispatı verir ve @exr:sets-power-set-induction onu hazırlar. @fig:power-set-cube içindeki resim, $n = 3$ için yanıt listelerini bir küpün köşeleri olarak gösterir. Evet için $x_i = 1$, hayır için $x_i = 0$ olan bir $(x_1, x_2, x_3)$ köşesi bir alt kümeyi temsil eder.
 
 ::: figure fig:power-set-cube {fig=f1-power-set-cube width=0.55}
-$\{1, 2, 3\}$ kümesinin sekiz alt kümesi bir küpün köşeleri olarak. Her koordinat, bir elemanın alt kümede olup olmadığını söyler (1 ya da 0). Bir ayrıt, bir elemanda farklılaşan iki alt kümeyi birleştirir ve işaretli yol önce 1'i, sonra 2'yi, sonra 3'ü ekler.
+$\{1, 2, 3\}$ kümesinin sekiz alt kümesi bir küpün köşeleri olarak. Her koordinat, bir elemanın alt kümede olup olmadığını söyler (1 ya da 0). Bir ayrıt, yalnız bir elemanda farklılaşan iki alt kümeyi birleştirir ve işaretli yol önce 1'i, sonra 2'yi, sonra 3'ü ekler.
 :::
 
 ## Sıralı ikililer

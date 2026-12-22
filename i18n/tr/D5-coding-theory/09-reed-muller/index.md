@@ -12,7 +12,7 @@ Mars yakınındaki bir uzay aracının vericisi zayıftır ve bitlerinin birço�
 Mariner 6, 7 ve 9 uzay araçlarının kodunun, uzunluğu 32 olan 64 kelimesi; her satırda bir kelime vardır. Koyu bir hücre 1'dir. İlk 32 satır, solda işaretli beş kelimenin toplamlarıdır; öteki satırlar bunların tümleyenleridir.
 :::
 
-Cevap yine bir değerler listesidir (@fig:rmc-opening). Bölüm 7'de polinomların bir değişkeni vardı ve cismin, uzunluk kadar büyük olması gerekiyordu. Şimdi polinomların birçok değişkeni vardır ve $\mathbb{F}_2$ cismi yeter.
+Cevap yine bir değerler listesidir (@fig:rmc-opening). Bölüm 7'de polinomların tek bir değişkeni vardı ve cismin, uzunluk kadar büyük olması gerekiyordu. Şimdi polinomların birçok değişkeni vardır ve $\mathbb{F}_2$ cismi yeter.
 
 ## Hedefler
 

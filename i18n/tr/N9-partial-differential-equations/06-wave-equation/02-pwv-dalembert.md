@@ -69,7 +69,7 @@ $t > 0$ olsun. $(x, t)$ noktasının **bağımlılık bölgesi** (domain of depe
 Hız $c = 1$'dir. (a) $(3, 2)$'nin bağımlılık bölgesi $[1, 5]$'tir. (b) $[1, 2]$'nin etki bölgesi $x = 1 - t$ ve $x = 2 + t$ doğruları arasındadır.
 :::
 
-(a) parçasındaki üçgen, $(3, 2)$ noktasına daha güçlü bir anlamda aittir. İçindeki her noktanın bağımlılık bölgesi $[1, 5]$ içindedir. Demek ki $[1, 5]$ üzerindeki veriler $u$'yu bütün üçgende belirler.
+\(a) parçasındaki üçgen, $(3, 2)$ noktasına daha güçlü bir anlamda aittir. İçindeki her noktanın bağımlılık bölgesi $[1, 5]$ içindedir. Demek ki $[1, 5]$ üzerindeki veriler $u$'yu bütün üçgende belirler.
 
 ## Paralelkenar kuralı
 

@@ -55,7 +55,7 @@ Bir soyu, @fig:brp-opening içindeki gibi, bir ağaç olarak çizin ve her birey
 $\hat p_0 = 0$ olduğundan omurga hiç bitmez. $\mathbb{Q}$, hangi yolun işaretlendiğini unuttuğumuzda ikinci ağacın dağılımı olsun.
 
 ::: figure fig:brp-spine {fig=p4-brp-spine width=0.85}
-4. kuşağa kadar omurgalı bir ağaç. $v_0, v_1, \ldots, v_4$ omurgası renklidir. $v_0, \ldots, v_3$ bireylerinin çocuk sayılarının dağılımı $\hat p$'dir ve omurgadan sarkan gri alt ağaçlar sıradan dallanma ağaçlarıdır.
+4\. kuşağa kadar omurgalı bir ağaç. $v_0, v_1, \ldots, v_4$ omurgası renklidir. $v_0, \ldots, v_3$ bireylerinin çocuk sayılarının dağılımı $\hat p$'dir ve omurgadan sarkan gri alt ağaçlar sıradan dallanma ağaçlarıdır.
 :::
 
 ::: lemma lem:brp-spine (Dağılım değiştirme)

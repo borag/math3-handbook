@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:argp-rouche
 1. $|z| = 1$ üzerinde $|z^4 + 3| \le 4 < 6 = |6z|$ olduğundan polinomun $\mathbb{D}$ içindeki sıfır sayısı $6z$ ile aynıdır, yani birdir. $|z| = 2$ üzerinde $|6z + 3| \le 15 < 16 = |z^4|$ olduğundan $D(0, 2)$ içinde dört sıfırı vardır.
 2. $|z| = 1$ üzerinde $|z^6 + z - 1| \le 3 < 5 = |{-5z^4}|$. Yani $\mathbb{D}$ içinde dört sıfır vardır.
-3. $f(z) = z$ ve $g(z) = 2z$ ile çember üzerinde $|f - g| = 1 = |f|$ olur, yani kesin eşitsizlik sağlanmaz. Roller yer değiştirince $|g - f| = 1 < 2 = |g|$ olur ve teorem uygulanır. İki fonksiyonun da $\mathbb{D}$ içinde bir sıfırı vardır.
+3. $f(z) = z$ ve $g(z) = 2z$ ile çember üzerinde $|f - g| = 1 = |f|$ olur, yani kesin eşitsizlik sağlanmaz. Roller yer değiştirince $|g - f| = 1 < 2 = |g|$ olur ve teorem uygulanır. İki fonksiyonun da $\mathbb{D}$ içinde tek bir sıfırı vardır.
 :::
 
 ::: answer chk:argp-open-mapping
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:argp-rouche-polynomials
-$z^4 - 5z + 1$ için: $|z| = 1$ üzerinde $|z^4 + 1| \le 2 < 5 = |5z|$ olduğundan $\mathbb{D}$ içinde bir sıfır vardır ve çember üzerinde sıfır yoktur. $|z| = 2$ üzerinde $|5z - 1| \le 11 < 16 = |z^4|$ olduğundan dört sıfırın hepsi $D(0, 2)$ içindedir. Yani üç sıfır dairesel halkadadır. Modülleri $1.64$ ve iki kez $1.75$'tir, dördüncü sıfır $0.2$ civarındadır.
+$z^4 - 5z + 1$ için: $|z| = 1$ üzerinde $|z^4 + 1| \le 2 < 5 = |5z|$ olduğundan $\mathbb{D}$ içinde tek bir sıfır vardır ve çember üzerinde sıfır yoktur. $|z| = 2$ üzerinde $|5z - 1| \le 11 < 16 = |z^4|$ olduğundan dört sıfırın hepsi $D(0, 2)$ içindedir. Yani üç sıfır dairesel halkadadır. Modülleri $1.64$ ve iki kez $1.75$'tir, dördüncü sıfır $0.2$ civarındadır.
 
 $z^6 + 4z^2 - 1$ için: $|z| = 1$ üzerinde $|z^6 - 1| \le 2 < 4 = |4z^2|$ olduğundan $\mathbb{D}$ içinde iki sıfır vardır. $|z| = 2$ üzerinde $|4z^2 - 1| \le 17 < 64$ olduğundan altısı da $D(0, 2)$ içindedir ve dördü halkadadır. Gerçekte $w = z^2$, $w^3 + 4w - 1 = 0$ denklemini sağlar. Bu denklemin $0.246$ civarında bir gerçek kökü ve modülü $2.015$ olan iki karmaşık kökü vardır.
 :::
@@ -71,7 +71,7 @@ $\cos(\pi z)$ için $f'/f = -\pi \tan(\pi z)$ olur. $k \in \mathbb{Z}$ olmak üz
 :::
 
 ::: solution exr:argp-quintic
-$|z| = 1/2$ üzerinde $|z^5 + 1| \le 1 + 1/32 < 7.5 = |15 z|$ olduğundan $D(0, 1/2)$ içinde bir sıfır vardır. $|z| = 3/2$ üzerinde $|z^5 + 1| \le 7.6 + 1 < 22.5 = |15 z|$ olduğundan $D(0, 3/2)$ içinde bir sıfır vardır. $|z| = 2$ üzerinde $|15 z + 1| \le 31 < 32 = |z^5|$ olduğundan beş sıfırın hepsi $D(0, 2)$ içindedir. Eşitsizlikler kesin olduğundan üç çemberin hiçbirinde sıfır yoktur. Yani $3/2 < |z| < 2$ dairesel halkasında dört sıfır vardır. Modülleri $1.96$ ve $1.98$'dir, her biri iki kez.
+$|z| = 1/2$ üzerinde $|z^5 + 1| \le 1 + 1/32 < 7.5 = |15 z|$ olduğundan $D(0, 1/2)$ içinde tek bir sıfır vardır. $|z| = 3/2$ üzerinde $|z^5 + 1| \le 7.6 + 1 < 22.5 = |15 z|$ olduğundan $D(0, 3/2)$ içinde tek bir sıfır vardır. $|z| = 2$ üzerinde $|15 z + 1| \le 31 < 32 = |z^5|$ olduğundan beş sıfırın hepsi $D(0, 2)$ içindedir. Eşitsizlikler kesin olduğundan üç çemberin hiçbirinde sıfır yoktur. Yani $3/2 < |z| < 2$ dairesel halkasında dört sıfır vardır. Modülleri $1.96$ ve $1.98$'dir, her biri iki kez.
 :::
 
 ::: solution exr:argp-exp-power

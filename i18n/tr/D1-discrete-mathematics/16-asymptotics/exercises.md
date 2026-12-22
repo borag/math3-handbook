@@ -40,7 +40,7 @@ Her programın en içteki satırından kaç kez geçildiğini $n$'nin bir fonksi
             count
 ```
 
-(c) için $O(n \log n)$ sınırı yeterlidir; sonra bunun aynı zamanda $\Omega(n \log n)$ olduğunu gösterin.
+\(c) için $O(n \log n)$ sınırı yeterlidir; sonra bunun aynı zamanda $\Omega(n \log n)$ olduğunu gösterin.
 :::
 
 ::: exercise exr:asy-dijkstra-run {level=1}

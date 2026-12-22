@@ -22,7 +22,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cgeo-rotating
-1. $k = \lfloor 5/2 \rfloor = 2$. Doğru bir noktadan geçer, bu yüzden sağında $6 - 1 - 2 = 3$ nokta kalır.
+1. $k = \lfloor 5/2 \rfloor = 2$. Doğru yalnız bir noktadan geçer, bu yüzden sağında $6 - 1 - 2 = 3$ nokta kalır.
 2. Değişimden hemen önce $P$ üzerinden geçen doğrunun $x = t$ noktasındaki yüksekliği $\varepsilon t < 0$'dır, bu yüzden $Q = (t, 0)$ doğrunun üstünde, yani solundadır. Değişimden hemen sonra $Q$ üzerinden geçen ve yönü $(1, -\varepsilon)$ olan doğrunun $x = 0$ noktasındaki yüksekliği $-\varepsilon (0 - t) = \varepsilon t < 0$'dır, bu yüzden $P$ de doğrunun üstünde, yani solundadır.
 3. Yürüyüş 0'da başlar, $-1$'de biter ve her adımda bir birim hareket eder. Bu yüzden bir adımda $-1$ değerini alır ve böyle bir ilk adım vardır.
 4. Özel bir yönde doğru, pivotun değiştiği anda iki noktadan geçebilir. O zaman solundaki sayı $k$ olmak zorunda değildir ve @lem:cgeo-parallel uygulanmaz, çünkü o lemma özel olmayan yönlerden söz eder.

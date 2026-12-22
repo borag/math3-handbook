@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$x^3 - 2$ polinomunun üç karmaşık kökü vardır: $\theta = \sqrt[3]{2}$ gerçek sayısı ile, $\omega = e^{2\pi i/3}$ olmak üzere, $\omega\theta$ ve $\omega^2\theta$ sayıları (@fig:splf-opening). Her kök, $\mathbb{Q}$ üzerinde 3. dereceden bir cisim üretir. Üç cisim izomorftur, çünkü her biri $\mathbb{Q}[x]/(x^3 - 2)$ halkasının bir kopyasıdır. Yine de her biri bir kök içerir ve öbür ikisini içermez. Üç kökü de içeren en küçük cisim ne kadar büyüktür?
+$x^3 - 2$ polinomunun üç karmaşık kökü vardır: $\theta = \sqrt[3]{2}$ gerçek sayısı ile, $\omega = e^{2\pi i/3}$ olmak üzere, $\omega\theta$ ve $\omega^2\theta$ sayıları (@fig:splf-opening). Her kök, $\mathbb{Q}$ üzerinde 3. dereceden bir cisim üretir. Üç cisim izomorftur, çünkü her biri $\mathbb{Q}[x]/(x^3 - 2)$ halkasının bir kopyasıdır. Yine de her biri yalnız bir kök içerir ve öbür ikisini içermez. Üç kökü de içeren en küçük cisim ne kadar büyüktür?
 
 ::: figure fig:splf-opening {fig=a5-splf-opening width=0.95}
-$x^3 - 2$ polinomunun üç kökü karmaşık düzlemde, $\theta = \sqrt[3]{2}$ ile. Her kök $\mathbb{Q}$ üzerinde 3. dereceden bir cisim üretir: $\mathbb{Q}(\theta)$, $\mathbb{R}$ içinde yer alır; $\mathbb{Q}(\omega\theta)$ ve $\mathbb{Q}(\omega^2\theta)$ ise yer almaz. Üç cismin her biri bir kök içerir. Üçünü birden içeren en küçük cisim 6. dereceden $\mathbb{Q}(\theta, \omega)$ cismidir.
+$x^3 - 2$ polinomunun üç kökü karmaşık düzlemde, $\theta = \sqrt[3]{2}$ ile. Her kök $\mathbb{Q}$ üzerinde 3. dereceden bir cisim üretir: $\mathbb{Q}(\theta)$, $\mathbb{R}$ içinde yer alır; $\mathbb{Q}(\omega\theta)$ ve $\mathbb{Q}(\omega^2\theta)$ ise yer almaz. Üç cismin her biri yalnız bir kök içerir. Üçünü birden içeren en küçük cisim 6. dereceden $\mathbb{Q}(\theta, \omega)$ cismidir.
 :::
 
 Cevap 6. dereceden $\mathbb{Q}(\theta, \omega)$ cismidir. Bu bölüm her polinom için böyle cisimler kurar. $f$ polinomunun $K$ üzerindeki bir parçalanma cismi, $K$ üzerinde $f$'nin bütün kökleriyle üretilen bir cisimdir. Bölüm 1'deki Kronecker kurulumunu her kök için bir kez tekrarlamak, bir parçalanma cisminin var olduğunu gösterir. İzomorfizmaların genişletilmesi üzerine bir teorem, parçalanma cisminin izomorfizma farkıyla tek olduğunu gösterir. Aynı teorem, parçalanma cisminin $K$'yi sabit bırakan otomorfizmalarını sayar. Bu otomorfizmalar kökleri permüte eder; $x^3 - 2$ için bunlar, üç küpkökün altı permütasyonunun hepsidir. Bu otomorfizma grupları, cildin geri kalanının konusudur.

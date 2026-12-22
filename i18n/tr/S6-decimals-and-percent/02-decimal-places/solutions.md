@@ -105,7 +105,7 @@ Basamakları sayın. $\times 1000$ her rakamı 3 basamak sola kaydırır. $\div 
 :::
 
 ::: hint exr:dpl-ants
-(a) şıkkında 4 mm'yi 1000 ile çarpın. Sonra milimetreyi metreye çevirin: 1000 mm, 1 m eder.
+\(a) şıkkında 4 mm'yi 1000 ile çarpın. Sonra milimetreyi metreye çevirin: 1000 mm, 1 m eder.
 :::
 
 ::: solution exr:dpl-ants

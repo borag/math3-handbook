@@ -23,7 +23,7 @@ En yakın yüzlüğe de yuvarlayabilirsiniz. 4872, 4900'e yakındır. 3195 ise 3
 Şimdi kâğıt üzerinde alt alta toplayın: $4872 + 3195 = 8067$. İki tahmin de 8067'ye yakındır ve en yakın yüzlüğe göre yapılan tahmin daha yakındır.
 
 ::: example ex:est4-sum (Bir toplamı ve bir farkı tahmin edin)
-(a) $2908 + 6114$ ve (b) $7031 - 2896$ işlemlerini en yakın binliğe yuvarlayarak tahmin edin. Sonra kesin cevapları bulun.
+\(a) $2908 + 6114$ ve (b) $7031 - 2896$ işlemlerini en yakın binliğe yuvarlayarak tahmin edin. Sonra kesin cevapları bulun.
 
 *Cevap.* (a) $3000 + 6000 = 9000$. Kesin toplam 9022'dir. (b) $7000 - 3000 = 4000$. Kesin fark 4135'tir.
 :::

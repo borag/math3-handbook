@@ -140,7 +140,7 @@ reviewed_by: ""
 ::: solution exr:pa-order-only
 1. @exr:dfn-ehrenfeucht gereğince $\mathbb{N} + \mathbb{Z} \equiv (\mathbb{N}, <)$, yani $\operatorname{Th}(\mathbb{N}, <)$'nin bir modelidir. Standart olmayan elemanları, $\mathbb{Z}$ kopyasının elemanlarıdır ve bunlar tek bir blok oluşturur.
 2. “En küçük blok yok”, “en büyük blok yok” ve “yoğunluk” adımları $c = d + d$ ya da $d + d + 1$ olan $d$'yi, $c + c$ elemanını ve $a + f$'yi kullanır. Hepsi toplamayı kullanır. $\mathbb{N} + \mathbb{Z}$ içinde tek blok hem en küçük hem en büyüktür, bu yüzden ilk ikisi sağlanmaz.
-3. Evet. Kopyalayan, $\mathbb{N} + \mathbb{Z}$ ve $\mathbb{N} + \mathbb{Z} + \mathbb{Z}$ üzerinde $n$ turluk oyunu, $\mathbb{N}$ ve $\mathbb{N} + \mathbb{Z}$ için olan stratejiyle kazanır. Farklı bloklardaki iki nokta $2^n$'den büyük bir uzaklıktadır ve bu yüzden bir blokta birbirinden uzak iki nokta gibi görünür.
+3. Evet. Kopyalayan, $\mathbb{N} + \mathbb{Z}$ ve $\mathbb{N} + \mathbb{Z} + \mathbb{Z}$ üzerinde $n$ turluk oyunu, $\mathbb{N}$ ve $\mathbb{N} + \mathbb{Z}$ için olan stratejiyle kazanır. Farklı bloklardaki iki nokta $2^n$'den büyük bir uzaklıktadır ve bu yüzden aynı blokta birbirinden uzak iki nokta gibi görünür.
 :::
 
 ::: solution exr:pa-paris-harrington

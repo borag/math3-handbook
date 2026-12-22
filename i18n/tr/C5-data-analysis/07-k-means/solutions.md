@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:kmc-validity
 1. $s = \frac{3 - 2}{3} = \frac13$.
-2. Bir bölüntünün her kümesi ötekinin her kümesiyle bir noktada kesişir, dolayısıyla $I = 0$'dır. İki bölüntünün de iki noktalı iki kümesi vardır, dolayısıyla $R = K = 2$'dir. $\binom{4}{2} = 6$ ile beklenen değer $E = \frac{4}{6} = \frac23$'tür. Demek ki $\operatorname{ARI} = \frac{0 - 2/3}{2 - 2/3} = -\frac12$'dir.
+2. Bir bölüntünün her kümesi ötekinin her kümesiyle tek bir noktada kesişir, dolayısıyla $I = 0$'dır. İki bölüntünün de iki noktalı iki kümesi vardır, dolayısıyla $R = K = 2$'dir. $\binom{4}{2} = 6$ ile beklenen değer $E = \frac{4}{6} = \frac23$'tür. Demek ki $\operatorname{ARI} = \frac{0 - 2/3}{2 - 2/3} = -\frac12$'dir.
 3. $W_k$ noktaların $n$ sayısına, verinin aralığına ve boyuta bağlıdır ve hiçbir basit formül onun kümesiz verilerdeki değerini vermez. Aynı $n$ ve aynı kutuyla düzgün dağılımlı noktalardan oluşan bir referans kümesi bütün bu özellikleri taşır; dolayısıyla onun $\log W_k$'si karşılaştırma için doğru değerdir.
 :::
 

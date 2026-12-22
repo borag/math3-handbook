@@ -11,7 +11,7 @@ Bu dizilerden hangileri aritmetik dizidir? Ortak fark varsa verin. (a) $a_n = 5n
 :::
 
 ::: exercise exr:ari-terms {level=1}
-(a) $a_1 = -7$ ve $d = 4$; (b) $a_1 = 12$ ve $d = -2.5$ olan aritmetik dizinin ilk beş terimini ve 20. terimini yazın.
+\(a) $a_1 = -7$ ve $d = 4$; (b) $a_1 = 12$ ve $d = -2.5$ olan aritmetik dizinin ilk beş terimini ve 20. terimini yazın.
 :::
 
 ::: exercise exr:ari-formula {level=1}

@@ -51,7 +51,7 @@ Bir zarın iki açınımı. (a) Üzerinde 1, 2 ve 3 sayıları olan bir artı. (
 :::
 
 ::: example ex:nets-dice (Zarı tamamlayın)
-(a) açınımında 1, uzun sıranın üst ucundadır. Ondan iki kare aşağıdaki kare onunla üçlü bir sıradadır, bu yüzden 1'in karşısındadır ve 6'yı gösterir. 2, kısa sıranın sol ucundadır, bu yüzden sağ uç onun karşısındadır ve 5'i gösterir. 3, uzun sıranın alt ucundadır. Artının ortadaki karesi ondan iki kare yukarıdadır, bu yüzden 4'ü gösterir. (b) açınımında 1 ve 4 uzun sıradadır ve onların iki kare sağındaki kareler karşılarındadır. Bunlar 6 ve 3'ü gösterir. İki kare kalır: 2 ve sıranın altındaki kare. Bunlar son karşılıklı yüz çiftidir, bu yüzden son kare 5'i gösterir.
+\(a) açınımında 1, uzun sıranın üst ucundadır. Ondan iki kare aşağıdaki kare onunla üçlü bir sıradadır, bu yüzden 1'in karşısındadır ve 6'yı gösterir. 2, kısa sıranın sol ucundadır, bu yüzden sağ uç onun karşısındadır ve 5'i gösterir. 3, uzun sıranın alt ucundadır. Artının ortadaki karesi ondan iki kare yukarıdadır, bu yüzden 4'ü gösterir. (b) açınımında 1 ve 4 uzun sıradadır ve onların iki kare sağındaki kareler karşılarındadır. Bunlar 6 ve 3'ü gösterir. İki kare kalır: 2 ve sıranın altındaki kare. Bunlar son karşılıklı yüz çiftidir, bu yüzden son kare 5'i gösterir.
 :::
 
 ## Bir küpün bütün açınımları

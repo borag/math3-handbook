@@ -39,7 +39,7 @@ Rouché teoremi gereğince $p$'nin $D(0, R)$ içinde, $z^n$ gibi, $n$ sıfırı 
 Aynı karşılaştırma, polinomların disklerdeki ve dairesel halkalardaki sıfırlarını verir. Bir çember üzerinde polinomun orada en büyük olan terimini seçin ve polinomu bu terimle karşılaştırın.
 
 ::: example ex:argp-quintic (Dairesel halkadaki sıfırlar)
-$p(z) = z^5 + 3z + 1$ olsun. $|z| = 1$ üzerinde $p$'yi $f(z) = 3z$ ile karşılaştırın. O zaman $|p - f| = |z^5 + 1| \le 2 < 3 = |f|$ olur, yani $p$'nin birim diskte, $3z$ gibi, bir sıfırı vardır. $|z| = 2$ üzerinde $z^5$ ile karşılaştırın: $|3z + 1| \le 7 < 32$, yani $p$'nin $D(0, 2)$ içinde beş sıfırı vardır. $|z| = 1$ çemberi üzerinde hiç sıfır yoktur. Bu yüzden dört sıfır $1 < |z| < 2$ dairesel halkasındadır. @fig:argp-annulus bunları gösteriyor.
+$p(z) = z^5 + 3z + 1$ olsun. $|z| = 1$ üzerinde $p$'yi $f(z) = 3z$ ile karşılaştırın. O zaman $|p - f| = |z^5 + 1| \le 2 < 3 = |f|$ olur, yani $p$'nin birim diskte, $3z$ gibi, tek bir sıfırı vardır. $|z| = 2$ üzerinde $z^5$ ile karşılaştırın: $|3z + 1| \le 7 < 32$, yani $p$'nin $D(0, 2)$ içinde beş sıfırı vardır. $|z| = 1$ çemberi üzerinde hiç sıfır yoktur. Bu yüzden dört sıfır $1 < |z| < 2$ dairesel halkasındadır. @fig:argp-annulus bunları gösteriyor.
 :::
 
 ::: figure fig:argp-annulus {fig=n5-argp-annulus width=0.45}

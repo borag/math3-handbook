@@ -163,7 +163,7 @@ $e^{x} - f_n$ hatası $a_{n + 1} T_{n + 1}$'e yakındır ve büyük $k$ için $I
 ::: solution exr:bap-weak-alternation
 1. Lagrange biçimi $q[x_0, \dots, x_n] = \sum_j q(x_j)/\ell'(x_j)$ verir, bu da $n$. dereceden interpolasyon polinomunun baş katsayısıdır. Bu polinom, derecesi $n$'den küçük olan $q$'nun kendisidir, bu yüzden toplam $0$'dır.
 2. $\ell'(x_j) = \prod_{i \ne j} (x_j - x_i)$ çarpımında $n - j$ negatif çarpan vardır, yani işareti $(-1)^{n - j}$'dir. O zaman her $q(x_j)/\ell'(x_j)$ terimi $(-1)^{n}$ işaretlidir ya da $0$'dır. Toplam $0$ olduğundan her terim $0$'dır ve $q$'nun $n + 1$ sıfırı vardır. Dolayısıyla $q = 0$.
-3. $p$, derecesi $n$ olan monik bir polinom olsun ve $\lVert p \rVert_\infty \le 2^{1 - n}$ olsun. $q = 2^{1 - n} T_n - p \in \mathcal{P}_{n - 1}$ alın. $\cos(j\pi/n)$ ekstrem noktalarında, artan sırayla, $T_n$ dönüşümlü işaretlerle $\pm 1$ değerlerini alır, bu yüzden bir sabit işaretle $\pm (-1)^{j} q(x_j) = 2^{1 - n} \mp (-1)^{j} p(x_j) \ge 0$ olur. 2. madde $q = 0$ verir.
+3. $p$, derecesi $n$ olan monik bir polinom olsun ve $\lVert p \rVert_\infty \le 2^{1 - n}$ olsun. $q = 2^{1 - n} T_n - p \in \mathcal{P}_{n - 1}$ alın. $\cos(j\pi/n)$ ekstrem noktalarında, artan sırayla, $T_n$ dönüşümlü işaretlerle $\pm 1$ değerlerini alır, bu yüzden tek bir sabit işaretle $\pm (-1)^{j} q(x_j) = 2^{1 - n} \mp (-1)^{j} p(x_j) \ge 0$ olur. 2. madde $q = 0$ verir.
 4. $p^*$ ve $p$ en iyi yaklaşımlar olsun ve $f - p^*$, $x_0 < \dots < x_{n + 1}$ noktalarında $\sigma (-1)^{j} E_n(f)$'ye eşit olsun. O zaman $q = p - p^* \in \mathcal{P}_n$ için $\sigma (-1)^{j} q(x_j) = E_n(f) - \sigma (-1)^{j} (f - p)(x_j) \ge 0$ olur. 2. madde, $n$ yerine $n + 1$ ile $q = 0$ verir.
 :::
 

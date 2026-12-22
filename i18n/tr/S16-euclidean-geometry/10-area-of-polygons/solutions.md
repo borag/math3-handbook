@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:ara-same-base
 1. Üçgenin tabanı $AB$'dir ve yüksekliği $P$'nin $AB$ doğrusuna uzaklığıdır. Bu da paralelkenarın $h$ yüksekliğidir. Dolayısıyla alanı $\tfrac12 \cdot AB \cdot h$'dir.
 2. $PQ \parallel AB$ ya da $P = Q$ (@thm:ara-same-base-converse).
-3. (c) kısmı: $BD$ köşegeni dışbükey dörtgeni çakışmayan iki üçgene ayırır.
+3. \(c) kısmı: $BD$ köşegeni dışbükey dörtgeni çakışmayan iki üçgene ayırır.
 :::
 
 ::: answer chk:ara-proofs

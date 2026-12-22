@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:pgm-tests
 1. Hayır. $X$ noktası $KM$'nin orta noktasıdır ama $LN$'nin orta noktası değildir. Aslında $KLMN$ hiçbir biçimde paralelkenar değildir, çünkü @thm:pgm-properties (c) gereği bir paralelkenarın köşegenleri birbirini ikiye böler.
 2. Hayır. $BA = BC$ ve $DA = DC$ olan bir $ABCD$ deltoidinde $\angle A = \angle C$ olur ve bu açılar $75^\circ$ olabilirken $\angle B = 120^\circ$ ve $\angle D = 90^\circ$ olabilir. (b) testi, karşılıklı açıların her iki çiftini de ister.
-3. (c) testi. Kesişme noktası $O$ verilmiştir ve bu, $B$ ile $D$'nin $AC$ doğrusunun zıt yanlarında olduğunu gösterir. Diğer testler bu bilgiyi @lem:pgm-diagonals ile elde etmek için dışbükeyliğe ihtiyaç duyar.
+3. \(c) testi. Kesişme noktası $O$ verilmiştir ve bu, $B$ ile $D$'nin $AC$ doğrusunun zıt yanlarında olduğunu gösterir. Diğer testler bu bilgiyi @lem:pgm-diagonals ile elde etmek için dışbükeyliğe ihtiyaç duyar.
 :::
 
 ::: answer chk:pgm-special

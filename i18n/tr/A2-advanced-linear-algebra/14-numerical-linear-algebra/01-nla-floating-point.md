@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir bilgisayar bir gerçek sayıyı sabit sayıda ikili basamakla saklar. N1, `float64` biçimini anlattı (@def:num-float): bir sayı, 53 ikili basamaklı bir $m$ tam sayısı için $\pm m \cdot 2^{E - 52}$ biçimindedir ve aralık içindeki bir $x$ gerçek sayısının saklanan değeri $\operatorname{fl}(x)$, bu biçimdeki en yakın sayıdır. Bu biçimden bir sayıya ihtiyacımız var.
+Bir bilgisayar bir gerçek sayıyı sabit sayıda ikili basamakla saklar. N1, `float64` biçimini anlattı (@def:num-float): bir sayı, 53 ikili basamaklı bir $m$ tam sayısı için $\pm m \cdot 2^{E - 52}$ biçimindedir ve aralık içindeki bir $x$ gerçek sayısının saklanan değeri $\operatorname{fl}(x)$, bu biçimdeki en yakın sayıdır. Bu biçimden tek bir sayıya ihtiyacımız var.
 
 ::: definition def:nla-machine-epsilon (Makine epsilonu) {lean="none: the rounding model is an assumption about the hardware; the proofs of backward stability are in C3"}
 Bir kayan noktalı biçimin **makine epsilonu** (machine epsilon) $\varepsilon_{\mathrm{mach}}$, 1'den bir sonraki daha büyük kayan noktalı sayıya olan uzaklıktır. Birim yuvarlama $u = \varepsilon_{\mathrm{mach}} / 2$ sayısıdır.

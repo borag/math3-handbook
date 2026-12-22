@@ -77,5 +77,5 @@ Teorem, nükleer norm üzerindeki bir cezayı iki çarpan üzerinde ridge türü
 ::: check chk:mcp-nuclear
 1. $\operatorname{diag}(3, -4)$'ün ve bütün elemanları 1 olan $2 \times 2$ matrisin nükleer normunu bulun.
 2. $\lVert \cdot \rVert_*$'ın $e_1 e_1^{\mathsf T} \in \mathbb{R}^{2 \times 2}$'deki, $e_1 e_1^{\mathsf T}$'den farklı bir alt gradyanını verin.
-3. Satırları $(1, 2)$ ve $(2, 4)$ olan $Z$ için, @eq:mcp-variational içindeki minimuma ulaşan, bir sütunlu $U$ ve $V$'yi bulun.
+3. Satırları $(1, 2)$ ve $(2, 4)$ olan $Z$ için, @eq:mcp-variational içindeki minimuma ulaşan, tek bir sütunu olan $U$ ve $V$'yi bulun.
 :::

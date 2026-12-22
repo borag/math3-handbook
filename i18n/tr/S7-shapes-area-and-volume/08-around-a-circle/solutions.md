@@ -116,7 +116,7 @@ Dünya ile başlamayın. Çemberin uzunluğu 6.28 m arttığında çapın ne kad
 :::
 
 ::: hint exr:circum-square-vs-circle
-(c) için altıgeni, @fig:circum-between içindeki gibi ortasından altı üçgene bölün.
+\(c) için altıgeni, @fig:circum-between içindeki gibi ortasından altı üçgene bölün.
 :::
 
 ::: hint exr:circum-tricycle

@@ -51,7 +51,7 @@ $\mathbf{P}^2(F)$ içinde iki üçgen bir doğrudan perspektifse, dual koşullar
 :::
 
 ::: proof
-Üçgen, bir noktadan geçmeyen üç doğru ile bunların üç ortak noktasıdır. Bu yüzden bir üçgenin duali bir üçgendir. “Bir noktadan perspektif” ifadesinin duali “bir doğrudan perspektif” ifadesidir ve tersine. Yani karşıt, @thm:rpp-desargues teoreminin dualidir. @sec:rpp-duality kısmında gösterildiği gibi $\mathbf{P}^2(F)$ düzleminin duali $\mathbf{P}^2(F)$ ile izomorftur, bu yüzden dual teorem $\mathbf{P}^2(F)$ içinde geçerlidir.
+Üçgen, aynı noktadan geçmeyen üç doğru ile bunların üç ortak noktasıdır. Bu yüzden bir üçgenin duali bir üçgendir. “Bir noktadan perspektif” ifadesinin duali “bir doğrudan perspektif” ifadesidir ve tersine. Yani karşıt, @thm:rpp-desargues teoreminin dualidir. @sec:rpp-duality kısmında gösterildiği gibi $\mathbf{P}^2(F)$ düzleminin duali $\mathbf{P}^2(F)$ ile izomorftur, bu yüzden dual teorem $\mathbf{P}^2(F)$ içinde geçerlidir.
 :::
 
 ::: definition def:rpp-desarguesian (Desargues düzlemi)

@@ -40,7 +40,7 @@ Böylece $\angle B > \angle C$ olur.
 
 Satır 3 küçük bir gerekçe ister. $A$ ile $C$ arasındaki bir nokta, @lem:prf-ray-one-side gereği, $BA$ doğrusunun $C$ ile aynı tarafındadır ve $BC$ doğrusunun $A$ ile aynı tarafındadır. Üçgenin iç bölgesi hakkındaki bu tür olguları bundan sonra açıklama yapmadan kullanırız.
 
-(b) şıkkı, bir karşıtı ispatlamanın yaygın bir yolunu gösterir. İki uzunluk için üç olasılık vardır: küçük, eşit ya da büyük. İkisi çelişkiye götürürse üçüncüsü doğrudur. Aynı yöntem sonraki bölümlerde de karşıtları ispatlar.
+\(b) şıkkı, bir karşıtı ispatlamanın yaygın bir yolunu gösterir. İki uzunluk için üç olasılık vardır: küçük, eşit ya da büyük. İkisi çelişkiye götürürse üçüncüsü doğrudur. Aynı yöntem sonraki bölümlerde de karşıtları ispatlar.
 
 ::: corollary cor:iso-longest-side (En uzun kenar)
 Bir dik üçgende hipotenüs her dik kenardan uzundur. Geniş açısı olan bir üçgende geniş açının karşısındaki kenar en uzun kenardır.

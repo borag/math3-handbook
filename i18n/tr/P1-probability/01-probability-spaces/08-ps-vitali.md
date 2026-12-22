@@ -44,7 +44,7 @@ $[0, 1)$'in bütün alt kümelerinin ailesinden $[0, 1]$ aralığına giden ve a
 ::: proof
 Böyle bir $\mathbb{P}$ olduğunu varsayalım ve $V$ bir Vitali kümesi olsun. $r_1, r_2, r_3, \ldots$, $[0, 1)$ içindeki rasyonellerin tekrarsız bir listesi olsun. $V_{r_1}, V_{r_2}, \ldots$ döndürülmüş kümelerinin ikişerli ayrık olduğunu ve birleşimlerinin $[0, 1)$ olduğunu göstereceğiz.
 
-Ayrık. $r, s \in [0, 1)$ rasyonelleri için $y \in V_r \cap V_s$ olsun. O zaman $v, w \in V$ ve $k, m \in \{0, 1\}$ için $y = v + r - k = w + s - m$ olur. Yani $v - w = s - r + k - m$ rasyoneldir ve $v$ ile $w$ aynı sınıftadır. $V$ kümesinin her sınıfta bir noktası vardır, bu yüzden $v = w$ olur. O zaman $r - k = s - m$ olur. $r$ ve $s$ $[0, 1)$ içinde olduğundan $r - s = k - m$ farkı $(-1, 1)$ aralığındadır ve bir tam sayıdır, yani 0'dır ve $r = s$ olur.
+Ayrık. $r, s \in [0, 1)$ rasyonelleri için $y \in V_r \cap V_s$ olsun. O zaman $v, w \in V$ ve $k, m \in \{0, 1\}$ için $y = v + r - k = w + s - m$ olur. Yani $v - w = s - r + k - m$ rasyoneldir ve $v$ ile $w$ aynı sınıftadır. $V$ kümesinin her sınıfta tek bir noktası vardır, bu yüzden $v = w$ olur. O zaman $r - k = s - m$ olur. $r$ ve $s$ $[0, 1)$ içinde olduğundan $r - s = k - m$ farkı $(-1, 1)$ aralığındadır ve bir tam sayıdır, yani 0'dır ve $r = s$ olur.
 
 Birleşim. $y \in [0, 1)$ olsun ve $v$, $V$'nin $y$ sınıfındaki noktası olsun. O zaman $q = y - v$ rasyoneldir ve $(-1, 1)$ aralığındadır. $q \ge 0$ ise $q \in [0, 1)$ için $y = v + q$ olur, yani $y \in V_q$. $q < 0$ ise $q + 1 \in [0, 1)$ için $y = v + (q + 1) - 1$ olur, yani $y \in V_{q + 1}$.
 
@@ -62,7 +62,7 @@ Düzgün olasılık, Borel kümelerinde 1'den 3'e kadar olan özellikleri sağla
 İspat sayılabilir toplamsallığı son satırda kullanır. Yalnızca sonlu toplamsallık istersek akıl yürütme çöker, çünkü toplamın sonsuz çoklukta terimi vardır. İspat $V$'yi elde etmek için seçim aksiyomunu kullanır. O olmadan matematik bir Vitali kümesinin var olduğunu ispatlayamaz. İspat ayrıca, Borel kümesi olmayan $V$ kümesi için 3. özelliği kullanır.
 :::
 
-Örnek olmayan bir durum: $\mathbb{Q} \cap [0, 1)$ kümesi bir Vitali kümesi değildir. O, tek bir sınıfın tamamıdır, yani o sınıfta sonsuz çoklukta noktası vardır ve diğer sınıflarda hiç noktası yoktur. @fig:ps-vitali içinde o ilk satırdır, bir Vitali kümesinin ise her satırda bir noktası vardır.
+Örnek olmayan bir durum: $\mathbb{Q} \cap [0, 1)$ kümesi bir Vitali kümesi değildir. O, tek bir sınıfın tamamıdır, yani o sınıfta sonsuz çoklukta noktası vardır ve diğer sınıflarda hiç noktası yoktur. @fig:ps-vitali içinde o ilk satırdır, bir Vitali kümesinin ise her satırda tek bir noktası vardır.
 
 ::: pitfall pit:ps-vitali-meaning (Ölçülebilir olmamak, olasılığın 0 olması demek değildir)
 Bir Vitali kümesinin olasılığı 0 değildir ve başka bir olasılığı da yoktur: o bir olay değildir. Uygulamada böyle kümelerle hiç karşılaşılmaz, çünkü aralıklar, limitler ve sayılabilir işlemlerle tarif edebildiğimiz her küme bir Borel kümesidir. Buradan çıkan ders hesapla değil, çerçeveyle ilgilidir: bir model hangi kümelerin olay olduğunu söylemelidir.

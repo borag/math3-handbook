@@ -84,7 +84,7 @@ Robinson, @ex:crr-robinson örneğindeki nüfus sayımı verilerinde siyah olmak
 :::
 
 ::: exercise exr:crr-quartet {level=4 source=anscombe1973}
-Anscombe'un [@anscombe1973] yaptığı gibi, ortalamaları, standart sapmaları ve $r$ değerleri aynı olan, beşer çiftten oluşan iki liste yapın. Grafikleri farklı görünmelidir: biri bir doğru çevresinde bir bulut, öbürü bir eğri ya da uzakta bir noktası olan bir grafik olsun. Bütün sayıları kontrol edin.
+Anscombe'un [@anscombe1973] yaptığı gibi, ortalamaları, standart sapmaları ve $r$ değerleri aynı olan, beşer çiftten oluşan iki liste yapın. Grafikleri farklı görünmelidir: biri bir doğru çevresinde bir bulut, öbürü bir eğri ya da uzakta tek bir noktası olan bir grafik olsun. Bütün sayıları kontrol edin.
 :::
 
 ## Konuşalım

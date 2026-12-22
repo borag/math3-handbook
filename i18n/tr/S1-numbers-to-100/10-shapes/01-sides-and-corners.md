@@ -37,7 +37,7 @@ Ucu aşağıda olan bir üçgen yine bir üçgendir. Sayfayı döndürün, şeki
 @fig:triangle-or-not içindeki resme bakın. Hangi şekiller üçgendir? (b) şekli kapalı değildir: bir boşluğu vardır. (c) şeklinin bir kenarı yuvarlaktır. (e) şeklinin 4 kenarı vardır. (a), (d) ve (f) şekilleri üçgendir: her biri kapalıdır ve 3 düz kenarı vardır.
 
 ::: figure fig:triangle-or-not {fig=s1-triangle-or-not width=0.98}
-(a) ile (f) arasında altı şekil. Hangileri üçgendir?
+\(a) ile (f) arasında altı şekil. Hangileri üçgendir?
 :::
 
 ::: check chk:sides-corners

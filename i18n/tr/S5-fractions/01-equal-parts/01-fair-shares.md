@@ -24,10 +24,10 @@ Birçok kişi herhangi bir parça için “yarım” der. Kim, “Büyük yarıs
 Her biri 2 parçaya kesilmiş ve bir parçası boyanmış dört şekil. (a) Ortadan kesilmiş bir kare. (b) Bir ucuna yakın yerden kesilmiş bir dikdörtgen. (c) Köşeden köşeye kesilmiş bir kare. (d) Merkezinden uzakta kesilmiş yuvarlak bir kek.
 :::
 
-- (a) şeklinde kesik ortadadır. İki parçanın büyüklüğü aynıdır. Boyalı parça yarımdır.
-- (b) şeklinde boyalı parça beyaz parçadan küçüktür. Yarım değildir.
-- (c) şeklinde kesik bir köşeden karşı köşeye gider. İki üçgenin büyüklüğü aynıdır. Bir üçgeni ters çevirirseniz diğerini örter. Boyalı parça yarımdır.
-- (d) şeklinde kesik merkezden geçmez. Boyalı parça daha küçüktür. Yarım değildir.
+- \(a) şeklinde kesik ortadadır. İki parçanın büyüklüğü aynıdır. Boyalı parça yarımdır.
+- \(b) şeklinde boyalı parça beyaz parçadan küçüktür. Yarım değildir.
+- \(c) şeklinde kesik bir köşeden karşı köşeye gider. İki üçgenin büyüklüğü aynıdır. Bir üçgeni ters çevirirseniz diğerini örter. Boyalı parça yarımdır.
+- \(d) şeklinde kesik merkezden geçmez. Boyalı parça daha küçüktür. Yarım değildir.
 
 ::: pitfall pit:two-parts-not-halves (İki parça her zaman yarım değildir)
 İki parça yalnızca büyüklükleri aynıysa yarımdır. Parçaları sayıp bırakmayın. Önce parçaların eşit olduğunu kontrol edin. Sonra sayın.

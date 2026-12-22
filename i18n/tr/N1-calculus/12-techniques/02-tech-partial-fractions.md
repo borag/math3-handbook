@@ -9,7 +9,7 @@ reviewed_by: ""
 Rasyonel fonksiyon, iki polinomun $P/Q$ oranıdır. Okulda kesirleri toplarsınız: $\frac{4/3}{x - 1} + \frac{5/3}{x + 2} = \frac{3x + 1}{(x - 1)(x + 2)}$. Basit kesirler ise ters yönde gider: bir rasyonel fonksiyonu basit parçalara ayırırlar ve her basit parçanın ters türevi tabloda vardır. @fig:tech-partial-fractions bu örnek için ayırmayı gösterir.
 
 ::: figure fig:tech-partial-fractions {fig=n1-partial-fractions width=1}
-$f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$ rasyonel fonksiyonu (koyu) ve iki basit parçası $\frac{4/3}{x - 1}$ ile $\frac{5/3}{x + 2}$ (açık ve kesikli). Her parçanın bir kutbu vardır, $f$'nin ise iki kutbu da vardır. Her $x$ için $f$'nin yüksekliği iki yüksekliğin toplamıdır; $x = 3$ için bu $\frac23 + \frac13 = 1$ olur.
+$f(x) = \frac{3x + 1}{(x - 1)(x + 2)}$ rasyonel fonksiyonu (koyu) ve iki basit parçası $\frac{4/3}{x - 1}$ ile $\frac{5/3}{x + 2}$ (açık ve kesikli). Her parçanın tek bir kutbu vardır, $f$'nin ise iki kutbu da vardır. Her $x$ için $f$'nin yüksekliği iki yüksekliğin toplamıdır; $x = 3$ için bu $\frac23 + \frac13 = 1$ olur.
 :::
 
 ## Bir örnekte yöntem

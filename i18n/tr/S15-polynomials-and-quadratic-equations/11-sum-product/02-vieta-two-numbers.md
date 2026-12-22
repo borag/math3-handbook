@@ -40,7 +40,7 @@ Toplamın yarısını alın, karesini alın, çarpımı çıkarın ve kökünü 
 (c) Toplam 10, çarpım 26. Burada $S^2 = 100 < 104 = 4P$ olduğundan, toplamı ve çarpımı bunlar olan iki gerçek sayı yoktur.
 :::
 
-(c) şıkkı Bölüm 10 ile uyuşur. Toplamı 10 olan iki sayının çarpımı en çok 25'tir (@prop:mm-square-largest). @fig:vieta-rectangles, yarı çevresi 10 olan dikdörtgenleri gösteriyor: şekil kareye yaklaştıkça alanlar büyür ve hiçbir alan 25'i aşmaz.
+\(c) şıkkı Bölüm 10 ile uyuşur. Toplamı 10 olan iki sayının çarpımı en çok 25'tir (@prop:mm-square-largest). @fig:vieta-rectangles, yarı çevresi 10 olan dikdörtgenleri gösteriyor: şekil kareye yaklaştıkça alanlar büyür ve hiçbir alan 25'i aşmaz.
 
 ::: figure fig:vieta-rectangles {fig=s15-vieta-rectangles width=1}
 Yarı çevresi 10 olan dikdörtgenler (kenarların toplamı). Alanlar 9, 16, 21, 24 ve 25'tir. En büyük alan karenindir, bu yüzden bu türden hiçbir dikdörtgenin alanı 26 değildir.

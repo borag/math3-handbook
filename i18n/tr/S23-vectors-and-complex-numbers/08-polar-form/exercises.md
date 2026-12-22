@@ -72,7 +72,7 @@ Karmaşık düzlemde $z$ noktalarının kümesini taramayla gösterin.
 
 (a) $\arg z = \pi/3$ (b) $\pi/4 \le \arg z \le 3\pi/4$ ve $1 \le |z| \le 2$ (c) $\arg z > \pi/2$
 
-(a) şıkkında kümenin neden bütün bir doğru değil de bir ışın olduğunu açıklayın.
+\(a) şıkkında kümenin neden bütün bir doğru değil de bir ışın olduğunu açıklayın.
 :::
 
 ::: exercise exr:polar-arg-sum-rule {level=3}

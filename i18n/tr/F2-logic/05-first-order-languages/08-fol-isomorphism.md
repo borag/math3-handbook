@@ -86,7 +86,7 @@ $\forall x \, \psi$ için: $h \circ (s(x \mid a)) = (h \circ s)(x \mid h(a))$ ol
 ::: lean thm:fol-isomorphism-invariance
 :::
 
-İspat, $h$'nin her özelliğini bir yerde kullanır. Bağıntı maddesi bağıntı sembollerini, birebirlik $=$'yi, örtenlik de niceleyicileri halleder. examples/F2/fol içindeki testler teoremi, $\{0, 1, 2, 3\}$'ün bir birebir örten fonksiyonuyla taşınmış $\mathfrak{A}$ yapısı üzerinde, bir formül listesi ve bütün atamalar için kontrol eder.
+İspat, $h$'nin her özelliğini yalnız bir yerde kullanır. Bağıntı maddesi bağıntı sembollerini, birebirlik $=$'yi, örtenlik de niceleyicileri halleder. examples/F2/fol içindeki testler teoremi, $\{0, 1, 2, 3\}$'ün bir birebir örten fonksiyonuyla taşınmış $\mathfrak{A}$ yapısı üzerinde, bir formül listesi ve bütün atamalar için kontrol eder.
 
 Teorem, iki yapının izomorf olmadığını göstermenin ana aracıdır: birinde doğru, ötekinde yanlış olan bir cümle bulun. @fig:fol-zq-orders içindeki resim sıralamalarla iki örnek gösterir.
 

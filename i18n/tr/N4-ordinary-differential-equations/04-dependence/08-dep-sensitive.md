@@ -16,7 +16,7 @@ burada $\sigma = 10$, $\rho = 28$ ve $\beta = 8/3$ alınır. Kabaca, $x$ dönme 
 
 Denge noktaları $y = x$, $x(\rho - 1 - z) = 0$ ve $x^2 = \beta z$ denklemlerini çözer. Dolayısıyla bunlar orijin ile şu iki noktadır:
 $$ C_\pm = \big( \pm\sqrt{\beta(\rho - 1)}, \, \pm\sqrt{\beta(\rho - 1)}, \, \rho - 1 \big) = \big( \pm\sqrt{72}, \, \pm\sqrt{72}, \, 27 \big) . $$
-Orijinde Jacobi matrisinin $(x, y)$ içindeki bloğu $\begin{bmatrix} -10 & 10 \\ 28 & -1 \end{bmatrix}$ olur; izi $-11$, determinantı $-270$'tir. Bu yüzden yaklaşık $11.8$ olan bir pozitif özdeğeri vardır ve orijin çözümleri bir yönde iter. Alanın diverjansı her yerde şudur:
+Orijinde Jacobi matrisinin $(x, y)$ içindeki bloğu $\begin{bmatrix} -10 & 10 \\ 28 & -1 \end{bmatrix}$ olur; izi $-11$, determinantı $-270$'tir. Bu yüzden yaklaşık $11.8$ olan tek bir pozitif özdeğeri vardır ve orijin çözümleri bir yönde iter. Alanın diverjansı her yerde şudur:
 $$ \operatorname{div} \mathbf{f} = -\sigma - 1 - \beta = -\tfrac{41}{3} $$
 @prop:dep-volume gereğince, başlangıç durumlarından oluşan her bölgenin hacmi $e^{-41t/3}$ çarpanıyla küçülür.
 

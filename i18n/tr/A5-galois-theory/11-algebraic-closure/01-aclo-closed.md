@@ -33,7 +33,7 @@ Bir $F$ cismi için aşağıdakiler denktir.
 (4)'ten (1) çıkar. $f$ polinomunun derecesi en az 1 olsun ve $p$, $f$ polinomunun indirgenemez bir çarpanı olsun. O zaman @thm:rquo-adjoin-root gereğince $E = F[x]/(p)$ bir cisimdir ve $F$'nin derecesi $\deg p$ olan sonlu bir genişlemesidir. Sonlu bir genişleme cebirseldir (@thm:fext-finite-algebraic), bu yüzden (4) gereğince $E = F$ olur ve $\deg p = 1$ bulunur. $p$ polinomunun kökü, $f$ polinomunun $F$ içindeki bir köküdür.
 :::
 
-(2) koşulu, her polinomun $F$ üzerinde parçalandığını söyler (@def:splf-splits). (4) koşulu, $F$'nin her sonlu genişlemesinin derecesinin 1 olduğunu söyler.
+\(2) koşulu, her polinomun $F$ üzerinde parçalandığını söyler (@def:splf-splits). (4) koşulu, $F$'nin her sonlu genişlemesinin derecesinin 1 olduğunu söyler.
 
 ::: example ex:aclo-closed-examples (Hangi cisimler cebirsel kapalıdır)
 1. $\mathbb{C}$ cebirsel kapalıdır. Bu, Bölüm 6'da @thm:ftgt-fta olarak ispatlanan cebirin temel teoremidir (@thm:fta-fundamental).

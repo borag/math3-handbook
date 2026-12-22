@@ -21,4 +21,4 @@ reviewed_by: ""
 | $A_q(n, d)$ | uzunluğu $n$ olan ve bütün uzaklıkları en az $d$ olan bir kodun en büyük büyüklüğü | @sec:cbd-opening |
 | $\theta$ | $1 - 1/q$ sayısı | @sec:cbd-plotkin |
 | $\alpha_q(\delta)$ | göreli uzaklığı en az $\delta$ olan uzun kodların en iyi oranı | @sec:cbd-asymptotic |
-| $H_r$ | $\mathbb{F}_q^r$'nin her doğrusundan bir sütunu olan bir matris | @sec:cbd-explicit |
+| $H_r$ | $\mathbb{F}_q^r$'nin her doğrusundan birer sütunu olan bir matris | @sec:cbd-explicit |

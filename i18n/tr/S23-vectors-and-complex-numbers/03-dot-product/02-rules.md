@@ -29,7 +29,7 @@ $$ u_1(v_1 + w_1) + u_2(v_2 + w_2) = (u_1 v_1 + u_2 v_2) + (u_1 w_1 + u_2 w_2). 
 ::: lean prop:dot-rules
 :::
 
-(a) ve (b) ile iki toplamın iç çarpımı, sayılardan oluşan iki parantezin çarpımı gibi açılır. Birinci parantezin her terimi, ikinci parantezin her terimiyle buluşur.
+\(a) ve (b) ile iki toplamın iç çarpımı, sayılardan oluşan iki parantezin çarpımı gibi açılır. Birinci parantezin her terimi, ikinci parantezin her terimiyle buluşur.
 
 ::: example ex:dot-expand
 Bütün $\mathbf{u}$ ve $\mathbf{v}$ vektörleri için:

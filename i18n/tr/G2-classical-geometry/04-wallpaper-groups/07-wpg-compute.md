@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir program, birkaç üreteçten bir duvar kâğıdı grubu kurabilir, desenlerini çizebilir ve ona ad verebilir. `examples/G2/wallpaper` paketi bir grubu, kafesinin bir `U`, `V` tabanı ve nokta grubunun her matrisi için bir $(A, \mathbf{b}_A)$ elemanı içeren bir `Reps` listesi olarak saklar. Bu, @thm:wpg-seventeen teoreminin ispatındaki gibidir. `New` fonksiyonu listeyi üreteçler altında kapatır ve her öteleme kısmını kafes modülünde indirger. Aynı matrise sahip iki eleman kafesin dışında kalan bir vektörle farklıysa hata bildirir. Böylece @thm:wpg-seventeen içindeki satırların grup olduğunu da kontrol eder. Sayılar kayan noktalıdır ve her eşitlik testi $10^{-9}$ kadar hataya izin verir.
+Bir program, birkaç üreteçten bir duvar kâğıdı grubu kurabilir, desenlerini çizebilir ve ona ad verebilir. `examples/G2/wallpaper` paketi bir grubu, kafesinin bir `U`, `V` tabanı ve nokta grubunun her matrisi için tek bir $(A, \mathbf{b}_A)$ elemanı içeren bir `Reps` listesi olarak saklar. Bu, @thm:wpg-seventeen teoreminin ispatındaki gibidir. `New` fonksiyonu listeyi üreteçler altında kapatır ve her öteleme kısmını kafes modülünde indirger. Aynı matrise sahip iki eleman kafesin dışında kalan bir vektörle farklıysa hata bildirir. Böylece @thm:wpg-seventeen içindeki satırların grup olduğunu da kontrol eder. Sayılar kayan noktalıdır ve her eşitlik testi $10^{-9}$ kadar hataya izin verir.
 
 İlk algoritma, @prop:wpg-reduced-basis önermesinin ispatıdır. Kökü, Lagrange ve Gauss'un ikili kuadratik formları indirgemesine uzanır [@gauss1801].
 

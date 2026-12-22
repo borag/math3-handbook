@@ -37,7 +37,7 @@ example : Function.Exact (fun n : ℤ => 2 * n) (fun n : ℤ => (n : ZMod 2)) :=
 :::
 
 ::: exercise exr:exc-punctured-space {level=2}
-$n \ge 2$ olsun ve $X$, $k \ge 1$ noktası çıkarılmış $\mathbb{R}^n$ olsun. $\tilde{H}_{n-1}(X) \cong \mathbb{Z}^k$ olduğunu ve öteki indirgenmiş grupların $0$ olduğunu gösterin. (Noktalardan birini içeren bir açık yarı uzayla, $k$ üzerinden tümevarım kullanın.) $n = 1$ için ne değişir?
+$n \ge 2$ olsun ve $X$, $k \ge 1$ noktası çıkarılmış $\mathbb{R}^n$ olsun. $\tilde{H}_{n-1}(X) \cong \mathbb{Z}^k$ olduğunu ve öteki indirgenmiş grupların $0$ olduğunu gösterin. (Noktalardan yalnız birini içeren bir açık yarı uzayla, $k$ üzerinden tümevarım kullanın.) $n = 1$ için ne değişir?
 :::
 
 ::: exercise exr:exc-knot-complement {level=2}

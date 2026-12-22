@@ -98,7 +98,7 @@ $U \mapsto X \setminus U$ fonksiyonları açık kümelerden kapalı kümelere bi
 :::
 
 ::: solution exr:yon-covariant-power-set
-Görüntünün görüntüsü bileşkenin görüntüsüdür, $g(f(S)) = (g \circ f)(S)$ ve $1_X(S) = S$, yani $\mathcal{P}_\ast$ bir funktördür. $\mathcal{P}_\ast \cong \operatorname{Hom}(A, -)$ olsun. $\mathcal{P}_\ast(\varnothing) = \{\varnothing\}$ kümesinin bir elemanı vardır, bu yüzden $\operatorname{Hom}(A, \varnothing)$ kümesinin bir elemanı vardır ve $A = \varnothing$ olur. Ama $\operatorname{Hom}(\varnothing, \{0\})$ kümesinin bir elemanı, $\mathcal{P}_\ast(\{0\})$ kümesinin ise iki elemanı vardır. Bu bir çelişkidir.
+Görüntünün görüntüsü bileşkenin görüntüsüdür, $g(f(S)) = (g \circ f)(S)$ ve $1_X(S) = S$, yani $\mathcal{P}_\ast$ bir funktördür. $\mathcal{P}_\ast \cong \operatorname{Hom}(A, -)$ olsun. $\mathcal{P}_\ast(\varnothing) = \{\varnothing\}$ kümesinin tek bir elemanı vardır, bu yüzden $\operatorname{Hom}(A, \varnothing)$ kümesinin tek bir elemanı vardır ve $A = \varnothing$ olur. Ama $\operatorname{Hom}(\varnothing, \{0\})$ kümesinin tek bir elemanı, $\mathcal{P}_\ast(\{0\})$ kümesinin ise iki elemanı vardır. Bu bir çelişkidir.
 :::
 
 ::: solution exr:yon-covariant-direct

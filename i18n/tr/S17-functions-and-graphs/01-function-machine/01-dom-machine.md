@@ -64,7 +64,7 @@ Bir ok diyagramında bu sınama kolayca görülür. Kural, ancak ve ancak $A$'n�
 (c) Sınıfın her öğrencisine doğum ayını verin. Bu, öğrenciler kümesinden on iki ay kümesine bir fonksiyondur. Birçok öğrenci aynı ayı paylaşabilir.
 :::
 
-(a) içindeki $x \mapsto \sqrt{x}$ oku, bir fonksiyonu kuralıyla adlandırmanın kısa bir yoludur: “$x$, $\sqrt{x}$'e gider”. Yani $f \colon \mathbb{R} \to \mathbb{R}$, $x \mapsto 2x + 3$ baştaki makinedir. Burada $\mathbb{R}$ bütün gerçek sayıların kümesidir.
+\(a) içindeki $x \mapsto \sqrt{x}$ oku, bir fonksiyonu kuralıyla adlandırmanın kısa bir yoludur: “$x$, $\sqrt{x}$'e gider”. Yani $f \colon \mathbb{R} \to \mathbb{R}$, $x \mapsto 2x + 3$ baştaki makinedir. Burada $\mathbb{R}$ bütün gerçek sayıların kümesidir.
 
 ::: pitfall pit:dom-one-output (Bir çıktı, bir girdi değil)
 Bazı öğrenciler bir fonksiyonun farklı girdilere farklı çıktılar vermesi gerektiğini düşünür. Gerekmez. $x \mapsto x^2$ kuralı hem 3'e hem $-3$'e 9 çıktısını verir ve bir fonksiyondur. Koşul girdiler üzerindedir: her girdinin tek bir çıktısı vardır. Bölüm 6, farklı girdilere farklı çıktılar da veren fonksiyonları inceler.

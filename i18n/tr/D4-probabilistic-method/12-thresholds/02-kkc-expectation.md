@@ -119,7 +119,7 @@ olur. Özel olarak $p_c(\mathcal{F}_n) / q(\mathcal{F}_n) > n L / (n + L)$'dir v
 :::
 
 ::: proof
-Minimal elemanlar *transversallerdir*, yani her satırda bir noktası olan $n^n$ kümedir. Dolayısıyla $\ell(\mathcal{F}_n) = n$'dir.
+Minimal elemanlar *transversallerdir*, yani her satırda tek bir noktası olan $n^n$ kümedir. Dolayısıyla $\ell(\mathcal{F}_n) = n$'dir.
 
 Birinci satırın $n$ noktası, bedeli $np$ olan bir örtü oluşturur, dolayısıyla $q(\mathcal{F}_n) \ge 1/(2n)$'dir. Üst sınır için $S$, düzgün dağılımlı rastgele bir transversal olsun: her satırda $n$ noktadan birini düzgün dağılımla ve bağımsız olarak seçin. $T \subseteq X$ olsun. $T$'nin bir satırda iki noktası varsa $\mathbb{P}(T \subseteq S) = 0$'dır. Öteki durumda $T$'nin noktaları $|T|$ farklı satırdadır ve $\mathbb{P}(T \subseteq S) = n^{-|T|}$'dir. Şimdi $\mathcal{G}$ herhangi bir örtü olsun. Her transversal $\mathcal{G}$'nin bir üyesini içerir, dolayısıyla
 $$ 1 \le \mathbb{E}\big[ \#\{ T \in \mathcal{G} : T \subseteq S \} \big] = \sum_{T \in \mathcal{G}} \mathbb{P}(T \subseteq S) \le \sum_{T \in \mathcal{G}} n^{-|T|} . $$

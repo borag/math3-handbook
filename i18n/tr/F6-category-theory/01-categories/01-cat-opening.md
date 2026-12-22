@@ -55,7 +55,7 @@ Yalnızca oklara bağlı olan bir kısım bir kez ispatlanabilir ve her kategori
 Bedeli yeni bir alışkanlıktır. Bir ok her zaman bir fonksiyon değildir ve bir nesnenin elemanları olması gerekmez. Bir kısmi sıralı kümenin kategorisinde bir ok, $a \le c$ olgusudur. Bir grubun kategorisinde tek bir nesne vardır ve bir ok, grubun bir elemanıdır. @sec:cat-small içindeki örnekler bu durumları somutlaştırır.
 
 ::: check chk:cat-opening
-1. (a) panelinde $\varphi(a b)$, $\{1, 2, 3\}$ üzerinde bir permütasyon olarak nedir?
-2. (b) panelinde $\Phi(x^3 + 2x)$, $\mathbb{Z}/7$ içinde nedir?
-3. (d) panelinde, $12$'nin bölenlerinde $a = 2$ ve $b = 3$ için $a \vee b$ nedir ve hangi $c$ elemanları $a \le c$ ve $b \le c$ koşullarını sağlar?
+1. \(a) panelinde $\varphi(a b)$, $\{1, 2, 3\}$ üzerinde bir permütasyon olarak nedir?
+2. \(b) panelinde $\Phi(x^3 + 2x)$, $\mathbb{Z}/7$ içinde nedir?
+3. \(d) panelinde, $12$'nin bölenlerinde $a = 2$ ve $b = 3$ için $a \vee b$ nedir ve hangi $c$ elemanları $a \le c$ ve $b \le c$ koşullarını sağlar?
 :::

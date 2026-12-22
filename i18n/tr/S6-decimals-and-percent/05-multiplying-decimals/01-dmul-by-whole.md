@@ -39,7 +39,7 @@ Bir ondalık gösterimi bir doğal sayıyla çarpmak için nokta yokmuş gibi ç
 :::
 
 ::: proof (Neden işe yarar)
-2.35, 235 yüzde bir eder. Bu yüzden $3 \times 2.35$, $3 \times 235 = 705$ yüzde bir eder ve 705 yüzde bir 7.05'tir. Noktadan sonra bir rakamı olan ondalık gösterim onda birleri sayar. O zaman çarpım da onda birleri aynı biçimde sayar.
+2.35, 235 yüzde bir eder. Bu yüzden $3 \times 2.35$, $3 \times 235 = 705$ yüzde bir eder ve 705 yüzde bir 7.05'tir. Noktadan sonra yalnız bir rakamı olan ondalık gösterim onda birleri sayar. O zaman çarpım da onda birleri aynı biçimde sayar.
 :::
 
 ::: example ex:dmul-boards (Bir raf için tahtalar)
