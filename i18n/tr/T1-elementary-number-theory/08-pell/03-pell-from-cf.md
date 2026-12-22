@@ -24,7 +24,7 @@ Legendre ölçütüne (@thm:cfr-legendre-criterion) göre $x/y$ bir yakınsayand
 
 ## Hangi yakınsayanlar çözümdür
 
-$\sqrt d$ sayısını @prop:cfr-sqrt-algorithm önermesindeki tam sayı yineleme bağıntısıyla, $P_0 = 0$ ve $Q_0 = 1$ değerlerinden başlayarak açın. Tam bölümler $x_n = (P_n + \sqrt d)/Q_n$ olur ve periyodun uzunluğu $k$'dir. $p_n^2 - d q_n^2$ değeri tablodan okunur.
+$\sqrt d$ sayısını @prop:cfr-sqrt-algorithm önermesindeki tam sayı indirgeme bağıntısıyla, $P_0 = 0$ ve $Q_0 = 1$ değerlerinden başlayarak açın. Tam bölümler $x_n = (P_n + \sqrt d)/Q_n$ olur ve periyodun uzunluğu $k$'dir. $p_n^2 - d q_n^2$ değeri tablodan okunur.
 
 ::: lemma lem:pell-norm-q (Yakınsayanların normları)
 Her $n \geq 0$ için $p_n^2 - d q_n^2 = (-1)^{n+1} Q_{n+1}$ olur.
@@ -85,7 +85,7 @@ Tam kare olmayan $d \leq 200$ için $x^2 - d y^2 = 1$ denkleminin en küçük po
 1. girdi: tam kare olmayan bir $d > 0$
 2. @prop:cfr-sqrt-algorithm ile $a_0$ ve $\sqrt d$ sayısının $a_1, \dots, a_k$ periyodunu hesaplayın
 3. $k$ tek sayıysa periyodu bir kez daha yineleyin, böylece $2k$ terim olsun
-4. @thm:cfr-recurrence teoremindeki yineleme bağıntısını sondan bir önceki terime kadar uygulayın
+4. @thm:cfr-recurrence teoremindeki indirgeme bağıntısını sondan bir önceki terime kadar uygulayın
 5. son $(p, q)$ yakınsayanını döndürün
 :::
 

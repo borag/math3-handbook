@@ -20,10 +20,10 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - $x^2 - d y^2 = 1$ denkleminin iki çözümünü bir üçüncü çözümde bileştirmek ve çözümleri normu 1 olan $x + y\sqrt d$ sayıları olarak okumak;
 - $\sqrt d$ sayısının periyodundan esas çözümü bulmak ve var olduğunu ispatlamak;
-- her çözümü esas çözümün bir kuvveti olarak yazmak ve çözümleri bir yineleme bağıntısıyla hesaplamak;
+- her çözümü esas çözümün bir kuvveti olarak yazmak ve çözümleri bir indirgeme bağıntısıyla hesaplamak;
 - Bhaskara'nın chakravala yöntemini elle uygulamak;
 - $x^2 - d y^2 = -1$ denkleminin ne zaman çözümü olduğuna karar vermek ve $x^2 - d y^2 = N$ denkleminin çözümlerini anlatmak.
 
 ## Ön koşullar
 
-Asıl ön koşul Bölüm 7'dir: [[cf-convergent|yakınsayanlar]] ve onların yineleme bağıntısı (@thm:cfr-recurrence), Legendre ölçütü (@thm:cfr-legendre-criterion) ve $\sqrt d$ sayısının tam sayılı açılımı ile periyodu (@prop:cfr-sqrt-algorithm, @prop:cfr-galois). F1'den [[bezout-identity|Bézout özdeşliğini]] ve [[proof-by-induction|tümevarımı]] bilmeniz gerekir. @sec:pell-general kısmı, Bölüm 3'teki $-1$ için tamamlayıcı yasayı (@thm:qres-supplements) kullanır.
+Asıl ön koşul Bölüm 7'dir: [[cf-convergent|yakınsayanlar]] ve onların indirgeme bağıntısı (@thm:cfr-recurrence), Legendre ölçütü (@thm:cfr-legendre-criterion) ve $\sqrt d$ sayısının tam sayılı açılımı ile periyodu (@prop:cfr-sqrt-algorithm, @prop:cfr-galois). F1'den [[bezout-identity|Bézout özdeşliğini]] ve [[proof-by-induction|tümevarımı]] bilmeniz gerekir. @sec:pell-general kısmı, Bölüm 3'teki $-1$ için tamamlayıcı yasayı (@thm:qres-supplements) kullanır.

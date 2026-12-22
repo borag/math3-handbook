@@ -82,7 +82,7 @@ burada $c = \ln m - \bar g$ ve $\psi = \frac{\Gamma'}{\Gamma}$ digamma fonksiyon
 Gama şekli için Newton yöntemi: $g(a) = \ln a - \psi(a) - 0.2$. Her adım teğet doğruyu eksene kadar izler. $a_0 = 0.5$ noktasından yinelemeler 0.865, 1.406, 2.042, 2.507 olur ve $g$ dışbükey ve azalan olduğu için köke, onu geçmeden, $\hat a = 2.655$ değerine tırmanır.
 :::
 
-Paket $\psi$ ve $\psi'$ fonksiyonlarını $x \ge 10$ olana kadar $\psi(x) = \psi(x+1) - \frac1x$ ve $\psi'(x) = \psi'(x+1) + \frac{1}{x^2}$ yineleme bağıntılarıyla, sonra da asimptotik serileriyle hesaplar. `GammaFit` moment kestiriminden başlar. Şekli 2.5, hızı 1.5 olan dağılımdan simülasyonla üretilmiş 500 değerde 4 Newton adımına gerek duyar ve $\hat a = 2.623$ ile $\hat b = \frac{\hat a}{m} = 1.605$ değerlerini döndürür. Burada @prop:mle-fisher-scoring içindeki gibi $p''$, $a$ dışında veriye bağlı değildir ve testler skorlamanın aynı yolu izlediğini kontrol eder.
+Paket $\psi$ ve $\psi'$ fonksiyonlarını $x \ge 10$ olana kadar $\psi(x) = \psi(x+1) - \frac1x$ ve $\psi'(x) = \psi'(x+1) + \frac{1}{x^2}$ indirgeme bağıntılarıyla, sonra da asimptotik serileriyle hesaplar. `GammaFit` moment kestiriminden başlar. Şekli 2.5, hızı 1.5 olan dağılımdan simülasyonla üretilmiş 500 değerde 4 Newton adımına gerek duyar ve $\hat a = 2.623$ ile $\hat b = \frac{\hat a}{m} = 1.605$ değerlerini döndürür. Burada @prop:mle-fisher-scoring içindeki gibi $p''$, $a$ dışında veriye bağlı değildir ve testler skorlamanın aynı yolu izlediğini kontrol eder.
 
 ## Birkaç yerel maksimum
 

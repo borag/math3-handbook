@@ -78,7 +78,7 @@ $d > 0$ kare olmasın ve $a_0 = \lfloor \sqrt d \rfloor$ olsun. $a_0 + \sqrt d$ 
 $$
 \sqrt d = [a_0; \overline{a_1, a_2, \dots, a_{k-1}, 2a_0}] .
 $$
-Burada $-1/(a_0 - \sqrt d) = 1/(\sqrt d - a_0) = x_1 = [\overline{a_1; \dots, a_{k-1}, 2a_0}]$ olur ve Galois teoremine göre bu sayı $[\overline{a_{k-1}; \dots, a_1, 2a_0}]$ sayısına eşittir. İki açılım karşılaştırılırsa $(a_1, \dots, a_{k-1})$ dizisinin tersten de aynı okunduğu görülür. @prop:cfr-sqrt-algorithm içindeki yineleme bağıntısı $P_0 = 0$ ve $Q_0 = 1$ ile başlar ve periyot, $Q_k = 1$ olan ilk $k \geq 1$ değerinde biter; orada $a_k = 2a_0$ olur. Go fonksiyonu `Sqrt` yalnızca tam sayılar kullanır:
+Burada $-1/(a_0 - \sqrt d) = 1/(\sqrt d - a_0) = x_1 = [\overline{a_1; \dots, a_{k-1}, 2a_0}]$ olur ve Galois teoremine göre bu sayı $[\overline{a_{k-1}; \dots, a_1, 2a_0}]$ sayısına eşittir. İki açılım karşılaştırılırsa $(a_1, \dots, a_{k-1})$ dizisinin tersten de aynı okunduğu görülür. @prop:cfr-sqrt-algorithm içindeki indirgeme bağıntısı $P_0 = 0$ ve $Q_0 = 1$ ile başlar ve periyot, $Q_k = 1$ olan ilk $k \geq 1$ değerinde biter; orada $a_k = 2a_0$ olur. Go fonksiyonu `Sqrt` yalnızca tam sayılar kullanır:
 
 ```go file=examples/T1/contfrac/contfrac.go region=sqrt
 // Sqrt returns a_0 and one period of the expansion of the square root of d,
@@ -116,6 +116,6 @@ $d \leq 200$ olan kare olmayan $d$ sayıları için $\sqrt d$ sayısının periy
 
 ::: check chk:cfr-periodic
 1. $[\overline{2; 1}]$ sayısının değerini $(P + \sqrt d)/Q$ biçiminde bulun.
-2. @prop:cfr-sqrt-algorithm içindeki yineleme bağıntısını $\sqrt{14}$ için çalıştırın.
+2. @prop:cfr-sqrt-algorithm içindeki indirgeme bağıntısını $\sqrt{14}$ için çalıştırın.
 3. $(1 + \sqrt{13})/2$ indirgenmiş midir? Galois teoremi bu sayının açılımı hakkında ne söyler?
 :::

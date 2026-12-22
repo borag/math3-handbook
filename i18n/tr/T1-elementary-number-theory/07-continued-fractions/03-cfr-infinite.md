@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$x$ irrasyonel olsun. @prop:cfr-rational-finite gereğince açılımı hiçbir zaman bitmez, bu yüzden her $n \geq 0$ için $p_n/q_n$ yakınsayanları vardır. $n \geq 1$ için $a_n \geq 1$ olduğundan yineleme bağıntısı $q_n \geq q_{n-1} + q_{n-2}$ verir, dolayısıyla $q_n \geq F_{n+1}$ olur; burada $F_{n+1}$ Fibonacci sayısıdır. Paydalar en azından üstel olarak büyür.
+$x$ irrasyonel olsun. @prop:cfr-rational-finite gereğince açılımı hiçbir zaman bitmez, bu yüzden her $n \geq 0$ için $p_n/q_n$ yakınsayanları vardır. $n \geq 1$ için $a_n \geq 1$ olduğundan indirgeme bağıntısı $q_n \geq q_{n-1} + q_{n-2}$ verir, dolayısıyla $q_n \geq F_{n+1}$ olur; burada $F_{n+1}$ Fibonacci sayısıdır. Paydalar en azından üstel olarak büyür.
 
 ## Bir yakınsayanın hatası
 
@@ -50,7 +50,7 @@ Tersine, $a_0$, $a_1, a_2, \dots \geq 1$ olan her tam sayı dizisi, tek bir irra
 
 ## Altın oran
 
-En basit sonsuz açılımda bütün $a_n = 1$ olur. Değeri $\varphi = [1; 1, 1, \dots]$, $\varphi = 1 + 1/\varphi$ eşitliğini sağlar; bu yüzden $\varphi^2 = \varphi + 1$ ve $\varphi = (1 + \sqrt 5)/2$ olur, yani altın oran bulunur. $a_n = 1$ iken yineleme bağıntısı Fibonacci yineleme bağıntısıdır; dolayısıyla $p_n = F_{n+2}$ ve $q_n = F_{n+1}$ olur ve yakınsayanlar $\frac11, \frac21, \frac32, \frac53, \frac85, \dots$ biçimindedir. Determinant özdeşliği Cassini özdeşliğine dönüşür: $F_{n+2} F_n - F_{n+1}^2 = (-1)^{n+1}$. Aynısı $1/\varphi = (\sqrt 5 - 1)/2 = [0; 1, 1, 1, \dots]$ için de geçerlidir; yakınsayanlar ters çevrilmiş olur. @fig:cfr-farey bunları paydası küçük bütün kesirlerin arasına yerleştirir.
+En basit sonsuz açılımda bütün $a_n = 1$ olur. Değeri $\varphi = [1; 1, 1, \dots]$, $\varphi = 1 + 1/\varphi$ eşitliğini sağlar; bu yüzden $\varphi^2 = \varphi + 1$ ve $\varphi = (1 + \sqrt 5)/2$ olur, yani altın oran bulunur. $a_n = 1$ iken indirgeme bağıntısı Fibonacci indirgeme bağıntısıdır; dolayısıyla $p_n = F_{n+2}$ ve $q_n = F_{n+1}$ olur ve yakınsayanlar $\frac11, \frac21, \frac32, \frac53, \frac85, \dots$ biçimindedir. Determinant özdeşliği Cassini özdeşliğine dönüşür: $F_{n+2} F_n - F_{n+1}^2 = (-1)^{n+1}$. Aynısı $1/\varphi = (\sqrt 5 - 1)/2 = [0; 1, 1, 1, \dots]$ için de geçerlidir; yakınsayanlar ters çevrilmiş olur. @fig:cfr-farey bunları paydası küçük bütün kesirlerin arasına yerleştirir.
 
 ::: figure fig:cfr-farey {fig=t1-cfr-farey width=0.95}
 $[0, 1]$ aralığında paydası $q \leq 8$ olan kesirler, her biri $q$ yüksekliğinde; ve $(\sqrt 5 - 1)/2$ sayısının $\frac01, \frac11, \frac12, \frac23, \frac35, \frac58$ yakınsayanları bir yol olarak. $\frac11$'den itibaren her yakınsayan, kendi yüksekliğindeki ve daha yukarıdaki kesirler arasında doğruya en yakın olandır.

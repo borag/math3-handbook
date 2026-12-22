@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cfr-famous
-1. $a_n = 2, 1, 2, 1, 1, 4$ için yineleme bağıntısı $p_n = 2, 3, 8, 11, 19, 87$ ve $q_n = 1, 1, 3, 4, 7, 32$ verir.
+1. $a_n = 2, 1, 2, 1, 1, 4$ için indirgeme bağıntısı $p_n = 2, 3, 8, 11, 19, 87$ ve $q_n = 1, 1, 3, 4, 7, 32$ verir.
 2. Açılım sonsuzdur, bu yüzden $e$ irrasyoneldir ve $A \neq 0$. $A \neq 0$ olan böyle bir denklemin kökü, @thm:cfr-lagrange-periodic gereğince periyodik açılımlı bir karesel irrasyonel olurdu. Periyodik bir açılım sonlu sayıda değer alır, ama $e$'nin kısmi bölümleri $2k$ sınırsızdır.
 3. $\log_2 \frac43 + \log_2 \frac98 + \log_2 \frac{16}{15} = \log_2 \frac{4 \cdot 9 \cdot 16}{3 \cdot 8 \cdot 15} = \log_2 \frac{576}{360} = \log_2 \frac85$.
 :::
@@ -91,7 +91,7 @@ $p/q$ iki yakınsayanın kesin olarak arasında olduğundan $p/q - p_n/q_n$ ve $
 :::
 
 ::: solution exr:cfr-reverse
-$n = 0$ için $p_0/p_{-1} = a_0 = [a_0]$. $n \geq 1$ için yineleme bağıntısı şunu verir:
+$n = 0$ için $p_0/p_{-1} = a_0 = [a_0]$. $n \geq 1$ için indirgeme bağıntısı şunu verir:
 $$
 \frac{p_n}{p_{n-1}} = a_n + \frac{p_{n-2}}{p_{n-1}} = a_n + \frac{1}{p_{n-1}/p_{n-2}} ,
 $$

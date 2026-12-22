@@ -18,7 +18,7 @@ Markov, $x^2 + y^2 + z^2 = 3xyz$ denklemini 1879 ve 1880'de, belirsiz ikili kuad
 
 ## Buradan nereye
 
-D11 Olimpiyat Kombinatoriği, ekstremal ilke üzerine yazdığı bölümde aynı inişi kullanır ve IMO 1988 Problem 6 ile IMO 2007 Problem 5'i bu yönden ele alır. G24 Olimpiyat Geometrisi, olimpiyat eğitimi için üçüncü cilttir. Markov'un teoremi, Markov sayılarını Hurwitz teoremindeki $\sqrt 5$ sonrası sabitlere bağlar (@prop:cfr-hurwitz). Hikâyenin tamamı [@aigner2013] içindedir. Zsigmondy teoreminin Lucas dizileri ve başka yineleme bağıntıları için biçimleri vardır. Grup teorisinde de sonlu cisimler üzerindeki matris gruplarında asal mertebeli elemanları bulmak için kullanılır. @sec:oly-moduli kısmını bitiren Catalan denklemi, siklotomik cisimlerle çözüldü. Siklotomik cisimler T2'nin konusudur [@mihailescu2004].
+D11 Olimpiyat Kombinatoriği, ekstremal ilke üzerine yazdığı bölümde aynı inişi kullanır ve IMO 1988 Problem 6 ile IMO 2007 Problem 5'i bu yönden ele alır. G24 Olimpiyat Geometrisi, olimpiyat eğitimi için üçüncü cilttir. Markov'un teoremi, Markov sayılarını Hurwitz teoremindeki $\sqrt 5$ sonrası sabitlere bağlar (@prop:cfr-hurwitz). Hikâyenin tamamı [@aigner2013] içindedir. Zsigmondy teoreminin Lucas dizileri ve başka indirgeme bağıntıları için biçimleri vardır. Grup teorisinde de sonlu cisimler üzerindeki matris gruplarında asal mertebeli elemanları bulmak için kullanılır. @sec:oly-moduli kısmını bitiren Catalan denklemi, siklotomik cisimlerle çözüldü. Siklotomik cisimler T2'nin konusudur [@mihailescu2004].
 
 ## Başka kitaplar
 

@@ -101,7 +101,7 @@ $C^{\mathsf T} C v = \sigma^{2} v$ denkleminin üst bloğu, $w = (v_1, \dots, v_
 :::
 
 ::: solution exr:svdc-implicit-shift
-$T$ matrisinin köşegen dışı elemanları $d_i f_i \ne 0$'dır, bu yüzden $T - \mu I$ indirgenmemiş ve tersinirdir. QR ayrışımında $R$ tersinirdir ve $Q = (T - \mu I) R^{-1}$ matrisi $q_{k + 1, k} \ne 0$ olan üst Hessenberg matristir. Böylece $Q^{\mathsf T} T Q = R Q + \mu I$ alt köşegeni sıfırdan farklı bir üst Hessenberg matristir ve simetriktir; dolayısıyla indirgenmemiş üç köşegenli bir matristir. $\bar B^{\mathsf T} \bar B = \bar V^{\mathsf T} T \bar V$ matrisi $\bar V e_1 = \pm Q e_1$ ile üç köşegenlidir. @eq:arn-lanczos yineleme bağıntısı gereğince, köşegen dışı elemanlar sıfırdan farklı olduğundan $Q$'nun her sütunu işaret farkıyla önceki ikisinden elde edilir. $\bar V$ sütunları da aynı bağıntıya uyar. Tümevarım $\bar V = Q D$ verir, sonra da @eq:svdc-implicit çıkar.
+$T$ matrisinin köşegen dışı elemanları $d_i f_i \ne 0$'dır, bu yüzden $T - \mu I$ indirgenmemiş ve tersinirdir. QR ayrışımında $R$ tersinirdir ve $Q = (T - \mu I) R^{-1}$ matrisi $q_{k + 1, k} \ne 0$ olan üst Hessenberg matristir. Böylece $Q^{\mathsf T} T Q = R Q + \mu I$ alt köşegeni sıfırdan farklı bir üst Hessenberg matristir ve simetriktir; dolayısıyla indirgenmemiş üç köşegenli bir matristir. $\bar B^{\mathsf T} \bar B = \bar V^{\mathsf T} T \bar V$ matrisi $\bar V e_1 = \pm Q e_1$ ile üç köşegenlidir. @eq:arn-lanczos indirgeme bağıntısı gereğince, köşegen dışı elemanlar sıfırdan farklı olduğundan $Q$'nun her sütunu işaret farkıyla önceki ikisinden elde edilir. $\bar V$ sütunları da aynı bağıntıya uyar. Tümevarım $\bar V = Q D$ verir, sonra da @eq:svdc-implicit çıkar.
 :::
 
 ::: solution exr:svdc-lcurve

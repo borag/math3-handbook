@@ -19,7 +19,7 @@ $n \ge 3$ olan $G$ çizgesi, ancak ve ancak $0$'ın bir $v$ komşusu için $R(V,
 :::
 
 ::: proof
-$0$'dan $v \ne 0$ köşesine giden ve köşe kümesi $S$ olan bir yol, $0$'dan $v$'nin bir $w$ komşusuna giden ve köşe kümesi $S - \{v\}$ olan bir yoldan ve ardından gelen $wv$ ayrıtından oluşur. Bu, özyineleme bağıntısını verir. $0$'dan geçen bir Hamilton döngüsü, $0$'dan $0$'ın bir $v$ komşusuna bütün köşelerden geçen bir yol ile $v0$ ayrıtından oluşur. $S$ kümesi için $2^{n-1}$ seçenek, $v$ için en çok $n$ seçenek vardır ve her değer en çok $n$ adım alır.
+$0$'dan $v \ne 0$ köşesine giden ve köşe kümesi $S$ olan bir yol, $0$'dan $v$'nin bir $w$ komşusuna giden ve köşe kümesi $S - \{v\}$ olan bir yoldan ve ardından gelen $wv$ ayrıtından oluşur. Bu, indirgeme bağıntısını verir. $0$'dan geçen bir Hamilton döngüsü, $0$'dan $0$'ın bir $v$ komşusuna bütün köşelerden geçen bir yol ile $v0$ ayrıtından oluşur. $S$ kümesi için $2^{n-1}$ seçenek, $v$ için en çok $n$ seçenek vardır ve her değer en çok $n$ adım alır.
 :::
 
 Program değerleri ileriye doğru hesaplar. Bit maskesi olarak verilen her $S$ kümesi için, $R(S, v)$ değeri doğru olan $v$ uçlarının kümesini ikinci bir bit maskesi olarak saklar.
@@ -55,7 +55,7 @@ for _, v := range g.Neighbors(0) {
 }
 ```
 
-Maskelerin sırası doğrudur, çünkü $S \cup \{w\}$, $S$'den büyük bir sayıdır. @fig:ham-held-karp içindeki resim küçük bir çizge için tabloyu gösteriyor. `HeldKarp` fonksiyonu sonra bir döngü elde etmek için tabloda geriye doğru yürür. Test bu fonksiyonu, en çok 11 köşeli rastgele çizgelerde bir geri izleme aramasıyla karşılaştırır. Doğruluk değerleri yerine uzunluklarla kurulan aynı özyineleme bağıntısıyla [gezgin satıcı problemi]{.idx} $2^n n^2$ ile orantılı zamanda çözülür. Bu problem için, $c < 2$ olan bir $c$ sabitiyle $c^n$ zamanında çalışan bir algoritma bilinmemektedir.
+Maskelerin sırası doğrudur, çünkü $S \cup \{w\}$, $S$'den büyük bir sayıdır. @fig:ham-held-karp içindeki resim küçük bir çizge için tabloyu gösteriyor. `HeldKarp` fonksiyonu sonra bir döngü elde etmek için tabloda geriye doğru yürür. Test bu fonksiyonu, en çok 11 köşeli rastgele çizgelerde bir geri izleme aramasıyla karşılaştırır. Doğruluk değerleri yerine uzunluklarla kurulan aynı indirgeme bağıntısıyla [gezgin satıcı problemi]{.idx} $2^n n^2$ ile orantılı zamanda çözülür. Bu problem için, $c < 2$ olan bir $c$ sabitiyle $c^n$ zamanında çalışan bir algoritma bilinmemektedir.
 
 ::: figure fig:ham-held-karp {fig=d3-ham-held-karp width=0.75}
 $13$ ve $24$ kirişleri eklenmiş $0 1 2 3 4$ 5-döngüsü için $R$ tablosu. Bir satır, $0$'ı içeren bir $S$ kümesidir ve $v$ sütunundaki bir nokta, $R(S, v)$'nin doğru olduğu anlamına gelir. Son satır $0$'ın $1$ ve $4$ komşularını içerir, bu yüzden çizge bir Hamilton çizgesidir.

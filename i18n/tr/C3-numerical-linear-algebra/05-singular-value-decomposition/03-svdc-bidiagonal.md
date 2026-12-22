@@ -53,7 +53,7 @@ $B^{\mathsf T} B$ matrisi simetrik ve üç köşegenlidir. Köşegen elemanları
 
 Jordan-Wielandt matrisi tekil değerleri karesini almadan verir. @eq:svdc-jw içindeki $J(B)$'nin bilinmeyenlerini $(v_1, u_1, v_2, u_2, \dots, v_n, u_n)$ sırasına koyun; yani iki yarının koordinatlarını dönüşümlü olarak yazın. Bu simetrik permütasyondan sonra $J(B)$,
 $$ T_{\mathrm{GK}} = \begin{pmatrix} 0 & d_1 & & & & \\ d_1 & 0 & f_1 & & & \\ & f_1 & 0 & d_2 & & \\ & & d_2 & 0 & \ddots & \\ & & & \ddots & \ddots & d_n \\ & & & & d_n & 0 \end{pmatrix} $$ {#eq:svdc-tgk}
-üç köşegenli matrisine dönüşür. Bu matrisin mertebesi $2n$'dir, köşegeni sıfırdır ve köşegen dışı elemanları $d_1, f_1, d_2, \dots, f_{n - 1}, d_n$'dir. @prop:svdc-jordan-wielandt gereğince özdeğerleri $\pm \sigma_1, \dots, \pm \sigma_n$'dir. Elemanlar $B$'nin elemanlarıdır, karesi alınmamıştır. Bu matris, iki köşegenli tekil değer ayrışımını Lanczos süreciyle bağlar: bir vektörden başlatılan Golub-Kahan iki köşegenleştirmesi, $J(A)$ üzerinde Bölüm 10'daki Lanczos yineleme bağıntısıdır (@eq:arn-lanczos).
+üç köşegenli matrisine dönüşür. Bu matrisin mertebesi $2n$'dir, köşegeni sıfırdır ve köşegen dışı elemanları $d_1, f_1, d_2, \dots, f_{n - 1}, d_n$'dir. @prop:svdc-jordan-wielandt gereğince özdeğerleri $\pm \sigma_1, \dots, \pm \sigma_n$'dir. Elemanlar $B$'nin elemanlarıdır, karesi alınmamıştır. Bu matris, iki köşegenli tekil değer ayrışımını Lanczos süreciyle bağlar: bir vektörden başlatılan Golub-Kahan iki köşegenleştirmesi, $J(A)$ üzerinde Bölüm 10'daki Lanczos indirgeme bağıntısıdır (@eq:arn-lanczos).
 
 ::: check chk:svdc-bidiagonal
 1. @alg:svdc-bidiagonalize algoritması, $6 \times 4$ boyutlu bir matris üzerinde soldan ve sağdan kaç yansıma kullanır?

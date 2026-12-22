@@ -22,7 +22,7 @@ Bu bölümde bu tür açılımları inceleyeceğiz. Rasyonel bir sayı için bun
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - rasyonel bir sayıyı ve bir karekökü yalnızca tam sayı aritmetiğiyle sürekli kesir olarak açmak;
-- $p_n/q_n$ yakınsayanlarını yineleme bağıntısıyla hesaplamak ve bunları $ax - by = 1$ denklemini çözmek için kullanmak;
+- $p_n/q_n$ yakınsayanlarını indirgeme bağıntısıyla hesaplamak ve bunları $ax - by = 1$ denklemini çözmek için kullanmak;
 - $|x - p_n/q_n|$ hatasını sınırlamak ve bir kesrin yakınsayan olup olmadığına Legendre ölçütüyle karar vermek;
 - paydası sınırlı olan en iyi kesri bulmak, örneğin $\pi$ ve takvim için;
 - bir gerçek sayının açılımının ancak ve ancak sayı karesel irrasyonel ise periyodik olduğunu ispatlamak.

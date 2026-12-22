@@ -97,7 +97,7 @@ Aynı uzayı yerel, negatif olmayan ve iyi koşullu fonksiyonlarla geren tabana 
 $$ t_0 = \cdots = t_k = a < t_{k+1} = \xi_1 < \cdots < t_{k+K} = \xi_K < b = t_{k+K+1} = \cdots = t_{2k+K+1} . $$
 Derecesi 0 olan B-spline'lar göstergelerdir: $t_j \le x < t_{j+1}$ için $B_{j,0}(x) = 1$, aksi hâlde $0$. Sonra $d = 1, \ldots, k$ için
 $$ B_{j,d}(x) = \frac{x - t_j}{t_{j+d} - t_j}\, B_{j,d-1}(x) + \frac{t_{j+d+1} - x}{t_{j+d+1} - t_{j+1}}\, B_{j+1,d-1}(x) , $$ {#eq:linm-cox-de-boor}
-alınır; burada paydası sıfır olan bir terim atlanır. Cox ve de Boor'un bu yineleme bağıntısı, şu özelliklere sahip $K + k + 1$ tane $B_{0,k}, \ldots, B_{K+k,k}$ fonksiyonu verir [@deboor1978]:
+alınır; burada paydası sıfır olan bir terim atlanır. Cox ve de Boor'un bu indirgeme bağıntısı, şu özelliklere sahip $K + k + 1$ tane $B_{0,k}, \ldots, B_{K+k,k}$ fonksiyonu verir [@deboor1978]:
 
 - her $B_{j,k}$, düğümleri $\xi_1, \ldots, \xi_K$ olan $k$. dereceden bir spline'dır;
 - $B_{j,k} \ge 0$'dır ve $B_{j,k}$, $[t_j, t_{j+k+1}]$ dışında, yani düğümler arasındaki en çok $k + 1$ aralığın dışında sıfırdır;

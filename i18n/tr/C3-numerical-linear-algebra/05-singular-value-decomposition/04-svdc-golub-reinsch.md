@@ -22,7 +22,7 @@ $$ \bar B^{\mathsf T} \bar B = D Q^{\mathsf T} T Q D $$ {#eq:svdc-implicit}
 olur.
 :::
 
-İspat @exr:svdc-implicit-shift alıştırmasıdır. İki taraf da üç köşegenlidir, $T$'ye ortogonal olarak benzerdir ve aynı ilk vektörden üretilmiştir. Bu yüzden Bölüm 10'daki Lanczos yineleme bağıntısı (@eq:arn-lanczos) ikisinin eşit olmasını sağlar. $G_1$'den sonraki dönmeler $2, \dots, n$ sütunlarına etki eder. Dolayısıyla $\bar V e_1 = G_1 e_1$ olur ve $G_1$'in seçimi gereği bu $\pm Q e_1$'dir.
+İspat @exr:svdc-implicit-shift alıştırmasıdır. İki taraf da üç köşegenlidir, $T$'ye ortogonal olarak benzerdir ve aynı ilk vektörden üretilmiştir. Bu yüzden Bölüm 10'daki Lanczos indirgeme bağıntısı (@eq:arn-lanczos) ikisinin eşit olmasını sağlar. $G_1$'den sonraki dönmeler $2, \dots, n$ sütunlarına etki eder. Dolayısıyla $\bar V e_1 = G_1 e_1$ olur ve $G_1$'in seçimi gereği bu $\pm Q e_1$'dir.
 
 ## Kaydırma, deflasyon ve algoritmanın tamamı
 

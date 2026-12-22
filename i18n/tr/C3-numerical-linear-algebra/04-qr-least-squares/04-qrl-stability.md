@@ -48,7 +48,7 @@ $$ \hat{b}_r = P_r \cdots P_1 (b + \Delta b) , \qquad \lVert \Delta b \rVert_2 \
 :::
 
 ::: proof
-$P_k$ ortogonal olduğundan $\lVert \hat{b}_k \rVert_2 \le (1 + \tilde{\gamma}_m) \lVert \hat{b}_{k - 1} \rVert_2$ olur. Dolayısıyla $\lVert \hat{b}_{k - 1} \rVert_2 \le (1 + \tilde{\gamma}_m)^{k - 1} \lVert b \rVert_2$ olur. Yineleme bağıntısı açılınca şu eşitlik elde edilir:
+$P_k$ ortogonal olduğundan $\lVert \hat{b}_k \rVert_2 \le (1 + \tilde{\gamma}_m) \lVert \hat{b}_{k - 1} \rVert_2$ olur. Dolayısıyla $\lVert \hat{b}_{k - 1} \rVert_2 \le (1 + \tilde{\gamma}_m)^{k - 1} \lVert b \rVert_2$ olur. İndirgeme bağıntısı açılınca şu eşitlik elde edilir:
 $$ \hat{b}_r = P_r \cdots P_1 b + \sum_{k = 1}^{r} P_r \cdots P_{k + 1} f_k = P_r \cdots P_1 \Bigl( b + \sum_{k = 1}^{r} P_1 \cdots P_k f_k \Bigr) , $$
 Burada her $P_i$'nin kendi tersi olmasını kullandık. Toplam $\Delta b$'dir. Normu en çok $\sum_{k} \tilde{\gamma}_m (1 + \tilde{\gamma}_m)^{k - 1} \lVert b \rVert_2 = ((1 + \tilde{\gamma}_m)^{r} - 1) \lVert b \rVert_2$ olur. Ayrıca $\tilde{\gamma}$ için çarpım kuralı $r - 1$ kez uygulanınca $(1 + \tilde{\gamma}_m)^{r} \le 1 + \tilde{\gamma}_{rm}$ olur.
 :::

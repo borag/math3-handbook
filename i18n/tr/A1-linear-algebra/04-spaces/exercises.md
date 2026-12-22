@@ -154,7 +154,7 @@ $W$, $a_{k+2} = a_{k+1} + a_k$ olan dizilerin alt uzayı olsun.
 3. $F_k$'yi kuralla tam sayı aritmetiğinde ve Binet formülüyle `float64` içinde hesaplayan bir program yazın. Formülün yuvarlanmış değerinin $F_k$'den farklı olduğu ilk $k$ değerini bulun ve nedenini açıklayın.
 4. Formülü kullanarak $F_{k+1}/F_k$ oranının $\varphi$'ye yaklaştığını gösterin.
 
-Hefferon, doğrusal yineleme bağıntılarını vektör uzaylarıyla kitabının bir konusunda çözer [@hefferon2020, Konu: Linear Recurrences].
+Hefferon, doğrusal indirgeme bağıntılarını vektör uzaylarıyla kitabının bir konusunda çözer [@hefferon2020, Konu: Linear Recurrences].
 :::
 
 ## Konuşalım

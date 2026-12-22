@@ -21,9 +21,9 @@ Bunlara $a$'nın **Pell dizileri** (Pell sequences) denir. $a$ sabit olduğunda 
 
 $r + s \sqrt{d} \mapsto r - s \sqrt{d}$ dönüşümü toplamları ve çarpımları korur. Bu yüzden $x_n - y_n \sqrt{d} = (a - \sqrt{d})^n$ olur. İkisini çarpmak $x_n^2 - d y_n^2 = (a^2 - d)^n = 1$ verir. $(a + \sqrt{d})^{-1} = a - \sqrt{d}$ olduğundan, $(a + \sqrt{d})^{m \pm n}$ ifadesini kuvvetlerin çarpımıyla karşılaştırmak toplam formüllerini verir:
 $$ x_{m \pm n} = x_m x_n \pm d \, y_m y_n , \qquad y_{m \pm n} = x_n y_m \pm x_m y_n , $$
-burada eksi işareti için $n \le m$ alınır. $m + 1$ ve $m - 1$ için olan formülleri toplamak şu yineleme bağıntılarını verir:
+burada eksi işareti için $n \le m$ alınır. $m + 1$ ve $m - 1$ için olan formülleri toplamak şu indirgeme bağıntılarını verir:
 $$ x_{m + 1} = 2a \, x_m - x_{m - 1} , \qquad y_{m + 1} = 2a \, y_m - y_{m - 1} . $$
-Toplam formülüne göre $y_{m + 1} = x_m + a y_m > y_m$ olur. Dolayısıyla $y_n$ artar ve $y_n \ge n$ olur, $x_n$ de aynı şekilde artar. Yineleme bağıntısı buradan $(2a - 1) y_m \le y_{m + 1} \le 2a \, y_m$ verir. Böylece $(2a - 1)^n \le y_{n + 1} \le (2a)^n$ olur (@fig:mrdp-growth). $x_n$ ile $y_n$'nin bir ortak böleni $x_n^2 - d y_n^2 = 1$'i böler, bu yüzden $\gcd(x_n, y_n) = 1$ olur.
+Toplam formülüne göre $y_{m + 1} = x_m + a y_m > y_m$ olur. Dolayısıyla $y_n$ artar ve $y_n \ge n$ olur, $x_n$ de aynı şekilde artar. İndirgeme bağıntısı buradan $(2a - 1) y_m \le y_{m + 1} \le 2a \, y_m$ verir. Böylece $(2a - 1)^n \le y_{n + 1} \le (2a)^n$ olur (@fig:mrdp-growth). $x_n$ ile $y_n$'nin bir ortak böleni $x_n^2 - d y_n^2 = 1$'i böler, bu yüzden $\gcd(x_n, y_n) = 1$ olur.
 
 ::: figure fig:mrdp-growth {fig=f5-mrdp-growth width=0.9}
 $a = 2, 4, 10$ ve $1 \le n \le 12$ için $y_n(a)$, logaritmik ölçekte. Her dizi $(2a - 1)^{n - 1}$ ve $(2a)^{n - 1}$ doğrularının arasında kalır, bu yüzden eğim $a$'yı verir.
@@ -92,7 +92,7 @@ $a = 2$ ve $n = 3$ için aşağı inme lemması, $x_3 = 26$. Üst: $j = 0, \dots
 ::: algorithm alg:mrdp-pell (Pell dizileri ve denklikleri)
 Girdi: $a \ge 2$ ve bir $N$ sınırı.
 
-1. $x_0 = 1$, $x_1 = a$, $y_0 = 0$, $y_1 = 1$ olsun ve $k \le N$ için $x_k, y_k$ değerlerini yineleme bağıntılarıyla, büyük tam sayılarla hesaplayın.
+1. $x_0 = 1$, $x_1 = a$, $y_0 = 0$, $y_1 = 1$ olsun ve $k \le N$ için $x_k, y_k$ değerlerini indirgeme bağıntılarıyla, büyük tam sayılarla hesaplayın.
 2. $N$'ye kadar bütün indisler için $x_k^2 - d y_k^2 = 1$ eşitliğini, toplam formüllerini, $y_k$ üzerindeki sınırları ve @prop:mrdp-congruences önermesinin 1, 3 ve 4. maddelerini kontrol edin. $4m \le N$ olan her $m$ için madde 5'i ve @prop:mrdp-step-down önermesini $x_m$ modülünde kontrol edin.
 :::
 

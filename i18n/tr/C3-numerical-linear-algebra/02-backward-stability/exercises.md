@@ -144,7 +144,7 @@ Aynı işaretli veriler için $\lvert \varepsilon \rvert \le \gamma_n$ olur ve s
 :::
 
 ::: exercise exr:bks-strassen-error {level=4 source=higham2002}
-@prop:bks-strassen önermesini ispatlayın. Strassen yönteminin bir düzeyini izleyin ve yedi çarpımın ve on sekiz toplamanın hatasını maksimum normunda sınırlayın. Sonra Higham'ın kitabında Bölüm 23'te olduğu gibi sabit için yineleme bağıntısını çözün. Klasik yöntemin bu normda $n^2$ sabitini verdiğini gösterin ve Strassen yönteminin neden $\lvert C - \hat{C} \rvert \le c_n u \lvert A \rvert \, \lvert B \rvert$ biçiminde bir sınırı olmadığını açıklayın.
+@prop:bks-strassen önermesini ispatlayın. Strassen yönteminin bir düzeyini izleyin ve yedi çarpımın ve on sekiz toplamanın hatasını maksimum normunda sınırlayın. Sonra Higham'ın kitabında Bölüm 23'te olduğu gibi sabit için indirgeme bağıntısını çözün. Klasik yöntemin bu normda $n^2$ sabitini verdiğini gösterin ve Strassen yönteminin neden $\lvert C - \hat{C} \rvert \le c_n u \lvert A \rvert \, \lvert B \rvert$ biçiminde bir sınırı olmadığını açıklayın.
 :::
 
 ::: exercise exr:bks-harmonic-compute {level=2 compute=true}

@@ -59,7 +59,7 @@ QR ayrışımı ve ardından $R$ matrisinin iki köşegenleştirilmesinin $2 m n
 :::
 
 ::: exercise exr:svdc-implicit-shift {level=3}
-@prop:svdc-implicit-shift önermesini ispatlayın. Önce $Q^{\mathsf T} T Q$ matrisinin indirgenmemiş bir üç köşegenli matris olduğunu gösterin. Sonra aynı ilk vektöre sahip iki üç köşegenli matris için, her sütunu önceki ikisinden belirleyen Bölüm 10'daki Lanczos yineleme bağıntısını (@eq:arn-lanczos) kullanın.
+@prop:svdc-implicit-shift önermesini ispatlayın. Önce $Q^{\mathsf T} T Q$ matrisinin indirgenmemiş bir üç köşegenli matris olduğunu gösterin. Sonra aynı ilk vektöre sahip iki üç köşegenli matris için, her sütunu önceki ikisinden belirleyen Bölüm 10'daki Lanczos indirgeme bağıntısını (@eq:arn-lanczos) kullanın.
 :::
 
 ::: exercise exr:svdc-lcurve {level=3}

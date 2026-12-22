@@ -73,7 +73,7 @@ $\rho = \sqrt2 - 1 = [0; 2, 2, 2, \ldots]$ olsun, yakınsayanların paydaları $
 
 1. $\| \rho \|$, $\| 2\rho \|$ ve $\| 5\rho \|$ değerlerini dört basamağa kadar hesaplayın.
 2. $2 \le N \le 7$ için, $j\rho \bmod 1$, $0 \le j < N$ noktalarının kestiği yayların uzunluklarını sıralayın. @prop:rotn-three-distance önermesini kontrol edin ve en kısa uzunluğun $q_k < N$ olan en büyük $q_k$ için $\| q\rho \|$ olduğunu kontrol edin.
-3. $0.2426 = \| \rho \| - \| 2\rho \|$ ve $\| 5\rho \| = \| \rho \| - 2 \| 2\rho \|$ olduğunu gösterin. İkinci özdeşliği $q_2 = 2q_1 + q_0$ yineleme bağıntısı ve @prop:rotn-closest-returns önermesindeki $q_k \rho - p_k$ işaretleriyle açıklayın.
+3. $0.2426 = \| \rho \| - \| 2\rho \|$ ve $\| 5\rho \| = \| \rho \| - 2 \| 2\rho \|$ olduğunu gösterin. İkinci özdeşliği $q_2 = 2q_1 + q_0$ indirgeme bağıntısı ve @prop:rotn-closest-returns önermesindeki $q_k \rho - p_k$ işaretleriyle açıklayın.
 :::
 
 ::: exercise exr:rotn-inverse {level=2}

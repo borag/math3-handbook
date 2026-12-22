@@ -39,11 +39,11 @@ $\pm\varepsilon^n$ sayılarının hepsi farklıdır, çünkü pozitif olanlar $n
 
 Demek ki çözümlerin grubu $\{\pm 1\} \times \{\varepsilon^n\}$ grubudur, yani mertebesi 2 olan bir grup ile sonsuz bir devirli grubun çarpımıdır. $d = 2$ için her çözüm $\pm(3 + 2\sqrt 2)^n$ biçimindedir ve @fig:pell-composition içindeki resim 1'in yörüngesini gösterir.
 
-## Yineleme bağıntısı
+## İndirgeme bağıntısı
 
 $n \geq 0$ için $\varepsilon^n = x_n + y_n \sqrt d$ yazın. Böylece $(x_0, y_0) = (1, 0)$ olur ve $(x_1, y_1)$ esas çözümdür. $\varepsilon$ ile çarpmak, $n$'den $n + 1$'e geçişi verir.
 
-::: proposition prop:pell-recurrence (Çözümler için yineleme bağıntısı)
+::: proposition prop:pell-recurrence (Çözümler için indirgeme bağıntısı)
 $n \geq 1$ için şu eşitlikler geçerlidir:
 $$
 x_{n+1} = x_1 x_n + d y_1 y_n, \qquad y_{n+1} = y_1 x_n + x_1 y_n ,
@@ -52,7 +52,7 @@ ayrıca her iki dizi de $u_{n+1} = 2x_1 u_n - u_{n-1}$ bağıntısını sağlar.
 :::
 
 ::: proof
-İlk ikili, $\varepsilon^{n+1} = \varepsilon \cdot \varepsilon^n$ çarpımının açılmış hâlidir. İkincisi için $\varepsilon + \varepsilon' = 2x_1$ ve $\varepsilon \varepsilon' = 1$ olduğundan $\varepsilon^2 = 2x_1 \varepsilon - 1$ olur. Bunu $\varepsilon^{n-1}$ ile çarparsak $\varepsilon^{n+1} = 2x_1 \varepsilon^n - \varepsilon^{n-1}$ elde ederiz. $\sqrt d$ içeren ve içermeyen kısımları karşılaştırmak, $x_n$ ve $y_n$ için yineleme bağıntısını verir.
+İlk ikili, $\varepsilon^{n+1} = \varepsilon \cdot \varepsilon^n$ çarpımının açılmış hâlidir. İkincisi için $\varepsilon + \varepsilon' = 2x_1$ ve $\varepsilon \varepsilon' = 1$ olduğundan $\varepsilon^2 = 2x_1 \varepsilon - 1$ olur. Bunu $\varepsilon^{n-1}$ ile çarparsak $\varepsilon^{n+1} = 2x_1 \varepsilon^n - \varepsilon^{n-1}$ elde ederiz. $\sqrt d$ içeren ve içermeyen kısımları karşılaştırmak, $x_n$ ve $y_n$ için indirgeme bağıntısını verir.
 :::
 
 $d = 2$ için bağıntı $u_{n+1} = 6u_n - u_{n-1}$ olur. Bu, $x_n = 1, 3, 17, 99, 577, \dots$ ve $y_n = 0, 2, 12, 70, 408, \dots$ değerlerini verir. Terimler $\varepsilon^n$ gibi büyür, bu yüzden çözümler seyrektir: $N$'nin altında yaklaşık $\log N/\log \varepsilon$ tane çözüm vardır.
@@ -62,7 +62,7 @@ $n(n+1)/2$ üçgensel sayısı ne zaman bir $m^2$ karesi olur? $n(n+1) = 2m^2$ e
 :::
 
 ::: check chk:pell-all
-1. Yineleme bağıntısıyla $x^2 - 3y^2 = 1$ denkleminin ilk dört pozitif çözümünü listeleyin.
+1. İndirgeme bağıntısıyla $x^2 - 3y^2 = 1$ denkleminin ilk dört pozitif çözümünü listeleyin.
 2. $d = 2$ için $(-3, 2)$ bir çözüm müdür? Onu $\pm\varepsilon^n$ biçiminde yazın.
 3. $d = 2$ iken her $n$ için $y_n$ sayısının çift olduğunu ispatlayın.
 :::

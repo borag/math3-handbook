@@ -11,7 +11,7 @@ $355/113$, $89/55$ ve $-17/5$ sayılarını sürekli kesir olarak açın ve her 
 :::
 
 ::: exercise exr:cfr-sqrt-small {level=1}
-$\sqrt 3$ ve $\sqrt 7$ sayılarını @prop:cfr-sqrt-algorithm içindeki yineleme bağıntısıyla açın. $q < 50$ olan $p/q$ yakınsayanlarını listeleyin ve her biri için $p^2 - d q^2$ değerini hesaplayın.
+$\sqrt 3$ ve $\sqrt 7$ sayılarını @prop:cfr-sqrt-algorithm içindeki indirgeme bağıntısıyla açın. $q < 50$ olan $p/q$ yakınsayanlarını listeleyin ve her biri için $p^2 - d q^2$ değerini hesaplayın.
 :::
 
 ::: exercise exr:cfr-linear {level=1}

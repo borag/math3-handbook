@@ -12,9 +12,9 @@ Bir açılımı kısa kesmek, sayıya yaklaşan bir kesir dizisi verir.
 $x = [a_0; a_1, a_2, \dots]$ sonlu ya da sonsuz bir açılım olsun. $a_n$ var olan her $n$ için $c_n = [a_0; a_1, \dots, a_n]$ sayısına $x$'in $n$. **yakınsayan**ı (convergent) denir.
 :::
 
-$67/29 = [2; 3, 4, 2]$ için yakınsayanlar $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ ve $\frac{67}{29}$'dir. Her birini içten dışa doğru hesaplamak yavaştır. Bir yineleme bağıntısı hepsini tek geçişte verir.
+$67/29 = [2; 3, 4, 2]$ için yakınsayanlar $2$, $2 + \frac13 = \frac73$, $[2; 3, 4] = \frac{30}{13}$ ve $\frac{67}{29}$'dir. Her birini içten dışa doğru hesaplamak yavaştır. Bir indirgeme bağıntısı hepsini tek geçişte verir.
 
-::: theorem thm:cfr-recurrence (Yakınsayanlar için yineleme bağıntısı)
+::: theorem thm:cfr-recurrence (Yakınsayanlar için indirgeme bağıntısı)
 $a_0, a_1, \dots$ gerçek sayılar olsun ve $i \geq 1$ için $a_i \geq 1$ olsun. $p_{-2} = 0$, $p_{-1} = 1$, $q_{-2} = 1$, $q_{-1} = 0$ olsun ve $n \geq 0$ için şu tanımları yapın:
 $$
 p_n = a_n p_{n-1} + p_{n-2}, \qquad q_n = a_n q_{n-1} + q_{n-2} .
