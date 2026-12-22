@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık bir cisim genişlemesinde hesap yapabilir ve genişlemenin derecesini bulabilirsiniz. Parçalanma cisimleri kurabilir, hangi sayıların cetvel ve pergelle çizilebileceğine karar verebilirsiniz. Her sonlu cismi kurabilir ve Frobenius otomorfizmasını kullanabilirsiniz. Galois teorisinin temel teoremini ispatlayabilir ve onun eşlediği iki kafesi, siklotomik cisimler için de, çizebilirsiniz. Üçüncü ve dördüncü dereceden denklemlerin neden formülü olduğunu, beşinci dereceden denklemin neden olmadığını biliyorsunuz. $\mathbb{Q}$ üzerinde küçük bir polinomun Galois grubunu hesaplayabilirsiniz. Cebirsel kapanışlarla, aşkın sayılarla ve profinit Galois gruplarıyla tanıştınız. Bu beceriler birkaç yolu açar.
+Artık bir cisim genişlemesinde hesap yapabilir ve genişlemenin derecesini bulabilirsiniz. Parçalanma cisimleri kurabilir, hangi sayıların cetvel ve pergelle çizilebileceğine karar verebilirsiniz. Her sonlu cismi kurabilir ve Frobenius otomorfizmasını kullanabilirsiniz. Galois teorisinin temel teoremini ispatlayabilir ve onun eşlediği iki kafesi, siklotomik cisimler için de, çizebilirsiniz. Üçüncü ve dördüncü dereceden denklemlerin neden formülü olduğunu, beşinci dereceden denklemin ise neden bir formülü olmadığını biliyorsunuz. $\mathbb{Q}$ üzerinde küçük bir polinomun Galois grubunu hesaplayabilirsiniz. Cebirsel kapanışlarla, aşkın sayılarla ve profinit Galois gruplarıyla tanıştınız. Bu beceriler birkaç yolu açar.
 
 ## A7 Değişmeli Cebir
 
-Bölüm 11, maksimal ideal kullanarak bir cebirsel kapanış kurdu ve aşkınlık derecelerini saydı. A7 genel olarak değişmeli halkaları inceler: asal idealleri ve spektrumu, lokalizasyonu ve cisimlerin cebirsel genişlemelerini genelleştiren tam genişlemeleri (integral extensions). Hilbert'in sıfır yeri teoremini (Nullstellensatz) ispatlar ve bir halkanın boyutunu inceler. Bir çeşit üzerindeki polinom fonksiyonları halkası için bu boyut, aşkınlık derecesidir. Bu kitabın yanında A6 Modüller kitabı da gerekir.
+Bölüm 11, maksimal ideal kullanarak bir cebirsel kapanış kurdu ve aşkınlık derecelerini saydı. A7 genel olarak değişmeli halkaları inceler: asal idealleri ve spektrumu, lokalizasyonu ve cisimlerin cebirsel genişlemelerini genelleştiren tam genişlemeleri (integral extensions). Hilbert'in sıfır yeri teoremini (Nullstellensatz) ispatlar ve bir halkanın boyutunu inceler. Bir varyete üzerindeki polinom fonksiyonları halkası için bu boyut, aşkınlık derecesidir. Bu kitabın yanında A6 Modüller kitabı da gerekir.
 
 ## T2 Cebirsel Sayı Teorisi
 

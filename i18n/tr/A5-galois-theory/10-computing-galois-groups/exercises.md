@@ -62,7 +62,7 @@ $$ \Delta(x^n + ax + b) = (-1)^{n(n-1)/2}\big(n^nb^{n-1} + (-1)^{n-1}(n - 1)^{n-
 :::
 
 ::: exercise exr:cgal-sn-every-n {level=3}
-$n \geq 4$ olsun. Derecesi $n$ ve grubu $S_n$ olan monik bir $f \in \mathbb{Z}[x]$ bulunduğunu aşağıdaki adımlarla gösterin. Derecesi $n$ olan ve şu biçimde çarpanlarına ayrılan monik $f_2, f_3, f_5$ polinomlarını seçin. 2 modülünde $f_2$ indirgenemezdir. 3 modülünde $f_3$, bir doğrusal çarpan ile derecesi $n - 1$ olan indirgenemez bir çarpanın çarpımıdır. 5 modülünde $f_5$, indirgenemez bir ikinci dereceden çarpan ile dereceleri tek olan, birbirinden farklı indirgenemez çarpanların çarpımıdır. $f = -15f_2 + 10f_3 + 6f_5$ alın.
+$n \geq 4$ olsun. Derecesi $n$ ve grubu $S_n$ olan monik bir $f \in \mathbb{Z}[x]$ bulunduğunu aşağıdaki adımlarla gösterin. Derecesi $n$ olan ve şu biçimde çarpanlarına ayrılan monik $f_2, f_3, f_5$ polinomlarını seçin. 2 modülünde $f_2$ indirgenemezdir. 3 modülünde $f_3$, bir doğrusal çarpan ile derecesi $n - 1$ olan indirgenemez bir çarpanın çarpımıdır. 5 modülünde $f_5$, indirgenemez bir ikinci dereceden çarpan ile dereceleri tek sayı olan, birbirinden farklı indirgenemez çarpanların çarpımıdır. $f = -15f_2 + 10f_3 + 6f_5$ alın.
 
 1. $f$ polinomunun monik olduğunu ve $p = 2, 3, 5$ için $f \equiv f_p \pmod p$ olduğunu gösterin.
 2. $G$ grubunun geçişli olduğunu ve bir $(n - 1)$-devir ile bir transpozisyon içerdiğini gösterin.
@@ -78,7 +78,7 @@ $u = (2 + \sqrt 2)(3 + \sqrt 3)$, $K = \mathbb{Q}(\sqrt 2, \sqrt 3)$ ve $a = \sq
 :::
 
 ::: exercise exr:cgal-stickelberger {level=3}
-$f \in \mathbb{Z}[x]$ derecesi $n$ olan monik bir polinom, $p$ de $p \nmid \Delta(f)$ koşulunu sağlayan bir tek asal olsun. $r$, $f$ polinomunun $p$ modülündeki indirgenemez çarpanlarının sayısı olsun. $\Delta(f)$ sayısının ancak ve ancak $n - r$ çift ise $p$ modülünde bir kare olduğunu gösterin. ($\bar f$ ayrılabilir olduğundan ve $\mathbb{F}_p$ içinde $2 \neq 0$ olduğundan @thm:cgal-discriminant-square ispatı $\mathbb{F}_p$ üzerinde de işler. Bunu $\bar f$ polinomuna uygulayın.) Bunu $x^3 - 2$ ve $p = 5, 7$ için kontrol edin.
+$f \in \mathbb{Z}[x]$ derecesi $n$ olan monik bir polinom, $p$ de $p \nmid \Delta(f)$ koşulunu sağlayan ve tek sayı olan bir asal olsun. $r$, $f$ polinomunun $p$ modülündeki indirgenemez çarpanlarının sayısı olsun. $\Delta(f)$ sayısının ancak ve ancak $n - r$ çift ise $p$ modülünde bir kare olduğunu gösterin. ($\bar f$ ayrılabilir olduğundan ve $\mathbb{F}_p$ içinde $2 \neq 0$ olduğundan @thm:cgal-discriminant-square ispatı $\mathbb{F}_p$ üzerinde de işler. Bunu $\bar f$ polinomuna uygulayın.) Bunu $x^3 - 2$ ve $p = 5, 7$ için kontrol edin.
 :::
 
 ::: exercise exr:cgal-frobenius-divisions {level=4 source=frobenius1896}

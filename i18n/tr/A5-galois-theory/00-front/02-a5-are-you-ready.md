@@ -8,12 +8,12 @@ reviewed_by: ""
 
 Bu test, bu kitabın A3 Gruplar, A4 Halkalar ve A2 İleri Doğrusal Cebir kitaplarından kullandığı becerileri denetler. 15 sorudan oluşur. Soruları kalemle çözün, bilgisayar kullanmayın. Çoğu kişi için yaklaşık 40 dakika yeter. Cevaplar kitabın sonunda, @sec:a5-answers kısmındadır ve her cevap, o beceriyi öğreten A3, A4 ya da A2 kısmının adını verir.
 
-12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya gerek duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 7 ile 9 arası, 11, 14 ve 15, Bölüm 1'den itibaren gerekir. Soru 10, 12 ve 13, Bölüm 3 ile 5 arası için gerekir. Soru 3 ile 5 arası Bölüm 6 için, soru 1, 2 ve 6 da Bölüm 8 ve 9 için gerekir.
+12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya gerek duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 7-9, 11, 14 ve 15, Bölüm 1'den itibaren gerekir. Soru 10, 12 ve 13, Bölüm 3-5 için gerekir. Soru 3-5, Bölüm 6 için, soru 1, 2 ve 6 da Bölüm 8 ve 9 için gerekir.
 
 ## Gruplar
 
 1. $S_5$ içindeki $\sigma = (1\,2)(3\,4\,5)$ permütasyonunun mertebesini ve işaretini bulun.
-2. $n \ge 2$ için $A_n$ alterne grubunun, $S_n$'nin indeksi 2 olan bir normal alt grubu olduğunu açıklayın. $S_n/A_n$ bölüm grubu hangi gruptur?
+2. $n \ge 2$ için $A_n$ alterne grubunun neden $S_n$'nin indeksi 2 olan bir normal alt grubu olduğunu açıklayın. $S_n/A_n$ bölüm grubu hangi gruptur?
 3. $\mathbb{Z}/12$ devirli grubunun alt gruplarını listeleyin ve alt grup kafesini çizin.
 4. $S_4$ grubu $\{1, 2, 3, 4\}$ kümesine etki eder. $4$'ün yörüngesini ve sabitleyenini bulun ve yörünge-sabitleyen teoremini doğrulayın.
 5. $S_4$'ün kaç tane Sylow 2-alt grubu vardır?

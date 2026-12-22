@@ -60,7 +60,7 @@ $G$ bir grup ve $L$ bir cisim olsun. $L$'nin çarpımsal grubuna giden bir $\chi
 Her $\sigma \colon L \to M$ cisim homomorfizması, bir $L^\times \to M^\times$ karakterine kısıtlanır, çünkü $\sigma(ab) = \sigma(a)\sigma(b)$ ve $a \neq 0$ için $\sigma(a) \neq 0$ olur. Değerleri $L$ içinde olan karakterler, $G \to L$ fonksiyonları olarak toplanabilir ve $L$'nin elemanlarıyla çarpılabilir. Karakterler arasındaki bir bağıntı, $c_i \in L$ olmak üzere $c_1\chi_1 + \dots + c_n\chi_n = 0$ denklemidir. Bu, her $g \in G$ için $\sum c_i\chi_i(g) = 0$ demektir. Sıradaki teorem, yani **karakterlerin bağımsızlığı** (independence of characters), aşikâr bağıntıdan başka bağıntı olmadığını söyler.
 
 ::: theorem thm:ftgt-dedekind (Karakterlerin bağımsızlığı için Dedekind teoremi)
-$\chi_1, \dots, \chi_n$, bir $G$ grubunun bir $L$ cismi içine farklı karakterleri olsun. $c_1, \dots, c_n \in L$ ve
+$\chi_1, \dots, \chi_n$, bir $G$ grubunun bir $L$ cismine giden, birbirinden farklı karakterleri olsun. $c_1, \dots, c_n \in L$ ve
 $$ c_1\chi_1(g) + \dots + c_n\chi_n(g) = 0 \quad \text{şu elemanların her biri için: } g \in G , $$
 ise $c_1 = \dots = c_n = 0$ olur.
 :::
@@ -95,7 +95,7 @@ $H$, bir $L$ cisminin otomorfizmalarından oluşan sonlu bir grup ve $F = L^H$ o
 ::: proof
 $H = \{\sigma_1, \dots, \sigma_n\}$ olsun ve $\sigma_1 = 1$ alalım.
 
-Önce $[L : F] \geq n$ olduğunu gösterelim. $L$'nin $F$ üzerinde $m < n$ olan bir $w_1, \dots, w_m$ tabanı olduğunu varsayalım. $n$ bilinmeyenli $x_i$ üzerindeki şu $m$ doğrusal denklem
+Önce $[L : F] \geq n$ olduğunu gösterelim. $L$'nin $F$ üzerinde $m < n$ olan bir $w_1, \dots, w_m$ tabanı olduğunu varsayalım. $n$ tane $x_i$ bilinmeyeni içeren şu $m$ doğrusal denklem
 $$ \sum_{i=1}^n \sigma_i(w_j)\,x_i = 0, \qquad j = 1, \dots, m , $$
 $x \neq 0$ olan bir $x \in L^n$ çözümüne sahiptir. Her $a \in L$, $b_j \in F$ için $a = \sum_j b_jw_j$ biçimindedir ve $\sigma_i(b_j) = b_j$ olur. Böylece
 $$ \sum_i x_i\sigma_i(a) = \sum_j b_j \sum_i x_i\sigma_i(w_j) = 0 $$

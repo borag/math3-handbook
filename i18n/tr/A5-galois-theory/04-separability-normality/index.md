@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 2, bir parçalanma cisminin otomorfizmalarını saydı ve @thm:splf-aut-bound, $f$ polinomunun kökleri birbirinden farklı olduğunda $\lvert\operatorname{Aut}(L/K)\rvert = [L : K]$ eşitliğini verdi. İki şey bu eşitliği bozabilir. Polinomun katlı bir kökü olabilir, bu durumda yer değiştirecek daha az kök vardır. Ya da cisim, indirgenemez bir polinomun bazı köklerini içerip bazılarını içermeyebilir: $\mathbb{Q}(\sqrt[3]{2})$ cismi 2'nin bir küp kökünü içerir, diğer ikisini içermez. Bu bölüm, bu durumları dışarıda bırakan iki koşulu adlandırır: ayrılabilir ve normal.
+Bölüm 2, bir parçalanma cisminin otomorfizmalarını saydı ve @thm:splf-aut-bound, $f$ polinomunun kökleri birbirinden farklı olduğunda $\lvert\operatorname{Aut}(L/K)\rvert = [L : K]$ eşitliğini verdi. İki şey bu eşitliği bozabilir. Polinomun katlı bir kökü olabilir, bu durumda yer değiştirecek daha az kök vardır. Ya da cisim, indirgenemez bir polinomun bazı köklerini içerip bazılarını içermeyebilir: $\mathbb{Q}(\sqrt[3]{2})$ cismi 2'nin bir küpkökünü içerir, diğer ikisini içermez. Bu bölüm, bu durumları dışarıda bırakan iki koşulu adlandırır: ayrılabilir ve normal.
 
 İlk üç kısım katlı köklerle ilgilidir. $\mathbb{R}$ üzerinde bir çift katlı kök, grafiğin eksene değdiği bir noktadır ve orada türev de 0'dır (@fig:sepn-opening). Herhangi bir cisim üzerinde, polinomun türevi için kuralı alırız ve limitleri bırakırız. O zaman bir kök, ancak ve ancak $f'$ polinomunun da kökü ise katlıdır ve $f$ ile $f'$ polinomlarının en büyük ortak böleni, hiçbir kök bulmadan katlı kökleri bulur.
 

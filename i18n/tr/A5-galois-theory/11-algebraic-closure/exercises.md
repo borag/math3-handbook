@@ -69,7 +69,7 @@ example : Transcendental ℤ (liouvilleNumber 10) := by
 :::
 
 ::: exercise exr:aclo-countable-construction {level=3}
-$K$ sayılabilir bir cisim olsun. $K$ üzerindeki derecesi en az 1 olan monik polinomları $f_1, f_2, \dots$ diye sıralayın. $E_0 = K$ olsun ve $E_n$, $f_n$ polinomunun $E_{n-1}$ üzerindeki bir parçalanma cismi olsun. $E_n$ cisimlerinin birleşiminin $K$'nin bir cebirsel kapanışı olduğunu gösterin. Bu, @thm:aclo-existence teoremini sayılabilir cisimler için Zorn lemması olmadan ispatlar. (Birleşim üzerindeki bir polinomun katsayıları bir $E_n$ içindedir. Köklerinin her birinin $K$ üzerinde cebirsel olduğunu ve böyle bir kökün $K$ üzerindeki minimal polinomunun bir $f_N$ olduğunu gösterin.)
+$K$ sayılabilir bir cisim olsun. $K$ üzerindeki derecesi en az 1 olan monik polinomları $f_1, f_2, \dots$ olarak listeleyin. $E_0 = K$ olsun ve $E_n$, $f_n$ polinomunun $E_{n-1}$ üzerindeki bir parçalanma cismi olsun. $E_n$ cisimlerinin birleşiminin $K$'nin bir cebirsel kapanışı olduğunu gösterin. Bu, @thm:aclo-existence teoremini sayılabilir cisimler için Zorn lemması olmadan ispatlar. (Birleşim üzerindeki bir polinomun katsayıları bir $E_n$ içindedir. Köklerinin her birinin $K$ üzerinde cebirsel olduğunu ve böyle bir kökün $K$ üzerindeki minimal polinomunun bir $f_N$ olduğunu gösterin.)
 :::
 
 ::: exercise exr:aclo-cbrt2 {level=3}
@@ -100,5 +100,5 @@ Liouville, aşkın sayıları hızlı yakınsayan serilerden kurdu. $a_k \in \{1
 :::
 
 ::: exercise exr:aclo-cantor-1874 {level=4 source=cantor1874}
-Cantor, tam sayı katsayılı, $\gcd(a_0, \dots, a_n) = 1$ ve $a_n > 0$ olan indirgenemez $a_nx^n + \dots + a_0$ polinomun yüksekliğini $N = n - 1 + |a_0| + \dots + |a_n|$ olarak tanımladı. Bu, en büyük $|a_i|$ değeri olan @alg:aclo-enumerate algoritmasındaki yükseklikten farklıdır. Verilen bir yükseklikte yalnızca sonlu sayıda polinom olduğunu ve böylece gerçek cebirsel sayıların yüksekliğe göre sıralanabileceğini gösterin. Yükseklikleri 1, 2 ve 3 olan gerçek cebirsel sayıları sıralayın ve yüksekliği 4 olanları sayın.
+Cantor, tam sayı katsayılı, $\gcd(a_0, \dots, a_n) = 1$ ve $a_n > 0$ olan indirgenemez $a_nx^n + \dots + a_0$ polinomunun yüksekliğini $N = n - 1 + |a_0| + \dots + |a_n|$ olarak tanımladı. Bu, en büyük $|a_i|$ değeri olan @alg:aclo-enumerate algoritmasındaki yükseklikten farklıdır. Verilen bir yükseklikte yalnızca sonlu sayıda polinom olduğunu ve böylece gerçek cebirsel sayıların yüksekliğe göre listelenebileceğini gösterin. Yükseklikleri 1, 2 ve 3 olan gerçek cebirsel sayıları listeleyin ve yüksekliği 4 olanları sayın.
 :::

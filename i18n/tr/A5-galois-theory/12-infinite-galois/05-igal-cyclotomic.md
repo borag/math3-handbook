@@ -34,7 +34,7 @@ $\mathbb{Q}^{\mathrm{ab}}$ adı Kronecker-Weber teoreminden (@thm:cycl-kronecker
 
 ## p-adik tam sayıların tersinir elemanları
 
-$(\mathbb{Z}/p^k)^\times$ yapısı A3'ten bilinir (@prop:fab-units-structure). Bir tek $p$ asalı için bu grup, mertebesi $(p - 1)p^{k-1}$ olan devirli bir gruptur. $p = 3$ için 2 sayısı bu grubu her düzeyde üretir: $3^k$ modülünde mertebesi $2 \cdot 3^{k-1}$'dir ve test bunu $k = 8$'e kadar kontrol eder. Dolayısıyla $\sigma_2(\zeta_{3^k}) = \zeta_{3^k}^2$ olan $\sigma_2$'nin kuvvetleri $\operatorname{Gal}(\mathbb{Q}(\zeta_{3^\infty})/\mathbb{Q})$ içinde yoğundur.
+$(\mathbb{Z}/p^k)^\times$ yapısı A3'ten bilinir (@prop:fab-units-structure). Tek sayı olan bir $p$ asalı için bu grup, mertebesi $(p - 1)p^{k-1}$ olan devirli bir gruptur. $p = 3$ için 2 sayısı bu grubu her düzeyde üretir: $3^k$ modülünde mertebesi $2 \cdot 3^{k-1}$'dir ve test bunu $k = 8$'e kadar kontrol eder. Dolayısıyla $\sigma_2(\zeta_{3^k}) = \zeta_{3^k}^2$ olan $\sigma_2$'nin kuvvetleri $\operatorname{Gal}(\mathbb{Q}(\zeta_{3^\infty})/\mathbb{Q})$ içinde yoğundur.
 
 $x \equiv 1 \pmod 3$ olan tersinir elemanlar, indeksi 2 olan kapalı bir $1 + 3\mathbb{Z}_3$ alt grubu oluşturur; bu, $(\mathbb{Z}/3)^\times$'e indirgemenin çekirdeğidir. $3^k$ modülünde bu grup, mertebesi $3^{k-1}$ olan $4 = 1 + 3$ tarafından üretilir. Böylece $\mathbb{Z}_3^\times = \{\pm 1\} \times (1 + 3\mathbb{Z}_3)$ olur. Kalan sınıfları üzerindeki $a \mapsto 4^a$ dönüşümü, $\mathbb{Z}_3 \to 1 + 3\mathbb{Z}_3$ izomorfizmasına genişler (@exr:igal-units-3).
 

@@ -33,7 +33,7 @@ Teorem, rasyonel katsayılı tek bir beşinci dereceden polinom hakkında doğru
 Teorem başka yöntemlere karşı da bir şey söylemez. Rasyonel katsayılı her polinomun kökleri, örneğin ikiye bölme yöntemiyle ya da Newton yöntemiyle istenen hassasiyette hesaplanabilir. @sec:quin-beyond kısmının açıkladığı gibi, kök almaktan başka fonksiyonlarla kapalı biçimde bile yazılabilirler. Teorem yalnızca bir tür formül hakkındadır.
 
 ::: pitfall pit:quin-one-polynomial (Genel, her biri demek değildir)
-“Beşinci dereceden polinom için formül yoktur” sözü, her beşinci dereceden polinomun çözülemez olduğu anlamına gelmez. Katsayıların köklerle yazılmış tek bir ifadesinin bütün beşinci dereceden polinomlar için işlemediği anlamına gelir. $x^5 - 2$ gibi birçok beşinci dereceden polinom köklerle çözülebilirdir.
+“Beşinci dereceden polinom için formül yoktur” sözü, her beşinci dereceden polinomun çözülemez olduğu anlamına gelmez. Katsayıların köklerle yazılmış ve bütün beşinci dereceden polinomlar için birden işleyen hiçbir ifadesinin bulunmadığı anlamına gelir. $x^5 - 2$ gibi birçok beşinci dereceden polinom köklerle çözülebilirdir.
 :::
 
 ## Ruffini ve Abel

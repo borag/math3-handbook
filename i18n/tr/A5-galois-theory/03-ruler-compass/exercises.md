@@ -47,7 +47,7 @@ $\beta$, $x^4 - 10x^2 + 1$ polinomunun bir kökü olsun. $\beta^2$ için çözer
 :::
 
 ::: exercise exr:rcc-polygon-list {level=2 compute=true}
-`examples/A5/construct` paketindeki `Phi` ve `Constructible` fonksiyonlarını kullanarak $n \leq 300$ için $\varphi(n)$ sayısının 2'nin bir kuvveti olduğu $n$ değerlerini listeleyin. Bunun, @alg:rcc-polygon-test testini geçen $n$ değerlerinin listesi olduğunu kontrol edin ve bu değerleri sayın. Listede $100$'den büyük en küçük tek $n$ hangisidir?
+`examples/A5/construct` paketindeki `Phi` ve `Constructible` fonksiyonlarını kullanarak $n \leq 300$ için $\varphi(n)$ sayısının 2'nin bir kuvveti olduğu $n$ değerlerini listeleyin. Bunun, @alg:rcc-polygon-test testini geçen $n$ değerlerinin listesi olduğunu kontrol edin ve bu değerleri sayın. Listede $100$'den büyük ve tek sayı olan en küçük $n$ hangisidir?
 :::
 
 ::: exercise exr:rcc-lean-power-of-two {level=2 lean=true}
@@ -85,7 +85,7 @@ Wantzel'in 1837 tarihli makalesinde cisimler ve genişleme dereceleri yoktur. Ma
 
 1. Rasyonel katsayılı bir denklemin bir kökünün, her biri öncekilerden kurulan bir sayının karekökü olan, uzunluğu $n$ olan bir karekök zinciriyle verildiğini varsayın. Zincirin bir ikinci dereceden genişlemeler kulesi verdiğini ve kökün indirgenemez denkleminin derecesinin $2^n$ sayısını böldüğünü gösterin. Bu, onun dilinde @thm:rcc-wantzel ifadesidir.
 2. Bunu $x^3 - 2 = 0$ denklemine ve $a = \cos 3\theta$ olmak üzere $4x^3 - 3x - a = 0$ denklemine uygulayın. Bu kübik denklemin $a = \pm\frac12, \pm\frac14, \pm\frac34$ için rasyonel kökü olmadığını, $a = \pm\frac{11}{16}$ için ise olduğunu gösterin. @exr:rcc-trisect-some ile karşılaştırın.
-3. @lem:rcc-prime-power yardımıyla, $p$ asal olmak üzere düzgün $p$-genin çizilebilir olması için $p - 1$ sayısının 2'nin bir kuvveti olması gerektiğini ve $p$ bir tek asal iken düzgün $p^2$-genin hiçbir zaman çizilebilir olmadığını gösterin.
+3. @lem:rcc-prime-power yardımıyla, $p$ asal olmak üzere düzgün $p$-genin çizilebilir olması için $p - 1$ sayısının 2'nin bir kuvveti olması gerektiğini ve $p$ tek sayı olan bir asal iken düzgün $p^2$-genin hiçbir zaman çizilebilir olmadığını gösterin.
 :::
 
 ::: exercise exr:rcc-gauss {level=4 source=gauss1801}

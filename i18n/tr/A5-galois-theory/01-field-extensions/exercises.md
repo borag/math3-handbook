@@ -30,7 +30,7 @@ Lindemann'ın ispatladığı gibi $\pi$, $\mathbb{Q}$ üzerinde aşkın olsun. $
 $x^4 - 10x^2 + 1$ polinomunun $\sqrt 2 + \sqrt 3$ elemanının $\mathbb{Q}$ üzerindeki minimal polinomu olduğunu iki yolla gösterin.
 
 1. @prop:fext-sqrt2-sqrt3 ile @thm:fext-degree-minpoly sonuçlarını kullanın.
-2. Polinomun rasyonel kökü olmadığını ve iki rasyonel ikinci derece polinomun çarpımı olmadığını doğrudan gösterin. (İpucu: Gauss lemması gereğince ikinci derece polinomlar $\mathbb{Z}[x]$ içinden alınabilir.)
+2. Polinomun rasyonel kökü olmadığını ve rasyonel katsayılı, ikinci dereceden iki polinomun çarpımı olmadığını doğrudan gösterin. (İpucu: Gauss lemması gereğince ikinci derece polinomlar $\mathbb{Z}[x]$ içinden alınabilir.)
 
 Sonra polinomun $\mathbb{Q}(\sqrt 2)$ üzerinde çarpanlarına ayrıldığını gösterin ve çarpanları yazın.
 :::
@@ -92,7 +92,7 @@ Bu alıştırma, cebirsel elemanların toplamının cebirsel olduğunun, Dedekin
 :::
 
 ::: exercise exr:fext-prime-degree {level=3}
-$L/K$, $p$ asal dereceli bir genişleme olsun.
+$L/K$, derecesi bir $p$ asalı olan bir genişleme olsun.
 
 1. Ara cisimlerin yalnızca $K$ ve $L$ olduğunu gösterin.
 2. Her $\alpha \in L \setminus K$ için $L = K(\alpha)$ olduğunu gösterin.
@@ -126,7 +126,7 @@ Kronecker, indirgenemez bir $m$ polinomunun köküyle, bu kök $K[x]/(m)$ içind
 ::: exercise exr:fext-steinitz {level=4 source=steinitz1910}
 Steinitz, sonlu bir genişlemenin ancak ve ancak yalnızca sonlu sayıda ara cismi varsa basit olduğunu ispatladı. Bu alıştırma, sonsuz bir $K$ cismi için bir yönü ispatlar.
 
-1. $L = K(\alpha, \beta)$ cisminin yalnızca sonlu sayıda ara cismi olsun. $c \in K$ için $K(\alpha + c\beta)$ cisimlerini ele alın. $c \neq c'$ olan iki farklı değerin aynı cismi verdiğini gösterin ve buradan $\beta$ ile $\alpha$ elemanlarının bu cisimde olduğunu çıkarın. Böylece $L = K(\alpha + c\beta)$ olur.
+1. $L = K(\alpha, \beta)$ cisminin yalnızca sonlu sayıda ara cismi olsun. $c \in K$ için $K(\alpha + c\beta)$ cisimlerini ele alın. aynı cismi veren, $c \neq c'$ olan iki farklı değer bulunduğunu gösterin ve buradan $\beta$ ile $\alpha$ elemanlarının bu cisimde olduğunu çıkarın. Böylece $L = K(\alpha + c\beta)$ olur.
 2. Buradan, tümevarımla, $L/K$ yalnızca sonlu sayıda ara cismi olan sonlu bir genişleme olduğunda $L = K(\theta)$ olduğunu çıkarın.
 3. $\mathbb{Q}(\sqrt[3]{2}, \omega) = \mathbb{Q}(\sqrt[3]{2} + c\,\omega)$ eşitliğini sağlayan bir $c \in \mathbb{Q}$ bulun ve `MinPoly` ile kontrol edin.
 :::

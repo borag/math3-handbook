@@ -8,15 +8,15 @@ reviewed_by: ""
 
 $ax^2 + bx + c$ ikinci dereceden polinomunun diskriminantı, S15'teki $b^2 - 4ac$ ifadesidir (@def:qf-discriminant). $\alpha_1, \alpha_2$ bu polinomun kökleriyse $\alpha_1 + \alpha_2 = -b/a$ ve $\alpha_1\alpha_2 = c/a$ olur, dolayısıyla
 $$ a^2(\alpha_1 - \alpha_2)^2 = a^2\big((\alpha_1 + \alpha_2)^2 - 4\alpha_1\alpha_2\big) = b^2 - 4ac . $$
-Diskriminant, köklerin farkının karesidir paydaları yok etmek için bir sabitle çarpılmıştır. Aynı fikir her derecede işler.
+Diskriminant, köklerin farkının karesinin, paydaları yok etmek için bir sabitle çarpılmış hâlidir. Aynı fikir her derecede işler.
 
 ::: definition def:cgal-discriminant (Polinomun diskriminantı)
 $K$ bir cisim olsun ve $f = a\prod_{i=1}^n (x - \alpha_i) \in K[x]$, $n \geq 1$ dereceli bir polinom olsun. Kökleri $\alpha_i$ bir parçalanma cismindedir. Şunu tanımlayalım:
 $$ \delta = \prod_{1 \leq i < j \leq n} (\alpha_i - \alpha_j) . $$
-Bir **polinomun diskriminantı** (discriminant of a polynomial), $f$ için $\Delta(f) = a^{2n-2}\delta^2$ ifadesidir. Hangi $f$ olduğu belli ise $\Delta$ yazarız.
+$\Delta(f) = a^{2n-2}\delta^2$ ifadesine bu **polinomun diskriminantı** (discriminant of a polynomial) denir. Hangi $f$ olduğu belli ise $\Delta$ yazarız.
 :::
 
-Diskriminant ancak ve ancak iki kök çakışıyorsa, yani $f$ ayrılabilir değilse 0 olur. Köklerin bir permütasyonu $\delta$'nın olsa olsa işaretini değiştirir, bu yüzden $\delta^2$ köklerin simetrik bir polinomudur. @cor:splf-symmetric-roots gereğince $\delta^2$, $f/a$ polinomunun katsayılarının bir polinomudur ve böylece $\Delta(f)$, $K$ içindedir. $a^{2n-2}$ çarpanı, $\Delta(f)$ ifadesini $f$'nin katsayılarında tam sayı katsayılı bir polinomu yapar. $n = 2$ için, yukarıdaki hesaba göre bu ifade $b^2 - 4ac$'dir.
+Diskriminant ancak ve ancak iki kök çakışıyorsa, yani $f$ ayrılabilir değilse 0 olur. Köklerin bir permütasyonu $\delta$'nın olsa olsa işaretini değiştirir, bu yüzden $\delta^2$ köklerin simetrik bir polinomudur. @cor:splf-symmetric-roots gereğince $\delta^2$, $f/a$ polinomunun katsayılarının bir polinomudur ve böylece $\Delta(f)$, $K$ içindedir. $a^{2n-2}$ çarpanı, $\Delta(f)$ ifadesini, $f$'nin katsayılarının tam sayı katsayılı bir polinomu yapar. $n = 2$ için, yukarıdaki hesaba göre bu ifade $b^2 - 4ac$'dir.
 
 ## Diskriminantı hesaplamak
 
@@ -30,7 +30,7 @@ $$ \Delta = b^2c^2 - 4ac^3 - 4b^3d - 27a^2d^2 + 18abcd . $$
 :::
 
 ::: proof
-Çarpım kuralına göre $f'(\alpha_i) = a\prod_{j \neq i}(\alpha_i - \alpha_j)$ olur. Dolayısıyla $\prod_i f'(\alpha_i) = a^n \prod_{i \neq j}(\alpha_i - \alpha_j)$ olur; sağdaki çarpım sıralı ikililer üzerinden alınır. $i < j$ olan her sırasız $\{i, j\}$ çifti $(\alpha_i - \alpha_j)(\alpha_j - \alpha_i) = -(\alpha_i - \alpha_j)^2$ olan iki çarpan verir. $n(n-1)/2$ çift vardır, bu yüzden şunu buluruz:
+Çarpım kuralına göre $f'(\alpha_i) = a\prod_{j \neq i}(\alpha_i - \alpha_j)$ olur. Dolayısıyla $\prod_i f'(\alpha_i) = a^n \prod_{i \neq j}(\alpha_i - \alpha_j)$ olur; sağdaki çarpım sıralı ikililer üzerinden alınır. $i < j$ olan her sırasız $\{i, j\}$ çifti, çarpımı $(\alpha_i - \alpha_j)(\alpha_j - \alpha_i) = -(\alpha_i - \alpha_j)^2$ olan iki çarpan verir. $n(n-1)/2$ çift vardır, bu yüzden şunu buluruz:
 $$ \prod_i f'(\alpha_i) = (-1)^{n(n-1)/2} a^n \delta^2 , $$
 ve $a^{n-2}$ ile çarpmak birinci formülü verir. @def:splf-resultant gereğince $\operatorname{Res}(f, f') = a^{n-1}\prod_i f'(\alpha_i)$ olur, çünkü karakteristik 0'da $f'$ polinomunun derecesi $n - 1$'dir. Bu ikinci formülü verir.
 
@@ -42,7 +42,7 @@ Resültant, Sylvester matrisinin determinantıdır (@exr:splf-sylvester), bu yü
 ::: algorithm alg:cgal-discriminant (Resültanttan diskriminant)
 1. Girdi: $n \geq 2$ dereceli monik bir $f \in \mathbb{Z}[x]$
 2. Sylvester matrisiyle $r \gets \operatorname{Res}(f, f')$ hesaplayın
-3. $n(n-1)/2$ tek ise $r \gets -r$ alın
+3. $n(n-1)/2$ tek sayı ise $r \gets -r$ alın
 4. $r$ değerini döndürün
 :::
 
@@ -75,7 +75,7 @@ $\mathbb{R}$ üzerinde $\Delta$'nın işareti gerçek köklerin sayısını veri
 Gerçek bir kübikte $s = 0$ ya da $s = 1$ olur. Dolayısıyla $x^3 + px + q$ polinomunun $-4p^3 - 27q^2 > 0$ ise üç gerçek kökü, bu sayı negatif ise bir gerçek kökü vardır. $(p, q)$ düzleminde $4p^3 + 27q^2 = 0$ eğrisi bir sivri uçtur ve iki durumu ayırır (@fig:cgal-discriminant).
 
 ::: figure fig:cgal-discriminant {fig=a5-cgal-discriminant width=0.8}
-$x^3 + px + q$ kübikleri için $\Delta = -4p^3 - 27q^2$ ifadesinin işareti. Taralı sivri ucun içinde $\Delta > 0$ ve üç gerçek kök vardır; dışında $\Delta < 0$ ve bir gerçek kök vardır. Eğri üzerinde iki kök çakışır. Noktalar bölümdeki dört kübiktir. $q$ ekseni, $p$ ekseninin yarı ölçeğinde çizilmiştir.
+$x^3 + px + q$ kübikleri için $\Delta = -4p^3 - 27q^2$ ifadesinin işareti. Gölgeli sivri ucun içinde $\Delta > 0$ ve üç gerçek kök vardır; dışında $\Delta < 0$ ve bir gerçek kök vardır. Eğri üzerinde iki kök çakışır. Noktalar bölümdeki dört kübiktir. $q$ ekseni, $p$ ekseninin yarı ölçeğinde çizilmiştir.
 :::
 
 ## Diskriminant ve alterne grup
@@ -92,7 +92,7 @@ $K$ cisminin karakteristiği 0 olsun ve $f \in K[x]$, parçalanma cismi $L$ ve g
 
 ::: proof
 1. $\sigma$'yı çarpıma uygulayın: $\sigma(\delta) = \prod_{i < j}(\alpha_{\sigma(i)} - \alpha_{\sigma(j)})$. Her sırasız kök çifti bunun içinde bir kez geçer: $\sigma(i) < \sigma(j)$ ise $\delta$'daki sırayla, $\sigma(i) > \sigma(j)$ ise ters sırayla. İkinci durum $\sigma(1), \dots, \sigma(n)$ listesinin bir inversiyonudur ve bir $-1$ çarpanına mal olur. Böylece $\sigma(\delta) = (-1)^{N(\sigma)}\delta$ olur; burada $N(\sigma)$ inversiyon sayısıdır ve bu, @def:permutation-sign gereğince $\operatorname{sgn}(\sigma)\,\delta$'ya eşittir.
-2. Kökler farklıdır, bu yüzden $\delta \neq 0$ olur ve karakteristik 0'da $\delta \neq -\delta$ olur. 1. madde gereğince $\sigma$, ancak ve ancak çift ise $\delta$'yı sabit bırakır. $G$'nin sabit cismi $K$'dır (@thm:ftgt-galois-equiv), dolayısıyla ancak ve ancak $G \subseteq A_n$ ise $\delta \in K$ olur. $a \in K^\times$ olduğundan $\Delta = a^{2n-2}\delta^2$ ifadesi ancak ve ancak $\delta^2$ kare ise $K$ içinde bir karedir ve $\delta^2$'nin $L$ içindeki karekökleri $\pm\delta$'dır. Böylece $\Delta$, ancak ve ancak $\delta \in K$ ise $K$ içinde bir karedir.
+2. Kökler farklıdır, bu yüzden $\delta \neq 0$ olur ve karakteristik 0'da $\delta \neq -\delta$ olur. 1. madde gereğince $\sigma$, ancak ve ancak çift permütasyon ise $\delta$'yı sabit bırakır. $G$'nin sabit cismi $K$'dir (@thm:ftgt-galois-equiv), dolayısıyla ancak ve ancak $G \subseteq A_n$ ise $\delta \in K$ olur. $a \in K^\times$ olduğundan $\Delta = a^{2n-2}\delta^2$ ifadesi ancak ve ancak $\delta^2$ kare ise $K$ içinde bir karedir ve $\delta^2$'nin $L$ içindeki karekökleri $\pm\delta$'dır. Böylece $\Delta$, ancak ve ancak $\delta \in K$ ise $K$ içinde bir karedir.
 3. 1\. madde gereğince $G$'nin $\delta$'yı sabit bırakan alt grubu $G \cap A_n$ olur. Temel teoreme (@thm:ftgt-fundamental) göre bunun sabit cismi $K(\delta)$ cismidir ve $K(\delta) = K(a^{n-1}\delta) = K(\sqrt\Delta)$ olur.
 :::
 

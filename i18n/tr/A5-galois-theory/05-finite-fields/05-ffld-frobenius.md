@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A4'te $\operatorname{Fr}(a) = a^p$ Frobenius dönüşümü, karakteristiği $p$ olan cisimlerde bir halka homomorfizması olarak karşımıza çıkmıştı. Sonlu bir cisimde ise bundan fazlasıdır: bir otomorfizmadır ve kuvvetleri tüm otomorfizmaları verir.
+A4'te $\operatorname{Fr}(a) = a^p$ Frobenius dönüşümü, karakteristik $p$ iken bir halka homomorfizması olarak karşımıza çıkmıştı. Sonlu bir cisimde ise bundan fazlasıdır: bir otomorfizmadır ve kuvvetleri tüm otomorfizmaları verir.
 
 ## Otomorfizma grubu devirlidir
 
@@ -21,9 +21,9 @@ $q = p^n$ olsun. $\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)$ grubu, $\operat
 :::
 
 ::: proof
-$\operatorname{Fr}^k$ kuvveti $a \mapsto a^{p^k}$ dönüşümüdür. @prop:ffld-roots-xq gereğince her $a$ için $\operatorname{Fr}^n(a) = a^{p^n} = a$ olur, yani $\operatorname{Fr}^n$ özdeşlik dönüşümüdür. $0 < k < n$ olan bir $k$ için $\operatorname{Fr}^k$ özdeşlik olsaydı, $p^n$ elemanın hepsi $x^{p^k} - x$ polinomunun kökü olurdu. Oysa bu polinomun en çok $p^k$ kökü vardır. Demek ki $\operatorname{Fr}$'nin mertebesi tam olarak $n$'dir.
+$\operatorname{Fr}^k$ kuvveti $a \mapsto a^{p^k}$ dönüşümüdür. @prop:ffld-roots-xq gereğince her $a$ için $\operatorname{Fr}^n(a) = a^{p^n} = a$ olur, yani $\operatorname{Fr}^n$ birim dönüşümdür. $0 < k < n$ olan bir $k$ için $\operatorname{Fr}^k$ birim dönüşüm olsaydı, $p^n$ elemanın hepsi $x^{p^k} - x$ polinomunun kökü olurdu. Oysa bu polinomun en çok $p^k$ kökü vardır. Demek ki $\operatorname{Fr}$'nin mertebesi tam olarak $n$'dir.
 
-Öbür yandan $\mathbb{F}_q$, kökleri ayrı olan $x^q - x$ polinomunun parçalanma cismidir. @thm:splf-aut-bound gereğince $\lvert\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)\rvert \leq [\mathbb{F}_q : \mathbb{F}_p] = n$ olur. $\operatorname{Fr}$'nin $n$ kuvveti grubun tamamını doldurur.
+Öbür yandan $\mathbb{F}_q$, kökleri birbirinden farklı olan $x^q - x$ polinomunun parçalanma cismidir. @thm:splf-aut-bound gereğince $\lvert\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)\rvert \leq [\mathbb{F}_q : \mathbb{F}_p] = n$ olur. $\operatorname{Fr}$'nin $n$ kuvveti grubun tamamını doldurur.
 
 İkinci iddia için: bir otomorfizma $\mathbb{F}_{p^m}$'yi ancak ve ancak, her $a \in \mathbb{F}_{p^m}$ için $a^{p^k} = a$ olacak biçimde bir $\operatorname{Fr}^k$ ise, yani $m \mid k$ ise sabit bırakır. Son adım şu nedenle doğrudur: birinci iddia $\mathbb{F}_{p^m}$'ye uygulanırsa $\operatorname{Fr}$'nin $\mathbb{F}_{p^m}$ üzerindeki mertebesi $m$ çıkar. $m \mid k$ olan $\operatorname{Fr}$ kuvvetleri, $\operatorname{Fr}^m$ tarafından üretilen, mertebesi $n/m$ olan alt grubu oluşturur.
 :::
@@ -31,12 +31,12 @@ $\operatorname{Fr}^k$ kuvveti $a \mapsto a^{p^k}$ dönüşümüdür. @prop:ffld-
 Demek ki $\lvert\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)\rvert = [\mathbb{F}_q : \mathbb{F}_p]$ olur ve @prop:sepn-aut-equality gereğince $\mathbb{F}_q/\mathbb{F}_p$ genişlemesi normal ve ayrılabilirdir. Bunu doğrudan da görebilirdik: $\mathbb{F}_q$ bir parçalanma cismidir ve $\mathbb{F}_p$ mükemmeldir. Bölüm 6 böyle bir genişlemeye Galois genişlemesi diyecek ve bu teorem onun Galois grubunun $\mathbb{Z}/n\mathbb{Z}$ olduğunu söyler.
 
 ::: example ex:ffld-frob-f9 (Dokuz elemanlı cisimde Frobenius eşlenik almadır)
-$\mathbb{F}_9 = \mathbb{F}_3[i]$ cisminde $\operatorname{Fr}(a + bi) = (a + bi)^3 = a^3 + b^3i^3 = a - bi$ olur, çünkü $a^3 = a$, $b^3 = b$ ve $i^3 = -i$'dir. Yani $\operatorname{Fr}$ karmaşık eşlenik almadır ve sabit cismi $\mathbb{F}_3$'tür. $\operatorname{Aut}(\mathbb{C}/\mathbb{R})$ gibi, $\operatorname{Aut}(\mathbb{F}_9/\mathbb{F}_3)$ grubunun da iki elemanı vardır: özdeşlik ve eşlenik alma.
+$\mathbb{F}_9 = \mathbb{F}_3[i]$ cisminde $\operatorname{Fr}(a + bi) = (a + bi)^3 = a^3 + b^3i^3 = a - bi$ olur, çünkü $a^3 = a$, $b^3 = b$ ve $i^3 = -i$'dir. Yani $\operatorname{Fr}$ karmaşık eşlenik almadır ve sabit cismi $\mathbb{F}_3$'tür. $\operatorname{Aut}(\mathbb{C}/\mathbb{R})$ gibi, $\operatorname{Aut}(\mathbb{F}_9/\mathbb{F}_3)$ grubunun da iki elemanı vardır: birim dönüşüm ve eşlenik alma.
 :::
 
 ## Eşlenikler
 
-Bir elemanın eşlenikleri, minimal polinomunun öbür kökleridir. Sonlu bir cisimde bunlar, elemanın $\operatorname{Fr}$ kuvvetleri altındaki görüntüleridir.
+Bir elemanın eşlenikleri, minimal polinomunun öbür kökleridir. Sonlu bir cisim üzerinde bunlar, elemanın $\operatorname{Fr}$ kuvvetleri altındaki görüntüleridir.
 
 ::: proposition prop:ffld-conjugates (Eşlenikler ve Frobenius dönüşümü)
 $a \in \mathbb{F}_{p^n}$ olsun ve $d$, $a^{p^k} = a$ olan en küçük $k \geq 1$ olsun. O zaman:

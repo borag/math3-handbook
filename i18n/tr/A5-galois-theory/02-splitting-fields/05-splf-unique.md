@@ -49,7 +49,7 @@ Kronecker kurulumu herhangi bir kökle başlayabilir. $\theta = \sqrt[3]{2}$ ile
 Teoremin 2. maddesindeki sayım Galois teorisinin başlangıcıdır. $L' = L$ olduğunda $K$'yi sabit bırakan $L \to L$ izomorfizmaları bir grup oluşturur ve bu madde, grubun mertebesini sınırlar. Bu grup, bir sonraki kısmın konusudur.
 
 ::: pitfall pit:splf-not-canonical (İzomorfizma kanonik değildir)
-İki parçalanma cismi izomorftur, ama tercih edilen bir izomorfizma yoktur. $\mathbb{Q}(\theta, \omega)$ cisminin $\mathbb{Q}$'yu sabit bırakan, kendisine altı izomorfizması vardır. Bunlardan herhangi biri, bir $K_2 \to \mathbb{Q}(\theta, \omega)$ izomorfizmasıyla bileşkelenince başka bir izomorfizma verir. Bu yüzden $K_2$ içindeki $x^3 - 2$'nin “o” $t$ kökü, belirli bir karmaşık küp köküne karşılık gelmez. Üçünden herhangi birine gönderilebilir.
+İki parçalanma cismi izomorftur, ama tercih edilen bir izomorfizma yoktur. $\mathbb{Q}(\theta, \omega)$ cisminin $\mathbb{Q}$'yu sabit bırakan, kendisine altı izomorfizması vardır. Bunlardan herhangi biri, bir $K_2 \to \mathbb{Q}(\theta, \omega)$ izomorfizmasıyla bileşkelenince başka bir izomorfizma verir. Bu yüzden $K_2$ içindeki $x^3 - 2$'nin “o” $t$ kökü, belirli bir karmaşık küpköküne karşılık gelmez. Üçünden herhangi birine gönderilebilir.
 :::
 
 ::: check chk:splf-unique

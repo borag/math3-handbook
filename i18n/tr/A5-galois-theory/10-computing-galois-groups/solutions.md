@@ -16,13 +16,13 @@ reviewed_by: ""
 
 ::: answer chk:cgal-cubics
 1. Olası rasyonel kökler yalnızca $\pm 1$'dir ve $f(1) = -3$, $f(-1) = 1$. Bu yüzden kübik polinom indirgenemezdir. Diskriminantı $-4(-3)^3 - 27 = 81 = 9^2$'dir, bu yüzden grup @thm:cgal-cubic gereğince $A_3$'tür.
-2. Kübik polinom $K = \mathbb{Q}(\sqrt{-3})$ üzerinde de indirgenemez kalır: $K$'da bir kök, $\mathbb{Q}$ üzerinde en çok 2. dereceden olurdu, oysa $\sqrt[3]{2}$'nin derecesi 3'tür. Diskriminantı $-108 = (6\sqrt{-3})^2$, $K$'da bir karedir. Bu yüzden $K$ üzerindeki grup $A_3$'tür.
+2. Kübik polinom $K = \mathbb{Q}(\sqrt{-3})$ üzerinde de indirgenemez kalır: $K$'deki bir kök, $\mathbb{Q}$ üzerinde en çok 2. dereceden olurdu, oysa $\sqrt[3]{2}$'nin derecesi 3'tür. Diskriminantı $-108 = (6\sqrt{-3})^2$, $K$'de bir karedir. Bu yüzden $K$ üzerindeki grup $A_3$'tür.
 3. Hayır. $A_3$ grubu için $\Delta$'nın $\mathbb{Q}$'da bir kare olması gerekir ve rasyonel sayıların kareleri negatif olmaz.
 :::
 
 ::: answer chk:cgal-quartics
 1. Burada $a = c = 0$, $b = 4$ ve $d = 2$, bu yüzden @thm:cgal-quartic gereğince $R = x^3 - 4x^2 - 8x + 32 = (x - 4)(x^2 - 8)$ ve $\Delta = \Delta(R) = (4 - 2\sqrt2)^2(4 + 2\sqrt2)^2(4\sqrt2)^2 = 64 \cdot 32 = 2048$. Dördüncü dereceden polinom, 2 için Eisenstein ölçütüyle indirgenemezdir. $R$ kübiğinin bir rasyonel kökü vardır: $t = 4$. O zaman $t^2 - 4d = 8$ ve $8 \cdot 2048 = 128^2$, ayrıca $a^2 - 4(b - t) = 0$ olur. İkisi de iyidir, bu yüzden @prop:cgal-c4-d4 gereğince $G = C_4$.
-2. Kökler $\pm\beta, \pm\gamma$ olup $\beta^2 + \gamma^2 = -b$. $\beta$'yı $-\beta$ ile eşleştirince $\theta = -\beta^2 - \gamma^2 = b$ bulunur ve bu, $R$'nin $K$'daki bir köküdür. Yani $R$'nin $K$'da bir kökü vardır ve @thm:cgal-quartic, $G$'yi $V_4$ içine ya da $D_4$'ün bir eşleniğinin içine yerleştirir.
+2. Kökler $\pm\beta, \pm\gamma$ olup $\beta^2 + \gamma^2 = -b$. $\beta$'yı $-\beta$ ile eşleştirince $\theta = -\beta^2 - \gamma^2 = b$ bulunur ve bu, $R$'nin $K$'deki bir köküdür. Yani $R$'nin $K$'de bir kökü vardır ve @thm:cgal-quartic, $G$'yi $V_4$ içine ya da $D_4$'ün bir eşleniğinin içine yerleştirir.
 3. Eşleniklik farkıyla beş geçişli alt grup şunlardır: $S_4$, $A_4$, $D_4$, $C_4$ ve $V_4$. Bir 4-devir tek permütasyondur, bu yüzden $D_4$ ve $C_4$, $A_4$'ün içinde değildir. $A_4$'ün içinde olanlar $A_4$ ve $V_4$'tür.
 :::
 
@@ -33,20 +33,20 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cgal-chebotarev
-1. $x^4 + 1$'in grubu $V_4$'tür, bu yüzden @cor:cgal-frobenius-density gereğince yoğunluk $1/4$'tür. Bu polinom bir tek $p$ asalı modülünde ancak ve ancak $\mathbb{F}_p$, $x^4 + 1$'in bir kökünü, yani 8. dereceden ilkel bir birim kökü içeriyorsa parçalanır. Bu, $8 \mid p - 1$ olduğunda olur; yani bu asallar $p \equiv 1 \pmod 8$ olanlardır.
+1. $x^4 + 1$'in grubu $V_4$'tür, bu yüzden @cor:cgal-frobenius-density gereğince yoğunluk $1/4$'tür. Bu polinom, tek sayı olan bir $p$ asalı modülünde ancak ve ancak $\mathbb{F}_p$, $x^4 + 1$'in bir kökünü, yani 8. dereceden ilkel bir birim kökü içeriyorsa parçalanır. Bu, $8 \mid p - 1$ olduğunda olur; yani bu asallar $p \equiv 1 \pmod 8$ olanlardır.
 2. $A_3$ grubunda birim eleman ve iki tane 3-devir vardır. Bu yüzden $1\,1\,1$ örüntüsünün yoğunluğu $1/3$, $3$ örüntüsünün yoğunluğu $2/3$'tür ve $1\,2$ örüntüsü hiçbir zaman görülmez.
-3. @thm:cgal-dedekind gereğince $G$ bir 3-devir ve bir 4-devir içerir. Bu yüzden $12$, $\lvert G\rvert$'yi böler ve $G$ bir tek permütasyon içerir. $S_4$'ün bu özelliğe sahip tek alt grubu $S_4$'tür.
+3. @thm:cgal-dedekind gereğince $G$ bir 3-devir ve bir 4-devir içerir. Bu yüzden $12$, $\lvert G\rvert$'yi böler ve $G$ tek (yani çift olmayan) bir permütasyon içerir. $S_4$'ün bu özelliğe sahip tek alt grubu $S_4$'tür.
 :::
 
 ::: answer chk:cgal-resolvents
 1. Bir permütasyon ancak ve ancak $\{1, 2\}$ kümesini kendisine gönderiyorsa $x_1 + x_2$'yi sabit bırakır. Bu yüzden sabitleyen $\langle (12), (34) \rangle$ grubudur, mertebesi 4'tür ve $R_F$'nin derecesi $24/4 = 6$'dır. Kökleri, $\alpha_i + \alpha_j$ biçimindeki altı toplamdır.
 2. Hayır. @prop:cgal-resolvent-root gereğince basit bir rasyonel kök, $G$'yi $\langle (12), (34) \rangle$ grubunun bir eşleniğinin içine yerleştirirdi. Bu grup bir indeks çiftini bir arada tutar, bu yüzden geçişli değildir. Oysa indirgenemez bir dördüncü dereceden polinomun grubu geçişlidir.
-3. $k \mapsto 2k$ 4-devri $F_{20}$'dedir ve tek permütasyondur. Bu yüzden $F_{20} \not\subseteq A_5$ olur ve $F_{20} \cap A_5$ grubunun $F_{20}$ içindeki indeksi 2'dir, yani mertebesi 10'dur. Bu grup beş ötelemeyi ve $k \mapsto -k + b$ biçimindeki beş dönüşümü içerir. Bu dönüşümlerin her biri bir noktayı sabit bırakır ve iki çifti değiştirir, bu yüzden çifttir. Bu on dönüşüm beşgenin simetrileridir, yani $D_5$ grubudur.
+3. $k \mapsto 2k$ 4-devri $F_{20}$'dedir ve tek permütasyondur. Bu yüzden $F_{20} \not\subseteq A_5$ olur ve $F_{20} \cap A_5$ grubunun $F_{20}$ içindeki indeksi 2'dir, yani mertebesi 10'dur. Bu grup beş ötelemeyi ve $k \mapsto -k + b$ biçimindeki beş dönüşümü içerir. Bu dönüşümlerin her biri bir noktayı sabit bırakır ve iki çiftin her birinde iki noktanın yerini değiştirir, bu yüzden çift permütasyondur. Bu on dönüşüm beşgenin simetrileridir, yani $D_5$ grubudur.
 :::
 
 ::: answer chk:cgal-inverse
 1. Burada $A = C_5$, bu yüzden $r = 1$ ve $n_1 = 5$. $p \equiv 1 \pmod 5$ olan en küçük asal $p = 11$'dir. İspat, grubu $(\mathbb{Z}/11)^\times \cong C_{10}$ olan $\mathbb{Q}(\zeta_{11})$'i kullanır ve $E$'yi, mertebesi 2 olan alt grubunun sabit cismi olarak alır. Bu cisim, derecesi 5 olan $\mathbb{Q}(\zeta_{11} + \zeta_{11}^{-1})$'dir.
-2. $p_1 = p_2 = p$ olsaydı grup, bir tek $p$ asalı için devirli olan $(\mathbb{Z}/p)^\times$ ya da $(\mathbb{Z}/p^2)^\times$ olurdu. Devirli bir grubun bölüm grupları da devirlidir, bu yüzden $C_2 \times C_2$ bir bölüm grubu olamaz. İspat iki grubun çarpımına ihtiyaç duyar ve farklı asallar bunu @prop:rcrt-units-product ile sağlar.
+2. $p_1 = p_2 = p$ olsaydı grup, tek sayı olan bir $p$ asalı için devirli olan $(\mathbb{Z}/p)^\times$ ya da $(\mathbb{Z}/p^2)^\times$ olurdu. Devirli bir grubun bölüm grupları da devirlidir, bu yüzden $C_2 \times C_2$ bir bölüm grubu olamaz. İspat iki grubun çarpımına ihtiyaç duyar ve farklı asallar bunu @prop:rcrt-units-product ile sağlar.
 3. Evet. Genel dördüncü dereceden $x^4 - t_1x^3 + t_2x^2 - t_3x + t_4$ polinomundan $t = (0, 0, 0, 1)$ noktasında gelir ve grubu $V_4$'tür. Bu bir çelişki değildir. Hilbert'in teoremi, grubun pek çok özelleştirmede $S_4$ kaldığını söyler, hepsinde kaldığını söylemez.
 :::
 
@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: solution exr:cgal-x3-3x-3
 Burada $p = -3$ ve $q = 3$, bu yüzden $\Delta = 108 - 243 = -135 = -15 \cdot 3^2$. Kübik polinom 3 için Eisenstein ölçütüyle indirgenemezdir. Diskriminant bir kare değildir, bu yüzden $\mathbb{Q}$ üzerindeki grup $S_3$'tür. $\Delta < 0$ olduğu için bir gerçek kök vardır.
 
-$K = \mathbb{Q}(\sqrt{-15})$ üzerinde kübik polinom indirgenemez kalır, çünkü $K$'daki bir kök $\mathbb{Q}$ üzerinde en çok 2. dereceden olurdu. Şimdi $\Delta = (3\sqrt{-15})^2$, $K$'da bir karedir, bu yüzden $K$ üzerindeki grup $A_3$'tür.
+$K = \mathbb{Q}(\sqrt{-15})$ üzerinde kübik polinom indirgenemez kalır, çünkü $K$'deki bir kök $\mathbb{Q}$ üzerinde en çok 2. dereceden olurdu. Şimdi $\Delta = (3\sqrt{-15})^2$, $K$'de bir karedir, bu yüzden $K$ üzerindeki grup $A_3$'tür.
 :::
 
 ::: solution exr:cgal-x3-2-patterns
@@ -91,7 +91,7 @@ $L_1 = L_2$ olsaydı $\sigma$, $L_1$'i sabit bırakırdı, yani $L_2$'yi ve $f_2
 :::
 
 ::: solution exr:cgal-a4-patterns
-Diskriminant $576^2 = 2^{12} \cdot 3^4$'tür, bu yüzden @thm:cgal-dedekind teoreminde $p \geq 5$ olan her asal kullanılabilir. Grup $A_4$'tür ve elemanları birim eleman, sekiz tane 3-devir ve iki transpozisyonun üç çarpımıdır. Hiçbiri 4-devir değildir, bu yüzden örüntü hiçbir zaman $4$ değildir ve $f$, $p$ modülünde indirgenebilirdir. Örüntüler $1\,1\,1\,1$, $1\,3$ ve $2\,2$'dir ve @cor:cgal-frobenius-density gereğince yoğunlukları $1/12$, $2/3$ ve $1/4$'tür.
+Diskriminant $576^2 = 2^{12} \cdot 3^4$'tür, bu yüzden @thm:cgal-dedekind teoreminde $p \geq 5$ olan her asal kullanılabilir. Grup $A_4$'tür ve elemanları birim eleman, sekiz tane 3-devir ve iki transpozisyonun çarpımı olan üç elemandır. Hiçbiri 4-devir değildir, bu yüzden örüntü hiçbir zaman $4$ değildir ve $f$, $p$ modülünde indirgenebilirdir. Örüntüler $1\,1\,1\,1$, $1\,3$ ve $2\,2$'dir ve @cor:cgal-frobenius-density gereğince yoğunlukları $1/12$, $2/3$ ve $1/4$'tür.
 :::
 
 ::: solution exr:cgal-guess-from-shares
@@ -136,25 +136,25 @@ $n = 2$ için formül $-(4b - a^2) = a^2 - 4b$ verir. $n = 3$ için $-(27b^2 + 4
 :::
 
 ::: solution exr:cgal-sn-every-n
-1. Baş katsayı $-15 + 10 + 6 = 1$'dir. 2 modülünde $-15 \equiv 1$ ve $10 \equiv 6 \equiv 0$, bu yüzden $f \equiv f_2$. Aynı şekilde $f \equiv f_3 \pmod 3$ ve $f \equiv f_5 \pmod 5$. Her $\mathbb{F}_p$ üzerinde her dereceden indirgenemez polinomlar vardır (@thm:ffld-factor-xq), bu yüzden $f_2, f_3, f_5$ vardır. $f_5$ için $n - 2$'yi tek bir tek sayı olarak ya da $1 + (n - 3)$ olarak yazın ve farklı çarpanlar seçin.
-2. $f_2, f_3, f_5$'in her birinin kendi asalı modülünde farklı indirgenemez çarpanları vardır, bu yüzden orada farklı kökleri vardır ve $p = 2, 3, 5$ için $p \nmid \Delta(f)$. 2 modülünde örüntü $n$'dir, bu yüzden $f$ indirgenemezdir ve $G$ bir $n$-devir içerir. Yani $G$ geçişlidir. 3 modülünde örüntü $1\,(n - 1)$'dir ve bu bir $(n - 1)$-devir verir. 5 modülünde örüntü $2$ ve tek parçalardan oluşur; bu da bir 2-devri ve tek uzunluklu devirleri olan bir $\sigma$ verir. $m$, tek parçaların en küçük ortak katıysa $\sigma^m$ bir transpozisyondur.
+1. Baş katsayı $-15 + 10 + 6 = 1$'dir. 2 modülünde $-15 \equiv 1$ ve $10 \equiv 6 \equiv 0$, bu yüzden $f \equiv f_2$. Aynı şekilde $f \equiv f_3 \pmod 3$ ve $f \equiv f_5 \pmod 5$. Her $\mathbb{F}_p$ üzerinde her dereceden indirgenemez polinomlar vardır (@thm:ffld-factor-xq), bu yüzden $f_2, f_3, f_5$ vardır. $f_5$ için $n - 2$'yi tek sayı olan bir parça olarak ya da $1 + (n - 3)$ olarak yazın ve farklı çarpanlar seçin.
+2. $f_2, f_3, f_5$'in her birinin kendi asalı modülünde farklı indirgenemez çarpanları vardır, bu yüzden orada farklı kökleri vardır ve $p = 2, 3, 5$ için $p \nmid \Delta(f)$. 2 modülünde örüntü $n$'dir, bu yüzden $f$ indirgenemezdir ve $G$ bir $n$-devir içerir. Yani $G$ geçişlidir. 3 modülünde örüntü $1\,(n - 1)$'dir ve bu bir $(n - 1)$-devir verir. 5 modülünde örüntü $2$ ile tek sayı olan parçalardan oluşur; bu da bir 2-devri ve uzunlukları tek sayı olan devirleri bulunan bir $\sigma$ verir. $m$, tek sayı olan parçaların en küçük ortak katıysa $\sigma^m$ bir transpozisyondur.
 3. $(n - 1)$-devir bir $i$ noktasını sabit bırakır ve diğerlerini tek devirde hareket ettirir. Bu yüzden $i$'nin sabitleyeni diğer noktalarda geçişlidir ve $G$'nin geçişliliğiyle birlikte $G$, farklı noktaların sıralı ikililerinde geçişli olur. $(jk)$ transpozisyonunu, $j, k$'yi herhangi $j', k'$ noktalarına gönderen bir elemanla eşleyince $(j'k')$ bulunur. Yani $G$ her transpozisyonu içerir ve @prop:alt-transpositions-generate gereğince $G = S_n$.
 :::
 
 ::: solution exr:cgal-q8
-1. $N$, $K$'dan $\mathbb{Q}(\sqrt 3)$'e norm olsun; yani bir elemanın ve onun $s$ altındaki görüntüsünün çarpımı. O zaman $N(u) = (2 + \sqrt 2)(2 - \sqrt 2)(3 + \sqrt 3)^2 = 2(3 + \sqrt 3)^2$. $u = w^2$ ve $w \in K$ olsaydı $N(u) = N(w)^2$, $\mathbb{Q}(\sqrt 3)$'te bir kare olurdu. O zaman 2, $\mathbb{Q}(\sqrt 3)$'te bir kare olurdu ve bu yanlıştır. Bu yüzden $x^2 - u$, $K$ üzerinde indirgenemezdir ve $[L : \mathbb{Q}] = 8$.
+1. $N$, $K$'den $\mathbb{Q}(\sqrt 3)$'e norm olsun; yani bir elemanın ve onun $s$ altındaki görüntüsünün çarpımı. O zaman $N(u) = (2 + \sqrt 2)(2 - \sqrt 2)(3 + \sqrt 3)^2 = 2(3 + \sqrt 3)^2$. $u = w^2$ ve $w \in K$ olsaydı $N(u) = N(w)^2$, $\mathbb{Q}(\sqrt 3)$'te bir kare olurdu. O zaman 2, $\mathbb{Q}(\sqrt 3)$'te bir kare olurdu ve bu yanlıştır. Bu yüzden $x^2 - u$, $K$ üzerinde indirgenemezdir ve $[L : \mathbb{Q}] = 8$.
 2. $t$, $\sqrt 3$'ün işaretini değiştirsin. O zaman $u\,s(u) = 2(3 + \sqrt 3)^2$, $u\,t(u) = 6(2 + \sqrt 2)^2$ ve $u\,st(u) = 12$. Bu yüzden şunlar bulunur:
 $$ s(u) = \Big(\frac{\sqrt 2(3 + \sqrt 3)}{a}\Big)^2, \quad t(u) = \Big(\frac{\sqrt 6(2 + \sqrt 2)}{a}\Big)^2, \quad st(u) = \Big(\frac{2\sqrt 3}{a}\Big)^2 . $$
 $a$'nın $\mathbb{Q}$ üzerindeki minimal polinomunun kökleri $\pm\sqrt{u}$ ve $u$'nun eşleniklerinin karekökleridir. Hepsi $L$'dedir ve derece nedeniyle $K \subseteq \mathbb{Q}(a)$ olduğundan $L = \mathbb{Q}(a)$. Bu yüzden $L$ bir parçalanma cismidir ve $L/\mathbb{Q}$ bir Galois genişlemesidir.
 3. $K$ üzerinde $s$'ye kısıtlanan bir $\rho$ elemanı $a$'yı $s(u)$'nun bir karekökü olan bir elemana gönderir, bu yüzden $\varepsilon = \pm 1$ için $\rho(a) = \varepsilon\sqrt 2(3 + \sqrt 3)/a$ olur. O zaman şu bulunur:
 $$ \rho^2(a) = \frac{\varepsilon\rho(\sqrt 2)(3 + \sqrt 3)}{\rho(a)} = \frac{-\varepsilon\sqrt 2(3 + \sqrt 3)\,a}{\varepsilon\sqrt 2(3 + \sqrt 3)} = -a . $$
-Aynı hesap $t$ ve $st$ için de geçerlidir, çünkü $t$ ve $st$ formüllerdeki $\sqrt 6$ ve $\sqrt 3$'ün işaretini değiştirir. Bu yüzden $K$'yı hareket ettiren altı elemanın hepsinin karesi, $K$'yı sabit bırakan $z\colon a \mapsto -a$ dönüşümüdür. Grubun mertebesi 8'dir ve mertebesi 2 olan tek elemanı $z$'dir. Mertebesi 4 olan altı elemanı vardır ve mertebesi 8 olan elemanı yoktur, bu yüzden devirli değildir. Mertebesi 2 olan tek bir elemanı bulunan, mertebesi 8 olan gruplar $C_8$ ve $Q_8$'dir, bu yüzden grup $Q_8$'dir.
+Aynı hesap $t$ ve $st$ için de geçerlidir, çünkü $t$ ve $st$ formüllerdeki $\sqrt 6$ ve $\sqrt 3$'ün işaretini değiştirir. Bu yüzden $K$'yi hareket ettiren altı elemanın hepsinin karesi, $K$'yi sabit bırakan $z\colon a \mapsto -a$ dönüşümüdür. Grubun mertebesi 8'dir ve mertebesi 2 olan tek elemanı $z$'dir. Mertebesi 4 olan altı elemanı vardır ve mertebesi 8 olan elemanı yoktur, bu yüzden devirli değildir. Mertebesi 2 olan tek bir elemanı bulunan, mertebesi 8 olan gruplar $C_8$ ve $Q_8$'dir, bu yüzden grup $Q_8$'dir.
 :::
 
 ::: solution exr:cgal-stickelberger
-$p \nmid \Delta(f)$ olduğundan $\bar f$ indirgemesinin, $\mathbb{F}_p$ üzerindeki bir $\bar L$ parçalanma cisminde farklı kökleri vardır. $\operatorname{Gal}(\bar L/\mathbb{F}_p)$ grubu $x \mapsto x^p$ ile üretilir (@thm:ffld-galois-cyclic). Bu dönüşüm, $k$ dereceli her indirgenemez çarpanın köklerini tek bir $k$-devirde permüte eder, bu yüzden işareti $(-1)^{n-r}$'dir. @thm:cgal-discriminant-square teoreminin ispatı, $\bar\delta \neq -\bar\delta$ olduğundan, bir elemanın ancak ve ancak çift ise $\bar\delta$'yı sabit bıraktığını gösterir. Bu yüzden $\Delta(f) \bmod p = \bar\delta^2$, ancak ve ancak $\bar\delta \in \mathbb{F}_p$ ise, yani ancak ve ancak $n - r$ çift ise $\mathbb{F}_p$'de bir karedir.
+$p \nmid \Delta(f)$ olduğundan $\bar f$ indirgemesinin, $\mathbb{F}_p$ üzerindeki bir $\bar L$ parçalanma cisminde farklı kökleri vardır. $\operatorname{Gal}(\bar L/\mathbb{F}_p)$ grubu $x \mapsto x^p$ ile üretilir (@thm:ffld-galois-cyclic). Bu dönüşüm, $k$ dereceli her indirgenemez çarpanın köklerini tek bir $k$-devirde permüte eder, bu yüzden işareti $(-1)^{n-r}$'dir. @thm:cgal-discriminant-square teoreminin ispatı, $\bar\delta \neq -\bar\delta$ olduğundan, bir elemanın ancak ve ancak çift permütasyon ise $\bar\delta$'yı sabit bıraktığını gösterir. Bu yüzden $\Delta(f) \bmod p = \bar\delta^2$, ancak ve ancak $\bar\delta \in \mathbb{F}_p$ ise, yani ancak ve ancak $n - r$ çift ise $\mathbb{F}_p$'de bir karedir.
 
-$x^3 - 2$ için $\Delta = -108$. 5 modülünde $-108 \equiv 2$ bir kare değildir ve $x^3 - 2 = (x + 2)(x^2 - 2x - 1)$ için $r = 2$, yani $n - r = 1$ tektir. 7 modülünde $-108 \equiv 4 = 2^2$ ve $x^3 - 2$ indirgenemezdir, bu yüzden $r = 1$ ve $n - r = 2$ çifttir.
+$x^3 - 2$ için $\Delta = -108$. 5 modülünde $-108 \equiv 2$ bir kare değildir ve $x^3 - 2 = (x + 2)(x^2 - 2x - 1)$ için $r = 2$, yani $n - r = 1$ tek sayıdır. 7 modülünde $-108 \equiv 4 = 2^2$ ve $x^3 - 2$ indirgenemezdir, bu yüzden $r = 1$ ve $n - r = 2$ çifttir.
 :::
 
 ::: solution exr:cgal-frobenius-divisions

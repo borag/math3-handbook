@@ -35,17 +35,17 @@ $\sigma \colon K \to K'$ dönüşümünü $\tau \colon K(\alpha) \to K'(\alpha')
 :::
 
 ::: example ex:splf-cbrt2-embeddings (Q(∛2) cisminden çıkan üç dönüşüm)
-$K = K' = \mathbb{Q}$ olsun, $\sigma$ birim dönüşüm olsun, $\alpha = \theta = \sqrt[3]{2}$ olsun ve $M = \mathbb{C}$ olsun. $m^\sigma = x^3 - 2$ polinomunun $\mathbb{C}$ içinde üç farklı kökü vardır, dolayısıyla $\mathbb{Q}(\theta) \to \mathbb{C}$ biçiminde tam üç homomorfizma vardır. Bunlar $\theta$ elemanını $\theta$, $\omega\theta$ ve $\omega^2\theta$ elemanlarına götürür. Yalnızca birincisinin görüntüsü $\mathbb{R}$ içindedir. $M = \mathbb{R}$ alındığında bir homomorfizma vardır, çünkü $x^3 - 2$ polinomunun bir gerçek kökü vardır.
+$K = K' = \mathbb{Q}$ olsun, $\sigma$ birim dönüşüm olsun, $\alpha = \theta = \sqrt[3]{2}$ olsun ve $M = \mathbb{C}$ olsun. $m^\sigma = x^3 - 2$ polinomunun $\mathbb{C}$ içinde üç farklı kökü vardır, dolayısıyla $\mathbb{Q}(\theta) \to \mathbb{C}$ biçiminde tam üç homomorfizma vardır. Bunlar $\theta$ elemanını $\theta$, $\omega\theta$ ve $\omega^2\theta$ elemanlarına götürür. Yalnızca birincisinin görüntüsü $\mathbb{R}$ içindedir. $M = \mathbb{R}$ alındığında tek bir homomorfizma vardır, çünkü $x^3 - 2$ polinomunun tek bir gerçek kökü vardır.
 :::
 
 ::: example ex:splf-sqrt2-sqrt3-extend (Bir eşlenik almayı genişletmek)
-$K = K' = \mathbb{Q}(\sqrt 2)$ olsun ve $\sigma$, $a + b\sqrt 2 \mapsto a - b\sqrt 2$ eşlenik alma dönüşümü olsun. Bu bir izomorfizmadır, çünkü $\sqrt 2$ ve $-\sqrt 2$ sayılarının ikisi de $x^2 - 2$ polinomunun köküdür (@thm:splf-extension, $\mathbb{Q}$ üzerinde). $\sqrt 3$ sayısının $K$ üzerindeki minimal polinomu $x^2 - 3$ polinomudur, çünkü $\sqrt 3 \notin \mathbb{Q}(\sqrt 2)$ ve $(x^2 - 3)^\sigma = x^2 - 3$. Kökleri $\pm\sqrt 3$, $\sigma$ dönüşümünün $\mathbb{Q}(\sqrt 2, \sqrt 3)$ cismine iki genişlemesini verir:
+$K = K' = \mathbb{Q}(\sqrt 2)$ olsun ve $\sigma$, $a + b\sqrt 2 \mapsto a - b\sqrt 2$ eşlenik alma dönüşümü olsun. Bu bir izomorfizmadır, çünkü $\sqrt 2$ ve $-\sqrt 2$ sayılarının ikisi de $x^2 - 2$ polinomunun köküdür (@thm:splf-extension, $\mathbb{Q}$ üzerinde). $\sqrt 3$ sayısının $K$ üzerindeki minimal polinomu $x^2 - 3$ polinomudur, çünkü $\sqrt 3 \notin \mathbb{Q}(\sqrt 2)$ olur. Ayrıca $(x^2 - 3)^\sigma = x^2 - 3$ olur. Kökleri $\pm\sqrt 3$, $\sigma$ dönüşümünün $\mathbb{Q}(\sqrt 2, \sqrt 3)$ cismine iki genişlemesini verir:
 $$ \sqrt 2 \mapsto -\sqrt 2, \ \sqrt 3 \mapsto \sqrt 3 \qquad\text{ve}\qquad \sqrt 2 \mapsto -\sqrt 2, \ \sqrt 3 \mapsto -\sqrt 3 . $$
 $K$ cisminin birim dönüşümünün iki genişlemesiyle birlikte bu, $\mathbb{Q}$'yu sabit bırakan dört $\mathbb{Q}(\sqrt 2, \sqrt 3) \to \mathbb{Q}(\sqrt 2, \sqrt 3)$ dönüşümü verir. @sec:splf-automorphisms içinde başka dönüşüm olmadığı gösterilir.
 :::
 
 ::: pitfall pit:splf-root-of-image (Görüntü, görüntü polinomunun bir kökü olmalıdır)
-$\alpha'$ kökü $m$ polinomunun değil, $m^\sigma$ polinomunun kökü olmalıdır. $K = \mathbb{Q}(\sqrt 2)$ olsun, $\sigma$ eşlenik alma dönüşümü olsun ve $\alpha$, $m = x^2 - \sqrt 2$ polinomunun bir kökü olsun. O zaman $m^\sigma = x^2 + \sqrt 2$ olur. $\sigma$ dönüşümünün bir genişlemesi $\alpha$ elemanını $-\sqrt 2$ sayısının bir karekökine götürmelidir, $\pm\alpha$ elemanlarına değil. $\alpha \mapsto \alpha$ göndermesi $\sigma(\sqrt 2) = \sigma(\alpha^2) = \alpha^2 = \sqrt 2$ sonucunu verir ve bu bir çelişkidir.
+$\alpha'$ kökü $m$ polinomunun değil, $m^\sigma$ polinomunun kökü olmalıdır. $K = \mathbb{Q}(\sqrt 2)$ olsun, $\sigma$ eşlenik alma dönüşümü olsun ve $\alpha$, $m = x^2 - \sqrt 2$ polinomunun bir kökü olsun. O zaman $m^\sigma = x^2 + \sqrt 2$ olur. $\sigma$ dönüşümünün bir genişlemesi $\alpha$ elemanını $-\sqrt 2$ sayısının bir kareköküne götürmelidir, $\pm\alpha$ elemanlarına değil. $\alpha \mapsto \alpha$ göndermesi $\sigma(\sqrt 2) = \sigma(\alpha^2) = \alpha^2 = \sqrt 2$ sonucunu verir ve bu bir çelişkidir.
 :::
 
 ::: check chk:splf-extend

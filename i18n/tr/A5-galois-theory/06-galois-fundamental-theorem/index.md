@@ -9,14 +9,14 @@ reviewed_by: ""
 $L = \mathbb{Q}(\sqrt 2, \sqrt 3)$ cisminin $\mathbb{Q}$ üzerinde dört otomorfizması vardır ve $\mathbb{Q}$ ile $L$ arasında beş cisim bulunur. Dört otomorfizmadan oluşan grubun beş alt grubu vardır. Bu bir rastlantı değildir. Her alt grup $L$'nin bazı elemanlarını sabit bırakır ve bu elemanlar beş cisimden birini oluşturur. Her cisim otomorfizmaların bir kısmı tarafından sabit bırakılır ve bunlar beş alt gruptan birini oluşturur. İki dönüşüm birbirinin tersidir ve alt grupların resmini baş aşağı çevirir (@fig:ftgt-opening).
 
 ::: figure fig:ftgt-opening {fig=a5-ftgt-opening width=0.95}
-Solda: $V_4 = \operatorname{Gal}(\mathbb{Q}(\sqrt 2, \sqrt 3)/\mathbb{Q})$ grubunun beş alt grubu, en üstte aşikâr grup var. Sağda: $\mathbb{Q}$ ile $L = \mathbb{Q}(\sqrt 2, \sqrt 3)$ arasındaki beş cisim, en üstte $L$ var. Bir $H$ alt grubu, sabit bıraktığı elemanların $L^H$ cismine gider. Bir $E$ cismi ise onu sabit bırakan otomorfizmaların $\operatorname{Gal}(L/E)$ grubuna gider. Her kenar 2 ile işaretlidir: solda bir indeks, sağda bir derece.
+Solda: $V_4 = \operatorname{Gal}(\mathbb{Q}(\sqrt 2, \sqrt 3)/\mathbb{Q})$ grubunun beş alt grubu, en üstte aşikâr grup var. Sağda: $\mathbb{Q}$ ile $L = \mathbb{Q}(\sqrt 2, \sqrt 3)$ arasındaki beş cisim, en üstte $L$ var. Bir $H$ alt grubu, sabit bıraktığı elemanların $L^H$ cismine gider. Bir $E$ cismi ise onu sabit bırakan otomorfizmaların $\operatorname{Gal}(L/E)$ grubuna gider. Her ayrıt 2 ile işaretlidir: solda bir indeks, sağda bir derece.
 :::
 
-Temel teorem, aynı durumun normal ve ayrılabilir her sonlu genişleme için geçerli olduğunu söyler. Bu genişlemeler Galois genişlemeleridir ve otomorfizma grupları da Galois gruplarıdır. O zaman bir Galois genişlemesinin ara cisimleri, bir sonlu grubun alt gruplarıyla birebir eşleşir. Dereceler indekslere dönüşür ve taban cisim üzerinde Galois olan cisimler normal alt gruplara dönüşür. “$L$ içinde $\mathbb{Q}$ üzerinde 2. dereceden bir cisim var mı?” gibi cisimlerle ilgili bir soru, bir sonlu grupla ilgili bir soruya dönüşür. Bunu alt grupları sıralayarak çözebilirsiniz.
+Temel teorem, aynı durumun normal ve ayrılabilir her sonlu genişleme için geçerli olduğunu söyler. Bu genişlemeler Galois genişlemeleridir ve otomorfizma grupları da Galois gruplarıdır. O zaman bir Galois genişlemesinin ara cisimleri, bir sonlu grubun alt gruplarıyla birebir eşleşir. Dereceler indekslere dönüşür ve taban cisim üzerinde Galois olan cisimler normal alt gruplara dönüşür. “$L$ içinde $\mathbb{Q}$ üzerinde 2. dereceden bir cisim var mı?” gibi cisimlerle ilgili bir soru, bir sonlu grupla ilgili bir soruya dönüşür. Bunu alt grupları listeleyerek çözebilirsiniz.
 
 İspat için iki araç gerekir. Birincisi, farklı otomorfizmaların doğrusal bağımsız olduğunu söyleyen Dedekind teoremidir. İkincisi, $L$'nin otomorfizmalarından oluşan sonlu bir $H$ grubunun, $[L : L^H] = \lvert H\rvert$ olan bir $L^H$ cismini sabit bıraktığını söyleyen Artin teoremidir. Bunlarla, Bölüm 4'teki otomorfizma sayımı bir Galois genişlemesinin dört denk tanımına dönüşür ve temel teorem bir sayfada elde edilir.
 
-Sonra örnekler gelir. $\mathbb{Q}(\sqrt 2, \sqrt 3)$ ve $\mathbb{Q}(\sqrt[3]{2}, \omega)$ genişlemelerinin cisimleri, burada $\omega = e^{2\pi i/3}$, her biri için bir üreteç ve bir minimal polinomla birlikte sıralanır. Bunlar bir yörünge üzerinden alınan toplamla bulunur. $x^4 - 2$ polinomunun parçalanma cismi 8. derecedendir ve Galois grubu dihedral gruptur. Bu cismin on ara cismi vardır ve onunu da buluruz. Bölüm üç sonuçla biter. Cebirin temel teoremini Sylow teoreminden ispatlar ve Bölüm 3'te açık bırakılan çizilebilir sayılar ölçütünü tamamlar. Son olarak bileşik cisimlerin Galois gruplarını hesaplar.
+Sonra örnekler gelir. $\omega = e^{2\pi i/3}$ olmak üzere, $\mathbb{Q}(\sqrt 2, \sqrt 3)$ ve $\mathbb{Q}(\sqrt[3]{2}, \omega)$ genişlemelerinin cisimleri, her biri için bir üreteç ve bir minimal polinomla birlikte listelenir. Bunlar bir yörünge üzerinden alınan toplamla bulunur. $x^4 - 2$ polinomunun parçalanma cismi 8. derecedendir ve Galois grubu dihedral gruptur. Bu cismin on ara cismi vardır ve onunu da buluruz. Bölüm üç sonuçla biter. Cebirin temel teoremini Sylow teoreminden ispatlar ve Bölüm 3'te açık bırakılan çizilebilir sayılar ölçütünü tamamlar. Son olarak bileşik cisimlerin Galois gruplarını hesaplar.
 
 ## Hedefler
 
@@ -24,8 +24,8 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir parçalanma cisminin Galois grubunu köklerin permütasyonlarından oluşan bir grup olarak hesaplamak ve grubun geçişli etki edip etmediğini söylemek;
 - bir alt grubun sabit cismini bulmak ve derecesini bulmak için Artin teoremini kullanmak;
-- bir sonlu genişlemenin Galois olup olmadığına dört denk koşuldan biriyle karar vermek;
-- temel teoremi ifade etmek ve ispatlamak, onunla bir Galois genişlemesinin bütün ara cisimlerini sıralamak;
+- bir sonlu genişlemenin Galois olup olmadığına dört denk koşuldan herhangi biriyle karar vermek;
+- temel teoremi ifade etmek ve ispatlamak, onunla bir Galois genişlemesinin bütün ara cisimlerini listelemek;
 - her ara cisim için bir yörünge üzerinden alınan toplamla bir üreteç ve bir minimal polinom bulmak;
 - hangi ara cisimlerin taban cisim üzerinde Galois olduğuna karar vermek ve Galois gruplarını bölüm grupları olarak bulmak;
 - cebirin temel teoremini ve çizilebilir sayılar ölçütünü temel teoremden ispatlamak.

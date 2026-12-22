@@ -21,9 +21,9 @@ $S_4$, $A_4$ ve $V_4$, $S_4$'te normaldir. $D_4$ ve $C_4$'ün her birinin üç e
 ::: proof
 $H$ geçişli olsun. 1'in yörüngesi 4 elemanlıdır, bu yüzden yörünge-sabitleyen teoremi gereğince $4$, $\lvert H\rvert$'yi böler ve $\lvert H\rvert \in \{4, 8, 12, 24\}$ olur.
 
-Mertebe 24 ise $S_4$ elde edilir. Mertebesi 12 olan bir alt grubun indeksi 2'dir, bu yüzden normaldir ve her elemanın karesini içerir. Bir 3-devirin karesi bir 3-devirdir ve sekiz 3-devir $A_4$'ü üretir, bu yüzden alt grup $A_4$'tür. Mertebesi 8 olan bir alt grup bir Sylow 2-alt grubudur. Bunlar birbirine eşleniktir ve $D_4$ bunlardan biridir; üç eşlenik, $\{12 \mid 34\}$, $\{13 \mid 24\}$ ve $\{14 \mid 23\}$ eşleştirmelerini koruyan gruplardır.
+Mertebe 24 ise $S_4$ elde edilir. Mertebesi 12 olan bir alt grubun indeksi 2'dir, bu yüzden normaldir ve her elemanın karesini içerir. Bir 3-devrin karesi bir 3-devirdir ve sekiz 3-devir $A_4$'ü üretir, bu yüzden alt grup $A_4$'tür. Mertebesi 8 olan bir alt grup bir Sylow 2-alt grubudur. Bunlar birbirine eşleniktir ve $D_4$ bunlardan biridir; üç eşlenik, $\{12 \mid 34\}$, $\{13 \mid 24\}$ ve $\{14 \mid 23\}$ eşleştirmelerini koruyan gruplardır.
 
-Mertebe 4 ise bir devirli grup ya da bir Klein dörtlü grubu elde edilir. Mertebesi 4 olan bir devirli alt grup bir 4-devir ile üretilir. Her 4-devir geçişlidir ve altı tane 4-devir üç alt grup verir, bunlar $C_4$'ün eşlenikleridir. Bir Klein dörtlü grubunda mertebesi 2 olan elemanlar birbiriyle değişmelidir. İki transpozisyon ancak ve ancak ayrık ise değişir ve bir transpozisyon yalnızca bir çift transpozisyonla, onu içerenle değişir. Böylece Klein dörtlü grupları $V_4$ ve $\langle (ab), (cd) \rangle$ biçimindeki üç gruptur. Son üçünün her birinin $\{a, b\}$ ve $\{c, d\}$ diye iki yörüngesi vardır, bu yüzden yalnızca $V_4$ geçişlidir.
+Mertebe 4 ise bir devirli grup ya da bir Klein dörtlü grubu elde edilir. Mertebesi 4 olan bir devirli alt grup bir 4-devir ile üretilir. Her 4-devir geçişlidir ve altı tane 4-devir üç alt grup verir, bunlar $C_4$'ün eşlenikleridir. Bir Klein dörtlü grubunda mertebesi 2 olan elemanlar birbiriyle değişmelidir. İki transpozisyon ancak ve ancak ayrık ise birbiriyle değişmelidir ve bir transpozisyon yalnızca bir çift transpozisyonla, kendisini içerenle, değişmelidir. Böylece Klein dörtlü grupları $V_4$ ve $\langle (ab), (cd) \rangle$ biçimindeki üç gruptur. Son üçünün her birinin $\{a, b\}$ ve $\{c, d\}$ diye iki yörüngesi vardır, bu yüzden yalnızca $V_4$ geçişlidir.
 :::
 
 ## Kübik rezolvent
@@ -36,16 +36,16 @@ $$ \theta_1 = \alpha_1\alpha_2 + \alpha_3\alpha_4, \qquad \theta_2 = \alpha_1\al
 $R = (x - \theta_1)(x - \theta_2)(x - \theta_3)$ polinomuna $f$'nin **kübik rezolvent**i (resolvent cubic) denir.
 :::
 
-Köklerin bir permütasyonu üç eşleştirmeyi permüte eder, dolayısıyla $\theta_i$'leri de permüte eder. Bu yüzden $R$'nin katsayıları köklerde simetriktir ve @cor:splf-symmetric-roots gereğince $K$'dadır. Bunları temel simetrik polinomlarla açınca şu bulunur:
+Köklerin bir permütasyonu üç eşleştirmeyi permüte eder, dolayısıyla $\theta_i$'leri de permüte eder. Bu yüzden $R$'nin katsayıları köklerde simetriktir ve @cor:splf-symmetric-roots gereğince $K$'dedir. Bunları temel simetrik polinomlarla açınca şu bulunur:
 $$ R = x^3 - bx^2 + (ac - 4d)x - (a^2d - 4bd + c^2) . $$
 $x^4 + px^2 + qx + r$ için bu, $x^3 - px^2 - 4rx + 4pr - q^2$ olur. Bölüm 8'deki @exr:kumm-lagrange-quartic alıştırması aynı kübikle, aynı köklerle karşılaşmıştı. Orada bu kübik, @thm:kumm-quartic içindeki $\theta_i$'ler için $p - \theta_i$ olarak yazılmıştı.
 
 ::: theorem thm:cgal-quartic (Bir dördüncü dereceden polinomun grubu)
-$K$'nın karakteristiği 0 olsun ve $f \in K[x]$ monik, indirgenemez bir dördüncü dereceden polinom olsun. Diskriminantı $\Delta$, kübik rezolventi $R$ ve grubu $G$ olsun. O zaman $R$'nin kökleri farklıdır, $\Delta(R) = \Delta$ olur ve:
+$K$'nin karakteristiği 0 olsun ve $f \in K[x]$ monik, indirgenemez bir dördüncü dereceden polinom olsun. Diskriminantı $\Delta$, kübik rezolventi $R$ ve grubu $G$ olsun. O zaman $R$'nin kökleri farklıdır, $\Delta(R) = \Delta$ olur ve:
 
-1. $R$'nin $K$'da kökü yoksa, $\Delta$, $K$'da bir kare ise $G = A_4$, değilse $G = S_4$ olur;
+1. $R$'nin $K$'de kökü yoksa, $\Delta$, $K$'de bir kare ise $G = A_4$, değilse $G = S_4$ olur;
 2. $R$, $K$ üzerinde doğrusal çarpanlara parçalanıyorsa $G = V_4$ olur;
-3. $R$'nin $K$'da tek bir kökü varsa $G$, $D_4$ ya da $C_4$ olur.
+3. $R$'nin $K$'de tek bir kökü varsa $G$, $D_4$ ya da $C_4$ olur.
 :::
 
 ::: proof
@@ -55,17 +55,17 @@ Sağdaki altı çarpan, işaret farkıyla köklerin altı farkıdır. Bu yüzden
 
 Her $\sigma \in S_4$ üç eşleştirmeyi permüte eder ve bu, bir $S_4 \to S_3$ homomorfizması verir. Çekirdeği, her eşleştirmeyi koruyan elemanlardan oluşan $V_4$'tür. $\{12 \mid 34\}$ eşleştirmesinin sabitleyeni $D_4$'tür. $\theta_i$'ler farklı olduğundan, $\sigma \in G$ elemanı $\theta_1$'i ancak ve ancak $\sigma \in D_4$ ise sabit bırakır, üçünü birden ancak ve ancak $\sigma \in V_4$ ise sabit bırakır. Ayrıca $G$ geçişlidir (@prop:ftgt-transitive), dolayısıyla @prop:cgal-transitive-s4 içindeki gruplardan biridir.
 
-1. $K$'da kökü olmayan bir kübik indirgenemezdir, bu yüzden $G$, $\theta_i$'leri geçişli olarak permüte eder. O zaman 3, $\lvert G\rvert$'yi böler, 4 de böler, dolayısıyla $\lvert G\rvert$ 12 ya da 24'tür. Grup $A_4$ ya da $S_4$'tür ve @thm:cgal-discriminant-square karar verir.
-2. Her $\theta_i$, $K$'dadır, bu yüzden $G$ üçünü de sabit bırakır ve $G \subseteq V_4$ olur. Geçişlilikten $G = V_4$ çıkar.
+1. $K$'de kökü olmayan bir kübik indirgenemezdir, bu yüzden $G$, $\theta_i$'leri geçişli olarak permüte eder. O zaman 3, $\lvert G\rvert$'yi böler, 4 de böler, dolayısıyla $\lvert G\rvert$ 12 ya da 24'tür. Grup $A_4$ ya da $S_4$'tür ve @thm:cgal-discriminant-square karar verir.
+2. Her $\theta_i$, $K$'dedir, bu yüzden $G$ üçünü de sabit bırakır ve $G \subseteq V_4$ olur. Geçişlilikten $G = V_4$ çıkar.
 3. Kökleri, $\theta_1 \in K$ olacak biçimde numaralayın. O zaman $G$, $\theta_1$'i sabit bırakır, dolayısıyla $G \subseteq D_4$ olur. $\theta_2 \notin K$ olduğundan $G \not\subseteq V_4$ olur. $D_4$'ün mertebesi 4 olan alt grupları $C_4$, $V_4$ ve $\langle (12), (34) \rangle$ gruplarıdır ve sonuncusu geçişli değildir. Böylece $G$, $D_4$ ya da $C_4$'tür.
 
-$K[x]$'ta, $K$'da iki kökü olan bir kübiğin üçüncü kökü de $K$'dadır, çünkü köklerin toplamı $K$'dadır. Böylece üç durum her $R$'yi kapsar.
+$K[x]$'ta, $K$'de iki kökü olan bir kübiğin üçüncü kökü de $K$'dedır, çünkü köklerin toplamı $K$'dedır. Böylece üç durum her $R$'yi kapsar.
 :::
 
-3\. durum için bir test daha gerekir. $C_4$'te $(1324)^2 = (12)(34)$ elemanı çifttir, mertebesi 4 olan öbür elemanlar ise tektir.
+3\. durum için bir test daha gerekir. $C_4$'te $(1324)^2 = (12)(34)$ elemanı çift permütasyondur, mertebesi 4 olan öbür elemanlar ise tek permütasyondur.
 
 ::: proposition prop:cgal-c4-d4 (C4'ü D4'ten ayırmak)
-@thm:cgal-quartic içindeki 3. durumda $t \in K$, $R$'nin kökü olsun. O zaman $\Delta$, $K$'da bir kare değildir. Bir $u \in K$ elemanına, $u = 0$ ise ya da $u$ veya $u\Delta$, $K$'da bir kare ise iyi deyin. O zaman ancak ve ancak $t^2 - 4d$ ve $a^2 - 4(b - t)$ ikisi de iyi ise $G = C_4$ olur. Bu da ancak ve ancak $f$ polinomu $K(\sqrt\Delta)$ üzerinde çarpanlarına ayrılıyorsa olur.
+@thm:cgal-quartic içindeki 3. durumda $t \in K$, $R$'nin kökü olsun. O zaman $\Delta$, $K$'de bir kare değildir. Bir $u \in K$ elemanına, $u = 0$ ise ya da $u$ veya $u\Delta$, $K$'de bir kare ise iyi deyin. O zaman ancak ve ancak $t^2 - 4d$ ve $a^2 - 4(b - t)$ ikisi de iyi ise $G = C_4$ olur. Bu da ancak ve ancak $f$ polinomu $K(\sqrt\Delta)$ üzerinde çarpanlarına ayrılıyorsa olur.
 :::
 
 ::: proof
@@ -81,7 +81,7 @@ $G = D_4$ ise $G \cap A_4 = V_4$ olur ve bu geçişlidir, dolayısıyla @prop:ft
 Testin tamamı @fig:cgal-quartic-table içindeki resme sığar; her yaprakta bir örnek vardır.
 
 ::: figure fig:cgal-quartic-table {fig=a5-cgal-quartic-table width=0.95}
-İndirgenemez bir dördüncü dereceden $f$ polinomunun grubu, kübik rezolventi $R$ ve diskriminantı $\Delta$ ile bulunur. $R$'nin $K$'daki kök sayısı dalı seçer. Sol dalda $\Delta$ karar verir, orta dalda $G = V_4$'tür. Tek kök varsa, $f$ polinomu $K(\sqrt\Delta)$ üzerinde çarpanlarına ayrılıyorsa $G = C_4$, aksi hâlde $G = D_4$'tür (@prop:cgal-c4-d4).
+İndirgenemez bir dördüncü dereceden $f$ polinomunun grubu, kübik rezolventi $R$ ve diskriminantı $\Delta$ ile bulunur. $R$'nin $K$'deki kök sayısı dalı seçer. Sol dalda $\Delta$ karar verir, orta dalda $G = V_4$'tür. Tek kök varsa, $f$ polinomu $K(\sqrt\Delta)$ üzerinde çarpanlarına ayrılıyorsa $G = C_4$, aksi hâlde $G = D_4$'tür (@prop:cgal-c4-d4).
 :::
 
 ::: algorithm alg:cgal-quartic (Q üzerinde indirgenemez bir dördüncü dereceden polinomun grubu)

@@ -31,7 +31,7 @@ $q$ bir asal kuvveti olsun.
 Madde 3'teki test yalnızca $q - 1$'i bölen asallara ihtiyaç duyar ve her asal için tek bir kuvvet hesaplar. Rastgele bir eleman $\varphi(q - 1)/(q - 1)$ olasılıkla üreteçtir ve bu olasılık bu bölümdeki her cisim için en az $1/3$'tür. Bu yüzden elemanlar üzerindeki bir arama birkaç denemeden sonra biter.
 
 ::: algorithm alg:ffld-generator (Çarpımsal grubun bir üreteci)
-1. $m = q - 1$ sayısını çarpanlarına ayırın ve farklı asallarını $\ell_1, \dots, \ell_r$ diye sıralayın
+1. $m = q - 1$ sayısını çarpanlarına ayırın ve farklı asallarını $\ell_1, \dots, \ell_r$ diye listeleyin
 2. sıfırdan farklı her $a$ elemanı için sırayla:
 3. | $i = 1, \dots, r$ için $a^{m/\ell_i} \neq 1$ ise: $a$'yı döndürün
 :::
@@ -63,12 +63,12 @@ $\mathbb{F}_{16}^\times$ grubunun on beş elemanı $\alpha^k$ bir çemberin çev
 
 Verilen bir $a$ için $\operatorname{ind}_g(a)$ değerini bulmak, ayrık logaritma problemidir. $\mathbb{F}_{16}$ için tablo bunu hemen yanıtlar. $p$'nin yaklaşık 600 basamaklı olduğu bir asal cisim için hiçbir tablo hiçbir bilgisayara sığmaz ve hızlı bir yöntem bilinmez. Karakteristiği küçük olan $\mathbb{F}_{2^n}$ cisimleri çok daha zayıftır, bu yüzden T1'in Diffie-Hellman anahtar değişimi büyük asal cisimleri kullanır.
 
-::: pitfall pit:ffld-generator-words (Cismin bir üreteci her zaman grubun üreteci değildir)
+::: pitfall pit:ffld-generator-words (Cismin bir üreteci, grubun üreteci olmak zorunda değildir)
 $\mathbb{F}_2[x]/(x^4 + x^3 + x^2 + x + 1)$ içinde $x$'in sınıfı olan $\beta$, polinom 4. dereceden indirgenemez olduğu için $\mathbb{F}_{16}$ cismini $\mathbb{F}_2$ üzerinde bir cisim olarak üretir. Ama $x^5 - 1 = (x - 1)(x^4 + x^3 + x^2 + x + 1)$ olduğundan $\beta^5 = 1$'dir. Yani $\beta$'nın mertebesi 5'tir ve $\mathbb{F}_{16}^\times$ grubunu üretmez. Kodlar üzerine kitaplar $\mathbb{F}_q^\times$ grubunun bir üretecine ilkel eleman der. Böyle bir eleman, Bölüm 4 anlamında da bir ilkel elemandır, ama karşıtı doğru değildir; $\beta$ bunu gösterir.
 :::
 
 ::: check chk:ffld-cyclic
-1. $\mathbb{F}_{9}^\times$ grubunun kaç üreteci vardır? @ex:ffld-f9 örneğini kullanarak bunları sıralayın.
+1. $\mathbb{F}_{9}^\times$ grubunun kaç üreteci vardır? @ex:ffld-f9 örneğini kullanarak bunları listeleyin.
 2. @ex:ffld-f16 örneğindeki $\mathbb{F}_{16}$ içinde $\operatorname{ind}_\alpha(\alpha^3 + \alpha^2 + 1)$ değerini bulun ve $(\alpha^3 + 1)^{-1}$ elemanını hesaplayın.
 3. $\alpha^6$, $\mathbb{F}_{16}^\times$ grubunun bir üreteci midir? Mertebesi kaçtır?
 :::

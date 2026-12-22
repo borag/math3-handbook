@@ -11,13 +11,13 @@ reviewed_by: ""
 ::: answer chk:ffld-order
 1. 15 elemanlı bir cisim yoktur, çünkü 15 bir asal sayının kuvveti değildir. @sec:ffld-exist kısmında gösterildiği gibi, $25 = 5^2$ ve $27 = 3^3$ elemanlı cisimler vardır.
 2. @ex:ffld-f8 örneğindeki tabloyla $(\alpha^2 + \alpha)(\alpha^2 + \alpha + 1) = \alpha^4\alpha^5 = \alpha^9 = \alpha^2$ bulunur. Sonra $\alpha^2 + 1 = \alpha^6$ olduğundan tersi $\alpha^{-6} = \alpha$'dır. Gerçekten $\alpha(\alpha^2 + 1) = \alpha^3 + \alpha = 1$.
-3. $\mathbb{F}_5$ üzerinde $2^2 = 4 = -1$ olduğundan $x^2 + 1 = (x - 2)(x - 3)$. Bölümde sıfır bölenler vardır: $x - 2$ ve $x - 3$ sınıfları sıfırdan farklıdır ve çarpımları 0'dır.
+3. $\mathbb{F}_5$ üzerinde $2^2 = 4 = -1$ olduğundan $x^2 + 1 = (x - 2)(x - 3)$. Bölüm halkasında sıfır bölenler vardır: $x - 2$ ve $x - 3$ sınıfları sıfırdan farklıdır ve çarpımları 0'dır.
 :::
 
 ::: answer chk:ffld-exist
 1. $\alpha^2 = \alpha + 1$ olduğundan $(x + \alpha)(x + \alpha + 1) = x^2 + x + \alpha^2 + \alpha = x^2 + x + 1$. Sonra $x(x + 1)(x^2 + x + 1) = x(x^3 + 1) = x^4 + x$ ve karakteristik 2'de $x^4 + x = x^4 - x$.
 2. $x^q - x$ polinomunun türevi $qx^{q-1} - 1 = -1$'dir ve bunun kökü yoktur, bu yüzden katlı kök yoktur. Ama Frobenius dönüşümüyle $x^q - 1 = (x - 1)^q$, yani 1, katlılığı $q$ olan bir köktür.
-3. 4 elemanlı bir alt cismin elemanları $a^4 = a$ sağlar, büyük cismin elemanları ise $a^8 = a$ sağlar. O zaman $a^8 = (a^4)^2 = a^2$, yani $a^2 = a$ ve $a \in \{0, 1\}$. Geriye 4 değil, 2 eleman kalır. (Kule yasası da aynısını verir: $[\mathbb{F}_8 : \mathbb{F}_2] = 3$, 2'nin katı değildir.)
+3. 4 elemanlı bir alt cismin elemanları $a^4 = a$ eşitliğini, büyük cismin elemanları ise $a^8 = a$ eşitliğini sağlar. O zaman $a^8 = (a^4)^2 = a^2$, yani $a^2 = a$ ve $a \in \{0, 1\}$. Geriye 4 değil, 2 eleman kalır. (Kule yasası da aynısını verir: $[\mathbb{F}_8 : \mathbb{F}_2] = 3$, 2'nin katı değildir.)
 :::
 
 ::: answer chk:ffld-cyclic
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:ffld-lfsr
 1. Durumlar $1000, 0100, 0010, 0001, 1100, 0110$'dır. Sonuncusu $x + x^2$'dir ve bu, $x^4 + x + 1$ modülünde $x^5$'e eşittir.
-2. $x^3 + x + 1$ indirgenemezdir ve $x$, $\mathbb{F}_8^\times$ grubunu üretir, bu yüzden periyot 7'dir. Sonra $x^3 + x^2 + x + 1 = (x + 1)^3$ ve $x^4 + 1 = (x + 1)^4$, onu bölen ilk $x^k + 1$ olduğundan periyot 4'tür.
+2. $x^3 + x + 1$ indirgenemezdir ve $x$, $\mathbb{F}_8^\times$ grubunu üretir, bu yüzden periyot 7'dir. Sonra $x^3 + x^2 + x + 1 = (x + 1)^3$ ve $x^4 + 1 = (x + 1)^4$, onun böldüğü ilk $x^k + 1$ olduğundan periyot 4'tür.
 3. $\texttt{80} = x^7$ ve $x \cdot x^7 = x^8 = x^4 + x^3 + x + 1$, yani $\texttt{1B}$ baytı. Sonra $\texttt{03} \cdot \texttt{03} = (x + 1)^2 = x^2 + 1$, yani $\texttt{05}$ baytı.
 :::
 
@@ -83,15 +83,15 @@ $$ N_3(6) = \frac{3^6 - 3^3 - 3^2 + 3}{6} = \frac{696}{6} = 116 , \qquad N_2(12)
 :::
 
 ::: solution exr:ffld-sum-two-squares
-$q$ çift ise Frobenius dönüşümü $a \mapsto a^2$ örtendir, bu yüzden bir $b$ için $c = b^2 + 0^2$. $q$ tek ise $a^2 = b^2$ eşitliği ancak ve ancak $b = \pm a$ ise geçerlidir ve $a \neq 0$ için $a \neq -a$. Böylece 0 dahil olmak üzere kareler kümesi $S$, $1 + (q - 1)/2 = (q + 1)/2$ elemanlıdır. $c - S = \{c - b^2\}$ kümesi de $(q + 1)/2$ elemanlıdır. Birlikte $q + 1 > q$ elemanları vardır, yani kesişirler: bir $a, b$ için $a^2 = c - b^2$. `TestExercises` testi $\mathbb{F}_9$'un her elemanını kontrol eder.
+$q$ çift ise Frobenius dönüşümü $a \mapsto a^2$ örtendir, bu yüzden bir $b$ için $c = b^2 + 0^2$. $q$ tek sayı ise $a^2 = b^2$ eşitliği ancak ve ancak $b = \pm a$ ise geçerlidir ve $a \neq 0$ için $a \neq -a$. Böylece 0 dahil olmak üzere kareler kümesi $S$, $1 + (q - 1)/2 = (q + 1)/2$ elemanlıdır. $c - S = \{c - b^2\}$ kümesi de $(q + 1)/2$ elemanlıdır. Birlikte $q + 1 > q$ elemanları vardır, yani kesişirler: bir $a, b$ için $a^2 = c - b^2$. `TestExercises` testi $\mathbb{F}_9$'un her elemanını kontrol eder.
 :::
 
 ::: solution exr:ffld-x4-plus-1
-$p = 2$ için $x^4 + 1 = (x + 1)^4$. $p$ tek olsun. O zaman $p^2 - 1 = (p - 1)(p + 1)$ ardışık iki çift sayının çarpımıdır ve bunlardan biri 4'e bölünür, yani $8 \mid p^2 - 1$. Bu durumda devirli $\mathbb{F}_{p^2}^\times$ grubunda mertebesi 8 olan bir $\zeta$ elemanı vardır. Onun $\zeta^4$ kuvvetinin mertebesi 2'dir ve mertebesi 2 olan tek eleman $-1$'dir, yani $\zeta^4 = -1$. Böylece $\zeta$, $x^4 + 1$ polinomunun $\mathbb{F}_{p^2}$ içinde bulunan bir köküdür ve $\mathbb{F}_p$ üzerindeki minimal polinomunun derecesi 1 ya da 2'dir. Bu, $x^4 + 1$ polinomunun has bir çarpanıdır. `TestExercises` testi bunu $p \leq 23$ için doğrular.
+$p = 2$ için $x^4 + 1 = (x + 1)^4$. $p$ tek sayı olsun. O zaman $p^2 - 1 = (p - 1)(p + 1)$ ardışık iki çift sayının çarpımıdır ve bunlardan biri 4'e bölünür, yani $8 \mid p^2 - 1$. Bu durumda devirli $\mathbb{F}_{p^2}^\times$ grubunda mertebesi 8 olan bir $\zeta$ elemanı vardır. Onun $\zeta^4$ kuvvetinin mertebesi 2'dir ve mertebesi 2 olan tek eleman $-1$'dir, yani $\zeta^4 = -1$. Böylece $\zeta$, $x^4 + 1$ polinomunun $\mathbb{F}_{p^2}$ içinde bulunan bir köküdür ve $\mathbb{F}_p$ üzerindeki minimal polinomunun derecesi 1 ya da 2'dir. Bu, $x^4 + 1$ polinomunun has bir çarpanıdır. `TestExercises` testi bunu $p \leq 23$ için doğrular.
 :::
 
 ::: solution exr:ffld-lfsr-cycles
-Adım $(s_0, s_1, s_2, s_3) \mapsto (s_3, s_0 + s_3, s_1 + s_3, s_2 + s_3)$ biçimindedir. $1000$'dan başlayınca durumlar $1000, 0100, 0010, 0001, 1111$ olur ve sonra yine $1000$ gelir. Yani periyot 5'tir, nitekim $x^5 - 1 = (x - 1)(x^4 + x^3 + x^2 + x + 1)$. Polinom indirgenemezdir, bu yüzden @prop:ffld-lfsr-period gereğince sıfırdan farklı her durumun periyodu 5'tir. On beş durum üç devire ayrılır. $1100$'ün devri $1100, 0110, 0011, 1110, 0111$'dir ve üçüncü devir $1010, 0101, 1101, 1001, 1011$'dir.
+Adım $(s_0, s_1, s_2, s_3) \mapsto (s_3, s_0 + s_3, s_1 + s_3, s_2 + s_3)$ biçimindedir. $1000$'dan başlayınca durumlar $1000, 0100, 0010, 0001, 1111$ olur ve sonra yine $1000$ gelir. Yani periyot 5'tir, nitekim $x^5 - 1 = (x - 1)(x^4 + x^3 + x^2 + x + 1)$. Polinom indirgenemezdir, bu yüzden @prop:ffld-lfsr-period gereğince sıfırdan farklı her durumun periyodu 5'tir. On beş durum üç döngüye ayrılır. $1100$'ün döngüsü $1100, 0110, 0011, 1110, 0111$'dir ve üçüncü döngü $1010, 0101, 1101, 1001, 1011$'dir.
 :::
 
 ::: solution exr:ffld-primitive-table
@@ -107,7 +107,7 @@ example : (3 : ZMod 7) ^ 6 = 1 ∧ (3 : ZMod 7) ^ 2 ≠ 1 ∧ (3 : ZMod 7) ^ 3 �
 :::
 
 ::: solution exr:ffld-wilson
-$g$ bir üreteç olsun. Sıfırdan farklı elemanların çarpımı $g^{0 + 1 + \dots + (q-2)} = g^{(q-1)(q-2)/2}$'dir. $q$ tek ise $h = g^{(q-1)/2}$ için $h^2 = 1$ ve $h \neq 1$'dir, yani $h = -1$ ve $q - 2$ tek olduğundan çarpım $h^{q-2} = -1$'dir. $q$ çift ise çarpım $(g^{q-1})^{(q-2)/2} = 1 = -1$'dir. Toplam için $0^k = 0$ ve öbür terimler $0 \leq j \leq q - 2$ için $(g^k)^j$ kuvvetleridir. $g^k \neq 1$ olduğundan geometrik toplam $\bigl((g^k)^{q-1} - 1\bigr)/(g^k - 1) = 0$'dır.
+$g$ bir üreteç olsun. Sıfırdan farklı elemanların çarpımı $g^{0 + 1 + \dots + (q-2)} = g^{(q-1)(q-2)/2}$'dir. $q$ tek sayı ise $h = g^{(q-1)/2}$ için $h^2 = 1$ ve $h \neq 1$'dir, yani $h = -1$ ve $q - 2$ tek sayı olduğundan çarpım $h^{q-2} = -1$'dir. $q$ çift ise çarpım $(g^{q-1})^{(q-2)/2} = 1 = -1$'dir. Toplam için $0^k = 0$ ve öbür terimler $0 \leq j \leq q - 2$ için $(g^k)^j$ kuvvetleridir. $g^k \neq 1$ olduğundan geometrik toplam $\bigl((g^k)^{q-1} - 1\bigr)/(g^k - 1) = 0$'dır.
 :::
 
 ::: solution exr:ffld-euler-criterion

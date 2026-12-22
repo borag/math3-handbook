@@ -26,7 +26,7 @@ Paydaları eşitleyerek her cebirsel sayının, tam sayı katsayılı sıfırdan
 $\mathbb{R}$ kümesi sayılamazdır (@ex:card-reals-uncountable) ve $\mathbb{R} \cap \overline{\mathbb{Q}}$ ile gerçek aşkın sayıların birleşimidir. İkisi de sayılabilir olsaydı $\mathbb{R}$ sayılabilir olurdu. O hâlde gerçek aşkın sayılar sayılamaz bir küme oluşturur.
 :::
 
-Bu ispat hiçbir aşkın sayının adını vermez, ama bir inşaya dönüştürülebilir. Tam sayı katsayılı bir polinomun yüksekliği, katsayılarının mutlak değerlerinin en büyüğüdür. Gerçek cebirsel sayıları polinomlarının yüksekliğine göre listeleyin ve Cantor'un köşegen yönteminde olduğu gibi (@thm:cantor-diagonal) $k$'inci sayıdan $k$'inci ondalık basamakta farklı olan bir gerçek sayı kurun. Listeyi aşağıdaki algoritma oluşturur.
+Bu ispat hiçbir aşkın sayının adını vermez, ama bir kuruluma dönüştürülebilir. Tam sayı katsayılı bir polinomun yüksekliği, katsayılarının mutlak değerlerinin en büyüğüdür. Gerçek cebirsel sayıları polinomlarının yüksekliğine göre listeleyin ve Cantor'un köşegen yönteminde olduğu gibi (@thm:cantor-diagonal) $k$'inci sayıdan $k$'inci ondalık basamakta farklı olan bir gerçek sayı kurun. Listeyi aşağıdaki algoritma oluşturur.
 
 ::: algorithm alg:aclo-enumerate (Gerçek cebirsel sayıların listelenmesi)
 1. $h = 1, 2, 3, \dots$ için:
@@ -90,10 +90,10 @@ func AlgebraicPoints(d, h int) []float64 {
 
 Derecesi en çok 3 ve katsayıları $\{-2, \dots, 2\}$ içinde olan polinomların 187 gerçek kökü vardır. Bunlar @fig:aclo-opening içindeki noktalardır.
 
-@fig:aclo-diagonal içindeki resim, köşegen inşasını listenin 0 ile 1 arasındaki ilk sekiz sayısı üzerinde uygular.
+@fig:aclo-diagonal içindeki resim, köşegen kurulumunu listenin 0 ile 1 arasındaki ilk sekiz sayısı üzerinde uygular.
 
 ::: figure fig:aclo-diagonal {fig=a5-aclo-diagonal width=0.95}
-@alg:aclo-enumerate algoritmasının verdiği sırayla, 0 ile 1 arasındaki ilk sekiz cebirsel sayı ve bunların ilk sekiz ondalık basamağı. Köşegen basamakları kutu içindedir. Çizginin altındaki sayı, her $a$ köşegen basamağını $a \leq 7$ ise $a + 1$ ile, $a \geq 8$ ise 1 ile değiştirir. Böylece $k$'inci sayıdan $k$'inci basamakta farklıdır ve 0 ya da 9 basamağı yoktur. Bütün liste boyunca uygulanan inşa, 0 ile 1 arasında, listenin hiçbir yerinde olmayan, bu yüzden aşkın olan bir sayı verir.
+@alg:aclo-enumerate algoritmasının verdiği sırayla, 0 ile 1 arasındaki ilk sekiz cebirsel sayı ve bunların ilk sekiz ondalık basamağı. Köşegen basamakları kutu içindedir. Çizginin altındaki sayı, her $a$ köşegen basamağını $a \leq 7$ ise $a + 1$ ile, $a \geq 8$ ise 1 ile değiştirir. Böylece $k$'inci sayıdan $k$'inci basamakta farklıdır ve 0 ya da 9 basamağı yoktur. Bütün liste boyunca uygulanan kurulum, 0 ile 1 arasında, listenin hiçbir yerinde olmayan, bu yüzden aşkın olan bir sayı verir.
 :::
 
 ## Liouville teoremi
@@ -185,7 +185,7 @@ Liouville sayısının $n = 1, \dots, 4$ için $p_n/q_n$ kısmi toplamları. Yat
 :::
 
 ::: pitfall pit:aclo-not-liouville (Aşkın sayıların çoğu Liouville sayısı değildir)
-Liouville teoremi, yalnızca az sayıda sayı için aşkınlığı ispatlayan bir test verir. Liouville sayıları sayılamazdır ama gerçek doğru üzerinde uzunlukları sıfırdır. Aşkın sayılar ise doğrunun neredeyse tamamını doldurur. $e$ ve $\pi$ sayıları Liouville sayısı değildir ve aşkınlıkları başka yöntemler ister.
+Liouville teoremi, yalnızca az sayıda sayı için aşkınlığı ispatlayan bir test verir. Liouville sayıları sayılamazdır ama gerçek sayı doğrusu üzerinde uzunlukları sıfırdır. Aşkın sayılar ise doğrunun neredeyse tamamını doldurur. $e$ ve $\pi$ sayıları Liouville sayısı değildir ve aşkınlıkları başka yöntemler ister.
 :::
 
 ## e ve pi sayıları

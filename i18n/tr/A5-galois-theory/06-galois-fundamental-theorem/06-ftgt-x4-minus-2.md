@@ -55,10 +55,10 @@ Cisimler için, listelenen her cismin $H$ tarafından sabit bırakıldığını 
 Son olarak normallik. İndeksi 2 olan alt gruplar normaldir, $\{1\}$ ve $D_4$ de öyle. $D_4$'ün merkezi $\langle\sigma^2\rangle$'dir, bu yüzden o da normaldir. $\sigma$ ile eşleme $\sigma\tau\sigma^{-1} = \sigma^2\tau$ ve $\sigma(\sigma\tau)\sigma^{-1} = \sigma^3\tau$ verir, bu yüzden dört yansıma alt grubu normal değildir.
 :::
 
-@fig:ftgt-x4-minus-2-lattices içindeki resim iki kafesi gösterir. Alt grup kafesinin on beş kenarı, cisim kafesinin on beş kenarına dönüşür. Mertebesi 2 olan bir alt grup, mertebesi 4 olan alt gruplardan tam olarak onu içerenlerde yer alır. Örneğin $\langle\tau\rangle$ yalnızca $\langle\sigma^2, \tau\rangle$ içinde yer alır, bu yüzden $\mathbb{Q}(\delta)$ tek bir kuadratik cisim içerir: $\mathbb{Q}(\sqrt 2)$. Buna karşılık $\langle\sigma^2\rangle$, mertebesi 4 olan üç alt grubun hepsinde yer alır, bu yüzden $\mathbb{Q}(\sqrt 2, i)$ üç kuadratik cismin hepsini içerir.
+@fig:ftgt-x4-minus-2-lattices içindeki resim iki kafesi gösterir. Alt grup kafesinin on beş ayrıtı, cisim kafesinin on beş ayrıtına dönüşür. Mertebesi 2 olan bir alt grup, mertebesi 4 olan alt gruplardan tam olarak onu içerenlerde yer alır. Örneğin $\langle\tau\rangle$ yalnızca $\langle\sigma^2, \tau\rangle$ içinde yer alır, bu yüzden $\mathbb{Q}(\delta)$ tek bir kuadratik cisim içerir: $\mathbb{Q}(\sqrt 2)$. Buna karşılık $\langle\sigma^2\rangle$, mertebesi 4 olan üç alt grubun hepsinde yer alır, bu yüzden $\mathbb{Q}(\sqrt 2, i)$ üç kuadratik cismin hepsini içerir.
 
 ::: figure fig:ftgt-x4-minus-2-lattices {fig=a5-ftgt-x4-minus-2-lattices width=0.98}
-$D_4$ grubunun on alt grubu (solda) ve $\mathbb{Q}(\sqrt[4]{2}, i)$ cisminin on cismi (sağda); $\delta = \sqrt[4]{2}$. Her cisim kendi alt grubunun yerinde durur ve kenarlar indeksi 2 olan kapsamalardır. Altı normal alt grup ve $\mathbb{Q}$ üzerinde Galois olan altı cisim vurgu renginde çizilmiştir.
+$D_4$ grubunun on alt grubu (solda) ve $\mathbb{Q}(\sqrt[4]{2}, i)$ cisminin on cismi (sağda); $\delta = \sqrt[4]{2}$. Her cisim kendi alt grubunun yerinde durur ve ayrıtlar indeksi 2 olan kapsamalardır. Altı normal alt grup ve $\mathbb{Q}$ üzerinde Galois olan altı cisim vurgu renginde çizilmiştir.
 :::
 
 ## Eşlenik cisimler ve bölüm grupları
@@ -67,7 +67,7 @@ Galois olmayan dört cisim, iki eşlenik çift oluşturur. @prop:ftgt-conjugate-
 
 Galois olan alt cisimlerin grupları, @thm:ftgt-fundamental teoreminin 3. maddesi gereğince bölüm gruplarıdır. $E = \mathbb{Q}(\sqrt 2, i)$ için grup şudur:
 $$ \operatorname{Gal}(E/\mathbb{Q}) \cong D_4/\langle\sigma^2\rangle \cong V_4 , $$
-çünkü $D_4$'ün her elemanının karesi $\langle\sigma^2\rangle$ içindedir. $E$ üzerine kısıtlama, $\sigma$'yı $\sqrt 2 \mapsto -\sqrt 2$, $i \mapsto i$ dönüşümüne, $\tau$'yu ise $\sqrt 2 \mapsto \sqrt 2$, $i \mapsto -i$ dönüşümüne götürür. $\mathbb{Q}(i)$ için $D_4/\langle\sigma\rangle$ bölümünün mertebesi 2'dir ve kısıtlama, $\tau\langle\sigma\rangle$ yan kümesini $\mathbb{Q}(i)$ üzerindeki karmaşık eşlenik almaya götürür.
+çünkü $D_4$'ün her elemanının karesi $\langle\sigma^2\rangle$ içindedir. $E$ üzerine kısıtlama, $\sigma$'yı $\sqrt 2 \mapsto -\sqrt 2$, $i \mapsto i$ dönüşümüne, $\tau$'yu ise $\sqrt 2 \mapsto \sqrt 2$, $i \mapsto -i$ dönüşümüne götürür. $\mathbb{Q}(i)$ için $D_4/\langle\sigma\rangle$ bölüm grubunun mertebesi 2'dir ve kısıtlama, $\tau\langle\sigma\rangle$ yan kümesini $\mathbb{Q}(i)$ üzerindeki karmaşık eşlenik almaya götürür.
 
 Derecesi 4 olan cisimlerin kendi alt cisimleri üzerinde de grupları vardır. @prop:ftgt-galois-over-intermediate gereğince, her ara cisim $E$ için $L/E$ Galois'dır ve grubu $\operatorname{Gal}(L/L^H) = H$'dir. Ayrıca $\mathbb{Q}(\delta)$, $\mathbb{Q}(\sqrt 2)$ üzerinde Galois'dır, çünkü $\langle\tau\rangle$, $\langle\sigma^2, \tau\rangle$ içinde indeksi 2 olan bir alt gruptur ve bu yüzden onda normaldir. Demek ki $\mathbb{Q} \subset \mathbb{Q}(\sqrt 2) \subset \mathbb{Q}(\delta)$ gibi Galois genişlemelerden oluşan bir kulenin alttaki cisim üzerinde Galois olması gerekmez: bir alt grubun normal olması geçişken değildir, Galois olmak da değildir.
 
@@ -107,7 +107,7 @@ $$ x^8 + 28x^4 + 2500 . $$
 Yani $L = \mathbb{Q}((1 + 2i)\sqrt[4]{2})$ olur. @thm:sepn-primitive-element teoreminin vaat ettiği gibi bu bir ilkel elemandır.
 
 ::: check chk:ftgt-x4-minus-2
-1. $D_4$'ün hangi elemanı $(1 - i)\delta$'yı sabit bırakır? Bu elemanın $\mathbb{Q}$ üzerindeki minimal polinomu nedir?
-2. $\mathbb{Q}(\sqrt 2)$ üzerinde derecesi 2 olan ara cisimleri sıralayın.
+1. $D_4$'ün hangi elemanı $(1 - i)\delta$'yı sabit bırakır? $(1 - i)\delta$'nın $\mathbb{Q}$ üzerindeki minimal polinomu nedir?
+2. $\mathbb{Q}(\sqrt 2)$ üzerinde derecesi 2 olan ara cisimleri listeleyin.
 3. $\mathbb{Q}(i\delta)$ neden $\mathbb{Q}$ üzerinde Galois değildir? Onu oynatan bir otomorfizma söyleyin.
 :::

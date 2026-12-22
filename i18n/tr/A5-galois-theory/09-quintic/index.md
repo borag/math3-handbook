@@ -26,7 +26,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - Abel-Ruffini teoremini ifade etmek ve tek bir polinom hakkında ne söylediğini ve ne söylemediğini belirtmek;
 - $x^5 - 4x + 2$ ve benzeri beşinci dereceden polinomların grubunun $S_5$ olduğunu, gerçek kökleri ara değer teoremi, Rolle teoremi ya da Sturm dizileriyle sayarak ispatlamak;
 - herhangi bir asal $p$ derecesi için grubu $S_p$ olan indirgenemez bir polinom kurmak;
-- $S_5$'in geçişli alt gruplarını sıralamak ve hangilerinin çözülebilir olduğuna karar vermek;
+- $S_5$'in geçişli alt gruplarını listelemek ve hangilerinin çözülebilir olduğuna karar vermek;
 - bir beşinci dereceden polinomun çözülebilirliğini, iki kök üzerinde Galois'nın ölçütüyle test etmek;
 - Bring biçiminin ve ikosahedronun, beşinci dereceden denklemin başka yollarla çözümüne nasıl girdiğini açıklamak.
 

@@ -34,8 +34,8 @@ Bir $n$. dereceden birim kök $\zeta$, $F^\times$ içindeki mertebesi tam olarak
 
 Karakteristiğin $n$'yi bölmediğini ve $x^n - 1$ polinomunun $F$ üzerinde parçalandığını varsayın. $n$. dereceden köklerin grubu $n$ mertebeli devirli bir gruptur. @cor:cos-generators gereğince bu grubun $\varphi(n)$ üreteci vardır, yani $F$ içinde tam olarak $\varphi(n)$ tane ilkel $n$. dereceden birim kök bulunur. $\zeta$ bunlardan biriyse diğerleri $\gcd(a, n) = 1$ olan $\zeta^a$ elemanlarıdır.
 
-::: pitfall pit:cycl-char-p (Karakteristik p içinde ilkel p. dereceden birim kök yoktur)
-Karakteristik $p$ içinde $x^p - 1$ polinomu $(x - 1)^p$'ye eşittir, bu yüzden tek kökü 1'dir. Karakteristiği $p$ olan bir cisimde ilkel $p$. dereceden birim kök yoktur. $\varphi(n)$ sayımı için $p \nmid n$ gerekir.
+::: pitfall pit:cycl-char-p (Karakteristik p iken ilkel p. dereceden birim kök yoktur)
+Karakteristik $p$ iken $x^p - 1$ polinomu $(x - 1)^p$'ye eşittir, bu yüzden tek kökü 1'dir. Karakteristiği $p$ olan bir cisimde ilkel $p$. dereceden birim kök yoktur. $\varphi(n)$ sayımı için $p \nmid n$ gerekir.
 :::
 
 Her $n$. dereceden birim kök $a$'nın bir mertebesi $d$ vardır ve $d$, $n$'yi böler. O zaman $a$ ilkel bir $d$. dereceden birim köktür. Böylece $n$. dereceden birim kökler, $n$'nin her böleni $d$ için bir tane olmak üzere sınıflara ayrılır. $\mathbb{C}$ içinde $n = 12$ için sınıfların eleman sayıları $\varphi(1), \varphi(2), \varphi(3), \varphi(4), \varphi(6), \varphi(12) = 1, 1, 2, 2, 2, 4$'tür. Toplamları 12'dir, tıpkı @prop:cos-phi-sum önermesinin dediği gibi.
@@ -52,14 +52,14 @@ Ad “çemberi bölen” anlamına gelir, çünkü $\zeta_n^k$ kökleri birim ç
 1. $\zeta_1 = 1$ ve $\zeta_2 = -1$ olduğundan $\mathbb{Q}(\zeta_1) = \mathbb{Q}(\zeta_2) = \mathbb{Q}$.
 2. $\zeta_3 = (-1 + \sqrt{-3})/2$ olduğundan $\mathbb{Q}(\zeta_3) = \mathbb{Q}(\sqrt{-3})$.
 3. $\zeta_4 = i$ olduğundan $\mathbb{Q}(\zeta_4) = \mathbb{Q}(i)$.
-4. $\zeta_6 = -\zeta_3^2$ ve $\zeta_3 = \zeta_6^2$ olduğundan $\mathbb{Q}(\zeta_6) = \mathbb{Q}(\zeta_3)$. Genel olarak tek $n$ için $-\zeta_n$ ilkel bir $2n$. dereceden birim köktür, bu yüzden $\mathbb{Q}(\zeta_{2n}) = \mathbb{Q}(\zeta_n)$.
+4. $\zeta_6 = -\zeta_3^2$ ve $\zeta_3 = \zeta_6^2$ olduğundan $\mathbb{Q}(\zeta_6) = \mathbb{Q}(\zeta_3)$. Genel olarak tek sayı olan $n$ için $-\zeta_n$ ilkel bir $2n$. dereceden birim köktür, bu yüzden $\mathbb{Q}(\zeta_{2n}) = \mathbb{Q}(\zeta_n)$.
 5. $\zeta_8 = (1 + i)/\sqrt 2$. Böylece $\zeta_8 + \zeta_8^{-1} = \sqrt 2$ ve $\zeta_8^2 = i$ olur, yani $\mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt 2)$.
 :::
 
 Örnekteki dereceler 1, 2, 2, 2 ve 4'tür ve her durumda derece $\varphi(n)$'dir. @sec:cycl-irreducible, her $n$ için $[\mathbb{Q}(\zeta_n) : \mathbb{Q}] = \varphi(n)$ olduğunu ispatlar.
 
 ::: check chk:cycl-roots
-1. $\mathbb{C}$ içindeki ilkel sekizinci dereceden birim kökleri ve $\mathbb{F}_{13}$ içindeki ilkel dördüncü dereceden birim kökleri sıralayın.
+1. $\mathbb{C}$ içindeki ilkel sekizinci dereceden birim kökleri ve $\mathbb{F}_{13}$ içindeki ilkel dördüncü dereceden birim kökleri listeleyin.
 2. $\mathbb{F}_{17}$ cismi $n = 8$, $n = 12$ ve $n = 17$ için kaç tane $n$. dereceden birim kök içerir?
 3. $\mathbb{Q}(\zeta_{10}) = \mathbb{Q}(\zeta_5)$ olduğunu gösterin.
 :::

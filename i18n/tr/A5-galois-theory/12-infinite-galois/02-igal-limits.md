@@ -39,7 +39,7 @@ $\mathbb{Z}/2 \leftarrow \mathbb{Z}/4 \leftarrow \mathbb{Z}/8 \leftarrow \mathbb
 :::
 
 ::: example ex:igal-two-adic (İki 2-adik tam sayı)
-$-1$ tam sayısı, $x_k = 2^k - 1$ olan $(1, 3, 7, 15, \dots)$ yoludur. $1/3$ sayısı da bir 2-adik tam sayıdır. Her düzeyde 3 tek olduğu için $2^k$ modülünde bir tersi vardır:
+$-1$ tam sayısı, $x_k = 2^k - 1$ olan $(1, 3, 7, 15, \dots)$ yoludur. $1/3$ sayısı da bir 2-adik tam sayıdır. Her düzeyde 3 tek sayı olduğu için $2^k$ modülünde bir tersi vardır:
 $$ 3 \cdot 1 \equiv 1 \pmod 2,\quad 3 \cdot 3 \equiv 1 \pmod 4 \text{ ve} \pmod 8,\quad 3 \cdot 11 \equiv 1 \pmod{16} \text{ ve} \pmod{32},\quad 3 \cdot 43 \equiv 1 \pmod{64} . $$
 Bu tersler uyumludur, çünkü $2^{k+1}$ modülündeki bir ters, $2^k$ modülünde bir terse indirgenir. Böylece $1/3 = (1, 3, 3, 11, 11, 43, \dots)$ olur ve $\mathbb{Z}_2$ içinde $3 \cdot (1/3) = 1$ olur. 2 tam sayısının tersi yoktur, çünkü $2x \equiv 1 \pmod 2$ denkleminin çözümü yoktur.
 :::
@@ -92,7 +92,7 @@ $$ \widehat{\mathbb{Z}} \to \prod_{\ell \text{ asal}} \mathbb{Z}_\ell . $$
 Dönüşüm örtendir. Her $\ell$ için $x^{(\ell)} \in \mathbb{Z}_\ell$ verilsin. $n$ sayısını tam bölen her $\ell^{k}$ asal kuvveti için $a_n \equiv x^{(\ell)}_{k} \pmod{\ell^{k}}$ olacak şekilde $a_n$ sınıfını alın. $m \mid n$ ise $a_n \bmod m$ sınıfı, $a_m$ sınıfını tanımlayan koşulları sağlar. Böylece aile uyumludur ve verilen aileye gönderilir. Son iddia, sayılamaz çarpan $\mathbb{Z}_2$ sayesinde çıkar.
 :::
 
-Bu izomorfizma altında @ex:igal-not-power içindeki $e$ ailesi $(0, 1, 1, 1, \dots)$ olur: $\mathbb{Z}_2$ içinde sıfır, her tek $\ell$ için $\mathbb{Z}_\ell$ içinde bir. Bu, $e^2 = e$ eşitliğini açıklar ve $e$'nin bir tam sayı olmadığını bir kez daha gösterir. Frobenius her çarpanda $(1, 1, 1, \dots)$ elemanıdır.
+Bu izomorfizma altında @ex:igal-not-power içindeki $e$ ailesi $(0, 1, 1, 1, \dots)$ olur: $\mathbb{Z}_2$ içinde sıfır, tek sayı olan her $\ell$ için $\mathbb{Z}_\ell$ içinde bir. Bu, $e^2 = e$ eşitliğini açıklar ve $e$'nin bir tam sayı olmadığını bir kez daha gösterir. Frobenius her çarpanda $(1, 1, 1, \dots)$ elemanıdır.
 
 ::: check chk:igal-limits
 1. 3-adik tam sayı $-1$'i, $3, 9, 27$ modülündeki kalanlardan oluşan bir $(x_1, x_2, x_3)$ dizisi olarak yazın.

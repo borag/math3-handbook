@@ -20,7 +20,7 @@ $K$ bir cisim olsun.
 
 @thm:sepn-multiple-root gereğince $f$ ancak ve ancak $\gcd(f, f') = 1$ ise ayrılabilirdir ve bu, parçalanma cismine bağlı değildir. $x^2 - 2$ polinomu $\mathbb{Q}$ üzerinde ayrılabilirdir. $(x - 1)^2$ polinomu ise hiçbir cisim üzerinde ayrılabilir değildir. Bazı eski kitaplar, indirgenemez çarpanlarının her birinin kökleri farklı ise polinoma ayrılabilir der. O zaman $(x - 1)^2$ de bu tanımdan geçerdi. Biz Mathlib'i izliyoruz: orada `Polynomial.Separable f`, $f$ ile $f'$'nin aralarında asal olduğunu söyler.
 
-İndirgenemez bir polinom için gcd testi, yalnızca $f'$ üzerine bir teste dönüşür.
+İndirgenemez bir polinom için en büyük ortak bölen testi, yalnızca $f'$ üzerine bir teste dönüşür.
 
 ::: theorem thm:sepn-char-zero (İndirgenemez polinomlar ve türev)
 $f \in K[x]$ indirgenemez olsun.
@@ -30,7 +30,7 @@ $f \in K[x]$ indirgenemez olsun.
 :::
 
 ::: proof
-1. $f$ ile $f'$'nin gcd'si olan $d$, $f$'yi böler. $f$ indirgenemez olduğu için $d$, 1'dir ya da $f$'nin baş katsayısına bölünmüş hâlidir. $f' \neq 0$ ise $\deg f' < \deg f$ olur, yani $f$, $f'$'yi bölmez ve $d = 1$ olur. $f' = 0$ ise $d = \gcd(f, 0)$'ın derecesi $f$'nin derecesine eşittir ve bu en az 1'dir. @thm:sepn-multiple-root gereğince $f$, birinci durumda ayrılabilir, ikinci durumda ayrılabilir değildir.
+1. $f$ ile $f'$'nin en büyük ortak böleni olan $d$, $f$'yi böler. $f$ indirgenemez olduğu için $d$, 1'dir ya da $f$'nin baş katsayısına bölünmüş hâlidir. $f' \neq 0$ ise $\deg f' < \deg f$ olur, yani $f$, $f'$'yi bölmez ve $d = 1$ olur. $f' = 0$ ise $d = \gcd(f, 0)$'ın derecesi $f$'nin derecesine eşittir ve bu en az 1'dir. @thm:sepn-multiple-root gereğince $f$, birinci durumda ayrılabilir, ikinci durumda ayrılabilir değildir.
 
 2. $f = a_nx^n + \dots + a_0$ olsun; $n \geq 1$ ve $a_n \neq 0$ olsun. $f'$ içinde $x^{n-1}$'in katsayısı $na_n$'dir ve karakteristik 0'da bu sayı 0 değildir. Yani $f' \neq 0$ olur ve madde 1 uygulanır. Bir cebirsel genişlemede her minimal polinom indirgenemezdir, dolayısıyla ayrılabilirdir.
 :::
@@ -76,7 +76,7 @@ Solda: $\mathbb{C}$ içinde $x^5 - 2$ polinomunun beş kökü; karakteristik 0'd
 
 ## Kareden arınmış çarpanlara ayırma
 
-Türevle alınan gcd, katlı kökleri bulmaktan fazlasını yapar. Tekrarlandığında $f$'nin çarpanlarını katlılıklarına göre ayırır. $\mathbb{Q}$ üzerinde şunu yazın:
+Türevle alınan en büyük ortak bölen, katlı kökleri bulmaktan fazlasını yapar. Tekrarlandığında $f$'nin çarpanlarını katlılıklarına göre ayırır. $\mathbb{Q}$ üzerinde şunu yazın:
 $$ f = c\,a_1a_2^2a_3^3\cdots a_k^k , $$
 Burada $a_i$ polinomları monik, kökleri farklı ve birbirleriyle ortak kökü olmayan polinomlardır. Bu, $f$'nin kareden arınmış çarpanlara ayrılmasıdır. Her $a_i$, $f$'nin katlılığı $i$ olan indirgenemez çarpanlarının çarpımıdır, ama onu çarpanlara ayırmadan buluruz.
 

@@ -126,7 +126,7 @@ $k$ tam sayısı $(k \bmod n)_n$ ailesini verir ve farklı tam sayılar farklı 
 ::: theorem thm:igal-galois-fp (Sonlu bir cismin cebirsel kapanışının Galois grubu)
 $\sigma \mapsto (a_n(\sigma))_{n \geq 1}$ dönüşümü şu grup izomorfizmasıdır:
 $$ \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p) \to \widehat{\mathbb{Z}} , $$
-burada sağ taraftaki işlem toplamadır. Bu dönüşüm $\operatorname{Fr}^k$'yı $k$ tam sayısının ailesine gönderir.
+burada sağ taraftaki işlem toplamadır. Bu dönüşüm $\operatorname{Fr}^k$'yi $k$ tam sayısının ailesine gönderir.
 :::
 
 ::: proof
@@ -196,13 +196,13 @@ func Odd(n int) int {
 ```
 
 ::: example ex:igal-not-power (Frobenius'un kuvveti olmayan bir otomorfizma)
-$n = 2^j m$ yazın, burada $m$ tektir. Çin kalan teoremi (@cor:rcrt-f1) gereğince şu koşulları sağlayan tek bir $e_n \in \mathbb{Z}/n$ vardır:
+$n = 2^j m$ yazın, burada $m$ tek sayıdır. Çin kalan teoremi (@cor:rcrt-f1) gereğince şu koşulları sağlayan tek bir $e_n \in \mathbb{Z}/n$ vardır:
 $$ e_n \equiv 0 \pmod{2^j}, \qquad e_n \equiv 1 \pmod m . $$
 $n = 1, \dots, 12$ için değerler $0, 0, 1, 0, 1, 4, 1, 0, 1, 6, 1, 4$'tür. Örneğin $e_{12} = 4$, çünkü $4 \equiv 0 \pmod 4$ ve $4 \equiv 1 \pmod 3$.
 
-Aile uyumludur. $m' \mid n$ ise $m'$'nin 2-kısmı $2^j$'yi, tek kısmı da $m$'yi böler, bu yüzden $e_n$ indirgenince $e_{m'}$ olur. Örneğin $e_{12} = 4$ indirgenince $e_6 = 4$, $e_4 = 0$ ve $e_3 = 1$ olur.
+Aile uyumludur. $m' \mid n$ ise $m'$'nin 2-kısmı $2^j$'yi, tek sayı olan kısmı da $m$'yi böler, bu yüzden $e_n$ indirgenince $e_{m'}$ olur. Örneğin $e_{12} = 4$ indirgenince $e_6 = 4$, $e_4 = 0$ ve $e_3 = 1$ olur.
 
-Bu, hiçbir $k$ tam sayısının ailesi değildir. Böyle bir $k$ her $j$ için $2^j$'ye bölünürdü, yani $k = 0$ olurdu ve ayrıca $k \equiv 1 \pmod 3$ olması gerekirdi. $\sigma_e$, ailesi $e$ olan otomorfizma olsun (@thm:igal-galois-fp). Her $\mathbb{F}_{p^{2^j}}$ üzerinde birim dönüşümdür ve $m$ tek olmak üzere her $\mathbb{F}_{p^m}$ üzerinde $\operatorname{Fr}$'dir.
+Bu, hiçbir $k$ tam sayısının ailesi değildir. Böyle bir $k$ her $j$ için $2^j$'ye bölünürdü, yani $k = 0$ olurdu ve ayrıca $k \equiv 1 \pmod 3$ olması gerekirdi. $\sigma_e$, ailesi $e$ olan otomorfizma olsun (@thm:igal-galois-fp). Her $\mathbb{F}_{p^{2^j}}$ üzerinde birim dönüşümdür ve $m$ tek sayı olmak üzere her $\mathbb{F}_{p^m}$ üzerinde $\operatorname{Fr}$'dir.
 :::
 
 Sonlu sayıda düzeyde $\sigma_e$, Frobenius'un bir kuvvetiyle gerçekten örtüşür. $k$ kuvveti, seçilen her $n$ düzeyinde $k \equiv e_n \pmod n$ koşulunu sağlamalıdır ve Çin kalan teoremi böyle bir kuvvet bulur. 4 ve 3 düzeylerinde en küçük böyle $k$ 4'tür. 4, 3 ve 5 düzeylerinde 16'dır; 16, 9, 5 ve 7 düzeylerinde 4096'dır. 1'den 15'e kadar bütün düzeylerde aynı anda 135 136'dır ve bu sayı, bu düzeylerin ekoku olan 360 360 modülünde tektir. 2'nin her yeni kuvveti $k$'yi büyümeye zorlar, bu yüzden bütün düzeylere birden uyan bir $k$ yoktur (@fig:igal-match).

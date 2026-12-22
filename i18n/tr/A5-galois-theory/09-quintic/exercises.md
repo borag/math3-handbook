@@ -81,7 +81,7 @@ $n \ge 2$, $\sigma = (1\ 2\ \dots\ n)$ ve $1 \le a < b \le n$ olsun. $\sigma$ ve
 ::: exercise exr:quin-solvable-prime {level=3}
 $p$ bir asal ve $G \subseteq S_p$ çözülebilir geçişli bir alt grup olsun.
 
-1. $N$, $G$ grubunun minimal bir normal alt grubu olsun. $N$ grubunun değişmeli olduğunu ve $e$ dışındaki her elemanının aynı asal $q$ mertebesine sahip olduğunu gösterin. ($N$ grubunun türetilmiş serisinin son aşikâr olmayan terimi $G$ içinde normaldir.)
+1. $N$, $G$ grubunun minimal bir normal alt grubu olsun. $N$ grubunun değişmeli olduğunu ve $e$ dışındaki her elemanının aynı asal $q$ mertebesine sahip olduğunu gösterin. ($N$ grubunun türetilmiş serisinin aşikâr olmayan son terimi $G$ içinde normaldir.)
 2. $N$ grubunun yörüngelerinin eşit büyüklükte olduğunu, dolayısıyla $N$ grubunun geçişli olduğunu gösterin. $q = p$ ve $\lvert N\rvert = p$ olduğunu çıkarın.
 3. $G$ grubunun, mertebesi $p$ olan bir alt grubun normalleyeninde, yani $\mathbb{Z}/p$ üzerindeki $k \mapsto ak + b$ dönüşümleri grubunda yer aldığını ve $G$ grubunun yalnızca birim elemanının iki noktayı sabit bıraktığını çıkarın.
 :::

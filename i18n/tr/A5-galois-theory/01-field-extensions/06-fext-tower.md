@@ -10,7 +10,7 @@ A2, kule yasasını ispatladı (A2, @thm:fld-tower): $K \subseteq E \subseteq L$
 $$ [L : K] = [L : E] \cdot [E : K] , $$
 ve $L$'nin $K$ üzerindeki bir tabanı, $L$'nin $E$ üzerindeki bir tabanı ile $E$'nin $K$ üzerindeki bir tabanının elemanlarının çarpımlarından oluşur. Bu bölümde yasa, dereceleri hesaplamak için bir araca dönüşür. Başlıca kullanımı bir bölünebilirliktir.
 
-::: corollary cor:fext-degree-divides (Dereceler böler)
+::: corollary cor:fext-degree-divides (Derecelerin bölünebilirliği)
 $L/K$ sonlu bir genişleme olsun.
 
 1. $E$ bir ara cisim ise $[E : K]$, $[L : K]$'yi böler.
@@ -86,7 +86,7 @@ $E$ ve $F$, $L/K$ genişlemesinin ara cisimleri olsun ve $E/K$ sonlu olsun. O za
 :::
 
 ::: proof
-1. $e_1, \dots, e_n$, $E$'nin $K$ üzerindeki bir tabanı olsun. $R$, $f_i \in F$ olmak üzere $\sum_i f_ie_i$ toplamlarının kümesi olsun. Her $e_ie_j$, $E$ içinde olduğu ve $e_k$'ların $K$ katsayılı bir doğrusal birleşimi olduğu için $R$ çarpma altında kapalıdır. Böylece $R$, $E$ ve $F$'yi içeren bir alt halkadır. Bir cismin alt halkası olduğu için tamlık bölgesidir ve $F$ üzerinde boyutu en çok $n$'dir. @lem:fext-domain-field gereğince $R$ bir cisimdir, dolayısıyla $EF \subseteq R$ olur. Diğer kapsama da doğrudur, çünkü $EF$, $f_i$'leri ve $e_i$'leri içeren bir cisimdir. Böylece $EF = R$ ve $[EF : F] \le n$ olur. $F$ üzerindeki kule yasası ikinci sınırı verir.
+1. $e_1, \dots, e_n$, $E$'nin $K$ üzerindeki bir tabanı olsun. $R$, $f_i \in F$ olmak üzere $\sum_i f_ie_i$ toplamlarının kümesi olsun. Her $e_ie_j$, $E$ içinde olduğu ve $e_k$'lerin $K$ katsayılı bir doğrusal birleşimi olduğu için $R$ çarpma altında kapalıdır. Böylece $R$, $L$'nin $E$ ve $F$'yi içeren bir alt halkasıdır. Bir cismin alt halkası olduğu için tamlık bölgesidir ve $F$ üzerinde boyutu en çok $n$'dir. @lem:fext-domain-field gereğince $R$ bir cisimdir, dolayısıyla $EF \subseteq R$ olur. Diğer kapsama da doğrudur, çünkü $EF$, $f_i$'leri ve $e_i$'leri içeren bir cisimdir. Böylece $EF = R$ ve $[EF : F] \le n$ olur. $F$ üzerindeki kule yasası ikinci sınırı verir.
 2. Birinci madde gereğince $[EF : K]$ sonludur. @cor:fext-degree-divides gereğince $[E : K]$ ve $[F : K]$, $[EF : K]$'yi böler. Bunlar aralarında asal olduğundan çarpımları da böler ve birinci madde derecenin bu çarpımdan büyük olmadığını söyler.
 :::
 

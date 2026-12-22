@@ -34,9 +34,9 @@ $f \in \mathbb{F}_2[x]$ polinomunun derecesi $n$ ve $f(0) = 1$ olsun.
 :::
 
 ::: proof
-1. $c_0 = 1$ olduğu için bölümde $x(x^{n-1} + c_{n-1}x^{n-2} + \dots + c_1) = f - 1 \equiv 1$ olur, yani $x$ tersinirdir. Halka sonludur, bu yüzden $x$'in sonlu bir $e$ mertebesi vardır. $k$ adım sonra $1$ durumu $x^k$ olur. Bu, ancak ve ancak $e$, $k$'yi bölüyorsa $1$'dir.
-2. $f$ indirgenemezse bölüm $\mathbb{F}_{2^n}$ cismidir. $s \neq 0$ için $x^ks = s$ eşitliği ancak ve ancak $x^k = 1$ ise geçerlidir, bu yüzden $s$'nin periyodu $e$'dir. Lagrange teoremine göre $e$, $\lvert\mathbb{F}_{2^n}^\times\rvert = 2^n - 1$'i böler.
-3. Durumlar $2^n$ elemanlı bir küme oluşturur ve $0$, $0$ olarak kalır. Bu yüzden $2^n - 1$ periyodu, 1'in yörüngesinin sıfırdan farklı her durumu içerdiği anlamına gelir. O zaman sıfırdan farklı her sınıf $x$'in bir kuvvetidir, yani tersinirdir ve bölüm bir cisimdir. Dolayısıyla $f$ indirgenemezdir ve $x$ tersinir elemanlar grubunu üretir. Karşıt yön, $e = 2^n - 1$ için madde 2'dir.
+1. $c_0 = 1$ olduğu için bölüm halkasında $x(x^{n-1} + c_{n-1}x^{n-2} + \dots + c_1) = f - 1 \equiv 1$ olur, yani $x$ tersinirdir. Halka sonludur, bu yüzden $x$'in sonlu bir $e$ mertebesi vardır. $k$ adım sonra $1$ durumu $x^k$ olur. Bu, ancak ve ancak $e$, $k$'yi bölüyorsa $1$'dir.
+2. $f$ indirgenemezse bölüm halkası $\mathbb{F}_{2^n}$ cismidir. $s \neq 0$ için $x^ks = s$ eşitliği ancak ve ancak $x^k = 1$ ise geçerlidir, bu yüzden $s$'nin periyodu $e$'dir. Lagrange teoremine göre $e$, $\lvert\mathbb{F}_{2^n}^\times\rvert = 2^n - 1$'i böler.
+3. Durumlar $2^n$ elemanlı bir küme oluşturur ve $0$, $0$ olarak kalır. Bu yüzden $2^n - 1$ periyodu, 1'in yörüngesinin sıfırdan farklı her durumu içerdiği anlamına gelir. O zaman sıfırdan farklı her sınıf $x$'in bir kuvvetidir, yani tersinirdir ve bölüm halkası bir cisimdir. Dolayısıyla $f$ indirgenemezdir ve $x$ tersinir elemanlar grubunu üretir. Karşıt yön, $e = 2^n - 1$ için madde 2'dir.
 :::
 
 ::: algorithm alg:ffld-lfsr (Bir yazmacın tek adımı)
@@ -102,7 +102,7 @@ for b != 0 {
 AES standardı $\texttt{57} \cdot \texttt{83} = \texttt{C1}$ kontrolünü verir. Sıfırdan farklı bir baytın tersi $a^{254}$'tür, çünkü @prop:ffld-roots-xq gereğince $a^{255} = 1$ olur. Örneğin $\texttt{53}^{-1} = \texttt{CA}$. AES'in yerine koyma adımı bu tersi alır, sonra $\mathbb{F}_2$ üzerinde bir afin dönüşüm uygular. Ters alma doğrusaldan çok uzaktır ve amacı da budur (@fig:ffld-aes).
 
 ::: figure fig:ffld-aes {fig=a5-ffld-aes width=0.65}
-$\mathbb{F}_{256}$ cisminin ters tablosu, 16 satır 16 sütunluk bir ızgara olarak. $h$ satırı ve $l$ sütunundaki hücre, onaltılık sistemde yüksek yarısı $h$ ve alçak yarısı $l$ olan baytın tersine göre gölgelendirilmiştir ve 0, 0'a gider. Çerçeveli hücre $\texttt{53}$'tür ve tersi $\texttt{CA}$'dır. Gölgeler hiçbir örüntü göstermez.
+$\mathbb{F}_{256}$ cismindeki terslerin tablosu, 16 satır 16 sütunluk bir ızgara olarak. $h$ satırı ve $l$ sütunundaki hücre, onaltılık sistemde yüksek yarısı $h$ ve alçak yarısı $l$ olan baytın tersine göre gölgelendirilmiştir ve 0, 0'a gider. Çerçeveli hücre $\texttt{53}$'tür ve tersi $\texttt{CA}$'dır. Gölgeler hiçbir örüntü göstermez.
 :::
 
 $x^8 + x^4 + x^3 + x + 1$ polinomu, Rabin testinin doğruladığı gibi indirgenemezdir, ama $x$, $\mathbb{F}_{256}^\times$ grubunu üretmez: mertebesi 51'dir. $x + 1$ elemanı, yani $\texttt{03}$ baytı bir üreteçtir ve yazılımlar çoğu zaman $\texttt{03}$ tabanına göre logaritma tablolarıyla çarpar.

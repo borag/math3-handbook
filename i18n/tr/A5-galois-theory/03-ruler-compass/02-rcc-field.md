@@ -15,7 +15,7 @@ S16, dört işlemin ve karekökün çizilebilir uzunlukları yine çizilebilir u
 :::
 
 ::: proof
-Önce $a$ ve $b$ çizilebilir gerçek sayılar olsun. İkisi de pozitifse @thm:cns-field gereğince $a + b$, $ab$, $a/b$ ve $\sqrt a$ çizilebilir uzunluklardır, $\lvert a - b\rvert$ de öyledir. $-a$ noktası, merkezi 0 olan ve $a$'dan geçen çemberin gerçek eksenle kesiştiği ikinci noktadır. Yani işaretler sorun çıkarmaz ve çizilebilir gerçek sayılar, her pozitif elemanının çizilebilir bir karekökü bulunan, $\mathbb{R}$'nin bir alt cismini oluşturur.
+Önce $a$ ve $b$ çizilebilir gerçek sayılar olsun. İkisi de pozitifse @thm:cns-field gereğince $a + b$, $ab$, $a/b$ ve $\sqrt a$ çizilebilir uzunluklardır, $\lvert a - b\rvert$ de öyledir. $-a$ noktası, merkezi 0 olan ve $a$'dan geçen çemberin gerçek eksenle kesiştiği ikinci noktadır. Yani işaretler sorun çıkarmaz ve çizilebilir gerçek sayılar, $\mathbb{R}$'nin, her pozitif elemanının çizilebilir bir karekökü bulunan bir alt cismini oluşturur.
 
 Şimdi $z = a + bi$ ve $w = c + di$ çizilebilir olsun; $a, b, c, d$ gerçek sayılar. @prop:rcc-coordinates gereğince $a, b, c, d$ çizilebilirdir. Şu sayıların
 $$ z \pm w = (a \pm c) + (b \pm d)i, \qquad zw = (ac - bd) + (ad + bc)i, \qquad \frac1z = \frac{a}{a^2 + b^2} - \frac{b}{a^2 + b^2}\,i $$
@@ -73,12 +73,12 @@ Bir $z$ karmaşık sayısı, ancak ve ancak $z \in K_n$ olacak biçimde bir $\ma
 :::
 
 ::: proof
-$z = x + iy$ çizilebilir olsun ve yeni noktaları sırayla $P_1, \dots, P_m$ ve $P_m = z$ olan bir çizimle elde edilmiş olsun. $F_0 = \mathbb{Q}$ olsun ve $F_j$, $F_{j-1}$ üzerinde $P_j$'nin koordinatlarıyla üretilen cisim olsun. Her $F_j$, $\mathbb{R}$'nin bir alt cismidir. $0, 1, P_1, \dots, P_{j-1}$ noktaları $F_{j-1}$ üzerinde olduğundan @prop:rcc-new-point-degree gereğince $[F_j : F_{j-1}]$ 1 ya da 2'dir. Derecesi 1 olan adımları atın. Geriye kalan, tepesi $F_m \subset \mathbb{R}$ olan ikinci dereceden genişlemeler kulesidir ve $x, y \in F_m$. $F_m \subset \mathbb{R}$ olduğundan $F_m(i)$ cismi $F_m$ üzerinde 2. derecedendir. Bu cisim $z$'yi içerir, yani kuleyi tepesinde $z$ olan bir kuleye genişletir.
+$z = x + iy$ çizilebilir olsun ve yeni noktaları sırayla $P_1, \dots, P_m$ ve $P_m = z$ olan bir çizimle elde edilmiş olsun. $F_0 = \mathbb{Q}$ olsun ve $F_j$, $F_{j-1}$ üzerinde $P_j$'nin koordinatlarıyla üretilen cisim olsun. Her $F_j$, $\mathbb{R}$'nin bir alt cismidir. $0, 1, P_1, \dots, P_{j-1}$ noktaları $F_{j-1}$ üzerinde olduğundan @prop:rcc-new-point-degree gereğince $[F_j : F_{j-1}]$ 1 ya da 2'dir. Derecesi 1 olan adımları çıkarın. Geriye kalan, tepesi $F_m \subset \mathbb{R}$ olan ikinci dereceden genişlemeler kulesidir ve $x, y \in F_m$. $F_m \subset \mathbb{R}$ olduğundan $F_m(i)$ cismi $F_m$ üzerinde 2. derecedendir. Bu cisim $z$'yi içerir, yani kuleyi tepesinde $z$ olan bir kuleye genişletir.
 
 Tersine, $K_i$'nin her elemanının çizilebilir olduğunu $i$ üzerinden tümevarımla gösterelim. $i = 0$ için $K_0 = \mathbb{Q}$ olduğundan bu, @prop:rcc-field gereğince doğrudur. $i \geq 1$ olsun. Teoremden önceki açıklama gereğince $d \in K_{i-1}$ için $K_i = K_{i-1}(\sqrt d)$ olur. Tümevarımla $d$ çizilebilirdir, @prop:rcc-field gereğince $\sqrt d$ de çizilebilirdir. $K_i$'nin her elemanı $a, b \in K_{i-1}$ için $a + b\sqrt d$ biçimindedir, bu yüzden @prop:rcc-field gereğince çizilebilirdir.
 :::
 
-Demek ki çizilebilir sayılar, karekökler altında kapalı olan, $\mathbb{C}$'nin en küçük alt cismini oluşturur. @fig:rcc-tower içindeki resim, bir kuleyi her düzeyde yeni bir noktayla üç düzey boyunca izler.
+Demek ki çizilebilir sayılar, $\mathbb{C}$'nin karekökler altında kapalı olan en küçük alt cismini oluşturur. @fig:rcc-tower içindeki resim, bir kuleyi her düzeyde yeni bir noktayla üç düzey boyunca izler.
 
 ::: figure fig:rcc-tower {fig=a5-rcc-tower width=0.95}
 Solda: her adımda derecesi 2 olan $\mathbb{Q} \subset \mathbb{Q}(\sqrt 3) \subset \mathbb{Q}(\sqrt 3, \sqrt{2 + \sqrt 3}) \subset \mathbb{Q}(\sqrt 3, \sqrt{2 + \sqrt 3}, i)$ kulesi. Sağda: her düzeyde yeni olan bir nokta: $\sqrt 3$, sonra $\sqrt{2 + \sqrt 3} = 2\cos 15^\circ$, sonra birim çember üzerinde $e^{i\pi/12}$.
@@ -134,7 +134,7 @@ func DegreeBound(e Expr) int { return 1 << len(Tower(e)) }
 
 ```
 
-Bu sırayla kurulan $\mathbb{Q}(\sqrt{r_1}, \dots, \sqrt{r_k})$ cismi, her adımının derecesi 1 ya da 2 olan bir zincirin tepesidir. Dolayısıyla sayının $\mathbb{Q}$ üzerindeki derecesi $2^k$'yı böler. Daha küçük de olabilir, çünkü listedeki bir karekök kendinden önceki cisimde zaten bulunabilir.
+Bu sırayla kurulan $\mathbb{Q}(\sqrt{r_1}, \dots, \sqrt{r_k})$ cismi, her adımının derecesi 1 ya da 2 olan bir zincirin tepesidir. Dolayısıyla sayının $\mathbb{Q}$ üzerindeki derecesi $2^k$'yi böler. Daha küçük de olabilir, çünkü listedeki bir karekök kendinden önceki cisimde zaten bulunabilir.
 
 ::: example ex:rcc-gauss-17 (17 kenarlı çokgen için Gauss formülü)
 Gauss 1796'da şunu buldu:

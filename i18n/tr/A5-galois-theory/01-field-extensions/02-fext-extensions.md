@@ -44,7 +44,7 @@ Bir $L/K$ genişlemesi $L$'yi $K$ üzerinde bir vektör uzayı yapar: $L$'nin el
 $[L : K]$ sonlu olduğunda $L/K$ genişlemesine **sonlu genişleme** (finite extension) denir. Aksi hâlde $[L : K] = \infty$ yazarız ve genişleme sonsuzdur.
 :::
 
-“Sonlu” sözcüğü eleman sayısına değil, boyuta bağlıdır: $\mathbb{Q}(\sqrt 2)/\mathbb{Q}$, sonsuz cisimlerin sonlu bir genişlemesidir.
+“Sonlu” sözcüğü eleman sayısını değil, boyutu anlatır: $\mathbb{Q}(\sqrt 2)/\mathbb{Q}$, sonsuz cisimlerin sonlu bir genişlemesidir.
 
 ::: example ex:fext-degrees (Dereceler)
 1. $[\mathbb{C} : \mathbb{R}] = 2$; taban $1$, $i$'dir.
@@ -67,7 +67,7 @@ A2 dereceyi eleman saymak için kullandı: karakteristiği $p$ olan sonlu bir $F
 ## Ara cisimler
 
 ::: definition def:fext-intermediate (Ara cisim)
-$L/K$ bir genişleme olsun. $L$'nin $K \subseteq E \subseteq L$ koşulunu sağlayan bir $E$ alt cismine $L/K$ için bir **ara cisim** (intermediate field) denir. Kapsama ile sıralanan ara cisimler, $L/K$'nın **ara cisimler kafesi**ni (lattice of intermediate fields) oluşturur.
+$L/K$ bir genişleme olsun. $L$'nin $K \subseteq E \subseteq L$ koşulunu sağlayan bir $E$ alt cismine $L/K$ için bir **ara cisim** (intermediate field) denir. Kapsama ile sıralanan ara cisimler, $L/K$'nin **ara cisimler kafesi**ni (lattice of intermediate fields) oluşturur.
 :::
 
 $K$ ve $L$ olmak üzere iki uç da ara cisimdir. Ara cisimlerden oluşan herhangi bir kümenin kesişimi yine bir ara cisimdir, çünkü @def:fext-intermediate içindeki her koşul bunların her birinde geçerlidir. Bu yüzden iki $E$ ve $F$ ara cismi için ikisinin de altında kalan bir en büyük ara cisim vardır: $E \cap F$. İkisinin de üstünde kalan bir en küçük ara cisim de vardır: $E$ ve $F$'yi içeren bütün alt cisimlerin kesişimi. @sec:fext-tower buna $EF$ bileşik cismi der. Bu iki işlem, ara cisimler kümesini A3'teki [[subgroup-lattice|alt grup kafesi]] anlamında bir kafes yapar (A3, @sec:cos-lattice).
@@ -80,7 +80,7 @@ $\mathbb{Q}(\sqrt 2, \sqrt 3)/\mathbb{Q}$ genişlemesinin en az beş ara cismi v
 $\mathbb{Q}(\sqrt 2, \sqrt 3)/\mathbb{Q}$ genişlemesinin beş ara cismi, büyük cisim üstte olacak şekilde bir eşkenar dörtgen olarak. Her kenar derecesi 2 olan bir kapsamadır ve derece kenarın üzerinde yazılıdır. Orta sıradaki üç cisim $\mathbb{Q}$'da buluşur ve herhangi ikisi bütün cismi üretir.
 :::
 
-Her ara cisimler kafesi bu kadar küçük değildir. $\mathbb{R}/\mathbb{Q}$ genişlemesinin sayılamaz çoklukta ara cismi vardır; örneğin @sec:fext-algebraic içindeki aşkın $t$ sayıları için $\mathbb{Q}(t)$ cisimleri. Bölüm 4, karakteristiği 0 olan bir sonlu genişlemenin yalnızca sonlu çoklukta ara cismi olduğunu ispatlar. Galois teorisi, birçok sonlu genişleme için kafesi, bir alt grup kafesinin ayna görüntüsü olarak hesaplar.
+Ara cisimler kafeslerinin hepsi bu kadar küçük değildir. $\mathbb{R}/\mathbb{Q}$ genişlemesinin sayılamaz çoklukta ara cismi vardır; örneğin @sec:fext-algebraic içindeki aşkın $t$ sayıları için $\mathbb{Q}(t)$ cisimleri. Bölüm 4, karakteristiği 0 olan bir sonlu genişlemenin yalnızca sonlu çoklukta ara cismi olduğunu ispatlar. Galois teorisi, birçok sonlu genişleme için kafesi, bir alt grup kafesinin ayna görüntüsü olarak hesaplar.
 
 ::: pitfall pit:fext-quotient-slash (Eğik çizgi bir bölüm yapısı değildir)
 $L/K$ gösterimi A3'teki $G/H$ bölüm grubuna ya da A4'teki $R/I$ bölüm halkasına benzer, ama yalnızca ikilinin adıdır. Bir cismin $(0)$ ve kendisi dışında ideali yoktur, bu yüzden “$L$ bölü $K$” ifadesinin bir anlamı yoktur. $[L : K]$ derecesi bir boyuttur ve bir bölüm yapısının eleman sayısı değildir.

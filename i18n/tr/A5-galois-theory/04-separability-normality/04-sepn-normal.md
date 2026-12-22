@@ -9,10 +9,10 @@ reviewed_by: ""
 $\mathbb{Q}(\sqrt[3]{2})$ cismi $\mathbb{R}$ içinde yer alır. $x^3 - 2$ polinomunun bir kökünü içerir, gerçek olmayan öbür iki kökünü içermez. Bir otomorfizma $\sqrt[3]{2}$ elemanını $x^3 - 2$ polinomunun cisimdeki bir köküne göndermelidir. Yalnızca tek seçenek vardır ve $\operatorname{Aut}(\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q})$ aşikârdır (@ex:splf-cbrt2-trivial). Normal genişlemeler, bunun olmadığı genişlemelerdir.
 
 ::: definition def:sepn-normal (Normal genişleme)
-$K[x]$ içinde bir kökü $L$ içinde bulunan her indirgenemez polinom $L$ üzerinde parçalanıyorsa, cebirsel bir $L/K$ genişlemesine **normal genişleme** (normal extension) denir.
+$K[x]$ içindeki, $L$'de bir kökü bulunan her indirgenemez polinom $L$ üzerinde parçalanıyorsa, cebirsel bir $L/K$ genişlemesine **normal genişleme** (normal extension) denir.
 :::
 
-Başka bir deyişle, her $\alpha \in L$ elemanıyla birlikte $L$ cismi $m_\alpha$ polinomunun bütün köklerini içerir. @fig:sepn-normal içindeki resim, 2'nin küp köklerini iki cisimle karşılaştırır.
+Başka bir deyişle, her $\alpha \in L$ elemanıyla birlikte $L$ cismi $m_\alpha$ polinomunun bütün köklerini içerir. @fig:sepn-normal içindeki resim, 2'nin küpköklerini iki cisimle karşılaştırır.
 
 ::: figure fig:sepn-normal {fig=a5-sepn-normal width=0.95}
 $x^3 - 2$ polinomunun $\theta = \sqrt[3]{2}$, $\omega\theta$ ve $\omega^2\theta$ kökleri karmaşık düzlemde. Solda: $\mathbb{Q}(\sqrt[3]{2})$ gerçek eksen üzerindedir ve yalnızca $\theta$ kökünü içerir, bu yüzden $\mathbb{Q}$ üzerinde normal değildir. Sağda: $\mathbb{Q}(\sqrt[3]{2}, \omega)$ üçünü de içerir.
@@ -63,7 +63,7 @@ $\mathbb{Q} \subset \mathbb{Q}(\sqrt 2) \subset \mathbb{Q}(\sqrt[4]{2})$ kulesi.
 Normal olmayan sonlu bir genişleme, normal olan bir genişlemenin içinde yer alır ve bunların en küçüğü vardır.
 
 ::: definition def:sepn-normal-closure (Normal kapanış)
-$L/K$ sonlu bir genişleme olsun. $M/K$ normal olan ve $L \subseteq N \subsetneq M$ koşulunu sağlayan hiçbir $N$ cismi $K$ üzerinde normal olmayan, $L$ cisminin bir $M$ genişlemesine $L/K$ için bir **genişlemenin normal kapanışı** (normal closure of an extension) denir.
+$L/K$ sonlu bir genişleme ve $M$, $L$ cisminin bir genişlemesi olsun. $M/K$ normalse ve $L \subseteq N \subsetneq M$ koşulunu sağlayan hiçbir $N$ cismi $K$ üzerinde normal değilse $M$ cismine $L/K$ için bir **genişlemenin normal kapanışı** (normal closure of an extension) denir.
 :::
 
 Bir tane kurmak için $L = K(\alpha_1, \dots, \alpha_n)$ yazın ve $M$ cismini, $L$ üzerinde $f = m_{\alpha_1}\cdots m_{\alpha_n}$ polinomunun, yani $K$ üzerindeki minimal polinomların çarpımının, bir parçalanma cismi olarak alın. $\alpha_i$ elemanları $f$ polinomunun kökleri arasındadır, bu yüzden $M$ cismi $K$ üzerinde $f$ polinomunun kökleriyle üretilir. Böylece $M$, $K$ üzerinde $f$ polinomunun bir parçalanma cismidir ve @thm:sepn-normal-splitting gereğince normaldir. $N/K$ normal olacak biçimde $L \subseteq N \subseteq M$ ise her $m_{\alpha_i}$ polinomunun $N$ içinde $\alpha_i$ kökü vardır, bu yüzden $N$ üzerinde parçalanır. O zaman $N$, $f$ polinomunun her kökünü içerir ve $N = M$ olur.

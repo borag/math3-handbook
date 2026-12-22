@@ -79,7 +79,7 @@ $E = \mathbb{Q}(x + y, xy)$ olsun. $x$ ve $y$ elemanları $T^2 - (x + y)T + xy \
 :::
 
 ::: solution exr:aclo-cone
-$R = \mathbb{Q}[x, y]$ yazın. $R[z]/(z^2 - x^2 - y^2)$ bölümü $1, z$ tabanlı serbest bir $R$-modüldür, bu yüzden $R$ bu bölüme birebir olarak gömülür ve $x$ ile $y$, $F$ içinde bağımsızdır. $F$ cismi $z^2 = x^2 + y^2$ olan $\mathbb{Q}(x, y)(z)$'dir ve $\mathbb{Q}(x, y)$ üzerinde cebirseldir. Demek ki $\operatorname{trdeg}_{\mathbb{Q}} F = 2$.
+$R = \mathbb{Q}[x, y]$ yazın. $R[z]/(z^2 - x^2 - y^2)$ bölüm halkası $1, z$ tabanlı serbest bir $R$-modüldür, bu yüzden $R$ bu halkaya birebir olarak gömülür ve $x$ ile $y$, $F$ içinde bağımsızdır. $F$ cismi $z^2 = x^2 + y^2$ olan $\mathbb{Q}(x, y)(z)$'dir ve $\mathbb{Q}(x, y)$ üzerinde cebirseldir. Demek ki $\operatorname{trdeg}_{\mathbb{Q}} F = 2$.
 
 $F$ içinde $z \neq 0$. $u = x/z$ ve $v = y/z$ olsun; $u^2 + v^2 = 1$ ve $F = \mathbb{Q}(z, u, v)$. $v^2 = 1 - u^2$ olduğundan $F$, $\mathbb{Q}(z, u)$ üzerinde cebirseldir, bu yüzden $\{z, u\}$ bir aşkınlık tabanıdır ve $u$, $K = \mathbb{Q}(z)$ üzerinde aşkındır. Böylece $K(u, v)$, çemberin $K$ üzerindeki fonksiyon cismidir. @prop:aclo-circle gereğince $K(u, v) = K(t)$ olur ve
 $$ t = \frac{v}{1 + u} = \frac{y/z}{1 + x/z} = \frac{y}{z + x} . $$
@@ -87,7 +87,7 @@ Dolayısıyla $F = \mathbb{Q}(z, t)$. Aşkınlık derecesi 2'dir ve iki üreteci
 :::
 
 ::: solution exr:aclo-t-squared
-$u = t^2$ için, $f = t^2$, $g = 1$ ile @lem:aclo-rational-degree derece 2'yi ve minimal polinom $X^2 - t^2$'yi verir. $u = t^3/(t + 1)$ için $t^3$ ve $t + 1$ aralarında asaldır, çünkü $-1$, $t^3$'ün kökü değildir. Derece $\max(3, 1) = 3$'tür ve minimal polinom $X^3 - u(X + 1) = X^3 - uX - u$'dur. $ad - bc \neq 0$ olan $u = (at + b)/(ct + d)$ için pay ve payda aralarında asaldır ve $u \notin \mathbb{Q}$, yani derece 1'dir ve $\mathbb{Q}(u) = \mathbb{Q}(t)$. $ad - bc = 0$ ise $u$ ya sabittir ya da tanımsızdır.
+$u = t^2$ için, $f = t^2$, $g = 1$ ile @lem:aclo-rational-degree dereceyi 2, minimal polinomu $X^2 - t^2$ olarak verir. $u = t^3/(t + 1)$ için $t^3$ ve $t + 1$ aralarında asaldır, çünkü $-1$, $t^3$'ün kökü değildir. Derece $\max(3, 1) = 3$'tür ve minimal polinom $X^3 - u(X + 1) = X^3 - uX - u$'dur. $ad - bc \neq 0$ olan $u = (at + b)/(ct + d)$ için pay ve payda aralarında asaldır ve $u \notin \mathbb{Q}$, yani derece 1'dir ve $\mathbb{Q}(u) = \mathbb{Q}(t)$. $ad - bc = 0$ ise $u$ ya sabittir ya da tanımsızdır.
 :::
 
 ::: solution exr:aclo-countable-closure
@@ -123,7 +123,7 @@ Payda $(3\alpha^2 + 3\alpha + 1)q^3 \approx 9.54\,q^3$ olur ve bu $0.105/q^3$ ve
 ::: solution exr:aclo-tower-additive
 Kümeler ayrıktır, çünkü $B$'nin her elemanı $L$ içindedir ve $L$ üzerinde cebirseldir, $C$ ise $L$ üzerinde bağımsızdır.
 
-Bağımsızlık. $f$, $K$ üzerinde bir polinom olsun ve farklı $b_i \in B$ ile $c_j \in C$ için $f(b_1, \dots, b_r, c_1, \dots, c_s) = 0$ olsun. $f = \sum_\gamma g_\gamma(X)\,Y^\gamma$ yazın; toplam $c$ değişkenlerindeki $Y^\gamma$ tek terimlileri üzerindendir. $C$, $L$ üzerinde bağımsız olduğundan ve $g_\gamma(b) \in L$ olduğundan bütün $g_\gamma(b) = 0$. $B$, $K$ üzerinde bağımsız olduğundan bütün $g_\gamma = 0$. Demek ki $f = 0$.
+Bağımsızlık. $f$, $K$ üzerinde bir polinom olsun ve birbirinden farklı $b_i \in B$ ile $c_j \in C$ için $f(b_1, \dots, b_r, c_1, \dots, c_s) = 0$ olsun. $f = \sum_\gamma g_\gamma(X)\,Y^\gamma$ yazın; toplam $c$ değişkenlerindeki $Y^\gamma$ tek terimlileri üzerindendir. $C$, $L$ üzerinde bağımsız olduğundan ve $g_\gamma(b) \in L$ olduğundan bütün $g_\gamma(b) = 0$. $B$, $K$ üzerinde bağımsız olduğundan bütün $g_\gamma = 0$. Demek ki $f = 0$.
 
 Cebirsellik. $M$'nin $K(B \cup C)$ üzerinde cebirsel olan elemanları bir cisim oluşturur. Bu cisim $C$'yi içerir ve $L$'yi de içerir, çünkü $L$, $K(B)$ üzerinde cebirseldir. Demek ki $L(C)$'yi içerir. $M$, $L(C)$ üzerinde cebirseldir, bu yüzden @thm:fext-algebraic-tower gereğince $K(B \cup C)$ üzerinde cebirseldir. Böylece $B \cup C$ bir aşkınlık tabanıdır ve birleşim ayrık olduğundan $|B \cup C| = |B| + |C|$.
 :::
@@ -149,7 +149,7 @@ Yoğunluk için $x$ bir Liouville sayısı ve $r = a/b$ bir rasyonel sayı olsun
 :::
 
 ::: solution exr:aclo-cantor-1874
-$N$ yüksekliğindeki bir polinomda $n \leq N$ ve $|a_i| \leq N$ olur, bu yüzden bunlardan sonlu sayıda vardır. Yüksekliği en çok $N$ olan polinomların kökleri sonlu bir küme oluşturur ve bu kümeleri $N = 1, 2, \dots$ için sıralamak bütün gerçek cebirsel sayıları sıralar.
+$N$ yüksekliğindeki bir polinomda $n \leq N$ ve $|a_i| \leq N$ olur, bu yüzden bunlardan sonlu sayıda vardır. Yüksekliği en çok $N$ olan polinomların kökleri sonlu bir küme oluşturur ve bu kümeleri $N = 1, 2, \dots$ için art arda listelemek bütün gerçek cebirsel sayıların listesini verir.
 
 Yükseklik 1: $x$, kökü 0. Yükseklik 2: $x - 1$ ve $x + 1$, kökleri $\pm 1$; $x^2$ polinomu indirgenebilirdir. Yükseklik 3: $x \pm 2$ ve $2x \pm 1$, kökleri $\pm 2$ ve $\pm 1/2$; bir de gerçek kökü olmayan $x^2 + 1$. $x^2 - 1$, $x^2 \pm x$ ve $x^3$ polinomları indirgenebilirdir ve $2x^2$ ilkel değildir. Yükseklik 4'te 12 gerçek sayı vardır: $x \pm 3$ ve $3x \pm 1$ polinomlarından $\pm 3$ ve $\pm 1/3$, $x^2 - 2$ polinomundan $\pm\sqrt 2$, $2x^2 - 1$ polinomundan $\pm \sqrt 2/2$ ve $x^2 \pm x - 1$ polinomlarından $(\pm 1 \pm \sqrt 5)/2$.
 :::

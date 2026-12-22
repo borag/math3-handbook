@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sonlu cisim, Galois teorisinin tamamının bir arada gerçekleştiği en küçük yerdir. Her sonlu cismin bir $p$ asalı için $p^n$ elemanı vardır. Bu tür her sayı için izomorfizma farkıyla tek bir cisim vardır ve bu cisim $\mathbb{F}_{p^n}$ ile yazılır. Alt cisimleri kolayca sıralanır, otomorfizmaları devirli bir grup oluşturur ve her sonlu genişlemesi basittir. Bu bölüm bu olguları elle ispatlar. Bölüm 6 ise bunları temel teoremin ilk tam örneği olarak okur.
+Sonlu cisim, Galois teorisinin tamamının bir arada gerçekleştiği en küçük yerdir. Her sonlu cismin bir $p$ asalı için $p^n$ elemanı vardır. Bu tür her sayı için izomorfizma farkıyla tek bir cisim vardır ve bu cisim $\mathbb{F}_{p^n}$ ile yazılır. Alt cisimleri kolayca listelenir, otomorfizmaları devirli bir grup oluşturur ve her sonlu genişlemesi basittir. Bu bölüm bu olguları elle ispatlar. Bölüm 6 ise bunları temel teoremin ilk tam örneği olarak okur.
 
 Tam tablolu ilk örnek $\mathbb{F}_8 = \mathbb{F}_2[x]/(x^3 + x + 1)$ cismidir. Sıfırdan farklı yedi elemanı, $x$'in $\alpha$ sınıfının $1, \alpha, \alpha^2, \dots, \alpha^6$ kuvvetleridir. Bu yüzden $\mathbb{F}_8$ içindeki çarpma, üslerin 7 modülünde toplanmasıdır ve çarpım tablosu kaydırılmış bir örüntüdür (@fig:ffld-opening).
 
@@ -25,8 +25,8 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - indirgenemez polinomlardan $\mathbb{F}_4$, $\mathbb{F}_8$, $\mathbb{F}_9$ ve $\mathbb{F}_{16}$ cisimlerini kurmak ve bunların içinde hesap yapmak;
 - $p^n$ elemanlı bir cismin var olduğunu ve izomorfizma farkıyla tek olduğunu ispatlamak;
 - $\mathbb{F}_q^\times$ grubunun bir üretecini bulmak ve bununla ayrık logaritmaları hesaplamak;
-- $\mathbb{F}_{p^n}$ cisminin alt cisimlerini sıralamak ve kafeslerini çizmek;
-- $\mathbb{F}_{p^n}$ cisminin otomorfizmalarını ve bir elemanın eşleniklerini tanımlamak;
+- $\mathbb{F}_{p^n}$ cisminin alt cisimlerini listelemek ve kafeslerini çizmek;
+- $\mathbb{F}_{p^n}$ cisminin otomorfizmalarını ve bir elemanın eşleniklerini betimlemek;
 - $x^{p^n} - x$ polinomunu indirgenemez polinomların çarpımı olarak yazmak ve bir polinomun indirgenemezliğini Rabin testiyle test etmek;
 - doğrusal geri beslemeli bir kaydırma yazmacının periyodunu bulmak ve AES cisminde hesap yapmak.
 

@@ -79,7 +79,7 @@ bunun rasyonel kökü yoktur, dolayısıyla $x^5 - 4x + 2$ köklerle çözüleme
 
 Ortadaki satırlarda diskriminant bir karedir, dolayısıyla $G$, $F_{20} \cap A_5$'in bir eşleniğinin içinde yer alır. Bu grup, dihedral grup $D_5$'tir. Geçişli alt grupları $D_5$ ve $C_5$'tir. $x^5 - 5x + 12$ için 3 modülündeki örüntü $1\,2\,2$'dir, dolayısıyla $G$ mertebesi 2 olan bir eleman içerir ve $G = D_5$ olur. Son polinomun bir kökü $2\cos(2\pi/11)$'dir ve parçalanma cismi, $\mathbb{Q}(\zeta_{11})$'in derecesi 5 olan gerçek alt cismidir. Dolayısıyla grubu $C_5$'tir ve örüntüleri yalnızca $1^5$ ve $5$'tir.
 
-Yöntem genelleştirilebilir. Stauduhar yöntemi, $S_n$'in geçişli alt gruplarının kafesinde aşağı doğru ilerler. Her adımda bir maksimal alt grup için bir rezolvent hesaplar ve bu rezolventin bir kökü olup olmadığını test eder; bunu yaparken $f$'nin köklerini yüksek duyarlılıkla bilir. Bilgisayar cebiri sistemleri bu yöntemin geliştirilmiş biçimlerini Dedekind teoremiyle birlikte kullanır.
+Yöntem genelleştirilebilir. Stauduhar yöntemi, $S_n$'nin geçişli alt gruplarının kafesinde aşağı doğru ilerler. Her adımda bir maksimal alt grup için bir rezolvent hesaplar ve bu rezolventin bir kökü olup olmadığını test eder; bunu yaparken $f$'nin köklerini yüksek duyarlılıkla bilir. Bilgisayar cebiri sistemleri bu yöntemin geliştirilmiş biçimlerini Dedekind teoremiyle birlikte kullanır.
 
 ::: check chk:cgal-resolvents
 1. $F = x_1 + x_2$ polinomunun sabitleyeni $S_4$'ün hangi alt grubudur ve $R_F$'nin derecesi kaçtır?

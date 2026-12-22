@@ -52,7 +52,7 @@ burada $\beta$, $\sigma \in G$ için farklı $\sigma(\alpha)$ elemanları üzeri
 :::
 
 ::: proof
-İlk kısım yukarıdaki (d) ⇒ (b) adımıdır, çünkü $L^G = K$. İkincisi yörünge-sabitleyen teoremidir (A3, @thm:act-orbit-stabilizer).
+İlk iddia yukarıdaki (d) ⇒ (b) adımıdır, çünkü $L^G = K$. İkincisi yörünge-sabitleyen teoremidir (A3, @thm:act-orbit-stabilizer).
 :::
 
 $\alpha$'nın $K$ üzerindeki eşlenikleri, yani $m_\alpha$'nın kökleri, böylece Galois grubu altındaki görüntüleridir. Örneğin $\mathbb{Q}(\sqrt 2, \sqrt 3)$ içinde $\sqrt 2 + \sqrt 3$'ün $V_4$ altındaki yörüngesi $\{\pm\sqrt 2 \pm \sqrt 3\}$ kümesidir. Bu dört elemandır ve dört çarpanın çarpımı $x^4 - 10x^2 + 1$ olur.
@@ -71,7 +71,7 @@ Son iki örnek farklı biçimlerde başarısız olur: ilki kökleri eksik bırak
 Galois genişlemeleri tabandan yukarı çıkarken iyi davranır ama aşağı inerken iyi davranmaz.
 
 ::: proposition prop:ftgt-galois-over-intermediate (Ara cisim üzerinde Galois)
-$L/K$ Galois olsun ve $E$ bir ara cisim olsun. O zaman $L/E$ Galois'dır ve $\operatorname{Gal}(L/E)$, $\operatorname{Gal}(L/K)$'nin mertebesi $[L : E]$ olan bir alt grubudur.
+$L/K$ Galois olsun ve $E$ bir ara cisim olsun. O zaman $L/E$ Galois'dır ve $\operatorname{Gal}(L/E)$, $\operatorname{Gal}(L/K)$'nın mertebesi $[L : E]$ olan bir alt grubudur.
 :::
 
 ::: proof

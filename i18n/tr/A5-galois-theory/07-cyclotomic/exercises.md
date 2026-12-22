@@ -11,11 +11,11 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:cycl-degree-15 {level=1}
-$[\mathbb{Q}(\zeta_{15}) : \mathbb{Q}]$ değerini bulun ve $(\mathbb{Z}/15\mathbb{Z})^\times$ grubunu devirli grupların çarpımı olarak yazın. $\mathbb{Q}(\zeta_{15})$ cisminin kaç tane ikinci dereceden alt cismi vardır? $\mathbb{Q}(\zeta_3)$ ve $\mathbb{Q}(\zeta_5)$ cisimlerini kullanarak bunları adlandırın.
+$[\mathbb{Q}(\zeta_{15}) : \mathbb{Q}]$ değerini bulun ve $(\mathbb{Z}/15\mathbb{Z})^\times$ grubunu devirli grupların çarpımı olarak yazın. $\mathbb{Q}(\zeta_{15})$ cisminin kaç tane kuadratik alt cismi vardır? $\mathbb{Q}(\zeta_3)$ ve $\mathbb{Q}(\zeta_5)$ cisimlerini kullanarak bunların hangileri olduğunu belirtin.
 :::
 
 ::: exercise exr:cycl-sqrt5 {level=1}
-$\zeta = \zeta_5$ olsun. $(1 + 2\zeta + 2\zeta^4)^2 = 5$ olduğunu gösterin. Buradan $\mathbb{Q}(\sqrt 5)$ cisminin $\mathbb{Q}(\zeta_5)$ cisminin ikinci dereceden alt cismi olduğunu çıkarın ve onu sabit bırakan $(\mathbb{Z}/5\mathbb{Z})^\times$ alt grubunu bulun.
+$\zeta = \zeta_5$ olsun. $(1 + 2\zeta + 2\zeta^4)^2 = 5$ olduğunu gösterin. Buradan $\mathbb{Q}(\sqrt 5)$ cisminin $\mathbb{Q}(\zeta_5)$ cisminin kuadratik alt cismi olduğunu çıkarın ve onu sabit bırakan $(\mathbb{Z}/5\mathbb{Z})^\times$ alt grubunu bulun.
 :::
 
 ::: exercise exr:cycl-roots-fq {level=1}
@@ -27,11 +27,11 @@ $n \geq 2$ olsun. $n$ bir $p$ asalının kuvveti olduğunda $\Phi_n(1) = p$ oldu
 :::
 
 ::: exercise exr:cycl-subfields-13 {level=2}
-$\mathbb{Q}(\zeta_{13})$ cisminin alt cisimlerinin kafesini derecelerle birlikte çizin. Her alt cisim için onu üreten bir Gauss periyodu belirtin. İkinci dereceden alt cismin $\mathbb{Q}(\sqrt{13})$ olduğunu gösterin.
+$\mathbb{Q}(\zeta_{13})$ cisminin alt cisimlerinin kafesini derecelerle birlikte çizin. Her alt cisim için onu üreten bir Gauss periyodu belirtin. Kuadratik alt cismin $\mathbb{Q}(\sqrt{13})$ olduğunu gösterin.
 :::
 
 ::: exercise exr:cycl-roots-in-field {level=2}
-$\mathbb{Q}(\zeta_n)$ cismindeki birim köklerin, $n$ tek olduğunda $2n$. dereceden birim kökler, $n$ çift olduğunda $n$. dereceden birim kökler olduğunu gösterin. ($\zeta_m \in \mathbb{Q}(\zeta_n)$ ise $\varphi(n)$ ile $\varphi(\operatorname{lcm}(m, n))$ değerlerini karşılaştırın.)
+$\mathbb{Q}(\zeta_n)$ cismindeki birim köklerin, $n$ tek sayı olduğunda $2n$. dereceden birim kökler, $n$ çift olduğunda $n$. dereceden birim kökler olduğunu gösterin. ($\zeta_m \in \mathbb{Q}(\zeta_n)$ ise $\varphi(n)$ ile $\varphi(\operatorname{lcm}(m, n))$ değerlerini karşılaştırın.)
 :::
 
 ::: exercise exr:cycl-cubic-7 {level=2}
@@ -39,7 +39,7 @@ $\mathbb{Q}(\cos(2\pi/7))$ cisminin $\mathbb{Q}(\zeta_7)$ cisminin tek üçünc�
 :::
 
 ::: exercise exr:cycl-phi8-mod-q {level=2}
-@thm:cycl-mod-q teoremini kullanarak $x^4 + 1$ polinomunun $q \equiv 1 \pmod 8$ olan bir $q$ asalı modülünde dört doğrusal çarpana, diğer her tek asal modülünde iki ikinci dereceden çarpana ayrıldığını gösterin. @exr:ffld-x4-plus-1 ile karşılaştırın.
+@thm:cycl-mod-q teoremini kullanarak $x^4 + 1$ polinomunun $q \equiv 1 \pmod 8$ olan bir $q$ asalı modülünde dört doğrusal çarpana, tek sayı olan diğer her asal modülünde iki ikinci dereceden çarpana ayrıldığını gösterin. @exr:ffld-x4-plus-1 ile karşılaştırın.
 :::
 
 ::: exercise exr:cycl-periods-17-compute {level=2 compute=true}
@@ -76,7 +76,7 @@ $n \geq 3$ olsun. $\mathbb{Q}(\zeta_n) \cap \mathbb{R} = \mathbb{Q}(\cos(2\pi/n)
 :::
 
 ::: exercise exr:cycl-gauss-17 {level=4 source=gauss1801}
-Gauss'un Disquisitiones Arithmeticae [@gauss1801] kitabının çemberi bölmeyi ve 17-geni ele aldığı VII. kısmını okuyun. Gauss periyotları $(f, \lambda)$ gösterimiyle yazar: $\zeta^\lambda$ ile başlayan $f$ terimli periyot. Onun adımlarını @prop:cycl-periods-17 önermesine çevirin. Sonra onun yöntemini $p = 257$ için uzunluğu 64 olan periyotlara kadar uygulayın. Uzunluğu 128 olan iki periyodun sağladığı ikinci dereceden denklemi bulun. Sonra uzunluğu 64 olan dört periyot için bunların üzerindeki ikinci dereceden denklemleri bulun.
+Gauss'un Disquisitiones Arithmeticae [@gauss1801] kitabının çemberi bölmeyi ve 17 kenarlı çokgeni ele aldığı VII. kısmını okuyun. Gauss periyotları $(f, \lambda)$ gösterimiyle yazar: $\zeta^\lambda$ terimini içeren $f$ terimli periyot. Onun adımlarını @prop:cycl-periods-17 önermesine çevirin. Sonra onun yöntemini $p = 257$ için uzunluğu 64 olan periyotlara kadar uygulayın. Uzunluğu 128 olan iki periyodun sağladığı ikinci dereceden denklemi bulun. Sonra uzunluğu 64 olan dört periyot için bunların üzerindeki ikinci dereceden denklemleri bulun.
 :::
 
 ::: exercise exr:cycl-kummer {level=4 source=kummer1847}

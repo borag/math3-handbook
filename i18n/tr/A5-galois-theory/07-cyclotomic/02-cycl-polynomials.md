@@ -34,10 +34,10 @@ $$ x^{12} - 1 = \Phi_1\Phi_2\Phi_3\Phi_4\Phi_6\Phi_{12} = (x - 1)(x + 1)(x^2 + x
 @fig:cycl-divisors içindeki resim bu çarpanları 12'nin bölenleri üzerine yerleştirir. $d \mid 12$ için $x^d - 1$ polinomu, $d$'de ve $d$'nin altında bulunan çarpanların çarpımıdır.
 
 ::: figure fig:cycl-divisors {fig=a5-cycl-divisors width=0.9}
-12'nin bölenleri, bölünebilirliğe göre sıralanmış ve her $d$ böleninde $\Phi_d$ ile gösterilmiş. $d$'de ve $d$'nin altında bulunan çarpanların çarpımı $x^d - 1$ eder. Örneğin $x^6 - 1 = \Phi_1\Phi_2\Phi_3\Phi_6$ olur; bu, 6'nın altındaki taralı kümedir.
+12'nin bölenleri, bölünebilirliğe göre sıralanmış ve her $d$ böleninde $\Phi_d$ ile gösterilmiş. $d$'de ve $d$'nin altında bulunan çarpanların çarpımı $x^d - 1$ eder. Örneğin $x^6 - 1 = \Phi_1\Phi_2\Phi_3\Phi_6$ olur; bu, 6'nın altındaki gölgeli kümedir.
 :::
 
-## Tam sayı katsayıları
+## Tam sayı katsayılar
 
 $\Phi_n$ tanımı karmaşık sayıları kullanır, ama örneklerin katsayıları tam sayıdır. Çarpım formülü bunun nedenini açıklar.
 
@@ -121,7 +121,7 @@ $$ \Phi_{105} \equiv \frac{(1 - x^3)(1 - x^5)(1 - x^7)}{1 - x} \equiv (1 - x^3 -
 Sağ taraftaki $x^7$ katsayısı $1 - 1 - 1 - 1 = -2$'dir. $\Phi_{105}$ derecesi $\varphi(105) = 48$ olan bir palindrom olduğundan, $x^{48 - 7} = x^{41}$ katsayısı da $-2$'dir.
 :::
 
-Aynı hesap $\Phi_{105} = 1 + x + x^2 - x^5 - x^6 - 2x^7 - \dots$ verir. $105 = 3 \cdot 5 \cdot 7$ sayısı, birbirinden farklı üç tek asal çarpanı olan en küçük $n$ sayısıdır. `TestPhi105` testi, $n < 105$ olan her $\Phi_n$'nin katsayılarının $\{-1, 0, 1\}$ kümesinde olduğunu ve $\Phi_{105}$'in yalnızca $x^7$ ve $x^{41}$ terimlerinde $-2$ katsayısına sahip olduğunu kontrol eder.
+Aynı hesap $\Phi_{105} = 1 + x + x^2 - x^5 - x^6 - 2x^7 - \dots$ verir. $105 = 3 \cdot 5 \cdot 7$ sayısı, birbirinden farklı ve tek sayı olan üç asal çarpanı bulunan en küçük $n$ sayısıdır. `TestPhi105` testi, $n < 105$ olan her $\Phi_n$'nin katsayılarının $\{-1, 0, 1\}$ kümesinde olduğunu ve $\Phi_{105}$'in yalnızca $x^7$ ve $x^{41}$ terimlerinde $-2$ katsayısına sahip olduğunu kontrol eder.
 
 ::: check chk:cycl-polynomials
 1. Çarpım formülünü kullanarak $x^{15} - 1$'den $\Phi_{15}$'i hesaplayın.

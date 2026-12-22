@@ -70,7 +70,7 @@ Böylece $x^3 + y^3 + z^3 = e_1^3 - 3e_1e_2 + 3e_3$ bulunur.
 Baş terim algoritması $x^3 + y^3 + z^3$ üzerinde. $a_1 \geq a_2 \geq a_3$ olan 3. dereceden $(a_1, a_2, a_3)$ üsleri soldan sağa sözlük sırasıyla listelenmiştir: $(3,0,0)$, $(2,1,0)$, $(1,1,1)$. Her adım baş terimi yok eder ve sonraki baş terim daha küçüktür. Üç adım sırasıyla $e_1^3$, $-3e_1e_2$ ve $3e_3$ terimlerini çıkarır.
 :::
 
-`symmetric` paketinin `Reduce` fonksiyonu algoritmayı tam rasyonel katsayılarla çalıştırır ve her adımı kaydeder.
+`symmetric` paketinin `Reduce` fonksiyonu algoritmayı kesin rasyonel katsayılarla çalıştırır ve her adımı kaydeder.
 
 ```go file=examples/A5/symmetric/symmetric.go region=reduce
 for !p.IsZero() {
@@ -133,7 +133,7 @@ Sonuncusu @ex:splf-sum-cubes ile uyumludur. $m > n$ için son terim 0'dır ve he
 4. $p_1, \dots, p_k$ değerlerini döndürün
 :::
 
-`PowerSums` fonksiyonu, @eq:splf-vieta içindeki gibi işaretli bir polinomun katsayıları olan $e_1, \dots, e_n$ sayılarını alır ve kökleri bulmadan köklerin kuvvet toplamlarını döndürür.
+`PowerSums` fonksiyonu, bir polinomun, işaretleri @eq:splf-vieta içindeki gibi alınan katsayıları olan $e_1, \dots, e_n$ sayılarını alır ve kökleri bulmadan köklerin kuvvet toplamlarını döndürür.
 
 ```go file=examples/A5/symmetric/symmetric.go region=newton
 for m := 1; m <= k; m++ {

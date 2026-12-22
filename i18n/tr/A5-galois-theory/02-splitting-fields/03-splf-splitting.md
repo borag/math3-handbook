@@ -49,10 +49,10 @@ $x^4 - 2$ polinomunun $\delta = \sqrt[4]{2}$ olmak üzere dört kökü $\pm\delt
 
 ## 8. dereceden birim kökler
 
-$\zeta = e^{2\pi i/8} = (1 + i)/\sqrt 2$ olsun. O zaman $\zeta^4 = e^{\pi i} = -1$ olur, yani $\zeta$, $x^4 + 1$ polinomunun bir köküdür. Dört kök, tek kuvvetler olan $\zeta, \zeta^3, \zeta^5, \zeta^7$'dir ve birim çember üzerindeki bir karenin köşeleridir (@fig:splf-x4-plus-1).
+$\zeta = e^{2\pi i/8} = (1 + i)/\sqrt 2$ olsun. O zaman $\zeta^4 = e^{\pi i} = -1$ olur, yani $\zeta$, $x^4 + 1$ polinomunun bir köküdür. Dört kök, üssü tek sayı olan $\zeta, \zeta^3, \zeta^5, \zeta^7$ kuvvetleridir ve birim çember üzerindeki bir karenin köşeleridir (@fig:splf-x4-plus-1).
 
 ::: figure fig:splf-x4-plus-1 {fig=a5-splf-x4-plus-1 width=0.9}
-Solda: $x^4 + 1$ polinomunun $\zeta, \zeta^3, \zeta^5, \zeta^7$ kökleri birim çember üzerinde, $\zeta = e^{2\pi i/8}$ ile; çift kuvvetler $\pm 1, \pm i$ ise içi boş noktalarla gösterilmiştir. Sağda: $\mathbb{Q}(\zeta) = \mathbb{Q}(i, \sqrt 2)$ cismi ve 2. dereceden üç alt cismi; her birinin $\zeta$'dan gelen elemanı yazılmıştır.
+Solda: $x^4 + 1$ polinomunun $\zeta, \zeta^3, \zeta^5, \zeta^7$ kökleri birim çember üzerinde, $\zeta = e^{2\pi i/8}$ ile; üssü çift sayı olan kuvvetler $\pm 1, \pm i$ ise içi boş noktalarla gösterilmiştir. Sağda: $\mathbb{Q}(\zeta) = \mathbb{Q}(i, \sqrt 2)$ cismi ve 2. dereceden üç alt cismi; her birinin $\zeta$'dan gelen elemanı yazılmıştır.
 :::
 
 ::: example ex:splf-x4-plus-1 (x⁴ + 1 polinomunun parçalanma cismi)

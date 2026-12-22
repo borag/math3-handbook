@@ -44,13 +44,13 @@ $F$ ve $F'$, aynı $q$ sayıda elemanı olan sonlu cisimler olsun. O zaman $F \c
 :::
 
 ::: proof
-Her iki cismin karakteristiği $p$'dir, burada $q = p^n$'dir ve her ikisi de $\mathbb{F}_p$ asal cismini içerir. @prop:ffld-roots-xq gereğince $x^q - x$ polinomu $F$ üzerinde parçalanır ve kökleri $F$'nin tamamıdır. Bu yüzden $F$, $\mathbb{F}_p$ üzerinde bu köklerle üretilir ve $F$, $\mathbb{F}_p$ üzerinde $x^q - x$ polinomunun bir parçalanma cismidir. Aynısı $F'$ için de geçerlidir. $\mathbb{F}_p$ üzerinde bir polinomun iki parçalanma cismi izomorftur (@cor:splf-unique-over-k).
+Her iki cismin karakteristiği $p$'dir, burada $q = p^n$'dir ve her ikisi de $\mathbb{F}_p$ asal cismini içerir. @prop:ffld-roots-xq gereğince $x^q - x$ polinomu $F$ üzerinde parçalanır ve kökleri $F$'nin tamamıdır. Bu yüzden $F$, $\mathbb{F}_p$ üzerinde bu köklerle üretilir ve $F$, $\mathbb{F}_p$ üzerinde $x^q - x$ polinomunun bir parçalanma cismidir. Aynısı $F'$ için de geçerlidir. $\mathbb{F}_p$ üzerinde bir polinomun herhangi iki parçalanma cismi izomorftur (@cor:splf-unique-over-k).
 :::
 
 Bu yüzden $q$ elemanlı cisimden söz edebiliriz ve onu $\mathbb{F}_q$ diye yazarız. Eski kitaplar Galois cismi anlamında $\mathrm{GF}(q)$ yazar. İzomorfizma tek değildir. Örneğin $\mathbb{F}_4$ cisminin $\alpha \mapsto \alpha + 1$ otomorfizması vardır ve @sec:ffld-frobenius bütün otomorfizmaları bulur.
 
-::: example ex:ffld-f9-two-ways (Dokuz elemanlı cismin iki tanımı)
-@ex:ffld-f9 örneğinde $\mathbb{F}_3[x]/(x^2 + 1)$ ve $\mathbb{F}_3[x]/(x^2 + x + 2)$ cisimlerinin ikisinin de dokuz elemanı vardır, bu yüzden @thm:ffld-uniqueness gereğince izomorftur. @thm:splf-uniqueness teoreminin ispatı, ikinci cisimde $x$'in sınıfını birinci cisimdeki $x^2 + x + 2$ polinomunun bir köküne göndererek bir izomorfizma kurar. $1 + i$ kökü $a + bx \mapsto a + b(1 + i)$ dönüşümünü verir, öbür kök de ikinci bir izomorfizma verir. Öbür kök $1 + 2i$'dir, çünkü iki kökün toplamı $-1 = 2$'dir.
+::: example ex:ffld-f9-two-ways (Dokuz elemanlı cismin iki betimlemesi)
+@ex:ffld-f9 örneğinde $\mathbb{F}_3[x]/(x^2 + 1)$ ve $\mathbb{F}_3[x]/(x^2 + x + 2)$ cisimlerinin ikisinin de dokuz elemanı vardır, bu yüzden @thm:ffld-uniqueness gereğince izomorftur. @thm:splf-uniqueness teoreminin ispatı, ikinci cisimde $x$'in sınıfını $x^2 + x + 2$ polinomunun birinci cisimdeki bir köküne göndererek bir izomorfizma kurar. $1 + i$ kökü $a + bx \mapsto a + b(1 + i)$ dönüşümünü verir, öbür kök de ikinci bir izomorfizma verir. Öbür kök $1 + 2i$'dir, çünkü iki kökün toplamı $-1 = 2$'dir.
 :::
 
 @fig:ffld-xq-factor içindeki resim ileriye bakar. $\mathbb{F}_{16}$, $x^{16} - x$ polinomunun köklerinin kümesi olduğundan her elemanın minimal polinomu $x^{16} - x$ polinomunu böler. Elemanları minimal polinomlarına göre gruplamak, $x^{16} - x$ polinomunu $\mathbb{F}_2$ üzerinde çarpanlara ayırır.

@@ -23,12 +23,12 @@ $L/K$ bir genişleme olsun ve $\alpha_1, \dots, \alpha_n \in L$ olsun.
 
 1. $K(\alpha_1, \dots, \alpha_n)$, $f, g \in K[x_1, \dots, x_n]$ ve $g(\alpha_1, \dots, \alpha_n) \neq 0$ olmak üzere $f(\alpha_1, \dots, \alpha_n)/g(\alpha_1, \dots, \alpha_n)$ oranlarının kümesidir.
 2. $K(\alpha_1, \dots, \alpha_n) = K(\alpha_1, \dots, \alpha_{n-1})(\alpha_n)$.
-3. Herhangi bir $S \subseteq L$ için $K(S)$, $S$'nin sonlu alt kümeleri $T$ için $K(T)$ cisimlerinin birleşimidir.
+3. Herhangi bir $S \subseteq L$ için $K(S)$, $S$'nin sonlu $T$ alt kümeleri için $K(T)$ cisimlerinin birleşimidir.
 :::
 
 ::: proof
 1. $Q$ bu oranların kümesi olsun. $K$'yi ve $\alpha_i$'leri içeren her alt cisim $f(\alpha_1, \dots, \alpha_n)$ değerlerini ve onların oranlarını içerir, dolayısıyla $Q$'yu içerir. Ayrıca $Q$ bir alt cisimdir: $f/g + f'/g' = (fg' + f'g)/(gg')$ ve $(f/g)(f'/g') = (ff')/(gg')$ kuralları biçimi korur ve $f(\alpha_1, \dots, \alpha_n) \neq 0$ iken $(f/g)^{-1} = g/f$ olur. $Q$, $K$'yi ve her $\alpha_i$'yi içerir. Böylece $Q$ bu tür alt cisimlerin en küçüğü, yani $K(\alpha_1, \dots, \alpha_n)$'dir.
-2. İki taraf da $K$'yi ve $\alpha_1, \dots, \alpha_n$'i içeren alt cisimlerdir, bu yüzden her biri en küçüğünü, yani sol tarafı içerir. Sağ taraf, $K(\alpha_1, \dots, \alpha_{n-1})$'i ve $\alpha_n$'i içeren en küçük alt cisimdir. Sol taraf ikisini de içerir, dolayısıyla sağ tarafı içerir.
+2. İki taraf da $K$'yi ve $\alpha_1, \dots, \alpha_n$'yi içeren alt cisimlerdir, bu yüzden her biri en küçüğünü, yani sol tarafı içerir. Sağ taraf, $K(\alpha_1, \dots, \alpha_{n-1})$'i ve $\alpha_n$'yi içeren en küçük alt cisimdir. Sol taraf ikisini de içerir, dolayısıyla sağ tarafı içerir.
 3. Her $K(T)$, $K(S)$'nin içinde yer alır. $K(T)$'lerin birleşimi $U$ bir alt cisimdir, çünkü $U$'nun herhangi iki elemanı ortak bir $K(T \cup T')$ içinde yer alır. $U$, $K$'yi ve $S$'yi içerir, bu yüzden $U = K(S)$.
 :::
 
@@ -56,7 +56,7 @@ $\mathbb{Q}(\sqrt 2, \sqrt 3)$ içinde $\sqrt 6$ elemanı cismi üretmez: $\math
 
 ## Aşkın bir eleman eklemek
 
-Bazı elemanlar, sonlu boyutlu bir vektör uzayı olmayan bir cisim üretir. $\mathbb{R}$ içinde $\mathbb{Q}(\pi)$ cismi, rasyonel katsayılı polinomların $f(\pi)/g(\pi)$ oranlarının kümesidir. 1882'de Lindemann, $\pi$ sayısının sıfırdan farklı rasyonel katsayılı hiçbir polinomun kökü olmadığını ispatladı [@lindemann1882]. Bu yüzden $1, \pi, \pi^2, \dots$ kuvvetleri $\mathbb{Q}$ üzerinde doğrusal bağımsızdır ve $[\mathbb{Q}(\pi) : \mathbb{Q}] = \infty$ olur. $\pi$'nin polinomlarından oluşan $\mathbb{Q}[\pi]$ halkası bir cisim değildir, çünkü $1/\pi$, $\pi$'nin bir polinomu değildir (@exr:fext-pi-ring). @sec:fext-algebraic, $\mathbb{Q}(\pi)$'nin rasyonel fonksiyonların $\mathbb{Q}(x)$ cisminin bir kopyası olduğunu gösterir.
+Bazı elemanlar, sonlu boyutlu bir vektör uzayı olmayan bir cisim üretir. $\mathbb{R}$ içinde $\mathbb{Q}(\pi)$ cismi, rasyonel katsayılı polinomların $f(\pi)/g(\pi)$ oranlarının kümesidir. 1882'de Lindemann, $\pi$ sayısının rasyonel katsayılı, sıfırdan farklı hiçbir polinomun kökü olmadığını ispatladı [@lindemann1882]. Bu yüzden $1, \pi, \pi^2, \dots$ kuvvetleri $\mathbb{Q}$ üzerinde doğrusal bağımsızdır ve $[\mathbb{Q}(\pi) : \mathbb{Q}] = \infty$ olur. $\pi$'nin polinomlarından oluşan $\mathbb{Q}[\pi]$ halkası bir cisim değildir, çünkü $1/\pi$, $\pi$'nin bir polinomu değildir (@exr:fext-pi-ring). @sec:fext-algebraic, $\mathbb{Q}(\pi)$'nin rasyonel fonksiyonların $\mathbb{Q}(x)$ cisminin bir kopyası olduğunu gösterir.
 
 ::: pitfall pit:fext-two-generators (İki üreteç dereceyi ikiye katlamak zorunda değildir)
 İkinci bir eleman eklemek hiçbir şey eklemeyebilir. $\sqrt 8 = 2\sqrt 2$ olduğundan $\mathbb{Q}(\sqrt 2, \sqrt 8) = \mathbb{Q}(\sqrt 2)$ olur ve derecesi 4 değil, 2'dir. Aynı biçimde $\mathbb{Q}(\sqrt[3]{2}, \sqrt[3]{4}) = \mathbb{Q}(\sqrt[3]{2})$'dir. Yeni bir üretecin cismin içinde olup olmadığını her zaman kontrol edin.

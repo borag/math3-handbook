@@ -28,7 +28,7 @@ $\beta = \sqrt{2 + \sqrt 2}$ olsun ve $L = \mathbb{Q}(\beta)$ alın. $L$'nin $\m
 :::
 
 ::: exercise exr:kumm-x6-minus-2 {level=2}
-$x^6 - 2$ polinomunun $\mathbb{Q}$ üzerindeki parçalanma cisminin derecesinin 12 olduğunu gösterin. Galois grubunun, $a \in (\mathbb{Z}/6)^\times$ olmak üzere $\mathbb{Z}/6$ üzerindeki bütün $k \mapsto ak + b$ dönüşümlerinin grubu olduğunu gösterin. Bölümleri değişmeli olan bir alt grup zinciri verin.
+$x^6 - 2$ polinomunun $\mathbb{Q}$ üzerindeki parçalanma cisminin derecesinin 12 olduğunu gösterin. Galois grubunun, $a \in (\mathbb{Z}/6)^\times$ olmak üzere $\mathbb{Z}/6$ üzerindeki bütün $k \mapsto ak + b$ dönüşümlerinin grubu olduğunu gösterin. Bölüm grupları değişmeli olan bir alt grup zinciri verin.
 :::
 
 ::: exercise exr:kumm-x7-minus-3 {level=2}
@@ -37,7 +37,7 @@ $x^7 - 3$ polinomunun $\mathbb{Q}$ üzerindeki Galois grubunun mertebesini ve t�
 
 ::: exercise exr:kumm-pythagorean-triples {level=2}
 1. İki dik kenarın sırası farkıyla, @prop:kumm-pythagorean önermesiyle $(5, 12, 13)$, $(8, 15, 17)$ ve $(20, 21, 29)$ üçlülerini veren aralarında asal $m, n$ sayılarını bulun.
-2. $m, n$ aralarında asal ve $m - n$ tek ise $m^2 - n^2$, $2mn$ ve $m^2 + n^2$ sayılarının ortak çarpanı olmadığını gösterin.
+2. $m, n$ aralarında asal ve $m - n$ tek sayı ise $m^2 - n^2$, $2mn$ ve $m^2 + n^2$ sayılarının ortak çarpanı olmadığını gösterin.
 :::
 
 ::: exercise exr:kumm-casus-x3-3x-1 {level=2}
@@ -45,7 +45,7 @@ Cardano formülünü $x^3 - 3x + 1$ denklemine uygulayın. $u^3 = \omega$ olduğ
 :::
 
 ::: exercise exr:kumm-norm-f9 {level=2}
-$\mathbb{F}_9 = \mathbb{F}_3[i]$ olsun, burada $i^2 = -1$. $\sigma$, $\mathbb{F}_3$ üzerindeki Frobenius otomorfizması olsun. $N(\beta) = \beta^4$ olduğunu gösterin ve normu 1 olan elemanları sıralayın. Her biri için, @thm:kumm-hilbert90 teoreminin vaat ettiği gibi $\beta = \gamma/\sigma(\gamma)$ olacak şekilde bir $\gamma$ bulun.
+$\mathbb{F}_9 = \mathbb{F}_3[i]$ olsun, burada $i^2 = -1$. $\sigma$, $\mathbb{F}_3$ üzerindeki Frobenius otomorfizması olsun. $N(\beta) = \beta^4$ olduğunu gösterin ve normu 1 olan elemanları listeleyin. Her biri için, @thm:kumm-hilbert90 teoreminin vaat ettiği gibi $\beta = \gamma/\sigma(\gamma)$ olacak şekilde bir $\gamma$ bulun.
 :::
 
 ::: exercise exr:kumm-artin-schreier-fp {level=2}
@@ -75,7 +75,7 @@ $p$ bir asal sayı olsun. $K$ karakteristiği 0 olan ve ilkel bir $p$. dereceden
 :::
 
 ::: exercise exr:kumm-casus {level=3}
-$K \subseteq \mathbb{R}$ bir cisim olsun ve $f \in K[x]$ üç gerçek kökü olan indirgenemez bir kübik olsun. $f$'nin hiçbir kökünün, $R \subseteq \mathbb{R}$ olan bir $R/K$ kök genişlemesinde bulunmadığını gösterin. Demek ki @exr:kumm-casus-x3-3x-1 alıştırmasındaki $x^3 - 3x + 1$ gibi indirgenemez bir kübik için Cardano'nun $\mathbb{C}$ üzerinden dolaşımından kaçınılamaz. @ex:kumm-bombelli örneğindeki indirgenebilir kübik için kaçınılabilir, çünkü kökleri $\mathbb{Q}(\sqrt 3)$ içindedir. (Önce $\delta$'yı ekleyin. $\mathbb{R}$ içinde, üsleri asal olan bir kök kulesi ve $f$'nin ilk kök bulduğu cismi alın. @exr:kumm-xp-minus-a alıştırmasını kullanın.)
+$K \subseteq \mathbb{R}$ bir cisim olsun ve $f \in K[x]$ üç gerçek kökü olan indirgenemez bir kübik olsun. $f$'nin hiçbir kökünün, $R \subseteq \mathbb{R}$ olan bir $R/K$ kök genişlemesinde bulunmadığını gösterin. Demek ki @exr:kumm-casus-x3-3x-1 alıştırmasındaki $x^3 - 3x + 1$ gibi indirgenemez bir kübik için Cardano'nun $\mathbb{C}$ üzerinden dolaşımından kaçınılamaz. @ex:kumm-bombelli örneğindeki indirgenebilir kübik için kaçınılabilir, çünkü kökleri $\mathbb{Q}(\sqrt 3)$ içindedir. (Önce $\delta$'yı ekleyin. $\mathbb{R}$ içinde, üsleri asal olan bir kök kulesi ve $f$'nin bir kökünü içeren ilk cismi alın. @exr:kumm-xp-minus-a alıştırmasını kullanın.)
 :::
 
 ::: exercise exr:kumm-prime-degree {level=3}

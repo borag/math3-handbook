@@ -40,8 +40,8 @@ $$ \Phi_{15} = \frac{(x^{15} - 1)(x - 1)}{(x^3 - 1)(x^5 - 1)} = x^8 - x^7 + x^5 
 :::
 
 ::: answer chk:cycl-quadratic
-1. $p^* = -3, 5, -11, 13$. $\mathbb{Q}(\zeta_{11})$ cisminin ikinci dereceden alt cismi $\mathbb{Q}(\sqrt{-11})$'dir.
-2. $\sqrt{-5} = i\sqrt 5$ olduğundan, $i \in \mathbb{Q}(\zeta_4)$ ve $\sqrt 5 \in \mathbb{Q}(\zeta_5)$ için $\sqrt{-5} \in \mathbb{Q}(\zeta_{20})$ olur. $\sqrt{-5} \in \mathbb{Q}(\zeta_n)$ olduğunu varsayalım. @prop:cycl-compositum gereğince $\sqrt{-5}$, $d = \gcd(n, 20)$ için $\mathbb{Q}(\zeta_n) \cap \mathbb{Q}(\zeta_{20}) = \mathbb{Q}(\zeta_d)$ içindedir. $d \neq 20$ ise $d$, 4'ü ya da 10'u böler ve $\mathbb{Q}(\zeta_d)$ cismi $\mathbb{Q}$, $\mathbb{Q}(i)$ ya da $\mathbb{Q}(\zeta_5)$ olur. İlk ikisi $\sqrt{-5}$'i içermez. $\mathbb{Q}(\zeta_5)$'in tek ikinci dereceden alt cismi $\mathbb{Q}(\sqrt 5)$'tir. Demek ki $d = 20$, $20 \mid n$ ve en küçük $n$ 20'dir.
+1. $p^* = -3, 5, -11, 13$. $\mathbb{Q}(\zeta_{11})$ cisminin kuadratik alt cismi $\mathbb{Q}(\sqrt{-11})$'dir.
+2. $\sqrt{-5} = i\sqrt 5$ olduğundan, $i \in \mathbb{Q}(\zeta_4)$ ve $\sqrt 5 \in \mathbb{Q}(\zeta_5)$ için $\sqrt{-5} \in \mathbb{Q}(\zeta_{20})$ olur. $\sqrt{-5} \in \mathbb{Q}(\zeta_n)$ olduğunu varsayalım. @prop:cycl-compositum gereğince $\sqrt{-5}$, $d = \gcd(n, 20)$ için $\mathbb{Q}(\zeta_n) \cap \mathbb{Q}(\zeta_{20}) = \mathbb{Q}(\zeta_d)$ içindedir. $d \neq 20$ ise $d$, 4'ü ya da 10'u böler ve $\mathbb{Q}(\zeta_d)$ cismi $\mathbb{Q}$, $\mathbb{Q}(i)$ ya da $\mathbb{Q}(\zeta_5)$ olur. İlk ikisi $\sqrt{-5}$'i içermez. $\mathbb{Q}(\zeta_5)$'in tek kuadratik alt cismi $\mathbb{Q}(\sqrt 5)$'tir. Demek ki $d = 20$, $20 \mid n$ ve en küçük $n$ 20'dir.
 3. Evet. Bu cisim $(x^2 - 2)(x^2 - 3)$ polinomunun parçalanma cismidir ve grubu değişmeli olan $V_4$'tür. $\sqrt 2 \in \mathbb{Q}(\zeta_8)$ ve $\sqrt 3 = -i\sqrt{-3} \in \mathbb{Q}(\zeta_{12})$ olduğundan cisim $\mathbb{Q}(\zeta_{24})$ içindedir.
 :::
 
@@ -59,19 +59,19 @@ $$ \Phi_{12} = \frac{x^{12} - 1}{(x^6 - 1)(x^2 + 1)} = \frac{x^6 + 1}{x^2 + 1} =
 
 $p^k$ için, $p^k$'nın kendisi dışındaki bölenleri $p^{k-1}$'in bölenleridir. Bu yüzden $y = x^{p^{k-1}}$ alınırsa
 $$ \Phi_{p^k}(x) = \frac{x^{p^k} - 1}{x^{p^{k-1}} - 1} = \frac{y^p - 1}{y - 1} = \Phi_p(y) . $$
-Tek $m$ için, $\zeta$ ancak ve ancak $-\zeta$'nın mertebesi $2m$ olduğunda $m$ mertebelidir ve $\varphi(2m) = \varphi(m)$. $m > 1$ tek olduğundan $\varphi(m)$ çifttir ve şunu elde ederiz:
+Tek sayı olan $m$ için, $\zeta$ ancak ve ancak $-\zeta$'nın mertebesi $2m$ olduğunda $m$ mertebelidir ve $\varphi(2m) = \varphi(m)$. $m > 1$ tek sayı olduğundan $\varphi(m)$ çift sayıdır ve şunu elde ederiz:
 $$ \Phi_m(-x) = \prod (-x - \zeta) = \prod (x + \zeta) = \prod (x - (-\zeta)) = \Phi_{2m}(x) , $$
 burada çarpımlar ilkel $m$. dereceden $\zeta$ kökleri üzerinden alınır.
 :::
 
 ::: solution exr:cycl-degree-15
-Derece $\varphi(15) = 8$'dir. @cor:sdp-units-crt gereğince $(\mathbb{Z}/15\mathbb{Z})^\times \cong (\mathbb{Z}/3\mathbb{Z})^\times \times (\mathbb{Z}/5\mathbb{Z})^\times \cong \mathbb{Z}/2 \times \mathbb{Z}/4$. İkinci dereceden alt cisimler, indeksi 2 olan alt gruplara karşılık gelir. İndeksi 2 olan bir alt grup bütün kareleri içerir ve kareler $\{0\} \times 2\mathbb{Z}/4$ kümesini oluşturur. Buna göre bölüm $\mathbb{Z}/2 \times \mathbb{Z}/2$'dir ve bunun 2 mertebeli üç alt grubu vardır. Demek ki üç tane ikinci dereceden alt cisim vardır. Bunlar $\mathbb{Q}(\sqrt{-3}) = \mathbb{Q}(\zeta_3)$, $\mathbb{Q}(\sqrt 5) \subset \mathbb{Q}(\zeta_5)$ (@exr:cycl-sqrt5) ve $\sqrt{-3}\sqrt 5$ çarpımıyla üretilen $\mathbb{Q}(\sqrt{-15})$'tir.
+Derece $\varphi(15) = 8$'dir. @cor:sdp-units-crt gereğince $(\mathbb{Z}/15\mathbb{Z})^\times \cong (\mathbb{Z}/3\mathbb{Z})^\times \times (\mathbb{Z}/5\mathbb{Z})^\times \cong \mathbb{Z}/2 \times \mathbb{Z}/4$. Kuadratik alt cisimler, indeksi 2 olan alt gruplara karşılık gelir. İndeksi 2 olan bir alt grup bütün kareleri içerir ve kareler $\{0\} \times 2\mathbb{Z}/4$ kümesini oluşturur. Buna göre bölüm grubu $\mathbb{Z}/2 \times \mathbb{Z}/2$'dir ve bunun 2 mertebeli üç alt grubu vardır. Demek ki üç tane kuadratik alt cisim vardır. Bunlar $\mathbb{Q}(\sqrt{-3}) = \mathbb{Q}(\zeta_3)$, $\mathbb{Q}(\sqrt 5) \subset \mathbb{Q}(\zeta_5)$ (@exr:cycl-sqrt5) ve $\sqrt{-3}\sqrt 5$ çarpımıyla üretilen $\mathbb{Q}(\sqrt{-15})$'tir.
 :::
 
 ::: solution exr:cycl-sqrt5
 $\zeta^5 = 1$ ile açın:
 $$ (1 + 2\zeta + 2\zeta^4)^2 = 1 + 4\zeta + 4\zeta^4 + 4\zeta^2 + 8\zeta^5 + 4\zeta^8 = 9 + 4(\zeta + \zeta^2 + \zeta^3 + \zeta^4) = 9 - 4 = 5 . $$
-Demek ki $\sqrt 5 = \pm(1 + 2\zeta + 2\zeta^4)$ sayısı $\mathbb{Q}(\zeta_5)$ içindedir. $(\mathbb{Z}/5\mathbb{Z})^\times$ grubu 4 mertebeli devirli bir gruptur, bu yüzden indeksi 2 olan tek bir alt grubu vardır ve $\mathbb{Q}(\zeta_5)$ cisminin tek bir ikinci dereceden alt cismi vardır. Bu $\mathbb{Q}(\sqrt 5)$'tir. $\sigma_4$ dönüşümü $\zeta$ ile $\zeta^4$'ü değiştirir, bu yüzden $\sqrt 5$'i sabit bırakır. $\sigma_2$ dönüşümü $1 + 2\zeta + 2\zeta^4$ ifadesini $1 + 2\zeta^2 + 2\zeta^3 = -(1 + 2\zeta + 2\zeta^4)$ ifadesine götürür. Dolayısıyla alt grup $\{1, 4\}$'tür.
+Demek ki $\sqrt 5 = \pm(1 + 2\zeta + 2\zeta^4)$ sayısı $\mathbb{Q}(\zeta_5)$ içindedir. $(\mathbb{Z}/5\mathbb{Z})^\times$ grubu 4 mertebeli devirli bir gruptur, bu yüzden indeksi 2 olan tek bir alt grubu vardır ve $\mathbb{Q}(\zeta_5)$ cisminin tek bir kuadratik alt cismi vardır. Bu $\mathbb{Q}(\sqrt 5)$'tir. $\sigma_4$ dönüşümü $\zeta$ ile $\zeta^4$'ün yerini değiştirir, bu yüzden $\sqrt 5$'i sabit bırakır. $\sigma_2$ dönüşümü $1 + 2\zeta + 2\zeta^4$ ifadesini $1 + 2\zeta^2 + 2\zeta^3 = -(1 + 2\zeta + 2\zeta^4)$ ifadesine götürür. Dolayısıyla alt grup $\{1, 4\}$'tür.
 :::
 
 ::: solution exr:cycl-roots-fq
@@ -85,7 +85,7 @@ $n = p^k$ için @exr:cycl-small-phi, $\Phi_{p^k}(1) = \Phi_p(1) = p$ verir. Diğ
 :::
 
 ::: solution exr:cycl-subfields-13
-Grup $(\mathbb{Z}/13\mathbb{Z})^\times$'dir. Bu grup 12 mertebeli devirlidir ve üreteci 2'dir, çünkü $2^4 = 16 \equiv 3 \neq 1$ ve $2^6 = 64 \equiv -1$. Her $f \mid 12$ için $f$ mertebeli bir alt grubu vardır, dolayısıyla $\mathbb{Q}(\zeta_{13})$ cisminin her $12/f$ derecesi için bir alt cismi vardır. $a$ dereceli alt cisim, ancak ve ancak $a \mid b$ olduğunda $b$ dereceli alt cismin içindedir. Yani alt cisimlerin kafesi, 12'nin bölenlerinin kafesidir.
+Grup $(\mathbb{Z}/13\mathbb{Z})^\times$'dir. Bu grup 12 mertebeli devirlidir ve üreteci 2'dir, çünkü $2^4 = 16 \equiv 3 \neq 1$ ve $2^6 = 64 \equiv -1$. Her $f \mid 12$ için $f$ mertebeli tek bir alt grubu vardır, dolayısıyla $\mathbb{Q}(\zeta_{13})$ cisminin her $12/f$ derecesi için tek bir alt cismi vardır. $a$ dereceli alt cisim, ancak ve ancak $a \mid b$ olduğunda $b$ dereceli alt cismin içindedir. Yani alt cisimlerin kafesi, 12'nin bölenlerinin kafesidir.
 
 @prop:cycl-periods-fixed gereğince $e$ dereceli alt cisim, $f = 12/e$ uzunluklu bir periyotla üretilir:
 
@@ -94,13 +94,13 @@ Grup $(\mathbb{Z}/13\mathbb{Z})^\times$'dir. Bu grup 12 mertebeli devirlidir ve 
 - 3. derece: $\zeta + \zeta^5 + \zeta^8 + \zeta^{12}$, $\{1, 5, 8, 12\}$ üzerinde;
 - 2. derece: $a = 1, 3, 4, 9, 10, 12$ kareleri üzerinden $\zeta^a$ toplamı.
 
-$13 \equiv 1 \pmod 4$ olduğundan $p^* = 13$ ve ikinci dereceden alt cisim, @prop:cycl-quadratic-subfield gereğince $\mathbb{Q}(\sqrt{13})$'tür.
+$13 \equiv 1 \pmod 4$ olduğundan $p^* = 13$ ve kuadratik alt cisim, @prop:cycl-quadratic-subfield gereğince $\mathbb{Q}(\sqrt{13})$'tür.
 :::
 
 ::: solution exr:cycl-roots-in-field
-$K = \mathbb{Q}(\zeta_n)$ olsun. $n$ tekse $-\zeta_n$, $K$ içinde ilkel bir $2n$. dereceden köktür. Dolayısıyla $K$, $n$ tek iken $2n$. dereceden kökleri, $n$ çift iken $n$. dereceden kökleri içerir.
+$K = \mathbb{Q}(\zeta_n)$ olsun. $n$ tek sayıysa $-\zeta_n$, $K$ içinde ilkel bir $2n$. dereceden köktür. Dolayısıyla $K$, $n$ tek sayı iken $2n$. dereceden kökleri, $n$ çift iken $n$. dereceden kökleri içerir.
 
-Tersine, $\zeta_m \in K$ ve $L = \operatorname{lcm}(m, n)$ olsun. @prop:cycl-compositum gereğince $\mathbb{Q}(\zeta_L) = \mathbb{Q}(\zeta_m)\mathbb{Q}(\zeta_n) = K$, yani $\varphi(L) = \varphi(n)$. Asal çarpanları karşılaştırın. $n$'yi bölen ve $L$ içinde daha yüksek kuvvete sahip bir $p$ asalı $\varphi$'yi en az $p$ ile çarpar. Yeni bir $p$ asalı $\varphi$'yi $(p - 1)p^{j-1}$ ile çarpar ve bu yalnızca $p = 2$ ve $j = 1$ için 1'dir. Dolayısıyla $L = n$ ya da $n$ tek ve $L = 2n$'dir. Her iki durumda da $\zeta_m$ yukarıda sayılan köklerin arasındadır.
+Tersine, $\zeta_m \in K$ ve $L = \operatorname{lcm}(m, n)$ olsun. @prop:cycl-compositum gereğince $\mathbb{Q}(\zeta_L) = \mathbb{Q}(\zeta_m)\mathbb{Q}(\zeta_n) = K$, yani $\varphi(L) = \varphi(n)$. Asal çarpanları karşılaştırın. $n$'yi bölen ve $L$ içinde daha yüksek kuvvete sahip bir $p$ asalı $\varphi$'yi en az $p$ ile çarpar. Yeni bir $p$ asalı $\varphi$'yi $(p - 1)p^{j-1}$ ile çarpar ve bu yalnızca $p = 2$ ve $j = 1$ için 1'dir. Dolayısıyla $L = n$ ya da $n$ tek sayı ve $L = 2n$'dir. Her iki durumda da $\zeta_m$ yukarıda sayılan köklerin arasındadır.
 :::
 
 ::: solution exr:cycl-cubic-7
@@ -110,7 +110,7 @@ Diğer kökler $\sigma_2(\lambda) = \zeta^2 + \zeta^5 = \lambda^2 - 2$ ve $\sigm
 :::
 
 ::: solution exr:cycl-phi8-mod-q
-Burada $\varphi(8) = 4$ ve $(\mathbb{Z}/8\mathbb{Z})^\times = \{1, 3, 5, 7\}$ grubunda her karenin değeri 1'dir. Dolayısıyla tek bir $q$ asalının 8 modülündeki mertebesi, $q \equiv 1 \pmod 8$ ise $e = 1$, aksi hâlde $e = 2$'dir. @thm:cycl-mod-q gereğince $x^4 + 1$, ilk durumda dört doğrusal çarpanın, ikinci durumda iki indirgenemez ikinci dereceden polinomun çarpımıdır. $q = 2$ için $x^4 + 1 = (x + 1)^4$. Hiçbir durumda $x^4 + 1$ indirgenemez değildir, @exr:ffld-x4-plus-1 alıştırmasında bulunduğu gibi.
+Burada $\varphi(8) = 4$ ve $(\mathbb{Z}/8\mathbb{Z})^\times = \{1, 3, 5, 7\}$ grubunda her karenin değeri 1'dir. Dolayısıyla tek sayı olan bir $q$ asalının 8 modülündeki mertebesi, $q \equiv 1 \pmod 8$ ise $e = 1$, aksi hâlde $e = 2$'dir. @thm:cycl-mod-q gereğince $x^4 + 1$, ilk durumda dört doğrusal çarpanın, ikinci durumda iki indirgenemez ikinci dereceden polinomun çarpımıdır. $q = 2$ için $x^4 + 1 = (x + 1)^4$. Hiçbir durumda $x^4 + 1$ indirgenemez değildir, @exr:ffld-x4-plus-1 alıştırmasında bulunduğu gibi.
 :::
 
 ::: solution exr:cycl-periods-17-compute
@@ -150,9 +150,9 @@ ve $[K_{i+1} : K_i] = [G_i : G_{i+1}] = 2$. Yani her adım ikinci derecedendir. 
 :::
 
 ::: solution exr:cycl-fermat-factors
-@exr:cycl-small-phi gereğince $\Phi_{2^{m+1}}(x) = \Phi_2(x^{2^m}) = x^{2^m} + 1$, yani $F_m = \Phi_{2^{m+1}}(2)$. $F_m$'nin bir $q$ asal çarpanı tektir, dolayısıyla $q \nmid 2^{m+1}$ ve @prop:cycl-primes-1-mod-n gereğince $q \equiv 1 \pmod{2^{m+1}}$. $m = 5$ için $641 = 5 \cdot 128 + 1 \equiv 1 \pmod{64}$, öngörüldüğü gibi.
+@exr:cycl-small-phi gereğince $\Phi_{2^{m+1}}(x) = \Phi_2(x^{2^m}) = x^{2^m} + 1$, yani $F_m = \Phi_{2^{m+1}}(2)$. $F_m$'nin bir $q$ asal çarpanı tek sayıdır, dolayısıyla $q \nmid 2^{m+1}$ ve @prop:cycl-primes-1-mod-n gereğince $q \equiv 1 \pmod{2^{m+1}}$. $m = 5$ için $641 = 5 \cdot 128 + 1 \equiv 1 \pmod{64}$, öngörüldüğü gibi.
 
-$F_m$ sayıları ikişer ikişer aralarında asaldır. Gerçekten, tümevarımla $F_0F_1 \cdots F_{m-1} = F_m - 2$ olur, bu yüzden $F_j$ ile $F_m$'nin ortak çarpanı 2'yi böler ve bütün $F_m$ tektir. Dolayısıyla $m \geq k - 1$ olan $F_m$ sayılarının asal çarpanları birbirinden farklıdır ve her biri $\equiv 1 \pmod{2^k}$'dır.
+$F_m$ sayıları ikişer ikişer aralarında asaldır. Gerçekten, tümevarımla $F_0F_1 \cdots F_{m-1} = F_m - 2$ olur, bu yüzden $F_j$ ile $F_m$'nin ortak çarpanı 2'yi böler ve bütün $F_m$'ler tek sayıdır. Dolayısıyla $m \geq k - 1$ olan $F_m$ sayılarının asal çarpanları birbirinden farklıdır ve her biri $\equiv 1 \pmod{2^k}$'dır.
 :::
 
 ::: solution exr:cycl-real-subfield

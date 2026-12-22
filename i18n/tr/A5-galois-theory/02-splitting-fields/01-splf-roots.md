@@ -30,7 +30,7 @@ $L/K$ bir genişleme olsun ve $f = gh$ olsun. Burada $g, h \in K[x]$ polinomlar�
 $g$ ve $h$ parçalanıyorsa, çarpanlara ayrılışları çarpılınca $f$'nin bir çarpanlara ayrılışı elde edilir. Tersine, $f$ @def:splf-splits içindeki gibi parçalansın. $L[x]$ halkası bir esas ideal bölgesidir, bu yüzden içinde tek türlü çarpanlama vardır (A4, @thm:ufd-pid-ufd) ve $f$'nin $L[x]$ içindeki indirgenemez çarpanları $x - \alpha_i$'lerdir. Böylece $f$'nin $L[x]$ içindeki her çarpanı, özellikle $g$ ve $h$, bunlardan bazılarının çarpımının bir sabitle çarpılmış hâlidir.
 :::
 
-## 2'nin küp kökleri
+## 2'nin küpkökleri
 
 Şimdi $\mathbb{Q}$ üzerinde $f = x^3 - 2$ polinomunu ve $\theta = \sqrt[3]{2}$ sayısını alın. $\mathbb{Q}(\theta)$ içinde polinomun $\theta$ kökü vardır ve $x - \theta$'ya bölmek şunu verir:
 $$ x^3 - 2 = (x - \theta)(x^2 + \theta x + \theta^2) . $$

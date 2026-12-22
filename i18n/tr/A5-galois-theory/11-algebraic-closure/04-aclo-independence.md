@@ -37,7 +37,7 @@ $S \subseteq L$, $K$ üzerinde cebirsel bağımsız olsun ve $t \in L \setminus 
 ::: proof
 $t$, $K(S)$ üzerinde cebirsel olsun; sıfırdan farklı bir $h \in K(S)[x]$ için $h(t) = 0$ olsun. $h$'yi katsayılarının ortak paydasıyla çarpın. Katsayılar $K[S]$'nin elemanları olur, yani sonlu sayıda $s_1, \dots, s_m \in S$ içinde polinomlar olur ve $h$ sıfırdan farklı kalır. Bu, $f(s_1, \dots, s_m, t) = 0$ olan sıfırdan farklı bir $f(x_1, \dots, x_m, x)$ polinomu verir. Yani $S \cup \{t\}$ bağımlıdır.
 
-Tersine, sıfırdan farklı bir $f$ ve farklı $s_i \in S$ için $f(s_1, \dots, s_m, t) = 0$ olsun. $f = \sum_j g_j(x_1, \dots, x_m)\,x^j$ yazın; burada bazı $g_j$ sıfırdan farklıdır. $S$ bağımsız olduğundan $g_j(s_1, \dots, s_m) \neq 0$ olur. Dolayısıyla $h = \sum_j g_j(s_1, \dots, s_m)\,x^j$, $K(S)[x]$ içinde sıfırdan farklı bir polinomdur ve $h(t) = 0$ olur. Yani $t$, $K(S)$ üzerinde cebirseldir.
+Tersine, sıfırdan farklı bir $f$ ve birbirinden farklı $s_i \in S$ için $f(s_1, \dots, s_m, t) = 0$ olsun. $f = \sum_j g_j(x_1, \dots, x_m)\,x^j$ yazın; burada en az bir $g_j$ sıfırdan farklıdır. $S$ bağımsız olduğundan bu $g_j$ için $g_j(s_1, \dots, s_m) \neq 0$ olur. Dolayısıyla $h = \sum_j g_j(s_1, \dots, s_m)\,x^j$, $K(S)[x]$ içinde sıfırdan farklı bir polinomdur ve $h(t) = 0$ olur. Yani $t$, $K(S)$ üzerinde cebirseldir.
 :::
 
 Lemma, her seferinde tek bir elemanla çalışan bir test verir. $x$, $x^2$ listesi ikinci adımda başarısız olur, çünkü $x^2$, $\mathbb{Q}(x)$ üzerinde cebirseldir. @ex:aclo-independent içindeki $x$, $\sqrt{x^2 + y^2}$ listesi testi geçer: $\sqrt{x^2 + y^2}$, $\mathbb{Q}(x)$ üzerinde aşkındır, çünkü aksi hâlde $y$, $\mathbb{Q}(x)$ üzerinde cebirsel olurdu.
@@ -64,9 +64,9 @@ $\mathbb{Q}(x, y)$ içinde $S = \{x, y\}$ ve $t = x^2 + y^2$ ile değişim lemma
 
 İki sonuç, “$K(S)$ üzerinde cebirsel olma”nın “$S$'nin germesinde olma” gibi davrandığını söyler. $L$'nin $K(S)$ üzerinde cebirsel olan elemanlarının kümesini $\operatorname{cl}(S)$ ile gösterin. O zaman şunlar geçerlidir.
 
-1. $S \subseteq \operatorname{cl}(S)$ ve $S \subseteq T$ ise $\operatorname{cl}(S) \subseteq \operatorname{cl}(T)$ olur.
+1. $S \subseteq \operatorname{cl}(S)$ olur; ayrıca $S \subseteq T$ ise $\operatorname{cl}(S) \subseteq \operatorname{cl}(T)$ olur.
 2. @thm:fext-algebraic-tower gereğince $\operatorname{cl}(\operatorname{cl}(S)) = \operatorname{cl}(S)$ olur.
-3. $t \in \operatorname{cl}(S)$ ise sonlu bir $S_0 \subseteq S$ için $t \in \operatorname{cl}(S_0)$ olur, çünkü bir polinomun katsayıları sonludur.
+3. $t \in \operatorname{cl}(S)$ ise sonlu bir $S_0 \subseteq S$ için $t \in \operatorname{cl}(S_0)$ olur, çünkü bir polinomun yalnızca sonlu sayıda katsayısı vardır.
 4. @prop:aclo-exchange içindeki değişim özelliği.
 
 Bir vektör uzayındaki germenin de aynı dört özelliği vardır. Sonraki kısım yalnızca bunları kullanır ve bir vektör uzayının bütün tabanlarının aynı büyüklükte olduğunu gösteren ispatı (@thm:dimension-well-defined) izler.

@@ -75,7 +75,7 @@ $L/K$ sonlu bir genişleme ve $M/K$ herhangi bir genişleme olsun. $K$'yi sabit 
 $L$, $f$ polinomunun $K$ üzerindeki bir parçalanma cismi olsun ve $E$, $K \subseteq E \subseteq L$ olan bir cisim olsun.
 
 1. $L$'nin $f$ polinomunun $E$ üzerindeki bir parçalanma cismi olduğunu gösterin.
-2. $\sigma \colon E \to L$, $K$'yi sabit bırakan bir homomorfizma olsun. $\sigma$'nın $L$'nin bir otomorfizmasına genişlediğini gösterin. (İpucu: $L$, $f = f^\sigma$ polinomunun $\sigma(E)$ üzerindeki de bir parçalanma cismidir.)
+2. $\sigma \colon E \to L$, $K$'yi sabit bırakan bir homomorfizma olsun. $\sigma$'nın $L$'nin bir otomorfizmasına genişlediğini gösterin. (İpucu: $L$, $f = f^\sigma$ polinomunun $\sigma(E)$ üzerinde de bir parçalanma cismidir.)
 3. $\sqrt[3]{2} \mapsto \omega\sqrt[3]{2}$ ile verilen $\mathbb{Q}(\sqrt[3]{2}) \to \mathbb{Q}(\sqrt[3]{2}, \omega)$ gömmesinin bir otomorfizmaya tam olarak iki yolla genişlediğini sonuç olarak çıkarın.
 :::
 
@@ -88,7 +88,7 @@ $L$, $f$ polinomunun $K$ üzerindeki bir parçalanma cismi olsun ve $E$, $K \sub
 :::
 
 ::: exercise exr:splf-degree-divides {level=3}
-$n$ dereceli bir polinomun parçalanma cisminin derecesinin yalnızca en çok $n!$ olmadığını, $n!$'i böldüğünü de gösterin. (İpucu: bütün cisimler için aynı anda $n$ üzerinden tümevarım yapın. $f$ indirgenemezse bir kök ekleyin. $\deg g = k$ olmak üzere $f = gh$ ise $k!\,(n - k)!$ sayısının $n!$'i böldüğünü kullanın.)
+$n$ dereceli bir polinomun parçalanma cisminin derecesinin yalnızca en çok $n!$ olduğunu değil, $n!$'i böldüğünü de gösterin. (İpucu: bütün cisimler için aynı anda $n$ üzerinden tümevarım yapın. $f$ indirgenemezse bir kök ekleyin. $\deg g = k$ olmak üzere $f = gh$ ise $k!\,(n - k)!$ sayısının $n!$'i böldüğünü kullanın.)
 :::
 
 ::: exercise exr:splf-sylvester {level=3}

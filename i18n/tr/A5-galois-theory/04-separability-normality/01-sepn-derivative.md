@@ -74,7 +74,7 @@ verir ve sonraki bölmenin kalanı 0'dır, çünkü $f' = (5x + 1)(x^3 - x^2 - x
 $f$ ve $f'$ üzerinde Öklid algoritması, yüksekliği derece olan çubuklarla çizilmiştir. Solda: $f = (x - 1)^3(x + 1)^2$ için dereceler 5, 4, 3'tür ve gölgeli, derecesi 3 olan $r_1$ kalanı, en büyük ortak bölen $(x - 1)^2(x + 1)$'in bir katıdır. Sağda: $f = x^3 - 2$ için dereceler 3, 2, 0'dır. Sıfırdan farklı son kalan bir sabittir, bu yüzden en büyük ortak bölen 1'dir ve kökler birbirinden farklıdır.
 :::
 
-Resmin sağ tarafında $x^3 - 2$ ve $3x^2$ polinomlarının en büyük ortak böleni 1'dir. Yani 2'nin $\mathbb{C}$ içindeki üç küp kökü birbirinden farklıdır. Bunu $\sqrt[3]{2}$, $\omega\sqrt[3]{2}$ ve $\omega^2\sqrt[3]{2}$ ifadelerinden zaten biliyorduk. Karakteristiği 3 olan bir cisim üzerinde cevap değişir: orada $f' = 3x^2 = 0$ olur ve $\gcd(f, 0) = f$ olur.
+Resmin sağ tarafında $x^3 - 2$ ve $3x^2$ polinomlarının en büyük ortak böleni 1'dir. Yani 2'nin $\mathbb{C}$ içindeki üç küpkökü birbirinden farklıdır. Bunu $\sqrt[3]{2}$, $\omega\sqrt[3]{2}$ ve $\omega^2\sqrt[3]{2}$ ifadelerinden zaten biliyorduk. Karakteristiği 3 olan bir cisim üzerinde cevap değişir: orada $f' = 3x^2 = 0$ olur ve $\gcd(f, 0) = f$ olur.
 
 ::: check chk:sepn-derivative
 1. $x^7 + 3x^3 + x$ polinomunun formal türevini $\mathbb{F}_7$ üzerinde ve $\mathbb{F}_3$ üzerinde hesaplayın.

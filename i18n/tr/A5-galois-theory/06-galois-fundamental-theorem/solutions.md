@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:ftgt-group
-1. Parçalanma cismi $\mathbb{Q}(i)$'dir ve $\operatorname{Gal}_{\mathbb{Q}}(x^2 + 1) = \{1, \kappa\} \cong \mathbb{Z}/2$'dir. Burada karmaşık eşlenik alma $\kappa$, $i$ ile $-i$'yi değiştirir. $\mathbb{R}$ üzerinde parçalanma cismi $\mathbb{C}$'dir ve grup yine mertebesi 2 olan $\{1, \kappa\}$'dir.
+1. Parçalanma cismi $\mathbb{Q}(i)$'dir ve $\operatorname{Gal}_{\mathbb{Q}}(x^2 + 1) = \{1, \kappa\} \cong \mathbb{Z}/2$'dir. Burada karmaşık eşlenik alma $\kappa$, $i$ ile $-i$'nin yerini değiştirir. $\mathbb{R}$ üzerinde parçalanma cismi $\mathbb{C}$'dir ve grup yine mertebesi 2 olan $\{1, \kappa\}$'dir.
 2. Karmaşık eşlenik alma $\zeta$'yı $\bar\zeta = \zeta^{-1} = \zeta^6$'ya gönderir, yani bu dönüşüm $\sigma_6$'dır. $6^2 = 36 \equiv 1 \pmod 7$ olduğu için mertebesi 2'dir.
 3. $V_4$ grubunun dört kök üzerinde $\{\pm\sqrt 2\}$ ve $\{\pm\sqrt 3\}$ olmak üzere iki yörüngesi vardır. Grup geçişli değildir, bu yüzden madde 2'ye göre polinom indirgenebilirdir.
 :::
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ftgt-consequences
-1. $[L^P : \mathbb{R}] = [G : P] = 2^km/2^k = m$ ve $m$ tektir.
+1. $[L^P : \mathbb{R}] = [G : P] = 2^km/2^k = m$ ve $m$ tek sayıdır.
 2. Hayır. $c = 2\cos(2\pi/7)$ sayısının minimal polinomu $x^3 + x^2 - 2x - 1$'dir (@exr:ftgt-zeta7-real). Parçalanma cismi $\mathbb{Q}(c)$'dir ve bu cisim, değişmeli $\operatorname{Gal}(\mathbb{Q}(\zeta_7)/\mathbb{Q})$ grubunun bir normal alt grubunun sabit cismidir. Derecesi 3'tür, 2'nin kuvveti değildir.
 3. $L = \mathbb{Q}(\sqrt 2)$ ve $F = \mathbb{Q}(i)$ alın. O zaman $L \cap F \subseteq \mathbb{R} \cap \mathbb{Q}(i) = \mathbb{Q}$, dolayısıyla $[\mathbb{Q}(\sqrt 2, i) : \mathbb{Q}(i)] = [L : \mathbb{Q}] = 2$.
 :::
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:ftgt-x2-minus-3
-$\mathbb{Q}$ üzerinde parçalanma cismi 2 dereceli $\mathbb{Q}(\sqrt 3)$'tür ve grup, iki kökü değiştiren $\sqrt 3 \mapsto -\sqrt 3$ ile üretilen $\mathbb{Z}/2$'dir. $\mathbb{Q}(\sqrt 3)$ üzerinde polinom parçalanır, bu yüzden grup aşikârdır ve iki kökü de sabit bırakır. $\mathbb{Q}(\sqrt 2)$ üzerinde polinom indirgenemezdir, çünkü @prop:ftgt-v4 gereğince $\sqrt 3 \notin \mathbb{Q}(\sqrt 2)$. Bu yüzden grup, $\mathbb{Q}$ üzerindeki gibi kökleri değiştiren $\mathbb{Z}/2$'dir.
+$\mathbb{Q}$ üzerinde parçalanma cismi 2 dereceli $\mathbb{Q}(\sqrt 3)$'tür ve grup, iki kökün yerini değiştiren $\sqrt 3 \mapsto -\sqrt 3$ ile üretilen $\mathbb{Z}/2$'dir. $\mathbb{Q}(\sqrt 3)$ üzerinde polinom parçalanır, bu yüzden grup aşikârdır ve iki kökü de sabit bırakır. $\mathbb{Q}(\sqrt 2)$ üzerinde polinom indirgenemezdir, çünkü @prop:ftgt-v4 gereğince $\sqrt 3 \notin \mathbb{Q}(\sqrt 2)$. Bu yüzden grup, $\mathbb{Q}$ üzerindeki gibi köklerin yerini değiştiren $\mathbb{Z}/2$'dir.
 :::
 
 ::: solution exr:ftgt-galois-or-not
@@ -65,9 +65,9 @@ $\mathbb{Q}$ üzerinde parçalanma cismi 2 dereceli $\mathbb{Q}(\sqrt 3)$'tür v
 :::
 
 ::: solution exr:ftgt-fourth-root-2
-Bir otomorfizma $\delta$'yı gerçek cisim $\mathbb{Q}(\delta)$ içindeki $x^4 - 2$'nin bir köküne, yani $\pm\delta$'ya gönderir. Her iki seçim de otomorfizma verir, bu yüzden $\operatorname{Aut}(\mathbb{Q}(\delta)/\mathbb{Q}) = \{1, \varepsilon\}$ ve $\varepsilon(\delta) = -\delta$. Sabit cisim $\delta^2 = \sqrt 2$'yi içerir. @thm:ftgt-artin gereğince $\mathbb{Q}(\delta)$ içindeki indeksi 2'dir, yani $\mathbb{Q}$ üzerinde derecesi 2'dir ve bu cisim $\mathbb{Q}(\sqrt 2)$'dir.
+Bir otomorfizma $\delta$'yı $x^4 - 2$'nin gerçek cisim $\mathbb{Q}(\delta)$ içindeki bir köküne, yani $\pm\delta$'ya gönderir. Her iki seçim de otomorfizma verir, bu yüzden $\operatorname{Aut}(\mathbb{Q}(\delta)/\mathbb{Q}) = \{1, \varepsilon\}$ ve $\varepsilon(\delta) = -\delta$. Sabit cisim $\delta^2 = \sqrt 2$'yi içerir. @thm:ftgt-artin gereğince $\mathbb{Q}(\delta)$ içindeki indeksi 2'dir, yani $\mathbb{Q}$ üzerinde derecesi 2'dir ve bu cisim $\mathbb{Q}(\sqrt 2)$'dir.
 
-Dört koşulun hepsi sağlanmaz. (a) ve (b): $i\delta$ eksik olduğu için genişleme normal değildir, dolayısıyla hiçbir polinomun parçalanma cismi değildir. (c): grubun mertebesi $2 \neq 4$'tür. (d): sabit cisim $\mathbb{Q}(\sqrt 2) \neq \mathbb{Q}$'dur.
+Dört koşulun hiçbiri sağlanmaz. (a) ve (b): $i\delta$ eksik olduğu için genişleme normal değildir, dolayısıyla hiçbir polinomun parçalanma cismi değildir. (c): grubun mertebesi $2 \neq 4$'tür. (d): sabit cisim $\mathbb{Q}(\sqrt 2) \neq \mathbb{Q}$'dur.
 :::
 
 ::: solution exr:ftgt-orbit-v4
@@ -88,13 +88,13 @@ $$ x^3 + x^2 - 2x - 1 . $$
 ::: solution exr:ftgt-three-quadratics
 @ex:ftgt-compositum gereğince $L = \mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$ cisminin derecesi 8'dir ve $G = \operatorname{Gal}(L/\mathbb{Q})$ grubunun mertebesi 8'dir. Bir otomorfizma $\sqrt 2$, $\sqrt 3$, $\sqrt 5$'in her birini kendisine ya da eksilisine gönderir ve bu üç işaret otomorfizmayı belirler. Yani $G$, 8 işaret değişiminin grubudur ve $G \cong (\mathbb{Z}/2)^3$.
 
-$G$'yi $\mathbb{F}_2^3$ vektör uzayı olarak yazın. İndeksi 2 olan bir alt grup, örten bir $G \to \mathbb{Z}/2$ homomorfizmasının çekirdeğidir ve bunlar $\mathbb{F}_2^3$ üzerindeki 7 sıfırdan farklı doğrusal formdur. Demek ki indeksi 2 olan 7 alt grup vardır ve $L$'nin 7 ikinci dereceden alt cismi vardır. $d = 2, 3, 5, 6, 10, 15, 30$ için $\sqrt d$ sayıları $\sqrt 2$, $\sqrt 3$, $\sqrt 5$'in çarpımlarıdır, bu yüzden $L$ içindedir. Bu $d$ sayılarından hiçbir ikisinin oranı bir kare değildir, dolayısıyla yedi $\mathbb{Q}(\sqrt d)$ cismi birbirinden farklıdır ve ikinci dereceden alt cisimlerin hepsi bunlardır.
+$G$'yi $\mathbb{F}_2^3$ vektör uzayı olarak yazın. İndeksi 2 olan bir alt grup, örten bir $G \to \mathbb{Z}/2$ homomorfizmasının çekirdeğidir ve bunlar $\mathbb{F}_2^3$ üzerindeki 7 sıfırdan farklı doğrusal formdur. Demek ki indeksi 2 olan 7 alt grup vardır ve $L$'nin 7 kuadratik alt cismi vardır. $d = 2, 3, 5, 6, 10, 15, 30$ için $\sqrt d$ sayıları $\sqrt 2$, $\sqrt 3$, $\sqrt 5$'in çarpımlarıdır, bu yüzden $L$ içindedir. Bu $d$ sayılarından hiçbir ikisinin oranı bir kare değildir, dolayısıyla yedi $\mathbb{Q}(\sqrt d)$ cismi birbirinden farklıdır ve kuadratik alt cisimlerin hepsi bunlardır.
 
 `TestExerciseThreeQuadratics` testi `Correspondence` fonksiyonuna $\pm\sqrt 2, \pm\sqrt 3, \pm\sqrt 5$ köklerini ve üç işaret değişimini verir. 16 alt grup bulur: mertebesi 1 olan 1, mertebesi 2 olan 7, mertebesi 4 olan 7 ve mertebesi 8 olan 1. Mertebesi 4 olan 7 alt grup için minimal polinomları $x^2 + bx + c$ olan üreteçler bulur. $b^2 - 4c$ sayılarının kareden arınmış kısımları tam olarak 2, 3, 5, 6, 10, 15 ve 30'dur.
 :::
 
 ::: solution exr:ftgt-zeta8
-$\zeta$, $\mathbb{Q}$ üzerinde indirgenemez olan $x^4 + 1$'in bir köküdür, bu yüzden $[\mathbb{Q}(\zeta) : \mathbb{Q}] = 4$. @ex:ftgt-zeta7 örneğindeki gibi otomorfizmalar $a = 1, 3, 5, 7$ için $\sigma_a \colon \zeta \mapsto \zeta^a$'dır ve $\sigma_a \mapsto a$, $(\mathbb{Z}/8)^\times$ üzerine bir izomorfizmadır. Tek $a$ için $a^2 \equiv 1 \pmod 8$ olduğundan her elemanın mertebesi en çok 2'dir ve grup bir Klein dörtlü grubudur. Mertebesi 2 olan alt grupları $\langle\sigma_3\rangle$, $\langle\sigma_5\rangle$ ve $\langle\sigma_7\rangle$'dir.
+$\zeta$, $\mathbb{Q}$ üzerinde indirgenemez olan $x^4 + 1$'in bir köküdür, bu yüzden $[\mathbb{Q}(\zeta) : \mathbb{Q}] = 4$. @ex:ftgt-zeta7 örneğindeki gibi otomorfizmalar $a = 1, 3, 5, 7$ için $\sigma_a \colon \zeta \mapsto \zeta^a$'dır ve $\sigma_a \mapsto a$, $(\mathbb{Z}/8)^\times$ grubuna bir izomorfizmadır. Tek sayı olan $a$ için $a^2 \equiv 1 \pmod 8$ olduğundan her elemanın mertebesi en çok 2'dir ve grup bir Klein dörtlü grubudur. Mertebesi 2 olan alt grupları $\langle\sigma_3\rangle$, $\langle\sigma_5\rangle$ ve $\langle\sigma_7\rangle$'dir.
 
 - $\sigma_7$ karmaşık eşlenik almadır. $\zeta$'nın yörünge toplamı $\zeta + \zeta^7 = 2\cos(\pi/4) = \sqrt 2$'dir. Sabit cisim $\mathbb{Q}(\sqrt 2)$.
 - $\sigma_3$: $\zeta$'nın yörünge toplamı $\zeta + \zeta^3 = e^{i\pi/4} + e^{3i\pi/4} = i\sqrt 2$'dir. Sabit cisim $\mathbb{Q}(\sqrt{-2})$.
@@ -120,7 +120,7 @@ $A_4$'ün alt grupları şunlardır. $\{1\}$ ve $A_4$ vardır; $(1\,2)(3\,4)$, $
 
 @thm:ftgt-fundamental gereğince $[L^H : K] = [A_4 : H]$. Böylece şunlar vardır: derecesi 12 olan $L$; derecesi 6 olan üç cisim; derecesi 4 olan dört cisim; $V$ ile sabit kalan derecesi 3 olan bir cisim; ve $K$. Bu on cisim eder ve indeksi 2 olan alt grup olmadığı için derecesi 2 olan cisim yoktur.
 
-Normal alt gruplar $\{1\}$, $V$ ve $A_4$'tür. $(1\,2\,3)$ ile eşleme üç çift transpozisyonu birbirine dönüştürür, bu yüzden mertebesi 2 olan alt gruplar normal değildir. Mertebesi 3 olan alt gruplar, ikinci Sylow teoremiyle (A3, @thm:syl-second) birbirine eşlenik olan dört Sylow 3-alt grubudur, bu yüzden normal değildir. Dolayısıyla $K$ üzerinde Galois olan cisimler $L$, $L^V$ ve $K$'dir. $L^V$ cisminin grubu $A_4/V \cong \mathbb{Z}/3$'tür.
+Normal alt gruplar $\{1\}$, $V$ ve $A_4$'tür. $(1\,2\,3)$ ile eşleme üç çift transpozisyonu birbirine dönüştürür, bu yüzden mertebesi 2 olan alt gruplar normal değildir. Mertebesi 3 olan alt gruplar, ikinci Sylow teoremiyle (A3, @thm:syl-second) birbirine eşlenik olan dört Sylow 3-alt grubudur, bu yüzden normal değildir. Dolayısıyla $K$ üzerinde Galois olan cisimler $L$, $L^V$ ve $K$'dır. $L^V$ cisminin grubu $A_4/V \cong \mathbb{Z}/3$'tür.
 :::
 
 ::: solution exr:ftgt-sylow-subfield
@@ -163,7 +163,7 @@ $M$, $L$'nin üreteçlerinin ayrılabilir olan farklı minimal polinomlarının 
 :::
 
 ::: solution exr:ftgt-finitely-many-fields
-1. $M$, $L/K$ genişlemesinin bir normal kapanışı olsun. @exr:ftgt-normal-closure-core alıştırmasındaki gibi $M/K$ Galois'dır. $L/K$'nin her ara cismi $M/K$'nin de bir ara cismidir. @thm:ftgt-fundamental gereğince bunlar sonlu $\operatorname{Gal}(M/K)$ grubunun alt gruplarına karşılık gelir, dolayısıyla sonlu sayıdadır.
+1. $M$, $L/K$ genişlemesinin bir normal kapanışı olsun. @exr:ftgt-normal-closure-core alıştırmasındaki gibi $M/K$ Galois'dır. $L/K$'nın her ara cismi $M/K$'nın de bir ara cismidir. @thm:ftgt-fundamental gereğince bunlar sonlu $\operatorname{Gal}(M/K)$ grubunun alt gruplarına karşılık gelir, dolayısıyla sonlu sayıdadır.
 2. $V = V_1 \cup \dots \cup V_r$ olsun; $V_i$'ler has alt uzaylar ve $r$ olabildiğince küçük olsun. O zaman $r \geq 2$'dir ve $r$'nin minimalliği gereğince $V_1$ içinde olup diğer hiçbir $V_i$ içinde olmayan bir $u$ vardır. $v \notin V_1$ alın. Cisimden alınan $c$ için $v + cu$ vektörleri sonsuz sayıdadır ve hiçbiri $V_1$ içinde değildir, çünkü aksi hâlde $v \in V_1$ olurdu. Bu yüzden bunlardan ikisi, $c \neq c'$ olmak üzere $v + cu$ ve $v + c'u$, $i \geq 2$ olan aynı $V_i$ içindedir. Farkları $(c - c')u$, $V_i$ içindedir, yani $u \in V_i$ ve bu bir çelişkidir.
 3. $E \neq L$ olan ara cisimler $L$'nin has $K$-alt uzaylarıdır ve madde 1'e göre sonlu sayıdadır. Madde 2'ye göre bunların hiçbirinde olmayan bir $\alpha \in L$ vardır. O zaman $K(\alpha)$ bunlardan biri olmayan bir ara cisimdir, yani $K(\alpha) = L$.
 :::

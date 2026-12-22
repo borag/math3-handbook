@@ -36,7 +36,7 @@ $$ \bar\Psi = \prod_{\tau \in T} \Big(x - \sum_i u_i\beta_{\tau(i)}\Big) . $$
 
 *$T$, $G$ grubunun bir yan kümesidir.* $\sigma \in G$ için her $u_i$ yerine $u_{\sigma(i)}$ koyun. $\Psi$ içindeki $\tau$ çarpanı $x - \sum_j u_j\alpha_{\tau\sigma^{-1}(j)}$ olur, yani $\tau\sigma^{-1}$ çarpanı. Bu yüzden $\Psi$ değişmez, $\bar\Psi$ de değişmez. $\bar\Psi$ içinde aynı yerine koyma, $\tau$ çarpanını $\tau\sigma^{-1}$ çarpanına gönderir, yani $T\sigma^{-1} = T$ olur. O zaman $T$, her $\tau_0 \in T$ için $\tau_0 G$ kümesini içerir ve iki küme aynı büyüklükte olduğundan $T = \tau_0 G$ olur.
 
-*Frobenius.* $F$ içindeki katsayıların $p$-inci kuvvetini almak, $F[u][x]$ üzerinde $\mathbb{F}_p[u][x]$ halkasını sabit bırakan bir halka otomorfizmasıdır. Bu otomorfizma $\bar\Psi$ polinomunu sabit bırakır ve $\tau$ çarpanını $x - \sum_i u_i\beta_{\tau(i)}^p$ çarpanına, yani $\pi\tau$ çarpanına gönderir. Böylece $\pi T = T$ olur ve bir $\sigma \in G$ için $\pi\tau_0 = \tau_0\sigma$ olur. O zaman $\sigma = \tau_0^{-1}\pi\tau_0$, $\pi$ ile eşleniktir ve aynı devir tipine sahiptir (@thm:alt-conjugacy).
+*Frobenius.* $F$ içindeki katsayıların $p$. kuvvetini almak, $F[u][x]$ üzerinde $\mathbb{F}_p[u][x]$ halkasını sabit bırakan bir halka otomorfizmasıdır. Bu otomorfizma $\bar\Psi$ polinomunu sabit bırakır ve $\tau$ çarpanını $x - \sum_i u_i\beta_{\tau(i)}^p$ çarpanına, yani $\pi\tau$ çarpanına gönderir. Böylece $\pi T = T$ olur ve bir $\sigma \in G$ için $\pi\tau_0 = \tau_0\sigma$ olur. O zaman $\sigma = \tau_0^{-1}\pi\tau_0$, $\pi$ ile eşleniktir ve aynı devir tipine sahiptir (@thm:alt-conjugacy).
 :::
 
 $\sigma$ permütasyonu $\tau_0$ seçimine bağlıdır, ama $G$ içindeki eşlenik sınıfı bağlı değildir. Bu sınıf, $p$ asalının *Frobenius sınıfı*dır. Teorem yalnızca tek yönlü bir testtir. Bir örüntü, $G$ grubunun bir devir tipi içerdiğini ispatlar. Ama kaç asala bakılırsa bakılsın, bunlar $G$ grubunun bir devir tipini içermediğini ispatlamaz. @sec:cgal-chebotarev içindeki Chebotarev teoremi bunu istatistiksel bir teste çevirir.
@@ -46,11 +46,11 @@ $\Phi_n$ siklotomik polinomu ve $q \nmid n$ olan bir $q$ asalı için @thm:cycl-
 İlk sonuç, A4'teki bir sözü yerine getirir. $x^4 + 1$ polinomu $\mathbb{Q}$ üzerinde indirgenemezdir ve @prop:irrt-x4-plus-1, onun her asal modülünde indirgenebilir olduğunu elle göstermişti.
 
 ::: proposition prop:cgal-x4-plus-1 (x⁴ + 1 neden her asal modülünde indirgenebilirdir)
-$x^4 + 1$ polinomunun $\mathbb{Q}$ üzerindeki grubu $V_4$'tür ve $V_4$ içinde 4-devir yoktur. Bu yüzden $x^4 + 1$, her tek $p$ asalı için $p$ modülünde indirgenebilirdir. 2 modülünde $(x + 1)^4$ olur.
+$x^4 + 1$ polinomunun $\mathbb{Q}$ üzerindeki grubu $V_4$'tür ve $V_4$ içinde 4-devir yoktur. Bu yüzden $x^4 + 1$, tek sayı olan her $p$ asalı için $p$ modülünde indirgenebilirdir. 2 modülünde $(x + 1)^4$ olur.
 :::
 
 ::: proof
-@ex:cgal-quartic-groups örneğine göre grup $V_4$'tür ve $\Delta = 256 = 2^8$'dir. Bir tek $p$ asalı için $\bar f$ indirgenemez olsaydı örüntü $4$ olurdu ve @thm:cgal-dedekind gereğince $V_4$ içinde bir 4-devir bulunurdu. Böyle bir devir yoktur. 2 modülünde, Frobenius dönüşümü sayesinde $(x + 1)^4 = x^4 + 1$ olur.
+@ex:cgal-quartic-groups örneğine göre grup $V_4$'tür ve $\Delta = 256 = 2^8$'dir. Tek sayı olan bir $p$ asalı için $\bar f$ indirgenemez olsaydı örüntü $4$ olurdu ve @thm:cgal-dedekind gereğince $V_4$ içinde bir 4-devir bulunurdu. Böyle bir devir yoktur. 2 modülünde, Frobenius dönüşümü sayesinde $(x + 1)^4 = x^4 + 1$ olur.
 :::
 
 Aynı argüman, grubunda $n$-devir bulunmayan, $n$ dereceli her indirgenemez $f$ için işler. Böyle bir $f$, $\mathbb{Q}$ üzerinde indirgenemezdir ve $\Delta(f)$ sayısını bölmeyen her asal modülünde indirgenebilirdir. @ex:cgal-quartic-groups örneğindeki dördüncü dereceden polinomlar arasında bu, $V_4$ ve $A_4$ grupları için geçerlidir.
@@ -95,7 +95,7 @@ if g.Deg() > 0 {
 ::: example ex:cgal-quintic-s5 (Grubu S5 olan bir beşinci dereceden polinom)
 $f = x^5 - 4x + 2$ olsun. Polinom 2 için Eisenstein ölçütüyle indirgenemezdir ve $\Delta(f) = -212144 = -2^4 \cdot 13259$'dur, burada 13259 asaldır. 3 modülünde $f$, indirgenemez olan $x^5 - x - 1$ olur, bu yüzden $G$ bir 5-devir içerir. 7 modülünde şu çarpanlanma vardır:
 $$ f \equiv (x^2 - 3x - 1)(x^3 + 3x^2 + 3x - 2) , $$
-ve iki çarpan da indirgenemezdir. Bu yüzden $G$, bir transpozisyonla ayrık bir 3-devrin çarpımı olan bir $\sigma$ içerir. O zaman $\sigma^3$ bir $(a\ b)$ transpozisyonudur.
+ve iki çarpan da indirgenemezdir. Bu yüzden $G$, bir transpozisyon ile ondan ayrık bir 3-devrin çarpımı olan bir $\sigma$ içerir. O zaman $\sigma^3$ bir $(a\ b)$ transpozisyonudur.
 
 Bir 5-devir ve bir transpozisyon $S_5$ grubunu üretir. 5-devrin bir kuvveti, $a$'yı $b$'ye gönderen bir 5-devirdir. Kökleri, bu devir $(1\ 2\ 3\ 4\ 5)$ ve transpozisyon $(1\ 2)$ olacak biçimde yeniden numaralayın. $(1\ 2)$ elemanını $(1\ 2\ 3\ 4\ 5)$ devrinin kuvvetleriyle eşlemek $(2\ 3)$, $(3\ 4)$ ve $(4\ 5)$ verir ve komşu transpozisyonlar $S_5$ grubunu üretir (@prop:alt-transpositions-generate). Böylece $G = S_5$ olur.
 :::

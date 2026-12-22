@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@thm:fext-simple-structure gereğince, $K(\alpha)$ içindeki her eleman, derecesi $n = \deg m_\alpha$ sayısından küçük olan bir $f$ polinomu için $f(\alpha)$ biçimindedir. Bu yüzden bir bilgisayar bir elemanı, $f$ polinomunun $n$ katsayısından oluşan bir liste olarak saklayabilir. Bu kısım çarpımlar ve terslerin yöntemlerini verir ve her elemana iki sayı karşılık getirir: normunu ve izini.
+@thm:fext-simple-structure gereğince, $K(\alpha)$ içindeki her eleman, derecesi $n = \deg m_\alpha$ sayısından küçük olan tek bir $f$ polinomu için $f(\alpha)$ biçimindedir. Bu yüzden bir bilgisayar bir elemanı, $f$ polinomunun $n$ katsayısından oluşan bir liste olarak saklayabilir. Bu kısım çarpımlar ve terslerin yöntemlerini verir ve her elemana iki sayı karşılık getirir: normunu ve izini.
 
 ## Çarpımlar
 

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{Q}(\zeta_7)$ cisminin alt cisimleri, bir alt grup üzerindeki köklerin toplamlarıyla üretilmişti. Gauss bu tür toplamları her $p$ asalı için kullandı ve onlara periyot adını verdi. Periyotlar, $\mathbb{Q}(\zeta_p)$ cisminin her alt cismi için bir üreteç ve onun minimal polinomunu verir.
+$\mathbb{Q}(\zeta_7)$ cisminin alt cisimleri, köklerin bir alt grup üzerinden alınan toplamlarıyla üretilmişti. Gauss bu tür toplamları her $p$ asalı için kullandı ve onlara periyot adını verdi. Periyotlar, $\mathbb{Q}(\zeta_p)$ cisminin her alt cismi için bir üreteç ve onun minimal polinomunu verir.
 
 ## Periyotlar
 
-$p$ tek bir asal olsun ve $\zeta = \zeta_p$ alalım. @thm:cycl-galois-group aracılığıyla $a \in (\mathbb{Z}/p\mathbb{Z})^\times$ elemanını $\sigma_a$ ile özdeşleştiririz. Bu grup $p - 1$ mertebeli devirli bir gruptur, bu yüzden $p - 1$'in her $f$ böleni için mertebesi $f$ olan tek bir $H$ alt grubu vardır.
+$p$ tek sayı olan bir asal olsun ve $\zeta = \zeta_p$ alalım. @thm:cycl-galois-group aracılığıyla $a \in (\mathbb{Z}/p\mathbb{Z})^\times$ elemanını $\sigma_a$ ile özdeşleştiririz. Bu grup $p - 1$ mertebeli devirli bir gruptur, bu yüzden $p - 1$'in her $f$ böleni için mertebesi $f$ olan tek bir $H$ alt grubu vardır.
 
 ::: definition def:cycl-gauss-period (Gauss periyodu)
 $f \mid p - 1$ olsun ve $H$, $(\mathbb{Z}/p\mathbb{Z})^\times$ grubunun mertebesi $f$ olan alt grubu olsun. $p$ ile aralarında asal olan bir $a$ için, $a$ üzerinden geçen $f$ uzunluklu **Gauss periyodu** (Gauss period) şudur:
@@ -119,8 +119,8 @@ Yukarıdaki adlarla:
 ::: proof
 Her maddede iki kökün toplamını ve çarpımını hesaplarız.
 
-1. $\eta_0 + \eta_1 = -1$ olur. $\eta_0\eta_1$ çarpımı, $a$ bir kare ve $b$ kare olmayan $\zeta^{a + b}$ terimlerinin 64 terimlik bir toplamıdır. $-1 = 4^2$ bir kare olduğundan $a + b \neq 0$ olur. $(a, b)$ ikilisini bir $s$ karesiyle çarpmak, $\zeta^c$ teriminin sayısının $c$ ve $sc$ için aynı olduğunu gösterir. $c = 1$ için ikililer $(4, 14)$, $(8, 10)$, $(13, 5)$ ve $(15, 3)$'tür, yani her $c$ karesi 4 kez görünür. Diğer 32 terim sekiz kare olmayan eleman üzerine eşit dağılır. Böylece $\eta_0\eta_1 = 4\eta_0 + 4\eta_1 = -4$ olur.
-2. İki yan küme karelerin tamamını oluşturduğundan $\xi_0 + \xi_2 = \eta_0$ olur. $\xi_0$'ın bir üssü ile $\xi_2$'nin bir üssünün 16 toplamı, 17 modülünde $1, 2, \dots, 16$ değerlerinin her biridir ve her biri bir kez görünür. Dolayısıyla $\xi_0\xi_2 = -1$ olur. $\xi_0, \xi_2, \eta_0$ elemanlarını $\xi_1, \xi_3, \eta_1$ elemanlarına gönderen $\sigma_3$'ü uygulamak ikinci ikinci dereceden polinomu verir.
+1. $\eta_0 + \eta_1 = -1$ olur. $\eta_0\eta_1$ çarpımı, $a$ bir kare ve $b$ kare olmayan $\zeta^{a + b}$ terimlerinin 64 terimlik bir toplamıdır. $-1 = 4^2$ bir kare olduğundan $a + b \neq 0$ olur. $(a, b)$ ikilisini bir $s$ karesiyle çarpmak, $\zeta^c$ teriminin sayısının $c$ ve $sc$ için aynı olduğunu gösterir. $c = 1$ için ikililer $(4, 14)$, $(8, 10)$, $(13, 5)$ ve $(15, 3)$'tür, yani her $c$ karesi 4 kez görünür. Diğer 32 terim kare olmayan sekiz eleman üzerine eşit dağılır. Böylece $\eta_0\eta_1 = 4\eta_0 + 4\eta_1 = -4$ olur.
+2. İki yan küme karelerin tamamını oluşturduğundan $\xi_0 + \xi_2 = \eta_0$ olur. $\xi_0$'ın bir üssü ile $\xi_2$'nin bir üssünün 16 toplamı, 17 modülünde $1, 2, \dots, 16$ değerlerinin her biridir ve her biri bir kez görünür. Dolayısıyla $\xi_0\xi_2 = -1$ olur. $\xi_0, \xi_2, \eta_0$ elemanlarını $\xi_1, \xi_3, \eta_1$ elemanlarına gönderen $\sigma_3$'ü uygulamak, ikinci dereceden polinomların ikincisini verir.
 3. $\lambda_0 + \lambda_4 = \xi_0$ olur ve $\lambda_0\lambda_4 = (\zeta + \zeta^{-1})(\zeta^4 + \zeta^{-4}) = \zeta^5 + \zeta^{-3} + \zeta^3 + \zeta^{-5} = \xi_1$ bulunur.
 4. $\zeta + \zeta^{-1} = \lambda_0$ ve $\zeta\zeta^{-1} = 1$ olur.
 :::
@@ -156,7 +156,7 @@ $n \geq 3$ olsun. Düzgün $n$ kenarlı çokgen, ancak ve ancak $\varphi(n)$ say
 Bölüm 3, bir yönü (@thm:rcc-polygon-necessary) dereceleri sayarak ispatladı. Diğer yön gruba ihtiyaç duyar. $\varphi(n) = 2^k$ olduğunda $(\mathbb{Z}/n\mathbb{Z})^\times$ grubunun, @prop:jh-p-group-series önermesinin verdiği gibi, her biri bir öncekinde 2 indeksine sahip bir alt grup zinciri vardır. Bunların sabit cisimleri ikinci dereceden adımlardan oluşan bir kuledir. $n = 17$ için adımlar @prop:cycl-periods-17 önermesindeki adımlardır. Bilinen yalnızca beş Fermat asalı vardır: 3, 5, 17, 257 ve 65\,537.
 
 ::: check chk:cycl-periods
-1. $p = 13$ için 3 uzunluklu periyotları yazın. Kaç tane vardır ve her birinin $\mathbb{Q}$ üzerindeki derecesi kaçtır?
+1. $p = 13$ için 3 uzunluklu periyotları listeleyin. Kaç tane vardır ve her birinin $\mathbb{Q}$ üzerindeki derecesi kaçtır?
 2. Düzgün 51 kenarlı çokgen çizilebilir mi? 63 kenarlı çokgen? 1020 kenarlı çokgen?
 3. @prop:cycl-periods-17 önermesinin 1. ve 2. maddelerini kullanarak $\xi_0\xi_1\xi_2\xi_3 = 1$ olduğunu kontrol edin.
 :::

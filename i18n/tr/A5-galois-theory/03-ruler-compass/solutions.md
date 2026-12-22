@@ -128,9 +128,9 @@ for n := 3; n <= 300; n++ {
 Döngüde `panic` hiç çağrılmaz ve listede 37 eleman vardır; bu, `TestPhiAgrees` testidir:
 
 - 100'e kadar: 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, 32, 34, 40, 48, 51, 60, 64, 68, 80, 85, 96.
-- 101 ile 300 arası: 102, 120, 128, 136, 160, 170, 192, 204, 240, 255, 256, 257, 272.
+- 101'den 300'e kadar: 102, 120, 128, 136, 160, 170, 192, 204, 240, 255, 256, 257, 272.
 
-100'ün üstündeki en küçük tek eleman $255 = 3 \cdot 5 \cdot 17$'dir. Sonraki tek eleman 257 asalıdır.
+100'ün üstündeki tek sayı olan en küçük eleman $255 = 3 \cdot 5 \cdot 17$'dir. Tek sayı olan sonraki eleman 257 asalıdır.
 :::
 
 ::: solution exr:rcc-lean-power-of-two
@@ -147,11 +147,11 @@ example (n : ℕ) : ¬ (3 ∣ 2 ^ n) := by
 :::
 
 ::: solution exr:rcc-phi-power-two
-$n$'yi bölen tek asallar $p$ ve $n$'yi tam olarak bölen $p^a$ kuvvetleri üzerinden $n = 2^k \prod p^{a}$ yazın. O zaman şunu buluruz:
+$n$'yi bölen ve tek sayı olan $p$ asalları ile $n$'yi tam olarak bölen $p^a$ kuvvetleri üzerinden $n = 2^k \prod p^{a}$ yazın. O zaman şunu buluruz:
 $$ \varphi(n) = \varphi(2^k)\prod p^{a - 1}(p - 1) , $$
 ve $\varphi(2^k)$, 1 ya da $2^{k-1}$'dir.
 
-$\varphi(n)$ sayısının 2'nin bir kuvveti olduğunu varsayın. O zaman her $p^{a-1}(p - 1)$ çarpanı 2'nin bir kuvvetidir. Tek asal $p$ onu bölemez, bu yüzden $a = 1$. Ve $p - 1 = 2^m$, yani $p = 2^m + 1$. @exr:rcc-fermat-form içindeki 1. madde gereğince $m$, 2'nin bir kuvvetidir ve $p$ bir Fermat asalıdır.
+$\varphi(n)$ sayısının 2'nin bir kuvveti olduğunu varsayın. O zaman her $p^{a-1}(p - 1)$ çarpanı 2'nin bir kuvvetidir. Tek sayı olan $p$ asalı onu bölemez, bu yüzden $a = 1$. Ve $p - 1 = 2^m$, yani $p = 2^m + 1$. @exr:rcc-fermat-form içindeki 1. madde gereğince $m$, 2'nin bir kuvvetidir ve $p$ bir Fermat asalıdır.
 
 Tersine, $n = 2^k p_1 \cdots p_r$ ve $p_i$ birbirinden farklı Fermat asalları ise $\varphi(n) = \varphi(2^k)\prod(p_i - 1)$, yani 2'nin kuvvetlerinin çarpımıdır.
 :::
@@ -162,21 +162,21 @@ Tersine, $n = 2^k p_1 \cdots p_r$ ve $p_i$ birbirinden farklı Fermat asalları 
 :::
 
 ::: solution exr:rcc-fermat-form
-1. $m$'nin 1'den büyük ve tek sayı olan bir $q$ çarpanı olduğunu varsayın ve $m = jq$ yazın. $y = 2^j$ alın. $q$ tek olduğu için $y + 1$, $y^q + 1 = 2^m + 1$ sayısını böler. Ve $1 < y + 1 < 2^m + 1$, dolayısıyla $2^m + 1$ asal değildir. Demek ki $m$'nin 1'den büyük ve tek sayı olan çarpanı yoktur ve $m$, 2'nin bir kuvvetidir.
+1. $m$'nin 1'den büyük ve tek sayı olan bir $q$ çarpanı olduğunu varsayın ve $m = jq$ yazın. $y = 2^j$ alın. $q$ tek sayı olduğu için $y + 1$, $y^q + 1 = 2^m + 1$ sayısını böler. Ve $1 < y + 1 < 2^m + 1$, dolayısıyla $2^m + 1$ asal değildir. Demek ki $m$'nin 1'den büyük ve tek sayı olan çarpanı yoktur ve $m$, 2'nin bir kuvvetidir.
 2. $5 \cdot 2^7 + 1 = 641$ ve $5^4 + 2^4 = 625 + 16 = 641$. Demek ki 641 modülünde $5 \cdot 2^7 \equiv -1$. Dördüncü kuvvetini alınca $5^4 \cdot 2^{28} \equiv 1$ olur. $5^4 \equiv -2^4$ olduğundan $-2^{32} \equiv 1$ elde ederiz, yani 641, $2^{32} + 1$ sayısını böler.
-3. $F_k = 2^{2^k} + 1$ olsun. O zaman $F_0 F_1 \cdots F_{k-1} = F_k - 2$, tümevarımla: $(F_k - 2)F_k = (2^{2^k} - 1)(2^{2^k} + 1) = F_{k+1} - 2$. Demek ki $j < k$ için $F_j$ ve $F_k$ sayılarının ortak böleni 2'yi böler. Bütün $F_k$ tek olduğundan aralarında asaldırlar.
+3. $F_k = 2^{2^k} + 1$ olsun. O zaman $F_0 F_1 \cdots F_{k-1} = F_k - 2$, tümevarımla: $(F_k - 2)F_k = (2^{2^k} - 1)(2^{2^k} + 1) = F_{k+1} - 2$. Demek ki $j < k$ için $F_j$ ve $F_k$ sayılarının ortak böleni 2'yi böler. Bütün $F_k$ sayıları tek sayı olduğundan aralarında asaldırlar.
 :::
 
 ::: solution exr:rcc-countable
 Bir çizim, adımlardan oluşan sonlu bir listedir. Her adım, o ana kadar elde edilen sonlu sayıdaki noktadan ikisini ve üç hareketten birini belirtir. Demek ki uzunluğu $m$ olan çizimlerin sayısı sonludur ve çizimler, sonlu kümelerin sayılabilir bir birleşimidir. Her çizim sonlu sayıda nokta üretir. Dolayısıyla çizilebilir sayılar sayılabilirdir. $\mathbb{R}$ sayılamaz olduğundan çizilebilir olmayan bir gerçek sayı vardır.
 
-$C$, çizilebilir sayıların cismi olsun. Her $n$ için $\sqrt[2^n]{2}$ sayısı, 2'nin $n$ tane karekökü olarak $C$ içindedir. 2 asalıyla Eisenstein ölçütü gereğince indirgenemez olan $x^{2^n} - 2$ polinomunun köküdür. Demek ki her $n$ için $[C : \mathbb{Q}] \geq 2^n$ ve $C$ sonlu bir genişleme değildir. $C$'nin her elemanı, derecesi $2^n$ olan, sonlu bir genişleme olan bir kulede bulunur, dolayısıyla cebirseldir.
+$C$, çizilebilir sayıların cismi olsun. Her $n$ için $\sqrt[2^n]{2}$ sayısı, 2'den art arda $n$ kez karekök alınarak elde edildiği için $C$ içindedir. 2 asalıyla Eisenstein ölçütü gereğince indirgenemez olan $x^{2^n} - 2$ polinomunun köküdür. Demek ki her $n$ için $[C : \mathbb{Q}] \geq 2^n$ ve $C$ sonlu bir genişleme değildir. $C$'nin her elemanı, derecesi $2^n$ olan, sonlu bir genişleme olan bir kulede bulunur, dolayısıyla cebirseldir.
 :::
 
 ::: solution exr:rcc-wantzel
-1. Zincir $r_1, \dots, r_n$ olsun ve $r_j^2 = d_j$, $r_1, \dots, r_{j-1}$ sayılarından cisim işlemleriyle kurulsun. $K_j = \mathbb{Q}(r_1, \dots, r_j)$ alın. O zaman $d_j \in K_{j-1}$ ve $[K_j : K_{j-1}]$, 1 ya da 2'dir. Kök $K_n$ içindedir ve kule yasası gereğince $[K_n : \mathbb{Q}]$, $2^n$'i böler. Kökün indirgenemez denkleminin derecesi, kökün $\mathbb{Q}$ üzerindeki derecesidir. Bu derece $[K_n : \mathbb{Q}]$'yi böler, dolayısıyla $2^n$'i böler.
-2. $x^3 - 2$ polinomunun rasyonel kökü yoktur, bu yüzden 3. dereceden indirgenemez bir polinomdur ve 3, $2^n$'i bölmez. $a = \pm\frac{u}{16}$ için $4x^3 - 3x - a$ polinomunda $y = 4x$ alın. O zaman $y^3 - 12y \mp u = 0$. $a = \pm\frac12, \pm\frac14, \pm\frac34$ için $u$ değeri 8, 4 ya da 12'dir. Rasyonel bir kök, $u$'yu bölen bir tam sayı olurdu ve her birini denemek hiçbirinin kök olmadığını gösterir. $a = \frac{11}{16}$ için $y = -1$ bir köktür ve $a = -\frac{11}{16}$ için $y = 1$ köktür. Bu, @exr:rcc-trisect-some alıştırmasıdır.
-3. $p$-gen çizilebilirse @lem:rcc-prime-power gereğince $e^{2\pi i/p}$ sayısının derecesi olan $p - 1$, 2'nin bir kuvvetidir. $p^2$-gen çizilebilirse $e^{2\pi i/p^2}$ sayısının derecesi $p(p - 1)$'dir ve bir tek asal olan $p$ bu sayıyı böler. Bu sayı 2'nin bir kuvveti değildir.
+1. Zincir $r_1, \dots, r_n$ olsun ve $r_j^2 = d_j$, $r_1, \dots, r_{j-1}$ sayılarından cisim işlemleriyle kurulsun. $K_j = \mathbb{Q}(r_1, \dots, r_j)$ alın. O zaman $d_j \in K_{j-1}$ ve $[K_j : K_{j-1}]$, 1 ya da 2'dir. Kök $K_n$ içindedir ve kule yasası gereğince $[K_n : \mathbb{Q}]$, $2^n$'yi böler. Kökün indirgenemez denkleminin derecesi, kökün $\mathbb{Q}$ üzerindeki derecesidir. Bu derece $[K_n : \mathbb{Q}]$'yi böler, dolayısıyla $2^n$'yi böler.
+2. $x^3 - 2$ polinomunun rasyonel kökü yoktur, bu yüzden 3. dereceden indirgenemez bir polinomdur ve 3, $2^n$'yi bölmez. $a = \pm\frac{u}{16}$ için $4x^3 - 3x - a$ polinomunda $y = 4x$ alın. O zaman $y^3 - 12y \mp u = 0$. $a = \pm\frac12, \pm\frac14, \pm\frac34$ için $u$ değeri 8, 4 ya da 12'dir. Rasyonel bir kök, $u$'yu bölen bir tam sayı olurdu ve her birini denemek hiçbirinin kök olmadığını gösterir. $a = \frac{11}{16}$ için $y = -1$ bir köktür ve $a = -\frac{11}{16}$ için $y = 1$ köktür. Bu, @exr:rcc-trisect-some alıştırmasıdır.
+3. $p$-gen çizilebilirse @lem:rcc-prime-power gereğince $e^{2\pi i/p}$ sayısının derecesi olan $p - 1$, 2'nin bir kuvvetidir. $p^2$-gen çizilebilirse $e^{2\pi i/p^2}$ sayısının derecesi $p(p - 1)$'dir ve tek sayı olan $p$ asalı bu sayıyı böler. Bu sayı 2'nin bir kuvveti değildir.
 :::
 
 ::: solution exr:rcc-gauss

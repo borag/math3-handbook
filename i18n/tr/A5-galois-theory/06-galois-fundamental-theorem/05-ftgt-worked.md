@@ -34,7 +34,7 @@ if len(conj) == index {                // [Q(beta) : Q] = [G : H]
 }
 ```
 
-Bir yörünge toplamı, $L^H$'den daha küçük bir cisimde kalarak, yani $H$'den fazlası tarafından sabit bırakılarak başarısız olabilir. Uç durum 0'dır: $x^3 - 2$'nin üç kökünün toplamı 0'dır, bu yüzden $\theta$'nın $\langle\rho\rangle$ altındaki yörünge toplamı hiçbir şey vermez. Böyle olunca algoritma sıradaki adaya geçer. Bir aday her zaman işe yarar. İlkel eleman teoremi (@thm:sepn-primitive-element) gereğince bir $\gamma$, $L$'yi üretir ve böyle bir $\gamma$ için $\prod_{h \in H}(x - h(\gamma))$ çarpımlarının katsayıları $L^H$'yi üretir (@exr:ftgt-artin1944). Uygulamada ilk birkaç aday yeter.
+Bir yörünge toplamı, $L^H$'den daha küçük bir cisimde kalarak, yani $H$'den fazlası tarafından sabit bırakılarak başarısız olabilir. Uç durum 0'dır: $x^3 - 2$'nin üç kökünün toplamı 0'dır, bu yüzden $\theta$'nın $\langle\rho\rangle$ altındaki yörünge toplamı hiçbir şey vermez. Böyle olunca algoritma sıradaki adaya geçer. Adaylardan en az biri her zaman işe yarar. İlkel eleman teoremi (@thm:sepn-primitive-element) gereğince bir $\gamma$, $L$'yi üretir ve böyle bir $\gamma$ için $\prod_{h \in H}(x - h(\gamma))$ çarpımlarının katsayıları $L^H$'yi üretir (@exr:ftgt-artin1944). Uygulamada ilk birkaç aday yeter.
 
 ## √2 ve √3 cismi
 
@@ -54,7 +54,7 @@ Lagrange teoremi gereğince mertebesi 4 olan bir grubun alt gruplarının merteb
 $V_4$'ün alt grup kafesi (solda) ve $\mathbb{Q}(\sqrt 2, \sqrt 3)$'ün ara cisimler kafesi (sağda). Her alt grup, sabit cisminin yüksekliğine gelecek biçimde çizilmiştir. Her cismin altında, gösterilen üretecin minimal polinomu vardır. Cisim kafesi, alt grup kafesinin baş aşağı çevrilmiş hâlidir.
 :::
 
-Önerme, Bölüm 1'deki @fig:fext-sqrt2-sqrt3-lattice içindeki resmin yalnızca gösterebildiğini ispatlar: $L$ içinde dördüncü bir kuadratik cisim yoktur. $L$ içinde $\mathbb{Q}(\sqrt 5)$ ya da $\mathbb{Q}(\sqrt{10})$ gibi ikinci dereceden bir cisim olsaydı, mertebesi 2 olan dördüncü bir alt grup gerekirdi.
+Önerme, Bölüm 1'deki @fig:fext-sqrt2-sqrt3-lattice içindeki resmin yalnızca gösterebildiğini ispatlar: $L$ içinde dördüncü bir kuadratik cisim yoktur. $L$ içinde $\mathbb{Q}(\sqrt 5)$ ya da $\mathbb{Q}(\sqrt{10})$ gibi bir kuadratik cisim olsaydı, mertebesi 2 olan dördüncü bir alt grup gerekirdi.
 
 ## 2'nin küpkökünün cismi
 
@@ -69,13 +69,13 @@ $S_3$'ün aşağıdaki alt grupları vardır: aşikâr alt grup, üç transpozis
 
 $\theta, \omega\theta, \omega^2\theta$ kökleri üzerinde $\kappa$ transpozisyonu $\theta$'yı sabit bırakır. Sonra $\rho\kappa(\omega^2\theta) = \rho(\omega\theta) = \omega^2\theta$ olur, yani $\rho\kappa$, $\omega^2\theta$'yı sabit bırakır ve aynı biçimde $\rho^2\kappa$, $\omega\theta$'yı sabit bırakır. Bu köklerin her birinin derecesi 3'tür ve mertebesi 2 olan her alt grubun indeksi 3'tür. Dolayısıyla @ex:ftgt-fixed-kappa örneğindeki sayıma göre, bir $r$ kökünü sabit bırakan transpozisyonun sabit cismi $\mathbb{Q}(r)$'dir. $\rho$ otomorfizması, derecesi 2 olan $\omega$'yı sabit bırakır ve $A_3$'ün indeksi 2'dir. Yani $L^{A_3} = \mathbb{Q}(\omega)$ olur.
 
-$S_3$'ün normal alt grupları $\{1\}$, $A_3$ ve $S_3$'tür; mertebesi 2 olan alt gruplar normal değildir. Son önermeyi @thm:ftgt-fundamental teoreminin 3. maddesi verir.
+$S_3$'ün normal alt grupları $\{1\}$, $A_3$ ve $S_3$'tür; mertebesi 2 olan alt gruplar normal değildir. Son ifadeyi @thm:ftgt-fundamental teoreminin 3. maddesi verir.
 :::
 
 @fig:ftgt-cbrt2-lattices içindeki resim altı alt grubu altı cismin yanında gösterir.
 
 ::: figure fig:ftgt-cbrt2-lattices {fig=a5-ftgt-cbrt2-lattices width=0.95}
-$S_3$'ün altı alt grubu (solda) ve $\mathbb{Q}(\sqrt[3]{2}, \omega)$'nın altı cismi (sağda). Ayrıtlar, bir alt grubun altındaki alt gruptaki indeksiyle ve bir cismin altındaki cisim üzerindeki derecesiyle işaretlenmiştir. $\{1\}$ ve $S_3$ dışındaki tek normal alt grup olan ve $\mathbb{Q}$ ile $L$ arasında kalıp ikisinden de farklı olan ve $\mathbb{Q}$ üzerinde Galois olan tek cisim olan $A_3 \leftrightarrow \mathbb{Q}(\omega)$ çifti, vurgu renginde çizilmiştir.
+$S_3$'ün altı alt grubu (solda) ve $\mathbb{Q}(\sqrt[3]{2}, \omega)$'nın altı cismi (sağda). Ayrıtlar, her alt grubun hemen altındaki alt grup içindeki indeksiyle ve her cismin hemen altındaki cisim üzerindeki derecesiyle işaretlenmiştir. $A_3 \leftrightarrow \mathbb{Q}(\omega)$ çifti vurgu renginde çizilmiştir: $A_3$, $\{1\}$ ve $S_3$ dışındaki tek normal alt gruptur; $\mathbb{Q}(\omega)$ ise $\mathbb{Q}$ ile $L$ arasında kalıp ikisinden de farklı olan ve $\mathbb{Q}$ üzerinde Galois olan tek cisimdir.
 :::
 
 @alg:ftgt-fixed-generator algoritmasının yörünge toplamları aynı üreteçleri bulur, birkaç sürprizle birlikte. $\theta$ ile $\omega\theta$'nın yerini değiştiren $\langle\rho\kappa\rangle$ altında $\theta$'nın yörünge toplamı şudur:
@@ -84,9 +84,9 @@ Bu eleman, minimal polinomu $x^3 + 2$ olan $\mathbb{Q}(\omega^2\theta)$'yı üre
 
 ## Devirli bir örnek
 
-$\zeta = e^{2\pi i/7}$ olmak üzere $L = \mathbb{Q}(\zeta)$ için $G \cong (\mathbb{Z}/7)^\times$ grubu, mertebesi 6 olan devirli bir gruptur. Devirli bir grubun, mertebesini bölen her sayı için bir alt grubu vardır: burada, $\sigma_a$ yerine $a$ yazarak, $\{1\}$, $\{1, 6\}$, $\{1, 2, 4\}$ ve $G$. $\zeta$'nın bunlar altındaki yörünge toplamları şunlardır:
+$\zeta = e^{2\pi i/7}$ olmak üzere $L = \mathbb{Q}(\zeta)$ için $G \cong (\mathbb{Z}/7)^\times$ grubu, mertebesi 6 olan devirli bir gruptur. Devirli bir grubun, mertebesini bölen her sayı için tek bir alt grubu vardır: burada, $\sigma_a$ yerine $a$ yazarak, $\{1\}$, $\{1, 6\}$, $\{1, 2, 4\}$ ve $G$. $\zeta$'nın bunlar altındaki yörünge toplamları şunlardır:
 $$ \zeta, \qquad \zeta + \zeta^6 = 2\cos\frac{2\pi}{7}, \qquad \zeta + \zeta^2 + \zeta^4 = \frac{-1 + \sqrt{-7}}{2}, \qquad \zeta + \zeta^2 + \dots + \zeta^6 = -1 . $$
-İlk üçünün her birinin eşlenik sayısı, alt grubunun indeksi kadardır. Böylece $L$'nin, $\mathbb{Q}$ ile $L$ arasında kalıp ikisinden de farklı olan tam olarak iki cismi vardır: @prop:rcc-heptagon önermesindeki gerçek kübik cisim $\mathbb{Q}(\cos(2\pi/7))$ ve ikinci dereceden $\mathbb{Q}(\sqrt{-7})$ cismi (@fig:ftgt-zeta7-preview).
+İlk üçünün her birinin eşlenik sayısı, alt grubunun indeksi kadardır. Böylece $L$'nin, $\mathbb{Q}$ ile $L$ arasında kalıp ikisinden de farklı olan tam olarak iki cismi vardır: @prop:rcc-heptagon önermesindeki gerçek kübik cisim $\mathbb{Q}(\cos(2\pi/7))$ ve kuadratik $\mathbb{Q}(\sqrt{-7})$ cismi (@fig:ftgt-zeta7-preview).
 
 ::: figure fig:ftgt-zeta7-preview {fig=a5-ftgt-zeta7-preview width=0.9}
 Mertebesi 6 olan devirli bir grup olan $(\mathbb{Z}/7)^\times$'in dört alt grubu ve $\zeta = e^{2\pi i/7}$ için $\mathbb{Q}(\zeta)$'nın dört cismi. $\{1, 6\}$ alt grubunu karmaşık eşlenik alma üretir ve cismi, derecesi 3 olan $\mathbb{Q}(\zeta + \zeta^{-1})$'dir. Karelerden oluşan $\{1, 2, 4\}$ alt grubunun cismi, derecesi 2 olan $\mathbb{Q}(\sqrt{-7})$'dir.

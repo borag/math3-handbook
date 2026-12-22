@@ -13,7 +13,7 @@ Birinci araç diskriminanttır. Diskriminant, köklerin farklarının çarpımı
 İkinci araç, asal modüllerde indirgemedir. $x^5 - 4x + 2$ polinomunu ilk 200 asalın her birinin modülünde çarpanlarına ayırın ve derece örüntülerinin her birinin kaç kez göründüğünü sayın (@fig:cgal-opening). Bu paylar, $S_5$ içindeki devir tiplerinin paylarına yaklaşır. Dedekind teoremi her örüntünün neden grubun bir elemanının devir tipi olduğunu, Chebotarev teoremi ise payları açıklar.
 
 ::: figure fig:cgal-opening {fig=a5-cgal-opening width=0.95}
-İlk 200 asalın her birinin modülünde $x^5 - 4x + 2$ polinomunun çarpanlarının dereceleri; diskriminantı bölen $p = 2$ dışarıda bırakılmıştır. Dolu çubuklar: 199 asal içinde her örüntünün payı, $1^5$ (beş doğrusal çarpan) ile $5$ (indirgenemez) arasında. Kesikli çubuklar: $S_5$ içinde o devir tipine sahip permütasyonların payı.
+İlk 200 asalın her birinin modülünde $x^5 - 4x + 2$ polinomunun çarpanlarının dereceleri; diskriminantı bölen $p = 2$ dışarıda bırakılmıştır. Dolu çubuklar: 199 asal içinde her örüntünün payı, $1^5$ (beş doğrusal çarpan) örüntüsünden $5$ (indirgenemez) örüntüsüne kadar. Kesikli çubuklar: $S_5$ içinde o devir tipine sahip permütasyonların payı.
 :::
 
 Üçüncü araç genel rezolventtir. Köklerin, $S_n$'nin bir $H$ alt grubunun sabit bıraktığı bir polinomu, bir rezolvent polinomu verir. Bu polinomun basit bir rasyonel kökü, grubun $H$'nin bir eşleniği içinde olduğunu söyler. Beşinci dereceden polinomlar için 6. dereceden rezolvent, çözülebilir grupları $A_5$ ve $S_5$'ten ayırır.

@@ -47,7 +47,7 @@ $t$, $K$ üzerinde aşkın olsun ve $M$, $K \subsetneq M \subseteq K(t)$ olan bi
 $$ P(X) = X^n + a_{n-1}X^{n-1} + \dots + a_0 \in M[X] $$
 olsun.
 
-**Adım 2: $u$'yu seçin.** Bazı $a_j$ katsayıları $K$ içinde değildir, yoksa $t$, $K$ üzerinde cebirsel olurdu. $u = a_j$ olsun ve $u = f(t)/g(t)$ yazın; burada $f, g \in K[t]$ aralarında asaldır. $m = \max(\deg f, \deg g)$ olsun. O zaman $K(u) \subseteq M$ olur, bu yüzden @lem:aclo-rational-degree ve kule yasası gereğince $m = [K(t) : K(u)] \geq [K(t) : M] = n$.
+**Adım 2: $u$'yu seçin.** En az bir $a_j$ katsayısı $K$ içinde değildir, yoksa $t$, $K$ üzerinde cebirsel olurdu. $u$ böyle bir $a_j$ olsun ve $u = f(t)/g(t)$ yazın; burada $f, g \in K[t]$ aralarında asaldır. $m = \max(\deg f, \deg g)$ olsun. O zaman $K(u) \subseteq M$ olur, bu yüzden @lem:aclo-rational-degree ve kule yasası gereğince $m = [K(t) : K(u)] \geq [K(t) : M] = n$.
 
 **Adım 3: paydaları temizleyin.** $P$'yi bir $c(t) \in K[t]$ polinomuyla öyle çarpın ki $Q(t, X) = c(t)P(X)$, $K[t][X]$ içinde olsun ve orada ilkel olsun. $Q$ içinde $X^n$'nin katsayısı $c(t)$'dir, $X^j$'nin katsayısı ise $c(t)f(t)/g(t)$'dir; ikisi de $t$'nin polinomlarıdır. $f$ ve $g$ aralarında asal olduğundan $g$, $c$'yi böler. Böylece $Q$'nun $t$'ye göre derecesi en az $\deg c \geq \deg g$ ve en az $\deg c - \deg g + \deg f \geq \deg f$'dir. Yani $\deg_t Q \geq m$.
 

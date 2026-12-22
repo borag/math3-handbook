@@ -32,7 +32,7 @@ $x^3 - 2$ için grup $S_3$'tür ve bir birim eleman, üç transpozisyon ve iki 3
 $x^3 - 2$ için üç örüntünün, 2 ve 3 dışındaki ilk $n$ asal içindeki oranları. $n$, logaritmik ölçekte 9998'e kadar gider. Kesikli doğrular, @cor:cgal-frobenius-density sonucundaki $1/6$, $1/2$ ve $1/3$ yoğunluklarıdır.
 :::
 
-Burada teorem kısmen elle kontrol edilebilir. $p \equiv 2 \pmod 3$ ise 3, $p - 1$'i bölmez, bu yüzden $a \mapsto a^3$, $\mathbb{F}_p^\times$ üzerinde birebir örten bir dönüşümdür. O zaman 2'nin tek bir küp kökü vardır ve örüntü $1\,2$ olur. Bu asalların yoğunluğu, aritmetik dizilerdeki asallar için Dirichlet teoremi gereğince $1/2$'dir. $p \equiv 1 \pmod 3$ ise 2'nin $\mathbb{F}_p$ içindeki küp köklerinin sayısı 3 ya da 0'dır. $S_3$'ün bir birim elemanı ve iki 3-devri olduğundan, teorem bu iki duruma $1/6$ ve $1/3$ yoğunluklarını verir. 31 modülünde üç kök vardır; 7 ve 13 modülünde hiç kök yoktur.
+Burada teorem kısmen elle kontrol edilebilir. $p \equiv 2 \pmod 3$ ise 3, $p - 1$'i bölmez, bu yüzden $a \mapsto a^3$, $\mathbb{F}_p^\times$ üzerinde birebir örten bir dönüşümdür. O zaman 2'nin tek bir küpkökü vardır ve örüntü $1\,2$ olur. Bu asalların yoğunluğu, aritmetik dizilerdeki asallar için Dirichlet teoremi gereğince $1/2$'dir. $p \equiv 1 \pmod 3$ ise 2'nin $\mathbb{F}_p$ içindeki küpköklerinin sayısı 3 ya da 0'dır. $S_3$'ün bir birim elemanı ve iki 3-devri olduğundan, teorem bu iki duruma $1/6$ ve $1/3$ yoğunluklarını verir. 31 modülünde üç kök vardır; 7 ve 13 modülünde hiç kök yoktur.
 
 ## x⁵ − 4x + 2 beşinci dereceden polinomu
 

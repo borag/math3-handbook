@@ -52,7 +52,7 @@ $\mathbb{F}_{2^{12}}$ içinde $a^{2^5} = a$ denkleminin çözümleri, $x^{32} - 
 :::
 
 ::: check chk:ffld-subfields
-1. $\mathbb{F}_{3^{6}}$ cisminin alt cisimlerini sıralayın ve kafeslerini çizin.
+1. $\mathbb{F}_{3^{6}}$ cisminin alt cisimlerini listeleyin ve kafeslerini çizin.
 2. $\mathbb{F}_{2^{12}}$ içinde $\mathbb{F}_8 \cap \mathbb{F}_{64}$ nedir ve $\mathbb{F}_4$ ile $\mathbb{F}_8$ cisimlerinin bileşik cismi nedir?
 3. @ex:ffld-f16 örneğindeki $\mathbb{F}_{16}$ içinde $\alpha^{10}$ elemanının $x^2 + x + 1$ polinomunun öbür kökü olduğunu gösterin.
 :::

@@ -20,7 +20,7 @@ katsayıları $E$'dedir, kökleri olan $t_1, \dots, t_n$ ise $F$'dedir. @fig:qui
 Genel kübik. Solda: $E = K(e_1, e_2, e_3)$ üzerinde $F = K(t_1, t_2, t_3)$ cismi, derecesi $3! = 6$. Sağda: $S_3$'ün altı elemanı, üçgenin köşeleri olan $t_1, t_2, t_3$'ü permüte ederek $F$ üzerinde etki eder. Her eleman $e_1 = t_1 + t_2 + t_3$, $e_2 = t_1t_2 + t_1t_3 + t_2t_3$ ve $e_3 = t_1t_2t_3$'ü sabit bırakır.
 :::
 
-Her $\pi \in S_n$ belirsizleri permüte eder ve böylece $K[t_1, \dots, t_n]$ halkasının $K$ üzerinde bir halka otomorfizmasını verir. Bu otomorfizma, $\pi(p/q) = \pi(p)/\pi(q)$ kuralıyla kesirler cismine genişletilir. Böylece $S_n$, $F$ üzerinde $K$ üzerindeki otomorfizmalarla etki eder ve bunların her biri her $e_i$'yi sabit bırakır. $\pi \neq 1$ ise $\pi$'nin otomorfizması bir $t_i$'yi yerinden oynatır, bu yüzden etki sadıktır.
+Her $\pi \in S_n$ belirsizleri permüte eder ve böylece $K[t_1, \dots, t_n]$ halkasının $K$ üzerinde bir halka otomorfizmasını verir. Bu otomorfizma, $\pi(p/q) = \pi(p)/\pi(q)$ kuralıyla kesirler cismine genişletilir. Böylece $S_n$, $F$ üzerinde, $K$'yi sabit bırakan otomorfizmalarla etki eder ve bunların her biri her $e_i$'yi sabit bırakır. $\pi \neq 1$ ise $\pi$'nin otomorfizması bir $t_i$'yi yerinden oynatır, bu yüzden etki sadıktır.
 
 ::: theorem thm:quin-general-group (Genel polinomun grubu)
 $K$ bir cisim, $F = K(t_1, \dots, t_n)$ ve $E = K(e_1, \dots, e_n)$ olsun. O zaman:

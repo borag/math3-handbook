@@ -104,7 +104,7 @@ Aşikâr grup sonludur, dolayısıyla kapalıdır. $\{\sigma\}$ kümesi için $\
 :::
 
 ::: solution exr:igal-orders-two
-Mertebeler $2, 6, 18, 54$'tür ve bunlar $\varphi(3^k)$'ya eşittir. Böylece 2, $k \leq 4$ için $(\mathbb{Z}/3^k)^\times$ grubunu üretir. Her $k$ için $2 = (-1)(-2)$ yazın, burada $-2 = 1 - 3$. @exr:igal-units-3 alıştırmasındaki tümevarım, $1 + 3$ yerine $1 - 3$ ile, $-2$'ye $3^{k-1}$ mertebesini verir. İki çarpan çarpmada yer değiştirir ve mertebeleri aralarında asaldır, dolayısıyla 2'nin mertebesi $2 \cdot 3^{k-1} = \varphi(3^k)$'dır. $\tau \in \operatorname{Gal}(\mathbb{Q}(\zeta_{3^\infty})/\mathbb{Q})$ ve $E \in \mathcal{E}$ olsun. O zaman bir $k$ için $E \subseteq \mathbb{Q}(\zeta_{3^k})$ olur ve bir $\sigma_2^m$ kuvveti $\mathbb{Q}(\zeta_{3^k})$ üzerinde $\tau$ ile örtüşür. Böylece $\sigma_2^m \in \tau N_E$ olur ve $\langle\sigma_2\rangle$ yoğundur. Bu, grubun tamamı değildir. Sayılabilirdir, oysa $\mathbb{Z}_3^\times$ sayılamazdır, çünkü $1 + 3\mathbb{Z}_3 \cong \mathbb{Z}_3$ içerir (@exr:igal-units-3).
+Mertebeler $2, 6, 18, 54$'tür ve bunlar $\varphi(3^k)$'ye eşittir. Böylece 2, $k \leq 4$ için $(\mathbb{Z}/3^k)^\times$ grubunu üretir. Her $k$ için $2 = (-1)(-2)$ yazın, burada $-2 = 1 - 3$. @exr:igal-units-3 alıştırmasındaki tümevarım, $1 + 3$ yerine $1 - 3$ ile, $-2$'ye $3^{k-1}$ mertebesini verir. İki çarpan birbiriyle değişmelidir ve mertebeleri aralarında asaldır, dolayısıyla 2'nin mertebesi $2 \cdot 3^{k-1} = \varphi(3^k)$'dir. $\tau \in \operatorname{Gal}(\mathbb{Q}(\zeta_{3^\infty})/\mathbb{Q})$ ve $E \in \mathcal{E}$ olsun. O zaman bir $k$ için $E \subseteq \mathbb{Q}(\zeta_{3^k})$ olur ve bir $\sigma_2^m$ kuvveti $\mathbb{Q}(\zeta_{3^k})$ üzerinde $\tau$ ile örtüşür. Böylece $\sigma_2^m \in \tau N_E$ olur ve $\langle\sigma_2\rangle$ yoğundur. Bu, grubun tamamı değildir. Sayılabilirdir, oysa $\mathbb{Z}_3^\times$ sayılamazdır, çünkü $1 + 3\mathbb{Z}_3 \cong \mathbb{Z}_3$ içerir (@exr:igal-units-3).
 :::
 
 ::: solution exr:igal-sign-subgroup
@@ -120,7 +120,7 @@ $k \geq n$ için $n$, $k!$'i böler, dolayısıyla $\operatorname{Fr}^{k!}$, $\m
 :::
 
 ::: solution exr:igal-chain
-$L$'yi $\alpha_1, \alpha_2, \dots$ diye sıralayın ve $E_n$, @prop:igal-extend ispatındaki gibi $m_{\alpha_1}\cdots m_{\alpha_n}$ polinomunun köklerinin $K$ üzerinde ürettiği cisim olsun. $L/K$ normal olduğundan bu kökler $L$ içindedir ve her $E_n$, ayrılabilir bir polinomun parçalanma cismidir. Dolayısıyla $E_n$ sonlu Galois'dır ve birleşim $L$'dir.
+$L$'nin elemanlarını $\alpha_1, \alpha_2, \dots$ olarak listeleyin ve $E_n$, @prop:igal-extend ispatındaki gibi $m_{\alpha_1}\cdots m_{\alpha_n}$ polinomunun köklerinin $K$ üzerinde ürettiği cisim olsun. $L/K$ normal olduğundan bu kökler $L$ içindedir ve her $E_n$, ayrılabilir bir polinomun parçalanma cismidir. Dolayısıyla $E_n$ sonlu Galois'dır ve birleşim $L$'dir.
 
 Her $E \in \mathcal{E}$ sonlu sayıda elemanla üretilir, dolayısıyla bir $E_n$ içinde yer alır. Zincir üzerinde uyumlu bir $(\sigma_n)$ ailesi verildiğinde, $E \subseteq E_n$ olan herhangi bir $n$ için $\sigma_E = \sigma_n|_E$ alın. Bu, uyumluluk gereği $n$'ye bağlı değildir. Böylece $\mathcal{E}$'den zincire kısıtlama, uyumlu aileler arasında birebir ve örten bir dönüşümdür ve @thm:igal-galois-limit izomorfizmayı verir. $\overline{\mathbb{F}}_p$ için @sec:igal-closure-fp kısmındaki $K_n = \mathbb{F}_{p^{n!}}$ zinciri işe yarar. $\mathbb{Q}^{\mathrm{ab}}$ için $E_n = \mathbb{Q}(\zeta_{n!})$ alın.
 :::
@@ -152,7 +152,7 @@ $F$'nin bir $F'$ alt cismi, içerdiği $\mathbb{F}_{p^{2^j}}$ cisimlerinin birle
 ::: solution exr:igal-krull1928
 Krull'un birim elemanın komşulukları dediği kümeler, $E/K$ sonlu olmak üzere $\operatorname{Gal}(L/E)$ gruplarıdır. Bunlar, bizim $E \in \mathcal{E}$ için $N_E$ kümelerimizle aynı topolojiyi verir, çünkü her sonlu $E$ sonlu bir Galois genişlemesi içinde yer alır ve $E \subseteq E'$ ise $\operatorname{Gal}(L/E)$ grubu $N_{E'}$ grubunu içerir. Krull, ara cisimlerin kapalı alt gruplara karşılık geldiğini ispatlar, @thm:igal-fundamental teoremindeki gibi.
 
-Bizim ispatımız $L$'nin elemanlarını yalnızca bir kez, @prop:igal-extend içinde, sonlu bir parçanın otomorfizmasını $L$'nin tamamına genişletmek için sıralar. Diğer her adım her seferinde sonlu sayıda sonlu parçayla çalışır. Sayılamaz bir $L$ için genişletme, sonlu ötesi bir akıl yürütme gerektirir: Steinitz'in cebirsel kapanış kurulumundaki gibi $L$'nin bir iyi sıralaması [@steinitz1910] ya da @thm:aclo-uniqueness ispatındaki gibi Zorn lemması (@thm:fld-zorn).
+Bizim ispatımız $L$'nin elemanlarını yalnızca bir kez, @prop:igal-extend içinde, sonlu bir parçanın otomorfizmasını $L$'nin tamamına genişletmek için listeler. Diğer her adım her seferinde sonlu sayıda sonlu parçayla çalışır. Sayılamaz bir $L$ için genişletme, sonlu ötesi bir akıl yürütme gerektirir: Steinitz'in cebirsel kapanış kurulumundaki gibi $L$'nin bir iyi sıralaması [@steinitz1910] ya da @thm:aclo-uniqueness ispatındaki gibi Zorn lemması (@thm:fld-zorn).
 :::
 
 ::: solution exr:igal-steinitz

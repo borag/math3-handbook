@@ -37,7 +37,7 @@ $K$ karakteristiği 0 olan bir cisim, $f \in K[x]$ sabit olmayan bir polinom ve 
 $L/K$ genişlemesi Galois'dır, çünkü $L$ aynı zamanda $f$'nin farklı indirgenemez çarpanlarının çarpımının parçalanma cismidir ve bu çarpım ayrılabilirdir. @fig:kumm-criterion içindeki resim ispatın iki yönünü yan yana gösterir.
 
 ::: figure fig:kumm-criterion {fig=a5-kumm-criterion width=0.95}
-Galois ölçütünün iki yönü. Soldan sağa: bir kök kulesi $K \subseteq K(\zeta) \subseteq F_1 \subseteq \dots \subseteq M$, temel teorem gereğince, bölüm grupları değişmeli olan bir alt gruplar zinciri $G \supseteq H_0 \supseteq H_1 \supseteq \dots \supseteq 1$ verir. Sağdan sola: bölümleri asal mertebeli olan bir alt gruplar zinciri, bir sabit cisimler kulesi verir. Birim kökler mevcut olunca her adım bir Kummer genişlemesidir.
+Galois ölçütünün iki yönü. Soldan sağa: bir kök kulesi $K \subseteq K(\zeta) \subseteq F_1 \subseteq \dots \subseteq M$, temel teorem gereğince, bölüm grupları değişmeli olan bir alt gruplar zinciri $G \supseteq H_0 \supseteq H_1 \supseteq \dots \supseteq 1$ verir. Sağdan sola: bölüm grupları asal mertebeli olan bir alt gruplar zinciri, bir sabit cisimler kulesi verir. Birim kökler mevcut olunca her adım bir Kummer genişlemesidir.
 :::
 
 ::: proof
@@ -49,13 +49,13 @@ $F_0/K$ adımı $x^n - 1$ polinomunun parçalanma cismidir, dolayısıyla Galois
 
 Şimdi temel teoremi (@thm:ftgt-fundamental) $M/F_{i-1}$ genişlemesine uygulayın; bu genişleme @prop:ftgt-galois-over-intermediate gereğince Galois'dır. $F_i/F_{i-1}$ Galois olduğundan $H_i$, $H_{i-1}$ içinde normaldir ve $H_{i-1}/H_i \cong \operatorname{Gal}(F_i/F_{i-1})$ devirlidir. Aynı biçimde $H_0$, $G$ içinde normaldir ve $G/H_0 \cong \operatorname{Gal}(F_0/K)$ değişmelidir. Böylece
 $$ G \supseteq H_0 \supseteq H_1 \supseteq \dots \supseteq H_t = 1 $$
-çarpanları değişmeli olan bir alt normal seridir ve $G$ çözülebilirdir (@def:solv-solvable). Son olarak $L/K$ Galois'dır, dolayısıyla temel teorem gereğince $\operatorname{Gal}(L/K) \cong G/\operatorname{Gal}(M/L)$ olur. Çözülebilir bir grubun bölümü çözülebilirdir (@thm:solv-closure).
+çarpanları değişmeli olan bir alt normal seridir ve $G$ çözülebilirdir (@def:solv-solvable). Son olarak $L/K$ Galois'dır, dolayısıyla temel teorem gereğince $\operatorname{Gal}(L/K) \cong G/\operatorname{Gal}(M/L)$ olur. Çözülebilir bir grubun bölüm grubu çözülebilirdir (@thm:solv-closure).
 
 *Çözülebilir bir grup kökler verir.* $\operatorname{Gal}(L/K)$ çözülebilir olsun ve $n = [L : K]$ olsun. $L'$, $x^n - 1$ polinomunun $L$ üzerindeki parçalanma cismi olsun. O zaman $L'$, $f \cdot (x^n - 1)$ polinomunun $K$ üzerindeki parçalanma cismidir, dolayısıyla $L'/K$ Galois'dır ve $L'$ ilkel bir $n$. dereceden birim kök $\zeta$ içerir. $K' = K(\zeta)$ ve $H = \operatorname{Gal}(L'/K')$ olsun.
 
 $L/K$ normal olduğundan $\tau \mapsto \tau|_L$ kısıtlaması, $H$'yi $\operatorname{Gal}(L/K)$'ye götürür. Bu kısıtlama birebirdir: $L'$, $K'$ üzerinde $f$'nin kökleriyle üretilir ve bu kökler $L$ içindedir, dolayısıyla $L$'yi sabit bırakan bir $H$ elemanı birim elemandır. Böylece $H$, $\operatorname{Gal}(L/K)$'nin bir alt grubuna izomorftur. Dolayısıyla $H$, @thm:solv-closure gereğince çözülebilirdir ve Lagrange teoremi gereğince $\lvert H\rvert$, $n$'yi böler.
 
-@prop:solv-composition gereğince $H$'nin $H = H_0 \supseteq H_1 \supseteq \dots \supseteq H_s = 1$ biçiminde bir serisi vardır; her terim bir öncekinde normaldir ve bölümler $p_1, \dots, p_s$ asal mertebeli devirli gruplardır. $E_i$, $H_i$'nin sabit cismi olsun; böylece $L'/K'$ genişlemesine uygulanan temel teorem gereğince $K' = E_0 \subseteq E_1 \subseteq \dots \subseteq E_s = L'$ olur. Temel teoremi grubu $H_{i-1}$ olan $L'/E_{i-1}$ genişlemesine yeniden uygulayın. $H_i$, $H_{i-1}$ içinde normal olduğundan $E_i/E_{i-1}$ genişlemesi Galois'dır ve grubu $H_{i-1}/H_i$, yani $p_i$ mertebeli devirli gruptur. Her $p_i$, $\lvert H\rvert$'yi böler, o da $n$'yi böler. Bu yüzden $E_{i-1}$, ilkel $p_i$. dereceden birim kök $\zeta^{n/p_i}$'yi içerir. @thm:kumm-cyclic gereğince $E_i = E_{i-1}(\beta_i)$ ve $\beta_i^{p_i} \in E_{i-1}$ olur. Böylece
+@prop:solv-composition gereğince $H$'nin $H = H_0 \supseteq H_1 \supseteq \dots \supseteq H_s = 1$ biçiminde bir serisi vardır; her terim bir öncekinde normaldir ve bölüm grupları $p_1, \dots, p_s$ asal mertebeli devirli gruplardır. $E_i$, $H_i$'nin sabit cismi olsun; böylece $L'/K'$ genişlemesine uygulanan temel teorem gereğince $K' = E_0 \subseteq E_1 \subseteq \dots \subseteq E_s = L'$ olur. Temel teoremi grubu $H_{i-1}$ olan $L'/E_{i-1}$ genişlemesine yeniden uygulayın. $H_i$, $H_{i-1}$ içinde normal olduğundan $E_i/E_{i-1}$ genişlemesi Galois'dır ve grubu $H_{i-1}/H_i$, yani $p_i$ mertebeli devirli gruptur. Her $p_i$, $\lvert H\rvert$'yi böler, o da $n$'yi böler. Bu yüzden $E_{i-1}$, ilkel $p_i$. dereceden birim kök $\zeta^{n/p_i}$'yi içerir. @thm:kumm-cyclic gereğince $E_i = E_{i-1}(\beta_i)$ ve $\beta_i^{p_i} \in E_{i-1}$ olur. Böylece
 $$ K \subseteq K(\zeta) \subseteq E_1 \subseteq \dots \subseteq E_s = L' $$
 bir kök kulesidir, çünkü $\zeta^n = 1 \in K$. Kule, $L$'yi içeren $L'$ ile biter. Dolayısıyla $f$ köklerle çözülebilirdir.
 :::
@@ -72,7 +72,7 @@ Karakteristiği 0 olan bir cisim üzerinde derecesi en çok 4 olan her polinom k
 
 Saf denklemler olması gerektiği gibi köklerle çözülebilirdir ve grupları @sec:kumm-pure gereğince çözülebilirdir. $x^5 - 2$ için $F_{20}$ grubunun zinciri $F_{20} \supset T \supset 1$'dir.
 
-A3'teki $x^5 - 4x + 2$ polinomu $\mathbb{Q}$ üzerinde köklerle çözülebilir değildir. A3, grubunun $S_5$ olduğunu iki olgudan gösterdi ve bu olgular artık ispatlandı. Birincisi, polinom 5. dereceden indirgenemezdir; bu yüzden @prop:ftgt-transitive önermesinin 3. maddesi gereğince 5, grubunun mertebesini böler. İkincisi, karmaşık eşlenik alma kökler kümesini kendisine götürür, dolayısıyla $L$'yi $L$'ye götürür ve grubun bir elemanını verir. $S_5$ çözülebilir olmadığından (@thm:solv-sn), Galois ölçütü, köklerin köklerle yazılan hiçbir formülle verilemeyeceğini söyler. Bölüm 9 aynısını 5. dereceden genel denklem ve daha fazlası için ispatlar.
+A3'teki $x^5 - 4x + 2$ polinomu $\mathbb{Q}$ üzerinde köklerle çözülebilir değildir. A3, grubunun $S_5$ olduğunu iki olgudan gösterdi ve bu olgular artık ispatlandı. Birincisi, polinom 5. dereceden indirgenemezdir; bu yüzden @prop:ftgt-transitive önermesinin 3. maddesi gereğince 5, grubunun mertebesini böler. İkincisi, karmaşık eşlenik alma kökler kümesini kendisine götürür, dolayısıyla $L$'yi $L$'ye götürür ve grubun bir elemanını verir. $S_5$ çözülebilir olmadığından (@thm:solv-sn), Galois ölçütü, köklerin köklerle yazılan hiçbir formülle verilemeyeceğini söyler. Bölüm 9 aynısını derecesi 5 ya da daha büyük olan genel denklem için ispatlar.
 
 ::: pitfall pit:kumm-roots-of-unity-first (Birim kökler önce gelir)
 İspatın ikinci yarısında kule $K(\zeta)$ ile başlar. Bu adım atlanamaz. $x^3 - 3x + 1$ polinomunun devirli kübik cismi $L$, çözülebilir $\mathbb{Z}/3$ grubuna sahiptir, ama $L$, $\mathbb{Q}$ üzerinde kök genişlemesi değildir (@pit:kumm-contained). Onun $\mathbb{Q} \subset \mathbb{Q}(\omega) \subset \mathbb{Q}(\omega, \zeta_9)$ kulesi, $L$'nin dışında kalan $\mathbb{Q}(\omega)$ cisminden geçer.
@@ -80,6 +80,6 @@ A3'teki $x^5 - 4x + 2$ polinomu $\mathbb{Q}$ üzerinde köklerle çözülebilir 
 
 ::: check chk:kumm-criterion
 1. @prop:kumm-radical-galois-closure önermesinin ispatına göre, $\mathbb{Q}(\sqrt[3]{2})$ cismini içeren, $\mathbb{Q}$ üzerinde bir kök Galois genişlemesi bulun.
-2. $\mathbb{Q}$ üzerinde $f = x^4 - 2$ için, grubu 8 mertebeli $D_4$ olduğuna göre, bölümleri 2 mertebeli olan bir alt gruplar zinciri ve ona karşılık gelen cisimleri yazın.
+2. $\mathbb{Q}$ üzerinde $f = x^4 - 2$ için, grubu 8 mertebeli $D_4$ olduğuna göre, bölüm grupları 2 mertebeli olan bir alt gruplar zinciri ve ona karşılık gelen cisimleri yazın.
 3. İspatın ikinci yarısı neden $\lvert H\rvert$'nin $n$'yi bölmesine ihtiyaç duyar?
 :::

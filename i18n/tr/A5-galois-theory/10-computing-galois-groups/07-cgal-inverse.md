@@ -29,7 +29,7 @@ $$ G \cong (\mathbb{Z}/p_1)^\times \times \dots \times (\mathbb{Z}/p_r)^\times \
 2. $A = C_2 \times C_2$ için $p_1 = 3$ ve $p_2 = 5$ alın. O zaman $G \cong C_2 \times C_4$ olur ve $E$, karelerin sabit cismidir. @prop:cycl-quadratic-subfield gereğince $\sqrt{-3} \in \mathbb{Q}(\zeta_3)$ ve $\sqrt 5 \in \mathbb{Q}(\zeta_5)$ olduğundan $E = \mathbb{Q}(\sqrt{-3}, \sqrt 5)$ bulunur.
 :::
 
-Kronecker-Weber teoremi (@thm:cycl-kronecker-weber) karşıtını ekler: $\mathbb{Q}$ üzerindeki her Abel genişlemesi bir siklotomik cismin içindedir. Yani $\mathbb{Q}$ üzerindeki her Abel genişlemesi bir siklotomik cisimde yer alır. Ama her zaman, ispatın kullandığı, $m$'nin tek ve kareden arınmış olduğu $\mathbb{Q}(\zeta_m)$ cisimlerinden birinde yer almaz; örneğin $\mathbb{Q}(i)$ yer almaz.
+Kronecker-Weber teoremi (@thm:cycl-kronecker-weber) karşıtını ekler: $\mathbb{Q}$ üzerindeki her Abel genişlemesi bir siklotomik cismin içindedir. Yani $\mathbb{Q}$ üzerindeki her Abel genişlemesi bir siklotomik cisimde yer alır. Ama ispatın kullandığı, $m$'nin tek sayı ve kareden arınmış olduğu $\mathbb{Q}(\zeta_m)$ cisimlerinden birinde yer almak zorunda değildir; örneğin $\mathbb{Q}(i)$ bunların hiçbirinde yer almaz.
 
 ## Değişmeli grupların ötesi
 
@@ -43,7 +43,7 @@ Bunu ispatlamıyoruz; bölümün notları ispatlara yol gösterir. Teoremi şu g
 $$ f = x^n - t_1x^{n-1} + t_2x^{n-2} - \dots + (-1)^nt_n , $$
 burada katsayılar yeni değişkenlerdir. Kökleri $y_1, \dots, y_n$ için $t_k = e_k(y_1, \dots, y_n)$ olur ve bu kökler bağımsız değişkenlerdir. Bu yüzden parçalanma cismi $\mathbb{Q}(y_1, \dots, y_n)$ olur. $y_i$ kökleri üzerindeki her permütasyon, $\mathbb{Q}(t)$ üzerinde bir otomorfizmadır ve grup $S_n$'dir. Hilbert teoremi gereğince $S_n$, her $n$ için $\mathbb{Q}[x]$ içindeki bir polinomun grubudur. Hilbert aynı makalede $A_n$ grubunu da elde etti.
 
-Diğer sonuçlar daha fazla araç gerektirir. Shafarevich, her sonlu çözülebilir grubun $\mathbb{Q}$ üzerinde ortaya çıktığını ispatladı. Noether, $\mathbb{Q}(y_1, \dots, y_n)$ üzerinde etki eden bir grubun değişmezler cisminin ne zaman kendisinin bir rasyonel fonksiyonlar cismi olduğunu sordu. Öyle olduğunda Hilbert teoremi grubu $\mathbb{Q}$ üzerinde verir, ama bazı gruplar için cevap hayırdır. Katılık yöntemleri sonlu basit grupların çoğunu gerçekler. Biri dışında bütün sporadik basit grupların $\mathbb{Q}$ üzerinde ortaya çıktığı bilinmektedir; bu istisna Mathieu grubu $M_{23}$'tür [@malle1999].
+Diğer sonuçlar daha fazla araç gerektirir. Shafarevich, her sonlu çözülebilir grubun $\mathbb{Q}$ üzerinde ortaya çıktığını ispatladı. Noether, $\mathbb{Q}(y_1, \dots, y_n)$ üzerinde etki eden bir grubun değişmezler cisminin ne zaman kendisi de bir rasyonel fonksiyonlar cismi olduğunu sordu. Öyle olduğunda Hilbert teoremi grubu $\mathbb{Q}$ üzerinde verir, ama bazı gruplar için cevap hayırdır. Katılık yöntemleri sonlu basit grupların çoğunu gerçekler. Biri dışında bütün sporadik basit grupların $\mathbb{Q}$ üzerinde ortaya çıktığı bilinmektedir; bu istisna Mathieu grubu $M_{23}$'tür [@malle1999].
 
 ## Mertebesi en çok 8 olan gruplar
 

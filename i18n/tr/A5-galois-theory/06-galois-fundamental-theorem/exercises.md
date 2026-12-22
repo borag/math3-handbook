@@ -47,7 +47,7 @@ $L/K$, grubu $A_4$ olan bir Galois genişlemesi olsun. $K$ üzerinde her dereced
 :::
 
 ::: exercise exr:ftgt-sylow-subfield {level=2}
-$L/K$, derecesi $2^km$ ve $m$ tek olan bir Galois genişlemesi olsun. $[E : K] = m$ olan bir ara cisim $E$ bulunduğunu gösterin. Grup $S_4$ ise böyle bir $E$'nin derecesi nedir ve $E$, $K$ üzerinde Galois mudur?
+$L/K$, derecesi $2^km$ ve $m$ tek sayı olan bir Galois genişlemesi olsun. $[E : K] = m$ olan bir ara cisim $E$ bulunduğunu gösterin. Grup $S_4$ ise böyle bir $E$'nin derecesi nedir ve $E$, $K$ üzerinde Galois mıdır?
 :::
 
 ::: exercise exr:ftgt-lean-card-aut {level=2 lean=true}
@@ -81,7 +81,7 @@ $L/K$ sonlu ve ayrılabilir, $M$ bu genişlemenin bir normal kapanışı, $G = \
 
 1. $M$ cisminin, $\sigma \in G$ için $\sigma(L)$ cisimlerinin bileşik cismi olduğunu gösterin.
 2. $\sigma \in G$ için $\sigma H\sigma^{-1}$ eşleniklerinin kesişiminin aşikâr grup olduğunu gösterin.
-3. Her iki önermeyi $\mathbb{Q}$ üzerinde $L = \mathbb{Q}(\sqrt[3]{2})$ için kontrol edin.
+3. Her iki ifadeyi $\mathbb{Q}$ üzerinde $L = \mathbb{Q}(\sqrt[3]{2})$ için kontrol edin.
 :::
 
 ::: exercise exr:ftgt-finitely-many-fields {level=3}
@@ -93,12 +93,12 @@ $L/K$ sonlu ve ayrılabilir, $M$ bu genişlemenin bir normal kapanışı, $G = \
 ::: exercise exr:ftgt-galois1846 {level=4 source=galois1846}
 Galois, bir denklemin grubunu kökleri arasındaki bağıntılarla tanımladı. $f \in K[x]$ ayrılabilir olsun ve bir parçalanma cismi $L$ içindeki kökleri $\alpha_1, \dots, \alpha_n$ olsun. $P(\alpha_1, \dots, \alpha_n) = 0$ olan her $P \in K[x_1, \dots, x_n]$ polinomu için $P(\alpha_{\pi(1)}, \dots, \alpha_{\pi(n)}) = 0$ da oluyorsa, $\{1, \dots, n\}$ kümesinin bir $\pi$ permütasyonuna kabul edilebilir diyelim.
 
-1. Kabul edilebilir permütasyonların, tam olarak $\sigma \in \operatorname{Gal}(f)$ ile verilen köklerin $\pi_\sigma$ permütasyonları olduğunu gösterin.
+1. Kabul edilebilir permütasyonların, tam olarak köklerin $\sigma \in \operatorname{Gal}(f)$ ile verilen $\pi_\sigma$ permütasyonları olduğunu gösterin.
 2. Galois'nın I. Önermesi şunu da ekler: değeri her kabul edilebilir permütasyon altında değişmeyen, köklerin bir rasyonel ifadesi $K$ içindedir. Bunu ispatlayın.
 :::
 
 ::: exercise exr:ftgt-artin1944 {level=4 source=artin1944}
-Artin, bir Galois genişlemesinin ara cisimlerini polinomlarla sıraladı. $L/K$ Galois, $L = K(\gamma)$ ve $H$, $\operatorname{Gal}(L/K)$ grubunun bir alt grubu olsun. Şunu tanımlayın:
+Artin, bir Galois genişlemesinin ara cisimlerini polinomlarla listeledi. $L/K$ Galois, $L = K(\gamma)$ ve $H$, $\operatorname{Gal}(L/K)$ grubunun bir alt grubu olsun. Şunu tanımlayın:
 $$ g_H = \prod_{h \in H}\,(x - h(\gamma)) . $$
 $g_H$ polinomunun katsayılarının $K$ üzerinde $L^H$ cismini ürettiğini gösterin. Her ara cisim $m_\gamma$ polinomunun $L[x]$ içindeki bir monik çarpanının katsayılarıyla üretildiği için, $L/K$ genişlemesinin en çok $2^{[L : K]}$ ara cismi olduğunu çıkarın.
 :::

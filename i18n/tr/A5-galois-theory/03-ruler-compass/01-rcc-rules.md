@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S16, cetvel ve pergelin kurallarını koydu (@sec:cns-rules). Verilmiş bazı noktalarla başlarız. Her adım, elimizdeki iki noktadan geçen bir doğru çizer ya da merkezi elimizdeki bir nokta olan ve yarıçapı elimizdeki iki nokta arasındaki uzaklığa eşit olan bir çember çizer. Yeni noktalar, şimdiye kadar çizilen doğruların ve çemberlerden ikisinin kesiştiği noktalardır. Cetvelin işareti yoktur ve bir çizim sonlu sayıda adımdan sonra biter.
+S16, cetvel ve pergelin kurallarını koydu (@sec:cns-rules). Verilmiş bazı noktalarla başlarız. Her adım, elimizdeki iki noktadan geçen bir doğru çizer ya da merkezi elimizdeki bir nokta olan ve yarıçapı elimizdeki iki nokta arasındaki uzaklığa eşit olan bir çember çizer. Yeni noktalar, şimdiye kadar çizilen doğru ve çemberlerden ikisinin kesiştiği noktalardır. Cetvelin işareti yoktur ve bir çizim sonlu sayıda adımdan sonra biter.
 
 ## Noktalar karmaşık sayılar olarak
 

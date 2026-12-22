@@ -29,7 +29,7 @@ Demek ki $\bar f$, $\bar g^p$ polinomunu böler. $h$, derecesi $\deg f \geq 1$ o
 İspat, $\Phi_n$'nin kendisini hiçbir zaman bir $p$ modülünde indirgenemez bir polinoma indirgemez. İndirgeyemezdi de, çünkü bazı $\Phi_n$ polinomları her asal modülünde çarpanlarına ayrılır.
 
 ::: pitfall pit:cycl-mod-p-test (p modülündeki test burada uygulanmaz)
-@thm:irrt-mod-p teoremindeki test, ilkel bir $f \in \mathbb{Z}[x]$ polinomu, baş katsayısını bölmeyen bir asal modülünde indirgenemezse, $f$'nin $\mathbb{Q}$ üzerinde indirgenemez olduğunu ispatlar. $\Phi_8 = x^4 + 1$ için böyle bir asal yoktur, çünkü $x^4 + 1$ her asal modülünde çarpanlarına ayrılır (@exr:ffld-x4-plus-1). Yukarıdaki ispat her asal için başka bir olgu kullanır: Frobenius dönüşümü $\zeta$'yı $\zeta^p$'ye götürür.
+@thm:irrt-mod-p teoremindeki test, ilkel bir $f \in \mathbb{Z}[x]$ polinomu, baş katsayısını bölmeyen bir asal modülünde indirgenemezse, $f$'nin $\mathbb{Q}$ üzerinde indirgenemez olduğunu ispatlar. $\Phi_8 = x^4 + 1$ için böyle bir asal yoktur, çünkü $x^4 + 1$ her asal modülünde çarpanlarına ayrılır (@exr:ffld-x4-plus-1). Yukarıdaki ispat her asalla ilgili başka türden bir olgu kullanır: Frobenius dönüşümü $\zeta$'yı $\zeta^p$'ye götürür.
 :::
 
 ::: example ex:cycl-phi15 (On beşinci köklerin cismi)

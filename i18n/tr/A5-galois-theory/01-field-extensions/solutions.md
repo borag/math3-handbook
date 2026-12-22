@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fext-extensions
-1. Hayır, çünkü $i$ gerçek sayı değildir. Evet: bu küme, cisim işlemleri altında kapalı olan $\mathbb{C}$'nin bir alt kümesidir.
+1. Hayır, çünkü $i$ gerçek sayı değildir. Evet: bu küme, $\mathbb{C}$'nin cisim işlemleri altında kapalı olan bir alt kümesidir.
 2. İkisi de 1'dir ve taban $1$'dir.
 3. $\mathbb{F}_4/\mathbb{F}_2$.
 4. $E$ kesişimi, $\mathbb{Q}$ ile $\mathbb{Q}(\sqrt 2)$ arasında bir cisimdir. Bu yüzden $\mathbb{Q}(\sqrt 2)$'nin 1 ya da 2 boyutlu bir alt uzayıdır. Boyut 2 olsaydı $E = \mathbb{Q}(\sqrt 2)$ olurdu ve $\sqrt 2 \in \mathbb{Q}(\sqrt 3)$ çıkardı. Bunu @exr:fext-sqrt6-sqrt3 dışarıda bırakır. Demek ki $E$'nin boyutu 1'dir ve $E = \mathbb{Q}$.
@@ -37,7 +37,7 @@ reviewed_by: ""
 
 ::: answer chk:fext-compute
 1. $(1 + \theta)^2 = 1 + 2\theta + \theta^2$ ve $\theta^4 = \theta \cdot \theta^3 = 2\theta$.
-2. $N(\theta^2) = N(\theta)^2 = 4$. $1, \theta, \theta^2$ tabanında $\theta^2$ ile çarpmanın görüntüleri $\theta^2$, $2$ ve $2\theta$'dir. Bu yüzden matrisin köşegeni sıfırdır ve $\operatorname{Tr}(\theta^2) = 0$. Ayrıca $\theta^2$'nin minimal polinomu $x^3 - 4$'tür.
+2. $N(\theta^2) = N(\theta)^2 = 4$. $1, \theta, \theta^2$ tabanında $\theta^2$ ile çarpmanın görüntüleri $\theta^2$, $2$ ve $2\theta$'dır. Bu yüzden matrisin köşegeni sıfırdır ve $\operatorname{Tr}(\theta^2) = 0$. Ayrıca $\theta^2$'nin minimal polinomu $x^3 - 4$'tür.
 3. $N(3 + 4i) = 9 + 16 = 25$. $\beta = 2 + i$ elemanı için $\beta^2 = 4 + 4i - 1 = 3 + 4i$ ve $N(\beta)^2 = 5^2 = 25$.
 :::
 

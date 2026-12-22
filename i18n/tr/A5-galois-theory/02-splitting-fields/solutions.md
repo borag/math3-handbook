@@ -126,7 +126,7 @@ Bir parçalanma cismi @prop:splf-degree-bound gereğince sonludur, bu yüzden @s
 :::
 
 ::: solution exr:splf-extension-count
-$L_k = K(\gamma_1, \dots, \gamma_k)$ olsun, yani $L_0 = K$ ve $L_r = L$. $k$ üzerinde tümevarımla, $K$'yi sabit bırakan en çok $[L_k : K]$ tane $L_k \to M$ homomorfizması olduğunu gösteririz. $k = 0$ için bir tane vardır. Her $\rho \colon L_k \to M$ homomorfizması kısıtlanınca $L_{k-1}$ üzerinde bir homomorfizma verir. Bir $\rho_0 \colon L_{k-1} \to M$ homomorfizmasını sabitleyin; bu, $\rho_0(L_{k-1})$ görüntüsüne bir izomorfizmadır. $m$, $\gamma_k$'nın $L_{k-1}$ üzerindeki minimal polinomu olsun. @thm:splf-extension gereğince $\rho_0$'ın $L_k = L_{k-1}(\gamma_k)$ cismine genişlemeleri, $m^{\rho_0}$ polinomunun $M$ içindeki farklı köklerine karşılık gelir. Yani bunlardan en çok $\deg m = [L_k : L_{k-1}]$ tane vardır. Dolayısıyla $L_k$ için sayı, kule yasası gereğince en çok $[L_{k-1} : K][L_k : L_{k-1}] = [L_k : K]$ olur.
+$L_k = K(\gamma_1, \dots, \gamma_k)$ olsun, yani $L_0 = K$ ve $L_r = L$. $k$ üzerinde tümevarımla, $K$'yi sabit bırakan en çok $[L_k : K]$ tane $L_k \to M$ homomorfizması olduğunu gösteririz. $k = 0$ için bir tane vardır. Her $\rho \colon L_k \to M$ homomorfizması kısıtlanınca $L_{k-1}$ üzerinde bir homomorfizma verir. Bir $\rho_0 \colon L_{k-1} \to M$ homomorfizmasını sabitleyin; bu, $\rho_0(L_{k-1})$ görüntüsüne bir izomorfizmadır. $m$, $\gamma_k$'nin $L_{k-1}$ üzerindeki minimal polinomu olsun. @thm:splf-extension gereğince $\rho_0$'ın $L_k = L_{k-1}(\gamma_k)$ cismine genişlemeleri, $m^{\rho_0}$ polinomunun $M$ içindeki farklı köklerine karşılık gelir. Yani bunlardan en çok $\deg m = [L_k : L_{k-1}]$ tane vardır. Dolayısıyla $L_k$ için sayı, kule yasası gereğince en çok $[L_{k-1} : K][L_k : L_{k-1}] = [L_k : K]$ olur.
 :::
 
 ::: solution exr:splf-uniqueness-tower
@@ -166,7 +166,7 @@ $$ t^3 + t'^3 = (t + t')^3 - 3tt'(t + t') = 27\alpha_1^3 + 27p\alpha_1 = 27(\alp
 
 ::: solution exr:splf-newton-arithmetica
 1. Toplam $p_m - e_1p_{m-1} + \dots + (-1)^ne_np_{m-n} = 0$ ve $p_0 = n$'dir. $m = n$ için son terim $(-1)^n n\,e_n$'dir ve $m > n$ için $k > n$ olan $e_k$'li terimler sıfırdır. Bu, $p_m$ için özdeşliktir.
-2. $x_{m+1} = \dots = x_n = 0$ koymak her $e_k$ ve $p_k$'yı $x_1, \dots, x_m$ içinde aynı polinoma çevirir ve $k > m$ için $e_k$'yı 0'a çevirir. Böylece $P$, $m$ değişkende $p_m$ için özdeşliğe dönüşür ve bu, $n = m$ ile 1. madde gereğince 0 olur.
-3. $P \neq 0$ simetrik ve derecesi $m < n$ olsun ve $c\,x^a$, $c \neq 0$ olan bir terim olsun. $x^a$ içinde en çok $m$ değişken geçer. Bir permütasyon bunları $x_1, \dots, x_m$ içine taşır ve $P$ aynı $c$ katsayısıyla permüte edilmiş terimi içerir. $x_{m+1}, \dots, x_n$'i 0 yapmak bu terimi korur, bu yüzden sonuç 0 değildir.
+2. $x_{m+1} = \dots = x_n = 0$ koymak her $e_k$ ve $p_k$'yi $x_1, \dots, x_m$ içinde aynı polinoma çevirir ve $k > m$ için $e_k$'yi 0'a çevirir. Böylece $P$, $m$ değişkende $p_m$ için özdeşliğe dönüşür ve bu, $n = m$ ile 1. madde gereğince 0 olur.
+3. $P \neq 0$ simetrik ve derecesi $m < n$ olsun ve $c\,x^a$, $c \neq 0$ olan bir terim olsun. $x^a$ içinde en çok $m$ değişken geçer. Bir permütasyon bunları $x_1, \dots, x_m$ içine taşır ve $P$ aynı $c$ katsayısıyla permüte edilmiş terimi içerir. $x_{m+1}, \dots, x_n$'yi 0 yapmak bu terimi korur, bu yüzden sonuç 0 değildir.
 4. $e = (6, 11, 6)$ ve $p_2, p_3, p_4 = 14, 36, 98$ ile: $p_5 = 6 \cdot 98 - 11 \cdot 36 + 6 \cdot 14 = 276$ ve $p_6 = 6 \cdot 276 - 11 \cdot 98 + 6 \cdot 36 = 794$. Doğrudan, $1 + 32 + 243 = 276$ ve $1 + 64 + 729 = 794$.
 :::

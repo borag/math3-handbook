@@ -29,11 +29,11 @@ reviewed_by: ""
 ::: answer chk:quin-prime-degree
 1. Burada $m = 1$, yani $g = (x^2 + 2)\,x\,(x^2 - 4) = x^5 - 2x^3 - 8x$ ve $f = x^5 - 2x^3 - 8x - 2$. Bu polinom 2 asalına göre bir Eisenstein polinomudur: 2 asalı $-2$, $-8$ ve $-2$'yi böler, 4 ise 2'yi bölmez.
 2. 4 derecesi asal değildir. Grubun Cauchy teoremiyle mertebesi 2 olan bir elemanı vardır ama 4-devri olmak zorunda değildir. Bir 4-devir ile bir transpozisyon, mertebesi 8 olan bir grup üretebilir (@exr:quin-s4-not-generated).
-3. Hayır. Karmaşık eşlenik alma her kökü sabit bırakır, bu yüzden özdeşliği verir, transpozisyon vermez. Grup o zaman başka yollarla bulunur; @fig:quin-cos11 içindeki resimde görülen beşinci dereceden polinomda olduğu gibi.
+3. Hayır. Karmaşık eşlenik alma her kökü sabit bırakır, bu yüzden birim dönüşümü verir, transpozisyon vermez. Grup o zaman başka yollarla bulunur; @fig:quin-cos11 içindeki resimde görülen beşinci dereceden polinomda olduğu gibi.
 :::
 
 ::: answer chk:quin-solvable
-1. On eleman, $b \in \mathbb{Z}/5$ için beş öteleme $k \mapsto k + b$ ve beş $k \mapsto -k + b$ dönüşümüdür. $k \mapsto -k$ dönüşümü 0'ı sabit bırakır, 1 ile 4'ü ve 2 ile 3'ü yer değiştirir, yani $(1\ 4)(2\ 3)$'tür.
+1. On eleman, $b \in \mathbb{Z}/5$ için beş öteleme $k \mapsto k + b$ ve beş $k \mapsto -k + b$ dönüşümüdür. $k \mapsto -k$ dönüşümü 0'ı sabit bırakır, 1 ile 4'ün ve 2 ile 3'ün yerini değiştirir, yani $(1\ 4)(2\ 3)$'tür.
 2. Bu $S_4$'ün her elemanı 5 noktasını sabit bırakır, bu yüzden hiçbir eleman 5'i 1'e göndermez.
 3. Mertebesi 10 olan bir geçişli alt grup, @thm:quin-transitive-s5 gereğince $D_5$'e eşleniktir ve bu grup çözülebilirdir, bu yüzden beşinci dereceden polinom köklerle çözülebilirdir. @thm:quin-galois-prime gereğince, herhangi iki kök $\alpha, \beta$ için $L = \mathbb{Q}(\alpha, \beta)$'dir.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:quin-beyond
 1. Minimal polinom $f(x - 1) = x^5 - 5x^4 + 10x^3 - 10x^2 + x + 5$'tir. $g = x + 1$ ile @prop:quin-bring gereğince parçalanma cismi $x^5 - 4x + 2$ polinomununkiyle aynıdır, bu yüzden grubu $S_5$'tir (@thm:quin-example).
 2. $\lambda = 2$ alın, böylece $\lambda^4 = 16$ olur. O zaman $32z^5 + 32z + 32 = 0$, yani $z^5 + z + 1$.
-3. Özdeşlik 1 verir. Karşılıklı köşelerden geçen 6 eksenin her biri 4 dönme taşır, toplam 24. Karşılıklı yüzlerden geçen 10 eksenin her biri 2 dönme taşır, toplam 20. Karşılıklı ayrıtlardan geçen 15 eksenin her biri 1 dönme taşır, toplam 15.
+3. Birim eleman 1 verir. Karşılıklı köşelerden geçen 6 eksenin her biri 4 dönme taşır, toplam 24. Karşılıklı yüzlerden geçen 10 eksenin her biri 2 dönme taşır, toplam 20. Karşılıklı ayrıtlardan geçen 15 eksenin her biri 1 dönme taşır, toplam 15.
 :::
 
 ## Alıştırmalar
@@ -62,15 +62,15 @@ $$ f(x - 2) = x^5 - 10x^4 + 40x^3 - 80x^2 + 75x - 10 . $$
 :::
 
 ::: solution exr:quin-conjugation-type
-Gerçek olmayan kökler eşlenik çiftler hâlinde gelir, çünkü $f(\bar z) = \overline{f(z)}$. Bu yüzden $5 - r$ çifttir ve $r$, 1, 3 ya da 5'tir. Eşlenik alma gerçek kökleri sabit bırakır ve her çiftin iki kökünü yer değiştirir. $r = 5$ için özdeşliktir, $r = 3$ için bir transpozisyondur, $r = 1$ için ayrık iki transpozisyonun çarpımıdır.
+Gerçek olmayan kökler eşlenik çiftler hâlinde gelir, çünkü $f(\bar z) = \overline{f(z)}$. Bu yüzden $5 - r$ çifttir ve $r$, 1, 3 ya da 5'tir. Eşlenik alma gerçek kökleri sabit bırakır ve her çiftin iki kökünün yerini değiştirir. $r = 5$ için birim dönüşümdür, $r = 3$ için bir transpozisyondur, $r = 1$ için ayrık iki transpozisyonun çarpımıdır.
 :::
 
 ::: solution exr:quin-x5-6x-3-group
-Polinom 3 asalına göre bir Eisenstein polinomudur, bu yüzden indirgenemezdir. Tam üç gerçek kökü vardır (@exr:quin-x5-6x-3-roots), yani tam iki gerçek olmayan kökü vardır. $p = 5$ ile @thm:quin-prime-two-nonreal gereğince grubu $S_5$'tir. Parçalanma cisminin derecesi $\lvert S_5\rvert = 120$'dir.
+Polinom 3 asalına göre bir Eisenstein polinomudur, bu yüzden indirgenemezdir. Tam üç gerçek kökü vardır (@exr:quin-x5-6x-3-roots), yani gerçek olmayan tam iki kökü vardır. $p = 5$ ile @thm:quin-prime-two-nonreal gereğince grubu $S_5$'tir. Parçalanma cisminin derecesi $\lvert S_5\rvert = 120$'dir.
 :::
 
 ::: solution exr:quin-s4-not-generated
-1. Köşeleri sırayla $1, 2, 3, 4$ olan kareyi çizin. $(1\ 2\ 3\ 4)$ 4-devri çeyrek turluk bir dönmedir. $(1\ 3)$ transpozisyonu, 2 ve 4'ten geçen köşegene göre yansımadır. İkisi de karenin kenarlarını kenarlara gönderir, bu yüzden grup, mertebesi 8 olan karenin simetri grubunun içindedir. Mertebesi 4 olan dönmeyi ve dönmelerin dışında bir yansımayı içerir, bu yüzden mertebesi 8'dir.
+1. Köşeleri sırayla $1, 2, 3, 4$ olan kareyi çizin. $(1\ 2\ 3\ 4)$ 4-devri çeyrek turluk bir dönmedir. $(1\ 3)$ transpozisyonu, 2 ve 4'ten geçen köşegene göre yansımadır. İkisi de karenin kenarlarını kenarlara gönderir, bu yüzden grup, karenin mertebesi 8 olan simetri grubunun içindedir. Mertebesi 4 olan dönmeyi ve dönmelerin dışında bir yansımayı içerir, bu yüzden mertebesi 8'dir.
 2. $(1\ 2)$'yi $(1\ 2\ 3\ 4)$'ün kuvvetleriyle eşlemek $(2\ 3)$ ve $(3\ 4)$ verir. Komşu transpozisyonlar $S_4$'ü üretir (@prop:alt-transpositions-generate).
 3. $\sigma = (1\ 2\ 3\ 4)$ için 1'i 3'e gönderen kuvvet $\sigma^2 = (1\ 3)(2\ 4)$'tür. Bu bir 4-devir değildir, çünkü 2, 4'ü böler, bu yüzden yeniden adlandırma adımı bozulur.
 :::
@@ -82,7 +82,7 @@ Polinom 3 asalına göre bir Eisenstein polinomudur, bu yüzden indirgenemezdir.
 :::
 
 ::: solution exr:quin-x5-2-two-roots
-$\mathbb{Q}(\alpha, \alpha\zeta)$ cismi $\zeta = (\alpha\zeta)/\alpha$ sayısını içerir, bu yüzden $\alpha\zeta^k$ biçimindeki beş kökün hepsini içeren $\mathbb{Q}(\alpha, \zeta)$ cismini içerir. Parçalanma cisminin içindedir, bu yüzden ona eşittir. Derecesi 20'dir (@prop:kumm-x5-minus-2). $\alpha$ ve $\alpha\zeta$'yı sabit bırakan bir otomorfizma $\zeta$'yı da sabit bırakır, bu yüzden her kökü sabit bırakır ve özdeşliktir. Bu, çözülebilir $F_{20}$ grubu için @thm:quin-galois-prime içindeki 2. maddedir.
+$\mathbb{Q}(\alpha, \alpha\zeta)$ cismi $\zeta = (\alpha\zeta)/\alpha$ sayısını içerir, bu yüzden $\alpha\zeta^k$ biçimindeki beş kökün hepsini içeren $\mathbb{Q}(\alpha, \zeta)$ cismini içerir. Parçalanma cisminin içindedir, bu yüzden ona eşittir. Derecesi 20'dir (@prop:kumm-x5-minus-2). $\alpha$ ve $\alpha\zeta$'yı sabit bırakan bir otomorfizma $\zeta$'yı da sabit bırakır, bu yüzden her kökü sabit bırakır ve birim dönüşümdür. Bu, çözülebilir $F_{20}$ grubu için @thm:quin-galois-prime içindeki 2. maddedir.
 :::
 
 ::: solution exr:quin-cos11
@@ -97,8 +97,8 @@ $\pm 1, \pm 3, \pm 5$ noktalarında $\lvert g\rvert \ge 135 > 2$ olduğundan, $f
 
 ::: solution exr:quin-compute-search
 1. `RealRoots`, `TestRealRoots` testinin denetlediği gibi, $x^5 - 4x + 2$ için 3, $x^5 - x - 1$ için 1 ve yedinci dereceden polinom için 5 verir.
-2. `Search(20)` 96 trinom döndürür. Bunların arasında 2 asalıyla $x^5 - 4x + 2$ ve 3 asalıyla $x^5 - 6x + 3$ vardır. Her biri Eisenstein ölçütü gereğince indirgenemezdir, derecesi asal olan 5'tir ve tam iki gerçek olmayan kökü vardır. Bu yüzden @thm:quin-prime-two-nonreal grubu $S_5$ olarak verir.
-3. Başka bir test yapmadan `RealRoots` ile saymak, üç farklı gerçek kökü olan 422 trinom verir. Hepsi indirgenemez değildir. $b = 0$ iken $x(x^4 + a)$ polinomunun $a < 0$ için $0, \pm\lvert a\rvert^{1/4}$ gibi üç gerçek kökü vardır. Ayrıca $x^5 - 20x - 19$ polinomunun kökü $-1$'dir. Bir bilgisayar cebir sistemi 422 trinomun 348'inin indirgenemez olduğunu bulur.
+2. `Search(20)` 96 üç terimli döndürür. Bunların arasında 2 asalıyla $x^5 - 4x + 2$ ve 3 asalıyla $x^5 - 6x + 3$ vardır. Her biri Eisenstein ölçütü gereğince indirgenemezdir, derecesi asal olan 5'tir ve gerçek olmayan tam iki kökü vardır. Bu yüzden @thm:quin-prime-two-nonreal grubu $S_5$ olarak verir.
+3. Başka bir test yapmadan `RealRoots` ile saymak, üç farklı gerçek kökü olan 422 üç terimli verir. Bunların hepsinin indirgenemez olduğu doğru değildir. $b = 0$ iken $x(x^4 + a)$ polinomunun $a < 0$ için $0, \pm\lvert a\rvert^{1/4}$ gibi üç gerçek kökü vardır. Ayrıca $x^5 - 20x - 19$ polinomunun bir kökü $-1$'dir. Bir bilgisayar cebir sistemi 422 üç terimlinin 348'inin indirgenemez olduğunu bulur.
 :::
 
 ::: solution exr:quin-lean-s5
@@ -122,29 +122,29 @@ $d = b - a$ olsun ve noktaları $n$ modülünde okuyun. $\sigma^j$ ile eşleme $
 
 $\gcd(d, n) = 1$ ise $\sigma^d$ bir $n$-devirdir, $i \mapsto i + d$. Komşu transpozisyonları $(i\ \ i + d)$, $H$'dedir, bu yüzden $\sigma^d$ boyunca yeniden adlandırdıktan sonra $S_n$'yi üretirler (@prop:alt-transpositions-generate).
 
-$e = \gcd(d, n) > 1$ ise noktaları $e$ modülündeki $e$ sınıfa ayırın. $e \le d < n$ olduğundan, her birinde en az iki nokta bulunan en az iki sınıf vardır. $\sigma$ devri, $i$ sınıfını $i + 1$ sınıfına gönderir ve $a \equiv b \pmod e$ olduğundan $(a\ b)$ her sınıfı korur. Bu yüzden $H$ sınıfları sınıflara gönderir. $(1\ 2)$ transpozisyonu göndermez: 1'in sınıfını, 2'yi ve 1'in sınıfından başka bir noktayı içeren bir kümeye gönderir. Bu yüzden $H \neq S_n$.
+$e = \gcd(d, n) > 1$ ise noktaları $e$ modülündeki $e$ sınıfa ayırın. $e \le d < n$ olduğundan, her birinde en az iki nokta bulunan en az iki sınıf vardır. $\sigma$ devri, $i$'nin sınıfını $i + 1$'in sınıfına gönderir ve $a \equiv b \pmod e$ olduğundan $(a\ b)$ her sınıfı korur. Bu yüzden $H$ sınıfları sınıflara gönderir. $(1\ 2)$ transpozisyonu göndermez: 1'in sınıfını, 2'yi ve 1'in sınıfının 1'den farklı bir noktasını içeren bir kümeye gönderir. Bu yüzden $H \neq S_n$.
 :::
 
 ::: solution exr:quin-solvable-prime
 1. $N'$ türetilmiş alt grubu $N$'de karakteristiktir, bu yüzden $G$'de normaldir. $N$ çözülebilir ve aşikâr olmadığından $N' \neq N$ olur ve minimallik $N' = \{e\}$ verir. Yani $N$ değişmelidir. $q$, $\lvert N\rvert$'yi bölen bir asal olsun. $x^q = e$ olan $x$ elemanları $N$'nin karakteristik bir alt grubunu oluşturur ve Cauchy teoremiyle aşikâr değildir. Minimallik gereğince bu alt grup $N$'dir.
 2. $g \in G$ için, $gNg^{-1} = N$ olduğundan $g$, $i$'nin $N$-yörüngesini $g(i)$'nin $N$-yörüngesinin üzerine gönderir. $G$ geçişli olduğundan bütün $N$-yörüngelerinin büyüklüğü aynıdır ve bu büyüklük $p$'yi böler. $N \ne \{e\}$ bir noktayı hareket ettirdiğinden bu büyüklük 1 değildir. Bu yüzden $N$ geçişlidir, $p$, $\lvert N\rvert$'yi böler ve $q = p$. Değişmeli geçişli bir grupta, $i$'nin sabitleyeni her $n \in N$ için $n(i)$'yi de sabit bırakır, bu yüzden her noktayı sabit bırakır ve aşikârdır. O zaman yörünge-sabitleyen teoremi gereğince $\lvert N\rvert = p$.
-3. Noktaları $\mathbb{Z}/p$ ile numaralandırın, öyle ki $N$'nin bir üreteci $\sigma$, $k \mapsto k + 1$ olsun. $\pi \in G$ için, bir $a \neq 0$ ile $\pi\sigma\pi^{-1} = \sigma^a$ olur, yani $\pi(k + 1) = \pi(k) + a$. $b = \pi(0)$ ile bu $\pi(k) = ak + b$ verir. @thm:quin-galois-prime için verilen ispattaki gibi, iki sabit noktası olan böyle bir dönüşüm özdeşliktir.
+3. Noktaları $\mathbb{Z}/p$ ile numaralandırın, öyle ki $N$'nin bir üreteci $\sigma$, $k \mapsto k + 1$ olsun. $\pi \in G$ için, bir $a \neq 0$ ile $\pi\sigma\pi^{-1} = \sigma^a$ olur, yani $\pi(k + 1) = \pi(k) + a$. $b = \pi(0)$ ile bu $\pi(k) = ak + b$ verir. @thm:quin-galois-prime için verilen ispattaki gibi, iki sabit noktası olan böyle bir dönüşüm birim dönüşümdür.
 :::
 
 ::: solution exr:quin-general-discriminant
 Her $\sigma$, sırasız $\{i, j\}$ ikililerini permüte eder, bu yüzden $\varepsilon(\sigma) = \pm 1$ ile $\sigma(\delta) = \varepsilon(\sigma)\delta$ olur ve $\varepsilon$ bir homomorfizmadır. $(1\ 2)$ için $t_1 - t_2$ çarpanı işaret değiştirir. $k > 2$ için $t_1 - t_k$ ve $t_2 - t_k$ çarpanları yer değiştirir. Bu yüzden $\varepsilon((1\ 2)) = -1$. Bütün transpozisyonlar eşleniktir, bu yüzden $\varepsilon$ her birinde $-1$'dir ve $\varepsilon = \operatorname{sgn}$.
 
-Böylece $A_n$ grubu $\delta$'yı sabit bırakır, tek permütasyonlar ise bırakmaz, çünkü karakteristik 0'da $\delta \neq -\delta$. $A_n$'in sabit cisminin $E$ üzerindeki derecesi, temel teorem gereğince $[S_n : A_n] = 2$'dir. Bu cisim $E(\delta)$'yı içerir ve $\delta \notin F^{S_n} = E$ olduğundan $E(\delta)$, $E$'ye eşit değildir. Bu yüzden ikisi eşittir. Son olarak $\delta^2$, $S_n$ tarafından sabit bırakılır, bu yüzden $E$'dedir.
+Böylece $A_n$ grubu $\delta$'yı sabit bırakır, tek permütasyonlar ise bırakmaz, çünkü karakteristik 0'da $\delta \neq -\delta$. $A_n$'nin sabit cisminin $E$ üzerindeki derecesi, temel teorem gereğince $[S_n : A_n] = 2$'dir. Bu cisim $E(\delta)$'yı içerir ve $\delta \notin F^{S_n} = E$ olduğundan $E(\delta)$, $E$'ye eşit değildir. Bu yüzden ikisi eşittir. Son olarak $\delta^2$, $S_n$ tarafından sabit bırakılır, bu yüzden $E$'dedir.
 :::
 
 ::: solution exr:quin-abel1826b
 1. $\sigma$, $u \in E$ elemanını sabit bıraktığından $\sigma(r)^p = u = r^p$ olur, bu yüzden $K$'deki bir ilkel $p$. dereceden birim kök $\zeta$ için $\sigma(r) = \zeta^{k(\sigma)}r$ olur. $\sigma$, $\zeta$'yı sabit bıraktığından $\sigma\tau(r) = \zeta^{k(\tau)}\zeta^{k(\sigma)}r$ olur, bu yüzden $k$, $\mathbb{Z}/p$'ye giden bir homomorfizmadır. $r \notin E = F^{S_5}$ olduğundan aşikâr değildir, bu yüzden örtendir.
 2. Çekirdek, $S_5$'in indeksi $p$ olan normal bir alt grubudur. $S_5$'in normal alt grupları $\{e\}$, $A_5$ ve $S_5$'tir (@cor:alt-normal-sn), bu yüzden çekirdek $A_5$'tir ve $p = 2$. O zaman $\sigma(r) = \operatorname{sgn}(\sigma)r$ olur, bu yüzden $r/\delta$, $S_5$ tarafından sabit bırakılır ve $E$'dedir.
-3. $E(\delta)$ üzerinde aynı akıl yürütme, $A_5$'ten $\mathbb{Z}/q$'ya giden bir homomorfizma verir ve çekirdeği $A_5$'in indeksi $q$ olan normal bir alt grubu olurdu. $A_5$ basit olduğundan böyle bir alt grup yoktur. Bu yüzden sonraki her kök $E(\delta)$'dadır ve kule hiçbir zaman $E(\delta)$'dan çıkmaz. Ama $E(\delta)$'nın sabit grubu $t_1$'i hareket ettiren $A_5$ olduğundan $t_1 \notin E(\delta)$.
+3. $E(\delta)$ üzerinde aynı akıl yürütme, $A_5$'ten $\mathbb{Z}/q$'ya giden örten bir homomorfizma verir ve bunun çekirdeği $A_5$'in indeksi $q$ olan normal bir alt grubu olurdu. $A_5$ basit olduğundan böyle bir alt grup yoktur. Bu yüzden sonraki her kök $E(\delta)$'dadır ve kule hiçbir zaman $E(\delta)$'dan çıkmaz. Ama $E(\delta)$'nın sabit grubu $t_1$'i hareket ettiren $A_5$ olduğundan $t_1 \notin E(\delta)$.
 :::
 
 ::: solution exr:quin-ruffini1799
 1. Kökler $t_1 + t_2 = -b$ ve $t_1t_2 = c$ eşitliklerini sağlar. Bu yüzden $(t_1 - t_2)^2 = (t_1 + t_2)^2 - 4t_1t_2 = b^2 - 4c$ ve $\sqrt{b^2 - 4c} = \pm(t_1 - t_2)$.
 2. Üsleri 2 ve 3 olan $\mathbb{Q} \subseteq \mathbb{Q}(i) \subseteq \mathbb{Q}(i, \sqrt[3]{2})$ kulesini alın. $\mathbb{Q}(\sqrt[3]{2}, \omega)$ parçalanma cisminin grubu $S_3$'tür ve indeksi 2 olan tek bir alt grubu vardır, bu yüzden tek ikinci dereceden alt cismi $\mathbb{Q}(\sqrt{-3})$'tür. Bu cisim $i$'yi içermez. Bu yüzden bu kulenin $i$ kökü, köklerin rasyonel bir fonksiyonu değildir.
-3. Galois, köklerin $L$ parçalanma cisminde olmasını istemez. @prop:kumm-radical-galois-closure gereğince kule, $K$ üzerinde Galois olan ve grubu çözülebilir olan bir $M$ kök genişlemesinin içindedir. Kısıtlama $\operatorname{Gal}(M/K)$'yı $\operatorname{Gal}(L/K)$'nin üzerine gönderir ve çözülebilir bir grubun bölümü çözülebilirdir.
+3. Galois, köklerin $L$ parçalanma cisminde olmasını istemez. @prop:kumm-radical-galois-closure gereğince kule, $K$ üzerinde Galois olan ve grubu çözülebilir olan bir $M$ kök genişlemesinin içindedir. Kısıtlama $\operatorname{Gal}(M/K)$'yi $\operatorname{Gal}(L/K)$'nin üzerine gönderir ve çözülebilir bir grubun bölüm grubu çözülebilirdir.
 :::

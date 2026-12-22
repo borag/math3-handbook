@@ -39,7 +39,7 @@ $L/K$, herhangi bir karakteristikte, grubu $n$ mertebeli devirli ve $\sigma$ tar
 ::: proof
 1. Bir yön yukarıda gösterildi. $N_{L/K}(\beta) = 1$ olsun. $c_0 = 1$ ve $1 \leq k \leq n$ için $c_k = \beta\sigma(\beta)\cdots\sigma^{k-1}(\beta)$ alın. O zaman @prop:kumm-norm-product gereğince $c_n = N_{L/K}(\beta) = 1$ olur ve $\beta\sigma(c_k) = c_{k+1}$ olur. Dedekind teoremi (@thm:ftgt-dedekind) gereğince
 $$ \theta \mapsto c_0\theta + c_1\sigma(\theta) + \dots + c_{n-1}\sigma^{n-1}(\theta) $$
-dönüşümü, $c_0 = 1$ olduğundan $L^\times$'in tamamında 0 değildir. Değerlerinden biri $\gamma \neq 0$ olsun. O zaman
+dönüşümü, $c_0 = 1$ olduğundan $L^\times$ üzerinde özdeş olarak 0 değildir. Değerlerinden biri $\gamma \neq 0$ olsun. O zaman
 $$ \beta\sigma(\gamma) = \sum_{k=0}^{n-1} \beta\sigma(c_k)\sigma^{k+1}(\theta) = \sum_{k=0}^{n-1} c_{k+1}\sigma^{k+1}(\theta) = \gamma , $$
 olur, çünkü son terim $c_n\sigma^n(\theta) = \theta = c_0\theta$ eşitliğini sağlar. Demek ki $\beta = \gamma/\sigma(\gamma)$.
 2. $\beta = \gamma - \sigma(\gamma)$ ise @prop:kumm-norm-product gereğince $\operatorname{Tr}_{L/K}(\beta) = 0$ olur. $\operatorname{Tr}_{L/K}(\beta) = 0$ olsun. Dedekind teoremi gereğince $t = \operatorname{Tr}_{L/K}(\theta) \neq 0$ olan bir $\theta$ vardır. $S_0 = 0$ ve $S_k = \beta + \sigma(\beta) + \dots + \sigma^{k-1}(\beta)$ alın, böylece $S_n = 0$ ve $\sigma(S_k) = S_{k+1} - \beta$ olur. $D = \sum_{k=0}^{n-1} S_k\sigma^k(\theta)$ olsun. O zaman
@@ -56,7 +56,7 @@ Bu teorem, @thm:kumm-cyclic teoremini yeniden verir. $\zeta \in K$ ilkel bir $n$
 $\mathbb{Q}(i)/\mathbb{Q}$ içinde grup, karmaşık eşlenik alma $\sigma$ tarafından üretilir ve $N(x + yi) = (x + yi)(x - yi) = x^2 + y^2$ olur. Bu yüzden normu 1 olan elemanlar, birim çemberin $(x, y)$ rasyonel noktalarıdır ve Hilbert 90 teoremi bunların hepsini bulur (@fig:kumm-hilbert90).
 
 ::: proposition prop:kumm-pythagorean (Çemberin rasyonel noktaları)
-$x, y \in \mathbb{Q}$ ve $x^2 + y^2 = 1$ olan her $(x, y)$ noktası, aralarında asal $m, n$ tam sayıları için şu biçimdedir:
+$x, y \in \mathbb{Q}$ ve $x^2 + y^2 = 1$ olan her $(x, y)$ noktası, aralarında asal bazı $m, n$ tam sayıları için şu biçimdedir:
 $$ x = \frac{m^2 - n^2}{m^2 + n^2}, \qquad y = \frac{2mn}{m^2 + n^2} $$
 Dolayısıyla $a^2 + b^2 = c^2$ olan her pozitif tam sayı üçlüsü, böyle bir $m, n$ için $(m^2 - n^2, 2mn, m^2 + n^2)$ ile orantılıdır.
 :::
@@ -80,7 +80,7 @@ Karakteristik $p$'de Kummer yöntemi $p$ derecesi için işe yaramaz. İlkel bir
 ::: proposition prop:kumm-artin-schreier (Artin-Schreier genişlemeleri)
 $K$, karakteristiği $p > 0$ olan bir cisim olsun.
 
-1. $L/K$ Galois ve $p$ dereceli devirli ise $\beta^p - \beta \in K$ olacak biçimde $L = K(\beta)$ olur.
+1. $L/K$ Galois ve $p$ dereceli devirli ise $\beta^p - \beta \in K$ olan bir $\beta$ için $L = K(\beta)$ olur.
 2. $a \in K$ olsun. O zaman $x^p - x - a$ polinomunun ya bütün kökleri $K$ içindedir ya da $K$ üzerinde indirgenemezdir. İkinci durumda parçalanma cismi $K(\beta)$, $K$ üzerinde Galois ve $p$ dereceli devirlidir ve üreteci $\beta \mapsto \beta + 1$ dönüşümüdür.
 :::
 

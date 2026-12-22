@@ -40,12 +40,12 @@ Grup, kökler kümesi üzerinde etki eder ve bu etkinin yörüngeleri vardır (A
 $f \in K[x]$, $n$ dereceli ayrılabilir bir polinom olsun. Kökleri bir $L$ parçalanma cisminde $\alpha_1, \dots, \alpha_n$ ve $G = \operatorname{Gal}(f)$ olsun.
 
 1. $g$, $f$'nin $K[x]$ içinde indirgenemez bir çarpanı ise $g$'nin kökleri $G$'nin tek bir yörüngesini oluşturur.
-2. $f$, ancak ve ancak $G$ kökleri üzerinde geçişli etki ediyorsa $K$ üzerinde indirgenemezdir.
+2. $f$, ancak ve ancak $G$, $f$'nin kökleri üzerinde geçişli etki ediyorsa $K$ üzerinde indirgenemezdir.
 3. $f$ indirgenemez ise $n$, $\lvert G\rvert$'yi böler.
 :::
 
 ::: proof
-1. $\alpha, \beta$, $g$'nin kökleri olsun. @thm:splf-extension gereğince $K$ üzerinde $\alpha \mapsto \beta$ olacak biçimde bir $K(\alpha) \to K(\beta)$ izomorfizması vardır. $L$, $f$'nin hem $K(\alpha)$ hem $K(\beta)$ üzerinde bir parçalanma cismidir, bu yüzden @thm:splf-uniqueness gereğince bu izomorfizma $L$'nin bir $\sigma$ otomorfizmasına genişler. $\sigma$ $K$'yı sabit bırakır, yani $\sigma \in G$ ve $\sigma(\alpha) = \beta$. Demek ki $g$'nin kökleri tek bir yörüngede yer alır. Tersine, her $\sigma \in G$, $g$'nin bir kökünü $g$'nin bir köküne gönderir (@prop:splf-roots-permuted). Dolayısıyla yörünge tam olarak $g$'nin kökleri kümesidir.
+1. $\alpha, \beta$, $g$'nin kökleri olsun. @thm:splf-extension gereğince $K$ üzerinde $\alpha \mapsto \beta$ olacak biçimde bir $K(\alpha) \to K(\beta)$ izomorfizması vardır. $L$, $f$'nin hem $K(\alpha)$ hem $K(\beta)$ üzerinde bir parçalanma cismidir, bu yüzden @thm:splf-uniqueness gereğince bu izomorfizma $L$'nin bir $\sigma$ otomorfizmasına genişler. $\sigma$ $K$'yı sabit bırakır, yani $\sigma \in G$ ve $\sigma(\alpha) = \beta$. Demek ki $g$'nin kökleri aynı yörüngede yer alır. Tersine, her $\sigma \in G$, $g$'nin bir kökünü $g$'nin bir köküne gönderir (@prop:splf-roots-permuted). Dolayısıyla yörünge tam olarak $g$'nin kökleri kümesidir.
 2. $f$ indirgenemez ise madde 1, $g = f$ için etkinin geçişli olduğunu söyler. Şimdi $g, h$ pozitif dereceli olmak üzere $f = gh$ olduğunu varsayalım ve $g_1$, $g$'nin indirgenemez bir çarpanı olsun. Madde 1'e göre $g_1$'in kökleri bir yörünge oluşturur. $f$ ayrılabilir olduğu için $h$'nin kökleri $g_1$'in kökü değildir. Bu yüzden yörünge köklerin tamamı değildir ve etki geçişli değildir.
 3. Yörünge-sabitleyen teoremi (A3, @thm:act-orbit-stabilizer) gereğince $\lvert G\rvert$, $\alpha_1$'in sabitleyeninin mertebesinin $n$ katıdır.
 :::
@@ -68,12 +68,12 @@ Aşağıdaki dört grup, bölümün her kısmında geri gelir.
 :::
 
 ::: example ex:ftgt-zeta7 (Yedinci birim köklerin grubu)
-$\zeta = e^{2\pi i/7}$ ve $L = \mathbb{Q}(\zeta)$ olsun. $x^7 - 1$ polinomunun kökleri $\zeta^k$ kuvvetleridir, bu yüzden $L$ onun parçalanma cismidir. $\zeta$, $1 + x + \dots + x^6$ polinomunun bir köküdür. Bu polinomun $\mathbb{Q}$ üzerindeki derecesi @lem:rcc-prime-power gereğince 6'dır, dolayısıyla bu onun minimal polinomudur ve $[L : \mathbb{Q}] = 6$ olur. Bir $\sigma$ otomorfizması $\zeta$'yı bu polinomun bir köküne gönderir, yani bir $a \in \{1, \dots, 6\}$ için $\sigma(\zeta) = \zeta^a$ olur ve $a$, $\sigma$'yı belirler. Bu otomorfizmayı $\sigma_a$ ile gösterin.
+$\zeta = e^{2\pi i/7}$ ve $L = \mathbb{Q}(\zeta)$ olsun. $x^7 - 1$ polinomunun kökleri $\zeta^k$ kuvvetleridir, bu yüzden $L$ onun parçalanma cismidir. $\zeta$, $1 + x + \dots + x^6$ polinomunun bir köküdür. $\zeta$'nın $\mathbb{Q}$ üzerindeki derecesi @lem:rcc-prime-power gereğince 6'dır, dolayısıyla bu polinom onun minimal polinomudur ve $[L : \mathbb{Q}] = 6$ olur. Bir $\sigma$ otomorfizması $\zeta$'yı bu polinomun bir köküne gönderir, yani bir $a \in \{1, \dots, 6\}$ için $\sigma(\zeta) = \zeta^a$ olur ve $a$, $\sigma$'yı belirler. Bu otomorfizmayı $\sigma_a$ ile gösterin.
 
-$x^7 - 1$ polinomunun kökleri birbirinden farklı olduğu için @thm:splf-aut-bound, $\lvert\operatorname{Gal}(L/\mathbb{Q})\rvert = 6$ verir. Yani altı $\sigma_a$'nın hepsi vardır. Bileşkeleri $\sigma_a\sigma_b(\zeta) = \sigma_a(\zeta^b) = \zeta^{ab}$ olur, dolayısıyla $\sigma_a \mapsto a \bmod 7$, $(\mathbb{Z}/7)^\times$ üzerine bir izomorfizmadır. 3'ün 7 modülündeki kuvvetleri $3, 2, 6, 4, 5, 1$'dir, yani grup devirlidir ve $\sigma_3$ ile üretilir.
+$x^7 - 1$ polinomunun kökleri birbirinden farklı olduğu için @thm:splf-aut-bound, $\lvert\operatorname{Gal}(L/\mathbb{Q})\rvert = 6$ verir. Yani altı $\sigma_a$'nın hepsi vardır. Bileşkeleri $\sigma_a\sigma_b(\zeta) = \sigma_a(\zeta^b) = \zeta^{ab}$ olur, dolayısıyla $\sigma_a \mapsto a \bmod 7$, $(\mathbb{Z}/7)^\times$ grubuna bir izomorfizmadır. 3'ün 7 modülündeki kuvvetleri $3, 2, 6, 4, 5, 1$'dir, yani grup devirlidir ve $\sigma_3$ ile üretilir.
 :::
 
-Dört grubun mertebeleri 4, 6, $n$ ve 6'dır ve her durumda mertebe $[L : K]$ derecesine eşittir. Bu genişlemeleri Galois yapan şey bu eşitliktir ve @sec:ftgt-galois onu dört denk tanımdan biri olarak alır. İlk iki örnekte grubu, $L$'nin her seferinde bir üretecini yerinden oynatan otomorfizmalar üretir. Son ikisinde grubu tek bir eleman üretir, bu yüzden her alt grup devirlidir ve mertebenin her böleni için bir alt grup vardır.
+Dört grubun mertebeleri 4, 6, $n$ ve 6'dır ve her durumda mertebe $[L : K]$ derecesine eşittir. Bu genişlemeleri Galois yapan şey bu eşitliktir ve @sec:ftgt-galois onu dört denk tanımdan biri olarak alır. İlk iki örnekte grubu, $L$'nin her seferinde bir üretecini yerinden oynatan otomorfizmalar üretir. Son ikisinde grubu tek bir eleman üretir, bu yüzden her alt grup devirlidir ve mertebenin her böleni için tek bir alt grup vardır.
 
 ::: pitfall pit:ftgt-depends-on-base (Grup, taban cisme bağlıdır)
 $\operatorname{Gal}(f)$, $f$'nin üzerinde alındığı $K$ cismine bağlıdır. $\mathbb{Q}$ üzerinde $x^2 - 3$ polinomunun grubu $\mathbb{Z}/2$'dir. $\mathbb{Q}(\sqrt 3)$ üzerinde aynı polinom parçalanır ve grubu aşikârdır. $\mathbb{Q}(\omega)$ üzerinde $x^3 - 2$ polinomunun grubu, $\kappa$ $\omega$'yı yerinden oynattığı için $S_3$ değil, $\langle\rho\rangle \cong \mathbb{Z}/3$'tür.

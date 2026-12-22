@@ -35,15 +35,15 @@ $\mathbb{F}_3$ üzerinde 6. dereceden ve $\mathbb{F}_2$ üzerinde 12. dereceden 
 :::
 
 ::: exercise exr:ffld-sum-two-squares {level=2}
-Sonlu bir cismin her elemanının iki karenin toplamı olduğunu gösterin. ($q$ tek ise kareleri sayın ve $\{a^2\}$ ile $\{c - b^2\}$ kümelerini karşılaştırın.)
+Sonlu bir cismin her elemanının iki karenin toplamı olduğunu gösterin. ($q$ tek sayı ise kareleri sayın ve $\{a^2\}$ ile $\{c - b^2\}$ kümelerini karşılaştırın.)
 :::
 
 ::: exercise exr:ffld-x4-plus-1 {level=2}
-$x^4 + 1$ polinomu $\mathbb{Q}$ üzerinde indirgenemezdir. Her $p$ asalı için $\mathbb{F}_p$ üzerinde indirgenebilir olduğunu gösterin. (Tek $p$ için bir kökün $\mathbb{F}_{p^2}$ içinde olduğunu gösterin.)
+$x^4 + 1$ polinomu $\mathbb{Q}$ üzerinde indirgenemezdir. Her $p$ asalı için $\mathbb{F}_p$ üzerinde indirgenebilir olduğunu gösterin. (Tek sayı olan $p$ için bir kökün $\mathbb{F}_{p^2}$ içinde olduğunu gösterin.)
 :::
 
 ::: exercise exr:ffld-lfsr-cycles {level=2}
-Geri besleme polinomu $x^4 + x^3 + x^2 + x + 1$ olan yazmacı $1000$ durumundan başlatın ve başa dönene kadar durumları listeleyin. Sıfırdan farklı on beş durum kaç devire ayrılır? $1100$ durumunun devrini yazın.
+Geri besleme polinomu $x^4 + x^3 + x^2 + x + 1$ olan yazmacı $1000$ durumundan başlatın ve başa dönene kadar durumları listeleyin. Sıfırdan farklı on beş durum kaç döngüye ayrılır? $1100$ durumunun döngüsünü yazın.
 :::
 
 ::: exercise exr:ffld-primitive-table {level=2 compute=true}
@@ -64,7 +64,7 @@ $\mathbb{F}_q$ cisminin sıfırdan farklı bütün elemanlarının çarpımını
 :::
 
 ::: exercise exr:ffld-euler-criterion {level=3}
-$q$ tek ve $a \in \mathbb{F}_q^\times$ olsun. $a$'nın ancak ve ancak $a^{(q-1)/2} = 1$ ise bir kare olduğunu ve $\mathbb{F}_q^\times$ elemanlarının yarısının kare olduğunu gösterin. $-1$'in $\mathbb{F}_q$ içinde ancak ve ancak $q \equiv 1 \pmod 4$ ise bir kare olduğunu çıkarın.
+$q$ tek sayı ve $a \in \mathbb{F}_q^\times$ olsun. $a$'nın ancak ve ancak $a^{(q-1)/2} = 1$ ise bir kare olduğunu ve $\mathbb{F}_q^\times$ elemanlarının yarısının kare olduğunu gösterin. $-1$'in $\mathbb{F}_q$ içinde ancak ve ancak $q \equiv 1 \pmod 4$ ise bir kare olduğunu çıkarın.
 :::
 
 ::: exercise exr:ffld-intersection {level=3}
@@ -72,7 +72,7 @@ $m$ ve $n$, $N$'yi bölsün ve $\mathbb{F}_{p^m}$ ile $\mathbb{F}_{p^n}$ cisimle
 :::
 
 ::: exercise exr:ffld-trace {level=3}
-$q$ bir asal kuvveti, $n \geq 1$ olsun ve $a \in \mathbb{F}_{q^n}$ için $\operatorname{Tr}(a) = a + a^q + a^{q^2} + \dots + a^{q^{n-1}}$ olsun. $\operatorname{Tr}$ dönüşümünün $\mathbb{F}_q$-doğrusal olduğunu, değerlerini $\mathbb{F}_q$ içinde aldığını ve $\mathbb{F}_{q^n}$ cismini $\mathbb{F}_q$ üzerine örten biçimde gönderdiğini gösterin.
+$q$ bir asal kuvveti, $n \geq 1$ olsun ve $a \in \mathbb{F}_{q^n}$ için $\operatorname{Tr}(a) = a + a^q + a^{q^2} + \dots + a^{q^{n-1}}$ olsun. $\operatorname{Tr}$ dönüşümünün $\mathbb{F}_q$-doğrusal olduğunu, değerlerini $\mathbb{F}_q$ içinde aldığını ve $\mathbb{F}_{q^n}$ cismini $\mathbb{F}_q$'ya örten biçimde gönderdiğini gösterin.
 :::
 
 ::: exercise exr:ffld-closure {level=3}

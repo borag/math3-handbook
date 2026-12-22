@@ -16,7 +16,7 @@ A2, $a, b \in \mathbb{Q}$ olmak üzere $a + b\sqrt 2$ biçimindeki gerçek sayı
 $$ (a + b\sqrt 2)(c + d\sqrt 2) = (ac + 2bd) + (ad + bc)\sqrt 2 , $$
 ve $a - b\sqrt 2$ eşleniği tersi verir:
 $$ \frac{1}{a + b\sqrt 2} = \frac{a - b\sqrt 2}{a^2 - 2b^2} . $$
-$\sqrt 2$ irrasyonel olduğu için $a^2 - 2b^2$ paydası yalnızca $a = b = 0$ iken sıfırdır. Örneğin $9 - 8 = 1$ olduğundan $1/(3 + 2\sqrt 2) = 3 - 2\sqrt 2$ olur. Her elemanın böyle yalnızca tek bir yazılışı vardır: $b \neq 0$ iken $a + b\sqrt 2 = 0$ olsaydı $\sqrt 2 = -a/b$ rasyonel olurdu. Demek ki $1$ ve $\sqrt 2$, $\mathbb{Q}(\sqrt 2)$ cisminin $\mathbb{Q}$ üzerinde bir tabanıdır ve @fig:fext-opening içindeki ızgara bu tabanın bir resmidir. $a^2 - 2b^2$ sayısı, A4'ün $\mathbb{Z}[\sqrt 2]$ için kullandığı $a + b\sqrt 2$ normudur (A4, @sec:idom-quadratic). @sec:fext-compute bu bölümdeki her cisme bir norm verir.
+$\sqrt 2$ irrasyonel olduğu için $a^2 - 2b^2$ paydası yalnızca $a = b = 0$ iken sıfırdır. Örneğin $9 - 8 = 1$ olduğundan $1/(3 + 2\sqrt 2) = 3 - 2\sqrt 2$ olur. Her elemanın böyle yalnızca tek bir yazılışı vardır: $b \neq 0$ iken $a + b\sqrt 2 = 0$ olsaydı $\sqrt 2 = -a/b$ rasyonel olurdu. Demek ki $1$ ve $\sqrt 2$, $\mathbb{Q}(\sqrt 2)$ cisminin $\mathbb{Q}$ üzerinde bir tabanıdır ve @fig:fext-opening içindeki ızgara bu tabanın bir resmidir. $a^2 - 2b^2$ sayısı, $a + b\sqrt 2$'nin, A4'ün $\mathbb{Z}[\sqrt 2]$ için kullandığı normudur (A4, @sec:idom-quadratic). @sec:fext-compute bu bölümdeki her cisme bir norm verir.
 
 ## Q(√2, √3) cismi
 
@@ -54,7 +54,7 @@ $a + b\omega$ sayısının eşleniği $a + b\omega^2 = (a - b) - b\omega$ ve $(a
 
 ## Dört elemanlı cisim
 
-Dördüncü cisim sonludur. $\mathbb{F}_4 = \mathbb{F}_2[x]/(x^2 + x + 1)$ olsun ve $\alpha$, $x$'in sınıfı olsun (A4, @ex:rquo-f4). Elemanları $0$, $1$, $\alpha$ ve $\alpha + 1$'dir ve $\alpha^2 = \alpha + 1$ kuralı bütün çarpımları verir. @fig:fext-f4 iki tabloyu gösteriyor. Burada $1 + 1 = 0$ olduğundan $\mathbb{F}_4$ cisminin karakteristiği 2'dir. $1$, $\alpha$ tabanı onu $\mathbb{F}_2$ üzerinde boyutu 2 olan bir uzay yapar ve bu yüzden $2^2 = 4$ elemanı vardır. $\alpha$'nın kuvvetleri sıfırdan farklı üç elemanın hepsini dolaşır: $\alpha$, $\alpha^2 = \alpha + 1$, $\alpha^3 = 1$.
+Dördüncü cisim sonludur. $\mathbb{F}_4 = \mathbb{F}_2[x]/(x^2 + x + 1)$ olsun ve $\alpha$, $x$'in sınıfı olsun (A4, @ex:rquo-f4). Elemanları $0$, $1$, $\alpha$ ve $\alpha + 1$'dir ve tek başına $\alpha^2 = \alpha + 1$ kuralı bütün çarpımları verir. @fig:fext-f4 iki tabloyu gösteriyor. Burada $1 + 1 = 0$ olduğundan $\mathbb{F}_4$ cisminin karakteristiği 2'dir. $1$, $\alpha$ tabanı onu $\mathbb{F}_2$ üzerinde boyutu 2 olan bir uzay yapar ve bu yüzden $2^2 = 4$ elemanı vardır. $\alpha$'nın kuvvetleri sıfırdan farklı üç elemanın hepsini dolaşır: $\alpha$, $\alpha^2 = \alpha + 1$, $\alpha^3 = 1$.
 
 ::: figure fig:fext-f4 {fig=a5-fext-f4 width=0.95}
 $\mathbb{F}_4$ cismi. Solda ve ortada: toplama ve çarpma tabloları; her hücre içindeki elemana göre gölgelenmiştir. Sağda: bir çember üzerinde sıfırdan farklı üç eleman; her ok $\alpha$ ile bir çarpımdır. $\alpha^3 = 1$ olduğundan oklar üç adımdan sonra kapanır. Demek ki sıfırdan farklı elemanlar mertebesi 3 olan devirli bir grup oluşturur.

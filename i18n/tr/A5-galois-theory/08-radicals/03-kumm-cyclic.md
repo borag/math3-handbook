@@ -30,7 +30,7 @@ $K$, karakteristiği 0 olan ve ilkel bir $n$. dereceden birim kök $\zeta$ içer
 :::
 
 ::: proof
-$\sigma$, $\operatorname{Gal}(L/K)$ grubunu üretsin. $1, \sigma, \dots, \sigma^{n-1}$ otomorfizmaları birbirinden farklıdır ve her biri $L^\times$ grubunun bir $L^\times \to L^\times$ karakterine kısıtlanır. Katsayılarının hepsi 0 olmadığı için Dedekind teoremi (@thm:ftgt-dedekind) gereğince şu birleşim $L^\times$ üzerinde her yerde 0 değildir:
+$\sigma$, $\operatorname{Gal}(L/K)$ grubunu üretsin. $1, \sigma, \dots, \sigma^{n-1}$ otomorfizmaları birbirinden farklıdır ve her biri $L^\times$ grubunun bir $L^\times \to L^\times$ karakterine kısıtlanır. Katsayılarının hepsi 0 olmadığı için Dedekind teoremi (@thm:ftgt-dedekind) gereğince şu birleşim $L^\times$ üzerinde özdeş olarak 0 değildir:
 $$ \theta \mapsto \theta + \zeta\sigma(\theta) + \dots + \zeta^{n-1}\sigma^{n-1}(\theta) $$
 Bu yüzden $\beta = (\zeta, \theta) \neq 0$ olacak biçimde bir $\theta \in L^\times$ vardır. Yukarıda hesaplandığı gibi her $j$ için $\sigma^j(\beta) = \zeta^{-j}\beta$ ve $\beta^n \in K$ olur. $\zeta$ ilkel ve $\beta \neq 0$ olduğundan $j = 0, \dots, n - 1$ için $\zeta^{-j}\beta$ elemanları birbirinden farklıdır. Bu yüzden $\operatorname{Gal}(L/K)$ içinde $\beta$'yı yalnızca birim eleman sabit bırakır. Temel teorem (@thm:ftgt-fundamental) gereğince $\operatorname{Gal}(L/K(\beta)) = 1$ olması $K(\beta) = L$ demektir.
 :::

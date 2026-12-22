@@ -28,10 +28,10 @@ $q = p_{n+1}$ olmak üzere $\sqrt{q} \in L_n$ olduğunu varsayalım. Her $\varep
 3. İkinci dereceden bir $F = \mathbb{Q}(\alpha)$ alt cismi, $\alpha$ bir $L_n$ içinde olduğundan bir $L_n$ içinde yer alır. $\operatorname{Gal}(L_n/F)$ grubunun $G_n$ içindeki indeksi 2'dir ve bu grup, $G_n \to \{\pm 1\}$ biçimindeki aşikâr olmayan bir homomorfizmanın çekirdeğidir. Bu homomorfizmalar, $1 < d \mid p_1\cdots p_n$ için $2^n - 1$ tane $\chi_d$ fonksiyonudur. $\chi_d$ fonksiyonunun çekirdeği $\sqrt d$ sayısını sabit bırakır, dolayısıyla $F = \mathbb{Q}(\sqrt d)$ olur. $H_d$ alt grubunun $L$ içindeki sabit cismi, @thm:igal-fundamental teoreminin 2. maddesinden çıkar.
 :::
 
-Örneğin $\sqrt 2$ ve $\sqrt 3$ sayılarının işaretini değiştirip diğer $\sqrt{p_i}$ sayılarını sabit bırakan işaret vektörü, $\sqrt 6$ ve $\sqrt{30}$ sayılarını sabit bırakır, $\sqrt{10}$ ve $\sqrt{15}$ sayılarının işaretini değiştirir. @fig:igal-quadratic-lattice, $L_3 = \mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$ cisminin yedi ikinci dereceden alt cismini ve her birinin $H_d$ alt grubunu gösterir.
+Örneğin $\sqrt 2$ ve $\sqrt 3$ sayılarının işaretini değiştirip diğer $\sqrt{p_i}$ sayılarını sabit bırakan işaret vektörü, $\sqrt 6$ ve $\sqrt{30}$ sayılarını sabit bırakır, $\sqrt{10}$ ve $\sqrt{15}$ sayılarının işaretini değiştirir. @fig:igal-quadratic-lattice, $L_3 = \mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$ cisminin ikinci dereceden yedi alt cismini ve her birinin $H_d$ alt grubunu gösterir.
 
 ::: figure fig:igal-quadratic-lattice {fig=a5-igal-quadratic-lattice width=0.95}
-$d = 2, 3, 5, 6, 10, 15, 30$ için $\mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$ cisminin yedi ikinci dereceden alt cismi $\mathbb{Q}(\sqrt d)$. Her kutu bir cismi ve indeksi 2 olan alt grubunu tanımlayan, $\sqrt 2, \sqrt 3, \sqrt 5$ sayılarının $(\varepsilon_1, \varepsilon_2, \varepsilon_3)$ işaretleri üzerindeki koşulu verir. $\mathbb{Q}$ cisminden çıkan kenarların derecesi 2, üste giden kenarların derecesi 4'tür. $L$ içinde aynı koşullar, indeksi 2 olan kapalı $H_d$ alt gruplarını tanımlar.
+$d = 2, 3, 5, 6, 10, 15, 30$ için $\mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$ cisminin ikinci dereceden yedi alt cismi $\mathbb{Q}(\sqrt d)$. Her kutu bir cismi ve indeksi 2 olan alt grubunu tanımlayan, $\sqrt 2, \sqrt 3, \sqrt 5$ sayılarının $(\varepsilon_1, \varepsilon_2, \varepsilon_3)$ işaretleri üzerindeki koşulu verir. $\mathbb{Q}$ cisminden çıkan kenarların derecesi 2, üste giden kenarların derecesi 4'tür. $L$ içinde aynı koşullar, indeksi 2 olan kapalı $H_d$ alt gruplarını tanımlar.
 :::
 
 ## Kapalı olmayan, indeksi 2 olan alt gruplar
@@ -55,10 +55,10 @@ Boş olmayan her $S \subseteq B$ için, $b \in S$ iken $f_S(b) = 1$ ve $b \notin
 Her $H_S$ içinde $W$ bulunur. Her $\varepsilon \in G$ elemanı $L_n$ üzerinde $W$'nin bir elemanıyla örtüşür: dizisini $n$ terimden sonra kesin. Bu yüzden $W$ yoğundur ve $\overline{H_S} = G \neq H_S$ olur. Demek ki hiçbir $H_S$ kapalı değildir ve $H_S$ alt grupları, indeksi 2 olan sayılamaz çoklukta yoğun alt gruptur.
 :::
 
-Demek ki saf Galois eşlemesi iki yönden bozulur. Pek çok alt grubun sabit cismi aynıdır: $\mathbb{Q}$. Ayrıca sonlu indeksli bir alt grubun sabit cismi, aynı dereceden olmak zorunda değildir. İspat tek bir $H_S$ alt grubunu adlandırmaz. Sayılamaz bir uzayın bir tabanını seçer ve bu seçim Zorn lemmasına (@thm:fld-zorn) dayanır.
+Demek ki Galois eşlemesinin sonlu durumdan olduğu gibi alınan biçimi iki yönden bozulur. Pek çok alt grubun sabit cismi aynıdır: $\mathbb{Q}$. Ayrıca sonlu indeksli bir alt grubun sabit cismi, aynı dereceden olmak zorunda değildir. İspat tek bir $H_S$ alt grubunu adlandırmaz. Sayılamaz bir uzayın bir tabanını seçer ve bu seçim Zorn lemmasına (@thm:fld-zorn) dayanır.
 
 ::: check chk:igal-square-roots
 1. $\sqrt 6$, $\sqrt{10}$, $\sqrt{15}$ ve $\sqrt{30}$ sayılarından hangileri $(-1, -1, +1, +1, \dots)$ işaret dizisi tarafından sabit bırakılır?
-2. $\mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5, \sqrt 7)$ cisminin kaç ikinci dereceden alt cismi vardır?
+2. $\mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5, \sqrt 7)$ cisminin ikinci dereceden kaç alt cismi vardır?
 3. Yalnızca sonlu sayıda işaret değişimi içeren $W$ alt grubu neden $G$ içinde kapalı değildir?
 :::

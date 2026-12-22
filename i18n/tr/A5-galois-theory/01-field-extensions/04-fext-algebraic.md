@@ -78,7 +78,7 @@ $L/K$ bir genişleme ve $\alpha \in L$ olsun.
 
 ::: proof
 1. Bu, @thm:fext-simple-structure içindeki 3. maddedir.
-2. $\alpha$ cebirsel ise derece 1. madde gereğince sonludur. $[K(\alpha) : K] = n$ sonlu ise $n + 1$ eleman olan $1, \alpha, \dots, \alpha^n$, $K$ üzerinde doğrusal bağımlıdır. Bazı $c_i \neq 0$ için $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ bağımlılığı, kökü $\alpha$ olan sıfırdan farklı bir polinomdur.
+2. $\alpha$ cebirsel ise derece 1. madde gereğince sonludur. $[K(\alpha) : K] = n$ sonlu ise $n + 1$ eleman olan $1, \alpha, \dots, \alpha^n$, $K$ üzerinde doğrusal bağımlıdır. En az bir $c_i \neq 0$ olmak üzere $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ bağımlılığı, kökü $\alpha$ olan sıfırdan farklı bir polinomdur.
 :::
 
 Yani $\alpha$ elemanının derecesi ile $K(\alpha)/K$ genişlemesinin derecesi aynı sayıdır. Teorem ayrıca aynı indirgenemez polinomun iki kökünün izomorf cisimler ürettiğini söyler. Örneğin $\mathbb{Q}(\sqrt[3]{2})$ ve $\mathbb{Q}(\omega\sqrt[3]{2})$ cisimlerinin ikisi de $\mathbb{Q}[x]/(x^3 - 2)$ halkasına izomorftur, ama birincisi $\mathbb{R}$ içinde yer alır, ikincisi yer almaz. Bölüm 2 bu izomorfizmaları inceler.
@@ -95,7 +95,7 @@ $\operatorname{ev}_t$ dönüşümünün çekirdeği $(0)$'dır, bu yüzden $\ope
 
 Hermite 1873'te $e$ sayısının $\mathbb{Q}$ üzerinde aşkın olduğunu ispatladı [@hermite1873]. Lindemann da 1882'de aynısını $\pi$ için ispatladı [@lindemann1882]. Bu ispatlar analiz kullanır ve bu bölümün kapsamının dışındadır. Bölüm 11, $\sum_{k \geq 1} 10^{-k!}$ sayısının aşkın olduğunu ve cebirsel sayılar sayılabilir bir küme oluşturduğu anlamında gerçek sayıların hemen hemen hepsinin aşkın olduğunu ispatlar.
 
-::: pitfall pit:fext-root-not-minpoly (Kökü $\alpha$ olan her polinom minimal polinom değildir)
+::: pitfall pit:fext-root-not-minpoly (Kökü $\alpha$ olan bir polinom minimal polinom olmayabilir)
 $\alpha = 1 + i$ sayısı monik $x^4 + 4$ polinomunun köküdür, ama $\alpha$'nın $\mathbb{Q}$ üzerindeki derecesi 4 değil, 2'dir. Polinom $x^4 + 4 = (x^2 - 2x + 2)(x^2 + 2x + 2)$ biçiminde çarpanlara ayrılır ve $m_\alpha = x^2 - 2x + 2$ olur. Bir polinoma minimal polinom demeden önce onun indirgenemez olduğunu ispatlayın.
 :::
 

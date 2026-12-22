@@ -51,7 +51,7 @@ $\mathbb{Q}(\sqrt 2, \sqrt 3)$ cisminin $\mathbb{Q}$ üzerindeki dört otomorfiz
 :::
 
 ::: example ex:splf-cbrt2-trivial (Birim dönüşümden başka otomorfizması olmayan bir cisim)
-$\theta = \sqrt[3]{2}$ olmak üzere $L = \mathbb{Q}(\theta)$ olsun. Bir $\mathbb{Q}$-otomorfizma, $\theta$'yı 2'nin $L$'deki bir küp köküne götürür. $L$ cismi $\mathbb{R}$ içindedir ve $\theta$, 2'nin tek gerçek küp köküdür. Yani $\sigma(\theta) = \theta$ olur ve $[L : \mathbb{Q}] = 3$ olmasına rağmen $\operatorname{Aut}(L/\mathbb{Q})$ aşikârdır. @thm:splf-aut-bound içindeki sınır burada bozulur, çünkü $L$ bir parçalanma cismi değildir.
+$\theta = \sqrt[3]{2}$ olmak üzere $L = \mathbb{Q}(\theta)$ olsun. Bir $\mathbb{Q}$-otomorfizma, $\theta$'yı 2'nin $L$'deki bir küpköküne götürür. $L$ cismi $\mathbb{R}$ içindedir ve $\theta$, 2'nin tek gerçek küpköküdür. Yani $\sigma(\theta) = \theta$ olur ve $[L : \mathbb{Q}] = 3$ olmasına rağmen $\operatorname{Aut}(L/\mathbb{Q})$ aşikârdır. @thm:splf-aut-bound içindeki sınır burada bozulur, çünkü $L$ bir parçalanma cismi değildir.
 :::
 
 ::: proposition prop:splf-cbrt2-s3 (Q(∛2, ω) için otomorfizmalar)
@@ -61,7 +61,7 @@ burada $\rho$'nun mertebesi 3'tür ve $\kappa$ karmaşık eşlenik almadır.
 :::
 
 ::: proof
-Kökler farklıdır ve $[L : \mathbb{Q}] = 6$ olduğu için @thm:splf-aut-bound gereğince $\operatorname{Aut}(L/\mathbb{Q})$'nin mertebesi 6'dır. @prop:splf-roots-permuted gereğince bu grup, mertebesi yine 6 olan $S_3$'e gömülür. Bu yüzden gömme örtendir. Bir otomorfizma $\theta$'yı $x^3 - 2$'nin 3 kökünden birine, $\omega$'yı da $x^2 + x + 1$'in 2 kökünden birine götürür ve bu iki değer onu belirler. Bu, en çok $3 \cdot 2 = 6$ seçim demektir ve 6 otomorfizma vardır, bu yüzden her seçim gerçekleşir. Özellikle $\rho$ vardır ve $\theta \mapsto \omega\theta \mapsto \omega^2\theta \mapsto \theta$ biçiminde etki eder; bu bir 3-devirdir. Karmaşık eşlenik alma $L$'yi kendisine götürür, çünkü $L$'yi üreten $x^3 - 2$'nin köklerini permüte eder. $\theta$'yı sabit bırakır, $\omega\theta$ ile $\omega^2\theta$'yı değiştirir; bu bir transpozisyondur. Bir 3-devir ve bir transpozisyon $S_3$'ü üretir.
+Kökler farklıdır ve $[L : \mathbb{Q}] = 6$ olduğu için @thm:splf-aut-bound gereğince $\operatorname{Aut}(L/\mathbb{Q})$'nin mertebesi 6'dır. @prop:splf-roots-permuted gereğince bu grup, mertebesi yine 6 olan $S_3$'e gömülür. Bu yüzden gömme örtendir. Bir otomorfizma $\theta$'yı $x^3 - 2$'nin 3 kökünden birine, $\omega$'yı da $x^2 + x + 1$'in 2 kökünden birine götürür ve bu iki değer onu belirler. Bu, en çok $3 \cdot 2 = 6$ seçim demektir ve 6 otomorfizma vardır, bu yüzden her seçim gerçekleşir. Özellikle $\rho$ vardır ve $\theta \mapsto \omega\theta \mapsto \omega^2\theta \mapsto \theta$ biçiminde etki eder; bu bir 3-devirdir. Karmaşık eşlenik alma $L$'yi kendisine götürür, çünkü $L$'yi üreten $x^3 - 2$'nin köklerini permüte eder. $\theta$'yı sabit bırakır, $\omega\theta$ ile $\omega^2\theta$'nın yerini değiştirir; bu bir transpozisyondur. Bir 3-devir ve bir transpozisyon $S_3$'ü üretir.
 :::
 
 $x^3 - 2$'nin kökleri bir eşkenar üçgenin köşeleridir ve altı otomorfizma bunlara üçgenin altı simetrisi olarak etki eder (@fig:splf-s3-triangle). $\rho$ otomorfizması üçte bir tur dönmedir, $\kappa$ ise gerçek eksene göre yansımadır. Bu, A3, @ex:grp-d3-s3 içindeki $D_3 \cong S_3$ izomorfizmasıyla uyuşur.
@@ -70,10 +70,10 @@ $x^3 - 2$'nin kökleri bir eşkenar üçgenin köşeleridir ve altı otomorfizma
 $\mathbb{Q}(\sqrt[3]{2}, \omega)$ cisminin altı otomorfizması, $x^3 - 2$'nin köklerinden oluşan üçgenin simetrileri olarak. Üst satır: birim dönüşüm, $\rho$ ve $\rho^2$; 0, 120 ve 240 derecelik dönmeler. Alt satır: yansımalar olan $\kappa$, $\rho\kappa$ ve $\rho^2\kappa$. Her panelde her kökten görüntüsüne bir ok gider.
 :::
 
-@ex:splf-x4-plus-1 içindeki $\mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt 2)$ cisminin otomorfizma grubunun da mertebesi 4'tür. Elemanları $\zeta_8$'i $k = 1, 3, 5, 7$ için $\zeta_8^k$'ya götürür. Tek $k$ için $k^2 \equiv 1 \pmod 8$ olduğundan her elemanın mertebesi en çok 2'dir ve grup yine $V_4$'tür. Bu grup dört kökü permüte eder, ama $S_4$'ün tamamından çok uzaktır: @prop:splf-roots-permuted içindeki 2. madde gereğince $\zeta_8$'in görüntüsü otomorfizmayı belirler.
+@ex:splf-x4-plus-1 içindeki $\mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt 2)$ cisminin otomorfizma grubunun da mertebesi 4'tür. Elemanları $\zeta_8$'i $k = 1, 3, 5, 7$ için $\zeta_8^k$'ye götürür. Tek sayı olan $k$ için $k^2 \equiv 1 \pmod 8$ olduğundan her elemanın mertebesi en çok 2'dir ve grup yine $V_4$'tür. Bu grup dört kökü permüte eder, ama $S_4$'ün tamamından çok uzaktır: @prop:splf-roots-permuted içindeki 2. madde gereğince $\zeta_8$'in görüntüsü otomorfizmayı belirler.
 
-::: pitfall pit:splf-aut-not-all-perms (Köklerin her permütasyonu bir otomorfizma değildir)
-$\mathbb{Q}(\sqrt 2, \sqrt 3)$ cisminde, $-\sqrt 2$ ve $-\sqrt 3$'ü sabit bırakıp $\sqrt 2 \leftrightarrow \sqrt 3$ değiştiren dönüşüm dört kökün bir permütasyonudur, ama hiçbir otomorfizma bunu yapmaz. Bir otomorfizma, $x^2 - 2$'nin bir kökünü $x^2 - 2$'nin bir köküne götürür. $V_4$ grubunun 4 elemanı vardır, dört kökün ise $4! = 24$ permütasyonu vardır.
+::: pitfall pit:splf-aut-not-all-perms (Köklerin bazı permütasyonları otomorfizma değildir)
+$\mathbb{Q}(\sqrt 2, \sqrt 3)$ cisminde, $-\sqrt 2$ ve $-\sqrt 3$'ü sabit bırakan $\sqrt 2 \leftrightarrow \sqrt 3$ yer değiştirmesi dört kökün bir permütasyonudur, ama hiçbir otomorfizma bunu yapmaz. Bir otomorfizma, $x^2 - 2$'nin bir kökünü $x^2 - 2$'nin bir köküne götürür. $V_4$ grubunun 4 elemanı vardır, dört kökün ise $4! = 24$ permütasyonu vardır.
 :::
 
 ::: check chk:splf-automorphisms

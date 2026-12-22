@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bölüm 5'te her $n$ için bir $\mathbb{F}_{p^n}$ cismi bulundu ve $\mathbb{F}_{p^m} \subseteq \mathbb{F}_{p^n}$ bağıntısı ancak ve ancak $m \mid n$ ise sağlanır. Hepsini bir araya koyarsak $\mathbb{F}_p$ üzerinde sonsuz dereceli bir $\overline{\mathbb{F}}_p$ cismi elde ederiz. Bu cismin her otomorfizması, her $\mathbb{F}_{p^n}$ üzerinde Frobenius'un bir $\operatorname{Fr}^{a_n}$ kuvvetine kısıtlanır. Bir düzey diğerinin içinde kaldığında $a_n \in \mathbb{Z}/n$ üsleri uyuşmak zorundadır.
 
-$n \mid 24$ için bu cisimler @fig:igal-opening içindeki kafesi oluşturur. Otomorfizma grubu, Frobenius'un kuvvetlerinden oluşan $\mathbb{Z}$ değildir. Uyumlu dizilerden oluşan daha büyük bir $\widehat{\mathbb{Z}}$ grubudur ve sayılamaz bir kümedir. Elemanlarından biri her $j$ için $\mathbb{F}_{p^{2^j}}$ üzerinde birim dönüşümdür ve her tek $m$ için $\mathbb{F}_{p^m}$ üzerinde Frobenius'tur.
+$n \mid 24$ için bu cisimler @fig:igal-opening içindeki kafesi oluşturur. Otomorfizma grubu, Frobenius'un kuvvetlerinden oluşan $\mathbb{Z}$ değildir. Uyumlu dizilerden oluşan daha büyük bir $\widehat{\mathbb{Z}}$ grubudur ve sayılamaz bir kümedir. Elemanlarından biri her $j$ için $\mathbb{F}_{p^{2^j}}$ üzerinde birim dönüşümdür ve tek sayı olan her $m$ için $\mathbb{F}_{p^m}$ üzerinde Frobenius'tur.
 
 ::: figure fig:igal-opening {fig=a5-igal-opening width=0.95}
 $\overline{\mathbb{F}}_p$ cisminin 24'ün bölenleri olan $n$ için $\mathbb{F}_{p^n}$ alt cisimleri. Bir cisim sonrakinin içinde asal dereceyle yer aldığında birleştirilmiştir. Her cismin yüksekliği $n$ ile artar. Kısa noktalı çizgiler kafesten $\mathbb{F}_{p^9}$, $\mathbb{F}_{p^{16}}$, $\mathbb{F}_{p^{18}}$, $\mathbb{F}_{p^{36}}$, $\mathbb{F}_{p^{48}}$, $\mathbb{F}_{p^{72}}$ ve $\overline{\mathbb{F}}_p$'nin geri kalanına doğru çıkar. Ayrıtlardaki dereceler 2 ve 3'tür.
@@ -16,7 +16,7 @@ $\overline{\mathbb{F}}_p$ cisminin 24'ün bölenleri olan $n$ için $\mathbb{F}_
 
 Bölüm önce $\overline{\mathbb{F}}_p$ cismini kurar ve otomorfizmalarını bulur. Sonra ters limitleri ve profinit grupları tanımlar; $\widehat{\mathbb{Z}}$ ve $p$-adik tam sayılar $\mathbb{Z}_p$ bunların ilk örnekleridir. Sonlu olsun olmasın her Galois genişlemesinin bir profinit Galois grubu vardır. Bu grup üzerindeki Krull topolojisi, hangi alt grupların cisimlere karşılık geldiğini belirler. Krull'un temel teoremi kapalı alt grupları ara cisimlerle eşler.
 
-$\mathbb{Q}$ üzerinde iki aile teoremi iş başında gösterir. $p$ kuvveti mertebeli birim kökler $\mathbb{Z}_p^\times$ grubunu, bütün birim kökler ise $\widehat{\mathbb{Z}}^\times$ grubunu verir. Bütün asalların karekökleri, sayılabilir sonsuz çoklukta $\mathbb{Z}/2$ kopyasının çarpımını verir. Bu grubun indeksi 2 olan sayılamaz çoklukta alt grubu vardır, ama yalnızca sayılabilir çoklukta kuadratik cisim vardır. Son kısım, sayı teorisi kitaplarının incelediği mutlak Galois grubu $G_K$'yi adlandırır.
+$\mathbb{Q}$ üzerindeki iki aile, teoremi iş başında gösterir. $p$ kuvveti mertebeli birim kökler $\mathbb{Z}_p^\times$ grubunu, bütün birim kökler ise $\widehat{\mathbb{Z}}^\times$ grubunu verir. Bütün asalların karekökleri, sayılabilir sonsuz çoklukta $\mathbb{Z}/2$ kopyasının çarpımını verir. Bu grubun indeksi 2 olan sayılamaz çoklukta alt grubu vardır, ama yalnızca sayılabilir çoklukta kuadratik cisim vardır. Son kısım, sayı teorisi kitaplarının incelediği mutlak Galois grubu $G_K$'yi adlandırır.
 
 ## Hedefler
 

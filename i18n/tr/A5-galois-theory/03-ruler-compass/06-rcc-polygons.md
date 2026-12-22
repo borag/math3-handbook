@@ -78,22 +78,22 @@ olur. Burada $k \geq 0$ ve $p_1, \dots, p_r$ birbirinden farklı Fermat asallar�
 :::
 
 ::: proof
-$\zeta_n$ çizilebilir olsun ve $p^a$, $n$ sayısını bölen bir asal kuvvet olsun. O zaman $\zeta_n^{n/p^a} = e^{2\pi i/p^a}$ çizilebilirdir, dolayısıyla @lem:rcc-prime-power ve @thm:rcc-wantzel gereğince $p^{a-1}(p - 1)$ sayısı 2'nin bir kuvvetidir. Bir tek $p$ asalı için bu, $a = 1$ ve $p - 1 = 2^m$ olmasını gerektirir. Yani her tek asal $n$ sayısını en çok bir kez böler ve $2^m + 1$ biçimindedir.
+$\zeta_n$ çizilebilir olsun ve $p^a$, $n$ sayısını bölen bir asal kuvvet olsun. O zaman $\zeta_n^{n/p^a} = e^{2\pi i/p^a}$ çizilebilirdir, dolayısıyla @lem:rcc-prime-power ve @thm:rcc-wantzel gereğince $p^{a-1}(p - 1)$ sayısı 2'nin bir kuvvetidir. $p$ asalı tek sayı ise bu, $a = 1$ ve $p - 1 = 2^m$ olmasını gerektirir. Yani tek sayı olan her asal, $n$ sayısını en çok bir kez böler ve $2^m + 1$ biçimindedir.
 
-Geriye $m$ sayısının 2'nin bir kuvveti olduğunu göstermek kalıyor. $m = st$ olsun ve $t > 1$ tek olsun. Tek $t$ için $u + 1$ sayısı $u^t + 1$ sayısını böldüğünden $2^s + 1$ sayısı $2^{st} + 1$ sayısını böler ve $1 < 2^s + 1 < 2^m + 1$ olur. O zaman $2^m + 1$ asal değildir. Demek ki $m$ sayısının 1'den büyük ve tek sayı olan hiçbir $t$ çarpanı yoktur ve $m$, 2'nin bir kuvvetidir.
+Geriye $m$ sayısının 2'nin bir kuvveti olduğunu göstermek kalıyor. $m = st$ olsun ve $t > 1$ tek sayı olsun. $t$ tek sayı olduğunda $u + 1$ sayısı $u^t + 1$ sayısını böldüğünden $2^s + 1$ sayısı $2^{st} + 1$ sayısını böler ve $1 < 2^s + 1 < 2^m + 1$ olur. O zaman $2^m + 1$ asal değildir. Demek ki $m$ sayısının 1'den büyük ve tek sayı olan hiçbir $t$ çarpanı yoktur ve $m$, 2'nin bir kuvvetidir.
 :::
 
 Gauss bunun karşıtını 1801 tarihli Disquisitiones kitabında ispatladı [@gauss1801]: böyle her $n$ için $n$-gen çizilebilirdir. Beşgen $p = 5$ durumudur ve @ex:rcc-gauss-17, $p = 17$ durumudur. Bölüm 7 karşıtını $\mathbb{Q}(\zeta_n)$ cisminin Galois grubuyla ispatlar. @exr:rcc-phi-power-two alıştırması, $n$ üzerindeki koşulun $\varphi(n)$ sayısının 2'nin bir kuvveti olması anlamına geldiğini gösterir. Burada $\varphi$, Euler phi fonksiyonudur. @fig:rcc-polygons içindeki resim, koşulu sağlayan $n \leq 100$ sayılarını işaretler.
 
 ::: figure fig:rcc-polygons {fig=a5-rcc-polygons width=0.95}
-Düzgün $n$-genin çizilebilir olduğu, 3 ile 100 arasındaki $n$ sayıları; on satırlı ve on sütunlu bir ızgarada boyalı kareler olarak gösterilmiştir. Bunlardan 24 tane vardır: 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, 32, 34, 40, 48, 51, 60, 64, 68, 80, 85 ve 96.
+Düzgün $n$-genin çizilebilir olduğu, 3'ten 100'e kadar olan $n$ sayıları; on satırlı ve on sütunlu bir ızgarada boyalı kareler olarak gösterilmiştir. Bunlardan 24 tane vardır: 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, 32, 34, 40, 48, 51, 60, 64, 68, 80, 85 ve 96.
 :::
 
 Bu testi bir bilgisayarda çalıştırmak hızlıdır.
 
 ::: algorithm alg:rcc-polygon-test (Düzgün n-gen için Gauss testi)
 1. $n$ çift olduğu sürece $n$'yi 2'ye bölün
-2. geriye kalan sayıyı bölen her tek asal $p$ için:
+2. geriye kalan sayıyı bölen tek sayı olan her $p$ asalı için:
 3. | $p^2$ bu sayıyı bölüyorsa ya da $p - 1$ sayısı 2'nin bir kuvveti değilse “geçmez” döndürün
 4. “geçer” döndürün
 :::

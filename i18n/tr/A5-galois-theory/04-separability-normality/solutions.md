@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sepn-embeddings
-1. Dört gömme vardır; indirgenemez $x^4 - 2$ polinomunun her kökü, yani $\pm\sqrt[4]{2}$, $\pm i\sqrt[4]{2}$, için bir tane. Yalnızca gerçek kökler $\mathbb{Q}(\sqrt[4]{2})$ içinde olduğundan iki otomorfizma vardır: özdeşlik ve $\sqrt[4]{2} \mapsto -\sqrt[4]{2}$.
+1. Dört gömme vardır; indirgenemez $x^4 - 2$ polinomunun her kökü, yani $\pm\sqrt[4]{2}$, $\pm i\sqrt[4]{2}$, için bir tane. Yalnızca gerçek kökler $\mathbb{Q}(\sqrt[4]{2})$ içinde olduğundan iki otomorfizma vardır: birim dönüşüm ve $\sqrt[4]{2} \mapsto -\sqrt[4]{2}$.
 2. $L/\mathbb{Q}$ ayrılabilir olduğundan $[L : K]_s = 4 = [L : K]$. Dört gömme, $\sqrt 2$ ve $\sqrt 3$'ün işaretlerini değiştirir.
 3. Evet. Bir otomorfizma $\beta$'yı $x^p - t = (x - \beta)^p$ polinomunun bir köküne, yani $\beta$'ya gönderir.
 :::
@@ -79,7 +79,7 @@ Normallik, @ex:sepn-normal-examples örneğinin 4. maddesidir. Karakteristik 2'd
 :::
 
 ::: solution exr:sepn-normal-closure-fourth-root
-$\alpha = \sqrt[4]{2}$ olsun. Minimal polinom $x^4 - 2$'dir, bu yüzden @def:sepn-normal-closure sonrasındaki inşa $M = \mathbb{Q}(\alpha, i\alpha, -\alpha, -i\alpha) = \mathbb{Q}(\alpha, i)$ verir. @exr:sepn-primitive-i-fourth-root gereğince derecesi 8'dir. $\mathbb{Q}(\alpha)$ cisminin $M$ içine 4 tane K-gömmesi vardır; $x^4 - 2$ polinomunun her kökü için bir tane. $\mathbb{Q}(\alpha)$ cisminin 2 otomorfizması vardır; içinde yer alan $\pm\alpha$ kökleri için.
+$\alpha = \sqrt[4]{2}$ olsun. Minimal polinom $x^4 - 2$'dir, bu yüzden @def:sepn-normal-closure sonrasındaki kurulum $M = \mathbb{Q}(\alpha, i\alpha, -\alpha, -i\alpha) = \mathbb{Q}(\alpha, i)$ verir. @exr:sepn-primitive-i-fourth-root gereğince derecesi 8'dir. $\mathbb{Q}(\alpha)$ cisminin $M$ içine 4 tane K-gömmesi vardır; $x^4 - 2$ polinomunun her kökü için bir tane. $\mathbb{Q}(\alpha)$ cisminin 2 otomorfizması vardır; içinde yer alan $\pm\alpha$ kökleri için.
 :::
 
 ::: solution exr:sepn-squarefree-compute
@@ -138,5 +138,5 @@ $L/K$ genişlemesinin sonlu çoklukta ara cismi olsun. $K$ sonluysa $L$ de sonlu
 ::: solution exr:sepn-artin
 $g$'nin katsayıları $E$ içindedir, bu yüzden $E_0 \subseteq E$. $g$ polinomu $E_0[x]$ içindedir, $\gamma$ kökünü taşır ve $E$ üzerinde indirgenemezdir, bu yüzden daha küçük $E_0$ cismi üzerinde de indirgenemezdir. Yani $g = m_{\gamma, E_0}$. $L = E_0(\gamma) = E(\gamma)$ olduğundan @thm:fext-degree-minpoly gereğince $[L : E_0] = \deg g = [L : E]$. Kule yasasına göre $[E : E_0] = 1$ ve $E = E_0$.
 
-Böylece $E \mapsto m_{\gamma, E}$ dönüşümü ara cisimler üzerinde birebirdir, çünkü $E$ katsayılardan geri bulunur. Her $m_{\gamma, E}$, $E[x]$ içinde $m_{\gamma, K}$'yı böler, bu yüzden $m_{\gamma, K}$'nın $L[x]$ içindeki bir monik bölenidir. $m_{\gamma, K}$'nın bir parçalanma cismi üzerinde bunlar, doğrusal çarpanların bazılarının çarpımlarıdır ve sonlu çoklukta vardır. Artin [@artin1944], ilkel eleman teoremini ispatlamak için bu sayımı Steinitz'in ters yöndeki sonucuyla birlikte kullanır.
+Böylece $E \mapsto m_{\gamma, E}$ dönüşümü ara cisimler üzerinde birebirdir, çünkü $E$ katsayılardan geri bulunur. Her $m_{\gamma, E}$, $E[x]$ içinde $m_{\gamma, K}$'yi böler, bu yüzden $m_{\gamma, K}$'nin $L[x]$ içindeki bir monik bölenidir. $m_{\gamma, K}$'nin bir parçalanma cismi üzerinde bunlar, doğrusal çarpanların bazılarının çarpımlarıdır ve sonlu çoklukta vardır. Artin [@artin1944], ilkel eleman teoremini ispatlamak için bu sayımı Steinitz'in ters yöndeki sonucuyla birlikte kullanır.
 :::

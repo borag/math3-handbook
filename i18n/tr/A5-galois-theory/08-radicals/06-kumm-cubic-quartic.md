@@ -74,7 +74,7 @@ $$ \theta_1 - \theta_2 = -(x_1 - x_4)(x_2 - x_3) , $$
 ve diğer farklar da aynı biçimde kök farklarının çarpımlarıdır. Yani $\theta_i$'ler farklıdır ve monik $R$ kübiğinin üç köküdür.
 2. $x_2 + x_3 + x_4 = -x_1$ olduğundan açınca $s_1s_2s_3 = x_1(x_2x_3 + x_2x_4 + x_3x_4) + x_2x_3x_4 = e_3 = -q$ bulunur.
 3. Örneğin $s_1 - s_2 - s_3 = x_2 - x_1 - x_3 - x_4 = 2x_2$. Diğerleri de benzerdir.
-4. Her $\theta_i$ yalnızca $\{1, 2, 3, 4\}$ kümesinin iki ikiliye bölünüşüne bağlıdır ve böyle üç bölünüş vardır. Dört indisin bir permütasyonu üç bölünüşü permüte eder ve bu bir $S_4 \to S_3$ homomorfizması verir. $V_4$'ün her elemanı her bölünüşü kendisine gönderir. $(1\,2)$ transpozisyonu ikinci ve üçüncü bölünüşü, $(2\,3)$ ise birinci ve ikinci bölünüşü değiştirir. Yani görüntü $S_3$'ün tamamıdır ve çekirdeğin $24/6 = 4$ elemanı vardır, dolayısıyla çekirdek $V_4$'tür.
+4. Her $\theta_i$ yalnızca $\{1, 2, 3, 4\}$ kümesinin iki ikiliye bölünüşüne bağlıdır ve böyle üç bölünüş vardır. Dört indisin bir permütasyonu üç bölünüşü permüte eder ve bu bir $S_4 \to S_3$ homomorfizması verir. $V_4$'ün her elemanı her bölünüşü kendisine gönderir. $(1\,2)$ transpozisyonu ikinci ile üçüncü bölünüşün, $(2\,3)$ ise birinci ile ikinci bölünüşün yerini değiştirir. Yani görüntü $S_3$'ün tamamıdır ve çekirdeğin $24/6 = 4$ elemanı vardır, dolayısıyla çekirdek $V_4$'tür.
 :::
 
 $x_1x_2 + x_3x_4 = p - \theta_1$ sayısı ve ona benzeyen iki sayı, Bölüm 10'un kübik rezolvent dediği bir kübiğin köküdür. Bu kübik $R$'den $z \mapsto p - z$ kaymasıyla ayrılır ve @exr:kumm-lagrange-quartic onu bulur.
@@ -82,7 +82,7 @@ $x_1x_2 + x_3x_4 = p - \theta_1$ sayısı ve ona benzeyen iki sayı, Bölüm 10'
 Teorem, $S_4 \supset A_4 \supset V_4 \supset \mathbb{Z}/2 \supset 1$ zincirini izleyen bir kök kulesi verir (@fig:kumm-quartic). $f$'nin grubunun $S_4$ ve parçalanma cisminin $L$ olduğunu varsayın.
 
 - $R$ kübiğini @thm:kumm-cubic teoremiyle çözün. Karekök adımı, $\theta_i - \theta_j$ farklarının çarpımını ekler. Bu çarpım, madde 1'in ispatı gereğince altı $x_i - x_j$ farkının çarpımıdır ve $A_4$ tarafından sabit bırakılır. $\omega$ eklendikten sonra küpkök adımı, $K(\theta_1, \theta_2, \theta_3) = L^{V_4}$ cismini içeren bir cisme ulaşır.
-- $s_1 = \sqrt{-\theta_1}$ sayısını ekleyin. Bu sayı, $V_4$'ün $\mathbb{Z}/2$ alt grubunu üreten $(1\,2)(3\,4)$ tarafından sabit bırakılır.
+- $s_1 = \sqrt{-\theta_1}$ sayısını ekleyin. Bu sayı, $V_4$'ün bir $\mathbb{Z}/2$ alt grubunu üreten $(1\,2)(3\,4)$ tarafından sabit bırakılır.
 - $s_2 = \sqrt{-\theta_2}$ sayısını ekleyin. O zaman $q \neq 0$ iken $s_3 = -q/(s_1s_2)$ olur ve madde 3 kökleri verir.
 
 ::: figure fig:kumm-quartic {fig=a5-kumm-quartic width=0.95}

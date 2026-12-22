@@ -21,7 +21,7 @@ Bölümün ikinci yarısı bir genişlemenin cebirsellikten ne kadar uzak olduğ
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir cismin cebirsel kapalı olup olmadığına karar vermek ve $\overline{\mathbb{Q}}$ cisminin cebirsel kapalı olduğunu ispatlamak;
-- herhangi bir cismin cebirsel kapanışını Artin'in yapısıyla kurmak ve bir gömmeyi Zorn lemmasıyla ona genişletmek;
+- herhangi bir cismin cebirsel kapanışını Artin'in kurulumuyla kurmak ve bir gömmeyi Zorn lemmasıyla ona genişletmek;
 - $\mathbb{F}_p$ cisminin cebirsel kapanışını sonlu cisimlerin birleşimi olarak tanımlamak;
 - cebirsel sayıların sayılabilir olduğunu ispatlamak ve aşkın sayıların var olduğu sonucuna varmak;
 - Liouville teoremini ispatlamak ve $\sum_k 10^{-k!}$ sayısının aşkın olduğunu göstermek;

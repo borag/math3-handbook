@@ -20,7 +20,7 @@ Demek ki 6, 10 ya da 12 elemanlı bir cisim yoktur. Soru bunun karşıtıdır: h
 
 ## İndirgenemez bir polinomdan cisim kurmak
 
-$f \in \mathbb{F}_p[x]$, $n$ dereceli indirgenemez bir polinom olsun. Bölüm 1'e göre $\mathbb{F}_p[x]/(f)$ bölümü bir cisimdir ve elemanları, derecesi $n$'den küçük polinomların sınıflarıdır. Bunlardan $p^n$ tane vardır, her biri $n$ katsayının bir seçimine karşılık gelir. A4, her derecede indirgenemez polinomların var olduğunu ispatladı (@cor:irrt-exists). Bu yüzden her $p$ ve $n$ için $p^n$ elemanlı bir cisim vardır. @sec:ffld-exist, sayma gerektirmeyen ikinci bir ispat verir.
+$f \in \mathbb{F}_p[x]$, $n$ dereceli indirgenemez bir polinom olsun. Bölüm 1'e göre $\mathbb{F}_p[x]/(f)$ bölüm halkası bir cisimdir ve elemanları, derecesi $n$'den küçük polinomların sınıflarıdır. Bunlardan $p^n$ tane vardır, her biri $n$ katsayının bir seçimine karşılık gelir. A4, her derecede indirgenemez polinomların var olduğunu ispatladı (@cor:irrt-exists). Bu yüzden her $p$ ve $n$ için $p^n$ elemanlı bir cisim vardır. @sec:ffld-exist, sayma gerektirmeyen ikinci bir ispat verir.
 
 ::: example ex:ffld-f4 (Dört elemanlı cisim)
 $\mathbb{F}_2$ üzerinde indirgenemez tek ikinci dereceden polinom $x^2 + x + 1$'dir, çünkü $x^2$, $x^2 + 1 = (x + 1)^2$ ve $x^2 + x$ polinomlarının kökleri vardır. $\alpha$, $\mathbb{F}_4 = \mathbb{F}_2[x]/(x^2 + x + 1)$ içinde $x$'in sınıfı olsun. Elemanlar $0, 1, \alpha, \alpha + 1$'dir ve $\alpha^2 = \alpha + 1$. Böylece
@@ -45,7 +45,7 @@ $\mathbb{F}_3$ üzerinde kareler $0$ ve $1$'dir, bu yüzden $-1 = 2$ bir kare de
 ::: example ex:ffld-f9 (Dokuz elemanlı cisimde 1 + i'nin kuvvetleri)
 $\mathbb{F}_9 = \mathbb{F}_3[i]$ içinde $g = 1 + i$ olsun. O zaman $g^2 = 1 + 2i + i^2 = 2i$ ve $g^4 = (2i)^2 = 4i^2 = -4 = 2$. Böylece $g^8 = 4 = 1$ ve $g$'nin mertebesi 8'dir. Kuvvetleri
 $$ 1,\ 1 + i,\ 2i,\ 1 + 2i,\ 2,\ 2 + 2i,\ i,\ 2 + i , $$
-sıfırdan farklı sekiz elemanın hepsidir (@fig:ffld-f9). $i$ elemanının mertebesi 4'tür, bu yüzden sıfırdan farklı her elemanı vermez. $g$ üreteci, $x^2 + x + 2$ polinomunun bir köküdür, çünkü $g^2 + g + 2 = 2i + 1 + i + 2 = 0$. Demek ki $\mathbb{F}_3[x]/(x^2 + x + 2)$ aynı cisimdir, yalnızca koordinatlar farklıdır.
+sıfırdan farklı sekiz elemanın hepsidir (@fig:ffld-f9). $i$ elemanının mertebesi 4'tür, bu yüzden sıfırdan farklı elemanların hepsini vermez. $g$ üreteci, $x^2 + x + 2$ polinomunun bir köküdür, çünkü $g^2 + g + 2 = 2i + 1 + i + 2 = 0$. Demek ki $\mathbb{F}_3[x]/(x^2 + x + 2)$ aynı cisimdir, yalnızca koordinatlar farklıdır.
 :::
 
 ::: figure fig:ffld-f9 {fig=a5-ffld-f9 width=0.6}

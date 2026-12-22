@@ -24,20 +24,20 @@ $\sigma \in G$ alalım. O zaman $\sigma(\zeta)$, $\zeta$'nın minimal polinomu o
 Bu dönüşüm bir homomorfizmadır. $\sigma(\zeta) = \zeta^a$ ve $\tau(\zeta) = \zeta^b$ ise $\sigma\tau(\zeta) = \sigma(\zeta^b) = \sigma(\zeta)^b = \zeta^{ab}$ olur. Dönüşüm birebirdir, çünkü $\sigma$, $\sigma(\zeta)$ ile belirlenir. İki grubun da $\varphi(n)$ elemanı vardır, bu yüzden $\omega$ bir izomorfizmadır. Tersi $a$'yı $\sigma_a$'ya gönderir.
 :::
 
-$(\mathbb{Z}/n\mathbb{Z})^\times$ grubu, A3'teki $U(n)$ grubudur. Yapısı A3'ten bilinir (@prop:fab-units-structure, @cor:fab-units-cyclic). $n$ sayısı $1, 2, 4, p^k$ ya da tek bir $p$ asalı için $2p^k$ ise grup devirlidir. Diğer $n$ değerleri için grup, devirli grupların bir çarpımıdır. Karmaşık eşlenik alma, $\sigma_{-1}$ otomorfizmasıdır, çünkü $\bar\zeta = \zeta^{-1}$.
+$(\mathbb{Z}/n\mathbb{Z})^\times$ grubu, A3'teki $U(n)$ grubudur. Yapısı A3'ten bilinir (@prop:fab-units-structure, @cor:fab-units-cyclic). Tek sayı olan bir $p$ asalı için $n$ sayısı $1, 2, 4, p^k$ ya da $2p^k$ ise grup devirlidir. Diğer $n$ değerleri için grup, devirli grupların bir çarpımıdır. Karmaşık eşlenik alma, $\sigma_{-1}$ otomorfizmasıdır, çünkü $\bar\zeta = \zeta^{-1}$.
 
-Değişmeli bir grubun her alt grubu normaldir. Bu yüzden @thm:ftgt-fundamental gereğince, $\mathbb{Q}(\zeta_n)$'nin her alt cismi $\mathbb{Q}$ üzerinde Galois'dır ve grubu $(\mathbb{Z}/n\mathbb{Z})^\times$ grubunun bir bölümüdür.
+Değişmeli bir grubun her alt grubu normaldir. Bu yüzden @thm:ftgt-fundamental gereğince, $\mathbb{Q}(\zeta_n)$'nin her alt cismi $\mathbb{Q}$ üzerinde Galois'dır ve grubu $(\mathbb{Z}/n\mathbb{Z})^\times$ grubunun bir bölüm grubudur.
 
 ## Yedinci dereceden birim kökler
 
-$\zeta = \zeta_7$ olsun. $(\mathbb{Z}/7\mathbb{Z})^\times$ grubu, 3 tarafından üretilen, mertebesi 6 olan bir devirli gruptur. 6'nın her böleni için bir alt grubu vardır: aşikâr grup, mertebesi 2 olan $\{1, 6\}$, mertebesi 3 olan $\{1, 2, 4\}$ ve grubun tamamı.
+$\zeta = \zeta_7$ olsun. $(\mathbb{Z}/7\mathbb{Z})^\times$ grubu, 3 tarafından üretilen, mertebesi 6 olan bir devirli gruptur. 6'nın her böleni için tek bir alt grubu vardır: aşikâr grup, mertebesi 2 olan $\{1, 6\}$, mertebesi 3 olan $\{1, 2, 4\}$ ve grubun tamamı.
 
 $\{1, 6\}$ alt grubu, karmaşık eşlenik alma olan $\{1, \sigma_{-1}\}$ grubudur. Sabit cismi $\zeta + \zeta^{-1} = 2\cos(2\pi/7)$ sayısını içerir ve bu sayının derecesi @prop:rcc-heptagon gereğince 3'tür. $\{1, 6\}$ alt grubunun indeksi de 3'tür, bu yüzden sabit cisim $\mathbb{Q}(\cos(2\pi/7))$'dir.
 
 $\{1, 2, 4\}$ alt grubu $\eta = \zeta + \zeta^2 + \zeta^4$ sayısını sabit bırakır ve $\eta' = \zeta^3 + \zeta^5 + \zeta^6$ sayısını kendisine gönderir. @ex:ftgt-period örneğindeki gibi $\eta + \eta' = -1$ ve $\eta\eta' = 2$ olur. Böylece $\eta$, kökleri $(-1 \pm \sqrt{-7})/2$ olan $x^2 + x + 2$ polinomunun bir köküdür. Sabit cisim $\mathbb{Q}(\sqrt{-7})$'dir. @fig:cycl-zeta7-lattices içindeki resim her iki kafesi de gösterir.
 
 ::: figure fig:cycl-zeta7-lattices {fig=a5-cycl-zeta7-lattices width=0.95}
-$\mathbb{Q}(\zeta_7)$ için temel teorem. Solda: mertebesi 6 olan devirli grup $(\mathbb{Z}/7\mathbb{Z})^\times$'in alt grupları, kenarlarda indekslerle. Sağda: alt cisimler, kenarlarda derecelerle. Her alt grup, kendi sabit cisminin bulunduğu yerde durur ve sıralama ters çevrilmiştir.
+$\mathbb{Q}(\zeta_7)$ için temel teorem. Solda: mertebesi 6 olan devirli grup $(\mathbb{Z}/7\mathbb{Z})^\times$'in alt grupları, ayrıtlarda indekslerle. Sağda: alt cisimler, ayrıtlarda derecelerle. Her alt grup, kendi sabit cisminin bulunduğu yerde durur ve sıralama ters çevrilmiştir.
 :::
 
 ## Sekizinci dereceden birim kökler
@@ -48,10 +48,10 @@ $n = 8$ için $(\mathbb{Z}/8\mathbb{Z})^\times = \{1, 3, 5, 7\}$ grubu devirli d
 - $\sigma_5$, $\zeta^2 = i$ sayısını sabit bırakır, çünkü $\zeta^{10} = \zeta^2$;
 - $\sigma_3$, $\zeta + \zeta^3 = i\sqrt 2 = \sqrt{-2}$ sayısını sabit bırakır.
 
-Böylece $\mathbb{Q}(\zeta_8)$ cisminin $\mathbb{Q}(\sqrt 2)$, $\mathbb{Q}(i)$ ve $\mathbb{Q}(\sqrt{-2})$ olmak üzere üç ikinci dereceden alt cismi vardır (@fig:cycl-zeta8-lattices). Bu resim, @prop:ftgt-v4 önermesindeki $\mathbb{Q}(\sqrt 2, \sqrt 3)$ resmiyle aynıdır, yalnızca başka karekökler vardır.
+Böylece $\mathbb{Q}(\zeta_8)$ cisminin $\mathbb{Q}(\sqrt 2)$, $\mathbb{Q}(i)$ ve $\mathbb{Q}(\sqrt{-2})$ olmak üzere üç kuadratik alt cismi vardır (@fig:cycl-zeta8-lattices). Bu resim, @prop:ftgt-v4 önermesindeki $\mathbb{Q}(\sqrt 2, \sqrt 3)$ resmiyle aynıdır, yalnızca başka karekökler vardır.
 
 ::: figure fig:cycl-zeta8-lattices {fig=a5-cycl-zeta8-lattices width=0.95}
-$\mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt 2)$ için temel teorem. Solda: Klein dörtlü grubu olan $(\mathbb{Z}/8\mathbb{Z})^\times = \{1, 3, 5, 7\}$ grubunun alt grupları. Sağda: sabit cisimler. Her kenarın indeksi solda 2, derecesi sağda 2'dir.
+$\mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt 2)$ için temel teorem. Solda: Klein dörtlü grubu olan $(\mathbb{Z}/8\mathbb{Z})^\times = \{1, 3, 5, 7\}$ grubunun alt grupları. Sağda: sabit cisimler. Her ayrıtın indeksi solda 2, derecesi sağda 2'dir.
 :::
 
 ## Bileşik cisimler ve kesişimler

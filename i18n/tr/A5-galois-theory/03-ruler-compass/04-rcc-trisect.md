@@ -29,7 +29,7 @@ Solda: 0 noktasında $60^\circ$'lik açı ve birim çember üzerindeki $e^{i\pi/
 :::
 
 ::: theorem thm:rcc-trisection (60 derecelik açı üçe bölünemez)
-$60^\circ$'lik açı çizilebilirdir ama $20^\circ$'lik açı çizilebilir değildir. Bu yüzden cetvel ve pergelle yapılan hiçbir çizim her açıyı üçe bölmez.
+$60^\circ$'lik açı çizilebilirdir ama $20^\circ$'lik açı çizilebilir değildir. Bu yüzden cetvel ve pergelle yapılan ve her açıyı üçe bölen bir çizim yoktur.
 :::
 
 ::: proof

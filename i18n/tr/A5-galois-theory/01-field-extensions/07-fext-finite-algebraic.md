@@ -15,7 +15,7 @@ $L/K$, derecesi $n$ olan sonlu bir genişleme olsun. O zaman her $\alpha \in L$ 
 :::
 
 ::: proof
-Boyutu $n$ olan $L$ uzayında $1, \alpha, \dots, \alpha^n$ biçimindeki $n + 1$ eleman $K$ üzerinde doğrusal bağımlıdır. Bazı $c_i \neq 0$ olmak üzere $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ bağımlılığı, kökü $\alpha$ olan sıfırdan farklı bir polinom verir. Derece, @cor:fext-degree-divides gereğince $n$'yi böler.
+Boyutu $n$ olan $L$ uzayında $1, \alpha, \dots, \alpha^n$ biçimindeki $n + 1$ eleman $K$ üzerinde doğrusal bağımlıdır. En az bir $c_i \neq 0$ olmak üzere $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ bağımlılığı, kökü $\alpha$ olan sıfırdan farklı bir polinom verir. Derece, @cor:fext-degree-divides gereğince $n$'yi böler.
 :::
 
 İspat aynı zamanda bir yöntemdir. $\alpha$'nın kuvvetlerini $L$'nin bir tabanında yazın ve kendinden öncekilere bağımlı olan ilk kuvvette durun. Bu bağımlılığın katsayıları minimal polinomdur, çünkü daha küçük dereceli hiçbir polinomun kökü $\alpha$ değildir.
@@ -73,7 +73,7 @@ $$ [L : K] \le \prod_{i=1}^r \deg m_{\alpha_i, K} . $$
 :::
 
 ::: proof
-$L/K$ sonluysa bir $\alpha_1, \dots, \alpha_r$ tabanı $L$'yi üretir ve bu elemanlar @thm:fext-finite-algebraic gereğince cebirseldir. Tersine, $K_0 = K$ ve $K_i = K_{i-1}(\alpha_i)$ olsun. O zaman @prop:fext-adjoin-quotients gereğince $K_r = L$ olur. $\alpha_i$ elemanı, katsayıları $K \subseteq K_{i-1}$ içinde olan $m_{\alpha_i, K}$ polinomunun bir köküdür. Bu yüzden $K_{i-1}$ üzerindeki minimal polinomu $m_{\alpha_i, K}$'yı böler ve @thm:fext-degree-minpoly gereğince $[K_i : K_{i-1}] \le \deg m_{\alpha_i, K}$ olur. Kule yasası bu sınırları çarpar.
+$L/K$ sonluysa bir $\alpha_1, \dots, \alpha_r$ tabanı $L$'yi üretir ve bu elemanlar @thm:fext-finite-algebraic gereğince cebirseldir. Tersine, $K_0 = K$ ve $K_i = K_{i-1}(\alpha_i)$ olsun. O zaman @prop:fext-adjoin-quotients gereğince $K_r = L$ olur. $\alpha_i$ elemanı, katsayıları $K \subseteq K_{i-1}$ içinde olan $m_{\alpha_i, K}$ polinomunun bir köküdür. Bu yüzden $K_{i-1}$ üzerindeki minimal polinomu $m_{\alpha_i, K}$'yi böler ve @thm:fext-degree-minpoly gereğince $[K_i : K_{i-1}] \le \deg m_{\alpha_i, K}$ olur. Kule yasası bu sınırları çarpar.
 :::
 
 ## Cebirsel elemanlar bir cisim oluşturur

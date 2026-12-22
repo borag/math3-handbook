@@ -21,7 +21,7 @@ $L/K$ Galois olsun ve $\mathcal{E}$, $E/K$ sonlu Galois olan ara cisimler $E$'ni
 :::
 
 ::: proof
-1. $L/K$ ayrılabilir ve normal olduğundan $m_\alpha$ minimal polinomu ayrılabilirdir ve $L$ üzerinde parçalanır. $E$, $K$ üzerinde köklerinin ürettiği cisim olsun. Bu cisim ayrılabilir bir polinomun parçalanma cismidir, dolayısıyla @thm:ftgt-galois-equiv gereğince $E \in \mathcal{E}$.
+1. $L/K$ ayrılabilir ve normal olduğundan $m_\alpha$ minimal polinomu ayrılabilirdir ve $L$ üzerinde parçalanır. $E$, bu polinomun köklerinin $K$ üzerinde ürettiği cisim olsun. Bu cisim ayrılabilir bir polinomun parçalanma cismidir, dolayısıyla @thm:ftgt-galois-equiv gereğince $E \in \mathcal{E}$.
 
 2. Bu, @prop:ftgt-compositum önermesinin 2. maddesidir.
 
@@ -53,7 +53,7 @@ $L/K$ Galois olsun, $L$ sayılabilir olsun ve $F$ bir ara cisim olsun. $K$'yi sa
 :::
 
 ::: proof
-$L$'nin elemanlarını $\alpha_1, \alpha_2, \dots$ olarak sıralayın. $M_n$, $K$ üzerinde $m_{\alpha_1}\cdots m_{\alpha_n}$ polinomunun köklerinin ürettiği cisim olsun. O zaman $M_1 \subseteq M_2 \subseteq \cdots$ cisimleri $K$ üzerinde sonlu Galois'dır ve birleşimleri $L$'dir.
+$L$'nin elemanlarını $\alpha_1, \alpha_2, \dots$ olarak listeleyin. $M_n$, $K$ üzerinde $m_{\alpha_1}\cdots m_{\alpha_n}$ polinomunun köklerinin ürettiği cisim olsun. O zaman $M_1 \subseteq M_2 \subseteq \cdots$ cisimleri $K$ üzerinde sonlu Galois'dır ve birleşimleri $L$'dir.
 
 $\rho$'yu önce $FM_1$'e, sonra $FM_2$'ye ve böyle devam ederek genişletiriz; her adım bir öncekini genişletir. $\tau$, $F \subseteq A$ olan bir $A$ cisminde tanımlı olsun ve $\beta \in L$ olsun. $\beta$'nın $A$ üzerindeki minimal polinomu $g$, $m_\beta$'yı böler. Dolayısıyla $g^\tau$, $m_\beta^\tau = m_\beta$'yı böler ve bunun kökleri $L$ içindedir. $g^\tau$'nun $L$ içinde bir $\beta'$ kökünü seçin. @thm:splf-extension gereğince $\tau$, $\beta \mapsto \beta'$ olacak biçimde $A(\beta)$'ya genişler. $M_n$'nin sonlu sayıdaki üreteçlerini sırayla eklemek, $\tau$'yu $FM_{n-1}$'den $FM_n$'ye taşır.
 
@@ -90,7 +90,7 @@ $L/K$, grubu $G$ olan bir Galois genişlemesi olsun ve $H$ bir alt grup olsun.
 
 3. Açık bir $H$, $1$'i içerir, dolayısıyla bir $N_E$'yi içerir. Tersine, $N_E \subseteq H$ ise her $\sigma \in H$ için $\sigma N_E \subseteq H$. $H$'nin indeksi en çok $N_E$'nin indeksi kadardır ve bu da en çok $\lvert\operatorname{Gal}(E/K)\rvert$'dir. $\sigma \in \overline{H}$ ise $E$ üzerinde $\sigma$ ile örtüşen bir $h \in H$ vardır, dolayısıyla $\sigma \in hN_E \subseteq H$.
 
-4. $\sigma_1 H, \dots, \sigma_r H$, $H$ dışındaki yan kümeler olsun ve $\tau \in H$ olsun. O zaman $\sigma_i^{-1}\tau \notin H = \overline{H}$. Dolayısıyla her $i$ için $\sigma_i^{-1}\tau N_{E_i}$ kümesi $H$ ile kesişmeyecek biçimde bir $E_i$ vardır, yani $\tau N_{E_i}$ kümesi $\sigma_i H$ ile kesişmez. $E = E_1\cdots E_r$ ile $\tau N_E$ kümesi her $\sigma_i H$ ile kesişmez, dolayısıyla $\tau N_E \subseteq H$.
+4. $\sigma_1 H, \dots, \sigma_r H$, $H$ dışındaki yan kümeler olsun ve $\tau \in H$ olsun. O zaman $\sigma_i^{-1}\tau \notin H = \overline{H}$. Dolayısıyla her $i$ için $\sigma_i^{-1}\tau N_{E_i}$ kümesi $H$ ile kesişmeyecek biçimde bir $E_i$ vardır, yani $\tau N_{E_i}$ kümesi $\sigma_i H$ ile kesişmez. $E = E_1\cdots E_r$ ile $\tau N_E$ kümesi hiçbir $\sigma_i H$ ile kesişmez, dolayısıyla $\tau N_E \subseteq H$.
 :::
 
 ## Profinit tam sayıların açık alt grupları

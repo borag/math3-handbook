@@ -14,7 +14,7 @@ Gauss'un indirgenemezlik ispatı asallar için işler. Kronecker 1854'te $\Phi_n
 
 Kummer [@kummer1847], $x^p + y^p$ ifadesini doğrusal çarpanlara ayırmayı ve böylece Fermat'nın son teoremini ispatlamayı umarak $\mathbb{Z}[\zeta_p]$ halkasını inceledi. Bu halkada $p = 23$ için elemanlara çarpanlara ayırma tek türlü değildir. Kummer bunu ideal asal çarpanlarla yeniden sağladı (@exr:cycl-kummer). Dedekind bu çarpanları A4'teki ideallere dönüştürdü.
 
-Kronecker [@kronecker1853] 1853'te, $\mathbb{Q}$ üzerindeki her Abel genişlemesinin bir siklotomik cisim içinde yer aldığını belirtti. Weber [@weber1886] 1886'da bir ispat yayımladı, Hilbert ise 1896'da eksiksiz bir ispat verdi. Kronecker'in gençlik hayali, diğer cisimlerin Abel genişlemelerini de aynı biçimde, analitik fonksiyonların özel değerleriyle tanımlamaktı. Sanal kuadratik cisimler için bu, eliptik fonksiyonlarla işler ve sınıf cismi teorisine yol açmıştır.
+Kronecker [@kronecker1853] 1853'te, $\mathbb{Q}$ üzerindeki her Abel genişlemesinin bir siklotomik cisim içinde yer aldığını belirtti. Weber [@weber1886] 1886'da bir ispat yayımladı, Hilbert ise 1896'da eksiksiz bir ispat verdi. Kronecker'in gençlik hayali, diğer cisimlerin Abel genişlemelerini de aynı biçimde, analitik fonksiyonların özel değerleriyle betimlemekti. Sanal kuadratik cisimler için bu, eliptik fonksiyonlarla işler ve sınıf cismi teorisine yol açmıştır.
 
 ## Buradan nereye
 

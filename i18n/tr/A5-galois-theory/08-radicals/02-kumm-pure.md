@@ -45,7 +45,7 @@ $K$, ilkel bir $n$. dereceden birim kök içeren, karakteristiği 0 olan bir cis
 $\mathbb{Q}$ üzerinde birim kökler eksiktir ve grup büyür. $\alpha = \sqrt[5]{2}$ gerçek beşinci kök, $\zeta = \zeta_5$ olsun. $x^5 - 2$ polinomunun beş kökü, $k \in \mathbb{Z}/5$ için $\alpha_k = \zeta^k\alpha$ olup düzgün bir beşgenin köşeleridir (@fig:kumm-x5-minus-2-roots).
 
 ::: figure fig:kumm-x5-minus-2-roots {fig=a5-kumm-x5-minus-2-roots width=0.7}
-$x^5 - 2$ polinomunun beş kökü $\alpha_k = \zeta^k\alpha$, yarıçapı $\alpha = \sqrt[5]{2} \approx 1.1487$ olan çember üzerinde düzgün bir beşgen oluşturur. Gerçek kök $\alpha_0$ pozitif eksen üzerindedir. Karmaşık eşlenik alma, $\alpha_1$ ile $\alpha_4$'ü ve $\alpha_2$ ile $\alpha_3$'ü yer değiştirir.
+$x^5 - 2$ polinomunun beş kökü $\alpha_k = \zeta^k\alpha$, yarıçapı $\alpha = \sqrt[5]{2} \approx 1.1487$ olan çember üzerinde düzgün bir beşgen oluşturur. Gerçek kök $\alpha_0$ pozitif eksen üzerindedir. Karmaşık eşlenik alma, $\alpha_1$ ile $\alpha_4$'ün ve $\alpha_2$ ile $\alpha_3$'ün yerini değiştirir.
 :::
 
 ::: proposition prop:kumm-x5-minus-2 (x⁵ − 2 polinomunun Galois grubu)
@@ -60,7 +60,7 @@ Her $\sigma \in G$, $\zeta$'yı ilkel bir beşinci birim köke, yani $a \neq 0$ 
 
 $F_{20}$ grubunun, $T = \{k \mapsto k + b\}$ ötelemelerinden oluşan, mertebesi 5 olan devirli bir normal alt grubu vardır ve $F_{20}/T \cong (\mathbb{Z}/5)^\times$ mertebesi 4 olan devirli bir gruptur. Dolayısıyla $F_{20}$ çözülebilirdir ve türetilmiş serisi $F_{20} \supset T \supset 1$ olur. Eşleniklik farkıyla alt grupları şunlardır: aşikâr grup, mertebesi 2 olan $\{k \mapsto \pm k\}$, mertebesi 4 olan $\{k \mapsto ak\}$, mertebesi 5 olan $T$, mertebesi 10 olan $D_5 = \{k \mapsto \pm k + b\}$ ve $F_{20}$'nin kendisi. Temel teoreme göre her birinin bir sabit cismi vardır:
 
-- $k \mapsto ak$ dönüşümleri $\alpha_0 = \alpha$'yı sabit bırakır ve mertebeleri 4 $= [L : \mathbb{Q}(\alpha)]$ olduğundan sabit cisimleri tam olarak $\mathbb{Q}(\alpha)$'dır;
+- $k \mapsto ak$ dönüşümleri $\alpha_0 = \alpha$'yı sabit bırakır ve oluşturdukları grubun mertebesi 4 $= [L : \mathbb{Q}(\alpha)]$ olduğundan sabit cisimleri tam olarak $\mathbb{Q}(\alpha)$'dır;
 - ötelemeler $\zeta$'yı sabit bırakır, dolayısıyla derecesi 4 $= 20/5$ olan $\mathbb{Q}(\zeta)$'yı sabit bırakır;
 - $D_5$, $\sqrt 5 = \zeta - \zeta^2 - \zeta^3 + \zeta^4$ elemanını sabit bırakır, çünkü $a = \pm 1$ iken $\{\zeta, \zeta^4\}$ ve $\{\zeta^2, \zeta^3\}$ kümeleri kendilerine gider, dolayısıyla $D_5$, $\mathbb{Q}(\sqrt 5)$'i sabit bırakır;
 - $k \mapsto \pm k$ dönüşümleri $\alpha$'yı ve $\sqrt 5$'i sabit bırakır, dolayısıyla derecesi $10$ olan $\mathbb{Q}(\alpha, \sqrt 5)$'i sabit bırakır.
@@ -68,10 +68,10 @@ $F_{20}$ grubunun, $T = \{k \mapsto k + b\}$ ötelemelerinden oluşan, mertebesi
 $k \mapsto -k$ dönüşümü karmaşık eşlenik almadır. @fig:kumm-f20-lattices içindeki resim iki kafesi gösterir.
 
 ::: figure fig:kumm-f20-lattices {fig=a5-kumm-f20-lattices width=0.95}
-Solda: $F_{20}$ grubunun eşleniklik farkıyla alt grupları ve mertebeleri; normal olanlar $1$, $T$, $D_5$ ve $F_{20}$ işaretlidir. Sağda: $\mathbb{Q}$ ile $L = \mathbb{Q}(\sqrt[5]{2}, \zeta_5)$ arasındaki karşılık gelen cisimler ve onların $\mathbb{Q}$ üzerindeki dereceleri. Mertebesi 4 olan alt grup $\mathbb{Q}(\sqrt[5]{2})$'ye karşılık gelir ve beş eşleniği $\mathbb{Q}(\alpha_k)$ cisimlerine karşılık gelir.
+Solda: $F_{20}$ grubunun eşleniklik farkıyla alt grupları ve mertebeleri; normal olanlar $1$, $T$, $D_5$ ve $F_{20}$ işaretlidir. Sağda: $\mathbb{Q}$ ile $L = \mathbb{Q}(\sqrt[5]{2}, \zeta_5)$ arasındaki karşılık gelen cisimler ve onların $\mathbb{Q}$ üzerindeki dereceleri. Mertebesi 4 olan alt grup $\mathbb{Q}(\sqrt[5]{2})$'ye karşılık gelir ve beş eşleniği beş $\mathbb{Q}(\alpha_k)$ cismine karşılık gelir.
 :::
 
-Aynı argüman, karakteristiği 0 olan bir $K$ cisminde her $n$ ve her $a \neq 0$ için işler. $\alpha$, $x^n - a$ polinomunun bir kökü, $\zeta$ ilkel bir $n$. dereceden birim kök ve $\alpha_k = \zeta^k\alpha$ olsun. O zaman $K(\alpha, \zeta)$ cisminin $K$ üzerindeki her otomorfizması, indisler üzerinde $c \in (\mathbb{Z}/n)^\times$ ve $b \in \mathbb{Z}/n$ ile $k \mapsto ck + b$ biçiminde etki eder. Yani $x^n - a$ polinomunun Galois grubu, bu dönüşümlerin grubunun, yani A3'teki $\mathbb{Z}/n \rtimes (\mathbb{Z}/n)^\times$ [[semidirect-product|yarı direkt çarpım]] grubunun bir alt grubudur. Bu grup çözülebilirdir: ötelemeler değişmeli bir normal alt grup, bölüm ise değişmeli bir gruptur. Dolayısıyla her saf denklemin Galois grubu çözülebilirdir (@thm:solv-closure).
+Aynı argüman, karakteristiği 0 olan bir $K$ cisminde her $n$ ve her $a \neq 0$ için işler. $\alpha$, $x^n - a$ polinomunun bir kökü, $\zeta$ ilkel bir $n$. dereceden birim kök ve $\alpha_k = \zeta^k\alpha$ olsun. O zaman $K(\alpha, \zeta)$ cisminin $K$ üzerindeki her otomorfizması, indisler üzerinde $c \in (\mathbb{Z}/n)^\times$ ve $b \in \mathbb{Z}/n$ ile $k \mapsto ck + b$ biçiminde etki eder. Yani $x^n - a$ polinomunun Galois grubu, bu dönüşümlerin grubunun, yani A3'teki $\mathbb{Z}/n \rtimes (\mathbb{Z}/n)^\times$ [[semidirect-product|yarı direkt çarpım]] grubunun bir alt grubudur. Bu grup çözülebilirdir: ötelemeler değişmeli bir normal alt grup, bölüm grubu ise değişmelidir. Dolayısıyla her saf denklemin Galois grubu çözülebilirdir (@thm:solv-closure).
 
 ::: check chk:kumm-pure
 1. $\mathbb{Q}(\omega)$ üzerinde $x^3 - 5$ polinomunun Galois grubu nedir? $x^3 - 8$ polinomununki nedir?
