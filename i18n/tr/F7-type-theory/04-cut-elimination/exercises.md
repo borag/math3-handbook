@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/04-cut-elimination/exercises.md
-source_hash: "43c29305"
+source_hash: "eff46002"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Lean ve Mathlib içinde $\neg\neg(\neg\neg A \to A)$ önermesini (yirmi formül�
 :::
 
 ::: exercise exr:cutel-gentzen1935 {level=4 source=gentzen1935}
-Gentzen'in LJ'sinde daraltma bir kuraldır. Kesmenin kabul edilebilirliğini doğrudan değil, *mix* adını verdiği bir kuralla ispatladı: $D$, $\Delta$ içinde bulunuyorsa, $\Gamma \Rightarrow D$ ve $\Delta \Rightarrow C$ sekuentlerinden mix, $\Gamma, \Delta^* \Rightarrow C$ sonucunu verir. Burada $\Delta^*$, $\Delta$'dan $D$'nin her kopyası çıkarılarak elde edilir.
+Gentzen'in LJ'sinde daraltma bir kuraldır. Kesmenin kabul edilebilirliğini doğrudan ispatlamadı, *mix* adını verdiği bir kuralınkini ispatladı. $D$, $\Delta$ içinde bulunuyorsa, $\Gamma \Rightarrow D$ ve $\Delta \Rightarrow C$ sekuentlerinden mix, $\Gamma, \Delta^* \Rightarrow C$ sonucunu verir. Burada $\Delta^*$, $\Delta$'dan $D$'nin her kopyası çıkarılarak elde edilir.
 
 1. Daraltmanın bir kural olduğu bir hesapta, bir kesmenin sağ öncülü $D$'nin iki kopyasının daraltılmasıyla bitsin. Kesmeyi daraltmanın üstüne taşıyın ve @lem:cutel-cut içindeki ölçünün azalmadığını gösterin.
 2. Mix'in böyle bir sorunu olmadığını gösterin: sağ öncülü $D$'nin daraltılmasıyla biten bir mix, sağ öncülü daha alçak olan bir mix'e dönüşür.

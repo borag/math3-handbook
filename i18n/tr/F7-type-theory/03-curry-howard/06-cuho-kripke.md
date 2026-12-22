@@ -1,12 +1,12 @@
 ---
 title: Kripke modelleri
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "833598ac"
+source_hash: "9c9941ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Terim araması, $\vee$ içermeyen bir formülün ispatı olmadığını gösterir. Bütün formüller için ikinci bir yöntem vardır. Bu yöntem, sezgici mantıkta klasik mantıktaki doğruluk tablolarının oynadığı rolü oynar: sezgici ispatı olmayan bir formül, yeni türden sonlu bir modelle çürütülür. Kripke bu modelleri 1965'te ortaya koydu [@kripke1965]. Bu kısımda modelleri tanımlıyoruz, sezgici önerme mantığı için sağlam ve tam olduklarını ispatlıyoruz ve bir karşı model bulan bir program veriyoruz.
+Terim araması, $\vee$ içermeyen bir formülün ispatı olmadığını gösterir. Bütün formüller için işe yarayan ikinci bir yöntem vardır. Bu yöntem, sezgici mantıkta doğruluk tablolarının rolünü oynar: sezgici ispatı olmayan bir formül, yeni türden sonlu bir modelle çürütülür. Bu kısımda modelleri tanımlıyoruz, sezgici önerme mantığı için sağlam ve tam olduklarını ispatlıyoruz ve bir karşı model bulan bir program veriyoruz.
 
 ## Dünyalar ve zorlama
 
@@ -42,7 +42,7 @@ $A$ üzerinde tümevarımla. Bir değişken için bu, $V$ üzerindeki koşuldur 
 $w_0 \leq w_1$ olan iki dünya alın; $V(w_0) = \emptyset$ ve $V(w_1) = \{p\}$ olsun. $w_0$'da $p$ olgusu henüz kesinleşmemiştir ama kesinleşecektir. O hâlde $w_0 \nVdash p$ olur. $w_1 \Vdash p$ olduğundan $w_0 \nVdash \neg p$ olur. Dolayısıyla $w_0 \nVdash p \vee \neg p$. Aynı modelde hiçbir dünya $\neg p$'yi zorlamaz, yani $w_0 \Vdash \neg\neg p$ olur. $w_0 \nVdash p$ olduğundan $w_0 \nVdash \neg\neg p \to p$ olur. Peirce yasası için: $w_1 \Vdash p$ ve $w_1 \nVdash q$ olduğundan $w_0 \nVdash p \to q$ olur ve $w_1 \Vdash p$ olduğundan iki dünya da $(p \to q) \to p$'yi zorlar. Ama $w_0$, $p$'yi zorlamaz. @fig:cuho-kripke bu modeli iki başka modelle birlikte çiziyor.
 
 ::: figure fig:cuho-kripke {fig=f7-cuho-kripke width=1.0}
-Sıralamanın yukarı doğru çizildiği üç Kripke modeli. Her dünya kendi değişkenlerini gösterir ve her modelin altındaki formüller kökte zorlanmaz. Solda: $p$'nin $w_1$'de olduğu $w_0 \leq w_1$ modeli; $p \vee \neg p$, $\neg\neg p \to p$ ve Peirce yasasını çürütür. Ortada: üstünde iki dünya olan bir $w_0$ kökü; $p$ dünyalardan birinde, öbüründe hiçbir şey yoktur. Bu model $\neg p \vee \neg\neg p$'yi çürütür: kök, sol dünya yüzünden $\neg p$'yi, sağ dünya yüzünden $\neg\neg p$'yi zorlamaz. Sağda: üstünde bir dünyada $p$ ve $q$, öbüründe $p$ ve $r$ bulunan bir kök; $(p \to q \vee r) \to (p \to q) \vee (p \to r)$'yi çürütür.
+Sıralamanın yukarı doğru çizildiği üç Kripke modeli. Her dünya kendi değişkenlerini gösterir ve her modelin altındaki formüller kökte zorlanmaz. Solda: $p$'nin $w_1$'de olduğu $w_0 \leq w_1$ modeli; $p \vee \neg p$, $\neg\neg p \to p$ ve Peirce yasasını çürütür. Ortada: üstünde iki dünya olan bir $w_0$ kökü; $p$ dünyalardan birinde, öbüründe hiçbir şey yoktur. Bu model $\neg p \vee \neg\neg p$'yi çürütür. Kök, sol dünya yüzünden $\neg p$'yi, sağ dünya yüzünden $\neg\neg p$'yi zorlamaz. Sağda: üstünde bir dünyada $p$ ve $q$, öbüründe $p$ ve $r$ bulunan bir kök; $(p \to q \vee r) \to (p \to q) \vee (p \to r)$'yi çürütür.
 :::
 
 ## Sağlamlık
@@ -62,7 +62,7 @@ RAA kuralı Kripke modelleri için sağlam değildir: yukarıdaki model $w_0$'da
 Program bütün küçük modelleri dener. Sıralamaları kökü $w_0$ olan ağaçlar olarak alır. @exr:cuho-unravel gereğince bu yeterlidir. $V$'yi, her değişken için yukarı doğru kapalı bir dünyalar kümesiyle verilmiş olarak alır.
 
 ::: algorithm alg:cuho-kripke (Karşı model araması)
-Girdi: bir $A$ formülü ve bir $m$ sayısı. Çıktı: sıralaması en çok $m$ dünyalı bir ağaç olan ve kökü $A$'yı zorlamayan, mümkün olan en az dünyalı bir Kripke modeli ya da bu büyüklükte böyle bir model olmadığı yanıtı.
+Girdi: bir $A$ formülü ve bir $m$ sayısı. Çıktı: sıralaması en çok $m$ dünyalı bir ağaç olan ve kökü $A$'yı zorlamayan, mümkün olan en az dünyalı bir Kripke modeli ya da böyle bir model olmadığı yanıtı.
 
 1. $n = 1, 2, \dots, m$ için:
 2. $w_0, \dots, w_{n-1}$ dünyaları üzerindeki her ağaç için; ağaç, $i \geq 1$ olan her $w_i$ için $j < i$ olan bir $w_j$ ebeveyniyle verilir:
@@ -169,15 +169,13 @@ func valuations(k *Model, atoms []string, a *Prop) *Model {
 }
 ```
 
-Dünyalar, bir dünya altındaki dünyalardan sonra gelecek biçimde numaralanır. Bu yüzden `Forces` yalnızca daha büyük numaralı dünyalara bakar. Model her dünyayı, hemen altındaki dünyalarla ve değişkenleriyle birlikte yazdırır. `ExampleCountermodel`, Peirce yasası, $\neg p \vee \neg\neg p$ ve $(p \to q \vee r) \to (p \to q) \vee (p \to r)$ için @fig:cuho-kripke içindeki üç modeli verir:
+Model her dünyayı, hemen altındaki dünyalarla ve değişkenleriyle birlikte yazdırır. `ExampleCountermodel`, Peirce yasası, $\neg p \vee \neg\neg p$ ve $(p \to q \vee r) \to (p \to q) \vee (p \to r)$ için @fig:cuho-kripke içindeki üç modeli verir:
 
 ```text
 w0 {}; w1 > w0 {p}
 w0 {}; w1 > w0 {p}; w2 > w0 {}
 w0 {}; w1 > w0 {p q}; w2 > w0 {p r}
 ```
-
-Tek dünyalı modeller değerlemelerdir. Bu yüzden programın tek dünyayla çürüttüğü bir formül klasik bir totoloji değildir. `TestInhabitOrCountermodel` testi, @sec:cuho-inhabitation içindeki aramayı ve bu programı, $p$ ve $q$ değişkenleri üzerinde $\vee$ içermeyen 3000 rastgele formül üzerinde çalıştırır. Her formülün, bir terim ile en çok dört dünyalı bir karşı modelden tek birine sahip olduğunu kontrol eder: 715 formülün terimi, 2285 formülün karşı modeli vardır. Test, başka formüller hakkında hiçbir şey ispatlamaz. Bir sonraki teorem ispatlar.
 
 ## Tamlık
 
@@ -211,7 +209,7 @@ $B \to C$ için, önce $B \to C \in w$ olsun ve $v \supseteq w$ asal teorisi $B$
 @thm:cuho-kripke-complete teoreminin ispatı. Kanonik model bir Kripke modelidir: kapsama bir kısmi sıralamadır ve $w \subseteq v$ iken $V(w) \subseteq V(v)$ olur. Modelin en çok $2^{s}$ dünyası vardır. $\nvdash_{\mathrm{i}} A$ ise $\Delta = \emptyset$ ve $C = A$ ile @lem:cuho-prime, $A \notin w$ olan bir $w$ asal teorisi verir. @lem:cuho-truth gereğince $w \nVdash A$ olur.
 :::
 
-`Canonical` fonksiyonu, $\vee$ içermeyen bir formülün kanonik modelini kurar. Bu durumda kapalı ve tutarlı her küme asaldır. Fonksiyon $w \vdash_{\mathrm{i}} B$ sorusuna, @sec:cuho-inhabitation içindeki aramayı $w_1 \to \cdots \to w_k \to B$ formülü üzerinde uygulayarak karar verir; burada $w_1, \dots, w_k$, $w$'nin formülleridir. `ExampleCanonical`, alt formülleri $\neg\neg p \to p$, $\neg\neg p$, $\neg p$, $p$ ve $\bot$ olan $\neg\neg p \to p$ için modeli kurar. Her dünyayı, o dünyanın $\neg\neg p \to p$'yi zorlayıp zorlamadığı sorusunun yanıtıyla birlikte yazdırır:
+`Canonical` fonksiyonu, $\vee$ içermeyen bir formülün kanonik modelini kurar. Bu durumda kapalı ve tutarlı her küme asaldır. Fonksiyon $w \vdash_{\mathrm{i}} B$ sorusuna, @sec:cuho-inhabitation içindeki aramayı $w_1 \to \cdots \to w_k \to B$ formülü üzerinde uygulayarak karar verir; burada $w_1, \dots, w_k$, $w$'nin formülleridir. `ExampleCanonical`, alt formülleri $\neg\neg p \to p$, $\neg\neg p$, $\neg p$, $p$ ve $\bot$ olan $\neg\neg p \to p$ için modeli kurar. Her dünyanın $\neg\neg p \to p$'yi zorlayıp zorlamadığını yazdırır:
 
 ```text
 w0 = {}  false
@@ -222,15 +220,15 @@ w4 = {¬¬p → p, ¬¬p, p}  true
 w0 {}; w1 > w0 {}; w2 > w0 {}; w3 > w1 {}; w4 > w1, w2 {p}
 ```
 
-`TestCanonical` testi, en çok yedi alt formüllü rastgele formüllerin kanonik modellerinde doğruluk lemmasını kontrol eder. Ayrıca ancak ve ancak arama hiçbir terim bulamazsa bir dünyanın formülü zorlamadığını kontrol eder. @fig:cuho-canonical modeli çiziyor. $w_2$ dünyası $\neg\neg p$'yi bilir ama $p$'yi bilmez. Onun üstündeki $w_4$ ise $p$'yi bilir. Bu yüzden $w_2$, $\neg\neg p \to p$'yi zorlamaz ve altındaki $w_0$ da zorlamaz. Bu, daha büyük bir modelin içinde yine iki dünyalı karşı modeldir.
+@fig:cuho-canonical modeli çiziyor. $w_2$ dünyası $\neg\neg p$'yi bilir ama $p$'yi bilmez. Onun üstündeki $w_4$ ise $p$'yi bilir. Bu yüzden $w_2$, $\neg\neg p \to p$'yi zorlamaz ve altındaki $w_0$ da zorlamaz. Bu, daha büyük bir modelin içinde yine iki dünyalı karşı modeldir.
 
 ::: figure fig:cuho-canonical {fig=f7-cuho-canonical width=0.8}
 $\neg\neg p \to p$ formülünün kanonik modeli. Her dünya, beş alt formülün bir asal teorisidir ve formülleriyle birlikte bir kutu olarak çizilir. Alttaki dünya üsttekinin alt kümesiyse ve aralarında dünya yoksa iki dünya bir çizgiyle birleştirilir. $\neg\neg p \to p$'yi zorlamayan $w_0$ ve $w_2$ dünyaları işaretlenmiştir. Yalnızca $w_4$, $p$'yi içerir.
 :::
 
-Teorem, bütün formüller için çalışan ikinci bir karar yöntemi verir. $\vdash_{\mathrm{i}} A$ sorusuna karar vermek için, dünyaların adları dikkate alınmaksızın, en çok $2^{s}$ dünyalı sonlu sayıda Kripke modelinin dünyalarında $A$'yı kontrol edin. Sağlamlık ve tamlık gereğince $A$, ancak ve ancak böyle her dünya onu zorluyorsa türetilebilirdir. @alg:cuho-kripke içindeki arama bunu $m = 2^{s}$ ile yapmaz: yalnızca ağaçlara bakar ve @exr:cuho-unravel alıştırmasının $2^{s}$ dünyalı bir modelden yaptığı ağacın çok daha fazla dünyası olabilir. Kanonik model aramadan kaçınır: teoremin ispatı gereğince $A$, ancak ve ancak $A$'nın kanonik modelinin her dünyası $A$'yı zorluyorsa türetilebilirdir. İki yöntem de üstel zaman alabilir. @thm:cuho-statman gereğince, o teoremin arkasındaki açık soru beklenmedik bir yanıt almadıkça, hiçbir yöntem bütün formüllerde polinom zamanda çalışmaz.
+Teorem, bütün formüller için çalışan ikinci bir karar yöntemi verir: teoremin ispatı gereğince $A$, ancak ve ancak $A$'nın kanonik modelinin her dünyası $A$'yı zorluyorsa türetilebilirdir.
 
-Modeller, F2'nin tabloyla ispatladığı bir olgu olan $\nvdash_{\mathrm{i}} p \vee \neg p$ için, disjonksiyon özelliğinden gelen ispatın (@prop:cuho-disjunction) yanında ikinci bir ispat verir. Modellerle ispat daha kısadır ve @exr:cuho-glue, disjonksiyon özelliğinin kendisinin modellerle bir ispatını verir.
+@exr:cuho-glue, disjonksiyon özelliğinin kendisini modellerle ispatlar.
 
 ::: check chk:cuho-kripke
 1. $p$'nin yalnızca $w_1$'de olduğu iki dünyalı modelde hangi dünyalar $\neg p$'yi, $\neg\neg p$'yi ve $p \to \neg\neg p$'yi zorlar?

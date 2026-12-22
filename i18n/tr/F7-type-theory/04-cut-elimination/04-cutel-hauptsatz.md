@@ -1,12 +1,12 @@
 ---
 title: Kesme elemesi
 source: content/F7-type-theory/04-cut-elimination/04-cutel-hauptsatz.md
-source_hash: "b32364df"
+source_hash: "b3d05099"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, Gentzen'in [@gentzen1935] makalesindeki ana teorem olan Hauptsatz'ı ispatlar: LJ + Cut sisteminin türettiği her sekuent, kesme olmadan LJ'de de türetilir. İspat, bir türetimden kesmeleri teker teker çıkaran bir programdır ve program maliyeti gösterir: kesmeleri çıkarılan bir türetim üstel olarak büyüyebilir.
+Bu kısım, Gentzen'in [@gentzen1935] makalesindeki ana teorem olan Hauptsatz'ı ispatlar. İspat, kesmeleri teker teker çıkaran bir programdır ve maliyeti gösterir: bir türetim üstel olarak büyüyebilir.
 
 ::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen)
 Bir sekuent LJ + Cut sisteminde türetilebiliyorsa, LJ'de de türetilebilir.
@@ -19,7 +19,7 @@ $d_1$, LJ'de $\Gamma \Rightarrow D$ sekuentini ve $d_2$, LJ'de $\Gamma, D \Right
 :::
 
 ::: proof
-$(|D|, h(d_1) + h(d_2))$ ikilisi üzerinde sözlük sıralamasına göre tümevarım uygularız: iddia, daha az bağlaçlı bir kesme formülü için her yükseklikte, aynı kesme formülü için ise daha küçük yükseklik toplamında kullanılabilir. Üç durum vardır.
+$(|D|, h(d_1) + h(d_2))$ ikilisi üzerinde sözlük sıralamasına göre tümevarım uygularız. İddia, daha az bağlaçlı bir kesme formülü için her yükseklikte, aynı kesme formülü için ise daha küçük yükseklik toplamında kullanılabilir. Üç durum vardır.
 
 *Durum 1: $d_1$ bir aksiyomla ya da bir sol kuralla biter.* Bu durumda $D$, $d_1$'in son kuralında rol oynamaz ve kesme $d_1$'in içine yukarı taşınır. $d_1$, $\Gamma', p \Rightarrow p$ aksiyomuysa $D = p$ formülü $\Gamma$ içindedir ve daraltma (@thm:cutel-admissible), $\Gamma, D \Rightarrow C$ sekuentini $\Gamma \Rightarrow C$ sekuentine çevirir. $d_1$ bir $\mathrm{L}{\bot}$ ise $\bot$ formülü $\Gamma$ içindedir ve $\Gamma \Rightarrow C$ bir $\mathrm{L}{\bot}$ örneğidir. $d_1$, $\Gamma = \Gamma', A \wedge B$ olmak üzere $A \wedge B$ üzerinde $\mathrm{L}{\wedge}$ ile bitiyorsa öncülü $\Gamma', A, B \Rightarrow D$ sekuentini türetir ve terslenme (@prop:cutel-inversion), $d_2$'yi daha yüksek olmayan bir $\Gamma', A, B, D \Rightarrow C$ türetimine çevirir. Yükseklik toplamı daha küçük olan tümevarım hipotezi $\Gamma', A, B \Rightarrow C$ sekuentini, $\mathrm{L}{\wedge}$ ise $\Gamma \Rightarrow C$ sekuentini verir. $\mathrm{L}{\vee}$ ve $\mathrm{L}{\to}$ kuralları da aynı yolla gider: sağ tarafı $D$ olan her öncülü, uygun biçimde terslenmiş $d_2$ ile keseriz, $\mathrm{L}{\to}$ kuralının sol öncülünü ise olduğu gibi tutarız.
 
@@ -40,10 +40,10 @@ $D = A \to B$ ise $d_1$'in öncülü $\Gamma, A \Rightarrow B$ sekuentini, $d_2$
 İkinci ve üçüncü kesmelerin öncülleri her yükseklikte olabilir. Tümevarım buna izin verir, çünkü $|A| < |D|$ ve $|B| < |D|$. Tümevarım hipotezi her kesmeyi sırayla ortadan kaldırır.
 :::
 
-@fig:cutel-principal bir koşullu önerme durumunu çizer. İspatta kesme formülünün küçüldüğü adım budur. Durum 1 ve 2 gibi bu adım da türetimi büyütebilir: $d_1$ türetimi iki kez kullanılır, bir kez ilk yeni kesmede, bir kez de öncülü aracılığıyla ikincisinde.
+@fig:cutel-principal bir koşullu önerme durumunu çizer. Durum 1 ve 2 gibi bu adım da türetimi büyütebilir: $d_1$ türetimi iki kez kullanılır, bir kez ilk yeni kesmede, bir kez de öncülü aracılığıyla ikincisinde.
 
 ::: figure fig:cutel-principal {fig=f7-cutel-principal width=1.0}
-$A \to B$ üzerindeki esas kesme. Üstte kesme: sol öncülü $d_1$, $\Gamma, A \Rightarrow B$ sekuentinin bir $f_1$ türetiminden $\mathrm{R}{\to}$ ile biter. Sağ öncülü $d_2$ ise $\Gamma, A \to B \Rightarrow A$ sekuentinin $e_1$ türetimi ile $\Gamma, B \Rightarrow C$ sekuentinin $e_2$ türetiminden $\mathrm{L}{\to}$ ile biter. Altta, onun yerine geçen @lem:cutel-cut ispatındaki üç kesme: yine $A \to B$ üzerindeki kesme ama bu kez daha alçak $e_1$ öncülüyle; sonra $f_1$ ile $A$ üzerindeki kesme; sonra $e_2$ ile $B$ üzerindeki kesme. Her kesmenin kesme formülü adının yanındadır.
+$A \to B$ üzerindeki esas kesme. Üstte kesme: sol öncülü $d_1$, $\Gamma, A \Rightarrow B$ sekuentinin bir $f_1$ türetiminden $\mathrm{R}{\to}$ ile biter. Sağ öncülü $d_2$ ise $\Gamma, A \to B \Rightarrow A$ sekuentinin $e_1$ türetimi ile $\Gamma, B \Rightarrow C$ sekuentinin $e_2$ türetiminden $\mathrm{L}{\to}$ ile biter. Altta, onun yerine geçen @lem:cutel-cut ispatındaki üç kesme. Önce yine $A \to B$ üzerindeki kesme gelir, ama bu kez daha alçak $e_1$ öncülüyle; sonra $f_1$ ile $A$ üzerindeki kesme; sonra $e_2$ ile $B$ üzerindeki kesme. Her kesmenin kesme formülü adının yanındadır.
 :::
 
 ::: proof (@thm:cutel-hauptsatz teoreminin ispatı)
@@ -52,7 +52,7 @@ Kesme sayısı üzerinde tümevarımla. Bir türetimde kesme varsa, üstünde ke
 
 ## Program
 
-Lemmanın ispatı, aynı üç duruma sahip `elim` fonksiyonudur. Her çağrı bir adımdır ve adımlar sayılır.
+Lemmanın ispatı, aynı üç duruma sahip `elim` fonksiyonudur.
 
 ```go file=examples/F7/seq/cut.go region=cutel-elim
 // elim takes cut-free derivations d1 of Γ ⇒ D and d2 of Γ, D ⇒ C and gives a cut-free derivation of Γ ⇒ C, by the
@@ -208,10 +208,8 @@ n  cuts  rules  cut-free  G4ip
 @fig:cutel-growth üç sütunu çizer. Önerme, tek bir algoritmanın çıktısı hakkındadır. $\Gamma_n \Rightarrow q_n$ sekuentinin her kesmesiz türetiminin büyük olduğunu söylemez ve bunu burada ispatlamıyoruz. $n = 3$'ten itibaren G4ip'in bulduğu türetimler daha da büyüktür ve kesmesiz sütuna oranı $n$ ile büyür (@exr:cutel-growth-g4ip), çünkü ispatlayıcı tikel evetlemeler üzerinde lemma kullanmadan ayrım yapar. $D_n$'deki her kesmenin kesme formülü bir atomdur, bu yüzden büyüme esas durumdan değil kopyalamadan gelir. Bileşik kesme formülleriyle ve yüklem mantığında büyüme çok daha fazla olabilir. Sınırları [@troelstra2000] verir.
 
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
-$\Gamma_n \Rightarrow q_n$ sekuentinin üç türetiminin boyutları, $n = 0, \ldots, 10$ için logaritmik ölçekte: $n$ kesmeli $D_n$ türetimi ($12n + 1$ kural), ondan @alg:cutel-eliminate algoritmasıyla yapılan kesmesiz türetim ($10 \cdot 2^n - 9$ kural) ve G4ip ispatlayıcısının bulduğu türetim. Değerler `seq -growth 10` komutunun yazdırdıklarıdır.
+$\Gamma_n \Rightarrow q_n$ sekuentinin üç türetiminin boyutları, $n = 0, \ldots, 10$ için logaritmik ölçekte. Türetimler şunlardır: $n$ kesmeli $D_n$ türetimi ($12n + 1$ kural), ondan @alg:cutel-eliminate algoritmasıyla yapılan kesmesiz türetim ($10 \cdot 2^n - 9$ kural) ve G4ip ispatlayıcısının bulduğu türetim. Değerler `seq -growth 10` komutunun yazdırdıklarıdır.
 :::
-
-@lem:cutel-cut ispatı, tümevarımın neden ikili üzerinde olduğunu da gösterir. $D$ üzerindeki bir kesme aynı $D$ formülü üzerinde kesmeler doğurabilir (Durum 1 ve 2) ama öncülleri daha alçaktır. Esas durum ise daha küçük formüller üzerinde kesmeler doğurur ama öncülleri her yükseklikte olabilir.
 
 ::: check chk:cutel-hauptsatz
 1. @lem:cutel-cut ispatında, sol öncülü $p \Rightarrow p$ aksiyomu olan bir kesmeye hangi durum uygulanır? Kesme neye dönüşür?

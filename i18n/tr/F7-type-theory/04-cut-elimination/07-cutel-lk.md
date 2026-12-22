@@ -1,12 +1,12 @@
 ---
 title: Klasik sekuentler
 source: content/F7-type-theory/04-cut-elimination/07-cutel-lk.md
-source_hash: "6961dbe5"
+source_hash: "4f38b16e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gentzen [@gentzen1935] içinde iki hesap verdi: sezgici mantık için LJ ve klasik mantık için LK. Aradaki fark küçüktür. LK'de bir sekuentin sağ tarafında da formüllerden oluşan bir çoklu küme vardır ve kurallar, sağ tarafı serbest olan LJ kurallarıdır. Bu kısım LK'yi Kleene'nin biçiminde verir. [@troelstra2000] bu biçime G3cp der. Kısım, LK'de yapılan bir aramanın klasik doğruluğa karar verdiğini gösterir ve bundan LK için kesme elemesinin kısa bir ispatını çıkarır.
+Gentzen [@gentzen1935] içinde iki hesap verdi: sezgici mantık için LJ ve klasik mantık için LK. LK'de bir sekuentin sağ tarafında da formüllerden oluşan bir çoklu küme vardır ve kurallar, sağ tarafı serbest olan LJ kurallarıdır. Bu kısım LK'yi Kleene'nin biçiminde verir. [@troelstra2000] bu biçime G3cp der. Kısım, LK'de yapılan bir aramanın klasik doğruluğa karar verdiğini gösterir ve bundan LK için kesme elemesinin kısa bir ispatını çıkarır.
 
 ## LK hesabı
 
@@ -81,7 +81,7 @@ Bir $\Gamma \Rightarrow \Delta$ sekuenti ancak ve ancak her doğruluk ataması a
 :::
 
 ::: proof
-Bir kuralın her öncülü, sonucundan bir bağlaç daha azdır, bu yüzden arama durur. Her kural sağlamdır, çünkü sonucun bir çürütmesi bir öncülü çürütür. Bu yüzden türetilebilir bir sekuent her atama altında sağlanır. Arama 3. adımda atomlardan oluşan bir sekuentte biterse, atama o sekuenti çürütür: soldaki her atomu doğru, sağdaki her atomu yanlış yapar ve $\bot$ solda değildir. Bir öncülün çürütmesi, sonucun da çürütmesidir. Böylece atama dalda aşağı doğru $\Gamma \Rightarrow \Delta$'ya iner. Dolayısıyla sekuent her atama altında sağlanıyorsa arama hiçbir atama döndüremez ve bir türetim döndürür.
+Bir kuralın her öncülünde sonucundakinden bir bağlaç eksiktir, bu yüzden arama durur. Her kural sağlamdır, çünkü sonucun bir çürütmesi bir öncülü çürütür. Bu yüzden türetilebilir bir sekuent her atama altında sağlanır. Arama 3. adımda atomlardan oluşan bir sekuentte biterse, atama o sekuenti çürütür. Atama soldaki her atomu doğru, sağdaki her atomu yanlış yapar ve $\bot$ solda değildir. Bir öncülün çürütmesi, sonucun da çürütmesidir. Böylece atama dalda aşağı doğru $\Gamma \Rightarrow \Delta$'ya iner. Dolayısıyla sekuent her atama altında sağlanıyorsa arama hiçbir atama döndüremez ve bir türetim döndürür.
 :::
 
 `TestLK` testi, aramayı $2000$ rastgele formül üzerinde çalıştırır ve aramanın türettiği formüllerin tam olarak doğruluk tablosunun totolojileri olduğunu kontrol eder. $p \to q$ üzerinde `no derivation; refuted by p = 1, q = 0` yazdırır.

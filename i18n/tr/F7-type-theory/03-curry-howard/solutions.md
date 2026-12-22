@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/03-curry-howard/solutions.md
-source_hash: "f76f089d"
+source_hash: "4357b9e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -265,5 +265,5 @@ $\varphi$, $v$ altında doğruysa: bir $p$ değişkeni için $t_p \in \Delta_v$ 
 
 $\Gamma, \Delta_v \vdash a_\varphi$ ise: @thm:cuho-normalization gereğince $a_\varphi$'nin normal bir terimi vardır. Tip bir atomdur ve $\wedge$, $\vee$ ya da $\bot$ yoktur; bu yüzden @lem:cuho-normal-shape gereğince terim bir $x\,N_1 \cdots N_k$ omurgasıdır ve $x$'in tipindeki yol $a_\varphi$'de biter. Bir koşullu önermenin yolu, koşullu önermede ya da oklarından birinin sağ tarafında biter. $a_\varphi$ atomu, son atom olarak yalnızca $\Gamma$'nın $\varphi$ bulunuşuna ait formüllerindedir ve başka formüllerde yalnızca bir okun solunda geçer. Yani $x$, $\varphi$'ye ait formüllerden biridir ve $N_i$ onun argümanlarıdır. $\varphi = p$ ise $N_1$, $t_p$'nin bir terimidir. $\Gamma$'nın hiçbir formülü $t_p$'de bitmez, bu yüzden $N_1$'in başı $\Delta_v$ içindedir ve $t_p \in \Delta_v$ olur: $p$ doğrudur. $\neg p$ durumu aynıdır. $\wedge$ ve $\vee$ için argümanlar $a_\psi$'nin ya da $a_\chi$'nin ya da ikisinin terimlerini verir ve tümevarım hipotezi uygulanır. $\forall p.\psi$ için argümanlar $t_p \to a_\psi$ ve $f_p \to a_\psi$ tiplerindedir. Yeni bir değişkene uygulanınca $\Gamma, \Delta_v, t_p \vdash a_\psi$ ve $\Gamma, \Delta_v, f_p \vdash a_\psi$ verirler. $p$ bir kez bağlandığı için $\Delta_v$ ne $t_p$ ne de $f_p$ içerir; yani bunlar, $v$'yi genişleten iki değerlemenin $\Delta$ kümeleridir. Tümevarım hipotezi $\psi$'nin ikisi altında da doğru olduğunu söyler, dolayısıyla $\varphi$ doğrudur. $\exists p.\psi$ durumu, tek bir argümanla aynıdır.
 
-$\Gamma$ kümesinde, bir alt formülün her bulunuşu için en çok iki formül vardır ve her biri en çok beş atom içerir. Bu yüzden, $C_i$ formülleri $\Gamma$'dan olmak üzere $C_1 \to \dots \to C_m \to a_\Phi$ formülünün boyutu $\Phi$'nin boyutunda doğrusaldır ve formül ancak ve ancak $\Phi$ doğruysa doludur. Her nicelenmiş Boole formülü, bağlı değişkenler yeniden adlandırılarak ve $\neg$ içeri taşınarak polinom zamanda alıştırmadaki biçime getirilebilir. Nicelenmiş Boole formüllerinin doğruluğu PSPACE-tamdır, bu yüzden $\to$ için doluluk problemi PSPACE-zordur.
+$\Gamma$ kümesinde, bir alt formülün her bulunuşu için en çok iki formül vardır ve her biri en çok beş atom içerir. Bu yüzden, $C_i$ formülleri $\Gamma$'dan olmak üzere $C_1 \to \dots \to C_m \to a_\Phi$ formülünün boyutu $\Phi$'nin boyutunda doğrusaldır. Bu formül ancak ve ancak $\Phi$ doğruysa doludur. Her nicelenmiş Boole formülü, bağlı değişkenler yeniden adlandırılarak ve $\neg$ içeri taşınarak polinom zamanda alıştırmadaki biçime getirilebilir. Nicelenmiş Boole formüllerinin doğruluğu PSPACE-tamdır, bu yüzden $\to$ için doluluk problemi PSPACE-zordur.
 :::

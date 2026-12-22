@@ -1,7 +1,7 @@
 ---
 title: Klasik mantık ve kontrol
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "855e38d3"
+source_hash: "80f8b12a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedg
 Formüllerden oluşan bir $\Gamma$ kümesi için $\Gamma^{\mathrm{N}}$, formüllerinin çevirilerinden oluşan kümedir.
 :::
 
-Çeviri $\wedge$ ve $\to$ simgelerini korur ve sonucunda hiç $\vee$ bulunmaz. Bir tikel evetleme, iki yanın birlikte çürütülemeyeceği önermesine dönüşür. Bu, hangi yanın doğru olduğu iddiası olmadan $\vee$'nın klasik anlamıdır. $\neg A$, $A \to \bot$ olduğundan $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$ olur. Gödel ve Gentzen çeviriyi 1933'te birbirinden bağımsız olarak buldu. Kolmogorov da 1925'te aynı türden bir çeviri vermişti [@sorensen2006]. Paket bunu hesaplar:
+Çeviri $\wedge$ ve $\to$ simgelerini korur ve sonucunda hiç $\vee$ bulunmaz. Bir tikel evetleme, iki yanın birlikte çürütülemeyeceği önermesine dönüşür. Bu, hangi yanın doğru olduğu iddiası olmadan $\vee$'nın klasik anlamıdır. $\neg A$, $A \to \bot$ olduğundan $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$ olur. Gödel ve Gentzen çeviriyi 1933'te birbirinden bağımsız olarak buldu [@sorensen2006]. Paket bunu hesaplar:
 
 ```go file=examples/F7/cuho/kripke.go region=cuho-negative
 // Negative gives the double negation translation of Gödel and Gentzen: p becomes ¬¬p, ⊥ stays, ∧ and → are kept,
@@ -40,7 +40,7 @@ func Negative(a *Prop) *Prop {
 
 Üçüncü hâlin olmazlığı $p \vee \neg p$ formülünün çevirisi $\neg(\neg\neg\neg p \wedge \neg\neg\neg\neg p)$'dir ve @sec:cuho-inhabitation kısmındaki arama şu terimi bulur:
 $$ \lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). $$
-$\neg\neg p \to p$'nin çevirisi $\neg\neg\neg\neg p \to \neg\neg p$'dir ve bu çevirinin terimi $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$ olur. `ExampleNegative` ise Peirce yasasının çevirisi $((\neg\neg p \to \neg\neg q) \to \neg\neg p) \to \neg\neg p$'nin de dolu olduğunu kontrol eder.
+$\neg\neg p \to p$'nin çevirisi $\neg\neg\neg\neg p \to \neg\neg p$'dir ve bu çevirinin terimi $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$ olur.
 
 Çeviriyi işleten adım, çift değilleme hakkında bir lemmadır. $\vdash_{\mathrm{i}} \neg\neg B \to B$ ise bir $B$ formülüne *kararlı* denir.
 
@@ -70,15 +70,13 @@ ${\vee}\mathrm{E}$: elimizde $\neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}
 RAA: $\Gamma$ ile $\neg A$'dan $\bot$ vardır. O hâlde tümevarım hipotezi gereğince $\Gamma^{\mathrm{N}}$ ile $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$'den $\bot$ vardır. Sonra ${\to}\mathrm{I}$ kuralı $\neg\neg A^{\mathrm{N}}$'yi, @lem:cuho-stable ise $A^{\mathrm{N}}$'yi verir.
 :::
 
-Önerme, klasik mantığı sezgici mantığın içine gömer: klasik bir $A$ teoremi sezgici $A^{\mathrm{N}}$ teoremi olur ve hiçbir şey kaybolmaz. Bu anlamda sezgici mantık klasik mantıktan daha fazla ayrım yapar: klasik mantığın birbirinden ayıramadığı $A$ ile $A^{\mathrm{N}}$'nin ikisini de ifade edebilir. Bir sonuç: klasik mantık $\bot$'yi ispatlasaydı sezgici mantık $\bot^{\mathrm{N}} = \bot$'yi ispatlardı, ama @prop:cuho-consistency bunu dışlar. Yani normalleşme teoremi klasik mantığın da tutarlı olduğunu ispatlar.
+Önerme, klasik mantığı sezgici mantığın içine gömer: klasik bir $A$ teoremi sezgici $A^{\mathrm{N}}$ teoremi olur ve hiçbir şey kaybolmaz. Bir sonuç: klasik mantık $\bot$'yi ispatlasaydı sezgici mantık $\bot^{\mathrm{N}} = \bot$'yi ispatlardı, ama @prop:cuho-consistency bunu dışlar. Yani normalleşme teoremi klasik mantığın da tutarlı olduğunu ispatlar.
 
 `TestNegative`, önermeyi $\vee$ içeren 300 rastgele formül üzerinde kontrol eder: çevirinin @sec:cuho-inhabitation kısmındaki aramayla ancak ve ancak formül bir totolojiyse bir terimi vardır. F2'nin tamlık teoremi (@thm:psc-completeness) gereğince bir totoloji, klasik bir türetimi olan formüldür.
 
 ## Kontrol olarak klasik ispatlar
 
-$\neg\neg A \to A$'nın bir ispat terimi, $\neg A \to \bot$ tipindeki bir $k$ fonksiyonunu $A$'nın bir ispatına dönüştürürdü. λ-hesabında böyle bir terim yoktur. Ama programlama dillerinde bu türden bir işlem vardır. Scheme'de `call/cc f`, $f$'yi mevcut devamla, yani hesaplamanın geri kalanıyla, bir $k$ argümanı olarak çağırır. $f$, $k$'yi bir $a$ değeriyle çağırırsa hesaplama geri atlar ve sanki `call/cc f` $a$'yı döndürmüş gibi devam eder. Griffin, bu işlemi olan tipli bir dilde kontrol operatörlerinin tiplerinin klasik yasalar olduğunu gözlemledi: `call/cc`, Peirce yasasının $((A \to B) \to A) \to A$ tipindedir ve Felleisen'in $\mathcal{C}$ operatörü $\neg\neg A \to A$ tipindedir [@griffin1990].
-
-BHK üzerinden okunduğunda `call/cc`, $A \vee \neg A$'nın klasik bir ispatının nasıl hesaplandığını açıklar. İspat önce “$\neg A$” yanıtını verir. Bu yanıtı, $A$'nın bir $a$ ispatı verildiğinde zamanda geri atlayıp yanıtı “$A$, $a$ ile” olarak değiştiren bir fonksiyonla verir. Yanıtı kullanan bir program yanıtın değiştirildiğini anlayamaz, çünkü atlama ilk yanıtla yaptığı her şeyi geri alır. Bu okumada klasik ispatların hesaplama içeriği vardır, ama BHK'nın içeriği değildir: ilk yanıt son yanıt olmadığından disjonksiyon özelliği geçersizdir. Bunu geliştirmiyoruz. Daha fazla okunacak yeri notlar verir.
+$\neg\neg A \to A$'nın bir ispat terimi, $\neg A \to \bot$ tipindeki bir $k$ fonksiyonunu $A$'nın bir ispatına dönüştürürdü. λ-hesabında böyle bir terim yoktur. Ama programlama dillerinde bu türden bir işlem vardır. Scheme'de `call/cc f`, $f$'yi mevcut devamla, yani hesaplamanın geri kalanıyla, bir $k$ argümanı olarak çağırır. $f$, $k$'yi bir $a$ değeriyle çağırırsa hesaplama geri atlar ve sanki `call/cc f` $a$'yı döndürmüş gibi devam eder. Griffin, bu işlemi olan tipli bir dilde kontrol operatörlerinin tiplerinin klasik yasalar olduğunu gözlemledi. `call/cc` operatörü, Peirce yasasının $((A \to B) \to A) \to A$ tipindedir ve Felleisen'in $\mathcal{C}$ operatörü $\neg\neg A \to A$ tipindedir [@griffin1990].
 
 ## Lean ne yapar
 
@@ -92,7 +90,7 @@ theorem peirce (A B : Prop) : ((A → B) → A) → A :=
 #print axioms peirce
 ```
 
-çıktısı `peirce`'ün `[propext, Classical.choice, Quot.sound]` aksiyomlarına bağlı olduğunu yazar. @sec:cuho-connectives kısmındaki sezgici `syl` ise hiçbirine bağlı değildir. Bir programın karar verebildiği bir önerme için Lean'in kurucu bir üçüncü hâlin olmazlığı vardır: `Decidable.em : ∀ (p : Prop) [Decidable p], p ∨ ¬p` karar yöntemini ispat olarak kullanır ve bir doğal sayı `n` için `Decidable.em (n = 0)` hiçbir aksiyoma bağlı değildir. Yani `Classical.em`'i yalnızca karar verilebilir önermeler için kullanan bir Lean ispatı onu kullanmaktan kaçınabilir. @prop:cuho-double-negation da aksiyomdan ne zaman kaçınılabileceğini başka bir biçimde söyler: $A$'nın klasik bir ispatı, $A^{\mathrm{N}}$'nin sezgici bir ispatını verir.
+çıktısı `peirce`'ün `[propext, Classical.choice, Quot.sound]` aksiyomlarına bağlı olduğunu yazar. @sec:cuho-connectives kısmındaki sezgici `syl` ise hiçbirine bağlı değildir.
 
 ::: check chk:cuho-classical
 1. $((p \to q) \vee r)^{\mathrm{N}}$ ifadesini hesaplayın.

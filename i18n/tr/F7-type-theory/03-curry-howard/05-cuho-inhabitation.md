@@ -1,24 +1,24 @@
 ---
 title: Doluluk
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "7da8272b"
+source_hash: "8ec19a5d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@thm:cuho-curry-howard gereğince, bir formül sezgici mantıkta ancak ve ancak bir tip olarak kapalı bir terimi varsa türetilebilirdir. Bu kısım ikinci soruyu doğrudan sorar: bir tip verildiğinde kapalı bir terim bulun ya da hiç olmadığını gösterin. $\vee$ içermeyen formüller için normal terimler üzerinde bir arama bu soruyu yanıtlar ve başarısız olan arama ağacı, Peirce yasası gibi bir formülün neden ispatı olmadığını açıklar.
+Bu kısım, verilen bir tip için kapalı bir terim ya da böyle bir terimin olmadığına dair bir ispat arar. $\vee$ içermeyen formüller için normal terimler üzerinde bir arama bu soruyu yanıtlar ve başarısız olan arama ağacı, Peirce yasası gibi bir formülün neden ispatı olmadığını açıklar.
 
 ## Problem
 
-Bir $A$ tipi için $\vdash M : A$ olacak biçimde kapalı bir $M$ terimi varsa $A$ *dolu*dur ve $M$, $A$'nın bir sakinidir. Verilen bir tipin dolu olup olmadığını soran probleme **doluluk problemi** (inhabitation problem) denir. Bu, Bölüm 2'deki tip denetleme probleminin tersine çevrilmiş hâlidir: orada terim verilir ve tip aranır, burada tip verilir ve terim aranır. Eşleme altında bu, sezgici mantığın ispatlanabilirlik problemi olan $\vdash_{\mathrm{i}} A$ kararını verme problemidir.
+Bir $A$ tipi için $\vdash M : A$ olacak biçimde kapalı bir $M$ terimi varsa $A$ *dolu*dur ve $M$, $A$'nın bir sakinidir. Verilen bir tipin dolu olup olmadığını soran probleme **doluluk problemi** (inhabitation problem) denir. Eşleme altında bu, sezgici mantığın ispatlanabilirlik problemi olan $\vdash_{\mathrm{i}} A$ kararını verme problemidir.
 
-Aramanın elinde iki olgu vardır. @thm:cuho-normalization gereğince $A$ doluysa normal bir sakini vardır, bu yüzden arama yalnızca normal terimlere bakabilir. @thm:cuho-subformula gereğince $A$'nın normal bir sakinindeki bütün tipler $A$'nın alt formülleridir, bu yüzden arama yalnızca $\operatorname{Sub}(A)$ içindeki sonlu sayıda formülü görür. Bu kısımda formüller $\vee$ içermez. Bütün formülleri @sec:cuho-kripke ele alır.
+@thm:cuho-normalization gereğince $A$ doluysa normal bir sakini vardır, bu yüzden arama yalnızca normal terimlere bakabilir. @thm:cuho-subformula gereğince $A$'nın normal bir sakinindeki bütün tipler $A$'nın alt formülleridir, bu yüzden arama yalnızca $\operatorname{Sub}(A)$ içindeki sonlu sayıda formülü görür. Bu kısımda formüller $\vee$ içermez. Bütün formülleri @sec:cuho-kripke ele alır.
 
 ## Hedefler ve arama
 
 Arama hedefler üzerinde çalışır. Bir $\Gamma \vdash A$ *hedefi*, bir $\Gamma$ formül kümesi ile bir $A$ formülünden oluşur ve $\Gamma$'nın her formülü için bir değişken içeren bir bağlamda $A$'nın bir terimini ister. Yalnızca formüllerin kümesi önemlidir: aynı formülün iki değişkeni aynı yerlerde kullanılabilir.
 
-Normal bir terimin biçimi (@lem:cuho-normal-shape) bir hedefin nasıl karşılanabileceğini söyler. $A = B \to C$ ise terim $\lambda x{:}B.N$ olarak alınabilir ve hedef $\Gamma, B \vdash C$ olur. $A = B \wedge C$ ise terim bir ikili olarak alınabilir ve $\Gamma \vdash B$ ile $\Gamma \vdash C$ olmak üzere iki hedef vardır. $A$ bir değişken ya da $\bot$ ise terim bir $x\,E_1 \cdots E_k$ omurgasıdır ya da $\bot$ tipli bir omurganın abortudur. $x$ başı $\Gamma$'da bir $H$ tipine sahiptir ve $E_1, \dots, E_k$ elemeleri $H$ içinde bir *yol* izler: $D \to D'$ koşullu önermesinde yol $D'$'ye gider ve $D$'nin bir argümanını ister, $D \wedge D'$ tümel evetlemesinde ise $\operatorname{fst}$ ile $D$'ye ya da $\operatorname{snd}$ ile $D'$'ye gider. Yol ya $A$'nın kendisinde ya da $A$, $\bot$ değilse $\bot$'de bitmelidir. Argümanlar aynı $\Gamma$ ile yeni hedefler olur.
+Normal bir terimin biçimi (@lem:cuho-normal-shape) bir hedefin nasıl karşılanabileceğini söyler. $A = B \to C$ ise terim $\lambda x{:}B.N$ olarak alınabilir ve hedef $\Gamma, B \vdash C$ olur. $A = B \wedge C$ ise terim bir ikili olarak alınabilir ve $\Gamma \vdash B$ ile $\Gamma \vdash C$ olmak üzere iki hedef vardır. $A$ bir değişken ya da $\bot$ ise terim bir $x\,E_1 \cdots E_k$ omurgasıdır ya da $\bot$ tipli bir omurganın abortudur. $x$ başı $\Gamma$'da bir $H$ tipine sahiptir ve $E_1, \dots, E_k$ elemeleri $H$ içinde bir *yol* izler. $D \to D'$ koşullu önermesinde yol $D'$'ye gider ve $D$'nin bir argümanını ister, $D \wedge D'$ tümel evetlemesinde ise $\operatorname{fst}$ ile $D$'ye ya da $\operatorname{snd}$ ile $D'$'ye gider. Yol ya $A$'nın kendisinde ya da $A$, $\bot$ değilse $\bot$'de bitmelidir. Argümanlar aynı $\Gamma$ ile yeni hedefler olur.
 
 $A$ bir koşullu önerme ya da tümel evetleme olduğunda terimin bir $\lambda$ ya da ikili “olarak alınabilmesi” bir iddiadır, çünkü $B \to C$ tipli normal bir terim bir omurga da olabilir. Aşağıdaki @thm:cuho-inhabitation-decidable ispatı hiçbir şeyin kaybolmadığını gösterir.
 
@@ -140,7 +140,7 @@ func Inhabit(a *Prop) (*Term, *Node, error) {
 }
 ```
 
-`key` fonksiyonu bir hedefi formülleri sıralanmış olarak yazar, böylece aynı formül kümesine sahip iki bağlam aynı hedefi verir. `paths` fonksiyonu bir tipteki yolları listeler. `ExampleInhabit`, kıyasın arama ağacını, her düğümün hedefi ve notuyla birlikte yazdırır:
+`ExampleInhabit`, kıyasın arama ağacını, her düğümün hedefi ve notuyla birlikte yazdırır:
 
 ```text
 ⊢ (p → q) → (q → r) → p → r   λx1
@@ -152,11 +152,11 @@ func Inhabit(a *Prop) (*Term, *Node, error) {
 term: λx1:p → q.λx2:q → r.λx3:p.x2 (x1 x3)
 ```
 
-İlk üç adım, hedef $r$ değişkeni olana kadar $\lambda$'lar getirir. Sonra $r$'de biten tek formül $q \to r$ olduğundan terim, $x_2$'nin $q$ tipli bir argümana uygulanmasıdır ve aynı akıl yürütme $q$ için $x_1 x_3$ verir. Bu, @fig:cuho-opening içinde çizilen terimdir. $p \to p \to p$ için arama, en son değişkeni önce denediğinden $\lambda x_1{:}p.\lambda x_2{:}p.x_2$ döndürür. $\lambda x_1{:}p.\lambda x_2{:}p.x_1$ diğer normal sakindir. Bir hedef tekrar edebilir. $\neg\neg\neg p \to \neg p$ için ağaç $p, \neg p, \neg\neg\neg p \vdash p$ hedefine ulaşır ve önce $x_3 : \neg p$'yi dener, çünkü $p \to \bot$ ifadesi $\bot$'de biter ve bir abort $p$ verir. Ancak $x_3$'ün argümanı yine aynı hedeftir ve bu dal, arama $x_2 : p$'yi kullanmadan önce başarısız olur.
+İlk üç adım, hedef $r$ değişkeni olana kadar $\lambda$'lar getirir. Sonra $r$'de biten tek formül $q \to r$ olduğundan terim, $x_2$'nin $q$ tipli bir argümana uygulanmasıdır ve aynı akıl yürütme $q$ için $x_1 x_3$ verir. Bu, @fig:cuho-opening içinde çizilen terimdir.
 
 ## Peirce yasası
 
-F2, üç doğruluk değerli bir tabloyla Peirce yasasının $((p \to q) \to p) \to p$ sezgici bir türetimi olmadığını ispatladı (@prop:psc-peirce-not-intuitionistic). Tablo bir türetimin olmadığını gösterir ama nedenini göstermez. Arama ağacı nedenini gösterir:
+F2, üç doğruluk değerli bir tabloyla Peirce yasasının $((p \to q) \to p) \to p$ sezgici bir türetimi olmadığını ispatladı (@prop:psc-peirce-not-intuitionistic). Bunun nedenini arama ağacı gösterir:
 
 ```text
 ⊢ ((p → q) → p) → p   λx1: fail
@@ -165,7 +165,7 @@ F2, üç doğruluk değerli bir tabloyla Peirce yasasının $((p \to q) \to p) \
       (p → q) → p, p ⊢ q   no hypothesis ends in q: fail
 ```
 
-@fig:cuho-search bu ağacı kıyasın ağacının yanında çizer. Kıyasın ağacında her hedefin başarıya giden tek bir yolu vardır. Peirce yasasının ağacında her hedefteki tek yol, hiçbir varsayımın karşılayamadığı bir hedefe götürür.
+@fig:cuho-search bu ağacı kıyasın ağacının yanında çizer.
 
 ::: figure fig:cuho-search {fig=f7-cuho-search width=1.0}
 @alg:cuho-inhabit algoritmasının iki arama ağacı, kök üstte. Her düğüm bir $\Gamma \vdash A$ hedefidir ve her kenar aramanın yaptığı işle işaretlenmiştir: bir koşullu önerme için $\lambda$ ya da bir omurganın başındaki değişken. Solda: kıyas $(p \to q) \to (q \to r) \to p \to r$. Her hedef karşılanır ve $\lambda x_1.\lambda x_2.\lambda x_3.x_2(x_1 x_3)$ terimi kenarlardan okunabilir. Sağda: Peirce yasası $((p \to q) \to p) \to p$. Yaprak hedef $(p \to q) \to p, p \vdash q$ başarısız olur, çünkü hiçbir varsayım $q$'da bitmez ve başarısızlık köke kadar geri döner.
@@ -179,8 +179,6 @@ $((p \to q) \to p) \to p$ tipinin kapalı bir terimi yoktur. Yani $\nvdash_{\mat
 Kapalı bir terimi olduğunu varsayalım. @thm:cuho-normalization gereğince kapalı bir normal $N$ terimi vardır ve @lem:cuho-normal-shape gereğince $N$ bir giriştir, çünkü kapalı bir terim omurga, abort ya da case değildir. Yani $N = \lambda x{:}(p \to q) \to p.N_1$ ve $x : (p \to q) \to p \vdash N_1 : p$ olur. $N_1$ bir giriş değildir, çünkü $p$ bir değişkendir. Bir case de değildir, çünkü $\vee$ yoktur. Bu bağlamdaki bir omurganın başı $x$'tir ve tipi $(p \to q) \to p$ ya da $p$'dir. Hiçbiri $\bot$'de bitmez, bu yüzden $N_1$ bir abort değildir ve $N_1 = x\,M$, $x : (p \to q) \to p \vdash M : p \to q$ olur. Bu bağlamdaki bir omurga $p \to q$ tipine sahip değildir. $M$ bir abort da değildir, çünkü hiçbir omurga tipi $\bot$'de bitmez, bir case de değildir, çünkü $\vee$ yoktur. Yani $M$ bir giriştir: $M = \lambda y{:}p.M_1$ ve $x : (p \to q) \to p, y : p \vdash M_1 : q$. Şimdi $M_1$ bir giriş değildir, çünkü $q$ bir değişkendir. $x$ ve $y$ başlı omurgaların tipleri $(p \to q) \to p$, $p$ ve $p$'dir ve hiçbiri $q$ ya da $\bot$ olmadığından $M_1$ bir omurga ya da bir omurganın abortu da değildir. Bu bir çelişkidir.
 :::
 
-İspat ağacı izler: $p$'yi ispatlamanın tek yolu $(p \to q) \to p$'yi kullanmaktır. Bu da $p \to q$ ister. Bunu ispatlamak için $p$'yi varsayabiliriz ama bundan sonra hiçbir şey $q$ vermez. Klasik ispat bu noktada üçüncü hâlin olmazlığını kullanır: $p$ doğruysa işimiz biter, $\neg p$ doğruysa $p \to q$ doğrudur ve varsayım $p$ verir.
-
 ## Karar verilebilirlik
 
 ::: theorem thm:cuho-inhabitation-decidable (Doluluk karar verilebilirdir)
@@ -188,13 +186,13 @@ $\vee$ içermeyen her $A$ formülü için @alg:cuho-inhabit durur ve $A$'nın ka
 :::
 
 ::: proof
-Arama durur. Ağaçtaki her $\Gamma \vdash B$ hedefinde $B$ ve $\Gamma$'nın formülleri $\operatorname{Sub}(A)$ içindedir: bu kökte geçerlidir ve 3 ile 5 arasındaki adımlar hedefleri yalnızca $B$'nin ve $\Gamma$'nın formüllerinin parçalarından üretir. Bir dal boyunca $\Gamma$ kümesi yalnızca büyür, çünkü 3. adım bir formül ekler, 4. ve 5. adımlar $\Gamma$'yı korur. Yani $\Gamma$ en çok $s$ kez değişir, burada $s$, $\operatorname{Sub}(A)$ içindeki formül sayısıdır. $\Gamma$ aynı kaldığı sürece daldaki hedefler 2. adım yüzünden birbirinden farklıdır, dolayısıyla en çok $s$ tanedir. Yani her dalda en çok $s(s + 1)$ düğüm vardır ve her düğümün sonlu sayıda çocuğu vardır. Demek ki ağaç sonludur.
+Arama durur. Ağaçtaki her $\Gamma \vdash B$ hedefinde $B$ ve $\Gamma$'nın formülleri $\operatorname{Sub}(A)$ içindedir. Bu, kökte geçerlidir ve 3 ile 5 arasındaki adımlar hedefleri yalnızca $B$'nin ve $\Gamma$'nın formüllerinin parçalarından üretir. Bir dal boyunca $\Gamma$ kümesi yalnızca büyür, çünkü 3. adım bir formül ekler, 4. ve 5. adımlar $\Gamma$'yı korur. Yani $\Gamma$ en çok $s$ kez değişir, burada $s$, $\operatorname{Sub}(A)$ içindeki formül sayısıdır. $\Gamma$ aynı kaldığı sürece daldaki hedefler 2. adım yüzünden birbirinden farklıdır, dolayısıyla en çok $s$ tanedir. Yani her dalda en çok $s(s + 1)$ düğüm vardır ve her düğümün sonlu sayıda çocuğu vardır. Demek ki ağaç sonludur.
 
 Arama sağlamdır: her adım tip kurallarına göre hedefin bir terimini döndürür, bu yüzden döndürdüğü terim $A$'nın kapalı bir terimidir.
 
 Arama tamdır. Bir hedef için *arama ağacı*, 3 ile 5 arasındaki adımları izleyen ve her düğümde başarılı olan, 2. adımdaki test olmaksızın kurulan sonlu bir hedef ağacıdır. Üç şeyi gösteririz.
 
-(a) $N$ normal olmak üzere $\Gamma \vdash N : B$ ise $\Gamma \vdash B$ hedefinin bir arama ağacı vardır. Zorluk, omurga olan, koşullu önerme ya da tümel evetleme tipli normal bir terimdir, çünkü 5. adım omurgaları yalnızca değişkenler ve $\bot$ için üretir. Önce şunu gösteririz: $\Gamma$'nın bir $H$ formülünün $B$'ye giden ve argüman hedeflerinin arama ağaçları olan bir yolu varsa $\Gamma \vdash B$'nin bir arama ağacı vardır. Yol $\bot$'de bitiyorsa her $C$ için $\Gamma \vdash C$'nin de vardır. İspat $B$ ya da $C$ üzerinde tümevarımladır. $B$ bir değişken ya da $\bot$ ise 5. adım yolu kullanır. $B = D \to D'$ ise 3. adım $\Gamma, D \vdash D'$ hedefini verir. $D$'nin bir argümanıyla uzatılmış yol $H$'den $D'$'ye gider. Yeni argümanın $\Gamma, D \vdash D$ hedefinin arama ağacı, $D$'den çıkan boş yolla, daha kısa olan $D$ formülü için iddiadan gelir. Eski argüman hedeflerinin ağaçları aynıdır, yalnızca her bağlama $D$ eklenmiştir. $D'$ için iddia bir ağaç verir. $B = D \wedge D'$ ise 4. adım ve $\operatorname{fst}$ ile $\operatorname{snd}$ ile uzatılmış yollar aynı biçimde ağacı verir. $C$ durumu da aynıdır. Bu iddiayla (a), case dışındaki @lem:cuho-normal-shape biçimleri kullanılarak $N$ üzerinde tümevarımla çıkar.
+(a) $N$ normal olmak üzere $\Gamma \vdash N : B$ ise $\Gamma \vdash B$ hedefinin bir arama ağacı vardır. Zorluk, omurga olan, koşullu önerme ya da tümel evetleme tipli normal bir terimdir, çünkü 5. adım omurgaları yalnızca değişkenler ve $\bot$ için üretir. Önce bir iddia gösteririz. $\Gamma$'nın bir $H$ formülünün $B$'ye giden ve argüman hedeflerinin arama ağaçları olan bir yolu varsa $\Gamma \vdash B$'nin bir arama ağacı vardır. Ayrıca yol $\bot$'de bitiyorsa her $C$ için $\Gamma \vdash C$'nin de vardır. İspat $B$ ya da $C$ üzerinde tümevarımladır. $B$ bir değişken ya da $\bot$ ise 5. adım yolu kullanır. $B = D \to D'$ ise 3. adım $\Gamma, D \vdash D'$ hedefini verir. $D$'nin bir argümanıyla uzatılmış yol $H$'den $D'$'ye gider. Yeni argümanın $\Gamma, D \vdash D$ hedefinin arama ağacı, $D$'den çıkan boş yolla, daha kısa olan $D$ formülü için iddiadan gelir. Eski argüman hedeflerinin ağaçları aynıdır, yalnızca her bağlama $D$ eklenmiştir. $D'$ için iddia bir ağaç verir. $B = D \wedge D'$ ise 4. adım ve $\operatorname{fst}$ ile $\operatorname{snd}$ ile uzatılmış yollar aynı biçimde ağacı verir. $C$ durumu da aynıdır. Bu iddiayla (a), case dışındaki @lem:cuho-normal-shape biçimleri kullanılarak $N$ üzerinde tümevarımla çıkar.
 
 (b) Bir hedefin arama ağacı varsa, bir dalında hiçbir hedefin tekrar etmediği bir arama ağacı da vardır. Bir $G$ hedefi bir $u$ düğümünde ve $u$'nun altındaki bir $v$ düğümünde yine görünüyorsa $v$'deki alt ağacı $u$'daki alt ağacın yerine koyun. Bu, $u$'nun yerinde $G$ için bir arama ağacıdır, çünkü bir arama ağacı yalnızca hedeflere bağlıdır ve ağacın düğümleri daha azdır. Hiçbir hedef tekrar etmeyene kadar sürdürün.
 
@@ -209,9 +207,7 @@ Bir dal kısadır ama ağaç geniş olabilir: bir düğüm birçok değişkeni v
 Yalnızca $\to$ içeren basit tipli λ-hesabı için doluluk problemi, dolayısıyla sezgici önerme mantığının koşullu önerme parçasının ispatlanabilirlik problemi PSPACE-tamdır [@statman1979].
 :::
 
-PSPACE, bir makinenin girdinin boyutunun bir polinomuyla sınırlı bir bellek miktarıyla karar verebildiği problemlerin sınıfıdır. @alg:cuho-inhabit algoritmasının araması, yalnızca geçerli dalı, en çok $s(s + 1)$ hedefi, tutarsa ve her alt ağacı aradıktan sonra unutursa bu sınıftadır. Paketin programı ağacı yazdırabilmek için ağacın tamamını tutar, bu yüzden daha çok bellek kullanır. Statman'ın alt sınır ispatı, standart bir PSPACE-tam problem olan nicelenmiş Boole formüllerinin doğruluğunu koşullu tiplerin doluluğuna kodlar. Biz bunu ispatlamıyoruz. @exr:cuho-statman1979 aynı türden daha basit bir indirgeme verir.
-
-Yirmi formül üzerindeki program, `cuho -twenty`, sakini olan her formül için bir terim ve sakini olmayan her formül için @sec:cuho-kripke içindeki bir karşı modeli yazdırır. Yirmi formülün on beşi doludur. Diğer beşi Peirce yasası, $\neg\neg p \to p$, $(\neg q \to \neg p) \to p \to q$, $(\neg p \to p) \to p$ ve $((p \to q) \to q) \to (q \to p) \to p$ formülleridir ve hepsi klasik totolojidir.
+PSPACE, bir makinenin girdinin boyutunun bir polinomuyla sınırlı bir bellek miktarıyla karar verebildiği problemlerin sınıfıdır. @alg:cuho-inhabit algoritmasının araması, yalnızca geçerli dalı, en çok $s(s + 1)$ hedefi, tutarsa ve her alt ağacı aradıktan sonra unutursa bu sınıftadır. Alt sınırı ispatlamıyoruz. @exr:cuho-statman1979 daha basit bir indirgeme verir.
 
 ::: check chk:cuho-inhabitation
 1. $(p \to q \to r) \to q \to p \to r$ formülünde aramayı elle yapın ve terimi yazın.

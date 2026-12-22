@@ -1,12 +1,12 @@
 ---
 title: Doğal çıkarım ve sekuentler
 source: content/F7-type-theory/04-cut-elimination/03-cutel-translation.md
-source_hash: "ab01d585"
+source_hash: "207ad9ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, Bölüm 3'ün ispat terimlerini, yani doğal çıkarımın türetimlerini, LJ + Cut türetimlerine çevirir ve geri döndürür. İki hesap aynı sekuentleri türetir. Çeviri ayrıca kesmelerin nereden geldiğini de gösterir: ana öncülü bir varsayım olmayan bir eleme kesme olur ve bir dolambaç, bir önceki adımda bir sağ kuralın getirdiği formül üzerinde bir kesme olur.
+Bu kısım, Bölüm 3'ün ispat terimlerini, yani doğal çıkarımın türetimlerini, LJ + Cut türetimlerine çevirir, bunları geri çevirir ve kesmelerin nereden geldiğini gösterir.
 
 Her yerde $\Gamma = A_1, \ldots, A_n$ ve $g$, birbirinden farklı değişkenlerden oluşan $x_1 : A_1, \ldots, x_n : A_n$ bağlamıdır. Böylece $g \vdash M : C$ olan $M$ ispat terimleri, $C$'nin $\Gamma$ varsayımlarından türetimleridir (@thm:cuho-curry-howard).
 
@@ -35,7 +35,7 @@ Türetimde kesme yoksa bu yapının yaptığı her eleme, ana kısmı bir $y$ de
 Teoremin son cümlesi, 1. ve 2. maddelerden ve @thm:cuho-curry-howard teoreminden çıkar.
 :::
 
-Madde 1, `FromTerm` fonksiyonudur; terimin tipini kontrol eder ve `fromTerm`'ü çağırır. `fromTerm`'ün çağırdığı `left` fonksiyonu, ispattaki gibi bir eleme için sol kuralı kurar. Ana kısım değişken değilse önce onun tipi üzerinde bir kesme gelir ve `left`, diğer kısımların türetimlerini onunla zayıflatır:
+Madde 1, `FromTerm` fonksiyonudur; terimin tipini kontrol eder ve `fromTerm`'ü çağırır. `fromTerm`'ün yardımcı fonksiyonu `left`, ispattaki gibi bir eleme için sol kuralı kurar. Ana kısım değişken değilse önce onun tipi üzerinde bir kesme gelir ve `left`, diğer kısımların türetimlerini onunla zayıflatır:
 
 ```go file=examples/F7/seq/translate.go region=cutel-from-nd
 // fromTerm is FromTerm for a term that has a type in g, and so has each of its parts.
@@ -92,9 +92,7 @@ rules 9, cuts 1
 
 Kesmenin sol öncülü, $q \wedge p$'nin girişi olan $\mathrm{R}{\wedge}$ ile biter. Sağ öncülü ise $q \wedge p$ üzerinde işleyen $\mathrm{L}{\wedge}$ ile, yani elemeyle biter. Genel olarak birinci türden bir dolambaç (@def:cuho-detour), ana kısmı aynı bağlacın bir girişi olan bir elemedir. Bu yüzden onun kesmesinin sol öncülü, kesme formülünün sağ kuralıyla, sağ öncülü de onun sol kuralıyla biter. @sec:cutel-hauptsatz böyle bir kesmeye *esas* kesme der ve onu, bir indirgeme adımının dolambacı kaldırması gibi, kesme formülünün parçaları üzerindeki kesmelerle kaldırır.
 
-Her kesme bir dolambaç değildir. $\lambda x{:}(p \to q) \wedge (p \to r).\lambda y{:}p.\langle \operatorname{fst} x\, y, \operatorname{snd} x\, y \rangle$ terimi normaldir. Ama iki uygulamasının ana kısımları $\operatorname{fst} x$ ve $\operatorname{snd} x$ değişken değildir ve `seq -cut`, $p \to q$ ve $p \to r$ üzerinde iki kesmesi olan, $21$ kurallık bir türetim yapar. Bunların sol öncülleri bir sağ kuralla değil, $\mathrm{L}{\wedge}$ ile biter. Onları kaldırmak, terimi aynı normal terim olan $11$ kurallık bir türetim verir. Sekuent hesabının sol kuralları yalnızca sol taraftaki formüller üzerinde işleyebilir; doğal çıkarımın bir elemesi ise başka bir elemenin sonucu üzerinde işleyebilir. Çevirinin kesmeleri bu farkı kapatır.
-
-Öbür yönde teoremin 2. maddesi, $D$ üzerindeki bir kesmeyi $(\lambda x{:}D.P) N$ redeksi, yani $\to$ türünden bir dolambaç olarak okur. Böylece LJ'nin kesmesiz türetimleri normal terimleri verir ve kesmeler dolambaçları verir; yukarıdaki nedenle çevirinin yaptığı kesmeler farkıyla.
+Her kesme bir dolambaç değildir. $\lambda x{:}(p \to q) \wedge (p \to r).\lambda y{:}p.\langle \operatorname{fst} x\, y, \operatorname{snd} x\, y \rangle$ terimi normaldir. Ama iki uygulamasının ana kısımları $\operatorname{fst} x$ ve $\operatorname{snd} x$ değişken değildir. `seq -cut` komutu, $p \to q$ ve $p \to r$ üzerinde iki kesmesi olan, $21$ kurallık bir türetim yapar. Bunların sol öncülleri bir sağ kuralla değil, $\mathrm{L}{\wedge}$ ile biter. Onları kaldırmak, terimi aynı normal terim olan $11$ kurallık bir türetim verir. Sekuent hesabının sol kuralları yalnızca sol taraftaki formüller üzerinde işleyebilir; doğal çıkarımın bir elemesi ise başka bir elemenin sonucu üzerinde işleyebilir. Çevirinin kesmeleri bu farkı kapatır.
 
 ::: check chk:cutel-translation
 1. $\lambda x{:}p \to q.\lambda y{:}q \to r.\lambda z{:}p.y (x z)$ terimi için çeviri kaç kesme yapar? Neden?

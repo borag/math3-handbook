@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F7-type-theory/03-curry-howard/notes.md
-source_hash: "cb36ac03"
+source_hash: "22497d54"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,8 @@ Curry 1934'te kombinatörlerin tiplerinin, koşullu önerme mantığının aksiy
 
 ## Buradan nereye
 
-Bölüm 4, sezgici mantığın bir sekuent hesabı için kesme elemesi teoremini ispatlar. Alt formül özelliğini başka bir yoldan verir. Ayrıca ispatları sonuçtan yukarı doğru arayan bir karar yöntemi sunar. Bölüm 5 tipler üzerinde niceleyiciler ekler. Eşleme altında bu bölümün F sistemi, ikinci mertebeden önerme mantığıdır. Bu mantıkta $\wedge$, $\vee$ ve $\bot$, $\to$ ve $\forall$ ile tanımlanabilir. Bölüm 6 onun normalleşmesini ispatlar. Bölüm 7 bağımlı tipler $\Pi$ ve $\Sigma$'yı ekler. Bunlar eşlemeyi birinci mertebeden mantığın niceleyicilerine genişletir. @exr:cuho-howard1980 alıştırması bunu yapmaya başlar. Bölüm 8 tümevarımsal tipleri ekler ve bunların eleyicileri tümevarımla ispatlardır. Bölüm 12 Lean'e döner. Lean'in çekirdeği, bu türden ispat terimlerini, @sec:cuho-classical kısmındaki klasik aksiyomlar sabit olarak alınarak denetler. F6, Kartezyen kapalı kategoriler bölümünde, koşullu önerme ve tümel evetleme parçasının ispat terimlerinin morfizma olduğu kategorileri verir.
+Bölüm 4, sezgici mantığın bir sekuent hesabı için kesme elemesi teoremini ispatlar. Alt formül özelliğini başka bir yoldan verir. Ayrıca ispatları sonuçtan yukarı doğru arayan bir karar yöntemi sunar. Bölüm 5 tipler üzerinde niceleyiciler ekler. Eşleme altında bu bölümün F sistemi, ikinci mertebeden önerme mantığıdır. Bu mantıkta $\wedge$, $\vee$ ve $\bot$, $\to$ ve $\forall$ ile tanımlanabilir. Bölüm 6 onun normalleşmesini ispatlar. Bölüm 7 bağımlı tipler $\Pi$ ve $\Sigma$'yı ekler. Bunlar eşlemeyi birinci mertebeden mantığın niceleyicilerine genişletir. @exr:cuho-howard1980 alıştırması bunu yapmaya başlar. Bölüm 8 tümevarımsal tipleri ekler ve bunların eleyicileri tümevarımla ispatlardır. Bölüm 12 Lean'e döner. Lean'in çekirdeği, bu türden ispat terimlerini, @sec:cuho-classical kısmındaki klasik aksiyomlar sabit olarak alınarak denetler.
 
 ## Başka kitaplar
 
-[@sorensen2006] bu bölümü ve daha fazlasını kapsar: sezgici mantık, doğal çıkarım ve normalleşmesi, Kripke modelleri, doluluk probleminin karmaşıklığı, kontrol operatörlü klasik mantık, F sistemi ve bağımlı tipler için eşleme. [@girard1989, Bölüm 3] eşlemeyi birkaç sayfada verir, Bölüm 4 normalleşmeyi derecelerle ispatlar, Bölüm 10 toplamları ve sıra değiştirme dönüşümlerini ele alır. [@vandalen2013] bir mantık ders kitabıdır. Sezgici mantık ve Kripke semantiği ile bunların tamlığı hakkında bir bölümü, doğal çıkarımın normalleşmesi hakkında da bir bölümü vardır. [@lambek1986] kategorik yönü geliştirir. Bu bölümün son kısmı ona kısa bir bakış sunar.
+[@sorensen2006] bu bölümü ve daha fazlasını kapsar. F sistemi ve bağımlı tipler için eşleme de bunun içindedir. [@girard1989, Bölüm 3] eşlemeyi birkaç sayfada verir, Bölüm 4 normalleşmeyi derecelerle ispatlar, Bölüm 10 toplamları ve sıra değiştirme dönüşümlerini ele alır. [@vandalen2013] bir mantık ders kitabıdır. Sezgici mantık, onun Kripke semantiği ve bunların tamlığı ile doğal çıkarımın normalleşmesi hakkında bölümleri vardır. [@lambek1986] kategorik yönü geliştirir. Bu bölümün son kısmı ona kısa bir bakış sunar.

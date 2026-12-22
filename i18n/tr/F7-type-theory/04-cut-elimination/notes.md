@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F7-type-theory/04-cut-elimination/notes.md
-source_hash: "29ae339f"
+source_hash: "d0f657e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Gentzen, LJ ve LK sekuent hesaplarını, 1935'te iki parça hâlinde yayımlanan
 
 Yapısal kuralsız hesaplar daha sonra gelir. Ketonen 1944'te klasik mantığın kurallarının tersinir yapılabileceğini buldu. Kleene 1952 tarihli kitabında, zayıflatma ve daraltmanın kuralların içine yerleştirildiği G3 hesaplarını verdi [@kleene1952]. Troelstra ve Schwichtenberg burada kullanılan biçimlere G3ip ve G3cp adını verdi ve bunlar için yüksekliği koruyan kabul edilebilirliği ispatladı [@troelstra2000]. Craig, interpolasyon teoremini yüklem mantığı için 1957'de ispatladı [@craig1957]. Maehara, ispatı kesmesiz türetimlerden, sol tarafın bölünmesiyle verdi ve Schütte onu sezgici mantığa taşıdı.
 
-LJ içindeki arama döngüye girer ve @sec:cutel-g4ip kısmındaki çareyi üç kişi buldu. Vorob'ev 1950'lerde bu türden bir hesabı anlattı. Dyckhoff, makalesinde LJT diye adlandırılan G4ip'i, içindeki her aramanın durduğunun ispatıyla birlikte verdi [@dyckhoff1992]. Hudelmaier ise aynı türden bir hesabı $O(n \log n)$ uzayda çalışan bir karar yöntemi için kullandı [@hudelmaier1993]. Mathlib'in `itauto` taktiği bu türden bir ispatlayıcıdır.
+LJ içindeki arama döngüye girer ve @sec:cutel-g4ip kısmındaki çareyi üç kişi buldu. Vorob'ev 1950'lerde bu türden bir hesabı anlattı. Dyckhoff, makalesinde LJT diye adlandırılan G4ip'i, içindeki her aramanın durduğunun ispatıyla birlikte verdi [@dyckhoff1992]. Hudelmaier ise aynı türden bir hesabı $O(n \log n)$ uzayda çalışan bir karar yöntemi için kullandı [@hudelmaier1993].
 
 ## Buradan nereye
 

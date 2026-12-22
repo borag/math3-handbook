@@ -1,14 +1,14 @@
 ---
 title: Yapısal kurallar
 source: content/F7-type-theory/04-cut-elimination/02-cutel-structural.md
-source_hash: "296e410a"
+source_hash: "58b8f758"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Gentzen'in hesabında bir bağlaçtan söz etmeyen üç kural vardı: *yapısal kurallar*. Yer değiştirme, soldaki formüllerin sırasını değiştirir. LJ'nin sol tarafları çoklu küme olduğundan LJ buna ihtiyaç duymaz. Diğer ikisi zayıflatma ve daraltmadır:
 $$ \dfrac{\Gamma \Rightarrow C}{\Gamma, A \Rightarrow C}\ \mathrm{W} \qquad\qquad \dfrac{\Gamma, A, A \Rightarrow C}{\Gamma, A \Rightarrow C}\ \mathrm{C} $$
-Zayıflatma kullanılmayan bir varsayım ekler, daraltma ise bir varsayımı iki kez kullanır. Bu kısım, LJ'nin bunlara kural olarak ihtiyaç duymadığını gösterir: öncül LJ'de türetilebiliyorsa sonuç da türetilebilir ve türetimin yüksekliği artmaz. Sonra bölümün geri kalanının konusu olan kuralı, kesmeyi ekler.
+Zayıflatma kullanılmayan bir varsayım ekler, daraltma ise bir varsayımı iki kez kullanır. Bu kısım, LJ'nin bunlara kural olarak ihtiyaç duymadığını gösterir, sonra da bölümün geri kalanının konusu olan kuralı, kesmeyi ekler.
 
 Öncülleri türetilebildiğinde sonucu da her zaman türetilebilen bir kurala LJ'de *kabul edilebilir* denir. Ayrıca yüksekliği $h$ olan bir öncül türetimi, yüksekliği en çok $h$ olan bir sonuç türetimi veriyorsa kurala *yükseklik koruyan biçimde kabul edilebilir* denir.
 
@@ -19,7 +19,7 @@ $\Gamma \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimi varsa, he
 :::
 
 ::: proof
-Türetimdeki her sekuentin sol tarafına $A$ ekleyin. LJ'nin her kuralı herhangi bir bağlama izin verdiğinden her adım kendi kuralının bir örneği olarak kalır: $\Gamma, p \Rightarrow p$ aksiyomu $\Gamma, A, p \Rightarrow p$ aksiyomuna dönüşür ve diğer her kuralda $A$, sonucun ve her öncülün bağlamına girer. Ağacın biçimi aynı kalır, dolayısıyla yüksekliği de aynı kalır.
+Türetimdeki her sekuentin sol tarafına $A$ ekleyin. LJ'nin her kuralı herhangi bir bağlama izin verdiğinden her adım kendi kuralının bir örneği olarak kalır. $\Gamma, p \Rightarrow p$ aksiyomu $\Gamma, A, p \Rightarrow p$ aksiyomuna dönüşür ve diğer her kuralda $A$, sonucun ve her öncülün bağlamına girer. Ağacın biçimi aynı kalır, dolayısıyla yüksekliği de aynı kalır.
 :::
 
 ```go file=examples/F7/seq/admissible.go region=cutel-weaken
@@ -49,7 +49,7 @@ Soldaki sekuentin bir türetiminin yüksekliği $h$ olsun. Sağdaki her sekuenti
 ::: proof
 Madde 1'i $h$ üzerinde tümevarımla ispatlarız. Diğer maddelerin ispatları aynı türdendir ve @exr:cutel-admissible-proof alıştırmasında istenir. $d$, $\Gamma, A \wedge B \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimi olsun ve son kuralına bakalım.
 
-Son kural $A \wedge B$ üzerinde işleyen $\mathrm{L}{\wedge}$ ise öncülü $\Gamma, A, B \Rightarrow C$ olur ve bunun yüksekliği $h - 1$ olan bir türetimi vardır. Son kural $\mathrm{Ax}$ ise $C$, sol tarafın bir atomudur. Bu atom $A \wedge B$ olmadığından $C$, $\Gamma$ içindedir ve $\Gamma, A, B \Rightarrow C$ de bir aksiyomdur. Son kural $\mathrm{L}{\bot}$ ise $\bot$, $\Gamma$ içindedir ve aynı sonuç geçerlidir. Diğer her durumda kural sağ tarafta ya da $\Gamma$'nın bir formülü üzerinde işler ve öncüllerinin her birinin solunda $A \wedge B$ bulunur: bir sol kural yalnızca esas formülünü kaldırır ve $\mathrm{L}{\to}$ kuralının sol öncülü hiçbir şey kaldırmaz. Öncüllerin yükseklikleri $h$'den küçüktür. Bu yüzden tümevarım hipotezi, her birinde $A \wedge B$ yerine $A, B$ koyar ve yükseklik artmaz. Aynı kural da yüksekliği en çok $h$ olan $\Gamma, A, B \Rightarrow C$ sekuentini verir.
+Son kural $A \wedge B$ üzerinde işleyen $\mathrm{L}{\wedge}$ ise öncülü $\Gamma, A, B \Rightarrow C$ olur ve bunun yüksekliği $h - 1$ olan bir türetimi vardır. Son kural $\mathrm{Ax}$ ise $C$, sol tarafın bir atomudur. Bu atom $A \wedge B$ olmadığından $C$, $\Gamma$ içindedir ve $\Gamma, A, B \Rightarrow C$ de bir aksiyomdur. Son kural $\mathrm{L}{\bot}$ ise $\bot$, $\Gamma$ içindedir ve aynı sonuç geçerlidir. Diğer her durumda kural sağ tarafta ya da $\Gamma$'nın bir formülü üzerinde işler ve öncüllerinin her birinin solunda $A \wedge B$ bulunur. Bunun nedeni, bir sol kuralın yalnızca esas formülünü kaldırması ve $\mathrm{L}{\to}$ kuralının sol öncülünün hiçbir şey kaldırmamasıdır. Öncüllerin yükseklikleri $h$'den küçüktür. Bu yüzden tümevarım hipotezi, her birinde $A \wedge B$ yerine $A, B$ koyar ve yükseklik artmaz. Aynı kural da yüksekliği en çok $h$ olan $\Gamma, A, B \Rightarrow C$ sekuentini verir.
 :::
 
 Madde 2 ve 3 için `InvOr` ve `InvImpL` fonksiyonları, madde 1 için `InvAnd` ile aynı biçimdedir. Aşağıda `InvAnd` ile, zayıflatma yapması gereken madde 4 için `InvImpR` fonksiyonu verilmiştir:
@@ -90,7 +90,7 @@ Listede bazı kurallar yoktur. $\mathrm{R}{\vee}_1$ ve $\mathrm{R}{\vee}_2$ kura
 ## Daraltma
 
 ::: theorem thm:cutel-admissible (Zayıflatma ve daraltma kabul edilebilirdir)
-Zayıflatma ve daraltma LJ'de yükseklik koruyan biçimde kabul edilebilirdir: $\Gamma \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimi, $\Gamma, A \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimini verir. $\Gamma, A, A \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimi de $\Gamma, A \Rightarrow C$ sekuentinin yüksekliği en çok $h$ olan bir türetimini verir.
+Zayıflatma ve daraltma LJ'de yükseklik koruyan biçimde kabul edilebilirdir. $\Gamma \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimi, $\Gamma, A \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimini verir. $\Gamma, A, A \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimi de $\Gamma, A \Rightarrow C$ sekuentinin yüksekliği en çok $h$ olan bir türetimini verir.
 :::
 
 ::: proof
@@ -134,8 +134,6 @@ func Contract(d *Deriv, a *P) *Deriv {
 }
 ```
 
-Daraltmanın ispatı, terslenmelerin yükseklik koruyan olmasına ihtiyaç duyar: tümevarım hipotezi terslenmiş türetime ancak bu türetim öncülden daha yüksek olmadığı için uygulanır. Aynısı Hauptsatz'ın ispatında da geçerli olacaktır.
-
 ## Kesme kuralı
 
 ::: definition def:cutel-cut (Kesme)
@@ -144,7 +142,7 @@ $$ \dfrac{\Gamma \Rightarrow D \qquad \Gamma, D \Rightarrow C}{\Gamma \Rightarro
 Burada $\Gamma$ herhangi bir çoklu küme, $D$ ve $C$ herhangi birer formüldür. $D$ formülüne *kesme formülü* denir. Kesme kuralı eklenmiş LJ'ye LJ + Cut hesabı denir.
 :::
 
-Kesme, bir matematikçinin bir lemmayı kullanma biçimidir: $D$'yi $\Gamma$'dan ispatlayın, sonra $C$'yi ispatlamak için $D$'yi $\Gamma$ ile birlikte kullanın. Sekuentlerin okunuşu bakımından sağlamdır ve türetimleri kısaltan kuraldır. Aynı zamanda alt formül özelliğini bozan tek kuraldır: kesme formülü $D$ sonuçta yer almaz. Bu yüzden kesmeyi aşağıdan yukarı okuyan bir arama, onu sonsuz sayıda formül arasından tahmin etmek zorunda kalırdı. @sec:cutel-hauptsatz kısmındaki Gentzen'in Hauptsatz'ı, kesme kuralının LJ'de kabul edilebilir olduğunu söyler. Önce @sec:cutel-translation kısmı, doğal çıkarımın eleme kurallarının kesmelere dönüştüğünü gösterir.
+Kesme, bir matematikçinin bir lemmayı kullanma biçimidir: $D$'yi $\Gamma$'dan ispatlayın, sonra $C$'yi ispatlamak için $D$'yi $\Gamma$ ile birlikte kullanın. Sekuentlerin okunuşu bakımından sağlamdır ve türetimleri kısaltan kuraldır. Aynı zamanda alt formül özelliğini bozan tek kuraldır. Kesme formülü $D$ sonuçta yer almaz. Bu yüzden kesmeyi aşağıdan yukarı okuyan bir arama, onu sonsuz sayıda formül arasından tahmin etmek zorunda kalırdı. @sec:cutel-hauptsatz kısmındaki Gentzen'in Hauptsatz'ı, kesme kuralının LJ'de kabul edilebilir olduğunu söyler. Önce @sec:cutel-translation kısmı, doğal çıkarımın eleme kurallarının kesmelere dönüştüğünü gösterir.
 
 ::: check chk:cutel-structural
 1. @sec:cutel-sequents kısmındaki $p \wedge q \Rightarrow q \wedge p$ türetimine $r$ ile zayıflatma uygulayın. Ne değişir?

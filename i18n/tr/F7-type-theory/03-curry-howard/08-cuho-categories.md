@@ -1,12 +1,12 @@
 ---
 title: "Bağlantı: kategoriler"
 source: content/F7-type-theory/03-curry-howard/08-cuho-categories.md
-source_hash: "aef8e6f3"
+source_hash: "5b5a85b1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım F6 ile buluşur. Çarpımlı basit tipli λ-hesabını bir kategori olarak okur. Bu kategoride formüller nesneler, ispat terimleri morfizmalardır. Kısım, Lambek'in bulduğu eşlemenin üçüncü yüzünü ifade eder. Sonraki bölümler bu kısma bağlı değildir.
+Bu kısım F6 ile buluşur. Çarpımlı basit tipli λ-hesabını bir kategori olarak okur. Bu kategoride formüller nesneler, ispat terimleri morfizmalardır. Ardından eşlemenin Lambek tarafından bulunan üçüncü yüzünü ifade eder. Sonraki bölümler bu kısma bağlı değildir.
 
 ## Kategoriler {#sec:cuho-link-f6 link=F6}
 
@@ -16,6 +16,4 @@ Bu kategoride $A \wedge B$ formülü, $A$ ile $B$'nin bir çarpımıdır. İzdü
 
 Demek ki ispat terimleri bir Kartezyen kapalı kategori oluşturur. Daha fazlası doğrudur: bu kategori, $p, q, r, \dots$ değişkenleri üzerindeki serbest Kartezyen kapalı kategoridir. Herhangi bir Kartezyen kapalı kategori ve her değişken için seçilmiş bir nesne verildiğinde, terimler kategorisinden, her değişkeni kendi nesnesine götüren ve son nesneyi, çarpımları ve üstel nesneleri koruyan tek bir funktör vardır. Ters yönde, her Kartezyen kapalı kategorinin bir iç dili vardır: nesneleri tiplerdir, morfizmaları terimlerdir ve denklemleri, bazı eklenmiş aksiyomlarla birlikte, tipli hesabın denklemleridir. Lambek ve Scott iki yönü ve kesin ifadeleri verir [@lambek1986].
 
-O hâlde eşlemenin üç yüzü vardır. Bir formül bir tip ve bir nesnedir. Bir ispat bir terim ve bir morfizmadır. İspatların normalleşmesi bir terimin normal biçiminin hesaplanmasıdır ve bu, iki terimin eşit morfizmalar olup olmadığına karar verir. İki türetim, ancak ve ancak terimleri βη-eşit ise aynı morfizmayı verir. Bunu normalleşme belirler. Böylece “bu iki ispat aynı ispat mı?” sorusunun kategoride bir yanıtı vardır. Tikel evetleme ve $\bot$, koçarpımlar ve bir başlangıç nesnesi ekler ve kategori bi-Kartezyen kapalı olur. @sec:cuho-normalization kısmındaki sıra değiştirme dönüşümleri o zaman, koçarpımların evrensel özelliklerinin zorunlu kıldığı denklemlerdir.
-
-Terimlerden keyfî Kartezyen kapalı kategorilere geçiş, sözdiziminden kurulmamış modeller verir. Nesneleri daha fazla yapıya sahip kümeler olan bir Kartezyen kapalı kategori, örneğin zincirlerin en küçük üst sınırlarına sahip kısmi sıralamalar, tipli λ-hesabının bir modelidir. Hesaba bir sabit nokta operatörü eklemek, kategoriden sabit noktalar ister. Bu, bu ciltte geliştirilmeyen gösterimsel anlambilimin fikridir.
+O hâlde eşlemenin üç yüzü vardır. Bir formül bir tip ve bir nesnedir. Bir ispat bir terim ve bir morfizmadır. İspatların normalleşmesi bir terimin normal biçiminin hesaplanmasıdır ve bu, iki terimin eşit morfizmalar olup olmadığına karar verir. Tikel evetleme ve $\bot$, koçarpımlar ve bir başlangıç nesnesi ekler ve kategori bi-Kartezyen kapalı olur. @sec:cuho-normalization kısmındaki sıra değiştirme dönüşümleri o zaman, koçarpımların evrensel özelliklerinin zorunlu kıldığı denklemlerdir.

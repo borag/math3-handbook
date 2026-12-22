@@ -1,12 +1,12 @@
 ---
 title: Döngüsüz bir hesap
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "b4108d88"
+source_hash: "be9ffcad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-LJ içindeki bir arama sonsuza kadar sürebilir ve @prop:cutel-decidable ispatı aramayı yalnızca $s \cdot 2^s$ gibi büyüyen bir sınırla durdurur. Bu kısım, Dyckhoff'un [@dyckhoff1992] G4ip hesabını verir. Aynı hesabı Hudelmaier de [@hudelmaier1993] bulmuştur. Bu hesapta her öncül, sonucundan küçüktür. G4ip içindeki bir arama her sekuentte durur; sınır ve döngü denetimi gerekmez. Lean'in `itauto` taktiğinin yürüttüğü arama da budur.
+LJ içindeki bir arama sonsuza kadar sürebilir ve @prop:cutel-decidable ispatı aramayı yalnızca $s \cdot 2^s$ gibi büyüyen bir sınırla durdurur. Bu kısım, Dyckhoff'un [@dyckhoff1992] G4ip hesabını verir. Aynı hesabı Hudelmaier de [@hudelmaier1993] bulmuştur. Bu hesapta her öncül, sonucundan küçüktür. G4ip içindeki bir arama her sekuentte durur; sınır ve döngü denetimi gerekmez.
 
 ## LJ nerede döngüye girer
 
@@ -45,7 +45,7 @@ Her kural için, bir öncülün kaybettiği ve kazandığı formülleri adlandı
 
 Sağ kurallar $C$'yi kaybeder ve onun parçalarını kazanır. $\mathrm{L}{\wedge}$ ve $\mathrm{L}{\vee}$ kuralları esas formülü kaybeder ve onun parçalarını kazanır. Her parça bütünden hafiftir. $\mathrm{L}0{\to}$ kuralı $p \to E$'yi kaybeder, $E$'yi kazanır. $\mathrm{L}{\wedge}{\to}$ kuralı, ağırlığı $w(A) + w(B) + w(E) + 3$ olan $(A \wedge B) \to E$'yi kaybeder ve ağırlığı $w(A) + w(B) + w(E) + 2$ olan $A \to (B \to E)$'yi kazanır. $\wedge$ ağırlığındaki $2$, işte burada gereklidir. $\mathrm{L}{\vee}{\to}$ kuralı, ağırlığı $w(A) + w(B) + w(E) + 2$ olan $(A \vee B) \to E$'yi kaybeder ve her biri daha hafif olan $A \to E$ ile $B \to E$'yi kazanır. $\mathrm{L}{\to}{\to}$ kuralının sol öncülü, ağırlığı $w(A) + w(B) + w(E) + 2$ olan $(A \to B) \to E$'yi ve $C$'yi kaybeder, $(A \to B) \to E$'den daha hafif olan $B \to E$ ile $A \to B$'yi kazanır. Sağ öncül $(A \to B) \to E$'yi kaybeder ve $E$'yi kazanır.
 
-$\prec$ bağıntısı sekuent ağırlıkları üzerinde iyi temellidir. Bir $S$ sekuentinden başlayan bir aramadaki bütün ağırlıklar, $S$ içindeki en büyük $n$ ağırlığını aşmaz, çünkü her kazanç bir kayıptan hafiftir. $\{1, \ldots, n\}$ içindeki sayılardan oluşan bir $M$ çoklu kümesini $(c_n, c_{n-1}, \ldots, c_1)$ vektörüne eşleyin; burada $c_k$, $M$ içindeki $k$ kopyalarının sayısıdır. $N \prec M$ ise ve çıkarılan en büyük eleman $k$ ise, $N$'de $k$'nin kopya sayısı $M$'dekinden azdır ve daha büyük her elemanın sayısı aynıdır. Bu yüzden $N$'nin vektörü sözlük sıralamasında daha küçüktür. $n$ doğal sayılık vektörler üzerindeki sözlük sıralamasında sonsuz azalan zincir yoktur; bu, $n$ üzerinde tümevarımla görülür: böyle bir zincirde ilk bileşen hiç artmaz, bu yüzden bir noktadan sonra sabit kalır ve o noktadan sonra öteki bileşenler, $n - 1$ sayılık vektörlerden oluşan sonsuz bir azalan zincir oluşturur. Demek ki bir dalda ağırlıkların sonsuz azalan zinciri yoktur.
+$\prec$ bağıntısı sekuent ağırlıkları üzerinde iyi temellidir. Bir $S$ sekuentinden başlayan bir aramadaki bütün ağırlıklar, $S$ içindeki en büyük $n$ ağırlığını aşmaz, çünkü her kazanç bir kayıptan hafiftir. $\{1, \ldots, n\}$ içindeki sayılardan oluşan bir $M$ çoklu kümesini $(c_n, c_{n-1}, \ldots, c_1)$ vektörüne eşleyin; burada $c_k$, $M$ içindeki $k$ kopyalarının sayısıdır. $N \prec M$ ise ve çıkarılan en büyük eleman $k$ ise, $N$'de $k$'nin kopya sayısı $M$'dekinden azdır ve daha büyük her elemanın sayısı aynıdır. Bu yüzden $N$'nin vektörü sözlük sıralamasında daha küçüktür. $n$ doğal sayılık vektörler üzerindeki sözlük sıralamasında sonsuz azalan zincir yoktur; bu, $n$ üzerinde tümevarımla görülür. Böyle bir zincirde ilk bileşen hiç artmaz, bu yüzden bir noktadan sonra sabit kalır. O noktadan sonra öteki bileşenler, $n - 1$ sayılık vektörlerden oluşan sonsuz bir azalan zincir oluşturur. Demek ki bir dalda ağırlıkların sonsuz azalan zinciri yoktur.
 
 Bir sekuentin arama ağacı sonlu dallanır: her düğümde denenecek sonlu sayıda kural ve esas formül vardır. Her dal sonludur, bu yüzden König lemması (@thm:psc-konig) gereğince ağaç sonludur ve arama durur.
 :::
@@ -64,7 +64,7 @@ Karşıt yön, [@dyckhoff1992] içindeki ana teoremdir ve burada ispatlamıyoruz
 
 ## İspatlayıcı
 
-İspatlayıcı, kuralları iş kazandıran bir sırayla dener. Bir kuralın sonucu türetilebilir olduğunda öncülleri de her zaman türetilebiliyorsa, kural *tersinirdir* ve arama onu uygulayıp bir daha geri dönmez. G4ip'te $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ ve $\mathrm{L}{\to}{\to}$ dışında her kural tersinirdir ve $\mathrm{L}{\to}{\to}$ kuralının sağ öncülü, sonucu türetilebilir olduğunda türetilebilirdir [@dyckhoff1992]. Yani yalnızca bu üç kural için ikinci bir deneme gerekir.
+İspatlayıcı, kuralları işi azaltan bir sırayla dener: arama, tersinir bir kuralı (@sec:cutel-structural) uygulayabilir ve bir daha geri dönmek zorunda kalmaz. G4ip'te $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ ve $\mathrm{L}{\to}{\to}$ dışında her kural tersinirdir ve $\mathrm{L}{\to}{\to}$ kuralının sağ öncülü, sonucu türetilebilir olduğunda türetilebilirdir [@dyckhoff1992]. Yani yalnızca bu üç kural için ikinci bir deneme gerekir.
 
 ::: algorithm alg:cutel-g4ip (G4ip içinde arama)
 Girdi: bir $\Gamma \Rightarrow C$ sekuenti. Çıktı: G4ip içinde bir türetim ya da aramanın başarısız olduğu bir dal.

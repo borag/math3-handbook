@@ -1,12 +1,12 @@
 ---
 title: Kesme elemesinin sonuçları
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "6a25e795"
+source_hash: "9e225c1f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kesmesiz bir türetim, son sekuentini formüllerinin parçalarından kurar, başka hiçbir şeyden kurmaz. Bu kısım dört sonuç çıkarır: alt formül özelliği, disjonksiyon özelliğiyle birlikte tutarlılık, karar verilebilirlik ve Craig'in interpolasyon teoremi. Bölüm 3 ilk üç sonucu normal ispat terimlerinden ispatlamıştı. Burada bu sonuçlar kuralların biçiminden çıkar ve ispatlar daha kısadır.
+Kesmesiz bir türetim, son sekuentini formüllerinin parçalarından kurar, başka hiçbir şeyden kurmaz. Bu kısım dört sonuç çıkarır: alt formül özelliği, disjonksiyon özelliğiyle birlikte tutarlılık, karar verilebilirlik ve Craig'in interpolasyon teoremi. Bölüm 3 ilk üç sonucu normal ispat terimlerinden ispatlamıştı. Burada bu sonuçlar kuralların biçiminden çıkar.
 
 ## Alt formül özelliği
 
@@ -15,14 +15,14 @@ LJ'deki bir türetimin her formülü, son sekuentinin bir formülünün alt form
 :::
 
 ::: proof
-LJ'nin her kuralı için, öncüllerin her formülü sonucun bir formülünün alt formülüdür: sağ kurallar ile $\wedge$ ve $\vee$ için sol kurallar bir formülü kendi parçalarıyla değiştirir. $\mathrm{L}{\to}$ kuralının öncüllerinde sağda $A$, solda $B$ vardır ve ikisi de $A \to B$'nin parçasıdır. Yükseklik üzerinde tümevarım, iddiayı bütün türetim için verir.
+LJ'nin her kuralı için, öncüllerin her formülü sonucun bir formülünün alt formülüdür. Sağ kurallar ile $\wedge$ ve $\vee$ için sol kurallar bir formülü kendi parçalarıyla değiştirir. $\mathrm{L}{\to}$ kuralının öncüllerinde sağda $A$, solda $B$ vardır ve ikisi de $A \to B$'nin parçasıdır. Yükseklik üzerinde tümevarım, iddiayı bütün türetim için verir.
 :::
 
-@thm:cutel-hauptsatz ile birlikte, LJ + Cut'ta türetilebilen bir sekuentin, her formülü son sekuentin bir alt formülü olan bir türetimi vardır. Lemmalarla yapılan bir ispatın her zaman doğrudan bir ispatla değiştirilebilmesi bu anlama gelir.
+@thm:cutel-hauptsatz ile birlikte, LJ + Cut'ta türetilebilen bir sekuentin, her formülü son sekuentin bir alt formülü olan bir türetimi vardır.
 
 ## Tutarlılık ve disjonksiyon özelliği
 
-$\Rightarrow \bot$ sekuenti LJ + Cut'ta türetilemez. @thm:cutel-hauptsatz gereğince LJ'de türetilebilir olurdu, oysa LJ'nin hiçbir kuralı $\Rightarrow \bot$ ile bitmez: bir aksiyom ve $\mathrm{L}{\bot}$ solda bir formül ister, bir sol kural üzerinde işleyeceği bir formül ister, bir sağ kural da sağda bileşik bir formül üretir. Dolayısıyla LJ + Cut tutarlıdır ve @thm:cutel-translation gereğince sezgici doğal çıkarım da tutarlıdır.
+$\Rightarrow \bot$ sekuenti LJ + Cut'ta türetilemez. Türetilebilseydi @thm:cutel-hauptsatz gereğince LJ'de de türetilebilir olurdu. Ama LJ'nin hiçbir kuralı $\Rightarrow \bot$ ile bitmez. Bir aksiyom ve $\mathrm{L}{\bot}$ solda bir formül ister, bir sol kural üzerinde işleyeceği bir formül ister, bir sağ kural da sağda bileşik bir formül üretir. Dolayısıyla LJ + Cut tutarlıdır ve @thm:cutel-translation gereğince sezgici doğal çıkarım da tutarlıdır.
 
 ::: proposition prop:cutel-disjunction (Disjonksiyon özelliği)
 $\Rightarrow A \vee B$ sekuenti LJ + Cut'ta türetilebiliyorsa, $\Rightarrow A$ ya da $\Rightarrow B$ türetilebilir.
@@ -47,16 +47,14 @@ Bir $S$ sekuenti seçelim. $\mathrm{Sub}$, formüllerinin alt formüllerinin kü
 
 $h^*(\Gamma \Rightarrow C)$ değeri yalnızca $\Gamma$'nın formül kümesine ve $C$'ye bağlıdır, kopya sayısına bağlı değildir. Gerçekten, $\Gamma$ ve $\Gamma'$ aynı formülleri içeriyorsa, daraltma $\Gamma$'yı formüllerinin kümesine götürür, zayıflatma da bu kümeyi $\Gamma'$'ye götürür ve ikisi de yüksekliği korur (@lem:cutel-weaken, @thm:cutel-admissible).
 
-Şimdi türetilebilir her $T$ sekuenti için, $h^*(T)$ üzerinde tümevarımla bir $e(T)$ türetimi kuralım: $T$'nin en küçük yükseklikli bir türetimini alın ve son kuralının her $T'$ öncülünün türetimini $e(T')$ ile değiştirin. $h^*(T') \leq h^*(T) - 1$ olduğundan tümevarım, $e(T)$'nin yüksekliğinin $h^*(T)$ olduğunu ve $e(T)$'nin her dalı boyunca $h^*$ değerinin her adımda kesin biçimde azaldığını gösterir. Bu yüzden bir daldaki iki sekuentin $h^*$ değerleri farklıdır, dolayısıyla soldaki formül kümesi ya da sağdaki formül bakımından farklıdırlar. En çok $2^s$ küme ve $s$ sağ taraf vardır, bu yüzden bir dalda en çok $s \cdot 2^s$ sekuent bulunur ve $h^*(S) \leq s \cdot 2^s$ olur.
+Şimdi türetilebilir her $T$ sekuenti için, $h^*(T)$ üzerinde tümevarımla bir $e(T)$ türetimi kuralım. $T$'nin en küçük yükseklikli bir türetimini alın ve son kuralının her $T'$ öncülünün türetimini $e(T')$ ile değiştirin. $h^*(T') \leq h^*(T) - 1$ olduğundan tümevarım, $e(T)$'nin yüksekliğinin $h^*(T)$ olduğunu ve $e(T)$'nin her dalı boyunca $h^*$ değerinin her adımda kesin biçimde azaldığını gösterir. Bu yüzden bir daldaki iki sekuentin $h^*$ değerleri farklıdır, dolayısıyla soldaki formül kümesi ya da sağdaki formül bakımından farklıdırlar. En çok $2^s$ küme ve $s$ sağ taraf vardır, bu yüzden bir dalda en çok $s \cdot 2^s$ sekuent bulunur ve $h^*(S) \leq s \cdot 2^s$ olur.
 
 Demek ki $S$ ancak ve ancak yüksekliği en çok $s \cdot 2^s$ olan bir türetimi varsa türetilebilirdir. Her sekuent, kuralların sonlu sayıda örneğinin sonucudur, bu yüzden böyle türetimler sonlu sayıdadır ve hepsini tarayan bir arama soruya karar verir.
 :::
 
-Sınır büyüktür ve verdiği arama yavaştır. @sec:cutel-g4ip kısmı, her aramanın kendiliğinden durduğu bir hesap verir.
-
 ## İnterpolasyon
 
-$A \to B$ klasik mantığın bir totolojisiyse ve $A$ ile $B$ bazı atomları paylaşıyorsa, paylaşılan atomlardan kurulu öyle bir $I$ formülü vardır ki $A \to I$ ve $I \to B$ totolojidir: $I$ olarak, “$A$'nın $B$'de bulunmayan atomlarına $A$'yı doğru yapan bir atama vardır” diyen formülü alın. Bu formül, sonlu sayıdaki seçim üzerinden $\vee$ ile yazılır. Craig teoremi yüklem mantığı için kesmesiz bir hesapla ispatladı [@craig1957]. Sezgici mantıkta doğruluk tabloları kullanılamaz, ama kesmesiz türetim formülü verir.
+$A \to B$ klasik mantığın bir totolojisiyse ve $A$ ile $B$ bazı atomları paylaşıyorsa, paylaşılan atomlardan kurulu öyle bir $I$ formülü vardır ki $A \to I$ ve $I \to B$ totolojidir. $I$ olarak, “$A$'nın $B$'de bulunmayan atomlarına $A$'yı doğru yapan bir atama vardır” diyen formülü alın. Bu formül, sonlu sayıdaki seçim üzerinden $\vee$ ile yazılır. Craig teoremi yüklem mantığı için kesmesiz bir hesapla ispatladı [@craig1957]. Sezgici mantıkta doğruluk tabloları kullanılamaz, ama kesmesiz türetim formülü verir.
 
 ::: theorem thm:cutel-interpolation (Craig interpolasyonu)
 $\Gamma_1, \Gamma_2 \Rightarrow C$ LJ'de türetilebilir olsun. O zaman öyle bir $I$ formülü vardır ki $\Gamma_1 \Rightarrow I$ ve $\Gamma_2, I \Rightarrow C$ LJ'de türetilebilir ve $I$'nın her atomu hem $\Gamma_1$'de hem de $\Gamma_2, C$'de bulunur. Özel olarak, $A \Rightarrow B$ türetilebiliyorsa, $A \Rightarrow I$ ve $I \Rightarrow B$ türetilebilir olan ve atomları hem $A$'da hem $B$'de bulunan bir $I$ formülü vardır.
@@ -75,7 +73,7 @@ Sol tarafın $\Gamma_1$ ve $\Gamma_2$ diye bütün bölünüşleri için aynı a
 
 *2. parçadaki $A \to B$ üzerinde $\mathrm{L}{\to}$.* Sol öncül $\Gamma, A \to B \Rightarrow A$, aynı bölünmeyle, $\Gamma_1 \Rightarrow J$ ve $\Gamma_2, J \Rightarrow A$ olan bir $J$ verir. Sağ öncül, $B$ 2. parçada olacak biçimde, $\Gamma_1 \Rightarrow K$ ve $\Gamma_2', B, K \Rightarrow C$ olan bir $K$ verir. Burada $\Gamma_2 = \Gamma_2', A \to B$ alınmıştır. $I = J \wedge K$ alın. O zaman $\Gamma_1 \Rightarrow J \wedge K$ olur ve $\Gamma_2, J \wedge K \Rightarrow C$, yukarıdaki iki sekuentin zayıflatılmış hâllerine $\mathrm{L}{\wedge}$ ve $A \to B$ üzerinde $\mathrm{L}{\to}$ uygulanarak çıkar.
 
-*1. parçadaki $A \to B$ üzerinde $\mathrm{L}{\to}$.* Burada sol öncülün sağında $A$ vardır ve $A$ 1. parçadan geldiği için bölünmeyi öbür yoldan yaparız: $\Gamma_2$ ilk parça olarak alındığında, $\Gamma_2 \Rightarrow J$ ve $\Gamma_1, J \Rightarrow A$ olan bir $J$ verir. Sağ öncül, $B$ 1. parçada olacak biçimde, $\Gamma_1', B \Rightarrow K$ ve $\Gamma_2, K \Rightarrow C$ olan bir $K$ verir. Burada $\Gamma_1 = \Gamma_1', A \to B$ alınmıştır. $I = J \to K$ alın. $\Gamma_1 \Rightarrow J \to K$ için $\mathrm{R}{\to}$ uygulayın, sonra $\Gamma_1, J \Rightarrow A$ ve $\Gamma_1', J, B \Rightarrow K$ sekuentlerine $A \to B$ üzerinde $\mathrm{L}{\to}$ uygulayın. $\Gamma_2, J \to K \Rightarrow C$ için $J \to K$ üzerinde $\mathrm{L}{\to}$ kuralını $\Gamma_2, J \to K \Rightarrow J$ (zayıflatmayla $\Gamma_2 \Rightarrow J$'den) ve $\Gamma_2, K \Rightarrow C$ sekuentlerine uygulayın. $J$'nin atomları $\Gamma_2$'de ve $\Gamma_1, A$'da bulunur, yani $\Gamma_1$'dedir. $K$'nin atomları ise $\Gamma_1$'de ve $\Gamma_2, C$'de bulunur.
+*1. parçadaki $A \to B$ üzerinde $\mathrm{L}{\to}$.* Burada sol öncülün sağında $A$ vardır ve $A$ 1. parçadan geldiği için bölünmeyi öbür yoldan yaparız. $\Gamma_2$ ilk parça olarak alındığında, $\Gamma_2 \Rightarrow J$ ve $\Gamma_1, J \Rightarrow A$ olan bir $J$ verir. Sağ öncül, $B$ 1. parçada olacak biçimde, $\Gamma_1', B \Rightarrow K$ ve $\Gamma_2, K \Rightarrow C$ olan bir $K$ verir. Burada $\Gamma_1 = \Gamma_1', A \to B$ alınmıştır. $I = J \to K$ alın. $\Gamma_1 \Rightarrow J \to K$ için $\mathrm{R}{\to}$ uygulayın, sonra $\Gamma_1, J \Rightarrow A$ ve $\Gamma_1', J, B \Rightarrow K$ sekuentlerine $A \to B$ üzerinde $\mathrm{L}{\to}$ uygulayın. $\Gamma_2, J \to K \Rightarrow C$ için $J \to K$ üzerinde $\mathrm{L}{\to}$ kuralını $\Gamma_2, J \to K \Rightarrow J$ (zayıflatmayla $\Gamma_2 \Rightarrow J$'den) ve $\Gamma_2, K \Rightarrow C$ sekuentlerine uygulayın. $J$'nin atomları $\Gamma_2$'de ve $\Gamma_1, A$'da bulunur, yani $\Gamma_1$'dedir. $K$'nin atomları ise $\Gamma_1$'de ve $\Gamma_2, C$'de bulunur.
 
 Son iddia için $\Gamma_1 = A$ alın ve $\Gamma_2$'yi boş bırakın.
 :::

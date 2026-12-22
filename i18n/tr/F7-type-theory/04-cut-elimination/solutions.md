@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/04-cut-elimination/solutions.md
-source_hash: "994dbede"
+source_hash: "a6186568"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -188,11 +188,11 @@ Terimde $h$, $\neg\neg A \to A$ önermesini çürütür. $\bot$'ye ulaşmak içi
 
 ::: solution exr:cutel-lk-tautology
 1. $\mathrm{R}{\vee}$ kuralı $\Rightarrow p \to q, q \to p$ verir. $p \to q$ üzerinde $\mathrm{R}{\to}$ kuralı $p \Rightarrow q, q \to p$ verir ve $q \to p$ üzerinde $\mathrm{R}{\to}$ kuralı bir aksiyom olan $p, q \Rightarrow q, p$ verir. `seq -lk` aynı dört kuralı yazdırır.
-2. LJ, $\Rightarrow (p \to q) \vee (q \to p)$ sekuentini türetseydi, @prop:cutel-disjunction gereğince $\Rightarrow p \to q$ ya da $\Rightarrow q \to p$ sekuentini türetirdi. $p = 1$, $q = 0$ ataması birincisini, $p = 0$, $q = 1$ ataması ikincisini çürütür. LJ yalnızca her atamada sağlanan sekuentleri türetir, çünkü LJ'nin her kuralı, bir atamada sağlanan öncüllerden o atamada sağlanan bir sonuç çıkarır. Yani LJ formülü türetmez. `seq -prove` onun üzerinde $\Rightarrow (p \to q) \vee (q \to p)$, $\Rightarrow p \to q$, $p \Rightarrow q$ dalıyla başarısız olur.
+2. LJ, $\Rightarrow (p \to q) \vee (q \to p)$ sekuentini türetseydi, @prop:cutel-disjunction gereğince $\Rightarrow p \to q$ ya da $\Rightarrow q \to p$ sekuentini türetirdi. $p = 1$, $q = 0$ ataması birincisini, $p = 0$, $q = 1$ ataması ikincisini çürütür. Ama LJ yalnızca her atamada sağlanan sekuentleri türetir, çünkü LJ'nin her kuralı, bir atamada sağlanan öncüllerden o atamada sağlanan bir sonuç çıkarır. Yani LJ formülü türetmez. `seq -prove` onun üzerinde $\Rightarrow (p \to q) \vee (q \to p)$, $\Rightarrow p \to q$, $p \Rightarrow q$ dalıyla başarısız olur.
 :::
 
 ::: solution exr:cutel-admissible-proof
-1. Her madde, 1. maddedeki gibi, verilen $d$ türetiminin $h$ yüksekliği üzerinden tümevarımla yapılır. $d$'nin son kuralı söz konusu formüle etki etmiyorsa, her öncül onu aynı yerde içerir (bir sol kural yalnızca ana formülünü kaldırır ve $\mathrm{L}{\to}$ kuralının sol öncülü hiçbir şey kaldırmaz; bir sağ kural sol tarafı korur). Bu yüzden tümevarım hipotezi öncüllere uygulanır ve aynı kural işi bitirir. Atomu ya da $\bot$'si söz konusu formül olmayan bir aksiyom ya da $\mathrm{L}{\bot}$, aksiyom ya da $\mathrm{L}{\bot}$ olarak kalır. Yeni durumlar:
+1. Her madde, 1. maddedeki gibi, verilen $d$ türetiminin $h$ yüksekliği üzerinden tümevarımla yapılır. $d$'nin son kuralı söz konusu formüle etki etmiyorsa, her öncül onu aynı yerde içerir (bir sol kural yalnızca esas formülünü kaldırır ve $\mathrm{L}{\to}$ kuralının sol öncülü hiçbir şey kaldırmaz; bir sağ kural sol tarafı korur). Bu yüzden tümevarım hipotezi öncüllere uygulanır ve aynı kural işi bitirir. Atomu ya da $\bot$'si söz konusu formül olmayan bir aksiyom ya da $\mathrm{L}{\bot}$, aksiyom ya da $\mathrm{L}{\bot}$ olarak kalır. Yeni durumlar:
 
    - 2. madde: son kural $A \vee B$ üzerinde $\mathrm{L}{\vee}$ ise, öncülleri istenen iki sekuenttir.
    - 3. madde: son kural $A \to B$ üzerinde $\mathrm{L}{\to}$ ise, sağ öncülü $\Gamma, B \Rightarrow C$ olur.
@@ -230,7 +230,7 @@ Terimde $h$, $\neg\neg A \to A$ önermesini çürütür. $\bot$'ye ulaşmak içi
 :::
 
 ::: solution exr:cutel-dyckhoff1992
-1. Bir sekuentin bağlaçlarını, her iki tarafta, sayın. LJ$^-$ kurallarının her birinin öncüllerinde sonuçtakinden daha az bağlaç vardır: sağ kurallar ile $\mathrm{L}{\wedge}$, $\mathrm{L}{\vee}$ bir bağlaç kaldırır; yeni kural ise sol öncülde $A \to B$ ile $C$ yerine $A$ koyar ve sağ öncülde $A \to B$ yerine $B$ koyar. Böylece her dalın uzunluğu en çok son sekuentin bağlaç sayısı kadardır ve arama durur.
+1. Bir sekuentin bağlaçlarını, her iki tarafta, sayın. LJ$^-$ kurallarının her birinin öncüllerinde sonuçtakinden daha az bağlaç vardır. Sağ kurallar ile $\mathrm{L}{\wedge}$, $\mathrm{L}{\vee}$ bir bağlaç kaldırır; yeni kural ise sol öncülde $A \to B$ ile $C$ yerine $A$ koyar ve sağ öncülde $A \to B$ yerine $B$ koyar. Böylece her dalın uzunluğu en çok son sekuentin bağlaç sayısı kadardır ve arama durur.
 2. $\Rightarrow \neg\neg(p \vee \neg p)$ türetimi, sol taraf boş olduğu için $\mathrm{R}{\to}$ ile bitmelidir; yani $\neg(p \vee \neg p) \Rightarrow \bot$ gerekir. Bunun tek kuralı, $(p \vee \neg p) \to \bot$ üzerindeki yeni kuraldır ve sol öncülü $\Rightarrow p \vee \neg p$ olur. Bu da hiçbir kuralın vermediği $\Rightarrow p$ ya da onun için $p \Rightarrow \bot$ isteyen $\Rightarrow \neg p$ ister; $p \Rightarrow \bot$ sekuentini de hiçbir kural vermez. Yani LJ$^-$ bu sekuenti türetmez. LJ türetir, çünkü formülün Bölüm 3'te kapalı bir terimi vardır ve @thm:cutel-translation uygulanır.
 3. `seq -prove "¬¬(p ∨ ¬p)"` şunu verir:
 

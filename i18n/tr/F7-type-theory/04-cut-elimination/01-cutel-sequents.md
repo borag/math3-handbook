@@ -1,12 +1,12 @@
 ---
 title: Sekuentler
 source: content/F7-type-theory/04-cut-elimination/01-cutel-sequents.md
-source_hash: "0097270c"
+source_hash: "82d0d3cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Doğal çıkarımda bir kural türetimin altında işler ve bir eleme bir formülü yukarıdan parçalar: ${\wedge}\mathrm{E}$ kuralı, büyük olabilen bir $A \wedge B$ türetiminden $A$'yı türetir. Gentzen, her kuralın bir formül kurduğu ve hiçbirinin bir formülü parçalamadığı bir hesap istedi. Girişleri olduğu gibi tuttu ve elemeleri, bir varsayımda bir bağlaç getiren kurallara dönüştürdü. Bunun için bir türetim satırının varsayımlarını sıralaması gerekir ve böyle bir satır bir sekuenttir.
+Doğal çıkarımda bir eleme bir formülü yukarıdan parçalar: ${\wedge}\mathrm{E}$ kuralı, büyük olabilen bir $A \wedge B$ türetiminden $A$'yı türetir. Gentzen, her kuralın bir formül kurduğu bir hesap istedi. Girişleri tuttu ve elemeleri, bir varsayımda bir bağlaç getiren kurallara dönüştürdü. Bu yüzden bir türetim satırının varsayımlarını sıralaması gerekir ve böyle bir satır bir sekuenttir.
 
 ## Sekuentler ve LJ kuralları
 
@@ -27,9 +27,9 @@ $$ \dfrac{\Gamma, A \Rightarrow B}{\Gamma \Rightarrow A \to B}\ \mathrm{R}{\to} 
 Çizginin üstündeki sekuentler *öncüller*, altındaki ise *sonuçtur*. Bir sol kuralda sonuçtaki $A \wedge B$, $A \vee B$ ya da $A \to B$ formülü *esas formüldür* ve kural onun *üzerinde işler*. Bir sağ kuralda sonucun sağ tarafı esastır. $\Gamma$ çoklu kümesi *bağlamdır*. *Türetim*, her sekuentin ve onun hemen üstündeki sekuentlerin bir kuralın örneği olduğu sonlu bir sekuent ağacıdır. Türetim, kökündeki sekuentin, yani *son sekuentin* türetimidir. Bir sekuentin bir türetimi varsa sekuent *LJ'de türetilebilirdir*.
 :::
 
-Sağ kurallar, varsayımları sola yazılmış olarak doğal çıkarımın giriş kurallarıdır. Sol kurallar elemelerin işini yapar: $\mathrm{L}{\wedge}$, $A$ ve $B$'den çıkan her şeyin $A \wedge B$'den de çıktığını söyler. $\mathrm{L}{\to}$ ise $\Gamma$, $A$'yı veriyorsa $A \to B$'nin yerine $B$ konabileceğini söyler. $\mathrm{L}{\to}$'nun sol öncülü $A \to B$'yi tutar ve başka hiçbir öncül esas formülünü tutmaz. Bunun bir arama için neden önemli olduğunu @sec:cutel-g4ip gösterir.
+Sağ kurallar, varsayımları sola yazılmış olarak doğal çıkarımın giriş kurallarıdır. Sol kurallar elemelerin işini yapar. $\mathrm{L}{\wedge}$ kuralı, $A$ ve $B$'den çıkan her şeyin $A \wedge B$'den de çıktığını söyler. $\mathrm{L}{\to}$ ise $\Gamma$, $A$'yı veriyorsa $A \to B$'nin yerine $B$ konabileceğini söyler. $\mathrm{L}{\to}$'nun sol öncülü $A \to B$'yi tutar ve başka hiçbir öncül esas formülünü tutmaz. Bunun bir arama için neden önemli olduğunu @sec:cutel-g4ip gösterir.
 
-Gentzen'in kendi LJ'sinde daha çok kural vardı: sol tarafa bir formül ekleyen, onun ikinci kopyasını çıkaran ya da formüllerin sırasını değiştiren kurallar [@gentzen1935]. Yukarıdaki hesapta bunların hiçbiri yoktur. Sıra ortadan kalkmıştır, çünkü $\Gamma$ bir çoklu kümedir. Diğer ikisinin kural olmadan yapılabileceğini @sec:cutel-structural gösterir. Hesabın bu biçimi Kleene'nin G3 hesabına dayanır [@kleene1952] ve [@troelstra2000] içinde G3ip diye adlandırılır. Biz ona LJ adını veriyoruz.
+Gentzen'in kendi LJ'sinde sol tarafa bir formül ekleyen, onun ikinci kopyasını çıkaran ya da formüllerin sırasını değiştiren kurallar da vardı [@gentzen1935]. Burada sıra ortadan kalkmıştır, çünkü $\Gamma$ bir çoklu kümedir. Diğer ikisinin kural olmadan yapılabileceğini @sec:cutel-structural gösterir. Hesabın bu biçimi Kleene'nin G3 hesabına dayanır [@kleene1952] ve [@troelstra2000] içinde G3ip diye adlandırılır. Biz ona LJ adını veriyoruz.
 
 İşte $p \wedge q \Rightarrow q \wedge p$ sekuentinin bir türetimi:
 $$ \dfrac{\dfrac{\dfrac{}{p, q \Rightarrow q}\ \mathrm{Ax} \qquad \dfrac{}{p, q \Rightarrow p}\ \mathrm{Ax}}{p, q \Rightarrow q \wedge p}\ \mathrm{R}{\wedge}}{p \wedge q \Rightarrow q \wedge p}\ \mathrm{L}{\wedge} $$
@@ -100,7 +100,7 @@ L∧   p ∧ q ⇒ q ∧ p
 Ax at q ⇒ p: the right side is not an atom of the left side
 ```
 
-İlk denetim hata döndürmez ve Go bunu `<nil>` olarak yazdırır. İkincisi en üstte başarısız olur, çünkü denetleyici önce öncülleri sınar. Türetimleri bulan ispatlayıcıyı @sec:cutel-g4ip verir ve onun `seq -prove` komutu bunları aynı biçimde yazdırır.
+İlk denetim hata döndürmez ve Go bunu `<nil>` olarak yazdırır. İkincisi en üstte başarısız olur, çünkü denetleyici önce öncülleri sınar.
 
 ::: check chk:cutel-sequents
 1. LJ'de $\Rightarrow p \to (q \to p)$ için bir türetim verin.
