@@ -11674,6 +11674,7 @@
   term:
     en: weak derivative
     vi: đạo hàm yếu
+    tr: zayıf türev
   forms:
     en: [weak derivatives]
     vi: [các đạo hàm yếu]
@@ -11684,6 +11685,7 @@
   term:
     en: Sobolev space on an open set
     vi: không gian Sobolev trên tập mở
+    tr: açık küme üzerinde Sobolev uzayı
   forms:
     en: [Sobolev spaces on open sets, Sobolev spaces on an open set]
     vi: [các không gian Sobolev trên tập mở]
@@ -11694,6 +11696,7 @@
   term:
     en: Sobolev space with zero boundary values
     vi: không gian Sobolev với giá trị biên bằng không
+    tr: sınır değerleri sıfır olan Sobolev uzayı
   forms:
     en: [Sobolev spaces with zero boundary values]
     vi: [các không gian Sobolev với giá trị biên bằng không]
@@ -11704,6 +11707,7 @@
   term:
     en: Meyers-Serrin theorem
     vi: định lý Meyers-Serrin
+    tr: Meyers-Serrin teoremi
   home: N11/01-sobolev-spaces/04-esb-density
   prerequisites: [sobolev-space-domain, mollifier]
   mathlib: none
@@ -11711,6 +11715,7 @@
   term:
     en: bi-Lipschitz map
     vi: ánh xạ song Lipschitz
+    tr: bi-Lipschitz dönüşüm
   forms:
     en: [bi-Lipschitz maps, bi-Lipschitz]
     vi: [các ánh xạ song Lipschitz, song Lipschitz]
@@ -11721,6 +11726,7 @@
   term:
     en: Lipschitz domain
     vi: miền Lipschitz
+    tr: Lipschitz bölgesi
   forms:
     en: [Lipschitz domains]
     vi: [các miền Lipschitz]
@@ -11731,6 +11737,7 @@
   term:
     en: extension operator
     vi: toán tử thác triển
+    tr: genişletme operatörü
   forms:
     en: [extension operators]
     vi: [các toán tử thác triển]
@@ -11741,6 +11748,7 @@
   term:
     en: trace operator
     vi: toán tử vết
+    tr: iz operatörü
   forms:
     en: [trace operators]
     vi: [các toán tử vết]
@@ -11751,6 +11759,7 @@
   term:
     en: boundary trace
     vi: vết trên biên
+    tr: sınır izi
   forms:
     en: [boundary traces]
     vi: [các vết trên biên]
@@ -11762,6 +11771,7 @@
   term:
     en: Sobolev exponent
     vi: số mũ Sobolev
+    tr: Sobolev üssü
   forms:
     en: [Sobolev exponents]
     vi: [các số mũ Sobolev]
@@ -11772,6 +11782,7 @@
   term:
     en: Loomis-Whitney inequality
     vi: bất đẳng thức Loomis-Whitney
+    tr: Loomis-Whitney eşitsizliği
   home: N11/02-sobolev-embeddings/02-esm-sobolev
   prerequisites: [lp-space]
   mathlib: MeasureTheory.lintegral_mul_prod_lintegral_pow_le
@@ -11779,6 +11790,7 @@
   term:
     en: Gagliardo-Nirenberg-Sobolev inequality
     vi: bất đẳng thức Gagliardo-Nirenberg-Sobolev
+    tr: Gagliardo-Nirenberg-Sobolev eşitsizliği
   forms:
     en: ["Sobolev's inequality"]
     vi: [bất đẳng thức Sobolev]
@@ -11789,6 +11801,7 @@
   term:
     en: Riesz potential
     vi: thế vị Riesz
+    tr: Riesz potansiyeli
   forms:
     en: [Riesz potentials]
     vi: [các thế vị Riesz]
@@ -11799,6 +11812,7 @@
   term:
     en: Morrey's inequality
     vi: bất đẳng thức Morrey
+    tr: Morrey eşitsizliği
   home: N11/02-sobolev-embeddings/03-esm-morrey
   prerequisites: [riesz-potential, holder-continuous]
   mathlib: none
@@ -11806,6 +11820,7 @@
   term:
     en: Rellich-Kondrachov theorem
     vi: định lý Rellich-Kondrachov
+    tr: Rellich-Kondrachov teoremi
   home: N11/02-sobolev-embeddings/05-esm-compactness
   prerequisites: [gagliardo-nirenberg-sobolev-inequality, morrey-inequality, compact-operator]
   mathlib: none
@@ -11813,6 +11828,7 @@
   term:
     en: Poincaré-Wirtinger inequality
     vi: bất đẳng thức Poincaré-Wirtinger
+    tr: Poincaré-Wirtinger eşitsizliği
   home: N11/02-sobolev-embeddings/06-esm-poincare
   prerequisites: [rellich-kondrachov-theorem]
   mathlib: none
@@ -11820,6 +11836,7 @@
   term:
     en: Trudinger's inequality
     vi: bất đẳng thức Trudinger
+    tr: Trudinger eşitsizliği
   home: N11/02-sobolev-embeddings/07-esm-limit
   prerequisites: [riesz-potential]
 
@@ -11986,6 +12003,7 @@
   term:
     en: divergence form
     vi: dạng divergence
+    tr: diverjans biçimi
   home: N11/03-weak-solutions/02-ewk-definition
   prerequisites: [elliptic-pde, divergence]
   mathlib: none
@@ -11993,6 +12011,7 @@
   term:
     en: uniformly elliptic
     vi: eliptic đều
+    tr: düzgün eliptik
   home: N11/03-weak-solutions/02-ewk-definition
   prerequisites: [divergence-form-operator, quadratic-form]
   mathlib: none
@@ -12000,6 +12019,7 @@
   term:
     en: weak solution
     vi: nghiệm yếu
+    tr: zayıf çözüm
   forms:
     en: [weak solutions]
     vi: [các nghiệm yếu]
@@ -12010,6 +12030,7 @@
   term:
     en: transmission condition
     vi: điều kiện truyền qua
+    tr: geçiş koşulu
   forms:
     en: [transmission conditions]
     vi: [các điều kiện truyền qua]
@@ -12020,6 +12041,7 @@
   term:
     en: negative Sobolev space
     vi: không gian Sobolev cấp âm
+    tr: negatif mertebeli Sobolev uzayı
   forms:
     en: [negative Sobolev spaces]
     vi: [các không gian Sobolev cấp âm]
@@ -12030,6 +12052,7 @@
   term:
     en: natural boundary condition
     vi: điều kiện biên tự nhiên
+    tr: doğal sınır koşulu
   forms:
     en: [natural boundary conditions]
     vi: [các điều kiện biên tự nhiên]
@@ -12040,6 +12063,7 @@
   term:
     en: biharmonic equation
     vi: phương trình song điều hòa
+    tr: biharmonik denklem
   forms:
     en: [biharmonic equations]
     vi: [các phương trình song điều hòa]
@@ -12050,6 +12074,7 @@
   term:
     en: finite element method
     vi: phương pháp phần tử hữu hạn
+    tr: sonlu elemanlar yöntemi
   forms:
     en: [finite element methods, finite elements]
     vi: [các phương pháp phần tử hữu hạn, phần tử hữu hạn]
@@ -12060,6 +12085,7 @@
   term:
     en: difference quotient method
     vi: phương pháp tỉ sai phân
+    tr: fark bölümü yöntemi
   forms:
     en: [difference quotient methods]
     vi: [các phương pháp tỉ sai phân]
@@ -12070,6 +12096,7 @@
   term:
     en: "Caccioppoli's inequality"
     vi: bất đẳng thức Caccioppoli
+    tr: Caccioppoli eşitsizliği
   forms:
     en: [Caccioppoli inequality]
     vi: [các bất đẳng thức Caccioppoli]
@@ -12080,6 +12107,7 @@
   term:
     en: interior regularity
     vi: tính chính quy bên trong
+    tr: iç düzenlilik
   home: N11/04-l2-regularity/04-edq-interior
   prerequisites: [difference-quotient-sobolev, caccioppoli-inequality]
   mathlib: none
@@ -12087,6 +12115,7 @@
   term:
     en: boundary regularity
     vi: tính chính quy tới biên
+    tr: sınır düzenliliği
   home: N11/04-l2-regularity/05-edq-boundary
   prerequisites: [interior-regularity, boundary-trace]
   mathlib: none
@@ -12094,6 +12123,7 @@
   term:
     en: corner singularity
     vi: kỳ dị tại góc
+    tr: köşe tekilliği
   forms:
     en: [corner singularities]
     vi: [các kỳ dị tại góc]
@@ -12104,6 +12134,7 @@
   term:
     en: Aubin-Nitsche duality
     vi: đối ngẫu Aubin-Nitsche
+    tr: Aubin-Nitsche dualitesi
   home: N11/04-l2-regularity/08-edq-fem
   prerequisites: [finite-element-method, interior-regularity]
   mathlib: none
@@ -12112,6 +12143,7 @@
   term:
     en: nondivergence form
     vi: dạng không divergence
+    tr: diverjans dışı biçim
   home: N11/05-maximum-principles/02-emx-weak
   prerequisites: [divergence-form-operator]
   mathlib: none
@@ -12119,6 +12151,7 @@
   term:
     en: subsolution
     vi: nghiệm dưới
+    tr: alt çözüm
   forms:
     en: [subsolutions]
     vi: [các nghiệm dưới]
@@ -12129,6 +12162,7 @@
   term:
     en: supersolution
     vi: nghiệm trên
+    tr: üst çözüm
   forms:
     en: [supersolutions]
     vi: [các nghiệm trên]
@@ -12139,6 +12173,7 @@
   term:
     en: maximum principle for elliptic operators
     vi: nguyên lý cực đại cho toán tử eliptic
+    tr: eliptik operatörler için maksimum ilkesi
   forms:
     en: [maximum principles for elliptic operators]
     vi: [các nguyên lý cực đại cho toán tử eliptic]
@@ -12149,6 +12184,7 @@
   term:
     en: comparison principle
     vi: nguyên lý so sánh
+    tr: karşılaştırma ilkesi
   forms:
     en: [comparison principles]
     vi: [các nguyên lý so sánh]
@@ -12159,6 +12195,7 @@
   term:
     en: "Bernstein's gradient method"
     vi: phương pháp gradient Bernstein
+    tr: Bernstein gradyan yöntemi
   home: N11/05-maximum-principles/06-emx-bernstein
   prerequisites: [maximum-principle-elliptic]
   mathlib: none
@@ -12166,6 +12203,7 @@
   term:
     en: method of moving planes
     vi: phương pháp mặt phẳng di động
+    tr: hareketli düzlemler yöntemi
   forms:
     en: [moving planes]
     vi: [mặt phẳng di động]
@@ -12176,6 +12214,7 @@
   term:
     en: monotone iteration
     vi: phép lặp đơn điệu
+    tr: monoton yineleme
   forms:
     en: [monotone iterations]
     vi: [các phép lặp đơn điệu]
@@ -12187,6 +12226,7 @@
   term:
     en: Hölder space
     vi: không gian Hölder
+    tr: Hölder uzayı
   forms:
     en: [Hölder spaces]
     vi: [các không gian Hölder]
@@ -12197,6 +12237,7 @@
   term:
     en: "Campanato's characterization"
     vi: cách đặc trưng Campanato
+    tr: Campanato karakterizasyonu
   home: N11/06-schauder-estimates/03-esc-campanato
   prerequisites: [holder-space, lp-space]
   mathlib: none
@@ -12204,6 +12245,7 @@
   term:
     en: freezing the coefficients
     vi: đóng băng hệ số
+    tr: katsayıları dondurma
   home: N11/06-schauder-estimates/05-esc-interior
   prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
   mathlib: none
@@ -12211,6 +12253,7 @@
   term:
     en: Schauder estimate
     vi: ước lượng Schauder
+    tr: Schauder kestirimi
   forms:
     en: [Schauder estimates]
     vi: [các ước lượng Schauder]
@@ -12221,6 +12264,7 @@
   term:
     en: a priori estimate
     vi: ước lượng tiên nghiệm
+    tr: a priori kestirim
   forms:
     en: [a priori estimates]
     vi: [các ước lượng tiên nghiệm]
@@ -12231,6 +12275,7 @@
   term:
     en: method of continuity
     vi: phương pháp liên tục
+    tr: süreklilik yöntemi
   home: N11/06-schauder-estimates/07-esc-continuity
   prerequisites: [a-priori-estimate, neumann-series, banach-space]
   mathlib: none
@@ -12238,6 +12283,7 @@
   term:
     en: bootstrapping
     vi: lập luận bootstrap
+    tr: adım adım düzenlilik artırma
   home: N11/06-schauder-estimates/08-esc-bootstrap
   prerequisites: [schauder-estimate]
   mathlib: none
@@ -12246,6 +12292,7 @@
   term:
     en: stopping cubes
     vi: các khối lập phương dừng
+    tr: durma küpleri
   forms:
     en: [stopping cube, stopping intervals]
     vi: [khối lập phương dừng, các khoảng dừng]
@@ -12256,6 +12303,7 @@
   term:
     en: Calderón-Zygmund inequality
     vi: bất đẳng thức Calderón-Zygmund
+    tr: Calderón-Zygmund eşitsizliği
   home: N11/07-lp-estimates/04-ecz-inequality
   prerequisites: [stopping-cubes, weak-type-inequality, fourier-multiplier]
   mathlib: none
@@ -12263,6 +12311,7 @@
   term:
     en: strong solution
     vi: nghiệm mạnh
+    tr: güçlü çözüm
   forms:
     en: [strong solutions]
     vi: [các nghiệm mạnh]
@@ -12273,6 +12322,7 @@
   term:
     en: reverse Hölder inequality
     vi: bất đẳng thức Hölder ngược
+    tr: ters Hölder eşitsizliği
   forms:
     en: [reverse Hölder inequalities]
     vi: [các bất đẳng thức Hölder ngược]
@@ -12283,6 +12333,7 @@
   term:
     en: Gehring's lemma
     vi: bổ đề Gehring
+    tr: Gehring lemması
   home: N11/07-lp-estimates/08-ecz-meyers
   prerequisites: [reverse-holder-inequality]
   mathlib: none
@@ -12290,6 +12341,7 @@
   term:
     en: Meyers' theorem
     vi: định lý Meyers
+    tr: Meyers teoremi
   home: N11/07-lp-estimates/08-ecz-meyers
   prerequisites: [gehring-lemma, caccioppoli-inequality]
   mathlib: none
@@ -12298,6 +12350,7 @@
   term:
     en: Neumann eigenvalue
     vi: trị riêng Neumann
+    tr: Neumann özdeğeri
   forms:
     en: [Neumann eigenvalues]
     vi: [các trị riêng Neumann]
@@ -12308,6 +12361,7 @@
   term:
     en: principal eigenvalue
     vi: trị riêng chính
+    tr: esas özdeğer
   forms:
     en: [principal eigenvalues]
     vi: [các trị riêng chính]
@@ -12318,6 +12372,7 @@
   term:
     en: nodal domain
     vi: miền nút
+    tr: düğüm bölgesi
   forms:
     en: [nodal domains]
     vi: [các miền nút]
@@ -12328,6 +12383,7 @@
   term:
     en: Courant's nodal domain theorem
     vi: định lý Courant về miền nút
+    tr: Courant düğüm bölgesi teoremi
   home: N11/08-eigenvalue-problems/05-eei-nodal
   prerequisites: [nodal-domain, dirichlet-eigenvalue]
   mathlib: none
@@ -12335,6 +12391,7 @@
   term:
     en: Hadamard's variation formula
     vi: công thức biến phân Hadamard
+    tr: Hadamard varyasyon formülü
   home: N11/08-eigenvalue-problems/06-eei-shape
   prerequisites: [dirichlet-eigenvalue]
   mathlib: none
@@ -12342,6 +12399,7 @@
   term:
     en: Faber-Krahn inequality
     vi: bất đẳng thức Faber-Krahn
+    tr: Faber-Krahn eşitsizliği
   home: N11/08-eigenvalue-problems/06-eei-shape
   prerequisites: [dirichlet-eigenvalue]
   mathlib: none
@@ -12349,6 +12407,7 @@
   term:
     en: ground state solution
     vi: nghiệm trạng thái cơ bản
+    tr: temel durum çözümü
   forms:
     en: [ground state solutions]
     vi: [các nghiệm trạng thái cơ bản]
@@ -12359,6 +12418,7 @@
   term:
     en: Pohozaev identity
     vi: đồng nhất thức Pohozaev
+    tr: Pohozaev özdeşliği
   home: N11/08-eigenvalue-problems/07-eei-ground-state
   prerequisites: [sobolev-exponent, star-shaped]
   mathlib: none
@@ -12366,6 +12426,7 @@
   term:
     en: Allen-Cahn equation
     vi: phương trình Allen-Cahn
+    tr: Allen-Cahn denklemi
   home: N11/08-eigenvalue-problems/08-eei-stable
   prerequisites: []
   mathlib: none
@@ -12373,6 +12434,7 @@
   term:
     en: stable solution
     vi: nghiệm ổn định
+    tr: kararlı çözüm
   forms:
     en: [stable solutions]
     vi: [các nghiệm ổn định]
@@ -12384,6 +12446,7 @@
   term:
     en: De Giorgi iteration
     vi: phép lặp De Giorgi
+    tr: De Giorgi yinelemesi
   forms:
     en: ["De Giorgi's iteration"]
     vi: [phép lặp của De Giorgi]
@@ -12394,6 +12457,7 @@
   term:
     en: De Giorgi-Nash-Moser theorem
     vi: định lý De Giorgi-Nash-Moser
+    tr: De Giorgi-Nash-Moser teoremi
   forms:
     en: [theorem of De Giorgi, Nash and Moser]
     vi: ["định lý De Giorgi, Nash và Moser"]
@@ -12404,6 +12468,7 @@
   term:
     en: decay of oscillation
     vi: sự giảm dao độ
+    tr: salınımın azalması
   forms:
     en: [oscillation decay]
     vi: [dao động giảm]
@@ -12414,6 +12479,7 @@
   term:
     en: Moser iteration
     vi: phép lặp Moser
+    tr: Moser yinelemesi
   forms:
     en: ["Moser's iteration"]
     vi: [phép lặp của Moser]
@@ -12424,6 +12490,7 @@
   term:
     en: weak Harnack inequality
     vi: bất đẳng thức Harnack yếu
+    tr: zayıf Harnack eşitsizliği
   forms:
     en: [weak Harnack inequalities]
     vi: [các bất đẳng thức Harnack yếu]
@@ -12434,6 +12501,7 @@
   term:
     en: "Harnack's inequality for weak solutions"
     vi: bất đẳng thức Harnack cho nghiệm yếu
+    tr: zayıf çözümler için Harnack eşitsizliği
   forms:
     en: [Harnack inequality for weak solutions]
     vi: [bất đẳng thức Harnack của nghiệm yếu]
@@ -12444,6 +12512,7 @@
   term:
     en: periodic homogenization
     vi: thuần nhất hóa tuần hoàn
+    tr: periyodik homojenleştirme
   forms:
     en: [homogenization of periodic coefficients]
     vi: [thuần nhất hóa hệ số tuần hoàn]
@@ -12454,6 +12523,7 @@
   term:
     en: homogenized coefficient
     vi: hệ số thuần nhất hóa
+    tr: homojenleştirilmiş katsayı
   forms:
     en: [homogenized coefficients, homogenized matrix]
     vi: [các hệ số thuần nhất hóa, ma trận thuần nhất hóa]
@@ -12465,6 +12535,7 @@
   term:
     en: upper contact set
     vi: tập tiếp xúc trên
+    tr: üst temas kümesi
   forms:
     en: [upper contact sets]
     vi: [các tập tiếp xúc trên]
@@ -12475,6 +12546,7 @@
   term:
     en: Alexandrov maximum principle
     vi: nguyên lý cực đại Alexandrov
+    tr: Alexandrov maksimum ilkesi
   home: N11/10-krylov-safonov/02-eks-abp
   prerequisites: [upper-contact-set, maximum-principle-elliptic, nondivergence-form-operator]
   mathlib: none
@@ -12482,6 +12554,7 @@
   term:
     en: measure estimate
     vi: ước lượng độ đo
+    tr: ölçü kestirimi
   forms:
     en: [measure estimates]
     vi: [các ước lượng độ đo]
@@ -12492,6 +12565,7 @@
   term:
     en: Krylov-Safonov theorem
     vi: định lý Krylov-Safonov
+    tr: Krylov-Safonov teoremi
   home: N11/10-krylov-safonov/06-eks-harnack
   prerequisites: [measure-estimate-elliptic, stopping-cubes, strong-solution-elliptic, oscillation]
   mathlib: none
@@ -12499,6 +12573,7 @@
   term:
     en: fully nonlinear elliptic equation
     vi: phương trình eliptic phi tuyến hoàn toàn
+    tr: tam doğrusal olmayan eliptik denklem
   forms:
     en: [fully nonlinear elliptic equations]
     vi: [các phương trình eliptic phi tuyến hoàn toàn]
@@ -12509,6 +12584,7 @@
   term:
     en: monotone scheme
     vi: lược đồ đơn điệu
+    tr: monoton şema
   forms:
     en: [monotone schemes]
     vi: [các lược đồ đơn điệu]
@@ -12520,6 +12596,7 @@
   term:
     en: quasilinear elliptic equation
     vi: phương trình eliptic tựa tuyến tính
+    tr: kuazi doğrusal eliptik denklem
   forms:
     en: [quasilinear elliptic equations]
     vi: [các phương trình eliptic tựa tuyến tính]
@@ -12530,6 +12607,7 @@
   term:
     en: Leray-Schauder theorem
     vi: định lý Leray-Schauder
+    tr: Leray-Schauder teoremi
   forms:
     en: ["theorem of Leray and Schauder"]
     vi: [định lý của Leray và Schauder]
@@ -12540,6 +12618,7 @@
   term:
     en: bounded slope condition
     vi: điều kiện độ dốc bị chặn
+    tr: sınırlı eğim koşulu
   home: N11/11-quasilinear-equations/04-eql-boundary-gradient
   prerequisites: [gradient]
   mathlib: none
@@ -12547,6 +12626,7 @@
   term:
     en: boundary gradient estimate
     vi: ước lượng gradient tại biên
+    tr: sınırda gradyan kestirimi
   forms:
     en: [boundary gradient estimates]
     vi: [các ước lượng gradient tại biên]
@@ -12557,6 +12637,7 @@
   term:
     en: uniformly convex domain
     vi: miền lồi đều
+    tr: düzgün dışbükey bölge
   forms:
     en: [uniformly convex domains]
     vi: [các miền lồi đều]
@@ -12568,6 +12649,7 @@
   term:
     en: elliptic system
     vi: hệ eliptic
+    tr: eliptik sistem
   forms:
     en: [elliptic systems]
     vi: [các hệ eliptic]
@@ -12578,6 +12660,7 @@
   term:
     en: linear elasticity
     vi: đàn hồi tuyến tính
+    tr: doğrusal elastisite
   home: N11/12-elliptic-systems/01-esy-opening
   prerequisites: [elliptic-system]
   mathlib: none
@@ -12585,6 +12668,7 @@
   term:
     en: Legendre condition
     vi: điều kiện Legendre
+    tr: Legendre koşulu
   forms:
     en: [condition of Legendre]
     vi: [các điều kiện Legendre]
@@ -12595,6 +12679,7 @@
   term:
     en: Legendre-Hadamard condition
     vi: điều kiện Legendre-Hadamard
+    tr: Legendre-Hadamard koşulu
   forms:
     en: [condition of Legendre and Hadamard]
     vi: [các điều kiện Legendre-Hadamard]
@@ -12605,6 +12690,7 @@
   term:
     en: Gårding's inequality
     vi: bất đẳng thức Gårding
+    tr: Gårding eşitsizliği
   home: N11/12-elliptic-systems/02-esy-ellipticity
   prerequisites: [legendre-hadamard-condition, coercive-bilinear-form]
   mathlib: none
@@ -12612,6 +12698,7 @@
   term:
     en: Korn's inequality
     vi: bất đẳng thức Korn
+    tr: Korn eşitsizliği
   home: N11/12-elliptic-systems/03-esy-elasticity
   prerequisites: [linear-elasticity-system]
   mathlib: none
@@ -12619,6 +12706,7 @@
   term:
     en: partial regularity
     vi: tính chính quy từng phần
+    tr: kısmi düzenlilik
   home: N11/12-elliptic-systems/07-esy-partial
   prerequisites: [elliptic-system, reverse-holder-inequality, hausdorff-measure]
   mathlib: none
@@ -12626,6 +12714,7 @@
   term:
     en: singular set
     vi: tập kỳ dị
+    tr: tekil küme
   forms:
     en: [singular sets]
     vi: [các tập kỳ dị]
