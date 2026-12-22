@@ -92,7 +92,7 @@ examples/F2/arith içindeki `Goodstein`, `Hereditary` ve `Sat` fonksiyonlarını
 $\mathfrak{M}$, $\mathsf{PA}$'nın standart olmayan bir modeli ve $\varphi(x, \bar{b})$ parametreli bir formül olsun.
 
 1. *Alttan taşmayı* ispatlayın: $\varphi$ standart olmayan her elemanda geçerliyse, $\varphi$'nin her $a \geq \bar{n}$ için geçerli olduğu bir $n \in \mathbb{N}$ vardır.
-2. $\varphi$ keyfî büyüklükte standart elemanlarda geçerliyse, standart olmayan bir elemanda da geçerli olduğunu gösterin. İpucu: taşmayı $\exists y \, (x \leq y \wedge \varphi(y, \bar{b}))$ formülüne uygulayın.
+2. $\varphi$ istenildiği kadar büyük standart elemanlarda geçerliyse, standart olmayan bir elemanda da geçerli olduğunu gösterin. İpucu: taşmayı $\exists y \, (x \leq y \wedge \varphi(y, \bar{b}))$ formülüne uygulayın.
 :::
 
 ::: exercise exr:pa-nonstandard-prime {level=3}

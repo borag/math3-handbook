@@ -84,7 +84,7 @@ $L$ bir transversal olsun.
 ::: proof
 1. Periyodik çözüm $L$ ile karşılaşsın. Kesişim zamanları, $T$ periyodu kadar kaydırmaya göre değişmez bir küme oluşturur. @lem:pbt-flow-box gereğince bu küme ayrık noktalardan oluşur, bu yüzden bir periyot bunlardan sonlu sayıda içerir ve kesişim noktaları $T$ periyoduyla tekrarlanır. @thm:pbt-monotone gereğince kesişim noktaları dizisi ya monotondur ya da sabittir. Tekrarlanan monoton bir dizi sabittir.
 
-2. $\mathbf{y}_1 \ne \mathbf{y}_2$, $\omega(\boldsymbol{\xi}) \cap L$ kümesinin noktaları olsun. @lem:pbt-flow-box gereğince çözüm, $\mathbf{y}_1$ yakınında ve $\mathbf{y}_2$ yakınında, keyfî olarak geç zamanlarda $L$ ile karşılaşır. Kesişim zamanları yalıtılmıştır, bu yüzden $t_k \to \infty$ olan artan bir $t_1 < t_2 < \cdots$ dizisi oluştururlar. @thm:pbt-monotone gereğince kesişim noktalarının $s_k$ parametreleri monotondur, dolayısıyla $[a, b]$ içinde yakınsar ve her alt dizinin limiti aynıdır. Ama kesişim noktalarının bir alt dizisi $\mathbf{y}_1$'e, bir diğeri $\mathbf{y}_2$'ye yakınsar. Bu bir çelişkidir.
+2. $\mathbf{y}_1 \ne \mathbf{y}_2$, $\omega(\boldsymbol{\xi}) \cap L$ kümesinin noktaları olsun. @lem:pbt-flow-box gereğince çözüm, $\mathbf{y}_1$ yakınında ve $\mathbf{y}_2$ yakınında, istenildiği kadar geç zamanlarda $L$ ile karşılaşır. Kesişim zamanları yalıtılmıştır, bu yüzden $t_k \to \infty$ olan artan bir $t_1 < t_2 < \cdots$ dizisi oluştururlar. @thm:pbt-monotone gereğince kesişim noktalarının $s_k$ parametreleri monotondur, dolayısıyla $[a, b]$ içinde yakınsar ve her alt dizinin limiti aynıdır. Ama kesişim noktalarının bir alt dizisi $\mathbf{y}_1$'e, bir diğeri $\mathbf{y}_2$'ye yakınsar. Bu bir çelişkidir.
 :::
 
 ::: check chk:pbt-transversals

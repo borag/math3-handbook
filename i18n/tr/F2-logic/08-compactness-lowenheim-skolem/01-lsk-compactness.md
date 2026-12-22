@@ -40,7 +40,7 @@ $T \models \sigma$ ise $T \cup \{\neg \sigma\}$'nın modeli yoktur. @thm:lsk-com
 
 Kompaktlığın çoğu kullanımı aynı örüntüyü izler. Sonlu hiçbir cümle listesinin zorlayamayacağı bir özelliğe sahip bir yapı isteriz: sonsuz bir evren ya da bütün sayılardan büyük bir eleman gibi. Modelleri istediğimiz yapılar olan bir $T$ cümle kümesi yazarız, çoğu kez yeni sabit sembolleriyle. Sonra $T$'nin her sonlu alt kümesinin bir modeli olduğunu kontrol ederiz. Böyle bir alt küme genellikle yeni sabitlerin yalnızca sonlu sayıda tanesini anar ve onları eski bir yapı yorumlar. O zaman kompaktlık, $T$'nin tamamının bir modelini verir.
 
-::: example ex:lsk-infinite (Keyfî büyüklükte modelleri olan bir teori)
+::: example ex:lsk-infinite (İstenildiği kadar büyük modelleri olan bir teori)
 $\mathcal{L} = \{E\}$ olsun; $E$ ikili bir bağıntı sembolüdür. $T$ de $E$'nin, her sınıfı iki elemanlı bir denklik bağıntısı olduğunu söylesin:
 $$ \forall x \, E(x, x), \quad \forall x \, \forall y \, (E(x, y) \to E(y, x)), \quad \forall x \, \forall y \, \forall z \, ((E(x, y) \wedge E(y, z)) \to E(x, z)), $$
 $$ \forall x \, \exists y \, (E(x, y) \wedge \neg (x = y) \wedge \forall z \, (E(x, z) \to (z = x \vee z = y))) . $$

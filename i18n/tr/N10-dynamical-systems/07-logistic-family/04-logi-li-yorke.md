@@ -33,7 +33,7 @@ $f$, bir $I$ aralığını kendi içine götüren sürekli bir dönüşüm olsun
 $$ \limsup_{n \to \infty} |f^n(x) - f^n(y)| > 0 \quad \text{ve} \quad \liminf_{n \to \infty} |f^n(x) - f^n(y)| = 0 . $$
 :::
 
-Karışık bir kümeden alınan iki yörünge keyfî ölçüde birbirine yaklaşır, sonra yine ayrılır ve bu sonsuza kadar sürer. Karışık bir kümenin en çok bir noktasının yörüngesi bir çevrime yakınsar. Aynı çevrime aynı fazda yakınsayan iki yörüngede $|f^n(x) - f^n(y)| \to 0$ olur. Farklı çevrimlere ya da bir çevrime farklı fazda yakınsayan iki yörünge ayrı kalır, bu yüzden $\liminf$ pozitiftir.
+Karışık bir kümeden alınan iki yörünge istenildiği kadar birbirine yaklaşır, sonra yine ayrılır ve bu sonsuza kadar sürer. Karışık bir kümenin en çok bir noktasının yörüngesi bir çevrime yakınsar. Aynı çevrime aynı fazda yakınsayan iki yörüngede $|f^n(x) - f^n(y)| \to 0$ olur. Farklı çevrimlere ya da bir çevrime farklı fazda yakınsayan iki yörünge ayrı kalır, bu yüzden $\liminf$ pozitiftir.
 
 ::: theorem thm:logi-li-yorke (Li ve Yorke)
 $f$, periyodu $3$ olan bir noktası bulunan ve bir $I$ aralığını kendi içine götüren sürekli bir dönüşüm olsun. O zaman

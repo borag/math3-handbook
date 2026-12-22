@@ -36,7 +36,7 @@ N4'teki @def:pbt-omega-limit tanımında verilen, bir noktanın $\omega$-limit k
 $f \colon X \to X$ sürekli ve $x \in X$ olsun. $\omega(x)$ $\omega$-limit kümesi, $n_k \to \infty$ ve $f^{n_k}(x) \to q$ olacak biçimde $n_k$ tam sayılarının bulunduğu $q \in X$ noktalarının kümesidir.
 :::
 
-Bir homeomorfizma için $\alpha$-limit kümesi $\alpha(x)$, $x$'in $f^{-1}$ için $\omega$-limit kümesidir. $x$'in yörüngesi, keyfî olarak geç zamanlarda, $q$ yakınına tekrar tekrar dönüyorsa $q$ noktası $\omega(x)$ içindedir. @fig:orb-opening içinde $\omega(0.2)$, $\mu = 2.8$ için sabit nokta, $\mu = 3.3$ için $2$-çevrimin iki noktasıdır. @ex:orb-squaring örneğindeki kare alma dönüşümü için $|x| < 1$ iken $\omega(x) = \{ 0 \}$ olur ve $|x| > 1$ iken $\omega(x)$ boştur.
+Bir homeomorfizma için $\alpha$-limit kümesi $\alpha(x)$, $x$'in $f^{-1}$ için $\omega$-limit kümesidir. $x$'in yörüngesi, istenildiği kadar geç zamanlarda, $q$ yakınına tekrar tekrar dönüyorsa $q$ noktası $\omega(x)$ içindedir. @fig:orb-opening içinde $\omega(0.2)$, $\mu = 2.8$ için sabit nokta, $\mu = 3.3$ için $2$-çevrimin iki noktasıdır. @ex:orb-squaring örneğindeki kare alma dönüşümü için $|x| < 1$ iken $\omega(x) = \{ 0 \}$ olur ve $|x| > 1$ iken $\omega(x)$ boştur.
 
 ::: remark
 @thm:pbt-limit-set teoreminin ispatları, tam sayı zamanlarla dönüşümlere taşınır. Şunu verirler:

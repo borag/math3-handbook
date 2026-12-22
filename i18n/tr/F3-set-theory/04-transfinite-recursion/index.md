@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - iyi temelli bağıntıları iyi temelli olmayanlardan ayırmak ve sonlu bir iyi temelli bağıntının ranklarını hesaplamak;
 - sonlu ötesi özyineleme teoremini ifade edip ispatlamak ve değiştirmeyi nerede kullandığını söylemek;
 - ordinaller üzerinde üç durumlu özyinelemeyle fonksiyonlar tanımlamak;
-- bir normal fonksiyonun keyfî büyüklükte sabit noktalarının olduğunu ispatlamak ve $\alpha \mapsto \omega + \alpha$ fonksiyonunun ilk sabit noktasını bulmak;
+- bir normal fonksiyonun istenildiği kadar büyük sabit noktalarının olduğunu ispatlamak ve $\alpha \mapsto \omega + \alpha$ fonksiyonunun ilk sabit noktasını bulmak;
 - sonlu bir genişlemeli bağıntının Mostowski çöküşünü elle ve bir programla kurmak;
 - Mathlib'de iyi temelli özyinelemeyi ve normal fonksiyonları okumak.
 

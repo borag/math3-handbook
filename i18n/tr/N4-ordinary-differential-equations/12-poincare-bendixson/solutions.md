@@ -129,7 +129,7 @@ Pozitif $x$ ekseni üzerinde @alg:pbt-poincare-map ile, $\mu \le 1$ için $0.004
 :::
 
 ::: solution exr:pbt-lean
-Radyal alan $r = 1$ noktasında sıfır olur ve bunu `norm_num` kontrol eder. Bir sabitin türevi $0$'dır, `hasDerivAt_const`, ve hedefi birinci teoremle yeniden yazmak ikincisini bitirir. Limit kümesi için `mem_omegaLimit_iff_frequently`, $\mathbf{p}$'nin her $n$ komşuluğu keyfî büyüklükteki $t$ için $\varphi_t(\{ \mathbf{p} \})$ kümesiyle kesişiyorsa $\mathbf{p}$'nin `omegaLimit atTop ϕ {p}` içinde olduğunu söyler. Burada her $t$ için $\varphi_t(\mathbf{p}) = \mathbf{p} \in n$ olur. Dosya Mathlib ile kontrol edildi.
+Radyal alan $r = 1$ noktasında sıfır olur ve bunu `norm_num` kontrol eder. Bir sabitin türevi $0$'dır, `hasDerivAt_const`, ve hedefi birinci teoremle yeniden yazmak ikincisini bitirir. Limit kümesi için `mem_omegaLimit_iff_frequently`, $\mathbf{p}$'nin her $n$ komşuluğu istenildiği kadar büyük $t$ için $\varphi_t(\{ \mathbf{p} \})$ kümesiyle kesişiyorsa $\mathbf{p}$'nin `omegaLimit atTop ϕ {p}` içinde olduğunu söyler. Burada her $t$ için $\varphi_t(\mathbf{p}) = \mathbf{p} \in n$ olur. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib

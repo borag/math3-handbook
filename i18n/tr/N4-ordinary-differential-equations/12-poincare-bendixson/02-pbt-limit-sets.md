@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:pbt-cycles kısmındaki örnekler bu bölümün sorusunu akla getirir: $t \to \infty$ iken bir çözüm nereye gider? Düzlemde, çözüm sınırlı kaldığında cevap kısadır. Çözüm bir denge noktasına, bir kapalı yörüngeye ya da yörüngelerle birbirine bağlanan denge noktalarından oluşan bir zincire gider. Soruyu kesinleştiren araç, çözümün keyfî olarak geç zamanlarda yakınına geri döndüğü noktaların kümesidir.
+@sec:pbt-cycles kısmındaki örnekler bu bölümün sorusunu akla getirir: $t \to \infty$ iken bir çözüm nereye gider? Düzlemde, çözüm sınırlı kaldığında cevap kısadır. Çözüm bir denge noktasına, bir kapalı yörüngeye ya da yörüngelerle birbirine bağlanan denge noktalarından oluşan bir zincire gider. Soruyu kesinleştiren araç, çözümün istenildiği kadar geç zamanlarda yakınına geri döndüğü noktaların kümesidir.
 
 ## $\omega$-limit kümesi
 
@@ -21,7 +21,7 @@ Bölüm 10, LaSalle ilkesini ispatlamak için $\omega$-limit kümesini kullandı
 
 Denk bir biçim şudur:
 $$ \omega(\boldsymbol{\xi}) = \bigcap_{s \ge 0} \overline{ \{ \varphi_t(\boldsymbol{\xi}) : t \ge s \} } , $$ {#eq:pbt-omega-intersection}
-çünkü bir nokta, ancak ve ancak çözüm ona keyfî olarak geç zamanlarda keyfî olarak yaklaşıyorsa her kuyruğun kapanışındadır. Mathlib'de kullanılan tanım budur: `omegaLimit atTop ϕ s`, `atTop` filtresinin kümeleri üzerinden görüntülerin kapanışlarının kesişimidir.
+çünkü bir nokta, ancak ve ancak çözüm ona istenildiği kadar geç zamanlarda istenildiği kadar yaklaşıyorsa her kuyruğun kapanışındadır. Mathlib'de kullanılan tanım budur: `omegaLimit atTop ϕ s`, `atTop` filtresinin kümeleri üzerinden görüntülerin kapanışlarının kesişimidir.
 
 Limit kümesi yalnızca yörüngeye bağlıdır: her $s$ için $\omega(\varphi_s(\boldsymbol{\xi})) = \omega(\boldsymbol{\xi})$, çünkü $t_k$ zamanlarını $s$ kadar kaydırmak yine sonsuza ıraksayan zamanlar verir. Üç tür örneği hesaplamak kolaydır.
 
@@ -38,7 +38,7 @@ $\boldsymbol{\xi}$ noktasının çözümü her $t \ge 0$ için bir kompakt $K \s
 ::: proof
 Bağlantılılık dışındaki her şey @lem:lyap-limit-set ile verilir. $\mathbf{x}(t) = \varphi_t(\boldsymbol{\xi})$ ve $\Omega = \omega(\boldsymbol{\xi})$ yazalım. $\Omega = A \cup B$ olsun; $A$, $B$ boş olmayan, kapalı ve ayrık olsun. İkisi de kompakttır, bu yüzden $d = \operatorname{dist}(A, B) > 0$ olur. $g(\mathbf{y}) = \operatorname{dist}(\mathbf{y}, A)$ olsun. Bu, $A$ üzerinde $g = 0$ ve $B$ üzerinde $g \ge d$ olan sürekli bir fonksiyondur.
 
-Çözüm, keyfî olarak geç zamanlarda hem $A$'nın hem $B$'nin yakınına gelir. Bu yüzden $g(\mathbf{x}(s_k)) < d/2$ ve $g(\mathbf{x}(t_k)) > d/2$ olacak şekilde $s_1 < t_1 < s_2 < t_2 < \cdots \to \infty$ zamanları vardır. Ara değer teoremi gereğince $g(\mathbf{x}(\tau_k)) = d/2$ olan bir $\tau_k \in (s_k, t_k)$ vardır. $\mathbf{x}(\tau_k)$ noktaları $K$ içindedir, bu yüzden bir alt dizi bir $\mathbf{q}$ noktasına yakınsar. O zaman $\mathbf{q} \in \Omega$ ve $g(\mathbf{q}) = d/2$ olur. Ama $A$ üzerinde $g = 0$, $B$ üzerinde $g \ge d$ olduğundan $\mathbf{q} \notin A \cup B = \Omega$ olur. Bu bir çelişkidir.
+Çözüm, istenildiği kadar geç zamanlarda hem $A$'nın hem $B$'nin yakınına gelir. Bu yüzden $g(\mathbf{x}(s_k)) < d/2$ ve $g(\mathbf{x}(t_k)) > d/2$ olacak şekilde $s_1 < t_1 < s_2 < t_2 < \cdots \to \infty$ zamanları vardır. Ara değer teoremi gereğince $g(\mathbf{x}(\tau_k)) = d/2$ olan bir $\tau_k \in (s_k, t_k)$ vardır. $\mathbf{x}(\tau_k)$ noktaları $K$ içindedir, bu yüzden bir alt dizi bir $\mathbf{q}$ noktasına yakınsar. O zaman $\mathbf{q} \in \Omega$ ve $g(\mathbf{q}) = d/2$ olur. Ama $A$ üzerinde $g = 0$, $B$ üzerinde $g \ge d$ olduğundan $\mathbf{q} \notin A \cup B = \Omega$ olur. Bu bir çelişkidir.
 :::
 
 ::: lean thm:pbt-limit-set

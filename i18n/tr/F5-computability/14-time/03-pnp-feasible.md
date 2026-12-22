@@ -63,6 +63,6 @@ $A \subseteq \{ 0, 1 \}^*$ için aşağıdakiler denktir.
 
 ::: check chk:pnp-feasible
 1. $1^t \mapsto \mathrm{bin}(t)$ dönüşümü neden polinom zamanda hesaplanabilir, ters dönüşüm ise neden değildir?
-2. $\mathrm{BH}_2 \notin \mathrm{P}$ ispatında keyfî uzunluktaki kodlar nerede kullanılır?
+2. $\mathrm{BH}_2 \notin \mathrm{P}$ ispatında istenildiği kadar uzun kodlar nerede kullanılır?
 3. Madde 2'nin ispatı durma probleminin karar verilemez olduğunu gösterir mi?
 :::
