@@ -76,7 +76,7 @@ $n = 3$ için @eq:grp-dihedral-products, @fig:grp-triangle-table içindeki tablo
 $$ r = \begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix}, \qquad s = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix} . $$
 Bunların çarpımları şöyledir:
 $$ r^k = \begin{bmatrix} \cos k\theta & -\sin k\theta \\ \sin k\theta & \cos k\theta \end{bmatrix}, \qquad r^k s = \begin{bmatrix} \cos k\theta & \sin k\theta \\ \sin k\theta & -\cos k\theta \end{bmatrix} . $$
-@prop:orth-two-by-two gereğince $r^k s$ matrisi, orijinden geçen ve $k\theta/2 = \pi k/n$ açısını yapan doğruya göre yansımadır. Demek ki $n$ yansımanın eksenleri arasında $180/n$ derece vardır. Tek $n$ için her eksen bir köşeden ve karşısındaki kenarın orta noktasından geçer. Çift $n$ için eksenlerin yarısı iki karşılıklı köşeden, yarısı iki karşılıklı kenarın orta noktalarından geçer; @fig:grp-opening içindeki kare de böyledir.
+@prop:orth-two-by-two gereğince $r^k s$ matrisi, orijinden geçen ve $k\theta/2 = \pi k/n$ açısını yapan doğruya göre yansımadır. Demek ki $n$ yansımanın eksenleri arasında $180/n$ derece vardır. $n$ tek sayıysa her eksen bir köşeden ve karşısındaki kenarın orta noktasından geçer. $n$ çift sayıysa eksenlerin yarısı iki karşılıklı köşeden, yarısı iki karşılıklı kenarın orta noktalarından geçer; @fig:grp-opening içindeki kare de böyledir.
 
 Böylece $D_n$, $\mathrm{O}(2)$ içinde çarpımlar ve terslerle kapalı olan $2n$ matrislik bir kümedir. $r^k$ dönmelerinin determinantı $1$, $r^k s$ yansımalarının determinantı $-1$'dir. Bir çarpımın determinantı determinantların çarpımı olduğundan, üçgenin tablosunun gösterdiği gibi iki yansımanın çarpımı bir dönmedir.
 

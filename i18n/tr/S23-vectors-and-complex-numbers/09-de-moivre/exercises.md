@@ -106,7 +106,7 @@ $n = 2$ için toplam nedir ve ispat orada neden işlemez?
 ::: exercise exr:moivre-viete {level=4 source=oconnor2000a}
 (a) $\sin 5\theta = 16\sin^5\theta - 20\sin^3\theta + 5\sin\theta$ eşitliğini ispatlayın.
 
-(b) $n$ tek olsun. $\sin n\theta = P(\sin\theta)$ olacak şekilde $n$. dereceden bir $P$ polinomu olduğunu ispatlayın.
+(b) $n$ tek sayı olsun. $\sin n\theta = P(\sin\theta)$ olacak şekilde $n$. dereceden bir $P$ polinomu olduğunu ispatlayın.
 
 (c) Viète, $\sin 45\theta$ ifadesinden gelen $45$. dereceden bir denklemi çözdü. $45 = 3 \cdot 3 \cdot 5$ eşitliğini kullanarak böyle bir denklemin $3$., $3$. ve $5$. dereceden denklemlerle nasıl çözülebileceğini açıklayın.
 :::

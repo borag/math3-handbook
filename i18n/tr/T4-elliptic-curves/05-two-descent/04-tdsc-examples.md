@@ -66,7 +66,7 @@ Adaylarda $d_1, d_2 \in \{\pm 1, \pm 2, \pm 3, \pm 6\}$ olur ve gerçek test 32 
 
 - $k = 2$. Burada $u$ çifttir. $u = 2u_1$ alınırsa denklemler $2u_1^2 - v^2 = 3t^2$ ve $2u_1^2 - w^2 = -3t^2$ olur. Demek ki $v \equiv t \equiv w \pmod 2$ olur ve $u$ çift olduğundan üçü de tek sayıdır. O zaman $2u_1^2 = v^2 + 3t^2 \equiv 4 \pmod 8$ ve $u_1^2 \equiv 2 \pmod 4$ olur, bu imkânsızdır.
 - $k = 3$. 2 modülünde $u \equiv v \equiv w$ olur. Çift olsalardı $6t^2 \equiv 0 \pmod 4$ eşitliği $t$'yi çift yapardı. Demek ki $u$, $v$, $w$ tek sayıdır. Denklemleri birbirinden çıkarmak $3(w^2 - v^2) = 12t^2$ verir ve $w^2 - v^2 \equiv 0 \pmod 8$ olduğundan $t$ çifttir. O zaman $u^2 - 3v^2 \equiv 6 \pmod 8$ olurken $6t^2 \equiv 0 \pmod 8$ olur.
-- $k = 6$. Burada $u = 2u_1$ çifttir ve $2u_1^2 = 3(v^2 + t^2) = 3(w^2 - t^2)$ olur. Demek ki $v$, $w$, $t$ ya hepsi tek ya hepsi çifttir ve tek olmaları gerekir. O zaman $v^2 + t^2 \equiv 2 \pmod 8$ eşitliği $2u_1^2 \equiv 6 \pmod 8$ verir ve $u_1^2 \equiv 3 \pmod 4$ olur.
+- $k = 6$. Burada $u = 2u_1$ çifttir ve $2u_1^2 = 3(v^2 + t^2) = 3(w^2 - t^2)$ olur. Demek ki $v$, $w$, $t$ ya hepsi tek sayı ya hepsi çift sayıdır ve tek sayı olmaları gerekir. O zaman $v^2 + t^2 \equiv 2 \pmod 8$ eşitliği $2u_1^2 \equiv 6 \pmod 8$ verir ve $u_1^2 \equiv 3 \pmod 4$ olur.
 
 Böylece görüntü $8 = 2^{1+2}$ elemanlı $H'$'dür ve @thm:tdsc-rank-formula gereğince $r = 1$ olur.
 :::

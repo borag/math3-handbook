@@ -12,7 +12,7 @@ reviewed_by: ""
 4. İşaret tablosu, çarpanların sıfırlarını sıralar ve her aralıkta her çarpanın ve bütün ifadenin işaretini verir.
 5. İşaret tablosu yalnızca bir çarpım ya da bir bölüm için işe yarar. Önce bütün terimleri bir tarafa taşıyın ve çarpanlarına ayırın.
 6. Bir polinom eşitsizliği çözmek için bütün terimleri sola taşıyın, tamamen çarpanlarına ayırın, bir işaret tablosu yapın ve çözümleri okuyun. $\ge$ ve $\le$ için sıfırları ekleyin.
-7. Tek kuvvetli bir kökte işaret değişir, çift kuvvetli bir kökte değişmez. İşaretin değişmediği bir sıfır, $\ge$ ya da $\le$ içeren bir eşitsizliğin yalıtılmış bir çözümü olabilir.
+7. Kuvveti tek sayı olan bir kökte işaret değişir, kuvveti çift sayı olan bir kökte değişmez. İşaretin değişmediği bir sıfır, $\ge$ ya da $\le$ içeren bir eşitsizliğin yalıtılmış bir çözümü olabilir.
 8. $a > 0$ ve $b^2 - 4ad < 0$ olan $ax^2 + bx + d$ ikinci dereceden çarpanı her yerde pozitiftir ve onu eşitsizlikten çıkarabiliriz.
 9. Bir rasyonel eşitsizlik çözmek için işareti bilinmeyen bir ifadeyle asla çarpmayın. Bütün terimleri bir tarafa taşıyın, tek bir kesir yazın ve payın ve paydanın sıfırlarını tabloya işleyin. Paydanın sıfırları hiçbir zaman çözüm değildir.
 10. İki eşitsizliğin bir kümede aynı çözümleri varsa o kümede denk eşitsizliklerdir. $u \ge 0$ ve $v \ge 0$ için ancak ve ancak $u^2 < v^2$ ise $u < v$ olur. Bu yüzden karesini almak yalnızca iki taraf da negatif olmadığında güvenlidir.

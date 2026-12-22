@@ -9,7 +9,7 @@ reviewed_by: ""
 $E_n(f)$ ne kadar hızlı azalır? $e^{x}$ için @sec:bap-near-best içindeki Go örneği $E_8 = 1.1 \cdot 10^{-8}$ verir; $\lvert x \rvert$ için $E_{10} = 0.028$ bulmuştuk. Runge fonksiyonu $1/(1 + 25 x^2)$ bütün gerçek sayı doğrusu üzerinde analitiktir, ama hataları $e^{x}$ fonksiyonunun hatalarından çok daha yavaş azalır. Chebyshev polinomlarıyla yapılan bir açılımın katsayıları, @fig:bap-coefficients içindeki resimde görüldüğü gibi, bu üç hızı bir bakışta gösterir.
 
 ::: figure fig:bap-coefficients {fig=c1-bap-coefficients width=0.95}
-$e^{x}$ (siyah noktalar), Runge fonksiyonu $1/(1 + 25 x^2)$ (vurgulu) ve $\lvert x \rvert$ (içi boş) için Chebyshev katsayıları $\lvert a_k \rvert$, $k$'ye karşı, 10'un kuvvetleriyle ölçeklenmiş eksende. İki çift fonksiyonun tek katsayıları $0$'dır ve çizilmemiştir. $e^{x}$ katsayıları $k = 14$'e gelindiğinde $10^{-15}$'e inmiştir, Runge fonksiyonunun katsayıları $\rho = 1.2198$ olan kesikli $\rho^{-k}$ doğrusunu izler, $\lvert x \rvert$ katsayıları ise $k^{-2}$ gibi azalır.
+$e^{x}$ (siyah noktalar), Runge fonksiyonu $1/(1 + 25 x^2)$ (vurgulu) ve $\lvert x \rvert$ (içi boş) için Chebyshev katsayıları $\lvert a_k \rvert$, $k$'ye karşı, 10'un kuvvetleriyle ölçeklenmiş eksende. İki çift fonksiyonun tek numaralı katsayıları $0$'dır ve çizilmemiştir. $e^{x}$ katsayıları $k = 14$'e gelindiğinde $10^{-15}$'e inmiştir, Runge fonksiyonunun katsayıları $\rho = 1.2198$ olan kesikli $\rho^{-k}$ doğrusunu izler, $\lvert x \rvert$ katsayıları ise $k^{-2}$ gibi azalır.
 :::
 
 ## Seri

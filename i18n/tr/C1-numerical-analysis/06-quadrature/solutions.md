@@ -71,7 +71,7 @@ $[-1, 1]$ üzerinde $1$, $x$ ve $x^{2}$ fonksiyonlarını deneyin. $P_1(x) = x$ 
 :::
 
 ::: hint exr:qdr-two-point-gauss
-Tek kuvvetler simetri nedeniyle iki yanda da 0 verir.
+Üssü tek sayı olan kuvvetler simetri nedeniyle iki yanda da 0 verir.
 :::
 
 ::: solution exr:qdr-two-point-gauss
@@ -192,7 +192,7 @@ $f^{(k)}(x)$ türevleri gerçektir ve $i^{2j + 1} = (-1)^{j} i$.
 :::
 
 ::: solution exr:qdr-complex-step-error
-1. $0 < h < r$ için $f(x + ih) = \sum_k f^{(k)}(x) (ih)^{k}/k!$ Taylor serisi yakınsar ve katsayıları gerçektir. Sanal kısım tek $k = 2j + 1$ terimlerinden gelir: $\operatorname{Im} f(x + ih) = \sum_{j \ge 0} (-1)^{j} f^{(2j + 1)}(x) h^{2j + 1}/(2j + 1)!$. $h$'ye bölün.
+1. $0 < h < r$ için $f(x + ih) = \sum_k f^{(k)}(x) (ih)^{k}/k!$ Taylor serisi yakınsar ve katsayıları gerçektir. Sanal kısım tek sayı olan $k = 2j + 1$ terimlerinden gelir: $\operatorname{Im} f(x + ih) = \sum_{j \ge 0} (-1)^{j} f^{(2j + 1)}(x) h^{2j + 1}/(2j + 1)!$. $h$'ye bölün.
 2. Hata $\sum_{j \ge 1} (-1)^{j} f^{(2j + 1)}(x) h^{2j}/(2j + 1)!$ olur ve her terimin büyüklüğü en çok $M h^{2j}/r^{2j + 1}$'dir. Geometrik toplam $\frac{M}{r} \cdot \frac{h^{2}/r^{2}}{1 - h^{2}/r^{2}} = \frac{M h^{2}}{r^{3}(1 - h^{2}/r^{2})}$ olur.
 :::
 

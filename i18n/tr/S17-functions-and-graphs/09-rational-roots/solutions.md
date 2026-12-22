@@ -117,9 +117,9 @@ Kontrol: $8 + 18 - 26 = 0$. $D > 0$ olduğu için @prop:rrt-one-root uyarınca 2
 ::: solution exr:rrt-parity
 (a) $f(x) = \sum a_kx^k$ yazın. O zaman $f(a) - f(b) = \sum a_k\left(a^k - b^k\right)$. İpucuna göre her $a^k - b^k$ farkı, $a - b$ çarpı bir tam sayıdır. Bu yüzden $a - b$ toplamı böler.
 
-(b) $r$ bir tam sayı olsun. $r$ çiftse $r - 0$ çifttir ve (a) uyarınca $f(r) - f(0)$'ı böler. Böylece $f(r) - f(0)$ çifttir ve $f(r)$, $f(0)$ gibi tektir. $r$ tekse $r - 1$ çifttir ve aynı biçimde $f(r)$, $f(1)$ gibi tektir. Bir tek sayı 0 değildir, bu yüzden $r$ kök değildir.
+(b) $r$ bir tam sayı olsun. $r$ çiftse $r - 0$ çifttir ve (a) uyarınca $f(r) - f(0)$'ı böler. Böylece $f(r) - f(0)$ çift sayıdır ve $f(r)$, $f(0)$ gibi tek sayıdır. $r$ tekse $r - 1$ çifttir ve aynı biçimde $f(r)$, $f(1)$ gibi tek sayıdır. 0 tek sayı değildir, bu yüzden $r$ kök değildir.
 
-(c) $f(0) = 7$ ve $f(1) = 11$ tektir. (b) uyarınca tam sayı kök yoktur.
+(c) $f(0) = 7$ ve $f(1) = 11$ tek sayıdır. (b) uyarınca tam sayı kök yoktur.
 :::
 
 ::: hint exr:rrt-cardano-sum

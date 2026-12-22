@@ -57,7 +57,7 @@ $Z \sim \mathcal{N}(0, 1)$ ise $\mathbb{E}[Z] = 0$ ve $\operatorname{Var}(Z) = 1
 :::
 
 ::: proof
-Önce, $-\varphi$ fonksiyonunun türevi $z \varphi(z)$ olduğundan $\int_0^b z \varphi(z) \, dz = \frac{1}{\sqrt{2\pi}} \big( 1 - e^{-b^2/2} \big) \to \frac{1}{\sqrt{2\pi}}$ olur. Simetriden $\int_{-\infty}^\infty |z| \varphi(z) \, dz = \frac{2}{\sqrt{2\pi}}$ sonludur, dolayısıyla $Z$'nin bir ortalaması vardır. $z \varphi(z)$ fonksiyonu tektir, bu yüzden $[-b, b]$ üzerindeki integralleri 0'dır ve $\mathbb{E}[Z] = 0$ olur.
+Önce, $-\varphi$ fonksiyonunun türevi $z \varphi(z)$ olduğundan $\int_0^b z \varphi(z) \, dz = \frac{1}{\sqrt{2\pi}} \big( 1 - e^{-b^2/2} \big) \to \frac{1}{\sqrt{2\pi}}$ olur. Simetriden $\int_{-\infty}^\infty |z| \varphi(z) \, dz = \frac{2}{\sqrt{2\pi}}$ sonludur, dolayısıyla $Z$'nin bir ortalaması vardır. $z \varphi(z)$ tek fonksiyondur, bu yüzden $[-b, b]$ üzerindeki integralleri 0'dır ve $\mathbb{E}[Z] = 0$ olur.
 
 İkinci moment için $[-b, b]$ üzerinde $z$ ve $z \varphi(z) = (-\varphi)'(z)$ çarpanlarıyla kısmi integral alın:
 $$ \int_{-b}^{b} z^2 \varphi(z) \, dz = \big[ -z \varphi(z) \big]_{-b}^{b} + \int_{-b}^{b} \varphi(z) \, dz = -2b \varphi(b) + \int_{-b}^{b} \varphi(z) \, dz . $$

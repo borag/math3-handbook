@@ -50,7 +50,7 @@ $r$ bir sayı, $k \ge 1$ bir doğal sayı olsun.
 $(x - r)^k$ kuvveti, hepsi $x - r$'ye eşit olan $k$ çarpanın çarpımıdır. $x > r$ ise hiçbir çarpan negatif değildir, bu yüzden kuvvet pozitiftir. $x < r$ ise $k$ çarpanın hepsi negatiftir ve @prop:sgn-product gereği kuvvet, $k$ tekse negatif, $k$ çiftse pozitiftir.
 :::
 
-::: theorem thm:sgn-multiplicity (İşaret tek kuvvetlerde değişir)
+::: theorem thm:sgn-multiplicity (Kuvvet tek sayıysa işaret değişir)
 $c \ne 0$, $r_1 < r_2 < \cdots < r_m$ farklı kökler ve $k_i \ge 1$ doğal sayılar olmak üzere $f$ şöyle olsun:
 $$ f(x) = c(x - r_1)^{k_1}(x - r_2)^{k_2}\cdots(x - r_m)^{k_m}, $$
 O zaman $f(x)$, birbirini izleyen iki kök arasındaki her aralıkta sabit işaretlidir ve $(r_m, \infty)$ üzerinde $c$'nin işaretini taşır. $r_i$ kökünde işaret, $k_i$ tekse değişir, $k_i$ çiftse aynı kalır.

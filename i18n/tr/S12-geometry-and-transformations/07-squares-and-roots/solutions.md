@@ -102,7 +102,7 @@ $$
 
 ::: solution exr:sqr-primes
 1. $324 = 2^2 \cdot 3^4$. Her üs çifttir, bu yüzden 324 bir karedir ve $\sqrt{324} = 2 \cdot 3^2 = 18$.
-2. $1000 = 2^3 \cdot 5^3$. Üsler tektir, bu yüzden 1000 bir kare değildir. Ayrıca $31^2 = 961$ ve $32^2 = 1024$.
+2. $1000 = 2^3 \cdot 5^3$. Üsler tek sayıdır, bu yüzden 1000 bir kare değildir. Ayrıca $31^2 = 961$ ve $32^2 = 1024$.
 3. $2025 = 3^4 \cdot 5^2$, bu yüzden bir karedir ve $\sqrt{2025} = 3^2 \cdot 5 = 45$.
 :::
 

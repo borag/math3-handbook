@@ -33,7 +33,7 @@ $f'(a) \ne 0$ koşulu gereklidir. $x^3$ fonksiyonu $\mathbb{R}$ üzerinde sürek
 ::: example ex:der-roots (Kökler)
 $n \ge 2$ olsun. $f(x) = x^n$ fonksiyonu $(0, \infty)$ açık aralığında sürekli ve kesin artandır ve tersi $(0, \infty)$ üzerinde $g(y) = \sqrt[n]{y}$ fonksiyonudur. $a > 0$ için $f'(a) = n a^{n - 1} > 0$ olur. $a = \sqrt[n]{b}$ alınırsa teorem şunu verir:
 $$ \big(\sqrt[n]{b}\big)' = \frac{1}{n \big(\sqrt[n]{b}\big)^{n - 1}} = \frac1n \, b^{\frac1n - 1} \quad \text{şu değerler için: } b > 0 , $$
-burada $b^{1/n - 1} = \sqrt[n]{b} / b$ olur. $n = 2$ için bu, @ex:der-from-definition içindeki gibi $1/(2\sqrt b)$ eder. Tek $n$ için aynı formül $b < 0$ için de geçerlidir ve $b = 0$ noktasında türev yoktur.
+burada $b^{1/n - 1} = \sqrt[n]{b} / b$ olur. $n = 2$ için bu, @ex:der-from-definition içindeki gibi $1/(2\sqrt b)$ eder. $n$ tek sayı ise aynı formül $b < 0$ için de geçerlidir ve $b = 0$ noktasında türev yoktur.
 :::
 
 $x > 0$ ve $p$ ile $q \ge 1$ tam sayıları için $x^{p/q} = \big(\sqrt[q]{x}\big)^p$ olsun. Kuvvetler için kurallar, bu sayının yalnızca $p/q$ kesrine bağlı olduğunu ve kesri nasıl yazdığımıza bağlı olmadığını gösterir; böylece her rasyonel $r$ için $x^r$ tanımlı olur.

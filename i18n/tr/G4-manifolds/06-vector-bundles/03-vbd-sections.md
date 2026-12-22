@@ -70,7 +70,7 @@ $TS^2$ teğet demeti aşikâr değildir: $S^2$ üzerinde, her $p$ noktasında $T
 İspat, ekvator üzerindeki @eq:vbd-ts2-transition geçiş fonksiyonunu ve matrislerden oluşan bir döngünün dolanım sayısını kullanır. İspat, @sec:vbd-clutching kısmının sonunda, @prop:vbd-clutching-degree önermesinden sonra verilir. Özetle: bir global çatı, geçiş fonksiyonunu ekvator boyunca tersinir matrisler içinden sabit bir matrise deforme etmemizi sağlardı. Ama onun ilk sütunu orijin etrafında iki kez döner ve hiçbir deformasyon bunu değiştiremez.
 :::
 
-$S^2$ üzerinde hiçbir yerde sıfır olmayan pürüzsüz bir $X$ vektör alanı, $X(p)$, $p \times X(p)$ çatısını verirdi, çünkü $p \times X(p)$ teğettir ve $X(p)$'ye diktir. Böylece @thm:vbd-ts2-nontrivial şunu da söyler: $S^2$ üzerindeki her pürüzsüz vektör alanının bir sıfırı vardır. Boyutu tek olan küreler farklı davranır: @prop:vff-odd-spheres her birinde hiçbir yerde sıfır olmayan bir alan verir.
+$S^2$ üzerinde hiçbir yerde sıfır olmayan pürüzsüz bir $X$ vektör alanı, $X(p)$, $p \times X(p)$ çatısını verirdi, çünkü $p \times X(p)$ teğettir ve $X(p)$'ye diktir. Böylece @thm:vbd-ts2-nontrivial şunu da söyler: $S^2$ üzerindeki her pürüzsüz vektör alanının bir sıfırı vardır. Boyutu tek sayı olan küreler farklı davranır: @prop:vff-odd-spheres her birinde hiçbir yerde sıfır olmayan bir alan verir.
 
 ::: check chk:vbd-sections
 1. $S^1$ üzerinde, $TS^1$'in bir kesiti olarak $s = (-y, x)$ ve $f(x, y) = 2 + x$ olsun. $fs$'yi $c(p) \, \partial_\theta|_p$ biçiminde yazın. Bu bir çatı mıdır?

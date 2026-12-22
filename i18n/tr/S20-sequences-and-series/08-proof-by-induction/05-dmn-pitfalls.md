@@ -10,9 +10,9 @@ Tümevarımla ispat iki parçaya da ihtiyaç duyar. Bu kısım, parçalardan bir
 
 ## Başlangıcı olmayan bir adım
 
-$P(n)$, “$n^2 + n$ tektir” ifadesi olsun. Adım işler. $n^2 + n$ tek ise
+$P(n)$, “$n^2 + n$ tek sayıdır” ifadesi olsun. Adım işler. $n^2 + n$ tek sayı ise
 $$ (n + 1)^2 + (n + 1) = (n^2 + n) + 2(n + 1) $$
-sayısı bir tek sayı ile bir çift sayının toplamıdır, yani tektir. Ama $P(1)$ “2 tektir” der ve bu yanlıştır. Gerçekte $n^2 + n = n(n + 1)$ her zaman çifttir, çünkü ardışık iki sayıdan biri çifttir. Bu, @fig:dmn-dominoes içindeki resmin (b) parçasıdır: sıra hazırdır ama hiçbir domino devrilmez.
+sayısı tek sayı ile çift sayının toplamıdır, yani tek sayıdır. Ama $P(1)$ “2 tek sayıdır” der ve bu yanlıştır. Gerçekte $n^2 + n = n(n + 1)$ her zaman çifttir, çünkü ardışık iki sayıdan biri çifttir. Bu, @fig:dmn-dominoes içindeki resmin (b) parçasıdır: sıra hazırdır ama hiçbir domino devrilmez.
 
 Ters hata, adımı olmayan bir başlangıçtır. @sec:dmn-patterns kısmındaki Euler'in $n^2 + n + 41$ ifadesinin 40 doğru durumu vardır ama adımı yoktur ve devrilme $n = 40$'ta durur.
 

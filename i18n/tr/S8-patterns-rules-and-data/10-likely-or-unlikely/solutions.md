@@ -35,7 +35,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:chc-words-b
-(a) Yarı yarıya: 6 yüzden 3'ü tektir. (b) Olası: 4'te 3. (c) İmkânsız. (d) Kesin: en büyük toplam 12'dir.
+(a) Yarı yarıya: 6 yüzden 3'ü tek sayıdır. (b) Olası: 4'te 3. (c) İmkânsız. (d) Kesin: en büyük toplam 12'dir.
 :::
 
 ::: solution exr:chc-die

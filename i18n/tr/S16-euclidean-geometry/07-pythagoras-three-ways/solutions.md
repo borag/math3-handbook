@@ -81,7 +81,7 @@ Her durumda en uzun kenarın karesini, diğer iki karenin toplamıyla karşıla�
 :::
 
 ::: solution exr:pyt-triples-table
-$(5, 1)$ için $(24, 10, 26)$, $(5, 3)$ için $(16, 30, 34)$, $(6, 5)$ için $(11, 60, 61)$ ve $(7, 2)$ için $(45, 28, 53)$ bulunur. Kontrol: $45^2 + 28^2 = 2025 + 784 = 2809 = 53^2$. İlk ikisinin ortak böleni 2'dir, çünkü $m$ ve $n$ ikisi de tektir. Son ikisi ilkeldir: 61 ve 53 asal sayıdır ve diğer sayıları bölmez.
+$(5, 1)$ için $(24, 10, 26)$, $(5, 3)$ için $(16, 30, 34)$, $(6, 5)$ için $(11, 60, 61)$ ve $(7, 2)$ için $(45, 28, 53)$ bulunur. Kontrol: $45^2 + 28^2 = 2025 + 784 = 2809 = 53^2$. İlk ikisinin ortak böleni 2'dir, çünkü $m$ ve $n$ ikisi de tek sayıdır. Son ikisi ilkeldir: 61 ve 53 asal sayıdır ve diğer sayıları bölmez.
 :::
 
 ::: solution exr:pyt-screen
@@ -184,15 +184,15 @@ Uzunluğu $s$ olan bir doğru parçası üzerindeki yarım dairenin alanı $\tfr
 :::
 
 ::: hint exr:pyt-even-leg
-(b) için $x$ ve $y$ ikisi de tekse, $x^2 + y^2$ sayısının 4'e bölümünden kalan nedir?
+(b) için $x$ ve $y$ ikisi de tek sayıysa, $x^2 + y^2$ sayısının 4'e bölümünden kalan nedir?
 :::
 
 ::: solution exr:pyt-even-leg
 (a) $(2k + 1)^2 = 4(k^2 + k) + 1$ ve $(2k)^2 = 4k^2$.
 
-(b) $x$ ve $y$ ikisi de tekse, $x^2 + y^2$ sayısının 4'e bölümünden kalan 2'dir. (a) ile hiçbir kare böyle değildir. Bu yüzden $x$ ya da $y$ çifttir.
+(b) $x$ ve $y$ ikisi de tek sayıysa, $x^2 + y^2$ sayısının 4'e bölümünden kalan 2'dir. (a) ile hiçbir kare böyle değildir. Bu yüzden $x$ ya da $y$ çifttir.
 
-(c) $x$ ve $y$ ikisi de çiftse $z^2$ çifttir, bu yüzden $z$ çifttir ve 2 ortak bölendir. İlkel bir üçlüde bu olamaz, bu yüzden (b) ile $x$ ile $y$'den yalnızca biri çifttir. O zaman $z^2 = x^2 + y^2$ sayısının 4'e bölümünden kalan 1'dir, bu yüzden $z$ tektir.
+(c) $x$ ve $y$ ikisi de çiftse $z^2$ çifttir, bu yüzden $z$ çifttir ve 2 ortak bölendir. İlkel bir üçlüde bu olamaz, bu yüzden (b) ile $x$ ile $y$'den yalnızca biri çifttir. O zaman $z^2 = x^2 + y^2$ sayısının 4'e bölümünden kalan 1'dir, bu yüzden $z$ tek sayıdır.
 :::
 
 ::: hint exr:pyt-spider

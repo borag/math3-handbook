@@ -70,7 +70,7 @@ Bir dikdörtgenin genişliği $w$ santimetre, uzunluğu ise genişliğinden 3 sa
 :::
 
 ::: exercise exr:wri-even-plus-odd {level=2}
-Bir çift sayı ile bir tek sayının toplamının tek olduğunu ispatlayın. @prop:wri-odd-sum içindeki ispatta olduğu gibi, çift sayı için $a$ harfini, tek sayı için $b$ harfini kullanın.
+Çift sayı ile tek sayının toplamının tek sayı olduğunu ispatlayın. @prop:wri-odd-sum içindeki ispatta olduğu gibi, çift sayı için $a$ harfini, tek sayı için $b$ harfini kullanın.
 :::
 
 ::: exercise exr:wri-fix-proof {level=2}

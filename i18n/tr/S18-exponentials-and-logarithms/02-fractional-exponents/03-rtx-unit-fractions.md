@@ -28,7 +28,7 @@ $a > 0$ ve $n \ge 2$ bir doğal sayı olsun. O zaman $a^{1/n} = \sqrt[n]{a}$ olu
 
 Buna göre $81^{1/4} = 3$, $1000^{1/3} = 10$, $\left(\frac{1}{32}\right)^{1/5} = \frac{1}{2}$ ve $7^{1/2} = \sqrt{7}$ olur. Tanıma göre $a^{1/n}$ pozitiftir ve $\left(a^{1/n}\right)^n = a$ olur.
 
-$n$ tek olduğunda ve $\sqrt[n]{a}$ negatif $a$ için anlamlı olduğunda bile $a > 0$ koşulunu isteriz. Negatif tabanda neyin ters gittiğini Kısım 4 gösterir. Negatif bir sayı için kök işaretini koruruz: $\sqrt[3]{-8}$ gibi. Taban 0 ise gerektiğinde $\sqrt[n]{0} = 0$ yazarız.
+$n$ tek sayı olduğunda ve $\sqrt[n]{a}$ negatif $a$ için anlamlı olduğunda bile $a > 0$ koşulunu isteriz. Negatif tabanda neyin ters gittiğini Kısım 4 gösterir. Negatif bir sayı için kök işaretini koruruz: $\sqrt[3]{-8}$ gibi. Taban 0 ise gerektiğinde $\sqrt[n]{0} = 0$ yazarız.
 
 ## Dörtte birlik adımlar
 

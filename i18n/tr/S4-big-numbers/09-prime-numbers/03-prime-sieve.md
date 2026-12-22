@@ -61,7 +61,7 @@ Tablonun sütunlarına bakın. İlk satırdan sonra asal sayılar yalnızca 1, 3
 ::: example ex:prime-91 (91 asal mı?)
 Pek çok kişi 91'in asal olduğunu düşünür. Öyle mi?
 
-*Cevap.* 91 tektir, bu yüzden 2 bir çarpan değildir. $91 \div 3 = 30$ kalan 1, bu yüzden 3 bir çarpan değildir. 0 ya da 5 ile bitmez, bu yüzden 5 bir çarpan değildir. Ama $91 \div 7 = 13$ ve kalan yoktur. Yani $91 = 7 \times 13$ ve 91 bileşiktir. Kalbur onun üstünü 7'nin katı olarak çizdi.
+*Cevap.* 91 tek sayıdır, bu yüzden 2 bir çarpan değildir. $91 \div 3 = 30$ kalan 1, bu yüzden 3 bir çarpan değildir. 0 ya da 5 ile bitmez, bu yüzden 5 bir çarpan değildir. Ama $91 \div 7 = 13$ ve kalan yoktur. Yani $91 = 7 \times 13$ ve 91 bileşiktir. Kalbur onun üstünü 7'nin katı olarak çizdi.
 :::
 
 ::: pitfall pit:prime-cross-too-early (Daire içine alınan sayının üstünü çizmeyin)

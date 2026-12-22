@@ -33,7 +33,7 @@ reviewed_by: ""
 1. $\left(\frac{1}{3}\right)^{\pi} = 3^{-\pi}$. Taban $\frac{1}{3}$, 1'den küçüktür ve $\pi > 3$ olduğu için $\left(\frac{1}{3}\right)^{\pi} < \left(\frac{1}{3}\right)^3$.
 2. $(0, 1)$ ve $(-1, 2)$ grafiğin üzerindedir. $(1, 2)$ noktası grafikte değildir, çünkü $\left(\frac{1}{2}\right)^1 = \frac{1}{2}$.
 3. $\sqrt[3]{-2} \approx -1.26$, eksenin altındadır. $\left(\sqrt[3]{-2}\right)^2 \approx 1.59$, üstündedir. $(-2)^1 = -2$, altındadır.
-4. $\sqrt{2}$ üssünün yakınında, paydası tek olan $-3$ kuvvetleri hem $3^{\sqrt{2}}$'ye hem de $-3^{\sqrt{2}}$'ye yaklaşır, bu yüzden sıkıştırma olmaz. @prop:rexp-no-negative önermesindeki gibi üs kuralları da bozulurdu.
+4. $\sqrt{2}$ üssünün yakınında, paydası tek sayı olan $-3$ kuvvetleri hem $3^{\sqrt{2}}$'ye hem de $-3^{\sqrt{2}}$'ye yaklaşır, bu yüzden sıkıştırma olmaz. @prop:rexp-no-negative önermesindeki gibi üs kuralları da bozulurdu.
 :::
 
 ::: answer chk:rexp-compare

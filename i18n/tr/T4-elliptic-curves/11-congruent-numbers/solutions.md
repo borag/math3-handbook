@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cnum-twists
-1. $E_{10} = E_1^{(10)}$. İki eğri, $x = 10X$, $y = 10\sqrt{10}\,Y$ ile $\mathbb{Q}(\sqrt{10})$ üzerinde izomorftur. 2. $(2/13) = -1$ olduğundan $\#E_2(\mathbb{F}_{13}) = 14 + 6 = 20$ olur. $4^2 = 16 \equiv 3$ olduğundan $(3/13) = 1$ olur, bu yüzden $\#E_3(\mathbb{F}_{13}) = 14 - 6 = 8$ olur. 3. $13 \equiv 5$ ve $14 \equiv 6 \pmod 8$ olur, bu yüzden kök numarası $-1$'dir ve rankın tek olması öngörülür. $17 \equiv 1 \pmod 8$ olur, bu yüzden kök numarası $+1$'dir ve rankın çift olması öngörülür.
+1. $E_{10} = E_1^{(10)}$. İki eğri, $x = 10X$, $y = 10\sqrt{10}\,Y$ ile $\mathbb{Q}(\sqrt{10})$ üzerinde izomorftur. 2. $(2/13) = -1$ olduğundan $\#E_2(\mathbb{F}_{13}) = 14 + 6 = 20$ olur. $4^2 = 16 \equiv 3$ olduğundan $(3/13) = 1$ olur, bu yüzden $\#E_3(\mathbb{F}_{13}) = 14 - 6 = 8$ olur. 3. $13 \equiv 5$ ve $14 \equiv 6 \pmod 8$ olur, bu yüzden kök numarası $-1$'dir ve rankın tek sayı olması öngörülür. $17 \equiv 1 \pmod 8$ olur, bu yüzden kök numarası $+1$'dir ve rankın çift sayı olması öngörülür.
 :::
 
 ::: answer chk:cnum-tunnell
@@ -108,7 +108,7 @@ $(ka, kb, kc)$ üçlüsünün $E_{nk^2}$ üzerindeki noktası $(nk^2 \cdot kb/(k
 :::
 
 ::: solution exr:cnum-congruent-rank-proof
-(a) Alanı $n$ olan bir üçgen, $y \neq 0$ olan bir $P$ noktası verir. @thm:cnum-torsion gereğince bu bir burulma noktası değildir, bu yüzden rank pozitiftir. (b) $(6, 8, 10) = 2(3, 4, 5)$ için $q = 2$, yani $r = 2$ elde ederiz ve $r^2 = 4$, $n = 24$ sayısını böler. “$r = 1$” adımı bozulur. O zaman $c = 10$ olur ve $x(2P) = 25$ bir tam sayıdır, bu yüzden Nagell-Lutz hiçbir şey söylemez. İndirgeme, $E_{24}$ yerine $E_6$ eğrisini ve üçgenin yerine $(3, 4, 5)$ üçgenini koyar; orada $c = 5$ tektir.
+(a) Alanı $n$ olan bir üçgen, $y \neq 0$ olan bir $P$ noktası verir. @thm:cnum-torsion gereğince bu bir burulma noktası değildir, bu yüzden rank pozitiftir. (b) $(6, 8, 10) = 2(3, 4, 5)$ için $q = 2$, yani $r = 2$ elde ederiz ve $r^2 = 4$, $n = 24$ sayısını böler. “$r = 1$” adımı bozulur. O zaman $c = 10$ olur ve $x(2P) = 25$ bir tam sayıdır, bu yüzden Nagell-Lutz hiçbir şey söylemez. İndirgeme, $E_{24}$ yerine $E_6$ eğrisini ve üçgenin yerine $(3, 4, 5)$ üçgenini koyar; orada $c = 5$ tek sayıdır.
 :::
 
 ::: solution exr:cnum-fermat1670
@@ -116,5 +116,5 @@ $(ka, kb, kc)$ üçlüsünün $E_{nk^2}$ üzerindeki noktası $(nk^2 \cdot kb/(k
 :::
 
 ::: solution exr:cnum-tunnell1983
-(a) Çarpım $g_1, g_3, \dots, g_{39} = 1, 2, 0, 0, 1, -2, 0, 0, -4, -2, 0, 0, -3, 0, 0, 0, 4, -4, 0, 0$ verir. Örneğin $A(17) - 2B(17) = 16 - 8 = 8 = -2 \cdot (-4)$ olur. Makineyle yapılan bir kontrol, bütün tek $n < 600$ için $A(n) - 2B(n) = -2g_n$ olduğunu ve çift $n$ için $g_n = 0$ olduğunu doğrular. (b) $h = q\prod(1 - q^{8k})(1 - q^{16k})\sum q^{4m^2} = \sum h_n q^n$ ile aynı kontrol, tek $n < 600$ için $C(n) - 2D(n) = -2h_n$ verir. Örneğin $h_{21} = -4$ ve $C(21) - 2D(21) = 8$ olur. (c) Tunnell, tek karesiz $n$ için $L(E_n, 1)$ değerinin $g_n^2/\sqrt{n}$ ile sıfırdan farklı bir sabitin çarpımı olduğunu ve çift $n$ için $h_{n/2}$ ile benzer bir formülün geçerli olduğunu ispatlar. Bu yüzden $L(E_n, 1) = 0$ ancak ve ancak ölçüt sağlanıyorsa doğrudur. Coates ve Wiles teoremiyle birlikte bu, @thm:cnum-tunnell teoreminin 1. ve 2. maddelerini verir, sanı ise 3. maddeyi verir.
+(a) Çarpım $g_1, g_3, \dots, g_{39} = 1, 2, 0, 0, 1, -2, 0, 0, -4, -2, 0, 0, -3, 0, 0, 0, 4, -4, 0, 0$ verir. Örneğin $A(17) - 2B(17) = 16 - 8 = 8 = -2 \cdot (-4)$ olur. Makineyle yapılan bir kontrol, bütün $n < 600$ tek sayıları için $A(n) - 2B(n) = -2g_n$ olduğunu ve $n$ çift sayıları için $g_n = 0$ olduğunu doğrular. (b) $h = q\prod(1 - q^{8k})(1 - q^{16k})\sum q^{4m^2} = \sum h_n q^n$ ile aynı kontrol, $n < 600$ tek sayıları için $C(n) - 2D(n) = -2h_n$ verir. Örneğin $h_{21} = -4$ ve $C(21) - 2D(21) = 8$ olur. (c) Tunnell, karesiz $n$ tek sayıları için $L(E_n, 1)$ değerinin $g_n^2/\sqrt{n}$ ile sıfırdan farklı bir sabitin çarpımı olduğunu ve $n$ çift sayıları için $h_{n/2}$ ile benzer bir formülün geçerli olduğunu ispatlar. Bu yüzden $L(E_n, 1) = 0$ ancak ve ancak ölçüt sağlanıyorsa doğrudur. Coates ve Wiles teoremiyle birlikte bu, @thm:cnum-tunnell teoreminin 1. ve 2. maddelerini verir, sanı ise 3. maddeyi verir.
 :::

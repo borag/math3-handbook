@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:bap-series
 1. $x^3 = \frac{3}{4} T_1 + \frac{1}{4} T_3$, yani $a_1 = \frac{3}{4}$, $a_3 = \frac{1}{4}$ ve diğer katsayılar $0$'dır.
 2. Kutup $2 = \frac{1}{2}(\rho + \rho^{-1})$ noktasındadır, yani $\rho = 2 + \sqrt{3} \approx 3.73$. Her derece $\log_{10} \rho \approx 0.57$ basamak verir.
-3. $\operatorname{sign} x$ fonksiyonunun büyüklüğü $2$ olan bir sıçraması vardır, yani $V = 2$ ve $\lvert a_k \rvert \le 4/(\pi k)$. Gerçek tek katsayılar $\frac{4}{\pi} (-1)^{(k - 1)/2}/k$'dır, bu yüzden sınır keskindir. İntegrali olan $\lvert x \rvert$ fonksiyonunun katsayıları, $k$'nin bir kuvveti kadar daha hızlı azalır.
+3. $\operatorname{sign} x$ fonksiyonunun büyüklüğü $2$ olan bir sıçraması vardır, yani $V = 2$ ve $\lvert a_k \rvert \le 4/(\pi k)$. Gerçek tek numaralı katsayılar $\frac{4}{\pi} (-1)^{(k - 1)/2}/k$'dır, bu yüzden sınır keskindir. İntegrali olan $\lvert x \rvert$ fonksiyonunun katsayıları, $k$'nin bir kuvveti kadar daha hızlı azalır.
 :::
 
 ::: answer chk:bap-near-best
@@ -111,7 +111,7 @@ $\alpha_k = \langle x p_k, p_k \rangle / \langle p_k, p_k \rangle$ ve $\beta_k =
 :::
 
 ::: solution exr:bap-legendre-rec
-1. Tümevarımla $p_k$, $x^{k}$ gibi çifttir ya da tektir, bu yüzden $x p_k^2$ tektir ve $[-1, 1]$ üzerindeki integrali $0$'dır.
+1. Tümevarımla $p_k$, $x^{k}$ gibi çifttir ya da tektir, bu yüzden $x p_k^2$ tek fonksiyondur ve $[-1, 1]$ üzerindeki integrali $0$'dır.
 2. $\langle 1, 1 \rangle = 2$ ve $\langle x, x \rangle = \frac{2}{3}$, yani $\beta_1 = \frac{1}{3}$ ve $p_2 = x^2 - \frac{1}{3}$. Sonra $\langle p_2, p_2 \rangle = \frac{2}{5} - \frac{4}{9} + \frac{2}{9} = \frac{8}{45}$, yani $\beta_2 = \frac{4}{15}$ ve $p_3 = x p_2 - \frac{4}{15} x = x^3 - \frac{3}{5} x$.
 3. $P_2 = \frac{1}{2}(3x^2 - 1) = \frac{3}{2} p_2$ ve $P_3 = \frac{1}{2}(5x^3 - 3x) = \frac{5}{2} p_3$.
 :::
@@ -137,7 +137,7 @@ Hata içbükeydir, bu yüzden dönüşümlü olduğu noktalar $0$, bir iç nokta
 :::
 
 ::: hint exr:bap-abs-coeffs
-Simetri nedeniyle tek katsayılar sıfırdır. $k = 2m$ için $[0, \frac{\pi}{2}]$ üzerinde $2 \cos \theta \cos 2m\theta = \cos(2m + 1)\theta + \cos(2m - 1)\theta$ özdeşliğini kullanın.
+Simetri nedeniyle tek numaralı katsayılar sıfırdır. $k = 2m$ için $[0, \frac{\pi}{2}]$ üzerinde $2 \cos \theta \cos 2m\theta = \cos(2m + 1)\theta + \cos(2m - 1)\theta$ özdeşliğini kullanın.
 :::
 
 ::: solution exr:bap-abs-coeffs

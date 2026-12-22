@@ -25,7 +25,7 @@ $$ |f(x) g(x) - f(y) g(y)| \le |f(x)| \, |g(x) - g(y)| + |g(y)| \, |f(x) - f(y)|
 4. $[0, 1]$ üzerinde $\sum_{k=0}^{n} c_k e^{-kx}$ fonksiyonları, çünkü $e^{-jx} e^{-kx} = e^{-(j + k)x}$.
 :::
 
-$[-1, 1]$ üzerindeki tek polinomlar bir doğrusal alt uzay oluşturur, ama $x \cdot x = x^2$ tek değildir, bu yüzden bir cebir oluşturmazlar. Fonksiyon cebirlerinin kesişimi bir fonksiyon cebiridir. Bu yüzden her $S \subseteq C(K)$ kümesi için $S$'yi içeren en küçük bir cebir vardır. Bu cebir, $S$'nin sonlu sayıda elemanı cinsinden yazılan sabit terimsiz polinomlardan oluşur.
+$[-1, 1]$ üzerindeki tek polinomlar bir doğrusal alt uzay oluşturur, ama $x \cdot x = x^2$ tek fonksiyon değildir, bu yüzden bir cebir oluşturmazlar. Fonksiyon cebirlerinin kesişimi bir fonksiyon cebiridir. Bu yüzden her $S \subseteq C(K)$ kümesi için $S$'yi içeren en küçük bir cebir vardır. Bu cebir, $S$'nin sonlu sayıda elemanı cinsinden yazılan sabit terimsiz polinomlardan oluşur.
 
 ::: proposition prop:sw-closure-algebra (Bir cebirin kapanışı)
 $A$, $C(K)$'nin bir alt cebiri ise, $A$'nın $C(K)$ içindeki kapanışı $\overline A$ da $C(K)$'nin bir alt cebiridir.

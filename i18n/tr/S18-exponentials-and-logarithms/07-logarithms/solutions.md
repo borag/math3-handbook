@@ -102,7 +102,7 @@ $a = 10^f$ alın; o zaman $n = a \cdot 10^k$ ve $1 \le a < 10$ olur. Bu bilimsel
 :::
 
 ::: hint exr:logd-not-power
-$\log_2 n = \frac{p}{q}$ eşitliğinden $2^p = n^q$ bulunur. $n = 2^a m$ yazın; burada $m$ tektir. $m > 1$ ise $m$ sayısı $2^p$'yi böler ama 2'nin bir kuvvetinin tek olan tek böleni 1'dir.
+$\log_2 n = \frac{p}{q}$ eşitliğinden $2^p = n^q$ bulunur. $n = 2^a m$ yazın; burada $m$ tek sayıdır. $m > 1$ ise $m$ sayısı $2^p$'yi böler ama 2'nin bir kuvvetini bölen tek sayı yalnızca 1'dir.
 :::
 
 ::: hint exr:logd-slower

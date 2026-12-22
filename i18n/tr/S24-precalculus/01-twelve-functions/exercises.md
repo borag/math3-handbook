@@ -55,7 +55,7 @@ $\sin x + \cos x$ sınırlı mıdır? $x \sin x$ sınırlı mıdır? Cevapların
 :::
 
 ::: exercise exr:twf-name {level=2}
-Verilen özellikleri taşıyan temel fonksiyonu adlandırın. (a) Bütün $x$ için tanımlıdır, tektir ve sınırlıdır. (b) Tanım kümesi $x > 0$ ve görüntü kümesi bütün gerçek sayılardır. (c) Görüntü kümesi tam sayılar kümesidir. (d) Hiçbir zaman sıfır olmaz ve görüntü kümesi $y > 0$'dır.
+Verilen özellikleri taşıyan temel fonksiyonu adlandırın. (a) Bütün $x$ için tanımlıdır, tek fonksiyondur ve sınırlıdır. (b) Tanım kümesi $x > 0$ ve görüntü kümesi bütün gerçek sayılardır. (c) Görüntü kümesi tam sayılar kümesidir. (d) Hiçbir zaman sıfır olmaz ve görüntü kümesi $y > 0$'dır.
 :::
 
 ::: exercise exr:twf-logistic-inverse {level=3}

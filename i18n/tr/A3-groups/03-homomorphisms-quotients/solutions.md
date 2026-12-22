@@ -84,7 +84,7 @@ $U(8) = \{1, 3, 5, 7\}$, bu yüzden otomorfizmalar $\mu_1, \mu_3, \mu_5, \mu_7$'
 :::
 
 ::: solution exr:hom-center-dn
-Bir eleman, ancak ve ancak $r$ ve $s$ üreteçleriyle değişmeliyse merkezdedir. $r^k$ dönmesi $r$ ile değişmelidir ve $sr^k = r^{-k}s$ olduğundan $r^k$, ancak ve ancak $r^{2k} = e$, yani $n \mid 2k$ ise $s$ ile değişmelidir. Tek $n$ için bu $r^k = e$ demektir. Çift $n$ için $k \equiv 0$ ya da $k \equiv n/2 \pmod n$ demektir. $r^k s$ yansıması $r$ ile değişmeli değildir, çünkü $n \geq 3$ için $r(r^k s)r^{-1} = r^{k+2}s \neq r^k s$.
+Bir eleman, ancak ve ancak $r$ ve $s$ üreteçleriyle değişmeliyse merkezdedir. $r^k$ dönmesi $r$ ile değişmelidir ve $sr^k = r^{-k}s$ olduğundan $r^k$, ancak ve ancak $r^{2k} = e$, yani $n \mid 2k$ ise $s$ ile değişmelidir. $n$ tek sayıysa bu $r^k = e$ demektir. $n$ çift sayıysa $k \equiv 0$ ya da $k \equiv n/2 \pmod n$ demektir. $r^k s$ yansıması $r$ ile değişmeli değildir, çünkü $n \geq 3$ için $r(r^k s)r^{-1} = r^{k+2}s \neq r^k s$.
 :::
 
 ::: solution exr:hom-z2-mod-diagonal
@@ -96,7 +96,7 @@ $Z = Z(G)$ olsun ve $gZ$, $G/Z$'yi üretsin. $G$'nin her elemanı bir $g^k Z$ ya
 :::
 
 ::: solution exr:hom-commutator-dn
-@ex:hom-commutators örneğine göre $D_n'$, $r^2$'yi içerir, dolayısıyla $\langle r^2 \rangle$'yi içerir. Tersine, $\langle r^2 \rangle$ normaldir: devirli $\langle r \rangle$ grubunun bir alt grubudur ve $s r^{2} s^{-1} = r^{-2}$. Bölümde $r$ ve $s$'nin yan kümeleri birbiriyle değişmelidir, çünkü $rs = sr^{-1} = sr \cdot r^{-2}$. Bölümü üretirler, bu yüzden bölüm değişmelidir ve @prop:hom-abelianization gereğince $D_n' \subseteq \langle r^2 \rangle$. Tek $n$ için $r^2$, $\langle r \rangle$'yi üretir, bu yüzden $D_n/D_n'$'nin mertebesi 2'dir. Çift $n$ için $\langle r^2 \rangle$'nin mertebesi $n/2$'dir ve $D_n/D_n'$'nin mertebesi 4'tür.
+@ex:hom-commutators örneğine göre $D_n'$, $r^2$'yi içerir, dolayısıyla $\langle r^2 \rangle$'yi içerir. Tersine, $\langle r^2 \rangle$ normaldir: devirli $\langle r \rangle$ grubunun bir alt grubudur ve $s r^{2} s^{-1} = r^{-2}$. Bölümde $r$ ve $s$'nin yan kümeleri birbiriyle değişmelidir, çünkü $rs = sr^{-1} = sr \cdot r^{-2}$. Bölümü üretirler, bu yüzden bölüm değişmelidir ve @prop:hom-abelianization gereğince $D_n' \subseteq \langle r^2 \rangle$. $n$ tek sayıysa $r^2$, $\langle r \rangle$'yi üretir, bu yüzden $D_n/D_n'$'nin mertebesi 2'dir. $n$ çift sayıysa $\langle r^2 \rangle$'nin mertebesi $n/2$'dir ve $D_n/D_n'$'nin mertebesi 4'tür.
 :::
 
 ::: solution exr:hom-homs-z6-z4

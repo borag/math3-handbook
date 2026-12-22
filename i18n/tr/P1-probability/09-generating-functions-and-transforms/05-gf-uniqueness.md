@@ -34,7 +34,7 @@ $Z \sim \mathcal{N}(0, 1)$ ve $X = e^Z$ olsun. @thm:density-transform gereğince
 $$ g(x) = f(x) \big( 1 + \sin(2\pi \log x) \big) , \qquad x > 0 . $$
 O zaman $g \ge 0$ olur. $n = 0, 1, 2, \ldots$ için $\int_0^\infty x^n f(x) \sin(2\pi \log x) \, dx = 0$ olduğunu gösteriyoruz. $n = 0$ için bu, $g$'yi bir yoğunluk yapar. Her $n$ için de $g$'ye $f$ ile aynı $n$'inci momenti verir. $x = e^y$ dönüşümünü yapın:
 $$ \int_0^\infty x^n f(x) \sin(2\pi \log x) \, dx = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{\infty} e^{ny - y^2/2} \sin(2\pi y) \, dy . $$
-$ny - y^2/2 = n^2/2 - (y - n)^2/2$ yazın ve $y = n + u$ dönüşümünü yapın. $n$ bir tam sayı olduğu için $\sin(2\pi (n + u)) = \sin(2\pi u)$ olur. Bu durumda integral $\frac{e^{n^2/2}}{\sqrt{2\pi}} \int e^{-u^2/2} \sin(2\pi u) \, du$ olur. İntegrand $u$'da tek olduğundan integral 0'dır.
+$ny - y^2/2 = n^2/2 - (y - n)^2/2$ yazın ve $y = n + u$ dönüşümünü yapın. $n$ bir tam sayı olduğu için $\sin(2\pi (n + u)) = \sin(2\pi u)$ olur. Bu durumda integral $\frac{e^{n^2/2}}{\sqrt{2\pi}} \int e^{-u^2/2} \sin(2\pi u) \, du$ olur. İntegrand $u$'ya göre tek fonksiyon olduğundan integral 0'dır.
 :::
 
 $f$ ve $g$ yoğunlukları farklıdır, dolayısıyla dağılımlar da farklıdır (@fig:gf-mgf-infinite). $e^{n^2/2}$ momentleri öyle hızlı büyür ki $\sum_n \mathbb{E}[X^n] t^n / n!$ serisi her $t > 0$ için ıraksar. Gerçekten de her $t > 0$ için $M_X(t) = \infty$ olur, çünkü $e^{tx}$, $f(x)$'in azalmasından daha hızlı büyür.

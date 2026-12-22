@@ -46,14 +46,14 @@ olan doğrusal dönüşümler bir simetri oluşturur. $K$'nin karakteristiği $2
 :::
 
 ::: proof
-$V_i \otimes W_j$ üzerinde $\sigma$, takasın $(-1)^{i j}$ katıdır, dolayısıyla doğrusaldır, dereceyi korur ve bir izomorfizmadır. $f$ ve $g$ morfizmaları için $\sigma((f \otimes g)(v \otimes w)) = (-1)^{|f(v)| |g(w)|} g(w) \otimes f(v)$ olur ve bu vektörler $0$ olmadığında $|f(v)| = |v|$ ve $|g(w)| = |w|$'dir. Demek ki $\sigma$ doğaldır. @eq:mcc-hexagon eşitliğinde birleştiriciler saf tensörleri aynı çarpanlı saf tensörlere gönderir. Çarpanları homojen olan $(a \otimes b) \otimes c$ üzerinde, $|b \otimes c| = |b| + |c|$ olduğundan, sol taraf $(-1)^{|a| (|b| + |c|)}$ işaretini verir. Sağ taraf $(-1)^{|a| |b|} (-1)^{|a| |c|}$ verir; bu aynı işarettir. İkinci altıgen de aynı biçimde iki tarafta $(-1)^{(|a| + |b|) |c|}$ verir. Son olarak $\sigma \circ \sigma$, $v \otimes w$'yi $(-1)^{2 |v| |w|} = 1$ ile çarpar. Derecesi tek olan bir $v \ne 0$ vektörü için $\sigma(v \otimes v) = -v \otimes v$ olur ve $K$'de $2 \ne 0$ olduğunda bu, $v \otimes v$ değildir.
+$V_i \otimes W_j$ üzerinde $\sigma$, takasın $(-1)^{i j}$ katıdır, dolayısıyla doğrusaldır, dereceyi korur ve bir izomorfizmadır. $f$ ve $g$ morfizmaları için $\sigma((f \otimes g)(v \otimes w)) = (-1)^{|f(v)| |g(w)|} g(w) \otimes f(v)$ olur ve bu vektörler $0$ olmadığında $|f(v)| = |v|$ ve $|g(w)| = |w|$'dir. Demek ki $\sigma$ doğaldır. @eq:mcc-hexagon eşitliğinde birleştiriciler saf tensörleri aynı çarpanlı saf tensörlere gönderir. Çarpanları homojen olan $(a \otimes b) \otimes c$ üzerinde, $|b \otimes c| = |b| + |c|$ olduğundan, sol taraf $(-1)^{|a| (|b| + |c|)}$ işaretini verir. Sağ taraf $(-1)^{|a| |b|} (-1)^{|a| |c|}$ verir; bu aynı işarettir. İkinci altıgen de aynı biçimde iki tarafta $(-1)^{(|a| + |b|) |c|}$ verir. Son olarak $\sigma \circ \sigma$, $v \otimes w$'yi $(-1)^{2 |v| |w|} = 1$ ile çarpar. Derecesi tek sayı olan bir $v \ne 0$ vektörü için $\sigma(v \otimes v) = -v \otimes v$ olur ve $K$'de $2 \ne 0$ olduğunda bu, $v \otimes v$ değildir.
 :::
 
 Dereceli uzaylardan $\mathsf{Vect}_K$'ye giden unutkan funktör, $\varphi$ ve $\varphi_0$ birim morfizmalar olmak üzere güçlü monoidaldir. İşaret kuralını takasa göndermez. Takas da dereceli uzayların bir simetrisidir, dolayısıyla tek bir monoidal kategorinin iki farklı simetrisi vardır.
 
 ## Matris olarak örgüler
 
-`monoidal` paketi dereceli bir uzayı, taban vektörlerinin derecelerinin listesiyle saklar. `Braid` fonksiyonu $\sigma_{U, V}$'nin matrisini kurar: $i n + k$ yerindeki $e_i \otimes f_k$'yi, $k m + i$ yerindeki $\pm f_k \otimes e_i$'ye gönderir; iki vektör de tek olduğunda işaret $-1$'dir.
+`monoidal` paketi dereceli bir uzayı, taban vektörlerinin derecelerinin listesiyle saklar. `Braid` fonksiyonu $\sigma_{U, V}$'nin matrisini kurar: $i n + k$ yerindeki $e_i \otimes f_k$'yi, $k m + i$ yerindeki $\pm f_k \otimes e_i$'ye gönderir; iki vektörün de derecesi tek sayı olduğunda işaret $-1$'dir.
 
 ```go file=examples/F6/monoidal/monoidal.go region=swap
 m, n := u.Dim(), v.Dim()

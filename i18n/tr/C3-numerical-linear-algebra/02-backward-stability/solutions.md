@@ -115,7 +115,7 @@ theorem two_roundings (u d₁ d₂ : ℝ) (h0 : 0 ≤ u) (h1 : 2 * u < 1)
 ::: solution exr:bks-running-sum
 1. Modelin ikinci biçimine göre $\hat{s}_i (1 + \eta_i) = \hat{s}_{i - 1} + x_i$, yani $i \ge 2$ için $\hat{s}_i = \hat{s}_{i - 1} + x_i - \eta_i \hat{s}_i$ ve $\hat{s}_1 = x_1$. Bunları toplamak $\hat{s}_n = s - \sum_{i = 2}^{n} \eta_i \hat{s}_i$ verir ve $\lvert \eta_i \rvert \le u$ sınırı verir.
 2. $\lvert \hat{s}_i \rvert \le (1 + \gamma_{i - 1}) \sum_{j \le i} \lvert x_j \rvert$ ve $\sum_{i = 2}^{n} \sum_{j \le i} \lvert x_j \rvert \le (n - 1) \sum_j \lvert x_j \rvert$. Böylece yürüyen sınır en çok $(n - 1) u (1 + \gamma_{n - 1}) \sum_j \lvert x_j \rvert = \gamma_{n - 1} \sum_j \lvert x_j \rvert$ olur, çünkü $(n - 1) u (1 + \gamma_{n - 1}) = \gamma_{n - 1}$.
-3. Kısmi toplamlar $-1, 0, -1, 0, \dots$'dır ve hepsi kesindir. Yürüyen sınır, 3'ten $n - 1$'e kadar tek $i$'lerden gelen $u (n/2 - 1)$'dir. Önsel sınır $\gamma_{n - 1} n \approx n^2 u$'dur. İkisi de gerçek hata olan 0'ın üstündedir, ama yürüyen sınır önsel sınırın yaklaşık $2n$'de biridir.
+3. Kısmi toplamlar $-1, 0, -1, 0, \dots$'dır ve hepsi kesindir. Yürüyen sınır, 3'ten $n - 1$'e kadar tek sayı olan $i$'lerden gelen $u (n/2 - 1)$'dir. Önsel sınır $\gamma_{n - 1} n \approx n^2 u$'dur. İkisi de gerçek hata olan 0'ın üstündedir, ama yürüyen sınır önsel sınırın yaklaşık $2n$'de biridir.
 :::
 
 ::: solution exr:bks-mixed-example

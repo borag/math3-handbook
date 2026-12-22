@@ -133,7 +133,7 @@ Sistemin birbirinden farklı iki çözümü vardır, bu yüzden @prop:tcs-two-so
 ::: solution exr:tcs-sum-diff
 1. @prop:tcs-steps önermesini $a = 1$, $b = -1$ ve $c = d$ ile uygularsak sistemin tam olarak bir çözümü olduğu görülür: $x = \frac{d + s}{2}$ ve $y = s - x = \frac{s - d}{2}$. Kontrol: $x + y = \frac{2s}{2} = s$ ve $x - y = \frac{2d}{2} = d$.
 2. $x = \frac{s + d}{2}$ sayısı negatif değildir, bu yüzden doğal sayı olması için $s + d$'nin çift olması gerekir ve yeter. O zaman $s - d = (s + d) - 2d$ de çifttir. $y = \frac{s - d}{2}$ sayısının doğal sayı olması için $s - d$'nin çift olması ve $d \le s$ olması gerekir ve yeter. Demek ki çözümün bir doğal sayı ikilisi olması için $s$ ile $d$'nin ikisinin de çift ya da ikisinin de tek olması ve $d \le s$ olması gerekir ve yeter. Örneğin $s = 1$ ve $d = 3$ için $x = 2$ ve $y = -1$ bulunur.
-3. Hayır: $15 + 4 = 19$ tektir. Çözüm $x = \tfrac{19}{2}$ ve $y = \tfrac{11}{2}$ olurdu.
+3. Hayır: $15 + 4 = 19$ tek sayıdır. Çözüm $x = \tfrac{19}{2}$ ve $y = \tfrac{11}{2}$ olurdu.
 :::
 
 ::: hint exr:tcs-three-lines

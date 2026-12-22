@@ -91,7 +91,7 @@ Bu, G1'in @prop:tcon-r-r2 önermesinden sonra ve N3'ün @ex:mcon-line-plane örn
 Her $z$ için $h(-z) = -h(z)$ ise bir $h \colon S^1 \to S^1$ dönüşümüne tek dönüşüm denir.
 
 ::: lemma lem:fgrp-odd-degree (Çemberin tek dönüşümleri)
-Tek olan bir $h \colon S^1 \to S^1$ dönüşümünün derecesi tek sayıdır.
+Bir $h \colon S^1 \to S^1$ tek dönüşümünün derecesi tek sayıdır.
 :::
 
 ::: proof

@@ -28,7 +28,7 @@ $n \geq 3$ için 3-devirler $A_n$'yi üretir.
 
 ## Alterne grubun sınıfları
 
-$A_n$, $S_n$ içinde normal olduğundan, bir çift permütasyonun eşleniği de çifttir. Bu yüzden $S_n$'nin her sınıfı ya $A_n$ içindedir ya da dışındadır. Ama $S_n$ içinde eşlenik olan iki çift permütasyon $A_n$ içinde eşlenik olmayabilir, çünkü birini ötekine eşleyen bütün permütasyonlar tek olabilir. $A_4$ içinde $(1\ 2\ 3)$ ve $(1\ 3\ 2)$ 3-devirleri bir örnektir. Şimdi bunu gösteriyoruz.
+$A_n$, $S_n$ içinde normal olduğundan, bir çift permütasyonun eşleniği de çifttir. Bu yüzden $S_n$'nin her sınıfı ya $A_n$ içindedir ya da dışındadır. Ama $S_n$ içinde eşlenik olan iki çift permütasyon $A_n$ içinde eşlenik olmayabilir, çünkü birini ötekine eşleyen permütasyonların hepsi tek permütasyon olabilir. $A_4$ içinde $(1\ 2\ 3)$ ve $(1\ 3\ 2)$ 3-devirleri bir örnektir. Şimdi bunu gösteriyoruz.
 
 ::: proposition prop:alt-class-split (Ayrılan sınıflar)
 $n \geq 2$ ve $\sigma \in A_n$ olsun, $K$ da $\sigma$'nın $S_n$ içindeki sınıfı olsun.

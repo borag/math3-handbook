@@ -24,7 +24,7 @@ Adım 1. $2n$'den sonraki çift sayı 2 fazlasıdır, yani $2n + 2$'dir. $n = 5$
 
 Adım 2. $2n + 1$'den sonraki tek sayı $2n + 3$'tür. $n = 5$ için bu, 11 ve 13'ü verir.
 
-Adım 3. Çift $2n$ sayısından sonraki sayı, tek bir sayı olan $2n + 1$'dir. Böylece çift ve tek sayılar sayı doğrusunda sırayla gelir.
+Adım 3. Çift $2n$ sayısından sonraki sayı, $2n + 1$ tek sayısıdır. Böylece çift ve tek sayılar sayı doğrusunda sırayla gelir.
 :::
 
 ## İki tek sayının toplamı

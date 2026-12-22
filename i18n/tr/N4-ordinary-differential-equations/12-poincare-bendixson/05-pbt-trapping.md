@@ -87,7 +87,7 @@ Van der Pol sistemi için hiçbir çember ya da çokgen tuzak bölgesi olarak i�
 $$ F(x) = \mu \Big( \frac{x^3}{3} - x \Big) , \qquad y = x' + F(x) . $$
 O zaman $x'' - \mu (1 - x^2) x' + x = 0$ denkleminin her çözümü için $y' = x'' + \mu (x^2 - 1) x' = -x$ olur, dolayısıyla şu sistem elde edilir:
 $$ x' = y - F(x) , \qquad y' = -x . $$ {#eq:pbt-lienard-plane}
-$(x, x') \mapsto (x, x' + F(x))$ dönüşümü, @eq:pbt-van-der-pol yörüngelerini @eq:pbt-lienard-plane yörüngelerine götüren bir düzlem difeomorfizmasıdır, bu yüzden periyodik yörüngeler birbirine karşılık gelir. Sistem simetriktir: $F$ tek olduğundan, $(x(t), y(t))$ ancak ve ancak $(-x(t), -y(t))$ bir çözüm ise bir çözümdür.
+$(x, x') \mapsto (x, x' + F(x))$ dönüşümü, @eq:pbt-van-der-pol yörüngelerini @eq:pbt-lienard-plane yörüngelerine götüren bir düzlem difeomorfizmasıdır, bu yüzden periyodik yörüngeler birbirine karşılık gelir. Sistem simetriktir: $F$ tek fonksiyon olduğundan, $(x(t), y(t))$ ancak ve ancak $(-x(t), -y(t))$ bir çözüm ise bir çözümdür.
 
 ::: proposition prop:pbt-van-der-pol (Van der Pol denkleminin bir çevrimi vardır)
 Her $\mu > 0$ için @eq:pbt-van-der-pol van der Pol sistemi bir periyodik yörüngeye sahiptir.

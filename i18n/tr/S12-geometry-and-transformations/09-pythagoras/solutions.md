@@ -146,7 +146,7 @@ Bir tek sayıyı $2k + 1$ olarak yazın ve karesinin 4'e bölümünden kalanı b
 :::
 
 ::: solution exr:pyth-odd-legs
-$a$ ve $b$ ikisi de tek olsun. Bir tek sayının karesi $(2k + 1)^2 = 4k^2 + 4k + 1 = 4(k^2 + k) + 1$'dir, yani 4'e bölününce kalan 1'dir. Bu yüzden $c^2 = a^2 + b^2$ sayısının kalanı 2'dir. O zaman $c^2$ çifttir, dolayısıyla $c$ çifttir (@prop:irr-odd-square). $c = 2j$ yazın. O zaman $c^2 = 4j^2$ sayısının kalanı 2 değil, 0'dır. Bu imkânsızdır. Demek ki $a$ ve $b$ ikisi birden tek değildir.
+$a$ ve $b$ ikisi de tek sayı olsun. Tek sayının karesi $(2k + 1)^2 = 4k^2 + 4k + 1 = 4(k^2 + k) + 1$'dir, yani 4'e bölününce kalan 1'dir. Bu yüzden $c^2 = a^2 + b^2$ sayısının kalanı 2'dir. O zaman $c^2$ çifttir, dolayısıyla $c$ çifttir (@prop:irr-odd-square). $c = 2j$ yazın. O zaman $c^2 = 4j^2$ sayısının kalanı 2 değil, 0'dır. Bu imkânsızdır. Demek ki $a$ ve $b$ ikisi birden tek sayı değildir.
 :::
 
 ::: hint exr:pyth-bamboo

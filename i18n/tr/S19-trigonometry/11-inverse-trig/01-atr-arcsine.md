@@ -50,7 +50,7 @@ Sinüsün $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ üzerindeki grafiği ve k
 
 Arksinüsün grafiği orijine göre simetriktir. Bunu sonraki kural söyler.
 
-::: proposition prop:atr-arcsine-odd (Arksinüs tektir)
+::: proposition prop:atr-arcsine-odd (Arksinüs tek fonksiyondur)
 $[-1, 1]$ içindeki her $y$ için $\arcsin(-y) = -\arcsin y$.
 :::
 

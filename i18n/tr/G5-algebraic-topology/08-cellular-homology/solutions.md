@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cell-cellular
-1. $C^{\mathrm{CW}}_k$ grupları, $k \ge 2$ olan çift $k$ sayıları için ve $k = 1$ için $0$'dır. $k$ tek iken her $d_k$ böyle bir grupta ya da, yalnızca $C_1 = 0$ olan $k = 1$ için, $C_0$'da biter. $k$ çift iken her $d_k$ bir sıfır grubundan başlar. Demek ki bütün $d_k$'ler $0$'dır.
+1. $C^{\mathrm{CW}}_k$ grupları, $k \ge 2$ olan $k$ çift sayıları için ve $k = 1$ için $0$'dır. $k$ tek sayı iken her $d_k$ böyle bir grupta ya da, yalnızca $C_1 = 0$ olan $k = 1$ için, $C_0$'da biter. $k$ çift iken her $d_k$ bir sıfır grubundan başlar. Demek ki bütün $d_k$'ler $0$'dır.
 2. $v$'den $w$'ye giden bir $1$-hücre için @thm:cell-boundary-formula teoreminin 2. maddesi gereğince $d_1 = w - v$'dir. Simpleksel sınır $\partial [v, w] = w - v$'dir. Demek ki iki kompleks aynıdır.
 3. Burada $d_1 = 0$'dır, dolayısıyla $H_1 = \mathbb{Z}^3 / \operatorname{im} d_2$ ve $H_2 = \ker d_2$'dir. İki rank da en çok $3$'tür ve, üç çember ile üç kürenin kama toplamındaki gibi, $d_2 = 0$ olduğunda ikisi de $3$'e eşittir.
 :::

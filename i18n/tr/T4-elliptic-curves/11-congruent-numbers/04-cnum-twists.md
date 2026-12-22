@@ -25,10 +25,10 @@ $E_1 : y^2 = x^3 - x$ ve $d = n$ için burgu $y^2 = x^3 - n^2x$ eğrisidir. Deme
 
 ## Burguların noktalarını saymak
 
-$p$, $p \nmid n$ olan bir tek asal olsun. Frobenius izi (@def:ecff-trace) için $a_p(E) = p + 1 - \#E(\mathbb{F}_p)$ yazın.
+$p$, $p \nmid n$ koşulunu sağlayan ve tek sayı olan bir asal olsun. Frobenius izi (@def:ecff-trace) için $a_p(E) = p + 1 - \#E(\mathbb{F}_p)$ yazın.
 
 ::: proposition prop:cnum-twist-count ($E_n$ eğrisinin $\mathbb{F}_p$ üzerindeki noktaları)
-$p$, $p \nmid n$ olan bir tek asal olsun. O zaman
+$p$, $p \nmid n$ koşulunu sağlayan ve tek sayı olan bir asal olsun. O zaman
 $$ \#E_n(\mathbb{F}_p) = p + 1 - \left( \frac{n}{p} \right) a_p(E_1) . $$ {#eq:cnum-twist-count}
 Dolayısıyla $p \equiv 3 \pmod 4$ ise $\#E_n(\mathbb{F}_p) = p + 1$ olur. $p \equiv 1 \pmod 4$ ise, $A$ @thm:cmul-gaussian-count içindeki gibi olmak üzere, $\#E_n(\mathbb{F}_p) = p + 1 - 2A\left(\frac{n}{p}\right)$ olur.
 :::
@@ -59,8 +59,8 @@ $\mathbb{Q}$ üzerindeki bir eliptik eğrinin L-fonksiyonu, $s$ ile $2 - s$ aras
 $n \geq 1$ karesiz olsun ve $s$, $E_n$ eğrisinin Bölüm 5'teki Selmer rankı olsun, yani $|S^{(2)}(E_n/\mathbb{Q})| = 2^{s + 2}$ olsun.
 
 1. $E_n$ eğrisinin kök numarası, $n \equiv 1, 2, 3 \pmod 8$ ise $w(E_n) = +1$, $n \equiv 5, 6, 7 \pmod 8$ ise $w(E_n) = -1$ olur.
-2. $s$ Selmer rankı ancak ve ancak $n \equiv 5, 6, 7 \pmod 8$ ise tektir.
-3. $E_n$ eğrisinin Ш grubu sonluysa $E_n$ eğrisinin $r$ rankı $r \equiv s \pmod 2$ denkliğini sağlar. Dolayısıyla $r$ ancak ve ancak $n \equiv 5, 6, 7 \pmod 8$ ise tektir; özellikle bu durumda pozitiftir.
+2. $s$ Selmer rankı ancak ve ancak $n \equiv 5, 6, 7 \pmod 8$ ise tek sayıdır.
+3. $E_n$ eğrisinin Ш grubu sonluysa $E_n$ eğrisinin $r$ rankı $r \equiv s \pmod 2$ denkliğini sağlar. Dolayısıyla $r$ ancak ve ancak $n \equiv 5, 6, 7 \pmod 8$ ise tek sayıdır; özellikle bu durumda pozitiftir.
 :::
 
 Bunu ispatlamıyoruz. 1. madde, fonksiyonel denklemle yapılan bir hesaptır [@koblitz1993, Bölüm II; @tian2014, Kısım 1]. 2. madde, Monsky'nin [@heathbrown1994] makalesine yazdığı ektedir. 3. madde, $s = r + \dim$ Ш$[2]$ olduğundan 2. maddeden ve Selmer dizisinden (@thm:tdsc-selmer-sequence) çıkar. Sonlu bir Ш, Cassels eşleşmesi gereğince bir $A \times A$ çarpımıdır, bu yüzden Ш$[2]$ grubunun boyutu çifttir [@silverman2009, Bölüm X].

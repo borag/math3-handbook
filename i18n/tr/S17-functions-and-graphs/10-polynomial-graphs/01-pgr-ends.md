@@ -49,21 +49,21 @@ $R$, @lem:pgr-tail içindeki sayı olsun. $x \ge R$ için $x^n$ pozitiftir, bu y
 $x \le -R$ için $x^n$ sayısının işareti, $n$ çiftse $+$, $n$ tekse $-$'dir. Böylece $p(x)$, $n$ çiftse $a_n$ ile aynı işaretli, $n$ tekse ters işaretlidir. $|p(x)| \ge \frac12 |a_n| \, |x|$ sınırı yine $|p(x)|$'i istediğimiz kadar büyük yapar. Bu, 2. maddeyi ispatlar.
 :::
 
-@fig:pgr-ends dört durumu gösteriyor. Tek dereceli bir polinom bir uçta yukarı, öbür uçta aşağı gider. Çift dereceli bir polinom iki uçta da aynı yöne gider.
+@fig:pgr-ends dört durumu gösteriyor. Derecesi tek sayı olan bir polinom bir uçta yukarı, öbür uçta aşağı gider. Derecesi çift sayı olan bir polinom iki uçta da aynı yöne gider.
 
 ::: figure fig:pgr-ends {fig=s17-pgr-ends width=1}
 Dört tür uç davranışı. (a) Çift derece, pozitif baş katsayı: iki uçta da yukarı. (b) Çift derece, negatif baş katsayı: iki uçta da aşağı. (c) Tek derece, pozitif baş katsayı: solda aşağı, sağda yukarı. (d) Tek derece, negatif baş katsayı: solda yukarı, sağda aşağı.
 :::
 
-::: corollary cor:pgr-odd-root (Tek derece işaret değişimi verir)
-Tek dereceli bir polinom hem pozitif hem de negatif bir değer alır.
+::: corollary cor:pgr-odd-root (Tek sayı olan derece işaret değişimi verir)
+Derecesi tek sayı olan bir polinom hem pozitif hem de negatif bir değer alır.
 :::
 
 ::: proof
 @thm:pgr-ends gereği, büyük $|x|$ için iki uçtaki değerler ters işaretlidir.
 :::
 
-Kısım 3'te işaret değişiminin bir kök verdiğini göreceğiz. Yani tek dereceli her polinomun bir gerçek kökü vardır. Çift dereceli bir polinomun gerçek kökü olmak zorunda değildir: $x^2 + 1$'in hiç kökü yoktur.
+Kısım 3'te işaret değişiminin bir kök verdiğini göreceğiz. Yani derecesi tek sayı olan her polinomun bir gerçek kökü vardır. Derecesi çift sayı olan bir polinomun gerçek kökü olmak zorunda değildir: $x^2 + 1$'in hiç kökü yoktur.
 
 ## Çarpımların baş terimleri
 

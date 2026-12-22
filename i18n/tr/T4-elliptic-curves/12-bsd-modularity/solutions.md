@@ -25,7 +25,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bsdm-fermat
-1. $\Delta = 16(3 \cdot 5 \cdot 8)^2 = 16 \cdot 14400 = 230400$ ve $c_4 = 16(9 + 15 + 25) = 784$ olur. 2. Üç sayı ikişer ikişer aralarında asaldır, bu yüzden en çok biri çifttir. Üçü de tek olsaydı $a^p + b^p$ çift, $c^p$ tek olurdu. 3. Çelişki ortadan kalkardı. Ribet teoreminin verdiği formu elemek için onun hakkında daha çok bilgi, örneğin katsayıları, gerekirdi.
+1. $\Delta = 16(3 \cdot 5 \cdot 8)^2 = 16 \cdot 14400 = 230400$ ve $c_4 = 16(9 + 15 + 25) = 784$ olur. 2. Üç sayı ikişer ikişer aralarında asaldır, bu yüzden en çok biri çifttir. Üçü de tek sayı olsaydı $a^p + b^p$ çift sayı, $c^p$ tek sayı olurdu. 3. Çelişki ortadan kalkardı. Ribet teoreminin verdiği formu elemek için onun hakkında daha çok bilgi, örneğin katsayıları, gerekirdi.
 :::
 
 ::: answer chk:bsdm-known
@@ -43,7 +43,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bsdm-frey-odd
-$\Delta = 16(3 \cdot 5 \cdot 8)^2 = 230400 = 2^{10} \cdot 3^2 \cdot 5^2$ ve $c_4 = 16(3^2 + 3 \cdot 5 + 5^2) = 16 \cdot 49 = 784$ olur. Kötü asallardan tek olanlar 3 ve 5'tir. İkisi de $784 = 2^4 \cdot 7^2$ sayısını bölmez. Demek ki denklem 3'te ve 5'te minimaldir ve oradaki indirgeme çarpımsaldır. Bu, (b) maddesiyle uyuşur: $3 \mid A$, $A^2 + AB + B^2 \equiv B^2 = 25 \equiv 1 \pmod 3$ verir ve $5 \mid B$, $\equiv A^2 = 9 \equiv 4 \pmod 5$ verir.
+$\Delta = 16(3 \cdot 5 \cdot 8)^2 = 230400 = 2^{10} \cdot 3^2 \cdot 5^2$ ve $c_4 = 16(3^2 + 3 \cdot 5 + 5^2) = 16 \cdot 49 = 784$ olur. Kötü asallardan tek sayı olanlar 3 ve 5'tir. İkisi de $784 = 2^4 \cdot 7^2$ sayısını bölmez. Demek ki denklem 3'te ve 5'te minimaldir ve oradaki indirgeme çarpımsaldır. Bu, (b) maddesiyle uyuşur: $3 \mid A$, $A^2 + AB + B^2 \equiv B^2 = 25 \equiv 1 \pmod 3$ verir ve $5 \mid B$, $\equiv A^2 = 9 \equiv 4 \pmod 5$ verir.
 :::
 
 ::: solution exr:bsdm-lean-flt-four
@@ -124,7 +124,7 @@ Kötü bir asalda $|x_p(s)| \le \sum_{k \ge 1}p^{-k\sigma} \le 2p^{-\sigma} \le 
 
 (b) Dönüşümde $u = 2$'dir, bu yüzden @prop:glaw-delta-scale ve $c_4$ için aynı kural gereğince $\Delta' = 2^{-12}\Delta = 2^{-12} \cdot 16(abc)^{2p} = (abc)^{2p}/2^8$ ve $c_4' = 2^{-4}c_4 = A^2 + AB + B^2$ olur. Burada $v_2(\Delta') = 2p\,v_2(b) - 8 \ge 10 - 8 = 2$ olur, bu yüzden $\Delta'$, 4 ile bölünen bir tam sayıdır.
 
-(c) $A$ tek ve $B$ çift olduğundan $c_4' = A^2 + AB + B^2$ tektir. Yeni denklemin katsayıları tam sayıdır, $2 \mid \Delta'$ ve $2 \nmid c_4'$ olur. Demek ki, önermenin (b) maddesindeki gibi, 2'de minimaldir ve 2'deki indirgeme çarpımsaldır. (b) maddesiyle birlikte, her kötü asal $abc$'yi böler ve üssü 1'dir; $2 \mid b$ olduğundan $abc$'yi bölen her asal da kötüdür. Demek ki $N = \prod_{q \mid abc} q$ olur.
+(c) $A$ tek sayı ve $B$ çift sayı olduğundan $c_4' = A^2 + AB + B^2$ tek sayıdır. Yeni denklemin katsayıları tam sayıdır, $2 \mid \Delta'$ ve $2 \nmid c_4'$ olur. Demek ki, önermenin (b) maddesindeki gibi, 2'de minimaldir ve 2'deki indirgeme çarpımsaldır. (b) maddesiyle birlikte, her kötü asal $abc$'yi böler ve üssü 1'dir; $2 \mid b$ olduğundan $abc$'yi bölen her asal da kötüdür. Demek ki $N = \prod_{q \mid abc} q$ olur.
 :::
 
 ::: solution exr:bsdm-local-factor-roots
@@ -136,9 +136,9 @@ Kötü bir asalda $|x_p(s)| \le \sum_{k \ge 1}p^{-k\sigma} \le 2p^{-\sigma} \le 
 :::
 
 ::: solution exr:bsdm-deduce-flt
-(a) $g = \gcd(x, y, z)$ olsun. O zaman $(x/g, y/g, z/g)$ yine bir çözümdür. Bir $q$ asalı onun terimlerinden ikisini bölerse $q^p$, üçüncünün $p$'inci kuvvetini böler, bu yüzden $q$ üçünü de böler; bu imkânsızdır. Demek ki terimler ikişer ikişer aralarında asaldır ve en çok biri çifttir. Hepsi tek olsaydı $x^p + y^p$ çift, $z^p$ tek olurdu. Demek ki tam olarak biri çifttir.
+(a) $g = \gcd(x, y, z)$ olsun. O zaman $(x/g, y/g, z/g)$ yine bir çözümdür. Bir $q$ asalı onun terimlerinden ikisini bölerse $q^p$, üçüncünün $p$'inci kuvvetini böler, bu yüzden $q$ üçünü de böler; bu imkânsızdır. Demek ki terimler ikişer ikişer aralarında asaldır ve en çok biri çifttir. Hepsi tek sayı olsaydı $x^p + y^p$ çift sayı, $z^p$ tek sayı olurdu. Demek ki tam olarak biri çifttir.
 
-(b) $p$ tek olduğundan $(-z)^p = -z^p$ ve $x^p + y^p + (-z)^p = 0$ olur. $x$, $y$, $-z$'yi, $u_2$ çift olacak biçimde $u_1, u_2, u_3$ olarak sıralayın. O zaman $u_1^p + u_2^p = (-u_3)^p$ olur, bu yüzden $(a, b, c) = (u_1, u_2, -u_3)$, $b$'si çift olan bir çözümdür. $a \equiv 1 \pmod 4$ ise $(a, b, c)$ yerine $(-a, -b, -c)$ koyun; $p$ tek olduğundan bu da bir çözümdür. Şimdi $a \equiv 3 \pmod 4$ olur. O zaman $a^2 \equiv 1 \pmod 8$ olduğundan $A = a^p \equiv a \equiv 3 \pmod 4$ ve $2^5 \mid b^5 \mid B$ olur.
+(b) $p$ tek sayı olduğundan $(-z)^p = -z^p$ ve $x^p + y^p + (-z)^p = 0$ olur. $x$, $y$, $-z$'yi, $u_2$ çift olacak biçimde $u_1, u_2, u_3$ olarak sıralayın. O zaman $u_1^p + u_2^p = (-u_3)^p$ olur, bu yüzden $(a, b, c) = (u_1, u_2, -u_3)$, $b$'si çift olan bir çözümdür. $a \equiv 1 \pmod 4$ ise $(a, b, c)$ yerine $(-a, -b, -c)$ koyun; $p$ tek sayı olduğundan bu da bir çözümdür. Şimdi $a \equiv 3 \pmod 4$ olur. O zaman $a^2 \equiv 1 \pmod 8$ olduğundan $A = a^p \equiv a \equiv 3 \pmod 4$ ve $2^5 \mid b^5 \mid B$ olur.
 
 (c) @prop:bsdm-frey-discriminant ispatı yalnızca $A + B = C$'yi, sayıların aralarında asal olmasını, $A \equiv 3 \pmod 4$'ü ve $32 \mid B$'yi kullanır. Diskriminant bir karenin 16 katıdır ve bölünebilme işaretleri görmez.
 
@@ -150,7 +150,7 @@ Kötü bir asalda $|x_p(s)| \le \sum_{k \ge 1}p^{-k\sigma} \le 2p^{-\sigma} \le 
 :::
 
 ::: solution exr:bsdm-frey1986
-(a) Burada $A \equiv 3 \pmod 4$ ve $32 \mid B$ olur, bu yüzden @exr:bsdm-frey-two, $(abc)^p$ yerine $ABC$ ile uygulanır. $\Delta' = (3 \cdot 32 \cdot 35)^2/2^8 = 3360^2/256 = 210^2 = 44100$ ve $c_4' = 9 + 96 + 1024 = 1129$ verir. $1129$ tek olduğundan ve 3, 5, 7 modülünde sırasıyla 1, 4, 2 kalanlarını verdiğinden, 2, 3, 5 ve 7'deki indirgeme çarpımsaldır. Demek ki $N = 210$ ve $\log|\Delta'|/\log N = \log(210^2)/\log 210 = 2$ olur.
+(a) Burada $A \equiv 3 \pmod 4$ ve $32 \mid B$ olur, bu yüzden @exr:bsdm-frey-two, $(abc)^p$ yerine $ABC$ ile uygulanır. $\Delta' = (3 \cdot 32 \cdot 35)^2/2^8 = 3360^2/256 = 210^2 = 44100$ ve $c_4' = 9 + 96 + 1024 = 1129$ verir. $1129$ tek sayı olduğundan ve 3, 5, 7 modülünde sırasıyla 1, 4, 2 kalanlarını verdiğinden, 2, 3, 5 ve 7'deki indirgeme çarpımsaldır. Demek ki $N = 210$ ve $\log|\Delta'|/\log N = \log(210^2)/\log 210 = 2$ olur.
 
 (b) $x^p + y^p = z^p$ olan pozitif $x$, $y$, $z$ alın. $x = 1$ ise $z > y \ge 1$ ve $z^p - y^p \ge z^p - (z - 1)^p \ge z^{p - 1} \ge 2$ olur; bu bir çelişkidir. Demek ki $x$, $y$, $z \ge 2$'dir ve ikişer ikişer aralarında asaldır; $|abc| = xyz \ge 2 \cdot 3 \cdot 5 = 30$ olur. $\ell = \log|abc|$ alın. O zaman $\log|\Delta'| = 2p\ell - 8\log 2$ olur ve $N = \prod_{q \mid abc} q \le |abc|$ olduğundan $\log N \le \ell$ olur. Demek ki $\log|\Delta'|/\log N \ge 2p - 8\log 2/\ell \ge 2p - 8\log 2/\log 6$ olur.
 

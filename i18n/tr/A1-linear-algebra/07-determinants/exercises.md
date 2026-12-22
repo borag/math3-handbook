@@ -65,7 +65,7 @@ Blok matrisi $\begin{bmatrix} I & 0 \\ 0 & D \end{bmatrix} \begin{bmatrix} A & B
 :::
 
 ::: exercise exr:scalar-multiple {level=2 lean=true}
-$n \times n$ bir $A$ matrisi için $\det(cA) = c^n \det A$ olduğunu üç kuraldan ispatlayın. $n$ tek olduğunda $\det(-A) = -\det A$ olduğunu çıkarın. $n = 2$ için $\det(-A) = \det A \neq 0$ olan bir matris bulun.
+$n \times n$ bir $A$ matrisi için $\det(cA) = c^n \det A$ olduğunu üç kuraldan ispatlayın. $n$ tek sayı olduğunda $\det(-A) = -\det A$ olduğunu çıkarın. $n = 2$ için $\det(-A) = \det A \neq 0$ olan bir matris bulun.
 :::
 
 ::: exercise exr:inverse-adjugate {level=2}

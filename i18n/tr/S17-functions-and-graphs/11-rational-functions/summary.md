@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 1. Rasyonel fonksiyon, $q$ sıfır polinomu olmamak üzere, polinomların $\frac{p(x)}{q(x)}$ bölümüdür. En geniş tanım kümesi, $q(x) \ne 0$ olan bütün $x$ sayılarıdır.
-2. Çarpmaya göre ters fonksiyon $\frac1x$ tektir ve kendisinin ters fonksiyonudur. İki kolunun her birinde azalandır ve görüntü kümesi $y \ne 0$ olan bütün $y$ sayılarıdır. $0 < |x| < \frac1M$ için $\left|\frac1x\right| > M$ olur, $|x| > M$ için de $\left|\frac1x\right| < \frac1M$ olur.
+2. Çarpmaya göre ters fonksiyon $\frac1x$ tek fonksiyondur ve kendisinin ters fonksiyonudur. İki kolunun her birinde azalandır ve görüntü kümesi $y \ne 0$ olan bütün $y$ sayılarıdır. $0 < |x| < \frac1M$ için $\left|\frac1x\right| > M$ olur, $|x| > M$ için de $\left|\frac1x\right| < \frac1M$ olur.
 3. $c \ne 0$ ve $ad - bc \ne 0$ için $\frac{ax + b}{cx + d}$ fonksiyonunun grafiği, $\frac1x$ grafiğinin ötelenmiş ve uzatılmış bir kopyasıdır ve merkezi $\left(-\frac dc, \frac ac\right)$ noktasıdır. Görüntü kümesi $y \ne \frac ac$ olan bütün $y$ sayılarıdır.
 4. $a$'ya yeterince yakın ve $a$'dan farklı bütün $x$ sayıları için $|f(x)|$ her $M$ sayısından büyük oluyorsa $x = a$ doğrusu bir düşey asimptottur.
 5. $q(a) = 0$ ve $p(a) \ne 0$ ise $x = a$, $\frac pq$ için bir düşey asimptottur. $q(x) = (x - a)^k s(x)$ yazılırsa $a$ yakınındaki işaret, $\frac{p(a)}{s(a)}$ işareti ile $(x - a)^k$ işaretinin çarpımıdır: tek $k$ için iki yanda zıt, çift $k$ için aynıdır.

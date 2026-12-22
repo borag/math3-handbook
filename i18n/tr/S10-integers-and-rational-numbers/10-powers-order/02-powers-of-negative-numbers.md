@@ -24,7 +24,7 @@ $-1$'in kuvvetleri en basit durumdur. Bunlar $-1, 1, -1, 1, \ldots$ şeklindedir
 
 ::: example ex:pwr-negative (Negatif sayıların ve kesirlerin kuvvetleri)
 1. $(-3)^{2} = 9$: üs olan 2 çifttir.
-2. $(-3)^{3} = -27$: üs olan 3 tektir.
+2. $(-3)^{3} = -27$: üs olan 3 tek sayıdır.
 3. $(-10)^{4} = 10\,000$ ve $(-10)^{5} = -100\,000$.
 4. $(-\tfrac{1}{2})^{3} = -\tfrac{1}{8}$ ve $(-\tfrac{2}{3})^{2} = \tfrac{4}{9}$.
 5. $(-0.1)^{2} = 0.01$ ve $(-0.1)^{3} = -0.001$.
@@ -33,7 +33,7 @@ $-1$'in kuvvetleri en basit durumdur. Bunlar $-1, 1, -1, 1, \ldots$ şeklindedir
 Kesirler için kısa bir kural vardır. Bölüm 9'daki kesirlerde çarpma kuralına göre, $n$ çarpandan oluşan $\tfrac{a}{b} \times \tfrac{a}{b} \times \cdots$ çarpımı $\tfrac{a \times a \times \cdots}{b \times b \times \cdots}$ olur. Böylece $(\tfrac{a}{b})^{n} = \tfrac{a^{n}}{b^{n}}$ elde edilir. Örneğin $(\tfrac{2}{3})^{3} = \tfrac{8}{27}$.
 
 ::: example ex:pwr-negative-non (Örnek olmayan bir durum)
-Leo, “taban negatif, o hâlde kuvvet negatiftir” gerekçesiyle $(-2)^{4} = -16$ olduğunu söylüyor. Ama üs olan 4 çifttir. $(-2) \times (-2) \times (-2) \times (-2)$ çarpımında dört negatif çarpan vardır, bu yüzden çarpım pozitiftir: $(-2)^{4} = 16$. Negatif bir taban, yalnızca üs tek olduğunda negatif bir kuvvet verir.
+Leo, “taban negatif, o hâlde kuvvet negatiftir” gerekçesiyle $(-2)^{4} = -16$ olduğunu söylüyor. Ama üs olan 4 çifttir. $(-2) \times (-2) \times (-2) \times (-2)$ çarpımında dört negatif çarpan vardır, bu yüzden çarpım pozitiftir: $(-2)^{4} = 16$. Negatif bir taban, yalnızca üs tek sayı olduğunda negatif bir kuvvet verir.
 :::
 
 ## Negatif bir kesrin kuvveti için bir yöntem
@@ -41,7 +41,7 @@ Leo, “taban negatif, o hâlde kuvvet negatiftir” gerekçesiyle $(-2)^{4} = -
 ::: example ex:pwr-method-negative (Negatif bir kesrin kuvveti)
 $(-\tfrac{3}{2})^{5}$ değerini bulun.
 
-Adım 1. İşareti belirleyin. Taban negatif ve üs olan 5 tek olduğu için kuvvet negatiftir.
+Adım 1. İşareti belirleyin. Taban negatif ve üs olan 5 tek sayı olduğu için kuvvet negatiftir.
 
 Adım 2. Mutlak değerin kuvvetini bulun: $(\tfrac{3}{2})^{5} = \tfrac{3^{5}}{2^{5}}$.
 

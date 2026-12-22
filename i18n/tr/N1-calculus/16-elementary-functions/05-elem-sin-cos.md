@@ -18,7 +18,7 @@ $$ \sin x = \sum_{k=0}^\infty \frac{(-1)^k x^{2k+1}}{(2k + 1)!} = x - \frac{x^3}
 $$ \cos x = \sum_{k=0}^\infty \frac{(-1)^k x^{2k}}{(2k)!} = 1 - \frac{x^2}{2} + \frac{x^4}{24} - \frac{x^6}{720} + \cdots . $$ {#eq:elem-cos-series}
 :::
 
-Her iki seri de her $x$ için mutlak yakınsar: terimleri, işaret farkıyla, $\exp |x|$ serisinin terimleridir, bu yüzden @thm:comparison-test uygulanır. Sinüs yalnızca tek kuvvetler içerir, bu yüzden $\sin(-x) = -\sin x$ olur. Kosinüs yalnızca çift kuvvetler içerir, bu yüzden $\cos(-x) = \cos x$ olur. 0'da $\sin 0 = 0$ ve $\cos 0 = 1$'dir. $\exp$ serisi çift ve tek terimlerine ayrılır ve dönüşümlü işaretlerle bunlar $\cos$ ve $\sin$ serileri olur. Bu cildin kullanmadığı karmaşık sayılarla bu, $e^{ix} = \cos x + i \sin x$ Euler formülü olur. Bölümün notları bu konuda daha fazlasını söyler.
+Her iki seri de her $x$ için mutlak yakınsar: terimleri, işaret farkıyla, $\exp |x|$ serisinin terimleridir, bu yüzden @thm:comparison-test uygulanır. Sinüs yalnızca üssü tek sayı olan kuvvetler içerir, bu yüzden $\sin(-x) = -\sin x$ olur. Kosinüs yalnızca çift kuvvetler içerir, bu yüzden $\cos(-x) = \cos x$ olur. 0'da $\sin 0 = 0$ ve $\cos 0 = 1$'dir. $\exp$ serisi çift ve tek terimlerine ayrılır ve dönüşümlü işaretlerle bunlar $\cos$ ve $\sin$ serileri olur. Bu cildin kullanmadığı karmaşık sayılarla bu, $e^{ix} = \cos x + i \sin x$ Euler formülü olur. Bölümün notları bu konuda daha fazlasını söyler.
 
 ## Türevler
 

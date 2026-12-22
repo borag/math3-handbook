@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Ara değer teoremi: $[a, b]$ üzerinde sürekli bir fonksiyon, $f(a)$ ile $f(b)$ arasındaki her değeri alır (@thm:intermediate-value). Bir aralığın görüntüsü bir aralıktır (@cor:int-image-interval).
 - İkiye bölme yöntemi işaret değişimini korur ve her adımda aralığı yarıya böler (@alg:bisection). $n$ adım sonra aralığın uzunluğu $(b - a)/2^n$ olur ve orta noktasının bir köke uzaklığı en çok bu uzunluğun yarısıdır.
-- Tek dereceli her polinomun bir gerçek kökü vardır (@prop:odd-degree-root).
+- Derecesi tek sayı olan her polinomun bir gerçek kökü vardır (@prop:odd-degree-root).
 - $[a, b]$ aralığını $[a, b]$ içine gönderen her sürekli dönüşümün bir sabit noktası, yani $f(p) = p$ olan bir noktası vardır (@prop:fixed-point-interval).
 - $f(0) = f(1)$ olan ve $[0, 1]$ üzerinde sürekli bir $f$ fonksiyonunun uzunluğu $\tfrac12$ olan yatay bir kirişi vardır (@prop:int-half-chord); her $n$ için uzunluğu $1/n$ olan bir yatay kirişi de vardır.
 - $[a, b]$ üzerinde sürekli bir fonksiyon sınırlıdır (@lem:int-bounded) ve bir maksimumu ile bir minimumu vardır (@thm:extreme-value). Görüntüsü $[m, M]$ aralığıdır (@cor:int-image-closed). Teorem açık ya da sınırlı olmayan aralıklarda ve süreksiz fonksiyonlar için geçerli değildir.

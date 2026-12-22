@@ -59,7 +59,7 @@ $B$, matrisi $A = \begin{pmatrix} 0 & 1 & 0 & 1 \\ -1 & 0 & 1 & 0 \\ 0 & -1 & 0 
 :::
 
 ::: exercise exr:form-count-conic {level=2 compute=true}
-$p < 100$ olan tek asal sayılar için $\mathbb{F}_p^2$ içinde $x^2 + y^2 = 1$ ve $x^2 + y^2 = 0$ denklemlerinin çözümlerini sayan bir program yazın. Birinci sayımı $p - (-1)^{(p-1)/2}$ ile karşılaştırın ve ikinci sayımı @fig:form-finite-conic içindeki izotrop doğrularla açıklayın.
+$p < 100$ olan, 2'den farklı asal sayılar için $\mathbb{F}_p^2$ içinde $x^2 + y^2 = 1$ ve $x^2 + y^2 = 0$ denklemlerinin çözümlerini sayan bir program yazın. Birinci sayımı $p - (-1)^{(p-1)/2}$ ile karşılaştırın ve ikinci sayımı @fig:form-finite-conic içindeki izotrop doğrularla açıklayın.
 :::
 
 ::: exercise exr:form-signature-stable {level=3}

@@ -76,7 +76,7 @@ $-2^{4} = -16$, $(-2)^{4} = 16$, $-(-2)^{3} = -(-8) = 8$ ve $(-2)^{3} = -8$.
 :::
 
 ::: solution exr:pwr-signs
-1. Negatif: taban negatif ve 7 tektir.
+1. Negatif: taban negatif ve 7 tek sayıdır.
 2. Pozitif: 10 çifttir.
 3. Negatif: $-4^{6}$, pozitif $4^{6}$ sayısının ters işaretli sayısıdır.
 4. Negatif: $(-1)^{100} = 1$ ve $(-2)^{3}$ negatiftir.

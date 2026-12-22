@@ -40,7 +40,7 @@ Bu yüzden $\mathbb{Q}_p^\times/\mathbb{Q}_p^{\times 2}$ grubunun tek sayı olan
 :::
 
 ::: proof
-$\xi = \eta^2$ ise $k = 2v_p(\eta)$ çifttir ve $\epsilon$, $\eta/p^{k/2}$ tersinir elemanının karesidir. $p$ ya da 8 modülüne indirgemek, $\epsilon$'un orada bir kare olduğunu gösterir. Tek olan bir sayının karesi, @prop:qres-mod-2k gereğince 8 modülünde $1$'e denktir.
+$\xi = \eta^2$ ise $k = 2v_p(\eta)$ çifttir ve $\epsilon$, $\eta/p^{k/2}$ tersinir elemanının karesidir. $p$ ya da 8 modülüne indirgemek, $\epsilon$'un orada bir kare olduğunu gösterir. Tek sayıların karesi, @prop:qres-mod-2k gereğince 8 modülünde $1$'e denktir.
 
 Tersine, $k$ çift olsun. $\epsilon$'un bir karekökünü bulmak yeter. $p$ tek sayı ise $a^2 \equiv \epsilon \pmod p$ olan bir $a$ tam sayısı alın. $c_j$, $c_j \equiv \epsilon \pmod{p^j}$ olan bir tam sayı olmak üzere @thm:zn-hensel sonucunu $X^2 - c_j$ polinomuna uygulayın. $p \nmid 2a$ olduğundan bu, $a_j^2 \equiv \epsilon \pmod{p^j}$ olan $a_j$ tam sayılarını verir. @thm:zn-hensel içindeki teklik gereğince yükseltmeler uyumludur, yani $a_{j+1} \equiv a_j \pmod{p^j}$ olur. $a_j$ sayıları $p$-adik uzaklık için bir Cauchy dizisi oluşturur ve limiti $\eta$ için $\eta^2 = \epsilon$ olur.
 
@@ -59,7 +59,7 @@ $n = 2$ durumunu çözen örnek şudur. $E_2 : y^2 = x^3 - 4x$ eğrisinde $e_1 =
 $$ u^2 - 2v^2 = 2t^2 , \qquad u^2 - 2w^2 = -2t^2 . $$
 $\mathbb{Z}_2$ üzerinde ilkel bir çözüm alın. İlk denklem $u^2$'yi çift yapar, yani $u$ çifttir ve $4 \mid u^2$. $t$ çift olsaydı $4 \mid 2v^2$ ve $4 \mid 2w^2$ olurdu, yani $v$ ve $w$ çift olurdu ve çözüm ilkel olmazdı. Demek ki $t$ tek sayıdır. O zaman $2(t^2 + v^2) = u^2 \equiv 0 \pmod 4$ eşitliği $v$'nin tek sayı olmasını gerektirir, aynı biçimde $w$ de tek sayıdır.
 
-Şimdi tek olan bir sayının karesi 8 modülünde 1'dir, bir çift sayının karesi ise 0 ya da 4'tür. İki denklemi toplamak $2u^2 = 2v^2 + 2w^2$ verir, yani $u^2 = v^2 + w^2 \equiv 2 \pmod 8$. Hiçbir kare 8 modülünde 2 değildir. Böylece $C_{1,2}$ örtüsünün $\mathbb{Q}_2$ üzerinde noktası yoktur ve $\mathbb{Q}$ üzerinde de yoktur. @fig:tdsc-padic-test aynı engeli bir kalan tablosu olarak gösteriyor.
+Şimdi tek sayıların karesi 8 modülünde 1'dir, çift sayıların karesi ise 0 ya da 4'tür. İki denklemi toplamak $2u^2 = 2v^2 + 2w^2$ verir, yani $u^2 = v^2 + w^2 \equiv 2 \pmod 8$. Hiçbir kare 8 modülünde 2 değildir. Böylece $C_{1,2}$ örtüsünün $\mathbb{Q}_2$ üzerinde noktası yoktur ve $\mathbb{Q}$ üzerinde de yoktur. @fig:tdsc-padic-test aynı engeli bir kalan tablosu olarak gösteriyor.
 
 ::: figure fig:tdsc-padic-test {fig=t4-tdsc-padic-test width=0.65}
 $y^2 = x^3 - 4x$ eğrisinin $C_{1,2}$ örtüsü mod 8. Her hücre, 0, 1 ve 4 karelerinden seçilen $(u^2, t^2)$ kalan ikilisidir (mod 8). $u^2 - 2t^2$ ve $u^2 + 2t^2$ sayılarının ikisi de $2v^2$ ve $2w^2$ kalanları olan $\{0, 2\}$ içindeyse hücre boyalıdır. Yalnızca $(0, 0)$ ve $(0, 4)$ hücreleri boyalıdır. İkisinde de $u$ ve $t$ çifttir, o zaman $v$ ve $w$ de çifttir.

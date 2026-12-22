@@ -106,7 +106,7 @@ Maschke, sonlu bir grubun karakteristik $0$'daki her temsilinin basit temsilleri
 `examples/A6/semisimple` içindeki `Dims` ve `Test` fonksiyonlarını ya da @alg:ssm-cyclic ile @alg:ssm-test algoritmalarını izleyen kendi programınızı kullanın.
 
 1. $n \leq 30$ için $\mathbb{Q}[C_n]$ halkasının basit direkt toplam terimlerinin boyutlarını listeleyin. Sayılarının $n$'nin bölen sayısı olduğunu kontrol edin.
-2. $n \leq 21$ olan tek $n$ sayıları için $\mathbb{F}_2[C_n]$ halkasının basit direkt toplam terimi sayısını listeleyin. Hangi $n$ için bu sayı $2$'dir?
+2. $n \leq 21$ olan $n$ tek sayıları için $\mathbb{F}_2[C_n]$ halkasının basit direkt toplam terimi sayısını listeleyin. Hangi $n$ için bu sayı $2$'dir?
 3. Elemanları $\{0, 1\}$ içinde olan $2 \times 2$ matrislerden hangilerinin $\mathbb{Q}$ üzerinde yarı basit bir $V_A$ verdiğine karar verin.
 :::
 

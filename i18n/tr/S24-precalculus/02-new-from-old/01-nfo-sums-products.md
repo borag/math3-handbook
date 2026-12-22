@@ -86,7 +86,7 @@ $$ (f + g)(-x) = -f(x) - g(x) = -(f + g)(x), \qquad (fg)(-x) = (-f(x))(-g(x)) = 
 Yani $f + g$ tektir ve $fg$ çifttir.
 :::
 
-Kurallar, işaret kurallarıdır: çift için $+$, tek için $-$ yazın ve çarpın. Böylece $x^2 \sin x$ tektir, $\sin x \cos x$ tektir ve $\sin^2 x$ çifttir. Bir çift ve bir tek fonksiyonun toplamı genelde ikisi de değildir, $x^2 + x$ bunu gösterir.
+Kurallar, işaret kurallarıdır: çift için $+$, tek için $-$ yazın ve çarpın. Böylece $x^2 \sin x$ tektir, $\sin x \cos x$ tektir ve $\sin^2 x$ çifttir. Çift fonksiyon ile tek fonksiyonun toplamı genelde ikisi de değildir, $x^2 + x$ bunu gösterir.
 
 ::: pitfall pit:nfo-not-compose (Çarpım bir bileşke değildir)
 $(fg)(x) = f(x) g(x)$ çarpımı iki değeri çarpar. $f(g(x))$ bileşkesi ise $g$'nin değerini $f$'nin içine koyar. $f(x) = \sin x$ ve $g(x) = x^2$ için çarpım $x^2 \sin x$, bileşke $\sin (x^2)$'dir. @sec:nfo-compositions kısmında görüleceği gibi grafikleri tamamen farklıdır.

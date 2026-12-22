@@ -29,7 +29,7 @@ $$ \liminf_{n \to \infty} a_n = \lim_{n \to \infty} \inf \{ a_k : k \ge n \} = \
 Her tanımdaki ikinci biçim @thm:monotone-convergence ile elde edilir: azalan bir dizi infimumuna, artan bir dizi supremumuna yakınsar. Her $n$ için $I_n \le S_n$ olduğundan @prop:limit-preserves-le, $\liminf a_n \le \limsup a_n$ eşitsizliğini verir.
 
 ::: example ex:cpl-limsup-alternating (İki değer arasında salınan bir dizi)
-$a_n = (-1)^n (1 + 1/n)$ olsun. $n$'den başlayan kuyruğun en büyük terimi, kuyruktaki ilk çift terimdir. Bu yüzden $S_n = 1 + 1/m$ olur. Burada $m$, $m \ge n$ olan en küçük çift sayıdır. Örneğin $S_1 = S_2 = \tfrac32$ ve $S_3 = S_4 = \tfrac54$. Aynı biçimde $I_n = -(1 + 1/m')$ olur. Burada $m'$, $m' \ge n$ olan en küçük tek tam sayıdır. Böylece şu bulunur:
+$a_n = (-1)^n (1 + 1/n)$ olsun. $n$'den başlayan kuyruğun en büyük terimi, kuyruktaki ilk çift terimdir. Bu yüzden $S_n = 1 + 1/m$ olur. Burada $m$, $m \ge n$ olan en küçük çift sayıdır. Örneğin $S_1 = S_2 = \tfrac32$ ve $S_3 = S_4 = \tfrac54$. Aynı biçimde $I_n = -(1 + 1/m')$ olur. Burada $m'$, $m' \ge n$ olan en küçük tek sayıdır. Böylece şu bulunur:
 $$ \limsup_{n \to \infty} a_n = 1 , \qquad \liminf_{n \to \infty} a_n = -1 . $$
 @fig:cpl-limsup-liminf iki basamak eğrisini çiziyor.
 :::

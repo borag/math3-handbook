@@ -24,7 +24,7 @@ S12, Bölüm 7'deki küpkök, bu bölümün modelidir. Kısım 1, $n$. dereceden
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-1. küpkökleri ve $n$. dereceden kökleri, $n$ tek olduğunda negatif sayılarınkileri de, bulmak;
+1. küpkökleri ve $n$. dereceden kökleri, $n$ tek sayı olduğunda negatif sayılarınkileri de, bulmak;
 2. $x^4 = 81$ ve $x^5 = -32$ gibi denklemleri çözmek ve $x^n = c$ denkleminin kaç gerçek çözümü olduğunu söylemek;
 3. kökleri çarpmak, bölmek ve sadeleştirmek, örneğin $\sqrt[3]{54} = 3\sqrt[3]{2}$;
 4. $8^{2/3} = 4$ ve $27^{-1/3} = \frac{1}{3}$ gibi rasyonel üslü kuvvetleri hesaplamak;

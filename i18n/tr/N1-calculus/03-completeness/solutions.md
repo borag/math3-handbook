@@ -51,7 +51,7 @@ $$ a_n - a_{n+1} = \frac{n((n+1)^2 + 1) - (n+1)(n^2 + 1)}{(n^2 + 1)((n+1)^2 + 1)
 1. $a_{2k} = 2k/(2k + 1) \to 1$ ve $a_{2k+1} \to -1$.
 2. $a_{3k} = \cos(2k\pi) = 1$ ve $a_{3k+1} = \cos(2k\pi + 2\pi/3) = -\tfrac12$.
 3. $a_{8k} = 1/(8k) \to 0$ ve $a_{8k+2} = 1 + 1/(8k + 2) \to 1$.
-4. Tek $n$ için $\sin^2(n\pi/2) = 1$, yani $a_{2k+1} = 2k + 1$ sınırlı değildir. Yakınsak bir dizi sınırlıdır (@prop:convergent-bounded).
+4. $n$ tek sayı ise $\sin^2(n\pi/2) = 1$, yani $a_{2k+1} = 2k + 1$ sınırlı değildir. Yakınsak bir dizi sınırlıdır (@prop:convergent-bounded).
 :::
 
 ::: solution exr:cpl-limsup-compute

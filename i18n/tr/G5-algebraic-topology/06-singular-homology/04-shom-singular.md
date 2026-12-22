@@ -76,7 +76,7 @@ Her $n \ge 0$ derecesinde tek bir tekil simpleks vardır: $\sigma_n$ sabit dön�
 $$ \partial \sigma_n = \sum_{i=0}^{n} (-1)^i \sigma_{n-1} = \begin{cases} \sigma_{n-1} & n \ge 2 \text{ çift} , \\ 0 & n \text{ tek} . \end{cases} $$
 Kompleks şudur:
 $$ \cdots \xrightarrow{\ 1\ } \mathbb{Z} \xrightarrow{\ 0\ } \mathbb{Z} \xrightarrow{\ 1\ } \mathbb{Z} \xrightarrow{\ 0\ } \mathbb{Z} \to 0 , $$
-burada $\partial_1 = 0$, $\partial_2 = 1$, $\partial_3 = 0$ vb. olur. Tek $n$ için $\ker \partial_n = \mathbb{Z}$ ve $\operatorname{im} \partial_{n+1} = \mathbb{Z}$ elde ederiz, dolayısıyla $H_n = 0$'dır. Çift $n \ge 2$ için $\ker \partial_n = 0$ elde ederiz. $0$ derecesinde $\ker \partial_0 = \mathbb{Z}$ ve $\operatorname{im} \partial_1 = 0$'dır, dolayısıyla $H_0 = \mathbb{Z}$'dir.
+burada $\partial_1 = 0$, $\partial_2 = 1$, $\partial_3 = 0$ vb. olur. $n$ tek sayıysa $\ker \partial_n = \mathbb{Z}$ ve $\operatorname{im} \partial_{n+1} = \mathbb{Z}$ elde ederiz, dolayısıyla $H_n = 0$'dır. $n \ge 2$ çift sayıysa $\ker \partial_n = 0$ elde ederiz. $0$ derecesinde $\ker \partial_0 = \mathbb{Z}$ ve $\operatorname{im} \partial_1 = 0$'dır, dolayısıyla $H_0 = \mathbb{Z}$'dir.
 :::
 
 ## İndirgenmiş homoloji

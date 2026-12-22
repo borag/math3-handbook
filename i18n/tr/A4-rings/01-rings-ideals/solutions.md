@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:rng-rings
-1. Tek tam sayılar bir halka değildir: $1 + 1 = 2$ tek değildir. $a * b = 0$ ile verilen tam sayılar da bir halka değildir: bir birim eleman $e$ olsaydı her $a$ için $a = e * a = 0$ olurdu.
+1. Tek sayılar bir halka değildir: $1 + 1 = 2$ tek sayı değildir. $a * b = 0$ ile verilen tam sayılar da bir halka değildir: bir birim eleman $e$ olsaydı her $a$ için $a = e * a = 0$ olurdu.
 2. Dağılma özellikleri ve @prop:rng-basic-rules ile $(a - b)(a + b) = a^2 + ab - ba - b^2$ olur. $ab = ba$ olduğu için $ab - ba$ terimleri birbirini götürür.
 3. Madde 3'ten $(-2)(-3) = 2 \cdot 3 = 6 = 0$ bulunur. Doğrudan hesaplarsak $-2 = 4$ ve $-3 = 3$ olur, $4 \cdot 3 = 12 = 0$.
 :::
@@ -65,14 +65,14 @@ reviewed_by: ""
 
 ::: solution exr:rng-subring-sets
 1. Evet. $1$'i içerir ve @sec:rng-examples içindeki formülle, rasyonel $a, b, c, d$ için farklara ve çarpımlara göre kapalıdır.
-2. Evet. $1 = 1/1$'i içerir. $b$ ve $d$ tek olmak üzere $a/b$ ve $c/d$ için fark $(ad - bc)/(bd)$ ve çarpım $ac/(bd)$ olur; ikisinin de paydası olan $bd$ tektir.
+2. Evet. $1 = 1/1$'i içerir. $b$ ve $d$ tek sayılar olmak üzere $a/b$ ve $c/d$ için fark $(ad - bc)/(bd)$ ve çarpım $ac/(bd)$ olur; ikisinin de paydası olan $bd$ tek sayıdır.
 3. Hayır. $1$ sabitini içermez. Bu bir idealdir, $(x)$ idealidir.
 4. Evet. $1$'i içerir ve $(f - g)'(0) = 0$ ile $(fg)'(0) = f'(0)g(0) + f(0)g'(0) = 0$.
 5. Evet. $I_2$'yi içerir, farklara göre kapalıdır ve böyle iki matrisin çarpımı $\begin{bmatrix} aa' + 4bc' & 2(ab' + bd') \\ 2(ca' + dc') & 4cb' + dd' \end{bmatrix}$'dir.
 :::
 
 ::: solution exr:rng-kernel-product
-Her koordinat bir indirgemedir, toplamlara ve çarpımlara uyar ve $\varphi(1) = (1, 1)$. Dolayısıyla $\varphi$ bir halka homomorfizmasıdır. Çekirdek, $6$'ya ve $4$'e bölünen tam sayılar kümesidir, yani $\operatorname{lcm}(4, 6)\mathbb{Z} = 12\mathbb{Z}$. Toplamsal gruplar arasında bir dönüşüm olarak $\varphi$, $12\mathbb{Z}$'nin her yan kümesini tek bir elemana götürür; bu yüzden A3'e göre görüntüsü $12$ elemanlıdır. Hedef $24$ elemanlıdır, dolayısıyla $\varphi$ örten değildir. Örneğin $(1, 0)$ görüntüde değildir, çünkü $a \equiv 1 \pmod 6$ ise $a$ tek, $a \equiv 0 \pmod 4$ ise $a$ çifttir.
+Her koordinat bir indirgemedir, toplamlara ve çarpımlara uyar ve $\varphi(1) = (1, 1)$. Dolayısıyla $\varphi$ bir halka homomorfizmasıdır. Çekirdek, $6$'ya ve $4$'e bölünen tam sayılar kümesidir, yani $\operatorname{lcm}(4, 6)\mathbb{Z} = 12\mathbb{Z}$. Toplamsal gruplar arasında bir dönüşüm olarak $\varphi$, $12\mathbb{Z}$'nin her yan kümesini tek bir elemana götürür; bu yüzden A3'e göre görüntüsü $12$ elemanlıdır. Hedef $24$ elemanlıdır, dolayısıyla $\varphi$ örten değildir. Örneğin $(1, 0)$ görüntüde değildir, çünkü $a \equiv 1 \pmod 6$ ise $a$ tek sayı, $a \equiv 0 \pmod 4$ ise $a$ çift sayıdır.
 :::
 
 ::: solution exr:rng-square-of-sum
@@ -154,7 +154,7 @@ $\overline{pq} = \bar q \bar p$ eşitliğinin iki tarafı da $p$'de ve $q$'da to
 ::: solution exr:rng-classify-compute
 1. $n \leq 100$ olan her $n$ için program $\varphi(n)$ tersinir eleman, $n - 1 - \varphi(n)$ sıfır bölen, $n/(p_1 \cdots p_r)$ nilpotent eleman ve $2^r$ idempotent eleman bulur. Burada $p_1, \dots, p_r$, $n$'nin farklı asallarıdır.
 2. En çok nilpotent eleman: $n = 64$, $32$ tane. En çok idempotent eleman: $8 = 2^3$, üç asal çarpanı olan sekiz sayı $30, 42, 60, 66, 70, 78, 84, 90$ için. $2 \cdot 3 \cdot 5 \cdot 7 = 210$ olduğundan $n \leq 100$ için dört asal çarpanlı sayı yoktur.
-3. Böyle $44$ tane $n$ vardır: $6$ ile $100$ arasındaki, $2$'nin kuvveti olmayan çift sayılar. İspat: sıfır bölenlerin tersinir elemanlardan çok olması $\varphi(n) < (n - 1)/2$ demektir. $n = 2^k$ ise $\varphi(n) = n/2$ olur ve bu çok büyüktür. $n$ çift ise ve $n$'nin tek sayı olan bir $p$ asal çarpanı varsa, $n \geq 6$ için $\varphi(n) \leq n \cdot \tfrac12 \cdot \tfrac23 = n/3 < (n - 1)/2$. $n \leq 100$ tek ise, $3 \cdot 5 \cdot 7 = 105$ olduğundan en çok iki asal çarpanı vardır. O zaman $\varphi(n) \geq n \cdot \tfrac23 \cdot \tfrac45 > n/2$.
+3. Böyle $44$ tane $n$ vardır: $6$ ile $100$ arasındaki, $2$'nin kuvveti olmayan çift sayılar. İspat: sıfır bölenlerin tersinir elemanlardan çok olması $\varphi(n) < (n - 1)/2$ demektir. $n = 2^k$ ise $\varphi(n) = n/2$ olur ve bu çok büyüktür. $n$ çift ise ve $n$'nin tek sayı olan bir $p$ asal çarpanı varsa, $n \geq 6$ için $\varphi(n) \leq n \cdot \tfrac12 \cdot \tfrac23 = n/3 < (n - 1)/2$. $n \leq 100$ tek sayı ise, $3 \cdot 5 \cdot 7 = 105$ olduğundan en çok iki asal çarpanı vardır. O zaman $\varphi(n) \geq n \cdot \tfrac23 \cdot \tfrac45 > n/2$.
 
 Go ile kısa bir program:
 

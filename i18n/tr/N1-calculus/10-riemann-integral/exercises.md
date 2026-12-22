@@ -54,7 +54,7 @@ $f$, $[a, b]$ üzerinde integrallenebilir olsun.
 ::: exercise exr:ri-odd-even {level=2}
 $c > 0$ olmak üzere $f$, $[-c, c]$ üzerinde integrallenebilir olsun.
 
-1. $f$ tek ise, yani her $x$ için $f(-x) = -f(x)$ ise, $\int_{-c}^{c} f = 0$ olduğunu ispatlayın. Etiketli bölüntülerin ayna görüntülerini ve @cor:ri-riemann-sequence sonucunu kullanın.
+1. $f$ tek fonksiyon ise, yani her $x$ için $f(-x) = -f(x)$ ise, $\int_{-c}^{c} f = 0$ olduğunu ispatlayın. Etiketli bölüntülerin ayna görüntülerini ve @cor:ri-riemann-sequence sonucunu kullanın.
 2. $f$ çift ise, yani $f(-x) = f(x)$ ise, $\int_{-c}^{c} f = 2\int_0^c f$ olduğunu ispatlayın.
 3. $x^5$ ya da $x^3$ için bir ters türev kullanmadan $\int_{-2}^{2} (x^5 - 3x^3 + x^2) \, dx$ değerini hesaplayın.
 :::

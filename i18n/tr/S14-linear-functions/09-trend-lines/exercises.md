@@ -91,7 +91,7 @@ Açılıştaki sekiz öğrenciye, kulaç uzunluğu 180 cm ve boyu 126 cm olan do
 :::
 
 ::: exercise exr:trd-unequal {level=3}
-Bir veri kümesinin nokta sayısı tektir. Kümeyi $k$ noktalı bir sol gruba ve $l$ noktalı bir sağ gruba ayırıyoruz. Grupların ortalama noktaları $A$ ve $B$'dir. Bütün verinin ortalama noktasının $AB$ doğrusu üzerinde olduğunu ispatlayın.
+Bir veri kümesinde tek sayıda nokta vardır. Kümeyi $k$ noktalı bir sol gruba ve $l$ noktalı bir sağ gruba ayırıyoruz. Grupların ortalama noktaları $A$ ve $B$'dir. Bütün verinin ortalama noktasının $AB$ doğrusu üzerinde olduğunu ispatlayın.
 :::
 
 ::: exercise exr:trd-shift-data {level=3}

@@ -66,7 +66,7 @@ $p$'nin örnek vektörü, $\mathbf{c}_0, \mathbf{c}_1, \mathbf{s}_1, \dots, \mat
 En küçük kareler matrisinin sütunları ortogonaldir, bu yüzden $A^{\mathsf T}A$ köşegendir ve normal denklemleri çözmek, her bilinmeyen için bir bölme yapmak demektir. İkinci bir kazanç daha var. $n + 1$ dereceli terimleri eklediğinizde $n$'ye kadar olan derecelerin katsayıları aynı kalır. Sütunları ortogonal olmayan durumlarda, örneğin @sec:fitting kısmındaki $1, t, t^2, \dots$ kuvvetlerinde, her yeni sütun bütün eski katsayıları değiştirir.
 
 ::: example ex:lsq-square-wave (Bir kare dalga)
-$f$, $(0, \pi)$ üzerinde $1$, $(\pi, 2\pi)$ üzerinde $-1$, $0$ ve $\pi$ noktalarında $0$ değerini alan kare dalga olsun ve $N = 32$ alın. İki örnek 0 olduğundan $\lVert \mathbf{f} \rVert^2 = 30$ olur. Fonksiyon tektir, $f(-t) = -f(t)$, ve örnekler öyle eşleşir ki her $a_j$ sıfırdır. Fonksiyon ayrıca $f(t + \pi) = -f(t)$ koşulunu sağlar. Bu, çift $j$ için her $b_j$'yi sıfır yapar. Diğerleri şunlardır:
+$f$, $(0, \pi)$ üzerinde $1$, $(\pi, 2\pi)$ üzerinde $-1$, $0$ ve $\pi$ noktalarında $0$ değerini alan kare dalga olsun ve $N = 32$ alın. İki örnek 0 olduğundan $\lVert \mathbf{f} \rVert^2 = 30$ olur. Kare dalga tek fonksiyondur, $f(-t) = -f(t)$, ve örnekler öyle eşleşir ki her $a_j$ sıfırdır. Fonksiyon ayrıca $f(t + \pi) = -f(t)$ koşulunu sağlar. Bu, çift $j$ için her $b_j$'yi sıfır yapar. Diğerleri şunlardır:
 $$ b_1 = 1.269, \qquad b_3 = 0.412, \qquad b_5 = 0.234, \qquad b_7 = 0.152 . $$
 @thm:lsq-best-trigonometric gereğince, $\sin t$'ye kadar, $\sin 3t$'ye kadar ve $\sin 7t$'ye kadar olan terimlerle hata karelerinin toplamları $30 - 16 b_1^2 = 4.23$, sonra $1.51$, sonra $0.27$ olur. @fig:fourier-square-wave üç trigonometrik polinomu çizer.
 :::

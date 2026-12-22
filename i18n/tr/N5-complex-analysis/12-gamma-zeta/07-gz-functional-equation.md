@@ -82,7 +82,7 @@ $$ \zeta(-n) = (-1)^n \, \frac{B_{n + 1}}{n + 1} . $$
 :::
 
 ::: proof
-$n = 0$ için iki taraf da $-\frac12$ olur. $n \ge 2$ çift ise iki taraf da $0$ olur, çünkü @prop:laur-bernoulli gereğince $B_{n + 1} = 0$ olur. $n = 2k - 1$ tek ise @eq:gz-asymmetric denkleminde $s = 2k$ yazın. $\cos \pi k = (-1)^k$ ve $\Gamma(2k) = (2k - 1)!$ olduğundan @eq:gz-zeta-even, $\zeta(1 - 2k) = -\frac{B_{2k}}{2k}$ verir.
+$n = 0$ için iki taraf da $-\frac12$ olur. $n \ge 2$ çift ise iki taraf da $0$ olur, çünkü @prop:laur-bernoulli gereğince $B_{n + 1} = 0$ olur. $n = 2k - 1$ tek sayı ise @eq:gz-asymmetric denkleminde $s = 2k$ yazın. $\cos \pi k = (-1)^k$ ve $\Gamma(2k) = (2k - 1)!$ olduğundan @eq:gz-zeta-even, $\zeta(1 - 2k) = -\frac{B_{2k}}{2k}$ verir.
 :::
 
 ::: lean prop:gz-zeta-bernoulli

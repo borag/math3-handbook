@@ -71,7 +71,7 @@ olur, dolayısıyla $\lVert \ell \rVert = \frac{1}{\sqrt{45}} \approx 0.149$'dur
 :::
 
 ::: solution exr:hilb-legendre-p3
-$\langle 1, x^3 \rangle = 0$ ve $\langle v_2, x^3 \rangle = 0$ olduğundan (integrandlar tektir) yalnızca $v_1$ katkı verir: $v_3 = x^3 - \frac{\langle x, x^3 \rangle}{\langle x, x \rangle} x = x^3 - \frac{2/5}{2/3} x = x^3 - \frac35 x$. O zaman $\lVert v_3 \rVert^2 = \frac27 - \frac65 \cdot \frac25 + \frac{9}{25} \cdot \frac23 = \frac{8}{175}$ olur. $v_3(1) = \frac25$ olduğundan $P_3 = \frac12 (5 x^3 - 3 x)$'tir.
+$\langle 1, x^3 \rangle = 0$ ve $\langle v_2, x^3 \rangle = 0$ olduğundan (integrandlar tek fonksiyondur) yalnızca $v_1$ katkı verir: $v_3 = x^3 - \frac{\langle x, x^3 \rangle}{\langle x, x \rangle} x = x^3 - \frac{2/5}{2/3} x = x^3 - \frac35 x$. O zaman $\lVert v_3 \rVert^2 = \frac27 - \frac65 \cdot \frac25 + \frac{9}{25} \cdot \frac23 = \frac{8}{175}$ olur. $v_3(1) = \frac25$ olduğundan $P_3 = \frac12 (5 x^3 - 3 x)$'tir.
 :::
 
 ::: solution exr:hilb-dense-perp
@@ -85,7 +85,7 @@ $$ \frac{\pi^4}{5} = \frac{\pi^4}{9} + 8 \sum_{n \ge 1} \frac{1}{n^4} , \qquad \
 :::
 
 ::: solution exr:hilb-even-odd
-1. $R f(x) = f(-x)$ olsun. O zaman $R$ doğrusaldır ve normu korur, dolayısıyla süreklidir ve $E = \{ f : R f = f \}$ kapalıdır. $f \in E$ ve $g \in O$ için $\overline f g$ tektir, dolayısıyla $\langle f, g \rangle = 0$ ve $O \subseteq E^\perp$ olur. Tersine, $g \in E^\perp$ olsun ve $e = \frac12 (g + R g) \in E$ ve $o = \frac12 (g - R g) \in O$ ile $g = e + o$ yazın. O zaman $0 = \langle e, g \rangle = \lVert e \rVert^2$ olur, dolayısıyla $g = o \in O$'dur.
+1. $R f(x) = f(-x)$ olsun. O zaman $R$ doğrusaldır ve normu korur, dolayısıyla süreklidir ve $E = \{ f : R f = f \}$ kapalıdır. $f \in E$ ve $g \in O$ için $\overline f g$ tek fonksiyondur, dolayısıyla $\langle f, g \rangle = 0$ ve $O \subseteq E^\perp$ olur. Tersine, $g \in E^\perp$ olsun ve $e = \frac12 (g + R g) \in E$ ve $o = \frac12 (g - R g) \in O$ ile $g = e + o$ yazın. O zaman $0 = \langle e, g \rangle = \lVert e \rVert^2$ olur, dolayısıyla $g = o \in O$'dur.
 2. $f = \frac12 (f + R f) + \frac12 (f - R f)$ yazılışında birinci parça $E$ içinde, ikincisi $O = E^\perp$ içindedir. @thm:hilb-decomposition gereğince $P_E f = \frac12 (f + R f)$ olur.
 3. $P_E e^x = \cosh x$, dolayısıyla uzaklık $\lVert \sinh \rVert = \big( \int_{-1}^1 \sinh^2 x \, dx \big)^{1/2} = \big( \frac{\sinh 2}{2} - 1 \big)^{1/2} \approx 0.902$'dir.
 :::
@@ -115,8 +115,8 @@ $h = \frac13$ ile $d = 6 + \frac29 = \frac{56}{9}$ ve $e = -3 + \frac{1}{18} = -
 :::
 
 ::: solution exr:hilb-cosine
-1. $\int_0^1 2 \cos n \pi x \cos m \pi x \, dx = \int_0^1 (\cos (n - m) \pi x + \cos (n + m) \pi x) \, dx$ olur; bu, $n = m \ge 1$ için $1$ ve $n \ne m$ için $0$'dır. Ayrıca $\int_0^1 \sqrt2 \cos n \pi x \, dx = 0$'dır. Demek ki sistem ortonormaldir. $f$, sistemin bütün fonksiyonlarına ortogonal olsun ve $F$, $f$'nin $[-1, 1]$ aralığına çift genişlemesi olsun. O zaman $n \ge 0$ için $\int_{-1}^1 F \cos n \pi x = 2 \int_0^1 f \cos n \pi x = 0$ olur; integrand tek olduğundan $\int_{-1}^1 F \sin n \pi x = 0$ olur. $[-\pi, \pi]$ üzerinde $G(t) = F(t / \pi)$ olsun. O zaman $G$, $\cos n t$ ve $\sin n t$ fonksiyonlarına, dolayısıyla her $e^{i n t}$'ye ortogonaldir. @thm:hilb-trig-complete gereğince hemen her yerde $G = 0$, dolayısıyla $f = 0$ olur.
-2. Ortonormallik, $\cos (n - m) \pi x - \cos (n + m) \pi x$ ile aynı hesaptır. Tamlık için $f$'nin tek genişlemesini kullanın: bu genişleme varsayım gereğince sinüslere, integrandlar tek olduğundan kosinüslere ve sabitlere ortogonaldir.
+1. $\int_0^1 2 \cos n \pi x \cos m \pi x \, dx = \int_0^1 (\cos (n - m) \pi x + \cos (n + m) \pi x) \, dx$ olur; bu, $n = m \ge 1$ için $1$ ve $n \ne m$ için $0$'dır. Ayrıca $\int_0^1 \sqrt2 \cos n \pi x \, dx = 0$'dır. Demek ki sistem ortonormaldir. $f$, sistemin bütün fonksiyonlarına ortogonal olsun ve $F$, $f$'nin $[-1, 1]$ aralığına çift genişlemesi olsun. O zaman $n \ge 0$ için $\int_{-1}^1 F \cos n \pi x = 2 \int_0^1 f \cos n \pi x = 0$ olur; integrand tek fonksiyon olduğundan $\int_{-1}^1 F \sin n \pi x = 0$ olur. $[-\pi, \pi]$ üzerinde $G(t) = F(t / \pi)$ olsun. O zaman $G$, $\cos n t$ ve $\sin n t$ fonksiyonlarına, dolayısıyla her $e^{i n t}$'ye ortogonaldir. @thm:hilb-trig-complete gereğince hemen her yerde $G = 0$, dolayısıyla $f = 0$ olur.
+2. Ortonormallik, $\cos (n - m) \pi x - \cos (n + m) \pi x$ ile aynı hesaptır. Tamlık için $f$'nin tek fonksiyon olan genişlemesini kullanın: bu genişleme varsayım gereğince sinüslere, integrandlar tek fonksiyon olduğundan kosinüslere ve sabitlere ortogonaldir.
 :::
 
 ::: solution exr:hilb-separable-converse

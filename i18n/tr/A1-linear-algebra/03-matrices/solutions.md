@@ -118,7 +118,7 @@ $$ M^{-1} = \begin{bmatrix} 1 & -1 & 1 & 1 \\ 0 & 1 & -2 & -1 \\ 0 & 0 & 1 & 0 \
 1. Komşuluk matrisi $A = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 1 & 0 & 1 & 0 \\ 0 & 1 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{bmatrix}$'tir. Karesi $A^2 = \begin{bmatrix} 1 & 0 & 1 & 0 \\ 0 & 2 & 0 & 1 \\ 1 & 0 & 2 & 0 \\ 0 & 1 & 0 & 1 \end{bmatrix}$'dir. Küpü $A^3 = \begin{bmatrix} 0 & 2 & 0 & 1 \\ 2 & 0 & 3 & 0 \\ 0 & 3 & 0 & 2 \\ 1 & 0 & 2 & 0 \end{bmatrix}$'tür.
 2. Yürüyüşler $1, 2, 1, 2$ ve $1, 2, 3, 2$'dir. Bu iki yürüyüştür ve $(A^3)_{12} = 2$.
 3. $(A^2)_{ii} = \sum_k a_{ik}a_{ki} = \sum_k a_{ik}^2 = \sum_k a_{ik}$, çünkü $a_{ki} = a_{ik}$ ve her eleman 0 ya da 1'dir. Son toplam $i$'nin komşularını sayar. Sözle: $i$'den yine $i$'ye giden uzunluğu 2 olan bir yürüyüş bir komşuya gider ve geri döner.
-4. Her ayrıt tek numaralı bir köşeyi çift numaralı bir köşeye bağlar. Bu yüzden yürüyüşün her adımı köşenin paritesini değiştirir ve $i$'den başlayan ve uzunluğu $k$ olan bir yürüyüş, $j - i - k$ çift olan bir $j$ köşesinde biter. $k + i + j$ tek olduğunda $j - i - k$ de tektir, yani yürüyüş yoktur ve eleman 0'dır. $A^2$ ve $A^3$'ün satranç tahtası örüntüsü bunu gösterir.
+4. Her ayrıt tek numaralı bir köşeyi çift numaralı bir köşeye bağlar. Bu yüzden yürüyüşün her adımı köşenin paritesini değiştirir ve $i$'den başlayan ve uzunluğu $k$ olan bir yürüyüş, $j - i - k$ sayısı çift olan bir $j$ köşesinde biter. $k + i + j$ tek sayı olduğunda $j - i - k$ de tek sayıdır, yani yürüyüş yoktur ve eleman 0'dır. $A^2$ ve $A^3$'ün satranç tahtası örüntüsü bunu gösterir.
 :::
 
 ::: solution exr:translation-trick

@@ -31,7 +31,7 @@ reviewed_by: ""
 1. 1, 2, 4, 7, 14 ve 28.
 2. $(4 + 1) \times (3 + 1) = 20$.
 3. Evet, 6 ve 2 üsleri çifttir. Bu sayı, $2^3 \times 5 = 40$ sayısının karesidir ve $40 \times 40 = 1600$.
-4. 2 ve 5'in üsleri tektir. $2 \times 5 = 10$ ile çarpınca $2^2 \times 3^2 \times 5^2 = 900 = 30 \times 30$ elde edilir.
+4. 2 ve 5'in üsleri tek sayıdır. $2 \times 5 = 10$ ile çarpınca $2^2 \times 3^2 \times 5^2 = 900 = 30 \times 30$ elde edilir.
 :::
 
 ::: solution exr:prm-test-list
@@ -88,7 +88,7 @@ $8 = 2^3$, $25 = 5^2$, $12 = 2^2 \times 3$ ve $50 = 2 \times 5^2$ sayıları $n$
 
 ::: solution exr:prm-squares
 1. Tam karedir: $m = 2^2 \times 3 = 12$.
-2. Tam kare değildir: üsler tektir.
+2. Tam kare değildir: üsler tek sayıdır.
 3. $196 = 2^2 \times 7^2$ bir tam karedir: $m = 2 \times 7 = 14$.
 4. $252 = 2^2 \times 3^2 \times 7$ tam kare değildir: 7'nin üssü 1'dir.
 :::
@@ -121,7 +121,7 @@ Yalnızca $6k + 1$ ve $6k + 5$. $6k$, $6k + 2$ ve $6k + 4$ sayıları çifttir, 
 :::
 
 ::: solution exr:prm-odd-divisors
-$360 = 2^3 \times 3^2 \times 5$. Tek sayı olan bir bölende 2 çarpanı yoktur, bu yüzden $3^2 \times 5 = 45$ sayısını böler. Tek bölenler 1, 3, 5, 9, 15 ve 45'tir.
+$360 = 2^3 \times 3^2 \times 5$. Tek sayı olan bir bölende 2 çarpanı yoktur, bu yüzden $3^2 \times 5 = 45$ sayısını böler. Tek sayı olan bölenler 1, 3, 5, 9, 15 ve 45'tir.
 :::
 
 ::: hint exr:prm-endless
@@ -143,9 +143,9 @@ $360 = 2^3 \times 3^2 \times 5$. Tek sayı olan bir bölende 2 çarpanı yoktur,
 :::
 
 ::: hint exr:prm-odd-count
-$(a + 1) \times (b + 1) \times \dots$ ne zaman tektir? İkililer için: bir bölen ne zaman kendi eşi olur?
+$(a + 1) \times (b + 1) \times \dots$ ne zaman tek sayıdır? İkililer için: bir bölen ne zaman kendi eşi olur?
 :::
 
 ::: solution exr:prm-odd-count
-Tam kareler ve yalnızca tam kareler. Birinci gerekçe: bölen sayısı, her $a$ üssü için bir tane olmak üzere $a + 1$ sayılarının çarpımıdır. Çarpım, her $a + 1$ çarpanı tek olduğunda ve yalnızca bu durumda tektir; yani her üs çift olduğunda. @prop:prm-square uyarınca bu, sayının tam kare olduğu anlamına gelir. İkinci gerekçe: $n$'nin bölenleri $d$ ve $n \div d$ ikilileri oluşturur. $d \times d = n$ olduğu durum dışında her ikilide iki farklı bölen vardır. Bu yüzden bölen sayısı, $n$ tam kare olduğunda ve yalnızca bu durumda tektir. 1'in bir böleni vardır ve 1 de tam karedir.
+Tam kareler ve yalnızca tam kareler. Birinci gerekçe: bölen sayısı, her $a$ üssü için bir tane olmak üzere $a + 1$ sayılarının çarpımıdır. Çarpım, her $a + 1$ çarpanı tek sayı olduğunda ve yalnızca bu durumda tek sayıdır; yani her üs çift sayı olduğunda. @prop:prm-square uyarınca bu, sayının tam kare olduğu anlamına gelir. İkinci gerekçe: $n$'nin bölenleri $d$ ve $n \div d$ ikilileri oluşturur. $d \times d = n$ olduğu durum dışında her ikilide iki farklı bölen vardır. Bu yüzden bölen sayısı, $n$ tam kare olduğunda ve yalnızca bu durumda tek sayıdır. 1'in bir böleni vardır ve 1 de tam karedir.
 :::

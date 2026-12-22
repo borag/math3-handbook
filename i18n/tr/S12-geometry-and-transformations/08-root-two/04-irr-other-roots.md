@@ -23,9 +23,9 @@ Bir $m$ doğal sayısı için $n = m^2$ ise $\sqrt{n} = m$ olur. Şimdi $n$, kar
 :::
 
 ::: example ex:irr-roots (Rasyonel mi, irrasyonel mi?)
-1. $\sqrt{40}$ irrasyoneldir, çünkü $40 = 2^3 \cdot 5$ sayısında tek üsler vardır. @sec:sqr-between içinde ondalık basamaklarının hiç bitmemesinin nedeni budur.
+1. $\sqrt{40}$ irrasyoneldir, çünkü $40 = 2^3 \cdot 5$ sayısında tek sayı olan üsler vardır. @sec:sqr-between içinde ondalık basamaklarının hiç bitmemesinin nedeni budur.
 2. $\sqrt{9} = 3$ ve $\sqrt{144} = 12$ rasyoneldir.
-3. $\sqrt{72}$ irrasyoneldir, çünkü $72 = 2^3 \cdot 3^2$ sayısında 3 tek üssü vardır.
+3. $\sqrt{72}$ irrasyoneldir, çünkü $72 = 2^3 \cdot 3^2$ sayısında tek sayı olan 3 üssü vardır.
 4. $\sqrt{0.25} = 0.5 = \frac{1}{2}$ rasyoneldir, çünkü $0.25 = \frac{1}{4}$ ve $\left(\frac{1}{2}\right)^2 = \frac{1}{4}$.
 :::
 

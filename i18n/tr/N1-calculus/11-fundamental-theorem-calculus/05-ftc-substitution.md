@@ -79,5 +79,5 @@ yani integral kendi negatifine eşit olurdu ve 0 çıkardı. Hata şudur: $x = 1
 ::: check chk:ftc-substitution
 1. $u = 1 + x^3$ ile $\int_0^1 x^2 (1 + x^3)^4 \, dx$ integralini hesaplayın.
 2. @cor:ftc-linear-substitution sonucunu kullanarak $\int_0^1 (2x + 1)^5 \, dx$ integralini hesaplayın.
-3. $f$, $[-c, c]$ üzerinde sürekli ve tek olsun, yani $f(-x) = -f(x)$. $u = -x$ değişken değiştirmesini kullanarak $\int_{-c}^{c} f = 0$ olduğunu gösterin.
+3. $f$, $[-c, c]$ üzerinde sürekli olsun ve tek fonksiyon olsun, yani $f(-x) = -f(x)$. $u = -x$ değişken değiştirmesini kullanarak $\int_{-c}^{c} f = 0$ olduğunu gösterin.
 :::

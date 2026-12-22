@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-51, 91 ve 97 sayılarından hangileri asaldır? Üçü de tektir ve hiçbiri $10 \times 10$'a kadar olan çarpım tablolarında yer almaz. Ama $51 = 3 \times 17$ ve $91 = 7 \times 13$'tür. Yalnızca 97 asaldır. Bundan emin olmak için şansa bağlı olmayan bir yönteme ihtiyacımız var.
+51, 91 ve 97 sayılarından hangileri asaldır? Üçü de tek sayıdır ve hiçbiri $10 \times 10$'a kadar olan çarpım tablolarında yer almaz. Ama $51 = 3 \times 17$ ve $91 = 7 \times 13$'tür. Yalnızca 97 asaldır. Bundan emin olmak için şansa bağlı olmayan bir yönteme ihtiyacımız var.
 
 Önceki kitaplardan hatırlayın: asal sayı, 1'den büyük olan ve 1 ile kendisinden başka böleni olmayan bir doğal sayıdır. Bileşik sayı ise 1'den büyük ve asal olmayan bir doğal sayıdır. Böylece bileşik bir $n$ sayısı, $a$ ve $b$'nin ikisi de 1'den büyük olmak üzere $n = a \times b$ biçiminde yazılabilir. 1 sayısı ne asaldır ne de bileşiktir. @sec:only-one-way bu seçim için iyi bir gerekçe verir.
 
@@ -60,14 +60,14 @@ Leo, 1'in asal olduğunu söylüyor, çünkü 1'in bölenleri yalnızca 1 ve ken
 
 Adım 1. $p \times p \le 221$ koşulunu sağlayan $p$ asal sayılarını bulun. $13 \times 13 = 169$ ve $17 \times 17 = 289$ olduğundan bunlar 2, 3, 5, 7, 11 ve 13'tür.
 
-Adım 2. Her asal sayıyı deneyin. 221 tektir, bu yüzden 2 onu bölmez. Rakamlarının toplamı 5'tir, bu yüzden 3 onu bölmez. 0 veya 5 ile bitmez, bu yüzden 5 onu bölmez. 7'ye ve 11'e bölündüğünde kalan sıfır olmaz.
+Adım 2. Her asal sayıyı deneyin. 221 tek sayıdır, bu yüzden 2 onu bölmez. Rakamlarının toplamı 5'tir, bu yüzden 3 onu bölmez. 0 veya 5 ile bitmez, bu yüzden 5 onu bölmez. 7'ye ve 11'e bölündüğünde kalan sıfır olmaz.
 
 Adım 3. 13'ü deneyin: $221 \div 13 = 17$, kalan yoktur.
 
 Adım 4. Demek ki $221 = 13 \times 17$ ve 221 bileşiktir.
 :::
 
-::: pitfall pit:prm-odd (Tek olmak asal olmak demek değildir)
+::: pitfall pit:prm-odd (Tek sayı olmak asal olmak demek değildir)
 Birçok tek sayı bileşiktir: 9, 15, 21, 25, 27, 33, 35, 39, 45, 49, 51 ve başkaları. Bir sayıya tek olduğu ya da çarpım tablolarında yer almadığı için asal demeyin. @prop:prm-test içindeki testi kullanın.
 :::
 
@@ -75,5 +75,5 @@ Birçok tek sayı bileşiktir: 9, 15, 21, 25, 27, 33, 35, 39, 45, 49, 51 ve baş
 1. 143'ü test etmek için hangi asal sayıları denemelisiniz? 143 asal mıdır?
 2. 127 asal mıdır? Bir gerekçe gösterin.
 3. 100'e kadar olan sayıları test ederken neden 7'de durabileceğinizi açıklayın.
-4. 50 ile 60 arasında tek olan üç bileşik sayı verin.
+4. 50 ile 60 arasında, hem tek sayı hem de bileşik olan üç sayı verin.
 :::

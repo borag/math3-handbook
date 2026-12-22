@@ -27,7 +27,7 @@ $a(\mathbf{x}) = -\mathbf{x}$, $S^2$'nin antipodal dönüşümü olsun. $\varphi
 :::
 
 ::: exercise exr:tgt-odd-powers {level=2}
-$k \ge 1$ bir tek sayı olmak üzere $\mathbb{R}_k$, yalnızca $\psi_k(t) = t^k$ haritasından oluşan atlasın verdiği pürüzsüz yapıyla donatılmış $\mathbb{R}$ kümesi olsun. Yani $\mathbb{R}_1 = \mathbb{R}$ olur ve $\mathbb{R}_3$, @sec:tgt-smooth-maps kısmındaki $\mathbb{R}_\psi$ doğrusudur. Her tek $k$ ve $l$ sayısı için $\mathbb{R}_k$ ile $\mathbb{R}_l$'nin difeomorf olduğunu gösterin ve bir difeomorfizma bulun. $k$, $l$'yi bölüyorsa $\mathbb{R}_k \to \mathbb{R}_l$ birim dönüşümü pürüzsüz müdür? $l$, $k$'yi bölüyorsa?
+$k \ge 1$ bir tek sayı olmak üzere $\mathbb{R}_k$, yalnızca $\psi_k(t) = t^k$ haritasından oluşan atlasın verdiği pürüzsüz yapıyla donatılmış $\mathbb{R}$ kümesi olsun. Yani $\mathbb{R}_1 = \mathbb{R}$ olur ve $\mathbb{R}_3$, @sec:tgt-smooth-maps kısmındaki $\mathbb{R}_\psi$ doğrusudur. Her $k$ ve $l$ tek sayısı için $\mathbb{R}_k$ ile $\mathbb{R}_l$'nin difeomorf olduğunu gösterin ve bir difeomorfizma bulun. $k$, $l$'yi bölüyorsa $\mathbb{R}_k \to \mathbb{R}_l$ birim dönüşümü pürüzsüz müdür? $l$, $k$'yi bölüyorsa?
 :::
 
 ::: exercise exr:tgt-rp1 {level=2}

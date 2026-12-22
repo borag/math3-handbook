@@ -12,14 +12,14 @@ Okulda bir denklemin kökü bir işaret değişiminden bulunur. $x^3 - x - 1$ po
 $[a, b]$ üzerinde $f(a) < y < f(b)$ koşulunu sağlayan sürekli bir fonksiyon. Grafik, $y$ yüksekliğindeki yatay doğruyu $c_1$, $c_2$ ve $c_3$ noktalarında keser. Ara değer teoremi böyle en az bir nokta olduğunu garanti eder; kaç tane olduğunu ya da nerede bulunduklarını söylemez.
 :::
 
-Bölüm 5, “sürekli” kavramını her seferinde tek bir noktada kesinleştirdi. Bu bölüm, bütün bir aralıkta sürekliliğin neler verdiğini ispatlar ve her ispat Bölüm 1'deki $\mathbb{R}$'nin tamlığını kullanır. Önce ara değer teoremi gelir; ispatı ikiye bölmeyle yapılır ve bu ispat aynı zamanda bir algoritmadır. Teorem, tek dereceli polinomların köklerini ve sabit noktaları verir. Ardından uç değer teoremi gelir; ispatı Bölüm 3'teki Bolzano-Weierstrass teoreminden geçer. Sonra düzgün süreklilik, bütün noktalarda aynı anda işe yarayan tek bir $\delta$ ister. Bölüm, sürekli ve kesin artan bir fonksiyonun tersiyle biter; bu ters de süreklidir. Buradan $n$. dereceden köklerin sürekliliği ve Bölüm 16'da logaritmanın sürekliliği çıkar.
+Bölüm 5, “sürekli” kavramını her seferinde tek bir noktada kesinleştirdi. Bu bölüm, bütün bir aralıkta sürekliliğin neler verdiğini ispatlar ve her ispat Bölüm 1'deki $\mathbb{R}$'nin tamlığını kullanır. Önce ara değer teoremi gelir; ispatı ikiye bölmeyle yapılır ve bu ispat aynı zamanda bir algoritmadır. Teorem, derecesi tek sayı olan polinomların köklerini ve sabit noktaları verir. Ardından uç değer teoremi gelir; ispatı Bölüm 3'teki Bolzano-Weierstrass teoreminden geçer. Sonra düzgün süreklilik, bütün noktalarda aynı anda işe yarayan tek bir $\delta$ ister. Bölüm, sürekli ve kesin artan bir fonksiyonun tersiyle biter; bu ters de süreklidir. Buradan $n$. dereceden köklerin sürekliliği ve Bölüm 16'da logaritmanın sürekliliği çıkar.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir denklemin verilen bir aralıkta kökü olduğunu ispatlamak ve kökü ikiye bölmeyle istenen duyarlıkta bulmak, hata ve adım sayısı için ispatlanmış bir sınırla;
-- tek dereceli her polinomun bir gerçek kökü olduğunu ve $[a, b]$ aralığını kendi içine gönderen her sürekli fonksiyonun bir sabit noktası olduğunu ispatlamak;
+- derecesi tek sayı olan her polinomun bir gerçek kökü olduğunu ve $[a, b]$ aralığını kendi içine gönderen her sürekli fonksiyonun bir sabit noktası olduğunu ispatlamak;
 - uç değer teoremini ifade etmek ve varsayımlarının her birinin gerekli olduğunu örneklerle göstermek;
 - bir fonksiyonun düzgün sürekli olup olmadığına karar vermek: bütün noktalar için işe yarayan bir $\delta$ ile ya da böyle bir $\delta$ olmadığını gösteren iki diziyle;
 - bir aralıkta sürekli ve birebir bir fonksiyonun kesin monoton olduğunu ve tersinin sürekli olduğunu ispatlamak.

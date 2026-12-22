@@ -51,7 +51,7 @@ $7$, $-0.5$, $\frac{1}{5}$, $10$ ve $2$.
 :::
 
 ::: solution exr:rtx-simplify
-(a) $2\sqrt[3]{3}$. (b) $-3\sqrt[3]{3}$. (c) $2\sqrt[4]{5}$. (d) Her gerçek $x$ için $x\sqrt[3]{x}$, çünkü kökün derecesi tektir. (e) $2x^2$; bu hiçbir zaman negatif olmaz, bu yüzden mutlak değere gerek yoktur.
+(a) $2\sqrt[3]{3}$. (b) $-3\sqrt[3]{3}$. (c) $2\sqrt[4]{5}$. (d) Her gerçek $x$ için $x\sqrt[3]{x}$, çünkü kökün derecesi tek sayıdır. (e) $2x^2$; bu hiçbir zaman negatif olmaz, bu yüzden mutlak değere gerek yoktur.
 :::
 
 ::: solution exr:rtx-powers

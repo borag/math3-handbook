@@ -24,7 +24,7 @@ Bu kitap S14'teki doğrusal fonksiyonları, S15'teki ikinci dereceden denklemler
 12. $1 + 2 + 4 + \dots + 2^{9} = 2^{10} - 1$ olduğunu gösterin.
 13. $0.\overline{3}$ ve $0.\overline{27}$ sayılarını kesir olarak yazın.
 14. $\left(1 + \frac{1}{n}\right)^n$ değeri $n$ ile birlikte büyür. Hangi sayıya yaklaşır?
-15. Şu savın bir karşı örneğini bulun: “her $n$ doğal sayısı için $n^2 + 1$ sayısı tektir”.
+15. Şu savın bir karşı örneğini bulun: “her $n$ doğal sayısı için $n^2 + 1$ tek sayıdır”.
 
 ## Cevaplar
 

@@ -89,7 +89,7 @@ $a \neq 0$ iken $ab = ac$ eşitliğinden $b = c$ sonucunu çıkaramayız. $\math
 :::
 
 ::: check chk:rng-rings
-1. Tek tam sayılar kümesi, her zamanki işlemlerle bir halka mıdır? Tam sayılar kümesi, her zamanki toplama ve $a * b = 0$ çarpımıyla bir halka mıdır?
+1. Tek sayılar kümesi, her zamanki işlemlerle bir halka mıdır? Tam sayılar kümesi, her zamanki toplama ve $a * b = 0$ çarpımıyla bir halka mıdır?
 2. Değişmeli bir halkada $(a - b)(a + b) = a^2 - b^2$ olduğunu ispatlayın. Hangi adım $ab = ba$ eşitliğini kullanıyor?
 3. $\mathbb{Z}/6$ içinde $(-2)(-3)$ değerini iki yolla bulun: @prop:rng-basic-rules içindeki 3. maddeyle ve önce $-2$ ile $-3$'ü hesaplayarak.
 :::

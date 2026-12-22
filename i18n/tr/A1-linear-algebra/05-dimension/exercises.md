@@ -128,7 +128,7 @@ $\mathbb{R}^n$'nin bir hiperdüzlemi, boyutu $n - 1$ olan bir alt uzaydır.
 :::
 
 ::: exercise exr:oddtown {level=4 lean=true source=babai1992}
-Bir kasabada $n$ kişi var ve bu kişiler $m$ kulüp kuruyor. Kasabanın kurallarına göre her kulübün üye sayısı tek, farklı herhangi iki kulübün ortak üye sayısı çifttir. $m \le n$ olduğunu ispatlayın. $\mathbb{F}_2^n$ içinde, kulüp $i$'nin her üyesinin yerinde 1 bulunan $\mathbf{v}_i$ vektörünü kullanın ve $\mathbf{v}_1, \dots, \mathbf{v}_m$ vektörlerinin $\mathbb{F}_2$ üzerinde bağımsız olduğunu gösterin. Sonra her $n$ için $n$ kulüplü bir kasaba bulun ve sınırın çift büyüklükteki kulüpler için geçerli olmadığını gösterin.
+Bir kasabada $n$ kişi var ve bu kişiler $m$ kulüp kuruyor. Kasabanın kurallarına göre her kulübün üye sayısı tek sayı, farklı herhangi iki kulübün ortak üye sayısı çift sayıdır. $m \le n$ olduğunu ispatlayın. $\mathbb{F}_2^n$ içinde, kulüp $i$'nin her üyesinin yerinde 1 bulunan $\mathbf{v}_i$ vektörünü kullanın ve $\mathbf{v}_1, \dots, \mathbf{v}_m$ vektörlerinin $\mathbb{F}_2$ üzerinde bağımsız olduğunu gösterin. Sonra her $n$ için $n$ kulüplü bir kasaba bulun ve sınırın çift büyüklükteki kulüpler için geçerli olmadığını gösterin.
 
 Babai ve Frankl bunu doğrusal cebir yönteminin ilk örneği olarak verir [@babai1992, Bölüm 1].
 :::

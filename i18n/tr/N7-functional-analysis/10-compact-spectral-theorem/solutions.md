@@ -74,7 +74,7 @@ olur, çünkü integrand $y \le x$ için $(1 - x)^2$'dir. $V^* V$'nin özdeğerl
 :::
 
 ::: solution exr:cst-rayleigh-second
-1. $s = x - \frac12$ olsun. O zaman $x (1 - x) = \frac14 - s^2$ ve $1 - 2x = -2s$'dir, dolayısıyla $f$, $s$'ye göre tek fonksiyondur. $n$ tek iken $\sin(n \pi x) = \sin(n \pi/2 + n \pi s) = \pm \cos(n \pi s)$, $s$'ye göre çift fonksiyondur. Demek ki çarpım $s$'ye göre tek fonksiyondur ve $-\frac12 \le s \le \frac12$ üzerindeki integrali $0$'dır.
+1. $s = x - \frac12$ olsun. O zaman $x (1 - x) = \frac14 - s^2$ ve $1 - 2x = -2s$'dir, dolayısıyla $f$, $s$'ye göre tek fonksiyondur. $n$ tek sayı iken $\sin(n \pi x) = \sin(n \pi/2 + n \pi s) = \pm \cos(n \pi s)$, $s$'ye göre çift fonksiyondur. Demek ki çarpım $s$'ye göre tek fonksiyondur ve $-\frac12 \le s \le \frac12$ üzerindeki integrali $0$'dır.
 2. $K f$, $u(0) = u(1) = 0$ ile $-u'' = f$ denklemini çözer; bu şunları verir:
 $$ K f(x) = \frac{x}{60} - \frac{x^3}{6} + \frac{x^4}{4} - \frac{x^5}{10} , \qquad \langle f, K f \rangle = \frac{1}{8400} , \qquad \langle f, f \rangle = \frac{1}{210} . $$
 Demek ki $R_K(f) = \frac{1}{40} = 0.025$'tir. Madde 1 ve @eq:cst-string-expansion gereğince $\langle f, K f \rangle = \sum_{n \text{ çift}} \mu_n |\langle e_n, f \rangle|^2 \le \mu_2 \lVert f \rVert^2$ olur. Demek ki $R_K(f) \le \mu_2 = 1/(4 \pi^2) = 0.0253303$'tür ve sınır $\%1.3$ düşüktür. $f$ fonksiyonunun biçimi $\sin(2 \pi x)$'in biçimidir: $(0, \frac12)$ üzerinde pozitif, $(\frac12, 1)$ üzerinde negatiftir.

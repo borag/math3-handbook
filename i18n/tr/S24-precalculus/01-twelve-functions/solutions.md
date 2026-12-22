@@ -125,7 +125,7 @@ $|x| \ge 1$ için $|\sin x| \le 1$ eşitsizliğini kullanın. $0 < x < 1$ için 
 :::
 
 ::: solution exr:twf-sin-x
-$|x| \ge 1$ için: $|\sin x| \le 1 \le |x|$. $x = 0$ noktasında iki taraf da 0'dır. $0 < x < 1$ olsun ve $P = (\cos x, \sin x)$ birim çember üzerinde olsun. $x < \frac{\pi}{2}$ olduğundan $P$ birinci bölgede yer alır ve $\sin x$, $P$ noktasının $x$ eksenine uzaklığıdır. Bu uzaklık, $(1, 0)$ noktasından $P$ noktasına giden kirişin uzunluğundan büyük değildir. Kiriş, $(1, 0)$ noktasından $P$ noktasına giden yaydan, yani $x$ uzunluğundan büyük değildir. Böylece $\sin x \le x$. $-1 < x < 0$ için bunu $-x$'e uygulayın ve sinüsün tek olduğunu kullanın.
+$|x| \ge 1$ için: $|\sin x| \le 1 \le |x|$. $x = 0$ noktasında iki taraf da 0'dır. $0 < x < 1$ olsun ve $P = (\cos x, \sin x)$ birim çember üzerinde olsun. $x < \frac{\pi}{2}$ olduğundan $P$ birinci bölgede yer alır ve $\sin x$, $P$ noktasının $x$ eksenine uzaklığıdır. Bu uzaklık, $(1, 0)$ noktasından $P$ noktasına giden kirişin uzunluğundan büyük değildir. Kiriş, $(1, 0)$ noktasından $P$ noktasına giden yaydan, yani $x$ uzunluğundan büyük değildir. Böylece $\sin x \le x$. $-1 < x < 0$ için bunu $-x$'e uygulayın ve sinüsün tek fonksiyon olduğunu kullanın.
 :::
 
 ::: hint exr:twf-hermite

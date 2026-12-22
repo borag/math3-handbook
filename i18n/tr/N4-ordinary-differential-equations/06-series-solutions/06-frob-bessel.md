@@ -45,7 +45,7 @@ Sınırlı bir fonksiyon ile sınırsız bir fonksiyon birbirinin katı olamaz, 
 $$ J_{-n}(x) = \sum_{l \ge 0} \frac{(-1)^{n + l}}{(n + l)! \, l!} \Big( \frac{x}{2} \Big)^{2l + n} = (-1)^n J_n(x) . $$
 :::
 
-Üsleri $\pm\nu$ bir tam sayı kadar farklı olan, yani $\nu = \frac12, \frac32, \dots$ olan tam sayı olmayan $\nu$ için teorem, logaritmasız iki bağımsız çözüm verir. Bu, @prop:frob-log-case önermesindeki $c = 0$ durumudur: tek indisli katsayılar sıfırdır ve tek olan $k = 2\nu$ adımında iki tarafta da $0$ vardır.
+Üsleri $\pm\nu$ bir tam sayı kadar farklı olan, yani $\nu = \frac12, \frac32, \dots$ olan tam sayı olmayan $\nu$ için teorem, logaritmasız iki bağımsız çözüm verir. Bu, @prop:frob-log-case önermesindeki $c = 0$ durumudur: tek indisli katsayılar sıfırdır ve tek sayı olan $k = 2\nu$ adımında iki tarafta da $0$ vardır.
 
 $\nu = \frac12$ durumu elemanterdir. @exr:lvar-normal-form, $x^{-1/2} \sin x$ ve $x^{-1/2} \cos x$ çözümlerini bulmuştu ve seri çarpanları verir.
 
@@ -93,7 +93,7 @@ $x > 0$ ve $z \ne 0$ için
 $$ \exp\Big( \frac{x}{2} \Big( z - \frac{1}{z} \Big) \Big) = \sum_{n = -\infty}^{\infty} J_n(x) \, z^n . $$ {#eq:frob-generating}
 Bunu görmek için $e^{xz/2} = \sum_{j \ge 0} (x/2)^j z^j / j!$ ve $e^{-x/(2z)} = \sum_{m \ge 0} (-1)^m (x/2)^m z^{-m} / m!$ serilerini çarpın. İkisi de mutlak yakınsaktır, bu yüzden çarpım $z$'nin kuvvetlerine göre sıralanabilir. $n \ge 0$ için $z^n$ kuvveti $j = n + m$'den gelir ve katsayısı şudur:
 $$ \sum_{m \ge 0} \frac{(-1)^m}{m! \, (n + m)!} \Big( \frac{x}{2} \Big)^{n + 2m} = J_n(x) . $$
-$n < 0$ için $z$ yerine $-1/z$ yazmak sol tarafı değiştirmez, bu yüzden $z^{n}$ katsayısı $(-1)^n J_{-n} = J_n$ olur. $z = 1$ için sol taraf $1$'dir. Tek $n$ için $J_{-n} = -J_n$ olduğundan tek terimler ikişer ikişer sadeleşir ve
+$n < 0$ için $z$ yerine $-1/z$ yazmak sol tarafı değiştirmez, bu yüzden $z^{n}$ katsayısı $(-1)^n J_{-n} = J_n$ olur. $z = 1$ için sol taraf $1$'dir. $n$ tek sayı iken $J_{-n} = -J_n$ olduğundan tek indisli terimler ikişer ikişer sadeleşir ve
 $$ 1 = J_0(x) + 2 J_2(x) + 2 J_4(x) + 2 J_6(x) + \cdots . $$ {#eq:frob-bessel-sum}
 :::
 

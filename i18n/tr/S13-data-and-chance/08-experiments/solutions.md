@@ -118,7 +118,7 @@ $\tfrac{f}{n} = \tfrac{1}{2}$ olsun ve iki tarafı $2 \times n$ ile çarpın.
 :::
 
 ::: solution exr:frq-odd
-$n$ atışta $f$ tura olsun ve $\tfrac{f}{n} = \tfrac{1}{2}$ olsun. $2 \times n$ ile çarpın: $2 \times f = n$. Yani $n$ çifttir. Tek bir $n$ için bu imkânsızdır, bu yüzden bağıl sıklık $\tfrac{1}{2}$ olamaz. Çift bir $n = 2 \times k$ için atışlar $k$ tura ve $k$ yazı verebilir, o zaman bağıl sıklık $\tfrac{k}{2 \times k} = \tfrac{1}{2}$'dir.
+$n$ atışta $f$ tura olsun ve $\tfrac{f}{n} = \tfrac{1}{2}$ olsun. $2 \times n$ ile çarpın: $2 \times f = n$. Yani $n$ çifttir. $n$ tek sayı ise bu imkânsızdır, bu yüzden bağıl sıklık $\tfrac{1}{2}$ olamaz. Çift bir $n = 2 \times k$ için atışlar $k$ tura ve $k$ yazı verebilir, o zaman bağıl sıklık $\tfrac{k}{2 \times k} = \tfrac{1}{2}$'dir.
 :::
 
 ::: hint exr:frq-gap

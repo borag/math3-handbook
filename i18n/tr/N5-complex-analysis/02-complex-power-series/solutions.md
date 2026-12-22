@@ -100,7 +100,7 @@ reviewed_by: ""
 $$ \sum_{k + l = m} \frac{(-1)^{k+l}}{(2k)! \, (2l)!} = \frac{(-1)^m}{(2m)!} \sum_{k} \binom{2m}{2k} , $$
 ve $\sin^2 z$ içindeki katsayı şudur:
 $$ \sum_{k + l = m - 1} \frac{(-1)^{k+l}}{(2k + 1)! \, (2l + 1)!} = \frac{(-1)^{m-1}}{(2m)!} \sum_{k} \binom{2m}{2k + 1} . $$
-İkisinin toplamı, iddia edildiği gibi, $\frac{(-1)^m}{(2m)!} \sum_j (-1)^j \binom{2m}{j}$ olur. İki karenin de tek dereceli katsayıları $0$'dır.
+İkisinin toplamı, iddia edildiği gibi, $\frac{(-1)^m}{(2m)!} \sum_j (-1)^j \binom{2m}{j}$ olur. İki karenin de derecesi tek sayı olan katsayıları $0$'dır.
 2. $\sum_j (-1)^j \binom{2m}{j} = (1 - 1)^{2m}$ toplamı $m \ge 1$ için $0$'dır. Sabit terim $1$'dir, dolayısıyla katsayıların tekliği gereğince $\cos^2 z + \sin^2 z = 1$.
 3. @eq:cps-sin-cos-exp gereğince şunu buluruz:
 $$ \cos^2 z + \sin^2 z = \frac{e^{2iz} + 2 + e^{-2iz}}{4} - \frac{e^{2iz} - 2 + e^{-2iz}}{4} = 1 . $$

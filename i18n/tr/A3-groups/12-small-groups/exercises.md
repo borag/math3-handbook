@@ -46,7 +46,7 @@ $D_6$, $A_4$ ve $\mathrm{Dic}_3$ gruplarında mertebesi 2 olan ve mertebesi 3 ol
 :::
 
 ::: exercise exr:cls-two-p {level=2}
-$p$ bir tek asal ve $G$, $2p$ mertebeli bir grup olsun. @prop:cls-2p sonucunu kullanmadan, $G$'nin mertebesi 2 olan ya tek bir elemanı ya da tam $p$ elemanı olduğunu gösterin. İlk durumda mertebesi 2 olan elemanın merkezde olduğunu ve $G$'nin devirli olduğunu gösterin.
+$p$ tek sayı olan bir asal ve $G$, $2p$ mertebeli bir grup olsun. @prop:cls-2p sonucunu kullanmadan, $G$'nin mertebesi 2 olan ya tek bir elemanı ya da tam $p$ elemanı olduğunu gösterin. İlk durumda mertebesi 2 olan elemanın merkezde olduğunu ve $G$'nin devirli olduğunu gösterin.
 :::
 
 ::: exercise exr:cls-matrices {level=2}
@@ -96,7 +96,7 @@ $G$, dört Sylow 3-alt grubu olan 12 mertebeli bir grup olsun. @thm:cls-order-tw
 :::
 
 ::: exercise exr:cls-p-cubed {level=4 source=holder1893}
-$p$ bir tek asal ve $G$, değişmeli olmayan $p^3$ mertebeli bir grup olsun. @prop:cls-p-cubed sonucunu $G$ için şu adımlarla ispatlayın.
+$p$ tek sayı olan bir asal ve $G$, değişmeli olmayan $p^3$ mertebeli bir grup olsun. @prop:cls-p-cubed sonucunu $G$ için şu adımlarla ispatlayın.
 
 1. $|Z(G)| = p$ ve $G / Z(G) \cong \mathbb{Z}/p \times \mathbb{Z}/p$ olduğunu gösterin. @prop:act-p-group-center ve @exr:hom-center-cyclic-quotient sonuçlarını kullanın.
 2. $[x, y] = x y x^{-1} y^{-1}$ olsun. Her $[x, y]$ elemanının $Z(G)$ içinde olduğunu, $n \geq 1$ için $(x y)^n = x^n y^n [y, x]^{n(n-1)/2}$ olduğunu ve $x \mapsto x^p$ dönüşümünün $G$'den $Z(G)$'ye bir homomorfizma olduğunu gösterin.

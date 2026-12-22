@@ -70,8 +70,8 @@ reviewed_by: ""
 
 ::: solution exr:spm-etree-tridiagonal
 1. Çizge bir yoldur ve @chk:spm-graph gereğince dolgu yoktur. Bu yüzden $\operatorname{parent}(j) = j + 1$.
-2. Tek noktaları yok etmek çift komşularını birleştirir; eski adlarla $\{2, 4\}$ ve $\{4, 6\}$ dolgusu oluşur. Böylece $L$'nin $7 + 6 + 2 = 15$ sıfır olmayan elemanı olur. 1 ve 3'ün ebeveyni 2, 5 ve 2'nin ebeveyni 4, 7 ve 4'ün ebeveyni 6'dır. Ağacın 4 düzeyi vardır.
-3. Tek sütunlar bağımsızdır, bu yüzden 7 yerine 4 paralel adım yeter. Çift noktalarda yinelenirse bu, devirli indirgemedir: $n = 2^{p} - 1$ için ağacın $p$ düzeyi vardır.
+2. Tek numaralı noktaları yok etmek çift numaralı komşularını birleştirir; eski adlarla $\{2, 4\}$ ve $\{4, 6\}$ dolgusu oluşur. Böylece $L$'nin $7 + 6 + 2 = 15$ sıfır olmayan elemanı olur. 1 ve 3'ün ebeveyni 2, 5 ve 2'nin ebeveyni 4, 7 ve 4'ün ebeveyni 6'dır. Ağacın 4 düzeyi vardır.
+3. Tek numaralı sütunlar bağımsızdır, bu yüzden 7 yerine 4 paralel adım yeter. Çift noktalarda yinelenirse bu, devirli indirgemedir: $n = 2^{p} - 1$ için ağacın $p$ düzeyi vardır.
 :::
 
 ::: solution exr:spm-etree-arrow-star

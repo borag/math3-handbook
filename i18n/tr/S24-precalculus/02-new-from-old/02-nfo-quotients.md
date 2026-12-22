@@ -61,7 +61,7 @@ $$ \begin{array}{c|cccc} & x < -2 & -2 < x < 1 & 1 < x < 2 & x > 2 \\ \hline x -
 $y = \frac{x - 1}{x^2 - 4}$ grafiği, $x = -2$ ve $x = 2$ düşey asimptotları (kesikli) ve $x = 1$ noktasındaki sıfırıyla. Eksenin altındaki işaretler üç çarpanın tablosundan gelir.
 :::
 
-Tanjant da bir bölümdür: $\tan x = \frac{\sin x}{\cos x}$. Paydası $\frac{\pi}{2}$'nin tek katlarında 0 olur ve orada pay $\pm 1$'dir. Bu yüzden $\tan x$ grafiğinin bu sayıların her birinde bir düşey asimptotu vardır, S19'un gösterdiği gibi.
+Tanjant da bir bölümdür: $\tan x = \frac{\sin x}{\cos x}$. Paydası $\frac{\pi}{2}$'nin tek sayı katlarında 0 olur ve orada pay $\pm 1$'dir. Bu yüzden $\tan x$ grafiğinin bu sayıların her birinde bir düşey asimptotu vardır, S19'un gösterdiği gibi.
 
 ## $\frac{\sin x}{x}$ bölümü
 

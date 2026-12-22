@@ -133,7 +133,7 @@ Dik açısı $C$ köşesinde olan $ABC$ dik üçgeninin üç kenarı üzerine d�
 
 (b) Bir $(x, y, z)$ Pisagor üçlüsünde $x$ ve $y$'den en az birinin çift olduğunu ispatlayın.
 
-(c) İlkel bir üçlüde $x$ ile $y$'den yalnızca birinin çift, $z$'nin tek olduğunu ispatlayın.
+(c) İlkel bir üçlüde $x$ ile $y$'den yalnızca birinin çift sayı, $z$'nin ise tek sayı olduğunu ispatlayın.
 :::
 
 ::: exercise exr:pyt-spider {level=3}
@@ -141,5 +141,5 @@ Bir odanın uzunluğu 6 m, genişliği 4 m, yüksekliği 3 m'dir. Bir örümcek 
 :::
 
 ::: exercise exr:pyt-all-triples {level=4}
-$(x, y, z)$, $y$'si çift olan ilkel bir üçlü olsun. Ortak çarpanı olmayan ve ikisi birden tek olmayan $m > n \ge 1$ doğal sayılarının var olduğunu ve $x = m^2 - n^2$, $y = 2mn$, $z = m^2 + n^2$ olduğunu ispatlayın.
+$(x, y, z)$, $y$'si çift olan ilkel bir üçlü olsun. Ortak çarpanı olmayan ve ikisi birden tek sayı olmayan $m > n \ge 1$ doğal sayılarının var olduğunu ve $x = m^2 - n^2$, $y = 2mn$, $z = m^2 + n^2$ olduğunu ispatlayın.
 :::

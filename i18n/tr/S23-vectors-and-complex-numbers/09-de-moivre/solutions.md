@@ -130,5 +130,5 @@ $\cos^2 x = \frac{1}{2}(1 + \cos 2x)$ eşitliğiyle toplam $\frac{n}{2} + \frac{
 :::
 
 ::: hint exr:moivre-viete
-(a) $(c + is)^5$ ifadesinin sanal kısmını alın ve $c^2 = 1 - s^2$ eşitliğini kullanın. (b) $(c + is)^n$ ifadesinin sanal kısmında her terimde $s$'nin tek kuvveti vardır, bu yüzden $c$'nin kuvveti çifttir. $s^n$ teriminin katsayısını $\sum_{k \text{ tek}} \binom{n}{k} = 2^{n - 1}$ ile bulun. (c) $\sin 45\theta$ ifadesini $\sin 9\theta$ cinsinden, $\sin 9\theta$ ifadesini $\sin 3\theta$ cinsinden ve $\sin 3\theta$ ifadesini $\sin\theta$ cinsinden bir polinom olarak yazın.
+(a) $(c + is)^5$ ifadesinin sanal kısmını alın ve $c^2 = 1 - s^2$ eşitliğini kullanın. (b) $(c + is)^n$ ifadesinin sanal kısmında her terimde $s$'nin üssü tek sayıdır, bu yüzden $c$'nin üssü çift sayıdır. $s^n$ teriminin katsayısını $\sum_{k \text{ tek}} \binom{n}{k} = 2^{n - 1}$ ile bulun. (c) $\sin 45\theta$ ifadesini $\sin 9\theta$ cinsinden, $\sin 9\theta$ ifadesini $\sin 3\theta$ cinsinden ve $\sin 3\theta$ ifadesini $\sin\theta$ cinsinden bir polinom olarak yazın.
 :::

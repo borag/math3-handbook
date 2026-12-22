@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:mcc-braided
 1. Sol taraf $((a, b), c)$'yi sırayla $(a, (b, c))$, $((b, c), a)$ ve $(b, (c, a))$'ya gönderir. Sağ taraf onu sırayla $((b, a), c)$, $(b, (a, c))$ ve $(b, (c, a))$'ya gönderir.
-2. $\sigma(u \otimes v) = v \otimes u$, $\sigma(v \otimes w) = - w \otimes v$ ve $u \otimes w$ tek olduğundan $\sigma(v \otimes (u \otimes w)) = - (u \otimes w) \otimes v$.
+2. $\sigma(u \otimes v) = v \otimes u$, $\sigma(v \otimes w) = - w \otimes v$ ve $u \otimes w$'nin derecesi tek sayı olduğundan $\sigma(v \otimes (u \otimes w)) = - (u \otimes w) \otimes v$.
 3. $\sigma_{1, A}(\ast, a) = (a, \ast)$ ve $\rho_A^{-1}(\lambda_A(\ast, a)) = \rho_A^{-1}(a) = (a, \ast)$.
 :::
 
@@ -83,7 +83,7 @@ $\theta \colon F \Rightarrow F'$ ve $u \colon a \to a'$ için $\operatorname{ev}
 :::
 
 ::: solution exr:mcc-sign-unique
-$V_i \otimes W_j$ üzerinde $\sigma$ dönüşümü takasın $c^{i j}$ katıdır ve $c \ne 0$'dır, dolayısıyla bir izomorfizmadır. Morfizmalar dereceleri koruduğundan doğaldır. Birinci altıgende, çarpanları homojen olan $(a \otimes b) \otimes c$ üzerinde sol taraf $c^{|a| \, |b \otimes c|}$ katsayısını, sağ taraf $c^{|a| |b|} c^{|a| |c|}$ katsayısını verir. Üç tek vektör için $|b \otimes c| = 0$ olur, dolayısıyla katsayılar $1$ ve $c^2$'dir. Tersine, $c^2 = 1$ ise $c^k$ yalnızca $2$ modülünde $k$'ye bağlıdır, dolayısıyla iki altıgen de geçerlidir. Demek ki $c = 1$ takası, $c = -1$ işaret kuralını verir.
+$V_i \otimes W_j$ üzerinde $\sigma$ dönüşümü takasın $c^{i j}$ katıdır ve $c \ne 0$'dır, dolayısıyla bir izomorfizmadır. Morfizmalar dereceleri koruduğundan doğaldır. Birinci altıgende, çarpanları homojen olan $(a \otimes b) \otimes c$ üzerinde sol taraf $c^{|a| \, |b \otimes c|}$ katsayısını, sağ taraf $c^{|a| |b|} c^{|a| |c|}$ katsayısını verir. Derecesi tek sayı olan üç vektör için $|b \otimes c| = 0$ olur, dolayısıyla katsayılar $1$ ve $c^2$'dir. Tersine, $c^2 = 1$ ise $c^k$ yalnızca $2$ modülünde $k$'ye bağlıdır, dolayısıyla iki altıgen de geçerlidir. Demek ki $c = 1$ takası, $c = -1$ işaret kuralını verir.
 :::
 
 ::: solution exr:mcc-zero-initial

@@ -50,7 +50,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:nfo-parity
-(a) Tek: bir çift fonksiyon çarpı bir tek fonksiyon. (b) Tek: iki tek fonksiyonun toplamı. (c) Çift: $x$ yerine $-x$ yazmak iki terimin yerini değiştirir. (d) Ne tek ne çift: $x \cos x$ tektir ama 1 bunu bozar, çünkü 1'deki değer yaklaşık $1.54$, $-1$'deki değer yaklaşık $0.46$'dır. (e) Çift: iki tek fonksiyonun bölümü.
+(a) Tek: çift fonksiyon çarpı tek fonksiyon. (b) Tek: iki tek fonksiyonun toplamı. (c) Çift: $x$ yerine $-x$ yazmak iki terimin yerini değiştirir. (d) Ne tek ne çift: $x \cos x$ tektir ama 1 bunu bozar, çünkü 1'deki değer yaklaşık $1.54$, $-1$'deki değer yaklaşık $0.46$'dır. (e) Çift: iki tek fonksiyonun bölümü.
 :::
 
 ::: solution exr:nfo-cancel

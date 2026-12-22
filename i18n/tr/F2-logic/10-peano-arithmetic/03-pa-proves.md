@@ -68,7 +68,7 @@ $\mathsf{PA}$'nın bir $\mathfrak{M}$ modelinde $\bar{y}$'nin değerlerini sabit
 ## Kalanlı bölme
 
 ::: proposition prop:pa-division (PA'da kalanlı bölme)
-$\mathsf{PA} \vdash y \neq 0 \to \exists q \, \exists r \, (r < y \wedge x = y \cdot q + r)$ ve $q, r$ ikilisi tektir. Özel olarak $\mathsf{PA}$, her $x$'in çift ya da tek olduğunu, ikisinin birden olmadığını ispatlar:
+$\mathsf{PA} \vdash y \neq 0 \to \exists q \, \exists r \, (r < y \wedge x = y \cdot q + r)$ ve $q, r$ ikilisi tektir. Özel olarak $\mathsf{PA}$, her $x$'in çift sayı ya da tek sayı olduğunu, ikisinin birden olmadığını ispatlar:
 $$ \mathsf{PA} \vdash \exists q \, (x = q + q \vee x = S(q + q)) . $$
 :::
 

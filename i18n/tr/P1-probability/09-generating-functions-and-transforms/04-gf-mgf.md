@@ -91,7 +91,7 @@ Böylece $\mathbb{E}[X] = M_X'(0)$ ve $\operatorname{Var}(X) = M_X''(0) - M_X'(0
 
 ::: example ex:gf-mgf-moments (Örnek: mgf'lerden momentler)
 1. $X \sim \operatorname{Exp}(\lambda)$ için $|t| < \lambda$ olduğunda $M_X(t) = \sum_n t^n / \lambda^n$ olur. $t^n$ katsayısı $\mathbb{E}[X^n] / n!$ olduğundan $\mathbb{E}[X^n] = n! / \lambda^n$ bulunur. Özellikle $\mathbb{E}[X] = 1/\lambda$ ve $\operatorname{Var}(X) = 2/\lambda^2 - 1/\lambda^2 = 1/\lambda^2$ olur.
-2. $Z \sim \mathcal{N}(0, 1)$ için $e^{t^2/2} = \sum_k t^{2k} / (2^k k!)$ olur. Tek mertebeden momentler 0'dır ve $\mathbb{E}[Z^{2k}] = (2k)! / (2^k k!) = 1 \cdot 3 \cdot 5 \cdots (2k - 1)$ olur. Böylece $\mathbb{E}[Z^2] = 1$ ve $\mathbb{E}[Z^4] = 3$ bulunur.
+2. $Z \sim \mathcal{N}(0, 1)$ için $e^{t^2/2} = \sum_k t^{2k} / (2^k k!)$ olur. Mertebesi tek sayı olan momentler 0'dır ve $\mathbb{E}[Z^{2k}] = (2k)! / (2^k k!) = 1 \cdot 3 \cdot 5 \cdots (2k - 1)$ olur. Böylece $\mathbb{E}[Z^2] = 1$ ve $\mathbb{E}[Z^4] = 3$ bulunur.
 3. $X \sim \operatorname{Poisson}(\lambda)$ için $M_X'(t) = \lambda e^t M_X(t)$ ve $M_X''(t) = (\lambda e^t + \lambda^2 e^{2t}) M_X(t)$ olur. 0'da bunlar $\mathbb{E}[X] = \lambda$ ve $\mathbb{E}[X^2] = \lambda + \lambda^2$ verir. Dolayısıyla @thm:poisson-mean-variance teoremindeki gibi $\operatorname{Var}(X) = \lambda$ olur.
 :::
 

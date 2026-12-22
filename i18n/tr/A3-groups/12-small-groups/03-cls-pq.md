@@ -11,7 +11,7 @@ Mertebesi 6 olan bir $G$ grubu alın. Cauchy teoremine göre bu grubun mertebesi
 ## 2p mertebeleri
 
 ::: proposition prop:cls-2p (2p mertebeli gruplar)
-$p$ bir tek asal olsun. Mertebesi $2p$ olan her grup, $\mathbb{Z}/2p$ ve dihedral grup $D_p$ gruplarından tek biriyle izomorftur.
+$p$ tek sayı olan bir asal olsun. Mertebesi $2p$ olan her grup, $\mathbb{Z}/2p$ ve dihedral grup $D_p$ gruplarından tek biriyle izomorftur.
 :::
 
 ::: proof
@@ -38,7 +38,7 @@ $S_3$, değişmeli olmayan, mertebesi 6 olan bir grup olduğundan $D_3 \cong S_3
 
 ## pq mertebeleri
 
-İki tek asal için aynı fikir yarı direkt çarpımlarla işler. Asıl işi Bölüm 5 ve 7 yaptı.
+Tek sayı olan iki asal için aynı fikir yarı direkt çarpımlarla işler. Asıl işi Bölüm 5 ve 7 yaptı.
 
 ::: theorem thm:cls-pq (pq mertebeli gruplar)
 $p < q$ asal sayılar olsun.
@@ -57,7 +57,7 @@ $p = 2$ durumu @prop:cls-2p ile aynıdır, çünkü $U(q)$ içinde mertebesi 2 o
 $\mathbb{Z}/7$'nin yedi elemanı üzerinde çizilen iki otomorfizma. (a) $x \mapsto 2x$, $U(7)$ içinde mertebesi 3 olan bir elemandır ve devirleri $(1\ 2\ 4)$ ile $(3\ 6\ 5)$'tir. Mertebesi 21 olan $\mathbb{Z}/7 \rtimes \mathbb{Z}/3$ grubunu verir. (b) $x \mapsto -x$ elemanının mertebesi 2'dir ve devirleri $(1\ 6)$, $(2\ 5)$ ile $(3\ 4)$'tür. $D_7$'yi verir.
 :::
 
-Bu bölümün kapsamında, iki tek asal sayının çarpımı olan yalnızca bir $pq$ mertebesi vardır: $15 = 3 \cdot 5$. Burada $3 \nmid 4$ olduğundan mertebesi 15 olan her grup devirlidir ve profili $1{:}1 \ 3{:}2 \ 5{:}4 \ 15{:}8$'dir. Değişmeli olmayan bir grubun bulunduğu, tek sayı olan ilk mertebe $21 = 3 \cdot 7$'dir, çünkü $3 \mid 6$.
+Bu bölümün kapsamında, tek sayı olan iki asalın çarpımı olan yalnızca bir $pq$ mertebesi vardır: $15 = 3 \cdot 5$. Burada $3 \nmid 4$ olduğundan mertebesi 15 olan her grup devirlidir ve profili $1{:}1 \ 3{:}2 \ 5{:}4 \ 15{:}8$'dir. Değişmeli olmayan bir grubun bulunduğu, tek sayı olan ilk mertebe $21 = 3 \cdot 7$'dir, çünkü $3 \mid 6$.
 
 ::: check chk:cls-pq
 1. 15, 21, 33, 35, 39 ve 55 mertebelerinden hangilerinin değişmeli olmayan bir grubu vardır?

@@ -47,7 +47,7 @@ Her 2-düzenli çizgenin, ortak köşesi olmayan döngülerin birleşimi olduğu
 :::
 
 ::: exercise exr:conn-bridge-even {level=2}
-$G$, her köşesinin derecesi çift olan bir çizge olsun. $G$'nin köprüsü olmadığını gösterin. (İpucu: $uv$ bir köprüyse, $G - uv$ içinde $u$'nun bileşenine bakın ve tek dereceli köşelerini sayın.)
+$G$, her köşesinin derecesi çift olan bir çizge olsun. $G$'nin köprüsü olmadığını gösterin. (İpucu: $uv$ bir köprüyse, $G - uv$ içinde $u$'nun bileşenine bakın ve derecesi tek sayı olan köşelerini sayın.)
 :::
 
 ::: exercise exr:conn-gray-code {level=2}

@@ -23,11 +23,11 @@ $x_i - c = (x_i - \bar{x}) + (\bar{x} - c)$ yazın ve kareyi açın. Çapraz ter
 :::
 
 ::: proposition prop:desc-median-minimizes (Bir ortanca mutlak sapmaları en küçük yapar)
-$g(c) = \sum_{i=1}^n \lvert x_i - c \rvert$ olsun. $n$ tekse $g$ en küçük değerini yalnızca $x_{((n+1)/2)}$ ortancasında alır. $n$ çiftse $g$ en küçük değerini $[x_{(n/2)}, x_{(n/2+1)}]$ aralığının her noktasında alır, dolayısıyla ortancada da alır.
+$g(c) = \sum_{i=1}^n \lvert x_i - c \rvert$ olsun. $n$ tek sayıysa $g$ en küçük değerini yalnızca $x_{((n+1)/2)}$ ortancasında alır. $n$ çiftse $g$ en küçük değerini $[x_{(n/2)}, x_{(n/2+1)}]$ aralığının her noktasında alır, dolayısıyla ortancada da alır.
 :::
 
 ::: proof
-Her $\lvert x_i - c \rvert$ terimi, $c < x_i$ için eğimi $-1$, $c > x_i$ için eğimi $+1$ olan, $c$'nin sürekli bir fonksiyonudur. Bu yüzden $g$ sürekli ve parça parça doğrusaldır. Bir veri değeri olmayan $c$ noktasında eğimi $L(c) - R(c)$ olur; burada $L(c)$, $c$'nin altındaki değerlerin sayısı, $R(c) = n - L(c)$ ise üstündekilerin sayısıdır. $c$'nin altında $\frac{n}{2}$'den az değer varken eğim negatiftir, $\frac{n}{2}$'den fazla değer olunca pozitiftir. $n$ tekse eğim $x_{((n+1)/2)}$ noktasında işaret değiştirir, bu yüzden $g$ bu noktaya kadar azalır ve ondan sonra artar. $n$ çiftse eğim $x_{(n/2)}$ ile $x_{(n/2+1)}$ arasında 0'dır, bu yüzden $g$ orada sabittir. Bu aralıktan önce azalır, sonra artar.
+Her $\lvert x_i - c \rvert$ terimi, $c < x_i$ için eğimi $-1$, $c > x_i$ için eğimi $+1$ olan, $c$'nin sürekli bir fonksiyonudur. Bu yüzden $g$ sürekli ve parça parça doğrusaldır. Bir veri değeri olmayan $c$ noktasında eğimi $L(c) - R(c)$ olur; burada $L(c)$, $c$'nin altındaki değerlerin sayısı, $R(c) = n - L(c)$ ise üstündekilerin sayısıdır. $c$'nin altında $\frac{n}{2}$'den az değer varken eğim negatiftir, $\frac{n}{2}$'den fazla değer olunca pozitiftir. $n$ tek sayıysa eğim $x_{((n+1)/2)}$ noktasında işaret değiştirir, bu yüzden $g$ bu noktaya kadar azalır ve ondan sonra artar. $n$ çiftse eğim $x_{(n/2)}$ ile $x_{(n/2+1)}$ arasında 0'dır, bu yüzden $g$ orada sabittir. Bu aralıktan önce azalır, sonra artar.
 :::
 
 @fig:desc-mean-median içindeki resim, uyku verileri için iki fonksiyonu gösteriyor. Kareler toplamı, tepe noktası $\bar{x} = 1.58$ olan bir paraboldür. Mutlak değerler toplamı, en küçük değerini $[1.3, 1.3]$ üzerinde, yani tek bir 1.3 noktasında alan kırık bir çizgidir, çünkü ortadaki iki değer eşittir.

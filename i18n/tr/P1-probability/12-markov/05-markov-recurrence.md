@@ -93,7 +93,7 @@ $\mathbb{Z}^d$ üzerindeki basit rastgele yürüyüş $d = 1$ ve $d = 2$ için k
 ::: lean thm:polya-recurrence
 :::
 
-Yürüyüş indirgenemezdir, bu yüzden @prop:markov-recurrence-class gereğince 0 durumunu incelemek yeter. Yürüyüşün periyodu 2'dir, yani tek $n$ için $P^n(0, 0) = 0$ olur. $P^{2n}(0, 0)$ değerlerinin büyüklüğüne ihtiyacımız var.
+Yürüyüş indirgenemezdir, bu yüzden @prop:markov-recurrence-class gereğince 0 durumunu incelemek yeter. Yürüyüşün periyodu 2'dir, yani tek sayı olan her $n$ için $P^n(0, 0) = 0$ olur. $P^{2n}(0, 0)$ değerlerinin büyüklüğüne ihtiyacımız var.
 
 ::: lemma lem:markov-central-binomial (Merkezî binom terimi)
 $n \ge 1$ için $a_n = \binom{2n}{n} 4^{-n}$ olsun. O zaman şu eşitsizlikler geçerlidir:

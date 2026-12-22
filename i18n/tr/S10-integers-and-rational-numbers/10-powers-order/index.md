@@ -32,4 +32,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 5'teki çarpmanın işaret kurallarını, özellikle de negatif çarpan sayısı tek olan bir çarpımın negatif olduğunu bilmeniz gerekir. Ayrıca Bölüm 7'den [[factorization-into-primes|asal çarpanlara ayırma]] ve Bölüm 9'dan [[rational-number-on-line|rasyonel sayılar]] konularını bilmeniz gerekir. Önceki kitaplardan doğal sayılar, kesirler ve ondalık sayılarla dört işlemi ve parantez kullanımını bilmeniz gerekir.
+Bölüm 5'teki çarpmanın işaret kurallarını, özellikle de tek sayıda negatif çarpanı olan bir çarpımın negatif olduğunu bilmeniz gerekir. Ayrıca Bölüm 7'den [[factorization-into-primes|asal çarpanlara ayırma]] ve Bölüm 9'dan [[rational-number-on-line|rasyonel sayılar]] konularını bilmeniz gerekir. Önceki kitaplardan doğal sayılar, kesirler ve ondalık sayılarla dört işlemi ve parantez kullanımını bilmeniz gerekir.

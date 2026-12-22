@@ -8,11 +8,11 @@ reviewed_by: ""
 
 $\cos(a - b)$ formülü elimizdeyken diğer formüllerin her biri yalnızca birkaç satır ister. $b$ yerine $-b$ yazarız ya da bir açıyı tümleriyle değiştiririz ve @prop:afm-even-complement içindeki simetrileri kullanırız.
 
-## Sinüs tektir
+## Sinüs tek fonksiyondur
 
 Önce $\sin(-x)$ için kurala ihtiyacımız var. Bölüm 5 bunu $x$ eksenindeki bir aynadan buldu. Burada formülden çıkar.
 
-::: proposition prop:afm-sine-odd (Sinüs tektir)
+::: proposition prop:afm-sine-odd (Sinüs tek fonksiyondur)
 Her $x$ açısı için $\sin(-x) = -\sin x$.
 :::
 

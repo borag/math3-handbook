@@ -32,7 +32,7 @@ Bütün gerçek $x$ ve $y$ için:
 ::: proof
 Madde 1, $\exp' = \exp$ eşitliğinden ve zincir kuralından çıkar: $(e^{-x})' = -e^{-x}$. Madde 2 için $(\cosh x - \sinh x)(\cosh x + \sinh x) = e^{-x} e^x = 1$ olur. Madde 3 için sağ tarafı tanımlarla açın. İlk formül için
 $$ \tfrac14 \big[(e^x - e^{-x})(e^y + e^{-y}) + (e^x + e^{-x})(e^y - e^{-y})\big] = \tfrac14 \big[2 e^{x+y} - 2 e^{-x-y}\big] = \sinh(x + y) , $$
-ikinci formül için de aynı işlem yapılır. Madde 4 için, bütün terimler en az 0 olduğundan $\cosh x = 1 + x^2/2 + \dots \ge 1$ olur, dolayısıyla $\sinh' = \cosh > 0$ olur. Ayrıca $x \ge 0$ için $\sinh x \ge x$ ve $\sinh$ tek olduğundan $x \to \pm\infty$ iken $\sinh x \to \pm\infty$ olur. @thm:intermediate-value her gerçek değeri verir.
+ikinci formül için de aynı işlem yapılır. Madde 4 için, bütün terimler en az 0 olduğundan $\cosh x = 1 + x^2/2 + \dots \ge 1$ olur, dolayısıyla $\sinh' = \cosh > 0$ olur. Ayrıca $x \ge 0$ için $\sinh x \ge x$ ve $\sinh$ tek fonksiyon olduğundan $x \to \pm\infty$ iken $\sinh x \to \pm\infty$ olur. @thm:intermediate-value her gerçek değeri verir.
 :::
 
 ::: lean prop:elem-hyperbolic

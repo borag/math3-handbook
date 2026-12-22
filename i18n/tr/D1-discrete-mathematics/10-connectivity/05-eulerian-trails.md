@@ -28,7 +28,7 @@ Tek-çift argümanı iki maddede de “gerek” yönünü verir. Madde 1'in “y
 
 $C$ bütün ayrıtları kullanıyorsa bir Euler devresidir. Kullanmıyorsa $H$, $G$'den $C$'nin ayrıtları çıkarılarak elde edilen çizge olsun. Her köşe çift sayıda ayrıt kaybeder, dolayısıyla $H$'deki bütün dereceler çifttir. $H$'nin ayrıtı olan her bileşeninin $m$'den az ayrıtı vardır, bu yüzden tümevarım gereğince bu bileşenin bir Euler devresi vardır. Böyle her $K$ bileşeni $C$ ile bir köşeyi paylaşır. Bunu görmek için $G$'de $v$'den $K$'nin bir köşesine giden bir yol alın ve $w$ bu yolun $C$ üzerindeki son köşesi olsun. $w$'den sonra yol yalnızca $H$'nin ayrıtlarını kullanır, dolayısıyla $w$, $K$'dedir. Paylaşılan bir $u$ köşesinde bileşenin devresini $C$'ye yerleştirin: $C$ boyunca $u$'ya gidin, sonra devre boyunca dönüp $u$'ya geri gelin, sonra $C$'nin kalanı boyunca gidin. Bunu her bileşen için yapın; sonuç $G$'nin bir Euler devresidir.
 
-Madde 2'nin “yeter” yönü için $x$ ve $y$ tek dereceli iki köşe olsun. Yeni bir $xy$ ayrıtı ekleyin; $xy$ zaten bir ayrıtsa ikincisini ekleyin. Yeni çoklu çizge bağlantılıdır ve bütün dereceleri çifttir, dolayısıyla madde 1 gereğince bir Euler devresi vardır. Devreye yeni ayrıtla, $y$'den $x$'e giderek başlayın ve bu ilk adımı atın. Kalan, $G$'nin $x$'ten $y$'ye bir Euler patikasıdır.
+Madde 2'nin “yeter” yönü için $x$ ve $y$ derecesi tek sayı olan iki köşe olsun. Yeni bir $xy$ ayrıtı ekleyin; $xy$ zaten bir ayrıtsa ikincisini ekleyin. Yeni çoklu çizge bağlantılıdır ve bütün dereceleri çifttir, dolayısıyla madde 1 gereğince bir Euler devresi vardır. Devreye yeni ayrıtla, $y$'den $x$'e giderek başlayın ve bu ilk adımı atın. Kalan, $G$'nin $x$'ten $y$'ye bir Euler patikasıdır.
 :::
 
 ::: lean thm:euler-trail
@@ -76,7 +76,7 @@ for len(stack) > 0 {
 }
 ```
 
-Burada `inc[u]`, $u$'daki ayrıtların numaralarını listeler ve `next[u]` kullanılmış olanları atlar, bu yüzden her ayrıta sabit sayıda bakılır. Süre $n + m$ ile orantılıdır. `Trail` fonksiyonu önce tek dereceli köşeleri sayar. İki tane varsa onlardan birinde başlar ve aynı döngü bir Euler patikası verir. Sonunda çıktının $m + 1$ köşesi olup olmadığını kontrol eder. Daha kısa bir çıktı, bazı ayrıtların başka bir bileşende olduğu anlamına gelir.
+Burada `inc[u]`, $u$'daki ayrıtların numaralarını listeler ve `next[u]` kullanılmış olanları atlar, bu yüzden her ayrıta sabit sayıda bakılır. Süre $n + m$ ile orantılıdır. `Trail` fonksiyonu önce derecesi tek sayı olan köşeleri sayar. İki tane varsa onlardan birinde başlar ve aynı döngü bir Euler patikası verir. Sonunda çıktının $m + 1$ köşesi olup olmadığını kontrol eder. Daha kısa bir çıktı, bazı ayrıtların başka bir bileşende olduğu anlamına gelir.
 
 ::: pitfall pit:conn-euler-connected (Ayrıtlar bağlantılı olmalıdır)
 Ayrıtı olan iki bileşeni bulunan bir çizge için derece koşulu yeterli değildir: iki ayrık üçgenin bütün dereceleri çifttir ve Euler devresi yoktur. Yalıtılmış köşeler zarar vermez, çünkü bir patikanın onları ziyaret etmesi gerekmez. Dolayısıyla kesin koşul, bütün ayrıtların tek bir bileşende olmasıdır.

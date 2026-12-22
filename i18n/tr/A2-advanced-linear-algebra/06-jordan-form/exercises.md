@@ -77,7 +77,7 @@ $\chi_T$ parçalansın. $m_T = \chi_T$ eşitliğinin ancak ve ancak $T$'nin her 
 :::
 
 ::: exercise exr:jor-square-block {level=3}
-1. $k \geq 2$ için $J_k(0)^2$ matrisinin boyutları $\lceil k/2 \rceil$ ve $\lfloor k/2 \rfloor$ olan iki Jordan bloğu olduğunu gösterin. $e_k, N e_k, N^2 e_k, \dots$ zincirine bakın ve onu çift ve tek adımlara ayırın.
+1. $k \geq 2$ için $J_k(0)^2$ matrisinin boyutları $\lceil k/2 \rceil$ ve $\lfloor k/2 \rfloor$ olan iki Jordan bloğu olduğunu gösterin. $e_k, N e_k, N^2 e_k, \dots$ zincirine bakın ve onu çift numaralı ve tek numaralı adımlara ayırın.
 2. $\lambda \neq 0$ için $J_k(\lambda)^2$ matrisinin $J_k(\lambda^2)$ ile benzer olduğunu gösterin.
 :::
 

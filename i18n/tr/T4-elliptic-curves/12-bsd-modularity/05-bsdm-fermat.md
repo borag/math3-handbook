@@ -22,13 +22,13 @@ Wiles bunu 1995'te, bir adımını Taylor ile birlikte tamamlayarak [@taylorwile
 
 ## Frey eğrisi
 
-@prop:dio-flt4 ve @def:dio-flt sonrasındaki açıklama gereğince Fermat'nın son teoremi 4 üssüne ve tek asallara indirgenir. Euler $p = 3$ durumunu, T1'in açıkladığı gibi, doldurulabilen bir boşlukla ele aldı [@euler1770]. Bu yüzden $p \ge 5$ asal olsun ve sıfırdan farklı $a$, $b$, $c$ tam sayılarıyla
+@prop:dio-flt4 ve @def:dio-flt sonrasındaki açıklama gereğince Fermat'nın son teoremi 4 üssüne ve tek sayı olan asallara indirgenir. Euler $p = 3$ durumunu, T1'in açıkladığı gibi, doldurulabilen bir boşlukla ele aldı [@euler1770]. Bu yüzden $p \ge 5$ asal olsun ve sıfırdan farklı $a$, $b$, $c$ tam sayılarıyla
 $$ a^p + b^p = c^p $$ {#eq:bsdm-fermat}
 olduğunu varsayın. Ortak bir çarpana bölebilir ve $\gcd(a, b, c) = 1$ olduğunu varsayabiliriz. Sayılardan ikisini bölen bir asal üçüncüsünü de böler, bu yüzden sayılar ikişer ikişer aralarında asaldır. İki tek sayının toplamı çift olduğundan bunlardan tam olarak biri çifttir.
 
-$p$ tek olduğundan @eq:bsdm-fermat, $a^p + b^p + (-c)^p = 0$ olarak yazılır; bu, $a$, $b$, $-c$'ye göre simetriktir ve üçünün de işareti değişince değişmez. Yer değiştirerek $b$'yi çift alabiliriz. Gerekirse bütün işaretleri değiştirerek $a \equiv 3 \pmod 4$ alabiliriz. Şunları alın:
+$p$ tek sayı olduğundan @eq:bsdm-fermat, $a^p + b^p + (-c)^p = 0$ olarak yazılır; bu, $a$, $b$, $-c$'ye göre simetriktir ve üçünün de işareti değişince değişmez. Yer değiştirerek $b$'yi çift alabiliriz. Gerekirse bütün işaretleri değiştirerek $a \equiv 3 \pmod 4$ alabiliriz. Şunları alın:
 $$ A = a^p , \qquad B = b^p , \qquad C = c^p , \qquad A + B = C . $$
-Tek $a$ için $a^2 \equiv 1 \pmod 8$ olur, bu yüzden $A = a^p \equiv a \equiv 3 \pmod 4$ olur. $b$ çift ve $p \ge 5$ olduğundan $2^5 \mid B$ olur. Bunlara normalleştirilmiş çözümler deriz.
+$a$ tek sayı iken $a^2 \equiv 1 \pmod 8$ olur, bu yüzden $A = a^p \equiv a \equiv 3 \pmod 4$ olur. $b$ çift ve $p \ge 5$ olduğundan $2^5 \mid B$ olur. Bunlara normalleştirilmiş çözümler deriz.
 
 Frey, bir çözümün tuhaf özellikleri olan bir eliptik eğri vereceğini öne sürdü [@frey1986]. Çözümün **Frey eğrisi** (Frey curve) şudur:
 $$ E_{A, B} : \ y^2 = x(x - A)(x + B) = x^3 + (B - A)x^2 - ABx . $$ {#eq:bsdm-frey}
@@ -43,7 +43,7 @@ $(a, b, c)$, $p \ge 5$ olmak üzere @eq:bsdm-fermat denkleminin normalleştirilm
 
 (a) @eq:bsdm-frey denklemi için $\Delta = 16(ABC)^2 = 16(abc)^{2p}$ ve $c_4 = 16(A^2 + AB + B^2)$ olur.
 
-(b) $q$ bir tek asal olsun. $q \nmid abc$ ise $E_{A, B}$'nin $q$'da iyi indirgemesi vardır. $q \mid abc$ ise @eq:bsdm-frey denklemi $q$'da minimaldir ve $E_{A, B}$'nin orada çarpımsal indirgemesi vardır.
+(b) $q$ tek sayı olan bir asal olsun. $q \nmid abc$ ise $E_{A, B}$'nin $q$'da iyi indirgemesi vardır. $q \mid abc$ ise @eq:bsdm-frey denklemi $q$'da minimaldir ve $E_{A, B}$'nin orada çarpımsal indirgemesi vardır.
 
 (c) $E_{A, B}$'nin 2'de çarpımsal indirgemesi vardır. Dolayısıyla yarı kararlıdır ve kondüktörü $abc$'yi bölen asalların çarpımıdır.
 :::
@@ -61,7 +61,7 @@ Demek ki $E_{A, B}$'nin kondüktörü küçüktür ve diskriminantı bir $2p$'in
 
 ## Ribet teoremi
 
-$\overline{\mathbb{Q}}/\mathbb{Q}$'nun Galois grubu, $E[p] \cong (\mathbb{Z}/p\mathbb{Z})^2$ $p$-burulması üzerinde $\mathrm{GL}_2(\mathbb{Z}/p\mathbb{Z})$ aracılığıyla etki eder; bu, @prop:isog-galois-gl2 temsilinin $p$ modülünde indirgemesidir. Modüler bir eğri için bu etki, eğrinin yeni formundan gelir ve Serre, etkinin, düzeyi etkinin kendisinden okunan bir formdan geldiği sanısını ileri sürdü [@serre1987]. Frey eğrisi için, $abc$'yi bölen her $q$ tek asalında $v_q(\Delta) = 2p\,v_q(abc)$ olur; bu, $p$'nin bir katıdır. O zaman $E[p]$ üzerindeki etki $q$'yu görmez, bu yüzden $q$'nun düzeyden düşmesi beklenir [@serre1987]. 2'de minimal diskriminantın değerlemesi $2p\,v_2(b) - 8$'dir ve bu, $p$ ile bölünmez, bu yüzden 2 kalır. Ribet, Fermat için gereken durumu ispatladı [@ribet1990].
+$\overline{\mathbb{Q}}/\mathbb{Q}$'nun Galois grubu, $E[p] \cong (\mathbb{Z}/p\mathbb{Z})^2$ $p$-burulması üzerinde $\mathrm{GL}_2(\mathbb{Z}/p\mathbb{Z})$ aracılığıyla etki eder; bu, @prop:isog-galois-gl2 temsilinin $p$ modülünde indirgemesidir. Modüler bir eğri için bu etki, eğrinin yeni formundan gelir ve Serre, etkinin, düzeyi etkinin kendisinden okunan bir formdan geldiği sanısını ileri sürdü [@serre1987]. Frey eğrisi için, $abc$'yi bölen ve tek sayı olan her $q$ asalında $v_q(\Delta) = 2p\,v_q(abc)$ olur; bu, $p$'nin bir katıdır. O zaman $E[p]$ üzerindeki etki $q$'yu görmez, bu yüzden $q$'nun düzeyden düşmesi beklenir [@serre1987]. 2'de minimal diskriminantın değerlemesi $2p\,v_2(b) - 8$'dir ve bu, $p$ ile bölünmez, bu yüzden 2 kalır. Ribet, Fermat için gereken durumu ispatladı [@ribet1990].
 
 ::: theorem thm:bsdm-ribet (Ribet)
 $p \ge 5$ asal olsun ve $E_{A, B}$, @eq:bsdm-fermat denkleminin normalleştirilmiş bir çözümünün Frey eğrisi olsun. $E_{A, B}$ modülerse $S_2(\Gamma_0(2))$ sıfırdan farklı bir sivri form içerir.
@@ -76,7 +76,7 @@ Her $n \ge 3$ tam sayısı için $x^n + y^n = z^n$ denkleminin pozitif tam sayı
 :::
 
 ::: proof
-Her $n \ge 3$, 4 ile ya da bir $p$ tek asalıyla bölünür ve T1'deki gibi, $n$ için bir çözüm o bölen için bir çözüm verir. 4 üssü @prop:dio-flt4, $p = 3$ ise Euler'in durumudur [@euler1770]. $p \ge 5$ olsun ve pozitif tam sayılarla $x^p + y^p = z^p$ olduğunu varsayın. O zaman yukarıdaki adımlar normalleştirilmiş bir $(a, b, c)$ çözümü ve onun $E_{A, B}$ Frey eğrisini verir. @prop:bsdm-frey-discriminant gereğince bu eğri yarı kararlıdır. @thm:bsdm-modularity teoreminin Wiles ile Taylor-Wiles'a ait yarı kararlı durumu gereğince modülerdir. @thm:bsdm-ribet gereğince $S_2(\Gamma_0(2))$ içinde sıfırdan farklı bir form vardır. Bu, @eq:bsdm-small-levels ile çelişir. Demek ki çözüm yoktur.
+Her $n \ge 3$, 4 ile ya da tek sayı olan bir $p$ asalıyla bölünür ve T1'deki gibi, $n$ için bir çözüm o bölen için bir çözüm verir. 4 üssü @prop:dio-flt4, $p = 3$ ise Euler'in durumudur [@euler1770]. $p \ge 5$ olsun ve pozitif tam sayılarla $x^p + y^p = z^p$ olduğunu varsayın. O zaman yukarıdaki adımlar normalleştirilmiş bir $(a, b, c)$ çözümü ve onun $E_{A, B}$ Frey eğrisini verir. @prop:bsdm-frey-discriminant gereğince bu eğri yarı kararlıdır. @thm:bsdm-modularity teoreminin Wiles ile Taylor-Wiles'a ait yarı kararlı durumu gereğince modülerdir. @thm:bsdm-ribet gereğince $S_2(\Gamma_0(2))$ içinde sıfırdan farklı bir form vardır. Bu, @eq:bsdm-small-levels ile çelişir. Demek ki çözüm yoktur.
 :::
 
 İspat, $p = 3$ durumunu, @thm:bsdm-modularity, @thm:bsdm-ribet ve @eq:bsdm-small-levels sonuçlarını kaynaktan alır. @prop:bsdm-frey-discriminant önermesinin (c) maddesini ve indirgeme adımlarını @exr:bsdm-frey-two ve @exr:bsdm-deduce-flt alıştırmalarına bırakır. @fig:bsdm-proof-map zinciri çizer.

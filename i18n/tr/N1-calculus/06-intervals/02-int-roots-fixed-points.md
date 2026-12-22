@@ -8,16 +8,16 @@ reviewed_by: ""
 
 Ara değer teoremi, var olma sorusunu zıt işaretli iki değere indirger. Bu kısım teoremi üç kez kullanır: polinomların kökleri için, dönüşümlerin sabit noktaları için ve bir grafiğin yatay kirişleri için.
 
-$x^2 + 1$ örneğinin gösterdiği gibi, çift dereceli bir polinomun gerçek kökü olmayabilir. Tek dereceli bir polinomun ise bir gerçek kökü vardır. $p(x) = x^3 - 10x^2 - 5$ için $0$, $1$ ve $5$ noktalarındaki değerlerin hepsi negatiftir. Ama büyük $x$ için $x^3$ terimi diğerlerinin toplamından büyüktür, bu yüzden orada $p(x) > 0$ olur. Büyük negatif $x$ için $x^3$ negatiftir ve mutlak değerce yine geri kalanlardan büyüktür, bu yüzden $p(x) < 0$ olur.
+$x^2 + 1$ örneğinin gösterdiği gibi, derecesi çift sayı olan bir polinomun gerçek kökü olmayabilir. Derecesi tek sayı olan bir polinomun ise bir gerçek kökü vardır. $p(x) = x^3 - 10x^2 - 5$ için $0$, $1$ ve $5$ noktalarındaki değerlerin hepsi negatiftir. Ama büyük $x$ için $x^3$ terimi diğerlerinin toplamından büyüktür, bu yüzden orada $p(x) > 0$ olur. Büyük negatif $x$ için $x^3$ negatiftir ve mutlak değerce yine geri kalanlardan büyüktür, bu yüzden $p(x) < 0$ olur.
 
-::: proposition prop:odd-degree-root (Tek dereceli polinomların gerçek kökü vardır)
-$n$ tek ve $c_n \ne 0$ olmak üzere $p(x) = c_n x^n + c_{n-1} x^{n-1} + \dots + c_0$ olsun. O zaman bir gerçek $c$ için $p(c) = 0$ olur.
+::: proposition prop:odd-degree-root (Derecesi tek sayı olan polinomların gerçek kökü vardır)
+$n$ tek sayı ve $c_n \ne 0$ olmak üzere $p(x) = c_n x^n + c_{n-1} x^{n-1} + \dots + c_0$ olsun. O zaman bir gerçek $c$ için $p(c) = 0$ olur.
 :::
 
 ::: proof
 $c_n$'ye bölün, böylece $c_n = 1$ olur. $S = |c_0| + |c_1| + \dots + |c_{n-1}|$ ve $M = \max(1, 2S)$ olsun. $|x| \ge M$ için şu eşitsizlik geçerlidir:
 $$ \left| \frac{c_{n-1}}{x} + \frac{c_{n-2}}{x^2} + \dots + \frac{c_0}{x^n} \right| \le \frac{|c_{n-1}| + \dots + |c_0|}{|x|} = \frac{S}{|x|} \le \frac12 , $$
-çünkü $j \ge 1$ için $|x|^j \ge |x|$ olur. O zaman $p(x) = x^n (1 + r(x))$ olur. Burada $r(x)$ soldaki toplamdır ve $1 + r(x) \ge \tfrac12 > 0$ olur. Yani $p(M)$, $M^n > 0$ sayısının işaretini taşır. $n$ tek olduğu için $p(-M)$, $(-M)^n < 0$ sayısının işaretini taşır. $p$ polinomu @prop:polynomials-continuous gereğince süreklidir ve $[-M, M]$ üzerinde @thm:intermediate-value bir kök verir.
+çünkü $j \ge 1$ için $|x|^j \ge |x|$ olur. O zaman $p(x) = x^n (1 + r(x))$ olur. Burada $r(x)$ soldaki toplamdır ve $1 + r(x) \ge \tfrac12 > 0$ olur. Yani $p(M)$, $M^n > 0$ sayısının işaretini taşır. $n$ tek sayı olduğu için $p(-M)$, $(-M)^n < 0$ sayısının işaretini taşır. $p$ polinomu @prop:polynomials-continuous gereğince süreklidir ve $[-M, M]$ üzerinde @thm:intermediate-value bir kök verir.
 :::
 
 ::: lean prop:odd-degree-root

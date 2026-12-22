@@ -45,9 +45,9 @@ Pay 1'de 2 olduğu için $x = 1$ doğrusu düşey asimptottur. $y = x + 1$ doğr
 Çift katlı kökler, Bölüm 10'da polinom grafiklerinin tepe ve çukur noktalarını buldu (@prop:pgr-level-touch). Aynı fikir rasyonel fonksiyonlar için de işe yarar.
 
 ::: example ex:rfn-x-plus (Bir sayı ile çarpmaya göre tersinin toplamı)
-$x \ne 0$ için $f(x) = x + \frac1x$ olsun. Bu fonksiyon tektir, düşey asimptotu $x = 0$'dır ve $f(x) = \frac{x^2 + 1}{x}$ olduğu için @thm:rfn-slant gereği eğik asimptotu $y = x$'tir. $x > 0$ için şu eşitsizlik vardır:
+$x \ne 0$ için $f(x) = x + \frac1x$ olsun. $f$ tek fonksiyondur, düşey asimptotu $x = 0$'dır ve $f(x) = \frac{x^2 + 1}{x}$ olduğu için @thm:rfn-slant gereği eğik asimptotu $y = x$'tir. $x > 0$ için şu eşitsizlik vardır:
 $$ f(x) - 2 = \frac{x^2 - 2x + 1}{x} = \frac{(x - 1)^2}{x} \ge 0, $$
-ve eşitlik yalnızca $x = 1$'de sağlanır. Demek ki $(1, 2)$ sağ kolun en alçak noktasıdır. $f$ tek olduğu için $(-1, -2)$ sol kolun en yüksek noktasıdır. Pozitif bir sayı ile çarpmaya göre tersinin toplamı en az 2'dir. @exr:rfn-x-plus-a, bir dikdörtgeni çevreleyen en kısa çit için aynı fikri kullanır.
+ve eşitlik yalnızca $x = 1$'de sağlanır. Demek ki $(1, 2)$ sağ kolun en alçak noktasıdır. $f$ tek fonksiyon olduğu için $(-1, -2)$ sol kolun en yüksek noktasıdır. Pozitif bir sayı ile çarpmaya göre tersinin toplamı en az 2'dir. @exr:rfn-x-plus-a, bir dikdörtgeni çevreleyen en kısa çit için aynı fikri kullanır.
 :::
 
 ## Her uçta yalnızca bir doğru

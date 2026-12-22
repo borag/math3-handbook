@@ -137,7 +137,7 @@ $a$, $b$ ve $c$ tek tam sayılar olsun.
 
 (c) $ax^2 + bx + c = 0$ denkleminin rasyonel kökü olmadığını çıkarın.
 
-(d) Yalnızca $a$ ve $c$ tek olduğunda da aynısı doğru mudur? Bir ispat ya da bir örnek verin.
+(d) Yalnızca $a$ ve $c$ tek sayı olduğunda da aynısı doğru mudur? Bir ispat ya da bir örnek verin.
 :::
 
 ## Konuşalım

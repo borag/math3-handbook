@@ -49,7 +49,7 @@ $$ (x + 2)^5 = x^5 + 5 \cdot 2x^4 + 10 \cdot 4x^3 + 10 \cdot 8x^2 + 5 \cdot 16x 
 Sonucu kontrol etmek için $x = 1$ alın. Sol taraf $3^5 = 243$, sağ taraf $1 + 10 + 40 + 80 + 80 + 32 = 243$'tür.
 :::
 
-Binomda eksi işareti varsa işareti $b$'nin içine alın. O zaman negatif bir $b$'nin kuvvetleri işaret değiştirir: $k$ tek olan terimler negatiftir.
+Binomda eksi işareti varsa işareti $b$'nin içine alın. O zaman negatif bir $b$'nin kuvvetleri işaret değiştirir: $k$ tek sayı olan terimler negatiftir.
 
 ::: example ex:bnt-minus ($(2x - 3)^4$ ifadesini açın)
 $a = 2x$ ve $b = -3$ alın ve 1, 4, 6, 4, 1 olan 4. satırı kullanın. Şunu buluruz:

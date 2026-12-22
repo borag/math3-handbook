@@ -100,7 +100,7 @@ $U(28) = \{1, 3, 5, 9, 11, 13, 15, 17, 19, 23, 25, 27\}$. $x^2 \equiv 1 \pmod{28
 :::
 
 ::: solution exr:syl-compute
-1. Her $n$ için ve `Primes(n)` içindeki her $p$ için `Admissible(n, p)` çağırın. $p = 2$ için en çok değer, yani 12, $n = 630 = 2 \cdot 315$ ve $n = 990 = 2 \cdot 495$ için görülür: tek kısımlar 315 ve 495'in 12'şer böleni vardır ve hepsi tek sayıdır, bu yüzden hepsine izin verilir.
+1. Her $n$ için ve `Primes(n)` içindeki her $p$ için `Admissible(n, p)` çağırın. $p = 2$ için en çok değer, yani 12, $n = 630 = 2 \cdot 315$ ve $n = 990 = 2 \cdot 495$ için görülür: tek sayı olan kısımlar 315 ve 495'in 12'şer böleni vardır ve hepsi tek sayıdır, bu yüzden hepsine izin verilir.
 2. `Open(999)` 12 ile 992 arasında 92 mertebe döndürür. 60, 168, 360, 504 ve 660 mertebeleri bunların arasındadır.
 :::
 

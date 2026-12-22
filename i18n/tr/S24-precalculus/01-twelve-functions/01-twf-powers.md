@@ -17,7 +17,7 @@ $x$ fonksiyonu özdeşlik fonksiyonudur: her sayıyı değiştirmeden geri verir
 S17'den hatırlayın: tanım kümesindeki her $x$ için $f(-x) = f(x)$ ise $f$ çifttir, $f(-x) = -f(x)$ ise tektir. Çift fonksiyonun grafiği $y$ eksenine göre simetriktir. Tek fonksiyonun grafiği, orijin etrafındaki yarım dönüşle kendine gider.
 
 ::: example ex:twf-parity (Çift ve tek kuvvetler)
-$(-x)^2 = x^2$ olduğundan $x^2$ fonksiyonu çifttir. $(-x)^3 = -x^3$ ve $-x = -(x)$ olduğundan $x^3$ ve $x$ fonksiyonları tektir. @fig:twf-powers içinde parabolün $(1, 1)$ ve $(-1, 1)$ noktaları $y$ eksenine göre birbirinin yansımasıdır. Kübik fonksiyonun $(1, 1)$ ve $(-1, -1)$ noktaları ise yarım dönüşle birbirine gider.
+$(-x)^2 = x^2$ olduğundan $x^2$ çift fonksiyondur. $(-x)^3 = -x^3$ ve $-x = -(x)$ olduğundan $x^3$ ve $x$ tek fonksiyonlardır. @fig:twf-powers içinde parabolün $(1, 1)$ ve $(-1, 1)$ noktaları $y$ eksenine göre birbirinin yansımasıdır. Kübik fonksiyonun $(1, 1)$ ve $(-1, -1)$ noktaları ise yarım dönüşle birbirine gider.
 :::
 
 ::: figure fig:twf-powers {fig=s24-twf-powers width=0.95}
@@ -47,10 +47,10 @@ $\frac{1}{x}$ fonksiyonu her $x \neq 0$ için tanımlıdır. @fig:twf-reciprocal
 Fonksiyon hiçbir zaman 0 değerini almaz, çünkü $\frac{1}{x} = 0$ denkleminin çözümü yoktur. Her $y \neq 0$, $x = \frac{1}{y}$ noktasındaki değerdir. Böylece görüntü kümesi bütün $y \neq 0$ sayılarıdır ve $\frac{1}{x}$ fonksiyonunun sıfırı yoktur.
 
 ::: figure fig:twf-reciprocal {fig=s24-twf-reciprocal width=0.6}
-$y = \frac{1}{x}$ fonksiyonunun grafiği. Eksenler onun asimptotlarıdır. $(2, \frac{1}{2})$ ve $(-2, -\frac{1}{2})$ noktaları fonksiyonun tek olduğunu gösterir. $(2, \frac{1}{2})$ ve $(\frac{1}{2}, 2)$ noktaları kesikli $y = x$ doğrusuna göre birbirinin yansımasıdır.
+$y = \frac{1}{x}$ fonksiyonunun grafiği. Eksenler onun asimptotlarıdır. $(2, \frac{1}{2})$ ve $(-2, -\frac{1}{2})$ noktaları fonksiyonun tek fonksiyon olduğunu gösterir. $(2, \frac{1}{2})$ ve $(\frac{1}{2}, 2)$ noktaları kesikli $y = x$ doğrusuna göre birbirinin yansımasıdır.
 :::
 
-$\frac{1}{-x} = -\frac{1}{x}$ olduğundan fonksiyon tektir. Grafiğinin ikinci bir simetrisi daha vardır. $y = \frac{1}{x}$ denklemi $xy = 1$ der, $x = \frac{1}{y}$ denklemi de öyle. Bu yüzden bir $(a, b)$ noktası grafikte ancak ve ancak $(b, a)$ da grafikteyse bulunur. $(a, b) \mapsto (b, a)$ dönüşümü $y = x$ doğrusuna göre yansımadır, yani grafik bu doğruya göre kendi yansımasıdır. S17'nin diliyle, $\frac{1}{x}$ kendisinin ters fonksiyonudur.
+$\frac{1}{-x} = -\frac{1}{x}$ olduğundan $\frac{1}{x}$ tek fonksiyondur. Grafiğinin ikinci bir simetrisi daha vardır. $y = \frac{1}{x}$ denklemi $xy = 1$ der, $x = \frac{1}{y}$ denklemi de öyle. Bu yüzden bir $(a, b)$ noktası grafikte ancak ve ancak $(b, a)$ da grafikteyse bulunur. $(a, b) \mapsto (b, a)$ dönüşümü $y = x$ doğrusuna göre yansımadır, yani grafik bu doğruya göre kendi yansımasıdır. S17'nin diliyle, $\frac{1}{x}$ kendisinin ters fonksiyonudur.
 
 ::: pitfall pit:twf-decreasing-pieces (Yalnızca her kolda azalan)
 $\frac{1}{x}$ fonksiyonu $x > 0$ aralığında azalır: $0 < a < b$ ise $\frac{1}{a} > \frac{1}{b}$ olur. $x < 0$ aralığında da azalır. Ama bütün tanım kümesinde azalan değildir. Örneğin $-1 < 1$ ve $\frac{1}{-1} = -1 < 1 = \frac{1}{1}$. $x = 0$ noktasındaki sıçrama grafiği çok aşağıdan çok yukarıya taşır. Bir fonksiyonun arttığını ya da azaldığını söylerken her zaman aralığı belirtin.
@@ -64,7 +64,7 @@ $\sqrt{x}$ karekökü $x \ge 0$ için tanımlıdır. $y^2 = x$ olan $y \ge 0$ sa
 $y = x^2$ grafiğinin sağ yarısı ile $y = \sqrt{x}$ grafiği, $y = x$ doğrusuna göre birbirinin yansımasıdır. $(1.5, 2.25)$ noktasından $(2.25, 1.5)$ noktasına çizilen doğru parçasını ayna ortasından dik açıyla keser.
 :::
 
-Karekök ne çifttir ne de tek. Bu iki özellik de $x$ ve $-x$ noktalarındaki değerleri karşılaştırır ve $x > 0$ için $-x$ sayısı tanım kümesinde değildir. Çift ya da tek bir fonksiyonun tanım kümesi 0'a göre simetrik olmalıdır.
+Karekök ne çifttir ne de tek. Bu iki özellik de $x$ ve $-x$ noktalarındaki değerleri karşılaştırır ve $x > 0$ için $-x$ sayısı tanım kümesinde değildir. Çift ya da tek fonksiyonun tanım kümesi 0'a göre simetrik olmalıdır.
 
 ::: example ex:twf-root-larger (1'in altında kök sayıdan büyüktür)
 $\sqrt{x}$ ile $x$'i karşılaştırın. $x = 0.25$ için $\sqrt{0.25} = 0.5 > 0.25$ buluruz. $x = 4$ için $\sqrt{4} = 2 < 4$ buluruz. Genel olarak $y = \sqrt{x}$ olsun. $0 < x < 1$ ise $0 < y < 1$ olur ve @prop:twf-order gereğince $y^2 < y$, yani $x < \sqrt{x}$ olur. $x > 1$ ise $y > 1$ ve $y^2 > y$, yani $x > \sqrt{x}$ olur. @fig:twf-root-mirror içinde kök eğrisi 0 ile 1 arasında $y = x$ doğrusunun üstünde, 1'den sonra altında kalır.

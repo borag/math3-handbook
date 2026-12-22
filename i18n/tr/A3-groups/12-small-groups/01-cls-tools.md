@@ -22,7 +22,7 @@ Böylece $D_4$'ün profili $1{:}1 \ 2{:}5 \ 4{:}2$, $Q_8$'in profili $1{:}1 \ 2{
 
 1. *Devirli gruplar.* $\mathbb{Z}/n$'de mertebesi $d$ olan elemanlar, mertebesi $d$ olan tek alt grubun üreteçleridir. Bu yüzden $n$'nin her $d$ böleni için $\varphi(d)$ tane vardır, nitekim @prop:cos-phi-sum ispatı bunu gösterir. $n = 8$ için profil $1{:}1 \ 2{:}1 \ 4{:}2 \ 8{:}4$'tür.
 2. *Çarpımlar.* $A \times B$'de $(a, b)$'nin mertebesi, $a$ ile $b$'nin mertebelerinin en küçük ortak katıdır. $\mathbb{Z}/4 \times \mathbb{Z}/2$'de $(2, 0)$, $(0, 1)$ ve $(2, 1)$ elemanları 2. mertebedendir, birinci bileşeni 1 ya da 3 olan dört eleman ise 4. mertebedendir. Profil $1{:}1 \ 2{:}3 \ 4{:}4$'tür.
-3. *Dihedral gruplar.* $D_n$'de $n$ yansıma 2. mertebedendir ve dönmeler $n$. mertebeden bir devirli grup oluşturur. Tek $n$ için $D_n$'nin profili, $\mathbb{Z}/n$'nin profiline $2{:}n$ eklenerek elde edilir.
+3. *Dihedral gruplar.* $D_n$'de $n$ yansıma 2. mertebedendir ve dönmeler $n$. mertebeden bir devirli grup oluşturur. $n$ tek sayıysa $D_n$'nin profili, $\mathbb{Z}/n$'nin profiline $2{:}n$ eklenerek elde edilir.
 
 Bir program, bir grubun profilini tablosundan bulur. Her elemanın mertebesini tekrarlı çarpmayla hesaplar ve sayar.
 

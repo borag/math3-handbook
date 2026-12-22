@@ -55,7 +55,7 @@ $\sum_{k=0}^{n} \binom{n}{k} 2^k = 3^n$ eşitliğini binom teoremiyle ispatlayı
 :::
 
 ::: exercise exr:bnt-odd-committee {level=2}
-Bir kulübün 10 üyesi var. Bu kulüp, üye sayısı tek olan kaç kurul oluşturabilir?
+Bir kulübün 10 üyesi var. Bu kulüp, tek sayıda üyesi olan kaç kurul oluşturabilir?
 :::
 
 ::: exercise exr:bnt-two-chairs {level=3}

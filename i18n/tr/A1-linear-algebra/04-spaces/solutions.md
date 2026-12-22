@@ -123,7 +123,7 @@ $E_{ij}$, $(i, j)$ yerinde 1 ve başka her yerde 0 olan matris olsun.
 
 ::: solution exr:even-odd
 1. $f$'nin çift kısmı $2x^2 + 5$, tek kısmı $x^3 - x$'tir. $g$ için $g(-x) = 1/(1 + x)$, bu yüzden çift kısım $\tfrac12\left(\frac{1}{1 - x} + \frac{1}{1 + x}\right) = \frac{1}{1 - x^2}$ ve tek kısım $\frac{x}{1 - x^2}$'dir.
-2. $p = a_0 + a_1x + \dots + a_nx^n$ için $p(x) - p(-x) = 2\sum_{k \text{ tek}} a_kx^k$. Yani $p$ ancak ve ancak tek dereceli katsayıları 0 ise çifttir ve o zaman çift kuvvetlerin bir bileşimidir. Aynı biçimde tek polinomlar tek kuvvetlerin bileşimleridir. Yalnızca 0 her ikisidir ve $p$, çift terimleriyle tek terimlerinin toplamıdır, bu yüzden $\mathcal{P}_n$ direkt toplamdır.
+2. $p = a_0 + a_1x + \dots + a_nx^n$ için $p(x) - p(-x) = 2\sum_{k \text{ tek}} a_kx^k$. Yani $p$ ancak ve ancak tek kuvvetlerinin katsayıları 0 ise çifttir ve o zaman çift kuvvetlerin bir bileşimidir. Aynı biçimde tek polinomlar tek kuvvetlerin bileşimleridir. Yalnızca 0 her ikisidir ve $p$, çift terimleriyle tek terimlerinin toplamıdır, bu yüzden $\mathcal{P}_n$ direkt toplamdır.
 3. İki küme $N(P - I)$ ve $N(P + I)$'dir, bu yüzden alt uzaydırlar. Her $\mathbf{v}$, $\tfrac12(\mathbf{v} + P\mathbf{v}) + \tfrac12(\mathbf{v} - P\mathbf{v})$ biçimindedir ve $P^2 = I$ olduğundan $P$ ilk parçayı korur, ikincisinin işaretini değiştirir. $P\mathbf{v} = \mathbf{v} = -\mathbf{v}$ olan vektör $\mathbf{0}$'dır. $(1, 2, 3, 4)$ için parçalar $(2.5, 2.5, 2.5, 2.5)$ ve $(-1.5, -0.5, 0.5, 1.5)$'tir.
 :::
 

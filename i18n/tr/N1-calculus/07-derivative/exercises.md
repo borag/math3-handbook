@@ -67,7 +67,7 @@ $f(x) = x^3$ ve $h = 10^{-1}, 10^{-2}, \dots, 10^{-16}$ için $q(h) = \big(f(1 +
 :::
 
 ::: exercise exr:der-even-odd {level=2}
-1. $f$, $\mathbb{R}$ üzerinde türevlenebilir ve çift olsun: her $x$ için $f(-x) = f(x)$. $f'$ fonksiyonunun tek olduğunu ispatlayın. Tek fonksiyonların türevinin çift olduğunu ispatlayın.
+1. $f$, $\mathbb{R}$ üzerinde türevlenebilir ve çift olsun: her $x$ için $f(-x) = f(x)$. $f'$ türevinin tek fonksiyon olduğunu ispatlayın. Tek fonksiyonların türevinin çift olduğunu ispatlayın.
 2. $f$, $\mathbb{R}$ üzerinde türevlenebilir olsun ve her $x$ için $f(x + p) = f(x)$ olsun. Her $x$ için $f'(x + p) = f'(x)$ olduğunu ispatlayın.
 3. $\mathbb{R}$ üzerinde türevi çift olan ama kendisi tek olmayan bir $f$ fonksiyonu verin.
 :::

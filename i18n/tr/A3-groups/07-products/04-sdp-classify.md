@@ -48,7 +48,7 @@ Bu çarpım değişmeli değildir: $(0, 1)(1, 0) = (b, 1)$ iken $(1, 0)(0, 1) = 
 
 ::: example ex:sdp-order-pq (Küçük mertebeler)
 1. Mertebe 6, $p = 2$ ve $q = 3$: gruplar $\mathbb{Z}/6$ ve $\mathbb{Z}/3 \rtimes \mathbb{Z}/2 \cong S_3$'tür.
-2. Bir $q$ tek asalı için mertebe $2q$: $U(q)$ içinde mertebesi 2 olan eleman $-1$'dir, bu yüzden gruplar $\mathbb{Z}/2q$ ve @prop:sdp-dihedral gereğince $D_q$ dihedral grubudur.
+2. Tek sayı olan bir $q$ asalı için mertebe $2q$: $U(q)$ içinde mertebesi 2 olan eleman $-1$'dir, bu yüzden gruplar $\mathbb{Z}/2q$ ve @prop:sdp-dihedral gereğince $D_q$ dihedral grubudur.
 3. Mertebe 21: gruplar $\mathbb{Z}/21$ ve $\varphi_1 = \mu_2$ ile $\mathbb{Z}/7 \rtimes \mathbb{Z}/3$'tür. İkincisinde mertebesi 1 olan bir, mertebesi 7 olan altı ve mertebesi 3 olan on dört eleman vardır. Bu grup, $\mathbb{Z}/7$'nin afin grubunun, $a \in \{1, 2, 4\}$ için $x \mapsto ax + b$ dönüşümlerinden oluşan alt grubudur.
 4. Mertebe $39 = 3 \cdot 13$: burada $3 \mid 12$ olduğu için mertebesi 39 olan iki grup vardır. Mertebe $35 = 5 \cdot 7$: burada $5 \nmid 6$ olduğu için mertebesi 35 olan her grup devirlidir.
 :::

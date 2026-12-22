@@ -40,14 +40,14 @@ Aynı biçimde, kenarı $b + 1$ olan bir kare, kenarı $b$ olan bir kare ile $2b
 $$
 (b + 1)^2 = b^2 + 2b + 1 .
 $$
-$2b + 1$ hücrelik şerit bir $a^2$ kare sayısı ise $a^2 + b^2 = (b + 1)^2$ olur ve bir üçlü bulmuş oluruz. $2b + 1$ sayısı tektir, bu yüzden $a$ tek olmalıdır.
+$2b + 1$ hücrelik şerit bir $a^2$ kare sayısı ise $a^2 + b^2 = (b + 1)^2$ olur ve bir üçlü bulmuş oluruz. $2b + 1$ tek sayıdır, bu yüzden $a$ tek sayı olmalıdır.
 
 ::: proposition prop:pyth-odd (Tek sayılardan üçlüler)
 $a$, 3 ya da daha büyük bir tek sayı olsun. $b = \dfrac{a^2 - 1}{2}$ ve $c = b + 1$ alın. O zaman $a$, $b$, $c$ bir Pisagor üçlüsüdür.
 :::
 
 ::: proof
-$a^2$ tektir, bu yüzden $a^2 - 1$ çifttir ve $b$ bir doğal sayıdır. Ayrıca $2b + 1 = a^2$. Böylece $c^2 = (b + 1)^2 = b^2 + 2b + 1 = b^2 + a^2$.
+$a^2$ tek sayıdır, bu yüzden $a^2 - 1$ çift sayıdır ve $b$ bir doğal sayıdır. Ayrıca $2b + 1 = a^2$. Böylece $c^2 = (b + 1)^2 = b^2 + 2b + 1 = b^2 + a^2$.
 :::
 
 Kural her tek sayı için yeni bir üçlü verir:

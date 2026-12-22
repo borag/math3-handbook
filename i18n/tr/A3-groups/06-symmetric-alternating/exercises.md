@@ -22,7 +22,7 @@ Her permütasyonu ayrık devirlerin çarpımı olarak yazın ve mertebesini ve i
 ::: exercise exr:alt-sign-cycle-type {level=1}
 1. $S_6$ grubunun devir tiplerini listeleyin ve hangilerinin çift olduğunu söyleyin.
 2. Mertebesi tek sayı olan bir permütasyonun çift olduğunu gösterin.
-3. Her çift permütasyonun mertebesi tek midir? Bir ispat ya da bir örnek verin.
+3. Her çift permütasyonun mertebesi tek sayı mıdır? Bir ispat ya da bir örnek verin.
 :::
 
 ::: exercise exr:alt-fifteen-check {level=1}

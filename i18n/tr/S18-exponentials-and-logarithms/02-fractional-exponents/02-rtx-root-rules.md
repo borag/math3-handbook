@@ -17,7 +17,7 @@ Bütün ispatlar tek bir fikre dayanır. Bir $x$ sayısının $\sqrt[n]{a}$ oldu
 ## Çarpımlar ve bölümler
 
 ::: proposition prop:rtx-product (Çarpımın kökü)
-$n \ge 2$ olsun. $a \ge 0$ ve $b \ge 0$ için, $n$ tek ise bütün $a$ ve $b$ gerçek sayıları için şu eşitlik vardır:
+$n \ge 2$ olsun. $a \ge 0$ ve $b \ge 0$ için, $n$ tek sayı ise bütün $a$ ve $b$ gerçek sayıları için şu eşitlik vardır:
 
 $$\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b}.$$
 :::

@@ -151,7 +151,7 @@ $G$'nin $A$'da olmayan bir noktası $[a, b] \setminus A \subseteq H$ içinde yer
 ::: solution exr:omeas-metric-outer
 $F$ kapalı olsun ve $E$, $\mu^*(E) < \infty$ olan bir test kümesi olsun. $E_k = \{ x \in E : d(x, F) \ge \frac1k \}$ olsun. Bunun $E \cap F$'ye uzaklığı en az $\frac1k$'dır, bu yüzden şunu buluruz:
 $$ \mu^*(E \cap F) + \mu^*(E_k) = \mu^*((E \cap F) \cup E_k) \le \mu^*(E). $$
-$F$ kapalı olduğundan $F$'nin dışında $d(x, F) > 0$ olur, bu yüzden $E \setminus F = E_k \cup \bigcup_{j \ge k} R_j$. $j \ge i + 2$, $x \in R_i$ ve $y \in R_j$ ise $d(x, y) \ge d(x, F) - d(y, F) \ge \frac1{i+1} - \frac1{i+2} > 0$. Bu yüzden tümevarımla $\sum_{i \le N} \mu^*(R_{2i}) = \mu^*(\bigcup_{i \le N} R_{2i}) \le \mu^*(E)$ ve tek indisler için de aynısı geçerlidir. Böylece $\sum_j \mu^*(R_j) \le 2 \mu^*(E) < \infty$ olur ve şunu buluruz:
+$F$ kapalı olduğundan $F$'nin dışında $d(x, F) > 0$ olur, bu yüzden $E \setminus F = E_k \cup \bigcup_{j \ge k} R_j$. $j \ge i + 2$, $x \in R_i$ ve $y \in R_j$ ise $d(x, y) \ge d(x, F) - d(y, F) \ge \frac1{i+1} - \frac1{i+2} > 0$. Bu yüzden tümevarımla $\sum_{i \le N} \mu^*(R_{2i}) = \mu^*(\bigcup_{i \le N} R_{2i}) \le \mu^*(E)$ ve tek sayı olan indisler için de aynısı geçerlidir. Böylece $\sum_j \mu^*(R_j) \le 2 \mu^*(E) < \infty$ olur ve şunu buluruz:
 $$ \mu^*(E \cap F) + \mu^*(E \setminus F) \le \mu^*(E) + \sum_{j \ge k} \mu^*(R_j). $$
 Kuyruk $0$'a yakınsar. Yani $F$ ölçülebilirdir. @thm:omeas-caratheodory gereğince ölçülebilir kümeler bir $\sigma$-cebir oluşturur ve bu σ-cebir açık kümeleri içerir, bu yüzden Borel kümelerini içerir.
 :::

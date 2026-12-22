@@ -100,7 +100,7 @@ $p(x) = (x + 3)^2 (x - 1)(x - 4)^3$ için: $-3$'te grafik eksene değer, 1'de e�
 :::
 
 ::: pitfall pit:pgr-flat-cross (Yassı bir kesim yine de bir kesimdir)
-Üç katlı bir kökün yakınında grafik o kadar yassıdır ki çabuk yapılmış bir çizim onu eksenin üzerinde yatıyor ya da ona değiyor gösterebilir. Ama katlılığı tek olan bir kökte işaret değişir. $y = x^3$ için $-0.1$'deki değer $-0.001$'dir, yani negatiftir. Grafik 0'ın solunda eksenin altında, sağında üstündedir.
+Üç katlı bir kökün yakınında grafik o kadar yassıdır ki çabuk yapılmış bir çizim onu eksenin üzerinde yatıyor ya da ona değiyor gösterebilir. Ama katlılığı tek sayı olan bir kökte işaret değişir. $y = x^3$ için $-0.1$'deki değer $-0.001$'dir, yani negatiftir. Grafik 0'ın solunda eksenin altında, sağında üstündedir.
 :::
 
 ::: check chk:pgr-multiplicity

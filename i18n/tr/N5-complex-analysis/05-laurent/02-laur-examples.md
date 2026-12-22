@@ -59,7 +59,7 @@ $(n + 1)!$ ile çarpın. Sabit terim $B_0 = 1$ verir.
 
 3. Madde 2'de $n = 1$ için $B_0 + 2B_1 = 0$ olur, yani $B_1 = -\frac12$. Sonra
 $$ \frac{z}{e^z - 1} + \frac{z}{2} = \frac{z}{2} \cdot \frac{e^z + 1}{e^z - 1} . $$
-$z$ yerine $-z$ yazın ve kesrin payını ve paydasını $-e^z$ ile çarpın. Sağ taraf değişmez, yani çift bir fonksiyondur. Serisinde üssü tek olan kuvvet yoktur ve katsayıları, $n = 1$ dışında, @eq:laur-bernoulli katsayılarıdır. Bu yüzden tek sayı olan her $n \ge 3$ için $B_n = 0$.
+$z$ yerine $-z$ yazın ve kesrin payını ve paydasını $-e^z$ ile çarpın. Sağ taraf değişmez, yani çift bir fonksiyondur. Serisinde üssü tek sayı olan kuvvet yoktur ve katsayıları, $n = 1$ dışında, @eq:laur-bernoulli katsayılarıdır. Bu yüzden tek sayı olan her $n \ge 3$ için $B_n = 0$.
 
 4. Madde 3'teki çift fonksiyonda $z = 2iw$ alın. $e^{2iw} + 1 = 2 e^{iw} \cos w$ ve $e^{2iw} - 1 = 2i e^{iw} \sin w$ olduğundan (@eq:cps-sin-cos-exp), fonksiyon $iw \cos w / (i \sin w) = w \cot w$ olur. Serisi, $|2iw| < 2\pi$, yani $|w| < \pi$ için $\sum_k B_{2k} (2iw)^{2k}/(2k)!$ olur. $w$'ye bölün.
 :::

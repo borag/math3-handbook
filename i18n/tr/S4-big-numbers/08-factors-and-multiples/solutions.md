@@ -93,7 +93,7 @@ A otobüsü 10, 20, 30 dakika sonra kalkar ve böyle devam eder. B otobüsü 15,
 :::
 
 ::: solution exr:fmul-odd-count
-Sayılar 1, 4, 9, 16 ve 25'tir. Çarpanlar, iki farklı sayıdan oluşan çiftler hâlinde gelir. Sayı bir doğal sayının kendisiyle çarpımıysa durum farklıdır. O zaman bir çarpan kendisiyle eşleşir, $5 \times 5 = 25$ örneğindeki gibi, ve çarpan sayısı tek olur. Diğer her sayının çarpan sayısı çifttir.
+Sayılar 1, 4, 9, 16 ve 25'tir. Çarpanlar, iki farklı sayıdan oluşan çiftler hâlinde gelir. Sayı bir doğal sayının kendisiyle çarpımıysa durum farklıdır. O zaman bir çarpan kendisiyle eşleşir, $5 \times 5 = 25$ örneğindeki gibi, ve çarpan sayısı tek sayı olur. Diğer her sayının çarpan sayısı çift sayıdır.
 :::
 
 ::: hint exr:fmul-four

@@ -49,7 +49,7 @@ Bölme uzun olduğunda da teorem, bir polinomun bir çarpanı olduğunu göstere
 ::: example ex:rft-powers
 (a) Her $n \ge 1$ doğal sayısı ve her $a$ sayısı için $x^n - a^n$ polinomunun bir kökü $a$'dır. Demek ki $x - a$, $x^n - a^n$'nin bir çarpanıdır. $a = 1$ için bu, $x^n - 1$ polinomudur (@fig:rft-powers (a)) ve şu eşitlik sağlanır:
 $$ x^n - 1 = (x - 1)\left(x^{n-1} + x^{n-2} + \cdots + x + 1\right). $$
-(b) $n$ tek olsun. O zaman $(-1)^n = -1$ olduğundan $x^n + 1$ polinomunun bir kökü $-1$'dir ve $x + 1$, $x^n + 1$'in bir çarpanıdır. Örneğin $x^3 + 1 = (x + 1)\left(x^2 - x + 1\right)$. $n$ çift ise $-1$'deki değer 2'dir ve $x + 1$ bir çarpan değildir (@fig:rft-powers (b)).
+(b) $n$ tek sayı olsun. O zaman $(-1)^n = -1$ olduğundan $x^n + 1$ polinomunun bir kökü $-1$'dir ve $x + 1$, $x^n + 1$'in bir çarpanıdır. Örneğin $x^3 + 1 = (x + 1)\left(x^2 - x + 1\right)$. $n$ çift ise $-1$'deki değer 2'dir ve $x + 1$ bir çarpan değildir (@fig:rft-powers (b)).
 :::
 
 ::: figure fig:rft-powers {fig=s17-rft-powers width=1}

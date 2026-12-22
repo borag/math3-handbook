@@ -17,10 +17,10 @@ $n = 1, \dots, 32$ için mertebesi $n$ olan grupların sayısı. Her çubuğun m
 $p = 2$ için @thm:cls-order-eight, mertebesi $p^3$ olan beş grup buldu: üç değişmeli grup, $D_4$ ve $Q_8$. Bu sayı her asal için aynıdır.
 
 ::: proposition prop:cls-p-cubed (Mertebesi p küp olan gruplar)
-$p$ bir asal olsun. İzomorfizma farkıyla mertebesi $p^3$ olan tam beş grup vardır. Üçü değişmelidir: $\mathbb{Z}/p^3$, $\mathbb{Z}/p^2 \times \mathbb{Z}/p$ ve $(\mathbb{Z}/p)^3$. $p = 2$ için diğer ikisi $D_4$ ve $Q_8$'dir. Tek $p$ için biri, $e$ dışındaki her elemanın mertebesi $p$ olan, birim üçgensel $3 \times 3$ matrislerin $U_3(\mathbb{F}_p)$ grubudur. Diğeri, mertebesi $p^2$ olan elemanları bulunan $\mathbb{Z}/p^2 \rtimes_\varphi \mathbb{Z}/p$ yarı direkt çarpımıdır ve burada $\varphi_1(x) = (1 + p) x$ alınır.
+$p$ bir asal olsun. İzomorfizma farkıyla mertebesi $p^3$ olan tam beş grup vardır. Üçü değişmelidir: $\mathbb{Z}/p^3$, $\mathbb{Z}/p^2 \times \mathbb{Z}/p$ ve $(\mathbb{Z}/p)^3$. $p = 2$ için diğer ikisi $D_4$ ve $Q_8$'dir. $p$ tek sayıysa biri, $e$ dışındaki her elemanın mertebesi $p$ olan, birim üçgensel $3 \times 3$ matrislerin $U_3(\mathbb{F}_p)$ grubudur. Diğeri, mertebesi $p^2$ olan elemanları bulunan $\mathbb{Z}/p^2 \rtimes_\varphi \mathbb{Z}/p$ yarı direkt çarpımıdır ve burada $\varphi_1(x) = (1 + p) x$ alınır.
 :::
 
-Bunu burada ispatlamıyoruz. Değişmeli kısım, $p(3) = 3$ ile @prop:fab-count-p-power sonucudur. Matris grubu, @exr:act-heisenberg ve @def:syl-unitriangular içindeki gruptur. Hölder, 1893'te mertebesi $p^3$ olan grupları, $p^4$, $p q^2$ ve $p q r$ mertebeleriyle birlikte belirledi [@holder1893]. @exr:cls-p-cubed, tek $p$ için ispatın ana hatlarını verir.
+Bunu burada ispatlamıyoruz. Değişmeli kısım, $p(3) = 3$ ile @prop:fab-count-p-power sonucudur. Matris grubu, @exr:act-heisenberg ve @def:syl-unitriangular içindeki gruptur. Hölder, 1893'te mertebesi $p^3$ olan grupları, $p^4$, $p q^2$ ve $p q r$ mertebeleriyle birlikte belirledi [@holder1893]. @exr:cls-p-cubed, $p$'nin tek sayı olduğu durum için ispatın ana hatlarını verir.
 
 ## Mertebe 16
 
@@ -29,7 +29,7 @@ Mertebesi 16 olan on dört grup arasında beş değişmeli grup vardır: $\mathb
 ::: example ex:cls-sixteen (Aynı profile sahip iki grup)
 $G = \mathbb{Z}/4 \rtimes_\varphi \mathbb{Z}/4$ olsun ve $\varphi_1(x) = -x$ alınsın. $x = (1, 0)$ ve $y = (0, 1)$ yazın. Böylece $y x y^{-1} = x^{-1}$ olur ve her eleman $x^i y^j$ biçimindedir.
 
-1. $j$ tekse $(x^i y^j)^2 = x^i x^{-i} y^{2j} = y^2$ olur. Bu yüzden $j$ tek olan 8 tane $x^i y^j$ elemanının mertebesi 4'tür.
+1. $j$ tek sayıysa $(x^i y^j)^2 = x^i x^{-i} y^{2j} = y^2$ olur. Bu yüzden $j$'si tek sayı olan 8 tane $x^i y^j$ elemanının mertebesi 4'tür.
 2. $y^2$ elemanı birim olarak etki eder. Bu yüzden $j$ çift olan 8 eleman $x^i y^j$, $\mathbb{Z}/4 \times \mathbb{Z}/2$ grubuna izomorf bir alt grup oluşturur. Bu alt grubun mertebesi 2 olan üç, mertebesi 4 olan dört elemanı vardır.
 
 Demek ki $G$ grubunun profili $1{:}1 \ 2{:}3 \ 4{:}12$'dir. Değişmeli $\mathbb{Z}/4 \times \mathbb{Z}/4$ grubu da aynı profile sahiptir: bir elemanın mertebesi ancak ve ancak iki bileşeni de $\{0, 2\}$ içindeyse en çok 2'dir. Ama $\mathbb{Z}/4 \times \mathbb{Z}/4$ değişmelidir, $G$ değişmeli değildir. Bu yüzden izomorf değillerdir. $G$ grubunun merkezi $\{e, x^2, y^2, x^2 y^2\}$ kümesidir. $\mathbb{Z}/4 \times \mathbb{Z}/4$ grubunun merkezinde ise 16 elemanın hepsi vardır.

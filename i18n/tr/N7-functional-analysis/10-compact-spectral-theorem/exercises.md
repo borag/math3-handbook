@@ -21,7 +21,7 @@ $\lVert V^* V \rVert_{\mathrm{HS}}$'yi $1 - \max(x, y)$ çekirdeğinden hesaplay
 ::: exercise exr:cst-rayleigh-second {level=1}
 $f(x) = x (1 - x)(1 - 2x)$ olsun.
 
-1. $f$'nin, $n$ tek olan her $\sin(n \pi x)$'e ortogonal olduğunu gösterin.
+1. $f$'nin, $n$ tek sayı olan her $\sin(n \pi x)$'e ortogonal olduğunu gösterin.
 2. $R_K(f)$'yi hesaplayın ve bunun $\mu_2 = 1/(4 \pi^2)$ için bir alt sınır olduğunu gösterin. Ne kadar yakındır?
 :::
 

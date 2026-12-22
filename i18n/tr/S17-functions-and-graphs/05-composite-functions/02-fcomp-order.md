@@ -64,7 +64,7 @@ $\mathbb{R}$ tanım kümeli $\mathrm{id}(x) = x$ fonksiyonuna birim fonksiyon de
 
 ## Bileşke ve simetri
 
-Bölüm 3'teki @exr:eo-compose alıştırmasında, dış fonksiyon $f$ ne olursa olsun, iç fonksiyon $g$ çiftse $f \circ g$ fonksiyonunun çift olduğunu gösterirsiniz. Nedeni kısadır: $(f \circ g)(-x) = f(g(-x)) = f(g(x))$. İki tek fonksiyonun bileşkesinin tek olduğunu da gösterirsiniz. Örneğin $\sqrt{x^2 + 1}$ çifttir, çünkü iç fonksiyonu $x^2 + 1$ çifttir. $(x^3 - x)^3$ fonksiyonu tektir, çünkü $u^3$ ve $x^3 - x$ tek fonksiyonlarının bileşkesidir.
+Bölüm 3'teki @exr:eo-compose alıştırmasında, dış fonksiyon $f$ ne olursa olsun, iç fonksiyon $g$ çiftse $f \circ g$ fonksiyonunun çift olduğunu gösterirsiniz. Nedeni kısadır: $(f \circ g)(-x) = f(g(-x)) = f(g(x))$. İki tek fonksiyonun bileşkesinin tek fonksiyon olduğunu da gösterirsiniz. Örneğin $\sqrt{x^2 + 1}$ çifttir, çünkü iç fonksiyonu $x^2 + 1$ çifttir. $(x^3 - x)^3$ tek fonksiyondur, çünkü $u^3$ ve $x^3 - x$ tek fonksiyonlarının bileşkesidir.
 
 ::: pitfall pit:fcomp-order (Sağdan sola okuyun)
 $g \circ f$ ifadesinde sağdaki fonksiyon önce işler. Sık yapılan bir hata, $g \circ f$ ifadesini soldan sağa, “önce $g$, sonra $f$” diye okumaktır. Bundan kaçınmak için değeri yazın: $(g \circ f)(x) = g(f(x))$. En içteki parantez önce işler.

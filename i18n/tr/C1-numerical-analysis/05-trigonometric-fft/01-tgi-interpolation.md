@@ -33,7 +33,7 @@ Yani ileri dönüşüm için yazılmış bir program, iki eşlenik alma ve $N$'y
 ## İnterpolasyon polinomu
 
 ::: definition def:tgi-interpolant (Trigonometrik interpolasyon polinomu)
-$f_0, \dots, f_{N - 1}$, @eq:tgi-points noktalarındaki örnekler olsun. Tek $N = 2n + 1$ için **trigonometrik interpolasyon polinomu** (trigonometric interpolant) şudur:
+$f_0, \dots, f_{N - 1}$, @eq:tgi-points noktalarındaki örnekler olsun. Tek sayı olan $N = 2n + 1$ için **trigonometrik interpolasyon polinomu** (trigonometric interpolant) şudur:
 $$ p(x) = \sum_{k = -n}^{n} \tilde{c}_k \, e^{ikx} . $$
 Çift $N = 2n$ için şudur:
 $$ p(x) = \sum_{k = -n + 1}^{n - 1} \tilde{c}_k \, e^{ikx} + \tilde{c}_n \cos nx . $$ {#eq:tgi-interpolant}

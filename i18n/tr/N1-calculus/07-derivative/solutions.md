@@ -100,7 +100,7 @@ $n \ge 1$ için kural @prop:power-rule ile verilir, $n = 0$ için iki taraf da 0
 :::
 
 ::: solution exr:der-even-odd
-1. $f(-x) = f(x)$ eşitliğinin iki tarafının türevini zincir kuralıyla alın: $-f'(-x) = f'(x)$, yani $f'$ tektir. $f$ tek ise $f(-x) = -f(x)$ eşitliği $-f'(-x) = -f'(x)$ verir, yani $f'$ çifttir.
+1. $f(-x) = f(x)$ eşitliğinin iki tarafının türevini zincir kuralıyla alın: $-f'(-x) = f'(x)$, yani $f'$ tek fonksiyondur. $f$ tek fonksiyon ise $f(-x) = -f(x)$ eşitliği $-f'(-x) = -f'(x)$ verir, yani $f'$ çifttir.
 2. $f(x + p) = f(x)$ eşitliğinin iki tarafının türevini zincir kuralıyla alın: $f'(x + p) \cdot 1 = f'(x)$.
 3. $f(x) = x + 1$ fonksiyonunun türevi çift olan 1'dir ve $f(-x) = 1 - x \ne -f(x)$.
 :::

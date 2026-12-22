@@ -89,17 +89,17 @@ $i \ne j$ ve $i \leftrightarrow j$ olsun. $P^a(i, j) > 0$ ve $P^b(j, i) > 0$ ola
 :::
 
 ::: example ex:markov-ehrenfest-period (Ehrenfest zincirinin periyodu 2'dir)
-$M = 3$ top alın. Zincir $k$'dan $k \pm 1$'e gider, bu yüzden her adım $k$'nın tek ya da çift oluşunu değiştirir ve $R(0)$ yalnızca çift sayılar içerir. $0 \to 1 \to 0$ yürüyüşünün olasılığı $1 \cdot \frac13$'tür, yani $2 \in R(0)$ ve $d(0) = 2$ olur. @prop:markov-period-class gereğince dört durumun hepsinin periyodu 2'dir. @fig:periodic-chain içindeki resim, $P^n(0, 0)$ dönüş olasılıklarını gösteriyor. Bunlar her tek $n$ için 0'dır ve çift $n$ boyunca $\frac14$'e yaklaşır; yani tek bir limitleri yoktur.
+$M = 3$ top alın. Zincir $k$'dan $k \pm 1$'e gider, bu yüzden her adım $k$'nın tek ya da çift oluşunu değiştirir ve $R(0)$ yalnızca çift sayılar içerir. $0 \to 1 \to 0$ yürüyüşünün olasılığı $1 \cdot \frac13$'tür, yani $2 \in R(0)$ ve $d(0) = 2$ olur. @prop:markov-period-class gereğince dört durumun hepsinin periyodu 2'dir. @fig:periodic-chain içindeki resim, $P^n(0, 0)$ dönüş olasılıklarını gösteriyor. Bunlar her tek $n$ sayısı için 0'dır ve çift $n$ sayıları boyunca $\frac14$'e yaklaşır; yani tek bir limitleri yoktur.
 :::
 
 ::: figure fig:periodic-chain {fig=p1-periodic-chain width=1}
-(a) 3 toplu Ehrenfest zinciri; durum, sol torbadaki top sayısıdır. Çift durumlar gölgelidir. Her adım bir çift durumdan bir tek duruma ya da tersine gider. (b) $n = 0, 1, \dots, 20$ için $P^n(0, 0)$ dönüş olasılığı. Tek $n$ için 0'dır, $n = 2$ için $\frac13$'tür ve çift $n$ boyunca $\frac14$ düzeyindeki kesikli çizgiye yaklaşır. Yani $P^n(0, 0)$'ın limiti yoktur.
+(a) 3 toplu Ehrenfest zinciri; durum, sol torbadaki top sayısıdır. Çift durumlar gölgelidir. Her adım çift numaralı bir durumdan tek numaralı bir duruma ya da tersine gider. (b) $n = 0, 1, \dots, 20$ için $P^n(0, 0)$ dönüş olasılığı. Tek $n$ için 0'dır, $n = 2$ için $\frac13$'tür ve çift $n$ boyunca $\frac14$ düzeyindeki kesikli çizgiye yaklaşır. Yani $P^n(0, 0)$'ın limiti yoktur.
 :::
 
 Aynı tek-çift akıl yürütmesi, periyodu 2 olan $\mathbb{Z}$ üzerindeki basit rastgele yürüyüş için de işler. Bağlantılı bir çizge üzerindeki rastgele yürüyüşün periyodu 1 ya da 2'dir ve hangisi olduğuna çizge karar verir.
 
 ::: example ex:markov-graph-period (Bir çizge üzerindeki yürüyüşün periyodu)
-$G$, en az bir ayrıtı olan bağlantılı bir çizge ve $u$ bir köşe olsun. Bir ayrıt boyunca $u \to v \to u$ yürüyüşü $2 \in R(u)$ olduğunu gösterir, yani $d(u)$ 1 ya da 2'dir. $G$ [[bipartite-graph|iki parçalı]] (@def:bipartite-graph) ise her adım bir taraftan öbürüne gider, bu yüzden her kapalı yürüyüşün uzunluğu çifttir ve $d(u) = 2$ olur. $G$ iki parçalı değilse, @thm:bipartite-odd-cycle gereğince $G$'nin uzunluğu tek bir $\ell$ sayısı olan bir döngüsü vardır. $r$, $u$'dan döngüye olan uzaklık olsun. $r$ adımda döngüye gidin, $\ell$ adımda döngüyü dolaşın ve $r$ adımda geri dönün: bu, uzunluğu $2r + \ell$ olan tek uzunluklu bir kapalı yürüyüştür. Böylece $R(u)$ 2'yi ve bir tek sayıyı içerir ve $d(u) = 1$ olur.
+$G$, en az bir ayrıtı olan bağlantılı bir çizge ve $u$ bir köşe olsun. Bir ayrıt boyunca $u \to v \to u$ yürüyüşü $2 \in R(u)$ olduğunu gösterir, yani $d(u)$ 1 ya da 2'dir. $G$ [[bipartite-graph|iki parçalı]] (@def:bipartite-graph) ise her adım bir taraftan öbürüne gider, bu yüzden her kapalı yürüyüşün uzunluğu çifttir ve $d(u) = 2$ olur. $G$ iki parçalı değilse, @thm:bipartite-odd-cycle gereğince $G$'nin uzunluğu $\ell$ tek sayısı olan bir döngüsü vardır. $r$, $u$'dan döngüye olan uzaklık olsun. $r$ adımda döngüye gidin, $\ell$ adımda döngüyü dolaşın ve $r$ adımda geri dönün: bu, uzunluğu $2r + \ell$ tek sayısı olan bir kapalı yürüyüştür. Böylece $R(u)$ 2'yi ve tek sayı olan bir elemanı içerir ve $d(u) = 1$ olur.
 :::
 
 Periyodik bir zincir aperiyodik yapılabilir. $P$'nin tembel zincirinin geçiş matrisi $\frac12 (P + I)$'dir: her adımda $\frac12$ olasılıkla olduğu yerde kalır, aksi hâlde $P$'nin bir adımını yapar. Burada $I(i, j)$, $i = j$ için 1, aksi hâlde 0'dır. Tembel zincirin her durumunda $P(i, i) \ge \frac12 > 0$ olur, bu yüzden tembel zincir aperiyodiktir ve $P$ ile aynı sınıflara sahiptir. Kısım 7 tembel Ehrenfest zincirini kullanır.
@@ -132,7 +132,7 @@ $n_0$'ı, sonlu sayıdaki $N_i + m_{ij}$ sayılarının en büyüğü olarak al�
 ::: lean prop:markov-positive-power
 :::
 
-Önerme periyodik zincirlerde geçerli değildir: Ehrenfest zincirinde her tek $n$ için $P^n(0, 0) = 0$ olur. Bazı $P^n(i, j)$ değerlerinin her $n$ için 0 olduğu indirgenebilir zincirlerde de geçerli değildir. Kısım 7 bunu, bir zincirin iki kopyasını buluşturmak için kullanır.
+Önerme periyodik zincirlerde geçerli değildir: Ehrenfest zincirinde her tek $n$ sayısı için $P^n(0, 0) = 0$ olur. Bazı $P^n(i, j)$ değerlerinin her $n$ için 0 olduğu indirgenebilir zincirlerde de geçerli değildir. Kısım 7 bunu, bir zincirin iki kopyasını buluşturmak için kullanır.
 
 ::: pitfall pit:markov-period-one-step
 Periyot, en kısa dönüşün uzunluğu değildir. Olası dönüş zamanları 4, 6, 8, 10 ve böyle devam eden bir durumun periyodu 2'dir, 4 değil. Ayrıca bir durumun periyodu $P(i, i) = 0$ iken 1 olabilir: @ex:markov-three örneğindeki zincirde 1 durumu için $P(1, 1) = 0$'dır, ama $1 \to 2 \to 1$ ile 2 adımda, $1 \to 2 \to 3 \to 1$ ile 3 adımda döner, yani $d(1) = 1$.

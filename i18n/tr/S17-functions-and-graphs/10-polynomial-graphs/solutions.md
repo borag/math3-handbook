@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:pgr-ends
 1. $x^4 - 3x + 5$: iki uçta da yukarı. $7x - 2x^5$: baş terim $-2x^5$ olduğundan solda yukarı, sağda aşağı. $(2 - x)^3 (x + 1)$: baş terim $(-x)^3 \cdot x = -x^4$ olduğundan iki uçta da aşağı.
 2. Oranlar $\left|\frac{-6}{2}\right| = 3$, $0$ ve $\left|\frac42\right| = 2$ olur, bu yüzden $C = 3$ ve $R = 2 \cdot 3 \cdot 3 = 18$. $|-7| < 18$ olduğundan lemma $p(-7)$ hakkında bir şey söylemez. Doğrudan hesap $p(-7) = -686 - 294 + 4 = -976 < 0$ verir.
-3. Derece 5 olamaz: tek dereceli bir polinomun iki ucu zıt yönlere gider. Gerçek kökü olmayabilir: $x^2 + 1$ ve $x^4 + 1$ iki uçta da yukarı gider ve her zaman pozitiftir.
+3. Derece 5 olamaz: derecesi tek sayı olan bir polinomun iki ucu zıt yönlere gider. Gerçek kökü olmayabilir: $x^2 + 1$ ve $x^4 + 1$ iki uçta da yukarı gider ve her zaman pozitiftir.
 :::
 
 ::: answer chk:pgr-multiplicity
@@ -143,5 +143,5 @@ $p(x) = x^2 (x^3 - 3x^2 + 3x - 1)$ ve ikinci çarpan 0'da $-1$'dir. Yani 0'ın k
 :::
 
 ::: solution exr:pgr-parity
-İpucu. (a) Çarpımda her ikinci dereceden çarpanın derecesi 2'dir ve gerçek kökü yoktur. Bu yüzden $n$ derecesi, katlılıklarıyla sayılan gerçek köklerin sayısı artı bir çift sayıya eşittir. (b) $n$ tekse gerçek kök sayısı tektir, yani en az 1'dir. (c) $k_1$ ve $k_2$ katlılıklarının toplamı en fazla 5 olan bir tek sayıdır ve geri kalan ya bir ikinci dereceden çarpandır ya da hiç yoktur. Örnekler: $(x - 1)(x - 2)^2 (x^2 + 1)$ ve $(x - 1)^2 (x - 2)^3$.
+İpucu. (a) Çarpımda her ikinci dereceden çarpanın derecesi 2'dir ve gerçek kökü yoktur. Bu yüzden $n$ derecesi, katlılıklarıyla sayılan gerçek köklerin sayısı artı bir çift sayıya eşittir. (b) $n$ tek sayıysa gerçek kök sayısı tek sayıdır, yani en az 1'dir. (c) $k_1$ ve $k_2$ katlılıklarının toplamı tek sayıdır, en fazla 5'tir ve geri kalan ya bir ikinci dereceden çarpandır ya da hiç yoktur. Örnekler: $(x - 1)(x - 2)^2 (x^2 + 1)$ ve $(x - 1)^2 (x - 2)^3$.
 :::

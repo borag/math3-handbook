@@ -35,7 +35,7 @@ Bunun doğrudan bir anlamı vardır. $n$ gözlemli $T_1$, yaklaşık olarak $\fr
 Klasik örnek, $\theta$ etrafında simetrik bir dağılım için ortalama ile ortancanın karşılaştırılmasıdır. İkisi de $\theta$ merkezini kestirir. Ortalamanın varyansı $\frac{\sigma^2}{n}$'dir. [[median|Ortanca]] için ise bir limit teoremi gerekir. P1'deki dağılımda yakınsamayı kullanırız (@def:convergence-in-distribution).
 
 ::: proposition prop:pest-median-efficiency (Ortanca ile ortalama)
-$X_1, X_2, \dots$ dağılım fonksiyonu $F(x - \theta)$ olan bağımsız rastgele değişkenler olsun. Burada $F$'nin 0 noktasında sürekli ve pozitif bir $f$ yoğunluğu vardır ve $F(0) = \frac12$'dir. Tek $n$ için $\operatorname{Med}_n$ örneklem ortancası olsun. O zaman
+$X_1, X_2, \dots$ dağılım fonksiyonu $F(x - \theta)$ olan bağımsız rastgele değişkenler olsun. Burada $F$'nin 0 noktasında sürekli ve pozitif bir $f$ yoğunluğu vardır ve $F(0) = \frac12$'dir. Tek sayı olan $n$'ler için $\operatorname{Med}_n$ örneklem ortancası olsun. O zaman
 $$ \sqrt n (\operatorname{Med}_n - \theta) \to \mathcal{N}\Big( 0, \frac{1}{4 f(0)^2} \Big) \quad \text{dağılımda.} $$
 Dağılımın ayrıca $\sigma^2$ varyansı varsa, ortancanın ortalamaya göre göreli etkinliği $4 f(0)^2 \sigma^2$'dir. Bu değer normal dağılım için $\frac2\pi \approx 0.64$, yoğunluğu $\frac{1}{2b} e^{-|x|/b}$ olan Laplace dağılımı için 2'dir.
 :::

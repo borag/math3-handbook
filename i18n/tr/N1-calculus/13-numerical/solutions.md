@@ -74,7 +74,7 @@ $[1, 3]$ üzerinde $1/x$ için $M_2 = 2$ ve $M_4 = 24$. Yamuk kuralının sını
 
 ::: solution exr:num-exactness
 1. $t \mapsto t - c$ değişken değiştirmesi dereceyi korur, bu yüzden $c = 0$ alın. $1$ için: $\int_{-h}^h 1 = 2h = \tfrac{h}{3}(1 + 4 + 1)$. $t$ için: iki taraf da 0'dır. $t^2$ için: $\int_{-h}^h t^2 = \tfrac{2h^3}{3} = \tfrac{h}{3}(h^2 + 0 + h^2)$. İki taraf da fonksiyonun doğrusal bir ifadesidir, bu yüzden formül her $q = \alpha + \beta t + \gamma t^2$ için geçerlidir.
-2. $t^3$ için iki taraf da 0'dır, çünkü $t^3$ tektir. $t^4$ için sol taraf $\tfrac{2h^5}{5}$, sağ taraf $\tfrac{2h^5}{3}$'tür.
+2. $t^3$ için iki taraf da 0'dır, çünkü $t^3$ tek fonksiyondur. $t^4$ için sol taraf $\tfrac{2h^5}{5}$, sağ taraf $\tfrac{2h^5}{3}$'tür.
 :::
 
 ::: solution exr:num-cube-root

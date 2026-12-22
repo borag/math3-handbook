@@ -79,7 +79,7 @@ $f$ tek, $g$ çift olsun. İkisinin de tanım kümesi $\mathbb{R}$ olsun ve her 
 ::: exercise exr:eo-extremes {level=2}
 (a) $f$ fonksiyonu çifttir ve tanım kümesi $[-5, 5]$'tir. $[0, 5]$ üzerinde en büyük değeri 8'dir ve bunu yalnızca $x = 3$ için alır. En küçük değeri 1'dir ve bunu yalnızca $x = 0$ için alır. $f$'nin $[-5, 5]$ üzerindeki en büyük ve en küçük değerini ve bu değerleri aldığı bütün yerleri bulun.
 
-(b) $g$ fonksiyonu tektir ve tanım kümesi $[-5, 5]$'tir. $[0, 5]$ üzerinde en büyük değeri 6'dır ve bunu yalnızca $x = 4$ için alır. En küçük değeri $-2$'dir ve bunu yalnızca $x = 1$ için alır. $g$'nin $[-5, 5]$ üzerindeki en büyük ve en küçük değerini bulun.
+(b) $g$ tek fonksiyondur ve tanım kümesi $[-5, 5]$'tir. $[0, 5]$ üzerinde en büyük değeri 6'dır ve bunu yalnızca $x = 4$ için alır. En küçük değeri $-2$'dir ve bunu yalnızca $x = 1$ için alır. $g$'nin $[-5, 5]$ üzerindeki en büyük ve en küçük değerini bulun.
 :::
 
 ::: exercise exr:eo-of-square {level=2}
@@ -95,7 +95,7 @@ $f$ ve $g$'nin tanım kümesi $\mathbb{R}$ olsun.
 
 (a) $g$ çiftse, her $f$ için $x \mapsto f\big(g(x)\big)$ fonksiyonunun çift olduğunu gösterin.
 
-(b) $f$ ve $g$ tekse, $x \mapsto f\big(g(x)\big)$ fonksiyonunun tek olduğunu gösterin.
+(b) $f$ ve $g$ tek fonksiyonsa, $x \mapsto f\big(g(x)\big)$ fonksiyonunun tek fonksiyon olduğunu gösterin.
 
 (c) $f$ çift ve $g$ tek olsun. $x \mapsto f\big(g(x)\big)$ çift midir, tek midir?
 :::
@@ -117,7 +117,7 @@ $a \ne 0$ olsun. $y = ax^2 + bx + c$ parabolünün simetri merkezi olmadığın�
 :::
 
 ::: exercise exr:eo-poly-converse {level=3}
-Bölüm 8 şu bilgiyi ispatlar: her gerçek $x$ için 0 olan bir polinomun bütün katsayıları 0'a eşittir. Bu bilgiyi kullanarak çift bir polinomun üssü tek olan terimi bulunmadığını ispatlayın.
+Bölüm 8 şu bilgiyi ispatlar: her gerçek $x$ için 0 olan bir polinomun bütün katsayıları 0'a eşittir. Bu bilgiyi kullanarak çift bir polinomun üssü tek sayı olan terimi bulunmadığını ispatlayın.
 :::
 
 ::: exercise exr:eo-euler {level=4 source=miller2026e}

@@ -137,7 +137,7 @@ Albert Girard 1629'da, $n$. dereceden bir denklemin her zaman $n$ çözümü old
 
 (a) $n$. dereceden bir gerçek polinomun, katlılıklarıyla sayılan gerçek köklerinin sayısının, $n$ çiftse çift, $n$ tekse tek olduğunu ispatlayın.
 
-(b) Tek dereceli bir polinomun bir gerçek kökü olduğunu bir kez daha çıkarın ve @cor:pgr-odd-root ile karşılaştırın.
+(b) Derecesi tek sayı olan bir polinomun bir gerçek kökü olduğunu bir kez daha çıkarın ve @cor:pgr-odd-root ile karşılaştırın.
 
 (c) Beşinci dereceden bir polinomun yalnızca iki gerçek kökü var: 1 ve 2. Bu köklerin katlılıkları ve öbür kökler hakkında ne söyleyebilirsiniz? Birbirinden farklı iki örnek verin.
 :::

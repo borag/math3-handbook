@@ -8,7 +8,7 @@ reviewed_by: ""
 
 1. Kenarı 1 olan bir karenin köşegeni üzerindeki karenin alanı 2'dir. Demek ki köşegenin uzunluğu $\sqrt{2}$'dir ve $1.41 < \sqrt{2} < 1.42$.
 2. $\sqrt{2} = \frac{p}{q}$ ise $p^2 = 2q^2$ olur. Bir arama, $\frac{7}{5}$, $\frac{17}{12}$ ve $\frac{41}{29}$ gibi yaklaşan kesirler bulur ama tam eşit olan bir kesir bulamaz. Bir arama ispat değildir.
-3. Tek sayının karesi tektir. Demek ki $p^2$ çift ise $p$ de çifttir.
+3. Tek sayının karesi tek sayıdır. Demek ki $p^2$ çift ise $p$ de çifttir.
 4. Olmayana ergi yoluyla ispatta bir cümlenin yanlış olduğunu varsayarsınız ve imkânsız bir cümleye ulaşırsınız. O zaman cümle doğrudur.
 5. $\sqrt{2}$ bir kesir değildir. En sade biçimdeki $\frac{p}{q}$ kesri için $p^2 = 2q^2$ olsaydı, $p$ ve $q$ ikisi de çift olurdu.
 6. Sayı doğrusu üzerinde olup rasyonel olmayan sayıya irrasyonel denir. $\sqrt{2}$ irrasyoneldir.

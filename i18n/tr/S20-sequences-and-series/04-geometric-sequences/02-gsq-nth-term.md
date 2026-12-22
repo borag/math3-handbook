@@ -37,11 +37,11 @@ Her dizi için $a_8$ değerini bulun. (a) $5, 15, 45, \dots$ (b) $64, -32, 16, \
 Bir aritmetik diziyi iki terimi belirler. Geometrik dizide cevap, iki terimin konumları arasındaki aralığa bağlıdır.
 
 ::: proposition prop:gsq-two-terms (İki terim)
-$m < n$ olsun ve $p \ne 0$, $q \ne 0$ birer sayı olsun. $a_m = p$ ve $a_n = q$ olan bir geometrik dizinin oranı $r$, $r^{n-m} = \frac{q}{p}$ eşitliğini sağlar. $n - m$ tek ise böyle tek bir dizi vardır. $n - m$ çift ise $\frac{q}{p} > 0$ olduğunda $r$ ve $-r$ oranlı iki dizi vardır, $\frac{q}{p} < 0$ olduğunda hiç dizi yoktur.
+$m < n$ olsun ve $p \ne 0$, $q \ne 0$ birer sayı olsun. $a_m = p$ ve $a_n = q$ olan bir geometrik dizinin oranı $r$, $r^{n-m} = \frac{q}{p}$ eşitliğini sağlar. $n - m$ tek sayı ise böyle tam olarak bir dizi vardır. $n - m$ çift sayı ise $\frac{q}{p} > 0$ olduğunda $r$ ve $-r$ oranlı iki dizi vardır, $\frac{q}{p} < 0$ olduğunda hiç dizi yoktur.
 :::
 
 ::: proof
-@thm:gsq-nth gereğince $q = a_n = a_m r^{n-m} = p r^{n-m}$ olur, yani $r^{n-m} = \frac{q}{p}$ olur. Bu denklemi sağlayan her $r$ oranı bir dizi verir: birinci terimi $a_1 = \frac{p}{r^{m-1}}$ olur ve bu durumda $a_m = p$ ve $a_n = p r^{n-m} = q$ olur. $k = n - m$ üssü tek sayı ise $r \mapsto r^k$ fonksiyonu artandır ve her gerçek değeri bir kez alır, bu yüzden denklemin tek bir çözümü vardır. $k$ çift ise $r^k \ge 0$ olur ve $r^k = (-r)^k$ olur. Bu yüzden $\frac{q}{p} < 0$ olduğunda çözüm yoktur, $\frac{q}{p} > 0$ olduğunda $\pm \sqrt[k]{q/p}$ biçiminde iki çözüm vardır.
+@thm:gsq-nth gereğince $q = a_n = a_m r^{n-m} = p r^{n-m}$ olur, yani $r^{n-m} = \frac{q}{p}$ olur. Bu denklemi sağlayan her $r$ oranı bir dizi verir: birinci terimi $a_1 = \frac{p}{r^{m-1}}$ olur ve bu durumda $a_m = p$ ve $a_n = p r^{n-m} = q$ olur. $k = n - m$ üssü tek sayı ise $r \mapsto r^k$ fonksiyonu artandır ve her gerçek değeri bir kez alır, bu yüzden denklemin tam olarak bir çözümü vardır. $k$ çift sayı ise $r^k \ge 0$ olur ve $r^k = (-r)^k$ olur. Bu yüzden $\frac{q}{p} < 0$ olduğunda çözüm yoktur, $\frac{q}{p} > 0$ olduğunda $\pm \sqrt[k]{q/p}$ biçiminde iki çözüm vardır.
 :::
 
 ::: example ex:gsq-two-odd (Tek sayılı aralık)

@@ -65,7 +65,7 @@ reviewed_by: ""
 
 ::: solution exr:alt-sign-cycle-type
 1. Devir sayısı $c$ olsun. $S_6$'nın tipleri ve işaretleri $(-1)^{6 - c}$ şöyledir: $1^6$ çift, $2+1^4$ tek, $2+2+1+1$ çift, $2+2+2$ tek, $3+1^3$ çift, $3+2+1$ tek, $3+3$ çift, $4+1+1$ tek, $4+2$ çift, $5+1$ çift, $6$ tek. Burada $1^k$, $k$ tane sabit noktayı gösterir.
-2. $\sigma$'nın mertebesi tek sayı ise her devir uzunluğu mertebeyi böler, bu yüzden her devir tek uzunluktadır ve çifttir.
+2. $\sigma$'nın mertebesi tek sayı ise her devir uzunluğu mertebeyi böler, bu yüzden her devrin uzunluğu tek sayıdır ve her devir çift permütasyondur.
 3. Hayır: $(1\ 2)(3\ 4)$ çifttir ve mertebesi 2'dir.
 :::
 

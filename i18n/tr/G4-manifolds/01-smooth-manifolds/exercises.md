@@ -19,7 +19,7 @@ $\mathrm{Gr}(2, \mathbb{R}^4)$, $\mathrm{Gr}(3, \mathbb{R}^5)$ ve $k = n - 1$ i�
 :::
 
 ::: exercise exr:smf-odd-powers {level=2}
-$k \ge 1$ bir tek sayı olmak üzere $\psi_k(t) = t^k$ olsun; bu, $\mathbb{R}$'nin tanım kümesi $\mathbb{R}$ olan bir haritasıdır. Hangi tek $k$ ve $m$ için $\psi_k$ ve $\psi_m$ pürüzsüz uyumludur? Bu haritalar $\mathbb{R}$ üzerinde kaç farklı pürüzsüz yapı verir?
+$k \ge 1$ bir tek sayı olmak üzere $\psi_k(t) = t^k$ olsun; bu, $\mathbb{R}$'nin tanım kümesi $\mathbb{R}$ olan bir haritasıdır. Hangi $k$ ve $m$ tek sayıları için $\psi_k$ ve $\psi_m$ pürüzsüz uyumludur? Bu haritalar $\mathbb{R}$ üzerinde kaç farklı pürüzsüz yapı verir?
 :::
 
 ::: exercise exr:smf-stereo-sn {level=2}

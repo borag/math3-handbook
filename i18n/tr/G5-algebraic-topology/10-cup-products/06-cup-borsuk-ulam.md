@@ -29,7 +29,7 @@ $k \ge 1$ için $\pi \colon S^k \to \mathbb{R}P^k$ bölüm dönüşümü, yani d
 $$ \alpha_k (\ell) = \begin{cases} 0 & \text{eğer } \ell \text{'nin } S^k \text{'ye yükseltmesi kapalı bir ilmekse,} \\ 1 & \text{eğer bir noktadan antipoduna gidiyorsa.} \end{cases} $$ {#eq:cup-alpha-loop}
 
 ::: lemma lem:cup-odd-map (Tek dönüşümler bir dereceli sınıfı korur)
-$n, m \ge 1$ olmak üzere $g \colon S^n \to S^m$ bir tek dönüşüm olsun. O zaman $g$, $\bar{g} \pi = \pi g$ olan bir $\bar{g} \colon \mathbb{R}P^n \to \mathbb{R}P^m$ dönüşümü indükler ve $\bar{g}^* \alpha_m = \alpha_n$'dir.
+$n, m \ge 1$ olmak üzere $g \colon S^n \to S^m$ tek dönüşüm olsun. O zaman $g$, $\bar{g} \pi = \pi g$ olan bir $\bar{g} \colon \mathbb{R}P^n \to \mathbb{R}P^m$ dönüşümü indükler ve $\bar{g}^* \alpha_m = \alpha_n$'dir.
 :::
 
 ::: proof
@@ -37,7 +37,7 @@ $\pi g$ dönüşümü $x$ ve $-x$'te aynı değeri alır, dolayısıyla $\mathbb
 :::
 
 ::: proof (@thm:cup-borsuk-ulam ispatı)
-*Madde 1.* $n = 1$ için bir $S^1 \to S^0 = \{ \pm 1 \}$ tek dönüşümü iki değeri de alır, oysa $S^1$ bağlantılıdır. $n \ge 2$ olsun ve $g \colon S^n \to S^{n-1}$ bir tek dönüşüm olsun. @lem:cup-odd-map gereğince $\bar{g}^* \alpha_{n-1} = \alpha_n$'dir. O zaman
+*Madde 1.* $n = 1$ için bir $S^1 \to S^0 = \{ \pm 1 \}$ tek dönüşümü iki değeri de alır, oysa $S^1$ bağlantılıdır. $n \ge 2$ olsun ve $g \colon S^n \to S^{n-1}$ tek dönüşüm olsun. @lem:cup-odd-map gereğince $\bar{g}^* \alpha_{n-1} = \alpha_n$'dir. O zaman
 $$ \alpha_n^{\, n} = \bar{g}^* (\alpha_{n-1}^{\, n}) = 0 , $$
 çünkü $\alpha_{n-1}^{\, n}$, $H^n(\mathbb{R}P^{n-1}; \mathbb{Z}/2) = 0$'dadır. Bu, @thm:cup-projective ile çelişir.
 

@@ -78,7 +78,7 @@ $\mathrm{Gr}(k, \mathbb{R}^n)$'nin boyutu $k(n - k)$'dır ve her $k$ indisli $I$
 ::: solution exr:smf-odd-powers
 $\psi_k$'nın tersi, $t$'nin işaretiyle gerçek $k$'ıncı köktür: $t \mapsto t^{1/k}$. Dolayısıyla $\psi_m \circ \psi_k^{-1}(t) = t^{m/k}$ olur ve $t$'nin işaretiyle okunur. $m/k$ bir tam sayı değilse bu dönüşüm $0$'da pürüzsüz değildir: mertebesi en çok $\lceil m/k \rceil$ olan bir türev $0$ yakınında sınırlı değildir. $m/k$, $1$'den büyük bir tam sayıysa dönüşüm pürüzsüzdür ama tersi $t^{k/m}$ pürüzsüz değildir. Dolayısıyla $\psi_k$ ve $\psi_m$ ancak ve ancak $k = m$ ise uyumludur.
 
-Yani haritalar sonsuz sayıda pürüzsüz yapı verir, her tek $k$ için bir maksimal atlas, ve hepsi birbirinden farklıdır. Bölüm 2, bunların her birinin $\psi_k$ dönüşümüyle $\mathbb{R}$'nin standart yapısına difeomorf olduğunu gösterir.
+Yani haritalar sonsuz sayıda pürüzsüz yapı verir, her $k$ tek sayısı için bir maksimal atlas, ve hepsi birbirinden farklıdır. Bölüm 2, bunların her birinin $\psi_k$ dönüşümüyle $\mathbb{R}$'nin standart yapısına difeomorf olduğunu gösterir.
 :::
 
 ::: solution exr:smf-stereo-sn

@@ -11,7 +11,7 @@ $y = x e^{-x}$ eğrisini parçalarından yola çıkarak çizin ve $x = -1, 0, 0.
 :::
 
 ::: exercise exr:rfc-sketch-rational {level=2}
-$y = \frac{x}{x^2 + 1}$ eğrisini çizin. Eğrinin tek olduğunu, iki uçta da 0'a yakınsadığını ve $|y| \le \frac12$ olduğunu, eşitliğin yalnızca $x = \pm 1$ için sağlandığını gösterin.
+$y = \frac{x}{x^2 + 1}$ eğrisini çizin. Fonksiyonun tek fonksiyon olduğunu, iki uçta da 0'a yakınsadığını ve $|y| \le \frac12$ olduğunu, eşitliğin yalnızca $x = \pm 1$ için sağlandığını gösterin.
 :::
 
 ::: exercise exr:rfc-domain-hunt {level=2}

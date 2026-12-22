@@ -28,7 +28,7 @@ Bir rastgele değişken yeni olaylar verir. “$X = 2$” olayı, $X(\omega) = 2
 $$ \{X = 2\} = \{\omega \in \Omega : X(\omega) = 2\}. $$
 Dört madenî para için bu, $\{\mathrm{TTYY}, \mathrm{TYTY}, \mathrm{TYYT}, \mathrm{YTTY}, \mathrm{YTYT}, \mathrm{YYTT}\}$ kümesidir. 2 tura içeren bir dizgi, 4 yerden 2 yer seçmektir. Bu yüzden kümenin $\binom{4}{2} = 6$ elemanı vardır ve $P(X = 2) = \frac{6}{16} = \frac{3}{8}$ olur.
 
-Aynı biçimde “$X \ge 3$” olayı $\{\omega : X(\omega) \ge 3\}$, “$X$ tektir” olayı ise $\{\omega : X(\omega) \text{ tek}\}$ kümesidir. Bir olasılıkta küme parantezlerini atarız ve $P(X = 2)$ ile $P(X \ge 3)$ yazarız.
+Aynı biçimde “$X \ge 3$” olayı $\{\omega : X(\omega) \ge 3\}$, “$X$ tek sayıdır” olayı ise $\{\omega : X(\omega) \text{ tek}\}$ kümesidir. Bir olasılıkta küme parantezlerini atarız ve $P(X = 2)$ ile $P(X \ge 3)$ yazarız.
 
 ::: example ex:rvr-sum (İki zarın toplamı)
 İki zarın toplamı $S$ için $S = 9$ olayı $\{(3, 6), (4, 5), (5, 4), (6, 3)\}$ kümesidir. Bu yüzden $P(S = 9) = \frac{4}{36} = \frac{1}{9}$ olur. $S \ge 11$ olayı $\{(5, 6), (6, 5), (6, 6)\}$ kümesidir. Bu yüzden $P(S \ge 11) = \frac{3}{36} = \frac{1}{12}$ olur.

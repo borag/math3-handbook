@@ -83,7 +83,7 @@ $S_n = 1 \cdot \left(4^n - 1\right)$ olduğu için, @prop:gsm-sums-rule ile $c =
 :::
 
 ::: solution exr:gsm-divides
-@prop:gsm-difference gereği $x - y$, $x^n - y^n$ sayısını böler. (a) $7 - 1 = 6$. (b) $11 - 4 = 7$. (c) Tek $n$ için $5^n + 1 = 5^n - (-1)^n$ olur ve $5 - (-1) = 6$ bunu böler.
+@prop:gsm-difference gereği $x - y$, $x^n - y^n$ sayısını böler. (a) $7 - 1 = 6$. (b) $11 - 4 = 7$. (c) $n$ tek sayı ise $5^n + 1 = 5^n - (-1)^n$ olur ve $5 - (-1) = 6$ bunu böler.
 :::
 
 ::: solution exr:gsm-pension

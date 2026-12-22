@@ -48,7 +48,7 @@ Ne zaman durabilirsiniz? Bir çarpan çiftinde bir çarpan küçüktür, öbür�
 
 Aynı düşünce 5 için de geçerlidir. 0 ya da 5 ile biten ve 5'ten büyük olan bir sayı 5'in katıdır, bu yüzden bileşiktir. Örneğin $35 = 5 \times 7$.
 
-::: pitfall pit:prime-odd (Tek olmak asal olmak demek değildir)
+::: pitfall pit:prime-odd (Tek sayı olmak asal olmak demek değildir)
 Ben, 9'un tek sayı olduğu için asal olduğunu söylüyor. Oysa $9 = 3 \times 3$: 9 karo, 3'erlik 3 satırdan oluşan bir kare yapar. Birçok tek sayı bileşiktir: 9, 15, 21, 25, 27 ve daha fazlası. Tek sayıların asal olup olmadığını anlamak için onları denemeniz gerekir.
 :::
 

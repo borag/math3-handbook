@@ -49,7 +49,7 @@ $$ \Big| \frac{u(\mathbf{a} + h\mathbf{e}_1) + u(\mathbf{a} - h\mathbf{e}_1) + u
 ::: proof
 $g(t) = u(\mathbf{a} + t\mathbf{e}_1)$ olsun. $n = 3$ ile @thm:taylor-lagrange gereğince öyle $\xi_1 \in (0, h)$ ve $\xi_2 \in (-h, 0)$ vardır ki
 $$ g(\pm h) = g(0) \pm g'(0) h + \tfrac12 g''(0) h^2 \pm \tfrac16 g'''(0) h^3 + \tfrac1{24} g''''(\xi_{1,2}) h^4 . $$
-$g(h) + g(-h)$ toplamında tek dereceli terimler birbirini götürür, dolayısıyla
+$g(h) + g(-h)$ toplamında derecesi tek sayı olan terimler birbirini götürür, dolayısıyla
 $$ g(h) + g(-h) - 2g(0) = h^2 g''(0) + \tfrac{1}{24} \big( g''''(\xi_1) + g''''(\xi_2) \big) h^4 . $$
 Burada $g''(0) = u_{xx}(\mathbf{a})$ ve $|g''''| \le M$ olduğundan, $h^2$'ye bölünce hata en çok $M h^2 / 12$ olur. Aynısı $\mathbf{e}_2$ yönünde $u_{yy}$ ile de geçerlidir. İki üst sınırı toplayın.
 :::

@@ -63,7 +63,7 @@ Bu alıştırma, @thm:cnum-torsion için Mazur teoremi (@thm:tors-mazur) üzerin
 :::
 
 ::: exercise exr:cnum-twist-count-proof {level=3}
-Bu alıştırma, @prop:cnum-twist-count için karakter toplamları kullanmayan ikinci bir ispat verir. $p$, $p \nmid n$ olan bir tek asal olsun ve $f(x) = x^3 - x$ alın. (a) $n \equiv m^2 \pmod p$ ise $E_n$ ve $E_1$ eğrilerinin $\mathbb{F}_p$ üzerinde izomorf olduğunu gösterin. (b) $n$, $p$ modülünde bir kare değilse, her $x \in \mathbb{F}_p$ için $y^2 = f(x)$ ve $ny^2 = f(x)$ denklemlerinin toplam 2 çözümü olduğunu gösterin. (c) (b) durumunda $\#E_1(\mathbb{F}_p) + \#E_n(\mathbb{F}_p) = 2p + 2$ olduğunu çıkarın ve ispatı bitirin.
+Bu alıştırma, @prop:cnum-twist-count için karakter toplamları kullanmayan ikinci bir ispat verir. $p$, $p \nmid n$ koşulunu sağlayan ve tek sayı olan bir asal olsun ve $f(x) = x^3 - x$ alın. (a) $n \equiv m^2 \pmod p$ ise $E_n$ ve $E_1$ eğrilerinin $\mathbb{F}_p$ üzerinde izomorf olduğunu gösterin. (b) $n$, $p$ modülünde bir kare değilse, her $x \in \mathbb{F}_p$ için $y^2 = f(x)$ ve $ny^2 = f(x)$ denklemlerinin toplam 2 çözümü olduğunu gösterin. (c) (b) durumunda $\#E_1(\mathbb{F}_p) + \#E_n(\mathbb{F}_p) = 2p + 2$ olduğunu çıkarın ve ispatı bitirin.
 :::
 
 ::: exercise exr:cnum-congruent-rank-proof {level=3}
@@ -77,7 +77,7 @@ Fermat'nın Diofantos VI.26 hakkındaki notu, kenarları tam sayı olan bir dik 
 ::: exercise exr:cnum-tunnell1983 {level=4 source=tunnell1983}
 Tunnell'in ispatı ağırlığı $3/2$ olan iki modüler form kullanır [@tunnell1983]. Bunlardan biri şu çarpımdır:
 $$ g = q \prod_{k \geq 1} (1 - q^{8k})(1 - q^{16k}) \sum_{m \in \mathbb{Z}} q^{2m^2} = \sum_{n \geq 1} g_n q^n . $$
-(a) Tek $n < 40$ için $g_n$ sayılarını çarpımdan hesaplayın ve $A(n) - 2B(n) = -2g_n$ olduğunu kontrol edin. (b) $q^{2m^2}$ yerine $q^{4m^2}$ koyun ve tek $n$ için $C(n) - 2D(n)$ ile bağıntıyı bulun. (c) Tunnell'in ana teoreminin ifadesini okuyun ve parçalarını @thm:cnum-tunnell teoreminin maddeleriyle eşleştirin.
+(a) $n < 40$ tek sayıları için $g_n$ sayılarını çarpımdan hesaplayın ve $A(n) - 2B(n) = -2g_n$ olduğunu kontrol edin. (b) $q^{2m^2}$ yerine $q^{4m^2}$ koyun ve $n$ tek sayıları için $C(n) - 2D(n)$ ile bağıntıyı bulun. (c) Tunnell'in ana teoreminin ifadesini okuyun ve parçalarını @thm:cnum-tunnell teoreminin maddeleriyle eşleştirin.
 :::
 
 ## Konuşalım

@@ -49,14 +49,14 @@ Aynı ispatlar bölümler için de işler. $g(x) \ne 0$ olan yerlerde $\frac fg$
 ## Polinomlar
 
 ::: proposition prop:eo-polynomial (Çift ve tek polinomlar)
-$x$'in her kuvvetinin üssü çift olan bir polinom, çift bir fonksiyondur. $x$'in her kuvvetinin üssü tek olan bir polinom, tek bir fonksiyondur.
+$x$'in her kuvvetinin üssü çift sayı olan bir polinom, çift fonksiyondur. $x$'in her kuvvetinin üssü tek sayı olan bir polinom, tek fonksiyondur.
 :::
 
 ::: proof
 Kısmın başındaki not ve 4. kural gereği, $n$ çift olmak üzere her $a x^n$ terimi çifttir. Çift fonksiyonların toplamı, 1. kural gereği çifttir. Tek durum, 2. kuralla aynı biçimde gösterilir. Sabit terim $a x^0$ biçimindedir ve $0$ üssü çifttir.
 :::
 
-Yani $x^6 - 2x^2 + 7$ çifttir, $4x^5 - x^3 + x$ ise tektir. Karşıtı da doğrudur: çift bir polinomun tek dereceli terimi yoktur. İspat için her $x$'te $0$ olan bir polinomun bütün katsayılarının $0$ olduğu bilgisi gerekir. Bölüm 8 bu bilgiyi ispatlar. Her iki türden terimi de içeren ve katsayıları sıfırdan farklı olan bir polinom ne çifttir ne de tektir.
+Yani $x^6 - 2x^2 + 7$ çifttir, $4x^5 - x^3 + x$ ise tektir. Karşıtı da doğrudur: çift bir polinomun, derecesi tek sayı olan terimi yoktur. İspat için her $x$'te $0$ olan bir polinomun bütün katsayılarının $0$ olduğu bilgisi gerekir. Bölüm 8 bu bilgiyi ispatlar. Her iki türden terimi de içeren ve katsayıları sıfırdan farklı olan bir polinom ne çifttir ne de tektir.
 
 ## Tek fonksiyonlarda işin yarısı
 
@@ -78,5 +78,5 @@ $f(x) = \frac{x}{x^2 + 1}$ fonksiyonunu çizin. $x \ge 0$ için fonksiyon $0$'da
 1. Her fonksiyonun çift mi, tek mi, yoksa ikisi de değil mi olduğuna karar verin: $x^7 - 3x$, $x^4 + x^2 - 1$, $x^5 + 1$, $\frac{x^2}{x^4 + 1}$, $\frac{x^3}{x^2 - 1}$.
 2. $f$ tek ve $g$ çift olsun. $f^2$ çift mi, tek mi? $f g^2$ çift mi, tek mi?
 3. $y = 2x^4 - x^2$ grafiğinin neden $y$ eksenine göre simetrik olduğunu açıklayın.
-4. $x^3 + a x^2 + x$ fonksiyonunun tek olduğu bütün $a$ sayılarını bulun.
+4. $x^3 + a x^2 + x$ fonksiyonunun tek fonksiyon olduğu bütün $a$ sayılarını bulun.
 :::

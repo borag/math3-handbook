@@ -31,7 +31,7 @@ ifadesinin iki terimi aynı işaretlidir ve $|qx - p| \geq |q_n x - p_n| + |q_{n
 Karşıtı da doğrudur: $x$'in her en iyi yaklaşımı bir yakınsayandır (@exr:cfr-best-converse). @fig:cfr-lattice-sail geometrik anlamı verir. $|qx - p|/\sqrt{1 + x^2}$ sayısı, $(q, p)$ kafes noktasının $p = xq$ doğrusuna uzaklığıdır. Yani en iyi yaklaşımlar, doğruya kendilerinden önceki bütün noktalardan daha çok yaklaşan kafes noktalarıdır.
 
 ::: figure fig:cfr-lattice-sail {fig=t1-cfr-lattice-sail width=0.6}
-$(q, p)$ kafes noktaları ve $p = \sqrt 2\, q$ doğrusu. Doğrunun altındaki noktaların dışbükey örtüsünün (mavi) köşeleri $(1, 1)$, $(5, 7)$, $(29, 41), \dots$ noktalarıdır, yani çift sıralı yakınsayanlardır. Üstteki noktaların örtüsünün (turkuaz) köşeleri $(2, 3)$, $(12, 17), \dots$ noktalarıdır, yani tek sıralı yakınsayanlardır.
+$(q, p)$ kafes noktaları ve $p = \sqrt 2\, q$ doğrusu. Doğrunun altındaki noktaların dışbükey örtüsünün (mavi) köşeleri $(1, 1)$, $(5, 7)$, $(29, 41), \dots$ noktalarıdır, yani çift sıralı yakınsayanlardır. Üstteki noktaların örtüsünün (turkuaz) köşeleri $(2, 3)$, $(12, 17), \dots$ noktalarıdır, yani sıra numarası tek sayı olan yakınsayanlardır.
 :::
 
 ## Dirichlet ve Legendre

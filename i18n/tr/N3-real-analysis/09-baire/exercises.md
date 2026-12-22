@@ -129,7 +129,7 @@ $R_n$, bir $x \in [0, 1 - \tfrac1n]$ noktasının her $h \in (0, \tfrac1n]$ içi
 $0 < a < 1$, $b > 1$ ve $ab > 1$ olsun, $W$, @eq:baire-weierstrass ile verilen fonksiyon olsun ve $\alpha = \log(1/a)/\log b$ olsun; böylece $0 < \alpha < 1$ olur.
 
 1. Bir $C$ sabiti için, her $x$ ve $0 < |h| \le 1$ olan her $h$ için $|W(x + h) - W(x)| \le C |h|^\alpha$ olduğunu gösterin. İpucu: seriyi $b^{-m} \le |h| < b^{1-m}$ koşulunu sağlayan $m$ indisinde ikiye ayırın ve $k < m$ olan terimler için ortalama değer teoremini kullanın.
-2. $b$, $ab > 1 + \tfrac{3\pi}{2}$ koşulunu sağlayan bir tek tam sayı olsun. @prop:baire-weierstrass-function önermesinin ispatındaki $y_m$ noktalarını kullanarak, hiçbir $x$ ve hiçbir $\beta > \alpha$ için, $x$'e yakın her $t$ için geçerli bir $|W(t) - W(x)| \le C |t - x|^\beta$ sınırı bulunmadığını gösterin.
+2. $b$, $ab > 1 + \tfrac{3\pi}{2}$ koşulunu sağlayan tek sayı olan bir tam sayı olsun. @prop:baire-weierstrass-function önermesinin ispatındaki $y_m$ noktalarını kullanarak, hiçbir $x$ ve hiçbir $\beta > \alpha$ için, $x$'e yakın her $t$ için geçerli bir $|W(t) - W(x)| \le C |t - x|^\beta$ sınırı bulunmadığını gösterin.
 :::
 
 ::: exercise exr:baire-class-one-closed {level=4 source=baire1899}

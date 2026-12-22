@@ -115,11 +115,11 @@ $x^2 + 4x + 3$, $x^2 + 4x + 4$ ve $x^2 + 4x + 5$ ifadelerinden hangileri, $p$ ve
 :::
 
 ::: exercise exr:fac-fermat {level=4 source=oconnor2018p}
-Pierre de Fermat büyük sayıları çarpanlarına ayırmak için bir yöntem geliştirdi. Bu türden bir yöntem iki kare farkını kullanır. Tek bir $N$ sayısını çarpanlarına ayırmak için $N$'nin üstündeki $a^2$ karelerini sırayla deneyin; $a^2 - N$ bir $b^2$ karesi olunca durun. O zaman $N = (a - b)(a + b)$ olur.
+Pierre de Fermat büyük sayıları çarpanlarına ayırmak için bir yöntem geliştirdi. Bu türden bir yöntem iki kare farkını kullanır. Bir $N$ tek sayısını çarpanlarına ayırmak için $N$'nin üstündeki $a^2$ karelerini sırayla deneyin; $a^2 - N$ bir $b^2$ karesi olunca durun. O zaman $N = (a - b)(a + b)$ olur.
 
 (a) Bu yöntemle $8051$ ve $5959$ sayılarını çarpanlarına ayırın.
 
-(b) $N = mn$ olsun; burada $m \ge n \ge 1$ tek tam sayılardır. $N = a^2 - b^2$, $a + b = m$ ve $a - b = n$ olacak şekilde $a$ ve $b$ tam sayılarını bulun. Demek ki yöntem, bir tek sayının bütün çarpanlara ayrılışlarını bulur.
+(b) $N = mn$ olsun; burada $m \ge n \ge 1$ tek tam sayılardır. $N = a^2 - b^2$, $a + b = m$ ve $a - b = n$ olacak şekilde $a$ ve $b$ tam sayılarını bulun. Demek ki yöntem, tek sayının bütün çarpanlara ayrılışlarını bulur.
 
 (c) İki çarpan birbirine yakın olduğunda yöntem çarpanlara ayrılışı neden çabuk bulur?
 :::

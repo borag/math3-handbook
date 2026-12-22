@@ -100,7 +100,7 @@ reviewed_by: ""
 ::: solution exr:imu-errors
 1. İki çarpanın işareti aynı, bu yüzden çarpım pozitiftir: $(-3) \times (-4) = 12$.
 2. Bu bir çarpım değil, toplamdır. Leo çarpma yaptı. Doğru cevap $-2 + (-5) = -7$.
-3. Üç negatif çarpan var. Bu sayı tek olduğu için çarpım negatiftir: $-6$.
+3. Üç negatif çarpan var. 3 tek sayı olduğu için çarpım negatiftir: $-6$.
 :::
 
 ::: solution exr:imu-patterns
@@ -161,6 +161,6 @@ $(-1) \times (1 + (-1))$ ifadesini iki yolla hesaplayın: önce parantezi, sonra
 
 ::: solution exr:imu-long-product
 1. 10 negatif çarpan var. Bu sayı çift olduğu için çarpım pozitiftir.
-2. 11 negatif çarpan var. Bu sayı tek olduğu için çarpım negatiftir.
+2. 11 negatif çarpan var. 11 tek sayı olduğu için çarpım negatiftir.
 3. 100 negatif çarpan var. Bu sayı çifttir. Her $(-1) \times (-1)$ ikilisi 1 verir, bu yüzden çarpım 1'dir.
 :::

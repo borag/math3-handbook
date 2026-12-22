@@ -105,7 +105,7 @@ $M = 4ab - 1$ olsun. $4ab \equiv 1$ olduğundan $4b(4a^2 - 1) = 4a \cdot 4ab - 4
 :::
 
 ::: solution exr:oly-pq
-Cevap $(2, 2)$, $(2, 3)$ ve $(3, 2)$'dir. $p = 2$ ve $q$ tek sayı ise $2^q \equiv 2 \pmod q$, yani $q \mid 4 + 2 = 6$ ve $q = 3$. $p = q$ tek ise $p^2 \mid 2^{p+1}$ imkânsızdır. $p \neq q$ tek sayılar olsun. $q$ modülünde $2^p + 2 \equiv 0$, yani $2^{p-1} \equiv -1$. @exr:oly-n-divides-2n-plus-2 alıştırmasındaki gibi, 2'nin $q$ modülündeki mertebesi $v_2(q - 1) > v_2(p - 1)$ olduğunu gösterir. Aynı biçimde $v_2(p - 1) > v_2(q - 1)$ bulunur; bu bir çelişkidir.
+Cevap $(2, 2)$, $(2, 3)$ ve $(3, 2)$'dir. $p = 2$ ve $q$ tek sayı ise $2^q \equiv 2 \pmod q$, yani $q \mid 4 + 2 = 6$ ve $q = 3$. $p = q$ tek sayı ise $p^2 \mid 2^{p+1}$ imkânsızdır. $p \neq q$ tek sayılar olsun. $q$ modülünde $2^p + 2 \equiv 0$, yani $2^{p-1} \equiv -1$. @exr:oly-n-divides-2n-plus-2 alıştırmasındaki gibi, 2'nin $q$ modülündeki mertebesi $v_2(q - 1) > v_2(p - 1)$ olduğunu gösterir. Aynı biçimde $v_2(p - 1) > v_2(q - 1)$ bulunur; bu bir çelişkidir.
 :::
 
 ::: solution exr:oly-zsigmondy-source

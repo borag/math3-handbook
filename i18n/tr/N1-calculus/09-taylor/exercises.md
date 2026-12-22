@@ -84,7 +84,7 @@ $n \ge 2$ olsun. $f$, $c$ noktasını içeren bir açık aralıkta $n - 1$ kez t
 
 1. $n$ çift ve $f^{(n)}(c) > 0$ ise $f$'nin $c$ noktasında kesin bir yerel minimumu olduğunu ispatlayın.
 2. $n$ çift ve $f^{(n)}(c) < 0$ ise $f$'nin $c$ noktasında kesin bir yerel maksimumu olduğunu ispatlayın.
-3. $n$ tek ise $f$'nin $c$ noktasında yerel ekstremumu olmadığını ispatlayın.
+3. $n$ tek sayı ise $f$'nin $c$ noktasında yerel ekstremumu olmadığını ispatlayın.
 4. Testi 0 noktasında $x^5 - x^4$ ve $x^3 + x^5$ fonksiyonlarına uygulayın.
 :::
 

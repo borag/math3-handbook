@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Euler 1736'da, tek dereceli en çok iki köşesi olan bağlantılı bir çoklu çizgenin bütün ayrıtlarından geçen bir patikası olduğunu söyledi ama bunu ispatlamadı [@euler1741]. İspatı, kapalı patikaları birbirine ekleyerek Hierholzer verdi. Hierholzer 1871'de öldü ve meslektaşı Wiener makaleyi 1873'te, bir konuşmadan aklında kalanlara dayanarak yazdı [@hierholzer1873].
+Euler 1736'da, derecesi tek sayı olan en çok iki köşesi olan bağlantılı bir çoklu çizgenin bütün ayrıtlarından geçen bir patikası olduğunu söyledi ama bunu ispatlamadı [@euler1741]. İspatı, kapalı patikaları birbirine ekleyerek Hierholzer verdi. Hierholzer 1871'de öldü ve meslektaşı Wiener makaleyi 1873'te, bir konuşmadan aklında kalanlara dayanarak yazdı [@hierholzer1873].
 
 Hamilton, İkosyen oyununu 1857'de icat etti. Kirkman, Hamilton'dan bir yıl önce, 1855'te bütün çokyüzlülerde böyle döngülerin bulunup bulunmadığını sormuştu [@kirkman1856]. Dirac derece koşulunu 1952'de ispatladı [@dirac1952], Ore ise onu 1960'ta köşe ikilileri üzerine kurulu bir koşulla değiştirdi [@ore1960]. Bondy ve Chvátal 1976'da kapanışı buldu [@bondy1976] ve daha eski birçok koşul ondan çıkar. Karp, 1972'de Hamilton döngüsü problemini ilk NP-tam problemleri arasında sıraladı.
 

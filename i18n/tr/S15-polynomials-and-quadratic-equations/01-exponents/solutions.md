@@ -127,7 +127,7 @@ $2^{n+1}$ sayısının son rakamı yalnızca $2^n$ sayısının son rakamına ba
 
 (b) $2026 = 4 \cdot 506 + 2$, bu yüzden $2^{2026}$, $2^2$ gibi 4 ile biter. 3'ün kuvvetleri $3, 9, 7, 1$ ile biter ve $100 = 4 \cdot 25$ olduğundan $3^{100}$ sayısı 1 ile biter.
 
-(c) 7'nin kuvvetleri $7, 9, 3, 1$ ile biter ve $7 = 4 + 3$ olduğundan $7^7$ sayısı 3 ile biter. 9'un kuvvetleri $9, 1$ ile biter ve 99 tek olduğundan $9^{99}$ sayısı 9 ile biter.
+(c) 7'nin kuvvetleri $7, 9, 3, 1$ ile biter ve $7 = 4 + 3$ olduğundan $7^7$ sayısı 3 ile biter. 9'un kuvvetleri $9, 1$ ile biter ve 99 tek sayı olduğundan $9^{99}$ sayısı 9 ile biter.
 :::
 
 ::: hint exr:exp-compare-big

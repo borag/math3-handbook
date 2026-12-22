@@ -17,7 +17,7 @@ Bu test, bu kitabın F1 İspatlar ve A1 Doğrusal Cebir kitaplarından kullandı
 
 ## İspatlar ve tümevarım
 
-3. Tek olan bir tam sayının karesinin de tek sayı olduğunu ispatlayın.
+3. Tek sayı olan bir tam sayının karesinin de tek sayı olduğunu ispatlayın.
 4. Her $n \ge 1$ doğal sayısı için $1 + 3 + 5 + \dots + (2n - 1) = n^2$ olduğunu tümevarımla ispatlayın.
 5. Faktöriyel, $0! = 1$ ve $(n + 1)! = (n + 1) \cdot n!$ ile tanımlanır. Bu tanımdan $4!$ değerini adım adım hesaplayın. F1'in hangi teoremi, böyle bir tanımın doğal sayılar üzerinde tek bir fonksiyon verdiğini söyler?
 

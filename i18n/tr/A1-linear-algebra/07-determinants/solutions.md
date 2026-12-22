@@ -111,7 +111,7 @@ $\begin{bmatrix} I & 0 \\ 0 & D \end{bmatrix} \begin{bmatrix} A & B \\ 0 & I \en
 :::
 
 ::: solution exr:scalar-multiple
-$cA$ matrisinin satırları $c\mathbf{r}_1, \dots, c\mathbf{r}_n$'dir. 1. kural, $n$ satırın her birinden $c$ çarpanını dışarı alır, bu yüzden $\det(cA) = c^n \det A$ olur. $c = -1$ ve tek $n$ için $(-1)^n = -1$'dir. $n = 2$ için $A = I$ alınırsa $\det(-I) = 1 = \det I$ olur.
+$cA$ matrisinin satırları $c\mathbf{r}_1, \dots, c\mathbf{r}_n$'dir. 1. kural, $n$ satırın her birinden $c$ çarpanını dışarı alır, bu yüzden $\det(cA) = c^n \det A$ olur. $c = -1$ ve $n$ tek sayı ise $(-1)^n = -1$'dir. $n = 2$ için $A = I$ alınırsa $\det(-I) = 1 = \det I$ olur.
 :::
 
 ::: solution exr:inverse-adjugate

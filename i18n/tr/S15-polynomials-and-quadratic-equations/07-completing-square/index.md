@@ -29,7 +29,7 @@ Bu bölüm, çarpanlarına ayırma ile genel formül arasındaki köprüdür. K�
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 1. $(x + h)^2 = k$ biçimindeki bir denklemi çözmek ve $k$'nin işaretinden denklemin iki, bir ya da hiç çözümünün olup olmadığını söylemek;
-2. $x^2 + bx + c$ ifadesini, bir resimle ve cebirle, $b$ tek olduğunda da tam kareye tamamlamak;
+2. $x^2 + bx + c$ ifadesini, bir resimle ve cebirle, $b$ tek sayı olduğunda da tam kareye tamamlamak;
 3. $ax^2 + bx + c$ ifadesini $a(x - h)^2 + k$ biçiminde yazmak ve $h$ ile $k$'nin tek olduğunu ispatlamak;
 4. her ikinci dereceden denklemi tam kareye tamamlayarak çözmek ve her adımın neden aynı çözümleri koruduğunu açıklamak;
 5. bir ikinci dereceden polinomun en küçük ya da en büyük değerini tam kareye tamamlanmış biçiminden bulmak.

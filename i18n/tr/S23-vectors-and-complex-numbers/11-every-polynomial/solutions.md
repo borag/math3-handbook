@@ -74,7 +74,7 @@ $$ x^6 - 1 = (x - 1)(x + 1)(x^2 + x + 1)(x^2 - x + 1). $$
 ::: solution exr:fta-odd
 (a) $x^4 + 1$ ya da $(x^2 + 1)^2$.
 
-(b) @cor:fta-real-factors gereğince $5$, $x - r$ çarpanlarının sayısı ile ikinci dereceden çarpanların sayısının iki katının toplamıdır. Yani $x - r$ çarpanlarının sayısı tektir: $1$, $3$ ya da $5$. Her $x - r$ çarpanı katlılığıyla sayılan bir gerçek kök verir, ikinci dereceden çarpanlar ise vermez.
+(b) @cor:fta-real-factors gereğince $5$, $x - r$ çarpanlarının sayısı ile ikinci dereceden çarpanların sayısının iki katının toplamıdır. Yani $x - r$ çarpanlarının sayısı tek sayıdır: $1$, $3$ ya da $5$. Her $x - r$ çarpanı katlılığıyla sayılan bir gerçek kök verir, ikinci dereceden çarpanlar ise vermez.
 :::
 
 ::: solution exr:fta-symmetric

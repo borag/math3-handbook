@@ -78,7 +78,7 @@ Yılan lemması: tam satırların bir dönüşümü, dikey dönüşümlerin çek
 
 Üç örnek verelim.
 
-1. *Çarpma.* İki satır da $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ olsun ve her dikey dönüşüm bir $n$ tek tam sayısıyla çarpma olsun. $\mathbb{Z}/2$ üzerinde bu dönüşüm $1$'dir ve altı gruptan $\operatorname{coker} a = \operatorname{coker} b = \mathbb{Z}/n$ dışındakilerin hepsi sıfırdır. Dizi, $\mathbb{Z}/n \to \mathbb{Z}/n$'nin bir izomorfizma olduğunu söyler ve bu, $n$ modülünde tersinir olan $2$ ile çarpmadır.
+1. *Çarpma.* İki satır da $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ olsun ve her dikey dönüşüm bir $n$ tek sayısıyla çarpma olsun. $\mathbb{Z}/2$ üzerinde bu dönüşüm $1$'dir ve altı gruptan $\operatorname{coker} a = \operatorname{coker} b = \mathbb{Z}/n$ dışındakilerin hepsi sıfırdır. Dizi, $\mathbb{Z}/n \to \mathbb{Z}/n$'nin bir izomorfizma olduğunu söyler ve bu, $n$ modülünde tersinir olan $2$ ile çarpmadır.
 2. *$6$ modülünde tam sayılar.* `TestSnakeZ6` testinde iki satır da $0 \to \mathbb{Z}/2 \to \mathbb{Z}/6 \to \mathbb{Z}/3 \to 0$'dır ve her dikey dönüşüm $k$ ile çarpmadır. $k = 2$ için altı grubun mertebeleri $2, 2, 1, 2, 2, 1$, $k = 3$ için $1, 3, 3, 1, 3, 3$'tür.
 3. *Mertebeler.* $0$ ile başlayıp $0$ ile biten, sonlu gruplardan oluşan bir tam dizide mertebelerin almaşık çarpımı $1$'dir. Sonlu grupların kısa tam satırları için altı terimli dizi $0$ ile başlar ve $0$ ile biter. Demek ki $|\operatorname{coker} b| / |\ker b|$ oranı, $a$ ve $c$ için olan aynı oranların çarpımıdır.
 

@@ -19,13 +19,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:irr-proof
-1. Tek, çünkü 15 tektir. Bu, @prop:irr-odd-square önermesidir.
+1. Tek, çünkü 15 tek sayıdır. Bu, @prop:irr-odd-square önermesidir.
 2. Her kesrin, değeri aynı olan bir en sade biçimi vardır: pay ile paydayı en büyük ortak bölenlerine bölün. Bu yüzden $\sqrt{2}$ bir kesirse, en sade biçimde de bir kesirdir.
 3. $2q - p = 7$ ve $p - q = 5$. O zaman $(2q - p)^2 = 49$ ve $2(p - q)^2 = 50$. Bunlar eşit değildir, çünkü $17^2 = 289$ sayısı $2 \cdot 12^2 = 288$ sayısına eşit değildir. Resim, eşit alanları yalnızca kesin bir çözüm için verir.
 :::
 
 ::: answer chk:irr-other-roots
-1. $\sqrt{49} = 7$ ve $\sqrt{121} = 11$ rasyoneldir. $\sqrt{50}$ ve $\sqrt{200}$ irrasyoneldir, çünkü $50 = 2 \cdot 5^2$ ve $200 = 2^3 \cdot 5^2$ sayılarında 2'nin üssü tektir.
+1. $\sqrt{49} = 7$ ve $\sqrt{121} = 11$ rasyoneldir. $\sqrt{50}$ ve $\sqrt{200}$ irrasyoneldir, çünkü $50 = 2 \cdot 5^2$ ve $200 = 2^3 \cdot 5^2$ sayılarında 2'nin üssü tek sayıdır.
 2. İrrasyoneldir. $\sqrt{3}$ sayısı @thm:irr-whole-root ile irrasyoneldir ve 5 rasyoneldir, bu yüzden $5 + \sqrt{3}$ sayısı @prop:irr-sum ile irrasyoneldir.
 3. $\sqrt{3}$ ve $\sqrt{3}$. Başka bir çift $\sqrt{6}$ ve $\frac{\sqrt{6}}{2}$ çiftidir, çünkü $\sqrt{6} \cdot \sqrt{6} = 6$.
 :::
@@ -51,7 +51,7 @@ reviewed_by: ""
 2. İrrasyonel: 26 bir kare sayı değildir.
 3. Rasyonel: $\sqrt{0.36} = 0.6$.
 4. Rasyonel: bir kesirdir.
-5. İrrasyonel: $8 = 2^3$ sayısında üs tektir.
+5. İrrasyonel: $8 = 2^3$ sayısında üs tek sayıdır.
 6. İrrasyonel: $\sqrt{5}$ irrasyoneldir, bu yüzden $2 + \sqrt{5}$ sayısı @prop:irr-sum ile irrasyoneldir.
 :::
 
@@ -72,7 +72,7 @@ Her doğal sayı $3k$, $3k + 1$ ya da $3k + 2$ biçimindedir. Kareleri $(3k + 1)
 :::
 
 ::: solution exr:irr-factors
-$12 = 2^2 \cdot 3$, $48 = 2^4 \cdot 3$, $50 = 2 \cdot 5^2$ ve $1000 = 2^3 \cdot 5^3$ sayılarında tek üsler vardır, bu yüzden kökleri irrasyoneldir. $225 = 3^2 \cdot 5^2$ ve $1764 = 2^2 \cdot 3^2 \cdot 7^2$ sayılarında yalnızca çift üsler vardır, bu yüzden $\sqrt{225} = 15$ ve $\sqrt{1764} = 2 \cdot 3 \cdot 7 = 42$ rasyoneldir.
+$12 = 2^2 \cdot 3$, $48 = 2^4 \cdot 3$, $50 = 2 \cdot 5^2$ ve $1000 = 2^3 \cdot 5^3$ sayılarında tek sayı olan üsler vardır, bu yüzden kökleri irrasyoneldir. $225 = 3^2 \cdot 5^2$ ve $1764 = 2^2 \cdot 3^2 \cdot 7^2$ sayılarında yalnızca çift üsler vardır, bu yüzden $\sqrt{225} = 15$ ve $\sqrt{1764} = 2 \cdot 3 \cdot 7 = 42$ rasyoneldir.
 :::
 
 ::: solution exr:irr-half
@@ -104,11 +104,11 @@ $(p + 2q)^2 - 2(p + q)^2 = p^2 + 4pq + 4q^2 - 2p^2 - 4pq - 2q^2 = -(p^2 - 2q^2)$
 :::
 
 ::: hint exr:irr-cube-root
-@thm:irr-root-two ispatını $p^3 = 2q^3$ ile izleyin. Tek sayının küpü tektir.
+@thm:irr-root-two ispatını $p^3 = 2q^3$ ile izleyin. Tek sayının küpü tek sayıdır.
 :::
 
 ::: solution exr:irr-cube-root
-$\frac{p}{q}$ en sade biçimde olsun ve $\left(\frac{p}{q}\right)^3 = 2$ olsun. O zaman $p^3 = 2q^3$, bu yüzden $p^3$ çifttir. Tek sayının küpü üç tek sayının çarpımıdır, bu yüzden tektir. Demek ki $p$ çifttir, $p = 2m$. Sonra $8m^3 = 2q^3$, yani $q^3 = 4m^3$ çifttir ve $q$ da çifttir. Bu, en sade biçimle çelişir.
+$\frac{p}{q}$ en sade biçimde olsun ve $\left(\frac{p}{q}\right)^3 = 2$ olsun. O zaman $p^3 = 2q^3$, bu yüzden $p^3$ çifttir. Tek sayının küpü üç tek sayının çarpımıdır, bu yüzden tek sayıdır. Demek ki $p$ çifttir, $p = 2m$. Sonra $8m^3 = 2q^3$, yani $q^3 = 4m^3$ çifttir ve $q$ da çifttir. Bu, en sade biçimle çelişir.
 :::
 
 ::: hint exr:irr-two-roots

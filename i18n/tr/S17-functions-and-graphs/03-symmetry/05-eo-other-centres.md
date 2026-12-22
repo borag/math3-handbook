@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$y = x^2 - 4x + 1$ parabolü çift değildir ama bir ayna doğrusu vardır: ekseni, yani $x = 2$ doğrusu. $y = x^3 - 6x^2 + 9x - 4$ kübiği tek değildir ama bir merkezi vardır: yarım dönüşün grafiği kendi üzerine gönderdiği bir nokta. Bu kısımda böyle ayna doğrularını ve merkezleri buluyoruz. Fikir, grafiği Bölüm 2'deki gibi, ayna doğrusu $y$ eksenine ya da merkez orijine gelene kadar taşımaktır.
+$y = x^2 - 4x + 1$ parabolü çift değildir ama bir ayna doğrusu vardır: ekseni, yani $x = 2$ doğrusu. $y = x^3 - 6x^2 + 9x - 4$ kübiği tek fonksiyon değildir ama bir merkezi vardır: yarım dönüşün grafiği kendi üzerine gönderdiği bir nokta. Bu kısımda böyle ayna doğrularını ve merkezleri buluyoruz. Fikir, grafiği Bölüm 2'deki gibi, ayna doğrusu $y$ eksenine ya da merkez orijine gelene kadar taşımaktır.
 
 ## Düşey bir ayna doğrusu
 
@@ -45,11 +45,11 @@ $f$ bir fonksiyon ve $(m, c)$ bir nokta olsun. $m + t$ tanım kümesinde olduğu
 
 1. $f$'nin grafiği $(m, c)$ noktasına göre simetriktir.
 2. $m + t$ tanım kümesinde olan her $t$ için $f(m - t) + f(m + t) = 2c$.
-3. $g(t) = f(t + m) - c$ fonksiyonu tektir.
+3. $g(t) = f(t + m) - c$ tek fonksiyondur.
 :::
 
 ::: proof
-Üçüncü ifade, böyle her $t$ için $f(-t + m) - c = -\big(f(t + m) - c\big)$ der, yani $f(m - t) + f(m + t) = 2c$. Bu 2. ifadedir. $g$'nin grafiği, $f$'nin grafiğinin $m$ birim sola ve $c$ birim aşağı taşınmış hâlidir (@prop:tr-shifts-commute). Bu taşıma $(m, c)$ noktasını orijine gönderir ve $(m, c)$ noktasına göre simetrik olan nokta çiftlerini orijine göre simetrik çiftlere gönderir. Bu yüzden 1. ifade $f$ için ancak ve ancak $g$'nin grafiği orijine göre simetrikse doğrudur. @thm:eo-odd-graph uyarınca bu, ancak ve ancak $g$ tekse olur.
+Üçüncü ifade, böyle her $t$ için $f(-t + m) - c = -\big(f(t + m) - c\big)$ der, yani $f(m - t) + f(m + t) = 2c$. Bu 2. ifadedir. $g$'nin grafiği, $f$'nin grafiğinin $m$ birim sola ve $c$ birim aşağı taşınmış hâlidir (@prop:tr-shifts-commute). Bu taşıma $(m, c)$ noktasını orijine gönderir ve $(m, c)$ noktasına göre simetrik olan nokta çiftlerini orijine göre simetrik çiftlere gönderir. Bu yüzden 1. ifade $f$ için ancak ve ancak $g$'nin grafiği orijine göre simetrikse doğrudur. @thm:eo-odd-graph uyarınca bu, ancak ve ancak $g$ tek fonksiyonsa olur.
 :::
 
 İkinci ifadenin bir resmi vardır. $(m, c)$ noktası, $(m - t, f(m - t))$ noktasından $(m + t, f(m + t))$ noktasına giden doğru parçasının orta noktasıdır. İki yüksekliğin ortalaması $c$'dir.
@@ -63,7 +63,7 @@ $f(x) = x^3 + px^2 + qx + r$ olsun ve $m = -\frac p3$ alalım. O zaman $f$'nin g
 ::: proof
 $f(t + m)$ ifadesini açın:
 $$ (t + m)^3 + p(t + m)^2 + q(t + m) + r = t^3 + (3m + p)t^2 + (3m^2 + 2pm + q)t + (m^3 + pm^2 + qm + r). $$
-$m = -\frac p3$ iken $t^2$'nin katsayısı $3m + p$ sıfırdır. Sabit terim $f(m)$'dir. Bu yüzden $k = 3m^2 + 2pm + q$ sayısı için $f(t + m) - f(m) = t^3 + kt$ olur. Bu polinom tektir (@prop:eo-polynomial). @thm:eo-centre uyarınca grafik $(m, f(m))$ noktasına göre simetriktir.
+$m = -\frac p3$ iken $t^2$'nin katsayısı $3m + p$ sıfırdır. Sabit terim $f(m)$'dir. Bu yüzden $k = 3m^2 + 2pm + q$ sayısı için $f(t + m) - f(m) = t^3 + kt$ olur. Bu polinom tek fonksiyondur (@prop:eo-polynomial). @thm:eo-centre uyarınca grafik $(m, f(m))$ noktasına göre simetriktir.
 :::
 
 ::: example ex:eo-cubic-centre
@@ -75,7 +75,7 @@ $y = x^3 - 6x^2 + 9x - 4$ kübiği $(2, -2)$ noktasına göre simetriktir. $(0, 
 :::
 
 ::: example ex:eo-fraction-centre
-Bölüm 2'de $\frac{x + 1}{x - 2} = 1 + \frac{3}{x - 2}$ yazmıştık. $m = 2$ ve $c = 1$ ile $g(t) = \frac{3}{t}$ fonksiyonu tektir. Demek ki $\frac{x + 1}{x - 2}$ grafiği $(2, 1)$ noktasına göre simetriktir. Bu nokta grafiğin üzerinde değildir: grafiğin yaklaştığı $x = 2$ ve $y = 1$ doğrularının kesişme noktasıdır.
+Bölüm 2'de $\frac{x + 1}{x - 2} = 1 + \frac{3}{x - 2}$ yazmıştık. $m = 2$ ve $c = 1$ ile $g(t) = \frac{3}{t}$ tek fonksiyondur. Demek ki $\frac{x + 1}{x - 2}$ grafiği $(2, 1)$ noktasına göre simetriktir. Bu nokta grafiğin üzerinde değildir: grafiğin yaklaştığı $x = 2$ ve $y = 1$ doğrularının kesişme noktasıdır.
 :::
 
 ::: pitfall pit:eo-centre-on-graph (Merkezin grafik üzerinde olması gerekmez)

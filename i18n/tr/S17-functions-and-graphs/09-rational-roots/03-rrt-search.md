@@ -46,7 +46,7 @@ $f$, sıfır polinomu olmayan bir polinom olsun.
 (b) $g(x) = f(-x)$ olsun. (a) uyarınca $g$'nin pozitif kökü yoktur. $b < 0$ sayısı $f$'nin kökü olsaydı $g(-b) = f(b) = 0$ olurdu ve $-b > 0$, $g$'nin pozitif kökü olurdu.
 :::
 
-$f(-x)$'i bulmak için tek dereceli kuvvetlerin her katsayısının işaretini değiştirin. Örneğin $f(x) = 6x^3 - 11x^2 + 6x - 1$ ise $f(-x)$ şudur:
+$f(-x)$'i bulmak için derecesi tek sayı olan kuvvetlerin her katsayısının işaretini değiştirin. Örneğin $f(x) = 6x^3 - 11x^2 + 6x - 1$ ise $f(-x)$ şudur:
 $$ f(-x) = -6x^3 - 11x^2 - 6x - 1. $$
 Burada bütün katsayılar negatiftir. Bu yüzden $-f(-x)$'in negatif katsayısı yoktur ve kökleri $f(-x)$'in kökleriyle aynıdır. Böylece $f$'nin negatif kökü yoktur. Genel olarak, katsayıların işaretleri baş katsayıdan sabit terime kadar sırayla değişiyorsa ve hiçbir katsayı 0 değilse $f$'nin negatif kökü yoktur.
 

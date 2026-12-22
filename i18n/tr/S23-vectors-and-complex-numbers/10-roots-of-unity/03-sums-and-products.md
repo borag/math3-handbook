@@ -68,7 +68,7 @@ $n \ge 1$ olsun. $n$ farklı $n$. dereceden birim kökün çarpımı $(-1)^{n - 
 :::
 
 ::: proof
-@thm:uni-roots-of-unity gereğince çarpım $\omega^0\,\omega^1 \cdots \omega^{n - 1} = \omega^{0 + 1 + \dots + (n - 1)} = \omega^{n(n - 1)/2}$ olur. $n$ tek ise $\frac{n - 1}{2}$ bir doğal sayıdır ve $\omega^{n(n - 1)/2} = (\omega^n)^{(n - 1)/2} = 1 = (-1)^{n - 1}$ olur. $n$ çift ise $\omega^{n/2} = \cos\pi + i\sin\pi = -1$ ve $\omega^{n(n - 1)/2} = (\omega^{n/2})^{n - 1} = (-1)^{n - 1}$ olur.
+@thm:uni-roots-of-unity gereğince çarpım $\omega^0\,\omega^1 \cdots \omega^{n - 1} = \omega^{0 + 1 + \dots + (n - 1)} = \omega^{n(n - 1)/2}$ olur. $n$ tek sayı ise $\frac{n - 1}{2}$ bir doğal sayıdır ve $\omega^{n(n - 1)/2} = (\omega^n)^{(n - 1)/2} = 1 = (-1)^{n - 1}$ olur. $n$ çift ise $\omega^{n/2} = \cos\pi + i\sin\pi = -1$ ve $\omega^{n(n - 1)/2} = (\omega^{n/2})^{n - 1} = (-1)^{n - 1}$ olur.
 :::
 
 ::: lean prop:uni-product

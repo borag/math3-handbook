@@ -86,7 +86,7 @@ Uzun kenar $w + 3$'tür. Çevre $2(w + (w + 3))$ olur. $w = 5$ için: uzun kenar
 :::
 
 ::: solution exr:wri-even-plus-odd
-Çift sayıyı $2a$, tek sayıyı da $2b + 1$ olarak yazın; burada $a$ ve $b$ tam sayıdır. Toplam $2a + 2b + 1$ olur. İkililer $2a + 2b = 2(a + b)$ verir ve bir pul arta kalır. Böylece toplam $2(a + b) + 1$ olur; bu, bir tam sayının 2 katının 1 fazlasıdır. Toplam tektir.
+Çift sayıyı $2a$, tek sayıyı da $2b + 1$ olarak yazın; burada $a$ ve $b$ tam sayıdır. Toplam $2a + 2b + 1$ olur. İkililer $2a + 2b = 2(a + b)$ verir ve bir pul arta kalır. Böylece toplam $2(a + b) + 1$ olur; bu, bir tam sayının 2 katının 1 fazlasıdır. Toplam tek sayıdır.
 :::
 
 ::: solution exr:wri-fix-proof
@@ -102,7 +102,7 @@ Toplamı 3'e bölün. Sonuç ortadaki sayıdır, bu yüzden sayılar sonucun bir
 :::
 
 ::: solution exr:wri-three-odd
-Toplam tektir. Üç tek sayıyı $2a + 1$, $2b + 1$ ve $2c + 1$ olarak yazın; burada $a$, $b$ ve $c$ tam sayıdır. İkililer $2a + 2b + 2c$ verir. Tek başına duran üç puldan ikisi bir ikili daha oluşturur ve bir pul arta kalır. Böylece toplam $2(a + b + c + 1) + 1$ olur. Bu, bir tam sayının 2 katının 1 fazlasıdır, yani tektir. Kontrol: $1 + 3 + 5 = 9$.
+Toplam tek sayıdır. Üç tek sayıyı $2a + 1$, $2b + 1$ ve $2c + 1$ olarak yazın; burada $a$, $b$ ve $c$ tam sayıdır. İkililer $2a + 2b + 2c$ verir. Tek başına duran üç puldan ikisi bir ikili daha oluşturur ve bir pul arta kalır. Böylece toplam $2(a + b + c + 1) + 1$ olur. Bu, bir tam sayının 2 katının 1 fazlasıdır, yani tek sayıdır. Kontrol: $1 + 3 + 5 = 9$.
 :::
 
 ::: solution exr:wri-five-consecutive

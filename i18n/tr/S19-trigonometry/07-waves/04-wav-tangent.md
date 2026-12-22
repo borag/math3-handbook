@@ -17,7 +17,7 @@ Tanjant tek fonksiyondur ve periyodu $\pi$ olan periyodik bir fonksiyondur. Tanj
 ::: proof
 Tanjantın tanım kümesi, $x \ne \frac{\pi}{2} + k\pi$ olan bütün $x$ değerlerinin kümesidir. $x$ tanım kümesindeyse $x + \pi$ ve $x - \pi$ de tanım kümesindedir. @prop:rad-repeat ile $\tan(x + \pi) = \tan x$ olur. Demek ki $\pi$ bir periyottur. $0 < p < \pi$ olsun. O zaman 0 tanım kümesindedir ve $\tan(0 + p)$ ya tanımsızdır ya da $\sin p > 0$ olmak üzere $\frac{\sin p}{\cos p}$'ye eşittir. Her iki durumda da bu değer $\tan 0 = 0$ değildir. Yani $(0, \pi)$ aralığındaki hiçbir sayı periyot değildir ve $\pi$ en küçük periyottur.
 
-Tanjant tektir, çünkü @prop:rad-symmetry ile $\tan(-x) = \frac{-\sin x}{\cos x} = -\tan x$ olur. Son olarak, $\tan x = 0$ eşitliği ancak ve ancak $\sin x = 0$ ise sağlanır. Bu da @prop:wav-zeros önermesine göre $x = k\pi$ demektir.
+Tanjant tek fonksiyondur, çünkü @prop:rad-symmetry ile $\tan(-x) = \frac{-\sin x}{\cos x} = -\tan x$ olur. Son olarak, $\tan x = 0$ eşitliği ancak ve ancak $\sin x = 0$ ise sağlanır. Bu da @prop:wav-zeros önermesine göre $x = k\pi$ demektir.
 :::
 
 Demek ki tanjant, sinüsün iki katı sıklıkta kendini tekrar eder. Grafiğini çizmek için tanjantı uzunluğu $\pi$ olan tek bir aralıkta bilmek yeter. Tanımsız olduğu iki nokta arasında kalan $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ aralığını seçeriz.

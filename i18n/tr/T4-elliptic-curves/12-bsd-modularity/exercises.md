@@ -69,7 +69,7 @@ denklemine dönüştüğünü gösterin. (b) Yeni denklem için $\Delta' = (abc)
 :::
 
 ::: exercise exr:bsdm-deduce-flt {level=3}
-@thm:bsdm-flt ispatındaki indirgeme adımlarını tamamlayın. (a) $x^p + y^p = z^p$ denkleminin pozitif tam sayılardaki bir çözümünün, $\gcd(x, y, z) = 1$ olan bir çözüm verdiğini ve onun terimlerinin o zaman ikişer ikişer aralarında asal, tam olarak birinin çift olduğunu gösterin. (b) $p$'nin tek olmasını kullanarak, normalleştirilmiş bir $(a, b, c)$ çözümü veren bir $(x, y, -z)$ permütasyonu ve ortak bir işaret bulun. (c) @prop:bsdm-frey-discriminant önermesinin $a$, $b$, $c$'nin pozitif olmasını hiç kullanmadığını kontrol edin. (d) @fig:bsdm-proof-map zincirini yazın ve her adımda kullanılan, kaynaktan alınmış sonucu belirtin.
+@thm:bsdm-flt ispatındaki indirgeme adımlarını tamamlayın. (a) $x^p + y^p = z^p$ denkleminin pozitif tam sayılardaki bir çözümünün, $\gcd(x, y, z) = 1$ olan bir çözüm verdiğini ve onun terimlerinin o zaman ikişer ikişer aralarında asal, tam olarak birinin çift olduğunu gösterin. (b) $p$'nin tek sayı olmasını kullanarak, normalleştirilmiş bir $(a, b, c)$ çözümü veren bir $(x, y, -z)$ permütasyonu ve ortak bir işaret bulun. (c) @prop:bsdm-frey-discriminant önermesinin $a$, $b$, $c$'nin pozitif olmasını hiç kullanmadığını kontrol edin. (d) @fig:bsdm-proof-map zincirini yazın ve her adımda kullanılan, kaynaktan alınmış sonucu belirtin.
 :::
 
 ::: exercise exr:bsdm-birch1965 {level=4 source=birch1965}

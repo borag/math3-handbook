@@ -62,7 +62,7 @@ $$ x^2 + bx + c = \left(x + \frac{b}{2}\right)^2 + c - \frac{b^2}{4}. $$ {#eq:cs
 (b) için kontrol: $(x - 5)^2 - 22 = x^2 - 10x + 25 - 22 = x^2 - 10x + 3$.
 :::
 
-$b$ tek olduğunda şeritlerin genişliği $\frac{b}{2}$ olur ve bu bir tam sayı değildir. Resim değişmez (@fig:cs-odd). Köşe, kenarı $\frac{5}{2}$ ve alanı $\frac{25}{4} = 6\frac{1}{4}$ olan bir karedir ve onu altı birim kare ile bir birim karenin dörtte biri doldurur.
+$b$ tek sayı olduğunda şeritlerin genişliği $\frac{b}{2}$ olur ve bu bir tam sayı değildir. Resim değişmez (@fig:cs-odd). Köşe, kenarı $\frac{5}{2}$ ve alanı $\frac{25}{4} = 6\frac{1}{4}$ olan bir karedir ve onu altı birim kare ile bir birim karenin dörtte biri doldurur.
 
 ::: figure fig:cs-odd {fig=s15-cs-odd width=0.55}
 $x^2 + 5x$ ifadesinde tam kareye tamamlama. $\frac{5}{2}$ çarpı $x$ boyutundaki iki şerit, kenarı $x$ olan karenin iki yanına gider. Köşenin kenarı $\frac{5}{2}$, alanı $\frac{25}{4}$'tür, bu yüzden $x^2 + 5x + \frac{25}{4} = \left(x + \frac{5}{2}\right)^2$.

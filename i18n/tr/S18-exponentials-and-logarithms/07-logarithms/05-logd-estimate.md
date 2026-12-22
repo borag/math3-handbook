@@ -49,7 +49,7 @@ $\log_2 3$ sayısı bir kesir değildir.
 :::
 
 ::: proof
-$\log_2 3 = \frac{p}{q}$ olduğunu varsayalım; burada $p$ ve $q \ge 1$ doğal sayılardır. $2 < 3$ olduğundan @prop:logd-estimate önermesi $\log_2 3 > 1$ sonucunu verir, yani $p > q \ge 1$. @prop:logd-estimate önermesini $=$ işaretiyle kullanırsak $2^p = 3^q$ buluruz. $p \ge 1$ olduğundan sol taraf çifttir. Sağ taraf tek sayıların çarpımı olduğundan tektir. Bir çift sayı hiçbir zaman bir tek sayıya eşit olmaz. Bu yüzden varsayım yanlıştır ve $\log_2 3$ bir kesir değildir.
+$\log_2 3 = \frac{p}{q}$ olduğunu varsayalım; burada $p$ ve $q \ge 1$ doğal sayılardır. $2 < 3$ olduğundan @prop:logd-estimate önermesi $\log_2 3 > 1$ sonucunu verir, yani $p > q \ge 1$. @prop:logd-estimate önermesini $=$ işaretiyle kullanırsak $2^p = 3^q$ buluruz. $p \ge 1$ olduğundan sol taraf çift sayıdır. Sağ taraf tek sayıların çarpımı olduğundan tek sayıdır. Çift sayı hiçbir zaman tek sayıya eşit olmaz. Bu yüzden varsayım yanlıştır ve $\log_2 3$ bir kesir değildir.
 :::
 
 Aynı ispat birçok logaritma için işler. Örneğin $\log 2$ bir kesir değildir: $\log 2 = \frac{p}{q}$ olsaydı $p \ge 1$ olmak üzere $10^p = 2^q$ çıkardı. 5 sol tarafı böler ama sağ tarafı bölmez (@exr:logd-irrational-log2).

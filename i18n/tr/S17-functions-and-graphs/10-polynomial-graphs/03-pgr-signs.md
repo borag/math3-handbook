@@ -40,7 +40,7 @@ $(r_m, \infty)$ aralığında işaret $c$'nin işaretidir. Sola doğru $r_i$'yi 
 $x > r_m$ için her $x - r_i$ çarpanı pozitiftir, bu yüzden $p(x)$, $c$'nin işaretini taşır. Şimdi bir $r_i$ köküne ve yanındaki iki aralığa bakın. $(x - r_i)^{k_i}$ dışındaki her çarpan bu iki aralıkta aynı işaretlidir, çünkü kökü bu aralıkların arasında değildir. $(x - r_i)^{k_i}$ çarpanı $r_i$'nin sağında pozitiftir. Solunda ise $k_i$ tekken negatif, $k_i$ çiftken pozitiftir. Bu, son ifadeyi ispatlar.
 :::
 
-Teorem hızlı bir yöntem verir. Sağ uçta baş katsayının işaretiyle başlayın. Sola doğru yürüyün ve katlılığı tek olan her kökte işareti çevirin. Sonucu bir işaret tablosu olarak yazarız: kökleri işaretlenmiş $x$ ekseni ve her aralığın üstünde bir işaret.
+Teorem hızlı bir yöntem verir. Sağ uçta baş katsayının işaretiyle başlayın. Sola doğru yürüyün ve katlılığı tek sayı olan her kökte işareti çevirin. Sonucu bir işaret tablosu olarak yazarız: kökleri işaretlenmiş $x$ ekseni ve her aralığın üstünde bir işaret.
 
 ::: example ex:pgr-chart (Bir işaret tablosu)
 $p(x) = (x + 2)(x - 1)^2 (x - 3)$ için bir işaret tablosu yapın ve grafiğini kabaca çizin.

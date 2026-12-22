@@ -98,7 +98,7 @@ $[x_{k-1}, x_k]$ parçasında $s$ fonksiyonu, $c_k$ sabitinden en fazla iki uçt
 ::: solution exr:ri-odd-even
 1. Toplamsallık gereğince $f$, $[0, c]$ ve $[-c, 0]$ üzerinde integrallenebilirdir. $S_n$, $f$'nin $[0, c]$ üzerindeki $n$ eşit parçalı ve etiketleri $t_k = kc/n$ sağ uçlar olan Riemann toplamı olsun. $[-c, 0]$ aralığının, $-kc/n$ noktalı ayna bölüntüsünün her parçada bir tane olan etiketleri $-t_k$'dir ve Riemann toplamı $\sum f(-t_k) \frac cn = -S_n$'dir. İki incelik de 0'a yakınsar, bu yüzden @cor:ri-riemann-sequence gereğince $\int_{-c}^0 f = \lim (-S_n) = -\int_0^c f$. Toplamsallık $\int_{-c}^c f = 0$ sonucunu verir.
 2. Aynı biçimde ayna toplam $S_n$'dir, bu yüzden $\int_{-c}^0 f = \int_0^c f$ ve toplam $2 \int_0^c f$ olur.
-3. $x^5 - 3x^3$ polinomu tektir ve süreklidir, bu yüzden integrali 0'dır. $x^2$ fonksiyonu çifttir, bu yüzden integrali $2 \cdot \tfrac83 = \tfrac{16}{3}$'tür. Cevap $\tfrac{16}{3}$'tür.
+3. $x^5 - 3x^3$ polinomu tek fonksiyondur ve süreklidir, bu yüzden integrali 0'dır. $x^2$ fonksiyonu çifttir, bu yüzden integrali $2 \cdot \tfrac83 = \tfrac{16}{3}$'tür. Cevap $\tfrac{16}{3}$'tür.
 :::
 
 ::: solution exr:ri-sums-compute

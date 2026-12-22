@@ -53,5 +53,5 @@ $\binom{6}{2}$ sembolünde 6 ile 2 arasında bir çizgi yoktur. Bu $\frac{6}{2} 
 1. $\binom{50}{48}$ ve $\binom{15}{12}$ değerlerini hesaplayın.
 2. Bir pizzacıda 10 malzeme var ve bir pizzada bunların 7'si bulunuyor. Malzemeleri kaç farklı yolla seçebilirsiniz? Dışarıda bıraktığınız malzemelerle açıklayın.
 3. @cor:cmb-sum sonucunu $n = 5$ için kontrol edin.
-4. $\{1, 2, \dots, 7\}$ kümesinin kaç alt kümesinin eleman sayısı tektir? Simetriyi kullanın ve $k$ elemanlı alt kümelerle $7 - k$ elemanlı alt kümeleri karşılaştırın.
+4. $\{1, 2, \dots, 7\}$ kümesinin kaç alt kümesinde tek sayıda eleman vardır? Simetriyi kullanın ve $k$ elemanlı alt kümelerle $7 - k$ elemanlı alt kümeleri karşılaştırın.
 :::

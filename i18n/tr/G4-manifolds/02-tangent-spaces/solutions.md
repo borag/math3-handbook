@@ -87,7 +87,7 @@ $a$ dönüşümü $\varphi_N^{-1}(\mathbf{u}) = (2\mathbf{u}, s - 1)/(s + 1)$ no
 :::
 
 ::: solution exr:tgt-odd-powers
-$F = \psi_l^{-1} \circ \psi_k \colon \mathbb{R}_k \to \mathbb{R}_l$ olsun; bu, gerçek tek dereceli kök ile $t \mapsto (t^k)^{1/l}$ dönüşümüdür. $\psi_k$ ve $\psi_l$ haritalarındaki yerel temsilcisi $\psi_l \circ F \circ \psi_k^{-1} = \mathrm{id}$ olur ve $F^{-1}$'inki de birim dönüşümdür. Dolayısıyla $F$ bir difeomorfizmadır. $\mathbb{R}_k \to \mathbb{R}_l$ birim dönüşümünün yerel temsilcisi $s \mapsto (s^{1/k})^l = s^{l/k}$ olur. $k$, $l$'yi bölüyorsa bu, $m = l/k$ olmak üzere $s^m$ kuvvetidir ve pürüzsüzdür. $l$, $k$'yi bölüyorsa ve $l < k$ ise $m = k/l > 1$ bir tek sayı olmak üzere $s^{1/m}$ olur ve $0$ noktasında türevi yoktur. Dolayısıyla ikinci durumda birim dönüşüm yalnızca $k = l$ iken pürüzsüzdür.
+$F = \psi_l^{-1} \circ \psi_k \colon \mathbb{R}_k \to \mathbb{R}_l$ olsun; bu, derecesi tek sayı olan gerçek kök ile $t \mapsto (t^k)^{1/l}$ dönüşümüdür. $\psi_k$ ve $\psi_l$ haritalarındaki yerel temsilcisi $\psi_l \circ F \circ \psi_k^{-1} = \mathrm{id}$ olur ve $F^{-1}$'inki de birim dönüşümdür. Dolayısıyla $F$ bir difeomorfizmadır. $\mathbb{R}_k \to \mathbb{R}_l$ birim dönüşümünün yerel temsilcisi $s \mapsto (s^{1/k})^l = s^{l/k}$ olur. $k$, $l$'yi bölüyorsa bu, $m = l/k$ olmak üzere $s^m$ kuvvetidir ve pürüzsüzdür. $l$, $k$'yi bölüyorsa ve $l < k$ ise $m = k/l > 1$ bir tek sayı olmak üzere $s^{1/m}$ olur ve $0$ noktasında türevi yoktur. Dolayısıyla ikinci durumda birim dönüşüm yalnızca $k = l$ iken pürüzsüzdür.
 :::
 
 ::: solution exr:tgt-rp1

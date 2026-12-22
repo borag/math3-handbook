@@ -19,8 +19,8 @@ $|x|$, $|y|$ ve $|z|$ en çok $\sqrt m$ olduğundan bu sayıların her biri sonl
 ::: theorem thm:cnum-tunnell (Tunnell, ispatsız)
 $n \geq 1$ karesiz bir tam sayı olsun.
 
-1. $n$ tek ve kongrüent ise $A(n) = 2B(n)$ olur.
-2. $n$ çift ve kongrüent ise $C(n/2) = 2D(n/2)$ olur.
+1. $n$ tek sayı ve kongrüent ise $A(n) = 2B(n)$ olur.
+2. $n$ çift sayı ve kongrüent ise $C(n/2) = 2D(n/2)$ olur.
 3. Birch ve Swinnerton-Dyer sanısının zayıf biçimi $E_n$ için doğru olsun: rank, L-fonksiyonunun $s = 1$ noktasındaki sıfır olma mertebesidir. O zaman 1 ve 2'nin karşıtları da doğrudur.
 :::
 
@@ -50,11 +50,11 @@ $x^2 + 2y^2 + 8z^2 = 17$ elipsoidi, üç esas elipsiyle birlikte bir izdüşümd
 $n = 5$ için $x^2 + 2y^2 = 5$ denkleminin çözümü yoktur ve $8z^2 \leq 5$ eşitsizliği $z = 0$ olmasını gerektirir. Demek ki $A(5) = B(5) = 0$ olur ve kongrüent sayı 5 için olması gerektiği gibi eşitlik sağlanır. Bu, genel bir olgunun bir durumudur.
 
 ::: proposition prop:cnum-tunnell-zero (5, 6 ve 7 sınıfları)
-$n$ tek ve $n \equiv 5$ ya da $7 \pmod 8$ ise $A(n) = B(n) = 0$ olur. $n \equiv 6 \pmod 8$ ise $C(n/2) = D(n/2) = 0$ olur.
+$n$ tek sayı ve $n \equiv 5$ ya da $7 \pmod 8$ ise $A(n) = B(n) = 0$ olur. $n \equiv 6 \pmod 8$ ise $C(n/2) = D(n/2) = 0$ olur.
 :::
 
 ::: proof
-$n$ tek olsun. $x^2 + 2y^2 + 8z^2 = n$ ya da $x^2 + 2y^2 + 32z^2 = n$ denkleminin bir çözümünde $x$ sayısı tektir, bu yüzden $x^2 \equiv 1 \pmod 8$ olur. Ayrıca $y^2 \equiv 0, 1, 4 \pmod 8$ olduğundan $2y^2 \equiv 0$ ya da $2 \pmod 8$ olur. Demek ki $n \equiv 1$ ya da $3 \pmod 8$ olur. $n \equiv 6 \pmod 8$ ise $n/2 \equiv 3 \pmod 4$ olur, oysa $x^2 + 4y^2 + 8z^2$ ve $x^2 + 4y^2 + 32z^2$ ifadeleri $\equiv x^2 \equiv 0$ ya da $1 \pmod 4$ sağlar.
+$n$ tek sayı olsun. $x^2 + 2y^2 + 8z^2 = n$ ya da $x^2 + 2y^2 + 32z^2 = n$ denkleminin bir çözümünde $x$ tek sayıdır, bu yüzden $x^2 \equiv 1 \pmod 8$ olur. Ayrıca $y^2 \equiv 0, 1, 4 \pmod 8$ olduğundan $2y^2 \equiv 0$ ya da $2 \pmod 8$ olur. Demek ki $n \equiv 1$ ya da $3 \pmod 8$ olur. $n \equiv 6 \pmod 8$ ise $n/2 \equiv 3 \pmod 4$ olur, oysa $x^2 + 4y^2 + 8z^2$ ve $x^2 + 4y^2 + 32z^2$ ifadeleri $\equiv x^2 \equiv 0$ ya da $1 \pmod 4$ sağlar.
 :::
 
 Demek ki ölçüt, @thm:cnum-parity teoremindeki paritenin öngördüğü gibi, $n \equiv 5, 6, 7 \pmod 8$ olan her karesiz $n$ için sağlanır. Test yalnızca $n \equiv 1, 2, 3 \pmod 8$ için bilgi verir.

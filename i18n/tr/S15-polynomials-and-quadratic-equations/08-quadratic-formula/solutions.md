@@ -126,5 +126,5 @@ $x = 0$ bir kök değildir. Bölmek $\left(x^2 + \frac{1}{x^2}\right) + 2\left(x
 :::
 
 ::: hint exr:qf-odd-coefficients
-(a) $(2k + 1)^2 = 4k(k + 1) + 1$ ve $k(k + 1)$ çifttir. (b) $b^2$ kalan olarak 1 verir, $ac$ tek olduğundan $4ac$ kalan olarak 4 verir. (c) Kareler 8'e bölünürken 0, 1 ya da 4 kalanını verir, bu yüzden $D$ bir tam kare değildir. @prop:qf-rational-roots kullanın. (d) Hayır: $x^2 - 1 = 0$ denkleminde $a = 1$, $c = -1$ ve rasyonel kökler $\pm 1$'dir.
+(a) $(2k + 1)^2 = 4k(k + 1) + 1$ ve $k(k + 1)$ çifttir. (b) $b^2$ kalan olarak 1 verir, $ac$ tek sayı olduğundan $4ac$ kalan olarak 4 verir. (c) Kareler 8'e bölünürken 0, 1 ya da 4 kalanını verir, bu yüzden $D$ bir tam kare değildir. @prop:qf-rational-roots kullanın. (d) Hayır: $x^2 - 1 = 0$ denkleminde $a = 1$, $c = -1$ ve rasyonel kökler $\pm 1$'dir.
 :::

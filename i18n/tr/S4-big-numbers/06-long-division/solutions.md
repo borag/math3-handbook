@@ -103,7 +103,7 @@ $504 \div 4$ için, sonra $514 \div 4$ için uzun bölme yapın ve kalanlara bak
 :::
 
 ::: solution exr:ldiv-digit-zero
-0, 2, 4, 6 ve 8 rakamları uygundur: $504 \div 4 = 126$, $524 \div 4 = 131$, $544 \div 4 = 136$, $564 \div 4 = 141$ ve $584 \div 4 = 146$. Tek bir rakamla kalan 2 olur, örneğin $514 \div 4 = 128 \text{ kalan } 2$.
+0, 2, 4, 6 ve 8 rakamları uygundur: $504 \div 4 = 126$, $524 \div 4 = 131$, $544 \div 4 = 136$, $564 \div 4 = 141$ ve $584 \div 4 = 146$. Tek sayı olan bir rakamla kalan 2 olur, örneğin $514 \div 4 = 128 \text{ kalan } 2$.
 :::
 
 ::: hint exr:ldiv-why-zero

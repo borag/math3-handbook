@@ -28,7 +28,7 @@ Bir sayının bütün çarpanlarını bulduğunuzdan nasıl emin olursunuz? Onla
 36'nın çarpanları ve her çarpan çiftinin üzerinde bir yay. Ortadaki 6 kendisiyle çift olur, çünkü $6 \times 6 = 36$.
 :::
 
-36'nın çarpanları 1, 2, 3, 4, 6, 9, 12, 18 ve 36'dır. Ortadaki çarpan olan 6'nın yayı yoktur, çünkü eşi 6'nın kendisidir. 6'şarlık 6 satırdan oluşan dikdörtgen bir karedir. Yani 36'nın 9 çarpanı vardır, çarpan sayısı tektir. Bir doğal sayının kendisiyle çarpımı olan bir sayının, örneğin $4 = 2 \times 2$, $9 = 3 \times 3$ ya da $36 = 6 \times 6$ sayısının, çarpan sayısı tektir.
+36'nın çarpanları 1, 2, 3, 4, 6, 9, 12, 18 ve 36'dır. Ortadaki çarpan olan 6'nın yayı yoktur, çünkü eşi 6'nın kendisidir. 6'şarlık 6 satırdan oluşan dikdörtgen bir karedir. Yani 36'nın 9 çarpanı vardır, çarpan sayısı tek sayıdır. Bir doğal sayının kendisiyle çarpımı olan bir sayının, örneğin $4 = 2 \times 2$, $9 = 3 \times 3$ ya da $36 = 6 \times 6$ sayısının, çarpan sayısı tek sayıdır.
 
 ::: proposition prop:fmul-pairs (Çarpanlar çiftler hâlinde gelir)
 Bir sayı 36'yı kalansız bölüyorsa, bölmenin sonucu da 36'nın bir çarpanıdır. İki çarpan bir çarpan çifti oluşturur. Bu, her doğal sayı için de böyledir.

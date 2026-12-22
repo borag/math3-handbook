@@ -77,7 +77,7 @@ $$ f(x) = \frac ac - \frac{D}{c} \cdot \frac{1}{c\left(x + \frac dc\right)} = \f
 Bu, $A = -\frac{D}{c^2}$, $h = -\frac dc$ ve $k = \frac ac$ ile $A \cdot \frac{1}{x - h} + k$ biçimindedir ve ötelemeleri @thm:tr-combined verir. $D = 0$ ise ikinci terim 0'dır.
 :::
 
-$\left(-\frac dc, \frac ac\right)$ merkezi, $x = -\frac dc$ ve $y = \frac ac$ doğrularının kesiştiği noktadır. @thm:eo-centre gereği grafik bu noktaya göre simetriktir, çünkü $\frac{A}{t}$, $t$'ye göre tektir. @fig:rfn-moved içinde görüldüğü gibi grafik iki doğruya da yaklaşır.
+$\left(-\frac dc, \frac ac\right)$ merkezi, $x = -\frac dc$ ve $y = \frac ac$ doğrularının kesiştiği noktadır. @thm:eo-centre gereği grafik bu noktaya göre simetriktir, çünkü $\frac{A}{t}$, $t$'ye göre tek fonksiyondur. @fig:rfn-moved içinde görüldüğü gibi grafik iki doğruya da yaklaşır.
 
 ::: figure fig:rfn-moved {fig=s17-rfn-moved width=0.6}
 $y = \frac{3x - 1}{x - 2} = 3 + \frac{5}{x - 2}$ grafiği. Bu, $\frac1x$ grafiğinin 5 kat uzatılıp merkezi $(2, 3)$ olacak biçimde ötelenmiş hâlidir. Noktalı $x = 2$ ve $y = 3$ doğruları merkezde birbirini keser.

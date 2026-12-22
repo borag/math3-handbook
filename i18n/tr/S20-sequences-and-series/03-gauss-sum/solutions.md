@@ -106,7 +106,7 @@ $n = 2m + 1$ terimle, $a_1$ ve $a_n$, $a_{m + 1}$'in $m$ adım altında ve üst�
 :::
 
 ::: hint exr:gau-consecutive
-$a$'dan başlayan $k$ terimle toplam $\frac{k(2a + k - 1)}{2}$'dir. Bu yüzden $k(2a + k - 1) = 200$ olur ve iki çarpandan biri tek, öbürü çifttir. 64 için çarpım 128'dir ve 128'in 1'den büyük tek çarpanı yoktur.
+$a$'dan başlayan $k$ terimle toplam $\frac{k(2a + k - 1)}{2}$'dir. Bu yüzden $k(2a + k - 1) = 200$ olur ve iki çarpandan biri tek, öbürü çifttir. 64 için çarpım 128'dir ve 128'in 1'den büyük, tek sayı olan bir çarpanı yoktur.
 :::
 
 ::: hint exr:gau-digits

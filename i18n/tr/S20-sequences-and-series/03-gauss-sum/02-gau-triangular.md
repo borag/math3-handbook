@@ -52,7 +52,7 @@ $8T_n + 1 = 8 \cdot \frac{n(n + 1)}{2} + 1 = 4n^2 + 4n + 1 = (2n + 1)^2$, S15'te
 Her biri $T_3 = 6$ kareden oluşan sekiz merdiven, dört çift hâlinde ortadaki bir karenin çevresine dizilir. Birlikte $7 \cdot 7 = 49 = 8 \cdot 6 + 1$ karelik bir kareyi doldurur.
 :::
 
-Bu bilgi bir test verir. $m \ge 1$ doğal sayısı, ancak ve ancak $8m + 1$ bir doğal sayının karesi ise üçgensel sayıdır. $8m + 1 = k^2$ ise $k$ tektir ve $m = T_n$ olur, burada $n = \frac{k - 1}{2}$.
+Bu bilgi bir test verir. $m \ge 1$ doğal sayısı, ancak ve ancak $8m + 1$ bir doğal sayının karesi ise üçgensel sayıdır. $8m + 1 = k^2$ ise $k$ tek sayıdır ve $m = T_n$ olur, burada $n = \frac{k - 1}{2}$.
 
 ::: example ex:gau-test (Üçgensel sayı mı?)
 210 bir üçgensel sayı mı? $8 \cdot 210 + 1 = 1681 = 41^2$. Evet: $\frac{41 - 1}{2} = 20$ olduğundan $210 = T_{20}$. Kontrol edin: $\frac{20 \cdot 21}{2} = 210$.

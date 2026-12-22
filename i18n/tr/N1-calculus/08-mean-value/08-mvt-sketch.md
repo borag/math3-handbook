@@ -27,7 +27,7 @@ $f$ fonksiyonunun grafiğini çizmek için şu adımları izleyin.
 6. Bulunan noktaları işaretleyin ve doğru yönde ve doğru eğrilikte bir eğriyle birleştirin.
 
 ::: example ex:mvt-sketch-cubic (Üçüncü dereceden $x^3 - 3x$ fonksiyonu)
-$\mathbb{R}$ üzerinde $f(x) = x^3 - 3x$ olsun. $f(-x) = -f(x)$ olduğundan fonksiyon tektir ve kökleri $0$ ile $\pm\sqrt3$'tür. Sonra $f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$ ve $f''(x) = 6x$ olur. Tablo işaretleri toplar.
+$\mathbb{R}$ üzerinde $f(x) = x^3 - 3x$ olsun. $f(-x) = -f(x)$ olduğundan $f$ tek fonksiyondur ve kökleri $0$ ile $\pm\sqrt3$'tür. Sonra $f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$ ve $f''(x) = 6x$ olur. Tablo işaretleri toplar.
 
 | $x$ | $(-\infty, -1)$ | $-1$ | $(-1, 0)$ | $0$ | $(0, 1)$ | $1$ | $(1, \infty)$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ $f(x) = x^3 - 3x$ fonksiyonunun grafiği ve @ex:mvt-sketch-cubic içindeki özel
 :::
 
 ::: example ex:mvt-sketch-rational (Bir rasyonel fonksiyon)
-$\mathbb{R}$ üzerinde $f(x) = x/(1 + x^2)$ olsun. Fonksiyon tektir, tek kökü 0'dır ve $x > 0$ için $f(x) > 0$ olur. Bölüm kuralı şunu verir:
+$\mathbb{R}$ üzerinde $f(x) = x/(1 + x^2)$ olsun. $f$ tek fonksiyondur, 0'dan başka kökü yoktur ve $x > 0$ için $f(x) > 0$ olur. Bölüm kuralı şunu verir:
 $$ f'(x) = \frac{1 - x^2}{(1 + x^2)^2} , \qquad f''(x) = \frac{2x(x^2 - 3)}{(1 + x^2)^3} . $$
 Demek ki $f$, $(-\infty, -1]$ üzerinde azalır, $[-1, 1]$ üzerinde artar ve $[1, \infty)$ üzerinde azalır. Yerel minimumu $f(-1) = -\tfrac12$, yerel maksimumu $f(1) = \tfrac12$'dir. $f''$ işareti $-\sqrt3$, $0$ ve $\sqrt3$ noktalarında değişir ve bunlar büküm noktalarıdır. $x \to \pm\infty$ iken $f(x) = (1/x)/(1/x^2 + 1) \to 0$ olur, dolayısıyla $x$ ekseni bir yatay asimptottur. Burada yerel ekstremumlar globaldir: $|x|/(1 + x^2) \le \tfrac12$ eşitsizliği $(|x| - 1)^2 \ge 0$ ile aynıdır.
 :::

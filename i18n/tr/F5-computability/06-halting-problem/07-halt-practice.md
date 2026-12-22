@@ -20,7 +20,7 @@ AProVE gibi sonlanma ispatlayıcıları böyle ölçüleri kendileri arar [@gies
 
 ## Tek bir program, açık bir problem
 
-Durma problemi bütün programlarla ilgilidir. Tek bir program da aynı ölçüde zor olabilir. Çift $n$ sayısını $n / 2$'ye, tek $n$ sayısını $3n + 1$'e gönderen Collatz dönüşümünü ve onu $n$'den başlayarak $1$'e ulaşana kadar yineleyen programı düşünün. Bu programın her $n \ge 1$ için durup durmadığı Collatz problemidir ve 1930'lardan beri açıktır [@lagarias1985]. Bu tek programın durma kümesi ya $\{ n : n \ge 1 \}$ kümesidir ya da değildir. Hangisi olduğunu kimse bilmiyor.
+Durma problemi bütün programlarla ilgilidir. Tek bir program da aynı ölçüde zor olabilir. Bir $n$ çift sayısını $n / 2$'ye, bir $n$ tek sayısını $3n + 1$'e gönderen Collatz dönüşümünü ve onu $n$'den başlayarak $1$'e ulaşana kadar yineleyen programı düşünün. Bu programın her $n \ge 1$ için durup durmadığı Collatz problemidir ve 1930'lardan beri açıktır [@lagarias1985]. Bu tek programın durma kümesi ya $\{ n : n \ge 1 \}$ kümesidir ya da değildir. Hangisi olduğunu kimse bilmiyor.
 
 @fig:halt-collatz, $n \le 1000$ için çalışmaları gösteriyor. Hepsi duruyor ve bilgisayarlar çok daha büyük $n$ değerlerini kontrol etti. Ama sonlu sayıda girdinin kontrolü geri kalanlar hakkında hiçbir şey ispatlamaz. Meşgul kunduz bunu gösterir: bazı programlar ancak boyutlarının herhangi bir hesaplanabilir fonksiyonundan daha fazla adımdan sonra durur. Conway, $n$ sayısının belirli bir sayıya göre modülüne bağlı bir kuralla dönüştürüldüğü aynı türden problemlerin bir sınıf olarak karar verilemez olduğunu gösterdi [@lagarias1985]. Yani genel bir yöntem yoktur ve her dönüşüm kendi başına bir problemdir.
 

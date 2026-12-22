@@ -44,12 +44,12 @@ $U(p)$'nin bir üretecine $p$ modülünde bir *ilkel kök* denir. İspat bir ilk
 
 ## Tersinir elemanlar grupları
 
-@cor:sdp-units-crt gereğince, $n = 2^a p_1^{a_1} \cdots p_k^{a_k}$ ve $p_i$'ler birbirinden farklı tek asallar ise
+@cor:sdp-units-crt gereğince, $n = 2^a p_1^{a_1} \cdots p_k^{a_k}$ ve $p_i$'ler tek sayı olan, birbirinden farklı asallar ise
 $$ U(n) \cong U(2^a) \times U(p_1^{a_1}) \times \dots \times U(p_k^{a_k}) . $$
 Bu yüzden asal kuvvetler için $U(p^k)$'yi bulmak yeterlidir. $U(p^k)$ grubunun $\varphi(p^k) = p^{k-1}(p - 1)$ elemanı vardır (@def:euler-phi).
 
 ::: proposition prop:fab-units-structure (Bir asal kuvveti modülünde tersinir elemanlar grupları)
-1. $p$ bir tek asal ve $k \geq 1$ ise $U(p^k)$, mertebesi $p^{k-1}(p - 1)$ olan bir devirli gruptur.
+1. $p$ tek sayı olan bir asal ve $k \geq 1$ ise $U(p^k)$, mertebesi $p^{k-1}(p - 1)$ olan bir devirli gruptur.
 2. $U(2)$ aşikârdır ve $U(4) \cong \mathbb{Z}/2$ olur. $k \geq 3$ için
    $$ U(2^k) = \langle -1 \rangle \times \langle 5 \rangle \cong \mathbb{Z}/2 \times \mathbb{Z}/2^{k-2} . $$
 :::
@@ -57,7 +57,7 @@ Bu yüzden asal kuvvetler için $U(p^k)$'yi bulmak yeterlidir. $U(p^k)$ grubunun
 1\. maddenin ispatı $1 + p$'nin mertebesine ihtiyaç duyar.
 
 ::: lemma lem:fab-one-plus-p ($1 + p$'nin kuvvetleri)
-$p$ bir tek asal olsun. Her $j \geq 0$ için
+$p$ tek sayı olan bir asal olsun. Her $j \geq 0$ için
 $$ (1 + p)^{p^j} \equiv 1 + p^{j+1} \pmod{p^{j+2}} . $$
 :::
 
@@ -76,7 +76,7 @@ $g$, $p$ modülünde bir ilkel kök olsun ve $m$, $g$'nin $U(p^k)$'daki mertebes
 :::
 
 ::: corollary cor:fab-units-cyclic ($U(n)$ ne zaman devirlidir?)
-$p$ bir tek asal ve $k \geq 1$ olmak üzere, $U(n)$ grubu ancak ve ancak $n$; $1$, $2$, $4$, $p^k$ ya da $2p^k$ ise devirlidir.
+$p$ tek sayı olan bir asal ve $k \geq 1$ olmak üzere, $U(n)$ grubu ancak ve ancak $n$; $1$, $2$, $4$, $p^k$ ya da $2p^k$ ise devirlidir.
 :::
 
 ::: proof

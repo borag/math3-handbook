@@ -49,7 +49,7 @@ $v \in J$, $c = g(v)$ ve $\varepsilon > 0$ olsun. Önce $c$ noktasının $I$ ara
 
 ::: example ex:int-roots-inverse (Kökler ve logaritmalar)
 1. $n \ge 1$ olsun. $x^n$ fonksiyonu $[0, \infty)$ üzerinde sürekli ve kesin artandır. Görüntüsü $[0, \infty)$'dir: $y \ge 0$ için $b = \max(1, y)$ alın. O zaman $0^n \le y \le b \le b^n$ olur ve @thm:intermediate-value, $x^n = y$ olan bir $x \in [0, b]$ verir. Böylece $n$. dereceden $\sqrt[n]{y}$ kökü vardır; bu, @thm:reals-nth-root için ikinci bir ispattır. @thm:continuous-inverse gereğince bu kök $[0, \infty)$ üzerinde süreklidir.
-2. $n$ tek ise $x^n$ fonksiyonu bütün $\mathbb{R}$ üzerinde kesin artandır ve görüntüsü $\mathbb{R}$'dir. Bu yüzden $\sqrt[n]{y}$, $\mathbb{R}$ üzerinde tanımlı ve süreklidir. Örneğin $\sqrt[3]{-8} = -2$.
+2. $n$ tek sayı ise $x^n$ fonksiyonu bütün $\mathbb{R}$ üzerinde kesin artandır ve görüntüsü $\mathbb{R}$'dir. Bu yüzden $\sqrt[n]{y}$, $\mathbb{R}$ üzerinde tanımlı ve süreklidir. Örneğin $\sqrt[3]{-8} = -2$.
 3. Bölüm 16'daki $\exp$ ile: $\exp$ fonksiyonu $\mathbb{R}$ üzerinde sürekli ve kesin artandır, görüntüsü $(0, \infty)$'dir. Bu yüzden tersi $\ln$, $(0, \infty)$ üzerinde süreklidir. Aynı şekilde $\sin$, $[-\pi/2, \pi/2]$ üzerinde kesin artandır ve tersi $\arcsin$, $[-1, 1]$ üzerinde süreklidir.
 :::
 

@@ -126,5 +126,5 @@ $x^2 + 4x + 3 = (x + 1)(x + 3)$ ve $x^2 + 4x + 4 = (x + 2)^2$ dikdörtgen oluşt
 :::
 
 ::: hint exr:fac-fermat
-(a) $90^2 - 8051 = 49 = 7^2$, bu yüzden $8051 = 83 \cdot 97$. 5959 için $a = 78, 79, 80$ deneyin: $80^2 - 5959 = 441 = 21^2$, bu yüzden $5959 = 59 \cdot 101$. (b) $a = \frac{m + n}{2}$ ve $b = \frac{m - n}{2}$; $m$ ve $n$ tek olduğundan ikisi de tam sayıdır. (c) O zaman $b$ küçüktür ve $a$ sayısı $N$'nin kareköküne yakındır, bu yüzden ilk denemeler sonuç verir.
+(a) $90^2 - 8051 = 49 = 7^2$, bu yüzden $8051 = 83 \cdot 97$. 5959 için $a = 78, 79, 80$ deneyin: $80^2 - 5959 = 441 = 21^2$, bu yüzden $5959 = 59 \cdot 101$. (b) $a = \frac{m + n}{2}$ ve $b = \frac{m - n}{2}$; $m$ ve $n$ tek sayı olduğundan ikisi de tam sayıdır. (c) O zaman $b$ küçüktür ve $a$ sayısı $N$'nin kareköküne yakındır, bu yüzden ilk denemeler sonuç verir.
 :::

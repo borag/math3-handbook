@@ -41,7 +41,7 @@ $n$ kenarlı bir düzgün çokgenin tam olarak $n$ simetri doğrusu vardır.
 :::
 
 ::: proof (Neden işe yarar)
-Önce $n$ doğru buluruz. $n$ tek ise, beşgende olduğu gibi, her doğru bir köşeden karşısındaki kenarın ortasına gider. $n$ köşe olduğu için $n$ doğru vardır. $n$ çift ise, altıgende olduğu gibi, doğruların yarısı iki karşılıklı köşeyi, yarısı da iki karşılıklı kenarın ortalarını birleştirir. Bu da $n \div 2 + n \div 2 = n$ doğru eder.
+Önce $n$ doğru buluruz. $n$ tek sayı ise, beşgende olduğu gibi, her doğru bir köşeden karşısındaki kenarın ortasına gider. $n$ köşe olduğu için $n$ doğru vardır. $n$ çift sayı ise, altıgende olduğu gibi, doğruların yarısı iki karşılıklı köşeyi, yarısı da iki karşılıklı kenarın ortalarını birleştirir. Bu da $n \div 2 + n \div 2 = n$ doğru eder.
 
 Şimdi daha fazlasının olmadığını gösteririz. Bir köşe seçin ve ona A deyin. Şekli çakıştıran bir kat her köşeyi bir köşenin üzerine getirir. Yani A köşesini $n$ köşeden birinin üzerine getirir. A köşesi başka bir B köşesine düşerse, kat, @prop:symm-point-image gereğince AB'nin ortasından geçen ve AB'ye dik olan doğrudur. A köşesi yerinde kalırsa, iki komşusu yer değiştirir. İkisi de yerinde kalamaz, çünkü o zaman kat bir kenar boyunca olurdu ve şeklin tamamı katın bir yanında kalırdı. Bu durumda kat, komşuları birleştiren doğru parçasının ortasından geçen ve ona dik olan doğrudur. Her iki durumda da A köşesinin düşebileceği her köşe en çok bir kat verir. $n$ köşe olduğu için en çok $n$ kat vardır.
 :::

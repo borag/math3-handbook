@@ -16,7 +16,7 @@ $$ \Bigl\lvert T_n(f) - \int_a^b f - \frac{h^2}{12} \bigl( f'(b) - f'(a) \bigr) 
 ::: proof
 Orta noktası $\bar t$ olan tek bir $[c, d]$ dilimini alın ve $w$, @lem:num-trapezoid-panel içindeki ağırlık olsun. $v = -w - h^2/12$ alın. O zaman $\int_c^d v = h^3/12 - h^3/12 = 0$ olur ve lemma şunu verir:
 $$ \frac{h}{2} \bigl( f(c) + f(d) \bigr) - \int_c^d f = -\int_c^d w f'' = \frac{h^2}{12} \int_c^d f'' + \int_c^d v f'' . $$
-$s = t - \bar t$ ile $v = h^2/24 - s^2/2$ olur. Yani $v$, $s$ bakımından çifttir ve dilim üzerinde $\lvert v \rvert \le h^2/12$ sağlanır. @thm:taylor-lagrange teoremi $f''$ için uygulanırsa $f''(t) = f''(\bar t) + f'''(\bar t) s + R(t)$ olur ve $\lvert R(t) \rvert \le M_4 s^2/2$ sağlanır. Sabit terim $f''(\bar t) \int v = 0$ verir. $f'''(\bar t) s$ terimi de 0 verir, çünkü $v s$, $s$ bakımından tektir. Böylece
+$s = t - \bar t$ ile $v = h^2/24 - s^2/2$ olur. Yani $v$, $s$ bakımından çifttir ve dilim üzerinde $\lvert v \rvert \le h^2/12$ sağlanır. @thm:taylor-lagrange teoremi $f''$ için uygulanırsa $f''(t) = f''(\bar t) + f'''(\bar t) s + R(t)$ olur ve $\lvert R(t) \rvert \le M_4 s^2/2$ sağlanır. Sabit terim $f''(\bar t) \int v = 0$ verir. $f'''(\bar t) s$ terimi de 0 verir, çünkü $v s$, $s$ bakımından tek fonksiyondur. Böylece
 $$ \Bigl\lvert \int_c^d v f'' \Bigr\rvert = \Bigl\lvert \int_c^d v R \Bigr\rvert \le \frac{h^2}{12} \cdot \frac{M_4}{2} \int_{-h/2}^{h/2} s^2\,ds = \frac{M_4 h^5}{288} . $$
 $n$ dilim üzerinden toplayın. $\tfrac{h^2}{12} \int f''$ terimleri, @thm:ftc-second gereğince $\tfrac{h^2}{12} \int_a^b f'' = \tfrac{h^2}{12} (f'(b) - f'(a))$ toplamını verir. Kalanların toplamı ise en fazla $n M_4 h^5/288 = (b - a) h^4 M_4/288$ olur.
 :::
@@ -44,7 +44,7 @@ $j = 1$ sütunu Simpson kuralıdır ve $j$ sütunu $c_j h^{2j}$ terimini yok ede
 1. girdi: $f$, bir $[a, b]$ aralığı ve satır sayısı $m$
 2. $h = b - a$ ve $R(0, 0) = h (f(a) + f(b))/2$ olsun
 3. $k = 1, \ldots, m$ için:
-4. | $h = h/2$ ve $R(k, 0) = R(k-1, 0)/2 + h \sum f(a + ih)$ olsun; toplam $0 < i < 2^k$ olan tek $i$ değerleri üzerindendir
+4. | $h = h/2$ ve $R(k, 0) = R(k-1, 0)/2 + h \sum f(a + ih)$ olsun; toplam $0 < i < 2^k$ olan tek $i$ sayıları üzerindendir
 5. | $j = 1, \ldots, k$ için:
 6. | | $R(k, j) = R(k, j-1) + (R(k, j-1) - R(k-1, j-1))/(4^j - 1)$ olsun
 7. $R$ tablosunu döndürün

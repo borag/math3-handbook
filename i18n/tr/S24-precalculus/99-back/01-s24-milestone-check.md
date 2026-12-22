@@ -10,7 +10,7 @@ Bu kontrol, kitabın dönüm noktasını sınar. Polinomlardan, köklerden, üst
 
 ## Fonksiyonlar
 
-1. $x$, $x^2$, $x^3$, $\frac{1}{x}$, $\sqrt{x}$, $e^x$, $\ln x$, $\sin x$, $\cos x$, $|x|$, $\lfloor x \rfloor$ ve $\frac{1}{1 + e^{-x}}$ fonksiyonlarından, yani on iki fonksiyondan hangileri tektir, hangileri sınırlıdır? $\ln x$ ve $\frac{1}{1 + e^{-x}}$ fonksiyonlarının tanım kümesini ve görüntü kümesini verin.
+1. $x$, $x^2$, $x^3$, $\frac{1}{x}$, $\sqrt{x}$, $e^x$, $\ln x$, $\sin x$, $\cos x$, $|x|$, $\lfloor x \rfloor$ ve $\frac{1}{1 + e^{-x}}$ fonksiyonlarından, yani on iki fonksiyondan hangileri tek fonksiyondur, hangileri sınırlıdır? $\ln x$ ve $\frac{1}{1 + e^{-x}}$ fonksiyonlarının tanım kümesini ve görüntü kümesini verin.
 2. $f(x) = \dfrac{\ln (4 - x^2)}{x - 1}$ fonksiyonunun tanım kümesini bulun. Sonra $h(x) = e^{-x^2}$ fonksiyonunu iki daha basit fonksiyonun bileşkesi $f(g(x))$ olarak yazın.
 3. $|2x - 3| \le 5$ eşitsizliğini çözün ve çözümü bir sayı doğrusu üzerinde çizin.
 4. Bir dikdörtgenin alanı 36'dır. Çevre uzunluğunun en az 24 olduğunu ispatlayın. Çevre uzunluğu tam olarak 24 olan dikdörtgen hangisidir?

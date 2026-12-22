@@ -16,7 +16,7 @@ $(a, b, c)$ bir üçlü ise her $k \geq 1$ için $(ka, kb, kc)$ de bir üçlüd�
 $\gcd(a, b) = 1$ ise $(a, b, c)$ Pisagor üçlüsüne **ilkel Pisagor üçlüsü** (primitive Pythagorean triple) denir. O zaman $\gcd(a, c) = \gcd(b, c) = 1$ de olur.
 :::
 
-İlkel bir üçlüde $a$ ve $b$ birlikte çift olamaz. İkisi birden tek sayı da olamaz, çünkü o zaman $a^2 + b^2 \equiv 2 \pmod 4$ bir kare olurdu. Demek ki dik kenarlardan tek biri çifttir ve $c$ tek sayıdır. Uzunluğu tek sayı olan dik kenarı başa yazarız.
+İlkel bir üçlüde $a$ ve $b$ birlikte çift olamaz. İkisi birden tek sayı da olamaz, çünkü o zaman $a^2 + b^2 \equiv 2 \pmod 4$ bir kare olurdu. Demek ki dik kenarlardan tam olarak biri çift sayı, $c$ ise tek sayıdır. Uzunluğu tek sayı olan dik kenarı başa yazarız.
 
 ::: theorem thm:dio-pythagorean (İlkel üçlüler)
 $b$ çift olan $(a, b, c)$ ilkel Pisagor üçlülerinin tamamı şunlardır:
@@ -75,7 +75,7 @@ $a$'sı tek sayı olan her ilkel $(a, b, c)$ üçlüsünün, $(3, 4, 5)$ dışı
 $$
 \begin{aligned} A(a, b, c) &= (a - 2b + 2c,\ 2a - b + 2c,\ 2a - 2b + 3c), \\ B(a, b, c) &= (a + 2b + 2c,\ 2a + b + 2c,\ 2a + 2b + 3c), \\ C(a, b, c) &= (-a + 2b + 2c,\ -2a + b + 2c,\ -2a + 2b + 3c) \end{aligned}
 $$
-@fig:dio-berggren-tree içindeki resim ilk üç düzeyi gösteriyor. Her dönüşüm $a^2 + b^2 - c^2$ değerini korur. $a$'sı tek sayı olan ve $(3, 4, 5)$'ten farklı bir ilkel üçlü için üç ters dönüşümden tek biri pozitif bileşenler verir ve $c$'yi küçültür. @exr:dio-berggren alıştırması, $a$'sı tek sayı olan her ilkel üçlünün ağaçta tam olarak bir kez göründüğünü ispatlar.
+@fig:dio-berggren-tree içindeki resim ilk üç düzeyi gösteriyor. Her dönüşüm $a^2 + b^2 - c^2$ değerini korur. $a$'sı tek sayı olan ve $(3, 4, 5)$'ten farklı bir ilkel üçlü için üç ters dönüşümden tam olarak biri pozitif bileşenler verir ve $c$'yi küçültür. @exr:dio-berggren alıştırması, $a$'sı tek sayı olan her ilkel üçlünün ağaçta tam olarak bir kez göründüğünü ispatlar.
 
 ::: figure fig:dio-berggren-tree {fig=t1-dio-berggren-tree width=0.95}
 İlkel Pisagor üçlüleri ağacının ilk üç düzeyi. $A$, $B$ ve $C$ dönüşümleri her üçlüyü soldan sağa üç çocuğuna gönderir. Her üçlüde uzunluğu tek sayı olan dik kenar başta yer alır.

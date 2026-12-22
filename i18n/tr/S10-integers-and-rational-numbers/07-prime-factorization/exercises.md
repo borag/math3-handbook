@@ -117,7 +117,7 @@ Her önerme yanlıştır. Nedenini açıklayın ve önermeyi düzeltin.
 :::
 
 ::: exercise exr:prm-odd-divisors {level=2}
-360'ın tek bölenlerini listeleyin. Bunları asal çarpanlara ayrılıştan nasıl bulabilirsiniz?
+360'ın tek sayı olan bölenlerini listeleyin. Bunları asal çarpanlara ayrılıştan nasıl bulabilirsiniz?
 :::
 
 ::: exercise exr:prm-endless {level=3}

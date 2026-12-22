@@ -63,7 +63,7 @@ $50, 47, 44, \dots$ dizisinin $S_n$ toplamlarından hangisi en büyüktür? Bulu
 :::
 
 ::: exercise exr:gau-middle {level=2}
-Bir aritmetik serinin terim sayısı tek, yani $n = 2m + 1$. Toplamının, $n$ ile orta terim $a_{m + 1}$ çarpımına eşit olduğunu gösterin. Bunu kullanarak orta terimi 13 olan 7 terimin toplamını bulun ve @fig:gau-balance ile karşılaştırın.
+Bir aritmetik serinin terim sayısı tek sayı, yani $n = 2m + 1$. Toplamının, $n$ ile orta terim $a_{m + 1}$ çarpımına eşit olduğunu gösterin. Bunu kullanarak orta terimi 13 olan 7 terimin toplamını bulun ve @fig:gau-balance ile karşılaştırın.
 :::
 
 ::: exercise exr:gau-consecutive {level=3}

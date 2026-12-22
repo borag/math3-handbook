@@ -19,7 +19,7 @@ reviewed_by: ""
 1. $5x^3 - x$ tektir. $x^3 + x^2$ ne tektir ne çifttir: $f(1) = 2$ ve $f(-1) = 0$. $\frac{x}{x^2 - 4}$, simetrik olan $x \ne \pm2$ tanım kümesinde tektir. $x^3 - 2$ tek değildir, çünkü $f(0) = -2 \ne 0$. $\frac1x$ tektir.
 2. $f(-3) = -4$. Tanım kümesinde 0 varsa @prop:eo-odd-zero uyarınca $f(0) = 0$ olur.
 3. $(2, -5)$.
-4. $f(-x) = (-x)|-x| = -x|x| = -f(x)$, yani $f$ tektir.
+4. $f(-x) = (-x)|-x| = -x|x| = -f(x)$, yani $f$ tek fonksiyondur.
 :::
 
 ::: answer chk:eo-algebra
@@ -112,7 +112,7 @@ $f(1) = 1 - 1 - 1 + 2 = 1$ ve $f(-1) = -1 - 1 + 1 + 2 = 1$. Ama $f(2) = 4$ ve $f
 
 (b) $p = 6$, bu yüzden $m = -2$ ve $f(-2) = -8 + 24 - 18 = -2$. Merkez $(-2, -2)$'dir.
 
-(c) $m = -1$ ve $c = 2$ ile $g(t) = \frac5t$ fonksiyonu tektir. Merkez $(-1, 2)$'dir.
+(c) $m = -1$ ve $c = 2$ ile $g(t) = \frac5t$ tek fonksiyondur. Merkez $(-1, 2)$'dir.
 
 (d) $2x - 1 = 2(x - 3) + 5$, bu yüzden $y = 2 + \frac{5}{x - 3}$. Merkez $(3, 2)$'dir.
 :::
@@ -140,7 +140,7 @@ $f(1) = 1 - 1 - 1 + 2 = 1$ ve $f(-1) = -1 - 1 + 1 + 2 = 1$. Ama $f(2) = 4$ ve $f
 :::
 
 ::: hint exr:eo-two-symmetries
-(a) $x = 1$ doğrusuna göre simetri $f(1 + s) = f(1 - s)$ verir. Bu yüzden $f(x + 2) = f\big(1 + (x + 1)\big) = f\big(1 - (x + 1)\big) = f(-x) = f(x)$. (b) Şimdi $f(1 + s) = -f(1 - s)$ olur ve $f$ tektir. Bu yüzden $f(x + 2) = -f(-x) = f(x)$.
+(a) $x = 1$ doğrusuna göre simetri $f(1 + s) = f(1 - s)$ verir. Bu yüzden $f(x + 2) = f\big(1 + (x + 1)\big) = f\big(1 - (x + 1)\big) = f(-x) = f(x)$. (b) Şimdi $f(1 + s) = -f(1 - s)$ olur ve $f$ tek fonksiyondur. Bu yüzden $f(x + 2) = -f(-x) = f(x)$.
 :::
 
 ::: hint exr:eo-general-cubic
@@ -148,11 +148,11 @@ $F(x) = x^3 + \frac ba x^2 + \frac ca x + \frac da$ olsun, böylece fonksiyon $a
 :::
 
 ::: hint exr:eo-parabola-no-centre
-$(m, k)$ bir merkez olsun. O zaman $g(t) = f(t + m) - k = at^2 + (2am + b)t + \big(f(m) - k\big)$ tektir, bu yüzden her $t$ için $g(t) + g(-t) = 2at^2 + 2\big(f(m) - k\big) = 0$ olur. $t = 0$ durumu $f(m) = k$ verir. Sonra $t = 1$ durumu $2a = 0$ verir ve bu yanlıştır.
+$(m, k)$ bir merkez olsun. O zaman $g(t) = f(t + m) - k = at^2 + (2am + b)t + \big(f(m) - k\big)$ tek fonksiyondur, bu yüzden her $t$ için $g(t) + g(-t) = 2at^2 + 2\big(f(m) - k\big) = 0$ olur. $t = 0$ durumu $f(m) = k$ verir. Sonra $t = 1$ durumu $2a = 0$ verir ve bu yanlıştır.
 :::
 
 ::: hint exr:eo-poly-converse
-$p$ çift olsun. Tek kısmı $\frac{p(x) - p(-x)}{2}$ her $x$'te 0'dır. Bunu hesaplayın: bu, $p$'nin tek üslü terimlerinden oluşan polinomdur. Bu bilgi uyarınca bütün katsayıları 0'dır.
+$p$ çift olsun. Tek kısmı $\frac{p(x) - p(-x)}{2}$ her $x$'te 0'dır. Bunu hesaplayın: bu, $p$'nin üssü tek sayı olan terimlerinden oluşan polinomdur. Bu bilgi uyarınca bütün katsayıları 0'dır.
 :::
 
 ::: hint exr:eo-euler

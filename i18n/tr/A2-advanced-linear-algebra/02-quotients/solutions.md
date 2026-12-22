@@ -112,7 +112,7 @@ Farklı $\ell_1, \dots, \ell_m$ asalları için $\sum_{k=1}^m c_k a_{\ell_k}$ if
 ::: solution exr:quo-cardinal-dimension
 1. $W$'nin bir $(w_j)_{j \in J}$ tabanını, yeni $(v_k)_{k \in K}$ vektörleriyle $V$'nin bir tabanına genişletin (@thm:fld-basis-exists). @thm:quo-dimension gereğince $v_k + W$ yan kümeleri $V/W$'nin bir tabanıdır, bu yüzden $\dim V = |J| + |K| = \dim W + \dim V/W$.
 2. $\dim V/W$ sonluysa ve $\dim V$ sonsuzsa $\dim W$ sonsuzdur. Sonsuz bir $\kappa$ kardinali ve sonlu bir $n$ için $\kappa + n = \kappa$ olduğundan $\dim V = \dim W + n = \dim W$.
-3. $1, x^2, x^4, \dots$'in gerdiği çift polinomlar $W$'dir. Üssü tek olan kuvvetler $V/W$'nin $x + W, x^3 + W, \dots$ tabanını verir ve iki boyut da sayılabilirdir.
+3. $1, x^2, x^4, \dots$'in gerdiği çift polinomlar $W$'dir. Üssü tek sayı olan kuvvetler $V/W$'nin $x + W, x^3 + W, \dots$ tabanını verir ve iki boyut da sayılabilirdir.
 :::
 
 ::: solution exr:quo-modules

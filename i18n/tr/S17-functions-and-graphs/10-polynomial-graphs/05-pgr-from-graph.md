@@ -30,7 +30,7 @@ Bir grafiği okurken kökleri ve grafiğin ekseni kesip kesmediğini ya da yaln�
 ::: example ex:pgr-read-quartic (Eksene değen dördüncü derece polinom)
 Derecesi 4 olan bir polinomun grafiği $x$ eksenine $-1$'de değiyor, 2'de ve 4'te ekseni kesiyor ve $(0, 4)$ noktasından geçiyor. Polinomu bulun.
 
-Değme, katlılığın çift, yani en az 2 olduğunu gösterir. Kesme noktalarında katlılık tek, yani her birinde en az 1 olmalıdır. $2 + 1 + 1 = 4$ derece olduğu için bunlar tam katlılıklardır. Böylece $p(x) = c(x + 1)^2 (x - 2)(x - 4)$ olur ve $p(0) = c \cdot 1 \cdot (-2) \cdot (-4) = 8c = 4$ bulunur. Yani $c = \frac12$ ve polinom şudur:
+Değme, katlılığın çift, yani en az 2 olduğunu gösterir. Kesme noktalarında katlılık tek sayı, yani her birinde en az 1 olmalıdır. $2 + 1 + 1 = 4$ derece olduğu için bunlar tam katlılıklardır. Böylece $p(x) = c(x + 1)^2 (x - 2)(x - 4)$ olur ve $p(0) = c \cdot 1 \cdot (-2) \cdot (-4) = 8c = 4$ bulunur. Yani $c = \frac12$ ve polinom şudur:
 $$ p(x) = \tfrac12 (x + 1)^2 (x - 2)(x - 4). $$
 @fig:pgr-read her iki grafiği gösteriyor.
 :::

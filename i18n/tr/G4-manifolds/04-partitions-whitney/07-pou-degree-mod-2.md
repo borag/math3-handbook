@@ -96,7 +96,7 @@ Birinci ve ikinci örnekler gereğince pozitif boyutlu kompakt bağlantılı bir
 $F \colon S^1 \to S^1$ dönüşümü için sayım inceltilebilir. Regüler bir $p$ noktasında $dF_p$ çemberin yönünü ya korur ya tersine çevirir; buna göre $+1$ ya da $-1$ sayın. $F^{-1}(y)$'nin işaretli sayısı $y$ regüler değerine bağlı değildir ve bu sayı, $F$'nin çemberi kendi etrafına kaç kez doladığını veren tam sayı derecesidir. Bölüm 10 bunu her boyuttan yönlendirilmiş manifoldlar arasındaki dönüşümler için tanımlar. @fig:pou-degree, kıvrımları olan $1$ dereceli bir dönüşümü gösteriyor.
 
 ::: figure fig:pou-degree {fig=g4-pou-degree width=1.0}
-İki kez geri kıvrılan $1$ dereceli bir $F \colon S^1 \to S^1$ dönüşümü; $\theta \in [0, 2\pi]$ üzerinde $F(\theta) = \theta + 1.6 \sin 2\theta$ açısı olarak çizilmiştir. $F$'nin değerleri $[0, 2\pi]$ içinde kalır. (a) $y_1 = 3$ ve $y_2 = 1.5$ regüler değerlerinin yatay doğrularıyla grafik. Ters görüntüler işaretlidir: $F$ artarken dolu, azalırken boş. (b) Aynı ters görüntüler tanım çemberi üzerinde, $F'$ işaretleriyle: $y_1$'in $1$, $y_2$'nin $3$ ters görüntüsü vardır, ikisi de tektir ve iki işaretli sayı da $1$'dir.
+İki kez geri kıvrılan $1$ dereceli bir $F \colon S^1 \to S^1$ dönüşümü; $\theta \in [0, 2\pi]$ üzerinde $F(\theta) = \theta + 1.6 \sin 2\theta$ açısı olarak çizilmiştir. $F$'nin değerleri $[0, 2\pi]$ içinde kalır. (a) $y_1 = 3$ ve $y_2 = 1.5$ regüler değerlerinin yatay doğrularıyla grafik. Ters görüntüler işaretlidir: $F$ artarken dolu, azalırken boş. (b) Aynı ters görüntüler tanım çemberi üzerinde, $F'$ işaretleriyle: $y_1$'in $1$, $y_2$'nin $3$ ters görüntüsü vardır, ikisi de tek sayıdır ve iki işaretli sayı da $1$'dir.
 :::
 
 ::: algorithm alg:pou-degree (Çember dönüşümünün derecesi)
@@ -109,7 +109,7 @@ Girdi: açılar üzerinde verilen pürüzsüz bir $F$ çember dönüşümü, bir
 Çıktı: $\# F^{-1}(y)$ sayısı, paritesi $\deg_2 F$ ve tam sayı derecesi.
 :::
 
-$\lvert d_{i+1} - d_i \rvert < \pi$ koşulu, indirgenmiş farkın $\pi$'den $-\pi$'ye sıçramasını atlar; bu bir ters görüntü değildir. $m$ yeterince büyükse, bir regüler değerin her ters görüntüsü bir kez sayılır. `examples/G4/whitney` paketi algoritmayı @fig:pou-degree içindeki dönüşümde birçok $y$ değeri için çalıştırır ve testi sayıların tek, işaretli sayıların hepsinin $1$ olduğunu kontrol eder.
+$\lvert d_{i+1} - d_i \rvert < \pi$ koşulu, indirgenmiş farkın $\pi$'den $-\pi$'ye sıçramasını atlar; bu bir ters görüntü değildir. $m$ yeterince büyükse, bir regüler değerin her ters görüntüsü bir kez sayılır. `examples/G4/whitney` paketi algoritmayı @fig:pou-degree içindeki dönüşümde birçok $y$ değeri için çalıştırır ve testi sayıların tek sayı olduğunu, işaretli sayıların hepsinin $1$ olduğunu kontrol eder.
 
 ```go file=examples/G4/whitney/degree.go region=degree
 // Reduce returns the angle x reduced to the interval (-pi, pi].

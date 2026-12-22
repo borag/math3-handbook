@@ -75,7 +75,7 @@ Harfler P, R, O, B, A, B, I, L, I, T ve Y'dir. B 2 kartta bulunur, bu yüzden $P
 :::
 
 ::: solution exr:prb-sums
-6 toplamı (1, 5), (2, 4), (3, 3), (4, 2) ve (5, 1) ikililerinden gelir, bu yüzden $P(\text{toplam } 6) = \tfrac{5}{36}$. 10, 11 ve 12 toplamları sırasıyla 3, 2 ve 1 ikiliden gelir, bu yüzden $P(\text{toplam } 10 \text{ veya daha fazla}) = \tfrac{6}{36} = \tfrac{1}{6}$. Bir zarın tek, ötekinin çift olduğu durumda toplam tektir. Bu, ilk zarın tek olduğu $3 \times 3 = 9$ ikilide ve ilk zarın çift olduğu 9 ikilide olur, bu yüzden $P(\text{tek toplam}) = \tfrac{18}{36} = \tfrac{1}{2}$.
+6 toplamı (1, 5), (2, 4), (3, 3), (4, 2) ve (5, 1) ikililerinden gelir, bu yüzden $P(\text{toplam } 6) = \tfrac{5}{36}$. 10, 11 ve 12 toplamları sırasıyla 3, 2 ve 1 ikiliden gelir, bu yüzden $P(\text{toplam } 10 \text{ veya daha fazla}) = \tfrac{6}{36} = \tfrac{1}{6}$. Bir zarın tek, ötekinin çift olduğu durumda toplam tektir. Bu, ilk zarın tek olduğu $3 \times 3 = 9$ ikilide ve ilk zarın çift olduğu 9 ikilide olur, bu yüzden $P(\text{toplam tek}) = \tfrac{18}{36} = \tfrac{1}{2}$.
 :::
 
 ::: solution exr:prb-difference

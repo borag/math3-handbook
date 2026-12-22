@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:lef-antipodal
 1. $\deg a = (-1)^{n+1}$'dir, dolayısıyla bütün $n$'ler için $L(a) = 1 + (-1)^n (-1)^{n+1} = 0$'dır.
-2. Tek $n$ için $S^n \subseteq \mathbb{C}^{(n+1)/2}$ olarak görün ve $h_t(z) = e^{i \pi t} z$ alın. O zaman, madde 1'deki gibi, $L(a) = L(\mathrm{id}) = 1 + (-1)^n = 0$'dır.
+2. $n$ tek sayı iken $S^n \subseteq \mathbb{C}^{(n+1)/2}$ olarak görün ve $h_t(z) = e^{i \pi t} z$ alın. O zaman, madde 1'deki gibi, $L(a) = L(\mathrm{id}) = 1 + (-1)^n = 0$'dır.
 3. $\deg r = -1$'dir, dolayısıyla $L(r) = 1 - (-1)^n$'dir: çift $n$ için $0$ ve tek $n$ için $2$. Sabit noktalar, o koordinatı $0$ olan noktalardır; bunlar bir $S^{n-1}$ küresi oluşturur.
 :::
 

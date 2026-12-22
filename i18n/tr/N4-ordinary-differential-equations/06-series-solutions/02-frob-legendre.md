@@ -14,7 +14,7 @@ Bu denklem, küresel koordinatlardaki Laplace denkleminden gelir. Orada $t = \co
 
 $y = \sum_k a_k t^k$ alındığında @eq:frob-legendre denkleminin dört terimi $t^k$ için $(k + 2)(k + 1) a_{k+2}$, $-k(k - 1) a_k$, $-2k a_k$ ve $\lambda a_k$ katsayılarını verir. Buna göre
 $$ a_{k+2} = \frac{k(k + 1) - \lambda}{(k + 2)(k + 1)} \, a_k . $$ {#eq:frob-legendre-recurrence}
-Bağıntı $a_k$'yı yalnızca $a_{k+2}$ ile bağlar. $a_0 = 1$, $a_1 = 0$ seçimi bir çift çözüm, $a_0 = 0$, $a_1 = 1$ seçimi bir tek çözüm verir. $p = -2t/(1 - t^2)$ ve $q = \lambda/(1 - t^2)$ katsayılarının serilerinin yarıçapı $1$'dir. Bu yüzden @thm:frob-analytic gereğince her iki seri de $|t| < 1$ için yakınsar.
+Bağıntı $a_k$'yı yalnızca $a_{k+2}$ ile bağlar. $a_0 = 1$, $a_1 = 0$ seçimi çift fonksiyon olan bir çözüm, $a_0 = 0$, $a_1 = 1$ seçimi tek fonksiyon olan bir çözüm verir. $p = -2t/(1 - t^2)$ ve $q = \lambda/(1 - t^2)$ katsayılarının serilerinin yarıçapı $1$'dir. Bu yüzden @thm:frob-analytic gereğince her iki seri de $|t| < 1$ için yakınsar.
 
 $\lambda = n(n + 1)$ yazın. Her gerçek $\lambda \ge -\frac14$ değeri, gerçek bir $n \ge -\frac12$ ile bu biçimdedir ve o zaman @eq:frob-legendre-recurrence bağıntısının payı şöyle çarpanlarına ayrılır:
 $$ k(k + 1) - n(n + 1) = (k - n)(k + n + 1) . $$

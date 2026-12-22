@@ -9,11 +9,11 @@ reviewed_by: ""
 İspat, çift ve tek sayıları kullanır. Bir doğal sayı, bir $k$ doğal sayısı için $2k$ biçimindeyse çifttir, $2k + 1$ biçimindeyse tektir. Her doğal sayı ya çifttir ya tektir, ikisi birden olamaz.
 
 ::: proposition prop:irr-odd-square (Tek sayının karesi)
-Tek sayının karesi tektir. Yani $p^2$ çiftse $p$ de çifttir.
+Tek sayının karesi tek sayıdır. Yani $p^2$ çiftse $p$ de çifttir.
 :::
 
 ::: proof
-$p = 2k + 1$ tek olsun. O zaman
+$p = 2k + 1$ tek sayı olsun. O zaman
 $$
 p^2 = (2k + 1)^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1,
 $$
@@ -23,7 +23,7 @@ ve bu sayı tektir. Şimdi $p^2$ çift olsun. $p$ tek olsaydı, ilk kısmın gö
 @fig:irr-odd-square ilk kısmı noktalarla gösteriyor. Her satırında $2k + 1$ nokta olan $2k + 1$ satırlık bir kare, $k$'ye $k$ noktalık dört bloktan, $k$ noktalık dört şeritten ve ortadaki bir noktadan oluşur. Ortadaki nokta olmazsa noktalar çiftler oluşturur.
 
 ::: figure fig:irr-odd-square {fig=s12-irr-odd-square width=0.4}
-$k = 3$ için 7'ye 7 noktalık bir kare. 3'e 3 noktalık dört blok, 3 noktalık dört şerit ve ortada bir nokta. Yani $7^2 = 4 \cdot 9 + 4 \cdot 3 + 1$ tektir.
+$k = 3$ için 7'ye 7 noktalık bir kare. 3'e 3 noktalık dört blok, 3 noktalık dört şerit ve ortada bir nokta. Yani $7^2 = 4 \cdot 9 + 4 \cdot 3 + 1$ tek sayıdır.
 :::
 
 ## Olmayana ergi yoluyla ispat

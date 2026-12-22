@@ -38,7 +38,7 @@ $x > 0$ için $0^x = 0$ almak doğaldır. $x < 0$ için kuvvet $\frac{1}{0^{-x}}
 
 Tam sayı üslerde negatif taban zararsızdır: $(-2)^3 = -8$ ve $(-2)^{-2} = \frac{1}{4}$. Sorun kesirlerle başlar. Bölüm 2'de $(-8)^{1/3}$ ve $(-8)^{2/6}$ tuzağıyla karşılaştık. $-8$'in küpkökü $-2$'dir, ama $(-8)^{2/6}$ ifadesi $\sqrt[6]{(-8)^2} = \sqrt[6]{64}$ diye okunursa $2$ olur. Aynı üssün iki adı, $\frac{1}{3} = \frac{2}{6}$, iki farklı değer verir.
 
-Yalnızca en sade biçimde yazılmış, paydası tek olan kesirleri kullansak bile, yani negatif bir sayının tek dereceden kökünün var olduğu durumda bile, noktalar bir eğri oluşturmaz. @fig:rexp-negative, tek $q \le 9$ için $\left(\frac{p}{q}, (-2)^{p/q}\right)$ noktalarını gösterir. Payı çift olan bir kesir pozitif bir kuvvet, payı tek olan bir kesir negatif bir kuvvet verir. Her üssün yakınında iki türden de noktalar vardır: eksenin üstünde yaklaşık $2^x$, altında yaklaşık $-2^x$.
+Yalnızca en sade biçimde yazılmış, paydası tek sayı olan kesirleri kullansak bile, yani negatif bir sayının derecesi tek sayı olan kökünün var olduğu durumda bile, noktalar bir eğri oluşturmaz. @fig:rexp-negative, $q \le 9$ tek sayıları için $\left(\frac{p}{q}, (-2)^{p/q}\right)$ noktalarını gösterir. Payı çift olan bir kesir pozitif bir kuvvet, payı tek olan bir kesir negatif bir kuvvet verir. Her üssün yakınında iki türden de noktalar vardır: eksenin üstünde yaklaşık $2^x$, altında yaklaşık $-2^x$.
 
 ::: figure fig:rexp-negative {fig=s18-rexp-negative width=0.85}
 0 ile 2 arasında, en sade biçimdeki $\frac{p}{q}$ kesirleri için $q = 1, 3, 5, 7, 9$ olmak üzere $\left(\frac{p}{q}, (-2)^{p/q}\right)$ noktaları. Dolu noktaların payı çifttir ve eksenin üstündedir. Halkaların payı tektir ve eksenin altındadır. Kesikli eğriler $y = 2^x$ ve $y = -2^x$ eğrileridir.
@@ -55,7 +55,7 @@ Her gerçek $c$ sayısı için $c^2 = c \cdot c$, aynı işaretli iki sayının 
 :::
 
 ::: pitfall pit:rexp-calculator (En iyisini hesap makinesi bilir)
-Kim, hesap makinesine $(-8)^{\wedge}(1/3)$ yazar ve bir hata ya da içinde $i$ olan tuhaf bir sayı alır. $(-8)^{\wedge}(2/6)$ yazar ve 2 alır. Hesap makinesi bozuk değildir. Kesirli üslü kuvvetler pozitif bir taban ister. $-8$'in küpkökü için $\sqrt[3]{-8} = -2$ yazın ve Bölüm 2'deki tek dereceden kök kurallarını kullanın.
+Kim, hesap makinesine $(-8)^{\wedge}(1/3)$ yazar ve bir hata ya da içinde $i$ olan tuhaf bir sayı alır. $(-8)^{\wedge}(2/6)$ yazar ve 2 alır. Hesap makinesi bozuk değildir. Kesirli üslü kuvvetler pozitif bir taban ister. $-8$'in küpkökü için $\sqrt[3]{-8} = -2$ yazın ve Bölüm 2'deki derecesi tek sayı olan köklerin kurallarını kullanın.
 :::
 
 Bundan sonra gerçek üslü bir kuvvetin tabanı pozitif bir sayıdır. Sonuç her zaman pozitiftir: her $b > 0$ ve her gerçek $x$ için $b^x > 0$ olur.
@@ -63,6 +63,6 @@ Bundan sonra gerçek üslü bir kuvvetin tabanı pozitif bir sayıdır. Sonuç h
 ::: check chk:rexp-bases
 1. $\left(\frac{1}{3}\right)^{\pi}$ sayısını 3'ün bir kuvveti olarak yazın ve $\left(\frac{1}{3}\right)^{3}$ sayısından büyük mü küçük mü olduğuna karar verin.
 2. $(0, 1)$, $(1, 2)$ ve $(-1, 2)$ noktalarından hangileri $y = \left(\frac{1}{2}\right)^x$ grafiği üzerindedir?
-3. $(-2)^{1/3}$, $(-2)^{2/3}$ ve $(-2)^{3/3}$ değerlerini tek dereceden köklerle gerçek sayılar olarak hesaplayın. Bunlar eksenin üstünde mi, altında mı?
+3. $(-2)^{1/3}$, $(-2)^{2/3}$ ve $(-2)^{3/3}$ değerlerini derecesi tek sayı olan köklerle gerçek sayılar olarak hesaplayın. Bunlar eksenin üstünde mi, altında mı?
 4. Kitap neden $(-3)^{\sqrt{2}}$ ifadesini tanımlamaz?
 :::

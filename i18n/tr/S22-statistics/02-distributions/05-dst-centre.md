@@ -15,7 +15,7 @@ Ortalama denge noktasıdır. Ortancanın kendine özgü bir özelliği vardır: 
 ::: proposition prop:dst-median-min (Ortanca uzaklıkların toplamını en küçük yapar)
 $x_1 \leq x_2 \leq \cdots \leq x_n$ sıralı bir liste olsun. Her $c$ sayısı için şu toplamı tanımlayalım:
 $$ S(c) = \sum_{i=1}^{n} |x_i - c| $$
-$n$ tekse $S(c)$ en küçük değerini yalnızca ortanca olan $c = x_{(n+1)/2}$ noktasında alır. $n$ çiftse $S(c)$ en küçük değerini $x_{n/2}$ ile $x_{n/2+1}$ arasındaki $c$ sayılarında ve yalnızca onlarda alır; ortanca bunlardan biridir.
+$n$ tek sayıysa $S(c)$ en küçük değerini yalnızca ortanca olan $c = x_{(n+1)/2}$ noktasında alır. $n$ çiftse $S(c)$ en küçük değerini $x_{n/2}$ ile $x_{n/2+1}$ arasındaki $c$ sayılarında ve yalnızca onlarda alır; ortanca bunlardan biridir.
 :::
 
 ::: proof
@@ -25,7 +25,7 @@ $n$ tekse $S(c)$ en küçük değerini yalnızca ortanca olan $c = x_{(n+1)/2}$ 
 $$ S(c) \geq (x_n - x_1) + (x_{n-1} - x_2) + \cdots + (x_{n/2+1} - x_{n/2}) . $$
 Sağ taraf $c$'ye bağlı değildir. Eşitlik ancak ve ancak $c$, $x_i$ ile $x_{n+1-i}$ arasındaki her aralıkta bulunuyorsa sağlanır. Bu aralıklar iç içedir, dolayısıyla bu koşul $c$'nin en içteki aralıkta, yani $x_{n/2}$ ile $x_{n/2+1}$ arasında olması demektir. Bu iki değerin ortalaması olan ortanca da bu aralıktadır.
 
-$n$ tekse ortadaki $m = x_{(n+1)/2}$ değerinin eşi yoktur. O zaman $S(c)$, $\frac{n-1}{2}$ çiftin toplamı ile $|m - c|$ değerinin toplamıdır. Çiftlerin toplamı, $m$'yi içeren en içteki aralıktaki her $c$ için en küçüktür. $|m - c| \geq 0$ ise yalnızca $c = m$ için en küçüktür. Demek ki $S(c)$ en küçük değerini yalnızca $c = m$ noktasında alır.
+$n$ tek sayıysa ortadaki $m = x_{(n+1)/2}$ değerinin eşi yoktur. O zaman $S(c)$, $\frac{n-1}{2}$ çiftin toplamı ile $|m - c|$ değerinin toplamıdır. Çiftlerin toplamı, $m$'yi içeren en içteki aralıktaki her $c$ için en küçüktür. $|m - c| \geq 0$ ise yalnızca $c = m$ için en küçüktür. Demek ki $S(c)$ en küçük değerini yalnızca $c = m$ noktasında alır.
 :::
 
 @fig:dst-absdev, 1, 2, 4, 7, 11 listesi için $S(c)$ değerini gösteriyor. Grafik, köşeleri verilerde olan doğru parçalarından oluşur. En alçak noktası ortanca olan 4'tedir ve $S(4) = 15$ olur. Ortalama olan 5'te toplam 16'dır. Bölüm 3, ortalamanın başka bir toplamı en küçük yaptığını gösterir: sapmaların karelerinin toplamını.

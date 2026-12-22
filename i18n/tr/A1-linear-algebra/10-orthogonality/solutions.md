@@ -134,7 +134,7 @@ Normal denklemler $\langle 1, 1 \rangle a + \langle x, 1 \rangle b = \langle x^2
 ::: hint exr:orth-legendre
 1. $\langle x^k, x^l \rangle = \int_{-1}^1 x^{k+l} \, dx$ değeri $k + l$ çift olduğunda $2/(k + l + 1)$, tek olduğunda 0'dır. $x^3$ için yalnızca $x$ üzerindeki izdüşümüne ihtiyacınız vardır: $\langle x^3, x \rangle / \langle x, x \rangle = \tfrac{2/5}{2/3} = \tfrac35$.
 2. $P_0 = 1$, $P_1 = x$, $P_2 = \tfrac12(3x^2 - 1)$, $P_3 = \tfrac12(5x^3 - 3x)$.
-3. Üssü tek olan bir kuvvet ile üssü çift olan bir kuvvetin çarpımı, tek fonksiyon olur.
+3. Üssü tek sayı olan bir kuvvet ile üssü çift sayı olan bir kuvvetin çarpımı, tek fonksiyon olur.
 :::
 
 ::: hint exr:orth-reorthogonalize

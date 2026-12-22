@@ -137,7 +137,7 @@ $\mathbb{E}[N(N-1)] = \operatorname{Var}(N) + \mathbb{E}[N]^2 - \mathbb{E}[N]$ v
 :::
 
 ::: hint exr:gf-loaded-dice-impossible
-Toplamın olasılık üreten fonksiyonu $s^2 a(s) \, b(s) = \frac{1}{11} s^2 (1 + s + \cdots + s^{10})$ olurdu. $s \ne 1$ için $1 + s + \cdots + s^{10} = (1 - s^{11})/(1 - s)$ ifadesi 0 değildir ve $s = 1$ noktasında değeri 11'dir. Yani $a(s) \, b(s)$'in gerçek kökü yoktur. $s^{10}$'un katsayısı $a_5 b_5 = \frac{1}{11} > 0$'dır, bu yüzden $a$ ve $b$'nin ikisi de 5. derecedendir. Tek dereceli gerçek katsayılı bir polinomun gerçek bir kökü vardır (@thm:intermediate-value), bu bir çelişkidir.
+Toplamın olasılık üreten fonksiyonu $s^2 a(s) \, b(s) = \frac{1}{11} s^2 (1 + s + \cdots + s^{10})$ olurdu. $s \ne 1$ için $1 + s + \cdots + s^{10} = (1 - s^{11})/(1 - s)$ ifadesi 0 değildir ve $s = 1$ noktasında değeri 11'dir. Yani $a(s) \, b(s)$'in gerçek kökü yoktur. $s^{10}$'un katsayısı $a_5 b_5 = \frac{1}{11} > 0$'dır, bu yüzden $a$ ve $b$'nin ikisi de 5. derecedendir. Derecesi tek sayı olan gerçek katsayılı bir polinomun gerçek bir kökü vardır (@thm:intermediate-value), bu bir çelişkidir.
 :::
 
 ::: hint exr:gf-sicherman-dice

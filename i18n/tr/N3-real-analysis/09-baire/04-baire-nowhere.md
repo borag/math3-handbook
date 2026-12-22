@@ -28,10 +28,10 @@ $$ W(x) = \sum_{k=0}^\infty a^k \cos(b^k \pi x) , \qquad x \in \mathbb{R} . $$ {
 ::: lean def:baire-weierstrass-function
 :::
 
-Terimler süreklidir ve $\sum a^k < \infty$ olmak üzere $|a^k \cos(b^k \pi x)| \le a^k$ olur. Bu yüzden Weierstrass M-testi (@thm:weierstrass-m-test) gereğince seri düzgün yakınsar ve $W$ süreklidir. $ab < 1$ olduğunda, terimleri $-\pi (ab)^k \sin(b^k \pi x)$ olan türevler serisi de düzgün yakınsar ve $W$ her noktada türevlenebilirdir. İlginç durum $ab \ge 1$ durumudur. Weierstrass 1872'de, $b$ bir tek tam sayı ve $ab > 1 + \tfrac{3\pi}{2}$ olduğunda $W$'nin hiçbir noktada türevi olmadığını ispatladı [@duboisreymond1875]. Onun ispatını veriyoruz.
+Terimler süreklidir ve $\sum a^k < \infty$ olmak üzere $|a^k \cos(b^k \pi x)| \le a^k$ olur. Bu yüzden Weierstrass M-testi (@thm:weierstrass-m-test) gereğince seri düzgün yakınsar ve $W$ süreklidir. $ab < 1$ olduğunda, terimleri $-\pi (ab)^k \sin(b^k \pi x)$ olan türevler serisi de düzgün yakınsar ve $W$ her noktada türevlenebilirdir. İlginç durum $ab \ge 1$ durumudur. Weierstrass 1872'de, $b$ tek sayı ve $ab > 1 + \tfrac{3\pi}{2}$ olduğunda $W$'nin hiçbir noktada türevi olmadığını ispatladı [@duboisreymond1875]. Onun ispatını veriyoruz.
 
 ::: proposition prop:baire-weierstrass-function (Weierstrass fonksiyonunun türevi yoktur)
-$0 < a < 1$ olsun, $b$ bir tek tam sayı olsun ve $ab > 1 + \tfrac{3\pi}{2}$ olsun. O zaman @eq:baire-weierstrass ile verilen $W$ fonksiyonu $\mathbb{R}$ üzerinde süreklidir ve hiçbir noktada sonlu türevi yoktur.
+$0 < a < 1$ olsun, $b$ tek sayı olsun ve $ab > 1 + \tfrac{3\pi}{2}$ olsun. O zaman @eq:baire-weierstrass ile verilen $W$ fonksiyonu $\mathbb{R}$ üzerinde süreklidir ve hiçbir noktada sonlu türevi yoktur.
 :::
 
 ::: proof
@@ -43,7 +43,7 @@ $y_m$ noktasındaki fark bölümünü, $k < m$ olan terimlere ve $k \ge m$ olan 
 $$ \frac{W(y_m) - W(x)}{y_m - x} = \sum_{k < m} a^k \frac{\cos(b^k \pi y_m) - \cos(b^k \pi x)}{y_m - x} + \sum_{k \ge m} a^k \frac{\cos(b^k \pi y_m) - \cos(b^k \pi x)}{y_m - x} = S_1 + S_2 . $$
 Ortalama değer teoremi (@thm:mean-value) gereğince $|\cos(b^k \pi y) - \cos(b^k \pi x)| \le b^k \pi |y - x|$ olur. Dolayısıyla şu geçerlidir:
 $$ |S_1| \le \pi \sum_{k < m} (ab)^k = \pi \frac{(ab)^m - 1}{ab - 1} < \frac{\pi (ab)^m}{ab - 1} . $$
-$k \ge m$ için $b^{k-m}$ sayısı tektir. $b^k y_m = b^{k-m}(\alpha_m - 1)$ sayısı, tek ya da çift olma bakımından $\alpha_m - 1$ ile aynı olan bir tam sayıdır, bu yüzden $\cos(b^k \pi y_m) = -(-1)^{\alpha_m}$ olur. Ayrıca $b^k x = b^{k-m} \alpha_m + b^{k-m} \xi_m$ olur ve toplam formülü $\cos(b^k \pi x) = (-1)^{\alpha_m} \cos(b^{k-m} \pi \xi_m)$ verir. Buradan şu elde edilir:
+$k \ge m$ için $b^{k-m}$ tek sayıdır. $b^k y_m = b^{k-m}(\alpha_m - 1)$ sayısı, tek ya da çift olma bakımından $\alpha_m - 1$ ile aynı olan bir tam sayıdır, bu yüzden $\cos(b^k \pi y_m) = -(-1)^{\alpha_m}$ olur. Ayrıca $b^k x = b^{k-m} \alpha_m + b^{k-m} \xi_m$ olur ve toplam formülü $\cos(b^k \pi x) = (-1)^{\alpha_m} \cos(b^{k-m} \pi \xi_m)$ verir. Buradan şu elde edilir:
 $$ S_2 = (-1)^{\alpha_m} \sum_{k \ge m} a^k \, \frac{1 + \cos(b^{k-m} \pi \xi_m)}{x - y_m} . $$
 Toplamın her terimi en az $0$'dır. $|\xi_m| \le \tfrac12$ için $\cos(\pi \xi_m) \ge 0$ ve $x - y_m \le 3/(2b^m)$ olduğundan $k = m$ terimi en az $a^m b^m \cdot \tfrac23$'tür. Yani $S_2$'nin işareti $(-1)^{\alpha_m}$'dir ve $|S_2| \ge \tfrac23 (ab)^m$ olur.
 

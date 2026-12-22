@@ -10,7 +10,7 @@ Bölümde iki tür sonuç vardır. Bazıları tek tek sayılara bir noktayla ya 
 
 ## 5, 6 ve 7 için öngörü
 
-$n \equiv 5, 6$ ya da $7 \pmod 8$ olsun. $m$ karesiz olmak üzere $n = mk^2$ ise $n \not\equiv 0, 4 \pmod 8$ olduğundan $k$ tektir. Bu yüzden $k^2 \equiv 1 \pmod 8$ ve $m \equiv n \pmod 8$ olur. @thm:cnum-parity gereğince $E_m$ eğrisinin kök numarası $-1$'dir. O zaman L-fonksiyonunun fonksiyonel denklemi, $L(E_m, s)$ fonksiyonunun $s = 1$ noktasında, mertebesi bir tek sayı olan bir sıfırının olmasını gerektirir. Birch ve Swinnerton-Dyer sanısı rankın bu mertebeye eşit olduğunu söyler, bu yüzden rankın en az 1 olduğunu öngörür.
+$n \equiv 5, 6$ ya da $7 \pmod 8$ olsun. $m$ karesiz olmak üzere $n = mk^2$ ise $n \not\equiv 0, 4 \pmod 8$ olduğundan $k$ tek sayıdır. Bu yüzden $k^2 \equiv 1 \pmod 8$ ve $m \equiv n \pmod 8$ olur. @thm:cnum-parity gereğince $E_m$ eğrisinin kök numarası $-1$'dir. O zaman L-fonksiyonunun fonksiyonel denklemi, $L(E_m, s)$ fonksiyonunun $s = 1$ noktasında, mertebesi bir tek sayı olan bir sıfırının olmasını gerektirir. Birch ve Swinnerton-Dyer sanısı rankın bu mertebeye eşit olduğunu söyler, bu yüzden rankın en az 1 olduğunu öngörür.
 
 ::: remark rem:cnum-five-six-seven (5, 6 ve 7 için sanı)
 Sanı: $n \equiv 5, 6$ ya da $7 \pmod 8$ olan her $n \geq 1$ tam sayısı bir kongrüent sayıdır.
@@ -29,13 +29,13 @@ Yukarıdaki akıl yürütme gereğince bu, Birch ve Swinnerton-Dyer sanısının
 Bu sınıflardaki en küçük $n$'ler için sanı bir teoremdir.
 
 ::: proposition prop:cnum-heegner (Heegner ve Monsky, ispatsız)
-$p$ bir tek asal olsun.
+$p$ tek sayı olan bir asal olsun.
 
 1. $p \equiv 5$ ya da $7 \pmod 8$ ise $p$ bir kongrüent sayıdır.
 2. $p \equiv 3 \pmod 4$ ise $2p$ bir kongrüent sayıdır.
 :::
 
-Bunlar, 5, 6 ve 7 sınıflarında bir tane tek asal çarpanı olan $n$'lerdir, çünkü $2p \equiv 6 \pmod 8$ ancak ve ancak $p \equiv 3 \pmod 4$ ise sağlanır. Heegner bu durumların bazılarını 1952'de ispatladı [@heegner1952], Birch ve Stephens bunları genişletti. Monsky ispatı tamamladı [@tian2014, Açıklama 1.2].
+Bunlar, 5, 6 ve 7 sınıflarında tek sayı olan bir tane asal çarpanı olan $n$'lerdir, çünkü $2p \equiv 6 \pmod 8$ ancak ve ancak $p \equiv 3 \pmod 4$ ise sağlanır. Heegner bu durumların bazılarını 1952'de ispatladı [@heegner1952], Birch ve Stephens bunları genişletti. Monsky ispatı tamamladı [@tian2014, Açıklama 1.2].
 
 Bunu ispatlamıyoruz, ama fikir şudur. $E_n$ eğrisi, bir modüler eğrinin $\mathbb{Q}$ üzerinde tanımlı bir dönüşüm altındaki görüntüsüdür. Modüler eğrinin, sanal kuadratik bir düzenle karmaşık çarpımı olan özel noktaları, $E_n$ eğrisinin daha büyük bir sayı cismi üzerindeki noktalarına gider. Böyle bir noktanın $\mathbb{Q}$'ya inen izi bir rasyonel nokta, bir Heegner noktası verir. Zor olan, bunun $O$, $(0, 0)$, $(\pm n, 0)$ noktalarından biri olmadığını göstermektir. O zaman @thm:cnum-torsion gereğince bu, sonsuz mertebeli bir noktadır ve $n$ kongrüenttir.
 
@@ -56,7 +56,7 @@ Bu $n$'ler için kök numarası $+1$'dir, bu yüzden Ш sonluysa rank çifttir v
 Tian 2014'te sanıyı, asal çarpan sayısı istenildiği gibi seçilebilen sonsuz çoklukta $n$ için ispatladı.
 
 ::: proposition prop:cnum-tian (Tian, ispatsız)
-Her $k \geq 0$ tam sayısı ve 8 modülündeki 5, 6 ve 7 kalan sınıflarının her biri için, o sınıfta tam $k + 1$ tane tek asal çarpanı olan sonsuz çoklukta karesiz kongrüent sayı vardır.
+Her $k \geq 0$ tam sayısı ve 8 modülündeki 5, 6 ve 7 kalan sınıflarının her biri için, o sınıfta tek sayı olan tam $k + 1$ tane asal çarpanı olan sonsuz çoklukta karesiz kongrüent sayı vardır.
 :::
 
 Bu, [@tian2014, Teorem 1.1] sonucudur. $k = 0$ durumu @prop:cnum-heegner önermesidir, $k = 1$ durumu ise Monsky ve Gross'a aittir. Tian'ın ispatı da Heegner noktalarını kullanır. Bunları asalların çarpımları için kurar ve $k$ üzerine tümevarımla sonsuz mertebeli olduklarını gösterir. Bu, sanıyı bütün $n$'ler için ispatlamaz: teorem her sınıfta sonsuz çoklukta $n$ verir, hepsini vermez.
@@ -68,14 +68,14 @@ $n \equiv 1, 2, 3 \pmod 8$ için kök numarası $+1$'dir ve Ш sonluysa rank çi
 Heath-Brown, Bölüm 5'teki $s$ Selmer rankını karesiz $n$'ler üzerinden ortalama olarak inceledi [@heathbrown1993; @heathbrown1994]. $n \equiv 1 \pmod 8$ olan karesiz $n \leq X$ sayıları üzerinden $2^s$ ortalamasının, $X$ büyürken 3'e yakınsadığını, $n \equiv 3 \pmod 8$ için de aynısının geçerli olduğunu ispatladı. Bunu kaynaktan alıyoruz.
 
 ::: proposition prop:cnum-third (Üçte biri kongrüent değildir)
-$\varepsilon > 0$ olsun. Yeterince büyük her $X$ için, $n \equiv 1 \pmod 8$ olan tek karesiz $n \leq X$ sayılarının en az $1/3 - \varepsilon$ oranındaki kısmı kongrüent değildir. Aynısı $n \equiv 3 \pmod 8$ için de geçerlidir.
+$\varepsilon > 0$ olsun. Yeterince büyük her $X$ için, $n \equiv 1 \pmod 8$ olan karesiz $n \leq X$ tek sayılarının en az $1/3 - \varepsilon$ oranındaki kısmı kongrüent değildir. Aynısı $n \equiv 3 \pmod 8$ için de geçerlidir.
 :::
 
 ::: proof
 1 ya da 3 sınıfını sabitleyin ve $f$, bu sınıftaki $n \leq X$ sayıları içinde $s = 0$ olanların oranı olsun. @thm:cnum-parity teoreminin 2. maddesi gereğince $s$ çifttir. Bu yüzden $s = 0$ iken $2^s = 1$, aksi hâlde $2^s \geq 4$ olur. O zaman $2^s$ ortalaması en az $f + 4(1 - f) = 4 - 3f$ olur. Heath-Brown teoremi gereğince bu ortalama büyük $X$ için en çok $3 + 3\varepsilon$ olur, bu yüzden $f \geq 1/3 - \varepsilon$ olur. $s = 0$ için @sec:tdsc-selmer kısmındaki $r \leq s$ sınırı gereğince rank 0'dır, bu yüzden @thm:cnum-congruent-rank gereğince $n$ kongrüent değildir.
 :::
 
-1000'in altındaki veriler daha ileri gider. $n \equiv 1$ ya da $3 \pmod 8$ olan 199 tek karesiz $n < 1000$ sayısından yalnızca 34'ü Tunnell testini geçer, öteki 165'i ise @thm:cnum-tunnell gereğince kongrüent değildir. Tablo, karesiz bir $n$'nin durumunu sınıfına göre özetler.
+1000'in altındaki veriler daha ileri gider. $n \equiv 1$ ya da $3 \pmod 8$ olan 199 karesiz $n < 1000$ tek sayısından yalnızca 34'ü Tunnell testini geçer, öteki 165'i ise @thm:cnum-tunnell gereğince kongrüent değildir. Tablo, karesiz bir $n$'nin durumunu sınıfına göre özetler.
 
 | $n \bmod 8$ | Kök numarası | İspatlanan | Öngörülen |
 | --- | --- | --- | --- |

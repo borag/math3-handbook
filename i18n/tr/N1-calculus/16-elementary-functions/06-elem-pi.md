@@ -53,7 +53,7 @@ Madde 3, @eq:elem-quarter-turn ile $x = \pi/2$ ve $x = \pi$ alınarak çıkar. M
 @fig:elem-sin-cos iki fonksiyonu iki periyot boyunca gösteriyor. $\cos$ grafiği, $\sin$ grafiğinin $\pi/2$ kadar sola kaydırılmış hâlidir. Bu da @eq:elem-quarter-turn ile söylenenin aynısıdır.
 
 ::: figure fig:elem-sin-cos {fig=n1-sin-cos width=1}
-$[-2\pi, 2\pi]$ üzerinde $\sin x$ (renkli) ve $\cos x$ (kesikli), serilerinden hesaplanmıştır. Sinüsün sıfırları $\pi$'nin katlarıdır, kosinüsün sıfırları ise $\pi/2$'nin tek katlarıdır.
+$[-2\pi, 2\pi]$ üzerinde $\sin x$ (renkli) ve $\cos x$ (kesikli), serilerinden hesaplanmıştır. Sinüsün sıfırları $\pi$'nin katlarıdır, kosinüsün sıfırları ise $\pi/2$'nin tek sayı katlarıdır.
 :::
 
 ## Çember

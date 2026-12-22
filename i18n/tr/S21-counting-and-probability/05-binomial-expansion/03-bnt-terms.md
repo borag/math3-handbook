@@ -61,7 +61,7 @@ Bu yüzden $n$. satırdaki sayılar $k < \frac{n - 1}{2}$ iken artar, ondan sonr
 ::: proof
 Bölüm 3'teki formülle şunu buluruz:
 $$ \binom{n}{k+1} = \frac{n!}{(k + 1)!\,(n - k - 1)!} = \frac{n!}{k!\,(n - k)!} \cdot \frac{n - k}{k + 1} = \binom{n}{k} \cdot \frac{n - k}{k + 1}, $$
-çünkü $(k + 1)! = k! \,(k + 1)$ ve $(n - k)! = (n - k - 1)! \,(n - k)$ olur. $\frac{n - k}{k + 1}$ çarpanı, $n - k > k + 1$ olduğunda, yani $k < \frac{n - 1}{2}$ iken 1'den büyüktür. $k = \frac{n - 1}{2}$ iken 1'e eşittir ve bu yalnızca tek $n$ için olur. $k > \frac{n - 1}{2}$ iken 1'den küçüktür.
+çünkü $(k + 1)! = k! \,(k + 1)$ ve $(n - k)! = (n - k - 1)! \,(n - k)$ olur. $\frac{n - k}{k + 1}$ çarpanı, $n - k > k + 1$ olduğunda, yani $k < \frac{n - 1}{2}$ iken 1'den büyüktür. $k = \frac{n - 1}{2}$ iken 1'e eşittir ve bu yalnızca $n$ tek sayı iken olur. $k > \frac{n - 1}{2}$ iken 1'den küçüktür.
 :::
 
 Bu önermeyle 10. satırı soldan başlayarak her adımda bir çarpma ve bir bölmeyle yazabiliriz:

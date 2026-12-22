@@ -80,7 +80,7 @@ $(a - b)^4$ açılımında $b$ ve $b^3$ içeren terimlerin işareti değişir, b
 :::
 
 ::: solution exr:bnt-largest
-@prop:bnt-rise gereğince, $n = 15$ tek olduğundan ortadaki iki katsayı, yani $\binom{15}{7}$ ve $\binom{15}{8}$ en büyüktür. Değerleri $\binom{15}{7} = \frac{15 \cdot 14 \cdot 13 \cdot 12 \cdot 11 \cdot 10 \cdot 9}{7!} = 6435$ olur.
+@prop:bnt-rise gereğince, $n = 15$ tek sayı olduğundan ortadaki iki katsayı, yani $\binom{15}{7}$ ve $\binom{15}{8}$ en büyüktür. Değerleri $\binom{15}{7} = \frac{15 \cdot 14 \cdot 13 \cdot 12 \cdot 11 \cdot 10 \cdot 9}{7!} = 6435$ olur.
 :::
 
 ::: solution exr:bnt-three
@@ -88,7 +88,7 @@ Binom teoreminde $a = 1$ ve $b = 2$ alın: $3^n = (1 + 2)^n = \sum_{k=0}^{n} \bi
 :::
 
 ::: solution exr:bnt-odd-committee
-@prop:bnt-alternating gereğince $2^{10}$ alt kümenin yarısının eleman sayısı tektir, bu yüzden $2^9 = 512$ kurul vardır.
+@prop:bnt-alternating gereğince $2^{10}$ alt kümenin yarısında tek sayıda eleman vardır, bu yüzden $2^9 = 512$ kurul vardır.
 :::
 
 ::: hint exr:bnt-two-chairs
@@ -138,7 +138,7 @@ $m = n = r$ ve $\binom{n}{n - k} = \binom{n}{k}$ ile formül $\sum_{k=0}^{n} \bi
 :::
 
 ::: hint exr:bnt-root-three
-İki kuvveti de açın. $\sqrt{3}$'ün tek kuvvetlerini içeren terimlere ne olur?
+İki kuvveti de açın. $\sqrt{3}$'ün üssü tek sayı olan kuvvetlerini içeren terimlere ne olur?
 :::
 
 ::: solution exr:bnt-root-three

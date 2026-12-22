@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:cfr-infinite
 1. $\sqrt 2 - 1 = [0; 2, 2, 2, \dots]$ ve $1/\sqrt 2 = [0; 1, 2, 2, 2, \dots]$, çünkü $x > 1$ için $1/x = [0; a_0, a_1, \dots]$.
 2. $41/29 = p_4/q_4$ ve $q_5 = 70$. Bu yüzden $1/(29 \cdot 99) < |\sqrt 2 - 41/29| < 1/(29 \cdot 70)$, yani fark $1/2871$ ile $1/2030$ arasındadır. Gerçek değer yaklaşık $1/2378$'dir.
-3. Tek sıralı yakınsayanlar $\frac32$ ve $\frac{17}{12}$, $\sqrt 2$'den büyüktür. Çift sıralı olanlar, $1$ ve $\frac75$, ondan küçüktür.
+3. Sıra numarası tek sayı olan yakınsayanlar $\frac32$ ve $\frac{17}{12}$, $\sqrt 2$'den büyüktür. Sıra numarası çift sayı olanlar, $1$ ve $\frac75$, ondan küçüktür.
 :::
 
 ::: answer chk:cfr-best

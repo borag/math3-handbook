@@ -104,7 +104,7 @@ $A \subseteq B$ ise $A \cap B = A$ olur, bu yüzden $P(A \mid B) = \frac{P(A)}{P
 :::
 
 ::: solution exr:cnd-product-even
-Çarpım yalnızca iki tek sayı için tektir, bu 9 sonuçtur, yani çarpım 27 sonuçta çifttir. İki sayının da çift olduğu $3 \cdot 3 = 9$ sonuç vardır ve bunların hepsinin çarpımı çifttir. Cevap $\frac{9}{27} = \frac{1}{3}$ olur.
+Çarpım yalnızca iki tek sayı için tek sayıdır, bu 9 sonuçtur, yani çarpım 27 sonuçta çifttir. İki sayının da çift olduğu $3 \cdot 3 = 9$ sonuç vardır ve bunların hepsinin çarpımı çifttir. Cevap $\frac{9}{27} = \frac{1}{3}$ olur.
 :::
 
 ::: hint exr:cnd-simpson

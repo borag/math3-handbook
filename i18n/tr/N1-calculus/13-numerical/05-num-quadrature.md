@@ -65,12 +65,12 @@ Hata $h^2$ mertebesindedir. $[1, 2]$ üzerinde $1/x$ için $f''(x) = 2/x^3 \le 2
 
 Üç noktadan geçen bir parabol, bir kirişten daha iyi sonuç verir. $[c - h, c + h]$ çift diliminde $q$, $f$ ile $c - h$, $c$ ve $c + h$ noktalarında aynı değerleri alan, derecesi en çok 2 olan polinom olsun. Kısa bir hesap (@exr:num-exactness) şunu verir:
 $$ \int_{c-h}^{c+h} q(t)\,dt = \frac{h}{3} \bigl( f(c - h) + 4 f(c) + f(c + h) \bigr) . $$ {#eq:num-simpson-panel}
-Sağ taraf $f(t) = (t - c)^3$ için de kesindir: fonksiyon $c$'ye göre tek olduğundan iki taraf da 0'dır. Yani formül bütün üçüncü derece polinomlar için kesindir. Çift dilimler üzerinden toplamak bir sonraki kuralı verir.
+Sağ taraf $f(t) = (t - c)^3$ için de kesindir: fonksiyon $c$'ye göre tek fonksiyon olduğundan iki taraf da 0'dır. Yani formül bütün üçüncü derece polinomlar için kesindir. Çift dilimler üzerinden toplamak bir sonraki kuralı verir.
 
 ::: definition def:simpson-rule (Simpson kuralı)
 Çift sayıda $n$ dilim için **Simpson kuralı** (Simpson's rule) şudur:
 $$ S_n(f) = \frac{h}{3} \bigl( f_0 + 4 f_1 + 2 f_2 + 4 f_3 + \cdots + 2 f_{n-2} + 4 f_{n-1} + f_n \bigr) , $$ {#eq:num-simpson}
-burada tek düğümlerin ağırlığı 4, $(a, b)$ içindeki çift düğümlerin ağırlığı 2'dir.
+burada tek numaralı düğümlerin ağırlığı 4, $(a, b)$ içindeki çift numaralı düğümlerin ağırlığı 2'dir.
 :::
 
 $[1, 2]$ üzerinde $1/x$ için $n = 2$ ve $h = \tfrac12$ alınırsa $S_2 = \tfrac16 (1 + \tfrac83 + \tfrac12) = \tfrac{25}{36} = 0.69444$ bulunur. $f$'nin yalnızca üç değeriyle hata $1.3 \cdot 10^{-3}$ olur. @fig:num-simpson parabolleri daha uzun bir aralıkta çizer.

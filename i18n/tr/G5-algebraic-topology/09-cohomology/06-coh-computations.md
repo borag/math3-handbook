@@ -19,13 +19,13 @@ Katsayılar $\mathbb{Z}/2$'de iken $0 \le k \le n$ için $H^k(\mathbb{R}P^n; \ma
 ::: proof
 @prop:cw-projective önermesindeki, $0 \le k \le n$ boyutlarının her birinde bir hücresi olan CW yapısını alın. @prop:cell-rpn gereğince $d_k$ hücresel sınırı $k$ çift iken $\pm 2$, $k$ tek iken $0$'dır. İşaretler grupları değiştirmez, dolayısıyla onları $+$ alıyoruz. $\delta^k$ kosınırı $d_{k+1}$'in devriğidir, dolayısıyla $k < n$ olan tek $k$ sayıları için $2$, çift $k$ sayıları için ve $k = n$ için $0$'dır. Hücresel kozincir kompleksi şudur:
 $$ \mathbb{Z} \xrightarrow{0} \mathbb{Z} \xrightarrow{2} \mathbb{Z} \xrightarrow{0} \mathbb{Z} \xrightarrow{2} \cdots \to \mathbb{Z} , $$
-burada son grup $n$ derecesindedir. $0$ derecesinde çekirdek $\mathbb{Z}$'dir. $0 < k \le n$ olan çift $k$ sayıları için çekirdek $\mathbb{Z}$'dir ve $\delta^{k-1}$'in görüntüsü $2 \mathbb{Z}$'dir, dolayısıyla $H^k \cong \mathbb{Z}/2$'dir. $k < n$ olan tek $k$ sayıları için $\delta^k$ dönüşümü birebirdir, dolayısıyla $H^k = 0$'dır. $k = n$ tek iken çekirdek $\mathbb{Z}$'dir ve $\delta^{n-1} = 0$'ın görüntüsü $0$'dır, dolayısıyla $H^n \cong \mathbb{Z}$'dir. $\mathbb{Z}/2$ katsayılarıyla her $\delta^k$ dönüşümü $0$ ya da $2 = 0$'dır, dolayısıyla her grup $\mathbb{Z}/2$'dir. @prop:coh-cellular gereğince bunlar tekil gruplardır.
+burada son grup $n$ derecesindedir. $0$ derecesinde çekirdek $\mathbb{Z}$'dir. $0 < k \le n$ olan çift $k$ sayıları için çekirdek $\mathbb{Z}$'dir ve $\delta^{k-1}$'in görüntüsü $2 \mathbb{Z}$'dir, dolayısıyla $H^k \cong \mathbb{Z}/2$'dir. $k < n$ olan $k$ tek sayıları için $\delta^k$ dönüşümü birebirdir, dolayısıyla $H^k = 0$'dır. $k = n$ tek sayı iken çekirdek $\mathbb{Z}$'dir ve $\delta^{n-1} = 0$'ın görüntüsü $0$'dır, dolayısıyla $H^n \cong \mathbb{Z}$'dir. $\mathbb{Z}/2$ katsayılarıyla her $\delta^k$ dönüşümü $0$ ya da $2 = 0$'dır, dolayısıyla her grup $\mathbb{Z}/2$'dir. @prop:coh-cellular gereğince bunlar tekil gruplardır.
 :::
 
-Evrensel katsayı teoremi aynı grupları (@fig:coh-rpn-table) homolojiden verir: $H_0 = \mathbb{Z}$, $k < n$ olan tek $k$ sayıları için $H_k = \mathbb{Z}/2$, $n$ tek iken $H_n = \mathbb{Z}$ ve öteki durumlarda $0$.
+Evrensel katsayı teoremi aynı grupları (@fig:coh-rpn-table) homolojiden verir: $H_0 = \mathbb{Z}$, $k < n$ olan $k$ tek sayıları için $H_k = \mathbb{Z}/2$, $n$ tek sayı iken $H_n = \mathbb{Z}$ ve öteki durumlarda $0$.
 
 ::: figure fig:coh-rpn-table {fig=g5-coh-rpn-table width=0.9}
-Satırlarda $1 \le n \le 6$ ve sütunlarda $0 \le k \le 6$ için (a)'da $H^k(\mathbb{R}P^n)$ ve (b)'de $H^k(\mathbb{R}P^n; \mathbb{Z}/2)$ grupları. (a)'da $\mathbb{Z}/2$ grupları çift derecelerdedir ve $n$ tek iken en üst derecede bir $\mathbb{Z}$ grubu bulunur. (b)'de $k \le n$ olan her tablo hücresinde $\mathbb{Z}/2$ vardır.
+Satırlarda $1 \le n \le 6$ ve sütunlarda $0 \le k \le 6$ için (a)'da $H^k(\mathbb{R}P^n)$ ve (b)'de $H^k(\mathbb{R}P^n; \mathbb{Z}/2)$ grupları. (a)'da $\mathbb{Z}/2$ grupları çift derecelerdedir ve $n$ tek sayı iken en üst derecede bir $\mathbb{Z}$ grubu bulunur. (b)'de $k \le n$ olan her tablo hücresinde $\mathbb{Z}/2$ vardır.
 :::
 
 ## Klein şişesi

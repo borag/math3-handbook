@@ -18,13 +18,13 @@ S12, Bölüm 7'de [[cube-root|küpkök]] ile tanıştınız. Her $a$ gerçek say
 $n \ge 1$ bir doğal sayı olsun.
 
 1. $0 \le a < b$ ise $a^n < b^n$ olur.
-2. $n$ tek ve $a < b$ ise bütün $a$ ve $b$ gerçek sayıları için $a^n < b^n$ olur.
+2. $n$ tek sayı ve $a < b$ ise bütün $a$ ve $b$ gerçek sayıları için $a^n < b^n$ olur.
 3. $n$ çift ise her $a$ gerçek sayısı için $(-a)^n = a^n$ olur.
 :::
 
 ::: proof
 1. $n = 1$ için ispatlanacak bir şey yoktur. Bir $k$ için $a^k < b^k$ olsun. Bu eşitsizliği $a \ge 0$ ile, $a < b$ eşitsizliğini de $b^k > 0$ ile çarpın. $a^{k+1} \le a b^k < b^{k+1}$ elde ederiz. Böylece önerme $k$'den $k + 1$'e geçer ve her $n$ için geçerli olur.
-2. $0 \le a < b$ ise 1. maddeyi kullanın. $a < b \le 0$ ise $0 \le -b < -a$ olur, bu yüzden 1. maddeden $(-b)^n < (-a)^n$ bulunur. $n$ tek olduğunda bu, $-b^n < -a^n$ demektir, yani $a^n < b^n$. $a < 0 < b$ ise $a^n < 0 < b^n$ olur, çünkü tek kuvvet tabanının işaretini taşır.
+2. $0 \le a < b$ ise 1. maddeyi kullanın. $a < b \le 0$ ise $0 \le -b < -a$ olur, bu yüzden 1. maddeden $(-b)^n < (-a)^n$ bulunur. $n$ tek sayı olduğunda bu, $-b^n < -a^n$ demektir, yani $a^n < b^n$. $a < 0 < b$ ise $a^n < 0 < b^n$ olur, çünkü üssü tek sayı olan kuvvet, tabanının işaretini taşır.
 3. $(-a)^n = (-1)^n a^n$ ve çift $n$ için $(-1)^n = 1$ olur.
 :::
 
@@ -36,27 +36,27 @@ $n \ge 1$ bir doğal sayı olsun.
 $n \ge 2$ bir doğal sayı olsun.
 
 1. $a \ge 0$ için $a$'nın **n. dereceden kök**ü, sıfır ya da pozitif olan ve $n$. kuvveti $a$ olan sayıdır.
-2. $n$ tek ve $a$ herhangi bir gerçek sayı ise $a$'nın $n$. dereceden kökü, $n$. kuvveti $a$ olan gerçek sayıdır.
+2. $n$ tek sayı ve $a$ herhangi bir gerçek sayı ise $a$'nın $n$. dereceden kökü, $n$. kuvveti $a$ olan gerçek sayıdır.
 
 Bunu $\sqrt[n]{a}$ diye yazarız. $n$ sayısına **kökün derecesi** denir. $\sqrt[4]{5}$ ya da $2\sqrt[3]{x}$ gibi kök işareti içeren bir ifadeye **köklü ifade** denir.
 :::
 
 $n = 2$ için $\sqrt[2]{a}$ yerine $\sqrt{a}$ yazarız: bu, S15'teki kareköktür. $n = 3$ için S12'deki küpkökü elde ederiz. @prop:rtx-power-order gereğince tanımdaki sayı tektir. Karekökte olduğu gibi, varlığı gerçek sayı doğrusundan gelir. $n$ çift ve $a < 0$ ise $\sqrt[n]{a}$ ifadesinin anlamı yoktur, çünkü çift kuvvet hiçbir zaman negatif olmaz.
 
-$n$ tek ise $-\sqrt[n]{a}$ sayısının $n$. kuvveti $-a$ olur, bu yüzden $\sqrt[n]{-a} = -\sqrt[n]{a}$ olur. Böylece $\sqrt[4]{81} = 3$, $\sqrt[5]{-32} = -2$, $\sqrt[6]{1\,000\,000} = 10$ ve $\sqrt[4]{\frac{1}{16}} = \frac{1}{2}$ olur. $\sqrt[4]{-16}$ ifadesinin anlamı yoktur.
+$n$ tek sayı ise $-\sqrt[n]{a}$ sayısının $n$. kuvveti $-a$ olur, bu yüzden $\sqrt[n]{-a} = -\sqrt[n]{a}$ olur. Böylece $\sqrt[4]{81} = 3$, $\sqrt[5]{-32} = -2$, $\sqrt[6]{1\,000\,000} = 10$ ve $\sqrt[4]{\frac{1}{16}} = \frac{1}{2}$ olur. $\sqrt[4]{-16}$ ifadesinin anlamı yoktur.
 
 ## $x^n = c$ denklemi
 
 ::: proposition prop:rtx-equation ($x^n = c$ denkleminin çözümleri)
 $n \ge 2$ bir doğal sayı ve $c$ bir gerçek sayı olsun.
 
-1. $n$ tek ise $x^n = c$ denkleminin tek bir çözümü vardır: $x = \sqrt[n]{c}$.
+1. $n$ tek sayı ise $x^n = c$ denkleminin tam olarak bir çözümü vardır: $x = \sqrt[n]{c}$.
 2. $n$ çift ve $c > 0$ ise tam olarak iki çözümü vardır: $x = \sqrt[n]{c}$ ve $x = -\sqrt[n]{c}$.
 3. $n$ çift ve $c = 0$ ise tek çözümü $x = 0$'dır. $n$ çift ve $c < 0$ ise çözümü yoktur.
 :::
 
 ::: proof
-1. $\sqrt[n]{c}$ sayısı tanımı gereği bir çözümdür. @prop:rtx-power-order önermesinin 2. maddesine göre birbirinden farklı iki sayının tek kuvvetleri farklıdır. Yani başka çözüm yoktur.
+1. $\sqrt[n]{c}$ sayısı tanımı gereği bir çözümdür. @prop:rtx-power-order önermesinin 2. maddesine göre birbirinden farklı iki sayının üssü tek sayı olan kuvvetleri farklıdır. Yani başka çözüm yoktur.
 2. $r = \sqrt[n]{c} > 0$ olsun. O zaman $r^n = c$ ve @prop:rtx-power-order önermesinin 3. maddesine göre $(-r)^n = r^n = c$ olur. $x$ herhangi bir çözümse $|x|^n = x^n = c$ ve $|x| \ge 0$ olur. 1. maddeye göre $|x| = r$ olur. Yani $x = r$ ya da $x = -r$.
 3. $x \ne 0$ ise çift $n$ için $x^n = |x|^n > 0$ olur. Yani $x^n = 0$ yalnızca $x = 0$ için, $x^n = c < 0$ ise hiçbir zaman sağlanmaz.
 :::
@@ -72,7 +72,7 @@ $y = x^4$ grafiği ile $y = 2$, $y = 0$ ve $y = -1$ doğruları. Bu doğrular gr
 
 (a) 4 çifttir ve $81 > 0$ olur, bu yüzden $x = 3$ ya da $x = -3$.
 
-(b) $x^5 = -32$ ve 5 tektir, bu yüzden $x = \sqrt[5]{-32} = -2$.
+(b) $x^5 = -32$ ve 5 tek sayıdır, bu yüzden $x = \sqrt[5]{-32} = -2$.
 
 (c) 6 çifttir ve $-64 < 0$ olur. Çözüm yoktur.
 
@@ -88,7 +88,7 @@ $n \ge 2$ bir doğal sayı ve $a$ bir gerçek sayı olsun. $n$ çift ise $\sqrt[
 :::
 
 ::: proof
-$n$ çift ise $|a|$ sayısı sıfır ya da pozitiftir ve @prop:rtx-power-order önermesinin 3. maddesine göre $|a|^n = a^n$ olur. Yani $|a|$, $a^n$'nin $n$. dereceden köküdür. $n$ tek ise $a$ sayısının $n$. kuvveti $a^n$'dir ve tek dereceden kök tektir.
+$n$ çift sayı ise $|a|$ sayısı sıfır ya da pozitiftir ve @prop:rtx-power-order önermesinin 3. maddesine göre $|a|^n = a^n$ olur. Yani $|a|$, $a^n$'nin $n$. dereceden köküdür. $n$ tek sayı ise $a$ sayısının $n$. kuvveti $a^n$'dir ve $n$. dereceden kök yalnızca bir tanedir.
 :::
 
 Böylece $\sqrt[4]{(-3)^4} = 3$ olur, $-3$ değil. Buna karşılık $\sqrt[3]{(-3)^3} = -3$.

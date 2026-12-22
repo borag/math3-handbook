@@ -49,7 +49,7 @@ Bir dizinin toplamları $S_n = 4^n - 1$. $a_1$'i, oranı ve $a_6$'yı bulun.
 :::
 
 ::: exercise exr:gsm-divides {level=2}
-Her $n \ge 1$ doğal sayısı için şunları gösterin: (a) 6, $7^n - 1$ sayısını böler, (b) 7, $11^n - 4^n$ sayısını böler, (c) $n$ tek olduğunda 6, $5^n + 1$ sayısını böler.
+Her $n \ge 1$ doğal sayısı için şunları gösterin: (a) 6, $7^n - 1$ sayısını böler, (b) 7, $11^n - 4^n$ sayısını böler, (c) $n$ tek sayı olduğunda 6, $5^n + 1$ sayısını böler.
 :::
 
 ::: exercise exr:gsm-pension {level=2}

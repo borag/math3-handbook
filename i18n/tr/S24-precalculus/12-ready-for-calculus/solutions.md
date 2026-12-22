@@ -55,7 +55,7 @@ En yüksek nokta, $k = 1$ ile @exr:rfc-hump-general alıştırmasına göre $(1,
 :::
 
 ::: solution exr:rfc-sketch-rational
-$f(-x) = \frac{-x}{x^2 + 1} = -f(x)$, bu yüzden $f$ tektir. $x \ne 0$ için $f(x) = \frac{1}{x + 1/x}$ olur ve $x + \frac1x$ iki uçta da sınırsız büyür, bu yüzden $f$ sıfıra yakınsar. Son olarak $\frac12 - \frac{x}{x^2 + 1} = \frac{(x - 1)^2}{2(x^2 + 1)} \ge 0$ olur ve eşitlik yalnızca $x = 1$'de sağlanır. Teklikten $f \ge -\frac12$ çıkar ve eşitlik yalnızca $x = -1$'de sağlanır. Grafik solda eksenin hemen altından gelir, $(-1, -\frac12)$ noktasına düşer, orijinden geçerek $(1, \frac12)$ noktasına çıkar ve yeniden eksene doğru iner.
+$f(-x) = \frac{-x}{x^2 + 1} = -f(x)$, bu yüzden $f$ tek fonksiyondur. $x \ne 0$ için $f(x) = \frac{1}{x + 1/x}$ olur ve $x + \frac1x$ iki uçta da sınırsız büyür, bu yüzden $f$ sıfıra yakınsar. Son olarak $\frac12 - \frac{x}{x^2 + 1} = \frac{(x - 1)^2}{2(x^2 + 1)} \ge 0$ olur ve eşitlik yalnızca $x = 1$'de sağlanır. Teklikten $f \ge -\frac12$ çıkar ve eşitlik yalnızca $x = -1$'de sağlanır. Grafik solda eksenin hemen altından gelir, $(-1, -\frac12)$ noktasına düşer, orijinden geçerek $(1, \frac12)$ noktasına çıkar ve yeniden eksene doğru iner.
 :::
 
 ::: solution exr:rfc-domain-hunt

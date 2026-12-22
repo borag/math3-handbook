@@ -73,7 +73,7 @@ reviewed_by: ""
 1. $u = x^2 + 1$: $\frac12 \int_1^5 u^{-2} \, du = \frac12 \big( 1 - \frac15 \big) = \frac25$.
 2. $u = 3x + 1$: $\frac13 \int_1^4 \sqrt u \, du = \frac13 \cdot \frac23 (8 - 1) = \frac{14}{9}$.
 3. $u = 1 + \sqrt x$ ve $u' = \frac{1}{2 \sqrt x}$ ile: $2 \int_2^3 u^{-2} \, du = 2 \big( \frac12 - \frac13 \big) = \frac13$.
-4. İntegrand tektir, bu yüzden integral @chk:ftc-substitution gereğince 0'dır.
+4. İntegrand tek fonksiyondur, bu yüzden integral @chk:ftc-substitution gereğince 0'dır.
 :::
 
 ::: solution exr:ftc-variable-limits

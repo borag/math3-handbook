@@ -56,7 +56,7 @@ Yaş en çok $t$ olduğundan, $x > t$ için bu değer $(1 + \lambda x) e^{-\lamb
 
 ::: solution exr:mkv-ar1-square
 1. Tümevarım $P^n f(x) = a^{2n} x^2 + 1 + a^2 + \cdots + a^{2(n-1)}$ verir. Bu, $a^2 \ne 1$ için $a^{2n} x^2 + \frac{1 - a^{2n}}{1 - a^2}$, $a^2 = 1$ için $x^2 + n$ olur. Bu, $P^n(x, \cdot) = \mathcal{N}(a^n x, \frac{1 - a^{2n}}{1 - a^2})$ dağılımının ortalamasının karesi artı varyansıdır.
-2. $\mathbb{E}[\varepsilon^2] = 1$, $\mathbb{E}[\varepsilon^4] = 3$ ve tek momentler $0$ olduğundan $Pg(x) = \mathbb{E}[(ax + \varepsilon)^4] = a^4 x^4 + 6 a^2 x^2 + 3$.
+2. $\mathbb{E}[\varepsilon^2] = 1$, $\mathbb{E}[\varepsilon^4] = 3$ ve mertebesi tek sayı olan momentler $0$ olduğundan $Pg(x) = \mathbb{E}[(ax + \varepsilon)^4] = a^4 x^4 + 6 a^2 x^2 + 3$.
 :::
 
 ::: solution exr:mkv-no-arrival

@@ -22,7 +22,7 @@ $$ \sin x = \frac{2\sin b \cos b}{\cos^2 b + \sin^2 b} , \qquad \cos x = \frac{\
 Her kesrin payını ve paydasını 0 olmayan $\cos^2 b$ ile bölün. O zaman $\frac{\sin b}{\cos b} = t$ olduğundan iki formül elde edilir. $\tan x$ formülü, $a = b$ alınarak @eq:dha-tan-double ile bulunur.
 :::
 
-Bunlar **yarım açının tanjantı formülleri**dir. $\cos\frac{x}{2} = 0$ olan $x$ açıları, $\pi$ ve $-\pi$ gibi, $\pi$'nin tek katlarıdır. Diğer bütün açılar için $x$'in üç fonksiyonu, pay ve paydasında $t$ cinsinden polinomlar bulunan kesirlerdir. Bölüm 12, bunu bazı trigonometrik denklemleri $t$ için denklemlere dönüştürmekte kullanır.
+Bunlar **yarım açının tanjantı formülleri**dir. $\cos\frac{x}{2} = 0$ olan $x$ açıları, $\pi$ ve $-\pi$ gibi, $\pi$'nin tek sayı katlarıdır. Diğer bütün açılar için $x$'in üç fonksiyonu, pay ve paydasında $t$ cinsinden polinomlar bulunan kesirlerdir. Bölüm 12, bunu bazı trigonometrik denklemleri $t$ için denklemlere dönüştürmekte kullanır.
 
 ::: example ex:dha-t-2 ($t$'den üç fonksiyona)
 $\tan\frac{x}{2} = 2$ olsun. O zaman şunlar bulunur:
@@ -56,7 +56,7 @@ $$ (x + 1)\left( \left(1 + t^2\right)x - \left(1 - t^2\right) \right) = 0 . $$
 İlk çarpan 0 değildir, bu yüzden $x = \frac{1 - t^2}{1 + t^2}$ olur ve sonra $y = t(x + 1) = \frac{2t}{1 + t^2}$ bulunur. Yani $(x, y) = P_t$.
 :::
 
-İspat, $t$'yi $AP$ doğrusunun eğimi olarak buldu. @fig:dha-half içindeki resme göre bu eğim, $P$ noktası $x$ açısının noktası olduğunda $\tan\frac{x}{2}$'dir. $x$, $\pi$'nin tek katı olmayan bir açı olsun. O zaman @prop:dha-rational-points şunu söyler: $\cos x$ ve $\sin x$, ancak ve ancak $\tan\frac{x}{2}$ rasyonel ise ikisi birden rasyoneldir. Bu, @thm:dha-t teoreminin çemberde okunuşudur.
+İspat, $t$'yi $AP$ doğrusunun eğimi olarak buldu. @fig:dha-half içindeki resme göre bu eğim, $P$ noktası $x$ açısının noktası olduğunda $\tan\frac{x}{2}$'dir. $x$, $\pi$'nin tek sayı katı olmayan bir açı olsun. O zaman @prop:dha-rational-points şunu söyler: $\cos x$ ve $\sin x$, ancak ve ancak $\tan\frac{x}{2}$ rasyonel ise ikisi birden rasyoneldir. Bu, @thm:dha-t teoreminin çemberde okunuşudur.
 
 ## Pisagor üçlüleri
 

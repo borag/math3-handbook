@@ -54,7 +54,7 @@ $i < j$ olmak üzere $t = (i\ j)$ olsun. $\sigma t$ listesi $\sigma(t(1)), \dots
 Şimdi $\tau = t_1 t_2 \cdots t_m$ diye transpozisyonların çarpımı olarak yazın (@prop:alt-transpositions-generate). İlk adımı $m$ kez uygulamak $\operatorname{sgn}(\sigma t_1 \cdots t_m) = (-1)^m \operatorname{sgn} \sigma$ verir. $\sigma = e$ için bu $\operatorname{sgn} \tau = (-1)^m$ olur ve böylece $\operatorname{sgn}(\sigma\tau) = \operatorname{sgn} \sigma \operatorname{sgn} \tau$ elde edilir. Bir $k$-devir, @eq:alt-cycle-transpositions gereğince $k - 1$ transpozisyonun çarpımıdır, bu yüzden işareti $(-1)^{k-1}$'dir.
 :::
 
-Demek ki bir permütasyon hem çift sayıda hem de tek sayıda transpozisyonun çarpımı olamaz. Bir permütasyonun işareti artık devir tipinden okunabilir: uzunluğu çift olan bir devir tek permütasyondur, uzunluğu tek olan bir devir çift permütasyondur. Tipi $4 + 3 + 2$ olan @fig:alt-cycle-arrows içindeki permütasyonun işareti $(-1)^3 (-1)^2 (-1)^1 = 1$'dir. Genel olarak $\sigma \in S_n$ permütasyonunun sabit noktalar dâhil $c$ devri varsa $\operatorname{sgn} \sigma = (-1)^{n - c}$ olur, çünkü $k$ uzunluklu bir devir üsse $k - 1$ katar.
+Demek ki bir permütasyon hem çift sayıda hem de tek sayıda transpozisyonun çarpımı olamaz. Bir permütasyonun işareti artık devir tipinden okunabilir: uzunluğu çift sayı olan bir devir tek permütasyondur, uzunluğu tek sayı olan bir devir çift permütasyondur. Tipi $4 + 3 + 2$ olan @fig:alt-cycle-arrows içindeki permütasyonun işareti $(-1)^3 (-1)^2 (-1)^1 = 1$'dir. Genel olarak $\sigma \in S_n$ permütasyonunun sabit noktalar dâhil $c$ devri varsa $\operatorname{sgn} \sigma = (-1)^{n - c}$ olur, çünkü $k$ uzunluklu bir devir üsse $k - 1$ katar.
 
 ## Alterne grup
 

@@ -33,7 +33,7 @@ Yani $n \ge 1$ elemanlı bir kümenin, çift sayıda elemanlı alt kümelerinin 
 @thm:bnt-binomial içinde $a = 1$ ve $b = -1$ alın. $n \ge 1$ olduğu için sol taraf $(1 - 1)^n = 0^n = 0$ olur. Sağ taraf ise işaretleri değişen toplamdır. $k$ tek olan terimleri öbür tarafa geçirin. O zaman $k$ çift olan $\binom{n}{k}$ sayılarının toplamı, $k$ tek olanların toplamına eşit olur. @prop:bnt-row-sum gereğince bu iki toplam birlikte $2^n$ eder, bu yüzden her biri $2^{n-1}$ olur.
 :::
 
-$n = 3$ için $\{1, 2, 3\}$ kümesinin çift elemanlı alt kümeleri $\{\ \}$, $\{1, 2\}$, $\{1, 3\}$, $\{2, 3\}$, tek elemanlı alt kümeleri $\{1\}$, $\{2\}$, $\{3\}$, $\{1, 2, 3\}$ olur: her türden dört tane vardır ve $1 - 3 + 3 - 1 = 0$.
+$n = 3$ için $\{1, 2, 3\}$ kümesinin çift sayıda elemanı olan alt kümeleri $\{\ \}$, $\{1, 2\}$, $\{1, 3\}$, $\{2, 3\}$, tek sayıda elemanı olan alt kümeleri $\{1\}$, $\{2\}$, $\{3\}$, $\{1, 2, 3\}$ olur: her türden dört tane vardır ve $1 - 3 + 3 - 1 = 0$.
 
 ## Başkanlı bir kurul
 

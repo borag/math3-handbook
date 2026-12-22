@@ -35,7 +35,7 @@ $p$ ve $q \ge 1$ doğal sayıları için $\left(\frac{p}{q}\right)^2 = 2$ olacak
 :::
 
 ::: proof
-Böyle bir kesir olduğunu varsayalım. Ortak çarpanları sadeleştirebiliriz, bu yüzden $\frac{p}{q}$ kesrinin en sade biçimde olduğunu varsayabiliriz: $p$ ve $q$'nun 1'den büyük ortak böleni yoktur. $\frac{p^2}{q^2} = 2$ eşitliğinden $p^2 = 2q^2$ buluruz. Yani $p^2$ çifttir. O zaman $p$ de çifttir, çünkü tek bir sayının karesi tektir: $(2k + 1)^2 = 4k^2 + 4k + 1$. $p = 2m$ yazalım. O zaman $4m^2 = 2q^2$ olur, yani $q^2 = 2m^2$ ve $q^2$ çifttir. Aynı gerekçeyle $q$ de çifttir. Şimdi $p$ ve $q$'nun ortak çarpanı 2'dir ve bu, en sade biçimdeki bir kesir için yanlıştır. Demek ki böyle bir kesir olamaz.
+Böyle bir kesir olduğunu varsayalım. Ortak çarpanları sadeleştirebiliriz, bu yüzden $\frac{p}{q}$ kesrinin en sade biçimde olduğunu varsayabiliriz: $p$ ve $q$'nun 1'den büyük ortak böleni yoktur. $\frac{p^2}{q^2} = 2$ eşitliğinden $p^2 = 2q^2$ buluruz. Yani $p^2$ çifttir. O zaman $p$ de çifttir, çünkü tek sayının karesi tek sayıdır: $(2k + 1)^2 = 4k^2 + 4k + 1$. $p = 2m$ yazalım. O zaman $4m^2 = 2q^2$ olur, yani $q^2 = 2m^2$ ve $q^2$ çifttir. Aynı gerekçeyle $q$ de çifttir. Şimdi $p$ ve $q$'nun ortak çarpanı 2'dir ve bu, en sade biçimdeki bir kesir için yanlıştır. Demek ki böyle bir kesir olamaz.
 :::
 
 Aynı ispat, 2 yerine 3 alınarak, $\sqrt{3}$'ün kareköklü ifade olduğunu gösterir (@exr:surd-root3). Genel olarak @exr:surd-whole-or-surd, bir $n$ doğal sayısı için $\sqrt{n}$ kökünün ya bir doğal sayı ya da bir kareköklü ifade olduğunu gösterir. Hiçbir zaman $\frac{7}{2}$ gibi bir kesir olmaz.

@@ -183,7 +183,7 @@ $[-T, T]$ üzerinde integralini alıp $T \to \infty$ yapın. Sol taraf, $T$'nin 
 :::
 
 ::: solution exr:frob-frobenius-paper
-1. $0$. mertebeden Bessel denklemi için $F(r) = r^2$ ve indirgeme bağıntısı $a_{-1} = 0$ ile $(r + k)^2 a_k = -a_{k-2}$ olur. Böylece tek $k$ için $a_k = 0$ ve $a_{2m}(r) = (-1)^m \prod_{j=1}^m (r + 2j)^{-2}$ olur. Logaritmik türevi $-\sum_{j=1}^m \frac{2}{r + 2j}$ olur ve bu $r = 0$'da $-H_m$ eder. $a_{2m}(0) = \frac{(-1)^m}{4^m (m!)^2}$ ile şu bulunur:
+1. $0$. mertebeden Bessel denklemi için $F(r) = r^2$ ve indirgeme bağıntısı $a_{-1} = 0$ ile $(r + k)^2 a_k = -a_{k-2}$ olur. Böylece tek sayı olan $k$'ler için $a_k = 0$ ve $a_{2m}(r) = (-1)^m \prod_{j=1}^m (r + 2j)^{-2}$ olur. Logaritmik türevi $-\sum_{j=1}^m \frac{2}{r + 2j}$ olur ve bu $r = 0$'da $-H_m$ eder. $a_{2m}(0) = \frac{(-1)^m}{4^m (m!)^2}$ ile şu bulunur:
 $$ a_{2m}'(0) = \frac{(-1)^{m+1} H_m}{4^m (m!)^2} = b_{2m} . $$
 Böylece $\partial Y / \partial r$ ifadesinin $r = 0$'daki değeri, @exr:frob-bessel-y0 alıştırmasındaki $y_2$ çözümüdür.
 2. Burada $F(r) = r(r - 1)$ ve $F(r + k) a_k = a_{k-1}$ olur, yani $a_k(r) = \prod_{j=1}^k \frac{1}{(r + j)(r + j - 1)}$. @sec:frob-method kısmındaki gibi $t^2 Y_{tt} - t Y = F(r) t^r$ olur ve $r$ ile çarpınca $t^2 Z_{tt} - t Z = r^2 (r - 1) t^r$ elde edilir. $r$ çarpanı $a_k$'nın $r = 0$'daki kutbunu götürür:

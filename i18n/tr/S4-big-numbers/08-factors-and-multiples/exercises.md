@@ -59,7 +59,7 @@ Her çiftin bütün ortak bölenlerini bulun. (a) 16 ve 24 (b) 15 ve 20 (c) 9 ve
 :::
 
 ::: exercise exr:fmul-odd-count {level=3}
-1'den 30'a kadar hangi sayıların çarpan sayısı tektir? Nedenini çarpan çiftleriyle açıklayın.
+1'den 30'a kadar hangi sayıların çarpan sayısı tek sayıdır? Nedenini çarpan çiftleriyle açıklayın.
 :::
 
 ::: exercise exr:fmul-four {level=3}

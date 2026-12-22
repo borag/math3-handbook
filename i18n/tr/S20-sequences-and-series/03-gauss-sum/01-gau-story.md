@@ -28,7 +28,7 @@ Hikâyedeki kısa yol, sayı adedi çift olan her durumda işe yarar. @fig:gau-p
 (a) 1'den 10'a kadar olan sayılar 5 çift oluşturur ve her çiftin toplamı 11'dir. (b) 1'den 9'a kadar olan sayılar 10'luk 4 çift oluşturur ve ortadaki 5 sayısının eşi yoktur.
 :::
 
-Sayı adedi tek olduğunda ortada bir sayı kalır. @fig:gau-pairs (b) 1'den 9'a kadar olan sayıları gösteriyor: 10'luk dört çift ve ortadaki 5. Toplam $4 \cdot 10 + 5 = 45$ olur. Bu işe yarar ama iki durumu farklı biçimde ele almamız gerekir. Daha iyi bir kısa yol ikisini de aynı biçimde ele alır.
+Sayı adedi tek sayı olduğunda ortada bir sayı kalır. @fig:gau-pairs (b) 1'den 9'a kadar olan sayıları gösteriyor: 10'luk dört çift ve ortadaki 5. Toplam $4 \cdot 10 + 5 = 45$ olur. Bu işe yarar ama iki durumu farklı biçimde ele almamız gerekir. Daha iyi bir kısa yol ikisini de aynı biçimde ele alır.
 
 ## İki satırla kısa yol
 

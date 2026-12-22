@@ -82,9 +82,9 @@ $p$ mertebesinden kantil $x_{(\lceil 200p \rceil)}$'dir. $p = 0.5$ için $x_{(10
 
 ::: solution exr:desc-median-pairs
 1. Üçgen eşitsizliğine göre $\lvert a - c \rvert + \lvert c - b \rvert \ge \lvert a - b \rvert = b - a$. $a \le c \le b$ ise sol taraf $(c - a) + (b - c) = b - a$'dır. $c < a$ ise $(a - c) + (b - c) = b - a + 2(a - c) > b - a$ olur ve $c > b$ durumu da aynıdır.
-2. $m = \lfloor \frac{n}{2} \rfloor$ olsun. Her $k \le m$ için madde 1 $\lvert x_{(k)} - c \rvert + \lvert x_{(n+1-k)} - c \rvert \ge x_{(n+1-k)} - x_{(k)}$ verir. $n$ tek ise ortadaki $\lvert x_{(m+1)} - c \rvert$ terimi en az 0'dır. Bunları toplayın:
+2. $m = \lfloor \frac{n}{2} \rfloor$ olsun. Her $k \le m$ için madde 1 $\lvert x_{(k)} - c \rvert + \lvert x_{(n+1-k)} - c \rvert \ge x_{(n+1-k)} - x_{(k)}$ verir. $n$ tek sayı ise ortadaki $\lvert x_{(m+1)} - c \rvert$ terimi en az 0'dır. Bunları toplayın:
 $$ \sum_i \lvert x_i - c \rvert \ge \sum_{k=1}^{m} \bigl( x_{(n+1-k)} - x_{(k)} \bigr) . $$
-Sağ taraf $c$'ye bağlı değildir. Eşitlik ancak ve ancak $c$ her $[x_{(k)}, x_{(n+1-k)}]$ aralığında yer alıyorsa ve ayrıca $n$ tek olduğunda $c = x_{(m+1)}$ ise sağlanır. Bu aralıklar iç içedir, bu yüzden eşitlik için $c$'nin en küçük aralıkta olması gerekir. $n$ tek olduğunda en küçük değere yalnızca ortanca $x_{(m+1)}$ noktasında ulaşılır. $n$ çift olduğunda $[x_{(m)}, x_{(m+1)}]$ aralığının her noktasında ulaşılır.
+Sağ taraf $c$'ye bağlı değildir. Eşitlik ancak ve ancak $c$ her $[x_{(k)}, x_{(n+1-k)}]$ aralığında yer alıyorsa ve ayrıca $n$ tek sayı olduğunda $c = x_{(m+1)}$ ise sağlanır. Bu aralıklar iç içedir, bu yüzden eşitlik için $c$'nin en küçük aralıkta olması gerekir. $n$ tek sayı olduğunda en küçük değere yalnızca ortanca $x_{(m+1)}$ noktasında ulaşılır. $n$ çift sayı olduğunda $[x_{(m)}, x_{(m+1)}]$ aralığının her noktasında ulaşılır.
 :::
 
 ::: solution exr:desc-maximum

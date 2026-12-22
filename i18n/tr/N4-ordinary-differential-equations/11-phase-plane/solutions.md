@@ -159,7 +159,7 @@ Bu ifade $-d e (x - x^*)^2$'ye eşittir.
 
 ::: solution exr:phpl-orbit-count
 1. $\Gamma$'nın periyodu $T$ olsun ve $\gamma(s) = \mathbf{x}(-sT)$ alın. O zaman $\gamma$ saat yönünün tersine döner ve $\mathbf{f}(\gamma(s)) = \mathbf{x}'(-sT) = -\gamma'(s)/T$ olur. Bir eğriyi $-1$ ile çarpmak dolanım sayısını değiştirmez, dolayısıyla $I_{\mathbf{f}}(\gamma)$, $\gamma'$ eğrisinin dolanım sayısıdır ve @lem:phpl-hopf gereğince bu $1$'dir.
-2. @thm:phpl-orbit-encloses gereğince içerideki indislerin toplamı $1$'dir ve her biri @prop:phpl-index-types gereğince $\pm 1$'dir. Dolayısıyla $n_+ - n_- = 1$ olur ve $n_+ + n_- = 2 n_- + 1$ tektir.
+2. @thm:phpl-orbit-encloses gereğince içerideki indislerin toplamı $1$'dir ve her biri @prop:phpl-index-types gereğince $\pm 1$'dir. Dolayısıyla $n_+ - n_- = 1$ olur ve $n_+ + n_- = 2 n_- + 1$ tek sayıdır.
 3. $(\pm 1, 0)$ merkezlerinin indisi $+1$, $(0, 0)$ eyerinin indisi $-1$'dir. Bir kapalı yörünge ya yalnızca tek bir merkezi ve başka hiçbir şeyi çevreler ya da üç denge noktasının hepsini çevreler. Bunlar, @exr:phpl-duffing-hand içindeki $E < 0$ ve $E > 0$ yörüngeleridir.
 4. Denge noktaları $(\pm 1, 0)$'dır. $(1, 0)$ noktasında Jacobi matrisi $\operatorname{diag}(2, -2)$'dir, bu indisi $-1$ olan bir eyerdir. $(-1, 0)$ noktasında $\operatorname{diag}(-2, -2)$'dir, bu indisi $+1$ olan bir düğümdür. Dolayısıyla bir kapalı yörünge $(-1, 0)$'ı çevrelerdi, $(1, 0)$'ı değil. Ama $x = -1$ doğrusunda alan $(0, -2y)$'dir, yani doğru yörüngelerden oluşur ve $(-1, 0)$ çevresindeki bir kapalı yörünge onu kesmek zorunda kalırdı. Demek ki kapalı yörünge yoktur. Doğrudan: $x$ kendi başına $x' = x^2 - 1$ denklemini çözer, dolayısıyla monotondur ve sabit değilse periyodik olamaz.
 :::

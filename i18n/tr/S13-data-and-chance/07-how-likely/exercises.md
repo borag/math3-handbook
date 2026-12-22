@@ -49,7 +49,7 @@ PROBABILITY sözcüğünün on bir harfi eşit kartlara yazılıyor ve rastgele 
 :::
 
 ::: exercise exr:prb-sums {level=2}
-İki zar atılıyor. 36 ikiliyi kullanarak $P(\text{toplam } 6)$, $P(\text{toplam } 10 \text{ veya daha fazla})$ ve $P(\text{tek toplam})$ değerlerini bulun.
+İki zar atılıyor. 36 ikiliyi kullanarak $P(\text{toplam } 6)$, $P(\text{toplam } 10 \text{ veya daha fazla})$ ve $P(\text{toplam tek})$ değerlerini bulun.
 :::
 
 ::: exercise exr:prb-difference {level=2}

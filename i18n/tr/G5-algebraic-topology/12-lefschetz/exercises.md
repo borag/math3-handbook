@@ -18,7 +18,7 @@ $n \ge 1$ olsun.
 $a$, $n \ge 1$ olmak üzere $S^n$'nin antipodal dönüşümü olsun.
 
 1. $n$ çift iken ve $n$ tek iken $L(a)$'yı @eq:lef-sphere ile hesaplayın.
-2. Tek $n$ için $a$'nın birim dönüşüme homotop olduğunu doğrudan gösterin ve madde 1 ile karşılaştırın.
+2. $n$ tek sayı iken $a$'nın birim dönüşüme homotop olduğunu doğrudan gösterin ve madde 1 ile karşılaştırın.
 3. $r$, bir koordinattaki yansıma olsun. $L(r)$'yi ve $r$'nin sabit noktalarının kümesini hesaplayın.
 :::
 

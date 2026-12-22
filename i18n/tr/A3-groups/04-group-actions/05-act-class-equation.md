@@ -43,7 +43,7 @@ $G$ sonlu bir grup olsun.
 
 ::: example ex:act-classes (Eşlenik sınıfları)
 1. $D_4$ içinde, $r$ çeyrek dönüş olmak üzere, sınıflar $\{e\}$, $\{r^2\}$, $\{r, r^3\}$, $\{s, r^2 s\}$ ve $\{rs, r^3 s\}$'dir. Boyutlar $1, 1, 2, 2, 2$'dir. Örneğin $C_{D_4}(r) = \langle r \rangle$ indeksi 2 olan bir alt gruptur ve $rsr^{-1} = r^2 s$ olur (@sec:hom-automorphisms).
-2. $n$ tek iken $D_n$ içinde sınıflar şunlardır: $\{e\}$, $(n - 1)/2$ tane $\{r^k, r^{-k}\}$ çifti ve $n$ yansımanın hepsinden oluşan tek bir sınıf. $D_5$ için: $10 = 1 + 2 + 2 + 5$.
+2. $n$ tek sayı iken $D_n$ içinde sınıflar şunlardır: $\{e\}$, $(n - 1)/2$ tane $\{r^k, r^{-k}\}$ çifti ve $n$ yansımanın hepsinden oluşan tek bir sınıf. $D_5$ için: $10 = 1 + 2 + 2 + 5$.
 3. $n$ çift iken $D_n$ içinde sınıflar şunlardır: $\{e\}$, $\{r^{n/2}\}$, $(n - 2)/2$ tane $\{r^k, r^{-k}\}$ çifti ve her biri $n/2$ yansımadan oluşan iki sınıf. $D_6$ için: $12 = 1 + 1 + 2 + 2 + 3 + 3$.
 4. $S_4$ içinde sınıflar @fig:act-classes-s4 içindeki resimde görülenlerdir. $(1\ 2\ 3)$'ün merkezleyeni $\langle (1\ 2\ 3) \rangle$'tür. İndeksi $24/3 = 8$ olur ve bu, 3-devirler sınıfının boyutudur.
 5. $S_4$ içinde $\langle (1\ 2\ 3\ 4) \rangle$'in normalleyeni, onu içeren $D_4$ kopyasıdır. Dolayısıyla bu devirli alt grubun $24/8 = 3$ eşleniği vardır. Bunların her biri, altı 4-devirden ikisini, yani bir 4-devri ve onun tersini içerir.

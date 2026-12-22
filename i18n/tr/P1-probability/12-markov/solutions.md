@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:markov-classes
 1. $0 < p < 1$ için sınıflar $\{0\}$, $\{1, 2, 3\}$ ve $\{4\}$'tür. $\{0\}$ ve $\{4\}$ sınıfları kapalıdır; $\{1, 2, 3\}$ kapalı değildir, çünkü zincir 1'den 0'a gider.
 2. $1 \to 2 \to 3 \to 1$ yürüyüşü bütün durumların haberleştiğini gösterir, bu yüzden zincir indirgenemezdir. $P(3, 3) = \frac13 > 0$ olduğundan $d(3) = 1$ olur ve @prop:markov-period-class ile bütün durumların periyodu 1'dir.
-3. 5 köşeli döngü, uzunluğu tek olan bir döngüdür, bu yüzden iki parçalı değildir ve @ex:markov-graph-period gereğince periyot 1'dir. 6 köşeli döngü iki parçalıdır ve periyot 2'dir.
+3. 5 köşeli döngü, uzunluğu tek sayı olan bir döngüdür, bu yüzden iki parçalı değildir ve @ex:markov-graph-period gereğince periyot 1'dir. 6 köşeli döngü iki parçalıdır ve periyot 2'dir.
 :::
 
 ::: answer chk:markov-hitting

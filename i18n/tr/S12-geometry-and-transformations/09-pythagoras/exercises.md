@@ -119,7 +119,7 @@ Bir kutu 3 dm uzunluğunda, 4 dm genişliğinde ve 12 dm yüksekliğindedir. İn
 :::
 
 ::: exercise exr:pyth-odd-legs {level=3}
-Bir $a$, $b$, $c$ Pisagor üçlüsünde $a$ ve $b$ dik kenarlarının ikisinin birden tek olmadığını gösterin.
+Bir $a$, $b$, $c$ Pisagor üçlüsünde $a$ ve $b$ dik kenarlarının ikisinin birden tek sayı olmadığını gösterin.
 :::
 
 ::: exercise exr:pyth-bamboo {level=3}

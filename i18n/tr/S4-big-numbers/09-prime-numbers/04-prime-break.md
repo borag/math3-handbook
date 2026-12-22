@@ -57,7 +57,7 @@ $$
 ::: example ex:prime-break-84 (Küçük bir asal sayıyla başlayın)
 84'ü asal sayılara ayırın.
 
-*Cevap.* İşe yarayan en küçük asal sayıya bölün. 84 çifttir: $84 = 2 \times 42$. 42 çifttir: $42 = 2 \times 21$. 21 tektir ama $21 = 3 \times 7$. 7 de asaldır. Yani $84 = 2 \times 2 \times 3 \times 7$. Kontrol edin: $4 \times 3 = 12$ ve $12 \times 7 = 84$.
+*Cevap.* İşe yarayan en küçük asal sayıya bölün. 84 çifttir: $84 = 2 \times 42$. 42 çifttir: $42 = 2 \times 21$. 21 tek sayıdır ama $21 = 3 \times 7$. 7 de asaldır. Yani $84 = 2 \times 2 \times 3 \times 7$. Kontrol edin: $4 \times 3 = 12$ ve $12 \times 7 = 84$.
 :::
 
 ::: pitfall pit:prime-not-finished (Hepsi asal olana kadar ayırın)

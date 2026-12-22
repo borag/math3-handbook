@@ -21,7 +21,7 @@ Bu test, bu kitabın N1 Analiz'den ve D1 Ayrık Matematik'ten kullandığı bece
 ## İndirgeme bağıntıları ve çizgeler
 
 6. $a_0 = 0$ ve $a_1 = 1$ olmak üzere, $n \ge 2$ için $a_n = a_{n - 1} + 2 a_{n - 2}$ indirgeme bağıntısını çözün.
-7. $C_6$ döngü çizgesinde, sabit bir köşeden yeniden kendisine giden 2 uzunluğunda kaç yürüyüş vardır? $C_6$'nın tek uzunlukta kapalı bir yürüyüşü var mıdır? $C_5$ ve $C_6$'dan hangisi iki parçalıdır?
+7. $C_6$ döngü çizgesinde, sabit bir köşeden yeniden kendisine giden 2 uzunluğunda kaç yürüyüş vardır? $C_6$'nın uzunluğu tek sayı olan kapalı bir yürüyüşü var mıdır? $C_5$ ve $C_6$'dan hangisi iki parçalıdır?
 
 ## Kümeler ve fonksiyonlar
 

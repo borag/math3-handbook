@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:ser-alternating
 1. Evet. Terimler azalır: $\frac{n + 1}{(n + 1)^2 + 1} \le \frac{n}{n^2 + 1}$ eşitsizliği $(n + 1)(n^2 + 1) \le n(n^2 + 2n + 2)$ ile, yani $1 \le n^2 + n$ ile aynıdır. Terimler 0'a yakınsar, bu yüzden test uygulanır.
-2. $\frac{1}{n + 1} \le 5 \times 10^{-3}$ olmalıdır, bu yüzden $n = 199$ olur. $n$ tek olduğundan $s_{199}$, $\ln 2$'nin üstündedir: tek numaralı toplamlar azalarak toplama yakınsar.
+2. $\frac{1}{n + 1} \le 5 \times 10^{-3}$ olmalıdır, bu yüzden $n = 199$ olur. $n$ tek sayı olduğundan $s_{199}$, $\ln 2$'nin üstündedir: tek numaralı toplamlar azalarak toplama yakınsar.
 3. Evet, işaretler sırayla değişir. Ama $\frac{n + 1}{n}$ büyüklükleri 1'e yakınsar, bu yüzden seri @prop:ser-terms-to-zero gereğince ıraksar.
 :::
 

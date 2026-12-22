@@ -48,7 +48,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:idom-localization
-1. $3$'ün kuvvetleri, $\{1\} \cup 2\mathbb{Z}$ kümesi ve tek tam sayılar çarpımsal kümelerdir. İkincisi $0$ içerir, bu yüzden kesirler halkası vermez. $\{1, 2, 3\}$ kümesi çarpımsal küme değildir, çünkü $2 \cdot 2 = 4$ içinde değildir.
+1. $3$'ün kuvvetleri, $\{1\} \cup 2\mathbb{Z}$ kümesi ve tek sayılar çarpımsal kümelerdir. İkincisi $0$ içerir, bu yüzden kesirler halkası vermez. $\{1, 2, 3\}$ kümesi çarpımsal küme değildir, çünkü $2 \cdot 2 = 4$ içinde değildir.
 2. Kesir en sade biçimdedir ve $3 \mid 21$, bu yüzden $\mathbb{Z}_{(3)}$ içinde değildir. $5 \nmid 21$ olduğundan $\mathbb{Z}_{(5)}$ içindedir. Orada tersinir eleman değildir, çünkü $5 \mid 10$ (@prop:idom-local).
 3. $\tfrac{18}{5} = 3^2 \cdot \tfrac25$; $k = 2$ ve tersinir eleman $\tfrac25$.
 :::
@@ -105,7 +105,7 @@ ifadesidir ve $\pm 2dabce$ terimleri birbirini götürür. İki taraf eşittir.
 ::: solution exr:idom-frac-x2
 1. $R$, $1$'i içerir. Çift polinomların toplamları ve negatifleri çifttir ve $x^{2i}x^{2j} = x^{2(i + j)}$. Yani $R$, $F[x]$ tamlık bölgesinin bir alt halkasıdır, dolayısıyla bir tamlık bölgesidir.
 2. $f, g \in R$ ve $g \neq 0$ olmak üzere $x = f/g$ olsun. O zaman $f = xg \neq 0$. Ama $\deg f$ çift, $\deg(xg) = 1 + \deg g$ ise tek sayıdır. Bu olamaz.
-3. $f, g \in R$ için $h = f/g$ ise $h(-x) = f(-x)/g(-x) = f/g = h$. Tersine, $h = f/g$ ve $h(-x) = h(x)$ olsun. $G = g(x)g(-x)$ ve $H = f(x)g(-x)$ alın. O zaman $G \neq 0$, $h = H/G$ ve $G(-x) = G(x)$. Ayrıca $H = hG$, yani $H(-x) = h(-x)G(-x) = H(x)$. $P(-x) = P(x)$ olan bir polinomda tek kuvvetlerin her $c$ katsayısı için $c = -c$ olur. $F$ içinde $2 \neq 0$ olduğundan $c = 0$. Yani $G$ ve $H$, $R$ içindedir ve $h \in L$.
+3. $f, g \in R$ için $h = f/g$ ise $h(-x) = f(-x)/g(-x) = f/g = h$. Tersine, $h = f/g$ ve $h(-x) = h(x)$ olsun. $G = g(x)g(-x)$ ve $H = f(x)g(-x)$ alın. O zaman $G \neq 0$, $h = H/G$ ve $G(-x) = G(x)$. Ayrıca $H = hG$, yani $H(-x) = h(-x)G(-x) = H(x)$. $P(-x) = P(x)$ olan bir polinomda üssü tek sayı olan kuvvetlerin her $c$ katsayısı için $c = -c$ olur. $F$ içinde $2 \neq 0$ olduğundan $c = 0$. Yani $G$ ve $H$, $R$ içindedir ve $h \in L$.
 
 Karakteristik $2$ iken her $h$ için $h(-x) = h(x)$'tir, ama $x \notin L$. Yani $F$ üzerindeki koşul gereklidir.
 :::

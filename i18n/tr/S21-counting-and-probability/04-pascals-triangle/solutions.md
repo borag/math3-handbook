@@ -103,7 +103,7 @@ $$ \binom{2}{2} + \binom{3}{2} + \dots + \binom{11}{2} = \binom{12}{3} = \frac{1
 ::: solution exr:pas-increase
 @thm:cmb-formula gereğince şu eşitlik vardır:
 $$ \frac{\binom{n}{k}}{\binom{n}{k - 1}} = \frac{n!}{k! \, (n - k)!} \cdot \frac{(k - 1)! \, (n - k + 1)!}{n!} = \frac{(n - k + 1)!}{(n - k)!} \cdot \frac{(k - 1)!}{k!} = \frac{n - k + 1}{k}. $$
-Bölüm, $n - k + 1 > k$ olduğunda, yani $k < \frac{n + 1}{2}$ olduğunda 1'den büyüktür. O zaman $\binom{n}{k} > \binom{n}{k - 1}$ olur ve satır artar. $k > \frac{n + 1}{2}$ olduğunda bölüm 1'den küçüktür ve satır azalır. $n$ tek ve $k = \frac{n + 1}{2}$ olduğunda ortadaki iki sayı eşittir.
+Bölüm, $n - k + 1 > k$ olduğunda, yani $k < \frac{n + 1}{2}$ olduğunda 1'den büyüktür. O zaman $\binom{n}{k} > \binom{n}{k - 1}$ olur ve satır artar. $k > \frac{n + 1}{2}$ olduğunda bölüm 1'den küçüktür ve satır azalır. $n$ tek sayı ve $k = \frac{n + 1}{2}$ olduğunda ortadaki iki sayı eşittir.
 :::
 
 ::: hint exr:pas-squares

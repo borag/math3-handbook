@@ -103,7 +103,7 @@ Toplam ile integralin yer değiştirmesini $|J_n(x)| \le \frac{(x/2)^n}{n!} e^{x
 :::
 
 ::: exercise exr:frob-bessel-y0 {level=3}
-1. $y_2 = J_0(x) \ln x + \sum_{k \ge 1} b_k x^k$ ifadesini $0$. mertebeden Bessel denkleminde yerine koyun. Tek $k$ için $b_k = 0$ olduğunu, $b_2 = \frac14$ ve $b_4 = -\frac{3}{128}$ olduğunu ve şu eşitliğin sağlandığını gösterin:
+1. $y_2 = J_0(x) \ln x + \sum_{k \ge 1} b_k x^k$ ifadesini $0$. mertebeden Bessel denkleminde yerine koyun. Tek sayı olan $k$'ler için $b_k = 0$ olduğunu, $b_2 = \frac14$ ve $b_4 = -\frac{3}{128}$ olduğunu ve şu eşitliğin sağlandığını gösterin:
 $$ b_{2m} = \frac{(-1)^{m+1} H_m}{4^m (m!)^2} , \qquad H_m = 1 + \frac12 + \cdots + \frac1m . $$
 2. $Y_0$, @eq:frob-y0 formülündeki gibi olmak üzere $Y_0 = \frac{2}{\pi} \big( y_2 + (\gamma - \ln 2) J_0 \big)$ olduğunu gösterin.
 :::
@@ -116,7 +116,7 @@ $$ b_{2m} = \frac{(-1)^{m+1} H_m}{4^m (m!)^2} , \qquad H_m = 1 + \frac12 + \cdot
 ::: exercise exr:frob-frobenius-paper {level=4 source=frobenius1873}
 [@frobenius1873] $r$'yi bir değişken olarak ele alır. Çift katlı bir kök için, @sec:frob-method kısmının sonunda olduğu gibi, $Y(t, r)$ fonksiyonunun $r$'ye göre türevini alır. Farkı pozitif bir $N$ tam sayısı olan kökler için önce, alt kökte sıfır olan ve böylece $F(r + k)$ paydalarını gideren bir çarpanla çarpar.
 
-1. $0$. mertebeden Bessel denklemi için, $a_0 = 1$ ile indirgeme bağıntısının $a_{2m}(r) = (-1)^m \prod_{j=1}^m (r + 2j)^{-2}$ verdiğini ve tek $k$ için $a_k(r) = 0$ olduğunu gösterin. $a_{2m}'(0)$ değerini hesaplayın ve @exr:frob-bessel-y0 alıştırmasındaki $b_{2m}$ ile karşılaştırın.
+1. $0$. mertebeden Bessel denklemi için, $a_0 = 1$ ile indirgeme bağıntısının $a_{2m}(r) = (-1)^m \prod_{j=1}^m (r + 2j)^{-2}$ verdiğini ve tek sayı olan $k$'ler için $a_k(r) = 0$ olduğunu gösterin. $a_{2m}'(0)$ değerini hesaplayın ve @exr:frob-bessel-y0 alıştırmasındaki $b_{2m}$ ile karşılaştırın.
 2. @ex:frob-log-needed örneğindeki $t^2 y'' - t y = 0$ denklemi için $a_k(r)$, $a_0 = 1$ ile @eq:frob-frobenius-recurrence bağıntısından gelsin ve $Z(t, r) = r \, Y(t, r)$ olsun. $t^2 Z_{tt} - t Z = r^2 (r - 1) t^r$ olduğunu, $Z(t, 0) = y_1(t)$ olduğunu ve $\frac{\partial Z}{\partial r}(t, 0) = y_1(t) \ln t + 1 - t - \frac54 t^2 + \cdots$ olduğunu gösterin. Bu çözümde, örnekteki gibi $c = 1$ olduğunu kontrol edin.
 :::
 
@@ -124,7 +124,7 @@ $$ b_{2m} = \frac{(-1)^{m+1} H_m}{4^m (m!)^2} , \qquad H_m = 1 + \frac12 + \cdot
 Bessel, $J_n$ fonksiyonlarıyla gezegen hareketinin Kepler problemi içinde karşılaştı [@watson1922, Kısım 17.2]. Dış merkezliği $0 < e < 1$ olan bir elips üzerindeki bir gezegenin dış merkezlik anomalisi $E$ ve zamanla orantılı büyüyen ortalama anomalisi $M$ vardır. Bunlar $M = E - e \sin E$ Kepler denklemiyle ilişkilidir.
 
 1. $E$'nin $M$'nin artan bir fonksiyonu olduğunu ve $E(M + 2\pi) = E(M) + 2\pi$, $E(-M) = -E(M)$, $E(0) = 0$ ve $E(\pi) = \pi$ olduğunu gösterin.
-2. $E - M = e \sin E$ fonksiyonu tektir ve $M$ cinsinden $2\pi$ periyotludur. Kısmi integrasyonla ve @exr:frob-generating alıştırmasındaki Bessel integraliyle, Fourier sinüs katsayılarının $\frac{2}{n} J_n(ne)$ olduğunu, dolayısıyla şu eşitliğin geçerli olduğunu gösterin:
+2. $E - M = e \sin E$ tek fonksiyondur ve $M$ cinsinden $2\pi$ periyotludur. Kısmi integrasyonla ve @exr:frob-generating alıştırmasındaki Bessel integraliyle, Fourier sinüs katsayılarının $\frac{2}{n} J_n(ne)$ olduğunu, dolayısıyla şu eşitliğin geçerli olduğunu gösterin:
 $$ E = M + \sum_{n \ge 1} \frac{2}{n} J_n(ne) \sin(nM) . $$
 3. Bunu $e = \frac12$ ve $M = 1$ için sayısal olarak kontrol edin; burada $E = 1.49870$'tir.
 :::

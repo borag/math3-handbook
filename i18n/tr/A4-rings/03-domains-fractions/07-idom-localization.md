@@ -94,7 +94,7 @@ $$ \mathbb{Z}_{(p)} \supset p\mathbb{Z}_{(p)} \supset p^2\mathbb{Z}_{(p)} \supse
 $\mathbb{Z}$ içinde her asal bir maksimal ideal verir. $\mathbb{Z}_{(p)}$ içinde öbür asallar tersinir eleman olmuştur ve yalnızca $p$ kalmıştır. Yerelleştirme bir asalı tutar, gerisini unutur. A7'nin bir halkayı her seferinde tek bir asala bakarak incelemek için bunu kullanmasının nedeni budur.
 
 ::: check chk:idom-localization
-1. $\{1, 3, 9, 27, \dots\}$, $\{1\} \cup 2\mathbb{Z}$, tek tam sayılar ve $\{1, 2, 3\}$ kümelerinden hangileri $\mathbb{Z}$'nin çarpımsal kümeleridir?
+1. $\{1, 3, 9, 27, \dots\}$, $\{1\} \cup 2\mathbb{Z}$, tek sayılar ve $\{1, 2, 3\}$ kümelerinden hangileri $\mathbb{Z}$'nin çarpımsal kümeleridir?
 2. $\tfrac{10}{21}$, $\mathbb{Z}_{(3)}$ içinde mi? $\mathbb{Z}_{(5)}$ içinde mi? Bu iki halkadan birinde tersinir midir?
 3. $\tfrac{18}{5}$ sayısını $\mathbb{Z}_{(3)}$ içinde @eq:idom-zp-form içindeki $p^k u$ biçiminde yazın.
 :::

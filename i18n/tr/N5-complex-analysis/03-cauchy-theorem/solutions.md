@@ -63,7 +63,7 @@ reviewed_by: ""
 2. Polinomun bir ilkeli vardır, bu yüzden birinci integral $0$'dır. İkincisi @prop:cint-circle-powers gereğince $2\pi i$'dir.
 3. Sağ kenarda,
 $$ \int_{-1}^{1} \frac{i \, dy}{1 + iy} = i \int_{-1}^{1} \frac{1 - iy}{1 + y^2} \, dy = i \int_{-1}^{1} \frac{dy}{1 + y^2} = \frac{\pi i}{2} , $$
-çünkü tek kısmın integrali $0$'dır. $z \mapsto iz$ dönüşümü her kenarı bir sonrakine götürür ve $\frac{d(iz)}{iz} = \frac{dz}{z}$'dir. Böylece her kenar $\frac{\pi i}{2}$ verir ve bütün integral $2\pi i$'dir. Bu, karenin $0$ noktasına göre $1$ olan indisiyle uyuşur.
+çünkü tek fonksiyon olan kısmın integrali $0$'dır. $z \mapsto iz$ dönüşümü her kenarı bir sonrakine götürür ve $\frac{d(iz)}{iz} = \frac{dz}{z}$'dir. Böylece her kenar $\frac{\pi i}{2}$ verir ve bütün integral $2\pi i$'dir. Bu, karenin $0$ noktasına göre $1$ olan indisiyle uyuşur.
 :::
 
 ::: solution exr:cint-length-estimates

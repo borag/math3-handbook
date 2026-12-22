@@ -67,7 +67,7 @@ Girdi: $a_1, \dots, a_n$ ve $\{1, \dots, n\}$ kümesinin iki alt kümesi $S$, $T
 
 1. $c \gets 1$
 2. her $i \in T$ için:
-3. $\quad$ $S$'nin $i$'den büyük elemanlarının sayısı tekse $c \gets -c$ yapın
+3. $\quad$ $S$'nin $i$'den büyük elemanlarının sayısı tek sayıysa $c \gets -c$ yapın
 4. $\quad$ $i \in S$ ise $c \gets a_i c$ yapın
 5. $c$ ile $S \triangle T$'yi döndürün
 :::

@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:rcs-patterns
 1. $F_{17} - 1 = 1597 - 1 = 1596$.
 2. $F_7 F_8 = 13 \cdot 21 = 273$.
-3. 100, 3'e bölünmez, bu yüzden $F_{100}$ tektir.
+3. 100, 3'e bölünmez, bu yüzden $F_{100}$ tek sayıdır.
 4. $F_{11} F_9 - F_{10}^2 = 89 \cdot 34 - 55^2 = 3026 - 3025 = 1 = (-1)^{10}$.
 :::
 
@@ -78,7 +78,7 @@ Toplamlar 1, 3, 8, 21'dir, bu yüzden tahmin $F_{2n}$ olur. $F_0 = 0$ ile kural 
 :::
 
 ::: solution exr:rcs-even-sum
-$k = 1$'den $2n$'ye kadar bütün $F_k$ değerlerinin toplamı, @prop:rcs-sum gereğince $F_{2n+2} - 1$'dir. @exr:rcs-odd-sum alıştırmasına göre tek terimler $F_{2n}$ verir. Bu yüzden çift terimler $F_{2n+2} - 1 - F_{2n} = F_{2n+1} - 1$ verir.
+$k = 1$'den $2n$'ye kadar bütün $F_k$ değerlerinin toplamı, @prop:rcs-sum gereğince $F_{2n+2} - 1$'dir. @exr:rcs-odd-sum alıştırmasına göre tek indisli terimler $F_{2n}$ verir. Bu yüzden çift indisli terimler $F_{2n+2} - 1 - F_{2n} = F_{2n+1} - 1$ verir.
 :::
 
 ::: solution exr:rcs-three

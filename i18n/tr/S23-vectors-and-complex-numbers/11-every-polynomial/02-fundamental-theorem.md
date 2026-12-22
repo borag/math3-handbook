@@ -102,20 +102,20 @@ Kontrol edin: çarpım $(x^2 + 1)^2 - 2x^2 = x^4 + 1$ olur. @fig:fta-real-factor
 $x^4 + 1$ polinomunun dört kökü. Her eşlenik çift, gerçek bir ikinci dereceden çarpan verir.
 :::
 
-İkinci dereceden çarpanların derecesi çifttir. Bu yüzden tek dereceli gerçek bir polinomun bir $x - r$ çarpanı olmak zorundadır.
+İkinci dereceden çarpanların derecesi çifttir. Bu yüzden derecesi tek sayı olan gerçek bir polinomun bir $x - r$ çarpanı olmak zorundadır.
 
-::: corollary cor:fta-odd-degree (Tek derece)
-Gerçek katsayılı, tek dereceli her polinomun en az bir gerçek kökü vardır.
+::: corollary cor:fta-odd-degree (Derece tek sayıysa)
+Gerçek katsayılı, derecesi tek sayı olan her polinomun en az bir gerçek kökü vardır.
 :::
 
 ::: proof
-@cor:fta-real-factors sonucunda $p$'nin derecesi, $x - r$ çarpanlarının sayısı ile ikinci dereceden çarpanların sayısının iki katının toplamıdır. Derece tek ise $x - r$ çarpanlarının sayısı tektir, yani en az $1$'dir ve $r$ gerçek bir köktür.
+@cor:fta-real-factors sonucunda $p$'nin derecesi, $x - r$ çarpanlarının sayısı ile ikinci dereceden çarpanların sayısının iki katının toplamıdır. Derece tek sayı ise $x - r$ çarpanlarının sayısı tek sayıdır, yani en az $1$'dir ve $r$ gerçek bir köktür.
 :::
 
 ::: lean cor:fta-odd-degree
 :::
 
-Gerçek grafik de bunu gösterir: tek derece ve $a_n > 0$ için $p(x)$, büyük negatif $x$ değerlerinde negatif, büyük pozitif $x$ değerlerinde pozitiftir, bu yüzden grafik $x$ eksenini keser. @fig:fta-opening içindeki (a) resmi bir örnektir. Çift derece için böyle bir kural yoktur: $x^4 + 1$ polinomunun gerçek kökü yoktur.
+Gerçek grafik de bunu gösterir: derece tek sayı ve $a_n > 0$ ise $p(x)$, büyük negatif $x$ değerlerinde negatif, büyük pozitif $x$ değerlerinde pozitiftir, bu yüzden grafik $x$ eksenini keser. @fig:fta-opening içindeki (a) resmi bir örnektir. Çift sayı olan dereceler için böyle bir kural yoktur: $x^4 + 1$ polinomunun gerçek kökü yoktur.
 
 ::: check chk:fta-fundamental
 1. Gerçek katsayılı bir polinomun kökleri $3$ ve $2 - i$ sayılarıdır. Bir kök daha söyleyin.
