@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık bir uzayın temel grubunu açık kümelerden oluşan bir örtüden ya da hücrelerinden hesaplayabilir, bir çizgenin bütün örtü uzaylarını bulabilirsiniz. Bir hücre kompleksinin homolojisini hücresel zincir kompleksiyle, kohomolojisini ise evrensel katsayı teoremiyle hesaplayabilirsiniz. Grupları aynı olan iki uzayı ayırt etmek için kup çarpımını, kapalı yönlendirilmiş bir manifoldun kohomolojisini yarısından bulmak için Poincaré dualitesini kullanabilirsiniz. Bir dönüşümün sabit noktalarını Lefschetz sayısıyla sayabilirsiniz. Bu beceriler birkaç yol açar.
+Artık bir uzayın temel grubunu açık kümelerden oluşan bir örtüden ya da hücrelerinden hesaplayabilir, bir çizgenin bütün örtü uzaylarını bulabilirsiniz. Bir hücre kompleksinin homolojisini hücresel zincir kompleksiyle, kohomolojisini ise evrensel katsayı teoremiyle hesaplayabilirsiniz. Grupları aynı olan iki uzayı ayırt etmek için kup çarpımını, kapalı ve yönlendirilmiş bir manifoldun kohomolojisini yarısından bulmak için Poincaré dualitesini kullanabilirsiniz. Bir dönüşümün sabit noktalarını Lefschetz sayısıyla sayabilirsiniz. Bu beceriler birkaç yol açar.
 
 ## G6 Riemann Yüzeyleri
 
@@ -42,7 +42,7 @@ Bölüm 6, homolojiyi bir simpleksel kompleksten matrislerle hesapladı. C30, bi
 
 ## D10 Yapısal Çizge Teorisi ve D23 Geliş Geometrisi ve Polinom Yöntemi
 
-Kısım 5.6 kapalı yüzeyleri sınıflandırdı. D10 ise bu yüzeylerin her birinin üzerine çizilebilen çizgeleri inceler. D23, Kısım 10.6'daki Borsuk-Ulam teoremini jambonlu sandviç teoremi aracılığıyla kullanır: tek bir polinomun sıfır kümesi, birkaç sonlu nokta kümesinin her birini iki yarıya böler. İkisi için de D7 Ekstremal Kombinatorik gerekir.
+Kısım 5.6 kapalı yüzeyleri sınıflandırdı. D10 ise bu yüzeylerin her birinin üzerine çizilebilen çizgeleri inceler. D23, Kısım 10.6'daki Borsuk-Ulam teoremini jambonlu sandviç teoremi aracılığıyla kullanır: bir polinomun sıfır kümesi, birkaç sonlu nokta kümesinin her birini iki yarıya böler. İkisi için de D7 Ekstremal Kombinatorik gerekir.
 
 ## F11 Homotopi Tip Teorisi
 

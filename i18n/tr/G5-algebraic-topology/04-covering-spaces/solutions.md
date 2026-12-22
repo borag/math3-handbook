@@ -129,7 +129,7 @@ $X$'in, dönüşümü $\chi_e \colon I \to X$ olan her $e$ ayrıtı ve $e$'nin b
 :::
 
 ::: solution exr:covr-hall-compute
-Program $n = 1, \dots, 10$ için $s_n = 1, 3, 13, 71, 461, 3447, 29093, 273343, 2829325, 31998903$ ve $n \le 5$ için $t_n = 1, 3, 26, 426, 11064$ ile $c_n = 1, 3, 7, 26, 97$ verir. $(n - 1)! \, s_n$ çarpımları $t_n$ ile uyuşur. Her eşlenik sınıfında en az bir alt grup vardır, bu yüzden $c_n \le s_n$ olur. $n = 2$ için üç alt grubun hepsi normaldir ve $c_2 = s_2 = 3$ olur. $n = 3$ için @exr:covr-seven-covers alıştırmasındaki sınıflarda $1, 1, 1, 1, 3, 3, 3$ alt grup vardır. $n = 4$ için $26$ sınıfta $71$ alt grup vardır.
+Program $n = 1, \dots, 10$ için $s_n = 1, 3, 13, 71, 461, 3447, 29\,093, 273\,343, 2\,829\,325, 31\,998\,903$ ve $n \le 5$ için $t_n = 1, 3, 26, 426, 11\,064$ ile $c_n = 1, 3, 7, 26, 97$ verir. $(n - 1)! \, s_n$ çarpımları $t_n$ ile uyuşur. Her eşlenik sınıfında en az bir alt grup vardır, bu yüzden $c_n \le s_n$ olur. $n = 2$ için üç alt grubun hepsi normaldir ve $c_2 = s_2 = 3$ olur. $n = 3$ için @exr:covr-seven-covers alıştırmasındaki sınıflarda $1, 1, 1, 1, 3, 3, 3$ alt grup vardır. $n = 4$ için $26$ sınıfta $71$ alt grup vardır.
 :::
 
 ::: solution exr:covr-fold-compute
