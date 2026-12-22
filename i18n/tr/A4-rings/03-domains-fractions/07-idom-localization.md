@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{Q}$ cismi sıfırdan farklı her tam sayıyı tersinir yapar. Yalnızca bazılarını da tersinir yapabiliriz. $a$ ve $k \geq 0$ tam sayılar olmak üzere $a/2^k$ kesirleri bir halka oluşturur: bu tür iki kesrin toplamı ya da çarpımı yine böyle bir kesirdir. Paydası tek olan $a/b$ kesirleri de bir halka oluşturur. Bu halkalar $\mathbb{Z}$ ile $\mathbb{Q}$ arasında yer alır. Bu kısım, A7'nin bütün değişmeli halkalar için geliştirdiği yapıya ilk bakıştır.
+$\mathbb{Q}$ cismi sıfırdan farklı her tam sayıyı tersinir yapar. Yalnızca bazılarını da tersinir yapabiliriz. $a$ ve $k \geq 0$ tam sayılar olmak üzere $a/2^k$ kesirleri bir halka oluşturur: bu tür iki kesrin toplamı ya da çarpımı yine böyle bir kesirdir. Paydası tek sayı olan $a/b$ kesirleri de bir halka oluşturur. Bu halkalar $\mathbb{Z}$ ile $\mathbb{Q}$ arasında yer alır. Bu kısım, A7'nin bütün değişmeli halkalar için geliştirdiği yapıya ilk bakıştır.
 
 ## Çarpımsal kümeler
 
@@ -74,7 +74,7 @@ $[0, 2]$ aralığındaki en sade biçimli $a/b$ kesirleri; paydası $b = 1, \dot
 
 ## Z_(p) halkası
 
-$\mathbb{Z}_{(p)}$ halkası, $\mathbb{Q}$'dan sonra en basit kesirler halkasıdır. İdeallerini sıralamak kolaydır. $\mathbb{Z}_{(p)}$'nin sıfırdan farklı her elemanı, $p \nmid b$ olmak üzere en sade biçimde $a/b$ şeklindedir. $a = p^k a'$ yazabiliriz; burada $k \geq 0$ ve $p \nmid a'$. O zaman
+$\mathbb{Z}_{(p)}$ halkası, $\mathbb{Q}$'dan sonra en basit kesirler halkasıdır. İdeallerini listelemek kolaydır. $\mathbb{Z}_{(p)}$'nin sıfırdan farklı her elemanı, $p \nmid b$ olmak üzere en sade biçimde $a/b$ şeklindedir. $a = p^k a'$ yazabiliriz; burada $k \geq 0$ ve $p \nmid a'$. O zaman
 $$ \frac{a}{b} = p^k \cdot \frac{a'}{b} . $$ {#eq:idom-zp-form}
 İkinci çarpan, tersi $b/a'$ olan bir tersinir elemandır.
 

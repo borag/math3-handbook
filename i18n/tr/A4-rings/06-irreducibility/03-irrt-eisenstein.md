@@ -64,7 +64,7 @@ Böylece $\mathbb{Q}[x]$ içinde her derecede indirgenemez polinomlar vardır. $
 Ölçütün bir resmi vardır. Sıfır olmayan her $a_i$ katsayısı için $(i, v_i)$ noktasını işaretleyin. Burada $v_i$, $a_i$ içindeki $p$'nin üssüdür. Bir Eisenstein polinomunda $(n, 0)$ noktası en alt sıradadır, $(0, 1)$ noktası ikinci sıradadır ve diğer bütün noktalar en az 1 yüksekliktedir (@fig:irrt-eisenstein-newton). $(0, 1)$ noktasından $(n, 0)$ noktasına giden doğru parçasının eğimi $-1/n$'dir ve tam sayı koordinatlı başka hiçbir noktadan geçmez. Bu çizim, $f$'nin $p$ asalındaki Newton çokgenidir. Doğru parçaları $f$'nin $p$-adik sayılar cismi üzerindeki çarpanlarını anlatır ve iç kafes noktası olmayan tek bir doğru parçası tek bir çarpan demektir.
 
 ::: figure fig:irrt-eisenstein-newton {fig=a4-irrt-eisenstein-newton width=0.9}
-$f = x^5 + 9x^4 + 3x^3 + 18x^2 + 27x + 6$ katsayılarındaki $p = 3$ üsleri. $i$ üzerindeki nokta $v_i$ yüksekliğindedir, yani $a_i$ içindeki $3$'ün üssüdür. Solda: bütün noktalar, dışbükey örtülerinin alt sınırı olan $(0, 1)$ ile $(5, 0)$ arasındaki doğru parçasının üzerinde ya da üstündedir. Sağda: $x^4 - 9 = (x^2 - 3)(x^2 + 3)$ polinomu. $(0, 2)$ ile $(4, 0)$ arasındaki doğru parçası $(2, 1)$ kafes noktasından geçer, Eisenstein ölçütü uygulanmaz ve polinom çarpanlara ayrılır.
+$f = x^5 + 9x^4 + 3x^3 + 18x^2 + 27x + 6$ katsayılarındaki $p = 3$ üsleri. $i$ üzerindeki nokta $v_i$ yüksekliğindedir, yani $a_i$ içindeki $3$'ün üssüdür. Solda: bütün noktalar, dışbükey örtülerinin alt sınırı olan $(0, 1)$ ile $(5, 0)$ arasındaki doğru parçasının üzerinde ya da yukarısındadır. Sağda: $x^4 - 9 = (x^2 - 3)(x^2 + 3)$ polinomu. $(0, 2)$ ile $(4, 0)$ arasındaki doğru parçası $(2, 1)$ kafes noktasından geçer, Eisenstein ölçütü uygulanmaz ve polinom çarpanlara ayrılır.
 :::
 
 ## Değişkeni kaydırmak
@@ -76,7 +76,7 @@ $R$ bir tamlık bölgesi, $f \in R[x]$ ve $a \in R$ olsun. $f(x)$ polinomu, anca
 :::
 
 ::: proof
-$\sigma(g)(x) = g(x + a)$ ile tanımlanan $\sigma : R[x] \to R[x]$ dönüşümü bir halka homomorfizmasıdır, çünkü yerine koyma toplamlara ve çarpımlara uyar. $\tau(g)(x) = g(x - a)$ ile tanımlanan $\tau$ dönüşümü de bir homomorfizmadır ve $\sigma$ ile $\tau$ birbirinin tersidir. Yani $\sigma$ bir halka izomorfizmasıdır. Bir izomorfizma tersinir elemanları tersinir elemanlara, çarpımları çarpımlara götürür. Bu yüzden indirgenemez elemanları indirgenemez elemanlara götürür ve tersi de öyle yapar.
+$\sigma(g)(x) = g(x + a)$ ile tanımlanan $\sigma : R[x] \to R[x]$ dönüşümü bir halka homomorfizmasıdır, çünkü yerine koyma toplamları ve çarpımları korur. $\tau(g)(x) = g(x - a)$ ile tanımlanan $\tau$ dönüşümü de bir homomorfizmadır ve $\sigma$ ile $\tau$ birbirinin tersidir. Yani $\sigma$ bir halka izomorfizmasıdır. Bir izomorfizma tersinir elemanları tersinir elemanlara, çarpımları çarpımlara götürür. Bu yüzden indirgenemez elemanları indirgenemez elemanlara götürür ve tersi de öyle yapar.
 :::
 
 ::: lean prop:irrt-shift
@@ -98,7 +98,7 @@ Baş katsayı 1'dir. $1 \leq k \leq p - 1$ için diğer her $\binom{p}{k}$ katsa
 :::
 
 ::: figure fig:irrt-shift {fig=a4-irrt-shift width=0.9}
-$\Phi_5(x) = x^4 + x^3 + x^2 + x + 1$ ve $\Phi_5(x + 1) = x^4 + 5x^3 + 10x^2 + 10x + 5$ katsayıları, $0$ ile $4$ arasındaki üsler üzerinde sütunlar olarak. Solda: kaydırmadan önce her katsayı $1$'dir ve hiçbir asal onları bölmez. Sağda: kaydırmadan sonra katsayılar $\binom{5}{k}$ binom katsayılarıdır. Baş katsayı dışındakilerin hepsi $5$ ile bölünür ve $5$ sabit terimi $25$ ile bölünmez.
+$\Phi_5(x) = x^4 + x^3 + x^2 + x + 1$ ve $\Phi_5(x + 1) = x^4 + 5x^3 + 10x^2 + 10x + 5$ katsayıları, $0$'dan $4$'e kadar olan üsler üzerinde sütunlar olarak. Solda: kaydırmadan önce her katsayı $1$'dir ve hiçbir asal onları bölmez. Sağda: kaydırmadan sonra katsayılar $\binom{5}{k}$ binom katsayılarıdır. Baş katsayı dışındakilerin hepsi $5$ ile bölünür ve $5$ sabit terimi $25$ ile bölünmez.
 :::
 
 $p$ modülünde indirgeme, 1 kadar kaydırmanın neden doğru kaydırma olduğunu gösterir. Frobenius dönüşümü $p$ modülünde $(x + 1)^p \equiv x^p + 1$ verir, bu yüzden $\Phi_p(x + 1) \equiv x^{p - 1}$ olur. Aynı biçimde $p$ modülünde $\Phi_p(x) \equiv (x - 1)^{p-1}$ olur. $x \mapsto x + a$ kaydırmasından sonra $p$ asalında Eisenstein polinomu olan bir polinom, $p$ modülünde her zaman bir sabit çarpı $(x - a)^n$ biçimindedir. Bu, bir kaydırmayı elemenin hızlı bir yolunu verir.

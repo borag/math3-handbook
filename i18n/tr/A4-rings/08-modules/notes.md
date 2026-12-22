@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Dedekind'in 1877 tarihli cebirsel tam sayılar üzerine yazdığı makale, ideallerin yanı sıra modüllerle de çalışır [@dedekind1996]. Ona göre bir modül, toplama ve çıkarma altında kapalı olan bir karmaşık sayılar kümesiydi. Bu, bu bölümün diliyle $\mathbb{Z}$ üzerinde bir modüldür. Makalenin ilk bölümü bu modüller üzerine yardımcı teoremleri toplar. Sonraki bölümler bunları bir cebirsel tam sayılar halkasının ideallerini incelemek için kullanır.
+Dedekind'in cebirsel tam sayılar üzerine yazdığı 1877 tarihli makale, ideallerin yanı sıra modüllerle de çalışır [@dedekind1996]. Ona göre bir modül, toplama ve çıkarma altında kapalı olan bir karmaşık sayılar kümesiydi. Bu, bu bölümün diliyle $\mathbb{Z}$ üzerinde bir modüldür. Makalenin ilk bölümü bu modüller üzerine yardımcı teoremleri toplar. Sonraki bölümler bunları bir cebirsel tam sayılar halkasının ideallerini incelemek için kullanır.
 
 Noether, modülleri ideal teorisinin temeli yaptı [@noether1927]. Bir modülü, üzerine etki eden bir operatörler kümesiyle birlikte aldı ve izomorfizma teoremlerini bu çerçevede bir kez ispatladı. Bir halkanın idealleri, halkanın kendisi operatörler olarak alındığında halkanın alt modülleridir. @thm:modh-isomorphism-theorems teoremi bu bakış açısını izler; gruplar ve halkalar için olan teoremler onun özel durumlarıdır.
 
@@ -20,7 +20,7 @@ Değişmeli olmayan bir $R$ halkası üzerinde iki tür modül vardır. Bir sol 
 
 ## Buradan nereye
 
-Bölüm 9, $R$ bir esas ideal bölgesi olduğunda $R^n$'nin bir alt modülünün serbest olduğunu ispatlar ve böyle bir halka üzerindeki her sunum matrisini Smith normal biçimine getirir. Bu, bir esas ideal bölgesi üzerinde sonlu üreteçli modüller için yapı teoremini verir. $\mathbb{Z}$ üzerinde bu, A3'teki değişmeli gruplar için yapı teoremidir. Bölüm 10 onu $F[x]$ üzerinde, @prop:modh-operator-presentation önermesindeki $xI - A$ sunumuyla $V_T$'ye uygular ve A2'deki rasyonel ve Jordan biçimlerini yeniden elde eder. Bölüm 11, sonlu üreteçli bir modülün her alt modülünün sonlu üreteçli olduğu Noether halkalarını inceler. @exr:modh-not-finitely-generated her halkanın Noether halkası olmadığını gösterir. A6 Modüller, değişmeli olmayan halkalar üzerindeki modülleri inceler. A7 Değişmeli Cebir ise yerelleştirme ve tensör çarpımlarıyla sürer.
+Bölüm 9, $R$ bir esas ideal bölgesi olduğunda $R^n$'nin her alt modülünün serbest olduğunu ispatlar ve böyle bir halka üzerindeki her sunum matrisini Smith normal biçimine getirir. Bu, bir esas ideal bölgesi üzerinde sonlu üreteçli modüller için yapı teoremini verir. $\mathbb{Z}$ üzerinde bu, A3'teki değişmeli gruplar için yapı teoremidir. Bölüm 10 onu $F[x]$ üzerinde, @prop:modh-operator-presentation önermesindeki $xI - A$ sunumuyla $V_T$'ye uygular ve A2'deki rasyonel ve Jordan biçimlerini yeniden elde eder. Bölüm 11 Noether halkalarını inceler; bu halkalar üzerinde sonlu üreteçli bir modülün her alt modülü sonlu üreteçlidir. @exr:modh-not-finitely-generated Noether halkası olmayan halkaların da bulunduğunu gösterir. A6 Modüller, değişmeli olmayan halkalar üzerindeki modülleri inceler. A7 Değişmeli Cebir ise yerelleştirme ve tensör çarpımlarıyla sürer.
 
 ## Başka kitaplar
 

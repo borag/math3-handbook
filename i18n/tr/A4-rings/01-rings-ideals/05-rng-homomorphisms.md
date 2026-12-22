@@ -91,7 +91,7 @@ Bir $\varphi$ halka izomorfizmasının ters dönüşümü de bir halka izomorfiz
 
 ::: example ex:rng-isomorphisms (İzomorf halkalar)
 1. @sec:rng-examples içindeki $\mathcal{P}(S) \to (\mathbb{Z}/2)^S$, $A \mapsto \chi_A$ dönüşümü bir halka izomorfizmasıdır.
-2. $a + bi \mapsto \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ dönüşümü, $\mathbb{C}$'den $M_2(\mathbb{R})$'nin bir alt halkası üzerine bir halka izomorfizmasıdır. Bu tür iki matrisin çarpımı, karmaşık sayıların çarpımının matrisidir.
+2. $a + bi \mapsto \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ dönüşümü, $\mathbb{C}$'den $M_2(\mathbb{R})$'nin bir alt halkasına giden bir halka izomorfizmasıdır. Bu tür iki matrisin çarpımı, karmaşık sayıların çarpımının matrisidir.
 3. $\mathbb{Z}/6 \to \mathbb{Z}/2 \times \mathbb{Z}/3$, $a \mapsto (a \bmod 2, a \bmod 3)$ dönüşümü bir halka homomorfizmasıdır. Birebirdir, çünkü hem $2$'ye hem $3$'e bölünen bir sayı $6$'ya bölünür. İki halkanın da altı elemanı vardır, dolayısıyla dönüşüm birebir örtendir ve $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ olur.
 4. $\mathbb{Z}/4$ ve $\mathbb{Z}/2 \times \mathbb{Z}/2$ izomorf değildir. İkisinin de dört elemanı vardır, ama $\mathbb{Z}/4$'te sıfırdan farklı nilpotent eleman $2$ vardır, $\mathbb{Z}/2 \times \mathbb{Z}/2$'de ise her eleman $a^2 = a$ koşulunu sağlar.
 :::

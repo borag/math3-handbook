@@ -10,7 +10,7 @@ $\mathbb{F}_p$ üzerinde derecesi $n$ olan tam olarak $p^n$ monik polinom vardı
 
 ## Sayım
 
-$\mathbb{F}_p$ üzerinde derecesi $n$ olan monik **indirgenemez polinomların sayısı** (number of irreducible polynomials) için $N_p(n)$ yazın. $\mathbb{F}_2$ üzerinde ilk değerleri sıralamak kolaydır:
+$\mathbb{F}_p$ üzerinde derecesi $n$ olan monik **indirgenemez polinomların sayısı** (number of irreducible polynomials) için $N_p(n)$ yazın. $\mathbb{F}_2$ üzerinde ilk değerleri listelemek kolaydır:
 
 - derece 1: $x$ ve $x + 1$, yani $N_2(1) = 2$;
 - derece 2: yalnızca $x^2 + x + 1$, yani $N_2(2) = 1$;
@@ -20,7 +20,7 @@ $\mathbb{F}_p$ üzerinde derecesi $n$ olan monik **indirgenemez polinomların sa
 @thm:irrt-degree-three gereğince bir üçüncü dereceden polinom, ancak ve ancak kökü yoksa indirgenemezdir. Bir dördüncü dereceden polinom ise ancak ve ancak kökü yoksa ve $x^2 + x + 1$ ile bölünmüyorsa indirgenemezdir. @fig:irrt-f2-tree içindeki resim, $\mathbb{F}_2$ üzerinde derecesi en çok 4 olan bütün monik polinomları gösteriyor ve indirgenemez olanları işaretliyor.
 
 ::: figure fig:irrt-f2-tree {fig=a4-irrt-f2-tree width=0.98}
-$\mathbb{F}_2$ üzerinde derecesi 1 ile 4 arasında olan monik polinomlar, bir ağaç olarak. Her polinom, katsayılarıyla yukarıdan aşağıya yazılır, yani $10011$ polinomu $x^4 + x + 1$'dir. $f$'nin iki çocuğu $xf$ ve $xf + 1$'dir. İndirgenemez polinomlar dolu daireyle çizilmiştir. $n$. sütunda $2^n$ polinom ve $N_2(n)$ dolu daire vardır: 2, 1, 2 ve 3.
+$\mathbb{F}_2$ üzerinde derecesi 1'den 4'e kadar olan monik polinomlar, bir ağaç olarak. Her polinom, katsayıları baş katsayıdan başlanarak yazılır, yani $10011$ polinomu $x^4 + x + 1$'dir. $f$'nin iki çocuğu $xf$ ve $xf + 1$'dir. İndirgenemez polinomlar dolu daireyle çizilmiştir. $n$. sütunda $2^n$ polinom ve $N_2(n)$ dolu daire vardır: 2, 1, 2 ve 3.
 :::
 
 ## Köklerinin tamamı bir cisim olan polinom
@@ -95,7 +95,7 @@ Bu, alt sınırdır. $m + 1 \leq n$ olduğu için alt sınır en az $0$'dır, do
 Yani derecesi $n$ olan monik polinomların hemen hemen tam olarak $1/n$ kadarı indirgenemezdir. @fig:irrt-count içindeki resim, $N_2(n)$ ile $2^n/n$ değerlerini karşılaştırıyor. Asal sayılarla bir benzerlik var. Asal sayı teoremine göre $n$ basamaklı bir sayı yaklaşık $1/(n \ln 10)$ olasılıkla asaldır, derecesi $n$ olan bir polinom ise yaklaşık $1/n$ olasılıkla indirgenemezdir. Polinomlarda hata terimi küçüktür ve ispatı kolaydır.
 
 ::: figure fig:irrt-count {fig=a4-irrt-count width=0.9}
-$\mathbb{F}_2$ üzerinde derecesi $n$ olan monik indirgenemez polinomların sayısı $N_2(n)$, $n = 1, \dots, 12$ için nokta olarak, logaritmik ölçekte $2^n/n$ eğrisinin yanında. Değerler $2, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335$'tir. $n = 5$'ten sonra noktaları eğriden ayırmak zordur.
+$\mathbb{F}_2$ üzerinde derecesi $n$ olan monik indirgenemez polinomların sayısı $N_2(n)$, $n = 1, \dots, 12$ için nokta olarak, logaritmik ölçekte $2^n/n$ eğrisinin yanında. Değerler $2, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335$'tir. $n = 5$'ten başlayarak noktaları eğriden ayırmak zordur.
 :::
 
 ## Arayarak sayım
@@ -146,7 +146,7 @@ func GaussCount(p, n int) int {
 Paketin testleri iki fonksiyonu $p = 2$ ve $n \leq 10$ için, $p = 3$ ve $n \leq 6$ için, $p = 5$ ve $n \leq 4$ için, $p = 7$ ve $n \leq 3$ için karşılaştırır. Her durumda sonuçlar aynıdır. Örneğin $\mathbb{F}_3$ üzerinde $N_3(3) = (27 - 3)/3 = 8$ monik indirgenemez üçüncü dereceden polinom vardır.
 
 ::: check chk:irrt-finite-fields
-1. $N_3(2)$ ve $N_5(2)$ değerlerini hesaplayın ve $\mathbb{F}_3$ üzerindeki monik indirgenemez ikinci dereceden polinomları sıralayın.
+1. $N_3(2)$ ve $N_5(2)$ değerlerini hesaplayın ve $\mathbb{F}_3$ üzerindeki monik indirgenemez ikinci dereceden polinomları listeleyin.
 2. $N_2(6)$ değerini formülden hesaplayın.
 3. $x^4 - x$ polinomunu $\mathbb{F}_2$ üzerinde çarpanlarına ayırın ve @prop:irrt-frobenius-product önermesini $n = 2$ için kontrol edin.
 4. $\mathbb{F}_3$ üzerinde $x^9 - x$ polinomu neden $x^3 - x + 1$ ile bölünmez?

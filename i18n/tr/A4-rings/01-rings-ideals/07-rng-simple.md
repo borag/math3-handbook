@@ -25,7 +25,7 @@ Tersine, tek ideallerin $0$ ve $R$ olduğunu varsayalım ve $a \neq 0$ alalım. 
 
 $n \geq 2$ olan $\mathbb{Z}/n$ için teorem @sec:rng-ideals ile uyumludur. $\mathbb{Z}/n$ halkasının idealleri $n$'nin bölenlerine karşılık gelir. Bu yüzden $n$ asal olduğunda tam iki ideali vardır. Böylece $\mathbb{Z}/n$ ancak ve ancak $n$ asal ise bir cisimdir. Bunu @prop:rng-zn-unit-or-zero-divisor da verir.
 
-Aynı ispat, değişmeli olmayan bir $D$ bölme halkası için de işler: sıfırdan farklı bir sol ideal, sağ ideal ya da iki yanlı ideal bir tersinir eleman içerir, dolayısıyla $D$'ye eşittir. İspatın karşıt yönü ise, bir sonraki kısmın gösterdiği gibi, değişmeliliğe ihtiyaç duyar.
+Aynı ispat, değişmeli olmayan bir $D$ bölme halkası için de işler: sıfırdan farklı bir sol ideal, sağ ideal ya da iki yanlı ideal bir tersinir eleman içerir, dolayısıyla $D$'ye eşittir. İspatın karşıt yönü ise, bir sonraki alt kısmın gösterdiği gibi, değişmeliliğe ihtiyaç duyar.
 
 ## Bir cisimden çıkan homomorfizmalar
 
@@ -40,7 +40,7 @@ $F$ bir cisim olsun ve $S$, $1 \neq 0$ olan bir halka olsun. Her $\varphi : F \t
 ::: lean prop:rng-hom-from-field
 :::
 
-Yani bir cisimden çıkan homomorfizma, hedefin içine cismin bir kopyasını yerleştirir. Örneğin $\mathbb{Q} \to S$ halka homomorfizmasının görüntüsü $\mathbb{Q}$'nun bir kopyasıdır. Bundan, $n \geq 2$ için $\mathbb{Q}$'dan $\mathbb{Z}/n$'ye halka homomorfizması olmadığı çıkar: görüntünün sonsuz sayıda elemanı olurdu. Doğrudan bir ispat da kısadır: $\mathbb{Z}/n$ içinde $n \cdot 1 = 0$'dır, ama $n \cdot 1$, $\mathbb{Q}$'nun tersinir bir elemanıdır ve bir homomorfizma tersinir elemanları tersinir elemanlara götürür, oysa $0$ tersinir değildir. Bu önerme, A5'teki cisim teorisinin neden $F \to K$ dönüşümlerinden değil de $F \subseteq K$ genişlemelerinden söz ettiğinin nedenidir.
+Yani bir cisimden çıkan homomorfizma, hedefin içine cismin bir kopyasını yerleştirir. Örneğin $\mathbb{Q} \to S$ halka homomorfizmasının görüntüsü $\mathbb{Q}$'nun bir kopyasıdır. Bundan, $n \geq 2$ için $\mathbb{Q}$'dan $\mathbb{Z}/n$'ye halka homomorfizması olmadığı çıkar: görüntünün sonsuz sayıda elemanı olurdu. Doğrudan bir ispat da kısadır: $\mathbb{Z}/n$ içinde $n \cdot 1 = 0$'dır, ama $n \cdot 1$, $\mathbb{Q}$'nun tersinir bir elemanıdır ve bir homomorfizma tersinir elemanları tersinir elemanlara götürür, oysa $0$ tersinir değildir. Bu önerme, A5'teki cisim teorisinin $F \to K$ dönüşümlerinden değil de $F \subseteq K$ genişlemelerinden söz etmesinin nedenidir.
 
 ## Matris halkalarının iki iki yanlı ideali vardır
 
@@ -53,7 +53,7 @@ $F$ bir cisim olsun ve $n \geq 1$ olsun. $M_n(F)$ halkasının tek iki yanlı id
 İspatın fikri, sıfırdan farklı bir elemanı @eq:rng-matrix-units içindeki $E_{ij}$ matrisleriyle başka yerlere taşımaktır. İspatı $n = 2$ için veriyoruz; genel durum @exr:rng-matrix-ideals alıştırmasında istenir.
 
 ::: proof
-$n = 2$ alıyoruz. $I$, $M_2(F)$'nin sıfırdan farklı bir ideali olsun ve $A \in I$ elemanının sıfırdan farklı bir elemanı $A_{kl} = c$ olsun. @eq:rng-matrix-units gereğince tüm $i$ ve $j$ için $E_{ik} A E_{lj} = A_{kl} E_{ij} = cE_{ij}$ olur. $I$ iki yandan çarpmaya göre kapalı olduğundan bu çarpım $I$ içindedir. $M_2(F)$ içinde yer alan $c^{-1}I_2$ skaler matrisiyle çarparak $E_{ij} \in I$ buluruz. O zaman $I_2 = E_{11} + E_{22} \in I$ olur ve @prop:rng-ideal-test gereğince $I = M_2(F)$ çıkar.
+$n = 2$ alıyoruz. $I$, $M_2(F)$'nin sıfırdan farklı bir ideali olsun ve $A \in I$ matrisinin sıfırdan farklı bir elemanı $A_{kl} = c$ olsun. @eq:rng-matrix-units gereğince tüm $i$ ve $j$ için $E_{ik} A E_{lj} = A_{kl} E_{ij} = cE_{ij}$ olur. $I$ iki yandan çarpmaya göre kapalı olduğundan bu çarpım $I$ içindedir. $M_2(F)$ içinde yer alan $c^{-1}I_2$ skaler matrisiyle çarparak $E_{ij} \in I$ buluruz. O zaman $I_2 = E_{11} + E_{22} \in I$ olur ve @prop:rng-ideal-test gereğince $I = M_2(F)$ çıkar.
 :::
 
 ::: lean prop:rng-matrix-ideals

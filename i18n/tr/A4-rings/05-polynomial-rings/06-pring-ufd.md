@@ -56,7 +56,7 @@ $c = \operatorname{cont}(f)$ ve $f_1$ ilkel olmak üzere $f = c f_1$ yazın. $c$
 ::: example ex:pring-ufd-factor (Z[x] içinde bir çarpanlama)
 $f = 4x^4 - 4$ olsun. İçeriği $4 = 2 \cdot 2$, ilkel kısmı $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ olur. İkinci dereceden çarpanın derecesi $2$'dir ve rasyonel kökü yoktur, çünkü $x^2 + 1 > 0$'dır. Bu yüzden $\mathbb{Q}$ üzerinde indirgenemezdir. Böylece
 $$ 4x^4 - 4 = 2 \cdot 2 \cdot (x - 1)(x + 1)(x^2 + 1) $$
-ifadesi, $f$ elemanının $\mathbb{Z}[x]$ halkasının indirgenemez elemanlarına çarpanlamasıdır. $(-2) \cdot 2 \cdot (1 - x)(x + 1)(x^2 + 1)$ gibi başka bir çarpanlama bundan yalnızca $\pm 1$ tersinir elemanları ve çarpanların sırası bakımından ayrılır.
+ifadesi, $f$ elemanının $\mathbb{Z}[x]$ halkasının indirgenemez elemanlarının çarpımı olarak yazılışıdır. $(-2) \cdot 2 \cdot (1 - x)(x + 1)(x^2 + 1)$ gibi başka bir çarpanlama bundan yalnızca $\pm 1$ tersinir elemanları ve çarpanların sırası bakımından ayrılır.
 :::
 
 ## Birden çok değişken
@@ -85,7 +85,7 @@ $\mathbb{R}[x, y] = \mathbb{R}[x][y]$ içinde $f = x^2 + y^2 - 1$ olsun. $R = \m
 :::
 
 ::: check chk:pring-ufd
-1. $6x^2 - 6$ ifadesini $\mathbb{Z}[x]$ halkasının indirgenemez elemanlarına çarpanlarına ayırın.
+1. $6x^2 - 6$ ifadesini $\mathbb{Z}[x]$ halkasının indirgenemez elemanlarının çarpımı olarak yazın.
 2. $3$, $3x$, $3x + 3$ ve $3x + 1$ ifadelerinden hangileri $\mathbb{Z}[x]$ içinde indirgenemezdir?
 3. $x - y$ ifadesinin $\mathbb{Q}[x, y]$ içinde indirgenemez olduğunu gösterin.
 :::

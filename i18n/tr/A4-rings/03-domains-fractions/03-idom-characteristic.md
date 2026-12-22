@@ -10,7 +10,7 @@ A2, bir cismin [[characteristic|karakteristiğini]], $m \cdot 1 = 0$ olacak şek
 
 ## Z'den gelen homomorfizma
 
-$R$ bir halka olsun. @prop:rng-from-z gereğince, $m$'yi $m \cdot 1$'e gönderen tek bir halka homomorfizması $\chi : \mathbb{Z} \to R$ vardır. Çekirdeği $\mathbb{Z}$'nin bir idealidir, bu yüzden @thm:rng-ideals-of-z gereğince tek bir $n \geq 0$ tam sayısı için $n\mathbb{Z}$'dir. $n > 0$ için $n$, $n \cdot 1 = 0$ olan en küçük pozitif tam sayıdır. $n = 0$ için $1$'in hiçbir pozitif katı $0$ değildir. Demek ki $n$, $R$'nin karakteristiğidir ve $n = \operatorname{char} R$ yazarız:
+$R$ bir halka olsun. @prop:rng-from-z gereğince tek bir $\chi : \mathbb{Z} \to R$ halka homomorfizması vardır ve bu homomorfizma $m$'yi $m \cdot 1$'e gönderir. Çekirdeği $\mathbb{Z}$'nin bir idealidir, bu yüzden @thm:rng-ideals-of-z gereğince tek bir $n \geq 0$ tam sayısı için $n\mathbb{Z}$'dir. $n > 0$ için $n$, $n \cdot 1 = 0$ olan en küçük pozitif tam sayıdır. $n = 0$ için $1$'in hiçbir pozitif katı $0$ değildir. Demek ki $n$, $R$'nin karakteristiğidir ve $n = \operatorname{char} R$ yazarız:
 $$ \ker(\chi : \mathbb{Z} \to R) = (\operatorname{char} R) . $$
 Birinci izomorfizma teoremi (@thm:rquo-first-isomorphism) gereğince, $\chi$'nin görüntüsü $R$'nin $\mathbb{Z}/n$ ile izomorf bir alt halkasıdır. $n = 0$ için bu, $\mathbb{Z}$'nin bir kopyasıdır. $R$'nin her alt halkası $1$'i ve dolayısıyla $m \cdot 1$ katlarının hepsini içerir. Demek ki $\chi$'nin görüntüsü, $R$'nin en küçük alt halkasıdır.
 
@@ -46,7 +46,7 @@ $R$, $n = \operatorname{char} R > 0$ olan bir tamlık bölgesi olsun. $R$ içind
 ::: lean thm:idom-characteristic
 :::
 
-İkinci bir ispat $\chi$'nin görüntüsünü kullanır. Görüntü, $R$ tamlık bölgesinin bir alt halkasıdır, bu yüzden bir tamlık bölgesidir ve $\mathbb{Z}/n$ ile izomorftur. O zaman @thm:rquo-prime-maximal gereğince $(n)$, $\mathbb{Z}$'nin bir asal idealidir, bu yüzden $n = 0$ ya da $n$ asaldır. A2'deki cisimler için ispat birinci ispattır. O ispat tersleri yalnızca bir cismin sıfır böleni olmadığını göstermek için kullanır.
+İkinci bir ispat $\chi$'nin görüntüsünü kullanır. Görüntü, $R$ tamlık bölgesinin bir alt halkasıdır, bu yüzden bir tamlık bölgesidir ve $\mathbb{Z}/n$ ile izomorftur. O zaman @thm:rquo-prime-maximal gereğince $(n)$, $\mathbb{Z}$'nin bir asal idealidir, bu yüzden $n = 0$ ya da $n$ asaldır. A2'nin cisimler için verdiği ispat, birinci ispattır. O ispat tersleri yalnızca bir cismin sıfır böleni olmadığını göstermek için kullanır.
 
 Teorem, $\mathbb{Z}/6$'nın gösterdiği gibi, sıfır bölenleri olan halkalar için geçerli değildir. Karşıtı da geçerli değildir: $\mathbb{Z}/5 \times \mathbb{Z}/5$ halkasının karakteristiği $5$ asalıdır ama $(1, 0)(0, 1) = (0, 0)$.
 

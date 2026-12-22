@@ -43,13 +43,13 @@ Mod $p$ indirgeme, $\mathbb{Z}$'den bir cisim olan $\mathbb{F}_p$'ye giden bir h
 
 ## R'yi içeren en küçük cisim
 
-$R$, bir $K$ cisminin alt halkası olsun. $R \to K$ kapsama dönüşümü birebirdir, bu yüzden @thm:idom-universal, $\Phi(a/b) = ab^{-1}$ olacak biçimde birebir bir $\Phi : \operatorname{Frac} R \to K$ homomorfizması verir.
+$R$, bir $K$ cisminin alt halkası olsun. $R \to K$ içerme dönüşümü birebirdir, bu yüzden @thm:idom-universal, $\Phi(a/b) = ab^{-1}$ olacak biçimde birebir bir $\Phi : \operatorname{Frac} R \to K$ homomorfizması verir.
 
 ::: corollary cor:idom-smallest-field (R'yi içeren en küçük cisim)
 $R$, bir $K$ cisminin alt halkası olsun. $L$ de $K$ içinde $a, b \in R$ ve $b \neq 0$ olmak üzere $ab^{-1}$ oranlarının kümesi olsun.
 
 1. $L$, $K$'nin bir alt cismidir ve $\Phi$, $\operatorname{Frac} R$'den $L$'ye bir izomorfizmadır.
-2. $R$'yi içeren $K$'nin her alt cismi $L$'yi de içerir.
+2. $K$'nin $R$'yi içeren her alt cismi $L$'yi de içerir.
 :::
 
 ::: proof
@@ -63,9 +63,9 @@ $R$, bir $K$ cisminin alt halkası olsun. $L$ de $K$ içinde $a, b \in R$ ve $b 
 Yani $\operatorname{Frac} R$, izomorfizma farkıyla, $R$'yi içeren en küçük cisimdir. Bu, kısmın başındaki soruyu yanıtlar.
 
 ::: example ex:idom-smallest-fields (En küçük cisimler)
-1. $\mathbb{Z}$'yi içeren $\mathbb{R}$'nin en küçük alt cismi $\mathbb{Q}$'dur.
-2. $\mathbb{Z}[i]$'yi içeren $\mathbb{C}$'nin en küçük alt cismi, @ex:idom-gaussian-fractions gereğince $\mathbb{Q}(i)$'dir. Yani $\operatorname{Frac} \mathbb{Z}[i] \cong \mathbb{Q}(i)$ olur ve @fig:idom-universal içindeki sağ panel izomorfizmanın bir değerini gösterir.
-3. $\mathbb{Z}[\sqrt 2]$'yi içeren $\mathbb{R}$'nin en küçük alt cismi $\mathbb{Q}(\sqrt 2)$'dir ve $\operatorname{Frac} \mathbb{Z}[\sqrt 2] \cong \mathbb{Q}(\sqrt 2)$ olur.
+1. $\mathbb{R}$'nin $\mathbb{Z}$'yi içeren en küçük alt cismi $\mathbb{Q}$'dur.
+2. $\mathbb{C}$'nin $\mathbb{Z}[i]$'yi içeren en küçük alt cismi, @ex:idom-gaussian-fractions gereğince $\mathbb{Q}(i)$'dir. Yani $\operatorname{Frac} \mathbb{Z}[i] \cong \mathbb{Q}(i)$ olur ve @fig:idom-universal içindeki sağ panel izomorfizmanın bir değerini gösterir.
+3. $\mathbb{R}$'nin $\mathbb{Z}[\sqrt 2]$'yi içeren en küçük alt cismi $\mathbb{Q}(\sqrt 2)$'dir ve $\operatorname{Frac} \mathbb{Z}[\sqrt 2] \cong \mathbb{Q}(\sqrt 2)$ olur.
 4. $\mathbb{Z}[\sqrt 2]$ halkasının ve $r + s\sqrt 2$ sayılarından oluşan $\mathbb{Q}[\sqrt 2]$ halkasının kesirler cismi aynıdır. Bir tamlık bölgesi ile kendi kesirler cismi içindeki daha büyük bir tamlık bölgesi için bu her zaman böyledir.
 :::
 
@@ -83,5 +83,5 @@ Tamlık bölgeleri arasındaki birebir bir $\psi : R \to S$ homomorfizması, bu 
 ::: check chk:idom-universal
 1. $\varphi : \mathbb{Z}[x] \to \mathbb{R}$, $\pi$ noktasındaki değerlendirme olsun. $\varphi$ birebir midir? $\pi$'nin, tam sayı katsayılı sıfırdan farklı hiçbir polinomun kökü olmadığını kabul edin. $\Phi$, $(x^2 + 1)/(x - 3)$'e ne yapar?
 2. $\mathbb{Z}[x]$'ten $\mathbb{Q}$'ya $2$ noktasındaki değerlendirme neden $\mathbb{Q}(x)$'e genişlemez?
-3. $\mathbb{Z}[\sqrt{-5}]$'i içeren $\mathbb{C}$'nin en küçük alt cismi nedir?
+3. $\mathbb{C}$'nin $\mathbb{Z}[\sqrt{-5}]$'i içeren en küçük alt cismi nedir?
 :::

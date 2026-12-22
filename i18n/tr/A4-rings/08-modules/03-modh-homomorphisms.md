@@ -24,7 +24,7 @@ Bir modülün aksiyomları $\operatorname{Hom}_R(M, N)$ içinde de geçerlidir, 
 :::
 
 ::: pitfall pit:modh-noncommutative (Skalerler değişmeli olmalıdır)
-Değişmeli olmayan bir halka üzerinde $m \mapsto r\varphi(m)$ bir homomorfizma olmayabilir. $M = \mathbb{R}^2$ üzerinde etki eden $R = M_2(\mathbb{R})$ matris halkasında birim dönüşüm bir homomorfizmadır, ama $r$ her matrisle değişmedikçe $m \mapsto rm$ bir homomorfizma değildir. Bu yüzden böyle bir halka üzerinde $\operatorname{Hom}_R(M, N)$ yalnızca bir değişmeli gruptur. Bu kitap $R$'yi değişmeli tutar.
+Değişmeli olmayan bir halka üzerinde $m \mapsto r\varphi(m)$ bir homomorfizma olmayabilir. $M = \mathbb{R}^2$ üzerinde etki eden $R = M_2(\mathbb{R})$ matris halkasında birim dönüşüm bir homomorfizmadır, ama $r$ her matrisle değişmeli olmadıkça $m \mapsto rm$ bir homomorfizma değildir. Bu yüzden böyle bir halka üzerinde $\operatorname{Hom}_R(M, N)$ yalnızca bir değişmeli gruptur. Bu kitap $R$'yi değişmeli tutar.
 :::
 
 $R$'den çıkan bir homomorfizma tek bir değerle belirlenir. $\varphi: R \to M$ bir homomorfizma ise $\varphi(r) = \varphi(r \cdot 1) = r\varphi(1)$ olur. Tersine, her $m \in M$ için $r \mapsto rm$ dönüşümü bir homomorfizmadır. Bu, sonraki önermeyi ispatlar.
@@ -38,12 +38,12 @@ $\operatorname{Hom}_R(R, M) \to M$, $\varphi \mapsto \varphi(1)$ dönüşümü, 
 
 ## Çekirdekler, görüntüler ve koçekirdekler
 
-Bir $\varphi: M \to N$ homomorfizmasının çekirdeği ve görüntüsü alt modüllerdir (@prop:modh-kernel-image). Çekirdek, $\varphi$'nin birebir olmaya ne kadar uzak olduğunu ölçer. *Koçekirdek* $\operatorname{coker}\varphi = N / \operatorname{im}\varphi$ ise dönüşümün örten olmaya ne kadar uzak olduğunu ölçer: $\varphi$ ancak ve ancak $\operatorname{coker}\varphi = 0$ ise örtendir.
+Bir $\varphi: M \to N$ homomorfizmasının çekirdeği ve görüntüsü alt modüllerdir (@prop:modh-kernel-image). Çekirdek, $\varphi$'nin birebir olmaktan ne kadar uzak olduğunu ölçer. *Koçekirdek* $\operatorname{coker}\varphi = N / \operatorname{im}\varphi$ ise dönüşümün örten olmaktan ne kadar uzak olduğunu ölçer: $\varphi$ ancak ve ancak $\operatorname{coker}\varphi = 0$ ise örtendir.
 
 ::: example ex:modh-kernels (Tam sayılar üzerinde çekirdekler ve koçekirdekler)
-1. $\mathbb{Z}$ üzerinde $n \geq 1$ ile çarpmanın çekirdeği $0$, görüntüsü $n\mathbb{Z}$ ve eş çekirdeği $\mathbb{Z}/n$'dir. Dönüşüm birebirdir ama $n \geq 2$ olduğunda örten değildir.
+1. $\mathbb{Z}$ üzerinde $n \geq 1$ ile çarpmanın çekirdeği $0$, görüntüsü $n\mathbb{Z}$ ve koçekirdeği $\mathbb{Z}/n$'dir. Dönüşüm birebirdir ama $n \geq 2$ olduğunda örten değildir.
 2. $\mathbb{Z}/12$ üzerinde $4$ ile çarpmanın çekirdeği $\{0, 3, 6, 9\}$, görüntüsü $\{0, 4, 8\}$'dir. Koçekirdek $(\mathbb{Z}/12)/\{0, 4, 8\} \cong \mathbb{Z}/4$'tür. Birinci izomorfizma teoremi mertebeleri eşleştirir: $12 / 4 = 3$.
-3. $\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ matrisiyle verilen $\varphi: \mathbb{Z}^2 \to \mathbb{Z}^2$ dönüşümü birebirdir, çünkü determinant $6$ sıfır değildir. Görüntüsü @fig:modh-z-module içindeki $N$ alt modülüdür ve eş çekirdeği $\mathbb{Z}^2/N \cong \mathbb{Z}/6$'dır (@ex:modh-quotient).
+3. $\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ matrisiyle verilen $\varphi: \mathbb{Z}^2 \to \mathbb{Z}^2$ dönüşümü birebirdir, çünkü determinant $6$ sıfır değildir. Görüntüsü @fig:modh-z-module içindeki $N$ alt modülüdür ve koçekirdeği $\mathbb{Z}^2/N \cong \mathbb{Z}/6$'dır (@ex:modh-quotient).
 :::
 
 ## Devirli gruplar arasındaki homomorfizmalar
@@ -71,7 +71,7 @@ $\mathbb{Z}/4$ grubundan $\mathbb{Z}/6$ grubuna giden iki homomorfizma. Her grub
 İspat biraz daha fazlasını verir. $R$'nin bir $I$ ideali ve bir $R$-modül $M$ için, bir $R/I \to M$ homomorfizması $1 + I$ elemanının görüntüsü $a$ ile belirlenir ve $a$, her $r \in I$ için $ra = 0$ olan herhangi bir eleman olabilir. @exr:modh-hom-zm-zn alıştırması bu modüllerden birkaçını hesaplar.
 
 ::: check chk:modh-homomorphisms
-1. $\mathbb{Z}/12$ grubundan $\mathbb{Z}/18$ grubuna kaç homomorfizma vardır? Bunların $1$'deki değerlerini sıralayın.
-2. $\mathbb{Z}/9$ üzerinde $6$ ile çarpmanın çekirdeğini, görüntüsünü ve eş çekirdeğini bulun.
+1. $\mathbb{Z}/12$ grubundan $\mathbb{Z}/18$ grubuna kaç homomorfizma vardır? Bunların $1$'deki değerlerini listeleyin.
+2. $\mathbb{Z}/9$ üzerinde $6$ ile çarpmanın çekirdeğini, görüntüsünü ve koçekirdeğini bulun.
 3. $\mathbb{Z}/3 \to \mathbb{Z}/6$, $x \mapsto 2x$ dönüşümü bir homomorfizma mıdır? $x \mapsto x$ dönüşümü bir homomorfizma mıdır?
 :::

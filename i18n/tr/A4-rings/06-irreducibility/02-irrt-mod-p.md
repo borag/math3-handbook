@@ -21,7 +21,7 @@ burada $\overline{a}$, $a$ tam sayısının $p$ modülündeki sınıfıdır.
 
 İki polinomun toplamı ve çarpımı, katsayılarının toplamlarından ve çarpımlarından hesaplanır. $\mathbb{Z}$'den $\mathbb{F}_p$'ye giden $a \mapsto \overline{a}$ dönüşümü bir halka homomorfizması olduğundan
 $$ \overline{f + g} = \overline{f} + \overline{g} , \qquad \overline{fg} = \overline{f} \, \overline{g} , \qquad \overline{1} = 1 . $$
-Böylece $f \mapsto \overline{f}$, $\mathbb{Z}[x]$'ten $\mathbb{F}_p[x]$ üzerine bir halka homomorfizmasıdır. Çekirdeği, bütün katsayıları $p$ ile bölünen polinomlardan oluşan $p\mathbb{Z}[x]$ idealidir. Derece yalnızca düşebilir: $\deg \overline{f} \leq \deg f$ olur ve eşitlik ancak ve ancak $p$, $a_n$ baş katsayısını bölmüyorsa geçerlidir.
+Böylece $f \mapsto \overline{f}$, $\mathbb{Z}[x]$'ten $\mathbb{F}_p[x]$'e giden örten bir halka homomorfizmasıdır. Çekirdeği, bütün katsayıları $p$ ile bölünen polinomlardan oluşan $p\mathbb{Z}[x]$ idealidir. Derece yalnızca düşebilir: $\deg \overline{f} \leq \deg f$ olur ve eşitlik ancak ve ancak $p$, $a_n$ baş katsayısını bölmüyorsa geçerlidir.
 
 Örneğin $f = 3x^3 + 5x^2 - x + 4$ polinomunun $2$ modülündeki indirgemesi $\overline{f} = x^3 + x^2 + x$, $3$ modülündeki indirgemesi $\overline{f} = 2x^2 + 2x + 1$'dir. İlk indirgeme dereceyi korur, ikincisi dereceyi kaybeder.
 

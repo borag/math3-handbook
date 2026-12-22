@@ -90,7 +90,7 @@ $$ f = c_0 + c_1 (x - a) + c_2 (x - a)^2 + \cdots . $$
 O zaman $f \bmod (x - a)^m$, $c_0 + c_1(x - a) + \dots + c_{m-1}(x - a)^{m-1}$ olur. $F = \mathbb{Q}$, $\mathbb{R}$ ya da $\mathbb{C}$ için $j$ kez türev alıp $x = a$ koyarsanız $f^{(j)}(a) = j! \, c_j$ bulursunuz. Böylece $f$'nin $(x - a)^m$ modülündeki sınıfı $f(a), f'(a), \dots, f^{(m-1)}(a)$ değerleriyle belirlenir ve her değer oluşabilir.
 
 ::: corollary cor:rcrt-hermite (Hermite interpolasyonu)
-$F$, $\mathbb{Q}$, $\mathbb{R}$ ya da $\mathbb{C}$ olsun. $a_1, \dots, a_k$, $F$'nin farklı elemanları olsun ve $m_1, \dots, m_k \geq 1$ için $N = m_1 + \dots + m_k$ olsun. $F$ içindeki her $b_{ij}$ değeri için, $0$ olan ya da derecesi $N$'den küçük olan ve şu koşulları sağlayan tek bir $f$ polinomu vardır:
+$F$, $\mathbb{Q}$, $\mathbb{R}$ ya da $\mathbb{C}$ olsun. $a_1, \dots, a_k$, $F$'nin farklı elemanları olsun ve $m_1, \dots, m_k \geq 1$ için $N = m_1 + \dots + m_k$ olsun. $F$ içindeki $b_{ij}$ değerleri nasıl seçilirse seçilsin, $0$ olan ya da derecesi $N$'den küçük olan ve şu koşulları sağlayan tek bir $f$ polinomu vardır:
 $$ f^{(j)}(a_i) = b_{ij} \qquad \text{şu durumlarda: } 1 \leq i \leq k \text{ ve } 0 \leq j < m_i . $$
 :::
 

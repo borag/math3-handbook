@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{Z}$ içinde $(a + b)^2 = a^2 + 2ab + b^2$ olur ve ortadaki terim can sıkar. Karakteristiği $2$ olan bir halkada bu terim $0$'dır, yani $(a + b)^2 = a^2 + b^2$ olur. Aynısı her $p$ asalı için olur: karakteristik $p$ iken $p$-inci kuvvet toplamlara saygı gösterir. Bu kısım $x \mapsto x^p$ dönüşümünü inceler ve sonuç olarak Fermat'nın küçük teoremini elde eder.
+$\mathbb{Z}$ içinde $(a + b)^2 = a^2 + 2ab + b^2$ olur ve ortadaki terim can sıkar. Karakteristiği $2$ olan bir halkada bu terim $0$'dır, yani $(a + b)^2 = a^2 + b^2$ olur. Aynısı her $p$ asalı için olur: karakteristik $p$ iken $p$-inci kuvvet toplamları korur. Bu kısım $x \mapsto x^p$ dönüşümünü inceler ve sonuç olarak Fermat'nın küçük teoremini elde eder.
 
 ## p modülünde binom katsayıları
 
@@ -57,7 +57,7 @@ $R$, karakteristiği $p$ asalı olan değişmeli bir halka olsun.
 ::: lean prop:idom-frobenius-hom
 :::
 
-Tümevarımla, her $k \geq 1$ için $(a + b)^{p^k} = a^{p^k} + b^{p^k}$ olur: $x \mapsto x^{p^k}$ dönüşümü, $\operatorname{Fr}$'nin $\operatorname{Fr}^k$ kuvvetidir. Ayrıca $\operatorname{Fr}$ farklara saygı gösterdiği için $(a - b)^p = a^p - b^p$ olur. Karakteristik $0$ iken böyle bir kural yoktur: $\mathbb{Z}$ içinde $(1 + 1)^2 = 4 \neq 2$.
+Tümevarımla, her $k \geq 1$ için $(a + b)^{p^k} = a^{p^k} + b^{p^k}$ olur: $x \mapsto x^{p^k}$ dönüşümü, $\operatorname{Fr}$'nin $\operatorname{Fr}^k$ kuvvetidir. Ayrıca $\operatorname{Fr}$ farkları koruduğu için $(a - b)^p = a^p - b^p$ olur. Karakteristik $0$ iken böyle bir kural yoktur: $\mathbb{Z}$ içinde $(1 + 1)^2 = 4 \neq 2$.
 
 ## Fermat'nın küçük teoremi
 
@@ -68,7 +68,7 @@ $p$ bir asal olsun. O zaman $\mathbb{F}_p$ içindeki her $a$ için $a^p = a$ olu
 :::
 
 ::: proof
-$\mathbb{F}_p$'nin Frobenius dönüşümü bir homomorfizmadır, bu yüzden $1$'i sabit tutar ve toplamlara saygı gösterir. Böylece $m \geq 0$ için $\operatorname{Fr}(m \cdot 1) = \operatorname{Fr}(1 + \dots + 1) = \operatorname{Fr}(1) + \dots + \operatorname{Fr}(1) = m \cdot 1$ olur. $\mathbb{F}_p$'nin her elemanı böyle bir $m \cdot 1$ katıdır.
+$\mathbb{F}_p$'nin Frobenius dönüşümü bir homomorfizmadır, bu yüzden $1$'i sabit tutar ve toplamları korur. Böylece $m \geq 0$ için $\operatorname{Fr}(m \cdot 1) = \operatorname{Fr}(1 + \dots + 1) = \operatorname{Fr}(1) + \dots + \operatorname{Fr}(1) = m \cdot 1$ olur. $\mathbb{F}_p$'nin her elemanı böyle bir $m \cdot 1$ katıdır.
 :::
 
 ::: lean cor:idom-fermat
@@ -81,17 +81,17 @@ Karakteristiği $p$ olan bir $F$ cisminde, $\operatorname{Fr}$'nin sabit tuttuğ
 ::: example ex:idom-frobenius-f9 ($\mathbb{F}_9$ cisminin Frobenius dönüşümü)
 @ex:rquo-f9 içindeki gibi $\mathbb{F}_9 = \mathbb{F}_3[x]/(x^2 + 1)$ olsun ve $\alpha^2 = -1$ alalım. O zaman $\alpha^3 = \alpha^2 \alpha = -\alpha$ olur ve $\mathbb{F}_3$ içindeki her $a$, $b$ için şu eşitlik vardır:
 $$ \operatorname{Fr}(a + b\alpha) = a^3 + b^3 \alpha^3 = a - b\alpha , $$
-Bu, @eq:idom-freshman ve @cor:idom-fermat gereğince doğrudur. Böylece $\operatorname{Fr}$, $0$, $1$ ve $2$'yi sabit tutar; $\alpha$ ile $2\alpha$'yı, $1 + \alpha$ ile $1 + 2\alpha$'yı, $2 + \alpha$ ile $2 + 2\alpha$'yı yer değiştirir (@fig:idom-frobenius). @prop:idom-frobenius-hom içinde söylendiği gibi bu bir permütasyondur ve $\operatorname{Fr}^2$ birim dönüşümdür. $\beta = 1 + \alpha$ için $\beta^3 = 1 - \alpha = 1 + 2\alpha$ olur. Gerçekten $\beta^3 = \beta \cdot \beta^2 = (1 + \alpha) \cdot 2\alpha = 2\alpha + 2\alpha^2 = 1 + 2\alpha$.
+Bu, @eq:idom-freshman ve @cor:idom-fermat gereğince doğrudur. Böylece $\operatorname{Fr}$, $0$, $1$ ve $2$'yi sabit tutar; $\alpha$ ile $2\alpha$'nın, $1 + \alpha$ ile $1 + 2\alpha$'nın, $2 + \alpha$ ile $2 + 2\alpha$'nın yerini değiştirir (@fig:idom-frobenius). @prop:idom-frobenius-hom içinde söylendiği gibi bu bir permütasyondur ve $\operatorname{Fr}^2$ birim dönüşümdür. $\beta = 1 + \alpha$ için $\beta^3 = 1 - \alpha = 1 + 2\alpha$ olur. Gerçekten $\beta^3 = \beta \cdot \beta^2 = (1 + \alpha) \cdot 2\alpha = 2\alpha + 2\alpha^2 = 1 + 2\alpha$.
 :::
 
 ::: figure fig:idom-frobenius {fig=a4-idom-frobenius width=0.6}
-$\mathbb{F}_9$'un dokuz elemanı $a + b\alpha$; $a$ sütunu, $b$ satırı belirler. $x \mapsto x^3$ Frobenius dönüşümü, asal cisim $\mathbb{F}_3$ olan boyalı en alt satırı sabit tutar. Çift oklarla gösterildiği gibi üstteki iki satırı birbiriyle yer değiştirir.
+$\mathbb{F}_9$'un dokuz elemanı $a + b\alpha$; $a$ sütunu, $b$ satırı belirler. $x \mapsto x^3$ Frobenius dönüşümü, asal cisim $\mathbb{F}_3$ olan boyalı en alt satırı sabit tutar. Çift oklarla gösterildiği gibi üstteki iki satırın yerini değiştirir.
 :::
 
 Frobenius dönüşümü karmaşık eşlenik almaya benzer. İkisi de burada mertebesi $2$ olan otomorfizmalardır: $\mathbb{C}$, $\mathbb{R}$'den nasıl elde ediliyorsa $\mathbb{F}_9$ da $\mathbb{F}_3$'ten $-1$'in bir karekökü ile öyle elde edilir. İkisi de küçük cismi sabit tutar ve kökün işaretini değiştirir.
 
 ::: pitfall pit:idom-frobenius-not-onto (Frobenius dönüşümü örten olmak zorunda değildir)
-Karakteristiği $p$ olan sonsuz bir tamlık bölgesinde Frobenius dönüşümü bazı elemanları kaçırabilir. $\mathbb{F}_p[x]$ içinde @cor:idom-fermat şunu verir:
+Karakteristiği $p$ olan sonsuz bir tamlık bölgesinde Frobenius dönüşümü bazı elemanlara ulaşmayabilir. $\mathbb{F}_p[x]$ içinde @cor:idom-fermat şunu verir:
 $$ \operatorname{Fr}(a_0 + a_1 x + \dots + a_n x^n) = a_0 + a_1 x^p + \dots + a_n x^{np} . $$
 Yani $\operatorname{Fr}$'nin görüntüsü $x^p$ cinsinden polinomların kümesidir ve $x$ bu kümede değildir. @exr:idom-frobenius-onto, aynısının @sec:idom-fractions içindeki $\mathbb{F}_p(x)$ cisminde de olduğunu gösterir.
 :::

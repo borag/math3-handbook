@@ -37,7 +37,7 @@ $$ \begin{aligned} f - x^2 g &= x^3 - 2x^2 + 3x + 1 , \\ (x^3 - 2x^2 + 3x + 1) -
 Böylece $f = (x^2 + x - 1) g + 3$ olur. Bölüm polinomunun her katsayısı bir tam sayıdır, çünkü baş katsayı $1$ dışında hiçbir şeye bölmeyiz.
 :::
 
-`zpoly` paketi de aynı biçimde böler. Baş katsayısı $1$ ya da $-1$ olan, yani $\mathbb{Z}$ halkasının tersinir elemanları olan bir bölene izin verir ve başka her bölen için bir hata döndürür:
+`zpoly` paketi de aynı biçimde böler. Baş katsayısı $1$ ya da $-1$, yani $\mathbb{Z}$ halkasının bir tersinir elemanı olan bir bölene izin verir ve başka her bölen için bir hata döndürür:
 
 ```go file=examples/A4/zpoly/zpoly.go region=divmonic
 // DivModMonic returns q and r with f = q g + r and deg r < deg g. The

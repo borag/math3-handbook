@@ -12,7 +12,7 @@ reviewed_by: ""
 - Bir tamlık bölgesinin karakteristiği $0$ ya da bir $p$ asalıdır (@thm:idom-characteristic). Sonlu bir tamlık bölgesinin $p^k$ elemanı vardır (@cor:idom-finite-domain-size).
 - $p$ asal karakteristikli değişmeli bir halkada $(a + b)^p = a^p + b^p$ olur. Bu yüzden $\operatorname{Fr}(a) = a^p$ ile verilen Frobenius dönüşümü bir halka homomorfizmasıdır. Tamlık bölgesinde birebir, sonlu cisimde örtendir (@prop:idom-frobenius-hom). $\mathbb{F}_p$ üzerinde birim dönüşümdür ve bu, Fermat'nın küçük teoremidir (@cor:idom-fermat).
 - Bir $R$ tamlık bölgesi için $b \neq 0$ olan $(a, b)$ ikilileri ve $ad = bc$ bağıntısı, $\operatorname{Frac} R$ kesirler cismini verir (@thm:idom-fraction-field). Bu yapı $\mathbb{Z}$'den $\mathbb{Q}$'yu, $F[x]$'ten $F(x)$'i ve $\mathbb{Z}[i]$'den $\mathbb{Q}(i)$'yi verir. Yapı, sıfır bölenleri olan halkalarda bozulur.
-- Bir $R$ tamlık bölgesinden bir $K$ cismine giden her birebir homomorfizma, $\operatorname{Frac} R$ üzerine tek bir biçimde genişler (@thm:idom-universal). Böylece $\operatorname{Frac} R$, $R$'yi içeren en küçük cisimdir (@cor:idom-smallest-field).
+- Bir $R$ tamlık bölgesinden bir $K$ cismine giden her birebir homomorfizma, $\operatorname{Frac} R$'ye tek bir biçimde genişler (@thm:idom-universal). Böylece $\operatorname{Frac} R$, $R$'yi içeren en küçük cisimdir (@cor:idom-smallest-field).
 - $0 \notin S$ olan bir $S$ çarpımsal kümesi için $S^{-1}R$ kesirler halkası yalnızca $S$'nin elemanlarını tersinir yapar (@def:idom-ring-of-fractions). Örnekler $\mathbb{Z}[\tfrac12]$ ve $\mathbb{Z}_{(p)}$'dir. $\mathbb{Z}_{(p)}$ halkasının tek bir maksimal ideali vardır: $p\mathbb{Z}_{(p)}$ (@prop:idom-local).
 
 ## Semboller
@@ -24,5 +24,5 @@ reviewed_by: ""
 | $\operatorname{char} R$ | bir R halkasının karakteristiği | @sec:idom-characteristic |
 | $\operatorname{Fr}$ | karakteristiği p olan bir halkanın a ↦ a^p Frobenius dönüşümü | @sec:idom-frobenius |
 | $\operatorname{Frac} R$ | bir R tamlık bölgesinin kesirler cismi | @sec:idom-fractions |
-| $S^{-1}R$ | paydaları S içinde olan R'nin kesirler halkası | @sec:idom-localization |
+| $S^{-1}R$ | R'nin, paydaları S içinde olan kesirler halkası | @sec:idom-localization |
 | $\mathbb{Z}_{(p)}$ | b sayısı p ile aralarında asal olan a/b kesirlerinin halkası | @sec:idom-localization |

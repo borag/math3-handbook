@@ -49,7 +49,7 @@ reviewed_by: ""
 ::: solution exr:rcrt-system
 1. $M = 180$. $M_1 = 45 \equiv 1 \pmod 4$, bu yüzden $e_1 = 45$. $M_2 = 20 \equiv 2 \pmod 9$ ve tersi $5$'tir, bu yüzden $e_2 = 100$. $M_3 = 36 \equiv 1 \pmod 5$, bu yüzden $e_3 = 36$. O hâlde $x = 45 + 200 + 108 = 353 \equiv 173 \pmod{180}$. Kontrol: $173 = 43 \cdot 4 + 1 = 19 \cdot 9 + 2 = 34 \cdot 5 + 3$.
 2. $x \equiv 5 \pmod 6$ denkliği, $x \equiv 1 \pmod 2$ ve $x \equiv 2 \pmod 3$ ikilisidir. Birincisi $x \equiv 3 \pmod 4$ denkliğinden çıkar. Bu yüzden sistem, modülleri aralarında asal olan $x \equiv 3 \pmod 4$, $x \equiv 2 \pmod 3$ sistemidir ve çözümleri $x \equiv 11 \pmod{12}$'dir.
-3. $x \equiv 1 \pmod 4$ denkliği $x$'i tek yapar, $x \equiv 2 \pmod 6$ denkliği ise $x$'i çift yapar.
+3. $x \equiv 1 \pmod 4$ denkliğine göre $x$ tek sayıdır, $x \equiv 2 \pmod 6$ denkliğine göre ise çift sayıdır.
 :::
 
 ::: solution exr:rcrt-idempotents-z12
@@ -112,7 +112,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rcrt-x4-minus-1
-1. $x^4 - 1 = (x - 1)(x + 1)(x - i)(x + i)$, dört aralarında asal doğrusal çarpandır, bu yüzden halka $\mathbb{C}^4$'tür ve $16$ idempotent eleman vardır.
+1. $x^4 - 1 = (x - 1)(x + 1)(x - i)(x + i)$, ikişer ikişer aralarında asal dört doğrusal çarpandır, bu yüzden halka $\mathbb{C}^4$'tür ve $16$ idempotent eleman vardır.
 2. $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ ve $x^2 + 1$, $\mathbb{R}$ üzerinde indirgenemezdir. Üç çarpan ikişer ikişer aralarında asaldır, bu yüzden halka $\mathbb{R} \times \mathbb{R} \times \mathbb{C}$'dir ve $8$ idempotent eleman vardır.
 3. $\mathbb{F}_5$ üzerinde $1, 2, 3, 4$ elemanları köktür, bu yüzden $x^4 - 1 = (x - 1)(x - 2)(x - 3)(x - 4)$ ve halka $\mathbb{F}_5^4$'tür, $16$ idempotent eleman vardır. $\mathbb{F}_3$ üzerinde $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ ve $x^2 + 1$ indirgenemezdir, bu yüzden halka $\mathbb{F}_3 \times \mathbb{F}_3 \times \mathbb{F}_3[x]/(x^2 + 1)$'dir. Bu, sırasıyla $3$, $3$ ve $9$ elemanlı cisimlerin çarpımıdır ve $8$ idempotent eleman vardır.
 :::
@@ -120,7 +120,7 @@ reviewed_by: ""
 ::: solution exr:rcrt-needs-coprime
 1. $r$, $(1, 0)$'a gidiyorsa $1 - r \in I$ ve $r \in J$, bu yüzden $1 = (1 - r) + r \in I + J$. Tersine, $I + J = R$ ise dönüşüm @thm:rcrt-crt gereğince örtendir.
 2. $\gcd(m, n) = 1$ ise bu, @cor:rcrt-f1 sonucudur. $\gcd(m, n) = d > 1$ ise $\operatorname{lcm}(m, n) = mn/d < mn$, $(0, 0)$'a gider ama $\mathbb{Z}/mn$ içinde $0$ değildir. Bu yüzden dönüşüm birebir değildir ve iki tarafın da $mn$ elemanı olduğu için örten de değildir.
-3. Görüntüsü $(1, 0)$ olan bir eleman, $x$'in $2$ modülünde $1$ olan bir $xg$ katı olurdu. Bu katın sabit terimi $0$'dır, oysa $2$ modülünde $1$ olan bir polinomun sabit terimi tektir.
+3. Görüntüsü $(1, 0)$ olan bir eleman, $x$'in $2$ modülünde $1$ olan bir $xg$ katı olurdu. Bu katın sabit terimi $0$'dır, oysa $2$ modülünde $1$ olan bir polinomun sabit terimi tek sayıdır.
 :::
 
 ::: solution exr:rcrt-sunzi
@@ -132,19 +132,19 @@ reviewed_by: ""
 ::: solution exr:rcrt-qin
 1. Bir çözüm, $\gcd(12, 18) = 6$ modülünde $x \equiv a$ ve $x \equiv b$ koşullarını sağlar, bu yüzden $a \equiv b \pmod 6$. Tersine, $a \equiv b \pmod 6$ olsun ve $x$, @cor:rcrt-f1 gereğince çözümü olan $x \equiv a \pmod 4$, $x \equiv b \pmod 9$ sistemini çözsün. O hâlde $x \equiv b \equiv a \pmod 3$, bu yüzden $x \equiv a \pmod{12}$. Ayrıca $x \equiv a \equiv b \pmod 2$, bu yüzden $x \equiv b \pmod{18}$.
 2. Birinci sistemin bir çözümü $x \equiv a \pmod 4$ ve $x \equiv b \pmod 9$ koşullarını sağlar ve 1. madde karşıtını verir. $a = 5$, $b = 11$ için: $x \equiv 1 \pmod 4$ ve $x \equiv 2 \pmod 9$ koşulları $x \equiv 29 \pmod{36}$ verir. Kontrol: $29 \equiv 5 \pmod{12}$ ve $29 \equiv 11 \pmod{18}$.
-3. Bazı $m_i$'yi bölen her $p$ asalı için, onlardan birini bölen $p$'nin en büyük kuvveti $p^e$ olsun ve $p^e \mid m_i$ olan bir $i$ seçin. $n_i$, $i$'ye verilen asal kuvvetlerin çarpımı olsun. O hâlde $n_i \mid m_i$, $n_i$'ler ikişer ikişer aralarında asaldır ve çarpımları $\operatorname{lcm}(m_1, \dots, m_k)$'dır. Sistem çözülebilirse, her asal için 1. maddedeki akıl yürütmeyle $x \equiv a_i \pmod{n_i}$ sistemiyle aynı çözümlere sahiptir.
+3. En az bir $m_i$'yi bölen her $p$ asalı için, $p$'nin $m_i$ sayılarından en az birini bölen en büyük kuvveti $p^e$ olsun ve $p^e \mid m_i$ olan bir $i$ seçin. $n_i$, $i$'ye verilen asal kuvvetlerin çarpımı olsun. O hâlde $n_i \mid m_i$, $n_i$'ler ikişer ikişer aralarında asaldır ve çarpımları $\operatorname{lcm}(m_1, \dots, m_k)$'dır. Sistem çözülebilirse, her asal için 1. maddedeki akıl yürütmeyle $x \equiv a_i \pmod{n_i}$ sistemiyle aynı çözümlere sahiptir.
 :::
 
 ::: solution exr:rcrt-garner
 1. $m_1$ modülünde $v_1$ dışındaki her terim $0$'dır, bu yüzden $v_1 = a_1 \bmod m_1$. $m_2$ modülünde yalnızca $v_1 + v_2 m_1$ kalır, bu yüzden $v_2 m_1 \equiv a_2 - v_1$ ve $v_2 = (a_2 - v_1) c \bmod m_2$.
-2. $v_i = (a_i - s_i) c_i \bmod m_i$, burada $s_i = v_1 + v_2 m_1 + \dots + v_{i-1} m_1 \cdots m_{i-2}$ ve $c_i$, $m_1 \cdots m_{i-1}$'in $m_i$ modülündeki tersidir. $s_i \bmod m_i$ değerini Horner algoritmasıyla hesaplayın: $s = v_{i-1}$, sonra $s = s \cdot m_{i-2} + v_{i-2}$ ve böyle devam edin; her adım $m_i$ modülünde yapılır. İçindeki her sayı $m_i$'den küçüktür ya da iki böyle sayının çarpımıdır. $c_i$ sabitleri yalnızca modüllere bağlıdır ve bir kez hesaplanabilir.
+2. $v_i = (a_i - s_i) c_i \bmod m_i$, burada $s_i = v_1 + v_2 m_1 + \dots + v_{i-1} m_1 \cdots m_{i-2}$ ve $c_i$, $m_1 \cdots m_{i-1}$'in $m_i$ modülündeki tersidir. $s_i \bmod m_i$ değerini Horner kuralıyla hesaplayın: $s = v_{i-1}$, sonra $s = s \cdot m_{i-2} + v_{i-2}$ ve böyle devam edin; her adım $m_i$ modülünde yapılır. İçindeki her sayı $m_i$'den küçüktür ya da iki böyle sayının çarpımıdır. $c_i$ sabitleri yalnızca modüllere bağlıdır ve bir kez hesaplanabilir.
 3. $v_1 = 2$. $v_2 = (3 - 2) \cdot 2 \bmod 5 = 2$, çünkü $5$ modülünde $3^{-1} = 2$, bu yüzden $x \equiv 2 + 2 \cdot 3 = 8 \pmod{15}$. $v_3 = (2 - 8) \cdot 1 \bmod 7 = 1$, çünkü $15 \equiv 1 \pmod 7$. Böylece $x = 8 + 1 \cdot 15 = 23$.
 4. Basamaklar, tek sözcükler üzerinde yaklaşık $k^2/2$ işlem tutar. Son toplam, uzun bir sayının tek bir sözcükle çarpımlarıyla yaklaşık $k^2/2$ sözcük işlemi tutar. @alg:rcrt-integers da $k^2$'nin bir katı kadar sözcük işlemi ister, ama uzun $M / m_i$ bölmeleri ve uzun $u_i M_i$ çarpımlarıyla. Yani sayımlar aynı mertebededir; Garner yönteminin sabiti daha küçüktür ve uzun bölme gerektirmez.
 :::
 
 ::: solution exr:rcrt-multiply-go
-1. Çarpım $10^{2000}$'in altındadır, bu yüzden $M$ $2000$'den fazla basamaklı olmalıdır. $2^{31}$'in altındaki en büyük $214$ asalın çarpımı $1998$ basamaklıdır, bu çok küçüktür; en büyük $215$ asalın çarpımı ise $2007$ basamaklıdır. Bu yüzden $215$ asal gerekir. `Primes(215, 1<<31)` onları bulur.
+1. Çarpım $10^{2000}$'in altındadır, bu yüzden $M$ sayısı $2000$'den fazla basamaklı olmalıdır. $2^{31}$'in altındaki en büyük $214$ asalın çarpımı $1998$ basamaklıdır, bu çok küçüktür; en büyük $215$ asalın çarpımı ise $2007$ basamaklıdır. Bu yüzden $215$ asal gerekir. `Primes(215, 1<<31)` onları bulur.
 2. $50$ rastgele çiftle yapılan bir çalıştırmada her sonuç `math/big` çarpımıyla uyuştu. Paketin `TestMulModular` testi, $220$ asalla $5$ çift için aynısını yapar.
-3. $100$ asalla sonuç $ab \bmod M$'ye eşittir ve bunu `math/big`'in `Mod` işlevi doğrular.
+3. $100$ asalla sonuç $ab \bmod M$'ye eşittir ve bunu `math/big`'in `Mod` fonksiyonu doğrular.
 4. Bir sunucuda yapılan bir çalıştırmada `MulModular` her çift için yaklaşık $5$ milisaniye sürdü, `math/big` çarpımı ise yaklaşık $5$ mikrosaniye. Yöntem tek bir çarpım için yaklaşık $1000$ kat yavaştır. Geri kurmanın $215$ adımının her biri yaklaşık $215$ sözcüklük sayılarla çalışır, `math/big` ise yaklaşık $52$ sözcüklük iki sayıyı doğrudan çarpar. @sec:rcrt-computing kısmında söylendiği gibi yöntem, tek bir geri kurmadan önce kalanlar üzerinde çok iş yapıldığında karşılığını verir.
 :::

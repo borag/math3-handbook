@@ -30,18 +30,18 @@ $n \geq 1$ bir tam sayı olsun. $\mathbb{Z}[i]$'nin $(n)$ modülündeki her sın
 :::
 
 ::: exercise exr:rquo-primes-zn {level=2}
-$n \geq 2$ olsun. @thm:rquo-correspondence ve @prop:rquo-third-isomorphism sonuçlarını kullanarak $\mathbb{Z}/n$ halkasının asal ideallerinin, $n$'yi bölen $p$ asalları için $(\bar p)$ idealleri olduğunu ve bunların her birinin maksimal olduğunu gösterin. $n = 60$ için bunları sıralayın.
+$n \geq 2$ olsun. @thm:rquo-correspondence ve @prop:rquo-third-isomorphism sonuçlarını kullanarak $\mathbb{Z}/n$ halkasının asal ideallerinin, $n$'yi bölen $p$ asalları için $(\bar p)$ idealleri olduğunu ve bunların her birinin maksimal olduğunu gösterin. $n = 60$ için bunları listeleyin.
 :::
 
 ::: exercise exr:rquo-zi-mod-1-plus-i {level=2}
-$\varphi(a + bi) = \overline{a + b}$ dönüşümünün $\mathbb{Z}[i]$ halkasından $\mathbb{F}_2$ üzerine, çekirdeği $(1 + i)$ olan bir halka homomorfizması olduğunu gösterin. Buradan $\mathbb{Z}[i]/(1 + i) \cong \mathbb{F}_2$ olduğunu ve $(1 + i)$ idealinin $\mathbb{Z}[i]$ içinde maksimal ideal olduğunu çıkarın.
+$\varphi(a + bi) = \overline{a + b}$ dönüşümünün $\mathbb{Z}[i]$ halkasından $\mathbb{F}_2$'ye giden, örten ve çekirdeği $(1 + i)$ olan bir halka homomorfizması olduğunu gösterin. Buradan $\mathbb{Z}[i]/(1 + i) \cong \mathbb{F}_2$ olduğunu ve $(1 + i)$ idealinin $\mathbb{Z}[i]$ içinde maksimal ideal olduğunu çıkarın.
 :::
 
 ::: exercise exr:rquo-build-f8 {level=2}
 $K = \mathbb{F}_2[x]/(x^3 + x^2 + 1)$ olsun ve $x$'in sınıfına $\beta$ deyin.
 
 1. $K$'nin sekiz elemanlı bir cisim olduğunu gösterin.
-2. $\beta^0, \dots, \beta^6$ kuvvetlerini $a + b\beta + c\beta^2$ biçiminde sıralayın ve $\beta$'nın mertebesinin 7 olduğunu kontrol edin.
+2. $\beta^0, \dots, \beta^6$ kuvvetlerini $a + b\beta + c\beta^2$ biçiminde listeleyin ve $\beta$'nın mertebesinin 7 olduğunu kontrol edin.
 3. $\alpha$, @ex:rquo-f8 içindeki $\mathbb{F}_2[x]/(x^3 + x + 1)$ cisminde $x$'in sınıfı olsun. $\gamma = \alpha^2 + 1$ elemanının $x^3 + x^2 + 1$ polinomunun bir kökü olduğunu gösterin ve $a + b\beta + c\beta^2 \mapsto a + b\gamma + c\gamma^2$ dönüşümünün $K$'den bu cisme bir izomorfizma olduğunu çıkarın.
 :::
 

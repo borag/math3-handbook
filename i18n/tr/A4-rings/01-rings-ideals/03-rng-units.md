@@ -160,7 +160,7 @@ Cisim, değişmeli bir bölme halkasıdır. Bir bölme halkasının sıfır böl
 Her sonlu $\mathbb{F}_p$ cismi değişmelidir, her sonlu bölme halkası da öyledir. Bu, 1905 tarihli Wedderburn teoremidir ve @exr:rng-wedderburn alıştırmasında bu teorem A3'teki sınıf denklemiyle ispatlanır. Yani $\mathbb{H}$ gibi değişmeli olmayan bir bölme halkası sonsuz olmak zorundadır.
 
 ::: check chk:rng-units
-1. $\mathbb{Z}/15$'in tersinir elemanlarını tersleriyle birlikte yazın ve sıfır bölenlerini sıralayın.
+1. $\mathbb{Z}/15$'in tersinir elemanlarını tersleriyle birlikte yazın ve sıfır bölenlerini listeleyin.
 2. $\mathbb{Z}/17$ içinde $5$'in tersini genişletilmiş Öklid algoritmasıyla bulun.
 3. $\mathbb{Z}/8$ ve $\mathbb{Z}/10$ içindeki nilpotent ve idempotent elemanları bulun.
 4. $(1, 1)$, $\mathbb{Z} \times \mathbb{Z}$'nin bir tersinir elemanı mıdır? $(2, 1)$ öyle midir? $(2, 0)$ bir sıfır bölen midir?

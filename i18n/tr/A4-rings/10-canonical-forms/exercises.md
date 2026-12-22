@@ -34,7 +34,7 @@ $\mathbb{Q}$ üzerinde $6 \times 6$ bir $A$ matrisi için $xI - A$ matrisinin Sm
 :::
 
 ::: exercise exr:canf-nilpotent-classes {level=2}
-Nilpotent $3 \times 3$ matrislerin benzerlik sınıflarını sıralayın. Her sınıf için değişmez çarpanları ve $N$ ile $N^2$'nin ranklarını yazın. Nilpotent $5 \times 5$ matrislerin kaç sınıfı vardır?
+Nilpotent $3 \times 3$ matrislerin benzerlik sınıflarını listeleyin. Her sınıf için değişmez çarpanları ve $N$ ile $N^2$'nin ranklarını yazın. Nilpotent $5 \times 5$ matrislerin kaç sınıfı vardır?
 :::
 
 ::: exercise exr:canf-transpose {level=2}
@@ -42,7 +42,7 @@ Bir cisim üzerindeki her $A$ kare matrisinin devriği $A^{\mathsf T}$'ye benzer
 :::
 
 ::: exercise exr:canf-f2-classes {level=2}
-$2$ elemanlı cisim üzerindeki $2 \times 2$ matrislerin benzerlik sınıflarını, her sınıftan bir matris ve sınıfın büyüklüğüyle birlikte sıralayın. Bunlardan hangileri $\mathrm{GL}_2$'nin eşlenik sınıflarıdır? Simetrik grup $S_3$'ün eşlenik sınıflarıyla karşılaştırın.
+$2$ elemanlı cisim üzerindeki $2 \times 2$ matrislerin benzerlik sınıflarını, her sınıftan bir matris ve sınıfın büyüklüğüyle birlikte listeleyin. Bunlardan hangileri $\mathrm{GL}_2$'nin eşlenik sınıflarıdır? Simetrik grup $S_3$'ün eşlenik sınıflarıyla karşılaştırın.
 :::
 
 ::: exercise exr:canf-diagonalizable {level=2}
@@ -75,9 +75,9 @@ $F$, $q$ elemanlı sonlu bir cisim olsun. $F$ üzerinde $3 \times 3$ matrislerin
 ::: exercise exr:canf-commuting {level=3}
 $A$, $F$ üzerinde $n \times n$ bir matris olsun.
 
-1. $n \times n$ bir $S$ matrisinin, ancak ve ancak $v \mapsto Sv$ dönüşümü bir $V_A \to V_A$ $F[x]$-modül homomorfizması ise $A$ ile değiştiğini gösterin.
-2. $V_A$ devirli olsun, $V_A \cong F[x]/(d)$. Her $F[x]/(d) \to F[x]/(d)$ homomorfizmasının bir $\bar g$ sınıfıyla çarpma olduğunu gösterin. $A$ ile değişen matrislerin $g(A)$ polinomları olduğunu ve $n$ boyutlu bir uzay oluşturduğunu çıkarın.
-3. Değişmez çarpanları $d_1, \dots, d_s$ olan genel bir $A$ için, $A$ ile değişen matrislerin $\sum_{i, j} \deg \gcd(d_i, d_j)$ boyutlu bir uzay oluşturduğunu gösterin. @prop:modh-hom-cyclic içindeki devirli gruplarda olduğu gibi $\operatorname{Hom}(F[x]/(a), F[x]/(b)) \cong F[x]/(\gcd(a, b))$ olduğunu kullanın.
+1. $n \times n$ bir $S$ matrisinin, ancak ve ancak $v \mapsto Sv$ dönüşümü bir $V_A \to V_A$ $F[x]$-modül homomorfizması ise $A$ ile değişmeli olduğunu gösterin.
+2. $V_A$ devirli olsun, $V_A \cong F[x]/(d)$. Her $F[x]/(d) \to F[x]/(d)$ homomorfizmasının bir $\bar g$ sınıfıyla çarpma olduğunu gösterin. $A$ ile değişmeli olan matrislerin $g(A)$ polinomları olduğunu ve $n$ boyutlu bir uzay oluşturduğunu çıkarın.
+3. Değişmez çarpanları $d_1, \dots, d_s$ olan genel bir $A$ için, $A$ ile değişmeli olan matrislerin $\sum_{i, j} \deg \gcd(d_i, d_j)$ boyutlu bir uzay oluşturduğunu gösterin. @prop:modh-hom-cyclic içindeki devirli gruplarda olduğu gibi $\operatorname{Hom}(F[x]/(a), F[x]/(b)) \cong F[x]/(\gcd(a, b))$ olduğunu kullanın.
 :::
 
 ::: exercise exr:canf-weierstrass {level=4 source=weierstrass1868}
@@ -108,4 +108,4 @@ Frobenius, $xI - A$ matrisinin değişmez çarpanlarını minörlerinin en büy�
 
 - A2 üç ispat verdi: biri rasyonel biçim için, biri Jordan biçimi için, biri Cayley-Hamilton için. Bu bölüm tek bir teorem verdi ve üçünü ondan okudu. Her yaklaşımın, öbürünün gizlediği neyi öğrettiğini bir arkadaşınızla tartışın.
 - Jordan biçimi özdeğerleri gerektirir, rasyonel biçim gerektirmez. Kesin aritmetikte hangi biçimi, kayan noktada hangi biçimi hesaplayacağınızı konuşun. Kayan noktada $A$'daki küçük bir değişiklik blokları değiştirebilir.
-- Küçük bir proje: $q = 2, 3, 5$ için $q$ elemanlı cisim üzerindeki bütün $2 \times 2$ matrisleri sıralayın, değişmez çarpanlarına göre sınıflara ayırın ve sınıf büyüklüklerini @prop:canf-classes-gl2 ile karşılaştırın.
+- Küçük bir proje: $q = 2, 3, 5$ için $q$ elemanlı cisim üzerindeki bütün $2 \times 2$ matrisleri listeleyin, değişmez çarpanlarına göre sınıflara ayırın ve sınıf büyüklüklerini @prop:canf-classes-gl2 ile karşılaştırın.

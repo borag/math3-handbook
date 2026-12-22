@@ -54,7 +54,7 @@ Bunun karşıtı doğru değildir. Karşı örneği norm yardımıyla buluruz.
 
 ## a + b√−5 sayılarının halkası
 
-$R = \mathbb{Z}[\sqrt{-5}]$ içinde norm, $N(a + b\sqrt{-5}) = a^2 + 5b^2$ ile verilir. Norm çarpımsaldır ve tersinir elemanlar, normu 1 olan elemanlar $1$ ve $-1$'dir (@prop:idom-units-norm). $x = yz$ ise $N(x) = N(y) N(z)$ olur, yani norm, $R$ içindeki bir çarpanlara ayrılışı bir pozitif tam sayının çarpanlara ayrılışına çevirir.
+$R = \mathbb{Z}[\sqrt{-5}]$ içinde norm, $N(a + b\sqrt{-5}) = a^2 + 5b^2$ ile verilir. Norm çarpımsaldır ve tersinir elemanlar, yani normu 1 olan elemanlar, $1$ ve $-1$'dir (@prop:idom-units-norm). $x = yz$ ise $N(x) = N(y) N(z)$ olur, yani norm, $R$ içindeki bir çarpanlara ayrılışı bir pozitif tam sayının çarpanlara ayrılışına çevirir.
 
 ::: proposition prop:ufd-sqrt-minus-five (Z[√−5] içinde çarpanlara ayırma başarısız olur)
 $\mathbb{Z}[\sqrt{-5}]$ içinde $2$, $3$, $1 + \sqrt{-5}$ ve $1 - \sqrt{-5}$ elemanları indirgenemezdir ve hiçbiri asal değildir. $6$ elemanının şu iki çarpanlara ayrılışı vardır:
@@ -74,7 +74,7 @@ Dört elemandan birinin, çarpanlarından hiçbiri tersinir olmayacak biçimde $
 :::
 
 ::: figure fig:ufd-sqrt-minus-five {fig=a4-ufd-sqrt-minus-five width=0.85}
-Düzlemde $\mathbb{Z}[\sqrt{-5}]$ kafesi; $a + b\sqrt{-5}$ noktası $(a, b\sqrt 5)$ konumundadır. Çemberlerin yarıçapı, $n = 1, \dots, 9$ normları için $\sqrt n$'dir. Düz çemberler kafesin noktalarını taşır, kesikli çemberler hiç nokta taşımaz. Norm 2 ve 3 çemberleri kesiklidir, bu yüzden normu 4, 6 ve 9 olan elemanlar ayrışamaz.
+Düzlemde $\mathbb{Z}[\sqrt{-5}]$ kafesi; $a + b\sqrt{-5}$ noktası $(a, b\sqrt 5)$ konumundadır. Çemberlerin yarıçapı, $n = 1, \dots, 9$ normları için $\sqrt n$'dir. Düz çizgili çemberler kafesin noktalarını taşır, kesikli çemberler hiç nokta taşımaz. Norm 2 ve 3 çemberleri kesiklidir, bu yüzden normu 4, 6 ve 9 olan elemanlar ayrışamaz.
 :::
 
 Demek ki $\mathbb{Z}[\sqrt{-5}]$ içinde indirgenemez bir eleman asal olmak zorunda değildir ve indirgenemez elemanlara çarpanlara ayırma tek türlü değildir. Bölümün geri kalanı, bir tamlık bölgesinde bu iki sorunu da ortadan kaldıran koşulları bulur.

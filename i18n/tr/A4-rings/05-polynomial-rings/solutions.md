@@ -101,7 +101,7 @@ $3x^3 - x^2 + 3x - 1$ için adaylar $\pm 1, \pm \tfrac13$'tür ve tek kök $\tfr
 ::: solution exr:pring-two-x
 1. $2g + xh$ elemanının sabit terimi $2g(0)$'dır ve bu çifttir. Tersine, $f$'nin sabit terimi $2c$ ise $f = 2c + x \cdot \tfrac{f - 2c}{x}$ olur ve $\tfrac{f - 2c}{x}$, $\mathbb{Z}[x]$ içindedir.
 2. $(2, x) = (d)$ olsun. O zaman $d \mid 2$, bu yüzden $\deg d = 0$ ve $d \in \{\pm 1, \pm 2\}$. $d = \pm 1$ ise $1 \in (2, x)$ olur ve bu 1. maddeyle çelişir. $d = \pm 2$ ise $2 \mid x$ olur ve bu yanlıştır.
-3. $f \mapsto f(0) \bmod 2$ dönüşümü $\mathbb{Z}[x]$'ten $\mathbb{F}_2$ üzerine bir homomorfizmadır ve 1. madde gereğince çekirdeği $(2, x)$'tir. @thm:rquo-first-isomorphism gereğince $\mathbb{Z}[x]/(2, x) \cong \mathbb{F}_2$ bir cisimdir, bu yüzden $(2, x)$ maksimal idealdir (@thm:rquo-prime-maximal).
+3. $f \mapsto f(0) \bmod 2$ dönüşümü $\mathbb{Z}[x]$'ten $\mathbb{F}_2$'ye giden örten bir homomorfizmadır ve 1. madde gereğince çekirdeği $(2, x)$'tir. @thm:rquo-first-isomorphism gereğince $\mathbb{Z}[x]/(2, x) \cong \mathbb{F}_2$ bir cisimdir, bu yüzden $(2, x)$ maksimal idealdir (@thm:rquo-prime-maximal).
 :::
 
 ::: solution exr:pring-evaluation-kernel
@@ -121,7 +121,7 @@ $fg$ içinde $x^{i + j}$'in katsayısı $\sum_k a_k b_{i + j - k}$'dir. $k < i$ 
 :::
 
 ::: solution exr:pring-pid-field
-1. $f \mapsto f(0)$ dönüşümü $R[x]$'ten $R$ üzerine bir homomorfizmadır. Monik $x$ ile bölme $f = xq + f(0)$ verir, bu yüzden çekirdeği $(x)$'tir ve @thm:rquo-first-isomorphism gereğince $R[x]/(x) \cong R$.
+1. $f \mapsto f(0)$ dönüşümü $R[x]$'ten $R$'ye giden örten bir homomorfizmadır. Monik $x$ ile bölme $f = xq + f(0)$ verir, bu yüzden çekirdeği $(x)$'tir ve @thm:rquo-first-isomorphism gereğince $R[x]/(x) \cong R$.
 2. $R$ tamlık bölgesi olduğundan $(x)$ asal idealdir (@thm:rquo-prime-maximal), bu yüzden $x$ asal elemandır (@prop:ufd-prime-ideal), dolayısıyla indirgenemezdir. Bir PID'de @prop:ufd-pid-irreducible-maximal, $(x)$'in maksimal olduğunu söyler. Böylece $R \cong R[x]/(x)$ bir cisimdir.
 3. $R$ cisim ise @cor:ufd-polynomial-field gereğince $R[x]$ bir PID'dir. 2. madde karşıtını verir.
 4. $(a, x)$ idealini alın. $(a, x) = (d)$ olsun. O zaman $d \mid a$, bu yüzden $\deg d = 0$ ve $d \in R$. Ayrıca $d \mid x$, bu yüzden $x = d h$ olur ve baş katsayıları karşılaştırmak $d$'nin tersinir olduğunu gösterir. Böylece $1 \in (a, x)$ olur; $1 = ag + xh$ yazılabilir. Sabit terimler $1 = a g(0)$ verir, bu yüzden $a$ tersinirdir ve bu $a$'nın seçimiyle çelişir.
@@ -139,12 +139,12 @@ burada $k < 0$ için $a_k = 0$. $a_n^r$ ile çarpın. Tümevarımla $s < r$ olan
 ::: solution exr:pring-gauss-art42
 1. $\mathbb{Q}[x]$ içinde $f$ ve $g$ monik olsun ve $fg \in \mathbb{Z}[x]$ olsun. $c, d \in \mathbb{Q}$ ve $\mathbb{Z}[x]$ içinde ilkel $f_1$, $g_1$ için $f = c f_1$ ve $g = d g_1$ yazın (@prop:pring-content-fraction). O zaman $fg = cd \, f_1 g_1$ olur ve @thm:pring-gauss-lemma gereğince $f_1 g_1$ ilkeldir. Ayrıca $fg$ monik olduğundan ilkeldir. @prop:pring-content-fraction içindeki teklik $cd = \pm 1$ verir. $\alpha$ ve $\beta$, $f_1$ ve $g_1$'in baş katsayıları olsun. O zaman $c \alpha = 1$ ve $d \beta = 1$, bu yüzden $\alpha \beta = \pm 1$. İkisi de bu durumda $\pm 1$'dir, yani $c = \pm 1$ ve $d = \pm 1$, ve $f = \pm f_1$ ile $g = \pm g_1$, $\mathbb{Z}[x]$ içindedir.
 2. $f$, $\mathbb{Z}[x]$ içinde monik olsun ve $\mathbb{Q}[x]$ içinde $f = GH$ olsun. $G$'yi baş katsayısına bölün ve $H$'yi onunla çarpın, böylece $G$ ve $H$ monik olsun. Gauss'un ifadesi $G, H \in \mathbb{Z}[x]$ verir. Bu, monik $f$ için @prop:pring-irreducible-over-fraction-field önermesinin 1. maddesidir ve 2. madde metindeki gibi bundan çıkar. Monik olmayan ilkel bir $f$ için Gauss'un ifadesi doğrudan uygulanmaz ve içerik gerekir.
-3. Kısaca, Gauss paydayı bölen bir $p$ asalını ve her çarpanın paydalarındaki $p$'nin en yüksek kuvvetlerini alır. Sonra paydası bu iki kuvvetin çarpımını koruyan bir çarpım katsayısı bulur. Paydalar yok edildikten sonra bu, @exr:pring-gauss-proof içindeki en küçük indeks argümanıdır.
+3. Kısaca, Gauss bir paydayı bölen bir $p$ asalını ve her çarpanın paydalarındaki $p$'nin en yüksek kuvvetlerini alır. Sonra paydası bu iki kuvvetin çarpımını koruyan bir çarpım katsayısı bulur. Paydalar yok edildikten sonra bu, @exr:pring-gauss-proof içindeki en küçük indeks argümanıdır.
 :::
 
 ::: solution exr:pring-lagrange
 1. Gauss, bir $a$ kökü için denkliği $x - a$ ile böler ve diğer her $b$ kökünün bölüm polinomunun da kökü olduğunu gösterir, çünkü $(b - a) q(b) \equiv 0$ ve $p \nmid b - a$ olduğundan $p \mid q(b)$. Bu, @thm:pring-roots teoreminin $\mathbb{F}_p$ tamlık bölgesi için denkliklerle yazılmış ispatıdır.
-2. @eq:pring-fermat-product eşitliğini $x$'e bölün: $\mathbb{F}_p[x]$ içinde $x^{p - 1} - 1 = \prod_{a \neq 0} (x - a)$. Sabit terimler $-1 = (-1)^{p - 1} (p - 1)!$ verir. $p$ tek ise $(-1)^{p - 1} = 1$, bu yüzden $(p - 1)! \equiv -1 \pmod p$. $p = 2$ için $1! = 1 \equiv -1 \pmod 2$.
+2. @eq:pring-fermat-product eşitliğini $x$'e bölün: $\mathbb{F}_p[x]$ içinde $x^{p - 1} - 1 = \prod_{a \neq 0} (x - a)$. Sabit terimler $-1 = (-1)^{p - 1} (p - 1)!$ verir. $p$ tek sayı ise $(-1)^{p - 1} = 1$, bu yüzden $(p - 1)! \equiv -1 \pmod p$. $p = 2$ için $1! = 1 \equiv -1 \pmod 2$.
 3. $x^2 - 1$ polinomunun $8$ modülünde $1, 3, 5, 7$ olmak üzere dört kökü ve $15$ modülünde $1, 4, 11, 14$ olmak üzere dört kökü vardır. Bozulan adım sadeleştirmedir: $8$ modülünde $(3 - 1)(3 + 1) = 8 \equiv 0$ olur ama $2$ ve $4$'ün hiçbiri $0$ değildir.
 :::
 

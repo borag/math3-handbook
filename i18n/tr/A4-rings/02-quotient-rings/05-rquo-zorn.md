@@ -64,7 +64,7 @@ Zorn lemması $M$'nin var olduğunu ispatlar ama onu nasıl bulacağımızı sö
 ## Sürekli fonksiyonlar
 
 ::: example ex:rquo-continuous ($C[0, 1]$ halkasının maksimal idealleri)
-$R = C[0, 1]$, $[0, 1]$ üzerinde sürekli gerçek fonksiyonların halkası olsun; toplam ve çarpım değerler üzerinden alınır. Her $c \in [0, 1]$ için $c$ noktasında değerlendirme $R$'yi $\mathbb{R}$ üzerine gönderir, bu yüzden çekirdeği
+$R = C[0, 1]$, $[0, 1]$ üzerinde sürekli gerçek fonksiyonların halkası olsun; toplam ve çarpım değerler üzerinden alınır. Her $c \in [0, 1]$ için $c$ noktasında değerlendirme $R$'yi $\mathbb{R}$'ye örten biçimde gönderir, bu yüzden çekirdeği
 $$ M_c = \{f \in R : f(c) = 0\} $$
 @thm:rquo-first-isomorphism ve @thm:rquo-prime-maximal gereğince bir maksimal idealdir.
 

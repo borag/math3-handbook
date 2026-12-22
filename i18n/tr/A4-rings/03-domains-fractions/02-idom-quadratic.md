@@ -11,7 +11,7 @@ Bölüm 1'deki Gauss tam sayıları $\mathbb{Z}[i]$, tam sayılara $-1$'in bir k
 ## Z[√d] halkaları
 
 ::: definition def:idom-quadratic-ring (Kuadratik tam sayılar halkası)
-$d$, kare olmayan bir tam sayı olsun, yani $d \neq 0, 1$. $d < 0$ olduğunda $\sqrt d = i\sqrt{\lvert d \rvert}$ alın. $a$ ve $b$ tam sayıları için $a + b\sqrt d$ biçimindeki karmaşık sayıların $\mathbb{Z}[\sqrt d]$ kümesine **kuadratik tam sayılar halkası** (quadratic integer ring) denir.
+$d$, kare olmayan bir tam sayı olsun; dolayısıyla $d \neq 0, 1$ olur. $d < 0$ olduğunda $\sqrt d = i\sqrt{\lvert d \rvert}$ alın. $a$ ve $b$ tam sayıları için $a + b\sqrt d$ biçimindeki karmaşık sayıların $\mathbb{Z}[\sqrt d]$ kümesine **kuadratik tam sayılar halkası** (quadratic integer ring) denir.
 :::
 
 ::: lean def:idom-quadratic-ring

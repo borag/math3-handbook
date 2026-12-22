@@ -22,7 +22,7 @@ $$ I(X) = \{ f \in F[x_1, \dots, x_n] : f(a) = 0 \text{, şu noktaların her bir
 
 $V(\{f_1, \dots, f_m\})$ yerine $V(f_1, \dots, f_m)$ yazarız. $\mathbb{R}^2$ içinde $V(x^2 + y^2 - 1)$ çemberi, $V(y - x^2)$ parabolü, $V(xy)$ ile verilen iki eksen ve $V(x - 1, y - 2)$ noktası afin varyetelerdir. $F^n = V(0)$ ve $\emptyset = V(1)$ de öyledir. $\mathbb{R}^1$ içinde $V(x^2 + 1)$ kümesi boştur, $\mathbb{C}^1$ içinde ise $\{ i, -i \}$ kümesidir: varyete cisme bağlıdır.
 
-$I(X)$ kümesi bir idealdir. $f$ ve $g$ polinomları $X$ üzerinde sıfırsa, $f - g$ ve her $h$ polinomu için $hf$ de sıfırdır. Aynı biçimde, $S$'nin bütün polinomlarının sıfır olduğu bir nokta, $f_j \in S$ olmak üzere $h_1 f_1 + \dots + h_k f_k$ biçimindeki her bileşimin da sıfır olduğu bir noktadır. Yani $V(S) = V((S))$: bir varyete, bir idealin sıfır kümesidir.
+$I(X)$ kümesi bir idealdir. $f$ ve $g$ polinomları $X$ üzerinde sıfırsa, $f - g$ ve her $h$ polinomu için $hf$ de sıfırdır. Aynı biçimde, $S$'nin bütün polinomlarının sıfır olduğu bir nokta, $f_j \in S$ olmak üzere $h_1 f_1 + \dots + h_k f_k$ biçimindeki her bileşimin de sıfır olduğu bir noktadır. Yani $V(S) = V((S))$: bir varyete, bir idealin sıfır kümesidir.
 
 ::: proposition prop:noeth-variety-operations (Birleşimler ve kesişimler)
 $I$ ve $J$, $F[x_1, \dots, x_n]$ halkasının idealleri olsun. O zaman
@@ -58,7 +58,7 @@ $\mathbb{R}^2$ içinde üç afin varyete. Solda $V(x^2 + y^2 - 1)$ çemberi. Ort
 ::: lean prop:noeth-varieties-stop
 :::
 
-Önermenin 1. maddesinin somut bir biçimi vardır. Her $k \geq 1$ için $x^k y = 0$ ve her $k \geq 5$ için $y^k = 0$ gibi sonsuz sayıda denklem alın. Bunların ürettiği ideal $(xy, y^5)$ idealidir, dolayısıyla iki denklem aynı çözümlere sahiptir: $x$ ekseni. İspat sonlu kümeyi vermez. Varlığı zincir koşulundan gelir.
+Önermenin 1. maddesinin somut bir biçimi vardır. Her $k \geq 1$ için $x^k y = 0$ ve her $k \geq 5$ için $y^k = 0$ gibi sonsuz sayıda denklem alın. Bunların ürettiği ideal $(xy, y^5)$ idealidir, dolayısıyla yalnızca iki denklem, $xy = 0$ ve $y^5 = 0$, bütün sistemle aynı çözümleri verir: $x$ ekseni. İspat sonlu kümeyi vermez. Varlığı zincir koşulundan gelir.
 
 $I(V)$ ideali, $V = V(J)$ olan bir $J$ idealinden daha büyük olabilir. $F[x]$ içinde $J = (x^2)$ için varyete $\{0\}$ kümesidir ve $I(\{0\}) = (x)$ olur. $\mathbb{C}$ üzerinde $J$ ile $I(V(J))$ arasındaki kesin ilişki Hilbert'in sıfır yeri teoremidir (Nullstellensatz); bunu A7 ve cebirsel geometri rafı ele alır.
 

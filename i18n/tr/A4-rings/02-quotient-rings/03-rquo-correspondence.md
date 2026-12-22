@@ -34,7 +34,7 @@ $I$, $R$'nin bir ideali ve $\pi : R \to R/I$ bölüm dönüşümü olsun. $J \ma
 :::
 
 ::: proof
-Toplamsal gruplar için @thm:hom-correspondence gereğince $J \mapsto \pi(J)$, $I$'yı içeren $(R, +)$ alt gruplarından $(R/I, +)$ alt gruplarına birebir örten bir dönüşümdür. Tersi $K \mapsto \pi^{-1}(K)$'dır ve iki dönüşüm de kapsamayı korur. @prop:rquo-image-preimage gereğince $\pi$ örten olduğu için idealleri ideallere götürür ve $\pi^{-1}$ de idealleri ideallere götürür. Böylece bu dönüşüm, idealler arasında birebir örten bir dönüşüme kısıtlanır.
+Toplamsal gruplar için @thm:hom-correspondence gereğince $J \mapsto \pi(J)$, $(R, +)$ grubunun $I$'yı içeren alt gruplarından $(R/I, +)$ alt gruplarına birebir örten bir dönüşümdür. Tersi $K \mapsto \pi^{-1}(K)$'dır ve iki dönüşüm de kapsamayı korur. @prop:rquo-image-preimage gereğince $\pi$ örten olduğu için idealleri ideallere götürür ve $\pi^{-1}$ de idealleri ideallere götürür. Böylece bu dönüşüm, idealler arasında birebir örten bir dönüşüme kısıtlanır.
 :::
 
 ::: lean thm:rquo-correspondence
@@ -45,7 +45,7 @@ Toplamsal gruplar için @thm:hom-correspondence gereğince $J \mapsto \pi(J)$, $
 :::
 
 ::: figure fig:rquo-correspondence {fig=a4-rquo-correspondence width=0.95}
-Solda: $12\mathbb{Z}$'yi içeren $\mathbb{Z}$'nin $d\mathbb{Z}$ idealleri. Her idealden onu içeren ideallere bir çizgi çekilmiştir. Sağda: $\mathbb{Z}/12$ halkasının $(\bar d)$ idealleri ve her birinin eleman sayısı. İki şemanın biçimi aynıdır.
+Solda: $\mathbb{Z}$'nin $12\mathbb{Z}$'yi içeren $d\mathbb{Z}$ idealleri. Her idealden onu içeren ideallere yukarı doğru bir çizgi çekilmiştir. Sağda: $\mathbb{Z}/12$ halkasının $(\bar d)$ idealleri ve her birinin eleman sayısı. İki şemanın biçimi aynıdır.
 :::
 
 ## Bölüm halkalarının bölüm halkaları
@@ -67,7 +67,7 @@ $\mathbb{Z}[x]$ içinde $J = (3, x^2 + 1)$ olsun. $\mathbb{Z}[x]/J$ bölüm halk
 
 Önce $x^2 + 1$'i yok edin. @ex:rquo-integer-adjoin gereğince $x \mapsto i$ ile $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$ olur. Bu dönüşümle $J$, $3$ ve $i^2 + 1 = 0$ ile üretilen ideale, yani $(3)$'e gider. Böylece @prop:rquo-third-isomorphism gereğince $\mathbb{Z}[x]/J \cong \mathbb{Z}[i]/(3)$ olur.
 
-Şimdi önce $3$'ü yok edin. Katsayıları 3 modülünde indirgemek $\mathbb{Z}[x]$'i $\mathbb{F}_3[x]$ üzerine götürür ve çekirdeği $(3)$'tür, yani bütün katsayıları 3'ün katı olan polinomlardır. Bu dönüşümle $J$, $\mathbb{F}_3[x]$ içindeki $(x^2 + 1)$ idealine gider. Böylece $\mathbb{Z}[x]/J \cong \mathbb{F}_3[x]/(x^2 + 1)$ olur.
+Şimdi önce $3$'ü yok edin. Katsayıları 3 modülünde indirgemek $\mathbb{Z}[x]$'i $\mathbb{F}_3[x]$'e örten biçimde götürür ve çekirdeği $(3)$'tür, yani bütün katsayıları 3'ün katı olan polinomlardır. Bu dönüşümle $J$, $\mathbb{F}_3[x]$ içindeki $(x^2 + 1)$ idealine gider. Böylece $\mathbb{Z}[x]/J \cong \mathbb{F}_3[x]/(x^2 + 1)$ olur.
 
 İkisini birleştirince $\mathbb{Z}[i]/(3) \cong \mathbb{F}_3[x]/(x^2 + 1)$ elde ederiz. @fig:rquo-gaussian-classes içindeki dokuz sınıf, $a$ ve $b$ $\mathbb{F}_3$ içinde ve $\alpha^2 = -1$ olmak üzere $a + b\alpha$ biçimindeki dokuz sınıftır.
 :::
@@ -95,7 +95,7 @@ $R = \mathbb{Z}[i]$, $S = \mathbb{Z}$ ve $I = (2 + i)$ olsun. Her $a + bi$, $b(2
 :::
 
 ::: check chk:rquo-correspondence
-1. $\mathbb{Z}/18$ halkasının ideallerini ve eleman sayılarını sıralayın.
+1. $\mathbb{Z}/18$ halkasının ideallerini ve eleman sayılarını listeleyin.
 2. $\mathbb{Z}/20$ halkasının $(\bar 6)$ idealine $\mathbb{Z}$'nin hangi ideali karşılık gelir?
 3. $(\mathbb{Z}/30)/(\bar 6)$ bölüm halkasını belirlemek için @prop:rquo-third-isomorphism sonucunu kullanın.
 4. $\mathbb{Z}[i]$ içinde $S = \mathbb{Z}$ ve $I = (3)$ olsun. $S \cap I$ ve $S + I$ kümelerini bulun.

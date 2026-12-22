@@ -55,7 +55,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:rcrt-crt-induction {level=3}
-@thm:rcrt-crt teoremini $k$ ideal için, $k = 2$ durumundan başlayarak $k$ üzerinde tümevarımla ispatlayın.
+@thm:rcrt-crt teoremini $k$ ideal için, $k = 2$ durumundan başlayarak $k$ üzerinden tümevarımla ispatlayın.
 
 1. $k = 2$ durumunu @eq:rcrt-one içindeki $a$ ve $b$ elemanlarıyla ispatlayın.
 2. $k \geq 3$ için $J = I_1 \cdots I_{k-1}$ olsun. $J$ ile $I_k$ ideallerinin aralarında asal olduğunu ve $R/JI_k \cong R/J \times R/I_k$ olduğunu gösterin.
@@ -65,7 +65,7 @@ reviewed_by: ""
 ::: exercise exr:rcrt-split-direct {level=3}
 $e$, değişmeli bir $R$ halkasının idempotent elemanı olsun. @prop:rcrt-idempotent-split önermesini @thm:rcrt-crt teoremini kullanmadan ispatlayın.
 
-1. $Re = \{re : r \in R\}$ kümesinin $R$ halkasının toplamı ve çarpımı altında kapalı olduğunu ve birim elemanı $e$ olan bir halka olduğunu gösterin.
+1. $Re = \{re : r \in R\}$ kümesinin $R$ halkasının toplaması ve çarpması altında kapalı olduğunu ve birim elemanı $e$ olan bir halka olduğunu gösterin.
 2. $R \to Re \times R(1 - e)$, $r \mapsto (re, r(1 - e))$ dönüşümünün bir halka izomorfizması olduğunu gösterin.
 3. Bir tamlık bölgesinin $0$ ve $1$ dışında idempotent elemanı olmadığını, dolayısıyla bir tamlık bölgesinin sıfırdan farklı iki halkanın çarpımı olmadığını gösterin.
 4. $e$ ve $f$ idempotent elemanlar olsun ve $ef = 0$ olsun. $e + f$ elemanının idempotent olduğunu gösterin.

@@ -29,7 +29,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:idom-frobenius
-1. @eq:idom-freshman gereğince $(a + b)^3 = a^3 + b^3$. Karakteristik $2$ içinde $(a + b)^4 = \big((a + b)^2\big)^2 = (a^2 + b^2)^2 = a^4 + b^4$.
+1. @eq:idom-freshman gereğince $(a + b)^3 = a^3 + b^3$. Karakteristik $2$ iken $(a + b)^4 = \big((a + b)^2\big)^2 = (a^2 + b^2)^2 = a^4 + b^4$.
 2. @cor:idom-fermat gereğince $3^{13} \equiv 3 \pmod{13}$. $2^3 = 8 \equiv 1 \pmod 7$ olduğundan $2^{100} = (2^3)^{33} \cdot 2 \equiv 2 \pmod 7$.
 3. $\operatorname{Fr}(2 + \alpha) = 2 - \alpha = 2 + 2\alpha$. $\operatorname{Fr}^2$ birim dönüşüm olduğundan $(1 + \alpha)^9 = \operatorname{Fr}^2(1 + \alpha) = 1 + \alpha$.
 4. $x \mapsto x^2$ dönüşümü değildir, çünkü $(1 + 1)^2 = 4$ ama $1^2 + 1^2 = 2$. $x \mapsto x^3$ dönüşümü $\mathbb{Z}/6$'nın birim dönüşümüdür, çünkü $x^3 - x = (x - 1)x(x + 1)$ üç ardışık tam sayının çarpımıdır, yani $6$'nın katıdır. Dolayısıyla $6$ asal olmadığı hâlde bir halka homomorfizmasıdır.
@@ -74,7 +74,7 @@ Burada $N(a + b\sqrt{-2}) = a^2 + 2b^2$.
 
 1. Norm $1$ için $b = 0$ ve $a = \pm 1$ gerekir. Tersinir elemanlar $\pm 1$'dir.
 2. Norm $2$, $\pm \sqrt{-2}$ verir. Norm $3$, $\pm 1 \pm \sqrt{-2}$ verir. Norm $6$ için $b = \pm 1$ ve $a^2 = 4$ gerekir, yani $\pm 2 \pm \sqrt{-2}$ elde edilir.
-3. $\sqrt{-2}\,(1 - \sqrt{-2}) = \sqrt{-2} - (-2) = 2 + \sqrt{-2}$. Aynı biçimde $2 - \sqrt{-2} = -\sqrt{-2}\,(1 + \sqrt{-2})$. Ayrıca $2 = -(\sqrt{-2})^2$ ve $3 = (1 + \sqrt{-2})(1 - \sqrt{-2})$. Yani $6$'nın iki çarpanlara ayrılışı da $-1$ tersinir elemanına kadar aynı dört çarpana ayrılır: $\sqrt{-2}$, $\sqrt{-2}$, $1 + \sqrt{-2}$ ve $1 - \sqrt{-2}$. $\mathbb{Z}[\sqrt{-5}]$ içinde normu $2$ ya da $3$ olan eleman yoktur. Bu yüzden normları $4$, $9$ ve $6$ olan $2$, $3$ ve $1 \pm \sqrt{-5}$ daha küçük çarpanlara ayrılmaz ve $6$'nın iki çarpanlara ayrılışı birbirinden farklı kalır.
+3. $\sqrt{-2}\,(1 - \sqrt{-2}) = \sqrt{-2} - (-2) = 2 + \sqrt{-2}$. Aynı biçimde $2 - \sqrt{-2} = -\sqrt{-2}\,(1 + \sqrt{-2})$. Ayrıca $2 = -(\sqrt{-2})^2$ ve $3 = (1 + \sqrt{-2})(1 - \sqrt{-2})$. Yani $6$'nın iki çarpanlara ayrılışı da $-1$ tersinir elemanı farkıyla aynı dört çarpana ayrılır: $\sqrt{-2}$, $\sqrt{-2}$, $1 + \sqrt{-2}$ ve $1 - \sqrt{-2}$. $\mathbb{Z}[\sqrt{-5}]$ içinde normu $2$ ya da $3$ olan eleman yoktur. Bu yüzden normları $4$, $9$ ve $6$ olan $2$, $3$ ve $1 \pm \sqrt{-5}$ daha küçük çarpanlara ayrılmaz ve $6$'nın iki çarpanlara ayrılışı birbirinden farklı kalır.
 :::
 
 ::: solution exr:idom-norm-mult
@@ -93,7 +93,7 @@ ifadesidir ve $\pm 2dabce$ terimleri birbirini götürür. İki taraf eşittir.
 
 ::: solution exr:idom-finite-char
 1. $(R, +)$ grubunda $1$'in mertebesi $m$, $m \cdot 1 = 0$ olan en küçük $m > 0$'dır, yani $m = \operatorname{char} R$. Lagrange teoremine göre $m$, $n$'yi böler.
-2. $q$, $n$'yi bölen bir asal olsun. @thm:act-cauchy gereğince $R$ içinde $q \cdot a = 0$ olan bir $a \neq 0$ vardır. O zaman $(q \cdot 1)a = 0$ ve $a \neq 0$, $R$ bir tamlık bölgesi olduğundan $q \cdot 1 = 0$. Yani $p \mid q$ ve $q = p$. $n$'nin her asal çarpanı $p$'dir, yani $n$, $p$'nin bir kuvvetidir.
+2. $q$, $n$'yi bölen bir asal olsun. @thm:act-cauchy gereğince $R$ içinde $q \cdot a = 0$ olan bir $a \neq 0$ vardır. O zaman $(q \cdot 1)a = 0$ ve $a \neq 0$'dır. $R$ bir tamlık bölgesi olduğundan $q \cdot 1 = 0$ olur. Yani $p \mid q$ ve $q = p$. $n$'nin her asal çarpanı $p$'dir, yani $n$, $p$'nin bir kuvvetidir.
 3. $\mathbb{Z}/6 \times \mathbb{Z}/2$ halkasının $12$ elemanı vardır ve @exr:idom-char-product gereğince karakteristiği $\operatorname{lcm}(6, 2) = 6$'dır.
 :::
 
@@ -104,10 +104,10 @@ ifadesidir ve $\pm 2dabce$ terimleri birbirini götürür. İki taraf eşittir.
 
 ::: solution exr:idom-frac-x2
 1. $R$, $1$'i içerir. Çift polinomların toplamları ve negatifleri çifttir ve $x^{2i}x^{2j} = x^{2(i + j)}$. Yani $R$, $F[x]$ tamlık bölgesinin bir alt halkasıdır, dolayısıyla bir tamlık bölgesidir.
-2. $f, g \in R$ ve $g \neq 0$ olmak üzere $x = f/g$ olsun. O zaman $f = xg \neq 0$. Ama $\deg f$ çifttir ve $\deg(xg) = 1 + \deg g$ tektir. Bu olamaz.
+2. $f, g \in R$ ve $g \neq 0$ olmak üzere $x = f/g$ olsun. O zaman $f = xg \neq 0$. Ama $\deg f$ çift, $\deg(xg) = 1 + \deg g$ ise tek sayıdır. Bu olamaz.
 3. $f, g \in R$ için $h = f/g$ ise $h(-x) = f(-x)/g(-x) = f/g = h$. Tersine, $h = f/g$ ve $h(-x) = h(x)$ olsun. $G = g(x)g(-x)$ ve $H = f(x)g(-x)$ alın. O zaman $G \neq 0$, $h = H/G$ ve $G(-x) = G(x)$. Ayrıca $H = hG$, yani $H(-x) = h(-x)G(-x) = H(x)$. $P(-x) = P(x)$ olan bir polinomda tek kuvvetlerin her $c$ katsayısı için $c = -c$ olur. $F$ içinde $2 \neq 0$ olduğundan $c = 0$. Yani $G$ ve $H$, $R$ içindedir ve $h \in L$.
 
-Karakteristik $2$ içinde her $h$ için $h(-x) = h(x)$'tir, ama $x \notin L$. Yani $F$ üzerindeki koşul gereklidir.
+Karakteristik $2$ iken her $h$ için $h(-x) = h(x)$'tir, ama $x \notin L$. Yani $F$ üzerindeki koşul gereklidir.
 :::
 
 ::: solution exr:idom-zp-ideals
@@ -123,7 +123,7 @@ Karakteristik $2$ içinde her $h$ için $h(-x) = h(x)$'tir, ama $x \notin L$. Ya
 :::
 
 ::: solution exr:idom-frobenius-onto
-1. @prop:idom-frobenius-hom gereğince $\operatorname{Fr}$ birebirdir. Sonlu bir kümeden kendisine giden birebir dönüşümü örtendir. Yani $F$ içindeki her $y$, tek bir $x$ için $x^p$'dir. $\mathbb{F}_9$ içinde $\operatorname{Fr}(a + b\alpha) = a - b\alpha$, $a = 0$ ve $b = -1 = 2$ için $\alpha$'ya eşittir. Yani $\alpha$'nın küpkökü $2\alpha$'dır. Kontrol: $(2\alpha)^3 = 8\alpha^3 = 2 \cdot (-\alpha) = \alpha$.
+1. @prop:idom-frobenius-hom gereğince $\operatorname{Fr}$ birebirdir. Sonlu bir kümeden kendisine giden birebir dönüşüm örtendir. Yani $F$ içindeki her $y$, tek bir $x$ için $x^p$'dir. $\mathbb{F}_9$ içinde $\operatorname{Fr}(a + b\alpha) = a - b\alpha$, $a = 0$ ve $b = -1 = 2$ için $\alpha$'ya eşittir. Yani $\alpha$'nın küpkökü $2\alpha$'dır. Kontrol: $(2\alpha)^3 = 8\alpha^3 = 2 \cdot (-\alpha) = \alpha$.
 2. $f, g \in \mathbb{F}_p[x]$ ve $g \neq 0$ olmak üzere $x = (f/g)^p$ olsun. O zaman $f^p = xg^p$. Sol tarafın derecesi $p \deg f$'dir, yani $p$'nin katıdır. Sağ tarafın derecesi $1 + p\deg g$'dir ve $p$'ye bölününce kalan $1$'dir. Bu olamaz.
 3. $\operatorname{Fr}$, bir cisimden çıkan bir halka homomorfizmasıdır, bu yüzden birebirdir (@prop:rng-hom-from-field). 2. madde gereğince $x$, görüntüsünde değildir.
 :::
@@ -137,7 +137,7 @@ Karakteristik $2$ içinde her $h$ için $h(-x) = h(x)$'tir, ama $x \notin L$. Ya
 ::: solution exr:idom-subrings-q
 1. @thm:bezout gereğince $ua + vb = 1$ olan $u$ ve $v$ tam sayıları vardır. O zaman $1/b = u \cdot (a/b) + v$ ve bu $A$ içindedir.
 2. $S$, $1$'i içerir ve $P$ içindeki asalların iki çarpımının çarpımı yine böyle bir çarpımdır. Yani $S$ bir çarpımsal kümedir ve $0 \notin S$. Her $p_j \in P$ olmak üzere $s = p_1 \cdots p_r$ ise $1/s = (1/p_1) \cdots (1/p_r) \in A$, yani $a/s \in A$. Tersine, $A$ içindeki $a/b$ en sade biçimde olsun ve $b > 0$ olsun. 1. madde gereğince $1/b \in A$. $b$'yi bölen her $p$ asalı için $1/p = (b/p) \cdot (1/b) \in A$, yani $p \in P$. Demek ki $b \in S$ ve $a/b \in S^{-1}\mathbb{Z}$.
-3. Her $P$ asal kümesi $S^{-1}\mathbb{Z}$ halkasını verir ve bu halkanın asal kümesi yine $P$'dir. Gerçekten de $1/q = a/s$ ve $s \in S$ ise $s = qa$, yani $q$ asalı $s$'yi böler ve @thm:euclid-lemma gereğince $q \in P$. Böylece $A \mapsto P$ birebir örten bir karşılıktır. Boş küme $\mathbb{Z}$'yi, bütün asallar kümesi $\mathbb{Q}$'yu, $3$ dışındaki bütün asallar kümesi $\mathbb{Z}_{(3)}$'ü verir.
+3. Her $P$ asal kümesi $S^{-1}\mathbb{Z}$ halkasını verir ve bu halkanın asal kümesi yine $P$'dir. Gerçekten de $1/q = a/s$ ve $s \in S$ ise $s = qa$, yani $q$ asalı $s$'yi böler ve @thm:euclid-lemma gereğince $q \in P$. Böylece $A \mapsto P$ bir birebir eşlemedir. Boş küme $\mathbb{Z}$'yi, bütün asallar kümesi $\mathbb{Q}$'yu, $3$ dışındaki bütün asallar kümesi $\mathbb{Z}_{(3)}$'ü verir.
 :::
 
 ::: solution exr:idom-gauss-fermat

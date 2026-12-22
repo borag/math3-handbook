@@ -46,7 +46,7 @@ $R$ bir tamlık bölgesi, $p \in R$ ve $u$ bir tersinir eleman olsun.
 :::
 
 ::: exercise exr:ufd-pid-prime-maximal {level=2}
-$R$ bir PID olsun. $R$'nin sıfırdan farklı her asal idealinin maksimal olduğunu ve bir indirgenemez $p$ için $(p)$ biçiminde olduğunu gösterin. PID olmayan ve maksimal olmayan sıfırdan farklı bir asal ideali bulunan bir tamlık bölgesi bulun.
+$R$ bir PID olsun. $R$'nin sıfırdan farklı her asal idealinin maksimal olduğunu ve bir indirgenemez $p$ için $(p)$ biçiminde olduğunu gösterin. PID olmayan bir tamlık bölgesi bulun; bu bölgenin sıfırdan farklı olan ama maksimal olmayan bir asal ideali bulunsun.
 :::
 
 ::: exercise exr:ufd-lcm {level=2}
@@ -69,8 +69,8 @@ $d < 0$ karesiz bir tam sayı olmak üzere $R = \mathbb{Z}[\sqrt{d}]$ ve norm $N
 $R = \mathbb{Z}[\sqrt{-5}]$ olsun.
 
 1. $R$'nin indirgenemez bir elemanının normunun en az 4 olduğunu gösterin.
-2. Norm üzerinde tümevarımla, sıfırdan farklı her tersinir olmayan $a$ elemanının indirgenemezlerin çarpımı olduğunu ve böyle her çarpımın en çok $\log_4 N(a)$ çarpan içerdiğini gösterin.
-3. $6$ ve $9$ sayılarının indirgenemezlere bütün çarpanlara ayrılışlarını, sıra ve tersinir eleman farkıyla, bulun.
+2. Norm üzerinde tümevarımla, sıfırdan farklı ve tersinir olmayan her $a$ elemanının indirgenemezlerin çarpımı olduğunu ve böyle her çarpımın en çok $\log_4 N(a)$ çarpan içerdiğini gösterin.
+3. $6$ ve $9$ sayılarının indirgenemez çarpanlara bütün ayrılışlarını, sıra ve tersinir eleman farkıyla bulun.
 :::
 
 ::: exercise exr:ufd-gaussian-primes-quotient {level=3}
@@ -93,7 +93,7 @@ $\mathbb{Z}[x]$ halkası bir UFD'dir (Bölüm 5).
 $R = \mathbb{Z}[x^2, x^3]$ olsun; yani $\mathbb{Z}$ üzerinde $x$ terimi içermeyen polinomlar.
 
 1. $R$'nin tersinir elemanlarının $\pm 1$ olduğunu ve $x^2$ ile $x^3$'ün $R$ içinde indirgenemez olduğunu gösterin.
-2. $x^6 = x^2 \cdot x^2 \cdot x^2 = x^3 \cdot x^3$ eşitliklerinin, indirgenemezlere çarpan sayıları farklı iki çarpanlara ayrılış olduğunu gösterin.
+2. $x^6 = x^2 \cdot x^2 \cdot x^2 = x^3 \cdot x^3$ eşitliklerinin, indirgenemez çarpanlara, çarpan sayıları farklı iki ayrılış verdiğini gösterin.
 3. $x^5$ ile $x^6$'nın $R$ içinde en büyük ortak böleni olmadığını gösterin.
 :::
 
@@ -101,7 +101,7 @@ $R = \mathbb{Z}[x^2, x^3]$ olsun; yani $\mathbb{Z}$ üzerinde $x$ terimi içerme
 $\omega = (-1 + \sqrt{-3})/2$ ve $R = \mathbb{Z}[\omega] = \{a + b\omega : a, b \in \mathbb{Z}\}$ olsun; $N(a + b\omega) = a^2 - ab + b^2$.
 
 1. $R$'nin bir halka olduğunu, $N(\alpha) = \alpha\bar\alpha$ olduğunu ve tersinir elemanların $\pm 1$, $\pm\omega$, $\pm\omega^2$ olduğunu gösterin.
-2. Her karmaşık sayının $R$'nin bir noktasına uzaklığının 1'den küçük olduğunu gösterin. $R$'nin $N$ ile bir Öklid bölgesi olduğunu çıkarın.
+2. Her karmaşık sayı için, $R$'nin ona uzaklığı 1'den küçük olan bir noktası bulunduğunu gösterin. $R$'nin $N$ ile bir Öklid bölgesi olduğunu çıkarın.
 3. $3 = -\omega^2 (1 - \omega)^2$ olduğunu, $2$'nin $R$ içinde asal olduğunu ve $7 = (3 + \omega)(3 + \omega^2)$ olduğunu gösterin.
 :::
 
@@ -126,7 +126,7 @@ Kummer bir ideal asal çarpanı bir testle tanımladı: ideal asalın verilen bi
 $\theta = (1 + \sqrt{-19})/2$ ve $R = \mathbb{Z}[\theta]$ olsun; $N(a + b\theta) = a^2 + ab + 5b^2$. $R$'nin hiçbir Öklid fonksiyonu olmadığını göstermek için Motzkin'in akıl yürütmesini izleyin.
 
 1. $N$'nin çarpımsal olduğunu, $R$'nin tersinir elemanlarının $\pm 1$ olduğunu ve hiçbir elemanın normunun $2$ ya da $3$ olmadığını gösterin.
-2. $\delta$'nın $R$ üzerinde bir Öklid fonksiyonu olduğunu varsayın. $u$, $\delta$'nın en küçük değerini alan, sıfırdan farklı ve tersinir olmayan bir eleman olsun. $R$'nin her elemanının $u$ modülünde $0$, $1$ ya da $-1$ ile denk olduğunu gösterin.
+2. $\delta$'nın $R$ üzerinde bir Öklid fonksiyonu olduğunu varsayın. $u$, sıfırdan farklı ve tersinir olmayan elemanlar arasında $\delta$ değeri en küçük olan bir eleman olsun. $R$'nin her elemanının $u$ modülünde $0$, $1$ ya da $-1$ ile denk olduğunu gösterin.
 3. $u$'nun $2$'yi ya da $3$'ü böldüğünü, sonra da $u$'nun $2$ ya da $3$ ile ilişkili olduğunu çıkarın.
 4. $R/(2)$ halkasının 4, $R/(3)$ halkasının 9 elemanı olduğunu gösterin ve sonuca varın.
 :::

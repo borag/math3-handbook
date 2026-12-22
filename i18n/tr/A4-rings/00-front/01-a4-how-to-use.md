@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tam sayılar ve tek değişkenli polinomlar aynı biçimde davranır. İkisinde de kalanlı bölme yapabilirsiniz, Öklid algoritmasıyla en büyük ortak böleni bulabilirsiniz ve her elemanı asalların çarpımı olarak tek biçimde yazabilirsiniz. $a$ ve $b$ tam sayı olmak üzere $a + b\sqrt{-5}$ biçimindeki sayılarda son kural bozulur: $6 = 2 \cdot 3 = (1 + \sqrt{-5})(1 - \sqrt{-5})$ ve iki çarpımdaki çarpanların hiçbiri daha fazla ayrışmaz. Bu kitap, tam sayıların ve polinomların ortak yanlarını bulur ve kuralın başka halkalarda neden bozulduğunu açıklar. Üçüncü kesimi, bir halka üzerindeki modüller hakkında tek bir teoremi ispatlar. Önceki kitapların iki sonucu bu teoremden çıkar: A3'teki sonlu değişmeli grupların sınıflandırılması ve A2'deki matrislerin kanonik biçimleri. @fig:a4-chapter-graph içindeki resim, kitabın dört kesimini ve bunların birbirine nasıl dayandığını gösterir.
+Tam sayılar ve tek değişkenli polinomlar aynı biçimde davranır. İkisinde de kalanlı bölme yapabilirsiniz, Öklid algoritmasıyla en büyük ortak böleni bulabilirsiniz ve her elemanı asalların çarpımı olarak tek biçimde yazabilirsiniz. $a$ ve $b$ tam sayı olmak üzere $a + b\sqrt{-5}$ biçimindeki sayılarda son kural bozulur: $6 = 2 \cdot 3 = (1 + \sqrt{-5})(1 - \sqrt{-5})$ ve iki çarpımdaki çarpanların hiçbiri daha fazla ayrışmaz. Bu kitap, tam sayıların ve polinomların ortak yanlarını bulur ve kuralın başka halkalarda neden bozulduğunu açıklar. Üçüncü kesimi, bir halka üzerindeki modüller hakkında tek bir teoremi ispatlar. Önceki kitapların iki sonucu bu teoremden çıkar: sonlu değişmeli grupların A3'teki sınıflandırılması ve matrislerin A2'deki kanonik biçimleri. @fig:a4-chapter-graph içindeki resim, kitabın dört kesimini ve bunların birbirine nasıl dayandığını gösterir.
 
 ::: figure fig:a4-chapter-graph {fig=a4-front-chapter-graph width=0.95}
 Bu kitabın on bir bölümü, kısa başlıklarla, dört kesimde. Her kesim Kesim I'i kullanır, bu yüzden Kesim I ötekilerin altında bir şerit olarak çizilmiştir. Bir kesimden başka bir kesime giden ok, ikinci kesimin bir bölümünün birinci kesimin bir bölümünü kullandığını söyler. Kesim II'yi Kesim III ve IV kullanır, Kesim III'ü de Kesim IV kullanır.
@@ -33,7 +33,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, A3 Gruplar ve A2 İleri Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı halka teorisini isteyen yetişkinler için de yazılmıştır. İkinci yılın ikinci cebir kitabıdır. A5 Galois Teorisi, A6 Modüller, F6 Kategori Teorisi ve G5 Cebirsel Topoloji bu kitaptan başlar.
 
-A3'ün Bölüm 1 ile 3 arası ve Bölüm 8'i gerekir: gruplar, homomorfizmalar, bölüm grupları, izomorfizma teoremleri ve sonlu üreteçli değişmeli gruplar. A2'nin Bölüm 1, 2 ve 5 ile 7 arası gerekir: cisimler, bölüm uzayları, bir operatörün polinomları, minimal polinom, Jordan ve rasyonel kanonik biçimler. F1'in Bölüm 6 ile 9 arası da gerekir: denklik bağıntıları, bölünebilme, asallar ve denklikler. Birçok okur T1 Temel Sayı Teorisi kitabını da okumuştur. Bu kitap ona dayanmaz, ama onunla nerede buluştuğunu söyler. Önce @sec:a4-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten A3, A2 ya da F1 kısmının adını verir; böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
+A3'ün Bölüm 1-3 ve 8'i gerekir: gruplar, homomorfizmalar, bölüm grupları, izomorfizma teoremleri ve sonlu üreteçli değişmeli gruplar. A2'nin Bölüm 1, 2 ve 5-7'si gerekir: cisimler, bölüm uzayları, bir operatörün polinomları, minimal polinom, Jordan ve rasyonel kanonik biçimler. F1'in Bölüm 6-9'u da gerekir: denklik bağıntıları, bölünebilme, asallar ve denklikler. Birçok okur T1 Temel Sayı Teorisi kitabını da okumuştur. Bu kitap ona dayanmaz, ama onunla nerede buluştuğunu söyler. Önce @sec:a4-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten A3, A2 ya da F1 kısmının adını verir; böylece yanlış bir cevap başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 
@@ -67,15 +67,15 @@ $\mathbb{Z}/n$, A3'teki gibi $n$ modülündeki tam sayılar halkasıdır ve $\ma
 
 ## Dört kesim
 
-Kesim I, Bölüm 1 ile 3 arası, dili verir: halkalar ve örnekleri, idealler ve homomorfizmalar, izomorfizma teoremleriyle bölüm halkaları, asal ve maksimal idealler, tamlık bölgeleri ve kesirler cisimleri. Kesim II, Bölüm 4 ile 7 arası, çarpanlama hakkındadır. Öklid bölgelerini, esas ideal bölgelerini ve tek türlü çarpanlama bölgelerini karşılaştırır, Gauss lemmasını ispatlar, indirgenemez polinomlar için testler verir ve halkalar için Çin kalan teoremini ispatlar. Kesim III, Bölüm 8 ile 10 arası, modülleri ve homomorfizmalarını verir, bir esas ideal bölgesi üzerinde yapı teoremini Smith normal biçimiyle ispatlar ve A2'nin kanonik biçimlerini ondan elde eder. Kesim IV, Bölüm 11, zincir koşullarını ve Hilbert taban teoremini verir; değişmeli cebirin başlangıcıdır.
+Kesim I, Bölüm 1-3, dili verir: halkalar ve örnekleri, idealler ve homomorfizmalar, izomorfizma teoremleriyle bölüm halkaları, asal ve maksimal idealler, tamlık bölgeleri ve kesirler cisimleri. Kesim II, Bölüm 4-7, çarpanlama hakkındadır. Öklid bölgelerini, esas ideal bölgelerini ve tek türlü çarpanlama bölgelerini karşılaştırır, Gauss lemmasını ispatlar, indirgenemez polinomlar için testler verir ve halkalar için Çin kalan teoremini ispatlar. Kesim III, Bölüm 8-10, modülleri ve homomorfizmalarını verir, bir esas ideal bölgesi üzerinde yapı teoremini Smith normal biçimiyle ispatlar ve A2'nin kanonik biçimlerini ondan elde eder. Kesim IV, Bölüm 11, zincir koşullarını ve Hilbert taban teoremini verir; değişmeli cebirin başlangıcıdır.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
-- Bir dönemlik çekirdek yol: Bölüm 1 ile 5 arası, Kısım 6.1 ile 6.3 arası, Bölüm 7 ve Bölüm 8 ile 9.
-- A5 Galois Teorisi'ne giden yol: Bölüm 1 ile 6 arası.
+- Bir dönemlik çekirdek yol: Bölüm 1-5, Kısım 6.1-6.3, Bölüm 7 ve Bölüm 8-9.
+- A5 Galois Teorisi'ne giden yol: Bölüm 1-6.
 - A6 Modüller'e giden yol: Bölüm 1, 2, 4, 8, 9 ve 11.
 - Doğrusal cebir yolu: Bölüm 1, 2, 4, 8, 9 ve 10.
-- Sayı teorisi yolu: Bölüm 1 ile 4 arası, Bölüm 7 ve Kısım 11.6.
-- Hesaplama yolu: Kısım 2.6, 4.3, 6.4 ile 6.6 arası, 7.5, 9.3 ve 11.4, Go programlarıyla birlikte.
+- Sayı teorisi yolu: Bölüm 1-4, Bölüm 7 ve Kısım 11.6.
+- Hesaplama yolu: Kısım 2.6, 4.3, 6.4-6.6, 7.5, 9.3 ve 11.4, Go programlarıyla birlikte.

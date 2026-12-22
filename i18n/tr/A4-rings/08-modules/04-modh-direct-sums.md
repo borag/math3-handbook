@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Dış direkt toplamlar
 
 ::: definition def:modh-direct-sum (Modüllerin direkt toplamı)
-$M_1, \dots, M_k$ birer $R$-modül olsun. $m_i \in M_i$ olmak üzere $(m_1, \dots, m_k)$ dizilimlerinin kümesine, toplama ve skalerle çarpma bileşen bileşen yapılmak üzere, **modüllerin direkt toplamı** (direct sum of modules) denir ve bu küme $M_1 \oplus \dots \oplus M_k$ ile gösterilir.
+$M_1, \dots, M_k$ birer $R$-modül olsun. $m_i \in M_i$ olmak üzere $(m_1, \dots, m_k)$ demetlerinin kümesine, toplama ve skalerle çarpma bileşen bileşen yapılmak üzere, **modüllerin direkt toplamı** (direct sum of modules) denir ve bu küme $M_1 \oplus \dots \oplus M_k$ ile gösterilir.
 :::
 
 ::: lean def:modh-direct-sum
@@ -19,7 +19,7 @@ Aksiyomlar bileşen bileşen geçerlidir. $R^n$ modülü, $R$'nin $n$ kopyasın�
 $$ \iota_1(m) = (m, 0), \quad \iota_2(n) = (0, n), \quad p_1(m, n) = m, \quad p_2(m, n) = n $$
 dönüşümleri birer homomorfizmadır ve $p_1 \iota_1 = \mathrm{id}$, $p_2 \iota_2 = \mathrm{id}$ ve $\iota_1 p_1 + \iota_2 p_2 = \mathrm{id}$ olur.
 
-Sonsuz bir $(M_i)_{i \in I}$ ailesi için iki yapı vardır. *Direkt çarpım* $\prod_i M_i$, bütün $(m_i)_{i \in I}$ ailelerinin kümesidir. Direkt toplam $\bigoplus_i M_i$ ise yalnızca sonlu sayıda $m_i \neq 0$ olan ailelerin alt modülüdür. Sonlu bir aile için ikisi aynıdır. $R[x]$ polinom modülü, $R$'nin sayılabilir sonsuz kopyasının direkt toplamıdır: $x$'in her kuvveti için bir kopya vardır. $R[[x]]$ kuvvet serileri modülü ise direkt çarpımdır.
+Sonsuz bir $(M_i)_{i \in I}$ ailesi için iki yapı vardır. *Direkt çarpım* $\prod_i M_i$, bütün $(m_i)_{i \in I}$ ailelerinin kümesidir. Direkt toplam $\bigoplus_i M_i$ ise yalnızca sonlu sayıda $m_i \neq 0$ olan ailelerden oluşan alt modüldür. Sonlu bir aile için ikisi aynıdır. $R[x]$ polinom modülü, $R$'nin sayılabilir sonsuz sayıdaki kopyasının direkt toplamıdır: $x$'in her kuvveti için bir kopya vardır. $R[[x]]$ kuvvet serileri modülü ise direkt çarpımdır.
 
 ## İç direkt toplamlar
 
@@ -52,7 +52,7 @@ Bir cisim üzerinde her alt uzayın bir tümleyeni vardır (A2, Bölüm 4). Bir 
 
 ::: example ex:modh-not-summand (Tümleyeni olmayan alt modüller)
 1. $\mathbb{Z}$'nin $2\mathbb{Z}$ alt modülünün tümleyeni yoktur. $2\mathbb{Z} \neq \mathbb{Z}$ olduğu için bir tümleyen $K$ sıfırdan farklı bir alt grup olurdu, yani $K = k\mathbb{Z}$ ve $k \neq 0$ olurdu. O zaman $2k \in 2\mathbb{Z} \cap K$ ve $2k \neq 0$ olur.
-2. $\mathbb{Z}/4$'ün $\{0, 2\}$ alt modülünün tümleyeni yoktur. $\mathbb{Z}/4$'ün tek alt modülleri $0$, $\{0, 2\}$ ve $\mathbb{Z}/4$'tür. Bunların hiçbiri $\{0, 2\}$ ile kesişimi $0$ olacak ve toplamı $\mathbb{Z}/4$ verecek biçimde değildir.
+2. $\mathbb{Z}/4$'ün $\{0, 2\}$ alt modülünün tümleyeni yoktur. $\mathbb{Z}/4$'ün yalnızca üç alt modülü vardır: $0$, $\{0, 2\}$ ve $\mathbb{Z}/4$. Bunların hiçbiri $\{0, 2\}$ ile kesişimi $0$ olacak ve toplamı $\mathbb{Z}/4$ verecek biçimde değildir.
 :::
 
 Sıradaki önerme, bir direkt toplam terimini, kendi üzerine giden bir dönüşümle tanır.

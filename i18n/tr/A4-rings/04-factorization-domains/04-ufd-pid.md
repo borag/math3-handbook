@@ -31,7 +31,7 @@ Demek ki $\mathbb{Z}$, $F[x]$ ve $\mathbb{Z}[i]$ esas ideal bölgeleridir. Her i
 ::: example ex:ufd-not-pid (PID olmayan üç tamlık bölgesi)
 1. $\mathbb{Z}[x]$ içinde $(2, x)$ ideali esas değildir (@exr:rquo-2x-not-principal).
 2. Bir $F$ cismi üzerinde $F[x, y]$ içinde $(x, y)$ ideali esas değildir. Bir üreteç $x$'i ve $y$'yi bölerdi, bu yüzden sıfırdan farklı bir sabit olurdu ve ideal $1$'i içerirdi. Ama $(x, y)$ içindeki her elemanın sabit terimi $0$'dır.
-3. $\mathbb{Z}[\sqrt{-5}]$ içinde $P = (2, 1 + \sqrt{-5})$ ideali esas değildir. $P = (d)$ olsaydı $d$, $2$'yi ve $1 + \sqrt{-5}$'i bölerdi. Bu durumda $N(d)$, 4'ü ve 6'yı böler ve $N(d)$ 1 ya da 2 olur. Hiçbir elemanın normu 2 değildir, bu yüzden $d = \pm 1$ olur ve $P$ bütün halka olur. Ama $a + b\sqrt{-5} \mapsto \overline{a + b}$ dönüşümü, $\mathbb{F}_2$ üzerine örten bir halka homomorfizmasıdır ve $2$ ile $1 + \sqrt{-5}$ elemanlarını $\bar 0$'a, $1$'i $\bar 1$'e gönderir. Yani $1 \notin P$.
+3. $\mathbb{Z}[\sqrt{-5}]$ içinde $P = (2, 1 + \sqrt{-5})$ ideali esas değildir. $P = (d)$ olsaydı $d$, $2$'yi ve $1 + \sqrt{-5}$'i bölerdi. Bu durumda $N(d)$, 4'ü ve 6'yı böler ve $N(d)$ 1 ya da 2 olur. Hiçbir elemanın normu 2 değildir, bu yüzden $d = \pm 1$ olur ve $P$ bütün halka olur. Ama $a + b\sqrt{-5} \mapsto \overline{a + b}$ dönüşümü, $\mathbb{F}_2$'ye giden örten bir halka homomorfizmasıdır ve $2$ ile $1 + \sqrt{-5}$ elemanlarını $\bar 0$'a, $1$'i $\bar 1$'e gönderir. Yani $1 \notin P$.
 :::
 
 Bu örneğin 3. maddesindeki dönüşüm bir homomorfizmadır, çünkü $\sqrt{-5}$, $\bar 1$'e gider ve $(\sqrt{-5})^2 = -5$, $\bar 1 = \bar 1^2$'ye gider. @sec:ufd-failure kısmı $P$ idealine geri döner.
@@ -85,7 +85,7 @@ Bu sonuç @prop:rquo-irreducible-maximal ile uyuşur. O önerme, $F[x]/(f)$'nin 
 
 ## Öklid fonksiyonu olmayan bir PID
 
-Her PID Öklid bölgesi değildir. Standart örnek şu halkadır:
+Her PID'nin Öklid bölgesi olduğu doğru değildir. Standart örnek şu halkadır:
 $$ \mathbb{Z}\Bigl[\tfrac{1 + \sqrt{-19}}{2}\Bigr] = \Bigl\{ a + b \, \tfrac{1 + \sqrt{-19}}{2} : a, b \in \mathbb{Z} \Bigr\} . $$
 Motzkin 1949'da bu halkanın hiç Öklid fonksiyonu olmadığını gösterdi [@motzkin1949]. Her idealinin esas olduğunu ispatlamak için kalanlı bölmeden daha zayıf bir ölçüt gerekir. Campoli her iki olgunun kısa bir ispatını verir [@campoli1988] ve @exr:ufd-motzkin, Motzkin'in argümanını izler. Sonucu söyleriz ama kullanmayız.
 

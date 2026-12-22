@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bölüm 5, $\mathbb{Z}[x]$ ve $\mathbb{Q}[x]$ halkalarında tek türlü çarpanlama olduğunu ispatladı ve Gauss lemması bu iki halkayı birbirine bağlar. Ama ispat, çarpanların nasıl bulunacağını ya da verilen bir polinomun hiç çarpanı olmadığının nasıl gösterileceğini söylemez. Derecesi 4 ve 5 olan şu üç polinoma bakın:
 $$ x^4 + 4 , \qquad x^4 + 1 , \qquad x^5 - x - 1 . $$
-Hiçbirinin rasyonel kökü yoktur. Yine de birincisi çarpanlarına ayrılır: $x^4 + 4 = (x^2 + 2x + 2)(x^2 - 2x + 2)$. Diğer ikisi $\mathbb{Q}$ üzerinde indirgenemezdir, ama her biri için ayrı bir kanıt gerekir. Bu bölüm kanıtları bir testler kümesinde toplar (@fig:irrt-opening).
+Hiçbirinin rasyonel kökü yoktur. Yine de birincisi çarpanlarına ayrılır: $x^4 + 4 = (x^2 + 2x + 2)(x^2 - 2x + 2)$. Diğer ikisi $\mathbb{Q}$ üzerinde indirgenemezdir, ama her biri için ayrı bir argüman gerekir. Bu bölüm bu argümanları bir testler kümesinde toplar (@fig:irrt-opening).
 
 ::: figure fig:irrt-opening {fig=a4-irrt-opening width=0.95}
 $\mathbb{Z}[x]$ içindeki ilkel bir $f$ polinomu için bu bölümün testlerinin bir şeması. Solda: yukarıdan başlayan sorular. Derecesi 2 ve 3 olan polinomlar için yalnızca kök aramak yeter. Sonra küçük asallar modülünde indirgeme gelir, sonra $x \mapsto x + a$ kaydırmasından sonra Eisenstein ölçütü, en sonda da çarpanların tam bir araması. Sağda: üç örnek polinomun her birinin cevabını hangi adımda aldığı.

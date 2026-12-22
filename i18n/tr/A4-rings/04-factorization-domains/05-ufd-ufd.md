@@ -13,7 +13,7 @@ Aritmetiğin temel teoremi (@thm:fundamental-theorem-arithmetic) iki kısımdan 
 ::: definition def:ufd-ufd (Tek türlü çarpanlama bölgesi)
 Aşağıdaki iki özelliği olan bir $R$ tamlık bölgesine **tek türlü çarpanlama bölgesi** (unique factorization domain) ya da kısaca UFD denir.
 
-1. $R$'nin tersinir olmayan her sıfırdan farklı $a$ elemanı, indirgenemez elemanların bir çarpımıdır: $a = p_1 p_2 \cdots p_n$.
+1. $R$'nin sıfırdan farklı ve tersinir olmayan her $a$ elemanı, indirgenemez elemanların bir çarpımıdır: $a = p_1 p_2 \cdots p_n$.
 2. Ayrıca $q_j$'ler indirgenemez olmak üzere $a = q_1 q_2 \cdots q_m$ ise $m = n$ olur ve $q_j$'lerin sırası değiştirildikten sonra her $i$ için $q_i \sim p_i$ olur.
 :::
 
@@ -35,7 +35,7 @@ Bir UFD'de her indirgenemez eleman asaldır.
 :::
 
 ::: proof
-$p$ indirgenemez olsun ve $p \mid ab$ olsun, yani $ab = pc$. $a = 0$ ya da $b = 0$ ise $p$ onu böler. $a$ tersinirse $p \mid b = a^{-1}pc$ olur ve $b$ tersinir olduğunda durum aynıdır. Aksi hâlde $a$, $b$ ve $c$'yi indirgenemezlere çarpanlarına ayırın ($c$ tersinirse çarpan yoktur). O zaman, bir tersinir çarpan farkıyla, şu eşitlik elde edilir:
+$p$ indirgenemez olsun ve $p \mid ab$ olsun, yani $ab = pc$. $a = 0$ ya da $b = 0$ ise $p$ onu böler. $a$ tersinirse $p \mid b = a^{-1}pc$ olur ve $b$ tersinir olduğunda durum aynıdır. Aksi hâlde $a$, $b$ ve $c$'yi indirgenemez çarpanlarına ayırın ($c$ tersinirse çarpan yoktur). O zaman, bir tersinir çarpan farkıyla, şu eşitlik elde edilir:
 $$ (a_1 \cdots a_r)(b_1 \cdots b_s) = p \, (c_1 \cdots c_t) , $$
 bu tersinir çarpanı indirgenemezlerden birinin içine katarız. İki taraf da $ab$'nin çarpanlamasıdır, bu yüzden $p$, bir $a_i$'nin ya da bir $b_j$'nin ilişkili elemanıdır. O zaman $p$, $a$'yı ya da $b$'yi böler.
 :::
@@ -44,7 +44,7 @@ bu tersinir çarpanı indirgenemezlerden birinin içine katarız. İki taraf da 
 :::
 
 ::: proposition prop:ufd-prime-criterion (Tek türlü çarpanlama için bir test)
-$R$, tersinir olmayan her sıfırdan farklı elemanın indirgenemez elemanların çarpımı olduğu ve her indirgenemez elemanın asal olduğu bir tamlık bölgesi olsun. O zaman $R$ bir UFD'dir.
+$R$, sıfırdan farklı ve tersinir olmayan her elemanın indirgenemez elemanların çarpımı olduğu ve her indirgenemez elemanın asal olduğu bir tamlık bölgesi olsun. O zaman $R$ bir UFD'dir.
 :::
 
 ::: proof
@@ -88,7 +88,7 @@ Her esas ideal bölgesi bir tek türlü çarpanlama bölgesidir.
 :::
 
 ::: proof
-Önce, tersinir olmayan her sıfırdan farklı $a$ elemanı indirgenemezlerin çarpımıdır. $a_0$, böyle bir çarpım olmayan, tersinir olmayan sıfırdan farklı bir eleman olsun. O zaman $a_0$ indirgenemez değildir, yani $b$ ve $c$ tersinir olmamak üzere $a_0 = bc$ olur. $b$ ve $c$'nin ikisi de indirgenemezlerin çarpımı olsaydı, $a_0$ da öyle olurdu. Bu yüzden bunlardan biri, ona $a_1$ diyelim, öyle değildir. O zaman $(a_0) \subseteq (a_1)$ olur ve bu kapsama kesindir: $(a_0) = (a_1)$ olsaydı @prop:ufd-associates-ideal gereğince $a_0 \sim a_1$ olurdu ve öbür çarpan tersinir olurdu. $a_0$ yerine $a_1$ ile aynısını tekrarlayın ve böyle devam edin. Bu, hiç durmayan bir $(a_0) \subsetneq (a_1) \subsetneq (a_2) \subsetneq \cdots$ zinciri verir ve bu, @lem:ufd-ascending-principal ile çelişir.
+Önce, sıfırdan farklı ve tersinir olmayan her $a$ elemanı indirgenemezlerin çarpımıdır. $a_0$, böyle bir çarpım olmayan, tersinir olmayan sıfırdan farklı bir eleman olsun. O zaman $a_0$ indirgenemez değildir, yani $b$ ve $c$ tersinir olmamak üzere $a_0 = bc$ olur. $b$ ve $c$'nin ikisi de indirgenemezlerin çarpımı olsaydı, $a_0$ da öyle olurdu. Bu yüzden bunlardan biri, ona $a_1$ diyelim, öyle değildir. O zaman $(a_0) \subseteq (a_1)$ olur ve bu kapsama hastır: $(a_0) = (a_1)$ olsaydı @prop:ufd-associates-ideal gereğince $a_0 \sim a_1$ olurdu ve öbür çarpan tersinir olurdu. $a_0$ yerine $a_1$ ile aynısını tekrarlayın ve böyle devam edin. Bu, hiç durmayan bir $(a_0) \subsetneq (a_1) \subsetneq (a_2) \subsetneq \cdots$ zinciri verir ve bu, @lem:ufd-ascending-principal ile çelişir.
 
 İkinci olarak, her indirgenemez eleman @prop:ufd-pid-irreducible-maximal gereğince asaldır. Böylece @prop:ufd-prime-criterion gereğince $R$ bir UFD'dir.
 :::
@@ -106,7 +106,7 @@ Her kapsama kesindir. $\mathbb{Z}$ halkası bir Öklid bölgesidir ve cisim değ
 
 ::: check chk:ufd-ufd
 1. $\mathbb{Z}$'de $-360$ sayısının çarpanlamasını $u \, p_1^{e_1} \cdots p_k^{e_k}$ biçiminde yazın.
-2. $x^4 - 1$ polinomunu $\mathbb{Q}[x]$, $\mathbb{R}[x]$ ve $\mathbb{C}[x]$ içinde indirgenemezlere çarpanlarına ayırın.
+2. $x^4 - 1$ polinomunu $\mathbb{Q}[x]$, $\mathbb{R}[x]$ ve $\mathbb{C}[x]$ içinde indirgenemez çarpanlarına ayırın.
 3. $\mathbb{Z}$'de $(72)$ ile başlayan, $\mathbb{Z}$ ile biten ve olabildiğince çok adımı olan bir esas ideal zinciri bulun.
 4. Üsleri kullanarak $\mathbb{Q}[x]$'te $\gcd(x^3 - x, x^3 + x^2)$ değerini bulun.
 :::

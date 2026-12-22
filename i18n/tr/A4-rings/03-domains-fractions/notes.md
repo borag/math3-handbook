@@ -18,7 +18,7 @@ Steinitz, 1910'da cisimlerin ilk soyut teorisini yazdı [@steinitz1910]. Karakte
 
 ## Buradan nereye
 
-Bölüm 4, bir tamlık bölgesindeki bir elemanın asallara yalnızca tek yoldan ne zaman çarpanlarına ayrıldığını sorar. Norm ve `quadint` paketini kullanarak $\mathbb{Z}[i]$ halkasında tek türlü çarpanlamanın olduğunu, $\mathbb{Z}[\sqrt{-5}]$ halkasında ise olmadığını gösterir. Bölüm 5, $R[x]$ ile $(\operatorname{Frac} R)[x]$ içindeki çarpanlamaları karşılaştıran Gauss lemmasını ispatlar. Böylece bu bölümdeki kesirler cismi, bir problemi $\mathbb{Z}[x]$ halkasından $\mathbb{Q}[x]$ halkasına taşıyan araçtır.
+Bölüm 4, bir tamlık bölgesindeki bir elemanın ne zaman yalnızca tek bir biçimde asal çarpanlara ayrıldığını sorar. Norm ve `quadint` paketini kullanarak $\mathbb{Z}[i]$ halkasında tek türlü çarpanlamanın olduğunu, $\mathbb{Z}[\sqrt{-5}]$ halkasında ise olmadığını gösterir. Bölüm 5, $R[x]$ ile $(\operatorname{Frac} R)[x]$ içindeki çarpanlamaları karşılaştıran Gauss lemmasını ispatlar. Böylece bu bölümdeki kesirler cismi, bir problemi $\mathbb{Z}[x]$ halkasından $\mathbb{Q}[x]$ halkasına taşıyan araçtır.
 
 Frobenius dönüşümü A5'te geri döner. Orada her sonlu cismin bir otomorfizmasıdır ve $\mathbb{F}_{p^n}$ cisminin $\mathbb{F}_p$ üzerindeki Galois grubunu üretir. @sec:idom-localization içindeki kesirler halkaları, A7'de bütün değişmeli halkalar ve modüller için geliştirilen yerelleştirmenin başlangıcıdır.
 

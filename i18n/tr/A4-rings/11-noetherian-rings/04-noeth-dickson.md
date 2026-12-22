@@ -54,7 +54,7 @@ $F[x, y]$ halkasının bir tek terimli idealinin tek terimlileri, $\mathbb{N}^2$
 
 Bu ispat taban teoremini kullanır. Dickson lemmasının, $n$ üzerinde tümevarıma dayanan ve hiç halka kullanmayan doğrudan bir ispatı da vardır (@exr:noeth-dickson-induction). Doğrudan ispatla, bu kısmın sonundaki argüman, bir cisim üzerinde taban teoreminin ikinci bir ispatını verir.
 
-Teoremin 2. maddesi, $\mathbb{N}^n$ içinde sonsuz antizincir ve sonsuz kesin azalan zincir olmadığını söyler: bu özelliğe sahip bir sıralamaya *iyi yarı sıralama* denir. Sonlu bir dizi böyle bir çiftten kaçınabilir. $\mathbb{N}^2$ içinde $(k, 10 - k)$ olan $11$ vektör bir antizincir oluşturur. Ama sonsuz bir dizi kaçınamaz ve @fig:noeth-dickson içindeki resim, çift ortaya çıkana kadar bir diziyi izler.
+Teoremin 2. maddesi, $\mathbb{N}^n$ içinde sonsuz antizincir ve sonsuz kesin azalan zincir olmadığını söyler: bu özelliğe sahip bir sıralamaya *iyi yarı sıralama* denir. Sonlu bir dizi böyle bir çiftten kaçınabilir. $\mathbb{N}^2$ içinde $(k, 10 - k)$ biçimindeki $11$ vektör bir antizincir oluşturur. Ama sonsuz bir dizi kaçınamaz ve @fig:noeth-dickson içindeki resim, çift ortaya çıkana kadar bir diziyi izler.
 
 ::: figure fig:noeth-dickson {fig=a4-noeth-dickson width=0.6}
 $\mathbb{N}^2$ içinde $(1, 6), (2, 4), (4, 3), (5, 1), (0, 7), (7, 0), (3, 5)$ dizisi. Her nokta dizideki yeriyle numaralanmıştır ve boyalı bölge, ilk altı noktadan birinin üstünde kalan vektörleri içerir. Yedinci nokta $(3, 5)$ bölgeye düşen ilk noktadır: ikinci nokta $(2, 4)$'ün üstündedir, dolayısıyla $x^2 y^4$, $x^3 y^5$ tek terimlisini böler.
@@ -114,7 +114,7 @@ $I$, $F[x_1, \dots, x_n]$ halkasının bir tek terimli ideali olsun. $I$ idealin
 :::
 
 ::: proof
-Bütün tek terimlilerin sınıfları bölüm uzayını gerer ve $I$ içindeki bir tek terimlinin sınıfı $0$'dır. Yani standart tek terimlilerin sınıfları gerer. Standart tek terimliler üzerinde sonlu bir toplam olan $\sum c_\beta x^\beta \in I$ olsun. @lem:noeth-monomial-membership gereğince $c_\beta \neq 0$ olan her $c_\beta x^\beta$ terimi $I$ içindedir, ama $x^\beta \notin I$. Yani her $c_\beta$ sıfırdır ve sınıflar doğrusal bağımsızdır.
+Bütün tek terimlilerin sınıfları bölüm uzayını gerer ve $I$ içindeki bir tek terimlinin sınıfı $0$'dır. Yani standart tek terimlilerin sınıfları da bölüm uzayını gerer. Standart tek terimliler üzerinde sonlu bir toplam olan $\sum c_\beta x^\beta \in I$ olsun. @lem:noeth-monomial-membership gereğince $c_\beta \neq 0$ olan her $c_\beta x^\beta$ terimi $I$ içindedir, ama $x^\beta \notin I$. Yani her $c_\beta$ sıfırdır ve sınıflar doğrusal bağımsızdır.
 
 Her $i$ için $x_i^{b_i} \in I$ ise, bir $x^\beta$ standart tek terimlisi için her $i$ için $\beta_i < b_i$ olur. Bunlardan en çok $b_1 b_2 \cdots b_n$ tane vardır. $x_i$ değişkeninin hiçbir kuvveti $I$ içinde değilse, $1, x_i, x_i^2, \dots$ sonsuz sayıda standart tek terimlidir.
 :::
@@ -209,7 +209,7 @@ func DicksonPair(seq []Monomial) (i, j int, ok bool) {
 
 ## Taban teoreminin ikinci bir ispatı
 
-Tek terimlileri sıraladığımızda baş terimler birçok değişkende de işe yarar. *Sözlük sırası*, $\alpha - \beta$ farkının ilk sıfırdan farklı bileşeni pozitifse $x^\alpha > x^\beta$ koyar. Yani $F[x, y]$ içinde $x > y^{100}$ ve $x^2 y > x^2 > x y^5$ olur. Bu sıralama tamdır ve $x^\alpha > x^\beta$ ise $x^{\alpha + \gamma} > x^{\beta + \gamma}$ olur. Aynı zamanda bir iyi sıralamadır: boş olmayan bir vektör kümesinde ilk bileşeni en küçük olanları, bunlar arasında ikinci bileşeni en küçük olanları alın ve böyle sürdürün. $f \neq 0$ polinomunun *baş terimi*, en büyük tek terimliye sahip terimidir ve bu tek terimliye $\mathrm{LM}(f)$ diyoruz.
+Tek terimlileri sıraladığımızda baş terimler birçok değişkende de işe yarar. *Sözlük sırası*, $\alpha - \beta$ farkının ilk sıfırdan farklı bileşeni pozitifse $x^\alpha > x^\beta$ sayar. Yani $F[x, y]$ içinde $x > y^{100}$ ve $x^2 y > x^2 > x y^5$ olur. Bu sıralama tamdır ve $x^\alpha > x^\beta$ ise $x^{\alpha + \gamma} > x^{\beta + \gamma}$ olur. Aynı zamanda bir iyi sıralamadır: boş olmayan bir vektör kümesinde ilk bileşeni en küçük olanları, bunlar arasında ikinci bileşeni en küçük olanları alın ve böyle sürdürün. $f \neq 0$ polinomunun *baş terimi*, en büyük tek terimliye sahip terimidir ve bu tek terimliye $\mathrm{LM}(f)$ diyoruz.
 
 ::: proposition prop:noeth-leading-terms (Baş tek terimliler ve üreteçler)
 $I$, $F[x_1, \dots, x_n]$ halkasının sıfırdan farklı bir ideali olsun ve $\mathrm{LM}(I)$, $I$ içindeki sıfırdan farklı $f$ için $\mathrm{LM}(f)$ tek terimlilerinin ürettiği tek terimli ideal olsun. $g_1, \dots, g_k \in I$ ise ve $\mathrm{LM}(g_j)$ tek terimlileri $\mathrm{LM}(I)$ idealini üretiyorsa, $I = (g_1, \dots, g_k)$ olur.
@@ -224,5 +224,5 @@ $I$, $F[x_1, \dots, x_n]$ halkasının sıfırdan farklı bir ideali olsun ve $\
 ::: check chk:noeth-dickson
 1. $x^3 y^2 - x y^5$ polinomu $(x^2 y, y^4)$ içinde midir? $x^3 y^2 - x y^3$ polinomu içinde midir?
 2. $(x^4, x^2 y, x^3 y^2, y^3, x y^3)$ idealinin minimal üreteçlerini ve standart tek terimlilerinin sayısını bulun.
-3. $F[x, y]$ içindeki $y^3$, $x y$, $x^2$ ve $x y^4$ tek terimlilerini sözlük sırasına göre dizin.
+3. $F[x, y]$ içindeki $y^3$, $x y$, $x^2$ ve $x y^4$ tek terimlilerini sözlük sırasına göre sıralayın.
 :::

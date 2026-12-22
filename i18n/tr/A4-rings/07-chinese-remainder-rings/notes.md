@@ -12,7 +12,7 @@ Bu türden bilinen en eski problem, Sunzi'nin matematik el kitabı olan Sunzi Su
 
 Qin Jiushao, 1247 tarihli Dokuz Bölümde Matematik İnceleme adlı eserinde genel bir yöntem verdi. İnceleme kalan problemiyle başlar. Qin önce ikişer ikişer aralarında asal olmayan modülleri, aynı çözümlere sahip ve ikişer ikişer aralarında asal olan modüllerle değiştirdi. Bunun bir örneği @exr:rcrt-qin alıştırmasındadır [@oconnor2003qj; @knuth1997, Kısım 4.3.2]. Avrupa'da Gauss, birinci dereceden denklikleri ve bunların sistemlerini *Disquisitiones Arithmeticae* eserinin 2. kısmında ele aldı [@gauss1801].
 
-İdealler için biçim, yirminci yüzyılın soyut halkalarıyla birlikte geldi. Garner 1959'da, sayıların birkaç modüle bölümünden kalanlarıyla hesap yapmayı önerdi ve sonucu geri dönüştürmenin bir yolunu verdi [@garner1959]. Çok modüllü yöntemler bugün bilgisayar cebirinde, polinomların çarpımları, determinantları ve en büyük ortak bölenleri için standarttır [@knuth1997, Kısım 4.3.2].
+İdealler için biçim, yirminci yüzyılın soyut halkalarıyla birlikte geldi. Garner 1959'da, sayıların birkaç modüle bölümünden kalanlarıyla hesap yapmayı önerdi ve sonucu geri dönüştürmenin bir yolunu verdi [@garner1959]. Çok modüllü yöntemler bugün bilgisayar cebirinde, çarpımlar, determinantlar ve polinomların en büyük ortak bölenleri için standarttır [@knuth1997, Kısım 4.3.2].
 
 ## Buradan nereye
 

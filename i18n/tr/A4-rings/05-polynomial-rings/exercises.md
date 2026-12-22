@@ -33,7 +33,7 @@ $(\mathbb{Z}/4)[x]$ içinde çalışın.
 
 1. $1 + 2x$ polinomunun tersinir olduğunu gösterin ve tersini bulun.
 2. $a_0 \in \{1, 3\}$ ve $a_1, a_2 \in \{0, 2\}$ olan her $a_0 + a_1 x + a_2 x^2$ polinomunun tersinir olduğunu gösterin. Bu, derecesi en çok $2$ olan kaç tersinir polinom verir?
-3. Bunun @prop:pring-units ile çelişmediğini açıklayın.
+3. Bunun neden @prop:pring-units ile çelişmediğini açıklayın.
 :::
 
 ::: exercise exr:pring-roots-z15 {level=2}
@@ -52,7 +52,7 @@ $(\mathbb{Z}/4)[x]$ içinde çalışın.
 $x^4 + 1$ polinomunun $\mathbb{Z}[x]$ içinde ve $\mathbb{Q}[x]$ içinde indirgenemez olduğunu gösterin.
 
 1. Rasyonel kökünün olmadığını gösterin.
-2. $\mathbb{Q}$ üzerinde iki ikinci dereceden polinoma çarpanlara ayırmayı, $a, b, c, d$ tam sayılar olmak üzere $(x^2 + ax + b)(x^2 + cx + d)$ biçimindeki bir çarpanlara ayırmaya indirmek için @prop:pring-irreducible-over-fraction-field önermesini kullanın.
+2. $\mathbb{Q}$ üzerinde ikinci dereceden iki polinoma ayrılışı, $a, b, c, d$ tam sayılar olmak üzere $(x^2 + ax + b)(x^2 + cx + d)$ biçimindeki bir çarpanlara ayrılışa indirmek için @prop:pring-irreducible-over-fraction-field önermesini kullanın.
 3. Katsayıları karşılaştırın ve denklemleri sağlayan tam sayıların olmadığını gösterin.
 :::
 
@@ -120,7 +120,7 @@ Gauss, *Disquisitiones Arithmeticae* kitabının 43. maddesinde, bir $p$ asalı 
 @alg:pring-content ve @alg:pring-rational-roots algoritmalarının `zpoly` paketini kullanın.
 
 1. Derecesi en çok $6$ olan ve katsayıları $-20$ ile $20$ arasında olan 1000 rastgele polinom ikilisi alın. Her ikili için $\operatorname{cont}(fg) = \operatorname{cont}(f) \operatorname{cont}(g)$ eşitliğini kontrol edin.
-2. Katsayıları $-N$ ile $N$ arasında olan derecesi $4$ olan rastgele bir polinomun ne sıklıkla ilkel olduğunu $N = 10$, $100$ ve $1000$ için sayın. Sayımları, beş rastgele tam sayının ortak asal çarpanı olmama olasılığına yakın olan $0.964$ ile karşılaştırın.
+2. Derecesi $4$ olan ve katsayıları $-N$ ile $N$ arasında olan rastgele bir polinomun ne sıklıkla ilkel olduğunu $N = 10$, $100$ ve $1000$ için sayın. Sayımları, beş rastgele tam sayının ortak asal çarpanı olmama olasılığına yakın olan $0.964$ ile karşılaştırın.
 3. $\prod_{k=1}^{8} (kx - (k + 1))$ polinomunun bütün rasyonel köklerini bulun ve aramanın süresini ölçün.
 :::
 

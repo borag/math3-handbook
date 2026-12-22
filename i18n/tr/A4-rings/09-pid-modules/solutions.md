@@ -73,7 +73,7 @@ reviewed_by: ""
 
 ::: solution exr:snf-z4-z6-z9
 1. Asal kuvvetler $4$, sonra $2$ ve $3$, sonra $9$'dur. Böylece elemanter bölenler $2, 4, 3, 9$'dur ve değişmez çarpanlar $2 \cdot 3 = 6$ ve $4 \cdot 9 = 36$'dır.
-2. $\mathbb{Z}/12 \oplus \mathbb{Z}/18$ grubunun elemanter bölenleri $4, 3, 2, 9$'dur, yani aynı liste. Bu yüzden gruplar @thm:snf-uniqueness gereğince izomorfdur.
+2. $\mathbb{Z}/12 \oplus \mathbb{Z}/18$ grubunun elemanter bölenleri $4, 3, 2, 9$'dur, yani aynı liste. Bu yüzden gruplar @thm:snf-uniqueness gereğince izomorftur.
 :::
 
 ::: solution exr:snf-order-60
@@ -138,8 +138,8 @@ matrisi uygundur: üçüncü satır boyunca kofaktör açılımı $\det = -(6 - 
 
 ::: solution exr:snf-sublattice-count
 1. $\mathbb{Z}^2 / N \cong \mathbb{Z}/n$ ise, bölüm dönüşümü ve ardından izomorfizma, çekirdeği $N$ olan örten bir dönüşümdür. Tersine, çekirdeği $N$ olan örten bir $f$, $\mathbb{Z}^2 / N \cong \mathbb{Z}/n$ verir. $f$ ve $g$, çekirdekleri aynı $N$ olan örten dönüşümler ise $\bar f, \bar g: \mathbb{Z}^2/N \to \mathbb{Z}/n$ izomorfizmalarını üretirler ve $\alpha = \bar g \circ \bar f^{-1}$ otomorfizmasıyla $g = \alpha \circ f$ olur. $f$ örten olduğundan farklı $\alpha$'lar farklı $\alpha \circ f$ verir.
-2. Bir $f$ homomorfizması $(f(e_1), f(e_2)) = (x, y) \in (\mathbb{Z}/n)^2$ ile belirlenir ve $x$ ile $y$, $\mathbb{Z}/n$'yi ürettiğinde, yani $\gcd(x, y, n) = 1$ olduğunda örtendir. Çin kalan teoremi gereğince sayı $n$'de çarpımsaldır. $n = p^k$ için ikililer ikisi birden $p$'nin katı olmamalıdır, bu da $p^{2k} - p^{2k - 2} = p^{2k}(1 - 1/p^2)$ ikili bırakır.
-3. $\mathbb{Z}/n$'nin her tersinir elemanı için bir tane olmak üzere $\varphi(n) = n \prod_{p \mid n} (1 - 1/p)$ otomorfizması vardır. Her alt grup tam olarak $\varphi(n)$ örten dönüşümün çekirdeğidir, bu yüzden sayı $n^2 \prod (1 - 1/p^2) / (n \prod (1 - 1/p)) = n \prod_{p \mid n} (1 + 1/p)$'dir. $n = 4$ için bu $4 \cdot 3/2 = 6$'dır; bunlar @ex:snf-index-four içindeki, bölümü $\mathbb{Z}/4$ olan altı alt gruptur.
+2. Bir $f$ homomorfizması $(f(e_1), f(e_2)) = (x, y) \in (\mathbb{Z}/n)^2$ ile belirlenir ve $x$ ile $y$, $\mathbb{Z}/n$'yi ürettiğinde, yani $\gcd(x, y, n) = 1$ olduğunda örtendir. Çin kalan teoremi gereğince sayı $n$'ye göre çarpımsaldır. $n = p^k$ için ikilinin iki bileşeni birden $p$'nin katı olmamalıdır, bu da $p^{2k} - p^{2k - 2} = p^{2k}(1 - 1/p^2)$ ikili bırakır.
+3. $\mathbb{Z}/n$'nin her tersinir elemanı için bir tane olmak üzere $\varphi(n) = n \prod_{p \mid n} (1 - 1/p)$ otomorfizması vardır. Her alt grup tam olarak $\varphi(n)$ örten dönüşümün çekirdeğidir, bu yüzden sayı $n^2 \prod (1 - 1/p^2) / (n \prod (1 - 1/p)) = n \prod_{p \mid n} (1 + 1/p)$'dir. $n = 4$ için bu $4 \cdot 3/2 = 6$'dır; bunlar @ex:snf-index-four içindeki, bölüm grubu $\mathbb{Z}/4$ olan altı alt gruptur.
 :::
 
 ::: solution exr:snf-smith1861
@@ -147,7 +147,7 @@ Smith, her mertebeden kare alt matrislerin determinantlarıyla ve bunların en b
 :::
 
 ::: solution exr:snf-frobenius1879
-Frobenius, $d_k = \Delta_k / \Delta_{k-1}$ oranlarına matrisin elemanter bölenleri (Elementartheiler) der. Bu bölümde bunlar değişmez çarpanlardır ve elemanter bölenler, Weierstrass'ın polinom matrisleri üzerindeki çalışmasındaki gibi, onların asal kuvvet kısımlarıdır. Frobenius, $\Delta_k$ değerlerinin satır ve sütunların tersinir değişimleriyle değişmediğini, yani denk matrislerin değişmez çarpanlarının aynı olduğunu ve köşegen biçimin karşıtını verdiğini gösterir. @thm:snf-uniqueness ispatı ise değişmezleri $R^n / \operatorname{im} A$ modülüne bağlar ve bu, farklı boyutlu sunumları da kapsar.
+Frobenius, $d_k = \Delta_k / \Delta_{k-1}$ oranlarına matrisin elemanter bölenleri (Elementartheiler) der. Bu bölümde bunlar değişmez çarpanlardır ve elemanter bölenler, Weierstrass'ın polinom matrisleri üzerindeki çalışmasındaki gibi, onların asal kuvvet kısımlarıdır. Frobenius, $\Delta_k$ değerlerinin satır ve sütunların tersinir değişimleriyle değişmediğini, yani denk matrislerin değişmez çarpanlarının aynı olduğunu ve köşegen biçimin bunun karşıtını da verdiğini gösterir. @thm:snf-uniqueness ispatı ise değişmezleri $R^n / \operatorname{im} A$ modülüne bağlar ve bu, farklı boyutlu sunumları da kapsar.
 :::
 
 ::: solution exr:snf-kaplansky1949

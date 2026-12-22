@@ -12,18 +12,18 @@ reviewed_by: ""
 Smith normal biçimine giden yolda tam sayılardan oluşan bir matris. Her çerçeve, kendinden öncekinden tam sayı katsayılı satır ve sütun işlemleriyle elde edilir. İlk çerçeve $A$ matrisidir, ikincide ilk satır ve sütun temizlenmiştir, üçüncüde ikinci satır ve sütun temizlenmiştir, sonuncu ise $\operatorname{diag}(1, 2, 12)$ matrisidir ve $1 \mid 2 \mid 12$ olur.
 :::
 
-Bu bölüm ortak teoremi, her esas ideal bölgesi $R$ için bir kez ispatlar. Bölüm 8 dili verdi. $R$ üzerinde sonlu üreteçli bir $M$ modülü bir $R^n / K$ bölümüdür ve $K$, bir sunum matrisinin sütunları tarafından gerilir. Satır ve sütun işlemleri matrisi değiştirir ama modülü korur. Bir esas ideal bölgesi üzerinde bu işlemler matrisi $d_1 \mid d_2 \mid \dots \mid d_r$ olan $\operatorname{diag}(d_1, \dots, d_r, 0, \dots, 0)$ biçimine getirir. O zaman
+Bu bölüm ortak teoremi, her esas ideal bölgesi $R$ için bir kez ispatlar. Bölüm 8 dili verdi. $R$ üzerinde sonlu üreteçli bir $M$ modülü bir $R^n / K$ bölüm modülüdür ve $K$, bir sunum matrisinin sütunları tarafından gerilir. Satır ve sütun işlemleri matrisi değiştirir ama modülü korur. Bir esas ideal bölgesi üzerinde bu işlemler matrisi $d_1 \mid d_2 \mid \dots \mid d_r$ olan $\operatorname{diag}(d_1, \dots, d_r, 0, \dots, 0)$ biçimine getirir. O zaman
 $$ M \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} , $$
 olur ve tersinir olmayan $d_i$ elemanları ile $n - r$ sayısı $M$ tarafından belirlenir. Bu, bir esas ideal bölgesi üzerinde sonlu üreteçli modüller için yapı teoremidir. $R = \mathbb{Z}$ için bu, A3'teki değişmeli gruplar için yapı teoremidir. $R = F[x]$ ve bir operatörün $V_T$ modülü için ise Bölüm 10'un göstereceği gibi A2'deki rasyonel ve Jordan biçimlerini verir.
 
-Bölüm önce $R^n$ içindeki bir alt modülün serbest olduğunu ispatlar. Sonra Smith normal biçimini yeni bir adımla, yani kalanlı bölmenin işe yaramadığı yerde çalışan Bézout adımıyla ispatlar. $R^n$ ve bir alt modül için birbirine uyan tabanlar bulur, yapı teoremini iki biçimde ve tekliğini ispatlar. Burulma, devirli modüller ve değişmeli gruplar için sonuçlarla biter. Bir Go paketi, taban değişiminin $P$ ve $Q$ matrisleriyle birlikte Smith normal biçimini $\mathbb{Z}$ ve $\mathbb{Q}[x]$ üzerinde hesaplar.
+Bölüm önce $R^n$'nin her alt modülünün serbest olduğunu ispatlar. Sonra Smith normal biçimini yeni bir adımla, yani kalanlı bölmenin işe yaramadığı yerde çalışan Bézout adımıyla ispatlar. $R^n$ ve bir alt modül için birbirine uyan tabanlar bulur, yapı teoremini iki biçimde ve tekliğini ispatlar. Burulma, devirli modüller ve değişmeli gruplar için sonuçlarla biter. Bir Go paketi, taban değişiminin $P$ ve $Q$ matrisleriyle birlikte Smith normal biçimini $\mathbb{Z}$ ve $\mathbb{Q}[x]$ üzerinde hesaplar.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - A2 ve A3'teki Smith biçimlerinin neden tek bir teoremin iki durumu olduğunu açıklamak;
-- bir esas ideal bölgesi üzerinde $R^n$ içindeki bir alt modülün serbest olduğunu ve rankının en çok $n$ olduğunu ispatlamak;
+- bir esas ideal bölgesi üzerinde $R^n$'nin her alt modülünün serbest olduğunu ve rankının en çok $n$ olduğunu ispatlamak;
 - bir esas ideal bölgesi üzerindeki bir matrisi, kalanlı bölmenin işe yaramadığı yerlerde Bézout adımlarıyla Smith normal biçimine indirgemek;
 - Smith normal biçimini minörlerin en büyük ortak bölenlerinden hesaplamak ve bunu bir indirgemeyi kontrol etmek için kullanmak;
 - $R^n$ içindeki bir alt modül için uyumlu tabanlar bulmak;

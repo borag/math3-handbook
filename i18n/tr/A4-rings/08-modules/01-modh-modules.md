@@ -92,10 +92,10 @@ Bir izomorfizmanın tersi, doğrusal dönüşümlerdekiyle aynı kısa ispatla, 
 4. $r \in R$ için $m \mapsto rm$ dönüşümü bir $M \to M$ homomorfizmasıdır. Burada $R$'nin değişmeli olması gerekir: $r(sm) = (rs)m = (sr)m = s(rm)$.
 :::
 
-3\. örnek, A2, Bölüm 7'nin nedenidir. Operatörleri benzerliğe göre sınıflandırmak, $V_T$ biçimindeki $F[x]$-modülleri izomorfizma farkıyla sınıflandırmaktır. Bölüm 10 bunu Bölüm 9'un teorisiyle yapar.
+3\. örnek, A2, Bölüm 7'nin nedenidir. Operatörleri benzerlik farkıyla sınıflandırmak, $V_T$ biçimindeki $F[x]$-modülleri izomorfizma farkıyla sınıflandırmaktır. Bölüm 10 bunu Bölüm 9'un teorisiyle yapar.
 
 ::: check chk:modh-modules
-1. $\mathbb{Z}$, $\mathbb{Q}$'nün çarpımıyla $\mathbb{Q}$ üzerinde bir modül müdür? $\mathbb{Q}$, $\mathbb{Z}$ üzerinde bir modül müdür?
+1. $\mathbb{Z}$, $\mathbb{Q}$'nun çarpımıyla $\mathbb{Q}$ üzerinde bir modül müdür? $\mathbb{Q}$, $\mathbb{Z}$ üzerinde bir modül müdür?
 2. $\mathbb{Z}/6$ halkasını bir $\mathbb{Z}$-modül olarak alın ve $4 \cdot 5$ ile $(-2) \cdot 3$ değerlerini hesaplayın.
 3. $\mathbb{R}^2$ üzerinde $T(a, b) = (b, 0)$ olsun. $V_T$ içinde $(x^2 + 3x + 1) \cdot (1, 2)$ değerini hesaplayın.
 4. $\mathbb{Z} \to \mathbb{Z}$, $n \mapsto n + 1$ dönüşümü bir homomorfizma mıdır? $n \mapsto 3n$ dönüşümü bir homomorfizma mıdır?

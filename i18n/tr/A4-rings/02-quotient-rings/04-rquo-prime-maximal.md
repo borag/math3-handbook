@@ -78,7 +78,7 @@ $\mathbb{Z}$ halkasının asal idealleri. $(0)$ ideali en üstte, $(2), (3), (5)
 $\mathbb{Z}$ içinde maksimal olmayan tek asal ideal $(0)$'dır. Daha büyük halkalarda daha fazlası vardır.
 
 ::: example ex:rquo-zx-chain ($\mathbb{Z}[x]$ içinde asal ideallerden bir zincir)
-$0$ noktasında değerlendirme, $\mathbb{Z}[x]$ halkasını $\mathbb{Z}$ üzerine gönderir ve çekirdeği $(x)$'tir: sabit terimi $0$ olan bir polinom, $x$ ile bir polinomun çarpımıdır. Yani $\mathbb{Z}[x]/(x) \cong \mathbb{Z}$. Bu bir tamlık bölgesidir ama cisim değildir, bu yüzden $(x)$ asaldır ama maksimal değildir.
+$0$ noktasında değerlendirme, $\mathbb{Z}[x]$ halkasını $\mathbb{Z}$'ye örten biçimde gönderir ve çekirdeği $(x)$'tir: sabit terimi $0$ olan bir polinom, $x$ ile bir polinomun çarpımıdır. Yani $\mathbb{Z}[x]/(x) \cong \mathbb{Z}$. Bu bir tamlık bölgesidir ama cisim değildir, bu yüzden $(x)$ asaldır ama maksimal değildir.
 
 Şimdi $\varphi : \mathbb{Z}[x] \to \mathbb{F}_2$ dönüşümü $\varphi(f) = \overline{f(0)}$ olsun, yani $0$ noktasında değerlendirmenin ardından 2 modülünde indirgeme. Bu dönüşüm örtendir ve çekirdeği, sabit terimi çift olan $f$ polinomlarının kümesidir. Böyle her $f$, $f(0) = 2k$ olmak üzere $f(0) + xg$ biçimindedir, dolayısıyla $(2, x)$ idealindedir. Tersine, $2$ ve $x$ çekirdekte yer alır. Yani $\mathbb{Z}[x]/(2, x) \cong \mathbb{F}_2$ ve $(2, x)$ maksimaldir.
 

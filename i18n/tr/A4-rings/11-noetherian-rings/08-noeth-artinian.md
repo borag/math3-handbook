@@ -57,7 +57,7 @@ Bir Artin halkasının $R/I$ bölüm halkası, @thm:rquo-correspondence ile veri
 
 Böylece $n \geq 1$ için $\mathbb{Z}/n$, cisimler, $F[x]/(x^2)$ ve $\mathbb{C}[x, y]/(x^2, y^3)$ Artin halkalarıdır. $F[x]$ Artin halkası değildir, çünkü $(x) \supsetneq (x^2) \supsetneq \cdots$ hiç durmaz.
 
-Her örnekte Artin halkası aynı zamanda Noether halkasıdır. Bu bir teoremdir: bu bölümdeki gibi değişmeli ve $1$ elemanlı bir Artin halkası Noether halkasıdır. A7 bunu, bu halkaların her birinin tek bir asal ideali olan Artin halkalarının sonlu çarpımları olarak betimlenmesiyle birlikte ispatlar.
+Her örnekte Artin halkası aynı zamanda Noether halkasıdır. Bu bir teoremdir: bu bölümdeki gibi değişmeli ve $1$ elemanlı bir Artin halkası Noether halkasıdır. A7 bunu ispatlar ve bu halkaları, her birinin tek bir asal ideali olan Artin halkalarının sonlu çarpımları olarak betimler.
 
 ::: pitfall pit:noeth-pruefer (Artin modülleri Noether modülü olmak zorunda değildir)
 Teorem halkalar hakkındadır ve modüller için geçersizdir. $p$ bir asal olsun, $M$ de $\mathbb{Z}$-modülü $\mathbb{Z}[\tfrac1p]/\mathbb{Z}$ olsun. Elemanları $a/p^k$ kesirlerinin sınıflarıdır. $M_k$, $1/p^k$'nin katlarının sınıflarından oluşan alt modül olsun; bu, mertebesi $p^k$ olan bir devirli gruptur. Bir $N$ alt modülü, $p \nmid a$ olan $a/p^k$ sınıfını içeriyorsa, $ua \equiv 1 \pmod{p^k}$ olacak şekilde bir $u$ seçin. O zaman $u \cdot a/p^k$, $1/p^k$ artı bir tam sayıdır, dolayısıyla $N \supseteq M_k$ olur. $N$'nin elemanlarının $k$ üsleri için bir sınır yoksa $N = M$ olur. Aksi durumda en büyük $k$ için $N = M_k$ olur. Yani $M$'nin alt modülleri $M$ ve $M_k$'lerdir:

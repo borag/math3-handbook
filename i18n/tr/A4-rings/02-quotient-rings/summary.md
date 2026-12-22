@@ -19,4 +19,4 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $R/I$ | bir R halkasının bir I idealine göre bölüm halkası | @sec:rquo-quotients |
-| $a + I$ | a'nın R/I içindeki sınıfı, yani a'yı içeren I idealinin yan kümesi | @sec:rquo-quotients |
+| $a + I$ | a'nın R/I içindeki sınıfı, yani I idealinin a'yı içeren yan kümesi | @sec:rquo-quotients |

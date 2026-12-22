@@ -43,7 +43,7 @@ $$ N(r) = \lvert b \rvert^2 \, \Bigl\lvert \frac ab - q \Bigr\rvert^2 \leq N(b) 
 Sözle söylersek: $q$, $a/b$'ye en yakın kafes noktasıdır ve kalan, hatanın $b$ ile çarpımıdır. Hata, $q$ çevresindeki kenarı 1 olan bir karenin içinde kalır, bu yüzden uzunluğu en çok $\sqrt 2 / 2$'dir (@fig:ufd-division-gaussian).
 
 ::: figure fig:ufd-division-gaussian {fig=a4-ufd-division-gaussian width=0.9}
-$a = 11 + 3i$ sayısının $b = 1 + 8i$ sayısına bölünmesi. Solda: düzlemde $a/b \approx 0.54 - 1.31i$ oranı ve en yakın kafes noktası $q = 1 - i$. Taralı karenin her noktasının $q$'ya uzaklığı en çok $\sqrt 2/2$'dir. Sağda: $\lvert b \rvert / \sqrt 2$ yarıçaplı dairenin içindeki $r = a - qb = 2 - 4i$ kalanı, $N(r) = 20 \leq 65/2$.
+$a = 11 + 3i$ sayısının $b = 1 + 8i$ sayısına bölünmesi. Solda: düzlemde $a/b \approx 0.54 - 1.31i$ oranı ve en yakın kafes noktası $q = 1 - i$. Boyalı karenin her noktasının $q$'ya uzaklığı en çok $\sqrt 2/2$'dir. Sağda: $\lvert b \rvert / \sqrt 2$ yarıçaplı diskin içindeki $r = a - qb = 2 - 4i$ kalanı, $N(r) = 20 \leq 65/2$.
 :::
 
 ## Kodla bölme
@@ -71,7 +71,7 @@ r = a.Sub(q.Mul(b))                         // N(r) <= N(b)/2
 F1'in Öklid algoritması her Öklid bölgesinde çalışır. $a$'yı $b$'ye bölün, sonra $b$'yi kalana bölün ve böyle sürdürün. Kalanlardaki $\delta$ değerleri doğal sayıların kesin azalan bir dizisini oluşturur, bu yüzden kalanlardan biri $0$ olur.
 
 ::: proposition prop:ufd-euclid-gcd (Öklid bölgesinde Öklid algoritması)
-$R$ bir Öklid bölgesi, $a$ ve $b$ de $R$'nin ikisi birden sıfır olmayan elemanları olsun. O zaman Öklid algoritmasının sıfırdan farklı son kalanı $d$, $a$ ve $b$'nin bir en büyük ortak böleni olur ve $R$ içinde $sa + tb = d$ olacak biçimde $s$ ve $t$ vardır.
+$R$ bir Öklid bölgesi, $a$ ve $b$ de $R$'nin en az biri sıfırdan farklı olan iki elemanı olsun. O zaman Öklid algoritmasının sıfırdan farklı son kalanı $d$, $a$ ve $b$'nin bir en büyük ortak böleni olur ve $R$ içinde $sa + tb = d$ olacak biçimde $s$ ve $t$ vardır.
 :::
 
 ::: proof

@@ -12,7 +12,7 @@ $0, 1, \dots, 14$ sayılarının on beşini de üç satırlı ve beş sütunlu b
 $\mathbb{Z}/15$ içindeki on beş sınıf, her biri kalan çiftinin hücresinde. Satırlar $3$ modülündeki kalanlar, sütunlar $5$ modülündeki kalanlardır. Gölgeli iki hücre, kalanları $(1, 0)$ olan $10$ sayısını ve kalanları $(0, 1)$ olan $6$ sayısını içerir.
 :::
 
-Izgara çarpımlara da uyar. $k\ell$ çarpımının kalanları, $k$ ile $\ell$ sayılarının kalanlarının çarpımlarıdır. Yani $\mathbb{Z}/15$ ile $\mathbb{Z}/3 \times \mathbb{Z}/5$ yalnızca aynı küme değil, aynı halka olur. Izgaradaki iki sayı bütün yapıyı taşır. $10$ sayısı $(1, 0)$ noktasında, $6$ sayısı $(0, 1)$ noktasındadır. $\mathbb{Z}/15$ içinde şunları sağlarlar:
+Izgara çarpımları da korur. $k\ell$ çarpımının kalanları, $k$ ile $\ell$ sayılarının kalanlarının çarpımlarıdır. Yani $\mathbb{Z}/15$ ile $\mathbb{Z}/3 \times \mathbb{Z}/5$ yalnızca aynı küme değil, aynı halka olur. Izgaradaki iki sayı bütün yapıyı taşır. $10$ sayısı $(1, 0)$ noktasında, $6$ sayısı $(0, 1)$ noktasındadır. $\mathbb{Z}/15$ içinde şunları sağlarlar:
 $$ 10^2 = 10, \qquad 6^2 = 6, \qquad 10 \cdot 6 = 0, \qquad 10 + 6 = 1 $$
 $(a, b)$ noktasındaki sınıf $10a + 6b$ sınıfıdır.
 

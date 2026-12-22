@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir halkanın tamlık bölgesi olup olmadığına karar vermek ve bir tamlık bölgesinde sadeleştirme kullanmak;
 - $\mathbb{Z}/n$ halkasının ancak ve ancak $n$ asal ise tamlık bölgesi olduğunu ve sonlu bir tamlık bölgesinin cisim olduğunu ispatlamak;
-- $\mathbb{Z}[\sqrt d]$ içinde norm ile hesap yapmak, tersinir elemanlarını bulmak ve $d < 0$ için $\mathbb{Z}[\sqrt d]$ içindeki bir elemanın çarpanlara ayrılışlarını sıralamak;
+- $\mathbb{Z}[\sqrt d]$ içinde norm ile hesap yapmak, tersinir elemanlarını bulmak ve $d < 0$ için $\mathbb{Z}[\sqrt d]$ içindeki bir elemanın çarpanlara ayrılışlarını listelemek;
 - bir halkanın karakteristiğini bulmak ve bir tamlık bölgesinin karakteristiğinin $0$ ya da bir asal olduğunu ispatlamak;
 - $p$ karakteristiğinde $(a + b)^p = a^p + b^p$ kuralını kullanmak ve sonlu bir cismin Frobenius dönüşümünü kullanmak;
 - bir tamlık bölgesinin kesirler cismini kurmak ve $\mathbb{Q}(i)$ ile $F(x)$ içinde hesap yapmak;

@@ -81,5 +81,5 @@ $\mathbb{Z}[\sqrt{-5}] = \{ a + b\sqrt{-5} : a, b \in \mathbb{Z} \}$ halkası, b
 ::: check chk:noeth-modules
 1. $\mathbb{Z}/4 \oplus \mathbb{Z}$ modülünün bir Noether $\mathbb{Z}$-modülü olduğunu gösterin.
 2. $\mathbb{Z}[\tfrac12] = \{ a/2^k : a \in \mathbb{Z},\ k \geq 0 \}$ bir $\mathbb{Z}$-modülü olarak Noether modülü müdür? $\mathbb{Z}[\tfrac12]$ halkası Noether halkası mıdır? Halka için ipucu: $\mathbb{Z}[\tfrac12]$'nin bir $J$ ideali, $J \cap \mathbb{Z}$ ile üretilir.
-3. $R$ Noether halkası olsun. $R[x]/(x^3)$ neden Hilbert teoremi kullanılmadan bir Noether halkasıdır?
+3. $R$ Noether halkası olsun. Hilbert teoremini kullanmadan açıklayın: $R[x]/(x^3)$ neden bir Noether halkasıdır?
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi Bölüm 9'daki yapı teoremini $V_A$ üzerine uygulayalım. $F[x]$ halkası bir esas ideal bölgesidir ve $V_A$ sonlu üreteçlidir, bu yüzden @thm:snf-structure uygulanabilir. A2'deki rasyonel kanonik biçim, teoremin kendi önerdiği tabanda söylediği şeydir.
+Şimdi Bölüm 9'daki yapı teoremini $V_A$'ya uygulayalım. $F[x]$ halkası bir esas ideal bölgesidir ve $V_A$ sonlu üreteçlidir, bu yüzden @thm:snf-structure uygulanabilir. A2'deki rasyonel kanonik biçim, teoremin kendi önerdiği tabanda söylediği şeydir.
 
 ::: definition def:canf-rational-form (Bir matrisin rasyonel biçimi)
 $A$, $F$ üzerinde bir $n \times n$ matris olsun. Değişmez çarpanları $d_1 \mid d_2 \mid \dots \mid d_s$ olsun; bunlar $xI - A$ matrisinin Smith normal biçimindeki, derecesi en az $1$ olan monik köşegen elemanlarıdır.
@@ -24,7 +24,7 @@ $d = x^k + a_{k-1}x^{k-1} + \dots + a_0$, $k \geq 1$ dereceli monik bir polinom 
 :::
 
 ::: proof
-Her $f$'in $d$ ile bölümünden kalan $r$, $k$'dan küçük derecelidir ve $\bar f = \bar r$ olur, bu yüzden sınıflar $F[x]/(d)$'yi gerer. $c_0 \bar 1 + \dots + c_{k-1}\bar x^{k-1} = 0$ ise $d$, derecesi $k$'dan küçük bir polinomu böler, dolayısıyla bu polinom $0$'dır ve bütün $c_i = 0$ olur. $x$ ile çarpma, $i < k - 1$ için $\bar x^{i}$ sınıfını $\bar x^{i+1}$ sınıfına götürür: bunlar köşegenin altındaki birlerdir. $\bar x^{k-1}$ sınıfını $\bar x^k = -a_0 \bar 1 - \dots - a_{k-1}\bar x^{k-1}$ sınıfına götürür: bu da son sütundur.
+Her $f$'in $d$ ile bölümünden kalan $r$, $k$'den küçük derecelidir ve $\bar f = \bar r$ olur, bu yüzden sınıflar $F[x]/(d)$'yi gerer. $c_0 \bar 1 + \dots + c_{k-1}\bar x^{k-1} = 0$ ise $d$, derecesi $k$'den küçük bir polinomu böler, dolayısıyla bu polinom $0$'dır ve bütün $c_i = 0$ olur. $x$ ile çarpma, $i < k - 1$ için $\bar x^{i}$ sınıfını $\bar x^{i+1}$ sınıfına götürür: bunlar köşegenin altındaki birlerdir. $\bar x^{k-1}$ sınıfını $\bar x^k = -a_0 \bar 1 - \dots - a_{k-1}\bar x^{k-1}$ sınıfına götürür: bu da son sütundur.
 :::
 
 ::: lean lem:canf-companion-basis

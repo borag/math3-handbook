@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - modüller için izomorfizma teoremlerini ispatlamak ve kullanmak;
 - küçük durumlarda $\operatorname{Hom}_R(M, N)$ değerini hesaplamak, örneğin $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/m, \mathbb{Z}/n) \cong \mathbb{Z}/\gcd(m, n)$;
 - iç direkt toplamı dış direkt toplamdan ayırmak ve bir alt modülün direkt toplam terimi olup olmadığına karar vermek;
-- serbest modüllerle ve tabanlarla çalışmak, rankın iyi tanımlı olduğunu ispatlamak ve $\mathbb{Q}$'nün $\mathbb{Z}$ üzerinde serbest olmadığını göstermek;
+- serbest modüllerle ve tabanlarla çalışmak, rankın iyi tanımlı olduğunu ispatlamak ve $\mathbb{Q}$'nun $\mathbb{Z}$ üzerinde serbest olmadığını göstermek;
 - kısa bir tam dizinin parçalanıp parçalanmadığına karar vermek;
 - bir tamlık bölgesi üzerindeki bir modülün burulma alt modülünü bulmak;
 - bir modülü üreteçler ve bağıntılarla yazmak ve $\mathbb{Z}$ üzerindeki bir modülün mertebesini matrisinden hesaplamak.

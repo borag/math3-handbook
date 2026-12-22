@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: exercise exr:irrt-cubic {level=1}
 $f = x^3 - 2x + 7$ olsun.
 
-1. Rasyonel kök adaylarını sıralayın ve hiçbirinin kök olmadığını gösterin. $f$'nin $\mathbb{Q}$ üzerinde indirgenemez olduğu sonucuna varın.
+1. Rasyonel kök adaylarını listeleyin ve hiçbirinin kök olmadığını gösterin. $f$'nin $\mathbb{Q}$ üzerinde indirgenemez olduğu sonucuna varın.
 2. $f$'nin indirgenemez olduğunu bu kez $5$ modülünde indirgeyerek yeniden gösterin.
 3. $f$'nin $2$ modülünde ve $3$ modülünde bir kökü olduğunu gösterin, yani bu asallar işe yaramaz.
 :::
@@ -35,7 +35,7 @@ $p$ bir asal ve $a \in \mathbb{F}_p$, $a \neq 0$ olsun. $x^p - x - a$ polinomunu
 :::
 
 ::: exercise exr:irrt-cubics-f3 {level=2}
-$\mathbb{F}_3$ üzerindeki monik indirgenemez üçüncü dereceden polinomları kök arayarak sıralayın. Bunların $N_3(3) = 8$ tane olduğunu kontrol edin. @prop:irrt-frobenius-product gereğince bunların çarpımı $(x^{27} - x)/(x^3 - x)$ olur. Derecelerin uyuştuğunu kontrol edin.
+$\mathbb{F}_3$ üzerindeki monik indirgenemez üçüncü dereceden polinomları kök arayarak listeleyin. Bunların $N_3(3) = 8$ tane olduğunu kontrol edin. @prop:irrt-frobenius-product gereğince bunların çarpımı $(x^{27} - x)/(x^3 - x)$ olur. Derecelerin uyuştuğunu kontrol edin.
 :::
 
 ::: exercise exr:irrt-quintic {level=2 compute=true}

@@ -43,7 +43,7 @@ $\varphi$ toplamsal gruplar arasında bir homomorfizma olduğu için çekirdek $
 ::: lean thm:rng-kernel-ideal
 :::
 
-Bölüm 2 karşıtını ispatlar: her $I$ ideali, bir $R/I$ bölüm halkası üzerine bir homomorfizmanın çekirdeğidir. Böylece bir halkanın idealleri, bir grubun normal alt gruplarının rolünü oynar.
+Bölüm 2 karşıtını ispatlar: her $I$ ideali, bir $R/I$ bölüm halkasına giden örten bir homomorfizmanın çekirdeğidir. Böylece bir halkanın idealleri, bir grubun normal alt gruplarının rolünü oynar.
 
 ## Elemanlarla üretilen idealler
 

@@ -9,9 +9,9 @@ reviewed_by: ""
 Önceki ciltlerden iki indirgemeyi yan yana koyarak başlıyoruz. İlki $\mathbb{Q}[x]$ halkası üzerinde, ikincisi $\mathbb{Z}$ üzerinde.
 
 ::: example ex:snf-two-reductions (İki indirgeme)
-1. $A = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$ olsun. O zaman $\mathbb{Q}[x]$ üzerinde $xI - A = \begin{pmatrix} x - 2 & -1 \\ 0 & x - 2 \end{pmatrix}$ olur. Derecesi en küçük olan eleman $-1$'dir. Sütunları değiştirin, 1. satırın $x - 2$ katını 2. satıra ekleyin, 1. sütunun $x - 2$ katını 2. sütuna ekleyin ve 1. satırın işaretini değiştirin:
+1. $A = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$ olsun. O zaman $\mathbb{Q}[x]$ üzerinde $xI - A = \begin{pmatrix} x - 2 & -1 \\ 0 & x - 2 \end{pmatrix}$ olur. Derecesi en küçük olan eleman $-1$'dir. Sütunların yerini değiştirin, 1. satırın $x - 2$ katını 2. satıra ekleyin, 1. sütunun $x - 2$ katını 2. sütuna ekleyin ve 1. satırın işaretini değiştirin:
 $$ \begin{pmatrix} -1 & x - 2 \\ x - 2 & 0 \end{pmatrix} \to \begin{pmatrix} -1 & x - 2 \\ 0 & (x - 2)^2 \end{pmatrix} \to \begin{pmatrix} -1 & 0 \\ 0 & (x - 2)^2 \end{pmatrix} \to \begin{pmatrix} 1 & 0 \\ 0 & (x - 2)^2 \end{pmatrix} . $$
-2. $\mathbb{Z}$ üzerinde $B = \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$ olsun. Mutlak değeri en küçük olan eleman $4$'tür. Bölme $6 = 1 \cdot 4 + 2$ verir, bu yüzden 1. satırı 2. satırdan çıkarın. Kalan $2$, $4$'ten küçüktür, bu yüzden satırları değiştirin. Sonra 1. satırın $2$ katını 2. satırdan çıkarın ve 1. sütunu 2. sütuna ekleyin:
+2. $\mathbb{Z}$ üzerinde $B = \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$ olsun. Mutlak değeri en küçük olan eleman $4$'tür. Bölme $6 = 1 \cdot 4 + 2$ verir, bu yüzden 1. satırı 2. satırdan çıkarın. Kalan $2$, $4$'ten küçüktür, bu yüzden satırların yerini değiştirin. Sonra 1. satırın $2$ katını 2. satırdan çıkarın ve 1. sütunu 2. sütuna ekleyin:
 $$ \begin{pmatrix} 4 & 6 \\ 2 & -2 \end{pmatrix} \to \begin{pmatrix} 2 & -2 \\ 4 & 6 \end{pmatrix} \to \begin{pmatrix} 2 & -2 \\ 0 & 10 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 10 \end{pmatrix} . $$
 :::
 
@@ -33,7 +33,7 @@ $$ \begin{pmatrix} 4 & 6 \\ 2 & -2 \end{pmatrix} \to \begin{pmatrix} 2 & -2 \\ 4
 | bir devirli modül | $\mathbb{Z}/(d)$ | $F[x]/(d)$, bir eşlik matrisi |
 | sunum | üreteçler arasındaki bağıntılar | $xI - A$ |
 
-Bölüm teoremi her esas ideal bölgesi için bir kez ispatlar. Bir esas ideal bölgesinde kalanlı bölme olmak zorunda değildir: Bölüm 4'e göre $\mathbb{Z}[\tfrac{1 + \sqrt{-19}}{2}]$, Öklid bölgesi olmayan bir esas ideal bölgesidir. Onun yerine, her esas ideal bölgesinde geçerli olan Bézout özdeşliğini kullanırız (@prop:ufd-pid-bezout). Öklid bölgeleri $\mathbb{Z}$ ve $F[x]$ için bölmeli algoritma hesaplamanın hızlı yolu olarak kalır.
+Bu bölüm, teoremi her esas ideal bölgesi için bir kez ispatlar. Bir esas ideal bölgesinde kalanlı bölme olmak zorunda değildir: Bölüm 4'e göre $\mathbb{Z}[\tfrac{1 + \sqrt{-19}}{2}]$, Öklid bölgesi olmayan bir esas ideal bölgesidir. Onun yerine, her esas ideal bölgesinde geçerli olan Bézout özdeşliğini kullanırız (@prop:ufd-pid-bezout). Öklid bölgeleri $\mathbb{Z}$ ve $F[x]$ için bölmeli algoritma hesaplamanın hızlı yolu olarak kalır.
 
 ## Denk matrisler
 
@@ -50,7 +50,7 @@ Denklik bir denklik bağıntısıdır, çünkü her boyuttaki tersinir matrisler
 
 $R$ üzerindeki bir matrisin satırları üzerindeki *elemanter işlemler* şunlardır:
 
-1. iki satırı değiştirmek;
+1. iki satırın yerini değiştirmek;
 2. bir satırı $R$'nin tersinir bir elemanıyla çarpmak;
 3. bir $c \in R$ için, bir satırın $c$ katını başka bir satıra eklemek.
 

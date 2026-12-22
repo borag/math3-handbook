@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:ufd-irreducible
 1. $5 = (2 + i)(2 - i)$ ve iki çarpan da tersinir değildir, bu yüzden $5$ indirgenemez değildir. $N(1 + 2i) = 5$ asaldır, bu yüzden $1 + 2i$ indirgenemezdir: bir çarpanlara ayırma için normu 1 olan bir çarpan gerekir ve bu çarpan tersinirdir.
-2. $a + b\sqrt{-5} \mapsto a \bmod 5$ dönüşümü $\mathbb{Z}/5$ üzerine bir halka homomorfizmasıdır, çünkü $(\sqrt{-5})^2 = -5 \equiv 0$. Çekirdeği $(\sqrt{-5})$'tir: $a = 5c$ ise $a + b\sqrt{-5} = \sqrt{-5}\,(b - c\sqrt{-5})$. Bu yüzden bölüm halkası $\mathbb{Z}/5$ cismidir, ideal asaldır ve $\sqrt{-5}$ asaldır, dolayısıyla indirgenemezdir (@prop:ufd-prime-irreducible).
+2. $a + b\sqrt{-5} \mapsto a \bmod 5$ dönüşümü $\mathbb{Z}/5$'e giden örten bir halka homomorfizmasıdır, çünkü $(\sqrt{-5})^2 = -5 \equiv 0$. Çekirdeği $(\sqrt{-5})$'tir: $a = 5c$ ise $a + b\sqrt{-5} = \sqrt{-5}\,(b - c\sqrt{-5})$. Bu yüzden bölüm halkası $\mathbb{Z}/5$ cismidir, ideal asaldır ve $\sqrt{-5}$ asaldır, dolayısıyla indirgenemezdir (@prop:ufd-prime-irreducible).
 3. $x = fg$ ise dereceler sabit bir $c$ çarpanı verir ve $c$, $1$ katsayısını böler, bu yüzden $c = \pm 1$ tersinirdir. Yani $x$ indirgenemezdir. Ama $2x = 2 \cdot x$ ve iki çarpan da tersinir değildir, çünkü $2$, $\mathbb{Z}[x]$'in tersinir elemanı değildir.
 4. $a^2 + 5b^2 = 9$ denklemi $\pm 3$ ve $\pm 2 \pm \sqrt{-5}$ değerlerini verir. Tersinir elemanlar $\pm 1$ olduğundan yalnızca $\pm 3$, $3$'ün ilişkili elemanlarıdır. Yani $9 = (2 + \sqrt{-5})(2 - \sqrt{-5})$.
 :::
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ufd-failure
-1. $a + b\sqrt{-5}$ elemanını $a - b \bmod 3$'e gönderin. Bu, $\mathbb{F}_3$ üzerine bir halka homomorfizmasıdır, çünkü $(-1)^2 = 1 \equiv -5 \pmod 3$. $3$ ve $1 + \sqrt{-5}$'i $0$'a gönderir, bu yüzden çekirdeği $Q$'yu içerir. $1$'i $0$'a göndermez, bu yüzden $1 \notin Q$.
+1. $a + b\sqrt{-5}$ elemanını $a - b \bmod 3$'e gönderin. Bu, $\mathbb{F}_3$'e giden örten bir halka homomorfizmasıdır, çünkü $(-1)^2 = 1 \equiv -5 \pmod 3$. $3$ ve $1 + \sqrt{-5}$'i $0$'a gönderir, bu yüzden çekirdeği $Q$'yu içerir. $1$'i $0$'a göndermez, bu yüzden $1 \notin Q$.
 2. $-2\omega = -2 \cdot \tfrac{-1 + \sqrt{-3}}{2} = 1 - \sqrt{-3}$.
 3. $a^2 + 3b^2 = 1$ denklemi $b = 0$ ve $a = \pm 1$ olmasını gerektirir. Yani tersinir elemanlar $\pm 1$'dir.
 4. $x^8 = x^2 \cdot x^2 \cdot x^2 \cdot x^2 = x^2 \cdot x^3 \cdot x^3$. İlk çarpımın dört, ikincinin üç çarpanı vardır.
@@ -81,12 +81,12 @@ $(4 + 7i)(2 + i)/5 = (1 + 18i)/5$ sayısı $4i$'ye yuvarlanır ve $4 + 7i = 4i(2
 
 ::: solution exr:ufd-3-sqrt-minus-five
 1. $3$'ün tersinir olmayan elemanlara çarpanlara ayrılması normu $3$ olan iki çarpan gerektirir, ama $a^2 + 5b^2 = 3$'ün çözümü yoktur. Yani $3$ indirgenemezdir. $9 = (2 + \sqrt{-5})(2 - \sqrt{-5})$'i böler ama iki çarpanın hiçbirini bölmez, çünkü $\tfrac23 \notin \mathbb{Z}$. Yani $3$ asal değildir.
-2. $a + b\sqrt{-5} \mapsto a + b \bmod 2$ dönüşümü $\mathbb{F}_2$ üzerine bir halka homomorfizmasıdır, çünkü $1^2 = 1 \equiv -5 \pmod 2$. Çekirdeği $K$, $a \equiv b \pmod 2$ olan kümedir ve $2$ ile $1 + \sqrt{-5}$'i içerir, bu yüzden $P \subseteq K$. Tersine, $a \equiv b$ ise $a + b\sqrt{-5} = b(1 + \sqrt{-5}) + (a - b)$ ve $a - b$ çifttir, bu yüzden $P$'dedir. Aynı biçimde $Q$, $a + b\sqrt{-5} \mapsto a - b \bmod 3$ dönüşümünün çekirdeğidir ve $Q' = \{a \equiv -b \pmod 3\}$, $a + b\sqrt{-5} \mapsto a + b \bmod 3$ dönüşümünün çekirdeğidir. Bölüm halkaları $\mathbb{F}_2$, $\mathbb{F}_3$ ve $\mathbb{F}_3$'tür.
+2. $a + b\sqrt{-5} \mapsto a + b \bmod 2$ dönüşümü $\mathbb{F}_2$'ye giden örten bir halka homomorfizmasıdır, çünkü $1^2 = 1 \equiv -5 \pmod 2$. Çekirdeği $K$, $a \equiv b \pmod 2$ olan kümedir ve $2$ ile $1 + \sqrt{-5}$'i içerir, bu yüzden $P \subseteq K$. Tersine, $a \equiv b$ ise $a + b\sqrt{-5} = b(1 + \sqrt{-5}) + (a - b)$ ve $a - b$ çifttir, bu yüzden $P$'dedir. Aynı biçimde $Q$, $a + b\sqrt{-5} \mapsto a - b \bmod 3$ dönüşümünün çekirdeğidir ve $Q' = \{a \equiv -b \pmod 3\}$, $a + b\sqrt{-5} \mapsto a + b \bmod 3$ dönüşümünün çekirdeğidir. Bölüm halkaları $\mathbb{F}_2$, $\mathbb{F}_3$ ve $\mathbb{F}_3$'tür.
 3. $QQ'$; $9$, $3(1 - \sqrt{-5})$, $3(1 + \sqrt{-5})$ ve $(1 + \sqrt{-5})(1 - \sqrt{-5}) = 6$ ile üretilir. Hepsi $3$'ün katıdır ve $3 = 9 - 6 \in QQ'$. Yani $QQ' = (3)$. Sonra $PQ$; $6$, $2(1 + \sqrt{-5})$, $3(1 + \sqrt{-5})$ ve $(1 + \sqrt{-5})^2$ ile üretilir. Hepsi $1 + \sqrt{-5}$'in katıdır ve $1 + \sqrt{-5} = 3(1 + \sqrt{-5}) - 2(1 + \sqrt{-5}) \in PQ$. Son olarak $PQ'$; $6$, $2(1 - \sqrt{-5})$, $3(1 + \sqrt{-5}) = (1 - \sqrt{-5})(-2 + \sqrt{-5})$ ve $6$ ile üretilir. $1 - \sqrt{-5} \in P$ ve $3 \in Q'$ olduğundan $3(1 - \sqrt{-5})$'i de içerir. Yani $1 - \sqrt{-5} = 3(1 - \sqrt{-5}) - 2(1 - \sqrt{-5}) \in PQ'$ ve $PQ' = (1 - \sqrt{-5})$.
 :::
 
 ::: solution exr:ufd-associate-of-prime
-1. $u$ tersinir olduğundan, $up$ ancak ve ancak $p$ sıfırdan farklı ve tersinir değilse sıfırdan farklı ve tersinir değildir. $up = ab$ ise $p = (u^{-1}a)b$, bu yüzden $u^{-1}a$ ya da $b$ tersinirdir ve o zaman $a$ ya da $b$ tersinirdir. $p$ asal ve $up \mid ab$ ise $p \mid ab$, bu yüzden $p \mid a$, diyelim $a = pc$. O zaman $a = (up)(u^{-1}c)$, bu yüzden $up \mid a$.
+1. $u$ tersinir olduğundan, $up$ ancak ve ancak $p$ sıfırdan farklıysa ve tersinir değilse sıfırdan farklıdır ve tersinir değildir. $up = ab$ ise $p = (u^{-1}a)b$, bu yüzden $u^{-1}a$ ya da $b$ tersinirdir ve o zaman $a$ ya da $b$ tersinirdir. $p$ asal ve $up \mid ab$ ise $p \mid ab$, bu yüzden $p \mid a$, diyelim $a = pc$. O zaman $a = (up)(u^{-1}c)$, bu yüzden $up \mid a$.
 2. $p = ac$ olsun. O zaman $p \mid ac$, bu yüzden $p \mid a$ ya da $p \mid c$. $p \mid a$ ise $(a) \subseteq (p)$, bu yüzden $(a) = (p)$. $c = pd$ ise $p = apd$ ve sadeleştirme $1 = ad$ verir. O zaman $a$ tersinirdir ve $(a) = R$. Yani $p$ indirgenemezdir: $p = ac$ ve $a$ tersinir değilse $(a) = (p)$, bu yüzden $a = pv$ ve $p = pvc$ ifadesi $vc = 1$ verir.
 :::
 
@@ -103,7 +103,7 @@ $I \neq 0$ asal ideal olsun. $R$ bir PID olduğundan $I = (p)$ ve $p \neq 0$. O 
 ::: solution exr:ufd-norm-prime
 1. $N(\alpha) = p$ olsun. O zaman $\alpha \neq 0$ ve $\alpha$ tersinir değildir, çünkü tersinir elemanların normu 1'dir (@prop:idom-units-norm). $\alpha = \beta\gamma$ ise $N(\beta)N(\gamma) = p$, bu yüzden bir çarpanın normu 1'dir ve tersinirdir.
 2. $\mathbb{Z}[i]$'nin $3$ elemanı indirgenemezdir (@thm:ufd-gaussian-primes) ve $N(3) = 9$.
-3. Tersinir olmayan elemanlara çarpanlara ayırma, normu $2$ ya da $3$ olan bir çarpan gerektirir ve $a^2 + 5b^2$ bu iki değeri de almaz.
+3. Tersinir olmayan elemanlara çarpanlara ayırma, normu $2$ ya da $3$ olan bir çarpan gerektirir ve $a^2 + 5b^2$ bu değerlerin hiçbirini almaz.
 :::
 
 ::: solution exr:ufd-factor-length
@@ -126,7 +126,7 @@ $I \neq 0$ asal ideal olsun. $R$ bir PID olduğundan $I = (p)$ ve $p \neq 0$. O 
 
 ::: solution exr:ufd-semigroup-ring
 1. $R$'nin bir tersinir elemanı $\mathbb{Z}[x]$'in de tersinir elemanıdır, yani $\pm 1$'dir. $\mathbb{Z}[x]$'te $x^n$'nin bölenleri $0 \leq k \leq n$ için $\pm x^k$'dir. $R$'de $1$ üssü yoktur. Yani $R$'de $x^2 = fg$ olması $f = \pm 1$ ya da $g = \pm 1$ olmasını gerektirir ve $x^3 = fg$ olması $0$ ve $3$ üslerini gerektirir, çünkü $3 = 2 + 1$ için $x$ gerekir.
-2. Birinci madde gereğince bunlar indirgenemezlere çarpanlara ayrılışlardır ve sırasıyla üç ve iki çarpanlıdır.
+2. Birinci madde gereğince bunlar indirgenemez çarpanlara ayrılışlardır ve sırasıyla üç ve iki çarpanlıdır.
 3. $R$'de $x^n$'nin bölenleri $k \neq 1$ ve $n - k \neq 1$ olan $\pm x^k$'dir. Yani $x^5$ ve $x^6$'nın ortak bölenleri $k \in \{0, 2, 3\}$ olan $\pm x^k$'dir. Bir en büyük ortak bölen bunlardan biri olurdu ve hem $x^2$ hem $x^3$ ile bölünürdü. Ama $R$'de $x^3 \nmid x^2$, $x^2 \nmid x^3$ ve $x^2$, $x^3$ elemanları $1$'i bölmez. Yani en büyük ortak bölen yoktur.
 :::
 
@@ -143,7 +143,7 @@ $I \neq 0$ asal ideal olsun. $R$ bir PID olduğundan $I = (p)$ ve $p \neq 0$. O 
 :::
 
 ::: solution exr:ufd-kummer
-1. @exr:ufd-3-sqrt-minus-five çözümüne göre üç test, cisimler üzerine örten halka dönüşümlerinin $P$, $Q$ ve $Q'$ çekirdeklerini tanımlar. Yani her biri asal idealdir ve testler asaldır.
+1. @exr:ufd-3-sqrt-minus-five çözümüne göre üç test, cisimlere giden örten halka dönüşümlerinin $P$, $Q$ ve $Q'$ çekirdeklerini tanımlar. Yani her biri asal idealdir ve testler asaldır.
 2. Böyle bir $\gamma$, $(\gamma) = P$ verirdi, ama $P$ esas değildir (@sec:ufd-failure).
 3. $P^2 = (2)$ ve $P^3 = 2P$, bu ideal $2$'yi içermez, çünkü $1 \notin P$. $Q$ için 4. madde gereğince $Q^2 = (2 - \sqrt{-5})$. Üsler, $\mathfrak p$, $\mathfrak q$, $\mathfrak q'$ sırasıyla: $2$ için $(2, 0, 0)$; $3$ için $(0, 1, 1)$; $1 + \sqrt{-5}$ için $(1, 1, 0)$; $1 - \sqrt{-5}$ için $(1, 0, 1)$. Örneğin $1 + \sqrt{-5} \notin Q^2$, çünkü $(1 + \sqrt{-5})/(2 - \sqrt{-5}) = (-3 + 3\sqrt{-5})/9 \notin R$. Hem $2 \cdot 3$ hem $(1 + \sqrt{-5})(1 - \sqrt{-5})$ çarpımı $(2, 1, 1)$ üslerini verir, bu yüzden ikisi de $\mathfrak p^2 \mathfrak q \mathfrak q'$ biçimindedir.
 4. @ex:ufd-ideal-factorization gereğince $P^2 = (2)$. $Q^2$; $9$, $3(1 + \sqrt{-5})$ ve $(1 + \sqrt{-5})^2 = -4 + 2\sqrt{-5}$ ile üretilir. Bunlar $(2 - \sqrt{-5})$'in sırasıyla $2 + \sqrt{-5}$, $-1 + \sqrt{-5}$ ve $-2$ katlarıdır. Tersine $2 - \sqrt{-5} = 9 - 3(1 + \sqrt{-5}) + (1 + \sqrt{-5})^2$. Yani $Q^2 = (2 - \sqrt{-5})$ ve eşlenik alarak $Q'^2 = (2 + \sqrt{-5})$.

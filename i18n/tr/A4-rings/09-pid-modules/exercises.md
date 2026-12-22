@@ -22,7 +22,7 @@ $G = \mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}/9$ olsun.
 :::
 
 ::: exercise exr:snf-order-60 {level=1}
-Mertebesi $60$ olan değişmeli grupları izomorfizma farkıyla sıralayın. Her birini değişmez çarpanlarıyla ve elemanter bölenleriyle verin.
+Mertebesi $60$ olan değişmeli grupları izomorfizma farkıyla listeleyin. Her birini değişmez çarpanlarıyla ve elemanter bölenleriyle verin.
 :::
 
 ::: exercise exr:snf-cyclic-sums {level=1}
@@ -34,11 +34,11 @@ Bu modüllerden hangileri devirlidir?
 :::
 
 ::: exercise exr:snf-order-360 {level=2}
-Mertebesi $360$ olan değişmeli grupları izomorfizma farkıyla değişmez çarpanlarıyla sıralayın. Bunların kaç tanesi devirlidir?
+Mertebesi $360$ olan değişmeli grupları izomorfizma farkıyla, değişmez çarpanlarını vererek listeleyin. Bunların kaç tanesi devirlidir?
 :::
 
 ::: exercise exr:snf-qx-two {level=2}
-$\mathbb{Q}[x]$ üzerinde, her $A$ matrisi için $xI - A$ matrisinin Smith normal biçimini bulun ve $V_A$ modülünü devirli modüllerin direkt toplamı olarak tanımlayın.
+$\mathbb{Q}[x]$ üzerinde, her $A$ matrisi için $xI - A$ matrisinin Smith normal biçimini bulun ve $V_A$ modülünü devirli modüllerin direkt toplamı olarak betimleyin.
 
 1. $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$.
 2. $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$.
@@ -88,7 +88,7 @@ $G = \mathbb{Z}/m_1 \oplus \dots \oplus \mathbb{Z}/m_k$ ve $H = \mathbb{Z}/n_1 \
 ::: exercise exr:snf-sublattice-count {level=3}
 $n \geq 1$ olsun.
 
-1. $\mathbb{Z}^2 / N \cong \mathbb{Z}/n$ olan $N$ alt gruplarının, $\mathbb{Z}^2 \to \mathbb{Z}/n$ örten homomorfizmalarının çekirdekleri olduğunu ve böyle iki dönüşümün çekirdeklerinin, ancak ve ancak dönüşümler $\mathbb{Z}/n$ grubunun bir otomorfizması kadar farklıysa aynı olduğunu gösterin.
+1. $\mathbb{Z}^2 / N \cong \mathbb{Z}/n$ olan $N$ alt gruplarının, $\mathbb{Z}^2 \to \mathbb{Z}/n$ örten homomorfizmalarının çekirdekleri olduğunu ve böyle iki dönüşümün çekirdeklerinin, ancak ve ancak dönüşümler $\mathbb{Z}/n$ grubunun bir otomorfizması farkıyla aynıysa eşit olduğunu gösterin.
 2. $\mathbb{Z}^2 \to \mathbb{Z}/n$ örten homomorfizmalarının sayısının $n^2 \prod_{p \mid n} (1 - 1/p^2)$ olduğunu gösterin.
 3. Buradan bu alt grupların sayısının $n \prod_{p \mid n} (1 + 1/p)$ olduğunu çıkarın ve $n = 4$ için @ex:snf-index-four ile karşılaştırarak kontrol edin.
 :::
@@ -105,7 +105,7 @@ Frobenius [@frobenius1879] tam sayı matrislerini ve polinom matrislerini birlik
 Kaplansky [@kaplansky1949], üzerindeki her matris, köşegen elemanları sırayla birbirini bölen bir köşegen matrise denk olan $R$ değişmeli halkasına *elemanter bölen halkası* der.
 
 1. Tanımı makaleden okuyun ve bir esas ideal bölgesinin elemanter bölen halkası olduğunu kontrol edin.
-2. İki üreteci olan her ideali esas olan bir bölgeye *Bézout bölgesi* denir. Bir elemanter bölen bölgesinin Bézout bölgesi olduğunu gösterin. $\begin{pmatrix} a & b \end{pmatrix}$ matrisini kullanın.
+2. İki üreteci olan her ideali esas olan bir tamlık bölgesine *Bézout bölgesi* denir. Bir elemanter bölen bölgesinin Bézout bölgesi olduğunu gösterin. $\begin{pmatrix} a & b \end{pmatrix}$ matrisini kullanın.
 :::
 
 ::: exercise exr:snf-compute {level=2 compute=true}

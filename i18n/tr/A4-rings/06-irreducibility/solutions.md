@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:irrt-small-degree
 1. Adaylar $\pm 1$ ve $\pm 3$'tür ve $f(-1) = -1 - 2 + 3 = 0$ olur. Yani $x^3 + 2x + 3 = (x + 1)(x^2 - x + 3)$ ifadesi $\mathbb{Q}$ üzerinde indirgenebilirdir ve aynı çarpanlara ayırma $\mathbb{F}_5$ üzerinde de geçerlidir.
 2. Monik bir ikinci dereceden polinom, kökü yoksa indirgenemezdir. $\mathbb{F}_3$ üzerinde bunlar $x^2 + 1$, $x^2 + x + 2$ ve $x^2 + 2x + 2$'dir.
-3. Rasyonel bir kök, 2'yi bölen bir tam sayı olurdu ve $(\pm 1)^4 + 2$ ile $(\pm 2)^4 + 2$ sayıları 0 değildir. Kök testi 4. derece için hiçbir şey ispatlamaz, çünkü $x^4 + 2$ iki ikinci dereceden polinomun çarpımı olabilir. Öyle değildir, çünkü 2 asalında bir Eisenstein polinomudur (@sec:irrt-eisenstein).
+3. Rasyonel bir kök, 2'yi bölen bir tam sayı olurdu ve $(\pm 1)^4 + 2$ ile $(\pm 2)^4 + 2$ sayıları 0 değildir. Kök testi 4. derece için hiçbir şey ispatlamaz, çünkü $x^4 + 2$ ikinci dereceden iki polinomun çarpımı olabilir. Öyle değildir, çünkü 2 asalında bir Eisenstein polinomudur (@sec:irrt-eisenstein).
 4. $\mathbb{F}_2$ üzerinde: $x^3 + 1 = (x + 1)(x^2 + x + 1)$ ve ikinci dereceden polinomun kökü yoktur. $\mathbb{F}_3$ üzerinde: Frobenius dönüşümü gereğince $x^3 + 1 = (x + 1)^3$ olur.
 :::
 
@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:irrt-eisenstein-check
-5 asalı alt katsayıları $0, 0, 0, 15, 10$ böler, $3$'ü bölmez ve $25 \nmid 10$. 2 asalı için 15 katsayısı tektir; 3 asalı ise baş katsayıyı böler ama 10'u bölmez. İçerik $\gcd(3, 15, 10) = 1$'dir, yani polinom ilkeldir ve @thm:irrt-eisenstein gereğince $\mathbb{Z}[x]$ içinde indirgenemezdir.
+5 asalı $0, 0, 0, 15, 10$ alt katsayılarını böler, $3$'ü bölmez ve $25 \nmid 10$. 2 asalı için 15 katsayısı tek sayıdır; 3 asalı ise baş katsayıyı böler ama 10'u bölmez. İçerik $\gcd(3, 15, 10) = 1$'dir, yani polinom ilkeldir ve @thm:irrt-eisenstein gereğince $\mathbb{Z}[x]$ içinde indirgenemezdir.
 :::
 
 ::: solution exr:irrt-f2-quartic
@@ -69,7 +69,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:irrt-x4-plus-1-q
-Rasyonel bir kök $\pm 1$ olurdu ve $(\pm 1)^4 + 1 = 2$. $\mathbb{Q}$ üzerinde iki ikinci dereceden polinoma çarpanlara ayırma, @prop:pring-irreducible-over-fraction-field gereğince $\mathbb{Z}$ üzerinde bir çarpanlara ayırma verir ve işaret değiştirdikten sonra iki çarpanı da monik alabiliriz. $(x^2 + ax + b)(x^2 + cx + d)$ içinde katsayıları karşılaştırmak $a + c = 0$, $b + d + ac = 0$, $ad + bc = 0$ ve $bd = 1$ verir. Yani $c = -a$ ve $a(d - b) = 0$. $a = 0$ ise $b + d = 0$ ve $bd = 1$, yani $b^2 = -1$ olur, bu imkânsızdır. $a \neq 0$ ise $b = d = \pm 1$ ve $a^2 = b + d = \pm 2$ olur, bu da imkânsızdır.
+Rasyonel bir kök $\pm 1$ olurdu ve $(\pm 1)^4 + 1 = 2$. $\mathbb{Q}$ üzerinde ikinci dereceden iki polinoma ayrılış, @prop:pring-irreducible-over-fraction-field gereğince $\mathbb{Z}$ üzerinde bir çarpanlara ayırma verir ve işaret değiştirdikten sonra iki çarpanı da monik alabiliriz. $(x^2 + ax + b)(x^2 + cx + d)$ içinde katsayıları karşılaştırmak $a + c = 0$, $b + d + ac = 0$, $ad + bc = 0$ ve $bd = 1$ verir. Yani $c = -a$ ve $a(d - b) = 0$. $a = 0$ ise $b + d = 0$ ve $bd = 1$, yani $b^2 = -1$ olur, bu imkânsızdır. $a \neq 0$ ise $b = d = \pm 1$ ve $a^2 = b + d = \pm 2$ olur, bu da imkânsızdır.
 :::
 
 ::: solution exr:irrt-artin-schreier-root
@@ -92,7 +92,7 @@ Formül $N_3(3) = (27 - 3)/3 = 8$ verir. @prop:irrt-frobenius-product gereğince
 ::: solution exr:irrt-phi9
 1. $u = (x + 1)^3 = x^3 + 3x^2 + 3x + 1$ olsun. O zaman $\Phi_9(x + 1) = u^2 + u + 1 = x^6 + 6x^5 + 15x^4 + 21x^3 + 18x^2 + 9x + 3$. 3 asalı ilk katsayı dışındaki bütün katsayıları böler ve $9 \nmid 3$.
 2. İlkel $p^k$. dereceden birim kökler, $x^{p^k} - 1$'in $x^{p^{k-1}} - 1$'in kökü olmayan kökleridir. Yani $\Phi_{p^k} = (x^{p^k} - 1)/(x^{p^{k-1}} - 1)$ ve $y = x^{p^{k-1}}$ ile bu $(y^p - 1)/(y - 1) = \Phi_p(y)$ olur. $p$ modülünde Frobenius dönüşümü $\Phi_p(x^{p^{k-1}}) \equiv \Phi_p(x)^{p^{k-1}} \equiv (x - 1)^{(p-1)p^{k-1}}$ verir, çünkü $\Phi_p(x) \equiv (x - 1)^{p - 1}$. Yani $\Phi_{p^k}(x + 1) \equiv x^{\varphi(p^k)}$.
-3. $\Phi_{p^k}(1) = \Phi_p(1) = p$. Yani $\Phi_{p^k}(x + 1)$ monik, diğer katsayıları 2. madde gereğince $p$ ile bölünür ve sabit terimi $p$'dir. Bu polinom $p$ asalında bir Eisenstein polinomudur ve @prop:irrt-shift ispatı tamamlar.
+3. $\Phi_{p^k}(1) = \Phi_p(1) = p$. Yani $\Phi_{p^k}(x + 1)$ moniktir, diğer katsayıları 2. madde gereğince $p$ ile bölünür ve sabit terimi $p$'dir. Bu polinom $p$ asalında bir Eisenstein polinomudur ve @prop:irrt-shift ispatı tamamlar.
 :::
 
 ::: solution exr:irrt-non-monic-mod-p
@@ -109,7 +109,7 @@ Formül $N_3(3) = (27 - 3)/3 = 8$ verir. @prop:irrt-frobenius-product gereğince
 
 ::: solution exr:irrt-eisenstein-domain
 1. $f$ ilkel olsun ve $i < n$ için $\pi \mid a_i$, $\pi \nmid a_n$ ve $\pi^2 \nmid a_0$ olsun. O zaman $f$, $R[x]$ içinde ve $K[x]$ içinde indirgenemezdir. @thm:irrt-eisenstein ispatı $D = R/(\pi)$ ile çalışır; $\pi$ asal olduğundan $D$ bir tamlık bölgesidir. $f = gh$ ve dereceler $m, k \geq 1$ ise $D[x]$ içinde $\overline{g} \, \overline{h} = \overline{a_n} x^n$ olur. $L$, $D$'nin kesirler cismi olsun. $L[x]$ içinde tek türlü çarpanlama $\overline{g} = u x^m$ ve $\overline{h} = v x^k$ verir. Yani $\pi$, $g(0)$ ve $h(0)$'ı böler ve $\pi^2 \mid a_0$ olur, bu bir çelişkidir. $K$ üzerinde @prop:pring-irreducible-over-fraction-field kullanın.
-2. $(F[y])[x]$ içinde $x^n - y$ polinomu monik ve $F[y]$'nin $y$ asal elemanı $-y$ sabit terimini bir kez böler. Yani $y$ asal elemanında bir Eisenstein polinomudur.
+2. $(F[y])[x]$ içinde $x^n - y$ polinomu moniktir ve $F[y]$'nin $y$ asal elemanı $-y$ sabit terimini bir kez böler. Yani $y$ asal elemanında bir Eisenstein polinomudur.
 3. $(\mathbb{Q}[y])[x]$ içinde $x^2 + y^2 - 1 = x^2 + (y - 1)(y + 1)$. $y - 1$ elemanı asaldır, $0$ ve $(y - 1)(y + 1)$ katsayılarını böler ve $(y - 1)^2$, $(y - 1)(y + 1)$'i bölmez, çünkü $y + 1$, $y - 1$ ile bölünmez.
 :::
 
@@ -140,7 +140,7 @@ yani $F = G\varphi^t + H\varphi^s + pGH$. $p$ modülünde $\overline{F} = \overl
 :::
 
 ::: solution exr:irrt-lemniscate
-1. $2 + i$'nin normu 5 asalıdır, yani $2 + i$ bir Gauss asalıdır. $x^n - (2 + i)$ polinomu monik, $2 + i$ bütün alt katsayıları böler ve $(2 + i)^2$, $2 + i$'yi bölmez. @exr:irrt-eisenstein-domain gereğince kesirler cismi $\mathbb{Q}(i)$ üzerinde indirgenemezdir.
+1. $2 + i$'nin normu 5 asalıdır, yani $2 + i$ bir Gauss asalıdır. $x^n - (2 + i)$ polinomu moniktir, $2 + i$ bütün alt katsayıları böler ve $(2 + i)^2$, $2 + i$'yi bölmez. @exr:irrt-eisenstein-domain gereğince kesirler cismi $\mathbb{Q}(i)$ üzerinde indirgenemezdir.
 2. $x^4 + 1 = (x^2 - i)(x^2 + i)$. $\mathbb{Z}[i]$ üzerinde $2 = -i(1 + i)^2$, yani $(1 + i)^2$ sabit terim 2'yi böler ve üçüncü koşul $1 + i$'de sağlanmaz. Bu, çarpanlara ayırmayla tutarlıdır.
 3. $3 \equiv 3 \pmod 4$ olduğundan 3 tam sayısı bir Gauss asalıdır. $-3$ sabit terimini bir kez böler ve $\mathbb{Z}[i]$ içinde $9 \nmid 3$, çünkü $3/9$ bir Gauss tam sayısı değildir. Yani $x^2 - 3$ polinomu $\mathbb{Q}(i)$ üzerinde indirgenemezdir.
 :::
@@ -148,5 +148,5 @@ yani $F = G\varphi^t + H\varphi^s + pGH$. $p$ modülünde $\overline{F} = \overl
 ::: solution exr:irrt-count-compute
 1. İki fonksiyon her durumda uyuşur. $p = 2$ için değerler $N_2(13) = 630$, $N_2(14) = 1161$, $N_2(15) = 2182$ ve $N_2(16) = 4080$ olarak sürer. $p = 3$ için değerler $3, 3, 8, 18, 48, 116, 312, 810, 2184$'tür.
 2. $n N_p(n)/p^n$ oranı 1'e yaklaşır ve $p = 2$, $n = 16$ için $4080 \cdot 16/65536 \approx 0.996$'dır. @cor:irrt-exists sonucunda söylendiği gibi $1 - p^{\lfloor n/2 \rfloor + 1 - n}$ ile $1$ arasındadır.
-3. Fonksiyon, $n$. dereceden bütün $p^n$ monik polinomu dener. İndirgenebilir bir polinomun genellikle küçük bir çarpanı vardır ve erken durur. Yaklaşık $p^n/n$ tane indirgenemez polinomun her biri, derecesi en çok $n/2$ olan bütün monik polinomlara bölünür; bunlar $p = 2$ için yaklaşık $2p^{n/2}$ tanedir. Yani süre kabaca $p^{3n/2}/n$ gibi artar. $p = 2$ için $n = 16$'dan $n = 24$'e süre birkaç bin kat artar ve $2^{24}$ polinomluk liste çok bellek de ister.
+3. Fonksiyon, $n$. dereceden bütün $p^n$ monik polinomu dener. İndirgenebilir bir polinomun genellikle küçük bir çarpanı vardır ve erken durur. Yaklaşık $p^n/n$ tane indirgenemez polinomun her biri, derecesi en çok $n/2$ olan bütün monik polinomlara bölünür; bunlar $p = 2$ için yaklaşık $2p^{n/2}$ tanedir. Yani süre kabaca $p^{3n/2}/n$ gibi artar. $p = 2$ için $n = 16$'dan $n = 24$'e süre birkaç bin katına çıkar ve $2^{24}$ polinomluk liste çok bellek de ister.
 :::

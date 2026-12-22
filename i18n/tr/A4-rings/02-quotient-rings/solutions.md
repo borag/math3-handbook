@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rquo-first
-1. $0$ noktasında değerlendirme $\mathbb{Q}[x]$'i $\mathbb{Q}$ üzerine gönderir ve çekirdeği $(x)$ olur. Yani $\mathbb{Q}[x]/(x) \cong \mathbb{Q}$.
+1. $0$ noktasında değerlendirme $\mathbb{Q}[x]$'i $\mathbb{Q}$'ya örten biçimde gönderir ve çekirdeği $(x)$ olur. Yani $\mathbb{Q}[x]/(x) \cong \mathbb{Q}$.
 2. Evet, çünkü $2^2 = 4 \equiv -1 \pmod 5$ olduğundan @ex:rquo-gaussian-z5 içindeki ispat $3$ yerine $2$ ile çalışır. $a + bi = -b(2 - i) + (a + 2b)$ ve $5 = (2 - i)(2 + i)$ olduğundan çekirdek $(2 - i)$ olur.
 3. $x^2 - x = x(x - 1)$, $0$ ve $1$ noktalarında sıfır olur.
 :::
@@ -32,12 +32,12 @@ reviewed_by: ""
 1. $(4)$ ne asaldır ne maksimaldir, çünkü $2 \cdot 2 \in (4)$. $(7)$ asal ve maksimaldir. $(0)$ asaldır ama maksimal değildir.
 2. $\mathbb{Q}[x]/(x) \cong \mathbb{Q}$ bir cisimdir, bu yüzden $(x)$, $\mathbb{Q}[x]$ içinde maksimaldir. $\mathbb{Z}[x]$ içinde bölüm halkası $\mathbb{Z}$ olur, bu yüzden orada $(x)$ maksimal değildir.
 3. @exr:rquo-primes-zn gereğince bunlar $(\bar 2)$ ve $(\bar 3)$ olur.
-4. Evet. $f \mapsto \overline{f(0)}$ dönüşümü $\mathbb{F}_3$ üzerine olup çekirdeği @ex:rquo-zx-chain içindeki gibi $(3, x)$ olur.
+4. Evet. $f \mapsto \overline{f(0)}$ dönüşümü $\mathbb{F}_3$'e örtendir ve çekirdeği @ex:rquo-zx-chain içindeki gibi $(3, x)$ olur.
 :::
 
 ::: answer chk:rquo-zorn
 1. $(2)$, $(3)$ ve $(5)$: $60$'ın her asal çarpanı için bir tane. Toplam üç tane vardır.
-2. $a - b \in U$ ispatında: $U$'nun iki elemanı $\mathcal{C}$'nin tek bir ideali içinde olmalıdır.
+2. $a - b \in U$ ispatında: $U$'nun iki elemanı $\mathcal{C}$'nin aynı ideali içinde olmalıdır.
 3. Hayır. $M_0$ içindedir ve $f(t) = t$ fonksiyonu $M_0$ içinde olup ideal içinde değildir, çünkü $f(1) = 1$. Yani $M_0$ onu içeren maksimal bir idealdir, $M_1$ de öyledir.
 :::
 
@@ -75,7 +75,7 @@ $(n)$ ideali, $n(c + di) = nc + ndi$ biçimindeki sayıların kümesidir. Yani $
 :::
 
 ::: solution exr:rquo-zx-mod-x
-1. $a$ noktasında değerlendirme $\mathbb{Z}[x]$'i $\mathbb{Z}$ üzerine gönderir. $x - a$ monik olduğundan bölme $\mathbb{Z}$ üzerinde çalışır: $f = q \cdot (x - a) + f(a)$. Yani ancak ve ancak $f \in (x - a)$ ise $f(a) = 0$ olur ve birinci izomorfizma teoremi $\mathbb{Z}[x]/(x - a) \cong \mathbb{Z}$ verir.
+1. $a$ noktasında değerlendirme $\mathbb{Z}[x]$'i $\mathbb{Z}$'ye örten biçimde gönderir. $x - a$ monik olduğundan bölme $\mathbb{Z}$ üzerinde çalışır: $f = q \cdot (x - a) + f(a)$. Yani ancak ve ancak $f \in (x - a)$ ise $f(a) = 0$ olur ve birinci izomorfizma teoremi $\mathbb{Z}[x]/(x - a) \cong \mathbb{Z}$ verir.
 2. $x$'in $\alpha$ sınıfı sıfırdan farklıdır ama $\alpha^2 = 0$. Sınıflar, $a, b \in \mathbb{Z}$ olmak üzere $a + b\alpha$ biçimindedir ve $(a + b\alpha)^k = a^k + k a^{k-1} b \alpha$ olur. Yani $a + b\alpha$, ancak ve ancak $a = 0$ ise nilpotenttir. Nilpotent elemanlar $b\alpha$ biçimindekilerdir.
 3. Hayır. $x^2 - x = x(x - 1)$ olduğundan $\alpha(\alpha - 1) = 0$ olur ve iki çarpan da sıfırdan farklıdır, çünkü $x^2 - x$, birinci dereceden sıfırdan farklı bir polinomu bölmez.
 :::
@@ -115,13 +115,13 @@ $\pi : R \to R/I$ bölüm dönüşümü örtendir, bu yüzden @prop:rquo-image-p
 
 ::: solution exr:rquo-finite-prime-maximal
 1. $P$, sonlu bir değişmeli $R$ halkasında asal ise $R/P$ sonlu bir tamlık bölgesidir. @exr:rng-finite-domain gereğince bu bir cisimdir, bu yüzden $P$ maksimaldir.
-2. $P = \{0\} \times \mathbb{Z}$, $\mathbb{Z} \times \mathbb{Z}$'i $\mathbb{Z}$ üzerine gönderen $(a, b) \mapsto a$ dönüşümünün çekirdeğidir. $\mathbb{Z}$ bölüm halkası bir tamlık bölgesidir ama cisim değildir, bu yüzden $P$ asaldır ama maksimal değildir.
+2. $P = \{0\} \times \mathbb{Z}$, $\mathbb{Z} \times \mathbb{Z}$'i $\mathbb{Z}$'ye örten biçimde gönderen $(a, b) \mapsto a$ dönüşümünün çekirdeğidir. $\mathbb{Z}$ bölüm halkası bir tamlık bölgesidir ama cisim değildir, bu yüzden $P$ asaldır ama maksimal değildir.
 :::
 
 ::: solution exr:rquo-sum-quotient
 1. $I + J$, $I$'yı içeren bir idealdir. $J$'nin görüntüsü, $b \in J$ olan $b + I$ sınıflarının kümesidir. $a \in I$ için $a + b + I = b + I$ olduğundan bu küme aynı zamanda $I + J$ elemanlarının sınıflarının kümesidir, yani $(I + J)/I$'dır. Şimdi @prop:rquo-third-isomorphism önermesini $I \subseteq I + J$ için uygulayın.
 2. $\mathbb{Z}$ içinde $I = (m)$ ve $J = (n)$ alın. Bézout gereğince $(m) + (n) = (\gcd(m, n))$ olur ve madde 1 iddiayı verir.
-3. Önce $x^2 + 1$'i sıfırlamak $\mathbb{Z}[i]/(i - 2) = \mathbb{Z}[i]/(2 - i)$ verir. Önce $x - 2$'yi sıfırlamak @exr:rquo-zx-mod-x gereğince $\mathbb{Z}$ verir ve $x^2 + 1$, $5$'e gider, bu yüzden sonuç $\mathbb{Z}/5$ olur. Yani $\mathbb{Z}[i]/(2 - i) \cong \mathbb{Z}/5$. Karmaşık eşlenik alma $(2 + i)$'yi $(2 - i)$ üzerine gönderir ve bu @ex:rquo-gaussian-z5 ile uyuşur.
+3. Önce $x^2 + 1$'i sıfırlamak $\mathbb{Z}[i]/(i - 2) = \mathbb{Z}[i]/(2 - i)$ verir. Önce $x - 2$'yi sıfırlamak @exr:rquo-zx-mod-x gereğince $\mathbb{Z}$ verir ve $x^2 + 1$, $5$'e gider, bu yüzden sonuç $\mathbb{Z}/5$ olur. Yani $\mathbb{Z}[i]/(2 - i) \cong \mathbb{Z}/5$. Karmaşık eşlenik alma altında $(2 + i)$ idealinin görüntüsü $(2 - i)$ idealidir ve bu @ex:rquo-gaussian-z5 ile uyuşur.
 :::
 
 ::: solution exr:rquo-2x-not-principal
@@ -129,7 +129,7 @@ $(2, x) = (g)$ olsun. O zaman bir $h$ için $2 = gh$ olur. $\mathbb{Z}[x]$ için
 :::
 
 ::: solution exr:rquo-kronecker
-1. Katsayıların $p$ modülünde indirgenmesi $\mathbb{Z}[x]$'i çekirdeği $(p)$ olan $\mathbb{F}_p[x]$ üzerine gönderir ve $(p, f)$'yi $(\bar f)$ üzerine gönderir. @exr:rquo-sum-quotient gereğince $\mathbb{Z}[x]/(p, f) \cong \mathbb{F}_p[x]/(\bar f)$. @thm:rquo-adjoin-root gereğince bu, $p^n$ elemanlı bir cisimdir, bu yüzden $(p, f)$ maksimaldir.
+1. Katsayıların $p$ modülünde indirgenmesi $\mathbb{Z}[x]$'i $\mathbb{F}_p[x]$'e örten biçimde gönderir; bu dönüşümün çekirdeği $(p)$, $(p, f)$ idealinin görüntüsü ise $(\bar f)$'dir. @exr:rquo-sum-quotient gereğince $\mathbb{Z}[x]/(p, f) \cong \mathbb{F}_p[x]/(\bar f)$. @thm:rquo-adjoin-root gereğince bu, $p^n$ elemanlı bir cisimdir, bu yüzden $(p, f)$ maksimaldir.
 2. @ex:rquo-two-steps içindeki işlemi 3 yerine $p$ ile tekrarlayın.
 3. $p = 2$ için $x^2 + 1 = (x + 1)^2$. $p \equiv 1 \pmod 4$ ve $m = (p - 1)/2$ olsun, bu sayı çifttir. $(p - 1)!$ içinde $k$ ile $p - k \equiv -k$ sayılarını eşleyin:
 $$ -1 \equiv (p - 1)! \equiv \prod_{k = 1}^{m} k(-k) = (-1)^m (m!)^2 = (m!)^2 \pmod p . $$

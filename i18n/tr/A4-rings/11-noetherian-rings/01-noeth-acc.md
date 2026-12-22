@@ -10,7 +10,7 @@ Bu bölümde halkalar değişmeli ve $1$ elemanlıdır. Modül, Bölüm 8'deki g
 
 ## Üç koşul
 
-$M$ bir $R$-modülü olsun. Alt modüllerin bir *artan zinciri*, $M$'nin alt modüllerinden oluşan $N_1 \subseteq N_2 \subseteq N_3 \subseteq \cdots$ dizisidir. Her $m \geq n$ için $N_m = N_n$ olacak şekilde bir $n$ varsa zincir *durur*. $R$ halkası kendi üzerinde bir modül olarak alındığında alt modüller idealdir. Bu yüzden $R$'nin alt modüllerinin bir artan zinciri, $R$'nin ideallerinin bir artan zinciridir.
+$M$ bir $R$-modülü olsun. Alt modüllerin bir *artan zinciri*, $M$'nin alt modüllerinden oluşan $N_1 \subseteq N_2 \subseteq N_3 \subseteq \cdots$ dizisidir. Her $m \geq n$ için $N_m = N_n$ olacak şekilde bir $n$ varsa zincir *durur*. $R$ halkası kendi üzerinde bir modül olarak alındığında alt modüller ideallerdir. Bu yüzden $R$'nin alt modüllerinin bir artan zinciri, $R$'nin ideallerinin bir artan zinciridir.
 
 ::: definition def:noeth-acc (Artan zincir koşulu)
 $M$'nin alt modüllerinin her artan zinciri duruyorsa, $R$-modülü $M$ **artan zincir koşulu**nu (ascending chain condition) sağlar. $R$ halkası, $R$-modülü olarak bu koşulu sağlıyorsa, yani $R$'nin ideallerinin her artan zinciri duruyorsa, halka da bu koşulu sağlar.
@@ -65,7 +65,7 @@ Her cisim ve her esas ideal bölgesi bir Noether halkasıdır. $\mathbb{Z}$, bir
 :::
 
 ::: proof
-Bir esas ideal bölgesinde her idealin tek bir üreteci vardır, bu yüzden 3. biçim geçerlidir. Bir cismin yalnızca $0$ ve $(1)$ idealleri vardır ve cisim bir esas ideal bölgesidir. $\mathbb{Z}$, $F[x]$ ve $\mathbb{Z}[i]$ Öklid bölgesidir (Bölüm 4), dolayısıyla esas ideal bölgesidir (@thm:ufd-euclidean-pid). $\mathbb{Z}/n$ halkasının yalnızca sonlu sayıda ideali vardır, bu yüzden her zincir durur.
+Bir esas ideal bölgesinde her ideal tek bir elemanla üretilir, bu yüzden 3. biçim geçerlidir. Bir cismin yalnızca $0$ ve $(1)$ idealleri vardır ve cisim bir esas ideal bölgesidir. $\mathbb{Z}$, $F[x]$ ve $\mathbb{Z}[i]$ Öklid bölgesidir (Bölüm 4), dolayısıyla esas ideal bölgesidir (@thm:ufd-euclidean-pid). $\mathbb{Z}/n$ halkasının yalnızca sonlu sayıda ideali vardır, bu yüzden her zincir durur.
 :::
 
 ::: lean prop:noeth-pid
@@ -74,7 +74,7 @@ Bir esas ideal bölgesinde her idealin tek bir üreteci vardır, bu yüzden 3. b
 $n$ asal değilse $\mathbb{Z}/n$ halkası bir tamlık bölgesi değildir ama yine de Noether halkasıdır. Aynı gerekçeyle her sonlu halka bir Noether halkasıdır.
 
 ::: example ex:noeth-infinitely-many (Sonsuz sayıda değişken)
-$R = \mathbb{Z}[x_1, x_2, x_3, \dots]$, sayılabilir sonsuzlukta değişkenli polinomların halkası olsun. Her eleman, bu değişkenlerden sonlu sayıda olanının bir polinomudur. Şu zincir
+$R = \mathbb{Z}[x_1, x_2, x_3, \dots]$, sayılabilir sonsuz sayıda değişkenli polinomların halkası olsun. Her eleman, bu değişkenlerden sonlu sayıda olanının bir polinomudur. Şu zincir
 $$ (x_1) \subseteq (x_1, x_2) \subseteq (x_1, x_2, x_3) \subseteq \cdots $$
 hiç durmaz. Gerçekten de, $x_1, \dots, x_n$ değişkenlerini $0$'a götüren ve öteki değişkenleri sabit bırakan $R \to R$ homomorfizması $(x_1, \dots, x_n)$ idealini sıfırlar ama $x_{n+1}$'i sıfırlamaz. Dolayısıyla $x_{n+1} \notin (x_1, \dots, x_n)$ olur ve her adım kesindir. $R$ bir Noether halkası değildir ve zincirin birleşimi olan $(x_1, x_2, \dots)$ ideali sonlu üreteçli değildir. @fig:noeth-chain içindeki resim bu zinciri, $\mathbb{Z}$'de duran bir zincirin yanında gösterir.
 :::

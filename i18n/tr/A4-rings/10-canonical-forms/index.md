@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A2, Bölüm 6 ve 7, bir cisim üzerindeki kare matrisleri benzerliğe göre sınıflandırdı. Jordan biçimini genelleştirilmiş özuzaylardan ve zincirlerden, rasyonel kanonik biçimi ise devirli alt uzaylardan ve $xI - A$ matrisinin Smith biçiminden kurdu. Her ispat kendi amacı için yapılmıştı. Bu kitabın Bölüm 9'u, bir esas ideal bölgesi üzerindeki her sonlu üreteçli modül için tek bir teorem ispatladı. Bu bölüm o teoremi $F[x]$ halkasına ve bir matrisin $V_A$ modülüne uygular ve A2'nin iki biçimini de sonuç olarak elde eder.
+A2, Bölüm 6 ve 7, bir cisim üzerindeki kare matrisleri benzerlik farkıyla sınıflandırdı. Jordan biçimini genelleştirilmiş özuzaylardan ve zincirlerden, rasyonel kanonik biçimi ise devirli alt uzaylardan ve $xI - A$ matrisinin Smith biçiminden kurdu. Her ispat kendi amacı için yapılmıştı. Bu kitabın Bölüm 9'u, bir esas ideal bölgesi üzerindeki her sonlu üreteçli modül için tek bir teorem ispatladı. Bu bölüm o teoremi $F[x]$ halkasına ve bir matrisin $V_A$ modülüne uygular ve A2'nin iki biçimini de sonuç olarak elde eder.
 
-@fig:canf-opening içindeki resim, tek bir matris için bütün yolu gösteriyor. $A$ matrisi, $V_A$ modülünü $xI - A$ aracılığıyla sunar. $xI - A$ matrisinin Smith normal biçimi değişmez çarpanları verir ve bunlar rasyonel kanonik biçimi verir. Değişmez çarpanların asal kuvvet çarpanları, yani elemanter bölenler, özdeğerler $F$ içinde olduğunda Jordan biçimini verir.
+@fig:canf-opening içindeki resim, bir matris için bütün yolu gösteriyor. $A$ matrisi, $V_A$ modülünü $xI - A$ aracılığıyla sunar. $xI - A$ matrisinin Smith normal biçimi değişmez çarpanları verir ve bunlar rasyonel kanonik biçimi verir. Değişmez çarpanların asal kuvvet çarpanları, yani elemanter bölenler, özdeğerler $F$ içinde olduğunda Jordan biçimini verir.
 
 ::: figure fig:canf-opening {fig=a4-canf-opening width=1.0}
 Tek bir matris ve onun üç biçimi. Solda: tam sayılardan oluşan $3 \times 3$ boyutunda bir $A$ matrisi. İkincisi: $\mathbb{Q}[x]$ üzerinde $xI - A$ matrisinin Smith normal biçimi; tek değişmez çarpanı $(x - 1)^2(x - 2)$'dir. Üçüncüsü: rasyonel kanonik biçim, yani bu çarpanın eşlik matrisi. Sağda: Jordan biçimi; $J_2(1)$ ve $J_1(2)$ blokları boyalı.
 :::
 
-Bölüm önce $V_T$ modülünü $F[x]$ üzerinde sonlu üreteçli bir burulma modülü olarak okur ve $xI - A$ matrisinin onu sunduğunu ispatlar. Sonra yapı teoremi rasyonel kanonik biçimi, benzerlik testini ve Jordan biçimini verir. $A - \lambda I$ matrisinin kuvvetlerinin rankları, tekliğe ilişkin teoremin sayma argümanıyla Jordan bloklarını sayar. Cayley-Hamilton teoremi ve köşegenleştirilebilir bir matris için test, değişmez çarpanlardan çıkar. Bir sözlük, A3'teki değişmeli grupları A2'deki operatörlerle eşleştirir. Bölüm, sonlu bir cisim üzerindeki $2 \times 2$ matrislerin benzerlik sınıflarıyla biter. Bir Go paketi, Bölüm 9'daki Smith normal biçimiyle bir rasyonel matrisin rasyonel biçimini ve Jordan biçimini hesaplar.
+Bölüm önce $V_T$ modülünü $F[x]$ üzerinde sonlu üreteçli bir burulma modülü olarak okur ve $xI - A$ matrisinin onu sunduğunu ispatlar. Sonra yapı teoremi rasyonel kanonik biçimi, benzerlik testini ve Jordan biçimini verir. $A - \lambda I$ matrisinin kuvvetlerinin rankları, teklik teoreminin sayma argümanıyla Jordan bloklarını sayar. Cayley-Hamilton teoremi ve köşegenleştirilebilir bir matris için test, değişmez çarpanlardan çıkar. Bir sözlük, A3'teki değişmeli grupları A2'deki operatörlerle eşleştirir. Bölüm, sonlu bir cisim üzerindeki $2 \times 2$ matrislerin benzerlik sınıflarıyla biter. Bir Go paketi, Bölüm 9'daki Smith normal biçimiyle bir rasyonel matrisin rasyonel biçimini ve Jordan biçimini hesaplar.
 
 ## Hedefler
 

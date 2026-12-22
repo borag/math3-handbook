@@ -133,7 +133,7 @@ $R$ değişmeli bir halka ve $J$, $M_n(R)$'nin bir ideali olsun. $I$, $J$'nin ma
 :::
 
 ::: solution exr:rng-quaternions-division
-$\overline{pq} = \bar q \bar p$ eşitliğinin iki tarafı da $p$'de ve $q$'da toplamsaldır, dolayısıyla $p, q \in \{1, i, j, k\}$ için kontrol etmek yeter. Örneğin $\overline{ij} = \bar k = -k$ ve $\bar j \bar i = (-j)(-i) = ji = -k$. $v = bi + cj + dk$ olmak üzere $q = a + v$ için $\bar q = a - v$ olur, dolayısıyla @exr:rng-hamilton alıştırmasının 2. maddesiyle $q\bar q = a^2 - v^2 = a^2 + b^2 + c^2 + d^2$ ve $\bar q q$ de aynıdır. O zaman $N(pq) = pq\overline{pq} = p q \bar q \bar p = p N(q) \bar p = N(p)N(q)$, çünkü gerçek sayı $N(q)$, $p$ ile değişir. $q \neq 0$ için $N(q) > 0$ ve $q^{-1} = \bar q / N(q)$. Böylece sıfırdan farklı her kuaterniyon tersinirdir ve $\mathbb{H}$ bir bölme halkasıdır. $q = 1 + i + j + k$ için $N(q) = 4$ ve $q^{-1} = (1 - i - j - k)/4$.
+$\overline{pq} = \bar q \bar p$ eşitliğinin iki tarafı da $p$'de ve $q$'da toplamsaldır, dolayısıyla $p, q \in \{1, i, j, k\}$ için kontrol etmek yeter. Örneğin $\overline{ij} = \bar k = -k$ ve $\bar j \bar i = (-j)(-i) = ji = -k$. $v = bi + cj + dk$ olmak üzere $q = a + v$ için $\bar q = a - v$ olur, dolayısıyla @exr:rng-hamilton alıştırmasının 2. maddesiyle $q\bar q = a^2 - v^2 = a^2 + b^2 + c^2 + d^2$ ve $\bar q q$ de aynıdır. O zaman $N(pq) = pq\overline{pq} = p q \bar q \bar p = p N(q) \bar p = N(p)N(q)$, çünkü gerçek sayı $N(q)$, $p$ ile değişmelidir. $q \neq 0$ için $N(q) > 0$ ve $q^{-1} = \bar q / N(q)$. Böylece sıfırdan farklı her kuaterniyon tersinirdir ve $\mathbb{H}$ bir bölme halkasıdır. $q = 1 + i + j + k$ için $N(q) = 4$ ve $q^{-1} = (1 - i - j - k)/4$.
 :::
 
 ::: solution exr:rng-hamilton

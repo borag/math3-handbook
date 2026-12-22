@@ -8,16 +8,16 @@ reviewed_by: ""
 
 Bu test, bu kitabın A3 Gruplar, A2 İleri Doğrusal Cebir ve F1 İspatlar kitaplarından kullandığı becerileri kontrol eder. 15 sorusu vardır. Soruları kalemle ve bilgisayar kullanmadan çözün. Çoğu kişinin yaklaşık 40 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:a4-answers kısmındadır ve her cevap, o beceriyi öğreten A3, A2 ya da F1 kısmının adını verir.
 
-12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 1 ile 4 arası, soru 7 ve soru 12 ile 15 arası Bölüm 1'den itibaren gerekir. Soru 8 ve 9, Bölüm 2, 4 ve 5 için gerekir. Soru 5 ve 6 Bölüm 9 için, soru 10 ve 11 de Bölüm 10 için gerekir.
+12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 1-4, 7 ve 12-15 Bölüm 1'den itibaren gerekir. Soru 8 ve 9, Bölüm 2, 4 ve 5 için gerekir. Soru 5 ve 6 Bölüm 9 için, soru 10 ve 11 de Bölüm 10 için gerekir.
 
 ## Gruplar
 
 1. $\varphi : \mathbb{Z} \to \mathbb{Z}/12$ dönüşümü $n$'yi $4n$'nin sınıfına götürür. $\varphi$ dönüşümünün toplama altında bir grup homomorfizması olduğunu gösterin. Çekirdeğini ve görüntüsünü bulun.
-2. $\mathbb{Z}/12$ içinde $N = \{0, 4, 8\}$ olsun. $N$ alt grubunun yan kümelerini sıralayın. $(\mathbb{Z}/12)/N$ bölüm grubu hangi gruptur?
+2. $\mathbb{Z}/12$ içinde $N = \{0, 4, 8\}$ olsun. $N$ alt grubunun yan kümelerini listeleyin. $(\mathbb{Z}/12)/N$ bölüm grubu hangi gruptur?
 3. Birinci izomorfizma teoremini kullanarak $\mathrm{GL}_2(\mathbb{R})/\mathrm{SL}_2(\mathbb{R})$ grubunun, sıfırdan farklı gerçek sayıların çarpma altındaki grubuna izomorf olduğunu gösterin.
-4. $U(15)$ tersinir elemanlar grubunun elemanlarını sıralayın ve her elemanın mertebesini bulun.
-5. 72 mertebeli değişmeli grupları, izomorfizma farkıyla, değişmez çarpanlar biçiminde sıralayın.
-6. $A = \begin{bmatrix} 2 & 4 \\ 6 & 8 \end{bmatrix}$ tam sayı matrisinin Smith biçimini bulun. $\mathbb{Z}^2$ grubunun, $A$ matrisinin sütunlarının ürettiği alt gruba göre bölümü hangi gruptur?
+4. $U(15)$ tersinir elemanlar grubunun elemanlarını listeleyin ve her elemanın mertebesini bulun.
+5. 72 mertebeli değişmeli grupları, izomorfizma farkıyla, değişmez çarpanlar biçiminde listeleyin.
+6. $A = \begin{bmatrix} 2 & 4 \\ 6 & 8 \end{bmatrix}$ tam sayı matrisinin Smith biçimini bulun. $\mathbb{Z}^2$ grubunun, $A$ matrisinin sütunlarının ürettiği alt gruba göre bölüm grubu hangi gruptur?
 
 ## Doğrusal cebir
 

@@ -27,11 +27,11 @@ Bu, @ex:rquo-two-steps içindeki argümandır; $3$ yerine $p$ vardır. $\mathbb{
 Demek ki $p$, ancak ve ancak $\mathbb{F}_p[x]/(x^2 + 1)$ bir tamlık bölgesi ise bir Gauss asalıdır (@prop:ufd-prime-ideal). Bir cisim üzerinde ikinci dereceden bir polinom, ancak ve ancak kökü yoksa indirgenemezdir. $x^2 + 1$ polinomunun $\mathbb{F}_p$ içinde kökü yoksa bölüm halkası bir cisimdir (@prop:rquo-irreducible-maximal). Bir $c$ kökü varsa bölüm halkasında $(x - c)(x + c) = 0$ olur ve iki çarpan da sıfırdan farklıdır. Yani $p$, ancak ve ancak $-1$ sayısı $p$ modülünde bir kare değilse $\mathbb{Z}[i]$ içinde asal kalır.
 
 ::: lemma lem:ufd-minus-one-square (Eksi bir ne zaman karedir)
-$p$ bir tek asal olsun. O zaman ancak ve ancak $p \equiv 1 \pmod 4$ ise $-1$ sayısı $p$ modülünde bir karedir.
+$p$, tek sayı olan bir asal olsun. O zaman ancak ve ancak $p \equiv 1 \pmod 4$ ise $-1$ sayısı $p$ modülünde bir karedir.
 :::
 
 ::: proof
-$a^2 \equiv -1$ ise $a^4 \equiv 1$ ve $a^2 \not\equiv 1$ olur. Bu yüzden $a$, mertebesi $p - 1$ olan $\mathbb{F}_p^\times$ grubundaki mertebesi 4'tür. Lagrange teoremine göre $4 \mid p - 1$.
+$a^2 \equiv -1$ ise $a^4 \equiv 1$ ve $a^2 \not\equiv 1$ olur. Bu yüzden $a$'nın, mertebesi $p - 1$ olan $\mathbb{F}_p^\times$ grubundaki mertebesi 4'tür. Lagrange teoremine göre $4 \mid p - 1$.
 
 Tersine, $p = 4m + 1$ olsun. $1, \dots, 2m$ içindeki her $k$'yi $p - k \equiv -k$ ile eşleştirin. Wilson teoremi (@exr:pc-wilson) şunu verir:
 $$ -1 \equiv (p - 1)! = \prod_{k=1}^{2m} k (p - k) \equiv \prod_{k=1}^{2m} (-k^2) = (-1)^{2m} \bigl( (2m)! \bigr)^2 . $$
@@ -60,7 +60,7 @@ Normu asal olan bir eleman indirgenemezdir: $\pi = \alpha \beta$ ise $N(\alpha) 
 
 Teoremin 2. maddesi, @lem:ufd-minus-one-square ve ondan önceki açıklamadan çıkar.
 
-Teoremin 3. maddesi için, lemma gereğince $p \mid c^2 + 1 = (c + i)(c - i)$ olacak biçimde bir $c$ seçin. $p$ asalı iki çarpanı da bölmez, çünkü $(c \pm i)/p$ sayısının sanal kısmı $\pm 1/p$'dir. Yani $p$ asal değildir ve $\mathbb{Z}[i]$ bir PID olduğundan indirgenemez de değildir. $p = \alpha \beta$ yazın; çarpanlar tersinir değildir. O zaman $N(\alpha) N(\beta) = p^2$ olur ve iki norm da 1'den büyüktür, bu yüzden $N(\alpha) = p$. $\pi = \alpha$ olsun. O zaman $\pi$ indirgenemezdir, $\pi \bar\pi = N(\pi) = p$ olur ve dolayısıyla $\beta = \bar\pi$. $\pi = a + bi$ iken $\bar\pi = u \pi$ ise dört tersinir elemanı kontrol etmek $a = 0$, $b = 0$ ya da $a = \pm b$ verir. O zaman $p = a^2 + b^2$ bir kare ya da çift sayı olur ve bu yanlıştır.
+Teoremin 3. maddesi için, lemma gereğince $p \mid c^2 + 1 = (c + i)(c - i)$ olacak biçimde bir $c$ seçin. $p$ asalı iki çarpandan hiçbirini bölmez, çünkü $(c \pm i)/p$ sayısının sanal kısmı $\pm 1/p$'dir. Yani $p$ asal değildir ve $\mathbb{Z}[i]$ bir PID olduğundan indirgenemez de değildir. $p = \alpha \beta$ yazın; çarpanlar tersinir değildir. O zaman $N(\alpha) N(\beta) = p^2$ olur ve iki norm da 1'den büyüktür, bu yüzden $N(\alpha) = p$. $\pi = \alpha$ olsun. O zaman $\pi$ indirgenemezdir, $\pi \bar\pi = N(\pi) = p$ olur ve dolayısıyla $\beta = \bar\pi$. $\pi = a + bi$ iken $\bar\pi = u \pi$ ise dört tersinir elemanı kontrol etmek $a = 0$, $b = 0$ ya da $a = \pm b$ verir. O zaman $p = a^2 + b^2$ bir kare ya da çift sayı olur ve bu yanlıştır.
 
 Son olarak $\pi$ herhangi bir Gauss asalı ve $p$ onun altındaki asal olsun. O zaman $\pi$, $p$'nin listedeki çarpanlara ayrılışını böler. Bu çarpanlar asal olduğu için $\pi$, çarpanlardan birinin ilişkili elemanıdır. Listede aynı $p$ ile ve $N(\pi) = p$ olan iki asal $\pi$ ve $\bar\pi$'dir ve bunlar ilişkili elemanlar değildir.
 :::
@@ -81,7 +81,7 @@ Normu en çok 400 olan 316 Gauss asalı; $a + bi$ için $(a, b)$ noktalarında b
 ## İki kare toplamı
 
 ::: theorem thm:ufd-two-squares (İki kare toplamı üzerine Fermat teoremi)
-Bir tek $p$ asalı, ancak ve ancak $p \equiv 1 \pmod 4$ ise $a^2 + b^2$ biçiminde iki kare toplamıdır. Bu durumda $\{a^2, b^2\}$ ikilisi tektir.
+Tek sayı olan bir $p$ asalı, ancak ve ancak $p \equiv 1 \pmod 4$ ise $a^2 + b^2$ biçiminde iki kare toplamıdır. Bu durumda $\{a^2, b^2\}$ ikilisi tektir.
 :::
 
 ::: proof

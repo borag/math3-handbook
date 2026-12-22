@@ -28,7 +28,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:modh-direct-sums
-1. $\mathbb{Z}/10 = \{0, 5\} \oplus \{0, 2, 4, 6, 8\}$. İkisi yalnızca $0$'da kesişir ve toplamda $2 \cdot 5 = 10$ eleman vardır.
+1. $\mathbb{Z}/10 = \{0, 5\} \oplus \{0, 2, 4, 6, 8\}$. İkisi yalnızca $0$'da kesişir ve toplamlarının $2 \cdot 5 = 10$ elemanı vardır.
 2. Evet. $D = \mathbb{Z}(1, 1)$ alt modülünün tümleyeni $K = \mathbb{Z}(1, 0)$'dır: $D \cap K = 0$ ve $D + K$, $(1, 0)$'ı ve $(1, 1) - (1, 0) = (0, 1)$'i içerir.
 3. Hayır. $\mathbb{Z}/4$ içinde $1$ elemanının mertebesi $4$'tür. $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ içinde her $y$ elemanı için $2y = 0$ olur.
 :::
@@ -36,7 +36,7 @@ reviewed_by: ""
 ::: answer chk:modh-free
 1. $(1, 1)$ ve $(1, -1)$ vektörleri bir taban oluşturur. $a + b$ çift olan her $(a, b)$, $s = (a + b)/2$ ve $t = (a - b)/2$ ile $s(1, 1) + t(1, -1)$ biçimindedir. Bunlar tam sayıdır ve yazılış yalnızca bu biçimdedir.
 2. Birinci matrisin determinantı $4 - 3 = 1$'dir, bu yüzden $\mathbb{Z}^2$'nin bir otomorfizmasıdır (@prop:modh-free-matrices). İkincisinin determinantı $2$'dir ve bu, $\mathbb{Z}$'nin bir tersinir elemanı değildir, bu yüzden otomorfizma değildir: $(1, 0)$ onun görüntüsünde değildir.
-3. $\mathbb{Z}[x]$ serbesttir ve tabanı $1, x, x^2, \dots$'dir. $\mathbb{Z}[\tfrac12]$ serbest değildir, bunu @prop:modh-q-not-free ispatı gösterir: iki elemanı her zaman bağımlıdır ve içindeki $q \neq 0$ için $q/2$ içindedir ama $\mathbb{Z}q$ içinde değildir (@exr:modh-q-not-free).
+3. $\mathbb{Z}[x]$ serbesttir ve tabanı $1, x, x^2, \dots$'dir. $\mathbb{Z}[\tfrac12]$ serbest değildir, bunu @prop:modh-q-not-free ispatı gösterir: iki elemanı her zaman bağımlıdır ve içindeki her $q \neq 0$ için $q/2$ de onun içindedir ama $\mathbb{Z}q$ içinde değildir (@exr:modh-q-not-free).
 :::
 
 ::: answer chk:modh-exact
@@ -76,7 +76,7 @@ reviewed_by: ""
 1. Evet: $2(a + a') - (b + b') = (2a - b) + (2a' - b')$ ve $2(ra) - rb = r(2a - b)$.
 2. Hayır: $2 \cdot 1 = 2$, $4$'e gider ama $2 \cdot 1^2 = 2$.
 3. Evet: $3 \mid 6$ olduğu için iyi tanımlıdır ve toplamları ve katları korur.
-4. $v \mapsto -v$ dönüşümü, $T(-v) = -Tv$ olduğundan bir homomorfizmadır. $P(a, b) = (a, 0)$ izdüşümü değildir: $PT(1, 0) = P(0, 1) = (0, 0)$ ama $TP(1, 0) = T(1, 0) = (0, 1)$. Yani $v = (1, 0)$ için $P(x \cdot v) \neq x \cdot P(v)$.
+4. $v \mapsto -v$ dönüşümü, $T(-v) = -Tv$ olduğundan bir homomorfizmadır. $P(a, b) = (a, 0)$ izdüşümü homomorfizma değildir: $PT(1, 0) = P(0, 1) = (0, 0)$ ama $TP(1, 0) = T(1, 0) = (0, 1)$. Yani $v = (1, 0)$ için $P(x \cdot v) \neq x \cdot P(v)$.
 :::
 
 ::: solution exr:modh-presentation-z2-z
@@ -91,14 +91,14 @@ reviewed_by: ""
 :::
 
 ::: solution exr:modh-ideal-free
-1. $a, b \in I$ için $b \cdot a - a \cdot b = 0$. $a$ ve $b$ sıfır değilse bu, katsayıları sıfırdan farklı bir bağıntıdır. Biri sıfırsa, örneğin $a = 0$ ise, $1 \cdot a = 0$ bir bağıntıdır.
+1. $a, b \in I$ için $b \cdot a - a \cdot b = 0$. $a$ ve $b$ sıfır değilse bu, katsayıları sıfırdan farklı bir bağıntıdır. Biri sıfırsa, örneğin $a = 0$ ise, $1 \cdot a = 0$ böyle bir bağıntıdır.
 2. $I$ serbestse, 1. madde gereğince bir tabanın en çok bir elemanı vardır ve $I \neq 0$ olduğundan taban boş değildir. Yani taban elemanı $a$ için $I = Ra$'dır ve $I$ esastır. Tersine, $a \neq 0$ için $I = Ra$ ise, $R$ bir tamlık bölgesi olduğundan $ra = 0$ eşitliği $r = 0$ verir. Yani $\{a\}$ bir tabandır.
 3. 2\. madde gereğince $(2, x)$'in esas olmadığını göstermek yeter. $(2, x) = (f)$ ise $f$, $2$'yi böler, yani $f = \pm 1$ ya da $\pm 2$. Ama $\pm 2$, $x$'i bölmez ve $1 \notin (2, x)$, çünkü her $2g + xh$ elemanının sabit terimi çifttir.
 :::
 
 ::: solution exr:modh-q-not-free
-1. $\mathbb{Q} = \mathbb{Z}q_1 + \dots + \mathbb{Z}q_k$ ve $q_i = a_i / b_i$ olsun. $b = b_1 \cdots b_k$ alalım. O zaman $\mathbb{Q}$'nün her elemanı $1/b$'nin bir tam sayı katıdır. Ama $1/(2b)$ değildir, çünkü $1/(2b) = n/b$ olsaydı $n = 1/2$ olurdu.
-2. $\mathbb{Z}[\tfrac12]$, $\mathbb{Q}$'nün bir alt modülüdür ve $\mathbb{Q}$ burulmasızdır: $n \neq 0$ için $nq = 0$ ise $q = 0$. @prop:modh-q-not-free ispatındaki gibi, herhangi iki elemanı bağımlıdır, bu yüzden bir taban tek bir $q = a/2^k \neq 0$ elemanı olurdu. Ama $q/2 = a/2^{k+1}$, $\mathbb{Z}[\tfrac12]$ içindedir ve $\mathbb{Z}q$ içinde değildir.
+1. $\mathbb{Q} = \mathbb{Z}q_1 + \dots + \mathbb{Z}q_k$ ve $q_i = a_i / b_i$ olsun. $b = b_1 \cdots b_k$ alalım. O zaman $\mathbb{Q}$'nun her elemanı $1/b$'nin bir tam sayı katıdır. Ama $1/(2b)$ değildir, çünkü $1/(2b) = n/b$ olsaydı $n = 1/2$ olurdu.
+2. $\mathbb{Z}[\tfrac12]$, $\mathbb{Q}$'nun bir alt modülüdür ve $\mathbb{Q}$ burulmasızdır: $n \neq 0$ için $nq = 0$ ise $q = 0$. @prop:modh-q-not-free ispatındaki gibi, $\mathbb{Z}[\tfrac12]$'nin herhangi iki elemanı bağımlıdır, bu yüzden bir taban tek bir $q = a/2^k \neq 0$ elemanı olurdu. Ama $q/2 = a/2^{k+1}$, $\mathbb{Z}[\tfrac12]$ içindedir ve $\mathbb{Z}q$ içinde değildir.
 :::
 
 ::: solution exr:modh-torsion-quotient
@@ -116,7 +116,7 @@ $f_1 = (1, 2)$ ve $f_2 = (0, 1)$ yazalım. Bunlar $\mathbb{Z}^2$'nin bir tabanı
 :::
 
 ::: solution exr:modh-cokernel
-$A$ için: $A(u, v) = (u + 2v)(2, 1)$. Çekirdek $\mathbb{Z}(2, -1)$, görüntü $\mathbb{Z}(2, 1)$'dir. $\mathbb{Z}^2$'yi $\mathbb{Z}$ üzerine gönderen $\psi(a, b) = a - 2b$ dönüşümünün çekirdeği $\mathbb{Z}(2, 1)$'dir, bu yüzden koçekirdek $\cong \mathbb{Z}$'dir.
+$A$ için: $A(u, v) = (u + 2v)(2, 1)$. Çekirdek $\mathbb{Z}(2, -1)$, görüntü $\mathbb{Z}(2, 1)$'dir. $\mathbb{Z}^2$'den $\mathbb{Z}$'ye giden örten $\psi(a, b) = a - 2b$ dönüşümünün çekirdeği $\mathbb{Z}(2, 1)$'dir, bu yüzden koçekirdek $\cong \mathbb{Z}$'dir.
 
 $B$ için: çekirdek $0$'dır, görüntü $2\mathbb{Z} \oplus 4\mathbb{Z}$'dir ve koçekirdek $\mathbb{Z}/2 \oplus \mathbb{Z}/4$'tür.
 :::
@@ -128,7 +128,7 @@ $B$ için: çekirdek $0$'dır, görüntü $2\mathbb{Z} \oplus 4\mathbb{Z}$'dir v
 :::
 
 ::: solution exr:modh-rank-proof
-1. $\varphi: R^m \to R^n$ örten, $\mathfrak{m}$ bir maksimal ideal ve $k = R/\mathfrak{m}$ olsun. @thm:modh-rank ispatındaki gibi $\varphi$, $k$-doğrusal bir $k^m \cong R^m/\mathfrak{m}R^m \to R^n/\mathfrak{m}R^n \cong k^n$ dönüşümü üretir. $\varphi$ örten olduğu için bu da örtendir. $k^n$ üzerine örten bir doğrusal dönüşümün rankı $n$'dir ve rankı en çok $m$'dir. Yani $m \geq n$.
+1. $\varphi: R^m \to R^n$ örten, $\mathfrak{m}$ bir maksimal ideal ve $k = R/\mathfrak{m}$ olsun. @thm:modh-rank ispatındaki gibi $\varphi$, $k$-doğrusal bir $k^m \cong R^m/\mathfrak{m}R^m \to R^n/\mathfrak{m}R^n \cong k^n$ dönüşümü üretir. $\varphi$ örten olduğu için bu da örtendir. $k^n$'ye örten bir doğrusal dönüşümün rankı $n$'dir ve rankı en çok $m$'dir. Yani $m \geq n$.
 2. $n$ ranklı bir serbest modül $m$ elemanla gerilirse @prop:modh-quotient-of-free örten bir $R^m \to R^n$ dönüşümü verir. Yani $m \geq n$.
 3. İspat bir maksimal ideale ihtiyaç duyar ve sıfır halkanın maksimal ideali yoktur: tek ideali halkanın kendisidir. Sıfır halka üzerinde her modül $0$'dır, bu yüzden her $m$ ve $n$ için $R^m \cong R^n$.
 :::
@@ -140,7 +140,7 @@ Birebirdir. $r(m) = 0$ ve $g(m) = 0$ ise $M$'deki tamlık gereğince bir $n$ iç
 
 Örtendir. $(n, p)$ verilsin, $g(m_0) = p$ olan bir $m_0$ seçelim ve $m = m_0 + f(n - r(m_0))$ koyalım. O zaman $gf = 0$ olduğundan $g(m) = p$ ve $r(m) = r(m_0) + n - r(m_0) = n$.
 
-$h = k^{-1}$ olsun. $k(f(n)) = (rf(n), gf(n)) = (n, 0)$ olduğundan $h(n, 0) = f(n)$ bulunur. $k(h(n, p)) = (n, p)$ eşitliğinin ikinci bileşeni $g(h(n, p))$'dir, yani $g(h(n, p)) = p$.
+$h = k^{-1}$ olsun. $k(f(n)) = (rf(n), gf(n)) = (n, 0)$ olduğundan $h(n, 0) = f(n)$ bulunur. $k(h(n, p)) = (n, p)$ ikilisinin ikinci bileşeni $g(h(n, p))$'dir, yani $g(h(n, p)) = p$.
 :::
 
 ::: solution exr:modh-not-finitely-generated
@@ -150,12 +150,12 @@ $h = k^{-1}$ olsun. $k(f(n)) = (rf(n), gf(n)) = (n, 0)$ olduğundan $h(n, 0) = f
 :::
 
 ::: solution exr:modh-noether
-Bir çözüm, izomorfizma teoremlerinin [@noether1927] içinde göründüğü kısmı belirtir ve orada hangi varsayımların yapıldığını sıralar. Liste şunları içerir: bir modül, ona etki eden bir operatör kümesi, operatörlerin kendi içine gönderdiği alt modüller ve toplamı ve operatörleri koruyan dönüşümler. Sonra bunları @thm:modh-isomorphism-theorems teoreminin varsayımlarıyla karşılaştırır ve makalenin hangilerine ihtiyaç duymadığını söyler, örneğin skalerlerin değişmeli bir halka olmasına. Bizim sözlerimizle birinci teorem şöyle okunur. $\varphi$, $M$'den $N$ üzerine bir homomorfizma ise $N$, $M$'nin $\varphi$'nin $0$'a gönderdiği elemanların alt modülüne bölümüne izomorftur. Alıştırmanın amacı, makalenin teoremleri modüller için bir kez ispatlaması ve sonra idealler için kullanmasıdır.
+Bir çözüm, izomorfizma teoremlerinin [@noether1927] içinde göründüğü kısmı belirtir ve orada hangi varsayımların yapıldığını listeler. Liste şunları içerir: bir modül, ona etki eden bir operatör kümesi, operatörlerin kendi içine gönderdiği alt modüller ve toplamı ve operatörleri koruyan dönüşümler. Sonra bunları @thm:modh-isomorphism-theorems teoreminin varsayımlarıyla karşılaştırır ve makalenin hangilerine ihtiyaç duymadığını söyler, örneğin skalerlerin değişmeli bir halka olmasına. Bizim sözlerimizle birinci teorem şöyle okunur. $\varphi$, $M$'den $N$'ye örten bir homomorfizma ise $N$, $M$'nin, $\varphi$'nin $0$'a gönderdiği elemanlardan oluşan alt modüle göre bölüm modülüne izomorftur. Alıştırmanın amacı, makalenin teoremleri modüller için bir kez ispatlaması ve sonra idealler için kullanmasıdır.
 :::
 
 ::: solution exr:modh-projective
 1. Bu, @prop:modh-free-splits önermesidir.
-2. $P$ projektif olsun. @prop:modh-quotient-of-free gereğince $F$ serbest olmak üzere örten bir $\pi: F \to P$ vardır. $0 \to \ker\pi \to F \to P \to 0$ dizisi parçalanır, yani @thm:modh-split gereğince $F \cong \ker\pi \oplus P$ ve $P$, $F$'nin bir direkt toplam terimidir. Tersine, $F = P \oplus Q$ serbest olsun ve $0 \to N \to M \xrightarrow{g} P \to 0$ tam olsun. $M \oplus Q$'dan $P \oplus Q = F$ üzerine giden $g'(m, q) = (g(m), q)$ dönüşümü 1. madde gereğince parçalanır: $g's' = \mathrm{id}$ olan bir $s'$ vardır. $s'(p, 0) = (m, q)$ yazalım. O zaman $(g(m), q) = (p, 0)$, yani $s(p) = m$, $gs = \mathrm{id}_P$ olan bir $s: P \to M$ homomorfizması tanımlar.
+2. $P$ projektif olsun. @prop:modh-quotient-of-free gereğince $F$ serbest olmak üzere örten bir $\pi: F \to P$ vardır. $0 \to \ker\pi \to F \to P \to 0$ dizisi parçalanır, yani @thm:modh-split gereğince $F \cong \ker\pi \oplus P$ ve $P$, $F$'nin bir direkt toplam terimidir. Tersine, $F = P \oplus Q$ serbest olsun ve $0 \to N \to M \xrightarrow{g} P \to 0$ tam olsun. $M \oplus Q$'dan $P \oplus Q = F$'ye giden örten $g'(m, q) = (g(m), q)$ dönüşümü 1. madde gereğince parçalanır: $g's' = \mathrm{id}$ olan bir $s'$ vardır. $s'(p, 0) = (m, q)$ yazalım. O zaman $(g(m), q) = (p, 0)$, yani $s(p) = m$, $gs = \mathrm{id}_P$ olan bir $s: P \to M$ homomorfizması tanımlar.
 3. $\mathbb{Z}$ üzerinde $0 \to \mathbb{Z} \xrightarrow{n} \mathbb{Z} \to \mathbb{Z}/n \to 0$ dizisi parçalanmaz (@ex:modh-split), bu yüzden $\mathbb{Z}/n$ projektif değildir. $\mathbb{Z}/n$ üzerinde $\mathbb{Z}/n$ modülü, tabanı $1$ olan serbest bir modüldür, yani projektiftir. $\mathbb{Z}/6 = \{0, 3\} \oplus \{0, 2, 4\}$ içinde (@ex:modh-z6) iki parça da $\mathbb{Z}/6$-alt modüldür. Yani $\{0, 2, 4\}$, serbest $\mathbb{Z}/6$-modül $\mathbb{Z}/6$'nın bir direkt toplam terimidir ve 2. madde gereğince projektiftir. @ex:modh-free örneğinin 4. maddesi gereğince serbest değildir.
 :::
 

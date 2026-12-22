@@ -14,14 +14,14 @@ $\mathbb{Z}/12$'nin çarpım tablosu. $1, 5, 7, 11$ tersinir elemanlarının ba�
 
 Halka, toplama ve çarpma işlemleri olan ve bu işlemlerin, belki $ab = ba$ ile terslerin varlığı dışında, olağan aritmetik kurallarına uyduğu bir kümedir. Tam sayılar, $n$ modülünde tam sayılar, polinomlar, kare matrisler ve gerçek fonksiyonlar birer halkadır. A3 her seferinde tek bir işlemi inceledi. Bu cilt, dağılma özelliğiyle birbirine bağlı iki işlemi inceler. Bu bağ yeni olaylar doğurur: sıfır bölenler, tersinir elemanlar ve gruplardaki normal alt grupların rolünü oynayan idealler.
 
-Bölüm aksiyomları verir ve örnekleri toplar. Sonra bir halkanın özel elemanlarını, alt halkaları, iki işlemi de koruyan dönüşümleri ve idealleri inceler. İdeallerin ilk bir kullanımıyla biter: bir değişmeli halka, ancak ve ancak iki bariz ideal dışında ideali yoksa bir cisimdir.
+Bölüm aksiyomları verir ve örnekleri toplar. Sonra bir halkanın özel elemanlarını, alt halkaları, iki işlemi de koruyan dönüşümleri ve idealleri inceler. İdeallerin ilk kullanımıyla biter: bir değişmeli halka, ancak ve ancak iki bariz ideal dışında ideali yoksa bir cisimdir.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - iki işlemli bir kümenin halka olup olmadığını test etmek ve $0a = 0$ ile $(-a)b = -(ab)$ gibi kuralları aksiyomlardan çıkarmak;
-- $\mathbb{Z}/n$, matris halkaları, polinom halkaları, $\mathbb{Z}[i]$ ve kuaterniyonlarda hesap yapmak;
+- $\mathbb{Z}/n$'de, matris halkalarında, polinom halkalarında, $\mathbb{Z}[i]$'de ve kuaterniyonlarda hesap yapmak;
 - $\mathbb{Z}/n$ gibi bir halkanın tersinir elemanlarını, sıfır bölenlerini, nilpotent elemanlarını ve idempotent elemanlarını bulmak;
 - bir alt kümenin alt halka ya da ideal olup olmadığını ve bir dönüşümün halka homomorfizması olup olmadığını test etmek;
 - bir halka homomorfizmasının çekirdeğini ve görüntüsünü bulmak;

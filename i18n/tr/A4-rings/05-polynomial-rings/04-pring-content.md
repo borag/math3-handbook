@@ -33,7 +33,7 @@ $R[x]$ içindeki sıfırdan farklı bir $f$ polinomunun içeriği tersinir bir e
 İki biçim aynı şeyi söyler, çünkü tersinir olmayan bir içeriğin bir asal çarpanı vardır ve bu asal her katsayıyı böler. Her monik polinom ilkeldir. Bir cisim üzerinde sıfırdan farklı her eleman tersinirdir, bu yüzden sıfırdan farklı her polinom ilkeldir ve bu kavram bir şey vermez.
 
 ::: example ex:pring-primitive (İlkel olanlar ve olmayanlar)
-1. $\mathbb{Z}[x]$ içinde $2x^2 + 3x + 1$ ve $6x^2 + 10x + 15$ ilkeldir. İkincisinin hiçbir katsayısı $\pm 1$ değildir ve katsayılarından her ikisinin bir asalı ortaktır, ama hiçbir asal üçünü birden bölmez.
+1. $\mathbb{Z}[x]$ içinde $2x^2 + 3x + 1$ ve $6x^2 + 10x + 15$ ilkeldir. İkincisinin hiçbir katsayısı $\pm 1$ değildir ve katsayılarından herhangi ikisinin ortak bir asal böleni vardır, ama hiçbir asal üçünü birden bölmez.
 2. $\mathbb{Z}[x]$ içinde $4x + 6$ ilkel değildir. İçeriği $2$'dir.
 3. $R = \mathbb{Q}[x]$ olmak üzere $R[y]$ içinde $x y^2 + x^2 y + x$ polinomunun içeriği $x$'tir ve $y^2 + x y + 1$ ilkeldir.
 :::

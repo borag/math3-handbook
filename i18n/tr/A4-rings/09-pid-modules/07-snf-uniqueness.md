@@ -19,20 +19,20 @@ Rank. $N$'nin bir $(v, x)$ elemanı, ancak ve ancak $v = 0$ ise bir burulma elem
 
 Elemanter bölenler. @prop:snf-crt-split gereğince $T = R/(q_1) \oplus \dots \oplus R/(q_l)$ yazalım, burada $q_j$ asal kuvvetlerdir. Bir indirgenemez $p$ ve bir $k \geq 1$ tam sayısı seçelim ve şunu tanımlayalım:
 $$ V_k(T) = p^{k-1}T / p^k T . $$
-$p$ elemanı $V_k(T)$'yi sıfırlar, bu yüzden $V_k(T)$, $(a + (p)) \cdot y = ay$ çarpımıyla $R/(p)$ cismi (@prop:ufd-pid-irreducible-maximal) üzerinde bir vektör uzayıdır. Bir $T \to T'$ izomorfizması her $j$ için $p^j T$'yi $p^j T'$ üzerine götürür, dolayısıyla vektör uzaylarının bir $V_k(T) \to V_k(T')$ izomorfizmasını indükler. Böylece $c_k(p) = \dim V_k(T)$ yalnızca $M$'ye bağlıdır.
+$p$ elemanı $V_k(T)$'yi sıfırlar, bu yüzden $V_k(T)$, $(a + (p)) \cdot y = ay$ çarpımıyla $R/(p)$ cismi (@prop:ufd-pid-irreducible-maximal) üzerinde bir vektör uzayıdır. Bir $T \to T'$ izomorfizması her $j$ için $p^j T$'yi $p^j T'$'ye örten biçimde götürür, dolayısıyla vektör uzaylarının bir $V_k(T) \to V_k(T')$ izomorfizmasını indükler. Böylece $c_k(p) = \dim V_k(T)$ yalnızca $M$'ye bağlıdır.
 
 $c_k(p)$'yi hesaplayalım. $p^j(X \oplus Y) = p^j X \oplus p^j Y$ olduğundan, bir direkt toplamın $V_k$'si $V_k$'lerin direkt toplamıdır ve boyutlar toplanır. Tek bir $X = R/(q)$ toplam terimini alalım.
 
 - $q = p'^e$ ve $p'$, $p$ ile ilişkili değilse, $p$ ile $q$'nun en büyük ortak böleni $1$'dir ve bazı $s, u \in R$ için $sp + uq = 1$ olur. Bu yüzden $p$, $X$ üzerinde tersinir bir dönüşüm olarak etki eder, her $j$ için $p^j X = X$ olur ve $V_k(X) = 0$ bulunur.
 - $q = p^e$ ve $k > e$ ise $p^{k-1}X = 0$ ve $V_k(X) = 0$'dır.
-- $q = p^e$ ve $k \leq e$ ise $p^{k-1}X = (p^{k-1})/(p^e)$ ve $p^k X = (p^k)/(p^e)$ olur, dolayısıyla $V_k(X) \cong (p^{k-1})/(p^k)$ bulunur. $R$'den $(p^{k-1})/(p^k)$ üzerine giden $a \mapsto p^{k-1}a$ dönüşümünün çekirdeği, $R$ bir tamlık bölgesi olduğundan $(p)$'dir. Böylece $V_k(X) \cong R/(p)$ olur ve boyut $1$'dir.
+- $q = p^e$ ve $k \leq e$ ise $p^{k-1}X = (p^{k-1})/(p^e)$ ve $p^k X = (p^k)/(p^e)$ olur, dolayısıyla $V_k(X) \cong (p^{k-1})/(p^k)$ bulunur. $R$'den $(p^{k-1})/(p^k)$'ye giden örten $a \mapsto p^{k-1}a$ dönüşümünün çekirdeği, $R$ bir tamlık bölgesi olduğundan $(p)$'dir. Böylece $V_k(X) \cong R/(p)$ olur ve boyut $1$'dir.
 
 Demek ki $c_k(p)$, bir $e \geq k$ için $q_j \sim p^e$ olan $j$'lerin sayısıdır. O zaman $p^e$ ile ilişkili elemanter bölenlerin sayısı $c_e(p) - c_{e+1}(p)$'dir ve bu yalnızca $M$'ye bağlıdır.
 
 Değişmez çarpanlar. $d_1 \mid \dots \mid d_t$, elemanter bölenleri $q_j$ olan tersinir olmayan elemanlar olsun. Her $p$ için, $p$'nin $d_i$ içindeki üssü $i$ büyüdükçe azalmaz. Sıfırdan farklı değerleri, $q_j$ arasındaki $p$ kuvvetlerinin üsleridir. $d_1$ tersinir olmadığından bir $p$ elemanı $d_1$'i ve dolayısıyla her $d_i$'yi böler ve hiçbir $p$'nin $t$'den fazla kuvveti yoktur. Böylece $d_i$'ler, @thm:snf-elementary teoreminin 2. maddesindeki kuralla $q_j$'lerden elde edilir ve $M$ tarafından belirlenir.
 :::
 
-$c_k(p)$ sayılarının bir resmi vardır. $p$'nin kuvveti olan elemanter bölenleri bir diyagramın satırları olarak çizin: $p^e$ için $e$ kutuluk bir satır, en uzunu en üstte. O zaman $c_k(p)$, @fig:snf-young içindeki resimde olduğu gibi, $k$ sütunundaki kutuların sayısıdır. A3, sonlu değişmeli grupların tekliğini (@thm:fab-uniqueness), $p^k$ tarafından sıfırlanan elemanları sayarak ispatlamıştı. Buradaki ispat çekirdekler yerine görüntüleri sayar ve her esas ideal bölgesi üzerinde çalışır.
+$c_k(p)$ sayılarının bir resmi vardır. $p$'nin kuvveti olan elemanter bölenleri bir diyagramın satırları olarak çizin: $p^e$ için $e$ kutuluk bir satır, en uzunu en üstte. O zaman $c_k(p)$, @fig:snf-young içindeki resimde olduğu gibi, $k$ sütunundaki kutuların sayısıdır. A3, sonlu değişmeli gruplar için tekliği (@thm:fab-uniqueness), $p^k$ tarafından sıfırlanan elemanları sayarak ispatlamıştı. Buradaki ispat çekirdekler yerine görüntüleri sayar ve her esas ideal bölgesi üzerinde çalışır.
 
 ::: figure fig:snf-young {fig=a4-snf-young width=0.7}
 Bir modülün $p^3, p^2, p^2, p$ elemanter bölenleri, $3$, $2$, $2$ ve $1$ kutuluk satırlardan oluşan bir diyagram olarak. $k$ sütununda $c_k(p) = \dim p^{k-1}T / p^k T$ kutu vardır: $c_1 = 4$, $c_2 = 3$ ve $c_3 = 1$. Satırlar ve sütunlar aynı bilgiyi taşır.

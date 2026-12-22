@@ -43,7 +43,7 @@ $A$ şu matris olsun:
 $$ A = \begin{pmatrix} 0 & 1 & -1 & 0 \\ -2 & 3 & -1 & 0 \\ 2 & -1 & 3 & 0 \\ 1 & 1 & -1 & -1 \end{pmatrix} . $$
 Değişmez çarpanları $x - 2$ ve $(x - 2)^2(x + 1)$'dir, dolayısıyla $\chi_A = (x - 2)^3(x + 1)$. $\lambda = 2$ için
 $$ A - 2I = \begin{pmatrix} -2 & 1 & -1 & 0 \\ -2 & 1 & -1 & 0 \\ 2 & -1 & 1 & 0 \\ 1 & 1 & -1 & -3 \end{pmatrix}, \qquad (A - 2I)^2 = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ -9 & 0 & 0 & 9 \end{pmatrix} , $$
-ve kısa bir hesap $(A - 2I)^3 = -3(A - 2I)^2$ verir. Böylece ranklar $r_0, r_1, r_2, r_3 = 4, 2, 1, 1$'dir. $2, 1, 0$ düşüşleri şunu söyler: boyutu en az $1$ olan iki blok, en az $2$ olan bir blok ve en az $3$ olan hiç blok yoktur. Yani $2$ için bloklar $J_2(2)$ ve $J_1(2)$'dir. $\lambda = -1$ için ranklar $4, 3, 3$'tür, dolayısıyla tek bir $J_1(-1)$ bloğu vardır. Jordan biçimi $J_2(2) \oplus J_1(2) \oplus J_1(-1)$'dir ve elemanter bölenleri $(x - 2)^2$, $x - 2$ ve $x + 1$'dir. @fig:canf-ranks içindeki resim, $\lambda = 2$ için rankları gösteriyor.
+ve kısa bir hesap $(A - 2I)^3 = -3(A - 2I)^2$ verir. Böylece ranklar $r_0, r_1, r_2, r_3 = 4, 2, 1, 1$'dir. $2, 1, 0$ düşüşleri şunu söyler: boyutu en az $1$ olan iki blok ve en az $2$ olan bir blok vardır, en az $3$ olan blok yoktur. Yani $2$ için bloklar $J_2(2)$ ve $J_1(2)$'dir. $\lambda = -1$ için ranklar $4, 3, 3$'tür, dolayısıyla tek bir $J_1(-1)$ bloğu vardır. Jordan biçimi $J_2(2) \oplus J_1(2) \oplus J_1(-1)$'dir ve elemanter bölenleri $(x - 2)^2$, $x - 2$ ve $x + 1$'dir. @fig:canf-ranks içindeki resim, $\lambda = 2$ için rankları gösteriyor.
 :::
 
 ::: figure fig:canf-ranks {fig=a4-canf-ranks width=0.8}

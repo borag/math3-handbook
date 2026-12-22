@@ -32,7 +32,7 @@ Bir alt modül testi geçer, çünkü $rn$ elemanını içerir ve toplamlar alt�
 1. Bir vektör uzayının alt modülleri, onun alt uzaylarıdır.
 2. Bir değişmeli grubun, bir $\mathbb{Z}$-modül olarak, alt modülleri onun alt gruplarıdır. Bir alt grup katlar altında kapalıdır, çünkü $na$, $a$'nın ya da $-a$'nın kopyalarının toplamıdır.
 3. $R$'nin, bir $R$-modül olarak, alt modülleri onun idealleridir.
-4. $V_T$'nin alt modülleri, $T(W) \subseteq W$ olan $V$'nin $W$ alt uzaylarıdır, yani A2'deki $T$-değişmez alt uzaylardır. $x$ altında kapalı bir alt uzay, $x$'in her polinomu altında da kapalıdır.
+4. $V_T$'nin alt modülleri, $V$'nin $T(W) \subseteq W$ olan $W$ alt uzaylarıdır, yani A2'deki $T$-değişmez alt uzaylardır. $x$ altında kapalı bir alt uzay, $x$'in her polinomu altında da kapalıdır.
 :::
 
 ::: proposition prop:modh-kernel-image (Çekirdek ve görüntü)
@@ -53,7 +53,7 @@ $$ Rm_1 + \dots + Rm_k = \{ r_1 m_1 + \dots + r_k m_k : r_1, \dots, r_k \in R \}
 alt modül testini geçer. Her $m_i$ elemanını içerir ve hepsini içeren her alt modül onu da içerir. Bu küme, $m_1, \dots, m_k$ tarafından *üretilen* alt modüldür. Bazı elemanlar için $M = Rm_1 + \dots + Rm_k$ ise $M$ modülü *sonlu üreteçli*dir. İki alt modülün $N + N'$ toplamı, bütün $n + n'$ elemanlarının kümesidir ve $N \cap N'$ kesişimi de bir alt modüldür.
 
 ::: definition def:modh-cyclic (Devirli modül)
-Bir $R$-modül $M$, tek bir $m$ elemanı için $M = Rm$ ise **devirli modül** (cyclic module) olarak adlandırılır. $m$'ye üreteç denir.
+Bir $R$-modül $M$, bir $m$ elemanı için $M = Rm$ ise **devirli modül** (cyclic module) olarak adlandırılır. $m$'ye üreteç denir.
 :::
 
 ::: lean def:modh-cyclic
@@ -64,7 +64,7 @@ Devirli $\mathbb{Z}$-modüller, devirli gruplardır. $R$'nin devirli alt modüll
 @fig:modh-z-module içindeki resim, $\mathbb{Z}^2$'nin bir alt modülünü gösteriyor. Bu, iki vektör tarafından üretilen $N = \mathbb{Z}(2, 0) + \mathbb{Z}(1, 3)$ alt modülüdür. Noktalardan oluşan bir kafestir ve ötelemeleri düzlemi döşer.
 
 ::: figure fig:modh-z-module {fig=a4-modh-z-module width=0.6}
-$(2, 0)$ ve $(1, 3)$ tarafından üretilen $\mathbb{Z}^2$'nin $N$ alt modülü, $\mathbb{Z}^2$'nin noktaları arasında büyük noktalarla çizilmiş. Kenarları $(2, 0)$ ve $(1, 3)$ olan boyalı paralelkenar $\mathbb{Z}^2$'nin $6$ noktasını içerir ve $N$'nin elemanlarıyla ötelenmişleri düzlemi döşer.
+$\mathbb{Z}^2$'nin $(2, 0)$ ve $(1, 3)$ tarafından üretilen $N$ alt modülü, $\mathbb{Z}^2$'nin noktaları arasında büyük noktalarla çizilmiş. Kenarları $(2, 0)$ ve $(1, 3)$ olan boyalı paralelkenar $\mathbb{Z}^2$'nin $6$ noktasını içerir ve $N$'nin elemanlarıyla ötelenmişleri düzlemi döşer.
 :::
 
 ## Bölüm modülleri
@@ -89,7 +89,7 @@ Böylece $\mathbb{Z}^2 / N$'nin altı elemanı vardır. $(0, 0), (0, 1), \dots, 
 :::
 
 ::: figure fig:modh-quotient {fig=a4-modh-quotient width=0.6}
-$\mathbb{Z}^2$'nin $N = \mathbb{Z}(2, 0) + \mathbb{Z}(1, 3)$ modülündeki altı sınıfı. $\mathbb{Z}^2$'nin her noktası kendi sınıfının, yani $(0, j)$ sınıfının $j$ sayısını taşır. $j = 0$ olan noktalar $N$'yi oluşturur.
+$\mathbb{Z}^2$'nin $N = \mathbb{Z}(2, 0) + \mathbb{Z}(1, 3)$ alt modülüne göre altı sınıfı. $\mathbb{Z}^2$'nin her noktası kendi sınıfının, yani $(0, j)$ sınıfının $j$ sayısını taşır. $j = 0$ olan noktalar $N$'yi oluşturur.
 :::
 
 ## İzomorfizma teoremleri
@@ -102,11 +102,11 @@ $M$ bir $R$-modül olsun.
 1. (Birinci.) $\varphi: M \to N$ bir homomorfizma olsun. O zaman $\bar\varphi(m + \ker\varphi) = \varphi(m)$ iyi tanımlı bir $M / \ker \varphi \to \operatorname{im} \varphi$ izomorfizmasıdır.
 2. (İkinci.) $A$ ve $B$, $M$'nin alt modülleri olsun. O zaman $A \cap B$, $A$'nın bir alt modülüdür ve $(A + B)/B \cong A/(A \cap B)$.
 3. (Üçüncü.) $N \subseteq L$, $M$'nin alt modülleri olsun. O zaman $L/N$, $M/N$'nin bir alt modülüdür ve $(M/N)/(L/N) \cong M/L$.
-4. (Karşılık.) $N$, $M$'nin bir alt modülü ve $\pi: M \to M/N$ bölüm dönüşümü olsun. O zaman $L \mapsto L/N = \pi(L)$, $N$'yi içeren $M$'nin $L$ alt modüllerinden $M/N$'nin alt modüllerine birebir örten bir dönüşümdür ve tersi $L' \mapsto \pi^{-1}(L')$'dür. Bu dönüşüm kapsamaları korur.
+4. (Karşılık.) $N$, $M$'nin bir alt modülü ve $\pi: M \to M/N$ bölüm dönüşümü olsun. O zaman $L \mapsto L/N = \pi(L)$, $M$'nin $N$'yi içeren $L$ alt modüllerinden $M/N$'nin alt modüllerine birebir örten bir dönüşümdür ve tersi $L' \mapsto \pi^{-1}(L')$'dür. Bu dönüşüm kapsamaları korur.
 :::
 
 ::: proof
-1. Gruplar için birinci izomorfizma teoremi (A3, @thm:hom-first-isomorphism), $\bar\varphi$'nin $\operatorname{im}\varphi$ üzerine iyi tanımlı bir grup izomorfizması olduğunu söyler. Bu dönüşüm $R$-doğrusaldır: $\bar\varphi(r(m + \ker\varphi)) = \bar\varphi(rm + \ker\varphi) = \varphi(rm) = r\varphi(m)$.
+1. Gruplar için birinci izomorfizma teoremi (A3, @thm:hom-first-isomorphism), $\bar\varphi$'nin $\operatorname{im}\varphi$'ye giden iyi tanımlı bir grup izomorfizması olduğunu söyler. Bu dönüşüm $R$-doğrusaldır: $\bar\varphi(r(m + \ker\varphi)) = \bar\varphi(rm + \ker\varphi) = \varphi(rm) = r\varphi(m)$.
 2. $\psi: A \to (A + B)/B$, $\psi(a) = a + B$ dönüşümü bir homomorfizmadır. $(a + b) + B = a + B$ olduğundan örtendir. Çekirdeği $A \cap B$'dir. 1. maddeyi $\psi$'ye uygulayın.
 3. $\psi: M/N \to M/L$, $\psi(m + N) = m + L$ dönüşümü, $N \subseteq L$ olduğundan iyi tanımlıdır. Bu, örten bir homomorfizmadır ve çekirdeği, $m \in L$ olan $m + N$ yan kümelerinin kümesidir, yani $L/N$'dir. 1. maddeyi $\psi$'ye uygulayın.
 4. Gruplar için karşılık teoremi (A3, @thm:hom-correspondence) alt gruplar arasında birebir örten dönüşümü verir ve bu dönüşüm kapsamaları korur. $L$ bir alt modülse $\pi(L)$ bir görüntü olduğu için alt modüldür. $L'$, $M/N$'nin bir alt modülüyse $\pi^{-1}(L')$ de bir alt modüldür: $m, m' \in \pi^{-1}(L')$ için $\pi(rm + m') = r\pi(m) + \pi(m') \in L'$. Böylece bu dönüşüm alt modülleri alt modüllerle eşleştirir.
@@ -118,7 +118,7 @@ $M$ bir $R$-modül olsun.
 $R = \mathbb{Z}$ için teorem, A3'ün değişmeli durumudur. Bir cisim için A2'nin teoremidir. $R$'nin bir $I$ ideali ve $R/I$ halkası için 1. madde, halkalar için birinci izomorfizma teoreminin toplamsal ve $R$-doğrusal kısmını verir ve çarpım, @thm:rquo-first-isomorphism teoremindeki gibi taşınır.
 
 ::: example ex:modh-correspondence (Devirli bir grubun alt modülleri)
-$\mathbb{Z}/12$'nin alt modülleri, $12\mathbb{Z}$'yi içeren $\mathbb{Z}$'nin $d\mathbb{Z}$ alt gruplarına, yani $12$'nin pozitif bölenleri $d$'ye karşılık gelir. Altı tane vardır: $d = 1, 2, 3, 4, 6, 12$ için $d\mathbb{Z}/12\mathbb{Z}$ alt modülleri. Üçüncü teorem gereğince $(\mathbb{Z}/12)/(d\mathbb{Z}/12\mathbb{Z}) \cong \mathbb{Z}/d$.
+$\mathbb{Z}/12$'nin alt modülleri, $\mathbb{Z}$'nin $12\mathbb{Z}$'yi içeren $d\mathbb{Z}$ alt gruplarına, yani $12$'nin pozitif bölenleri $d$'ye karşılık gelir. Altı tane vardır: $d = 1, 2, 3, 4, 6, 12$ için $d\mathbb{Z}/12\mathbb{Z}$ alt modülleri. Üçüncü teorem gereğince $(\mathbb{Z}/12)/(d\mathbb{Z}/12\mathbb{Z}) \cong \mathbb{Z}/d$.
 :::
 
 ::: check chk:modh-submodules

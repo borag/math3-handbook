@@ -66,7 +66,7 @@ Solda: $\mathbb{R}[x]$'in $x^2 + 1$ modülündeki $a + b\alpha$ sınıfları, $(
 ## Daha fazla örnek
 
 ::: example ex:rquo-evaluation (Bir noktada değerlendirme)
-$F$ bir cisim ve $a \in F$ olsun. $f \mapsto f(a)$ değerlendirmesi, $F[x]$'ten $F$ üzerine bir homomorfizmadır, çünkü bir $c$ sabiti $c$'ye gider. $x - a$ ile bölme $f = q \cdot (x - a) + f(a)$ verir, dolayısıyla ancak ve ancak $x - a$, $f$'yi bölerse $f(a) = 0$ olur. Yani çekirdek $(x - a)$'dır ve
+$F$ bir cisim ve $a \in F$ olsun. $f \mapsto f(a)$ değerlendirmesi, $F[x]$'ten $F$'ye örten bir homomorfizmadır, çünkü bir $c$ sabiti $c$'ye gider. $x - a$ ile bölme $f = q \cdot (x - a) + f(a)$ verir, dolayısıyla ancak ve ancak $x - a$, $f$'yi bölerse $f(a) = 0$ olur. Yani çekirdek $(x - a)$'dır ve
 $$ F[x]/(x - a) \cong F . $$
 :::
 
@@ -85,7 +85,7 @@ $$ \varphi\bigl((a + bi)(c + di)\bigr) = \overline{ac - bd + 3(ad + bc)}, \qquad
 $$ a + bi = b(2 + i) + (a - 2b) = b(2 + i) + (2 + i)(2 - i)k , $$
 çünkü $(2 + i)(2 - i) = 5$. Yani $a + bi \in (2 + i)$, çekirdek $(2 + i)$'dir ve
 $$ \mathbb{Z}[i]/(2 + i) \cong \mathbb{Z}/5 . $$
-Bu, @fig:rquo-opening içindeki beş rengin halkasıdır. $a + bi$ sınıfı, 5 modülünde $a + 3b$ sınıfıdır; bu da $a - 2b$ sınıfıdır.
+Bu, @fig:rquo-opening içindeki beş rengin halkasıdır. $a + bi$'nin sınıfı, $a + 3b$'nin 5 modülündeki sınıfıdır; bu da $a - 2b$'nin sınıfıdır.
 :::
 
 Her $R$ halkası, $\mathbb{Z}$'den tek bir homomorfizma alır: $k \mapsto k \cdot 1$. @thm:rng-ideals-of-z gereğince bunun çekirdeği bir $n \geq 0$ için $n\mathbb{Z}$'dir. Dolayısıyla görüntüsü, yani $R$'nin en küçük alt halkası, $\mathbb{Z}/n$'nin ya da $\mathbb{Z}$'nin bir kopyasıdır. $n$ sayısı $R$'nin [[characteristic|karakteristiğidir]].

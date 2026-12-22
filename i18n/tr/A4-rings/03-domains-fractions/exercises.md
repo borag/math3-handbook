@@ -75,8 +75,8 @@ $p$ bir asal sayı olsun.
 $R$ bir tamlık bölgesi olsun ve $S$, $0 \notin S$ olan bir çarpımsal küme olsun. $\varphi : R \to T$, bir değişmeli halka olan $T$'ye giden bir halka homomorfizması olsun ve $S$ içindeki her $s$ için $\varphi(s)$, $T$'nin bir tersinir elemanı olsun.
 
 1. $R$ içindeki bütün $a$ için $\Phi(a/1) = \varphi(a)$ koşulunu sağlayan tek bir $\Phi : S^{-1}R \to T$ halka homomorfizması olduğunu ve $\Phi(a/s) = \varphi(a)\varphi(s)^{-1}$ olduğunu gösterin.
-2. @thm:idom-universal teoreminin $S = R \setminus \{0\}$ durumu olduğunu açıklayın.
-3. $\mathbb{Z}[\tfrac12]$ halkasından $\mathbb{Z}/5$ halkasına giden halka homomorfizmalarını bulun ve $\mathbb{Z}[\tfrac12]$ halkasından $\mathbb{Z}/4$ halkasına hiçbirinin olmadığını gösterin.
+2. @thm:idom-universal teoreminin neden $S = R \setminus \{0\}$ durumu olduğunu açıklayın.
+3. $\mathbb{Z}[\tfrac12]$ halkasından $\mathbb{Z}/5$ halkasına giden halka homomorfizmalarını bulun ve $\mathbb{Z}[\tfrac12]$ halkasından $\mathbb{Z}/4$ halkasına giden hiçbir halka homomorfizması olmadığını gösterin.
 :::
 
 ::: exercise exr:idom-frobenius-onto {level=3}
@@ -109,7 +109,7 @@ Gauss, 1801 tarihli *Disquisitiones Arithmeticae* adlı kitabında Fermat teorem
 1. $a_1, \dots, a_k$, karakteristiği asal $p$ olan bir değişmeli halkanın elemanları olsun. $(a_1 + \dots + a_k)^p = a_1^p + \dots + a_k^p$ olduğunu gösterin.
 2. $a = 1 + 1 + \dots + 1$ yazarak, her $a \geq 0$ tam sayısı için $a^p \equiv a \pmod p$ olduğunu çıkarın.
 3. Gauss bunun yerine multinom katsayılarını kullandı: $(a_1 + \dots + a_k)^p$ açılımında $a_1^{e_1} \cdots a_k^{e_k}$ teriminin $p!/(e_1! \cdots e_k!)$ katsayısını, bir $e_j$ değeri $p$'ye eşit olmadıkça $p$'nin böldüğünü doğrudan gösterin.
-4. $a$ harfli bir alfabe üzerinde, hepsi aynı harf olmayan $p$ uzunluğundaki dizgileri sayın ve onları devirli kaydırmalara göre gruplayın. $a^p \equiv a \pmod p$ eşitliğini üçüncü kez çıkarın.
+4. $a$ harfli bir alfabe üzerinde, uzunluğu $p$ olan ve en az iki farklı harf içeren dizgileri sayın ve onları devirli kaydırmalara göre gruplayın. $a^p \equiv a \pmod p$ eşitliğini üçüncü kez çıkarın.
 :::
 
 ::: exercise exr:idom-pell {level=4 source=lenstra2002}
@@ -134,4 +134,4 @@ $d > 1$, kare olmayan bir tam sayı olsun.
 - Sadeleştirme $\mathbb{Z}$ içinde o kadar doğaldır ki bir teorem olduğunu unutmak kolaydır. Okul cebirinde sadeleştirmeyi nerelerde kullandığınızı bir arkadaşınızla konuşun ve bu adımlardan hangilerinin $6$ modülünde bozulduğunu tartışın.
 - Sonlu bir tamlık bölgesinin cisim olduğunu gösteren ispat tersi bulmaz. $a^{-1}$'in uygulamada $\mathbb{Z}/p$ içinde ve $\mathbb{F}_9$ içinde nasıl bulunacağını konuşun.
 - Rasyonel sayıların, rasyonel fonksiyonların ve $\mathbb{Q}(i)$ cisminin neden tek bir yapının üç durumu olduğunu ve bu yapının $\mathbb{Z}/6$ için neden bozulduğunu bir arkadaşınıza açıklayın.
-- Küçük proje: $-10$ ile $-1$ arasındaki her $d$ için $\mathbb{Z}[\sqrt d]$ içinde normu en çok $30$ olan elemanları bulun ve iki farklı çarpanlara ayrılışı olan sayıları arayın.
+- Küçük proje: $-10$'dan $-1$'e kadar olan her $d$ tam sayısı için $\mathbb{Z}[\sqrt d]$ içinde normu en çok $30$ olan elemanları bulun ve iki farklı çarpanlara ayrılışı olan sayıları arayın.

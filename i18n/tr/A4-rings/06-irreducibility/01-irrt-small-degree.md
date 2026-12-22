@@ -62,7 +62,7 @@ Yani $q$, $f$ polinomunu bölmez ve $f$, $\mathbb{F}_2$ üzerinde indirgenemezdi
 ::: pitfall pit:irrt-degree-four (Kökün olmaması indirgenemez olmak demek değildir)
 Derecesi 4 ya da daha büyük bir polinomun kökü olmayabilir ve yine de çarpanlarına ayrılabilir. $\mathbb{Q}$ üzerinde
 $$ x^4 + 4 = (x^2 + 2x + 2)(x^2 - 2x + 2) , $$
-ve iki ikinci derece polinomun da gerçek kökü yoktur, çünkü diskriminantları $-4$'tür. $\mathbb{F}_2$ üzerinde $x^4 + x^2 + 1$ polinomunun kökü yoktur ama bu polinom $(x^2 + x + 1)^2$'ye eşittir. @thm:irrt-degree-three testi yalnızca ikinci ve üçüncü derece için geçerlidir.
+ve ikinci dereceden iki polinomun da gerçek kökü yoktur, çünkü diskriminantları $-4$'tür. $\mathbb{F}_2$ üzerinde $x^4 + x^2 + 1$ polinomunun kökü yoktur ama bu polinom $(x^2 + x + 1)^2$'ye eşittir. @thm:irrt-degree-three testi yalnızca ikinci ve üçüncü derece için geçerlidir.
 :::
 
 $x^4 + 4$ özdeşliği Sophie Germain'e aittir. Bu özdeşlik, iki kare farkı olan $x^4 + 4 = (x^2 + 2)^2 - (2x)^2$ ifadesinden gelir. Aynı biçimde $x^4 + 4a^4$ her $a$ için çarpanlarına ayrılır.

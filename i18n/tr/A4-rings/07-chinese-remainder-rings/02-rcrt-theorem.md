@@ -42,7 +42,7 @@ Her eşitlik, @eq:rcrt-ei gereğince her $I_j$ modülünde geçerlidir. $\varphi
 ::: example ex:rcrt-x2-minus-1 (Rasyonel katsayılı polinomların bir bölüm halkası)
 $\mathbb{Q}[x]$ içinde $(x - 1)$ ve $(x + 1)$ idealleri aralarında asaldır, çünkü
 $$ \tfrac12 (x + 1) - \tfrac12 (x - 1) = 1 . $$
-Çarpımları $(x^2 - 1)$'dir. $1$'deki ve $-1$'deki değeri almak $\mathbb{Q}[x]/(x - 1) \cong \mathbb{Q}$ ve $\mathbb{Q}[x]/(x + 1) \cong \mathbb{Q}$ verir (@prop:pring-factor-theorem). Böylece teorem şunu verir:
+Çarpımları $(x^2 - 1)$'dir. $1$ ve $-1$ noktalarında değerlendirme $\mathbb{Q}[x]/(x - 1) \cong \mathbb{Q}$ ve $\mathbb{Q}[x]/(x + 1) \cong \mathbb{Q}$ verir (@prop:pring-factor-theorem). Böylece teorem şunu verir:
 $$ \mathbb{Q}[x]/(x^2 - 1) \cong \mathbb{Q} \times \mathbb{Q}, \qquad f \mapsto (f(1), f(-1)) . $$
 Elemanlar, değerleri $(1, 0)$ olan $e_1 = \tfrac12 (x + 1)$ ve değerleri $(0, 1)$ olan $e_2 = \tfrac12 (1 - x)$'dir. $a + bx$ sınıfı $(a + b, a - b)$'ye gider ve $(s, t)$, $s e_1 + t e_2$ elemanından gelir.
 :::

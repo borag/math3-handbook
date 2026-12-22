@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:noeth-artinian
 1. $\mathbb{Z}/12 \supsetneq (2) \supsetneq (4) \supsetneq (0)$; eleman sayıları $12$, $6$, $3$ ve $1$'dir. Her kesin adım eleman sayısını $1$'den büyük bir sayıya böler, yani $12 = 2 \cdot 2 \cdot 3$'ün bir asal çarpanını tüketir. Hiçbir zincir üç adımdan uzun değildir.
 2. $\mathbb{Q}$, $\mathbb{Z}/8 \times \mathbb{Z}/9$ ve $\mathbb{Q}[x]/(x^3)$ Artin halkalarıdır. $\mathbb{Z}[x]$ değildir: $(2) \supsetneq (4) \supsetneq \cdots$ hiç durmaz.
-3. Asal idealler, $x^2 (x - 1)$'i içeren $\mathbb{Q}[x]$ asal ideallerine karşılık gelir; bunlar $(x)$ ve $(x - 1)$'dir. İki bölüm halkası da $\mathbb{Q}$'dur, yani cisimdir. Bu yüzden iki asal ideal de maksimaldir.
+3. Asal idealler, $\mathbb{Q}[x]$'in $x^2 (x - 1)$'i içeren asal ideallerine karşılık gelir; bunlar $(x)$ ve $(x - 1)$'dir. İki bölüm halkası da $\mathbb{Q}$'dur, yani cisimdir. Bu yüzden iki asal ideal de maksimaldir.
 :::
 
 ## Alıştırmalar
@@ -69,7 +69,7 @@ reviewed_by: ""
 2. Hayır, @ex:noeth-infinitely-many gereğince.
 3. Evet: $x \mapsto \tfrac13$, $y \mapsto i$ altında $\mathbb{Z}[x, y]$'nin görüntüsüdür, yani $\mathbb{Z}[x, y]$'nin bir bölüm halkasıdır.
 4. Evet: sonludur. Aynı zamanda $\mathbb{F}_2[x]$'in bir bölüm halkasıdır.
-5. Evet. $J$ sıfırdan farklı bir ideal olsun ve $k$, elemanlarının sadeleşmiş paylarındaki $2$'nin en küçük kuvveti olsun. $u$ halkanın bir tersinir elemanı olmak üzere $2^k u$ elemanı $J$ içindedir ve $J$'nin her elemanı $2^k$'nın katıdır. Böylece $J = (2^k)$ olur ve halka bir PID'dir. @exr:noeth-fractions ikinci bir ispat verir.
+5. Evet. $J$ sıfırdan farklı bir ideal olsun ve $k$, elemanlarının sadeleşmiş paylarında $2$'nin en küçük üssü olsun. $u$ halkanın bir tersinir elemanı olmak üzere $2^k u$ elemanı $J$ içindedir ve $J$'nin her elemanı $2^k$'nin katıdır. Böylece $J = (2^k)$ olur ve halka bir PID'dir. @exr:noeth-fractions ikinci bir ispat verir.
 :::
 
 ::: solution exr:noeth-small-varieties
@@ -80,7 +80,7 @@ reviewed_by: ""
 
 ::: solution exr:noeth-fractions
 1. $R$, $S^{-1}R$'nin bir alt halkasıdır, bu yüzden $J \cap R$, $R$'nin bir idealidir. $a/s \in J$ ise $a = s \cdot (a/s) \in J \cap R$ olur. Tersine, $a \in J \cap R$ ve $s \in S$ ise $a/s = (1/s) \cdot a \in J$ olur.
-2. $S^{-1}R$ içindeki $J_1 \subseteq J_2 \subseteq \cdots$ zinciri, $R$ içinde duran $J_k \cap R$ zincirini verir. 1. madde gereğince $J_k$, $J_k \cap R$ tarafından belirlenir. Bu yüzden ilk zincir de durur. $\mathbb{Z}_{(p)}$ için $S$'yi $p$ ile aralarında asal tam sayılar, $\mathbb{Z}[\tfrac1n]$ için $n$'nin kuvvetleri alın.
+2. $S^{-1}R$ içindeki $J_1 \subseteq J_2 \subseteq \cdots$ zinciri, $R$ içindeki $J_k \cap R$ zincirini verir ve bu zincir durur. 1. madde gereğince $J_k$, $J_k \cap R$ tarafından belirlenir. Bu yüzden ilk zincir de durur. $\mathbb{Z}_{(p)}$ için $S$'yi $p$ ile aralarında asal tam sayılar, $\mathbb{Z}[\tfrac1n]$ için $n$'nin kuvvetleri alın.
 :::
 
 ::: solution exr:noeth-minimal-generators
@@ -92,12 +92,12 @@ reviewed_by: ""
 ::: solution exr:noeth-surjective-injective
 1. $\varphi^k(m) = 0$ ise $\varphi^{k+1}(m) = 0$ olur. $M$ bir Noether modülü olduğundan zincir durur: bir $n$ için $\ker \varphi^n = \ker \varphi^{n+1}$.
 2. $\varphi^n$ örtendir, bu yüzden bir $m'$ için $m = \varphi^n(m')$ olur. Bu durumda $\varphi^{n+1}(m') = \varphi(m) = 0$, yani $m' \in \ker \varphi^{n+1} = \ker \varphi^n$ ve $m = \varphi^n(m') = 0$.
-3. $2$ ile çarpma. Örtendir, çünkü $a/2^k$ sınıfı, $a/2^{k+1}$ sınıfının $2$ katıdır. $\tfrac12$ sınıfı çekirdeğindedir. Modül Noether modülü değildir: $1/2^k$'nın katlarının sınıfları hiç durmayan bir zincir oluşturur.
+3. $2$ ile çarpma. Örtendir, çünkü $a/2^k$ sınıfı, $a/2^{k+1}$ sınıfının $2$ katıdır. $\tfrac12$ sınıfı çekirdeğindedir. Modül Noether modülü değildir: $1/2^k$'nin katlarının sınıfları hiç durmayan bir zincir oluşturur.
 :::
 
 ::: solution exr:noeth-z-x-squared
 1. $R$, Noether halkası olan $\mathbb{Z}[x]$'in bir bölüm halkasıdır. Ayrıca $R$, $\mathbb{Z}$-modül olarak $1$ ve $\varepsilon$ tarafından üretilir, bu yüzden bir Noether $\mathbb{Z}$-modülüdür. İdealleri alt modüllerdir.
-2. $g = a + b\varepsilon$ olmak üzere $(2, \varepsilon) = (g)$ olduğunu varsayın. $\varepsilon \mapsto 0$ ile tanımlı $R \to \mathbb{Z}$ homomorfizması $(2, \varepsilon)$'u $(2)$'ye ve $(g)$'yi $(a)$'ya gönderir. Bu yüzden $a = \pm 2$. $\varepsilon = g(c + d\varepsilon) = ac + (bc + ad)\varepsilon$ yazın. O zaman $ac = 0$ ile $c = 0$ olur ve $1 = ad = \pm 2d$ imkânsızdır.
+2. $g = a + b\varepsilon$ olmak üzere $(2, \varepsilon) = (g)$ olduğunu varsayın. $\varepsilon \mapsto 0$ ile tanımlı $R \to \mathbb{Z}$ homomorfizması $(2, \varepsilon)$'u $(2)$'ye ve $(g)$'yi $(a)$'ya örten biçimde gönderir. Bu yüzden $a = \pm 2$. $\varepsilon = g(c + d\varepsilon) = ac + (bc + ad)\varepsilon$ yazın. O zaman $ac = 0$ ile $c = 0$ olur ve $1 = ad = \pm 2d$ imkânsızdır.
 3. $R/(\varepsilon) \cong \mathbb{Z}$ bir tamlık bölgesidir, bu yüzden $(\varepsilon)$ asaldır, dolayısıyla primerdir.
 :::
 
@@ -108,7 +108,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:noeth-power-series
-1. $f = a x^d + \cdots$ ve $g = b x^d + \cdots$, $I$ içindeyse $f - g = (a - b) x^d + \cdots$ ve $rf = ra x^d + \cdots$ da $I$ içindedir. Bu yüzden $L_d$ bir idealdir. $xf = a x^{d+1} + \cdots$ olduğundan $L_d \subseteq L_{d+1}$ olur. Zincir bir $N$'de durur. Her $d \leq N$ için, en düşük terimleri $c_{d,j} x^d$ olan $I$ içindeki $f_{d,1}, \dots, f_{d,k_d}$ elemanlarını seçin; burada $c_{d,j}$ elemanları $L_d$'yi üretir.
+1. $f = a x^d + \cdots$ ve $g = b x^d + \cdots$, $I$ içindeyse $f - g = (a - b) x^d + \cdots$ ve $rf = ra x^d + \cdots$ da $I$ içindedir. Bu yüzden $L_d$ bir idealdir. $xf = a x^{d+1} + \cdots$ olduğundan $L_d \subseteq L_{d+1}$ olur. Zincir bir $N$'de durur. Her $d \leq N$ için, $I$ içinde, en düşük terimleri $c_{d,j} x^d$ olan $f_{d,1}, \dots, f_{d,k_d}$ elemanlarını seçin; burada $c_{d,j}$ elemanları $L_d$'yi üretir.
 2. $f$'nin en düşük terimi $e < N$ olmak üzere $a x^e$ ise $a = \sum_j r_j c_{e,j}$ olur ve $f - \sum_j r_j f_{e,j}$ ifadesinin en düşük terimi daha yüksek bir dereceye geçer. En çok $N$ böyle adımdan sonra, en düşük teriminin derecesi en az $N$ olan bir $g \in I$ elemanına ya da $g = 0$'a ulaşırız.
 3. $g$'nin en düşük terimi $e \geq N$ olmak üzere $a x^e$ ise $a \in L_N$ olur, yani $a = \sum_j r_{e,j} c_{N,j}$. $\sum_j r_{e,j} x^{e-N} f_{N,j}$ ifadesini çıkarın ve $e + 1, e + 2, \dots$ için tekrarlayın. $e$ adımı yalnızca derecesi en az $e$ olan katsayıları değiştirir. Bu yüzden $h_j = \sum_{e \geq N} r_{e,j} x^{e-N}$ kuvvet serileri iyi tanımlıdır ve $g - \sum_j h_j f_{N,j}$ ifadesinin her katsayısı $0$'dır. Dolayısıyla $f$, sonlu sayıdaki $f_{d,j}$ tarafından üretilen idealin içindedir.
 :::
@@ -122,11 +122,11 @@ reviewed_by: ""
 ::: solution exr:noeth-dickson-induction
 1. $i_1$, dizinin en küçük değerini aldığı bir indeks olsun. $i_2 > i_1$, $i_1$'den sonraki terimlerin en küçük değerini aldığı bir indeks olsun ve böyle sürsün. Her en küçük değer vardır, çünkü doğal sayıların boş olmayan her kümesinin bir en küçük elemanı vardır. Sonraki bir en küçük değer daha küçük bir terimler kümesi üzerinden alınır, bu yüzden öncekinden küçük olmaz.
 2. $n = 1$ için 1. madde, $\alpha(i) \leq \alpha(j)$ olan $i < j$ verir. $n > 1$ için ilk bileşenleri azalmayan bir alt diziye geçin. $n - 1$ için varsayım gereğince, alt dizinin $i < j$ olan iki teriminin son $n - 1$ bileşeni sıralıdır. İlk bileşenleri de sıralıdır.
-3. $x^{\alpha(1)}, \dots, x^{\alpha(k)}$ tek terimlileri $I$'yı üretmiyorsa, $I$'nın bir tek terimlisi onların idealinde değildir ve onu $x^{\alpha(k+1)}$ olarak seçeriz. Bu hiç durmazsa, 2. madde gereğince $\alpha(i) \leq \alpha(j)$ olan $i < j$ vardır ve $x^{\alpha(j)}$ önceki tek terimlilerin idealindedir; bu bir çelişkidir. Demek ki $I$'nın sonlu sayıda tek terimlisi onu üretir. Her birini, onu bölen bir $M$ tek terimlisiyle değiştirin.
+3. $x^{\alpha(1)}, \dots, x^{\alpha(k)}$ tek terimlileri $I$'yı üretmiyorsa, $I$'nın bir tek terimlisi onların idealinde değildir ve onu $x^{\alpha(k+1)}$ olarak seçeriz. Bu hiç durmazsa, 2. madde gereğince $\alpha(i) \leq \alpha(j)$ olan $i < j$ vardır ve $x^{\alpha(j)}$ önceki tek terimlilerin idealindedir; bu bir çelişkidir. Demek ki $I$'nın sonlu sayıda tek terimlisi onu üretir. Her birini, $M$'nin onu bölen bir tek terimlisiyle değiştirin.
 :::
 
 ::: solution exr:noeth-subring-not-noetherian
-1. Üreteçlerden $a \geq 1$ tanesinin çarpımı, $b$ herhangi bir doğal sayı olmak üzere $x^a y^b$ olur. Tersine, $S$'nin her tek terimlisi üreteçlerin bir çarpımıdır. Böylece $S$'nin tek terimlileri $1$ ve $x^a y^b$ ($a \geq 1$) olanlardır ve $S$ bunlar tarafından gerilir.
+1. Üreteçlerden $a \geq 1$ tanesinin çarpımı, $b$ herhangi bir doğal sayı olmak üzere $x^a y^b$ olur. Tersine, $S$'nin her tek terimlisi üreteçlerin bir çarpımıdır. Böylece $S$'nin tek terimlileri, $1$ ile $a \geq 1$ olan $x^a y^b$ tek terimlileridir ve $S$ bunlar tarafından gerilir.
 2. $I_k$'nın bir elemanı $s_j \in S$ olmak üzere $\sum_{j \leq k} s_j x y^j$ biçimindedir. $s_j$'nin tek terimlileri $1$'dir ya da $x$-dereceleri en az $1$'dir. Bu yüzden sağdaki $x$-derecesi $1$ olan tek terimliler $x, xy, \dots, x y^k$ arasındadır ve $x y^{k+1}$ görünmez.
 3. $S$, Noether halkası olan $F[x, y]$'nin bir alt halkasıdır ve $S$ Noether halkası değildir.
 :::
@@ -138,7 +138,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:noeth-hilbert1890
-1. $J$, bütün $F_k$ tarafından üretilen ideal olsun. @cor:noeth-polynomials gereğince sonlu sayıda üreteci vardır ve her biri sonlu sayıda $F_k$'nın bir bileşimidir. Görülen en büyük indeks $m$ olsun. O zaman $J = (F_1, \dots, F_m)$ olur ve her $F_k$ onun içindedir.
+1. $J$, bütün $F_k$ tarafından üretilen ideal olsun. @cor:noeth-polynomials gereğince sonlu sayıda üreteci vardır ve her biri sonlu sayıda $F_k$'nin bir bileşimidir. Görülen en büyük indeks $m$ olsun. O zaman $J = (F_1, \dots, F_m)$ olur ve her $F_k$ onun içindedir.
 2. $J$ bir formlar kümesi tarafından üretilsin. Hiçbir sonlu alt küme $J$'yi üretmiyorsa, kümeden $F_1$'i seçin, sonra kümeden $F_{k+1} \notin (F_1, \dots, F_k)$ olacak biçimde $F_{k+1}$'i seçin. Hilbert'in ifadesi $F_{m+1} \in (F_1, \dots, F_m)$ verir; bu bir çelişkidir. Şimdi $J$, $f \in I$ için $f^h$ formları tarafından üretilsin. O zaman $f_i \in I$ olmak üzere $J = (f_1^h, \dots, f_r^h)$. $f \in I$ için $f^h = \sum A_i f_i^h$ yazın ve $x_0 = 1$ koyun. $f^h(1, x_1, \dots, x_n) = f$ olduğundan $f = \sum A_i(1, x_1, \dots, x_n) f_i$ elde ederiz. Böylece $I = (f_1, \dots, f_r)$.
 3. $F_k = x_k$ alın. $x_1, \dots, x_m$'i $0$'a gönderen ve diğer değişkenleri sabit tutan homomorfizma $(x_1, \dots, x_m)$ idealini sıfırlar, $x_{m+1}$'i sıfırlamaz.
 :::

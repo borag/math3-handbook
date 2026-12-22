@@ -43,13 +43,13 @@ Sonraki örnek izomorfizmayı çizer.
 ::: example ex:snf-lattice-quotient (Düzlem kafesinin bir bölüm grubu)
 $N \subseteq \mathbb{Z}^2$, $A = \begin{pmatrix} 2 & 6 \\ 4 & 2 \end{pmatrix}$ matrisinin sütunları olan $(2, 4)$ ve $(6, 2)$ ile gerilsin. @alg:snf-smith, $\operatorname{diag}(2, 10)$ sonucunu verir ve
 $$ P = \begin{pmatrix} 1 & 0 \\ 2 & -1 \end{pmatrix}, \qquad Q = \begin{pmatrix} 1 & -3 \\ 0 & 1 \end{pmatrix}, \qquad PAQ = \begin{pmatrix} 2 & 0 \\ 0 & 10 \end{pmatrix} . $$
-$v \mapsto Pv$ dönüşümü $N$'yi $2\mathbb{Z} \oplus 10\mathbb{Z}$ üzerine götürür. Bu yüzden
+$v \mapsto Pv$ dönüşümü $N$'yi $2\mathbb{Z} \oplus 10\mathbb{Z}$'ye örten biçimde götürür. Bu yüzden
 $$ (a, b) \mapsto (a \bmod 2, \ (2a - b) \bmod 10) $$
 bir $\mathbb{Z}^2 / N \to \mathbb{Z}/2 \oplus \mathbb{Z}/10$ izomorfizmasıdır. Grubun $20 = |\det A|$ elemanı vardır. $(1, 2)$ sınıfının mertebesi $2$, $(0, 1)$ sınıfının mertebesi $10$'dur. @fig:snf-lattice-quotient, $N$'nin bir paralelkenarındaki her noktayı görüntüsüyle etiketler.
 :::
 
 ::: figure fig:snf-lattice-quotient {fig=a4-snf-lattice-quotient width=0.85}
-$N$, $(2, 4)$ ve $(6, 2)$ ile gerildiğinde $\mathbb{Z}^2 / N$ bölüm grubu. Daire içine alınan noktalar $N$'nin noktalarıdır. Kenarlarından ikisi dâhil, boyalı paralelkenardaki $\mathbb{Z}^2$'nin yirmi noktası yirmi farklı sınıfta yer alır. Her nokta, sınıfının $\mathbb{Z}/2 \oplus \mathbb{Z}/10$ içindeki $(a \bmod 2, (2a - b) \bmod 10)$ ikilisini taşır.
+$N$, $(2, 4)$ ve $(6, 2)$ ile gerildiğinde $\mathbb{Z}^2 / N$ bölüm grubu. Daire içine alınan noktalar $N$'nin noktalarıdır. Kenarlarından ikisi dâhil, $\mathbb{Z}^2$'nin boyalı paralelkenardaki yirmi noktası yirmi farklı sınıfta yer alır. Her nokta, sınıfının $\mathbb{Z}/2 \oplus \mathbb{Z}/10$ içindeki $(a \bmod 2, (2a - b) \bmod 10)$ ikilisini taşır.
 :::
 
 Rankı $0$ olan bir modül için son değişmez çarpanın kendine özgü bir anlamı vardır.

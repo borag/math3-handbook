@@ -34,7 +34,7 @@ Norm $N(a + b\sqrt{-3}) = a^2 + 3b^2$'dir ve hiçbir elemanın normu 2 değildir
 
 Şimdi $\omega = (-1 + \sqrt{-3})/2$ olsun; bu, $x^2 + x + 1$'in bir köküdür. *Eisenstein tam sayıları* halkası $\mathbb{Z}[\omega]$, $\mathbb{Z}[\sqrt{-3}]$'ü indeksi 2 olan bir alt halka olarak içerir. Altı tersinir elemanı $\pm 1, \pm \omega, \pm \omega^2$'dir ve
 $$ 1 + \sqrt{-3} = -2\omega^2, \qquad 1 - \sqrt{-3} = -2\omega . $$
-$\mathbb{Z}[\omega]$ içinde $4$'ün iki çarpanlara ayrılışı, tersinir elemanlar farkıyla aynıdır. Hatta $\mathbb{Z}[\omega]$ norma göre Öklid bölgesidir (@exr:ufd-eisenstein-integers), dolayısıyla bir UFD'dir. $\mathbb{Z}[\sqrt{-3}]$ halkası kafes noktalarının yarısını ve onlarla birlikte iki çarpanlara ayrılışı birleştiren tersinir elemanları kaçırır. @fig:ufd-sqrt-minus-three iki kafesi de gösteriyor.
+$\mathbb{Z}[\omega]$ içinde $4$'ün iki çarpanlara ayrılışı, tersinir elemanlar farkıyla aynıdır. Hatta $\mathbb{Z}[\omega]$ norma göre Öklid bölgesidir (@exr:ufd-eisenstein-integers), dolayısıyla bir UFD'dir. $\mathbb{Z}[\sqrt{-3}]$ halkası kafes noktalarının yarısını ve onlarla birlikte iki çarpanlara ayrılışı birleştiren tersinir elemanları içermez. @fig:ufd-sqrt-minus-three iki kafesi de gösteriyor.
 
 ::: figure fig:ufd-sqrt-minus-three {fig=a4-ufd-sqrt-minus-three width=0.9}
 Solda: $\mathbb{Z}[\sqrt{-3}]$ kafesi dolu noktalarla, diğer noktaları boş noktalar olan üçgensel $\mathbb{Z}[\omega]$ kafesinin içinde. Yarıçapı 2 olan çember $\pm 2$ ve $\pm 1 \pm \sqrt{-3}$ noktalarından geçer. Sağda: $\mathbb{Z}[\omega]$ halkasının altı tersinir elemanı birim çember üzerinde, ayrıca $2$ ve ilişkili elemanları $-2\omega = 1 - \sqrt{-3}$ ile $-2\omega^2 = 1 + \sqrt{-3}$.
@@ -50,12 +50,12 @@ ve $x^2$ ile $x^3$, $R$ içinde indirgenemezdir (@exr:ufd-semigroup-ring). İki 
 
 ## Kummer ve Dedekind
 
-1847'de Lamé, Paris Akademisi'ne Fermat'nın son teoreminin elinde bir ispatı olduğunu söyledi. $x^p + y^p$ ifadesini karmaşık birim kökleri yardımıyla $p$ tane doğrusal çarpana ayırdı ve bu sayılar için tek türlü çarpanlamayı varsaydı. Liouville bunun doğru olup olmadığını hemen sordu [@kleiner1998]. Kummer bunun $p = 23$ için başarısız olduğunu zaten bulmuştu. Aynı yıl ideal sayılar teorisini yayımladı [@kummer1847]. Bunlar eleman olarak var olmak zorunda olmayan ama elemanları kesin bir anlamda bölen çarpanlardır. Kummer bunlarla, 37'nin altındaki her tek asalı içeren bir sınıf olan bütün düzenli asallar için Fermat'nın son teoremini ispatladı.
+1847'de Lamé, Paris Akademisi'ne Fermat'nın son teoreminin elinde bir ispatı olduğunu söyledi. $x^p + y^p$ ifadesini karmaşık birim kökleri yardımıyla $p$ tane doğrusal çarpana ayırdı ve bu sayılar için tek türlü çarpanlamayı varsaydı. Liouville bunun doğru olup olmadığını hemen sordu [@kleiner1998]. Kummer bunun $p = 23$ için başarısız olduğunu zaten bulmuştu. Aynı yıl ideal sayılar teorisini yayımladı [@kummer1847]. Bunlar eleman olarak var olmak zorunda olmayan ama elemanları kesin bir anlamda bölen çarpanlardır. Kummer bunlarla, 37'den küçük ve tek sayı olan her asalı içeren bir sınıf olan bütün düzenli asallar için Fermat'nın son teoremini ispatladı.
 
 Dedekind her ideal sayıyı, onun böldüğü bütün elemanların kümesiyle değiştirdi. Bu kümeye ideal adını verdi ve bir tam sayılar halkasının idealleri asal ideallerin çarpımı olarak tek türlü çarpanlanır [@dedekind1996]. Halka teorisindeki “ideal” sözcüğü Kummer'in ideal sayılarından gelir.
 
 ::: check chk:ufd-failure
-1. $\mathbb{Z}[\sqrt{-5}]$ halkasından $\mathbb{F}_3$ üzerine örten ve $3$ ile $1 + \sqrt{-5}$'i $0$'a götüren bir halka dönüşümü bulun. Bu neden $Q \neq \mathbb{Z}[\sqrt{-5}]$ olduğunu gösterir?
+1. $\mathbb{Z}[\sqrt{-5}]$ halkasından $\mathbb{F}_3$'e giden, örten ve $3$ ile $1 + \sqrt{-5}$'i $0$'a götüren bir halka dönüşümü bulun. Bu neden $Q \neq \mathbb{Z}[\sqrt{-5}]$ olduğunu gösterir?
 2. $-2\omega = 1 - \sqrt{-3}$ olduğunu kontrol edin.
 3. $\mathbb{Z}[\sqrt{-3}]$ halkasının tersinir elemanlarını bulun.
 4. $R = \mathbb{Z}[x^2, x^3]$ içinde $x^8$'i indirgenemez elemanların çarpımı olarak iki biçimde yazın. İki çarpımın çarpan sayısı aynı mı?

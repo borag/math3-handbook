@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S17'deki rasyonel kök teoremi, bir tam sayı polinomunun en sade biçimde yazılmış $p/q$ rasyonel kökü için $p \mid a_0$ ve $q \mid a_n$ olduğunu söyler (@thm:rrt-rational-root). S17 bunu paydaları temizleyerek ve Öklid lemmasını kullanarak ispatlar. Burada aynı ifade Gauss lemmasından çıkar ve her UFD üzerinde geçerlidir.
+S17'deki rasyonel kök teoremi, tam sayı katsayılı bir polinomun en sade biçimde yazılmış $p/q$ rasyonel kökü için $p \mid a_0$ ve $q \mid a_n$ olduğunu söyler (@thm:rrt-rational-root). S17 bunu paydaları temizleyerek ve Öklid lemmasını kullanarak ispatlar. Burada aynı ifade Gauss lemmasından çıkar ve her UFD üzerinde geçerlidir.
 
 ## Bir UFD üzerinde teorem
 
@@ -23,7 +23,7 @@ $K$ cismi üzerindeki çarpan teoremi (@prop:pring-factor-theorem) gereğince $x
 ::: lean cor:pring-rational-roots
 :::
 
-$R = \mathbb{Z}$ için bu, @thm:rrt-rational-root teoremidir ve monik durum @cor:rrt-monic sonucudur. Buradaki ispat hiçbir eşitsizlik ve Öklid lemması kullanmaz, yalnızca Gauss lemmasını kullanır, bu yüzden $F[t]$ üzerinde de işler.
+$R = \mathbb{Z}$ için bu, @thm:rrt-rational-root teoremidir ve monik durum @cor:rrt-monic sonucudur. Buradaki ispat ne eşitsizlik ne de Öklid lemması kullanır, yalnızca Gauss lemmasını kullanır, bu yüzden $F[t]$ üzerinde de işler.
 
 ::: example ex:pring-rational-roots (Var olmayan kökler)
 1. $x^2 - 2$ polinomunun bir rasyonel kökü, polinom monik olduğu için bir tam sayı olurdu ve $2$'yi bölerdi. $\pm 1$, $\pm 2$ sayılarının hiçbiri kök değildir, yani $\sqrt 2$ irrasyoneldir. Aynı argüman, kare olmayan her pozitif tam sayı $m$ için $\sqrt m$'nin irrasyonel olduğunu gösterir.
@@ -34,7 +34,7 @@ $R = \mathbb{Z}$ için bu, @thm:rrt-rational-root teoremidir ve monik durum @cor
 
 $\mathbb{Z}$ üzerinde teorem sonlu bir aday listesi verir. $a_0 = 0$ ise $0$ bir köktür ve $f$'yi, onu bölen en büyük $x$ kuvvetine böleriz. Bundan sonra $a_0 \neq 0$ olur ve her rasyonel kök $\pm p/q$ biçimindedir; burada $p$, $a_0$'ın pozitif bir böleni ve $q$, $a_n$'nin pozitif bir bölenidir.
 
-::: algorithm alg:pring-rational-roots (Bir tam sayı polinomunun bütün rasyonel kökleri)
+::: algorithm alg:pring-rational-roots (Tam sayı katsayılı bir polinomun bütün rasyonel kökleri)
 1. $a_0 = 0$ ise:
 2. | $0$ kökünü kaydedin
 3. | $f \gets f / x^k$; burada $x^k$, $x$'in $f$'yi bölen en büyük kuvvetidir
@@ -45,7 +45,7 @@ $\mathbb{Z}$ üzerinde teorem sonlu bir aday listesi verir. $a_0 = 0$ ise $0$ bi
 8. kaydedilen kökleri artan sırada döndürün
 :::
 
-En sade biçimdeki her kesirle 4 ile 6 arasındaki adımlarda bir kez karşılaşıldığı için her kök bir kez kaydedilir. Denenecek değerlerin sayısı, $a_0$'ın bölen sayısı ile $a_n$'nin bölen sayısının çarpımının en çok iki katıdır. Paket bölenleri kareköke kadar deneme bölmesiyle bulur ve bu, küçük katsayılar için hızlıdır. Büyük katsayılarda zor adım $a_0$ ve $a_n$'yi çarpanlarına ayırmaktır.
+En sade biçimdeki her kesirle 4., 5. ve 6. adımlarda bir kez karşılaşıldığı için her kök bir kez kaydedilir. Denenecek değerlerin sayısı, $a_0$'ın bölen sayısı ile $a_n$'nin bölen sayısının çarpımının en çok iki katıdır. Paket bölenleri kareköke kadar deneme bölmesiyle bulur ve bu, küçük katsayılar için hızlıdır. Büyük katsayılarda zor adım $a_0$ ve $a_n$'yi çarpanlarına ayırmaktır.
 
 ```go file=examples/A4/zpoly/zpoly.go region=roots
 // RationalRoots returns the distinct rational roots of f in increasing
@@ -90,7 +90,7 @@ $f = 6x^3 - 5x^2 - 2x + 1$ olsun. Burada $a_0 = 1$ ve $a_3 = 6$ olduğundan $p =
 $$ f(1) = 0, \quad f(\tfrac13) = 0, \quad f(-\tfrac12) = 0 , $$
 diğer beş değer ise sıfır değildir. Bir kübik polinomun en çok üç kökü vardır (@thm:pring-roots), yani köklerin hepsi bunlardır. Çarpan teoremi ve Gauss lemması gereğince $x - 1$, $3x - 1$ ve $2x + 1$ çarpanları $\mathbb{Z}[x]$ içinde $f$'yi böler ve şu eşitlik elde edilir:
 $$ 6x^3 - 5x^2 - 2x + 1 = (x - 1)(3x - 1)(2x + 1) . $$
-Paketin testleri, bilinen $qx - p$ doğrusal çarpanlarının $x^2 + 1$ ile çarpımlarını kurar ve aramanın tam olarak $p/q$ köklerini bulduğunu kontrol eder.
+Paketin testleri, bilinen $qx - p$ doğrusal çarpanlarını birbiriyle ve $x^2 + 1$ ile çarparak polinomlar kurar ve aramanın tam olarak $p/q$ köklerini bulduğunu kontrol eder.
 :::
 
 ::: figure fig:pring-rational-roots {fig=a4-pring-rational-roots width=0.9}
@@ -98,7 +98,7 @@ $6x^3 - 5x^2 - 2x + 1$ polinomunun rasyonel kökleri için sekiz aday, $\pm 1, \
 :::
 
 ::: check chk:pring-rational-roots
-1. $2x^3 + x^2 - 2x - 1$ polinomunun rasyonel kökleri için adayları sıralayın ve kökleri bulun.
+1. $2x^3 + x^2 - 2x - 1$ polinomunun rasyonel kökleri için adayları listeleyin ve kökleri bulun.
 2. $x^3 + x + 1$ polinomunun rasyonel kökü olmadığını gösterin.
 3. $\sqrt[3]{5}$ sayısının irrasyonel olduğunu gösterin.
 :::

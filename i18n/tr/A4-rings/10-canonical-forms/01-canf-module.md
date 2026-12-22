@@ -6,18 +6,18 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$V$, bir $F$ cismi üzerinde sonlu boyutu $n$ olan bir vektör uzayı ve $T$ de $V$ üzerinde bir operatör olsun. Bölüm 8, $V$'yi $F[x]$ üzerinde bir modül yaptı (@ex:modh-examples). Önce tanımı hatırlıyoruz, sonra Bölüm 8 ve 9'un bu modül hakkında söylediklerini sıralıyoruz.
+$V$, bir $F$ cismi üzerinde sonlu boyutu $n$ olan bir vektör uzayı ve $T$ de $V$ üzerinde bir operatör olsun. Bölüm 8, $V$'yi $F[x]$ üzerinde bir modül yaptı (@ex:modh-examples). Önce tanımı hatırlıyoruz, sonra Bölüm 8 ve 9'un bu modül hakkında söylediklerini listeliyoruz.
 
 ::: definition def:canf-module-of-operator (Operatörün modülü)
 $T$ operatörünün [[module-of-operator|modülü]], elemanları $V$'nin vektörleri, toplamı $V$'nin toplamı ve çarpımı şu olan $V_T$ $F[x]$-modülüdür:
 $$ f \cdot v = f(T)\,v \qquad (f \in F[x],\ v \in V) . $$
- $F$ üzerinde $n \times n$ bir $A$ matrisi için $V_A$, $F^n$ üzerinde $T(v) = Av$ operatörünün $V_T$ modülüdür.
+$F$ üzerinde $n \times n$ bir $A$ matrisi için $V_A$, $F^n$ üzerinde $T(v) = Av$ operatörünün $V_T$ modülüdür.
 :::
 
 ::: lean def:canf-module-of-operator
 :::
 
-$F[x]$'in sabitleri $V$'nin skalerleri gibi etki eder. Bu yüzden $V$'nin $F$ üzerindeki bir tabanı, $V_T$'yi $F[x]$ üzerinde üretir. Dolayısıyla $V_T$ sonlu üreteçlidir. $V_T$ modülü $T$'yi de hatırlar, çünkü $x \cdot v = Tv$. @ex:modh-homomorphisms gereğince ancak ve ancak $A$ ile $B$ benzer ise $V_A \cong V_B$ olur. Yani benzerliğe göre matris sınıfları, izomorfizma farkıyla $V_A$ modüllerinin sınıflarıdır.
+$F[x]$'in sabitleri $V$'nin skalerleri gibi etki eder. Bu yüzden $V$'nin $F$ üzerindeki bir tabanı, $V_T$'yi $F[x]$ üzerinde üretir. Dolayısıyla $V_T$ sonlu üreteçlidir. $V_T$ modülü $T$'yi de hatırlar, çünkü $x \cdot v = Tv$. @ex:modh-homomorphisms gereğince ancak ve ancak $A$ ile $B$ benzer ise $V_A \cong V_B$ olur. Yani matrislerin benzerlik farkıyla sınıfları, $V_A$ modüllerinin izomorfizma farkıyla sınıflarıdır.
 
 ::: proposition prop:canf-submodules-invariant (Alt modüller ve devirli alt modüller)
 $T$, $V$ üzerinde bir operatör olsun ve $\dim V = n$ olsun.
@@ -28,7 +28,7 @@ $T$, $V$ üzerinde bir operatör olsun ve $\dim V = n$ olsun.
 :::
 
 ::: proof
-1. Bir alt modül, her $f \in F[x]$ ile çarpma altında kapalı olan bir alt gruptur. Sabitlerle çarpma altında kapalı olmak alt uzay olmak demektir, $x$ ile çarpma altında kapalı olmak ise $T$-değişmez olmak demektir. O zaman her $f$ polinomuyla çarpma altında da kapalıdır, çünkü $f(T)$, $T$'nin kuvvetlerinin bir birleşimidir.
+1. Bir alt modül, her $f \in F[x]$ ile çarpma altında kapalı olan bir alt gruptur. Sabitlerle çarpma altında kapalı olmak alt uzay olmak demektir, $x$ ile çarpma altında kapalı olmak ise $T$-değişmez olmak demektir. O zaman her $f$ polinomuyla çarpma altında da kapalıdır, çünkü $f(T)$, $T$'nin kuvvetlerinin bir bileşimidir.
 2. $F[x]\,v = \{ f(T) v : f \in F[x] \}$ ve bu küme, $T^k v$ vektörlerinin gerdiği uzaydır.
 3. $v, Tv, \dots, T^n v$ olan $n + 1$ vektör bağımlıdır, yani en az biri sıfırdan farklı $c_k$ katsayıları için $\sum_{k=0}^{n} c_k T^k v = 0$ olur. O zaman $f = \sum c_k x^k$ sıfırdan farklı bir polinomdur ve $f \cdot v = 0$ olur. Bir burulma modülünün rankı, @thm:snf-uniqueness içindeki rankın tekliği gereğince $0$'dır.
 :::
@@ -65,7 +65,7 @@ $V_A$ devirli olduğundan ve sıfırlayanı $((x - 1)^2(x - 2))$ olduğundan $m_
 :::
 
 ::: figure fig:canf-cyclic-vectors {fig=a4-canf-cyclic-vectors width=0.95}
-@ex:canf-module içindeki $A$ matrisi için $v$, $Av$ ve $A^2 v$ vektörleri. Solda: üç vektörü tek bir düzlemde duran $u = e_1$; bu düzlem $Z(e_1)$ devirli alt uzayıdır. Sağda: üç vektörü $\mathbb{Q}^3$'ü geren $v = e_3$. $v, Av, A^2 v$ tabanında $A$'nın matrisi, $(x - 1)^2(x - 2)$'nin eşlik matrisidir.
+@ex:canf-module içindeki $A$ matrisi için $v$, $Av$ ve $A^2 v$ vektörleri. Solda: üç vektörü de aynı düzlemde duran $u = e_1$; bu düzlem $Z(e_1)$ devirli alt uzayıdır. Sağda: üç vektörü $\mathbb{Q}^3$'ü geren $v = e_3$. $v, Av, A^2 v$ tabanında $A$'nın matrisi, $(x - 1)^2(x - 2)$'nin eşlik matrisidir.
 :::
 
 ::: check chk:canf-module

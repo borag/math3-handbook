@@ -18,7 +18,7 @@ $\mathbb{Z}/18$ halkasında:
 Bu kümelerden hangileri alt halkadır? Her cevap için bir gerekçe verin.
 
 1. $\mathbb{R}$ içinde $\{a + b\sqrt{2} : a, b \in \mathbb{Q}\}$.
-2. $\mathbb{Q}$ içinde, paydası $b$ tek olan $a/b$ rasyonelleri.
+2. $\mathbb{Q}$ içinde, paydası $b$ tek sayı olan $a/b$ rasyonelleri.
 3. $\mathbb{R}[x]$ içinde, $f(0) = 0$ olan $f$ polinomları.
 4. $\mathbb{R}[x]$ içinde, $f'(0) = 0$ olan $f$ polinomları.
 5. $M_2(\mathbb{Z})$ içinde, $a, b, c, d \in \mathbb{Z}$ olmak üzere $\begin{bmatrix} a & 2b \\ 2c & d \end{bmatrix}$ matrisleri.
@@ -104,9 +104,9 @@ $p$ ve $q$ kuaterniyonları için $\overline{pq} = \bar q \bar p$ ve $q\bar q = 
 ::: exercise exr:rng-hamilton {level=4 source=hamilton1844}
 Hamilton, $i$, $j$ ve $k$ birimleri için kurallarını $i^2 = j^2 = k^2 = ijk = -1$ olarak yazdı.
 
-1. Kuaterniyonların çarpımının birleşmeli olduğunu ve $\pm 1$'in $i$, $j$ ve $k$ ile değiştiğini varsayın. Bu dört denklemden $ij = k$, $jk = i$, $ki = j$ ve $ji = -k$, $kj = -i$, $ik = -j$ eşitliklerini çıkarın.
+1. Kuaterniyonların çarpımının birleşmeli olduğunu ve $\pm 1$'in $i$, $j$ ve $k$ ile değişmeli olduğunu varsayın. Bu dört denklemden $ij = k$, $jk = i$, $ki = j$ ve $ji = -k$, $kj = -i$, $ik = -j$ eşitliklerini çıkarın.
 2. $(bi + cj + dk)^2 = -(b^2 + c^2 + d^2)$ olduğunu gösterin. $x^2 + 1$ polinomunun $\mathbb{H}$ içinde sonsuz sayıda kökü olduğunu çıkarın. Bu durum bir cisimde neden olamaz?
-3. $N(pq) = N(p)N(q)$ eşitliğini kullanarak, tam sayıların dört karesinin toplamı olan iki sayının çarpımının da tam sayıların dört karesinin toplamı olduğunu gösterin.
+3. $N(pq) = N(p)N(q)$ eşitliğini kullanarak, dört tam sayı karesinin toplamı olan iki sayının çarpımının da dört tam sayı karesinin toplamı olduğunu gösterin.
 4. Hamilton önce $a + bi + cj$ üçlülerini çarpmayı denedi. $\mathbb{R}^3$ üzerinde, onu $\mathbb{R}$'yi merkezin bir alt halkası olarak içeren ve $i^2 = -1$ olan bir bölme halkası yapan bir çarpımın bulunmadığını gösterin. (İpucu: $ij = x + yi + zj$ için soldan $i$ ile çarpın ve katsayıları karşılaştırın.)
 :::
 
@@ -114,7 +114,7 @@ Hamilton, $i$, $j$ ve $k$ birimleri için kurallarını $i^2 = j^2 = k^2 = ijk =
 Wedderburn teoremi, sonlu bir $D$ bölme halkasının değişmeli olduğunu söyler. Witt'in ispatı A3'teki sınıf denklemini (@thm:act-class-equation) kullanır. $Z$, $D$'nin merkezi olsun.
 
 1. $Z$'nin, bir $q \geq 2$ için $q$ elemanlı bir cisim olduğunu gösterin. $D$'nin $Z$ üzerinde bir vektör uzayı olduğunu ve bu yüzden bir $n \geq 1$ için $|D| = q^n$ olduğunu gösterin.
-2. $D$ içindeki $a$ için $C(a) = \{x \in D : xa = ax\}$ kümesinin, $Z$'yi içeren ve $n$'yi bölen bir $d$ için $q^d$ elemanlı bir bölme halkası olduğunu gösterin.
+2. $D$ içindeki $a$ için $C(a) = \{x \in D : xa = ax\}$ kümesinin $Z$'yi içeren bir bölme halkası olduğunu ve $n$'yi bölen bir $d$ için $q^d$ elemanı bulunduğunu gösterin.
 3. $D^{\times}$ grubunun sınıf denklemini $q^n - 1 = (q - 1) + \sum_a (q^n - 1)/(q^{d_a} - 1)$ olarak yazın; burada toplam, birden fazla elemanlı sınıfların temsilcileri üzerindendir ve $d_a < n$ olur.
 4. $\Phi_n(x) = \prod (x - \zeta)$ olsun; çarpım, $\mathbb{C}^{\times}$ içinde mertebesi tam $n$ olan karmaşık $\zeta$ sayıları üzerindendir. $\Phi_n$'nin tam sayı katsayılı olduğunu ve $x^n - 1 = \prod_{e \mid n} \Phi_e(x)$ olduğunu kabul edin. $\Phi_n(q)$ tam sayısının $q - 1$'i böldüğünü gösterin.
 5. $n \geq 2$ iken $|\Phi_n(q)| > q - 1$ olduğunu gösterin ve $n = 1$ ve $D = Z$ sonucuna varın.
@@ -125,7 +125,7 @@ Wedderburn teoremi, sonlu bir $D$ bölme halkasının değişmeli olduğunu söy
 
 1. Her $n \leq 100$ için $\mathbb{Z}/n$ halkasının tersinir elemanlarını, sıfır bölenlerini, nilpotentlerini ve idempotentlerini sayın. Sayıları @prop:rng-zn-unit-or-zero-divisor, @exr:rng-nilpotents-zn ve $n$'nin $r$ farklı asal çarpanı olduğunda $\mathbb{Z}/n$ halkasının $2^r$ idempotenti olduğu kuralıyla kontrol edin.
 2. Hangi $n \leq 100$ en çok nilpotenti, hangileri en çok idempotenti verir?
-3. Hangi $n \leq 100$ için sıfır bölenler tersinir elemanlardan fazladır? Bu $n$ sayılarını tanımlayın ve tanımınızı ispatlayın.
+3. Hangi $n \leq 100$ için sıfır bölenler tersinir elemanlardan fazladır? Bu $n$ sayılarını betimleyin ve betimlemenizin doğru olduğunu ispatlayın.
 :::
 
 ## Konuşalım

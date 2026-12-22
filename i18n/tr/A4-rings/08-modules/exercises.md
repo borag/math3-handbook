@@ -10,14 +10,14 @@ reviewed_by: ""
 Bunlardan hangileri modüldür? Her cevap için bir gerekçe verin.
 
 1. $\mathbb{R}$, $\mathbb{Q}$ üzerinde, $\mathbb{R}$'nin çarpımıyla.
-2. $\mathbb{Z}$, $\mathbb{Q}$ üzerinde, $\mathbb{Q}$'nün çarpımıyla.
+2. $\mathbb{Z}$, $\mathbb{Q}$ üzerinde, $\mathbb{Q}$'nun çarpımıyla.
 3. $\mathbb{Z}/2$, $\mathbb{Z}/4$ üzerinde, $(a + 4\mathbb{Z})(b + 2\mathbb{Z}) = ab + 2\mathbb{Z}$ ile.
 4. $\mathbb{Z}/4$, $\mathbb{Z}/2$ üzerinde, $(a + 2\mathbb{Z})(b + 4\mathbb{Z}) = ab + 4\mathbb{Z}$ ile.
 :::
 
 ::: exercise exr:modh-submodules-z12 {level=1}
-1. $\mathbb{Z}/12$'nin $\mathbb{Z}$-modül olarak alt modüllerini sıralayın ve içerme sırasına göre çizin.
-2. $\mathbb{Z}/12$'nin $\mathbb{Z}/12$-modül olarak alt modüllerini sıralayın. 1. maddeyle karşılaştırın.
+1. $\mathbb{Z}/12$'nin $\mathbb{Z}$-modül olarak alt modüllerini listeleyin ve içerme sırasına göre çizin.
+2. $\mathbb{Z}/12$'nin $\mathbb{Z}/12$-modül olarak alt modüllerini listeleyin. 1. maddeyle karşılaştırın.
 3. Bunlardan hangileri devirlidir?
 :::
 
@@ -36,7 +36,7 @@ Bu dönüşümlerden hangileri modül homomorfizmasıdır?
 :::
 
 ::: exercise exr:modh-hom-zm-zn {level=2}
-1. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/12, \mathbb{Z}/18)$ ve $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/5, \mathbb{Z}/7)$ kümelerini bulun ve $1$'deki değerleri sıralayın.
+1. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/12, \mathbb{Z}/18)$ ve $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/5, \mathbb{Z}/7)$ kümelerini bulun ve $1$'deki değerleri listeleyin.
 2. Her değişmeli $M$ grubu için $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}, M) \cong M$ olduğunu ve $n \geq 1$ için $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/n, \mathbb{Z}) = 0$ olduğunu gösterin.
 3. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Q}, \mathbb{Z}) = 0$ olduğunu gösterin.
 :::
@@ -50,7 +50,7 @@ $R$ bir tamlık bölgesi ve $I$, $R$'nin sıfırdan farklı bir ideali olsun. $I
 :::
 
 ::: exercise exr:modh-q-not-free {level=2}
-1. $\mathbb{Q}$'nün bir $\mathbb{Z}$-modül olarak sonlu üreteçli olmadığını gösterin. İpucu: sonlu bir kesir kümesinin ortak bir paydası vardır.
+1. $\mathbb{Q}$'nun bir $\mathbb{Z}$-modül olarak sonlu üreteçli olmadığını gösterin. İpucu: sonlu bir kesir kümesinin ortak bir paydası vardır.
 2. $\mathbb{Z}[\tfrac12] = \{a / 2^k : a \in \mathbb{Z}, k \geq 0\}$ modülünün $\mathbb{Z}$ üzerinde burulmasız olduğunu ama serbest olmadığını gösterin.
 :::
 
@@ -83,7 +83,7 @@ $$ A = \begin{pmatrix} 2 & 4 \\ 1 & 2 \end{pmatrix} \quad\text{ve}\quad B = \beg
 $R$ sıfırdan farklı bir değişmeli halka olsun.
 
 1. $R^m \to R^n$ örten bir homomorfizma varsa $m \geq n$ olduğunu gösterin.
-2. Rankı $n$ olan serbest bir modülün $n$'den az elemanla gerilmediğini çıkarın.
+2. Rankı $n$ olan serbest bir modülün $n$'den az elemanla gerilemeyeceğini çıkarın.
 3. @thm:modh-rank ispatı $R \neq 0$ koşulunu nerede kullanır? Sıfır halka için ne bozulur?
 :::
 
@@ -115,7 +115,7 @@ Her $0 \to N \to M \to P \to 0$ kısa tam dizisi parçalanıyorsa $R$-modül $P$
 `examples/A4/zmodule` paketini kullanın.
 
 1. $\begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$, $\begin{pmatrix} 2 & 4 & 6 \\ 3 & 6 & 9 \end{pmatrix}$ ve $\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}$ matrisleriyle sunulan modüllerin mertebelerini bulun.
-2. $A = \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$ için $\mathbb{Z}^2 / A\mathbb{Z}^2$ elemanlarını sıralayın ve $e_1$'in sınıfının mertebesini bulun.
+2. $A = \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$ için $\mathbb{Z}^2 / A\mathbb{Z}^2$ modülünün elemanlarını listeleyin ve $e_1$'in sınıfının mertebesini bulun.
 3. $N = 5$, $20$ ve $100$ için, elemanları $-N$ ile $N$ arasında olan $10^5$ rastgele $2 \times 2$ matris alın. Modülün kaç kez $0$ olduğunu, yani kaç kez $\det A = \pm 1$ olduğunu ve kaç kez sonsuz olduğunu sayın.
 :::
 

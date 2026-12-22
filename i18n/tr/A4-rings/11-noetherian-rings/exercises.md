@@ -43,7 +43,7 @@ $R$, kesirler cismi $K$ olan bir Noether tamlık bölgesi olsun. $S \subseteq R$
 $F[x, y]$ içinde $I = (x^3, x^2 y, y^4, x y^3) + (x^2 y^2)$ olsun.
 
 1. $I$'nın minimal üreteçlerini bulun ve merdiveni çizin.
-2. Standart tek terimlileri sıralayın ve $F[x, y]/I$'nın boyutunu bulun.
+2. Standart tek terimlileri listeleyin ve $F[x, y]/I$'nın boyutunu bulun.
 3. $F[x, y]$ içinde dört minimal üreteci olan ve bölüm halkasının boyutu $6$ olan bir tek terimli ideal bulun.
 :::
 

@@ -18,7 +18,7 @@ Emmy Noether'in 1921 tarihli, halkalardaki idealler üzerine makalesi [@noether1
 
 ## Buradan nereye
 
-Bölüm 2, bir halkanın bir ideale göre bölüm halkası $R/I$'yı kurar ve izomorfizma teoremlerini ispatlar. Böylece her ideal bir çekirdek olur. Ayrıca asal ve maksimal idealleri tanımlar ve $M$ maksimal bir ideal olduğunda $R/M$'nin bir cisim olduğunu göstermek için @thm:rng-field-ideals teoremini kullanır. Bölüm 3, sıfır bölenleri olmayan halkaları ve onların kesirler cisimlerini inceler. Bölüm 4 ile 6 arası $\mathbb{Z}[i]$ ve $F[x]$ gibi halkalarda çarpanlamayı inceler. Bölüm 7, idealler için Çin kalan teoremini ispatlar. Bu teorem $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ izomorfizmasını ve $\mathbb{Z}/n$'nin idempotentlerini açıklar. Bölüm 8 ile 10 arasında A1 ve A2'deki vektör uzaylarının yerini bir halka üzerindeki modüller alır.
+Bölüm 2, bir halkanın bir ideale göre bölüm halkası $R/I$'yı kurar ve izomorfizma teoremlerini ispatlar. Böylece her ideal bir çekirdek olur. Ayrıca asal ve maksimal idealleri tanımlar ve $M$ maksimal bir ideal olduğunda $R/M$'nin bir cisim olduğunu göstermek için @thm:rng-field-ideals teoremini kullanır. Bölüm 3, sıfır bölenleri olmayan halkaları ve onların kesirler cisimlerini inceler. Bölüm 4-6, $\mathbb{Z}[i]$ ve $F[x]$ gibi halkalarda çarpanlamayı inceler. Bölüm 7, idealler için Çin kalan teoremini ispatlar. Bu teorem $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ izomorfizmasını ve $\mathbb{Z}/n$'nin idempotentlerini açıklar. Bölüm 8-10'da A1 ve A2'deki vektör uzaylarının yerini bir halka üzerindeki modüller alır.
 
 ## Başka kitaplar
 

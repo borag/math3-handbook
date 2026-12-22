@@ -83,13 +83,13 @@ $f$, $R[x]$ içinde derecesi en az $1$ olan ilkel bir polinom olsun.
 
 ::: example ex:pring-gauss-tests (Tam sayılar üzerinde testler)
 1. $x^3 - 3x + 1$, $\mathbb{Q}[x]$ içinde indirgenemez midir? $\mathbb{Q}$ üzerinde bir çarpanlara ayırmanın derecesi $1$ olan bir çarpanı, yani bir rasyonel kökü olurdu. 1. madde gereğince $\mathbb{Z}[x]$ içinde bir $bx + a$ çarpanı olurdu ve baş terimle sabit terimi karşılaştırmak $b = \pm 1$ ve $a = \pm 1$ verir. $\pm 1$ noktalarındaki değerler $-1$ ve $3$'tür, bu yüzden kök yoktur. Polinom $\mathbb{Q}$ üzerinde indirgenemezdir.
-2. $x^4 + 1$ polinomunun rasyonel kökü yoktur. $\mathbb{Q}$ üzerinde iki ikinci derece polinomun çarpımı olabilir. 1. madde gereğince bunları $\mathbb{Z}[x]$ içinde monik alabiliriz: $(x^2 + ax + b)(x^2 + cx + d)$. O zaman $bd = 1$, $a + c = 0$ ve $b + d + ac = 0$ olur. Dolayısıyla $b = d = \pm 1$ ve $a^2 = \pm 2$ çıkar, bunun tam sayı çözümü yoktur. Yani $x^4 + 1$, $\mathbb{Q}$ üzerinde indirgenemezdir. @exr:pring-x4-plus-1 adımları doldurur.
+2. $x^4 + 1$ polinomunun rasyonel kökü yoktur. $\mathbb{Q}$ üzerinde ikinci dereceden iki polinomun çarpımı olabilir. 1. madde gereğince bunları $\mathbb{Z}[x]$ içinde monik alabiliriz: $(x^2 + ax + b)(x^2 + cx + d)$. O zaman $bd = 1$, $a + c = 0$ ve $b + d + ac = 0$ olur. Dolayısıyla $b = d = \pm 1$ ve $a^2 = \pm 2$ çıkar, bunun tam sayı çözümü yoktur. Yani $x^4 + 1$, $\mathbb{Q}$ üzerinde indirgenemezdir. @exr:pring-x4-plus-1 ara adımları tamamlar.
 :::
 
 Örnekteki 2. maddede yapılan arama, çarpanların katsayıları tam sayı olduğu için sonludur. $\mathbb{Q}$ üzerinde sonsuz sayıda aday olurdu. Bölüm 6 aynı fikir üzerine daha hızlı testler kurar.
 
 ::: check chk:pring-gauss-lemma
 1. $(6x + 4)(15x^2 + 10)$ çarpımının içeriğini çarpımı açmadan bulun.
-2. $\tfrac14(8x^2 + 2x - 3)$ ifadesini $\mathbb{Q}[x]$ içinde derecesi $1$ olan iki çarpana ayırın, sonra bu çarpanları yeniden ölçekleyerek $8x^2 + 2x - 3$ polinomunun $\mathbb{Z}[x]$ içinde bir çarpanlara ayırmasını elde edin.
+2. $\tfrac14(8x^2 + 2x - 3)$ ifadesini $\mathbb{Q}[x]$ içinde derecesi $1$ olan iki çarpana ayırın, sonra bu çarpanları yeniden ölçekleyerek $8x^2 + 2x - 3$ polinomunun $\mathbb{Z}[x]$ içinde bir çarpanlara ayrılışını elde edin.
 3. $3x + 6$, $\mathbb{Z}[x]$ içinde indirgenemez midir? $\mathbb{Q}[x]$ içinde?
 :::

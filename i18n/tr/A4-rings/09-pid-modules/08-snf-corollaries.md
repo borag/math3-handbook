@@ -13,7 +13,7 @@ Bir esas ideal bölgesi üzerinde, $0$ dışında burulma elemanı olmayan sonlu
 :::
 
 ::: proof
-@thm:snf-structure içinde, $d_i$ tersinir olmayan her $R/(d_i)$ toplam teriminde $1 + (d_i) \neq 0$ burulma elemanı vardır, çünkü $d_i \cdot 1 \in (d_i)$ ve $d_i \neq 0$. Dolayısıyla burulması olmayan bir modülde $t = 0$ olur ve $M \cong R^s$ bulunur.
+@thm:snf-structure içinde, $d_i$ tersinir olmamak üzere her $R/(d_i)$ toplam teriminde $1 + (d_i) \neq 0$ burulma elemanı vardır, çünkü $d_i \cdot 1 \in (d_i)$ ve $d_i \neq 0$. Dolayısıyla burulması olmayan bir modülde $t = 0$ olur ve $M \cong R^s$ bulunur.
 :::
 
 ::: lean cor:snf-torsion-free
@@ -35,7 +35,7 @@ Burulma alt modülü $M$'nin belirli bir parçasıdır, ama ona serbest bir tüm
 $\mathbb{Z} \oplus \mathbb{Z}/6$ modülü, $a$ için $0$'dan $8$'e kadar, altı yatay tam sayı satırı olarak gösterilmiştir. $b$ satırı, $6$ modülünde $b$ sınıfına karşılık gelir. Burulma alt modülü $a = 0$ sütunudur. Solda: $\mathbb{Z}(1, 0)$ tümleyeni $b = 0$ satırıdır. Sağda: $\mathbb{Z}(1, 1)$ tümleyeni her adımda bir satır yükselir ve $b = 5$ satırından $b = 0$ satırına döner. İkisinden her biri $a = 0$ sütunuyla yalnızca $(0, 0)$ noktasında kesişir.
 :::
 
-Yapı teoremi en az üreteç sayısını da verir. Bir cisim üzerinde bu sayı boyuttur. Bir esas ideal bölgesi üzerinde alt sınır bir cisimden gelir. İndirgenemez bir $p$ için $M / pM$ bölüm modülü, $R/(p)$ üzerinde bir vektör uzayıdır ve $M$'nin bir üreteç kümesi, $M/pM$'nin bir germe kümesi üzerine gönderilir.
+Yapı teoremi en az üreteç sayısını da verir. Bir cisim üzerinde bu sayı boyuttur. Bir esas ideal bölgesi üzerinde alt sınır bir cisimden gelir. İndirgenemez bir $p$ için $M / pM$ bölüm modülü, $R/(p)$ üzerinde bir vektör uzayıdır ve $M$'nin bir üreteç kümesinin görüntüsü, $M/pM$'nin bir geren kümesidir.
 
 ::: proposition prop:snf-generators (En az üreteç sayısı)
 $M \cong R^s \oplus R/(d_1) \oplus \dots \oplus R/(d_t)$ olsun, @thm:snf-structure içindeki gibi. O zaman $M$, $s + t$ elemanla üretilebilir, daha azıyla üretilemez.

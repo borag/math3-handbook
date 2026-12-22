@@ -18,7 +18,7 @@ $R = \mathbb{Z}$ alın. $\mathbb{Z}$ üzerinde bir modül bir değişmeli gruptu
 Bunlar $R = \mathbb{Z}$ için @thm:snf-submodule-free, @thm:snf-structure, @thm:snf-uniqueness ve @thm:snf-elementary sonuçlarıdır. $\mathbb{Z}$'nin tersinir elemanları $\pm 1$'dir, bu yüzden her $d_i$'yi pozitif alabiliriz ve o zaman tek türlü belirlenir.
 :::
 
-A3'teki ispatlar ve buradaki ispatlar aynı algoritmayı çalıştırır. A3, $\mathbb{Z}$ üzerindeki bir matrisi kalanlı bölmeyle indirgedi ve bir elemanın $|a|$ büyüklüğü her adımda azaldı. Burada bölmenin yerini bir Bézout adımı alır ve $\ell(a)$ uzunluğu azalır. Bu yüzden bu bölümün ispatları her esas ideal bölgesi için, kalanlı bölmesi olmayan $\mathbb{Z}[(1 + \sqrt{-19})/2]$ gibi halkalar için de çalışır. $R = F[x]$ için bölüm, A2'nin kanonik biçimlerini verir. Bu, Bölüm 10'un konusudur.
+A3'teki ispatlar ve buradaki ispatlar aynı algoritmayı çalıştırır. A3, $\mathbb{Z}$ üzerindeki bir matrisi kalanlı bölmeyle indirgedi ve bir elemanın $|a|$ büyüklüğü her adımda azaldı. Burada bölmenin yerini bir Bézout adımı alır ve $\ell(a)$ uzunluğu azalır. Bu yüzden bu bölümün ispatları her esas ideal bölgesi için, kalanlı bölmesi olmayan $\mathbb{Z}[(1 + \sqrt{-19})/2]$ gibi halkalar için de çalışır. $R = F[x]$ için bu bölüm, A2'nin kanonik biçimlerini verir. Bu, Bölüm 10'un konusudur.
 
 Yapı teoremi bir şeyleri saymaya da yarar. $\mathbb{Z}^2$ içinde indeksi $n$ olan bir $N$ alt grubu bir kafestir ve $\mathbb{Z}^2 / N$ bölüm grubu mertebesi $n$ olan bir gruptur. @cor:snf-cyclic-test gereğince bölüm grubu, ancak ve ancak $d_1 = 1$ ise, yani $N$'nin bir tabanının matrisinin elemanlarının en büyük ortak böleni $1$ ise devirlidir.
 

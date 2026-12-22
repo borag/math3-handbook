@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir esas ideal bölgesinde her idealin tek bir üreteci vardır. İki değişkenli polinomların $F[x, y]$ halkası böyle değildir: $(x, y)$ idealinin iki üretece ihtiyacı vardır (@prop:pring-not-principal). $F[x, y]$ halkasının bir idealinin kaç üretece ihtiyacı olabilir? $(x, y)^n$ ideali $n + 1$ tek terimli ile üretilir: $x^n, x^{n-1}y, \dots, y^n$. Bunların hiçbiri atılamaz. Yani bir üst sınır yoktur. Ama $F[x, y]$ halkasının her idealinin sonlu bir üreteç kümesi vardır. Bu, Hilbert taban teoremidir ve herhangi sonlu sayıda değişkenli polinomlar için geçerlidir.
+Bir esas ideal bölgesinde her ideal tek bir elemanla üretilir. İki değişkenli polinomların $F[x, y]$ halkası böyle değildir: $(x, y)$ idealinin iki üretece ihtiyacı vardır (@prop:pring-not-principal). $F[x, y]$ halkasının bir idealinin kaç üretece ihtiyacı olabilir? $(x, y)^n$ ideali $n + 1$ tek terimli ile üretilir: $x^n, x^{n-1}y, \dots, y^n$. Bunların hiçbiri atılamaz. Yani bir üst sınır yoktur. Ama $F[x, y]$ halkasının her idealinin sonlu bir üreteç kümesi vardır. Bu, Hilbert taban teoremidir ve herhangi sonlu sayıda değişkenli polinomlar için geçerlidir.
 
 En basit durum fikri gösterir. Tek terimlilerle üretilen bir $F[x, y]$ idealini, içerdiği her $x^a y^b$ tek terimlisi için bir $(a, b)$ noktası olacak biçimde, düzlemde bir nokta kümesi olarak çizeriz. İdeal her noktayla birlikte, onun üstündeki ve sağındaki bütün çeyrek düzlemi de içerir. Küme bir merdivene benzer ve ideal için gereken üreteçler merdivenin köşeleridir (@fig:noeth-opening). Çeyrek düzlemdeki bir merdivenin yalnızca sonlu sayıda köşesi vardır.
 

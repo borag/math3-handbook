@@ -43,7 +43,7 @@ $R$ bir Noether halkası ise $R[x]$ de bir Noether halkasıdır.
 ::: proof
 $I$, $R[x]$ halkasının bir ideali olsun. $I$'nın sonlu üreteçli olduğunu göstereceğiz. @lem:noeth-leading gereğince $L_d = L_d(I)$ idealleri $R$ içinde artan bir zincir oluşturur. $R$ Noether halkası olduğu için zincir durur: her $d \geq N$ için $L_d = L_N$ olacak şekilde bir $N$ vardır. $L_0, \dots, L_N$ ideallerinin her biri sonlu üreteçlidir. Her $d \leq N$ için, $I$ içinde derecesi $d$ olan ve baş katsayıları $L_d$'yi üreten $f_{d,1}, \dots, f_{d,k_d}$ polinomlarını seçin. $J$, bütün $f_{d,j}$ polinomlarının, yani sonlu sayıda polinomun ürettiği ideal olsun. O zaman $J \subseteq I$.
 
-Her $f \in I$ polinomunun $J$ içinde olduğunu, $f$'nin derecesi üzerinden tümevarımla göstereceğiz. $f = 0$ ise $f \in J$. $f \neq 0$ olsun, derecesi $e$, baş katsayısı $a$ olsun ve $I$ içindeki derecesi $e$'den küçük her polinomun $J$ içinde olduğunu varsayın. $d = \min(e, N)$ alın. O zaman $a \in L_e = L_d$, yani $a = r_1 c_1 + \dots + r_k c_k$ yazılır; burada $r_j \in R$, $c_j$, $f_{d,j}$'nin baş katsayısı ve $k = k_d$'dir. Şu polinom
+Her $f \in I$ polinomunun $J$ içinde olduğunu, $f$'nin derecesi üzerinden tümevarımla göstereceğiz. $f = 0$ ise $f \in J$. $f \neq 0$ olsun, derecesi $e$, baş katsayısı $a$ olsun ve $I$ içindeki derecesi $e$'den küçük her polinomun $J$ içinde olduğunu varsayın. $d = \min(e, N)$ alın. O zaman $a \in L_e = L_d$, yani $a = r_1 c_1 + \dots + r_k c_k$ yazılır; burada $r_j \in R$'dir, $c_j$ ise $f_{d,j}$'nin baş katsayısıdır ve $k = k_d$'dir. Şu polinom
 $$ g = f - x^{e - d} (r_1 f_{d,1} + \dots + r_k f_{d,k}) $$
 $I$ içindedir. Çıkarılan polinomun derecesi en çok $e$'dir ve $x^e$ katsayısı $r_1 c_1 + \dots + r_k c_k = a$'dır. Böylece $a x^e$ terimi sadeleşir ve $g$ ya $0$'dır ya da derecesi $e$'den küçüktür. Tümevarım varsayımına göre $g \in J$. Dolayısıyla $f = g + x^{e - d}(\dots)$ polinomu $J$ içindedir. Demek ki $I = J$ sonlu üreteçlidir.
 :::
@@ -53,7 +53,7 @@ $I$ içindedir. Çıkarılan polinomun derecesi en çok $e$'dir ve $x^e$ katsay�
 
 @ex:noeth-leading örneğinde $N = 2$ alabiliriz ve ispat $4$, $2x + 2$ ve $x^2 + 3$ üreteçlerini geri verir. İspat, ifadeden daha fazlasını gösterir. $R$'nin her idealinin en çok $s$ üreteci varsa bile bu, $R[x]$'in bir idealinin üreteç sayısını sınırlamaz: $k_0 + \dots + k_N$ tane üreteç elde ederiz ve $N$, $I$'ya bağlıdır.
 
-İspat bir inşa değildir. $I$'nın verilen sonsuz bir tanımından $N$'yi ya da $f_{d,j}$ polinomlarını nasıl bulacağımızı söylemez. Bir cisim üzerinde Gröbner tabanları ve Buchberger algoritması bunu inşa edilebilir kılar. Hesaplama rafı bunları ele alır ve @sec:noeth-dickson ilk adımı atar.
+İspat bir inşa değildir. $I$'nın verilen sonsuz bir tanımından $N$'yi ya da $f_{d,j}$ polinomlarını nasıl bulacağımızı söylemez. Bir cisim üzerinde Gröbner tabanları ve Buchberger algoritması ispatı yapıcı hâle getirir. Hesaplama rafı bunları ele alır ve @sec:noeth-dickson ilk adımı atar.
 
 ## Çok değişkenli polinomlar
 
@@ -68,7 +68,7 @@ $R[x_1, \dots, x_n]$ halkası $R[x_1, \dots, x_{n-1}][x_n]$'dir, yani $n - 1$ de
 ::: lean cor:noeth-polynomials
 :::
 
-Bir $R$ Noether halkasına sonlu sayıda eleman eklenerek elde edilen halkalar bu türdendir. $S$ bir halka olsun ve $R \to S$ bir homomorfizma olsun. $s_1, \dots, s_n \in S$ elemanları için $S$'nin her elemanı, $R$'nin görüntüsünde katsayıları olan $s_1, \dots, s_n$ cinsinden bir polinom olsun. $S$'ye $R$ üzerinde *sonlu üreteçli bir cebir* diyoruz. $x_i$'yi $s_i$'ye götüren $R[x_1, \dots, x_n] \to S$ homomorfizması örtendir. Bu yüzden $S$, $R[x_1, \dots, x_n]$'in bir bölüm halkasıdır ve $S$ bir Noether halkasıdır.
+Bir $R$ Noether halkasına sonlu sayıda eleman eklenerek elde edilen halkalar bu türdendir. $S$ bir halka olsun ve $R \to S$ bir homomorfizma olsun. $s_1, \dots, s_n \in S$ öyle olsun ki $S$'nin her elemanı, katsayıları $R$'nin görüntüsünde olan, $s_1, \dots, s_n$ cinsinden bir polinom olsun. $S$'ye $R$ üzerinde *sonlu üreteçli bir cebir* diyoruz. $x_i$'yi $s_i$'ye götüren $R[x_1, \dots, x_n] \to S$ homomorfizması örtendir. Bu yüzden $S$, $R[x_1, \dots, x_n]$'in bir bölüm halkasıdır ve $S$ bir Noether halkasıdır.
 
 ::: example ex:noeth-algebras (Sonlu üreteçli cebirler)
 1. $\mathbb{Z}[i] \cong \mathbb{Z}[x]/(x^2 + 1)$ ve $\mathbb{Z}[\sqrt{-5}] \cong \mathbb{Z}[x]/(x^2 + 5)$ Noether halkasıdır.

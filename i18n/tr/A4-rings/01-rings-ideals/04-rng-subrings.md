@@ -65,24 +65,24 @@ $R$ halkasının merkezi $Z(R) = \{a \in R : \text{her } b \in R \text{ için } 
 ::: lean def:rng-center
 :::
 
-Merkez bir alt halkadır. $1$'i içerir. $a$ ve $a'$ her $b$ ile değişiyorsa $(a - a')b = ab - a'b = ba - ba' = b(a - a')$ ve $(aa')b = a(ba') = (ab)a' = b(aa')$ olur. Yani $Z(R)$ alt halka testini geçer. $R$ halkası ancak ve ancak $Z(R) = R$ ise değişmelidir. $R^{\times}$ grubunun A3 anlamındaki merkezi başka bir kümedir: tersinir elemanlar grubunun [[center-of-group|merkezi]].
+Merkez bir alt halkadır. $1$'i içerir. $a$ ve $a'$ her $b$ ile değişmeliyse $(a - a')b = ab - a'b = ba - ba' = b(a - a')$ ve $(aa')b = a(ba') = (ab)a' = b(aa')$ olur. Yani $Z(R)$ alt halka testini geçer. $R$ halkası ancak ve ancak $Z(R) = R$ ise değişmelidir. $R^{\times}$ grubunun A3 anlamındaki merkezi başka bir kümedir: tersinir elemanlar grubunun [[center-of-group|merkezi]].
 
 ::: proposition prop:rng-matrix-center (Matris halkasının merkezi)
 $F$ bir cisim olsun ve $n \geq 1$ olsun. $M_n(F)$'nin merkezi, $c \in F$ için $cI_n$ skaler matrislerinin kümesidir.
 :::
 
 ::: proof
-Skaler bir matris her matrisle değişir, çünkü $(cI_n)B = cB = B(cI_n)$. Tersine, $A$ her matrisle değişsin ve @eq:rng-matrix-units içindeki $E_{ij}$ matrislerini kullanalım. $AE_{ij}$ çarpımının $j$. sütunu $A$'nın $i$. sütununa eşittir ve diğer yerlerde $0$'dır. $E_{ij}A$ çarpımının $i$. satırı $A$'nın $j$. satırına eşittir ve diğer yerlerde $0$'dır. İkisini $(i, j)$ yerinde ve $i$. satırın ile $j$. sütunun diğer yerlerinde karşılaştırın. $i \neq j$ için bu, $A_{ii} = A_{jj}$ ve $k \neq i$ için $A_{ki} = 0$ verir. Yani $A$, köşegen elemanları eşit olan bir köşegen matristir.
+Skaler bir matris her matrisle değişmelidir, çünkü $(cI_n)B = cB = B(cI_n)$. Tersine, $A$ her matrisle değişmeli olsun ve @eq:rng-matrix-units içindeki $E_{ij}$ matrislerini kullanalım. $AE_{ij}$ çarpımının $j$. sütunu $A$'nın $i$. sütununa eşittir ve diğer yerlerde $0$'dır. $E_{ij}A$ çarpımının $i$. satırı $A$'nın $j$. satırına eşittir ve diğer yerlerde $0$'dır. İkisini $(i, j)$ yerinde ve $i$. satırın ile $j$. sütunun diğer yerlerinde karşılaştırın. $i \neq j$ için bu, $A_{ii} = A_{jj}$ ve $k \neq i$ için $A_{ki} = 0$ verir. Yani $A$, köşegen elemanları eşit olan bir köşegen matristir.
 :::
 
 ::: lean prop:rng-matrix-center
 :::
 
-Kuaterniyonların merkezi $\mathbb{R}$'dir, yani $a + 0i + 0j + 0k$ kuaterniyonlarıdır. Bir gerçek sayı bütün kuaterniyonlarla değişir. Tersine, $q = a + bi + cj + dk$, $i$ ile değişiyorsa $c = d = 0$ olur. $j$ ile de değişiyorsa $b = 0$ olur.
+Kuaterniyonların merkezi $\mathbb{R}$'dir, yani $a + 0i + 0j + 0k$ kuaterniyonlarıdır. Bir gerçek sayı bütün kuaterniyonlarla değişmelidir. Tersine, $q = a + bi + cj + dk$, $i$ ile değişmeliyse $c = d = 0$ olur. $j$ ile de değişmeliyse $b = 0$ olur.
 
 ::: check chk:rng-subrings
 1. $\{a + 2bi : a, b \in \mathbb{Z}\}$ kümesi $\mathbb{Z}[i]$'nin alt halkası mıdır? $\{2a + bi : a, b \in \mathbb{Z}\}$ kümesi alt halka mıdır?
 2. Determinantı $1$ olan $2 \times 2$ gerçek matrislerin kümesi $M_2(\mathbb{R})$'nin alt halkası mıdır?
 3. $a, b \in \mathbb{R}$ için $\begin{bmatrix} a & b \\ 0 & a \end{bmatrix}$ matrislerinin kümesi $M_2(\mathbb{R})$'nin alt halkası mıdır? Değişmeli midir?
-4. $q = a + bi + cj + dk$ kuaterniyonunun ancak ve ancak $c = d = 0$ ise $i$ ile değiştiğini gösterin.
+4. $q = a + bi + cj + dk$ kuaterniyonunun ancak ve ancak $c = d = 0$ ise $i$ ile değişmeli olduğunu gösterin.
 :::

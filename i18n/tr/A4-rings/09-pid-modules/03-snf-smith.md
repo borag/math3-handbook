@@ -25,7 +25,7 @@ $0$ yalnızca $0$'ı böldüğü için köşegenin sıfır elemanları en sona g
 Bir Öklid bölgesinde A2 ve A3, bir elemanı büyüklüğü daha küçük bir kalanla değiştirir. Bir esas ideal bölgesinde kalanlı bölme olmayabilir ama en büyük ortak bölenler vardır ve bir en büyük ortak bölen, iki elemanın bir bileşimidir (@prop:ufd-pid-bezout). $2 \times 2$ boyutlu bir matrisle yapılan tek bir adım, en büyük ortak böleni yerine koyar.
 
 ::: lemma lem:snf-bezout-step (Bézout adımı)
-$a, b \in R$ ikisi birden $0$ olmayan elemanlar olsun ve $s, t \in R$ olmak üzere $g = sa + tb$, $a$ ile $b$'nin bir en büyük ortak böleni olsun. O zaman
+$a, b \in R$, en az biri $0$'dan farklı elemanlar olsun ve $s, t \in R$ olmak üzere $g = sa + tb$, $a$ ile $b$'nin bir en büyük ortak böleni olsun. O zaman
 $$ U = \begin{pmatrix} s & t \\ -b/g & a/g \end{pmatrix} \quad \text{için} \quad \det U = 1 \quad \text{ve} \quad U \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} g \\ 0 \end{pmatrix} . $$
 :::
 
@@ -36,7 +36,7 @@ $g$, $a$ ile $b$'yi böldüğü için $a/g$ ve $b/g$ elemanları $R$ içindedir.
 ::: lean lem:snf-bezout-step
 :::
 
-$U$'yu bir matrisin $i$ ve $j$ satırlarında kullanmak için birim matrisi alın ve $U$'nun elemanlarını $(i, i)$, $(i, j)$, $(j, i)$ ve $(j, j)$ yerlerine koyun. Sonucun determinantı $1$'dir, dolayısıyla tersinirdir. Soldan onunla çarpmak, $i$ ve $j$ satırlarını $s \cdot \text{satır } i + t \cdot \text{satır } j$ ve $-b/g \cdot \text{satır } i + a/g \cdot \text{satır } j$ bileşimleriyle değiştirir. Sütunlarda, $(a \ \ b)$ satırını $(g \ \ 0)$'a gönderen $U$'nun devriğiyle sağdan çarparız. @fig:snf-bezout-step, $\mathbb{Z}$ üzerinde bir Bézout adımı gösteriyor.
+$U$'yu bir matrisin $i$ ve $j$ satırlarında kullanmak için birim matrisi alın ve $U$'nun elemanlarını $(i, i)$, $(i, j)$, $(j, i)$ ve $(j, j)$ yerlerine koyun. Sonucun determinantı $1$'dir, dolayısıyla tersinirdir. Soldan onunla çarpmak, $i$ ve $j$ satırlarını $s \cdot \text{satır } i + t \cdot \text{satır } j$ ve $-b/g \cdot \text{satır } i + a/g \cdot \text{satır } j$ bileşimleriyle değiştirir. Sütunlarda, $U$'nun $(a \ \ b)$ satırını $(g \ \ 0)$'a gönderen devriğiyle sağdan çarparız. @fig:snf-bezout-step, $\mathbb{Z}$ üzerinde bir Bézout adımı gösteriyor.
 
 ::: figure fig:snf-bezout-step {fig=a4-snf-bezout-step width=0.9}
 $\mathbb{Z}$ üzerinde bir Bézout adımı. Solda: determinantı $1$ olan $U$ matrisi, $2 = (-1) \cdot 4 + 1 \cdot 6$ olduğu için $(4, 6)$ sütununu $(2, 0)$'a gönderir. Sağda: sayı doğrusunda $4$'ün ve $6$'nın katları işaretlenmiştir. $4s + 6t$ bileşimleri $2$'nin katlarıdır, yani $(4, 6) = (2)$ idealidir.
@@ -81,7 +81,7 @@ Yani $r$ rankı ve $d_1, \dots, d_r$ köşegen elemanları, tersinir elemanlar f
 ::: proof
 1\. madde. $PA$'nın her satırı, $A$'nın satırlarının $R$ içindeki katsayılarla bir bileşimidir. $PA$'nın bir $j \times j$ minörünü alın ve satırlarının her birini böyle bir bileşim olarak yazın. Determinant her satırda doğrusaldır, dolayısıyla minör, satırları $A$'nın seçilen $j$ sütuna kısıtlanmış satırları olan determinantların bir bileşimidir. Bunların her biri, bir satır tekrar ettiğinde $0$'dır, aksi hâlde işaret farkıyla $A$'nın bir $j \times j$ minörüdür. Yani $\Delta_j(A)$, $PA$'nın her $j \times j$ minörünü böler ve $\Delta_j(A) \mid \Delta_j(PA)$ olur. $A = P^{-1}(PA)$ olduğu için ayrıca $\Delta_j(PA) \mid \Delta_j(A)$ olur ve ikisi ilişkilidir. Aynı argüman sütunlarla $\Delta_j(AQ) \sim \Delta_j(A)$ verir.
 
-2\. madde. 1. madde gereğince $\Delta_j(A) \sim \Delta_j(D)$ olur. $D$'nin bir $j \times j$ minörü, satırları ve sütunları aynı $i_1 < \dots < i_j$ indisleri değilse $0$'dır ve bu indisler olduğunda $d_{i_1} \cdots d_{i_j}$ olur. $j > r$ için böyle bir çarpım bir sıfır eleman içerir. $j \leq r$ için, her $l$ için $d_l \mid d_{i_l}$ olduğundan böyle her çarpım, kendisi de bir minör olan $d_1 \cdots d_j$'nin katıdır. Yani $\Delta_j(D) \sim d_1 \cdots d_j$ olur. O zaman $r$, $\Delta_j(A) \neq 0$ olan en büyük $j$'dir, $d_1 \sim \Delta_1(A)$ olur ve $R$ bir bölge olduğu için $2 \leq j \leq r$ için $d_j \sim \Delta_j(A)/\Delta_{j-1}(A)$ olur.
+2\. madde. 1. madde gereğince $\Delta_j(A) \sim \Delta_j(D)$ olur. $D$'nin bir $j \times j$ minörü, satırları ve sütunları aynı $i_1 < \dots < i_j$ indisleri değilse $0$'dır ve bu indisler olduğunda $d_{i_1} \cdots d_{i_j}$ olur. $j > r$ için böyle bir çarpım bir sıfır eleman içerir. $j \leq r$ için, her $l$ için $d_l \mid d_{i_l}$ olduğundan böyle her çarpım, kendisi de bir minör olan $d_1 \cdots d_j$'nin katıdır. Yani $\Delta_j(D) \sim d_1 \cdots d_j$ olur. O zaman $r$, $\Delta_j(A) \neq 0$ olan en büyük $j$'dir, $d_1 \sim \Delta_1(A)$ olur ve $R$ bir tamlık bölgesi olduğu için $2 \leq j \leq r$ için $d_j \sim \Delta_j(A)/\Delta_{j-1}(A)$ olur.
 :::
 
 Dolayısıyla bir matrisin Smith normal biçimi tersinir elemanlar farkıyla tektir. $d_i$'leri $\mathbb{Z}$ üzerinde pozitif ya da $F[x]$ üzerinde monik yaptığımızda tamamen tektir. $d_1, \dots, d_r$'ye *$A$ matrisinin değişmez çarpanları* deriz. @fig:snf-minors, @fig:snf-opening matrisi için hesabı gösteriyor. Minörler biçimi hiç satır işlemi yapmadan verir ama bir matrisin çok sayıda minörü vardır, bu yüzden bu bir yöntemden çok bir kontroldür.
@@ -108,7 +108,7 @@ Girdi: bir Öklid bölgesi üzerinde $n \times k$ boyutlu bir $A$ matrisi. Çık
 9. $D$, $P$ ve $Q$'yu döndürün
 :::
 
-$D$'nin satırlarında yapılan her işlem $P$'ye de, sütunlarında yapılan her işlem $Q$'ya da uygulanır. O zaman her aşamada $D = PAQ$ geçerlidir. 5. ya da 6. adımdaki bir kalan köşeden küçüktür ve bir 7. adım böyle bir kalana götürür. Dolayısıyla bir adım her döndüğünde köşenin büyüklüğü azalır ve algoritma durur.
+$D$'nin satırlarında yapılan her işlem $P$'ye de, sütunlarında yapılan her işlem $Q$'ya da uygulanır. O zaman her aşamada $D = PAQ$ geçerlidir. 5. ya da 6. adımdaki bir kalan köşeden küçüktür ve bir 7. adım böyle bir kalana götürür. Dolayısıyla bir adım her geri dönüş yaptığında köşenin büyüklüğü azalır ve algoritma durur.
 
 `examples/A4/smith` Go paketi, bir arayüzü gerçekleyen her Öklid bölgesi üzerinde algoritmayı çalıştırır. Taşma yapamayan `math/big` tam sayılarıyla $\mathbb{Z}$ halkasını ve rasyonel katsayılı $\mathbb{Q}[x]$ halkasını verir. Bölüm 10 ikincisini $xI - A$ matrisleri için kullanır.
 
@@ -232,7 +232,7 @@ func Smith[T any](R Domain[T], a [][]T) Result[T] {
 Testler, $\mathbb{Z}$ ve $\mathbb{Q}[x]$ üzerinde yüzlerce rastgele matris için $PAQ = D$'yi, $\det P$ ve $\det Q$'nun tersinir olduğunu, $d_1 \mid d_2 \mid \dots$ zincirini ve @prop:snf-minors gereğince $d_1 \cdots d_j \sim \Delta_j(A)$'yı kontrol eder. Ayrıca $d_1 \cdots d_n$ mertebesini, Bölüm 8'deki `examples/A4/zmodule` paketinin bulduğu mertebeyle karşılaştırır. $\mathbb{Q}[x]$ üzerinde, $xI - A$'nın değişmez çarpanlarının çarpımının $\det(xI - A)$ olduğunu kontrol eder.
 
 ::: example ex:snf-run (Algoritmanın bir çalışması)
-$\mathbb{Z}$ üzerinde $A = \begin{pmatrix} 4 & 6 & 2 \\ 6 & 4 & 8 \end{pmatrix}$ olsun. @fig:snf-steps çalışmayı gösteriyor. Büyüklüğü en küçük olan eleman $2$'dir, bu yüzden $1$ ve $3$ sütunlarını değiştiririz. Köşe $8$, $6$ ve $4$'ü böler, dolayısıyla ilk satır ve sütun kalansız temizlenir. Geriye kalan $-20$ ve $-10$ elemanları $2$'nin katlarıdır. İkinci turda, $2$ ve $3$ sütunlarının değiştirilmesinden sonra köşe $-10$'dur ve bir işaret değişikliği onu $10$ yapar. Böylece $D = \operatorname{diag}(2, 10)$ olur ve şunlar elde edilir:
+$\mathbb{Z}$ üzerinde $A = \begin{pmatrix} 4 & 6 & 2 \\ 6 & 4 & 8 \end{pmatrix}$ olsun. @fig:snf-steps çalışmayı gösteriyor. Büyüklüğü en küçük olan eleman $2$'dir, bu yüzden $1$ ve $3$ sütunlarının yerini değiştiririz. Köşe $8$, $6$ ve $4$'ü böler, dolayısıyla ilk satır ve sütun kalansız temizlenir. Geriye kalan $-20$ ve $-10$ elemanları $2$'nin katlarıdır. İkinci turda, $2$ ve $3$ sütunlarının yeri değiştirildikten sonra köşe $-10$'dur ve bir işaret değişikliği onu $10$ yapar. Böylece $D = \operatorname{diag}(2, 10)$ olur ve şunlar elde edilir:
 $$ P = \begin{pmatrix} 1 & 0 \\ 4 & -1 \end{pmatrix}, \qquad Q = \begin{pmatrix} 0 & 1 & -2 \\ 0 & 0 & 1 \\ 1 & -2 & 1 \end{pmatrix}, \qquad PAQ = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 10 & 0 \end{pmatrix} . $$
 Minörler uyuşur: elemanların en büyük ortak böleni $2$'dir ve $-20$, $20$ ve $40$ olan $2 \times 2$ minörlerin en büyük ortak böleni $20 = 2 \cdot 10$'dur. Yani $\mathbb{Z}^2 / A\mathbb{Z}^3 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/10$.
 :::

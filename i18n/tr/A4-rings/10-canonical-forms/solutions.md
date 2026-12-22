@@ -147,7 +147,7 @@ Böylece $q^3 + q^2 + q$ sınıf vardır. $\mathrm{GL}_3$ için kökü $0$ olan 
 ::: solution exr:canf-commuting
 1. $v \mapsto Sv$ dönüşümü $F$-doğrusaldır. Bu dönüşüm ancak ve ancak her $v$ için $S(Av) = A(Sv)$, yani $SA = AS$ ise $x$ ile çarpmayı korur. O zaman her polinomla çarpmayı da korur.
 2. Bir $\varphi$ homomorfizması $\bar g = \varphi(\bar 1)$ ile belirlenir, çünkü $\varphi(\bar f) = f \cdot \varphi(\bar 1) = \bar f \bar g$. Her $\bar g$ bir tane verir. $V_A$ içinde bu $S = g(A)$ demektir. İki polinom, ancak ve ancak $d = m_A$ farklarını bölüyorsa aynı matrisi verir, bu yüzden bu matrislerin uzayı $F[x]/(d)$ ile izomorftur ve boyutu $\deg d = n$'dir.
-3. Madde 1 gereğince $A$ ile değişen matrisler, $V_A \cong \bigoplus_i F[x]/(d_i)$ uzayının endomorfizmalarıdır. Bunlar $F[x]/(d_i) \to F[x]/(d_j)$ homomorfizmalarının matrisleridir. Böyle bir homomorfizma, $F[x]/(d_j)$ içinde $d_i \bar g = 0$, yani $d_j \mid d_i g$ olan $\bar g = \varphi(\bar 1)$ ile belirlenir. $h = \gcd(d_i, d_j)$ ile bu, $(d_j / h) \mid g$ demektir. Böylece homomorfizmalar, $F[x]/(h)$ ile izomorf, boyutu $\deg h$ olan $(d_j/h)F[x] / (d_j)$ uzayını oluşturur. $i$ ve $j$ üzerinden toplamak $\sum_{i,j} \deg \gcd(d_i, d_j)$ verir.
+3. Madde 1 gereğince $A$ ile değişmeli olan matrisler, $V_A \cong \bigoplus_i F[x]/(d_i)$ uzayının endomorfizmalarıdır. Bunlar $F[x]/(d_i) \to F[x]/(d_j)$ homomorfizmalarının matrisleridir. Böyle bir homomorfizma, $F[x]/(d_j)$ içinde $d_i \bar g = 0$, yani $d_j \mid d_i g$ olan $\bar g = \varphi(\bar 1)$ ile belirlenir. $h = \gcd(d_i, d_j)$ ile bu, $(d_j / h) \mid g$ demektir. Böylece homomorfizmalar, $F[x]/(h)$ ile izomorf, boyutu $\deg h$ olan $(d_j/h)F[x] / (d_j)$ uzayını oluşturur. $i$ ve $j$ üzerinden toplamak $\sum_{i,j} \deg \gcd(d_i, d_j)$ verir.
 :::
 
 ::: solution exr:canf-weierstrass
@@ -165,7 +165,7 @@ Böylece $q^3 + q^2 + q$ sınıf vardır. $\mathrm{GL}_3$ için kökü $0$ olan 
 ::: solution exr:canf-compute
 1. $A$ için paket $x - 2$ ve $x^3 - 3x^2 + 4 = (x - 2)^2(x + 1)$ verir ve
 $$ R(A) = (2) \oplus \begin{pmatrix} 0 & 0 & -4 \\ 1 & 0 & 0 \\ 0 & 1 & 3 \end{pmatrix} . $$
-Simetrik $A + A^{\mathsf T}$ matrisinin tek değişmez çarpanı $x^4 - 10x^3 + 3x^2 + 92x - 32 = (x - 4)(x^3 - 6x^2 - 21x + 8)$'dir, bu yüzden rasyonel biçimi, son sütunu $(32, -92, -3, 10)$ olan bu polinomun eşlik matrisidir.
+Simetrik $A + A^{\mathsf T}$ matrisinin tek değişmez çarpanı $x^4 - 10x^3 + 3x^2 + 92x - 32 = (x - 4)(x^3 - 6x^2 - 21x + 8)$'dir, bu yüzden rasyonel biçimi, bu polinomun son sütunu $(32, -92, -3, 10)$ olan eşlik matrisidir.
 2. `Jordan`, her $S$ için $J_3(1)$, $J_2(1)$ ve $J_1(-2)$ bloklarını verir ve bunların $\mathbb{Q}^5$'i doldurduğunu bildirir. Paketin testleri bunu $300$ rastgele durum için yapar.
 3. $2 \times 10^4$ örneklemli bir çalıştırma, yaklaşık $\%99.5$ devirli matris ve yaklaşık $\%13$ oranında $\chi_A$'sı doğrusal çarpanlara ayrılan matris verdi. Bir matrisin devirli olmaması için $\chi_A$'nın katlı bir kökü olması ve matrisin ayrıca özel bir yapıda olması gerekir, bu yüzden bu durum nadirdir. Rastgele bir kübik $\chi_A$'nın üç rasyonel kökü nadiren olur.
 :::

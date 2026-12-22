@@ -11,13 +11,13 @@ reviewed_by: ""
 $M$, $m_1, \dots, m_n$ tarafından gerilen sonlu üreteçli bir $R$-modül olsun. @prop:modh-quotient-of-free gereğince $\pi(e_i) = m_i$ olan $\pi: R^n \to M$ dönüşümü örtendir ve $K = \ker\pi$ için $M \cong R^n / K$ olur. $K$'nin bir $(r_1, \dots, r_n)$ elemanı, üreteçler arasında bir *bağıntıdır*: $r_1 m_1 + \dots + r_n m_n = 0$. $K$ sonlu sayıda bağıntı tarafından geriliyorsa bunları bir matrisin sütunları olarak yazarız.
 
 ::: definition def:modh-presentation (Sunum matrisi)
-$A$, $R$ üzerinde $n \times k$ boyutlu bir matris olsun ve $AR^k$, sütunları tarafından gerilen $R^n$ alt modülü olsun. $A$ matrisine, $R^n / AR^k$ modülünün ve ona izomorf her modülün **sunum matrisi** (presentation matrix) denir.
+$A$, $R$ üzerinde $n \times k$ boyutlu bir matris olsun ve $AR^k$, $R^n$'nin $A$'nın sütunları tarafından gerilen alt modülü olsun. $A$ matrisine, $R^n / AR^k$ modülünün ve ona izomorf her modülün **sunum matrisi** (presentation matrix) denir.
 :::
 
 ::: lean def:modh-presentation
 :::
 
-$R^n/AR^k$ modülünün $n$ üreteci vardır: $e_1, \dots, e_n$ elemanlarının sınıfları. $k$ bağıntısı vardır: $A$'nın sütunları. Bu modül, $R^k \to R^n$, $v \mapsto Av$ dönüşümünün eş çekirdeğidir. Tam dizi biçiminde şöyle yazılır:
+$R^n/AR^k$ modülünün $n$ üreteci vardır: $e_1, \dots, e_n$ elemanlarının sınıfları. $k$ bağıntısı vardır: $A$'nın sütunları. Bu modül, $R^k \to R^n$, $v \mapsto Av$ dönüşümünün koçekirdeğidir. Tam dizi biçiminde şöyle yazılır:
 $$ R^k \xrightarrow{\ A\ } R^n \to M \to 0 . $$
 
 ::: example ex:modh-presentations (Tam sayılar üzerinde sunumlar)
@@ -38,13 +38,13 @@ $A$, $R$ üzerinde $n \times k$ boyutlu bir matris olsun. $P$ ve $Q$ da $R$ üze
 :::
 
 ::: proof
-$Q$ tersinir olduğundan $v \mapsto Qv$ dönüşümü $R^k$'yı $R^k$ üzerine götürür, dolayısıyla $(AQ)R^k = A(QR^k) = AR^k$ olur. $v \mapsto Pv$ dönüşümü $R^n$'nin bir otomorfizmasıdır ve $AR^k$'yı $PAR^k$ üzerine götürür. Bu yüzden, $R^n \to R^n/PAR^k$, $v \mapsto Pv + PAR^k$ dönüşümüne birinci izomorfizma teoremi uygulanarak bir $R^n/AR^k \to R^n/PAR^k$ izomorfizması elde edilir. Bunu $A$ yerine $AQ$ için uygulayın.
+$Q$ tersinir olduğundan $v \mapsto Qv$ dönüşümü $R^k$'yi $R^k$'ye örten biçimde götürür, dolayısıyla $(AQ)R^k = A(QR^k) = AR^k$ olur. $v \mapsto Pv$ dönüşümü $R^n$'nin bir otomorfizmasıdır ve $AR^k$'yi $PAR^k$'ye örten biçimde götürür. Bu yüzden, $R^n \to R^n/PAR^k$, $v \mapsto Pv + PAR^k$ dönüşümüne birinci izomorfizma teoremi uygulanarak bir $R^n/AR^k \to R^n/PAR^k$ izomorfizması elde edilir. Bunu $A$ yerine $AQ$ için uygulayın.
 :::
 
 ::: lean prop:modh-change-presentation
 :::
 
-$\mathbb{Z}$ üzerinde tersinir matrisler, determinantı $\pm 1$ olanlardır (@prop:modh-free-matrices). Dolayısıyla A3, Bölüm 8'deki elemanter işlemlere izin verilir. Bu işlemler iki satırı ya da iki sütunu yer değiştirir, bir satırın ya da sütunun tam sayı katını bir başkasına ekler, bir satırın ya da sütunun işaretini değiştirir. A3'teki Smith biçimi (@thm:fab-smith) bu işlemlerle $A$'yı köşegen yapar, sonra modül 3. örnekteki gibi okunur. Bölüm 9, aynı şeyi her esas ideal bölgesi üzerinde yapar.
+$\mathbb{Z}$ üzerinde tersinir matrisler, determinantı $\pm 1$ olanlardır (@prop:modh-free-matrices). Dolayısıyla A3, Bölüm 8'deki elemanter işlemlere izin verilir. Bu işlemler iki satırın ya da iki sütunun yerini değiştirir, bir satırın ya da sütunun tam sayı katını bir başkasına ekler, bir satırın ya da sütunun işaretini değiştirir. A3'teki Smith biçimi (@thm:fab-smith) bu işlemlerle $A$'yı köşegen yapar, sonra modül 3. örnekteki gibi okunur. Bölüm 9, aynı şeyi her esas ideal bölgesi üzerinde yapar.
 
 Bir operatörün modülünün sunumu A2'de zaten vardır.
 
@@ -66,7 +66,7 @@ $A$, tam sayılardan oluşan $n \times k$ boyutlu bir matris ve $M = \mathbb{Z}^
 1. $c \gets 1$, yerleştirilecek sonraki sütun
 2. $c \leq k$ olduğu sürece, $1$'den $n$'ye kadar her $i$ satırı için:
 3. | her $j > c$ sütunu için:
-4. | | $a_{ij} \neq 0$ olduğu sürece: $q$, $a_{ic}$'nin $a_{ij}$'ye bölümü olsun, $c$ sütunundan $j$ sütununun $q$ katını çıkarın ve $c$ ile $j$ sütunlarını yer değiştirin
+4. | | $a_{ij} \neq 0$ olduğu sürece: $q$, $a_{ic}$'nin $a_{ij}$'ye bölümü olsun, $c$ sütunundan $j$ sütununun $q$ katını çıkarın ve $c$ ile $j$ sütunlarının yerini değiştirin
 5. | $a_{ic} \neq 0$ ise:
 6. | | $a_{ic} < 0$ ise $c$ sütununun işaretini değiştirin
 7. | | $h_i = a_{ic}$ pivotunu kaydedin ve $c \gets c + 1$
@@ -77,15 +77,15 @@ $A$, tam sayılardan oluşan $n \times k$ boyutlu bir matris ve $M = \mathbb{Z}^
 4\. adımda $q$ bölümü, Go'nun tam sayı bölmesinde olduğu gibi, $a_{ic}/a_{ij}$ değerinin $0$'a doğru yuvarlanmış hâlidir. 4. adımın her turu $a_{ij}$ elemanını mutlak değeri daha küçük bir kalanla değiştirir, bu yüzden döngü durur ve $a_{ic}$, eski elemanların bir en büyük ortak böleni olur.
 
 ::: proposition prop:modh-quotient-order (Pivotlardan mertebe)
-$H$, @alg:modh-quotient-order ile elde edilen $A$'nın basamak biçimi olsun. Her satırın pivotu varsa, $\mathbb{Z}^n/A\mathbb{Z}^k$'nın her elemanının, bütün $i$ için $0 \leq v_i < h_i$ olan tek bir $(v_1, \dots, v_n)$ temsilcisi vardır ve modülün $h_1 \cdots h_n$ elemanı vardır. Bir satırın pivotu yoksa modül sonsuzdur. Kare bir $A$ matrisi için modül ancak ve ancak $\det A \neq 0$ ise sonludur ve o zaman mertebesi $|\det A|$ olur.
+$H$, $A$'nın @alg:modh-quotient-order ile elde edilen basamak biçimi olsun. Her satırın pivotu varsa, $\mathbb{Z}^n/A\mathbb{Z}^k$'nin her elemanının, bütün $i$ için $0 \leq v_i < h_i$ olan tek bir $(v_1, \dots, v_n)$ temsilcisi vardır ve modülün $h_1 \cdots h_n$ elemanı vardır. Bir satırın pivotu yoksa modül sonsuzdur. Kare bir $A$ matrisi için modül ancak ve ancak $\det A \neq 0$ ise sonludur ve o zaman mertebesi $|\det A|$ olur.
 :::
 
 ::: proof
-$H$'nin sütunları $A\mathbb{Z}^k$'yı gerer. Her satırın pivotu olsun. O zaman pivot sütunları, köşegeninde $h_i$ olan alt üçgen bir $n \times n$ matris oluşturur ve diğer sütunlar sıfırdır. Bir $v$ verilsin. $v_1$'i $0 \leq v_1 < h_1$ aralığına getirmek için birinci sütunun $\lfloor v_1 / h_1 \rfloor$ katını çıkarın. Bu yalnızca $1$. ve daha aşağıdaki satırları değiştirir. Sonra aynısını $2$. satır ve ikinci sütunla yapın, böyle sürdürün. Bu, kutu içinde bir temsilci verir. Kutu içindeki, gerilen uzayın bir $\sum_i t_i H_i$ elemanı kadar farklı iki temsilcide $t_1 h_1 = v_1 - v'_1$ ve $|v_1 - v'_1| < h_1$ olur, yani $t_1 = 0$. Sonra aynı biçimde $t_2 = 0$ olur ve böyle devam eder. Demek ki temsilci tektir.
+$H$'nin sütunları $A\mathbb{Z}^k$'yi gerer. Her satırın pivotu olsun. O zaman pivot sütunları, köşegeninde $h_i$ olan alt üçgen bir $n \times n$ matris oluşturur ve diğer sütunlar sıfırdır. Bir $v$ verilsin. $v_1$'i $0 \leq v_1 < h_1$ aralığına getirmek için birinci sütunun $\lfloor v_1 / h_1 \rfloor$ katını çıkarın. Bu yalnızca $1$. ve daha aşağıdaki satırları değiştirir. Sonra aynısını $2$. satır ve ikinci sütunla yapın, böyle sürdürün. Bu, kutu içinde bir temsilci verir. Kutu içindeki, gerilen uzayın bir $\sum_i t_i H_i$ elemanı kadar farklı iki temsilcide $t_1 h_1 = v_1 - v'_1$ ve $|v_1 - v'_1| < h_1$ olur, yani $t_1 = 0$. Sonra aynı biçimde $t_2 = 0$ olur ve böyle devam eder. Demek ki temsilci tektir.
 
 $i$ satırının pivotu olmasın. $t \in \mathbb{Z}$ için $te_i$ vektörlerinin farklı sınıflarda olduğunu gösterelim. $(t - t')e_i = \sum_j u_j H_j$ olsun; burada $H_j$, $H$'nin sütunlarıdır. Pivotları $i$ satırının üstünde olan sütunları sırayla alın. Birincisinin pivotu, diğer sütunların ve $e_i$'nin sıfır olduğu bir satırdadır, bu yüzden $u_j$ değeri $0$'dır. Aynısı ikincisi için de geçerlidir ve böyle sürer. Diğer sütunların pivotları $i$ satırının altındadır, bu yüzden $i$ satırında sıfırdır. $i$ satırı şimdi $t - t' = 0$ der. Demek ki modül sonsuzdur.
 
-Kare bir $A$ için $H$'nin sıfır sütunlarını tutun, böylece $H$ matrisi $n \times n$ olur. Sütun işlemleri determinantı yalnızca işaret kadar değiştirir, dolayısıyla $|\det A| = |\det H|$. Her satırın pivotu varsa $H$ alt üçgendir, köşegeninde $h_i$ vardır ve $|\det A| = h_1 \cdots h_n$ olur. Yoksa $H$'nin sıfırdan farklı sütun sayısı $n$'den azdır, bu yüzden $\det A = \det H = 0$ olur.
+Kare bir $A$ için $H$'nin sıfır sütunlarını tutun, böylece $H$ matrisi $n \times n$ olur. Sütun işlemleri determinantın yalnızca işaretini değiştirebilir, dolayısıyla $|\det A| = |\det H|$. Her satırın pivotu varsa $H$ alt üçgendir, köşegeninde $h_i$ vardır ve $|\det A| = h_1 \cdots h_n$ olur. Yoksa $H$'nin sıfırdan farklı sütun sayısı $n$'den azdır, bu yüzden $\det A = \det H = 0$ olur.
 :::
 
 `examples/A4/zmodule` Go paketi algoritmayı uygular. Aşağıdaki liste sütunları basamak biçimine getirir. Matris satırlar hâlinde saklanır ve kitaptaki $i$ satırı Go'da $i - 1$ satırıdır.
@@ -195,14 +195,14 @@ func Order(a Matrix) (order int64, finite bool) {
 ```
 
 ::: example ex:modh-presentation-run (Algoritmanın bir çalışması)
-$A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ alın. $1$. satırda 4. adım, 1. sütundan 2. sütunun $2$ katını çıkarır ve yer değiştirir. Sütunlar $(1, 3)$ ve $(0, -6)$ olur. $2$. satırda $-6$ pivotunun işareti değişir. Böylece $H = \begin{pmatrix} 1 & 0 \\ 3 & 6 \end{pmatrix}$ olur, mertebe $1 \cdot 6 = 6 = \det A$ olur ve temsilciler $(0, 0), (0, 1), \dots, (0, 5)$ olur. Modül devirlidir ve @ex:modh-quotient örneğinde elle bulunduğu gibi $e_2$ sınıfı tarafından üretilir. $(5, 7)$ vektörü $(0, 4)$'e indirgenir. @fig:modh-presentation içindeki resim üç aşamayı gösteriyor.
+$A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ alın. $1$. satırda 4. adım, 1. sütundan 2. sütunun $2$ katını çıkarır ve bu iki sütunun yerini değiştirir. Sütunlar $(1, 3)$ ve $(0, -6)$ olur. $2$. satırda $-6$ pivotunun işareti değişir. Böylece $H = \begin{pmatrix} 1 & 0 \\ 3 & 6 \end{pmatrix}$ olur, mertebe $1 \cdot 6 = 6 = \det A$ olur ve temsilciler $(0, 0), (0, 1), \dots, (0, 5)$ olur. Modül devirlidir ve @ex:modh-quotient örneğinde elle bulunduğu gibi $e_2$ sınıfı tarafından üretilir. $(5, 7)$ vektörü $(0, 4)$'e indirgenir. @fig:modh-presentation içindeki resim üç aşamayı gösteriyor.
 :::
 
 ::: figure fig:modh-presentation {fig=a4-modh-presentation width=0.9}
 Bir sunumdan bir modüle. Solda: sütunları $(2, 0)$ ve $(1, 3)$ olan $A$ matrisi, iki üreteç üzerinde iki bağıntı. Ortada: pivotları $1$ ve $6$ olan basamak biçimi $H$. Sağda: $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/6$'nın her elemanı için bir tane olmak üzere altı temsilci $(0, j)$.
 :::
 
-Paketin testleri algoritmayı bir kutu içinde yapılan aramayla karşılaştırır. Rastgele küçük matrisler alırlar ve küçük elemanlı her $v$ için $Av$ vektörünün $0$'a indirgendiğini kontrol ederler. Kare matrisler için mertebenin $|\det A|$ olduğunu ve elemanları $0$ ile mertebe eksi $1$ arasında olan vektörlerin tam olarak o sayıda sınıfa dağıldığını kontrol ederler. Matrisin elemanları sütun işlemleri sırasında büyüyebilir. Paket 64 bitlik tam sayılar kullanır ve taşmada hata vererek durur, bu yüzden küçük örneklere uygundur. Bölüm 9 satır işlemlerini ekler ve Smith biçimini hesaplar.
+Paketin testleri algoritmayı bir kutu içinde yapılan aramayla karşılaştırır. Rastgele küçük matrisler alırlar ve küçük elemanlı her $v$ için $Av$ vektörünün $0$'a indirgendiğini kontrol ederler. Kare matrisler için mertebenin $|\det A|$ olduğunu ve elemanları $0$'dan mertebe eksi $1$'e kadar olan vektörlerin tam olarak o sayıda sınıfa dağıldığını kontrol ederler. Matrisin elemanları sütun işlemleri sırasında büyüyebilir. Paket 64 bitlik tam sayılar kullanır ve taşmada hata vererek durur, bu yüzden küçük örneklere uygundur. Bölüm 9 satır işlemlerini ekler ve Smith biçimini hesaplar.
 
 ::: check chk:modh-presentations
 1. $\mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}$ için bir sunum matrisi yazın.

@@ -37,7 +37,7 @@ O zaman $d_1 \mid d_2 \mid \dots \mid d_t$ olur, hiçbir $d_i$ tersinir değildi
 ::: proof
 1\. madde. @thm:snf-structure gereğince $M \cong R^s \oplus R/(d_1) \oplus \dots \oplus R/(d_t)$ olur. Her $R/(d_i)$'yi @prop:snf-crt-split ile ayırın.
 
-2\. madde. Her $p$ için üsler azalır, yani $a_{i+1}(p) \leq a_i(p)$ olur ve $d_{t - i}$, $d_{t + 1 - i}$'yi böler. Listesinin uzunluğu $t$ olan bir $p$ vardır. Bu $p$ için her $i \leq t$ için $a_i(p) \geq 1$ olur ve $p$ her $d_i$'yi böler. Demek ki hiçbir $d_i$ tersinir değildir. @prop:snf-crt-split gereğince $R/(d_{t + 1 - i})$, $a_i(p) \geq 1$ olan $R/(p^{a_i(p)})$ modüllerinin direkt toplamıdır. Bütün $i$'ler birlikte alındığında her $q_j$ yalnızca bir kez ortaya çıkar.
+2\. madde. Her $p$ için üsler azalır, yani $a_{i+1}(p) \leq a_i(p)$ olur ve $d_{t - i}$, $d_{t + 1 - i}$'yi böler. Listesinin uzunluğu $t$ olan bir $p$ vardır. Bu $p$ için her $i \leq t$ için $a_i(p) \geq 1$ olur ve $p$ her $d_i$'yi böler. Demek ki hiçbir $d_i$ tersinir değildir. @prop:snf-crt-split gereğince $R/(d_{t + 1 - i})$, $a_i(p) \geq 1$ olan $R/(p^{a_i(p)})$ modüllerinin direkt toplamıdır. Bütün $i$'ler birlikte alındığında her $q_j$ tam olarak bir kez ortaya çıkar.
 :::
 
 Demek ki iki biçim aynı bilgiyi taşır. Değişmez çarpanlardan elemanter bölenlere geçmek için her $d_i$'yi çarpanlarına ayırın. Geri dönmek için her asalın kuvvetlerini bir satıra yazın, en büyük kuvvetler sağda olsun ve sütunları çarpın. @fig:snf-two-forms-table bunu mertebesi $720$ olan bir grup için gösteriyor.
